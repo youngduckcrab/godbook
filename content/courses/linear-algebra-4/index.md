@@ -7,8 +7,7 @@ order: 6
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, polynomials-fields-and-galois]
 status: in-progress
-planned_units:
-  - 조르당 분해와 응용
+planned_units: []
 ---
 
 이 강의는 강의 "선형대수 3"의 다음 강의로, 한 선형사상 $T : V \to V$를 되풀이해 적용한 거듭제곱과 그것들의 일차결합, 곧 $T$에 다항식을 대입한 사상으로 $T$의 구조를 연구합니다. 선형대수 2 강의는 특성다항식의 인수분해와 고윳값의 두 중복도로 대각화할 수 있는지를 판정했습니다. 이 강의는 대각화할 수 없는 사상과 행렬까지 다루어, 특성다항식이 일차식들의 곱으로 완전히 인수분해되면 거의 대각인 꼴, 곧 조르당 표준형으로 나타낼 수 있다는 것을 목표로 합니다. 그 길에 특성다항식에 행렬 자신을 대입하면 영행렬이 된다는 케일리–해밀턴 정리, 대입하면 영사상이 되는 모닉 다항식 가운데 차수가 가장 작은 최소다항식, 불변 부분공간과 직합 분해, 일반화된 고유공간, 멱영사상과 조르당 사슬을 차례로 다룹니다.
