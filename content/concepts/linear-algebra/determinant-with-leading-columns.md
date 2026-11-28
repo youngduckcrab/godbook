@@ -1,7 +1,7 @@
 ---
 title: 처음 몇 열이 단위벡터의 배수인 행렬의 행렬식
 title_en: Determinant of a Matrix Whose First Columns Are Multiples of Standard Basis Vectors
-aliases: [블록 삼각행렬의 행렬식, 처음 g 개 열이 c e_k 인 행렬, determinant of a block triangular matrix]
+aliases: [왼쪽 위 블록이 cI 인 블록 위삼각행렬의 행렬식, 처음 g 개 열이 c e_k 인 행렬, determinant of a block triangular matrix with scalar upper-left block]
 kind: proposition
 field: linear-algebra
 msc: ["15A15"]
@@ -20,7 +20,7 @@ added: 2026-11-24
 ---
 
 :::statement
-$n$이 자연수이고 $M$이 $n \times n$ [[matrix|행렬]]이며 $g \in \{1, \dots, n\}$이고 $c$가 실수라 하자. $e_k$는 $\mathbb{R}^n$의 [[standard-basis|표준기저]]의 $k$번째 벡터이고, $c^g$는 [[power-of-a-real-number|실수의 거듭제곱]]이다. 모든 $k \in \{1, \dots, g\}$에서 $M$의 $k$번째 열 $\mathbf{m}_k$가 $c\,e_k$라 하자. 곧 $k \le g$이면 $m_{k,k} = c$이고 $j \ne k$인 모든 $j$에서 $m_{j,k} = 0$이다. 블록 행렬은 정의하지 않는다.
+$n$이 자연수이고 $M$이 $n \times n$ [[matrix|행렬]]이며 $g \in \{1, \dots, n\}$이고 $c$가 실수라 하자. $e_k$는 $\mathbb{R}^n$의 [[standard-basis|표준기저]]의 $k$번째 벡터이고, $c^g$는 [[power-of-a-real-number|실수의 거듭제곱]]이다. 모든 $k \in \{1, \dots, g\}$에서 $M$의 $k$번째 열 $\mathbf{m}_k$가 $c\,e_k$라 하자. 곧 $k \le g$이면 $m_{k,k} = c$이고 $j \ne k$인 모든 $j$에서 $m_{j,k} = 0$이다. 이 항목은 블록 행렬을 쓰지 않는다.
 
 1. ($g < n$) $g < n$이면, $(i, l)$ 성분이 $m_{g+i, g+l}$인 $(n - g) \times (n - g)$ 행렬을 $C$라 할 때
    $$
@@ -40,7 +40,7 @@ $n$이 자연수이고 $M$이 $n \times n$ [[matrix|행렬]]이며 $g \in \{1, \
 :::
 
 :::english
-Let $n$ be a natural number, $M$ an $n \times n$ matrix, $g \in \{1, \dots, n\}$ and $c$ a real number. Here $e_k$ is the $k$-th vector of the standard basis of $\mathbb{R}^n$ and $c^g$ is a power of a real number. Suppose that for every $k \in \{1, \dots, g\}$ the $k$-th column $\mathbf{m}_k$ of $M$ is $c\,e_k$. That is, for $k \le g$ we have $m_{k,k} = c$ and $m_{j,k} = 0$ for every $j \ne k$. Block matrices are not defined.
+Let $n$ be a natural number, $M$ an $n \times n$ matrix, $g \in \{1, \dots, n\}$ and $c$ a real number. Here $e_k$ is the $k$-th vector of the standard basis of $\mathbb{R}^n$ and $c^g$ is a power of a real number. Suppose that for every $k \in \{1, \dots, g\}$ the $k$-th column $\mathbf{m}_k$ of $M$ is $c\,e_k$. That is, for $k \le g$ we have $m_{k,k} = c$ and $m_{j,k} = 0$ for every $j \ne k$. This entry does not use block matrices.
 
 1. ($g < n$) If $g < n$ and $C$ is the $(n - g) \times (n - g)$ matrix whose $(i, l)$ entry is $m_{g+i, g+l}$, then
    $$
