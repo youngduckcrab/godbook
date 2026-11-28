@@ -58,7 +58,8 @@ $$
    $$
    \begin{aligned}
    &G_\lambda(A) \\
-   &\quad = \{x \in \mathbb{R}^n : (A - \lambda I_n)^n x = 0\}
+   &\quad = \{x \in \mathbb{R}^n : \\
+   &\qquad (A - \lambda I_n)^n x = 0\}
    \end{aligned}
    $$
    이고, (1)–(6)은 $T$를 $T_A$로 바꾸어 $A$에 대하여 성립한다. 특히 $\lambda$가 $A$의 고윳값이 아니면 $G_\lambda(A) = \{0\}$이다.
@@ -99,7 +100,8 @@ The following hold. Below, $\lambda$ and $\mu$ are real numbers and $k$ is a non
    $$
    \begin{aligned}
    &G_\lambda(A) \\
-   &\quad = \{x \in \mathbb{R}^n : (A - \lambda I_n)^n x = 0\}
+   &\quad = \{x \in \mathbb{R}^n : \\
+   &\qquad (A - \lambda I_n)^n x = 0\}
    \end{aligned},
    $$
    and (1)–(6) hold for $A$ with $T$ replaced by $T_A$. In particular, if $\lambda$ is not an eigenvalue of $A$, then $G_\lambda(A) = \{0\}$.
