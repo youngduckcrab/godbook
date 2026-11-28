@@ -11,11 +11,11 @@ requires: [set, subset, cartesian-product, function, injective-surjective-biject
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "The quotient topology 절의 예 circle-from-interval, content/homeomorphisms.tex:225–228"
+    loc: "The quotient topology 절의 예 circle-from-interval, content/homeomorphisms.tex:225–228; 예 bag-closing-example, content/homeomorphisms.tex:174–183"
     checked: original
-    note: "출처는 f(x) = (cos(2πx), sin(2πx)) 로 정한 f : [0, 1] → S¹ 에 대하여 f(x) = f(y) 인 것이 정확히 x = y 이거나 x = 1, y = 0 이거나 x = 0, y = 1 일 때라고 적고, f 가 연속이고 전사라는 것은 앞의 예와 같다거나 분명하다고만 적는다(227). 출처는 f 가 몫사상이라는 것을 열린집합을 살펴보면 알 수 있다고 직관으로 설명하고, 지금 가진 도구로 증명하기는 번거롭다며 더 정확한 증명을 Proposition closing-the-bag 으로 미룬다. 이 항목의 (2)는 출처의 섬유에 관한 문장을 (1)의 (ii)와 (iii)으로 증명한 것이고, (3)은 출처가 미룬 몫사상의 증명을 콤팩트 공간에서 하우스도르프 공간으로 가는 연속 전사의 판정(open-or-closed-surjection-is-a-quotient-map 의 (3))으로 한 것이다. 출처의 원 S¹ 은 ℝ² 의 부분공간이고, 이 항목은 강의 '복소수'의 원 𝕋 를 쓴다. 두 공간이 같다는 것은 참고 블록 '출처의 원과 같은 공간'에 있다. 출처는 이 몫공간을 [0, 1]/{0, 1} 로 쓰고, 이 항목은 그 기호를 쓰지 않는다(collapsing-a-subset 의 약속)."
+    note: "출처는 f(x) = (cos(2πx), sin(2πx)) 로 정한 f : [0, 1] → S¹ 에 대하여 f(x) = f(y) 인 것이 정확히 x = y 이거나 x = 1, y = 0 이거나 x = 0, y = 1 일 때라고 적고, f 가 연속이고 전사라는 것은 앞의 예와 같다거나 분명하다고만 적는다(227). 출처는 f 가 몫사상이라는 것을 열린집합을 살펴보면 알 수 있다고 직관으로 설명하고, 지금 가진 도구로 증명하기는 번거롭다며 더 정확한 증명을 Proposition closing-the-bag 으로 미룬다. 이 항목의 (2)는 출처의 섬유에 관한 문장을 (1)의 (ii)와 (iii)으로 증명한 것이고, (3)은 출처가 미룬 몫사상의 증명을 콤팩트 공간에서 하우스도르프 공간으로 가는 연속 전사의 판정(open-or-closed-surjection-is-a-quotient-map 의 (3))으로 한 것이다. 출처의 원 S¹ 은 ℝ² 의 부분공간이고, 이 항목은 강의 '복소수'의 원 𝕋 를 쓴다. 두 공간이 같다는 것은 참고 블록 '출처의 원과 같은 공간'에 있다. 출처는 이 몫공간을 [0, 1]/{0, 1} 로 쓰고, 이 항목은 그 기호를 쓰지 않는다(collapsing-a-subset 의 약속). 출처의 예 bag-closing-example(176)은 [−1, 1] 에서 두 끝점 {−1, 1} 을 모은 공간이 S¹ 과 위상동형이라고 증명 없이 적고 예 circle-from-interval 에서 다시 본다고 적는다. (3)과 같은 결론을 [−1, 1] 에서 적은 것이고, 반례 '길이 2 인 닫힌구간의 두 끝만 모으기'의 공간도 길이 2 인 닫힌구간의 두 끝을 모은 같은 꼴이다."
   - ref: fuglede-basic-topology
-    loc: "Compactness in ℝⁿ 절의 Proposition closing-the-bag 의 증명, content/compactness.tex:247–256"
+    loc: "Compactness in ℝⁿ 절의 Proposition closing-the-bag 의 증명, content/compactness.tex:247–274"
     checked: original
     note: "출처의 증명은 콤팩트 공간의 몫공간에서 하우스도르프 공간 Sⁿ 으로 가는 연속 전단사를 만들어 위상동형사상임을 얻는 길을 잡는다. (3)의 증명은 같은 발상을 quotient-map-and-quotient-space 의 (5)로 쓴 것이다."
   - ref: fuglede-basic-topology
@@ -27,7 +27,7 @@ sources:
     checked: original
     note: "출처는 Sⁿ 에서 북극을 뺀 것이 ℝⁿ 과 위상동형이고 그 폐포가 Sⁿ 이라는 것으로 Sⁿ 이 연결임을 보인다. 연습문제 2.8 은 n > 0 에서 Sⁿ 이 경로연결임을 보이라고 한다. (4)의 경로연결은 그 연습문제의 n = 1 경우이고, 이 항목은 [0, 1] 의 연속 상으로 보인다."
   - ref: fuglede-basic-topology
-    loc: "Covering spaces and fundamental groups of spheres 절의 Example covering-of-circle, content/homotopy.tex:330–333; 정리 fundamental-group-of-spheres 의 n = 1 의 증명, content/homotopy.tex:372–374"
+    loc: "Covering spaces and fundamental groups of spheres 절의 Example covering-of-circle, content/homotopy.tex:330–333; 정리 fundamental-group-of-spheres 의 n = 1 의 증명(372–384)의 첫 문단, content/homotopy.tex:373"
     checked: original
     note: "출처는 같은 식 p(x) = (cos(2πx), sin(2πx)) 로 정한 p : ℝ → S¹ 을 피복 사상의 예로 들고, 뒤의 증명에서 b = (1, 0) 에 대하여 p⁻¹({b}) = ℤ 라고 적는다. (1)의 (ii)에 t = 0 을 넣은 것과 같은 사실이다."
 status: reviewed

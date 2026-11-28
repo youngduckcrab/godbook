@@ -13,11 +13,11 @@ sources:
   - ref: fuglede-basic-topology
     loc: "연습문제 2.9, content/exercises.tex:87; 연습문제 2.10, content/exercises.tex:88"
     checked: original
-    note: "출처의 연습문제 2.9 는 몫사상 p : X → Y 에서 X 가 국소 연결이면 Y 도 국소 연결임을 보이라고 한다. 이 항목의 (1)이 같은 진술이다. 출처에는 증명이 없고, 이 항목의 증명은 이 사이트가 쓴 것이다. 출처의 연습문제 2.10 은 국소 연결 공간의 연결 성분이 열려 있음을 보이라고 한다. 이 항목의 증명이 쓰는 locally-connected-space (1)이 그 진술을 열린집합으로 넓힌 것이다. 예시 '닫힌구간의 두 끝을 모은 몫공간'은 출처의 예 bag-closing-example(content/homeomorphisms.tex:174–183)이 [−1, 1] 의 두 끝점 {−1, 1} 을 모으는 것과 같은 발상이다."
+    note: "출처의 연습문제 2.9 는 몫사상 p : X → Y 에서 X 가 국소 연결이면 Y 도 국소 연결임을 보이라고 한다. 이 항목의 (1)이 같은 진술이다. 출처의 텍스트에는 이 연습문제의 풀이가 없고(연습문제 절의 첫머리 content/exercises.tex:4 는 풀이집을 요청하면 받을 수 있다고 적는다), 이 항목의 증명은 이 사이트가 쓴 것이다. 출처의 연습문제 2.10 은 국소 연결 공간의 연결 성분이 열려 있음을 보이라고 한다. 이 항목의 증명이 쓰는 locally-connected-space (1)이 그 진술을 열린집합으로 넓힌 것이다. 출처의 Lemma(content/connectedness.tex:273–278)는 국소 (경로)연결 공간의 (경로)연결 성분이 열려 있다고 진술하고, 경로 쪽만 증명하며 연결 쪽은 연습문제 2.10 으로 남긴다. (2)의 증명이 쓰는 '열린집합의 경로 성분은 열려 있다'와 같은 종류의 사실이다. 예시 '닫힌구간의 두 끝을 모은 몫공간'은 출처의 예 bag-closing-example(content/homeomorphisms.tex:174–183)이 [−1, 1] 의 두 끝점 {−1, 1} 을 모으는 것과 같은 발상이다."
   - ref: stacks-project-topology
     loc: "Connected components 절, Definition 04MD 와 Lemma 04ME, topology.tex:813–846"
     checked: original
-    note: "출처의 Definition 04MD 는 모든 점이 연결인 근방의 기본계를 가질 때 국소 연결이라 하고, 출처의 근방은 열린집합이 아니어도 된다. 이 사이트의 국소 연결은 열린 근방으로 정의하고 locally-connected-space (2)의 (c)가 열리지 않은 근방의 꼴과 같다는 것을 보인다. 출처의 Lemma 04ME 는 국소 연결 공간의 열린 부분집합이 국소 연결이고 연결 성분이 열려 있다고 진술하고, 진술의 끝 문장에서 열린 부분집합의 연결 성분도 열려 있다고 적는다. 이 항목의 증명이 쓰는 locally-connected-space (1)과 (3)이 그 내용이다."
+    note: "출처의 Definition 04MD 는 모든 점이 연결인 근방의 기본계를 가질 때 국소 연결이라 하고, 출처의 근방은 열린집합이 아니어도 된다. 이 사이트의 국소 연결은 열린 근방으로 정의하고 locally-connected-space (2)의 (c)가 열리지 않은 근방의 꼴과 같다는 것을 보인다. 출처의 Lemma 04ME 는 국소 연결 공간의 열린 부분집합이 국소 연결이고 연결 성분이 열려 있다고 진술하고, 진술의 끝 문장에서 열린 부분집합의 연결 성분도 열려 있다고 적는다. 이 항목의 증명이 쓰는 locally-connected-space (1)과 (3)이 그 내용이다. 반례 '몫사상이 아닌 연속 전단사'와 반례 '공역만 국소 연결인 몫사상'의 ℚ 는 출처의 Definition 04MC 뒤 문단(791–794)이 완전 비연결이지만 이산이 아니라고 적는 ℚ ⊂ ℝ 와 같은 대상이다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(ℝ/ℚ 가 밀착위상인 까닭 — 공집합이 아닌 열린 U 에 U + ℚ = ℝ, 하우스도르프 판정에 열린 사상 가정이 쓰이는 곳, 공집합의 경계). 독립 검토 없음."
 added: 2026-11-28

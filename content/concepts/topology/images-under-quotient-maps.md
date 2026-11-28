@@ -13,11 +13,11 @@ sources:
   - ref: fuglede-basic-topology
     loc: "Compactness 절의 Corollary compact-quotient 와 증명, content/compactness.tex:71–77; Connectedness 절의 Theorem images-of-connected, content/connectedness.tex:79–85"
     checked: original
-    note: "(1)의 콤팩트 부분은 출처의 Corollary compact-quotient(71–74: 몫사상 p : X → Y 에서 X 가 콤팩트이면 Y 도 콤팩트)와 같은 진술이고, 출처의 증명(75–77)도 몫사상이 연속인 전사라는 것으로 Theorem funcs-compact 를 쓰는 같은 길이다. 출처는 이 따름정리를 몫사상에 대해 적고, 이 항목은 연속인 전사에 대해 적는다. (1)의 연결 부분은 출처의 Theorem images-of-connected(79–85: 연속함수 f 에서 X 가 연결이면 f(X) 도 연결)를 전사에 쓴 것이다. 출처 compactness.tex:219 와 250 은 다각형과 닫힌 단위 공의 몫공간이 콤팩트라는 것을 이 따름정리로 얻는다. 예시 '닫힌구간의 두 끝을 붙인 몫공간'은 출처의 예 bag-closing-example(content/homeomorphisms.tex:174–183)이 [−1, 1] 의 두 끝점 {−1, 1} 을 모으는 것과 같은 발상이다."
+    note: "(1)의 콤팩트 부분은 출처의 Corollary compact-quotient(71–74: 몫사상 p : X → Y 에서 X 가 콤팩트이면 Y 도 콤팩트)와 같은 진술이고, 출처의 증명(75–77)도 몫사상이 연속인 전사라는 것으로 Theorem funcs-compact 를 쓰는 같은 길이다. 출처는 이 따름정리를 몫사상에 대해 적고, 이 항목은 연속인 전사에 대해 적는다. (1)의 연결 부분은 출처의 Theorem images-of-connected(79–85: 연속함수 f 에서 X 가 연결이면 f(X) 도 연결)를 전사에 쓴 것이다. 출처 compactness.tex:219 와 250 은 다각형과 닫힌 단위 공의 몫공간이 콤팩트라는 것을 이 따름정리로 얻는다. 예시 '닫힌구간의 두 끝을 붙인 몫공간'은 출처의 예 bag-closing-example(content/homeomorphisms.tex:174–183)이 [−1, 1] 의 두 끝점 {−1, 1} 을 모으는 것과 같은 발상이다. (3)의 ℝ_l 은 출처의 예 lower-limit-topology(content/topological-spaces.tex:166–173)의 공간이다. (4)의 두 점 밀착공간이 하우스도르프가 아니라는 것은 출처의 예(content/topological-spaces.tex:668–670: 점이 둘 이상인 밀착공간은 T₀ 도 T₁ 도 T₂ 도 아니다)와 같은 결론이다."
   - ref: stacks-project-topology
     loc: "Connected components 절, Lemma 0376, topology.tex:638–655"
     checked: original
-    note: "출처의 Lemma 0376 은 연속사상 f 에서 E ⊂ X 가 연결 부분집합이면 f(E) 도 연결이라고 진술한다. 출처는 공집합을 연결로 보지 않는다(Definition 004S 뒤 문장 'The empty space is not connected', topology.tex:635). 이 사이트에서는 공집합도 연결공간이므로, (1)의 연결 부분은 X = ∅ 일 때에도 성립한다(그때 Y = ∅)."
+    note: "출처의 Lemma 0376 은 연속사상 f 에서 E ⊂ X 가 연결 부분집합이면 f(E) 도 연결이라고 진술한다. 출처는 공집합을 연결로 보지 않는다(Definition 004S 뒤 문장 'The empty space is not connected', topology.tex:636). 이 사이트에서는 공집합도 연결공간이므로, (1)의 연결 부분은 X = ∅ 일 때에도 성립한다(그때 Y = ∅)."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(ℝ/ℚ 가 밀착위상인 까닭 — 공집합이 아닌 열린 U 에 U + ℚ = ℝ, 하우스도르프 판정에 열린 사상 가정이 쓰이는 곳, 공집합의 경계). 독립 검토 없음."
 added: 2026-11-28
