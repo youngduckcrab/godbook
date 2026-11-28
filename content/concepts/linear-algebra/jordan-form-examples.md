@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 4.4절(pp.271–272)은 멱영 연산자의 거듭제곱의 핵의 차원으로 점 그림을 만든 뒤 가장 긴 사슬부터 끝 벡터를 풀어 조르당 기저를 찾는 절차를 적고, 5.1절(p.273)은 고윳값마다 Ker(A − λI)^k 를 계산해 일반화된 고유공간 위에서 같은 절차를 쓴다고 적는다. 출처는 이 절차를 'Let us say few words about computing a Jordan canonical basis' 로 소개한다. 이 항목의 (2)와 예시 '4 × 4 위삼각행렬의 조르당 기저를 찾는 순서'는 이 절차를 한 행렬에서 따라 한 것이고, 결과가 조르당 기저라는 것은 이어 붙인 열의 일차독립을 직접 계산해 확인한다."
   - ref: hefferon-linear-algebra
-    loc: "5장 Similarity, IV.2 Jordan Canonical Form 의 예 ex:FirstJordForm, src/jc/jc4.tex:3024–3147; IV.2 연습문제, src/jc/jc4.tex:3493–3506, 4380–4428"
+    loc: "5장 Similarity, IV.2 Jordan Canonical Form 의 def:JordanBlock 뒤의 예, src/jc/jc4.tex:2143–2176; 예 ex:FirstJordForm, src/jc/jc4.tex:3024–3147; IV.2 연습문제, src/jc/jc4.tex:3493–3506, 4380–4428; III.2 연습문제, src/jc/jc3.tex:2019–2037"
     checked: original
-    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. ex:FirstJordForm(jc4.tex:3024–3147)은 특성다항식이 (x − 2)²(x − 6) 인 3 × 3 위삼각행렬에서 (T − 2I)^p 의 핵과 nullity 를 표로 계산해 string basis 와 Jordan form 을 구한다. (2)와 예시 '4 × 4 위삼각행렬의 조르당 기저를 찾는 순서'는 같은 발상이다. 연습문제(jc4.tex:4380–4428)는 고윳값이 −3 과 4 뿐인 3 × 3 행렬의 닮음 부류를 Jordan form 의 개수로 센다. (1)은 고윳값이 하나뿐인 3 × 3 행렬의 부류를 같은 방법으로 가르는 것이다. 연습문제(jc4.tex:3493–3506)는 거듭제곱의 nullity 로 Jordan form 을 정하게 한다. 확인 질문 'A − 2I 의 계수가 1 인 (1)의 A 의 최소다항식은 무엇인가?'는 같은 발상의 물음이다."
+    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. ex:FirstJordForm(jc4.tex:3024–3147)은 특성다항식이 (x − 2)²(x − 6) 인 3 × 3 위삼각행렬에서 (T − 2I)^p 의 핵과 nullity 를 표로 계산해 string basis 와 Jordan form 을 구한다. (2)와 예시 '4 × 4 위삼각행렬의 조르당 기저를 찾는 순서'는 같은 발상이다. 연습문제(jc4.tex:4380–4428)는 고윳값이 −3 과 4 뿐인 3 × 3 행렬의 닮음 부류를 Jordan form 의 개수로 센다. (1)은 고윳값이 하나뿐인 3 × 3 행렬의 부류를 같은 방법으로 가르는 것이고, def:JordanBlock 뒤의 예(jc4.tex:2143–2176)는 고윳값이 1/2 뿐인 3 × 3 행렬이 세 닮음 부류로 나뉜다고 적고 그 대표로 블록 크기가 1, 1, 1 과 2, 1 과 3 인 Jordan form 을 든다. (1)과 같은 내용이다. 반례 '고윳값이 하나뿐인데 스칼라 행렬과 닮지 않은 3 × 3 행렬의 예'는 III.2 연습문제(jc3.tex:2019–2037, 고윳값이 0 뿐인 2 × 2 영행렬과 영이 아닌 멱영행렬이 닮지 않았다)와 같은 발상이다. 연습문제(jc4.tex:3493–3506)는 거듭제곱의 nullity 로 Jordan form 을 정하게 한다. 확인 질문 'A − 2I 의 계수가 1 인 (1)의 A 의 최소다항식은 무엇인가?'는 같은 발상의 물음이다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(p_A = (2 − t)³ 인 3 × 3 의 세 부류를 rank 로 대조, 판정의 두 방향, V = {0} 의 빈 모임). 독립 검토 없음."
 added: 2026-11-28

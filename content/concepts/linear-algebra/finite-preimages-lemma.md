@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Theorem 4.2 의 증명(p.268)은 Ran A 의 사슬 C₁, …, C_r 의 끝 벡터 v^k_{p_k} 가 Ran A 에 들므로 'one can find a vector v^k_{p_k+1} such that Av^k_{p_k+1} = v^k_{p_k}' 라 적고, 그렇게 r 개의 사슬을 모두 하나씩 늘린다. 이 항목의 (3)은 그 단계에서 쓰는 사실, 곧 Ran A 에 든 유한 개의 벡터마다 원상이 있으면 그 원상들을 늘어놓은 열이 있다는 것을 진술로 올린 것이다. (1)의 일반형과 그 귀납 증명은 이 사이트가 썼다."
   - ref: hefferon-linear-algebra
-    loc: "Nilpotence, Strings, th:NilMapHasStrBas 의 증명, src/jc/jc3.tex:1103–1111"
+    loc: "Nilpotence, Strings, th:NilMapHasStrBas 의 증명, src/jc/jc3.tex:1103–1111; Self-Composition 의 예, src/jc/jc3.tex:96–115; III.1 연습문제, src/jc/jc3.tex:468–478; Strings 의 예 FirstNilMap, NilIndexFourOnCFour, src/jc/jc3.tex:589–667; III.2 연습문제 exer:IndNilLftShift, src/jc/jc3.tex:1329–1340"
     checked: original
-    note: "Hefferon 의 th:NilMapHasStrBas 의 증명(jc3.tex:1103–1111)은 β₁, …, β_i 가 모두 상 R(t) 에 든다는 것에서 't(v₁) = β₁, …, t(v_i) = β_i 인 벡터 v₁, …, v_i ∈ V 를 쓴다(use vectors … such that)'고 적는다. (3)은 그 단계에서 쓰는 사실과 같은 것이다. 출처의 스칼라는 복소수이다. 예시 'ℝ³ 의 성분을 한 칸씩 옮기는 사상의 상에 든 두 벡터'의 N 은 출처 Strings 소절의 FirstNilMap(jc3.tex:589–632)이 shift map 이라 부르는 사상(ℂ² 에서 성분을 한 칸 아래로 옮긴다)과 NilIndexFourOnCFour(jc3.tex:634–667)와 같은 종류의 사상이다."
+    note: "Hefferon 의 th:NilMapHasStrBas 의 증명(jc3.tex:1103–1111)은 β₁, …, β_i 가 모두 상 R(t) 에 든다는 것에서 't(v₁) = β₁, …, t(v_i) = β_i 인 벡터 v₁, …, v_i ∈ V 를 쓴다(use vectors … such that)'고 적는다. (3)은 그 단계에서 쓰는 사실과 같은 것이다. 출처의 스칼라는 복소수이다. 예시 'ℝ³ 의 성분을 한 칸씩 옮기는 사상의 상에 든 두 벡터'의 N 은 출처 Strings 소절의 FirstNilMap(jc3.tex:589–632)이 shift map 이라 부르는 사상(ℂ² 에서 성분을 한 칸 아래로 옮긴다)과 NilIndexFourOnCFour(jc3.tex:634–667)와 같은 종류의 사상이다. Self-Composition 소절의 예(jc3.tex:96–115)의 ℂ³ 위의 shift transformation (x, y, z) ↦ (0, x, y), III.1 연습문제(jc3.tex:468–478)의 풀이가 드는 실수 세 쌍 위의 shift operator, III.2 연습문제 exer:IndNilLftShift(jc3.tex:1329–1340, ℝ³ 위의 right-shift 의 멱영지수를 묻는 것)도 성분을 한 칸씩 옮기는 3차원 공간의 사상이고, 옮기는 방향이 이 예시의 N 과 반대이다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(서로소 판정의 f = 0 경계, 블록 행렬식의 귀납 꼴, 유한 열 보조정리의 r = 0). 독립 검토 없음."
 added: 2026-11-28
