@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, polynomials-fields-and-galois]
 status: in-progress
 planned_units:
-  - 일반화된 고유공간
   - 조르당 표준형
   - 조르당 분해와 응용
 ---
