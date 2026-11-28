@@ -11,13 +11,13 @@ requires: [function, inverse-function, set-operations, vector-space, subspace, s
 proof: full
 sources:
   - ref: treil-linear-algebra-done-wrong
-    loc: "9장 3.1 Invariant subspaces 의 Lemma 3.1 과 그 뒤 문단, p.259"
+    loc: "9장 3.1 Invariant subspaces 의 Lemma 3.1 과 그 뒤 문단, p.259; 4장 2.7.3 A non-diagonalizable matrix, p.113"
     checked: original
-    note: "출처 9장 3.1(p.259)은 Lemma 3.1 p(A|_E) = p(A)|_E 를 진술하고, E_1, …, E_r 이 A-불변 부분공간들의 기저(basis of subspaces)이면 제한 A_k = A|_{E_k} 들은 서로 섞이지 않으므로 A 의 작용을 A_k 들로 나눠 분석할 수 있다고 적는다. (3)은 그 생각을 대각화 가능이라는 성질에 대해 진술하고 증명한 것이다. 증명은 최소다항식에 의한 판정(diagonalizable-iff-minimal-polynomial-has-distinct-roots)과 Lemma 3.1 에 해당하는 polynomial-on-eigenvectors-and-invariant-subspaces 의 (3)의 (ii)로 이 사이트가 썼다. 출처는 스칼라를 실수 또는 복소수로 두고, 이 항목은 실수만 쓴다."
+    note: "출처 9장 3.1(p.259)은 Lemma 3.1 p(A|_E) = p(A)|_E 를 진술하고, E_1, …, E_r 이 A-불변 부분공간들의 기저(basis of subspaces)이면 제한 A_k = A|_{E_k} 들은 서로 섞이지 않으므로 A 의 작용을 A_k 들로 나눠 분석할 수 있다고 적는다. (3)은 그 생각을 대각화 가능이라는 성질에 대해 진술하고 증명한 것이다. 증명은 최소다항식에 의한 판정(diagonalizable-iff-minimal-polynomial-has-distinct-roots)과 Lemma 3.1 에 해당하는 polynomial-on-eigenvectors-and-invariant-subspaces 의 (3)의 (ii)로 이 사이트가 썼다. 반례 '불변 직선 하나에서만 대각화 가능한 예'의 N 은 출처 4장 2.7.3(p.113)의 대각화할 수 없는 행렬과 같고, 출처도 그 고유공간이 (1, 0)^T 로 생성된다고 적는다. 출처는 스칼라를 실수 또는 복소수로 두고, 이 항목은 실수만 쓴다."
   - ref: hefferon-linear-algebra
-    loc: "5장 Similarity, IV.2 Jordan Canonical Form 의 연습문제, src/jc/jc4.tex:4565–4598"
+    loc: "5장 Similarity, IV.2 Jordan Canonical Form 의 연습문제, src/jc/jc4.tex:4568–4599"
     checked: original
-    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. IV.2 의 연습문제(jc4.tex:4565–4598)는 t-불변성이 교집합, 합집합, 여집합, 부분공간의 합에서 보존되는지 묻고, 풀이는 두 t-불변 부분공간의 교집합과 합은 t-불변이라고 답한다. (2)의 E ∩ Ker(T − μ_j i_V) 는 두 T-불변 부분공간의 교집합이고, (2)는 그런 교집합들의 합이 E 라는 것을 진술한다."
+    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. IV.2 의 연습문제(jc4.tex:4568–4599)는 t-불변성이 교집합, 합집합, 여집합, 부분공간의 합에서 보존되는지 묻고, 풀이는 두 t-불변 부분공간의 교집합과 합은 t-불변이라고 답한다. (2)의 E ∩ Ker(T − μ_j i_V) 는 두 T-불변 부분공간의 교집합이고, (2)는 그런 교집합들의 합이 E 라는 것을 진술한다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(베주로 나눈 두 조각이 각 핵에 드는지, 서로소 가정이 빠지면 거짓인 경우, E = {0} 의 경계). 독립 검토 없음."
 added: 2026-11-28

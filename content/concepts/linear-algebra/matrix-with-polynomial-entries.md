@@ -11,9 +11,9 @@ requires: [function, real-number-arithmetic, vector-space, vector-space-basic-pr
 proof: full
 sources:
   - ref: hefferon-linear-algebra
-    loc: "5장 Similarity, IV Jordan Form, IV.1 Polynomials of Maps and Matrices, Lemma le:MatSatItsCharPoly 앞의 문단과 증명, src/jc/jc4.tex:366–380, 416–442"
+    loc: "5장 Similarity, IV Jordan Form, IV.1 Polynomials of Maps and Matrices, Lemma le:MatSatItsCharPoly 앞의 문단과 증명, src/jc/jc4.tex:366–387, 416–442"
     checked: original
-    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. 이 항목은 실수에서 진술한다. 출처(jc4.tex:366–380)는 'we can view a matrix of polynomials as a polynomial with matrix coefficients' 라고 적고 성분이 이차 이하의 다항식인 2 × 2 행렬 하나를 행렬 계수 셋의 합으로 쓴 예를 보인다. le:MatSatItsCharPoly 의 증명(jc4.tex:416–442)은 수반행렬을 C_{n−1}x^{n−1} + ⋯ + C_0 꼴로 다시 쓰고 두 변의 x^n, x^{n−1}, … 의 계수를 같다고 놓는다. 출처의 증명은 이렇게 다시 쓸 수 있다는 것과 계수를 같다고 놓을 수 있다는 것을 따로 증명하지 않고 쓴다. 이 항목은 출처의 '다항식 행렬'을 실수 x 마다 행렬이 정해진 함수로 두고, 행렬 계수의 존재와 유일성((1), (2)), 상수 행렬과 다항함수를 곱한 것((3)), 성분이 일차식인 행렬을 곱한 것의 행렬 계수((4))를 진술하고 증명했다. 예시 '성분이 이차 이하인 2 × 2 행렬의 행렬 계수'는 출처 jc4.tex:366–380 의 예와 같은 발상이다."
+    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. 이 항목은 실수에서 진술한다. 출처(jc4.tex:366–387)는 'we can view a matrix of polynomials as a polynomial with matrix coefficients' 라고 적고 성분이 이차 이하의 다항식인 2 × 2 행렬 하나를 행렬 계수 셋의 합으로 쓴 예를 보인다. le:MatSatItsCharPoly 의 증명(jc4.tex:416–442)은 수반행렬을 C_{n−1}x^{n−1} + ⋯ + C_0 꼴로 다시 쓰고 두 변의 x^n, x^{n−1}, … 의 계수를 같다고 놓는다. 출처의 증명은 이렇게 다시 쓸 수 있다는 것과 계수를 같다고 놓을 수 있다는 것을 따로 증명하지 않고 쓴다. 이 항목은 출처의 '다항식 행렬'을 실수 x 마다 행렬이 정해진 함수로 두고, 행렬 계수의 존재와 유일성((1), (2)), 상수 행렬과 다항함수를 곱한 것((3)), 성분이 일차식인 행렬을 곱한 것의 행렬 계수((4))를 진술하고 증명했다. 예시 '성분이 이차 이하인 2 × 2 행렬의 행렬 계수'는 출처 jc4.tex:366–387 의 예와 같은 발상이다."
   - ref: treil-linear-algebra-done-wrong
     loc: "3장 5절 Cofactor expansion 의 Example (Inverse of a polynomial matrix), p.94; 3장 6절 Minors and rank 의 Corollary 6.2, p.96"
     checked: original

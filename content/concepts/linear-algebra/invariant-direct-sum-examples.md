@@ -11,13 +11,13 @@ requires: [function, inverse-function, real-number-arithmetic, vector-space, sub
 proof: full
 sources:
   - ref: treil-linear-algebra-done-wrong
-    loc: "4장 2절 연습문제 2.11, p.115; 연습문제 2.13, pp.115–116"
+    loc: "4장 2절 연습문제 2.11, p.115; 연습문제 2.13, pp.115–116; 4장 2.7.3 A non-diagonalizable matrix, p.113"
     checked: original
-    note: "출처 4장 연습문제 2.13(pp.115–116)은 2 × 2 행렬의 공간에서 전치 T(A) = Aᵀ 의 고윳값과 고유벡터를 구하고 대각화할 수 있는지 묻는다. 전치는 두 번 하면 항등사상이므로, (1)의 제곱이 항등인 사상을 고윳값 1 과 −1 의 고유공간으로 나누는 것과 같은 발상이다. 연습문제 2.11(p.115)은 대각화할 수 없는 3 × 3 행렬의 예를 만들라 하는데, (3)의 B 가 그런 행렬의 하나이다. 출처는 스칼라를 실수 또는 복소수로 두고, 이 항목은 실수만 쓴다."
+    note: "출처 4장 연습문제 2.13(pp.115–116)은 2 × 2 행렬의 공간에서 전치 T(A) = Aᵀ 의 고윳값과 고유벡터를 구하고 대각화할 수 있는지 묻는다. 전치는 두 번 하면 항등사상이므로, (1)의 제곱이 항등인 사상을 고윳값 1 과 −1 의 고유공간으로 나누는 것과 같은 발상이다. 연습문제 2.11(p.115)은 대각화할 수 없는 3 × 3 행렬의 예를 만들라 하는데, (3)의 B 가 그런 행렬의 하나이다. (3)의 (iii)의 제한의 행렬 (1 1; 0 1) 은 출처 4장 2.7.3(p.113)의 대각화할 수 없는 행렬과 같다. 출처는 스칼라를 실수 또는 복소수로 두고, 이 항목은 실수만 쓴다."
   - ref: hefferon-linear-algebra
-    loc: "5장 Similarity, II.3 Eigenvalues and Eigenvectors 의 Example ex:EigenvaluesProjection, src/jc/jc2.tex:3315–3350; IV.1 Polynomials of Maps and Matrices 의 연습문제, src/jc/jc4.tex:1445–1481; IV.2 Jordan Canonical Form 의 연습문제, src/jc/jc4.tex:4623–4651"
+    loc: "5장 Similarity, II.3 Eigenvalues and Eigenvectors 의 Example ex:EigenvaluesProjection, src/jc/jc2.tex:3315–3352; IV.1 Polynomials of Maps and Matrices 의 연습문제, src/jc/jc4.tex:1444–1480; IV.2 Jordan Canonical Form 의 연습문제, src/jc/jc4.tex:4623–4649"
     checked: original
-    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. ex:EigenvaluesProjection(jc2.tex:3315–3350)은 사영 (x, y, z) ↦ (x, y, 0) 의 고윳값 1, 0 과 고유공간을 구한다. (2)는 PP = P 인 행렬 일반에서 Ker P 와 Ker(P − I_n) 의 분해를 진술한 것이다. IV.1 의 연습문제(jc4.tex:1445–1481)는 t² = t 인 사영의 최소다항식을 묻고 풀이는 영사상과 항등사상이 아니면 x² − x 라고 답한다. (2)의 마지막 문장은 그 결론을 쓴다(minimal-polynomial-examples 의 (4)). IV.2 의 연습문제(jc4.tex:4623–4651)는 𝒫_n(ℝ) 의 짝다항식과 홀다항식의 부분공간이 서로 보완하는지 묻고, 풀이는 모든 다항식이 짝수 차 항과 홀수 차 항의 합으로 하나씩 쓰인다고 답한다. 다항식 p(x) 를 p(−x) 로 보내는 사상은 제곱이 항등사상이므로, (1)의 분해와 같은 발상이다."
+    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. ex:EigenvaluesProjection(jc2.tex:3315–3352)은 사영 (x, y, z) ↦ (x, y, 0) 의 고윳값 1, 0 과 고유공간을 구한다. (2)는 PP = P 인 행렬 일반에서 Ker P 와 Ker(P − I_n) 의 분해를 진술한 것이다. IV.1 의 연습문제(jc4.tex:1444–1480)는 t² = t 인 사영의 최소다항식을 묻고 풀이는 영사상과 항등사상이 아니면 x² − x 라고 답한다. (2)의 마지막 문장은 그 결론을 쓴다(minimal-polynomial-examples 의 (4)). IV.2 의 연습문제(jc4.tex:4623–4649)는 𝒫_n(ℝ) 의 짝다항식과 홀다항식의 부분공간이 서로 보완하는지 묻고, 풀이는 모든 다항식이 짝수 차 항과 홀수 차 항의 합으로 하나씩 쓰인다고 답한다. 다항식 p(x) 를 p(−x) 로 보내는 사상은 제곱이 항등사상이므로, (1)의 분해와 같은 발상이다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(베주로 나눈 두 조각이 각 핵에 드는지, 서로소 가정이 빠지면 거짓인 경우, E = {0} 의 경계). 독립 검토 없음."
 added: 2026-11-28

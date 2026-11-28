@@ -11,13 +11,13 @@ requires: [function, real-number-arithmetic, vector-space, vector-space-basic-pr
 proof: full
 sources:
   - ref: hefferon-linear-algebra
-    loc: "5장 Similarity, IV Jordan Form, IV.1 Polynomials of Maps and Matrices, Lemma le:MatSatItsCharPoly 의 증명, src/jc/jc4.tex:394–442"
+    loc: "5장 Similarity, IV Jordan Form, IV.1 Polynomials of Maps and Matrices, Lemma le:MatSatItsCharPoly 의 증명, src/jc/jc4.tex:394–463"
     checked: original
-    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. 이 항목은 실수에서 진술한다. 출처의 증명(jc4.tex:394–442)은 C = T − xI 로 두고 수반행렬과의 곱 adj(C)C = c(x)·I 를 쓴다(jc4.tex:406–413). 출처는 수반행렬을 'adjoint' 라 부른다(jc4.tex:407). 이 사이트의 '수반행렬'(adjugate)이고, 강의 '선형대수 3'의 수반사상과 다른 것이다. 출처는 'the entries of adj(C) are polynomials, each of degree at most n − 1 since the minors of a matrix drop a row and column' 한 문장(jc4.tex:418–420)으로 성분의 차수를 정하고, 행렬 계수로 다시 쓴 뒤 x^n, …, x^0 의 계수를 같다고 놓아 c_nI = −C_{n−1}, c_kI = −C_{k−1} + C_kT (1 ≤ k ≤ n − 1), c_0I = C_0T 를 얻는다(jc4.tex:430–442). 이 항목의 (3)의 (i)의 첫째 등식은 그 등식들과 같다(출처의 C_i 가 이 항목의 B_i 이다). 이 항목은 성분의 차수를 소행렬의 합과 성분이 일차식인 행렬의 행렬식으로 증명하고((1)), 계수 비교를 행렬 계수의 유일성으로 정당화하며, A 를 왼쪽에 곱한 등식과 A 와 B_i 가 교환된다는 것((3)의 (i)의 둘째 등식과 (ii)), B_0 = adj A 와 B_{n−1} = (−1)^{n−1}I_n 을 덧붙였다. 출처의 증명(jc4.tex:394–462)은 n = 1 을 따로 말하지 않는다."
+    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. 이 항목은 실수에서 진술한다. 출처의 증명(jc4.tex:394–463)은 C = T − xI 로 두고 수반행렬과의 곱 adj(C)C = c(x)·I 를 쓴다(jc4.tex:406–413). 출처는 수반행렬을 'adjoint' 라 부른다(jc4.tex:407). 이 사이트의 '수반행렬'(adjugate)이고, 강의 '선형대수 3'의 수반사상과 다른 것이다. 출처는 'the entries of adj(C) are polynomials, each of degree at most n − 1 since the minors of a matrix drop a row and column' 한 문장(jc4.tex:418–420)으로 성분의 차수를 정하고, 행렬 계수로 다시 쓴 뒤 x^n, …, x^0 의 계수를 같다고 놓아 c_nI = −C_{n−1}, c_kI = −C_{k−1} + C_kT (1 ≤ k ≤ n − 1), c_0I = C_0T 를 얻는다(jc4.tex:430–442). 이 항목의 (3)의 (i)의 첫째 등식은 그 등식들과 같다(출처의 C_i 가 이 항목의 B_i 이다). 이 항목은 성분의 차수를 소행렬의 합과 성분이 일차식인 행렬의 행렬식으로 증명하고((1)), 계수 비교를 행렬 계수의 유일성으로 정당화하며, A 를 왼쪽에 곱한 등식과 A 와 B_i 가 교환된다는 것((3)의 (i)의 둘째 등식과 (ii)), B_0 = adj A 와 B_{n−1} = (−1)^{n−1}I_n 을 덧붙였다. 출처의 증명(jc4.tex:394–463)은 n = 1 을 따로 말하지 않는다."
   - ref: treil-linear-algebra-done-wrong
-    loc: "3장 5절 Cofactor expansion 의 Example (Inverse of a polynomial matrix), p.94"
+    loc: "3장 5절 Cofactor expansion 의 Example (Inverse of a polynomial matrix), p.94; 3장 5.2 Some applications of the cofactor formula for the inverse 의 Example (Inverting 2 × 2 matrices), pp.93–94"
     checked: original
-    note: "출처 3장 5절(p.94)의 예는 성분이 변수 x 의 다항식인 행렬 A(x) 를 polynomial matrix 라 부르고, 여인수 공식에서 det A(x) 와 여인수가 다항식이라는 것을 써 역행렬의 성분이 유리식이라고 적는다. 성분이 다항함수인 행렬의 여인수가 다항함수라는 것을 쓰는 점에서 이 항목의 (1)과 같은 발상이다."
+    note: "출처 3장 5절(p.94)의 예는 성분이 변수 x 의 다항식인 행렬 A(x) 를 polynomial matrix 라 부르고, 여인수 공식에서 det A(x) 와 여인수가 다항식이라는 것을 써 역행렬의 성분이 유리식이라고 적는다. 성분이 다항함수인 행렬의 여인수가 다항함수라는 것을 쓰는 점에서 이 항목의 (1)과 같은 발상이다. 예시 '2 × 2 행렬의 행렬 계수'의 B_0 = adj A 는 출처 3장 5.2 의 Example (Inverting 2 × 2 matrices)(pp.93–94)가 2 × 2 행렬의 여인수행렬을 전치해 역행렬 공식 A^{−1} = (1/det A)(행이 (d, −b), (−c, a) 인 행렬)로 적는 것과 같은 행렬이다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(케일리–해밀턴의 계수 비교 c_i I = AB_i − B_{i−1} 와 망원 합 통독, n = 1 과 dim V = 0 의 경계). 독립 검토 없음."
 added: 2026-11-28
