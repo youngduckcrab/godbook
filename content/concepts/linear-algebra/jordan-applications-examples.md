@@ -11,9 +11,9 @@ requires: [prime-number, well-ordering-principle, real-number-arithmetic, order-
 proof: full
 sources:
   - ref: treil-linear-algebra-done-wrong
-    loc: "9장 3절 Generalized eigenspaces 의 3.4 An important application, Corollary 3.9 뒤의 문단, p.265; 4장 2절 Diagonalization 의 2.2 Some motivations: functions of operators, p.107"
+    loc: "9장 3절 Generalized eigenspaces 의 3.4 An important application, Corollary 3.9 뒤의 문단, p.265; 4장 2절 Diagonalization 의 2.2 Some motivations: functions of operators, p.107; 4장 연습문제 2.3, p.114; 9장 2절 2.2 Spectral Mapping Theorem 의 Theorem 2.1, p.257; 6장 1절 Upper triangular (Schur) representation of an operator 의 둘째 Remark, p.164"
     checked: original
-    note: "출처 9장 p.265 는 Corollary 3.9 의 분해 A = D + N 으로 연산자의 함수를 계산할 수 있다고 적고, DN = ND 이므로 테일러 공식에 D 와 N 을 넣을 수 있으며 N 이 멱영이어서 처음 m 개의 항만 남는다고 적는다. 출처 4장 2.2절(p.107)은 기저 B 에서 행렬이 대각행렬인 연산자의 N제곱의 행렬이 diag{λ₁^N, …, λ_n^N} 이라고 적는다. (1)의 (iii)은 같은 목적으로 거듭제곱을 계산하되, 교환하는 두 사상의 이항 전개 대신 A = QMQ⁻¹ 과 powers-of-jordan-blocks 의 조르당 블록의 거듭제곱으로 계산한 것이다. 출처의 계산은 특정한 행렬에서 하지 않는다."
+    note: "출처 9장 p.265 는 Corollary 3.9 의 분해 A = D + N 으로 연산자의 함수를 계산할 수 있다고 적고, DN = ND 이므로 테일러 공식에 D 와 N 을 넣을 수 있으며 N 이 멱영이어서 처음 m 개의 항만 남는다고 적는다. 출처 4장 2.2절(p.107)은 기저 B 에서 행렬이 대각행렬인 연산자의 N제곱의 행렬이 diag{λ₁^N, …, λ_n^N} 이라고 적는다. (1)의 (iii)은 같은 목적으로 거듭제곱을 계산하되, 교환하는 두 사상의 이항 전개 대신 A = QMQ⁻¹ 과 powers-of-jordan-blocks 의 조르당 블록의 거듭제곱으로 계산한 것이다. 출처 4장 연습문제 2.3(p.114)은 대각화로 2 × 2 행렬의 A^{2004} 를 구하라고 하고, (1)의 (iii)은 닮음으로 거듭제곱을 옮긴다는 발상이 같으며 대각행렬 대신 조르당 행렬을 쓴다. 출처 9장 Theorem 2.1(스펙트럼 사상 정리, p.257)은 μ 가 p(A) 의 고윳값인 것은 정확히 A 의 어떤 고윳값 λ 에서 μ = p(λ) 일 때라고 진술한다. (2)의 결론 중 A 의 모든 고윳값 λ 에서 λ^k = 1 이라는 것과 확인 질문 '(2)에서 k = 2 이면 A 의 고윳값은 무엇일 수 있는가?'는 그 정리를 p(z) = z^k, p(A) = I_n 에 쓴 것과 같은 결론이다. 반례 '세제곱이 단위행렬이지만 대각화 가능이 아닌 2 × 2 행렬의 예'는 출처 6장 1절 둘째 Remark(p.164)가 α ≠ kπ 인 회전행렬은 고윳값이 복소수여서 실수 위삼각행렬과 닮지 않는다고 적는 것과 같은 발상(특성다항식에 실근이 없다)이다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(응용 예의 조르당 꼴과 B³ = I 재계산, 경계 N = o·D = o, 정규직교 삼각화의 이름을 출처의 용어와 구별). 독립 검토 없음."
 added: 2026-11-28
