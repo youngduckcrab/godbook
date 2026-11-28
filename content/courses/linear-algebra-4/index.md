@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, polynomials-fields-and-galois]
 status: in-progress
 planned_units:
-  - 케일리–해밀턴 정리
   - 최소다항식
   - 불변 부분공간과 직합 분해
   - 일반화된 고유공간
