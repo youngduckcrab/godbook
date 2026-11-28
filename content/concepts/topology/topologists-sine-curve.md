@@ -20,7 +20,7 @@ sources:
   - ref: beck-first-course-complex-analysis
     loc: "Elementary Topology of the Plane 절, Theorem connbysegments 뒤의 문단 (source/sec_topologyintro.ptx:409–420)"
     checked: original
-    note: "출처는 위상수학자의 사인곡선을 연결이지만 그 안의 경로로 이을 수 없는 점이 있는 ℂ 의 부분집합으로 언급하고(415–419), 정의와 증명은 적지 않는다."
+    note: "출처는 위상수학자의 사인곡선을 연결이지만 그 안의 경로로 이을 수 없는 점이 있는 ℂ 의 부분집합으로 언급하고(416–420), 정의와 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(사인곡선이 경로연결이 아니라는 증명 통독 — 선분을 마지막으로 떠나는 시각과 ε = 1/2, 경로 성분의 열림·닫힘). 독립 검토 없음."
 added: 2026-11-28

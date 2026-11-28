@@ -11,9 +11,9 @@ requires: [set, subset, function, image-and-preimage, real-number-arithmetic, or
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "Paths and path-connectedness 절의 두 예 (content/connectedness.tex:163–178); 연습문제 2.4 (content/exercises.tex:82)"
+    loc: "Connectedness 절의 예 intervals-are-connected (content/connectedness.tex:40–47)와 Corollary(Intermediate value theorem)와 증명 (92–97); Paths and path-connectedness 절의 두 예 (163–178); 연습문제 2.4 (content/exercises.tex:82)"
     checked: original
-    note: "(3)의 연속 경로 x + t(y − x) 는 출처의 예(163–169)가 ℝⁿ 의 두 점 사이에 쓰는 직선 경로 γ(t) = (1 − t)x + ty 의 n = 1 인 경우와 같은 함수이고, (1)의 (c)에서 (a)로 가는 증명은 출처의 볼록집합의 예(170–178: 직선 경로의 상이 A 에 들면 A 는 경로연결이고 따라서 연결)와 같은 발상이다. 출처는 ℝ 의 부분집합에 대해 '볼록'과 '사이의 점'이 같다는 것을 적지 않으며, 이 항목은 '볼록'이라는 말을 쓰지 않는다. (2)의 '연결 부분집합은 구간'은 출처 연습문제 2.4(exercises.tex:82: ℝ 의 연결 부분집합은 정확히 구간임을 보이라)이고, 이 항목은 그것을 위상수학 입문의 connected-subsets-of-reals 로 인용한다."
+    note: "(3)의 연속 경로 x + t(y − x) 는 출처의 예(163–169)가 ℝⁿ 의 두 점 사이에 쓰는 직선 경로 γ(t) = (1 − t)x + ty 의 n = 1 인 경우와 같은 함수이고, (1)의 (c)에서 (a)로 가는 증명은 출처의 볼록집합의 예(170–178: 직선 경로의 상이 A 에 들면 A 는 경로연결이고 따라서 연결)와 같은 발상이다. 출처는 ℝ 의 부분집합에 대해 '볼록'과 '사이의 점'이 같다는 것을 적지 않으며, 이 항목은 '볼록'이라는 말을 쓰지 않는다. (2)의 '연결 부분집합은 구간'은 출처 연습문제 2.4(exercises.tex:82: ℝ 의 연결 부분집합은 정확히 구간임을 보이라)이고, 이 항목은 그것을 위상수학 입문의 connected-subsets-of-reals 로 인용한다. 그 거꾸로인 '구간은 연결'은 출처의 예 intervals-are-connected(40–47)이다. (4)는 출처 Corollary(Intermediate value theorem, 92–97: 연결공간 X 위의 연속함수 f : X → ℝ 와 f(x) < r < f(y) 인 r 에 대하여 f(z) = r 인 z 가 있다)를 X = [0, 1] 에 쓴 것과 같은 결론이다."
   - ref: lebl-basic-analysis-2
     loc: "8.1.4절 Convexity 의 첫 문단 (p.16)"
     checked: original

@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "정의는 출처 Definition 04MC(연결 성분이 모두 한 점 집합)와 같다. 출처는 연결공간이 공집합이 아니기를 요구하지만, 연결 성분은 출처의 뜻으로도 이 사이트의 뜻으로도 같은 집합이므로(이 사이트의 connected-component (6)과 그 메모) 정의가 달라지지 않는다. (3)의 이산공간과 (5)의 ℚ 가 이산공간이 아닌 완전 비연결 공간이라는 것은 출처의 뒤 문단(791–794)이 증명 없이 적는 것이다."
   - ref: fuglede-basic-topology
-    loc: "연습문제 2.12 (content/exercises.tex:90); Definitions and first examples 절의 예 two-point-topologies (content/topological-spaces.tex:18–28)"
+    loc: "연습문제 2.12 (content/exercises.tex:90); Definitions and first examples 절의 예 two-point-topologies (content/topological-spaces.tex:18–28); Proofs of lifting lemmas 절, Lemma homotopy-lifting-lemma 의 증명 (content/homotopy.tex:479)"
     checked: original
-    note: "출처 연습문제 2.12 는 '공집합이 아닌 연결 부분공간이 한 점 집합뿐인 공간'을 totally disconnected 라 부르고, 이산위상이면 그렇다는 것을 보이게 하고 그 역을 묻는다. 출처의 이 정의는 이 항목의 (1)의 (b)와 같다. 이 항목의 (3)이 출처의 첫 물음이고, (5)의 ℚ 가 역이 성립하지 않는 예이다. 예시 '두 점 위의 연결인 위상'의 위상 {∅, {a}, X} 는 출처의 예 two-point-topologies(topological-spaces.tex:18–28)의 𝒯₂ 이다."
+    note: "출처 연습문제 2.12 는 '공집합이 아닌 연결 부분공간이 한 점 집합뿐인 공간'을 totally disconnected 라 부르고, 이산위상이면 그렇다는 것을 보이게 하고 그 역을 묻는다. 출처의 이 정의는 이 항목의 (1)의 (b)와 같다. 이 항목의 (3)이 출처의 첫 물음이고, (5)의 ℚ 가 역이 성립하지 않는 예이다. 예시 '두 점 위의 연결인 위상'의 위상 {∅, {a}, X} 는 출처의 예 two-point-topologies(topological-spaces.tex:18–28)의 𝒯₂ 이다. 출처는 올림 보조정리의 증명(homotopy.tex:479)에서 이산공간인 올의 연결 성분이 한 점이라고 증명 없이 쓰고, 이것은 (3)과 같은 내용이다."
   - ref: lebl-basic-analysis
     loc: "7.2.4절 연습문제 7.2.5 (p.272)"
     checked: original

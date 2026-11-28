@@ -11,17 +11,17 @@ requires: [set, subset, set-operations, real-number-arithmetic, real-order-axiom
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "Connectedness 절: 예 (content/connectedness.tex:13–15), 예 (29–35), 예 discrete-connectedness (36–39), Proposition 과 증명 (134–139); Connected components and path-connected components 절: 첫 문단 (205), 예 (235–241)"
+    loc: "Connectedness 절: 예 (content/connectedness.tex:13–15), 예 (29–35), 예 discrete-connectedness (36–39), Proposition 과 증명 (134–139); Connected components and path-connected components 절: 첫 문단 (205), 예 (235–241); Basis for a topology 절의 예 lower-limit-topology (content/topological-spaces.tex:165–172); Proofs of lifting lemmas 절, Lemma homotopy-lifting-lemma 의 증명 (content/homotopy.tex:479)"
     checked: original
-    note: "(5)의 ℚ 는 출처의 예(235–241: ℚ 의 연결 성분은 한 점 집합이고, 두 점 x < y 를 가진 부분집합은 그 사이의 무리수 r 로 갈린다. ℚ 의 위상이 이산위상이 아니므로 성분 {x} 는 열려 있지 않다)와 같은 대상을 같은 방법으로 보인 것이다. 출처는 '성분 {x} 는 어느 x 에서도 열려 있지 않다'의 근거로 ℚ 의 위상이 이산위상이 아니라는 것만 들고, 이 항목은 모든 유리수 x 에서 {x} 가 열려 있지 않음을 유리수의 조밀성으로 보인다. (3)은 출처의 예(13–15: (−2, −1) ∪ (1, 2) 는 분리를 갖는다)와 연결 성분 절 첫 문단(205: 그 집합에는 연결인 (−2, −1) 과 (1, 2) 가 있다)과 같은 발상이고, 출처 Proposition(134–139)의 증명은 ℝ 에서 한 점 f(p) 를 뺀 ℝ − {f(p)} 가 연결이 아니라는 것을 쓴다. (1)의 이산위상은 출처의 예 discrete-connectedness(36–39)와 같은 대상이다. 출처 38줄의 'more than two points' 는 위상수학 입문의 connected-space 메모에 적힌 대로 서로 다른 두 점이 있으면 성립하는 논증이다. 예시 '두 열린구간의 합집합'의 집합은 출처 예(13–15)의 (−2, −1) ∪ (1, 2) 와 같은 꼴이다."
+    note: "(5)의 ℚ 는 출처의 예(235–241: ℚ 의 연결 성분은 한 점 집합이고, 두 점 x < y 를 가진 부분집합은 그 사이의 무리수 r 로 갈린다. ℚ 의 위상이 이산위상이 아니므로 성분 {x} 는 열려 있지 않다)와 같은 대상을 같은 방법으로 보인 것이다. 출처는 '성분 {x} 는 어느 x 에서도 열려 있지 않다'의 근거로 ℚ 의 위상이 이산위상이 아니라는 것만 들고, 이 항목은 모든 유리수 x 에서 {x} 가 열려 있지 않음을 유리수의 조밀성으로 보인다. (3)은 출처의 예(13–15: (−2, −1) ∪ (1, 2) 는 분리를 갖는다)와 연결 성분 절 첫 문단(205: 그 집합에는 연결인 (−2, −1) 과 (1, 2) 가 있다)과 같은 발상이고, 출처 Proposition(134–139)의 증명은 ℝ 에서 한 점 f(p) 를 뺀 ℝ − {f(p)} 가 연결이 아니라는 것을 쓴다. (1)의 이산위상은 출처의 예 discrete-connectedness(36–39)와 같은 대상이다. 출처 38줄의 'more than two points' 는 위상수학 입문의 connected-space 메모에 적힌 대로 서로 다른 두 점이 있으면 성립하는 논증이다. 예시 '두 열린구간의 합집합'의 집합은 출처 예(13–15)의 (−2, −1) ∪ (1, 2) 와 같은 꼴이다. 출처의 예(29–35: 무리수 a 를 하나 잡아 ℚ 를 a 보다 작은 쪽과 큰 쪽으로 가르므로 ℚ 는 연결이 아니다)는 (5)의 증명이 두 유리수 사이의 무리수로 가르는 단계와 같은 발상이다. (6)의 ℝ_l 은 출처의 예 lower-limit-topology(topological-spaces.tex:165–172)가 정의하는 위상과 같다. 출처는 올림 보조정리의 증명(homotopy.tex:479)에서 이산공간인 올의 연결 성분이 한 점이라는 것을 증명 없이 쓰고, (1)이 그 사실이다."
   - ref: stacks-project-topology
     loc: "Connected components 절: Definition 04MC 뒤 문단 (topology.tex:791–794)"
     checked: original
     note: "출처는 이산공간의 연결 성분이 모두 한 점 집합이라는 것('A discrete space is totally disconnected')과, ℚ ⊂ ℝ 의 연결 성분이 모두 한 점 집합이지만 ℚ 가 이산공간이 아니라는 것을 증명 없이 적는다. (1)과 (5)의 ℚ 가 같은 대상이다."
   - ref: lebl-basic-analysis
-    loc: "7.2.4절 연습문제 7.2.4, 7.2.5 (p.272)"
+    loc: "7.2.2절 Example 7.2.15 (p.268), Example 7.2.17 (p.269); 7.2.4절 연습문제 7.2.4, 7.2.5 (p.272)"
     checked: original
-    note: "연습문제 7.2.5(ℚ 의 서로 다른 두 점 x, y 마다 x ∈ U, y ∈ V 이고 ℚ 를 서로소로 덮는 열린집합 U, V 가 있음을 보이라. 출처는 이것을 totally separated 라 부른다)는 (5)의 ℚ 와 같은 대상이고, (5)의 증명의 무리수로 가르는 단계와 같은 발상이다. 연습문제 7.2.4(이산 거리를 준 공집합이 아닌 거리공간이 연결인 것은 원소가 하나일 때)는 (1)과 같은 대상이다."
+    note: "연습문제 7.2.5(ℚ 의 서로 다른 두 점 x, y 마다 x ∈ U, y ∈ V 이고 ℚ 를 서로소로 덮는 열린집합 U, V 가 있음을 보이라. 출처는 이것을 totally separated 라 부른다)는 (5)의 ℚ 와 같은 대상이고, (5)의 증명의 무리수로 가르는 단계와 같은 발상이다. 연습문제 7.2.4(이산 거리를 준 공집합이 아닌 거리공간이 연결인 것은 원소가 하나일 때)는 (1)과 같은 대상이다. Example 7.2.15(p.268: S ⊂ ℝ 의 두 점 x < y 사이에 S 에 들지 않는 z 가 있으면 (−∞, z) ∩ S 와 (z, ∞) ∩ S 로 갈려 S 는 연결이 아니다)는 (3)에서 빠진 점 p 의 왼쪽 L 과 오른쪽 R 로 가르는 것과 같은 발상이다. Example 7.2.17(p.269: 이산 거리를 준 두 점 공간 {a, b} 에서 공 B(a, 2) = {a, b} 는 연결이 아니다)은 (1)의 이산위상과 같은 대상이다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(공집합인 공간과 Stacks 의 약속 차이, ℝ 의 열린집합의 성분의 꼴, 성분을 점마다 고르지 않는 정의). 독립 검토 없음."
 added: 2026-11-28

@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "경로연결의 정의는 출처 Definition(connectedness.tex:152–154: 모든 두 점 x, y 에 x 에서 y 로 가는 path 가 있으면 path-connected)과 같다. 출처는 공간에 대해 정의하고 부분집합에는 부분공간 위상(subspace)으로 쓴다. 출처의 경로 절(149–200)은 공집합을 따로 말하지 않는다. 이 정의에서는 따질 두 점이 없어 공집합이 경로연결이고, 이것은 위상수학 입문의 connected-space 가 공집합을 연결공간으로 보는 것과 맞는다. (3)은 출처 Proposition path-connected-implies-connected(156–162)이고 증명도 같은 길이다. 출처는 분리 X = U ∪ V 가 있으면 경로의 상이 연결이어서 U 나 V 의 한쪽에 들어가므로 U 의 점에서 V 의 점으로 가는 경로가 없다고 적는다(161). 이 항목은 연속 경로의 상이 연결이라는 것을 continuous-path 의 (6)으로 인용한다. (1)의 '상이 A 에 드는 바깥 공간의 연속 경로로 판정'과 (2)의 '한 점에서 모든 점으로'는 출처가 볼록집합의 예(170–178)에서 경로의 상이 A 에 든다는 것으로 경로연결을 보이는 방식과 같은 판정을 쓴다. (4)의 (ii) 밀착위상에 관해서는 출처가 밀착위상을 trivial topology 로 정의한다(topological-spaces.tex:30–34). 예시 '한 점만 열린 두 점 공간'의 위상은 출처의 예 two-point-topologies(topological-spaces.tex:18–28)의 𝒯₂ = {∅, {a}, X} 와 같다. 확인 질문 '$X = \\{a, b, c\\}$(세 점은 서로 다르다)에 위상 $\\{\\emptyset, \\{a, b\\}, \\{c\\}, X\\}$를 주면 $X$는 경로연결인가? 부분집합 $\\{a, b\\}$는 경로연결인가?'는 출처 연습문제 2.2(exercises.tex:76: X = {a, b, c} 에 위상 {∅, {a, b}, {c}, X} 를 주면 연결인가, 경로연결인가)와 같은 공간, 같은 물음이다."
   - ref: lebl-basic-analysis-2
-    loc: "9.3절 Path independence 의 경로연결의 정의와 각주 (p.83), 연습문제 9.3.8 (b), 9.3.9 (p.89)"
+    loc: "9.3절 Path independence 의 경로연결의 정의와 각주 (p.83), 연습문제 9.3.4, 9.3.8 (b), 9.3.9 (p.89)"
     checked: original
-    note: "이 출처는 ℝⁿ 의 열린집합 U 에 대해서만, 두 점 사이에 조각마다 매끄러운 경로가 있을 때 path connected 라 정의하고(p.83), 각주에서 보통은 연속인 경로로 정의하며 열린집합에서는 두 정의가 같다고 적고 이것을 연습문제 9.3.9(p.89)로 둔다. 이 항목은 모든 위상공간에 연속 경로로 정의한다. 연습문제 9.3.8 (b)(p.89: 열린 경로연결 집합은 연결임을 보이라)는 (3)을 ℝⁿ 의 열린집합에 쓴 것과 같은 물음이다."
+    note: "이 출처는 ℝⁿ 의 열린집합 U 에 대해서만, 두 점 사이에 조각마다 매끄러운 경로가 있을 때 path connected 라 정의하고(p.83), 각주에서 보통은 연속인 경로로 정의하며 열린집합에서는 두 정의가 같다고 적고 이것을 연습문제 9.3.9(p.89)로 둔다. 이 항목은 모든 위상공간에 연속 경로로 정의한다. 연습문제 9.3.8 (b)(p.89: 열린 경로연결 집합은 연결임을 보이라)는 (3)을 ℝⁿ 의 열린집합에 쓴 것과 같은 물음이다. 연습문제 9.3.4(p.89: ℝⁿ 의 별 모양 영역, 곧 한 점 p 에서 모든 점으로 가는 선분이 안에 드는 열린집합은 path connected 임을 보이라)는 (2)의 '한 점에서 모든 점으로'와 같은 발상이다."
   - ref: beck-first-course-complex-analysis
     loc: "Elementary Topology of the Plane 절의 Theorem connbysegments, source/sec_topologyintro.ptx:365–376"
     checked: original
