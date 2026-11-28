@@ -8,8 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, complex-numbers, abstract-algebra]
 status: in-progress
 planned_units:
-  - 경로 성분과 국소 경로연결, 위상수학자의 사인곡선
-  - 몫위상과 몫사상
   - "몫공간의 예: 원과 원환면"
   - 몫공간과 연결성
 ---
