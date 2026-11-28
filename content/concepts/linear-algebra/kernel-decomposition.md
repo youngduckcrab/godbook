@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 9장 3.1(p.259)은 A-불변 부분공간은 p(A) 에도 불변이라고 적고, Lemma 3.1 p(A|_E) = p(A)|_E 의 증명을 'The proof is trivial' 로 둔다. (1)은 그것을 핵 Ker f(T) 에 쓴 것이다. 출처 Theorem 3.4(p.262)는 스펙트럼 σ(A) 의 점 λ_1, …, λ_r 의 일반화된 고유공간들이 부분공간의 기저(basis of subspaces)를 이룬다고 진술한다. 그 증명은 특성다항식 p 에서 p_k = p/(z − λ_k)^{m_k} 를 만들고, 스펙트럼 사상 정리로 B = q(A)(q = p_1 + ⋯ + p_r)가 가역임을 보인 뒤 P_k = B^{-1}p_k(A) 의 성질(Lemma 3.7, p.263)로 v = P_1v + ⋯ + P_rv 와 그 표현의 유일성을 얻는다. Lemma 3.7 의 a) P_1 + ⋯ + P_r = I 는 항등사상을 A 의 다항식이 들어간 조각들로 쪼개는 것으로, (2)의 (ii)에서 i_V = (af)(T) + (bg)(T) 로 쪼개는 것과 같은 발상이다. 이 항목은 스펙트럼 사상 정리 대신 베주 항등식(coprime-polynomials-and-bezout 의 (1))을 쓰고, 서로소인 다항식 일반에 대하여 진술한다. 출처 Lemma 3.6 의 (3.3)(A − λ_kI)^{m_k}|_{E_k} = 0 과 그 둘째 증명(p.262)이 쓰는 'p_k(A)|_{E_k} = p_k(A_k) 는 가역이다'는, f_j = (X − λ_j)^{m_j} 로 둘 때 (3)의 (ii)의 두 결론과 같은 꼴이다. 출처 4장 연습문제 2.14(p.116)는 두 부분공간이 일차독립인 것은 정확히 V_1 ∩ V_2 = {0} 일 때임을 보이라 하는데, (2)의 (i)의 둘째 문장은 그 사실(independent-subspaces 의 (4))을 쓴 것이다. 반례 '곱에 대입한 것이 영행렬이 아닌 예'의 J 는 출처 4장 1.4(p.102)가 실고윳값이 없는 선형변환의 예로 드는 회전 R_α 의 α = π/2 인 경우이다. 출처는 스칼라를 실수 또는 복소수로 두고, 이 항목은 실수만 쓴다."
   - ref: hefferon-linear-algebra
-    loc: "5장 Similarity, IV.2 Jordan Canonical Form 의 Lemma le:tInvIfftMinLambdaInv, src/jc/jc4.tex:2994–3022; IV.1 Polynomials of Maps and Matrices 의 연습문제, src/jc/jc4.tex:1548–1568"
+    loc: "5장 Similarity, IV.2 Jordan Canonical Form 의 Lemma le:tInvIfftMinLambdaInv, src/jc/jc4.tex:2994–3022; IV.1 Polynomials of Maps and Matrices 의 연습문제, src/jc/jc4.tex:1546–1568"
     checked: original
-    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. le:tInvIfftMinLambdaInv(jc4.tex:2994–3002)는 서로 다른 고윳값 λ_i, λ_j 에 대하여 일반화된 핵 N_∞(t − λ_i) 와 일반화된 상 R_∞(t − λ_i) 가 t − λ_j 에 불변이라고 진술한다. (1)은 그것을 핵 Ker f(T) 와 모든 h(T) 에 대해 진술한 것이고, 이 항목은 실수에서 진술한다. 반례 '서로소가 아닌 두 인수의 예'의 N 은 IV.1 의 연습문제(jc4.tex:1548–1568, 최소다항식의 차수가 n 이면 대각화 가능한지 묻는 것)의 풀이가 드는 행렬 N 과 같은 행렬이다."
+    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. le:tInvIfftMinLambdaInv(jc4.tex:2994–3003)는 서로 다른 고윳값 λ_i, λ_j 에 대하여 일반화된 핵 N_∞(t − λ_i) 와 일반화된 상 R_∞(t − λ_i) 가 t − λ_j 에 불변이라고 진술한다. (1)은 그것을 핵 Ker f(T) 와 모든 h(T) 에 대해 진술한 것이고, 이 항목은 실수에서 진술한다. 반례 '서로소가 아닌 두 인수의 예'의 N 은 IV.1 의 연습문제(jc4.tex:1546–1568, 최소다항식의 차수가 n 이면 대각화 가능한지 묻는 것)의 풀이가 드는 행렬 N 과 같은 행렬이다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(베주로 나눈 두 조각이 각 핵에 드는지, 서로소 가정이 빠지면 거짓인 경우, E = {0} 의 경계). 독립 검토 없음."
 added: 2026-11-28

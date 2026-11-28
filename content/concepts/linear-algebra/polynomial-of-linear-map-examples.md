@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, vector-space, vector-space-basic-properties, 
 proof: full
 sources:
   - ref: hefferon-linear-algebra
-    loc: "5장 Similarity, IV Jordan Form, IV.1 Polynomials of Maps and Matrices 의 Example ex:PolySendRotMatToZ, src/jc/jc4.tex:95–117; IV.1 연습문제, src/jc/jc4.tex:1133–1145, 1444–1480; III Nilpotence, III.1 Self-Composition 의 Example, src/jc/jc3.tex:96–115"
+    loc: "5장 Similarity, IV Jordan Form, IV.1 Polynomials of Maps and Matrices 의 Example ex:PolySendRotMatToZ, src/jc/jc4.tex:95–118; IV.1 연습문제, src/jc/jc4.tex:1133–1145, 1444–1480; III Nilpotence, III.1 Self-Composition 의 Example, src/jc/jc3.tex:96–115; IV.2 연습문제, src/jc/jc4.tex:4320–4379; II.2 Diagonalizability 의 연습문제 exer:DiagTheseA, src/jc/jc2.tex:1701–1843"
     checked: original
-    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. 이 항목은 실수 행렬만 다룬다. (1)의 J 와 X^2 + 1 은 출처 IV.1 의 ex:PolySendRotMatToZ(jc4.tex:95–117)가 평면의 π/3 회전 T 에서 T^2 − T + I = Z 를 확인하는 것과 같은 발상(회전에 실근이 없는 이차식을 대입하면 영행렬)이다. 이 사이트는 삼각함수를 쓰지 않고 J 를 행렬로 준다. (2)의 C − 2I_3 는 출처 III.1 의 Example(jc3.tex:96–115)이 ℂ^3 위의 shift 변환 (x, y, z) ↦ (0, x, y) 를 거듭 적용해 영사상이 되는 것과 같은 발상이고(출처는 1 을 대각선 아래에, 이 항목은 위에 둔다), C 는 IV.1 연습문제(jc4.tex:1133–1145)가 최소다항식을 묻는, 대각성분이 모두 λ 이고 대각선 옆이 1 인 꼴의 행렬의 3 × 3 판과 같은 꼴이다. (3)의 PP = P 인 행렬은 IV.1 연습문제(jc4.tex:1444–1480)가 사영이라 부르는 t^2 = t 인 변환과 같은 대상이고, 그 풀이는 t^2 − t 가 영사상이 되는 관계라고 적는다."
+    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. 이 항목은 실수 행렬만 다룬다. (1)의 J 와 X^2 + 1 은 출처 IV.1 의 ex:PolySendRotMatToZ(jc4.tex:95–118)가 평면의 π/3 회전 T 에서 T^2 − T + I = Z 를 확인하는 것과 같은 발상(회전에 실근이 없는 이차식을 대입하면 영행렬)이다. 이 사이트는 삼각함수를 쓰지 않고 J 를 행렬로 준다. (2)의 C − 2I_3 는 출처 III.1 의 Example(jc3.tex:96–115)이 ℂ^3 위의 shift 변환 (x, y, z) ↦ (0, x, y) 를 거듭 적용해 영사상이 되는 것과 같은 발상이고(출처는 1 을 대각선 아래에, 이 항목은 위에 둔다), C 는 IV.1 연습문제(jc4.tex:1133–1145)가 최소다항식을 묻는, 대각성분이 모두 λ 이고 대각선 옆이 1 인 꼴의 행렬의 3 × 3 판과 같은 꼴이다. (3)의 PP = P 인 행렬은 IV.1 연습문제(jc4.tex:1444–1480)가 사영이라 부르는 t^2 = t 인 변환과 같은 대상이고, 그 풀이는 t^2 − t 가 영사상이 되는 관계라고 적는다. (1)의 J 는 IV.2 의 연습문제(jc4.tex:4320–4379)가 조르당 꼴을 묻는 행렬과 같고, 그 풀이도 특성다항식을 x^2 + 1 로 계산한다(풀이는 복소근 ±i 로 대각화한다). (3)의 (iii)의 P 는 II.2 의 연습문제 exer:DiagTheseA(jc2.tex:1701–1843)가 대각화하게 하는 행렬과 같고, 그 풀이의 고윳값 0, 1 은 이 항목의 (3)의 (ii)와 같은 결론이다."
   - ref: treil-linear-algebra-done-wrong
-    loc: "9장 2.2 Spectral Mapping Theorem, Theorem 2.1 과 Remark, p.257; 5장 3절 연습문제 3.10, p.134; 5장 5절 연습문제 5.6, p.146; 4장 2절 연습문제 2.12, p.115"
+    loc: "9장 2.2 Spectral Mapping Theorem, Theorem 2.1 과 Remark, p.257; 5장 3절 연습문제 3.11, p.134; 5장 5절 연습문제 5.6, p.146; 4장 2절 연습문제 2.12, p.115; 4장 1.4 Complex vs real spaces, p.102; 4장 1절 연습문제 1.3, p.104"
     checked: original
-    note: "(1)의 (ii)는 출처 9장 Theorem 2.1(p.257)이 복소 스칼라에서 σ(p(A)) = p(σ(A)) 라고 진술하는 것이 실수 고윳값만 볼 때는 한쪽 포함만 남는다는 것을 J 와 X^2 로 보인 것이다. 출처 5장 연습문제 3.10(p.134)과 5.6(p.146)은 직교사영의 행렬 P 가 P^2 = P 를 만족한다는 것과 그 거꾸로를 다룬다((3)과 같은 대상의 한 경우). (2)의 C − 2I_3 는 출처 4장 연습문제 2.12(p.115)가 말하는 영이 아닌 멱영행렬의 한 예이다."
+    note: "(1)의 (ii)는 출처 9장 Theorem 2.1(p.257)이 복소 스칼라에서 σ(p(A)) = p(σ(A)) 라고 진술하는 것이 실수 고윳값만 볼 때는 한쪽 포함만 남는다는 것을 J 와 X^2 로 보인 것이다. 출처 5장 연습문제 3.11(p.134)과 5.6(p.146)은 직교사영의 행렬 P 가 P^2 = P 를 만족한다는 것과 그 거꾸로를 다룬다((3)과 같은 대상의 한 경우). (2)의 C − 2I_3 는 출처 4장 연습문제 2.12(p.115)가 말하는 영이 아닌 멱영행렬의 한 예이다. (1)의 J 는 출처 4장 1.4(p.102)가 실고윳값이 없는 예로 드는 회전 R_α 에서 α = π/2 인 것이고, 출처 4장 연습문제 1.3(p.104)은 회전행렬의 고윳값을 구하게 한다(고윳값이 실수가 아닐 수 있다고 적는다)."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(사영의 다항식 공식과 3 × 3 예의 거듭제곱, 실수에서 한쪽 포함만 성립하는 고윳값의 예). 독립 검토 없음."
 added: 2026-11-28

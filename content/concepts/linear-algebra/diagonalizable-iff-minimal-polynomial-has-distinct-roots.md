@@ -11,9 +11,9 @@ requires: [function, inverse-function, real-number-arithmetic, vector-space, sub
 proof: full
 sources:
   - ref: hefferon-linear-algebra
-    loc: "5장 Similarity, IV.2 Jordan Canonical Form 의 연습문제, src/jc/jc4.tex:4429–4439; IV.1 Polynomials of Maps and Matrices 의 연습문제, src/jc/jc4.tex:1374–1443, 1548–1568"
+    loc: "5장 Similarity, IV.2 Jordan Canonical Form 의 연습문제, src/jc/jc4.tex:4429–4439; IV.1 Polynomials of Maps and Matrices 의 연습문제, src/jc/jc4.tex:1373–1443, 1546–1568"
     checked: original
-    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. IV.2 의 연습문제(jc4.tex:4429–4430)는 행렬이 대각화 가능인 것은 정확히 그 최소다항식이 일차 인수만 가질 때임을 보이라 하고, 풀이(jc4.tex:4432–4438)는 조르당 꼴의 유일성으로 답하며 일차 인수가 한 번보다 많이 나오면 조르당 꼴에 1 이 생긴다고 적는다. (1)의 (i)과 (iii)의 동치는 이 연습문제를 실수 위에서 '서로 다른 일차식들의 곱'으로 진술한 것이고, 증명은 조르당 꼴을 쓰지 않고 이 사이트가 썼다. IV.1 의 연습문제(jc4.tex:1374–1443)는 대각행렬의 최소다항식을 묻고, 풀이는 대각성분의 일차식 x − t_{i,i} 를 중복 없이 곱한 것이라고 답한다. (2)의 (iii)은 그것을 대각화 가능한 사상 일반에 대해 진술한 것과 같은 결론이다. IV.1 의 연습문제(jc4.tex:1548–1568)는 최소다항식의 차수가 n 이면 대각화 가능하냐고 묻고, 풀이는 N = (0 1; 0 0) 으로 거짓임을 보인다. 확인 질문 '유한차원 V ≠ {0} 위의 선형사상 T 가 T ∘ T = o 이고 T ≠ o 이면 대각화 가능인가?'는 그 풀이와 같은 발상이다."
+    note: "Hefferon 의 5장은 스칼라를 복소수로 둔다. IV.2 의 연습문제(jc4.tex:4429–4430)는 행렬이 대각화 가능인 것은 정확히 그 최소다항식이 일차 인수만 가질 때임을 보이라 하고, 풀이(jc4.tex:4432–4438)는 조르당 꼴의 유일성으로 답하며 일차 인수가 한 번보다 많이 나오면 조르당 꼴에 1 이 생긴다고 적는다. (1)의 (i)과 (iii)의 동치는 이 연습문제를 실수 위에서 '서로 다른 일차식들의 곱'으로 진술한 것이고, 증명은 조르당 꼴을 쓰지 않고 이 사이트가 썼다. IV.1 의 연습문제(jc4.tex:1373–1443)는 대각행렬의 최소다항식을 묻고, 풀이는 대각성분의 일차식 x − t_{i,i} 를 중복 없이 곱한 것이라고 답한다. (2)의 (iii)은 그것을 대각화 가능한 사상 일반에 대해 진술한 것과 같은 결론이다. IV.1 의 연습문제(jc4.tex:1546–1568)는 최소다항식의 차수가 n 이면 대각화 가능하냐고 묻고, 풀이는 N = (0 1; 0 0) 으로 거짓임을 보인다. 확인 질문 '유한차원 V ≠ {0} 위의 선형사상 T 가 T ∘ T = o 이고 T ≠ o 이면 대각화 가능인가?'는 그 풀이와 같은 발상이다."
   - ref: treil-linear-algebra-done-wrong
     loc: "4장 2절 연습문제 2.6, p.114; 연습문제 2.11, 2.12, p.115; 9장 3.1 Invariant subspaces, p.260"
     checked: original
