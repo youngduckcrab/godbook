@@ -26,7 +26,10 @@ added: 2026-11-29
 
 **한쪽 미분계수.** $c < y$인 $I$의 원소 $y$가 있을 때, 곧 $c$가 $I$의 최댓값이 아닐 때, $f$가 $c$에서 **오른쪽 미분가능하다**(differentiable from the right at $c$)는 것은 정확히 $q_c$가 $c$에서 오른쪽에서 수렴할 때이다. 이때 오른쪽 극한
 $$
-f'_+(c) = \lim_{x \to c^+} q_c(x) = \lim_{x \to c^+} \frac{f(x) - f(c)}{x - c}
+\begin{aligned}
+f'_+(c) &= \lim_{x \to c^+} q_c(x) \\
+&= \lim_{x \to c^+} \frac{f(x) - f(c)}{x - c}
+\end{aligned}
 $$
 를 $f$의 $c$에서의 **오른쪽 미분계수**(right-hand derivative)라 한다. $y < c$인 $I$의 원소 $y$가 있을 때, 곧 $c$가 $I$의 최솟값이 아닐 때, $f$가 $c$에서 **왼쪽 미분가능하다**는 것은 정확히 $q_c$가 $c$에서 왼쪽에서 수렴할 때이고, 이때 왼쪽 극한 $f'_-(c) = \lim_{x \to c^-} q_c(x)$를 **왼쪽 미분계수**(left-hand derivative)라 한다. 둘을 **한쪽 미분계수**(one-sided derivative)라 한다. $c$가 $I$의 최댓값이면 오른쪽에 대하여, 최솟값이면 왼쪽에 대하여 이 말과 기호를 쓰지 않고, 한쪽에서 미분가능하지 않으면 그쪽의 기호를 쓰지 않는다. 이 정의에서 $c$는 아래 (1)에 의해 $q_c$의 정의역의 그쪽 집합의 집적점이다.
 
@@ -45,7 +48,10 @@ Intervals are as in [[interval]]; the difference quotient $q_c$, differentiabili
 
 **One-sided derivatives.** When there is an element $y$ of $I$ with $c < y$, that is, when $c$ is not the maximum of $I$, we say $f$ is **differentiable from the right at $c$** exactly when $q_c$ converges from the right at $c$. Then the right-hand limit
 $$
-f'_+(c) = \lim_{x \to c^+} q_c(x) = \lim_{x \to c^+} \frac{f(x) - f(c)}{x - c}
+\begin{aligned}
+f'_+(c) &= \lim_{x \to c^+} q_c(x) \\
+&= \lim_{x \to c^+} \frac{f(x) - f(c)}{x - c}
+\end{aligned}
 $$
 is called the **right-hand derivative** of $f$ at $c$. When there is an element $y$ of $I$ with $y < c$, that is, when $c$ is not the minimum of $I$, we say $f$ is **differentiable from the left at $c$** exactly when $q_c$ converges from the left at $c$, and then the left-hand limit $f'_-(c) = \lim_{x \to c^-} q_c(x)$ is called the **left-hand derivative**. Both are called **one-sided derivatives**. If $c$ is the maximum of $I$, these words and symbols are not used for the right, and if $c$ is the minimum, not for the left; if $f$ is not differentiable from a side, the symbol for that side is not used. In this definition, by (1) below, $c$ is a cluster point of the corresponding one-sided set of the domain of $q_c$.
 

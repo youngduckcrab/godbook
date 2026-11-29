@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series]
 status: in-progress
 planned_units:
-  - 한쪽 극한과 무한대에서의 극한
   - 무한대로의 발산과 단조함수
   - 코시의 평균값 정리, 로피탈의 법칙, 아벨의 극한 정리
   - 이상적분
