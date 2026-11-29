@@ -11,9 +11,9 @@ requires: [set, subset, function, image-and-preimage, preimage-and-set-operation
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "Connectedness 절의 Theorem images-of-connected (content/connectedness.tex:79–85); Paths and path-connectedness 절 (149–200)"
+    loc: "Connectedness 절의 Theorem images-of-connected (content/connectedness.tex:79–85); Paths and path-connectedness 절 (149–200); Connected components and path-connected components 절의 Remark (282–284)"
     checked: original
-    note: "(1)과 (2)는 출처 Theorem images-of-connected(79–85: 연결공간의 연속 상은 연결)의 경로연결판이다. 출처의 경로 절(149–200)과 성분 절(203–284)에서 image, continuous, homeomorph 로 찾았을 때 경로연결판은 명제로 적혀 있지 않았고, 연습문제 Set #2 와 Set #4(exercises.tex:73–94, 141–160)를 처음부터 읽은 범위에서도 같은 물음은 없었다. 증명은 이 사이트가 썼다. 연속 경로에 연속함수를 합성하는 것은 continuous-path 의 (4)를 쓴다."
+    note: "(1)과 (2)는 출처 Theorem images-of-connected(79–85: 연결공간의 연속 상은 연결)의 경로연결판이다. 출처의 경로 절(149–200)과 성분 절(203–284)에서 image, continuous, homeomorph 로 찾았을 때 경로연결판은 명제로 적혀 있지 않았고, 연습문제 Set #2 와 Set #4(exercises.tex:73–94, 141–160)를 처음부터 읽은 범위에서도 같은 물음은 없었다. 다만 출처 Remark(282–284)는 경로 성분 전체의 집합 π₀(X) 의 원소의 개수가 위상 불변량이라고 증명 없이 적고, 공집합이 아닌 공간이 경로연결인 것은 경로 성분이 하나일 때이므로 (3)의 첫 문장은 그 Remark 의 한 경우와 같은 내용이다. 증명은 이 사이트가 썼다. 연속 경로에 연속함수를 합성하는 것은 continuous-path 의 (4)를 쓴다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(Fuglede 연습문제 2.6 의 n ≥ 1 오류를 원문 대조, 공집합의 경로연결 약속, 이음의 t = 1/2 경계). 독립 검토 없음."
 added: 2026-11-28

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(4)는 출처 예의 첫 문장(236: 성분이 유한 개뿐이면 열려 있다는 것이 Proposition props-of-conn-components 에서 나온다)이고, 출처는 증명을 적지 않는다. 이 항목은 나머지 성분들의 합집합이 닫힌집합들의 유한 합집합이라 닫혀 있다는 것으로 증명한다. (5)는 같은 예의 뒤 부분(236–240: ℚ 의 성분은 한 점 집합이고 열려 있지 않다)에 (4)의 대우를 쓴 것이다. 출처는 ℚ 의 성분이 유한 개가 아니라는 것을 따로 적지 않는다. (1), (2), (3)은 출처에 명제로 없다(검색어 'open and closed', 'clopen', 'component' 로 connectedness.tex 와 exercises.tex 전체를 찾았다)."
   - ref: stacks-project-topology
-    loc: "Connected components 절: Remark 0FIY (topology.tex:705–718)"
+    loc: "Connected components 절: Remark 0FIY (topology.tex:705–718), Lemma 07VB 와 증명 (763–783); Profinite spaces 절 (Section 08ZW): Lemma 0900 의 증명 (4253–4255)"
     checked: original
-    note: "출처 Remark 0FIY 는 점 x 를 포함하는 열려 있고 닫힌 부분집합 전체의 교집합 E 가 x 의 연결 성분 Z 를 포함한다는 것을 'It is clear' 라 하고, 일반적으로 Z ≠ E 임을 보이는 예를 증명 없이 든다. (1)은 x 를 포함하는 열려 있고 닫힌 부분집합마다 Z 를 포함한다는 것이므로, 출처의 Z ⊆ E 와 같은 내용이다. 이 항목은 E 와 그 예(준성분)를 다루지 않는다."
+    note: "출처 Remark 0FIY 는 점 x 를 포함하는 열려 있고 닫힌 부분집합 전체의 교집합 E 가 x 의 연결 성분 Z 를 포함한다는 것을 'It is clear' 라 하고, 일반적으로 Z ≠ E 임을 보이는 예를 증명 없이 든다. (1)은 x 를 포함하는 열려 있고 닫힌 부분집합마다 Z 를 포함한다는 것이므로, 출처의 Z ⊆ E 와 같은 내용이다. 이 항목은 E 와 그 예(준성분)를 다루지 않는다. 출처 Lemma 07VB(763–772)는 연결 성분이 유한 개라는 것을 보인 뒤 'Hence' 로 각 연결 성분이 열려 있고 닫혀 있다고 적고, 이것은 (4)와 같은 단계이다. 출처 Lemma 0900 의 증명(4253–4255)은 열려 있고 닫힌 부분집합이 자기가 포함하는 연결 성분들의 합집합이라고 증명 없이 쓰고, 이것은 (2)와 같은 내용이다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(공집합인 공간과 Stacks 의 약속 차이, ℝ 의 열린집합의 성분의 꼴, 성분을 점마다 고르지 않는 정의). 독립 검토 없음."
 added: 2026-11-28

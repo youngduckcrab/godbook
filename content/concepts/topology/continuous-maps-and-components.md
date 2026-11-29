@@ -11,9 +11,9 @@ requires: [set, subset, function, injective-surjective-bijective, inverse-functi
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "Connectedness 절: Theorem images-of-connected 와 증명 (content/connectedness.tex:79–85), Remark (98–100), Theorem products-connected 와 증명 (101–115); Connected components and path-connected components 절: Remark (242–244)"
+    loc: "Connectedness 절: Theorem images-of-connected 와 증명 (content/connectedness.tex:79–85), Remark (98–100), Theorem products-connected 와 증명 (101–115); Connected components and path-connected components 절: Remark (242–244); Proofs of lifting lemmas 절, Lemma path-lifting-lemma 의 증명 (content/homotopy.tex:439)"
     checked: original
-    note: "(3)은 출처 Remark(242–244: 연결 성분의 개수는 위상 불변량 Top → ℤ ∪ {∞} 이고, 성분의 개수가 다른 두 공간은 위상동형이 아니다)를 증명한 것이다. 출처는 증명을 적지 않는다. 이 사이트에는 무한한 개수를 나타내는 값이 없으므로 (3)은 성분 전체의 집합이 원소를 n 개 갖는지로 진술하고, 출처의 ∞ 에 해당하는 경우는 '유한집합이 아니다'로 쓴다. (2)의 전단사는 그 Remark 의 바탕이 되는 사실이다. (1)의 연결 부분집합의 상이 연결이라는 단계는 출처 Theorem images-of-connected(79–85)이다. 출처 Remark(98–100)는 연결이 위상적 성질이라는 것을 말하고, (3)은 그것을 성분의 개수로 넓힌 것이다. (4)는 출처에 명제로 없다(검색어 'component', 'product', 'projection' 으로 connectedness.tex 와 exercises.tex 전체를 찾았다). (4)의 증명에서 C₁ × C₂ 가 연결이라는 단계는 출처 Theorem products-connected(101–115)의 두 공간 경우이다."
+    note: "(3)은 출처 Remark(242–244: 연결 성분의 개수는 위상 불변량 Top → ℤ ∪ {∞} 이고, 성분의 개수가 다른 두 공간은 위상동형이 아니다)를 증명한 것이다. 출처는 증명을 적지 않는다. 이 사이트에는 무한한 개수를 나타내는 값이 없으므로 (3)은 성분 전체의 집합이 원소를 n 개 갖는지로 진술하고, 출처의 ∞ 에 해당하는 경우는 '유한집합이 아니다'로 쓴다. (2)의 전단사는 그 Remark 의 바탕이 되는 사실이다. (1)의 연결 부분집합의 상이 연결이라는 단계는 출처 Theorem images-of-connected(79–85)이다. 출처 Remark(98–100)는 연결이 위상적 성질이라는 것을 말하고, (3)은 그것을 성분의 개수로 넓힌 것이다. (4)는 출처에 명제로 없다(검색어 'component', 'product', 'projection' 으로 connectedness.tex 와 exercises.tex 전체를 찾았다). (4)의 증명에서 C₁ × C₂ 가 연결이라는 단계는 출처 Theorem products-connected(101–115)의 두 공간 경우이다. 출처는 길 올림 보조정리의 증명(homotopy.tex:439)에서 연결인 구간의 연속 상이 연결이어서 한 연결 성분 안에 든다고 쓰고, 이것은 (1)의 첫 문장과 같은 단계이다."
   - ref: stacks-project-topology
     loc: "Connected components 절: Lemma 0376 과 증명 (topology.tex:638–655), Lemma 0377 의 증명 (732–746)"
     checked: original

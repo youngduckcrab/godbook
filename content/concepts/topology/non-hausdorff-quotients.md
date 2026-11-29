@@ -13,7 +13,7 @@ sources:
   - ref: fuglede-basic-topology
     loc: "The quotient topology 절의 예 collapse-space, content/homeomorphisms.tex:165–173; Interior, closure, boundary, and limit points 절의 예, content/topological-spaces.tex:625–627; 연습문제 1.2, content/exercises.tex:13"
     checked: original
-    note: "(2)와 (3)의 관계는 출처의 예 collapse-space(165–173)의 x ∼ y 를 'x = y 이거나 x, y ∈ U' 로 정한 관계이고, 이 사이트의 collapsing-a-subset 의 관계이다. 출처의 예 bag-closing-example(174–183)은 [−1, 1] 의 두 끝점 {−1, 1} 을 모으고, (3)은 [0, 1] 에서 두 끝점을 뺀 (0, 1) 을 모은다. 출처의 예(topological-spaces.tex:625–627)는 ℚ 가 ℝ 에서 조밀하다는 것, 곧 모든 근방이 유리수를 품는다는 것을 보인다. (1)의 (ii)의 증명은 같은 사실을 이 사이트의 rationals-are-dense (2)로 쓴다. 출처의 연습문제 1.2 는 세 점 집합 {a, b, c} 위의 위상을 모두 구하라고 한다. (3)의 몫위상은 그런 위상의 하나이다."
+    note: "(2)와 (3)의 관계는 출처의 예 collapse-space(165–173)의 x ∼ y 를 'x = y 이거나 x, y ∈ U' 로 정한 관계이고, 이 사이트의 collapsing-a-subset 의 관계이다. 출처의 예 bag-closing-example(174–183)은 [−1, 1] 의 두 끝점 {−1, 1} 을 모으고, (3)은 [0, 1] 에서 두 끝점을 뺀 (0, 1) 을 모은다. 출처의 예(topological-spaces.tex:625–627)는 ℚ 가 ℝ 에서 조밀하다는 것, 곧 모든 근방이 유리수를 품는다는 것을 보인다. (1)의 (ii)의 증명은 같은 사실을 이 사이트의 rationals-are-dense (2)로 쓴다. 출처의 연습문제 1.2 는 세 점 집합 {a, b, c} 위의 위상을 모두 구하라고 한다. (3)의 몫위상은 그런 위상의 하나이다. 출처의 예(content/topological-spaces.tex:677–683)는 세 점 집합 위의 위상 {∅, {b}, {c}, {b, c}, X} 가 T₀ 이지만 T₁ 이 아니라고 적는다. (3)과 같은 결론(세 점 공간이 T₁ 이 아니다)을 다른 위상으로 보인 것이다. 출처의 예(content/topological-spaces.tex:668–670)는 점이 둘 이상인 밀착공간이 T₀ 도 T₁ 도 T₂ 도 아니라고 적는다. (1)의 (ii)(iii)의 몫공간(밀착위상이고 서로 다른 두 점이 있다)과 같은 결론이다. 확인 질문 '(3)의 몫공간은 연결공간인가?'는 출처 연습문제 2.2(content/exercises.tex:76)가 다른 위상의 세 점 공간에 묻는 것과 같은 물음이다."
 status: reviewed
 review_note: "2026-11-28 자기 검토와 지휘자 확인(ℝ/ℚ 가 밀착위상인 까닭 — 공집합이 아닌 열린 U 에 U + ℚ = ℝ, 하우스도르프 판정에 열린 사상 가정이 쓰이는 곳, 공집합의 경계). 독립 검토 없음."
 added: 2026-11-28

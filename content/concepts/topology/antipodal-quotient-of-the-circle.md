@@ -13,7 +13,7 @@ sources:
   - ref: fuglede-basic-topology
     loc: "연습문제 4.10, content/exercises.tex:152"
     checked: original
-    note: "출처 연습문제 4.10 은 Sⁿ 위에 x = ±y 이면 x ∼ y 로 정한 동치관계의 몫공간을 실사영공간 ℝPⁿ 이라 부르고, n ≥ 2 에서 그 기본군이 원소가 둘인 군임을 보이라고 한다. 이 항목의 관계는 그 관계의 n = 1 경우를 원 𝕋 위에서 쓴 것이다(𝕋 의 점 z 의 반대편 점은 −z). 이 항목은 실사영공간이라는 이름을 쓰지 않는다."
+    note: "출처 연습문제 4.10 은 Sⁿ 위에 x = ±y 이면 x ∼ y 로 정한 동치관계의 몫공간을 실사영공간 ℝPⁿ 이라 부르고, n ≥ 2 에서 그 기본군이 원소가 둘인 군임을 보이라고 한다. 이 항목의 관계는 그 관계의 n = 1 경우를 원 𝕋 위에서 쓴 것이다(𝕋 의 점 z 의 반대편 점은 −z). 이 항목은 실사영공간이라는 이름을 쓰지 않는다. 확인 질문 '몫공간 $\\mathbb{T}/{\\sim}$는 콤팩트인가?'의 답은 출처의 Corollary compact-quotient(content/compactness.tex:71–77: 몫사상의 정의역이 콤팩트이면 공역도 콤팩트)와 같은 길이다."
   - ref: fuglede-basic-topology
     loc: "연습문제 2.13, content/exercises.tex:91"
     checked: original
