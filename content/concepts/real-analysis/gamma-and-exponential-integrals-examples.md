@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, power-of-a-real-nu
 proof: full
 sources:
   - ref: trench-real-analysis
-    loc: "3.4 Improper Integrals, 연습문제 3.4.5 (a), 3.4.9 (c), 3.4.20, trench_real_analysis.tex:12009–12012, 12056–12062, 12167–12175"
+    loc: "3.4 Improper Integrals, 연습문제 3.4.4 (c), 3.4.5 (a), 3.4.9 (c), 3.4.20, trench_real_analysis.tex:12004, 12009–12012, 12056–12062, 12167–12175; 답(Answers to Selected Exercises), tex:39685–39686, 39695"
     checked: original
-    note: "(1)은 출처의 연습문제 3.4.5 (a)(tex:12009–12012)가 n = 0, 1, … 에 대하여 구하게 하는 ∫_0^∞ e^{−x} xⁿ dx 와 같은 적분이다. 연습문제 3.4.9 (c)(tex:12056–12062)는 ∫_0^∞ x^p e^{−x} dx 가 수렴하는 p 를 묻고, (2)의 피적분함수는 그 x^p 에 s 배의 지수를 붙인 꼴이다. 연습문제 3.4.20(tex:12167–12175)은 [0, ∞) 위의 연속함수 h 에 대하여 ∫_0^∞ e^{−sx} h(x) dx 가 s_0 에서 수렴하면 s > s_0 에서도 수렴함을 보이게 하고, (2)의 적분은 h(t) = t^{x−1} 인 같은 꼴이다(x < 1 이면 이 h 는 0 에서 정해지지 않는다). 확인 질문 '0 부터 무한대까지 t³ exp(−2t) 의 적분은?'은 (2)의 s = 2, x = 4 인 값이다."
+    note: "(1)은 출처의 연습문제 3.4.5 (a)(tex:12009–12012)가 n = 0, 1, … 에 대하여 구하게 하는 ∫_0^∞ e^{−x} xⁿ dx 와 같은 적분이다(출처의 답은 n!, tex:39695). 연습문제 3.4.4 (c)(tex:12004)의 ∫_0^∞ e^{−px} dx 는 (2)에서 x = 1, s = p 인 적분이고, 출처의 답(tex:39685–39686)은 p > 0 일 때 수렴하고 값이 1/p 라는 것이다. 연습문제 3.4.9 (c)(tex:12056–12062)는 ∫_0^∞ x^p e^{−x} dx 가 수렴하는 p 를 묻고, (2)의 피적분함수는 그 x^p 에 s 배의 지수를 붙인 꼴이다. 연습문제 3.4.20(tex:12167–12175)은 [0, ∞) 위의 연속함수 h 에 대하여 ∫_0^∞ e^{−sx} h(x) dx 가 s_0 에서 수렴하면 s > s_0 에서도 수렴함을 보이게 하고, (2)의 적분은 h(t) = t^{x−1} 인 같은 꼴이다(x < 1 이면 이 h 는 0 에서 정해지지 않는다). 확인 질문 '0 부터 무한대까지 t³ exp(−2t) 의 적분은?'은 (2)의 s = 2, x = 4 인 값이다."
   - ref: lebl-basic-analysis
     loc: 5.5.2 소절 연습문제 5.5.6 (p.224)
     checked: original
