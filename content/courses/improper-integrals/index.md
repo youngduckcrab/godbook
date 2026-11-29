@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series]
 status: in-progress
 planned_units:
-  - 이상적분의 수렴 판정
   - 적분 판정법과 감마함수
 ---
 
