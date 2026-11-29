@@ -18,7 +18,8 @@ sources:
     loc: "2.6.4절 Multiplication of series 의 Example 2.6.6 (p.106)"
     checked: original
     note: "출처 Example 2.6.6(p.106)은 두 급수가 조건수렴하기만 하면 코시 곱이 발산할 수 있다는 예로 Σ (−1)ⁿ/√(n + 1) 의 자기 자신과의 코시 곱을 든다. 예시 '$(-1)^n/\\sqrt{n+1}$의 코시 곱에 (3)을 쓰기'는 같은 대상이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 점 꼴을 진술에 올렸고 출처의 오식(Trench Example 4.5.16 의 부호)을 메모에 적었다"
 added: 2026-11-29
 ---
 

@@ -18,7 +18,8 @@ sources:
     loc: "3.1 Definition of the Integral, Example 3.1.2 (trench_real_analysis.tex:8707–8760), 연습문제 3.1.3, 3.1.10 (tex:9273–9280, 9354–9360); 3.2 Existence of the Integral, Theorem 3.2.9 의 증명 (tex:9793–9816)"
     checked: original
     note: "출처 연습문제 3.1.10(tex:9354–9360)은 ∫_a^b e^x dx 가 있다는 것을 받아들이고 등비 합 공식으로 '어떤' 리만 합을 계산해 그 값을 구하라는 물음이고, 힌트로 연습문제 3.1.3(적분가능하고, 모든 ε, δ 에 메시가 δ 보다 작은 분할 위의 리만 합이 A 에 ε 보다 가까운 것이 있으면 ∫ = A)을 가리킨다. 이 항목의 (2)는 그런 계산에 쓸 수 있는 꼴(균등 분할마다 정한 표본점 함수의 리만 합의 수열)이다. (4)는 르베그 강의의 uniform-partitions-suffice 의 (3)과 같은 진술이다(이 항목은 그 항목을 쓰지 않고 darboux-sums-and-mesh 의 (6)으로 얻는다). (5)의 어림은 출처 Theorem 3.2.9 의 증명(tex:9793–9816)의 S(P) − s(P) ≤ ‖P‖(f(b) − f(a)) 를 균등 분할에 쓰고 리만 합과 적분이 그 사이에 있다는 것을 더한 것이다. 예시 '일차함수의 균등 분할 리만 합'은 출처 Example 3.1.2(f(x) = x 의 리만 합, tex:8707–8760)와 같은 종류의 함수(일차함수)이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 표본점 고르기를 한 좌표씩 바꾸는 귀납으로 바꿨고 Trench Lemma 3.2.4 의 δ 를 고쳐 썼다"
 added: 2026-11-29
 ---
 

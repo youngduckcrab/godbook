@@ -18,7 +18,8 @@ sources:
     loc: "2.1 Functions and Limits, 소절 Infinite Limits, Example 2.1.13 (trench_real_analysis.tex:3588–3603); 2.4 L'Hospital's Rule, Example 2.4.6, 2.4.10 (tex:7134–7152, 7271–7283); 연습문제 2.4.23, 2.4.27, 2.4.33 (tex:7384, 7398, 7417)"
     checked: original
     note: "출처의 Example 2.1.13 은 e^x 와 e^{−x} 의 ∞ 에서의 극한을 써서 sinh 와 e^{−x}/x 의 극한을 구한다. 출처는 x log x → 0(x → 0+, Example 2.4.6), x^x → 1(x → 0+, Example 2.4.10)과 연습문제 2.4.23(x^α log x, x → 0+), 2.4.27((log x)^β/x, x → ∞), 2.4.33(e^x/x^α, x → ∞)을 로피탈의 법칙으로 다룬다. 이 항목은 로피탈의 법칙 없이 (4)의 어림과 합성의 극한으로 (5)–(7)을 증명한다. 확인 질문 '$0^+$에서 $x^x$는 어떻게 되는가?'는 Example 2.4.10 과 같은 극한이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 지휘자 확인에서 '충분히 작은 x' 의 정의 중복을 고쳤고, 수열 판정의 역방향 대신 코시 판정법으로 증명했다"
 added: 2026-11-29
 ---
 

@@ -17,7 +17,8 @@ sources:
     loc: Introduction (p.5); 5.1절(5.1.4 소절) 연습문제 5.1.7 (p.189), 연습문제 5.1.11, 5.1.13 (p.189–190)
     checked: original
     note: "출처 연습문제 5.1.7(p.189)은 적분가능한 f 와 ε 에 대해, c_k ∈ [x_{k−1}, x_k] 인 모든 수의 모임 {c_1, …, c_n} 에서 |∫ f − Σ f(c_k)Δx_k| < ε 이 되는 분할이 있음을 보이라는 물음이고, 연습문제 5.1.13(p.190)은 같은 꼴의 합으로 정한 적분이 다르부 적분과 같음을 보이라며 그것을 'the standard definition of Riemann integral, which you have most likely seen in calculus' 라 부른다. 출처는 이 합에 '리만 합'이라는 이름을 붙이지 않고(검색어 'Riemann sum' 0건), Introduction(p.5)에서 리만 적분을 tagged partition 이 아니라 다르부 합으로 정의한다고 적는다. 출처 연습문제 5.1.11(p.189)의 R_n = (1/n)Σ_{i=1}^n f(i/n) 는 [0, 1] 의 균등 분할의 오른쪽 끝 표본점 함수에 대한 리만 합이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 표본점 고르기를 한 좌표씩 바꾸는 귀납으로 바꿨고 Trench Lemma 3.2.4 의 δ 를 고쳐 썼다"
 added: 2026-11-29
 ---
 

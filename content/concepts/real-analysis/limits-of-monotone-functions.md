@@ -18,7 +18,8 @@ sources:
     loc: "2.1 Functions and Limits, 소절 Monotonic Function, Example 2.1.16, Theorem 2.1.9 와 그 증명 (trench_real_analysis.tex:3648–3805); 연습문제 2.1.34 (tex:4297)"
     checked: original
     note: "출처의 Theorem 2.1.9 는 (a, b) 위의 단조함수에 대하여 α = inf, β = sup 로 두면 증가할 때 f(a+) = α, f(b−) = β(a = −∞, b = ∞ 를 포함하고 α, β 는 ±∞ 일 수 있다), 감소할 때는 바뀌며, (c) 안쪽 점 x₀ 에서 두 한쪽 극한이 유한하고 f(x₀−) ≤ f(x₀) ≤ f(x₀+)(증가)라는 것이다. 정의역을 열린구간으로 두는 것이 이 항목(일반 부분집합 S)과 다르다. (c)는 이 항목의 (4)이다. 출처의 증명도 존재 한 번과 증가성이고, (b)와 감소하는 경우의 (c)는 Exercise 2.1.34 로 둔다. 예시 '한 점에서 1 만큼 뛰는 증가함수'는 Example 2.1.16 의 계단(0 ≤ x < 1 에서 x, 1 ≤ x ≤ 2 에서 2)처럼 한 점에서 값이 뛰는 증가함수의 두 한쪽 극한을 보는 같은 발상이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 지휘자 확인에서 '충분히 작은 x' 의 정의 중복을 고쳤고, 수열 판정의 역방향 대신 코시 판정법으로 증명했다"
 added: 2026-11-29
 ---
 

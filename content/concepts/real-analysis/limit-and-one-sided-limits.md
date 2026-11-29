@@ -18,7 +18,8 @@ sources:
     loc: "2.1 Functions and Limits, 소절 One-Sided Limits 첫머리, tex:3246–3278, Theorem 2.1.6, trench_real_analysis.tex:3381–3397, 연습문제 2.1.12, tex:4052–4053; 2.2 Continuity, Definition 2.2.1, Theorem 2.2.2 와 그 뒤 문단, Example 2.2.1, tex:4436–4533"
     checked: original
     note: "출처의 Theorem 2.1.6 은 f 가 x_0 에서 극한을 갖는 것은 정확히 두 한쪽 극한이 있고 같을 때라고 진술하고 증명은 연습문제 2.1.12 로 둔다. 출처의 극한의 정의(Definition 2.1.2)는 x_0 의 빠진 근방에서 정의된 함수에만 쓰므로, 출처의 진술은 이 항목의 (3)에 해당한다. 출처의 Definition 2.2.1 은 x_0 를 품는 열린구간에서 정의된 함수에 대해 연속을, 열린구간 (a, x_0), (x_0, b) 에서 정의된 함수에 대해 왼쪽·오른쪽 연속(continuous from the left/right)을 정의하고, 그 뒤 문단(tex:4487–4494)에서 f 가 x_0 에서 연속인 것은 정확히 f(x_0−) = f(x_0+) = f(x_0) 일 때라고 적는다. (5)의 둘째 문장이 그것이다. 이 항목은 '왼쪽 연속'이라는 이름을 두지 않는다. 예시 '두 한쪽 극한이 같지만 함숫값이 다른 점'은 1 에서 식이 바뀌는 함수의 한쪽 극한과 함숫값을 비교한다는 점에서 출처 Example 2.2.1(tex:4496–4533)과 같은 발상이다. 반례 '0 에서 왼쪽 극한과 오른쪽 극한이 다른 함수'는 출처 소절 One-Sided Limits 첫머리(tex:3262–3278)의 g(x) = x + |x|/x(x > 0 이면 x + 1, x < 0 이면 x − 1)와 같은 발상이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 경계 경우의 설명 문장, 출처 줄 범위, 넓은 줄 수식을 고쳤다"
 added: 2026-11-29
 ---
 

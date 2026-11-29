@@ -17,7 +17,8 @@ sources:
     loc: 3.1.4절 Definition 3.1.16 뒤 문단 (p.119); 4.1.1절 Definition 4.1.1 (p.155), Example 4.1.2, 4.1.5 (p.156–157)
     checked: original
     note: "출처의 Definition 4.1.1 은 구간 I, f : I → ℝ, c ∈ I 에 대하여 차분몫의 x → c 극한으로 미분계수를 정의하므로 c 가 I 의 끝점이면 그 극한은 한쪽에서만 다가가는 극한이다. 이 사이트의 derivative 가 이 정의를 따른다. 출처는 한쪽 미분계수라는 이름을 쓰지 않는다(검색어 one-sided derivative, right-hand derivative, left-hand derivative, derivative from the right, 책 전체). 반례 '계단함수의 0 에서의 한쪽 미분계수'의 함수 H 는 출처 p.119 가 한쪽 극한은 있고 극한은 없는 예로 드는 함수(x < 0 이면 1, x ≥ 0 이면 0)에서 두 값 0, 1 을 바꾼 꼴이다. 예시 '반쪽 구간으로 제한한 절댓값 함수'는 출처 Example 4.1.5(p.157)가 |x| 의 0 에서의 차분몫이 x > 0 이면 1, x < 0 이면 −1 이라고 적는 것과 같은 계산을 쓴다. 확인 질문 'f(x) = x x x 로 정한 f : [0, 2] → ℝ 의 2 에서의 왼쪽 미분계수는 무엇인가?'는 출처 Example 4.1.2(p.156)가 x² 의 차분몫을 x + c 로 바꾸는 것과 같은 발상이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 경계 경우의 설명 문장, 출처 줄 범위, 넓은 줄 수식을 고쳤다"
 added: 2026-11-29
 ---
 

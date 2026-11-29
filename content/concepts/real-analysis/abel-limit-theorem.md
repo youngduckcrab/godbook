@@ -18,7 +18,8 @@ sources:
     loc: "2.5.7절 Exercises 의 Exercise 2.5.17 (p.99); 2.6.5절 Power series 의 Example 2.6.8 (p.106–107)"
     checked: original
     note: "출처 Exercise 2.5.17(p.99)이 'Abel's theorem' 이라 부르는 것은 부분합이 유계인 급수 Σ x_n 과 0 으로 가고 Σ|λ_{n+1} − λ_n| 이 수렴하는 (λ_n) 에 대해 Σ λ_n x_n 이 수렴한다는 정리이고, 이 사이트의 dirichlet-test 의 (2)와 같은 내용이다. 이 항목의 정리와는 다른 진술이다. 확인 질문 '중심이 $0$이고 $c_0 = 0$, 자연수 $n$에서 $c_n = 1/n$인 멱급수에 (3)과 (4) 가운데 어느 것을 쓸 수 있는가?'의 멱급수는 출처 Example 2.6.8(p.106–107, Σ xⁿ/n 은 x = −1 에서 교대급수 판정법으로 수렴하고 x = 1 에서 발산)과 같은 대상이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 점 꼴을 진술에 올렸고 출처의 오식(Trench Example 4.5.16 의 부호)을 메모에 적었다"
 added: 2026-11-29
 ---
 

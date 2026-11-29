@@ -18,7 +18,8 @@ sources:
     loc: "4.1.3절 Exercises, Exercise 4.1.15 (p.161); 4.2.6절 Exercises, Exercise 4.2.9 (p.169)"
     checked: original
     note: "출처 Exercise 4.1.15(p.161)는 f, g : (a, b) → ℝ 가 미분가능하고 f′, g′ 이 연속이며, c ∈ (a, b) 에서 f(c) = g(c) = 0, (a, b) 의 모든 x 에서 g′(x) ≠ 0, x ≠ c 이면 g(x) ≠ 0 일 때 lim_{x→c} f(x)/g(x) = lim_{x→c} f′(x)/g′(x) 를 보이라는 'simple version of L’Hôpital’s rule' 이다. Exercise 4.2.9(p.169)는 f, g : (a, b) → ℝ 가 미분가능하고 c ∈ (a, b), f(c) = g(c) = 0, x ≠ c 이면 g′(x) ≠ 0 이고 f′(x)/g′(x) 의 극한이 있으면 f(x)/g(x) 의 극한도 같다는 것을 보이라고 하며, 먼저 x ≠ c 이면 g(x) ≠ 0 임을 보이라고 덧붙인다. 이 항목의 (5)가 그 내용을 (a, b) 대신 구간 I 에서, f(c) = g(c) = 0 과 c 에서의 미분가능 대신 'f, g 가 c 에서 0 으로 수렴한다' 로 진술한 것이고, (5)의 'A ⊆ Z'(A = I − {c})가 출처가 먼저 보이라고 한 것이다. 두 연습문제 모두 증명은 출처에 없으므로 이 항목의 증명은 위의 Trench 의 길을 따랐다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 점 꼴을 진술에 올렸고 출처의 오식(Trench Example 4.5.16 의 부호)을 메모에 적었다"
 added: 2026-11-29
 ---
 

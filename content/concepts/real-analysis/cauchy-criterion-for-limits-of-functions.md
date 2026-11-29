@@ -18,7 +18,8 @@ sources:
     loc: 5.5.2절 Exercises, Exercise 5.5.8 (p.225)
     checked: original
     note: "출처의 Exercise 5.5.8(p.225)은 f : [0, ∞) → ℝ 가 모든 [0, b] 에서 리만 적분가능할 때 ∫_0^∞ f 가 수렴하는 것은 정확히 모든 ε > 0 에 M 이 있어 M ≤ a < b 이면 |∫_a^b f| < ε 일 때라는 것을 보이라는 것이다. 이것은 x ↦ ∫_0^x f 에 이 항목의 (1)의 (라)를 쓴 꼴이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 지휘자 확인에서 '충분히 작은 x' 의 정의 중복을 고쳤고, 수열 판정의 역방향 대신 코시 판정법으로 증명했다"
 added: 2026-11-29
 ---
 

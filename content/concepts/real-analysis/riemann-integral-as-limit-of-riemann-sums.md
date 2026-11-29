@@ -18,7 +18,8 @@ sources:
     loc: 5.1절(5.1.4 소절) 연습문제 5.1.6, 5.1.7 (p.189), 연습문제 5.1.13 (p.190)
     checked: original
     note: "(1)은 출처 연습문제 5.1.13(p.190: f ∈ R[a, b] 인 것은 정확히 어떤 I 가 있어 모든 ε 에 δ 가 있고, 모든 i 에서 Δx_i < δ 인 분할과 c_i ∈ [x_{i−1}, x_i] 인 모든 {c_1, …, c_n} 에서 |Σ f(c_i)Δx_i − I| < ε 일 때이며, 그때 I = ∫ f)와 같은 진술이다. 출처는 그 합을 'the standard definition of Riemann integral, which you have most likely seen in calculus' 라 부르고, 연습문제 5.1.12 와 5.1.7 의 증명의 발상을 쓰라고 한다. 출처 연습문제 5.1.7(p.189)은 적분가능하면 모든 표본점의 모임에서 리만 합이 적분에 ε 보다 가까운 분할이 하나 있다는 것으로, (1)의 (ii)를 메시가 δ 보다 작은 분할 하나에 쓰면 나온다. 예시 '한 점에서만 0 이 아닌 함수'의 함수는 출처 연습문제 5.1.6(p.189)의 함수와 같다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 표본점 고르기를 한 좌표씩 바꾸는 귀납으로 바꿨고 Trench Lemma 3.2.4 의 δ 를 고쳐 썼다"
 added: 2026-11-29
 ---
 

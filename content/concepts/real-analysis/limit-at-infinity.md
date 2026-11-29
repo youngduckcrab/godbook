@@ -17,7 +17,8 @@ sources:
     loc: "2.1 Functions and Limits, 소절 Limits at ±∞, Definition 2.1.7, Example 2.1.11, trench_real_analysis.tex:3407–3486; 연습문제 2.1.14–2.1.18, tex:4065–4099; 4.1 Sequences of Real Numbers, 소절 Sequences of Functional Values, Theorem 4.1.7, tex:13234–13248"
     checked: original
     note: "출처의 Definition 2.1.7 은 f 가 어떤 구간 (a, ∞) 에서 정의되어 있고 모든 ε > 0 에 x > β 이면 |f(x) − L| < ε 인 β 가 있을 때 lim_{x→∞} f(x) = L 이라 하고, −∞ 의 정의는 연습문제 2.1.14 로 둔다. 정의역에 구간을 요구하는 것이 이 항목보다 강하고, 부등식 x > β 는 이 항목의 K < x 와 같다. 출처의 소절 첫 문단(tex:3408–3411)은 D_f 가 위로 유계가 아니면 큰 양수 x 에서의 f 를 볼 수 있다고 적는다. 출처는 유일성과 사칙연산(Theorem 2.1.3, 2.1.4)이 x_0 를 ∞ 나 −∞ 로 바꾸어도 성립한다고 적고 그 증명을 연습문제 2.1.16 으로 둔다(tex:3442–3446, 4079–4082). 출처의 Theorem 4.1.7 은 lim_{x→∞} f(x) = L 이고 큰 n 에서 s_n = f(n) 이면 lim s_n = L 이라고 진술하며, (7)의 (ii)가 L 이 실수인 경우이다. 예시 '2 + x⁻¹ 의 무한대에서의 극한'은 유리식으로 정한 함수가 ∞ 에서 상수로 수렴함을 |f(x) − L| 을 x⁻¹ 의 배수로 눌러 보인다는 점에서 출처 Example 2.1.11(tex:3448–3486)의 g(x) = 2|x|/(1 + x) 와 같은 발상이다. 확인 질문 '음수 위의 역수 함수는 ∞ 에서나 −∞ 에서 수렴하는가?'는 연습문제 2.1.17 (a)(1 − 1/x² 의 −∞ 에서의 극한)와 같은 발상이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 경계 경우의 설명 문장, 출처 줄 범위, 넓은 줄 수식을 고쳤다"
 added: 2026-11-29
 ---
 

@@ -18,7 +18,8 @@ sources:
     loc: 3.4.3절 Example 3.4.10 (p.142); 3.5.1절 Example 3.5.3 (p.145)
     checked: original
     note: "(2)는 출처 Example 3.5.3(p.145)이 1/(|x| + 1) 의 ∞ 와 −∞ 에서의 극한을 구하는 것과 같은 발상이다(분모에 |x| + 1 이 있다). (3)의 증명에서 √(x + 1) − √x 에 √(x + 1) + √x 를 곱하는 것은 출처 Example 3.4.10(p.142)이 √x 의 립시츠 연속을 보이며 √x − √y 를 (x − y)/(√x + √y) 로 바꾸는 것과 같은 발상이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 경계 경우의 설명 문장, 출처 줄 범위, 넓은 줄 수식을 고쳤다"
 added: 2026-11-29
 ---
 

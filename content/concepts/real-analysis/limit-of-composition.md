@@ -18,7 +18,8 @@ sources:
     loc: "2.1 Functions and Limits, 소절 Infinite Limits, Example 2.1.12 (trench_real_analysis.tex:3537–3556); 연습문제 2.1.15, 2.1.25 (tex:4067–4078, 4177–4186)"
     checked: original
     note: "출처의 Exercise 2.1.25 는 f, g 가 (a, ∞), (c, ∞) 에서 정의되고 x > c 이면 g(x) > a 이며 lim_{x→∞} f(x) = L(−∞ ≤ L ≤ ∞), lim_{x→∞} g(x) = ∞ 이면 lim_{x→∞} f(g(x)) = L 임을 보이라는 것이다. 이 항목의 (2)를 안쪽 함수가 ∞ 에서 ∞ 로 발산하는 경우(β = ∞)에 쓴 것과 같다(이름은 출처의 f, g 가 이 항목의 g, f 이다). 예시 '$(1 + x^2)^{-1}$의 $\\infty$에서의 극한'의 함수는 Exercise 2.1.15 (a)(tex:4067, 1/(x² + 1) 의 x → ∞ 극한을 정의로 구하라)와 같고, 예시 '$(x^2)^{-1}$의 $0$에서의 발산'의 함수는 Example 2.1.12(tex:3537)의 1/x² 이 0 에서 ∞ 로 간다는 것과 같다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 지휘자 확인에서 '충분히 작은 x' 의 정의 중복을 고쳤고, 수열 판정의 역방향 대신 코시 판정법으로 증명했다"
 added: 2026-11-29
 ---
 

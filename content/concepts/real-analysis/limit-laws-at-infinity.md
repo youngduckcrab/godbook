@@ -18,7 +18,8 @@ sources:
     loc: "2.1 Functions and Limits, 소절 Limits at ±∞, trench_real_analysis.tex:3442–3446; 소절 Infinite Limits, tex:3575–3587, Example 2.1.15, tex:3627–3647; 연습문제 2.1.16, tex:4079–4082"
     checked: original
     note: "출처는 Theorem 2.1.3(유일성)과 Theorem 2.1.4(합·차·곱·몫)가 x_0 를 ∞ 나 −∞ 로 바꾸어도 성립한다고 적고(tex:3442–3446, 3575–3587) 증명을 어떻게 고칠지는 연습문제 2.1.16 으로 둔다. 이 항목의 (2)가 그 합·차·곱·몫이고, 상수배·절댓값·부등식·조임 (3)도 함께 둔다. 예시 '1/x 로 옮겨 구하는 극한'은 분자와 분모를 x 의 거듭제곱으로 나누어 x⁻¹ 의 극한으로 바꾼다는 점에서 출처 Example 2.1.15(tex:3627–3647)와 같은 발상이다. 확인 질문 '(x + 1)/(2x) 의 −∞ 에서의 극한은 무엇인가?'도 같은 발상이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 경계 경우의 설명 문장, 출처 줄 범위, 넓은 줄 수식을 고쳤다"
 added: 2026-11-29
 ---
 

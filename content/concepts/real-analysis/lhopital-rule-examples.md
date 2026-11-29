@@ -18,7 +18,8 @@ sources:
     loc: "5.4.3절 Exercises, Exercise 5.4.5 (p.212)"
     checked: original
     note: "(3)의 (1 + a/x)^x → exp(a) 는 출처 Exercise 5.4.5 가 요구하는 e^x = lim (1 + x/n)^n 의 함수판이다. 수열판은 이 사이트의 limit-of-compound-interest 의 (2)이다."
-status: source-checked
+status: reviewed
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 점 꼴을 진술에 올렸고 출처의 오식(Trench Example 4.5.16 의 부호)을 메모에 적었다"
 added: 2026-11-29
 ---
 
