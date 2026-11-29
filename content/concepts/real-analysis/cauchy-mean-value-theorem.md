@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처의 Theorem 4.2.5(p.165)는 f, φ : [a, b] → ℝ 가 연속이고 (a, b) 에서 미분가능하면 (f(b) − f(a))φ′(c) = f′(c)(φ(b) − φ(a)) 인 c ∈ (a, b) 가 있다는 것이고, 이 항목의 (1)과 같다(출처의 φ 를 g 로 썼다). 출처는 정리 앞 문단에서 평균값 정리의 증명이 일반화된다며 보조함수 g(x) := (f(x) − f(b))(φ(b) − φ(a)) − (f(b) − f(a))(φ(x) − φ(b)) 를 들고 증명을 Exercise 4.2.15(p.170)로 둔다. 이 항목의 보조함수 h 는 출처의 것과 상수 f(b)(φ(b) − φ(a)) − (f(b) − f(a))φ(b) 만큼 다르고, 롤의 정리를 쓰는 것은 같다. (4)에서 두 점 x < t 사이의 닫힌구간으로 제한해 정리를 쓰는 것은 Proposition 4.2.6 의 증명(p.165)이 [x, y] ⊂ I 로 제한해 평균값 정리를 쓰는 것과 같은 방법이다."
   - ref: trench-real-analysis
-    loc: "2.3절 Differentiable Functions of One Variable, 소절 Mean Value Theorems, Theorem 2.3.10 (Generalized Mean Value Theorem) 과 그 증명, Theorem 2.3.11 과 그 증명 (trench_real_analysis.tex:6404–6447); 2.4절 L'Hospital's Rule, Theorem 2.4.1 의 증명 (tex:6873–6902)"
+    loc: "2.3절 Differentiable Functions of One Variable, 소절 Mean Value Theorems, Theorem 2.3.10 (Generalized Mean Value Theorem) 과 그 증명, Theorem 2.3.11 과 그 증명 (trench_real_analysis.tex:6406–6447); 2.4절 L'Hospital's Rule, Theorem 2.4.1 의 증명 (tex:6873–6902)"
     checked: original
     note: "출처의 Theorem 2.3.10(tex:6406)은 f, g 가 [a, b] 에서 연속이고 (a, b) 에서 미분가능하면 [g(b) − g(a)]f′(c) = [f(b) − f(a)]g′(c) 인 c ∈ (a, b) 가 있다는 것이고, (1)과 같다. 출처의 증명은 h(x) = [g(b) − g(a)]f(x) − [f(b) − f(a)]g(x) 가 h(a) = h(b) = g(b)f(a) − f(b)g(a) 를 만족한다는 것과 롤의 정리이고, 이 항목의 증명과 같은 보조함수이다. 이 항목은 h 의 연속과 미분가능을 derivative-rules 와 continuity-of-sum-and-product 의 번호로, h(a) = h(b) 를 전개해 보였다. 출처의 Theorem 2.3.11(평균값 정리, tex:6436)의 증명은 'Theorem 2.3.10 에 g(x) = x 를 쓴다'이고, 이 항목의 (2)이다. 이 사이트의 mean-value-theorem 은 롤의 정리로 따로 증명되어 있으므로 (2)는 두 진술이 맞는다는 것을 보이는 것이다. (3), (4), (5)는 출처 Theorem 2.4.1(로피탈의 법칙)의 증명(tex:6873–6902)이 x, t 마다 쓰는 것, 곧 g′ 가 (a, b) 에서 0 이 아니면 평균값 정리에 의해 g(x) − g(t) ≠ 0 이고 (f(x) − f(t))/(g(x) − g(t)) = f′(c)/g′(c) 인 c 가 x 와 t 사이에 있다는 것을 진술로 올린 것이다. 출처는 거기서 |f′(c)/g′(c) − L| < ε 인 점들에서 차의 비도 |… − L| < ε 를 만족한다고 적는데, (5)의 (iii)은 그 꼴을 '특히'의 첫 문장으로 적고, (3)–(5)의 '집합 E' 는 그 꼴을 E = {y : |y − L| < ε} 로 포함한다."
 status: reviewed
-review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 점 꼴을 진술에 올렸고 출처의 오식(Trench Example 4.5.16 의 부호)을 메모에 적었다"
+review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 코시의 평균값 정리의 두 점 꼴을 진술에 올려 로피탈의 법칙이 그것만 쓰게 했고, 아벨의 두 정리는 부분합으로 바꾸어 더하기와 메르텐스 정리로 증명했다"
 added: 2026-11-29
 ---
 

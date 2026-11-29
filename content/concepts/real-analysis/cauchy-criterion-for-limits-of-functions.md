@@ -11,13 +11,13 @@ requires: [prime-number, real-number-arithmetic, real-order-axioms, order-proper
 proof: full
 sources:
   - ref: trench-real-analysis
-    loc: "2.1 Functions and Limits, 소절 Limits Inferior and Superior, Definition 2.1.10, Theorem 2.1.11 (trench_real_analysis.tex:3807–3912); 연습문제 2.1.36, 2.1.38, 2.1.39, 2.1.40 (tex:4307–4394)"
+    loc: "2.1 Functions and Limits, 소절 Limits Inferior and Superior, Definition 2.1.10, Theorem 2.1.11 (trench_real_analysis.tex:3807–3912); 연습문제 2.1.26 (tex:4187–4211), 2.1.36, 2.1.38–2.1.41 (tex:4307–4403); 2.2 Continuity, 연습문제 2.2.31 (tex:5698–5707)"
     checked: original
-    note: "출처의 Exercise 2.1.38(tex:4364)은 lim_{x→x₀−} f(x) 가 (유한하게) 있는 것은 정확히 모든 ε > 0 에 δ > 0 이 있어 x₀ − δ < x₁, x₂ < x₀ 이면 |f(x₁) − f(x₂)| < ε 일 때라는 것을 증명하라는 것이고, 이 항목의 (1)의 (나)이다. 출처의 힌트는 f 가 어떤 구간 (a, x₀) 에서 유계임을 보이고 왼쪽 상극한과 하극한이 같음을 보인 뒤 Exercise 2.1.36 (c)(상극한 = 하극한 이면 극한이 있다)를 쓰라는 것이며, 힌트의 식은 'lim sup_{x→0−}' 로 적혀 있는데 문맥상 x → x₀− 이다. 출처의 왼쪽 상극한(Definition 2.1.10, tex:3816)은 S_f(x; x₀) = sup_{x≤t<x₀} f(t) 의 x → x₀− 극한이다. 이 항목은 상극한을 정의하지 않고, δ 에 따라 줄어드는 집합 위의 하한들의 상한 A 와 상한들의 하한 B 를 직접 잡아 A = B 를 보인다(단조함수의 극한을 거치지 않는다). 출처는 정의역을 구간 (a, x₀) 으로 두지만 이 항목은 자리의 조건만 요구한다. 오른쪽과 두 쪽의 상극한·하극한은 Exercise 2.1.39–2.1.41 에 있다."
+    note: "출처의 Exercise 2.1.38(tex:4364)은 lim_{x→x₀−} f(x) 가 (유한하게) 있는 것은 정확히 모든 ε > 0 에 δ > 0 이 있어 x₀ − δ < x₁, x₂ < x₀ 이면 |f(x₁) − f(x₂)| < ε 일 때라는 것을 증명하라는 것이고, 이 항목의 (2)의 (나)이다. 출처의 힌트는 f 가 어떤 구간 (a, x₀) 에서 유계임을 보이고 왼쪽 상극한과 하극한이 같음을 보인 뒤 Exercise 2.1.36 (c)(상극한 = 하극한 이면 극한이 있다)를 쓰라는 것이며, 힌트의 식은 'lim sup_{x→0−}' 로 적혀 있는데 문맥상 x → x₀− 이다. 출처의 왼쪽 상극한(Definition 2.1.10, tex:3816)은 S_f(x; x₀) = sup_{x≤t<x₀} f(t) 의 x → x₀− 극한이다. 이 항목은 상극한을 정의하지 않고, δ 에 따라 줄어드는 집합 위의 하한들의 상한 A 와 상한들의 하한 B 를 직접 잡아 A = B 를 보인다(단조함수의 극한을 거치지 않는다). 출처는 정의역을 구간 (a, x₀) 으로 두지만 이 항목은 자리의 조건만 요구한다. 오른쪽과 두 쪽의 상극한·하극한은 Exercise 2.1.39–2.1.41 에 있다. 반례 '정수점에서만 1 인 함수의 코시 조건'은 Exercise 2.1.26(tex:4187–4211, 어느 빠진 근방에나 |f(x₁) − f(x₂)| ≥ ε₀ 인 두 점이 있으면 극한이 없다는 판정과 (b)의 x → ∞ 판)과 같은 발상이다. 출처 2.2절 Exercise 2.2.31 (a)(tex:5698–5707)는 유계인 열린구간 (a, b) 위에서 고르게 연속인 f 의 f(a+), f(b−) 가 있음을 Exercise 2.1.38 을 힌트로 보이라는 것으로, extension-of-uniformly-continuous-function 의 (1)이 이 항목을 쓰는 길과 같다."
   - ref: lebl-basic-analysis
-    loc: 5.5.2절 Exercises, Exercise 5.5.8 (p.225)
+    loc: 3.5.4절 Exercise 3.5.7 (p.148); 5.5.2절 Exercises, Exercise 5.5.8 (p.225)
     checked: original
-    note: "출처의 Exercise 5.5.8(p.225)은 f : [0, ∞) → ℝ 가 모든 [0, b] 에서 리만 적분가능할 때 ∫_0^∞ f 가 수렴하는 것은 정확히 모든 ε > 0 에 M 이 있어 M ≤ a < b 이면 |∫_a^b f| < ε 일 때라는 것을 보이라는 것이다. 이것은 x ↦ ∫_0^x f 에 이 항목의 (1)의 (라)를 쓴 꼴이다."
+    note: "출처의 Exercise 5.5.8(p.225)은 f : [0, ∞) → ℝ 가 모든 [0, b] 에서 리만 적분가능할 때 ∫_0^∞ f 가 수렴하는 것은 정확히 모든 ε > 0 에 M 이 있어 M ≤ a < b 이면 |∫_a^b f| < ε 일 때라는 것을 보이라는 것이다. 이것은 x ↦ ∫_0^x f 에 이 항목의 (2)의 (라)를 쓴 꼴이다. 확인 질문 '$S = \\mathbb{N}$이고 $\\alpha = \\infty$이면 코시 조건은 무엇인가?'는 ℕ 위의 함수의 ∞ 에서의 극한과 수열의 극한을 맞대어 본다는 점에서 출처 Exercise 3.5.7(p.148)과 같은 발상이다."
 status: reviewed
 review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 지휘자 확인에서 '충분히 작은 x' 의 정의 중복을 고쳤고, 수열 판정의 역방향 대신 코시 판정법으로 증명했다"
 added: 2026-11-29

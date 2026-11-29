@@ -13,7 +13,7 @@ sources:
   - ref: lebl-basic-analysis
     loc: 3.1.5절 Exercises, Exercise 3.1.9, 3.1.14 (p.120–121); 3.5.3절 Compositions, Proposition 3.5.8, Example 3.5.9 (p.147); 3.5.4절 Exercise 3.5.3 (p.148)
     checked: original
-    note: "출처의 Proposition 3.5.8(p.147)은 f : A → B, g : B → ℝ, a, b ∈ ℝ ∪ {−∞, ∞} 가 A, B 의 집적점이고 lim_{x→a} f(x) = b, lim_{y→b} g(y) = c(c ∈ ℝ ∪ {−∞, ∞})이며 b ∈ B 이면 g(b) = c 라고 할 때 lim_{x→a} g(f(x)) = c 라는 것이고, 증명은 Exercise 3.5.3 으로 둔다. 실수일 때는 Exercise 3.1.9(p.120)이고, Exercise 3.1.14(p.121, Challenging)는 g(c₂) = L 의 가정이 필요함을 보이라는 것이다. 이 항목의 (3)이 실수 a, b, L 의 Exercise 3.1.9 이고, (2)는 그 가정 대신 '안쪽 함수가 b 를 값으로 갖지 않는다'를 두어 한쪽·±∞ 의 자리를 한 꼴로 묶은 것이다. 반례 '안쪽 함수가 극한값을 계속 갖는 경우'는 Exercise 3.1.14 의 요구와 같은 발상이다. 출처의 Example 3.5.9 는 e^{−x²+x} → 0 을 −x² + x → −∞ 와 e^y → 0(y → −∞)으로 얻으며, 예시 '$(1 + x^2)^{-1}$의 $\\infty$에서의 극한'은 안쪽이 ±∞ 로 발산하는 꼴을 쓰는 같은 발상이다."
+    note: "출처의 Proposition 3.5.8(p.147)은 f : A → B, g : B → ℝ, a, b ∈ ℝ ∪ {−∞, ∞} 가 A, B 의 집적점이고 lim_{x→a} f(x) = b, lim_{y→b} g(y) = c(c ∈ ℝ ∪ {−∞, ∞})이며 b ∈ B 이면 g(b) = c 라고 할 때 lim_{x→a} g(f(x)) = c 라는 것이고, 증명은 Exercise 3.5.3 으로 둔다. 실수일 때는 Exercise 3.1.9(p.120)이고, Exercise 3.1.14(p.121, Challenging)는 g(c₂) = L 의 가정이 필요함을 보이라는 것이다. 이 항목의 (3)은 b, L 이 실수일 때의 Exercise 3.1.9 를 α 가 어느 자리여도 되게 한 꼴이고, (2)는 그 가정 대신 '안쪽 함수가 b 를 값으로 갖지 않는다'를 두어 한쪽·±∞ 의 자리를 한 꼴로 묶은 것이다. 반례 '안쪽 함수가 극한값을 계속 갖는 경우'는 Exercise 3.1.14 의 요구와 같은 발상이다. 출처의 Example 3.5.9 는 e^{−x²+x} → 0 을 −x² + x → −∞ 와 e^y → 0(y → −∞)으로 얻으며, 예시 '$(1 + x^2)^{-1}$의 $\\infty$에서의 극한'은 안쪽이 ±∞ 로 발산하는 꼴을 쓰는 같은 발상이다."
   - ref: trench-real-analysis
     loc: "2.1 Functions and Limits, 소절 Infinite Limits, Example 2.1.12 (trench_real_analysis.tex:3537–3556); 연습문제 2.1.15, 2.1.25 (tex:4067–4078, 4177–4186)"
     checked: original

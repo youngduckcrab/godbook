@@ -10,9 +10,9 @@ summary: "[a, b] 의 분할 P 의 작은 구간의 길이 가운데 가장 큰 �
 requires: [set, subset, set-operations, mathematical-induction, finite-set, number-of-elements-is-unique, disjoint-union-count, prime-number, well-ordering-principle, real-number-arithmetic, real-order-axioms, order-properties-of-reals, upper-bound-and-supremum, interval, maximum-of-finite-set, finite-sum-of-reals, linearity-and-order-of-finite-sums, partition-of-an-interval, refinement-of-a-partition, uniform-partition]
 sources:
   - ref: trench-real-analysis
-    loc: "3.1 Definition of the Integral, 절 첫머리의 분할과 norm 의 문단 (trench_real_analysis.tex:8609–8636); 3.2 Existence of the Integral, Lemma 3.2.1 의 증명 (tex:9490–9506)"
+    loc: "3.1 Definition of the Integral, 절 첫머리의 분할과 norm 의 문단 (trench_real_analysis.tex:8603–8637); 3.2 Existence of the Integral, Lemma 3.2.1 의 증명 (tex:9486–9506)"
     checked: original
-    note: "출처(tex:8623–8630)는 분할의 작은 구간의 길이 가운데 가장 큰 것을 분할의 norm 이라 하고 ‖P‖ = max_{1≤i≤n}(x_i − x_{i−1}) 로 쓴다. 이 사이트는 ‖·‖ 를 내적공간의 노름에, |P| 를 원소의 개수에 쓰므로, 같은 값을 '메시'라 부르고 mesh P 로 쓴다. 이름 '메시'(mesh)는 출처에 없다(검색어 'mesh' 0건). 이 항목의 (1)은 길이의 집합이 유한집합임을 귀납으로 보여 그 최댓값이 있다는 것을 증명한다. (4)의 (ii)(세분하면 메시가 커지지 않는다)는 출처 Lemma 3.2.1 의 증명(tex:9502–9503)이 점을 하나씩 더한 분할에 대해 '‖P^{(k)}‖ ≤ ‖P^{(k−1)}‖' 이라고만 적고 쓰는 사실이다. 출처의 세분의 정의(tex:8631–8636, P 의 모든 분할점이 P′ 의 분할점)는 이 사이트의 refinement-of-a-partition 과 같다."
+    note: "출처(tex:8623–8630)는 분할의 작은 구간의 길이 가운데 가장 큰 것을 분할의 norm 이라 하고 ‖P‖ = max_{1≤i≤n}(x_i − x_{i−1}) 로 쓴다. 이 사이트는 ‖·‖ 를 내적공간의 노름에, |P| 를 원소의 개수에 쓰므로, 같은 값을 '메시'라 부르고 mesh P 로 쓴다. 이름 '메시'(mesh)는 출처에 없다(검색어 'mesh' 0건). 이 항목의 (1)은 길이의 집합이 유한집합임을 귀납으로 보여 그 최댓값이 있다는 것을 증명한다. (4)의 (ii)(세분하면 메시가 커지지 않는다)는 출처 Lemma 3.2.1 의 증명(tex:9501–9502)이 점을 하나씩 더한 분할에 대해 '‖P^{(k)}‖ ≤ ‖P^{(k−1)}‖' 이라고만 적고 쓰는 사실이다. 출처의 세분의 정의(tex:8632–8637, P 의 모든 분할점이 P′ 의 분할점)는 이 사이트의 refinement-of-a-partition 과 같다. 예시 '점 하나를 더할 때의 메시'는 출처 Lemma 3.2.1 의 증명(tex:9486–9502)이 점을 하나씩 더해 P^{(1)}, P^{(2)}, … 를 만들며 노름을 비교하는 것과 같은 발상이다."
   - ref: lebl-basic-analysis
     loc: 5.1절(5.1.4 소절) 연습문제 5.1.12, 5.1.13 (p.190); 5.2절(5.2.3 소절) Lemma 5.2.7 의 증명 (p.195)
     checked: original
