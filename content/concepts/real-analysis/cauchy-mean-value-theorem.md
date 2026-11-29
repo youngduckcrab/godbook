@@ -53,8 +53,8 @@ added: 2026-11-29
      $$
      \frac{f(x) - f(t)}{g(x) - g(t)} = \frac{f'(c)}{g'(c)}
      $$
-     인 것이 있다. 이 $c$는 $I$의 원소이다.
-   - (iii) $K$가 $I$의 부분집합인 구간이고 $E$가 $\mathbb{R}$의 부분집합이며, $K$의 모든 점 $u$에서 $f'(u)/g'(u) \in E$라 하자. 그러면 $x \ne t$인 $K$의 모든 원소 $x$, $t$에서 $\bigl(f(x) - f(t)\bigr)/\bigl(g(x) - g(t)\bigr) \in E$이다. 특히 실수 $L$과 양의 실수 $\varepsilon$에 대하여 $K$의 모든 점 $u$에서 $|f'(u)/g'(u) - L| < \varepsilon$이면 $x \ne t$인 $K$의 모든 $x$, $t$에서 $\left|\bigl(f(x) - f(t)\bigr)/\bigl(g(x) - g(t)\bigr) - L\right| < \varepsilon$이고, 실수 $M$에 대하여 $K$의 모든 점 $u$에서 $M < f'(u)/g'(u)$이면 $x \ne t$인 $K$의 모든 $x$, $t$에서 $M < \bigl(f(x) - f(t)\bigr)/\bigl(g(x) - g(t)\bigr)$이다.
+     인 것이 있다. 이 $c$는 $I$의 원소이다. 이 차의 비를 $Q(x, t)$로 쓴다.
+   - (iii) $K$가 $I$의 부분집합인 구간이고 $E$가 $\mathbb{R}$의 부분집합이며, $K$의 모든 점 $u$에서 $f'(u)/g'(u) \in E$라 하자. 그러면 $x \ne t$인 $K$의 모든 원소 $x$, $t$에서 $Q(x, t) \in E$이다. 특히 실수 $L$과 양의 실수 $\varepsilon$에 대하여 $K$의 모든 점 $u$에서 $|f'(u)/g'(u) - L| < \varepsilon$이면 $x \ne t$인 $K$의 모든 $x$, $t$에서 $|Q(x, t) - L| < \varepsilon$이고, 실수 $M$에 대하여 $K$의 모든 점 $u$에서 $M < f'(u)/g'(u)$이면 $x \ne t$인 $K$의 모든 $x$, $t$에서 $M < Q(x, t)$이다.
 :::
 
 :::english
@@ -87,8 +87,8 @@ Closed intervals, open intervals and intervals are as in the entry on intervals;
      $$
      \frac{f(x) - f(t)}{g(x) - g(t)} = \frac{f'(c)}{g'(c)}.
      $$
-     This $c$ is an element of $I$.
-   - (iii) Let $K$ be an interval that is a subset of $I$, let $E$ be a subset of $\mathbb{R}$, and suppose $f'(u)/g'(u) \in E$ for every point $u$ of $K$. Then $\bigl(f(x) - f(t)\bigr)/\bigl(g(x) - g(t)\bigr) \in E$ for all elements $x \ne t$ of $K$. In particular, for a real number $L$ and a positive real number $\varepsilon$, if $|f'(u)/g'(u) - L| < \varepsilon$ for every point $u$ of $K$, then $\left|\bigl(f(x) - f(t)\bigr)/\bigl(g(x) - g(t)\bigr) - L\right| < \varepsilon$ for all $x \ne t$ in $K$; and for a real number $M$, if $M < f'(u)/g'(u)$ for every point $u$ of $K$, then $M < \bigl(f(x) - f(t)\bigr)/\bigl(g(x) - g(t)\bigr)$ for all $x \ne t$ in $K$.
+     This $c$ is an element of $I$. We write this quotient of differences as $Q(x, t)$.
+   - (iii) Let $K$ be an interval that is a subset of $I$, let $E$ be a subset of $\mathbb{R}$, and suppose $f'(u)/g'(u) \in E$ for every point $u$ of $K$. Then $Q(x, t) \in E$ for all elements $x \ne t$ of $K$. In particular, for a real number $L$ and a positive real number $\varepsilon$, if $|f'(u)/g'(u) - L| < \varepsilon$ for every point $u$ of $K$, then $|Q(x, t) - L| < \varepsilon$ for all $x \ne t$ in $K$; and for a real number $M$, if $M < f'(u)/g'(u)$ for every point $u$ of $K$, then $M < Q(x, t)$ for all $x \ne t$ in $K$.
 :::
 
 ## 직관
@@ -124,14 +124,14 @@ $h(a)$와 $h(b)$를 전개하면 둘 다 $g(b)f(a) - f(b)g(a)$가 된다.
   $$
   \begin{aligned}
   h(a) &= \bigl(g(b) - g(a)\bigr) f(a) \\
-  &\qquad - \bigl(f(b) - f(a)\bigr) g(a) \\
+  &\quad - \bigl(f(b) - f(a)\bigr) g(a) \\
   &= g(b)f(a) - g(a)f(a) \\
-  &\qquad - f(b)g(a) + f(a)g(a) \\
+  &\quad - f(b)g(a) + f(a)g(a) \\
   &= g(b)f(a) - f(b)g(a), \\
   h(b) &= \bigl(g(b) - g(a)\bigr) f(b) \\
-  &\qquad - \bigl(f(b) - f(a)\bigr) g(b) \\
+  &\quad - \bigl(f(b) - f(a)\bigr) g(b) \\
   &= g(b)f(b) - g(a)f(b) \\
-  &\qquad - f(b)g(b) + f(a)g(b) \\
+  &\quad - f(b)g(b) + f(a)g(b) \\
   &= g(b)f(a) - f(b)g(a)
   \end{aligned}
   $$
