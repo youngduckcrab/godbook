@@ -6,14 +6,14 @@ kind: theorem
 field: real-analysis
 msc: ["40A30"]
 level: undergrad
-summary: 0부터 번호가 붙은 수열 (c_n) 의 급수가 수렴하면 c_n xⁿ 의 함수항 급수는 닫힌구간 [0, 1] 위에서 고르게 수렴하고 합 함수는 연속이며, 그래서 0 ≤ x < 1 에서의 합은 x 가 1 로 갈 때 Σ c_n 으로 수렴한다. 부분합으로 바꾸어 더하기로 얻는 어림, 중심이 a 인 멱급수가 a + r 이나 a − r 에서 수렴할 때의 꼴, 수렴 반지름의 끝점에서의 꼴을 함께 진술한다.
-requires: [natural-numbers-are-infinite, prime-number, well-ordering-principle, real-number-arithmetic, order-properties-of-reals, absolute-value, triangle-inequality, interval, power-of-a-real-number, sequence, cluster-point, real-valued-function, limit-of-a-function, continuous-function, continuity-of-sum-and-product, composition-of-continuous-functions, continuously-differentiable, natural-logarithm, series-and-partial-sums, linearity-of-series, basic-limits, terms-of-convergent-series-tend-to-zero, alternating-series-test, finite-sum-of-reals, splitting-and-shifting-finite-sums, linearity-and-order-of-finite-sums, telescoping-sum, summation-by-parts, series-indexed-from-zero, pointwise-convergence, uniform-convergence, finite-sums-of-functions, series-of-functions, termwise-continuity-and-integration, power-series, radius-of-convergence, power-series-converges-uniformly, power-series-examples, logarithm-power-series]
+summary: 0부터 번호가 붙은 수열 (c_n) 의 급수가 수렴하면 c_n xⁿ 의 함수항 급수는 닫힌구간 [0, 1] 위에서 고르게 수렴하고 합 함수는 연속이며, 그래서 0 ≤ x < 1 에서의 합은 x 가 1 로 갈 때 Σ c_n 으로 수렴한다. 부분합으로 바꾸어 더하기로 얻는 어림, 중심이 a 인 멱급수가 a + r 이나 a − r 에서 수렴할 때의 꼴, 수렴 반지름의 끝점에서의 꼴과 그것들을 한쪽 극한으로 쓴 꼴을 함께 진술한다.
+requires: [natural-numbers-are-infinite, prime-number, well-ordering-principle, real-number-arithmetic, order-properties-of-reals, absolute-value, triangle-inequality, interval, power-of-a-real-number, sequence, cluster-point, real-valued-function, limit-of-a-function, one-sided-limit, continuous-function, continuity-of-sum-and-product, composition-of-continuous-functions, continuously-differentiable, natural-logarithm, series-and-partial-sums, linearity-of-series, basic-limits, terms-of-convergent-series-tend-to-zero, alternating-series-test, finite-sum-of-reals, splitting-and-shifting-finite-sums, linearity-and-order-of-finite-sums, telescoping-sum, summation-by-parts, series-indexed-from-zero, pointwise-convergence, uniform-convergence, finite-sums-of-functions, series-of-functions, termwise-continuity-and-integration, power-series, radius-of-convergence, power-series-converges-uniformly, power-series-examples, logarithm-power-series]
 proof: full
 sources:
   - ref: trench-real-analysis
     loc: "4.5절 Power Series 의 소절 Abel's Theorem 의 Theorem 4.5.12 [Abel's Theorem] 과 그 증명 (trench_real_analysis.tex:19460–19545), Example 4.5.16 (tex:19550–19564); 4.5절 연습문제의 Exercise 4.5.31 (tex:19887–19911); 4.5절의 Example 4.5.11 (tex:19204–19218), Example 4.5.2 (tex:18628–18641); 4.3절 Dirichlet's Test for Series 소절의 Corollary 4.3.21 (tex:15888–15899)"
     checked: original
-    note: "출처 Theorem 4.5.12(tex:19470–19485)는 수렴 반지름 R 이 유한인 멱급수 f(x) = Σ a_n(x − x₀)ⁿ 이 (a) x₀ + R 에서 수렴하면 lim_{x→(x₀+R)−} f(x) = Σ a_n Rⁿ, (b) x₀ − R 에서 수렴하면 lim_{x→(x₀−R)+} f(x) = Σ (−1)ⁿ a_n Rⁿ 이라고 진술한다. 이 항목의 (5)가 이것과 같은 내용이다. 출처의 증명(tex:19487–19545)은 먼저 Σ b_n = s 인 g(y) = Σ b_n yⁿ 에 대해 lim_{y→1−} g(y) = s 를 보인다: Example 4.5.11(tex:19204–19218, g(x)/(1 − x) = Σ s_n xⁿ) 로 g(y) = (1 − y)Σ s_n yⁿ 을 얻고, g(y) − s = (1 − y)Σ (s_n − s)yⁿ 을 번호 N 앞뒤로 나누어 2ε 로 누른 뒤, b_n = a_n Rⁿ, g(y) = f(x₀ + Ry) 로 (a)를 얻는다. 이 항목의 (3), (4)는 수렴 반지름 대신 수렴하는 점까지의 거리 r 로 진술하고, r 이 수렴 반지름일 필요는 없다. 이 항목은 출처의 증명 대신 Exercise 4.5.31(tex:19887–19911)의 길을 따른다: (a) Σ b_n 이 수렴하면 Σ b_n xⁿ 이 [0, 1] 에서 고르게 수렴한다는 것(힌트는 부분합으로 바꾸어 더하기로 |b_n xⁿ + ⋯ + b_m x^m| < 2ε 를 보이라고 하고, 'This is also known as Abel's theorem' 이라 적는다), (b) (a)로 본문이 증명한 g 에 관한 꼴을 얻는 것. 이 항목의 (2)가 그 (a)이고, (1)은 힌트의 어림을 2ε 대신 η x^{m+1} 로 진술한 것이다. 힌트의 범위는 0 ≤ x < 1 이고 연습문제의 진술은 [0, 1] 이다. (3)과 (4)는 출처 증명의 마지막 줄의 치환 g(y) = f(x₀ ± Ry) 를 항마다 c_n(x − a)ⁿ = (c_n(x₀ − a)ⁿ)tⁿ 으로 옮긴 것이다. 출처는 한쪽 극한으로 진술하고, 이 항목은 (2)–(4)에서 제한 s|_{[0,1)} 등의 극한으로, (5)에서 열린구간 위의 f 의 극한으로 쓴다. 4.3절 Dirichlet's Test for Series 소절의 Corollary 4.3.21 [Abel's Test](tex:15888–15899)는 a_{n+1} ≤ a_n, lim a_n = 0, |b_k + ⋯ + b_n| ≤ M 이면 Σ a_n b_n 이 수렴한다는 것이고, 이 사이트의 dirichlet-test 의 (1)과 같은 꼴이다. 이 항목의 정리와는 다른 진술이다. 반례 '계수가 $(-1)^n$인 멱급수'는 출처 Example 4.5.16(tex:19550–19564)과 같은 대상, 같은 결론(1/(1 + x) 는 1 에서 1/2 로 가지만 x = 1 에서 급수는 발산하므로 정리의 역이 거짓)이다. 예시 '교대 조화급수의 합을 (2)로 다시 얻기'는 같은 Example 4.5.16 의 둘째 부분(항별 적분으로 얻은 log(1 + x) 의 급수에 정리를 써서 log 2 를 얻는 것)과 같은 발상이다. 그 예의 마지막 식은 log 2 = Σ_{n≥0} (−1)^{n+1}/(n + 1) 로 적혀 있는데, 이 급수의 합은 −log 2 이다(첫 항이 −1). 확인 질문 '중심이 $0$이고 $c_0 = 0$, 자연수 $n$에서 $c_n = 1/n$인 멱급수에 (3)과 (4) 가운데 어느 것을 쓸 수 있는가?'의 멱급수는 출처 Example 4.5.2(tex:18628–18641, Σ xⁿ/n 은 x = −1 에서 조건수렴하고 x = 1 에서 발산)와 같은 대상이다."
+    note: "출처 Theorem 4.5.12(tex:19470–19485)는 수렴 반지름 R 이 유한인 멱급수 f(x) = Σ a_n(x − x₀)ⁿ 이 (a) x₀ + R 에서 수렴하면 lim_{x→(x₀+R)−} f(x) = Σ a_n Rⁿ, (b) x₀ − R 에서 수렴하면 lim_{x→(x₀−R)+} f(x) = Σ (−1)ⁿ a_n Rⁿ 이라고 진술한다. 이 항목의 (5)가 이것과 같은 내용이다. 출처의 증명(tex:19487–19545)은 먼저 Σ b_n = s 인 g(y) = Σ b_n yⁿ 에 대해 lim_{y→1−} g(y) = s 를 보인다: Example 4.5.11(tex:19204–19218, g(x)/(1 − x) = Σ s_n xⁿ) 로 g(y) = (1 − y)Σ s_n yⁿ 을 얻고, g(y) − s = (1 − y)Σ (s_n − s)yⁿ 을 번호 N 앞뒤로 나누어 2ε 로 누른 뒤, b_n = a_n Rⁿ, g(y) = f(x₀ + Ry) 로 (a)를 얻는다. 이 항목의 (3), (4)는 수렴 반지름 대신 수렴하는 점까지의 거리 r 로 진술하고, r 이 수렴 반지름일 필요는 없다. 이 항목은 출처의 증명 대신 Exercise 4.5.31(tex:19887–19911)의 길을 따른다: (a) Σ b_n 이 수렴하면 Σ b_n xⁿ 이 [0, 1] 에서 고르게 수렴한다는 것(힌트는 부분합으로 바꾸어 더하기로 |b_n xⁿ + ⋯ + b_m x^m| < 2ε 를 보이라고 하고, 'This is also known as Abel's theorem' 이라 적는다), (b) (a)로 본문이 증명한 g 에 관한 꼴을 얻는 것. 이 항목의 (2)가 그 (a)이고, (1)은 힌트의 어림을 2ε 대신 η x^{m+1} 로 진술한 것이다. 힌트의 범위는 0 ≤ x < 1 이고 연습문제의 진술은 [0, 1] 이다. (3)과 (4)는 출처 증명의 마지막 줄의 치환 g(y) = f(x₀ ± Ry) 를 항마다 c_n(x − a)ⁿ = (c_n(x₀ − a)ⁿ)tⁿ 으로 옮긴 것이다. 출처는 한쪽 극한으로 진술하고, 이 항목은 (2)–(4)에서 제한 s|_{[0,1)} 등의 극한으로, (5)에서 열린구간 위의 f 의 극한으로 쓴 뒤, (6)에서 한쪽 극한으로도 쓴다. (6)의 (iii)이 출처 Theorem 4.5.12 의 꼴이다. 4.3절 Dirichlet's Test for Series 소절의 Corollary 4.3.21 [Abel's Test](tex:15888–15899)는 a_{n+1} ≤ a_n, lim a_n = 0, |b_k + ⋯ + b_n| ≤ M 이면 Σ a_n b_n 이 수렴한다는 것이고, 이 사이트의 dirichlet-test 의 (1)과 같은 꼴이다. 이 항목의 정리와는 다른 진술이다. 반례 '계수가 $(-1)^n$인 멱급수'는 출처 Example 4.5.16(tex:19550–19564)과 같은 대상, 같은 결론(1/(1 + x) 는 1 에서 1/2 로 가지만 x = 1 에서 급수는 발산하므로 정리의 역이 거짓)이다. 예시 '교대 조화급수의 합을 (2)로 다시 얻기'는 같은 Example 4.5.16 의 둘째 부분(항별 적분으로 얻은 log(1 + x) 의 급수에 정리를 써서 log 2 를 얻는 것)과 같은 발상이다. 그 예의 마지막 식은 log 2 = Σ_{n≥0} (−1)^{n+1}/(n + 1) 로 적혀 있는데, 이 급수의 합은 −log 2 이다(첫 항이 −1). 확인 질문 '중심이 $0$이고 $c_0 = 0$, 자연수 $n$에서 $c_n = 1/n$인 멱급수에 (3)과 (4) 가운데 어느 것을 쓸 수 있는가?'의 멱급수는 출처 Example 4.5.2(tex:18628–18641, Σ xⁿ/n 은 x = −1 에서 조건수렴하고 x = 1 에서 발산)와 같은 대상이다."
   - ref: lebl-basic-analysis
     loc: "2.5.7절 Exercises 의 Exercise 2.5.17 (p.99); 2.6.5절 Power series 의 Example 2.6.8 (p.106–107)"
     checked: original
@@ -48,6 +48,17 @@ added: 2026-11-29
 5. (수렴 반지름의 끝점) 중심이 $a$이고 계수가 $(c_n)_{n \ge 0}$인 멱급수에서 $A$가 위로 유계이고 $0 < \rho$라 하자. $I = (a - \rho, a + \rho)$이고 $f : I \to \mathbb{R}$가 멱급수가 $I$ 위에 나타내는 함수이다. $a + \rho$와 $a - \rho$는 $I$의 집적점이다.
    - (i) 멱급수가 $a + \rho$에서 수렴하면 $f$는 $a + \rho$에서 $\sum_{n=0}^{\infty} c_n \rho^n$으로 수렴한다.
    - (ii) 멱급수가 $a - \rho$에서 수렴하면 $f$는 $a - \rho$에서 $\sum_{n=0}^{\infty} c_n (-\rho)^n$으로 수렴한다.
+6. (한쪽 극한으로 쓰기) 한쪽 극한, 집합 $A_{<c}$, $A_{>c}$와 기호 $\lim_{x \to c^-}$, $\lim_{x \to c^+}$는 [[one-sided-limit|한쪽 극한]]의 것이다.
+   - (i) (2)의 $s$는 $1$에서 왼쪽에서 $\sum_{n=0}^{\infty} c_n$으로 수렴한다. 곧 $\lim_{x \to 1^-} s(x) = \sum_{n=0}^{\infty} c_n$이다.
+   - (ii) (3)의 $s$는 $a + r$에서 왼쪽에서 $\sum_{n=0}^{\infty} c_n r^n$으로, (4)의 $s$는 $a - r$에서 오른쪽에서 $\sum_{n=0}^{\infty} c_n (-r)^n$으로 수렴한다.
+   - (iii) (5)의 (i)의 경우 $f$는 $a + \rho$에서 왼쪽에서 $\sum_{n=0}^{\infty} c_n \rho^n$으로 수렴하고, (5)의 (ii)의 경우 $f$는 $a - \rho$에서 오른쪽에서 $\sum_{n=0}^{\infty} c_n (-\rho)^n$으로 수렴한다. 곧
+     $$
+     \begin{aligned}
+     \lim_{x \to (a + \rho)^-} f(x) &= \sum_{n=0}^{\infty} c_n \rho^n, \\
+     \lim_{x \to (a - \rho)^+} f(x) &= \sum_{n=0}^{\infty} c_n (-\rho)^n
+     \end{aligned}
+     $$
+     이다(각각 그 점에서 멱급수가 수렴할 때).
 :::
 
 :::english
@@ -74,6 +85,17 @@ Power series, convergence at $x$ and the sum $\sum_{n=0}^{\infty} c_n (x - a)^n$
 5. (Endpoints of the radius of convergence) For the power series with center $a$ and coefficients $(c_n)_{n \ge 0}$, suppose $A$ is bounded above and $0 < \rho$. Then $I = (a - \rho, a + \rho)$, and let $f : I \to \mathbb{R}$ be the function the power series represents on $I$. The points $a + \rho$ and $a - \rho$ are cluster points of $I$.
    - (i) If the power series converges at $a + \rho$, then $f$ converges to $\sum_{n=0}^{\infty} c_n \rho^n$ at $a + \rho$.
    - (ii) If the power series converges at $a - \rho$, then $f$ converges to $\sum_{n=0}^{\infty} c_n (-\rho)^n$ at $a - \rho$.
+6. (Writing with one-sided limits) One-sided limits, the sets $A_{<c}$, $A_{>c}$ and the notation $\lim_{x \to c^-}$, $\lim_{x \to c^+}$ are as in the entry on one-sided limits.
+   - (i) The function $s$ of (2) converges to $\sum_{n=0}^{\infty} c_n$ from the left at $1$; that is, $\lim_{x \to 1^-} s(x) = \sum_{n=0}^{\infty} c_n$.
+   - (ii) The function $s$ of (3) converges to $\sum_{n=0}^{\infty} c_n r^n$ from the left at $a + r$, and the function $s$ of (4) converges to $\sum_{n=0}^{\infty} c_n (-r)^n$ from the right at $a - r$.
+   - (iii) In the case of (5)(i), $f$ converges to $\sum_{n=0}^{\infty} c_n \rho^n$ from the left at $a + \rho$, and in the case of (5)(ii), $f$ converges to $\sum_{n=0}^{\infty} c_n (-\rho)^n$ from the right at $a - \rho$; that is,
+     $$
+     \begin{aligned}
+     \lim_{x \to (a + \rho)^-} f(x) &= \sum_{n=0}^{\infty} c_n \rho^n, \\
+     \lim_{x \to (a - \rho)^+} f(x) &= \sum_{n=0}^{\infty} c_n (-\rho)^n
+     \end{aligned}
+     $$
+     (each when the power series converges at that point).
 :::
 
 ## 직관
@@ -162,7 +184,13 @@ $$
 
 (i) $U = \{x \in I : |x - (a + \rho)| < \rho\}$로 두자. [[absolute-value|절댓값]]의 (8)에 의해 $|x - (a + \rho)| < \rho$인 것은 정확히 $a < x < a + 2\rho$일 때이고, $x \in I$는 $a - \rho < x < a + \rho$이므로, 순서 성질 (1)의 (v)에 의해 $U = (a, a + \rho)$이다. (3)을 $r = \rho$로 쓰면 연속함수 $s : [a, a + \rho] \to \mathbb{R}$가 있고, $U \subseteq [a, a + \rho]$이며([[interval]]의 (3)) $U$의 모든 점 $x$에서 $f(x) = s(x)$이다. 따라서 $f|_U = s|_U$이다. $a + \rho$는 [[cluster-point]]의 (5)에 의해 $U$의 집적점이다. $s$는 연속함수이고 $a + \rho$는 [[cluster-point]]의 (5)에 의해 $[a, a + \rho]$의 집적점이므로, [[continuous-function]]의 (3)에 의해 $s$는 $a + \rho$에서 $s(a + \rho) = \sum_{n=0}^{\infty} c_n \rho^n$으로 수렴한다. 따라서 [[limit-of-a-function]]의 (7)에 의해 $s|_U$, 곧 $f|_U$도 $a + \rho$에서 그 수로 수렴한다. 같은 항목의 (8)을 $\delta_0 = \rho$로 쓰면 $f$는 $a + \rho$에서 $\sum_{n=0}^{\infty} c_n \rho^n$으로 수렴한다.
 
-(ii) $U' = \{x \in I : |x - (a - \rho)| < \rho\}$로 두면, 절댓값의 (8)에 의해 $|x - (a - \rho)| < \rho$인 것은 정확히 $a - 2\rho < x < a$일 때이므로 $U' = (a - \rho, a)$이다. (4)를 $r = \rho$로 쓰면 연속함수 $s : [a - \rho, a] \to \mathbb{R}$가 있고 $U' \subseteq [a - \rho, a]$, $f|_{U'} = s|_{U'}$이다. 앞과 같이 [[cluster-point]]의 (5)와 [[continuous-function]]의 (3)에 의해 $s$는 $a - \rho$에서 $s(a - \rho) = \sum_{n=0}^{\infty} c_n (-\rho)^n$으로 수렴하고, 같은 (5)에 의해 $a - \rho$는 $U'$의 집적점이므로, [[limit-of-a-function]]의 (7)과 (8)에 의해 $f$는 $a - \rho$에서 $\sum_{n=0}^{\infty} c_n (-\rho)^n$으로 수렴한다. $\blacksquare$
+(ii) $U' = \{x \in I : |x - (a - \rho)| < \rho\}$로 두면, 절댓값의 (8)에 의해 $|x - (a - \rho)| < \rho$인 것은 정확히 $a - 2\rho < x < a$일 때이므로 $U' = (a - \rho, a)$이다. (4)를 $r = \rho$로 쓰면 연속함수 $s : [a - \rho, a] \to \mathbb{R}$가 있고 $U' \subseteq [a - \rho, a]$, $f|_{U'} = s|_{U'}$이다. 앞과 같이 [[cluster-point]]의 (5)와 [[continuous-function]]의 (3)에 의해 $s$는 $a - \rho$에서 $s(a - \rho) = \sum_{n=0}^{\infty} c_n (-\rho)^n$으로 수렴하고, 같은 (5)에 의해 $a - \rho$는 $U'$의 집적점이므로, [[limit-of-a-function]]의 (7)과 (8)에 의해 $f$는 $a - \rho$에서 $\sum_{n=0}^{\infty} c_n (-\rho)^n$으로 수렴한다.
+
+**6의 증명.** (i) $x \in [0, 1]$이고 $x < 1$인 것은 정확히 $0 \le x < 1$일 때이므로 $[0, 1]_{<1} = [0, 1)$이다. (2)에 의해 $1$은 $[0, 1)$의 집적점이고 $s|_{[0, 1)}$은 $1$에서 $\sum_{n=0}^{\infty} c_n$으로 수렴하므로, [[one-sided-limit|한쪽 극한]]의 정의에 의해 $s$는 $1$에서 왼쪽에서 그 수로 수렴한다.
+
+(ii) 같은 방법으로 $[a, a + r]_{<a + r} = [a, a + r)$이고 $[a - r, a]_{>a - r} = (a - r, a]$이므로, (3)과 (4)의 마지막 문장이 한쪽 극한의 정의 그대로이다.
+
+(iii) $I = (a - \rho, a + \rho)$의 모든 원소는 $a + \rho$보다 작고 $a - \rho$보다 크다. [[one-sided-limit]]의 (6)의 (iv)에 의해 $f$가 $a + \rho$에서 왼쪽에서 $L$로 수렴하는 것은 정확히 $a + \rho$가 $I$의 집적점이고 $f$가 $a + \rho$에서 $L$로 수렴할 때이고, 이것을 (8)로 오른쪽에 바꾼 것에 의해 $a - \rho$에서도 같다. (5)에 의해 결론을 얻는다. $\blacksquare$
 :::
 
 ## 예시와 반례
