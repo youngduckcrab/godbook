@@ -183,6 +183,8 @@ function lintBody(file, body, requires, self) {
   for (const m of text.matchAll(/\[\[[a-z0-9-]+\|[^\]]*\$[^\]]*\]\]/g)) warn(file, `링크의 표시말에 수식($)이 있다: ${m[0].slice(0, 60)}`);
   // 표시말에 대괄호가 있으면(예: 구간 [0, ∞]) 링크가 풀리지 않고 [[ 가 그대로 보인다.
   for (const m of text.matchAll(/\[\[[a-z0-9-]+\|[^\]\n]*\[[^\n]*?\]\]/g)) warn(file, `링크의 표시말에 대괄호가 있다: ${m[0].slice(0, 60)}`);
+  // 링크 안에 쉼표로 여러 id 를 적으면(requires 를 고치다 본문까지 바뀐 사고) 링크가 풀리지 않는다.
+  for (const m of text.matchAll(/\[\[[a-z0-9-]+\s*,[^\]\n]*\]\]/g)) warn(file, `링크 안에 쉼표로 이은 id 가 있다: ${m[0].slice(0, 60)}`);
   // 탭과 제어 문자: \\text 의 \\t 가 탭으로 바뀌는 사고가 있었다. 화면에서 수식이 깨진다.
   text.split('\n').forEach((line, i) => { if (/[\x00-\x09\x0b-\x1f]/.test(line)) warn(file, `본문 ${i + 1}번째 줄에 탭이나 제어 문자가 있다`); });
   // 수식 구분 기호: 본문의 한 문단(줄) 안에서 $ 의 개수가 홀수이면 수식이 깨져 보인다.

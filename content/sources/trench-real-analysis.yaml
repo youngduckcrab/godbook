@@ -1,0 +1,11 @@
+type: book
+authors: [William F. Trench]
+title: Introduction to Real Analysis
+edition: "Free Hyperlinked Edition 2.04 (December 2013). GitHub 저장소 schuelaw/TrenchRealAnalysis 의 커밋 30c6bd46cdab2eab3b4009477edc748afbc37d2b 에 있는 원본 LaTeX trench_real_analysis.tex"
+year: 2013
+publisher: "저자가 Trinity University 에서 공개한 판. 원본 판권 부분은 이 책이 앞서 Pearson Education 에서 나왔다고 적는다(ISBN 0-13-045786-8)"
+url: https://digitalcommons.trinity.edu/mono/7/
+isbn: 0-13-045786-8
+access: open
+license: "CC BY-NC-SA 3.0 Unported (원본 표지의 허락 문구)"
+note: "저자가 무료로 공개하는 교재이다. 원본 trench_real_analysis.tex 의 표지 부분(줄 51–64)이 이 책을 Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License 로 복사·수정·재배포할 수 있다고 적고, 판 표시 'Free Hyperlinked Edition 2.04 December 2013'(줄 109)과 'This book was published previously by Pearson Education'(줄 112)을 적는다. 저자 쪽 주소(digitalcommons.trinity.edu, ramanujan.math.trinity.edu)에서는 받지 못했고, 그 LaTeX 원본을 옮겨 둔 GitHub 저장소 schuelaw/TrenchRealAnalysis(README 가 위 주소의 원본을 조금 고친 판이라고 적는다)의 커밋 30c6bd46cdab2eab3b4009477edc748afbc37d2b 에서 trench_real_analysis.tex(sha256 8587b9a51376d5b9cd1db75a24771d575097950e8ad14d865f45647f0d235dda, 42227줄)를 받아 기준으로 삼는다. 저장소의 README 는 같은 저장소의 trench.tex 가 그림을 png 로 바꾼 판이고 trench_real_analysis.tex 가 원래의 eps 판 원본이라고 적는다. PDF 를 받거나 컴파일하지 않았으므로 쪽 번호가 없고, 이 사이트의 loc 는 절 번호와 제목, 소절(원본의 \\boxit 제목), 원본의 번호(정리·보조정리·따름정리·정의가 절마다 한 카운터를 쓰고 예와 연습문제는 따로 센다 — 같은 저장소의 wtrench.sty 의 정의), 원본 파일의 줄(trench_real_analysis.tex:<줄>)로 적는다. 극한의 정의는 '빠진 근방에서 정의된 함수'를 요구하고(Definition 2.1.2), 한쪽 극한과 무한대에서의 극한도 열린구간에서 정의된 함수에 대해 정의한다(Definition 2.1.5, 2.1.7)."
