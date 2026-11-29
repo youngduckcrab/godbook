@@ -13,11 +13,11 @@ sources:
   - ref: trench-real-analysis
     loc: "2.4절 L'Hospital's Rule, Example 2.4.3 (trench_real_analysis.tex:7033–7053), Example 2.4.7 (tex:7153–7178), Example 2.4.8 (tex:7193–7209), 소절 The Indeterminate Forms 0⁰, 1^∞, ∞⁰ 의 식 (2.4.14) 와 Example 2.4.10–2.4.12 (tex:7233–7314), 연습문제 Exercise 2.4.6 (tex:7337), Exercise 2.4.20 (tex:7374), Exercise 2.4.38 (tex:7429–7432)"
     checked: original
-    note: "(1)은 Exercise 2.4.38(exp(x) 에서 r ≤ n 까지의 x^r/r! 을 뺀 것을 x^n 으로 나눈 몫의 0 에서의 극한)과 같은 발상이고, 확인 질문 '(1)과 같은 방법으로 $\\bigl(\\exp(x) - 1 - x\\bigr)/x$는 $0$에서 어디로 수렴하는가?'의 몫은 그 연습문제의 n = 1 과 같다. 정리를 두 번 쓰는 것은 Example 2.4.3(e^x/x² 에 두 번 쓴다)과 같다. 함수에서 그 일차 근사를 빼고 x² 로 나누는 (2)의 꼴은 Example 2.4.8((sin x − x)/x²)과 같은 발상이고, ln(1 + x) 는 Exercise 2.4.6(log(1 + x)/x 의 0 에서의 극한)의 대상이다. (3)에서 a = 1 일 때의 x ln(1 + 1/x) → 1 은 Example 2.4.7 과 같고, (1 + a/x)^x 를 exp(x ln(1 + a/x)) 로 바꾸어 지수의 극한을 구하는 방법은 식 (2.4.14)와 Example 2.4.10–2.4.12 의 방법이며, Exercise 2.4.20((1 + x)^{1/x} 의 0 에서의 극한)과 같은 발상이다."
+    note: "(1)은 Exercise 2.4.38(exp(x) 에서 r ≤ n 까지의 x^r/r! 을 뺀 것을 x^n 으로 나눈 몫의 0 에서의 극한)과 같은 발상이고, 확인 질문 '(1)과 같은 방법으로 $\\bigl(\\exp(x) - 1 - x\\bigr)/x$는 $0$에서 어디로 수렴하는가?'의 몫은 그 연습문제의 n = 1 과 같다. 정리를 두 번 쓰는 것은 Example 2.4.3(e^x/x² 에 두 번 쓴다)과 같다. 함수에서 그 일차 근사를 빼고 x² 로 나누는 (2)의 꼴은 Example 2.4.8((sin x − x)/x²)과 같은 발상이고, ln(1 + x) 는 Exercise 2.4.6(log(1 + x)/x 의 0 에서의 극한)의 대상이고, (3)의 (i)에서 a = 1 인 극한은 그 연습문제의 극한과 같다. (3)에서 a = 1 일 때의 x ln(1 + 1/x) → 1 은 Example 2.4.7 과 같고, (1 + a/x)^x 를 exp(x ln(1 + a/x)) 로 바꾸어 지수의 극한을 구하는 방법은 식 (2.4.14)와 Example 2.4.10–2.4.12 의 방법이며, Exercise 2.4.20((1 + x)^{1/x} 의 0 에서의 극한)과 같은 발상이다."
   - ref: lebl-basic-analysis
     loc: "5.4.3절 Exercises, Exercise 5.4.5 (p.212)"
     checked: original
-    note: "(3)의 (1 + a/x)^x → exp(a) 는 출처 Exercise 5.4.5 가 요구하는 e^x = lim (1 + x/n)^n 의 함수판이다. 수열판은 이 사이트의 limit-of-compound-interest 의 (2)이다."
+    note: "(3)의 (1 + a/x)^x → exp(a) 는 출처 Exercise 5.4.5 가 요구하는 e^x = lim (1 + x/n)^n 의 함수판이다. 수열판은 이 사이트의 limit-of-compound-interest 의 (2)이다. 확인 질문 '$n$번째 항이 $(1 - 1/n)^n$인 수열은 (3)의 (ii)로 보면 어디로 수렴하는가?'의 극한은 그 연습문제에서 x = −1 인 경우이다."
 status: reviewed
 review_note: "2026-11-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 점 꼴을 진술에 올렸고 출처의 오식(Trench Example 4.5.16 의 부호)을 메모에 적었다"
 added: 2026-11-29
