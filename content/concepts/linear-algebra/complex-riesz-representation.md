@@ -11,7 +11,7 @@ requires: [function, injective-surjective-bijective, square-root-exists, ring, r
 proof: full
 sources:
   - ref: treil-linear-algebra-done-wrong
-    loc: 8장 2절 Dual of an inner product space 의 첫머리, 2.1 Riesz representation theorem 의 Theorem 2.1 과 증명, pp.224–225; 2.2 Is an inner product space a dual to itself? 의 식 (2.3), (2.4), pp.225–226
+    loc: 8장 2절 Dual of an inner product space 의 첫머리, 2.1 Riesz representation theorem 의 Theorem 2.1 과 증명, pp.224–225; 2.2 Is an inner product space a dual to itself? 의 식 (2.3), (2.4), pp.225–226; 3절 첫머리, p.227
     checked: original
     note: "(1)은 출처 Theorem 2.1(p.224)이다. 출처 Theorem 2.1 의 가정은 'Let H be an inner product space' 이고, 증명에서 H 의 정규직교 기저를 잡는다. 이 항목은 유한차원을 가정으로 적었다. (2)는 출처의 증명이 쓰는 식 (2.2) y := Σ \\overline{L_k} e_k(pp.224–225, '\\overline{L_k} denotes the complex conjugate of L_k', PDF 그림으로 확인)이고, 출처의 유일성 증명도 (y, e_k) = \\overline{L_k} 와 정규직교 기저의 분해로 한다. 출처는 [L] 을 L 의 행렬로 쓰고 L(v) = [L][v] 로 계산하며, 이 항목은 선형성으로 L(v) = Σ ⟨v, b_k⟩ f(b_k) 를 직접 계산했다. (3)은 출처 2.2절(pp.225–226)의 L_{y₁+y₂} = L_{y₁} + L_{y₂}(2.3), L_{αy} = ᾱ L_y(2.4)와, y 에 L_y 를 대응시키는 사상이 단사이고 Theorem 2.1 에 의해 전사라는 문장, 그리고 이런 사상을 conjugate linear 라 부른다는 문장이다. (4)는 출처 3절 첫머리(p.227)가 ⟨v, L⟩ 은 두 자리에 모두 선형이어서 둘째 자리에 켤레선형인 내적과 다르다고 적는 것과 같은 대비를, 내적의 첫째 자리에 u 를 둔 함수에서 보인 것이다. 출처는 2절 첫머리(p.224)에 '아무 체 위의 내적공간은 없다'고 적는다. 예시 'ℂ² 의 두 정규직교 기저로 구한 같은 벡터'는 출처 p.225 의 Remark 가 나타내는 벡터는 기저의 선택에 의존하지 않는다고 적는 것을 구체적인 기저 둘에서 확인한다."
 status: reviewed
