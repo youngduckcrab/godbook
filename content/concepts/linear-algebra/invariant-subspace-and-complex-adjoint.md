@@ -11,9 +11,9 @@ requires: [complex-conjugate, span-and-independence-over-a-field, dimension-over
 proof: full
 sources:
   - ref: treil-linear-algebra-done-wrong
-    loc: 9장 3절 3.1 Invariant subspaces 의 정의와 제한 A|_E, p.259. 6장 1절 Theorem 1.1 의 증명과 그 뒤의 첫 Remark, p.164. 5장 6절 연습문제 6.9 의 힌트, p.151. 6장 5절 Structure of orthogonal matrices 의 Theorem 5.1 의 증명, p.189
+    loc: 9장 3절 3.1 Invariant subspaces 의 정의와 제한 A|_E, p.259. 6장 1절 Theorem 1.1 과 그 증명, pp.163–164, 그 뒤의 첫 Remark, p.164. 5장 6절 연습문제 6.9 의 힌트, p.151. 6장 5절 Structure of orthogonal matrices 의 Theorem 5.1(p.187)의 증명, pp.188–189
     checked: original
-    note: "T-불변 부분공간과 제한한 사상의 정의는 체 위의 불변 부분공간 항목의 것이고, 출처 9장 3.1절(p.259)의 'A-invariant' 와 'restriction A|_E' 와 같다. 출처 6장 Theorem 1.1(슈어, p.164)의 증명은 A 의 고유벡터 u₁ 의 직교 여공간 E = u₁^⊥ 를 쓰고, 바로 뒤의 Remark 가 'E 는 A-불변이 아닐 수 있다', 'AE ⊂ E 인 것은 첫째 행의 λ₁ 오른쪽 성분이 모두 0 일 때' 라고 적는다. (3)은 이 자리에 A 대신 A* 의 고유벡터를 쓰면 그 직교 여공간이 A-불변이 된다는 것이다. 출처 연습문제 6.9(p.151)의 힌트는 3 × 3 직교행렬 U 의 고유벡터 v₁ 이 'U* 의 고유벡터이기도 하다(왜?)'를 써서 첫째 행의 나머지 성분이 0 이라고 보이라고 하고, 출처 Theorem 5.1 의 증명(p.189)은 U Eλ = Eλ 에서 U*Eλ = U⁻¹Eλ = Eλ 를 얻어 블록 대각 꼴을 얻는다. 둘 다 (4)와 같은 발상이다. 반례 '고유벡터 e₁ 의 직교 여공간이 T-불변이 아닌 예'는 출처 Theorem 1.1 뒤의 첫 Remark 가 적는 현상을 구체적인 행렬로 보인 것이다."
+    note: "T-불변 부분공간과 제한한 사상의 정의는 체 위의 불변 부분공간 항목의 것이고, 출처 9장 3.1절(p.259)의 'A-invariant' 와 'restriction A|_E' 와 같다. 출처 6장 Theorem 1.1(슈어, p.163)의 증명(p.164)은 A 의 고유벡터 u₁ 의 직교 여공간 E = u₁^⊥ 를 쓰고, 바로 뒤의 Remark 가 'E 는 A-불변이 아닐 수 있다', 'AE ⊂ E 인 것은 첫째 행의 λ₁ 오른쪽 성분이 모두 0 일 때' 라고 적는다. (3)은 이 자리에 A 대신 A* 의 고유벡터를 쓰면 그 직교 여공간이 A-불변이 된다는 것이다. 출처 연습문제 6.9(p.151)의 힌트는 3 × 3 직교행렬 U 의 고유벡터 v₁ 이 'U* 의 고유벡터이기도 하다(왜?)'를 써서 첫째 행의 나머지 성분이 0 이라고 보이라고 하고, 출처 Theorem 5.1 의 증명(p.189)은 U Eλ = Eλ 에서 U*Eλ = U⁻¹Eλ = Eλ 를 얻어 블록 대각 꼴을 얻는다. 둘 다 (4)와 같은 발상이다. 반례 '고유벡터 e₁ 의 직교 여공간이 T-불변이 아닌 예'는 출처 Theorem 1.1 뒤의 첫 Remark 가 적는 현상을 구체적인 행렬로 보인 것이다."
 status: reviewed
 review_note: "2026-11-30 자기 검토와 지휘자 확인(예의 고윳값·고유벡터·A*A 재계산). 독립 검토 없음"
 added: 2026-11-30

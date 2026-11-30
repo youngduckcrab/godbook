@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 대수학의 기본정리가 유한차원 복소 벡터공간의 연산자에 고윳값이 적어도 하나 있다는 것을 '함의한다'고 한 문장으로 적는다(1.4, p.102). 이 항목은 특성다항식의 차수와 최고차계수, 다항식환과 체 강의의 일차식 분해로 그것을 증명한다. 출처는 n 차 다항식이 중복도를 세어 정확히 n 개의 복소수 근을 가지고 a_n(z − λ₁)⋯(z − λ_n) 꼴로 쓰인다고 적는다(1.5, pp.102–103). (1)과 (3)이 그것을 특성다항식에 쓴 것이다. 출처는 2절 Diagonalization 의 첫머리(p.107)에서도 복소 벡터공간의 연산자는 중복도를 세어 n = dim V 개의 고윳값을 가진다고 적는데, (3)의 m₁ + ⋯ + m_r = n 과 (4)가 그것이다. 출처는 1.4(p.102)에서 실수 공간에서는 회전 R_α (α ≠ πn) 처럼 실고윳값이 없는 연산자를 쉽게 만들 수 있다고 적는다. 반례 '실수 위의 회전 J'는 그 α = π/2 인 경우와 같은 대상이다. 연습문제 1.1(p.104)의 a), c), d)는 고윳값의 개수와 존재에 관한 참거짓 문제이다."
   - ref: hefferon-linear-algebra
-    loc: "5장 Similarity, I Complex Vector Spaces, I.1 Polynomial Factoring and Complex Numbers 의 Theorem (Fundamental Theorem of Algebra), src/jc/jc1.tex:315–321"
+    loc: "5장 Similarity, I Complex Vector Spaces, I.1 Polynomial Factoring and Complex Numbers 의 Theorem (Fundamental Theorem of Algebra), src/jc/jc1.tex:315–321; IV Jordan Form, IV.2 Jordan Canonical Form 의 Theorem th:JordanForm 의 증명, src/jc/jc4.tex:2307–2309"
     checked: original
-    note: "출처는 복소 계수의 다항식이 복소 계수의 일차식들로 분해되고 그 분해가 하나뿐이라고 증명 없이 적는다. 이 항목은 분해의 존재를 다항식환과 체 강의의 polynomials-and-polynomial-functions (4)로 인용한다."
+    note: "출처는 복소 계수의 다항식이 복소 계수의 일차식들로 분해되고 그 분해가 하나뿐이라고 증명 없이 적는다. 이 항목은 분해의 존재를 다항식환과 체 강의의 polynomials-and-polynomial-functions (4)로 인용한다. 출처는 조르당 꼴 정리의 증명(jc4.tex:2307–2309)에서 ℂⁿ 의 모든 변환은 최소다항식이 복소수 근을 가지므로 고윳값을 적어도 하나 가진다고 적는다. (2)와 같은 결론이고, 이 항목은 최소다항식 대신 특성다항식으로 보인다."
 status: reviewed
 review_note: "2026-11-30 자기 검토와 지휘자 확인(예의 특성다항식·제곱 재계산, 출처의 차수 주장 대조). 독립 검토 없음"
 added: 2026-11-30

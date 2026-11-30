@@ -11,13 +11,13 @@ requires: [set, function, finite-set, number-of-elements-is-unique, prime-number
 proof: full
 sources:
   - ref: hefferon-linear-algebra
-    loc: "5장 Similarity, IV Jordan Form, IV.2 Jordan Canonical Form 의 th:JordanForm, src/jc/jc4.tex:2270–2286; ex:FirstJordForm, SecJordanForm, ThirdJordanForm, src/jc/jc4.tex:3024–3375; IV.2 연습문제, src/jc/jc4.tex:4456–4478"
+    loc: "5장 Similarity, IV Jordan Form, IV.2 Jordan Canonical Form 의 th:JordanForm, src/jc/jc4.tex:2270–2286; 고윳값이 1/2 뿐인 3 × 3 행렬의 예, src/jc/jc4.tex:2143–2176; ex:FirstJordForm, SecJordanForm, ThirdJordanForm, src/jc/jc4.tex:3024–3375; IV.2 연습문제, src/jc/jc4.tex:3409–3469, 4456–4478"
     checked: original
-    note: "Hefferon 의 th:JordanForm(jc4.tex:2270–2286)은 모든 변환 t : ℂⁿ → ℂⁿ 이 Jordan form 으로 나타내어진다고 진술하고 'Restated, any n × n matrix is similar to one in this form'(2285)이라 적는다. 이 항목의 (1)의 (i)이 그 행렬판이고, 블록을 1 이 대각선 위에 있는 J_p(λ) 로 쓴다. 출처의 예 ex:FirstJordForm, SecJordanForm, ThirdJordanForm(jc4.tex:3024–3375)은 고윳값마다 일반화된 영공간의 차원과 null space 의 차원으로 블록을 읽는다. (3)의 '고유공간의 차원은 블록의 개수'는 그 예들이 null space 의 차원으로 string 의 개수를 읽는 것과 같은 내용이다. IV.2 연습문제(jc4.tex:4456–4478)는 특성다항식과 최소다항식이 같아도 닮지 않은 두 4 × 4 행렬(고윳값 3, 블록 크기 2, 2 와 2, 1, 1)을 든다. 반례 '특성다항식이 같아도 닮지 않은 두 조르당 행렬의 예'는 블록의 개수로 닮지 않음을 보인다는 점에서 같은 발상이다."
+    note: "Hefferon 의 th:JordanForm(jc4.tex:2270–2286)은 모든 변환 t : ℂⁿ → ℂⁿ 이 Jordan form 으로 나타내어진다고 진술하고 'Restated, any n × n matrix is similar to one in this form'(2285)이라 적는다. 이 항목의 (1)의 (i)이 그 행렬판이고, 블록을 1 이 대각선 위에 있는 J_p(λ) 로 쓴다. 출처의 예 ex:FirstJordForm, SecJordanForm, ThirdJordanForm(jc4.tex:3024–3375)은 고윳값마다 일반화된 영공간의 차원과 null space 의 차원으로 블록을 읽는다. (3)의 '고유공간의 차원은 블록의 개수'는 그 예들이 null space 의 차원으로 string 의 개수를 읽는 것과 같은 내용이다. IV.2 연습문제(jc4.tex:4456–4478)는 특성다항식과 최소다항식이 같아도 닮지 않은 두 4 × 4 행렬(고윳값 3, 블록 크기 2, 2 와 2, 1, 1)을 든다. 반례 '특성다항식이 같아도 닮지 않은 두 조르당 행렬의 예'는 블록의 개수로 닮지 않음을 보인다는 점에서 같은 발상이고, jc4.tex:2143–2176 의 예가 고윳값이 1/2 뿐인 3 × 3 행렬을 블록의 크기로 서로 다른 세 닮음류로 나누는 것과도 같은 발상이다. 예시 '블록이 J₃(0), J₁(1 − i) 인 조르당 행렬의 두 중복도'는 IV.2 연습문제(jc4.tex:3409–3469)가 Jordan form 의 행렬에서 특성다항식을 읽게 하는 것과 같은 발상이다."
   - ref: treil-linear-algebra-done-wrong
-    loc: "9장 5절 Jordan decomposition theorem, Theorem 5.1, p.272; 4장 1.4 Characteristic polynomial 의 복소 고윳값에 관한 문단, p.102"
+    loc: "9장 5절 Jordan decomposition theorem, Theorem 5.1, p.272; 4장 1.4 Complex vs real spaces, p.102; 4장 2.7.2 Complex eigenvalues, p.113; 4장 2절 연습문제 2.2, p.114"
     checked: original
-    note: "출처 Theorem 5.1(p.272)은 모든 연산자에 행렬이 (5.1) 꼴의 블록들의 블록 대각 꼴인 기저가 있다고 진술한다. 출처 4장 1.4(p.102)는 실 n × n 행렬을 ℂⁿ 위의 연산자로 다루어 복소 고윳값을 허락하는 것이 스펙트럼 이론의 관례이고 이 책도 그 약속을 따른다고 적는다. 이 항목은 ℝ ⊆ ℂ 로 보지 않으므로 실행렬 A 를 ι(A) 로 옮겨 (4)에서 다루고, 실수 위의 조르당 표준형(선형대수 4 의 jordan-normal-form)과의 관계를 진술한다."
+    note: "출처 Theorem 5.1(p.272)은 모든 연산자에 행렬이 (5.1) 꼴의 블록들의 블록 대각 꼴인 기저가 있다고 진술한다. 출처 4장 1.4(p.102)는 실 n × n 행렬을 ℂⁿ 위의 연산자로 다루어 복소 고윳값을 허락하는 것이 스펙트럼 이론의 관례이고 이 책도 그 약속을 따른다고 적는다. 이 항목은 ℝ ⊆ ℂ 로 보지 않으므로 실행렬 A 를 ι(A) 로 옮겨 (4)에서 다루고, 실수 위의 조르당 표준형(선형대수 4 의 jordan-normal-form)과의 관계를 진술한다. 확인 질문 '실행렬 A 에 대하여 ι(A) 가 J₂(i) 와 닮을 수 있는가?'가 쓰는 '실행렬의 복소 고윳값의 켤레도 고윳값'은 출처 4장 연습문제 2.2(p.114)가 증명하게 하는 사실이고, 출처 4장 2.7.2(p.113)가 고유벡터의 켤레로 다른 고윳값의 고유벡터를 얻는 데 쓴다."
 status: reviewed
 review_note: "2026-11-30 자기 검토와 지휘자 확인(존재 증명과 실고윳값 판정 증명의 통독, 예의 계산). 독립 검토 없음"
 added: 2026-11-30

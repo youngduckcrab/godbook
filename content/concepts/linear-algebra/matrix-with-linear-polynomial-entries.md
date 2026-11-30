@@ -13,7 +13,7 @@ sources:
   - ref: treil-linear-algebra-done-wrong
     loc: "4장 1절 Main definitions, 1.2 Finding eigenvalues: characteristic polynomials, p.100; 3장 5.2절 Some applications of the cofactor formula for the inverse 의 Example (Inverse of a polynomial matrix), p.94; 3장 5절 연습문제 5.6 b), p.95; 3장 6절 Minors and rank 의 Corollary 6.2 와 증명, p.96"
     checked: original
-    note: "출처는 n × n 행렬 A 에 대하여 det(A − λI) 가 변수 λ 의 n 차 다항식이라고 증명 없이 적는다(4장 1.2, p.100). 성분이 다항식인 행렬을 '다항식 행렬'이라 부르며 그 행렬식이 여인수 전개로 다항식이라고 적는 곳은 3장 5.2절의 예(p.94)와 Corollary 6.2 의 증명(p.96)이다. 출처 3장 연습문제 5.6 b)(p.95)는 방데르몽드 행렬의 마지막 행의 변수를 x 로 두고 행렬식이 x 의 n 차 다항식임을 보이게 하는데, 성분이 x 의 거듭제곱인 행렬이라 이 항목의 일차 이하의 성분과는 다르다. 이 항목은 성분을 일반 가환환 R 위의 다항식으로 두고 차수의 상한과 두 계수(det C, det B)를 첫째 열 전개와 크기에 대한 귀납으로 증명한다. 이 진술과 증명의 길은 선형대수 2 determinant-of-matrix-pencil 의 (3)(4)(다항함수 x ↦ det(B + xC))를 다항식환 R[X] 로 옮긴 것이고, (7)이 둘을 잇는다."
+    note: "출처는 n × n 행렬 A 에 대하여 det(A − λI) 가 변수 λ 의 n 차 다항식이라고 증명 없이 적는다(4장 1.2, p.100). 출처는 성분이 다항식인 행렬을 '다항식 행렬'이라 부르며, 3장 5.2절의 예(p.94)는 그 행렬식 p(x) 가 여인수 전개에서 다항식이라는 것이 나온다고 적고, Corollary 6.2 의 증명(p.96)은 k × k 다항식 행렬의 행렬식인 소행렬식 M(x) 가 다항식이라고 적는다. 출처 3장 연습문제 5.6 b)(p.95)는 방데르몽드 행렬의 마지막 행의 변수를 x 로 두고 행렬식이 x 의 n 차 다항식임을 보이게 하는데, 성분이 x 의 거듭제곱인 행렬이라 이 항목의 일차 이하의 성분과는 다르다. 이 항목은 성분을 일반 가환환 R 위의 다항식으로 두고 차수의 상한과 두 계수(det C, det B)를 첫째 열 전개와 크기에 대한 귀납으로 증명한다. 이 진술과 증명의 길은 선형대수 2 determinant-of-matrix-pencil 의 (3)(4)(다항함수 x ↦ det(B + xC))를 다항식환 R[X] 로 옮긴 것이고, (7)이 둘을 잇는다."
 status: reviewed
 review_note: "2026-11-30 자기 검토와 지휘자 확인(행 소거 없는 유일성·가역성 증명을 지휘자가 통독). 독립 검토 없음"
 added: 2026-11-30

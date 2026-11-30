@@ -10,13 +10,13 @@ summary: 체 F 위의 벡터공간 위의 선형사상 T 에 대하여 T-불변 
 requires: [set, subset, set-operations, function, adding-or-removing-an-element, function-composition, inverse-function, group, ring, field, finite-sums-in-a-ring, vector-space-over-a-field, span-and-independence-over-a-field, dimension-over-a-field, basis-extension-over-a-field, subspace-sum-over-a-field, linear-maps-over-a-field, matrix-over-a-ring, matrix-product-over-a-ring, matrices-and-linear-maps-over-a-field, eigenvalue-over-a-field, vector-space, invariant-subspaces-of-self-adjoint-map, complex-number, complex-field]
 sources:
   - ref: treil-linear-algebra-done-wrong
-    loc: "9장 1절 Cayley–Hamilton Theorem 의 '표준' 증명, p.255; 9장 3.1절 Invariant subspaces 의 정의, 제한 A|_E, Lemma 3.1, p.259; 9장 4절 Structure of nilpotent operators 의 증명 안의 Ran A, p.268; 6장 1.1절 Theorem 1.1 의 증명 뒤 Remark, p.164"
+    loc: "9장 1절 Cayley–Hamilton Theorem 의 '표준' 증명, p.255; 9장 3.1절 Invariant subspaces 의 정의, 제한 A|_E, Lemma 3.1, p.259; 9장 4절 Structure of nilpotent operators 의 증명 안의 Ran A, p.268; 6장 1절 Upper triangular (Schur) representation of an operator 의 Theorem 1.1 의 증명 뒤 Remark, p.164"
     checked: original
-    note: "출처는 9장 3.1절(p.259)에서 AE ⊂ E 이면 부분공간 E 를 A-불변이라 하고, 그때 A 를 E 위의 사상으로 보아 제한 A|_E : E → E 를 (A|_E)v = Av 로 정의하며, 다항식 p 에 대하여 p(A|_E) = p(A)|_E 라는 Lemma 3.1 을 '증명은 자명하다'고 적는다. 이 항목의 정의와 (3)이 이것이고, 다항식 대신 (3)의 (ii)의 (T − λi_V)|_E = T|_E − λi_E 만 진술·증명한다. 9장 1절(p.255)의 증명은 위삼각 행렬에서 E_k 가 A-불변이므로 (A − λI)E_k ⊂ E_k 라고 적고, 9장 4절(p.268)의 증명은 Ran A 가 A 의 불변 부분공간이라고 적는다. 이 항목의 (1)의 (ii)–(iv)가 그 일반 꼴이다. 반례 '불변 부분공간과 함께 전체를 채우지만 불변이 아닌 부분공간' 은 출처 6장 Theorem 1.1 뒤의 Remark(p.164, 증명에 나온 E = u₁^⊥ 가 A-불변이 아니다)와 같은 종류의 관찰이다."
+    note: "출처는 9장 3.1절(p.259)에서 AE ⊂ E 이면 부분공간 E 를 A-불변이라 하고, 그때 A 를 E 위의 사상으로 보아 제한 A|_E : E → E 를 (A|_E)v = Av 로 정의하며, 다항식 p 에 대하여 p(A|_E) = p(A)|_E 라는 Lemma 3.1 을 '증명은 자명하다'고 적는다. 이 항목의 정의와 (3)이 이것이고, 다항식 대신 (3)의 (ii)의 (T − λi_V)|_E = T|_E − λi_E 만 진술·증명한다. 9장 1절(p.255)의 증명은 위삼각 행렬에서 E_k 가 A-불변이므로 (A − λI)E_k ⊂ E_k 라고 적고, 9장 4절(p.268)의 증명은 Ran A 가 A 의 불변 부분공간이라고 적는다. 앞의 것은 이 항목의 (1)의 (v)의 한 방향과 (vi)의, 뒤의 것은 (1)의 (ii), (iii)의 경우이다. 같은 3.1절(p.259)이 A²E = A(AE) ⊂ AE ⊂ E 와 귀납으로 AᵏE ⊂ E 를 적는 것은 (2)를 S = T 에 거듭 쓴 것과 같다. 반례 '불변 부분공간과 함께 전체를 채우지만 불변이 아닌 부분공간' 은 출처 6장 Theorem 1.1 뒤의 Remark(p.164, 증명에 나온 E = u₁^⊥ 가 A-불변이 아니다, 곧 AE ⊂ E 가 꼭 성립하지는 않는다고 적는다)와 같은 종류의 관찰이다."
   - ref: hefferon-linear-algebra
     loc: "5장 Similarity, IV Jordan Form, IV.2 Jordan Canonical Form 의 Definition def:invariant 와 Lemma le:tInvIfftMinLambdaInv 와 그 증명, src/jc/jc4.tex:2986–3022"
     checked: original
-    note: "출처는 t(M) ⊆ M 이면 부분공간 M 을 t 불변이라 정의하고, Lemma le:tInvIfftMinLambdaInv 에서 부분공간이 t 불변인 것은 정확히 모든 스칼라 λ 에 대하여 t − λ 불변일 때이며, 서로 다른 고윳값 λ_i, λ_j 에 대하여 t − λ_i 의 일반화된 핵과 상이 t − λ_j 불변이라고 진술한다. 이 항목의 (1)의 (v)가 첫 문장이다. 출처의 둘째 문장은 일반화된 핵과 상(거듭제곱의 핵과 상)에 대한 것이고, 이 항목은 거듭제곱을 쓰지 않고 (1)의 (ii)–(iv)에서 T 와 교환하는 사상의 핵과 상을 다룬다."
+    note: "출처는 t(M) ⊆ M 이면 부분공간 M 을 t 불변이라 정의하고, Lemma le:tInvIfftMinLambdaInv 에서 부분공간이 t 불변인 것은 정확히 모든 스칼라 λ 에 대하여 t − λ 불변일 때이며, 서로 다른 고윳값 λ_i, λ_j 에 대하여 t − λ_i 의 일반화된 핵과 상이 t − λ_j 불변이라고 진술한다. 이 항목의 (1)의 (v)가 첫 문장이다. 출처의 둘째 문장은 일반화된 핵과 상(거듭제곱의 핵과 상)에 대한 것이고, 이 항목은 거듭제곱을 쓰지 않고 (1)의 (ii), (iii)에서 T 와 교환하는 사상의 핵과 상을 다룬다."
 status: reviewed
 review_note: "2026-11-30 자기 검토와 지휘자 확인(진술 번호의 뒤 단원 경로 대조, 단원 글의 출처 문장 표본). 독립 검토 없음"
 added: 2026-11-29
