@@ -103,7 +103,10 @@ $$
 
 (ii) [[complex-jordan-normal-form|복소 조르당 표준형]]의 (3)의 (i)과 (2)의 (i)에 의해
 $$
-\det(\iota(A) - XI_4) = (i - X)^2(-i - X)^2
+\begin{aligned}
+&\det(\iota(A) - XI_4) \\
+&\quad = (i - X)^2(-i - X)^2
+\end{aligned}
 $$
 이다. $(i - X)(-i - X) = X^2 + 1$이므로([[polynomial-ring|다항식환]]의 계산과 $ii = -1$) [[finite-products-in-a-commutative-ring|가환환의 유한 곱]]의 (6)의 (iv)에 의해 이것은 $(X^2 + 1)^2$이다. [[eigenvalues-of-complexified-real-matrix|실행렬을 옮긴 복소 행렬의 고윳값]]의 (1)에 의해 $(\det(A - XI_4))^{\iota} = (X^2 + 1)^2$이고, $(X^2 + 1)^2 \in \mathbb{R}[X]$를 $\iota$의 계수 사상으로 옮긴 것도 $(X^2 + 1)^2$이므로([[evaluation-homomorphism|대입 준동형]]의 (3)), 계수 사상이 단사라는 것(같은 항목의 (3)의 (ii))에 의해 $\det(A - XI_4) = (X^2 + 1)^2$이다.
 
