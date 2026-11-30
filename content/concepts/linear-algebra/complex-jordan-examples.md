@@ -11,9 +11,9 @@ requires: [ring, field, polynomial-ring, evaluation-homomorphism, complex-field,
 proof: full
 sources:
   - ref: hefferon-linear-algebra
-    loc: "5장 Similarity, IV Jordan Form, IV.2 Jordan Canonical Form, 고윳값이 1/2 뿐인 3 × 3 행렬의 예, src/jc/jc4.tex:2143–2177; IV.2 연습문제, src/jc/jc4.tex:4319–4379"
+    loc: "5장 Similarity, IV Jordan Form, IV.2 Jordan Canonical Form, 고윳값이 1/2 뿐인 3 × 3 행렬의 예, src/jc/jc4.tex:2143–2176; IV.2 연습문제, src/jc/jc4.tex:4319–4379"
     checked: original
-    note: "Hefferon IV.2 연습문제(jc4.tex:4319–4379)는 행렬 (0 −1; 1 0) 의 Jordan form 과 Jordan basis 를 구하게 하고, 답에서 특성다항식 x² + 1 = (x + i)(x − i), Jordan form diag(−i, i), 기저 (−i, 1), (i, 1) 을 적는다. (1)의 A 는 대각선에 그 행렬을 두 번 놓고 오른쪽 위에 I₂ 를 놓은 행렬이고, (1)의 첫 벡터 (i, 1, 0, 0), (−i, 1, 0, 0) 은 그 답의 기저 벡터에 0 을 둘 붙인 것이다. jc4.tex:2143–2177 의 예는 고윳값이 1/2 뿐인 3 × 3 행렬의 세 닮음류의 대표(블록 크기 1, 1, 1 과 2, 1 과 3)를 든다. (2)의 B 의 조르당 행렬은 그 가운데 블록 크기 2, 1 인 꼴을 고윳값 i 로 쓴 것과 같은 꼴이다."
+    note: "Hefferon IV.2 연습문제(jc4.tex:4319–4379)는 행렬 (0 −1; 1 0) 의 Jordan form 과 Jordan basis 를 구하게 하고, 답에서 특성다항식 x² + 1 = (x + i)(x − i), Jordan form diag(−i, i), 기저 (−i, 1), (i, 1) 을 적는다. (1)의 A 는 대각선에 그 행렬을 두 번 놓고 오른쪽 위에 I₂ 를 놓은 행렬이고, (1)의 첫 벡터 (i, 1, 0, 0), (−i, 1, 0, 0) 은 그 답의 기저 벡터에 0 을 둘 붙인 것이다. jc4.tex:2143–2176 의 예는 고윳값이 1/2 뿐인 3 × 3 행렬의 세 닮음류의 대표(블록 크기 1, 1, 1 과 2, 1 과 3)를 든다. (2)의 B 의 조르당 행렬은 그 가운데 블록 크기 2, 1 인 꼴을 고윳값 i 로 쓴 것과 같은 꼴이고, 반례 '대각성분은 같아도 블록이 다른 두 3 × 3 행렬'은 그 예가 고윳값이 하나뿐인 3 × 3 행렬을 블록의 크기로 서로 다른 닮음류로 나누는 것과 같은 발상이다. 예시 '(1)의 A 의 오른쪽 위 블록을 영행렬로 바꾼 것'의 A₀ 은 연습문제(jc4.tex:4319–4379)의 행렬 (0 −1; 1 0) 을 대각선에 두 번 놓은 행렬이고, 그 조르당 표준형 diag(i, i, −i, −i) 는 그 답의 diag(−i, i) 의 고윳값을 두 번씩 갖는다."
 status: reviewed
 review_note: "2026-11-30 자기 검토와 지휘자 확인(존재 증명과 실고윳값 판정 증명의 통독, 예의 계산). 독립 검토 없음"
 added: 2026-11-30

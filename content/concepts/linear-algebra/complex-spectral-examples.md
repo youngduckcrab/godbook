@@ -11,9 +11,9 @@ requires: [determinant-over-a-commutative-ring, determinant-over-a-field, comple
 proof: full
 sources:
   - ref: treil-linear-algebra-done-wrong
-    loc: "6장 1절 Upper triangular (Schur) representation of an operator 의 둘째 Remark, p.164. 6장 2절 Spectral theorem for self-adjoint and normal operators 의 연습문제 2.10, p.170. 3장 4절 Formal definition. Existence and uniqueness of the determinant 의 연습문제 4.2, p.89. 4장 1절 연습문제 1.3, p.104"
+    loc: "5장 6절 Isometries and unitary operators. Unitary and orthogonal matrices. 의 연습문제 6.1, p.150, 6.7 e), p.151. 6장 1절 Upper triangular (Schur) representation of an operator 의 둘째 Remark, p.164. 6장 2절 Spectral theorem for self-adjoint and normal operators 의 연습문제 2.10, p.170, 2.15, p.171. 3장 4절 Formal definition. Existence and uniqueness of the determinant 의 연습문제 4.2, p.89. 4장 1절 연습문제 1.3, p.104"
     checked: original
-    note: "(1)은 출처 연습문제 2.10(p.170)이 직교 대각화하게 하는 회전행렬 R_α 에서 α = π/2 인 경우와 같은 대상이고, 출처 6장 1절의 둘째 Remark(p.164)는 같은 회전행렬(α ≠ kπ)이 실위삼각행렬과 unitarily equivalent 하지 않다고 적는다. (1)의 두 고유벡터는 출처 4장 연습문제 1.3(p.104)이 회전행렬의 고윳값과 고유벡터를 구하게 하는 것의 α = π/2 인 경우이다. (4)의 P₀ 은 출처 3장 연습문제 4.2(p.89)의 치환행렬(각 행과 각 열에 1 이 하나씩 있는 0 과 1 의 행렬)의 하나이고, 확인 질문 '(4)의 $P_4$의 네제곱은 무엇인가?'는 그 연습문제의 c) 'P^N = I 인 N > 0 이 있다'를 이 행렬에서 본 것이다."
+    note: "(1)은 출처 연습문제 2.10(p.170)이 직교 대각화하게 하는 회전행렬 R_α 에서 α = π/2 인 경우와 같은 대상이고, 출처 6장 1절의 둘째 Remark(p.164)는 같은 회전행렬(α ≠ kπ)이 실위삼각행렬과 unitarily equivalent 하지 않다고 적는다. (1)의 두 고유벡터는 출처 4장 연습문제 1.3(p.104)이 회전행렬의 고윳값과 고유벡터를 구하게 하는 것의 α = π/2 인 경우이다. (1)의 J 는 출처 5장 연습문제 6.1(p.150)이 A = UDU* 인 unitary U 와 대각행렬 D 를 찾게 하는 둘째 행렬 (0 −1; 1 0) 과 같은 행렬이고, (3)은 같은 연습문제의 셋째 행렬 (0 2 2; 2 0 2; 2 2 0)(고윳값 하나가 두 번 나오는 3 × 3 실대칭행렬)을 유니터리 대각화하는 것과 같은 발상이다. (2)는 출처 6장 연습문제 2.15 a)(p.171)가 복소 대칭행렬로 만들게 하는 것(대각화 가능하지만 직교하는 고유기저가 없는 2 × 2 행렬)과 같은 결론을 대칭이 아닌 행렬에서 본 것이고, 출처 5장 연습문제 6.7 e)(p.151)의 위삼각행렬처럼 대각화 가능하지만 유니터리 대각화 가능하지 않은 행렬이다. (4)의 P₀ 은 출처 3장 연습문제 4.2(p.89)의 치환행렬(각 행과 각 열에 1 이 하나씩 있는 0 과 1 의 행렬)의 하나이고, 확인 질문 '(4)의 $P_4$의 네제곱은 무엇인가?'는 그 연습문제의 c) 'P^N = I 인 N > 0 이 있다'를 이 행렬에서 본 것이다."
 status: reviewed
 review_note: "2026-11-30 자기 검토와 지휘자 확인(예의 고윳값 재계산, 낡은 문장 수정의 word-diff). 독립 검토 없음"
 added: 2026-11-30
