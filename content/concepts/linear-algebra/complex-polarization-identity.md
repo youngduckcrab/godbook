@@ -11,9 +11,9 @@ requires: [function, real-number-arithmetic, real-function-space, ring, ring-bas
 proof: full
 sources:
   - ref: treil-linear-algebra-done-wrong
-    loc: 5장 6절 연습문제 6.3, p.150; 7장 1절, 1.3 Quadratic forms on Cn 의 Lemma 1.1, Lemma 1.2, p.199; 7장 1절 연습문제 1.4, p.200; 1장 2절 Rotation 의 예, p.12
+    loc: 5장 6절 연습문제 6.3, p.150; 7장 1절, 1.3 Quadratic forms on Cn 의 Lemma 1.1, Lemma 1.2, p.199; 7장 1절 연습문제 1.4, p.200; 1장 3.1절 Examples 의 Rotation 의 예, pp.12–13
     checked: original
-    note: "(1)은 출처 7장 Lemma 1.2 의 1(p.199, PDF 그림으로 확인) (Ax, y) = (1/4) Σ_{α∈ℂ: α⁴=1} α(A(x + αy), x + αy) 의 네 항을 α = 1, −1, i, −i 로 늘어놓은 것이다. 출처는 이 Lemma 의 증명을 5장 연습문제 6.3(p.150)으로 돌리고, 연습문제 6.3 은 같은 식(α = ±1, ±i 의 합)과 실수의 경우(A = A* 일 때의 (1/4)[(A(x + y), x + y) − (A(x − y), x − y)])를 증명하게 한다. 이 항목은 각 α 에서 ⟨T(x + αy), x + αy⟩ 를 펼쳐 네 식을 더했다. 출처 7장 1.3(p.199)은 A = A* 이면 (Ax, x) 가 실수라고 적은 뒤 Lemma 1.1 '모든 x ∈ ℂⁿ 에서 (Ax, x) 가 실수이면 A = A*' 를 진술하고, 그 증명을 연습문제 1.4(p.200)로 두며 Lemma 1.2 를 쓰라고 힌트를 준다. 이 항목의 (2), (3)은 출처 Lemma 1.2 의 1 에서 곧바로 나오는 꼴이다. (4)의 사상은 출처 1장 2절(p.12)의 Rotation 의 예에서 각을 90도로 둔 회전과 같은 사상이다."
+    note: "(1)은 출처 7장 Lemma 1.2 의 1(p.199, PDF 그림으로 확인) (Ax, y) = (1/4) Σ_{α∈ℂ: α⁴=1} α(A(x + αy), x + αy) 의 네 항을 α = 1, −1, i, −i 로 늘어놓은 것이다. 출처는 이 Lemma 의 증명을 5장 연습문제 6.3(p.150)으로 돌리고, 연습문제 6.3 은 같은 식(α = ±1, ±i 의 합)과 실수의 경우(A = A* 일 때의 (1/4)[(A(x + y), x + y) − (A(x − y), x − y)])를 증명하게 한다. 이 항목은 각 α 에서 ⟨T(x + αy), x + αy⟩ 를 펼쳐 네 식을 더했다. 출처 7장 1.3(p.199)은 A = A* 이면 (Ax, x) 가 실수라고 적은 뒤 Lemma 1.1 '모든 x ∈ ℂⁿ 에서 (Ax, x) 가 실수이면 A = A*' 를 진술하고, 그 증명을 연습문제 1.4(p.200)로 두며 Lemma 1.2 를 쓰라고 힌트를 준다. 이 항목의 (2), (3)은 출처 Lemma 1.2 의 1 에서 곧바로 나오는 꼴이다. (4)의 사상은 출처 1장 3.1절(p.12)의 Rotation 의 예에서 각을 90도로 둔 회전과 같은 사상이다."
 status: reviewed
 review_note: "2026-11-30 자기 검토와 지휘자 확인(등호 조건·실수판 반례의 경계, ι 표기 통일의 word-diff). 독립 검토 없음"
 added: 2026-11-30

@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, real-order-axioms, order-properties-of-reals,
 proof: full
 sources:
   - ref: treil-linear-algebra-done-wrong
-    loc: 5장 1절, 1.4 Properties of inner product 의 Theorem 1.7 과 그 증명, pp.121–122; 1절 연습문제 1.6, p.125
+    loc: 5장 1절, 1.4 Properties of inner product 의 Theorem 1.7 과 그 증명, pp.121–122; Lemma 1.8 의 증명, p.122; 1절 연습문제 1.6, p.125
     checked: original
     note: "(2)의 첫 부등식은 출처 Theorem 1.7(p.121)이다. 출처는 실수의 경우를 먼저 보이며 'y = 0 이면 자명하다'고 하고 y ≠ 0 을 가정한다(p.121). 복소수의 경우에 두 길을 적는데, 둘째 길이 이 항목의 증명과 같다: 0 ≤ ‖x − ty‖² = (x, x − ty) − t(y, x − ty) = ‖x‖² − t(y, x) − \\overline{t}(x, y) + |t|²‖y‖² 에 t = (x, y)/‖y‖² 를 넣는다(pp.121–122, PDF 그림으로 확인). 출처는 이 대입 단락에서 y ≠ 0 을 다시 적지 않고, 0 ≤ 다음에 복소수 항 t(y, x), \\overline{t}(x, y) 가 든 식을 쓴다. 이 항목은 y = 0_V 를 따로 다루고, 펼친 식이 실수 a − |p|²‖y‖⁻² 를 ι 로 옮긴 것임을 계산한 뒤 ι 가 단사라는 것으로 실수의 부등식으로 옮겼다. 출처의 첫째 길(|α| = 1 인 α 를 곱해 (αx, y) 를 실수로 만든 뒤 실수의 경우를 되풀이한다)은 쓰지 않았다. (3)은 출처 1절 연습문제 1.6(p.125)이 등호가 '한 벡터가 다른 벡터의 배수일 때'와 같다는 것을 증명하게 하는 것과 같고, 이 항목은 그 배수를 복소수배로, 조건을 ℂ 위의 일차종속으로 적었다. (2)의 둘째 문장(실수부의 부등식)은 출처 Lemma 1.8(p.122)의 증명이 (x, y) + (y, x) ≤ 2|(x, y)| 로 쓰는 단계를 이 항목이 진술에 올린 것이다. 예시 '실수배가 아닌 복소수배에서 성립하는 등호'는 출처 연습문제 1.6 의 '배수'에 복소수배가 들어간다는 것을 구체적인 벡터로 보인 것이다."
 status: reviewed
