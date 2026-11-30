@@ -8,8 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, group-actions-and-sylow, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, polynomials-fields-and-galois, complex-numbers]
 status: in-progress
 planned_units:
-  - 행렬식과 특성다항식
-  - 복소 내적공간
   - 정규직교 기저와 직교 여공간
   - 켤레전치와 수반사상
   - 유니터리 사상과 정규사상
