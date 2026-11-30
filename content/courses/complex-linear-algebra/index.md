@@ -6,9 +6,8 @@ level: undergrad
 order: 7
 track: 대수
 requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, group-actions-and-sylow, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, polynomials-fields-and-galois, complex-numbers]
-status: in-progress
-planned_units:
-  - 슈어 삼각화와 스펙트럼 정리
+status: complete
+planned_units: []
 ---
 
 선형대수 강의들은 스칼라를 실수만 썼습니다. 실수 위에서는 고윳값이 없는 행렬이 있고, 그래서 대각화와 조르당 표준형은 특성다항식이 일차식의 곱으로 인수분해된다는 가정 아래에서만 진술할 수 있었습니다. 이 강의는 스칼라를 복소수로 넓힙니다. 복소수 위에서는 대수학의 기본정리에 의해 모든 복소 정사각행렬이 고윳값을 가집니다. 이 강의의 목표는 그것을 바탕으로, 모든 복소 정사각행렬이 위삼각행렬과 유니터리 닮음이라는 슈어 삼각화, 정규행렬이 정확히 유니터리 행렬로 대각화되는 행렬이라는 복소 스펙트럼 정리, 모든 복소 정사각행렬이 조르당 표준형을 갖는다는 것을 특성다항식에 관한 가정 없이 증명하는 것입니다.
