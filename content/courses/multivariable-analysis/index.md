@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, linear-algebra, linear-algebra-3, linear-algebra-4]
 status: in-progress
 planned_units:
-  - 선형사상의 노름과 곡선
   - 전미분과 연쇄법칙
   - 편도함수와 야코비 행렬
   - 평균값 부등식과 이계 편도함수
