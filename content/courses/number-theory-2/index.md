@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois]
 status: in-progress
 planned_units:
-  - 이산로그와 거듭제곱 잉여
   - 응용과 야코비 기호
 ---
 
