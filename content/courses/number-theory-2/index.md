@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois]
 status: in-progress
 planned_units:
-  - 원시근이 있는 법
   - 이산로그와 거듭제곱 잉여
   - 가우스 합과 이차 상호법칙
   - 응용과 야코비 기호
