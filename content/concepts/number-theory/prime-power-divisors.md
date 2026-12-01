@@ -1,7 +1,7 @@
 ---
 title: 소수의 거듭제곱과 그 약수
 title_en: Powers of a Prime and Their Divisors
-aliases: [소수의 거듭제곱, 소수 거듭제곱의 약수, 정수의 0제곱, 정수의 지수법칙, prime power, divisors of a prime power]
+aliases: [소수의 거듭제곱, 소수 거듭제곱의 약수, 정수의 0제곱, prime power, divisors of a prime power]
 kind: theorem
 field: number-theory
 msc: ["11A05", "11A41"]
