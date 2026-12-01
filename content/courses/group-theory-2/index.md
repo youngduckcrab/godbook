@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois]
 status: in-progress
 planned_units:
-  - 이면체군과 사원수군
   - 직곱
   - 유한 아벨군의 기본정리
   - 치환의 위수와 켤레류
