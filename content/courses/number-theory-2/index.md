@@ -6,9 +6,8 @@ level: undergrad
 order: 8
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois]
-status: in-progress
-planned_units:
-  - 응용과 야코비 기호
+status: complete
+planned_units: []
 ---
 
 정수론 입문은 합동식의 계산과 오일러 정리, 페르마의 소정리, 윌슨 정리를 다뤘습니다. 이 강의는 그 다음으로, 법 $n$과 서로소인 수를 거듭제곱할 때 생기는 규칙과 제곱수를 법으로 다루는 이차잉여를 살펴봅니다. 앞부분은 법 $n$에서의 위수와 원시근, 곧 법 $n$과 서로소인 모든 수를 한 수의 거듭제곱으로 나타낼 수 있는 경우를 다루고, 뒷부분은 법이 소수일 때 어떤 수가 제곱수와 합동인지를 묻는 이차잉여와 르장드르 기호, 그리고 두 홀수 소수 $p$, $q$ 사이의 이차 상호법칙을 다룹니다.
