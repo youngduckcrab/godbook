@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, abstract-algebra, group-action
 status: in-progress
 planned_units:
   - 이산로그와 거듭제곱 잉여
-  - 가우스 합과 이차 상호법칙
   - 응용과 야코비 기호
 ---
 
