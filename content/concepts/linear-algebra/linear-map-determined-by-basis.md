@@ -59,7 +59,7 @@ Let $V$, $W$ be vector spaces.
 **(2)의 존재.** 각 $x \in V$는 기저에 관한 좌표 $\alpha_1(x), \dots, \alpha_n(x)$가 하나로 정해져 있다. 각 $x$에 $W$의 원소 $\alpha_1(x) w_1 + \cdots + \alpha_n(x) w_n$이 하나 정해지므로 [[real-function-space|(G)]]에 의해 이 값을 갖는 함수 $T : V \to W$가 있다. 이 $T$가 선형사상이고 $Tv_k = w_k$임을 보인다.
 
 *(T-합).* $x, y \in V$의 좌표를 각각 $\alpha_i$, $\beta_i$로 쓴다. (Q2)에 의해 $x + y$의 좌표는 $\alpha_i + \beta_i$이다. 따라서 (C1)을 $W$의 열 $w_1, \dots, w_n$에 쓰면
-$$T(x + y) = (\alpha_1 + \beta_1) w_1 + \cdots + (\alpha_n + \beta_n) w_n = (\alpha_1 w_1 + \cdots + \alpha_n w_n) + (\beta_1 w_1 + \cdots + \beta_n w_n) = Tx + Ty$$
+$$\begin{aligned} T(x + y) &= (\alpha_1 + \beta_1) w_1 + \cdots \\ &\quad + (\alpha_n + \beta_n) w_n \\ &= (\alpha_1 w_1 + \cdots + \alpha_n w_n) \\ &\quad + (\beta_1 w_1 + \cdots + \beta_n w_n) \\ &= Tx + Ty \end{aligned}$$
 이다.
 
 *(T-배).* 실수 $\gamma$에 대하여 (Q2)에 의해 $\gamma x$의 좌표는 $\gamma\alpha_i$이므로 (C2)에 의해 $T(\gamma x) = (\gamma\alpha_1) w_1 + \cdots + (\gamma\alpha_n) w_n = \gamma(\alpha_1 w_1 + \cdots + \alpha_n w_n) = \gamma Tx$이다.

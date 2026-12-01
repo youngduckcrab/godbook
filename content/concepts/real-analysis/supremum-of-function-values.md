@@ -176,21 +176,36 @@ $0 < k$이면 [[supremum-and-arithmetic|상한과 덧셈·곱셈]]의 (2)에 의
 
 **이 항목의 (6).** 단락의 셋째 문장에 의해 $|f|$는 $D$ 위에서 유계이다. $x$, $y \in D$라 하자. [[absolute-value]]의 (6)에 의해
 $$
-|f|(x) - |f|(y) = |f(x)| - |f(y)| \le \bigl|\,|f(x)| - |f(y)|\,\bigr|
+\begin{aligned}
+|f|(x) - |f|(y) &= |f(x)| - |f(y)| \\
+&\le \bigl|\,|f(x)| - |f(y)|\,\bigr|
+\end{aligned}
 $$
 이고, [[triangle-inequality]]의 (2)(역삼각부등식)에 의해 이것은 $|f(x) - f(y)|$ 이하이며, 이 항목의 (4)의 마지막 문장에 의해 $|f(x) - f(y)| \le \sup f(D) - \inf f(D)$이다. (1)의 (v)에 의해 $|f|(x) - |f|(y) \le \sup f(D) - \inf f(D)$이다. 이것이 $D$의 모든 $x$, $y$에서 성립하므로, 이 항목의 (4)를 함수 $|f|$와 $r = \sup f(D) - \inf f(D)$에 쓰면 (ii)에서 (i)이 나와 $\sup |f|(D) - \inf |f|(D) \le \sup f(D) - \inf f(D)$이다.
 
 **이 항목의 (7).** 단락의 셋째 문장에 의해 $fg$는 $D$ 위에서 유계이다. $p = \sup f(D) - \inf f(D)$, $q = \sup g(D) - \inf g(D)$로 두고 $x$, $y \in D$라 하자. (K1)–(K4), (K8)의 (ii), (K12)의 (i), (ii)에 의해
 $$
-f(x)g(x) - f(y)g(y) = f(x)\bigl(g(x) - g(y)\bigr) + \bigl(f(x) - f(y)\bigr)g(y)
+\begin{aligned}
+&f(x)g(x) - f(y)g(y) \\
+&\quad = f(x)\bigl(g(x) - g(y)\bigr) \\
+&\qquad + \bigl(f(x) - f(y)\bigr)g(y)
+\end{aligned}
 $$
 이다(오른쪽을 풀면 $f(x)g(x) - f(x)g(y) + f(x)g(y) - f(y)g(y)$이다). [[triangle-inequality]]의 (1)과 [[absolute-value]]의 (4)에 의해
 $$
-\bigl|f(x)g(x) - f(y)g(y)\bigr| \le |f(x)|\,\bigl|g(x) - g(y)\bigr| + \bigl|f(x) - f(y)\bigr|\,|g(y)|
+\begin{aligned}
+&\bigl|f(x)g(x) - f(y)g(y)\bigr| \\
+&\quad \le |f(x)|\,\bigl|g(x) - g(y)\bigr| \\
+&\qquad + \bigl|f(x) - f(y)\bigr|\,|g(y)|
+\end{aligned}
 $$
 이다. [[absolute-value]]의 (2)에 의해 네 절댓값은 모두 $0$ 이상이고, 가정에 의해 $|f(x)| \le B$, $|g(y)| \le C$이며, 이 항목의 (4)의 마지막 문장에 의해 $|g(x) - g(y)| \le q$, $|f(x) - f(y)| \le p$이다. (11)의 (i)에 의해 $|f(x)|\,|g(x) - g(y)| \le Bq$이고 $|f(x) - f(y)|\,|g(y)| \le pC$이며, (2)의 (iii)과 (1)의 (v)에 의해 오른쪽은 $Bq + pC$ 이하이다. [[absolute-value]]의 (6)과 (1)의 (v)에 의해
 $$
-(fg)(x) - (fg)(y) = f(x)g(x) - f(y)g(y) \le Bq + pC = Cp + Bq
+\begin{aligned}
+&(fg)(x) - (fg)(y) \\
+&\quad = f(x)g(x) - f(y)g(y) \\
+&\quad \le Bq + pC = Cp + Bq
+\end{aligned}
 $$
 이다((K1)). 이것이 $D$의 모든 $x$, $y$에서 성립하므로, 이 항목의 (4)를 함수 $fg$와 $r = Cp + Bq$에 쓰면 (ii)에서 (i)이 나와 $\sup (fg)(D) - \inf (fg)(D) \le Cp + Bq$이다. $C = B$이면 (K3)에 의해 $Bp + Bq = B(p + q)$이다. $\blacksquare$
 :::
@@ -203,8 +218,10 @@ $S = \mathbb{R}$, $D = [0, 1]$로 두고 $f(x) = x$, $g(x) = 1 - x$로 정한 �
 한편 모든 $x$에서 $(f + g)(x) = x + (1 - x) = 1$이므로 $(f + g)(D) = \{1\}$이고 $\sup (f + g)(D) = \inf (f + g)(D) = 1$입니다. 그래서 (2)의 두 부등식은 이 경우
 $$
 \begin{aligned}
-\sup (f + g)(D) &= 1 < 2 = \sup f(D) + \sup g(D), \\
-\inf f(D) + \inf g(D) &= 0 < 1 = \inf (f + g)(D)
+&\sup (f + g)(D) = 1 \\
+&\quad < 2 = \sup f(D) + \sup g(D), \\
+&\inf f(D) + \inf g(D) = 0 \\
+&\quad < 1 = \inf (f + g)(D)
 \end{aligned}
 $$
 로 모두 등호가 아닙니다. $f$가 가장 커지는 점($x = 1$)과 $g$가 가장 커지는 점($x = 0$)이 다릅니다. 진동은 $f$와 $g$가 각각 $1$이고 $f + g$는 $0$입니다.

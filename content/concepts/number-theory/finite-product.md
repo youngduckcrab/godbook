@@ -29,7 +29,12 @@ $n$이 자연수일 때, 길이 $n$인 **정수의 열**(finite sequence of inte
 
 - $n = 1$이면 $a_1 a_2 \cdots a_n$은 $a_1$이다.
 - $n \ge 1$이고 길이 $n + 1$인 열 $a_1, a_2, \dots, a_{n+1}$이 주어지면
-$$a_1 a_2 \cdots a_{n+1} = (a_1 a_2 \cdots a_n) \cdot a_{n+1}$$
+$$
+\begin{aligned}
+&a_1 a_2 \cdots a_{n+1} \\
+&\quad = (a_1 a_2 \cdots a_n) \cdot a_{n+1}
+\end{aligned}
+$$
 이다. 오른쪽의 $a_1 a_2 \cdots a_n$은 이 열의 처음 $n$개로 이루어진 길이 $n$인 열의 곱이고, $\cdot$은 두 정수의 곱셈이다.
 
 모든 자연수 $n$과 길이 $n$인 정수의 열마다 이 규칙을 만족하는 정수 하나가 정해진다는 것은 [[mathematical-induction|수학적 귀납법]]의 원리와 함께 증명 없이 받아들인다. 따라서 같은 열의 곱은 같다. 인수가 없는 곱($n = 0$)은 정의하지 않는다. [[prime-factorization-exists]]의 진술 "$n = p_1 \cdot p_2 \cdots p_\ell$"에 나오는 곱은 길이 $\ell$인 열 $p_1, \dots, p_\ell$의 이 곱으로 읽는다.
@@ -38,7 +43,12 @@ $$a_1 a_2 \cdots a_{n+1} = (a_1 a_2 \cdots a_n) \cdot a_{n+1}$$
 
 - (P1) 곱 $a_1 a_2 \cdots a_n$은 정수이다.
 - (P2) (이어 붙이기) $m$, $n$이 자연수이고 $a_1, \dots, a_m$과 $b_1, \dots, b_n$이 정수의 열일 때, 이 둘을 차례로 늘어놓은 길이 $m + n$인 열 $c_1, \dots, c_{m+n}$을 $c_i = a_i$ ($1 \le i \le m$), $c_{m+j} = b_j$ ($1 \le j \le n$)로 정한다. 그러면
-$$(a_1 \cdots a_m) \cdot (b_1 \cdots b_n) = c_1 c_2 \cdots c_{m+n}$$
+$$
+\begin{aligned}
+&(a_1 \cdots a_m) \cdot (b_1 \cdots b_n) \\
+&\quad = c_1 c_2 \cdots c_{m+n}
+\end{aligned}
+$$
 이다.
 - (P3) (맨 앞 인수 떼어 내기) $n \ge 2$이고 $a_1, \dots, a_n$이 정수의 열이라 하자. $b_j = a_{j+1}$ ($j = 1, \dots, n - 1$)로 정한 길이 $n - 1$인 열 $b_1, \dots, b_{n-1}$의 곱을 $a_2 a_3 \cdots a_n$으로 쓴다. 그러면
 $$a_1 a_2 \cdots a_n = a_1 \cdot (a_2 a_3 \cdots a_n)$$
@@ -56,7 +66,12 @@ The **product** (finite product) $a_1 a_2 \cdots a_n$ of a sequence of integers 
 
 - If $n = 1$, then $a_1 a_2 \cdots a_n$ is $a_1$.
 - If $n \ge 1$ and a sequence $a_1, a_2, \dots, a_{n+1}$ of length $n + 1$ is given, then
-$$a_1 a_2 \cdots a_{n+1} = (a_1 a_2 \cdots a_n) \cdot a_{n+1}.$$
+$$
+\begin{aligned}
+&a_1 a_2 \cdots a_{n+1} \\
+&\quad = (a_1 a_2 \cdots a_n) \cdot a_{n+1}.
+\end{aligned}
+$$
 Here $a_1 a_2 \cdots a_n$ on the right is the product of the sequence of length $n$ formed by the first $n$ terms of this sequence, and $\cdot$ is the multiplication of two integers.
 
 That for every natural number $n$ and every sequence of integers of length $n$ there is exactly one integer satisfying this rule is accepted without proof, together with the principle of mathematical induction. Hence equal sequences have equal products. The product with no factors ($n = 0$) is not defined. The product in the statement "$n = p_1 \cdot p_2 \cdots p_\ell$" of the earlier entry on the existence of prime factorizations is read as this product of the sequence $p_1, \dots, p_\ell$ of length $\ell$.
@@ -65,7 +80,12 @@ The following properties hold. They are proved below, each in the block named af
 
 - (P1) The product $a_1 a_2 \cdots a_n$ is an integer.
 - (P2) (Concatenation) Let $m$ and $n$ be natural numbers and let $a_1, \dots, a_m$ and $b_1, \dots, b_n$ be sequences of integers. Define the sequence $c_1, \dots, c_{m+n}$ of length $m + n$, obtained by listing the two sequences one after the other, by $c_i = a_i$ ($1 \le i \le m$) and $c_{m+j} = b_j$ ($1 \le j \le n$). Then
-$$(a_1 \cdots a_m) \cdot (b_1 \cdots b_n) = c_1 c_2 \cdots c_{m+n}.$$
+$$
+\begin{aligned}
+&(a_1 \cdots a_m) \cdot (b_1 \cdots b_n) \\
+&\quad = c_1 c_2 \cdots c_{m+n}.
+\end{aligned}
+$$
 - (P3) (Splitting off the first factor) Let $n \ge 2$ and let $a_1, \dots, a_n$ be a sequence of integers. Define the sequence $b_1, \dots, b_{n-1}$ of length $n - 1$ by $b_j = a_{j+1}$ ($j = 1, \dots, n - 1$), and write $a_2 a_3 \cdots a_n$ for its product. Then
 $$a_1 a_2 \cdots a_n = a_1 \cdot (a_2 a_3 \cdots a_n).$$
 - (P4) (Each factor divides the product) For a sequence of integers $a_1, \dots, a_n$ of length $n$ and $i \in \{1, \dots, n\}$, we have $a_i \mid a_1 a_2 \cdots a_n$.
@@ -98,9 +118,21 @@ $n$에 대한 귀납법으로 증명한다. $S_n$을 "길이 $n$인 정수의 �
 기초 단계. $n = 1$이면 $c_i = a_i$ ($1 \le i \le m$)이고 $c_{m+1} = b_1$이다. $m \ge 1$이므로 정의의 둘째 줄에 의해 $c_1 \cdots c_{m+1} = (c_1 \cdots c_m) \cdot c_{m+1}$이다. $c$의 처음 $m$개는 모든 자리에서 $a_1, \dots, a_m$과 값이 같으므로 같은 열이고, 따라서 $c_1 \cdots c_m = A$이다. 또 정의의 첫째 줄에 의해 $n = 1$인 곱 $b_1 \cdots b_n$은 $b_1$ 자신이므로 $A \cdot (b_1 \cdots b_n) = A \cdot b_1 = A \cdot c_{m+1}$이고, 이것이 $c_1 \cdots c_{m+1}$과 같다. 따라서 $S_1$이 참이다.
 
 귀납 단계. 자연수 $k$에 대하여 $S_k$가 참이라 하고, 길이 $k + 1$인 정수의 열 $b_1, \dots, b_{k+1}$을 잡아 $c_1, \dots, c_{m+k+1}$을 만든다. 정의의 둘째 줄에 의해 $b_1 \cdots b_{k+1} = (b_1 \cdots b_k) \cdot b_{k+1}$이므로
-$$A \cdot (b_1 \cdots b_{k+1}) = A \cdot \bigl((b_1 \cdots b_k) \cdot b_{k+1}\bigr) = \bigl(A \cdot (b_1 \cdots b_k)\bigr) \cdot b_{k+1}$$
+$$
+\begin{aligned}
+&A \cdot (b_1 \cdots b_{k+1}) \\
+&\quad = A \cdot \bigl((b_1 \cdots b_k) \cdot b_{k+1}\bigr) \\
+&\quad = \bigl(A \cdot (b_1 \cdots b_k)\bigr) \cdot b_{k+1}
+\end{aligned}
+$$
 이다. (P1)에 의해 $A$와 $b_1 \cdots b_k$는 정수이므로 둘째 등호는 정수의 곱셈의 결합법칙이다. $b$의 처음 $k$개 $b_1, \dots, b_k$로 만든 열은 $c$의 처음 $m + k$개와 모든 자리에서 값이 같아 같은 열이므로, $S_k$에 의해 $A \cdot (b_1 \cdots b_k) = c_1 \cdots c_{m+k}$이다. 또 $c_{m+k+1} = b_{k+1}$이다. 따라서
-$$A \cdot (b_1 \cdots b_{k+1}) = (c_1 \cdots c_{m+k}) \cdot c_{m+k+1} = c_1 \cdots c_{m+k+1}$$
+$$
+\begin{aligned}
+&A \cdot (b_1 \cdots b_{k+1}) \\
+&\quad = (c_1 \cdots c_{m+k}) \cdot c_{m+k+1} \\
+&\quad = c_1 \cdots c_{m+k+1}
+\end{aligned}
+$$
 이다. 마지막 등호는 $m + k \ge 1$이므로 정의의 둘째 줄이다. 따라서 $S_{k+1}$이 참이다. 귀납법의 원리에 의해 모든 자연수 $n$에 대하여 $S_n$이 참이다.
 :::
 

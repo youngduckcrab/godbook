@@ -101,11 +101,11 @@ $y \in X - O$이면 $\sigma^i(y) \in O_\sigma(y)$이고 $O_\sigma(y) \cap O = \e
 개수를 센다. $c = |\operatorname{Orb}(\sigma)|$라 하면 [[adding-or-removing-an-element|원소 하나를 더하거나 빼기]]의 (b)에 의해 $\operatorname{Orb}(\sigma) - \{O\}$는 원소를 $c - 1$개 갖는다. 그 원소 $R$은 $O$와 서로소인 공집합이 아닌 집합이고, $O_1$과 $O_2$는 $O$의 공집합이 아닌 부분집합($x_0 \in O_1$, $x_j \in O_2$)이므로 $R \ne O_1$, $R \ne O_2$이다. 또 $x_0 \in O_1$이고 $x_0 \notin O_2$이므로 $O_1 \ne O_2$이다. 같은 항목의 (a)를 두 번 쓰면 $\operatorname{Orb}(\rho)$는 원소를 $(c - 1) + 2 = c + 1$개 갖는다.
 
 **(3)의 (ii)** $P = O_\sigma(a)$, $Q = O_\sigma(b)$, $p = |P|$라 하자. $b \notin P$이고 $b \in Q$이므로 $P \ne Q$이고 $P \cap Q = \emptyset$이다. 먼저 $b \in O_\rho(a)$를 보인다. $0 \le i \le p - 2$이면 궤도의 (6)의 (ii)에 의해 $\sigma^{i+1}(a) \in P$이고 $\sigma^{i+1}(a) \ne \sigma^0(a) = a$이며, $b \notin P$이므로 $\sigma^{i+1}(a) \ne b$이다. 따라서 $\rho(\sigma^i(a)) = \tau(\sigma^{i+1}(a)) = \sigma^{i+1}(a)$이고, (가)와 귀납법으로 $0 \le i \le p - 1$에서 $\rho^i(a) = \sigma^i(a)$이다. 궤도의 (6)의 (i)에 의해 $\sigma^p(a) = a$이므로
-$$\rho^p(a) = \rho(\sigma^{p-1}(a)) = \tau(\sigma^p(a)) = \tau(a) = b$$
+$$\begin{aligned} \rho^p(a) &= \rho(\sigma^{p-1}(a)) \\ &= \tau(\sigma^p(a)) = \tau(a) = b \end{aligned}$$
 이고, $b \in O_\rho(a)$이다.
 
 [[cycle-permutation|순환치환]]의 (5)에 의해 $\tau\tau = i_X$이므로 [[group|군]]의 결합법칙에 의해 $\tau\rho = (\tau\tau)\sigma = \sigma$이다. 이미 보인 (i)을 $\sigma$ 대신 $\rho$에 쓰면($b \in O_\rho(a)$), $O_{\tau\rho}(a) = P$와 $O_{\tau\rho}(b) = Q$는 서로소이고 $P \cup Q = O_\rho(a)$이며
-$$\operatorname{Orb}(\sigma) = \bigl(\operatorname{Orb}(\rho) - \{O_\rho(a)\}\bigr) \cup \{P, Q\},$$
+$$\begin{aligned} &\operatorname{Orb}(\sigma) \\ &\quad = \bigl(\operatorname{Orb}(\rho) - \{O_\rho(a)\}\bigr) \cup \{P, Q\}, \end{aligned}$$
 $$|\operatorname{Orb}(\sigma)| = |\operatorname{Orb}(\rho)| + 1$$
 이다. 따라서 $O_\rho(a) = P \cup Q$이고 $|\operatorname{Orb}(\rho)| = |\operatorname{Orb}(\sigma)| - 1$이다. 남은 등식을 보인다. $R \in \operatorname{Orb}(\rho) - \{O_\rho(a)\}$이면 $R \in \operatorname{Orb}(\sigma)$이고, $R$은 $O_\rho(a)$와 서로소이므로 $O_\rho(a)$의 공집합이 아닌 부분집합 $P$, $Q$와 다르다. 거꾸로 $R \in \operatorname{Orb}(\sigma) - \{P, Q\}$이면 위의 등식에 의해 $R \in \operatorname{Orb}(\rho) - \{O_\rho(a)\}$이다. 따라서 $\operatorname{Orb}(\rho) - \{O_\rho(a)\} = \operatorname{Orb}(\sigma) - \{P, Q\}$이고, 여기에 $O_\rho(a) = P \cup Q$를 더하면 진술의 등식이다.
 

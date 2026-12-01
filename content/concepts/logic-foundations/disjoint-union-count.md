@@ -89,7 +89,13 @@ $b \notin A \cup B'$이다. $b \in \{b\}$이므로 $b \notin B'$이고, $b \in A
 다음으로 $(B - A) \cap (A \cap B) = \emptyset$이고 $(B - A) \cup (A \cap B) = B$이다. $B - A$의 원소는 $A$에 속하지 않고 $A \cap B$의 원소는 $A$에 속하므로 앞의 것이 성립한다. $x \in B$이면 $x \in A$일 때 $x \in A \cap B$이고, $x \notin A$일 때 $x \in B - A$이다. 거꾸로 $B - A$와 $A \cap B$는 모두 $B$의 부분집합이다. 따라서 (1)에 의해 $|B| = |B - A| + |A \cap B|$이다.
 
 두 등식에서 정수의 계산 법칙에 의해
-$$|A \cup B| + |A \cap B| = |A| + \bigl(|B - A| + |A \cap B|\bigr) = |A| + |B|$$
+$$
+\begin{aligned}
+&|A \cup B| + |A \cap B| \\
+&\quad = |A| + \bigl(|B - A| + |A \cap B|\bigr) \\
+&\quad = |A| + |B|
+\end{aligned}
+$$
 이다. $\blacksquare$
 :::
 

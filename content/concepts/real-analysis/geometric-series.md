@@ -78,7 +78,12 @@ v_1 = a\bigl((1 - r)d\bigr) = a \cdot 1 = a = x_1
 $$
 이다((K2)). 자연수 $n$에서 $(1 - r)d = 1$과 (K4)에 의해 $a r^n = a r^n (1 - r) d$이므로, (K1)–(K3), (K12)의 (i), (ii)로 정리하면
 $$
-v_n + x_{n+1} = a(1 - r^n)d + a r^n (1 - r) d = a\bigl((1 - r^n) + (r^n - r^n r)\bigr) d = a(1 - r^n r)d
+\begin{aligned}
+&v_n + x_{n+1} \\
+&\quad = a(1 - r^n)d + a r^n (1 - r) d \\
+&\quad = a\bigl((1 - r^n) + (r^n - r^n r)\bigr) d \\
+&\quad = a(1 - r^n r)d
+\end{aligned}
 $$
 이다. 마지막 등식은 $(1 - r^n) + (r^n - r^n r) = 1 + \bigl((-r^n) + r^n\bigr) + (-r^n r) = 1 - r^n r$((K1), (K2), (K8)의 (ii), (K4))이다. 거듭제곱 (1)에 의해 $r^n r = r^{n+1}$이므로 $v_n + x_{n+1} = a(1 - r^{n+1})d = v_{n+1}$이다. 부분합 (1)에 의해 $(v_n)$은 $(x_n)$의 부분합 수열이고, 모든 자연수 $n$에서 $s_n = a(1 - r^n)(1 - r)^{-1}$이다.
 
@@ -88,7 +93,10 @@ $r = 1$이라 하자. 거듭제곱 (2)의 (iv)에 의해 $0$ 이상인 모든 �
 
 **3의 증명.** 자연수 $K$와 $n$에 대하여 $K$-꼬리의 $n$번째 항은 $x_{n+K}$이다. $n + K$는 자연수이고([[tail-of-a-sequence]]의 진술), 정수의 계산으로 $(n + K) - 1 = K + (n - 1)$이며 $K \ge 0$, $n - 1 \ge 0$이다. 거듭제곱 (2)의 (i)에 의해 $r^{K + (n-1)} = r^K r^{n-1}$이므로, (K2)에 의해
 $$
-x_{n+K} = a r^{(n+K)-1} = a\,(r^K r^{n-1}) = (a r^K) r^{n-1}
+\begin{aligned}
+x_{n+K} &= a r^{(n+K)-1} = a\,(r^K r^{n-1}) \\
+&= (a r^K) r^{n-1}
+\end{aligned}
 $$
 이다. [[sequence]]의 수열의 같음에 의해 $K$-꼬리는 $n$번째 항이 $(a r^K) r^{n-1}$인 수열이고, 그 급수는 첫째 항이 $a r^K$이고 공비가 $r$인 등비급수이다. $|r| < 1$이면 (2)를 첫째 항 $a r^K$에 써서 $K$-꼬리의 급수는 수렴하고 합은 $\dfrac{a r^K}{1 - r}$이다. $\blacksquare$
 :::
@@ -120,7 +128,10 @@ $n$번째 항은 거듭제곱 (1)과 (2)의 (i)에 의해 $2^{-1}(2^{-1})^{n-1} 
 :::check[$|r| < 1$일 때 (3)의 꼬리의 합을 [[tail-of-a-series|급수의 꼬리]]의 (3)으로 구하면 같은 값이 나오는가?]
 나옵니다. 그 항목의 (3)에 의해 $K$-꼬리의 급수의 합은 $S - s_K$이고, (1)과 (2)에 의해
 $$
-S - s_K = \frac{a}{1 - r} - \frac{a(1 - r^K)}{1 - r} = \frac{a - a + a r^K}{1 - r} = \frac{a r^K}{1 - r}
+\begin{aligned}
+S - s_K &= \frac{a}{1 - r} - \frac{a(1 - r^K)}{1 - r} \\
+&= \frac{a - a + a r^K}{1 - r} = \frac{a r^K}{1 - r}
+\end{aligned}
 $$
 입니다. (3)의 값과 같습니다.
 :::

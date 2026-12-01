@@ -28,12 +28,20 @@ $A$를 $\mathbb{R}$의 공집합이 아닌 유한 부분집합이라 하자. 다
 2. (원소가 하나인 집합) 실수 $a$에 대하여 $\max\{a\} = \min\{a\} = a$이다.
 3. (부분집합) $B$가 $A$의 공집합이 아닌 부분집합이면 $B$도 유한집합이고
    $$
-   \min A \le \min B \le \max B \le \max A
+   \begin{aligned}
+   \min A &\le \min B \le \max B \\
+   &\le \max A
+   \end{aligned}
    $$
    이다.
 4. (합집합) $B$도 $\mathbb{R}$의 공집합이 아닌 유한 부분집합이면 $A \cup B$는 공집합이 아닌 유한집합이고
    $$
-   \max (A \cup B) = \max\{\max A, \max B\}, \qquad \min (A \cup B) = \min\{\min A, \min B\}
+   \begin{aligned}
+   &\max (A \cup B) \\
+   &\quad = \max\{\max A, \max B\}, \\
+   &\min (A \cup B) \\
+   &\quad = \min\{\min A, \min B\}
+   \end{aligned}
    $$
    이다. 특히 실수 $y$에 대하여 $\max (A \cup \{y\}) = \max\{\max A, y\}$이고 $\min (A \cup \{y\}) = \min\{\min A, y\}$이다.
 5. (상수와의 비교) 실수 $c$에 대하여, $A$의 모든 원소 $x$에서 $x \le c$인 것은 정확히 $\max A \le c$일 때이고, $A$의 모든 원소 $x$에서 $x < c$인 것은 정확히 $\max A < c$일 때이다. 마찬가지로 $A$의 모든 원소 $x$에서 $c \le x$인 것은 정확히 $c \le \min A$일 때이고, $A$의 모든 원소 $x$에서 $c < x$인 것은 정확히 $c < \min A$일 때이다. 특히 $A$의 원소가 모두 양수이면 $\min A$는 양수이다.
@@ -48,11 +56,19 @@ Let $A$ be a nonempty finite subset of $\mathbb{R}$. The following hold.
 2. (One-element sets) For a real number $a$, $\max\{a\} = \min\{a\} = a$.
 3. (Subsets) If $B$ is a nonempty subset of $A$, then $B$ is also a finite set and
    $$
-   \min A \le \min B \le \max B \le \max A .
+   \begin{aligned}
+   \min A &\le \min B \le \max B \\
+   &\le \max A .
+   \end{aligned}
    $$
 4. (Unions) If $B$ is also a nonempty finite subset of $\mathbb{R}$, then $A \cup B$ is a nonempty finite set and
    $$
-   \max (A \cup B) = \max\{\max A, \max B\}, \qquad \min (A \cup B) = \min\{\min A, \min B\} .
+   \begin{aligned}
+   &\max (A \cup B) \\
+   &\quad = \max\{\max A, \max B\}, \\
+   &\min (A \cup B) \\
+   &\quad = \min\{\min A, \min B\} .
+   \end{aligned}
    $$
    In particular, for a real number $y$, $\max (A \cup \{y\}) = \max\{\max A, y\}$ and $\min (A \cup \{y\}) = \min\{\min A, y\}$.
 5. (Comparison with a constant) For a real number $c$: $x \le c$ for every element $x$ of $A$ exactly when $\max A \le c$, and $x < c$ for every element $x$ of $A$ exactly when $\max A < c$. Likewise, $c \le x$ for every element $x$ of $A$ exactly when $c \le \min A$, and $c < x$ for every element $x$ of $A$ exactly when $c < \min A$. In particular, if every element of $A$ is positive, then $\min A$ is positive.

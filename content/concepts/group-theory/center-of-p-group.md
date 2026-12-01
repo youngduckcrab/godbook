@@ -66,7 +66,7 @@ $|G| - |Z(G)| = pc$이고 $|G| = pt$이면 $|Z(G)|$는 무엇의 배수입니까
 [[group-action-examples|군의 작용의 예]]의 (4)의 (i)에 의해 $G$는 집합 $G$에 켤레로 작용하고($g \cdot x = gxg^{-1}$), [[stabilizer-and-fixed-points|안정자와 고정점]]의 (5)의 (iv)에 의해 이 작용의 고정점 전체의 집합은 $Z(G)$이다. $G$는 $p$-군이고 집합 $G$는 유한집합이므로 [[fixed-points-of-p-group-action|p-군의 작용의 고정점]]의 (1)을 $X = G$에 쓰면 $|G| \equiv |Z(G)| \pmod p$이다.
 
 **(1)** $n \ge 1$이라 하자. PPD의 (2)에 의해 $p \mid p^n = |G|$이므로 $|G| = pt$인 정수 $t$가 있다. (2)의 합동과 [[congruence-modulo-n|합동]]의 정의에 의해 $|G| - |Z(G)| = pc$인 정수 $c$가 있다. 따라서
-$$|Z(G)| = |G| - pc = pt - pc = p(t - c)$$
+$$\begin{aligned} |Z(G)| &= |G| - pc \\ &= pt - pc = p(t - c) \end{aligned}$$
 이고 $p \mid |Z(G)|$이다.
 
 (2)의 $k$($0 \le k \le n$, $|Z(G)| = p^k$)에 대하여 $k = 0$이면 $|Z(G)| = p^0 = 1$인데 PPD의 (7)에 의해 $1$은 $p$로 나누어지지 않으므로 어긋난다. 따라서 $k \ne 0$이고, $0 \le k$이므로 (L1)에 의해 $k < 0$이 아니며 (Z5)와 (Z1)에 의해 $k \ge 1$이다. PPD의 (2)에 의해 $|Z(G)| = p^k \ge p$이다.

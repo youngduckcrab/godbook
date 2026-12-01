@@ -63,8 +63,18 @@ $m$, $n$은 서로소이므로 [[bezout-identity|베주 항등식]]에서 $cm + 
 **$mn$은 자연수이다.** $m$, $n$은 자연수이므로 (Z1)([[prime-number]]의 진술)에 의해 $m \ge 1$, $n \ge 1$이다. $n > 0$이고 $1 \le m$이므로 (Z3)에 의해 $1 \cdot n \le mn$이고, $1 \le n$이므로 (Z6)([[well-ordering-principle]]의 진술)에 의해 $1 \le mn$이다. $mn$은 정수이므로 자연수이다. 따라서 "$\pmod{mn}$"이 뜻을 갖는다.
 
 **(1)** $m$, $n$은 둘 다 $0$은 아니고 $\gcd(m, n) = 1$이므로 [[bezout-identity|베주 항등식]]에 의해 $cm + dn = 1$인 정수 $c$, $d$가 있다. $x = adn + bcm$으로 둔다. $x$는 정수이다. $dn = 1 - cm$이고 $cm = 1 - dn$이므로
-$$x - a = adn + bcm - a(cm + dn) = bcm - acm = m \cdot c(b - a),$$
-$$x - b = adn + bcm - b(cm + dn) = adn - bdn = n \cdot d(a - b)$$
+$$
+\begin{aligned}
+x - a &= adn + bcm - a(cm + dn) \\
+&= bcm - acm = m \cdot c(b - a),
+\end{aligned}
+$$
+$$
+\begin{aligned}
+x - b &= adn + bcm - b(cm + dn) \\
+&= adn - bdn = n \cdot d(a - b)
+\end{aligned}
+$$
 이다. 첫째 줄에서 $a = a \cdot 1 = a(cm + dn)$을 썼고 둘째 줄에서 $b = b(cm + dn)$을 썼다. $c(b - a)$, $d(a - b)$는 정수이므로 $m \mid (x - a)$, $n \mid (x - b)$이다. 곧 $x \equiv a \pmod m$이고 $x \equiv b \pmod n$이다.
 
 **(2)** $x$, $y$가 모두 $x \equiv a$, $y \equiv a \pmod m$이고 $x \equiv b$, $y \equiv b \pmod n$이라 하자. [[congruence-is-an-equivalence-relation|합동의 대칭성과 추이성]]에 의해 $x \equiv a$이고 $a \equiv y$이므로 $x \equiv y \pmod m$이다. 같은 이유로 $x \equiv y \pmod n$이다. 곧 $m \mid (x - y)$이고 $n \mid (x - y)$이다. $m$, $n$은 둘 다 $0$은 아니고 $\gcd(m, n) = 1$이므로 [[coprime-divisors-product-divides|서로소인 두 약수의 곱은 약수이다]]에 의해 $mn \mid (x - y)$이다. $mn$은 자연수이므로 $x \equiv y \pmod{mn}$이다.

@@ -59,7 +59,7 @@ $BA = I_n$이고 $Ax$가 영벡터이면 $x = I_n x = (BA)x$를 [[matrix-product
 [[dimension|차원]]의 (4)에 의해 $\mathbb{R}^n$과 $\mathbb{R}^m$은 유한차원이고 $\dim \mathbb{R}^n = n$, $\dim \mathbb{R}^m = m$이다. [[matrix-vector-product|행렬과 벡터의 곱]]의 (2)에 의해 $T_A : \mathbb{R}^n \to \mathbb{R}^m$은 선형사상이다. 정수의 계산과 (Z7), (L2)는 [[well-ordering-principle|정렬 원리]]의 진술에 있는 것이다.
 
 **(1)** $BA = I_n$인 $n \times m$ 행렬 $B$가 있다고 하자. $x \in \mathbb{R}^n$이고 $Ax = 0_{\mathbb{R}^m}$이라 하자. 행렬과 벡터의 곱의 (3)에 의해 $x = I_n x$이고, [[matrix-product|행렬의 곱]]의 (1)에 의해 $(BA)x = B(Ax)$이다. $T_B$는 선형사상이므로 [[linear-map|(T1)]]에 의해 $B0_{\mathbb{R}^m} = 0_{\mathbb{R}^n}$이다. 따라서
-$$x = I_n x = (BA)x = B(Ax) = B0_{\mathbb{R}^m} = 0_{\mathbb{R}^n}$$
+$$\begin{aligned} x &= I_n x = (BA)x = B(Ax) = B0_{\mathbb{R}^m} \\ &= 0_{\mathbb{R}^n} \end{aligned}$$
 이다. 또 (T1)에 의해 $0_{\mathbb{R}^n} \in \operatorname{Ker} T_A$이므로 $\operatorname{Ker} T_A = \{0_{\mathbb{R}^n}\}$이고, [[injective-iff-trivial-kernel|단사인 선형사상과 핵]]의 (1)에 의해 $T_A$는 [[injective-surjective-bijective|단사]]이다. [[rank-and-nullity|계수와 퇴화차수]]의 (4)에 의해 $\operatorname{nullity} T_A = 0$이고, [[rank-nullity-theorem|차원 정리]]에 의해 $\operatorname{rank} T_A = 0 + \operatorname{rank} T_A = n$이다. 계수와 퇴화차수의 (3)에 의해 $\operatorname{rank} T_A \le \dim \mathbb{R}^m = m$이므로 $n \le m$이다.
 
 **(2)** $AC = I_m$인 $n \times m$ 행렬 $C$가 있다고 하자. $b \in \mathbb{R}^m$이면 $Cb \in \mathbb{R}^n$이고, 행렬과 벡터의 곱의 (3)과 행렬의 곱의 (1)에 의해
@@ -72,7 +72,7 @@ $$b = I_m b = (AC)b = A(Cb)$$
 ## 예시와 반례
 
 :::example[오른쪽 역만 있는 2 × 3 행렬]
-$$A = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \qquad C = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 0 & 0 \end{pmatrix}$$
+$$\begin{aligned} A &= \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \\ C &= \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 0 & 0 \end{pmatrix} \end{aligned}$$
 이라 합시다. [[matrix-product|행렬의 곱]]의 정의에 의해 $AC$의 $k$번째 열은 $A\mathbf{c}_k$입니다. [[matrix-vector-product|행렬과 벡터의 곱]]의 정의로 계산하면 $A\mathbf{c}_1 = 1(1, 0) + 0(0, 1) + 0(0, 0) = (1, 0)$이고 $A\mathbf{c}_2 = 0(1, 0) + 1(0, 1) + 0(0, 0) = (0, 1)$입니다. 이것은 $I_2$의 두 열이므로 [[matrix|행렬]]의 (3)에 의해 $AC = I_2$이고, $A$는 오른쪽 가역입니다. 이는 이 항목의 (2)의 $2 \le 3$과 맞습니다. 그러나 $2 < 3$이므로 [[well-ordering-principle|(L1)]]에 의해 $3 \le 2$가 아니고, 이 항목의 (1)에 의해 $A$는 왼쪽 가역이 아닙니다. 곧 $BA = I_3$인 $3 \times 2$ 행렬 $B$는 없습니다.
 :::
 

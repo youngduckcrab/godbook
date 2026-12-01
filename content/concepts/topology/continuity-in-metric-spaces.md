@@ -78,7 +78,11 @@ Metric spaces and their examples and open balls $B(x, r)$ are as in the earlier 
 
 **(3).** $X$의 각 점 $x$에서 $d_X(x, p)$는 실수 하나이므로 [[recursion-theorem]]의 (1)에 의해 $r$은 $X$에서 $\mathbb{R}$로의 함수이다. $\mathbb{R}$의 보통 거리는 $d(s, t) = |s - t|$이다([[metric-space-examples]]의 (1)). $x \in X$이고 $\varepsilon > 0$이라 하고 $\delta = \varepsilon$으로 두자. $y \in X$이고 $d_X(x, y) < \delta$이면 [[metric-space]]의 (2)(거리의 역삼각부등식)를 $z = p$로 써서
 $$
-d(r(x), r(y)) = \bigl|d_X(x, p) - d_X(y, p)\bigr| \le d_X(x, y) < \varepsilon
+\begin{aligned}
+&d(r(x), r(y)) \\
+&\quad = \bigl|d_X(x, p) - d_X(y, p)\bigr| \\
+&\quad \le d_X(x, y) < \varepsilon
+\end{aligned}
 $$
 이고, [[order-properties-of-reals]]의 (1)의 (v)에 의해 $d(r(x), r(y)) < \varepsilon$이다. 곧 모든 점에서 (1)의 (c)가 성립하므로 (2)에 의해 $r$은 연속이다.
 :::
@@ -92,7 +96,12 @@ $d_X$가 $X$ 위의 이산 거리이면 모든 함수 $f : X \to Y$는 연속입
 :::example[최대 거리에서 첫째 성분 꺼내기]
 곱집합 $\mathbb{R} \times \mathbb{R}$에 최대 거리 $d_{\max}$를, $\mathbb{R}$에 보통 거리 $d$를 주고([[metric-space-examples]]의 (5)), $u((s, t)) = s$로 정한 함수 $u : \mathbb{R} \times \mathbb{R} \to \mathbb{R}$를 생각합니다. 점 $p = (s, t)$, $q = (s', t')$에 대하여 [[absolute-value]]의 (10)에 의해
 $$
-d(u(p), u(q)) = |s - s'| \le \max\{|s - s'|, |t - t'|\} = d_{\max}(p, q)
+\begin{aligned}
+&d(u(p), u(q)) \\
+&\quad = |s - s'| \\
+&\quad \le \max\{|s - s'|, |t - t'|\} \\
+&\quad = d_{\max}(p, q)
+\end{aligned}
 $$
 입니다. 따라서 $\varepsilon > 0$이면 $\delta = \varepsilon$에서 $d_{\max}(p, q) < \delta$일 때 $d(u(p), u(q)) < \varepsilon$이고([[order-properties-of-reals]]의 (1)의 (v)), (2)에 의해 $u$는 연속입니다.
 :::

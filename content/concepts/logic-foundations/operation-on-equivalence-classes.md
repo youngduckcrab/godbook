@@ -106,19 +106,39 @@ The following hold.
 **(3)** $\ast$가 호환된다고 하자. $a \sim a'$이고 $b \in A$이면 반사성에 의해 $b \sim b$이므로, 호환의 정의를 $(a, a', b, b)$에 쓰면 $(a \ast b) \sim (a' \ast b)$이고, $(b, b, a, a')$에 쓰면 $(b \ast a) \sim (b \ast a')$이다. 거꾸로 (3)의 조건이 성립한다고 하자. $a \sim a'$이고 $b \sim b'$이면 조건의 앞쪽을 $a, a', b$에 써서 $(a \ast b) \sim (a' \ast b)$이고, 조건의 뒤쪽을 $b, b', a'$에 써서, 곧 $a$ 자리에 $b$를, $a'$ 자리에 $b'$을, $b$ 자리에 $a'$을 넣어 $(a' \ast b) \sim (a' \ast b')$이다. 추이성에 의해 $(a \ast b) \sim (a' \ast b')$이다.
 
 **(4)** $A/{\sim}$의 원소는 모두 $[a]$ 꼴이다. (i) $P, Q, R \in A/{\sim}$이면 $P = [a]$, $Q = [b]$, $R = [c]$인 $a, b, c \in A$가 있고, (2)를 거듭 써서
-$$(P \circledast Q) \circledast R = [a \ast b] \circledast [c] = [(a \ast b) \ast c] = [a \ast (b \ast c)] = [a] \circledast [b \ast c] = P \circledast (Q \circledast R)$$
+$$
+\begin{aligned}
+&(P \circledast Q) \circledast R \\
+&\quad = [a \ast b] \circledast [c] = [(a \ast b) \ast c] \\
+&\quad = [a \ast (b \ast c)] = [a] \circledast [b \ast c] \\
+&\quad = P \circledast (Q \circledast R)
+\end{aligned}
+$$
 이다. 가운데 등호는 $\ast$의 결합법칙이다. 교환법칙은 $P \circledast Q = [a \ast b] = [b \ast a] = Q \circledast P$이다. (ii) $P = [a]$이면 $[e] \circledast P = [e \ast a] = [a] = P$이고 $P \circledast [e] = [a \ast e] = [a] = P$이다. (iii) (ii)에 의해 $[e]$가 $\circledast$의 항등원이고, $[a] \circledast [b] = [a \ast b] = [e]$, $[b] \circledast [a] = [b \ast a] = [e]$이다.
 
 **(5)** $(A, \ast)$가 군이면 $\ast$는 결합적이고 항등원 $e$를 가지며 모든 $a \in A$에 역원 $a^{-1}$이 있다. (4)의 (i)에 의해 $\circledast$는 결합적이고, (ii)에 의해 $[e]$가 그 항등원이며, (iii)에 의해 $[a^{-1}]$은 $[a]$의 역원이다. $A/{\sim}$의 모든 원소는 어떤 $a$에 대하여 $[a]$이므로 모든 원소가 역원을 갖는다. 따라서 [[group|군]]의 세 조건이 성립하고, 군의 항등원과 역원은 하나뿐이므로 항등원은 $[e]$, $[a]$의 역원은 $[a^{-1}]$이다. $\ast$가 가환이면 (4)의 (i)에 의해 $\circledast$도 가환이다.
 
 **(6)** $P = [a]$, $Q = [b]$, $R = [c]$라 하자. (2)를 $\ast$와 $\star$에 각각 써서
-$$P \circledast (Q \odot R) = [a] \circledast [b \star c] = [a \ast (b \star c)] = [(a \ast b) \star (a \ast c)] = [a \ast b] \odot [a \ast c] = (P \circledast Q) \odot (P \circledast R)$$
+$$
+\begin{aligned}
+&P \circledast (Q \odot R) \\
+&\quad = [a] \circledast [b \star c] = [a \ast (b \star c)] \\
+&\quad = [(a \ast b) \star (a \ast c)] \\
+&\quad = [a \ast b] \odot [a \ast c] \\
+&\quad = (P \circledast Q) \odot (P \circledast R)
+\end{aligned}
+$$
 이다. 가운데 등호는 가정이다. 둘째 등식도 같은 방법으로 $(Q \odot R) \circledast P = [(b \star c) \ast a] = [(b \ast a) \star (c \ast a)] = (Q \circledast P) \odot (R \circledast P)$이다.
 
 **(7)** 정수 $a$, $b$에 대하여 $a = b$와 $a \ne b$ 가운데 정확히 하나가 성립하므로 각 $(a, b) \in \mathbb{Z} \times \mathbb{Z}$에 정수 $a \ast b$가 하나 정해지고, [[recursion-theorem|재귀 정리]]의 (1)에 의해 $\ast$는 $\mathbb{Z}$ 위의 이항연산이다.
 
 $\circledast$가 그런 연산이라 하자. $0 - n = n \cdot (-1)$이므로 $n \mid (0 - n)$이고([[divisibility|나누어떨어짐]]), [[congruence-modulo-n|합동]]의 정의에 의해 $0 \equiv n \pmod n$, 곧 $0 \sim n$이다. (다)에 의해 $[0] = [n]$이다. $n$은 자연수, 곧 양의 정수이므로([[natural-numbers-are-infinite|자연수의 집합에 관한 정리]]의 진술) $0 < n$이고, 삼분법 (Z5)에 의해 $n \ne 0$이다. 따라서 $0 \ast 0 = 0$이고 $n \ast 0 = 1$이다. 그러면
-$$[0] = [0 \ast 0] = [0] \circledast [0] = [n] \circledast [0] = [n \ast 0] = [1]$$
+$$
+\begin{aligned}
+[0] &= [0 \ast 0] = [0] \circledast [0] \\
+&= [n] \circledast [0] = [n \ast 0] = [1]
+\end{aligned}
+$$
 이다. 셋째 등호는 $[0] = [n]$이어서 $\circledast$의 같은 순서쌍에서의 값이기 때문이다. 그런데 $n \ge 2$이므로 $1 \le n - 1$이고((Z7)), $0 < 1$((Z8))과 (Z6)에 의해 $0$과 $1$은 둘 다 $0$ 이상 $n - 1$ 이하인 서로 다른 정수이다. [[residues-modulo-n|법 n에 대한 나머지]]의 (3)에 의해 나열 $[0], [1], \dots, [n-1]$에서 서로 다른 자리의 두 동치류는 같지 않으므로 $[0] \ne [1]$이다. 이 모순으로 그런 $\circledast$는 없다. 여기서 (Z5)–(Z8)은 [[well-ordering-principle|정렬 원리]]의 진술에서 받아들인 성질이다.
 :::
 

@@ -97,7 +97,7 @@ Let $p$ be a prime and $G$ a finite group. Congruence is as in the entry on cong
 $\sigma = (1\ 2\ 3)$이라 하면 교대군의 (5)에 의해 $\sigma \in A_4$이고 $\operatorname{ord}(\sigma) = 3$입니다. [[cyclic-subgroup|순환 부분군]]의 (1)과 [[order-of-cyclic-subgroup|순환 부분군의 크기]]의 (1)에 의해 $P = \langle \sigma \rangle = \{i, \sigma, \sigma^2\}$는 원소가 $3$개인 부분군이므로 $P \in \operatorname{Syl}_3(A_4)$입니다. $\sigma^3 = i$이므로 $\sigma^2 = \sigma^{-1}$이고, [[cycle-permutation|순환치환]]의 (1)과 (3)에 의해 $\sigma^{-1} = (3\ 2\ 1) = (1\ 3\ 2)$입니다.
 
 $g = (1\ 2)(3\ 4)$라 하면 교대군의 (5)에 의해 $g \in A_4$이고, $g(1) = 2$, $g(2) = 1$, $g(3) = 4$입니다. [[conjugate-of-a-cycle|순환치환의 켤레]]의 (1)과 순환치환의 (3)에 의해
-$$g\sigma g^{-1} = (g(1)\ g(2)\ g(3)) = (2\ 1\ 4) = (1\ 4\ 2)$$
+$$\begin{aligned} g\sigma g^{-1} &= (g(1)\ g(2)\ g(3)) \\ &= (2\ 1\ 4) = (1\ 4\ 2) \end{aligned}$$
 입니다. 교대군의 (5)에서 열두 치환은 서로 다르므로 $(1\ 4\ 2)$는 $i$, $(1\ 2\ 3)$, $(1\ 3\ 2)$와 다르고 $g\sigma g^{-1} \notin P$입니다. 따라서 [[normal-subgroup|정규부분군]]의 정의에 의해 $P$는 $A_4$의 정규부분군이 아니고, (3)에 의해 $n_3 \ne 1$이므로 $n_3 = 4$입니다.
 
 실로우 제2 정리의 (3)에 의해 $[A_4 : N_{A_4}(P)] = 4$이고, [[lagrange-theorem|라그랑주 정리]]의 (1)에 의해 $12 = 4 \cdot |N_{A_4}(P)|$입니다. $12 = 4 \cdot 3$이므로 [[integer-cancellation|정수의 소거]]의 (2)에 의해 $|N_{A_4}(P)| = 3$입니다. [[centralizer-and-normalizer|중심화 부분군과 정규화 부분군]]의 (3)에 의해 $P \subseteq N_{A_4}(P)$이고 둘 다 원소가 $3$개이므로, [[subset-of-finite-set|유한집합의 부분집합]]의 (2)에 의해 $N_{A_4}(P) = P$입니다.

@@ -32,7 +32,10 @@ added: 2026-11-20
    - (i) $1 \le k \le n + 1$이고, $i \in \{1, \dots, n\}$에 대하여 $u(i) < y$인 것은 정확히 $i < k$일 때이며, $y < u(i)$인 것은 정확히 $k \le i$일 때이다.
    - (ii) $A \cup \{y\}$는 원소를 $n + 1$개 갖고, 그 크기순 나열 $w : \{1, \dots, n+1\} \to A \cup \{y\}$는
      $$
-     w(i) = \begin{cases} u(i) & (1 \le i \le k - 1) \\ y & (i = k) \\ u(i - 1) & (k + 1 \le i \le n + 1) \end{cases}
+     \begin{aligned}
+     &w(i) = \\
+     &\begin{cases} u(i) & (1 \le i \\ & \le k - 1) \\ y & (i = k) \\ u(i - 1) & (k + 1 \le i \\ & \le n + 1) \end{cases}
+     \end{aligned}
      $$
      이다.
    - (iii) $k = 1$인 것은 정확히 $y < \min A$일 때이고, $k = n + 1$인 것은 정확히 $\max A < y$일 때이다. $\min A < y < \max A$이면 $2 \le k \le n$이고, $2 \le k \le n$이면 $u(k - 1) < y < u(k)$이다.
@@ -54,7 +57,10 @@ The following hold. Below, $n \ge 1$ is an integer and $A \subseteq \mathbb{R}$ 
    - (i) $1 \le k \le n + 1$, and for $i \in \{1, \dots, n\}$, $u(i) < y$ exactly when $i < k$, and $y < u(i)$ exactly when $k \le i$.
    - (ii) $A \cup \{y\}$ has $n + 1$ elements, and its listing in increasing order $w : \{1, \dots, n+1\} \to A \cup \{y\}$ is
      $$
-     w(i) = \begin{cases} u(i) & (1 \le i \le k - 1) \\ y & (i = k) \\ u(i - 1) & (k + 1 \le i \le n + 1) . \end{cases}
+     \begin{aligned}
+     &w(i) = \\
+     &\begin{cases} u(i) & (1 \le i \\ & \le k - 1) \\ y & (i = k) \\ u(i - 1) & (k + 1 \le i \\ & \le n + 1) . \end{cases}
+     \end{aligned}
      $$
    - (iii) $k = 1$ exactly when $y < \min A$, and $k = n + 1$ exactly when $\max A < y$. If $\min A < y < \max A$, then $2 \le k \le n$; and if $2 \le k \le n$, then $u(k - 1) < y < u(k)$.
 

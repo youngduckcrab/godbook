@@ -95,7 +95,10 @@ The following hold. Here $(X, \mathcal{T})$ is a topological space, and intersec
 
 귀납 단계. 정수 $n \ge 0$에서 $S_n$이 참이라 하고, $\mathcal{U}$가 원소를 $n + 1$개 갖는 열린집합들의 집합족이라 하자. 전단사 $h : \{1, \dots, n+1\} \to \mathcal{U}$가 있으므로 $\mathcal{U}$의 원소 $U = h(n + 1)$을 하나 잡는다. [[adding-or-removing-an-element]]의 (b)에 의해 $\mathcal{U}' = \mathcal{U} - \{U\}$는 원소를 $n$개 갖는다. $\mathcal{U}' \subseteq \mathcal{U} \subseteq \mathcal{T}$이므로 $\mathcal{U}'$도 열린집합들의 집합족이고, 귀납 가정 $S_n$에 의해 $\bigcap \mathcal{U}' \in \mathcal{T}$이다. 한편 $U \in \mathcal{U}$이므로 [[set-operations|합집합과 차집합]]의 정의에 의해 $\mathcal{U} = \mathcal{U}' \cup \{U\}$이고, $U \subseteq X$이므로 $\{U\}$는 $X$의 집합족이다. 집합족의 (7)과 (3)에 의해
 $$
-\bigcap \mathcal{U} = \Bigl(\bigcap \mathcal{U}'\Bigr) \cap \Bigl(\bigcap \{U\}\Bigr) = \Bigl(\bigcap \mathcal{U}'\Bigr) \cap U
+\begin{aligned}
+\bigcap \mathcal{U} &= \Bigl(\bigcap \mathcal{U}'\Bigr) \cap \Bigl(\bigcap \{U\}\Bigr) \\
+&= \Bigl(\bigcap \mathcal{U}'\Bigr) \cap U
+\end{aligned}
 $$
 이다. $\bigcap \mathcal{U}'$와 $U$가 $\mathcal{T}$의 원소이므로 조건 (iii)에 의해 $\bigcap \mathcal{U} \in \mathcal{T}$이다. 곧 $S_{n+1}$이 참이다.
 

@@ -23,7 +23,10 @@ added: 2026-11-17
 
 **집적점.** $c$가 $S$의 **집적점**(cluster point)인 것은 정확히, 모든 양의 실수 $\varepsilon$에 대하여 $x \in S$이고 $x \ne c$이며 $|x - c| < \varepsilon$인 실수 $x$가 있을 때이다. [[quantifiers|한정 기호]]로 쓰면, $c$가 $S$의 집적점인 것은 정확히
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \bigl(\exists x \in S,\ (x \ne c \land |x - c| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \\
+&\quad \bigl(\exists x \in S,\ (x \ne c \land |x - c| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 가 참일 때이다. $c$가 $S$에 속할 필요는 없다.
 
@@ -32,7 +35,11 @@ $$
 1. ($0 < |x - c|$의 꼴) 실수 $x$에 대하여 $x \ne c$인 것은 정확히 $0 < |x - c|$일 때이다. 따라서 $c$가 $S$의 집적점인 것은 정확히, 모든 양의 실수 $\varepsilon$에 대하여 $0 < |x - c| < \varepsilon$인 $x \in S$가 있을 때이다.
 2. (집적점이 아니라는 것) $c$가 $S$의 집적점이 아닌 것은 정확히
    $$
-   \exists \delta \in \mathbb{R},\ \Bigl(\delta > 0 \land \bigl(\forall x \in S,\ (x \ne c \Rightarrow |x - c| \ge \delta)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \delta \in \mathbb{R},\ \Bigl(\delta > 0 \land \\
+   &\quad \bigl(\forall x \in S,\ (x \ne c \\
+   &\qquad \Rightarrow |x - c| \ge \delta)\bigr)\Bigr)
+   \end{aligned}
    $$
    가 참일 때이다. 곧 어떤 양의 실수 $\delta$가 있어, $c$와 다른 $S$의 모든 원소 $x$에서 $|x - c| \ge \delta$일 때이다.
 3. ($c$를 빼도 같다) $c$가 $S$의 집적점인 것은 정확히 $c$가 $S - \{c\}$의 집적점일 때이다.
@@ -50,7 +57,10 @@ The absolute value is that of the entry on absolute value, and intervals and the
 
 **Cluster points.** $c$ is a **cluster point** of $S$ exactly when for every positive real number $\varepsilon$ there is a real number $x$ with $x \in S$, $x \ne c$ and $|x - c| < \varepsilon$. In terms of quantifiers, $c$ is a cluster point of $S$ exactly when
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \bigl(\exists x \in S,\ (x \ne c \land |x - c| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \\
+&\quad \bigl(\exists x \in S,\ (x \ne c \land |x - c| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 is true. $c$ need not belong to $S$.
 
@@ -59,7 +69,11 @@ The following hold.
 1. (The form $0 < |x - c|$) For a real number $x$, $x \ne c$ exactly when $0 < |x - c|$. Hence $c$ is a cluster point of $S$ exactly when for every positive real number $\varepsilon$ there is $x \in S$ with $0 < |x - c| < \varepsilon$.
 2. (Not being a cluster point) $c$ is not a cluster point of $S$ exactly when
    $$
-   \exists \delta \in \mathbb{R},\ \Bigl(\delta > 0 \land \bigl(\forall x \in S,\ (x \ne c \Rightarrow |x - c| \ge \delta)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \delta \in \mathbb{R},\ \Bigl(\delta > 0 \land \\
+   &\quad \bigl(\forall x \in S,\ (x \ne c \\
+   &\qquad \Rightarrow |x - c| \ge \delta)\bigr)\Bigr)
+   \end{aligned}
    $$
    is true; that is, exactly when there is a positive real number $\delta$ such that $|x - c| \ge \delta$ for every element $x$ of $S$ different from $c$.
 3. (Removing $c$ changes nothing) $c$ is a cluster point of $S$ exactly when $c$ is a cluster point of $S - \{c\}$.

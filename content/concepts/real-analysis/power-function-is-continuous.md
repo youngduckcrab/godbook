@@ -60,7 +60,12 @@ $0$ 이상인 정수 $n$에 대하여 "$p_n$은 연속함수이다"를 시작점
 
 $0 < c$인 경우. 제곱근 (1)에 의해 $0 < \sqrt{c}$이고, (W4)에 의해 $\delta = \varepsilon\sqrt{c}$는 양수이다. $x \in T$이고 $|x - c| < \delta$라 하자. 제곱근 (1)에 의해 $0 \le \sqrt{x}$이므로 순서 성질 (2)의 (i)로 양변에 $\sqrt{c}$를 더하면 $\sqrt{c} \le \sqrt{x} + \sqrt{c}$이고, 순서 성질 (1)의 (v)에 의해 $0 < \sqrt{x} + \sqrt{c}$이다. $s = \sqrt{x} + \sqrt{c}$로 두자. (K1)–(K3), (K12)로 전개하고 $\sqrt{x}\sqrt{x} = x$, $\sqrt{c}\sqrt{c} = c$를 쓰면
 $$
-(\sqrt{x} - \sqrt{c})\,s = \sqrt{x}\sqrt{x} + \sqrt{x}\sqrt{c} - \sqrt{c}\sqrt{x} - \sqrt{c}\sqrt{c} = x - c
+\begin{aligned}
+&(\sqrt{x} - \sqrt{c})\,s \\
+&\quad = \sqrt{x}\sqrt{x} + \sqrt{x}\sqrt{c} \\
+&\qquad - \sqrt{c}\sqrt{x} - \sqrt{c}\sqrt{c} \\
+&\quad = x - c
+\end{aligned}
 $$
 이므로, $s \ne 0$이고 (K8)의 (iii)에 의해 $\sqrt{x} - \sqrt{c} = (x - c)\,s^{-1}$이다. 순서 성질 (6)의 (i)에 의해 $0 < s^{-1}$이므로 절댓값 (4), (1)에 의해 $|\sqrt{x} - \sqrt{c}| = |x - c|\,s^{-1}$이다. $\sqrt{c} \le s$이므로 $\sqrt{c} = s$이면 $s^{-1} = (\sqrt{c})^{-1}$이고, $\sqrt{c} < s$이면 순서 성질 (6)의 (ii)에 의해 $s^{-1} < (\sqrt{c})^{-1}$이다. 절댓값 (2)에 의해 $0 \le |x - c|$이므로 순서 성질 (4)의 (iii)에 의해 $|x - c|\,s^{-1} \le |x - c|\,(\sqrt{c})^{-1}$이고, $0 < (\sqrt{c})^{-1}$이므로 순서 성질 (4)의 (i)에 의해 $|x - c|\,(\sqrt{c})^{-1} < \delta\,(\sqrt{c})^{-1} = \varepsilon$이다((K2), (K8)의 (iii), (K4)). 순서 성질 (1)의 (v)에 의해 $|q(x) - q(c)| < \varepsilon$이다.
 

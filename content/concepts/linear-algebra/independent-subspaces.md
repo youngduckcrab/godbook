@@ -24,7 +24,7 @@ $V$가 [[vector-space|벡터공간]]이고 $p$가 자연수라 하자. 영벡터
 **부분공간의 열.** 길이 $p$인 **부분공간의 열**(sequence of subspaces) $V_1, \dots, V_p$란 [[function|함수]] $\{1, \dots, p\} \to \mathscr{P}(V)$([[power-set|멱집합]])로서 모든 값 $V_k$가 $V$의 [[subspace|부분공간]]인 것이다. 같은 부분공간이 여러 자리에 나와도 된다. 자리 $k$마다 $V$의 부분공간이 하나씩 정해지면 [[real-function-space|(G)]]에 의해 그 값을 갖는 부분공간의 열이 있다. "처음 $k$개"는 [[finite-sum-of-vectors|벡터의 열]]에서와 같이 정의역을 $\{1, \dots, k\}$로 줄인 것이다.
 
 **합.** 부분공간의 열 $V_1, \dots, V_p$의 **합**(sum)을
-$$V_1 + \cdots + V_p = \{v_1 + \cdots + v_p : v_1, \dots, v_p \text{는 모든 } k \text{에서 } v_k \in V_k \text{인 길이 } p \text{인 } V \text{의 열}\}$$
+$$\begin{aligned} &V_1 + \cdots + V_p = \{v_1 + \cdots + v_p : \\ &\qquad v_1, \dots, v_p \text{는 모든 } k \text{에서 } v_k \in V_k \\ &\qquad \text{인 길이 } p \text{인 } V \text{의 열}\} \end{aligned}$$
 로 정한다. 오른쪽의 $v_1 + \cdots + v_p$는 [[finite-sum-of-vectors|벡터의 유한 합]]이다. 곧 $x \in V$가 이 합의 원소인 것은 정확히 모든 $k$에서 $v_k \in V_k$이고 $x = v_1 + \cdots + v_p$인 길이 $p$인 $V$의 열이 있을 때이고, 이런 열을 $x$의 **표현**(representation)이라 한다.
 
 **일차독립.** 부분공간의 열 $V_1, \dots, V_p$가 **일차독립**(linearly independent)인 것은 정확히 다음이 성립할 때이다. 모든 $k$에서 $v_k \in V_k$인 길이 $p$인 모든 $V$의 열 $v_1, \dots, v_p$에 대하여, $v_1 + \cdots + v_p = 0_V$이면 모든 $k$에서 $v_k = 0_V$이다. 이때 "부분공간들 $V_1, \dots, V_p$가 일차독립이다"라고도 한다. 벡터의 열이 [[linear-independence|일차독립]]이라는 것과 낱말이 같으므로, 부분공간에 대해서는 늘 "부분공간들이 일차독립"이라고 쓴다.
@@ -45,7 +45,7 @@ Let $V$ be a vector space and $p$ a natural number. The zero vector is $0_V$ fro
 **Sequence of subspaces.** A **sequence of subspaces** $V_1, \dots, V_p$ of length $p$ is a function $\{1, \dots, p\} \to \mathscr{P}(V)$ (power set) all of whose values $V_k$ are subspaces of $V$. The same subspace may appear in several places. If a subspace of $V$ is given for each place $k$, then by (G) there is a sequence of subspaces with these values. "The first $k$ terms" means, as for sequences of vectors, the restriction of the domain to $\{1, \dots, k\}$.
 
 **Sum.** The **sum** of a sequence of subspaces $V_1, \dots, V_p$ is
-$$V_1 + \cdots + V_p = \{v_1 + \cdots + v_p : v_1, \dots, v_p \text{ is a sequence in } V \text{ of length } p \text{ with } v_k \in V_k \text{ for all } k\}.$$
+$$\begin{aligned} &V_1 + \cdots + V_p = \{v_1 + \cdots + v_p : \\ &\qquad v_1, \dots, v_p \text{ is a sequence in } V \\ &\qquad \text{ of length } p \text{ with } v_k \in V_k \text{ for all } k\}. \end{aligned}$$
 Here $v_1 + \cdots + v_p$ is the finite sum of vectors. Thus $x \in V$ belongs to this sum exactly when there is a sequence in $V$ of length $p$ with $v_k \in V_k$ for all $k$ and $x = v_1 + \cdots + v_p$; such a sequence is called a **representation** of $x$.
 
 **Linear independence.** A sequence of subspaces $V_1, \dots, V_p$ is **linearly independent** exactly when the following holds: for every sequence $v_1, \dots, v_p$ in $V$ of length $p$ with $v_k \in V_k$ for all $k$, if $v_1 + \cdots + v_p = 0_V$ then $v_k = 0_V$ for all $k$. We then also say that "the subspaces $V_1, \dots, V_p$ are linearly independent". Since the same word is used for sequences of vectors, for subspaces we always say "the subspaces are linearly independent".

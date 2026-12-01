@@ -148,7 +148,8 @@ $$
 \begin{aligned}
 &\mu(A \cup B) + \mu(A \cap B) \\
 &\quad = \mu(A - B) + \mu(B) + \mu(A \cap B) \\
-&\quad = \bigl(\mu(A \cap B) + \mu(A - B)\bigr) + \mu(B) \\
+&\quad = \bigl(\mu(A \cap B) + \mu(A - B)\bigr) \\
+&\qquad + \mu(B) \\
 &\quad = \mu(A) + \mu(B)
 \end{aligned}
 $$

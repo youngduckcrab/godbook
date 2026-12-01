@@ -61,7 +61,7 @@ $L_{gh}$와 $L_g \circ L_h$를 원소 $x$마다 비교하면 결합법칙만 남
 **(1)** [[group-basic-properties|군의 기본 성질]]의 (10)에 의해 $L_g : G \to G$는 전단사이므로 [[symmetric-group|대칭군]]의 정의에 의해 $L_g \in S_G$이다. 각 $g$에 $S_G$의 원소 $L_g$가 정해져 있으므로 [[recursion-theorem|재귀 정리]]의 (1)에 의해 $\lambda = \{(g, L_g) : g \in G\}$는 $G$에서 $S_G$로의 함수이다.
 
 준동형: $g, h \in G$라 하자. 모든 $x \in G$에서 [[group|군]]의 결합법칙과 [[function-composition|합성]]의 진술에 의해
-$$L_{gh}(x) = (gh)x = g(hx) = L_g(L_h(x)) = (L_g \circ L_h)(x)$$
+$$\begin{aligned} L_{gh}(x) &= (gh)x = g(hx) \\ &= L_g(L_h(x)) = (L_g \circ L_h)(x) \end{aligned}$$
 이다. 두 함수 $L_{gh}$와 $L_g \circ L_h$는 정의역이 $G$로 같고 모든 원소에서 값이 같으므로 [[function|함수]]의 같음에 의해 $L_{gh} = L_g \circ L_h$이다. 대칭군의 (1)에 의해 $S_G$의 곱 $L_g L_h$는 $L_g \circ L_h$이므로 $\lambda(gh) = \lambda(g)\lambda(h)$이다.
 
 단사: $L_g = L_h$이면 $e$에서의 값이 같으므로 $g = ge = L_g(e) = L_h(e) = he = h$이다.
@@ -72,7 +72,7 @@ $$L_{gh}(x) = (gh)x = g(hx) = L_g(L_h(x)) = (L_g \circ L_h)(x)$$
 
 - *$\Phi_h$는 함수이다.* $f \in S_G$이면 $h : N \to G$, $f : G \to G$, $h^{-1} : G \to N$이 모두 전단사이므로 [[composition-preserves-injectivity-and-surjectivity|합성은 단사와 전사를 보존한다]]의 (3)을 두 번 써서 $h^{-1} \circ f \circ h : N \to N$은 전단사, 곧 $S_n$의 원소이다. [[composition-is-associative|합성의 결합법칙]]에 의해 이 합성은 괄호 없이 쓸 수 있고, 모든 $i \in N$에서 그 값은 $h^{-1}(f(h(i)))$이다. [[recursion-theorem|재귀 정리]]의 (1)에 의해 $\Phi_h$는 $S_G$에서 $S_n$으로의 함수이다. 같은 이유로 각 $\sigma \in S_n$에 $h \circ \sigma \circ h^{-1} \in S_G$를 대응시키는 함수 $\Psi : S_n \to S_G$가 있다.
 - *준동형.* $f, f' \in S_G$이고 $i \in N$이면 [[function-composition|합성]]의 진술과 $h(h^{-1}(y)) = y$에 의해
-$$\bigl(\Phi_h(f) \circ \Phi_h(f')\bigr)(i) = h^{-1}\Bigl(f\bigl(h(h^{-1}(f'(h(i))))\bigr)\Bigr) = h^{-1}\bigl(f(f'(h(i)))\bigr) = \Phi_h(f \circ f')(i)$$
+$$\begin{aligned} &\bigl(\Phi_h(f) \circ \Phi_h(f')\bigr)(i) \\ &\quad = h^{-1}\Bigl(f\bigl(h(h^{-1}(f'(h(i))))\bigr)\Bigr) \\ &\quad = h^{-1}\bigl(f(f'(h(i)))\bigr) \\ &\quad = \Phi_h(f \circ f')(i) \end{aligned}$$
 이다. [[function|함수]]의 같음에 의해 $\Phi_h(f) \circ \Phi_h(f') = \Phi_h(f \circ f')$이고, 대칭군의 (1)에 의해 $S_G$와 $S_n$의 곱은 합성이므로 $\Phi_h$는 준동형이다.
 - *전단사.* $f \in S_G$와 $y \in G$에서 $\Psi(\Phi_h(f))(y) = h\bigl(h^{-1}(f(h(h^{-1}(y))))\bigr) = f(y)$이므로 $\Psi(\Phi_h(f)) = f$이다. 같은 방법으로 $\sigma \in S_n$과 $i \in N$에서 $\Phi_h(\Psi(\sigma))(i) = h^{-1}\bigl(h(\sigma(h^{-1}(h(i))))\bigr) = \sigma(i)$이므로 $\Phi_h(\Psi(\sigma)) = \sigma$이다. 따라서 $\Phi_h(f) = \Phi_h(f')$이면 $f = \Psi(\Phi_h(f)) = \Psi(\Phi_h(f')) = f'$이므로 $\Phi_h$는 단사이고, $\sigma = \Phi_h(\Psi(\sigma))$이므로 $\Phi_h : S_G \to S_n$은 전사이다.
 

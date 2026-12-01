@@ -29,11 +29,19 @@ $$
 
 **상극한과 하극한.** 자연수 $n$에 대하여
 $$
-a_n = \sup S_n = \sup\{x_k : k \in \mathbb{N},\ k \ge n\}, \qquad b_n = \inf S_n = \inf\{x_k : k \in \mathbb{N},\ k \ge n\}
+\begin{aligned}
+&a_n = \sup S_n \\
+&\quad = \sup\{x_k : k \in \mathbb{N},\ k \ge n\}, \\
+&b_n = \inf S_n \\
+&\quad = \inf\{x_k : k \in \mathbb{N},\ k \ge n\}
+\end{aligned}
 $$
 으로 두면, [[sequence]]의 (1)(값으로 정한 수열)에 의해 $(a_n)$과 $(b_n)$은 수열이다($a_n$, $b_n$은 정확히 하나로 정해진 실수이므로 그 진술의 "이미 정해진 대상"이다). 아래 (4)에 의해 두 수열은 수렴한다. $(a_n)$의 극한을 $(x_n)$의 **상극한**(limit superior), $(b_n)$의 극한을 $(x_n)$의 **하극한**(limit inferior)이라 하고
 $$
-\limsup_{n \to \infty} x_n = \lim_{n \to \infty} a_n, \qquad \liminf_{n \to \infty} x_n = \lim_{n \to \infty} b_n
+\begin{aligned}
+&\limsup_{n \to \infty} x_n = \lim_{n \to \infty} a_n, \\
+&\liminf_{n \to \infty} x_n = \lim_{n \to \infty} b_n
+\end{aligned}
 $$
 으로 쓴다. 이 기호의 $\infty$는 수가 아니라 기호의 일부이다. 이 강의는 상극한과 하극한을 유계인 수열에만 정의하고, 유계가 아닌 수열에는 이 기호를 쓰지 않는다. 이 항목에서 $S_n$, $a_n$, $b_n$은 늘 위의 뜻이다.
 
@@ -44,7 +52,10 @@ $$
 3. (단조와 유계) $(a_n)$은 단조감소이고 $(b_n)$은 단조증가이다. 따라서 자연수 $n$, $m$이 $n \le m$이면 $b_n \le b_m \le a_m \le a_n$이다. 또 실수 $B$가 모든 자연수 $n$에서 $|x_n| \le B$를 만족하면, 모든 자연수 $n$에서 $-B \le b_n \le a_n \le B$이고 $|a_n| \le B$, $|b_n| \le B$이다. 따라서 $(a_n)$과 $(b_n)$은 유계이다.
 4. (극한의 존재) $(a_n)$은 $\inf\{a_n : n \in \mathbb{N}\}$으로 수렴하고 $(b_n)$은 $\sup\{b_n : n \in \mathbb{N}\}$으로 수렴한다. 곧
    $$
-   \limsup_{n \to \infty} x_n = \inf\{a_n : n \in \mathbb{N}\}, \qquad \liminf_{n \to \infty} x_n = \sup\{b_n : n \in \mathbb{N}\}
+   \begin{aligned}
+   &\limsup_{n \to \infty} x_n = \inf\{a_n : n \in \mathbb{N}\}, \\
+   &\liminf_{n \to \infty} x_n = \sup\{b_n : n \in \mathbb{N}\}
+   \end{aligned}
    $$
    이다. 특히 모든 자연수 $j$에서 $b_j \le \liminf_{n \to \infty} x_n$이고 $\limsup_{n \to \infty} x_n \le a_j$이다.
 5. (대소) $\liminf_{n \to \infty} x_n \le \limsup_{n \to \infty} x_n$이다.
@@ -61,11 +72,17 @@ That is, a real number $y$ belongs to $S_n$ exactly when there is a natural numb
 
 **Limit superior and limit inferior.** For a natural number $n$ put
 $$
-a_n = \sup S_n = \sup\{x_k : k \in \mathbb{N},\ k \ge n\}, \qquad b_n = \inf S_n = \inf\{x_k : k \in \mathbb{N},\ k \ge n\};
+\begin{aligned}
+&a_n = \sup S_n = \sup\{x_k : k \in \mathbb{N},\ k \ge n\}, \\
+&b_n = \inf S_n = \inf\{x_k : k \in \mathbb{N},\ k \ge n\};
+\end{aligned}
 $$
 then $(a_n)$ and $(b_n)$ are sequences by item (1) (sequences defined by their values) of the entry on sequences ($a_n$ and $b_n$ are uniquely determined real numbers, so they are "already determined objects" in the sense of that statement). By (4) below, both sequences converge. The limit of $(a_n)$ is called the **limit superior** of $(x_n)$ and the limit of $(b_n)$ the **limit inferior** of $(x_n)$, and we write
 $$
-\limsup_{n \to \infty} x_n = \lim_{n \to \infty} a_n, \qquad \liminf_{n \to \infty} x_n = \lim_{n \to \infty} b_n.
+\begin{aligned}
+&\limsup_{n \to \infty} x_n = \lim_{n \to \infty} a_n, \\
+&\liminf_{n \to \infty} x_n = \lim_{n \to \infty} b_n.
+\end{aligned}
 $$
 The $\infty$ in these symbols is not a number but part of the symbol. This course defines the limit superior and the limit inferior only for bounded sequences and does not use these symbols for unbounded sequences. In this entry $S_n$, $a_n$, $b_n$ always have the meaning above.
 
@@ -76,7 +93,10 @@ The following hold.
 3. (Monotonicity and boundedness) $(a_n)$ is monotone decreasing and $(b_n)$ is monotone increasing. Hence, for natural numbers $n$, $m$ with $n \le m$, $b_n \le b_m \le a_m \le a_n$. Moreover, if a real number $B$ satisfies $|x_n| \le B$ for every natural number $n$, then $-B \le b_n \le a_n \le B$ and $|a_n| \le B$, $|b_n| \le B$ for every natural number $n$. Hence $(a_n)$ and $(b_n)$ are bounded.
 4. (Existence of the limits) $(a_n)$ converges to $\inf\{a_n : n \in \mathbb{N}\}$ and $(b_n)$ converges to $\sup\{b_n : n \in \mathbb{N}\}$. That is,
    $$
-   \limsup_{n \to \infty} x_n = \inf\{a_n : n \in \mathbb{N}\}, \qquad \liminf_{n \to \infty} x_n = \sup\{b_n : n \in \mathbb{N}\}.
+   \begin{aligned}
+   &\limsup_{n \to \infty} x_n = \inf\{a_n : n \in \mathbb{N}\}, \\
+   &\liminf_{n \to \infty} x_n = \sup\{b_n : n \in \mathbb{N}\}.
+   \end{aligned}
    $$
    In particular, $b_j \le \liminf_{n \to \infty} x_n$ and $\limsup_{n \to \infty} x_n \le a_j$ for every natural number $j$.
 5. (Comparison) $\liminf_{n \to \infty} x_n \le \limsup_{n \to \infty} x_n$.

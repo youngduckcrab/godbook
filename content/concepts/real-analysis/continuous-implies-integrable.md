@@ -62,7 +62,11 @@ $f$는 유계이므로 [[supremum-of-function-values|함숫값의 상한과 하�
 
 이것이 $1 \le i \le n$인 모든 $i$에서 성립하므로 [[darboux-sums]]의 (3), [[linearity-and-order-of-finite-sums]]의 (3), (1), (8)과 [[partition-of-an-interval]]의 (7)에 의해
 $$
-U(P, f) - L(P, f) = \sum_{i=1}^{n} (M_i - m_i)\Delta x_i \le \sum_{i=1}^{n} \varepsilon'\Delta x_i = \varepsilon' \sum_{i=1}^{n} \Delta x_i = \varepsilon'(b - a) = \varepsilon
+\begin{aligned}
+&U(P, f) - L(P, f) \\
+&\quad = \sum_{i=1}^{n} (M_i - m_i)\Delta x_i \le \sum_{i=1}^{n} \varepsilon'\Delta x_i \\
+&\quad = \varepsilon' \sum_{i=1}^{n} \Delta x_i = \varepsilon'(b - a) = \varepsilon
+\end{aligned}
 $$
 이다(마지막 등식은 (K2), (K4), (K8)의 (iii)).
 

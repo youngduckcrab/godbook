@@ -66,7 +66,12 @@ $g = f - h$로 둔다([[real-valued-function]]의 (4)). 모든 $x \in [a, b]$에
 - **미분가능.** $a < x < b$이면 가정에 의해 $f$는 $x$에서 미분가능하고 $h$도 그렇다. [[derivative-rules|미분의 연산]]의 (3)에 의해 $g$는 $x$에서 미분가능하고 $g'(x) = f'(x) - h'(x) = f'(x) - m$이다. 따라서 $g$는 $(a, b)$에서 미분가능하다.
 - **양 끝 값.** (K12)의 (v)에 의해 $b - b = 0$이므로 (K9)에 의해 $g(b) = f(b) - f(b) - m \cdot 0 = 0$이다. 또 (K12)와 (K8)의 (iii)에 의해 $m(a - b) = -\bigl(f(b) - f(a)\bigr)(b - a)^{-1}(b - a) = -\bigl(f(b) - f(a)\bigr)$이므로
   $$
-  g(a) = f(a) - f(b) - m(a - b) = f(a) - f(b) + \bigl(f(b) - f(a)\bigr) = 0
+  \begin{aligned}
+  g(a) &= f(a) - f(b) - m(a - b) \\
+  &= f(a) - f(b) \\
+  &\quad + \bigl(f(b) - f(a)\bigr) \\
+  &= 0
+  \end{aligned}
   $$
   이다((K1), (K2), (K5), (K12)). 따라서 $g(a) = g(b)$이다.
 

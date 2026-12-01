@@ -24,7 +24,11 @@ added: 2026-11-17
 
 **재귀 정리.** $X$를 집합, $a$를 $X$의 원소, $g : \mathbb{N} \times X \to X$를 함수라 하자. 그러면 함수 $x : \mathbb{N} \to X$로서
 $$
-x(1) = a \quad \text{이고} \quad \text{모든 자연수 } n \text{에서 } x(n+1) = g(n, x(n))
+\begin{gathered}
+x(1) = a \quad \text{이고} \\
+\text{모든 자연수 } n \text{에서} \\
+x(n+1) = g(n, x(n))
+\end{gathered}
 $$
 인 것이 정확히 하나 있다. 이 함수 $x$를 "$x(1) = a$, $x(n+1) = g(n, x(n))$으로 **재귀적으로 정의한**(defined recursively) 함수"라 한다.
 
@@ -33,7 +37,10 @@ $$
 1. (값으로 정한 함수) $A$, $B$가 집합이고, $A$의 각 원소 $u$마다 $B$의 원소 $r(u)$가 하나씩 정해져 있으면, 집합 $\{(u, r(u)) : u \in A\}$는 $A$에서 $B$로의 함수이고 $u$에서의 값은 $r(u)$이다. 여기서 "정해져 있다"는 $r(u)$가 $u$에 대한 식이나 이미 정해진 대상으로 주어진다는 뜻이다. 어떤 조건을 만족하는 $B$의 원소가 정확히 하나임이 증명되어 있을 때 그 원소를 $r(u)$로 쓰는 것(예: [[well-ordering-principle|정렬 원리]]가 주는 가장 작은 원소)은 "이미 정해진 대상"에 들어간다. 들어가지 않는 것은 각 $u$마다 조건을 만족하는 여러 원소 가운데 하나를 고르는 것이다. 재귀 정리의 함수 $g$를 식으로 줄 때 이 (1)을 쓴다.
 2. (두 함수를 함께 정하기) $Y$, $Z$가 집합이고 $b \in Y$, $c \in Z$이며 $p : \mathbb{N} \times (Y \times Z) \to Y$와 $q : \mathbb{N} \times (Y \times Z) \to Z$가 함수이면, 두 함수 $y : \mathbb{N} \to Y$, $z : \mathbb{N} \to Z$로서 $y(1) = b$, $z(1) = c$이고 모든 자연수 $n$에서
    $$
-   y(n+1) = p\bigl(n, (y(n), z(n))\bigr), \qquad z(n+1) = q\bigl(n, (y(n), z(n))\bigr)
+   \begin{gathered}
+   y(n+1) = p\bigl(n, (y(n), z(n))\bigr), \\
+   z(n+1) = q\bigl(n, (y(n), z(n))\bigr)
+   \end{gathered}
    $$
    인 것이 정확히 한 쌍 있다. 곧 이런 $y$, $z$가 있고, 함수 $y' : \mathbb{N} \to Y$, $z' : \mathbb{N} \to Z$도 이 조건을 만족하면 $y' = y$이고 $z' = z$이다.
 3. (재귀로 정하는 수열) $X = \mathbb{R}$이면 재귀 정리의 $x$는 [[sequence]]의 뜻의 수열이다. $X$가 $\mathbb{R}$의 부분집합이면 $x$는 모든 항이 $X$에 속하는 수열이다. 재귀로 정하는 수열은 [[sequence]]의 (1)(값으로 정한 수열)로 정당화되지 않고 이 정리로 정당화된다. 이 정리를 쓰려면 $g$의 값이 모든 자연수 $n$과 $X$의 모든 원소 $t$에서 정해지고 $X$에 속한다는 것, 곧 $g$가 $\mathbb{N} \times X$에서 $X$로의 함수라는 것을 먼저 확인해야 한다.
@@ -45,7 +52,11 @@ Sets, Cartesian products, functions and equality of functions are those of the e
 
 **Recursion theorem.** Let $X$ be a set, $a$ an element of $X$, and $g : \mathbb{N} \times X \to X$ a function. Then there is exactly one function $x : \mathbb{N} \to X$ such that
 $$
-x(1) = a \quad \text{and} \quad x(n+1) = g(n, x(n)) \text{ for every natural number } n.
+\begin{gathered}
+x(1) = a \quad \text{and} \\
+x(n+1) = g(n, x(n)) \\
+\text{ for every natural number } n.
+\end{gathered}
 $$
 This function $x$ is called the function **defined recursively** by $x(1) = a$, $x(n+1) = g(n, x(n))$.
 
@@ -54,7 +65,10 @@ The following hold.
 1. (Functions given by values) If $A$ and $B$ are sets and an element $r(u)$ of $B$ is specified for each element $u$ of $A$, then the set $\{(u, r(u)) : u \in A\}$ is a function from $A$ to $B$ whose value at $u$ is $r(u)$. Here "specified" means that $r(u)$ is given by a formula in $u$ or by objects already defined. When it has been proved that exactly one element of $B$ satisfies some condition, taking that element as $r(u)$ (for example, the least element given by the well-ordering principle) counts as "objects already defined". What is not covered is choosing, for each $u$, one of several elements satisfying some condition. We use this item (1) when the function $g$ of the recursion theorem is given by a formula.
 2. (Defining two functions together) If $Y$ and $Z$ are sets, $b \in Y$, $c \in Z$, and $p : \mathbb{N} \times (Y \times Z) \to Y$ and $q : \mathbb{N} \times (Y \times Z) \to Z$ are functions, then there is exactly one pair of functions $y : \mathbb{N} \to Y$, $z : \mathbb{N} \to Z$ such that $y(1) = b$, $z(1) = c$, and for every natural number $n$
    $$
-   y(n+1) = p\bigl(n, (y(n), z(n))\bigr), \qquad z(n+1) = q\bigl(n, (y(n), z(n))\bigr).
+   \begin{gathered}
+   y(n+1) = p\bigl(n, (y(n), z(n))\bigr), \\
+   z(n+1) = q\bigl(n, (y(n), z(n))\bigr).
+   \end{gathered}
    $$
    That is, such $y$ and $z$ exist, and if functions $y' : \mathbb{N} \to Y$ and $z' : \mathbb{N} \to Z$ also satisfy these conditions, then $y' = y$ and $z' = z$.
 3. (Recursively defined sequences) If $X = \mathbb{R}$, the function $x$ of the recursion theorem is a sequence in the sense of the entry on sequences. If $X$ is a subset of $\mathbb{R}$, then $x$ is a sequence all of whose terms belong to $X$. Recursively defined sequences are justified not by item (1) of the entry on sequences (sequences given by values) but by this theorem. To apply the theorem one must first check that the value of $g$ is specified at every natural number $n$ and every element $t$ of $X$ and belongs to $X$, that is, that $g$ is a function from $\mathbb{N} \times X$ to $X$.
@@ -120,7 +134,11 @@ $$
 
 **3단계 (존재).** 집합
 $$
-x = \{(n, y) \in \mathbb{N} \times X : h(n) = y \text{인 길이 } n \text{의 근사 } h \text{가 있다}\}
+\begin{aligned}
+x = \{&(n, y) \in \mathbb{N} \times X : \\
+&h(n) = y \text{인 길이 } n \\
+&\text{의 근사 } h \text{가 있다}\}
+\end{aligned}
 $$
 를 생각한다. $x \subseteq \mathbb{N} \times X$이므로 $x$는 $\mathbb{N}$에서 $X$로의 관계이다. 자연수 $n$을 잡는다. (존재) 2단계에 의해 길이 $n$의 근사 $h$가 있고, (ㄴ)에 의해 $n \in \{1, \dots, n\}$이므로 $(n, h(n)) \in x$이다. (유일) $(n, y) \in x$이고 $(n, y') \in x$이면 $h(n) = y$인 길이 $n$의 근사 $h$와 $h'(n) = y'$인 길이 $n$의 근사 $h'$이 있고, 1단계에 의해 $h = h'$이므로 $y = y'$이다. 따라서 $x$는 $\mathbb{N}$에서 $X$로의 함수이다. 또 다음이 성립한다.
 
@@ -136,13 +154,22 @@ $$
 
 자연수 $n$마다 $w(n) \in Y \times Z$이므로 $w(n) = (s, t)$인 $s \in Y$, $t \in Z$가 있고, 순서쌍의 같음에 의해 $s$와 $t$는 $w(n)$으로 하나씩 정해진다. 이 $s$, $t$를 $y(n)$, $z(n)$으로 두면, 이 항목의 (1)에 의해 $y : \mathbb{N} \to Y$와 $z : \mathbb{N} \to Z$는 함수이고 모든 $n$에서 $w(n) = (y(n), z(n))$이다. $(y(1), z(1)) = w(1) = (b, c)$이므로 $y(1) = b$, $z(1) = c$이다. 자연수 $n$에 대하여
 $$
-(y(n+1), z(n+1)) = w(n+1) = G(n, w(n)) = \Bigl(p\bigl(n, (y(n), z(n))\bigr),\ q\bigl(n, (y(n), z(n))\bigr)\Bigr)
+\begin{aligned}
+&(y(n+1), z(n+1)) = w(n+1) \\
+&\quad = G(n, w(n)) \\
+&\quad = \Bigl(p\bigl(n, (y(n), z(n))\bigr),\  \\
+&\qquad q\bigl(n, (y(n), z(n))\bigr)\Bigr)
+\end{aligned}
 $$
 이므로 순서쌍의 같음에 의해 두 등식이 성립한다.
 
 $y'$, $z'$도 조건을 만족한다고 하자. 이 항목의 (1)에 의해 $w'(n) = (y'(n), z'(n))$인 함수 $w' : \mathbb{N} \to Y \times Z$가 있다. $w'(1) = (b, c)$이고, 모든 자연수 $n$에서
 $$
-w'(n+1) = \Bigl(p\bigl(n, w'(n)\bigr),\ q\bigl(n, w'(n)\bigr)\Bigr) = G(n, w'(n))
+\begin{aligned}
+w'(n+1) &= \Bigl(p\bigl(n, w'(n)\bigr),\  \\
+&\qquad q\bigl(n, w'(n)\bigr)\Bigr) \\
+&= G(n, w'(n))
+\end{aligned}
 $$
 이므로 재귀 정리의 유일성에 의해 $w' = w$이다. 따라서 모든 $n$에서 $(y'(n), z'(n)) = (y(n), z(n))$이고, 순서쌍의 같음에 의해 $y'(n) = y(n)$, $z'(n) = z(n)$이다. 함수의 같음에 의해 $y' = y$이고 $z' = z$이다.
 

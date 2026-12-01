@@ -31,7 +31,10 @@ $[a, b]$의 분할과 그 점, $i$번째 작은 구간, 길이 $\Delta x_i$는 [
    - (i) $a < y < b$이고, $x_{k-1} < y < x_k$인 정수 $k$($1 \le k \le n$)가 정확히 하나 있다.
    - (ii) $P \cup \{y\}$는 원소를 $n + 2$개 갖는 $[a, b]$의 분할이고 $P$의 세분이다. 그 점을 $z_0, \dots, z_{n+1}$이라 하면
      $$
-     z_i = \begin{cases} x_i & (0 \le i \le k - 1) \\ y & (i = k) \\ x_{i-1} & (k + 1 \le i \le n + 1) \end{cases}
+     \begin{gathered}
+     z_i = {} \\
+     \begin{cases} x_i & (0 \le i \le k - 1) \\ y & (i = k) \\ x_{i-1} & (k + 1 \le i \\ & \quad \le n + 1) \end{cases}
+     \end{gathered}
      $$
      이다.
    - (iii) $P \cup \{y\}$의 작은 구간은 다음과 같다. $1 \le i \le k - 1$이면 $P \cup \{y\}$의 $i$번째 작은 구간은 $P$의 $i$번째 작은 구간 $[x_{i-1}, x_i]$이다. $P \cup \{y\}$의 $k$번째와 $(k + 1)$번째 작은 구간은 $[x_{k-1}, y]$와 $[y, x_k]$이고, 둘 다 $[x_{k-1}, x_k]$의 부분집합이며, 길이의 합은 $\Delta z_k + \Delta z_{k+1} = \Delta x_k$이다. $k + 1 \le i \le n$이면 $P \cup \{y\}$의 $(i + 1)$번째 작은 구간은 $P$의 $i$번째 작은 구간 $[x_{i-1}, x_i]$이다.
@@ -61,7 +64,10 @@ The following hold.
    - (i) $a < y < b$, and there is exactly one integer $k$ ($1 \le k \le n$) with $x_{k-1} < y < x_k$.
    - (ii) $P \cup \{y\}$ is a partition of $[a, b]$ with $n + 2$ elements and a refinement of $P$. If its points are $z_0, \dots, z_{n+1}$, then
      $$
-     z_i = \begin{cases} x_i & (0 \le i \le k - 1) \\ y & (i = k) \\ x_{i-1} & (k + 1 \le i \le n + 1) . \end{cases}
+     \begin{gathered}
+     z_i = {} \\
+     \begin{cases} x_i & (0 \le i \le k - 1) \\ y & (i = k) \\ x_{i-1} & (k + 1 \le i \\ & \quad \le n + 1) . \end{cases}
+     \end{gathered}
      $$
    - (iii) The subintervals of $P \cup \{y\}$ are as follows. If $1 \le i \le k - 1$, the $i$-th subinterval of $P \cup \{y\}$ is the $i$-th subinterval $[x_{i-1}, x_i]$ of $P$. The $k$-th and $(k + 1)$-th subintervals of $P \cup \{y\}$ are $[x_{k-1}, y]$ and $[y, x_k]$; both are subsets of $[x_{k-1}, x_k]$, and the sum of their lengths is $\Delta z_k + \Delta z_{k+1} = \Delta x_k$. If $k + 1 \le i \le n$, the $(i + 1)$-th subinterval of $P \cup \{y\}$ is the $i$-th subinterval $[x_{i-1}, x_i]$ of $P$.
 4. (A refinement is obtained by adding points one at a time) Let $Q$ be a refinement of $P$ with $P \ne Q$. Then $Q - P$ is nonempty, and for every element $y$ of $Q - P$ the following hold.

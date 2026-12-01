@@ -61,7 +61,10 @@ $$
 
 **2의 증명.** $K$가 $f$의 립시츠 상수, 곧 $0 \le K$이고 $f$의 부등식을 만족한다고 하자. 순서 성질 (5)의 (ii)의 $0 < 1$과 (2)의 (ii)에 의해 $K < K + 1$이고, $0 \le K$와 순서 성질 (1)의 (v)에 의해 $0 < K + 1$이다. 양의 실수 $\varepsilon$에 대하여 순서 성질 (6)의 (i)과 (W4)에 의해 $\delta = \varepsilon\,(K + 1)^{-1}$은 양수이다. $x$, $w \in S$이고 $|x - w| < \delta$라 하자. $0 \le K$이므로 순서 성질 (4)의 (iii)에 의해 $K\,|x - w| \le K\delta$이다. $0 < \delta$이고 $K < K + 1$이므로 순서 성질 (4)의 (i)에 의해 $K\delta < (K + 1)\,\delta = \varepsilon$이다((K1), (K2), (K8)의 (iii), (K4)). 순서 성질 (1)의 (v)에 의해
 $$
-|f(x) - f(w)| \le K\,|x - w| \le K\delta < \varepsilon
+\begin{aligned}
+|f(x) - f(w)| &\le K\,|x - w| \le K\delta \\
+&< \varepsilon
+\end{aligned}
 $$
 에서 $|f(x) - f(w)| < \varepsilon$이다. $\varepsilon$은 임의의 양의 실수였으므로 [[uniform-continuity|고른 연속]]의 정의에 의해 $f$는 고르게 연속이고, 그 항목의 (2)에 의해 연속함수이다.
 

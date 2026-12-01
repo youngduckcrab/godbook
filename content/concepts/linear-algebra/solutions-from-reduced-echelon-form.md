@@ -21,7 +21,7 @@ added: 2026-11-16
 
 :::statement
 $m$, $n$이 자연수이고 $U$가 $m \times n$ [[echelon-form|기약 사다리꼴]]이며, 그 피벗의 개수가 $r$이고 피벗 열의 번호가 $\ell_1, \dots, \ell_r$이라 하자. 자유 열의 번호 전체의 집합을
-$$N = \{k \in \{1, \dots, n\} : 1 \le j \le r \text{인 모든 } j \text{에서 } k \ne \ell_j\}$$
+$$\begin{aligned} &N = \{k \in \{1, \dots, n\} : \\ &\quad 1 \le j \le r \text{인 모든 } j \text{에서 } k \ne \ell_j\} \end{aligned}$$
 로 쓴다. $c = (c_1, \dots, c_m) \in \mathbb{R}^m$이고, $x \in \mathbb{R}^n$의 $k$번째 값을 $x_k$로 쓴다. [[system-of-linear-equations|연립일차방정식]] $Ux = c$에 대하여 다음이 성립한다.
 
 1. (피벗 자리의 계산) 모든 $x \in \mathbb{R}^n$과 $r < i \le m$인 모든 $i$에서 $Ux$의 $i$번째 값은 $0$이다. $w \in \mathbb{R}^n$이 모든 $k \in N$에서 $w_k = 0$이면, $1 \le i \le r$인 모든 $i$에서 $Uw$의 $i$번째 값은 $w_{\ell_i}$이다.
@@ -37,7 +37,7 @@ $$N = \{k \in \{1, \dots, n\} : 1 \le j \le r \text{인 모든 } j \text{에서 
 
 :::english
 Let $m$, $n$ be natural numbers and let $U$ be an $m \times n$ matrix in reduced echelon form with $r$ pivots and pivot column indices $\ell_1, \dots, \ell_r$. We write
-$$N = \{k \in \{1, \dots, n\} : k \ne \ell_j \text{ for every } j \text{ with } 1 \le j \le r\}$$
+$$\begin{aligned} &N = \{k \in \{1, \dots, n\} : \\ &\quad k \ne \ell_j \text{ for every } j \text{ with } 1 \le j \le r\} \end{aligned}$$
 for the set of all free column indices. Let $c = (c_1, \dots, c_m) \in \mathbb{R}^m$, and write $x_k$ for the $k$-th value of $x \in \mathbb{R}^n$. For the system of linear equations $Ux = c$ the following hold.
 
 1. (Computation at pivot positions) For every $x \in \mathbb{R}^n$ and every $i$ with $r < i \le m$, the $i$-th value of $Ux$ is $0$. If $w \in \mathbb{R}^n$ satisfies $w_k = 0$ for every $k \in N$, then for every $i$ with $1 \le i \le r$ the $i$-th value of $Uw$ is $w_{\ell_i}$.
@@ -108,7 +108,7 @@ $n + 1$이 자유 열의 번호가 아니라 하자. 그러면 $p_t = n + 1$인 
 ## 예시와 반례
 
 :::example[자유 자리가 둘인 연립방정식]
-$$U = \begin{pmatrix} 1 & 0 & -1 & 2 \\ 0 & 1 & 2 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix}, \qquad c = (3, -1, 0)$$
+$$\begin{aligned} U &= \begin{pmatrix} 1 & 0 & -1 & 2 \\ 0 & 1 & 2 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix}, \\ c &= (3, -1, 0) \end{aligned}$$
 이라 합시다. $U$는 $r = 2$, $\ell_1 = 1$, $\ell_2 = 2$인 기약 사다리꼴이고 $N = \{3, 4\}$입니다. $c_3 = 0$이므로 (2)에 의해 해가 있습니다. 자유 자리의 값을 $f(3) = s$, $f(4) = t$로 정하면 $f' = (0, 0, s, t)$이고 $(Uf')_1 = -s + 2t$, $(Uf')_2 = 2s + t$이므로, (3)에 의해 해는
 $$x = (3 + s - 2t,\ -1 - 2s - t,\ s,\ t)$$
 하나입니다. 예를 들어 $s = 1$, $t = 0$이면 $x = (4, -3, 1, 0)$이고, 실제로 첫째 식 $x_1 - x_3 + 2x_4 = 4 - 1 + 0 = 3$, 둘째 식 $x_2 + 2x_3 + x_4 = -3 + 2 + 0 = -1$이 성립합니다. $r = 2 < 4 = n$이므로 (4)에 의해 해는 하나가 아니고, $r = 2 < 3 = m$이므로 (5)에 의해 해가 없는 우변이 있습니다.

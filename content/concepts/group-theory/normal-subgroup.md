@@ -24,7 +24,7 @@ $G$가 [[group|군]]이고 $e$가 그 항등원이며 $N$이 $G$의 [[subgroup|�
 $N$이 $G$의 **정규부분군**(normal subgroup)인 것은 정확히 모든 $g \in G$와 모든 $n \in N$에 대하여 $gng^{-1} \in N$일 때이다. "$N$은 $G$의 정규부분군이다"는 기호로 줄이지 않고 이렇게 말로 쓴다.
 
 $g \in G$일 때 [[group-basic-properties|군의 기본 성질]]의 (10)의 왼쪽 곱 $L_g$와 오른쪽 곱 $R_{g^{-1}}$의 [[function-composition|합성]] $L_g \circ R_{g^{-1}} : G \to G$는 각 $x \in G$를 $g(xg^{-1}) = gxg^{-1}$로 보낸다. 이 함수에 의한 $N$의 [[image-and-preimage|상]]을
-$$gNg^{-1} = (L_g \circ R_{g^{-1}})(N) = \{gng^{-1} : n \in N\}$$
+$$\begin{aligned} gNg^{-1} &= (L_g \circ R_{g^{-1}})(N) \\ &= \{gng^{-1} : n \in N\} \end{aligned}$$
 로 쓴다. 곧 $x \in G$에 대하여 $x \in gNg^{-1}$인 것은 정확히 $x = gng^{-1}$인 $n \in N$이 있을 때이다. 따라서 $N$이 $G$의 정규부분군인 것은 정확히 모든 $g \in G$에서 $gNg^{-1} \subseteq N$일 때이다.
 
 다음이 성립한다.
@@ -47,7 +47,7 @@ Let $G$ be a group with identity $e$, and let $N$ be a subgroup of $G$. Products
 $N$ is a **normal subgroup** of $G$ exactly when $gng^{-1} \in N$ for every $g \in G$ and every $n \in N$. The phrase "$N$ is a normal subgroup of $G$" is written out in words and not abbreviated by a symbol.
 
 For $g \in G$, the composite $L_g \circ R_{g^{-1}} : G \to G$ of the left multiplication $L_g$ and the right multiplication $R_{g^{-1}}$ of item (10) of the entry on basic properties of groups sends each $x \in G$ to $g(xg^{-1}) = gxg^{-1}$. The image of $N$ under this function is written
-$$gNg^{-1} = (L_g \circ R_{g^{-1}})(N) = \{gng^{-1} : n \in N\}.$$
+$$\begin{aligned} gNg^{-1} &= (L_g \circ R_{g^{-1}})(N) \\ &= \{gng^{-1} : n \in N\}. \end{aligned}$$
 That is, for $x \in G$, $x \in gNg^{-1}$ exactly when $x = gng^{-1}$ for some $n \in N$. Hence $N$ is a normal subgroup of $G$ exactly when $gNg^{-1} \subseteq N$ for every $g \in G$.
 
 The following hold.
@@ -80,23 +80,23 @@ $gng^{-1}$은 "$g$로 자리를 옮기고, $n$을 하고, 다시 돌아오는" �
 **정의가 뜻을 갖는 것.** 기본 성질의 (10)에 의해 $L_g$와 $R_{g^{-1}}$은 $G$에서 $G$로의 함수이므로 합성 $L_g \circ R_{g^{-1}} : G \to G$가 있고, $x \in G$에서의 값은 $L_g(R_{g^{-1}}(x)) = L_g(xg^{-1}) = g(xg^{-1})$이다. [[group|군]]의 표기의 약속에 의해 이것은 $gxg^{-1}$이다. [[image-and-preimage|상과 역상]]의 (1)에 의해 $gNg^{-1}$은 $G$의 부분집합이고, $x \in gNg^{-1}$인 것은 정확히 $x = gng^{-1}$인 $n \in N$이 있을 때이다. 모든 $n \in N$에서 $gng^{-1} \in N$인 것은 이 문장에 의해 정확히 $gNg^{-1} \subseteq N$일 때이므로, 정의는 "모든 $g \in G$에서 $gNg^{-1} \subseteq N$"과 같다.
 
 먼저 쓸 계산 하나를 보인다. 이것을 "(가)"라 부른다. **(가)** $g, n \in G$이고 $m = g^{-1}ng = (g^{-1}n)g$이면 $gm = ng$이다. 결합법칙을 두 번 쓰면
-$$gm = g\bigl((g^{-1}n)g\bigr) = \bigl(g(g^{-1}n)\bigr)g = \bigl((gg^{-1})n\bigr)g = (en)g = ng$$
+$$\begin{aligned} gm &= g\bigl((g^{-1}n)g\bigr) = \bigl(g(g^{-1}n)\bigr)g \\ &= \bigl((gg^{-1})n\bigr)g = (en)g = ng \end{aligned}$$
 이기 때문이다.
 
 **(1)** (i)과 (iv): (i)을 가정하고 $g \in G$, $n \in N$이라 하자. (i)을 $g^{-1}$과 $n$에 쓰면 $g^{-1}n(g^{-1})^{-1} \in N$이고, 기본 성질의 (5)에 의해 $(g^{-1})^{-1} = g$이므로 $g^{-1}ng \in N$이다. 거꾸로 (iv)를 가정하면, (iv)를 $g^{-1}$과 $n$에 쓰고 같은 (5)를 쓰면 $gng^{-1} = (g^{-1})^{-1}ng^{-1} \in N$이다. 따라서 (i)과 (iv)는 동치이다.
 
 (i)에서 (iii): (i)을 가정하고 $g \in G$라 하자. 앞 문단에 의해 $gNg^{-1} \subseteq N$이다. $n \in N$이면 (iv)에 의해 $m = g^{-1}ng \in N$이고, (가)에 의해
-$$gmg^{-1} = (gm)g^{-1} = (ng)g^{-1} = n(gg^{-1}) = ne = n$$
+$$\begin{aligned} gmg^{-1} &= (gm)g^{-1} = (ng)g^{-1} \\ &= n(gg^{-1}) = ne = n \end{aligned}$$
 이므로 $n \in gNg^{-1}$이다. 따라서 $N \subseteq gNg^{-1}$이고 $gNg^{-1} = N$이다.
 
 (iii)에서 (i): (iii)을 가정하면 모든 $g$에서 $gNg^{-1} = N \subseteq N$이므로, 정의를 바꿔 쓴 꼴에 의해 $N$은 정규부분군이다.
 
 (i)에서 (ii): (i)을 가정하고 $g \in G$라 하자. $x \in gN$이면 $x = gn$인 $n \in N$이 있다. 결합법칙에 의해
-$$(gng^{-1})g = \bigl((gn)g^{-1}\bigr)g = (gn)(g^{-1}g) = (gn)e = gn = x$$
+$$\begin{aligned} &(gng^{-1})g = \bigl((gn)g^{-1}\bigr)g \\ &\quad = (gn)(g^{-1}g) = (gn)e = gn = x \end{aligned}$$
 이고 $gng^{-1} \in N$이므로 $x \in Ng$이다. $x \in Ng$이면 $x = ng$인 $n \in N$이 있다. (iv)에 의해 $m = g^{-1}ng \in N$이고 (가)에 의해 $gm = ng = x$이므로 $x \in gN$이다. 따라서 $gN = Ng$이다.
 
 (ii)에서 (i): (ii)를 가정하고 $g \in G$, $n \in N$이라 하자. $gn \in gN = Ng$이므로 $gn = n'g$인 $n' \in N$이 있다. 그러면
-$$gng^{-1} = (gn)g^{-1} = (n'g)g^{-1} = n'(gg^{-1}) = n'e = n' \in N$$
+$$\begin{aligned} gng^{-1} &= (gn)g^{-1} = (n'g)g^{-1} \\ &= n'(gg^{-1}) = n'e = n' \in N \end{aligned}$$
 이다. 따라서 (i)이 성립한다.
 
 **(2)** 부분군의 (4)에 의해 $\{e\}$와 $G$는 $G$의 부분군이다. $g \in G$이면 $geg^{-1} = (ge)g^{-1} = gg^{-1} = e \in \{e\}$이다. $g, n \in G$이면 $gng^{-1}$은 $G$의 원소이다.
@@ -114,9 +114,9 @@ $$gng^{-1} = (gn)g^{-1} = (n'g)g^{-1} = n'(gg^{-1}) = n'e = n' \in N$$
 
 :::example[0이 아닌 스칼라 행렬]
 $n$을 자연수라 하고 $\mathcal{D} = \{cI_n : c \in \mathbb{R},\ c \ne 0\}$이라 합시다. [[subgroup-examples|부분군의 예와 교집합]]의 (7)에 의해 $\mathcal{D}$는 [[general-linear-group|일반선형군]] $GL_n(\mathbb{R})$의 부분군이고, 일반선형군의 (2)에 의해 이 군의 곱은 행렬의 곱입니다. $A \in GL_n(\mathbb{R})$이고 $c$가 $0$이 아닌 실수이면 [[matrix-product-properties|행렬의 곱의 성질]]의 (3)과 (4)에 의해
-$$(cI_n)A = c(I_nA) = cA = c(AI_n) = A(cI_n)$$
+$$\begin{aligned} (cI_n)A &= c(I_nA) = cA \\ &= c(AI_n) = A(cI_n) \end{aligned}$$
 입니다. 따라서 $cI_n$은 중심 $Z(GL_n(\mathbb{R}))$에 속합니다. 일반선형군의 (2)에 의해 $A^{-1}$은 이 군에서 $A$의 역원이므로 $AA^{-1} = I_n$이고, 결합법칙과 행렬의 곱의 성질의 (4)에 의해
-$$A(cI_n)A^{-1} = \bigl((cI_n)A\bigr)A^{-1} = (cI_n)(AA^{-1}) = (cI_n)I_n = cI_n \in \mathcal{D}$$
+$$\begin{aligned} A(cI_n)A^{-1} &= \bigl((cI_n)A\bigr)A^{-1} \\ &= (cI_n)(AA^{-1}) \\ &= (cI_n)I_n = cI_n \in \mathcal{D} \end{aligned}$$
 입니다. 곧 $\mathcal{D}$는 $GL_n(\mathbb{R})$의 정규부분군입니다. $n \ge 2$이면 일반선형군의 (3)에 의해 $GL_n(\mathbb{R})$은 아벨군이 아니므로, 이것은 아벨군이 아닌 군의 정규부분군의 예입니다.
 :::
 
@@ -126,7 +126,7 @@ $X$를 서로 다른 세 원소 $x$, $y$, $z$를 갖는 집합이라 하고, $H 
 $X$의 각 원소 $w$에 대하여 $w = x$이면 $y$를, $w = y$이면 $x$를, $w$가 $x$도 $y$도 아니면 $w$를 정합니다. $x \ne y$이므로 각 $w$에 정해지는 원소는 하나이고, [[recursion-theorem|재귀 정리]]의 (1)에 의해 이것은 함수 $t : X \to X$입니다. 같은 방법으로 $y$와 $z$를 맞바꾸고 나머지는 그대로 두는 함수 $s : X \to X$를 정합니다. $t(t(x)) = t(y) = x$, $t(t(y)) = t(x) = y$이고, $w$가 $x$도 $y$도 아니면 $t(t(w)) = t(w) = w$이므로 $t \circ t = i_X$입니다. 그러면 $t$는 [[injective-surjective-bijective|전단사]]입니다. $t(a) = t(b)$이면 $a = t(t(a)) = t(t(b)) = b$이고, $b \in X$이면 $b = t(t(b))$이기 때문입니다. 같은 계산으로 $s \circ s = i_X$이고 $s$도 전단사입니다. 따라서 $t, s \in S_X$이고, $ss = i_X$이므로 [[group-basic-properties|군의 기본 성질]]의 (3)에 의해 $s^{-1} = s$입니다.
 
 $z$는 $x$도 $y$도 아니므로 $t(z) = z$이고 $t \in H$입니다. 한편 $s(z) = y$, $t(y) = x$이고 $x$는 $y$도 $z$도 아니므로 $s(x) = x$입니다. 따라서
-$$(sts^{-1})(z) = (sts)(z) = s\bigl(t(s(z))\bigr) = s(t(y)) = s(x) = x \ne z$$
+$$\begin{aligned} &(sts^{-1})(z) = (sts)(z) = s\bigl(t(s(z))\bigr) \\ &\quad = s(t(y)) = s(x) = x \ne z \end{aligned}$$
 이고 $sts^{-1} \notin H$입니다. $s \in S_X$, $t \in H$에서 정의의 조건이 깨지므로 $H$는 $S_X$의 정규부분군이 아닙니다. (1)에 의해 $sH \ne Hs$이기도 합니다.
 :::
 

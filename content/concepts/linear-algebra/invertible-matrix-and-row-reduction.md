@@ -77,7 +77,7 @@ $A$가 가역인 것은 [[rank-of-a-matrix|행렬의 계수]]의 (5)에 의해 $
 (ii)⇒(iii): $I_n = EA$인 기본행렬의 곱 $E$가 있다. $I_n$은 $r = n$, $\ell_j = j$로 기약 사다리꼴이다. 실제로 사다리꼴의 조건 (가): $(j, j)$ 성분은 $1 \ne 0$이고([[real-number-arithmetic|(K4)]]) $k < j$이면 $k \ne j$이므로 $(j, k)$ 성분은 $0$이며, 조건 (나): $j < j + 1$이고, 조건 (다): $n < j \le n$인 $j$는 없고, 조건 (라): [[matrix|행렬]]의 (6)에 의해 $j$번째 열은 $e_j$이다. 따라서 $I_n$은 $A$와 행 동치이고 피벗의 개수가 $n$인 기약 사다리꼴이다.
 
 (iii)⇒(iv): 피벗이 $n$개인 기약 사다리꼴 $U$가 $A$와 행 동치이면, 행 동치의 정의에 의해 $U = EA$인 기본행렬의 곱 $E$가 있다. 사다리꼴의 (5)에 의해 $U = I_n$이다. 행 동치의 (3)에 의해 $E$는 가역이고 $E^{-1}$은 기본행렬의 곱이다. [[invertible-matrix|가역행렬]]의 (1)의 $E^{-1}E = I_n$과 결합법칙, 단위행렬 법칙에 의해
-$$A = I_n A = (E^{-1}E)A = E^{-1}(EA) = E^{-1}I_n = E^{-1}$$
+$$\begin{aligned} A &= I_n A = (E^{-1}E)A = E^{-1}(EA) \\ &= E^{-1}I_n = E^{-1} \end{aligned}$$
 이므로 $A$는 기본행렬의 곱이다.
 
 (iv)⇒(i): 행 동치의 (3)에 의해 기본행렬의 곱은 가역이다.
@@ -103,7 +103,7 @@ $$A = \begin{pmatrix} 0 & 2 & 1 \\ 1 & 1 & 0 \\ 0 & 1 & 1 \end{pmatrix}$$
 4. $D_3(-1)$: 셋째 행에 $-1$을 곱한다.
 5. $R_{1,3}(1)$, $R_{2,3}(-1)$: 첫째 행에 셋째 행을 더하고, 둘째 행에서 셋째 행을 뺀다.
 
-$$\left(\begin{array}{ccc|ccc} 0 & 2 & 1 & 1 & 0 & 0 \\ 1 & 1 & 0 & 0 & 1 & 0 \\ 0 & 1 & 1 & 0 & 0 & 1 \end{array}\right) \to \left(\begin{array}{ccc|ccc} 1 & 1 & 0 & 0 & 1 & 0 \\ 0 & 1 & 1 & 0 & 0 & 1 \\ 0 & 2 & 1 & 1 & 0 & 0 \end{array}\right) \to \left(\begin{array}{ccc|ccc} 1 & 0 & -1 & 0 & 1 & -1 \\ 0 & 1 & 1 & 0 & 0 & 1 \\ 0 & 0 & -1 & 1 & 0 & -2 \end{array}\right) \to \left(\begin{array}{ccc|ccc} 1 & 0 & 0 & -1 & 1 & 1 \\ 0 & 1 & 0 & 1 & 0 & -1 \\ 0 & 0 & 1 & -1 & 0 & 2 \end{array}\right)$$
+$$\begin{aligned} &\left(\begin{array}{ccc|ccc} 0 & 2 & 1 & 1 & 0 & 0 \\ 1 & 1 & 0 & 0 & 1 & 0 \\ 0 & 1 & 1 & 0 & 0 & 1 \end{array}\right) \\ &\to \left(\begin{array}{ccc|ccc} 1 & 1 & 0 & 0 & 1 & 0 \\ 0 & 1 & 1 & 0 & 0 & 1 \\ 0 & 2 & 1 & 1 & 0 & 0 \end{array}\right) \\ &\to \left(\begin{array}{ccc|ccc} 1 & 0 & -1 & 0 & 1 & -1 \\ 0 & 1 & 1 & 0 & 0 & 1 \\ 0 & 0 & -1 & 1 & 0 & -2 \end{array}\right) \\ &\to \left(\begin{array}{ccc|ccc} 1 & 0 & 0 & -1 & 1 & 1 \\ 0 & 1 & 0 & 1 & 0 & -1 \\ 0 & 0 & 1 & -1 & 0 & 2 \end{array}\right) \end{aligned}$$
 
 (세로줄은 $(A \mid I_3)$의 두 부분을 가르는 표시입니다. 첫째 화살표는 1, 2단계, 둘째는 3단계, 셋째는 4, 5단계입니다.) 마지막 행렬은 피벗이 $1, 2, 3$번째 열에 있는 기약 사다리꼴이고 왼쪽 부분이 $I_3$이므로, (2)에 의해
 $$A^{-1} = E = \begin{pmatrix} -1 & 1 & 1 \\ 1 & 0 & -1 \\ -1 & 0 & 2 \end{pmatrix}$$

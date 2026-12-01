@@ -25,10 +25,12 @@ $[a, b]$의 분할은 [[partition-of-an-interval]]의 것이고, 세분은 [[ref
 
 **하적분과 상적분.** $f : [a, b] \to \mathbb{R}$가 유계일 때
 $$
-\begin{gathered}
-\underline{\int_a^b} f = \sup\{L(P, f) : P\text{는 } [a, b]\text{의 분할}\}, \\
-\overline{\int_a^b} f = \inf\{U(P, f) : P\text{는 } [a, b]\text{의 분할}\}
-\end{gathered}
+\begin{aligned}
+&\underline{\int_a^b} f = \sup\{L(P, f) : \\
+&\qquad P\text{는 } [a, b]\text{의 분할}\}, \\
+&\overline{\int_a^b} f = \inf\{U(P, f) : \\
+&\qquad P\text{는 } [a, b]\text{의 분할}\}
+\end{aligned}
 $$
 을 각각 $f$의 $[a, b]$ 위의 **하적분**(lower Darboux integral)과 **상적분**(upper Darboux integral)이라 한다(아래 (1)에 의해 둘 다 있다). $f$가 유계가 아니면 정의하지 않는다.
 
@@ -37,12 +39,18 @@ $$
 1. (존재) 두 집합 $\{L(P, f) : P\text{는 } [a, b]\text{의 분할}\}$과 $\{U(P, f) : P\text{는 } [a, b]\text{의 분할}\}$은 공집합이 아니고 유계이다. 따라서 하적분과 상적분이 있다.
 2. (다르부 합 사이) $[a, b]$의 모든 분할 $P$에서
    $$
-   L(P, f) \le \underline{\int_a^b} f \le \overline{\int_a^b} f \le U(P, f)
+   \begin{aligned}
+   L(P, f) &\le \underline{\int_a^b} f \le \overline{\int_a^b} f \\
+   &\le U(P, f)
+   \end{aligned}
    $$
    이다.
 3. (값의 범위로 누르기) 실수 $m$, $M$이 $[a, b]$의 모든 $x$에서 $m \le f(x) \le M$을 만족하면
    $$
-   m(b - a) \le \underline{\int_a^b} f \le \overline{\int_a^b} f \le M(b - a)
+   \begin{aligned}
+   m(b - a) &\le \underline{\int_a^b} f \le \overline{\int_a^b} f \\
+   &\le M(b - a)
+   \end{aligned}
    $$
    이다.
 4. (가까운 분할) 모든 양수 $\varepsilon$에 대하여 $\underline{\int_a^b} f - \varepsilon < L(P_1, f)$인 $[a, b]$의 분할 $P_1$과 $U(P_2, f) < \overline{\int_a^b} f + \varepsilon$인 $[a, b]$의 분할 $P_2$가 있다. 또 $R$이 $P_1 \cup P_2$의 세분이면 $R$ 하나에서 두 부등식 $\underline{\int_a^b} f - \varepsilon < L(R, f)$와 $U(R, f) < \overline{\int_a^b} f + \varepsilon$이 함께 성립한다. 특히 $R = P_1 \cup P_2$로 둘 수 있다.
@@ -66,10 +74,12 @@ Partitions of $[a, b]$ are those of the entry on partitions of an interval, refi
 
 **Lower and upper integrals.** When $f : [a, b] \to \mathbb{R}$ is bounded,
 $$
-\begin{gathered}
-\underline{\int_a^b} f = \sup\{L(P, f) : P \text{ is a partition of } [a, b]\}, \\
-\overline{\int_a^b} f = \inf\{U(P, f) : P \text{ is a partition of } [a, b]\}
-\end{gathered}
+\begin{aligned}
+&\underline{\int_a^b} f = \sup\{L(P, f) : \\
+&\qquad P \text{ is a partition of } [a, b]\}, \\
+&\overline{\int_a^b} f = \inf\{U(P, f) : \\
+&\qquad P \text{ is a partition of } [a, b]\}
+\end{aligned}
 $$
 are called the **lower Darboux integral** and the **upper Darboux integral** of $f$ over $[a, b]$, respectively (both exist by (1) below). If $f$ is not bounded, they are not defined.
 
@@ -82,7 +92,10 @@ The following hold. In (1)–(6), $f : [a, b] \to \mathbb{R}$ is bounded.
    $$
 3. (Bounding by the range of values) If real numbers $m$, $M$ satisfy $m \le f(x) \le M$ for all $x$ in $[a, b]$, then
    $$
-   m(b - a) \le \underline{\int_a^b} f \le \overline{\int_a^b} f \le M(b - a) .
+   \begin{aligned}
+   m(b - a) &\le \underline{\int_a^b} f \le \overline{\int_a^b} f \\
+   &\le M(b - a) .
+   \end{aligned}
    $$
 4. (Nearby partitions) For every positive number $\varepsilon$ there are a partition $P_1$ of $[a, b]$ with $\underline{\int_a^b} f - \varepsilon < L(P_1, f)$ and a partition $P_2$ of $[a, b]$ with $U(P_2, f) < \overline{\int_a^b} f + \varepsilon$. Moreover, if $R$ is a refinement of $P_1 \cup P_2$, then both inequalities $\underline{\int_a^b} f - \varepsilon < L(R, f)$ and $U(R, f) < \overline{\int_a^b} f + \varepsilon$ hold for the single partition $R$. In particular one may take $R = P_1 \cup P_2$.
 5. (Bounding the difference) For every partition $P$ of $[a, b]$, $0 \le \overline{\int_a^b} f - \underline{\int_a^b} f \le U(P, f) - L(P, f)$.

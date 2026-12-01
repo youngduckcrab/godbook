@@ -61,7 +61,7 @@ Let $U$, $V$, $W$ be vector spaces.
 (T-합), (T-배)는 [[linear-map]]의 것이다. 정의역이 같은 두 함수는 모든 원소에서 값이 같을 때 정확히 같다([[function]]). 합성의 값은 $(g \circ f)(x) = g(f(x))$이다([[function-composition]]).
 
 **(1)의 증명.** $u, u' \in U$이면 $T$의 (T-합), $S$의 (T-합)에 의해
-$$(S \circ T)(u + u') = S(T(u + u')) = S(Tu + Tu') = S(Tu) + S(Tu') = (S \circ T)(u) + (S \circ T)(u')$$
+$$\begin{aligned} &(S \circ T)(u + u') = S(T(u + u')) \\ &\quad = S(Tu + Tu') \\ &\quad = S(Tu) + S(Tu') \\ &\quad = (S \circ T)(u) + (S \circ T)(u') \end{aligned}$$
 이다. 실수 $\alpha$와 $u \in U$에 대하여 $T$의 (T-배), $S$의 (T-배)에 의해 $(S \circ T)(\alpha u) = S(T(\alpha u)) = S(\alpha Tu) = \alpha S(Tu) = \alpha (S \circ T)(u)$이다.
 
 **(2)의 증명.** $f \circ i_A$와 $i_B \circ f$는 둘 다 정의역이 $A$인 함수이다. $x \in A$이면 $(f \circ i_A)(x) = f(i_A(x)) = f(x)$이고 $(i_B \circ f)(x) = i_B(f(x)) = f(x)$이다. 따라서 모든 $x$에서 값이 $f(x)$와 같으므로 $f \circ i_A = f$이고 $i_B \circ f = f$이다. 특수한 경우는 $A = U$, $B = V$, $f = T$이다.

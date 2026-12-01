@@ -78,7 +78,12 @@ $a = 0$이면 (K9)에 의해 모든 $n$에서 $x_n = 0 \cdot r^{n-1} = 0$이다.
 
 *항의 꼴.* (K1), (K3), (K9), (K12)의 (i)과 (K8)의 (ii), (K4)로 정리하면
 $$
-(p_n - q_n)(p_n + q_n) = p_n p_n + p_n q_n - q_n p_n - q_n q_n = p_n p_n - q_n q_n = (n + 1) - n = 1
+\begin{aligned}
+&(p_n - q_n)(p_n + q_n) \\
+&\quad = p_n p_n + p_n q_n - q_n p_n - q_n q_n \\
+&\quad = p_n p_n - q_n q_n \\
+&\quad = (n + 1) - n = 1
+\end{aligned}
 $$
 이다. 순서 성질 (2)의 (iv)에 의해 $0 = 0 + 0 < p_n + q_n$이고, 순서 성질 (1)의 (i)에 의해 $p_n + q_n \ne 0$이다. (K1)과 (K8)의 (iii)에 의해 $(p_n + q_n)x_n = 1$인 실수는 $(p_n + q_n)^{-1}$뿐이므로 $x_n = (p_n + q_n)^{-1}$이고, 순서 성질 (6)의 (i)에 의해 $0 < x_n$이다.
 
@@ -86,13 +91,20 @@ $$
 
 *부분합.* $1 \cdot 1 = 1$이고 $0 \le 1$이므로 [[square-root-exists|제곱근의 존재]]의 (1)의 유일성에 의해 $\sqrt{1} = 1$이다. $n$번째 항이 $v_n = p_n - 1$인 수열 $(v_n)$을 생각한다. $v_1 = \sqrt{2} - 1 = \sqrt{2} - \sqrt{1} = x_1$이다. 자연수 $n$에서 $n + 1$은 자연수이고 $(n + 1) + 1 = n + 2$이므로 $x_{n+1} = \sqrt{n+2} - \sqrt{n+1}$이고, (K1), (K2), (K8)의 (ii), (K4)로 정리하면
 $$
-v_n + x_{n+1} = \bigl(\sqrt{n+1} - 1\bigr) + \bigl(\sqrt{n+2} - \sqrt{n+1}\bigr) = \sqrt{n+2} - 1 = v_{n+1}
+\begin{aligned}
+v_n + x_{n+1} &= \bigl(\sqrt{n+1} - 1\bigr) \\
+&\quad + \bigl(\sqrt{n+2} - \sqrt{n+1}\bigr) \\
+&= \sqrt{n+2} - 1 = v_{n+1}
+\end{aligned}
 $$
 이다. 부분합 (1)에 의해 모든 자연수 $n$에서 $s_n = v_n = \sqrt{n+1} - 1$이다.
 
 *부분합 수열은 유계가 아니다.* $(s_n)$이 유계라고 가정하고([[proof-by-contradiction|귀류법]]), 모든 자연수 $n$에서 $|s_n| \le B$인 실수 $B$를 잡는다. 절댓값 (6)과 순서 성질 (1)의 (v)에 의해 모든 $n$에서 $\sqrt{n+1} - 1 \le B$이고, 순서 성질 (2)의 (i)로 양변에 $1$을 더하면 (K1), (K2), (K8)의 (ii), (K4)에 의해 $\sqrt{n+1} \le B + 1$이다. 절댓값 (2)에 의해 $0 \le |s_1| \le B$이고 순서 성질 (5)의 (ii)에 의해 $0 < 1$이므로, 순서 성질 (2)의 (iv)에 의해 $0 < B + 1$이다. 아르키메데스 성질 (1)에 의해 $(B + 1)(B + 1) < m$인 자연수 $m$이 있다. $0 \le \sqrt{m+1} \le B + 1$이므로 순서 성질 (7)의 (ii)에 의해
 $$
-m + 1 = \sqrt{m+1}\,\sqrt{m+1} \le (B + 1)(B + 1) < m
+\begin{aligned}
+m + 1 &= \sqrt{m+1}\,\sqrt{m+1} \\
+&\le (B + 1)(B + 1) < m
+\end{aligned}
 $$
 이고, 순서 성질 (1)의 (v)에 의해 $m + 1 < m$이다. 그런데 (L3)과 순서 성질 (10)에 의해 $m < m + 1$이므로 순서 성질 (1)의 (i)에 어긋난다. 따라서 $(s_n)$은 유계가 아니다. [[convergent-sequence-is-bounded|수렴하는 수열이 유계라는 정리]]의 (2)에 의해 수렴하는 수열은 유계이므로 $(s_n)$은 수렴하지 않고, $(x_n)$의 급수는 발산한다. $\blacksquare$
 :::

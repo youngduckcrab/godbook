@@ -21,7 +21,12 @@ added: 2026-11-17
 
 :::statement
 상계, 하계, 상한, 하한, 유계는 [[upper-bound-and-supremum]]의 것이다. $A$를 $\mathbb{R}$의 공집합이 아닌 부분집합, $x$를 실수라 하고
-$$x + A = \{x + a : a \in A\}, \qquad xA = \{xa : a \in A\}$$
+$$
+\begin{aligned}
+x + A &= \{x + a : a \in A\}, \\
+xA &= \{xa : a \in A\}
+\end{aligned}
+$$
 로 쓴다. 곧 실수 $y$가 $x + A$의 원소인 것은 정확히 $y = x + a$인 $a \in A$가 있을 때이고, $xA$의 원소인 것은 정확히 $y = xa$인 $a \in A$가 있을 때이다. 아래에서 "상한이 있고 $\sup(\cdots) = \cdots$이다"를 줄여 "$\sup(\cdots) = \cdots$이다"로 쓴다. 다음이 성립한다.
 
 1. (평행이동) $A$가 위로 유계이면 $x + A$는 위로 유계이고 $\sup(x + A) = x + \sup A$이다. $A$가 아래로 유계이면 $x + A$는 아래로 유계이고 $\inf(x + A) = x + \inf A$이다.
@@ -34,7 +39,12 @@ $$x + A = \{x + a : a \in A\}, \qquad xA = \{xa : a \in A\}$$
 
 :::english
 Upper bounds, lower bounds, suprema, infima, and boundedness are as in the entry on upper bounds and suprema. Let $A$ be a nonempty subset of $\mathbb{R}$ and $x$ a real number, and write
-$$x + A = \{x + a : a \in A\}, \qquad xA = \{xa : a \in A\}.$$
+$$
+\begin{aligned}
+x + A &= \{x + a : a \in A\}, \\
+xA &= \{xa : a \in A\}.
+\end{aligned}
+$$
 That is, a real number $y$ is an element of $x + A$ exactly when $y = x + a$ for some $a \in A$, and an element of $xA$ exactly when $y = xa$ for some $a \in A$. Below, "the supremum exists and $\sup(\cdots) = \cdots$" is abbreviated to "$\sup(\cdots) = \cdots$". The following hold.
 
 1. (Translation) If $A$ is bounded above, then $x + A$ is bounded above and $\sup(x + A) = x + \sup A$. If $A$ is bounded below, then $x + A$ is bounded below and $\inf(x + A) = x + \inf A$.

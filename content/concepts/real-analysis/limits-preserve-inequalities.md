@@ -64,11 +64,17 @@ $\lim y_n < \lim x_n$이라 가정하고 두 극한의 중점 $c$를 잡는다. 
 
 순서 성질 (8)에 의해 $c = \dfrac{L' + L}{2}$는 $L' < c < L$을 만족한다. $\varepsilon_1 = L - c$, $\varepsilon_2 = c - L'$으로 두면 순서 성질 (3)의 (i)에 의해 $0 < \varepsilon_1$이고 $0 < \varepsilon_2$이다. 또 (K12)의 (iv), (K9), (K2), (K8)의 (ii), (K1), (K4)에 의해
 $$
-L - \varepsilon_1 = L + \bigl((-L) + c\bigr) = \bigl(L + (-L)\bigr) + c = c
+\begin{aligned}
+L - \varepsilon_1 &= L + \bigl((-L) + c\bigr) \\
+&= \bigl(L + (-L)\bigr) + c = c
+\end{aligned}
 $$
 이고, (K1), (K2), (K8)의 (ii), (K4)에 의해
 $$
-L' + \varepsilon_2 = L' + \bigl((-L') + c\bigr) = \bigl(L' + (-L')\bigr) + c = c
+\begin{aligned}
+L' + \varepsilon_2 &= L' + \bigl((-L') + c\bigr) \\
+&= \bigl(L' + (-L')\bigr) + c = c
+\end{aligned}
 $$
 이다. 첫 식의 첫 등호는 $-(L + (-c)) = (-L) + (-(-c)) = (-L) + c$를 쓴 것이다.
 

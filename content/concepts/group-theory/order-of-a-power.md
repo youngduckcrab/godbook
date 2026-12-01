@@ -90,7 +90,7 @@ $(a^k)^j = a^{kj}$이므로 $(a^k)^j = e$는 $n \mid kj$와 같고, 양쪽에서
 **(4)** (1)에 의해 $\gcd(d, n) = d$이므로, (3)을 $k = d$에 쓰면 $\operatorname{ord}(a^d) = n'$이다.
 
 **(5)** $k = dk'$이므로 지수법칙의 (2)에 의해 $a^k = (a^d)^{k'} \in \langle a^d \rangle$이다. [[cyclic-subgroup|순환 부분군]]의 (1)에 의해 $\langle a^d \rangle$는 부분군이므로 순환 부분군의 (2)에 의해 $\langle a^k \rangle \subseteq \langle a^d \rangle$이다. 거꾸로 베주 항등식에 의해 $kx + ny = d$인 정수 $x$, $y$가 있고, 지수법칙의 (1), (2)와 [[power-in-a-group|군의 거듭제곱]]의 (3)에 의해
-$$a^d = a^{kx + ny} = a^{kx}a^{ny} = (a^k)^x (a^n)^y = (a^k)^x e^y = (a^k)^x \in \langle a^k \rangle$$
+$$\begin{aligned} a^d &= a^{kx + ny} = a^{kx}a^{ny} = (a^k)^x (a^n)^y \\ &= (a^k)^x e^y = (a^k)^x \in \langle a^k \rangle \end{aligned}$$
 이다. 같은 이유로 $\langle a^d \rangle \subseteq \langle a^k \rangle$이므로 $\langle a^k \rangle = \langle a^d \rangle$이다.
 
 **(6)** $a^k \in \langle a \rangle$이므로 순환 부분군의 (2)에 의해 $\langle a^k \rangle \subseteq \langle a \rangle$이다. [[order-of-cyclic-subgroup|순환 부분군의 크기]]의 (3)과 이 항목의 (3)에 의해 $|\langle a \rangle| = n$이고 $|\langle a^k \rangle| = \operatorname{ord}(a^k) = n'$이다.

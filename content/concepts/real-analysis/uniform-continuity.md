@@ -23,7 +23,13 @@ added: 2026-11-17
 
 **고른 연속.** $f$가 **고르게 연속**(uniformly continuous)이라는 것은 정확히, 모든 양의 실수 $\varepsilon$에 대하여 양의 실수 $\delta$가 있어, $x \in S$, $c \in S$이고 $|x - c| < \delta$인 모든 $x$, $c$에서 $|f(x) - f(c)| < \varepsilon$일 때이다. [[quantifiers|한정 기호]]로 쓰면
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \exists \delta \in \mathbb{R},\ \bigl(\delta > 0 \land \forall x \in S,\ \forall c \in S,\ (|x - c| < \delta \Rightarrow |f(x) - f(c)| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow{} \\
+&\quad \exists \delta \in \mathbb{R},\ \bigl(\delta > 0 \land{} \\
+&\qquad \forall x \in S,\ \forall c \in S,\ \\
+&\qquad\quad (|x - c| < \delta \Rightarrow{} \\
+&\qquad\quad |f(x) - f(c)| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 가 참일 때이다. $f$가 연속함수라는 것은 "$\forall c \in S,\ \forall \varepsilon,\ (\varepsilon > 0 \Rightarrow \exists \delta, \dots)$"의 꼴이어서 $\delta$가 $\varepsilon$과 $c$에 따라 정해져도 되지만, 고른 연속에서는 $\forall c$가 $\exists \delta$ 뒤에 오므로 $\delta$는 $\varepsilon$에만 따라 정해지고 $S$의 모든 점 $c$에서 함께 쓰인다.
 
@@ -31,7 +37,13 @@ $$
 
 1. (고르게 연속이 아니라는 것) $f$가 고르게 연속이 아닌 것은 정확히
    $$
-   \exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \forall \delta \in \mathbb{R},\ \bigl(\delta > 0 \Rightarrow \exists x \in S,\ \exists c \in S,\ (|x - c| < \delta \land |f(x) - f(c)| \ge \varepsilon)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land{} \\
+   &\quad \forall \delta \in \mathbb{R},\ \bigl(\delta > 0 \Rightarrow{} \\
+   &\qquad \exists x \in S,\ \exists c \in S,\ \\
+   &\qquad\quad (|x - c| < \delta \land{} \\
+   &\qquad\quad |f(x) - f(c)| \ge \varepsilon)\bigr)\Bigr)
+   \end{aligned}
    $$
    가 참일 때이다.
 2. (연속) $f$가 고르게 연속이면 $f$는 $S$의 모든 점에서 연속이다. 곧 $f$는 연속함수이다.
@@ -45,7 +57,13 @@ Real-valued functions, constant functions, identity functions, the sum $f + g$, 
 
 **Uniform continuity.** The function $f$ is **uniformly continuous** exactly when for every positive real number $\varepsilon$ there is a positive real number $\delta$ such that $|f(x) - f(c)| < \varepsilon$ for all $x$, $c$ with $x \in S$, $c \in S$ and $|x - c| < \delta$; that is, when
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \exists \delta \in \mathbb{R},\ \bigl(\delta > 0 \land \forall x \in S,\ \forall c \in S,\ (|x - c| < \delta \Rightarrow |f(x) - f(c)| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow{} \\
+&\quad \exists \delta \in \mathbb{R},\ \bigl(\delta > 0 \land{} \\
+&\qquad \forall x \in S,\ \forall c \in S,\ \\
+&\qquad\quad (|x - c| < \delta \Rightarrow{} \\
+&\qquad\quad |f(x) - f(c)| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 is true. That $f$ is a continuous function has the form "$\forall c \in S,\ \forall \varepsilon,\ (\varepsilon > 0 \Rightarrow \exists \delta, \dots)$", so $\delta$ may depend on $\varepsilon$ and $c$; in uniform continuity $\forall c$ comes after $\exists \delta$, so $\delta$ depends only on $\varepsilon$ and serves all points $c$ of $S$ at once.
 
@@ -53,7 +71,13 @@ The following hold. Below, $k$ is a real number.
 
 1. (Not uniformly continuous) $f$ is not uniformly continuous exactly when
    $$
-   \exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \forall \delta \in \mathbb{R},\ \bigl(\delta > 0 \Rightarrow \exists x \in S,\ \exists c \in S,\ (|x - c| < \delta \land |f(x) - f(c)| \ge \varepsilon)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land{} \\
+   &\quad \forall \delta \in \mathbb{R},\ \bigl(\delta > 0 \Rightarrow{} \\
+   &\qquad \exists x \in S,\ \exists c \in S,\ \\
+   &\qquad\quad (|x - c| < \delta \land{} \\
+   &\qquad\quad |f(x) - f(c)| \ge \varepsilon)\bigr)\Bigr)
+   \end{aligned}
    $$
    is true.
 2. (Continuity) If $f$ is uniformly continuous, then $f$ is continuous at every point of $S$; that is, $f$ is a continuous function.
@@ -83,7 +107,11 @@ The following hold. Below, $k$ is a real number.
 
 **5의 증명.** *합.* 양의 실수 $\varepsilon$을 잡는다. 순서 성질 (8)에 의해 $0 < \varepsilon/2$이므로, $f$와 $g$의 고른 연속에 의해 양의 실수 $\delta_1$, $\delta_2$가 있어 $x$, $c \in S$이고 $|x - c| < \delta_1$이면 $|f(x) - f(c)| < \varepsilon/2$, $|x - c| < \delta_2$이면 $|g(x) - g(c)| < \varepsilon/2$이다. $\delta = \min\{\delta_1, \delta_2\}$로 두면 $\delta$는 양수이다. $x$, $c \in S$이고 $|x - c| < \delta$이면 $|x - c| < \delta_1$이고 $|x - c| < \delta_2$이다(순서 성질 (1)의 (v)). 실함수 (4)와 (K1), (K2), (K12)의 (iv)에 의해 $(f + g)(x) - (f + g)(c) = (f(x) - f(c)) + (g(x) - g(c))$이므로, [[triangle-inequality|삼각부등식]]의 (1)과 순서 성질 (2)의 (iv)에 의해
 $$
-\bigl|(f + g)(x) - (f + g)(c)\bigr| \le |f(x) - f(c)| + |g(x) - g(c)| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\begin{aligned}
+&\bigl|(f + g)(x) - (f + g)(c)\bigr| \\
+&\quad \le |f(x) - f(c)| + |g(x) - g(c)| \\
+&\quad < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\end{aligned}
 $$
 이고, 순서 성질 (1)의 (v)에 의해 $\bigl|(f + g)(x) - (f + g)(c)\bigr| < \varepsilon$이다.
 
@@ -105,7 +133,11 @@ $g(x) = x^2$으로 정한 $g : \mathbb{R} \to \mathbb{R}$는 [[continuous-functi
 
 양의 실수 $\delta$를 아무것이나 잡고 $x = \delta^{-1}$, $c = \delta^{-1} + \delta/2$로 둡니다. 그러면 $c - x = \delta/2$이고 순서 성질 (8)에 의해 $0 < \delta/2 < \delta$이므로 [[absolute-value|절댓값]]의 (1), (3)에 의해 $|x - c| = \delta/2 < \delta$입니다. 또 (K1)–(K3), (K12)로 계산하면
 $$
-c^2 - x^2 = (c + x)(c - x) = \Bigl(2\delta^{-1} + \frac{\delta}{2}\Bigr)\frac{\delta}{2} = 1 + \frac{\delta\delta}{4}
+\begin{aligned}
+c^2 - x^2 &= (c + x)(c - x) \\
+&= \Bigl(2\delta^{-1} + \frac{\delta}{2}\Bigr)\frac{\delta}{2} \\
+&= 1 + \frac{\delta\delta}{4}
+\end{aligned}
 $$
 입니다($2\delta^{-1} \cdot \tfrac{\delta}{2} = \delta^{-1}\delta = 1$). 순서 성질 (5)의 (i)과 (6)의 (i)에 의해 $0 < \delta\delta/4$이므로 $1 < c^2 - x^2$이고, 절댓값 (1), (3)에 의해 $|g(x) - g(c)| = c^2 - x^2 > 1$, 곧 $|g(x) - g(c)| \ge 1$입니다. 어떤 $\delta$를 잡아도 거리가 $\delta$ 미만인데 함숫값의 거리가 $1$ 이상인 두 점이 있으므로, (1)에 의해 $g$는 고르게 연속이 아닙니다. 두 점은 $\delta$가 작을수록 오른쪽으로 멀리 갑니다. 위 예시와 비교하면 정의역을 $[0, 1]$로 줄인 제한은 고르게 연속입니다.
 :::

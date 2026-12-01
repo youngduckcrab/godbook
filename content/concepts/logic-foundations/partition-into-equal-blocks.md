@@ -95,7 +95,12 @@ $$|\mathcal{S}| = |\mathcal{S}'| + 1 \le |A'| + 1 \le k + 1$$
 이다. 이로써 (가)가 성립한다.
 
 (나): $m$이 자연수이고 $\mathcal{S}$의 모든 조각이 원소를 $m$개 가진다고 하자. $X_0 \in \mathcal{S}$이므로 $p = m$이다([[number-of-elements-is-unique|원소의 개수]]의 유일성). $\mathcal{S}'$의 조각은 $\mathcal{S}$의 조각이므로 모두 원소를 $m$개 갖고, 귀납 가정 $P(|A'|)$의 (나)에 의해 $|A'| = |\mathcal{S}'| \cdot m$이다. $|A'| = (k + 1) - m$이므로 정수의 계산 법칙에 의해
-$$k + 1 = |A'| + m = |\mathcal{S}'| \cdot m + m = (|\mathcal{S}'| + 1) \cdot m = |\mathcal{S}| \cdot m$$
+$$
+\begin{aligned}
+k + 1 &= |A'| + m = |\mathcal{S}'| \cdot m + m \\
+&= (|\mathcal{S}'| + 1) \cdot m = |\mathcal{S}| \cdot m
+\end{aligned}
+$$
 이다. 따라서 $P(k+1)$이 참이다.
 
 강한 귀납법의 결론으로 모든 정수 $n \ge 0$에서 $P(n)$이 참이다. $A$가 유한집합이면 $A$는 원소를 $|A|$개 가지므로 $P(|A|)$의 (가)가 (2)이고 (나)가 (3)이다.

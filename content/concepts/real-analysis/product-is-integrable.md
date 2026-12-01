@@ -74,13 +74,21 @@ $U(P, f) - L(P, f) < \varepsilon'$, $U(P, g) - L(P, g) < \varepsilon'$이면 (1)
 
 **이 항목의 (1)의 부등식.** $f$, $g$가 유계이고 모든 $x$에서 $|f(x)| \le B$, $|g(x)| \le C$라 하자. [[bounded-function]]의 (5)에 의해 $fg$도 유계이다. $[a, b]$는 공집합이 아니므로 그 원소 $x_0$에서 [[absolute-value]]의 (2)에 의해 $0 \le |f(x_0)| \le B$이고 $0 \le C$이다. $P$의 점을 $x_0, \dots, x_n$이라 하고 $1 \le i \le n$인 $i$를 하나 정해 $D = [x_{i-1}, x_i]$로 둔다. $D$는 공집합이 아닌 $[a, b]$의 부분집합이고, $f$, $g$는 [[supremum-of-function-values|함숫값의 상한과 하한의 비교]]의 "집합 위에서 유계" 단락의 둘째 문장에 의해 $D$ 위에서 유계이며, $D$의 모든 $x$에서 $|f(x)| \le B$, $|g(x)| \le C$이다. 그 항목의 (7)과 [[darboux-sums]]의 정의에 의해
 $$
-M_i(fg) - m_i(fg) \le C\,\bigl(M_i(f) - m_i(f)\bigr) + B\,\bigl(M_i(g) - m_i(g)\bigr)
+\begin{aligned}
+&M_i(fg) - m_i(fg) \\
+&\quad \le C\,\bigl(M_i(f) - m_i(f)\bigr) \\
+&\qquad + B\,\bigl(M_i(g) - m_i(g)\bigr)
+\end{aligned}
 $$
 이다. $0 < \Delta x_i$이므로 (4)의 (iii)과 (K3)에 의해 양변에 $\Delta x_i$를 곱해도 부등식이 유지된다. 이것을 $1 \le i \le n$에서 [[linearity-and-order-of-finite-sums]]의 (3), (1), (8)로 더하고 [[darboux-sums]]의 (3)을 $fg$, $f$, $g$에 쓰면 (1)의 부등식을 얻는다.
 
 **이 항목의 (1)의 적분가능.** $f$, $g$가 적분가능하면 [[riemann-integral]]의 (6)에 의해 유계이므로, [[bounded-function]]의 정의에 의해 위와 같은 $B$, $C$가 있다. 양수 $\varepsilon$이 주어지면 $\varepsilon' = \varepsilon \cdot (B + C + 1)^{-1}$로 둔다. $0 \le B + C$이므로 $0 < B + C + 1$이고, (6)의 (i)과 (4)의 (i)에 의해 $0 < \varepsilon'$이다. [[integrability-criterion|리만 적분가능성의 판정]]의 (3)에 의해 $U(P, f) - L(P, f) < \varepsilon'$와 $U(P, g) - L(P, g) < \varepsilon'$가 함께 성립하는 분할 $P$가 있다. $0 \le C$, $0 \le B$이므로 (4)의 (iii)에 의해 $C(U(P, f) - L(P, f)) \le C\varepsilon'$이고 $B(U(P, g) - L(P, g)) \le B\varepsilon'$이다. (1)의 부등식과 (2)의 (iii), (1)의 (v)에 의해
 $$
-U(P, fg) - L(P, fg) \le (B + C)\,\varepsilon' < (B + C + 1)\,\varepsilon' = \varepsilon
+\begin{aligned}
+&U(P, fg) - L(P, fg) \\
+&\quad \le (B + C)\,\varepsilon' < (B + C + 1)\,\varepsilon' \\
+&\quad = \varepsilon
+\end{aligned}
 $$
 이다(가운데 부등식은 $B + C < B + C + 1$과 $0 < \varepsilon'$, (4)의 (i)). 판정의 (1)에 의해 $fg$는 적분가능하다.
 

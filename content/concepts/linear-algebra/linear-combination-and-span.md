@@ -22,7 +22,7 @@ added: 2026-11-16
 $V$가 [[vector-space|벡터공간]]이고 $v_1, \dots, v_n$이 길이 $n \ge 0$인 [[finite-sum-of-vectors|벡터의 열]]이라 하자. 벡터 $x \in V$가 이 열의 **일차결합**(linear combination)인 것은 정확히 길이 $n$인 실수의 열 $\alpha_1, \dots, \alpha_n$이 있어
 $$x = \alpha_1 v_1 + \cdots + \alpha_n v_n$$
 일 때이다(오른쪽은 [[finite-sum-of-vectors]]에서 정한, $i$번째 항이 $\alpha_i v_i$인 열의 합이다). 이때 $\alpha_1, \dots, \alpha_n$을 이 표현의 **계수**(coefficients)라 한다. 같은 벡터가 서로 다른 계수의 열로 표현될 수도 있다. 열 $v_1, \dots, v_n$의 **생성**(span)이란 이 열의 일차결합 전체의 집합
-$$\operatorname{span}(v_1, \dots, v_n) = \{\alpha_1 v_1 + \cdots + \alpha_n v_n : \alpha_1, \dots, \alpha_n \text{은 길이 } n \text{인 실수의 열}\}$$
+$$\begin{aligned} &\operatorname{span}(v_1, \dots, v_n) \\ &\quad = \{\alpha_1 v_1 + \cdots + \alpha_n v_n : \\ &\quad \alpha_1, \dots, \alpha_n \text{은 길이 } n \text{인 실수의 열}\} \end{aligned}$$
 이다. 곧 $x \in \operatorname{span}(v_1, \dots, v_n)$인 것은 정확히 $x$가 이 열의 일차결합일 때이다. $n = 0$이면 길이 $0$인 실수의 열은 빈 열 하나뿐이고 그 합은 $0_V$이므로 $\operatorname{span}$은 $\{0_V\}$이다.
 
 $U$가 $V$의 부분집합일 때, 열 $v_1, \dots, v_n$이 $U$를 **생성한다**(spans)는 것은 정확히 $\operatorname{span}(v_1, \dots, v_n) = U$일 때이다. 특히 열이 $V$를 생성하는 것은 정확히 $V$의 모든 벡터가 이 열의 일차결합일 때이다.
@@ -39,7 +39,7 @@ $U$가 $V$의 부분집합일 때, 열 $v_1, \dots, v_n$이 $U$를 **생성한�
 Let $V$ be a vector space and let $v_1, \dots, v_n$ be a sequence of vectors of length $n \ge 0$. A vector $x \in V$ is a **linear combination** of this sequence exactly when there is a sequence of real numbers $\alpha_1, \dots, \alpha_n$ of length $n$ such that
 $$x = \alpha_1 v_1 + \cdots + \alpha_n v_n$$
 (the right-hand side is the sum, defined in the entry on finite sums of vectors, of the sequence whose $i$-th term is $\alpha_i v_i$). The $\alpha_1, \dots, \alpha_n$ are called the **coefficients** of this representation. The same vector may be represented by different sequences of coefficients. The **span** of the sequence $v_1, \dots, v_n$ is the set of all its linear combinations,
-$$\operatorname{span}(v_1, \dots, v_n) = \{\alpha_1 v_1 + \cdots + \alpha_n v_n : \alpha_1, \dots, \alpha_n \text{ is a sequence of real numbers of length } n\}.$$
+$$\begin{aligned} &\operatorname{span}(v_1, \dots, v_n) \\ &\quad = \{\alpha_1 v_1 + \cdots + \alpha_n v_n : \\ &\quad \alpha_1, \dots, \alpha_n \\ &\quad \text{ is a sequence of real numbers} \\ &\quad \text{ of length } n\}. \end{aligned}$$
 That is, $x \in \operatorname{span}(v_1, \dots, v_n)$ exactly when $x$ is a linear combination of this sequence. If $n = 0$, the only sequence of real numbers of length $0$ is the empty sequence, whose sum is $0_V$, so the span is $\{0_V\}$.
 
 If $U$ is a subset of $V$, the sequence $v_1, \dots, v_n$ **spans** $U$ exactly when $\operatorname{span}(v_1, \dots, v_n) = U$. In particular, the sequence spans $V$ exactly when every vector of $V$ is a linear combination of this sequence.

@@ -91,7 +91,14 @@ $$\prod_{s \in S} s = \Bigl(\prod_{s \in S_1} s\Bigr) \cdot a$$
 (i) $k = 1$이면 $S_1$은 원소를 $1$개 갖고 $a^* \in S_1$이다. (b)에 의해 $S_1 - \{a^*\}$는 원소를 $0$개 가지므로 공집합이고, $S_1 = \{a^*\}$이다. [[product-over-a-finite-set]]의 2에 의해 $\prod_{s \in S_1} s = a^*$이고, $\prod_{s \in S} s = a^* \cdot a$이다. $a^* a = a a^* \equiv 1 \pmod p$이다.
 
 (ii) $k \ge 2$이면 $S_1$은 원소를 $k \ge 2$개 갖고 $a^* \in S_1$이므로, [[product-over-a-finite-set]]의 3에 의해 $T = S_1 - \{a^*\} = S - \{a, a^*\}$에 대하여 $\prod_{s \in S_1} s = (\prod_{s \in T} s) \cdot a^*$이다. $T$는 (b)에 의해 원소를 $k - 1$개 갖고($1 \le k - 1 \le k$), 공집합이 아니다. $T$가 (조건)을 만족함을 보인다. $T \subseteq S \subseteq \{1, \dots, p - 1\}$이고 $1, p - 1 \notin S$이므로 $1, p - 1 \notin T$이다. $t \in T$이면 $t \in S$이므로 $t^* \in S$이다. $t^* = a$이면 2에 의해 $t = (t^*)^* = a^*$이지만 $t \in T$는 $a^*$가 아니므로 모순이다. $t^* = a^*$이면 $t = (t^*)^* = (a^*)^* = a$이지만 $t \in T$는 $a$가 아니므로 모순이다. 따라서 $t^* \in S$이고 $t^* \ne a$, $t^* \ne a^*$이어서 $t^* \in T$이다. $R_{k-1}$이 참이므로 $\prod_{s \in T} s \equiv 1 \pmod p$이다. 그러므로 [[congruence-arithmetic|합동의 계산 법칙]]의 2를 두 번 써서
-$$\prod_{s \in S} s = \Bigl(\Bigl(\prod_{s \in T} s\Bigr) \cdot a^*\Bigr) \cdot a \equiv (1 \cdot a^*) \cdot a = a a^* \equiv 1 \pmod p$$
+$$
+\begin{aligned}
+&\prod_{s \in S} s \\
+&\quad = \Bigl(\Bigl(\prod_{s \in T} s\Bigr) \cdot a^*\Bigr) \cdot a \\
+&\quad \equiv (1 \cdot a^*) \cdot a \\
+&\quad = a a^* \equiv 1 \pmod p
+\end{aligned}
+$$
 이다. (집합 위의 곱은 정수이다.)
 
 (i), (ii)에서 $R_{k+1}$이 참이다. 강한 귀납법에 의해 모든 자연수 $m$에 대하여 $R_m$이 참이고, 따라서 $k$개 원소를 갖는 모든 $S$에서 $\prod_{s \in S} s \equiv 1 \pmod p$이다. $\blacksquare$

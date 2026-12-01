@@ -58,7 +58,10 @@ Sequences are those of the entry on sequences, convergence and the symbol $\lim$
 
 $n \ge M$인 자연수 $n$을 잡는다. $M \ge M_2$이므로 $|x_{p_M} - L| < \varepsilon/2$이다. [[subsequence]]의 (1)에 의해 $p_M \ge M$이므로 순서 성질 (1)의 (v)에 의해 $p_M \ge M_1$이고, 같은 이유로 $n \ge M_1$이다. 따라서 $|x_n - x_{p_M}| < \varepsilon/2$이다. [[triangle-inequality|삼각부등식]]의 (4)에 의해
 $$
-|x_n - L| \le |x_n - x_{p_M}| + |x_{p_M} - L| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\begin{aligned}
+|x_n - L| &\le |x_n - x_{p_M}| + |x_{p_M} - L| \\
+&< \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\end{aligned}
 $$
 이다(마지막 부등식은 순서 성질 (2)의 (iv)와 (1)의 (v)). $\varepsilon$은 임의의 양의 실수였으므로 $(x_n)$은 $L$로 수렴한다.
 
@@ -72,7 +75,12 @@ $$
 
 먼저 $2^{k+1} = 2^k \cdot 2$이므로 [[real-number-arithmetic]]의 (K12)의 (vi)에 의해 $u_{k+1} = u_k \cdot 2^{-1}$, 곧 $u_k = 2u_{k+1}$입니다. 자연수 $n$을 고정하고, $k \ge n$인 모든 정수 $k$(이런 $k$는 $k \ge n \ge 1$이므로 자연수입니다)에서 $|x_k - x_n| \le 2u_n - 2u_k$임을 시작점이 $n$인 귀납법([[mathematical-induction]])으로 봅니다. $k = n$이면 양변이 $0$입니다. $k \ge n$에서 성립하면 [[triangle-inequality|삼각부등식]]의 (4)에 의해
 $$
-|x_{k+1} - x_n| \le |x_{k+1} - x_k| + |x_k - x_n| \le u_k + 2u_n - 2u_k = 2u_n - u_k = 2u_n - 2u_{k+1}
+\begin{aligned}
+&|x_{k+1} - x_n| \\
+&\quad \le |x_{k+1} - x_k| + |x_k - x_n| \\
+&\quad \le u_k + 2u_n - 2u_k \\
+&\quad = 2u_n - u_k = 2u_n - 2u_{k+1}
+\end{aligned}
 $$
 입니다. $0 < u_k$이므로 $k \ge n$이면 $|x_k - x_n| \le 2u_n$입니다.
 

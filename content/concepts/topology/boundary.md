@@ -27,7 +27,12 @@ added: 2026-11-19
 
 **경계.** 
 $$
-\partial A = \{x \in X : x \text{의 모든 근방 } U \text{에 대하여 } U \cap A \ne \emptyset \text{이고 } U \cap (X - A) \ne \emptyset\}
+\begin{aligned}
+&\partial A = \{x \in X : \\
+&\quad x \text{의 모든 근방 } U \text{에 대하여 } \\
+&\quad U \cap A \ne \emptyset \text{이고 } \\
+&\quad U \cap (X - A) \ne \emptyset\}
+\end{aligned}
 $$
 을 $A$의 **경계**(boundary)라 한다. 곧 점 $x \in X$가 $\partial A$의 원소인 것은 정확히 $x$의 모든 근방이 $A$와도 만나고 $X - A$와도 만날 때이다. $\partial A$는 $X$의 부분집합이다. 위상을 밝혀야 할 때는 "$(X, \mathcal{T})$에서의 경계"라 쓴다.
 
@@ -45,7 +50,12 @@ Topological spaces and open sets are as in the entry on topological spaces, neig
 
 **Boundary.** The set
 $$
-\partial A = \{x \in X : \text{for every neighborhood } U \text{ of } x,\ U \cap A \ne \emptyset \text{ and } U \cap (X - A) \ne \emptyset\}
+\begin{aligned}
+&\partial A = \{x \in X : \\
+&\quad \text{for every neighborhood } U \\
+&\quad \text{ of } x,\ U \cap A \ne \emptyset \\
+&\quad \text{ and } U \cap (X - A) \ne \emptyset\}
+\end{aligned}
 $$
 is called the **boundary** of $A$. That is, a point $x \in X$ belongs to $\partial A$ exactly when every neighborhood of $x$ meets both $A$ and $X - A$. $\partial A$ is a subset of $X$. When the topology must be named we say "the boundary in $(X, \mathcal{T})$".
 

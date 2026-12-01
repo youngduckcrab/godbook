@@ -51,7 +51,7 @@ $x$가 생성에 속하면 $-1$을 계수로 하는 $0_V$의 표현이 생긴다
 
 :::proof
 덧붙인 열을 $w_1, \dots, w_{n+1}$이라 하자($w_i = v_i$ ($i \le n$), $w_{n+1} = x$). 길이 $n + 1$인 실수의 열 $\alpha$에 대하여 열 $\alpha_1 w_1, \dots, \alpha_{n+1} w_{n+1}$의 처음 $n$개는 $\alpha_1 v_1, \dots, \alpha_n v_n$이고 $(n+1)$번째 항은 $\alpha_{n+1} x$이다. 합의 정의에 의해
-$$\alpha_1 w_1 + \cdots + \alpha_{n+1} w_{n+1} = (\alpha_1 v_1 + \cdots + \alpha_n v_n) + \alpha_{n+1} x \qquad (\ast)$$
+$$\begin{aligned} &\alpha_1 w_1 + \cdots + \alpha_{n+1} w_{n+1} \\ &\quad = (\alpha_1 v_1 + \cdots + \alpha_n v_n) + \alpha_{n+1} x \\ &\qquad (\ast) \end{aligned}$$
 이다.
 
 (1) ($\Rightarrow$) 대우를 보인다. $x \in \operatorname{span}(v_1, \dots, v_n)$이라 하고 $x = \beta_1 v_1 + \cdots + \beta_n v_n$으로 쓴다. $\alpha_i = \beta_i$ ($i \le n$), $\alpha_{n+1} = -1$로 두면 $(\ast)$에 의해 합은 $x + (-1)x$이고, [[vector-space-basic-properties|(B5)]]와 (B2)에 의해 $(-1)x = -x$, $x + (-x) = 0_V$이다. $\alpha_{n+1} = -1 \ne 0$이므로($-1 = 0$이라면 $1 = 1 + 0 = 1 + (-1) = 0$이 되어 [[real-number-arithmetic|(K4)]]에 어긋난다) 덧붙인 열은 일차종속이다.

@@ -75,7 +75,7 @@ $L$이 [[well-ordering-principle|정렬 원리]]의 4번(최대 원소)이 요�
 정수의 순서는 [[well-ordering-principle|(Z5)–(Z7)]], (L1)–(L3)으로 다룬다. $d = \dim V$라 하자.
 
 **(1), (2)** 정수의 집합
-$$L = \{r \in \mathbb{Z} : r \ge 0 \text{이고, 모든 항이 } W \text{에 속하는 길이 } r \text{인 } V \text{의 일차독립인 벡터의 열이 있다}\}$$
+$$\begin{aligned} &L = \{r \in \mathbb{Z} : r \ge 0 \text{이고, } \\ &\qquad \text{모든 항이 } W \text{에 속하는 } \\ &\qquad \text{길이 } r \text{인 } V \text{의 일차독립인 } \\ &\qquad \text{벡터의 열이 있다}\} \end{aligned}$$
 을 생각한다.
 
 - $L \ne \emptyset$: 빈 열은 일차독립이고([[linear-independence|일차독립의 정의]]) 모든 항이 $W$에 속한다(항이 없다). 따라서 $0 \in L$이다.
@@ -94,7 +94,7 @@ $w$는 모든 항이 $W$에 속하고 $V$에서 일차독립이며 $\operatornam
 $v$가 일차독립이면 $v$는 모든 항이 $U$에 속하고 일차독립이며 $\operatorname{span}(v) = U$이므로 (J4)에 의해 $U$의 기저이고, 차원의 (2)에 의해 $\dim U = n$이다. 거꾸로 $\dim U = n$이면 $v$는 벡터공간 $U$를 생성하는 길이 $n = \dim U$인 열이므로 일차독립인 열과 생성하는 열의 길이의 (4)에 의해 $U$의 기저이다. 그러면 [[basis-iff-independent-and-spanning|기저의 동치 조건]]에 의해 $v$는 $U$에서 일차독립이고, (J3)에 의해 $V$에서 일차독립이다.
 
 **(5)** $d' = \dim W$라 하자. (1)–(3)의 증명과 같은 논증을, 일차독립인 열의 길이의 한계를 $V$ 대신 벡터공간 $W$에서 써서 되풀이한다. 정수의 집합
-$$L' = \{r \in \mathbb{Z} : r \ge 0 \text{이고, 모든 항이 } U \text{에 속하는 길이 } r \text{인 } V \text{의 일차독립인 벡터의 열이 있다}\}$$
+$$\begin{aligned} &L' = \{r \in \mathbb{Z} : r \ge 0 \text{이고, } \\ &\qquad \text{모든 항이 } U \text{에 속하는 } \\ &\qquad \text{길이 } r \text{인 } V \text{의 일차독립인 } \\ &\qquad \text{벡터의 열이 있다}\} \end{aligned}$$
 을 생각한다.
 
 - $L' \ne \emptyset$: 빈 열은 일차독립이고 모든 항이 $U$에 속하므로 $0 \in L'$이다.

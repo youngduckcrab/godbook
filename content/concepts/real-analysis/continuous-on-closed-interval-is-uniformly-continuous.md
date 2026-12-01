@@ -60,7 +60,13 @@ $s$에서의 연속으로 $|x - s| < \delta_1$이면 $|f(x) - f(s)| < \varepsilo
 
 **1의 증명.** $f : [a, b] \to \mathbb{R}$가 연속함수라 하고 양의 실수 $\varepsilon$을 하나 잡아 고정한다. 집합
 $$
-A = \bigl\{\, t \in [a, b] : \text{어떤 양의 실수 } \delta \text{가 있어, } x, w \in [a, b],\ x \le t,\ w \le t,\ |x - w| < \delta \text{이면 } |f(x) - f(w)| < \varepsilon \,\bigr\}
+\begin{aligned}
+&A = \bigl\{\, t \in [a, b] : \\
+&\quad \text{어떤 양의 실수 } \delta \text{가 있어, } \\
+&\quad x, w \in [a, b],\ x \le t,\ w \le t,\ \\
+&\quad |x - w| < \delta \text{이면 } \\
+&\quad |f(x) - f(w)| < \varepsilon \,\bigr\}
+\end{aligned}
 $$
 를 둔다. $t \in A$이고 양의 실수 $\delta$가 이 조건을 만족할 때 "$\delta$가 $t$에서 통한다"고 하자.
 
@@ -68,7 +74,12 @@ $$
 
 *둘째 단계: $s$ 근처의 두 점.* 순서 성질 (8)에 의해 $0 < \varepsilon/2$이다. $f$는 $s$에서 연속이므로 양의 실수 $\delta_1$이 있어, $x \in [a, b]$이고 $|x - s| < \delta_1$이면 $|f(x) - f(s)| < \varepsilon/2$이다. 이제 $x$, $w \in [a, b]$이고 $|x - s| < \delta_1$, $|w - s| < \delta_1$이라 하자. 삼각부등식 (4)와 절댓값 (3)에 의해
 $$
-|f(x) - f(w)| \le |f(x) - f(s)| + |f(s) - f(w)| = |f(x) - f(s)| + |f(w) - f(s)| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\begin{aligned}
+&|f(x) - f(w)| \\
+&\quad \le |f(x) - f(s)| + |f(s) - f(w)| \\
+&\quad = |f(x) - f(s)| + |f(w) - f(s)| \\
+&\quad < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\end{aligned}
 $$
 이다(순서 성질 (2)의 (iv)와 (1)의 (v)). 이것을 (ㄱ)이라 하자.
 
@@ -81,7 +92,10 @@ $\delta' = \min\{\delta_t, \delta_1/2\}$로 두면 $\delta'$은 양수이고 $\d
 - $x \le t$이고 $w \le t$인 경우. $|x - w| < \delta' \le \delta_t$이므로 $|x - w| < \delta_t$이고, $\delta_t$가 $t$에서 통하므로 $|f(x) - f(w)| < \varepsilon$이다.
 - $t < x$인 경우. $s - \delta_1/2 < t < x$이므로 (W2)에 의해 $s - \delta_1/2 < x$이고, $x \le t' \le s + \delta_1/2$이므로 순서 성질 (1)의 (v)에 의해 $x \le s + \delta_1/2$이다. 절댓값 (8)의 둘째 문장에 의해 $|x - s| \le \delta_1/2$이고, $\delta_1/2 < \delta_1$이므로 $|x - s| < \delta_1$이다. 또 $|w - x| = |x - w| < \delta' \le \delta_1/2$이므로(절댓값 (3)) 삼각부등식 (4)에 의해
   $$
-  |w - s| \le |w - x| + |x - s| < \frac{\delta_1}{2} + \frac{\delta_1}{2} = \delta_1
+  \begin{aligned}
+  |w - s| &\le |w - x| + |x - s| \\
+  &< \frac{\delta_1}{2} + \frac{\delta_1}{2} = \delta_1
+  \end{aligned}
   $$
   이다(순서 성질 (2)의 (iv)와 (1)의 (v)). $x$, $w$ 모두 $s$와의 거리가 $\delta_1$ 미만이므로 (ㄱ)에 의해 $|f(x) - f(w)| < \varepsilon$이다.
 - $t < w$인 경우. 위 경우에서 $x$와 $w$의 자리를 바꾸어 같은 계산을 한다. $s - \delta_1/2 < t < w$이므로 $s - \delta_1/2 < w$이고, $w \le t' \le s + \delta_1/2$이므로 $w \le s + \delta_1/2$이다. 절댓값 (8)의 둘째 문장에 의해 $|w - s| \le \delta_1/2 < \delta_1$이다. 또 $|x - w| < \delta' \le \delta_1/2$이므로 삼각부등식 (4)에 의해 $|x - s| \le |x - w| + |w - s| < \delta_1/2 + \delta_1/2 = \delta_1$이다. (ㄱ)에 의해 $|f(x) - f(w)| < \varepsilon$이다.

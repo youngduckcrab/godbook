@@ -75,13 +75,13 @@ $AI_n$의 $k$번째 열은 $A$와 $I_n$의 $k$번째 열 $e_k$의 곱입니다.
 
 :::example[열을 나누어 곱하기]
 $$
-A = \begin{pmatrix} 1 & -1 \\ 2 & 0 \end{pmatrix}, \qquad B = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}, \qquad C = \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}
+\begin{gathered} A = \begin{pmatrix} 1 & -1 \\ 2 & 0 \end{pmatrix}, \qquad B = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}, \\ C = \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix} \end{gathered}
 $$
 
 이라 합시다. $B + C = I_2$이므로 (4)에 의해 $A(B + C) = AI_2 = A$입니다. 한편 $AB$의 열은 $B$의 열 $(1, 0)$, $(0, 0)$에 $A$를 곱한 $1(1, 2) + 0(-1, 0) = (1, 2)$와 $0(1, 2) + 0(-1, 0) = (0, 0)$이고, $AC$의 열은 $C$의 열 $(0, 0)$, $(0, 1)$에 $A$를 곱한 $0(1, 2) + 0(-1, 0) = (0, 0)$과 $0(1, 2) + 1(-1, 0) = (-1, 0)$입니다. 따라서
 
 $$
-AB + AC = \begin{pmatrix} 1 & 0 \\ 2 & 0 \end{pmatrix} + \begin{pmatrix} 0 & -1 \\ 0 & 0 \end{pmatrix} = \begin{pmatrix} 1 & -1 \\ 2 & 0 \end{pmatrix} = A
+\begin{aligned} AB + AC &= \begin{pmatrix} 1 & 0 \\ 2 & 0 \end{pmatrix} + \begin{pmatrix} 0 & -1 \\ 0 & 0 \end{pmatrix} \\ &= \begin{pmatrix} 1 & -1 \\ 2 & 0 \end{pmatrix} = A \end{aligned}
 $$
 
 이고 (2)의 첫째 등식과 맞습니다. $AB$는 $A$의 첫째 열만, $AC$는 둘째 열만 남긴 행렬입니다.
@@ -97,13 +97,13 @@ $$
 이라 하면 $A + B = \begin{pmatrix} 2 & 2 \\ 3 & 2 \end{pmatrix}$이고, $(A + B)(A + B)$의 열은 $2(2, 3) + 3(2, 2) = (4, 6) + (6, 6) = (10, 12)$와 $2(2, 3) + 2(2, 2) = (4, 6) + (4, 4) = (8, 10)$입니다. 한편 열마다 계산하면
 
 $$
-AA = \begin{pmatrix} 1 & 4 \\ 0 & 1 \end{pmatrix}, \quad AB = \begin{pmatrix} 7 & 2 \\ 3 & 1 \end{pmatrix}, \quad BA = \begin{pmatrix} 1 & 2 \\ 3 & 7 \end{pmatrix}, \quad BB = \begin{pmatrix} 1 & 0 \\ 6 & 1 \end{pmatrix}
+\begin{aligned} AA &= \begin{pmatrix} 1 & 4 \\ 0 & 1 \end{pmatrix}, \quad AB = \begin{pmatrix} 7 & 2 \\ 3 & 1 \end{pmatrix}, \\ BA &= \begin{pmatrix} 1 & 2 \\ 3 & 7 \end{pmatrix}, \quad BB = \begin{pmatrix} 1 & 0 \\ 6 & 1 \end{pmatrix} \end{aligned}
 $$
 
 입니다. 예를 들어 $AA$의 둘째 열은 $2(1, 0) + 1(2, 1) = (4, 1)$이고 $BB$의 첫째 열은 $1(1, 3) + 3(0, 1) = (1, 6)$입니다. 그러면
 
 $$
-(A + B)(A + B) = \begin{pmatrix} 10 & 8 \\ 12 & 10 \end{pmatrix}, \qquad AA + 2(AB) + BB = \begin{pmatrix} 16 & 8 \\ 12 & 4 \end{pmatrix}
+\begin{aligned} (A + B)(A + B) &= \begin{pmatrix} 10 & 8 \\ 12 & 10 \end{pmatrix}, \\ AA + 2(AB) + BB &= \begin{pmatrix} 16 & 8 \\ 12 & 4 \end{pmatrix} \end{aligned}
 $$
 
 이고 $(1, 1)$ 성분이 $10$과 $16$으로 다릅니다. (2)를 두 번 쓰면 $(A + B)(A + B) = (AA + BA) + (AB + BB)$이고, 실제로 $(1, 1)$ 성분은 $1 + 1 + 7 + 1 = 10$입니다. 차이는 $BA$ 자리에 $AB$를 넣은 데서 생깁니다.

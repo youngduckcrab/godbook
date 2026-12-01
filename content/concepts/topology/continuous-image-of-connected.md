@@ -69,8 +69,10 @@ Topological spaces and open sets are as in the entry on topological spaces, cont
 **(1).** $f(X)$가 $Y$의 연결 부분집합이 아니라고 하자. 연결 (2)에 의해 $Y$의 열린집합 $U$, $V$로서
 $$
 \begin{gathered}
-f(X) \subseteq U \cup V, \qquad U \cap V \cap f(X) = \emptyset, \\
-U \cap f(X) \ne \emptyset, \qquad V \cap f(X) \ne \emptyset
+f(X) \subseteq U \cup V, \\
+U \cap V \cap f(X) = \emptyset, \\
+U \cap f(X) \ne \emptyset, \\
+V \cap f(X) \ne \emptyset
 \end{gathered}
 $$
 인 것이 있다. $P = f^{-1}(U)$, $Q = f^{-1}(V)$로 두면 $f$가 연속이므로 $P$와 $Q$는 $X$의 열린집합이다. $(P, Q)$가 $X$의 분리임을 보인다.

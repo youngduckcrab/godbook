@@ -67,11 +67,11 @@ Let $V$ be a vector space, $T : V \to V$ a linear map and $r \ge 0$ an integer. 
 기초 단계: $r = 0$이면 $\{1, \dots, 0\}$에 원소가 없으므로 "모든 $k$에서 $u_k = 0_V$"는 공허하게 참이다.
 
 귀납 단계: $r \ge 0$에서 $P_r$이 참이라 하자. $\lambda_1, \dots, \lambda_{r+1}$이 서로 다른 실수의 열이고 $u_1, \dots, u_{r+1}$이 모든 $k$에서 $u_k \in \operatorname{Ker}(T - \lambda_k i_V)$, $u_1 + \cdots + u_{r+1} = 0_V$를 만족한다고 하자. $R = T - \lambda_{r+1}i_V$로 둔다. $R$은 선형사상이므로 [[linear-map|선형사상]]의 (T1), (T4)에 의해
-$$0_V = R0_V = R(u_1 + \cdots + u_{r+1}) = Ru_1 + \cdots + Ru_{r+1}$$
+$$\begin{aligned} 0_V &= R0_V = R(u_1 + \cdots + u_{r+1}) \\ &= Ru_1 + \cdots + Ru_{r+1} \end{aligned}$$
 이다. 각 $k$에서 $Tu_k = \lambda_k u_k$이므로 [[vector-space-basic-properties|(B11)]]에 의해 $Ru_k = Tu_k - \lambda_{r+1}u_k = \lambda_k u_k - \lambda_{r+1}u_k = (\lambda_k - \lambda_{r+1})u_k$이다. 특히 [[real-number-arithmetic|(K12)(v)]]에 의해 $\lambda_{r+1} - \lambda_{r+1} = 0$이므로 (B3)에 의해 $Ru_{r+1} = 0u_{r+1} = 0_V$이다. [[finite-sum-of-vectors|벡터의 유한 합]]의 재귀 정의에 의해 $Ru_1 + \cdots + Ru_{r+1} = (Ru_1 + \cdots + Ru_r) + Ru_{r+1} = (Ru_1 + \cdots + Ru_r) + 0_V$이고, $0_V$는 영벡터이므로 이것은 $Ru_1 + \cdots + Ru_r$이다. 곧 $w_k = Ru_k = (\lambda_k - \lambda_{r+1})u_k$ ($k \in \{1, \dots, r\}$)로 둔 길이 $r$인 열에 대하여 $w_1 + \cdots + w_r = 0_V$이다.
 
 $k \in \{1, \dots, r\}$이면 $u_k$가 부분공간 $\operatorname{Ker}(T - \lambda_k i_V)$에 속하므로 부분공간의 (S3)에 의해 $w_k \in \operatorname{Ker}(T - \lambda_k i_V)$이다. 처음 $r$개의 실수의 열 $\lambda_1, \dots, \lambda_r$도 서로 다르다. 따라서 $P_r$을 이 두 열에 쓰면 모든 $k \in \{1, \dots, r\}$에서 $(\lambda_k - \lambda_{r+1})u_k = 0_V$이다. (†)에 의해 $k \ne r + 1$이므로 $\lambda_k \ne \lambda_{r+1}$이고 (K12)(v)에 의해 $\lambda_k - \lambda_{r+1} \ne 0$이다. (B6)에 의해 $u_k = 0_V$이다. 그러면 합의 재귀 정의와 벡터의 유한 합의 (H5), (H0)에 의해
-$$0_V = u_1 + \cdots + u_{r+1} = (u_1 + \cdots + u_r) + u_{r+1} = 0_V + u_{r+1} = u_{r+1}$$
+$$\begin{aligned} 0_V &= u_1 + \cdots + u_{r+1} \\ &= (u_1 + \cdots + u_r) + u_{r+1} \\ &= 0_V + u_{r+1} = u_{r+1} \end{aligned}$$
 이다. (†)에 의해 $\{1, \dots, r+1\}$의 모든 $k$는 $k \le r$이거나 $k = r + 1$이므로 모든 $k$에서 $u_k = 0_V$이다. 곧 $P_{r+1}$이 참이다.
 
 **(2)의 증명.** 길이 $r$인 실수의 열 $c_1, \dots, c_r$에 대하여 $c_1 v_1 + \cdots + c_r v_r = 0_V$라 하자. $u_k = c_k v_k$로 두면 이 일차결합은 열 $u_1, \dots, u_r$의 합이다(벡터의 유한 합의 "계수를 곱한 합"). 고윳값 항목의 (1)에 의해 $v_k \in \operatorname{Ker}(T - \lambda_k i_V)$이고, (S3)에 의해 $u_k \in \operatorname{Ker}(T - \lambda_k i_V)$이다. (1)에 의해 모든 $k$에서 $c_k v_k = 0_V$이고, $v_k \ne 0_V$이므로 (B6)에 의해 $c_k = 0$이다. 일차독립의 정의에 의해 $v_1, \dots, v_r$은 일차독립이다.

@@ -46,7 +46,10 @@ Intervals, differentiability, derivatives at a point, the difference quotient $q
 
 $d = g(c)$로 두면, $x \ne c$에서 차분몫을 이렇게 쪼개고 싶어집니다.
 $$
-\frac{f(g(x)) - f(d)}{x - c} = \frac{f(g(x)) - f(d)}{g(x) - d} \cdot \frac{g(x) - d}{x - c}
+\begin{aligned}
+&\frac{f(g(x)) - f(d)}{x - c} \\
+&\quad = \frac{f(g(x)) - f(d)}{g(x) - d} \cdot \frac{g(x) - d}{x - c}
+\end{aligned}
 $$
 오른쪽의 둘째 인수는 $g'(c)$로 가고, $g(x)$가 $d$로 가므로 첫째 인수는 $f'(d)$로 갈 것 같습니다. 이 계산의 문제는 $g(x) = d$인 $x \ne c$에서 첫째 인수의 분모가 $0$이 된다는 것입니다. 그런 $x$는 $c$ 바로 옆에도 있을 수 있습니다. 예를 들어 $g$가 상수함수이면 모든 $x$에서 $g(x) = d$입니다.
 
@@ -81,7 +84,11 @@ $$
 
 *$f \circ g$의 차분몫.* $x \in S_1$이라 하자. $g(x) \in I_2$이므로 방금 본 식을 $y = g(x)$에 쓰고 [[function-composition]]의 진술 $(f \circ g)(x) = f(g(x))$를 쓰면
 $$
-(f \circ g)(x) - (f \circ g)(c) = f(g(x)) - f(d) = u(g(x))\,(g(x) - g(c))
+\begin{aligned}
+&(f \circ g)(x) - (f \circ g)(c) \\
+&\quad = f(g(x)) - f(d) \\
+&\quad = u(g(x))\,(g(x) - g(c))
+\end{aligned}
 $$
 이다. 양변에 $(x - c)^{-1}$을 곱하면 (K2)에 의해 $q^{f \circ g}_c(x) = u(g(x))\,q^g_c(x)$이다. $g(x) = d$이어도 이 식은 그대로 성립한다.
 
@@ -97,7 +104,11 @@ $$
 :::example[거듭제곱과 다항식 꼴의 함수의 합성]
 $h(x) = (x^2 + 1)^3$으로 정한 $h : \mathbb{R} \to \mathbb{R}$를 생각합니다. $g(x) = x^2 + 1$로 정한 $g : \mathbb{R} \to \mathbb{R}$와 [[derivative-of-power|거듭제곱 함수]] $p_3$으로 $h = p_3 \circ g$입니다([[real-valued-function]]의 (2)와 [[function-composition]]). $g$는 $p_2$와 값이 $1$인 상수함수의 합이므로, [[derivative-of-power]]의 (1)과 [[derivative-rules|미분의 연산]]의 (2), 그리고 상수함수의 미분계수가 $0$이라는 [[derivative]]의 (1)에 의해 $g'(c) = 2c + 0 = 2c$이고($c^1 = c$), $p_3'(y) = 3y^2$입니다. (1)에 의해
 $$
-h'(c) = p_3'(g(c))\,g'(c) = 3\,(c^2 + 1)^2 \cdot 2c = 6c\,(c^2 + 1)^2
+\begin{aligned}
+h'(c) &= p_3'(g(c))\,g'(c) \\
+&= 3\,(c^2 + 1)^2 \cdot 2c \\
+&= 6c\,(c^2 + 1)^2
+\end{aligned}
 $$
 입니다. 예를 들어 $h'(1) = 6 \cdot 1 \cdot 2^2 = 24$입니다.
 :::

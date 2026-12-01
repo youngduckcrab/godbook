@@ -66,11 +66,11 @@ Whether an invertible matrix must be a square matrix, and whether a square matri
 $B$와 $B'$가 둘 다 왼쪽 역이면, $A$가 오른쪽 가역이므로 오른쪽 역 $C$를 하나 잡을 수 있고 방금 보인 것에 의해 $B = C$이고 $B' = C$이므로 $B = B'$이다. $C$와 $C'$가 둘 다 오른쪽 역이면, 왼쪽 역 $B$를 하나 잡아 $C = B$이고 $C' = B$이므로 $C = C'$이다. 따라서 왼쪽 역과 오른쪽 역은 각각 하나뿐이고 서로 같다. 끝으로 $n \times m$ 행렬 $D$가 $DA = I_n$이고 $AD = I_m$이면 $D$는 왼쪽 역이므로 $D = A^{-1}$이다.
 
 **(2)의 증명.** 먼저 $A$가 가역이라 하자. [[matrix-product|행렬의 곱]]의 (1)과 [[matrix-vector-product|행렬과 벡터의 곱]]의 (3)에 의해
-$$T_{A^{-1}} \circ T_A = T_{A^{-1}A} = T_{I_n} = i_{\mathbb{R}^n}, \qquad T_A \circ T_{A^{-1}} = T_{AA^{-1}} = T_{I_m} = i_{\mathbb{R}^m}$$
+$$\begin{aligned} T_{A^{-1}} \circ T_A &= T_{A^{-1}A} = T_{I_n} = i_{\mathbb{R}^n}, \\ T_A \circ T_{A^{-1}} &= T_{AA^{-1}} = T_{I_m} = i_{\mathbb{R}^m} \end{aligned}$$
 이다. $T_{A^{-1}} : \mathbb{R}^m \to \mathbb{R}^n$은 선형사상이므로 [[isomorphism|동형사상]]의 (3)에 의해 $T_A$는 동형사상이고 $T_{A^{-1}} = (T_A)^{-1}$이다.
 
 거꾸로 $T_A$가 동형사상이라 하자. 동형사상의 (2)에 의해 역함수 $(T_A)^{-1} : \mathbb{R}^m \to \mathbb{R}^n$은 선형사상이므로 [[matrix-of-a-linear-map|선형사상의 행렬]]에서 정한 $n \times m$ 행렬 $B = [(T_A)^{-1}]$가 있고, 그 항목의 (1)에 의해 $T_B = (T_A)^{-1}$이다. 행렬의 곱의 (1)과 [[inverse-function|역함수]]의 두 등식, 행렬과 벡터의 곱의 (3)에 의해
-$$T_{BA} = T_B \circ T_A = (T_A)^{-1} \circ T_A = i_{\mathbb{R}^n} = T_{I_n}, \qquad T_{AB} = T_A \circ T_B = T_A \circ (T_A)^{-1} = i_{\mathbb{R}^m} = T_{I_m}$$
+$$\begin{aligned} T_{BA} &= T_B \circ T_A = (T_A)^{-1} \circ T_A = i_{\mathbb{R}^n} \\ &= T_{I_n}, \\ T_{AB} &= T_A \circ T_B = T_A \circ (T_A)^{-1} = i_{\mathbb{R}^m} \\ &= T_{I_m} \end{aligned}$$
 이다. 행렬과 벡터의 곱의 (5)에 의해 $BA = I_n$이고 $AB = I_m$이다. 따라서 $B$는 $A$의 왼쪽 역이면서 오른쪽 역이고, $A$는 가역이다.
 
 **(3)의 증명.** $T_A$는 선형사상이므로 동형사상의 정의에 의해 $T_A$가 동형사상인 것은 정확히 $T_A : \mathbb{R}^n \to \mathbb{R}^m$이 [[injective-surjective-bijective|전단사]]일 때이다. (2)와 함께, $A$가 가역인 것은 정확히 $T_A$가 단사이고 $T_A : \mathbb{R}^n \to \mathbb{R}^m$이 전사일 때이다. 이 두 조건이 [[basis|기저]]의 정의의 두 조건과 같음을 보인다. 그 전에, 길이 $n$인 실수의 열은 함수 $\{1, \dots, n\} \to \mathbb{R}$이므로([[finite-sum-of-vectors|벡터의 유한 합]]) $\mathbb{R}^n$의 원소와 같은 것이고, $x \in \mathbb{R}^n$에서 $T_A x = Ax = x_1 \mathbf{a}_1 + \cdots + x_n \mathbf{a}_n$이다.
@@ -94,7 +94,7 @@ $$
 
 :::counterexample[왼쪽 역이 둘 이상인 행렬은 오른쪽 가역이 아니다]
 $$
-A = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 0 & 0 \end{pmatrix}, \qquad B = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \qquad B' = \begin{pmatrix} 1 & 0 & 5 \\ 0 & 1 & -2 \end{pmatrix}
+\begin{aligned} A &= \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 0 & 0 \end{pmatrix}, \\ B &= \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \\ B' &= \begin{pmatrix} 1 & 0 & 5 \\ 0 & 1 & -2 \end{pmatrix} \end{aligned}
 $$
 
 이라 합시다. $A$는 $3 \times 2$, $B$와 $B'$는 $2 \times 3$입니다. $BA$의 열은 $A$의 열 $(1, 0, 0)$, $(0, 1, 0)$에 $B$를 곱한 $1(1, 0) + 0(0, 1) + 0(0, 0) = (1, 0)$과 $0(1, 0) + 1(0, 1) + 0(0, 0) = (0, 1)$이므로 $BA = I_2$입니다. 같은 열에 $B'$를 곱하면 $1(1, 0) + 0(0, 1) + 0(5, -2) = (1, 0)$과 $0(1, 0) + 1(0, 1) + 0(5, -2) = (0, 1)$이므로 $B'A = I_2$입니다. $B$와 $B'$는 $(1, 3)$ 성분이 $0$과 $5$로 다르므로 서로 다른 왼쪽 역입니다.

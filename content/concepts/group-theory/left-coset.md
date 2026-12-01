@@ -90,7 +90,7 @@ $(\mathbb{Z}, +)$와 부분군 $7\mathbb{Z}$를 날짜에 빗대 봅시다. 날�
 **정의가 뜻을 갖는 것.** $\sim_H$와 $\approx_H$는 $G \times G$의 부분집합이므로 [[relation|관계]]의 뜻으로 $G$ 위의 관계이다. [[group-basic-properties|군의 기본 성질]]의 (10)에 의해 $L_a$와 $R_a$는 $G$에서 $G$로의 함수이고 $L_a(h) = ah$, $R_a(h) = ha$이므로, [[image-and-preimage|상과 역상]]의 (1)에 의해 $aH$와 $Ha$는 $G$의 부분집합이고 $x \in aH$인 것은 정확히 $x = ah$인 $h \in H$가 있을 때, $x \in Ha$인 것은 정확히 $x = ha$인 $h \in H$가 있을 때이다. 아래에서 "기본 성질의 ($k$)"는 군의 기본 성질의 ($k$), "부분군의 ($k$)"는 [[subgroup|부분군]]의 ($k$)이다. $H$는 곱에 대해 닫혀 있다(부분군의 정의).
 
 **(1)** 반사성: $a \in G$이면 $a^{-1}a = e \in H$(부분군의 (1))이므로 $a \sim_H a$이다. 대칭성: $a^{-1}b \in H$이면 부분군의 (2)에 의해 $(a^{-1}b)^{-1} \in H$이고, 기본 성질의 (6)과 (5)에 의해 $(a^{-1}b)^{-1} = b^{-1}(a^{-1})^{-1} = b^{-1}a$이므로 $b \sim_H a$이다. 추이성: $a^{-1}b \in H$이고 $b^{-1}c \in H$이면 닫힘에 의해 $(a^{-1}b)(b^{-1}c) \in H$이다. [[group|군]]의 결합법칙을 두 번 쓰면
-$$(a^{-1}b)(b^{-1}c) = a^{-1}\bigl(b(b^{-1}c)\bigr) = a^{-1}\bigl((bb^{-1})c\bigr) = a^{-1}(ec) = a^{-1}c$$
+$$\begin{aligned} (a^{-1}b)(b^{-1}c) &= a^{-1}\bigl(b(b^{-1}c)\bigr) \\ &= a^{-1}\bigl((bb^{-1})c\bigr) \\ &= a^{-1}(ec) = a^{-1}c \end{aligned}$$
 이므로 $a \sim_H c$이다. 따라서 $\sim_H$는 [[equivalence-relation|동치관계]]이다.
 
 **(2)** $x \in G$라 하자. (1)의 대칭성을 두 방향으로 쓰면 $x \sim_H a$인 것은 정확히 $a \sim_H x$, 곧 $a^{-1}x \in H$일 때이다. $a^{-1}x \in H$이면 $h = a^{-1}x$로 두어 $ah = a(a^{-1}x) = (aa^{-1})x = ex = x$이므로 $x \in aH$이다. 거꾸로 $x = ah$인 $h \in H$가 있으면 $a^{-1}x = a^{-1}(ah) = (a^{-1}a)h = eh = h \in H$이다. 따라서 $a$의 동치류는 $aH$이다. $a \sim_H a$이므로 $a \in aH$이다. 끝으로 [[operation-on-equivalence-classes|동치류 위의 연산]]의 진술에 의해 $C \in G/{\sim_H}$인 것은 정확히 $C$가 어떤 $a \in G$의 동치류일 때, 곧 방금 보인 것에 의해 $C = aH$인 $a \in G$가 있을 때이므로 $G/{\sim_H} = G/H$이다.
@@ -104,7 +104,7 @@ $$(a^{-1}b)(b^{-1}c) = a^{-1}\bigl(b(b^{-1}c)\bigr) = a^{-1}\bigl((bb^{-1})c\big
 **(6)** $L_a$의 $H$로의 [[adding-or-removing-an-element|제한]] $\lambda = L_a|_H$는 $H$에서 $G$로의 함수이고 $h \in H$에서 $\lambda(h) = ah$이다. 기본 성질의 (10)에 의해 $L_a$는 단사이므로, 제한에 관한 같은 진술에 의해 $\lambda$도 단사이다. $\lambda$의 값은 모두 $aH$에 속하므로 [[function|함수]]의 진술에 의해 $\lambda$는 $H$에서 $aH$로의 함수이기도 하다. $x \in aH$이면 $x = ah$인 $h \in H$가 있고 $\lambda(h) = x$이므로 $\lambda : H \to aH$는 전사이다. 따라서 $\lambda : H \to aH$는 전단사이고, [[equal-cardinality|크기가 같다]]의 정의에 의해 $H$와 $aH$는 크기가 같다. $H$가 원소를 $n$개 가지면 [[finite-set|유한집합]]의 (F4)에 의해 $aH$도 원소를 $n$개 가지므로, $aH$는 유한집합이고 $|aH| = |H|$이다.
 
 **(7)** 반사성: $aa^{-1} = e \in H$이다. 대칭성: $ab^{-1} \in H$이면 부분군의 (2)와 기본 성질의 (6), (5)에 의해 $(ab^{-1})^{-1} = (b^{-1})^{-1}a^{-1} = ba^{-1} \in H$이다. 추이성: $ab^{-1} \in H$이고 $bc^{-1} \in H$이면 닫힘에 의해
-$$(ab^{-1})(bc^{-1}) = a\bigl(b^{-1}(bc^{-1})\bigr) = a\bigl((b^{-1}b)c^{-1}\bigr) = a(ec^{-1}) = ac^{-1}$$
+$$\begin{aligned} (ab^{-1})(bc^{-1}) &= a\bigl(b^{-1}(bc^{-1})\bigr) \\ &= a\bigl((b^{-1}b)c^{-1}\bigr) \\ &= a(ec^{-1}) = ac^{-1} \end{aligned}$$
 이 $H$에 속한다. 따라서 $\approx_H$는 동치관계이다.
 
 $x \in G$라 하자. $x \approx_H a$, 곧 $xa^{-1} \in H$이면 $h = xa^{-1}$로 두어 $ha = (xa^{-1})a = x(a^{-1}a) = xe = x$이므로 $x \in Ha$이다. 거꾸로 $x = ha$인 $h \in H$가 있으면 $xa^{-1} = (ha)a^{-1} = h(aa^{-1}) = he = h \in H$이다. 따라서 $a$의 동치류는 $Ha$이고, 반사성에 의해 $a \in Ha$이다.
@@ -136,7 +136,7 @@ $H = G$이면 모든 $a \in G$가 $G$에 속하므로 (5)에 의해 $aG = G$이�
 
 :::counterexample[$S_3$에서 왼쪽과 오른쪽이 다른 예]
 [[symmetric-group|대칭군]] $S_3$에서 곱 $\alpha\beta$는 합성 $\alpha \circ \beta$입니다. $H = \{\sigma \in S_3 : \sigma(1) = 1\}$은 [[subgroup-examples|부분군의 예]]의 (6)에 의해 $S_3$의 부분군입니다. $f$와 $t$를 $\{1, 2, 3\}$에서 자신으로의 함수로서
-$$f(1) = 2,\ f(2) = 1,\ f(3) = 3, \qquad t(1) = 1,\ t(2) = 3,\ t(3) = 2$$
+$$\begin{gathered} f(1) = 2,\ f(2) = 1,\ f(3) = 3, \\ t(1) = 1,\ t(2) = 3,\ t(3) = 2 \end{gathered}$$
 로 정합니다. 두 함수 모두 값이 서로 다르고 $1, 2, 3$이 모두 값으로 나오므로 전단사이고, $f, t \in S_3$입니다. $t(1) = 1$이므로 $t \in H$입니다.
 
 $u = ft$로 두면 $u(1) = f(t(1)) = f(1) = 2$, $u(2) = f(3) = 3$, $u(3) = f(2) = 1$이고, $u \in fH$입니다. 한편 $f(f(1)) = 1$, $f(f(2)) = 2$, $f(f(3)) = 3$이므로 $ff = i_{\{1,2,3\}}$은 항등원이고, [[group-basic-properties|군의 기본 성질]]의 (3)에 의해 $f^{-1} = f$입니다. (7)에 의해 $u \in Hf$인 것은 정확히 $uf^{-1} = uf \in H$일 때인데, $(uf)(1) = u(f(1)) = u(2) = 3 \ne 1$이므로 $uf \notin H$입니다. 따라서 $u \in fH$이고 $u \notin Hf$이어서 $fH \ne Hf$입니다.

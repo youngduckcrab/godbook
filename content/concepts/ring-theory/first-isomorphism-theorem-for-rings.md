@@ -69,7 +69,12 @@ Let $(R, +, \cdot)$ and $(R', +', \cdot')$ be rings and $\varphi : R \to R'$ a r
 **(1)** [[ring|환]]의 정의에 의해 $(R, +)$와 $(R', +')$은 덧셈 표기의 아벨군이고, 준동형의 (1)에 의해 $\varphi$는 $(R, +)$에서 $(R', +')$으로의 군 준동형이며 그 핵은 $K$이다. 군의 정리의 (1)을 이 군 준동형에 쓰면(그 항목의 끝 문장의 덧셈 표기로), 함수 $\eta : R/K \to \varphi(R)$로서 모든 $a \in R$에서 $\eta(a + K) = \varphi(a)$인 것이 정확히 하나 있고, $\eta$는 군 $R/K$에서 군 $\varphi(R)$로의 동형사상이다. 여기서 군 $R/K$의 덧셈은 [[quotient-group|몫군]]의 (2), (6)의 $(a + K) + (b + K) = (a + b) + K$이고, 몫환의 진술 머리에 의해 이것은 환 $R/K$의 덧셈이다. 군 $\varphi(R)$은 $R'$의 덧셈을 제한한 군이고, [[subring|부분환]]의 (1)에 의해 환 $\varphi(R)$의 덧셈도 $R'$의 덧셈과 같다. 따라서 $\eta$는 전단사이고 두 환의 덧셈을 보존한다.
 
 곱셈: $P, Q \in R/K$이면 $P = a + K$, $Q = b + K$인 $a, b \in R$이 있다. 몫환의 (2), $\eta$의 등식, 환 준동형의 정의에 의해
-$$\eta(PQ) = \eta(ab + K) = \varphi(ab) = \varphi(a)\varphi(b) = \eta(P)\eta(Q)$$
+$$
+\begin{aligned}
+\eta(PQ) &= \eta(ab + K) = \varphi(ab) \\
+&= \varphi(a)\varphi(b) = \eta(P)\eta(Q)
+\end{aligned}
+$$
 이다. 마지막 곱은 $R'$에서 계산한 것이고, 부분환의 (1)에 의해 환 $\varphi(R)$에서의 곱과 같다. 따라서 $\eta$는 환 준동형이고 전단사이므로 환 동형사상이다. 준동형의 정의에 의해 $R/\operatorname{Ker} \varphi \cong \varphi(R)$이다.
 
 **(2)** 모든 $a \in R$에서 $\pi(a) = a + K$이므로 (1)의 등식에 의해 $\eta(\pi(a)) = \eta(a + K) = \varphi(a)$이다. [[function-composition|합성]]의 정의에 의해 $(\iota \circ \eta \circ \pi)(a) = \iota(\varphi(a)) = \varphi(a)$이고, 두 함수 $\varphi$와 $\iota \circ \eta \circ \pi$는 정의역이 $R$로 같고 모든 원소에서 값이 같으므로 [[function|함수]]의 같음에 의해 같다.

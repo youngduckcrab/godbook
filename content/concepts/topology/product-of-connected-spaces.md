@@ -80,7 +80,10 @@ $\mathbb{R} \times \mathbb{R}$. [[max-metric-and-product-topology|최대 거리�
 :::example[한 점을 뺀 평면]
 $S = (\mathbb{R} \times \mathbb{R}) - \{(0, 0)\}$은 $\mathbb{R} \times \mathbb{R}$의 연결 부분집합입니다. $P = \{t \in \mathbb{R} : 0 < t\}$, $N = \{t \in \mathbb{R} : t < 0\}$으로 두고 네 집합
 $$
-A = P \times \mathbb{R}, \qquad B = N \times \mathbb{R}, \qquad C = \mathbb{R} \times P, \qquad D = \mathbb{R} \times N
+\begin{gathered}
+A = P \times \mathbb{R}, \qquad B = N \times \mathbb{R}, \\
+C = \mathbb{R} \times P, \qquad D = \mathbb{R} \times N
+\end{gathered}
 $$
 을 봅니다. [[connected-subsets-of-reals]]의 (2)에 의해 $P$, $N$, $\mathbb{R}$은 연결이므로 (3)에 의해 네 집합은 모두 연결입니다.
 

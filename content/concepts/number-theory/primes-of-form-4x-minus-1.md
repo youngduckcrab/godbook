@@ -71,7 +71,12 @@ $4$로 나눈 나머지는 $0$, $1$, $2$, $3$ 가운데 하나입니다. 홀수�
 **나머지가 $3$인 소인수가 있다.** [[proof-by-contradiction|귀류법]]으로 증명한다. 결론 "어떤 $j$에 대하여 $q_j \equiv 3 \pmod 4$이다"의 부정은 [[negation-of-quantified-statements]]에 의해 "모든 $j$에 대하여 $q_j \not\equiv 3 \pmod 4$이다"이다. 그렇다고 가정하자. 앞 단계에서 각 $q_j$의 $r$은 $1$ 또는 $3$이다. $r = 3$이면 $q_j \equiv 3$이므로 가정에 어긋나고, 따라서 모든 $j$에서 $r = 1$, 곧 $q_j \equiv 1 \pmod 4$이다. [[congruence-arithmetic|합동의 계산 법칙]]의 (6)에 의해 $N = q_1 \cdots q_m \equiv 1 \pmod 4$이다. 한편 (가)에서 $N \equiv 3 \pmod 4$이다. 그러면 정수 $N$에 대하여 $r = 1$과 $r = 3$이 모두 "$N \equiv r \pmod 4$이고 $0 \le r \le 3$"을 만족한다. [[residues-modulo-n]]의 (1)의 유일성에 의해 $1 = 3$이다. 그러나 $1 \ne 3$이다. 이 모순으로 가정이 틀렸고, $q_j \equiv 3 \pmod 4$인 $j$가 있다. 그 $q_j$를 $q$로 둔다. $q$는 소수이고 $q \equiv 3 \pmod 4$이다. [[residues-modulo-n]]의 (1)에 의해 $0 \le 3 \le 3$이므로 $q$를 $4$로 나눈 나머지는 $3$이다.
 
 **$q$는 어느 $p_i$와도 다르다.** [[proof-by-contradiction|귀류법]]으로 증명한다. 어떤 $i$에 대하여 $q = p_i$라 가정한다. (P4)에 의해 $p_i \mid P$이므로 $q \mid P$이고 $P = qu$인 정수 $u$가 있다. 또 $q \mid N$이므로 $N = qv$인 정수 $v$가 있다. 그러면
-$$1 = 4P - N = 4qu - qv = q(4u - v)$$
+$$
+\begin{aligned}
+1 &= 4P - N = 4qu - qv \\
+&= q(4u - v)
+\end{aligned}
+$$
 이다. $4u - v$는 정수이므로 $q \mid 1$이다. $q$는 $1$의 양의 약수이므로 [[prime-number]]의 진술("자연수 $n$의 양의 약수 $d$는 $1 \le d \le n$")에 의해 $q \le 1$이다. 그런데 $q \ge 2$이므로 (Z6)에 의해 $2 \le 1$이다. 한편 (Z8)에 의해 $0 < 1$이므로 (Z7)에 의해 $1 < 2$이다. $1 < 2$와 $2 \le 1$은 (L1)에 의해 동시에 성립할 수 없으므로 모순이다. 따라서 모든 $i$에 대하여 $q \ne p_i$이다. $\blacksquare$
 :::
 

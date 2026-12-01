@@ -93,7 +93,12 @@ In (2)–(6), $I$ is an ideal of $R$.
 아래에서 "연산의 ($k$)"는 [[operation-on-equivalence-classes|동치류 위의 연산]]의 ($k$), "잉여류의 ($k$)"는 [[left-coset|잉여류]]의 ($k$), "몫군의 ($k$)"는 [[quotient-group|몫군]]의 ($k$), "기본 성질의 ($k$)"는 [[ring-basic-properties|환의 기본 성질]]의 ($k$), "아이디얼의 ($k$)"는 [[ideal|아이디얼]]의 ($k$)이다. [[group-basic-properties|군의 기본 성질]]의 (4)를 덧셈 표기로 읽으면 $-0 = 0$이다.
 
 **(1)** (i) $I$가 오른쪽 흡수를 만족한다고 하자. $a, a', b \in R$이고 $a \sim_I a'$이면 $c = -a + a' \in I$이다. 기본 성질의 (2)와 [[ring|환]]의 오른쪽 분배법칙에 의해
-$$-(ab) + a'b = (-a)b + a'b = (-a + a')b = cb$$
+$$
+\begin{aligned}
+-(ab) + a'b &= (-a)b + a'b \\
+&= (-a + a')b = cb
+\end{aligned}
+$$
 이고, 오른쪽 흡수에 의해 $cb \in I$이므로 $ab \sim_I a'b$이다. 거꾸로 이 조건이 성립한다고 하고 $a \in I$, $r \in R$이라 하자. $-0 + a = 0 + a = a \in I$이므로 $0 \sim_I a$이다. 조건에 의해 $0r \sim_I ar$, 곧 $-(0r) + ar \in I$이다. 기본 성질의 (1)에 의해 $0r = 0$이므로 $-(0r) + ar = 0 + ar = ar$이고, 따라서 $ar \in I$이다.
 
 (ii) $I$가 왼쪽 흡수를 만족하고 $a \sim_I a'$, $c = -a + a'$이라 하자. 기본 성질의 (2)와 왼쪽 분배법칙에 의해 $-(ba) + ba' = b(-a) + ba' = b(-a + a') = bc$이고, 왼쪽 흡수에 의해 $bc \in I$이므로 $ba \sim_I ba'$이다. 거꾸로 이 조건이 성립하고 $a \in I$, $r \in R$이면 $0 \sim_I a$에서 $r0 \sim_I ra$이고, 기본 성질의 (1)에 의해 $r0 = 0$이므로 $ra = -(r0) + ra \in I$이다.
@@ -123,7 +128,12 @@ $(R/I, +, \odot)$가 [[ring|환]]의 세 조건을 만족함을 보인다. 덧�
 
 :::example[ℤ/6ℤ에서의 계산]
 $n = 6$이라 합시다. $2 + 6\mathbb{Z}$와 $3 + 6\mathbb{Z}$는 몫환 $\mathbb{Z}/6\mathbb{Z}$의 $0$이 아닙니다. (6)에 의해 $2 + 6\mathbb{Z} = [2]$, $3 + 6\mathbb{Z} = [3]$이고 [[integers-modulo-n|법 n의 정수]]의 (1)에 의해 $[2] \ne [0]$, $[3] \ne [0]$이기 때문입니다. 그런데 (2)에 의해
-$$(2 + 6\mathbb{Z})(3 + 6\mathbb{Z}) = 6 + 6\mathbb{Z} = 0 + 6\mathbb{Z}$$
+$$
+\begin{aligned}
+(2 + 6\mathbb{Z})(3 + 6\mathbb{Z}) &= 6 + 6\mathbb{Z} \\
+&= 0 + 6\mathbb{Z}
+\end{aligned}
+$$
 입니다. 마지막 등호는 $6 - 0 = 6 \in 6\mathbb{Z}$와 (3)입니다. $0$이 아닌 두 원소의 곱이 $0$이 될 수 있습니다.
 
 또 (3)에 의해 $-(1 + 6\mathbb{Z}) = -1 + 6\mathbb{Z}$이고, $-1 - 5 = -6 \in 6\mathbb{Z}$이므로 이것은 $5 + 6\mathbb{Z}$입니다. $(5 + 6\mathbb{Z})(5 + 6\mathbb{Z}) = 25 + 6\mathbb{Z} = 1 + 6\mathbb{Z}$이고($25 - 1 = 6 \cdot 4$), 이는 [[ring-basic-properties|환의 기본 성질]]의 (3)의 $(-x)(-x) = xx$를 $x = 1 + 6\mathbb{Z}$에 쓴 것과 맞습니다. [[ring-examples|환의 예]]의 (1)에 의해 $\mathbb{Z}$는 단위원 $1$을 갖는 가환환이고 $1 \notin 6\mathbb{Z}$이므로((3)과 $[1] \ne [0]$), (4)에 의해 $\mathbb{Z}/6\mathbb{Z}$는 단위원 $1 + 6\mathbb{Z}$를 갖는 가환환입니다.

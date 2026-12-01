@@ -87,7 +87,7 @@ $G$가 자기 자신에 켤레로 작용하면 고정점 전체는 중심 $Z(G)$
 $P_0$: $\mathcal{S}$가 원소를 $0$개 가지면 [[finite-set|유한집합]]의 (F2)에 의해 $\mathcal{S} = \emptyset$이다. $A$에 원소 $x$가 있다면 [[partition|분할]]의 조건 2에 의해 $x \in X$인 $X \in \mathcal{S}$가 있어야 하는데 $\mathcal{S}$에 원소가 없으므로, $A$에는 원소가 없고 $A = \emptyset$이다. (F2)와 [[number-of-elements-is-unique|원소의 개수]]에 의해 $|A| = 0 = d \cdot 0$이므로 $d \mid |A|$이다.
 
 $P_k \Rightarrow P_{k+1}$: $\mathcal{S}$가 원소를 $k + 1$개 갖는 $A$의 분할이고 모든 조각의 원소의 개수를 $d$가 나눈다고 하자. $k + 1 \ge 1$이므로 $\mathcal{S} \ne \emptyset$이고((F2)와 원소의 개수의 (1)), $X_0 \in \mathcal{S}$인 $X_0$이 있다. [[partition-into-equal-blocks|크기가 같은 조각으로 나눈 유한집합]]의 (1)에 의해 $\mathcal{S}' = \mathcal{S} - \{X_0\}$은 $A - X_0$의 분할이고, [[adding-or-removing-an-element|원소 하나를 더하거나 빼기]]의 (b)에 의해 $\mathcal{S}'$은 원소를 $k$개 갖는다. 분할의 조건 1에 의해 $X_0 \subseteq A$이므로, [[disjoint-union-count|서로소인 합집합의 원소의 개수]]의 (2)에 의해 $A - X_0$과 $X_0$은 유한집합이고 $|A - X_0| = |A| - |X_0|$이다. $\mathcal{S}'$의 조각은 $\mathcal{S}$의 조각이므로 그 원소의 개수를 $d$가 나누고, 귀납 가정 $P_k$를 $A - X_0$과 $\mathcal{S}'$에 쓰면 $d \mid |A - X_0|$이다. 곧 $|A - X_0| = ds$, $|X_0| = dt$인 정수 $s$, $t$가 있고
-$$|A| = |A - X_0| + |X_0| = ds + dt = d(s + t)$$
+$$\begin{aligned} |A| &= |A - X_0| + |X_0| \\ &= ds + dt = d(s + t) \end{aligned}$$
 이므로 $d \mid |A|$이다. 따라서 $P_{k+1}$이 성립한다.
 
 이제 $A$가 유한집합이고 $\mathcal{S}$가 그 분할이면 크기가 같은 조각으로 나눈 유한집합의 (2)에 의해 $\mathcal{S}$는 유한집합이므로, $k = |\mathcal{S}|$에 대한 $P_k$에서 (1)이 나온다.

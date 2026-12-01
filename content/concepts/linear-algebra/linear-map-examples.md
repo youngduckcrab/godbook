@@ -75,9 +75,9 @@ Let $V$, $W$ be vector spaces. Each function mentioned below exists by (G), beca
 **(5)의 증명.** ($\Rightarrow$) $T$가 선형사상이라 하고 $a = T1$이라 하자. $x$가 실수이면 (K4)에 의해 $x = x \cdot 1$인데, 벡터공간 $\mathbb{R}$에서 이 곱은 벡터 $1$의 $x$배, 곧 스칼라배이다. (T-배)에 의해 $Tx = T(x \cdot 1) = x \cdot T1 = xa$이고 (K1)에 의해 $xa = ax$이다. 따라서 모든 $x$에서 $Tx = ax$이다. ($\Leftarrow$) 실수 $a$가 있어 모든 $x$에서 $Tx = ax$라 하자. $\mathbb{R}$의 덧셈과 스칼라배는 실수의 합과 곱이다. $u, v$가 실수이면 (K3)에 의해 $T(u + v) = a(u + v) = au + av = Tu + Tv$이다. 실수 $\alpha$와 $v$에 대하여 (K2), (K1), (K2)에 의해 $T(\alpha v) = a(\alpha v) = (a\alpha)v = (\alpha a)v = \alpha(av) = \alpha Tv$이다. 따라서 $T$는 선형사상이다. 마지막으로 $Tx = ax$에서 $x = 1$로 두면 (K4)에 의해 $T1 = a \cdot 1 = a$이다.
 
 **(6)의 증명.** [[real-function-space|값마다 계산하는 연산]]에 의해 $u = (u_1, u_2)$, $v = (v_1, v_2)$이면 $u + v = (u_1 + v_1, u_2 + v_2)$이고 실수 $\alpha$에 대하여 $\alpha u = (\alpha u_1, \alpha u_2)$이다. 따라서
-$$F(u + v) = (u_1 + v_1, -(u_2 + v_2)) = (u_1 + v_1, (-u_2) + (-v_2)) = (u_1, -u_2) + (v_1, -v_2) = Fu + Fv$$
+$$\begin{aligned} &F(u + v) = (u_1 + v_1, -(u_2 + v_2)) \\ &\quad = (u_1 + v_1, (-u_2) + (-v_2)) \\ &\quad = (u_1, -u_2) + (v_1, -v_2) \\ &\quad = Fu + Fv \end{aligned}$$
 이다. 차례로 $F$의 정의, (K12)의 (iv), $\mathbb{R}^2$의 덧셈에 의한다. 또
-$$F(\alpha u) = (\alpha u_1, -(\alpha u_2)) = (\alpha u_1, \alpha(-u_2)) = \alpha(u_1, -u_2) = \alpha Fu$$
+$$\begin{aligned} &F(\alpha u) = (\alpha u_1, -(\alpha u_2)) \\ &\quad = (\alpha u_1, \alpha(-u_2)) = \alpha(u_1, -u_2) \\ &\quad = \alpha Fu \end{aligned}$$
 이다. 차례로 $F$의 정의, (K12)의 (ii), $\mathbb{R}^2$의 스칼라배에 의한다. $\blacksquare$
 :::
 

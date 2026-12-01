@@ -97,7 +97,7 @@ $G = S_3$이라 하고 $i$를 항등치환이라 합시다([[symmetric-group|대
 $\tau = (1\ 2)$라 하면 [[cycle-permutation|순환치환]]의 (5)에 의해 $\operatorname{ord}(\tau) = 2$이고, [[cyclic-subgroup|순환 부분군]]의 (1)과 [[order-of-cyclic-subgroup|순환 부분군의 크기]]의 (1)에 의해 $P = \langle \tau \rangle = \{\tau^0, \tau^1\} = \{i, \tau\}$는 원소가 $2$개인 부분군이므로 $P \in \operatorname{Syl}_2(S_3)$입니다. $g \in S_3$이면 $gPg^{-1} = \{gig^{-1}, g\tau g^{-1}\} = \{i, g\tau g^{-1}\}$이고, [[conjugate-of-a-cycle|순환치환의 켤레]]의 (3)에 의해 $g\tau g^{-1}$이 $g \in S_3$에 걸쳐 가지는 값 전체는 $S_3$의 호환 전체입니다. 호환은 $\{1, 2, 3\}$의 서로 다른 두 원소 $a$, $b$로 만든 $(a\ b)$이고 순환치환의 (5)에 의해 $(a\ b) = (b\ a)$이므로, 호환 전체는 $(1\ 2)$, $(1\ 3)$, $(2\ 3)$입니다. 예를 들어 $\sigma = (2\ 3)$이면 순환치환의 켤레의 (1)에 의해 $\sigma\tau\sigma^{-1} = (\sigma(1)\ \sigma(2)) = (1\ 3)$입니다.
 
 따라서 (3)에 의해
-$$\operatorname{Syl}_2(S_3) = \bigl\{\{i, (1\ 2)\},\ \{i, (1\ 3)\},\ \{i, (2\ 3)\}\bigr\}$$
+$$\begin{aligned} \operatorname{Syl}_2(S_3) = \bigl\{&\{i, (1\ 2)\},\ \{i, (1\ 3)\},\ \\ &\{i, (2\ 3)\}\bigr\} \end{aligned}$$
 입니다. [[alternating-group|교대군]]의 (7)에 의해 $i$, $(1\ 2)$, $(1\ 3)$, $(2\ 3)$은 서로 다르므로 이 세 집합은 서로 다르고, $n_2 = 3$입니다. (3)에 맞게 $n_2 = 3$은 $m = 3$을 나누고, $[S_3 : N_{S_3}(P)] = 3$입니다.
 :::
 

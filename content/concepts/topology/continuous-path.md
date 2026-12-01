@@ -36,8 +36,10 @@ added: 2026-11-28
 3. (이은 연속 경로) $\gamma$, $\delta$가 $X$의 연속 경로이고 $\gamma(1) = \delta(0)$이라 하자. 그러면
    $$
    \begin{aligned}
-   (\gamma \ast \delta)(t) &= \gamma(2t) & &(0 \le t \le \tfrac{1}{2}), \\
-   (\gamma \ast \delta)(t) &= \delta(2t - 1) & &(\tfrac{1}{2} \le t \le 1)
+   (\gamma \ast \delta)(t) &= \gamma(2t) \\
+   &\qquad (0 \le t \le \tfrac{1}{2}), \\
+   (\gamma \ast \delta)(t) &= \delta(2t - 1) \\
+   &\qquad (\tfrac{1}{2} \le t \le 1)
    \end{aligned}
    $$
    를 만족하는 함수 $\gamma \ast \delta : [0, 1] \to X$가 있고 하나뿐이다($t = \tfrac{1}{2}$에서 두 식의 값은 $\gamma(1) = \delta(0)$으로 같다). $\gamma \ast \delta$는 $\gamma(0)$에서 $\delta(1)$로 가는 연속 경로이고, 그 상은 $\gamma$의 상과 $\delta$의 상의 합집합이다. $\gamma \ast \delta$를 $\gamma$와 $\delta$를 **이은 연속 경로**라 한다. $\gamma(1) \ne \delta(0)$이면 $\gamma \ast \delta$는 정의하지 않는다.
@@ -62,8 +64,10 @@ The following hold.
 3. (Concatenation) Let $\gamma$, $\delta$ be paths in $X$ with $\gamma(1) = \delta(0)$. Then there is exactly one function $\gamma \ast \delta : [0, 1] \to X$ satisfying
    $$
    \begin{aligned}
-   (\gamma \ast \delta)(t) &= \gamma(2t) & &(0 \le t \le \tfrac{1}{2}), \\
-   (\gamma \ast \delta)(t) &= \delta(2t - 1) & &(\tfrac{1}{2} \le t \le 1)
+   (\gamma \ast \delta)(t) &= \gamma(2t) \\
+   &\qquad (0 \le t \le \tfrac{1}{2}), \\
+   (\gamma \ast \delta)(t) &= \delta(2t - 1) \\
+   &\qquad (\tfrac{1}{2} \le t \le 1)
    \end{aligned}
    $$
    (at $t = \tfrac{1}{2}$ both formulas give $\gamma(1) = \delta(0)$). $\gamma \ast \delta$ is a path from $\gamma(0)$ to $\delta(1)$, and its image is the union of the images of $\gamma$ and $\delta$. $\gamma \ast \delta$ is called the **concatenation** of $\gamma$ and $\delta$. If $\gamma(1) \ne \delta(0)$, then $\gamma \ast \delta$ is not defined.
@@ -104,10 +108,11 @@ $t \in [0, 1]$이면 $(\gamma^-)^-(t) = \gamma^-(1 - t) = \gamma(1 - (1 - t)) = 
 - 끝점과 상. $(\gamma \ast \delta)(0) = g(0) = \gamma(0)$이고 $(\gamma \ast \delta)(1) = h(1) = \delta(1)$이다. $u$는 전사이다: $s \in [0, 1]$이면 순서 (4)의 (iii)에 의해 $0 \le h_0 s \le h_0$이므로 $h_0 s \in A$이고 $u(h_0 s) = s$이다. 같은 방식으로 $s \in [0, 1]$이면 $h_0(s + 1) \in B$이고 $v(h_0(s + 1)) = s$이므로 $v$도 전사이다. 따라서 [[preimage-and-set-operations]]의 (1)의 (ii)와 (4)에 의해
   $$
   \begin{aligned}
-  (\gamma \ast \delta)([0, 1]) &= (\gamma \ast \delta)(A) \cup (\gamma \ast \delta)(B) \\
-  &= g(A) \cup h(B) \\
-  &= \gamma(u(A)) \cup \delta(v(B)) \\
-  &= \gamma([0, 1]) \cup \delta([0, 1])
+  &(\gamma \ast \delta)([0, 1]) \\
+  &\quad = (\gamma \ast \delta)(A) \cup (\gamma \ast \delta)(B) \\
+  &\quad = g(A) \cup h(B) \\
+  &\quad = \gamma(u(A)) \cup \delta(v(B)) \\
+  &\quad = \gamma([0, 1]) \cup \delta([0, 1])
   \end{aligned}
   $$
   이다.

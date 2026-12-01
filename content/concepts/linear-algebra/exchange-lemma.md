@@ -28,7 +28,7 @@ $V$가 [[vector-space|벡터공간]]이라 하자.
 
 - (X1) (일차독립인 열의 계수는 하나뿐이다) $b_1, \dots, b_p$가 길이 $p \ge 0$인 일차독립인 벡터의 열이고, $\alpha_1, \dots, \alpha_p$와 $\beta_1, \dots, \beta_p$가 길이 $p$인 실수의 열이며 $\alpha_1 b_1 + \cdots + \alpha_p b_p = \beta_1 b_1 + \cdots + \beta_p b_p$이면, 모든 $i \in \{1, \dots, p\}$에서 $\alpha_i = \beta_i$이다. 따라서 $x \in \operatorname{span}(b_1, \dots, b_p)$이면 $x = \alpha_1 b_1 + \cdots + \alpha_p b_p$인 길이 $p$인 실수의 열 $\alpha$는 하나뿐이다.
 - (X2) (실수의 합을 곱하기) $n \ge 0$이 정수이고 $\mu_1, \dots, \mu_n$이 길이 $n$인 실수의 열, $x \in V$이면
-$$(\mu_1 + \cdots + \mu_n)x = \mu_1 x + \cdots + \mu_n x$$
+$$\begin{aligned} &(\mu_1 + \cdots + \mu_n)x \\ &\quad = \mu_1 x + \cdots + \mu_n x \end{aligned}$$
 이다. 왼쪽의 $\mu_1 + \cdots + \mu_n$은 실수의 합이고, 오른쪽은 $i$번째 항이 $\mu_i x$인 길이 $n$인 벡터의 열의 합이다.
 :::
 
@@ -41,7 +41,7 @@ The following two facts, used in the proof of the lemma, also hold. Their proofs
 
 - (X1) (Coefficients with respect to a linearly independent sequence are unique) If $b_1, \dots, b_p$ is a linearly independent sequence of vectors of length $p \ge 0$, and $\alpha_1, \dots, \alpha_p$ and $\beta_1, \dots, \beta_p$ are sequences of real numbers of length $p$ with $\alpha_1 b_1 + \cdots + \alpha_p b_p = \beta_1 b_1 + \cdots + \beta_p b_p$, then $\alpha_i = \beta_i$ for every $i \in \{1, \dots, p\}$. Consequently, if $x \in \operatorname{span}(b_1, \dots, b_p)$, there is only one sequence of real numbers $\alpha$ of length $p$ with $x = \alpha_1 b_1 + \cdots + \alpha_p b_p$.
 - (X2) (Multiplying by a sum of real numbers) If $n \ge 0$ is an integer, $\mu_1, \dots, \mu_n$ is a sequence of real numbers of length $n$ and $x \in V$, then
-$$(\mu_1 + \cdots + \mu_n)x = \mu_1 x + \cdots + \mu_n x.$$
+$$\begin{aligned} &(\mu_1 + \cdots + \mu_n)x \\ &\quad = \mu_1 x + \cdots + \mu_n x. \end{aligned}$$
 On the left, $\mu_1 + \cdots + \mu_n$ is the sum of real numbers; on the right is the sum of the sequence of vectors of length $n$ whose $i$-th term is $\mu_i x$.
 :::
 
@@ -69,7 +69,7 @@ $p$에 대한 귀납법이다. 각 $w_j$를 $(\text{처음 } p\text{개의 일�
 
 :::proof
 **(X1)의 증명.** $\alpha_1 b_1 + \cdots + \alpha_p b_p = \beta_1 b_1 + \cdots + \beta_p b_p$라 하자. [[finite-sum-of-vectors|(C6)]]에 의해
-$$(\alpha_1 - \beta_1) b_1 + \cdots + (\alpha_p - \beta_p) b_p = (\alpha_1 b_1 + \cdots + \alpha_p b_p) - (\beta_1 b_1 + \cdots + \beta_p b_p)$$
+$$\begin{aligned} &(\alpha_1 - \beta_1) b_1 + \cdots + (\alpha_p - \beta_p) b_p \\ &\quad = (\alpha_1 b_1 + \cdots + \alpha_p b_p) \\ &\qquad - (\beta_1 b_1 + \cdots + \beta_p b_p) \end{aligned}$$
 이고, 오른쪽은 같은 벡터의 차이므로 [[vector-space-basic-properties|(B12)]]에 의해 $0_V$이다. $b$가 일차독립이므로 [[linear-independence|일차독립의 정의]]에 의해 모든 $i$에서 $\alpha_i - \beta_i = 0$이고, [[real-number-arithmetic|(K12)]]의 (v)에 의해 $\alpha_i = \beta_i$이다. 둘째 문장: $x \in \operatorname{span}(b_1, \dots, b_p)$이면 [[linear-combination-and-span|생성의 정의]]에 의해 $x$를 나타내는 길이 $p$인 실수의 열이 있고, 그런 열 둘은 방금 보인 것에 의해 모든 자리에서 같으므로 같은 열이다(길이가 같은 두 열은 모든 자리에서 항이 같으면 같다, [[finite-sum-of-vectors]]의 진술).
 
 **(X2)의 증명.** $x \in V$를 고정하고 $n$에 대한 귀납법(시작점 $0$, [[mathematical-induction|수학적 귀납법]])으로 "길이 $n$인 모든 실수의 열 $\mu$에 대하여 $(\mu_1 + \cdots + \mu_n)x = \mu_1 x + \cdots + \mu_n x$"를 보인다.
@@ -77,7 +77,7 @@ $$(\alpha_1 - \beta_1) b_1 + \cdots + (\alpha_p - \beta_p) b_p = (\alpha_1 b_1 +
 기초 단계 $n = 0$. 빈 열의 합은 벡터공간 $\mathbb{R}$의 영벡터, 곧 실수 $0$이다([[finite-sum-of-vectors]]의 "실수의 합"). [[vector-space-basic-properties|(B3)]]에 의해 왼쪽은 $0x = 0_V$이다. 오른쪽은 길이 $0$인 벡터의 열의 합이므로 정의에 의해 $0_V$이다.
 
 귀납 단계. $n \ge 0$에서 성립한다고 하고 $\mu_1, \dots, \mu_{n+1}$을 길이 $n + 1$인 실수의 열이라 하자. 합의 재귀 정의(실수의 합)에 의해 $\mu_1 + \cdots + \mu_{n+1} = (\mu_1 + \cdots + \mu_n) + \mu_{n+1}$이고, 여기서 $\mu_1 + \cdots + \mu_n$은 $\mu$의 처음 $n$개의 합이다. 따라서 [[vector-space|(V8)]]과 귀납 가정(처음 $n$개 $\mu_1, \dots, \mu_n$에 쓴다)에 의해
-$$(\mu_1 + \cdots + \mu_{n+1})x = (\mu_1 + \cdots + \mu_n)x + \mu_{n+1} x = (\mu_1 x + \cdots + \mu_n x) + \mu_{n+1} x$$
+$$\begin{aligned} &(\mu_1 + \cdots + \mu_{n+1})x \\ &\quad = (\mu_1 + \cdots + \mu_n)x + \mu_{n+1} x \\ &\quad = (\mu_1 x + \cdots + \mu_n x) + \mu_{n+1} x \end{aligned}$$
 이다. $i$번째 항이 $\mu_i x$인 길이 $n + 1$인 벡터의 열의 처음 $n$개는 $i \le n$에서 항이 $\mu_i x$인 길이 $n$인 열이고, 이것은 $\mu_1, \dots, \mu_n$으로 만든 열 $\mu_1 x, \dots, \mu_n x$와 모든 자리에서 항이 같으므로 같은 열이다. 따라서 합의 재귀 정의에 의해 맨 오른쪽은 $\mu_1 x + \cdots + \mu_{n+1} x$이다. 귀납법의 원리에 의해 모든 $n \ge 0$에서 성립한다.
 
 **교환 보조정리의 증명.** $V$를 고정한다. 정수 $p \ge 0$마다 명제 $S_p$를 다음과 같이 둔다.
@@ -95,27 +95,27 @@ $$(\mu_1 + \cdots + \mu_{n+1})x = (\mu_1 + \cdots + \mu_n)x + \mu_{n+1} x = (\mu
 (ㄴ) (Z5)와 (Z1)에 의해 $m \le 0$이거나 $m \ge 1$이고, $m \le 0$이면 $m \ge 0$과 (L2)에 의해 $m = 0$이다. $m = 0$이면 $0 \le p < p + 1$이므로 (Z6)에 의해 $m \le p + 1$이다. 이제 $m \ge 1$이라 하고 $n = m - 1$로 두면 (Z7)에 의해 $n \ge 0$이고 $m = n + 1$이다.
 
 (ㄷ) 각 $j \in \{1, \dots, m\}$에서 $w_j \in \operatorname{span}(b_1, \dots, b_{p+1})$이므로 $w_j$를 나타내는 길이 $p + 1$인 실수의 열이 있고, $b$가 일차독립이므로 (X1)에 의해 이 열은 하나뿐이다. 이 열을 $\alpha^{(j)}$라 하자. 실수 $\lambda_j = \alpha^{(j)}_{p+1}$이 $j$마다 하나씩 정해지므로 [[real-function-space|(G)]]에 의해 길이 $m$인 실수의 열 $\lambda_1, \dots, \lambda_m$이 있다. 또 $\gamma^{(j)}$를 $\alpha^{(j)}$에서 $(p+1)$번째 항을 지운 열이라 하고 $u_j = \gamma^{(j)}_1 b_1 + \cdots + \gamma^{(j)}_p b_p$로 두자((ㄱ)에 의해 $b$에서 $(p+1)$번째 항을 지운 열은 $b_1, \dots, b_p$이다). [[finite-sum-of-vectors|(C5)]]의 뒷부분($k = p + 1$)에 의해, 그리고 생성의 정의에 의해
-$$w_j = u_j + \lambda_j b_{p+1}, \qquad u_j \in U \qquad (j \in \{1, \dots, m\})$$
+$$\begin{aligned} w_j &= u_j + \lambda_j b_{p+1}, \qquad u_j \in U \\ &\qquad (j \in \{1, \dots, m\}) \end{aligned}$$
 이다.
 
 (ㄹ) *경우 1: 모든 $j$에서 $\lambda_j = 0$.* 그러면 [[vector-space-basic-properties|(B3)]]에 의해 $\lambda_j b_{p+1} = 0_V$이고, 영벡터의 정의([[vector-space]])에 의해 $w_j = u_j + 0_V = u_j \in U$이다. (ㄱ)에 의해 $b_1, \dots, b_p$는 길이 $p$인 일차독립인 열이므로 $S_p$에 의해 $m \le p$이고, (L3)의 $p < p + 1$과 (Z6)에 의해 $m \le p + 1$이다.
 
 (ㅁ) *경우 2: 어떤 $j$에서 $\lambda_j \ne 0$.* ("모든 $j$에서 $\lambda_j = 0$"의 [[negation-of-quantified-statements|부정]]이다.) 그런 $k \in \{1, \dots, m\}$을 하나 잡는다. $\lambda_k \ne 0$이므로 $\lambda_k^{-1}$이 있다([[real-number-arithmetic|(K8)]]). $c_1, \dots, c_n$을 $w$에서 $k$번째 항을 지운 열이라 하자. $i \in \{1, \dots, n\}$에 대하여 (Z5)에 의해 $i < k$이거나 $k \le i$이다. $1 \le i < k$이면 $j(i) = i$, $k \le i \le n$이면 $j(i) = i + 1$로 두면 지운 열의 정의에 의해 $j(i) \in \{1, \dots, m\}$이고 $c_i = w_{j(i)}$이다. 각 $i$에 벡터 $c_i - (\lambda_{j(i)} \lambda_k^{-1}) w_k$가 하나씩 정해지므로 (G)에 의해
-$$w'_i = c_i - (\lambda_{j(i)} \lambda_k^{-1}) w_k \qquad (i \in \{1, \dots, n\})$$
+$$\begin{aligned} w'_i &= c_i - (\lambda_{j(i)} \lambda_k^{-1}) w_k \\ &\qquad (i \in \{1, \dots, n\}) \end{aligned}$$
 인 길이 $n$인 벡터의 열 $w'_1, \dots, w'_n$이 있다.
 
 (ㅁ-1) *모든 $w'_i$가 $U$에 속한다.* $i$를 잡고 $j = j(i)$로 쓰자. (ㄷ)과 (V7), (V6)에 의해
-$$(\lambda_j \lambda_k^{-1}) w_k = (\lambda_j \lambda_k^{-1}) u_k + (\lambda_j \lambda_k^{-1})(\lambda_k b_{p+1}) = (\lambda_j \lambda_k^{-1}) u_k + ((\lambda_j \lambda_k^{-1})\lambda_k) b_{p+1}$$
+$$\begin{aligned} &(\lambda_j \lambda_k^{-1}) w_k \\ &\quad = (\lambda_j \lambda_k^{-1}) u_k + (\lambda_j \lambda_k^{-1})(\lambda_k b_{p+1}) \\ &\quad = (\lambda_j \lambda_k^{-1}) u_k + ((\lambda_j \lambda_k^{-1})\lambda_k) b_{p+1} \end{aligned}$$
 이다. (K2), (K1), $\lambda_k^{-1}$의 정의, (K4)에 의해 $(\lambda_j \lambda_k^{-1})\lambda_k = \lambda_j(\lambda_k \lambda_k^{-1}) = \lambda_j \cdot 1 = \lambda_j$이다. $z = (\lambda_j \lambda_k^{-1}) u_k$, $y = \lambda_j b_{p+1}$로 두면 $(\lambda_j \lambda_k^{-1}) w_k = z + y$이고 $c_i = w_j = u_j + y$이다. 따라서 뺄셈의 뜻 $w'_i = (u_j + y) + (-(z + y))$ ([[vector-space-basic-properties|(B2)]])과 (B10), (V1), (V2), (B2), 영벡터의 정의에 의해
-$$w'_i = (u_j + y) + ((-z) + (-y)) = (u_j + y) + ((-y) + (-z)) = (u_j + (y + (-y))) + (-z) = (u_j + 0_V) + (-z) = u_j + (-z)$$
+$$\begin{aligned} w'_i &= (u_j + y) + ((-z) + (-y)) \\ &= (u_j + y) + ((-y) + (-z)) \\ &= (u_j + (y + (-y))) + (-z) \\ &= (u_j + 0_V) + (-z) = u_j + (-z) \end{aligned}$$
 이다(셋째 등호는 (V2)를 두 번 쓴 것이다). $u_j, u_k \in U$이고 $U$가 부분공간이므로 [[subspace|(S3)]]에 의해 $z \in U$, (B5)와 (S3)에 의해 $-z = (-1)z \in U$, (S2)에 의해 $w'_i = u_j + (-z) \in U$이다.
 
 (ㅁ-2) *$w'$은 일차독립이다.* $\beta_1, \dots, \beta_n$이 길이 $n$인 실수의 열이고 $\beta_1 w'_1 + \cdots + \beta_n w'_n = 0_V$라 하자. 각 $i$에서 $\mu_i = \beta_i(-(\lambda_{j(i)} \lambda_k^{-1}))$로 두면 (G)에 의해 실수의 열 $\mu_1, \dots, \mu_n$이 있다. 뺄셈의 뜻 (B2), (V7), (B9), (V6)에 의해
-$$\beta_i w'_i = \beta_i c_i + \beta_i\bigl(-((\lambda_{j(i)} \lambda_k^{-1}) w_k)\bigr) = \beta_i c_i + \beta_i\bigl((-(\lambda_{j(i)} \lambda_k^{-1})) w_k\bigr) = \beta_i c_i + \mu_i w_k$$
+$$\begin{aligned} \beta_i w'_i &= \beta_i c_i + \beta_i\bigl(-((\lambda_{j(i)} \lambda_k^{-1}) w_k)\bigr) \\ &= \beta_i c_i + \beta_i\bigl((-(\lambda_{j(i)} \lambda_k^{-1})) w_k\bigr) \\ &= \beta_i c_i + \mu_i w_k \end{aligned}$$
 이다. 따라서 $i$번째 항이 $\beta_i w'_i$인 열과 $i$번째 항이 $\beta_i c_i + \mu_i w_k$인 열은 모든 자리에서 항이 같으므로 같은 열이고, [[finite-sum-of-vectors|(H3)]]과 (X2)($x = w_k$)에 의해
-$$0_V = \beta_1 w'_1 + \cdots + \beta_n w'_n = (\beta_1 c_1 + \cdots + \beta_n c_n) + (\mu_1 w_k + \cdots + \mu_n w_k) = (\beta_1 c_1 + \cdots + \beta_n c_n) + \tau w_k$$
+$$\begin{aligned} 0_V &= \beta_1 w'_1 + \cdots + \beta_n w'_n \\ &= (\beta_1 c_1 + \cdots + \beta_n c_n) \\ &\quad + (\mu_1 w_k + \cdots + \mu_n w_k) \\ &= (\beta_1 c_1 + \cdots + \beta_n c_n) + \tau w_k \end{aligned}$$
 이다. 여기서 $\tau = \mu_1 + \cdots + \mu_n$이다. $\alpha$를 $\beta$의 $k$번째 자리에 $\tau$를 끼워 넣은 길이 $n + 1 = m$인 실수의 열이라 하면, (C5)($w$, 그 $k$번째 항을 지운 열 $c$, $\gamma = \beta$, $t = \tau$)에 의해
-$$\alpha_1 w_1 + \cdots + \alpha_m w_m = (\beta_1 c_1 + \cdots + \beta_n c_n) + \tau w_k = 0_V$$
+$$\begin{aligned} &\alpha_1 w_1 + \cdots + \alpha_m w_m \\ &\quad = (\beta_1 c_1 + \cdots + \beta_n c_n) + \tau w_k \\ &\quad = 0_V \end{aligned}$$
 이다. $w$가 일차독립이므로 모든 $\alpha_l$이 $0$이다. $i \in \{1, \dots, n\}$을 잡자. (Z5)에 의해 $i < k$이거나 $k \le i$이다. $i < k$이면 끼워 넣은 열의 정의에 의해 $\beta_i = \alpha_i = 0$이다. $k \le i \le n$이면 (L3), (Z6), (Z7)에 의해 $k < i + 1 \le n + 1$이므로 $\alpha_{i+1} = \beta_{(i+1)-1} = \beta_i$이고 $\beta_i = 0$이다. 곧 모든 $\beta_i$가 $0$이므로 $w'$은 일차독립이다.
 
 (ㅁ-3) (ㄱ)에 의해 $b_1, \dots, b_p$는 길이 $p$인 일차독립인 열이고, $w'$은 길이 $n \ge 0$인 일차독립인 열이며 (ㅁ-1)에 의해 모든 항이 $U = \operatorname{span}(b_1, \dots, b_p)$에 속한다. $S_p$에 의해 $n \le p$, 곧 $m - 1 \le p$이고 (Z7)에 의해 $m \le p + 1$이다.
@@ -127,7 +127,7 @@ $m = 0$인 경우((ㄴ))와, $m \ge 1$일 때 경우 1과 경우 2 가운데 하
 
 :::example[증명의 한 걸음을 따라가기]
 $\mathbb{R}^3$의 벡터 $e_1 = (1, 0, 0)$, $e_2 = (0, 1, 0)$을 $b_1, b_2$로 둡니다. 이 열은 $\alpha e_1 + \beta e_2 = (\alpha, \beta, 0)$이 $(0, 0, 0)$이면 $\alpha = \beta = 0$이므로 일차독립입니다. $w_1 = (1, 1, 0) = 1e_1 + 1e_2$, $w_2 = (1, -1, 0) = 1e_1 + (-1)e_2$로 둡시다. $\alpha w_1 + \beta w_2 = (\alpha + \beta, \alpha - \beta, 0)$이 $(0, 0, 0)$이면 $\alpha + \beta = 0$, $\alpha - \beta = 0$에서 $\alpha = \beta = 0$이므로 $w$도 일차독립입니다. $b$의 길이가 $2$이므로 증명의 귀납 단계에서 $p + 1 = 2$, 곧 $p = 1$이고 마지막 항은 $b_2 = e_2$입니다. $e_2$의 계수는 $\lambda_1 = 1$, $\lambda_2 = -1$입니다. $\lambda_1 \ne 0$이므로 $k = 1$로 잡으면 $w$에서 첫째 항을 지운 열은 $c_1 = w_2$이고
-$$w'_1 = w_2 - (\lambda_2 \lambda_1^{-1}) w_1 = (1, -1, 0) - (-1)(1, 1, 0) = (2, 0, 0) = 2e_1$$
+$$\begin{aligned} w'_1 &= w_2 - (\lambda_2 \lambda_1^{-1}) w_1 \\ &= (1, -1, 0) - (-1)(1, 1, 0) \\ &= (2, 0, 0) = 2e_1 \end{aligned}$$
 입니다. $e_2$가 지워져 $w'_1$은 $\operatorname{span}(e_1)$에 속하고, $w'_1 \ne 0_V$이므로 [[linear-independence|(I4)]]에 의해 길이 $1$인 일차독립인 열입니다. 귀납 가정 $S_1$이 $w'$의 길이에 대하여 $1 \le 1$을 주고, 따라서 $m = 2 \le p + 1 = 2$입니다.
 :::
 

@@ -70,7 +70,7 @@ The following hold.
 
 :::remark[(1)과 (2)의 증명]
 (1) $\varphi : G \to G'$이 전단사이므로 [[bijective-iff-inverse-is-a-function|전단사일 조건]]에 의해 역관계 $\varphi^{-1}$은 $G'$에서 $G$로의 함수, 곧 [[inverse-function|역함수]]이고, [[finite-set|유한집합]]의 (F3)에 의해 $\varphi^{-1} : G' \to G$는 전단사이다. 역함수 항목의 두 등식 $\varphi^{-1} \circ \varphi = i_G$, $\varphi \circ \varphi^{-1} = i_{G'}$을 쓴다. $x, y \in G'$이라 하고 $a = \varphi^{-1}(x)$, $b = \varphi^{-1}(y)$로 두면 $\varphi(a) = x$, $\varphi(b) = y$이다. $\varphi$가 준동형이므로 $\varphi(ab) = \varphi(a)\varphi(b) = xy$이고, 양쪽에 $\varphi^{-1}$을 적용하면
-$$\varphi^{-1}(xy) = \varphi^{-1}(\varphi(ab)) = ab = \varphi^{-1}(x)\,\varphi^{-1}(y)$$
+$$\begin{aligned} \varphi^{-1}(xy) &= \varphi^{-1}(\varphi(ab)) = ab \\ &= \varphi^{-1}(x)\,\varphi^{-1}(y) \end{aligned}$$
 이다. 따라서 $\varphi^{-1}$은 준동형이고, 전단사이므로 동형사상이다.
 
 (2) $i_G$: [[group-homomorphism|군 준동형]]의 (4)에 의해 준동형이다. $i_G(a) = i_G(b)$이면 $a = b$이고, 모든 $a \in G$는 $i_G(a)$이므로 $i_G : G \to G$는 전단사이다. 합성: 군 준동형의 (4)에 의해 $\psi \circ \varphi$는 준동형이고, [[composition-preserves-injectivity-and-surjectivity|합성은 단사와 전사를 보존한다]]의 (3)에 의해 $\psi \circ \varphi : G \to G''$은 전단사이다. 세 성질: $i_G$가 $G$에서 $G$로의 동형사상이므로 $G \cong G$이다. $\varphi : G \to G'$이 동형사상이면 (1)에 의해 $\varphi^{-1} : G' \to G$가 동형사상이므로 $G' \cong G$이다. $\varphi : G \to G'$과 $\psi : G' \to G''$이 동형사상이면 $\psi \circ \varphi : G \to G''$이 동형사상이므로 $G \cong G''$이다.
@@ -100,7 +100,7 @@ $\varphi : G \to G'$이 동형사상이라 하자. "핵과 상의 ($k$)"는 [[ho
 
 :::example[원소가 둘인 두 군]
 $p$, $q$가 서로 다른 대상이고 $X = \{p, q\}$라 합시다. [[symmetric-group|대칭군]]의 (3)에 의해 $S_X = \{i_X, t\}$이고 $i_X \ne t$입니다. 여기서 $t(p) = q$, $t(q) = p$입니다. 한편 [[subgroup-examples|부분군의 예와 교집합]]의 (3)에 의해 $\{1, -1\}$은 $(\mathbb{R} - \{0\}, \cdot)$의 부분군이고, 그 곱은 실수의 곱입니다([[subgroup|부분군]]의 (3)). $\theta = \{(i_X, 1), (t, -1)\}$로 정하면 $S_X$의 두 원소가 서로 다르므로 $\theta$는 $S_X$에서 $\{1, -1\}$로의 함수이고, [[real-number-arithmetic|실수의 계산 법칙]]의 (K7)에 의해 $1 \ne -1$이므로 전단사입니다. 대칭군의 (1)에 의해 $S_X$의 곱은 합성이고 항등원은 $i_X$이므로 $i_X i_X = i_X$, $i_X t = t$, $t i_X = t$이며, $t(t(p)) = t(q) = p$, $t(t(q)) = q$이므로 $tt = i_X$입니다. 네 경우를 모두 대조하면
-$$\theta(i_X i_X) = 1 = 1 \cdot 1, \quad \theta(i_X t) = -1 = 1 \cdot (-1), \quad \theta(t i_X) = -1 = (-1) \cdot 1, \quad \theta(tt) = 1 = (-1)(-1)$$
+$$\begin{gathered} \theta(i_X i_X) = 1 = 1 \cdot 1, \\ \theta(i_X t) = -1 = 1 \cdot (-1), \\ \theta(t i_X) = -1 = (-1) \cdot 1, \\ \theta(tt) = 1 = (-1)(-1) \end{gathered}$$
 이고(마지막은 (K12)(iii)과 (K4)), 따라서 $\theta$는 준동형이고 동형사상입니다. 곧 $S_X \cong \{1, -1\}$입니다. (3)(v)이 말하는 대로 $tt = i_X$와 $(-1)(-1) = 1$이 짝을 이룹니다.
 :::
 

@@ -31,21 +31,37 @@ added: 2026-11-19
 3. (부분공간 거리) $(X, d)$가 거리공간이고 $Y \subseteq X$이면 $Y \times Y \subseteq X \times X$이고, $d$를 $Y \times Y$로 제한한 함수 $d_Y = d|_{Y \times Y} : Y \times Y \to \mathbb{R}$([[adding-or-removing-an-element]]의 함수의 제한)에 대하여 $(Y, d_Y)$는 거리공간이다. $Y$의 점 $y$, $y'$에서 $d_Y(y, y') = d(y, y')$이다. $d_Y$를 $Y$ 위의 **부분공간 거리**(subspace metric)라 한다. $\mathbb{R}$의 부분집합을 거리를 밝히지 않고 거리공간이라 하면 보통 거리의 부분공간 거리를 준 것이다.
 4. (곱집합 위의 최대 거리와 합 거리) $(X_1, d_1)$, $(X_2, d_2)$가 거리공간이라 하자. 곱집합 $X_1 \times X_2$의 점 $p = (p_1, p_2)$, $q = (q_1, q_2)$에 대하여
    $$
-   d_{\max}(p, q) = \max\{d_1(p_1, q_1),\ d_2(p_2, q_2)\}, \qquad d_{\mathrm{sum}}(p, q) = d_1(p_1, q_1) + d_2(p_2, q_2)
+   \begin{aligned}
+   &d_{\max}(p, q) = {} \\
+   &\quad \max\{d_1(p_1, q_1),\ d_2(p_2, q_2)\}, \\
+   &d_{\mathrm{sum}}(p, q) = {} \\
+   &\quad d_1(p_1, q_1) + d_2(p_2, q_2)
+   \end{aligned}
    $$
    로 정하면 $(X_1 \times X_2, d_{\max})$와 $(X_1 \times X_2, d_{\mathrm{sum}})$은 거리공간이다. $d_{\max}$를 **최대 거리**(max metric), $d_{\mathrm{sum}}$을 **합 거리**(sum metric)라 한다.
 5. (곱집합 $\mathbb{R} \times \mathbb{R}$ 위의 세 거리) 곱집합 $\mathbb{R} \times \mathbb{R}$의 점 $p = (p_1, p_2)$, $q = (q_1, q_2)$에 대하여 (4)를 두 보통 거리에 쓰면
    $$
-   d_{\max}(p, q) = \max\{|p_1 - q_1|,\ |p_2 - q_2|\}, \qquad d_{\mathrm{sum}}(p, q) = |p_1 - q_1| + |p_2 - q_2|
+   \begin{aligned}
+   &d_{\max}(p, q) \\
+   &\quad = \max\{|p_1 - q_1|,\ |p_2 - q_2|\}, \\
+   &d_{\mathrm{sum}}(p, q) \\
+   &\quad = |p_1 - q_1| + |p_2 - q_2|
+   \end{aligned}
    $$
    는 $\mathbb{R} \times \mathbb{R}$ 위의 거리이다. $d_{\mathrm{sum}}$을 **택시 거리**(taxicab metric)라고도 한다. 또
    $$
-   d_E(p, q) = \sqrt{(p_1 - q_1)^2 + (p_2 - q_2)^2}
+   \begin{aligned}
+   &d_E(p, q) \\
+   &\quad = \sqrt{(p_1 - q_1)^2 + (p_2 - q_2)^2}
+   \end{aligned}
    $$
    로 정하면 $(\mathbb{R} \times \mathbb{R}, d_E)$도 거리공간이다. $d_E$를 **유클리드 거리**(euclidean metric)라 한다. 세 거리 가운데 어느 것을 주었는지는 늘 밝힌다.
 6. (두 항의 코시–슈바르츠 부등식) 실수 $a_1$, $a_2$, $b_1$, $b_2$에 대하여
    $$
-   a_1 b_1 + a_2 b_2 \le |a_1 b_1 + a_2 b_2| \le \sqrt{a_1^2 + a_2^2}\,\sqrt{b_1^2 + b_2^2}
+   \begin{aligned}
+   &a_1 b_1 + a_2 b_2 \le |a_1 b_1 + a_2 b_2| \\
+   &\quad \le \sqrt{a_1^2 + a_2^2}\,\sqrt{b_1^2 + b_2^2}
+   \end{aligned}
    $$
    이다.
 7. (세 거리의 비교) $\mathbb{R} \times \mathbb{R}$의 모든 점 $p$, $q$에서 $d_{\max}(p, q) \le d_E(p, q) \le d_{\mathrm{sum}}(p, q) \le 2\, d_{\max}(p, q)$이다.
@@ -59,21 +75,37 @@ Metric spaces are as in the entry on metric spaces. The absolute value and the m
 3. (Subspace metric) If $(X, d)$ is a metric space and $Y \subseteq X$, then $Y \times Y \subseteq X \times X$, and for the restriction $d_Y = d|_{Y \times Y} : Y \times Y \to \mathbb{R}$ of $d$ to $Y \times Y$, the pair $(Y, d_Y)$ is a metric space. For points $y$, $y'$ of $Y$ we have $d_Y(y, y') = d(y, y')$. The metric $d_Y$ is called the **subspace metric** on $Y$. When a subset of $\mathbb{R}$ is called a metric space without mention of a metric, it carries the subspace metric of the standard metric.
 4. (Max metric and sum metric on a product) Let $(X_1, d_1)$ and $(X_2, d_2)$ be metric spaces. For points $p = (p_1, p_2)$ and $q = (q_1, q_2)$ of the Cartesian product $X_1 \times X_2$, put
    $$
-   d_{\max}(p, q) = \max\{d_1(p_1, q_1),\ d_2(p_2, q_2)\}, \qquad d_{\mathrm{sum}}(p, q) = d_1(p_1, q_1) + d_2(p_2, q_2).
+   \begin{aligned}
+   &d_{\max}(p, q) = {} \\
+   &\quad \max\{d_1(p_1, q_1),\ d_2(p_2, q_2)\}, \\
+   &d_{\mathrm{sum}}(p, q) = {} \\
+   &\quad d_1(p_1, q_1) + d_2(p_2, q_2).
+   \end{aligned}
    $$
    Then $(X_1 \times X_2, d_{\max})$ and $(X_1 \times X_2, d_{\mathrm{sum}})$ are metric spaces. The metric $d_{\max}$ is called the **max metric** and $d_{\mathrm{sum}}$ the **sum metric**.
 5. (Three metrics on $\mathbb{R} \times \mathbb{R}$) For points $p = (p_1, p_2)$ and $q = (q_1, q_2)$ of $\mathbb{R} \times \mathbb{R}$, applying (4) to two copies of the standard metric shows that
    $$
-   d_{\max}(p, q) = \max\{|p_1 - q_1|,\ |p_2 - q_2|\}, \qquad d_{\mathrm{sum}}(p, q) = |p_1 - q_1| + |p_2 - q_2|
+   \begin{aligned}
+   &d_{\max}(p, q) \\
+   &\quad = \max\{|p_1 - q_1|,\ |p_2 - q_2|\}, \\
+   &d_{\mathrm{sum}}(p, q) \\
+   &\quad = |p_1 - q_1| + |p_2 - q_2|
+   \end{aligned}
    $$
    are metrics on $\mathbb{R} \times \mathbb{R}$. The metric $d_{\mathrm{sum}}$ is also called the **taxicab metric**. Moreover, with
    $$
-   d_E(p, q) = \sqrt{(p_1 - q_1)^2 + (p_2 - q_2)^2},
+   \begin{aligned}
+   &d_E(p, q) \\
+   &\quad = \sqrt{(p_1 - q_1)^2 + (p_2 - q_2)^2},
+   \end{aligned}
    $$
    $(\mathbb{R} \times \mathbb{R}, d_E)$ is a metric space as well. The metric $d_E$ is called the **euclidean metric**. We always say which of the three metrics is meant.
 6. (Cauchy–Schwarz inequality for two terms) For real numbers $a_1$, $a_2$, $b_1$, $b_2$,
    $$
-   a_1 b_1 + a_2 b_2 \le |a_1 b_1 + a_2 b_2| \le \sqrt{a_1^2 + a_2^2}\,\sqrt{b_1^2 + b_2^2}.
+   \begin{aligned}
+   &a_1 b_1 + a_2 b_2 \le |a_1 b_1 + a_2 b_2| \\
+   &\quad \le \sqrt{a_1^2 + a_2^2}\,\sqrt{b_1^2 + b_2^2}.
+   \end{aligned}
    $$
 7. (Comparing the three metrics) For all points $p$, $q$ of $\mathbb{R} \times \mathbb{R}$, $d_{\max}(p, q) \le d_E(p, q) \le d_{\mathrm{sum}}(p, q) \le 2\, d_{\max}(p, q)$.
 :::
@@ -113,19 +145,31 @@ Metric spaces are as in the entry on metric spaces. The absolute value and the m
 
 최대 거리. (i) [[absolute-value]]의 (10)에 의해 $\alpha \le \max\{\alpha, \beta\}$이므로 순서 성질 (1)의 (v)에 의해 $0 \le d_{\max}(p, q)$이다. (ii) $p = q$이면 $d_1$, $d_2$의 (ii)에 의해 $\alpha = \beta = 0$이고, $\max\{\alpha, \beta\}$는 $\alpha$나 $\beta$이므로 $0$이다. 거꾸로 $d_{\max}(p, q) = 0$이면 $0 \le \alpha \le \max\{\alpha, \beta\} = 0$이므로 순서 성질 (1)의 (ii)에 의해 $\alpha = 0$이고, 같은 방식으로 $\beta = 0$이다. $d_1$, $d_2$의 (ii)에 의해 $p_1 = q_1$, $p_2 = q_2$이므로 $p = q$이다. (iii) $d_1$, $d_2$의 (iii)에 의해 두 성분의 거리가 $p$와 $q$를 바꾸어도 같으므로 최대도 같다. (iv) $d_1$의 (iv)와 [[absolute-value]]의 (10)에 의해
 $$
-d_1(p_1, r_1) \le d_1(p_1, q_1) + d_1(q_1, r_1) \le d_{\max}(p, q) + d_{\max}(q, r)
+\begin{aligned}
+d_1(p_1, r_1) &\le d_1(p_1, q_1) + d_1(q_1, r_1) \\
+&\le d_{\max}(p, q) + d_{\max}(q, r)
+\end{aligned}
 $$
 이다(뒤 부등식은 순서 성질 (2)의 (iii)). 같은 방식으로 $d_2(p_2, r_2) \le d_{\max}(p, q) + d_{\max}(q, r)$이다. [[absolute-value]]의 (10)에 의해 두 수가 모두 $c$ 이하이면 최대도 $c$ 이하이므로 $d_{\max}(p, r) \le d_{\max}(p, q) + d_{\max}(q, r)$이다.
 
 합 거리. (i) $0 \le \alpha$, $0 \le \beta$이므로 순서 성질 (2)의 (iii)에 의해 $0 = 0 + 0 \le \alpha + \beta$이다. (ii) $p = q$이면 $\alpha = \beta = 0$이므로 $d_{\mathrm{sum}}(p, q) = 0$이다. 거꾸로 $\alpha + \beta = 0$이면, $0 \le \beta$의 양변에 $\alpha$를 더해 (순서 성질 (2)의 (i)) $\alpha \le \alpha + \beta = 0$이고 $0 \le \alpha$이므로 순서 성질 (1)의 (ii)에 의해 $\alpha = 0$이다. 그러면 $\beta = 0$이다. 따라서 $p_1 = q_1$, $p_2 = q_2$이고 $p = q$이다. (iii) 최대 거리와 같다. (iv) $d_1$, $d_2$의 (iv)를 더하면 순서 성질 (2)의 (iii)에 의해
 $$
-d_1(p_1, r_1) + d_2(p_2, r_2) \le \bigl(d_1(p_1, q_1) + d_1(q_1, r_1)\bigr) + \bigl(d_2(p_2, q_2) + d_2(q_2, r_2)\bigr)
+\begin{aligned}
+&d_1(p_1, r_1) + d_2(p_2, r_2) \\
+&\quad \le \bigl(d_1(p_1, q_1) + d_1(q_1, r_1)\bigr) \\
+&\qquad + \bigl(d_2(p_2, q_2) + d_2(q_2, r_2)\bigr)
+\end{aligned}
 $$
 이고, 오른쪽을 (K1), (K2)로 바꾸어 묶으면 $d_{\mathrm{sum}}(p, q) + d_{\mathrm{sum}}(q, r)$이다.
 
 **(6).** $A = a_1^2 + a_2^2$, $B = b_1^2 + b_2^2$, $t = a_1 b_1 + a_2 b_2$라 하자. 순서 성질 (5)의 (iii)에 의해 제곱은 $0$ 이상이므로 순서 성질 (2)의 (iii)에 의해 $0 \le A$, $0 \le B$이고 $\sqrt{A}$, $\sqrt{B}$가 정해진다. (K1)–(K3), (K9), (K12)로 전개하면
 $$
-AB = a_1^2 b_1^2 + a_1^2 b_2^2 + a_2^2 b_1^2 + a_2^2 b_2^2, \qquad tt = a_1^2 b_1^2 + 2 a_1 b_1 a_2 b_2 + a_2^2 b_2^2
+\begin{aligned}
+AB &= a_1^2 b_1^2 + a_1^2 b_2^2 \\
+&\quad + a_2^2 b_1^2 + a_2^2 b_2^2, \\
+tt &= a_1^2 b_1^2 + 2 a_1 b_1 a_2 b_2 \\
+&\quad + a_2^2 b_2^2
+\end{aligned}
 $$
 이므로 $AB - tt = a_1^2 b_2^2 - 2 a_1 b_2 a_2 b_1 + a_2^2 b_1^2 = (a_1 b_2 - a_2 b_1)^2$이고, 순서 성질 (5)의 (iii)에 의해 $0 \le AB - tt$, 곧 순서 성질 (3)의 (i)에 의해 $tt \le AB$이다. $u = \sqrt{A}\sqrt{B}$라 하면 순서 성질 (4)의 (iv)에 의해 $0 \le u$이고, (K1), (K2)와 제곱근의 정의에 의해 $uu = (\sqrt{A}\sqrt{A})(\sqrt{B}\sqrt{B}) = AB$이다. [[absolute-value]]의 (5)에 의해 $|t|\,|t| = tt \le AB = uu$이고, $0 \le |t|$, $0 \le u$이므로 순서 성질 (7)의 (iii)에 의해 $|t| \le u$이다. 또 [[absolute-value]]의 (6)에 의해 $t \le |t|$이다.
 
@@ -133,7 +177,12 @@ $$
 
 (i) 제곱근의 정의에 의해 $0 \le d_E(p, q)$이다. (ii) $0 \le 0$이고 $0 \cdot 0 = 0$이므로((K9)) 제곱근의 유일성에 의해 $\sqrt{0} = 0$이다. 거꾸로 $\sqrt{s} = 0$이면 $s = \sqrt{s}\sqrt{s} = 0$이다. 따라서 $d_E(p, q) = 0$인 것은 정확히 $s = 0$일 때이다. 순서 성질 (5)의 (iv)에 의해 $s = 0$이면 $p_1 - q_1 = 0$이고 $p_2 - q_2 = 0$이며, 거꾸로 둘 다 $0$이면 $s = 0 + 0 = 0$이다. (K12)의 (v)에 의해 이것은 정확히 $p_1 = q_1$이고 $p_2 = q_2$일 때, 곧 $p = q$일 때이다. (iii) (K9), (K12)의 (iv)에 의해 $q_i - p_i = -(p_i - q_i)$이고 (K12)의 (iii)에 의해 $(-(p_i - q_i))^2 = (p_i - q_i)^2$이므로($i = 1, 2$) $d_E(q, p) = d_E(p, q)$이다. (iv) $\mathbb{R} \times \mathbb{R}$의 점 $p$, $q$, $r$에 대하여 $a_i = p_i - q_i$, $b_i = q_i - r_i$($i = 1, 2$)라 하면 $p_i - r_i = a_i + b_i$이다. $u = d_E(p, q) = \sqrt{a_1^2 + a_2^2}$, $v = d_E(q, r) = \sqrt{b_1^2 + b_2^2}$, $w = d_E(p, r)$이라 하자. (K1)–(K3)로 전개하고 (6)을 쓰면
 $$
-ww = (a_1 + b_1)^2 + (a_2 + b_2)^2 = uu + vv + 2(a_1 b_1 + a_2 b_2) \le uu + vv + 2uv = (u + v)(u + v)
+\begin{aligned}
+ww &= (a_1 + b_1)^2 + (a_2 + b_2)^2 \\
+&= uu + vv + 2(a_1 b_1 + a_2 b_2) \\
+&\le uu + vv + 2uv \\
+&= (u + v)(u + v)
+\end{aligned}
 $$
 이다. 가운데 부등식은 (6)의 $a_1 b_1 + a_2 b_2 \le uv$의 양변에 $2$를 곱하고($0 \le 2$와 순서 성질 (4)의 (iii)) $uu + vv$를 더한 것이다(순서 성질 (2)의 (i)). $0 \le w$이고 순서 성질 (2)의 (iii)에 의해 $0 \le u + v$이므로 순서 성질 (7)의 (iii)에 의해 $w \le u + v$이다.
 

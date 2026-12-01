@@ -74,7 +74,7 @@ The following hold.
 (1) $e'$이 항등원이므로 $a \ast e' = a$에 $a = e$를 넣으면 $e \ast e' = e$이다. $e$가 항등원이므로 $e \ast a = a$에 $a = e'$을 넣으면 $e \ast e' = e'$이다. 두 등식에서 $e = e \ast e' = e'$이다.
 
 (2) $b$와 $c$가 $a$의 역원이므로 $b \ast a = e$이고 $a \ast c = e$이다. 따라서
-$$b = b \ast e = b \ast (a \ast c) = (b \ast a) \ast c = e \ast c = c$$
+$$\begin{aligned} b &= b \ast e = b \ast (a \ast c) \\ &= (b \ast a) \ast c = e \ast c = c \end{aligned}$$
 이다. 첫째 등호는 $e$가 항등원이라는 것, 둘째는 $a \ast c = e$, 셋째는 결합법칙, 넷째는 $b \ast a = e$, 다섯째는 $e$가 항등원이라는 것이다.
 :::
 

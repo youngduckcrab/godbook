@@ -21,7 +21,7 @@ added: 2026-11-19
 
 :::statement
 $(G, \ast)$와 $(G', \ast')$이 [[group|군]]이고 $e$, $e'$이 각각 그 항등원이며, $\varphi : G \to G'$이 [[group-homomorphism|군 준동형]]이라 하자. 곱, 역원, 거듭제곱의 표기는 그 항목의 것이고, 부분군은 [[subgroup|부분군]]의 뜻이다. $\varphi$의 **핵**(kernel)과 **상**(image)을
-$$\operatorname{Ker} \varphi = \{g \in G : \varphi(g) = e'\}, \qquad \varphi(G) = \{\varphi(g) : g \in G\}$$
+$$\begin{gathered} \operatorname{Ker} \varphi = \{g \in G : \varphi(g) = e'\}, \\ \varphi(G) = \{\varphi(g) : g \in G\} \end{gathered}$$
 로 정한다. $\varphi(G)$와, $X \subseteq G$에 대한 $\varphi(X) = \{\varphi(x) : x \in X\}$는 [[image-and-preimage|상과 역상]]의 (1)의 상이다. 곧 $y \in \varphi(X)$인 것은 정확히 $\varphi(x) = y$인 $x \in X$가 있을 때이다.
 
 1. (핵) $e \in \operatorname{Ker} \varphi$이고, $\operatorname{Ker} \varphi$는 $G$의 부분군이다.
@@ -37,7 +37,7 @@ $$\operatorname{Ker} \varphi = \{g \in G : \varphi(g) = e'\}, \qquad \varphi(G) 
 
 :::english
 Let $(G, \ast)$ and $(G', \ast')$ be groups with identities $e$ and $e'$ respectively, and let $\varphi : G \to G'$ be a group homomorphism. Products, inverses and powers are written as in the entry on group homomorphisms, and subgroups are meant in the sense of the entry on subgroups. The **kernel** and the **image** of $\varphi$ are
-$$\operatorname{Ker} \varphi = \{g \in G : \varphi(g) = e'\}, \qquad \varphi(G) = \{\varphi(g) : g \in G\}.$$
+$$\begin{gathered} \operatorname{Ker} \varphi = \{g \in G : \varphi(g) = e'\}, \\ \varphi(G) = \{\varphi(g) : g \in G\}. \end{gathered}$$
 $\varphi(G)$, and $\varphi(X) = \{\varphi(x) : x \in X\}$ for $X \subseteq G$, are images in the sense of item (1) of the entry on images and preimages; that is, $y \in \varphi(X)$ exactly when $\varphi(x) = y$ for some $x \in X$.
 
 1. (Kernel) $e \in \operatorname{Ker} \varphi$, and $\operatorname{Ker} \varphi$ is a subgroup of $G$.
@@ -77,7 +77,7 @@ $\varphi(G)$, and $\varphi(X) = \{\varphi(x) : x \in X\}$ for $X \subseteq G$, a
 아래에서 "준동형의 ($k$)"는 [[group-homomorphism|군 준동형]]의 ($k$), "기본 성질의 ($k$)"는 [[group-basic-properties|군의 기본 성질]]의 ($k$), "판정법의 (2)"는 [[subgroup-criteria|부분군 판정법]]의 (2)이다. 판정법의 (2)는 "정확히 ~일 때"이므로, 부분군 $H$와 $a, b \in H$에 대하여 $ab^{-1} \in H$라는 방향으로도 쓴다. [[image-and-preimage|상과 역상]]의 (1)에 의해 $\varphi(X) \subseteq G'$이고, $\operatorname{Ker} \varphi$와 (5)의 집합은 정의에 의해 $G$의 부분집합이다.
 
 **(1)** 준동형의 (1)에 의해 $\varphi(e) = e'$이므로 $e \in \operatorname{Ker} \varphi$이고 $\operatorname{Ker} \varphi \ne \emptyset$이다. $a, b \in \operatorname{Ker} \varphi$이면 준동형의 정의와 (2), 기본 성질의 (4)($e'^{-1} = e'$)에 의해
-$$\varphi(ab^{-1}) = \varphi(a)\varphi(b^{-1}) = \varphi(a)\varphi(b)^{-1} = e'e'^{-1} = e'e' = e'$$
+$$\begin{aligned} \varphi(ab^{-1}) &= \varphi(a)\varphi(b^{-1}) \\ &= \varphi(a)\varphi(b)^{-1} \\ &= e'e'^{-1} = e'e' = e' \end{aligned}$$
 이므로 $ab^{-1} \in \operatorname{Ker} \varphi$이다. 판정법의 (2)에 의해 $\operatorname{Ker} \varphi$는 $G$의 부분군이다.
 
 **(2)** 준동형의 정의와 (2)에 의해 $\varphi(a^{-1}b) = \varphi(a)^{-1}\varphi(b)$이고 $\varphi(ab^{-1}) = \varphi(a)\varphi(b)^{-1}$이다.
@@ -88,13 +88,13 @@ $$\varphi(ab^{-1}) = \varphi(a)\varphi(b^{-1}) = \varphi(a)\varphi(b)^{-1} = e'e
 **(3)** $\varphi$가 단사라 하자. $g \in \operatorname{Ker} \varphi$이면 $\varphi(g) = e' = \varphi(e)$이므로 [[injective-surjective-bijective|단사의 동치 꼴]]에 의해 $g = e$이다. (1)에 의해 $e \in \operatorname{Ker} \varphi$이므로 $\operatorname{Ker} \varphi = \{e\}$이다. 거꾸로 $\operatorname{Ker} \varphi = \{e\}$라 하자. $a, b \in G$이고 $\varphi(a) = \varphi(b)$이면 (2)에 의해 $a^{-1}b \in \{e\}$, 곧 $a^{-1}b = e$이다. 기본 성질의 (3)과 (5)에 의해 $b = (a^{-1})^{-1} = a$이다. 단사의 동치 꼴에 의해 $\varphi$는 단사이다.
 
 **(4)** [[subgroup|부분군]]의 (1)에 의해 $e \in H$이므로 $\varphi(e) \in \varphi(H)$이고 $\varphi(H) \ne \emptyset$이다. $x, y \in \varphi(H)$이면 $\varphi(a) = x$, $\varphi(b) = y$인 $a, b \in H$가 있다. 판정법의 (2)에 의해 $ab^{-1} \in H$이고, 준동형의 정의와 (2)에 의해
-$$xy^{-1} = \varphi(a)\varphi(b)^{-1} = \varphi(a)\varphi(b^{-1}) = \varphi(ab^{-1}) \in \varphi(H)$$
+$$\begin{aligned} xy^{-1} &= \varphi(a)\varphi(b)^{-1} = \varphi(a)\varphi(b^{-1}) \\ &= \varphi(ab^{-1}) \in \varphi(H) \end{aligned}$$
 이다. 판정법의 (2)에 의해 $\varphi(H)$는 $G'$의 부분군이다. [[subgroup|부분군]]의 (4)에 의해 $G$는 $G$의 부분군이므로 $\varphi(G)$도 $G'$의 부분군이다. 전사: $\varphi(G) \subseteq G'$은 늘 성립한다. [[injective-surjective-bijective|전사]]의 정의에 의해 $\varphi : G \to G'$이 전사인 것은 정확히 모든 $y \in G'$에 대하여 $\varphi(g) = y$인 $g \in G$가 있을 때, 곧 정확히 $G' \subseteq \varphi(G)$일 때이다. 따라서 정확히 $\varphi(G) = G'$일 때이다.
 
 **(5)** 이 집합을 $L$이라 하자. [[subgroup|부분군]]의 (1)을 $G'$의 부분군 $H'$에 쓰면 $e' \in H'$이다. $g \in \operatorname{Ker} \varphi$이면 $\varphi(g) = e' \in H'$이므로 $g \in L$이다. 곧 $\operatorname{Ker} \varphi \subseteq L$이고, (1)에 의해 $e \in L$이므로 $L \ne \emptyset$이다. $a, b \in L$이면 $\varphi(a), \varphi(b) \in H'$이므로 판정법의 (2)에 의해 $\varphi(ab^{-1}) = \varphi(a)\varphi(b)^{-1} \in H'$이고, $ab^{-1} \in L$이다. 판정법의 (2)에 의해 $L$은 $G$의 부분군이다.
 
 **(6)** [[group|군]]의 표기의 약속에 의해 $gkg^{-1} = (gk)g^{-1}$이다. 준동형의 정의와 (2), $\varphi(k) = e'$에 의해
-$$\varphi\bigl((gk)g^{-1}\bigr) = \varphi(gk)\varphi(g^{-1}) = \bigl(\varphi(g)\varphi(k)\bigr)\varphi(g)^{-1} = \bigl(\varphi(g)e'\bigr)\varphi(g)^{-1} = \varphi(g)\varphi(g)^{-1} = e'$$
+$$\begin{aligned} \varphi\bigl((gk)g^{-1}\bigr) &= \varphi(gk)\varphi(g^{-1}) \\ &= \bigl(\varphi(g)\varphi(k)\bigr)\varphi(g)^{-1} \\ &= \bigl(\varphi(g)e'\bigr)\varphi(g)^{-1} \\ &= \varphi(g)\varphi(g)^{-1} = e' \end{aligned}$$
 이다. 따라서 $gkg^{-1} \in \operatorname{Ker} \varphi$이다.
 
 **(7)** 아벨군: (4)에 의해 $\varphi(G)$는 $G'$의 부분군이고, [[subgroup|부분군]]의 (3)에 의해 군 $\varphi(G)$의 곱은 $G'$의 곱이다. $x, y \in \varphi(G)$이면 $\varphi(a) = x$, $\varphi(b) = y$인 $a, b \in G$가 있고, $G$가 아벨군이므로 $xy = \varphi(a)\varphi(b) = \varphi(ab) = \varphi(ba) = \varphi(b)\varphi(a) = yx$이다. 따라서 군 $\varphi(G)$는 아벨군이다.

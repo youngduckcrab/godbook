@@ -28,7 +28,7 @@ added: 2026-11-30
    - (iii) $W = (\sqrt{2})^{-1} \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$은 유니터리 행렬이고
      $$
      \begin{aligned}
-     Q_1 = W \operatorname{diag}\bigl(&5^{-1}(3 + 4i), \\
+     Q_1 = {}&W \operatorname{diag}\bigl(5^{-1}(3 + 4i), \\
      &5^{-1}(3 - 4i)\bigr)\, W^*
      \end{aligned}
      $$
@@ -49,7 +49,7 @@ The conjugate transpose $A^*$ is that of the conjugate transpose entry; Hermitia
    - (iii) $W = (\sqrt{2})^{-1} \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$ is a unitary matrix and
      $$
      \begin{aligned}
-     Q_1 = W \operatorname{diag}\bigl(&5^{-1}(3 + 4i), \\
+     Q_1 = {}&W \operatorname{diag}\bigl(5^{-1}(3 + 4i), \\
      &5^{-1}(3 - 4i)\bigr)\, W^*.
      \end{aligned}
      $$

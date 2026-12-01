@@ -23,7 +23,11 @@ added: 2026-11-17
 
 **연속.** $f$가 $c$에서 **연속**(continuous at $c$)이라는 것은 정확히, 모든 양의 실수 $\varepsilon$에 대하여 양의 실수 $\delta$가 있어, $x \in S$이고 $|x - c| < \delta$인 모든 $x$에서 $|f(x) - f(c)| < \varepsilon$일 때이다. [[quantifiers|한정 기호]]로 쓰면
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \exists \delta \in \mathbb{R},\ \bigl(\delta > 0 \land \forall x \in S,\ (|x - c| < \delta \Rightarrow |f(x) - f(c)| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \exists \delta \in \mathbb{R},\ \\
+&\quad \bigl(\delta > 0 \land \forall x \in S,\ (|x - c| < \delta \\
+&\qquad \Rightarrow |f(x) - f(c)| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 가 참일 때이다. $\delta$는 $\varepsilon$과 $c$마다 따로 골라도 된다. $f$가 $c$에서 **불연속**(discontinuous at $c$)이라는 것은 정확히 $f$가 $c$에서 연속이 아닐 때이다. $A \subseteq S$일 때 $f$가 **$A$에서 연속**인 것은 정확히 $A$의 모든 원소에서 $f$가 연속일 때이고, $f$가 $S$에서 연속일 때 $f$를 **연속함수**(continuous function)라 한다. 연속은 정의역의 점에서만 말한다.
 
@@ -31,7 +35,12 @@ $$
 
 1. (연속이 아니라는 것) $f$가 $c$에서 불연속인 것은 정확히
    $$
-   \exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \forall \delta \in \mathbb{R},\ \bigl(\delta > 0 \Rightarrow \exists x \in S,\ (|x - c| < \delta \land |f(x) - f(c)| \ge \varepsilon)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \forall \delta \in \mathbb{R},\ \\
+   &\quad \bigl(\delta > 0 \Rightarrow \exists x \in S,\ \\
+   &\quad (|x - c| < \delta \\
+   &\qquad \land |f(x) - f(c)| \ge \varepsilon)\bigr)\Bigr)
+   \end{aligned}
    $$
    가 참일 때이다.
 2. (집적점이 아닌 점) $c$가 $S$의 집적점이 아니면 $f$는 $c$에서 연속이다.
@@ -48,7 +57,11 @@ Real-valued functions, constant functions, the identity function and restriction
 
 **Continuity.** $f$ is **continuous at** $c$ exactly when for every positive real number $\varepsilon$ there is a positive real number $\delta$ such that $|f(x) - f(c)| < \varepsilon$ for every $x$ with $x \in S$ and $|x - c| < \delta$. In terms of quantifiers, exactly when
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \exists \delta \in \mathbb{R},\ \bigl(\delta > 0 \land \forall x \in S,\ (|x - c| < \delta \Rightarrow |f(x) - f(c)| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \exists \delta \in \mathbb{R},\ \\
+&\quad \bigl(\delta > 0 \land \forall x \in S,\ (|x - c| < \delta \\
+&\qquad \Rightarrow |f(x) - f(c)| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 is true. $\delta$ may be chosen separately for each $\varepsilon$ and each $c$. $f$ is **discontinuous at** $c$ exactly when $f$ is not continuous at $c$. For $A \subseteq S$, $f$ is **continuous on** $A$ exactly when $f$ is continuous at every element of $A$, and when $f$ is continuous on $S$ we call $f$ a **continuous function**. Continuity is spoken of only at points of the domain.
 
@@ -56,7 +69,12 @@ The following hold. In (7) and (8), "every $x \in S$ with $|x - c| < \delta$" in
 
 1. (Not being continuous) $f$ is discontinuous at $c$ exactly when
    $$
-   \exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \forall \delta \in \mathbb{R},\ \bigl(\delta > 0 \Rightarrow \exists x \in S,\ (|x - c| < \delta \land |f(x) - f(c)| \ge \varepsilon)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \forall \delta \in \mathbb{R},\ \\
+   &\quad \bigl(\delta > 0 \Rightarrow \exists x \in S,\ \\
+   &\quad (|x - c| < \delta \\
+   &\qquad \land |f(x) - f(c)| \ge \varepsilon)\bigr)\Bigr)
+   \end{aligned}
    $$
    is true.
 2. (Points that are not cluster points) If $c$ is not a cluster point of $S$, then $f$ is continuous at $c$.

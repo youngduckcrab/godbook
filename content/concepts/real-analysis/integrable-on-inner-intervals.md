@@ -87,14 +87,16 @@ $c$, $d$를 $a < c < d < b$인 실수라 하자. 덧셈 보조정리 (4)를 $a <
 $$
 \begin{aligned}
 &\overline{\int_a^b} f - \underline{\int_a^b} f \\
-&\quad = \left(\overline{\int_a^c} f - \underline{\int_a^c} f\right) + \left(\overline{\int_c^b} f - \underline{\int_c^b} f\right)
+&\quad = \left(\overline{\int_a^c} f - \underline{\int_a^c} f\right) \\
+&\qquad + \left(\overline{\int_c^b} f - \underline{\int_c^b} f\right)
 \end{aligned}
 $$
 이다. 덧셈 보조정리 (5)를 $D = [a, b]$, $h = f$와 $c < d < b$에 쓰면($[c, b] \subseteq [a, b]$이고 $f$는 $[c, b]$ 위에서 유계이다), 그 (4)에 의해
 $$
 \begin{aligned}
 &\overline{\int_c^b} f - \underline{\int_c^b} f \\
-&\quad = \left(\overline{\int_c^d} f - \underline{\int_c^d} f\right) + \left(\overline{\int_d^b} f - \underline{\int_d^b} f\right)
+&\quad = \left(\overline{\int_c^d} f - \underline{\int_c^d} f\right) \\
+&\qquad + \left(\overline{\int_d^b} f - \underline{\int_d^b} f\right)
 \end{aligned}
 $$
 이다. 가정에 의해 $f$는 $[c, d]$에서 적분가능하므로 [[riemann-integral]]의 (4)에 의해 $\underline{\int_c^d} f = \overline{\int_c^d} f$이고, 가운데 괄호는 $0$이다. $[a, c]$ 위에서는 [[lower-and-upper-integrals]]의 (3)을 $f|_{[a, c]}$와 $m = -B$, $M = B$에 쓰면(그 항목의 (8)의 약속에 의해 위의 하적분과 상적분은 $f|_{[a, c]}$의 것이다) $-B(c - a) \le \underline{\int_a^c} f$이고 $\overline{\int_a^c} f \le B(c - a)$이므로, (2)의 (iii)과 (3)의 (iii)에 의해

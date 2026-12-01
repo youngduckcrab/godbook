@@ -61,11 +61,21 @@ We do not claim anything here about how many solutions there are.
 정수의 합·차·곱은 정수라는 기본 성질([[even-and-odd]]에서 증명 없이 받아들임)과 정수의 계산 법칙([[well-ordering-principle]]의 진술에서 증명 없이 받아들임)을 쓴다. $g = \gcd(a, n)$으로 쓴다. [[greatest-common-divisor|최대공약수]]의 정의에 의해 $g$는 $a$와 $n$의 공약수이므로 $a = ga_1$, $n = gn_1$인 정수 $a_1$, $n_1$이 있다.
 
 **(1)** $ax \equiv b \pmod n$인 정수 $x$가 있다고 하자. 합동의 정의에 의해 $ax - b = nk$인 정수 $k$가 있다. 그러면
-$$b = ax - nk = ga_1 x - gn_1 k = g(a_1 x - n_1 k)$$
+$$
+\begin{aligned}
+b &= ax - nk = ga_1 x - gn_1 k \\
+&= g(a_1 x - n_1 k)
+\end{aligned}
+$$
 이고 $a_1 x - n_1 k$는 정수이므로 $g \mid b$이다.
 
 **(2)** $g \mid b$라 하자. 그러면 $b = gc$인 정수 $c$가 있다. $a$, $n$은 둘 다 $0$은 아니므로 [[bezout-identity|베주 항등식]]에 의해 $ax_0 + ny_0 = g$인 정수 $x_0$, $y_0$가 있다. $x = x_0 c$로 두면 $x$는 정수이고
-$$ax - b = a x_0 c - gc = c(ax_0 - g) = c(-ny_0) = n(-cy_0)$$
+$$
+\begin{aligned}
+ax - b &= a x_0 c - gc = c(ax_0 - g) \\
+&= c(-ny_0) = n(-cy_0)
+\end{aligned}
+$$
 이다. 셋째 등호는 $ax_0 - g = -ny_0$이기 때문이다. $-cy_0$는 정수이므로 $n \mid (ax - b)$이고 $ax \equiv b \pmod n$이다. $\blacksquare$
 :::
 

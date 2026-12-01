@@ -44,13 +44,20 @@ $$
 1. (값과 하한·상한) $1 \le i \le n$이면 $m_i \le M_i$이고, $x$가 $i$번째 작은 구간의 점이면, 곧 $x_{i-1} \le x \le x_i$이면 $m_i \le f(x) \le M_i$이다. 실수 $c$가 $[x_{i-1}, x_i]$의 모든 $x$에서 $c \le f(x)$를 만족하면 $c \le m_i$이고, 실수 $C$가 $[x_{i-1}, x_i]$의 모든 $x$에서 $f(x) \le C$를 만족하면 $M_i \le C$이다. 실수 $m$, $M$이 $[a, b]$의 모든 $x$에서 $m \le f(x) \le M$을 만족하면 $1 \le i \le n$인 모든 $i$에서 $m \le m_i \le M_i \le M$이다. 특히 $m = \inf f([a, b])$, $M = \sup f([a, b])$로 둘 수 있다.
 2. (다르부 합의 범위) $m$, $M$이 (1)과 같으면
    $$
-   m(b - a) \le L(P, f) \le U(P, f) \le M(b - a)
+   \begin{aligned}
+   m(b - a) &\le L(P, f) \le U(P, f) \\
+   &\le M(b - a)
+   \end{aligned}
    $$
    이다.
 3. (상합과 하합의 차) $U(P, f) - L(P, f) = \sum_{i=1}^{n} (M_i - m_i)\Delta x_i$이고, 이 값은 $0$ 이상이다.
 4. (작은 구간을 줄이면) $c < d$, $c' < d'$이고 $[c', d'] \subseteq [c, d] \subseteq [a, b]$이면
    $$
-   \inf f([c, d]) \le \inf f([c', d']) \le \sup f([c', d']) \le \sup f([c, d])
+   \begin{aligned}
+   \inf f([c, d]) &\le \inf f([c', d']) \\
+   &\le \sup f([c', d']) \\
+   &\le \sup f([c, d])
+   \end{aligned}
    $$
    이다.
 5. (상수함수와 가장 간단한 분할) $f$가 값이 $k$인 상수함수이면 모든 $i$에서 $m_i = M_i = k$이고 $L(P, f) = U(P, f) = k(b - a)$이다. 분할이 $\{a, b\}$이면 $L(\{a, b\}, f) = \inf f([a, b]) \cdot (b - a)$이고 $U(\{a, b\}, f) = \sup f([a, b]) \cdot (b - a)$이다.
@@ -58,10 +65,12 @@ $$
 7. (이어 붙인 분할의 다르부 합) $a < b < c$인 실수 $c$와 유계인 $f : [a, c] \to \mathbb{R}$를 생각하고, 제한 $f_1 = f|_{[a, b]}$, $f_2 = f|_{[b, c]}$를 두자(둘 다 유계이다).
    - (i) $P_1$이 $[a, b]$의 분할, $P_2$가 $[b, c]$의 분할이면
      $$
-     \begin{gathered}
-     L(P_1 \cup P_2, f) = L(P_1, f_1) + L(P_2, f_2), \\
-     U(P_1 \cup P_2, f) = U(P_1, f_1) + U(P_2, f_2)
-     \end{gathered}
+     \begin{aligned}
+     &L(P_1 \cup P_2, f) \\
+     &\quad = L(P_1, f_1) + L(P_2, f_2), \\
+     &U(P_1 \cup P_2, f) \\
+     &\quad = U(P_1, f_1) + U(P_2, f_2)
+     \end{aligned}
      $$
      이다.
    - (ii) $P$가 $b$를 원소로 갖는 $[a, c]$의 분할이면 $L(P, f) = L(P \cap [a, b], f_1) + L(P \cap [b, c], f_2)$이고, $U$에 대해서도 같다.
@@ -94,22 +103,31 @@ The following hold. In (1)–(5), $f : [a, b] \to \mathbb{R}$ is bounded and $P$
 1. (Values and the infimum and supremum) If $1 \le i \le n$, then $m_i \le M_i$, and if $x$ is a point of the $i$-th subinterval, that is, $x_{i-1} \le x \le x_i$, then $m_i \le f(x) \le M_i$. If a real number $c$ satisfies $c \le f(x)$ for all $x$ in $[x_{i-1}, x_i]$, then $c \le m_i$; if a real number $C$ satisfies $f(x) \le C$ for all $x$ in $[x_{i-1}, x_i]$, then $M_i \le C$. If real numbers $m$, $M$ satisfy $m \le f(x) \le M$ for all $x$ in $[a, b]$, then $m \le m_i \le M_i \le M$ for all $i$ with $1 \le i \le n$. In particular one may take $m = \inf f([a, b])$ and $M = \sup f([a, b])$.
 2. (Range of the Darboux sums) If $m$, $M$ are as in (1), then
    $$
-   m(b - a) \le L(P, f) \le U(P, f) \le M(b - a) .
+   \begin{aligned}
+   m(b - a) &\le L(P, f) \le U(P, f) \\
+   &\le M(b - a) .
+   \end{aligned}
    $$
 3. (Difference of upper and lower sums) $U(P, f) - L(P, f) = \sum_{i=1}^{n} (M_i - m_i)\Delta x_i$, and this value is at least $0$.
 4. (Shrinking a subinterval) If $c < d$, $c' < d'$, and $[c', d'] \subseteq [c, d] \subseteq [a, b]$, then
    $$
-   \inf f([c, d]) \le \inf f([c', d']) \le \sup f([c', d']) \le \sup f([c, d]) .
+   \begin{aligned}
+   \inf f([c, d]) &\le \inf f([c', d']) \\
+   &\le \sup f([c', d']) \\
+   &\le \sup f([c, d]) .
+   \end{aligned}
    $$
 5. (Constant functions and the simplest partition) If $f$ is the constant function with value $k$, then $m_i = M_i = k$ for all $i$ and $L(P, f) = U(P, f) = k(b - a)$. For the partition $\{a, b\}$, $L(\{a, b\}, f) = \inf f([a, b]) \cdot (b - a)$ and $U(\{a, b\}, f) = \sup f([a, b]) \cdot (b - a)$.
 6. (Unbounded functions) If $f$ is not bounded, Darboux sums are not defined. In that case some subinterval may have no supremum or no infimum (counterexample below).
 7. (Darboux sums of a joined partition) Consider a real number $c$ with $a < b < c$ and a bounded $f : [a, c] \to \mathbb{R}$, and put $f_1 = f|_{[a, b]}$ and $f_2 = f|_{[b, c]}$ (both are bounded).
    - (i) If $P_1$ is a partition of $[a, b]$ and $P_2$ a partition of $[b, c]$, then
      $$
-     \begin{gathered}
-     L(P_1 \cup P_2, f) = L(P_1, f_1) + L(P_2, f_2), \\
-     U(P_1 \cup P_2, f) = U(P_1, f_1) + U(P_2, f_2) .
-     \end{gathered}
+     \begin{aligned}
+     &L(P_1 \cup P_2, f) \\
+     &\quad = L(P_1, f_1) + L(P_2, f_2), \\
+     &U(P_1 \cup P_2, f) \\
+     &\quad = U(P_1, f_1) + U(P_2, f_2) .
+     \end{aligned}
      $$
    - (ii) If $P$ is a partition of $[a, c]$ containing $b$, then $L(P, f) = L(P \cap [a, b], f_1) + L(P \cap [b, c], f_2)$, and the same holds for $U$.
 8. (A larger domain) When $[a, b] \subseteq S \subseteq \mathbb{R}$ and the restriction $h|_{[a, b]}$ of $h : S \to \mathbb{R}$ is bounded (we then say "$h$ is bounded on $[a, b]$"), we agree that for a partition $P$ of $[a, b]$, $L(P, h)$ and $U(P, h)$ mean $L(P, h|_{[a, b]})$ and $U(P, h|_{[a, b]})$. If $c < d$ and $[c, d] \subseteq [a, b]$, then $h|_{[a, b]}([c, d]) = h([c, d])$, so $m_i = \inf h([x_{i-1}, x_i])$ and $M_i = \sup h([x_{i-1}, x_i])$ are the same numbers whether computed with $h$ or with $h|_{[a, b]}$. In particular, for $f_1$, $f_2$ in (7), applying this convention to $[a, b]$ and to $[b, c]$ respectively, $L(P_1, f_1) = L(P_1, f)$ and $L(P_2, f_2) = L(P_2, f)$, and likewise for $U$.
@@ -146,7 +164,10 @@ The following hold. In (1)–(5), $f : [a, b] \to \mathbb{R}$ is bounded and $P$
 
 **2의 증명.** 분할 (2)에 의해 $\Delta x_i > 0$이므로 (1)과 [[order-properties-of-reals]]의 (4)의 (iii)에 의해 $1 \le i \le n$에서 $m \Delta x_i \le m_i \Delta x_i \le M_i \Delta x_i \le M \Delta x_i$이다. 선형 (3)에 의해
 $$
-\sum_{i=1}^{n} m \Delta x_i \le L(P, f) \le U(P, f) \le \sum_{i=1}^{n} M \Delta x_i
+\begin{aligned}
+\sum_{i=1}^{n} m \Delta x_i &\le L(P, f) \le U(P, f) \\
+&\le \sum_{i=1}^{n} M \Delta x_i
+\end{aligned}
 $$
 이다. 선형 (1)과 분할 (7)에 의해 $\sum_{i=1}^{n} m \Delta x_i = m \sum_{i=1}^{n} \Delta x_i = m(b - a)$이고, 같은 방식으로 $\sum_{i=1}^{n} M \Delta x_i = M(b - a)$이다.
 
@@ -166,7 +187,8 @@ $$
 $$
 \begin{aligned}
 t_i &= \inf f([x_{i-1}, x_i]) \cdot (x_i - x_{i-1}) \\
-&= \inf f_1([x_{i-1}, x_i]) \cdot (x_i - x_{i-1}) = p_i
+&= \inf f_1([x_{i-1}, x_i]) \cdot (x_i - x_{i-1}) \\
+&= p_i
 \end{aligned}
 $$
 이고, 같은 방식으로 $1 \le j \le l$에서 $t_{k+j} = q_j$이다. [[splitting-and-shifting-finite-sums]]의 (3)에 의해 $\sum_{i=1}^{k+l} t_i = \sum_{i=1}^{k} p_i + \sum_{j=1}^{l} q_j$, 곧 $L(P_1 \cup P_2, f) = L(P_1, f_1) + L(P_2, f_2)$이다. 하한을 상한으로 바꾸어 같은 논법을 쓰면 $U$에 대한 식을 얻는다.

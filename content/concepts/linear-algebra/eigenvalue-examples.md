@@ -73,7 +73,7 @@ $J$에 고유벡터가 없다는 것은 계산하면 $x_1 x_1 + x_2 x_2 = 0$이�
 (나) 실수 $c$에 대하여 $S(cI_n)S^{-1} = cI_n$이다. [[matrix-product-properties|행렬 곱의 성질]]의 (3), (4)와 [[invertible-matrix|가역행렬과 역행렬]]의 (1)에 의해 $S(cI_n)S^{-1} = c\bigl((SI_n)S^{-1}\bigr) = c(SS^{-1}) = cI_n$이기 때문이다.
 
 **(1)의 증명.** $x = (x_1, x_2) \in \mathbb{R}^2$이면 [[matrix-vector-product|행렬과 벡터의 곱]]의 정의에 의해 $Jx = x_1(0, 1) + x_2(-1, 0) = (-x_2, x_1)$이다. 실수 $\lambda$에 대하여 $Jx = \lambda x$라 하자. 두 값을 비교하면 $-x_2 = \lambda x_1$이고 $x_1 = \lambda x_2$이다. 첫 식과 (K9)의 $-(-a) = a$에 의해 $x_2 = -(\lambda x_1)$이다. 그러면 (K1), (K2)와 (K12)(ii)에 의해
-$$x_1 x_1 = (\lambda x_2)x_1 = \lambda(x_1 x_2), \qquad x_2 x_2 = x_2\bigl(-(\lambda x_1)\bigr) = -\bigl(x_2(\lambda x_1)\bigr) = -\bigl(\lambda(x_1 x_2)\bigr)$$
+$$\begin{aligned} x_1 x_1 &= (\lambda x_2)x_1 = \lambda(x_1 x_2), \\ x_2 x_2 &= x_2\bigl(-(\lambda x_1)\bigr) = -\bigl(x_2(\lambda x_1)\bigr) \\ &= -\bigl(\lambda(x_1 x_2)\bigr) \end{aligned}$$
 이므로 $x_1 x_1 + x_2 x_2 = \lambda(x_1 x_2) + \bigl(-(\lambda(x_1 x_2))\bigr) = 0$이다((K8)(ii)). (Y1)에 의해 $x_1 = 0$이고 $x_2 = 0$, 곧 $x = 0$이다. 따라서 어떤 실수 $\lambda$에 대해서도 $Jx = \lambda x$이고 $x \ne 0$인 $x$는 없으며, 고윳값의 정의에 의해 $J$에는 고윳값이 없다. $J$가 대각화 가능이라면 (가)에 의해 $d_{1,1}$이 $J$의 고윳값이어야 하므로, $J$는 대각화 가능이 아니다.
 
 **(2)의 증명.** $N$은 $(2, 1)$ 성분이 $0$이므로 위삼각행렬이고 대각성분은 $1$, $1$이다. [[eigenvalues-of-triangular-matrix|삼각행렬의 고윳값]]의 (2)에 의해 실수 $c$가 $N$의 고윳값인 것은 정확히 $c = 1$일 때이다. [[matrix|행렬]]의 (1), (6)에 의해 $N - I_2 = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$이고, $x \in \mathbb{R}^2$이면 $(N - I_2)x = x_1(0, 0) + x_2(1, 0) = (x_2, 0)$이다. 고윳값과 고유벡터의 (1), (4)에 의해 고유공간은 $\{x : (N - I_2)x = 0\} = \{x : x_2 = 0\}$이고, 이것은 $\{(t, 0) : t \in \mathbb{R}\}$이다. $(t, 0) = te_1$이므로 [[linear-combination-and-span|생성]]의 (N4)에 의해 이 집합은 $\operatorname{span}(e_1)$이다.

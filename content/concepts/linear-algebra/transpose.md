@@ -70,9 +70,22 @@ The following hold. $A$, $B$ are $m \times n$ matrices and $\alpha$ is a real nu
 **(3)의 증명.** $I_n^T$와 $I_n$은 모두 $n \times n$ 행렬이다. $k$, $j \in \{1, \dots, n\}$에서 정의에 의해 $(I_n^T)_{k,j} = (I_n)_{j,k}$이다. [[matrix|행렬]]의 (6)에 의해 이것은 $j = k$이면 $1$이고 $j \ne k$이면 $0$이다. 같은 (6)에 의해 $(I_n)_{k,j}$도 $k = j$이면 $1$이고 $k \ne j$이면 $0$이다. $j = k$와 $k = j$는 같은 조건이므로 모든 성분이 같고, 따라서 $I_n^T = I_n$이다.
 
 **(4)의 증명.** $AC$는 $m \times r$ 행렬이므로 $(AC)^T$는 $r \times m$ 행렬이다. $C^T$는 $r \times n$, $A^T$는 $n \times m$ 행렬이므로 곱 $C^T A^T$가 정의되고 $r \times m$ 행렬이다. $k \in \{1, \dots, r\}$, $j \in \{1, \dots, m\}$을 잡는다. 정의와 [[matrix-product|행렬의 곱]]의 (2)에 의해
-$$((AC)^T)_{k,j} = (AC)_{j,k} = a_{j,1} c_{1,k} + \cdots + a_{j,n} c_{n,k}$$
+$$
+\begin{aligned}
+&((AC)^T)_{k,j} \\
+&\quad = (AC)_{j,k} \\
+&\quad = a_{j,1} c_{1,k} + \cdots + a_{j,n} c_{n,k}
+\end{aligned}
+$$
 이고, 오른쪽은 $l$번째 항이 $a_{j,l} c_{l,k}$인 길이 $n$인 실수의 열의 합이다. 한편 행렬의 곱의 (2)를 $C^T$와 $A^T$에 쓰고 전치의 정의로 성분을 바꾸면
-$$(C^T A^T)_{k,j} = (C^T)_{k,1} (A^T)_{1,j} + \cdots + (C^T)_{k,n} (A^T)_{n,j} = c_{1,k} a_{j,1} + \cdots + c_{n,k} a_{j,n}$$
+$$
+\begin{aligned}
+&(C^T A^T)_{k,j} \\
+&\quad = (C^T)_{k,1} (A^T)_{1,j} + \cdots \\
+&\quad \quad + (C^T)_{k,n} (A^T)_{n,j} \\
+&\quad = c_{1,k} a_{j,1} + \cdots + c_{n,k} a_{j,n}
+\end{aligned}
+$$
 이고, 오른쪽은 $l$번째 항이 $c_{l,k} a_{j,l}$인 실수의 열의 합이다. (K1)에 의해 모든 $l$에서 $a_{j,l} c_{l,k} = c_{l,k} a_{j,l}$이므로 두 실수의 열은 모든 자리의 항이 같고, [[finite-sum-of-vectors|벡터의 유한 합]]의 진술에 의해 같은 열이며 같은 열의 합은 같다. 따라서 모든 $(k, j)$에서 두 성분이 같고 $(AC)^T = C^T A^T$이다. $\blacksquare$
 :::
 
@@ -80,7 +93,10 @@ $$(C^T A^T)_{k,j} = (C^T)_{k,1} (A^T)_{1,j} + \cdots + (C^T)_{k,n} (A^T)_{n,j} =
 
 :::example[3 × 2 행렬의 전치]
 $$
-A = \begin{pmatrix} 1 & -2 \\ 0 & 3 \\ 4 & 5 \end{pmatrix}, \qquad A^T = \begin{pmatrix} 1 & 0 & 4 \\ -2 & 3 & 5 \end{pmatrix}
+\begin{gathered}
+A = \begin{pmatrix} 1 & -2 \\ 0 & 3 \\ 4 & 5 \end{pmatrix}, \\
+A^T = \begin{pmatrix} 1 & 0 & 4 \\ -2 & 3 & 5 \end{pmatrix}
+\end{gathered}
 $$
 
 입니다. $A$는 $3 \times 2$, $A^T$는 $2 \times 3$이고, 예를 들어 $(A^T)_{2,3} = a_{3,2} = 5$입니다. $A^T$의 첫째 열 $(1, -2)$는 $A$의 첫째 행이고, $A^T$의 둘째 행 $(-2, 3, 5)$는 $A$의 둘째 열 $\mathbf{a}_2$입니다.

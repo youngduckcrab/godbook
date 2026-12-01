@@ -23,7 +23,12 @@ added: 2026-11-17
 
 **코시 수열.** $(x_n)$이 **코시 수열**(Cauchy sequence)인 것은 정확히, 모든 양의 실수 $\varepsilon$에 대하여 자연수 $M$이 있어 $n \ge M$이고 $k \ge M$인 모든 자연수 $n$, $k$에서 $|x_n - x_k| < \varepsilon$일 때이다. [[quantifiers|한정 기호]]로 쓰면, $(x_n)$이 코시 수열인 것은 정확히
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \bigl(\exists M \in \mathbb{N},\ \forall n \in \mathbb{N},\ \forall k \in \mathbb{N},\ ((n \ge M \land k \ge M) \Rightarrow |x_n - x_k| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \\
+&\quad \bigl(\exists M \in \mathbb{N},\ \forall n \in \mathbb{N},\ \forall k \in \mathbb{N},\ \\
+&\quad ((n \ge M \land k \ge M) \\
+&\qquad \Rightarrow |x_n - x_k| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 가 참일 때이다. 수열의 극한과 달리 이 정의에는 극한이 될 수가 나오지 않고, 항들끼리의 거리만 나온다.
 
@@ -31,7 +36,12 @@ $$
 
 1. (코시 수열이 아니라는 것) $(x_n)$이 코시 수열이 아닌 것은 정확히
    $$
-   \exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \bigl(\forall M \in \mathbb{N},\ \exists n \in \mathbb{N},\ \exists k \in \mathbb{N},\ (n \ge M \land k \ge M \land |x_n - x_k| \ge \varepsilon)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \\
+   &\quad \bigl(\forall M \in \mathbb{N},\ \exists n \in \mathbb{N},\ \exists k \in \mathbb{N},\ \\
+   &\quad (n \ge M \land k \ge M \\
+   &\qquad \land |x_n - x_k| \ge \varepsilon)\bigr)\Bigr)
+   \end{aligned}
    $$
    가 참일 때이다. 곧 어떤 양의 실수 $\varepsilon$이 있어, 모든 자연수 $M$에 대하여 $n \ge M$, $k \ge M$이고 $|x_n - x_k| \ge \varepsilon$인 자연수 $n$, $k$가 있을 때이다.
 2. (코시 수열은 유계이다) $(x_n)$이 코시 수열이면 $(x_n)$은 유계이다. 더 자세히, $M$이 "$n \ge M$이고 $k \ge M$이면 $|x_n - x_k| < 1$"을 만족하는 자연수이고 $B_M$이 [[convergent-sequence-is-bounded|수렴하는 수열은 유계라는 정리]]의 (1)에서 $k = M$으로 얻은 실수이면, 모든 자연수 $n$에서 $|x_n| \le \max\{B_M, 1 + |x_M|\}$이다.
@@ -43,7 +53,12 @@ Sequences and boundedness are those of the entry on sequences, convergence is th
 
 **Cauchy sequences.** $(x_n)$ is a **Cauchy sequence** exactly when, for every positive real number $\varepsilon$, there is a natural number $M$ such that $|x_n - x_k| < \varepsilon$ for all natural numbers $n$, $k$ with $n \ge M$ and $k \ge M$. In terms of quantifiers, $(x_n)$ is a Cauchy sequence exactly when
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \bigl(\exists M \in \mathbb{N},\ \forall n \in \mathbb{N},\ \forall k \in \mathbb{N},\ ((n \ge M \land k \ge M) \Rightarrow |x_n - x_k| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \\
+&\quad \bigl(\exists M \in \mathbb{N},\ \forall n \in \mathbb{N},\ \forall k \in \mathbb{N},\ \\
+&\quad ((n \ge M \land k \ge M) \\
+&\qquad \Rightarrow |x_n - x_k| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 is true. Unlike the limit of a sequence, this definition involves no candidate for a limit, only the distances between terms.
 
@@ -51,7 +66,12 @@ The following hold.
 
 1. (Not being a Cauchy sequence) $(x_n)$ is not a Cauchy sequence exactly when
    $$
-   \exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \bigl(\forall M \in \mathbb{N},\ \exists n \in \mathbb{N},\ \exists k \in \mathbb{N},\ (n \ge M \land k \ge M \land |x_n - x_k| \ge \varepsilon)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \\
+   &\quad \bigl(\forall M \in \mathbb{N},\ \exists n \in \mathbb{N},\ \exists k \in \mathbb{N},\ \\
+   &\quad (n \ge M \land k \ge M \\
+   &\qquad \land |x_n - x_k| \ge \varepsilon)\bigr)\Bigr)
+   \end{aligned}
    $$
    is true. That is, when there is a positive real number $\varepsilon$ such that for every natural number $M$ there are natural numbers $n$, $k$ with $n \ge M$, $k \ge M$ and $|x_n - x_k| \ge \varepsilon$.
 2. (Cauchy sequences are bounded) If $(x_n)$ is a Cauchy sequence, then $(x_n)$ is bounded. More precisely, if $M$ is a natural number such that $|x_n - x_k| < 1$ whenever $n \ge M$ and $k \ge M$, and $B_M$ is the real number obtained from item (1) of the entry stating that convergent sequences are bounded with $k = M$, then $|x_n| \le \max\{B_M, 1 + |x_M|\}$ for every natural number $n$.
@@ -86,13 +106,20 @@ The following hold.
 
 자연수 $n$을 잡는다. 순서 성질 (10)과 (1)의 (iv)에 의해 $n \le M$이거나 $M \le n$이다. $n \le M$이면 $|x_n| \le B_M \le B$이다. $M \le n$이면 $M \le M$이므로 정의의 $k$를 $M$으로 두어 $|x_n - x_M| < 1$이다. (K…)의 계산으로 $x_n = (x_n - x_M) + x_M$이므로 삼각부등식 (1)에 의해
 $$
-|x_n| \le |x_n - x_M| + |x_M| < 1 + |x_M| \le B
+\begin{aligned}
+|x_n| &\le |x_n - x_M| + |x_M| < 1 + |x_M| \\
+&\le B
+\end{aligned}
 $$
 이다(가운데 부등식은 순서 성질 (2)의 (iv)). 두 경우 모두 순서 성질 (1)의 (v)에 의해 $|x_n| \le B$이다. 따라서 $(x_n)$은 유계이다.
 
 **3의 증명.** $(x_n)$이 실수 $L$로 수렴한다고 하자. 양의 실수 $\varepsilon$을 잡으면 순서 성질 (8)에 의해 $0 < \varepsilon/2$이므로, [[limit-of-sequence]]의 정의에 의해 $M$ 이상인 모든 자연수 $n$에서 $|x_n - L| < \varepsilon/2$인 자연수 $M$이 있다. $n \ge M$이고 $k \ge M$인 자연수 $n$, $k$에서, 삼각부등식 (4)와 절댓값 (3)에 의해
 $$
-|x_n - x_k| \le |x_n - L| + |L - x_k| = |x_n - L| + |x_k - L| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\begin{aligned}
+|x_n - x_k| &\le |x_n - L| + |L - x_k| \\
+&= |x_n - L| + |x_k - L| \\
+&< \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\end{aligned}
 $$
 이다(마지막 부등식은 순서 성질 (2)의 (iv)와 (1)의 (v)). $\varepsilon$은 임의의 양의 실수였으므로 $(x_n)$은 코시 수열이다. $\blacksquare$
 :::
@@ -102,7 +129,10 @@ $$
 :::example[$n^{-1}$은 코시 수열이다]
 $x_n = n^{-1}$로 둡니다. (3)에 의해 이 수열은 수렴하므로([[basic-limits]]의 (2)) 코시 수열이지만, 정의로 직접 확인해 봅니다. 양수 $\varepsilon$이 주어지면 [[archimedean-property|아르키메데스 성질]]의 (3)에 의해 $M^{-1} < \varepsilon$인 자연수 $M$이 있습니다. $n \ge M$이고 $k \ge M$이면, [[order-properties-of-reals]]의 (10)과 (6)의 (ii)에 의해 $0 < n^{-1} \le M^{-1}$이고 $0 < k^{-1} \le M^{-1}$입니다. 그러면
 $$
--M^{-1} \le -k^{-1} < n^{-1} - k^{-1} < n^{-1} \le M^{-1}
+\begin{aligned}
+-M^{-1} &\le -k^{-1} < n^{-1} - k^{-1} < n^{-1} \\
+&\le M^{-1}
+\end{aligned}
 $$
 이고(첫 부등식은 그 항목의 (3)의 (iii), 가운데 두 부등식은 $0 < n^{-1}$, $0 < k^{-1}$과 그 항목의 (2)의 (ii)), [[absolute-value|절댓값]]의 (7)에 의해 $|n^{-1} - k^{-1}| < M^{-1} < \varepsilon$입니다. 극한 $0$은 이 계산에 한 번도 나오지 않습니다.
 :::

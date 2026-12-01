@@ -51,7 +51,7 @@ $P \lor Q$와 $P \land Q$의 열은 [[logical-connectives|논리 연결사]]의 
 :::exercise[경우를 나누는 꼴의 동치]
 명제 $P$, $Q$, $R$에 대하여 다음을 진리표로 보여라.
 
-$$\bigl((P \lor Q) \Rightarrow R\bigr) \equiv \bigl((P \Rightarrow R) \land (Q \Rightarrow R)\bigr)$$
+$$\begin{aligned} &\bigl((P \lor Q) \Rightarrow R\bigr) \\ &\equiv \bigl((P \Rightarrow R) \land (Q \Rightarrow R)\bigr) \end{aligned}$$
 :::
 
 :::solution
@@ -99,7 +99,7 @@ $$\bigl((P \land Q) \Rightarrow R\bigr) \equiv \bigl(P \Rightarrow (Q \Rightarro
 :::exercise[대우와 드 모르간 법칙을 함께 쓰기]
 1. 명제 $P$, $Q$, $R$에 대하여 다음을 여덟 줄의 진리표를 그리지 않고, [[contrapositive-law|대우 법칙]]과 [[de-morgan-laws-logic|논리의 드 모르간 법칙]]으로 보여라.
 
-   $$\bigl(P \Rightarrow (Q \lor R)\bigr) \equiv \Bigl(\bigl((\lnot Q) \land (\lnot R)\bigr) \Rightarrow (\lnot P)\Bigr)$$
+   $$\begin{aligned} &\bigl(P \Rightarrow (Q \lor R)\bigr) \\ &\equiv \Bigl(\bigl((\lnot Q) \land (\lnot R)\bigr) \Rightarrow (\lnot P)\Bigr) \end{aligned}$$
 
 2. $n$을 하나로 정해진 정수라 하자. 1번의 동치를 써서 "$n$이 $6$의 배수이면 $n$은 $2$의 배수이거나 $3$의 배수이다"와 논리적으로 동치이고 "그리고"가 들어간 조건문을 하나 쓰라.
 :::

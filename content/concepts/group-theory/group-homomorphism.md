@@ -22,7 +22,7 @@ added: 2026-11-19
 $(G, \ast)$와 $(G', \ast')$이 [[group|군]]이고 $e$, $e'$이 각각 그 항등원이라 하자. 두 군에 [[group|군]]의 곱 표기를 쓴다. 곧 $a, b \in G$이면 $ab = a \ast b$이고, $x, y \in G'$이면 $xy = x \ast' y$이다. 아래의 식에서 $\varphi$의 괄호 안에 있는 곱, 역원 $x^{-1}$, [[power-in-a-group|군의 거듭제곱]] $x^n$은 $G$에서 계산하고, $\varphi$의 값들 사이의 곱, 역원, 거듭제곱은 $G'$에서 계산한다.
 
 [[function|함수]] $\varphi : G \to G'$이 군 $G$에서 군 $G'$으로의 **준동형**(homomorphism)인 것은 정확히 모든 $a, b \in G$에 대하여
-$$\varphi(a \ast b) = \varphi(a) \ast' \varphi(b), \quad \text{곧} \quad \varphi(ab) = \varphi(a)\varphi(b)$$
+$$\begin{gathered} \varphi(a \ast b) = \varphi(a) \ast' \varphi(b), \\ \text{곧} \quad \varphi(ab) = \varphi(a)\varphi(b) \end{gathered}$$
 일 때이다. 왼쪽의 곱은 $G$에서, 오른쪽의 곱은 $G'$에서 계산한다.
 
 다음이 성립한다. (1)–(3)에서 $\varphi : G \to G'$은 준동형이고 $a \in G$이다.
@@ -45,7 +45,7 @@ $$\varphi(a \ast b) = \varphi(a) \ast' \varphi(b), \quad \text{곧} \quad \varph
 Let $(G, \ast)$ and $(G', \ast')$ be groups with identities $e$ and $e'$ respectively. We use the product notation of groups in both: for $a, b \in G$, $ab = a \ast b$, and for $x, y \in G'$, $xy = x \ast' y$. In the formulas below, products, inverses $x^{-1}$ and powers $x^n$ inside the parentheses of $\varphi$ are computed in $G$, and products, inverses and powers among values of $\varphi$ are computed in $G'$.
 
 A function $\varphi : G \to G'$ is a **homomorphism** from the group $G$ to the group $G'$ exactly when, for all $a, b \in G$,
-$$\varphi(a \ast b) = \varphi(a) \ast' \varphi(b), \quad \text{that is,} \quad \varphi(ab) = \varphi(a)\varphi(b).$$
+$$\begin{gathered} \varphi(a \ast b) = \varphi(a) \ast' \varphi(b), \\ \text{that is,} \quad \varphi(ab) = \varphi(a)\varphi(b). \end{gathered}$$
 The product on the left is computed in $G$ and the one on the right in $G'$.
 
 The following hold. In (1)–(3), $\varphi : G \to G'$ is a homomorphism and $a \in G$.
@@ -80,17 +80,17 @@ $\varphi : G \to G'$이 준동형이고 $a \in G$라 하자.
 (2) 준동형의 조건과 (1)에 의해 $\varphi(a)\varphi(a^{-1}) = \varphi(aa^{-1}) = \varphi(e) = e'$이다. [[group-basic-properties|군의 기본 성질]]의 (3)을 $G'$에서 쓰면 $\varphi(a^{-1}) = \varphi(a)^{-1}$이다.
 
 (3) 거듭제곱의 성질은 [[power-in-a-group|군의 거듭제곱]]의 (1)과 정의를 쓴다. 먼저 자연수 $n$에 대하여 $\varphi(a^n) = \varphi(a)^n$임을 [[mathematical-induction|수학적 귀납법]]으로 보인다. $n = 1$이면 $a^1 = a$이고 $\varphi(a)^1 = \varphi(a)$이므로 성립한다. 자연수 $n$에서 성립한다고 하면, $a^{n+1} = a^n a$이고 $\varphi(a)^{n+1} = \varphi(a)^n \varphi(a)$이므로
-$$\varphi(a^{n+1}) = \varphi(a^n a) = \varphi(a^n)\varphi(a) = \varphi(a)^n \varphi(a) = \varphi(a)^{n+1}$$
+$$\begin{aligned} \varphi(a^{n+1}) &= \varphi(a^n a) = \varphi(a^n)\varphi(a) \\ &= \varphi(a)^n \varphi(a) = \varphi(a)^{n+1} \end{aligned}$$
 이다. 따라서 모든 자연수 $n$에서 성립한다.
 
 $n = 0$이면 $a^0 = e$, $\varphi(a)^0 = e'$이므로 (1)에 의해 성립한다. $n$이 음의 정수이면 $-n$은 자연수이고 정의에 의해 $a^n = (a^{-1})^{-n}$, $\varphi(a)^n = (\varphi(a)^{-1})^{-n}$이다. 자연수의 경우를 원소 $a^{-1}$과 자연수 $-n$에 쓰고 (2)를 쓰면
-$$\varphi(a^n) = \varphi\bigl((a^{-1})^{-n}\bigr) = \varphi(a^{-1})^{-n} = (\varphi(a)^{-1})^{-n} = \varphi(a)^n$$
+$$\begin{aligned} \varphi(a^n) &= \varphi\bigl((a^{-1})^{-n}\bigr) = \varphi(a^{-1})^{-n} \\ &= (\varphi(a)^{-1})^{-n} = \varphi(a)^n \end{aligned}$$
 이다. [[well-ordering-principle|정렬 원리]]의 진술에서 받아들인 (Z5)에 의해 모든 정수는 양수이거나 $0$이거나 음수이고, 양의 정수는 자연수이며, (Z7)에 의해 음의 정수 $n$에서 $-n > 0$이다. 따라서 모든 정수 $n$에서 (3)이 성립한다.
 :::
 
 :::remark[(4)–(7)의 증명]
 (4) 합성: $\varphi$의 공역 $G'$이 $\psi$의 정의역이므로 [[function-composition|합성]] $\psi \circ \varphi : G \to G''$이 정의된다. $a, b \in G$이면 $\varphi$와 $\psi$가 준동형이므로
-$$(\psi \circ \varphi)(ab) = \psi(\varphi(ab)) = \psi\bigl(\varphi(a)\varphi(b)\bigr) = \psi(\varphi(a))\,\psi(\varphi(b)) = (\psi \circ \varphi)(a)\,(\psi \circ \varphi)(b)$$
+$$\begin{aligned} (\psi \circ \varphi)(ab) &= \psi(\varphi(ab)) \\ &= \psi\bigl(\varphi(a)\varphi(b)\bigr) \\ &= \psi(\varphi(a))\,\psi(\varphi(b)) \\ &= (\psi \circ \varphi)(a)\,(\psi \circ \varphi)(b) \end{aligned}$$
 이다. 첫째와 마지막 등식은 [[function-composition|합성]]의 진술 $(\psi \circ \varphi)(x) = \psi(\varphi(x))$이다. 항등함수: [[inverse-function|역관계와 역함수]]의 정의에 의해 $i_G(ab) = ab = i_G(a)\,i_G(b)$이다. 자명한 준동형: 각 $a \in G$에 $e'$을 대응시키는 $\{(a, e') : a \in G\}$는 [[recursion-theorem|재귀 정리]]의 (1)에 의해 $G$에서 $G'$으로의 함수이다. 이 함수를 $z$라 하면 $e'$이 $G'$의 항등원이므로 $z(ab) = e' = e'e' = z(a)z(b)$이다.
 
 (5) (i) [[adding-or-removing-an-element|함수의 제한]]의 진술에 의해 $\varphi|_H : H \to G'$은 함수이고 모든 $h \in H$에서 $\varphi|_H(h) = \varphi(h)$이다. $a, b \in H$이면 [[subgroup|부분군]]의 (3)에 의해 군 $H$에서의 곱은 $G$에서의 곱 $ab$이고, $ab \in H$이다. 따라서 $\varphi|_H(ab) = \varphi(ab) = \varphi(a)\varphi(b) = \varphi|_H(a)\,\varphi|_H(b)$이다. (4)에 의해 $i_G$는 준동형이므로 $i_G|_H : H \to G$도 준동형이고, 모든 $h \in H$에서 $i_G|_H(h) = i_G(h) = h$이다.

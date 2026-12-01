@@ -62,18 +62,29 @@ $S_j$, $a_j$, $b_j$($j$는 자연수)는 [[limit-superior-and-inferior]]의 것�
 
 *함수 $h$.* 자연수 $j$, $k$에 대하여
 $$
-T(j, k) = \{m \in \mathbb{N} : m \ge j \text{ 이고 } a_j - x_m < k^{-1}\}
+\begin{aligned}
+T(j, k) = \{m \in \mathbb{N} :{} &m \ge j \text{ 이고 } \\
+&a_j - x_m < k^{-1}\}
+\end{aligned}
 $$
 으로 둔다. $T(j, k)$가 공집합이 아님을 보인다. 상극한 (1)에 의해 $S_j$는 공집합이 아니고 위로 유계이며 $a_j = \sup S_j$이다. 순서 성질 (10)에 의해 $0 < k^{-1}$이므로, [[supremum-and-arithmetic|상한과 덧셈·곱셈]]의 (6)을 $A = S_j$, $\varepsilon = k^{-1}$로 쓰면 $a_j - k^{-1} < y \le a_j$인 $y \in S_j$가 있다. $S_j$의 정의에 의해 $m \ge j$이고 $y = x_m$인 자연수 $m$이 있다. $a_j - k^{-1} < x_m$의 양변에 $k^{-1} - x_m$을 더하면 순서 성질 (2)의 (ii)와 계산에 의해 $a_j - x_m < k^{-1}$이다. 따라서 $m \in T(j, k)$이다.
 
 $T(j, k)$는 $\mathbb{N}$의 공집합이 아닌 부분집합이므로 [[well-ordering-principle|정렬 원리]]의 2에 의해 최소 원소를 갖고, 그 1에 의해 최소 원소는 하나뿐이다. 이것을 $h(j, k)$로 쓴다. 재귀 (1)(값으로 정한 함수. 정확히 하나임이 증명된 원소를 값으로 쓰는 경우)에 의해 $h : \mathbb{N} \times \mathbb{N} \to \mathbb{N}$은 함수이다. $h(j, k) \in T(j, k)$이므로 모든 자연수 $j$, $k$에서 다음이 성립한다. 이것을 (H)라 부른다.
 $$
-h(j, k) \ge j \qquad \text{이고} \qquad a_j - x_{h(j, k)} < k^{-1}
+\begin{gathered}
+h(j, k) \ge j \qquad \text{이고} \\
+a_j - x_{h(j, k)} < k^{-1}
+\end{gathered}
 $$
 
 *첨자열 $(p_k)$.* 자연수 $k$, $t$에 대하여 $t + 1$과 $k + 1$은 자연수이므로($0 < t < t + 1$, (L3)과 (Z6)) $g(k, t) = h(t + 1, k + 1)$로 두면, 재귀 (1)에 의해 $g : \mathbb{N} \times \mathbb{N} \to \mathbb{N}$은 함수이다. (H)와 (L3), (Z6)에 의해 $g(k, t) \ge t + 1 > t$이다. [[recursion-theorem|재귀 정리]]를 $X = \mathbb{N}$, 처음 값 $h(1, 1) \in \mathbb{N}$, 함수 $g$에 쓰면, 함수 $p : \mathbb{N} \to \mathbb{N}$으로서
 $$
-p_1 = h(1, 1), \qquad \text{모든 자연수 } k \text{에서 } p_{k+1} = g(k, p_k) = h(p_k + 1, k + 1)
+\begin{aligned}
+p_1 &= h(1, 1), \\
+&\text{모든 자연수 } k \text{에서 } \\
+p_{k+1} &= g(k, p_k) \\
+&= h(p_k + 1, k + 1)
+\end{aligned}
 $$
 인 것이 정확히 하나 있다. 모든 $k$, $t$에서 $g(k, t) > t$이므로 재귀 (4)에 의해 $p$는 순증가이다. 곧 $(p_k)$는 [[subsequence]]의 뜻의 첨자열이고, $(x_{p_k})$는 $(x_n)$의 부분수열이다.
 
@@ -91,7 +102,12 @@ $$
 
 $M$ 이상인 자연수 $k$를 잡는다. 순서 성질 (1)의 (v)에 의해 $k \ge M_1$이고 $k \ge M_2$이다. (P)와 절댓값 (3), (1)에 의해 $|x_{p_k} - a_{p_k}| = |a_{p_k} - x_{p_k}| = a_{p_k} - x_{p_k} < k^{-1} < \varepsilon/2$이다. [[triangle-inequality|삼각부등식]]의 (1)에 의해
 $$
-|x_{p_k} - L| = \bigl|(x_{p_k} - a_{p_k}) + (a_{p_k} - L)\bigr| \le |x_{p_k} - a_{p_k}| + |a_{p_k} - L| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\begin{aligned}
+&|x_{p_k} - L| \\
+&\quad = \bigl|(x_{p_k} - a_{p_k}) + (a_{p_k} - L)\bigr| \\
+&\quad \le |x_{p_k} - a_{p_k}| + |a_{p_k} - L| \\
+&\quad < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\end{aligned}
 $$
 이다. 여기서 첫 등식은 계산이고, 마지막 부등식은 순서 성질 (2)의 (iv)와 (1)의 (v)이다. $\varepsilon$은 임의의 양의 실수였으므로 $(x_{p_k})$는 $L$로 수렴하고, [[limit-is-unique]]의 기호로 $\lim_{k \to \infty} x_{p_k} = L$이다.
 
@@ -99,11 +115,17 @@ $$
 
 *함수 $h'$.* 자연수 $j$, $k$에 대하여
 $$
-T'(j, k) = \{m \in \mathbb{N} : m \ge j \text{ 이고 } x_m - b_j < k^{-1}\}
+\begin{aligned}
+T'(j, k) = \{m \in \mathbb{N} :{} &m \ge j \text{ 이고 } \\
+&x_m - b_j < k^{-1}\}
+\end{aligned}
 $$
 으로 둔다. 상극한 (1)에 의해 $S_j$는 공집합이 아니고 아래로 유계이며 $b_j = \inf S_j$이다. [[supremum-and-arithmetic|상한과 덧셈·곱셈]]의 (6)의 둘째 문장을 $A = S_j$, $\varepsilon = k^{-1}$로 쓰면 $b_j \le y < b_j + k^{-1}$인 $y \in S_j$가 있고, $m \ge j$이고 $y = x_m$인 자연수 $m$이 있다. $x_m < b_j + k^{-1}$의 양변에 $-b_j$를 더하면 순서 성질 (2)의 (ii)와 계산에 의해 $x_m - b_j < k^{-1}$이므로 $m \in T'(j, k)$이다. 정렬 원리의 2와 1에 의해 $T'(j, k)$의 최소 원소가 정확히 하나 있고, 이것을 $h'(j, k)$로 쓰면 재귀 (1)에 의해 $h' : \mathbb{N} \times \mathbb{N} \to \mathbb{N}$은 함수이며, 모든 자연수 $j$, $k$에서 다음이 성립한다. 이것을 (H')라 부른다.
 $$
-h'(j, k) \ge j \qquad \text{이고} \qquad x_{h'(j, k)} - b_j < k^{-1}
+\begin{gathered}
+h'(j, k) \ge j \qquad \text{이고} \\
+x_{h'(j, k)} - b_j < k^{-1}
+\end{gathered}
 $$
 
 *첨자열 $(q_k)$.* 자연수 $k$, $t$에 대하여 $t + 1$과 $k + 1$은 자연수이므로 $g'(k, t) = h'(t + 1, k + 1)$로 두면 재귀 (1)에 의해 $g' : \mathbb{N} \times \mathbb{N} \to \mathbb{N}$은 함수이고, (H')에 의해 $g'(k, t) \ge t + 1 > t$이다. 재귀 정리를 $X = \mathbb{N}$, 처음 값 $h'(1, 1)$, 함수 $g'$에 쓰면 $q_1 = h'(1, 1)$이고 모든 자연수 $k$에서 $q_{k+1} = h'(q_k + 1, k + 1)$인 함수 $q : \mathbb{N} \to \mathbb{N}$이 정확히 하나 있고, 재귀 (4)에 의해 $(q_k)$는 첨자열이다.
@@ -120,7 +142,12 @@ $$
 
 *수렴.* 양의 실수 $\varepsilon$을 잡는다. $(b_j)$는 $\ell$로 수렴하므로 부분수열 (3)에 의해 $(b_{q_k})$도 $\ell$로 수렴하고, $M_1$ 이상인 모든 자연수 $k$에서 $|b_{q_k} - \ell| < \varepsilon/2$인 자연수 $M_1$이 있다. 아르키메데스 성질의 (3)에 의해 $M_2$ 이상인 모든 자연수 $k$에서 $k^{-1} < \varepsilon/2$인 자연수 $M_2$가 있다. $M = \max\{M_1, M_2\}$로 두면 절댓값 (10)에 의해 $M$은 $M_1$이거나 $M_2$이므로 자연수이고 $M_1 \le M$, $M_2 \le M$이다. $M$ 이상인 자연수 $k$에서 순서 성질 (1)의 (v)에 의해 $k \ge M_1$, $k \ge M_2$이고, (P')과 절댓값 (1)에 의해 $|x_{q_k} - b_{q_k}| = x_{q_k} - b_{q_k} < k^{-1} < \varepsilon/2$이므로, 삼각부등식의 (1)에 의해
 $$
-|x_{q_k} - \ell| = \bigl|(x_{q_k} - b_{q_k}) + (b_{q_k} - \ell)\bigr| \le |x_{q_k} - b_{q_k}| + |b_{q_k} - \ell| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\begin{aligned}
+&|x_{q_k} - \ell| \\
+&\quad = \bigl|(x_{q_k} - b_{q_k}) + (b_{q_k} - \ell)\bigr| \\
+&\quad \le |x_{q_k} - b_{q_k}| + |b_{q_k} - \ell| \\
+&\quad < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\end{aligned}
 $$
 이다. 따라서 $(x_{q_k})$는 $\ell$로 수렴하고 $\lim_{k \to \infty} x_{q_k} = \ell$이다. $\blacksquare$
 :::

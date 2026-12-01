@@ -60,7 +60,10 @@ Sequences, their terms and sequences defined by values are those of the entry on
 
 In the second case $n$ is a natural number, and in the third case $n$ and $m - 1$ are natural numbers. The real number
 $$
-\sum_{i=m}^{n} x_i = \begin{cases} 0 & \text{in the first case} \\ s_n & \text{in the second case} \\ s_n - s_{m-1} & \text{in the third case} \end{cases}
+\begin{aligned}
+&\sum_{i=m}^{n} x_i \\
+&\quad = \begin{cases} 0 & \text{in the first case} \\ s_n & \text{in the second case} \\ s_n - s_{m-1} & \text{in the third case} \end{cases}
+\end{aligned}
 $$
 is called the **finite sum** of $(x_i)$ from $i = m$ to $n$; $m$ is called the **starting index** and $n$ the **ending index** of the sum. The sum in the first case is called the **empty sum**. This symbol is used only when $1 \le m$ and $m - 1 \le n$. Sums starting at an index $0$ or below, and sums with $n < m - 1$, are not defined.
 
@@ -120,8 +123,10 @@ The following hold. Below, $(x_i)$ and $(y_i)$ are sequences, $(s_n)$ is the seq
 - $(m, n)$이 셋째 경우이면 $(m, n + 1)$도 셋째 경우이고, 부분합 수열의 정의와 (K1), (K2)에 의해
   $$
   \begin{aligned}
-  \sum_{i=m}^{n+1} x_i &= s_{n+1} - s_{m-1} = (s_n + x_{n+1}) + (-s_{m-1}) \\
-  &= (s_n - s_{m-1}) + x_{n+1} = \sum_{i=m}^{n} x_i + x_{n+1}
+  \sum_{i=m}^{n+1} x_i &= s_{n+1} - s_{m-1} \\
+  &= (s_n + x_{n+1}) + (-s_{m-1}) \\
+  &= (s_n - s_{m-1}) + x_{n+1} \\
+  &= \sum_{i=m}^{n} x_i + x_{n+1}
   \end{aligned}
   $$
   이다.
@@ -132,7 +137,10 @@ The following hold. Below, $(x_i)$ and $(y_i)$ are sequences, $(s_n)$ is the seq
 
 귀납 단계: $k \ge m - 1$인 정수 $k$에서 $S_k$가 참이라 하고, $m \le i \le k + 1$인 모든 정수 $i$에서 $x_i = y_i$라 하자. $m \le i \le k$인 정수 $i$는 (L3)과 (Z6)에 의해 $i \le k + 1$이므로 $x_i = y_i$이고, $S_k$에 의해 $\sum_{i=m}^{k} x_i = \sum_{i=m}^{k} y_i$이다. 또 $m - 1 \le k$에서 (Z7)에 의해 $m \le k + 1$이므로 $i = k + 1$에서도 $x_{k+1} = y_{k+1}$이다. (3)에 의해
 $$
-\sum_{i=m}^{k+1} x_i = \sum_{i=m}^{k} x_i + x_{k+1} = \sum_{i=m}^{k} y_i + y_{k+1} = \sum_{i=m}^{k+1} y_i
+\begin{aligned}
+\sum_{i=m}^{k+1} x_i &= \sum_{i=m}^{k} x_i + x_{k+1} \\
+&= \sum_{i=m}^{k} y_i + y_{k+1} = \sum_{i=m}^{k+1} y_i
+\end{aligned}
 $$
 이므로 $S_{k+1}$이 참이다. 따라서 $n \ge m - 1$인 모든 정수 $n$에서 $S_n$이 참이다.
 

@@ -32,10 +32,18 @@ added: 2026-11-19
 4. (교집합의 내부) $\operatorname{Int}(A \cap B) = \operatorname{Int} A \cap \operatorname{Int} B$이다.
 5. (집합족) 식으로 정한 집합족 $\{\overline{A} : A \in \mathcal{A}\}$와 $\{\operatorname{Int} A : A \in \mathcal{A}\}$에 대하여
    $$
-   \bigcup \{\overline{A} : A \in \mathcal{A}\} \subseteq \overline{\bigcup \mathcal{A}}, \qquad \overline{\bigcap \mathcal{A}} \subseteq \bigcap \{\overline{A} : A \in \mathcal{A}\},
+   \begin{gathered}
+   \bigcup \{\overline{A} : A \in \mathcal{A}\} \subseteq \overline{\bigcup \mathcal{A}}, \\
+   \overline{\bigcap \mathcal{A}} \subseteq \bigcap \{\overline{A} : A \in \mathcal{A}\},
+   \end{gathered}
    $$
    $$
-   \bigcup \{\operatorname{Int} A : A \in \mathcal{A}\} \subseteq \operatorname{Int}\Bigl(\bigcup \mathcal{A}\Bigr), \qquad \operatorname{Int}\Bigl(\bigcap \mathcal{A}\Bigr) \subseteq \bigcap \{\operatorname{Int} A : A \in \mathcal{A}\}
+   \begin{aligned}
+   &\bigcup \{\operatorname{Int} A : A \in \mathcal{A}\} \\
+   &\quad \subseteq \operatorname{Int}\Bigl(\bigcup \mathcal{A}\Bigr), \\
+   &\operatorname{Int}\Bigl(\bigcap \mathcal{A}\Bigr) \\
+   &\quad \subseteq \bigcap \{\operatorname{Int} A : A \in \mathcal{A}\}
+   \end{aligned}
    $$
    이다. $\mathcal{A} = \emptyset$이어도 성립한다.
 :::
@@ -49,10 +57,18 @@ Topological spaces and open sets, closed sets, and interior and closure are as i
 4. (Interior of an intersection) $\operatorname{Int}(A \cap B) = \operatorname{Int} A \cap \operatorname{Int} B$.
 5. (Families) For the families $\{\overline{A} : A \in \mathcal{A}\}$ and $\{\operatorname{Int} A : A \in \mathcal{A}\}$ defined by expressions,
    $$
-   \bigcup \{\overline{A} : A \in \mathcal{A}\} \subseteq \overline{\bigcup \mathcal{A}}, \qquad \overline{\bigcap \mathcal{A}} \subseteq \bigcap \{\overline{A} : A \in \mathcal{A}\},
+   \begin{gathered}
+   \bigcup \{\overline{A} : A \in \mathcal{A}\} \subseteq \overline{\bigcup \mathcal{A}}, \\
+   \overline{\bigcap \mathcal{A}} \subseteq \bigcap \{\overline{A} : A \in \mathcal{A}\},
+   \end{gathered}
    $$
    $$
-   \bigcup \{\operatorname{Int} A : A \in \mathcal{A}\} \subseteq \operatorname{Int}\Bigl(\bigcup \mathcal{A}\Bigr), \qquad \operatorname{Int}\Bigl(\bigcap \mathcal{A}\Bigr) \subseteq \bigcap \{\operatorname{Int} A : A \in \mathcal{A}\}.
+   \begin{aligned}
+   &\bigcup \{\operatorname{Int} A : A \in \mathcal{A}\} \\
+   &\quad \subseteq \operatorname{Int}\Bigl(\bigcup \mathcal{A}\Bigr), \\
+   &\operatorname{Int}\Bigl(\bigcap \mathcal{A}\Bigr) \\
+   &\quad \subseteq \bigcap \{\operatorname{Int} A : A \in \mathcal{A}\}.
+   \end{aligned}
    $$
    This also holds when $\mathcal{A} = \emptyset$.
 :::
@@ -94,7 +110,11 @@ Topological spaces and open sets, closed sets, and interior and closure are as i
 
 $A \in \mathcal{A}$이면 집합족의 (1)에 의해 $\bigcap \mathcal{A} \subseteq A \subseteq \bigcup \mathcal{A}$이다. 내부·폐포의 (4)에 의해 다음 넷이 성립한다.
 $$
-\overline{A} \subseteq \overline{\bigcup \mathcal{A}}, \qquad \overline{\bigcap \mathcal{A}} \subseteq \overline{A}, \qquad \operatorname{Int} A \subseteq \operatorname{Int}\Bigl(\bigcup \mathcal{A}\Bigr), \qquad \operatorname{Int}\Bigl(\bigcap \mathcal{A}\Bigr) \subseteq \operatorname{Int} A.
+\begin{gathered}
+\overline{A} \subseteq \overline{\bigcup \mathcal{A}}, \qquad \overline{\bigcap \mathcal{A}} \subseteq \overline{A}, \\
+\operatorname{Int} A \subseteq \operatorname{Int}\Bigl(\bigcup \mathcal{A}\Bigr), \\
+\operatorname{Int}\Bigl(\bigcap \mathcal{A}\Bigr) \subseteq \operatorname{Int} A.
+\end{gathered}
 $$
 첫째 포함이 $\{\overline{A} : A \in \mathcal{A}\}$의 모든 원소에서 성립하므로 집합족의 (2)의 (i)에 의해 $\bigcup \{\overline{A} : A \in \mathcal{A}\} \subseteq \overline{\bigcup \mathcal{A}}$이다. 둘째 포함이 모든 원소에서 성립하므로 집합족의 (2)의 (ii)에 의해 $\overline{\bigcap \mathcal{A}} \subseteq \bigcap \{\overline{A} : A \in \mathcal{A}\}$이다. 셋째 포함과 집합족의 (2)의 (i)에서 $\bigcup \{\operatorname{Int} A : A \in \mathcal{A}\} \subseteq \operatorname{Int}\bigl(\bigcup \mathcal{A}\bigr)$이고, 넷째 포함과 집합족의 (2)의 (ii)에서 $\operatorname{Int}\bigl(\bigcap \mathcal{A}\bigr) \subseteq \bigcap \{\operatorname{Int} A : A \in \mathcal{A}\}$이다.
 

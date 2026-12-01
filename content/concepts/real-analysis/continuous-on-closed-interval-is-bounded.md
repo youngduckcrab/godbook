@@ -60,7 +60,12 @@ $t' = \min\{s + \delta/2, b\}$가 $A$의 원소임을 보인다. $x \le t$인 �
 
 **1의 증명.** $f : [a, b] \to \mathbb{R}$가 연속함수라 하자. 집합
 $$
-A = \bigl\{\, t \in [a, b] : \text{어떤 실수 } B \text{가 있어, } x \in [a, b] \text{이고 } x \le t \text{인 모든 } x \text{에서 } |f(x)| \le B \,\bigr\}
+\begin{aligned}
+&A = \bigl\{\, t \in [a, b] : \\
+&\; \text{어떤 실수 } B \text{가 있어, } \\
+&\; x \in [a, b] \text{이고 } x \le t \text{인 모든 } x \text{에서 } \\
+&\; |f(x)| \le B \,\bigr\}
+\end{aligned}
 $$
 를 둔다. $t \in A$이고 $B$가 이 조건을 만족할 때 "$B$가 $t$에서 쓰인다"고 하자.
 

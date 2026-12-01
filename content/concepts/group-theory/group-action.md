@@ -95,17 +95,17 @@ $X - Y$가 $G$-불변임을 보일 때, $g \cdot z \in Y$라고 하면 $g^{-1}$�
 함수를 값으로 정할 때는 [[recursion-theorem|재귀 정리]]의 (1)을 쓰고, 두 함수가 같다는 것은 [[function|함수]]의 함수의 같음(정의역이 같고 모든 점에서 값이 같다)으로 보인다. $S_X$의 곱은 합성이고 항등원은 $i_X$, 역원은 역함수이다([[symmetric-group|대칭군]]의 (1)).
 
 **(1)** 각 $x \in X$마다 $g \cdot x \in X$가 정해져 있으므로 $\theta(g) = \{(x, g \cdot x) : x \in X\}$는 $X$에서 $X$로의 함수이다. $x, y \in X$라 하자. $g \cdot x = y$이면 조건 (ii)와 (i)에 의해
-$$g^{-1} \cdot y = g^{-1} \cdot (g \cdot x) = (g^{-1}g) \cdot x = e \cdot x = x$$
+$$\begin{aligned} g^{-1} \cdot y &= g^{-1} \cdot (g \cdot x) \\ &= (g^{-1}g) \cdot x = e \cdot x = x \end{aligned}$$
 이다. 거꾸로 $x = g^{-1} \cdot y$이면 같은 방법으로 $g \cdot x = g \cdot (g^{-1} \cdot y) = (gg^{-1}) \cdot y = e \cdot y = y$이다.
 
 단사: $g \cdot x = g \cdot y$이고 이 값을 $z$라 하면, 방금 보인 것에 의해 $x = g^{-1} \cdot z$이고 $y = g^{-1} \cdot z$이므로 $x = y$이다. 전사: $y \in X$이면 $x = g^{-1} \cdot y$는 $X$의 원소이고 방금 보인 것에 의해 $g \cdot x = y$이다. 따라서 $\theta(g)$는 전단사이고 $\theta(g) \in S_X$이다.
 
 **(2)** (1)에 의해 각 $g$마다 $\theta(g) \in S_X$가 정해져 있으므로 $\theta : G \to S_X$는 함수이다. $g, h \in G$와 $x \in X$에 대하여, 대칭군의 곱의 정의와 조건 (ii)에 의해
-$$\bigl(\theta(g)\theta(h)\bigr)(x) = \theta(g)\bigl(\theta(h)(x)\bigr) = g \cdot (h \cdot x) = (gh) \cdot x = \theta(gh)(x)$$
+$$\begin{aligned} &\bigl(\theta(g)\theta(h)\bigr)(x) = \theta(g)\bigl(\theta(h)(x)\bigr) \\ &\quad = g \cdot (h \cdot x) \\ &\quad = (gh) \cdot x = \theta(gh)(x) \end{aligned}$$
 이다. 모든 $x$에서 값이 같으므로 $\theta(gh) = \theta(g)\theta(h)$이고, $\theta$는 [[group-homomorphism|군 준동형]]이다. 같은 항목의 (1)에 의해 $\theta(e)$는 $S_X$의 항등원 $i_X$이고, (2)에 의해 $\theta(g^{-1})$은 $S_X$에서 $\theta(g)$의 역원 $\theta(g)^{-1}$이다.
 
 **(3)** $\varphi : G \to S_X$가 준동형이라 하자. 각 $(g, x)$에서 $\varphi(g)$는 $X$에서 $X$로의 함수이므로 $\varphi(g)(x) \in X$이고, 따라서 $(g, x)$에 $\varphi(g)(x)$를 대응시키는 함수 $\alpha : G \times X \to X$가 있다. 조건 (i): 군 준동형의 (1)에 의해 $\varphi(e) = i_X$이므로 $\alpha(e, x) = i_X(x) = x$이다. 조건 (ii): $\varphi(gh) = \varphi(g)\varphi(h) = \varphi(g) \circ \varphi(h)$이므로
-$$\alpha(gh, x) = \varphi(gh)(x) = \varphi(g)\bigl(\varphi(h)(x)\bigr) = \alpha\bigl(g, \alpha(h, x)\bigr)$$
+$$\begin{aligned} \alpha(gh, x) &= \varphi(gh)(x) \\ &= \varphi(g)\bigl(\varphi(h)(x)\bigr) \\ &= \alpha\bigl(g, \alpha(h, x)\bigr) \end{aligned}$$
 이다. 따라서 $\alpha$는 작용이다. 이 작용이 정하는 준동형을 $\theta_\alpha$라 하면 모든 $x$에서 $\theta_\alpha(g)(x) = \alpha(g, x) = \varphi(g)(x)$이므로 $\theta_\alpha(g) = \varphi(g)$이고, 모든 $g$에서 그러하므로 $\theta_\alpha = \varphi$이다.
 
 거꾸로 값이 $g \cdot x$인 작용이 정하는 준동형이 $\theta$이고 $\beta(g, x) = \theta(g)(x)$라 하면, 모든 $(g, x)$에서 $\beta(g, x) = g \cdot x$이다. 두 함수는 정의역 $G \times X$가 같고 모든 점에서 값이 같으므로 같은 함수이다.

@@ -100,7 +100,7 @@ $x$와 $y$는 모든 자리에서 값이 같으므로 같다. 따라서 $x$는 $
 
 **(4)의 증명.** [[matrix|행렬]]의 (4)에 의해 $A'$이 있고 그 $(j, q)$ 성분은 $\mathbf{a}_q$의 $j$번째 값 $a_{j,q}$이다($q \le k$). $T = \{j \in \{1, \dots, r\} : \ell_j \le k\}$라 하자. $T = \emptyset$이면 $r' = 0$으로 둔다. $T \ne \emptyset$이면 $T$는 $r$로 위로 유계인 정수의 집합이므로 정렬 원리 항목의 4에 의해 최대 원소가 있고, 이것을 $r'$이라 한다. 어느 경우든 $0 \le r' \le r \le m$이다. 먼저 $j \in \{1, \dots, r\}$에 대하여
 
-$$j \le r' \text{인 것은 정확히 } \ell_j \le k \text{일 때이다} \qquad (♣)$$
+$$\begin{aligned} &j \le r' \text{인 것은 정확히 } \\ &\quad \ell_j \le k \text{일 때이다} \qquad (♣) \end{aligned}$$
 
 를 보인다. $\ell_j \le k$이면 $j \in T$이므로 $r'$은 $T$의 최대 원소이고 $j \le r'$이다. 거꾸로 $j \le r'$이면 $1 \le j$이므로 (Z6)에 의해 $r' \ge 1$이고, $T = \emptyset$이면 $r' = 0$이므로 $T \ne \emptyset$이며 $r' \in T$, 곧 $\ell_{r'} \le k$이다. $j = r'$이면 $\ell_j \le k$이고, $j < r'$이면 이 항목의 (2)에 의해 $\ell_j < \ell_{r'}$이므로 (Z6)에 의해 $\ell_j \le k$이다.
 
