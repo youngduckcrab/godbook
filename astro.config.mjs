@@ -4,6 +4,7 @@ import remarkDirective from 'remark-directive';
 import rehypeKatex from 'rehype-katex';
 import { remarkBlocks } from './src/plugins/remark-blocks.mjs';
 import { remarkWikiLinks } from './src/plugins/remark-wikilinks.mjs';
+import { remarkDisplayMath } from './src/plugins/remark-display-math.mjs';
 
 const base = '/godbook';
 
@@ -12,7 +13,7 @@ export default defineConfig({
   base,
   trailingSlash: 'always',
   markdown: {
-    remarkPlugins: [remarkMath, remarkDirective, remarkBlocks, [remarkWikiLinks, { base }]],
+    remarkPlugins: [remarkMath, remarkDisplayMath, remarkDirective, remarkBlocks, [remarkWikiLinks, { base }]],
     rehypePlugins: [[rehypeKatex, { strict: false }]],
   },
 });
