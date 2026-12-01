@@ -24,7 +24,11 @@ added: 2026-11-19
 
 **아래끝 위상.**
 $$
-\mathcal{B}_l = \{I \in \mathscr{P}(\mathbb{R}) : a < b \text{이고 } I = [a, b) \text{인 실수 } a, b \text{가 있다}\}
+\begin{aligned}
+&\mathcal{B}_l = \{I \in \mathscr{P}(\mathbb{R}) : \\
+&\quad a < b \text{이고 } \\
+&\quad I = [a, b) \text{인 실수 } a, b \text{가 있다}\}
+\end{aligned}
 $$
 로 정한다.
 
@@ -39,7 +43,11 @@ The interval notations $[a, b)$ and $(a, b)$ are as in the entry on intervals an
 
 **The lower limit topology.** Define
 $$
-\mathcal{B}_l = \{I \in \mathscr{P}(\mathbb{R}) : \text{there are real numbers } a, b \text{ with } a < b \text{ and } I = [a, b)\}.
+\begin{aligned}
+&\mathcal{B}_l = \{I \in \mathscr{P}(\mathbb{R}) : \\
+&\quad \text{there are real numbers } a, b \\
+&\quad \text{ with } a < b \text{ and } I = [a, b)\}.
+\end{aligned}
 $$
 
 1. $\mathcal{B}_l$ is a basis for a topology on $\mathbb{R}$. The topology $\mathcal{T}_l = \mathcal{T}_{\mathcal{B}_l}$ it generates is called the **lower limit topology** on $\mathbb{R}$, and the topological space $(\mathbb{R}, \mathcal{T}_l)$ obtained by giving $\mathbb{R}$ the lower limit topology is written $\mathbb{R}_l$.

@@ -69,7 +69,7 @@ $W$에서의 합의 재귀 정의에서, 처음 $n$개의 합이 $W$에 속해�
 (P1)에 의해, $u, v \in W$와 실수 $\alpha$에 대하여 $u +_W v = u + v$, $\alpha \cdot_W v = \alpha v$이고, $W$의 영벡터는 $0_W = 0_V$이다.
 
 **(J1)** 먼저 합에 대하여, $n$에 대한 귀납법(시작점 $0$, [[mathematical-induction|수학적 귀납법]])으로 "모든 항이 $W$에 속하는 길이 $n$인 모든 $V$의 열 $u$에 대하여 $u_1 +_W \cdots +_W u_n = u_1 + \cdots + u_n$"을 보인다. $n = 0$이면 [[finite-sum-of-vectors|합의 정의]]에 의해 왼쪽은 $0_W$, 오른쪽은 $0_V$이고 둘은 같다. $n$에서 성립한다고 하고 $u$가 길이 $n + 1$인 그런 열이라 하자. $u$의 처음 $n$개도 모든 항이 $W$에 속하고, $W$의 열로 본 처음 $n$개와 $V$의 열로 본 처음 $n$개는 같은 함수이다. 귀납 가정에 의해 $s = u_1 +_W \cdots +_W u_n$은 $u_1 + \cdots + u_n$과 같고, $s \in W$이다($W$에서의 합은 $W$의 원소이다). 합의 재귀 정의를 $W$와 $V$에서 쓰면
-$$u_1 +_W \cdots +_W u_{n+1} = s +_W u_{n+1} = s + u_{n+1} = (u_1 + \cdots + u_n) + u_{n+1} = u_1 + \cdots + u_{n+1}$$
+$$\begin{aligned} &u_1 +_W \cdots +_W u_{n+1} = s +_W u_{n+1} \\ &\quad = s + u_{n+1} \\ &\quad = (u_1 + \cdots + u_n) + u_{n+1} \\ &\quad = u_1 + \cdots + u_{n+1} \end{aligned}$$
 이다. 귀납법의 원리에 의해 모든 $n \ge 0$에서 성립한다.
 
 일차결합: $i$번째 항이 $\alpha_i \cdot_W w_i$인 $W$의 열과 $i$번째 항이 $\alpha_i w_i$인 $V$의 열은 모든 자리에서 값이 같으므로 같은 함수이고([[function|함수의 같음]]), 뒤의 열의 항은 [[subspace|(S3)]]에 의해 모두 $W$에 속한다. 방금 보인 것을 이 열에 쓰면 $\alpha_1 w_1 +_W \cdots +_W \alpha_n w_n = \alpha_1 w_1 + \cdots + \alpha_n w_n$이다.

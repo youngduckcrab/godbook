@@ -79,9 +79,23 @@ $(R, +)$는 아벨군이고 덧셈 표기로 쓰므로([[ring|환]]의 정의와
 **(5)** 정수배는 [[power-in-a-group|군의 거듭제곱]]의 (4)의 것이므로, 모든 $x \in R$에서 $1 \cdot x = x$, $0 \cdot x = 0$이고, 모든 자연수 $k$에서 $(k + 1) \cdot x = k \cdot x + x$, $(-k) \cdot x = k \cdot (-x)$이다. 이것을 아래에서 "정수배의 규칙"이라 부른다.
 
 먼저 자연수 $k$에 대하여, 모든 $x, y \in R$에서 $(k \cdot x)y = k \cdot (xy)$이고 $x(k \cdot y) = k \cdot (xy)$임을 $k$에 대한 [[mathematical-induction|수학적 귀납법]]으로 보인다. $k = 1$이면 정수배의 규칙에 의해 $(1 \cdot x)y = xy = 1 \cdot (xy)$이고 $x(1 \cdot y) = xy = 1 \cdot (xy)$이다. 자연수 $k$에서 두 등식이 모든 $x$, $y$에 대해 성립한다고 하자. 정수배의 규칙, 오른쪽 분배법칙, 귀납 가정, 다시 정수배의 규칙에 의해
-$$((k + 1) \cdot x)y = (k \cdot x + x)y = (k \cdot x)y + xy = k \cdot (xy) + xy = (k + 1) \cdot (xy)$$
+$$
+\begin{aligned}
+((k + 1) \cdot x)y &= (k \cdot x + x)y \\
+&= (k \cdot x)y + xy \\
+&= k \cdot (xy) + xy \\
+&= (k + 1) \cdot (xy)
+\end{aligned}
+$$
 이고, 같은 순서로 왼쪽 분배법칙을 쓰면
-$$x((k + 1) \cdot y) = x(k \cdot y + y) = x(k \cdot y) + xy = k \cdot (xy) + xy = (k + 1) \cdot (xy)$$
+$$
+\begin{aligned}
+x((k + 1) \cdot y) &= x(k \cdot y + y) \\
+&= x(k \cdot y) + xy \\
+&= k \cdot (xy) + xy \\
+&= (k + 1) \cdot (xy)
+\end{aligned}
+$$
 이다. 따라서 모든 자연수 $k$에서 두 등식이 성립한다.
 
 이제 정수 $n$을 생각한다. [[well-ordering-principle|정렬 원리]]의 진술에서 받아들인 삼분법 (Z5)에 의해 $n > 0$, $n = 0$, $n < 0$ 가운데 하나가 성립한다.
@@ -89,8 +103,22 @@ $$x((k + 1) \cdot y) = x(k \cdot y + y) = x(k \cdot y) + xy = k \cdot (xy) + xy 
 - $n > 0$이면 $n$은 자연수이고, 위에서 $x = a$, $y = b$로 두면 $(n \cdot a)b = n \cdot (ab) = a(n \cdot b)$이다.
 - $n = 0$이면 정수배의 규칙과 (1)에 의해 $(0 \cdot a)b = 0b = 0 = 0 \cdot (ab)$이고 $a(0 \cdot b) = a0 = 0$이다.
 - $n < 0$이면 양변에 $-n$을 더해 $0 < -n$이므로((Z7)) $m = -n$은 자연수이고 $n = -m$이다. 정수배의 규칙, 위의 자연수의 경우($x = -a$ 또는 $y = -b$), (2), 다시 정수배의 규칙에 의해
-$$((-m) \cdot a)b = (m \cdot (-a))b = m \cdot ((-a)b) = m \cdot (-(ab)) = (-m) \cdot (ab),$$
-$$a((-m) \cdot b) = a(m \cdot (-b)) = m \cdot (a(-b)) = m \cdot (-(ab)) = (-m) \cdot (ab)$$
+$$
+\begin{aligned}
+((-m) \cdot a)b &= (m \cdot (-a))b \\
+&= m \cdot ((-a)b) \\
+&= m \cdot (-(ab)) \\
+&= (-m) \cdot (ab),
+\end{aligned}
+$$
+$$
+\begin{aligned}
+a((-m) \cdot b) &= a(m \cdot (-b)) \\
+&= m \cdot (a(-b)) \\
+&= m \cdot (-(ab)) \\
+&= (-m) \cdot (ab)
+\end{aligned}
+$$
 이다.
 
 세 경우 모두 $(n \cdot a)b = n \cdot (ab) = a(n \cdot b)$이다.
@@ -106,7 +134,13 @@ $$a((-m) \cdot b) = a(m \cdot (-b)) = m \cdot (a(-b)) = m \cdot (-(ab)) = (-m) \
 
 :::example[두 합의 곱 펼치기]
 환 $R$의 원소 $a$, $b$에 대하여 $(a + b)(a - b)$를 펼쳐 봅니다. 오른쪽 분배법칙과 (4)에 의해
-$$(a + b)(a - b) = a(a - b) + b(a - b) = (aa - ab) + (ba - bb)$$
+$$
+\begin{aligned}
+&(a + b)(a - b) \\
+&\quad = a(a - b) + b(a - b) \\
+&\quad = (aa - ab) + (ba - bb)
+\end{aligned}
+$$
 입니다. $R$이 가환환이면 $ba = ab$이므로 오른쪽은 $(aa + (-(ab))) + (ab + (-(bb)))$입니다. 덧셈의 결합법칙을 두 번 쓰면 이것은 $aa + (((-(ab)) + ab) + (-(bb)))$이고, $(-(ab)) + ab = 0$이므로 $aa + (0 + (-(bb))) = aa - bb$입니다. 곧 가환환에서는 익숙한 공식 $(a + b)(a - b) = aa - bb$가 성립합니다. 가환이 아니면 $ab$와 $ba$가 지워지지 않을 수 있으므로 이 공식을 그대로 쓰지 않습니다.
 :::
 

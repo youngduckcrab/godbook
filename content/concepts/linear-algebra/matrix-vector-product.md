@@ -70,7 +70,7 @@ The following hold. $A$, $B$ are $m \times n$ matrices, $x$, $y \in \mathbb{R}^n
 **(1)의 증명.** $Ax$는 $k$번째 항이 $f_k = x_k \mathbf{a}_k$인 $\mathbb{R}^m$의 벡터의 열 $f_1, \dots, f_n$의 합이다. $\mathbb{R}^m = \mathbb{R}^{\{1, \dots, m\}}$이므로 [[standard-basis|표준기저]]의 (1)을 집합 $\{1, \dots, m\}$과 이 열에 쓰면, $j \in \{1, \dots, m\}$에서 $(Ax)(j) = f_1(j) + \cdots + f_n(j)$이다. 오른쪽은 $k$번째 항이 $f_k(j)$인 실수의 열의 합이다. 스칼라배는 값마다 하므로 $f_k(j) = x_k \cdot \mathbf{a}_k(j) = x_k a_{j,k}$이고, (K1)에 의해 이것은 $a_{j,k} x_k$이다. 따라서 이 실수의 열은 $k$번째 항이 $a_{j,k} x_k$인 실수의 열과 같고, 같은 열의 합은 같으므로 $(Ax)(j) = a_{j,1} x_1 + \cdots + a_{j,n} x_n$이다.
 
 **(2)의 증명.** $T_A$가 있다는 것은 진술에 적은 대로 (G)이다. (T-합): $x + y$의 $k$번째 값은 $x_k + y_k$이므로 $A(x + y)$는 $k$번째 항이 $(x_k + y_k)\mathbf{a}_k$인 벡터의 열의 합이다. (C1)을 실수의 열 $x_1, \dots, x_n$과 $y_1, \dots, y_n$, 벡터의 열 $\mathbf{a}_1, \dots, \mathbf{a}_n$에 쓰면
-$$Ax + Ay = (x_1 \mathbf{a}_1 + \cdots + x_n \mathbf{a}_n) + (y_1 \mathbf{a}_1 + \cdots + y_n \mathbf{a}_n) = (x_1 + y_1)\mathbf{a}_1 + \cdots + (x_n + y_n)\mathbf{a}_n = A(x + y)$$
+$$\begin{aligned} &Ax + Ay = (x_1 \mathbf{a}_1 + \cdots + x_n \mathbf{a}_n) \\ &\qquad + (y_1 \mathbf{a}_1 + \cdots + y_n \mathbf{a}_n) \\ &\quad = (x_1 + y_1)\mathbf{a}_1 + \cdots \\ &\qquad + (x_n + y_n)\mathbf{a}_n = A(x + y) \end{aligned}$$
 이다. 곧 $T_A(x + y) = T_A x + T_A y$이다. (T-배): $\alpha x$의 $k$번째 값은 $\alpha x_k$이므로 $A(\alpha x)$는 $k$번째 항이 $(\alpha x_k)\mathbf{a}_k$인 벡터의 열의 합이다. (C2)에서 $\gamma = \alpha$로 두면 $\alpha(Ax) = (\alpha x_1)\mathbf{a}_1 + \cdots + (\alpha x_n)\mathbf{a}_n = A(\alpha x)$이다. 곧 $T_A(\alpha x) = \alpha T_A x$이다. 두 조건이 모두 성립하므로 $T_A$는 [[linear-map|선형사상]]이다.
 
 **(3)의 증명.** [[standard-basis|표준기저]]의 진술에 의해 $e_k$의 $i$번째 값은 $i = k$이면 $1$이고 $i \ne k$이면 $0$이다. 따라서 $Ae_k$는 계수의 열이 $e_k$인 일차결합이고, $k$번째가 아닌 계수가 모두 $0$이므로 (C4)에 의해 $Ae_k = 1\mathbf{a}_k$이다. (V5)에 의해 $1\mathbf{a}_k = \mathbf{a}_k$이다. 다음으로 [[matrix|행렬]]의 (6)에 의해 $I_n$의 $k$번째 열은 $e_k$이므로, $I_n$의 열을 차례로 늘어놓은 벡터의 열은 모든 자리에서 벡터의 열 $e_1, \dots, e_n$과 항이 같으므로 같은 열이다. 따라서 $I_n x = x_1 e_1 + \cdots + x_n e_n$이고, 이것은 표준기저의 (3)에 의해 $x$이다. $T_{I_n}$과 $i_{\mathbb{R}^n}$은 정의역이 $\mathbb{R}^n$으로 같고 모든 $x$에서 $T_{I_n} x = I_n x = x = i_{\mathbb{R}^n}(x)$이므로([[inverse-function|항등함수]]의 정의), [[function|함수의 같음]]에 의해 $T_{I_n} = i_{\mathbb{R}^n}$이다.
@@ -88,13 +88,13 @@ $$Ax + Ay = (x_1 \mathbf{a}_1 + \cdots + x_n \mathbf{a}_n) + (y_1 \mathbf{a}_1 +
 
 :::example[열 규칙과 행 규칙으로 같은 곱 계산하기]
 $$
-A = \begin{pmatrix} 2 & -1 & 0 \\ 1 & 3 & 4 \end{pmatrix}, \qquad x = (3, 1, -2) \in \mathbb{R}^3
+\begin{gathered} A = \begin{pmatrix} 2 & -1 & 0 \\ 1 & 3 & 4 \end{pmatrix}, \\ x = (3, 1, -2) \in \mathbb{R}^3 \end{gathered}
 $$
 
 이라 합시다. 정의대로 열에 계수를 곱해 더하면
 
 $$
-Ax = 3(2, 1) + 1(-1, 3) + (-2)(0, 4) = (6, 3) + (-1, 3) + (0, -8) = (5, -2)
+\begin{aligned} Ax &= 3(2, 1) + 1(-1, 3) \\ &\quad + (-2)(0, 4) \\ &= (6, 3) + (-1, 3) + (0, -8) \\ &= (5, -2) \end{aligned}
 $$
 
 입니다. 행 규칙 (1)로 값을 하나씩 계산해도 첫째 값은 $2 \cdot 3 + (-1) \cdot 1 + 0 \cdot (-2) = 6 - 1 + 0 = 5$이고 둘째 값은 $1 \cdot 3 + 3 \cdot 1 + 4 \cdot (-2) = 3 + 3 - 8 = -2$로 같습니다. $A$는 $2 \times 3$ 행렬이므로 $A$와 $\mathbb{R}^2$의 원소, 예를 들어 $(1, 2)$의 곱은 정의되지 않습니다.

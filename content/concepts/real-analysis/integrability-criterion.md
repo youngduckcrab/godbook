@@ -85,8 +85,9 @@ $f \ge 0$인 그림으로 보면 $U(P, f) - L(P, f)$는 그래프를 덮는 직�
 거꾸로 $f$가 적분가능하다고 하고 $J = \int_a^b f = \underline{J} = \overline{J}$로 둔다. 양수 $\varepsilon$이 주어지면 $\varepsilon/2$는 양수이므로, [[lower-and-upper-integrals|하적분과 상적분]]의 (4)에 의해 $J - \varepsilon/2 < L(R, f)$와 $U(R, f) < J + \varepsilon/2$가 함께 성립하는 분할 $R$이 있다(그 항목의 $P_1 \cup P_2$). 첫 부등식에서 (3)의 (iii)에 의해 $-L(R, f) < -(J - \varepsilon/2)$이고, 이것과 둘째 부등식을 (2)의 (iv)로 더하면
 $$
 \begin{aligned}
-U(R, f) - L(R, f) &< (J + \varepsilon/2) - (J - \varepsilon/2) \\
-&= \varepsilon/2 + \varepsilon/2 = \varepsilon
+&U(R, f) - L(R, f) \\
+&\quad < (J + \varepsilon/2) - (J - \varepsilon/2) \\
+&\quad = \varepsilon/2 + \varepsilon/2 = \varepsilon
 \end{aligned}
 $$
 이다(가운데 등식은 (K1), (K2), (K9), (K12)의 (iv)). 그러므로 $R$이 찾는 분할이다.
@@ -116,8 +117,10 @@ $f : [0, 3] \to \mathbb{R}$를 $x < 2$이면 $f(x) = 0$, $2 \le x$이면 $f(x) =
 ([[upper-bound-and-supremum|상계와 상한]]의 (2)에 의해 최솟값과 최댓값이 하한과 상한입니다.) [[finite-sum-of-reals|실수의 유한 합]]의 (2), (3)으로 세 항을 더하면
 $$
 \begin{aligned}
-L(P, f) &= 0 \cdot (2 - t) + 0 \cdot t + 1 \cdot 1 = 1, \\
-U(P, f) &= 0 \cdot (2 - t) + 1 \cdot t + 1 \cdot 1 = 1 + t
+L(P, f) &= 0 \cdot (2 - t) + 0 \cdot t + 1 \cdot 1 \\
+&= 1, \\
+U(P, f) &= 0 \cdot (2 - t) + 1 \cdot t + 1 \cdot 1 \\
+&= 1 + t
 \end{aligned}
 $$
 입니다. 따라서 $L(P, f) \le 1 \le U(P, f)$이고 $U(P, f) - L(P, f) = t < \varepsilon$입니다. (4)를 $I = 1$에 쓰면 $f$는 적분가능하고 $\int_0^3 f = 1$입니다. 뛰는 점 $2$를 짧은 작은 구간 하나에 가두면 틈이 그 구간의 길이만큼만 남습니다.

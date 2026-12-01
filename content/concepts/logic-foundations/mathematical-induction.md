@@ -68,7 +68,14 @@ That this form is valid, that is, that the conclusion follows from the basis ste
 **증명.** (기초 단계) $S_1$은 $1^2 + 1 = 2$가 짝수라는 것이다. $2 = 2 \cdot 1$이므로 짝수이다.
 
 (귀납 단계) 임의의 자연수 $k$를 하나 잡는다. $S_k \Rightarrow S_{k+1}$을 직접 증명한다. $S_k$, 곧 $k^2 + k$가 짝수라고 가정한다(귀납 가정). 짝수의 정의에 의해 $k^2 + k = 2a$인 정수 $a$가 있다. 그러면
-$$(k+1)^2 + (k+1) = k^2 + 2k + 1 + k + 1 = (k^2 + k) + 2(k+1) = 2a + 2(k+1) = 2\bigl(a + k + 1\bigr)$$
+$$
+\begin{aligned}
+&(k+1)^2 + (k+1) \\
+&\quad = k^2 + 2k + 1 + k + 1 \\
+&\quad = (k^2 + k) + 2(k+1) \\
+&\quad = 2a + 2(k+1) = 2\bigl(a + k + 1\bigr)
+\end{aligned}
+$$
 이다. 정수의 합은 정수이므로([[even-and-odd]]에서 증명 없이 받아들임) $a + k + 1$은 정수이고, 따라서 $(k+1)^2 + (k+1)$은 짝수이다. 곧 $S_{k+1}$이 참이다. 이로써 $S_k \Rightarrow S_{k+1}$이 증명되었다.
 
 기초 단계와 귀납 단계에 의해 모든 자연수 $n$에 대하여 $n^2 + n$은 짝수이다. $\blacksquare$

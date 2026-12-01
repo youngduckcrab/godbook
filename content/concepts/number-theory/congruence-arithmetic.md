@@ -81,11 +81,23 @@ $a \equiv b \pmod n$과 $c \equiv d \pmod n$을 각각 정의대로 풀어 식 �
 (1), (2), (4)에서는 $a \equiv b \pmod n$이므로 [[congruence-modulo-n|합동]]의 정의에 의해 $n \mid (a - b)$이고, [[divisibility|나누어떨어짐]]의 정의에 의해 $a - b = nx$인 정수 $x$가 있다. 같은 이유로 $c - d = ny$인 정수 $y$가 있다. (3), (5), (6)은 이 $x$, $y$를 쓰지 않는다.
 
 **(1)** 두 식을 더하면
-$$(a + c) - (b + d) = (a - b) + (c - d) = nx + ny = n(x + y)$$
+$$
+\begin{aligned}
+&(a + c) - (b + d) \\
+&\quad = (a - b) + (c - d) \\
+&\quad = nx + ny = n(x + y)
+\end{aligned}
+$$
 이다. $x + y$는 정수이므로 $n \mid ((a + c) - (b + d))$이고 $a + c \equiv b + d \pmod n$이다.
 
 **(2)** 분배법칙으로 전개하면 $a(c - d) + d(a - b) = ac - ad + da - db$이다. 곱셈의 교환법칙에 의해 $ad = da$이므로 이는 $ac - db = ac - bd$이다. 따라서
-$$ac - bd = a(c - d) + d(a - b) = a \cdot ny + d \cdot nx = n(ay + dx)$$
+$$
+\begin{aligned}
+ac - bd &= a(c - d) + d(a - b) \\
+&= a \cdot ny + d \cdot nx \\
+&= n(ay + dx)
+\end{aligned}
+$$
 이다. $ay + dx$는 정수이므로 $n \mid (ac - bd)$이고 $ac \equiv bd \pmod n$이다.
 
 **(3)** 자연수 $k$에 대한 명제 $S_k$를 "길이 $k$인 정수의 열 $a_1, \dots, a_k$와 $b_1, \dots, b_k$가 모든 $i$에서 $a_i \equiv b_i \pmod n$이면 $a_1 \cdots a_k \equiv b_1 \cdots b_k \pmod n$이다"로 두고 [[mathematical-induction|수학적 귀납법]]으로 모든 $k$에 대하여 $S_k$가 참임을 보인다.
@@ -93,11 +105,22 @@ $$ac - bd = a(c - d) + d(a - b) = a \cdot ny + d \cdot nx = n(ay + dx)$$
 기초 단계 $k = 1$: [[finite-product|유한 곱]]의 정의에 의해 길이 $1$인 열의 곱은 그 열의 유일한 항이다. 따라서 두 열의 곱은 각각 $a_1$과 $b_1$이다. 가정이 $a_1 \equiv b_1 \pmod n$이므로 $S_1$이 참이다.
 
 귀납 단계: 자연수 $k$에 대하여 $S_k$가 참이라고 가정한다. 길이 $k + 1$인 두 열 $a_1, \dots, a_{k+1}$과 $b_1, \dots, b_{k+1}$이 모든 $i \in \{1, \dots, k + 1\}$에서 $a_i \equiv b_i \pmod n$을 만족한다고 하자. 두 열의 처음 $k$개로 이루어진 길이 $k$인 열은 모든 $i \in \{1, \dots, k\}$에서 $a_i \equiv b_i \pmod n$을 만족하므로 귀납 가정 $S_k$에 의해 $A = a_1 \cdots a_k$와 $B = b_1 \cdots b_k$는 $A \equiv B \pmod n$이다. 유한 곱의 정의에 의해
-$$a_1 \cdots a_{k+1} = A \cdot a_{k+1}, \qquad b_1 \cdots b_{k+1} = B \cdot b_{k+1}$$
+$$
+\begin{gathered}
+a_1 \cdots a_{k+1} = A \cdot a_{k+1}, \\
+b_1 \cdots b_{k+1} = B \cdot b_{k+1}
+\end{gathered}
+$$
 이다. $A$, $B$는 정수이다([[finite-product]]의 (P1)). $A \equiv B \pmod n$이고 $a_{k+1} \equiv b_{k+1} \pmod n$이므로 (2)를 $(a, b, c, d) = (A, B, a_{k+1}, b_{k+1})$에 적용하면 $A \cdot a_{k+1} \equiv B \cdot b_{k+1} \pmod n$이다. 곧 $S_{k+1}$이 참이다. 따라서 모든 자연수 $k$에 대하여 $S_k$가 참이다.
 
 **(4)** (1)에서와 같이 $a - b = nx$, $c - d = ny$이므로
-$$(a - c) - (b - d) = (a - b) - (c - d) = nx - ny = n(x - y)$$
+$$
+\begin{aligned}
+&(a - c) - (b - d) \\
+&\quad = (a - b) - (c - d) \\
+&\quad = nx - ny = n(x - y)
+\end{aligned}
+$$
 이다. $x - y$는 정수이므로 $a - c \equiv b - d \pmod n$이다.
 
 **(5)** $a \equiv b \pmod n$이라 하고 $k$를 자연수라 하자. 모든 $i \in \{1, \dots, k\}$에 대하여 $u_i = a$, $v_i = b$로 둔 길이 $k$인 두 열 $u_1, \dots, u_k$와 $v_1, \dots, v_k$를 생각한다. 모든 $i$에서 $u_i \equiv v_i \pmod n$이므로 (3)에 의해 이 두 열의 곱이 합동이다. 정의에 의해 이 곱은 각각 $a^k$와 $b^k$이므로 $a^k \equiv b^k \pmod n$이다.

@@ -114,9 +114,13 @@ $\mathbb{Z}$가 환 $\mathbb{R}$의 부분환이라는 것은 부분환의 (4)�
 (8)의 (ii) [[subgroup|부분군]]의 (1)에 의해 $0 \in I$이고 $0 \in J$이므로 $0 = 0 + 0 \in I + J$이다. $x, y \in I + J$이면 $x = a + b$, $y = a' + b'$인 $a, a' \in I$와 $b, b' \in J$가 있다. [[group-basic-properties|군의 기본 성질]]의 (6)을 덧셈 표기로 읽고 덧셈의 교환법칙을 쓰면 $-(a' + b') = (-b') + (-a') = (-a') + (-b')$이다. 덧셈의 결합법칙과 교환법칙을 한 번씩 써서
 $$
 \begin{aligned}
-x - y &= (a + b) + \bigl((-a') + (-b')\bigr) = a + \Bigl(b + \bigl((-a') + (-b')\bigr)\Bigr) \\
-&= a + \Bigl(\bigl(b + (-a')\bigr) + (-b')\Bigr) = a + \Bigl(\bigl((-a') + b\bigr) + (-b')\Bigr) \\
-&= a + \Bigl((-a') + \bigl(b + (-b')\bigr)\Bigr) = \bigl(a + (-a')\bigr) + \bigl(b + (-b')\bigr) = (a - a') + (b - b')
+x - y &= (a + b) + \bigl((-a') + (-b')\bigr) \\
+&= a + \Bigl(b + \bigl((-a') + (-b')\bigr)\Bigr) \\
+&= a + \Bigl(\bigl(b + (-a')\bigr) + (-b')\Bigr) \\
+&= a + \Bigl(\bigl((-a') + b\bigr) + (-b')\Bigr) \\
+&= a + \Bigl((-a') + \bigl(b + (-b')\bigr)\Bigr) \\
+&= \bigl(a + (-a')\bigr) + \bigl(b + (-b')\bigr) \\
+&= (a - a') + (b - b')
 \end{aligned}
 $$
 이고, (1)에 의해 $a - a' \in I$, $b - b' \in J$이므로 $x - y \in I + J$이다. $r \in R$이면 분배법칙에 의해 $rx = ra + rb$이고 $xr = ar + br$이며, 흡수에 의해 $ra, ar \in I$이고 $rb, br \in J$이므로 $rx, xr \in I + J$이다. (1)에 의해 $I + J$는 아이디얼이다. $a \in I$이면 $a = a + 0$이고 $0 \in J$이므로 $a \in I + J$이다. $b \in J$이면 $b = 0 + b$이고 $0 \in I$이므로 $b \in I + J$이다. $K$가 $I \subseteq K$, $J \subseteq K$인 아이디얼이고 $a \in I$, $b \in J$이면 $a, b \in K$이고 $K$는 $(R, +)$의 부분군이므로 덧셈에 닫혀 있어 $a + b \in K$이다. 따라서 $I + J \subseteq K$이다.

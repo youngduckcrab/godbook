@@ -87,11 +87,24 @@ The following hold.
 **(1)** 몫환의 (4)의 (i)과 (ii)이다. $R/R$은 몫환의 (4)의 (iii)에 의해 영환이고, 영환은 [[ring|환]]의 (1)에 의해 단위원을 갖는 환이 아니다. 정역과 체는 단위원을 갖는 환이어야 하므로([[integral-domain|정역]]과 [[field|체]]의 정의) $R/R$은 둘 다 아니다.
 
 **(2)** $M$이 극대 아이디얼이라 하자. $M$은 진아이디얼이므로 (1)에 의해 $R/M$은 단위원 $1 + M$을 갖는 가환환이다. $X \in R/M$이고 $X \ne 0 + M$이라 하자. $X = a + M$인 $a \in R$이 있고, 몫환의 (3)에 의해 $a \notin M$이다. $J = aR + M$이라 하자. 아이디얼의 (6)의 (i)에 의해 $aR$은 아이디얼이고, (8)의 (ii)에 의해 $J$는 $aR \subseteq J$, $M \subseteq J$인 아이디얼이다. 아이디얼의 (6)의 (ii)에 의해 $a \in aR \subseteq J$이고 $a \notin M$이므로 $J \ne M$이다. $M$이 극대 아이디얼이므로 $J = R$이고, 따라서 $1 \in J$이다. 곧 $1 = x + m$인 $x \in aR$, $m \in M$이 있고, $x = ar$인 $r \in R$이 있다. $(R, +)$에서 $1 - ar = (ar + m) - ar = m$이므로(덧셈의 교환법칙, 결합법칙과 $-(ar) + ar = 0$) $1 - ar \in M$이다. 몫환의 (3)과 (2)에 의해
-$$1 + M = ar + M = (a + M)(r + M)$$
+$$
+\begin{aligned}
+1 + M &= ar + M \\
+&= (a + M)(r + M)
+\end{aligned}
+$$
 이고, $R/M$이 가환환이므로 $(r + M)(a + M) = 1 + M$이다. 따라서 $X = a + M$은 $R/M$의 가역원이다. $0$이 아닌 $R/M$의 모든 원소가 가역원이므로 체의 정의에 의해 $R/M$은 체이다.
 
 거꾸로 $R/M$이 체라 하자. 체는 단위원을 갖는 환이므로 몫환의 (4)의 (ii)에 의해 $M$은 진아이디얼이다. $J$가 $M \subseteq J$인 아이디얼이고 $J \ne M$이라 하자. $M \subseteq J$이고 $J \ne M$이므로 $a \in J$이고 $a \notin M$인 $a$가 있다. 몫환의 (3)에 의해 $a + M \ne 0 + M$이므로 $a + M$은 가역원이고, $(a + M)(b + M) = 1 + M$인 $b + M \in R/M$이 있다. 몫환의 (2)에 의해 $ab + M = 1 + M$이고, 몫환의 (3)에 의해 $ab - 1 \in M \subseteq J$이다. 아이디얼의 오른쪽 흡수에 의해 $ab \in J$이다. [[group-basic-properties|군의 기본 성질]]의 (5), (6)을 덧셈 표기로 읽으면 $-(ab - 1) = 1 + (-(ab))$이므로
-$$ab + \bigl(-(ab - 1)\bigr) = ab + \bigl(1 + (-(ab))\bigr) = ab + \bigl((-(ab)) + 1\bigr) = \bigl(ab + (-(ab))\bigr) + 1 = 0 + 1 = 1$$
+$$
+\begin{aligned}
+&ab + \bigl(-(ab - 1)\bigr) \\
+&\quad = ab + \bigl(1 + (-(ab))\bigr) \\
+&\quad = ab + \bigl((-(ab)) + 1\bigr) \\
+&\quad = \bigl(ab + (-(ab))\bigr) + 1 \\
+&\quad = 0 + 1 = 1
+\end{aligned}
+$$
 이고, $J$는 $(R, +)$의 부분군이므로 $1 = ab - (ab - 1) \in J$이다([[subgroup|부분군]]의 (2)와 닫혀 있음). 아이디얼의 (4)에 의해 $J = R$이다. 따라서 $M \subseteq J$인 아이디얼 $J$는 $M$이거나 $R$이고, $M$은 극대 아이디얼이다.
 
 **(3)** $P$가 소 아이디얼이라 하자. $P$는 진아이디얼이므로 (1)에 의해 $R/P$는 단위원을 갖는 가환환이다. $X, Y \in R/P$이고 $XY = 0 + P$라 하자. $X = a + P$, $Y = b + P$인 $a, b \in R$이 있고, 몫환의 (2)에 의해 $ab + P = 0 + P$, 몫환의 (3)에 의해 $ab \in P$이다. 소 아이디얼의 정의에 의해 $a \in P$이거나 $b \in P$이고, 몫환의 (3)에 의해 $X = 0 + P$이거나 $Y = 0 + P$이다. [[integral-domain|정역]]의 정의에 의해 $R/P$는 정역이다.

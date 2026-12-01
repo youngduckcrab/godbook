@@ -67,9 +67,9 @@ $X$가 $Y$의 역행렬임을 보이려면 $XY$와 $YX$가 알맞은 크기의 �
 **(2)의 증명.** $A^{-1}$은 $n \times m$ 행렬이고 역행렬의 정의에 의해 $AA^{-1} = I_m$, $A^{-1}A = I_n$이다. 역행렬의 판정을 $X = A^{-1}$ ($n \times m$), $Y = A$ ($m \times n$)에 쓰면, $YX = AA^{-1} = I_m$이고 $XY = A^{-1}A = I_n$이므로 $A^{-1}$은 가역이고 $(A^{-1})^{-1} = A$이다.
 
 **(3)의 증명.** $B^{-1}$은 $r \times n$, $A^{-1}$은 $n \times m$ 행렬이므로 $B^{-1}A^{-1}$은 $r \times m$ 행렬이다. 결합법칙과 역행렬의 정의, 단위행렬 법칙에 의해
-$$(B^{-1}A^{-1})(AB) = B^{-1}(A^{-1}(AB)) = B^{-1}((A^{-1}A)B) = B^{-1}(I_n B) = B^{-1}B = I_r$$
+$$\begin{aligned} &(B^{-1}A^{-1})(AB) = B^{-1}(A^{-1}(AB)) \\ &\quad = B^{-1}((A^{-1}A)B) = B^{-1}(I_n B) \\ &\quad = B^{-1}B = I_r \end{aligned}$$
 이다. 첫째 등호는 $B^{-1}A^{-1}$ ($r \times m$)과 $AB$ ($m \times r$)를 결합법칙으로 다시 묶은 것이고, 둘째 등호도 $A^{-1}$, $A$, $B$에 결합법칙을 쓴 것이다. 셋째 등호는 $A^{-1}A = I_n$, 넷째 등호는 $B$가 $n \times r$이므로 단위행렬 법칙, 다섯째 등호는 $B^{-1}B = I_r$이다. 같은 방법으로
-$$(AB)(B^{-1}A^{-1}) = A(B(B^{-1}A^{-1})) = A((BB^{-1})A^{-1}) = A(I_n A^{-1}) = AA^{-1} = I_m$$
+$$\begin{aligned} &(AB)(B^{-1}A^{-1}) = A(B(B^{-1}A^{-1})) \\ &\quad = A((BB^{-1})A^{-1}) = A(I_n A^{-1}) \\ &\quad = AA^{-1} = I_m \end{aligned}$$
 이다. 여기서 $BB^{-1} = I_n$이고, $A^{-1}$이 $n \times m$이므로 단위행렬 법칙에 의해 $I_n A^{-1} = A^{-1}$이다. 역행렬의 판정을 $X = AB$ ($m \times r$), $Y = B^{-1}A^{-1}$ ($r \times m$)에 쓰면 $AB$는 가역이고 $(AB)^{-1} = B^{-1}A^{-1}$이다.
 
 **(4)의 증명.** $A^T$는 $n \times m$, $(A^{-1})^T$는 $m \times n$ 행렬이다. [[transpose|전치행렬]]의 (4)를 $m \times n$ 행렬 $A$와 $n \times m$ 행렬 $A^{-1}$에 쓰고, 전치행렬의 (3)을 쓰면
@@ -85,7 +85,7 @@ $$A^T (A^{-1})^T = (A^{-1}A)^T = I_n^T = I_n$$
 
 :::example[곱의 역행렬은 순서를 바꾸어 곱한다]
 $$
-A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}, \quad A^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}, \qquad B = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}, \quad B^{-1} = \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix}
+\begin{aligned} A &= \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}, \\ A^{-1} &= \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}, \\ B &= \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}, \\ B^{-1} &= \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix} \end{aligned}
 $$
 
 이라 합시다. $A^{-1}$은 [[invertible-matrix|가역행렬과 역행렬]]의 예시에서 확인한 것입니다. $B$의 경우 $BB^{-1}$의 열은 $1(1, 0) + 0(1, 1) = (1, 0)$과 $(-1)(1, 0) + 1(1, 1) = (0, 1)$이고, $B^{-1}B$의 열은 $1(1, 0) + 0(-1, 1) = (1, 0)$과 $1(1, 0) + 1(-1, 1) = (0, 1)$이므로 두 곱이 모두 $I_2$입니다.

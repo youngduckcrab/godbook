@@ -64,7 +64,7 @@ Let $V$ be a vector space, $n$ a natural number, and $\mathcal{A} = a_1, \dots, 
 **(2)의 증명.** [[isomorphism|동형사상]]의 (4)에 의해 $i_V$는 동형사상이다. [[composition-of-linear-maps|선형사상의 합성]]의 (2)에 의해 $i_V \circ i_V = i_V$이므로, 동형사상의 (1)을 $T = S = i_V$에 쓰면 $i_V$의 역함수는 $i_V$이다. 기저 행렬 항목의 (6)을 $T = i_V$, 정의역의 기저 $\mathcal{A}$, 공역의 기저 $\mathcal{B}$에 쓰면 $[i_V]_{\mathcal{B}\mathcal{A}}$는 가역이고 그 역행렬은 $[i_V^{-1}]_{\mathcal{A}\mathcal{B}} = [i_V]_{\mathcal{A}\mathcal{B}}$이다.
 
 **(3)의 증명.** 선형사상의 합성의 (2)에 의해 $T \circ i_V = T$이고 $i_V \circ T = T$이므로 $T = i_V \circ (T \circ i_V)$이다. 선형사상의 합성의 (1)에 의해 $T \circ i_V$는 선형사상이다. 기저 행렬 항목의 (4)를 안쪽 사상 $i_V$(기저 $\mathcal{A}$에서 $\mathcal{B}$로)와 바깥 사상 $T$(기저 $\mathcal{B}$에서 $\mathcal{B}$로)에 쓰면 $[T \circ i_V]_{\mathcal{B}\mathcal{A}} = [T]_{\mathcal{B}}[i_V]_{\mathcal{B}\mathcal{A}} = [T]_{\mathcal{B}}Q$이다. 같은 (4)를 안쪽 사상 $T \circ i_V$(기저 $\mathcal{A}$에서 $\mathcal{B}$로)와 바깥 사상 $i_V$(기저 $\mathcal{B}$에서 $\mathcal{A}$로)에 쓰면
-$$[T]_{\mathcal{A}} = [i_V \circ (T \circ i_V)]_{\mathcal{A}\mathcal{A}} = [i_V]_{\mathcal{A}\mathcal{B}}[T \circ i_V]_{\mathcal{B}\mathcal{A}} = [i_V]_{\mathcal{A}\mathcal{B}}\bigl([T]_{\mathcal{B}}Q\bigr)$$
+$$\begin{aligned} [T]_{\mathcal{A}} &= [i_V \circ (T \circ i_V)]_{\mathcal{A}\mathcal{A}} \\ &= [i_V]_{\mathcal{A}\mathcal{B}}[T \circ i_V]_{\mathcal{B}\mathcal{A}} \\ &= [i_V]_{\mathcal{A}\mathcal{B}}\bigl([T]_{\mathcal{B}}Q\bigr) \end{aligned}$$
 이다. (2)에 의해 $[i_V]_{\mathcal{A}\mathcal{B}} = Q^{-1}$이므로 $[T]_{\mathcal{A}} = Q^{-1}[T]_{\mathcal{B}}Q$이다.
 
 **(4)의 증명.** 아래의 행렬은 모두 $n \times n$ 행렬이다. 가역 $n \times n$ 행렬의 역행렬은 [[invertible-matrix|가역행렬과 역행렬]]의 (1)에 의해 $n \times n$ 행렬이고 $QQ^{-1} = Q^{-1}Q = I_n$을 만족한다. 곱의 괄호는 행렬 곱의 성질의 (1)(결합법칙)에 의해 어떻게 쳐도 같다. 동치관계의 세 조건을 차례로 보인다.
@@ -72,15 +72,15 @@ $$[T]_{\mathcal{A}} = [i_V \circ (T \circ i_V)]_{\mathcal{A}\mathcal{A}} = [i_V]
 반사성: [[inverse-matrix-properties|역행렬의 성질]]의 (1)에 의해 $I_n$은 가역이고 $I_n^{-1} = I_n$이며, 행렬 곱의 성질의 (4)에 의해 $I_n^{-1}AI_n = I_n A I_n = A$이다. 따라서 $A$는 $A$와 닮았다.
 
 대칭성: $A = Q^{-1}BQ$라 하자. $P = Q^{-1}$로 두면 역행렬의 성질의 (2)에 의해 $P$는 가역이고 $P^{-1} = Q$이다. 그러면
-$$P^{-1}AP = Q(Q^{-1}BQ)Q^{-1} = (QQ^{-1})B(QQ^{-1}) = I_n B I_n = B$$
+$$\begin{aligned} P^{-1}AP &= Q(Q^{-1}BQ)Q^{-1} \\ &= (QQ^{-1})B(QQ^{-1}) \\ &= I_n B I_n = B \end{aligned}$$
 이다(마지막 등호는 행렬 곱의 성질의 (4)). 따라서 $B$는 $A$와 닮았다.
 
 추이성: $A = Q^{-1}BQ$이고 $B = R^{-1}CR$이라 하자($Q$, $R$은 가역 $n \times n$ 행렬). 역행렬의 성질의 (3)에 의해 $RQ$는 가역이고 $(RQ)^{-1} = Q^{-1}R^{-1}$이므로
-$$A = Q^{-1}(R^{-1}CR)Q = (Q^{-1}R^{-1})C(RQ) = (RQ)^{-1}C(RQ)$$
+$$\begin{aligned} A &= Q^{-1}(R^{-1}CR)Q \\ &= (Q^{-1}R^{-1})C(RQ) \\ &= (RQ)^{-1}C(RQ) \end{aligned}$$
 이다. 따라서 $A$는 $C$와 닮았다. [[equivalence-relation|동치관계]]의 정의에 의해 닮음은 동치관계이다.
 
 **(5)의 증명.** $v$가 $\lambda$에 속하는 $B$의 고유벡터라 하자. [[eigenvalue-and-eigenvector|고윳값과 고유벡터]]의 정의에 의해 $Bv = \lambda v$이고 $v \ne 0$이다. [[matrix-product|행렬의 곱]]의 (1)과 가역행렬과 역행렬의 (1), [[matrix-vector-product|행렬과 벡터의 곱]]의 (3)에 의해 $Q(Q^{-1}v) = (QQ^{-1})v = I_n v = v$이다. 행렬의 곱의 (1)을 거듭 쓰면
-$$A(Q^{-1}v) = \bigl(Q^{-1}(BQ)\bigr)(Q^{-1}v) = Q^{-1}\Bigl(B\bigl(Q(Q^{-1}v)\bigr)\Bigr) = Q^{-1}(Bv) = Q^{-1}(\lambda v) = \lambda(Q^{-1}v)$$
+$$\begin{aligned} A(Q^{-1}v) &= \bigl(Q^{-1}(BQ)\bigr)(Q^{-1}v) \\ &= Q^{-1}\Bigl(B\bigl(Q(Q^{-1}v)\bigr)\Bigr) \\ &= Q^{-1}(Bv) \\ &= Q^{-1}(\lambda v) = \lambda(Q^{-1}v) \end{aligned}$$
 이다. 마지막 등호는 행렬과 벡터의 곱의 (2)이다. $Q^{-1}v = 0$이라면 $T_Q$가 선형사상이므로 [[linear-map|선형사상]]의 (T1)에 의해 $v = Q(Q^{-1}v) = Q0 = 0$이 되어 $v \ne 0$에 어긋난다. 따라서 $Q^{-1}v \ne 0$이고 $Q^{-1}v$는 $\lambda$에 속하는 $A$의 고유벡터이다.
 
 $w$가 $\lambda$에 속하는 $A$의 고유벡터라 하자. (4)의 대칭성의 증명에 의해 $P = Q^{-1}$은 가역이고 $P^{-1} = Q$이며 $B = P^{-1}AP$이다. 앞 문단을 $B$, $A$, $Q$ 대신 $A$, $B$, $P$에 쓰면 $P^{-1}w = Qw$는 $\lambda$에 속하는 $B$의 고유벡터이다.

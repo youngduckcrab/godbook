@@ -36,7 +36,7 @@ $G$가 [[group|군]]이고 $e$가 그 항등원이라 하자. 곱 $xy$, 역원 $
 1. (짧은 열) 빈 곱은 $e$이다. 길이 $1$인 열 $a_1$의 곱은 $a_1$이고, 길이 $2$인 열 $a_1, a_2$의 곱은 군의 곱 $a_1 a_2$이며, 길이 $3$인 열 $a_1, a_2, a_3$의 곱은 군의 표기의 $a_1 a_2 a_3 = (a_1 a_2) a_3$이다.
 2. (끝항 떼기) 길이 $n + 1$인 열 $a_1, \dots, a_{n+1}$에 대하여 $a_1 \cdots a_{n+1} = (a_1 \cdots a_n)\,a_{n+1}$이다. 오른쪽의 $a_1 \cdots a_n$은 처음 $n$개의 곱이다.
 3. (이어 붙이기) $a_1, \dots, a_m$과 $b_1, \dots, b_n$이 열일 때, $c_i = a_i$ ($1 \le i \le m$), $c_{m+j} = b_j$ ($1 \le j \le n$)로 정한 길이 $m + n$인 열 $c_1, \dots, c_{m+n}$을 두 열을 **이어 붙인 열**(concatenation)이라 한다. 그러면
-   $$(a_1 \cdots a_m)(b_1 \cdots b_n) = c_1 \cdots c_{m+n}$$
+   $$\begin{aligned} &(a_1 \cdots a_m)(b_1 \cdots b_n) \\ &\quad = c_1 \cdots c_{m+n} \end{aligned}$$
    이다. 이것을 **일반 결합법칙**(generalized associative law)이라고도 한다.
 4. (맨 앞 떼기) $n \ge 1$이고 $a_1, \dots, a_n$이 열이라 하자. $b_j = a_{j+1}$ ($1 \le j \le n - 1$)로 정한 길이 $n - 1$인 열의 곱을 $a_2 \cdots a_n$으로 쓴다($n = 1$이면 빈 곱 $e$이다). 그러면 $a_1 \cdots a_n = a_1 (a_2 \cdots a_n)$이다.
 5. (역원) 열 $a_1, \dots, a_n$에 대하여 $h_j = (a_{n+1-j})^{-1}$ ($1 \le j \le n$)로 정한 열의 곱을 $a_n^{-1} \cdots a_1^{-1}$로 쓴다. 그러면

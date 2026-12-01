@@ -59,7 +59,12 @@ $n \ge 2$이면 [[multiplication-permutes-reduced-residues]]의 3을 쓰려면 $
 **$n \ge 2$일 때.** $k = \varphi(n)$이라 하자. [[euler-phi-function]]의 2에 의해 $k$는 자연수이고, 같은 항목의 1에 의해 $P_n$은 원소를 $k$개 가지므로 [[finite-set]]의 정의에 의해 전단사 $b : \{1, \dots, k\} \to P_n$이 있다. $P_n \subseteq \mathbb{Z}$이므로 [[function]]의 진술에 의해 이 $b$를 길이 $k$인 정수의 열 $b_1, \dots, b_k$로 볼 수 있고 $Q = b_1 b_2 \cdots b_k$라 하자. $Q$는 정수이다((P1), [[finite-product]]).
 
 [[multiplication-permutes-reduced-residues]]의 3을 $x$와 이 $b$에 쓰면 ($n \ge 2$이고 $\gcd(x, n) = 1$이므로)
-$$(x b_1)(x b_2) \cdots (x b_k) \equiv b_1 b_2 \cdots b_k = Q \pmod n$$
+$$
+\begin{aligned}
+&(x b_1)(x b_2) \cdots (x b_k) \\
+&\quad \equiv b_1 b_2 \cdots b_k = Q \pmod n
+\end{aligned}
+$$
 이다. [[finite-product-of-products]]의 2에 의해 왼쪽은 $x^k \cdot Q$와 같다. 따라서
 $$x^k Q \equiv Q \pmod n$$
 이다. 이제 $Q$가 $n$과 서로소임을 보인다. 각 $b_i$는 $P_n$의 원소이므로 $\gcd(b_i, n) = 1$이고, [[coprime-to-modulus]]의 3에 의해 $\gcd(Q, n) = 1$이다. $x^k$는 정수이므로((P1), 정수들의 곱이다) $Q = 1 \cdot Q$를 써서 $x^k Q \equiv 1 \cdot Q \pmod n$이고, $\gcd(Q, n) = 1$이므로 [[congruence-cancellation|합동식의 소거 법칙]]에 의해 $x^k \equiv 1 \pmod n$이다. $k = \varphi(n)$이므로 $x^{\varphi(n)} \equiv 1 \pmod n$이다. $\blacksquare$

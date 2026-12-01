@@ -90,7 +90,7 @@ This entry does not address whether the reduced echelon form row equivalent to $
 경우 1: $r < i \le m$인 모든 $i$에서 $d_i = 0$이다. $M$이 같은 $r$과 $\ell$로 기약 사다리꼴임을 보인다. (가) $1 \le j \le r$이면 $1 \le \ell_j \le n \le n + 1$이고 $M$의 $(j, \ell_j)$ 성분은 $u_{j,\ell_j} \ne 0$이다. $k \in \{1, \dots, n + 1\}$이고 $k < \ell_j$이면 $k < \ell_j \le n$이므로 $k \le n$이고 $(j, k)$ 성분은 $u_{j,k} = 0$이다. (나)는 $U$에서와 같다. (다) $r < j \le m$이면 $k \le n$에서 $(j, k)$ 성분은 $U$의 $j$번째 행이 영행이므로 $0$이고, $(j, n + 1)$ 성분은 $d_j = 0$이다. (라) $1 \le j \le r$이면 $\ell_j \le n$이므로 $M$의 $\ell_j$번째 열은 $U$의 $\ell_j$번째 열이고 $e_j$이다. 따라서 $E = E'$으로 두면 $EA = M$은 기약 사다리꼴이다.
 
 경우 2: $r < i \le m$인 어떤 $i$에서 $d_i \ne 0$이다. 그러면 (Z6)에 의해 $r < m$이므로 (1)에 의해 $1 \le j \le r$에서 $Fe_j = e_j$이고 $Fd = e_{r+1}$인 기본행렬의 곱 $F$가 있다. 사다리꼴 항목의 (3)에 의해 $U$의 각 열 $\mathbf{u}_k$는 $\operatorname{span}(e_1, \dots, e_r)$에 속하므로, 어떤 실수의 열 $\beta_1, \dots, \beta_r$로 $\mathbf{u}_k = \beta_1 e_1 + \cdots + \beta_r e_r$이다([[linear-combination-and-span|생성]]의 정의). $T_F$는 선형사상이므로 [[linear-map|선형사상]]의 (T5)에 의해 $F\mathbf{u}_k = \beta_1 Fe_1 + \cdots + \beta_r Fe_r = \beta_1 e_1 + \cdots + \beta_r e_r = \mathbf{u}_k$이다. 행렬의 곱의 정의와 [[matrix|행렬]]의 (3)에 의해 $FU = U$이다. 따라서 연립일차방정식의 (4)와 결합법칙에 의해
-$$(FE')A = F(E'A) = F(U \mid d) = (FU \mid Fd) = (U \mid e_{r+1})$$
+$$\begin{aligned} (FE')A &= F(E'A) = F(U \mid d) \\ &= (FU \mid Fd) = (U \mid e_{r+1}) \end{aligned}$$
 이다. $M' = (U \mid e_{r+1})$이라 하면, 그 $(j, k)$ 성분은 $k \le n$이면 $u_{j,k}$이고 $k = n + 1$이면 $e_{r+1}$의 $j$번째 값이다. $r + 1 \le m$이다. [[real-function-space|(G)]]에 의해 $j \le r$에서 $\ell'_j = \ell_j$이고 $\ell'_{r+1} = n + 1$인 길이 $r + 1$인 정수의 열 $\ell'$을 잡고, $M'$이 $r + 1$과 $\ell'$으로 기약 사다리꼴임을 보인다.
 
 - (가) $1 \le j \le r$이면 $1 \le \ell_j \le n \le n + 1$이고 $M'$의 $(j, \ell_j)$ 성분은 $u_{j,\ell_j} \ne 0$이다. $k \in \{1, \dots, n + 1\}$이고 $k < \ell_j$이면 $k \le n$이므로 $(j, k)$ 성분은 $u_{j,k} = 0$이다. $j = r + 1$이면 $1 \le n + 1$이고, $(r + 1, n + 1)$ 성분은 $e_{r+1}$의 $(r + 1)$번째 값 $1 \ne 0$이며, $k < n + 1$이면 $k \le n$이므로 $(r + 1, k)$ 성분은 $u_{r+1,k}$이고 $r < r + 1$이므로 $U$의 (다)에 의해 $0$이다.
@@ -114,7 +114,7 @@ $$\begin{pmatrix} 1 & 1 & 1 & 3 \\ 0 & 2 & 4 & 2 \\ 1 & 3 & 5 & 5 \end{pmatrix} 
 둘째 열은 이제 $(1, 2, 2)$이고 $r = 1$이며 둘째 값 $2$가 $0$이 아닙니다. $D_2(2^{-1})$로 둘째 행을 $(0, 1, 2, 1)$로 만들고($2^{-1} \cdot 4 = (2^{-1} \cdot 2) \cdot 2 = 2$), $R_{1,2}(-1)$로 첫째 행에서 둘째 행을 빼고, $R_{3,2}(-2)$로 셋째 행에서 둘째 행의 $2$배를 뺍니다.
 $$U = \begin{pmatrix} 1 & 0 & -1 & 2 \\ 0 & 1 & 2 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix}$$
 셋째 열 $(-1, 2, 0)$과 넷째 열 $(2, 1, 0)$은 $r = 2$보다 아래 값, 곧 셋째 값이 $0$이므로 경우 1이고 손대지 않습니다. $U$는 피벗이 $2$개($\ell_1 = 1$, $\ell_2 = 2$)인 기약 사다리꼴이고,
-$$E = R_{3,2}(-2)\, R_{1,2}(-1)\, D_2(2^{-1})\, R_{3,1}(-1)\, P_{1,2}$$
+$$\begin{aligned} E &= R_{3,2}(-2)\, R_{1,2}(-1)\, \\ &\quad D_2(2^{-1})\, R_{3,1}(-1)\, P_{1,2} \end{aligned}$$
 로 두면 결합법칙에 의해 $EA = U$입니다. 처음 한 연산 $P_{1,2}$가 가장 오른쪽에 놓입니다.
 :::
 

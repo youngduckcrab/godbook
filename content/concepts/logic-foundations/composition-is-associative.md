@@ -78,9 +78,21 @@ $$h\bigl((g \circ f)(x)\bigr) = h\bigl(g(f(x))\bigr)$$
 
 :::example[유한집합 사이의 세 함수]
 $A = \{1, 2, 3, 4\}$, $B = \{\text{가}, \text{나}, \text{다}\}$, $C = \{5, 6\}$, $D = \{0, 1, 2\}$이고
-$$f = \{(1, \text{가}), (2, \text{다}), (3, \text{가}), (4, \text{나})\},\quad g = \{(\text{가}, 6), (\text{나}, 5), (\text{다}, 6)\},\quad h = \{(5, 2), (6, 0)\}$$
+$$
+\begin{aligned}
+f = \{&(1, \text{가}), (2, \text{다}), \\
+&(3, \text{가}), (4, \text{나})\}, \\
+g = \{&(\text{가}, 6), (\text{나}, 5), (\text{다}, 6)\}, \\
+h = \{&(5, 2), (6, 0)\}
+\end{aligned}
+$$
 라 합시다. 가, 나, 다는 서로 다른 대상입니다. $h \circ g$를 계산하면 $(h \circ g)(\text{가}) = h(6) = 0$, $(h \circ g)(\text{나}) = h(5) = 2$, $(h \circ g)(\text{다}) = h(6) = 0$이므로 $h \circ g = \{(\text{가}, 0), (\text{나}, 2), (\text{다}, 0)\}$이고,
-$$(h \circ g) \circ f = \{(1, 0), (2, 0), (3, 0), (4, 2)\}$$
+$$
+\begin{aligned}
+(h \circ g) \circ f = \{&(1, 0), (2, 0), \\
+&(3, 0), (4, 2)\}
+\end{aligned}
+$$
 입니다. 한편 $g \circ f = \{(1, 6), (2, 6), (3, 6), (4, 5)\}$이므로 $(h \circ (g \circ f))(1) = h(6) = 0$, $(h \circ (g \circ f))(2) = h(6) = 0$, $(h \circ (g \circ f))(3) = h(6) = 0$, $(h \circ (g \circ f))(4) = h(5) = 2$이고 $h \circ (g \circ f) = \{(1, 0), (2, 0), (3, 0), (4, 2)\}$입니다. 두 결과가 같습니다.
 :::
 

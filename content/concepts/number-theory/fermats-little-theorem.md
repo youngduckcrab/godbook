@@ -7,7 +7,7 @@ field: number-theory
 msc: ["11A07"]
 level: undergrad
 summary: p가 소수이고 a가 p로 나누어떨어지지 않는 정수이면 a의 p − 1제곱은 p를 법으로 1과 합동이고, 모든 정수 a에 대해 a의 p제곱은 p를 법으로 a와 합동이다.
-requires: [euler-theorem, euler-phi-function, finite-product, congruence-arithmetic, congruence-modulo-n, congruence-is-an-equivalence-relation, greatest-common-divisor, divisibility, divisibility-is-transitive, prime-number, well-ordering-principle, even-and-odd]
+requires: [euler-theorem, euler-phi-function, finite-product, laws-of-exponents-for-integers, congruence-arithmetic, congruence-modulo-n, congruence-is-an-equivalence-relation, greatest-common-divisor, divisibility, divisibility-is-transitive, prime-number, well-ordering-principle, even-and-odd]
 proof: full
 sources:
   - ref: stein-elementary-number-theory
@@ -64,7 +64,7 @@ $1$과 $p$는 $p$의 양의 약수이고 소수의 양의 약수는 정확히 �
 
 **1.** $p \nmid a$라 하자. $g = \gcd(a, p)$라 하자($p \ne 0$이므로 정해진다). [[greatest-common-divisor]]의 성질 (i)에 의해 $g \ge 1$이고 (Z8), (Z6)에 의해 $g > 0$이다. $g$는 $a$와 $p$의 공약수이므로 $g \mid p$이고, 곧 $g$는 $p$의 양의 약수이다. $p$가 소수이므로 $g = 1$이거나 $g = p$이다. $g = p$이면 $g \mid a$에서 $p \mid a$가 되어 가정에 어긋난다. 따라서 $g = 1$, 곧 $\gcd(a, p) = 1$이다. [[euler-theorem|오일러 정리]]에 의해 $a^{\varphi(p)} \equiv 1 \pmod p$이고, [[euler-phi-function]]의 4에 의해 $\varphi(p) = p - 1$이므로 $a^{p-1} \equiv 1 \pmod p$이다.
 
-**2.** 먼저 $a^p = a^{p-1} \cdot a$임을 보인다. $a^p$는 모든 자리가 $a$인 길이 $p$인 열 $u_1, \dots, u_p$의 곱이다. $p - 1 \ge 1$이므로 [[finite-product]]의 정의에 의해 이 곱은 처음 $p - 1$개로 이루어진 열의 곱에 $u_p$를 곱한 것, $(u_1 \cdots u_{p-1}) \cdot u_p$이다. 처음 $p - 1$개로 이루어진 열은 모든 자리가 $a$인 길이 $p - 1$인 열이므로 그 곱은 $a^{p-1}$이고, $u_p = a$이다. 따라서 $a^p = a^{p-1} \cdot a$이다.
+**2.** 먼저 $a^p = a^{p-1} \cdot a$임을 보인다. $p - 1$은 자연수이므로 [[laws-of-exponents-for-integers|정수의 지수법칙]]의 (1)을 지수 $p - 1$에 쓰면 $a^p = a^{(p-1)+1} = a^{p-1} \cdot a$이다.
 
 $p \nmid a$인 경우: 1에 의해 $a^{p-1} \equiv 1 \pmod p$이고 $a \equiv a \pmod p$이므로 [[congruence-arithmetic|합동의 계산 법칙]]의 2에 의해 $a^{p-1} \cdot a \equiv 1 \cdot a = a \pmod p$이다. 곧 $a^p \equiv a \pmod p$이다.
 

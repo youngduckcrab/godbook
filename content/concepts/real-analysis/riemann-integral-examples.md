@@ -86,7 +86,13 @@ $0 \le u \le v$이면 $u^2 \le uv \le v^2$이고, $(v - u)(v^2 + uv + u^2) = v^3
 
 **망원 합으로 모으기.** $0 \le i \le n$에서 실수 $c_i$가 식으로 정해져 있고 $1 \le i \le n$인 모든 $i$에서 $m_i\Delta x_i \le c_i - c_{i-1} \le M_i\Delta x_i$이면, [[linearity-and-order-of-finite-sums]]의 (3), (8)과 [[telescoping-sum]]의 (1)에 의해
 $$
-L(P, f) = \sum_{i=1}^{n} m_i\Delta x_i \le \sum_{i=1}^{n} (c_i - c_{i-1}) = c_n - c_0 \le \sum_{i=1}^{n} M_i\Delta x_i = U(P, f)
+\begin{aligned}
+L(P, f) &= \sum_{i=1}^{n} m_i\Delta x_i \\
+&\le \sum_{i=1}^{n} (c_i - c_{i-1}) \\
+&= c_n - c_0 \\
+&\le \sum_{i=1}^{n} M_i\Delta x_i \\
+&= U(P, f)
+\end{aligned}
 $$
 이다. 이것을 (가)라 부른다.
 
@@ -94,7 +100,11 @@ $$
 
 $c_i = \frac{p\,x_i^2}{2} + q\,x_i$로 둔다. $u = x_{i-1}$, $v = x_i$, $w = \frac{u + v}{2}$로 쓰면 $v^2 - u^2 = (v - u)(v + u)$이므로
 $$
-c_i - c_{i-1} = \frac{p\,(v^2 - u^2)}{2} + q\,(v - u) = (v - u)\Bigl(p \cdot \frac{u + v}{2} + q\Bigr) = \Delta x_i\, f(w)
+\begin{aligned}
+c_i - c_{i-1} &= \frac{p\,(v^2 - u^2)}{2} + q\,(v - u) \\
+&= (v - u)\Bigl(p \cdot \frac{u + v}{2} + q\Bigr) \\
+&= \Delta x_i\, f(w)
+\end{aligned}
 $$
 이다. $u < v$이므로 (8)에 의해 $u < w < v$이고, $w$는 $i$번째 작은 구간의 점이다. [[darboux-sums]]의 (1)에 의해 $m_i \le f(w) \le M_i$이고, $0 < \Delta x_i$와 (4)의 (iii)에 의해 $m_i\Delta x_i \le c_i - c_{i-1} \le M_i\Delta x_i$이다. (가)에 의해 모든 분할 $P$에서 $L(P, f) \le c_n - c_0 \le U(P, f)$이고, $c_n - c_0 = \frac{p(b^2 - a^2)}{2} + q(b - a)$이다. 이것이 (3)의 일차함수 부분이고, [[riemann-integral]]의 (3)에 의해 이 수가 $\int_a^b (px + q)\,dx$이다. $p = 1$, $q = 0$이면 $\int_a^b x\,dx = \frac{b^2 - a^2}{2}$이고, $a = 0$이면 (K9)에 의해 $0^2 = 0$이므로 $\frac{b^2}{2}$이다.
 
@@ -108,13 +118,19 @@ $$
 
 **이 항목의 (4).** $|f(x)| \le |d|$이므로 $f$는 유계이다. [[integrability-criterion|리만 적분가능성의 판정]]의 (4)를 $I = 0$에 쓴다. 양수 $\varepsilon$이 주어지면
 $$
-r = \min\{c - a,\ b - c\} \cdot 2^{-1}, \qquad t = \min\Bigl\{r,\ \frac{\varepsilon}{2(|d| + 1)}\Bigr\}
+\begin{aligned}
+r &= \min\{c - a,\ b - c\} \cdot 2^{-1}, \\
+t &= \min\Bigl\{r,\ \frac{\varepsilon}{2(|d| + 1)}\Bigr\}
+\end{aligned}
 $$
 로 둔다. (8)과 [[absolute-value]]의 (10)에 의해 $0 < t \le r < c - a$이고 $t < b - c$이므로 $a < c - t < c < c + t < b$이다. [[partition-of-an-interval]]의 (5)에 의해 $P = \{a, c - t, c + t, b\}$는 점이 $a$, $c - t$, $c + t$, $b$인 분할이다.
 
 첫째 작은 구간 $[a, c - t]$와 셋째 작은 구간 $[c + t, b]$의 점은 $c$가 아니므로 값이 모두 $0$이고, 값의 집합은 $\{0\}$이어서 $m_1 = M_1 = m_3 = M_3 = 0$이다([[upper-bound-and-supremum]]의 (2)). 둘째 작은 구간 $[c - t, c + t]$에는 $c$(값 $d$)와 $c - t$(값 $0$)가 있고 다른 점의 값은 $0$이므로 값의 집합은 $\{0, d\}$이다. [[absolute-value]]의 (11)에 의해 $m_2 = \min\{0, d\}$, $M_2 = \max\{0, d\}$이다. $\Delta x_2 = 2t$이므로
 $$
-L(P, f) = \min\{0, d\} \cdot 2t, \qquad U(P, f) = \max\{0, d\} \cdot 2t
+\begin{aligned}
+L(P, f) &= \min\{0, d\} \cdot 2t, \\
+U(P, f) &= \max\{0, d\} \cdot 2t
+\end{aligned}
 $$
 이다([[finite-sum-of-reals]]의 (2), (3)). [[absolute-value]]의 (10)에 의해 $\min\{0, d\} \le 0 \le \max\{0, d\}$이므로 $L(P, f) \le 0 \le U(P, f)$이다. 또 $0 \le d$이면 $\max\{0, d\} - \min\{0, d\} = d - 0$이고 $d < 0$이면 $0 - d$이므로, [[absolute-value]]의 (1)에 의해 이 차는 $|d|$이다. 따라서 $U(P, f) - L(P, f) = |d| \cdot 2t$이다. $2t \le \frac{\varepsilon}{|d| + 1}$이고 $|d| < |d| + 1$이므로
 $$
@@ -129,8 +145,10 @@ $$
 $[0, 2]$ 위의 $f(x) = x^2$과 균등 분할 $P_n$을 봅시다. 점은 $x_i = 2i/n$이고 $h_n = 2/n$입니다. [[monotone-implies-integrable|단조함수의 적분가능성]]의 (2)에 의해 $m_i = (2(i - 1)/n)^2$, $M_i = (2i/n)^2$이므로, [[sum-of-integers-and-squares|1부터 n까지의 합과 제곱의 합]]의 (4)와 (2)에 의해
 $$
 \begin{aligned}
-L(P_n, f) &= \frac{8}{n^3}\sum_{i=1}^{n} (i - 1)^2 = \frac{4(n - 1)(2n - 1)}{3n^2}, \\
-U(P_n, f) &= \frac{8}{n^3}\sum_{i=1}^{n} i^2 = \frac{4(n + 1)(2n + 1)}{3n^2}
+L(P_n, f) &= \frac{8}{n^3}\sum_{i=1}^{n} (i - 1)^2 \\
+&= \frac{4(n - 1)(2n - 1)}{3n^2}, \\
+U(P_n, f) &= \frac{8}{n^3}\sum_{i=1}^{n} i^2 \\
+&= \frac{4(n + 1)(2n + 1)}{3n^2}
 \end{aligned}
 $$
 입니다. $n = 2$이면 $L = 1$, $U = 5$이고, $n = 4$이면 $L = 7/4$, $U = 15/4$입니다. 두 경우 모두 (2)의 값 $\int_0^2 x^2\,dx = 8/3$이 그 사이에 있습니다((3)). 차는 $U - L = \frac{4 \cdot 6n}{3n^2} = \frac{8}{n}$이고, 이것은 [[monotone-implies-integrable|단조함수의 적분가능성]]의 (3)의 $(f(2) - f(0)) \cdot 2/n = 8/n$과 같습니다.
@@ -139,7 +157,11 @@ $$
 :::example[일차함수 2x − 1]
 (1)을 $p = 2$, $q = -1$, $[1, 3]$에 쓰면
 $$
-\int_1^3 (2x - 1)\,dx = \frac{2(9 - 1)}{2} + (-1)(3 - 1) = 8 - 2 = 6
+\begin{aligned}
+\int_1^3 (2x - 1)\,dx &= \frac{2(9 - 1)}{2} \\
+&\quad + (-1)(3 - 1) \\
+&= 8 - 2 = 6
+\end{aligned}
 $$
 입니다. $f(1) = 1$, $f(3) = 5$이므로 사다리꼴의 넓이 $(3 - 1) \cdot \frac{1 + 5}{2} = 6$과 같습니다.
 :::

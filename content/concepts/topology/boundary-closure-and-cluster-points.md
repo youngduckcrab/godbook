@@ -82,7 +82,11 @@ Topological spaces and open sets, closed sets, interior and closure, boundaries,
 
 **(2).** [[de-morgan-laws-sets|드 모르간 법칙]]의 2를 전체집합 $X$에서 쓰면([[complement|여집합]] $C^c = X - C$)
 $$
-X - \bigl(\operatorname{Int} A \cup \operatorname{Int}(X - A)\bigr) = \bigl(X - \operatorname{Int} A\bigr) \cap \bigl(X - \operatorname{Int}(X - A)\bigr)
+\begin{aligned}
+&X - \bigl(\operatorname{Int} A \cup \operatorname{Int}(X - A)\bigr) \\
+&\quad = \bigl(X - \operatorname{Int} A\bigr) \\
+&\qquad \cap \bigl(X - \operatorname{Int}(X - A)\bigr)
+\end{aligned}
 $$
 이다. 내부·폐포의 (6)에 의해 $X - \operatorname{Int} A = \overline{X - A}$이고 $X - \operatorname{Int}(X - A) = \overline{A}$이다. (1)과 합치면 $\partial A = \overline{X - A} \cap \overline{A}$이다.
 

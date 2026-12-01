@@ -91,8 +91,8 @@ $H \subseteq K$라 하자. [[subgroup|부분군]]의 (6)에 의해 $H$는 군 $K
 
 :::example[$\mathbb{Z}_{12}$의 부분군 전체]
 $(\mathbb{Z}_{12}, +)$는 $[1]$이 생성하는 원소 $12$개의 순환군입니다([[cyclic-subgroup|순환 부분군]]의 (5), [[integers-modulo-n|법 n의 정수]]의 (1)). $12$의 양의 약수는 $1, 2, 3, 4, 6, 12$입니다. 양의 약수는 [[prime-number|소수]]의 진술에 의해 $12$ 이하이고, $1$부터 $12$까지의 정수 가운데 나머지 $5, 7, 8, 9, 10, 11$은 [[division-theorem|나눗셈 정리]]로 $12$를 나눈 나머지가 $0$이 아니고 나머지는 하나뿐이기 때문입니다(예: $12 = 1 \cdot 7 + 5$). 덧셈 표기에서 $a^{n'}$은 $n' \cdot [1] = [n']$이므로([[power-in-a-group|군의 거듭제곱]]의 (7)) (2)와 (5)에 의해 부분군은 정확히 다음 여섯 개입니다.
-$$H_1 = \langle [12] \rangle = \{[0]\}, \quad H_2 = \langle [6] \rangle = \{[0], [6]\}, \quad H_3 = \langle [4] \rangle = \{[0], [4], [8]\},$$
-$$H_4 = \langle [3] \rangle = \{[0], [3], [6], [9]\}, \quad H_6 = \langle [2] \rangle = \{[0], [2], [4], [6], [8], [10]\}, \quad H_{12} = \langle [1] \rangle = \mathbb{Z}_{12}.$$
+$$\begin{aligned} H_1 &= \langle [12] \rangle = \{[0]\}, \\ H_2 &= \langle [6] \rangle = \{[0], [6]\}, \\ H_3 &= \langle [4] \rangle = \{[0], [4], [8]\}, \end{aligned}$$
+$$\begin{aligned} H_4 &= \langle [3] \rangle = \{[0], [3], [6], [9]\}, \\ H_6 &= \langle [2] \rangle \\ &= \{[0], [2], [4], [6], [8], [10]\}, \\ H_{12} &= \langle [1] \rangle = \mathbb{Z}_{12}. \end{aligned}$$
 각 부분군의 원소는 [[order-of-cyclic-subgroup|순환 부분군의 크기]]의 (1)에 의해 $0 \cdot [n'], 1 \cdot [n'], \dots, (d-1) \cdot [n']$입니다. (3)에 의해 $H_2 \subseteq H_4$, $H_3 \subseteq H_6$이고, $4 \nmid 6$이므로 $H_4 \not\subseteq H_6$입니다. 실제로 $[3] \in H_4$이지만 $[3] \notin H_6$입니다.
 :::
 

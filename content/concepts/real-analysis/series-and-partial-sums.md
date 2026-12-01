@@ -23,7 +23,11 @@ added: 2026-11-17
 
 **부분합 수열.** 자연수 $n$에 대하여 $n + 1$은 자연수이므로 $x_{n+1}$은 실수이다. 따라서 $\mathbb{N} \times \mathbb{R}$의 각 원소 $(n, t)$마다 실수 $t + x_{n+1}$이 식으로 정해지고, [[recursion-theorem|재귀 정리]]의 (1)에 의해 $g(n, t) = t + x_{n+1}$인 함수 $g : \mathbb{N} \times \mathbb{R} \to \mathbb{R}$가 있다. 재귀 정리와 그 (3)에 의해
 $$
-s_1 = x_1 \quad \text{이고} \quad \text{모든 자연수 } n \text{에서 } s_{n+1} = s_n + x_{n+1}
+\begin{gathered}
+s_1 = x_1 \quad \text{이고} \\
+\text{모든 자연수 } n \text{에서 } \\
+s_{n+1} = s_n + x_{n+1}
+\end{gathered}
 $$
 인 수열 $(s_n)$이 정확히 하나 있다. 이 수열을 $(x_n)$의 **부분합 수열**(sequence of partial sums)이라 하고, $s_n$을 $(x_n)$의 $n$번째 **부분합**(partial sum)이라 한다.
 
@@ -52,7 +56,11 @@ Sequences, monotone increasing, boundedness, convergence, divergence and the sym
 
 **Sequence of partial sums.** For each natural number $n$, the number $n + 1$ is a natural number, so $x_{n+1}$ is a real number. Hence for each element $(n, t)$ of $\mathbb{N} \times \mathbb{R}$ the real number $t + x_{n+1}$ is given by a formula, and by item (1) of the recursion theorem there is a function $g : \mathbb{N} \times \mathbb{R} \to \mathbb{R}$ with $g(n, t) = t + x_{n+1}$. By the recursion theorem and its item (3) there is exactly one sequence $(s_n)$ such that
 $$
-s_1 = x_1 \quad \text{and} \quad s_{n+1} = s_n + x_{n+1} \text{ for every natural number } n.
+\begin{gathered}
+s_1 = x_1 \quad \text{and} \\
+s_{n+1} = s_n + x_{n+1} \\
+\text{ for every natural number } n.
+\end{gathered}
 $$
 This sequence is called the **sequence of partial sums** of $(x_n)$, and $s_n$ is called the $n$th **partial sum** of $(x_n)$.
 
@@ -108,7 +116,10 @@ The following hold. Below, $(y_n)$ is also a sequence and $(t_n)$ is the sequenc
 - 기초 단계: $n + 1 \le k$라 하자. (L3)에 의해 $n < n + 1$이므로 $i = n + 1$은 $n < i \le k$를 만족하고, 가정에 의해 $a \le x_{n+1}$이다. (2)에 의해 $x_{n+1} = s_{n+1} - s_n$이다. 정수의 계산으로 $(n + 1) - n = 1$이고 (K1), (K4)에 의해 $1 \cdot a = a$이므로 $((n + 1) - n)a \le s_{n+1} - s_n$이다.
 - 귀납 단계: $j \ge n + 1$인 정수 $j$에 대하여 $P_j$를 가정하고 $j + 1 \le k$라 하자. (L3)에 의해 $j < j + 1$이므로 (Z6)에 의해 $j \le k$이고, $P_j$에 의해 $(j - n)a \le s_j - s_n$이다. 또 $n < n + 1 \le j < j + 1$과 (Z6)에 의해 $n < j + 1$이고 $j + 1 \le k$이므로, 가정에 의해 $a \le x_{j+1}$이며 (2)에 의해 $x_{j+1} = s_{j+1} - s_j$이다. 두 부등식을 순서 성질 (2)의 (iii)으로 더하면
 $$
-(j - n)a + a \le (s_j - s_n) + (s_{j+1} - s_j)
+\begin{aligned}
+(j - n)a + a &\le (s_j - s_n) \\
+&\quad + (s_{j+1} - s_j)
+\end{aligned}
 $$
 이다. 왼쪽은 (K1), (K4)와 (K12)의 (i)에 의해 $((j - n) + 1)a$이고, 정수의 계산으로 $(j - n) + 1 = (j + 1) - n$이다. 오른쪽은 (K1)과 (ㄴ)에 의해 $(s_{j+1} - s_j) + (s_j - s_n) = s_{j+1} - s_n$이다. 따라서 $P_{j+1}$이 참이다.
 
@@ -152,11 +163,19 @@ $c = 0$이면 (K9)에 의해 모든 $n$에서 $s_n = 0$이므로 [[basic-limits]
 :::example[$n$번째 항이 $n^{-1} - (n+2)^{-1}$인 수열]
 자연수 $m$에 대하여 $b_m = m^{-1}$로 쓰고, $x_n = b_n - b_{n+2}$, $A = 1 + b_2$, $v_n = A - (b_{n+1} + b_{n+2})$로 둡니다. $1 \cdot 1 = 1$이므로 (K8)의 (iii)에 의해 $b_1 = 1$이고, (K1), (K2), (K12)의 (iv), (K8)의 (ii)로 정리하면
 $$
-v_1 = (1 + b_2) - (b_2 + b_3) = 1 - b_3 = b_1 - b_3 = x_1
+\begin{aligned}
+v_1 &= (1 + b_2) - (b_2 + b_3) \\
+&= 1 - b_3 = b_1 - b_3 = x_1
+\end{aligned}
 $$
 입니다. 같은 계산 법칙으로
 $$
-v_n + x_{n+1} = A - (b_{n+1} + b_{n+2}) + (b_{n+1} - b_{n+3}) = A - (b_{n+2} + b_{n+3}) = v_{n+1}
+\begin{aligned}
+v_n + x_{n+1} &= A - (b_{n+1} + b_{n+2}) \\
+&\quad + (b_{n+1} - b_{n+3}) \\
+&= A - (b_{n+2} + b_{n+3}) \\
+&= v_{n+1}
+\end{aligned}
 $$
 이므로, 이 항목의 (1)에 의해 부분합은 $s_n = v_n$입니다. 처음 세 부분합은 $s_1 = 1 - 3^{-1}$, $s_2 = s_1 + (2^{-1} - 4^{-1})$, $s_3 = s_2 + (3^{-1} - 5^{-1})$이고, $s_3 = 1 + 2^{-1} - 4^{-1} - 5^{-1} = A - (b_4 + b_5)$로 식과 맞습니다.
 

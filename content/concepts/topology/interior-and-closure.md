@@ -33,7 +33,10 @@ $$
 
 **폐포.** $\{F \in \mathscr{P}(X) : F \text{는 닫힌집합이고 } A \subseteq F\}$는 $A$를 포함하는 닫힌집합 전체의 집합족이다. $X$의 집합족으로 본 그 교집합
 $$
-\overline{A} = \bigcap \{F \in \mathscr{P}(X) : F \text{는 닫힌집합이고 } A \subseteq F\}
+\begin{aligned}
+&\overline{A} = \bigcap \{F \in \mathscr{P}(X) : \\
+&\quad F \text{는 닫힌집합이고 } A \subseteq F\}
+\end{aligned}
 $$
 를 $A$의 **폐포**(closure)라 한다.
 
@@ -63,7 +66,10 @@ is called the **interior** of $A$.
 
 **Closure.** $\{F \in \mathscr{P}(X) : F \text{ is closed and } A \subseteq F\}$ is the family of all closed sets containing $A$. Its intersection, regarded as a family of subsets of $X$,
 $$
-\overline{A} = \bigcap \{F \in \mathscr{P}(X) : F \text{ is closed and } A \subseteq F\}
+\begin{aligned}
+&\overline{A} = \bigcap \{F \in \mathscr{P}(X) : \\
+&\quad F \text{ is closed and } A \subseteq F\}
+\end{aligned}
 $$
 is called the **closure** of $A$.
 
@@ -95,7 +101,11 @@ $A$가 열린집합이 아닐 때, $A$ 안에 든 열린집합을 모두 모아 
 :::proof
 집합족의 성질 (1)–(10)과 빈 집합족 단락은 [[family-of-sets]]의 것이다. 두 집합은 원소가 같을 때 같으므로([[set]]) 등식은 양쪽 포함으로 보인다. 이 증명에서
 $$
-\mathcal{O} = \{U \in \mathcal{T} : U \subseteq A\}, \qquad \mathcal{C} = \{F \in \mathscr{P}(X) : F \text{는 닫힌집합이고 } A \subseteq F\}
+\begin{aligned}
+&\mathcal{O} = \{U \in \mathcal{T} : U \subseteq A\}, \\
+&\mathcal{C} = \{F \in \mathscr{P}(X) : \\
+&\quad F \text{는 닫힌집합이고 } A \subseteq F\}
+\end{aligned}
 $$
 라 쓴다. $\mathcal{T} \subseteq \mathscr{P}(X)$이므로 집합족의 (8)을 $\mathcal{B} = \mathcal{T}$, $U = A$로 쓰면 $\mathcal{O}$는 $X$의 집합족이다. $\mathcal{C}$는 조건으로 정한 $\mathscr{P}(X)$의 부분집합이므로([[family-of-sets]]의 조건으로 정한 부분집합) $X$의 집합족이다. $\operatorname{Int} A = \bigcup \mathcal{O}$, $\overline{A} = \bigcap \mathcal{C}$이고, 둘 다 집합족의 합집합·교집합의 정의에 의해 $X$의 부분집합이다. 닫힌집합은 정의에 의해 $X$의 부분집합이므로, $F$가 $\mathcal{C}$의 원소인 것은 정확히 $F$가 닫힌집합이고 $A \subseteq F$일 때이다.
 

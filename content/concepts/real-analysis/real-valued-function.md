@@ -36,7 +36,12 @@ added: 2026-11-17
 5. (몫) $Z = \{x \in S : g(x) \ne 0\}$로 두자. 몫 $f/g$는 $(f/g)(x) = f(x)/g(x)$로 정한 함수 $f/g : Z \to \mathbb{R}$이고, $1/g$는 $(1/g)(x) = g(x)^{-1}$로 정한 함수 $1/g : Z \to \mathbb{R}$이다. 곧 $f/g$의 정의역은 $S$가 아니라 $g$가 $0$이 아닌 점들의 집합 $Z$이고, $Z \subseteq S$이다. $S$의 모든 원소 $x$에서 $g(x) \ne 0$이면 $Z = S$이다.
 6. (제한과 연산) $A \subseteq S$이면 제한 $f|_A$([[adding-or-removing-an-element]]의 진술)는 $A$ 위의 실함수이고 모든 $x \in A$에서 $f|_A(x) = f(x)$이다. 또
    $$
-   (f + g)|_A = f|_A + g|_A, \quad (f - g)|_A = f|_A - g|_A, \quad (fg)|_A = f|_A\,g|_A, \quad (kf)|_A = k\,(f|_A)
+   \begin{aligned}
+   (f + g)|_A &= f|_A + g|_A, \\
+   (f - g)|_A &= f|_A - g|_A, \\
+   (fg)|_A &= f|_A\,g|_A, \\
+   (kf)|_A &= k\,(f|_A)
+   \end{aligned}
    $$
    이다.
 :::
@@ -59,7 +64,12 @@ The following hold. Below, $f$ and $g$ are real-valued functions on $S$ and $k$ 
 5. (Quotient) Let $Z = \{x \in S : g(x) \ne 0\}$. The quotient $f/g$ is the function $f/g : Z \to \mathbb{R}$ defined by $(f/g)(x) = f(x)/g(x)$, and $1/g$ is the function $1/g : Z \to \mathbb{R}$ defined by $(1/g)(x) = g(x)^{-1}$. That is, the domain of $f/g$ is not $S$ but the set $Z$ of points where $g$ is not $0$, and $Z \subseteq S$. If $g(x) \ne 0$ for every element $x$ of $S$, then $Z = S$.
 6. (Restrictions and operations) If $A \subseteq S$, the restriction $f|_A$ (from the entry on adding or removing an element) is a real-valued function on $A$, and $f|_A(x) = f(x)$ for all $x \in A$. Moreover,
    $$
-   (f + g)|_A = f|_A + g|_A, \quad (f - g)|_A = f|_A - g|_A, \quad (fg)|_A = f|_A\,g|_A, \quad (kf)|_A = k\,(f|_A).
+   \begin{aligned}
+   (f + g)|_A &= f|_A + g|_A, \\
+   (f - g)|_A &= f|_A - g|_A, \\
+   (fg)|_A &= f|_A\,g|_A, \\
+   (kf)|_A &= k\,(f|_A).
+   \end{aligned}
    $$
 :::
 
@@ -88,7 +98,12 @@ The following hold. Below, $f$ and $g$ are real-valued functions on $S$ and $k$ 
 
 **6의 증명.** [[adding-or-removing-an-element]]의 진술에 의해 $f|_A$는 $A$에서 $\mathbb{R}$로의 함수이고 모든 $x \in A$에서 $f|_A(x) = f(x)$이다. $x \in A$이면 (4)의 정의와 이 사실에 의해
 $$
-(f + g)|_A(x) = (f + g)(x) = f(x) + g(x) = f|_A(x) + g|_A(x) = (f|_A + g|_A)(x)
+\begin{aligned}
+(f + g)|_A(x) &= (f + g)(x) \\
+&= f(x) + g(x) \\
+&= f|_A(x) + g|_A(x) \\
+&= (f|_A + g|_A)(x)
+\end{aligned}
 $$
 이다. 두 함수 $(f + g)|_A$와 $f|_A + g|_A$는 정의역이 $A$로 같으므로 (2)를 $S$ 대신 $A$에 쓰면 둘은 같다. 차, 곱, 상수배도 위 식에서 $+$를 각각 $-$, 곱, $k$를 곱하는 것으로 바꾼 같은 계산으로 같다. 예컨대 곱은 $(fg)|_A(x) = (fg)(x) = f(x)\,g(x) = f|_A(x)\,g|_A(x) = (f|_A\,g|_A)(x)$이고, 상수배는 $(kf)|_A(x) = (kf)(x) = k\,f(x) = k\,f|_A(x) = (k\,(f|_A))(x)$이다. $\blacksquare$
 :::

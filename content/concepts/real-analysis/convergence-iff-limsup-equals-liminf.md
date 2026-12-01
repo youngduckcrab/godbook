@@ -24,12 +24,19 @@ added: 2026-11-17
 
 1. (수렴과 상극한·하극한) $(x_n)$이 수렴하면 [[convergent-sequence-is-bounded|수렴하는 수열은 유계라는 정리]]의 (2)에 의해 유계이므로 상극한과 하극한이 있다. $(x_n)$이 유계일 때, $(x_n)$이 수렴하는 것은 정확히 $\liminf_{n \to \infty} x_n = \limsup_{n \to \infty} x_n$일 때이다. 이때
    $$
-   \lim_{n \to \infty} x_n = \liminf_{n \to \infty} x_n = \limsup_{n \to \infty} x_n
+   \begin{aligned}
+   \lim_{n \to \infty} x_n &= \liminf_{n \to \infty} x_n \\
+   &= \limsup_{n \to \infty} x_n
+   \end{aligned}
    $$
    이다.
 2. (부분수열의 상극한·하극한) $(x_n)$이 유계이고 $(p_k)$가 첨자열이라 하자. 그러면 부분수열 $(x_{p_k})$는 유계이고
    $$
-   \liminf_{n \to \infty} x_n \le \liminf_{k \to \infty} x_{p_k} \le \limsup_{k \to \infty} x_{p_k} \le \limsup_{n \to \infty} x_n
+   \begin{aligned}
+   \liminf_{n \to \infty} x_n &\le \liminf_{k \to \infty} x_{p_k} \\
+   &\le \limsup_{k \to \infty} x_{p_k} \\
+   &\le \limsup_{n \to \infty} x_n
+   \end{aligned}
    $$
    이다. 특히 $(x_{p_k})$가 수렴하면 $\liminf_{n \to \infty} x_n \le \lim_{k \to \infty} x_{p_k} \le \limsup_{n \to \infty} x_n$이다.
 3. (수렴하는 부분수열로 판정하기) $(x_n)$이 유계이고 $L$이 실수일 때, $(x_n)$이 $L$로 수렴하는 것은 정확히 $(x_n)$의 수렴하는 부분수열이 모두 $L$로 수렴할 때이다.
@@ -44,7 +51,11 @@ Sequences and boundedness are those of the entry on sequences, convergence and t
    $$
 2. (Limit superior and inferior of a subsequence) Let $(x_n)$ be bounded and $(p_k)$ an index sequence. Then the subsequence $(x_{p_k})$ is bounded and
    $$
-   \liminf_{n \to \infty} x_n \le \liminf_{k \to \infty} x_{p_k} \le \limsup_{k \to \infty} x_{p_k} \le \limsup_{n \to \infty} x_n.
+   \begin{aligned}
+   \liminf_{n \to \infty} x_n &\le \liminf_{k \to \infty} x_{p_k} \\
+   &\le \limsup_{k \to \infty} x_{p_k} \\
+   &\le \limsup_{n \to \infty} x_n.
+   \end{aligned}
    $$
    In particular, if $(x_{p_k})$ converges, then $\liminf_{n \to \infty} x_n \le \lim_{k \to \infty} x_{p_k} \le \limsup_{n \to \infty} x_n$.
 3. (A test by convergent subsequences) When $(x_n)$ is bounded and $L$ is a real number, $(x_n)$ converges to $L$ exactly when every convergent subsequence of $(x_n)$ converges to $L$.
@@ -83,7 +94,11 @@ $S_j$, $a_j$, $b_j$($j$는 자연수)는 [[limit-superior-and-inferior]]의 것�
 
 **2의 증명.** 모든 자연수 $k$에서 $y_k = x_{p_k}$로 두면 $(y_k)$는 부분수열이고, $(x_n)$이 유계이므로 부분수열 (6)에 의해 $(y_k)$도 유계이다. 그래서 [[limit-superior-and-inferior|상극한과 하극한]]의 정의와 성질을 수열 $(y_k)$에 쓸 수 있다. 그 항목의 $S_j$, $a_j$, $b_j$를 $(y_k)$에 대해 만든 것을 각각 $T_j$, $c_j$, $d_j$로 쓴다. 곧 자연수 $j$에 대하여
 $$
-T_j = \{y_k : k \in \mathbb{N},\ k \ge j\}, \qquad c_j = \sup T_j, \qquad d_j = \inf T_j
+\begin{aligned}
+&T_j = \{y_k : k \in \mathbb{N},\ k \ge j\}, \\
+&c_j = \sup T_j, \\
+&d_j = \inf T_j
+\end{aligned}
 $$
 이고, $\limsup_{k \to \infty} y_k = \lim_{j \to \infty} c_j$, $\liminf_{k \to \infty} y_k = \lim_{j \to \infty} d_j$이다.
 

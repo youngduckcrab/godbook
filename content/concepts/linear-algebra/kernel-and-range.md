@@ -20,7 +20,7 @@ added: 2026-11-16
 
 :::statement
 $V$, $W$가 [[vector-space|벡터공간]]이고 $T : V \to W$가 [[linear-map|선형사상]]이라 하자. $T$의 **핵**(kernel)과 **상**(range)을
-$$\operatorname{Ker} T = \{v \in V : Tv = 0_W\}, \qquad \operatorname{Ran} T = \{Tv : v \in V\}$$
+$$\begin{aligned} \operatorname{Ker} T &= \{v \in V : Tv = 0_W\}, \\ \operatorname{Ran} T &= \{Tv : v \in V\} \end{aligned}$$
 로 정한다. 곧 $\operatorname{Ker} T$는 $V$의 부분집합이고, $\operatorname{Ran} T$는 $W$의 부분집합으로 함수 $T$의 [[function|치역]]이며 [[image-and-preimage|상]]의 기호로는 $T(V)$이다. 따라서 $w \in \operatorname{Ran} T$인 것은 정확히 $Tv = w$인 $v \in V$가 있을 때이다.
 
 다음이 성립한다.
@@ -33,7 +33,7 @@ $$\operatorname{Ker} T = \{v \in V : Tv = 0_W\}, \qquad \operatorname{Ran} T = \
 
 :::english
 Let $V$, $W$ be vector spaces and $T : V \to W$ a linear map. The **kernel** and the **range** of $T$ are
-$$\operatorname{Ker} T = \{v \in V : Tv = 0_W\}, \qquad \operatorname{Ran} T = \{Tv : v \in V\}.$$
+$$\begin{aligned} \operatorname{Ker} T &= \{v \in V : Tv = 0_W\}, \\ \operatorname{Ran} T &= \{Tv : v \in V\}. \end{aligned}$$
 That is, $\operatorname{Ker} T$ is a subset of $V$, and $\operatorname{Ran} T$ is a subset of $W$; it is the range of the function $T$, and in the notation for images it is $T(V)$. Hence $w \in \operatorname{Ran} T$ exactly when there is a $v \in V$ with $Tv = w$.
 
 The following hold.

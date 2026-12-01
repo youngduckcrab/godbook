@@ -31,8 +31,10 @@ added: 2026-11-17
 **유계인 구간의 기호.** $a < b$인 실수 $a$, $b$에 대하여 다음 네 집합을 정한다.
 $$
 \begin{aligned}
-[a, b] &= \{x \in \mathbb{R} : a \le x \le b\}, & (a, b) &= \{x \in \mathbb{R} : a < x < b\}, \\
-(a, b] &= \{x \in \mathbb{R} : a < x \le b\}, & [a, b) &= \{x \in \mathbb{R} : a \le x < b\}.
+[a, b] &= \{x \in \mathbb{R} : a \le x \le b\}, \\
+(a, b) &= \{x \in \mathbb{R} : a < x < b\}, \\
+(a, b] &= \{x \in \mathbb{R} : a < x \le b\}, \\
+[a, b) &= \{x \in \mathbb{R} : a \le x < b\}.
 \end{aligned}
 $$
 $[a, b]$를 **닫힌구간**(closed interval), $(a, b)$를 **열린구간**(open interval), $(a, b]$와 $[a, b)$를 **반열린구간**(half-open interval)이라 한다. 이 네 기호는 $a < b$일 때만 쓴다.
@@ -62,8 +64,10 @@ Hence a set consisting of a single point, and the empty set, are not intervals.
 **Notation for bounded intervals.** For real numbers $a$, $b$ with $a < b$ we define the following four sets.
 $$
 \begin{aligned}
-[a, b] &= \{x \in \mathbb{R} : a \le x \le b\}, & (a, b) &= \{x \in \mathbb{R} : a < x < b\}, \\
-(a, b] &= \{x \in \mathbb{R} : a < x \le b\}, & [a, b) &= \{x \in \mathbb{R} : a \le x < b\}.
+[a, b] &= \{x \in \mathbb{R} : a \le x \le b\}, \\
+(a, b) &= \{x \in \mathbb{R} : a < x < b\}, \\
+(a, b] &= \{x \in \mathbb{R} : a < x \le b\}, \\
+[a, b) &= \{x \in \mathbb{R} : a \le x < b\}.
 \end{aligned}
 $$
 $[a, b]$ is called a **closed interval**, $(a, b)$ an **open interval**, and $(a, b]$ and $[a, b)$ **half-open intervals**. These four symbols are used only when $a < b$.

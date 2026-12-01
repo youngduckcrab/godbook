@@ -70,7 +70,7 @@ The following hold, where $\lambda$, $\mu$ are real numbers.
 $L(V, V)$는 [[linear-maps-form-a-vector-space|선형사상의 공간]]의 (2)에 의해 벡터공간이므로, 그 차 $S - R = S + (-R)$은 [[vector-space-basic-properties|(B2)]]의 덧셈 역원으로 정해진다. $V$의 차 $u - w$도 (B2)에서 정한 $u + (-w)$이다.
 
 **(1)의 증명.** [[linear-map-examples|선형사상의 예]]의 (2)에 의해 $i_V \in L(V, V)$이고, 선형사상의 공간의 (1)에 의해 $\lambda i_V \in L(V, V)$이며 모든 $v$에서 $(\lambda i_V)v = \lambda(i_V v) = \lambda v$이다. 같은 항목의 (2)에 의해 $\lambda i_V$의 덧셈 역원 $-(\lambda i_V)$는 $v$에서의 값이 $-\bigl((\lambda i_V)v\bigr) = -(\lambda v)$인 선형사상이다. 선형사상의 공간의 (1)에 의해 $T + \bigl(-(\lambda i_V)\bigr) \in L(V, V)$이고, 그 덧셈의 정의에 의해 모든 $v \in V$에서
-$$(T - \lambda i_V)v = Tv + \bigl(-(\lambda v)\bigr) = Tv - \lambda v$$
+$$\begin{aligned} (T - \lambda i_V)v &= Tv + \bigl(-(\lambda v)\bigr) \\ &= Tv - \lambda v \end{aligned}$$
 이다. 따라서 $v \in \operatorname{Ker}(T - \lambda i_V)$인 것은 [[kernel-and-range|핵]]의 정의에 의해 정확히 $Tv - \lambda v = 0_V$일 때이고, (B12)에 의해 정확히 $Tv = \lambda v$일 때이다. 곧 $\operatorname{Ker}(T - \lambda i_V) = \{v \in V : Tv = \lambda v\}$이다. [[kernel-and-range|핵과 상]]의 (1)에 의해 이 집합은 $V$의 부분공간이다.
 
 마지막 문장을 보이자. $v$가 고유공간에 속하고 $v \ne 0_V$이면 $Tv = \lambda v$이고 $v \ne 0_V$이므로 $v$는 $\lambda$에 속하는 고유벡터이다. 따라서 고유공간의 원소는 $0_V$이거나 고유벡터이다. 거꾸로 [[subspace|부분공간]]의 (S1)에 의해 $0_V$는 고유공간에 속하고, $\lambda$에 속하는 고유벡터 $v$는 $Tv = \lambda v$이므로 고유공간에 속한다.
@@ -80,7 +80,7 @@ $$(T - \lambda i_V)v = Tv + \bigl(-(\lambda v)\bigr) = Tv - \lambda v$$
 **(3)의 증명.** $V$가 유한차원이므로 [[injective-iff-surjective-equal-dimension|차원이 같은 공간 사이의 선형사상]]을 $W = V$(따라서 $\dim V = \dim W$)와 선형사상 $T - \lambda i_V : V \to V$에 쓰면, $T - \lambda i_V$가 단사인 것, $T - \lambda i_V : V \to V$가 전사인 것, $T - \lambda i_V$가 동형사상인 것은 서로 같은 조건이다. 따라서 세 조건의 부정도 서로 같다. (2)에 의해 $\lambda$가 고윳값인 것은 정확히 단사가 아닐 때이므로, 정확히 전사가 아닐 때이고 정확히 동형사상이 아닐 때이다.
 
 **(4)의 증명.** $M_{n \times n}$은 [[matrix|행렬]]의 (1)에 의해 벡터공간이므로 (B5)에 의해 $-(\lambda I_n) = (-1)(\lambda I_n)$이다. $x \in \mathbb{R}^n$이라 하자. [[matrix-vector-product|행렬과 벡터의 곱]]의 (4)를 거듭 쓰면
-$$(A - \lambda I_n)x = Ax + \bigl((-1)(\lambda I_n)\bigr)x = Ax + (-1)\bigl((\lambda I_n)x\bigr) = Ax + (-1)\bigl(\lambda(I_n x)\bigr)$$
+$$\begin{aligned} (A - \lambda I_n)x &= Ax + \bigl((-1)(\lambda I_n)\bigr)x \\ &= Ax + (-1)\bigl((\lambda I_n)x\bigr) \\ &= Ax + (-1)\bigl(\lambda(I_n x)\bigr) \end{aligned}$$
 이고, 같은 항목의 (3)에 의해 $I_n x = x$이며, $\mathbb{R}^n$에서의 (B5)에 의해 $(-1)(\lambda x) = -(\lambda x)$이다. 따라서 $(A - \lambda I_n)x = Ax + \bigl(-(\lambda x)\bigr) = Ax - \lambda x$이다. 한편 (1)을 $V = \mathbb{R}^n$, $T = T_A$에 쓰면 $(T_A - \lambda i_{\mathbb{R}^n})x = T_A x - \lambda x = Ax - \lambda x$이다. 두 함수 $T_A - \lambda i_{\mathbb{R}^n}$과 $T_{A - \lambda I_n}$은 정의역이 $\mathbb{R}^n$으로 같고 모든 $x$에서 값이 같으므로 [[function|함수의 같음]]에 의해 같다.
 
 [[dimension|유한차원과 차원]]의 (4)에 의해 $\mathbb{R}^n$은 유한차원이다. 정의에 의해 $\lambda$가 $A$의 고윳값인 것은 정확히 $\lambda$가 $T_A$의 고윳값일 때이고, (3)에 의해 정확히 $T_A - \lambda i_{\mathbb{R}^n} = T_{A - \lambda I_n}$이 동형사상이 아닐 때이다. [[invertible-matrix|가역행렬과 역행렬]]의 (2)에 의해 $A - \lambda I_n$이 가역인 것은 정확히 $T_{A - \lambda I_n}$이 동형사상일 때이므로, 두 쪽을 부정하면 $\lambda$가 $A$의 고윳값인 것은 정확히 $A - \lambda I_n$이 가역이 아닐 때이다.

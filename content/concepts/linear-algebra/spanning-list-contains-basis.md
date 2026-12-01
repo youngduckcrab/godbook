@@ -71,7 +71,7 @@ If the sequence $v_1, \dots, v_n$ spans $V$, then there are an integer $m$ ($0 \
 (i) $v$가 일차독립이면 $V$를 생성하므로 기저이다($m = 0$, $u = v$).
 
 (ii) $v$가 일차종속이면 [[linear-dependence-criterion|일차종속의 판정]]에 의해 어떤 $k \in \{1, \dots, n+1\}$에서 $v_k$가 $v$에서 $k$번째 항을 지운 열 $c_1, \dots, c_n$의 일차결합이다. 곧 $v_k = \beta_1 c_1 + \cdots + \beta_n c_n$인 실수의 열 $\beta$가 있다. $c$가 $V$를 생성함을 보인다. $x \in V$를 잡는다. $v$가 $V$를 생성하므로 $x = \alpha_1 v_1 + \cdots + \alpha_{n+1} v_{n+1}$인 실수의 열 $\alpha$가 있다. $\gamma$를 $\alpha$에서 $k$번째 항을 지운 열이라 하면 (C5)에 의해 $x = (\gamma_1 c_1 + \cdots + \gamma_n c_n) + \alpha_k v_k$이다. $v_k$에 위의 표현을 쓰고 (C2)를 적용하면 $\alpha_k v_k = (\alpha_k\beta_1) c_1 + \cdots + (\alpha_k\beta_n) c_n$이다. 따라서 (C1)에 의해
-$$x = (\gamma_1 + \alpha_k\beta_1) c_1 + \cdots + (\gamma_n + \alpha_k\beta_n) c_n$$
+$$\begin{aligned} x &= (\gamma_1 + \alpha_k\beta_1) c_1 + \cdots \\ &\quad + (\gamma_n + \alpha_k\beta_n) c_n \end{aligned}$$
 이다. 곧 $x \in \operatorname{span}(c)$이고, $x$가 임의이므로 $c$는 $V$를 생성한다. $c$의 길이가 $n$이므로 $S_n$에 의해 $c$에서 항을 $m'$개 지워 얻는 열 $u$가 있어 $u$가 $V$의 기저이다. 정의에 의해 $u$는 $v$에서 항을 $m' + 1$개 지워 얻는 열이다($c$가 $v$에서 $k$번째 항을 지운 열이므로). $u$의 길이 $n - m'$이 $0$ 이상이므로 $m' + 1 \le n + 1$이다.
 
 (i), (ii)에서 $S_{n+1}$이 참이다. 시작점이 $0$인 귀납법의 원리에 의해 모든 $n \ge 0$에서 $S_n$이 참이다.

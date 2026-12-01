@@ -70,7 +70,13 @@ The following hold. Here $x = (x_1, \dots, x_n) \in \mathbb{R}^n$ and $b = (b_1,
 **(1)의 증명.** [[matrix-vector-product|행렬과 벡터의 곱]]의 (1)(행 규칙)에 의해 $Ax$의 $j$번째 값은 $a_{j,1} x_1 + \cdots + a_{j,n} x_n$이다. [[real-function-space|실숫값 함수의 공간]]에서 $\mathbb{R}^m$의 두 원소가 같은 것은 정확히 모든 자리에서 값이 같을 때이므로, $Ax = b$인 것은 정확히 모든 $j \in \{1, \dots, m\}$에서 $a_{j,1} x_1 + \cdots + a_{j,n} x_n = b_j$일 때이다.
 
 **(2)의 증명.** 행렬과 벡터의 곱의 (2)에 의해 모든 $x$에서 $T_A x = Ax$이다. 따라서 [[kernel-and-range|핵]]의 정의에 의해 $\{x \in \mathbb{R}^n : Ax = 0\} = \{x \in \mathbb{R}^n : T_A x = 0\} = \operatorname{Ker} T_A$이고, 핵과 상의 (1)에 의해 이것은 $\mathbb{R}^n$의 부분공간이다. 해가 있다는 것은 $Ax = b$, 곧 $T_A x = b$인 $x \in \mathbb{R}^n$이 있다는 것이고, 상의 정의에 의해 이것은 정확히 $b \in \operatorname{Ran} T_A$일 때이다. 행렬과 벡터의 곱의 (6)에 의해 $\operatorname{Ran} T_A = \operatorname{span}(\mathbf{a}_1, \dots, \mathbf{a}_n)$이다. 끝으로 $u$가 해이면 $T_A u = b$이므로 [[injective-iff-trivial-kernel|단사와 핵]]의 (2)를 $T = T_A$에 써서
-$$\{x \in \mathbb{R}^n : Ax = b\} = \{x \in \mathbb{R}^n : T_A x = b\} = \{u + h : h \in \operatorname{Ker} T_A\}$$
+$$
+\begin{aligned}
+&\{x \in \mathbb{R}^n : Ax = b\} \\
+&\quad = \{x \in \mathbb{R}^n : T_A x = b\} \\
+&\quad = \{u + h : h \in \operatorname{Ker} T_A\}
+\end{aligned}
+$$
 를 얻는다.
 
 **(3)의 증명.** 성분: [[matrix|행렬]]의 (4)에 의해 $(A \mid B)$의 $(j, k)$ 성분은 $k$번째 항의 $j$번째 값이다. $k \le n$이면 그 항은 $\mathbf{a}_k$이고 그 $j$번째 값은 행렬의 열의 정의에 의해 $a_{j,k}$이다. $k \ge n + 1$이면 그 항은 $\mathbf{b}_{k-n}$이고 그 $j$번째 값은 $b_{j,k-n}$이다. $(A \mid b) = (A \mid B)$이고 $B$의 첫째 열이 $b$이면, $k = n + 1$에서 $(j, n + 1)$ 성분은 $b_{j,1}$, 곧 $B$의 첫째 열 $b$의 $j$번째 값 $b_j$이다.
@@ -88,7 +94,12 @@ $b$의 경우: $B$를 첫째 열이 $b$인 $m \times 1$ 행렬이라 하면 방�
 
 :::example[식 두 개, 미지수 세 개]
 연립방정식
-$$x_1 + 2x_2 - x_3 = 3, \qquad 2x_1 + 4x_2 + x_3 = 0$$
+$$
+\begin{gathered}
+x_1 + 2x_2 - x_3 = 3, \\
+2x_1 + 4x_2 + x_3 = 0
+\end{gathered}
+$$
 은 이 항목의 (1)에 의해 계수행렬과 우변이
 $$A = \begin{pmatrix} 1 & 2 & -1 \\ 2 & 4 & 1 \end{pmatrix}, \qquad b = (3, 0)$$
 인 연립일차방정식 $Ax = b$와 같은 조건입니다. 첨가행렬은

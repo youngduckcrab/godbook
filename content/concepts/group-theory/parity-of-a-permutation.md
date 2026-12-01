@@ -79,7 +79,7 @@ $r - (|X| - |\operatorname{Orb}(\sigma)|)$가 짝수 $2t$일 때, $r$에 $1$을 
 $r = 0$이면 [[finite-product-in-a-group|군의 유한 곱]]의 (1)에 의해 $\sigma$는 빈 곱, 곧 $S_X$의 항등원 $i_X$이다. 궤도의 개수의 (2)에 의해 $|\operatorname{Orb}(i_X)| = |X|$이므로 $0 - 0 = 0 = 2 \cdot 0$은 짝수이다.
 
 $r \ge 0$에서 진술이 참이라 하고 $\tau_1, \dots, \tau_{r+1}$이 호환의 열이라 하자. $\sigma' = \tau_1 \cdots \tau_r$(처음 $r$개의 곱)이라 하면 군의 유한 곱의 (2)에 의해 $\sigma = \tau_1 \cdots \tau_{r+1} = \sigma'\tau_{r+1}$이다. 귀납 가정에 의해 $r - (|X| - |\operatorname{Orb}(\sigma')|) = 2t$인 정수 $t$가 있다. $\tau_{r+1} = (a\ b)$($a \ne b$)라 하면 궤도의 개수의 (4)에 의해 $|\operatorname{Orb}(\sigma)| = |\operatorname{Orb}(\sigma')| + \varepsilon$이고 $\varepsilon$은 $1$이거나 $-1$이다. 따라서
-$$(r + 1) - (|X| - |\operatorname{Orb}(\sigma)|) = 2t + 1 + \varepsilon$$
+$$\begin{aligned} &(r + 1) - (|X| - |\operatorname{Orb}(\sigma)|) \\ &\quad = 2t + 1 + \varepsilon \end{aligned}$$
 이고, $\varepsilon = 1$이면 이것은 $2(t + 1)$, $\varepsilon = -1$이면 $2t$이다. 어느 경우든 짝수이다.
 
 **(2)** $n = |X| - |\operatorname{Orb}(\sigma)|$라 하자. [[product-of-transpositions|호환의 곱]]의 (2)에 의해 $\sigma$는 어떤 길이 $r$인 호환의 열의 곱이고, (1)에 의해 $r - n = 2p$인 정수 $p$가 있다. $n = 2t$이면 $r = 2(t + p)$는 짝수이므로 정의에 의해 $\sigma$는 짝치환이다. $n$이 짝수가 아니면 $n = 2t + 1$인 정수 $t$가 있고 $r = 2(t + p) + 1$은 홀수이므로 $\sigma$는 홀치환이다. 따라서 모든 치환은 짝치환이거나 홀치환이다.

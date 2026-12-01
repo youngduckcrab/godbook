@@ -39,7 +39,10 @@ added: 2026-11-20
    이다. 이런 수열 $(z_i)$는 언제나 있다. 예컨대 $1 \le i \le k$이면 $x_i$, $k < i$이면 $y_{i-k}$로 정한 수열이 그렇다.
 4. (한 항을 둘로 나누기) $1 \le k \le n$인 정수 $k$, $n$에 대하여, $1 \le i \le k - 1$인 모든 정수 $i$에서 $y_i = x_i$이고 $k + 1 \le i \le n$인 모든 정수 $i$에서 $y_{i+1} = x_i$이면
    $$
-   \sum_{i=1}^{n+1} y_i = \sum_{i=1}^{n} x_i - x_k + (y_k + y_{k+1})
+   \begin{aligned}
+   \sum_{i=1}^{n+1} y_i &= \sum_{i=1}^{n} x_i - x_k \\
+   &\quad + (y_k + y_{k+1})
+   \end{aligned}
    $$
    이다. 곧 $\sum_{i=1}^{n+1} y_i - \sum_{i=1}^{n} x_i = (y_k + y_{k+1}) - x_k$이다.
 :::
@@ -98,8 +101,10 @@ Sequences, partial sums, finite sums $\sum_{i=m}^{n} x_i$ and the empty sum, and
 귀납 단계: $n \ge k$인 정수 $n$에서 $S_n$이 참이라 하자. $m - 1 \le n$이고 $(k + 1) - 1 \le n$이므로 합 (3)을 시작 번호 $m$과 $k + 1$에 각각 쓸 수 있다. 합 (3), $S_n$, (K2)에 의해
 $$
 \begin{aligned}
-\sum_{i=m}^{n+1} x_i &= \sum_{i=m}^{n} x_i + x_{n+1} = \Bigl(\sum_{i=m}^{k} x_i + \sum_{i=k+1}^{n} x_i\Bigr) + x_{n+1} \\
-&= \sum_{i=m}^{k} x_i + \Bigl(\sum_{i=k+1}^{n} x_i + x_{n+1}\Bigr) = \sum_{i=m}^{k} x_i + \sum_{i=k+1}^{n+1} x_i
+\sum_{i=m}^{n+1} x_i &= \sum_{i=m}^{n} x_i + x_{n+1} \\
+&= \Bigl(\sum_{i=m}^{k} x_i + \sum_{i=k+1}^{n} x_i\Bigr) + x_{n+1} \\
+&= \sum_{i=m}^{k} x_i + \Bigl(\sum_{i=k+1}^{n} x_i + x_{n+1}\Bigr) \\
+&= \sum_{i=m}^{k} x_i + \sum_{i=k+1}^{n+1} x_i
 \end{aligned}
 $$
 이므로 $S_{n+1}$이 참이다. 따라서 $n \ge k$인 모든 정수 $n$에서 $S_n$이 참이다.
@@ -112,7 +117,8 @@ $$
 $$
 \begin{aligned}
 \sum_{i=m}^{n+1} x_i &= \sum_{i=m}^{n} x_i + x_{n+1} \\
-&= \sum_{j=m+r}^{n+r} y_j + y_{(n+r)+1} = \sum_{j=m+r}^{(n+r)+1} y_j
+&= \sum_{j=m+r}^{n+r} y_j + y_{(n+r)+1} \\
+&= \sum_{j=m+r}^{(n+r)+1} y_j
 \end{aligned}
 $$
 이므로 $S_{n+1}$이 참이다. 따라서 (2)의 첫 문장이 성립한다.
@@ -136,8 +142,11 @@ $\sum_{i=1}^{n+1} y_i$를 (1)로 $k - 1$에서 쪼개고($0 \le k - 1 \le n + 1$
 $1 \le i \le k - 1$에서 $y_i = x_i$이므로 합 (4)에 의해 $A' = A$이다. $k + 1 \le i \le n$에서 $y_{i+1} = x_i$이고 $1 \le (k + 1) + 1$이므로, (2)를 시작 번호 $k + 1$, 끝 번호 $n$, $r = 1$에 쓰면 $B = \sum_{j=k+2}^{n+1} y_j = B'$이다. 따라서 (K1), (K2), (K5)와 뺄셈의 정의에 의해
 $$
 \begin{aligned}
-\sum_{i=1}^{n} x_i - x_k + (y_k + y_{k+1}) &= \bigl(A + (x_k + B)\bigr) + (-x_k) + (y_k + y_{k+1}) \\
-&= A + \bigl((y_k + y_{k+1}) + B\bigr) = \sum_{i=1}^{n+1} y_i
+&\sum_{i=1}^{n} x_i - x_k + (y_k + y_{k+1}) \\
+&\quad = \bigl(A + (x_k + B)\bigr) + (-x_k) \\
+&\qquad + (y_k + y_{k+1}) \\
+&\quad = A + \bigl((y_k + y_{k+1}) + B\bigr) \\
+&\quad = \sum_{i=1}^{n+1} y_i
 \end{aligned}
 $$
 이다. 양변에서 $\sum_{i=1}^{n} x_i$를 빼면 둘째 식을 얻는다. $\blacksquare$

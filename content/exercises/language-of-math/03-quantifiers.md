@@ -78,7 +78,7 @@ $$\bigl(\exists x \in X,\ P(x)\bigr) \land \bigl(\exists x \in X,\ Q(x)\bigr)$$
 :::exercise[바깥의 존재 기호를 안으로 옮기기]
 $X$와 $Y$가 집합이고 $P(x, y)$가 $x \in X$, $y \in Y$에 관한 열린 문장일 때, 다음 조건문이 참임을 보여라.
 
-$$\bigl(\exists y \in Y,\ \forall x \in X,\ P(x, y)\bigr) \Rightarrow \bigl(\forall x \in X,\ \exists y \in Y,\ P(x, y)\bigr)$$
+$$\begin{aligned} &\bigl(\exists y \in Y,\ \forall x \in X,\ P(x, y)\bigr) \\ &\quad \Rightarrow \bigl(\forall x \in X,\ \exists y \in Y,\ P(x, y)\bigr) \end{aligned}$$
 :::
 
 :::solution
@@ -96,7 +96,7 @@ $$\bigl(\exists y \in Y,\ \forall x \in X,\ P(x, y)\bigr) \Rightarrow \bigl(\for
 :::exercise[부분집합에 대한 조건문의 부정]
 $S = \{1, 2, 3\}$이라 하고 명제 $M$을
 
-$$\forall A \in \mathscr{P}(S),\ \bigl(A \ne \emptyset \Rightarrow \exists x \in A,\ x \ge 2\bigr)$$
+$$\begin{aligned} &\forall A \in \mathscr{P}(S),\ \\ &\quad \bigl(A \ne \emptyset \Rightarrow \exists x \in A,\ x \ge 2\bigr) \end{aligned}$$
 
 라 하자. 말로 하면 "$S$의 공집합이 아닌 부분집합에는 언제나 $2$ 이상인 원소가 있다"이다.
 

@@ -69,7 +69,10 @@ The absolute value $|f|$ of a real-valued function (the function with $|f|(x) = 
 
 **이 항목의 (1).** $|f|$가 유계라는 것은 [[bounded-function]]의 (5)이다. $P$의 점을 $x_0, \dots, x_n$이라 하고 $1 \le i \le n$인 $i$를 하나 정해 $D = [x_{i-1}, x_i]$로 둔다. $D$는 공집합이 아닌 $[a, b]$의 부분집합이고, $f$는 유계이므로 [[supremum-of-function-values|함숫값의 상한과 하한의 비교]]의 "집합 위에서 유계" 단락의 둘째 문장에 의해 $D$ 위에서 유계이다. 그 항목의 (6)에 의해
 $$
-\sup |f|(D) - \inf |f|(D) \le \sup f(D) - \inf f(D)
+\begin{aligned}
+&\sup |f|(D) - \inf |f|(D) \\
+&\quad \le \sup f(D) - \inf f(D)
+\end{aligned}
 $$
 이고, [[darboux-sums]]의 정의에 의해 왼쪽은 $M_i(|f|) - m_i(|f|)$, 오른쪽은 $M_i(f) - m_i(f)$이다. $0 < \Delta x_i$이므로 (4)의 (iii)에 의해 $(M_i(|f|) - m_i(|f|))\Delta x_i \le (M_i(f) - m_i(f))\Delta x_i$이다. 이것이 $1 \le i \le n$인 모든 $i$에서 성립하므로 [[linearity-and-order-of-finite-sums]]의 (3), (8)로 더하고 [[darboux-sums]]의 (3)을 두 함수에 쓰면 $U(P, |f|) - L(P, |f|) \le U(P, f) - L(P, f)$이다.
 
@@ -79,7 +82,11 @@ $$
 
 $g$의 값은 $1$이나 $-1$이므로 $|g(x)| \le 1$이고 $g$는 유계이다. $P$를 점이 $x_0, \dots, x_n$인 분할이라 하자. [[dirichlet-function|디리클레 함수의 하적분과 상적분]]의 (2)에 의해 각 작은 구간 $[x_{i-1}, x_i]$에는 유리수와 무리수가 모두 있으므로 $g([x_{i-1}, x_i]) = \{-1, 1\}$이고, [[absolute-value]]의 (11)에 의해 $m_i = -1$, $M_i = 1$이다. [[darboux-sums]]의 (3), [[linearity-and-order-of-finite-sums]]의 (1), (8)과 [[partition-of-an-interval]]의 (7)에 의해
 $$
-U(P, g) - L(P, g) = \sum_{i=1}^{n} \bigl(1 - (-1)\bigr)\Delta x_i = 2 \sum_{i=1}^{n} \Delta x_i = 2(b - a)
+\begin{aligned}
+&U(P, g) - L(P, g) \\
+&\quad = \sum_{i=1}^{n} \bigl(1 - (-1)\bigr)\Delta x_i \\
+&\quad = 2 \sum_{i=1}^{n} \Delta x_i = 2(b - a)
+\end{aligned}
 $$
 이다. 이것이 모든 분할에서 성립하므로 양수 $\varepsilon = 2(b - a)$에 대해 $U(P, g) - L(P, g) < \varepsilon$인 분할이 없고, [[integrability-criterion|리만 적분가능성의 판정]]의 (1)에 의해 $g$는 적분가능하지 않다. $\blacksquare$
 :::

@@ -79,7 +79,7 @@ $BA = I_n$이고 $Ax$가 영벡터이면 $x = I_n x = (BA)x = B(Ax)$입니다. $
 **(가)이면 (나), (다)** 가역의 정의([[invertible-matrix|가역행렬과 역행렬]])에 의해 가역인 행렬은 왼쪽 가역이고 오른쪽 가역이다.
 
 **(나)이면 (라)** $BA = I_n$인 $n \times n$ 행렬 $B$가 있다고 하자. $x \in \mathbb{R}^n$이고 $Ax = 0_{\mathbb{R}^n}$이면 행렬과 벡터의 곱의 (3), [[matrix-product|행렬의 곱]]의 (1)과 $T_B$에 대한 [[linear-map|(T1)]]에 의해
-$$x = I_n x = (BA)x = B(Ax) = B0_{\mathbb{R}^n} = 0_{\mathbb{R}^n}$$
+$$\begin{aligned} x &= I_n x = (BA)x = B(Ax) = B0_{\mathbb{R}^n} \\ &= 0_{\mathbb{R}^n} \end{aligned}$$
 이다. (T1)에 의해 $0_{\mathbb{R}^n} \in \operatorname{Ker} T_A$이므로 $\operatorname{Ker} T_A = \{0_{\mathbb{R}^n}\}$이고, [[injective-iff-trivial-kernel|단사인 선형사상과 핵]]의 (1)에 의해 $T_A$는 단사이다.
 
 **(다)이면 (마)** $AC = I_n$인 $n \times n$ 행렬 $C$가 있다고 하자. $b \in \mathbb{R}^n$이면 행렬과 벡터의 곱의 (3)과 행렬의 곱의 (1)에 의해 $b = I_n b = (AC)b = A(Cb)$이므로, $b$는 $T_A$의 $Cb$에서의 값이다. 따라서 $T_A : \mathbb{R}^n \to \mathbb{R}^n$은 전사이다.
@@ -93,7 +93,7 @@ $$x = I_n x = (BA)x = B(Ax) = B0_{\mathbb{R}^n} = 0_{\mathbb{R}^n}$$
 **(1)** $BA = I_n$이면 $A$는 왼쪽 가역이므로 위에서 가역이다. 가역행렬과 역행렬의 (1)에 의해 가역인 $A$의 왼쪽 역은 $A^{-1}$ 하나뿐이므로 $B = A^{-1}$이고, 같은 (1)의 $AA^{-1} = I_n$에서 $AB = I_n$이다. $AC = I_n$이면 $A$는 오른쪽 가역이므로 가역이고, 같은 (1)에 의해 오른쪽 역은 $A^{-1}$ 하나뿐이므로 $C = A^{-1}$이며, $A^{-1}A = I_n$에서 $CA = I_n$이다.
 
 **(2)** $AB$는 $n \times n$ 행렬이고 가역이므로 가역행렬과 역행렬의 (1)에 의해 $D = (AB)^{-1}$은 $(AB)D = I_n$, $D(AB) = I_n$인 $n \times n$ 행렬이다. [[matrix-product-properties|행렬 곱의 성질]]의 (1)(결합법칙)에 의해
-$$A(BD) = (AB)D = I_n, \qquad (DA)B = D(AB) = I_n$$
+$$\begin{aligned} A(BD) &= (AB)D = I_n, \\ (DA)B &= D(AB) = I_n \end{aligned}$$
 이다. $BD$는 $n \times n$ 행렬이므로 $A$는 오른쪽 가역이고, 위에서 $A$는 가역이다. $DA$는 $n \times n$ 행렬이므로 $B$는 왼쪽 가역이고, 위의 "(나)이면 (가)"를 $n \times n$ 행렬 $B$에 쓰면 $B$는 가역이다.
 :::
 

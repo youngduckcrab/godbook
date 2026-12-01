@@ -22,13 +22,23 @@ added: 2026-11-19
 $(R, +, \cdot)$와 $(R', +', \cdot')$이 [[ring|환]]이라 하자. 두 환 모두에 [[ring|환]]의 표기를 쓴다. 곧 $R'$의 합과 곱도 $x + y$, $xy$로 쓰고, 두 환의 덧셈의 항등원을 모두 $0$으로 쓰며(밝혀야 하면 $0_R$, $0_{R'}$), 덧셈의 역원 $-x$, 뺄셈 $x - y$, 정수배 $n \cdot x$는 $x$, $y$가 속한 환에서 계산한다. 덧셈군 $(R, +)$와 $(R', +')$은 [[number-groups|수로 이루어진 군]]의 덧셈 표기로 쓰는 아벨군이다.
 
 [[function|함수]] $\varphi : R \to R'$이 환 $R$에서 환 $R'$으로의 **환 준동형**(ring homomorphism)인 것은 정확히 모든 $a, b \in R$에 대하여
-$$\varphi(a + b) = \varphi(a) + \varphi(b), \qquad \varphi(ab) = \varphi(a)\varphi(b)$$
+$$
+\begin{gathered}
+\varphi(a + b) = \varphi(a) + \varphi(b), \\
+\varphi(ab) = \varphi(a)\varphi(b)
+\end{gathered}
+$$
 일 때이다. 두 등식에서 $\varphi$의 괄호 안의 합과 곱은 $R$에서, 오른쪽의 합과 곱은 $R'$에서 계산한다. $R$와 $R'$이 단위원을 갖는 환이어도 이 정의는 $\varphi$가 $R$의 단위원을 $R'$의 단위원으로 보낼 것을 요구하지 않는다.
 
 $\varphi : R \to R'$이 **환 동형사상**(ring isomorphism)인 것은 정확히 $\varphi$가 환 준동형이고 $\varphi : R \to R'$이 [[injective-surjective-bijective|전단사]]일 때이다. 환 $R$와 $R'$이 **환으로서 동형**(isomorphic as rings)인 것은 정확히 $R$에서 $R'$으로의 환 동형사상이 있을 때이고, 이를 $R \cong R'$으로 쓴다. 기호 $\cong$은 [[group-isomorphism|군의 동형]]과 같은 기호이며, 두 환 사이에 쓸 때는 이 뜻이다.
 
 환 준동형 $\varphi$의 **핵**(kernel)과 **상**(image)을
-$$\operatorname{Ker} \varphi = \{a \in R : \varphi(a) = 0\}, \qquad \varphi(R) = \{\varphi(a) : a \in R\}$$
+$$
+\begin{gathered}
+\operatorname{Ker} \varphi = \{a \in R : \varphi(a) = 0\}, \\
+\varphi(R) = \{\varphi(a) : a \in R\}
+\end{gathered}
+$$
 로 정하고, $X \subseteq R$이면 $\varphi(X) = \{\varphi(x) : x \in X\}$로 쓴다. 이것은 [[image-and-preimage|상과 역상]]의 (1)의 상이다.
 
 다음이 성립한다. (1)–(5)에서 $\varphi : R \to R'$은 환 준동형이다.
@@ -57,13 +67,23 @@ $$\operatorname{Ker} \varphi = \{a \in R : \varphi(a) = 0\}, \qquad \varphi(R) =
 Let $(R, +, \cdot)$ and $(R', +', \cdot')$ be rings. We use the notation of the entry on rings for both. That is, sums and products in $R'$ are also written $x + y$ and $xy$, the additive identities of both rings are written $0$ (or $0_R$, $0_{R'}$ when needed), and additive inverses $-x$, differences $x - y$ and integer multiples $n \cdot x$ are computed in the ring to which $x$ and $y$ belong. The additive groups $(R, +)$ and $(R', +')$ are abelian groups written in the additive notation of the entry on groups of numbers.
 
 A function $\varphi : R \to R'$ is a **ring homomorphism** from the ring $R$ to the ring $R'$ exactly when, for all $a, b \in R$,
-$$\varphi(a + b) = \varphi(a) + \varphi(b), \qquad \varphi(ab) = \varphi(a)\varphi(b).$$
+$$
+\begin{gathered}
+\varphi(a + b) = \varphi(a) + \varphi(b), \\
+\varphi(ab) = \varphi(a)\varphi(b).
+\end{gathered}
+$$
 In both equations the sum and product inside the parentheses of $\varphi$ are computed in $R$, and those on the right in $R'$. Even if $R$ and $R'$ are rings with unity, this definition does not require $\varphi$ to send the unity of $R$ to the unity of $R'$.
 
 $\varphi : R \to R'$ is a **ring isomorphism** exactly when $\varphi$ is a ring homomorphism and $\varphi : R \to R'$ is a bijection. Rings $R$ and $R'$ are **isomorphic as rings** exactly when there is a ring isomorphism from $R$ to $R'$; we write $R \cong R'$. The symbol $\cong$ is the same as in the entry on group isomorphisms; between two rings it has this meaning.
 
 The **kernel** and the **image** of a ring homomorphism $\varphi$ are
-$$\operatorname{Ker} \varphi = \{a \in R : \varphi(a) = 0\}, \qquad \varphi(R) = \{\varphi(a) : a \in R\},$$
+$$
+\begin{gathered}
+\operatorname{Ker} \varphi = \{a \in R : \varphi(a) = 0\}, \\
+\varphi(R) = \{\varphi(a) : a \in R\},
+\end{gathered}
+$$
 and for $X \subseteq R$ we write $\varphi(X) = \{\varphi(x) : x \in X\}$. This is the image of item (1) of the entry on images and preimages.
 
 The following hold. In (1)–(5), $\varphi : R \to R'$ is a ring homomorphism.
@@ -100,17 +120,37 @@ The following hold. In (1)–(5), $\varphi : R \to R'$ is a ring homomorphism.
 아래에서 "군 준동형의 ($k$)"는 [[group-homomorphism|군 준동형]]의 ($k$), "핵과 상의 ($k$)"는 [[homomorphism-kernel-and-image|준동형의 핵과 상]]의 ($k$), "부분환의 ($k$)"는 [[subring|부분환]]의 ($k$)이다. [[ring|환]]의 정의에 의해 $(R, +)$와 $(R', +')$은 아벨군이다.
 
 (1) 정의의 첫째 등식에 의해 모든 $a, b \in R$에서 $\varphi(a + b) = \varphi(a) + \varphi(b)$이므로, 군 준동형의 (6)(두 군이 모두 덧셈 표기인 경우)에 의해 $\varphi$는 $(R, +)$에서 $(R', +')$으로의 준동형이고, $\varphi(0) = 0$, $\varphi(-a) = -\varphi(a)$이며 모든 정수 $n$에서 $\varphi(n \cdot a) = n \cdot \varphi(a)$이다. 따라서
-$$\varphi(a - b) = \varphi(a + (-b)) = \varphi(a) + \varphi(-b) = \varphi(a) + (-\varphi(b)) = \varphi(a) - \varphi(b)$$
+$$
+\begin{aligned}
+\varphi(a - b) &= \varphi(a + (-b)) \\
+&= \varphi(a) + \varphi(-b) \\
+&= \varphi(a) + (-\varphi(b)) \\
+&= \varphi(a) - \varphi(b)
+\end{aligned}
+$$
 이다. 이 군 준동형의 핵은 $\{a \in R : \varphi(a) = e'\}$이고 $e'$은 $(R', +')$의 항등원, 곧 $R'$의 $0$이므로 $\operatorname{Ker} \varphi$와 같은 집합이다. 핵과 상의 (1)에 의해 $\operatorname{Ker} \varphi$는 $(R, +)$의 부분군이다. 핵과 상의 (2)의 둘째 조건 "$ab^{-1} \in \operatorname{Ker} \varphi$"를 덧셈 표기로 읽으면 "$a + (-b) \in \operatorname{Ker} \varphi$", 곧 "$a - b \in \operatorname{Ker} \varphi$"이다.
 
 (2) 핵과 상의 (3)에 의해 $\varphi$가 단사인 것은 정확히 이 군 준동형의 핵이 $(R, +)$의 항등원만으로 이루어질 때, 곧 $\operatorname{Ker} \varphi = \{0\}$일 때이다.
 
 (3)의 (i) $S$가 $R$의 부분환이라 하자. 부분환의 (1)에 의해 $0 \in S$이므로 $\varphi(0) \in \varphi(S)$이고 $\varphi(S) \ne \emptyset$이다. $x, y \in \varphi(S)$이면 $x = \varphi(a)$, $y = \varphi(b)$인 $a, b \in S$가 있다. 부분환의 (2)에 의해 $a - b \in S$이고 $ab \in S$이므로, (1)과 정의에 의해
-$$x - y = \varphi(a) - \varphi(b) = \varphi(a - b) \in \varphi(S), \qquad xy = \varphi(a)\varphi(b) = \varphi(ab) \in \varphi(S)$$
+$$
+\begin{aligned}
+x - y &= \varphi(a) - \varphi(b) \\
+&= \varphi(a - b) \in \varphi(S), \\
+xy &= \varphi(a)\varphi(b) \\
+&= \varphi(ab) \in \varphi(S)
+\end{aligned}
+$$
 이다. $\varphi(S) \subseteq R'$이므로 부분환의 (2)에 의해 $\varphi(S)$는 $R'$의 부분환이다. 부분환의 (3)의 (i)에 의해 $R$은 $R$의 부분환이므로 $\varphi(R)$은 $R'$의 부분환이다. 마지막 문장은 (1)의 군 준동형에 핵과 상의 (4)의 마지막 문장을 쓴 것이다.
 
 (3)의 (ii) [[adding-or-removing-an-element|제한]]의 정의에 의해 $\varphi|_S : S \to R'$은 함수이고 모든 $a \in S$에서 $\varphi|_S(a) = \varphi(a)$이다. 부분환의 (1)에 의해 $a, b \in S$이면 환 $S$에서의 $a + b$와 $ab$는 $R$에서의 것과 같고 $S$에 속한다. 따라서
-$$\varphi|_S(a + b) = \varphi(a + b) = \varphi(a) + \varphi(b) = \varphi|_S(a) + \varphi|_S(b)$$
+$$
+\begin{aligned}
+\varphi|_S(a + b) &= \varphi(a + b) \\
+&= \varphi(a) + \varphi(b) \\
+&= \varphi|_S(a) + \varphi|_S(b)
+\end{aligned}
+$$
 이고, $\varphi|_S(ab) = \varphi(ab) = \varphi(a)\varphi(b) = \varphi|_S(a)\varphi|_S(b)$이다.
 
 (3)의 (iii) 모든 값이 $S'$에 속하므로 [[function|함수]]의 공역의 약속에 의해 같은 집합 $\varphi$는 $R$에서 $S'$으로의 함수이다. $a, b \in R$이면 $\varphi(a), \varphi(b) \in S'$이고, 부분환의 (1)에 의해 환 $S'$에서의 $\varphi(a) + \varphi(b)$와 $\varphi(a)\varphi(b)$는 $R'$에서의 것과 같다. 따라서 정의의 두 등식은 환 $S'$의 연산으로 읽어도 성립한다. (i)에 의해 $\varphi(R)$은 $R'$의 부분환이고 모든 값이 $\varphi(R)$에 속하므로 마지막 문장이 나온다.
@@ -124,7 +164,14 @@ $$\varphi|_S(a + b) = \varphi(a + b) = \varphi(a) + \varphi(b) = \varphi|_S(a) +
 (5) $e = \varphi(1)$이라 하자. $y \in \varphi(R)$이면 $y = \varphi(a)$인 $a \in R$이 있고, $1$이 $R$의 곱셈의 항등원이므로 $ey = \varphi(1)\varphi(a) = \varphi(1a) = \varphi(a) = y$이고 $ye = \varphi(a1) = \varphi(a) = y$이다. 따라서 $e$는 환 $\varphi(R)$의 곱셈의 항등원이다. [[ring-basic-properties|환의 기본 성질]]의 (7)을 환 $\varphi(R)$과 그 곱셈의 항등원 $e$에 쓰면, $e = 0$인 것은 정확히 $\varphi(R) = \{0\}$일 때이고, 환 $\varphi(R)$이 단위원을 갖는 환인 것은 정확히 $\varphi(R) \ne \{0\}$일 때이다. 따라서 세 조건은 동치이다. [[ring|환]]의 정의에 의해 단위원은 곱셈의 항등원 $e = \varphi(1)$이다. $\varphi : R \to R'$이 전사이면 (3)의 (i)에 의해 $\varphi(R) = R'$이므로 위의 계산은 모든 $y \in R'$에서 $ey = y = ye$를 보여 준다. 곧 $e$는 $R'$의 곱셈의 항등원이다. $R'$이 단위원 $1'$을 갖는 환이면 $1'$도 $R'$의 곱셈의 항등원이므로 [[binary-operation|이항연산]]의 (1)에 의해 $e = 1'$이다.
 
 (6)의 (i) $a, b \in R$이면 [[function-composition|합성]]의 정의와 두 함수의 정의의 등식에 의해
-$$(\psi \circ \varphi)(a + b) = \psi(\varphi(a) + \varphi(b)) = \psi(\varphi(a)) + \psi(\varphi(b)) = (\psi \circ \varphi)(a) + (\psi \circ \varphi)(b)$$
+$$
+\begin{aligned}
+&(\psi \circ \varphi)(a + b) \\
+&\quad = \psi(\varphi(a) + \varphi(b)) \\
+&\quad = \psi(\varphi(a)) + \psi(\varphi(b)) \\
+&\quad = (\psi \circ \varphi)(a) + (\psi \circ \varphi)(b)
+\end{aligned}
+$$
 이고, $(\psi \circ \varphi)(ab) = \psi(\varphi(a)\varphi(b)) = \psi(\varphi(a))\psi(\varphi(b)) = (\psi \circ \varphi)(a)(\psi \circ \varphi)(b)$이다. 둘 다 환 동형사상이면 둘 다 덧셈군의 동형사상이므로 [[group-isomorphism|군의 동형]]의 (2)에 의해 $\psi \circ \varphi$는 덧셈군의 동형사상이고, 특히 전단사이다.
 
 (6)의 (ii) 모든 $a, b \in R$에서 $i_R(a + b) = a + b = i_R(a) + i_R(b)$이고 $i_R(ab) = ab = i_R(a)i_R(b)$이다. 군의 동형의 (2)를 덧셈군 $(R, +)$에 쓰면 $i_R$은 전단사이다.
@@ -146,7 +193,13 @@ $$(\psi \circ \varphi)(a + b) = \psi(\varphi(a) + \varphi(b)) = \psi(\varphi(a))
 
 :::example[실수를 스칼라 행렬로 보내는 준동형]
 $n$이 자연수이고, [[ring-examples|환의 예]]의 (2)의 환 $\mathbb{R}$와 (5)의 환 $M_n(\mathbb{R})$을 봅시다. 각 실수 $c$에 행렬 $cI_n$을 대응시키는 함수를 $\sigma : \mathbb{R} \to M_n(\mathbb{R})$이라 합시다. [[vector-space|벡터공간]]의 (V8)과 [[matrix|행렬]]의 (1)에 의해 $\sigma(c + d) = (c + d)I_n = cI_n + dI_n$이고, [[matrix-product-properties|행렬 곱의 성질]]의 (3)과 (4), 벡터공간의 (V6)에 의해
-$$\sigma(c)\sigma(d) = (cI_n)(dI_n) = c\bigl(I_n(dI_n)\bigr) = c(dI_n) = (cd)I_n = \sigma(cd)$$
+$$
+\begin{aligned}
+\sigma(c)\sigma(d) &= (cI_n)(dI_n) \\
+&= c\bigl(I_n(dI_n)\bigr) = c(dI_n) \\
+&= (cd)I_n = \sigma(cd)
+\end{aligned}
+$$
 입니다. 따라서 $\sigma$는 환 준동형입니다.
 
 $\sigma(c)$가 영행렬이면 그 $(1, 1)$ 성분은 행렬의 (1)과 (6)에 의해 $c \cdot 1 = c$이고([[real-number-arithmetic|실수의 계산 법칙]]의 (K4)) 영행렬의 성분은 $0$이므로 행렬의 (2)에 의해 $c = 0$입니다. 곧 $\operatorname{Ker} \sigma = \{0\}$이고 (2)에 의해 $\sigma$는 단사입니다. 또 (V5)에 의해 $\sigma(1) = 1I_n = I_n$이므로, 이 준동형은 단위원을 단위원으로 보냅니다. $n \ge 2$이면 $M_n(\mathbb{R})$은 가환환이 아니지만(환의 예의 (5)), (4)에 의해 상 $\sigma(\mathbb{R}) = \{cI_n : c \in \mathbb{R}\}$은 가환환입니다.
@@ -154,7 +207,12 @@ $\sigma(c)$가 영행렬이면 그 $(1, 1)$ 성분은 행렬의 (1)과 (6)에 �
 
 :::counterexample[곱셈만 보존하는 함수]
 각 정수 $n$에 $nn$을 대응시키는 함수 $q : \mathbb{Z} \to \mathbb{Z}$를 봅시다(정수끼리의 곱은 정수이므로 함수입니다). 정수의 곱셈의 교환법칙과 결합법칙에 의해 모든 정수 $a$, $b$에서
-$$q(ab) = (ab)(ab) = (aa)(bb) = q(a)q(b)$$
+$$
+\begin{aligned}
+q(ab) &= (ab)(ab) \\
+&= (aa)(bb) = q(a)q(b)
+\end{aligned}
+$$
 이므로 $q$는 곱셈을 보존합니다. 그러나 $q(1 + 1) = q(2) = 4$이고 $q(1) + q(1) = 1 + 1 = 2$이므로 덧셈을 보존하지 않고, 환 준동형이 아닙니다. (7)의 (iv)의 $d$는 덧셈만 보존했습니다. 정의의 두 등식은 어느 하나가 다른 하나에서 나오지 않습니다.
 :::
 

@@ -29,7 +29,13 @@ $A$, $B$가 [[set]]일 때, **$A$에서 $B$로의 관계**(relation from $A$ to 
 곧 $f \subseteq A \times B$가 함수인 것은 정확히 "$\forall a \in A$, $(a, b) \in f$인 $b \in B$가 정확히 하나 존재한다"일 때이다. $a \in A$, $b \in B$에 대하여 $(a, b) \in f$인 것을 $f(a) = b$로 쓴다. 따라서 $f(a) = b$는 정확히 $(a, b) \in f$일 때 성립하고, 모든 $a \in A$에 대하여 $f(a)$는 $B$의 원소 하나로 정해진다.
 
 **정의역, 공역, 치역.** $f : A \to B$라고 쓸 때 $A$를 $f$의 **정의역**(domain), 이 표기에서 밝힌 $B$를 $f$의 **공역**(codomain)이라 한다. $f$의 **치역**(range)은
-$$\{f(a) : a \in A\} = \{b \in B : (a, b) \in f \text{인 } a \in A \text{가 있다}\}$$
+$$
+\begin{aligned}
+&\{f(a) : a \in A\} \\
+&\quad = \{b \in B : \\
+&\qquad (a, b) \in f \text{인 } a \in A \text{가 있다}\}
+\end{aligned}
+$$
 이고, 항상 공역 $B$의 부분집합이다.
 
 **공역은 선언하기 나름이다.** $f : A \to B$이고 $B'$가 치역을 포함하는 집합, 곧 모든 $a \in A$에 대하여 $f(a) \in B'$인 집합이면, 같은 집합 $f$는 $A$에서 $B'$로의 함수이기도 하다. 따라서 공역은 집합 $f$만으로 정해지지 않고 $f : A \to B$라고 쓸 때 어떤 $B$를 밝혔느냐에 달려 있다. 정의역 $A$는 집합 $f$에서 정해진다. $A$는 $f$에 속한 순서쌍의 첫째 성분 전체의 집합이기 때문이다.
@@ -48,7 +54,13 @@ A **function** $f$ **from $A$ to $B$** is a relation $f \subseteq A \times B$ fr
 That is, $f \subseteq A \times B$ is a function exactly when, for every $a \in A$, there is exactly one $b \in B$ with $(a, b) \in f$. For $a \in A$ and $b \in B$ we write $f(a) = b$ to mean $(a, b) \in f$. Hence $f(a) = b$ holds exactly when $(a, b) \in f$, and for every $a \in A$ the value $f(a)$ is a uniquely determined element of $B$.
 
 **Domain, codomain, range.** When we write $f : A \to B$, the set $A$ is the **domain** of $f$ and the set $B$ named in this notation is its **codomain**. The **range** of $f$ is
-$$\{f(a) : a \in A\} = \{b \in B : (a, b) \in f \text{ for some } a \in A\},$$
+$$
+\begin{aligned}
+&\{f(a) : a \in A\} \\
+&\quad = \{b \in B : \\
+&\qquad (a, b) \in f \text{ for some } a \in A\},
+\end{aligned}
+$$
 and it is always a subset of the codomain $B$.
 
 **The codomain is a matter of declaration.** If $f : A \to B$ and $B'$ is a set containing the range, that is, $f(a) \in B'$ for every $a \in A$, then the same set $f$ is also a function from $A$ to $B'$. Hence the codomain is not determined by the set $f$ alone, but by which $B$ we name when we write $f : A \to B$. The domain $A$ is determined by the set $f$, because $A$ is the set of first coordinates of the ordered pairs in $f$.

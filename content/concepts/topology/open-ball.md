@@ -27,7 +27,10 @@ added: 2026-11-19
 
 **열린 공과 닫힌 공.** 
 $$
-B(x, r) = \{y \in X : d(x, y) < r\}, \qquad C(x, r) = \{y \in X : d(x, y) \le r\}
+\begin{aligned}
+B(x, r) &= \{y \in X : d(x, y) < r\}, \\
+C(x, r) &= \{y \in X : d(x, y) \le r\}
+\end{aligned}
 $$
 로 정하고, $B(x, r)$를 중심이 $x$이고 반지름이 $r$인 **열린 공**(open ball), $C(x, r)$를 **닫힌 공**(closed ball)이라 한다. 둘 다 $X$의 부분집합이다. 어느 거리공간의 공인지 밝혀야 할 때는 $B_X(x, r)$, $C_X(x, r)$로, 어느 거리인지 밝혀야 할 때는 $B_d(x, r)$, $C_d(x, r)$로 쓴다. 반지름은 언제나 양수이다.
 
@@ -49,7 +52,10 @@ Metric spaces and their examples are as in the earlier entries, and subsets defi
 
 **Open and closed balls.** Put
 $$
-B(x, r) = \{y \in X : d(x, y) < r\}, \qquad C(x, r) = \{y \in X : d(x, y) \le r\}.
+\begin{aligned}
+B(x, r) &= \{y \in X : d(x, y) < r\}, \\
+C(x, r) &= \{y \in X : d(x, y) \le r\}.
+\end{aligned}
 $$
 $B(x, r)$ is called the **open ball** with center $x$ and radius $r$, and $C(x, r)$ the **closed ball**. Both are subsets of $X$. When we need to indicate the metric space, we write $B_X(x, r)$, $C_X(x, r)$; when we need to indicate the metric, we write $B_d(x, r)$, $C_d(x, r)$. A radius is always positive.
 
@@ -83,13 +89,21 @@ The following hold.
 
 **(3).** $d(x, y) < r$이므로 순서 성질 (3)의 (i)에 의해 $0 < r - d(x, y) = s$이다. $z \in B(y, s)$라 하자. 거리의 삼각부등식 (iv)와 $d(y, z) < s$, 순서 성질 (2)의 (iv)에 의해
 $$
-d(x, z) \le d(x, y) + d(y, z) < d(x, y) + s = d(x, y) + \bigl(r - d(x, y)\bigr) = r
+\begin{aligned}
+d(x, z) &\le d(x, y) + d(y, z) \\
+&< d(x, y) + s \\
+&= d(x, y) + \bigl(r - d(x, y)\bigr) \\
+&= r
+\end{aligned}
 $$
 이다(마지막 등식은 (K1), (K2), (K5)). 섞인 추이성(순서 성질 (1)의 (v))에 의해 $d(x, z) < r$이므로 $z \in B(x, r)$이다.
 
 **(4).** $r < d(x, y)$이므로 순서 성질 (3)의 (i)에 의해 $0 < s$이다. $z \in B(y, s) \cap C(x, r)$인 점 $z$가 있다고 하자. 그러면 $d(x, z) \le r$이고, (iii)에 의해 $d(z, y) = d(y, z) < s$이다. (iv)와 순서 성질 (2)의 (iv)에 의해
 $$
-d(x, y) \le d(x, z) + d(z, y) < r + s = d(x, y)
+\begin{aligned}
+d(x, y) &\le d(x, z) + d(z, y) \\
+&< r + s = d(x, y)
+\end{aligned}
 $$
 이므로 순서 성질 (1)의 (v)에 의해 $d(x, y) < d(x, y)$가 되어 (W1)([[real-order-axioms]])에 어긋난다. 따라서 그런 $z$는 없고 $B(y, s) \cap C(x, r) = \emptyset$이다.
 
@@ -104,7 +118,10 @@ $$
 
 **(9).** 거리공간의 (1)에 의해 $0 < d(x, y)$이고, 순서 성질 (8)에 의해 $0 < t$이다. $z \in B(x, t) \cap B(y, t)$인 점 $z$가 있다고 하자. (iii)에 의해 $d(z, y) = d(y, z) < t$이고, (iv)와 순서 성질 (2)의 (iv)에 의해
 $$
-d(x, y) \le d(x, z) + d(z, y) < t + t = d(x, y)
+\begin{aligned}
+d(x, y) &\le d(x, z) + d(z, y) \\
+&< t + t = d(x, y)
+\end{aligned}
 $$
 이다(마지막 등식은 (K1)–(K12)의 계산). 순서 성질 (1)의 (v)에 의해 $d(x, y) < d(x, y)$가 되어 (W1)에 어긋나므로 그런 $z$는 없다.
 :::

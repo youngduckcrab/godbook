@@ -63,7 +63,7 @@ Let $m$, $n$ be natural numbers and $T : \mathbb{R}^n \to \mathbb{R}^m$ a linear
 $\mathbb{R}^m$의 덧셈과 스칼라배는 [[real-function-space|실숫값 함수의 공간]]에서 정한 것이고, [[finite-sum-of-vectors|벡터의 유한 합]]의 진술에 의해 길이가 같고 모든 자리의 항이 같은 두 벡터의 열은 같은 열이며 같은 열의 합은 같다. $L(\mathbb{R}^n, \mathbb{R}^m)$의 원소는 선형사상이므로 그 행렬이 정해진다.
 
 **(1)의 증명.** $x = (x_1, \dots, x_n) \in \mathbb{R}^n$이라 하자. [[standard-basis|표준기저]]의 (3)에 의해 $x = x_1 e_1 + \cdots + x_n e_n$이다. $T$가 선형사상이므로 [[linear-map|선형사상]]의 (T5)를 실수의 열 $x_1, \dots, x_n$과 벡터의 열 $e_1, \dots, e_n$에 쓰면
-$$Tx = T(x_1 e_1 + \cdots + x_n e_n) = x_1 Te_1 + \cdots + x_n Te_n$$
+$$\begin{aligned} Tx &= T(x_1 e_1 + \cdots + x_n e_n) \\ &= x_1 Te_1 + \cdots + x_n Te_n \end{aligned}$$
 이고, 오른쪽은 $k$번째 항이 $x_k(Te_k)$인 $\mathbb{R}^m$의 벡터의 열의 합이다. 한편 $[T]$의 $k$번째 열은 $Te_k$이므로 [[matrix-vector-product|행렬과 벡터의 곱]]의 정의에 의해 $[T]x$도 $k$번째 항이 $x_k(Te_k)$인 벡터의 열의 합이다. 두 벡터의 열이 같으므로 $Tx = [T]x$이다. $T$와 $T_{[T]}$는 정의역이 $\mathbb{R}^n$으로 같고 모든 $x$에서 $T_{[T]} x = [T]x = Tx$이므로, [[function|함수의 같음]]에 의해 $T = T_{[T]}$이다.
 
 **(2)의 증명.** [[matrix-vector-product|행렬과 벡터의 곱]]의 (2)에 의해 $T_A$는 선형사상이므로 $[T_A]$가 정해지고, 그 $k$번째 열은 $T_A e_k = Ae_k$이다. 같은 항목의 (3)에 의해 $Ae_k = \mathbf{a}_k$이다. 따라서 모든 $k$에서 $[T_A]$의 $k$번째 열과 $A$의 $k$번째 열이 같고, [[matrix|행렬]]의 (3)에 의해 $[T_A] = A$이다.

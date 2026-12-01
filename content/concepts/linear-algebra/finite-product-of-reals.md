@@ -34,10 +34,10 @@ $a_1 \cdots a_n$을 열 $a_1, \dots, a_n$의 **곱**(product)이라 하고 $a_1 
    $$a_1 \cdots a_{n+1} = (a_1 \cdots a_n)\, a_{n+1}$$
    이다. 오른쪽의 $a_1 \cdots a_n$은 이 열의 처음 $n$개로 이루어진 길이 $n$인 열의 곱이다. 특히 길이 $1$인 열 $a_1$의 곱은 $a_1$이고, 길이 $2$인 열 $a_1, a_2$의 곱은 실수의 곱 $a_1 a_2$이다.
 2. (이어 붙이기) $a_1, \dots, a_m$과 $b_1, \dots, b_n$이 실수의 열이고, 길이 $m + n$인 열 $c_1, \dots, c_{m+n}$을 $c_i = a_i$ ($1 \le i \le m$), $c_{m+j} = b_j$ ($1 \le j \le n$)로 정하면
-   $$(a_1 \cdots a_m)(b_1 \cdots b_n) = c_1 \cdots c_{m+n}$$
+   $$\begin{aligned} &(a_1 \cdots a_m)(b_1 \cdots b_n) \\ &\quad = c_1 \cdots c_{m+n} \end{aligned}$$
    이다.
 3. (항별 곱) $a_1, \dots, a_n$과 $b_1, \dots, b_n$이 길이가 같은 실수의 열이면, $i$번째 항이 $a_i b_i$인 열의 곱은 두 곱의 곱이다. 곧
-   $$(a_1 b_1)(a_2 b_2) \cdots (a_n b_n) = (a_1 \cdots a_n)(b_1 \cdots b_n)$$
+   $$\begin{aligned} &(a_1 b_1)(a_2 b_2) \cdots (a_n b_n) \\ &\quad = (a_1 \cdots a_n)(b_1 \cdots b_n) \end{aligned}$$
    이다.
 4. (모든 항이 같은 열) 길이 $n$인 열의 모든 항이 실수 $c$이면 그 곱은 $c^n$이다. 특히 모든 항이 $1$이면 곱은 $1$이다.
 5. (곱이 $0$인 경우) $a_1 \cdots a_n = 0$인 것은 정확히 어떤 $i \in \{1, \dots, n\}$에서 $a_i = 0$일 때이다. 따라서 모든 항이 $0$이 아니면 곱은 $0$이 아니다.
@@ -64,7 +64,7 @@ The following hold. Below, $m$ and $n$ are integers with $m, n \ge 0$.
 2. (Concatenation) If $a_1, \dots, a_m$ and $b_1, \dots, b_n$ are sequences of real numbers and the sequence $c_1, \dots, c_{m+n}$ of length $m + n$ is defined by $c_i = a_i$ ($1 \le i \le m$) and $c_{m+j} = b_j$ ($1 \le j \le n$), then
    $$(a_1 \cdots a_m)(b_1 \cdots b_n) = c_1 \cdots c_{m+n}.$$
 3. (Termwise product) If $a_1, \dots, a_n$ and $b_1, \dots, b_n$ are sequences of real numbers of the same length, then the product of the sequence whose $i$-th term is $a_i b_i$ is the product of the two products, that is,
-   $$(a_1 b_1)(a_2 b_2) \cdots (a_n b_n) = (a_1 \cdots a_n)(b_1 \cdots b_n).$$
+   $$\begin{aligned} &(a_1 b_1)(a_2 b_2) \cdots (a_n b_n) \\ &\quad = (a_1 \cdots a_n)(b_1 \cdots b_n). \end{aligned}$$
 4. (Constant sequence) If every term of a sequence of length $n$ is the real number $c$, then its product is $c^n$. In particular, if every term is $1$, the product is $1$.
 5. (Zero product) $a_1 \cdots a_n = 0$ exactly when $a_i = 0$ for some $i \in \{1, \dots, n\}$. Hence if no term is $0$, the product is not $0$.
 6. (Splitting off the $k$-th term) If $a_1, \dots, a_{n+1}$ is a sequence of real numbers of length $n + 1$, $k \in \{1, \dots, n+1\}$, and $c_1, \dots, c_n$ is the sequence with the $k$-th term deleted ($c_i = a_i$ for $1 \le i < k$ and $c_i = a_{i+1}$ for $k \le i \le n$), then

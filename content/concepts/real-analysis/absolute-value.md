@@ -29,9 +29,10 @@ $$
 
 **두 수의 최대와 최소.** 실수 $a$, $b$에 대하여 $a$와 $b$의 **최대** $\max\{a, b\}$와 **최소** $\min\{a, b\}$를 다음과 같이 정한다.
 $$
-\max\{a, b\} = \begin{cases} b & (a \le b \text{ 일 때}) \\ a & (b < a \text{ 일 때}) \end{cases}
-\qquad
+\begin{gathered}
+\max\{a, b\} = \begin{cases} b & (a \le b \text{ 일 때}) \\ a & (b < a \text{ 일 때}) \end{cases} \\
 \min\{a, b\} = \begin{cases} a & (a \le b \text{ 일 때}) \\ b & (b < a \text{ 일 때}) \end{cases}
+\end{gathered}
 $$
 [[order-properties-of-reals]]의 (1)의 (iii)에 의해 $a \le b$와 $b < a$ 가운데 정확히 하나가 성립하므로, 두 수는 각각 실수 하나로 정해진다.
 
@@ -61,9 +62,10 @@ By item (1)(iii) of the entry on properties of the order, which follows from (W1
 
 **Maximum and minimum of two numbers.** For real numbers $a$ and $b$, the **maximum** $\max\{a, b\}$ and the **minimum** $\min\{a, b\}$ of $a$ and $b$ are defined by
 $$
-\max\{a, b\} = \begin{cases} b & (\text{if } a \le b) \\ a & (\text{if } b < a) \end{cases}
-\qquad
+\begin{gathered}
+\max\{a, b\} = \begin{cases} b & (\text{if } a \le b) \\ a & (\text{if } b < a) \end{cases} \\
 \min\{a, b\} = \begin{cases} a & (\text{if } a \le b) \\ b & (\text{if } b < a) \end{cases}
+\end{gathered}
 $$
 By item (1)(iii) of the entry on properties of the order, exactly one of $a \le b$ and $b < a$ holds, so each of them is a well-defined real number.
 

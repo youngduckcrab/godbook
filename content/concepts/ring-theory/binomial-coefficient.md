@@ -116,8 +116,10 @@ $$
 &\quad = k \cdot C(n, k - 1) \\
 &\qquad + k \cdot C(n, k) \\
 &\quad = (k - 1) \cdot C(n, k - 1) \\
-&\qquad + C(n, k - 1) + k \cdot C(n, k) \\
-&\quad = n \cdot C(n - 1, k - 2) + C(n, k - 1) \\
+&\qquad + C(n, k - 1) \\
+&\qquad + k \cdot C(n, k) \\
+&\quad = n \cdot C(n - 1, k - 2) \\
+&\qquad + C(n, k - 1) \\
 &\qquad + n \cdot C(n - 1, k - 1) \\
 &\quad = n \cdot C(n, k - 1) + C(n, k - 1) \\
 &\quad = (n + 1) \cdot C(n, k - 1)

@@ -22,7 +22,7 @@ added: 2026-11-16
 $V$가 [[vector-space|벡터공간]]이고 $v_1, \dots, v_n$이 길이 $n \ge 0$인 [[finite-sum-of-vectors|벡터의 열]]이라 하자. 길이 $n$인 실수의 열 $\alpha_1, \dots, \alpha_n$이 **자명하다**(trivial)는 것은 정확히 모든 $i$에서 $\alpha_i = 0$일 때이다. [[finite-sum-of-vectors|(C3)]]에 의해 자명한 계수의 열에 대한 일차결합은 언제나 $0_V$이다.
 
 열 $v_1, \dots, v_n$이 **일차독립**(linearly independent)인 것은 정확히 다음이 성립할 때이다. 길이 $n$인 모든 실수의 열 $\alpha_1, \dots, \alpha_n$에 대하여
-$$\alpha_1 v_1 + \cdots + \alpha_n v_n = 0_V \quad \text{이면 모든 } k \in \{1, \dots, n\} \text{에서 } \alpha_k = 0$$
+$$\begin{aligned} &\alpha_1 v_1 + \cdots + \alpha_n v_n = 0_V \\ &\quad \text{이면 모든 } k \in \{1, \dots, n\} \\ &\quad \text{에서 } \alpha_k = 0 \end{aligned}$$
 이다. 곧 $0_V$를 일차결합으로 쓰는 방법이 자명한 계수의 열뿐일 때이다. 열이 일차독립이 아니면 **일차종속**(linearly dependent)이라 한다. 일차종속의 정의를 풀어 쓰면, 열 $v_1, \dots, v_n$이 일차종속인 것은 정확히 길이 $n$인 실수의 열 $\alpha_1, \dots, \alpha_n$이 있어 $\alpha_1 v_1 + \cdots + \alpha_n v_n = 0_V$이고 $\alpha_k \ne 0$인 $k$가 있을 때이다. 빈 열($n = 0$)은 일차독립이다(조건의 결론 "모든 $k$에서 $\alpha_k = 0$"이 $k$가 없어서 공허하게 참이다).
 
 다음이 성립한다. $v_1, \dots, v_n$은 $V$의 벡터의 열이다.
@@ -37,7 +37,7 @@ $$\alpha_1 v_1 + \cdots + \alpha_n v_n = 0_V \quad \text{이면 모든 } k \in \
 Let $V$ be a vector space and let $v_1, \dots, v_n$ be a sequence of vectors of length $n \ge 0$. A sequence of real numbers $\alpha_1, \dots, \alpha_n$ of length $n$ is **trivial** exactly when $\alpha_i = 0$ for every $i$. By (C3) of the entry on finite sums of vectors, the linear combination with a trivial sequence of coefficients is always $0_V$.
 
 The sequence $v_1, \dots, v_n$ is **linearly independent** exactly when the following holds: for every sequence of real numbers $\alpha_1, \dots, \alpha_n$ of length $n$,
-$$\alpha_1 v_1 + \cdots + \alpha_n v_n = 0_V \quad \text{implies} \quad \alpha_k = 0 \text{ for every } k \in \{1, \dots, n\}.$$
+$$\begin{aligned} &\alpha_1 v_1 + \cdots + \alpha_n v_n = 0_V \quad \text{implies} \\ &\quad \alpha_k = 0 \text{ for every } k \in \{1, \dots, n\}. \end{aligned}$$
 That is, the only way of writing $0_V$ as a linear combination is with the trivial sequence of coefficients. A sequence that is not linearly independent is called **linearly dependent**. Unwinding the definition, the sequence $v_1, \dots, v_n$ is linearly dependent exactly when there is a sequence of real numbers $\alpha_1, \dots, \alpha_n$ of length $n$ with $\alpha_1 v_1 + \cdots + \alpha_n v_n = 0_V$ and $\alpha_k \ne 0$ for some $k$. The empty sequence ($n = 0$) is linearly independent (the conclusion "$\alpha_k = 0$ for every $k$" is vacuously true because there is no $k$).
 
 The following hold, where $v_1, \dots, v_n$ is a sequence of vectors of $V$.

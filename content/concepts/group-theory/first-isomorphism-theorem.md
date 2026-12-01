@@ -77,7 +77,7 @@ $\eta$를 먼저 $G/K$에서 $G'$으로의 함수로 얻은 뒤, 값이 모두 $
 **(1)** *함수.* $a, b \in G$이고 $a \sim_K b$이면 $a^{-1}b \in K$이므로 핵과 상의 (2)에 의해 $\varphi(a) = \varphi(b)$이다. 곧 $\varphi : G \to G'$은 [[operation-on-equivalence-classes|동치류 위의 연산]]의 뜻으로 $\sim_K$와 호환되고, 그 항목의 (1)에 의해 함수 $\eta_0 : G/K \to G'$으로서 모든 $a \in G$에서 $\eta_0(aK) = \varphi(a)$인 것이 정확히 하나 있다. $G/K$의 원소는 모두 어떤 $a \in G$의 $aK$이고 $\eta_0(aK) = \varphi(a) \in \varphi(G)$이므로, [[function|함수]]의 진술에 의해 같은 집합 $\eta_0$은 $G/K$에서 $\varphi(G)$로의 함수이기도 하다. 이것을 $\eta : G/K \to \varphi(G)$로 쓴다. 유일성: $\eta' : G/K \to \varphi(G)$가 모든 $a$에서 $\eta'(aK) = \varphi(a)$를 만족하면, $\varphi(G) \subseteq G'$이므로 $\eta'$은 $G/K$에서 $G'$으로의 함수이기도 하고, $\eta_0$의 유일성에 의해 $\eta' = \eta_0 = \eta$이다.
 
 *준동형.* $P, Q \in G/K$이면 $P = aK$, $Q = bK$인 $a, b \in G$가 있다. 몫군의 (2)와 $\varphi$가 준동형이라는 것에 의해
-$$\eta(PQ) = \eta\bigl((ab)K\bigr) = \varphi(ab) = \varphi(a)\varphi(b) = \eta(P)\eta(Q)$$
+$$\begin{aligned} \eta(PQ) &= \eta\bigl((ab)K\bigr) = \varphi(ab) \\ &= \varphi(a)\varphi(b) = \eta(P)\eta(Q) \end{aligned}$$
 이다. 오른쪽의 곱은 $G'$에서의 곱이고, [[subgroup|부분군]]의 (3)에 의해 군 $\varphi(G)$에서의 곱과 같다. 따라서 $\eta$는 군 $G/K$에서 군 $\varphi(G)$로의 준동형이다.
 
 *단사.* $\eta(aK) = \eta(bK)$이면 $\varphi(a) = \varphi(b)$이고, 핵과 상의 (2)에 의해 $a^{-1}b \in K$이며, 잉여류의 (3)의 (iv)에서 (i)로 가는 방향에 의해 $aK = bK$이다.

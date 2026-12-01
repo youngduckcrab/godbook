@@ -80,39 +80,66 @@ In (3)–(5) below, $f$ and $g$ converge at $c$ to $L_1$ and $L_2$ respectively,
 
 **1의 증명.** 순서 성질 (5)의 (ii)에 의해 $1$은 양수이므로, 수렴의 정의에 의해 "$|f(x) - L_1| < 1$"이 $c$ 가까이에서 성립한다. 그런 $x$에서 (K2), (K8)의 (ii), (K4)에 의해 $f(x) = (f(x) - L_1) + L_1$이므로, 삼각부등식 (1)과 순서 성질 (2)의 (iv)에 의해
 $$
-|f(x)| \le |f(x) - L_1| + |L_1| < 1 + |L_1|
+\begin{aligned}
+|f(x)| &\le |f(x) - L_1| + |L_1| \\
+&< 1 + |L_1|
+\end{aligned}
 $$
 이고 순서 성질 (1)의 (v)와 (K1)에 의해 $|f(x)| < |L_1| + 1$이다. $B = |L_1| + 1$로 두면, 절댓값 (2)의 $0 \le |L_1|$과 $0 < 1$, 순서 성질 (2)의 (iv)와 (K4)에 의해 $0 < B$이고, $|f(x)| < B$에서 $|f(x)| \le B$이다.
 
 **2의 증명.** $L_2 \ne 0$이므로 절댓값 (2)에 의해 $|L_2| \ne 0$이고 $0 \le |L_2|$이므로 $0 < |L_2|$이다. $\eta = 2^{-1}|L_2|$로 두면 (ㄱ)에 의해 $0 < \eta$이고 $\eta + \eta = |L_2|$이다. 수렴의 정의에 의해 "$|g(x) - L_2| < \eta$"가 $c$ 가까이에서 성립한다. 그런 $x$에서 절댓값 (6), 삼각부등식 (2), 절댓값 (3)에 의해
 $$
-|L_2| - |g(x)| \le \bigl|\,|L_2| - |g(x)|\,\bigr| \le |L_2 - g(x)| = |g(x) - L_2| < \eta
+\begin{aligned}
+|L_2| - |g(x)| &\le \bigl|\,|L_2| - |g(x)|\,\bigr| \\
+&\le |L_2 - g(x)| \\
+&= |g(x) - L_2| < \eta
+\end{aligned}
 $$
 이다. 순서 성질 (1)의 (v)에 의해 $|L_2| - |g(x)| < \eta$이고, 순서 성질 (2)의 (ii)로 양변에 $|g(x)| - \eta$를 더하면 (K1), (K2), (K8)의 (ii), (K4)와 $|L_2| = \eta + \eta$에 의해 $\eta < |g(x)|$이다. $0 < \eta$이므로 (W2)에 의해 $0 < |g(x)|$이고, 순서 성질 (1)의 (i)과 절댓값 (2)에 의해 $g(x) \ne 0$이다.
 
 **3의 증명.** 양의 실수 $\varepsilon$을 잡는다. (ㄱ)에 의해 $\varepsilon 2^{-1}$은 양수이므로 "$|f(x) - L_1| < \varepsilon 2^{-1}$"과 "$|g(x) - L_2| < \varepsilon 2^{-1}$"이 각각 $c$ 가까이에서 성립하고, 극한 (2)의 (i)에 의해 함께 성립한다. 그런 $x$에서 (K1), (K2), (K12)의 (iv)에 의해 $(f(x) + g(x)) - (L_1 + L_2) = (f(x) - L_1) + (g(x) - L_2)$이므로, 삼각부등식 (1), 순서 성질 (2)의 (iv), (ㄱ)에 의해
 $$
-|(f + g)(x) - (L_1 + L_2)| \le |f(x) - L_1| + |g(x) - L_2| < \varepsilon 2^{-1} + \varepsilon 2^{-1} = \varepsilon
+\begin{aligned}
+&|(f + g)(x) - (L_1 + L_2)| \\
+&\quad \le |f(x) - L_1| + |g(x) - L_2| \\
+&\quad < \varepsilon 2^{-1} + \varepsilon 2^{-1} = \varepsilon
+\end{aligned}
 $$
 이다(순서 성질 (1)의 (v)). 따라서 "$|(f + g)(x) - (L_1 + L_2)| < \varepsilon$"이 $c$ 가까이에서 성립하고, $\varepsilon$은 임의였으므로 $f + g$는 $c$에서 $L_1 + L_2$로 수렴한다.
 
 **4의 증명.** 3의 증명과 같이 두 부등식이 함께 성립하는 $x$를 다룬다. (K1), (K2), (K12)의 (iv), (K9)에 의해 $(f(x) - g(x)) - (L_1 - L_2) = (f(x) - L_1) - (g(x) - L_2)$이므로, 삼각부등식 (3)과 순서 성질 (2)의 (iv), (ㄱ)에 의해
 $$
-|(f - g)(x) - (L_1 - L_2)| \le |f(x) - L_1| + |g(x) - L_2| < \varepsilon
+\begin{aligned}
+&|(f - g)(x) - (L_1 - L_2)| \\
+&\quad \le |f(x) - L_1| + |g(x) - L_2| < \varepsilon
+\end{aligned}
 $$
 이다. 따라서 $f - g$는 $c$에서 $L_1 - L_2$로 수렴한다.
 
 **5의 증명.** 이 항목의 (1)의 $B = |L_1| + 1$과 $C = |L_2| + 1$을 쓴다. (1)의 증명에서와 같이 $B$, $C$는 양수이고, 순서 성질 (2)의 (ii)로 $0 < 1$의 양변에 $|L_2|$를 더하면 $|L_2| < C$이다. 양의 실수 $\varepsilon$을 잡고 $\varepsilon_1 = \varepsilon 2^{-1} B^{-1}$, $\varepsilon_2 = \varepsilon 2^{-1} C^{-1}$로 두면 (ㄱ), 순서 성질 (6)의 (i), (W4)에 의해 둘 다 양수이다. 다음 세 부등식이 각각 $c$ 가까이에서 성립하고(앞의 둘은 수렴의 정의, 셋째는 (1)), 극한 (2)의 (i)에 의해 함께 성립한다.
 $$
-|g(x) - L_2| < \varepsilon_1, \qquad |f(x) - L_1| < \varepsilon_2, \qquad |f(x)| \le B.
+\begin{aligned}
+&|g(x) - L_2| < \varepsilon_1, \\
+&|f(x) - L_1| < \varepsilon_2, \\
+&|f(x)| \le B.
+\end{aligned}
 $$
 그런 $x$를 다룬다. (K1)–(K3), (K12)의 (i), (ii)로 전개하면 $f(x)(g(x) - L_2) = f(x)g(x) - f(x)L_2$이고 $L_2(f(x) - L_1) = f(x)L_2 - L_1L_2$이므로, (K2), (K8)의 (ii), (K4)에 의해
 $$
-f(x)g(x) - L_1 L_2 = f(x)\bigl(g(x) - L_2\bigr) + L_2\bigl(f(x) - L_1\bigr)
+\begin{aligned}
+&f(x)g(x) - L_1 L_2 \\
+&\quad = f(x)\bigl(g(x) - L_2\bigr) \\
+&\qquad + L_2\bigl(f(x) - L_1\bigr)
+\end{aligned}
 $$
 이다. 삼각부등식 (1)과 절댓값 (4)에 의해 왼쪽의 절댓값은 $|f(x)|\,|g(x) - L_2| + |L_2|\,|f(x) - L_1|$ 이하이다. 절댓값 (2)에 의해 $|g(x) - L_2|$와 $|f(x) - L_1|$은 $0$ 이상이므로, 순서 성질 (4)의 (iii)과 (4)의 (i)에 의해
 $$
-|f(x)|\,|g(x) - L_2| \le B\,|g(x) - L_2| \le B \varepsilon_1 = \varepsilon 2^{-1}, \qquad |L_2|\,|f(x) - L_1| \le C\,|f(x) - L_1| < C \varepsilon_2 = \varepsilon 2^{-1}
+\begin{aligned}
+&|f(x)|\,|g(x) - L_2| \le B\,|g(x) - L_2| \\
+&\quad \le B \varepsilon_1 = \varepsilon 2^{-1}, \\
+&|L_2|\,|f(x) - L_1| \le C\,|f(x) - L_1| \\
+&\quad < C \varepsilon_2 = \varepsilon 2^{-1}
+\end{aligned}
 $$
 이다(첫 줄의 둘째 부등식은 $|g(x) - L_2| < \varepsilon_1$에 양수 $B$를 곱한 것이고, 두 등식은 (K1), (K2), (K8)의 (iii), (K4)). 순서 성질 (2)의 (iv)와 (ㄱ), (1)의 (v)에 의해 $|(fg)(x) - L_1L_2| < \varepsilon 2^{-1} + \varepsilon 2^{-1} = \varepsilon$이다. 따라서 $fg$는 $c$에서 $L_1L_2$로 수렴한다.
 
@@ -126,11 +153,19 @@ $1/g$의 극한. $\eta = 2^{-1}|L_2|$로 두면 (2)의 증명에서와 같이 $\
 
 이런 $x$에서 (K1)–(K4), (K8)의 (iii), (K12)의 (i), (ii)로 전개하면
 $$
-\bigl(L_2 - g(x)\bigr)\,g(x)^{-1} L_2^{-1} = g(x)^{-1}\bigl(L_2 L_2^{-1}\bigr) - \bigl(g(x)\,g(x)^{-1}\bigr) L_2^{-1} = g(x)^{-1} - L_2^{-1}
+\begin{aligned}
+&\bigl(L_2 - g(x)\bigr)\,g(x)^{-1} L_2^{-1} \\
+&\quad = g(x)^{-1}\bigl(L_2 L_2^{-1}\bigr) \\
+&\qquad - \bigl(g(x)\,g(x)^{-1}\bigr) L_2^{-1} \\
+&\quad = g(x)^{-1} - L_2^{-1}
+\end{aligned}
 $$
 이다. $0 < \eta < |g(x)|$이므로 순서 성질 (6)의 (ii)에 의해 $|g(x)|^{-1} < \eta^{-1}$이다. 절댓값 (4), (3), (9)에 의해
 $$
-\bigl|(1/g)(x) - L_2^{-1}\bigr| = |g(x) - L_2|\,|L_2|^{-1}\,|g(x)|^{-1}
+\begin{aligned}
+&\bigl|(1/g)(x) - L_2^{-1}\bigr| \\
+&\quad = |g(x) - L_2|\,|L_2|^{-1}\,|g(x)|^{-1}
+\end{aligned}
 $$
 이다. 순서 성질 (6)의 (i)에 의해 $|L_2|^{-1}$은 양수이고 $|g(x) - L_2|$는 $0$ 이상이므로 순서 성질 (4)의 (iv)에 의해 $|g(x) - L_2|\,|L_2|^{-1} \ge 0$이고, 순서 성질 (4)의 (iii)에 의해 오른쪽은 $|g(x) - L_2|\,|L_2|^{-1}\,\eta^{-1}$ 이하이다. 또 $|L_2|^{-1}\eta^{-1}$은 양수이므로 순서 성질 (4)의 (i)에 의해 이것은 $\varepsilon_3\,|L_2|^{-1}\eta^{-1}$보다 작다. (K1), (K2), (K8)의 (iii), (K4)에 의해 $\varepsilon_3\,|L_2|^{-1}\eta^{-1} = \varepsilon\,(\eta\,\eta^{-1})(|L_2|\,|L_2|^{-1}) = \varepsilon$이다. 순서 성질 (1)의 (v)에 의해 $|(1/g)(x) - L_2^{-1}| < \varepsilon$이다. 따라서 $1/g$는 $c$에서 $L_2^{-1}$로 수렴한다.
 

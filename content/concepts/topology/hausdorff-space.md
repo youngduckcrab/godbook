@@ -36,7 +36,11 @@ added: 2026-11-19
 4. (이산위상과 밀착위상) 이산위상 $\mathscr{P}(X)$를 준 $X$는 하우스도르프 공간이다. $X$에 서로 다른 두 점 $a$, $b$가 있으면 밀착위상 $\{\emptyset, X\}$를 준 $X$는 $T_1$ 공간이 아니고, 따라서 하우스도르프 공간도 아니다.
 5. (여유한 위상) $X$가 집합이고
    $$
-   \mathcal{T}_{\mathrm{cof}} = \{U \in \mathscr{P}(X) : U = \emptyset \text{이거나 } X - U \text{가 유한집합이다}\}
+   \begin{aligned}
+   &\mathcal{T}_{\mathrm{cof}} = \{U \in \mathscr{P}(X) : \\
+   &\quad U = \emptyset \text{이거나 } \\
+   &\quad X - U \text{가 유한집합이다}\}
+   \end{aligned}
    $$
    이면 $\mathcal{T}_{\mathrm{cof}}$는 $X$ 위의 위상이다. 이것을 $X$ 위의 **여유한 위상**(cofinite topology)이라 한다. $(X, \mathcal{T}_{\mathrm{cof}})$는 $T_1$ 공간이다. $X$가 무한집합이면 $(X, \mathcal{T}_{\mathrm{cof}})$는 하우스도르프 공간이 아니다. 특히 $\mathbb{N}$ 위의 여유한 위상을 준 $\mathbb{N}$은 $T_1$ 공간이지만 하우스도르프 공간이 아니다.
 6. (더 섬세한 위상) $\mathcal{T}'$이 $X$ 위의 위상이고 $\mathcal{T} \subseteq \mathcal{T}'$이라 하자. $(X, \mathcal{T})$가 $T_1$ 공간이면 $(X, \mathcal{T}')$도 $T_1$ 공간이고, $(X, \mathcal{T})$가 하우스도르프 공간이면 $(X, \mathcal{T}')$도 하우스도르프 공간이다. 따라서 $(X, \mathcal{T}')$가 $T_1$ 공간(하우스도르프 공간)이 아니면 $(X, \mathcal{T})$도 $T_1$ 공간(하우스도르프 공간)이 아니다.
@@ -61,7 +65,10 @@ When the topology must be named we say "$(X, \mathcal{T})$ is a Hausdorff space"
 4. (Discrete and indiscrete topologies) $X$ with the discrete topology $\mathscr{P}(X)$ is a Hausdorff space. If $X$ has two distinct points $a$, $b$, then $X$ with the indiscrete topology $\{\emptyset, X\}$ is not a $T_1$ space, and hence not a Hausdorff space.
 5. (The cofinite topology) If $X$ is a set and
    $$
-   \mathcal{T}_{\mathrm{cof}} = \{U \in \mathscr{P}(X) : U = \emptyset \text{ or } X - U \text{ is a finite set}\},
+   \begin{aligned}
+   &\mathcal{T}_{\mathrm{cof}} = \{U \in \mathscr{P}(X) : \\
+   &\quad U = \emptyset \text{ or } X - U \text{ is a finite set}\},
+   \end{aligned}
    $$
    then $\mathcal{T}_{\mathrm{cof}}$ is a topology on $X$, called the **cofinite topology** on $X$. $(X, \mathcal{T}_{\mathrm{cof}})$ is a $T_1$ space. If $X$ is an infinite set, then $(X, \mathcal{T}_{\mathrm{cof}})$ is not a Hausdorff space. In particular, $\mathbb{N}$ with the cofinite topology on $\mathbb{N}$ is a $T_1$ space but not a Hausdorff space.
 6. (Finer topologies) Let $\mathcal{T}'$ be a topology on $X$ with $\mathcal{T} \subseteq \mathcal{T}'$. If $(X, \mathcal{T})$ is a $T_1$ space then so is $(X, \mathcal{T}')$, and if $(X, \mathcal{T})$ is a Hausdorff space then so is $(X, \mathcal{T}')$. Consequently, if $(X, \mathcal{T}')$ is not a $T_1$ space (a Hausdorff space), then neither is $(X, \mathcal{T})$.

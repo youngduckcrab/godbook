@@ -60,11 +60,18 @@ $0 \le a$, $0 \le b$이면 $(\sqrt{a} - \sqrt{b})(\sqrt{a} + \sqrt{b}) = a - b$�
 
 ($0 < L$인 경우) 제곱근 (1)에 의해 $0 < \sqrt{L}$이다. 자연수 $n$을 잡고 $a = \sqrt{x_n}$, $b = \sqrt{L}$로 둔다. 제곱근 (1)에 의해 $0 \le a$이므로 순서 성질 (2)의 (i)과 (K1), (K4)에 의해 $b \le a + b$이고, 순서 성질 (1)의 (v)에 의해 $0 < a + b$이다. (K1)–(K3), (K12)의 (i), (ii)와 (K8)의 (ii), (K4)로 전개하면
 $$
-(a - b)(a + b) = aa + ab - ba - bb = aa - bb = x_n - L
+\begin{aligned}
+(a - b)(a + b) &= aa + ab - ba - bb \\
+&= aa - bb = x_n - L
+\end{aligned}
 $$
 이므로, $a + b \ne 0$이고 (K8)의 (iii)에 의해 $a - b = (x_n - L)(a + b)^{-1}$이다. $0 < b \le a + b$이므로, $b < a + b$이면 순서 성질 (6)의 (ii)에 의해, $b = a + b$이면 그대로 $(a + b)^{-1} \le b^{-1}$이다. 절댓값 (4), (9)와 (1)(양수의 절댓값은 그 수), 순서 성질 (4)의 (iii)에 의해
 $$
-|\sqrt{x_n} - \sqrt{L}| = |x_n - L|\,(a + b)^{-1} \le |x_n - L|\,b^{-1} = (\sqrt{L})^{-1}\,|x_n - L|
+\begin{aligned}
+|\sqrt{x_n} - \sqrt{L}| &= |x_n - L|\,(a + b)^{-1} \\
+&\le |x_n - L|\,b^{-1} \\
+&= (\sqrt{L})^{-1}\,|x_n - L|
+\end{aligned}
 $$
 이다((K1)). 비교 (1)에 의해 $n$번째 항이 $|x_n - L|$인 수열은 $0$으로 수렴하고, 사칙연산 (5)와 (K9)에 의해 $n$번째 항이 $(\sqrt{L})^{-1}|x_n - L|$인 수열은 $(\sqrt{L})^{-1} \cdot 0 = 0$으로 수렴한다. 비교 (3)을 $K = 1$로 쓰면 $n$번째 항이 $\sqrt{x_n}$인 수열은 $\sqrt{L}$로 수렴한다. $\blacksquare$
 :::

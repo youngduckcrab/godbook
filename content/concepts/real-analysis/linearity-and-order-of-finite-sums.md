@@ -25,8 +25,10 @@ added: 2026-11-20
 1. (선형성) 다음이 성립한다.
    $$
    \begin{aligned}
-   \sum_{i=m}^{n} (c\,x_i + y_i) &= c \sum_{i=m}^{n} x_i + \sum_{i=m}^{n} y_i, \\
-   \sum_{i=m}^{n} (x_i - y_i) &= \sum_{i=m}^{n} x_i - \sum_{i=m}^{n} y_i .
+   &\sum_{i=m}^{n} (c\,x_i + y_i) \\
+   &\quad = c \sum_{i=m}^{n} x_i + \sum_{i=m}^{n} y_i, \\
+   &\sum_{i=m}^{n} (x_i - y_i) \\
+   &\quad = \sum_{i=m}^{n} x_i - \sum_{i=m}^{n} y_i .
    \end{aligned}
    $$
    특히 $\sum_{i=m}^{n} c\,x_i = c \sum_{i=m}^{n} x_i$이고 $\sum_{i=m}^{n} (x_i + y_i) = \sum_{i=m}^{n} x_i + \sum_{i=m}^{n} y_i$이다.
@@ -34,7 +36,10 @@ added: 2026-11-20
 3. (항별 비교) $m \le i \le n$인 모든 정수 $i$에서 $x_i \le y_i$이면 $\sum_{i=m}^{n} x_i \le \sum_{i=m}^{n} y_i$이다.
 4. (상수로 누르기) $m \le i \le n$인 모든 정수 $i$에서 $a \le x_i \le b$이면
    $$
-   (n - m + 1)\,a \le \sum_{i=m}^{n} x_i \le (n - m + 1)\,b
+   \begin{aligned}
+   (n - m + 1)\,a &\le \sum_{i=m}^{n} x_i \\
+   &\le (n - m + 1)\,b
+   \end{aligned}
    $$
    이다. 한쪽 부등식만 가정하면 그쪽 결론만 성립한다.
 5. (절댓값) $\left| \sum_{i=m}^{n} x_i \right| \le \sum_{i=m}^{n} |x_i|$이다. 여기서 오른쪽은 $i$번째 항이 $|x_i|$인 수열의 합이다.
@@ -53,8 +58,10 @@ Sequences, finite sums $\sum_{i=m}^{n} x_i$ and the empty sum, and sums of terms
 1. (Linearity) The following hold.
    $$
    \begin{aligned}
-   \sum_{i=m}^{n} (c\,x_i + y_i) &= c \sum_{i=m}^{n} x_i + \sum_{i=m}^{n} y_i, \\
-   \sum_{i=m}^{n} (x_i - y_i) &= \sum_{i=m}^{n} x_i - \sum_{i=m}^{n} y_i .
+   &\sum_{i=m}^{n} (c\,x_i + y_i) \\
+   &\quad = c \sum_{i=m}^{n} x_i + \sum_{i=m}^{n} y_i, \\
+   &\sum_{i=m}^{n} (x_i - y_i) \\
+   &\quad = \sum_{i=m}^{n} x_i - \sum_{i=m}^{n} y_i .
    \end{aligned}
    $$
    In particular $\sum_{i=m}^{n} c\,x_i = c \sum_{i=m}^{n} x_i$ and $\sum_{i=m}^{n} (x_i + y_i) = \sum_{i=m}^{n} x_i + \sum_{i=m}^{n} y_i$.
@@ -62,7 +69,10 @@ Sequences, finite sums $\sum_{i=m}^{n} x_i$ and the empty sum, and sums of terms
 3. (Termwise comparison) If $x_i \le y_i$ for every integer $i$ with $m \le i \le n$, then $\sum_{i=m}^{n} x_i \le \sum_{i=m}^{n} y_i$.
 4. (Bounding by constants) If $a \le x_i \le b$ for every integer $i$ with $m \le i \le n$, then
    $$
-   (n - m + 1)\,a \le \sum_{i=m}^{n} x_i \le (n - m + 1)\,b .
+   \begin{aligned}
+   (n - m + 1)\,a &\le \sum_{i=m}^{n} x_i \\
+   &\le (n - m + 1)\,b .
+   \end{aligned}
    $$
    If only one of the inequalities is assumed, only the corresponding conclusion holds.
 5. (Absolute values) $\left| \sum_{i=m}^{n} x_i \right| \le \sum_{i=m}^{n} |x_i|$, where the right-hand side is the sum of the sequence whose $i$th term is $|x_i|$.
@@ -103,8 +113,12 @@ Sequences, finite sums $\sum_{i=m}^{n} x_i$ and the empty sum, and sums of terms
 **1의 증명.** $S_n$: $\sum_{i=m}^{n} (c\,x_i + y_i) = c \sum_{i=m}^{n} x_i + \sum_{i=m}^{n} y_i$. 기초 단계에서 양변은 $0$과 $c \cdot 0 + 0$이고 (K9), (K4)에 의해 같다. $S_n$이 참이면 합 (3)과 (K1)–(K3)에 의해
 $$
 \begin{aligned}
-\sum_{i=m}^{n+1} (c\,x_i + y_i) &= \Bigl(c \sum_{i=m}^{n} x_i + \sum_{i=m}^{n} y_i\Bigr) + (c\,x_{n+1} + y_{n+1}) \\
-&= c\Bigl(\sum_{i=m}^{n} x_i + x_{n+1}\Bigr) + \Bigl(\sum_{i=m}^{n} y_i + y_{n+1}\Bigr) = c \sum_{i=m}^{n+1} x_i + \sum_{i=m}^{n+1} y_i
+&\sum_{i=m}^{n+1} (c\,x_i + y_i) \\
+&\quad = \Bigl(c \sum_{i=m}^{n} x_i + \sum_{i=m}^{n} y_i\Bigr) \\
+&\qquad + (c\,x_{n+1} + y_{n+1}) \\
+&\quad = c\Bigl(\sum_{i=m}^{n} x_i + x_{n+1}\Bigr) \\
+&\qquad + \Bigl(\sum_{i=m}^{n} y_i + y_{n+1}\Bigr) \\
+&\quad = c \sum_{i=m}^{n+1} x_i + \sum_{i=m}^{n+1} y_i
 \end{aligned}
 $$
 이다. 차의 식: (K9)에 의해 $x_i - y_i = (-1)y_i + x_i$이므로 첫 식을 $c = -1$, 두 수열 $(y_i)$, $(x_i)$에 쓰면 $\sum_{i=m}^{n}(x_i - y_i) = (-1)\sum_{i=m}^{n} y_i + \sum_{i=m}^{n} x_i = \sum_{i=m}^{n} x_i - \sum_{i=m}^{n} y_i$이다. "특히"의 첫 식은 첫 식을 모든 항이 $0$인 수열 $(y_i)$에 쓴 것이다. 이때 아래 (2)와 (K9)에 의해 $\sum_{i=m}^{n} 0 = (n - m + 1) \cdot 0 = 0$이다((2)의 증명은 (1)을 쓰지 않는다). 둘째 식은 첫 식을 $c = 1$에 쓰고 (K4)로 $1 \cdot x_i = x_i$, $1 \cdot \sum_{i=m}^{n} x_i = \sum_{i=m}^{n} x_i$로 읽은 것이다.
@@ -117,13 +131,21 @@ $$
 
 **5의 증명.** $S_n$: $\left|\sum_{i=m}^{n} x_i\right| \le \sum_{i=m}^{n} |x_i|$. 기초 단계는 [[absolute-value]]의 (1)에 의해 $|0| = 0 \le 0$이다. $S_n$이 참이면 합 (3), [[triangle-inequality]]의 (1), 순서 (2)의 (iii)에 의해
 $$
-\left|\sum_{i=m}^{n+1} x_i\right| = \left|\sum_{i=m}^{n} x_i + x_{n+1}\right| \le \left|\sum_{i=m}^{n} x_i\right| + |x_{n+1}| \le \sum_{i=m}^{n} |x_i| + |x_{n+1}| = \sum_{i=m}^{n+1} |x_i|
+\begin{aligned}
+\left|\sum_{i=m}^{n+1} x_i\right| &= \left|\sum_{i=m}^{n} x_i + x_{n+1}\right| \\
+&\le \left|\sum_{i=m}^{n} x_i\right| + |x_{n+1}| \\
+&\le \sum_{i=m}^{n} |x_i| + |x_{n+1}| \\
+&= \sum_{i=m}^{n+1} |x_i|
+\end{aligned}
 $$
 이다.
 
 **6의 증명.** 첫 문장은 (4)를 $a = 0$에 쓰면 (K9)에 의해 $(n - m + 1) \cdot 0 = 0$이므로 나온다. 둘째 문장: $m \le k \le n$이므로 $m - 1 \le k - 1 \le n$이고, 쪼개기 (1)을 $k - 1$에서 쓰고 다시 $\sum_{i=k}^{n} x_i$를 $k$에서 쓰면($k - 1 \le k \le n$) 합 (2)에 의해
 $$
-\sum_{i=m}^{n} x_i = A + (x_k + B), \qquad A = \sum_{i=m}^{k-1} x_i, \quad B = \sum_{i=k+1}^{n} x_i
+\begin{aligned}
+&\sum_{i=m}^{n} x_i = A + (x_k + B), \\
+&A = \sum_{i=m}^{k-1} x_i, \quad B = \sum_{i=k+1}^{n} x_i
+\end{aligned}
 $$
 이다. 두 합의 범위는 $m \le i \le n$ 안에 있으므로 첫 문장에 의해 $0 \le A$, $0 \le B$이다. 순서 (2)의 (iv)에 의해 $0 + 0 < x_k + B$이고, 다시 같은 (iv)와 (K1), (K4)에 의해 $0 < (x_k + B) + A = A + (x_k + B)$이다.
 

@@ -82,7 +82,13 @@ $S_0 = \{s \in \mathbb{Z} : 2 \le s \le p - 2\}$라 하자. [[inverse-pairing-mo
 이제 곱을 쪼갠다. $p - 2 \ge 2$이므로 $p - 2$는 자연수이고, [[factorial]]의 1에 의해 $(p - 1)! = (p - 2)! \cdot (p - 1)$이다. [[factorial]]의 3에 의해 $(p - 2)! = \prod_{s \in \{1, \dots, p - 2\}} s$이고, $\{1, \dots, p - 2\}$는 원소를 $p - 2 \ge 2$개 가지며($\{1, \dots, n\}$의 원소 개수는 [[finite-set]]의 (F2)) $1$이 그 원소이다. [[product-over-a-finite-set]]의 3에 의해
 $$\prod_{s \in \{1, \dots, p - 2\}} s = \Bigl(\prod_{s \in \{1, \dots, p - 2\} - \{1\}} s\Bigr) \cdot 1$$
 이다. $\{1, \dots, p - 2\} - \{1\} = S_0$이다. 실제로 $s$가 이 집합의 원소이면 $1 \le s \le p - 2$이고 $s \ne 1$이므로 $1 < s$, (Z1)에 의해 $2 \le s$이다. 거꾸로 $s \in S_0$이면 $1 \le s \le p - 2$(앞에서 $1 < s$)이고 $s \ne 1$이다. 따라서 $(p - 2)! = (\prod_{s \in S_0} s) \cdot 1 \equiv 1 \cdot 1 = 1 \pmod p$이다([[congruence-arithmetic|합동의 계산 법칙]]의 2). 그러므로
-$$(p - 1)! = (p - 2)! \cdot (p - 1) \equiv 1 \cdot (p - 1) = p - 1 \pmod p$$
+$$
+\begin{aligned}
+(p - 1)! &= (p - 2)! \cdot (p - 1) \\
+&\equiv 1 \cdot (p - 1) \\
+&= p - 1 \pmod p
+\end{aligned}
+$$
 이다. $(p - 1) - (-1) = p = p \cdot 1$이므로 $p - 1 \equiv -1 \pmod p$이고, 추이성에 의해 $(p - 1)! \equiv -1 \pmod p$이다.
 
 **2.** $n \ge 2$인 자연수가 소수가 아니라 하자. [[prime-number]]의 진술에 의해 $1$과 $n$ 이외의 양의 약수 $d$가 있다. $d$는 $n$의 양의 약수이므로 $1 \le d \le n$이고, $d \ne 1$, $d \ne n$이므로 $1 < d < n$이다. (Z1)에 의해 $d \ge 2$이고 $d + 1 \le n$이어서 (Z7)에 의해 $d \le n - 1$이다. 따라서 $1 \le d \le n - 1$이고, $n - 1 \ge 1$은 자연수이다.

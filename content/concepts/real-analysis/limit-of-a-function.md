@@ -23,7 +23,12 @@ added: 2026-11-17
 
 **수렴.** $f$가 $c$에서 $L$로 **수렴한다**(converges to $L$ at $c$)는 것은 정확히, 모든 양의 실수 $\varepsilon$에 대하여 양의 실수 $\delta$가 있어, $x \in S$이고 $x \ne c$이며 $|x - c| < \delta$인 모든 $x$에서 $|f(x) - L| < \varepsilon$일 때이다. [[quantifiers|한정 기호]]로 쓰면, $f$가 $c$에서 $L$로 수렴하는 것은 정확히
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \exists \delta \in \mathbb{R},\ \bigl(\delta > 0 \land \forall x \in S,\ ((x \ne c \land |x - c| < \delta) \Rightarrow |f(x) - L| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \exists \delta \in \mathbb{R},\ \\
+&\quad \bigl(\delta > 0 \land \forall x \in S,\ \\
+&\quad ((x \ne c \land |x - c| < \delta) \\
+&\qquad \Rightarrow |f(x) - L| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 가 참일 때이다. 한정 기호는 이 순서로 읽으므로 $\delta$는 $\varepsilon$마다 따로 골라도 된다. 이것을 "$x$가 $c$로 갈 때 $f(x)$가 $L$로 수렴한다"고도 말한다. $f$가 $c$에서 **수렴한다**는 것은 정확히 $f$가 $c$에서 어떤 실수로 수렴할 때이고, **발산한다**는 것은 정확히 $f$가 $c$에서 수렴하지 않을 때이다. $c$가 $S$의 집적점이 아니면 이 말들을 쓰지 않는다.
 
@@ -33,7 +38,12 @@ $$
 
 1. ($L$로 수렴하지 않는다는 것) $f$가 $c$에서 $L$로 수렴하지 않는 것은 정확히
    $$
-   \exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \forall \delta \in \mathbb{R},\ \bigl(\delta > 0 \Rightarrow \exists x \in S,\ (x \ne c \land |x - c| < \delta \land |f(x) - L| \ge \varepsilon)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \forall \delta \in \mathbb{R},\ \\
+   &\quad \bigl(\delta > 0 \Rightarrow \exists x \in S,\ \\
+   &\quad (x \ne c \land |x - c| < \delta \\
+   &\qquad \land |f(x) - L| \ge \varepsilon)\bigr)\Bigr)
+   \end{aligned}
    $$
    가 참일 때이다. 곧 어떤 양의 실수 $\varepsilon$이 있어, 모든 양의 실수 $\delta$에 대하여 $x \ne c$, $|x - c| < \delta$, $|f(x) - L| \ge \varepsilon$인 $x \in S$가 있을 때이다.
 2. ($c$ 가까이에서 성립하는 조건) $P(x)$, $Q(x)$를 $S$의 원소 $x$에 관한 열린 문장이라 하자.
@@ -62,7 +72,12 @@ Real-valued functions, constant functions, the identity function $i_S$ and restr
 
 **Convergence.** We say that $f$ **converges to** $L$ **at** $c$ exactly when for every positive real number $\varepsilon$ there is a positive real number $\delta$ such that $|f(x) - L| < \varepsilon$ for every $x$ with $x \in S$, $x \ne c$ and $|x - c| < \delta$. In terms of quantifiers, $f$ converges to $L$ at $c$ exactly when
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \exists \delta \in \mathbb{R},\ \bigl(\delta > 0 \land \forall x \in S,\ ((x \ne c \land |x - c| < \delta) \Rightarrow |f(x) - L| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \exists \delta \in \mathbb{R},\ \\
+&\quad \bigl(\delta > 0 \land \forall x \in S,\ \\
+&\quad ((x \ne c \land |x - c| < \delta) \\
+&\qquad \Rightarrow |f(x) - L| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 is true. Since the quantifiers are read in this order, $\delta$ may be chosen separately for each $\varepsilon$. This is also expressed as "$f(x)$ converges to $L$ as $x$ goes to $c$". We say that $f$ **converges** at $c$ exactly when $f$ converges at $c$ to some real number, and that it **diverges** at $c$ exactly when $f$ does not converge at $c$. These words are not used when $c$ is not a cluster point of $S$.
 
@@ -72,7 +87,12 @@ The following hold.
 
 1. (Not converging to $L$) $f$ does not converge to $L$ at $c$ exactly when
    $$
-   \exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \forall \delta \in \mathbb{R},\ \bigl(\delta > 0 \Rightarrow \exists x \in S,\ (x \ne c \land |x - c| < \delta \land |f(x) - L| \ge \varepsilon)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \forall \delta \in \mathbb{R},\ \\
+   &\quad \bigl(\delta > 0 \Rightarrow \exists x \in S,\ \\
+   &\quad (x \ne c \land |x - c| < \delta \\
+   &\qquad \land |f(x) - L| \ge \varepsilon)\bigr)\Bigr)
+   \end{aligned}
    $$
    is true; that is, exactly when there is a positive real number $\varepsilon$ such that for every positive real number $\delta$ there is $x \in S$ with $x \ne c$, $|x - c| < \delta$ and $|f(x) - L| \ge \varepsilon$.
 2. (Sentences holding near $c$) Let $P(x)$ and $Q(x)$ be open sentences about elements $x$ of $S$.
@@ -129,7 +149,10 @@ $c$가 집적점이어야 하는 까닭은 유일성 (3)에 있습니다. 증명
 
 **3의 증명.** 양의 실수 $\varepsilon$을 잡는다. (ㄱ)에 의해 $\varepsilon 2^{-1}$은 양수이므로, 정의에 의해 "$|f(x) - L| < \varepsilon 2^{-1}$"과 "$|f(x) - L'| < \varepsilon 2^{-1}$"은 각각 $c$ 가까이에서 성립한다. 이 항목의 (2)의 (i)에 의해 둘 다 $c$ 가까이에서 성립하고, (2)의 (ii)에 의해 두 부등식이 모두 성립하는 $x \in S$가 있다. [[triangle-inequality|삼각부등식]]의 (4)를 $L$, $f(x)$, $L'$에 쓰고 절댓값 (3)을 쓰면
 $$
-|L - L'| \le |f(x) - L| + |f(x) - L'| < \varepsilon 2^{-1} + \varepsilon 2^{-1} = \varepsilon
+\begin{aligned}
+|L - L'| &\le |f(x) - L| + |f(x) - L'| \\
+&< \varepsilon 2^{-1} + \varepsilon 2^{-1} = \varepsilon
+\end{aligned}
 $$
 이다(순서 성질 (2)의 (iv)와 (ㄱ)). 순서 성질 (1)의 (v)에 의해 $|L - L'| < \varepsilon$이므로 $|L - L'| \le \varepsilon$이다. $\varepsilon$은 임의의 양수였으므로 순서 성질 (9)에 의해 $|L - L'| \le 0$이고, 절댓값 (2)에 의해 $0 \le |L - L'|$이므로 같은 (9)의 둘째 문장에 의해 $|L - L'| = 0$이다. 절댓값 (2)와 (K12)의 (v)에 의해 $L = L'$이다.
 
@@ -161,7 +184,11 @@ $K = 2|c| + 1$로 둡니다. 절댓값 (2)에 의해 $0 \le |c|$이므로 순서
 
 $x \ne c$이고 $|x - c| < \delta$라 합시다. $|x - c| < 1$이므로 [[triangle-inequality|삼각부등식]]의 (1)에 의해 $|x| = |(x - c) + c| \le |x - c| + |c| < 1 + |c|$이고, 다시 삼각부등식의 (1)에 의해 $|x + c| \le |x| + |c| < 2|c| + 1 = K$입니다. (K1)–(K3), (K12)로 전개하면 $x x - c c = (x + c)(x - c)$이므로, 절댓값 (4)와 순서 성질 (4)의 (iii)(곱하는 $|x - c|$는 $0$ 이상), 그리고 $|x - c| < \varepsilon K^{-1}$과 순서 성질 (4)의 (i)에 의해
 $$
-|x x - c c| = |x + c|\,|x - c| \le K\,|x - c| < K \varepsilon K^{-1} = \varepsilon
+\begin{aligned}
+|x x - c c| &= |x + c|\,|x - c| \\
+&\le K\,|x - c| < K \varepsilon K^{-1} \\
+&= \varepsilon
+\end{aligned}
 $$
 입니다. 따라서 $f$는 $c$에서 $c c$로 수렴합니다. $\delta$를 $1$ 이하로 잡은 것은 $|x + c|$를 $c$만의 수 $K$로 누르기 위해서이고, 그 대가로 $\delta$가 $\varepsilon$뿐 아니라 $c$에도 기댑니다.
 :::

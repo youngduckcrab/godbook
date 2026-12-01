@@ -25,7 +25,7 @@ $G$가 [[group|군]]이고 $e$가 그 항등원이며, $G$가 집합 $X$에 작�
 $x \in X$에 대하여
 $$G_x = \{g \in G : g \cdot x = x\}$$
 를 $x$의 **안정자**(stabilizer)라 한다. $g \in G$에 대하여
-$$X^g = \{x \in X : g \cdot x = x\}, \qquad X^G = \{x \in X : \text{모든 } g \in G \text{에서 } g \cdot x = x\}$$
+$$\begin{aligned} X^g &= \{x \in X : g \cdot x = x\}, \\ X^G &= \{x \in X : \text{모든 } g \in G \text{에서 } \\ &\qquad g \cdot x = x\} \end{aligned}$$
 로 정하고, $X^g$의 원소를 이 작용에서 $g$의 **고정점**(fixed point), $X^G$의 원소를 이 작용의 **고정점**이라 한다. 위첨자 $X^g$, $X^G$는 거듭제곱이 아니다.
 
 다음이 성립한다.
@@ -55,7 +55,7 @@ Let $G$ be a group with identity $e$, and suppose $G$ acts on a set $X$. Actions
 For $x \in X$, the set
 $$G_x = \{g \in G : g \cdot x = x\}$$
 is called the **stabilizer** of $x$. For $g \in G$, define
-$$X^g = \{x \in X : g \cdot x = x\}, \qquad X^G = \{x \in X : g \cdot x = x \text{ for every } g \in G\},$$
+$$\begin{aligned} X^g &= \{x \in X : g \cdot x = x\}, \\ X^G &= \{x \in X : g \cdot x = x \\ &\qquad \text{ for every } g \in G\}, \end{aligned}$$
 and call the elements of $X^g$ the **fixed points** of $g$ for this action, and the elements of $X^G$ the **fixed points** of the action. The superscripts in $X^g$ and $X^G$ are not powers.
 
 The following hold.
@@ -107,9 +107,9 @@ $aH$의 안정자를 구하려면 $(ga)H = aH$를 [[left-coset|잉여류]]의 (3
 **(2)** (i)과 (ii): (가)를 $y = h \cdot x$에 쓰면, $g \cdot x = h \cdot x$인 것은 정확히 $x = g^{-1} \cdot (h \cdot x)$일 때이고, 조건 (ii)에 의해 $g^{-1} \cdot (h \cdot x) = (g^{-1}h) \cdot x$이므로 이것은 정확히 $g^{-1}h \in G_x$일 때이다. (ii)와 (iii): (1)에 의해 $G_x$는 부분군이므로 [[left-coset|잉여류]]의 (3)의 조건 (i)과 (iv)가 동치라는 것에서 나온다.
 
 **(3)** $y = g \cdot x$라 하자. $a \in G_x$이면 유한 곱에 의해 $(gag^{-1})g = (ga)(g^{-1}g) = (ga)e = ga$이므로, 조건 (ii)에 의해
-$$(gag^{-1}) \cdot y = \bigl((gag^{-1})g\bigr) \cdot x = (ga) \cdot x = g \cdot (a \cdot x) = g \cdot x = y$$
+$$\begin{aligned} (gag^{-1}) \cdot y &= \bigl((gag^{-1})g\bigr) \cdot x \\ &= (ga) \cdot x = g \cdot (a \cdot x) \\ &= g \cdot x = y \end{aligned}$$
 이다. 따라서 $gG_xg^{-1} \subseteq G_y$이다. 거꾸로 $b \in G_y$라 하고 $a = g^{-1}bg$라 하자. 유한 곱에 의해 $a = (g^{-1}b)g$이므로, 조건 (ii)와 (가)에 의해
-$$a \cdot x = (g^{-1}b) \cdot (g \cdot x) = g^{-1} \cdot (b \cdot y) = g^{-1} \cdot y = x$$
+$$\begin{aligned} a \cdot x &= (g^{-1}b) \cdot (g \cdot x) \\ &= g^{-1} \cdot (b \cdot y) = g^{-1} \cdot y = x \end{aligned}$$
 이고 $a \in G_x$이다. 또 유한 곱에 의해 $gag^{-1} = (gg^{-1})b(gg^{-1}) = ebe = b$이므로 $b \in gG_xg^{-1}$이다. 따라서 $G_y = gG_xg^{-1} = c_g(G_x)$이다.
 
 [[group-action-examples|군의 작용의 예]]의 (4)의 (iii)에 의해 $c_g$는 동형사상이고 (1)에 의해 $G_x$는 부분군이므로, [[group-isomorphism|군의 동형]]의 (3)의 (iv)에 의해 $c_g$를 $G_x$로 제한한 함수 $G_x \to c_g(G_x) = G_y$는 동형사상이고, $G_x$가 유한집합이면 $G_y$도 유한집합이며 $|G_y| = |G_x|$이다. $y \in G \cdot x$이면 궤도의 정의에 의해 $y = g \cdot x$인 $g$가 있으므로 마지막 문장이 성립한다.

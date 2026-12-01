@@ -20,7 +20,12 @@ added: 2026-11-16
 
 :::statement
 $f : A \to B$와 $g : B \to C$가 [[function]]라 하자. 곧 $f$를 $A$에서 $B$로의 함수로 선언했고 $g$의 정의역은 $B$이다. $f$와 $g$의 **합성**(composition) $g \circ f$는 다음 집합이다.
-$$g \circ f = \{(x, g(f(x))) : x \in A\} \subseteq A \times C$$
+$$
+\begin{aligned}
+g \circ f &= \{(x, g(f(x))) : x \in A\} \\
+&\subseteq A \times C
+\end{aligned}
+$$
 이것은 함수 $g \circ f : A \to C$이다. 곧 $A$의 각 원소 $x$에 대하여 $(x, z) \in g \circ f$인 $z \in C$가 정확히 하나 있고, 그 $z$는 $g(f(x))$이다. 따라서 모든 $x \in A$에 대하여
 $$(g \circ f)(x) = g(f(x))$$
 이다. 이 식에서 먼저 $f$가 $x$에 적용되고, 그다음에 $g$가 $f(x)$에 적용된다. $g \circ f$를 "$g$ 합성 $f$"라고 읽고 $g$를 앞에 쓰지만 먼저 하는 것은 $f$이다.
@@ -30,7 +35,12 @@ $$(g \circ f)(x) = g(f(x))$$
 
 :::english
 Let $f : A \to B$ and $g : B \to C$ be functions; that is, $f$ has been declared as a function from $A$ to $B$, and the domain of $g$ is $B$. The **composition** of $f$ with $g$, written $g \circ f$, is the set
-$$g \circ f = \{(x, g(f(x))) : x \in A\} \subseteq A \times C.$$
+$$
+\begin{aligned}
+g \circ f &= \{(x, g(f(x))) : x \in A\} \\
+&\subseteq A \times C.
+\end{aligned}
+$$
 It is a function $g \circ f : A \to C$. That is, for each element $x \in A$ there is exactly one $z \in C$ with $(x, z) \in g \circ f$, and this $z$ is $g(f(x))$. Hence for every $x \in A$,
 $$(g \circ f)(x) = g(f(x)).$$
 In this formula $f$ is applied to $x$ first and then $g$ is applied to $f(x)$. We read $g \circ f$ as "$g$ composed with $f$" and write $g$ first, but the function applied first is $f$.
@@ -58,7 +68,13 @@ $x \in A$라 하자. (존재): $(x, g(f(x))) \in g \circ f$이고 $g(f(x)) \in C
 
 :::example[유한집합 사이의 합성]
 $A = \{1, 2, 3, 4\}$, $B = \{\text{가}, \text{나}, \text{다}\}$, $C = \{5, 6\}$이고
-$$f = \{(1, \text{가}), (2, \text{다}), (3, \text{가}), (4, \text{나})\},\qquad g = \{(\text{가}, 6), (\text{나}, 5), (\text{다}, 6)\}$$
+$$
+\begin{aligned}
+f = \{&(1, \text{가}), (2, \text{다}), \\
+&(3, \text{가}), (4, \text{나})\}, \\
+g = \{&(\text{가}, 6), (\text{나}, 5), (\text{다}, 6)\}
+\end{aligned}
+$$
 라 합시다. 가, 나, 다는 서로 다른 대상입니다. $f : A \to B$, $g : B \to C$이므로 $g \circ f$가 정의됩니다. $g(f(1)) = g(\text{가}) = 6$, $g(f(2)) = g(\text{다}) = 6$, $g(f(3)) = g(\text{가}) = 6$, $g(f(4)) = g(\text{나}) = 5$이므로
 $$g \circ f = \{(1, 6), (2, 6), (3, 6), (4, 5)\}$$
 입니다.

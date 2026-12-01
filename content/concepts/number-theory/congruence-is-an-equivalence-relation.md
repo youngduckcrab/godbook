@@ -67,7 +67,12 @@ $n$을 자연수라 하자. [[congruence-modulo-n|합동]]에 의해 정수 $x$,
 **대칭성.** $x$, $y$를 임의의 정수라 하고 $x \equiv y \pmod n$이라 가정한다. 그러면 $x - y = na$인 정수 $a$가 있다. 양변에 $-1$을 곱하면 $y - x = n(-a)$이다. 정수의 곱은 정수라는 기본 성질([[even-and-odd]]에서 증명 없이 받아들임)에 의해 $-a = (-1) \cdot a$는 정수이다. 따라서 $n \mid (y - x)$이고 $y \equiv x \pmod n$이다. 곧 모든 정수 $x, y$에 대하여 $x \equiv y \pmod n$이면 $y \equiv x \pmod n$이고, $R$은 대칭적이다.
 
 **추이성.** $x$, $y$, $z$를 임의의 정수라 하고 $x \equiv y \pmod n$이고 $y \equiv z \pmod n$이라 가정한다. 그러면 $x - y = na$, $y - z = nb$인 정수 $a$, $b$가 있다. 두 식을 더하면
-$$x - z = (x - y) + (y - z) = na + nb = n(a + b)$$
+$$
+\begin{aligned}
+x - z &= (x - y) + (y - z) \\
+&= na + nb = n(a + b)
+\end{aligned}
+$$
 이다. 정수의 합은 정수라는 기본 성질([[even-and-odd]]에서 증명 없이 받아들임)에 의해 $a + b$는 정수이다. 따라서 $n \mid (x - z)$이고 $x \equiv z \pmod n$이다. 곧 모든 정수 $x, y, z$에 대하여 $x \equiv y \pmod n$이고 $y \equiv z \pmod n$이면 $x \equiv z \pmod n$이고, $R$은 추이적이다.
 
 $R$이 반사적이고 대칭적이고 추이적이므로 [[equivalence-relation]]의 정의에 의해 동치관계이다.

@@ -77,7 +77,11 @@ The following hold.
 :::example[세 점 위의 사슬]
 $X = \{1, 2, 3\}$ 위의 세 위상
 $$
-\mathcal{T}_1 = \{\emptyset, X\}, \qquad \mathcal{T}_2 = \{\emptyset, \{1\}, \{1, 2\}, X\}, \qquad \mathcal{T}_3 = \mathscr{P}(X)
+\begin{aligned}
+\mathcal{T}_1 &= \{\emptyset, X\}, \\
+\mathcal{T}_2 &= \{\emptyset, \{1\}, \{1, 2\}, X\}, \\
+\mathcal{T}_3 &= \mathscr{P}(X)
+\end{aligned}
 $$
 를 봅니다. $\mathcal{T}_2$가 위상이라는 것은 [[topology-examples]]의 (8)의 (i)입니다. (3)에 의해 $\mathcal{T}_1 \subseteq \mathcal{T}_2 \subseteq \mathcal{T}_3$이고, $\{1\} \in \mathcal{T}_2$, $\{1\} \notin \mathcal{T}_1$이며 $\{2\} \in \mathcal{T}_3$, $\{2\} \notin \mathcal{T}_2$이므로 두 포함은 모두 진짜입니다. $\mathcal{T}_2$는 밀착위상보다 진짜로 더 섬세하고 이산위상보다 진짜로 더 거칩니다.
 :::

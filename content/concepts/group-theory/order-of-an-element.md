@@ -84,7 +84,7 @@ $a$를 거듭 곱해 $a^1, a^2, a^3, \dots$을 차례로 만들어 갈 때, 항�
 **(2)** $n \mid k$이면 [[divisibility|나누어떨어짐]]의 정의에 의해 $k = nc$인 정수 $c$가 있고, 지수법칙의 (2)와 거듭제곱의 (3)에 의해 $a^k = a^{nc} = (a^n)^c = e^c = e$이다.
 
 거꾸로 $a^k = e$라 하자. $n$은 양의 정수이므로 [[division-theorem|나눗셈 정리]]에 의해 $k = qn + r$, $0 \le r < n$인 정수 $q$, $r$이 있다. 지수법칙의 (1), (2)와 거듭제곱의 (3)에 의해
-$$a^k = a^{qn + r} = a^{nq}a^r = (a^n)^q a^r = e^q a^r = e\,a^r = a^r$$
+$$\begin{aligned} a^k &= a^{qn + r} = a^{nq}a^r = (a^n)^q a^r \\ &= e^q a^r = e\,a^r = a^r \end{aligned}$$
 이므로 $a^r = e$이다. $r \ne 0$이라 하자. $0 \le r$이므로 $0 < r$이고, $r$은 자연수이며 $a^r = e$이므로 $r \in N_a$이다. 그러면 $n \le r$인데 이것은 $r < n$과 함께 성립할 수 없다((L1)). 따라서 $r = 0$이고 $k = nq$이므로 $n \mid k$이다.
 
 **(3)** (8)에 의해 $a^k = a^l$인 것은 정확히 $a^{k-l} = e$일 때이고, (2)에 의해 이것은 정확히 $n \mid (k - l)$일 때이며, [[congruence-modulo-n|합동]]의 정의에 의해 이것은 정확히 $k \equiv l \pmod n$일 때이다.

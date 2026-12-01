@@ -22,7 +22,7 @@ added: 2026-11-16
 :::statement
 $V$, $W$가 [[vector-space|벡터공간]]이라 하고, $V$에서 $W$로의 [[linear-map|선형사상]] 전체의 집합을 $L(V, W)$로 쓴다. $S, T \in L(V, W)$와 실수 $\alpha$에 대하여, 각 $v \in V$에 $W$의 원소 $Sv + Tv$와 $\alpha(Tv)$가 하나씩 정해지므로 [[real-function-space|(G)]]에 의해 다음 값을 갖는 $V$에서 $W$로의 함수 $S + T$와 $\alpha T$가 있다. 함수는 값으로 정해지므로 하나뿐이다.
 
-$$(S + T)v = Sv + Tv, \qquad (\alpha T)v = \alpha(Tv) \qquad (v \in V)$$
+$$\begin{aligned} (S + T)v &= Sv + Tv, \\ (\alpha T)v &= \alpha(Tv) \qquad (v \in V) \end{aligned}$$
 
 1. $S + T$와 $\alpha T$는 선형사상이다. 곧 $S + T \in L(V, W)$이고 $\alpha T \in L(V, W)$이다.
 2. 각 $(S, T) \in L(V, W) \times L(V, W)$에 $S + T$가, 각 $(\alpha, T) \in \mathbb{R} \times L(V, W)$에 $\alpha T$가 정해지므로 (G)에 의해 이 값을 갖는 두 함수가 있고, 이 두 함수를 덧셈과 스칼라배로 삼아 $L(V, W)$는 벡터공간이다. 영벡터는 [[linear-map-examples|영사상]] $o$(모든 $v \in V$에서 값이 $0_W$)이고, $T \in L(V, W)$의 덧셈 역원은 $(-1)T$, 곧 $v$에서의 값이 $-Tv$인 선형사상이다.
@@ -31,7 +31,7 @@ $$(S + T)v = Sv + Tv, \qquad (\alpha T)v = \alpha(Tv) \qquad (v \in V)$$
 :::english
 Let $V$, $W$ be vector spaces, and write $L(V, W)$ for the set of all linear maps from $V$ to $W$. For $S, T \in L(V, W)$ and a real number $\alpha$, an element $Sv + Tv$ and an element $\alpha(Tv)$ of $W$ is assigned to each $v \in V$, so by (G) there are functions $S + T$ and $\alpha T$ from $V$ to $W$ with the following values. A function is determined by its values, so each is unique.
 
-$$(S + T)v = Sv + Tv, \qquad (\alpha T)v = \alpha(Tv) \qquad (v \in V)$$
+$$\begin{aligned} (S + T)v &= Sv + Tv, \\ (\alpha T)v &= \alpha(Tv) \qquad (v \in V) \end{aligned}$$
 
 1. $S + T$ and $\alpha T$ are linear maps. That is, $S + T \in L(V, W)$ and $\alpha T \in L(V, W)$.
 2. Since $S + T$ is assigned to each $(S, T) \in L(V, W) \times L(V, W)$ and $\alpha T$ to each $(\alpha, T) \in \mathbb{R} \times L(V, W)$, there are by (G) two functions with these values, and with these two functions as addition and scalar multiplication, $L(V, W)$ is a vector space. Its zero vector is the zero map $o$ (the function whose value is $0_W$ at every $v \in V$), and the additive inverse of $T \in L(V, W)$ is $(-1)T$, that is, the linear map whose value at $v$ is $-Tv$.
@@ -61,13 +61,13 @@ $S + T$의 (T-합)에서 $(Su + Sv) + (Tu + Tv)$를 $(Su + Tu) + (Sv + Tv)$로 �
 증명에서 (V1)–(V8)은 [[vector-space]]의 것이고 $W$에서 쓸 때는 $W$의 연산에 대한 것이다. (B1)–(B5)는 [[vector-space-basic-properties]]의 것이고 (K1)은 [[real-number-arithmetic]]의 것이다. 정의역이 $V$인 두 함수 $f, g : V \to W$는 모든 $x \in V$에서 $f(x) = g(x)$일 때 정확히 같다([[function]]). 아래에서 $R$, $S$, $T$는 $L(V, W)$의 원소, $\alpha$, $\beta$는 실수, $x$, $u$, $v$는 $V$의 원소이다.
 
 **(1)의 증명.** $S + T$의 (T-합): $u, v \in V$이면 $S$와 $T$가 선형이므로
-$$(S + T)(u + v) = S(u + v) + T(u + v) = (Su + Sv) + (Tu + Tv) = (Su + Tu) + (Sv + Tv) = (S + T)u + (S + T)v$$
+$$\begin{aligned} &(S + T)(u + v) \\ &\quad = S(u + v) + T(u + v) \\ &\quad = (Su + Sv) + (Tu + Tv) \\ &\quad = (Su + Tu) + (Sv + Tv) \\ &\quad = (S + T)u + (S + T)v \end{aligned}$$
 이다. 차례로 $S + T$의 정의, $S$와 $T$의 (T-합), (H3), $S + T$의 정의에 의한다. (H3)은 길이 $2$인 열 $Su, Sv$와 $Tu, Tv$에 쓴 것이고 [[finite-sum-of-vectors|(H0)]]에 의해 길이 $2$인 열의 합은 덧셈이다. $S + T$의 (T-배): $v \in V$이고 $\alpha$가 실수이면
-$$(S + T)(\alpha v) = S(\alpha v) + T(\alpha v) = \alpha Sv + \alpha Tv = \alpha(Sv + Tv) = \alpha((S + T)v)$$
+$$\begin{aligned} &(S + T)(\alpha v) = S(\alpha v) + T(\alpha v) \\ &\quad = \alpha Sv + \alpha Tv = \alpha(Sv + Tv) \\ &\quad = \alpha((S + T)v) \end{aligned}$$
 이다. 차례로 $S + T$의 정의, $S$와 $T$의 (T-배), $W$에서의 (V7)의 양변을 바꾼 것, $S + T$의 정의에 의한다.
 
 $\alpha T$의 (T-합): $u, v \in V$이면 $(\alpha T)(u + v) = \alpha(T(u + v)) = \alpha(Tu + Tv) = \alpha Tu + \alpha Tv = (\alpha T)u + (\alpha T)v$이다. 차례로 $\alpha T$의 정의, $T$의 (T-합), $W$에서의 (V7), $\alpha T$의 정의에 의한다. $\alpha T$의 (T-배): 실수 $\beta$와 $v \in V$에 대하여
-$$(\alpha T)(\beta v) = \alpha(T(\beta v)) = \alpha(\beta Tv) = (\alpha\beta)Tv = (\beta\alpha)Tv = \beta(\alpha Tv) = \beta((\alpha T)v)$$
+$$\begin{aligned} &(\alpha T)(\beta v) = \alpha(T(\beta v)) = \alpha(\beta Tv) \\ &\quad = (\alpha\beta)Tv = (\beta\alpha)Tv = \beta(\alpha Tv) \\ &\quad = \beta((\alpha T)v) \end{aligned}$$
 이다. 차례로 $\alpha T$의 정의, $T$의 (T-배), $W$에서의 (V6), (K1), $W$에서의 (V6), $\alpha T$의 정의에 의한다.
 
 **(2)의 증명.** 먼저 두 연산이 함수라는 것은 (1)과 (G)에서 나온다. 이제 (V1)–(V8)을 하나씩 보인다. 각 등식에서 양변은 $V$에서 $W$로의 함수이므로 모든 $x \in V$에서 값이 같음을 보이면 된다.

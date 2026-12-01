@@ -27,7 +27,7 @@ added: 2026-11-19
 3. (실수의 군 안에서) $\mathbb{Z}$는 $(\mathbb{R}, +)$의 부분군이고, 실수의 덧셈을 $\mathbb{Z}$로 제한한 연산은 정수의 덧셈이다. 곧 이 부분군은 군 $(\mathbb{Z}, +)$이다. 또 $\{1, -1\}$은 $(\mathbb{R} - \{0\}, \cdot)$의 부분군이다.
 4. (교집합과 합집합) $H$와 $K$가 군 $G$의 부분군이라 하자. $H \cap K$는 $G$의 부분군이다. $H \cup K$가 $G$의 부분군인 것은 정확히 $H \subseteq K$이거나 $K \subseteq H$일 때이다. 특히 $2\mathbb{Z} \cup 3\mathbb{Z}$는 $(\mathbb{Z}, +)$의 부분군이 아니다.
 5. (중심) 군 $G$에 대하여
-   $$Z(G) = \{a \in G : \text{모든 } g \in G \text{에 대하여 } ag = ga\}$$
+   $$\begin{aligned} &Z(G) = \{a \in G : \\ &\qquad \text{모든 } g \in G \text{에 대하여 } \\ &\qquad ag = ga\} \end{aligned}$$
    는 $G$의 부분군이다. 이것을 $G$의 **중심**(center)이라 한다. $Z(G) = G$인 것은 정확히 $G$가 아벨군일 때이다.
 6. (한 점을 고정하는 치환) $X$가 집합이고 $x_0 \in X$이면 $\{f \in S_X : f(x_0) = x_0\}$은 [[symmetric-group|대칭군]] $S_X$의 부분군이다.
 7. (스칼라 행렬) $n$이 자연수이면 $\{cI_n : c \in \mathbb{R},\ c \ne 0\}$은 [[general-linear-group|일반선형군]] $GL_n(\mathbb{R})$의 부분군이다. $c \ne 0$이면 이 군에서 $cI_n$의 역원은 $c^{-1}I_n$이다.
@@ -42,7 +42,7 @@ Below we use the notation of the entry on groups, and subgroups are meant in the
 3. (Inside the groups of real numbers) $\mathbb{Z}$ is a subgroup of $(\mathbb{R}, +)$, and the restriction of the addition of real numbers to $\mathbb{Z}$ is the addition of integers; that is, this subgroup is the group $(\mathbb{Z}, +)$. Also, $\{1, -1\}$ is a subgroup of $(\mathbb{R} - \{0\}, \cdot)$.
 4. (Intersections and unions) Let $H$ and $K$ be subgroups of a group $G$. Then $H \cap K$ is a subgroup of $G$. $H \cup K$ is a subgroup of $G$ exactly when $H \subseteq K$ or $K \subseteq H$. In particular, $2\mathbb{Z} \cup 3\mathbb{Z}$ is not a subgroup of $(\mathbb{Z}, +)$.
 5. (The center) For a group $G$,
-   $$Z(G) = \{a \in G : ag = ga \text{ for all } g \in G\}$$
+   $$\begin{aligned} &Z(G) = \{a \in G : ag = ga \\ &\qquad \text{ for all } g \in G\} \end{aligned}$$
    is a subgroup of $G$, called the **center** of $G$. $Z(G) = G$ exactly when $G$ is abelian.
 6. (Permutations fixing a point) If $X$ is a set and $x_0 \in X$, then $\{f \in S_X : f(x_0) = x_0\}$ is a subgroup of the symmetric group $S_X$.
 7. (Scalar matrices) If $n$ is a natural number, then $\{cI_n : c \in \mathbb{R},\ c \ne 0\}$ is a subgroup of the general linear group $GL_n(\mathbb{R})$. For $c \ne 0$, the inverse of $cI_n$ in this group is $c^{-1}I_n$.
@@ -102,7 +102,7 @@ $2\mathbb{Z} \cup 3\mathbb{Z}$: (1)에 의해 $2\mathbb{Z}$와 $3\mathbb{Z}$는 
 - (i) 모든 $g \in G$에서 $eg = g = ge$이므로 $e \in Z(G)$이다.
 - (ii) $a, b \in Z(G)$이고 $g \in G$라 하자. $(ab)g = a(bg) = a(gb) = (ag)b = (ga)b = g(ab)$이다. 차례로 결합법칙, $b \in Z(G)$, 결합법칙, $a \in Z(G)$, 결합법칙을 썼다. 따라서 $ab \in Z(G)$이다.
 - (iii) $a \in Z(G)$이고 $g \in G$라 하자.
-$$a^{-1}g = a^{-1}\bigl(g(aa^{-1})\bigr) = a^{-1}\bigl((ga)a^{-1}\bigr) = a^{-1}\bigl((ag)a^{-1}\bigr) = a^{-1}\bigl(a(ga^{-1})\bigr) = (a^{-1}a)(ga^{-1}) = ga^{-1}$$
+$$\begin{aligned} a^{-1}g &= a^{-1}\bigl(g(aa^{-1})\bigr) \\ &= a^{-1}\bigl((ga)a^{-1}\bigr) \\ &= a^{-1}\bigl((ag)a^{-1}\bigr) \\ &= a^{-1}\bigl(a(ga^{-1})\bigr) \\ &= (a^{-1}a)(ga^{-1}) = ga^{-1} \end{aligned}$$
 이다. 차례로 $e$의 성질과 역원의 성질($g = ge = g(aa^{-1})$), 결합법칙, $a \in Z(G)$, 결합법칙, 결합법칙, 역원의 성질과 $e$의 성질을 썼다. 따라서 $a^{-1} \in Z(G)$이다.
 
 $Z(G) = G$인 것은, $Z(G) \subseteq G$이므로 정확히 $G \subseteq Z(G)$일 때, 곧 모든 $a \in G$와 모든 $g \in G$에서 $ag = ga$일 때이고, 이것은 [[group|군]]의 정의에 의해 정확히 $G$가 아벨군일 때이다.
@@ -114,7 +114,7 @@ $Z(G) = G$인 것은, $Z(G) \subseteq G$이므로 정확히 $G \subseteq Z(G)$�
 - (iii) $f \in \Phi$이면 $f(x_0) = x_0$, 곧 $(x_0, x_0) \in f$이다. [[inverse-function|역관계]]의 정의에 의해 $(x_0, x_0) \in f^{-1}$이고, $f^{-1}$은 $X$에서 $X$로의 함수이므로 $f^{-1}(x_0) = x_0$이다. 따라서 $f^{-1} \in \Phi$이다.
 
 **(7)** $\mathcal{D} = \{cI_n : c \in \mathbb{R},\ c \ne 0\}$으로 둔다. 곧 $A \in \mathcal{D}$인 것은 정확히 $A = cI_n$인 $0$이 아닌 실수 $c$가 있을 때이다. [[matrix|행렬]]의 (1)에 의해 $M_{n \times n}$은 [[vector-space|벡터공간]]이므로 (V5) $1A = A$와 (V6) $(\alpha\beta)A = \alpha(\beta A)$가 성립한다. 실수 $c$, $d$에 대하여
-$$(cI_n)(dI_n) = c\bigl(I_n(dI_n)\bigr) = c\bigl(d(I_nI_n)\bigr) = c(dI_n) = (cd)I_n$$
+$$\begin{aligned} &(cI_n)(dI_n) = c\bigl(I_n(dI_n)\bigr) \\ &\quad = c\bigl(d(I_nI_n)\bigr) = c(dI_n) = (cd)I_n \end{aligned}$$
 이다. 차례로 [[matrix-product-properties|행렬의 곱의 성질]]의 (3)의 $(\alpha A)B = \alpha(AB)$, 같은 (3)의 $A(\alpha B) = \alpha(AB)$, (4)의 $I_nI_n = I_n$, (V6)을 썼다. 이 등식을 이 증명에서 스칼라 행렬의 곱셈 규칙이라 부른다.
 
 $c \ne 0$이면 [[real-number-arithmetic|실수의 계산 법칙]]의 (K8)에 의해 $cc^{-1} = 1$이고 (K1)에 의해 $c^{-1}c = 1$이다. $c^{-1} = 0$이라면 (K9)에 의해 $cc^{-1} = c \cdot 0 = 0$이 되어 $0 = 1$, 곧 (K4)에 어긋나므로 $c^{-1} \ne 0$이다. 스칼라 행렬의 곱셈 규칙과 (V5)에 의해 $(c^{-1}I_n)(cI_n) = (c^{-1}c)I_n = 1I_n = I_n$이고 $(cI_n)(c^{-1}I_n) = I_n$이다. [[invertible-matrix|가역행렬과 역행렬]]의 정의와 (1)에 의해 $cI_n$은 가역이고 $(cI_n)^{-1} = c^{-1}I_n$이다. 따라서 $\mathcal{D} \subseteq GL_n(\mathbb{R})$이고, [[general-linear-group|일반선형군]]의 (2)에 의해 이 군에서 $cI_n$의 역원은 역행렬 $c^{-1}I_n$이다. 이제 [[subgroup-criteria|부분군 판정법]]의 (1)을 쓴다.
@@ -132,7 +132,7 @@ $n = 1$이면 $-1 - 1 = -2 = 1 \cdot (-2)$이고, $n = 2$이면 $-1 - 1 = -2 = 2
 
 :::example[$2\mathbb{Z} \cap 3\mathbb{Z} = 6\mathbb{Z}$]
 (1)과 (4)에 의해 $2\mathbb{Z} \cap 3\mathbb{Z}$는 $(\mathbb{Z}, +)$의 부분군입니다. 이 집합이 $6\mathbb{Z}$와 같음을 봅시다. 정수 $k$에 대해 $6k = 2(3k) = 3(2k)$이므로 $6\mathbb{Z} \subseteq 2\mathbb{Z} \cap 3\mathbb{Z}$입니다. 거꾸로 $a \in 2\mathbb{Z} \cap 3\mathbb{Z}$이면 $a = 2k$, $a = 3l$인 정수 $k$, $l$이 있고,
-$$a = 3a - 2a = 3(2k) - 2(3l) = 6k - 6l = 6(k - l)$$
+$$\begin{aligned} a &= 3a - 2a = 3(2k) - 2(3l) \\ &= 6k - 6l = 6(k - l) \end{aligned}$$
 이므로 $a \in 6\mathbb{Z}$입니다. 두 부분군 모두 "어떤 수의 배수 전체"이고, 교집합도 그렇습니다.
 :::
 

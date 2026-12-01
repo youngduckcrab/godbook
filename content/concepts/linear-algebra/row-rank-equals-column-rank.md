@@ -67,7 +67,7 @@ $CF$의 $k$번째 열은 $C\mathbf{f}_k$입니다. [[matrix-vector-product|행�
 *$r \ge 1$인 경우.* $r$은 자연수이다. 행렬의 계수의 정의 다음의 문장에 의해 벡터공간 $\operatorname{Col} A$에 길이 $r$인 기저 $c_1, \dots, c_r$이 있다. [[sequences-in-a-subspace|부분공간 안의 열]]의 "두 가지로 보는 열"과 (J4)에 의해 $c$는 모든 항이 $\operatorname{Col} A$에 속하는 $\mathbb{R}^m$의 벡터의 열이고, $\mathbb{R}^m$에서 일차독립이며, $\operatorname{span}(c_1, \dots, c_r) = \operatorname{Col} A$이다(이 $\operatorname{span}$은 $\mathbb{R}^m$에서 계산한 것이다).
 
 $k \in \{1, \dots, n\}$이라 하자. [[linear-combination-and-span|(N2)]]에 의해 $\mathbf{a}_k \in \operatorname{Col} A = \operatorname{span}(c)$이므로 $\mathbf{a}_k$는 $c$의 일차결합이고, $c$가 일차독립이므로 [[exchange-lemma|(X1)]]에 의해 $\mathbf{a}_k = \lambda_1 c_1 + \cdots + \lambda_r c_r$인 길이 $r$인 실수의 열 $\lambda$는 하나뿐이다. 이 열의 $l$번째 항을 $f_{l,k}$라 하자. 그러면 $\{1, \dots, r\} \times \{1, \dots, n\}$의 각 원소 $(l, k)$에 실수 $f_{l,k}$가 하나씩 정해지므로 [[real-function-space|(G)]]에 의해 $(l, k)$에서의 값이 $f_{l,k}$인 함수, 곧 $r \times n$ 행렬 $F$가 있다. $F$의 $k$번째 열 $\mathbf{f}_k \in \mathbb{R}^r$은 $l$번째 값이 $f_{l,k}$인 원소이고, 정의에 의해
-$$\mathbf{a}_k = f_{1,k} c_1 + \cdots + f_{r,k} c_r \qquad (k = 1, \dots, n)$$
+$$\begin{aligned} \mathbf{a}_k &= f_{1,k} c_1 + \cdots + f_{r,k} c_r \\ &\qquad (k = 1, \dots, n) \end{aligned}$$
 이다. 또 행렬의 (4)에 의해 $l$번째 열이 $c_l$인 $m \times r$ 행렬 $C$가 있다.
 
 $CF = A$임을 보인다. [[matrix-product|행렬의 곱]]의 정의에 의해 $CF$는 $m \times n$ 행렬이고 그 $k$번째 열은 $C\mathbf{f}_k$이다. 행렬과 벡터의 곱의 정의에 의해 $C\mathbf{f}_k = f_{1,k} c_1 + \cdots + f_{r,k} c_r = \mathbf{a}_k$이다. 모든 $k$에서 $CF$와 $A$의 $k$번째 열이 같으므로 행렬의 (3)에 의해 $CF = A$이다.

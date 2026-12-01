@@ -108,7 +108,7 @@ $$
 같은 크기의 행렬 $B = \begin{pmatrix} 1 & 1 & 1 \\ 0 & 2 & 3 \end{pmatrix}$에 대하여 $A + B$와 $2A$는 성분마다 계산합니다.
 
 $$
-A + B = \begin{pmatrix} 5 & 0 & 1 \\ 2 & 7 & 0 \end{pmatrix}, \qquad 2A = \begin{pmatrix} 8 & -2 & 0 \\ 4 & 10 & -6 \end{pmatrix}
+\begin{aligned} A + B &= \begin{pmatrix} 5 & 0 & 1 \\ 2 & 7 & 0 \end{pmatrix}, \\ 2A &= \begin{pmatrix} 8 & -2 & 0 \\ 4 & 10 & -6 \end{pmatrix} \end{aligned}
 $$
 
 예를 들어 $(A + B)_{2,3} = -3 + 3 = 0$입니다. $A + B$의 둘째 열 $(0, 7)$은 (5)대로 $\mathbf{a}_2 + \mathbf{b}_2 = (-1, 5) + (1, 2) = (0, 7)$과 같습니다.

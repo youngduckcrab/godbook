@@ -87,7 +87,7 @@ $\Phi(H) = \Phi(H')$이면 $H = \Psi(\Phi(H)) = \Psi(\Phi(H')) = H'$이므로 $\
 **(4)** $G$가 유한군이고 $S$가 $G/N$의 부분군이라 하자. (2)에 의해 $H_S \in \mathcal{A}$이고 $\pi(H_S) = S$이므로, (1)의 마지막 문장에 의해 $|H_S| = |\pi(H_S)| \cdot |N| = |S| \cdot |N|$이다.
 
 **(5)** $H \in \mathcal{A}$라 하자. 몫군의 (2)에 의해 $G/N$에서 $(gN)^{-1} = g^{-1}N$이고, $g, h \in G$이면 몫군의 곱의 정의와 [[group|군]]의 세 원소의 곱의 약속에 의해
-$$(gN)(hN)(gN)^{-1} = \bigl((gh)N\bigr)(g^{-1}N) = \bigl((gh)g^{-1}\bigr)N = (ghg^{-1})N$$
+$$\begin{aligned} &(gN)(hN)(gN)^{-1} \\ &= \bigl((gh)N\bigr)(g^{-1}N) = \bigl((gh)g^{-1}\bigr)N \\ &= (ghg^{-1})N \end{aligned}$$
 이다.
 
 $H$가 $G$의 정규부분군이라 하자. $\pi(H)$의 원소는 $hN$($h \in H$) 꼴이고 $G/N$의 원소는 $gN$($g \in G$) 꼴이다. 위 식에서 $(gN)(hN)(gN)^{-1} = (ghg^{-1})N$이고 $ghg^{-1} \in H$이므로 이것은 $\pi(H)$에 있다. 따라서 $\pi(H)$는 $G/N$의 정규부분군이다([[normal-subgroup|정규부분군]]의 정의).
@@ -103,7 +103,7 @@ $H$가 $G$의 정규부분군이라 하자. $\pi(H)$의 원소는 $hN$($h \in H$
 $G = (\mathbb{Z}, +)$, $N = 6\mathbb{Z}$로 둡니다. $\mathbb{Z}$는 아벨군이므로 $6\mathbb{Z}$는 정규부분군이고, [[quotient-group|몫군]]의 (6)에 의해 $\mathbb{Z}/6\mathbb{Z}$는 군 $(\mathbb{Z}_6, +)$와 같으며, [[left-coset|잉여류]]의 (8)에 의해 $\pi(a) = a + 6\mathbb{Z} = [a]$입니다.
 
 [[subgroups-of-cyclic-groups|순환군의 부분군]]의 (2)에 의해 $\mathbb{Z}$의 부분군은 $m\mathbb{Z}$($m \ge 0$) 꼴이고, 같은 항목의 (3)에 의해 $6\mathbb{Z} \subseteq m\mathbb{Z}$인 것은 정확히 $m \mid 6$일 때입니다. $m = 0$이면 $0\mathbb{Z} = \{0\}$은 $6$을 포함하지 않으므로, $m$은 $6$의 양의 약수 $1$, $2$, $3$, $6$입니다($6$ 이하이고, $6 = 4 \cdot 1 + 2 = 5 \cdot 1 + 1$이므로 $4$, $5$는 약수가 아닙니다). 따라서 $\mathcal{A}$의 원소는 $\mathbb{Z}$, $2\mathbb{Z}$, $3\mathbb{Z}$, $6\mathbb{Z}$이고, (3)에 의해 $\mathbb{Z}_6$의 부분군은 정확히 네 개
-$$\pi(\mathbb{Z}) = \mathbb{Z}_6, \quad \pi(2\mathbb{Z}) = \{[0], [2], [4]\}, \quad \pi(3\mathbb{Z}) = \{[0], [3]\}, \quad \pi(6\mathbb{Z}) = \{[0]\}$$
+$$\begin{gathered} \pi(\mathbb{Z}) = \mathbb{Z}_6, \quad \pi(2\mathbb{Z}) = \{[0], [2], [4]\}, \\ \pi(3\mathbb{Z}) = \{[0], [3]\}, \quad \pi(6\mathbb{Z}) = \{[0]\} \end{gathered}$$
 입니다. 예를 들어 $\pi(2\mathbb{Z}) = \{[2k] : k \in \mathbb{Z}\}$입니다. [[division-theorem|나눗셈 정리]]로 $k = 3q + t$($0 \le t \le 2$)라 쓰면 $2k = 6q + 2t$이므로 $[2k] = [2t]$는 $[0]$, $[2]$, $[4]$ 가운데 하나이고, 이 셋은 $[2 \cdot 0]$, $[2 \cdot 1]$, $[2 \cdot 2]$입니다. $\pi(3\mathbb{Z})$도 같은 방법으로 셉니다. 포함 관계도 그대로 옮겨져 $6\mathbb{Z} \subseteq 2\mathbb{Z}$이고 $\{[0]\} \subseteq \{[0], [2], [4]\}$입니다.
 :::
 

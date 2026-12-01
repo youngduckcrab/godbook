@@ -63,7 +63,7 @@ $m \mid k$이고 $n \mid k$이면 [[coprime-divisors-product-divides|서로소�
 **(1)** [[subgroup-examples|부분군의 예]]의 (4)에 의해 $H \cap K$는 $G$의 부분군이고, $H \cap K \subseteq H$이므로 [[subgroup|부분군]]의 (6)에 의해 군 $H$의 부분군이며, 마찬가지로 군 $K$의 부분군이다. $H$는 유한군이므로 [[lagrange-theorem|라그랑주 정리]]의 (1)을 군 $H$에 쓰면 $H \cap K$는 유한집합이고 $d = |H \cap K| \ge 1$이며 $d \mid |H|$이다. 같은 정리를 군 $K$에 쓰면 $d \mid |K|$이다. 따라서 $d$는 $|H|$와 $|K|$의 공약수이고, [[greatest-common-divisor|최대공약수]]의 정의에 의해 $d \le \gcd(|H|, |K|) = 1$이다. (L2)에 의해 $d = 1$이다. 부분군의 (1)에 의해 $e \in H \cap K$이므로 $\{e\} \subseteq H \cap K$이고, 둘 다 원소가 하나이므로 [[subset-of-finite-set|유한집합의 부분집합]]의 2에 의해 $H \cap K = \{e\}$이다.
 
 **(2)** $h \in H$, $k \in K$라 하고 $c = (hk)(h^{-1}k^{-1})$로 둔다. [[group|군]]의 결합법칙과 세 원소의 곱의 약속에 의해
-$$c = \bigl((hk)h^{-1}\bigr)k^{-1} = (hkh^{-1})k^{-1}, \qquad c = h\bigl(k(h^{-1}k^{-1})\bigr) = h(kh^{-1}k^{-1})$$
+$$\begin{gathered} c = \bigl((hk)h^{-1}\bigr)k^{-1} = (hkh^{-1})k^{-1}, \\ c = h\bigl(k(h^{-1}k^{-1})\bigr) = h(kh^{-1}k^{-1}) \end{gathered}$$
 이다. $K$는 정규부분군이므로 $hkh^{-1} \in K$이고, 부분군의 (2)에 의해 $k^{-1} \in K$이므로 $K$가 곱에 대해 닫혀 있어 $c \in K$이다. 또 부분군의 (2)에 의해 $h^{-1} \in H$이고 $H$는 정규부분군이므로 $kh^{-1}k^{-1} \in H$이며, $h \in H$이므로 $c \in H$이다. 따라서 $c \in H \cap K = \{e\}$이고 $(hk)(h^{-1}k^{-1}) = e$이다. 기본 성질의 (3)에 의해 $hk = (h^{-1}k^{-1})^{-1}$이고, 기본 성질의 (6)과 (5)에 의해 $(h^{-1}k^{-1})^{-1} = (k^{-1})^{-1}(h^{-1})^{-1} = kh$이다. 따라서 $hk = kh$이다.
 
 **(3)** $m$, $n$은 자연수이다. [[cyclic-subgroup|순환 부분군]]의 (1)에 의해 $\langle a \rangle$, $\langle b \rangle$는 $G$의 부분군이고, [[order-of-cyclic-subgroup|순환 부분군의 크기]]의 (1)에 의해 유한집합이며 $|\langle a \rangle| = m$, $|\langle b \rangle| = n$이다. $\gcd(m, n) = 1$이므로 (1)에 의해 $\langle a \rangle \cap \langle b \rangle = \{e\}$이다.
@@ -85,7 +85,7 @@ $ab = ba$이므로 지수법칙의 (4)에 의해 모든 정수 $k$에서 $(ab)^k
 
 :::counterexample[교환되지 않으면 깨질 수 있다]
 $X = \{1, 2, 3\}$의 [[symmetric-group|대칭군]] $S_X$에서 두 함수 $a, b : X \to X$를
-$$a(1) = 2,\ a(2) = 1,\ a(3) = 3, \qquad b(1) = 2,\ b(2) = 3,\ b(3) = 1$$
+$$\begin{gathered} a(1) = 2,\ a(2) = 1,\ a(3) = 3, \\ b(1) = 2,\ b(2) = 3,\ b(3) = 1 \end{gathered}$$
 로 정합시다. 둘 다 전단사이므로 $S_X$의 원소이고, 곱은 합성 $ab = a \circ b$이며 항등원은 $i_X$입니다. $a \circ a$는 $1, 2, 3$을 각각 $1, 2, 3$으로 보내므로 $i_X$이고 $a \ne i_X$이므로 $\operatorname{ord}(a) = 2$입니다. $b \circ b$는 $1, 2, 3$을 각각 $3, 1, 2$로 보내므로 $i_X$가 아니고, $b \circ (b \circ b)$는 $1, 2, 3$을 각각 $1, 2, 3$으로 보내므로 $i_X$입니다. $b \ne i_X$이므로 $\operatorname{ord}(b) = 3$이고, $\gcd(2, 3) = 1$입니다.
 
 그런데 $a \circ b$는 $1, 2, 3$을 각각 $a(2) = 1$, $a(3) = 3$, $a(1) = 2$로 보내므로 $i_X$가 아니고, $(a \circ b) \circ (a \circ b)$는 $1, 2, 3$을 각각 $1, 2, 3$으로 보내므로 $\operatorname{ord}(ab) = 2 \ne 6$입니다. 실제로 $b \circ a$는 $1$을 $b(2) = 3$으로 보내고 $a \circ b$는 $1$을 $1$로 보내므로 $ab \ne ba$이어서 (3)의 가정이 성립하지 않습니다.

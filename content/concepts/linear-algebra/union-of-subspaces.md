@@ -54,7 +54,12 @@ $u + w \in U$라 하면 $w = (u + w) + (-u)$로 쓸 수 있습니다. 이 식이
 
 **보조 주장.** $X$가 $V$의 부분공간이고 $x \in X$, $v \in V$, $v \notin X$이면 $x + v \notin X$이다. 이를 보이기 위해 $x + v \in X$라 하자. [[subspace]]의 (S3)에 의해 $(-1)x \in X$이고 [[vector-space-basic-properties|(B5)]]에 의해 $(-1)x = -x$이다. (S2)를 $x + v$와 $-x$에 적용하면 $(x + v) + (-x) \in X$이다. 그런데
 $$
-(x + v) + (-x) = (v + x) + (-x) = v + (x + (-x)) = v + 0_V = v
+\begin{aligned}
+&(x + v) + (-x) \\
+&\quad = (v + x) + (-x) \\
+&\quad = v + (x + (-x)) \\
+&\quad = v + 0_V = v
+\end{aligned}
 $$
 이다. 차례로 (V1), (V2), [[vector-space-basic-properties|(B2)]]의 $x + (-x) = 0_V$, 영벡터의 성질이다. 따라서 $v \in X$이고 이것은 $v \notin X$에 모순이다. 그러므로 $x + v \notin X$이다.
 

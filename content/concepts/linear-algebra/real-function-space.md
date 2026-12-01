@@ -24,7 +24,7 @@ added: 2026-11-16
 
 $X$가 집합이라 하자. $\mathbb{R}^X$는 $X$에서 $\mathbb{R}$로의 함수(공역을 $\mathbb{R}$로 밝힌 것) 전체의 집합이다. ($X = \emptyset$이면 $\mathbb{R}^X$는 빈 함수 하나만을 원소로 갖는 집합이다.) $f$, $g \in \mathbb{R}^X$와 실수 $\alpha$에 대하여 $f + g$와 $\alpha f$는 다음 값을 갖는 $X$에서 $\mathbb{R}$로의 함수이다(이런 함수가 있다는 것은 (G)이고 하나뿐이라는 것은 아래 증명의 (E)이다).
 
-$$(f + g)(x) = f(x) + g(x), \qquad (\alpha f)(x) = \alpha f(x) \qquad (x \in X)$$
+$$\begin{aligned} (f + g)(x) &= f(x) + g(x), \\ (\alpha f)(x) &= \alpha f(x) \qquad (x \in X) \end{aligned}$$
 
 **명제.** (1) 이 덧셈과 스칼라배에 대하여 $\mathbb{R}^X$는 [[vector-space|벡터공간]]이다. 영벡터는 모든 $x \in X$에서 값이 $0$인 함수 $o$이고, $f$의 덧셈 역원 $-f$는 $x$에서의 값이 $-f(x)$인 함수이다. (2) 실수 전체의 집합 $\mathbb{R}$도 실수의 합을 덧셈으로, 실수의 곱을 스칼라배로 하여 벡터공간이다.
 
@@ -42,7 +42,7 @@ $$(f + g)(x) = f(x) + g(x), \qquad (\alpha f)(x) = \alpha f(x) \qquad (x \in X)$
 
 Let $X$ be a set. $\mathbb{R}^X$ is the set of all functions from $X$ to $\mathbb{R}$ (with codomain declared to be $\mathbb{R}$). (If $X = \emptyset$, $\mathbb{R}^X$ is the set whose only element is the empty function.) For $f$, $g \in \mathbb{R}^X$ and a real number $\alpha$, $f + g$ and $\alpha f$ are the functions from $X$ to $\mathbb{R}$ with the following values (that such a function exists is (G), and that it is unique is (E) in the proof below).
 
-$$(f + g)(x) = f(x) + g(x), \qquad (\alpha f)(x) = \alpha f(x) \qquad (x \in X)$$
+$$\begin{aligned} (f + g)(x) &= f(x) + g(x), \\ (\alpha f)(x) &= \alpha f(x) \qquad (x \in X) \end{aligned}$$
 
 **Proposition.** (1) With this addition and scalar multiplication, $\mathbb{R}^X$ is a vector space. Its zero vector is the function $o$ whose value is $0$ at every $x \in X$, and the additive inverse $-f$ of $f$ is the function whose value at $x$ is $-f(x)$. (2) The set $\mathbb{R}$ of real numbers is also a vector space, with the sum of real numbers as addition and the product of real numbers as scalar multiplication.
 

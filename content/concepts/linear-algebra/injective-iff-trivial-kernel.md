@@ -24,7 +24,7 @@ $V$, $W$가 [[vector-space|벡터공간]]이고 $T : V \to W$가 [[linear-map|�
 
 1. $T$가 [[injective-surjective-bijective|단사]]인 것은 정확히 $\operatorname{Ker} T = \{0_V\}$일 때이다. ([[kernel-and-range|핵]] $\operatorname{Ker} T$는 $\{v \in V : Tv = 0_W\}$이다.)
 2. $b \in W$이고 $Tx_1 = b$인 $x_1 \in V$가 있으면 방정식 $Tx = b$의 해 전체의 집합은 $\{x_1 + h : h \in \operatorname{Ker} T\}$이다. 곧
-   $$\{x \in V : Tx = b\} = \{x_1 + h : h \in \operatorname{Ker} T\}$$
+   $$\begin{aligned} &\{x \in V : Tx = b\} \\ &\quad = \{x_1 + h : h \in \operatorname{Ker} T\} \end{aligned}$$
    이다.
 :::
 
@@ -33,7 +33,7 @@ Let $V$, $W$ be vector spaces and $T : V \to W$ a linear map.
 
 1. $T$ is injective exactly when $\operatorname{Ker} T = \{0_V\}$. (The kernel $\operatorname{Ker} T$ is $\{v \in V : Tv = 0_W\}$.)
 2. If $b \in W$ and there is an $x_1 \in V$ with $Tx_1 = b$, then the set of all solutions of the equation $Tx = b$ is $\{x_1 + h : h \in \operatorname{Ker} T\}$. That is,
-   $$\{x \in V : Tx = b\} = \{x_1 + h : h \in \operatorname{Ker} T\}.$$
+   $$\begin{aligned} &\{x \in V : Tx = b\} \\ &\quad = \{x_1 + h : h \in \operatorname{Ker} T\}. \end{aligned}$$
 :::
 
 ## 직관
@@ -62,7 +62,7 @@ Let $V$, $W$ be vector spaces and $T : V \to W$ a linear map.
 **(2)의 증명.** ($\supseteq$) $h \in \operatorname{Ker} T$라 하자. (T-합)에 의해 $T(x_1 + h) = Tx_1 + Th = b + 0_W = b$이다. $0_W$가 영벡터이기 때문이다. 따라서 $x_1 + h$는 $Tx = b$의 해이다.
 
 ($\subseteq$) $x \in V$이고 $Tx = b$라 하자. $h = x - x_1$이라 하면 (T2)에 의해 $Th = Tx - Tx_1 = b - b = b + (-b) = 0_W$이다((B2)). 따라서 $h \in \operatorname{Ker} T$이다. 또
-$$x_1 + h = x_1 + (x + (-x_1)) = x_1 + ((-x_1) + x) = (x_1 + (-x_1)) + x = 0_V + x = x$$
+$$\begin{aligned} &x_1 + h = x_1 + (x + (-x_1)) \\ &\quad = x_1 + ((-x_1) + x) \\ &\quad = (x_1 + (-x_1)) + x = 0_V + x \\ &\quad = x \end{aligned}$$
 이다. 차례로 뺄셈의 정의, (V1), (V2), (B2), [[finite-sum-of-vectors|(H0)]]의 $0_V + x = x$에 의한다. 따라서 $x = x_1 + h$인 $h \in \operatorname{Ker} T$가 있고 $x$는 오른쪽 집합에 속한다. 두 포함에 의해 두 집합은 같다. $\blacksquare$
 :::
 

@@ -29,8 +29,12 @@ added: 2026-11-19
 
 **집합족.** $\mathscr{P}(X)$의 부분집합, 곧 $X$의 부분집합들을 원소로 하는 집합 $\mathcal{A}$를 **$X$의 집합족**(family of subsets of $X$)이라 한다. $X$의 집합족 $\mathcal{A}$의 **합집합**(union)과 **교집합**(intersection)을 다음과 같이 정한다.
 $$
-\bigcup \mathcal{A} = \{x \in X : x \in A \text{인 } A \in \mathcal{A} \text{가 있다}\}, \qquad
-\bigcap \mathcal{A} = \{x \in X : \text{모든 } A \in \mathcal{A} \text{에 대하여 } x \in A\}.
+\begin{aligned}
+\bigcup \mathcal{A} = \{&x \in X : \\
+&x \in A \text{인 } A \in \mathcal{A} \text{가 있다}\}, \\
+\bigcap \mathcal{A} = \{&x \in X : \text{모든 } A \in \mathcal{A} \\
+&\text{에 대하여 } x \in A\}.
+\end{aligned}
 $$
 둘 다 $X$의 부분집합이다. 대상 $a$가 $\bigcup \mathcal{A}$의 원소인 것은 정확히 $a \in A$인 $A \in \mathcal{A}$가 있을 때이고(그런 $A$는 $X$의 부분집합이므로 이때 $a \in X$이다), $a$가 $\bigcap \mathcal{A}$의 원소인 것은 정확히 $a \in X$이고 모든 $A \in \mathcal{A}$에 대하여 $a \in A$일 때이다.
 
@@ -38,7 +42,11 @@ $$
 
 **식으로 정한 집합족.** $T$가 집합이고 $T$의 각 원소 $t$마다 $X$의 부분집합 $F(t)$가 정해져 있을 때(여기서 "정해져 있다"는 [[recursion-theorem|재귀 정리]]의 (1)에서와 같은 뜻이다. 각 $t$마다 여러 후보 가운데 하나를 고르는 것은 들어가지 않는다)
 $$
-\{F(t) : t \in T\} = \{C \in \mathscr{P}(X) : \text{어떤 } t \in T \text{에 대하여 } C = F(t)\}
+\begin{aligned}
+&\{F(t) : t \in T\} \\
+&\quad = \{C \in \mathscr{P}(X) : \\
+&\qquad \text{어떤 } t \in T \text{에 대하여 } C = F(t)\}
+\end{aligned}
 $$
 로 읽는다. 이것은 $X$의 집합족이고, 집합 $C$가 이 집합족의 원소인 것은 정확히 $C = F(t)$인 $t \in T$가 있을 때이다. 예를 들어 $\mathcal{A}$가 $X$의 집합족이면 $\{X - A : A \in \mathcal{A}\} = \{C \in \mathscr{P}(X) : \text{어떤 } A \in \mathcal{A} \text{에 대하여 } C = X - A\}$이다.
 
@@ -65,8 +73,12 @@ Sets, subsets, and union, intersection and difference of two sets are as in the 
 
 **Families of sets.** A subset $\mathcal{A}$ of $\mathscr{P}(X)$, that is, a set whose elements are subsets of $X$, is called a **family of subsets of $X$**. The **union** and the **intersection** of a family $\mathcal{A}$ of subsets of $X$ are defined by
 $$
-\bigcup \mathcal{A} = \{x \in X : x \in A \text{ for some } A \in \mathcal{A}\}, \qquad
-\bigcap \mathcal{A} = \{x \in X : x \in A \text{ for every } A \in \mathcal{A}\}.
+\begin{aligned}
+\bigcup \mathcal{A} = \{&x \in X : \\
+&x \in A \text{ for some } A \in \mathcal{A}\}, \\
+\bigcap \mathcal{A} = \{&x \in X : \\
+&x \in A \text{ for every } A \in \mathcal{A}\}.
+\end{aligned}
 $$
 Both are subsets of $X$. An object $a$ belongs to $\bigcup \mathcal{A}$ exactly when $a \in A$ for some $A \in \mathcal{A}$ (such an $A$ is a subset of $X$, so then $a \in X$), and $a$ belongs to $\bigcap \mathcal{A}$ exactly when $a \in X$ and $a \in A$ for every $A \in \mathcal{A}$.
 
@@ -74,7 +86,11 @@ Both are subsets of $X$. An object $a$ belongs to $\bigcup \mathcal{A}$ exactly 
 
 **Families given by an expression.** Let $T$ be a set, and suppose that for each element $t$ of $T$ a subset $F(t)$ of $X$ is specified (in the same sense as in item (1) of the recursion theorem; choosing one of several candidates for each $t$ is not included). We read
 $$
-\{F(t) : t \in T\} = \{C \in \mathscr{P}(X) : C = F(t) \text{ for some } t \in T\}.
+\begin{aligned}
+&\{F(t) : t \in T\} \\
+&\quad = \{C \in \mathscr{P}(X) : \\
+&\qquad C = F(t) \text{ for some } t \in T\}.
+\end{aligned}
 $$
 This is a family of subsets of $X$, and a set $C$ belongs to it exactly when $C = F(t)$ for some $t \in T$. For example, if $\mathcal{A}$ is a family of subsets of $X$, then $\{X - A : A \in \mathcal{A}\} = \{C \in \mathscr{P}(X) : C = X - A \text{ for some } A \in \mathcal{A}\}$.
 

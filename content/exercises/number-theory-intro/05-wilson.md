@@ -42,7 +42,7 @@ $d \le n$이라고 가정하자. $1 < 2 \le d$에서 (Z6)에 의해 $1 < d$이�
 :::solution
 [[prime-number|소수]]의 진술의 (Z1)과 [[well-ordering-principle|정렬 원리]]의 진술의 (Z5)–(Z7), (L1)을 쓴다. 합동의 반사성·대칭성·추이성은 [[congruence-is-an-equivalence-relation|합동은 동치관계이다]]에서 쓴다. 다음 사실을 먼저 적어 둔다.
 
-(☆) 정수 $a$와 자연수 $k$에 대하여 $a^{k+1} = a^k \cdot a$이다. 거듭제곱 $a^{k+1}$은 [[congruence-arithmetic|합동은 덧셈, 곱셈과 양립한다]]의 진술에서 정한 대로 모든 자리가 $a$인 길이 $k + 1$인 열의 곱이고, [[finite-product|유한 곱]]의 정의의 둘째 줄에 의해 처음 $k$개로 이루어진 열(모든 자리가 $a$인 길이 $k$인 열)의 곱 $a^k$에 마지막 항 $a$를 곱한 것이다.
+(☆) 정수 $a$와 자연수 $k$에 대하여 $a^{k+1} = a^k \cdot a$이다([[laws-of-exponents-for-integers|정수의 지수법칙]]의 (1)). 거듭제곱은 [[congruence-arithmetic|합동은 덧셈, 곱셈과 양립한다]]의 진술에서 정한 것이다.
 
 **1.** $p \ge 3$이므로 (Z7)에 의해 $p - 2 \ge 1$이고 $p - 2$는 자연수이다. [[euler-phi-function|오일러 피 함수]]의 4에 의해 $a \in \{1, \dots, p - 1\} = P_p$이므로 $\gcd(a, p) = 1$이다. $p \mid a$라면 $p \mid p$이므로 $p$는 $a$와 $p$의 공약수이고, [[greatest-common-divisor|최대공약수]]의 정의의 조건 2에 의해 $p \le 1$이 되어 $1 < 3 \le p$((Z6))와 (L1)에 어긋난다. 따라서 $p \nmid a$이고 [[fermats-little-theorem|페르마의 소정리]]의 1에 의해 $a^{p-1} \equiv 1 \pmod p$이다.
 

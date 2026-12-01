@@ -70,10 +70,10 @@ $m$을 고정하고 $n$에 대한 명제를 $n \ge 0$에서는 $n$에 대한 귀
 
 - 기초($k = 0$): $a^m a^0 = a^m e = a^m = a^{m+0}$이다($a^0 = e$는 정의).
 - 위쪽($k \ge 0$에서 $k + 1$로): $a^m a^k = a^{m+k}$라 하면
-$$a^m a^{k+1} = a^m(a^k a) = (a^m a^k)a = a^{m+k}a = a^{m+k+1}$$
+$$\begin{aligned} a^m a^{k+1} &= a^m(a^k a) = (a^m a^k)a \\ &= a^{m+k}a = a^{m+k+1} \end{aligned}$$
 이다. 차례로 거듭제곱의 (2)(정수 $k$에 대해), 결합법칙, 귀납 가정, 거듭제곱의 (2)(정수 $m + k$에 대해)를 썼다.
 - 아래쪽($-k$에서 $-(k+1)$로): $a^m a^{-k} = a^{m-k}$라 하면
-$$a^m a^{-k-1} = a^m(a^{-k}a^{-1}) = (a^m a^{-k})a^{-1} = a^{m-k}a^{-1} = a^{m-k-1}$$
+$$\begin{aligned} a^m a^{-k-1} &= a^m(a^{-k}a^{-1}) \\ &= (a^m a^{-k})a^{-1} \\ &= a^{m-k}a^{-1} = a^{m-k-1} \end{aligned}$$
 이다. 차례로 거듭제곱의 (2)의 $a^{n-1} = a^n a^{-1}$(정수 $-k$에 대해), 결합법칙, 귀납 가정, 같은 등식(정수 $m - k$에 대해)을 썼다.
 
 기초는 두 쪽에 공통이다. 따라서 모든 정수 $n$에서 $a^m a^n = a^{m+n}$이다. $m + n = n + m$이므로 $a^m a^n = a^{m+n} = a^{n+m} = a^n a^m$이다.
@@ -91,11 +91,11 @@ $$a^m a^{-k-1} = a^m(a^{-k}a^{-1}) = (a^m a^{-k})a^{-1} = a^{m-k}a^{-1} = a^{m-k
 **(4)** 아래 *가*–*다*는 $ab = ba$인 임의의 두 원소 $a$, $b$에 대한 사실로 보이고, *라*와 *마*에서는 그것을 다른 두 원소에도 쓴다. $ab = ba$라 하자.
 
 *가.* $a^{-1}b = ba^{-1}$이다. 실제로
-$$a^{-1}b = a^{-1}\bigl(b(aa^{-1})\bigr) = a^{-1}\bigl((ba)a^{-1}\bigr) = a^{-1}\bigl((ab)a^{-1}\bigr) = a^{-1}\bigl(a(ba^{-1})\bigr) = (a^{-1}a)(ba^{-1}) = ba^{-1}$$
+$$\begin{aligned} &a^{-1}b = a^{-1}\bigl(b(aa^{-1})\bigr) \\ &\quad = a^{-1}\bigl((ba)a^{-1}\bigr) \\ &\quad = a^{-1}\bigl((ab)a^{-1}\bigr) = a^{-1}\bigl(a(ba^{-1})\bigr) \\ &\quad = (a^{-1}a)(ba^{-1}) = ba^{-1} \end{aligned}$$
 이다. 차례로 $e$와 역원의 성질, 결합법칙, 가정, 결합법칙, 결합법칙, 역원과 $e$의 성질을 썼다.
 
 *나.* $x$, $y \in G$가 $xy = yx$이면 $0$ 이상인 모든 정수 $k$에서 $x^k y = y x^k$이다. $k = 0$이면 $ey = y = ye$이다. $x^k y = y x^k$이면
-$$x^{k+1}y = (x^k x)y = x^k(xy) = x^k(yx) = (x^k y)x = (y x^k)x = y(x^k x) = y x^{k+1}$$
+$$\begin{aligned} x^{k+1}y &= (x^k x)y = x^k(xy) \\ &= x^k(yx) = (x^k y)x \\ &= (y x^k)x = y(x^k x) = y x^{k+1} \end{aligned}$$
 이다(거듭제곱의 (2), 결합법칙, 가정, 결합법칙, 귀납 가정, 결합법칙, 거듭제곱의 (2)).
 
 *다.* 모든 정수 $m$에서 $a^m b = b a^m$이다. $m = k \ge 0$이면 *나*를 $x = a$, $y = b$에 쓴다. $m = -k$, $k \ge 0$이면 (3)에 의해 $a^{-k} = (a^{-1})^k$이고, *가*에 의해 $a^{-1}b = ba^{-1}$이므로 *나*를 $x = a^{-1}$, $y = b$에 쓴다.
@@ -103,9 +103,9 @@ $$x^{k+1}y = (x^k x)y = x^k(xy) = x^k(yx) = (x^k y)x = (y x^k)x = y(x^k x) = y x
 *라.* 모든 정수 $m$, $n$에서 $a^m b^n = b^n a^m$이다. *다*에 의해 $a^m$과 $b$가 교환되므로, *다*를 $a$ 자리에 $b$를, $b$ 자리에 $a^m$을 넣어 쓰면($b a^m = a^m b$가 가정이 된다) $b^n a^m = a^m b^n$이다.
 
 *마.* 모든 정수 $n$에서 $(ab)^n = a^n b^n$이다. 먼저 $n = k \ge 0$에서 귀납법으로 보인다. $k = 0$이면 $e = ee$이다. $(ab)^k = a^k b^k$라 하면
-$$(ab)^{k+1} = (ab)^k(ab) = (a^k b^k)(ab) = a^k\bigl(b^k(ab)\bigr) = a^k\bigl((b^k a)b\bigr) = a^k\bigl((a b^k)b\bigr) = a^k\bigl(a(b^k b)\bigr) = (a^k a)(b^k b) = a^{k+1}b^{k+1}$$
+$$\begin{aligned} (ab)^{k+1} &= (ab)^k(ab) = (a^k b^k)(ab) \\ &= a^k\bigl(b^k(ab)\bigr) = a^k\bigl((b^k a)b\bigr) \\ &= a^k\bigl((a b^k)b\bigr) = a^k\bigl(a(b^k b)\bigr) \\ &= (a^k a)(b^k b) = a^{k+1}b^{k+1} \end{aligned}$$
 이다. 차례로 거듭제곱의 (2), 귀납 가정, 결합법칙, 결합법칙, *라*($b^k a = a b^k$), 결합법칙, 결합법칙, 거듭제곱의 (2)를 썼다. 다음으로 $n = -k$, $k \ge 0$이라 하자. [[group-basic-properties|군의 기본 성질]]의 (6)에 의해 $(ab)^{-1} = b^{-1}a^{-1}$이고, 같은 성질과 가정에 의해 $a^{-1}b^{-1} = (ba)^{-1} = (ab)^{-1} = b^{-1}a^{-1}$이므로 $b^{-1}$과 $a^{-1}$은 교환된다. 따라서
-$$(ab)^{-k} = \bigl((ab)^{-1}\bigr)^k = (b^{-1}a^{-1})^k = (b^{-1})^k(a^{-1})^k = b^{-k}a^{-k} = a^{-k}b^{-k}$$
+$$\begin{aligned} (ab)^{-k} &= \bigl((ab)^{-1}\bigr)^k = (b^{-1}a^{-1})^k \\ &= (b^{-1})^k(a^{-1})^k \\ &= b^{-k}a^{-k} = a^{-k}b^{-k} \end{aligned}$$
 이다. 차례로 (3), 방금 본 역원, 이미 보인 $k \ge 0$의 경우(교환되는 두 원소 $b^{-1}$, $a^{-1}$에 대해), (3), *라*를 썼다.
 
 $G$가 아벨군이면 모든 $a, b$에서 $ab = ba$이므로 $(ab)^n = a^n b^n$이다.

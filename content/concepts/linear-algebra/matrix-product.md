@@ -46,13 +46,13 @@ Let $m$, $n$, $r$ be natural numbers, $A$ an $m \times n$ matrix, and $B$ an $n 
 $\mathbb{R}^m$, $\mathbb{R}^n$의 덧셈과 스칼라배는 [[real-function-space|실숫값 함수의 공간]]에서 정한 것이고, [[finite-sum-of-vectors|벡터의 유한 합]]의 진술에 의해 길이가 같고 모든 자리의 항이 같은 두 벡터의 열은 같은 열이며 같은 열의 합은 같다.
 
 **(1)의 증명.** $x = (x_1, \dots, x_r) \in \mathbb{R}^r$이라 하자. $AB$의 $k$번째 열은 $A\mathbf{b}_k$이므로 [[matrix-vector-product|행렬과 벡터의 곱]]의 정의에 의해 $(AB)x$는 $k$번째 항이 $x_k(A\mathbf{b}_k)$인 $\mathbb{R}^m$의 벡터의 열의 합이다. $T_A$는 같은 항목의 (2)에 의해 선형사상이고 $T_A \mathbf{b}_k = A\mathbf{b}_k$이므로, 이 벡터의 열은 $k$번째 항이 $x_k(T_A \mathbf{b}_k)$인 벡터의 열과 같다. [[linear-map|선형사상]]의 (T5)를 $T_A$와 실수의 열 $x_1, \dots, x_r$, $\mathbb{R}^n$의 벡터의 열 $\mathbf{b}_1, \dots, \mathbf{b}_r$에 쓰면
-$$x_1 T_A \mathbf{b}_1 + \cdots + x_r T_A \mathbf{b}_r = T_A(x_1 \mathbf{b}_1 + \cdots + x_r \mathbf{b}_r)$$
+$$\begin{aligned} &x_1 T_A \mathbf{b}_1 + \cdots + x_r T_A \mathbf{b}_r \\ &\quad = T_A(x_1 \mathbf{b}_1 + \cdots + x_r \mathbf{b}_r) \end{aligned}$$
 이다. 곱의 정의에 의해 $x_1 \mathbf{b}_1 + \cdots + x_r \mathbf{b}_r = Bx$이므로 오른쪽은 $T_A(Bx) = A(Bx)$이다. 따라서 $(AB)x = A(Bx)$이다.
 
 $T_B : \mathbb{R}^r \to \mathbb{R}^n$이고 $T_A$의 정의역이 $\mathbb{R}^n$이므로 [[function-composition|합성]] $T_A \circ T_B : \mathbb{R}^r \to \mathbb{R}^m$이 정해지고, 모든 $x \in \mathbb{R}^r$에서 $(T_A \circ T_B)(x) = T_A(T_B x) = A(Bx)$이다. 한편 $AB$는 $m \times r$ 행렬이므로 $T_{AB} : \mathbb{R}^r \to \mathbb{R}^m$이고 $T_{AB} x = (AB)x$이다. 두 함수는 정의역이 $\mathbb{R}^r$으로 같고 방금 보인 등식에 의해 모든 $x$에서 값이 같으므로 [[function|함수의 같음]]에 의해 $T_{AB} = T_A \circ T_B$이다.
 
 **(2)의 증명.** $j$, $k$를 잡는다. [[matrix|행렬]]에서 정한 대로 $(AB)_{j,k}$는 $AB$의 $k$번째 열의 $j$번째 값이고, $AB$의 $k$번째 열은 $A\mathbf{b}_k$이다. $\mathbf{b}_k \in \mathbb{R}^n$의 $l$번째 값은 $b_{l,k}$이다. [[matrix-vector-product|행렬과 벡터의 곱]]의 (1)(행 규칙)을 $A$와 $x = \mathbf{b}_k$에 쓰면 $x_l = b_{l,k}$이므로
-$$(AB)_{j,k} = (A\mathbf{b}_k)(j) = a_{j,1} b_{1,k} + \cdots + a_{j,n} b_{n,k}$$
+$$\begin{aligned} (AB)_{j,k} &= (A\mathbf{b}_k)(j) \\ &= a_{j,1} b_{1,k} + \cdots + a_{j,n} b_{n,k} \end{aligned}$$
 이다.
 
 **(3)의 증명.** [[composition-of-linear-maps|선형사상의 합성]]의 (1)에 의해 $S \circ T : \mathbb{R}^r \to \mathbb{R}^m$은 선형사상이므로 $[S \circ T]$가 정해지고, 이것은 $m \times r$ 행렬이다. $[S]$는 $m \times n$ 행렬, $[T]$는 $n \times r$ 행렬이므로 곱 $[S][T]$도 $m \times r$ 행렬로 정해진다. $k \in \{1, \dots, r\}$을 잡는다. $[S \circ T]$의 $k$번째 열은 $(S \circ T)e_k = S(Te_k)$이다. $[T]$의 $k$번째 열은 $Te_k$이므로 곱의 정의에 의해 $[S][T]$의 $k$번째 열은 $[S](Te_k)$이고, [[matrix-of-a-linear-map|선형사상의 행렬]]의 (1)을 $S$와 $Te_k \in \mathbb{R}^n$에 쓰면 이것은 $S(Te_k)$이다. 모든 $k$에서 두 행렬의 $k$번째 열이 같으므로 [[matrix|행렬]]의 (3)에 의해 $[S \circ T] = [S][T]$이다. $\blacksquare$
@@ -62,17 +62,17 @@ $$(AB)_{j,k} = (A\mathbf{b}_k)(j) = a_{j,1} b_{1,k} + \cdots + a_{j,n} b_{n,k}$$
 
 :::example[2 × 3 행렬과 3 × 2 행렬의 곱]
 $$
-A = \begin{pmatrix} 3 & 0 & 1 \\ -1 & 2 & 1 \end{pmatrix}, \qquad B = \begin{pmatrix} 2 & 1 \\ 0 & -1 \\ 1 & 4 \end{pmatrix}
+\begin{gathered} A = \begin{pmatrix} 3 & 0 & 1 \\ -1 & 2 & 1 \end{pmatrix}, \\ B = \begin{pmatrix} 2 & 1 \\ 0 & -1 \\ 1 & 4 \end{pmatrix} \end{gathered}
 $$
 
 이라 합시다. $A$는 $2 \times 3$, $B$는 $3 \times 2$이므로 $AB$는 $2 \times 2$ 행렬입니다. $B$의 열은 $\mathbf{b}_1 = (2, 0, 1)$, $\mathbf{b}_2 = (1, -1, 4)$이고, 정의대로 열마다 계산하면
 
 $$
-A\mathbf{b}_1 = 2(3, -1) + 0(0, 2) + 1(1, 1) = (6, -2) + (0, 0) + (1, 1) = (7, -1),
+\begin{aligned} A\mathbf{b}_1 &= 2(3, -1) + 0(0, 2) + 1(1, 1) \\ &= (6, -2) + (0, 0) + (1, 1) \\ &= (7, -1), \end{aligned}
 $$
 
 $$
-A\mathbf{b}_2 = 1(3, -1) + (-1)(0, 2) + 4(1, 1) = (3, -1) + (0, -2) + (4, 4) = (7, 1)
+\begin{aligned} A\mathbf{b}_2 &= 1(3, -1) + (-1)(0, 2) \\ &\quad + 4(1, 1) \\ &= (3, -1) + (0, -2) + (4, 4) \\ &= (7, 1) \end{aligned}
 $$
 
 이므로 $AB = \begin{pmatrix} 7 & 7 \\ -1 & 1 \end{pmatrix}$입니다. 성분 공식 (2)로 확인하면 $(AB)_{2,1} = (-1) \cdot 2 + 2 \cdot 0 + 1 \cdot 1 = -1$이고 $(AB)_{2,2} = (-1) \cdot 1 + 2 \cdot (-1) + 1 \cdot 4 = 1$입니다. 반대 순서의 곱 $BA$는 $3 \times 3$ 행렬이므로, [[matrix|행렬]]의 (7)에 의해 행의 개수부터 $AB$와 달라 $AB \ne BA$입니다.

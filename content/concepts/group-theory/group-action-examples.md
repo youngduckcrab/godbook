@@ -26,7 +26,7 @@ $G$가 [[group|군]]이고 $e$가 그 항등원이라 하자. 작용, 작용의 
 2. (치환군의 작용) $X$가 집합이고 $G$가 $S_X$의 [[subgroup|부분군]]이면, 각 $(\sigma, x) \in G \times X$에 $\sigma(x)$를 대응시키는 함수 $G \times X \to X$는 $G$의 $X$ 위의 작용이고, 모든 $\sigma \in G$에서 $\theta(\sigma) = \sigma$이다. 특히 $G = S_X$로 두면 $S_X$는 $X$에 $\sigma \cdot x = \sigma(x)$로 작용한다. 이것을 $S_X$의 $X$ 위의 **자연스러운 작용**(natural action)이라 한다. $S_X$의 부분군 $G$의 위 작용은 이 작용을 $G$로 제한한 것이다. 또 $\sigma \in S_X$이면 [[cyclic-subgroup|순환 부분군]] $\langle \sigma \rangle$가 $X$에 $\tau \cdot x = \tau(x)$로 작용한다.
 3. (왼쪽 곱 작용) 각 $(g, x) \in G \times G$에 군의 곱 $gx$를 대응시키는 함수 $G \times G \to G$는 $G$의 집합 $G$ 위의 작용이다. 이것을 **왼쪽 곱 작용**이라 한다. 이 작용에서 모든 $g$에 대하여 $\theta(g) = L_g$이고, 따라서 $\theta$는 [[cayley-theorem|케일리 정리]]의 (1)의 $\lambda : G \to S_G$와 같은 함수이다. $H$가 $G$의 부분군이면 이것을 $H$로 제한한 작용으로 $H$는 $G$에 $h \cdot x = hx$로 작용한다.
 4. (켤레 작용) $g \in G$에 대하여 $c_g = L_g \circ R_{g^{-1}} : G \to G$라 하자. 곧 모든 $x \in G$에서 $c_g(x) = gxg^{-1}$이다. $A \subseteq G$이면 $c_g$에 의한 $A$의 [[image-and-preimage|상]]을
-   $$gAg^{-1} = c_g(A) = \{gag^{-1} : a \in A\}$$
+   $$\begin{aligned} gAg^{-1} &= c_g(A) \\ &= \{gag^{-1} : a \in A\} \end{aligned}$$
    로 쓴다. $A$가 부분군이면 이것은 [[normal-subgroup|정규부분군]]의 진술의 $gAg^{-1}$과 같은 집합이다.
    - (i) 각 $(g, x) \in G \times G$에 $gxg^{-1}$을 대응시키는 함수 $G \times G \to G$는 $G$의 집합 $G$ 위의 작용이다. 이것을 **켤레 작용**(action by conjugation)이라 한다. 이 작용에서 $g \cdot x$는 $gxg^{-1}$이고 곱 $gx$가 아니다. 모든 $g$에 대하여 $\theta(g) = c_g$이다.
    - (ii) $c_e = i_G$이고, 모든 $g, h \in G$에서 $c_g \circ c_h = c_{gh}$이며, $c_g : G \to G$는 전단사이고 그 [[inverse-function|역함수]]는 $c_{g^{-1}}$이다.
@@ -103,17 +103,17 @@ $c_g(c_h(K))$는 합성 $c_g \circ c_h$에 의한 $K$의 상이다.
 (iv) [[group-action|군의 작용]]의 (4)이다.
 
 **(5)** [[left-coset|잉여류]]의 (1), (2)에 의해 $\sim_H$는 $G$ 위의 동치관계이고 $a$의 동치류는 $aH$이며, 몫집합 $G/{\sim_H}$는 $G/H$이다. $g \in G$를 고정하고 $f_g : G \to G/H$를 $f_g(a) = (ga)H$로 정한다. $a \sim_H b$, 곧 $a^{-1}b \in H$이면 군의 기본 성질의 (6)과 유한 곱의 (3)에 의해
-$$(ga)^{-1}(gb) = (a^{-1}g^{-1})(gb) = a^{-1}(g^{-1}g)b = a^{-1}b \in H$$
+$$\begin{aligned} &(ga)^{-1}(gb) = (a^{-1}g^{-1})(gb) \\ &\quad = a^{-1}(g^{-1}g)b = a^{-1}b \in H \end{aligned}$$
 이므로, 잉여류의 (3)(조건 (iv)에서 (i))에 의해 $(ga)H = (gb)H$, 곧 $f_g(a) = f_g(b)$이다. 따라서 $f_g$는 $\sim_H$와 호환되고, [[operation-on-equivalence-classes|동치류 위의 연산]]의 (1)에 의해 모든 $a \in G$에서 $\bar f_g(aH) = (ga)H$인 함수 $\bar f_g : G/H \to G/H$가 정확히 하나 있다.
 
 각 $g$마다 $\bar f_g$가 정확히 하나로 정해져 있으므로, 각 $(g, C)$에 $\bar f_g(C)$를 대응시키는 함수 $G \times (G/H) \to G/H$가 정해진다. $G/H$의 원소 $C$는 어떤 $a \in G$에서 $C = aH$이다([[left-coset|잉여류]]의 $G/H$의 정의). 조건 (i): $e \cdot (aH) = (ea)H = aH$이다. 조건 (ii): $g, h \in G$이면 군의 (1)에 의해
-$$(gh) \cdot (aH) = \bigl((gh)a\bigr)H = \bigl(g(ha)\bigr)H = g \cdot \bigl((ha)H\bigr) = g \cdot \bigl(h \cdot (aH)\bigr)$$
+$$\begin{aligned} &(gh) \cdot (aH) = \bigl((gh)a\bigr)H \\ &\quad = \bigl(g(ha)\bigr)H = g \cdot \bigl((ha)H\bigr) \\ &\quad = g \cdot \bigl(h \cdot (aH)\bigr) \end{aligned}$$
 이다. 마지막 문장은 [[group-action|군의 작용]]의 (4)이다.
 
 **(6)** (i) (4)의 (iii)에 의해 $c_g$는 준동형이므로, [[homomorphism-kernel-and-image|준동형의 핵과 상]]의 (4)에 의해 $gKg^{-1} = c_g(K)$는 $G$의 부분군이다. $c_g$는 동형사상이므로 [[group-isomorphism|군의 동형]]의 (3)의 (iv)에 의해 $c_g$를 $K$로 제한한 함수 $K \to c_g(K)$는 동형사상이고, $K$가 유한집합이면 $c_g(K)$도 유한집합이며 $|c_g(K)| = |K|$이다.
 
 (ii) (i)에 의해 $gKg^{-1} \in \mathcal{S}$이므로 함수 $G \times \mathcal{S} \to \mathcal{S}$가 정해진다. 조건 (i): $c_e = i_G$이므로 $eKe^{-1} = i_G(K) = \{k : k \in K\} = K$이다. 조건 (ii): (4)의 (ii)와 [[preimage-and-set-operations|상과 역상의 성질]]의 (4)(합성에 의한 상)에 의해
-$$(gh)K(gh)^{-1} = c_{gh}(K) = (c_g \circ c_h)(K) = c_g\bigl(c_h(K)\bigr) = g\bigl(hKh^{-1}\bigr)g^{-1}$$
+$$\begin{aligned} &(gh)K(gh)^{-1} = c_{gh}(K) \\ &\quad = (c_g \circ c_h)(K) = c_g\bigl(c_h(K)\bigr) \\ &\quad = g\bigl(hKh^{-1}\bigr)g^{-1} \end{aligned}$$
 이다.
 
 (iii) $K \in \mathcal{S}_k$이고 $g \in G$이면 (i)에 의해 $gKg^{-1}$은 부분군이고 원소를 $k$개 갖는 유한집합이다([[number-of-elements-is-unique|원소의 개수]]). 따라서 $g \cdot K \in \mathcal{S}_k$이고 $\mathcal{S}_k$는 $G$-불변이다. [[group-action|군의 작용]]의 (5)에 의해 $G$는 $\mathcal{S}_k$에 작용하고, 같은 항목의 (5)의 (iii)에 의해 $G$의 부분군 $H$도 $\mathcal{S}_k$에 작용한다.

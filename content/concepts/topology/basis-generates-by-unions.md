@@ -25,7 +25,12 @@ added: 2026-11-19
 1. (부분족의 합집합) $U \subseteq X$에 대하여, $U \in \mathcal{T}_{\mathcal{B}}$인 것은 정확히 $U = \bigcup \mathcal{C}$인 부분족 $\mathcal{C} \subseteq \mathcal{B}$가 있을 때이다. 이때 $\mathcal{C} = \{B \in \mathcal{B} : B \subseteq U\}$로 잡을 수 있다. $\mathcal{C} = \emptyset$이면 $\bigcup \mathcal{C} = \emptyset$이다.
 2. (집합 등식) 식으로 정한 집합족으로 읽은
    $$
-   \Bigl\{\bigcup \mathcal{C} : \mathcal{C} \in \mathscr{P}(\mathcal{B})\Bigr\} = \Bigl\{U \in \mathscr{P}(X) : \text{어떤 } \mathcal{C} \in \mathscr{P}(\mathcal{B}) \text{에 대하여 } U = \bigcup \mathcal{C}\Bigr\}
+   \begin{aligned}
+   &\Bigl\{\bigcup \mathcal{C} : \mathcal{C} \in \mathscr{P}(\mathcal{B})\Bigr\} \\
+   &\quad = \Bigl\{U \in \mathscr{P}(X) : \\
+   &\qquad \text{어떤 } \mathcal{C} \in \mathscr{P}(\mathcal{B}) \text{에 대하여 } \\
+   &\qquad U = \bigcup \mathcal{C}\Bigr\}
+   \end{aligned}
    $$
    에 대하여 $\mathcal{T}_{\mathcal{B}} = \bigl\{\bigcup \mathcal{C} : \mathcal{C} \in \mathscr{P}(\mathcal{B})\bigr\}$이다. 곧 $\mathcal{T}_{\mathcal{B}}$는 $\mathcal{B}$의 부분족의 합집합 전체이다. (1)과 (2)는 $\mathcal{B}$가 위상의 기저가 아니어도 성립한다.
 3. (가장 거친 위상) $\mathcal{T}$가 $X$ 위의 위상이고 $\mathcal{B} \subseteq \mathcal{T}$이면 $\mathcal{T}_{\mathcal{B}} \subseteq \mathcal{T}$이다. 따라서 $\mathcal{B}$가 위상의 기저이면 $\mathcal{T}_{\mathcal{B}}$는 $\mathcal{B}$를 포함하는 위상이고, $\mathcal{B}$를 포함하는 $X$ 위의 모든 위상보다 거칠다.
@@ -38,7 +43,12 @@ Topologies and their conditions (i)–(iii) are as in the entry on topological s
 1. (Unions of subfamilies) For $U \subseteq X$, we have $U \in \mathcal{T}_{\mathcal{B}}$ exactly when there is a subfamily $\mathcal{C} \subseteq \mathcal{B}$ with $U = \bigcup \mathcal{C}$. In that case one can take $\mathcal{C} = \{B \in \mathcal{B} : B \subseteq U\}$. If $\mathcal{C} = \emptyset$, then $\bigcup \mathcal{C} = \emptyset$.
 2. (As an equality of sets) Reading
    $$
-   \Bigl\{\bigcup \mathcal{C} : \mathcal{C} \in \mathscr{P}(\mathcal{B})\Bigr\} = \Bigl\{U \in \mathscr{P}(X) : U = \bigcup \mathcal{C} \text{ for some } \mathcal{C} \in \mathscr{P}(\mathcal{B})\Bigr\}
+   \begin{aligned}
+   &\Bigl\{\bigcup \mathcal{C} : \mathcal{C} \in \mathscr{P}(\mathcal{B})\Bigr\} \\
+   &\quad = \Bigl\{U \in \mathscr{P}(X) : \\
+   &\qquad U = \bigcup \mathcal{C} \text{ for some } \\
+   &\qquad \mathcal{C} \in \mathscr{P}(\mathcal{B})\Bigr\}
+   \end{aligned}
    $$
    as a family given by an expression, we have $\mathcal{T}_{\mathcal{B}} = \bigl\{\bigcup \mathcal{C} : \mathcal{C} \in \mathscr{P}(\mathcal{B})\bigr\}$. That is, $\mathcal{T}_{\mathcal{B}}$ consists of all unions of subfamilies of $\mathcal{B}$. Items (1) and (2) hold even if $\mathcal{B}$ is not a basis for a topology.
 3. (The coarsest topology) If $\mathcal{T}$ is a topology on $X$ and $\mathcal{B} \subseteq \mathcal{T}$, then $\mathcal{T}_{\mathcal{B}} \subseteq \mathcal{T}$. Hence, if $\mathcal{B}$ is a basis for a topology, then $\mathcal{T}_{\mathcal{B}}$ is a topology containing $\mathcal{B}$ and is coarser than every topology on $X$ containing $\mathcal{B}$.
@@ -83,7 +93,10 @@ Topologies and their conditions (i)–(iii) are as in the entry on topological s
 :::example[분할이 생성하는 위상]
 $X = \{1, 2, 3, 4\}$이고 $\mathcal{B} = \{\{1\}, \{2, 3\}, \{4\}\}$라 합시다. $X$의 점은 모두 $\mathcal{B}$의 어느 원소에 들고, $\mathcal{B}$의 서로 다른 두 원소는 공통인 점이 없으며 같은 원소끼리의 교집합은 그 원소이므로, $\mathcal{B}$는 위상의 기저입니다. (2)에 의해 $\mathcal{T}_{\mathcal{B}}$는 $\mathcal{B}$의 부분족 여덟 개의 합집합 전체입니다.
 $$
-\emptyset, \quad \{1\}, \quad \{2, 3\}, \quad \{4\}, \quad \{1, 2, 3\}, \quad \{1, 4\}, \quad \{2, 3, 4\}, \quad X.
+\begin{gathered}
+\emptyset, \quad \{1\}, \quad \{2, 3\}, \quad \{4\}, \\
+\{1, 2, 3\}, \quad \{1, 4\}, \quad \{2, 3, 4\}, \quad X.
+\end{gathered}
 $$
 이 여덟 집합은 서로 다르므로 $\mathcal{T}_{\mathcal{B}}$는 원소가 여덟인 위상입니다. 예컨대 $\{2\}$와 $\{1, 2\}$는 이 위상에서 열린집합이 아닙니다. (3)에 의해 이 여덟 집합은 $\{1\}$, $\{2, 3\}$, $\{4\}$를 열린집합으로 갖는 $X$ 위의 어느 위상에서도 열린집합입니다.
 :::

@@ -78,7 +78,7 @@ $\operatorname{rank} A = 0$이라 하자. 벡터공간 $\operatorname{Col} A$는
 첫째 부등식. $y \in \operatorname{Ran} T_{AB}$이면 $y = (AB)z = A(Bz)$인 $z$가 있으므로 $y \in \operatorname{Ran} T_A$이다. 곧 $\operatorname{Col}(AB) = \operatorname{Ran} T_{AB} \subseteq \operatorname{Ran} T_A = \operatorname{Col} A$이고, 둘 다 $\mathbb{R}^m$의 부분공간이며([[kernel-and-range|핵과 상]]의 (1)) $\operatorname{Ran} T_A$는 유한차원이다(계수와 퇴화차수의 (1)). [[dimension-of-subspace|부분공간의 차원]]의 (5)를 $\mathbb{R}^m$의 두 부분공간 $\operatorname{Ran} T_{AB} \subseteq \operatorname{Ran} T_A$에 쓰면 $\operatorname{rank}(AB) \le \operatorname{rank} A$이다.
 
 둘째 부등식. $s = \operatorname{rank} B$라 하면 벡터공간 $\operatorname{Ran} T_B$에 길이 $s$인 기저 $y_1, \dots, y_s$가 있다(계수와 퇴화차수의 정의 다음의 문장). [[sequences-in-a-subspace|부분공간 안의 열]]의 "두 가지로 보는 열"과 (J4)에 의해 $y$는 모든 항이 $\operatorname{Ran} T_B$에 속하는 $\mathbb{R}^n$의 벡터의 열이고 $\operatorname{span}(y_1, \dots, y_s) = \operatorname{Ran} T_B$이다. 핵과 상의 (2)를 $T_A$와 이 열에 쓰면
-$$\{Ax : x \in \operatorname{Ran} T_B\} = \operatorname{span}(Ay_1, \dots, Ay_s)$$
+$$\begin{aligned} &\{Ax : x \in \operatorname{Ran} T_B\} \\ &\quad = \operatorname{span}(Ay_1, \dots, Ay_s) \end{aligned}$$
 이다. 왼쪽 집합은 $\{A(Bz) : z \in \mathbb{R}^r\} = \{(AB)z : z \in \mathbb{R}^r\} = \operatorname{Ran} T_{AB}$이다. 따라서 $\operatorname{Ran} T_{AB} = \operatorname{span}(Ay_1, \dots, Ay_s)$이고, 부분공간의 차원의 (4)에 의해 그 차원은 $s$ 이하이다. 곧 $\operatorname{rank}(AB) \le \operatorname{rank} B$이다.
 :::
 

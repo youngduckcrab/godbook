@@ -23,7 +23,11 @@ added: 2026-11-17
 
 **수렴과 극한.** $(x_n)$이 $L$로 **수렴한다**(converges to $L$)는 것은 정확히, 모든 양의 실수 $\varepsilon$에 대하여 자연수 $M$이 있어 $M$ 이상인 모든 자연수 $n$에서 $|x_n - L| < \varepsilon$일 때이다. [[quantifiers|한정 기호]]로 쓰면, $(x_n)$이 $L$로 수렴하는 것은 정확히
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \bigl(\exists M \in \mathbb{N},\ \forall n \in \mathbb{N},\ (n \ge M \Rightarrow |x_n - L| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \\
+&\quad \bigl(\exists M \in \mathbb{N},\ \forall n \in \mathbb{N},\ \\
+&\quad (n \ge M \Rightarrow |x_n - L| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 가 참일 때이다. 한정 기호는 이 순서로 읽으므로, $M$은 $\varepsilon$마다 따로 골라도 된다. $L$이 $(x_n)$의 **극한**(limit)인 것은 정확히 $(x_n)$이 $L$로 수렴할 때이다.
 
@@ -34,7 +38,11 @@ $(x_n)$이 **수렴한다**(converges)는 것은 정확히 $(x_n)$이 어떤 실
 1. (두 부등식으로 쓰기) 실수 $\varepsilon$과 자연수 $n$에 대하여 $|x_n - L| < \varepsilon$인 것은 정확히 $L - \varepsilon < x_n < L + \varepsilon$일 때이다. 따라서 $(x_n)$이 $L$로 수렴하는 것은 정확히, 모든 양의 실수 $\varepsilon$에 대하여 자연수 $M$이 있어 $M$ 이상인 모든 자연수 $n$에서 $L - \varepsilon < x_n < L + \varepsilon$일 때이다.
 2. ($L$로 수렴하지 않는다는 것) $(x_n)$이 $L$로 수렴하지 않는 것은 정확히
    $$
-   \exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \bigl(\forall M \in \mathbb{N},\ \exists n \in \mathbb{N},\ (n \ge M \land |x_n - L| \ge \varepsilon)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \\
+   &\quad \bigl(\forall M \in \mathbb{N},\ \exists n \in \mathbb{N},\ \\
+   &\quad (n \ge M \land |x_n - L| \ge \varepsilon)\bigr)\Bigr)
+   \end{aligned}
    $$
    가 참일 때이다. 곧 어떤 양의 실수 $\varepsilon$이 있어, 모든 자연수 $M$에 대하여 $n \ge M$이고 $|x_n - L| \ge \varepsilon$인 자연수 $n$이 있을 때이다.
 3. (발산한다는 것) $(x_n)$이 발산하는 것은 정확히 모든 실수 $L$에 대하여 $(x_n)$이 $L$로 수렴하지 않을 때, 곧 모든 실수 $L$에 대하여 (2)의 조건이 성립할 때이다.
@@ -45,7 +53,11 @@ Sequences and their terms are those of the entry on sequences, and the absolute 
 
 **Convergence and limits.** We say that $(x_n)$ **converges to** $L$ exactly when for every positive real number $\varepsilon$ there is a natural number $M$ such that $|x_n - L| < \varepsilon$ for every natural number $n$ with $n \ge M$. In terms of quantifiers, $(x_n)$ converges to $L$ exactly when
 $$
-\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \bigl(\exists M \in \mathbb{N},\ \forall n \in \mathbb{N},\ (n \ge M \Rightarrow |x_n - L| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \\
+&\quad \bigl(\exists M \in \mathbb{N},\ \forall n \in \mathbb{N},\ \\
+&\quad (n \ge M \Rightarrow |x_n - L| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 is true. Since the quantifiers are read in this order, $M$ may be chosen separately for each $\varepsilon$. $L$ is a **limit** of $(x_n)$ exactly when $(x_n)$ converges to $L$.
 
@@ -56,7 +68,11 @@ The following hold.
 1. (Writing it as two inequalities) For a real number $\varepsilon$ and a natural number $n$, $|x_n - L| < \varepsilon$ exactly when $L - \varepsilon < x_n < L + \varepsilon$. Hence $(x_n)$ converges to $L$ exactly when for every positive real number $\varepsilon$ there is a natural number $M$ such that $L - \varepsilon < x_n < L + \varepsilon$ for every natural number $n$ with $n \ge M$.
 2. (Not converging to $L$) $(x_n)$ does not converge to $L$ exactly when
    $$
-   \exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \bigl(\forall M \in \mathbb{N},\ \exists n \in \mathbb{N},\ (n \ge M \land |x_n - L| \ge \varepsilon)\bigr)\Bigr)
+   \begin{aligned}
+   &\exists \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \land \\
+   &\quad \bigl(\forall M \in \mathbb{N},\ \exists n \in \mathbb{N},\ \\
+   &\quad (n \ge M \land |x_n - L| \ge \varepsilon)\bigr)\Bigr)
+   \end{aligned}
    $$
    is true; that is, exactly when there is a positive real number $\varepsilon$ such that for every natural number $M$ there is a natural number $n$ with $n \ge M$ and $|x_n - L| \ge \varepsilon$.
 3. (Diverging) $(x_n)$ diverges exactly when $(x_n)$ does not converge to $L$ for any real number $L$, that is, exactly when the condition in (2) holds for every real number $L$.
@@ -117,7 +133,11 @@ The following hold.
 :::counterexample[한정 기호의 순서를 바꾸면 다른 명제가 된다]
 정의에서 "$\forall \varepsilon$"와 "$\exists M$"의 순서를 바꾼 명제
 $$
-\exists M \in \mathbb{N},\ \forall \varepsilon \in \mathbb{R},\ \Bigl(\varepsilon > 0 \Rightarrow \bigl(\forall n \in \mathbb{N},\ (n \ge M \Rightarrow |x_n - L| < \varepsilon)\bigr)\Bigr)
+\begin{aligned}
+&\exists M \in \mathbb{N},\ \forall \varepsilon \in \mathbb{R},\ \\
+&\quad \Bigl(\varepsilon > 0 \Rightarrow \bigl(\forall n \in \mathbb{N},\ \\
+&\quad (n \ge M \Rightarrow |x_n - L| < \varepsilon)\bigr)\Bigr)
+\end{aligned}
 $$
 는 "하나의 $M$이 모든 $\varepsilon$에 통한다"는 뜻입니다. $n$번째 항이 $n^{-1}$인 수열과 $L = 0$에 대해 이 명제는 거짓입니다. 자연수 $M$을 아무것이나 잡으면 [[order-properties-of-reals]]의 (10)에 의해 $\varepsilon = M^{-1}$은 양의 실수이고, $n = M$에서 위의 예시와 같은 계산으로 $|n^{-1} - 0| = M^{-1}$인데 (W1)에 의해 $M^{-1} < M^{-1}$은 성립하지 않습니다. 그러나 위의 예시에서 본 대로 이 수열은 $0$으로 수렴합니다. 따라서 바꾼 명제는 수렴의 정의와 같은 뜻이 아닙니다.
 :::

@@ -32,12 +32,21 @@ added: 2026-11-17
    $$
    이다. 또 $f$와 $g$가 $c$에서 미분가능하면 $f/g : I \to \mathbb{R}$는 $c$에서 미분가능하고
    $$
-   (f/g)'(c) = \bigl(f'(c)\,g(c) - f(c)\,g'(c)\bigr)\bigl(g(c)^2\bigr)^{-1}
+   \begin{aligned}
+   &(f/g)'(c) \\
+   &\quad = \bigl(f'(c)\,g(c) - f(c)\,g'(c)\bigr) \\
+   &\qquad \bigl(g(c)^2\bigr)^{-1}
+   \end{aligned}
    $$
    이다.
 6. (도함수) $f$와 $g$가 미분가능한 함수이면 $kf$, $f + g$, $f - g$, $fg$는 미분가능한 함수이고
    $$
-   (kf)' = k f', \quad (f + g)' = f' + g', \quad (f - g)' = f' - g', \quad (fg)' = f g' + f' g
+   \begin{aligned}
+   &(kf)' = k f', \\
+   &(f + g)' = f' + g', \\
+   &(f - g)' = f' - g', \\
+   &(fg)' = f g' + f' g
+   \end{aligned}
    $$
    이다. 여기에 더해 $I$의 모든 원소 $x$에서 $g(x) \ne 0$이면 $1/g$와 $f/g$는 미분가능한 함수이고, 모든 $x \in I$에서 $(1/g)'(x) = -g'(x)\,\bigl(g(x)^2\bigr)^{-1}$, $(f/g)'(x) = \bigl(f'(x)\,g(x) - f(x)\,g'(x)\bigr)\bigl(g(x)^2\bigr)^{-1}$이다.
 :::
@@ -55,11 +64,20 @@ Intervals, differentiability, derivatives at a point, the difference quotient $q
    $$
    If moreover $f$ and $g$ are differentiable at $c$, then $f/g : I \to \mathbb{R}$ is differentiable at $c$ and
    $$
-   (f/g)'(c) = \bigl(f'(c)\,g(c) - f(c)\,g'(c)\bigr)\bigl(g(c)^2\bigr)^{-1}.
+   \begin{aligned}
+   &(f/g)'(c) \\
+   &\quad = \bigl(f'(c)\,g(c) - f(c)\,g'(c)\bigr) \\
+   &\qquad \bigl(g(c)^2\bigr)^{-1}.
+   \end{aligned}
    $$
 6. (Derivative functions) If $f$ and $g$ are differentiable functions, then $kf$, $f + g$, $f - g$, $fg$ are differentiable functions and
    $$
-   (kf)' = k f', \quad (f + g)' = f' + g', \quad (f - g)' = f' - g', \quad (fg)' = f g' + f' g.
+   \begin{aligned}
+   &(kf)' = k f', \\
+   &(f + g)' = f' + g', \\
+   &(f - g)' = f' - g', \\
+   &(fg)' = f g' + f' g.
+   \end{aligned}
    $$
    If in addition $g(x) \ne 0$ for every element $x$ of $I$, then $1/g$ and $f/g$ are differentiable functions, and for all $x \in I$ we have $(1/g)'(x) = -g'(x)\,\bigl(g(x)^2\bigr)^{-1}$ and $(f/g)'(x) = \bigl(f'(x)\,g(x) - f(x)\,g'(x)\bigr)\bigl(g(x)^2\bigr)^{-1}$.
 :::
@@ -95,13 +113,24 @@ $S = I - \{c\}$로 둔다. [[derivative]]의 진술에 의해 $c$는 $S$의 집�
 
 **2와 3의 증명.** (K1)–(K3), (K12)에 의해
 $$
-q^{f+g}_c(x) = \bigl((f(x) + g(x)) - (f(c) + g(c))\bigr)(x - c)^{-1} = q^f_c(x) + q^g_c(x)
+\begin{aligned}
+&q^{f+g}_c(x) \\
+&\quad = \bigl((f(x) + g(x)) \\
+&\qquad - (f(c) + g(c))\bigr)(x - c)^{-1} \\
+&\quad = q^f_c(x) + q^g_c(x)
+\end{aligned}
 $$
 이고, 같은 법칙에 의해 $q^{f-g}_c(x) = q^f_c(x) - q^g_c(x)$이다. 따라서 $q^{f+g}_c = q^f_c + q^g_c$, $q^{f-g}_c = q^f_c - q^g_c$이고, 극한 법칙 (3), (4)에 의해 각각 $c$에서 $f'(c) + g'(c)$, $f'(c) - g'(c)$로 수렴한다.
 
 **4의 증명.** (K1)–(K3), (K12)로 전개하면
 $$
-f(x)\,(g(x) - g(c)) + (f(x) - f(c))\,g(c) = f(x)g(x) - f(x)g(c) + f(x)g(c) - f(c)g(c) = f(x)g(x) - f(c)g(c)
+\begin{aligned}
+&f(x)\,(g(x) - g(c)) \\
+&\qquad + (f(x) - f(c))\,g(c) \\
+&\quad = f(x)g(x) - f(x)g(c) \\
+&\qquad + f(x)g(c) - f(c)g(c) \\
+&\quad = f(x)g(x) - f(c)g(c)
+\end{aligned}
 $$
 이므로, 양변에 $(x - c)^{-1}$을 곱하면 (K2), (K3), (K12)의 (i)에 의해 $q^{fg}_c(x) = f(x)\,q^g_c(x) + q^f_c(x)\,g(c)$이다. 곧 $q^{fg}_c = f|_S\,q^g_c + q^f_c\,u_{g(c)}$이다(실함수 (4), (6)). [[differentiable-implies-continuous|미분가능하면 연속]]의 (1)에 의해 $f|_S$는 $c$에서 $f(c)$로 수렴한다. 극한 법칙 (5)에 의해 $f|_S\,q^g_c$는 $f(c)\,g'(c)$로, $q^f_c\,u_{g(c)}$는 $f'(c)\,g(c)$로 수렴하고, 극한 법칙 (3)에 의해 $q^{fg}_c$는 $f(c)\,g'(c) + f'(c)\,g(c)$로 수렴한다.
 
@@ -109,17 +138,31 @@ $$
 
 먼저 $1/g$를 본다. $x \in S$에서 $g(x) \ne 0$, $g(c) \ne 0$이므로 (K12)의 (vi)에 의해 $g(x)g(c) \ne 0$이고 $\bigl(g(x)g(c)\bigr)^{-1} = g(x)^{-1}g(c)^{-1}$이다. (K1)–(K3), (K8)의 (iii), (K4), (K12)에 의해
 $$
--(g(x) - g(c))\,g(x)^{-1}g(c)^{-1} = -\bigl(g(x)g(x)^{-1}\bigr)g(c)^{-1} + \bigl(g(c)g(c)^{-1}\bigr)g(x)^{-1} = g(x)^{-1} - g(c)^{-1}
+\begin{aligned}
+&-(g(x) - g(c))\,g(x)^{-1}g(c)^{-1} \\
+&\quad = -\bigl(g(x)g(x)^{-1}\bigr)g(c)^{-1} \\
+&\qquad + \bigl(g(c)g(c)^{-1}\bigr)g(x)^{-1} \\
+&\quad = g(x)^{-1} - g(c)^{-1}
+\end{aligned}
 $$
 이므로, 양변에 $(x - c)^{-1}$을 곱하면
 $$
-q^{1/g}_c(x) = \bigl(g(x)^{-1} - g(c)^{-1}\bigr)(x - c)^{-1} = -q^g_c(x)\,\bigl(g(x)\,g(c)\bigr)^{-1}
+\begin{aligned}
+&q^{1/g}_c(x) \\
+&\quad = \bigl(g(x)^{-1} - g(c)^{-1}\bigr)(x - c)^{-1} \\
+&\quad = -q^g_c(x)\,\bigl(g(x)\,g(c)\bigr)^{-1}
+\end{aligned}
 $$
 이다. $I$ 위의 함수 $w = g\,v_{g(c)}$, 곧 $w(x) = g(x)\,g(c)$인 함수를 생각한다. $I$의 모든 $x$에서 $g(x) \ne 0$이고 $g(c) \ne 0$이므로 (K12)의 (vi)에 의해 $w$는 $I$의 모든 점에서 $0$이 아니다. [[differentiable-implies-continuous|미분가능하면 연속]]의 (1)에 의해 $g$는 $c$에서 연속이고, 상수함수는 연속 (4)에 의해 연속이므로 연산의 연속 (1)에 의해 $w$는 $c$에서 연속이다. 연산의 연속 (2)에 의해 $1/w : I \to \mathbb{R}$는 $c$에서 연속이다. $c$는 $I$의 집적점이므로([[cluster-point]]의 (6)) 연속 (3)에 의해 $1/w$는 $c$에서 $w(c)^{-1} = \bigl(g(c)^2\bigr)^{-1}$로 수렴하고, 극한 (6)에 의해 $(1/w)|_S$도 같은 수로 수렴한다. 위 계산과 실함수 (5), (6)에 의해 $q^{1/g}_c = (-1)\,q^g_c\,(1/w)|_S$이다((K9)). 극한 법칙 (6), (5)에 의해 이 함수는 $c$에서 $(-1)\,g'(c)\,\bigl(g(c)^2\bigr)^{-1} = -g'(c)\,\bigl(g(c)^2\bigr)^{-1}$로 수렴한다. 따라서 $1/g$는 $c$에서 미분가능하고 첫째 식이 성립한다.
 
 다음으로 $f/g$를 본다. 모든 $x \in I$에서 나눗셈의 정의에 의해 $(f/g)(x) = f(x)\,g(x)^{-1} = \bigl(f\,(1/g)\bigr)(x)$이므로 실함수 (2)에 의해 $f/g = f\,(1/g)$이다. 방금 보인 것과 이 항목의 (4)에 의해 $f/g$는 $c$에서 미분가능하고
 $$
-(f/g)'(c) = f(c)\,(1/g)'(c) + f'(c)\,g(c)^{-1} = -f(c)\,g'(c)\,\bigl(g(c)^2\bigr)^{-1} + f'(c)\,g(c)^{-1}
+\begin{aligned}
+&(f/g)'(c) \\
+&\quad = f(c)\,(1/g)'(c) + f'(c)\,g(c)^{-1} \\
+&\quad = -f(c)\,g'(c)\,\bigl(g(c)^2\bigr)^{-1} \\
+&\qquad + f'(c)\,g(c)^{-1}
+\end{aligned}
 $$
 이다. (K2), (K8)의 (iii), (K4), (K12)의 (vi)에 의해 $g(c)\,\bigl(g(c)^2\bigr)^{-1} = g(c)\,g(c)^{-1}g(c)^{-1} = g(c)^{-1}$이므로 $f'(c)\,g(c)^{-1} = f'(c)\,g(c)\,\bigl(g(c)^2\bigr)^{-1}$이고, (K1), (K3), (K12)로 묶으면 둘째 식을 얻는다.
 
@@ -131,7 +174,11 @@ $$
 :::example[일차함수 두 개의 곱]
 $h(x) = (2x + 1)(x - 3)$으로 정한 $h : \mathbb{R} \to \mathbb{R}$를 생각합니다. $f(x) = 2x + 1$, $g(x) = x - 3$으로 정한 $f$, $g$는 [[derivative]]의 (1)에 의해 모든 점에서 미분가능하고 $f'(c) = 2$, $g'(c) = 1$입니다($x - 3 = 1 \cdot x + (-3)$). $h = fg$이므로 (4)에 의해 모든 실수 $c$에서
 $$
-h'(c) = f(c)\,g'(c) + f'(c)\,g(c) = (2c + 1) \cdot 1 + 2(c - 3) = 4c - 5
+\begin{aligned}
+h'(c) &= f(c)\,g'(c) + f'(c)\,g(c) \\
+&= (2c + 1) \cdot 1 + 2(c - 3) \\
+&= 4c - 5
+\end{aligned}
 $$
 입니다.
 :::
@@ -139,7 +186,11 @@ $$
 :::example[분모가 $0$이 되지 않는 몫]
 $r(x) = x\,(xx + 1)^{-1}$로 정한 $r : \mathbb{R} \to \mathbb{R}$를 생각합니다. $g(x) = xx + 1$로 정한 $g$는 모든 실수 $x$에서 [[order-properties-of-reals]]의 (5)의 (iii)에 의해 $0 \le xx$이므로 같은 항목의 (2)의 (i)과 (5)의 (ii)에 의해 $0 < 1 \le xx + 1$이고, $g(x)$는 $0$이 되지 않습니다. 항등함수 $i_{\mathbb{R}}$의 미분계수는 [[derivative]]의 (1)에 의해 $1$이므로, $v$를 값이 $1$인 상수함수라 하면 $g = i_{\mathbb{R}}\,i_{\mathbb{R}} + v$이고([[real-valued-function]]의 (2)), [[derivative]]의 (1)에 의해 $v$의 미분계수는 $0$이므로 (4)와 (2)를 쓰면 $g'(c) = (c \cdot 1 + 1 \cdot c) + 0 = 2c$입니다. $r = i_{\mathbb{R}}/g$이므로 (5)에 의해
 $$
-r'(c) = \bigl(1 \cdot (cc + 1) - c \cdot 2c\bigr)\bigl((cc + 1)^2\bigr)^{-1} = (1 - cc)\bigl((cc + 1)^2\bigr)^{-1}
+\begin{aligned}
+r'(c) &= \bigl(1 \cdot (cc + 1) - c \cdot 2c\bigr) \\
+&\qquad \bigl((cc + 1)^2\bigr)^{-1} \\
+&= (1 - cc)\bigl((cc + 1)^2\bigr)^{-1}
+\end{aligned}
 $$
 입니다. 예를 들어 $r'(0) = 1$이고 $r'(1) = 0$입니다.
 :::

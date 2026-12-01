@@ -67,7 +67,7 @@ $H$가 원소가 $p^k$개인 $G$의 부분군이고 $p^{k+1} \mid |G|$라 하자
 *단계 1: $p \mid [G : H]$.* [[lagrange-theorem|라그랑주 정리]]의 (1)에 의해 $G/H$는 유한집합이고 $|G| = [G : H] \cdot p^k$이다. $p^{k+1} \mid |G|$이므로 $|G| = p^{k+1} c$인 정수 $c$가 있고, PPD의 (1)의 (i)에 의해 $p^{k+1} = p^k \cdot p$이다. 따라서 $p^k \cdot [G : H] = p^k \cdot (pc)$이다. PPD의 (2)에 의해 $p^k \ge 1 > 0$이므로 (Z6)과 (Z5)에 의해 $p^k \ne 0$이고, [[integer-cancellation|정수의 소거]]의 (2)에 의해 $[G : H] = pc$이다. 곧 $p \mid [G : H]$이다.
 
 *단계 2: 고정점의 개수.* [[group-action-examples|군의 작용의 예]]의 (5)에 의해 $G$는 $G/H$에 $g \cdot (aH) = (ga)H$로 작용하고, 이것을 $H$로 제한한 작용으로 $H$는 $G/H$에 $h \cdot (aH) = (ha)H$로 작용한다. 군 $H$는 유한군이고 원소가 $p^k$개이므로 [[p-group|p-군]]의 정의에 의해 $H$는 $G$의 $p$-부분군이다. [[fixed-points-of-p-group-action|p-군의 작용의 고정점]]의 (4)를 군 $G$, 유한집합 $X = G/H$, $p$-부분군 $H$에 쓰면, $H$의 작용의 고정점 전체의 집합
-$$F = \{C \in G/H : \text{모든 } h \in H \text{에서 } h \cdot C = C\}$$
+$$\begin{aligned} &F = \{C \in G/H : \text{모든 } h \in H \text{에서 } \\ &\qquad h \cdot C = C\} \end{aligned}$$
 에 대하여 $|G/H| \equiv |F| \pmod p$이다.
 
 *단계 3: $F = \{aH : a \in M\}$.* $a \in G$라 하자. $h \in H$에 대하여 [[left-coset|잉여류]]의 (3)의 (i)과 (v)의 동치를 두 원소 $ha$와 $a$에 쓰면, $(ha)H = aH$인 것은 정확히 $a^{-1}(ha) = a^{-1}ha \in H$일 때이다. 따라서 $aH \in F$인 것은 정확히 모든 $h \in H$에서 $a^{-1}ha \in H$일 때이다. $H$는 유한집합이므로 중심화·정규화의 (5)의 (i)과 (iv)의 동치에 의해, 이것은 정확히 $a \in M$일 때이다. 이제 $C \in F$이면 $G/H$의 정의에 의해 $C = aH$인 $a \in G$가 있고, 방금 본 것에 의해 $a \in M$이므로 $C \in \{aH : a \in M\}$이다. 거꾸로 $a \in M$이면 $aH \in G/H$이고 $aH \in F$이다. 따라서 $F = \{aH : a \in M\}$이다.
@@ -113,7 +113,7 @@ $G$가 원소가 $24$개인 군이라 합시다. $24 = 2^3 \cdot 3$이고 $3$은
 (1)의 결론은 $H$가 새 부분군 $K$의 정규부분군이라는 것이고, $G$의 정규부분군이라는 것이 아닙니다. 첫째 예시의 $H = \{i, \tau\}$, $\tau = (1\ 2)(3\ 4)$는 $V$의 정규부분군이지만 $A_4$의 정규부분군이 아닙니다.
 
 $\sigma = (1\ 2\ 3)$이라 하면 교대군의 (5)에 의해 $\sigma \in A_4$이고, [[cycle-permutation|순환치환]]의 정의에 의해 $\sigma(1) = 2$, $\sigma(2) = 3$, $\sigma(3) = 1$, $\sigma(4) = 4$입니다. [[group-action-examples|군의 작용의 예]]의 (4)의 (iii)에 의해 $c_\sigma(x) = \sigma x \sigma^{-1}$는 [[symmetric-group|대칭군]] $S_4$에서 $S_4$로의 동형사상이므로
-$$\sigma\tau\sigma^{-1} = c_\sigma((1\ 2))\, c_\sigma((3\ 4)) = (\sigma(1)\ \sigma(2))(\sigma(3)\ \sigma(4)) = (2\ 3)(1\ 4)$$
+$$\begin{aligned} \sigma\tau\sigma^{-1} &= c_\sigma((1\ 2))\, c_\sigma((3\ 4)) \\ &= (\sigma(1)\ \sigma(2))(\sigma(3)\ \sigma(4)) \\ &= (2\ 3)(1\ 4) \end{aligned}$$
 입니다. 가운데 등호는 [[conjugate-of-a-cycle|순환치환의 켤레]]의 (1)입니다. [[disjoint-cycles-commute|서로소인 순환치환은 교환된다]]의 (1)에 의해 $(2\ 3)(1\ 4) = (1\ 4)(2\ 3)$이고, 이것은 교대군의 (5)의 $D$의 원소입니다. 그 항목에서 열두 치환은 서로 다르므로 $(1\ 4)(2\ 3)$은 $i$와도 $\tau$와도 다르고, $\sigma\tau\sigma^{-1} \notin H$입니다. 따라서 정규부분군의 정의에 의해 $H$는 $A_4$의 정규부분군이 아닙니다.
 :::
 

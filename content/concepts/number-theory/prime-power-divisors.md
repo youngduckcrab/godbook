@@ -1,7 +1,7 @@
 ---
 title: 소수의 거듭제곱과 그 약수
 title_en: Powers of a Prime and Their Divisors
-aliases: [소수의 거듭제곱, 소수 거듭제곱의 약수, 정수의 0제곱, 정수의 지수법칙, prime power, divisors of a prime power]
+aliases: [소수의 거듭제곱, 소수 거듭제곱의 약수, 정수의 0제곱, prime power, divisors of a prime power]
 kind: theorem
 field: number-theory
 msc: ["11A05", "11A41"]
@@ -89,13 +89,26 @@ Let $p$ be a prime. For an integer $a$ and a natural number $k$, the **power** $
 **(1)** (i) [[finite-product|유한 곱]]의 정의에서 길이 $1$인 열의 곱은 그 항이므로 $a^1 = a$이다. $k \ge 1$이면 모든 자리가 $a$인 길이 $k + 1$인 열의 곱은 유한 곱의 정의에 의해 (처음 $k$개의 곱)$\cdot a$이고, 처음 $k$개는 모든 자리가 $a$인 길이 $k$인 열이므로 그 곱은 $a^k$이다. 따라서 $a^{k+1} = a^k \cdot a$이다. $k = 0$이면 $a^{0+1} = a = 1 \cdot a = a^0 \cdot a$이다.
 
 (ii) $j$를 고정하고 $k$에 대한 귀납([[mathematical-induction|수학적 귀납법]]의 시작점이 $0$인 꼴)으로 보인다. $k = 0$이면 $a^{j+0} = a^j = a^j \cdot 1 = a^j \cdot a^0$이다. $a^{j+k} = a^j \cdot a^k$라 하면 (i)에 의해
-$$a^{j+(k+1)} = a^{(j+k)+1} = a^{j+k} \cdot a = (a^j \cdot a^k) \cdot a = a^j \cdot (a^k \cdot a) = a^j \cdot a^{k+1}$$
+$$
+\begin{aligned}
+&a^{j+(k+1)} \\
+&\quad = a^{(j+k)+1} = a^{j+k} \cdot a \\
+&\quad = (a^j \cdot a^k) \cdot a \\
+&\quad = a^j \cdot (a^k \cdot a) = a^j \cdot a^{k+1}
+\end{aligned}
+$$
 이다.
 
 (iv) $k = 0$이면 $1^0 = 1$이다. $1^k = 1$이면 (i)에 의해 $1^{k+1} = 1^k \cdot 1 = 1$이다. 따라서 귀납법에 의해 모든 $k$에서 $1^k = 1$이다. $a$가 자연수이고 $k \ge 1$이면 $a^k$는 양의 정수들의 곱이므로 유한 곱의 (P5)에 의해 양의 정수, 곧 자연수이다. $k = 0$이면 $a^0 = 1$은 자연수이다.
 
 (iii) $j$를 고정하고 $k$에 대한 귀납으로 보인다. $k = 0$이면 $(a^j)^0 = 1 = a^0 = a^{j \cdot 0}$이다. $(a^j)^k = a^{jk}$라 하면 (i)과 (ii)에 의해
-$$(a^j)^{k+1} = (a^j)^k \cdot a^j = a^{jk} \cdot a^j = a^{jk + j} = a^{j(k+1)}$$
+$$
+\begin{aligned}
+&(a^j)^{k+1} \\
+&\quad = (a^j)^k \cdot a^j = a^{jk} \cdot a^j \\
+&\quad = a^{jk + j} = a^{j(k+1)}
+\end{aligned}
+$$
 이다.
 
 **(2)** $p$는 소수이므로 자연수이고 $p \ne 1$이다. (Z5)에 의해 $p < 1$, $p = 1$, $p > 1$ 가운데 하나인데, 자연수는 $1$ 이상이므로((Z1)) $p < 1$이 아니고((L1)), $p \ne 1$이므로 $p > 1$이며, (Z1)에 의해 $p \ge 2$이다.

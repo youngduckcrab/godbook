@@ -106,7 +106,12 @@ $\mathbb{Z} \subseteq \mathbb{R}$: [[real-number-arithmetic|실수의 계산 법
 
 :::example[행렬 안의 스칼라 행렬]
 $n$이 자연수이고 $S = \{cI_n : c \in \mathbb{R}\}$이라 합시다. [[ring-examples|환의 예]]의 (5)의 환 $M_n(\mathbb{R})$에서 $S$는 부분환입니다. $c = 0$이면 $0I_n$이 있으므로 $S \ne \emptyset$입니다. 실수 $c$, $d$에 대하여 [[matrix|행렬]]의 (1)의 스칼라배와 덧셈, $-A$의 정의에 의해 $cI_n - dI_n$의 $(j, k)$ 성분은 $j = k$일 때 $c \cdot 1 - d \cdot 1 = c - d$, $j \ne k$일 때 $c \cdot 0 - d \cdot 0 = 0$이고([[real-number-arithmetic|실수의 계산 법칙]]의 (K4), (K9)), 이것은 $(c - d)I_n$의 $(j, k)$ 성분과 같으므로 행렬의 (2)에 의해 $cI_n - dI_n = (c - d)I_n \in S$입니다. 곱은 [[matrix-product-properties|행렬 곱의 성질]]의 (3)과 (4), [[vector-space|벡터공간]]의 (V6)에 의해
-$$(cI_n)(dI_n) = c(I_n(dI_n)) = c(dI_n) = (cd)I_n \in S$$
+$$
+\begin{aligned}
+(cI_n)(dI_n) &= c(I_n(dI_n)) \\
+&= c(dI_n) = (cd)I_n \in S
+\end{aligned}
+$$
 입니다. (2)에 의해 $S$는 부분환입니다.
 
 같은 계산과 실수의 곱셈의 교환법칙 (K1)에 의해 $(cI_n)(dI_n) = (cd)I_n = (dc)I_n = (dI_n)(cI_n)$이므로 $S$는 가환환입니다. $n \ge 2$이면 $M_n(\mathbb{R})$은 가환환이 아니지만(환의 예의 (5)) 그 부분환 $S$는 가환환입니다. 부분환 하나가 가환환이어도 큰 환은 가환환이 아닐 수 있습니다. 또 (V5)에 의해 $1I_n = I_n \in S$이므로 (5)의 (i)에 의해 $S$는 단위원 $I_n$을 갖는 환입니다.

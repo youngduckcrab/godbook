@@ -20,7 +20,12 @@ added: 2026-11-16
 
 :::statement
 $n$이 자연수일 때
-$$P_n = \{a \in \mathbb{Z} : 1 \le a \le n \text{이고 } \gcd(a, n) = 1\}$$
+$$
+\begin{aligned}
+P_n = \{&a \in \mathbb{Z} : \\
+&1 \le a \le n \text{이고 } \gcd(a, n) = 1\}
+\end{aligned}
+$$
 로 정한다. $n \ne 0$이므로 모든 정수 $a$에 대하여 $a$와 $n$은 둘 다 $0$은 아니고, $\gcd(a, n)$은 [[greatest-common-divisor|최대공약수]]이다. 곧 정수 $a$가 $P_n$의 원소인 것은 정확히 $1 \le a \le n$이고 $a$와 $n$이 [[greatest-common-divisor|서로소]]일 때이다. "원소를 $m$개 갖는다"와 원소의 개수 $|P_n|$은 [[finite-set|유한집합]]과 [[number-of-elements-is-unique|원소의 개수의 유일성]]의 뜻이다.
 
 1. $P_n \subseteq \{1, \dots, n\}$이고 $P_n$은 유한집합이며 $0 \le |P_n| \le n$이다. 이 정수 $|P_n|$을 $\varphi(n)$으로 쓰고, 자연수 $n$에 정수 $\varphi(n)$을 하나씩 정하는 이 규칙을 **오일러 피 함수**(Euler's phi function)라 한다. 곧 $\varphi(n) = |P_n|$이고, $P_n$이 원소를 $\varphi(n)$개 갖는다.
@@ -33,7 +38,12 @@ $$P_n = \{a \in \mathbb{Z} : 1 \le a \le n \text{이고 } \gcd(a, n) = 1\}$$
 
 :::english
 For a natural number $n$, let
-$$P_n = \{a \in \mathbb{Z} : 1 \le a \le n \text{ and } \gcd(a, n) = 1\}.$$
+$$
+\begin{aligned}
+P_n = \{&a \in \mathbb{Z} : \\
+&1 \le a \le n \text{ and } \gcd(a, n) = 1\}.
+\end{aligned}
+$$
 Since $n \ne 0$, for every integer $a$ the integers $a$ and $n$ are not both $0$, and $\gcd(a, n)$ is the greatest common divisor. That is, an integer $a$ belongs to $P_n$ exactly when $1 \le a \le n$ and $a$ and $n$ are relatively prime. The phrase "has $m$ elements" and the number of elements $|P_n|$ have the meanings fixed for finite sets.
 
 1. $P_n \subseteq \{1, \dots, n\}$, the set $P_n$ is finite, and $0 \le |P_n| \le n$. We write this integer $|P_n|$ as $\varphi(n)$, and the rule that assigns the integer $\varphi(n)$ to each natural number $n$ is called **Euler's phi function**. That is, $\varphi(n) = |P_n|$, and $P_n$ has $\varphi(n)$ elements.

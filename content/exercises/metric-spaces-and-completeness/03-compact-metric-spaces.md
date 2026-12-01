@@ -68,20 +68,15 @@ $(X, d)$가 콤팩트 거리공간이고 $S \subseteq X$이며, 실수 $c > 0$�
 :::solution
 유한집합과 "원소를 $n$개 갖는다"는 [[finite-set|유한집합]]의 것이고, 완전유계는 [[totally-bounded|완전유계]]의 것이며, 집합족과 식으로 정한 집합족의 합집합은 [[family-of-sets|집합족]]의 것이다. 열린 공은 [[open-ball|열린 공]]의 것이다. 아래에서 "순서 성질"은 [[order-properties-of-reals|실수의 순서의 성질]]의 번호이다.
 
-**1.** $r = c/2$로 두면 순서 성질 (8)에 의해 $0 < r$이고 $r + r = c$이다. $X$의 부분집합 $G$에 대하여
+**1.** $r = c/2$로 두면 순서 성질 (8)에 의해 $0 < r$이고 $r + r = c$이다.
+
+*공 하나에는 $S$의 점이 많아야 하나.* $x \in X$이고 $s$, $t \in S \cap B(x, r)$이면, [[metric-space|거리공간]]의 조건 (iii), (iv)와 순서 성질 (2)의 (iv)에 의해 $d(s, t) \le d(s, x) + d(x, t) < r + r = c$이다. $s \ne t$이면 $d(s, t) \ge c$와 어긋나므로(순서 성질 (1)의 (i)) $s = t$이다.
+
+*결론.* $(X, d)$가 콤팩트이므로 $X$는 $X$의 콤팩트 부분집합이고([[compact-space|열린 덮개와 콤팩트 공간]]의 콤팩트 집합 단락), 완전유계 항목의 (4)에 의해 $X$는 완전유계이다. 완전유계의 정의를 $\varepsilon = r$에 쓰면 $X \subseteq \bigcup \{B(x, r) : x \in F\}$인 $X$의 유한 부분집합 $F$가 있다. $G = \{x \in F : S \cap B(x, r) \ne \emptyset\}$으로 두고
 $$
-S_G = S \cap \bigcup \{B(x, r) : x \in G\}
+\psi = \{(x, s) \in G \times X : s \in S \cap B(x, r)\}
 $$
-로 둔다. 집합족 항목의 (9)에 의해 점 $y$가 $S_G$에 드는 것은 정확히 $y \in S$이고 $y \in B(x, r)$인 $x \in G$가 있을 때이다.
-
-*공 하나에는 $S$의 점이 많아야 하나.* $x \in X$이고 $s$, $t \in S \cap B(x, r)$이면, [[metric-space|거리공간]]의 조건 (iii), (iv)와 순서 성질 (2)의 (iv)에 의해 $d(s, t) \le d(s, x) + d(x, t) < r + r = c$이다. $s \ne t$이면 $d(s, t) \ge c$와 어긋나므로(순서 성질 (1)의 (i)) $s = t$이다. 따라서 $S \cap B(x, r)$는 공집합이거나, 원소 $s$를 가질 때 $\{s\}$이다. 공집합은 유한집합 항목의 (F2)에 의해 원소를 $0$개 갖고, $\{s\} = \emptyset \cup \{s\}$는 [[adding-or-removing-an-element|원소 하나를 더하거나 빼기]]의 (a)에 의해 원소를 $1$개 갖는다. 어느 경우든 $S \cap B(x, r)$는 유한집합이다.
-
-*귀납.* $0$ 이상인 정수 $m$에 대한 명제 $P_m$을 "원소를 $m$개 갖는 $X$의 모든 부분집합 $G$에서 $S_G$는 유한집합이다"로 두고, 시작점이 $0$인 [[mathematical-induction|수학적 귀납법]]으로 보인다.
-
-- $m = 0$이면 (F2)에 의해 $G = \emptyset$이고, 식으로 정한 집합족 $\{B(x, r) : x \in \emptyset\}$은 원소가 없으므로 그 합집합은 공집합이다(집합족 항목의 빈 집합족 단락). 따라서 $S_G = \emptyset$이고 유한집합이다.
-- $P_m$이 참이고 $G$가 원소를 $m + 1$개 갖는다고 하자. 전단사 $\{1, \dots, m+1\} \to G$의 $m + 1$에서의 값이 $G$의 원소이므로 $G$의 원소 $a$가 있다. 원소 하나를 더하거나 빼기 항목의 (b)에 의해 $G' = G - \{a\}$는 원소를 $m$개 갖고, $P_m$에 의해 $S_{G'}$은 유한집합이다. 집합족 항목의 (9)에 의해, $y \in S_G$인 것은 정확히 $y \in S$이고 "$y \in B(x, r)$인 $x \in G'$이 있거나 $y \in B(a, r)$"일 때이므로 $S_G = S_{G'} \cup (S \cap B(a, r))$이다. 두 집합이 유한집합이므로 [[disjoint-union-count|합집합과 차집합의 원소의 개수]]의 (3)에 의해 $S_G$는 유한집합이다. 곧 $P_{m+1}$이 참이다.
-
-*결론.* $(X, d)$가 콤팩트이므로 $X$는 $X$의 콤팩트 부분집합이고([[compact-space|열린 덮개와 콤팩트 공간]]의 콤팩트 집합 단락), 완전유계 항목의 (4)에 의해 $X$는 완전유계이다. 완전유계의 정의를 $\varepsilon = r$에 쓰면 $X \subseteq \bigcup \{B(x, r) : x \in F\}$인 $X$의 유한 부분집합 $F$가 있다. $F$는 어떤 $0$ 이상의 정수 $n$에 대하여 원소를 $n$개 가지므로 $P_n$에 의해 $S_F$는 유한집합이고, $S \subseteq X$이므로 $S_F = S$이다. 따라서 $S$는 유한집합이다.
+로 둔다. $x \in G$이면 $S \cap B(x, r)$의 원소 $s$가 있어 $(x, s) \in \psi$이고, $(x, s)$, $(x, t) \in \psi$이면 $s$, $t \in S \cap B(x, r)$이므로 위에 의해 $s = t$이다. 따라서 $\psi$는 $G$에서 $X$로의 [[function|함수]]이다. $\psi(G) = S$이다. [[image-and-preimage|상]]의 1에 의해 $\psi(G)$의 원소는 어떤 $x \in G$의 값 $\psi(x)$이고 $(x, \psi(x)) \in \psi$이므로 $\psi(x) \in S$이다. 거꾸로 $s \in S$이면 $s \in X$이므로 집합족 항목의 (9)에 의해 $s \in B(x, r)$인 $x \in F$가 있고, $s \in S \cap B(x, r)$이므로 $x \in G$이며 $(x, s) \in \psi$, 곧 $\psi(x) = s$이다. $F$는 유한집합이고 $G \subseteq F$이므로 [[subset-of-finite-set|유한집합의 부분집합]]의 1에 의해 $G$는 유한집합이다. [[image-of-finite-set|유한집합의 상]]의 1을 $\psi : G \to X$와 $G$ 자신에 쓰면 $S = \psi(G)$는 유한집합이다.
 
 **2.** 서로 다른 자연수 $m$, $n$에서 [[well-ordering-principle|정렬 원리]]의 (Z5)에 의해 $m < n$이거나 $n < m$이다. $m < n$이면 [[prime-number|소수]]의 진술의 (Z1)에 의해 $m + 1 \le n$이고, 순서 성질 (10)과 (2)의 (i)에 의해 $1 \le n - m$이므로 [[absolute-value|절댓값]]의 (1), (3)에 의해 $|m - n| = n - m \ge 1$이다. $n < m$이어도 같은 방법으로 $|m - n| \ge 1$이다. 곧 $c = 1$로 1의 가정이 성립한다. 그러나 [[natural-numbers-are-infinite|자연수의 집합에 관한 정리]]의 (1)에 의해 $\mathbb{N}$은 무한집합이다. 1의 대우에 의해 보통 거리의 $\mathbb{R}$은 콤팩트가 아니고, 1에서 콤팩트라는 가정을 뺄 수 없다.
 :::

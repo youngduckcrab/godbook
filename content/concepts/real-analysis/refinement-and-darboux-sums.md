@@ -25,33 +25,45 @@ $[a, b]$의 분할, 그 점, 작은 구간, 길이 $\Delta x_i$는 [[partition-o
 1. (점 하나 더하기) $P$를 점이 $x_0, \dots, x_n$인 $[a, b]$의 분할, $y$를 $[a, b] - P$의 원소라 하고, $x_{k-1} < y < x_k$인 정수 $k$($1 \le k \le n$, [[refinement-of-a-partition]]의 (3)의 (i))를 생각하자.
    $$
    \begin{gathered}
-   m' = \inf f([x_{k-1}, y]), \quad m'' = \inf f([y, x_k]), \\
-   M' = \sup f([x_{k-1}, y]), \quad M'' = \sup f([y, x_k])
+   m' = \inf f([x_{k-1}, y]), \\
+   m'' = \inf f([y, x_k]), \\
+   M' = \sup f([x_{k-1}, y]), \\
+   M'' = \sup f([y, x_k])
    \end{gathered}
    $$
    로 두면 $m_k \le m'$, $m_k \le m''$, $M' \le M_k$, $M'' \le M_k$이고
    $$
    \begin{aligned}
-   L(P \cup \{y\}, f) - L(P, f) &= (m' - m_k)(y - x_{k-1}) \\
-   &\quad + (m'' - m_k)(x_k - y), \\
-   U(P, f) - U(P \cup \{y\}, f) &= (M_k - M')(y - x_{k-1}) \\
-   &\quad + (M_k - M'')(x_k - y)
+   &L(P \cup \{y\}, f) - L(P, f) \\
+   &\quad = (m' - m_k)(y - x_{k-1}) \\
+   &\qquad + (m'' - m_k)(x_k - y), \\
+   &U(P, f) - U(P \cup \{y\}, f) \\
+   &\quad = (M_k - M')(y - x_{k-1}) \\
+   &\qquad + (M_k - M'')(x_k - y)
    \end{aligned}
    $$
    이다. 따라서 $L(P, f) \le L(P \cup \{y\}, f)$이고 $U(P \cup \{y\}, f) \le U(P, f)$이다.
 2. (세분) $Q$가 $[a, b]$의 분할 $P$의 세분이면
    $$
-   L(P, f) \le L(Q, f) \le U(Q, f) \le U(P, f)
+   \begin{aligned}
+   L(P, f) &\le L(Q, f) \\
+   &\le U(Q, f) \\
+   &\le U(P, f)
+   \end{aligned}
    $$
    이다.
 3. (두 분할) $P_1$, $P_2$가 $[a, b]$의 분할이면 $L(P_1, f) \le U(P_2, f)$이다.
 4. (상합과 하합의 차) $Q$가 $P$의 세분이면 $U(Q, f) - L(Q, f) \le U(P, f) - L(P, f)$이다.
 5. (한 점에서 나누기) $a < b < c$인 실수 $c$와 유계인 $g : [a, c] \to \mathbb{R}$, $g_1 = g|_{[a, b]}$, $g_2 = g|_{[b, c]}$를 생각하자. $[a, c]$의 분할 $P$에 대하여 $P' = P \cup \{b\}$로 두면($b \in P$이면 $P' = P$이다) $P'$은 $P$의 세분이고 $b$를 원소로 가지며
    $$
-   \begin{gathered}
-   L(P, g) \le L(P' \cap [a, b], g_1) + L(P' \cap [b, c], g_2), \\
-   U(P' \cap [a, b], g_1) + U(P' \cap [b, c], g_2) \le U(P, g)
-   \end{gathered}
+   \begin{aligned}
+   &L(P, g) \\
+   &\quad \le L(P' \cap [a, b], g_1) \\
+   &\qquad + L(P' \cap [b, c], g_2), \\
+   &U(P' \cap [a, b], g_1) \\
+   &\qquad + U(P' \cap [b, c], g_2) \\
+   &\quad \le U(P, g)
+   \end{aligned}
    $$
    이다. 여기서 $P' \cap [a, b]$와 $P' \cap [b, c]$는 각각 $[a, b]$와 $[b, c]$의 분할이다.
 :::
@@ -62,32 +74,44 @@ Partitions of $[a, b]$, their points, subintervals, and lengths $\Delta x_i$ are
 1. (Adding one point) Let $P$ be a partition of $[a, b]$ with points $x_0, \dots, x_n$, let $y$ be an element of $[a, b] - P$, and consider the integer $k$ ($1 \le k \le n$, item (3)(i) of the entry on refinements) with $x_{k-1} < y < x_k$. Putting
    $$
    \begin{gathered}
-   m' = \inf f([x_{k-1}, y]), \quad m'' = \inf f([y, x_k]), \\
-   M' = \sup f([x_{k-1}, y]), \quad M'' = \sup f([y, x_k]),
+   m' = \inf f([x_{k-1}, y]), \\
+   m'' = \inf f([y, x_k]), \\
+   M' = \sup f([x_{k-1}, y]), \\
+   M'' = \sup f([y, x_k]),
    \end{gathered}
    $$
    we have $m_k \le m'$, $m_k \le m''$, $M' \le M_k$, $M'' \le M_k$, and
    $$
    \begin{aligned}
-   L(P \cup \{y\}, f) - L(P, f) &= (m' - m_k)(y - x_{k-1}) \\
-   &\quad + (m'' - m_k)(x_k - y), \\
-   U(P, f) - U(P \cup \{y\}, f) &= (M_k - M')(y - x_{k-1}) \\
-   &\quad + (M_k - M'')(x_k - y) .
+   &L(P \cup \{y\}, f) - L(P, f) \\
+   &\quad = (m' - m_k)(y - x_{k-1}) \\
+   &\qquad + (m'' - m_k)(x_k - y), \\
+   &U(P, f) - U(P \cup \{y\}, f) \\
+   &\quad = (M_k - M')(y - x_{k-1}) \\
+   &\qquad + (M_k - M'')(x_k - y) .
    \end{aligned}
    $$
    Hence $L(P, f) \le L(P \cup \{y\}, f)$ and $U(P \cup \{y\}, f) \le U(P, f)$.
 2. (Refinement) If $Q$ is a refinement of a partition $P$ of $[a, b]$, then
    $$
-   L(P, f) \le L(Q, f) \le U(Q, f) \le U(P, f) .
+   \begin{aligned}
+   L(P, f) &\le L(Q, f) \\
+   &\le U(Q, f) \\
+   &\le U(P, f) .
+   \end{aligned}
    $$
 3. (Two partitions) If $P_1$ and $P_2$ are partitions of $[a, b]$, then $L(P_1, f) \le U(P_2, f)$.
 4. (Difference of upper and lower sums) If $Q$ is a refinement of $P$, then $U(Q, f) - L(Q, f) \le U(P, f) - L(P, f)$.
 5. (Splitting at a point) Consider a real number $c$ with $a < b < c$, a bounded $g : [a, c] \to \mathbb{R}$, $g_1 = g|_{[a, b]}$, and $g_2 = g|_{[b, c]}$. For a partition $P$ of $[a, c]$, put $P' = P \cup \{b\}$ (if $b \in P$ then $P' = P$). Then $P'$ is a refinement of $P$ containing $b$, and
    $$
-   \begin{gathered}
-   L(P, g) \le L(P' \cap [a, b], g_1) + L(P' \cap [b, c], g_2), \\
-   U(P' \cap [a, b], g_1) + U(P' \cap [b, c], g_2) \le U(P, g) .
-   \end{gathered}
+   \begin{aligned}
+   &L(P, g) \\
+   &\quad \le L(P' \cap [a, b], g_1) \\
+   &\qquad + L(P' \cap [b, c], g_2), \\
+   &U(P' \cap [a, b], g_1) \\
+   &\qquad + U(P' \cap [b, c], g_2) \\
+   &\quad \le U(P, g) .
+   \end{aligned}
    $$
    Here $P' \cap [a, b]$ and $P' \cap [b, c]$ are partitions of $[a, b]$ and $[b, c]$, respectively.
 :::
@@ -120,15 +144,17 @@ Partitions of $[a, b]$, their points, subintervals, and lengths $\Delta x_i$ are
 $P$의 하합의 $i$번째 항을 $p_i = m_i \Delta x_i$($1 \le i \le n$), $Q$의 하합의 $i$번째 항을 $q_i = \inf f([z_{i-1}, z_i]) \cdot \Delta z_i$($1 \le i \le n + 1$)라 하자. 항은 작은 구간만으로 정해지므로 $1 \le i \le k - 1$에서 $q_i = p_i$이고, $k + 1 \le i \le n$에서 $q_{i+1} = p_i$이며, $q_k = m'(y - x_{k-1})$, $q_{k+1} = m''(x_k - y)$이다. [[splitting-and-shifting-finite-sums]]의 (4)에 의해
 $$
 \begin{aligned}
-L(Q, f) - L(P, f) &= \sum_{i=1}^{n+1} q_i - \sum_{i=1}^{n} p_i \\
-&= (q_k + q_{k+1}) - p_k
+&L(Q, f) - L(P, f) \\
+&\quad = \sum_{i=1}^{n+1} q_i - \sum_{i=1}^{n} p_i \\
+&\quad = (q_k + q_{k+1}) - p_k
 \end{aligned}
 $$
 이다. 세분 (3)의 (iii)에 의해 $\Delta x_k = (y - x_{k-1}) + (x_k - y)$이므로 $p_k = m_k(y - x_{k-1}) + m_k(x_k - y)$이고, 분배법칙으로
 $$
 \begin{aligned}
-(q_k + q_{k+1}) - p_k &= (m' - m_k)(y - x_{k-1}) \\
-&\quad + (m'' - m_k)(x_k - y)
+&(q_k + q_{k+1}) - p_k \\
+&\quad = (m' - m_k)(y - x_{k-1}) \\
+&\qquad + (m'' - m_k)(x_k - y)
 \end{aligned}
 $$
 이다. 세분 (3)의 (iii)에 의해 $[x_{k-1}, y]$와 $[y, x_k]$는 $[x_{k-1}, x_k]$의 부분집합이고, $x_{k-1} < y < x_k$이므로 다르부 (4)를 쓸 수 있어 $m_k \le m'$, $m_k \le m''$, $M' \le M_k$, $M'' \le M_k$이다. $y - x_{k-1} > 0$, $x_k - y > 0$이므로([[order-properties-of-reals]]의 (3)의 (i)) 그 (4)의 (iv)에 의해 두 곱은 $0$ 이상이고, 그 (2)의 (iii)에 의해 차는 $0$ 이상이다. 곧 $L(P, f) \le L(Q, f)$이다.
@@ -155,10 +181,12 @@ $$
 :::example[한 점을 더할 때의 차]
 $[-1, 2]$ 위의 $f(x) = |x|$와 분할 $P = \{-1, 2\}$에서 $L(P, f) = 0 \cdot 3 = 0$, $U(P, f) = 2 \cdot 3 = 6$입니다. $y = 0$을 더하면 $k = 1$이고, $[-1, 0]$에서 $m' = 0$, $M' = 1$, $[0, 2]$에서 $m'' = 0$, $M'' = 2$입니다. $m_1 = 0$, $M_1 = 2$이므로 (1)의 식으로
 $$
-\begin{gathered}
-L(P \cup \{0\}, f) - L(P, f) = 0 \cdot 1 + 0 \cdot 2 = 0, \\
-U(P, f) - U(P \cup \{0\}, f) = (2 - 1) \cdot 1 + (2 - 2) \cdot 2 = 1
-\end{gathered}
+\begin{aligned}
+&L(P \cup \{0\}, f) - L(P, f) \\
+&\quad = 0 \cdot 1 + 0 \cdot 2 = 0, \\
+&U(P, f) - U(P \cup \{0\}, f) \\
+&\quad = (2 - 1) \cdot 1 + (2 - 2) \cdot 2 = 1
+\end{aligned}
 $$
 이고, 실제로 $U(\{-1, 0, 2\}, f) = 1 \cdot 1 + 2 \cdot 2 = 5$입니다. 하합은 그대로이고 상합만 $1$ 줄었습니다. 이처럼 (1)의 부등식은 등호일 수 있습니다.
 

@@ -108,7 +108,11 @@ $\sum_{i=1}^{n} (f(x_i) - f(x_{i-1}))h_n$에서 $h_n$을 합 밖으로 꺼내면
 
 **이 항목의 (3).** [[uniform-partition]]의 (1)에 의해 $P_n$의 점은 $x_i = a + i h_n$($0 \le i \le n$)이고 모든 작은 구간의 길이는 $h_n$이며, [[partition-of-an-interval]]의 (1)에 의해 $x_0 = a$, $x_n = b$이다. $f$가 단조증가라 하자. (2)와 [[linearity-and-order-of-finite-sums]]의 (1), (8)에 의해
 $$
-U(P_n, f) - L(P_n, f) = \sum_{i=1}^{n} \bigl(f(x_i) - f(x_{i-1})\bigr)h_n = h_n \sum_{i=1}^{n} \bigl(f(x_i) - f(x_{i-1})\bigr)
+\begin{aligned}
+&U(P_n, f) - L(P_n, f) \\
+&\quad = \sum_{i=1}^{n} \bigl(f(x_i) - f(x_{i-1})\bigr)h_n \\
+&\quad = h_n \sum_{i=1}^{n} \bigl(f(x_i) - f(x_{i-1})\bigr)
+\end{aligned}
 $$
 이다((K1)). $c_i = f(x_i)$($0 \le i \le n$)로 두면 [[telescoping-sum]]의 (1)에 의해 오른쪽의 합은 $c_n - c_0 = f(b) - f(a)$이다. (1)에 의해 $f(a) \le f(b)$이므로 [[absolute-value]]의 (1)과 (3)의 (i)에 의해 $|f(b) - f(a)| = f(b) - f(a)$이다. $f$가 단조감소이면 같은 계산과 [[telescoping-sum]]의 (2)에 의해 차는 $h_n(f(a) - f(b))$이고, $f(b) \le f(a)$이므로 [[absolute-value]]의 (1), (3)에 의해 $|f(b) - f(a)| = |f(a) - f(b)| = f(a) - f(b)$이다. 마지막 식은 $h_n = (b - a)/n$과 (K1), (K2)에서 나온다.
 

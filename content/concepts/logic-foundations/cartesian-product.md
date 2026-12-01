@@ -44,7 +44,12 @@ Hence, for any objects $x$ and $y$, we have $(x, y) \in A \times B$ exactly when
 
 :::example
 $A = \{1, 2, 3\}$, $B = \{p, q\}$이면
-$$A \times B = \{(1, p), (1, q), (2, p), (2, q), (3, p), (3, q)\}$$
+$$
+\begin{aligned}
+A \times B = \{&(1, p), (1, q), (2, p), \\
+&(2, q), (3, p), (3, q)\}
+\end{aligned}
+$$
 입니다. 첫째 성분은 $A$의 원소 $3$개 중에서, 둘째 성분은 $B$의 원소 $2$개 중에서 고르므로 순서쌍이 $3 \cdot 2 = 6$개 생깁니다.
 :::
 

@@ -76,7 +76,10 @@ $0 < L$이면 순서 성질 (8)을 $0 < L$에 쓰면 $0 < 2^{-1}L < L$이므로(
 
 **4의 증명.** 양의 실수 $\varepsilon$을 잡는다. 수렴의 정의에 의해 "$|f(x) - L| < \varepsilon$"과 "$|h(x) - L| < \varepsilon$"이 각각 $c$ 가까이에서 성립하고, 가정에 의해 "$f(x) \le g(x) \le h(x)$"도 $c$ 가까이에서 성립한다. 극한 (2)의 (i)을 두 번 쓰면 셋이 함께 $c$ 가까이에서 성립한다. 그런 $x$에서 절댓값 (8)에 의해 $L - \varepsilon < f(x)$이고 $h(x) < L + \varepsilon$이므로, 순서 성질 (1)의 (v)에 의해
 $$
-L - \varepsilon < f(x) \le g(x) \le h(x) < L + \varepsilon
+\begin{aligned}
+L - \varepsilon &< f(x) \le g(x) \le h(x) \\
+&< L + \varepsilon
+\end{aligned}
 $$
 에서 $L - \varepsilon < g(x) < L + \varepsilon$이고, 절댓값 (8)에 의해 $|g(x) - L| < \varepsilon$이다. 따라서 모든 양의 실수 $\varepsilon$에 대하여 "$|g(x) - L| < \varepsilon$"이 $c$ 가까이에서 성립하고, 이것이 $g$가 $c$에서 $L$로 수렴한다는 정의이다. $\blacksquare$
 :::

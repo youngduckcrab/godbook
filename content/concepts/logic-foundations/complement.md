@@ -21,7 +21,12 @@ added: 2026-11-16
 :::statement
 다루는 대상 전체를 담은 집합 $U$를 하나 정해 두고 이를 **전체집합**(universal set)이라 하자. [[set]] $A$가 $U$의 [[subset]]일 때($A \subseteq U$), $A$의 **여집합**(complement)은 [[set-operations|차집합]]
 
-$$A^c = U - A = \{x : x \in U \text{ 그리고 } x \notin A\}$$
+$$
+\begin{aligned}
+A^c &= U - A \\
+&= \{x : x \in U \text{ 그리고 } x \notin A\}
+\end{aligned}
+$$
 
 이다.
 :::
@@ -29,7 +34,12 @@ $$A^c = U - A = \{x : x \in U \text{ 그리고 } x \notin A\}$$
 :::english
 Fix a set $U$ containing all the objects under consideration, and call it the **universal set**. If a set $A$ is a subset of $U$ ($A \subseteq U$), the **complement** of $A$ is the set difference
 
-$$A^c = U - A = \{x : x \in U \text{ and } x \notin A\}.$$
+$$
+\begin{aligned}
+A^c &= U - A \\
+&= \{x : x \in U \text{ and } x \notin A\}.
+\end{aligned}
+$$
 :::
 
 ## 직관

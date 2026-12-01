@@ -34,7 +34,7 @@ $m$이 자연수라 하자. 아래에서 행렬의 성분을 정할 때마다, $
    $$(P_{j,k}A)_{p,q} = a_{\tau(p),q}$$
    이다. $(D_k(c)A)_{k,q} = c\, a_{k,q}$이고 $p \ne k$이면 $(D_k(c)A)_{p,q} = a_{p,q}$이다. $(R_{k,j}(c)A)_{k,q} = a_{k,q} + c\, a_{j,q}$이고 $p \ne k$이면 $(R_{k,j}(c)A)_{p,q} = a_{p,q}$이다. 곧 $P_{j,k}A$는 $A$의 $j$번째 행과 $k$번째 행을 맞바꾼 행렬, $D_k(c)A$는 $A$의 $k$번째 행에 $c$를 곱한 행렬, $R_{k,j}(c)A$는 $A$의 $k$번째 행에 $j$번째 행의 $c$배를 더한 행렬이고, 그 밖의 행은 $A$의 것과 같다.
 3. (역행렬) 상수배 꼴의 $c$는 $0$이 아니므로 $c^{-1}$이 있고 $c^{-1} \ne 0$이다. 또
-   $$P_{j,k}P_{j,k} = I_m, \qquad D_k(c)D_k(c^{-1}) = D_k(c^{-1})D_k(c) = I_m, \qquad R_{k,j}(c)R_{k,j}(-c) = R_{k,j}(-c)R_{k,j}(c) = I_m$$
+   $$\begin{aligned} &P_{j,k}P_{j,k} = I_m, \\ &D_k(c)D_k(c^{-1}) = D_k(c^{-1})D_k(c) \\ &\quad = I_m, \\ &R_{k,j}(c)R_{k,j}(-c) \\ &\quad = R_{k,j}(-c)R_{k,j}(c) = I_m \end{aligned}$$
    이다. 따라서 모든 기본행렬은 [[invertible-matrix|가역]]이고, $P_{j,k}^{-1} = P_{j,k}$, $D_k(c)^{-1} = D_k(c^{-1})$, $R_{k,j}(c)^{-1} = R_{k,j}(-c)$이다. 특히 기본행렬의 역행렬은 같은 꼴의 기본행렬이다.
 4. ($m = 1$) $m = 1$이면 $j \ne k$인 $j$, $k \in \{1\}$이 없으므로 $P_{j,k}$와 $R_{k,j}(c)$는 없다. $1 \times 1$ 기본행렬은 $0$이 아닌 실수 $c$에 대한 $D_1(c) = \begin{pmatrix} c \end{pmatrix}$뿐이다.
 5. (표준기저 벡터에 곱하기) $q \in \{1, \dots, m\}$이고 $e_q \in \mathbb{R}^m$이 [[standard-basis|표준기저]]의 벡터이면 $P_{j,k}e_q = e_{\tau(q)}$이다. $D_k(c)e_k = c e_k$이고, $q \ne k$이면 $D_k(c)e_q = e_q$이다. $R_{k,j}(c)e_j = e_j + c e_k$이고, $q \ne j$이면 $R_{k,j}(c)e_q = e_q$이다.
@@ -56,7 +56,7 @@ The following hold. Here $x = (x_1, \dots, x_m) \in \mathbb{R}^m$, $n$ is a natu
    $$(P_{j,k}A)_{p,q} = a_{\tau(p),q}.$$
    Also $(D_k(c)A)_{k,q} = c\, a_{k,q}$, and $(D_k(c)A)_{p,q} = a_{p,q}$ if $p \ne k$. Also $(R_{k,j}(c)A)_{k,q} = a_{k,q} + c\, a_{j,q}$, and $(R_{k,j}(c)A)_{p,q} = a_{p,q}$ if $p \ne k$. That is, $P_{j,k}A$ is $A$ with its $j$-th and $k$-th rows exchanged, $D_k(c)A$ is $A$ with its $k$-th row multiplied by $c$, and $R_{k,j}(c)A$ is $A$ with $c$ times its $j$-th row added to its $k$-th row; the other rows are those of $A$.
 3. (Inverses) Since $c$ in the scaling form is nonzero, $c^{-1}$ exists and $c^{-1} \ne 0$. Moreover,
-   $$P_{j,k}P_{j,k} = I_m, \qquad D_k(c)D_k(c^{-1}) = D_k(c^{-1})D_k(c) = I_m, \qquad R_{k,j}(c)R_{k,j}(-c) = R_{k,j}(-c)R_{k,j}(c) = I_m.$$
+   $$\begin{aligned} P_{j,k}P_{j,k} &= I_m, \\ D_k(c)D_k(c^{-1}) &= D_k(c^{-1})D_k(c) \\ &= I_m, \\ R_{k,j}(c)R_{k,j}(-c) &= R_{k,j}(-c)R_{k,j}(c) \\ &= I_m. \end{aligned}$$
    Hence every elementary matrix is invertible, and $P_{j,k}^{-1} = P_{j,k}$, $D_k(c)^{-1} = D_k(c^{-1})$, $R_{k,j}(c)^{-1} = R_{k,j}(-c)$. In particular, the inverse of an elementary matrix is an elementary matrix of the same form.
 4. ($m = 1$) If $m = 1$, there are no $j$, $k \in \{1\}$ with $j \ne k$, so there is no $P_{j,k}$ and no $R_{k,j}(c)$. The $1 \times 1$ elementary matrices are exactly the matrices $D_1(c) = \begin{pmatrix} c \end{pmatrix}$ with $c$ a nonzero real number.
 5. (Multiplying standard basis vectors) If $q \in \{1, \dots, m\}$ and $e_q \in \mathbb{R}^m$ is a vector of the standard basis, then $P_{j,k}e_q = e_{\tau(q)}$. Also $D_k(c)e_k = c e_k$, and $D_k(c)e_q = e_q$ if $q \ne k$. Also $R_{k,j}(c)e_j = e_j + c e_k$, and $R_{k,j}(c)e_q = e_q$ if $q \ne j$.
@@ -80,7 +80,7 @@ The following hold. Here $x = (x_1, \dots, x_m) \in \mathbb{R}^m$, $n$ is a natu
 $D_k(c)$의 $p$번째 행에서는 $q \ne p$이면 성분이 $0$이다. (★)에 의해 $D_k(c)x$의 $p$번째 값은 $(p, p)$ 성분과 $x_p$의 곱이다. $p = k$이면 $(k, k)$ 성분이 $c$이므로 $c x_k$이고, $p \ne k$이면 $(p, p)$ 성분이 $1$이므로 (K1)과 (K4)에 의해 $1 \cdot x_p = x_p$이다.
 
 $R_{k,j}(c)$의 $p$번째 행에서 $p \ne k$이면, $q \ne p$인 $(p, q)$는 $p = q$가 아니고 첫 자리가 $k$가 아니므로 $(k, j)$도 아니어서 성분이 $0$이다. (★)에 의해 $p$번째 값은 $1 \cdot x_p = x_p$이다. $k$번째 행에는 $0$이 아닐 수 있는 성분이 둘이므로 합을 나눈다. (G)에 의해 실수의 열 $\alpha$, $\beta$를 $q = k$이면 $\alpha_q = 1$, 아니면 $\alpha_q = 0$으로, $q = j$이면 $\beta_q = c$, 아니면 $\beta_q = 0$으로 정한다. 모든 $q$에서 $(k, q)$ 성분은 $\alpha_q + \beta_q$이다. 실제로 $q = k$이면 $j \ne k$이므로 $\beta_k = 0$이고 성분은 $1 = 1 + 0$이다((K4)). $q = j$이면 $j \ne k$이므로 $(k, j)$는 $p = q$인 순서쌍이 아니어서 성분은 $c$이고, $\alpha_j = 0$이므로 $\alpha_j + \beta_j = 0 + c = c$이다((K1), (K4)). $q$가 $j$도 $k$도 아니면 성분은 $0$이고 $\alpha_q + \beta_q = 0 + 0 = 0$이다((K4)). 두 실수의 열은 항이 모두 같으므로 같은 열이고 합도 같다. 따라서 벡터의 유한 합의 (C1)에 의해
-$$R_{k,j}(c)x \text{의 } k\text{번째 값} = (\alpha_1 x_1 + \cdots + \alpha_m x_m) + (\beta_1 x_1 + \cdots + \beta_m x_m)$$
+$$\begin{aligned} &R_{k,j}(c)x \text{의 } k\text{번째 값} \\ &\quad = (\alpha_1 x_1 + \cdots + \alpha_m x_m) \\ &\qquad + (\beta_1 x_1 + \cdots + \beta_m x_m) \end{aligned}$$
 이고, (C4)를 두 합에 각각 쓰면 이것은 $1 \cdot x_k + c x_j = x_k + c x_j$이다((K1), (K4)).
 
 **(2)의 증명.** $G$가 셋 가운데 하나라 하자. [[matrix-product|행렬의 곱]]의 정의에 의해 $GA$의 $q$번째 열은 $G\mathbf{a}_q$이고, [[matrix|행렬]]의 열의 정의에 의해 $(GA)_{p,q}$는 이 열의 $p$번째 값이다. 또 $\mathbf{a}_q$의 $p$번째 값은 $a_{p,q}$이다. 따라서 이 항목의 (1)을 $x = \mathbf{a}_q$에 쓰면 된다. 예를 들어 $(P_{j,k}A)_{p,q}$는 $P_{j,k}\mathbf{a}_q$의 $p$번째 값이므로 이 항목의 (1)에 의해 $\mathbf{a}_q$의 $\tau(p)$번째 값 $a_{\tau(p),q}$이다. $(D_k(c)A)_{k,q}$는 $D_k(c)\mathbf{a}_q$의 $k$번째 값 $c\, a_{k,q}$이고, $p \ne k$이면 $(D_k(c)A)_{p,q}$는 $a_{p,q}$이다. $(R_{k,j}(c)A)_{k,q}$는 $R_{k,j}(c)\mathbf{a}_q$의 $k$번째 값 $a_{k,q} + c\, a_{j,q}$이고, $p \ne k$이면 $(R_{k,j}(c)A)_{p,q}$는 $a_{p,q}$이다. 행에 관한 마지막 문장은 이 등식들을 [[matrix|행렬]]의 행의 정의($p$번째 행의 $q$번째 값이 $(p, q)$ 성분)로 읽은 것이다.
@@ -92,9 +92,9 @@ $$R_{k,j}(c)x \text{의 } k\text{번째 값} = (\alpha_1 x_1 + \cdots + \alpha_m
 상수배: $c \ne 0$이므로 (K6)과 (K8)의 (iii)에 의해 $c c^{-1} = 1$인 $c^{-1}$이 있다. $c^{-1} = 0$이면 (K9)에 의해 $c c^{-1} = 0$이 되어 (K4)의 $0 \ne 1$에 어긋나므로 $c^{-1} \ne 0$이고, $D_k(c^{-1})$이 정해진다. (K1)에 의해 $c^{-1} c = 1$이기도 하다. $y = D_k(c^{-1})x$라 하면 이 항목의 (1)에 의해 $y_k = c^{-1} x_k$이고 $p \ne k$이면 $y_p = x_p$이다. 다시 이 항목의 (1)에 의해 $D_k(c)y$의 $k$번째 값은 $c(c^{-1} x_k) = (c c^{-1}) x_k = 1 \cdot x_k = x_k$이고((K2), (K1), (K4)), $p \ne k$이면 $p$번째 값은 $y_p = x_p$이다. (★★)에 의해 $D_k(c)D_k(c^{-1}) = I_m$이다. 순서를 바꾸어 $y = D_k(c)x$라 하면 $y_k = c x_k$이고 $p \ne k$이면 $y_p = x_p$이며, $D_k(c^{-1})y$의 $k$번째 값은 $c^{-1}(c x_k) = (c^{-1} c) x_k = 1 \cdot x_k = x_k$이고 $p \ne k$이면 $p$번째 값은 $x_p$이다. (★★)에 의해 $D_k(c^{-1})D_k(c) = I_m$이다.
 
 더하기: $y = R_{k,j}(-c)x$라 하면 이 항목의 (1)에 의해 $y_k = x_k + (-c)x_j$이고 $p \ne k$이면 $y_p = x_p$이다. 특히 $j \ne k$이므로 $y_j = x_j$이다. 이 항목의 (1)에 의해 $R_{k,j}(c)y$의 $k$번째 값은
-$$y_k + c y_j = (x_k + (-c)x_j) + c x_j = x_k + ((-c)x_j + c x_j) = x_k + ((-c) + c)x_j = x_k + 0 \cdot x_j = x_k$$
+$$\begin{aligned} &y_k + c y_j = (x_k + (-c)x_j) + c x_j \\ &\quad = x_k + ((-c)x_j + c x_j) \\ &\quad = x_k + ((-c) + c)x_j \\ &\quad = x_k + 0 \cdot x_j = x_k \end{aligned}$$
 이다. 여기서 차례로 (K2), (K12)의 (i), (K1)과 $-c$의 정의 $c + (-c) = 0$, (K9)와 (K4)를 썼다. $p \ne k$이면 $p$번째 값은 $y_p = x_p$이다. (★★)에 의해 $R_{k,j}(c)R_{k,j}(-c) = I_m$이다. 순서를 바꾸어 $y = R_{k,j}(c)x$라 하면 $y_k = x_k + c x_j$, $y_j = x_j$이고 $p \ne k$이면 $y_p = x_p$이다. $R_{k,j}(-c)y$의 $k$번째 값은
-$$y_k + (-c)y_j = (x_k + c x_j) + (-c)x_j = x_k + (c x_j + (-c)x_j) = x_k + (c + (-c))x_j = x_k + 0 \cdot x_j = x_k$$
+$$\begin{aligned} &y_k + (-c)y_j = (x_k + c x_j) + (-c)x_j \\ &\quad = x_k + (c x_j + (-c)x_j) \\ &\quad = x_k + (c + (-c))x_j \\ &\quad = x_k + 0 \cdot x_j = x_k \end{aligned}$$
 이고((K2), (K12)의 (i), $-c$의 정의, (K9), (K4)), $p \ne k$이면 $p$번째 값은 $x_p$이다. (★★)에 의해 $R_{k,j}(-c)R_{k,j}(c) = I_m$이다.
 
 가역: 기본행렬 $G$와 위에서 짝지은 $m \times m$ 행렬 $G'$($P_{j,k}$에는 $P_{j,k}$, $D_k(c)$에는 $D_k(c^{-1})$, $R_{k,j}(c)$에는 $R_{k,j}(-c)$)은 $G'G = I_m$이고 $GG' = I_m$을 만족한다. [[invertible-matrix|가역행렬]]의 정의에 의해 $G'$은 $G$의 왼쪽 역이면서 오른쪽 역이므로 $G$는 가역이고, 그 항목의 (1)에 의해 $G^{-1} = G'$이다. $c^{-1} \ne 0$이므로 $D_k(c^{-1})$은 상수배 꼴의 기본행렬이고, $R_{k,j}(-c)$는 같은 $j \ne k$에 대한 더하기 꼴의 기본행렬이다.
@@ -114,9 +114,9 @@ $$y_k + (-c)y_j = (x_k + c x_j) + (-c)x_j = x_k + (c x_j + (-c)x_j) = x_k + (c +
 
 :::example[3 × 2 행렬에 행 더하기와 행 맞바꾸기]
 $m = 3$이고
-$$A = \begin{pmatrix} 2 & -1 \\ 1 & 3 \\ 4 & 0 \end{pmatrix}, \qquad R_{3,1}(-2) = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ -2 & 0 & 1 \end{pmatrix}$$
+$$\begin{aligned} A &= \begin{pmatrix} 2 & -1 \\ 1 & 3 \\ 4 & 0 \end{pmatrix}, \\ R_{3,1}(-2) &= \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ -2 & 0 & 1 \end{pmatrix} \end{aligned}$$
 이라 합시다. $R_{3,1}(-2)$는 대각성분이 $1$이고 $(3, 1)$ 성분이 $-2$입니다. 이 항목의 (2)에 의해 $R_{3,1}(-2)A$의 셋째 행은 $(4 + (-2) \cdot 2,\ 0 + (-2)(-1)) = (0, 2)$이고 첫째, 둘째 행은 그대로입니다. 열로 계산해도 같습니다. $A$의 첫째 열 $(2, 1, 4)$에 대해 $R_{3,1}(-2)$의 열들의 일차결합 $2(1, 0, -2) + 1(0, 1, 0) + 4(0, 0, 1) = (2, 1, 0)$이고, 둘째 열 $(-1, 3, 0)$에 대해 $(-1)(1, 0, -2) + 3(0, 1, 0) + 0(0, 0, 1) = (-1, 3, 2)$입니다. 따라서
-$$R_{3,1}(-2)A = \begin{pmatrix} 2 & -1 \\ 1 & 3 \\ 0 & 2 \end{pmatrix}, \qquad P_{1,2}R_{3,1}(-2)A = \begin{pmatrix} 1 & 3 \\ 2 & -1 \\ 0 & 2 \end{pmatrix}$$
+$$\begin{aligned} R_{3,1}(-2)A &= \begin{pmatrix} 2 & -1 \\ 1 & 3 \\ 0 & 2 \end{pmatrix}, \\ P_{1,2}R_{3,1}(-2)A &= \begin{pmatrix} 1 & 3 \\ 2 & -1 \\ 0 & 2 \end{pmatrix} \end{aligned}$$
 입니다. 둘째 등식은 이 항목의 (2)에 의해 첫째 행과 둘째 행을 맞바꾼 것입니다. 이 항목의 (3)과 [[matrix-product-properties|행렬 곱의 성질]]의 (1), (4)에 의해 $R_{3,1}(2)$를 왼쪽에 곱하면 $R_{3,1}(-2)A$에서 $A$로 돌아옵니다. 실제로 셋째 행이 $(0 + 2 \cdot 2,\ 2 + 2(-1)) = (4, 0)$이 됩니다.
 :::
 

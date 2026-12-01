@@ -61,11 +61,11 @@ $U$의 각 열은 $e_1, \dots, e_r$의 일차결합입니다. 여기에 $E^{-1}$
 **(1)의 증명.** $U = EA$이고 $E$가 기본행렬의 곱이므로 행 동치의 (5)에 의해 $\operatorname{rank} U = \operatorname{rank} A$이다. 사다리꼴의 (6)에 의해 $\operatorname{rank} U = r$이므로 $\operatorname{rank} A = r$이다. [[rank-of-a-matrix|행렬의 계수]]의 (4)에 의해 $\operatorname{nullity} T_A + r = n$이고, 양변에서 $r$을 빼면 [[well-ordering-principle|정렬 원리]] 항목의 (Z7)에 의해 $\operatorname{nullity} T_A = n - r$이다. $E'A$가 피벗이 $r'$개인 기약 사다리꼴이면 같은 이유, 곧 행 동치의 (5)와 사다리꼴의 (6)에 의해 $r' = \operatorname{rank} A = r$이다.
 
 **(2)의 증명.** 행 동치의 (3)에 의해 $E$는 가역이다. [[matrix-product|행렬의 곱]]의 정의에 의해 $U$의 $k$번째 열은 $\mathbf{u}_k = E\mathbf{a}_k$이다. 행렬의 곱의 (1), [[invertible-matrix|가역행렬]]의 (1)의 $E^{-1}E = I_m$, [[matrix-vector-product|행렬과 벡터의 곱]]의 (3)에 의해
-$$E^{-1}\mathbf{u}_k = E^{-1}(E\mathbf{a}_k) = (E^{-1}E)\mathbf{a}_k = I_m \mathbf{a}_k = \mathbf{a}_k$$
+$$\begin{aligned} E^{-1}\mathbf{u}_k &= E^{-1}(E\mathbf{a}_k) = (E^{-1}E)\mathbf{a}_k \\ &= I_m \mathbf{a}_k = \mathbf{a}_k \end{aligned}$$
 이다. 사다리꼴의 (라)에 의해 $\mathbf{u}_{\ell_j} = e_j$이므로 $\mathbf{a}_{\ell_j} = E^{-1}e_j$이다.
 
 $p_j = \mathbf{a}_{\ell_j}$ ($1 \le j \le r$)라 하자. [[real-function-space|(G)]]에 의해 이것을 항으로 갖는 길이 $r$인 $\mathbb{R}^m$의 벡터의 열 $p_1, \dots, p_r$이 있다. 먼저 $\operatorname{span}(p_1, \dots, p_r) = \operatorname{Col} A$임을 보인다. $k \in \{1, \dots, n\}$을 잡자. 사다리꼴의 (3)에 의해 $\mathbf{u}_k \in \operatorname{span}(e_1, \dots, e_r)$이므로 어떤 실수의 열 $\beta_1, \dots, \beta_r$로 $\mathbf{u}_k = \beta_1 e_1 + \cdots + \beta_r e_r$이다. $T_{E^{-1}}$은 선형사상이므로 [[linear-map|선형사상]]의 (T5)에 의해
-$$\mathbf{a}_k = E^{-1}\mathbf{u}_k = \beta_1 E^{-1}e_1 + \cdots + \beta_r E^{-1}e_r = \beta_1 p_1 + \cdots + \beta_r p_r$$
+$$\begin{aligned} \mathbf{a}_k &= E^{-1}\mathbf{u}_k \\ &= \beta_1 E^{-1}e_1 + \cdots + \beta_r E^{-1}e_r \\ &= \beta_1 p_1 + \cdots + \beta_r p_r \end{aligned}$$
 이고, $\mathbf{a}_k \in \operatorname{span}(p_1, \dots, p_r)$이다. [[linear-combination-and-span|생성]]의 (N1)에 의해 $\operatorname{span}(p_1, \dots, p_r)$은 부분공간이므로 (N3)에 의해 $\operatorname{Col} A = \operatorname{span}(\mathbf{a}_1, \dots, \mathbf{a}_n) \subseteq \operatorname{span}(p_1, \dots, p_r)$이다. 거꾸로 각 $p_j = \mathbf{a}_{\ell_j}$는 (N2)에 의해 $\operatorname{Col} A$에 속하고 $\operatorname{Col} A$는 (N1)에 의해 부분공간이므로, (N3)에 의해 $\operatorname{span}(p_1, \dots, p_r) \subseteq \operatorname{Col} A$이다.
 
 다음으로 일차독립을 보인다. $\operatorname{Col} A$와 $\operatorname{span}(p_1, \dots, p_r)$은 $\mathbb{R}^m$의 같은 부분집합이고 (P1)의 제한한 연산으로 같은 벡터공간이다. (1)과 행렬의 계수의 정의에 의해 이 벡터공간의 차원은 $\operatorname{rank} A = r$이다. [[dimension-of-subspace|부분공간의 차원]]의 (4)에 의해 $\operatorname{span}(p_1, \dots, p_r)$의 차원이 그 길이 $r$과 같으므로 $p_1, \dots, p_r$은 일차독립이다. 이 열의 모든 항은 $\operatorname{Col} A$에 속하고 생성이 $\operatorname{Col} A$이므로, [[sequences-in-a-subspace|부분공간 안의 열]]의 (J4)에 의해 $p_1, \dots, p_r$은 벡터공간 $\operatorname{Col} A$의 기저이다. ($r = 0$이면 빈 열이고, $\operatorname{Col} A = \{0\}$이다.)
@@ -77,7 +77,7 @@ $$\mathbf{a}_k = E^{-1}\mathbf{u}_k = \beta_1 E^{-1}e_1 + \cdots + \beta_r E^{-1
 
 :::example[3 × 4 행렬의 열공간의 기저]
 [[row-reduction|행 소거]] 항목의 예시의
-$$A = \begin{pmatrix} 0 & 2 & 4 & 2 \\ 1 & 1 & 1 & 3 \\ 1 & 3 & 5 & 5 \end{pmatrix}, \qquad U = EA = \begin{pmatrix} 1 & 0 & -1 & 2 \\ 0 & 1 & 2 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix}$$
+$$\begin{aligned} A &= \begin{pmatrix} 0 & 2 & 4 & 2 \\ 1 & 1 & 1 & 3 \\ 1 & 3 & 5 & 5 \end{pmatrix}, \\ U &= EA = \begin{pmatrix} 1 & 0 & -1 & 2 \\ 0 & 1 & 2 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix} \end{aligned}$$
 에서 $r = 2$, $\ell_1 = 1$, $\ell_2 = 2$입니다. (1)에 의해 $\operatorname{rank} A = 2$이고 $\operatorname{nullity} T_A = 4 - 2 = 2$입니다. (2)에 의해 $A$의 첫째와 둘째 열 $(0, 1, 1)$, $(2, 1, 3)$은 $\operatorname{Col} A$의 기저입니다. 나머지 열이 이 둘의 일차결합이라는 것도 확인할 수 있습니다. $\mathbf{u}_3 = (-1)e_1 + 2e_2$이므로 (2)의 $\mathbf{a}_k = E^{-1}\mathbf{u}_k$, $\mathbf{a}_{\ell_j} = E^{-1}e_j$와 [[linear-map|선형사상]]의 (T5)에 의해 $\mathbf{a}_3 = (-1)\mathbf{a}_1 + 2\mathbf{a}_2 = (0, -1, -1) + (4, 2, 6) = (4, 1, 5)$이고, $\mathbf{u}_4 = 2e_1 + 1e_2$이므로 $\mathbf{a}_4 = 2\mathbf{a}_1 + \mathbf{a}_2 = (0, 2, 2) + (2, 1, 3) = (2, 3, 5)$입니다. 두 값 모두 $A$의 셋째, 넷째 열과 같습니다. (3)에 의해 $A$의 네 열은 일차독립이 아니고($2 \ne 4$) $\mathbb{R}^3$을 생성하지 않습니다($2 \ne 3$).
 :::
 

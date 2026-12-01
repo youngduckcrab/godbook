@@ -23,7 +23,7 @@ added: 2026-11-26
 $X$가 [[set|집합]]이고 $S_X$가 [[symmetric-group|대칭군]]이라 하자. 유한 곱과 빈 곱은 [[finite-product-in-a-group|군의 유한 곱]], 순환치환과 호환은 [[cycle-permutation|순환치환]]의 것이다. $S_X$의 원소의 열의 모든 항이 호환일 때 그 열을 **호환의 열**이라 한다.
 
 1. (순환치환) $k \ge 2$가 정수이고 $a_1, \dots, a_k$가 $X$의 서로 다른 원소이면, $j$번째 항이 $(a_1\ a_{k+1-j})$($1 \le j \le k - 1$)인 길이 $k - 1$인 호환의 열의 곱이 $(a_1\ \cdots\ a_k)$이다. 곧
-   $$(a_1\ a_2\ \cdots\ a_k) = (a_1\ a_k)(a_1\ a_{k-1}) \cdots (a_1\ a_2)$$
+   $$\begin{aligned} &(a_1\ a_2\ \cdots\ a_k) \\ &\quad = (a_1\ a_k)(a_1\ a_{k-1}) \cdots (a_1\ a_2) \end{aligned}$$
    이다. 특히 $k \ge 3$이면 $(a_1\ \cdots\ a_k) = (a_1\ a_k)(a_1\ \cdots\ a_{k-1})$이다.
 2. (모든 치환) $X$가 [[finite-set|유한집합]]이면 모든 $\sigma \in S_X$는 어떤 호환의 열(길이 $0$ 이상)의 곱이다. 항등치환 $i_X$는 빈 열의 곱이다.
 3. (역원) $\tau_1, \dots, \tau_r$($r \ge 0$)이 호환의 열이면 $(\tau_1 \cdots \tau_r)^{-1} = \tau_r \cdots \tau_1$이다. 오른쪽은 $j$번째 항이 $\tau_{r+1-j}$인 호환의 열의 곱이다.
@@ -33,7 +33,7 @@ $X$가 [[set|집합]]이고 $S_X$가 [[symmetric-group|대칭군]]이라 하자.
 Let $X$ be a set and $S_X$ the symmetric group. Finite products and the empty product are those of the entry on finite products in a group, and cycles and transpositions are as in the entry on cycles. A sequence of elements of $S_X$ all of whose terms are transpositions is called a **sequence of transpositions**.
 
 1. (Cycles) If $k \ge 2$ is an integer and $a_1, \dots, a_k$ are distinct elements of $X$, then the product of the sequence of transpositions of length $k - 1$ whose $j$th term is $(a_1\ a_{k+1-j})$ ($1 \le j \le k - 1$) is $(a_1\ \cdots\ a_k)$. That is,
-   $$(a_1\ a_2\ \cdots\ a_k) = (a_1\ a_k)(a_1\ a_{k-1}) \cdots (a_1\ a_2).$$
+   $$\begin{aligned} &(a_1\ a_2\ \cdots\ a_k) \\ &\quad = (a_1\ a_k)(a_1\ a_{k-1}) \cdots (a_1\ a_2). \end{aligned}$$
    In particular, if $k \ge 3$, then $(a_1\ \cdots\ a_k) = (a_1\ a_k)(a_1\ \cdots\ a_{k-1})$.
 2. (All permutations) If $X$ is finite, then every $\sigma \in S_X$ is the product of some sequence of transpositions (of length $\ge 0$). The identity $i_X$ is the product of the empty sequence.
 3. (Inverses) If $\tau_1, \dots, \tau_r$ ($r \ge 0$) is a sequence of transpositions, then $(\tau_1 \cdots \tau_r)^{-1} = \tau_r \cdots \tau_1$, where the right side is the product of the sequence of transpositions whose $j$th term is $\tau_{r+1-j}$.

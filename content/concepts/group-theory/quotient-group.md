@@ -33,7 +33,7 @@ $G$가 [[group|군]]이고 $e$가 그 항등원이며 $N$이 $G$의 [[subgroup|�
 4. (아벨군과 순환군) $G$가 아벨군이면 $G/N$도 아벨군이다. $G$가 [[cyclic-subgroup|순환군]]이고 $a$가 그 생성원이면 $G/N$도 순환군이고 $aN$은 그 생성원이다.
 5. (원소의 개수) $N$의 [[lagrange-theorem|지표]]가 유한하면 $G/N$은 유한군이고 $|G/N| = [G : N]$이다. $G$가 유한군이면 $N$의 지표는 유한하고 $G/N$은 유한군이며 $|G| = |G/N| \cdot |N|$이다.
 6. (덧셈 표기와 정수의 덧셈군) $G$가 [[number-groups|수로 이루어진 군]]의 덧셈 표기로 쓰는 아벨군이면, $G$의 모든 부분군은 정규부분군이고([[normal-subgroup|정규부분군]]의 (3)), 몫군 $G/N$은 아벨군이며 덧셈 표기로 쓴다. 곧 $a, b \in G$와 정수 $k$에 대하여
-   $$(a + N) + (b + N) = (a + b) + N, \qquad -(a + N) = (-a) + N, \qquad k \cdot (a + N) = (k \cdot a) + N$$
+   $$\begin{aligned} &(a + N) + (b + N) \\ &\qquad = (a + b) + N, \\ &-(a + N) = (-a) + N, \\ &k \cdot (a + N) = (k \cdot a) + N \end{aligned}$$
    이고 항등원은 $0 + N = N$이다. 특히 $n$이 자연수이면 $(\mathbb{Z}, +)$의 몫군 $\mathbb{Z}/n\mathbb{Z}$는 [[number-groups|수로 이루어진 군]]의 (4)의 군 $(\mathbb{Z}_n, +)$와 같은 군이다. 곧 집합으로 $\mathbb{Z}/n\mathbb{Z} = \mathbb{Z}_n$이고([[left-coset|잉여류]]의 (8)), 모든 정수 $a$, $b$에서 몫군의 합 $(a + n\mathbb{Z}) + (b + n\mathbb{Z})$와 [[integers-modulo-n|법 n의 정수]]의 합 $[a] + [b]$는 같은 원소 $[a + b]$이므로 두 연산은 [[binary-operation|이항연산]]의 뜻으로 같다.
 
 끝으로 $N$이 $G$ 자신이거나 $\{e\}$인 경우이다.
@@ -55,7 +55,7 @@ In (2)–(6), $N$ is a normal subgroup of $G$.
 4. (Abelian and cyclic groups) If $G$ is abelian, then so is $G/N$. If $G$ is cyclic with generator $a$, then $G/N$ is cyclic and $aN$ is a generator of it.
 5. (Number of elements) If $N$ has finite index, then $G/N$ is a finite group and $|G/N| = [G : N]$. If $G$ is a finite group, then $N$ has finite index, $G/N$ is a finite group, and $|G| = |G/N| \cdot |N|$.
 6. (Additive notation and the additive group of integers) If $G$ is an abelian group written in the additive notation of the entry on groups of numbers, then every subgroup of $G$ is normal (item (3) of the entry on normal subgroups), and the quotient group $G/N$ is abelian and is written additively. That is, for $a, b \in G$ and an integer $k$,
-   $$(a + N) + (b + N) = (a + b) + N, \qquad -(a + N) = (-a) + N, \qquad k \cdot (a + N) = (k \cdot a) + N,$$
+   $$\begin{aligned} &(a + N) + (b + N) \\ &\qquad = (a + b) + N, \\ &-(a + N) = (-a) + N, \\ &k \cdot (a + N) = (k \cdot a) + N, \end{aligned}$$
    and the identity is $0 + N = N$. In particular, if $n$ is a natural number, then the quotient group $\mathbb{Z}/n\mathbb{Z}$ of $(\mathbb{Z}, +)$ is the same group as the group $(\mathbb{Z}_n, +)$ of item (4) of the entry on groups of numbers. Namely, $\mathbb{Z}/n\mathbb{Z} = \mathbb{Z}_n$ as sets (item (8) of the entry on cosets), and for all integers $a$ and $b$ the sum $(a + n\mathbb{Z}) + (b + n\mathbb{Z})$ in the quotient group and the sum $[a] + [b]$ in the integers modulo $n$ are the same element $[a + b]$, so the two operations are equal as binary operations.
 
 Finally, the cases $N = G$ and $N = \{e\}$.
@@ -89,9 +89,9 @@ Finally, the cases $N = G$ and $N = \{e\}$.
 아래에서 "잉여류의 ($k$)"는 [[left-coset|잉여류]]의 ($k$), "연산의 ($k$)"는 [[operation-on-equivalence-classes|동치류 위의 연산]]의 ($k$), "기본 성질의 ($k$)"는 [[group-basic-properties|군의 기본 성질]]의 ($k$), "거듭제곱의 ($k$)"는 [[power-in-a-group|군의 거듭제곱]]의 ($k$)이다. 결합법칙은 [[group|군]]의 (1)이다. $\sim_N$의 정의에 의해 $a \sim_N a'$인 것은 정확히 $a^{-1}a' \in N$일 때이다.
 
 **(1)** $N$이 정규부분군이라 하자. 연산의 (3)에 의해, $a, a', b \in G$이고 $a \sim_N a'$일 때 $ab \sim_N a'b$이고 $ba \sim_N ba'$임을 보이면 된다. $n = a^{-1}a'$이라 하면 $n \in N$이다. 기본 성질의 (6)과 결합법칙에 의해
-$$(ba)^{-1}(ba') = (a^{-1}b^{-1})(ba') = a^{-1}\bigl(b^{-1}(ba')\bigr) = a^{-1}\bigl((b^{-1}b)a'\bigr) = a^{-1}(ea') = a^{-1}a' \in N$$
+$$\begin{aligned} &(ba)^{-1}(ba') = (a^{-1}b^{-1})(ba') \\ &\quad = a^{-1}\bigl(b^{-1}(ba')\bigr) = a^{-1}\bigl((b^{-1}b)a'\bigr) \\ &\quad = a^{-1}(ea') = a^{-1}a' \in N \end{aligned}$$
 이므로 $ba \sim_N ba'$이다. 이 계산에는 정규성이 쓰이지 않았다. 또
-$$(ab)^{-1}(a'b) = (b^{-1}a^{-1})(a'b) = b^{-1}\bigl(a^{-1}(a'b)\bigr) = b^{-1}\bigl((a^{-1}a')b\bigr) = b^{-1}(nb) = b^{-1}nb$$
+$$\begin{aligned} &(ab)^{-1}(a'b) = (b^{-1}a^{-1})(a'b) \\ &\quad = b^{-1}\bigl(a^{-1}(a'b)\bigr) = b^{-1}\bigl((a^{-1}a')b\bigr) \\ &\quad = b^{-1}(nb) = b^{-1}nb \end{aligned}$$
 이고, [[normal-subgroup|정규부분군]]의 (1)의 (iv)에 의해 $b^{-1}nb \in N$이므로 $ab \sim_N a'b$이다.
 
 거꾸로 $G$의 연산이 $\sim_N$과 호환된다고 하자. $b \in G$, $n \in N$이라 하자. 기본 성질의 (4)에 의해 $e^{-1}n = en = n \in N$이므로 $e \sim_N n$이고, 잉여류의 (1)에 의해 $\sim_N$은 동치관계이므로 $b \sim_N b$이다. 호환의 정의에 의해 $eb \sim_N nb$, 곧 $(eb)^{-1}(nb) = b^{-1}(nb) = b^{-1}nb \in N$이다. 모든 $b \in G$와 $n \in N$에서 이것이 성립하므로, 정규부분군의 (1)의 (iv)에서 (i)로 가는 방향에 의해 $N$은 정규부분군이다.
@@ -99,11 +99,11 @@ $$(ab)^{-1}(a'b) = (b^{-1}a^{-1})(a'b) = b^{-1}\bigl(a^{-1}(a'b)\bigr) = b^{-1}\
 **(2)** (1)에 의해 $G$의 연산은 $\sim_N$과 호환된다. 연산의 (2)에 의해 $G/{\sim_N}$ 위의 이항연산 $\circledast$로서 모든 $a, b \in G$에서 $[a] \circledast [b] = [ab]$인 것이 정확히 하나 있다. 잉여류의 (2)에 의해 $G/{\sim_N} = G/N$이고 $[a] = aN$, $[b] = bN$, $[ab] = (ab)N$이므로, 이것은 $G/N$ 위의 이항연산으로서 $aN$과 $bN$에서의 값이 $(ab)N$인 것이 정확히 하나 있다는 말이다. 연산의 (5)에 의해 $(G/N, \circledast)$는 군이고, 항등원은 $[e] = eN$, $aN$의 역원은 $[a^{-1}] = a^{-1}N$이다. 잉여류의 (5)에 의해 $eN = N$이다.
 
 **(3)** 먼저 모든 자연수 $k$에서 $(aN)^k = a^kN$임을 [[mathematical-induction|수학적 귀납법]]으로 보인다. 거듭제곱의 (1)을 군 $G/N$과 군 $G$에 각각 쓴다. $k = 1$이면 $(aN)^1 = aN = a^1N$이다. 어떤 자연수 $k$에서 $(aN)^k = a^kN$이면
-$$(aN)^{k+1} = (aN)^k(aN) = (a^kN)(aN) = (a^ka)N = a^{k+1}N$$
+$$\begin{aligned} (aN)^{k+1} &= (aN)^k(aN) \\ &= (a^kN)(aN) \\ &= (a^ka)N = a^{k+1}N \end{aligned}$$
 이다. 셋째 등호는 (2)이다. 따라서 모든 자연수 $k$에서 성립한다.
 
 $k = 0$이면 거듭제곱의 정의와 (2)에 의해 $(aN)^0$은 $G/N$의 항등원 $N = eN = a^0N$이다. $k$가 음의 정수이면 $m = -k$는 자연수이다. 거듭제곱의 (1)의 $x^{-m} = (x^{-1})^m$(군 $G/N$과 군 $G$에서), 이 항목의 (2)의 $(aN)^{-1} = a^{-1}N$, 그리고 앞 문단을 $a^{-1}$에 쓴 것에 의해
-$$(aN)^k = \bigl((aN)^{-1}\bigr)^m = (a^{-1}N)^m = (a^{-1})^mN = a^{-m}N = a^kN$$
+$$\begin{aligned} (aN)^k &= \bigl((aN)^{-1}\bigr)^m = (a^{-1}N)^m \\ &= (a^{-1})^mN = a^{-m}N = a^kN \end{aligned}$$
 이다.
 
 **(4)** $G$가 아벨군이면 연산의 (5)의 마지막 문장에 의해 $(G/N, \circledast)$도 아벨군이다. $G = \langle a \rangle$라 하자. $P \in G/N$이면 $P = xN$인 $x \in G$가 있고, [[cyclic-subgroup|순환 부분군]]의 정의에 의해 $x = a^k$인 정수 $k$가 있다. (3)에 의해 $P = a^kN = (aN)^k$이므로 $P \in \langle aN \rangle$이다. 따라서 $G/N \subseteq \langle aN \rangle$이고, $\langle aN \rangle \subseteq G/N$이므로 $G/N = \langle aN \rangle$이다. 순환 부분군의 (6)에 의해 $G/N$은 순환군이고 $aN$은 그 생성원이다.

@@ -23,11 +23,11 @@ added: 2026-11-26
 $X$가 [[set|집합]]이고 $S_X$가 [[symmetric-group|대칭군]]이라 하자. 순환치환과 그 길이는 [[cycle-permutation|순환치환]], 받침은 [[support-of-a-permutation|치환의 받침]]의 것이다. $\sigma, \tau \in S_X$에 대하여 $\sigma\tau\sigma^{-1}$은 세 원소의 곱이다([[finite-product-in-a-group|군의 유한 곱]]의 (1)).
 
 1. (켤레의 식) $k \ge 2$가 정수이고 $a_1, \dots, a_k$가 $X$의 서로 다른 원소이며 $\sigma \in S_X$이면, $\sigma(a_1), \dots, \sigma(a_k)$는 서로 다른 원소이고
-   $$\sigma\,(a_1\ a_2\ \cdots\ a_k)\,\sigma^{-1} = (\sigma(a_1)\ \sigma(a_2)\ \cdots\ \sigma(a_k))$$
+   $$\begin{aligned} &\sigma\,(a_1\ a_2\ \cdots\ a_k)\,\sigma^{-1} \\ &\quad = (\sigma(a_1)\ \sigma(a_2)\ \cdots\ \sigma(a_k)) \end{aligned}$$
    이다. 따라서 길이 $k$인 순환치환 $\tau$에 대하여 $\sigma\tau\sigma^{-1}$은 길이 $k$인 순환치환이고, $\operatorname{supp}(\sigma\tau\sigma^{-1}) = \sigma(\operatorname{supp} \tau)$이다.
 2. (같은 길이면 켤레) $X$가 [[finite-set|유한집합]]이고 $\tau$, $\mu$가 $S_X$의 같은 길이의 순환치환이면 $\mu = \sigma\tau\sigma^{-1}$인 $\sigma \in S_X$가 있다. 더 자세히, $\tau = (a_1\ \cdots\ a_k)$, $\mu = (b_1\ \cdots\ b_k)$이면 모든 $i$에서 $\sigma(a_i) = b_i$인 $\sigma \in S_X$가 있고, 그런 모든 $\sigma$에 대하여 $\sigma\tau\sigma^{-1} = \mu$이다.
 3. (길이 $k$인 순환치환 전체) $X$가 유한집합이고 $\tau$가 길이 $k$인 순환치환이면
-   $$\{\sigma\tau\sigma^{-1} : \sigma \in S_X\} = \{\mu \in S_X : \mu \text{는 길이 } k \text{인 순환치환}\}$$
+   $$\begin{aligned} &\{\sigma\tau\sigma^{-1} : \sigma \in S_X\} \\ &\quad = \{\mu \in S_X : \\ &\qquad \mu \text{는 길이 } k \text{인 순환치환}\} \end{aligned}$$
    이다.
 :::
 
@@ -35,11 +35,11 @@ $X$가 [[set|집합]]이고 $S_X$가 [[symmetric-group|대칭군]]이라 하자.
 Let $X$ be a set and $S_X$ the symmetric group. Cycles and their lengths are as in the entry on cycles, and the support is as in the entry on the support of a permutation. For $\sigma, \tau \in S_X$, $\sigma\tau\sigma^{-1}$ is a triple product ((1) of the entry on finite products in a group).
 
 1. (Formula for conjugates) If $k \ge 2$ is an integer, $a_1, \dots, a_k$ are distinct elements of $X$ and $\sigma \in S_X$, then $\sigma(a_1), \dots, \sigma(a_k)$ are distinct and
-   $$\sigma\,(a_1\ a_2\ \cdots\ a_k)\,\sigma^{-1} = (\sigma(a_1)\ \sigma(a_2)\ \cdots\ \sigma(a_k)).$$
+   $$\begin{aligned} &\sigma\,(a_1\ a_2\ \cdots\ a_k)\,\sigma^{-1} \\ &\quad = (\sigma(a_1)\ \sigma(a_2)\ \cdots\ \sigma(a_k)). \end{aligned}$$
    Hence, for a cycle $\tau$ of length $k$, $\sigma\tau\sigma^{-1}$ is a cycle of length $k$ and $\operatorname{supp}(\sigma\tau\sigma^{-1}) = \sigma(\operatorname{supp} \tau)$.
 2. (Cycles of the same length are conjugate) If $X$ is finite and $\tau$, $\mu$ are cycles in $S_X$ of the same length, then there is $\sigma \in S_X$ with $\mu = \sigma\tau\sigma^{-1}$. More precisely, if $\tau = (a_1\ \cdots\ a_k)$ and $\mu = (b_1\ \cdots\ b_k)$, then there is $\sigma \in S_X$ with $\sigma(a_i) = b_i$ for all $i$, and every such $\sigma$ satisfies $\sigma\tau\sigma^{-1} = \mu$.
 3. (All cycles of length $k$) If $X$ is finite and $\tau$ is a cycle of length $k$, then
-   $$\{\sigma\tau\sigma^{-1} : \sigma \in S_X\} = \{\mu \in S_X : \mu \text{ is a cycle of length } k\}.$$
+   $$\begin{aligned} &\{\sigma\tau\sigma^{-1} : \sigma \in S_X\} \\ &\quad = \{\mu \in S_X : \\ &\qquad \mu \text{ is a cycle of length } k\}. \end{aligned}$$
 :::
 
 ## 직관

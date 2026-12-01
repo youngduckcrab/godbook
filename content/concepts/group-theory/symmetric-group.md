@@ -21,7 +21,7 @@ added: 2026-11-19
 
 :::statement
 $X$가 집합이고 $\mathcal{F}$가 [[binary-operation|이항연산]]의 (5)의 집합, 곧 $X$에서 $X$로의 함수 전체의 집합이라 하자.
-$$S_X = \{f \in \mathcal{F} : f : X \to X \text{가 전단사}\}$$
+$$\begin{aligned} &S_X \\ &\quad = \{f \in \mathcal{F} : f : X \to X \text{가 전단사}\} \end{aligned}$$
 로 정한다([[injective-surjective-bijective|전단사]]). $S_X$의 원소를 $X$의 **치환**(permutation)이라 한다.
 
 1. (군) $S_X$는 [[function-composition|합성]]에 대해 닫혀 있고, 합성을 $S_X$로 제한한 연산으로 $S_X$는 [[group|군]]이다. 이 군을 $X$ 위의 **대칭군**(symmetric group)이라 한다. 항등원은 [[inverse-function|항등함수]] $i_X$이고, $f \in S_X$의 역원은 역함수 $f^{-1}$이다. 이 군의 곱 $fg$는 $f \circ g$이다. 곧 모든 $x \in X$에서 $(fg)(x) = f(g(x))$이고, $g$를 먼저 적용한다.
