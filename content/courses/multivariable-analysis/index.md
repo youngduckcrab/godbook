@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, linear-algebra, linear-algebra-3, linear-algebra-4]
 status: in-progress
 planned_units:
-  - 편도함수와 야코비 행렬
   - 역함수 정리와 음함수 정리
 ---
 
