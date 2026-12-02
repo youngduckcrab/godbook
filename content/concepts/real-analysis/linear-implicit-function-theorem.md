@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, inverse-function, real-numb
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "8.5절 Inverse and implicit function theorems, 8.5.1소절 Implicit function theorem, 표기 문단과 Proposition 8.5.5, 그 뒤 문단 (p.55); Theorem 8.5.6 의 증명 (p.56); 8.5.1소절 첫 문단 (p.54)"
+    loc: "8.5절 Inverse and implicit function theorems, 8.5.1소절 Implicit function theorem, 표기 문단과 Proposition 8.5.5, 그 뒤 문단 (p.55); Theorem 8.5.6 의 증명 (p.56); 8.5.1소절 둘째 문단 (p.54)"
     checked: original
-    note: "출처는 (x, y) ∈ ℝⁿ⁺ᵐ 을 좌표 (x₁, …, xₙ, y₁, …, yₘ) 로 쓰고 A ∈ L(ℝⁿ⁺ᵐ, ℝᵐ) 을 블록 [A_x A_y] 로 적어 A(x, y) = A_x x + A_y y, A_x ∈ L(ℝⁿ, ℝᵐ), A_y ∈ L(ℝᵐ) 이라 한다(p.55). 이 사이트는 ℝⁿ⁺ᵐ 의 원소를 순서쌍으로 보지 않으므로 이어 붙인 벡터 x ⌢ y 로 쓰고, A_x 와 A_y 를 h ⌢ 0, 0 ⌢ k 에서의 값으로 정의한 뒤 (1)에서 그 식과 열의 관계를 증명한다. 출처 Proposition 8.5.5(p.55)는 A_y 가 가역이고 B = −(A_y)⁻¹A_x 이면 0 = A(x, Bx) 이고 y = Bx 가 A(x, y) = 0 인 유일한 y 라는 것으로 (2)와 같은 진술이다. 출처는 증명을 'immediate' 라 하여 A_x x + A_y y = 0 을 풀어 y = Bx 를 얻는다고 적는다. 그 뒤 문단은 'complete the basis' 라 하여 (x, y) 를 (x, A_x x + A_y y) 로 보내는 연산자가 가역이고 B 를 그 역에서 읽을 수 있다고 적는다. (3)의 Â 가 그 연산자이다. 출처 Theorem 8.5.6 의 증명(p.56)은 같은 꼴의 도함수가 (h, k) 를 (h, A_x h + A_y k) 로 보낸다는 것을 구하고 'If (h, A_x h + A_y k) = (0, 0), then h = 0, and so A_y k = 0. As A_y is one-to-one, k = 0' 으로 단사이므로 가역이라고 보이는데, 이것이 (3)의 'A_y 가 가역이면 Â 가 가역' 방향이다. 이 항목은 그 방향을 Â 의 역을 식으로 적어 보인다. 거꾸로 'Â 가 가역이면 A_y 가 가역' 방향과 (4)는 출처 8.5절에 명제로 없다(검색어 'A y', 'not invertible', 'complete the basis', 'block matrix', 'singular' 로 책 전체를 찾고, 연습문제 8.5.1–8.5.11 을 읽었다). 반례 '뒤 두 열이 비례하는 2 × 3 행렬'에서 해가 없는 x 가 있는 것은 출처 8.5.1소절 첫 문단(p.54)의 'there is generally no solution when f(x, y) does not actually depend on y' 와 같은 현상을, y 에 의존하지만 A_y 가 가역이 아닌 선형사상에서 보인 것이다. 확인 질문 '$n = m = 1$이고 $[A]$가 성분이 $a$, $b$인 $1 \\times 2$ 행렬일 때, $A(x \\frown y) = 0_{\\mathbb{R}^1}$을 $y$에 대해 풀 수 있는 조건과 그 답은?'의 조건 b ≠ 0 은 출처 p.55 의 'If n = m = 1, the condition is ∂f/∂y(p, q) ≠ 0' 을 선형사상에서 본 것과 같다. 확인 질문 '예시의 $A$로 만든 $\\widehat{A}$에 대하여 $\\widehat{A}z$가 $\\mathbb{R}^3$의 $e_1$인 $z$는?'은 출처 p.55 의 'the map B can be read off from the inverse' 를 예시의 A 에서 해 본 것과 같은 발상이다."
+    note: "출처는 (x, y) ∈ ℝⁿ⁺ᵐ 을 좌표 (x₁, …, xₙ, y₁, …, yₘ) 로 쓰고 A ∈ L(ℝⁿ⁺ᵐ, ℝᵐ) 을 블록 [A_x A_y] 로 적어 A(x, y) = A_x x + A_y y, A_x ∈ L(ℝⁿ, ℝᵐ), A_y ∈ L(ℝᵐ) 이라 한다(p.55). 이 사이트는 ℝⁿ⁺ᵐ 의 원소를 순서쌍으로 보지 않으므로 이어 붙인 벡터 x ⌢ y 로 쓰고, A_x 와 A_y 를 h ⌢ 0, 0 ⌢ k 에서의 값으로 정의한 뒤 (1)에서 그 식과 열의 관계를 증명한다. 출처 Proposition 8.5.5(p.55)는 A_y 가 가역이고 B = −(A_y)⁻¹A_x 이면 0 = A(x, Bx) 이고 y = Bx 가 A(x, y) = 0 인 유일한 y 라는 것으로 (2)와 같은 진술이다. 출처는 증명을 'immediate' 라 하여 A_x x + A_y y = 0 을 풀어 y = Bx 를 얻는다고 적는다. 그 뒤 문단은 'complete the basis' 라 하여 (x, y) 를 (x, A_x x + A_y y) 로 보내는 연산자가 가역이고 B 를 그 역에서 읽을 수 있다고 적는다. (3)의 Â 가 그 연산자이다. 출처 Theorem 8.5.6 의 증명(p.56)은 같은 꼴의 도함수가 (h, k) 를 (h, A_x h + A_y k) 로 보낸다는 것을 구하고 'If (h, A_x h + A_y k) = (0, 0), then h = 0, and so A_y k = 0. As A_y is one-to-one, k = 0' 으로 단사이므로 가역이라고 보이는데, 이것이 (3)의 'A_y 가 가역이면 Â 가 가역' 방향이다. 이 항목은 그 방향을 Â 의 역을 식으로 적어 보인다. 거꾸로 'Â 가 가역이면 A_y 가 가역' 방향과 (4)는 출처 8.5절에 명제로 없다(검색어 'A y', 'not invertible', 'complete the basis', 'block matrix', 'singular' 로 책 전체를 찾고, 연습문제 8.5.1–8.5.11 을 읽었다). 반례 '뒤 두 열이 비례하는 2 × 3 행렬'에서 해가 없는 x 가 있는 것은 출처 8.5.1소절 둘째 문단(p.54)의 'there is generally no solution when f(x, y) does not actually depend on y' 와 같은 현상을, y 에 의존하지만 A_y 가 가역이 아닌 선형사상에서 보인 것이다. 확인 질문 '$n = m = 1$이고 $[A]$가 성분이 $a$, $b$인 $1 \\times 2$ 행렬일 때, $A(x \\frown y) = 0_{\\mathbb{R}^1}$을 $y$에 대해 풀 수 있는 조건과 그 답은?'의 조건 b ≠ 0 은 출처 p.55 의 'If n = m = 1, the condition is ∂f/∂y(p, q) ≠ 0' 을 선형사상에서 본 것과 같다. 확인 질문 '예시의 $A$로 만든 $\\widehat{A}$에 대하여 $\\widehat{A}z$가 $\\mathbb{R}^3$의 $e_1$인 $z$는?'은 출처 p.55 의 'the map B can be read off from the inverse' 를 예시의 A 에서 해 본 것과 같은 발상이다."
   - ref: trench-real-analysis
     loc: "6.4 The Implicit Function Theorem, 절 첫머리의 선형 연립방정식 (6.4.1), (6.4.2), trench_real_analysis.tex:29895–29945; 정리 6.4.1 앞 문단, tex:30042–30048; 연습문제 6.4.1, 6.4.3, tex:30867–30901, 30912–30932"
     checked: original
@@ -109,7 +109,10 @@ $$
 
 $x \in \mathbb{R}^n$, $y \in \mathbb{R}^m$이고 $A(x \frown y) = 0_{\mathbb{R}^m}$이라 하자. (1)에 의해 $A_x x + A_y y = 0_{\mathbb{R}^m}$이므로 (B2)의 덧셈 역원의 유일성에 의해 $A_y y = -(A_x x) = (-1)(A_x x)$이다((B5)). 양변에 $A_y^{-1}$을 쓰면 $A_y^{-1}$의 선형성에 의해
 $$
-y = A_y^{-1}(A_y y) = (-1)A_y^{-1}(A_x x) = Bx
+\begin{aligned}
+y &= A_y^{-1}(A_y y) \\
+&= (-1)A_y^{-1}(A_x x) = Bx
+\end{aligned}
 $$
 이다. 거꾸로 $y = Bx$이면 $A_y y = (-1)A_y(A_y^{-1}(A_x x)) = (-1)(A_x x)$이므로, (1)과 (B5)에 의해 $A(x \frown y) = A_x x + (-(A_x x)) = 0_{\mathbb{R}^m}$이다. 앞의 "거꾸로"에 $y = Bx$를 넣으면 $A(x \frown Bx) = 0_{\mathbb{R}^m}$이고, 앞의 방향에 의해 그런 $y$는 $Bx$ 하나뿐이다.
 

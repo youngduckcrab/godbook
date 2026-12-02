@@ -11,13 +11,13 @@ requires: [function, image-and-preimage, injective-surjective-bijective, inverse
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "8.5절 Inverse and implicit function theorems, Theorem 8.5.1 과 Figure 8.11–8.12, 그 증명 (pp.51–54); Corollary 8.5.2 의 증명, Example 8.5.3, Example 8.5.4, 그 뒤 문단 (p.54)"
+    loc: "8.5절 Inverse and implicit function theorems, Theorem 8.5.1 과 Figure 8.11–8.12, 그 증명 (pp.51–54); Corollary 8.5.2 의 증명, Example 8.5.3, Example 8.5.4, 그 뒤 문단 (p.54); 8.5.2소절 연습문제 8.5.3 (p.58); 8.3절 The derivative, 연습문제 8.3.7 (p.45)"
     checked: original
-    note: "출처 Theorem 8.5.1(p.51)은 U ⊂ ℝⁿ 이 열려 있고 f : U → ℝⁿ 이 연속미분가능하며 f′(p) 가 가역이면(출처는 '(that is, J_f(p) ≠ 0)' 이라 덧붙인다) p ∈ V ⊂ U, f(V) = W 이고 f|_V 가 단사인 열린집합 V, W 가 있고, 역 g 는 연속미분가능하며 g′(y) = (f′(x))⁻¹ 라는 것으로 (1)과 같은 진술이다. 이 항목은 가정을 Df(p) 가역으로만 둔다. (2)는 출처 증명의 첫 문단(p.51: Proposition 8.2.6 에 의해 V 의 모든 x 에서 f′(x) 가 가역)을 진술에 올리고 역의 노름의 어림을 더한 것이다. (3)은 출처 증명이 V 를 p 를 중심으로 하는 열린 공으로 잡는 것과, Corollary 8.5.2 의 증명(p.54)이 'Without loss of generality, suppose U = V' 라 적는 것을 진술로 둔 것이다. (4)의 둘째 부등식은 출처 증명(p.53)의 ‖h‖ ≤ 2‖A⁻¹‖‖k‖ 와 같다. 증명의 길은 출처와 같다: A = Df(p) 로 두고 x + A⁻¹(y − f(x)) 가 축소 사상임을 보여 단사와 W 의 열림을 얻고, 미분의 몫을 어림한다. 다른 점은 다음과 같다. 출처의 증명은 'there is an open ball V centered at p such that …' 로 V 를 잡으며 V ⊂ U 가 되는 까닭을 적지 않고, 1/(2‖A⁻¹‖) 로 나누면서 ‖A⁻¹‖ > 0 을 적지 않는다. 이 항목은 반지름을 U 와 O 안의 공의 반지름과 비교해 작게 잡고, 0 < c 는 invertible-linear-maps 의 (2)로 얻는다. 출처는 축소의 어림을 연쇄법칙으로 φ′_y(x) = A⁻¹(A − f′(x)) 를 구한 뒤 'As V is a ball, it is convex. Hence' 로 얻고(p.52), 이 항목은 볼록집합 위의 평균값 부등식의 (4)를 T = A 로 써서 φ 를 미분하지 않고 얻는다. 출처는 g 의 미분가능을 'As k goes to 0, so does h' 라는 극한으로 마치고 g 의 연속을 'it is differentiable' 로 얻으며, 이 항목은 (4)의 립시츠 어림으로 ε–δ 꼴의 미분 조건을 직접 확인한다. (5)는 출처 p.54 의 문단('The function f(x) := x³ is an open mapping from ℝ to ℝ and is globally one-to-one with a continuous inverse, although the inverse is not differentiable at x = 0')이 가리키는 현상을 일반으로 진술한 것이다. 반례 '예시의 사상의 점 (1/2, 1/2)'은 출처 Example 8.5.3(p.54: f(x, y) = (x, xy) 는 도함수가 가역이 아닌 y 축 위에서 정리가 성립하지 않는다)과 같은 발상이다. 확인 질문 '예시의 사상에서 (1)의 $V$를 $\\mathbb{R}^2$ 전체로 잡을 수 있는가?'는 출처 Example 8.5.4(p.54: 도함수가 모든 점에서 가역이어도 f 는 '2 대 1' 일 수 있다)와 같은 발상이다. 이 사이트 리만 적분 강의의 '역함수의 미분'의 (4)는 구간 위의 실함수에 대한 같은 꼴의 정리이고, 그 항목의 별명 '역함수 정리'는 그 1변수판을 가리킨다."
+    note: "출처 Theorem 8.5.1(p.51)은 U ⊂ ℝⁿ 이 열려 있고 f : U → ℝⁿ 이 연속미분가능하며 f′(p) 가 가역이면(출처는 '(that is, J_f(p) ≠ 0)' 이라 덧붙인다) p ∈ V ⊂ U, f(V) = W 이고 f|_V 가 단사인 열린집합 V, W 가 있고, 역 g 는 연속미분가능하며 g′(y) = (f′(x))⁻¹ 라는 것으로 (1)과 같은 진술이다. 이 항목은 가정을 Df(p) 가역으로만 둔다. (2)는 출처 증명의 첫 문단(p.51: Proposition 8.2.6 에 의해 V 의 모든 x 에서 f′(x) 가 가역)을 진술에 올리고 역의 노름의 어림을 더한 것이다. (3)은 출처 증명이 V 를 p 를 중심으로 하는 열린 공으로 잡는 것과, Corollary 8.5.2 의 증명(p.54)이 'Without loss of generality, suppose U = V' 라 적는 것을 진술로 둔 것이다. (4)의 둘째 부등식은 출처 증명(p.53)의 ‖h‖ ≤ 2‖A⁻¹‖‖k‖ 와 같다. 증명의 길은 출처와 같다: A = Df(p) 로 두고 x + A⁻¹(y − f(x)) 가 축소 사상임을 보여 단사와 W 의 열림을 얻고, 미분의 몫을 어림한다. 다른 점은 다음과 같다. 출처의 증명은 'there is an open ball V centered at p such that …' 로 V 를 잡으며 V ⊂ U 가 되는 까닭을 적지 않고, 1/(2‖A⁻¹‖) 로 나누면서 ‖A⁻¹‖ > 0 을 적지 않는다. 이 항목은 반지름을 U 와 O 안의 공의 반지름과 비교해 작게 잡고, 0 < c 는 invertible-linear-maps 의 (2)로 얻는다. 출처는 축소의 어림을 연쇄법칙으로 φ′_y(x) = A⁻¹(A − f′(x)) 를 구한 뒤 'As V is a ball, it is convex. Hence' 로 얻고(p.52), 이 항목은 볼록집합 위의 평균값 부등식의 (4)를 T = A 로 써서 φ 를 미분하지 않고 얻는다. 출처는 g 의 미분가능을 'As k goes to 0, so does h' 라는 극한으로 마치고 g 의 연속을 'it is differentiable' 로 얻으며, 이 항목은 (4)의 립시츠 어림으로 ε–δ 꼴의 미분 조건을 직접 확인한다. (5)는 출처 p.54 의 문단('The function f(x) := x³ is an open mapping from ℝ to ℝ and is globally one-to-one with a continuous inverse, although the inverse is not differentiable at x = 0')이 가리키는 현상을 일반으로 진술한 것이다. 출처 연습문제 8.3.7 a)(p.45: 전단사 f : ℝⁿ → ℝⁿ 과 f⁻¹ 이 모든 점에서 미분가능하면 모든 점에서 f′(p) 가 가역임을 보이고 (f⁻¹)′(f(p)) 를 구하라. 힌트는 x = f⁻¹(f(x)) 를 보라)는 (5)와 같은 결론을 ℝⁿ 전체의 전단사에서 묻는다. 반례 '예시의 사상의 점 (1/2, 1/2)'은 출처 Example 8.5.3(p.54: f(x, y) = (x, xy) 는 도함수가 가역이 아닌 y 축 위에서 정리가 성립하지 않는다)과 같은 발상이다. 확인 질문 '예시의 사상에서 (1)의 $V$를 $\\mathbb{R}^2$ 전체로 잡을 수 있는가?'는 출처 Example 8.5.4(p.54: 도함수가 모든 점에서 가역이어도 f 는 '2 대 1' 일 수 있다)와 같은 발상이고, 출처 연습문제 8.5.3(p.58: (eˣ cos y, eˣ sin y) 는 모든 점에서 도함수가 가역이지만 단사가 아니다)도 같은 결론을 묻는다. 이 사이트 리만 적분 강의의 '역함수의 미분'의 (4)는 구간 위의 실함수에 대한 같은 꼴의 정리이고, 그 항목의 별명 '역함수 정리'는 그 1변수판을 가리킨다."
   - ref: trench-real-analysis
-    loc: "6.3 The Inverse Function Theorem, Theorem 6.3.4, Corollary 6.3.5, trench_real_analysis.tex:29444–29483; Example 6.3.10, tex:29486–29536; Theorem 6.3.3 과 그 증명, tex:28915–29219; 6.2 Continuity and Differentiability of Transformations, Lemma 6.2.6, tex:27549–27561; 연습문제 6.3.10, 6.3.20, tex:29647–29660, 29806–29840"
+    loc: "6.3 The Inverse Function Theorem, Theorem 6.3.4, Corollary 6.3.5, trench_real_analysis.tex:29444–29484; Example 6.3.2, tex:28341–28369; Example 6.3.6, tex:28866–28913; Example 6.3.10, tex:29486–29536; Theorem 6.3.3 과 그 증명, tex:28915–29219; 6.2 Continuity and Differentiability of Transformations, Lemma 6.2.6, tex:27549–27562; 연습문제 6.3.10, 6.3.20, tex:29647–29660, 29806–29840"
     checked: original
-    note: "출처 Theorem 6.3.4(tex:29450)는 열린 S 의 모든 점에서 JF(X) ≠ 0 을 가정하고 X₀ ∈ S 의 열린 근방 N 위에서 F 가 regular(단사, 연속미분가능, 야코비 행렬식이 0 이 아님)이며 F(N) 이 열려 있고 G = F_N⁻¹ 이 연속미분가능하고 G′(U) = [F′(X)]⁻¹ 라는 것이다. Corollary 6.3.5(tex:29474)는 한 점 X₀ 에서 JF(X₀) ≠ 0 만 가정하는 꼴로 (1)과 같고, 그 증명(tex:29480–29481)은 JF(X₀) 를 'J𝐅′(𝐗₀)' 로 적는다. 출처는 정리를 Lemma 6.2.6(tex:27549: 근방에서 |F(X) − F(Y)| ≥ (r − ε)|X − Y|, r = 1/‖F′(X₀)⁻¹‖)과 Theorem 6.3.3(tex:28915: regular 인 F 에 대해 F(S) 가 열려 있고 역이 연속미분가능)으로 증명한다. (4)의 첫째 부등식은 Lemma 6.2.6 에서 ε = r/2 로 둔 꼴이다. Theorem 6.3.3 의 증명은 F(S) 가 열려 있다는 것을 축소 사상 대신 닫힌 공 위에서 |U − F(X)|² 의 최솟값을 잡는 논법으로 보이고(tex:28935–29037), 역의 연속을 (6.3.25)의 |G(U) − G(U₀)| ≤ |U − U₀|/λ 로 얻는다. 이것은 (4)의 둘째 부등식과 같은 꼴이다. 같은 증명(tex:29074–29092)은 G 가 미분가능하다면 연쇄법칙에 의해 G′(U₀)F′(X₀) = I 여야 한다고 적으며, (5)의 증명은 같은 논법이다. 예시 '두 이차식 성분의 사상'은 출처 Example 6.3.10(tex:29486–29536: 다항식 성분의 사상 F 에서 역 G 를 구하지 않고 G′(U₀) = [F′(X₀)]⁻¹ 를 계산한다)과 같은 발상이고, 연습문제 6.3.20(tex:29806: 한 점 근처의 역의 가지를 가장 잘 어림하는 아핀 사상을 구하라. (b)는 (x²y + xy, 2xy + xy²) 와 X₀ = (1, 1))과 같은 종류의 물음이다. 확인 질문 '가역인 선형사상 $T$와 $b \\in \\mathbb{R}^n$에 대하여 $f(x) = Tx + b$이면 (1)의 $V$, $W$, $g$를 어떻게 잡을 수 있는가?'는 출처 연습문제 6.3.10(tex:29647: 선형 변환의 역과 그 도함수를 구하라)을 아핀 사상으로 물은 것과 같은 발상이다."
+    note: "출처 Theorem 6.3.4(tex:29450)는 열린 S 의 모든 점에서 JF(X) ≠ 0 을 가정하고 X₀ ∈ S 의 열린 근방 N 위에서 F 가 regular(단사, 연속미분가능, 야코비 행렬식이 0 이 아님)이며 F(N) 이 열려 있고 G = F_N⁻¹ 이 연속미분가능하고 G′(U) = [F′(X)]⁻¹ 라는 것이다. Corollary 6.3.5(tex:29474)는 한 점 X₀ 에서 JF(X₀) ≠ 0 만 가정하는 꼴로 (1)과 같고, 그 증명(tex:29481–29484)은 JF(X₀) 를 'J𝐅′(𝐗₀)' 로 적는다. 출처는 정리를 Lemma 6.2.6(tex:27549: 근방에서 |F(X) − F(Y)| ≥ (r − ε)|X − Y|, r = 1/‖F′(X₀)⁻¹‖)과 Theorem 6.3.3(tex:28915: regular 인 F 에 대해 F(S) 가 열려 있고 역이 연속미분가능)으로 증명한다. (4)의 첫째 부등식은 Lemma 6.2.6 에서 ε = r/2 로 둔 꼴이다. Theorem 6.3.3 의 증명은 F(S) 가 열려 있다는 것을 축소 사상 대신 닫힌 공 위에서 |U − F(X)|² 의 최솟값을 잡는 논법으로 보이고(tex:28935–29037), 역의 연속을 (6.3.25)의 |G(U) − G(U₀)| ≤ |U − U₀|/λ 로 얻는다. 이것은 (4)의 둘째 부등식과 같은 꼴이다. 같은 증명(tex:29074–29092)은 G 가 미분가능하다면 연쇄법칙에 의해 G′(U₀)F′(X₀) = I 여야 한다고 적으며, (5)의 증명은 같은 논법이다. 예시 '두 이차식 성분의 사상'은 출처 Example 6.3.10(tex:29486–29536: 다항식 성분의 사상 F 에서 역 G 를 구하지 않고 G′(U₀) = [F′(X₀)]⁻¹ 를 계산한다)과 같은 발상이고, 연습문제 6.3.20(tex:29806: 한 점 근처의 역의 가지를 가장 잘 어림하는 아핀 사상을 구하라. (b)는 (x²y + xy, 2xy + xy²) 와 X₀ = (1, 1))과 같은 종류의 물음이다. 확인 질문 '가역인 선형사상 $T$와 $b \\in \\mathbb{R}^n$에 대하여 $f(x) = Tx + b$이면 (1)의 $V$, $W$, $g$를 어떻게 잡을 수 있는가?'는 출처 연습문제 6.3.10(tex:29647: 선형 변환의 역과 그 도함수를 구하라)을 아핀 사상으로 물은 것과 같은 발상이고, 출처 Example 6.3.2(tex:28341: 선형 변환 (x − y, x + y) 가 단사이고 상이 ℝ² 임을 보이고 역을 식으로 구한다)와 Example 6.3.6(tex:28866: 그 변환의 야코비 행렬식이 2 이므로 ℝ² 위에서 regular 이다)과 같은 종류의 대상이다. 확인 질문 '예시의 사상에서 (1)의 $V$를 $\\mathbb{R}^2$ 전체로 잡을 수 있는가?'는 출처 Theorem 6.3.4 앞 문단(tex:29445–29448: Example 6.3.4, 6.3.5 는 S 위에서 JF(X) ≠ 0 이어도 F 가 S 위에서 역을 갖지 않을 수 있음을 보이고, 다음 정리는 국소적으로 역이 있음을 보인다)과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-02 자기 검토와 지휘자의 확인(Lebl 8.5.1소절 원문 대조, 예의 행렬식 재계산). 자기 검토에서 A_y 가 가역이 아닐 때 거짓이던 직관 문장 1건과 설명 문장 5건, 메모 2건을 고쳤다."
 added: 2026-12-02
@@ -100,8 +100,10 @@ $$
 이다. 이것을 (ㄴ)이라 부른다. $u = f(x) - f(x') - A(x - x')$으로 두면 $A^{-1}$의 선형성과 $A^{-1} \circ A = i_{\mathbb{R}^n}$에 의해 $x - x' = A^{-1}(A(x - x')) = A^{-1}(f(x) - f(x')) - A^{-1}u$이다. 삼각부등식과 (ㄴ)에 의해
 $$
 \begin{aligned}
-\lVert x - x' \rVert &\le c \lVert f(x) - f(x') \rVert + c\lVert u \rVert \\
-&\le c \lVert f(x) - f(x') \rVert + \tfrac{1}{2}\lVert x - x' \rVert
+&\lVert x - x' \rVert \\
+&\le c \lVert f(x) - f(x') \rVert + c\lVert u \rVert \\
+&\le c \lVert f(x) - f(x') \rVert \\
+&\quad + \tfrac{1}{2}\lVert x - x' \rVert
 \end{aligned}
 $$
 이고, 양변에서 $\frac{1}{2}\lVert x - x' \rVert$를 빼고 $2$를 곱하면 $\lVert x - x' \rVert \le 2c\lVert f(x) - f(x') \rVert$이다.
@@ -114,7 +116,8 @@ $x \in C$에서의 값이 $\psi(x) = x + A^{-1}(y - f(x))$인 함수 $\psi : C \
 $$
 \begin{aligned}
 &\psi(x_1) - \psi(x_2) \\
-&\quad = (x_1 - x_2) - A^{-1}(f(x_1) - f(x_2)) \\
+&\quad = (x_1 - x_2) \\
+&\qquad - A^{-1}(f(x_1) - f(x_2)) \\
 &\quad = (-1)A^{-1}w
 \end{aligned}
 $$
@@ -122,7 +125,8 @@ $$
 $$
 \begin{aligned}
 &\lVert \psi(x_1) - x_0 \rVert \\
-&\quad \le \lVert \psi(x_1) - \psi(x_0) \rVert + \lVert \psi(x_0) - x_0 \rVert \\
+&\quad \le \lVert \psi(x_1) - \psi(x_0) \rVert \\
+&\qquad + \lVert \psi(x_0) - x_0 \rVert \\
 &\quad \le \tfrac{1}{2} r + c\lVert y - y_0 \rVert \\
 &\quad < \tfrac{1}{2} r + \tfrac{1}{2} r = r
 \end{aligned}
@@ -138,7 +142,8 @@ $$
 \begin{aligned}
 &g(y + k) - g(y) - Sk \\
 &\quad = h - S\bigl(f(x + h) - f(x)\bigr) \\
-&\quad = (-1)S\bigl(f(x + h) - f(x) - Df(x)h\bigr)
+&\quad = (-1)S\bigl(f(x + h) - f(x) \\
+&\qquad - Df(x)h\bigr)
 \end{aligned}
 $$
 이다. 연산자 노름 (2)에 의해
