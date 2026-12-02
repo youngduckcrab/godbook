@@ -5,11 +5,10 @@ summary: 표본공간이 유한집합이나 가산 무한 집합인 확률을 �
 level: undergrad
 order: 12
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, riemann-integral, series-and-power-series, lebesgue-integration, combinatorics-and-graphs]
+requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series, lebesgue-integration, combinatorics-and-graphs]
 status: in-progress
 planned_units:
   - 세기
-  - 조건부 확률과 독립
   - 확률변수와 분포
   - 기댓값
   - 분산과 공분산
