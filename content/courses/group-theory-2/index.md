@@ -1,13 +1,13 @@
 ---
 title: 군론 2
 title_en: Group Theory II
-summary: 부분집합으로 생성한 부분군과 동형 정리, 이면체군과 사원수군, 직곱, 유한 아벨군의 기본정리, 치환의 위수와 켤레류, 교대군의 단순성, 위수가 작은 군을 다루는 강의입니다.
 level: undergrad
 order: 9
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois]
 status: in-progress
 planned_units:
+  - 유한 아벨군의 기본정리
   - 교대군의 단순성
   - 위수가 작은 군
 ---
