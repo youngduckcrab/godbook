@@ -9,7 +9,6 @@ requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, m
 status: in-progress
 planned_units:
   - 편도함수와 야코비 행렬
-  - 평균값 부등식과 이계 편도함수
   - 역함수 정리와 음함수 정리
 ---
 

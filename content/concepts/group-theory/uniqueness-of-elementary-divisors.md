@@ -11,9 +11,9 @@ requires: [set, subset, finite-set, number-of-elements-is-unique, disjoint-union
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "13.1절 Finite Abelian Groups, Theorem 13.4, Example 13.5 (p.159–160); 9.2절 Direct Products, Example 9.20 (p.119); 13.3 Reading Questions, 1–2 (p.165); 13.4 Exercises, 연습문제 1–3 (p.165); 14.5 Exercises, 연습문제 21 (p.180); 15.2절 Example 15.12 (p.184)"
+    loc: "13.1절 Finite Abelian Groups, Theorem 13.4, Example 13.5 (p.159–160); 9.2절 Direct Products, Example 9.20 (p.119); 13.3 Reading Questions, 1–2 (p.165); 13.4 Exercises, 연습문제 1–3 (p.165); 14.5 Exercises, 연습문제 21 (p.180); 15.2절 Example 15.12 (p.184); 15.4 Exercises, 연습문제 16 (p.187)"
     checked: original
-    note: "출처에는 이 유일성이 없다(검색어 'unique', 'uniquely', 'up to isomorphism', 'elementary divisor', 'invariant' 를 책 전체에서 찾고 13장 본문과 연습문제 13.4 를 처음부터 읽고 연습문제 14.5, 15.4 에서 'abelian', 'isomorph' 가 든 문항을 읽었다. 'up to isomorphism' 17건은 모두 분류를 묻거나 예고하는 문장이다). Example 13.5(p.159–160)의 위수 540 의 '여섯 가지', 읽기 문제 13.3.1–2(p.165, 위수 200, 729 인 아벨군의 개수), 연습문제 13.4.1–3(p.165), 연습문제 14.5.21(p.180, 위수 pⁿ 인 아벨군의 개수가 S_n 의 켤레류의 개수와 같다), Example 15.12(p.184, 위수 99 인 군은 Z₃ × Z₃ × Z₁₁ 이거나 Z₉ × Z₁₁)는 기본 인자의 꼴이 다른 직곱이 동형이 아니라는 것을 말없이 쓴다. 이 항목은 그것을 셈 불변량으로 증명한다. 진술은 소수의 거듭제곱마다 나오는 횟수의 일치까지이고, 열의 길이가 같다는 것과 재배열은 진술하지 않는다. 증명은 이 사이트가 썼다. 반례 '$\\mathbb{Z}_6$의 두 열'이 쓰는 ℤ₂ × ℤ₃ ≅ ℤ₆ 은 출처 Example 9.20(p.119)과 같다."
+    note: "출처에는 이 유일성이 없다(검색어 'unique', 'uniquely', 'up to isomorphism', 'elementary divisor', 'invariant' 를 책 전체에서 찾고 13장 본문과 연습문제 13.4 를 처음부터 읽고 연습문제 14.5, 15.4 에서 'abelian', 'isomorph' 가 든 문항을 읽었다. 'up to isomorphism' 17건은 군의 분류를 묻거나 예고하는 문장이거나, 순환군·불 대수·분해체에 관한 문장이다). Example 13.5(p.159–160)의 위수 540 의 '여섯 가지', 읽기 문제 13.3.1–2(p.165, 위수 200, 729 인 아벨군의 개수), 연습문제 13.4.1–3(p.165), 연습문제 14.5.21(p.180, 위수 pⁿ 인 아벨군의 개수가 S_n 의 켤레류의 개수와 같다), Example 15.12(p.184, 위수 99 인 군은 Z₃ × Z₃ × Z₁₁ 이거나 Z₉ × Z₁₁), 연습문제 15.4.16(p.187, 위수 175 인 군을 동형인 것끼리 분류하라)의 답이 겹치지 않는다는 것은 기본 인자의 꼴이 다른 직곱이 동형이 아니라는 것에 기대고, 출처는 그것을 진술하지 않는다. 이 항목은 그것을 셈 불변량으로 증명한다. 진술은 소수의 거듭제곱마다 나오는 횟수의 일치까지이고, 열의 길이가 같다는 것과 재배열은 진술하지 않는다. 증명은 이 사이트가 썼다. 반례 '$\\mathbb{Z}_6$의 두 열'이 쓰는 ℤ₂ × ℤ₃ ≅ ℤ₆ 은 출처 Example 9.20(p.119)과 같다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(떼어 내기 (2)의 조건, 'invariant factor' 등이 출처에 없음을 직접 검색, 예의 불변 인자·기본 인자 재계산). 독립 검토 없음"
 added: 2026-12-02
