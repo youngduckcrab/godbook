@@ -1,0 +1,10 @@
+type: book
+authors: [David Guichard]
+title: An Introduction to Combinatorics and Graph Theory
+edition: "2025년 1월 4일에 원본에서 컴파일한 PDF(표지 다음 줄 'This copy of the text was compiled from source at 14:26 on 1/4/2025'). 판 번호는 적혀 있지 않다"
+year: 2025
+publisher: "저자가 Whitman College 에서 공개하는 교재"
+url: https://www.whitman.edu/mathematics/cgt_online/book/
+access: open
+license: "CC BY-NC-SA 3.0 (표지 다음 쪽의 허락 문구)"
+note: "저자가 무료로 공개하는 교재이다. https://www.whitman.edu/mathematics/cgt_online/cgt.pdf (155쪽, sha256 08145cac8e2bad7f5ffb40a7ca534bf9108da4af6cdb7521a3f5d6a997a3864a)를 기준으로 한다. 표지 다음 쪽이 이 책이 Creative Commons Attribution-NonCommercial-ShareAlike License(http://creativecommons.org/licenses/by-nc-sa/3.0/)로 허락된다고 적고, 판 번호 대신 컴파일한 날짜를 적는다. 인쇄 쪽 번호와 PDF 쪽 번호가 같다. 정의·정리·따름정리·보조정리·예는 절마다 한 번호를 함께 쓰고(예: Theorem 1.2.7), 연습문제는 절 끝 'Exercises' 묶음에서 1부터 센다. 그래프는 고리와 다중변을 허락하는 일반 그래프로 정의하고(5.1절), 단순 그래프는 그 특수한 경우이다. 생성함수는 실함수의 멱급수로 다룬다(3장)."
