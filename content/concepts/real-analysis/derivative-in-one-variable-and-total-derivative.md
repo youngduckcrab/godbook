@@ -13,7 +13,7 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "8.3절 8.3.1소절 The derivative, Definition 8.3.1 앞의 문단 (p.35); 8.3.3소절 Gradients, curves, and directional derivatives, 곡선의 문단 (p.41); 8.2절 8.2.4소절 연습문제 8.2.6 a) (p.32)"
     checked: original
-    note: "출처(p.35)는 1변수 함수의 미분계수 a 를 h 를 ah 로 보내는 L(ℝ¹, ℝ¹) 의 원소로 보자고 하고, 이 생각으로 다변수의 미분을 정의한다. 출처(p.41)는 열린구간 (a, b) 위의 미분가능한 곡선에서 L(ℝ¹) 과 ℝ, L(ℝ¹, ℝⁿ) 과 ℝⁿ 을 같은 것으로 보아 γ′(t) 를 연산자이면서 벡터로 다루고 이것을 'slight abuse of notation' 이라 적는다. 이 사이트는 ℝ 과 ℝ¹ 을 같은 것으로 보지 않으므로, 구간의 점 t 를 te₁ 로 바꿔 ℝ¹ 에 옮긴 정의역 위에서 옮긴 사상의 전미분이 h 를 h₁γ′(t) 로 보낸다는 것을 (2)로 증명한다. (2)의 (i)은 출처 연습문제 8.2.6 a)(p.32: x 를 xa 로 보내는 A ∈ L(ℝ, ℝⁿ) 의 연산자 노름은 ‖a‖)가 다루는 사상을 ℝ 대신 ℝ¹ 위에서 적은 것이다. 출처 8.3.3소절(p.41)의 곡선은 열린구간 (a, b) 위의 것이고, 이 항목도 정의역을 ℝ 의 열린집합인 구간으로 둔다."
+    note: "출처(p.35)는 1변수 함수의 미분계수 a 를 h 를 ah 로 보내는 L(ℝ¹, ℝ¹) 의 원소로 보자고 하고, 이 생각으로 다변수의 미분을 정의한다. 출처(p.41)는 열린구간 (a, b) 위의 미분가능한 곡선에서 L(ℝ¹) 과 ℝ, L(ℝ¹, ℝⁿ) 과 ℝⁿ 을 같은 것으로 보아 γ′(t) 를 연산자이면서 벡터로 다루고 이것을 'slight abuse of notation' 이라 적는다. 이 사이트는 ℝ 과 ℝ¹ 을 같은 것으로 보지 않으므로, 구간의 점 t 를 te₁ 로 바꿔 ℝ¹ 에 옮긴 정의역 위에서 옮긴 사상의 전미분이 h 를 h₁γ′(t) 로 보낸다는 것을 (2)로 증명한다. (2)의 (i)은 출처 연습문제 8.2.6 a)(p.32: x 를 xa 로 보내는 A ∈ L(ℝ, ℝⁿ) 의 연산자 노름은 ‖a‖)가 다루는 사상을 ℝ 대신 ℝ¹ 위에서 적은 것이고, 확인 질문 '곡선 $\\gamma : \\mathbb{R} \\to \\mathbb{R}^3$가 $\\gamma(t) = (t, -t, 2t)$이면 $\\lVert D\\hat{\\gamma}(te_1) \\rVert_{\\mathrm{op}}$은?'은 그 연습문제를 a = (1, −1, 2) 에 쓰는 것과 같은 발상이다. 출처 8.3.3소절(p.41)의 곡선은 열린구간 (a, b) 위의 것이고, 이 항목도 정의역을 ℝ 의 열린집합인 구간으로 둔다."
   - ref: trench-real-analysis
     loc: "5.3 Partial Derivatives and the Differential, Example 5.3.7, trench_real_analysis.tex:23204–23231"
     checked: original

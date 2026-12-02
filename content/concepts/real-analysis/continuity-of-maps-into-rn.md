@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처 Proposition 8.2.4(p.22)는 유한차원 노름 공간 사이의 선형사상이 연산자 노름을 상수로 하는 립시츠 함수라는 것이다. 이 항목의 (4)의 (iii)은 그 상수 대신 행렬의 프로베니우스 노름(선형대수 3 의 bound-for-matrix-times-vector)을 쓴다. 출처는 Proposition 8.3.9 의 증명(p.40)에서 'Taking a limit in ℝᵐ is the same as taking the limit in each component separately' 라고 성분별로 보는 것을 근거를 들지 않고 쓴다. 예시 '행렬로 주어진 선형사상의 어림'은 출처 8.2.2소절(p.26)의 어림 ‖A‖ ≤ √(Σ (a_{i,j})²) 를 한 행렬에 쓴 것과 같은 발상이다."
   - ref: lebl-basic-analysis
-    loc: "7.5절 7.5.4소절 Uniform continuity, Example 7.5.13 (p.292)"
+    loc: "3.2절 3.2.3소절 Discontinuous functions, Example 3.2.10 (p.125); 3.2.4소절 연습문제 3.2.7 (p.128); 7.5절 7.5.1소절 Continuity, Example 7.5.3 (p.288), Example 7.5.4 (p.289); 7.5.4소절 Uniform continuity, Example 7.5.13 (p.292)"
     checked: original
-    note: "(4)에서 립시츠 어림으로 연속을 얻는 것은 출처 Example 7.5.13(p.292: 립시츠 함수는 고르게 연속이고 δ = ε/K 로 잡는다)과 같은 논법이고, 이 사이트에서는 lipschitz-map 의 (3)이다."
+    note: "(4)에서 립시츠 어림으로 연속을 얻는 것은 출처 Example 7.5.13(p.292: 립시츠 함수는 고르게 연속이고 δ = ε/K 로 잡는다)과 같은 논법이고, 이 사이트에서는 lipschitz-map 의 (3)이다. 출처 Example 7.5.4(p.289)는 거리공간에서 ℂ 로 가는 함수가 한 점에서 연속인 것은 정확히 실수부와 허수부가 그 점에서 연속일 때라는 것을 수열로 보이고, 이것은 (1)을 m = 2 에서 복소수로 적은 꼴이다. 예시 '성분이 곱, 합, 노름인 사상'의 첫째·둘째 성분은 출처 Example 7.5.3(p.288: ℝ² 위의 두 변수 다항식은 연속이다)의 다항식과 같은 대상이다. 반례 '노름이 상수인데 0 에서 연속이 아닌 사상'의 성분 함수 f₁ 은 출처 Example 3.2.10(p.125: x < 0 이면 −1, x ≥ 0 이면 1 인 함수는 0 에서 연속이 아니다)의 함수와 같은 대상이다. (5)는 출처 연습문제 3.2.7(p.128: S ⊂ ℝ 위의 연속함수를 A ⊂ S 로 제한한 함수는 연속이다)을 거리공간과 한 점의 꼴로 적은 것이다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(성분 비교 부등식의 경계, 동일시 대신 거리 보존 전단사). 독립 검토 없음"
 added: 2026-12-01

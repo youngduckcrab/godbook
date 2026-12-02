@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, fi
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "8.3절 8.3.1소절 The derivative, Proposition 8.3.6 (p.37); 8.3.2소절 Partial derivatives, Proposition 8.3.9 의 증명 (pp.39–40); 8.3.5소절 연습문제 8.3.4, 8.3.13 (pp.43–45)"
+    loc: "8.3절 8.3.1소절 The derivative, Example 8.3.4 (pp.36–37), Proposition 8.3.6 (p.37); 8.3.2소절 Partial derivatives, Proposition 8.3.9 의 증명 (pp.39–40); 8.3.5소절 연습문제 8.3.3, 8.3.4, 8.3.13 (pp.43–45)"
     checked: original
-    note: "(1)은 출처 Proposition 8.3.6(p.37)이고 증명의 길(오차의 삼각부등식과 |α| 배)이 같다. 출처는 몫의 극한으로 적고, 이 항목은 ε 를 나눠 주는 부등식으로 적는다. (2)의 성분 판정은 출처 Proposition 8.3.9 의 증명(pp.39–40)이 'Taking a limit in ℝᵐ is the same as taking the limit in each component separately' 라고 적고 쓰는 사실을 전미분의 꼴로 진술한 것이다. ⇐ 방향에서 성분마다의 δ 를 모으는 단계는 유한 열 보조정리로 δ 의 열을 얻고 그 최솟값을 잡는다. (5)는 출처 연습문제 8.3.4(p.43: 1변수 함수 f, g 로 h(x, y) = (f(x), g(y)) 의 미분을 정의로 구하라)와 8.3.13(p.45: (x, y + φ(x)) 의 미분)처럼 성분으로 만든 사상의 전미분을 구할 때 쓰는 꼴이다."
+    note: "(1)은 출처 Proposition 8.3.6(p.37)이고 증명의 길(오차의 삼각부등식과 |α| 배)이 같다. 출처는 몫의 극한으로 적고, 이 항목은 ε 를 나눠 주는 부등식으로 적는다. (2)의 성분 판정은 출처 Proposition 8.3.9 의 증명(pp.39–40)이 'Taking a limit in ℝᵐ is the same as taking the limit in each component separately' 라고 적고 쓰는 사실을 전미분의 꼴로 진술한 것이다. ⇐ 방향에서 성분마다의 δ 를 모으는 단계는 유한 열 보조정리로 δ 의 열을 얻고 그 최솟값을 잡는다. (5)는 출처 연습문제 8.3.4(p.43: 1변수 함수 f, g 로 h(x, y) = (f(x), g(y)) 의 미분을 정의로 구하라)와 8.3.13(p.45: (x, y + φ(x)) 의 미분)처럼 성분으로 만든 사상의 전미분을 구할 때 쓰는 꼴이다. 예시 '좌표의 곱과 합으로 만든 사상'은 출처 Example 8.3.4(pp.36–37: 성분이 1 + x + 2y + x², 2x + 3y + xy 인 사상의 원점에서의 미분)와 연습문제 8.3.3(p.43)처럼 성분이 다항식 꼴인 사상의 미분을 구하는 것과 같은 발상이다."
   - ref: trench-real-analysis
-    loc: "5.3 Partial Derivatives and the Differential, Theorem 5.3.9, trench_real_analysis.tex:23265–23276; 5.4 The Chain Rule and Taylor's Theorem, Definition 5.4.1, tex:24062–24071; 6.2 Continuity and Differentiability of Transformations, Theorem 6.2.2 와 그 증명, tex:27108–27174"
+    loc: "5.3 Partial Derivatives and the Differential, Theorem 5.3.9, trench_real_analysis.tex:23265–23276; 5.4 The Chain Rule and Taylor's Theorem, Definition 5.4.1, tex:24062–24071; 6.2 Continuity and Differentiability of Transformations, Theorem 6.2.2 와 그 증명, tex:27108–27174, Example 6.2.2, tex:27187–27218; 연습문제 6.2.2, tex:27902–27931"
     checked: original
-    note: "출처 Theorem 5.3.9(tex:23265)는 실숫값 함수 f, g 에 대해 f + g, fg, f/g 의 미분가능과 미분형식 d(fg) = f(X₀)dg + g(X₀)df 를 진술하고, 증명은 Theorem 5.3.2 와 5.3.7 에 맡긴다. 이 항목 (4)의 실숫값 함수의 곱이 그 둘째 식과 같은 내용이다. 몫은 이 항목이 다루지 않는다. 출처 Definition 5.4.1(tex:24062)은 벡터값 함수의 미분가능을 성분 함수마다의 미분가능으로 정의하고, Theorem 6.2.2(tex:27108)가 그것을 행렬 꼴과 잇는다. 이 항목은 미분가능을 전미분으로 정의하므로, 출처의 정의에 해당하는 것이 (2)의 판정이다."
+    note: "출처 Theorem 5.3.9(tex:23265)는 실숫값 함수 f, g 에 대해 f + g, fg, f/g 의 미분가능과 미분형식 d(fg) = f(X₀)dg + g(X₀)df 를 진술하고, 증명은 Theorem 5.3.2 와 5.3.7 에 맡긴다. 이 항목 (4)의 실숫값 함수의 곱이 그 둘째 식과 같은 내용이다. 몫은 이 항목이 다루지 않는다. 출처 Definition 5.4.1(tex:24062)은 벡터값 함수의 미분가능을 성분 함수마다의 미분가능으로 정의하고, Theorem 6.2.2(tex:27108)가 그것을 행렬 꼴과 잇는다. 이 항목은 미분가능을 전미분으로 정의하므로, 출처의 정의에 해당하는 것이 (2)의 판정이다. 예시 '좌표의 곱과 합으로 만든 사상'은 출처 Example 6.2.2(tex:27187: 성분이 x² + 2xy + z 등인 사상의 미분 행렬을 성분의 편도함수로 구한다)와 연습문제 6.2.2 (b)(tex:27919: 성분이 2x² + xy + 1, xy, x² + y² 인 사상)처럼 성분이 다항식 꼴인 사상의 미분 행렬을 성분마다 구하는 것과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(특수형의 정의역 r = ρ(‖v‖ + 1)⁻¹ 의 경계 v = 0 대입, 뒤 단원 경로 확인). 독립 검토 없음"
 added: 2026-12-01
