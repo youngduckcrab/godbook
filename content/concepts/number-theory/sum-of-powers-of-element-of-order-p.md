@@ -11,9 +11,9 @@ requires: [prime-number, divisibility, well-ordering-principle, prime-power-divi
 proof: full
 sources:
   - ref: stein-elementary-number-theory
-    loc: 4.4절 A Proof of Quadratic Reciprocity Using Gauss Sums, Lemma 4.4.7 (p.83), Lemma 4.4.8 (p.84). 4.2절 Example 4.2.4 (pp.74–75). 4.6절 Exercise 4.4 (p.90)
+    loc: 4.4절 A Proof of Quadratic Reciprocity Using Gauss Sums, Definition 4.4.1 뒤 문단 (p.81), Lemma 4.4.7 (p.83), Lemma 4.4.8 (p.84). 4.2절 Example 4.2.4 (pp.74–75). 4.6절 Exercise 4.4 (p.90)
     checked: original
-    note: "출처 Lemma 4.4.7(p.83)은 복소수 ζ = e^(2πi/p) 와 정수 a 에 대하여 Σ_{n=0}^{p−1} ζ^(an) 이 a ≡ 0 (mod p) 이면 p, 아니면 0 이라고 진술하고, 항이 모두 1 인 경우와 xᵖ − 1 = (x − 1)(x^(p−1) + ⋯ + x + 1) 에 x = ζ^a 를 넣어 ζ^a − 1 로 나누는 경우로 증명한다. 이 항목의 (1)은 같은 진술을 위수가 p 인 원소를 갖는 임의의 체에서 한 것이고, 합 p 는 정수배 p·1 로, 나눗셈은 정역의 소거로 바꿨다. Lemma 4.4.8(p.84)은 a = x − y 로 둔 꼴이다. (2)는 (1)에서 첫 항을 뗀 꼴이다. 예시 '법 11에서 위수가 5인 원소의 거듭제곱의 합'이 쓰는 3⁵ ≡ 1 (mod 11) 과 반례 '다섯제곱이 1이 아닌 원소의 거듭제곱 다섯 개'의 2⁵ ≡ −1 (mod 11) 은 출처 Example 4.2.4(pp.74–75)가 법 11 에서 a⁵ 를 늘어놓을 때 적은 값이다. 확인 질문 '$\\operatorname{ord}(\\zeta) = 3$일 때 $\\zeta^2$을 $1$과 $\\zeta$로 나타내라.'는 출처 연습문제 4.4(p.90)의 힌트가 다루는 위수 3 인 원소와 같은 대상이다."
+    note: "출처 Lemma 4.4.7(p.83)은 복소수 ζ = e^(2πi/p) 와 정수 a 에 대하여 Σ_{n=0}^{p−1} ζ^(an) 이 a ≡ 0 (mod p) 이면 p, 아니면 0 이라고 진술하고, 항이 모두 1 인 경우와 xᵖ − 1 = (x − 1)(x^(p−1) + ⋯ + x + 1) 에 x = ζ^a 를 넣어 ζ^a − 1 로 나누는 경우로 증명한다. 이 항목의 (1)은 같은 진술을 위수가 p 인 원소를 갖는 임의의 체에서 한 것이고, 합 p 는 정수배 p·1 로, 나눗셈은 정역의 소거로 바꿨다. Lemma 4.4.8(p.84)은 a = x − y 로 둔 꼴이다. (2)는 (1)에서 첫 항을 뗀 꼴이다. 예시 '법 11에서 위수가 5인 원소의 거듭제곱의 합'이 쓰는 3⁵ ≡ 1 (mod 11) 과 반례 '다섯제곱이 1이 아닌 원소의 거듭제곱 다섯 개'의 2⁵ ≡ −1 (mod 11) 은 출처 Example 4.2.4(pp.74–75)가 법 11 에서 a⁵ 를 늘어놓을 때 적은 값이다. 확인 질문 '$\\operatorname{ord}(\\zeta) = 3$일 때 $\\zeta^2$을 $1$과 $\\zeta$로 나타내라.'는 출처 연습문제 4.4(p.90)의 힌트가 다루는 위수 3 인 원소와 같은 대상이고, 출처 Definition 4.4.1 뒤 문단(p.81)이 원시 세제곱근의 예로 드는 ζ = (√−3 − 1)/2 와도 같은 대상(위수 3 인 원소)이다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(이차 상호법칙 증명 통독: 프로베니우스 계산, 오일러 판정법을 법 q 에, 소거와 ±1 의 합동). 독립 검토 없음"
 added: 2026-12-01
