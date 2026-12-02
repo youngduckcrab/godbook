@@ -13,7 +13,7 @@ sources:
   - ref: fuglede-basic-topology
     loc: "Paths and path-connectedness 절: 볼록집합의 예 (content/connectedness.tex:170–178); Connected components and path-connected components 절: 예 (279–281)"
     checked: original
-    note: "출처 예(279–281)는 ℝⁿ 의 열린 부분집합이 모두 국소 경로연결이고 그래서 ℝⁿ 의 열린 부분집합에서 연결과 경로연결이 같다고 증명 없이 적는다. 이 사이트에는 일반 ℝⁿ 이 없으므로, 이 항목은 (1)의 거리공간 꼴로 증명하고 ℝ, ℝ × ℝ, ℂ 에 쓴다. 출처의 볼록집합 예(170–178)는 ℝⁿ 의 공 B(x, r) 이 볼록이라 경로연결이라고 적는다. 이 항목의 (3)은 공을 최대 거리 d_max 의 공, 곧 두 열린구간의 곱으로 잡아 경로연결을 얻는다(product-of-path-connected-spaces 의 (4)). 유클리드 거리의 공이 경로연결이라는 것은 이 항목이 쓰지 않는다."
+    note: "출처 예(279–281)는 ℝⁿ 의 열린 부분집합이 모두 국소 경로연결이고 그래서 ℝⁿ 의 열린 부분집합에서 연결과 경로연결이 같다고 증명 없이 적는다. 이 강의와 그 선행 강의에는 일반 ℝⁿ 이 없으므로, 이 항목은 (1)의 거리공간 꼴로 증명하고 ℝ, ℝ × ℝ, ℂ 에 쓴다. 출처의 볼록집합 예(170–178)는 ℝⁿ 의 공 B(x, r) 이 볼록이라 경로연결이라고 적는다. 이 항목의 (3)은 공을 최대 거리 d_max 의 공, 곧 두 열린구간의 곱으로 잡아 경로연결을 얻는다(product-of-path-connected-spaces 의 (4)). 유클리드 거리의 공이 경로연결이라는 것은 이 항목이 쓰지 않는다."
   - ref: lebl-basic-analysis-2
     loc: "8.1.4절 Convexity 의 첫 문단 (p.16); 9.3절 Path independence 의 path connected 의 정의와 각주 (p.83), 연습문제 9.3.8, 9.3.9 (p.89)"
     checked: original
