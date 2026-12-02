@@ -11,9 +11,9 @@ requires: [set, subset, finite-set, number-of-elements-is-unique, subset-of-fini
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "13.1절 Finite Abelian Groups, Theorem 13.4 (p.159); 13.4 Exercises, 연습문제 1–3 (p.165)"
+    loc: "13.1절 Finite Abelian Groups, Theorem 13.4 (p.159); 13.4 Exercises, 연습문제 1–3 (p.165); 9.4 Exercises, 연습문제 16(a) (p.122); 9.2절 Example 9.20, Theorem 9.21 (p.119); 3.5 Exercises, 연습문제 34 (p.42)"
     checked: original
-    note: "출처에는 불변 인자의 꼴도 그 유일성도 없다(검색어 'invariant factor', 'invariant', 'unique', 'uniquely', 'up to isomorphism', 'divides the next' 를 책 전체에서 찾고 13장 본문과 연습문제 13.4 를 처음부터 읽었다). 출처의 Theorem 13.4(p.159)는 기본 인자 꼴의 존재만 진술하고, 연습문제 13.4.1–3(p.165)이 '동형인 것을 빼고' 아벨군을 모두 찾게 할 때 서로 다른 직곱이 동형이 아니라는 것은 말없이 쓰인다. 진술과 증명(셈 불변량과 '끝쪽에 모인 번호의 집합'의 비교, 소수의 거듭제곱으로 나누어떨어짐 판정)은 이 사이트가 썼다. 예시 '$\\mathbb{Z}_2 \\times \\mathbb{Z}_{12}$와 $\\mathbb{Z}_4 \\times \\mathbb{Z}_6$'의 두 군 가운데 ℤ₄ × ℤ₆ 은 출처 연습문제 9.4.16(a)(p.122, 원소 (3, 4) 의 위수)의 군과 같다."
+    note: "출처에는 불변 인자의 꼴도 그 유일성도 없다(검색어 'invariant factor', 'invariant', 'unique', 'uniquely', 'up to isomorphism', 'divides the next' 를 책 전체에서 찾고 13장 본문과 연습문제 13.4 를 처음부터 읽었다). 출처의 Theorem 13.4(p.159)는 기본 인자 꼴의 존재만 진술하고, 연습문제 13.4.1–3(p.165)이 '동형인 것을 빼고' 아벨군을 모두 찾게 할 때 그 답이 겹치지 않는다는 것은 서로 다른 직곱이 동형이 아니라는 것에 기대고, 출처는 그것을 진술하지 않는다. 진술과 증명(셈 불변량과 '끝쪽에 모인 번호의 집합'의 비교, 소수의 거듭제곱으로 나누어떨어짐 판정)은 이 사이트가 썼다. 예시 '$\\mathbb{Z}_2 \\times \\mathbb{Z}_{12}$와 $\\mathbb{Z}_4 \\times \\mathbb{Z}_6$'의 두 군 가운데 ℤ₄ × ℤ₆ 은 출처 연습문제 9.4.16(a)(p.122, 원소 (3, 4) 의 위수)의 군과 같다. 반례 '사슬 조건이 없는 열 $2, 3$과 $6$'이 쓰는 ℤ₂ × ℤ₃ ≅ ℤ₆ 은 출처 Example 9.20(p.119)과 같다. 확인 질문 '원소가 $p^2$개($p$는 소수)인 아벨군 $G$의 불변 인자의 열이 $p, p$이면 $G$는 순환군인가?'는 모든 원소의 위수가 원소의 개수보다 작아 순환군이 아님을 보이는 것으로, 출처 Theorem 9.21 의 증명(p.119, gcd(m, n) = d > 1 이면 Z_m × Z_n 의 모든 원소가 mn/d 번 더해 0 이 되어 생성원이 없다)과 같은 발상이고, p = 3 인 경우는 출처 연습문제 3.5.34(p.42, Z₃ × Z₃ 이 Z₉ 와 다른 군임을 보여라)와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(떼어 내기 (2)의 조건, 'invariant factor' 등이 출처에 없음을 직접 검색, 예의 불변 인자·기본 인자 재계산). 독립 검토 없음"
 added: 2026-12-02

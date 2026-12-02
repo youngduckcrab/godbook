@@ -11,9 +11,9 @@ requires: [set, subset, finite-set, number-of-elements-is-unique, adding-or-remo
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "13.1절 Finite Abelian Groups, Theorem 13.4 와 Example 13.5 (p.159–160); 13.4 Exercises, 연습문제 1–3 (p.165)"
+    loc: "13.1절 Finite Abelian Groups, Theorem 13.4 와 Example 13.5 (p.159–160); 13.4 Exercises, 연습문제 1–3 (p.165); 3.3절 Example 3.28 (p.39); 9.2절 Example 9.15 (p.118)"
     checked: original
-    note: "출처는 유한 아벨군의 기본정리(Theorem 13.4, p.159)의 존재만 진술하고 직곱의 꼴이 하나로 정해진다는 것을 진술하지 않으며, 셈 불변량에 해당하는 수도 두지 않는다(검색어 'unique', 'up to isomorphism', 'invariant', 'number of elements of order' 를 책 전체에서 찾고 13장 본문과 연습문제 13.4 를 처음부터 읽었다). 그런데 Example 13.5(p.159–160)는 위수 540 인 아벨군을 여섯 가지 직곱으로 '분류'하고, 연습문제 13.4.1–3(p.165)은 위수 40 이하, 200, 720 인 아벨군을 '동형인 것을 빼고' 모두 찾게 한다. 이 물음들은 서로 다른 직곱이 동형이 아니라는 것을 말없이 쓴다. 이 항목과 이 단원의 두 유일성 정리는 그 빈 곳을 채우려고 이 사이트가 둔 것이고, '셈 불변량'이라는 이름과 기호 ν_{p,k}(G) 도 이 사이트가 붙였다. 증명은 이 사이트가 썼다. 예시 '$\\mathbb{Z}_2 \\times \\mathbb{Z}_8$과 $\\mathbb{Z}_4 \\times \\mathbb{Z}_4$'의 두 군은 연습문제 13.4.1 이 찾게 하는 위수 16 인 아벨군에 든다."
+    note: "출처는 유한 아벨군의 기본정리(Theorem 13.4, p.159)의 존재만 진술하고 직곱의 꼴이 하나로 정해진다는 것을 진술하지 않으며, 셈 불변량에 해당하는 수도 두지 않는다(검색어 'unique', 'up to isomorphism', 'invariant', 'number of elements of order' 를 책 전체에서 찾고 13장 본문과 연습문제 13.4 를 처음부터 읽었다). 그런데 Example 13.5(p.159–160)는 위수 540 인 아벨군을 여섯 가지 직곱으로 '분류'하고, 연습문제 13.4.1–3(p.165)은 위수 40 이하, 200, 720 인 아벨군을 '동형인 것을 빼고' 모두 찾게 한다. 이 물음들의 답이 겹치지 않는다는 것은 서로 다른 직곱이 동형이 아니라는 것에 기대고, 출처는 그것을 진술하지 않는다. 이 항목과 이 단원의 두 유일성 정리는 그것을 증명하려고 이 사이트가 둔 것이고, '셈 불변량'이라는 이름과 기호 ν_{p,k}(G) 도 이 사이트가 붙였다. 증명은 이 사이트가 썼다. 예시 '$\\mathbb{Z}_2 \\times \\mathbb{Z}_8$과 $\\mathbb{Z}_4 \\times \\mathbb{Z}_4$'의 두 군은 연습문제 13.4.1 이 찾게 하는 위수 16 인 아벨군에 든다. 반례 '원소가 $4$개인 두 아벨군의 $\\nu_{2,1}$'의 ℤ₄ 와 ℤ₂ × ℤ₂ 는 출처 Example 3.28(p.39, 진부분군의 개수로 둘이 다른 군임을 보인다)과 Example 9.15(p.118, ℤ₂ × ℤ₂ 의 항등원이 아닌 원소는 모두 위수가 2 이고 ℤ₄ 는 순환군이라 둘이 동형이 아니다)와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(떼어 내기 (2)의 조건, 'invariant factor' 등이 출처에 없음을 직접 검색, 예의 불변 인자·기본 인자 재계산). 독립 검토 없음"
 added: 2026-12-02
