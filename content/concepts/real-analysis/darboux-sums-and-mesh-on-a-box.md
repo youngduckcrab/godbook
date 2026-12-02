@@ -91,7 +91,8 @@ $$
 13. (작은 상자마다 정한 점의 값) $f : R \to \mathbb{R}$가 유계이고 $\mathbf{P}$가 $R$의 분할이며, 함수 $\xi : \Lambda(\mathbf{P}) \to \mathbb{R}^n$이 모든 $\alpha$에서 $\xi(\alpha) \in R_\alpha$를 만족한다고 하자. 그러면
     $$
     \begin{aligned}
-    L(\mathbf{P}, f) &\le \sum_{\alpha \in \Lambda(\mathbf{P})} f(\xi(\alpha)) \operatorname{vol}(R_\alpha) \\
+    L(\mathbf{P}, f) &\le \sum_{\alpha \in \Lambda(\mathbf{P})} \\
+    &\qquad f(\xi(\alpha)) \operatorname{vol}(R_\alpha) \\
     &\le U(\mathbf{P}, f)
     \end{aligned}
     $$
@@ -175,7 +176,8 @@ In (6)–(11), $f : R \to \mathbb{R}$ is bounded.
 13. (Values at prescribed points of the subboxes) Let $f : R \to \mathbb{R}$ be bounded, let $\mathbf{P}$ be a partition of $R$, and let $\xi : \Lambda(\mathbf{P}) \to \mathbb{R}^n$ be a function with $\xi(\alpha) \in R_\alpha$ for every $\alpha$. Then
     $$
     \begin{aligned}
-    L(\mathbf{P}, f) &\le \sum_{\alpha \in \Lambda(\mathbf{P})} f(\xi(\alpha)) \operatorname{vol}(R_\alpha) \\
+    L(\mathbf{P}, f) &\le \sum_{\alpha \in \Lambda(\mathbf{P})} \\
+    &\qquad f(\xi(\alpha)) \operatorname{vol}(R_\alpha) \\
     &\le U(\mathbf{P}, f),
     \end{aligned}
     $$
