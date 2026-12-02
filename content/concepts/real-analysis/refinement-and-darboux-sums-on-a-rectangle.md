@@ -11,11 +11,11 @@ requires: [real-order-axioms, order-properties-of-reals, upper-bound-and-supremu
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "10.1.2 소절, Definition 10.1.4, Proposition 10.1.5 와 그 증명, 그림 10.2 (p.93–94), Proposition 10.1.6 의 증명 (p.94–95)"
+    loc: "10.1.2 소절, Definition 10.1.4, Proposition 10.1.5 와 그 증명, 그림 10.2 (p.93–94), Proposition 10.1.6 의 증명 (p.94–95); 10.1.3 소절, Proposition 10.1.12 의 증명 (p.96)"
     checked: original
-    note: "(1)의 바깥쪽 두 부등식은 출처 Proposition 10.1.5(p.93, 세분 P̃ 에 대해 L(P, f) ≤ L(P̃, f), U(P̃, f) ≤ U(P, f))의 n = 2 판이고, (2)는 출처가 Proposition 10.1.6 의 증명(p.94–95)에서 P̃_k = P_k ∪ Q_k 로 공통 세분을 만들어 얻는 L(P, f) ≤ U(Q, f) 이다. 출처는 Proposition 10.1.5 를 R_k 의 부분집합인 세분의 작은 직사각형의 첨자 전체 I_k 를 두고 R_k = ⋃_{j∈I_k} R̃_j, V(R_k) = Σ_{j∈I_k} V(R̃_j) 를 써서 증명하고, 상합 쪽은 'the second follows similarly' 로 둔다. Definition 10.1.4 뒤 문단(p.93)은 'subrectangles of P are unions of subrectangles of P̃' 라고 적는다. 이 항목은 그 첨자 집합을 쓰지 않고, 한 변씩 세분한 뒤 다르부 합을 한 변수의 다르부 합으로 쓰는 식(darboux-sums-on-a-rectangle 의 (8))과 1차원의 세분 정리(refinement-and-darboux-sums 의 (2))로 증명한다. 상합 쪽도 적었다."
+    note: "(1)의 바깥쪽 두 부등식은 출처 Proposition 10.1.5(p.93, 세분 P̃ 에 대해 L(P, f) ≤ L(P̃, f), U(P̃, f) ≤ U(P, f))의 n = 2 판이고, (2)는 출처가 Proposition 10.1.6 의 증명(p.94–95)에서 P̃_k = P_k ∪ Q_k 로 공통 세분을 만들어 얻는 L(P, f) ≤ U(Q, f) 이다. 출처는 Proposition 10.1.5 를 R_k 의 부분집합인 세분의 작은 직사각형의 첨자 전체 I_k 를 두고 R_k = ⋃_{j∈I_k} R̃_j, V(R_k) = Σ_{j∈I_k} V(R̃_j) 를 써서 증명하고, 상합 쪽은 'the second follows similarly' 로 둔다. Definition 10.1.4 뒤 문단(p.93)은 'subrectangles of P are unions of subrectangles of P̃' 라고 적는다. (3)은 출처 Proposition 10.1.12 의 증명(p.96)이 P 와 Q 의 공통 세분 P̃ 에 대해 적는 U(P̃, f) − L(P̃, f) ≤ U(P, f) − L(Q, f) 의 P = Q 인 경우와 같은 부등식이다. 이 항목은 그 첨자 집합을 쓰지 않고, 한 변씩 세분한 뒤 다르부 합을 한 변수의 다르부 합으로 쓰는 식(darboux-sums-on-a-rectangle 의 (8))과 1차원의 세분 정리(refinement-and-darboux-sums 의 (2))로 증명한다. 상합 쪽도 적었다."
   - ref: trench-real-analysis
-    loc: "7.1 Definition and Existence of the Multiple Integral, Example 7.1.2, trench_real_analysis.tex:31692–31770; Lemma 7.1.6, trench_real_analysis.tex:31775–31790; Theorem 7.1.7, trench_real_analysis.tex:31905–31917"
+    loc: "7.1 Definition and Existence of the Multiple Integral, Example 7.1.2, trench_real_analysis.tex:31692–31770; Lemma 7.1.6, trench_real_analysis.tex:31775–31795; Theorem 7.1.7, trench_real_analysis.tex:31905–31915"
     checked: original
     note: "Trench 의 Lemma 7.1.6 은 각 변의 분할에 점을 r_j 개 더한 세분 P′ 에 대해 S(P) ≥ S(P′) 와 함께 S(P′) 가 S(P) 보다 얼마 이상 작아지지 않는지를 ‖P‖ 로 어림하고, Theorem 7.1.7(하적분 ≤ 상적분)의 증명은 연습문제 7.1.8 로 둔다. 이 항목의 (1)은 그 첫 부등식만 진술한다. 예시 '세로 방향을 반으로 가른 세분'의 f(x, y) = x − y 는 Example 7.1.2(x + y 의 상합과 하합을 작은 직사각형의 모서리의 값으로 구한다)와 같은 발상의 계산이다."
 status: reviewed

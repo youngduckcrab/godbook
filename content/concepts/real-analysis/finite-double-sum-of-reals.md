@@ -11,17 +11,17 @@ requires: [double-sum-interchange, prime-number, well-ordering-principle, mathem
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "10.1.1 소절, Definition 10.1.1 뒤의 문단 (p.92); 10.1.2 소절, Proposition 10.1.5 의 증명 (p.93–94); 10.2절, Theorem 10.2.2 의 증명 (p.105)"
+    loc: "10.1.1 소절, Definition 10.1.1 뒤의 문단 (p.92); 10.1.2 소절, Proposition 10.1.5 의 증명 (p.93–94); 10.2절, Theorem 10.2.2 의 증명 (p.105); 11.3.4 소절, Theorem 11.3.5 와 그 앞 문단 (p.157)"
     checked: original
-    note: "출처는 다음 세 곳에서 두 첨자에 걸친 유한 합을 다시 묶거나 순서를 바꾸어 쓴다. 10.1.1 소절의 Definition 10.1.1 뒤 문단(p.92)은 분할의 작은 직사각형이 원래 직사각형을 덮고 그 부피의 합이 원래 직사각형의 부피라는 것을 'left to reader' 로 두고, Proposition 10.1.5 의 증명(p.93–94)은 Σ_{k=1}^N Σ_{j∈I_k} 를 Σ_{j=1}^{Ñ} 로 바꿔 쓴다. Theorem 10.2.2 의 증명(p.105)은 L((P, P′), f) = Σ_{i=1}^N Σ_{j=1}^K m_{i,j}V(R_i × R′_j) 를 Σ_{i=1}^N (Σ_{j=1}^K m_{i,j}V(R′_j)) V(R_i) 로 고쳐 쓰는데, 이것은 이 항목의 (4)의 꼴이다. 이 항목의 진술과 증명은 이 사이트가 썼고, 합은 리만 적분 강의의 실수의 유한 합(finite-sum-of-reals)이다."
+    note: "출처는 다음 세 곳에서 두 첨자에 걸친 유한 합을 다시 묶거나 순서를 바꾸어 쓴다. 10.1.1 소절의 Definition 10.1.1 뒤 문단(p.92)은 분할의 작은 직사각형이 원래 직사각형을 덮고 그 부피의 합이 원래 직사각형의 부피라는 것을 'left to reader' 로 두고, Proposition 10.1.5 의 증명(p.93–94)은 Σ_{k=1}^N Σ_{j∈I_k} 를 Σ_{j=1}^{Ñ} 로 바꿔 쓴다. Theorem 10.2.2 의 증명(p.105)은 L((P, P′), f) = Σ_{i=1}^N Σ_{j=1}^K m_{i,j}V(R_i × R′_j) 를 Σ_{i=1}^N (Σ_{j=1}^K m_{i,j}V(R′_j)) V(R_i) 로 고쳐 쓰는데, 이것은 이 항목의 (4)의 꼴이다. 11.3.4 소절의 Theorem 11.3.5(Fubini for sums, p.157)는 복소수의 이중수열에서 각 k 의 Σ_m |a_{k,m}| 과 그 합 Σ_k (Σ_m |a_{k,m}|) 가 수렴하면 두 순서의 이중급수가 같다는 정리이고, 그 앞 문단은 실수 급수의 경우가 1권 Exercise 2.6.15 였다고 적는다. 이 항목의 (1)은 두 첨자의 범위가 유한한 경우이다. 이 항목의 진술과 증명은 이 사이트가 썼고, 합은 리만 적분 강의의 실수의 유한 합(finite-sum-of-reals)이다."
   - ref: lebl-basic-analysis
     loc: 2.6절, Exercise 2.6.15 (p.112)
     checked: original
     note: "Exercise 2.6.15(p.112, 'Tonelli/Fubini for sums')는 두 첨자가 모두 끝없이 이어지는 이중급수에서 순서를 바꾸는 문제이다. 이 항목의 (1)은 두 첨자의 범위가 유한한 경우이다."
   - ref: trench-real-analysis
-    loc: "7.1 Definition and Existence of the Multiple Integral, Example 7.1.2, trench_real_analysis.tex:31692–31745; 연습문제 7.1.3, trench_real_analysis.tex:32767–32808"
+    loc: "7.1 Definition and Existence of the Multiple Integral, Example 7.1.1, trench_real_analysis.tex:31414–31526; Example 7.1.2, trench_real_analysis.tex:31692–31745; 연습문제 7.1.3, trench_real_analysis.tex:32767–32808"
     checked: original
-    note: "Example 7.1.2 의 풀이는 Σ_{i=1}^r Σ_{j=1}^s (x_i² − x_{i−1}²)(y_j − y_{j−1}) 같은 이중 합을 두 유한 합의 곱 Σ_{i=1}^r (x_i² − x_{i−1}²) Σ_{j=1}^s (y_j − y_{j−1}) 으로 적는다. 이것은 이 항목의 (3)의 꼴이다. 연습문제 7.1.3(줄 32767–32808)의 '증명'도 리만 합 Σ_{i=1}^r Σ_{j=1}^s f(ξ_i)g(η_j)(x_i − x_{i−1})(y_j − y_{j−1}) 를 두 리만 합의 곱 σ_1σ_2 로 적는데, 이것도 (3)의 꼴이다. 확인 질문 '$\\sum_{i=1}^{3} \\sum_{j=1}^{2} ij$의 값은?'은 (3)으로 이중 합을 두 합의 곱으로 바꾸는 계산이라 같은 꼴을 쓴다."
+    note: "Example 7.1.1 의 풀이(줄 31480–31509)는 Σ_{i=1}^r Σ_{j=1}^s x̄_i(x_i − x_{i−1})(y_j − y_{j−1}) 같은 이중 합을 두 유한 합의 곱 [Σ_{i=1}^r x̄_i(x_i − x_{i−1})][Σ_{j=1}^s (y_j − y_{j−1})] 으로 적고, Example 7.1.2 의 풀이도 상합의 이중 합을 Σ_{i=1}^r (x_i² − x_{i−1}²) Σ_{j=1}^s (y_j − y_{j−1}) 같은 두 유한 합의 곱으로 나눠 적는다. 이것은 이 항목의 (3)의 꼴이다. 연습문제 7.1.3(줄 32767–32808)의 '증명'도 리만 합 Σ_{i=1}^r Σ_{j=1}^s f(ξ_i)g(η_j)(x_i − x_{i−1})(y_j − y_{j−1}) 를 두 리만 합의 곱 σ_1σ_2 로 적는데, 이것도 (3)의 꼴이다. 확인 질문 '$\\sum_{i=1}^{3} \\sum_{j=1}^{2} ij$의 값은?'은 (3)으로 이중 합을 두 합의 곱으로 바꾸는 계산이라 같은 꼴을 쓴다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(반복 하한 등식, 퇴화 경우 배제 a < b·c < d). 독립 검토 없음"
 added: 2026-12-01

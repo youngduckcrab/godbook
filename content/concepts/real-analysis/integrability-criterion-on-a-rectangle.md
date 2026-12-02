@@ -13,11 +13,11 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "10.1.3 소절, Proposition 10.1.12 와 그 증명 (p.96); 10.1.6 소절, Exercise 10.1.11 (p.102)"
     checked: original
-    note: "(1)은 출처 Proposition 10.1.12(p.96)의 n = 2 판이다. 출처는 첫 방향을 'the infimum of U(P, f) − L(Q, f) is zero' 에서 공통 세분을 잡아 보이고, 둘째 방향을 하적분과 상적분의 차가 U(P, f) − L(P, f) < ε 이하라는 것으로 보인다. 이 항목은 첫 방향을 riemann-integral-on-a-rectangle 의 (4)의 가까운 분할로 보인다. (2)–(5)는 리만 적분 강의의 integrability-criterion 의 (2)–(5)를 직사각형에 다시 진술한 것이다. 반례 '모든 분할에서 차가 넓이인 함수'는 출처 Exercise 10.1.11 b)(p.102, x ∈ ℚ 이거나 y ∈ ℚ 이면 1 인 함수가 적분가능하지 않음을 보이라)와 같은 발상이다."
+    note: "(1)은 출처 Proposition 10.1.12(p.96)의 n = 2 판이다. 출처는 첫 방향을 'the infimum of U(P, f) − L(Q, f) is zero' 에서 공통 세분을 잡아 보이고, 둘째 방향을 상적분과 하적분의 차가 U(P, f) − L(P, f) 이하이고 이것이 ε 보다 작다는 것으로 보인다. 이 항목은 첫 방향을 riemann-integral-on-a-rectangle 의 (4)의 가까운 분할로 보인다. (2)–(5)는 리만 적분 강의의 integrability-criterion 의 (2)–(5)를 직사각형에 다시 진술한 것이다. 반례 '모든 분할에서 차가 넓이인 함수'는 출처 Exercise 10.1.11 b)(p.102, x ∈ ℚ 이거나 y ∈ ℚ 이면 1 인 함수가 적분가능하지 않음을 보이라)와 같은 발상이다."
   - ref: trench-real-analysis
-    loc: "7.1 Definition and Existence of the Multiple Integral, Theorem 7.1.12, trench_real_analysis.tex:31995–32010; Example 7.1.2, trench_real_analysis.tex:31692–31770"
+    loc: "7.1 Definition and Existence of the Multiple Integral, Theorem 7.1.12, trench_real_analysis.tex:31995–32004; Example 7.1.2, trench_real_analysis.tex:31692–31770; 연습문제 7.1.6, trench_real_analysis.tex:32821–32834"
     checked: original
-    note: "Trench 의 Theorem 7.1.12 는 (1)과 같은 판정이고 증명은 연습문제 7.1.12 로 둔다. 예시 '두 변수의 합의 적분'은 Example 7.1.2(일반 [a, b] × [c, d] 위의 x + y 의 하적분과 상적분이 (d − c)(b² − a²)/2 + (b − a)(d² − c²)/2 라는 것)를 [0, 1] × [0, 1] 의 균등 분할로 계산한 것과 같은 발상이다. 확인 질문 '$[0, 1] \\times [0, 1]$ 위의 $f(x, y) = 3x - y$와 균등 분할의 쌍 ($P_N$, $P_N$)에서 상합과 하합의 차는?'도 한 변수씩의 함수의 합이라 모서리에서 최솟값과 최댓값이 나온다는 같은 발상을 쓴다."
+    note: "Trench 의 Theorem 7.1.12 는 (1)과 같은 판정이고 증명은 연습문제 7.1.12 로 둔다. 예시 '두 변수의 합의 적분'은 Example 7.1.2(일반 [a, b] × [c, d] 위의 x + y 의 하적분과 상적분이 (d − c)(b² − a²)/2 + (b − a)(d² − c²)/2 라는 것)를 [0, 1] × [0, 1] 의 균등 분할로 계산한 것과 같은 발상이다. 확인 질문 '$[0, 1] \\times [0, 1]$ 위의 $f(x, y) = 3x - y$와 균등 분할의 쌍 ($P_N$, $P_N$)에서 상합과 하합의 차는?'도 한 변수씩의 함수의 합이라 모서리에서 최솟값과 최댓값이 나온다는 같은 발상을 쓴다. 연습문제 7.1.6 은 [a, b] × [c, d] 위에서 두 성분이 유리수인지 무리수인지에 따라 0, 1, 2, 3 을 갖는 함수의 상적분과 하적분을 묻는데, 반례 '모든 분할에서 차가 넓이인 함수'는 성분이 유리수인지로 값을 정해 작은 직사각형마다 상한과 하한이 벌어지게 하는 같은 발상이다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(최대·최소점 없는 연속함수 적분가능성, 퇴화 직사각형 배제의 메모). 독립 검토 없음"
 added: 2026-12-01
