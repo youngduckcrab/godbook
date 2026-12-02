@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "(1)은 출처 Theorem 8.3.7(p.38)이고 출처도 f(U) ⊂ V 를 가정한다. 출처의 증명은 k = f(p + h) − f(p) 로 두고 몫을 k = 0 인 경우와 아닌 경우로 나눈 뒤, 'Because f is continuous at p, k goes to 0 as h goes to 0' 로 g 의 몫이 0 으로 간다고 하고, ‖f(p + h) − f(p)‖/‖h‖ 가 'stays bounded' 라는 것으로 마무리한다. 이 항목은 몫을 쓰지 않으므로 경우를 나누지 않고, '전미분가능하면 연속'의 (1)의 어림 ‖k‖ ≤ (‖Df(p)‖_op + 1)‖h‖ 로 ‖k‖ 를 g 의 δ 안에 넣는다. 출처는 정리 앞 문단에서 선형사상이 자기 자신의 미분이고 합성 BA 도 그렇다는 것을 들어 이 정리를 소개한다."
   - ref: trench-real-analysis
-    loc: "5.4 The Chain Rule and Taylor's Theorem, Theorem 5.4.3 과 그 증명, 연습문제 5.4.1, 5.4.2, trench_real_analysis.tex:24141–24158, 25284–25330; 6.2 Continuity and Differentiability of Transformations, Theorem 6.2.8, tex:27726–27745"
+    loc: "5.4 The Chain Rule and Taylor's Theorem, Theorem 5.4.3 과 그 증명, 연습문제 5.4.1, 5.4.2, trench_real_analysis.tex:24141–24217, 25284–25340; 6.2 Continuity and Differentiability of Transformations, Theorem 6.2.8 과 그 증명, tex:27726–27802"
     checked: original
     note: "출처 Theorem 5.4.3(tex:24141)은 실숫값 f 와 벡터값 G 의 합성 h = f ∘ G 에 대해 d_{U₀}h = Σ f_{x_i}(X₀) d_{U₀}g_i 를 진술하고, 증명 첫머리에서 U₀ 가 h 의 정의역의 내부의 점이라는 것을 연습문제 5.4.1(tex:25284)로 돌린다. 이 항목 (4)가 같은 일(f 의 값이 g 의 정의역에 드는 p 의 근방)을 진술로 둔다. (5)의 실숫값 꼴이 Theorem 5.4.3 과 같은 내용이다. 출처 Theorem 6.2.8(tex:27726)은 벡터값 사상의 연쇄법칙을 행렬의 곱 H′(U₀) = F′(G(U₀))G′(U₀) 과 미분의 합성으로 진술하고, 성분마다 Theorem 5.4.3 을 써서 증명한다. 이 항목 (3)이 그 행렬 꼴이다. 예시 '합성을 두 가지로 미분하기'는 출처 연습문제 5.4.2(tex:25292: 연쇄법칙으로, 그리고 h 를 직접 써서 d_{U₀}h 를 구하라)와 같은 발상이다."
 status: reviewed

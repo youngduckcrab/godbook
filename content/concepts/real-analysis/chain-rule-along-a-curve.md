@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, in
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "8.3절 8.3.3소절 Gradients, curves, and directional derivatives, 곡선 위의 합성과 방향 미분의 문단 (pp.41–42); 8.3.5소절 연습문제 8.3.1 (p.43); 8.4절 8.4.1소절 Bounding the derivative, Proposition 8.4.2 의 증명 (p.46)"
+    loc: "8.3절 8.3.3소절 Gradients, curves, and directional derivatives, 곡선 위의 합성과 방향 미분의 문단 (pp.41–42); 8.3.2소절 Partial derivatives, Proposition 8.3.9 (p.39); 8.3.5소절 연습문제 8.3.1 (p.43); 8.4절 8.4.1소절 Bounding the derivative, Proposition 8.4.2 의 증명 (p.46)"
     checked: original
-    note: "(1)과 (2)는 출처(p.41)가 열린구간 위의 미분가능한 곡선 γ 와 미분가능한 f : U → ℝ 에 대해 g(t) = f(γ(t)) 가 미분가능하고 g′(t) = f′(γ(t))γ′(t) 라고 적는 것을, 곡선의 미분과 전미분을 같은 것으로 보지 않고 벡터값 f 와 구간의 끝점까지 넓혀 진술한 것이다. 출처는 g 가 미분가능하다는 것을 따로 증명하지 않고 g′(t) 를 수로 보아 계산하며, 이 항목은 곡선의 미분가능의 ε–δ 꼴과 전미분의 미분 조건으로 직접 증명한다. (3)은 출처(pp.41–42)가 단위벡터 u 와 γ(t) = x + tu 로 방향 미분 D_u f(x) 를 정의하고 그 값을 계산하는 것과 같은 계산을 단위벡터로 제한하지 않은 v 에 대해 진술한 것이다. (4)는 출처 Proposition 8.4.2 의 증명(p.46)이 (1 − t)p + tq 를 따라 f 를 미분해 f′((1 − t)p + tq)(q − p) 를 얻는 단계와 같은 내용이다. 확인 질문 '같은 점에서 같은 미분계수를 갖는 두 곡선을 따라가면 무엇이 같은가?'는 출처 연습문제 8.3.1(p.43)과 같은 발상이다."
+    note: "(1)과 (2)는 출처(p.41)가 열린구간 위의 미분가능한 곡선 γ 와 미분가능한 f : U → ℝ 에 대해 g(t) = f(γ(t)) 가 미분가능하고 g′(t) = f′(γ(t))γ′(t) 라고 적는 것을, 곡선의 미분과 전미분을 같은 것으로 보지 않고 벡터값 f 와 구간의 끝점까지 넓혀 진술한 것이다. 출처는 g 가 미분가능하다는 것을 따로 증명하지 않고 g′(t) 를 수로 보아 계산하며, 이 항목은 곡선의 미분가능의 ε–δ 꼴과 전미분의 미분 조건으로 직접 증명한다. (3)은 출처(pp.41–42)가 단위벡터 u 와 γ(t) = x + tu 로 방향 미분 D_u f(x) 를 정의하고 그 값을 계산하는 것과 같은 계산을 단위벡터로 제한하지 않은 v 에 대해 진술한 것이다. (4)는 출처 Proposition 8.4.2 의 증명(p.46)이 (1 − t)p + tq 를 따라 f 를 미분해 f′((1 − t)p + tq)(q − p) 를 얻는 단계와 같은 내용이다. 확인 질문 '같은 점에서 같은 미분계수를 갖는 두 곡선을 따라가면 무엇이 같은가?'는 출처 연습문제 8.3.1(p.43)과 같은 발상이고, 출처(p.42)가 방향 미분의 계산 뒤에 'this computation holds whenever γ is any curve such that γ(0) = x and γ′(0) = u' 라고 적는 것과도 같은 내용이다. 확인 질문 '$f$가 $p$에서 미분가능할 때, $s$에서의 값이 $f(p + se_j)$인 곡선의 $0$에서의 미분계수는 행렬 $[Df(p)]$의 무엇인가?'는 출처(p.41)가 u = e_j 이면 D_u f 가 편도함수 ∂f/∂x_j 라고 적는 것과 Proposition 8.3.9(p.39: f′(p) 의 행렬의 성분은 편도함수)를 함께 쓰는 것과 같은 내용이다."
   - ref: trench-real-analysis
     loc: "5.3 Partial Derivatives and the Differential, Definition 5.3.1, trench_real_analysis.tex:22518–22534; 연습문제 5.3.19 (a), tex:23907–23916"
     checked: original

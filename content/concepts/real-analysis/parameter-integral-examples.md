@@ -11,9 +11,9 @@ requires: [set, subset, function, cartesian-product, real-number-arithmetic, rea
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "9.1.1소절 Exercises, Exercise 9.1.4 (p.68); 10.2.1소절 Exercises, Exercise 10.2.1 (p.107)"
+    loc: "9.1절, Example 9.1.3 (p.67); 9.1.1소절 Exercises, Exercise 9.1.4 (p.68); 10.2.1소절 Exercises, Exercise 10.2.1 (p.107)"
     checked: original
-    note: "(3)은 출처 Exercise 9.1.4(p.68: ∫_0^1 e^{tx} dx 를 계산하고, 부분적분을 쓰지 않고 적분 기호 아래의 미분으로 ∫_0^1 xⁿ eˣ dx 의 공식을 끌어내라)와 같은 발상이고, 이 항목은 n = 1, 2 의 경우를 y 가 0 이 아닌 모든 실수에서 진술한다. 출처는 지수함수를 e^{tx} 로 쓰고, 이 항목은 exp(xy) 로 쓴다. (2)와 (3)의 피적분함수 x exp(xy) 는 출처 Exercise 10.2.1(p.107: ∫_0^1 ∫_{−1}^1 x e^{xy} dx dy 를 간단히 계산하라)의 피적분함수와 같다."
+    note: "(3)은 출처 Exercise 9.1.4(p.68: ∫_0^1 e^{tx} dx 를 계산하고, 부분적분을 쓰지 않고 적분 기호 아래의 미분으로 ∫_0^1 xⁿ eˣ dx 의 공식을 끌어내라)와 같은 발상이고, 이 항목은 n = 1, 2 의 경우를 y 가 0 이 아닌 모든 실수에서 진술한다. 출처는 지수함수를 e^{tx} 로 쓰고, 이 항목은 exp(xy) 로 쓴다. 출처 Example 9.1.3(p.67)도 ∫_0^1 (x − 1)/ln(x) dx 를 구하려고 매개변수 y 를 넣은 g(y) = ∫_0^1 (x^y − 1)/ln(x) dx 를 적분 기호 아래에서 미분하는데, 매개변수를 넣은 적분을 미분해 다른 적분을 구한다는 점에서 (3)과 같은 발상이다. (2)와 (3)의 피적분함수 x exp(xy) 는 출처 Exercise 10.2.1(p.107: ∫_0^1 ∫_{−1}^1 x e^{xy} dx dy 를 간단히 계산하라)의 피적분함수와 같다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(예의 적분값 재계산, 평균값 점을 모으지 않는 라이프니츠 증명). 독립 검토 없음"
 added: 2026-12-01

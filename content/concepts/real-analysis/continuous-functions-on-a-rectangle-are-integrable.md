@@ -11,13 +11,13 @@ requires: [set, subset, function, cartesian-product, real-number-arithmetic, rea
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "10.1.4 소절, 'longest side at most α' 의 정의, Proposition 10.1.14, Theorem 10.1.15 와 그 증명 (p.97–98)"
+    loc: "10.1.4 소절, 'longest side at most α' 의 정의, Proposition 10.1.14, Theorem 10.1.15 와 그 증명 (p.97–98); 10.1.6 소절, Exercise 10.1.3, Exercise 10.1.10 (p.101)"
     checked: original
-    note: "(1)은 출처 Theorem 10.1.15(p.98)의 n = 2 판이다. 출처는 R 이 닫힌 유계 집합이라 콤팩트이므로 f 가 고르게 연속이라는 것(1권 Theorem 7.5.11)에서 ‖x − y‖ < δ 이면 |f(x) − f(y)| < ε/V(R) 인 δ 를 잡고, 가장 긴 변이 δ/√n 보다 짧은 분할을 잡은 뒤, 작은 직사각형마다 f 가 최댓값과 최솟값을 갖는 점 x, y 를 잡아 M_k − m_k = f(x) − f(y) < ε/V(R) 로 마친다. 이 항목은 유클리드 노름 대신 최대 거리 d′ 으로 고른 연속을 쓰므로 √n 이 나오지 않고, 최대점·최소점을 잡는 대신 진동의 동치(darboux-sums-on-a-rectangle 의 (3))로 M_{i,j} − m_{i,j} ≤ ε/((b − a)(d − c)) 를 얻는다. 그래서 결론이 '< ε' 가 아니라 '≤ ε' 이다. 출처는 한 변의 길이가 0 인 직사각형도 허락하는데 그때 V(R) = 0 이어서 ε/V(R) 가 뜻을 잃는다. 이 항목은 a < b, c < d 로 둔다. (2)의 '작은 직사각형의 두 변이 모두 δ 보다 짧다'는 출처의 'longest side at most α'(p.97)와 같은 쪽의 조건이다."
+    note: "(1)은 출처 Theorem 10.1.15(p.98)의 n = 2 판이다. 출처는 R 이 닫힌 유계 집합이라 콤팩트이므로 f 가 고르게 연속이라는 것(1권 Theorem 7.5.11)에서 ‖x − y‖ < δ 이면 |f(x) − f(y)| < ε/V(R) 인 δ 를 잡고, 가장 긴 변이 δ/√n 보다 짧은 분할을 잡은 뒤, 작은 직사각형마다 f 가 최댓값과 최솟값을 갖는 점 x, y 를 잡아 M_k − m_k = f(x) − f(y) < ε/V(R) 로 마친다. 이 항목은 유클리드 노름 대신 최대 거리 d′ 으로 고른 연속을 쓰므로 √n 이 나오지 않고, 최대점·최소점을 잡는 대신 진동의 동치(darboux-sums-on-a-rectangle 의 (3))로 M_{i,j} − m_{i,j} ≤ ε/((b − a)(d − c)) 를 얻는다. 그래서 결론이 '< ε' 가 아니라 '≤ ε' 이다. 출처는 한 변의 길이가 0 인 직사각형도 허락하는데 그때는 V(R) = 0 이어서 ε/V(R) 가 정해지지 않고, 그 경우의 적분가능성은 Exercise 10.1.3(p.101)이 따로 묻는다. 이 항목은 a < b, c < d 로 둔다. (2)의 '작은 직사각형의 두 변이 모두 δ 보다 짧다'는 출처 증명의 'the longest side of every subrectangle is strictly less than δ/√n'(p.98)과 같은 꼴의 조건이고, 'longest side at most α' 는 출처가 그 앞(p.97)에서 정한 말이다. 반례 '연속이 아니어도 적분가능한 함수'의 함수는 [1, 2] × [0, 1] 에서 1, 나머지에서 0 인 함수여서, 출처 Exercise 10.1.10(p.101: 닫힌 직사각형 R 위에서 1, 밖에서 0 인 함수가 닫힌 직사각형 S 위에서 적분가능함을 보이고 적분을 구하라)의 R = [1, 2] × [0, 1], S = [0, 2] × [0, 1] 인 경우와 같은 함수이다."
   - ref: trench-real-analysis
-    loc: "7.1 Definition and Existence of the Multiple Integral, Theorem 7.1.13 과 그 증명, trench_real_analysis.tex:32012–32050"
+    loc: "7.1 Definition and Existence of the Multiple Integral, Theorem 7.1.13 과 그 증명, trench_real_analysis.tex:32012–32050; Theorem 7.1.16, trench_real_analysis.tex:32180–32187; Example 7.1.6, trench_real_analysis.tex:32285–32297; 연습문제 7.1.2, trench_real_analysis.tex:32754–32765"
     checked: original
-    note: "Trench 의 Theorem 7.1.13 도 같은 정리이고, 증명은 고른 연속에서 δ 를 잡고 ‖P‖ < δ/√n 인 분할의 작은 직사각형 R_j 마다 f(X_j) = M_j, f(X′_j) = m_j 인 점을 잡는다(Theorem 5.2.12). 그 증명의 S(P) − s(P) = Σ_{j=1}^n (f(X_j) − f(X′_j))V(R_j) 는 분할이 {R_1, …, R_k} 이므로 위끝이 k 여야 하고, 다음 줄은 Σ_{j=1}^k 로 적는다."
+    note: "Trench 의 Theorem 7.1.13 도 같은 정리이고, 증명은 고른 연속에서 δ 를 잡고 ‖P‖ < δ/√n 인 분할의 작은 직사각형 R_j 마다 f(X_j) = M_j, f(X′_j) = m_j 인 점을 잡는다(Theorem 5.2.12). 그 증명의 S(P) − s(P) = Σ_{j=1}^n (f(X_j) − f(X′_j))V(R_j) 는 분할이 {R_1, …, R_k} 이므로 위끝이 k 여야 하고, 다음 줄은 Σ_{j=1}^k 로 적는다. Theorem 7.1.16 은 zero content 인 집합 밖에서 연속인 유계함수가 적분가능하다는 정리이고, Example 7.1.6 은 [0, 1] × [0, 1] 위에서 선분 y = x 밖에서만 연속인 함수가 그 정리로 적분가능하다고 보인다. 반례 '연속이 아니어도 적분가능한 함수'는 선분 하나 위에서만 연속이 아닌 함수가 적분가능하다는 같은 발상이다. 확인 질문 '$[0, 1] \\times [0, 1]$ 위의 $F(x, y) = xy$는 적분가능한가?'의 함수는 연습문제 7.1.2 b)([0, 1] × [0, 1] 위의 xy 의 적분을 정의로 구하라)와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(최대·최소점 없는 연속함수 적분가능성, 퇴화 직사각형 배제의 메모). 독립 검토 없음"
 added: 2026-12-01

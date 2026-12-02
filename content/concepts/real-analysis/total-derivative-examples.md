@@ -11,9 +11,9 @@ requires: [order-properties-of-reals, absolute-value, inner-product-space, stand
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "8.2절 8.2.1소절 Norms, 점곱의 정의와 그 뒤 문단 (p.20); 8.3절 8.3.5소절 연습문제 8.3.2 (p.43)"
+    loc: "8.2절 8.2.1소절 Norms, 점곱의 정의와 그 뒤 문단 (p.20); 8.3절 8.3.5소절 연습문제 8.3.2 (p.43), 8.3.12 (p.45)"
     checked: original
-    note: "(3)은 출처 연습문제 8.3.2(p.43: √(x² + y²) 로 정한 f : ℝ² → ℝ 가 원점에서 미분가능하지 않음을 보여라)를 일반 ℝⁿ 에서 진술하고 증명한 것이다. (2)의 사상은 출처(p.20)가 점곱을 정의하고 'it is bilinear' 라고 적는 그 사상을 이어 붙인 벡터 위의 함수로 본 것이다."
+    note: "(3)은 출처 연습문제 8.3.2(p.43: √(x² + y²) 로 정한 f : ℝ² → ℝ 가 원점에서 미분가능하지 않음을 보여라)를 일반 ℝⁿ 에서 진술하고 증명한 것이다. (2)의 사상은 출처(p.20)가 점곱을 정의하고 'it is bilinear' 라고 적는 그 사상을 이어 붙인 벡터 위의 함수로 본 것이다. (4)는 출처 연습문제 8.3.12(p.45: 모든 t 에서 ‖f(t)‖ = 1 이면 f′(t) · f(t) = 0)가 곡선에서 쓰는 ‖f‖² 의 미분과 같은 계산을 열린집합 위의 사상에 대해 진술한 것이다."
   - ref: trench-real-analysis
     loc: "5.3 Partial Derivatives and the Differential, 연습문제 5.3.1 (c), 5.3.3 (d), 5.3.16 (c), 5.3.18 (d), trench_real_analysis.tex:23708–23756, 23874–23882, 23891–23905"
     checked: original

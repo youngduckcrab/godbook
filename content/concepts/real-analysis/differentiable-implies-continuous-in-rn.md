@@ -17,7 +17,7 @@ sources:
   - ref: trench-real-analysis
     loc: "5.3 Partial Derivatives and the Differential, Theorem 5.3.7 과 그 증명, 그 뒤 문단, trench_real_analysis.tex:23083–23113"
     checked: original
-    note: "출처 Theorem 5.3.7(tex:23083)은 실숫값 함수에 대해 미분가능하면 연속이라는 것이고, 증명은 슈바르츠 부등식으로 |L(X − X₀)| ≤ M|X − X₀|(M 은 상수 m_i 의 제곱의 합의 제곱근)를 얻은 뒤 |f(X) − f(X₀)| ≤ (M + |E(X)|)|X − X₀| 로 마무리한다. 이 항목 (3)의 어림 |g(p + h) − g(p)| ≤ (‖a‖ + ε)‖h‖ 가 같은 꼴이다. 출처는 그 뒤 문단(tex:23106–23113)에서 식 (5.3.15) 의 xy/(x² + y²) 꼴 함수가 원점에서 연속이 아니어서 미분가능하지 않지만 두 편도함수는 있다는 것을 들어 'the converse of Theorem 5.3.7 is false; that is, a function may have partial derivatives at a point without being differentiable at the point' 라고 적는다."
+    note: "출처 Theorem 5.3.7(tex:23083)은 실숫값 함수에 대해 미분가능하면 연속이라는 것이고, 증명은 슈바르츠 부등식으로 |L(X − X₀)| ≤ M|X − X₀|(M 은 상수 m_i 의 제곱의 합의 제곱근)를 얻은 뒤 |f(X) − f(X₀)| ≤ (M + |E(X)|)|X − X₀| 로 마무리한다. 이 항목 (3)의 어림 |g(p + h) − g(p)| ≤ (‖a‖ + ε)‖h‖ 가 같은 꼴이다. 출처는 그 뒤 문단(tex:23106–23113)에서 식 (5.3.15) 의 xy/(x² + y²) 꼴 함수가 원점에서 연속이 아니어서 미분가능하지 않지만 두 편도함수는 있다는 것을 들어 'the converse of Theorem 5.3.7 is false; that is, a function may have partial derivatives at a point without being differentiable at the point' 라고 적는다. 확인 질문 '$f : \\mathbb{R}^2 \\to \\mathbb{R}$가 $x_1 > 0$이면 $f(x) = 1$이고 그 밖에서는 $f(x) = 0$일 때, $f$는 원점에서 미분가능한가?'는 출처가 그 문단에서 원점에서 연속이 아닌 함수를 Theorem 5.3.7 로 미분가능하지 않다고 판정하는 것과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(특수형의 정의역 r = ρ(‖v‖ + 1)⁻¹ 의 경계 v = 0 대입, 뒤 단원 경로 확인). 독립 검토 없음"
 added: 2026-12-01

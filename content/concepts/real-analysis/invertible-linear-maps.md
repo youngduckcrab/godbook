@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Proposition 8.2.6(pp.23–24)은 유한차원 노름 공간 X 위의 가역 연산자 전체 GL(X) 에 대해 (i) A ∈ GL(X) 이고 ‖A − B‖ < 1/‖A⁻¹‖ 이면 B ∈ GL(X), 특히 GL(X) 는 열려 있다, (ii) A 를 A⁻¹ 로 보내는 함수는 GL(X) 위에서 연속이다를 진술한다. 증명은 x = A⁻¹((A − B)x) + A⁻¹Bx 의 어림으로 B 가 단사임을 보이고 차원으로 전사를 얻으며, ‖A − B‖ < 1/(2‖A⁻¹‖) 이면 ‖B⁻¹‖ ≤ 2‖A⁻¹‖ 이고 B⁻¹ − A⁻¹ = A⁻¹(A − B)B⁻¹ 에서 ‖B⁻¹ − A⁻¹‖ ≤ 2‖A⁻¹‖²‖A − B‖ 를 얻은 뒤 'as B tends to A' 로 연속을 말한다. 이 항목은 같은 길을 따르되, (3)의 어림을 일반의 ‖A − B‖ < 1/‖A⁻¹‖ 에서 ‖B⁻¹‖ ≤ ‖A⁻¹‖(1 − ‖A⁻¹‖‖A − B‖)⁻¹ 로 적고, 연속은 극한 대신 연산자 노름의 성질 (5)의 (i)로 판정한다. 출처는 ‖A⁻¹‖ 로 나누면서 ‖A⁻¹‖ > 0 을 적지 않는다. 이 항목은 (2)에서 그것을 보인다. 이름 GL(X) 와 기호를 두지 않고 '가역 선형사상 전체의 집합'이라 말로 쓴다. 반례 '역의 연산자 노름이 끝없이 커지는 사상들'은 출처 연습문제 8.2.16 b)(p.33: ‖A − B‖ < 1/‖A⁻¹‖ 인 B 들 위에서 ‖B⁻¹‖ 이 유계가 아님을 보여라)와 같은 발상이다. 출처의 ℝ¹ 의 예(p.24: a 가 0 이 아니면 가역이고 a 를 1/a 로 보내는 것이 연속)는 ℝ¹ 위의 사상을 수로 본다."
   - ref: trench-real-analysis
-    loc: "6.2 Continuity and Differentiability of Transformations, 연습문제 6.2.19, trench_real_analysis.tex:28119–28126; 6.1 Linear Transformations and Matrices, 연습문제 6.1.22, tex:26990–27019"
+    loc: "6.2 Continuity and Differentiability of Transformations, 연습문제 6.2.9 (d), trench_real_analysis.tex:27994–27998, 연습문제 6.2.19, tex:28121–28128; 6.1 Linear Transformations and Matrices, 연습문제 6.1.22, tex:26990–27019"
     checked: original
-    note: "출처 연습문제 6.2.19 는 A 가 nonsingular 이면 모든 X, Y 에서 |L(X) − L(Y)| ≥ |X − Y|/‖A⁻¹‖ 를 보이라고 한다. 이 항목 (2)의 둘째 부등식과 같은 내용이다(‖·‖ 는 출처에서 가장 작은 상수로 정한 행렬의 노름이다). 연습문제 6.1.22 는 콤팩트 집합 위에서 성분이 연속이고 점마다 nonsingular 인 행렬 A(X) 에 대해 A⁻¹(X)A(Y) − I 의 성분이 고르게 작아짐을 보이라고 한다. 이 항목 (6)이 다루는 '점마다 가역인 연속 함수의 역'과 같은 대상이다."
+    note: "출처 연습문제 6.2.19 는 A 가 nonsingular 이면 모든 X, Y 에서 |L(X) − L(Y)| ≥ |X − Y|/‖A⁻¹‖ 를 보이라고 한다. 이 항목 (2)의 둘째 부등식과 같은 내용이다(‖·‖ 는 출처에서 가장 작은 상수로 정한 행렬의 노름이다). 연습문제 6.2.9 (d)(tex:27994: A 가 nonsingular 이면 m(A)M(A⁻¹) = 1, 여기서 m(A) 는 |AX|/|X| 의 최솟값, M(A⁻¹) 은 |A⁻¹X|/|X| 의 최댓값)는 (2)의 둘째 부등식이 말하는 m(A) ≥ 1/‖A⁻¹‖ 을 등식으로 진술한 것이다. 연습문제 6.1.22 는 콤팩트 집합 위에서 성분이 연속이고 점마다 nonsingular 인 행렬 A(X) 에 대해 A⁻¹(X)A(Y) − I 의 성분이 고르게 작아짐을 보이라고 한다. 이 항목 (6)이 다루는 '점마다 가역인 연속 함수의 역'과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(평균값 부등식의 φ(b) = φ(a) 경우를 출처 원문과 대조, 뒤 단원이 쓸 진술 경로 확인). 독립 검토 없음"
 added: 2026-12-01

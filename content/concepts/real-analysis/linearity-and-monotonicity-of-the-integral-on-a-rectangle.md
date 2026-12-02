@@ -13,11 +13,11 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "10.1.3 소절, Proposition 10.1.10, Proposition 10.1.11 (p.96); 10.1.6 소절, Exercise 10.1.2 (p.101), Exercise 10.1.11 (p.102)"
     checked: original
-    note: "(4)는 출처 Proposition 10.1.10(p.96, 선형성: αf 와 f + g 가 적분가능하고 적분이 선형), (5)는 Proposition 10.1.11(p.96, 단조성)의 n = 2 판이다. 출처는 'The proofs of linearity and monotonicity are almost completely identical to the proofs from one variable' 라며 두 명제의 증명을 남기고 Proposition 10.1.10 의 증명을 Exercise 10.1.2(p.101)로 묻는다. 이 항목의 증명은 리만 적분 강의의 linearity-of-the-integral 과 monotonicity-of-the-integral 의 증명 길을 직사각형 위의 다르부 합으로 쓴 것이다. (1)–(3)의 다르부 합과 하적분·상적분의 관계는 두 명제의 진술에 적힌 것이 아니고 이 항목이 증명의 중간 단계를 진술로 올린 것이다. 반례 '두 하적분의 합이 합의 하적분보다 작은 경우'의 첫 성분이 유리수인지로 정한 함수는 Exercise 10.1.11 b)(p.102)와 같은 발상의 함수이다."
+    note: "(3)은 출처 Proposition 10.1.10(p.96, 선형성: αf 와 f + g 가 적분가능하고 적분이 선형), (4)는 Proposition 10.1.11(p.96, 단조성)의 n = 2 판이다. 출처는 'The proofs of linearity and monotonicity are almost completely identical to the proofs from one variable' 라며 두 명제의 증명을 남기고 Proposition 10.1.10 의 증명을 Exercise 10.1.2(p.101)로 묻는다. 이 항목의 증명은 리만 적분 강의의 linearity-of-the-integral 과 monotonicity-of-the-integral 의 증명 길을 직사각형 위의 다르부 합으로 쓴 것이다. (1)–(2)의 다르부 합과 하적분·상적분의 관계는 두 명제의 진술에 적힌 것이 아니고 이 항목이 증명의 중간 단계를 진술로 올린 것이다. 반례 '두 하적분의 합이 합의 하적분보다 작은 경우'의 첫 성분이 유리수인지로 정한 함수는 Exercise 10.1.11 b)(p.102)와 같은 발상의 함수이다."
   - ref: trench-real-analysis
-    loc: "7.1 Definition and Existence of the Multiple Integral, Theorem 7.1.23, Theorem 7.1.24, Theorem 7.1.25, trench_real_analysis.tex:32530–32557; 연습문제 7.1.20–7.1.22, trench_real_analysis.tex:32922–32932"
+    loc: "7.1 Definition and Existence of the Multiple Integral, Theorem 7.1.23, Theorem 7.1.24, Theorem 7.1.25 와 그 앞 문단, trench_real_analysis.tex:32520–32557; 연습문제 7.1.20–7.1.22, trench_real_analysis.tex:32922–32932"
     checked: original
-    note: "Trench 의 Theorem 7.1.23–7.1.25 는 일반 집합 S 위의 적분에 대해 상수배·합·크기 비교를 진술하고, 증명은 연습문제 7.1.20–7.1.22 로 둔다. 이 항목은 직사각형 위에서만 진술한다."
+    note: "Trench 의 Theorem 7.1.23(합), 7.1.24(상수배), 7.1.25(크기 비교)는 일반 집합 S 위의 적분에 대해 진술하고, 증명은 연습문제 7.1.20–7.1.22 로 두며, 그 앞 문단(줄 32520–32523)은 증명이 3.3절의 것과 비슷하다고 적는다. 이 항목은 직사각형 위에서만 진술한다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(최대·최소점 없는 연속함수 적분가능성, 퇴화 직사각형 배제의 메모). 독립 검토 없음"
 added: 2026-12-01
