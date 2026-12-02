@@ -9,6 +9,7 @@ field-theory: { title: 체론, title_en: Field theory, msc: "12" }
 real-analysis: { title: 실해석, title_en: Real functions, msc: "26" }
 measure-theory: { title: 측도와 적분, title_en: Measure and integration, msc: "28" }
 complex-analysis: { title: 복소해석, title_en: Functions of a complex variable, msc: "30" }
+ordinary-differential-equations: { title: 상미분방정식, title_en: Ordinary differential equations, msc: "34" }
 functional-analysis: { title: 함수해석, title_en: Functional analysis, msc: "46" }
 topology: { title: 일반위상, title_en: General topology, msc: "54" }
 algebraic-topology: { title: 대수적 위상, title_en: Algebraic topology, msc: "55" }

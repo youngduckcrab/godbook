@@ -1,0 +1,10 @@
+type: book
+authors: [Gerald Teschl]
+title: Ordinary Differential Equations and Dynamical Systems
+edition: 저자 공개 예비판 (PDF)
+year: 2012
+publisher: American Mathematical Society (Graduate Studies in Mathematics 140)
+url: https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode.pdf
+isbn: 978-0-8218-8328-0
+access: open
+note: 저자가 AMS 의 허락을 받아 자기 웹 페이지에 공개한 출판 전 예비판 PDF 이다. 표지(PDF 1쪽)에 이 판이 AMS 가 펴낸 책의 예비판이며 AMS 의 허락으로 공개된다는 문구가 있고, 모든 쪽 아래에 "Author's preliminary version made available with permission of the publisher, the American Mathematical Society"가 찍혀 있다. Creative Commons 같은 열린 라이선스는 아니며, 저자 페이지는 개인 용도로 한 부를 내려받아 저장하는 것만 허락한다. 출판본은 Graduate Studies in Mathematics 140 (AMS, 2012)이다. 쪽수는 이 PDF 에 인쇄된 쪽 번호이며 PDF 쪽 = 인쇄 쪽 + 11 이다. 정리 번호는 장마다 하나로 이어진다(Theorem 2.2, Lemma 2.3 …). 상태 공간을 ℝ^{n+1} 의 열린 부분집합으로 두며, 이 사이트는 곱집합 ℝ × ℝⁿ 으로 쓴다. "국소 립시츠"는 정의역의 모든 콤팩트 부분집합 위에서 립시츠 상수가 유한하다는 뜻이다.
