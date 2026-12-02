@@ -1,0 +1,10 @@
+type: book
+authors: [Charles M. Grinstead, J. Laurie Snell]
+title: "Grinstead and Snell's Introduction to Probability"
+edition: "Version dated 4 July 2006 (The CHANCE Project). AMS 에서 나온 2판(2003)을 바탕으로 Peter G. Doyle 이 만든 판"
+year: 2006
+publisher: The CHANCE Project
+url: https://math.dartmouth.edu/~prob/prob/prob.pdf
+access: open
+license: "GNU Free Documentation License (PDF 의 각주에 적힌 문구. 판 번호는 적혀 있지 않다)"
+note: "PDF 첫 쪽의 각주에 'Copyright (C) 2006 Peter G. Doyle. This work is a version of Grinstead and Snell's Introduction to Probability, 2nd edition, published by the American Mathematical Society, Copyright (C) 2003 Charles M. Grinstead and J. Laurie Snell. This work is freely redistributable under the terms of the GNU Free Documentation License.' 이라 적혀 있다. 위 주소에서 받은 PDF(518쪽, sha256 763eab9894983ddfd6cd7f84685548d1515a9326a2d9fd015474534460551a5e)를 기준으로 삼는다. 쪽수는 책에 인쇄된 쪽 번호이고, 본문에서 PDF 파일의 쪽 번호는 여기에 8을 더한 값이다. 정의·정리·예의 번호는 장마다 따로 매겨지고, 연습문제는 절 끝에 있다. 출처는 확률변수를 실험의 결과를 나타내는 글자로 도입하고(Definition 1.1), 표본공간 위의 확률 질량 함수를 'distribution function' 이라 부른다(Definition 1.2)."
