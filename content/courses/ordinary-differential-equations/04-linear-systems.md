@@ -3,6 +3,9 @@ title: 선형 연립 방정식
 summary: 구간 위의 행렬값 함수의 연속, 미분, 적분을 성분마다 정의하고, 곱의 미분 규칙, 행렬식과 역행렬의 도함수, 닫힌구간에서의 연산자 노름의 어림, 적분의 미적분의 기본정리를 증명한다.
 concepts:
   - matrix-valued-functions
+  - linear-system-existence-and-uniqueness
+  - solution-space-of-linear-system
+  - fundamental-matrix
 ---
 
 [[matrix-valued-functions|행렬값 함수]]는 구간의 시각마다 행렬 하나를 정하는 함수입니다. 연속, 미분, 적분을 모두 성분마다 정하므로 해석학 입문과 리만 적분 강의의 실함수의 미적분을 그대로 옮겨 씁니다. 다만 곱의 미분에서는 실수의 곱과 달리 행렬의 곱의 순서를 지켜야 합니다.
