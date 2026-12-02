@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, tr
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "8.4절 8.4.2소절 Continuously differentiable functions, Corollary 8.4.7 (p.49); 8.4.3소절 연습문제 8.4.7 (p.50); 8.5절 8.5.1소절 Implicit function theorem, Theorem 8.5.6 의 증명 (p.55)"
+    loc: "8.4절 8.4.2소절 Continuously differentiable functions, Corollary 8.4.7 (p.49); 8.4.3소절 연습문제 8.4.7 (p.50); 8.3절 8.3.5소절 연습문제 8.3.13 (p.45); 8.5절 8.5.1소절 Implicit function theorem, Theorem 8.5.6 의 증명 (p.55)"
     checked: original
-    note: "출처 Corollary 8.4.7(p.49)은 여러 변수의 다항식이 연속미분가능하다고 진술하고, 연습문제 8.4.7(p.50)은 분모가 0 이 아닌 곳에서 유리함수가 연속미분가능함을 보이라고 한다. 이 사이트에는 여러 변수의 다항식이 정의되어 있지 않으므로, 이 항목은 그 대신 좌표 함수와 상수에서 시작해 합·곱·역수로 만든 사상이 연속미분가능하다는 규칙을 둔다. 예시 '분모가 0 이 되지 않는 유리식 성분의 사상'은 연습문제 8.4.7 과 같은 발상이다. 출처는 8.5절 음함수 정리 Theorem 8.5.6 의 증명(p.55)에서 F(x, y) = (x, f(x, y)) 에 대하여 'It is clear that F is C¹' 이라고만 적는다. 이 항목의 (2), (5), (6)은 그런 사상이 연속미분가능하다는 것을 번호로 보일 수 있게 둔 것이다."
+    note: "출처 Corollary 8.4.7(p.49)은 여러 변수의 다항식이 연속미분가능하다고 진술하고, 연습문제 8.4.7(p.50)은 분모가 0 이 아닌 곳에서 유리함수가 연속미분가능함을 보이라고 한다. 이 사이트에는 여러 변수의 다항식이 정의되어 있지 않으므로, 이 항목은 그 대신 좌표 함수와 상수에서 시작해 합·곱·역수로 만든 사상이 연속미분가능하다는 규칙을 둔다. 예시 '분모가 0 이 되지 않는 유리식 성분의 사상'은 연습문제 8.4.7 과 같은 발상이다. 출처는 8.5절 음함수 정리 Theorem 8.5.6 의 증명(p.55)에서 F(x, y) = (x, f(x, y)) 에 대하여 'It is clear that F is C¹' 이라고만 적는다. 이 항목의 (2), (5), (6)은 그런 사상이 연속미분가능하다는 것을 번호로 보일 수 있게 둔 것이다. 확인 질문 '$\\mathbb{R}^3 = \\mathbb{R}^2 \\frown \\mathbb{R}^1$로 보고, $F(x \\frown y) = x \\frown \\bigl(y + x_1 x_2 e_1\\bigr)$ ($x \\in \\mathbb{R}^2$, $y \\in \\mathbb{R}^1$)로 정한 $F : \\mathbb{R}^3 \\to \\mathbb{R}^3$는 연속미분가능한가?'의 F 는 그 증명의 F(x, y) = (x, f(x, y)) 와 같은 꼴이고, 출처 연습문제 8.3.13(p.45: f(x, y) = (x, y + φ(x)) 가 미분가능함을 보이고 f′ 을 구하라)과 같은 발상이다."
   - ref: trench-real-analysis
     loc: "5.3 Partial Derivatives and the Differential, Theorem 5.3.9, Example 5.3.8, trench_real_analysis.tex:23265–23275, 23368–23382"
     checked: original
