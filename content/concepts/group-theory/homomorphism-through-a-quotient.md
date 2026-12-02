@@ -11,9 +11,9 @@ requires: [set, subset, function, function-composition, injective-surjective-bij
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "11.4 Exercises, 연습문제 15 (p.139); 11.2절 The Isomorphism Theorems, Theorem 11.10 과 그 증명 p.135–136, Theorem 11.13 의 증명 p.137, Example 11.15 p.137"
+    loc: "11.4 Exercises, 연습문제 15, 17 (p.139), 4 (p.138); 11.2절 The Isomorphism Theorems, Theorem 11.10 과 그 증명 p.135–136, Theorem 11.13 의 증명 p.137, Example 11.15 p.137"
     checked: original
-    note: "(4)는 출처 연습문제 11.4.15(p.139, 'H₁, H₂ 가 G₁, G₂ 의 정규부분군이고 ϕ(H₁) ⊂ H₂ 이면 ϕ 는 준동형 G₁/H₁ → G₂/H₂ 를 유도한다')이고, 출처는 증명을 연습문제로 둔다. (1)은 출처 제1 동형 정리(Theorem 11.10, p.135)의 증명에서 η(gK) = ψ(g) 가 대표에 따르지 않는다는 계산을 N ⊆ Ker φ 인 경우로 넓힌 것이고, N = Ker φ 이면 (2)에 의해 그 η 가 된다. (5)의 함수 gN ↦ gH 는 출처 대응 정리(Theorem 11.13)의 증명(p.137)이 'it is easy to verify that the map G/N → G/H defined by gN ↦ gH is a homomorphism. The kernel of this homomorphism is H/N' 이라고 적는 것이다. 출처는 그것이 함수로 정해진다는 것을 따로 보이지 않는다. 이 항목은 (5)를 (4)에서 φ 를 항등함수로 두어 얻는다. 예시 '$\\mathbb{Z}/6\\mathbb{Z}$에서 $\\mathbb{Z}/3\\mathbb{Z}$로'는 출처 Example 11.15(p.137, ℤ/mℤ ≅ (ℤ/mnℤ)/(mℤ/mnℤ))의 m = 3, n = 2 와 같은 군들이다."
+    note: "(4)는 출처 연습문제 11.4.15(p.139, 'H₁, H₂ 가 G₁, G₂ 의 정규부분군이고 ϕ(H₁) ⊂ H₂ 이면 ϕ 는 준동형 G₁/H₁ → G₂/H₂ 를 유도한다')이고, 출처는 증명을 연습문제로 둔다. (1)은 출처 제1 동형 정리(Theorem 11.10, p.135)의 증명에서 η(gK) = ψ(g) 가 대표에 따르지 않는다는 계산을 N ⊆ Ker φ 인 경우로 넓힌 것이고, N = Ker φ 이면 (2)에 의해 그 η 가 된다. (5)의 함수 gN ↦ gH 는 출처 대응 정리(Theorem 11.13)의 증명(p.137)이 'it is easy to verify that the map G/N → G/H defined by gN ↦ gH is a homomorphism. The kernel of this homomorphism is H/N' 이라고 적는 것이다. 출처는 그것이 함수로 정해진다는 것을 따로 보이지 않는다. 이 항목은 (5)를 (4)에서 φ 를 항등함수로 두어 얻는다. (4)의 마지막 문장(φ 가 전사이면 유도된 준동형도 전사)은 출처 연습문제 11.4.17(p.139, 전사 준동형 ϕ 와 ϕ(H₁) = H₂ 에서 G₁/H₁ ≅ G₂/H₂ 인지 증명하거나 반증하라)과 같은 상황을 다룬다. 확인 질문의 준동형 φ(n) = 2n 은 출처 연습문제 11.4.4(p.138, ϕ(n) = 7n 이 준동형임을 보이고 핵과 상을 구하라)와 같은 꼴의 준동형이다. 예시 '$\\mathbb{Z}/6\\mathbb{Z}$에서 $\\mathbb{Z}/3\\mathbb{Z}$로'는 출처 Example 11.15(p.137, ℤ/mℤ ≅ (ℤ/mnℤ)/(mℤ/mnℤ))의 m = 3, n = 2 와 같은 군들이다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(교환자 집합 기호를 Comm 으로 바꿈, 제2 동형 정리 메모의 출처 주장 대조). 독립 검토 없음"
 added: 2026-12-01
