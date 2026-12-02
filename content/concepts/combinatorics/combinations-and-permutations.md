@@ -31,7 +31,10 @@ added: 2026-12-02
 1. (순열을 상으로 묶기)
    - (i) $g \in \operatorname{Inj}(\{1, \dots, k\}, A)$이면 $g(\{1, \dots, k\}) \in \mathscr{P}_k(A)$이다. 따라서 $g$에 $g(\{1, \dots, k\})$를 대응시키는 함수
      $$
-     \rho : \operatorname{Inj}(\{1, \dots, k\}, A) \to \mathscr{P}_k(A)
+     \begin{aligned}
+     \rho :{} & \operatorname{Inj}(\{1, \dots, k\}, A) \\
+     & \to \mathscr{P}_k(A)
+     \end{aligned}
      $$
      가 있다. $S \in \mathscr{P}_k(A)$이면 $\rho$의 $S$ 위의 섬유 $\rho^{-1}(\{S\})$는 $\operatorname{Inj}(\{1, \dots, k\}, S)$, 곧 $S$의 $k$-순열 전체의 집합과 같은 집합이고 원소를 $P(k, k)$개 갖는다.
    - (ii) $C(n, k) \cdot P(k, k) = P(n, k)$이다.
@@ -56,7 +59,10 @@ The following hold. Below, $n$, $k$ are integers with $n, k \ge 0$, and $A$ is a
 1. (Grouping permutations by their images)
    - (i) If $g \in \operatorname{Inj}(\{1, \dots, k\}, A)$, then $g(\{1, \dots, k\}) \in \mathscr{P}_k(A)$. Hence there is a function
      $$
-     \rho : \operatorname{Inj}(\{1, \dots, k\}, A) \to \mathscr{P}_k(A)
+     \begin{aligned}
+     \rho :{} & \operatorname{Inj}(\{1, \dots, k\}, A) \\
+     & \to \mathscr{P}_k(A)
+     \end{aligned}
      $$
      sending $g$ to $g(\{1, \dots, k\})$. If $S \in \mathscr{P}_k(A)$, then the fibre $\rho^{-1}(\{S\})$ of $\rho$ over $S$ is the same set as $\operatorname{Inj}(\{1, \dots, k\}, S)$, the set of all $k$-permutations of $S$, and it has $P(k, k)$ elements.
    - (ii) $C(n, k) \cdot P(k, k) = P(n, k)$.

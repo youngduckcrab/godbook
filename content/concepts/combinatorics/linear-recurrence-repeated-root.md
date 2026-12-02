@@ -80,8 +80,9 @@ $$
 이다(환의 기본 성질의 (5), (2)와 지수법칙의 (6)). 따라서
 $$
 \begin{aligned}
-c_1 v_{n+1} + c_0 v_n &= (2n + 2 - n) \cdot r^{n+2} \\
-&= (n + 2) \cdot r^{n+2} = v_{n+2}
+&c_1 v_{n+1} + c_0 v_n \\
+&\quad = (2n + 2 - n) \cdot r^{n+2} \\
+&\quad = (n + 2) \cdot r^{n+2} = v_{n+2}
 \end{aligned}
 $$
 이고 $v$는 해이다. 처음 두 항은 $u_0 = 1$, $u_1 = r$, $v_0 = 0 \cdot r^0 = 0$, $v_1 = 1 \cdot r = r$이므로

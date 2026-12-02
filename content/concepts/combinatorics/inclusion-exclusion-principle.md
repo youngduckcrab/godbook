@@ -48,12 +48,18 @@ $$
    - (i) $J \subseteq \{1, \dots, n\}$이면, $x \in A_J$인 것은 정확히 $J \subseteq T(x)$일 때이다. $x \in U$인 것은 정확히 $T(x) \ne \emptyset$일 때이다.
    - (ii) 다음 등식이 성립한다.
      $$
-     \sum_{J \in \mathcal{Q}_n} (-1)^{|J|}\, c_{A_J}(x) = c_{X - U}(x)
+     \begin{aligned}
+     &\sum_{J \in \mathcal{Q}_n} (-1)^{|J|}\, c_{A_J}(x) \\
+     &\quad = c_{X - U}(x)
+     \end{aligned}
      $$
      곧 왼쪽은 $x \notin U$이면 $1$이고 $x \in U$이면 $0$이다.
    - (iii) (합집합의 꼴) 다음 등식이 성립한다.
      $$
-     \sum_{J \in \mathcal{Q}'_n} (-1)^{|J| - 1}\, c_{A_J}(x) = c_U(x)
+     \begin{aligned}
+     &\sum_{J \in \mathcal{Q}'_n} (-1)^{|J| - 1}\, c_{A_J}(x) \\
+     &\quad = c_U(x)
+     \end{aligned}
      $$
      곧 왼쪽은 $x \in U$이면 $1$이고 $x \notin U$이면 $0$이다.
 2. (값을 붙인 꼴) $X$가 유한집합이고 $w : X \to \mathbb{R}$가 함수이면
@@ -121,12 +127,18 @@ The following hold.
    - (i) If $J \subseteq \{1, \dots, n\}$, then $x \in A_J$ exactly when $J \subseteq T(x)$. Also $x \in U$ exactly when $T(x) \ne \emptyset$.
    - (ii) The following equality holds.
      $$
-     \sum_{J \in \mathcal{Q}_n} (-1)^{|J|}\, c_{A_J}(x) = c_{X - U}(x)
+     \begin{aligned}
+     &\sum_{J \in \mathcal{Q}_n} (-1)^{|J|}\, c_{A_J}(x) \\
+     &\quad = c_{X - U}(x)
+     \end{aligned}
      $$
      That is, the left side is $1$ if $x \notin U$ and $0$ if $x \in U$.
    - (iii) (Union form) The following equality holds.
      $$
-     \sum_{J \in \mathcal{Q}'_n} (-1)^{|J| - 1}\, c_{A_J}(x) = c_U(x)
+     \begin{aligned}
+     &\sum_{J \in \mathcal{Q}'_n} (-1)^{|J| - 1}\, c_{A_J}(x) \\
+     &\quad = c_U(x)
+     \end{aligned}
      $$
      That is, the left side is $1$ if $x \in U$ and $0$ if $x \notin U$.
 2. (Weighted form) If $X$ is finite and $w : X \to \mathbb{R}$ is a function, then
