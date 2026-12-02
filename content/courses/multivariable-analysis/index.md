@@ -7,8 +7,7 @@ order: 11
 track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, linear-algebra, linear-algebra-3, linear-algebra-4]
 status: in-progress
-planned_units:
-  - 역함수 정리와 음함수 정리
+planned_units: []
 ---
 
 해석학 입문은 실수에서 실수로 가는 함수를 미분하고, 리만 적분은 그런 함수를 닫힌구간 위에서 적분했습니다. 이 강의는 변수가 여럿이고 값도 여럿인 함수로 넓힙니다. 먼저 선형대수의 $\mathbb{R}^n$을 표준내적이 정하는 유클리드 거리로 거리공간으로 세우고, 수렴과 연속을 성분으로 따지는 법과 완비성, 하이네–보렐 정리를 봅니다. 이어서 선형사상의 크기를 재는 연산자 노름과 곡선의 미분을 다루고, 한 점에서 함수를 선형사상으로 어림하는 전미분과 연쇄법칙, 편도함수와 야코비 행렬, 평균값 부등식과 혼합 편도함수의 대칭을 거쳐 역함수 정리와 음함수 정리를 증명합니다. 뒤쪽은 적분입니다. 곱집합 $\mathbb{R} \times \mathbb{R}$의 닫힌 직사각형 위에서 다르부 합으로 리만 적분을 정의하고, 반복적분으로 계산하는 푸비니 정리와 적분 기호 아래에서 미분하는 규칙을 증명합니다.
