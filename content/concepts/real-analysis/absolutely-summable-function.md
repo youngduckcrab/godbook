@@ -65,7 +65,10 @@ $$
    - (iii) $h : A \to \mathbb{R}$이고 $w : A \to [0, \infty)$가 $\sum_{x \in A} w(x) < \infty$이며 모든 $x \in A$에서 $|h(x)| \le w(x)$이면 $h$는 절대합가능하다.
 5. (부분집합과 서로소인 합집합) $E \subseteq A$이면 $f$의 $E$로의 제한과 $A - E$로의 제한은 절대합가능하고
    $$
-   \sum_{x \in A} f(x) = \sum_{x \in E} f(x) + \sum_{x \in A - E} f(x)
+   \begin{aligned}
+   &\sum_{x \in A} f(x) \\
+   &\quad = \sum_{x \in E} f(x) + \sum_{x \in A - E} f(x)
+   \end{aligned}
    $$
    이다. 모든 $x \in A - E$에서 $f(x) = 0$이면 $\sum_{x \in A} f(x) = \sum_{x \in E} f(x)$이다.
 6. (전단사로 옮기기) $\varphi : B \to A$가 전단사이고 $h : A \to \mathbb{R}$이면, $h$가 $A$ 위에서 절대합가능한 것은 정확히 $h \circ \varphi$가 $B$ 위에서 절대합가능할 때이고, 이때 $\sum_{y \in B} h(\varphi(y)) = \sum_{x \in A} h(x)$이다.
@@ -143,7 +146,10 @@ The following hold. Below, $A$, $B$, $C$, $E$ are sets, $f$, $g$ are absolutely 
    - (iii) If $h : A \to \mathbb{R}$, $w : A \to [0, \infty)$ satisfies $\sum_{x \in A} w(x) < \infty$, and $|h(x)| \le w(x)$ for all $x \in A$, then $h$ is absolutely summable.
 5. (Subsets and disjoint unions) If $E \subseteq A$, then the restrictions of $f$ to $E$ and to $A - E$ are absolutely summable and
    $$
-   \sum_{x \in A} f(x) = \sum_{x \in E} f(x) + \sum_{x \in A - E} f(x).
+   \begin{aligned}
+   &\sum_{x \in A} f(x) \\
+   &\quad = \sum_{x \in E} f(x) + \sum_{x \in A - E} f(x).
+   \end{aligned}
    $$
    If $f(x) = 0$ for all $x \in A - E$, then $\sum_{x \in A} f(x) = \sum_{x \in E} f(x)$.
 6. (Transport by a bijection) If $\varphi : B \to A$ is a bijection and $h : A \to \mathbb{R}$, then $h$ is absolutely summable on $A$ exactly when $h \circ \varphi$ is absolutely summable on $B$, and then $\sum_{y \in B} h(\varphi(y)) = \sum_{x \in A} h(x)$.
