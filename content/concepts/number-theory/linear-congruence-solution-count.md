@@ -11,9 +11,9 @@ requires: [even-and-odd, prime-number, well-ordering-principle, divisibility, in
 proof: full
 sources:
   - ref: stein-elementary-number-theory
-    loc: "2.1.1절 Linear Equations Modulo n, Proposition 2.1.13 (Units)와 그 뒤 문단(2x ≡ 2 (mod 4) 의 두 해), p.24; Proposition 2.1.15 (Solvability)와 그 증명, p.25; 2.6절, 연습문제 2.5, p.45"
+    loc: "2.1.1절 Linear Equations Modulo n, Proposition 2.1.13 (Units)와 그 뒤 문단(2x ≡ 2 (mod 4) 의 두 해), p.24; Proposition 2.1.15 (Solvability)와 그 증명, p.25; 2.6절, 연습문제 2.5, p.45; Proposition 2.1.10 (Cancellation), p.23; Definition 2.1.11 앞 문단, Example 2.1.14, p.24; 2.3.1절, Proposition 2.3.1 의 증명, p.32"
     checked: original
-    note: "출처 Proposition 2.1.13 은 gcd(a, n) = 1 이면 ax ≡ b (mod n) 의 해가 있고 법 n 으로 하나뿐이라고 진술하며, 이것은 (5)와 같은 내용이다. 출처 p.24 의 문단은 gcd(a, n) ≠ 1 이면 해가 없을 수도 있다고 하고, 2x ≡ 2 (mod 4) 에는 법 4 로 해가 둘 이상(x = 1, x = 3) 있다고 적는다. 이것은 (4)를 d = 2 인 경우에 본 것과 같다. 출처 Proposition 2.1.15 의 증명은 g = gcd(a, n) 이 b 를 나누면 n | (ax − b) 가 n/g | (a/g)x − b/g 와 같다고 하여 ax ≡ b (mod n) 을 (a/g)x ≡ b/g (mod n/g) 로 바꾼다. (2)는 이것과 같은 발상이고, 이 사이트는 나눗셈 기호 대신 n = d·n′, a = d·a′, b = d·b′ 의 곱으로 쓴다. (3)과 (4)의 증명은 이 사이트가 쓴 것이다. (3)은 출처 연습문제 2.5(p.45)가 ax + by = d 의 해가 모두 x + c·b/d 꼴이라는 것을 묻는 것과 같은 발상(해들이 b/d 의 배수만큼씩 다르다)이다."
+    note: "출처 Proposition 2.1.13 은 gcd(a, n) = 1 이면 ax ≡ b (mod n) 의 해가 있고 법 n 으로 하나뿐이라고 진술하며, 이것은 (5)와 같은 내용이다. 출처 p.24 의 문단은 gcd(a, n) ≠ 1 이면 해가 없을 수도 있다고 하고, 2x ≡ 2 (mod 4) 에는 법 4 로 해가 둘 이상(x = 1, x = 3) 있다고 적는다. 이것은 (4)를 d = 2 인 경우에 본 것과 같다. 출처 Proposition 2.1.15 의 증명은 g = gcd(a, n) 이 b 를 나누면 n | (ax − b) 가 n/g | (a/g)x − b/g 와 같다고 하여 ax ≡ b (mod n) 을 (a/g)x ≡ b/g (mod n/g) 로 바꾼다. (2)는 이것과 같은 발상이고, 이 사이트는 나눗셈 기호 대신 n = d·n′, a = d·a′, b = d·b′ 의 곱으로 쓴다. (3)과 (4)의 증명은 이 사이트가 쓴 것이다. (3)은 출처 연습문제 2.5(p.45)가 ax + by = d 의 해가 모두 x + c·b/d 꼴이라는 것을 묻는 것과 같은 발상(해들이 b/d 의 배수만큼씩 다르다)이다. (5)는 출처 p.24 의 Definition 2.1.11 앞 문단이 aa′ ≡ 1 (mod n) 이면 ax ≡ b (mod n) 의 해가 x ≡ a′b 하나라고 적는 것, Example 2.1.14(p.24, 2x ≡ 3 (mod 7) 의 해 5)와 같은 경우이고, 출처 p.24 의 문단이 드는 2x ≡ 1 (mod 4) 에 해가 없다는 것은 (1)의 경우이다. 출처 Proposition 2.3.1 의 증명(p.32)도 (a/g)x ≡ 1 (mod b/g) 로 공약수를 나누어 푼다. 반례 '법 6에서 4를 지운 합동식'은 출처 Proposition 2.1.10(Cancellation, p.23)이 소거에 gcd(c, n) = 1 을 가정하는 것과 같은 조건을 다룬다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(일차 합동식의 해의 개수가 출처에 없다는 것을 출처 2.1.1·2.3절 검색으로 대조). 독립 검토 없음"
 added: 2026-12-01

@@ -11,9 +11,9 @@ requires: [even-and-odd, prime-number, well-ordering-principle, divisibility, gr
 proof: full
 sources:
   - ref: stein-elementary-number-theory
-    loc: "2.5절 The Structure of (Z/pZ)*, SAGE Example 2.5.2, p.40; 2.5.2절, Example 2.5.9, p.43; 3.2.1절 The Discrete Log Problem, 법 23 의 예, p.53; 3.5절 Exercises, 연습문제 3.4, pp.67–68, 연습문제 3.5, p.68"
+    loc: "2.5절 The Structure of (Z/pZ)*, SAGE Example 2.5.2, p.40; 2.5.2절, Example 2.5.9, p.43; 3.2.1절 The Discrete Log Problem, 법 23 의 예, p.53; 3.5절 Exercises, 연습문제 3.4, pp.67–68, 연습문제 3.5, p.68; 4.2절 Euler's Criterion, Example 4.2.4, pp.74–75"
     checked: original
-    note: "출처 SAGE Example 2.5.2(p.40)는 20 보다 작은 소수의 가장 작은 원시근을 내고 법 11 에서 2 를 낸다. (1)은 같은 대상(법 11 의 원시근 2)이다. (1)과 (4)에서 거듭제곱을 차례로 늘어놓아 원시근임을 확인하는 것은 출처 Example 2.5.9(p.43, 법 13 에서 2 의 거듭제곱)와 같은 발상이고, 그 표에서 이산로그를 읽는 것은 출처 3.2.1절(p.53)이 법 23 에서 5 의 거듭제곱을 차례로 구해 5¹² ≡ 18 을 얻는 것, 연습문제 3.4(p = 3793, g = 7)와 3.5(p = 97, g = 5, gⁿ ≡ 3, gᵐ ≡ 7 의 n, m 을 무식하게 구하라)와 같은 발상이다."
+    note: "출처 SAGE Example 2.5.2(p.40)는 20 보다 작은 소수의 가장 작은 원시근을 내고 법 11 에서 2 를 낸다. (1)은 같은 대상(법 11 의 원시근 2)이다. (1)과 (4)에서 거듭제곱을 차례로 늘어놓아 원시근임을 확인하는 것은 출처 Example 2.5.9(p.43, 법 13 에서 2 의 거듭제곱)와 같은 발상이고, 그 표에서 이산로그를 읽는 것은 출처 3.2.1절(p.53)이 법 23 에서 5 의 거듭제곱을 차례로 구해 5¹² ≡ 18 을 얻는 것, 연습문제 3.4(p = 3793, g = 7)와 3.5(p = 97, g = 5, gⁿ ≡ 3, gᵐ ≡ 7 의 n, m 을 무식하게 구하라)와 같은 발상이다. 출처 Example 4.2.4(pp.74–75)는 같은 법 11 에서 제곱 잉여 {1, 3, 4, 5, 9} 와 a⁵ 의 값을 늘어놓고, 그 표의 3⁵ = 1 은 반례 '원시근이 아닌 밑 3'의 3⁵ ≡ 1 (mod 11) 과 같다."
 status: reviewed
 review_note: "2026-12-01 자기 검토와 지휘자 확인(일차 합동식의 해의 개수가 출처에 없다는 것을 출처 2.1.1·2.3절 검색으로 대조). 독립 검토 없음"
 added: 2026-12-01
