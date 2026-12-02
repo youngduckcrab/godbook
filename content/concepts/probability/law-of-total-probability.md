@@ -134,10 +134,11 @@ $n = 1$이면 [[finite-product-of-reals|실수의 유한 곱]]의 (1)에 의해 
 - $S(n)$이 참이라 하고 $P(B_n) > 0$이라 하자. 그러면 $P(B_{n-1}) \ge P(B_n) > 0$이므로 $S(n)$에 의해 $P(B_n) = c_1 \cdots c_n$이다. (1)($E = A_{n+1}$, $F = B_n$)과 유한 곱의 (1)에 의해
   $$
   \begin{aligned}
-  P(B_{n+1}) &= P(A_{n+1} \cap B_n) \\
-  &= P(B_n)\,P(A_{n+1} \mid B_n) \\
-  &= (c_1 \cdots c_n)\,c_{n+1} \\
-  &= c_1 \cdots c_{n+1}
+  &P(B_{n+1}) \\
+  &\qquad = P(A_{n+1} \cap B_n) \\
+  &\qquad = P(B_n)\,P(A_{n+1} \mid B_n) \\
+  &\qquad = (c_1 \cdots c_n)\,c_{n+1} \\
+  &\qquad = c_1 \cdots c_{n+1}
   \end{aligned}
   $$
   이다. 그래서 $S(n + 1)$이 참이다.
