@@ -73,7 +73,7 @@ $$
 $$
 인 것 전체의 집합을 $\mathcal{N}$이라 하자.
 
-*$\mathcal{N}$에 영이 아닌 원소가 있다.* $H$는 원소를 $n$개 가지므로 [[finite-set|유한집합]]의 정의에 의해 전단사 $s : \{1, \dots, n\} \to H$가 있다. [[subgroup|부분군]]의 (5)에 의해 $H \ne \emptyset$이므로 $n \ge 1$이다. $k \in \{1, \dots, n\}$과 $j \in \{1, \dots, n + 1\}$마다 $a_{k,j} = s(k)(\alpha_j) \in E$로 두고 체 위의 선형사상과 핵의 (8)을 체 $E$와 $m = n + 1 > n$에 쓰면, $c \ne 0$이고 모든 $k$에서 $\sum_j a_{k,j} c_j = 0$인 $c \in E^{n+1}$이 있다. $s$가 전사이므로 모든 $\sigma \in H$가 어떤 $s(k)$이고, 체의 곱의 교환법칙에 의해 $c \in \mathcal{N}$이다.
+*$\mathcal{N}$에 영이 아닌 원소가 있다.* $H$는 원소를 $n$개 가지므로 [[finite-set|유한집합]]의 정의에 의해 전단사 $s : \{1, \dots, n\} \to H$가 있다. [[subgroup|부분군]]의 (5)에 의해 $H \ne \emptyset$이므로 $n \ge 1$이다. $k \in \{1, \dots, n\}$과 $j \in \{1, \dots, n + 1\}$마다 $a_{k,j} = s(k)(\alpha_j) \in E$로 두고 [[linear-maps-over-a-field|체 위의 선형사상과 핵]]의 (8)을 체 $E$와 $m = n + 1 > n$에 쓰면, $c \ne 0$이고 모든 $k$에서 $\sum_j a_{k,j} c_j = 0$인 $c \in E^{n+1}$이 있다. $s$가 전사이므로 모든 $\sigma \in H$가 어떤 $s(k)$이고, 체의 곱의 교환법칙에 의해 $c \in \mathcal{N}$이다.
 
 *$\mathcal{N}$의 성질.* $c, d \in \mathcal{N}$이고 $\lambda \in E$이면, 합의 (6)의 (ii)와 (9)에 의해 모든 $\sigma \in H$에서 $\sum_j (c_j - d_j)\sigma(\alpha_j) = 0 - 0 = 0$이고 $\sum_j (\lambda c_j)\sigma(\alpha_j) = \lambda \cdot 0 = 0$이므로 $c - d \in \mathcal{N}$, $\lambda c \in \mathcal{N}$이다. 또 $c \in \mathcal{N}$이고 $\tau \in H$일 때 $\tau(c) = (\tau(c_1), \dots, \tau(c_{n+1}))$이라 하자. $\rho \in H$이면 $\sigma = \tau^{-1}\rho \in H$이고([[subgroup-criteria|부분군의 판정법]]의 (1)), $\tau\sigma = \rho$이다. $\tau$는 환 준동형이므로 [[ring-homomorphism|환 준동형]]의 (1)과 합의 (7)에 의해
 $$
