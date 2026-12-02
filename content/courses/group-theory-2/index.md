@@ -5,10 +5,9 @@ summary: 부분집합으로 생성한 부분군과 동형 정리, 이면체군�
 level: undergrad
 order: 9
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois]
-status: in-progress
-planned_units:
-  - 교대군의 단순성
+requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, analysis-intro]
+status: complete
+planned_units: []
 ---
 
 추상대수 강의는 군의 정의에서 몫군과 제1 동형 정리까지를, 군의 작용과 실로우 정리 강의는 치환의 순환 분해와 홀짝, 군의 작용, 실로우 정리를 다뤘습니다. 이 강의는 그 위에서 유한군의 구조를 더 살펴봅니다. 여러 원소가 생성하는 부분군과 두 부분군의 곱, 제2·제3 동형 정리로 도구를 갖춘 뒤, 이면체군과 사원수군 같은 구체적인 군, 군을 직곱으로 나누는 방법, 유한 아벨군이 순환군의 직곱으로 하나로 정해진다는 기본정리, 치환의 순환형과 켤레류, 교대군의 단순성을 다루고, 위수가 작은 군을 분류합니다.
@@ -17,4 +16,4 @@ planned_units:
 
 이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리를 쓰지 않습니다. 예를 들어 부분집합이 생성하는 부분군은, 출처처럼 "그 부분집합을 포함하는 가장 작은 부분군"으로 정의하는 대신 그 부분집합의 원소와 역원을 늘어놓은 열의 곱 전체로 정의하고, 그것이 가장 작다는 것을 정리로 증명합니다.
 
-"수학의 언어", "정수론 입문", "추상대수", "군의 작용과 실로우 정리", "다항식환과 체"를 배웠다고 가정합니다. 다항식환과 체 강의에서 빌리는 것은 교환자, 가해군 같은 군에 관한 항목과 곱집합의 원소 개수 같은 셈의 도구입니다.
+"수학의 언어", "정수론 입문", "추상대수", "군의 작용과 실로우 정리", "다항식환과 체"를 배웠다고 가정합니다. 다항식환과 체 강의에서 빌리는 것은 교환자, 가해군 같은 군에 관한 항목과 곱집합의 원소 개수 같은 셈의 도구입니다. 그 밖에 해석학 입문 3단원의 [[recursion-theorem|재귀 정리]]를 유도열처럼 재귀로 정하는 부분군의 열에 씁니다.
