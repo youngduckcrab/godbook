@@ -60,7 +60,10 @@ $$
    - (i) (그래프를 넣은 곡선) $\varphi$가 연속이고 (a)를 만족하면, $t$에서의 값이 $(t, \varphi(t))$인 함수 $I' \to D$는 연속이고, $t$에서의 값이 $F(t, \varphi(t))$인 곡선 $G : I' \to \mathbb{R}^n$은 연속이다. 따라서 $G$는 $I'$의 어느 두 점 사이에서도 적분가능하다. 또 $a < b$이고 $[a, b] \subseteq I'$이면 그래프의 조각 $\{(t, \varphi(t)) : t \in [a, b]\}$는 $D$의 콤팩트 부분집합이다.
    - (ii) $t_0 \in I'$이고 $x_0 \in \mathbb{R}^n$이라 하자. $\varphi$가 $I'$ 위에서 초깃값 문제 $x' = F(t, x)$, $x(t_0) = x_0$의 해인 것은 정확히 (a)가 성립하고, $\varphi$가 연속이며, 모든 $t \in I'$에서
      $$
-     \varphi(t) = x_0 + \int_{t_0}^{t} F(s, \varphi(s))\,ds
+     \begin{aligned}
+     \varphi(t) &= x_0 \\
+     &\quad + \int_{t_0}^{t} F(s, \varphi(s))\,ds
+     \end{aligned}
      $$
      일 때이다. 이 식을 이 초깃값 문제의 **적분방정식**(integral equation)이라 한다.
    - (iii) $\varphi$가 $I'$ 위에서 $x' = F(t, x)$의 해이면 $\varphi$는 연속미분가능하고 $\varphi' = G$이다.
@@ -112,7 +115,10 @@ The following hold. Below, $D \subseteq \mathbb{R} \times \mathbb{R}^n$, $F : D 
    - (i) (Inserting the graph) If $\varphi$ is continuous and satisfies (a), then the function $I' \to D$ whose value at $t$ is $(t, \varphi(t))$ is continuous, and the curve $G : I' \to \mathbb{R}^n$ whose value at $t$ is $F(t, \varphi(t))$ is continuous. Hence $G$ is integrable between any two points of $I'$. Moreover, if $a < b$ and $[a, b] \subseteq I'$, the piece of the graph $\{(t, \varphi(t)) : t \in [a, b]\}$ is a compact subset of $D$.
    - (ii) Let $t_0 \in I'$ and $x_0 \in \mathbb{R}^n$. $\varphi$ is a solution on $I'$ of the initial value problem $x' = F(t, x)$, $x(t_0) = x_0$ exactly when (a) holds, $\varphi$ is continuous, and for every $t \in I'$
      $$
-     \varphi(t) = x_0 + \int_{t_0}^{t} F(s, \varphi(s))\,ds.
+     \begin{aligned}
+     \varphi(t) &= x_0 \\
+     &\quad + \int_{t_0}^{t} F(s, \varphi(s))\,ds.
+     \end{aligned}
      $$
      This equation is called the **integral equation** of the initial value problem.
    - (iii) If $\varphi$ is a solution of $x' = F(t, x)$ on $I'$, then $\varphi$ is continuously differentiable and $\varphi' = G$.

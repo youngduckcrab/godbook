@@ -42,7 +42,8 @@ $$
    - (iii) (초깃값 문제의 해가 있는 구간) $x_0 \in I$, $y_0 \in J$라 하고 $\Phi(x) = G(y_0) + \int_{x_0}^{x} f$로 정한 $\Phi : I \to \mathbb{R}$와
      $$
      \begin{aligned}
-     I^* = \{x \in I :{}& x_0\text{과 } x \text{ 사이의} \\
+     I^* = \{x \in I :{}& x_0\text{과 } x \\
+     &\text{ 사이의} \\
      &\text{모든 } t\text{에서} \\
      &\Phi(t) \in K\}
      \end{aligned}
@@ -76,7 +77,8 @@ is called a **separable equation**. By part (2) of the entry on antiderivatives,
      $$
      \begin{aligned}
      I^* = \{x \in I :{}& \Phi(t) \in K \text{ for} \\
-     &\text{every } t \text{ between} \\
+     &\text{every } t \\
+     &\text{ between} \\
      &x_0 \text{ and } x\}.
      \end{aligned}
      $$
@@ -137,7 +139,8 @@ $$
 $$
 \begin{aligned}
 (G \circ u)'(x) &= G'(u(x))\,u'(x) \\
-&= g(u(x))^{-1} f(x)\,g(u(x)) \\
+&= g(u(x))^{-1} \\
+&\qquad f(x)\,g(u(x)) \\
 &= f(x)
 \end{aligned}
 $$
