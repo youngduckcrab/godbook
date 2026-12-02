@@ -1,7 +1,7 @@
 ---
 title: 가장 큰 특잇값과 행렬의 크기
 title_en: The Largest Singular Value and the Size of a Matrix
-aliases: [가장 큰 특잇값, 작용소 노름, 연산자 노름, 스펙트럼 노름, largest singular value, operator norm, spectral norm]
+aliases: [가장 큰 특잇값, 스펙트럼 노름, largest singular value, spectral norm]
 kind: theorem
 field: linear-algebra
 msc: ["15A18", "15A60"]

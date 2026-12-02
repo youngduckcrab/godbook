@@ -1,7 +1,7 @@
 ---
 title: 1 의 n제곱근
 title_en: Roots of Unity
-aliases: [1 의 거듭제곱근, 원시근, 원시 n제곱근, nth roots of unity, primitive root of unity]
+aliases: [1 의 거듭제곱근, 1의 원시근, 원시 n제곱근, nth roots of unity, primitive root of unity]
 kind: theorem
 field: complex-analysis
 msc: ["30", "20K01"]

@@ -1,7 +1,7 @@
 ---
 title: 체의 곱셈군의 유한 부분군은 순환군이다
 title_en: Finite Subgroups of the Multiplicative Group of a Field Are Cyclic
-aliases: [유한체의 곱셈군은 순환군, 원시근, 곱셈군의 생성원, finite multiplicative subgroup is cyclic, multiplicative group of a finite field is cyclic]
+aliases: [유한체의 곱셈군은 순환군, 곱셈군의 생성원, finite multiplicative subgroup is cyclic, multiplicative group of a finite field is cyclic]
 kind: theorem
 field: field-theory
 msc: ["12E20", "20K01"]
