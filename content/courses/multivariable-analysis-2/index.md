@@ -5,10 +5,9 @@ summary: 고계 편도함수와 이계 테일러 정리, 극값의 이계 판정
 level: undergrad
 order: 13
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, series-and-power-series, multivariable-analysis, combinatorics-and-graphs]
+requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, series-and-power-series, improper-integrals, multivariable-analysis, combinatorics-and-graphs]
 status: in-progress
 planned_units:
-  - 상자 위의 적분의 성질
   - 푸비니 정리와 부피가 0 인 집합
   - 조르당 가측 집합과 그 위의 적분
   - ℝⁿ 의 영집합과 리만–르베그 판정
@@ -22,4 +21,4 @@ planned_units:
 
 다변수 해석학 강의의 약속을 그대로 따릅니다. $\mathbb{R}^n$은 $\{1, \dots, n\}$에서 $\mathbb{R}$로의 함수의 집합이고, $\mathbb{R}$과 $\mathbb{R}^1$, $\mathbb{R} \times \mathbb{R}$와 $\mathbb{R}^2$처럼 서로 다른 집합을 같은 것으로 보지 않습니다. 증명 없이 새로 받아들이는 사실은 없고, 선택 공리와 가산 선택을 쓰지 않습니다. 편도함수가 모두 $0$인 점에 따로 이름을 두지 않고, 여러 번 연속미분가능한 함수에도 기호를 두지 않고 말로 씁니다.
 
-"수학의 언어", 정수론 입문, 해석학 입문, 위상수학 입문, 리만 적분, 거리공간과 완비성, 선형대수, 선형대수 2–4, 급수와 멱급수, 다변수 해석학을 배웠다고 가정합니다. 조합론과 그래프 이론 강의에서는 유한집합 위의 실수의 합을 다루는 [[sum-over-a-finite-set|유한집합 위의 합]] 항목 하나를 빌립니다.
+"수학의 언어", 정수론 입문, 해석학 입문, 위상수학 입문, 리만 적분, 거리공간과 완비성, 선형대수, 선형대수 2–4, 급수와 멱급수, 다변수 해석학을 배웠다고 가정합니다. 조합론과 그래프 이론 강의에서는 유한집합 위의 실수의 합을 다루는 [[sum-over-a-finite-set|유한집합 위의 합]] 항목 하나를, 이상적분 강의에서는 구간의 분할의 [[mesh-of-a-partition|분할의 메시]] 항목 하나를 빌립니다.
