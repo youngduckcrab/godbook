@@ -5,7 +5,7 @@ summary: 표본공간이 유한집합이나 가산 무한 집합인 확률을 �
 level: undergrad
 order: 12
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series, lebesgue-integration]
+requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, riemann-integral, series-and-power-series, lebesgue-integration, combinatorics-and-graphs]
 status: in-progress
 planned_units:
   - 세기
@@ -21,7 +21,7 @@ planned_units:
 
 결과가 끝없이 많으면 "모든 결과에 준 수의 합"이 무엇인지부터 정해야 합니다. 결과의 집합에는 정해진 차례가 없는 일이 많으므로, 첫 단원은 늘어놓는 차례를 쓰지 않는 합을 정의하고, 차례를 바꾸거나 조각으로 나누어 더하거나 이중으로 더해도 합이 같다는 것을 증명합니다. 뒤의 단원들은 이 성질들을 근거로 확률과 기댓값을 계산합니다.
 
-수학의 언어, 정수론 입문, 해석학 입문, 리만 적분, 급수와 멱급수, 르베그 적분과 측도론의 첫 단원에서 배운 것 위에 서 있고, 선형대수와 선형대수 2 의 실수의 열의 합과 이중 합은 첫 단원의 유한집합 위의 합과 같은 수임을 보이는 데 씁니다. 르베그 적분과 측도론의 $[0, \infty]$와 그 항의 합은 그대로 빌려 쓰고, 이 강의의 합이 그 강의의 합과 같은 수라는 것을 진술에 둡니다.
+수학의 언어, 정수론 입문, 해석학 입문, 리만 적분, 급수와 멱급수, 르베그 적분과 측도론에서 배운 것 위에 서 있고, 유한집합 위의 합과 세기는 조합론과 그래프 이론 강의의 앞 단원을 먼저 읽는다고 가정합니다. 르베그 적분과 측도론의 $[0, \infty]$와 그 항의 합은 그대로 빌려 쓰고, 이 강의의 합이 그 강의의 합과 같은 수라는 것을 진술에 둡니다.
 
 내용은 Charles M. Grinstead 와 J. Laurie Snell 의 *Introduction to Probability*(출처 항목 `grinstead-snell-introduction-to-probability`)를 바탕으로 합니다. 출처가 정의 없이 쓰는 합이나 증명을 넘긴 곳은 이 사이트가 정의하고 증명하며, 출처와 정의나 증명이 다른 곳은 각 항목의 출처 메모에 적습니다.
 
