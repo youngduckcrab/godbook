@@ -5,7 +5,7 @@ summary: 유한집합의 원소를 세는 원리와 이항계수, 비둘기집 �
 level: undergrad
 order: 10
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, analysis-intro, linear-algebra, discrete-probability]
+requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series]
 status: in-progress
 planned_units:
   - 세기의 기본 원리

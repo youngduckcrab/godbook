@@ -2,7 +2,6 @@
 title: 가산집합 위의 합과 이산 확률공간
 summary: 유한집합 위의 실수의 합을 전단사로 늘어놓은 유한 합으로 정의하고, 집합 위의 0 이상인 항의 합을 유한 부분집합 위의 합의 상한으로, 실숫값 함수의 합을 절대합가능할 때 양의 부분과 음의 부분의 합의 차로 정의한다. 늘어놓는 차례에 무관함, 서로소인 조각으로 나누어 더하기, 곱집합 위의 합의 순서 바꾸기를 증명하고, 다른 강의의 유한 합·급수의 합·르베그 적분과 측도론의 합과 같은 수임을 보인다. 가산집합의 부분집합, 상, 곱집합이 가산이라는 것도 증명한다.
 concepts:
-  - sum-over-a-finite-set
   - sum-of-nonnegative-terms-over-a-set
   - absolutely-summable-function
   - operations-on-countable-sets
