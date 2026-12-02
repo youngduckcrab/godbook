@@ -5,8 +5,8 @@ summary: ℝⁿ 을 유클리드 거리로 거리공간으로 세우고, 선형�
 level: undergrad
 order: 11
 track: 해석
-requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, linear-algebra, linear-algebra-3, linear-algebra-4]
-status: in-progress
+requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4]
+status: complete
 planned_units: []
 ---
 
@@ -16,4 +16,4 @@ planned_units: []
 
 강의 전체에 걸쳐 따로 정한 것이 있습니다. 증명 없이 새로 받아들이는 사실은 없고, 선택 공리와 가산 선택을 쓰지 않습니다. 성분마다 번호나 반지름이 하나씩 있을 때 그것들을 한데 모으는 곳은 유한 개라서 선형대수 4 의 [[finite-preimages-lemma|유한 열 보조정리]]로 열을 얻고 그 최댓값이나 최솟값을 잡습니다. 수열이나 부분수열을 하나씩 골라 만드는 증명은 쓰지 않고, "모든 수열에서 함숫값의 수열이 수렴하면 함수도 수렴한다"는 방향의 판정은 쓰지 않습니다. 다중적분은 곱집합 $\mathbb{R} \times \mathbb{R}$의 직사각형 위에서만 합니다.
 
-"수학의 언어", 해석학 입문, 위상수학 입문, 리만 적분, 거리공간과 완비성, 선형대수, 선형대수 3 을 배웠다고 가정하고, 선형대수 4 의 유한 열 보조정리를 빌려 씁니다. 다음은 이 강의가 싣지 않습니다. 일반 노름 공간과 노름의 동치, 세 번 이상의 편도함수와 다변수 테일러 정리, 극값의 이계 판정법, 두 번 이상 연속미분가능한 함수에 대한 음함수 정리, 세 개 이상의 변수의 다중적분, 영집합과 조르당 가측 집합, 치환 적분, 그린 정리.
+"수학의 언어", 해석학 입문, 위상수학 입문, 리만 적분, 거리공간과 완비성, 선형대수, 선형대수 3 을 배웠다고 가정하고, 선형대수 4 의 유한 열 보조정리와 선형대수 2 의 이중 합의 순서 바꾸기, 정수론 입문의 정렬 원리를 빌려 씁니다. 다음은 이 강의가 싣지 않습니다. 일반 노름 공간과 노름의 동치, 세 번 이상의 편도함수와 다변수 테일러 정리, 극값의 이계 판정법, 두 번 이상 연속미분가능한 함수에 대한 음함수 정리, 세 개 이상의 변수의 다중적분, 영집합과 조르당 가측 집합, 치환 적분, 그린 정리.
