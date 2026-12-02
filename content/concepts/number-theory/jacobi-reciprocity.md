@@ -105,9 +105,11 @@ $$
 **(가) $a$가 소수일 때.** 홀수인 소수 $\ell = 2s + 1$과 $\ell \nmid n$인 홀수인 자연수 $n = 2k + 1$에 대하여 $\left(\frac{\ell}{n}\right)\left(\frac{n}{\ell}\right) = (-1)^{sk}$임을 $n$에 대한 귀납으로 보인다. $n = 1$이면 두 기호가 $1$이고($\left(\frac{1}{\ell}\right) = 1$은 기호의 (5)) $k = 0$이다. $n \ge 3$이면 $n = q n''$으로 쓰고($q$는 소수), $q = 2r + 1$, $n'' = 2t + 1$이라 하자. $q = \ell$이면 $\ell \mid n$이 되므로 $q \ne \ell$이고, $n'' \mid n$이므로 [[divisibility-is-transitive|나누어떨어짐의 추이성]]에 의해 $\ell \nmid n''$이다. 야코비의 (3)의 (ii)에 의해 $\left(\frac{\ell}{n}\right) = \left(\frac{\ell}{q}\right)\left(\frac{\ell}{n''}\right)$이고, 야코비의 (2)에 의해 $\left(\frac{n}{\ell}\right)$은 르장드르 기호이므로 기호의 (4)에 의해 $\left(\frac{n}{\ell}\right) = \left(\frac{q}{\ell}\right)\left(\frac{n''}{\ell}\right)$이다. 상호법칙의 (3)(서로 다른 홀수인 소수 $\ell$, $q$)과 귀납 가정에 의해
 $$
 \begin{aligned}
-\left(\frac{\ell}{n}\right)\left(\frac{n}{\ell}\right) &= \left(\frac{\ell}{q}\right)\left(\frac{q}{\ell}\right) \\
-&\quad \cdot \left(\frac{\ell}{n''}\right)\left(\frac{n''}{\ell}\right) \\
-&= (-1)^{sr}(-1)^{st} = (-1)^{s(r + t)}
+&\left(\frac{\ell}{n}\right)\left(\frac{n}{\ell}\right) \\
+&\quad = \left(\frac{\ell}{q}\right)\left(\frac{q}{\ell}\right) \\
+&\qquad \cdot \left(\frac{\ell}{n''}\right)\left(\frac{n''}{\ell}\right) \\
+&\quad = (-1)^{sr}(-1)^{st} \\
+&\quad = (-1)^{s(r + t)}
 \end{aligned}
 $$
 이다(야코비의 (2)에 의해 $\left(\frac{\ell}{q}\right)$, $\left(\frac{q}{\ell}\right)$은 르장드르 기호이다). (1)에 의해 $k = 2rt + r + t$이므로 $sk = 2(srt) + s(r + t)$이고, $2(srt) \ge 0$은 짝수이므로 $(-1)^{sk} = (-1)^{s(r + t)}$이다.
@@ -117,9 +119,11 @@ $$
 $\ell \mid n$이면 $\ell$은 $a$와 $n$의 공약수이므로 [[greatest-common-divisor|최대공약수]]의 정의의 2에 의해 $\ell \le 1$이 되어 (Z1)에 의한 $\ell \ge 2$와 어긋난다. 따라서 $\ell \nmid n$이다. 또 $a'$과 $n$의 공약수는 추이성에 의해 $a$와 $n$의 공약수이므로 $1$ 이하이고, $1$은 공약수이므로 $\gcd(a', n) = 1$이다. 야코비의 (5)의 (ii)와 (3)의 (ii)에 의해
 $$
 \begin{aligned}
-\left(\frac{a}{n}\right)\left(\frac{n}{a}\right) &= \left(\frac{\ell}{n}\right)\left(\frac{a'}{n}\right) \\
-&\quad \cdot \left(\frac{n}{\ell}\right)\left(\frac{n}{a'}\right) \\
-&= (-1)^{sk}(-1)^{tk} = (-1)^{(s + t)k}
+&\left(\frac{a}{n}\right)\left(\frac{n}{a}\right) \\
+&\quad = \left(\frac{\ell}{n}\right)\left(\frac{a'}{n}\right) \\
+&\qquad \cdot \left(\frac{n}{\ell}\right)\left(\frac{n}{a'}\right) \\
+&\quad = (-1)^{sk}(-1)^{tk} \\
+&\quad = (-1)^{(s + t)k}
 \end{aligned}
 $$
 이다(가운데 등식은 (가)와 귀납 가정). (1)에 의해 $j = 2st + s + t$이므로 $jk = 2(stk) + (s + t)k$이고, $(-1)^{jk} = (-1)^{(s + t)k}$이다.
