@@ -1,0 +1,9 @@
+type: book
+authors: [The Stacks project authors]
+title: "The Stacks project, Chapter 'Commutative Algebra'"
+edition: "GitHub 저장소 stacks/stacks-project 의 master 가지에 있는 LaTeX 원본 algebra.tex (2026-12-03 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2025
+url: https://github.com/stacks/stacks-project
+access: open
+license: "GNU Free Documentation License 1.2 이상 (원본 introduction.tex 의 허락 문구, 저장소의 COPYING)"
+note: "여러 사람이 함께 쓰는 공개 교재이다(저장소의 CONTRIBUTORS 에 기여자 목록이 있다). 원본 introduction.tex 의 허락 문구는 'Copyright (C) 2005 -- 2025 Johan de Jong' 과 함께 GNU Free Documentation License 1.2 또는 그 뒤의 판으로 복사·배포·수정을 허락하고(불변 부분, 앞·뒤 표지 글 없음), year 는 이 문구의 마지막 해이다. 이 사이트는 raw.githubusercontent.com 의 master 가지에서 algebra.tex 를 2026-12-03 에 받아 기준으로 삼는다(sha256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbfffa4f3). 커밋 번호는 확인하지 못했다. 쪽 번호가 없고 컴파일하지 않았으므로, 이 사이트의 loc 는 절 제목, 원본의 라벨과 그 라벨의 Stacks 태그(저장소의 tags/tags 파일에서 찾은 네 글자, 예: Lemma 034T), 원본 파일의 줄(algebra.tex:<줄>)로 적는다. 이 장의 환은 1 을 갖는 가환환이고 영환도 환으로 본다(Conventions 절, algebra.tex:36). 이 사이트의 '단위원을 갖는 환'은 1 ≠ 0 을 요구해 영환을 빼므로, 진술을 옮길 때 이 차이를 따진다. 소원은 '그 원소가 생성하는 아이디얼이 소 아이디얼인 원소'로 정의되어(Definition 034P, algebra.tex:29354–29366) 0 도 소원이 되고, 이 사이트의 소원(0 과 가역원을 뺀다)과 다르다."
