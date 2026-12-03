@@ -11,7 +11,7 @@ requires: [interval, real-number-arithmetic, real-function-space, standard-inner
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "9.2.2소절 Path integral of a one-form, Definition 9.2.7, Example 9.2.8, Definition 9.2.9 (p.74); Example 9.2.13 과 그 뒤 문단 (pp.77–78); 9.3.2소절 Vector fields, Definition 9.3.8 (p.88)"
+    loc: "9.2.2소절 Path integral of a one-form, Definition 9.2.7, Example 9.2.8, Definition 9.2.9 (p.74); Example 9.2.13 과 그 뒤 문단 (pp.77–78); 9.3.1소절 Path independent integrals, Example 9.3.1 (p.83); 9.3.2소절 Vector fields, Definition 9.3.8 (p.88)"
     checked: original
     note: "출처 Definition 9.3.8 은 집합 U ⊂ ℝⁿ 위의 연속함수 v : U → ℝⁿ 을 vector field 라 하고, γ([a, b]) ⊂ U 인 매끄러운 경로 γ 를 따라 ∫_γ v · dγ := ∫_a^b v(γ(t)) · γ′(t) dt 로 정하며, 조각마다 매끄러운 경로는 조각마다 적분해 더한다고 적는다. 이 항목은 U 를 열린집합으로 두고(퍼텐셜과 미분을 쓰려고), 기호 ∫_γ v · dγ 대신 ∫_γ F 를 쓰며, γ′ ≠ 0 을 요구하지 않는다. 출처의 매끄러운 경로(Definition 9.2.1, p.71)는 γ′(t) ≠ 0 을 요구하지만, 출처도 Example 9.2.13 뒤 문단(pp.77–78)에서 모든 연속미분가능한 γ 에 같은 식으로 적분을 정하고 γ 가 상수이면 적분이 0 이라고 적는다. 출처는 벡터장보다 먼저 일차 미분형식 ω = ω₁ dx₁ + ⋯ + ω_n dx_n 을 연속함수 ω_j 의 형식적인 식으로 정하고(Definition 9.2.7. 'S 에서 ℝⁿ 으로 가는 연속함수로 나타낼 수도 있지만 다른 대상으로 생각하는 편이 낫다'고 적는다), ∫_γ ω = ∫_a^b Σ_j ω_j(γ(t))γ_j′(t) dt 로 정한 뒤(Definition 9.2.9) 'x_j 가 γ_j(t) 이므로 dx_j 가 γ_j′(t) dt 가 된다'고 기억하는 법을 적는다. Definition 9.3.8 뒤에서 ∫_γ v · dγ = ∫_γ v₁ dx₁ + ⋯ + v_n dx_n 이라 풀어 적는다. 이 항목은 일차 미분형식을 정의하지 않고, (3)에서 n = 2 일 때 ∫_γ P dx + Q dy 를 벡터장 Pe₁ + Qe₂ 의 선적분의 다른 표기로만 둔다. (3)의 (i)의 식은 출처 Definition 9.2.9 의 n = 2 경우이다. 출처 Example 9.2.8 은 −y/(x² + y²) dx + x/(x² + y²) dy 를 ℝ² ∖ {(0, 0)} 위의 일차 미분형식의 예로 든다. 예시 '사분원 대신 선분 위의 −y dx + x dy'의 −y dx + x dy 는 출처 Example 9.2.13 이 원을 한 번 도는 경로와 두 번 도는 경로를 따라 적분하는 일차 미분형식(값 2π, 4π)과 같다. 예시 '가로 선분 위의 적분'의 곡선 (t, 0) 은 출처 Example 9.3.1 이 y dx 를 적분하는 경로 γ(t) = (t, 0) 과 같다."
 status: reviewed
@@ -60,8 +60,10 @@ $$
    - (i) $a < b$이고 $\gamma : [a, b] \to \mathbb{R}^2$가 $U$ 안의 연속미분가능한 곡선이면
      $$
      \begin{aligned}
-     \int_\gamma P\,dx &= \int_a^b P(\gamma(t))\,\gamma_1'(t)\,dt, \\
-     \int_\gamma Q\,dy &= \int_a^b Q(\gamma(t))\,\gamma_2'(t)\,dt
+     &\int_\gamma P\,dx \\
+     &\quad = \int_a^b P(\gamma(t))\,\gamma_1'(t)\,dt, \\
+     &\int_\gamma Q\,dy \\
+     &\quad = \int_a^b Q(\gamma(t))\,\gamma_2'(t)\,dt
      \end{aligned}
      $$
      이고
@@ -77,9 +79,10 @@ $$
    - (i) $\beta$가 $U$ 안의 곡선이면
      $$
      \begin{aligned}
-     &\int_\beta P\,dx = \int_a^b P(x, u(x))\,dx, \\
+     &\int_\beta P\,dx \\
+     &\quad = \int_a^b P(x, u(x))\,dx, \\
      &\int_\beta Q\,dy \\
-     &\quad = \int_a^b Q(x, u(x))\,u'(x)\,dx
+     &\; = \int_a^b Q(x, u(x))\,u'(x)\,dx
      \end{aligned}
      $$
      이다. 여기서 오른쪽의 글자 $x$는 적분 변수이다.
@@ -87,8 +90,9 @@ $$
      $$
      \begin{aligned}
      &\int_{\hat{\beta}} P\,dx \\
-     &\quad = \int_a^b P(u(y), y)\,u'(y)\,dy, \\
-     &\int_{\hat{\beta}} Q\,dy = \int_a^b Q(u(y), y)\,dy
+     &\; = \int_a^b P(u(y), y)\,u'(y)\,dy, \\
+     &\int_{\hat{\beta}} Q\,dy \\
+     &\quad = \int_a^b Q(u(y), y)\,dy
      \end{aligned}
      $$
      이다. 여기서 오른쪽의 글자 $y$는 적분 변수이다.

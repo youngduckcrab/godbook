@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, topology-2, riemann-integral, metric-spaces-and-completeness, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, series-and-power-series, improper-integrals, multivariable-analysis, multivariable-analysis-2, combinatorics-and-graphs, lebesgue-integration, complex-numbers]
 status: in-progress
 planned_units:
-  - 벡터장의 선적분과 퍼텐셜
   - 경로 독립과 퍼텐셜
   - 별 모양 열린집합과 푸앵카레 보조정리
   - 그린 정리
