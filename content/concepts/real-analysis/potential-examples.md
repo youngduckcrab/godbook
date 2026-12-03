@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, real-function-space, open-ball, open-set-in-m
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "9.2.2소절 Path integral of a one-form, Example 9.2.13 (p.77); 9.3.1소절 Path independent integrals, Example 9.3.7 (p.88); 9.3.3소절 Exercises, Exercise 9.3.1, Exercise 9.3.2 (p.89)"
+    loc: "9.2.2소절 Path integral of a one-form, Example 9.2.13 (p.77); 9.3.1소절 Path independent integrals, Example 9.3.7 (p.88); 9.3.3소절 Exercises, Exercise 9.3.1, Exercise 9.3.2 (p.89); 10.6.1소절 Exercises, Exercise 10.6.4 (p.133)"
     checked: original
-    note: "출처 Exercise 9.3.1 은 df = x e^{x²+y²} dx + y e^{x²+y²} dy 인 f : ℝ² → ℝ 를 찾게 하고, Exercise 9.3.2 는 df = e^{xy} dx + ω₂ dy 인 연속미분가능한 f 가 있도록 ω₂ 를 찾게 한다. (1)과 (2)는 같은 종류의 계산(성분을 한 변수씩 적분해 퍼텐셜의 후보를 찾고 미분해 확인한다)을 다른 벡터장으로 한 것이다. (4)는 출처 Example 9.3.7 과 같은 사실이다. 출처는 ℝ² ∖ {(0, 0)} 위의 −y/(x² + y²) dx + x/(x² + y²) dy 가 편도함수의 조건을 만족하지만 df = ω 인 f 가 없다는 것을 단위원 위의 적분 2π 로 보인다. (3)의 −y dx + x dy 는 출처 Example 9.2.13 이 원을 한 번과 두 번 도는 경로를 따라 적분하는 일차 미분형식이다."
+    note: "출처 Exercise 9.3.1 은 df = x e^{x²+y²} dx + y e^{x²+y²} dy 인 f : ℝ² → ℝ 를 찾게 하고, Exercise 9.3.2 는 df = e^{xy} dx + ω₂ dy 인 연속미분가능한 f 가 있도록 ω₂ 를 찾게 한다. (1)과 (2)는 같은 종류의 계산(성분을 한 변수씩 적분해 퍼텐셜의 후보를 찾고 미분해 확인한다)을 다른 벡터장으로 한 것이다. (4)는 출처 Example 9.3.7 과 같은 사실이다. 출처는 ℝ² ∖ {(0, 0)} 위의 −y/(x² + y²) dx + x/(x² + y²) dy 가 편도함수의 조건을 만족하지만 df = ω 인 f 가 없다는 것을 단위원 위의 적분 2π 로 보인다. (3)의 −y dx + x dy 는 출처 Example 9.2.13 이 원을 한 번과 두 번 도는 경로를 따라 적분하는 일차 미분형식이다. 확인 질문 '(3)의 $F$에 대하여 $B((5, 5), 1)$ 안의 닫힌 곡선열 가운데 선적분이 $0$이 아닌 것을 하나 찾을 수 있는가?'에서 이 벡터장을 닫힌 꺾은선을 따라 적분하는 것은 출처 Exercise 10.6.4 (c)(p.133)가 (−y/2) dx + (x/2) dy 를 원판의 경계를 따라 적분하게 하는 것과 같은 종류의 계산이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 예의 퍼텐셜·값(11, 2ab)과 출처 위치(Example 9.2.13, 9.3.7, Exercise 9.3.8–9.3.9)를 표본 확인했다."
 added: 2026-12-03

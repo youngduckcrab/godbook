@@ -11,9 +11,9 @@ requires: [function, finite-set, mathematical-induction, family-of-sets, image-a
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "9.2절 Path integrals, 9.2.1소절 Definition 9.2.1 의 둘째 문단과 Example 9.2.2 (p.71); 9.2.4소절 Exercise 9.2.12 (p.82)"
+    loc: "9.2절 Path integrals, 9.2.1소절 Definition 9.2.1 의 둘째 문단과 Example 9.2.2 (p.71); 9.2.4소절 Exercise 9.2.12 (p.82); 9.3.1소절 Path independent integrals, Proposition 9.3.4 의 증명 (pp.85–86)"
     checked: original
-    note: "출처는 꺾인 경로를 한 함수 γ : [a, b] → ℝⁿ 과 점 t_0 = a < t_1 < ⋯ < t_k = b 로 다루고(Definition 9.2.1 의 piecewise smooth path), 두 경로 α : [a, b] → ℝⁿ, β : [b, c] → ℝⁿ 을 α(b) = β(b) 일 때 한 함수로 이어 붙이는 것을 Exercise 9.2.12 로 둔다. 이 항목은 곡선들을 한 함수로 이어 붙이지 않고, 끝점과 시작점이 맞는 곡선의 유한 열로 둔다. 예시 '단위 정사각형의 둘레'는 출처 Example 9.2.2(단위 정사각형을 반시계 방향으로 도는 경로)와 같은 둘레를 같은 차례로 도는 것이고, 출처의 γ 를 [0, 1], [1, 2], [2, 3], [3, 4] 로 제한한 네 함수는 t 에서의 값이 차례로 σ_{(0,0),(1,0)}(t), σ_{(1,0),(1,1)}(t − 1), σ_{(1,1),(0,1)}(t − 2), σ_{(0,1),(0,0)}(t − 3) 인 함수이다."
+    note: "출처는 꺾인 경로를 한 함수 γ : [a, b] → ℝⁿ 과 점 t_0 = a < t_1 < ⋯ < t_k = b 로 다루고(Definition 9.2.1 의 piecewise smooth path), 두 경로 α : [a, b] → ℝⁿ, β : [b, c] → ℝⁿ 을 α(b) = β(b) 일 때 한 함수로 이어 붙이는 것을 Exercise 9.2.12 로 둔다. 이 항목은 곡선들을 한 함수로 이어 붙이지 않고, 끝점과 시작점이 맞는 곡선의 유한 열로 둔다. 예시 '단위 정사각형의 둘레'는 출처 Example 9.2.2(단위 정사각형을 반시계 방향으로 도는 경로)와 같은 둘레를 같은 차례로 도는 것이고, 출처의 γ 를 [0, 1], [1, 2], [2, 3], [3, 4] 로 제한한 네 함수는 t 에서의 값이 차례로 σ_{(0,0),(1,0)}(t), σ_{(1,0),(1,1)}(t − 1), σ_{(1,1),(0,1)}(t − 2), σ_{(0,1),(0,0)}(t − 3) 인 함수이다. (3)과 (4)로 곡선열 Γ 뒤에 Γ⁻ 를 이어 닫힌 곡선열을 얻는 것은 출처 Proposition 9.3.4 의 증명(pp.85–86)이 x 에서 y 로 가는 두 경로 α, β : [0, 1] → U 로 [0, 1] 에서 α(t), (1, 2] 에서 β(2 − t) 인 닫힌 경로를 만드는 것과 같은 발상이다(출처는 같은 끝점을 갖는 두 경로를 한 함수로 잇고, 이 항목은 곡선의 열로 잇는다)."
   - ref: trench-real-analysis
     loc: "5.1 Structure of ℝⁿ, Theorem 5.1.20 앞의 Figure 5.1.7 과 문단, trench_real_analysis.tex:21003–21022"
     checked: original
