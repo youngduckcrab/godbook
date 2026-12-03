@@ -7,8 +7,7 @@ order: 11
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, group-actions-and-sylow, group-theory-2, number-theory-2, complex-numbers, linear-algebra-4, analysis-intro, linear-algebra]
 status: in-progress
-planned_units:
-  - 가우스 정수와 두 제곱수의 합
+planned_units: []
 ---
 
 추상대수 강의는 환과 아이디얼, 몫환, 극대 아이디얼과 소 아이디얼을, 다항식환과 체 강의는 다항식환과 그 인수분해, 주 아이디얼 정역을 다뤘습니다. 이 강의는 그 위에서 단위원을 갖는 가환환을 더 살펴봅니다. 아이디얼끼리 더하고 곱하는 연산과 중국인의 나머지 정리, 환의 동형 정리로 도구를 갖춘 뒤, 정역을 체 안에 넣는 분수체, 정수와 다항식에서 본 소인수분해가 일반 정역에서 언제 되는지, 가우스 정수로 두 제곱수의 합을 다루고, 마지막으로 모든 아이디얼이 유한생성인 뇌터 환을 다룹니다.
