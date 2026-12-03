@@ -11,7 +11,7 @@ requires: [set, subset, function, image-and-preimage, real-number-arithmetic, re
 proof: full
 sources:
   - ref: trench-real-analysis
-    loc: "7.3 Change of Variables in Multiple Integrals, Theorem 7.3.7 의 증명 가운데 Case 1–3, trench_real_analysis.tex:34885–34964; 같은 절의 Lemma 7.3.6 과 그 앞 문단, trench_real_analysis.tex:34650–34673; 7.3절 연습문제 7, trench_real_analysis.tex:36224–36236"
+    loc: "7.3 Change of Variables in Multiple Integrals, Theorem 7.3.7 의 증명 가운데 Case 1–3, trench_real_analysis.tex:34882–34964; 같은 절의 Lemma 7.3.6 과 그 앞 문단, trench_real_analysis.tex:34648–34673; 7.3절 연습문제 7, trench_real_analysis.tex:36224–36236"
     checked: original
     note: "Trench 의 Theorem 7.3.7 증명은 V(L(R)) = |det(A)| V(R) 를 직사각형 R 와 기본행렬 E 에 대해 세 경우로 보인다. Case 1(행 맞바꾸기)은 L(R) 가 두 구간을 맞바꾼 곱이라 하고, Case 2(행의 상수배)는 한 구간이 |a| 배 길이의 구간으로 바뀐다고 하며, Case 3(행 더하기)은 L(R) = {a_i + ax_j ≤ x_i ≤ b_i + ax_j, 나머지 r 에서 a_r ≤ x_r ≤ b_r} 을 적고 x_i 를 먼저 적분하는 반복 적분으로 V(R) 를 얻는다(i = 1 인 경우만 식으로 쓴다). 이 항목의 (1)–(3)이 세 경우이고, (3)은 같은 집합을 i = n 에서 두 그래프 사이의 영역으로 계산하며, (4)는 i ≠ n 인 경우를 좌표 맞바꾸기로 i = n 에 옮긴다. Case 2 는 'multiplying the rth row of I by a' 라고 쓴 뒤 식에서는 번호 i 를 쓴다. 세 기본행렬의 행렬식 −1, a, 1 은 출처가 7.3절 연습문제 7 (a)로 미루고, 이 항목은 선형대수 2 의 행렬식 항목의 (5)를 인용한다. Lemma 7.3.6 은 가역행렬이 기본행렬의 곱이라는 진술이고, 그 앞 문단이 'The next lemma from linear algebra ... We omit the proof.' 라고 적는다. 이 사실은 이 항목이 아니라 다음 항목이 선형대수 강의의 번호로 쓴다. Trench 의 직사각형은 비퇴화이고, (1)–(5)는 퇴화 상자도 다룬다."
   - ref: lebl-basic-analysis-2

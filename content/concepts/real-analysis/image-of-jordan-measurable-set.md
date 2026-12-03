@@ -11,7 +11,7 @@ requires: [set, subset, function, image-and-preimage, injective-surjective-bijec
 proof: full
 sources:
   - ref: trench-real-analysis
-    loc: "6.3 The Inverse Function Theorem, Definition 6.3.2, trench_real_analysis.tex:28855–28864, 그 절의 Exercise 23, trench_real_analysis.tex:29864–29871; 7.3 Change of Variables in Multiple Integrals, Theorem 7.3.5 와 그 증명, trench_real_analysis.tex:34628–34644, 그 뒤 문단, trench_real_analysis.tex:34646–34654"
+    loc: "6.3 The Inverse Function Theorem, Definition 6.3.2, trench_real_analysis.tex:28856–28864, 그 절의 Exercise 23, trench_real_analysis.tex:29861–29871; 7.3 Change of Variables in Multiple Integrals, Theorem 7.3.5 와 그 증명, trench_real_analysis.tex:34628–34644, 그 뒤 문단, trench_real_analysis.tex:34646–34654"
     checked: original
     note: "Trench 의 Definition 6.3.2 는 F 가 열린집합 S 에서 단사이고 연속미분가능하며 S 의 모든 점에서 JF(X) ≠ 0 일 때 regular 라 하고, 아무 집합에서는 그것을 품는 열린집합에서 regular 일 때 regular 라 한다. Theorem 7.3.5 는 G 가 콤팩트 조르당 가측 집합 S 에서 regular 이면 G(S) 가 콤팩트이고 조르당 가측이라는 진술이다. 증명은 G(S) 의 콤팩트성을 Exercise 6.2.23 으로 두고, Lemma 7.3.4 로 G(∂S) 가 zero content 임을, 6.3절의 Exercise 23(regular 인 F 와 콤팩트 T 에서 F(∂T) = ∂F(T), 힌트는 Exercise 6.2.23 과 Theorem 6.3.3 으로 한쪽 포함을 보이고 F⁻¹ 로 반대쪽을 보이라는 것)로 경계가 같음을 쓴다. 이 항목의 (4)는 같은 결론을 단사 가정 없이 S 의 점에서만 전미분이 가역이라는 가정으로 진술하고, 증명은 (3)의 (i)의 한쪽 포함 ∂g(S) ⊆ g(∂S) 만 쓴다. (3)의 (ii)가 단사일 때의 같음이고 Exercise 23 의 결론과 같다. 같은 절의 Theorem 7.3.5 뒤 문단(trench_real_analysis.tex:34648–34652)은 콤팩트 조르당 가측 S 와 비특이 선형변환 L 에서 L(S) 가 조르당 가측임을 Theorem 7.3.5 로 얻는다. 이 항목의 (5)의 (iii)은 S 가 콤팩트가 아니어도 된다."
   - ref: lebl-basic-analysis-2
