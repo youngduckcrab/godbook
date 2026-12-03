@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algebra, linear-algebra-2, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis]
 status: in-progress
 planned_units:
-  - 푸리에 계수와 푸리에 급수
   - 적분 내적, 베셀 부등식, 리만–르베그 보조정리
   - 디리클레 핵과 점별 수렴
   - 체사로 평균과 페예르 정리
