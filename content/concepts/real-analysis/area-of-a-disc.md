@@ -11,9 +11,9 @@ requires: [set, subset, function, set-operations, real-number-arithmetic, order-
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "10.6.1소절 Exercises, Exercise 10.6.4 (p.133); 10.6절 Green's theorem, Example 10.6.6 (p.132)"
+    loc: "10.6.1소절 Exercises, Exercise 10.6.4, Exercise 10.6.5 (p.133); 10.6절 Green's theorem, Proposition 10.6.3 (p.129), Example 10.6.6 (p.132)"
     checked: original
-    note: "출처 Exercise 10.6.4 는 원판 B(p, r) 의 경계를 양의 방향으로 두고 a) −y dx, b) x dy, c) (−y/2) dx + (x/2) dy 의 적분을 계산하게 한다. 이 항목의 (1)의 증명은 c) 와 같은 꼴(중심을 p 로 옮긴 −(y − p₂)/2 dx + (x − p₁)/2 dy)의 원 곡선을 따른 적분을 계산하고, 원판의 그린 정리로 그 값 πr² 이 원판의 부피임을 얻는다. 출처 Example 10.6.6 은 조화함수의 평균값 성질의 증명에서 닫힌 원판 C(p, r) 가 U 에 들어 있을 때 원판 D_r = B(p, r) 위의 적분을 쓴다."
+    note: "출처 Exercise 10.6.4 는 원판 B(p, r) 의 경계를 양의 방향으로 두고 a) −y dx, b) x dy, c) (−y/2) dx + (x/2) dy 의 적분을 계산하게 한다. 이 항목의 (1)의 증명은 c) 와 같은 꼴(중심을 p 로 옮긴 −(y − p₂)/2 dx + (x − p₁)/2 dy)의 원 곡선을 따른 적분을 계산하고, 원판의 그린 정리로 그 값 πr² 이 원판의 부피임을 얻는다. 확인 질문 '(1)의 증명에서 $P(x, y) = -(y - p_2)/2$, $Q(x, y) = (x - p_1)/2$ 대신 $P = 0$, $Q(x, y) = x - p_1$로 하면 무엇이 달라지는가?'의 P = 0, Q = x − p₁ 은 b) 의 x dy 를 중심을 p 로 옮긴 꼴이다. 출처 Exercise 10.6.5 는 그린 정리로 세 꼭짓점이 주어진 삼각형의 넓이를 구하게 하며(앞 연습문제를 보라는 힌트와 함께), (1)의 증명과 같은 발상이다. 출처 Proposition 10.6.3 은 조각마다 매끄러운 경계를 갖는 유계 영역이 조르당 가측이라고 진술하고, 그 증명은 매끄러운 경로의 상이 null set 이라는 것을 보인다. (1), (3)의 조르당 가측은 그 결론을 원판에 쓴 것과 같고, (2)는 원에 대해 부피가 0 이라는 꼴로 진술한 것이다. 출처 Example 10.6.6 은 조화함수의 평균값 성질의 증명에서 닫힌 원판 C(p, r) 가 U 에 들어 있을 때 원판 D_r = B(p, r) 위의 적분을 쓴다."
 status: reviewed
 review_note: "2026-12-03 자기 검토와 지휘자의 확인(기록 대조, Example 9.2.11과 10.6.6 직접 검색, 넓이 계산의 피적분함수 r²/2 재계산). 출처 메모 2건, 근거 인용 2건과 경계 경우의 설명 문장을 자기 검토에서 고쳤다."
 added: 2026-12-03

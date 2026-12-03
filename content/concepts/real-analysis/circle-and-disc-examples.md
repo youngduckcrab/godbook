@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Exercise 10.6.7 은 f(x, y) = ln √(x² + y²) 에 대하여 a) f 가 정의된 곳에서 조화함수임을 보이고, b) (x, y) → 0 일 때 f 의 극한이 −∞ 임을 보이며, c) 원점이 중심이고 반지름이 r 인 원 C_r 로 (1/2πr)∫_{C_r} f ds 를 계산하고 r → 0 이면 어떻게 되는지 묻고, d) c) 에서 그린 정리를 쓸 수 없는 까닭을 묻는다. (1)은 a), (3)은 c) 의 계산과 그 값이 반지름에 따라 바뀐다는 것이고, (3)의 끝 문장은 −∞ 로의 극한 대신 '모든 M 에 δ 가 있다' 꼴로 쓴 것이다. (4)와 반례 '반지름에 따라 바뀌는 평균'은 d) 의 물음에 대한 이 항목의 답이다. (2)는 같은 함수에 원점을 피하는 원판에서 평균값 성질(출처 Example 10.6.6)을 쓴 것이다."
   - ref: beck-first-course-complex-analysis
-    loc: "Harmonic Functions 장의 Definition and Basic Properties 절, source/sec_defharmonic.ptx:115–126; 6장 연습문제 logharmonic, source/exercises-chap6.ptx:51–73"
+    loc: "Harmonic Functions 장의 Definition and Basic Properties 절, source/sec_defharmonic.ptx:117–127; 6장 연습문제 logharmonic, source/exercises-chap6.ptx:51–73, 74–81, 110–153"
     checked: original
-    note: "출처의 연습문제 logharmonic 은 u(x, y) = ln(x² + y²) 이 ℂ ∖ {0} 에서 조화함수임을 보이고, u 가 ℂ ∖ {0} 에서 정칙인 함수의 실수부가 아님을 보이게 한다. 출처 본문은 이 예를, 어떤 영역에서 조화함수이지만 그 영역에서 정칙함수의 실수부가 아닌 함수로 가리킨다. 이 항목의 g 는 그 u 의 2⁻¹ 배이다((1))."
+    note: "출처의 연습문제 logharmonic 은 u(x, y) = ln(x² + y²) 이 ℂ ∖ {0} 에서 조화함수임을 보이고, u 가 ℂ ∖ {0} 에서 정칙인 함수의 실수부가 아님을 보이게 한다. 출처 본문은 이 예를, 어떤 영역에서 조화함수이지만 그 영역에서 정칙함수의 실수부가 아닌 함수로 가리킨다. 이 항목의 g 는 그 u 의 2⁻¹ 배이다((1)). 출처의 연습문제 ex_ln_f_harmonic(exercises-chap6.ptx:74–81)은 G 에서 정칙이고 0 이 아닌 f 에 대해 ln|f(x, y)| 가 조화함수임을 보이게 하는데, f(z) = z 이면 이것은 ℂ ∖ {0} 위의 ln|z|, 곧 g 와 같은 함수이다. 출처의 극좌표 연습문제(exercises-chap6.ptx:110–153)는 r 에만 따르는 u(r, φ) 가 언제 조화함수인지 묻는데, g 는 r 에만 따르는 조화함수이다((1))."
 status: reviewed
 review_note: "2026-12-03 자기 검토와 지휘자의 확인(기록 대조, Example 10.6.5 대조, ∫ln(5+4cos t) = 4π ln 2 를 mpmath로 재계산). 확인 질문의 직사각형을 항목 예와 겹치지 않게 바꿨다."
 added: 2026-12-03
