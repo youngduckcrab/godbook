@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, improper-integrals, multivariable-analysis, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra]
 status: in-progress
 planned_units:
-  - 해의 연장과 최대 해
   - n계 선형 방정식과 론스키안
   - 상수계수 선형 방정식
   - 행렬 지수와 상수계수 연립
