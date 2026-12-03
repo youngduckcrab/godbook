@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 실수 급수의 부분합 s_n 에 대하여 (s_1 + s_2 + ⋯ + s_n)/n 이 수렴하면 급수가 'Cesàro summable' 이라고 정의하고(p.111), Exercise 2.6.11 (a) 에서 수렴하는 급수는 같은 값으로 Cesàro summable 이라는 것을, (b) 에서 Σ(−1)ⁿ 이 −1/2 로 Cesàro summable 이라는 것을 보이라고 한다(p.111). 이 항목의 (1)의 (i)은 (a) 를 급수 대신 복소수열에 대해 진술하고 증명한 것이고, (1)의 (ii)의 수열 (−1)^k 는 (b) 와 같은 발상이다. 출처의 평균은 1 부터 번호를 붙인 부분합의 평균이고, 이 항목은 0 부터 번호를 붙인 수열 s_0, …, s_{N−1} 의 평균으로 쓴다."
   - ref: lebl-basic-analysis-2
-    loc: "11.7절 The Stone–Weierstrass theorem, 11.7.1소절 Weierstrass approximation, Theorem 11.7.1 의 증명 (pp.179–182); 11.8절 Fourier series, 11.8.4소절 The Dirichlet kernel and approximate delta functions (p.201)"
+    loc: "11.7절 The Stone–Weierstrass theorem, 11.7.1소절 Weierstrass approximation, Theorem 11.7.1 의 증명 (pp.179–182); 11.8절 Fourier series, 11.8.2소절 Fourier series (p.194); 11.8.4소절 The Dirichlet kernel and approximate delta functions (p.201)"
     checked: original
-    note: "페예르라는 이름과 부분합의 평균 σ_N(f; x) 는 출처에 없다(이 책과 Lebl, Basic Analysis I, Notes on Diffy Qs 에서 'Fejér', 'Fejer', 'Cesàro', 'Cesaro', 'arithmetic mean' 으로 찾았고, 'Cesàro' 는 Basic Analysis I 의 본문에서 p.111 에만 나온다). (3)의 적분 꼴은 11.8.4소절이 s_N(f; x) 를 (1/2π)∫ f(x − t)D_N(t)dt 로 적는 계산(p.201)을 디리클레 핵 대신 그 평균인 페예르 핵으로 한 것이다. (6)의 어림은 Theorem 11.7.1 의 증명이 0 이상이고 적분이 1 인 q_n 과의 적분으로 근사 다항식을 만드는 것(pp.179–182)과 같은 꼴의 사실이다: 무게가 0 이상이고 합이 1 이면 평균은 값의 상계를 넘지 않는다."
+    note: "페예르라는 이름과 부분합의 평균 σ_N(f; x) 는 출처에 없다(이 책과 Lebl, Basic Analysis I, Notes on Diffy Qs 에서 'Fejér', 'Fejer', 'Cesàro', 'Cesaro', 'arithmetic mean' 으로 찾았고, 'Cesàro' 는 Basic Analysis I 의 본문에서 p.111 에만 나온다). (3)의 적분 꼴은 11.8.4소절이 s_N(f; x) 를 (1/2π)∫ f(x − t)D_N(t)dt 로 적는 계산(p.201)을 디리클레 핵 대신 그 평균인 페예르 핵으로 한 것이다. (6)의 증명은 K_N ≥ 0 으로 피적분함수의 절댓값을 B K_N 으로 누른다. Theorem 11.7.1 의 증명이 q_n(t) ≥ 0 과 ∫q_n = 1 로 |∫(g(x + t) − g(x))q_n(t)dt| 를 ∫|g(x + t) − g(x)|q_n(t)dt 로 누르는 것(p.181)과 같은 꼴의 어림이다. 출처는 11.8.2소절(p.194)에서 대칭 부분합의 극한 말고도 더 많은 경우에 수렴을 얻는 급수의 합의 방법이 있지만 다루지 않는다고 적는다('There are other ways we can sum the series ... but we refrain from discussing those')."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 유일성의 '출처에 없다'를 Lebl II 11.8절과 연습문제에서 다시 찾고 페예르 평균의 수치 넷을 다시 계산해 표본 확인했다."
 added: 2026-12-03

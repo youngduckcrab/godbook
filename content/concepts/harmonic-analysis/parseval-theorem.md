@@ -11,9 +11,9 @@ requires: [order-properties-of-reals, absolute-value, square-root-exists, sequen
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.8절 Fourier series, 11.8.6소절 Parseval's theorem, Theorem 11.8.13 과 그 증명 (pp.204–205); 11.8.2소절 Fourier series (p.194); 11.8.7소절 Exercises, Exercise 11.8.8 (p.206)"
+    loc: "11.8절 Fourier series, 11.8.6소절 Parseval's theorem, Theorem 11.8.13 과 그 증명 (pp.204–205); 11.8.2소절 Fourier series (p.194), Example 11.8.3 (p.194); 11.8.7소절 Exercises, Exercise 11.8.8 (p.206)"
     checked: original
-    note: "Theorem 11.8.13 (p.204)은 [−π, π] 에서 리만 적분가능한 2π-주기함수 f, g 와 그 계수 c_n, d_n 에 대하여 lim ‖f − s_N(f)‖₂² = 0, ⟨f, g⟩ = Σ_{n=−∞}^{∞} c_n\\overline{d_n}, ‖f‖₂² = Σ_{n=−∞}^{∞} |c_n|² 을 진술한다. 이름은 각주에서 Marc-Antoine Parseval 을 든다(p.204). (1)과 (2)가 뒤의 두 주장이다. 출처는 11.8.2소절(p.194)에서 양쪽으로 무한한 푸리에 급수의 수렴을 흔히 대칭 부분합의 극한 lim_{N→∞} Σ_{n=−N}^{N} 으로 말한다고 적는다. 이 항목은 (1)을 n 과 −n 의 항을 묶은 실수열의 급수로, (2)를 대칭 부분합의 극한으로 적는다. 출처의 (2)의 증명(pp.204–205)은 ⟨s_N(f), g⟩ = Σ_{n=−N}^{N} c_n\\overline{d_n} 과 코시–슈바르츠로 |⟨f, g⟩ − ⟨s_N(f), g⟩| 를 ‖f − s_N(f)‖₂ 로 누르는 것이고 이 항목도 같은 길이다. 출처는 (1)을 g = f 로 두어 얻고, 이 항목은 부분합의 피타고라스 식으로 얻는다. (3)과 (4)는 이 항목이 더했다. Exercise 11.8.8 (p.206)은 0 < x < 2π 에서 f(x) = x 인 2π-주기함수에 파스발 정리를 써서 Σ 1/n² = π²/6 을 구하게 한다."
+    note: "Theorem 11.8.13 (p.204)은 [−π, π] 에서 리만 적분가능한 2π-주기함수 f, g 와 그 계수 c_n, d_n 에 대하여 lim ‖f − s_N(f)‖₂² = 0, ⟨f, g⟩ = Σ_{n=−∞}^{∞} c_n\\overline{d_n}, ‖f‖₂² = Σ_{n=−∞}^{∞} |c_n|² 을 진술한다. 이름은 각주에서 Marc-Antoine Parseval 을 든다(p.204). (1)과 (2)가 뒤의 두 주장이다. 출처는 11.8.2소절(p.194)에서 양쪽으로 무한한 푸리에 급수의 수렴을 흔히 대칭 부분합의 극한 lim_{N→∞} Σ_{n=−N}^{N} 으로 말한다고 적는다. 이 항목은 (1)을 n 과 −n 의 항을 묶은 실수열의 급수로, (2)를 대칭 부분합의 극한으로 적는다. 출처의 (2)의 증명(pp.204–205)은 ⟨s_N(f), g⟩ = Σ_{n=−N}^{N} c_n\\overline{d_n} 과 코시–슈바르츠로 |⟨f, g⟩ − ⟨s_N(f), g⟩| 를 ‖f − s_N(f)‖₂ 로 누르는 것이고 이 항목도 같은 길이다. 출처는 (1)을 g = f 로 두어 얻고, 이 항목은 부분합의 피타고라스 식으로 얻는다. (3)과 (4)는 이 항목이 더했다. Exercise 11.8.8 (p.206)은 0 < x < 2π 에서 f(x) = x 인 2π-주기함수에 파스발 정리를 써서 Σ 1/n² = π²/6 을 구하게 한다. 예시 '계단함수 h 와 홀수의 역제곱의 합'의 h 는 Example 11.8.3(p.194)의 계단함수와 π 의 홀수배에서만 다르다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 실수 꼴 (4)의 정규화(복소 a, b 에서도)와 계단함수의 π²/8 을 다시 계산해 표본 확인했다."
 added: 2026-12-03

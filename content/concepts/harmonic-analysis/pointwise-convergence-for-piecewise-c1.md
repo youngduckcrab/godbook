@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처의 Exercise 4.2.3(p.169)은 도함수가 유계인 미분가능한 f : ℝ → ℝ 가 립시츠 연속임을 증명하게 한다. (1)은 닫힌구간 위의 연속미분가능한 복소수값 함수에 대한 같은 꼴의 어림이고, 도함수의 유계는 닫힌구간 위의 연속함수가 유계라는 것에서 얻는다."
   - ref: lebl-diffyqs
-    loc: "4.3절 More on the Fourier series, 4.3.2소절 Convergence, piecewise smooth 의 정의, Example 4.3.3, Theorem 4.3.1 (p.211)"
+    loc: "4.3절 More on the Fourier series, 4.3.2소절 Convergence, piecewise smooth 의 정의, Example 4.3.2, Example 4.3.3, Theorem 4.3.1 (p.211); 4.4절 Sine and cosine series, 4.4.2소절 Sine and cosine series, Example 4.4.2 (p.221)"
     checked: original
-    note: "출처(p.211)는 [a, b] 를 유한 개의 점으로 나눈 열린구간마다 연속이고 나눔점에서의 한쪽 극한이 모두 있는 함수를 piecewise continuous, 거기에 더해 유한 개의 점을 빼고 미분가능하고 도함수가 piecewise continuous 인 함수를 piecewise smooth 라 하고, Theorem 4.3.1 은 2L-주기이고 piecewise smooth 인 함수의 푸리에 급수가 연속인 점에서 f(t) 로, 그렇지 않은 점에서 (f(t−) + f(t+))/2 로 수렴한다고 진술한다. 출처의 piecewise smooth 는 이 항목의 '조각마다 연속미분가능'과 다른 정의이다(조각의 끝점에서 미분가능을 요구하지 않고 한쪽 극한만 요구한다). Example 4.3.3 은 f(t) = |t| 가 piecewise smooth 라고 적는다. 확인 질문 '절댓값 함수의 0 에서는 (4)를 어떻게 쓰는가?'가 같은 함수를 다룬다."
+    note: "출처(p.211)는 [a, b] 를 유한 개의 점으로 나눈 열린구간마다 연속이고 나눔점에서의 한쪽 극한이 모두 있는 함수를 piecewise continuous, 거기에 더해 유한 개의 점을 빼고 미분가능하고 도함수가 piecewise continuous 인 함수를 piecewise smooth 라 하고, Theorem 4.3.1 은 2L-주기이고 piecewise smooth 인 함수의 푸리에 급수가 연속인 점에서 f(t) 로, 그렇지 않은 점에서 (f(t−) + f(t+))/2 로 수렴한다고 진술한다. 출처의 piecewise smooth 는 이 항목의 '조각마다 연속미분가능'과 다른 정의이다(조각의 끝점에서 미분가능을 요구하지 않고 한쪽 극한만 요구한다). Example 4.3.3 은 f(t) = |t| 가 piecewise smooth 라고 적는다. 확인 질문 '절댓값 함수의 0 에서는 (4)를 어떻게 쓰는가?'가 같은 함수를 다룬다. Example 4.3.2 는 사각파가 piecewise smooth 라고 적는다. 반례 '두 조각의 끝값이 다른 계단함수'의 h 는 (π/2)(1 + h) 가 π 의 정수배를 뺀 곳에서 이 사각파와 같은 함수이다. Example 4.4.2(p.221)는 [0, π] 의 t² 를 짝 주기함수로 늘인 함수의 급수를 구하고, 그 함수가 점프는 없지만 꺾인 점(corners)을 가진다고 적는다. 예시 '제곱 함수의 π 에서의 수렴'의 q 가 이 함수이고, 그 예시는 꺾인 점 π 에서 (3)을 쓴다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 지수함수 예의 0 과 π(점프)에서의 값(Σ(−1)ⁿ/(1+n²) = π/sinh π, Σ1/(1+n²) = π coth π)을 다시 계산하고 π 오른쪽의 함수 exp(−2π)exp(y) 를 대조해 표본 확인했다."
 added: 2026-12-03

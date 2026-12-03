@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, power-of-a-real-nu
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.8절 Fourier series, 11.8.6소절 Parseval's theorem, Theorem 11.8.13 (p.204); 11.8.7소절 Exercises, Exercise 11.8.8 (p.206)"
+    loc: "11.8절 Fourier series, 11.8.6소절 Parseval's theorem, Theorem 11.8.13 (p.204); 11.8.7소절 Exercises, Exercise 11.8.8 (p.206); 11.8.2소절 Fourier series, Example 11.8.3 (pp.194–195)"
     checked: original
-    note: "Exercise 11.8.8 (p.206)은 0 < x < 2π 에서 f(x) = x 인 2π-주기함수에 파스발 정리를 써서 Σ_{n=1}^∞ 1/n² = π²/6 을 구하게 한다. (2)는 같은 꼴의 함수(톱니 모양 함수 r 은 −π < x < π 에서 r(x) = f(x + π) − π 이다)에 Theorem 11.8.13 (p.204)의 마지막 등식 ‖f‖₂² = Σ|c_n|² 을 써서 같은 합을 얻는다."
+    note: "Exercise 11.8.8 (p.206)은 0 < x < 2π 에서 f(x) = x 인 2π-주기함수에 파스발 정리를 써서 Σ_{n=1}^∞ 1/n² = π²/6 을 구하게 한다. (2)는 같은 꼴의 함수(톱니 모양 함수 r 은 −π < x < π 에서 r(x) = f(x + π) − π 이다)에 Theorem 11.8.13 (p.204)의 마지막 등식 ‖f‖₂² = Σ|c_n|² 을 써서 같은 합을 얻는다. (1)의 h 와 (3)의 g 는 Example 11.8.3(pp.194–195)이 계수를 구하는 두 함수이다(h 는 π 의 홀수배에서만 다르다)."
   - ref: lebl-diffyqs
-    loc: "4.2.4소절 Exercises, Exercise 4.2.4, Exercise 4.2.8 (p.206); 4.3.5소절 Exercises, Exercise 4.3.10 (p.216)"
+    loc: "4.2.4소절 Exercises, Exercise 4.2.4, Exercise 4.2.6, Exercise 4.2.8 (p.206); 4.2.3소절 The trigonometric series, Example 4.2.3 (pp.201–202); 4.3.5소절 Exercises, Exercise 4.3.10 (p.216)"
     checked: original
-    note: "Exercise 4.3.10 (p.216)은 −1 < t ≤ 1 에서 t² 인 함수를 주기적으로 늘여 푸리에 급수를 구하고, t = 0 을 넣어 Σ (−1)ⁿ/n² 을 구한 뒤 Σ 1/n² 을 구하게 한다. (2)와 같은 합을 푸리에 급수의 한 점에서의 값으로 구하는 것이고, 이 항목은 반노름의 등식으로 구한다. Exercise 4.2.4 와 Exercise 4.2.8 (p.206)은 [−π, π] 에서 |t| 와 t² 인 함수를 주기적으로 늘여 푸리에 급수를 구하게 한다. 이 두 함수가 (3)과 (4)가 쓰는 g 와 q 이다."
+    note: "Exercise 4.3.10 (p.216)은 −1 < t ≤ 1 에서 t² 인 함수를 주기적으로 늘여 푸리에 급수를 구하고, t = 0 을 넣어 Σ (−1)ⁿ/n² 을 구한 뒤 Σ 1/n² 을 구하게 한다. (2)와 같은 합을 푸리에 급수의 한 점에서의 값으로 구하는 것이고, 이 항목은 반노름의 등식으로 구한다. Exercise 4.2.4 와 Exercise 4.2.8 (p.206)은 [−π, π] 에서 |t| 와 t² 인 함수를 주기적으로 늘여 푸리에 급수를 구하게 한다. 이 두 함수가 (3)과 (4)가 쓰는 g 와 q 이다. Exercise 4.2.6(p.206)의 (−π, 0] 에서 −1, (0, π] 에서 1 인 함수는 (1)의 h 와 π 의 정수배에서만 다르고, Example 4.2.3(pp.201–202)의 톱니파는 (2)의 r 과 π 의 홀수배에서만 다르다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 ‖q‖₂² = π⁴/5 와 Σ1/k⁴ = π⁴/90 을 파스발 등식으로 다시 계산해 표본 확인했다."
 added: 2026-12-03

@@ -11,9 +11,9 @@ requires: [order-properties-of-reals, absolute-value, modulus-of-complex-number,
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.8절 Fourier series, 11.8.6소절 Parseval's theorem, Theorem 11.8.13 과 그 증명 (pp.203–204)"
+    loc: "11.8절 Fourier series, 11.8.6소절 Parseval's theorem, Theorem 11.8.13 과 그 증명 (pp.203–204); 11.8.2소절 Fourier series, Example 11.8.3 뒤 문단 (p.195)"
     checked: original
-    note: "Theorem 11.8.13 (p.204)의 첫 주장 lim_{N→∞} ‖f − s_N(f)‖₂ = 0 이 (1)이다. 이 항목은 극한 대신 ε 과 N₀ 의 꼴로 적고, (2)는 이 항목이 더했다. 11.8.6소절 첫 문장(p.203)은 이것을 'convergence always happens in the L² sense' 라고 적는다. 출처의 증명(p.204)은 Exercise 11.8.4 로 ‖f − h‖₂ < ε 인 연속인 h 를 잡고, Exercise 11.7.8 (p.190, Stone–Weierstrass 의 절)로 |h − P| < ε 인 삼각다항식 P 를 잡은 뒤, Theorem 11.8.8 로 ‖h − s_N(h)‖₂ ≤ ‖h − P‖₂ 를, 베셀로 가는 부등식으로 ‖s_N(h) − s_N(f)‖₂ ≤ ‖h − f‖₂ 를 얻어 세 항의 삼각부등식으로 3ε 을 얻는다. 이 항목의 증명은 최선 근사를 f 에 바로 써서 ‖f − s_N(f)‖₂ ≤ ‖f − P‖₂ 로 두 항만 어림하며, h 의 부분합을 거치지 않는다. 삼각다항식 P 는 Stone–Weierstrass 대신 페예르 정리에서 얻는다."
+    note: "Theorem 11.8.13 (p.204)의 첫 주장 lim_{N→∞} ‖f − s_N(f)‖₂² = lim_{N→∞} (1/2π)∫_{−π}^{π} |f(x) − s_N(f; x)|² dx = 0 이 (1)과 같은 내용이다(출처의 증명은 ‖f − s_N(f)‖₂ ≤ 3ε 을 보인다). 이 항목은 극한 대신 ε 과 N₀ 의 꼴로 적고, (2)는 이 항목이 더했다. 11.8.6소절 첫 문장(p.203)은 이것을 'convergence always happens in the L² sense' 라고 적는다. 출처의 증명(p.204)은 Exercise 11.8.4 로 ‖f − h‖₂ < ε 인 연속인 h 를 잡고, Exercise 11.7.8 (p.190, Stone–Weierstrass 의 절)로 |h − P| < ε 인 삼각다항식 P 를 잡은 뒤, Theorem 11.8.8 로 ‖h − s_N(h)‖₂ ≤ ‖h − P‖₂ 를, 베셀로 가는 부등식으로 ‖s_N(h) − s_N(f)‖₂ ≤ ‖h − f‖₂ 를 얻어 세 항의 삼각부등식으로 3ε 을 얻는다. 이 항목의 증명은 최선 근사를 f 에 바로 써서 ‖f − s_N(f)‖₂ ≤ ‖f − P‖₂ 로 두 항만 어림하며, h 의 부분합을 거치지 않는다. 삼각다항식 P 는 Stone–Weierstrass 대신 페예르 정리에서 얻는다. 반례 '계단함수 h 의 0 에서의 부분합'의 s_N(h; 0) = 0 은 Example 11.8.3 뒤 문단(p.195)이 적는 것과 같고, 그 h 는 Example 11.8.3 의 계단함수와 π 의 홀수배에서만 다르다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 실수 꼴 (4)의 정규화(복소 a, b 에서도)와 계단함수의 π²/8 을 다시 계산해 표본 확인했다."
 added: 2026-12-03

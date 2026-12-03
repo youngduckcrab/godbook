@@ -11,17 +11,17 @@ requires: [interval, real-number-arithmetic, order-properties-of-reals, absolute
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "4.3절 More on the Fourier series, 4.3.5소절 Exercises, Exercise 4.3.105 (p.217); 4.4절 Sine and cosine series, 4.4.2소절 Sine and cosine series, Example 4.4.2 (p.221)"
+    loc: "4.3절 More on the Fourier series, 4.3.5소절 Exercises, Exercise 4.3.9 (p.215), Exercise 4.3.10 (p.216), Exercise 4.3.105 (p.217); 4.4절 Sine and cosine series, 4.4.2소절 Sine and cosine series, Example 4.4.2 (p.221); 4.2절 The trigonometric series, 4.2.4소절 Exercises, Exercise 4.2.4, 4.2.6, 4.2.8 (p.206)"
     checked: original
-    note: "Exercise 4.3.105(p.217)는 −π < t < π 에서 t/2 인 함수를 주기적으로 늘인 것의 푸리에 급수를 구하고 t = π/2 를 넣어 π/4 의 급수 표현을 얻게 한다. (1)은 같은 값을 계단함수 h 의 급수에 x = π/2 를 넣어 얻는다. Example 4.4.2(p.221)는 [0, π] 의 t² 를 짝으로 늘인 함수의 코사인 급수 π²/3 + Σ 4(−1)ⁿ/n² cos(nt) 를 구한다. 이것은 (3)이 쓰는 q 의 급수와 같은 급수이다."
+    note: "Exercise 4.3.105(p.217)는 −π < t < π 에서 t/2 인 함수를 주기적으로 늘인 것의 푸리에 급수를 구하고 t = π/2 를 넣어 π/4 의 급수 표현을 얻게 한다. (1)은 같은 값을 계단함수 h 의 급수에 x = π/2 를 넣어 얻는다. Example 4.4.2(p.221)는 [0, π] 의 t² 를 짝으로 늘인 함수의 코사인 급수 π²/3 + Σ 4(−1)ⁿ/n² cos(nt) 를 구한다. 이것은 (3)이 쓰는 q 의 급수와 같은 급수이다. Exercise 4.2.6, 4.2.4, 4.2.8(p.206)은 (−π, 0] 에서 −1, (0, π] 에서 1 인 함수와 [−π, π] 위의 |t|, t² 를 주기적으로 늘여 급수를 구하게 한다. 둘째와 셋째가 (2)의 g 와 (3)의 q 이고, 첫째는 (1)의 h 와 π 의 정수배에서만 다르다. Exercise 4.3.10(p.216)은 (−1, 1] 위의 t² 를 늘인 함수의 급수에 t = 0 을 넣어 Σ(−1)ⁿ/n² 을 구한 뒤 Σ1/n² 을 구하게 한다. (3)이 q 의 급수에 0 과 π 를 넣어 같은 두 합을 얻는 것과 같은 발상이다. Exercise 4.3.9(p.215)는 (−1, 1] 위의 e^t 를 늘인 함수의 급수를 구하고 t = 1 에서 급수가 무엇으로 수렴하는지 묻는다. (4)가 E 의 급수의 π 에서의 극한을 구하는 것과 같은 발상이다."
   - ref: lebl-basic-analysis
-    loc: "2.5절 Series, 2.5.5소절 Comparison test and the p-series, Proposition 2.5.17 뒤 문단 (p.95); 5.5절 Improper integrals, 5.5.1소절 Integral test for series, Example 5.5.14 (p.224)"
+    loc: "2.5절 Series, 2.5.5소절 Comparison test and the p-series, Proposition 2.5.17 뒤 문단 (p.95); 5.5절 Improper integrals, 5.5.1소절 Integral test for series, Example 5.5.14 (pp.223–224)"
     checked: original
-    note: "출처는 p.95 에서 Σ1/n² 가 수렴한다는 것은 p-급수 판정으로 알지만 그 합이 π²/6 이라는 것을 찾기는 훨씬 어렵다고 적고, Example 5.5.14(p.224)에서 적분 판정으로 그 합을 어림한 뒤 실제 합이 π²/6 ≈ 1.6449 라고 적는다. (3)은 그 값을 푸리에 급수로 얻는다."
+    note: "출처는 p.95 에서 Σ1/n² 가 수렴한다는 것은 p-급수 판정으로 알지만 그 합이 π²/6 이라는 것을 찾기는 훨씬 어렵다고 적고, Example 5.5.14(pp.223–224)에서 적분 판정으로 그 합을 어림한 뒤 실제 합이 π²/6 ≈ 1.6449 라고 적는다(p.224). (3)은 그 값을 푸리에 급수로 얻는다."
   - ref: lebl-basic-analysis-2
-    loc: "11.8절 Fourier series, 11.8.7소절 Exercises, Exercise 11.8.8 (p.206)"
+    loc: "11.8절 Fourier series, 11.8.7소절 Exercises, Exercise 11.8.8 (p.206); 11.8.2소절 Fourier series, Example 11.8.3 과 그 뒤 문단 (pp.194–195)"
     checked: original
-    note: "Exercise 11.8.8(p.206)은 0 < x < 2π 에서 f(x) = x 인 2π-주기함수에 파스발 정리를 써서 Σ1/n² = π²/6 을 구하게 한다. (3)은 같은 값을 파스발 정리 대신 한 점에서의 수렴으로 얻는다."
+    note: "Exercise 11.8.8(p.206)은 0 < x < 2π 에서 f(x) = x 인 2π-주기함수에 파스발 정리를 써서 Σ1/n² = π²/6 을 구하게 한다. (3)은 같은 값을 파스발 정리 대신 한 점에서의 수렴으로 얻는다. Example 11.8.3(pp.194–195)은 계단함수 h 와 g(x) = |x| 의 주기적 연장의 부분합 s_N(h; x), s_N(g; x) 를 구하는데, (1)과 (2)는 이 두 함수의 급수에 x = π/2 와 x = 0 을 넣은 것이다(이 항목의 h 는 출처의 h 와 π 의 홀수배에서만 다르다). 반례 '계단함수의 0 에서의 극한은 함숫값이 아니다'의 s_N(h; 0) = 0 은 그 뒤 문단(p.195)이 적는 것과 같다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 지수함수 예의 0 과 π(점프)에서의 값(Σ(−1)ⁿ/(1+n²) = π/sinh π, Σ1/(1+n²) = π coth π)을 다시 계산하고 π 오른쪽의 함수 exp(−2π)exp(y) 를 대조해 표본 확인했다."
 added: 2026-12-03

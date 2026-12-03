@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, power-of-a-real-nu
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.8절 Fourier series, 11.8.2소절 Fourier series, Example 11.8.3 과 그 뒤 문단 (pp.194–195); 11.8.6소절 Parseval's theorem, Theorem 11.8.13 (pp.203–204)"
+    loc: "11.8절 Fourier series, 11.8.2소절 Fourier series, Example 11.8.3 과 그 뒤 문단 (pp.194–195); 11.8.6소절 Parseval's theorem, Theorem 11.8.13 (p.204)"
     checked: original
-    note: "Theorem 11.8.13 (p.204)의 첫 주장 lim_{N→∞} ‖f − s_N(f)‖₂ = 0 을, 이 항목은 두 함수에서 ‖f − s_N(f)‖₂² 의 크기로 적는다. Example 11.8.3 (p.194)은 계단함수와 |x| 의 주기적 연장의 계수를 구하고, 그 뒤 문단(p.195)은 앞의 것이 대략 1/n 처럼, 뒤의 것이 1/n² 처럼 0 으로 간다고 적는다. (2)와 (3)의 거리의 제곱이 각각 1/m 과 1/m³ 의 크기인 것은 이 계수의 크기를 제곱해 꼬리를 더한 것이다."
+    note: "Theorem 11.8.13 (p.204)의 첫 주장 lim_{N→∞} ‖f − s_N(f)‖₂² = 0 을, 이 항목은 두 함수에서 ‖f − s_N(f)‖₂² 의 크기로 적는다. Example 11.8.3 (pp.194–195)은 계단함수와 |x| 의 주기적 연장의 계수를 구하고, 그 뒤 문단(p.195)은 앞의 것이 대략 1/n 처럼, 뒤의 것이 1/n² 처럼 0 으로 간다고 적는다. (2)와 (3)의 거리의 제곱이 각각 1/m 과 1/m³ 의 크기인 것은 이 계수의 크기를 제곱해 꼬리를 더한 것이다. 같은 문단(p.195)은 두 함수 모두 짝수 번째 계수가 (ĝ(0) 을 빼고) 0 이라고 적는다. 반례 'N 이 커져도 거리가 그대로인 경우'의 ‖h(x) − s_{2m−1}(h; x)‖₂ = ‖h(x) − s_{2m}(h; x)‖₂ 는 이 사실에서 나온다. 이 항목의 h 는 출처의 h 와 π 의 홀수배에서만 다르다."
   - ref: lebl-diffyqs
-    loc: "4.3절 More on the Fourier series, 4.3.4소절 Rates of convergence and smoothness (p.214)"
+    loc: "4.3절 More on the Fourier series, 4.3.4소절 Rates of convergence and smoothness (pp.213–214); 4.2절 The trigonometric series, 4.2.4소절 Exercises, Exercise 4.2.4, Exercise 4.2.6 (p.206)"
     checked: original
-    note: "4.3.4소절(p.214)은 계수가 0 으로 가는 빠르기와 함수의 매끄러움을 잇고, 조각마다 다항식인 함수가 연속이지만 미분가능하지 않으면 계수가 1/n² 처럼, 불연속점이 있으면 대략 1/n 처럼 0 으로 간다고 적는다. 계단함수 h 와 절댓값 함수 g 가 이 두 경우이다."
+    note: "4.3.4소절(pp.213–214)은 계수가 0 으로 가는 빠르기와 함수의 매끄러움을 잇고, 조각마다 다항식인 함수가 연속이지만 미분가능하지 않으면 계수가 1/n² 처럼, 불연속점이 있으면 대략 1/n 처럼 0 으로 간다고 적는다. 계단함수 h 와 절댓값 함수 g 가 이 두 경우이다. Exercise 4.2.4(p.206)는 [−π, π] 위의 |t| 를 늘인 함수 g 의 급수를, Exercise 4.2.6(p.206)은 (−π, 0] 에서 −1, (0, π] 에서 1 인 함수(h 와 π 의 정수배에서만 다르다)의 급수를 구하게 한다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 ‖q‖₂² = π⁴/5 와 Σ1/k⁴ = π⁴/90 을 파스발 등식으로 다시 계산해 표본 확인했다."
 added: 2026-12-03

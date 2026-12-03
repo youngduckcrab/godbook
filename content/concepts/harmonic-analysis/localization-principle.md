@@ -11,9 +11,9 @@ requires: [interval, order-properties-of-reals, complex-number, complex-field, m
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.8절 Fourier series, 11.8.5소절 Localization, Corollary 11.8.12 와 그 뒤 문단 (p.203)"
+    loc: "11.8절 Fourier series, 11.8.5소절 Localization, Corollary 11.8.12 와 그 앞뒤 문단 (p.203); 11.8.2소절 Fourier series, Example 11.8.3 과 그 뒤 문단 (pp.194–195)"
     checked: original
-    note: "출처의 Corollary 11.8.12(p.203)는 2π-주기이고 [−π, π] 에서 리만 적분가능한 f 가 열린구간 J 의 모든 x 에서 f(x) = 0 이면 J 의 모든 x 에서 lim s_N(f; x) = 0 이라고 진술하고, 'In particular'로 f, g 가 J 에서 같으면 J 의 모든 x 에서 (s_N(f; x)) 가 수렴하는 것은 정확히 (s_N(g; x)) 가 수렴할 때라고 진술한다. 증명은 정리 11.8.10 에서 M = 0 으로 두는 것과 f − g 를 보는 것, s_N(f − g) = s_N(f) − s_N(g) 의 한 줄이다. (2)는 'In particular'를 두 극한이 같다는 것까지 넣어 진술한 것이고, (3)의 c = 0 인 경우가 Corollary 의 첫 진술이다. 그 앞 문장은 수렴이 x 의 한 근방에서의 f 만으로 정해진다고 적고, 뒤 문단은 수렴의 빠르기는 f 의 전체 모양에 달렸다는 것과, 스톤–바이어슈트라스 정리가 주는 삼각다항식은 부분합 s_N 이 아닐 수 있다는 것을 적는다."
+    note: "출처의 Corollary 11.8.12(p.203)는 2π-주기이고 [−π, π] 에서 리만 적분가능한 f 가 열린구간 J 의 모든 x 에서 f(x) = 0 이면 J 의 모든 x 에서 lim s_N(f; x) = 0 이라고 진술하고, 'In particular'로 f, g 가 J 에서 같으면 J 의 모든 x 에서 (s_N(f; x)) 가 수렴하는 것은 정확히 (s_N(g; x)) 가 수렴할 때라고 진술한다. 증명은 정리 11.8.10 에서 M = 0 으로 두는 것과 f − g 를 보는 것, s_N(f − g) = s_N(f) − s_N(g) 의 한 줄이다. (2)는 'In particular'를 두 극한이 같다는 것까지 넣어 진술한 것이고, (3)의 c = 0 인 경우가 Corollary 의 첫 진술이다. 그 앞 문장은 수렴이 x 의 한 근방에서의 f 만으로 정해진다고 적는다. 증명 문단의 끝은 수렴의 빠르기는 f 의 전체 모양에 달렸다고 적고, 그 뒤 문단은 스톤–바이어슈트라스 정리가 주는 삼각다항식은 부분합 s_N 이 아닐 수 있다고 적는다. 예시 '계단함수의 (0, π) 위의 점'과 반례 '열린구간의 끝점에서의 계단함수'의 h 는 Example 11.8.3(p.194)의 계단함수와 π 의 홀수배에서만 다르고, 반례의 s_N(h; 0) = 0 은 그 뒤 문단(p.195)이 적는 것과 같다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 보조 사실 (3)의 증명 길(ψ/sin(t/2) 의 유계와 리만–르베그)과 국소화 (2)의 극한 일치를 표본 확인했다."
 added: 2026-12-03

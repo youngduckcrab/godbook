@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, co
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "4.3.3소절 Differentiation and integration of Fourier series, Theorem 4.3.3 과 그 뒤 문단 (p.212); 4.3.5소절 Exercises, Exercise 4.3.104, Exercise 4.3.105 (p.217)"
+    loc: "4.3.3소절 Differentiation and integration of Fourier series, Theorem 4.3.3 과 그 뒤 문단 (p.212); 4.3.5소절 Exercises, Exercise 4.3.104, Exercise 4.3.105 (p.217); 4.2.3소절 The trigonometric series, Example 4.2.3 (pp.201–202)"
     checked: original
-    note: "Theorem 4.3.3(p.212)은 주기가 2L 이고 조각마다 매끄러운 f 의 푸리에 급수 a₀/2 + Σ(a_n cos(nπt/L) + b_n sin(nπt/L)) 에 대하여, F′ = f 인 F 가 항별로 원시함수를 잡은 F(t) = a₀t/2 + C + Σ((a_nL/(nπ)) sin(nπt/L) − (b_nL/(nπ)) cos(nπt/L)) 로 주어진다고 진술한다. 출처는 증명을 적지 않는다. 바로 뒤 문단은 a₀t/2 항 때문에 이 급수가 푸리에 급수가 아니라고 적는다. 이 항목은 L = π 인 경우를 적분가능한 f 와 구간 [a, b] ⊆ [−π, π] 에 대하여 다루고, (4)의 식은 출처의 식에 t = b 와 t = a 를 넣어 뺀 것과 같은 꼴이다. 가정은 조각마다 매끄러운 것 대신 적분가능한 것이고, 수렴은 평균제곱 수렴에서 얻는다. Exercise 4.3.104 (p.217)는 f(t) = 1/2 + Σ cos(nt)/n³ 의 원시함수를 구하고 그것이 주기함수인지 묻는다. 예시 '톱니 모양 함수 r 를 0 부터 b 까지 적분하기' 의 r 은 −π < t < π 에서 Exercise 4.3.105 (p.217)의 함수 t/2 를 2배 한 것이다. 그 연습문제는 푸리에 급수를 구해 t = π/2 를 넣게 한다."
+    note: "Theorem 4.3.3(p.212)은 주기가 2L 이고 조각마다 매끄러운 f 의 푸리에 급수 a₀/2 + Σ(a_n cos(nπt/L) + b_n sin(nπt/L)) 에 대하여, F′ = f 인 F 가 항별로 원시함수를 잡은 F(t) = a₀t/2 + C + Σ((a_nL/(nπ)) sin(nπt/L) − (b_nL/(nπ)) cos(nπt/L)) 로 주어진다고 진술한다. 출처는 증명을 적지 않는다. 바로 뒤 문단은 a₀t/2 항 때문에 이 급수가 푸리에 급수가 아니라고 적는다. 이 항목은 L = π 인 경우를 적분가능한 f 와 구간 [a, b] ⊆ [−π, π] 에 대하여 다루고, (4)의 식은 출처의 식에 t = b 와 t = a 를 넣어 뺀 것과 같은 꼴이다. 가정은 조각마다 매끄러운 것 대신 적분가능한 것이고, 수렴은 평균제곱 수렴에서 얻는다. Exercise 4.3.104 (p.217)는 f(t) = 1/2 + Σ cos(nt)/n³ 의 원시함수를 구하고 그것이 주기함수인지 묻는다. 예시 '톱니 모양 함수 r 를 0 부터 b 까지 적분하기' 의 r 은 −π < t < π 에서 Exercise 4.3.105 (p.217)의 함수 t/2 를 2배 한 것이다. 그 연습문제는 푸리에 급수를 구해 t = π/2 를 넣게 한다. 같은 r 은 Example 4.2.3(pp.201–202)의 톱니파(sawtooth)와 π 의 홀수배에서만 다르고, 출처는 그 계수 b_n = 2(−1)^{n+1}/n 을 구한다."
   - ref: lebl-basic-analysis-2
-    loc: "11.8절 Fourier series, 11.8.1소절 Trigonometric polynomials (p.192); 11.8.2소절 Fourier series, Example 11.8.3 뒤 문단 (p.195); 11.8.6소절 Parseval's theorem, Theorem 11.8.13 (p.204)"
+    loc: "11.8절 Fourier series, 11.8.1소절 Trigonometric polynomials (p.192); 11.8.2소절 Fourier series, Example 11.8.3 뒤 문단 (p.195); 11.8.6소절 Parseval's theorem, Theorem 11.8.13 (p.204); 11.2절 Swapping limits, 11.2.2소절 Integration, Example 11.2.13 (p.149)"
     checked: original
-    note: "p.192 는 e^{inx} 의 원시함수가 e^{inx}/(in) 이라고 적고 ∫_{−π}^{π} e^{inx} dx 를 계산한다. 이 항목의 E_n 은 그 원시함수의 b 와 a 에서의 값의 차이다. 이 항목의 증명이 쓰는 lim_{N→∞} ‖f − s_N(f)‖₂ = 0 은 Theorem 11.8.13 (p.204)의 첫 주장이다. 반례 '부분합은 0 에서 계단함수의 값으로 가지 않지만 적분은 간다' 의 s_N(h; 0) = 0 은 출처가 Example 11.8.3 뒤 문단(p.195)에서 적는 것이고, 출처는 같은 문단에서 계수가 적분으로 계산되므로 한 점의 값이 바뀌어도 알아채지 못한다고 덧붙인다."
+    note: "p.192 는 e^{inx} 의 원시함수가 e^{inx}/(in) 이라고 적고 ∫_{−π}^{π} e^{inx} dx 를 계산한다. 이 항목의 E_n 은 그 원시함수의 b 와 a 에서의 값의 차이다. 이 항목의 증명이 쓰는 평균제곱 수렴은 Theorem 11.8.13 (p.204)의 첫 주장 lim_{N→∞} ‖f − s_N(f)‖₂² = 0 이다. Example 11.2.13(p.149)은 Σ cos(nt)/n² 을 0 부터 x 까지 항별로 적분해 Σ sin(nx)/n³ 을 얻으며 적분과 합을 바꾸는 것을 고른 수렴으로 정당화하고, 훨씬 약한 가정으로도 바꿀 수 있지만 그러려면 르베그 적분 같은 더 강한 적분이 필요하다고 적는다. 이 항목은 고른 수렴 대신 평균제곱 수렴으로 항별 적분을 얻는다. 반례 '부분합은 0 에서 계단함수의 값으로 가지 않지만 적분은 간다' 의 s_N(h; 0) = 0 은 출처가 Example 11.8.3 뒤 문단(p.195)에서 적는 것이고, 출처는 같은 문단에서 계수가 적분으로 계산되므로 한 점의 값이 바뀌어도 알아채지 못한다고 덧붙인다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 ‖q‖₂² = π⁴/5 와 Σ1/k⁴ = π⁴/90 을 파스발 등식으로 다시 계산해 표본 확인했다."
 added: 2026-12-03
