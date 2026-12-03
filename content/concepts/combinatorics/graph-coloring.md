@@ -10,13 +10,13 @@ summary: 그래프의 꼭짓점마다 1 부터 k 까지의 정수 하나를 색�
 requires: [set, subset, function, image-and-preimage, injective-surjective-bijective, inverse-function, function-composition, finite-set, number-of-elements-is-unique, prime-number, well-ordering-principle, pigeonhole-principle, graph, graph-isomorphism]
 sources:
   - ref: levin-discrete-mathematics
-    loc: "2.5 Coloring, 소절 Coloring Vertices, 정의 문단 source/sec_gt-coloring.ptx:97–120, Example 2.5.3 (204–287), 문단 505–514; 2.1 Problems and Definitions, 용어집 Graph Theory Definitions 의 Vertex coloring (source/sec_gt-intro.ptx:1630–1642)"
+    loc: "2.5 Coloring, 소절 Section Preview 의 정의 문단 source/sec_gt-coloring.ptx:97–122, 소절 Coloring Vertices 의 Example 2.5.3 (204–287)과 문단 504–515; 2.8 Chapter Summary, Chapter Review 18번 (source/exercises/gt-conc.ptx:700–769); 2.1 Problems and Definitions, 용어집 Graph Theory Definitions 의 Vertex coloring (source/sec_gt-intro.ptx:1630–1642)"
     checked: original
-    note: "출처 97–120 은 꼭짓점에 색을 주는 것을 vertex coloring, 인접한 꼭짓점의 색이 다른 것을 proper 라 하고, 올바른 색칠에 필요한 색의 가장 작은 개수를 chromatic number χ(G) 라 한다. 출처는 Example 2.5.3 의 풀이에서 색을 Red, Blue, Green 같은 이름으로 쓴다. 이 사이트는 색을 {1, …, k} 의 원소로 두어 색칠을 함수 V → {1, …, k} 로 쓰고, 채색수를 '올바른 k-색칠이 있는 가장 작은 자연수 k'로 정한다. 출처 109–111 은 '모든 꼭짓점에 다른 색을 주면 된다'며 모든 그래프에 올바른 색칠이 있다고 적고, 505–514 는 χ(G) 가 1 이상 꼭짓점의 개수 이하라고 적는다((1)). 예시 '다섯 변 그래프의 채색수'에서 서로 인접한 세 꼭짓점 때문에 두 색으로는 칠할 수 없다고 보이는 것은 Example 2.5.3 의 가운데 그래프의 풀이와 같은 발상이다."
+    note: "출처 97–120 은 꼭짓점에 색을 주는 것을 vertex coloring, 인접한 꼭짓점의 색이 다른 것을 proper 라 하고, 올바른 색칠에 필요한 색의 가장 작은 개수를 chromatic number χ(G) 라 한다. 출처는 Example 2.5.3 의 풀이에서 색을 Red, Blue, Green 같은 이름으로 쓴다. 이 사이트는 색을 {1, …, k} 의 원소로 두어 색칠을 함수 V → {1, …, k} 로 쓰고, 채색수를 '올바른 k-색칠이 있는 가장 작은 자연수 k'로 정한다. 출처 109–111 은 '모든 꼭짓점에 다른 색을 주면 된다'며 모든 그래프에 올바른 색칠이 있다고 적고, 511–515 는 χ(G) 가 1 이상 꼭짓점의 개수 이하라고 적는다((1)). 예시 '다섯 변 그래프의 채색수'에서 서로 인접한 세 꼭짓점 때문에 두 색으로는 칠할 수 없다고 보이는 것은 Example 2.5.3 의 가운데 그래프의 풀이와 같은 발상이다. Chapter Review 18번은 세 문장의 참·거짓을 묻는다. 첫째 '채색수가 같은 두 그래프는 동형이다'의 풀이는 거짓이라 하며 K_{3,3} 과 K_{3,4} 를 들고(반례 '채색수가 같지만 동형이 아닌 두 그래프'와 같은 물음), 셋째 '동형인 두 그래프는 채색수가 같다'의 풀이는 참이라 하며 동형사상으로 올바른 색칠을 옮긴다((4)와 같은 논법)."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "5.8 Graph Coloring, Definition 5.8.1 (p.118), Definition 5.8.5 와 뒤 문단 (pp.118–119), Definition 5.8.6 과 뒤 문단 (p.119)"
+    loc: "5.8 Graph Coloring, Definition 5.8.1 (p.118), Definition 5.8.5 와 뒤 문단 (p.118), Definition 5.8.6 과 뒤 문단 (p.119), Theorem 5.8.9 앞 문단 (p.120)"
     checked: original
-    note: "출처 Definition 5.8.1 은 인접한 두 꼭짓점의 색이 같지 않게 색을 주는 것을 proper coloring 이라 하고, 뒤 문단은 색이 정수 같은 아무 서로 다른 꼬리표여도 된다고 적으며 이 절의 그래프를 단순 그래프로 가정한다. Definition 5.8.6 은 올바른 색칠에 필요한 색의 가장 작은 개수를 χ(G) 로 쓰고, 뒤 문단은 꼭짓점이 n 개인 그래프에서 1 ≤ χ(G) ≤ n 이라 적는다. 5.8.5 뒤 문단은 모든 꼭짓점에 다른 색을 주면 올바른 색칠이 된다고 적고, 올바르게 칠한 그래프에서 한 색을 받은 꼭짓점들이 독립집합(어느 두 꼭짓점도 인접하지 않은 집합)을 이룬다고 적는다((3))."
+    note: "출처 Definition 5.8.1 은 인접한 두 꼭짓점의 색이 같지 않게 색을 주는 것을 proper coloring 이라 하고, 뒤 문단은 색이 정수 같은 아무 서로 다른 꼬리표여도 된다고 적으며 이 절의 그래프를 단순 그래프로 가정한다. Definition 5.8.6 은 올바른 색칠에 필요한 색의 가장 작은 개수를 χ(G) 로 쓰고, 뒤 문단은 꼭짓점이 n 개인 그래프에서 1 ≤ χ(G) ≤ n 이라 적는다. 5.8.5 뒤 문단은 모든 꼭짓점에 다른 색을 주면 올바른 색칠이 된다고 적고, 올바르게 칠한 그래프에서 한 색을 받은 꼭짓점들이 독립집합(어느 두 꼭짓점도 인접하지 않은 집합)을 이룬다고 적는다((3)의 한 방향). p.120 의 Theorem 5.8.9 앞 문단도 한 색의 꼭짓점 전체(color class)가 독립집합이라고 다시 적는다. Definition 5.8.6 뒤 문단은 변이 없는 그래프의 채색수가 1 이라고 적는다. 확인 질문 '꼭짓점이 1개인 그래프의 채색수는 얼마인가?'는 그 한 경우이다."
 status: reviewed
 review_note: "2026-12-02 자기 검토와 지휘자의 확인(고립점이 있는 그래프의 오일러 조건, 다중변을 피한 열린 트레일). 자기 검토에서 연결 조건 없던 직관 문장, 출처에 없는 별칭, 근거 빠진 문장 등 9건과 loc 4곳을 고쳤다."
 added: 2026-12-02

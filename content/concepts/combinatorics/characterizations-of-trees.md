@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, function, finite-set, number-of-elements
 proof: full
 sources:
   - ref: levin-discrete-mathematics
-    loc: "2.2 Trees, Investigate! (source/sec_gt-trees.ptx:36–73), 문단 251–257, 미리보기 활동 1번 (175–239), Reading Questions 1번 (649–688), Additional Exercises 4번 (source/exercises/gt-trees.ptx:188–202)과 6번 (217–233)"
+    loc: "2.2 Trees, Investigate! (source/sec_gt-trees.ptx:36–73), 문단 251–257, 미리보기 활동 1번 (175–239), Reading Questions 1번 (649–685), Practice Problems 의 1, 2번(웹판의 WeBWorK 문제 ww-gt-treeTF, ww-gt-forest-components — 원본 source/practice/gt-trees.ptx 에는 문제 파일 이름만 있다), Additional Exercises 4번 (source/exercises/gt-trees.ptx:188–201)과 6번 (217–232)"
     checked: original
-    note: "251–257 은 나무와 같은 다른 조건, 곧 모든 나무가 갖고 나무만 갖는 성질을 알고 싶다고 적는다. Investigate! 와 미리보기 활동 1번은 연결이 되게 하는 가장 적은 변의 생성 부분그래프와 사이클이 없게 하는 가장 많은 변의 생성 부분그래프를 찾게 하고 변의 개수가 같은지 묻는다. (v)와 (vi)이 이 두 극단을 나무의 조건으로 적은 것이다. Reading Questions 1번은 꼭짓점이 10 개인 나무에서 '모든 두 꼭짓점 사이에 path 가 하나뿐이다', '어느 변을 지워도 연결이 아니다', '인접하지 않은 두 꼭짓점을 잇는 변을 더하면 사이클이 생긴다'를 반드시 참인 보기로 둔다. 이 셋이 (i)에서 (iv), (v), (vi)로 가는 방향이다. Additional Exercises 4번은 v = e + 1 인 그래프가 나무인지 묻고, 6번은 연결이고 v < e + 1 인 그래프에 사이클이 있는지 묻는다. 반례 '조건 하나를 뺀 판정'의 마지막 그래프(꼭짓점 넷, 변 셋, 사이클이 있음)는 4번의 물음에 아니라고 답하는 예이다."
+    note: "251–257 은 나무와 같은 다른 조건, 곧 모든 나무가 갖고 나무만 갖는 성질을 알고 싶다고 적는다. Investigate! 와 미리보기 활동 1번은 연결이 되게 하는 가장 적은 변의 생성 부분그래프와 사이클이 없게 하는 가장 많은 변의 생성 부분그래프를 찾게 하고 변의 개수가 같은지 묻는다. (v)와 (vi)이 이 두 극단을 나무의 조건으로 적은 것이다. Reading Questions 1번은 꼭짓점이 10 개인 나무에서 '모든 두 꼭짓점 사이에 path 가 하나뿐이다', '어느 변을 지워도 연결이 아니다', '인접하지 않은 두 꼭짓점을 잇는 변을 더하면 사이클이 생긴다'를 반드시 참인 보기로 둔다. 이 셋이 (i)에서 (iv), (v), (vi)로 가는 방향이다. Additional Exercises 4번은 v = e + 1 인 그래프가 나무인지 묻고, 6번은 연결이고 v < e + 1 인 그래프에 사이클이 있는지 묻는다. 반례 '조건 하나를 뺀 판정'의 마지막 그래프(꼭짓점 넷, 변 셋, 사이클이 있음)는 4번의 물음에 아니라고 답하는 예이고, Practice Problems 1번의 참·거짓 보기 '변보다 꼭짓점이 하나 많은 그래프는 나무이다'도 같은 물음이다. 확인 질문 '꼭짓점이 6 개이고 변이 5 개인 연결 그래프에서 변 하나를 지운 그래프는 연결 그래프일 수 있는가?'는 Reading Questions 1번의 둘째 보기와, '꼭짓점이 7 개이고 변이 6 개인 숲은 연결 그래프인가?'는 Practice Problems 2번(숲의 꼭짓점과 변의 개수로 연결 성분의 개수를 묻는다)과 같은 발상이다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.5 Trees, Corollary 5.5.9, p.106–107; Theorem 5.5.10, p.107; Exercises 5.5 의 2번 p.107, 3번 p.108"
     checked: original
