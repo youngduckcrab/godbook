@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, group-actions-and-sylow, group-theory-2, number-theory-2, complex-numbers, linear-algebra-4, analysis-intro, linear-algebra]
 status: in-progress
 planned_units:
-  - 분수체
   - 유클리드 정역
   - 가우스 정수와 두 제곱수의 합
   - UFD 위의 다항식환
