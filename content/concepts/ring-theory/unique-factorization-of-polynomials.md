@@ -11,9 +11,9 @@ requires: [ring, ring-examples, integral-domain, field, finite-products-in-a-com
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, Corollary 18.16 (p.231); 같은 절 Factorization in D[x] 소절의 Corollary 18.30 (p.234)"
+    loc: "18.2절 Factorization in Integral Domains, Corollary 18.16 (p.231); 같은 절 Factorization in D[x] 소절의 Corollary 18.30 (p.234); 17.5절 Exercises, 연습문제 10, 15 (p.221)"
     checked: original
-    note: "출처는 'F 가 체이면 F[x] 는 ufd 이다'를 두 번 적는다. Corollary 18.16(p.231)은 Theorem 18.15(pid 는 ufd)의 바로 뒤에, Corollary 18.30(p.234)은 Theorem 18.29(D 가 ufd 이면 D[x] 도 ufd) 뒤에 놓이고, 둘 다 증명 없이 적는다. 이 항목의 (1)은 이 사이트의 euclidean-domain (3)과 euclidean-domain-is-a-ufd (2)로 얻는다. (2)와 (3)의 모닉 꼴은 이 사이트의 factorization-into-irreducible-polynomials (2)의 분해 꼴에 맞춘 것이다. 반례 '$\\mathbb{Z}_8[X]$에서 $X^2$의 두 모닉 분해'는 계수가 체가 아니면 다항식의 분해가 둘일 수 있음을 보이는 점에서 17.5절 연습문제 10(p.221, Z10[x] 에서 x² + x + 8 의 서로 다른 두 분해)과 같은 발상이다."
+    note: "출처는 'F 가 체이면 F[x] 는 ufd 이다'를 두 번 적는다. Corollary 18.16(p.231)은 Theorem 18.15(pid 는 ufd)의 바로 뒤에, Corollary 18.30(p.234)은 Theorem 18.29(D 가 ufd 이면 D[x] 도 ufd) 뒤에 놓이고, 둘 다 증명 없이 적는다. 이 항목의 (1)은 이 사이트의 euclidean-domain (3)과 euclidean-domain-is-a-ufd (2)로 얻는다. (2)와 (3)의 모닉 꼴은 이 사이트의 factorization-into-irreducible-polynomials (2)의 분해 꼴에 맞춘 것이다. 반례 '$\\mathbb{Z}_8[X]$에서 $X^2$의 두 모닉 분해'는 계수가 체가 아니면 다항식의 분해가 둘일 수 있음을 보이는 점에서 17.5절 연습문제 10(p.221, Z10[x] 에서 x² + x + 8 의 서로 다른 두 분해)과 같은 발상이다. (3)의 증명이 쓰는 '기약 다항식이 곱을 나누면 두 인수 가운데 하나를 나눈다'는 17.5절 연습문제 15(p.221, F[x] 의 기약 다항식 f(x) 가 p(x)q(x) 를 나누면 p(x) 나 q(x) 를 나눈다)와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 252·198 의 호제법과 ℤ_8[X] 의 두 분해를 다시 계산하고 강한 귀납의 기초를 확인."
 added: 2026-12-03

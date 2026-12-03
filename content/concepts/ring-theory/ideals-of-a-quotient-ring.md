@@ -13,7 +13,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "16.4절 Maximal and Prime Ideals, Theorem 16.35, Example 16.37, Proposition 16.38 p.198–199; 16.7절 연습문제 4 p.204"
     checked: original
-    note: "출처 16.4절은 극대 아이디얼 M 에 대하여 R/M 이 체인 것(Theorem 16.35, p.198)과 소 아이디얼 P 에 대하여 R/P 가 정역인 것(Proposition 16.38, p.199)을 증명하고, I 를 포함하는 아이디얼이 극대·소인지를 몫환 R/I 의 아이디얼로 옮기는 명제는 진술하지 않는다(검색어 'maximal ideals? (of|in) R/', 'prime ideals? (of|in) R/', 'maximal ideal|prime ideal' 36건을 모두 읽었고, 'correspond' 가운데 환의 아이디얼에 관한 것은 Theorem 16.34 와 연습문제 16.22 이다. 16.7절 연습문제 1–39 를 처음부터 읽었다). 출처 Example 16.37(p.199)은 Z12 의 아이디얼 {0, 2, 4, 6, 8, 10} 이 소 아이디얼이고 극대 아이디얼이라고 적고, 연습문제 16.4(p.204)는 Z18, Z25 등의 아이디얼을 모두 찾고 극대·소를 가리라고 한다. 예시 'ℤ/8ℤ의 극대 아이디얼'은 이것들과 같은 종류의 물음을 환 ℤ/8ℤ 에서 본 것이다."
+    note: "출처 16.4절은 극대 아이디얼 M 에 대하여 R/M 이 체인 것(Theorem 16.35, p.198)과 소 아이디얼 P 에 대하여 R/P 가 정역인 것(Proposition 16.38, p.199)을 증명하고, I 를 포함하는 아이디얼이 극대·소인지를 몫환 R/I 의 아이디얼로 옮기는 명제는 진술하지 않는다(검색어 'maximal ideals? (of|in) R/', 'prime ideals? (of|in) R/', 'maximal ideal|prime ideal' 36건을 모두 읽었고, 'correspond' 가운데 환의 아이디얼에 관한 것은 Theorem 16.34 와 연습문제 16.22 이다. 16.7절 연습문제 1–39 를 처음부터 읽었다). 출처 Example 16.37(p.199)은 Z12 의 아이디얼 {0, 2, 4, 6, 8, 10} 이 소 아이디얼이고 극대 아이디얼이라고 적고, 연습문제 16.4(p.204)는 Z18, Z25 등의 아이디얼을 모두 찾고 극대·소를 가리라고 한다. 예시 'ℤ/8ℤ의 극대 아이디얼'은 이것들과 같은 종류의 물음을 환 ℤ/8ℤ 에서 본 것이다. 확인 질문 'J = I일 때 (2)와 (3)은 무엇을 말하는가?'의 답이 적는 'I 가 극대이면 R/I 는 체, 소이면 R/I 는 정역'과 그 역은 Theorem 16.35 와 Proposition 16.38 과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 ℤ₂₀ 의 아이디얼과 극대 아이디얼 셈을 다시 하고 역상·상의 진술 번호를 확인."
 added: 2026-12-03

@@ -11,9 +11,9 @@ requires: [function, mathematical-induction, real-number-arithmetic, rational-an
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, Lemma 18.26 의 증명 첫 문장 (p.233), Theorem 18.29 의 증명 (p.233)"
+    loc: "13.1절 Finite Abelian Groups, Example 13.2 (p.159); 17.3절 Irreducible Polynomials, Lemma 17.13 의 증명 (p.216); 18.1절 Fields of Fractions, 첫머리 (p.225); 18.2절 Factorization in Integral Domains, Lemma 18.26 의 증명 첫 문장 (p.233), Theorem 18.29 의 증명 (p.233)"
     checked: original
-    note: "출처 Lemma 18.26 의 증명은 'Let a and b be nonzero elements of D such that af(x), bg(x) are in D[x]' 로 시작하고, Theorem 18.29 의 증명은 'Choose ai ∈ D such that ai fi(x) is in D[x]' 라고 쓴다. 두 곳 모두 D 가 UFD 이고 F 가 그 분수체이며, 출처는 계수가 F 의 원소인 다항식에 D 의 0 이 아닌 원소를 곱해 D[x] 의 원소로 만들 수 있다는 것을 근거를 적지 않고 쓴다. 이 항목의 (2)가 그 사실이다. 출처는 D 를 분수체 안에 동일시해 'af(x) 가 D[x] 에 있다' 고 쓰고, 이 항목은 동일시하지 않고 계수 사상으로 j(d)f = g^j 라고 쓴다. 유리수의 경우는 유리수체 항목(rational-numbers-field)의 (3)이고, 이 항목은 그것을 아무 정역의 분수체 꼴의 쌍으로 넓힌 것이다. 예시 '1/2, 2/3, −5/6 의 공분모' 는 출처 18.1절 첫머리(p.225)가 ℤ 의 분수로 ℚ 를 만든다고 하는 유리수와 같은 대상이다."
+    note: "출처 Lemma 18.26 의 증명은 'Let a and b be nonzero elements of D such that af(x), bg(x) are in D[x]' 로 시작하고, Theorem 18.29 의 증명은 'Choose ai ∈ D such that ai fi(x) is in D[x]' 라고 쓴다. 두 곳 모두 D 가 UFD 이고 F 가 그 분수체이며, 출처는 계수가 F 의 원소인 다항식에 D 의 0 이 아닌 원소를 곱해 D[x] 의 원소로 만들 수 있다는 것을 근거를 적지 않고 쓴다. 이 항목의 (2)가 그 사실이다. 출처는 D 를 분수체 안에 동일시해 'af(x) 가 D[x] 에 있다' 고 쓰고, 이 항목은 동일시하지 않고 계수 사상으로 j(d)f = g^j 라고 쓴다. 유리수의 경우는 유리수체 항목(rational-numbers-field)의 (3)이고, 이 항목은 그것을 아무 정역의 분수체 꼴의 쌍으로 넓힌 것이다. 예시 '1/2, 2/3, −5/6 의 공분모' 는 출처 18.1절 첫머리(p.225)가 ℤ 의 분수로 ℚ 를 만든다고 하는 유리수와 같은 대상이다. 출처 17.3절 Lemma 17.13 의 증명(p.216)은 p(x) = b₀/c₀ + (b₁/c₁)x + ⋯ + (b_n/c_n)xⁿ ∈ ℚ[x] 를 (1/(c₀⋯c_n))(d₀ + d₁x + ⋯ + d_nxⁿ)(d_i 는 정수)로 다시 쓴다. 이것은 (2)를 D = ℤ 에서 분모들의 곱을 공분모로 하여 쓴 것과 같은 내용이고, 예시 '1/2, 2/3, −5/6 의 공분모'의 d = 2 · 3 · 6 = 36 도 분모들의 곱이다. 반례 '무한히 많은 원소에는 공분모가 없을 수 있다'는 출처 13.1절 Example 13.2(p.159)가 덧셈군 ℚ 가 유한생성이 아님을, 생성원 p₁/q₁, …, p_n/q_n 의 분모 어느 것도 나누지 않는 소수 p 에 대하여 1/p 가 생성한 부분군에 들지 않는다는 것으로 보이는 것과 같은 발상(유한 개의 분모로는 모든 1/n 을 덮지 못한다)이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 ℤ₂ 위의 X² + X, 상에 드는 판정, 체의 분수체 (8)을 확인."
 added: 2026-12-03

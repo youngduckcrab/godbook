@@ -11,9 +11,9 @@ requires: [prime-number, well-ordering-principle, strong-induction, mathematical
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, Euclidean Domains 소절의 Corollary 18.22 (p.232); 같은 절의 Lemma 18.14와 Theorem 18.15 (p.230)"
+    loc: "18.2절 Factorization in Integral Domains, Euclidean Domains 소절의 Corollary 18.22 (p.232); 같은 절의 Lemma 18.14와 Theorem 18.15 (p.230); 같은 절의 Example 18.9 (p.228)"
     checked: original
-    note: "출처는 Corollary 18.22(p.232) '유클리드 정역은 ufd 이다'를 Theorem 18.21(유클리드 정역은 pid 이다) 바로 뒤에 증명 없이 적는다. 출처의 Theorem 18.15(p.230) '모든 pid 는 ufd 이다'의 존재 부분은 원소를 쪼개고 쪼갠 조각을 또 쪼개어 주 아이디얼의 오름차순 열을 만들고 Lemma 18.14(pid 의 오름차순 열은 멈춘다)를 쓴다. 이 항목의 (1)은 그 대신 유클리드 함수의 값에 대한 강한 귀납으로 증명한다. (2)는 이 사이트의 euclidean-domain-is-a-pid (3)과 factorization-in-principal-ideal-domains (2)로 얻는다."
+    note: "출처는 Corollary 18.22(p.232) '유클리드 정역은 ufd 이다'를 Theorem 18.21(유클리드 정역은 pid 이다) 바로 뒤에 증명 없이 적는다. 출처의 Theorem 18.15(p.230) '모든 pid 는 ufd 이다'의 존재 부분은 원소를 쪼개고 쪼갠 조각을 또 쪼개어 주 아이디얼의 오름차순 열을 만들고 Lemma 18.14(pid 의 오름차순 열은 멈춘다)를 쓴다. 이 항목의 (1)은 그 대신 유클리드 함수의 값에 대한 강한 귀납으로 증명한다. (2)는 이 사이트의 euclidean-domain-is-a-pid (3)과 factorization-in-principal-ideal-domains (2)로 얻는다. 예시 '$\\mathbb{Z}$에서 $-12$의 분해를 귀납의 순서로 따라가기'는 ℤ 의 원소의 기약원 분해를 다루며, 출처 Example 18.9(p.228)는 ℤ 가 산술의 기본정리에 의해 ufd 라고 적는다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 252·198 의 호제법과 ℤ_8[X] 의 두 분해를 다시 계산하고 강한 귀납의 기초를 확인."
 added: 2026-12-03

@@ -11,9 +11,9 @@ requires: [prime-number, well-ordering-principle, ring, integral-domain, field, 
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.4절 Exercises, 연습문제 12 (p.236)"
+    loc: "18.4절 Exercises, 연습문제 12 (p.236); 18.2절 Example 18.17 (p.231); 2.2절 Theorem 2.10 (p.20); 17.2절 Proposition 17.10 (p.214)"
     checked: original
-    note: "출처의 연습문제 12 는 ufd D 에서 a 와 b 의 greatest common divisor 를 'd | a, d | b 이고 a 와 b 를 모두 나누는 모든 원소가 d 를 나눈다'로 정의하고, (a) D 가 pid 이고 a, b 가 0 이 아니면 최대공약원이 연관원을 빼고 하나뿐임을, (b) gcd(a, b) = as + bt 인 s, t 가 있음을 증명하라고 한다. 이 항목은 정의를 정역에서 하고 기호 gcd 를 두지 않으며, (1)이 (a)의 '연관원을 빼고 하나뿐'이고 (3)이 (b)와 존재이다. 정수와 체 위의 다항식에서는 출처가 같은 일을 Theorem 2.10(p.20, 정수의 gcd(a, b) = ar + bs 와 공약수가 gcd 를 나눈다는 것)과 Proposition 17.10(p.214, 다항식의 최대공약수가 r(x)p(x) + s(x)q(x) 꼴이라는 것)으로 한다."
+    note: "출처의 연습문제 12 는 ufd D 에서 a 와 b 의 greatest common divisor 를 'd | a, d | b 이고 a 와 b 를 모두 나누는 모든 원소가 d 를 나눈다'로 정의하고, (a) D 가 pid 이고 a, b 가 0 이 아니면 최대공약원이 연관원을 빼고 하나뿐임을, (b) gcd(a, b) = as + bt 인 s, t 가 있음을 증명하라고 한다. 이 항목은 정의를 정역에서 하고 기호 gcd 를 두지 않으며, (1)이 (a)의 '연관원을 빼고 하나뿐'이고 (3)이 (b)와 존재이다. 정수와 체 위의 다항식에서는 출처가 같은 일을 Theorem 2.10(p.20, 정수의 gcd(a, b) = ar + bs 와 공약수가 gcd 를 나눈다는 것)과 Proposition 17.10(p.214, 다항식의 최대공약수가 r(x)p(x) + s(x)q(x) 꼴이라는 것)으로 한다. 반례 '최대공약원이 있어도 $ax + by$ 꼴이 아닐 수 있다'의 상수항 논법은 Example 18.17(p.231)이 ℤ[x] 에서 3 = 5f(x) + xg(x) 가 될 수 없음을 'Examining the constant term' 으로 보이는 것과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 D 의 기약원·소원·최대공약원 예를 다시 따지고 Stacks 034R 의 고르는 증명을 원문으로 확인."
 added: 2026-12-03

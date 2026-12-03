@@ -10,9 +10,9 @@ summary: 두 환 R₁, R₂의 곱집합 R₁ × R₂에 덧셈과 곱셈을 성
 requires: [set, cartesian-product, function, finite-set, number-of-elements-is-unique, group, external-direct-product, finite-direct-product, ring, ring-examples, integers-modulo-n, ring-homomorphism, field, integral-domain, ideal, quotient-ring]
 sources:
   - ref: judson-abstract-algebra
-    loc: 16.7절 연습문제 36, 37 p.207, 부록 B 의 힌트 16.7.37 p.330
+    loc: 9.2절 Example 9.20 p.119. 16.7절 연습문제 18 p.205, 연습문제 30 p.206, 연습문제 36, 37 p.207, 부록 B 의 힌트 16.7.37 p.330
     checked: original
-    note: "출처 16.7절 연습문제 36(p.207)은 임의의 두 환 R, S 의 곱집합 R × S 에 (r, s) + (r′, s′) = (r + r′, s + s′), (r, s)(r′, s′) = (rr′, ss′) 를 두면 환이 된다는 것을 보이라고 한다. 이 항목의 정의와 (1)은 이것과 같은 내용이다. 출처는 이 환을 곱집합(Cartesian product)이라고만 부르고, 증명은 연습문제로 남긴다. 연습문제 37(p.207)은 x² = x 인 원소를 idempotent 라 부르고, 정역의 idempotent 는 0 과 1 뿐임을 보인 뒤 0, 1 이 아닌 idempotent 를 갖는 환을 찾으라고 한다. 힌트 16.7.37(p.330)은 M₂(ℝ) 에서 찾으라고 한다. 이 항목의 (7)의 (1, 0)(1, 0) = (1, 0) 은 그런 원소를 환의 직곱에서 든 것이다. 확인 질문 'ℤ_2 × ℤ_3에서 곱해서 자기 자신이 되는 원소는 몇 개인가?'는 연습문제 37 뒷부분과 같은 대상(0, 1 이 아닌 idempotent)을 센다."
+    note: "출처 16.7절 연습문제 36(p.207)은 임의의 두 환 R, S 의 곱집합 R × S 에 (r, s) + (r′, s′) = (r + r′, s + s′), (r, s)(r′, s′) = (rr′, ss′) 를 두면 환이 된다는 것을 보이라고 한다. 이 항목의 정의와 (1)은 이것과 같은 내용이다. 출처는 이 환을 곱집합(Cartesian product)이라고만 부르고, 증명은 연습문제로 남긴다. 연습문제 37(p.207)은 x² = x 인 원소를 idempotent 라 부르고, 정역의 idempotent 는 0 과 1 뿐임을 보인 뒤 0, 1 이 아닌 idempotent 를 갖는 환을 찾으라고 한다. 힌트 16.7.37(p.330)은 M₂(ℝ) 에서 찾으라고 한다. 이 항목의 (7)의 (1, 0)(1, 0) = (1, 0) 은 그런 원소를 환의 직곱에서 든 것이다. 확인 질문 'ℤ_2 × ℤ_3에서 곱해서 자기 자신이 되는 원소는 몇 개인가?'는 연습문제 37 뒷부분과 같은 대상(0, 1 이 아닌 idempotent)을 센다. 반례 '첫째 성분으로 넣는 함수는 단위원을 단위원으로 보내지 않는다'의 상 R₁ × {0} 과 그 곱셈의 항등원 (1, 0) 은, 출처 16.7절 연습문제 30(p.206)이 단위원 1_S 를 갖는 부분환 S 에 대하여 1_R = 1_S 인지 증명하거나 반증하라고 묻는 것과 같은 대상(큰 환의 단위원과 다른 부분환의 단위원)이다. 연습문제 18 (c)(p.205)는 전사인 환 준동형이 단위원을 단위원으로 보낸다는 것을 묻는다. 출처 9.2절 Example 9.20(p.119)은 덧셈군 ℤ₂ × ℤ₃ 의 원소 여섯 개를 늘어놓는다. 확인 질문 'ℤ_2 × ℤ_3에서 곱해서 자기 자신이 되는 원소는 몇 개인가?'는 같은 집합을 환으로 본 것이다."
   - ref: stacks-project-algebra
     loc: "Basic notions 절(태그 00AR) 의 목록 항목, algebra.tex:69–72. Open and closed subsets of spectra 절(태그 04PN), Lemma 00ED 와 그 증명, algebra.tex:3821–3850"
     checked: original

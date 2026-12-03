@@ -11,9 +11,9 @@ requires: [prime-number, well-ordering-principle, ring, integral-domain, field, 
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, unique factorization domain 의 정의와 Example 18.9 (p.228)"
+    loc: "18.2절 Factorization in Integral Domains, unique factorization domain 의 정의와 Example 18.9 (p.228), Theorem 18.15 의 증명 (p.230)"
     checked: original
-    note: "출처의 정의(p.228)는 정역 D 가 ufd 인 것을 두 조건, 곧 0 이 아니고 가역원이 아닌 a 가 기약원들의 곱으로 쓰인다는 것과 a = p1 ⋯ pr = q1 ⋯ qs 이면 r = s 이고 pi 와 qπ(j) 가 연관원인 π ∈ Sr 가 있다는 것으로 적는다. 이 항목의 정의는 둘째 조건을 factorization-into-irreducibles 의 '본질적으로 같다'로 적은 것이다. Example 18.9(p.228)는 정수가 ufd 라는 것을 산술의 기본정리로 한 줄에 적는다. (1)–(3)을 진술한 명제는 출처에서 찾지 못했다(책 전체 검색: 'length of (a|the) factori|number of (irreducible|prime) factors' 0건, 'field is a ufd|fields are ufd' 0건, 'irreducible (factor|divisor)' 2건은 21장의 다항식 예. 18장의 연습문제를 처음부터 읽었다). (1)–(3)의 증명은 이 사이트가 썼다."
+    note: "출처의 정의(p.228)는 정역 D 가 ufd 인 것을 두 조건, 곧 0 이 아니고 가역원이 아닌 a 가 기약원들의 곱으로 쓰인다는 것과 a = p1 ⋯ pr = q1 ⋯ qs 이면 r = s 이고 pi 와 qπ(j) 가 연관원인 π ∈ Sr 가 있다는 것으로 적는다. 이 항목의 정의는 둘째 조건을 factorization-into-irreducibles 의 '본질적으로 같다'로 적은 것이다. Example 18.9(p.228)는 정수가 ufd 라는 것을 산술의 기본정리로 한 줄에 적는다. (1)–(3)을 진술한 명제는 출처에서 찾지 못했다(책 전체 검색: 'length of (a|the) factori|number of (irreducible|prime) factors' 0건, 'field is a ufd|fields are ufd' 0건, 'irreducible (factor|divisor)' 2건은 21장의 다항식 예. 18장의 연습문제를 처음부터 읽었다). (1)–(3)의 증명은 이 사이트가 썼다. (3)과 같은 사실을 Theorem 18.15 의 존재 증명(p.230)이 주 아이디얼 정역에서 'We have now shown that a is the product of two elements, one of which must be irreducible' 로 적는다."
   - ref: stacks-project-algebra
     loc: "Factorization 절, Definition 034S, algebra.tex:29412–29424"
     checked: original

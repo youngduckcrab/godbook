@@ -11,9 +11,9 @@ requires: [set, set-operations, function, mathematical-induction, even-and-odd, 
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: 16.5절 Lemma 16.41 p.200, Theorem 16.43 과 그 증명 p.201. 16.7절 연습문제 39 p.207
+    loc: 16.5절 Lemma 16.41 p.200, Example 16.42 p.201, Theorem 16.43 과 그 증명 p.201. 16.7절 연습문제 39 p.207
     checked: original
-    note: "출처 16.7절 연습문제 39(p.207, 'The Chinese Remainder Theorem for Rings')는 환 R 의 아이디얼 I, J 가 I + J = R 을 만족할 때 (a) 모든 r, s 에 대하여 x ≡ r (mod I), x ≡ s (mod J) 의 해가 있고, (b) 두 해는 법 I ∩ J 로 합동이며, (c) 환 동형 R/(I ∩ J) ≅ R/I × R/J 가 있다는 것을 보이라고 한다. 이 항목의 (1), (2), (3)이 각각 이것과 같은 내용이다. 출처는 증명을 연습문제로 남기고, R 에 단위원이나 가환을 요구하지 않는다. 이 항목의 R 은 단위원을 갖는 가환환이다. 출처는 'x ≡ r (mod I)' 를 따로 정의하지 않는다. 이 항목은 이것을 x − r ∈ I, 곧 몫환에서 x + I = r + I 로 쓴다. Lemma 16.41(p.200)은 서로소인 양의 정수 m, n 에 대한 두 합동식의 해를 ms + nt = 1 인 s, t 로 만들고, Theorem 16.43(p.201)은 쌍마다 서로소인 k 개의 양의 정수에 대한 판을 합동식의 개수에 대한 귀납으로 증명하면서 처음 k 개의 해를 법 n1⋯nk 의 합동식 하나로 바꾸어 Lemma 16.41 로 줄인다. (1)의 x = rb + sa 는 Lemma 16.41 의 ms + nt = 1 로 해를 만드는 것과 같은 발상이고, (4)의 증명은 Theorem 16.43 의 귀납과 같은 길이다(처음 n 개의 교집합과 다음 아이디얼이 서로소라는 것은 comaximal-ideals 의 (4)의 (ii))."
+    note: "출처 16.7절 연습문제 39(p.207, 'The Chinese Remainder Theorem for Rings')는 환 R 의 아이디얼 I, J 가 I + J = R 을 만족할 때 (a) 모든 r, s 에 대하여 x ≡ r (mod I), x ≡ s (mod J) 의 해가 있고, (b) 두 해는 법 I ∩ J 로 합동이며, (c) 환 동형 R/(I ∩ J) ≅ R/I × R/J 가 있다는 것을 보이라고 한다. 이 항목의 (1), (2), (3)이 각각 이것과 같은 내용이다. 출처는 증명을 연습문제로 남기고, R 에 단위원이나 가환을 요구하지 않는다. 이 항목의 R 은 단위원을 갖는 가환환이다. 출처는 'x ≡ r (mod I)' 를 따로 정의하지 않는다. 이 항목은 이것을 x − r ∈ I, 곧 몫환에서 x + I = r + I 로 쓴다. Lemma 16.41(p.200)은 서로소인 양의 정수 m, n 에 대한 두 합동식의 해를 ms + nt = 1 인 s, t 로 만들고, Theorem 16.43(p.201)은 쌍마다 서로소인 k 개의 양의 정수에 대한 판을 합동식의 개수에 대한 귀납으로 증명하면서 처음 k 개의 해를 법 n1⋯nk 의 합동식 하나로 바꾸어 Lemma 16.41 로 줄인다. (1)의 x = rb + sa 는 Lemma 16.41 의 ms + nt = 1 로 해를 만드는 것과 같은 발상이고, (4)의 증명은 Theorem 16.43 의 귀납과 같은 길이다(처음 n 개의 교집합과 다음 아이디얼이 서로소라는 것은 comaximal-ideals 의 (4)의 (ii)). 예시 'ℤ에서 법 3과 법 7'은 출처 Example 16.42(p.201)가 4s + 5t = 1 인 s, t 로 x ≡ 3 (mod 4), x ≡ 4 (mod 5) 의 해 19 를 구하는 것과 같은 종류의 계산(서로소인 두 법)이다. 확인 질문 'x − r ∈ I이고 x − s ∈ J인 x를 하나 찾았을 때 그런 원소 전체는 무엇인가?'의 답은 정수에서 Lemma 16.41 의 둘째 문장(두 해는 법 mn 으로 합동이다)과 같은 내용이다."
   - ref: stacks-project-algebra
     loc: "Miscellany 절(태그 00DR), Lemma 00DT 와 그 증명, algebra.tex:2615–2665"
     checked: original
