@@ -22,7 +22,7 @@ added: 2026-12-02
 :::statement
 가산, 가산 무한은 [[countably-infinite-set|가산 무한 집합]]의 것이고, 유한집합, $\{1, \dots, n\}$은 [[finite-set]]의 것이다. 함수, 단사, 전사, 전단사, 역함수, 상 $g(A)$는 [[function]], [[injective-surjective-bijective|단사, 전사, 전단사]], [[inverse-function|역관계와 역함수]], [[image-and-preimage|상과 역상]]의 것이다. 짝짓기 함수 $\pi$와 $\kappa_1$, $\kappa_2$는 [[pairing-of-natural-numbers|ℕ × ℕ 과 ℕ 의 전단사]]의 것이다. 함수의 공역은 선언하기 나름이다([[function]]).
 
-**성분을 고르는 함수의 집합.** $n$을 $0$ 이상인 정수, $X$를 집합이라 하고, $1 \le i \le n$인 정수 $i$마다 $X$의 부분집합 $A_i$가 정해져 있다고 하자. 함수 $g : \{1, \dots, n\} \to X$ 가운데 $1 \le i \le n$인 모든 $i$에서 $g(i) \in A_i$인 것 전체의 집합을 $\operatorname{Seq}(A_1, \dots, A_n)$으로 쓴다. 이 기호는 이 항목 안에서만 쓰는 이름이다.
+**성분을 고르는 함수의 집합.** $n$을 $0$ 이상인 정수, $X$를 집합이라 하고, $1 \le i \le n$인 정수 $i$마다 $X$의 부분집합 $A_i$가 정해져 있다고 하자. 함수 $g : \{1, \dots, n\} \to X$ 가운데 $1 \le i \le n$인 모든 $i$에서 $g(i) \in A_i$인 것 전체의 집합을 $\operatorname{Seq}(A_1, \dots, A_n)$으로 쓴다. 이 기호는 이 항목과 이산 확률 강의의 뒤 항목들에서 쓰는 이름이다.
 
 다음이 성립한다.
 
@@ -49,7 +49,7 @@ added: 2026-12-02
 :::english
 Countable and countably infinite are as in the entry on countably infinite sets; finite sets and $\{1, \dots, n\}$ as in the entry on finite sets. The pairing function $\pi$ and $\kappa_1$, $\kappa_2$ are as in the entry on the bijection between $\mathbb{N} \times \mathbb{N}$ and $\mathbb{N}$. The codomain of a function is a matter of declaration.
 
-**Sets of functions choosing components.** Let $n \ge 0$ be an integer and $X$ a set, and suppose that for each integer $1 \le i \le n$ a subset $A_i$ of $X$ is given. Write $\operatorname{Seq}(A_1, \dots, A_n)$ for the set of all functions $g : \{1, \dots, n\} \to X$ with $g(i) \in A_i$ for all $1 \le i \le n$. This symbol is a name used only within this entry.
+**Sets of functions choosing components.** Let $n \ge 0$ be an integer and $X$ a set, and suppose that for each integer $1 \le i \le n$ a subset $A_i$ of $X$ is given. Write $\operatorname{Seq}(A_1, \dots, A_n)$ for the set of all functions $g : \{1, \dots, n\} \to X$ with $g(i) \in A_i$ for all $1 \le i \le n$. This symbol is a name used in this entry and in later entries of the Discrete Probability course.
 
 The following hold.
 
