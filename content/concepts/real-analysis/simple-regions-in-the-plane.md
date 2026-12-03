@@ -39,7 +39,7 @@ $$
 $$
 \lambda_x = \sigma_{(x, f(x)),\, (x, g(x))}
 $$
-을 쓴다. 길이 $2m + 2$인 곡선열
+을 쓴다. 곡선 $2m + 2$개로 된 곡선열
 $$
 \begin{aligned}
 \Gamma = \bigl(&\beta_1, \dots, \beta_m,\ \lambda_b, \\

@@ -64,15 +64,15 @@ added: 2026-12-03
      \end{aligned}
      $$
      이고, $(0, 0) \notin R$이면 $\int_{\Pi_R} \tilde{F} = 2(b - a)(d - c)$이다.
-   - (iii) $a < 0 < b$, $c < 0 < d$이고 $0 < e$이며 $a < -e$, $e < b$, $c < -e$, $e < d$라 하자. $E' = \{(x, y) : -e \le x \le e,\ -e \le y \le e\}$로 두면 $\Pi_{E'} = \Sigma_e$이고, 직사각형 틀의 (4)에 의해
+   - (iii) $a < 0 < b$, $c < 0 < d$이고 $0 < s$이며 $a < -s$, $s < b$, $c < -s$, $s < d$라 하자. $E' = \{(x, y) : -s \le x \le s,\ -s \le y \le s\}$로 두면 $\Pi_{E'} = \Sigma_s$이고, 직사각형 틀의 (4)에 의해
      $$
      \begin{aligned}
-     &\int_{\Pi_R} \tilde{F} - \int_{\Sigma_e} \tilde{F} \\
+     &\int_{\Pi_R} \tilde{F} - \int_{\Sigma_s} \tilde{F} \\
      &= 2\bigl((b - a)(d - c) \\
-     &\qquad - 4e^2\bigr)
+     &\qquad - 4s^2\bigr)
      \end{aligned}
      $$
-     이다. 이것은 (ii)의 두 값 $4\kappa + 2(b - a)(d - c)$와 $4\kappa + 2 \cdot 4e^2$의 차와 같다.
+     이다. 이것은 (ii)의 두 값 $4\kappa + 2(b - a)(d - c)$와 $4\kappa + 2 \cdot 4s^2$의 차와 같다.
 :::
 
 :::english
@@ -131,7 +131,7 @@ $$
 &\quad + I(v_3, v_5) + I(v_5, v_0)
 \end{aligned}
 $$
-이다. [[reparametrization-and-line-integrals|다시 매기기와 선적분]]의 (5)를 $s = \tfrac{1}{2}$로 쓰면 $I(v_0, v_2) = I(v_0, v_1) + I(v_1, v_2)$이다($v_1 = \tfrac{1}{2}v_0 + \tfrac{1}{2}v_2$). 따라서
+이다. [[reparametrization-and-line-integrals|다시 매기기와 선적분]]의 (5)를 $v_0$과 $v_2$의 중점 $v_1 = \tfrac{1}{2}v_0 + \tfrac{1}{2}v_2$에 쓰면 $I(v_0, v_2) = I(v_0, v_1) + I(v_1, v_2)$이다. 따라서
 $$
 \begin{aligned}
 \int_\Pi F = 4\kappa + \bigl(&I(v_5, v_3) + I(v_3, v_4) \\
@@ -169,18 +169,18 @@ $$
 $$
 이다.
 
-(iii) $a < -e < e < b$, $c < -e < e < d$이므로 $E = R$, $E'$로 [[rectangular-frame|직사각형 틀]]의 틀 $W$를 만들 수 있고, $(0, 0)$은 틀의 $O$의 원소라 $W \subseteq U_0$이다. $\Pi_{E'}$이 꼭짓점 $(-e, -e)$, $(e, -e)$, $(e, e)$, $(-e, e)$, $(-e, -e)$를 잇는 꺾은선이므로 $\Pi_{E'} = \Sigma_e$이다. 직사각형 틀의 (4)를 $U = U_0$, $G = \tilde{F}$로 쓰면 오른쪽은 $\sum_{i=1}^{4} \int_{K_i} 2$이고, [[integral-over-a-jordan-measurable-set|조르당 가측 집합 위의 적분]]의 (4)에 의해 $2\sum_{i=1}^{4} \operatorname{vol}(K_i)$이다. 세로 단순 영역과 가로 단순 영역의 (2)에 의해 직사각형의 부피는 두 변의 길이의 곱이므로
+(iii) $a < -s < s < b$, $c < -s < s < d$이므로 $E = R$, $E'$로 [[rectangular-frame|직사각형 틀]]의 틀 $W$를 만들 수 있고, $(0, 0)$은 틀의 $O$의 원소라 $W \subseteq U_0$이다. $\Pi_{E'}$이 꼭짓점 $(-s, -s)$, $(s, -s)$, $(s, s)$, $(-s, s)$, $(-s, -s)$를 잇는 꺾은선이므로 $\Pi_{E'} = \Sigma_s$이다. 직사각형 틀의 (4)를 $U = U_0$, $G = \tilde{F}$로 쓰면 오른쪽은 $\sum_{i=1}^{4} \int_{K_i} 2$이고, [[integral-over-a-jordan-measurable-set|조르당 가측 집합 위의 적분]]의 (4)에 의해 $2\sum_{i=1}^{4} \operatorname{vol}(K_i)$이다. 세로 단순 영역과 가로 단순 영역의 (2)에 의해 직사각형의 부피는 두 변의 길이의 곱이므로
 $$
 \begin{aligned}
 &\sum_{i=1}^{4} \operatorname{vol}(K_i) \\
-&= (-e - a)(d - c) + (b - e)(d - c) \\
-&\quad + 2e(-e - c) + 2e(d - e) \\
-&= (b - a - 2e)(d - c) \\
-&\quad + 2e(d - c - 2e) \\
-&= (b - a)(d - c) - 4e^2
+&= (-s - a)(d - c) + (b - s)(d - c) \\
+&\quad + 2s(-s - c) + 2s(d - s) \\
+&= (b - a - 2s)(d - c) \\
+&\quad + 2s(d - c - 2s) \\
+&= (b - a)(d - c) - 4s^2
 \end{aligned}
 $$
-이다. 한편 $-e < 0 < e$이므로 (ii)를 $E'$에 쓰면 $\int_{\Sigma_e} \tilde{F} = 4\kappa + 2(2e)(2e) = 4\kappa + 8e^2$이고, (ii)의 $\int_{\Pi_R} \tilde{F}$에서 이것을 빼면 $2(b - a)(d - c) - 8e^2$으로 같다.
+이다. 한편 $-s < 0 < s$이므로 (ii)를 $E'$에 쓰면 $\int_{\Sigma_s} \tilde{F} = 4\kappa + 2(2s)(2s) = 4\kappa + 8s^2$이고, (ii)의 $\int_{\Pi_R} \tilde{F}$에서 이것을 빼면 $2(b - a)(d - c) - 8s^2$으로 같다.
 :::
 
 ## 예시와 반례
