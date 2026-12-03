@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series]
 status: in-progress
 planned_units:
-  - 비둘기집 원리와 포함배제
   - 형식적 멱급수와 생성함수
 ---
 
