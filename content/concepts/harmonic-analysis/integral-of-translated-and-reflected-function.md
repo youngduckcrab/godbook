@@ -17,7 +17,7 @@ sources:
   - ref: lebl-basic-analysis
     loc: "5.3.3소절 Change of variables, Theorem 5.3.5 (p.204); 5.3.4소절 Exercises, Exercise 5.3.10 (p.206)"
     checked: original
-    note: "Theorem 5.3.5 는 연속미분가능한 g 와 연속인 f 에 대한 변수 바꾸기이다. g(x) = x − s 나 g(x) = −x 로 두면 연속인 f 에 대해 (1)과 (2)가 나오지만, 이 항목은 f 의 연속을 가정하지 않는다. Exercise 5.3.10 은 연속인 짝함수·홀함수(f(x) = f(−x), f(x) = −f(−x))에 대하여 ∫_{−a}^{a} f 를 ∫_0^a f 로 나타내게 하며, f(−x) 의 값을 쓴다."
+    note: "Theorem 5.3.5 는 연속미분가능한 g 와 연속인 f 에 대한 변수 바꾸기이다. g(x) = x − s 나 g(x) = −x 로 두면 연속인 f 에 대해 (1)과 (2)가 나오지만, 이 항목은 f 의 연속을 가정하지 않는다. Exercise 5.3.10 은 a > 0 과 연속인 f 에 대하여, f 가 홀함수(f(x) = −f(−x))이면 ∫_{−a}^{a} f = 0, 짝함수(f(x) = f(−x))이면 ∫_{−a}^{a} f = 2∫_0^a f 임을 보이게 한다. (2)의 뒤집기가 이 계산에 쓰이는 사실이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 출처 메모와 수치를 표본 확인했다."
 added: 2026-12-03

@@ -11,9 +11,9 @@ requires: [finite-set, interval, real-number-arithmetic, antiderivative-and-inte
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.8절 Fourier series, 11.8.2소절 Fourier series, Example 11.8.3 뒤의 문단 (p.195); 11.8.6소절 Exercises, Exercise 11.8.8 (p.206), Exercise 11.8.12 (p.207)"
+    loc: "11.8절 Fourier series, 11.8.2소절 Fourier series, Example 11.8.3 뒤의 문단 (p.195); 11.8.7소절 Exercises, Exercise 11.8.8 (p.206), Exercise 11.8.12 (p.207)"
     checked: original
-    note: "p.195 는 h 의 부분합이 모든 N 에서 s_N(h; 0) = 0 이라 h(0) 과 다른 수로 수렴한다고 하고, 계수는 적분으로 계산되며 'integration does not notice if the value of a function changes at a single point' 라고 적는다. (4)는 이것을 한 점에서만 영함수와 다른 함수로 보인 것이다. Exercise 11.8.8 은 0 < x < 2π 에서 f(x) = x 인 2π-주기함수에 파스발 정리를 써서 Σ 1/n² 을 구하게 한다. (3)의 w 가 이 함수이고(x = 0 의 값은 0 으로 정했다), 이 항목은 계수만 구한다. Exercise 11.8.12 (a)는 (−π, 0) 에서 0, (0, π) 에서 1 이고 0 과 π 의 값은 아무래도 좋은 2π-주기함수 φ 에서 lim s_N(φ; 0) = 1/2 를 보이게 한다. (2)의 φ 가 이 함수 가운데 φ(0) = 1, φ(π) = 0 인 것이고, (2)는 모든 N 에서 s_N(φ; 0) = 1/2 를 보인다."
+    note: "p.195 는 h 의 부분합이 모든 N 에서 s_N(h; 0) = 0 이라 h(0) 과 다른 수로 수렴한다고 하고, 계수는 적분으로 계산되며 'integration does not notice if the value of a function changes at a single point' 라고 적는다. (4)는 이것을 한 점에서만 영함수와 다른 함수로 보인 것이다. Exercise 11.8.8 은 0 < x < 2π 에서 f(x) = x 인 2π-주기함수에 파스발 정리를 써서 Σ 1/n² 을 구하게 한다. (3)의 w 가 이 함수이고(x = 0 의 값은 0 으로 정했다), 이 항목은 계수만 구한다. Exercise 11.8.12 (a)는 (−π, 0) 에서 0, (0, π) 에서 1 이고 0 과 π 의 값은 아무래도 좋은 2π-주기함수 φ 에서 lim s_N(φ; 0) = 1/2 를 보이게 한다. (2)의 φ 가 이 함수 가운데 φ(0) = 1, φ(π) = 0 인 것이고, (2)는 모든 N 에서 s_N(φ; 0) = 1/2 를 보인다. 같은 연습문제의 (a)는 π 의 정수배가 아닌 곳에서 φ = (1 + h)/2 라는 것을 적는다(h 는 Example 11.8.3 의 계단함수)."
   - ref: lebl-diffyqs
     loc: "4.2.3소절 The trigonometric series, Example 4.2.4 (pp.203–205); 4.3.5소절 Exercises, Exercise 4.3.9 (p.215)"
     checked: original

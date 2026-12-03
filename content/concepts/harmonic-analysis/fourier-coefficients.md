@@ -12,7 +12,7 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "11.8절 Fourier series, 11.8.2소절 Fourier series (pp.193–195)"
     checked: original
-    note: "출처는 적분가능한 함수 f : [−π, π] → ℂ 에 대하여 c_n = (1/2π)∫_{−π}^{π} f(x)e^{−inx} dx 를 f 의 Fourier coefficients 라 하고, 어느 함수의 계수인지 드러낼 때 f̂(n) 으로 쓴다(p.194). 이 항목은 계수를 2π-주기함수에 대해 정의하고, 출처처럼 [−π, π] 위의 함수에서 시작하는 경우는 (7)의 (iii)으로 주기적 연장의 계수와 같음을 보인다. 출처는 p.193 에서 Euler 공식으로 사인과 코사인의 급수 a₀ + Σ_{n=1}^∞ (a_n cos(nx) + b_n sin(nx)) 로도 모든 것을 할 수 있다고 적는데, 상수항을 a₀ 로 쓴다. 이 항목은 아래 [D]처럼 a₀/2 로 쓴다. p.195 는 Example 11.8.3 의 h 에서 'integration does not notice if the value of a function changes at a single point' 라고 적는다. (7)이 이것을 유한 개의 점에 대해 진술한 것이다."
+    note: "출처는 적분가능한 함수 f : [−π, π] → ℂ 에 대하여 c_n = (1/2π)∫_{−π}^{π} f(x)e^{−inx} dx 를 f 의 Fourier coefficients 라 하고, 어느 함수의 계수인지 드러낼 때 f̂(n) 으로 쓴다(p.194). 이 항목은 계수를 2π-주기함수에 대해 정의하고, 출처처럼 [−π, π] 위의 함수에서 시작하는 경우는 (7)의 (iii)으로 주기적 연장의 계수와 같음을 보인다. 출처는 p.193 에서 Euler 공식으로 사인과 코사인의 급수 a₀ + Σ_{n=1}^∞ (a_n cos(nx) + b_n sin(nx)) 로도 모든 것을 할 수 있다고 적는데, 상수항을 a₀ 로 쓴다. 이 항목은 아래 Notes on Diffy Qs 의 정의처럼 a₀/2 로 쓴다. p.195 는 Example 11.8.3 의 h 에서 'integration does not notice if the value of a function changes at a single point' 라고 적는다. (7)이 이것을 유한 개의 점에 대해 진술한 것이다."
   - ref: lebl-diffyqs
     loc: "4.2.3소절 The trigonometric series (pp.200–201, p.205); 4.2.4소절 Exercises, Exercise 4.2.3 (p.206), Exercise 4.2.101, 4.2.103 (p.207)"
     checked: original

@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, absolute-value, power-of-a-real-number, seque
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.2절 Swapping limits, 11.2.1소절 Continuity, Example 11.2.5 (p.146), Example 11.2.10 (p.148); 11.8절 Fourier series, 11.8.2소절 Fourier series, Proposition 11.8.4 앞 문단 (p.196); 11.8.7소절 Exercises, Exercise 11.8.10 (p.207)"
+    loc: "11.2절 Swapping limits, 11.2.1소절 Continuity, Example 11.2.5 (p.146), Example 11.2.10 (p.148); 11.8절 Fourier series, 11.8.2소절 Fourier series, Example 11.8.3 뒤의 문단 (p.195), Proposition 11.8.4 앞 문단 (p.196); 11.8.7소절 Exercises, Exercise 11.8.10 (p.207)"
     checked: original
-    note: "Example 11.2.5(p.146)는 Σ sin(nx)/n² 이 |sin(nx)/n²| ≤ 1/n² 과 M 판정법으로 ℝ 에서 고르게 수렴한다고 하고, Example 11.2.10(p.148)은 그 극한이 연속이라 한다. p.196 의 Proposition 11.8.4 앞 문단도 같은 급수를 들어 연속함수로 수렴한다고 적는다. (1)이 같은 급수이고, 계수, 0 과 π 의 정수배에서의 값, 크기의 어림을 더했다. Exercise 11.8.10(p.207)은 Σ e^{−n} sin(nx) 가 무한 번 미분가능한 함수로 수렴함을 보이게 한다. (3)은 계수를 2^{−n} 으로 바꾼 같은 꼴의 급수에서 두 번까지 항별 미분을 한다."
+    note: "Example 11.2.5(p.146)는 Σ sin(nx)/n² 이 |sin(nx)/n²| ≤ 1/n² 과 M 판정법으로 ℝ 에서 고르게 수렴한다고 하고, Example 11.2.10(p.148)은 그 극한이 연속이라 한다. p.196 의 Proposition 11.8.4 앞 문단도 같은 급수를 들어 연속함수로 수렴한다고 적는다. (1)이 같은 급수이고, 계수, 0 과 π 의 정수배에서의 값, 크기의 어림을 더했다. Exercise 11.8.10(p.207)은 Σ e^{−n} sin(nx) 가 무한 번 미분가능한 함수로 수렴함을 보이게 한다. (3)은 계수를 2^{−n} 으로 바꾼 같은 꼴의 급수에서 두 번까지 항별 미분을 한다. p.195 는 |x| 를 늘인 g 의 계수가 대략 1/n² 처럼 0 으로 간다고 적는다. (4)의 g 가 이 함수이다."
   - ref: lebl-diffyqs
     loc: "4.3.4소절 Rates of convergence and smoothness, Example 4.3.6 뒤의 문단 (pp.213–214); 4.3.5소절 Exercises, Exercise 4.3.6 (p.215)"
     checked: original

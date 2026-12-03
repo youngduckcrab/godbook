@@ -11,9 +11,9 @@ requires: [interval, real-number-arithmetic, derivative, linearity-of-the-integr
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "4.2.4소절 Exercises, Exercise 4.2.3 (p.206), Exercise 4.2.4 (p.206), Exercise 4.2.103 (p.207); 4.8.5소절 Exercises, Exercise 4.8.3 (p.257); 4.10.4소절 Exercises, Exercise 4.10.3 (p.271)"
+    loc: "4.2.4소절 Exercises, Exercise 4.2.3 (p.206), Exercise 4.2.4 (p.206), Exercise 4.2.103 (p.207); 4.8.5소절 Exercises, Exercise 4.8.3 (p.257); 4.10.4소절 Exercises, Exercise 4.10.3 (p.271); 2.2.2소절 Complex numbers and Euler’s formula, Exercise 2.2.5 (p.87); 4.6.4소절 Exercises, Exercise 4.6.11 (p.242)"
     checked: original
-    note: "Exercise 4.2.3(p.206)은 [−π, π] 위의 sin(5t) + cos(3t) 를 주기적으로 늘여 푸리에 급수를 구하게 하고, Exercise 4.2.103(p.207)은 (−π, π] 위의 sin²(t) 로 같은 것을 하게 한다. (3)과 (1)이 이 두 함수를 exp(inx) 의 합으로 나타낸 것이다. Exercise 4.10.3(p.271)은 경계값 g(θ) 가운데 하나로 sin²(θ) 를 들고 'Hint: trig identities' 라고 적는다. Exercise 4.8.3(p.257)은 초기 조건에 sin³(πx) 와 sin⁵(πx) 를 쓴다. (2)의 (sin x)³ 은 이와 같이 거듭제곱을 3배각 공식으로 sin 의 일차결합으로 바꾸는 발상이다. Exercise 4.2.4(p.206)는 [−π, π] 위의 |t| 를 주기적으로 늘여 푸리에 급수를 구하게 한다. (4)는 그 함수가 삼각다항식이 아니라는 것이다."
+    note: "Exercise 4.2.3(p.206)은 [−π, π] 위의 sin(5t) + cos(3t) 를 주기적으로 늘여 푸리에 급수를 구하게 하고, Exercise 4.2.103(p.207)은 (−π, π] 위의 sin²(t) 로 같은 것을 하게 한다. (3)과 (1)이 이 두 함수를 exp(inx) 의 합으로 나타낸 것이다. Exercise 4.10.3(p.271)은 경계값 g(θ) 가운데 하나로 sin²(θ) 를 들고 'Hint: trig identities' 라고 적는다. Exercise 4.8.3(p.257)은 초기 조건에 sin³(πx) 와 sin⁵(πx) 를 쓴다. (2)의 (sin x)³ 은 이와 같이 거듭제곱을 3배각 공식으로 sin 의 일차결합으로 바꾸는 발상이다. Exercise 4.2.4(p.206)는 [−π, π] 위의 |t| 를 주기적으로 늘여 푸리에 급수를 구하게 한다. (4)는 그 함수가 삼각다항식이 아니라는 것이다. Exercise 2.2.5(p.87)는 오일러 공식으로 sin(2θ) = 2 sin θ cos θ 등의 배각 공식을 유도하게 한다. 확인 질문 '$x$에서의 값이 $\\sin x\\cos x$인 실함수는 어떤 계수가 나타내는 삼각다항식인가?' 가 같은 등식을 쓴다. Exercise 4.6.11(p.242)은 cos²(πx) 를 다루며 'Hint: a trig identity' 라고 적는다. (1)이 같은 발상이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 출처 메모와 수치를 표본 확인했다."
 added: 2026-12-03

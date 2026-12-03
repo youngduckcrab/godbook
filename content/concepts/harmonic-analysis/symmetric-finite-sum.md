@@ -12,7 +12,7 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "11.8.1소절 Trigonometric polynomials (p.192); 11.8.4소절 The Dirichlet kernel and approximate delta functions (p.200)"
     checked: original
-    note: "출처는 삼각다항식을 Σ_{n=−N}^{N} c_n e^{inx} 꼴의 합으로 적는다(p.192). 11.8.4소절(p.200)은 D_N(x) = Σ_{n=−N}^{N} e^{inx} 를 등비합으로 sin((N + 1/2)x)/sin(x/2) 로 바꾸며, 그 계산에서 (e^{ix} − 1)D_N(x) = e^{i(N+1)x} − e^{−iNx} 를 쓴다. (9)의 (ii)는 이 등식을 x 가 2π 의 정수배가 아닌 경우에 진술한 것이다."
+    note: "출처는 삼각다항식을 Σ_{n=−N}^{N} c_n e^{inx} 꼴의 합으로 적는다(p.192). 11.8.4소절(p.200)은 D_N(x) = Σ_{n=−N}^{N} e^{inx} 를 등비합으로 sin((N + 1/2)x)/sin(x/2) 로 바꾸며, 그 계산에서 (e^{ix} − 1)D_N(x) = e^{i(N+1)x} − e^{−iNx} 를 쓴다. (9)의 (ii)는 이 등식을 모든 실수 t 에서 진술한 것이다(출처의 계산도 이 등식에는 조건을 두지 않는다). 예시 'exp(int) 의 합을 t = π 에서'는 D_N(π) 의 값이고, 출처의 닫힌 꼴 sin((N + 1/2)x)/sin(x/2) 에 x = π 를 넣은 (−1)^N 과 같다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 출처 메모와 수치를 표본 확인했다."
 added: 2026-12-03

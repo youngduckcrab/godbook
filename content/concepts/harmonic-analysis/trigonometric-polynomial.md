@@ -10,13 +10,13 @@ summary: "정수 n 마다 정한 복소수 c_n 으로 Σ_{n=−N}^{N} c_n exp(in
 requires: [recursion-theorem, interval, real-number-arithmetic, finite-sum-of-reals, complex-number, complex-field, complex-conjugate, complex-finite-sum, addition-law-of-complex-exponential, cosine-and-sine, periodicity-of-trigonometric-functions, continuity-of-complex-operations, integral-of-complex-valued-function, derivative-of-complex-valued-function, periodic-function, symmetric-finite-sum]
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.8절 Fourier series, 11.8.1소절 Trigonometric polynomials (p.192)"
+    loc: "11.8절 Fourier series, 11.8.1소절 Trigonometric polynomials (p.192); 11.4절 Complex exponential and trigonometric functions, 11.4.2소절 Trigonometric functions and π (p.164)"
     checked: original
-    note: "출처는 삼각다항식을 a₀ + Σ_{n=1}^{N}(a_n cos(nx) + b_n sin(nx)) 꼴의 'expression' 이라 하고, 오일러 공식에 의해 이것이 Σ_{n=−N}^{N} c_n e^{inx} 꼴과 'equivalently' 같다고 적는다(p.192). 이 항목은 삼각다항식을 함수 ℝ → ℂ 로 정의하고, 두 꼴 사이의 계수 바꿈을 (4)에서 식으로 진술해 증명한다. 출처의 실수 꼴은 상수항을 a₀ 로 두고, 이 항목은 a₀/2 로 둔다. 출처는 cos(nx), sin(nx), e^{inx} 가 2π-periodic 이므로 삼각다항식도 2π-periodic 이라 하고, d/dx e^{inx} = (in)e^{inx} 를 적는다(p.192). (5)가 이 둘을 증명한다."
+    note: "출처는 삼각다항식을 a₀ + Σ_{n=1}^{N}(a_n cos(nx) + b_n sin(nx)) 꼴의 'expression' 이라 하고, 오일러 공식에 의해 이것이 Σ_{n=−N}^{N} c_n e^{inx} 꼴과 'equivalently' 같다고 적는다(p.192). 이 항목은 삼각다항식을 함수 ℝ → ℂ 로 정의하고, 두 꼴 사이의 계수 바꿈을 (4)에서 식으로 진술해 증명한다. 출처의 실수 꼴은 상수항을 a₀ 로 두고, 이 항목은 a₀/2 로 둔다. 출처는 cos(nx), sin(nx), e^{inx} 가 2π-periodic 이므로 삼각다항식도 2π-periodic 이라 하고, d/dx e^{inx} = (in)e^{inx} 를 적는다(p.192). (5)가 이 둘을 증명한다. 11.4.2소절(p.164)은 cos(z) := (e^{iz} + e^{−iz})/2, sin(z) := (e^{iz} − e^{−iz})/(2i) 로 정의한다. (2)의 (ii)가 실수 x 에서의 같은 식이다."
   - ref: lebl-diffyqs
-    loc: "4.2.3소절 The trigonometric series (p.200); 4.2.4소절 Exercises, Exercise 4.2.9 (p.207)"
+    loc: "4.2.3소절 The trigonometric series (p.200); 4.2.4소절 Exercises, Exercise 4.2.9 (p.207); 2.2.2소절 Complex numbers and Euler’s formula, Exercise 2.2.4 (p.87)"
     checked: original
-    note: "출처는 2π-주기함수를 a₀/2 + Σ_{n=1}^{∞}(a_n cos(nt) + b_n sin(nt)) 꼴의 급수로 나타내려 하고, 상수항의 계수를 a₀/2 로 쓰는 것은 편의를 위해서라고 적는다(p.200). (4)의 a₀/2 는 이 정규화를 따른다. Exercise 4.2.9(p.207)는 오일러 공식으로 a₀/2 + Σ(a_n cos(nt) + b_n sin(nt)) 를 Σ_{m=−∞}^{∞} c_m e^{imt} 로 쓰는 복소수 c_m 이 있음을 보이게 하고(수렴은 신경 쓰지 말라고 한다), 힌트로 c₀ + Σ_{m=1}^{∞}(c_m e^{imt} + c_{−m} e^{−imt}) 꼴에서 시작하라고 한다. (4)는 이것을 유한 합에 대해 계수의 식까지 진술한 것이다."
+    note: "출처는 2π-주기함수를 a₀/2 + Σ_{n=1}^{∞}(a_n cos(nt) + b_n sin(nt)) 꼴의 급수로 나타내려 하고, 상수항의 계수를 a₀/2 로 쓰는 것은 편의를 위해서라고 적는다(p.200). (4)의 a₀/2 는 이 정규화를 따른다. Exercise 4.2.9(p.207)는 오일러 공식으로 a₀/2 + Σ(a_n cos(nt) + b_n sin(nt)) 를 Σ_{m=−∞}^{∞} c_m e^{imt} 로 쓰는 복소수 c_m 이 있음을 보이게 하고(수렴은 신경 쓰지 말라고 한다), 힌트로 c₀ + Σ_{m=1}^{∞}(c_m e^{imt} + c_{−m} e^{−imt}) 꼴에서 시작하라고 한다. (4)는 이것을 유한 합에 대해 계수의 식까지 진술한 것이다. Exercise 2.2.4(p.87)는 cos θ = (e^{iθ} + e^{−iθ})/2, sin θ = (e^{iθ} − e^{−iθ})/(2i) 를 유도하게 한다. (2)의 (ii)가 같은 등식이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 출처 메모와 수치를 표본 확인했다."
 added: 2026-12-03

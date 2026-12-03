@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Proposition 11.8.5(p.196)는 상수 C, α > 2 에 대하여 모든 n ∈ ℤ ∖ {0} 에서 |c_n| ≤ C/|n|^α 이면 Σ c_n e^{inx} 가 ℝ 에서 연속미분가능한 함수로 수렴한다고 진술한다. 증명은 Proposition 11.8.4 로 급수가 한 점에서 수렴한다는 것, 부분합을 미분한 Σ_{n=−N}^{N} inc_n e^{inx} 와 |inc_n| ≤ C/|n|^{α−1}, M 판정법, Theorem 11.2.14 를 차례로 쓰는 문단이고, 극한의 도함수가 미분한 급수라고 적는다. (2)와 (6)이 이 명제이고, 이 항목은 가정을 Σ k(|c_k| + |c_{−k}|) 의 수렴으로 둔다. 출처가 쓰는 Theorem 11.2.14(p.149)는 복소수값 함수의 열에 대한 미분 교환 정리이고 증명은 Exercise 11.2.6(p.152)으로 남겨져 있다. 이 항목은 그 정리 대신 부분합의 미적분학의 기본정리와 적분과 고른 극한의 교환으로 (2)를 증명한다. 그 뒤 문단(p.196)은 α > k + 1 이면 같은 추론을 되풀이해 k번 연속미분가능한 함수를 얻는다고 적는다. (4)가 이 되풀이의 한 단계이다."
   - ref: lebl-diffyqs
-    loc: "4.3.3소절 Differentiation and integration of Fourier series, Theorem 4.3.2 (p.212); 4.3.4소절 Rates of convergence and smoothness, Example 4.3.6 뒤의 문단 (pp.213–214)"
+    loc: "4.3.3소절 Differentiation and integration of Fourier series, Theorem 4.3.2 (p.212); 4.3.4소절 Rates of convergence and smoothness, Example 4.3.6 뒤의 문단 (pp.213–214); 4.3.5소절 Exercises, Exercise 4.3.103 (p.216)"
     checked: original
-    note: "Theorem 4.3.2(p.212)는 연속이고 조각마다 매끄러운 f 의 도함수가 조각마다 매끄러우면 f′ 을 항별 미분으로 얻는다고 진술한다. 이 항목은 가정을 함수가 아니라 계수에 둔다. pp.213–214 는 계수가 1/n³ 처럼 (또는 더 빨리) 0 으로 가면 어디서나 미분가능한 함수를 얻는다고 적고, Σ sin(nt)/n³ 을 항별 미분하면 Σ cos(nt)/n² 이 되어 계수가 1/n² 처럼 준다고 적는다. (5)를 a_n = 0, b_n = 1/n³ 에 쓴 것이 이 계산이다. 출처는 증명을 적지 않는다."
+    note: "Theorem 4.3.2(p.212)는 연속이고 조각마다 매끄러운 f 의 도함수가 조각마다 매끄러우면 f′ 을 항별 미분으로 얻는다고 진술한다. 이 항목은 가정을 함수가 아니라 계수에 둔다. pp.213–214 는 계수가 1/n³ 처럼 (또는 더 빨리) 0 으로 가면 어디서나 미분가능한 함수를 얻는다고 적고, Σ sin(nt)/n³ 을 항별 미분하면 Σ cos(nt)/n² 이 되어 계수가 1/n² 처럼 준다고 적는다. (5)를 a_n = 0, b_n = 1/n³ 에 쓴 것이 이 계산이다. 출처는 증명을 적지 않는다. p.214 는 또 Σ cos(nt)/n² 을 미분하면 톱니파와 비슷한 Σ −sin(nt)/n 이 되고, 한 번 더 미분하면 수렴하지 않는 Σ −cos(nt) 가 된다고 적는다. 반례 '항별 미분한 급수가 $0$에서 발산하는 $\\sin(nx)/n^2$'과 같은 현상이다. Exercise 4.3.103(p.216)은 계수가 1/(n(n² + 1)) 인 사인 급수를 항별 미분하게 한다. 예시 '$\\sin(nx)/n^3$의 급수'와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 수치와 진술 번호를 표본 확인했다."
 added: 2026-12-03

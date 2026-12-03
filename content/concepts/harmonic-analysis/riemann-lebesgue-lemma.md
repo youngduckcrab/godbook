@@ -11,9 +11,9 @@ requires: [order-properties-of-reals, complex-number, complex-field, modulus-of-
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.8절 Fourier series, 11.8.3소절 Orthonormal systems, Theorem 11.8.9 (p.199); 11.8.5소절 Localization, Theorem 11.8.10 의 증명 (p.203); 10.4절 The set of Riemann integrable functions, Theorem 10.4.3 의 각주 (p.118)"
+    loc: "11.8절 Fourier series, 11.8.3소절 Orthonormal systems, Theorem 11.8.9 (p.199); 11.8.5소절 Localization, Theorem 11.8.10 의 증명 (p.203); 10.4절 The set of Riemann integrable functions, Theorem 10.4.3 의 각주 (p.118); 11.8.2소절 Fourier series, Example 11.8.3 (p.194)"
     checked: original
-    note: "출처의 Theorem 11.8.9(p.199)는 정규직교계에 대한 계수의 급수가 수렴하고 따라서 lim_{k→∞} c_k = 0 이라고 적는다. Theorem 11.8.10 의 증명(p.203)은 t 의 함수 (f(x − t) − f(x))/sin(t/2)·cos(t/2) 와 f(x − t) − f(x) 가 유계이고 리만 적분가능하므로 그 푸리에 계수가 Theorem 11.8.9 에 의해 0 으로 간다고 하고, 그래서 그 함수들에 sin(Nt), cos(Nt) 를 곱한 (1/2π)∫_{−π}^{π} 의 적분이 N 이 커지면 0 으로 간다고 적으며, 그 까닭으로 sin(Nt) 와 cos(Nt) 도 같은 내적에 대하여 정규직교계라고 적는다. 이 내적 (1/2π)∫_{−π}^{π} 에서는 양의 정수 N 에 대하여 x 에서의 값이 cos(Nx) 인 함수의 L² 반노름의 제곱이 1/2 이므로 그 함수들은 정규직교계가 아니지만(√2 를 곱하면 정규직교계가 된다), 결론은 이 항목의 (2)와 같다. 이 항목의 증명은 정규직교계를 거치지 않고 cos(Nt), sin(Nt) 의 적분을 실수 꼴 계수 a_N, b_N 으로 적어 베셀 부등식(푸리에 계수)의 (3)을 쓴다. 11.8절은 이 사실에 이름을 붙이지 않는다. Theorem 10.4.3(리만–르베그 정리, 리만 적분가능성의 판정)의 각주(p.118)는 'Riemann–Lebesgue' 라는 이름이 흔히 1권의 Exercise 5.2.18 과 같은 결과를 가리킨다고 적는다."
+    note: "출처의 Theorem 11.8.9(p.199)는 정규직교계에 대한 계수의 급수가 수렴하고 따라서 lim_{k→∞} c_k = 0 이라고 적는다. Theorem 11.8.10 의 증명(p.203)은 t 의 함수 (f(x − t) − f(x))/sin(t/2)·cos(t/2) 와 f(x − t) − f(x) 가 유계이고 리만 적분가능하므로 그 푸리에 계수가 Theorem 11.8.9 에 의해 0 으로 간다고 하고, 그래서 그 함수들에 sin(Nt), cos(Nt) 를 곱한 (1/2π)∫_{−π}^{π} 의 적분이 N 이 커지면 0 으로 간다고 적으며, 그 까닭으로 sin(Nt) 와 cos(Nt) 도 같은 내적에 대하여 정규직교계라고 적는다. 이 내적 (1/2π)∫_{−π}^{π} 에서는 양의 정수 N 에 대하여 x 에서의 값이 cos(Nx) 인 함수의 L² 반노름의 제곱이 1/2 이므로 그 함수들은 정규직교계가 아니지만(√2 를 곱하면 정규직교계가 된다), 결론은 이 항목의 (2)와 같다. 이 항목의 증명은 정규직교계를 거치지 않고 cos(Nt), sin(Nt) 의 적분을 실수 꼴 계수 a_N, b_N 으로 적어 베셀 부등식(푸리에 계수)의 (3)을 쓴다. 11.8절은 이 사실에 이름을 붙이지 않는다. Theorem 10.4.3(리만–르베그 정리, 리만 적분가능성의 판정)의 각주(p.118)는 'Riemann–Lebesgue' 라는 이름이 흔히 1권의 Exercise 5.2.18 과 같은 결과를 가리킨다고 적는다. 예시 '계단함수와 sin(Nt) 의 적분'의 계단함수는 Example 11.8.3(p.194)의 h 와 π 의 홀수배에서만 다르다."
   - ref: lebl-basic-analysis
     loc: "5.2절 Properties of the integral, 5.2.5소절 Exercises, Exercise 5.2.18 (p.199)"
     checked: original
