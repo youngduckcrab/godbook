@@ -8,6 +8,7 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series, linear-algebra-4, combinatorics-and-graphs, discrete-probability]
 status: in-progress
 planned_units:
+  - 경로 공간과 마르코프 연쇄
   - 첫 도달
   - 흡수 연쇄
   - 에르고딕 연쇄
