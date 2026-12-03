@@ -7,8 +7,7 @@ order: 10
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series]
 status: in-progress
-planned_units:
-  - 형식적 멱급수와 생성함수
+planned_units: []
 ---
 
 유한집합의 원소가 몇 개인지 세는 일은 수학의 여러 곳에서 나옵니다. 이 강의는 셈의 기본 원리에서 시작해 부분집합과 이항계수, 비둘기집 원리와 포함배제 원리, 점화식으로 정한 수열의 일반항, 수열을 멱급수의 계수로 다루는 생성함수를 차례로 다루고, 꼭짓점과 변으로 이루어진 유한 그래프와 나무, 오일러 회로, 꼭짓점 색칠, 홀의 결혼 정리로 나아갑니다.
