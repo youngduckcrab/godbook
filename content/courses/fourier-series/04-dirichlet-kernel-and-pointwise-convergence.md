@@ -1,0 +1,12 @@
+---
+title: 디리클레 핵과 점별 수렴
+summary: 코사인의 유한 합으로 디리클레 핵 D_N 을 정의하고, 그것이 exp(int) 를 −N 부터 N 까지 더한 것과 같다는 것, 한 주기의 평균이 1 이라는 것, sin(t/2) 를 곱하면 sin((N + 1/2)t) 가 된다는 것과 0 이 아닌 곳에서의 어림을 다룬다.
+concepts:
+  - dirichlet-kernel
+---
+
+이 단원은 1단원의 [[trigonometric-polynomial|삼각다항식]]과 [[orthogonality-of-complex-exponentials|복소 지수함수의 직교 관계]]를 바탕으로 합니다.
+
+[[dirichlet-kernel|디리클레 핵]] $D_N$은 $t$에서의 값이 $1 + 2\cos t + 2\cos(2t) + \cdots + 2\cos(Nt)$인 실함수이고, $\iota$로 옮기면 $\exp(int)$를 $n = -N$부터 $N$까지 계수 $1$로 더한 삼각다항식입니다. 그래서 한 주기의 평균 $\frac{1}{2\pi}\int_{-\pi}^{\pi} D_N$은 상수항 $1$이고, 짝인 함수라 $[0, \pi]$ 위의 적분은 $[-\pi, \pi]$ 위의 적분 $2\pi$의 절반인 $\pi$입니다.
+
+$D_N$의 모양은 $\sin(t/2)D_N(t) = \sin((N + \frac{1}{2})t)$라는 식으로 드러납니다. $t = 0$에서의 값 $2N + 1$은 $N$과 함께 커지지만, $0 < |t| \le \pi$에서는 $|\sin(t/2)| \ge |t|/6$이라서 $|D_N(t)| \le 6/|t|$로 $N$에 기대지 않는 수로 눌립니다. 다만 $N \ge 1$이면 $D_N$은 음수 값도 가집니다(예를 들어 $D_N(\pi) = (-1)^N$이므로 $N$이 홀수이면 $D_N(\pi) = -1$입니다).
