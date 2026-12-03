@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, finite-set, prime-number, w
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, Theorem 18.15 의 증명 중 Uniqueness of the factorization (p.230)"
+    loc: "18.2절 Factorization in Integral Domains, Theorem 18.15 의 증명 중 Uniqueness of the factorization (p.230), Corollary 18.13 (p.229), Example 18.9 (p.228), Factorization in D[x] 소절의 Theorem 18.24 의 증명 (p.232)"
     checked: original
-    note: "출처는 주 아이디얼 정역이 ufd 라는 Theorem 18.15 의 유일성 부분에서, p1 이 q1 ⋯ qs 를 나누므로 Corollary 18.13 에 의해 어떤 qi 를 나누고 qi 를 다시 늘어놓아 q1 = u1 p1 로 둔 뒤 p1 을 지우는 일을 되풀이한다. 이 항목의 (1)은 이 논법을 주 아이디얼 정역 대신 '모든 기약원이 소원'이라는 가정 아래 r 에 대한 귀납으로 쓴 것이다. 출처의 증명에는 'we can assume that r < s' 라고 적혀 있는데 결론이 r = s 이므로 r ≤ s 여야 하고, 'p2 = q2, p3 = q3, …, pr = qr' 은 앞에서 q1 = u1 p1 로 쓴 것과 같이 연관원이어야 한다. 이 항목은 다시 늘어놓는 일을 rearranging-finite-products-in-a-commutative-ring 의 k번째 항을 뺀 열과 전단사 σ 로 적었다. 같은 18.2절 Example 18.9 (p.228)는 정수가 ufd 라는 것을 산술의 기본정리로 한 줄에 적는다((4))."
+    note: "출처는 주 아이디얼 정역이 ufd 라는 Theorem 18.15 의 유일성 부분에서, p1 이 q1 ⋯ qs 를 나누므로 Corollary 18.13 에 의해 어떤 qi 를 나누고 qi 를 다시 늘어놓아 q1 = u1 p1 로 둔 뒤 p1 을 지우는 일을 되풀이한다. 이 항목의 (1)은 이 논법을 주 아이디얼 정역 대신 '모든 기약원이 소원'이라는 가정 아래 r 에 대한 귀납으로 쓴 것이다. 출처의 증명에는 'we can assume that r < s' 라고 적혀 있는데 결론이 r = s 이므로 r ≤ s 여야 하고, 'p2 = q2, p3 = q3, …, pr = qr' 은 앞에서 q1 = u1 p1 로 쓴 것과 같이 연관원이어야 한다. 이 항목은 다시 늘어놓는 일을 rearranging-finite-products-in-a-commutative-ring 의 k번째 항을 뺀 열과 전단사 σ 로 적었다. 같은 18.2절 Example 18.9 (p.228)는 정수가 ufd 라는 것을 산술의 기본정리로 한 줄에 적는다((4)). (2)는 같은 장의 Corollary 18.13(p.229)이 주 아이디얼 정역에서 'If p is irreducible, then p is prime' 으로 적고, Gauss's Lemma(Theorem 18.24)의 증명(p.232)은 ufd 의 소원 p 가 'p | cr+s 이므로 p 가 ar 이나 bs 를 나눈다'는 것을 근거 없이 쓴다."
   - ref: stacks-project-algebra
     loc: "Factorization 절, Lemma 034T, algebra.tex:29426–29456"
     checked: original

@@ -11,9 +11,9 @@ requires: [set, subset, function, injective-surjective-bijective, image-and-prei
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "16.4절 Maximal and Prime Ideals, Example 16.37, Example 16.39 p.199; 16.7절 연습문제 4 p.204; 17.2절 Theorem 17.20 p.218; 22.2절 Polynomial Codes p.284"
+    loc: "16.4절 Maximal and Prime Ideals, Example 16.37, Example 16.39 p.199; 16.7절 연습문제 4 p.204; 16.4절 Example 16.36 p.199; 17.3절 Example 17.19, Theorem 17.20 p.218; 22.2절 Polynomial Codes p.284"
     checked: original
-    note: "출처 Example 16.37(p.199)은 Z12 의 아이디얼 {0, 2, 4, 6, 8, 10} 이 소 아이디얼이고 극대 아이디얼이라고 적고, Example 16.39(p.199)는 Z 의 0 이 아닌 소 아이디얼이 소수 p 의 pZ 라고 적는다. 출처 연습문제 16.4(p.204)는 Z18, Z25, M2(R), M2(Z), Q 의 아이디얼을 모두 찾고 극대·소를 가리라고 한다. (1)과 (2)는 이 물음을 Zn 일반과 Z20 에서 답한 것과 같은 종류이다. 출처 22.2절(p.284)은 Theorem 16.34 와 Theorem 17.20 을 써서 Z2[x]/⟨xn − 1⟩ 의 모든 아이디얼이 xn − 1 을 나누는 모닉 다항식 g(x) 로 만든 ⟨g(t)⟩ 꼴이라고 적는다. (3)은 그것을 체 F 와 차수가 1 이상인 f 로 넓힌 것과 같은 발상이다."
+    note: "출처 Example 16.37(p.199)은 Z12 의 아이디얼 {0, 2, 4, 6, 8, 10} 이 소 아이디얼이고 극대 아이디얼이라고 적고, Example 16.39(p.199)는 Z 의 0 이 아닌 소 아이디얼이 소수 p 의 pZ 라고 적는다. 출처 연습문제 16.4(p.204)는 Z18, Z25, M2(R), M2(Z), Q 의 아이디얼을 모두 찾고 극대·소를 가리라고 한다. (1)과 (2)는 이 물음을 Zn 일반과 Z20 에서 답한 것과 같은 종류이다. 출처 22.2절(p.284)은 Theorem 16.34 와 Theorem 17.20 을 써서 Z2[x]/⟨xn − 1⟩ 의 모든 아이디얼이 xn − 1 을 나누는 모닉 다항식 g(x) 로 만든 ⟨g(t)⟩ 꼴이라고 적는다. (3)은 그것을 체 F 와 차수가 1 이상인 f 로 넓힌 것과 같은 발상이다. (4)의 아이디얼 X²F[X] 는 출처 17.3절 Example 17.19(p.218)의 ⟨x²⟩(상수항과 일차항이 없는 다항식 전체)와 같은 대상이다. 확인 질문 'n이 소수 p이면 ℤ/pℤ의 아이디얼은 무엇인가?'의 답이 적는 'ℤ/pℤ 는 체'는 출처 Example 16.36(p.199, pℤ 는 ℤ/pℤ ≅ ℤ_p 가 체이므로 극대 아이디얼이다)과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 ℤ₂₀ 의 아이디얼과 극대 아이디얼 셈을 다시 하고 역상·상의 진술 번호를 확인."
 added: 2026-12-03

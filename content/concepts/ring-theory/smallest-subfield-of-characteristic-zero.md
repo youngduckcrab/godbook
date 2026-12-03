@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, function-composition, inver
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.1절 Fields of Fractions, Corollary 18.6 (p.228); 18.4절 Exercises, 연습문제 6 (p.235), 연습문제 10 (p.235–236); 16.2절, Theorem 16.19 (p.195)"
+    loc: "18.1절 Fields of Fractions, Corollary 18.6, Corollary 18.7 (p.228); 18.4절 Exercises, 연습문제 6 (p.235), 연습문제 10 (p.235–236); 16.2절, Theorem 16.19 (p.195)"
     checked: original
-    note: "(3)은 출처 Corollary 18.6(p.228, 'Let F be a field of characteristic zero. Then F contains a subfield isomorphic to Q')을 F 의 가장 작은 부분체라는 데까지 넓힌 것이다. 출처는 Corollary 18.6 의 증명을 연습으로 남긴다('We will leave the proofs of the following corollaries of Theorem 18.4 as exercises', p.228). 18.4절 연습문제 6(p.235)이 Corollary 18.6 과 같은 물음이고, 연습문제 10(p.235–236)은 소체(prime field, 고유한 부분체가 없는 체)와 소부분체를 정의하고 (b)에서 표수 0 인 체의 소부분체가 ℚ 와 동형임을 보이라고 한다. 이 항목의 (3)은 그 (b)의 내용을 '모든 부분체에 들어 있는 부분체' 로 진술한 것이다. 이 항목은 출처의 '소부분체' 라는 이름을 쓰지 않는다. 표수는 환의 표수 항목의 뜻이고, 출처 Theorem 16.19(p.195)는 정역의 표수가 0 이거나 소수라는 것이다. 반례 '표수가 소수인 체 ℤ₅' 는 출처 Corollary 18.7(p.228, 표수 p 인 체는 ℤ_p 와 동형인 부분체를 갖는다)이 다루는 표수 p 의 경우와 같은 대상이다."
+    note: "(3)은 출처 Corollary 18.6(p.228, 'Let F be a field of characteristic zero. Then F contains a subfield isomorphic to Q')을 F 의 가장 작은 부분체라는 데까지 넓힌 것이다. 출처는 Corollary 18.6 의 증명을 연습으로 남긴다('We will leave the proofs of the following corollaries of Theorem 18.4 as exercises', p.228). 18.4절 연습문제 6(p.235)이 Corollary 18.6 과 같은 물음이고, 연습문제 10(p.235–236)은 소체(prime field, 고유한 부분체가 없는 체)와 소부분체를 정의하고 (b)에서 표수 0 인 체의 소부분체가 ℚ 와 동형임을 보이라고 한다. 이 항목의 (3)은 그 (b)의 내용을 '모든 부분체에 들어 있는 부분체' 로 진술한 것이다. 확인 질문 '표수가 0 인 체 F 의 부분체 K 가 θ(ℚ) 보다 작을 수 있는가?'의 답(체 θ(ℚ) 의 부분체는 θ(ℚ) 자신뿐)은 θ(ℚ) 가 연습문제 10 의 뜻으로 소체(prime field)라는 것과 같은 내용이다. 이 항목은 출처의 '소부분체' 라는 이름을 쓰지 않는다. 표수는 환의 표수 항목의 뜻이고, 출처 Theorem 16.19(p.195)는 정역의 표수가 0 이거나 소수라는 것이다. 반례 '표수가 소수인 체 ℤ₅' 는 출처 Corollary 18.7(p.228, 표수 p 인 체는 ℤ_p 와 동형인 부분체를 갖는다)이 다루는 표수 p 의 경우와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 ℤ₂ 위의 X² + X, 상에 드는 판정, 체의 분수체 (8)을 확인."
 added: 2026-12-03

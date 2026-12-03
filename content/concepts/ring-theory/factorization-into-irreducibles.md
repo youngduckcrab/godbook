@@ -12,7 +12,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "18.2절 Factorization in Integral Domains, unique factorization domain 의 정의 (p.228)"
     checked: original
-    note: "출처는 기약원 분해와 그 유일성을 따로 정의하지 않고 UFD 의 정의(p.228)의 둘째 조건 안에서 'a = p1 ⋯ pr = q1 ⋯ qs … r = s and there is a π ∈ Sr such that pi and qπ(j) are associates for j = 1, …, r' 로 적는다. 원문의 첨자는 'pi and qπ(j)' 로 i 와 j 가 섞여 있다. 이 항목은 출처의 π ∈ S_r 대신 전단사 σ : {1, …, r} → {1, …, r} 를 쓰고, 그 조건에 '본질적으로 같다'라는 이름을 붙였다. 출처는 같은 자리에서 정수의 분해가 'unique up to the order of the pi's' 라고 적는다. (1)–(5)와 그 증명은 출처에 명제로 없다(검색: 'essentially' 0건, 'up to the order|up to associate' 2건은 p.228 의 위 문장과 연습문제 18.12, 'equivalent factori' 0건. 18장의 연습문제를 처음부터 읽었다). (5)는 출처 Theorem 18.15 의 유일성 증명(p.230)의 끝 'qr+1 ⋯ qs is a unit, which contradicts the fact that qr+1, …, qs are irreducibles' 와 같은 논법이다."
+    note: "출처는 기약원 분해와 그 유일성을 따로 정의하지 않고 UFD 의 정의(p.228)의 둘째 조건 안에서 'a = p1 ⋯ pr = q1 ⋯ qs … r = s and there is a π ∈ Sr such that pi and qπ(j) are associates for j = 1, …, r' 로 적는다. 원문의 첨자는 'pi and qπ(j)' 로 i 와 j 가 섞여 있다. 이 항목은 출처의 π ∈ S_r 대신 전단사 σ : {1, …, r} → {1, …, r} 를 쓰고, 그 조건에 '본질적으로 같다'라는 이름을 붙였다. 출처는 같은 자리에서 정수의 분해가 'unique up to the order of the pi's' 라고 적는다. (1)–(5)와 그 증명은 출처에 명제로 없다(검색: 'essentially' 1건은 p.275 의 모델–베유 추측에 관한 문장이고, 'up to the order|up to associate' 2건은 p.228 의 위 문장과 연습문제 18.12, 'equivalent factori' 0건. 18장의 연습문제를 처음부터 읽었다). (5)는 출처 Theorem 18.15 의 유일성 증명(p.230)의 끝 'qr+1 ⋯ qs is a unit, which contradicts the fact that qr+1, …, qs are irreducibles' 와 같은 논법이다."
   - ref: stacks-project-algebra
     loc: "Factorization 절, Definition 034P 와 Definition 034S, algebra.tex:29354–29366, 29412–29424"
     checked: original

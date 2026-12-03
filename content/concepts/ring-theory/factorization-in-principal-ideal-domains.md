@@ -11,9 +11,9 @@ requires: [mathematical-induction, prime-number, well-ordering-principle, ring, 
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, Corollary 18.13 (p.229), Lemma 18.14 와 Theorem 18.15 (p.230)"
+    loc: "18.2절 Factorization in Integral Domains, Corollary 18.13 (p.229), Lemma 18.14 와 Theorem 18.15 (p.230); 18.4절 Exercises, 연습문제 18 (p.236)"
     checked: original
-    note: "Corollary 18.13(p.229)은 주 아이디얼 정역의 기약원이 소원이라는 것이다(이 사이트의 principal-ideal-domain (6)). Lemma 18.14(p.230)는 주 아이디얼 정역의 아이디얼 I1 ⊂ I2 ⊂ ⋯ 에 대하여 n ≥ N 이면 In = IN 인 N 이 있다는 것이고, 증명은 합집합이 아이디얼임을 보이고 그 생성원이 놓인 IN 을 잡는다. 이 항목의 (3)과 그 증명은 이것과 같다. Theorem 18.15(p.230)는 주 아이디얼 정역이 ufd 라는 것이다. 그 존재 부분은 a = a1 b1, a1 = a2 b2, … 처럼 분해를 거듭해 아이디얼의 열을 만들고 Lemma 18.14 를 쓰며, 유일성 부분은 Corollary 18.13 으로 인수를 하나씩 지운다. 이 항목은 유일성 부분만 (1)로 싣는다((1)은 uniqueness-when-irreducibles-are-prime (1)을 쓴다)."
+    note: "Corollary 18.13(p.229)은 주 아이디얼 정역의 기약원이 소원이라는 것이다(이 사이트의 principal-ideal-domain (6)). Lemma 18.14(p.230)는 주 아이디얼 정역의 아이디얼 I1 ⊂ I2 ⊂ ⋯ 에 대하여 n ≥ N 이면 In = IN 인 N 이 있다는 것이고, 증명은 합집합이 아이디얼임을 보이고 그 생성원이 놓인 IN 을 잡는다. 이 항목의 (3)과 그 증명은 이것과 같다. 18.4절의 연습문제 18(p.236)은 가환환이 오름차순 사슬 조건을 만족하는 것이 모든 아이디얼이 유한 생성인 것과 같음을 보이라고 하는데, (3)의 증명은 그 한 방향을 주 아이디얼로 한 것이다. Theorem 18.15(p.230)는 주 아이디얼 정역이 ufd 라는 것이다. 그 존재 부분은 a = a1 b1, a1 = a2 b2, … 처럼 분해를 거듭해 아이디얼의 열을 만들고 Lemma 18.14 를 쓰며, 유일성 부분은 Corollary 18.13 으로 인수를 하나씩 지운다. 이 항목은 유일성 부분만 (1)로 싣는다((1)은 uniqueness-when-irreducibles-are-prime (1)을 쓴다)."
   - ref: stacks-project-algebra
     loc: "Factorization 절, Lemma 034R, algebra.tex:29382–29410 와 Lemma 034V, algebra.tex:29627–29635"
     checked: original
