@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra
 status: in-progress
 planned_units:
   - 흡수 연쇄
-  - 에르고딕 연쇄
   - 평균 첫 도달 시간과 귀환 시간
   - 가역 연쇄와 그래프 위의 걷기
 ---
