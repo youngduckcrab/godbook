@@ -11,7 +11,7 @@ requires: [mathematical-induction, fundamental-theorem-of-calculus-second-form, 
 proof: full
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "3.4절 General linear first-order systems, 식 (3.90), Lemma 3.11 과 그 증명 (p.83); 연습문제 3.26 (p.85), 3.30 (p.86)"
+    loc: "3.4절 General linear first-order systems, 식 (3.90), Lemma 3.11 과 그 증명 (p.83); 연습문제 3.26, 3.27 (p.85), 3.30 (p.86)"
     checked: original
     note: "출처 (3.90)(p.83)은 n 개의 해를 열로 하는 행렬의 행렬식을 Wronski determinant W(t) 라 부르고, Lemma 3.11(p.83)은 W(t) = W(t₀)exp(∫_{t₀}^t tr(A(s))ds) 를 진술하며 이것을 Abel's identity 또는 Liouville's formula 라 부른다. (3)의 식이 그것이다. 출처의 증명은 Π(t + ε, t) = I + A(t)ε + o(ε) 와 연습문제 3.26(p.85)의 det(I + εA + o(ε)) = 1 + ε tr(A) + o(ε)(힌트: 조르당 표준형)로 Ẇ = tr(A)W 를 얻은 뒤 'This equation is separable' 이라 하고 끝낸다. 이 항목은 (2)를 행렬값 함수의 행렬식의 도함수(한 행씩 미분한 행렬의 행렬식의 합)와 행렬식의 행마다의 선형성·같은 두 행 조건으로 증명하고, (3)은 W 가 0 이 될 수 있으므로 변수분리 대신 1단원의 동차 1계 선형 방정식의 해의 식으로 얻는다. 출처 연습문제 3.30(p.86)은 힌트로 (3.91)을 쓰라고 한다. 이 항목은 출처의 W(t) 를 det X(t) 로 쓴다. 반례 '실수 전체에서는 행렬해가 될 수 없는 행렬값 함수'의 계수 A(t) = X′(t)X(t)⁻¹ 는 출처 p.83 이 n 개의 일차독립인 해가 방정식을 A(t) = U̇(t)U(t)⁻¹ 로 정한다고 적는 것과 같은 계산이다. 예시 '행렬해를 구하지 않고 얻는 행렬식'의 계수의 대각성분 t 는 출처 연습문제 3.27(p.85)의 A(t) 의 대각성분과 같다."
   - ref: lebl-diffyqs

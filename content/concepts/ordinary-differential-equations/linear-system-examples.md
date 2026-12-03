@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, interval, real-valued-function, derivative, d
 proof: full
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "3.4절 General linear first-order systems, 식 (3.84)–(3.86) 의 예 (p.82), 식 (3.90) 앞 문단 (p.83), 연습문제 3.27, 3.28 (p.85)"
+    loc: "3.4절 General linear first-order systems, 식 (3.84)–(3.86) 의 예 (p.82), 식 (3.90) 앞 문단 (p.83), Theorem 3.12 뒤 문단과 reduction of order 의 예 (pp.84–85), 연습문제 3.27, 3.28 (p.85)"
     checked: original
-    note: "(1)은 출처 p.82 의 예 ẋ₁ = x₁ + t x₂, ẋ₂ = 2x₂ 와 같은 발상이다. 두 식 가운데 둘째 성분만 든 식을 먼저 풀고 그 해를 첫째 식에 넣어 Π(t, t₀) 의 열을 구한다. 이 항목의 계수는 첫째 행이 (1, exp(t)), 둘째 행이 (0, 0) 인 행렬이다. (2)의 계수는 기본해 행렬 X 를 먼저 정하고 A(t) = X′(t)X(t)⁻¹ 로 얻은 것인데, 출처 p.83 이 n 개의 일차독립인 해가 방정식을 A(t) = U̇(t)U(t)⁻¹ 로 정한다고 적는 것과 같은 계산이다. 출처 연습문제 3.27, 3.28(p.85)은 주어진 A(t) 의 Π(t, t₀) 를 구하라는 것이고, (1)(i), (2)(ii)가 같은 종류의 계산이다. 직관의 첫 문장은 출처 p.84 가 n = 1 을 빼면 선형 연립 방정식을 푸는 일반적인 방법은 없다고 적는 것과 같은 말이다."
+    note: "(1)은 출처 p.82 의 예 ẋ₁ = x₁ + t x₂, ẋ₂ = 2x₂ 와 같은 발상이다. 두 식 가운데 둘째 성분만 든 식을 먼저 풀고 그 해를 첫째 식에 넣어 Π(t, t₀) 의 열을 구한다. 이 항목의 계수는 첫째 행이 (1, exp(t)), 둘째 행이 (0, 0) 인 행렬이다. (2)의 계수는 기본해 행렬 X 를 먼저 정하고 A(t) = X′(t)X(t)⁻¹ 로 얻은 것인데, 출처 p.83 이 n 개의 일차독립인 해가 방정식을 A(t) = U̇(t)U(t)⁻¹ 로 정한다고 적는 것과 같은 계산이다. 출처 연습문제 3.27, 3.28(p.85)은 주어진 A(t) 의 Π(t, t₀) 를 구하라는 것이고, (1)(i), (2)(ii)가 같은 종류의 계산이다. 직관의 첫 문장은 출처 p.84 가 n = 1 을 빼면 선형 연립 방정식을 푸는 일반적인 방법은 없다고 적는 것과 같은 말이다. 같은 쪽의 reduction of order 와 그 예(pp.84–85, 계수의 첫째 행 (t², −1), 둘째 행 (2t, 0))도 바꾼 방정식에서 둘째 성분만 든 식 ẏ₂ = t²y₂ 를 먼저 풀고 첫째 성분을 적분해 둘째 해를 얻는데, (1)과 같은 발상이다."
   - ref: lebl-diffyqs
     loc: "3.9.2소절 Variation of parameters 의 Example 3.9.4 (p.185)"
     checked: original

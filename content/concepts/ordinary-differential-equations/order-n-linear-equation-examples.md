@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, interval, real-valued-function, continuous-fu
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "2.1절 Second-order linear ODEs, y″ − 2x⁻²y = 0 의 예와 reduction of order method 의 예 (pp.81–82); 2.1.1소절 Exercises, 연습문제 2.1.5–2.1.7 과 그 사이의 Euler's equations 문단 (pp.82–83)"
+    loc: "2.1절 Second-order linear ODEs, y″ − 2x⁻²y = 0 의 예와 reduction of order method 의 예 (pp.81–82); 2.1.1소절 Exercises, 연습문제 2.1.5–2.1.7 과 그 사이의 Euler's equations 문단, 연습문제 2.1.105 (pp.82–83)"
     checked: original
-    note: "출처(p.82)는 ax²y″ + bxy′ + cy = 0 꼴을 Euler's equations 또는 Cauchy–Euler equations 라 부르고 y = x^r 을 넣어 r 을 구한다고 적으며, x ≥ 0 을 가정하라고 한다. 연습문제 2.1.6(p.83)은 (b − a)² − 4ac > 0 일 때 일반해의 공식을, 2.1.7 은 (b − a)² − 4ac = 0 일 때 둘째 해 x^r ln x 를 써서 일반해를 구하게 한다. (1)은 a = 1 로 나눈 그 방정식을 ℝ_{>0} 위에서 다루며, (b − 1)² − 4c 가 출처의 판별식이다. 연습문제 2.1.5(p.82)의 x²y″ − xy′ = 0 은 b = −1, c = 0 인 경우이다. 출처(p.81)의 y″ − 2x⁻²y = 0 의 해 x², 1/x 는 (1)에서 b = 0, c = −2 인 경우이고, 확인 질문 '$y'' - 2t^{-2}y = 0$의 해 공간의 기저는 무엇인가?'가 그 방정식이다. 출처(p.82)의 reduction of order method 의 예 y″ + x⁻¹y′ − x⁻²y = 0 의 해 x, 1/x 는 b = 1, c = −1 인 경우이다."
+    note: "출처(p.82)는 ax²y″ + bxy′ + cy = 0 꼴을 Euler's equations 또는 Cauchy–Euler equations 라 부르고 y = x^r 을 넣어 r 을 구한다고 적으며, x ≥ 0 을 가정하라고 한다. 연습문제 2.1.6(p.83)은 (b − a)² − 4ac > 0 일 때 일반해의 공식을, 2.1.7 은 (b − a)² − 4ac = 0 일 때 둘째 해 x^r ln x 를 써서 일반해를 구하게 한다. (1)은 a = 1 로 나눈 그 방정식을 ℝ_{>0} 위에서 다루며, (b − 1)² − 4c 가 출처의 판별식이다. 연습문제 2.1.5(p.82)의 x²y″ − xy′ = 0 은 b = −1, c = 0 인 경우이다. 출처(p.81)의 y″ − 2x⁻²y = 0 의 해 x², 1/x 는 (1)에서 b = 0, c = −2 인 경우이고, 확인 질문 '$y'' - 2t^{-2}y = 0$의 해 공간의 기저는 무엇인가?'가 그 방정식이다. 출처(p.82)의 reduction of order method 의 예 y″ + x⁻¹y′ − x⁻²y = 0 의 해 x, 1/x 는 b = 1, c = −1 인 경우이다. (2)는 출처 연습문제 2.1.105(p.83)가 해 e^x, e^{2x} 를 갖는 방정식을 y″ + Ay′ + By = 0 꼴에 두 해를 넣어 A, B 를 풀어 찾게 하는 것과 같은 물음(해 둘에서 방정식을 되찾기)이다."
   - ref: teschl-ode-dynamical-systems
-    loc: "3.5절 Linear equations of order n, 식 (3.111)–(3.113)과 그 예 (p.88); Problem 3.32 (p.89)"
+    loc: "3.5절 Linear equations of order n, 식 (3.111)–(3.113)과 그 예 (p.88); Problem 3.32 (p.89); 3.3절 Problem 3.19 (p.79)"
     checked: original
-    note: "출처 (3.111)(p.88)은 n 개의 일차독립인 해가 방정식 (3.102)를 하나로 정한다고 적고, 2계의 예 (3.112)–(3.113)에서 q₁ = −Ẇ(φ₁, φ₂)/W(φ₁, φ₂), q₀ = W(φ̇₁, φ̇₂)/W(φ₁, φ₂) 를 얻는다. (2)가 그 2계의 경우이고, 이 항목은 계수가 연속이 되도록 두 함수의 이계 도함수가 연속이고 론스키안이 어디서도 0 이 아니라는 가정을 진술에 두었다. 출처 Problem 3.32 (ii)(p.89)의 t²ẍ − 3tẋ + 4x = 0, φ₁ = t² 은 (1)에서 b = −3, c = 4 인 중근 r = 2 의 경우이고, 예시 '중근을 갖는 $t^2y'' - 3ty' + 4y = 0$'이 그 방정식이다."
+    note: "출처 (3.111)(p.88)은 n 개의 일차독립인 해가 방정식 (3.102)를 하나로 정한다고 적고, 2계의 예 (3.112)–(3.113)에서 q₁ = −Ẇ(φ₁, φ₂)/W(φ₁, φ₂), q₀ = W(φ̇₁, φ̇₂)/W(φ₁, φ₂) 를 얻는다. (2)가 그 2계의 경우이고, 이 항목은 계수가 연속이 되도록 두 함수의 이계 도함수가 연속이고 론스키안이 어디서도 0 이 아니라는 가정을 진술에 두었다. 출처 Problem 3.32 (ii)(p.89)의 t²ẍ − 3tẋ + 4x = 0, φ₁ = t² 은 (1)에서 b = −3, c = 4 인 중근 r = 2 의 경우이고, 예시 '중근을 갖는 $t^2y'' - 3ty' + 4y = 0$'이 그 방정식이다. 출처 Problem 3.19(p.79)는 t > 0 에서 ẍ + (c₁/t)ẋ + (c₀/t²)x = 0 을 Euler equation 이라 부르고 τ = log(t) 로 바꿔 풀고 c₀, c₁ 에 따른 해를 따지게 하는데, (1)과 같은 방정식(b = c₁, c = c₀)이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토와 지휘자 확인(Teschl Thm 3.13 앞 문장 원문 대조, 오일러 방정식 중근의 론스키안 t^{2r−1} 재계산). 독립 검토 없음."
 added: 2026-12-03

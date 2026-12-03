@@ -11,11 +11,11 @@ requires: [interval, real-valued-function, real-function-space, vector-space, su
 proof: full
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "3.5절 Linear equations of order n, 식 (3.102), (3.103)과 그 사이의 문장 (p.87)"
+    loc: "3.5절 Linear equations of order n, 식 (3.102), (3.103)과 그 사이의 문장 (p.87); 3.3절 Linear autonomous equations of order n, 식 (3.49), (3.50)과 그 사이의 문장 (p.74)"
     checked: original
-    note: "출처는 (3.102)(p.87) 다음에 'Again the solutions form an n dimensional vector space since a solution is uniquely determined by the initial conditions (3.103)' 이라고 한 문장으로 적는다. 이 항목은 그 문장을 (3)의 초깃값 사상이 동형사상이라는 것으로 진술하고, 해를 도함수를 늘어놓은 곡선으로 보내는 사상 (2)와 선형 연립 방정식의 해 공간으로 증명한다."
+    note: "출처는 (3.102)(p.87) 다음에 'Again the solutions form an n dimensional vector space since a solution is uniquely determined by the initial conditions (3.103)' 이라고 한 문장으로 적는다. 이 항목은 그 문장을 (3)의 초깃값 사상이 동형사상이라는 것으로 진술하고, 해를 도함수를 늘어놓은 곡선으로 보내는 사상 (2)와 선형 연립 방정식의 해 공간으로 증명한다. 출처 3.3절(p.74)도 상수계수 방정식 (3.49)에 대하여 같은 문장을 초깃값 (3.50)으로 적는다."
   - ref: lebl-diffyqs
-    loc: "2.1절 Second-order linear ODEs, Theorem 2.1.3과 그 뒤의 예 (p.81); 2.3절 Higher-order linear ODEs, 2.3.1소절 Linear independence의 정의 (p.90), Theorem 2.3.3 (p.92), 2.3.2소절 첫 문단 (p.92); 2.5.1소절 Theorem 2.5.1 (p.104); 연습문제 2.1.5–2.1.6 (pp.82–83)"
+    loc: "2.1절 Second-order linear ODEs, Theorem 2.1.3과 그 뒤의 예 (p.81); 2.3절 Higher-order linear ODEs, 2.3.1소절 Linear independence의 정의 (p.90), Theorem 2.3.3 (p.92), 2.3.2소절 첫 문단 (p.92); 2.5.1소절 Theorem 2.5.1 (p.104); 연습문제 2.1.5–2.1.6 (pp.82–83), 2.3.9 (p.94)"
     checked: original
     note: "출처 Theorem 2.1.3(p.81)은 연속인 p, q 의 (2.2)의 일차독립인 두 해 y₁, y₂ 가 있으면 다른 모든 해가 C₁y₁ + C₂y₂ 꼴이라 하고, Theorem 2.3.3(p.92)은 (2.4)의 n 개의 일차독립인 해로 같은 것을 진술한다. 출처는 두 정리 다음에 증명을 두지 않고, 두 정리의 진술에는 해가 정의된 구간이 없다. 이 항목은 (4)의 (iii)과 기저의 정의로 구간 I 위의 해에 대해 진술한다. 2.3.1소절(p.90)의 일차독립의 정의('the equation must hold for all x')는 선형대수 강의의 일차독립의 정의를 실함수의 벡터공간에 쓴 것과 같다. 2.3.2소절 첫 문단(p.92)의 'If the equation is n th -order, we need to find n linearly independent solutions' 는 dim 𝒩 = n 과 (4)의 (iii)에 해당한다. Theorem 2.5.1(p.104)은 일반해가 동차 방정식의 일반해와 특수해의 합이라 하고, (5)가 그것을 구간 I 위에서 진술한다. 예시 '$y'' - 6t^{-2}y = 0$의 해 공간'은 출처 2.1절(p.81)의 예 y″ − 2x⁻²y = 0 과 그 두 해 x², 1/x 와 같은 종류(오른쪽 계수만 다른 거듭제곱 해)이고, 그 방정식에 t² 을 곱한 t²y″ − 6y = 0 은 연습문제 2.1.5–2.1.6(pp.82–83)의 Euler's equations 의 꼴이다. 반례 '$t$와 $t^2$은 같은 2계 방정식의 해가 될 수 없다'의 두 함수는 출처 연습문제 2.3.9(p.94)가 일차독립을 묻는 x, x², x⁴ 가운데 두 개이다."
 status: reviewed

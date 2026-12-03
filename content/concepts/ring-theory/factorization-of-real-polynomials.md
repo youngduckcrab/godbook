@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 2.2.3소절(p.87)은 실수 계수 이차방정식 ar² + br + c = 0 의 근이 b² − 4ac < 0 일 때 α ± iβ 꼴의 쌍으로 나온다고 근의 공식으로 보이고, 2.3.2소절(p.93)은 n계 방정식에서 'Complex roots always come in pairs r = α ± iβ' 라고 증명 없이 적는다. 이 항목의 (4)의 (iv)가 그 문장이다. 출처 Example 2.3.5(p.94)는 특성방정식을 ((r − 1)² + 1)² = 0 으로 인수분해하고 근을 1 ± i(중복도 2)라 적는데, 이 항목의 (2)의 (X − a)² + b² 꼴의 거듭제곱이다. 출처 6.1.3소절(p.298)은 부분분수를 쓰려면 분모를 'linear and quadratic terms' 로 인수분해해야 한다고 적는다. 이 항목은 그 두 문장이 기대는 사실, 곧 실계수 다항식이 일차식과 근이 없는 이차식의 거듭제곱들의 곱이라는 것을 (2)와 (3)으로 진술하고 증명한다. 증명은 다항식환과 체 강의의 기약 다항식으로의 분해와 복소수체가 대수적으로 닫혀 있다는 것으로 한다."
   - ref: judson-abstract-algebra
-    loc: "17.3절 Irreducible Polynomials, Example 17.11 (p.215); 21.1절 Extension Fields, Example 21.14 (p.264)"
+    loc: "17.3절 Irreducible Polynomials, Example 17.11 (p.215); 21.1절 Extension Fields, Example 21.14 (p.264); 23.3절 Applications, Example 23.33 (p.306), Theorem 23.34 증명 뒤 문단 (p.307)"
     checked: original
-    note: "출처 Example 17.11(p.215)과 Example 21.14(p.264)는 x² + 1 이 실수 위에서 기약이라고 적는다. 이 항목의 (1)은 그것을 b ≠ 0 인 (X − a)² + b² 로 넓혀 증명하고, (2)는 실수 위의 모닉 기약 다항식이 일차식과 이 꼴의 이차식뿐이라는 것을 진술한다. 출처는 다항식을 x 로, 이 사이트는 부정원을 X 로 쓴다."
+    note: "출처 Example 17.11(p.215)과 Example 21.14(p.264)는 x² + 1 이 실수 위에서 기약이라고 적는다. 이 항목의 (1)은 그것을 b ≠ 0 인 (X − a)² + b² 로 넓혀 증명하고, (2)는 실수 위의 모닉 기약 다항식이 일차식과 이 꼴의 이차식뿐이라는 것을 진술한다. 출처 Example 23.33(p.306)은 실근이 셋인 유리수 계수 5차 다항식의 남은 두 근이 'must be complex conjugates' 라고 적는데, (4)의 (iv)를 쓰는 곳이다. Theorem 23.34(대수학의 기본정리) 증명 뒤 문단(p.307)은 'every polynomial of odd degree has a real root' 를 보이려면 해석학의 완비성 공리가 필요하다고 적는다. 차수가 홀수인 실계수 다항식이 근을 갖는지 묻는 이 항목의 둘째 확인 질문이 같은 사실을 묻는다. 출처는 다항식을 x 로, 이 사이트는 부정원을 X 로 쓴다."
 status: reviewed
 review_note: "2026-12-02 자기 검토와 지휘자의 확인(그론월의 연속 가정과 L = 0 경우, 인수분해의 강한 귀납). 자기 검토에서 경계 경우의 문장과 메모를 고쳤다."
 added: 2026-12-02
