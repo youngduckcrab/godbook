@@ -10,7 +10,6 @@ status: in-progress
 planned_units:
   - n계 선형 방정식과 론스키안
   - 상수계수 선형 방정식
-  - 행렬 지수와 상수계수 연립
   - 안정성 기초
 ---
 
