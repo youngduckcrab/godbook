@@ -11,9 +11,9 @@ requires: [set, function, real-number-arithmetic, absolute-value, extended-nonne
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: 11.5절 Mean First Passage Time 의 식 (11.2)–(11.4) 앞뒤 (p.454–455); 11.2절 연습문제 24 (a) (p.427) 와 34 (p.431); 12.2절 Gambler's Ruin 의 q_k 의 관계식 (p.487)
+    loc: 11.5절 Mean First Passage Time 의 식 (11.2)–(11.4) 앞뒤 (p.454–455); 11.2절 연습문제 24 (a), 26 (p.427) 와 34 (p.431); 12.2절 Gambler's Ruin 의 q_k 의 관계식 (p.487)
     checked: original
-    note: "출처는 11.5절(p.454–455)에서 평균 첫 도달 시간 m_ij 를 'take the expected number of steps required given the outcome of the first step, multiply by the probability that this outcome occurs, and add' 로 계산해 m_ij = p_ij + Σ_{k≠j} p_ik(m_kj + 1) 과 식 (11.2) m_ij = 1 + Σ_{k≠j} p_ik m_kj 를 얻고, 평균 귀환 시간에 대해 식 (11.3)–(11.4) 를 같은 방법으로 얻는다. 이 항목의 (3)이 A = {j} 일 때 이 식들이다. 출처는 그 문단에서 m_kj 를 실수로 놓고 계산한다. 이 항목은 (3)을 [0, ∞]에서 먼저 세우고 (2)로 유한함을 얻는다. 흡수 확률에 대해서는 11.2절 연습문제 34(p.431)가 b_ij = p_ij + Σ_k p_ik b_kj(합은 일시 상태 s_k 에 대해)를 세우고 행렬 꼴로 B = NR 을 이끌게 하는데, 그 식이 이 항목의 (1)이다. 연습문제 24 (a)(p.427)의 w_x = p w_{x+1} + q w_{x−1} 과 12.2절(p.487)의 q_k = p q_{k+1} + q q_{k−1} 도 같은 꼴의 식이다."
+    note: "출처는 11.5절(p.454–455)에서 평균 첫 도달 시간 m_ij 를 'take the expected number of steps required given the outcome of the first step, multiply by the probability that this outcome occurs, and add' 로 계산해 m_ij = p_ij + Σ_{k≠j} p_ik(m_kj + 1) 과 식 (11.2) m_ij = 1 + Σ_{k≠j} p_ik m_kj 를 얻고, 평균 귀환 시간에 대해 식 (11.3)–(11.4) 를 같은 방법으로 얻는다. 이 항목의 (3)이 A = {j} 일 때 이 식들이다. 출처는 그 문단에서 m_kj 를 실수로 놓고 계산한다. 이 항목은 (3)을 [0, ∞]에서 먼저 세우고 (2)로 유한함을 얻는다. 흡수 확률에 대해서는 11.2절 연습문제 34(p.431)가 b_ij = p_ij + Σ_k p_ik b_kj(합은 일시 상태 s_k 에 대해)를 세우고 행렬 꼴로 B = NR 을 이끌게 하는데, 그 식이 이 항목의 (1)이다. 연습문제 24 (a)(p.427)의 w_x = p w_{x+1} + q w_{x−1} 과 12.2절(p.487)의 q_k = p q_{k+1} + q q_{k−1} 도 같은 꼴의 식이다. 11.2절 연습문제 26(p.427)은 술 취한 사람의 걸음에서 흡수까지의 시간의 기댓값 f(x) 가 f(0) = f(n) = 0 과 f(x) = (1/2)f(x − 1) + (1/2)f(x + 1) + 1 을 만족한다는 것을 보이라고 하는데, 이것은 (3)을 그 연쇄에 쓴 것이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토와 지휘자의 확인(기록 대조, 예시의 N_A, N_A c, P(T > k) 를 sympy로 재계산). 경계 경우(시각 0, k = 0, p = 0)에서 거짓이던 설명 문장 5건과 기호 하나를 자기 검토에서 고쳤다."
 added: 2026-12-03

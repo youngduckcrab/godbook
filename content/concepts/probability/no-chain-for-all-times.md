@@ -11,9 +11,9 @@ requires: [function, cartesian-product, finite-set, countably-infinite-set, real
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: 11.1절 Introduction, 소절 Examples 의 Example 11.5 (p.409–410), 11.1절 연습문제 3 (p.414), 연습문제 7 (p.414)
+    loc: 11.1절 Introduction, 소절 Examples 의 Example 11.5 (p.409–410), 11.1절 연습문제 3 (p.414), 연습문제 7 (p.414); 11.3절 연습문제 14 (p.444)
     checked: original
-    note: "출처 Example 11.5(p.409–410)는 세 마리 말의 경주에서 한 말이 확률 1/2, 1/4, 1/4 로 1등, 2등, 3등을 하고 'independent of the outcome of any previous race' 인 과정을 'We have an independent trials process, but it can also be considered from the point of view of Markov chain theory' 라 하고, 모든 행이 (.5, .25, .25) 인 전이행렬을 적는다. (1)은 이 말을 거꾸로, 모든 행이 v 인 전이행렬과 처음 분포 v 의 마르코프 연쇄가 서로 독립이고 같은 분포를 갖는 함수의 열이라는 것으로 진술한 것이다. 출처는 연쇄를 시각의 끝 없이 이어지는 과정으로 말하고 그것이 놓인 확률공간을 세우지 않는다. (2)는 이 사이트의 이산 확률공간 위에서는 그런 과정을 모든 시각에 걸쳐 실을 수 없다는 것이다. 11.1절 연습문제 3(p.414)은 Example 11.5 의 P, P², P³ 와 Pⁿ 을 묻는다. 연습문제 7(p.414)은 전이행렬 I_2 와 행이 (0, 1), (1, 0) 인 전이행렬의 거듭제곱을 묻는다. (3)의 (ii)의 전이행렬과 반례 '상태가 번갈아 바뀌는 연쇄' 의 전이행렬은 이 둘이다."
+    note: "출처 Example 11.5(p.409–410)는 세 마리 말의 경주에서 한 말이 확률 1/2, 1/4, 1/4 로 1등, 2등, 3등을 하고 'independent of the outcome of any previous race' 인 과정을 'We have an independent trials process, but it can also be considered from the point of view of Markov chain theory' 라 하고, 모든 행이 (.5, .25, .25) 인 전이행렬을 적는다. (1)은 이 말을 거꾸로, 모든 행이 v 인 전이행렬과 처음 분포 v 의 마르코프 연쇄가 서로 독립이고 같은 분포를 갖는 함수의 열이라는 것으로 진술한 것이다. 출처는 연쇄를 시각의 끝 없이 이어지는 과정으로 말하고 그것이 놓인 확률공간을 세우지 않는다. (2)는 이 사이트의 이산 확률공간 위에서는 그런 과정을 모든 시각에 걸쳐 실을 수 없다는 것이다. 11.1절 연습문제 3(p.414)은 Example 11.5 의 P, P², P³ 와 Pⁿ 을 묻는다. 연습문제 7(p.414)은 전이행렬 I_2 와 행이 (0, 1), (1, 0) 인 전이행렬의 거듭제곱을 묻는다. (3)의 (ii)의 전이행렬(r = 2 인 경우)과 반례 '상태가 번갈아 바뀌는 연쇄' 의 전이행렬은 이 둘이다. 11.3절 연습문제 14(p.444)는 'Consider an independent trials process to be a Markov chain whose states are the possible outcomes of the individual trials' 라 하고 그 고정 확률벡터와 정칙 여부를 묻으며 Example 11.5 로 보이라고 한다. 독립 시행을 모든 행이 같은 전이행렬의 연쇄로 보는 (1)과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 예의 수치(오즈의 uP = (5/12, 1/6, 5/12), 맑은 날을 피하는 27/64, 하버드 손자의 7/10)를 다시 계산해 표본 확인했다."
 added: 2026-12-03

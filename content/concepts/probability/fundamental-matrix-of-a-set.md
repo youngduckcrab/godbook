@@ -11,9 +11,9 @@ requires: [mathematical-induction, real-number-arithmetic, finite-sum-of-vectors
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: 11.2절 Absorbing Markov Chains, 소절 The Fundamental Matrix 의 Theorem 11.4 와 그 증명 (p.418), Definition 11.3 과 Example 11.14 (p.419)
+    loc: 11.2절 Absorbing Markov Chains, 소절 The Fundamental Matrix 의 Theorem 11.4 와 그 증명 (p.418), Definition 11.3 과 Example 11.14 (p.419), 연습문제 22 (p.426), 연습문제 34 (p.431); 11.1절 연습문제 7 (p.414)
     checked: original
-    note: "출처의 Theorem 11.4 는 흡수 연쇄에서 I − Q 가 역행렬 N 을 갖고 N = I + Q + Q^2 + ⋯ 이며 N 의 ij 성분이 s_i 에서 시작해 흡수되기 전 s_j 에 있는 횟수의 기댓값이라는 것이다(p.418). 증명의 앞부분은 (I − Q)x = 0 이면 x = Qx 이고 따라서 x = Q^n x 이며 Q^n → 0 이므로 x = 0 이라는 것으로 가역을 보이고, (I − Q)(I + Q + ⋯ + Q^n) = I − Q^{n+1} 에서 n → ∞ 로 N = I + Q + Q^2 + ⋯ 를 얻는다(p.418). Definition 11.3(p.419)은 흡수 연쇄의 N = (I − Q)^{-1} 을 'fundamental matrix' 라 부르고, Example 11.14(p.419)는 술 취한 사람의 걸음의 N 을 계산한다. 이 항목은 흡수 상태의 집합 대신 가정 (H)를 만족하는 아무 집합 A 에 대해 N_A 를 정의하며, 방문 횟수의 해석은 싣지 않는다. 가역과 급수의 합은 이 사이트의 '거듭제곱이 영행렬로 가는 행렬의 노이만 급수' 항목에서 인용하고, 그 항목의 증명이 출처의 위 논법과 같다."
+    note: "출처의 Theorem 11.4 는 흡수 연쇄에서 I − Q 가 역행렬 N 을 갖고 N = I + Q + Q^2 + ⋯ 이며 N 의 ij 성분이 'the expected number of times the chain is in state s_j, given that it starts in state s_i' 이고 i = j 이면 처음 상태도 센다는 것이다(p.418). 증명의 앞부분은 (I − Q)x = 0 이면 x = Qx 이고 따라서 x = Q^n x 이며 Q^n → 0 이므로 x = 0 이라는 것으로 가역을 보이고, (I − Q)(I + Q + ⋯ + Q^n) = I − Q^{n+1} 에서 n → ∞ 로 N = I + Q + Q^2 + ⋯ 를 얻는다(p.418). Definition 11.3(p.419)은 흡수 연쇄의 N = (I − Q)^{-1} 을 'fundamental matrix' 라 부르고, Example 11.14(p.419)는 술 취한 사람의 걸음의 N 을 계산한다. 이 항목은 흡수 상태의 집합 대신 가정 (H)를 만족하는 아무 집합 A 에 대해 N_A 를 정의하며, 방문 횟수의 해석은 싣지 않는다. 가역과 급수의 합은 이 사이트의 '거듭제곱이 영행렬로 가는 행렬의 노이만 급수' 항목에서 인용하고, 그 항목의 증명이 출처의 위 논법과 같다. (4)의 (i)의 X = Q_A X + Y 꼴은 출처 11.2절 연습문제 34(p.431)가 흡수 확률에 대해 b_ij = p_ij + Σ_k p_ik b_kj 를 행렬로 쓰고 B = NR 을 끌어내라고 하는 것과 같은 발상이고, (4)의 (ii)의 X = XQ_A + Y 꼴은 연습문제 22(b), (c)(p.426)의 x = xQ + d 와 같은 꼴이다. 반례 '가정 (H)가 없으면 역행렬이 없다' 의 P = I₂ 는 11.1절 연습문제 7(p.414)의 첫째 행렬이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 유한열 항목 메모의 출처 주장('countabl' 등 세 검색어 22건)을 다시 찾아 표본 확인했다."
 added: 2026-12-03

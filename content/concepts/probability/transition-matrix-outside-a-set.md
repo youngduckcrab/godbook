@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: 11.2절 Absorbing Markov Chains, 소절 Canonical Form (p.416–417)
+    loc: 11.2절 Absorbing Markov Chains, 소절 Canonical Form (p.416–417); 11.3절 연습문제 1 (p.442)
     checked: original
-    note: "출처는 흡수 연쇄의 상태를 흡수하지 않는 상태(transient) t 개가 먼저, 흡수 상태 r 개가 나중에 오도록 번호를 다시 매기고, 전이행렬을 블록 꼴 (Q R; 0 I) 로 쓴다(p.416–417). 여기서 Q 는 t × t, R 은 영행렬이 아닌 t × r 행렬이다(p.417). 이어서 P^n 이 (Q^n *; 0 I) 꼴이고 'the entries of Q^n give the probabilities for being in each of the transient states after n steps for each possible transient starting state' 라고 적고, P^n 의 꼴은 'standard matrix algebra argument' 로 얻는다고만 한다(p.417). 출처의 r 은 흡수 상태의 개수이고 이 항목의 r 은 상태 전체의 개수이며, 이 항목의 t 가 출처의 t 에 해당한다. 이 항목은 번호를 다시 매기지 않고 A 밖의 상태를 크기순으로 나열해 Q_A, R_A 를 정하며, A 가 흡수 상태의 집합이라고 가정하지 않는다. (3)의 경로의 합과 (4)의 어림은 출처의 위 문장을 경로의 말로 진술하고 증명한 것이다."
+    note: "출처는 흡수 연쇄의 상태를 흡수하지 않는 상태(transient) t 개가 먼저, 흡수 상태 r 개가 나중에 오도록 번호를 다시 매기고, 전이행렬을 블록 꼴 (Q R; 0 I) 로 쓴다(p.416–417). 여기서 Q 는 t × t, R 은 영행렬이 아닌 t × r 행렬이다(p.417). 이어서 P^n 이 (Q^n *; 0 I) 꼴이고 'the entries of Q^n give the probabilities for being in each of the transient states after n steps for each possible transient starting state' 라고 적고, P^n 의 꼴은 'standard matrix algebra argument' 로 얻는다고만 한다(p.417). 출처의 r 은 흡수 상태의 개수이고 이 항목의 r 은 상태 전체의 개수이며, 이 항목의 t 가 출처의 t 에 해당한다. 이 항목은 번호를 다시 매기지 않고 A 밖의 상태를 크기순으로 나열해 Q_A, R_A 를 정하며, A 가 흡수 상태의 집합이라고 가정하지 않는다. (3)의 경로의 합과 (4)의 어림은 출처의 위 문장을 경로의 말로 진술하고 증명한 것이다. 확인 질문 '두 상태가 모두 반반으로 움직일 때 목적지가 상태 2 이면?' 의 P 는 11.3절 연습문제 1(a)(p.442)의 행렬과 같다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 유한열 항목 메모의 출처 주장('countabl' 등 세 검색어 22건)을 다시 찾아 표본 확인했다."
 added: 2026-12-03

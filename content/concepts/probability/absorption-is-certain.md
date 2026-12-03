@@ -11,7 +11,7 @@ requires: [set, set-operations, function, finite-set, subset-of-finite-set, incr
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: 11.2절 소절 Canonical Form (p.417), 소절 Probability of Absorption 의 Theorem 11.3 과 증명 (p.417–418)
+    loc: 11.2절 소절 Canonical Form (p.417), 소절 Probability of Absorption 의 Theorem 11.3 과 증명 (p.417–418); 11.3절 연습문제 33 (p.447)
     checked: original
     note: "출처 Theorem 11.3(p.417)은 흡수 연쇄에서 흡수될 확률이 1 이라고 하고 괄호 안에 'Qn → 0 as n → ∞' 라고 바꿔 적는다. 증명(p.417–418)은 일시 상태 s_j 마다 흡수 상태에 닿는 가장 적은 단계 수 m_j 와 그 단계 안에 닿지 못할 확률 p_j < 1 을 잡고, m = max m_j, p = max p_j 로 두어 'The probability of not being absorbed in m steps is less than or equal to p, in 2m steps less than or equal to p2, etc.' 라고 한 뒤 흡수되지 않을 확률이 단조감소라는 것으로 마친다. 이 항목의 (3)의 (ii)는 같은 기하 어림을 m 대신 r − 1 로 쓰는 밖에 머물 확률의 기하 어림의 (3)에서 얻고, 출처가 말로 넘기는 'm 단계마다 p 를 곱한다' 는 그 항목이 증명한다. 출처의 '흡수된다' 는 무한히 이어지는 과정을 전제한 말이고, 이 항목은 그 뜻을 '시각 n 까지 흡수되지 않을 확률이 0 으로 수렴한다' 로 진술한다. 소절 Canonical Form(p.417)은 P^n 의 모양에서 'the entries of Qn give the probabilities for being in each of the transient states after n steps for each possible transient starting state' 라고 읽어 내는데, 이 항목의 (2)의 (i)이 이것을 첫 도달 경로 공간의 사건과 n 단계 경로 공간의 사건의 확률이 같다는 꼴로 증명한다. 반례 '흡수 상태가 있어도 흡수되지 않을 확률이 남는 예' 의 연쇄는 11.3절 연습문제 33(p.447)이 찾으라고 하는 '흡수 연쇄도 에르고딕 연쇄도 아닌 연쇄' 의 하나이다."
 status: reviewed

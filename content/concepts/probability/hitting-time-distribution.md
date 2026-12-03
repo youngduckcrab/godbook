@@ -11,9 +11,9 @@ requires: [set, function, injective-surjective-bijective, adding-or-removing-an-
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: 11.2절 Absorbing Markov Chains, 소절 The Fundamental Matrix 의 Theorem 11.4 증명 (p.418), 소절 Absorption Probabilities 의 Theorem 11.6 증명 (p.420)
+    loc: 11.2절 Absorbing Markov Chains, 소절 The Fundamental Matrix 의 Theorem 11.4 증명 (p.418), 소절 Absorption Probabilities 의 Theorem 11.6 증명 (p.420); 11.1절 Example 11.4 (p.409)
     checked: original
-    note: "출처는 흡수 연쇄의 Theorem 11.4 증명(p.418)에서 시각 k 에 흡수하지 않는 상태 s_j 에 있을 확률을 q^{(k)}_{ij}(Q^k 의 ij 성분)라 적고 'These equations hold for k = 0 since Q^0 = I' 라 한다. Theorem 11.6 의 증명(p.420)은 B_ij = Σ_n Σ_k q^{(n)}_{ik} r_{kj} 라는 등식으로 시작하는데, 그 항 q^{(n)}_{ik} r_{kj} 를 k 에 대해 더한 것이 이 항목의 (3)의 (Q_A^n R_A) 성분이다. 흡수 연쇄에서는 흡수 상태에서 나오지 않으므로 '시각 k 에 s_j 에 있다'와 이 항목의 '도달 시각이 k 보다 크고 시각 k 의 상태가 s_j 이다'가 같은 경로들을 가리킨다. 이 항목은 흡수 상태가 아닐 수도 있는 집합 A 에 대해 뒤의 꼴로 진술하고, 첫 도달 경로 공간 위의 확률로 증명한다."
+    note: "출처는 흡수 연쇄의 Theorem 11.4 증명(p.418)에서 시각 k 에 흡수하지 않는 상태 s_j 에 있을 확률을 q^{(k)}_{ij}(Q^k 의 ij 성분)라 적고 'These equations hold for k = 0 since Q^0 = I' 라 한다. Theorem 11.6 의 증명(p.420)은 B_ij = Σ_n Σ_k q^{(n)}_{ik} r_{kj} 라는 등식으로 시작하는데, 그 항 q^{(n)}_{ik} r_{kj} 를 k 에 대해 더한 것이 이 항목의 (3)의 (Q_A^n R_A) 성분이다. 흡수 연쇄에서는 흡수 상태에서 나오지 않으므로 '시각 k 에 s_j 에 있다'와 이 항목의 '도달 시각이 k 보다 크고 시각 k 의 상태가 s_j 이다'가 같은 경로들을 가리킨다. 이 항목은 흡수 상태가 아닐 수도 있는 집합 A 에 대해 뒤의 꼴로 진술하고, 첫 도달 경로 공간 위의 확률로 증명한다. 예시 '두 상태에서 도달 시각은 기하분포' 의 P 는 출처 11.1절 Example 11.4(p.409)의 두 상태 행렬이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토와 지휘자의 확인(기록 대조, 예시의 N_A, N_A c, P(T > k) 를 sympy로 재계산). 경계 경우(시각 0, k = 0, p = 0)에서 거짓이던 설명 문장 5건과 기호 하나를 자기 검토에서 고쳤다."
 added: 2026-12-03

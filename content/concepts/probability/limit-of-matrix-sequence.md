@@ -10,9 +10,9 @@ summary: 같은 크기의 행렬의 열이 어떤 행렬로 수렴한다는 것�
 requires: [sequence, limit-of-sequence, limit-is-unique, limit-of-sum-and-product, basic-limits, limits-preserve-inequalities, tail-of-a-sequence, series-and-partial-sums, series-indexed-from-zero, sum-over-a-finite-set, matrix, matrix-product, finite-sum-of-vectors, real-function-space, stochastic-matrix, mathematical-induction, real-number-arithmetic, power-of-linear-map, invertible-matrix]
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: 11.2절 Absorbing Markov Chains, Theorem 11.3 과 Theorem 11.4 (p.417–418); 11.3절 Ergodic Markov Chains, Theorem 11.7 과 그 뒤 문단 (p.434); 11.4절 첫 문단 (p.447); 11.1절 연습문제 7 (p.414)
+    loc: 11.2절 Absorbing Markov Chains, Theorem 11.3 과 Theorem 11.4 (p.417–418); 11.3절 Ergodic Markov Chains, Theorem 11.7 과 그 뒤 문단 (p.434); 11.4절 첫 문단 (p.447); 11.1절 연습문제 7 (p.414); 11.3절 Example 11.16 (p.433), 소절 Regular Markov Chains 첫 문단 (p.434), 연습문제 6 (p.443)
     checked: original
-    note: "출처는 행렬열의 수렴을 정의하지 않고 Theorem 11.3(p.417)의 'Q^n → 0 as n → ∞', Theorem 11.4(p.418)의 'N = I + Q + Q^2 + · · ·', Theorem 11.7(p.434)의 'the powers P^n approach a limiting matrix W' 처럼 쓴다. Theorem 11.7 뒤 문단(p.434)은 P^n 의 수렴을 j번째 열 P^n y 의 수렴으로 바꾸어 생각하므로 성분마다(열마다)의 수렴으로 읽는다. 이 항목은 성분마다의 수렴을 정의로 두었고, (1)–(5)는 출처가 말없이 쓰는 사실을 이 정의에서 증명한 것이다. 반례 '거듭제곱이 수렴하지 않는 전이행렬' 의 행렬은 출처 11.1절 연습문제 7(p.414)이 P^n 을 구하라고 하는 둘째 행렬과 같다."
+    note: "출처는 행렬열의 수렴을 정의하지 않고 Theorem 11.3(p.417)의 'Q^n → 0 as n → ∞', Theorem 11.4(p.418)의 'N = I + Q + Q^2 + · · ·', Theorem 11.7(p.434)의 'the powers P^n approach a limiting matrix W' 처럼 쓴다. Theorem 11.7 뒤 문단(p.434)은 P^n 의 수렴을 j번째 열 P^n y 의 수렴으로 바꾸어 생각하므로 성분마다(열마다)의 수렴으로 읽는다. 이 항목은 성분마다의 수렴을 정의로 두었고, (1)–(5)는 출처가 말없이 쓰는 사실을 이 정의에서 증명한 것이다. 반례 '거듭제곱이 수렴하지 않는 전이행렬' 의 행렬은 출처 11.1절 연습문제 7(p.414)이 P^n 을 구하라고 하는 둘째 행렬과 같고, Example 11.16(p.433)의 P 와도 같다. 11.3절 연습문제 6(p.443)은 Example 11.4 의 행렬에서 a = b = 1 인 이 P 에 대해 'Show that P^n does not tend to a limit' 이라고 하고, 평균 A_n = (I + P + ⋯ + P^n)/(n + 1) 은 수렴한다는 것을 보이라고 한다. 예시 '성분이 바뀌는 전이행렬의 열' 의 극한 행렬은 11.3절 소절 Regular Markov Chains 첫 문단(p.434)이 흡수 연쇄의 예로 드는 P 와 같은 행렬이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 이름의 부정 주장('stochastic' 은 참고문헌 1건)을 출처 전체에서 다시 찾고, Hefferon 원본 경로를 커밋 a8f619d 의 파일과 대조해 표본 확인했다."
 added: 2026-12-03
