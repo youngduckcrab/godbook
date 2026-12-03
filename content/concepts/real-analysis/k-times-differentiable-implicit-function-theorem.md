@@ -11,9 +11,9 @@ requires: [mathematical-induction, real-number-arithmetic, matrix, matrix-produc
 proof: full
 sources:
   - ref: trench-real-analysis
-    loc: "6.4 The Implicit Function Theorem, Theorem 6.4.1, trench_real_analysis.tex:30052–30072; Example 6.4.8 뒤 문단과 Example 6.4.9, tex:30813–30860; 연습문제 6.4.17, tex:31090–31093"
+    loc: "6.4 The Implicit Function Theorem, Theorem 6.4.1, trench_real_analysis.tex:30052–30079; Example 6.4.8 뒤 문단과 Example 6.4.9, tex:30813–30860; 연습문제 6.4.17, tex:31090–31093"
     checked: original
-    note: "출처(tex:30813–30818)는 Theorem 6.4.1 이 정한 함수 u_1, …, u_m 이 f_1, …, f_m 이 고계 도함수를 가지면 고계 도함수를 갖고, (6.4.13)을 연쇄법칙으로 미분해 얻을 수 있다고 적으며 연습문제 6.4.17 을 가리킨다. 연습문제 6.4.17(tex:31090)은 Theorem 6.4.1 의 가정에 더해 F 가 S 에서 q계 이하의 모든 편도함수를 가지면 U = U(X) 가 N 에서 q계 이하의 모든 편도함수를 가짐을 보이라고 한다. 출처의 연습문제는 편도함수가 있다는 것만 말하고 그 연속을 말하지 않는다. 이 항목은 편도함수가 있고 연속인 판, 곧 'k번 연속미분가능'의 판만 진술하고 증명한다. 출처는 방법을 '(6.4.13)을 연쇄법칙으로 미분해'라고만 적고 증명은 연습문제로 둔다. 이 항목의 증명은 음함수 정리의 (3)의 식(출처의 (6.4.7)과 같은 꼴)을 행렬의 성분으로 적고 차수에 대한 귀납을 한다. 출처 Example 6.4.9(tex:30825–30860)는 두 식으로 정한 음함수의 일계 편도함수를 구한 뒤 'These can be differentiated as many times as we wish' 라 적고 이계 편도함수를 계산하는데, 예시 '$y\\exp y = x$의 음함수'에서 이계 편도함수를 계산하는 것과 같은 발상이다."
+    note: "출처(tex:30813–30818)는 Theorem 6.4.1 이 정한 함수 u_1, …, u_m 이 f_1, …, f_m 이 고계 도함수를 가지면 고계 도함수를 갖고, (6.4.13)을 연쇄법칙으로 미분해 얻을 수 있다고 적으며 연습문제 6.4.17 을 가리킨다. 연습문제 6.4.17(tex:31090)은 Theorem 6.4.1 의 가정에 더해 F 가 S 에서 q계 이하의 모든 편도함수를 가지면 U = U(X) 가 N 에서 q계 이하의 모든 편도함수를 가짐을 보이라고 한다. 출처의 연습문제는 편도함수가 있다는 것만 말하고 그 연속을 말하지 않는다. 이 항목은 편도함수가 있고 연속인 판, 곧 'k번 연속미분가능'의 판만 진술하고 증명한다. 출처는 방법을 '(6.4.13)을 연쇄법칙으로 미분해'라고만 적고 증명은 연습문제로 둔다. 이 항목의 증명은 음함수 정리의 (3)의 식(출처의 (6.4.7)과 같은 꼴)을 행렬의 성분으로 적고 차수에 대한 귀납을 한다. 출처 Example 6.4.9(tex:30822–30860)는 두 식으로 정한 음함수의 일계 편도함수를 구한 뒤 'These can be differentiated as many times as we wish' 라 적고 이계 편도함수를 계산하는데, 예시 '$y\\exp y = x$의 음함수'에서 이계 편도함수를 계산하는 것과 같은 발상이다."
   - ref: lebl-basic-analysis-2
     loc: "8.5절 Inverse and implicit function theorems, 8.5.1소절 Implicit function theorem, Theorem 8.5.6 (p.55)과 Remark 8.5.8 (p.57)"
     checked: original

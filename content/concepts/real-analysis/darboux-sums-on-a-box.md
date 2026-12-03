@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "출처(p.92)는 닫힌 직사각형 R ⊂ ℝⁿ 위의 유계함수 f 와 작은 직사각형이 R_1, …, R_N 인 분할 P 에 대해 m_i = inf{f(x) : x ∈ R_i}, M_i = sup{f(x) : x ∈ R_i}, L(P, f) = Σ_{i=1}^N m_iV(R_i), U(P, f) = Σ_{i=1}^N M_iV(R_i) 로 정의하고 lower Darboux sum, upper Darboux sum 이라 부른다. 이 항목은 작은 상자를 늘어놓지 않고 첨수 열 α 로 불러 첨수 열의 집합 Λ(𝐏) 위의 합으로 정의하며, 분할을 굵은 𝐏 로 쓴다. 출처 Proposition 10.1.2(p.92–93)는 모든 x ∈ R 에서 m ≤ f(x) ≤ M 이면 m V(R) ≤ L(P, f) ≤ U(P, f) ≤ M V(R) 이라고 진술하고, m ≤ m_i ≤ M_i ≤ M 과 Σ V(R_i) = V(R) 로 증명한다. 이 항목의 (4)가 그것이고 증명도 같다. 출처는 Σ V(R_i) = V(R) 을 독자에게 남기며, 이 항목은 그것을 상자의 분할 항목의 (4)로 인용한다."
   - ref: trench-real-analysis
-    loc: "7.1 Definition and Existence of the Multiple Integral, Definition 7.1.4, trench_real_analysis.tex:31600–31629; Theorem 7.1.3, trench_real_analysis.tex:31532–31535; Example 7.1.2, trench_real_analysis.tex:31692–31712; 7.1절 연습문제 2, trench_real_analysis.tex:32754–32758"
+    loc: "7.1 Definition and Existence of the Multiple Integral, Definition 7.1.4, trench_real_analysis.tex:31602–31629; Theorem 7.1.3, trench_real_analysis.tex:31532–31535; Example 7.1.2, trench_real_analysis.tex:31692–31712; 7.1절 연습문제 2, trench_real_analysis.tex:32754–32758"
     checked: original
     note: "Trench 의 Definition 7.1.4 는 상합을 S(P) = Σ_{j=1}^k M_jV(R_j), 하합을 s(P) = Σ_{j=1}^k m_jV(R_j) 로 쓴다. Example 7.1.2 는 [a, b] × [c, d] 위의 f(x, y) = x + y 에서 작은 직사각형 위의 최댓값과 최솟값을 모서리의 값 x_i + y_j, x_{i−1} + y_{j−1} 로 적는다. 예시 '세 좌표의 일차식'은 같은 발상(좌표마다 단조인 일차식이라 하한과 상한이 모서리에서의 값이다)이고, 7.1절 연습문제 2 의 (a)(줄 32754–32758, 일차식 3x + 2y 의 적분)도 일차식을 다룬다. 반례 '유계가 아닌 함수'는 Theorem 7.1.3(줄 31532–31535, 비퇴화 직사각형 위에서 유계가 아닌 함수는 적분가능하지 않다)과 같은 대상을 다룬다."
 status: reviewed

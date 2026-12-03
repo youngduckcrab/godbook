@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Proposition 10.1.5(p.93)는 세분 P̃ 에서 L(P, f) ≤ L(P̃, f), U(P̃, f) ≤ U(P, f) 를 진술하고, 증명(p.93–94)은 R̃_j ⊂ R_k 인 j 전체의 집합 I_k 로 Σ_k m_k V(R_k) = Σ_k Σ_{j∈I_k} m_k V(R̃_j) ≤ Σ_k Σ_{j∈I_k} m̃_j V(R̃_j) = Σ_j m̃_j V(R̃_j) 를 적는다. 이 항목의 (1)이 그것이고 증명도 같은 길이다. 출처의 I_k 와 그 두 등식, 마지막 등식에 필요한 '세분의 작은 직사각형이 정확히 하나의 I_k 에 든다'는 것은 이 항목에서 상자의 분할의 세분 항목의 (4), (5)로 인용한다. 출처 Proposition 10.1.6 의 증명(p.94–95)은 두 분할 P, Q 의 공통 세분 P̃ 로 L(P, f) ≤ L(P̃, f) ≤ U(P̃, f) ≤ U(Q, f) 를 얻는다. 이 항목의 (2)와 같고 증명도 같다. (3)과 같은 꼴의 부등식을 출처 Proposition 10.1.12 의 증명(p.96)이 공통 세분 P̃ 에서 U(P̃, f) − L(P̃, f) ≤ U(P, f) − L(Q, f) 로 쓴다."
   - ref: trench-real-analysis
-    loc: "7.1 Definition and Existence of the Multiple Integral, Theorem 7.1.7, trench_real_analysis.tex:31900–31913; 7.1절 연습문제 8, trench_real_analysis.tex:32838–32839"
+    loc: "7.1 Definition and Existence of the Multiple Integral, Lemma 7.1.6, trench_real_analysis.tex:31775–31797; Theorem 7.1.7, trench_real_analysis.tex:31900–31915; 7.1절 연습문제 8, trench_real_analysis.tex:32838–32839"
     checked: original
-    note: "Trench 의 Theorem 7.1.7 은 직사각형 위의 유계함수의 하적분이 상적분 이하라는 것이고, 증명은 연습문제 7.1.8 로 두고 3.2절의 Theorem 3.2.2 의 증명을 보라고 적는다. 그 앞 문단(줄 31900–31902)은 이 정리들이 Lemma 7.1.6 에서 나온다고 적는다. 이 항목의 (2)가 그 정리의 핵심 부등식이다."
+    note: "Trench 의 Theorem 7.1.7 은 직사각형 위의 유계함수의 하적분이 상적분 이하라는 것이고, 증명은 연습문제 7.1.8 로 두고 3.2절의 Theorem 3.2.2 의 증명을 보라고 적는다. 그 앞 문단(줄 31900–31902)은 이 정리들이 Lemma 7.1.6 에서 나온다고 적는다. 이 항목의 (2)가 그 정리의 핵심 부등식이다. Lemma 7.1.6(tex:31775–31797)의 첫 부등식 S(𝐏) ≥ S(𝐏′), s(𝐏) ≤ s(𝐏′)(𝐏′ 은 𝐏 의 각 P_j 에 점을 더한 분할)은 이 항목의 (1)의 (ii)와 같은 결론이다."
 status: reviewed
 review_note: "2026-12-02 자기 검토와 지휘자의 확인(경계 경우의 문장, 선택을 줄인 반례). 자기 검토에서 상수함수에서 거짓이던 문장 1건과 다른 항목 예시에 기대던 근거를 고쳤다."
 added: 2026-12-02

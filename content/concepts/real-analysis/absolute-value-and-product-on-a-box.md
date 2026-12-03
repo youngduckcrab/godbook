@@ -11,13 +11,13 @@ requires: [function, positive-and-negative-parts, real-number-arithmetic, real-o
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "10.4.2 소절, Corollary 10.4.4 의 (i)–(iii) (p.121); 10.4.3 소절, Exercise 10.4.2, Exercise 10.4.6 (p.121), Exercise 10.4.7 (p.122)"
+    loc: "10.4.2 소절, Corollary 10.4.4 의 (i)–(iii) (p.121); 10.4.3 소절, Exercise 10.4.2, Exercise 10.4.6 (p.121), Exercise 10.4.7, Exercise 10.4.12 (p.122)"
     checked: original
-    note: "(2)의 곱, (3)의 최대와 최소, (1)의 절댓값의 적분가능성은 출처 Corollary 10.4.4 의 (i)–(iii)(p.121)이다. 출처는 이 따름정리를 르베그 판정(Theorem 10.4.3) 바로 뒤에 두고 증명은 연습문제(10.4.2, 10.4.6, 10.4.7)에 있다고 적는다. Exercise 10.4.7(p.122)의 힌트는 f₊(x) = max(f(x), 0) 과 f₋(x) = max(−f(x), 0) 으로 |f| 를 나타내라는 것이다. 이 항목은 르베그 판정을 쓰지 않고, 작은 상자마다 두 점의 값의 차로 상한과 하한의 차를 비교해 (1)과 (2)를 먼저 증명한 뒤, (3)의 최대·최소와 양의 부분·음의 부분을 |f| 와 선형성으로 얻는다. 출처의 힌트와 순서가 거꾸로이다. 양의 부분과 음의 부분의 기호 f⁺, f⁻ 는 출처의 f₊, f₋ 를 위첨자로 쓴 것이다."
+    note: "(2)의 곱, (3)의 최대와 최소, (1)의 절댓값의 적분가능성은 출처 Corollary 10.4.4 의 (i)–(iii)(p.121)이다. 출처는 이 따름정리를 르베그 판정(Theorem 10.4.3) 바로 뒤에 두고 증명은 연습문제(10.4.2, 10.4.6, 10.4.7)에 있다고 적는다. Exercise 10.4.7(p.122)의 힌트는 f₊(x) = max(f(x), 0) 과 f₋(x) = max(−f(x), 0) 으로 |f| 를 나타내라는 것이다. 이 항목은 르베그 판정을 쓰지 않고, 작은 상자마다 두 점의 값의 차로 상한과 하한의 차를 비교해 (1)과 (2)를 먼저 증명한 뒤, (3)의 최대·최소와 양의 부분·음의 부분을 |f| 와 선형성으로 얻는다. 출처의 힌트와 순서가 거꾸로이다. 양의 부분과 음의 부분의 기호 f⁺, f⁻ 는 출처의 f₊, f₋ 를 위첨자로 쓴 것이다. 예시 '곱의 적분과 적분의 곱'은 출처 Exercise 10.4.12(p.122, [a, b] 위의 f 와 [c, d] 위의 g 가 적분가능하면 f(x)g(y) 의 적분이 두 적분의 곱이다)와 대상이 가깝다."
   - ref: trench-real-analysis
-    loc: "7.1 Definition and Existence of the Multiple Integral, Properties of Multiple Integrals, Theorem 7.1.26, 7.1.27, trench_real_analysis.tex:32559–32575; 7.1절 연습문제 6, 23, 24, 30, trench_real_analysis.tex:32821–32834, 32934–32941, 32995–33018"
+    loc: "7.1 Definition and Existence of the Multiple Integral, Properties of Multiple Integrals, Theorem 7.1.26, 7.1.27, trench_real_analysis.tex:32559–32575; 7.1절 연습문제 6, 23, 24, 30, trench_real_analysis.tex:32821–32834, 32934–32941, 32995–33018; 3.3 Properties of the Integral, 연습문제 3, tex:10857–10858"
     checked: original
-    note: "(1)의 적분가능성과 |∫ f| ≤ ∫|f| 는 Theorem 7.1.26 이고 (2)의 곱의 적분가능성은 Theorem 7.1.27 이다. 출처의 두 정리는 유계집합 S 위의 적분에 대한 것이고 S 가 상자이면 이 항목과 같은 진술이다. 출처는 증명을 연습문제 23, 24 로 남기고 3.3절의 1변수 정리(Theorem 3.3.5, 3.3.6)의 증명을 보라는 힌트를 준다. 반례 '부호만 바뀌는 함수'는 연습문제 6(tex:32821–32834, x, y 가 유리수인지 무리수인지에 따라 값이 정해지는 함수)과 같은 발상이다. 예시 '곱의 적분과 적분의 곱'은 연습문제 30(tex:32995–33018, ∫_a^b f 와 ∫_c^d g 가 있으면 [a, b] × [c, d] 위의 f(x)g(y) 의 적분은 두 적분의 곱이다)과 대상이 가깝고, 그 예시의 두 함수는 같은 좌표의 함수라서 곱의 적분이 적분의 곱과 다르다."
+    note: "(1)의 적분가능성과 |∫ f| ≤ ∫|f| 는 Theorem 7.1.26 이고 (2)의 곱의 적분가능성은 Theorem 7.1.27 이다. 출처의 두 정리는 유계집합 S 위의 적분에 대한 것이고 S 가 상자이면 이 항목과 같은 진술이다. 출처는 증명을 연습문제 23, 24 로 남기고 3.3절의 1변수 정리(Theorem 3.3.5, 3.3.6)의 증명을 보라는 힌트를 준다. 반례 '부호만 바뀌는 함수'는 연습문제 6(tex:32821–32834, x, y 가 유리수인지 무리수인지에 따라 값이 정해지는 함수)과 같은 발상이다. 예시 '곱의 적분과 적분의 곱'은 연습문제 30(tex:32995–33018, ∫_a^b f 와 ∫_c^d g 가 있으면 [a, b] × [c, d] 위의 f(x)g(y) 의 적분은 두 적분의 곱이다)과 대상이 가깝고, 그 예시의 두 함수는 같은 좌표의 함수라서 곱의 적분이 적분의 곱과 다르다. 반례 '부호만 바뀌는 함수'는 3.3절 연습문제 3(tex:10857–10858, 'Can |f| be integrable on [a,b] if f is not?')이 묻는 것과 같은 물음이다."
 status: reviewed
 review_note: "2026-12-02 자기 검토와 지휘자 확인(출처 연습문제 대조, 경계 경우 R₁∩R₂ = ∅). 독립 검토 없음."
 added: 2026-12-02

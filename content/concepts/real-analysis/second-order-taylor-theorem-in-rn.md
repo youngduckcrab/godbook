@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, real-order-axioms, order-properties-of-reals,
 proof: full
 sources:
   - ref: trench-real-analysis
-    loc: "5.4 The Chain Rule and Taylor's Theorem, Theorem 5.4.8 과 그 증명, trench_real_analysis.tex:24837–24880; Theorem 5.4.9 와 그 증명, tex:24938–24990"
+    loc: "5.4 The Chain Rule and Taylor's Theorem, Theorem 5.4.8 과 그 증명, trench_real_analysis.tex:24837–24885; Theorem 5.4.9 와 그 증명, tex:24938–24989"
     checked: original
     note: "(1)은 출처 Theorem 5.4.8(Taylor's Theorem for Functions of n Variables)의 k = 1 인 경우와 같은 결론이고, 증명도 같은 길(h(t) = f(X_0 + t(X − X_0)) 에 한 변수 테일러 정리)이다. 출처의 가정은 'f 와 k계 이하의 편도함수가 X_0, X 와 그 사이의 선분 위에서 미분가능' 이다. 이 항목은 U 위에서 두 번 연속미분가능하다고 가정한다. 출처의 결론은 선분 위의 X̃ 가 'X_0 과 X 와 다르다' 고 하는데 X = X_0 이면 그런 점이 없다. 이 항목은 τ 를 열린구간 (0, 1) 에서 잡으므로 h = 0 에서도 성립한다. 출처의 식 (5.4.25)는 첫 합의 인수를 (X − X) 로 적는다(tex:24845. (X − X_0) 여야 한다). (2)는 출처 Theorem 5.4.9 의 k = 2 인 경우를 극한 대신 ε–δ 로 적은 것이고, 증명도 같은 길(k − 1 의 Theorem 5.4.8 과 k계 편도함수의 연속)이다. 출처는 그 증명의 부등식 (5.4.35)를 연습문제 5.4.17 로 넘긴다. 이 항목은 그 자리를 헤세 행렬 항목의 (3)으로 메운다. 출처의 Theorem 5.4.9 는 k계 편도함수가 X_0 에서만 연속이라고 가정한다."
   - ref: lebl-basic-analysis-2

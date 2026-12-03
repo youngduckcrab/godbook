@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, diagonalizable, real-order-axioms, order-prop
 proof: full
 sources:
   - ref: trench-real-analysis
-    loc: "5.4 The Chain Rule and Taylor's Theorem, Example 5.4.10, trench_real_analysis.tex:25038–25075; Theorem 5.4.10 의 (c), tex:25107–25110, 25183; 연습문제 5.4.21, tex:25533–25553; 5.3 Partial Derivatives and the Differential, Theorem 5.3.11 뒤 문단, tex:23685–23701"
+    loc: "5.4 The Chain Rule and Taylor's Theorem, Example 5.4.10, trench_real_analysis.tex:25038–25076; Theorem 5.4.10 의 (c), tex:25107–25110, 25183; 연습문제 5.4.21, tex:25533–25553; 5.3 Partial Derivatives and the Differential, Theorem 5.3.11 뒤 문단, tex:23685–23701"
     checked: original
     note: "(3)은 출처 Theorem 5.4.10 의 (c)(이계 미분형식이 준정부호이면 극값점일 수도 아닐 수도 있다)를 보이는 예이고, 출처는 그 증명을 연습문제 5.4.21 에 맡긴다. 그 연습문제의 p = x² − 2xy + y² + x⁴ + y⁴ 와 q = x² − 2xy + y² − x⁴ − y⁴ 도 같은 준정부호 이계 미분형식에서 한쪽은 극소, 다른 쪽은 극값점이 아니라는 것이어서 (3)과 같은 발상이다. 출처 Example 5.4.10 은 세 변수의 이차 동차다항식 x² + y² + z² + xy + xz + yz 가 양의 정부호임을 완전제곱으로 보이고, p_1 = x² + y² + z² + 2xy 가 준정부호, p_2 = x² − y² + z² 가 준정부호가 아님을 보인다. (2)는 세 변수의 양의 정부호라는 같은 대상을 실베스터 판정법으로 보인다. 출처 Example 5.4.10 의 마지막 줄(tex:25073)은 'p_2(1,0,0)=1 and p_2(0,1,0)=1' 로 적는데 p_2(0, 1, 0) = −1 이어야 '준정부호가 아니다' 라는 결론이 선다. 출처 5.3절(tex:23685–23701)은 x³ + y³ 의 원점을 편도함수가 0 이지만 극값점이 아닌 예로 든다. (1)의 (1, 0) 도 편도함수가 0 이지만 극값이 아닌 점이다."
   - ref: lebl-basic-analysis-2

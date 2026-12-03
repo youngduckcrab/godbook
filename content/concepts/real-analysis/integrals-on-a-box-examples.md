@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(3)은 출처 Exercise 10.1.5(p.101, 원점에서만 1 이고 나머지에서 0 인 함수가 [−1, 1] × ⋯ × [−1, 1] 위에서 적분가능함을 정의로 보이고 적분을 구하라)를 상자의 아무 점과 아무 값으로 넓힌 것이다. (4)는 Exercise 10.1.10(p.101, 상자 R 의 지시함수의 S 위의 적분, 힌트 S ∩ R)이고, 이 항목은 교집합이 공집합이거나 비퇴화 상자인 경우만 진술한다. (1)의 n = 2, k = 1 인 경우의 적분가능성과 적분은 Exercise 10.2.7(p.107, f(x, y) = g(x) 이면 ∫_R f = (d − c)∫_a^b g)의 결론이다. 출처는 이 연습문제를 푸비니 정리의 절에 두고, 이 항목은 다르부 합을 직접 계산한다."
   - ref: trench-real-analysis
-    loc: "7.1 Definition and Existence of the Multiple Integral, Example 7.1.1, 7.1.2, trench_real_analysis.tex:31414–31770; 7.1절 연습문제 2, trench_real_analysis.tex:32754–32764"
+    loc: "7.1 Definition and Existence of the Multiple Integral, Example 7.1.1, 7.1.2, trench_real_analysis.tex:31414–31770; 7.1절 연습문제 2, trench_real_analysis.tex:32754–32764; 7.1절 연습문제 30, trench_real_analysis.tex:32995–33006; 7.2 Iterated Integrals and Multiple Integrals, 연습문제 19, trench_real_analysis.tex:34305–34312"
     checked: original
-    note: "(2)의 n = 2 이고 c_0 = 0, c_1 = c_2 = 1 인 경우는 Example 7.1.1–7.1.2(tex:31414–31770, [a, b] × [c, d] 위의 x + y 의 적분)이고, 연습문제 2 의 (a)(tex:32758, [0, 2] × [1, 3] 위의 3x + 2y)도 (2)의 n = 2 인 경우이다. 예시 '가운데 점에서의 값과 부피'는 같은 발상을 3차원에서 한 것이다."
+    note: "(2)의 n = 2 이고 c_0 = 0, c_1 = c_2 = 1 인 경우는 Example 7.1.1–7.1.2(tex:31414–31770, [a, b] × [c, d] 위의 x + y 의 적분)이고, 연습문제 2 의 (a)(tex:32758, [0, 2] × [1, 3] 위의 3x + 2y)도 (2)의 n = 2 인 경우이다. 예시 '가운데 점에서의 값과 부피'는 같은 발상을 3차원에서 한 것이다. 7.2절 연습문제 19 의 (a)(tex:34309, 상자 위의 x_1 + x_2 + ⋯ + x_n 의 적분)는 (2)의 c_0 = 0, c_1 = ⋯ = c_n = 1 인 경우이다. (1)의 n = 2 인 경우의 적분가능성은 7.1절 연습문제 30 의 (a)(tex:32995–33006, ∫_a^b f 가 있으면 [a, b] × [c, d] 위의 f(x) 가 적분가능하다)와 같은 결론이다."
 status: reviewed
 review_note: "2026-12-02 자기 검토와 지휘자 확인(출처 연습문제 대조, 경계 경우 R₁∩R₂ = ∅). 독립 검토 없음."
 added: 2026-12-02

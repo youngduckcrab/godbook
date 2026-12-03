@@ -11,13 +11,13 @@ requires: [set, subset, function, real-number-arithmetic, real-order-axioms, ord
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "10.2절 Iterated integrals and the Fubini theorem, Example 10.2.1 (p.103–104); 10.2.1 소절, Exercise 10.2.5, Exercise 10.2.7 (p.107)"
+    loc: "10.2절 Iterated integrals and the Fubini theorem, Example 10.2.1 (p.103–104); 10.2.1 소절, Exercise 10.2.5, Exercise 10.2.7, Exercise 10.2.8, Exercise 10.2.9 (p.107)"
     checked: original
-    note: "출처 Example 10.2.1 은 [0, 1]² 위에서 x = 1/2 이고 y 가 유리수인 점에서만 1 인 함수가 적분가능하고 적분이 0 이지만 x = 1/2 의 단면이 적분가능하지 않아 dy 를 먼저 하는 반복 적분이 정의되지 않는다는 것을 보인다. 이 항목의 (2)는 같은 발상을 ℝ³ 의 상자에서 한 것이고, 반례 '다른 순서의 반복 적분'은 출처가 같은 예에서 dx 를 먼저 하는 반복 적분이 0 이라고 보이는 것과 같은 발상이다. 적분가능성은 출처처럼 분할을 직접 만들지 않고 '부피가 0 인 집합 밖에서 연속인 함수의 적분가능성' 항목의 (2)로 얻는다. Exercise 10.2.5 는 g(x)h(y) 꼴, Exercise 10.2.7 은 x 만의 함수의 적분을 묻는다. (1)의 피적분함수의 두 항은 각각 그런 꼴의 함수와 같은 발상으로 계산된다."
+    note: "출처 Example 10.2.1 은 [0, 1]² 위에서 x = 1/2 이고 y 가 유리수인 점에서만 1 인 함수가 적분가능하고 적분이 0 이지만 x = 1/2 의 단면이 적분가능하지 않아 dy 를 먼저 하는 반복 적분이 정의되지 않는다는 것을 보인다. 이 항목의 (2)는 같은 발상을 ℝ³ 의 상자에서 한 것이고, 반례 '다른 순서의 반복 적분'은 출처가 같은 예에서 dx 를 먼저 하는 반복 적분이 0 이라고 보이는 것과 같은 발상이다. 적분가능성은 출처처럼 분할을 직접 만들지 않고 '부피가 0 인 집합 밖에서 연속인 함수의 적분가능성' 항목의 (2)로 얻는다. Exercise 10.2.5 는 g(x)h(y) 꼴, Exercise 10.2.7 은 x 만의 함수의 적분을 묻는다. (1)의 피적분함수의 두 항은 각각 그런 꼴의 함수와 같은 발상으로 계산된다. Exercise 10.2.9(p.107)는 적분가능한 함수에서 한 순서의 반복 적분은 있고 다른 순서는 없으며 단면의 하적분과 상적분이 다를 수 있다는 것을 묻고, (2)와 반례 '다른 순서의 반복 적분'과 같은 발상이다. Exercise 10.2.8(p.107)도 한 순서의 반복 적분만 있는 함수를 묻는다(그 함수는 적분가능하지 않다)."
   - ref: trench-real-analysis
-    loc: "7.2 Iterated Integrals and Multiple Integrals, Example 7.2.4 와 Example 7.2.5, trench_real_analysis.tex:33492–33586"
+    loc: "7.2 Iterated Integrals and Multiple Integrals, Example 7.2.4 와 Example 7.2.5, trench_real_analysis.tex:33492–33582; 7.2절 연습문제 7, trench_real_analysis.tex:34123–34140"
     checked: original
-    note: "Trench 의 Example 7.2.4 는 [0, 1] × [1, 2] × [0, 1] 위의 x + y + z 를 한 좌표씩 적분해 5/2 를 얻고, Example 7.2.5 는 세 변수의 여섯 순서를 적는다. 이 항목의 (1)과 예시 '첫째 좌표부터 적분하기'는 세 변수의 다항식을 한 좌표씩 적분하고 순서를 바꾸는 같은 발상이다."
+    note: "Trench 의 Example 7.2.4 는 [0, 1] × [1, 2] × [0, 1] 위의 x + y + z 를 한 좌표씩 적분해 5/2 를 얻고, Example 7.2.5 는 세 변수의 여섯 순서를 적는다. 이 항목의 (1)과 예시 '첫째 좌표부터 적분하기'는 세 변수의 다항식을 한 좌표씩 적분하고 순서를 바꾸는 같은 발상이다. 7.2절 연습문제 7 의 (b)(tex:34137–34139)는 단면의 하적분과 상적분을 각각 적분하라고 하여 (2)의 (iii)에서 g_L 과 g_U 를 따로 보는 것과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-02 자기 검토와 지휘자 확인(단면이 적분가능하지 않은 반례의 경계, 맞바꾸기 기호 σ → ω). 독립 검토 없음."
 added: 2026-12-02
