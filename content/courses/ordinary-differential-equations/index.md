@@ -5,10 +5,9 @@ summary: 적분과 변수분리, 적분인자로 푸는 1계 방정식에서 시
 level: undergrad
 order: 14
 track: 해석
-requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, improper-integrals, multivariable-analysis, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra]
+requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, improper-integrals, multivariable-analysis, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, polynomials-fields-and-galois]
 status: in-progress
 planned_units:
-  - n계 선형 방정식과 론스키안
   - 상수계수 선형 방정식
   - 안정성 기초
 ---
