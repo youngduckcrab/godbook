@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algeb
 status: in-progress
 planned_units:
   - 체사로 평균과 페예르 정리
-  - 짝함수와 홀함수, 계수의 감소, 바이어슈트라스 근사 정리
 ---
 
 주기가 $2\pi$인 함수 $f$를 $\exp(inx)$들의 합으로, 곧 코사인과 사인의 합으로 나타내려는 것이 푸리에 급수입니다. 이 강의는 계수 $\frac{1}{2\pi}\int_{-\pi}^{\pi} f(x)\exp(-inx)\,dx$로 만든 급수가 언제 어떤 뜻으로 $f$로 돌아오는지를 리만 적분의 도구로 따집니다.
