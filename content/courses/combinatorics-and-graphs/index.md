@@ -6,7 +6,7 @@ level: undergrad
 order: 10
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
