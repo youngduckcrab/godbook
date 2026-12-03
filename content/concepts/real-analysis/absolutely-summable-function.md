@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처의 Definition 6.1(p.226)은 기댓값 E(X) = Σ_{x∈Ω} x m(x) 를 'provided this sum converges absolutely' 로 정하고, 'If the above sum does not converge absolutely, then we say that X does not have an expected value' 라고 적는다. Theorem 6.1(p.230)도 'provided the series converges absolutely' 를 조건으로 둔다. 이 항목은 집합 Ω 위의 합이 '절대수렴한다'는 말을 Σ_{x∈Ω} |f(x)| < ∞ 로 정하고, 그 합을 양의 부분과 음의 부분의 합의 차로 정한다. 출처의 Theorem 6.2 의 증명(p.231)은 Σ_j Σ_k (x_j + y_k) P(X = x_j, Y = y_k) 를 두 이중 합으로 나누고 안쪽 합 Σ_k P(X = x_j, Y = y_k) 를 P(X = x_j) 로 바꾼다. 이 항목의 (3)과 (8)이 이런 계산이 맞는 조건(절대합가능)과 근거를 준다. 반례 '조건수렴하는 급수의 항은 절대합가능하지 않다'의 급수는 출처 6.1절 연습문제 35(p.255)의 교대 조화급수 1 − 1/2 + 1/3 − ⋯ 과 부호만 다른 같은 급수이고, 그 연습문제도 이 급수를 기댓값으로 삼으면 기댓값이 결과를 늘어놓는 차례에 따라 달라진다는 것을 보이라고 한다."
   - ref: lebl-basic-analysis
-    loc: 2.5.4절 Absolute convergence, Definition 2.5.14 (p.92); 2.6.3절 Rearrangements, Proposition 2.6.3 (p.102)
+    loc: 2.5.1절 Definition, Proposition 2.5.5 (p.88); 2.5.4절 Absolute convergence, Definition 2.5.14 (p.92)와 그 뒤 문단 (p.93); 2.6.3절 Rearrangements, Proposition 2.6.3 (p.102), Example 2.6.4 (p.103); 2.6.4절 Multiplication of series, Theorem 2.6.5 (p.104)
     checked: original
-    note: "(9)의 (i)이 쓰는 절대수렴은 출처 Definition 2.5.14(p.92)를 따른 absolute-convergence 의 것이다. 이 항목은 합을 늘어놓는 차례 없이 정하므로, 절대수렴하는 급수를 재배열해도 합이 같다는 출처 Proposition 2.6.3(p.102)의 내용이 (6)과 (9)의 (ii)에서 다시 나온다."
+    note: "(9)의 (i)이 쓰는 절대수렴은 출처 Definition 2.5.14(p.92)를 따른 absolute-convergence 의 것이다. 이 항목은 합을 늘어놓는 차례 없이 정하므로, 절대수렴하는 급수를 재배열해도 합이 같다는 출처 Proposition 2.6.3(p.102)의 내용이 (6)과 (9)의 (ii)에서 다시 나온다. 반례 '조건수렴하는 급수의 항은 절대합가능하지 않다'의 급수 Σ (−1)ⁿ/n 은 출처 2.5.4절(p.93)이 조건수렴하는 급수의 예로 드는 급수이고, 출처 Example 2.6.4(p.103)는 부호만 다른 교대 조화급수의 홀수 번째 항과 짝수 번째 항의 급수가 각각 양의 무한대와 음의 무한대로 발산한다고 적고 그 급수를 재배열해 아무 수로나 수렴하게 한다. 반례가 양의 부분과 음의 부분의 합이 둘 다 ∞ 라고 하는 것이 같은 사실이다. 예시 '정수 전체 위에서 음의 공비를 갖는 거듭제곱의 합'이 쓰는 등비급수의 합은 출처 Proposition 2.5.5(p.88)의 공식이다. 확인 질문 '$\\mathbb{N} \\times \\mathbb{N}$ 위에서 $(m, n)$에서의 값이 $(1/2)^m (-1/3)^n$인 함수는 절대합가능한가? 그 합은?'이 얻는 '곱의 합은 두 합의 곱'은 출처 Theorem 2.6.5(p.104, Mertens 의 정리)가 코시 곱의 급수로 얻는 결론과 같다."
 status: reviewed
 review_note: "2026-12-02 자기 검토와 지휘자의 확인(기존 가산성 항목과의 겹침 확인). 자기 검토에서 공집합·발산 급수·m ≤ 0 에서 거짓이던 설명 문장 3건을 고쳤다."
 added: 2026-12-02

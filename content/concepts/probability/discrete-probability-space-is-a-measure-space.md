@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, power-set, function, injective-surjectiv
 proof: full
 sources:
   - ref: sandoval-romero-measure-and-integration
-    loc: 4.1절 Definitions and examples, Definition 4.1 (p.89), Example 4.7 (p.93)
+    loc: 4.1절 Definitions and examples, Definition 4.1 (p.89), Example 4.5, Example 4.6 (p.92), Example 4.7 (p.93); 4장 연습문제 4.5, 4.6 (p.112)
     checked: original
-    note: "출처의 Definition 4.1(p.89)은 측도를 (M1)–(M3)으로 정의하고, 이 사이트의 measure 는 이 정의를 따른다. 이 항목의 (1)은 이산 확률공간의 확률이 이 정의의 측도라는 것이다. 출처 Example 4.7(p.93)은 0 이상인 확장된 실수의 열 (x_j) 와 A ⊆ ℕ 에 대해 μ(A) = Σ_{j∈A} x_j 가 ℕ 의 멱집합 위의 측도라고 하고, 이 사이트의 measure-examples 의 (3)이 이것을 따른다. 이 항목의 (2)는 표본공간 Ω ⊆ ℕ 인 이산 확률공간의 확률이 이 측도라는 것이다."
+    note: "출처의 Definition 4.1(p.89)은 측도를 (M1)–(M3)으로 정의하고, 이 사이트의 measure 는 이 정의를 따른다. 이 항목의 (1)은 이산 확률공간의 확률이 이 정의의 측도라는 것이다. 출처 Example 4.7(p.93)은 0 이상인 확장된 실수의 열 (x_j) 와 A ⊆ ℕ 에 대해 μ(A) = Σ_{j∈A} x_j 가 ℕ 의 멱집합 위의 측도라고 하고, 이 사이트의 measure-examples 의 (3)이 이것을 따른다. 이 항목의 (2)는 표본공간 Ω ⊆ ℕ 인 이산 확률공간의 확률이 이 측도라는 것이다. 출처 연습문제 4.6(p.112)은 X = ℕ 위의 모든 측도가 0 이상인 확장된 실수의 열에서 이 꼴로 하나로 정해진다는 것을 보이라고 하는데, 이 항목의 (4)는 가산집합 X 와 μ(X) = 1 인 경우에 같은 발상(한 점의 측도로 모든 집합의 측도를 적는다)을 쓴다. 반례 '전체의 측도가 1 이 아니면 이산 확률공간이 아니다'의 셈측도는 출처 Example 4.6(p.92)이고, 출처 연습문제 4.5 의 (a)(p.112)는 셈측도가 유한인 것이 정확히 X 가 유한일 때라고 보이라고 한다. 확인 질문 '$X = \\{a, b\\}$ 위의 디랙 측도 $\\delta_a$는 어떤 이산 확률공간의 확률인가?'의 디랙 측도는 출처 Example 4.5(p.92)의 'unit mass concentrated at x0' 이다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: 1.2절 Discrete Probability Distributions, 소절 Infinite Sample Spaces (p.28–29)
+    loc: 1.2절 Discrete Probability Distributions, 소절 Infinite Sample Spaces (p.28–29), Example 1.13 (p.29)
     checked: original
-    note: "출처는 가산 무한 표본공간에서 Theorem 1.1, 1.2, 1.4 가 여전히 성립한다고 적는다(p.29). 이 항목은 이산 확률공간의 확률을 르베그 적분과 측도론 강의의 측도와 잇는다."
+    note: "출처는 가산 무한 표본공간에서 Theorem 1.1, 1.2, 1.4 가 여전히 성립한다고 적는다(p.29). 이 항목은 이산 확률공간의 확률을 르베그 적분과 측도론 강의의 측도와 잇는다. 예시 '자연수 위의 기하 꼴과 가중 셈측도'가 짝수 전체의 확률을 구하는 것은 출처 Example 1.13(p.29)이 m(n) = 1/2ⁿ 에서 첫 앞면이 짝수 번째에 나올 확률 1/3 을 구하는 것과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-02 자기 검토와 지휘자의 확인(가산 가법성이 출처에 명제로 없다는 메모를 원문 대조). 자기 검토에서 틀린 출처 메모 3건과 범위가 넓던 일반 문장 4건을 고쳤다."
 added: 2026-12-02

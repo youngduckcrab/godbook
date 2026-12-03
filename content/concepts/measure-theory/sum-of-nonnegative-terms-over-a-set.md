@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 가산 무한 표본공간 Ω = {ω₁, ω₂, ω₃, …} 에서 확률 질량 함수(출처의 이름은 distribution function)를 'defined exactly as in Definition 1.2, except that the sum must now be a convergent infinite sum' 이라고 적는다(p.29). 이 항목은 그 합을 Ω 를 늘어놓는 차례 없이, 유한 부분집합 위의 합의 상한으로 정한다. 출처 2.1절 첫머리(p.41)는 괄호 안에서 'summing an uncountable number of real numbers is a tricky business; in particular, in order for such a sum to have any meaning, at most countably many of the summands can be different than 0' 이라고 적는다. 이 항목의 정의는 아무 집합 A 에서 값을 주고, 그 값이 실수일 때 0 이 아닌 항이 가산 개라는 것은 진술하지 않는다. 출처의 Theorem 6.1(p.230)은 증명을 'involving nothing more than grouping values of X with a common Y-value' 라고 적는데, 이 항목의 (8)이 그런 묶기를 0 이상인 항에서 증명한다. 예시 '정수 전체 위에서 2 의 음의 거듭제곱의 합'은 ℕ 위의 합 Σ (1/2)ⁿ = 1 을 쓰고, 이것은 출처 Example 1.13(p.29)의 m(n) = 1/2ⁿ 의 합과 같은 급수이다."
   - ref: lebl-basic-analysis
-    loc: 2.5.1절 Definition 2.5.1 (p.87), Example 2.5.4 (p.88)
+    loc: 2.5.1절 Definition 2.5.1 (p.87), Example 2.5.4, Proposition 2.5.5 (p.88)
     checked: original
-    note: "(10)의 (ii)(iii)이 같다고 보이는 급수의 합은 출처 Definition 2.5.1(p.87)을 따른 sum-of-a-series 의 것이다. 예시와 확인 질문에 쓰는 등비급수의 합은 출처 Example 2.5.4(p.88)의 급수와 같은 꼴이다."
+    note: "(10)의 (ii)(iii)이 같다고 보이는 급수의 합은 출처 Definition 2.5.1(p.87)을 따른 sum-of-a-series 의 것이다. 예시 '정수 전체 위에서 2 의 음의 거듭제곱의 합'이 쓰는 ℕ 위의 합 Σ (1/2)ⁿ = 1 은 출처 Example 2.5.4(p.88)의 급수와 같다. 확인 질문 '$A = \\{n \\in \\mathbb{N} : 4 \\le n\\}$ 위에서 $(1/3)^x$의 합은 얼마인가?'가 쓰는 등비급수의 합은 출처 Proposition 2.5.5(p.88)의 공식 Σ_{n=0}^∞ rⁿ = 1/(1 − r) 와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-02 자기 검토와 지휘자의 확인(기존 가산성 항목과의 겹침 확인). 자기 검토에서 공집합·발산 급수·m ≤ 0 에서 거짓이던 설명 문장 3건을 고쳤다."
 added: 2026-12-02
