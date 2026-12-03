@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, series-and-power-series, improper-integrals, multivariable-analysis, combinatorics-and-graphs, lebesgue-integration]
 status: in-progress
 planned_units:
-  - 조르당 가측 집합과 그 위의 적분
   - 선형사상과 부피
   - 변수 바꾸기 정리
 ---
