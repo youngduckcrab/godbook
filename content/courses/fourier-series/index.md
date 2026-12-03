@@ -5,7 +5,7 @@ summary: 2π-주기함수를 exp(inx) 의 합으로 나타내는 푸리에 급�
 level: undergrad
 order: 15
 track: 해석
-requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algebra, linear-algebra-2, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis]
+requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algebra, linear-algebra-2, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, polynomials-fields-and-galois]
 status: in-progress
 planned_units:
   - 체사로 평균과 페예르 정리
@@ -17,4 +17,4 @@ planned_units:
 
 복소수는 복소수 강의의 약속대로 실수의 순서쌍이고, 실수 $x$를 복소수 자리에 쓸 때는 $\iota(x)$로 옮긴 것을 뜻합니다. 복소 지수는 늘 $\exp(inx)$로 쓰고 $e^{inx}$ 꼴의 기호를 두지 않습니다. 주기함수의 정의역은 $\mathbb{R}$ 전체이고 값은 복소수입니다. 증명 없이 새로 받아들이는 사실은 없고, 선택 공리와 가산 선택을 쓰지 않습니다.
 
-"수학의 언어", 정수론 입문, 해석학 입문, 위상수학 입문, 리만 적분, 거리공간과 완비성, 급수와 멱급수, 복소수를 배웠다고 가정합니다. 복소해석 강의에서는 실변수 복소수값 함수의 적분과 미분, 그 기본정리를 다루는 앞부분의 항목들을 빌립니다.
+"수학의 언어", 정수론 입문, 해석학 입문, 위상수학 입문, 리만 적분, 거리공간과 완비성, 급수와 멱급수, 복소수를 배웠다고 가정합니다. 복소해석 강의에서는 실변수 복소수값 함수의 적분과 미분, 그 기본정리를 다루는 앞부분의 항목들을 빌리고, 다항식환과 체 강의에서는 환의 유한 합 하나를 빌립니다.
