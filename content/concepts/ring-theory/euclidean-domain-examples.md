@@ -11,9 +11,9 @@ requires: [even-and-odd, prime-number, well-ordering-principle, greatest-common-
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "2.2절 The Division Algorithm, Example 2.12 (p.21); 17.5절 Exercises, 연습문제 4와 13 (p.220–221); 18.2절 Factorization in Integral Domains, Example 18.17 (p.231)"
+    loc: "2.2절 The Division Algorithm, Example 2.12 와 그 다음 문단 (p.21–22); 2.4절 Exercises, 연습문제 15 (p.25); 17.5절 Exercises, 연습문제 4와 13 (p.220–221); 18.2절 Factorization in Integral Domains, Example 18.17 (p.231)과 Remark 18.33 (p.234); 18.4절 Exercises, 연습문제 12 (p.236)"
     checked: original
-    note: "(2)의 계산은 Example 2.12(p.21)가 945 와 2415 로 나눗셈을 되풀이하고 거꾸로 대입해 105 = 2·2415 + (−5)·945 를 얻는 것과 같은 방법이다. (3)은 17.5절 연습문제 4(p.220)가 Q[x] 등에서 다항식 쌍의 최대공약원 d(x) 와 a(x)p(x) + b(x)q(x) = d(x) 인 a(x), b(x) 를 구하게 하는 것과 같은 종류의 계산이다. (4)는 Example 18.17(p.231)이 5Z[x] 와 xZ[x] 로 만든 아이디얼에서 생성원이 상수 ±1 이어야 함을 보이고 상수항을 보아 3 이 그 아이디얼에 들지 않는다고 하는 것과 같은 발상이고, 이 항목은 5 대신 2, 3 대신 1 을 쓴다. (5)는 17.5절 연습문제 13(p.221) 'Z[x] 에서 나눗셈 정리가 성립하지 않음을 보여라'와 같은 내용이다."
+    note: "(2)의 계산은 Example 2.12(p.21)가 945 와 2415 로 나눗셈을 되풀이하고 거꾸로 대입해 105 = 2·2415 + (−5)·945 를 얻는 것과 같은 방법이고, 2.4절 연습문제 15(p.25)는 정수 쌍마다 gcd(a, b) 와 gcd(a, b) = ra + sb 인 r, s 를 구하게 하는 같은 종류의 계산이다. Example 2.12 다음 문단(p.21–22)은 나눗셈을 되풀이해 줄어드는 양의 나머지의 열 r1 > r2 > ⋯ 을 얻는 방법을 Euclidean algorithm 이라 부르며, 이 항목의 직관과 반례 '나머지가 작아지지 않는 나눗셈을 되풀이하는 경우'가 말하는 '나머지가 매번 줄어들어 계산이 끝난다'와 같은 내용이다. (3)은 17.5절 연습문제 4(p.220)가 Q[x] 등에서 다항식 쌍의 최대공약원 d(x) 와 a(x)p(x) + b(x)q(x) = d(x) 인 a(x), b(x) 를 구하게 하는 것과 같은 종류의 계산이다. (4)는 Example 18.17(p.231)이 5Z[x] 와 xZ[x] 로 만든 아이디얼에서 생성원이 상수 ±1 이어야 함을 보이고 상수항을 보아 3 이 그 아이디얼에 들지 않는다고 하는 것과 같은 발상이고, 이 항목은 5 대신 2, 3 대신 1 을 쓴다. Remark 18.33(p.234)은 Z[x] 가 ufd 이지만 pid 가 아니라고 다시 적는다. 확인 질문 '$\\mathbb{Z}[X]$에서 $2$와 $X$의 최대공약원이 있는가?'의 마지막 문장이 말하는 주 아이디얼 정역의 경우는 18.4절 연습문제 12(b)(p.236, pid 에서 gcd(a, b) = as + bt 인 s, t 가 있음을 보여라)와 같은 내용이다. (5)는 17.5절 연습문제 13(p.221) 'Z[x] 에서 나눗셈 정리가 성립하지 않음을 보여라'와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 252·198 의 호제법과 ℤ_8[X] 의 두 분해를 다시 계산하고 강한 귀납의 기초를 확인."
 added: 2026-12-03

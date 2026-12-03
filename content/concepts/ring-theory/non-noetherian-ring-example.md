@@ -11,9 +11,9 @@ requires: [set, subset, function, mathematical-induction, prime-number, rational
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Noetherian rings 절(태그 00FM), algebra.tex:5980–5988; Japanese rings 절, Example 0350, algebra.tex:45154–45172"
+    loc: "Noetherian rings 절(태그 00FM), algebra.tex:5980–5988; Japanese rings 절, Example 0350, algebra.tex:45150–45170"
     checked: original
-    note: "출처의 뇌터 환의 정의('A ring R is Noetherian if any ideal of R is finitely generated')를 이 항목의 (2)에 쓴다. 출처의 Example 0350(algebra.tex:45154–45172)은 체 k 위의 무한히 많은 변수의 다항식환 k[x_1, x_2, x_3, …] 를 'N-2, but not Noetherian' 인 정역으로 든다. 이 항목의 R 은 그것과 다른 환이고, 뇌터 환이 아님을 유한생성이 아닌 아이디얼 J 로 보인다."
+    note: "출처의 뇌터 환의 정의('A ring R is Noetherian if any ideal of R is finitely generated')를 이 항목의 (2)에 쓴다. 출처는 'here is a non-Noetherian example'(algebra.tex:45151)이라 하고 Example 0350(algebra.tex:45153–45170)에서 체 k 위의 무한히 많은 변수의 다항식환 k[x_1, x_2, x_3, …] 를 'N-2, but not Noetherian' 인 정역으로 들며, 같은 예에서 Z[x_1, x_2, x_3, …] 도 든다(45169). 이 예는 뇌터 환이 아니라는 것을 증명하지 않는다. 이 항목의 R 은 그것과 다른 환이고, 뇌터 환이 아님을 유한생성이 아닌 아이디얼 J 로 보인다."
   - ref: judson-abstract-algebra
     loc: "18.2절 Factorization in Integral Domains, Lemma 18.14 와 그 다음 문단 (p.230); 18.4절 Exercises, 연습문제 18 (p.236)"
     checked: original

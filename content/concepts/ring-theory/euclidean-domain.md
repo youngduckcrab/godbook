@@ -11,13 +11,13 @@ requires: [prime-number, well-ordering-principle, even-and-odd, division-theorem
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, Euclidean Domains 소절의 정의와 Example 18.18, Example 18.19 (p.231); 18.4절 Exercises, 연습문제 14, 15 (p.236); 부록 B 의 힌트 18.4.15 (p.331); 1.2절 Sets and Equivalence Relations, N 의 정의 (p.4)"
+    loc: "18.2절 Factorization in Integral Domains, Euclidean Domains 소절의 정의와 Example 18.18, Example 18.19 (p.231), Example 18.20 (p.231–232); 18.4절 Exercises, 연습문제 14, 15 (p.236); 부록 B 의 힌트 18.4.15 (p.331); 1.2절 Sets and Equivalence Relations, N 의 정의 (p.4)"
     checked: original
-    note: "출처(p.231)는 정역 D 와 함수 ν : D \\ {0} → N 이 두 조건, 곧 0 이 아닌 a, b 에서 ν(a) ≤ ν(ab) 이고, b ≠ 0 이면 a = bq + r 이고 r = 0 이거나 ν(r) < ν(b) 인 q, r 이 있다는 것을 만족할 때 D 를 Euclidean domain, ν 를 Euclidean valuation 이라 한다. 이 항목의 (i), (ii)는 이 두 조건이다. 출처의 N 은 1.2절(p.4)에서 {1, 2, 3, …} 으로 정한 자연수 전체인데, Example 18.19(p.231)가 유클리드 함수라 하는 차수는 0 이 아닌 상수 다항식에서 0 이어서 N 의 값이 아니다. 그래서 이 항목은 ν 의 공역을 0 이상인 정수 전체로 둔다. 'Euclidean valuation' 은 이 사이트에서 '유클리드 함수'라 부른다. Example 18.18(p.231)은 ℤ 의 절댓값이 유클리드 함수라는 것을 증명 없이 적는다. 이 항목의 (2)는 같은 발상으로 크기를 재되 절댓값 대신 제곱 n² 을 쓰고, 증명은 이 사이트가 썼다. Example 18.19 는 (3)이고 증명이 없다. (1)의 둘째, 셋째 문장은 연습문제 14, 15(p.236)이고, 부록 B 의 힌트 18.4.15(p.331)는 a = ub 에서 ν(b) ≤ ν(ub) ≤ ν(a) 와 그 반대 부등식을 쓰라고 하며 (1)의 증명과 같은 방법이다. 예시 '$\\mathbb{Z}$에서 몫과 나머지가 두 쌍인 나눗셈'은 Example 18.20(p.231–232)이 몫의 실수부·허수부를 가장 가까운 정수로 잡아 15/8 = 2 − 1/8 처럼 음의 나머지를 쓰는 것과 같은 발상이다."
+    note: "출처(p.231)는 정역 D 와 함수 ν : D \\ {0} → N 이 두 조건, 곧 0 이 아닌 a, b 에서 ν(a) ≤ ν(ab) 이고, b ≠ 0 이면 a = bq + r 이고 r = 0 이거나 ν(r) < ν(b) 인 q, r 이 있다는 것을 만족할 때 D 를 Euclidean domain, ν 를 Euclidean valuation 이라 한다. 이 항목의 (i), (ii)는 이 두 조건이다. 출처의 N 은 1.2절(p.4)에서 {1, 2, 3, …} 으로 정한 자연수 전체인데, Example 18.19(p.231)가 유클리드 함수라 하는 차수는 0 이 아닌 상수 다항식에서 0 이어서 N 의 값이 아니다. 그래서 이 항목은 ν 의 공역을 0 이상인 정수 전체로 둔다. 'Euclidean valuation' 은 이 사이트에서 '유클리드 함수'라 부른다. Example 18.18(p.231)은 ℤ 의 절댓값이 유클리드 함수라는 것을 증명 없이 적는다. 이 항목의 (2)는 같은 발상으로 크기를 재되 절댓값 대신 제곱 n² 을 쓰고, 증명은 이 사이트가 썼다. (2)의 증명이 0 이 아닌 정수의 n² ≥ 1 을 먼저 보이고 그것으로 (i)을 얻는 것은 Example 18.20(p.231)이 Z[i] 에서 0 이 아닌 z 의 ν(z) ≥ 1 로 ν(z) ≤ ν(z)ν(w) 를 얻는 것과 같은 발상이다. Example 18.19 는 (3)이고 증명이 없다. (1)의 둘째, 셋째 문장은 연습문제 14, 15(p.236)이고, 부록 B 의 힌트 18.4.15(p.331)는 a = ub 에서 ν(b) ≤ ν(ub) ≤ ν(a) 와 그 반대 부등식을 쓰라고 하며 (1)의 증명과 같은 방법이다. 예시 '$\\mathbb{Z}$에서 몫과 나머지가 두 쌍인 나눗셈'은 Example 18.20(p.231–232)이 몫의 실수부·허수부를 가장 가까운 정수로 잡아 15/8 = 2 − 1/8 처럼 음의 나머지를 쓰는 것과 같은 발상이다."
   - ref: stacks-project-algebra
-    loc: "Basic notions 절(태그 00AR), algebra.tex:50–56 와 algebra.tex:97"
+    loc: "Basic notions 절(태그 00AR), algebra.tex:50–58 와 algebra.tex:97; Examples of spectra of rings 절, Example 00EZ, algebra.tex:4880 와 Example 00F0, algebra.tex:4902, 4919; Normal rings 절, Lemma 030A 의 증명, algebra.tex:8136–8137"
     checked: original
-    note: "출처는 이 절을 일부는 정의하고 일부는 기본 개념으로 보아 정의하지 않는 개념의 목록이라고 소개하고(algebra.tex:53–56), 'R is a Euclidean domain' 을 그 목록에 정의 없이 넣는다(algebra.tex:97)."
+    note: "출처는 이 절을 일부는 정의하고 일부는 기본 개념으로 보아 정의하지 않는 개념의 목록이라고 소개하고(algebra.tex:54–56), 'R is a Euclidean domain' 을 그 목록에 정의 없이 넣는다(algebra.tex:97). 같은 책은 이 항목의 (3)의 경우를 증명 없이 쓴다. Example 00EZ 는 'Since Q[x] is a Euclidean domain'(algebra.tex:4880), Example 00F0 은 k(x)[y] 가 Euclidean domain 이라고(algebra.tex:4902, 4919), Lemma 030A 의 증명은 'K[x] is a euclidean domain'(algebra.tex:8136–8137)이라고 적는다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 체 위의 유클리드 함수가 상수뿐이라는 것과 5.3 의 출처 검색을 확인."
 added: 2026-12-03

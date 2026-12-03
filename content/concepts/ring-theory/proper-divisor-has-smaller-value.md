@@ -11,9 +11,9 @@ requires: [prime-number, well-ordering-principle, ring, ring-basic-properties, r
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, Euclidean Domains 소절의 정의 (p.231); 18.4절 Exercises, 연습문제 14, 15 (p.236)"
+    loc: "18.2절 Factorization in Integral Domains, Euclidean Domains 소절의 정의 (p.231); 18.4절 Exercises, 연습문제 14, 15 (p.236); 18.2절, Example 18.10 (p.228–229)과 기약원의 정의 (p.228)"
     checked: original
-    note: "(1), (3), (4)와 (2)의 '값이 같으면 가역원' 방향을 진술한 곳은 출처에서 찾지 못했다(책 전체 검색: 'ν\\(a\\) < ν' 0건, 'proper divisor' 0건, 'not a unit|nonunit|non-unit' 6건은 모두 기약원과 ufd 의 정의·증명, 'ν\\([a-z]+\\) [<≤] ν' 9건은 정의, Example 18.20, Theorem 18.21, 힌트 18.4.15. 18.4절 연습문제 1–20 을 처음부터 읽었다). (2)의 'b 가 가역원이면 값이 같다' 방향은 연습문제 15(p.236)를 쓴 euclidean-domain 의 (1)에서 나온다. (1)의 증명은 이 사이트가 썼다. 출처는 유클리드 정역이 ufd 라는 Corollary 18.22(p.232)를 Theorem 18.21 바로 뒤에 증명 없이 적는다."
+    note: "(1), (3), (4)와 (2)의 '값이 같으면 가역원' 방향을 진술한 곳은 출처에서 찾지 못했다(책 전체 검색: 'ν\\(a\\) < ν' 0건, 'proper divisor' 0건, 'not a unit|nonunit|non-unit' 6건은 모두 기약원과 ufd 의 정의·증명, 'ν\\([a-z]+\\) [<≤] ν' 9건은 정의, Example 18.20, Theorem 18.21, 힌트 18.4.15. 18.4절 연습문제 1–20 을 처음부터 읽었다). (2)의 'b 가 가역원이면 값이 같다' 방향은 연습문제 15(p.236)를 쓴 euclidean-domain 의 (1)에서 나온다. (1)의 증명은 이 사이트가 썼다. 출처는 유클리드 정역이 ufd 라는 Corollary 18.22(p.232)를 Theorem 18.21 바로 뒤에 증명 없이 적는다. 가까운 곳으로 Example 18.10(p.228–229)은 유클리드 정역이 아닌 Z[√3 i] 에서 곱셈적인 ν(z) = a² + 3b² 를 두고, ν(z) = 1 이면 z 가 가역원이라 하며, 2 가 기약원이 아니라면 2 = zw 에서 ν(z) = ν(w) = 2 여야 한다고 따진다. 가역원이 아닌 인수의 값을 비교하는 점에서 (3), (4)와 같은 발상이지만 그 ν 는 유클리드 함수로 다루어지지 않는다. 확인 질문 '유클리드 정역에서 $0$이 아닌 $a$가 $\\nu(a) = \\nu(1)$을 만족하면 $a$는 기약원일 수 있는가?'가 쓰는 '기약원은 가역원이 아니다'는 출처의 기약원의 정의(p.228, 'A nonzero element p ∈ D that is not a unit is said to be irreducible')에 있다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 체 위의 유클리드 함수가 상수뿐이라는 것과 5.3 의 출처 검색을 확인."
 added: 2026-12-03
