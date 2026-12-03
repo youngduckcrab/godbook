@@ -11,13 +11,13 @@ requires: [ring, integral-domain, field, ring-homomorphism, polynomial-ring, deg
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, 소절 Factorization in D[x], Corollary 18.27, Theorem 18.29 와 그 증명 (p.233)"
+    loc: "17.3절 Irreducible Polynomials, Example 17.11 (p.215); 18.2절 Factorization in Integral Domains, 소절 Factorization in D[x], Corollary 18.27, Theorem 18.29 와 그 증명 (p.233)"
     checked: original
-    note: "출처는 D[x] 의 기약원을 이 항목처럼 두 종류로 나누는 진술을 두지 않는다. 출처 Theorem 18.29 의 증명(p.233)은 존재 부분에서 F[x] 의 기약 인수 fi(x) 를 원시 다항식 gi(x) 로 바꾸고 'By Corollary 18.27, each gi(x) is irreducible in D[x]' 라 하며, 유일성 부분에서 두 분해 'a1 ⋯ am f1(x) ⋯ fn(x) = b1 ⋯ br g1(x) ⋯ gs(x)' (모든 인수가 'irreducible in D[x]')에서 ai, bi 를 상수로, fi, gi 를 Corollary 18.27 로 'irreducible in F[x]' 이고 'primitive' 인 다항식으로 다룬다. 이 항목의 (4)는 그 증명이 말없이 쓰는 나눔(D[X] 의 기약원은 D 의 기약원인 상수이거나 차수가 1 이상인 원시 다항식이다)을 진술로 올린 것이다. 출처의 유일성 증명은 F[x] 의 분해의 유일성과 원시 다항식의 비교로 하고, 이 항목은 대신 D[X] 의 기약원이 모두 소원이라는 것((4)의 끝)을 보여 다음 항목이 기약원 분해의 유일성을 4단원의 판정으로 얻게 한다. (2)의 상수 다항식의 기약성은 출처의 증명 첫 문장 'If p(x) is a constant polynomial, then it must have a unique factorization since D is a ufd' 가 근거 없이 쓰는 사실이다."
+    note: "출처는 D[x] 의 기약원을 이 항목처럼 두 종류로 나누는 진술을 두지 않는다. 출처 Theorem 18.29 의 증명(p.233)은 존재 부분에서 F[x] 의 기약 인수 fi(x) 를 원시 다항식 gi(x) 로 바꾸고 'By Corollary 18.27, each gi(x) is irreducible in D[x]' 라 하며, 유일성 부분에서 두 분해 'a1 ⋯ am f1(x) ⋯ fn(x) = b1 ⋯ br g1(x) ⋯ gs(x)' (모든 인수가 'irreducible in D[x]')에서 ai, bi 를 상수로, fi, gi 를 Corollary 18.27 로 'irreducible in F[x]' 이고 'primitive' 인 다항식으로 다룬다. 이 항목의 (4)는 그 증명이 말없이 쓰는 나눔(D[X] 의 기약원은 D 의 기약원인 상수이거나 차수가 1 이상인 원시 다항식이다)을 진술로 올린 것이다. 출처의 유일성 증명은 F[x] 의 분해의 유일성과 원시 다항식의 비교로 하고, 이 항목은 대신 D[X] 의 기약원이 모두 소원이라는 것((4)의 끝)을 보여 다음 항목이 기약원 분해의 유일성을 4단원의 판정으로 얻게 한다. (2)의 상수 다항식의 기약성은 출처의 증명 첫 문장 'If p(x) is a constant polynomial, then it must have a unique factorization since D is a ufd' 가 증명 없이 쓰는 사실이다. 예시 '$\\mathbb{Z}[X]$의 기약원 $2$, $X$, $X^2 - 3$' 의 X² − 3 이 ℚ 위에서 기약이라는 것은 출처 Example 17.11(p.215)이 x² − 2 가 ℚ 위에서 기약이라고 하는 것과 같은 종류의 다항식이다."
   - ref: stacks-project-algebra
-    loc: "Factorization 절, Lemma 0BC1 의 증명, algebra.tex:29594–29595"
+    loc: "Factorization 절, Lemma 0BC1 의 증명, algebra.tex:29594–29595; Examples of spectra of rings 절, Example 00EZ, algebra.tex:4877–4880"
     checked: original
-    note: "Stacks Lemma 0BC1 의 증명은 'every prime element of R maps to a prime element of R[x]' 라는 관찰을 증명 없이 쓰고, 이것이 이 항목의 (1)이다. Stacks 의 소원은 0 도 포함하는 정의(Definition 034P)이고 이 항목의 소원은 0 과 가역원을 뺀다. 이 항목의 (1)의 증명은 UFD 위의 가우스 보조정리의 (1)로 했다."
+    note: "Stacks Lemma 0BC1 의 증명은 'every prime element of R maps to a prime element of R[x]' 라는 관찰을 증명 없이 쓰고, 이것이 이 항목의 (1)이다. Stacks 의 소원은 0 도 포함하는 정의(Definition 034P)이고 이 항목의 소원은 0 과 가역원을 뺀다. 이 항목의 (1)의 증명은 UFD 위의 가우스 보조정리의 (1)로 했다. Stacks Example 00EZ(Spec ℤ[x] 의 기술)는 ℤ[x] 에서 기약인 상수가 아닌 다항식이 'By Gauss' lemma' ℚ[x] 에서도 기약이라고 적으며, (4)의 (ii)를 D = ℤ 에서 읽은 것의 한 방향과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 기약원 두 종류 나눔의 출처 부정 주장을 Judson 원문 검색으로 확인하고 예의 수치와 (4)의 경계(상수, 체)를 따졌다."
 added: 2026-12-03

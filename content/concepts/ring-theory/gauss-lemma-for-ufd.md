@@ -11,9 +11,9 @@ requires: [prime-number, divisibility, ring, ring-examples, integral-domain, fie
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, 소절 Factorization in D[x], Theorem 18.24 (p.232); 17.3절 Irreducible Polynomials, Theorem 17.14 와 그 증명 (p.216)"
+    loc: "18.2절 Factorization in Integral Domains, 소절 Factorization in D[x], Theorem 18.24 (p.232); 17.3절 Irreducible Polynomials, Theorem 17.14 와 그 증명 (p.216); 17.5절 Exercises, 연습문제 27 (p.222)"
     checked: original
-    note: "출처는 소절 첫머리(p.232)에서 'Our first task is to obtain a more general version of Gauss’s Lemma (Theorem 17.14)' 라고 적는다. 출처 Theorem 18.24(p.232)는 D 가 ufd 이고 f(x), g(x) 가 원시이면 f(x)g(x) 가 원시라는 것이고, 이 항목의 (2)이다. 출처의 증명은 곱의 계수를 나누는 소원 p 에 대하여 p ∤ a_r 인 가장 작은 r 과 p ∤ b_s 인 가장 작은 s 를 잡아 c_{r+s} 를 보는 것이고, 이 항목의 (1)은 그 증명이 쓰는 사실을 소원 하나에 대한 진술로 올린 것이다. 출처는 c_{r+s} = a_0 b_{r+s} + ⋯ + a_{r+s} b_0 에서 범위를 넘는 첨자의 계수(f 의 차수 m 보다 큰 i 의 a_i 등)를 0 으로 읽는다는 것을 적지 않는다. 이 항목은 가장 작은 첨자 대신 몫환 D/pD 와 계수 사상으로 증명했다. 이것은 출처 Theorem 17.14 의 증명(p.216)이 ℤ 와 소수 p 에 대하여 계수를 법 p 로 줄인 두 다항식의 곱이 Zp[x] 에서 0 이 되는 것과 Zp[x] 가 정역이라는 것으로 모순을 끌어내는 것과 같은 발상이다. 이 항목의 진술에는 D 가 ufd 라는 가정이 필요 없다(증명은 p 가 소원이라는 것만 쓴다). 예시 '(3X + 2)(2X + 3) 을 법 2 와 법 3 으로 줄이기' 에서 가장 작은 첨자 r, s 를 찾는 계산은 출처 Theorem 18.24 의 증명과 같은 발상이다."
+    note: "출처는 소절 첫머리(p.232)에서 'Our first task is to obtain a more general version of Gauss’s Lemma (Theorem 17.14)' 라고 적는다. 출처 Theorem 18.24(p.232)는 D 가 ufd 이고 f(x), g(x) 가 원시이면 f(x)g(x) 가 원시라는 것이고, 이 항목의 (2)이다. 출처의 증명은 곱의 계수를 나누는 소원 p 에 대하여 p ∤ a_r 인 가장 작은 r 과 p ∤ b_s 인 가장 작은 s 를 잡아 c_{r+s} 를 보는 것이고, 이 항목의 (1)은 그 증명이 쓰는 사실을 소원 하나에 대한 진술로 올린 것이다. 출처는 c_{r+s} = a_0 b_{r+s} + ⋯ + a_{r+s} b_0 에서 범위를 넘는 첨자의 계수(f 의 차수 m 보다 큰 i 의 a_i 등)를 0 으로 읽는다는 것을 적지 않는다. 이 항목은 가장 작은 첨자 대신 몫환 D/pD 와 계수 사상으로 증명했다. 이것은 출처 Theorem 17.14 의 증명(p.216)이 ℤ 와 소수 p 에 대하여 계수를 법 p 로 줄인 두 다항식의 곱이 Zp[x] 에서 0 이 되는 것과 Zp[x] 가 정역이라는 것으로 모순을 끌어내는 것과 같은 발상이다. 이 증명이 쓰는 '정역 위의 다항식환은 정역' 은 출처 연습문제 17.27(p.222, R[x1, …, xn] 이 정역임을 보이라)의 n = 1 인 경우이다. 이 항목의 진술에는 D 가 ufd 라는 가정이 필요 없다(증명은 p 가 소원이라는 것만 쓴다). 예시 '(3X + 2)(2X + 3) 을 법 2 와 법 3 으로 줄이기' 에서 가장 작은 첨자 r, s 를 찾는 계산은 출처 Theorem 18.24 의 증명과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 Judson 18.26 의 'by Gauss’s Lemma' 와 18.29 의 m = s 를 원문으로 확인하고, 정역 위의 가우스 보조정리의 가정을 따졌다."
 added: 2026-12-03

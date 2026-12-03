@@ -11,9 +11,9 @@ requires: [divisibility, prime-number, well-ordering-principle, even-and-odd, in
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, Example 18.10 (p.229); 18.4절 Exercises, 연습문제 2 (p.235), 16, 17 (p.236); Appendix B, 18.4.2 와 18.4.16 의 Hint (p.331)"
+    loc: "16.7절 Exercises, 연습문제 12 (p.205); 18.2절 Factorization in Integral Domains, Example 18.10 (p.229); 18.4절 Exercises, 연습문제 2 (p.235), 16, 17 (p.236); Appendix B, 18.4.2 와 18.4.16 의 Hint (p.331)"
     checked: original
-    note: "출처 Example 18.10(p.229)은 ℤ[√3 i] = {a + b√3 i} 가 정역이고 가역원이 ±1 뿐이며, a² + 3b² = 2 인 정수가 없으므로 2 와 1 ± √3 i 가 기약원이어서 4 = 2 · 2 = (1 − √3 i)(1 + √3 i) 가 서로 다른 두 기약원 분해라고 보인다. (3)은 같은 발상을 ℤ[2i] 와 a² + 4b² = 2 로 한 것이고, 이 항목은 그에 더해 ι(2) 가 소원이 아님을 보이고 uniqueness-when-irreducibles-are-prime 의 (2)로 결론을 낸다. 연습문제 18.16(p.236)은 ℤ[√5 i] 가 UFD 가 아님을 보이라 하고 그 Hint(p.331)는 21 을 두 가지로 분해하라고 하며, 연습문제 18.17(p.236)은 UFD 의 부분 정역이 UFD 인지 묻는다. (3)의 ℤ[2i] 는 UFD 인 ℤ[i] 의 부분 정역이 UFD 가 아닌 예이다. 연습문제 18.2(p.235)는 5, 1 + 3i, 6 + 8i, 2 를 ℤ[i] 의 기약원의 곱으로 나타내라 하고 Hint(p.331)가 5 = −i(1 + 2i)(2 + i), 6 + 8i = −i(1 + i)²(2 + i)² 를 적는다. (1)과 확인 질문 '$1 + 7i$를 $\\mathbb{Z}[i]$의 기약원의 곱으로 나타내라.' 는 같은 종류의 계산이다."
+    note: "출처 Example 18.10(p.229)은 ℤ[√3 i] = {a + b√3 i} 가 정역이고 가역원이 ±1 뿐이며, a² + 3b² = 2 인 정수가 없으므로 2 와 1 ± √3 i 가 기약원이어서 4 = 2 · 2 = (1 − √3 i)(1 + √3 i) 가 서로 다른 두 기약원 분해라고 보인다. (3)은 같은 발상을 ℤ[2i] 와 a² + 4b² = 2 로 한 것이고, 이 항목은 그에 더해 ι(2) 가 소원이 아님을 보이고 uniqueness-when-irreducibles-are-prime 의 (2)로 결론을 낸다. 예시 '$\\mathbb{Z}[i]$에서 본 $\\iota(4)$의 두 분해' 는 출처 Example 18.10 과 같은 수 4 의 두 곱을 ℤ[i] 에서 보는 것이다. Example 18.10 이 ℤ[√3 i] 가 정역이라는 근거로 드는 연습문제 16.12(p.205)는 ℤ[√3 i] 가 정역임을 보이라는 것이고, (3)의 (i)과 같은 발상이다. 연습문제 18.16(p.236)은 ℤ[√5 i] 가 UFD 가 아님을 보이라 하고 그 Hint(p.331)는 21 을 두 가지로 분해하라고 하며, 연습문제 18.17(p.236)은 UFD 의 부분 정역이 UFD 인지 묻는다. (3)의 ℤ[2i] 는 UFD 인 ℤ[i] 의 부분 정역이 UFD 가 아닌 예이다. 연습문제 18.2(p.235)는 5, 1 + 3i, 6 + 8i, 2 를 ℤ[i] 의 기약원의 곱으로 나타내라 하고 Hint(p.331)가 5 = −i(1 + 2i)(2 + i), 6 + 8i = −i(1 + i)²(2 + i)² 를 적는다. (1)과 확인 질문 '$1 + 7i$를 $\\mathbb{Z}[i]$의 기약원의 곱으로 나타내라.' 는 같은 종류의 계산이다."
   - ref: stein-elementary-number-theory
     loc: "5.8절 Exercises, 연습문제 5.8 (p.122)"
     checked: original

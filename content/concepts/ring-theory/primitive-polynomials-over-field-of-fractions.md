@@ -11,13 +11,13 @@ requires: [prime-number, strong-induction, ring, ring-examples, integral-domain,
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, 소절 Factorization in D[x], Lemma 18.25, Lemma 18.26, Corollary 18.27, Corollary 18.28 (p.233)"
+    loc: "18.2절 Factorization in Integral Domains, 소절 Factorization in D[x], Theorem 18.24 (p.232), Lemma 18.25, Lemma 18.26, Corollary 18.27, Corollary 18.28, Theorem 18.29 의 증명 (p.233)"
     checked: original
     note: "출처 Lemma 18.26(p.233)은 D 가 ufd 이고 F 가 그 분수체일 때 p(x) ∈ D[x] 가 F[x] 에서 f(x)g(x) 이면 같은 차수의 f1(x), g1(x) ∈ D[x] 로 p(x) = f1(x)g1(x) 라는 것이고, 이 항목의 (4)이다. 출처의 증명은 'it must be the case that ab | a1 b1 by Gauss’s Lemma' 에서 Theorem 18.24(원시 다항식의 곱은 원시)와 함께, content 가 연관원을 빼면 하나라는 것을 증명 없이 쓰고, 마지막에 얻는 것은 'p(x) = cf1(x)g1(x)' 라서 진술의 꼴과 c 만큼 다르다(cf1 을 새 f1 으로 읽어야 한다). 이 항목은 content 를 쓰지 않고, (2)(원시 다항식 f 와 κ(d)g = fh 이면 d 가 h 의 모든 계수를 나눈다)를 d 의 길이에 대한 강한 귀납으로 보인 뒤 (3)과 (4)를 얻었다. (4)는 출처보다 강하게 두 인수를 K 의 같은 원소 u 와 그 역원으로 옮긴다는 것까지 진술한다. 출처 Corollary 18.27 은 원시 다항식이 F[x] 에서 기약인 것과 D[x] 에서 기약인 것이 같다는 것이고, 이 항목의 (5)이다. 출처는 원시 다항식의 차수가 0 인 경우를 따로 말하지 않는다(그때는 원시 다항식이 가역원이라 양쪽 모두 기약이 아니다). 이 항목은 차수가 1 이상인 경우만 진술한다. 출처 Corollary 18.28(모닉 p(x))은 (4)를 모닉 다항식에 쓴 것이다. 출처는 D 를 분수체 안에 동일시해 'af(x) 가 D[x] 에 있다' 고 쓰고, 이 항목은 동일시하지 않고 분수체 꼴의 쌍 (K, j) 와 계수 사상 g^j 로 진술한다. (1)의 꼴(영이 아닌 K[X] 의 원소 = K 의 원소 × 원시 다항식)은 출처 Lemma 18.26 과 Theorem 18.29 의 증명이 af(x) = a1 f1(x) 로 쓰는 단계를 진술로 올린 것이다."
   - ref: judson-abstract-algebra
-    loc: "17.3절 Irreducible Polynomials, Theorem 17.14 (p.216)"
+    loc: "17.3절 Irreducible Polynomials, Lemma 17.13 과 그 증명, Theorem 17.14 (p.216), Corollary 17.15 와 Example 17.16 (p.217)"
     checked: original
-    note: "출처 Theorem 17.14 는 모닉인 p(x) ∈ Z[x] 가 Q[x] 에서 차수가 더 작은 두 다항식의 곱이면 같은 차수의 모닉 정수 계수 다항식의 곱이라는 것이다. 이 항목의 (6)은 (4)를 D = ℤ, K = ℚ 에 쓴 것이 다항식환과 체 강의의 가우스 보조정리(gauss-lemma)의 (1)과 같은 결론이라는 것이고, 그 (1)은 출처 Theorem 17.14 를 모닉을 가정하지 않는 꼴로 넓힌 것이다."
+    note: "출처 Theorem 17.14 는 모닉인 p(x) ∈ Z[x] 가 Q[x] 에서 차수가 더 작은 두 다항식의 곱이면 같은 차수의 모닉 정수 계수 다항식의 곱이라는 것이다. 이 항목의 (6)은 (4)를 D = ℤ, K = ℚ 에 쓴 것이 다항식환과 체 강의의 가우스 보조정리(gauss-lemma)의 (1)과 같은 결론이라는 것이고, 그 (1)은 출처 Theorem 17.14 를 모닉을 가정하지 않는 꼴로 넓힌 것이다. 출처 Lemma 17.13(p.216)은 p(x) ∈ Q[x] 를 서로소인 정수 r, s 와 서로소인 정수 계수 a0, …, an 으로 (r/s)(a0 + a1x + ⋯ + anxn) 꼴로 쓸 수 있다는 것이고, (1)을 D = ℤ, K = ℚ 에서 진술한 것과 같은 내용이다. 그 증명(분모를 곱해 정수 계수로 만든 뒤 계수의 최대공약수를 묶어 낸다)은 예시 '유리수 계수 다항식을 유리수와 원시 다항식의 곱으로 쓰기' 의 계산과 같은 발상이다. 확인 질문 '$X^2 + X + 1$은 $\\mathbb{Z}[X]$의 기약원인가?' 와 반례 '$\\mathbb{Q}$ 위에서 기약이지만 $\\mathbb{Z}[X]$의 기약원이 아닌 $2X^2 + 4$' 에서 모닉 다항식의 유리수 근의 후보를 상수항을 나누는 정수로 좁혀 값을 보는 것은 출처 Corollary 17.15 와 Example 17.16(p.217, 후보 ±1 에서 p(1) = 1, p(−1) = 3)과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 Judson 18.26 의 'by Gauss’s Lemma' 와 18.29 의 m = s 를 원문으로 확인하고, 정역 위의 가우스 보조정리의 가정을 따졌다."
 added: 2026-12-03
