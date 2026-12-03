@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series, lebesgue-integration, combinatorics-and-graphs, polynomials-fields-and-galois]
 status: in-progress
 planned_units:
-  - 부등식과 큰 수의 법칙
   - 확률 생성함수
 ---
 
