@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, real-function-space, finite-sum-of-reals, lin
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "10.6절 Green's theorem, Theorem 10.6.4 (p.129), type III 영역에 대한 Theorem 10.6.4 의 증명 (pp.129–130); 9.1절 Differentiation under the integral, Theorem 9.1.1 (p.65)"
+    loc: "10.6절 Green's theorem, Theorem 10.6.4 (p.129), type III 영역에 대한 Theorem 10.6.4 의 증명 (pp.129–130), Example 10.6.6 (p.132); 10.6.1소절 Exercises, Exercise 10.6.1–10.6.7, 특히 Exercise 10.6.5 (p.133); 9.1절 Differentiation under the integral, Theorem 9.1.1 (p.65); 9.1.1소절 Exercises, Exercise 9.1.3 (p.68)"
     checked: original
-    note: "출처는 그린 정리를 type III 영역(type I 이면서 type II 인 영역)에서만 증명하고, Q dy 의 등식은 영역을 type II 로 쓴 기술(c < y < d, h(y) < x < k(y))에서 반복 적분과 Q dy 가 가로 변에서 0 이라는 것으로 얻는다. 이 항목의 (1)은 같은 등식을 type I 에 해당하는 세로 단순 영역의 기술만으로 얻고, (2)는 역할을 바꾼 것이다. 증명에 쓰는 적분 기호 아래의 미분은 출처 9.1절 Theorem 9.1.1(Leibniz integral rule)의 내용이고, 출처는 이것을 Example 10.6.6 (p.132)에서 그린 정리와 함께 조화함수의 평균값 성질을 보이는 데에 쓴다. 이 항목의 증명이 하는 계산(세로 선분 위의 Q dy 의 적분을 [0, 1] 위의 적분으로 옮기고 x 에 대해 미분하는 것)은 출처 10.6절의 본문과 연습문제 10.6.1–10.6.7 에 나오지 않는다."
+    note: "출처는 그린 정리를 type III 영역(type I 이면서 type II 인 영역)에서만 증명하고, Q dy 의 등식은 영역을 type II 로 쓴 기술(c < y < d, h(y) < x < k(y))에서 반복 적분과 Q dy 가 가로 변에서 0 이라는 것으로 얻는다. 이 항목의 (1)은 같은 등식을 type I 에 해당하는 세로 단순 영역의 기술만으로 얻고, (2)는 역할을 바꾼 것이다. 증명에 쓰는 적분 기호 아래의 미분은 출처 9.1절 Theorem 9.1.1(Leibniz integral rule)의 내용이고, 출처는 이것을 Example 10.6.6 (p.132)에서 그린 정리와 함께 조화함수의 평균값 성질을 보이는 데에 쓴다. 이 항목의 증명이 하는 계산(세로 선분 위의 Q dy 의 적분을 [0, 1] 위의 적분으로 옮기고 x 에 대해 미분하는 것)은 출처 10.6절의 본문과 연습문제 10.6.1–10.6.7 에 나오지 않는다. 출처 Exercise 9.1.3 의 Hint 는 f(x) = ∫_0^x f′(s) ds 를 0 에서 1 까지의 적분으로 다시 쓰게 하는데, 끝점이 움직이는 적분을 [0, 1] 위의 적분으로 옮겨 적분 기호 아래에서 다루는 것은 (3)의 G 와 같은 발상이다. 예시 '삼각형 위의 $xy\\,dy$'의 삼각형은 출처 Exercise 10.6.5 가 넓이를 묻는 삼각형에서 꼭짓점이 (0, 0), (1, 0), (1, 1) 인 경우이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 예의 값(꺾인 그래프의 7/3, 가로 영역의 1/3, 2/3)과 출처 위치(Trench Example 7.2.6)를 표본 확인했고, 이름 '그린 등식'을 쓰지 않게 한 고침을 word-diff 로 읽었다."
 added: 2026-12-03

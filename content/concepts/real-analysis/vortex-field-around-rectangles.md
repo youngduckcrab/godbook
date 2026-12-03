@@ -13,7 +13,7 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "10.6절 Green's theorem, Example 10.6.5 (p.131)"
     checked: original
-    note: "출처 Example 10.6.5 는 (P, Q) = (−y/(x² + y²), x/(x² + y²)) 를 vortex vector field 라 부르고, 안쪽(interior)에 원점을 품는 직사각형을 시계 반대 방향으로 도는 경로 γ 를 따른 P dx + Q dy 의 적분이 2π 라고 주장한다. 증명은 γ 안에 들어가는 원점 중심의 원 C 와 γ 사이를 축을 따라 네 type III 조각으로 잘라 그린 정리로 γ 의 적분을 C 의 적분으로 옮기고, C 위의 적분 −2π(시계 방향)를 계산한다. (2)는 같은 직사각형에서 같은 옮기기를 원 대신 원점 중심의 정사각형 둘레로 하고, 값은 2π 대신 4κ 로 둔다. 같은 예의 끝 문단은 γ 가 원점을 품지 않으면 그린 정리를 γ 에 바로 써서 적분이 0 이고, 그래서 이 적분이 원점이 γ 안에 있는지를 알아낸다고 적는다. (1)과 (3)의 마지막 문장이 이것이다."
+    note: "출처 Example 10.6.5 는 (P, Q) = (−y/(x² + y²), x/(x² + y²)) 를 vortex vector field 라 부르고, 안쪽(interior)에 원점을 품는 직사각형을 시계 반대 방향으로 도는 경로 γ 를 따른 P dx + Q dy 의 적분이 2π 라고 주장한다. 증명은 γ 안에 들어가는 원점 중심의 원 C 와 γ 사이를 축을 따라 네 type III 조각으로 잘라 그린 정리로 γ 의 적분을 C 의 적분으로 옮기고, C 위의 적분이 −2π(시계 방향)라는 계산은 독자에게 맡긴다. (2)는 같은 직사각형에서 같은 옮기기를 원 대신 원점 중심의 정사각형 둘레로 하고, 값은 2π 대신 4κ 로 둔다. 같은 예의 끝 문단은 γ 가 원점을 품지 않으면 그린 정리를 γ 에 바로 써서 적분이 0 이고, 그래서 이 적분이 원점이 γ 안에 있는지를 알아낸다고 적는다. (1)과 (3)의 마지막 문장이 이것이다."
   - ref: lebl-basic-analysis-2
     loc: "9.2.2소절 Path integral of a one-form, Example 9.2.8 (p.74), Example 9.2.11 (p.75); 9.3.1소절 Path independent integrals, Example 9.3.7 (p.88)"
     checked: original

@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, real-function-space, absolute-value, standard
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "10.6절 Green's theorem, Theorem 10.6.4 (p.129), type III 영역에 대한 Theorem 10.6.4 의 증명 (pp.129–130)"
+    loc: "10.6절 Green's theorem, Theorem 10.6.4 (p.129), type III 영역에 대한 Theorem 10.6.4 의 증명 (pp.129–130); 10.5절, Proposition 10.5.8 (p.126); 10.6.1소절 Exercises, Exercise 10.6.4 (p.133)"
     checked: original
-    note: "출처의 증명은 type I 영역 U 에서 Proposition 10.5.8 로 ∫_U −∂P/∂y = ∫_a^b ∫_{f(x)}^{g(x)} −∂P/∂y(x, y) dy dx = ∫_a^b P(x, f(x)) dx − ∫_a^b P(x, g(x)) dx 를 얻고, P dx 가 세로 변에서 0 이며 위 그래프의 방향을 바꾸어 ∫_{∂U} P dx = ∫_U −∂P/∂y 를 얻는다. 이어서 U 가 type II 이기도 하므로 같은 방법으로 ∫_U ∂Q/∂x = ∫_c^d (Q(k(y), y) − Q(h(y), y)) dy = ∫_{∂U} Q dy 를 얻는다. 이 항목의 (1)과 (2)가 그 두 계산이고, 출처가 쓰지 않고 넘어간 단계(안쪽 적분에 미적분의 기본정리를 쓰는 것, f(x) = g(x) 인 점)를 적었다. 출처는 열린 U 위에서 f(x) < g(x) 를 요구하고, 이 항목은 닫힌 단순 영역 K 에서 f(x) = g(x) 인 점을 허락한다. 예시 '닫힌 상자 위의 $-y\\,dx$'의 −y dx 는 출처 Exercise 10.6.4 a) (p.133)가 원판의 경계에서 계산하게 하는 −y dx 와 같은 미분형식이다."
+    note: "출처의 증명은 type I 영역 U 에서 Proposition 10.5.8 로 ∫_U −∂P/∂y = ∫_a^b ∫_{f(x)}^{g(x)} −∂P/∂y(x, y) dy dx = ∫_a^b P(x, f(x)) dx − ∫_a^b P(x, g(x)) dx 를 얻고, P dx 가 세로 변에서 0 이며 위 그래프의 방향을 바꾸어 ∫_{∂U} P dx = ∫_U −∂P/∂y 를 얻는다. 이어서 U 가 type II 이기도 하므로 같은 방법으로 ∫_U ∂Q/∂x = ∫_c^d (Q(k(y), y) − Q(h(y), y)) dy = ∫_{∂U} Q dy 를 얻는다. 이 항목의 (1)과 (2)가 그 두 계산이고, 출처가 쓰지 않고 넘어간 단계(안쪽 적분에 미적분의 기본정리를 쓰는 것, f(x) = g(x) 인 점)를 적었다. 출처의 type I 은 열린집합 {f(x) < y < g(x)} 로 주어지고 증명이 쓰는 Proposition 10.5.8 은 (a, b) 의 모든 x 에서 f(x) < g(x) 를 가정하며, 이 항목은 닫힌 단순 영역 K 에서 f(x) = g(x) 인 점을 허락한다. 예시 '닫힌 상자 위의 $-y\\,dx$'의 −y dx 는 출처 Exercise 10.6.4 a) (p.133)가 원판의 경계에서 계산하게 하는 −y dx 와 같은 미분형식이다."
   - ref: trench-real-analysis
-    loc: "7.2 Iterated Integrals and Multiple Integrals, Example 7.2.6, trench_real_analysis.tex:33665–33694"
+    loc: "7.2 Iterated Integrals and Multiple Integrals, Example 7.2.6, trench_real_analysis.tex:33665–33712"
     checked: original
-    note: "예시 '꼭짓점에서 만나는 두 그래프'의 집합은 Trench Example 7.2.6 의 S = {(x, y) : y² ≤ x ≤ y, 0 ≤ y ≤ 1} 의 두 좌표를 맞바꾼 집합이다. Trench 는 그 위에서 xy 의 적분을 반복 적분으로 계산해 1/24 를 얻고, 이 예시는 −∂₂P 의 적분을 반복 적분으로 계산한다."
+    note: "예시 '꼭짓점에서 만나는 두 그래프'의 집합은 Trench Example 7.2.6 의 S = {(x, y) : y² ≤ x ≤ y, 0 ≤ y ≤ 1} 의 두 좌표를 맞바꾼 집합이다. Trench 는 그 위에서 xy 의 적분을 두 꼴의 반복 적분으로 계산해 1/24 를 얻고, 이 예시는 P(x, y) = xy 로 두고 −∂₂P 의 적분을 반복 적분으로 계산한다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 예의 값(꺾인 그래프의 7/3, 가로 영역의 1/3, 2/3)과 출처 위치(Trench Example 7.2.6)를 표본 확인했고, 이름 '그린 등식'을 쓰지 않게 한 고침을 word-diff 로 읽었다."
 added: 2026-12-03

@@ -17,7 +17,7 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "9.2.2소절 Path integral of a one-form, Example 9.2.13 (p.77)"
     checked: original
-    note: "출처 Example 9.2.13 은 단위원을 한 번 도는 γ(t) = (cos t, sin t) 를 따른 −y dx + x dy 의 적분이 2π 라고 계산한다. 반지름 1 인 원판의 넓이의 두 배이고, (2)의 셋째 꼴과 같은 미분형식이다. 이 항목은 원과 사인·코사인을 쓰지 않는다."
+    note: "출처 Example 9.2.13 은 단위원을 한 번 도는 γ(t) = (cos t, sin t) 를 따른 −y dx + x dy 의 적분이 2π 라고 계산한다. 반지름 1 인 원판의 넓이의 두 배이고, 이 미분형식은 (2)의 셋째 꼴에서 1/2 을 곱하기 전의 −y dx + x dy 와 같다. 이 항목은 원과 사인·코사인을 쓰지 않는다."
 status: reviewed
 review_note: "2026-12-03 자기 검토와 지휘자의 확인(기록 대조, 출처 대목 Example 9.2.13과 10.6.5 직접 검색, 선분 적분 공식 재계산). 경계 경우의 설명 문장 4건과 근거 표기 4건을 자기 검토에서 고쳤다."
 added: 2026-12-03

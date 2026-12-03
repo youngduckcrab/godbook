@@ -13,7 +13,7 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "10.6.1소절 Exercises, Exercise 10.6.4 와 Exercise 10.6.5 (p.133)"
     checked: original
-    note: "출처 Exercise 10.6.4 는 원판의 경계를 양의 방향으로 두고 a) ∫ −y dx, b) ∫ x dy, c) ∫ (−y/(x² + y²)) dx + (x/(x² + y²)) dy 를 계산하게 한다. (1)은 a), b)의 두 적분을 원판 대신 포물선과 직선 사이의 세로 단순 영역에서 계산한 것이고, (3)은 c)의 미분형식을 원판 대신 오각형의 둘레에서 적분한 것이다. 출처 Exercise 10.6.5 는 그린 정리로 꼭짓점이 (x₁, y₁), (x₂, y₂), (x₃, y₃) 인 삼각형의 넓이가 ½|x₁y₂ + x₂y₃ + x₃y₁ − y₁x₂ − y₂x₃ − y₃x₁| 임을 보이게 한다. (2)는 같은 꼴의 식(꼭짓점마다 x_{i−1}y_i − x_iy_{i−1} 의 합의 절반)을 오각형에 쓴다."
+    note: "출처 Exercise 10.6.4 는 원판의 경계를 양의 방향으로 두고 a) ∫ −y dx, b) ∫ x dy, c) ∫ −y/2 dx + x/2 dy 를 계산하게 한다. (1)은 a), b)의 두 적분을 원판 대신 포물선과 직선 사이의 세로 단순 영역에서 계산한 것이고, (2)의 ½∫_Π −y dx + x dy 는 c)의 미분형식을 원판 대신 오각형의 둘레에서 적분한 것이다. 출처 Exercise 10.6.5 는 그린 정리로 꼭짓점이 (x₁, y₁), (x₂, y₂), (x₃, y₃) 인 삼각형의 넓이가 ½|x₁y₂ + x₂y₃ + x₃y₁ − y₁x₂ − y₂x₃ − y₃x₁| 임을 보이게 한다. (2)는 같은 꼴의 식(꼭짓점마다 x_{i−1}y_i − x_iy_{i−1} 의 합의 절반)을 오각형에 쓴다."
   - ref: lebl-basic-analysis-2
     loc: "10.6절 Green's theorem, Example 10.6.5 (p.131)"
     checked: original

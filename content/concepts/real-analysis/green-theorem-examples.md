@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, real-function-space, interval, partition-of-a
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "10.6절 Green's theorem, Exercise 10.6.3 과 Exercise 10.6.4 (p.133)"
+    loc: "10.6절 Green's theorem, Theorem 10.6.4 뒤 type I·II 의 정의 (p.129); 10.6.1소절 Exercises, Exercise 10.6.3 과 Exercise 10.6.4 (p.133)"
     checked: original
     note: "(3)은 출처 Exercise 10.6.3 과 같은 주장이다: 출처는 type III 영역 V 와 V 의 닫힘을 품는 열린집합 U 위의 두 번 연속미분가능한 f 에 대하여 ∫_{∂V} ∂f/∂x dx + ∂f/∂y dy = 0 을 증명하라고 한다. 이 항목은 세로 단순 영역 또는 가로 단순 영역에서 양변이 각각 0 임을 보인다. (4)의 −y dx + x dy 는 출처 Exercise 10.6.4 가 원판의 경계에서 a) −y dx, b) x dy 로 나누어 계산하게 하는 미분형식들의 합이고, 이 항목은 직사각형에서 계산한다. (2)의 집합은 출처 Theorem 10.6.4 뒤의 type II 의 꼴 {c < y < d, h(y) < x < k(y)} 에 경계를 넣은 것이다."
   - ref: trench-real-analysis
-    loc: "7.2 Iterated Integrals and Multiple Integrals, Example 7.2.6, trench_real_analysis.tex:33665–33694"
+    loc: "7.2 Iterated Integrals and Multiple Integrals, Example 7.2.6, trench_real_analysis.tex:33665–33712; Example 7.2.7, trench_real_analysis.tex:33716–33765"
     checked: original
-    note: "(2)의 집합 {0 ≤ y ≤ 1, 0 ≤ x ≤ y²} 는 Trench Example 7.2.6 이 x = y² 과 x = y 로 둘러싸인 S = {y² ≤ x ≤ y, 0 ≤ y ≤ 1} 를 가로 꼴 (7.2.17)로 쓰는 것과 같은 꼴(왼쪽과 오른쪽 경계가 y 의 함수)로 쓴 집합이고, 경계의 한쪽이 같은 포물선 x = y² 이다."
+    note: "(2)의 집합 {0 ≤ y ≤ 1, 0 ≤ x ≤ y²} 는 Trench Example 7.2.6 이 x = y² 과 x = y 로 둘러싸인 S = {y² ≤ x ≤ y, 0 ≤ y ≤ 1} 를 가로 꼴 (7.2.17)로 쓰는 것과 같은 꼴(왼쪽과 오른쪽 경계가 y 의 함수)로 쓴 집합이고, 경계의 한쪽이 같은 포물선 x = y² 이다. (1)의 영역 {0 ≤ x ≤ 2, 0 ≤ y ≤ 1 + |x − 1|} 은 Trench Example 7.2.7 의 S = {(x, y) : −1 ≤ x ≤ 1, 0 ≤ y ≤ 1 + |x|} 를 가로로 1 만큼 옮긴 집합이고, Trench 는 S 를 꺾이는 점 x = 0 에서 S₁, S₂ 로 나누어 반복 적분한다. (1)의 분할 {0, 1, 2} 도 꺾이는 점에서 나눈다. (1)의 값 7/3 은 Trench 가 같은 예에서 얻는 ∫_S (x + y) d(x, y) = 7/3 과 같은 수이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토. 지휘자가 예의 값(꺾인 그래프의 7/3, 가로 영역의 1/3, 2/3)과 출처 위치(Trench Example 7.2.6)를 표본 확인했고, 이름 '그린 등식'을 쓰지 않게 한 고침을 word-diff 로 읽었다."
 added: 2026-12-03
