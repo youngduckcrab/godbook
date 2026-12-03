@@ -1,0 +1,9 @@
+type: book
+authors: [Oscar Levin]
+title: "Discrete Mathematics: An Open Introduction"
+edition: "4판 (Fall 2024). GitHub 저장소 oscarlevin/discrete-book 의 main 가지 커밋 1a2005c6797bec10289f09e706f81c6c4b809a52 에 있는 PreTeXt 원본"
+year: 2024
+url: https://discrete.openmathbooks.org/
+access: open
+license: CC BY-NC-SA 4.0
+note: "저자가 무료로 공개하는 교재이다(웹판 https://discrete.openmathbooks.org/dmoi4/). 원본 source/frontmatter.ptx 의 판권면에 날짜 'Fall 2024', 저작권 '2013–2025' 와 CC BY-NC-SA 4.0 이 적혀 있고, 저장소의 LICENSE 파일은 4판부터 이 라이선스이며 3판까지는 CC BY-SA 4.0 이라고 적는다. source/bookinfo.ptx 는 4판이 2024년 8월에 나왔다고 적는다. 쪽 번호가 없으므로 이 사이트의 loc 는 절 번호와 제목, 블록 번호(웹 4판의 번호, 예: Example 4.4.5)와 원본 파일의 줄(source/<파일>.ptx:<줄>)로 적는다. 번호가 없는 묶음 글(assemblage)은 그 제목으로 가리킨다. 장 번호는 0부터이고(0 서론, 1 논리, 2 그래프 이론, 3 세기, 4 수열, 5 이산 구조, 6 추가 주제), 정의·예·주의는 절마다 한 줄 번호 x.y.z 를 함께 쓴다. 연습문제는 절 끝의 Reading Questions, Practice Problems, Additional Exercises 묶음마다 1부터 센다. 원본 source/sec_seq-growth.ptx 의 723–985행(소절 'Solving recurrence relations')은 주석 처리되어 웹 4판에 나오지 않는다. 책은 0! = 1 로 정하고(source/sec_counting-combperm.ptx:313–316), 이항계수를 파스칼 삼각형의 성분 \\binom{n}{k} 로 정의하며 C(n,k) 로도 쓴다고 적는다. 그래프는 꼭짓점 집합이 공집합이 아닌 집합이라고만 하고 유한을 요구하지 않는다(source/sec_gt-intro.ptx:487–489)."

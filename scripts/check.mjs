@@ -37,6 +37,7 @@ for (const c of concepts) {
     if (!sources.has(s.ref)) err(c.file, `출처 '${s.ref}' 가 content/sources 에 없다`);
     if (!s.loc?.trim()) err(c.file, `출처 '${s.ref}' 의 위치(loc)가 비었다`);
     if (/지휘자|작성자에게|검토자/.test(`${s.note ?? ''} ${s.loc ?? ''}`)) warn(c.file, `출처 '${s.ref}' 의 메모에 작업 용어(지휘자·작성자·검토자)가 있다. 독자에게 보이는 글이므로 사실만 적는다`);
+    if (/\[\[[a-z0-9-]+(\||\]\])/.test(`${s.note ?? ''} ${s.loc ?? ''}`)) warn(c.file, `출처 '${s.ref}' 의 메모에 [[…]] 가 있다. 메모 안에서는 링크가 되지 않고 글자 그대로 보이므로 항목 이름을 글로 쓴다`);
   }
   const opened = (d.sources ?? []).some((s) => s.checked === 'original' || s.checked === 'mirror');
   if (d.status !== 'unverified' && !opened) err(c.file, `status 가 '${d.status}' 인데 실제로 열어 본 출처가 없다`);

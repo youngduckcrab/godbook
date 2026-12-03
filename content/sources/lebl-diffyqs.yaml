@@ -1,0 +1,9 @@
+type: book
+authors: [Jiří Lebl]
+title: "Notes on Diffy Qs: Differential Equations for Engineers"
+edition: Edition 6, version 6.11 (2026년 5월 18일)
+year: 2026
+url: https://www.jirka.org/diffyqs/diffyqs.pdf
+access: open
+license: CC BY-NC-SA 4.0 또는 CC BY-SA 4.0 (이중 라이선스)
+note: 저자가 PDF 전체와 LaTeX 원본(github.com/jirilebl/diffyqs)을 무료로 공개한다. 표지(PDF 1쪽)에 제목 "Notes on Diffy Qs", 부제 "Differential Equations for Engineers", 저자, 날짜 May 18, 2026 과 "(version 6.11)"이 있고, 판권면(PDF 2쪽)에 "Edition 6 (version 6.11)", "Copyright ©2008–2026 Jiří Lebl"과 Creative Commons Attribution-Noncommercial-Share Alike 4.0 International 및 Attribution-Share Alike 4.0 International 의 이중 라이선스가 적혀 있다. 출판사 표시는 없다. year 는 판권면의 마지막 연도이다. 쪽수는 책에 인쇄된 쪽 번호이며 PDF 파일의 쪽 번호와 같다. 공학도를 위한 교재로, Definition 환경 없이 본문에서 낱말을 정의하고 존재와 유일성 정리를 비롯한 대부분의 정리를 증명 없이 진술한다. 분수와 근호는 pdftotext 로 뽑은 텍스트에서 깨지는 일이 있으므로 수식은 PDF 나 LaTeX 원본에서 확인한다.
