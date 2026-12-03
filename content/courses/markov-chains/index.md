@@ -5,10 +5,9 @@ summary: 유한 개의 상태 위에서 전이행렬로 움직이는 마르코�
 level: undergrad
 order: 17
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series, linear-algebra-4, combinatorics-and-graphs, discrete-probability]
+requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series, linear-algebra-4, combinatorics-and-graphs, discrete-probability, lebesgue-integration]
 status: in-progress
 planned_units:
-  - 첫 도달
   - 흡수 연쇄
   - 에르고딕 연쇄
   - 평균 첫 도달 시간과 귀환 시간
