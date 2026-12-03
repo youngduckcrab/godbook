@@ -47,9 +47,12 @@ $m$, $n$, $p$는 자연수이다. 행렬, $M_{m \times n}$, 성분, 열, 행, �
    $$
    \begin{aligned}
    (A + B)'(t) &= A'(t) + B'(t), \\
-   (uA)'(t) &= u'(t)A(t) + u(t)A'(t), \\
-   (AC)'(t) &= A'(t)C(t) + A(t)C'(t), \\
-   (Ax)'(t) &= A'(t)x(t) + A(t)x'(t)
+   (uA)'(t) &= u'(t)A(t) \\
+   &\quad + u(t)A'(t), \\
+   (AC)'(t) &= A'(t)C(t) \\
+   &\quad + A(t)C'(t), \\
+   (Ax)'(t) &= A'(t)x(t) \\
+   &\quad + A(t)x'(t)
    \end{aligned}
    $$
    이다. 값이 한 행렬인 상수 행렬값 함수는 모든 점에서 미분가능하고 미분계수는 영행렬이다. $A$가 $t$에서 미분가능하고 $P$가 $\ell \times m$ 행렬, $Q$가 $n \times q$ 행렬이면 $(PA)'(t) = PA'(t)$이고 $(AQ)'(t) = A'(t)Q$이다. $A$가 $t$에서 미분가능하면 $A$는 $t$에서 연속이다.
@@ -61,14 +64,20 @@ $m$, $n$, $p$는 자연수이다. 행렬, $M_{m \times n}$, 성분, 열, 행, �
    - (i) $X$가 $t$에서 연속이면 $\det X$는 $t$에서 연속이다.
    - (ii) $X$가 $t$에서 미분가능하면 $\det X$는 $t$에서 미분가능하다. $i \in \{1, \dots, n\}$마다, $i$번째 행이 $X'(t)$의 $i$번째 행이고 나머지 행은 $X(t)$의 같은 번호의 행인 $n \times n$ 행렬을 $Y_i$라 하면
      $$
-     (\det X)'(t) = \det Y_1 + \cdots + \det Y_n
+     \begin{aligned}
+     &(\det X)'(t) \\
+     &= \det Y_1 + \cdots + \det Y_n
+     \end{aligned}
      $$
      이다. 오른쪽은 $i$번째 항이 $\det Y_i$인 길이 $n$인 실수의 열의 합이다. 특히 $n = 1$이면 $(\det X)'(t) = x_{1,1}'(t)$이다.
 6. (역행렬) $X : I \to M_{n \times n}$이고 $I$의 모든 $s$에서 $\det X(s) \ne 0$이라 하자. 그러면 모든 $s$에서 $X(s)$는 가역이고, $s$에서의 값이 $X(s)^{-1}$인 행렬값 함수를 $X^{-1}$로 쓴다.
    - (i) $X$가 $t$에서 연속이면 $X^{-1}$도 $t$에서 연속이다.
    - (ii) $X$가 $t$에서 미분가능하면 $X^{-1}$도 $t$에서 미분가능하고
      $$
-     (X^{-1})'(t) = -X(t)^{-1} X'(t) X(t)^{-1}
+     \begin{aligned}
+     &(X^{-1})'(t) \\
+     &= -X(t)^{-1} X'(t) X(t)^{-1}
+     \end{aligned}
      $$
      이다.
 7. (적분) $A, B : I \to M_{m \times n}$, $\alpha$, $\beta \in I$, $c$는 실수이다.
@@ -103,9 +112,12 @@ The following hold. Below, $I$ is an interval, $t \in I$, and $\ell$, $q$ are na
    $$
    \begin{aligned}
    (A + B)'(t) &= A'(t) + B'(t), \\
-   (uA)'(t) &= u'(t)A(t) + u(t)A'(t), \\
-   (AC)'(t) &= A'(t)C(t) + A(t)C'(t), \\
-   (Ax)'(t) &= A'(t)x(t) + A(t)x'(t).
+   (uA)'(t) &= u'(t)A(t) \\
+   &\quad + u(t)A'(t), \\
+   (AC)'(t) &= A'(t)C(t) \\
+   &\quad + A(t)C'(t), \\
+   (Ax)'(t) &= A'(t)x(t) \\
+   &\quad + A(t)x'(t).
    \end{aligned}
    $$
    A constant matrix-valued function is differentiable at every point with derivative the zero matrix. If $A$ is differentiable at $t$, $P$ is an $\ell \times m$ matrix and $Q$ is an $n \times q$ matrix, then $(PA)'(t) = PA'(t)$ and $(AQ)'(t) = A'(t)Q$. If $A$ is differentiable at $t$, then $A$ is continuous at $t$.
@@ -117,14 +129,20 @@ The following hold. Below, $I$ is an interval, $t \in I$, and $\ell$, $q$ are na
    - (i) If $X$ is continuous at $t$, then $\det X$ is continuous at $t$.
    - (ii) If $X$ is differentiable at $t$, then $\det X$ is differentiable at $t$. For each $i \in \{1, \dots, n\}$, let $Y_i$ be the $n \times n$ matrix whose $i$th row is the $i$th row of $X'(t)$ and whose other rows are the rows of $X(t)$ with the same index. Then
      $$
-     (\det X)'(t) = \det Y_1 + \cdots + \det Y_n,
+     \begin{aligned}
+     &(\det X)'(t) \\
+     &= \det Y_1 + \cdots + \det Y_n,
+     \end{aligned}
      $$
      where the right-hand side is the sum of the sequence of real numbers of length $n$ whose $i$th term is $\det Y_i$. In particular, if $n = 1$ then $(\det X)'(t) = x_{1,1}'(t)$.
 6. (Inverse) Let $X : I \to M_{n \times n}$ with $\det X(s) \ne 0$ for every $s$ in $I$. Then $X(s)$ is invertible for every $s$, and the matrix-valued function whose value at $s$ is $X(s)^{-1}$ is written $X^{-1}$.
    - (i) If $X$ is continuous at $t$, then so is $X^{-1}$.
    - (ii) If $X$ is differentiable at $t$, then so is $X^{-1}$, and
      $$
-     (X^{-1})'(t) = -X(t)^{-1} X'(t) X(t)^{-1}.
+     \begin{aligned}
+     &(X^{-1})'(t) \\
+     &= -X(t)^{-1} X'(t) X(t)^{-1}.
+     \end{aligned}
      $$
 7. (Integrals) Let $A, B : I \to M_{m \times n}$, $\alpha$, $\beta \in I$, and let $c$ be a real number.
    - (i) If $A$ is continuous, then $A$ is integrable between any two points of $I$.
@@ -233,7 +251,10 @@ $$
 
 (ii)의 식: [[invertible-matrix|가역행렬과 역행렬]]의 (1)에 의해 모든 $s$에서 $X(s)X(s)^{-1} = I_n$이므로 $XX^{-1}$은 값이 $I_n$인 상수 행렬값 함수이고, (3)에 의해 $(XX^{-1})'(t)$는 영행렬 $O$이다. 또 (3)의 곱의 규칙에 의해 $(XX^{-1})'(t) = X'(t)X(t)^{-1} + X(t)(X^{-1})'(t)$이다. 양변에 왼쪽에서 $X(t)^{-1}$을 곱하면, [[matrix-product-properties|행렬 곱의 성질]]의 (1), (2), (4)와 $X(t)^{-1}X(t) = I_n$, 그리고 영행렬과의 곱이 영행렬이라는 것([[matrix-product]]의 (2)와 [[finite-sum-of-vectors|벡터의 유한 합]]의 (H5))에 의해
 $$
-X(t)^{-1}X'(t)X(t)^{-1} + (X^{-1})'(t) = O
+\begin{aligned}
+&X(t)^{-1}X'(t)X(t)^{-1} \\
+&\quad + (X^{-1})'(t) = O
+\end{aligned}
 $$
 이다. 따라서 $(X^{-1})'(t) = -X(t)^{-1}X'(t)X(t)^{-1}$이다.
 

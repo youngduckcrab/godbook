@@ -45,12 +45,18 @@ added: 2026-12-02
 3. (상수 꼴) $c$, $L$, $M$이 실수이고 $0 \le L$, $0 \le M$이라 하자.
    - (i) $t_0 \le t$인 $I$의 모든 $t$에서 $\psi(t) \le c + \int_{t_0}^{t} (L\psi(s) + M)\,ds$이고, $t \le t_0$인 $I$의 모든 $t$에서 $\psi(t) \le c + \int_{t}^{t_0} (L\psi(s) + M)\,ds$이면, $I$의 모든 $t$에서
      $$
-     \psi(t) \le (c + M|t - t_0|) \exp(L|t - t_0|)
+     \begin{aligned}
+     \psi(t) &\le (c + M|t - t_0|) \\
+     &\qquad \exp(L|t - t_0|)
+     \end{aligned}
      $$
      이다.
    - (ii) $I$의 모든 $s$에서 $0 \le \psi(s)$이고, $I$의 모든 $t$에서
      $$
-     \psi(t) \le c + \Bigl| \int_{t_0}^{t} (L\psi(s) + M)\,ds \Bigr|
+     \begin{aligned}
+     &\psi(t) \le c \\
+     &\quad + \Bigl| \int_{t_0}^{t} (L\psi(s) + M)\,ds \Bigr|
+     \end{aligned}
      $$
      이면 (i)의 가정이 성립한다. 따라서 $I$의 모든 $t$에서 $\psi(t) \le (c + M|t - t_0|) \exp(L|t - t_0|)$이다.
 :::
@@ -79,11 +85,17 @@ Below, $I$ is an interval, $t_0$ is an element of $I$, and $\psi : I \to \mathbb
 3. (Constant form) Let $c$, $L$, $M$ be real numbers with $0 \le L$ and $0 \le M$.
    - (i) If $\psi(t) \le c + \int_{t_0}^{t} (L\psi(s) + M)\,ds$ for every $t$ in $I$ with $t_0 \le t$, and $\psi(t) \le c + \int_{t}^{t_0} (L\psi(s) + M)\,ds$ for every $t$ in $I$ with $t \le t_0$, then for every $t$ in $I$
      $$
-     \psi(t) \le (c + M|t - t_0|) \exp(L|t - t_0|).
+     \begin{aligned}
+     \psi(t) &\le (c + M|t - t_0|) \\
+     &\qquad \exp(L|t - t_0|).
+     \end{aligned}
      $$
    - (ii) If $0 \le \psi(s)$ for every $s$ in $I$ and for every $t$ in $I$
      $$
-     \psi(t) \le c + \Bigl| \int_{t_0}^{t} (L\psi(s) + M)\,ds \Bigr|,
+     \begin{aligned}
+     &\psi(t) \le c \\
+     &\quad + \Bigl| \int_{t_0}^{t} (L\psi(s) + M)\,ds \Bigr|,
+     \end{aligned}
      $$
      then the hypothesis of (i) holds. Hence $\psi(t) \le (c + M|t - t_0|) \exp(L|t - t_0|)$ for every $t$ in $I$.
 :::
