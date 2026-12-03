@@ -5,7 +5,7 @@ summary: 유한 개의 상태 위에서 전이행렬로 움직이는 마르코�
 level: undergrad
 order: 17
 track: 해석
-requires: [language-of-math, analysis-intro, linear-algebra, riemann-integral, series-and-power-series, linear-algebra-4, combinatorics-and-graphs, discrete-probability]
+requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series, linear-algebra-4, combinatorics-and-graphs, discrete-probability]
 status: in-progress
 planned_units:
   - 경로 공간과 마르코프 연쇄
