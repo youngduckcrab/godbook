@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro
 status: in-progress
 planned_units:
   - 세기
-  - 확률변수와 분포
   - 기댓값
   - 분산과 공분산
   - 부등식과 큰 수의 법칙
