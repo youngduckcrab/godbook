@@ -11,13 +11,13 @@ requires: [set, subset, function, real-number-arithmetic, real-order-axioms, ord
 proof: full
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "2.3절 Some extensions, Corollary 2.6 과 그 증명, 그 뒤 문단 (p.41); 3.4절 General linear first-order systems, Theorem 3.9 (p.81)"
+    loc: "2.3절 Some extensions, Corollary 2.6 과 그 증명, 그 뒤 문단 (p.41); 3.4절 General linear first-order systems, Theorem 3.9 (p.81); 1.2절 연습문제 1.3 (v) (p.8); 2.6절 연습문제 2.18 (p.53)"
     checked: original
-    note: "출처 Corollary 2.6(p.41)은 [t₀, T] × ℝⁿ ⊂ U 이고 L(t) = sup_{x≠y} |f(t, x) − f(t, y)|/|x − y| 의 적분이 유한하면 해가 [t₀, T] 전체에서 정의된다고 진술하고, Theorem 2.5 의 증명을 닫힌 공 대신 공간 전체로 하면 된다고 증명한다. 그 증명은 반복 사상의 어림 |K^m(x)(t) − K^m(y)(t)| ≤ L₁(t)^m/m! sup|x − y| (2.29)와 바이싱거 정리(Theorem 2.4)에 기댄다. 이 항목은 L(t) 를 상수로 좁히되 닫힌구간마다 다른 상수를 허락하고, 바이싱거 정리 대신 가중치 exp(−2L|t − t₀|) 의 비엘레츠키 거리로 피카르 사상이 바로 축소가 되게 한다. 이 거리와 그 이름은 출처에 쓰이지 않는다(책 전체에서 'Bielecki' 0건, 'equivalent norm' 0건, 'weight' 4건은 4·5장의 다른 뜻이고, 2·3장(텍스트 2100–5100행)의 'e−'·'exp(−' 가 든 식 15곳을 모두 읽었다). 출처는 증명 뒤(p.41)에서 이 따름정리가 선형 방정식 f(t, x) = A(t)x + b(t) 에 적용된다고 적고, Theorem 3.9(p.81)에서 선형 연립 방정식의 해가 전체 구간에서 있다는 것을 Corollary 2.6 이나 Theorem 2.17 로 얻는다. 출처는 t ≥ t₀ 쪽만 다루고, 이 항목은 방향 있는 적분으로 양쪽을 함께 다룬다."
+    note: "출처 Corollary 2.6(p.41)은 [t₀, T] × ℝⁿ ⊂ U 이고 L(t) = sup_{x≠y} |f(t, x) − f(t, y)|/|x − y| 의 적분이 유한하면 해가 [t₀, T] 전체에서 정의된다고 진술하고, Theorem 2.5 의 증명을 닫힌 공 대신 공간 전체로 하면 된다고 증명한다. 그 증명은 반복 사상의 어림 |K^m(x)(t) − K^m(y)(t)| ≤ L₁(t)^m/m! sup|x − y| (2.29)와 바이싱거 정리(Theorem 2.4)에 기댄다. 이 항목은 L(t) 를 상수로 좁히되 닫힌구간마다 다른 상수를 허락하고, 바이싱거 정리 대신 가중치 exp(−2L|t − t₀|) 의 비엘레츠키 거리로 피카르 사상이 바로 축소가 되게 한다. 이 거리와 그 이름은 출처에 쓰이지 않는다(책 전체에서 'Bielecki' 0건, 'equivalent norm' 0건, 'weight' 4건은 4·5장의 다른 뜻이고, 2·3장(텍스트 2100–5100행)의 'e−'·'exp(−' 가 든 식 15곳을 모두 읽었다). 출처는 증명 뒤(p.41)에서 이 따름정리가 선형 방정식 f(t, x) = A(t)x + b(t) 에 적용된다고 적고, Theorem 3.9(p.81)에서 선형 연립 방정식의 해가 전체 구간에서 있다는 것을 Corollary 2.6 이나 Theorem 2.17 로 얻는다. 출처 Corollary 2.6 은 [t₀, T] 쪽을 진술하고 U = ℝ^{n+1} 이며 모든 T 에서 ∫_{−T}^{T} L(t)dt < ∞ 이면 해가 모든 t ∈ ℝ 에서 정의된다고 덧붙인다. 이 항목은 방향 있는 적분으로 양쪽을 함께 다룬다. 예시 '상태에 대하여 일차이고 계수가 유계가 아닌 방정식'은 출처 연습문제 1.3 (v)(p.8)의 ẋ = −y, ẏ = x 처럼 상태에 대하여 일차인 연립이다. 반례 '$y'' = 2y^3$을 바꾼 평면의 방정식'은 립시츠 상수가 전체에서 유계가 아닌 오른쪽에서 결론이 깨지는 예로, 어림을 |x|^α (α > 1) 로 바꾸면 Theorem 2.17 이 거짓이 된다는 것을 보이라는 출처 연습문제 2.18(p.53)과 같은 발상이다."
   - ref: lebl-diffyqs
-    loc: "1.4절 Linear equations and the integrating factor, Remark 1.4.1 (p.42); 2.1절 Theorem 2.1.2 (p.80)"
+    loc: "1.4절 Linear equations and the integrating factor, Remark 1.4.1 (p.42); 2.1절 Theorem 2.1.2 (p.80); 2.3절 Theorem 2.3.2 (p.90)"
     checked: original
-    note: "출처 Remark 1.4.1 과 Theorem 2.1.2 는 선형 방정식의 해가 계수가 연속인 구간 전체에서 있다는 것을 증명 없이 적는다. 이 항목은 그런 결론의 바탕이 되는 연립판이다."
+    note: "출처 Remark 1.4.1, Theorem 2.1.2 와 n계 선형 방정식의 Theorem 2.3.2(p.90)는 선형 방정식의 해가 계수가 연속인 구간 전체에서 있다는 것을 증명 없이 적는다. 이 항목은 그런 결론의 바탕이 되는 연립판이다."
 status: reviewed
 review_note: "2026-12-02 자기 검토와 지휘자의 확인(비엘레츠키 거리 어림의 적분 재계산, 선택 없이 해를 정하는 길). 자기 검토에서 위치 1건, 검색어 기록 1건, 거짓으로 읽힐 설명 문장 2건, 이름 겹침 1건을 고쳤다."
 added: 2026-12-02

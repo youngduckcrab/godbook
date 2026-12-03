@@ -10,9 +10,9 @@ summary: 구간 위의 곡선 γ 가 두 점 사이에서 적분가능하다는 
 requires: [interval, real-number-arithmetic, real-order-axioms, order-properties-of-reals, absolute-value, recursion-theorem, real-valued-function, riemann-integral, oriented-integral, linearity-of-the-integral, monotonicity-of-the-integral, fundamental-theorem-of-calculus-first-form, fundamental-theorem-of-calculus-second-form, real-function-space, vector-space-basic-properties, linear-map, inner-product-space, standard-inner-product, norm-in-inner-product-space, cauchy-schwarz-inequality, metric-space-examples, continuous-map, composition-of-continuous-maps, continuity-agrees-with-analysis, euclidean-metric-on-rn, continuity-of-maps-into-rn, operator-norm, curves-and-mean-value-inequality, square-root-exists, mean-value-theorem-for-integrals, antiderivative-and-integral-of-power]
 sources:
   - ref: lebl-diffyqs
-    loc: "3.3절 Linear systems of ODEs 의 첫 문단 (p.136); 3.9.2소절 First-order variable-coefficient 의 Variation of parameters 문단 (p.184)"
+    loc: "3.3절 Linear systems of ODEs 의 첫 문단 (p.136); 3.9.1소절 First-order constant-coefficient 의 Integrating factor 문단과 식 (3.6) 뒤 문단 (pp.177–178); 3.9.2소절 First-order variable-coefficient 의 Variation of parameters 문단 (p.184)"
     checked: original
-    note: "출처 3.3절(p.136)은 벡터값·행렬값 함수를 '성분이 변수에 의존하는 벡터·행렬'로 소개하고 그 도함수를 성분마다의 도함수로 된 행렬값 함수라고 적는다. 출처 3.9.2소절(p.184)은 u′(t) = [X(t)]⁻¹f(t) 를 '적분해서' 벡터값 함수 u 를 얻는다고 쓴다. 이 항목은 출처의 도함수와 같은 방식으로 적분을 성분마다 정의한다."
+    note: "출처 3.3절(p.136)은 벡터값·행렬값 함수를 '성분이 변수에 의존하는 벡터·행렬'로 소개하고 그 도함수를 성분마다의 도함수로 된 행렬값 함수라고 적는다. 출처 3.9.2소절(p.184)은 u′(t) = [X(t)]⁻¹f(t) 를 '적분해서' 벡터값 함수 u 를 얻는다고 쓴다. 출처 3.9.1소절(pp.177–178)은 적분인자 방법에서 벡터값 함수를 적분할 때 'we integrate each component of the vector separately' 라고 적고 식 (3.6) 뒤에서도 같은 말을 되풀이한다. 이 항목의 정의가 그것이다."
   - ref: teschl-ode-dynamical-systems
     loc: "2.2절 The basic existence and uniqueness result, 식 (2.11), (2.15) (pp.36–37)"
     checked: original

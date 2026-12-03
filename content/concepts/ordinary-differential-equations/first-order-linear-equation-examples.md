@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, order-properties-of-reals, interval, real-val
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "1.4절 Example 1.4.1 (p.41), Example 1.4.2 (pp.42–43), 연습문제 1.4.4, 1.4.5 (p.44), 1.4.104 (p.45)"
+    loc: "1.4절 Example 1.4.1 (p.41), Example 1.4.2 (pp.42–43), 연습문제 1.4.5 (p.44), 1.4.104 (p.45)"
     checked: original
     note: "(1)에서 적분인자가 x 의 거듭제곱이 되는 것은 출처 Example 1.4.2(pp.42–43)의 적분인자 (60 + 2t)^{3/2} 를 exp((3/2)ln(60 + 2t)) 로 얻는 것과 같은 발상이다. (2)는 출처 연습문제 1.4.5(p.44, y′ + 6y = e^x)와 같은 꼴(상수 계수와 지수함수 오른쪽)이고, (2)에서는 오른쪽의 지수가 동차 방정식의 해의 지수와 같다. 출처 Example 1.4.1(p.41, y′ + 2xy = e^{x−x²}, y(0) = −1)의 해 e^{x−x²} − 2e^{−x²} 도 오른쪽이 동차 방정식의 해 e^{−x²} 의 e^x 배인 경우이다. (3)의 계수가 x 의 함수인 동차 방정식은 출처 연습문제 1.4.104(p.45, dP/dt = (2 − 0.1t)P)와 같은 종류이다."
   - ref: lebl-basic-analysis

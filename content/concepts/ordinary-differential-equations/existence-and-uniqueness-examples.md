@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, real-order-axioms, order-properties-of-reals,
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "3.1.4소절 Autonomous systems and vector fields (p.124); 2.1절 Second-order linear ODEs 의 둘째 문단 (p.79)"
+    loc: "3.1.4소절 Autonomous systems and vector fields (p.124); 2.1절 Second-order linear ODEs 의 둘째 문단 (p.79); 8.4절 Example 8.4.2 와 그 뒤 문단 (pp.374–375); 1.3절 연습문제 1.3.101 (p.39)"
     checked: original
-    note: "출처 3.1.4소절(p.124)은 자율 연립 방정식의 예로 x′ = 2y − x, y′ = x 를 들어 방향장과 해의 자취를 그린다. (1)의 회전 방정식도 자율 연립 방정식이다. (1)의 (iv)의 y″ = −y 는 출처 2.1절(p.79)이 해 cos(kx), sin(kx) 와 함께 드는 y″ + k²y = 0 에서 k = 1 인 방정식이다."
+    note: "출처 3.1.4소절(p.124)은 자율 연립 방정식의 예로 x′ = 2y − x, y′ = x 를 들어 방향장과 해의 자취를 그린다. (1)의 회전 방정식도 자율 연립 방정식이다. (1)의 (iv)의 y″ = −y 는 출처 2.1절(p.79)이 해 cos(kx), sin(kx) 와 함께 드는 y″ + k²y = 0 에서 k = 1 인 방정식이다. 출처 8.4절 Example 8.4.2 와 그 뒤 문단(pp.374–375)은 선형 연립 x′ = y, y′ = −x 를 들어 원점을 중심으로 하는 모든 원이 그 닫힌 궤도라고 적으며, (1)과 (1)의 (iv)와 같은 회전 방정식이다. (2)의 첫 성분 x₁′ = 2tx₁ 은 출처 연습문제 1.3.101(p.39, y′ = 2xy)과 같은 방정식이다."
   - ref: teschl-ode-dynamical-systems
     loc: "1.2절 Classification of differential equations, 연습문제 1.3 (v) (p.8)"
     checked: original

@@ -13,7 +13,7 @@ sources:
   - ref: teschl-ode-dynamical-systems
     loc: "2.6절 Extensibility of solutions, Theorem 2.17 과 그 증명, 그 뒤 문단 (p.53), 연습문제 2.18 (p.53); 3.4절 General linear first-order systems, Theorem 3.9 와 그 증명 (p.81)"
     checked: original
-    note: "출처 Theorem 2.17(p.53)은 U = ℝ × ℝⁿ 이고 모든 T > 0 에서 [−T, T] × ℝⁿ 위에 |f(t, x)| ≤ M(T) + L(T)|x| 이면 모든 해가 모든 t 에서 정의된다고 진술한다. 증명은 t₀ = 0 으로 두고 (2.38)의 그론월 부등식으로 |φ| 를 누른 뒤 '앞의 보조정리'(Lemma 2.14)로 끝낸다. Lemma 2.14 의 증명은 수열을 번호마다 고른다. 이 항목은 시각의 정의역을 최댓값·최솟값이 없는 구간 I 로 넓히고, 그론월 부등식의 이 사이트판 (3)의 약한 꼴로 노름을 누른 뒤, 수열 없이 증명한 maximal-solution-leaves-compact-sets (4)의 (ii)로 끝낸다. 출처는 시각의 앞쪽만 적고, 이 항목은 뒤쪽도 같은 꼴로 보인다. 반례 '세제곱으로 자라는 오른쪽 변'은 어림을 |x|^α (α > 1) 로 바꾸면 정리가 거짓이 된다는 것을 보이라는 출처 연습문제 2.18(p.53)과 같은 발상이고 α = 3 인 경우이다. (2)는 출처 Theorem 3.9(p.81)가 선형 연립 방정식에 Theorem 2.17 이나 Corollary 2.6 을 쓰는 것과 관련된다."
+    note: "출처 Theorem 2.17(p.53)은 U = ℝ × ℝⁿ 이고 모든 T > 0 에서 [−T, T] × ℝⁿ 위에 |f(t, x)| ≤ M(T) + L(T)|x| 이면 모든 해가 모든 t 에서 정의된다고 진술한다. 증명은 t₀ = 0 으로 두고 (2.38)의 그론월 부등식으로 |φ| 를 누른 뒤 '앞의 보조정리'(Lemma 2.14)로 끝낸다. Lemma 2.14 의 증명은 수열을 번호마다 고른다. 이 항목은 시각의 정의역을 최댓값·최솟값이 없는 구간 I 로 넓히고, 그론월 부등식의 이 사이트판 (3)의 약한 꼴로 노름을 누른 뒤, 수열 없이 증명한 maximal-solution-leaves-compact-sets (4)의 (ii)로 끝낸다. 출처의 진술은 모든 t ∈ ℝ 를 말하지만 증명은 [0, T] 쪽만 적고, 이 항목은 뒤쪽도 같은 꼴로 보인다. 반례 '세제곱으로 자라는 오른쪽 변'은 어림을 |x|^α (α > 1) 로 바꾸면 정리가 거짓이 된다는 것을 보이라는 출처 연습문제 2.18(p.53)과 같은 발상이고 α = 3 인 경우이다. (2)는 출처 Theorem 3.9(p.81)가 선형 연립 방정식에 Theorem 2.17 이나 Corollary 2.6 을 쓰는 것과 관련된다."
   - ref: lebl-diffyqs
     loc: "3.1.5소절 Picard's theorem, Theorem 3.1.1 뒤 문단 (p.125)"
     checked: original
