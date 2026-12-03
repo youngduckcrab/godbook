@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algebra, linear-algebra-2, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis]
 status: in-progress
 planned_units:
-  - 디리클레 핵과 점별 수렴
   - 체사로 평균과 페예르 정리
   - 짝함수와 홀함수, 계수의 감소, 바이어슈트라스 근사 정리
 ---
