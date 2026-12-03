@@ -11,13 +11,13 @@ requires: [matrix, matrix-product, matrix-product-properties, matrix-over-a-ring
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "3.8절 Matrix exponentials, 3.8.1소절 Definition, Theorem 3.8.2 (p.170); 3.8.6절 Exercises, Exercise 3.8.6, 3.8.7 (p.175); 3.9.1소절 First-order constant-coefficient (p.177)"
+    loc: "3.8절 Matrix exponentials, 3.8.1소절 Definition, Theorem 3.8.2 (p.170); 3.8.6소절 Exercises, Exercise 3.8.6, 3.8.7 (p.175); 3.9.1소절 First-order constant-coefficient (p.177)"
     checked: original
-    note: "출처 Theorem 3.8.2 는 AB = BA 이면 e^{A+B} = e^Ae^B 이고 그렇지 않으면 일반적으로 e^{A+B} ≠ e^Ae^B 라고 진술하고, 증명은 Exercise 3.8.6(challenging)으로 남긴다. Exercise 3.8.7 은 그것으로 (e^A)^{−1} = e^{−A} 를 보이라 하고 A 가 가역이 아니어도 e^A 는 가역이라고 적는다. 이 항목의 (1)과 (3)이 그것들이고, (1)의 증명은 두 행렬해가 t = 0 에서 같다는 것과 행렬해의 유일성으로 쓴다. 출처는 3.9.1소절(p.177)에서 이 역행렬 (e^{tP})^{−1} = e^{−tP} 를 Exercise 3.8.7 을 들어 쓴다. 예시 '가역이 아닌 행렬의 지수의 역행렬'은 Exercise 3.8.7 의 마지막 문장의 한 예이다."
+    note: "출처 Theorem 3.8.2 는 AB = BA 이면 e^{A+B} = e^Ae^B 이고 그렇지 않으면 일반적으로 e^{A+B} ≠ e^Ae^B 라고 진술하고, 증명은 Exercise 3.8.6(challenging)으로 남긴다. Exercise 3.8.7 은 그것으로 (e^A)^{−1} = e^{−A} 를 보이라 하고 A 가 가역이 아니어도 e^A 는 가역이라고 적는다. 이 항목의 (1)과 (3)이 그것들이고, (1)의 증명은 두 행렬해가 t = 0 에서 같다는 것과 행렬해의 유일성으로 쓴다. 출처는 3.9.1소절(p.177)에서 이 역행렬 (e^{tP})^{−1} = e^{−tP} 를 Exercise 3.8.7 을 들어 쓴다. 예시 '가역이 아닌 행렬의 지수의 역행렬'은 Exercise 3.8.7 의 마지막 문장의 한 예이다. 반례 '곱의 순서를 바꿀 수 없을 때 지수 법칙이 깨지는 예'는 Theorem 3.8.2 의 둘째 문장(교환하지 않으면 일반적으로 e^{A+B} ≠ e^Ae^B)의 한 예이다."
   - ref: teschl-ode-dynamical-systems
-    loc: "3.1절 The matrix exponential, Lemma 3.1 (p.61), 식 (3.23) (p.63), Problem 3.5 (p.66)"
+    loc: "3.1절 The matrix exponential, Lemma 3.1 (p.61), 식 (3.23) (p.63), Problem 3.5 (p.66); 3.4절 General linear first-order systems, Lemma 3.11 과 식 (3.91) (p.83)"
     checked: original
-    note: "출처 Lemma 3.1 은 A 와 B 가 교환하면 exp(A + B) = exp(A)exp(B) 라고 진술하고, 1차원의 증명을 흉내 내면 된다고만 적는다. 출처는 (3.23)에서 A 가 조르당 표준형이면 det(exp(A)) = exp(tr(A)) 를 보기 어렵지 않고 행렬식과 대각합이 좌표 변환에 대하여 불변이므로 일반 행렬에서도 성립한다고 적는다. 이 항목의 (4)는 그 등식을 리우빌 공식으로 증명한다. 출처 Problem 3.5 는 exp(A) 가 대각성분이 −α, −β(α, β > 0)인 대각행렬인 실행렬 A 가 있는지 묻는다. 확인 질문 '지수가 대각성분이 $-1$, $1$인 대각행렬인 실행렬이 있는가?'는 같은 종류의 질문이다."
+    note: "출처 Lemma 3.1 은 A 와 B 가 교환하면 exp(A + B) = exp(A)exp(B) 라고 진술하고, 1차원의 증명을 흉내 내면 된다고만 적는다. 출처는 (3.23)에서 A 가 조르당 표준형이면 det(exp(A)) = exp(tr(A)) 를 보기 어렵지 않고 행렬식과 대각합이 좌표 변환에 대하여 불변이므로 일반 행렬에서도 성립한다고 적는다. 이 항목의 (4)는 그 등식을 리우빌 공식으로 증명한다. 출처 Lemma 3.11(p.83)은 해 n 개의 론스키 행렬식이 W(t) = W(t₀)exp(∫_{t₀}^t tr(A(s)) ds) (3.91)를 만족한다고 진술하고 Abel's identity 또는 Liouville's formula 라 부른다. A 가 상수이고 해가 exp(tA) 의 열일 때 그 식이 (4)이다. 출처 Problem 3.5 는 exp(A) 가 대각성분이 −α, −β(α, β > 0)인 대각행렬인 실행렬 A 가 있는지 묻는다. 확인 질문 '지수가 대각성분이 $-1$, $1$인 대각행렬인 실행렬이 있는가?'는 같은 종류의 질문이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토와 지휘자 확인(A = O, tr A < 0 경계, 교환 법칙의 유일성 증명 경로). 독립 검토 없음."
 added: 2026-12-03

@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, matrix-vector-product, matrix-over-a-ring, ma
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "3.4절 Eigenvalue method, 3.4.3소절 Complex eigenvalues (p.143–145), Theorem 3.4.2 (p.145)"
+    loc: "3.4절 Eigenvalue method, 3.4.3소절 Complex eigenvalues (p.143–145), Theorem 3.4.2 (p.145), 3.4.4소절 Exercises 의 Exercise 3.4.8 (p.145); 3.5절 Two-dimensional systems and their vector fields, Case 5 (p.149)"
     checked: original
-    note: "출처는 3.4.3소절(p.143–144)에서 실행렬 P 의 고윳값 a + ib 와 고유벡터 v 로 복소수 값 해 x₁ = ve^{(a+ib)t} 를 쓰고, 켤레도 해이므로 x₃ = Re x₁ = (x₁ + x̄₁)/2 와 x₄ = Im x₁ = (x₁ − x̄₁)/(2i) 가 실수 해라고 적은 뒤 'It turns out that x₃ and x₄ are linearly independent' 라고 적는다. 출처 Theorem 3.4.2(p.145)는 P 가 복소수 고윳값 a + ib 와 고유벡터 v 를 가지면 a − ib 와 v̄ 도 고윳값과 고유벡터이고, Re ve^{(a+ib)t} 와 Im ve^{(a+ib)t} 가 일차독립인 두 실수 해라고 진술한다. 이 항목의 (2)의 두 곡선이 그 실수부와 허수부이고(u = Re v, w = Im v), (3)이 일차독립이다. 이 항목은 복소수 값 곡선을 미분하지 않고, (1)의 두 실수 식에서 두 곡선을 성분마다 직접 미분해 해임을 보이며, 일차독립도 (1)의 두 식으로 보인다. 출처의 예(p.143–144)는 첫째 행이 (1, 1), 둘째 행이 (−1, 1) 인 행렬과 고윳값 1 − i 이고, 이 항목의 예시 '고윳값이 1 + 2i 인 2 × 2 행렬'과 같은 종류의 계산이다. 출처 Exercise 3.4.4(p.144)는 그 예에서 얻은 두 곡선이 정말 해인지 확인하라고 한다."
+    note: "출처는 3.4.3소절(p.143–144)에서 실행렬 P 의 고윳값 a + ib 와 고유벡터 v 로 복소수 값 해 x₁ = ve^{(a+ib)t} 를 쓰고, 켤레도 해이므로 x₃ = Re x₁ = (x₁ + x̄₁)/2 와 x₄ = Im x₁ = (x₁ − x̄₁)/(2i) 가 실수 해라고 적은 뒤 'It turns out that x₃ and x₄ are linearly independent' 라고 적는다. 출처 Theorem 3.4.2(p.145)는 P 가 복소수 고윳값 a + ib 와 고유벡터 v 를 가지면 a − ib 와 v̄ 도 고윳값과 고유벡터이고, Re ve^{(a+ib)t} 와 Im ve^{(a+ib)t} 가 일차독립인 두 실수 해라고 진술한다. 이 항목의 (2)의 두 곡선이 그 실수부와 허수부이고(u = Re v, w = Im v), (3)이 일차독립이다. 이 항목은 복소수 값 곡선을 미분하지 않고, (1)의 두 실수 식에서 두 곡선을 성분마다 직접 미분해 해임을 보이며, 일차독립도 (1)의 두 식으로 보인다. 출처의 예(p.143–144)는 첫째 행이 (1, 1), 둘째 행이 (−1, 1) 인 행렬과 고윳값 1 − i 이고, 이 항목의 예시 '고윳값이 1 + 2i 인 2 × 2 행렬'과 같은 종류의 계산이다. 출처 Exercise 3.4.4(p.144)는 그 예에서 얻은 두 곡선이 정말 해인지 확인하라고 한다. 출처 Exercise 3.4.8(p.145)은 x₁′ = x₁ − 2x₂, x₂′ = 2x₁ + x₂ 의 일반해를 복소 지수함수를 쓰지 않고 구하라고 한다. 그 행렬의 고윳값은 1 ± 2i 로 예시 '고윳값이 1 + 2i 인 2 × 2 행렬'과 같다. 출처 3.5절 Case 5(p.149)는 첫째 행이 (1, 1), 둘째 행이 (−4, 1) 인 행렬의 고윳값 1 + 2i 와 고유벡터에서 ve^{(1+2i)t} 의 실수부 e^t(cos(2t), −2 sin(2t)) 와 허수부 e^t(sin(2t), 2 cos(2t)) 를 적는다. 같은 고윳값에서 (2)와 같은 꼴의 두 실수 해를 얻는 계산이다."
   - ref: teschl-ode-dynamical-systems
     loc: "3.2절 Linear autonomous first-order systems, 식 (3.36)–(3.39) (p.67)"
     checked: original

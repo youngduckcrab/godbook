@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, matrix, matrix-vector-product, matrix-product
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "3.8절 Matrix exponentials, 3.8.2소절 Simple cases (p.170–171), 3.8.3소절 Matrix exponentials by eigenvector decomposition, 식 (3.5), Example 3.8.1 (p.172–173)"
+    loc: "3.8절 Matrix exponentials, 3.8.2소절 Simple cases (p.170–171), 3.8.3소절 General matrices, 식 (3.5), Example 3.8.1 (p.172–173), 3.8.6소절 Exercises 의 Exercise 3.8.103 (p.176); 3.9.1소절 First-order constant-coefficient, Example 3.9.1 (pp.178–179)"
     checked: original
-    note: "(1)은 출처 Example 3.8.1(p.172–173; 첫째 행이 (1, 2), 둘째 행이 (2, 1) 인 행렬, 고윳값 3, −1)과 같은 방법이다. 고유벡터를 열로 하는 행렬로 대각화하고 (3.5) e^{tA} = Ee^{tD}E^{−1} 을 계산한다. 출처는 3.8.3소절(p.172)에서 고윳값과 고유벡터가 복소수여도 이 계산이 되고, A 가 실행렬이면 e^{tA} 는 실행렬이며 오일러 공식으로 정리하면 결과에 복소수가 남지 않는다고 적는다. (2)는 그 경우를 복소수 계산 없이 real-solutions-for-complex-eigenvalues 의 (2)의 두 실수 해로 구한 것이다. (4)의 B 를 2I₂ 와 제곱이 영행렬인 행렬의 합으로 나누는 것은 출처 3.8.2소절(p.170)이 A = 3I + B(B² = 0)로 나누는 것과 같은 발상이다."
+    note: "(1)은 출처 Example 3.8.1(p.172–173; 첫째 행이 (1, 2), 둘째 행이 (2, 1) 인 행렬, 고윳값 3, −1)과 같은 방법이다. 고유벡터를 열로 하는 행렬로 대각화하고 (3.5) e^{tA} = Ee^{tD}E^{−1} 을 계산한다. 출처는 3.8.3소절(p.172)에서 고윳값과 고유벡터가 복소수여도 이 계산이 되고, A 가 실행렬이면 e^{tA} 는 실행렬이며 오일러 공식으로 정리하면 결과에 복소수가 남지 않는다고 적는다. (2)는 그 경우를 복소수 계산 없이 real-solutions-for-complex-eigenvalues 의 (2)의 두 실수 해로 구한 것이다. (4)의 B 를 2I₂ 와 제곱이 영행렬인 행렬의 합으로 나누는 것은 출처 3.8.2소절(p.170)이 A = 3I + B(B² = 0)로 나누는 것과 같은 발상이다. 출처 Exercise 3.8.103(p.176)의 행렬(첫째 행 (3, −1), 둘째 행 (1, 1))도 고윳값이 2 뿐이고 2I 와 제곱이 영행렬인 행렬의 합이며, 출처의 답은 e^{tA} 의 성분에 te^{2t} 의 항을 적는다. (4)의 B 와 같은 발상이다. 출처 Example 3.9.1(pp.178–179)은 처음 값이 있는 비동차 연립 방정식을 (3.6)의 적분으로 푼다. (3)은 같은 종류의 계산이다."
   - ref: teschl-ode-dynamical-systems
-    loc: "3.2절 Linear autonomous first-order systems, 식 (3.48) (p.72), Problem 3.9, 3.10 (p.72)"
+    loc: "3.2절 Linear autonomous first-order systems, 식 (3.48) (p.72), Problem 3.9 (p.72), Problem 3.10 (p.73)"
     checked: original
-    note: "(3)은 출처 (3.48)의 뒤아멜 공식을 쓴 계산이다. 출처 Problem 3.10(p.72)은 비동차 방정식 ẋ = −y − t, ẏ = x + t 를 처음 값과 함께 풀라고 하고, (3)은 같은 종류의 문제이다. 출처 Problem 3.9(p.72)는 대각성분이 같은 2 × 2 위삼각행렬 하나와 대각성분이 −1, 1 인 위삼각행렬 하나의 방정식을 풀라고 한다. (4)의 B 는 대각성분이 같은 2 × 2 아래삼각행렬이다."
+    note: "(3)은 출처 (3.48)의 뒤아멜 공식을 쓴 계산이다. 출처 Problem 3.10(p.73)은 비동차 방정식 ẋ = −y − t, ẏ = x + t 를 처음 값과 함께 풀라고 하고, (3)은 같은 종류의 문제이다. 출처 Problem 3.9(p.72)는 대각성분이 같은 2 × 2 위삼각행렬 하나와 대각성분이 −1, 1 인 위삼각행렬 하나의 방정식을 풀라고 한다. (4)의 B 는 대각성분이 같은 2 × 2 아래삼각행렬이다."
 status: reviewed
 review_note: "2026-12-03 자기 검토와 지휘자 확인(diffyqs 'It turns out' 원문 대조, 일차독립 증명의 u = w = 0 경우, exp(tB) 재계산). 독립 검토 없음."
 added: 2026-12-03
