@@ -96,8 +96,8 @@ $R = \{te_1 : 0 \le t \le 1\} \subseteq \mathbb{R}^1$ 위에서 $f(te_1) = t^2$�
 $R$의 $m$등분 균등 분할에서 $i$번째 작은 상자는 $\{te_1 : \tfrac{i-1}{m} \le t \le \tfrac{i}{m}\}$이고, 그 위에서 $0 \le s \le t$이면 $s^2 \le t^2$이므로([[order-properties-of-reals]]의 (7)의 (ii)) 작은 상자의 모든 점에서 값은 $(\tfrac{i-1}{m})^2$ 이상 $(\tfrac{i}{m})^2$ 이하이고 두 끝점에서 그 두 값을 가집니다. 따라서 바닥과 천장은 $m_i = (\tfrac{i-1}{m})^2$, $M_i = (\tfrac{i}{m})^2$입니다([[darboux-sums-on-a-box|상자 위의 다르부 합]]의 (1)). (1)의 덮개는 밑변의 길이가 $\tfrac{1}{m}$이고 높이가 $M_i - m_i$인 상자 $m$개이고, [[telescoping-sum|망원 합]]의 (1)에 의해 부피의 합은
 $$
 \begin{aligned}
-\sum_{i=1}^{m} \frac{1}{m}\Bigl(\bigl(\tfrac{i}{m}\bigr)^2 - \bigl(\tfrac{i-1}{m}\bigr)^2\Bigr) &= \frac{1}{m}(1 - 0) \\
-&= \frac{1}{m}
+&\sum_{i=1}^{m} \frac{1}{m}\Bigl(\bigl(\tfrac{i}{m}\bigr)^2 - \bigl(\tfrac{i-1}{m}\bigr)^2\Bigr) \\
+&\quad = \frac{1}{m}(1 - 0) = \frac{1}{m}
 \end{aligned}
 $$
 입니다. $m$을 키우면 이 값은 얼마든지 작아집니다.

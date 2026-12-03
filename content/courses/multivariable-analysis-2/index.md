@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, series-and-power-series, improper-integrals, multivariable-analysis, combinatorics-and-graphs]
 status: in-progress
 planned_units:
-  - 푸비니 정리와 부피가 0 인 집합
   - 조르당 가측 집합과 그 위의 적분
   - ℝⁿ 의 영집합과 리만–르베그 판정
   - 선형사상과 부피

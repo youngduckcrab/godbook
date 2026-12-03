@@ -92,7 +92,7 @@ $$
      \begin{aligned}
      \operatorname{vol}(B) &\le \operatorname{vol}(B^{+\eta}) \\
      &\le \operatorname{vol}(B) \\
-     &\qquad + 2\eta n (D + 2)^{n-1}
+     &\quad + 2\eta n (D + 2)^{n-1}
      \end{aligned}
      $$
      이다.
@@ -167,7 +167,7 @@ In (2)–(4), $R$ is the nondegenerate closed box determined by $a$ and $b$, $\m
      \begin{aligned}
      \operatorname{vol}(B) &\le \operatorname{vol}(B^{+\eta}) \\
      &\le \operatorname{vol}(B) \\
-     &\qquad + 2\eta n (D + 2)^{n-1}.
+     &\quad + 2\eta n (D + 2)^{n-1}.
      \end{aligned}
      $$
 5. (Volume of a finite cover) Let $R$ be a nondegenerate closed box, $\mathbf{P}$ a partition of $R$, and $(B_j)_{j \in J}$ a finite family of closed boxes. If $R_\alpha \subseteq \bigcup_{j \in J} B_j$ for every element $\alpha$ of $\Gamma \subseteq \Lambda(\mathbf{P})$, then
