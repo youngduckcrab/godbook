@@ -29,9 +29,9 @@ added: 2026-12-08
 다음이 성립한다.
 
 1. (반지름 $2$인 원 위의 $z^2 - 1$) $\delta(t) = (2\eta_1(t))^2 - 1$로 정한 $\delta$는 $\delta(0) = \delta(1)$인 $\mathbb{C}$의 연속 경로이고, 모든 $t$에서 $\delta(t) = 4\eta_2(t) - 1$이며 $|\delta(t)| \le 5$이다. $0$은 $\delta$의 상에 들지 않고 $W(\delta, 0) = 2$이다. $|b| > 5$인 복소수 $b$에서 $W(\delta, b) = 0$이다.
-2. (타원 꼴) $\varepsilon = \tfrac{3}{2}\eta_1 + \tfrac{1}{2}\eta_{-1}$, 곧 $\varepsilon(t) = \tfrac{3}{2}\eta_1(t) + \tfrac{1}{2}\eta_{-1}(t)$로 정한 $\varepsilon$는 $\varepsilon(0) = \varepsilon(1)$인 $\mathbb{C}$의 연속 경로이고 모든 $t$에서 $1 \le |\varepsilon(t)| \le 2$이다.
-   - (i) $|b| < 1$인 복소수 $b$는 $\varepsilon$의 상에 들지 않고 $W(\varepsilon, b) = 1$이다.
-   - (ii) $|b| > 2$인 복소수 $b$는 $\varepsilon$의 상에 들지 않고 $W(\varepsilon, b) = 0$이다.
+2. (타원 꼴) $\xi = \tfrac{3}{2}\eta_1 + \tfrac{1}{2}\eta_{-1}$, 곧 $\xi(t) = \tfrac{3}{2}\eta_1(t) + \tfrac{1}{2}\eta_{-1}(t)$로 정한 $\xi$는 $\xi(0) = \xi(1)$인 $\mathbb{C}$의 연속 경로이고 모든 $t$에서 $1 \le |\xi(t)| \le 2$이다.
+   - (i) $|b| < 1$인 복소수 $b$는 $\xi$의 상에 들지 않고 $W(\xi, b) = 1$이다.
+   - (ii) $|b| > 2$인 복소수 $b$는 $\xi$의 상에 들지 않고 $W(\xi, b) = 0$이다.
 3. (8자 꼴) $\gamma_1 = 1 - \eta_1$, $\gamma_2 = -1 + \eta_{-1}$, 곧 $\gamma_1(t) = 1 - \eta_1(t)$, $\gamma_2(t) = -1 + \eta_{-1}(t)$로 두면 $\gamma_1$, $\gamma_2$는 $0$에서의 $\mathbb{C}$의 닫힌 연속 경로이고, $\sigma = \gamma_1 \ast \gamma_2$는 $0$에서의 닫힌 연속 경로이며 모든 $t$에서 $|\sigma(t)| \le 2$이다. $0$은 $\sigma$의 상에 든다. 또
    - (i) $1$과 $-1$은 $\sigma$의 상에 들지 않고 $W(\sigma, 1) = 1$, $W(\sigma, -1) = -1$이다.
    - (ii) $|b| > 2$인 복소수 $b$에서 $W(\sigma, b) = 0$이다.
@@ -43,9 +43,9 @@ Complex numbers, the field operations of $\mathbb{C}$, the convention of writing
 Then the following hold.
 
 1. ($z^2 - 1$ on the circle of radius $2$) The function $\delta$ given by $\delta(t) = (2\eta_1(t))^2 - 1$ is a path in $\mathbb{C}$ with $\delta(0) = \delta(1)$; for all $t$, $\delta(t) = 4\eta_2(t) - 1$ and $|\delta(t)| \le 5$. The point $0$ is not in the image of $\delta$ and $W(\delta, 0) = 2$. For complex $b$ with $|b| > 5$, $W(\delta, b) = 0$.
-2. (An ellipse) The function $\varepsilon = \tfrac{3}{2}\eta_1 + \tfrac{1}{2}\eta_{-1}$, that is $\varepsilon(t) = \tfrac{3}{2}\eta_1(t) + \tfrac{1}{2}\eta_{-1}(t)$, is a path in $\mathbb{C}$ with $\varepsilon(0) = \varepsilon(1)$, and $1 \le |\varepsilon(t)| \le 2$ for all $t$.
-   - (i) A complex number $b$ with $|b| < 1$ is not in the image of $\varepsilon$ and $W(\varepsilon, b) = 1$.
-   - (ii) A complex number $b$ with $|b| > 2$ is not in the image of $\varepsilon$ and $W(\varepsilon, b) = 0$.
+2. (An ellipse) The function $\xi = \tfrac{3}{2}\eta_1 + \tfrac{1}{2}\eta_{-1}$, that is $\xi(t) = \tfrac{3}{2}\eta_1(t) + \tfrac{1}{2}\eta_{-1}(t)$, is a path in $\mathbb{C}$ with $\xi(0) = \xi(1)$, and $1 \le |\xi(t)| \le 2$ for all $t$.
+   - (i) A complex number $b$ with $|b| < 1$ is not in the image of $\xi$ and $W(\xi, b) = 1$.
+   - (ii) A complex number $b$ with $|b| > 2$ is not in the image of $\xi$ and $W(\xi, b) = 0$.
 3. (A figure eight) Let $\gamma_1 = 1 - \eta_1$ and $\gamma_2 = -1 + \eta_{-1}$, that is $\gamma_1(t) = 1 - \eta_1(t)$ and $\gamma_2(t) = -1 + \eta_{-1}(t)$. Then $\gamma_1$ and $\gamma_2$ are loops in $\mathbb{C}$ at $0$, $\sigma = \gamma_1 \ast \gamma_2$ is a loop at $0$, and $|\sigma(t)| \le 2$ for all $t$. The point $0$ lies in the image of $\sigma$. Moreover:
    - (i) $1$ and $-1$ are not in the image of $\sigma$, and $W(\sigma, 1) = 1$, $W(\sigma, -1) = -1$.
    - (ii) For complex $b$ with $|b| > 2$, $W(\sigma, b) = 0$.
@@ -66,11 +66,11 @@ Then the following hold.
 
 $f = 4\eta_2$와 $-1$의 상수 연속 경로 $g$에서 모든 $t$에서 $|g(t)| = 1 < 4 = |f(t)|$이므로, 목줄 (3)에 의해 $0$은 $\delta = f + g$의 상에 들지 않고 $W(\delta, 0) = W(4\eta_2, 0)$이다. 성질 (5)의 (ii)를 $c = 0$, $r = 4$, $n = 2$에 쓰면 $W(4\eta_2, 0) = W(0 + 4\eta_2, 0) = 2$이다. $|b| > 5$이면 모든 $t$에서 $|\delta(t)| \le 5 < |b|$이므로 성질 (8)에 의해 $W(\delta, b) = 0$이다.
 
-**(2).** 연산 (2), (3)에 의해 $\varepsilon$는 연속이고 $\varepsilon(0) = \tfrac{3}{2} + \tfrac{1}{2} = \varepsilon(1)$이다. $\gamma = \tfrac{3}{2}\eta_1$로 두면 모든 $t$에서 절댓값 (3)에 의해 $|\varepsilon(t) - \gamma(t)| = \tfrac{1}{2}|\eta_{-1}(t)| = \tfrac{1}{2}$이고 $|\gamma(t)| = \tfrac{3}{2}$이다. 삼각부등식 (2)와 (4)에 의해 $1 = \tfrac{3}{2} - \tfrac{1}{2} \le |\varepsilon(t)| \le \tfrac{3}{2} + \tfrac{1}{2} = 2$이다.
+**(2).** 연산 (2), (3)에 의해 $\xi$는 연속이고 $\xi(0) = \tfrac{3}{2} + \tfrac{1}{2} = \xi(1)$이다. $\gamma = \tfrac{3}{2}\eta_1$로 두면 모든 $t$에서 절댓값 (3)에 의해 $|\xi(t) - \gamma(t)| = \tfrac{1}{2}|\eta_{-1}(t)| = \tfrac{1}{2}$이고 $|\gamma(t)| = \tfrac{3}{2}$이다. 삼각부등식 (2)와 (4)에 의해 $1 = \tfrac{3}{2} - \tfrac{1}{2} \le |\xi(t)| \le \tfrac{3}{2} + \tfrac{1}{2} = 2$이다.
 
-(i) $|b| < 1$이라 하자. 삼각부등식 (4)에 의해 모든 $t$에서 $|\gamma(t) - b| \ge \tfrac{3}{2} - |b| > \tfrac{1}{2} = |\varepsilon(t) - \gamma(t)|$이므로 $b$는 $\gamma$의 상에 들지 않고, 목줄 (2)에 의해 $b$는 $\varepsilon$의 상에 들지 않으며 $W(\varepsilon, b) = W(\gamma, b)$이다. $|b - 0| < \tfrac{3}{2}$이므로 [[winding-number-as-integral|감는 수와 경로 적분]]의 (3)의 (i)을 중심 $0$, 반지름 $\tfrac{3}{2}$에 쓰면 $W(0 + \tfrac{3}{2}\eta_1, b) = 1$이다. 곧 $W(\varepsilon, b) = 1$이다.
+(i) $|b| < 1$이라 하자. 삼각부등식 (4)에 의해 모든 $t$에서 $|\gamma(t) - b| \ge \tfrac{3}{2} - |b| > \tfrac{1}{2} = |\xi(t) - \gamma(t)|$이므로 $b$는 $\gamma$의 상에 들지 않고, 목줄 (2)에 의해 $b$는 $\xi$의 상에 들지 않으며 $W(\xi, b) = W(\gamma, b)$이다. $|b - 0| < \tfrac{3}{2}$이므로 [[winding-number-as-integral|감는 수와 경로 적분]]의 (3)의 (i)을 중심 $0$, 반지름 $\tfrac{3}{2}$에 쓰면 $W(0 + \tfrac{3}{2}\eta_1, b) = 1$이다. 곧 $W(\xi, b) = 1$이다.
 
-(ii) $|b| > 2$이면 모든 $t$에서 $|\varepsilon(t)| \le 2 < |b|$이므로 성질 (8)에 의해 $b$는 상에 들지 않고 $W(\varepsilon, b) = 0$이다.
+(ii) $|b| > 2$이면 모든 $t$에서 $|\xi(t)| \le 2 < |b|$이므로 성질 (8)에 의해 $b$는 상에 들지 않고 $W(\xi, b) = 0$이다.
 
 **(3).** 연산 (2), (3)에 의해 $\gamma_1$, $\gamma_2$는 연속이고 $\gamma_1(0) = 1 - 1 = 0 = \gamma_1(1)$, $\gamma_2(0) = -1 + 1 = 0 = \gamma_2(1)$이다. [[continuous-path]]의 (3)에 의해 $\sigma$는 $0$에서 $0$으로 가는 연속 경로이고 그 상은 두 상의 합집합이다. $\sigma(0) = 0$이므로 $0$은 상에 든다. 삼각부등식 (2)에 의해 $|\gamma_1(t)| \le 2$, $|\gamma_2(t)| \le 2$이므로 $\sigma$의 모든 값의 절댓값은 $2$ 이하이다.
 
