@@ -7,8 +7,7 @@ order: 12
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, ring-theory-2, linear-algebra, linear-algebra-2, linear-algebra-4, complex-linear-algebra, analysis-intro]
 status: in-progress
-planned_units:
-  - 유한생성 아벨군
+planned_units: []
 ---
 
 체 위의 벡터공간은 아벨군에 체의 원소를 곱하는 스칼라배를 준 것이었습니다. 이 강의는 체를 단위원을 갖는 가환환으로 바꾼 가군을 다룹니다. 스칼라로 나눌 수 없게 되면 벡터공간에서는 없던 일이 생깁니다. 영이 아닌 스칼라를 곱해 영이 되는 원소가 있을 수 있고, 생성하는 원소들 가운데 일차독립인 것만 골라 기저를 만들 수 없을 수도 있습니다. 그 대신 가군은 벡터공간과 아벨군을 한 틀에 담습니다. 체 위의 가군은 벡터공간이고, 정수환 $\mathbb{Z}$ 위의 가군은 아벨군입니다.

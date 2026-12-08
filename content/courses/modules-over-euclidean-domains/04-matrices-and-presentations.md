@@ -7,6 +7,8 @@ concepts:
   - equivalent-matrices
   - matrix-of-homomorphism-of-free-modules
   - cokernel-of-a-matrix
+  - submodules-of-free-module-over-euclidean-domain
+  - finitely-generated-module-is-finitely-presented
 ---
 
 이 단원은 선형대수 강의 7단원의 [[elementary-matrix|기본행렬과 기본 행 연산]], 복소 선형대수 강의 1단원의 [[matrix-over-a-ring|환 위의 행렬]]과 [[matrix-product-over-a-ring|환 위의 행렬의 곱과 전치]], 2단원의 [[determinant-over-a-commutative-ring|가환환 위의 행렬식]], 추상대수 강의의 [[integral-domain|정역]]과 가역원을 씁니다. 앞의 세 항목은 가군을 쓰지 않고, 뒤의 네 항목은 이 강의 1–3단원의 가군과 환론 2 강의 5단원의 [[euclidean-domain|유클리드 정역]]을 씁니다. 환 $R$는 모두 단위원을 갖는 가환환입니다.
