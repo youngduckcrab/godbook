@@ -6,7 +6,7 @@ level: undergrad
 order: 13
 track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-2, linear-algebra, analysis-intro, abstract-algebra, combinatorics-and-graphs, polynomials-fields-and-galois, ring-theory-2]
-status: in-progress
+status: complete
 ---
 
 실수 $x$에서 바닥($x$ 이하인 가장 큰 정수)을 떼고 남은 것을 뒤집는 일을 되풀이하면 $x$를 $a_0 + \cfrac{1}{a_1 + \cfrac{1}{a_2 + \cdots}}$ 꼴로 쓰게 됩니다. 이것이 연분수입니다. 이 강의는 연분수를 정의하고, 그 앞부분을 끊어 얻는 수렴분수 $p_k/q_k$가 $x$를 얼마나 잘 근사하는지, 연분수의 항이 언제 되풀이되는지, 그리고 그것으로 펠 방정식 $x^2 - dy^2 = 1$의 정수해를 어떻게 모두 찾는지를 다룹니다.
