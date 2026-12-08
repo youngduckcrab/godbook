@@ -17,7 +17,7 @@ sources:
   - ref: beck-first-course-complex-analysis
     loc: "Classification of Singularities 절, Theorem casoratiweierstrass 와 그 뒤 문단·증명, source/sec_classificationsingul.ptx:369–448"
     checked: original
-    note: "출처 Theorem casoratiweierstrass(379–393줄)는 z₀ 이 진성 특이점이고 r 이 양의 실수이면 모든 w ∈ ℂ 와 ε > 0 에 대해 |w − f(z)| < ε 인 z ∈ D′[z₀, r] 이 있다는 것이고, 이 항목 (1)이다. 출처의 진술은 r 을 'any positive real number'라고 적는다. 이 항목은 B(a, δ) ⊆ G 인 δ 에 대해 진술한다. 출처는 그 뒤 문단에서 이것을 '진성 특이점을 중심으로 하는 구멍 뚫린 원판의 상은 조밀하다'로 말하고(이 항목 (2)), 피카르 정리를 증명 없이 소개하며 '한 점도 빠뜨리지 않는 함수와 정확히 한 점을 빠뜨리는 함수의 예를 찾아 보라'고 권한다(403–413줄). 예시 '$\\exp(1/z)$가 빠뜨리는 값' 은 정확히 한 점을 빠뜨리는 예이다. 출처의 증명(415–448줄)은 1/(f − w) 가 유계라서 제거가능하다는 것에서 (f − w)/(z − z₀) 가 극을 갖는다고 하고 Proposition singbasics (b)를 두 번 써서 f 가 극이거나 제거가능 특이점이라고 결론짓는다. 이 항목의 증명은 1/(f − w) 를 채운 함수의 a 에서의 값이 0 인지로 나눈다."
+    note: "출처 Theorem casoratiweierstrass(379–393줄)는 z₀ 이 진성 특이점이고 r 이 양의 실수이면 모든 w ∈ ℂ 와 ε > 0 에 대해 |w − f(z)| < ε 인 z ∈ D′[z₀, r] 이 있다는 것이고, 이 항목 (1)이다. 출처의 진술은 r 을 'any positive real number'라고 적는다. 이 항목은 B(a, δ) ⊆ G 인 δ 에 대해 진술한다. 출처는 그 뒤 문단에서 이것을 '진성 특이점을 중심으로 하는 구멍 뚫린 원판의 상은 조밀하다'로 말하고(이 항목 (2)), 피카르 정리를 증명 없이 소개하며 '한 점도 빠뜨리지 않는 함수와 정확히 한 점을 빠뜨리는 함수의 예를 찾아 보라'고 권한다(394–414줄). 예시 '$\\exp(1/z)$가 빠뜨리는 값' 은 정확히 한 점을 빠뜨리는 예이다. 출처의 증명(415–448줄)은 1/(f − w) 가 유계라서 제거가능하다는 것에서 (f − w)/(z − z₀) 가 극을 갖는다고 하고 Proposition singbasics (b)로 (z − z₀)^n (f − w) 가 z₀ 에서 0 으로 감을 얻은 뒤 singbasics 를 다시 써서 f 가 극이거나 제거가능 특이점이라고 결론짓는다. 이 항목의 증명은 1/(f − w) 를 채운 함수의 a 에서의 값이 0 인지로 나눈다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

@@ -11,13 +11,13 @@ requires: [isolated-singularity, complex-number, complex-field, modulus-of-compl
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.2절 Isolated singularities, 5.2.2 소절, Definition 5.2.6 과 그 뒤 문단 (p.128); Exercise 5.2.14, 5.2.15 (p.128)"
+    loc: "5.2절 Isolated singularities, 5.2.2 소절, Definition 5.2.6 과 그 뒤 문단 (p.128); Exercise 5.2.14, 5.2.15 (p.128); 5.3절 Residue theorem, 절 첫 문단 (p.131), Exercise 5.3.8 (p.135)"
     checked: original
-    note: "출처 Definition 5.2.6(p.128)은 고립 특이점에서 로랑 급수의 음의 부분 Σ_{n=−∞}^{−1} c_n (z − p)^n 을 주요부(principal part)라 한다. 이 사이트는 로랑 급수를 두 수열로 쓰므로 음의 거듭제곱 부분 Σ_{k≥1} d_k (z − a)^{−k} 가 ℂ − {a} 위에 나타내는 함수를 주요부로 정의한다. 출처는 정의 뒤 문단에서 'Suppose P(z) is the principal part of f(z) at an isolated singularity. It is sometimes useful to consider f(z) − P(z), which then has a removable singularity, as it is defined by a power series'라고 적는다. 이 항목 (3)이 그 문장이고, 증명도 같은 길(빼고 남는 것이 멱급수 부분)이다. 그 앞 문단은 e^{1/z} 의 주요부가 무한하다(infinite)고 적는다. Exercise 5.2.14(극과 진성 특이점의 합은 진성)와 5.2.15(두 진성 특이점의 합이나 곱이 제거가능인 예를 찾기)는 주요부의 합을 따지는 문제로 (6)의 선형성과 같은 계산을 쓴다."
+    note: "출처 Definition 5.2.6(p.128)은 고립 특이점에서 로랑 급수의 음의 부분 Σ_{n=−∞}^{−1} c_n (z − p)^n 을 주요부(principal part)라 한다. 이 사이트는 로랑 급수를 두 수열로 쓰므로 음의 거듭제곱 부분 Σ_{k≥1} d_k (z − a)^{−k} 가 ℂ − {a} 위에 나타내는 함수를 주요부로 정의한다. 출처는 정의 뒤 문단에서 'Suppose P(z) is the principal part of f(z) at an isolated singularity. It is sometimes useful to consider f(z) − P(z), which then has a removable singularity, as it is defined by a power series'라고 적는다. 이 항목 (3)이 그 문장이고, 증명도 같은 길(빼고 남는 것이 멱급수 부분)이다. 그 앞 문단은 e^{1/z} 의 주요부가 무한하다(infinite)고 적는다. Exercise 5.2.14(극과 진성 특이점의 합은 진성)와 5.2.15 a)(두 진성 특이점의 합이 제거가능인 예를 찾기)는 주요부의 합을 따지는 문제로 (6)의 선형성과 같은 계산을 쓴다. 5.2.15 b)는 곱에 관한 것이다. 5.3절 첫 문단(p.131)은 (z − p)^n 가운데 Δ_r(p) ∖ {p} 에서 원시함수가 없는 것은 (z − p)^{−1} 뿐이어서 원 위의 적분에 그 항만 남는다고 적는다. (4)에서 주요부의 적분에 d_1 의 항만 남는 것과 같은 관찰이다. Exercise 5.3.8(p.135)은 1 에서 단순극을 갖는 함수의 멱급수 계수의 극한을 묻고 힌트로 극을 빼 보라(subtracting the pole away)고 한다. (3)처럼 주요부를 빼서 메워지는 함수를 얻는 쓰임이다."
   - ref: beck-first-course-complex-analysis
     loc: "Classification of Singularities 절, Proposition singlaurent 와 증명, source/sec_classificationsingul.ptx:453–552"
     checked: original
-    note: "출처는 이 절에서 로랑 급수의 음의 지수를 가진 항(negative exponents)으로 특이점을 나누고(453–487줄), 증명에서 제거가능이면 채운 함수의 멱급수가 로랑 급수와 같다는 것을 로랑 급수의 유일성(laurentunique)으로 보인다(488–503줄). 이 항목 (3)의 '음의 거듭제곱 부분을 빼면 멱급수 부분만 남는다'는 같은 관찰을 거꾸로 쓴 것이다."
+    note: "출처는 이 절에서 로랑 급수의 음의 지수를 가진 항(negative exponents)으로 특이점을 나누고(453–487줄), 증명에서 제거가능이면 채운 함수의 멱급수가 로랑 급수와 같다는 것을 로랑 급수의 유일성(laurentunique)으로 보인다(488–506줄). 이 항목 (3)의 '음의 거듭제곱 부분을 빼면 멱급수 부분만 남는다'는 같은 관찰을 거꾸로 쓴 것이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

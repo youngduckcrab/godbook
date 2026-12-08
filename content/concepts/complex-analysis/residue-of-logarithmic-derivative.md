@@ -11,13 +11,13 @@ requires: [residue, computing-residues, isolated-singularity, pole-and-its-order
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.4절 Counting zeros and poles, 5.4.1 소절, Theorem 5.4.1 의 증명 (p.137)"
+    loc: "5.4절 Counting zeros and poles, 5.4.1 소절, Theorem 5.4.1 의 증명 (p.137); 증명 뒤 문단과 Exercise 5.4.5, 5.4.6 (p.138)"
     checked: original
-    note: "출처 Theorem 5.4.1(편각 원리)의 증명(p.137)은 h f′/f 가 f 의 영점과 극에서 고립 특이점을 갖는다고 적고, 중복도 m 인 영점이나 위수 m 인 극(출처는 '위수 −m 인 극'이라 적어 두 경우를 한 번에 다룬다)을 원점으로 옮겨 f(z) = z^m F(z), F(0) ≠ 0, h(z) = h(0) + zH(z) 로 쓴 뒤 h f′/f = m h(0)/z + (0 근처에서 정칙인 것) 을 계산해 Res(h f′/f; 0) = m h(0) 을 얻는다. 이 항목의 (1)과 (2)가 그 계산을 영점과 극으로 나누어 진술한 것이고, 유수는 h 를 h(0) + zH 로 나누는 대신 m h(z)/(z − a) 의 유수를 유수의 계산 (1)로 읽는다. 출처는 원점으로 옮기는 것을 'without loss of generality' 로 적는다. 이 항목은 a 를 그대로 두고 쓴다."
+    note: "출처 Theorem 5.4.1(편각 원리)의 증명(p.137)은 h f′/f 가 f 의 영점과 극에서 고립 특이점을 갖는다고 적고, 중복도 m 인 영점이나 위수 m 인 극(출처는 '위수 −m 인 극'이라 적어 두 경우를 한 번에 다룬다)을 원점으로 옮겨 f(z) = z^m F(z), F(0) ≠ 0, h(z) = h(0) + zH(z) 로 쓴 뒤 h f′/f = m h(0)/z + (0 근처에서 정칙인 것) 을 계산해 Res(h f′/f; 0) = m h(0) 을 얻는다. 이 항목의 (1)과 (2)가 그 계산을 영점과 극으로 나누어 진술한 것이고, 유수는 h 를 h(0) + zH 로 나누는 대신 m h(z)/(z − a) 의 유수를 유수의 계산 (1)로 읽는다. 출처는 원점으로 옮기는 것을 'without loss of generality' 로 적는다. 이 항목은 a 를 그대로 두고 쓴다. 출처는 증명 뒤 문단(p.138)에서 Γ 안의 영점 z_1, …, z_n 에 대해 (2πi)^{−1}∫_Γ z^k f′/f dz = z_1^k + ⋯ + z_n^k 로 영점의 거듭제곱합을 구한다고 적고, Exercise 5.4.5 와 5.4.6 a)(p.138)가 그것을 쓴다. 예시 '거듭제곱합을 세는 h' 는 k = 1 인 그 계산의 유수 부분이다."
   - ref: beck-first-course-complex-analysis
-    loc: "The Argument Principle 절, 로그 도함수와 식 logderzeros, logderpoles, source/sec_argprinc.ptx:20–82; 9장 연습문제 ex_logderpoles 와 그 다음 연습문제, source/exercises-chap9.ptx:378–405"
+    loc: "The Argument Principle 절, 로그 도함수와 식 logderzeros, logderpoles, source/sec_argprinc.ptx:28–85; 9장 연습문제 ex_logderpoles 와 그 다음 연습문제, source/exercises-chap9.ptx:378–405"
     checked: original
-    note: "출처(27–37줄)는 f′/f 를 로그 도함수(logarithmic derivative)라 부르고, (fg)′/(fg) = f′/f + g′/g 를 적은 뒤(39–47줄), f 가 영역 G 에서 중복도 n_1, …, n_j 인 유한 개의 영점 z_1, …, z_j 를 가지면 f = (z − z_1)^{n_1} ⋯ (z − z_j)^{n_j} g(g 는 0 이 아님)로 써서 식 logderzeros, f′/f = n_1/(z − z_1) + ⋯ + n_j/(z − z_j) + g′/g 를 얻는다(48–64줄). 이 항목의 (1)의 (ii)는 영점 하나에서의 같은 식이다. 극에 대한 식 logderpoles(65–76줄), f′/f = −m_1/(z − p_1) − ⋯ + g′/g 의 증명은 연습문제 ex_logderpoles(exercises-chap9.ptx:378–384)로 남기고, 이 항목의 (2)의 (ii)가 극 하나에서의 같은 식이다. 그 다음 연습문제(385–405줄)는 g f′/f 의 적분이 경로 안의 영점에서의 g 의 값의 합에서 극에서의 값의 합을 뺀 것의 2πi 배라는 것을 묻는다. 이 항목의 (1)의 (iii)과 (2)의 (iii)이 그 유수 부분이다. 예시 '거듭제곱합을 세는 h' 는 이 연습문제와 같은 발상이다."
+    note: "출처(28–39줄)는 f′/f 를 로그 도함수(logarithmic derivative)라 부르고, (fg)′/(fg) = f′/f + g′/g 를 적은 뒤(40–47줄), f 가 영역 G 에서 중복도 n_1, …, n_j 인 유한 개의 영점 z_1, …, z_j 를 가지면 f = (z − z_1)^{n_1} ⋯ (z − z_j)^{n_j} g(g 는 0 이 아님)로 써서 식 logderzeros, f′/f = n_1/(z − z_1) + ⋯ + n_j/(z − z_j) + g′/g 를 얻는다(48–68줄). 이 항목의 (1)의 (ii)는 영점 하나에서의 같은 식이다. 극에 대한 식 logderpoles(69–85줄), f′/f = −m_1/(z − p_1) − ⋯ + g′/g 의 증명은 연습문제 ex_logderpoles(exercises-chap9.ptx:378–384)로 남기고, 이 항목의 (2)의 (ii)가 극 하나에서의 같은 식이다. 그 다음 연습문제(385–405줄)는 g f′/f 의 적분이 경로 안의 영점에서의 g 의 값의 합에서 극에서의 값의 합을 뺀 것의 2πi 배라는 것을 묻는다. 이 항목의 (1)의 (iii)과 (2)의 (iii)이 그 유수 부분이다. 예시 '거듭제곱합을 세는 h' 는 이 연습문제와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

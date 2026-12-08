@@ -11,9 +11,9 @@ requires: [isolated-singularity, riemann-removable-singularity-theorem, pole-and
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.2절 Isolated singularities, 5.2.1 소절, Definition 5.2.1 (p.124) 과 그 뒤 문단 (p.125)"
+    loc: "5.2절 Isolated singularities, 5.2.1 소절, Definition 5.2.1 (p.124) 과 그 뒤 문단 (p.125); Exercise 5.2.11 (p.127)"
     checked: original
-    note: "출처 Definition 5.2.1(p.124)은 극을 ℂ∞ 에서의 극한 lim_{z→p} f(z) = ∞ 로 정의한다. 이 사이트는 ∞ 로의 극한을 쓰지 않고 극을 거듭제곱을 곱해 메워지는 것으로 정의하므로(고립 특이점 항목), 이 항목 (1)이 '모든 실수 M 에 δ 가 있어 M < |f(z)|' 꼴로 출처의 정의와 같은 뜻임을 보인다. 출처는 정의 뒤 문단(p.125)에서 'A holomorphic function must blow up in some way if a singularity is not removable'이라 적고, 진성 특이점의 예로 e^{1/z} 를 든다. 반례 '$\\exp(1/z)$의 두 실수 방향' 은 그 대상이다."
+    note: "출처 Definition 5.2.1(p.124)은 극을 ℂ∞ 에서의 극한 lim_{z→p} f(z) = ∞ 로 정의한다. 이 사이트는 ∞ 로의 극한을 쓰지 않고 극을 거듭제곱을 곱해 메워지는 것으로 정의하므로(고립 특이점 항목), 이 항목 (1)이 '모든 실수 M 에 δ 가 있어 M < |f(z)|' 꼴로 출처의 정의와 같은 뜻임을 보인다. 출처는 정의 뒤 문단(p.125)에서 'A holomorphic function must blow up in some way if a singularity is not removable'이라 적고, 진성 특이점의 예로 e^{1/z} 를 든다. 반례 '$\\exp(1/z)$의 두 실수 방향' 은 그 대상이다. 출처 Exercise 5.2.11(p.127)은 p 로 가는 두 점열에서 f 의 극한이 둘 다 있고 서로 다르면 p 가 진성 특이점임을 보이게 한다. 반례 '$\\exp(1/z)$의 두 실수 방향' 은 0 으로 가는 두 방향에서 f 의 크기가 다르다는 것으로 진성 특이점임을 보인다는 점에서 닮은 발상이다."
   - ref: beck-first-course-complex-analysis
     loc: "Classification of Singularities 절, 정의와 예, source/sec_classificationsingul.ptx:27–127"
     checked: original

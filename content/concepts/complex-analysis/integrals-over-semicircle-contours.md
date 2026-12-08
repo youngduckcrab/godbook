@@ -11,13 +11,13 @@ requires: [circular-arc-path, path-in-the-complex-plane, path-integral, integral
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.3절 Residue theorem, Example 5.3.6 과 Figure 5.2 (p.133–134); 5.3절 연습문제, Exercise 5.3.3 (p.134); 3.2절 연습문제, Exercise 3.2.18 (p.68); 4.5절, Example 4.5.11 (p.113)"
+    loc: "5.3절 Residue theorem, Example 5.3.6 과 Figure 5.2 (p.133–134); 5.3절 연습문제, Exercise 5.3.3 (p.135); 3.2절 연습문제, Exercise 3.2.18 (p.68); 4.5절, Example 4.5.11 (p.113)"
     checked: original
-    note: "출처 Example 5.3.6(p.133–134)은 ∫_{−∞}^{∞} dx/(1 + x²) 를 계산하려고 Γ_r 을 선분 [−r, r] 다음에 γ_r(t) = re^{it}(t ∈ [0, π])를 잇는 경로로 두고(Figure 5.2), r > 1 이면 Γ_r 이 i 를 한 번 돌고 −i 는 돌지 않는다고 하여 유수 정리로 ∫_{Γ_r} dz/(1 + z²) = π 를 얻는다. 감는 수 n(Γ_r; i) = 1, n(Γ_r; −i) = 0 의 엄밀한 증명은 Exercise 5.3.3(p.134)으로 남긴다. 이 항목의 Γ_R 은 출처의 Γ_r 과 같은 경로열이고, (3)의 (i)과 (iii)을 w = i, w = −i 에 쓰면 그 연습문제의 두 감는 수에 2πi 를 곱한 것이 된다. 이 항목은 감는 수 대신 반평면 위의 코시 정리와 원 위의 적분으로 위 반평면과 아래 반평면의 모든 점에서 (3)을 증명한다. 3.2절 연습문제 Exercise 3.2.18(p.68)은 1 에서 −1 로 가는 단위원의 위쪽 반원을 쓴다. 증명의 '반평면'에서 위 반평면이 별 모양이라는 것은, Example 4.5.11(p.113)이 위 반평면 ℍ 가 호모토피의 뜻으로 단순연결이라는 것을 H(t, s) = (1 − s)γ(t) + si 로 보이는 것과 같은 발상이다."
+    note: "출처 Example 5.3.6(p.133–134)은 ∫_{−∞}^{∞} dx/(1 + x²) 를 계산하려고 Γ_r 을 선분 [−r, r] 다음에 γ_r(t) = re^{it}(t ∈ [0, π])를 잇는 경로로 두고(Figure 5.2), r > 1 이면 Γ_r 이 i 를 한 번 돌고 −i 는 돌지 않는다고 하여 유수 정리로 ∫_{Γ_r} dz/(1 + z²) = π 를 얻는다. 감는 수 n(Γ_r; i) = 1, n(Γ_r; −i) = 0 의 엄밀한 증명은 Exercise 5.3.3(p.135)으로 남긴다. 이 항목의 Γ_R 은 출처의 Γ_r 과 같은 경로열이고, (3)의 (i)과 (iii)을 w = i, w = −i 에 쓰면 그 연습문제의 두 감는 수에 2πi 를 곱한 것이 된다. 이 항목은 감는 수 대신 반평면 위의 코시 정리와 원 위의 적분으로 위 반평면과 아래 반평면의 모든 점에서 (3)을 증명한다. 3.2절 연습문제 Exercise 3.2.18(p.68)은 1 에서 −1 로 가는 단위원의 위쪽 반원을 쓴다. 증명의 '반평면'에서 위 반평면이 별 모양이라는 것은, Example 4.5.11(p.113)이 위 반평면 ℍ 가 호모토피의 뜻으로 단순연결이라는 것을 H(t, s) = (1 − s)γ(t) + si 로 보이는 것과 같은 발상이다. 출처는 같은 예에서 γ_r 의 길이가 rπ 라고 적고 원호 위의 적분을 어림한다. (4)가 그 길이이다."
   - ref: beck-first-course-complex-analysis
-    loc: "Taking Cauchy's Formulas to the Limit 절, Example ex_eximpropint, source/sec_cauchytothelimit.ptx:251–329; 5장 연습문제, Exercise ex_cos_x___1_x_2_, source/exercises-chap5.ptx:402–456"
+    loc: "Taking Cauchy's Formulas to the Limit 절, Example ex_eximpropint, source/sec_cauchytothelimit.ptx:251–329; 5장 연습문제, Exercise ex_cos_x___1_x_2_, source/exercises-chap5.ptx:402–456; Cauchy's Integral Formula 절, Example exam_cifz_2_1, source/sec_CIF.ptx:329–343"
     checked: original
-    note: "출처 Example ex_eximpropint(251–329줄)는 ∫_{−∞}^{∞} dx/(1 + x²) 를 계산하려고 [−R, R] 과 위쪽 반원 σ_R 로 된 닫힌 경로를 쓰고, 반원을 따른 적분에 코시 적분 공식을 써서 ∫ dz/(z² + 1) = π 를 얻은 뒤 R → ∞ 로 반원 위의 적분이 0 으로 감을 보인다. 이 항목의 Γ_R 이 그 경로이다. 출처는 위 반평면의 한 점 i 에서 코시 적분 공식을 쓰고, 이 항목은 일반 점 w 에서 (3)을 진술한다. 5장 연습문제 ex_cos_x___1_x_2_(402–456줄)는 같은 반원 경로 σ_R(R > 1)에서 ∫_{σ_R} exp(iz)/(z² + 1) dz = π/e 를 보이게 한다."
+    note: "출처 Example ex_eximpropint(251–329줄)는 ∫_{−∞}^{∞} dx/(1 + x²) 를 계산하려고 [−R, R] 과 위 반평면의 원호 γ_R 로 된 닫힌 경로 σ_R 를 쓰고, σ_R 위의 적분 ∫ dz/(z² + 1) = π 는 앞의 Example exam_cifz_2_1(sec_CIF.ptx:329–343)에서 코시 적분 공식으로 얻은 것을 가져온 뒤, 원호 γ_R 의 길이 πR 로 어림해(286–301줄) R → ∞ 로 원호 위의 적분이 0 으로 감을 보인다. (4)의 원호의 길이가 그 πR 이다. 이 항목의 Γ_R 이 그 경로이다. 출처는 위 반평면의 한 점 i 에서 코시 적분 공식을 쓰고, 이 항목은 일반 점 w 에서 (3)을 진술한다. 5장 연습문제 ex_cos_x___1_x_2_(402–456줄)는 같은 반원 경로 σ_R(R > 1)에서 ∫_{σ_R} exp(iz)/(z² + 1) dz = π/e 를 보이게 한다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

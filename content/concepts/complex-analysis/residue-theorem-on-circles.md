@@ -11,9 +11,9 @@ requires: [residue-theorem-for-star-shaped-sets, cauchy-theorem-for-star-shaped-
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.3절 Residue theorem, Theorem 5.3.2 와 증명, Figure 5.1 (p.132)"
+    loc: "5.3절 Residue theorem, Theorem 5.3.2 와 증명, Figure 5.1 (p.132); Example 5.3.7 (p.135)"
     checked: original
-    note: "출처 Theorem 5.3.2(p.132)는 U 가 열린집합, S ⊂ U 가 유한집합, Γ 가 U \\ S 의 순환으로서 U 에서 0 과 호몰로지이고 f : U \\ S → ℂ 가 정칙이면 (2πi)^{−1}∫_Γ f = Σ_{p∈S} n(Γ; p) Res(f; p) 라는 것이다. 증명은 S 의 점마다 서로 만나지 않는 닫힌 원판을 잡고 순환 Λ = Γ − Σ n(Γ; w_j) ∂Δ_{r_j}(w_j) 에 호몰로지판 코시 정리(Theorem 4.2.3)를 쓴 뒤, 작은 원 위의 적분을 로랑 급수의 c_{−1} 항으로 읽는다. 이 항목은 Γ 가 원 경로 하나인 경우이고, n(Γ; p) 는 p 가 원 안에 있으면 1, 밖에 있으면 0 이다. 출처는 원 경로의 경우를 따로 진술하지 않는다."
+    note: "출처 Theorem 5.3.2(p.132)는 U 가 열린집합, S ⊂ U 가 유한집합, Γ 가 U \\ S 의 순환으로서 U 에서 0 과 호몰로지이고 f : U \\ S → ℂ 가 정칙이면 (2πi)^{−1}∫_Γ f = Σ_{p∈S} n(Γ; p) Res(f; p) 라는 것이다. 증명은 S 의 점마다 서로 만나지 않는 닫힌 원판을 잡고 순환 Λ = Γ − Σ n(Γ; w_j) ∂Δ_{r_j}(w_j) 에 호몰로지판 코시 정리(Theorem 4.2.3)를 쓴 뒤, 작은 원 위의 적분을 로랑 급수의 c_{−1} 항으로 읽는다. 이 항목은 Γ 가 원 경로 하나인 경우이고, n(Γ; p) 는 p 가 원 안에 있으면 1, 밖에 있으면 0 이다. 출처는 원 경로의 경우를 따로 진술하지 않는다. 출처는 Example 5.3.7(p.135)에서 1/(z² + 2cz + 1)(c > 1)의 두 단순극 가운데 단위원 안의 것의 유수만으로 ∂𝔻 위의 적분을 구한다. (2)와 예시 '원 밖에 특이점이 하나 있는 함수' 는 같은 계산이다."
   - ref: beck-first-course-complex-analysis
     loc: "Residues 절, Theorem residuethm, source/sec_residues.ptx:41–57; Laurent Series 절, Example ex_expoversin, source/sec_LaurentSeries.ptx:378–447; 9장 연습문제, Exercise ex_9_2, source/exercises-chap9.ptx:72–138; 5장 연습문제, Exercise ex_5_1, source/exercises-chap5.ptx:102–201; 9장 연습문제, source/exercises-chap9.ptx:194–244"
     checked: original

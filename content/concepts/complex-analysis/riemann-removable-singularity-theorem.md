@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처 Theorem 5.2.2(Riemann extension theorem, p.125)는 f 가 (p 가까이에서) 유계이면 p 가 제거가능 특이점이라는 것이고, 이 항목 (1)의 (iii) ⇒ (i)이다. 출처의 증명은 'f 가 p 가까이에서 항등적으로 0 이 아니라고 가정하고' g(z) = (z − p)²f(z), g(p) = 0 으로 두어 g 가 p 에서 미분가능함을 보인 뒤 영점의 차수로 g = (z − p)^k h (k ≥ 2) 로 써서 f = (z − p)^{k−2} h 를 얻는다. 이 항목은 (z − a)f 에 0 을 채운 함수가 연속이라는 것에서 모레라 정리의 한 점 꼴로 정칙임을 얻고, (2)의 카라테오도리 함수로 (z − a) 를 한 번 떼어 내므로 영점의 중복도와 'f 가 항등적으로 0 이 아니다'라는 경우 나눔을 쓰지 않는다. 출처 Lemma 5.1.1(p.122)은 고립된 영점 p 에서 f(z) = (z − p)^k g(z), g(p) ≠ 0 인 k 와 g 가 있다는 것이다. 이 항목 (2)는 고립된 영점이라는 가정 없이 z − a 를 한 번 떼어 내는 것이다. 출처 Exercise 5.2.5(p.125)는 비정칙 함수에서는 이 정리가 성립하지 않음을 실함수 xy/(x² + y²) 로 보이라고 한다. 반례 '켤레를 나눈 함수' 는 같은 것을 복소함수로 보인다."
   - ref: beck-first-course-complex-analysis
-    loc: "Classification of Singularities 절, 첫째 예와 Proposition singbasics (a) 와 증명, source/sec_classificationsingul.ptx:61–80, 132–233"
+    loc: "Classification of Singularities 절, 첫째 예와 Proposition singbasics (a) 와 증명, source/sec_classificationsingul.ptx:61–80, 132–219"
     checked: original
     note: "출처 Proposition singbasics (a)는 'z₀ 이 제거가능 특이점인 것은 정확히 lim_{z→z₀}(z − z₀)f(z) = 0 일 때'이고, 이 항목 (1)의 (i) ⇔ (iv)이다. 출처의 증명은 g(z) = (z − z₀)²f(z), g(z₀) = 0 을 정의해 g′(z₀) = 0 을 계산하고, g 를 거듭제곱급수로 전개해 처음 두 계수가 0 이라는 것에서 f 를 거듭제곱급수로 나타낸다. 이 항목은 거듭제곱급수 대신 (2)의 카라테오도리 함수와 모레라 정리의 한 점 꼴을 쓴다. 출처의 첫째 예(61–80줄)는 (exp(z) − 1)/z 가 0 에서 제거가능 특이점을 갖는다는 것을 거듭제곱급수로 채우는 함수를 만들어 보인다. 예시 '$(\\exp(z) - 1 - z)/z^2$의 구멍' 은 같은 종류의 함수(exp 에서 앞의 항을 빼고 z 의 거듭제곱으로 나눈 것)를 (2)로 다룬다."
 status: reviewed
