@@ -7,8 +7,6 @@ order: 19
 track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, abstract-algebra, linear-algebra-2, complex-numbers, complex-analysis, improper-integrals]
 status: in-progress
-planned_units:
-  - 편각 원리, 루셰 정리, 열린 사상 정리
 ---
 
 복소해석 강의는 코시 정리와 코시 적분 공식을 별 모양 열린집합, 곧 한 점에서 모든 점으로 가는 선분이 그 안에 드는 열린집합에서 증명했습니다. 원판에서 중심 한 점을 뺀 집합이나 두 원 사이의 고리 모양의 집합은 별 모양이 아니므로, 그런 집합 위에서 정칙인 함수, 예컨대 $1/z$나 $\exp(1/z)$는 그 강의의 정리로 다룰 수 없었습니다. 이 강의는 그런 집합, 곧 원환 영역에서 출발합니다.

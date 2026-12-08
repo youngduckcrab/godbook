@@ -6,7 +6,7 @@ kind: definition
 field: complex-analysis
 msc: ["30"]
 level: undergrad
-summary: "닫힌 공 C(a, r) 가 정칙함수 f 의 정의역에 들고 그 안의 영점마다 중복도가 정해질 때, 열린 공 B(a, r) 의 영점 z 와 1 이상 중복도 이하인 정수 j 의 순서쌍 (z, j) 전체의 집합 M(f; a, r) 의 원소의 개수를 N(f; a, r) 로 쓰고 B(a, r) 에 있는 f 의 중복도로 센 영점의 개수라 한다. 영점을 서로 다르게 늘어놓은 아무 열에서 N(f; a, r) 는 중복도의 합이고, 영점이 없는 것은 정확히 N(f; a, r) = 0 일 때이며, 반지름을 키울 때 늘어난 개수는 그 사이의 영점을 중복도로 센 것이다."
+summary: "닫힌 공 C(a, r) 가 정칙함수 f 의 정의역에 들고 그 안의 영점마다 중복도가 정해질 때, 열린 공 B(a, r) 의 영점 z 와 1 이상 중복도 이하인 정수 j 의 순서쌍 (z, j) 전체의 집합 M(f; a, r) 의 원소의 개수를 N(f; a, r) 로 쓰고 B(a, r) 에 있는 f 의 중복도로 센 영점의 개수라 한다. 영점을 서로 다르게 늘어놓은 아무 열에서 N(f; a, r) 는 중복도의 합이고, 영점이 없는 것은 정확히 N(f; a, r) = 0 일 때이며, 반지름을 키울 때 늘어난 개수는 그 사이의 영점을 중복도로 센 것이다. c(z − b)^m 꼴의 함수는 b 가 B(a, r) 에 있으면 m 개, 없으면 0 개이다."
 requires: [zeros-of-holomorphic-functions, finitely-many-zeros-in-a-closed-disk, finite-set, number-of-elements-is-unique, disjoint-union-count, cartesian-product, finite-sum-of-reals, real-number-arithmetic, mathematical-induction, complex-number, complex-field, modulus-of-complex-number, power-of-a-complex-number, complex-plane-as-metric-space, open-set-in-metric-space, complex-derivative, complex-derivative-rules, complex-polynomial-function]
 sources:
   - ref: lebl-guide-complex-analysis
@@ -62,6 +62,9 @@ $$
    \end{aligned}
    $$
    이며, 이 집합은 유한집합이고 원소를 $N(f; a, r') - N(f; a, r)$개 갖는다. 여기서 $m(z)$는 $B(a, r')$에 있는 영점 $z$의 중복도이다.
+4. (**영점이 한 점뿐인 거듭제곱**) $c$가 $0$이 아닌 복소수, $b$가 복소수, $m$이 자연수이고 $G$의 모든 $z$에서 $f(z) = c(z - b)^m$이라 하자. 그러면 $f$의 영점은 $b$ 하나이고 그 중복도는 $m$이며, 위의 가정(곧 $C(a, r)$의 영점마다 (나))은 저절로 성립한다. 또
+   - (i) $|b - a| < r$이면 $N(f; a, r) = m$이고,
+   - (ii) $r \le |b - a|$이면 $N(f; a, r) = 0$이다. 특히 $b$가 원 $|z - a| = r$ 위에 있어도 $N(f; a, r)$는 정해지고 $0$이다.
 :::
 
 :::english
@@ -104,6 +107,9 @@ The following hold.
    \end{aligned}
    $$
    this set is finite and has $N(f; a, r') - N(f; a, r)$ elements. Here $m(z)$ is the multiplicity of a zero $z$ in $B(a, r')$.
+4. (**A power with a single zero**) Let $c$ be a nonzero complex number, $b$ a complex number, $m$ a natural number, and suppose $f(z) = c(z - b)^m$ for all $z$ in $G$. Then the only zero of $f$ is $b$, its multiplicity is $m$, and the hypothesis above (alternative (나) at every zero in $C(a, r)$) holds automatically. Moreover,
+   - (i) if $|b - a| < r$, then $N(f; a, r) = m$;
+   - (ii) if $r \le |b - a|$, then $N(f; a, r) = 0$. In particular, even when $b$ lies on the circle $|z - a| = r$, $N(f; a, r)$ is defined and equals $0$.
 :::
 
 ## 직관
@@ -144,7 +150,8 @@ $0 \le p \le n$인 정수 $p$마다 $M_p = \{(z, j) \in M(f; a, r) : z = z_k \te
   $$
   \begin{aligned}
   |M_{p+1}| &= |M_p| + |L_{p+1}| \\
-  &= \sum_{k=1}^{p} m_k + m_{p+1} = \sum_{k=1}^{p+1} m_k
+  &= \sum_{k=1}^{p} m_k + m_{p+1} \\
+  &= \sum_{k=1}^{p+1} m_k
   \end{aligned}
   $$
   입니다. 마지막 등호는 실수의 유한 합의 (3)이고, 정수의 합을 실수의 합으로 읽어도 같은 수라는 것은 [[real-number-arithmetic]]의 (K7)입니다.
@@ -158,6 +165,10 @@ $p = n$에서 $M_n = M(f; a, r)$입니다. $(z, j) \in M(f; a, r)$이면 $z \in 
 (iii) $z_1, \dots, z_n$을 영점을 서로 다르게 늘어놓은 열이라 하면 $k$에 $(z_k, 1)$을 대응시키는 함수 $\{1, \dots, n\} \to M(f; a, r)$는 단사이므로, 같은 (3)에 의해 $n \le N(f; a, r)$입니다. $N(f; a, r) = 1$이면 (i)에 의해 영점이 있으므로 $n \ge 1$이고, $n \le 1$이므로 $n = 1$입니다. 그 하나뿐인 영점의 중복도를 $m$이라 하면 (ii)에 의해 $m \le 1$이고 $m$은 자연수이므로 $m = 1$입니다.
 
 **(3)의 증명.** $C(a, r) \subseteq C(a, r')$이므로 $C(a, r)$에 있는 영점은 $C(a, r')$에 있는 영점이고, 거기서 (나)가 성립합니다. 따라서 $M(f; a, r)$와 $M(f; a, r')$가 모두 정해집니다. 두 정의에서 영점 $z$의 중복도는 같은 함수 $f$의 (나)의 자연수이므로 같은 수입니다. $(z, j) \in M(f; a, r)$이면 $|z - a| < r < r'$이므로 $(z, j) \in M(f; a, r')$입니다. $(z, j) \in M(f; a, r')$가 $M(f; a, r)$에 들지 않는 것은 정확히 $z \notin B(a, r)$, 곧 $r \le |z - a|$일 때이므로 차집합은 진술의 집합입니다. [[disjoint-union-count]]의 (2)에 의해 차집합은 유한집합이고 원소를 $|M(f; a, r')| - |M(f; a, r)| = N(f; a, r') - N(f; a, r)$개 갖습니다.
+
+**(4)의 증명.** $z \ne b$이면 $z - b \ne 0$이므로 [[power-of-a-complex-number|복소수의 거듭제곱]]의 (2)에 의해 $(z - b)^m \ne 0$이고, $c \ne 0$이며 [[complex-field]]에서 $0$이 아닌 두 복소수의 곱은 $0$이 아니므로 $f(z) \ne 0$입니다. $m \ge 1$이므로 $f(b) = c \cdot 0^m = 0$입니다. 따라서 $f$의 영점은 $b$ 하나입니다. 값이 $c$인 상수함수 $g : G \to \mathbb{C}$는 [[complex-derivative|복소 미분]]의 (5)에 의해 정칙함수이고 $g(b) = c \ne 0$이며 $G$의 모든 $z$에서 $f(z) = (z - b)^m g(z)$이므로, $b$에서 (나)가 성립하고 [[zeros-of-holomorphic-functions|정칙함수의 영점]]의 (1)에 의해 그 중복도는 $m$입니다. $C(a, r)$에 영점이 있다면 그것은 $b$이므로 가정이 성립합니다.
+
+(i) $B(a, r)$에 있는 영점 전체의 집합은 $\{b\}$이므로 (1)을 $n = 1$, $z_1 = b$, $m_1 = m$으로 쓰면 실수의 유한 합의 (2)에 의해 $N(f; a, r) = m$입니다. (ii) $b \notin B(a, r)$이므로 $B(a, r)$에 영점이 없고, (2)의 (i)에 의해 $N(f; a, r) = 0$입니다.
 :::
 
 ## 예시와 반례
