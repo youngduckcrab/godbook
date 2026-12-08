@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, combinatorics-and-graphs, polynomials-fields-and-galois, ring-theory-2]
 status: in-progress
 planned_units:
-  - 무한 연분수
   - 최선 근사
   - 이차 무리수와 라그랑주 정리
   - 순순환 연분수와 √d
