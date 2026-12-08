@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 연습문제 13.4.8 은 G, H, K 가 유한생성 아벨군이고 G × H ≅ G × K 이면 H ≅ K 임을 보이고, 일반에서는 성립하지 않는다는 반례를 들라고 한다. (4)와 반례 '자연수에서 ℤ 로 가는 함수 전체의 군에서는 소거가 깨진다'가 이 두 물음과 같은 것이다."
   - ref: macdonald-modern-algebra
-    loc: "Finitely Generated Modules over PIDs 장, Finitely Presented Modules 절의 When Modules are Finitely Presented: Noetherian Rings 소절, 'Finitely Generated Modules in Noetherian Rings'(thm-submodules-of-fg-modules-are-fg-when-noetherian), source/main.ptx:16877–16910"
+    loc: "Finitely Generated Modules over PIDs 장, Finitely Presented Modules 절의 When Modules are Finitely Presented: Noetherian Rings 소절, 'Finitely Generated Modules in Noetherian Rings'(thm-submodules-of-fg-modules-are-fg-when-noetherian), source/main.ptx:16877–16910; Group Products 장, Direct Products 절의 Direct Products of Groups 소절, 'No Cancellation in Products'(exe-no-group-cancellation-in-products), 8975–8982"
     checked: original
-    note: "출처의 정리는 R 가 뇌터 가환환이면 유한생성 가군의 모든 부분가군이 유한생성이라고 진술하고(16880), 증명은 R^n 의 부분가군의 경우만 마지막 성분으로의 사영과 n 에 대한 귀납으로 한다(16886–16902). 일반 경우의 스케치는 주석으로만 있다(16906). 이 항목의 (1)의 '특히' 부분은 이 정리를 R = ℤ 에 쓴 것과 같은 결론이다. 생성원의 개수가 m 이하라는 어림은 4단원의 유클리드 정역 위의 결과에서 온다."
+    note: "출처의 정리는 R 가 뇌터 가환환이면 유한생성 가군의 모든 부분가군이 유한생성이라고 진술하고(16880), 증명은 R^n 의 부분가군의 경우만 마지막 성분으로의 사영과 n 에 대한 귀납으로 한다(16886–16902). 일반 경우의 스케치는 주석으로만 있다(16906). 이 항목의 (1)의 '특히' 부분은 이 정리를 R = ℤ 에 쓴 것과 같은 결론이다. 생성원의 개수가 m 이하라는 어림은 4단원의 유클리드 정역 위의 결과에서 온다. 반례 '자연수에서 ℤ 로 가는 함수 전체의 군에서는 소거가 깨진다'는 연습 'No Cancellation in Products'(8978–8979)가 G × H ≅ G 이고 H 가 자명하지 않은 군을 찾으라 하고 이것이 곱의 동형에서 소거할 수 없음을 보인다고 하는 것과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

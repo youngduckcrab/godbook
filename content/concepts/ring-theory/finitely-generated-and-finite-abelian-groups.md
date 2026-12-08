@@ -11,9 +11,9 @@ requires: [counting-invariants-of-finite-abelian-groups, counting-invariants-of-
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "13.1절 Finite Abelian Groups, Theorem 13.4 (p.159), Theorem 13.10 (p.162)"
+    loc: "13.1절 Finite Abelian Groups, Theorem 13.4 (p.159), Theorem 13.10 (p.162); 3.5 Exercises, 연습문제 34 (p.42)"
     checked: original
-    note: "출처는 유한 아벨군의 기본정리(Theorem 13.4)를 Lemma 13.9 로 따로 증명하고, 유한생성 아벨군의 기본정리(Theorem 13.10)는 증명 없이 진술하며, 둘의 관계를 따로 진술하지 않는다. 이 항목은 유한 아벨군을 ℤ-가군으로 보아 두 정리를 잇는다. 셈 불변량 ν_{p,k} 와 β_{p,k} 는 두 출처 모두 다루지 않는다."
+    note: "출처는 유한 아벨군의 기본정리(Theorem 13.4)를 Lemma 13.9 로 따로 증명하고, 유한생성 아벨군의 기본정리(Theorem 13.10)는 증명 없이 진술하며, 둘의 관계를 따로 진술하지 않는다. 이 항목은 유한 아벨군을 ℤ-가군으로 보아 두 정리를 잇는다. 셈 불변량 ν_{p,k} 와 β_{p,k} 는 두 출처 모두 다루지 않는다. 확인 질문 '원소가 9개인 두 아벨군 ℤ₉ 와 ℤ₃ × ℤ₃ 을 (5)로 가르려면 어떤 셈 불변량을 보면 되는가?'는 연습문제 3.5.34 가 ℤ₃ × ℤ₃ 의 부분군을 모두 찾아 ℤ₉ 와 같은 군이 아님을 보이라는 것과 같은 두 군을 다룬다."
   - ref: macdonald-modern-algebra
     loc: "Group Products 장, Finitely Generated Abelian Groups 절: 'Abelian Groups of Order 75'(번호 없는 example), source/main.ptx:9885–9915"
     checked: original

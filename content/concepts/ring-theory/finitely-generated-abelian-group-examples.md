@@ -15,17 +15,17 @@ sources:
     checked: original
     note: "출처의 예는 원소가 75개인 아벨군을 75 의 소수의 거듭제곱의 곱으로의 분해 75 = 3 · 5 · 5, 75 = 3 · 25 로 나누어 ℤ/25 × ℤ/3 과 ℤ/5 × ℤ/5 × ℤ/3 의 둘로 분류하고(9897–9899), 두 군이 동형이 아님을 원소의 위수와 기본정리의 유일성으로 보인다(9904–9913). (1)은 같은 일을 꼬임 부분의 원소의 개수와 자유 계수가 주어진 유한생성 아벨군에 대해, 불변 인자의 열로 하는 것이다."
   - ref: macdonald-modern-algebra
-    loc: "Qualifying Exams 부록, May 2019 절의 Section II: Rings, Modules, and Linear Algebra 소절: Problem 5, source/main.ptx:27398–27440"
+    loc: "Qualifying Exams 부록, May 2019 절의 Section II: Rings, Modules, and Linear Algebra 소절: Problem 5, source/main.ptx:27398–27453; June 2010 절의 Section II: Rings and Fields 소절: Problem 5, 32714–32856"
     checked: original
-    note: "출처의 문제는 ℤ-가군 (ℤ ⊕ ℤ)/⟨(7, 11)⟩ 이 꼬임 없음을 보이라고 한다(27401–27406). gcd(7, 11) = 1 이므로 (2)의 g = 1 인 경우이다. 출처의 풀이는 r(x, y) = (7k, 11k) 에서 7 과 11 이 서로소라는 것으로 따진다(27412–27440)."
+    note: "출처의 문제는 ℤ-가군 (ℤ ⊕ ℤ)/⟨(7, 11)⟩ 이 꼬임 없음을 보이라고 한다(27401–27406). gcd(7, 11) = 1 이므로 (2)의 g = 1 인 경우이다. 출처의 첫 풀이(27412–27422)는 7 과 11 이 r 을 나누지 못한다는 것으로 따지고, 둘째 풀이 '(ALTERNATE SOLUTION)'(27424–27449)은 (rx, ry) = (7k, 11k) 에서 11x = 7y 를 얻은 뒤 '7 and 11 are each prime' 이라며 7 | x, 11 | y 로 따진다. 같은 부록 June 2010 Problem 5 의 둘째 물음(32714–32856)은 원소가 400개이고 ℤ 위의 소멸 아이디얼이 20 으로 생성되는 아벨군이 동형인 것을 빼고 몇 개인지 묻는데, 확인 질문 '꼬임 부분의 원소가 8개이고 자유 계수가 2 인 유한생성 아벨군은 동형인 것을 빼고 몇 개인가?'와 같이 가능한 열을 세는 발상이다."
   - ref: macdonald-modern-algebra
     loc: "Finitely Generated Modules over PIDs 장, Smith Normal Form 절의 Proof and Uniqueness of Smith Normal Form 소절: 'Matrix GCD of Ring Elements'(lem-gcd-two-by-two), source/main.ptx:17223–17276"
     checked: original
     note: "출처의 보조정리는 주 아이디얼 정역 R 의 x, y 에 대하여 P(x, y)ᵀ = (gcd(x, y), 0)ᵀ 인 가역 2 × 2 행렬 P 가 있다고 진술하고, ax + by = gcd(x, y) 인 a, b 로 첫 행을 잡아 행 연산 하나를 더해 증명한다(17226–17264). (2)의 증명의 P 는 같은 것을 ℤ 에서 베주 항등식과 둘째 행 (−b′, a′) 로 한 번에 적은 것이다."
   - ref: judson-abstract-algebra
-    loc: "13.1 Finite Abelian Groups, Example 13.1 (p.158)"
+    loc: "13.1 Finite Abelian Groups, Example 13.1 (p.158), Example 13.5 (pp.159–160)"
     checked: original
-    note: "출처의 예는 ℤ × ℤ_n 이 무한군이지만 {(1, 0), (0, 1)} 로 유한생성된다고 적는다. (1)의 ℤ₁₂ × ℤ 는 같은 꼴의 군이다."
+    note: "출처의 예는 ℤ × ℤ_n 이 무한군이지만 {(1, 0), (0, 1)} 로 유한생성된다고 적는다. (1)의 ℤ₁₂ × ℤ 는 같은 꼴의 군이다. Example 13.5 는 원소가 540 = 2^2 · 3^3 · 5 개인 아벨군을 소수의 거듭제곱의 곱으로 나누어 여섯 가지로 분류하며, (1)에서 꼬임 부분(원소 12개)을 분류하는 것과 같은 발상이다."
   - ref: judson-abstract-algebra
     loc: "13.4 Exercises, 연습문제 1 (p.165)"
     checked: original
