@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, ring-theory-2, linear-algebra, linear-algebra-2, linear-algebra-4, complex-linear-algebra, analysis-intro]
 status: in-progress
 planned_units:
-  - 준동형과 몫가군
   - 직합과 자유 가군
   - 행렬과 제시
   - 스미스 표준형
