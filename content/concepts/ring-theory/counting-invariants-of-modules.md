@@ -11,9 +11,9 @@ requires: [set, subset, finite-set, number-of-elements-is-unique, adding-or-remo
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Finitely Generated Modules over PIDs 장, Classifications 절의 Invariant Factors 소절: 'Classification of Finitely Generated Modules over a PID using Invariant Factors'(thm-ftfgmopidiff), source/main.ptx:17383–17414"
+    loc: "Finitely Generated Modules over PIDs 장, Classifications 절의 Invariant Factors 소절: 'Classification of Finitely Generated Modules over a PID using Invariant Factors'(thm-ftfgmopidiff), source/main.ptx:17383–17414. Group Products 장, Finitely Generated Abelian Groups 절: 예 'Abelian Groups of Order 75', 9885–9915"
     checked: original
-    note: "출처의 분류 정리는 r, k 와 d_i 가 M 으로 정해진다고 진술하는데(17392), 증명은 한 제시 행렬 A 에서 정해진다고만 말한다(17400). 이 항목의 β_{p,k} 는 그 빈틈을 메우려고 이 사이트가 둔 불변량이고, 유일성의 증명은 '가군의 불변 인자의 유일성' 항목에 있다. 출처 main.ptx 에서 'pM', 'p\\^{k', 'M/p', 'R/(p)', 'p\\^k M' 를 찾으면 0건이고, 'uniquely determined' 는 구조 정리 쪽에서 17392, 17400 과 기본 인자 꼴의 17507 의 주장으로 나오며, 'vector space over' 는 17665, 17754, 18530, 21519, 25414, 28431, 29970 에 나오고 이 셈과 관계가 없다. 같은 길의 셈을 유한 아벨군에 대해 한 것이 이 사이트의 '유한 아벨군의 셈 불변량' 항목이다."
+    note: "출처의 분류 정리는 r, k 와 d_i 가 M 으로 정해진다고 진술하는데(17392), 증명은 한 제시 행렬 A 에서 정해진다고만 말한다(17400). 이 항목의 β_{p,k} 는 그 빈틈을 메우려고 이 사이트가 둔 불변량이고, 유일성의 증명은 '가군의 불변 인자의 유일성' 항목에 있다. 출처 main.ptx 에서 'pM', 'p\\^{k', 'M/p', 'R/(p)', 'p\\^k M' 를 찾으면 0건이고, 'uniquely determined' 는 구조 정리 쪽에서 17392, 17400 과 기본 인자 꼴의 17507 의 주장으로 나오며, 'vector space over' 는 17665, 17754, 18530, 21519, 25414, 28431, 29970 에 나오고 이 셈과 관계가 없다. 같은 길의 셈을 유한 아벨군에 대해 한 것이 이 사이트의 '유한 아벨군의 셈 불변량' 항목이다. 반례 '원소의 개수가 같은 ℤ/4ℤ와 ℤ/2ℤ ⊕ ℤ/2ℤ는 β₂,₁로 갈린다' 는 출처의 예 'Abelian Groups of Order 75'(9885–9915)가 원소의 개수가 같은 ℤ/25 × ℤ/3 과 ℤ/5 × ℤ/5 × ℤ/3 을 위수 25 인 원소가 있는지로 가르는 것(9903–9910)과 같은 발상(원소의 개수가 같은 두 군을 p 의 거듭제곱에 관한 다른 값으로 가른다)이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08
