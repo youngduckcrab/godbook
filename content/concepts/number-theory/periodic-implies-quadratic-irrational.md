@@ -39,7 +39,7 @@ added: 2026-12-08
    - (iii) $y + y' = \dfrac{p_{\ell - 1} - q_{\ell - 2}}{q_{\ell - 1}}$이고 $yy' = -\dfrac{p_{\ell - 2}}{q_{\ell - 1}}$이다.
 2. (앞부분을 붙이기) $a$가 무한 단순 연분수 $a_0, a_1, a_2, \dots$이고 $n_0 \ge 1$부터 주기 $\ell$을 갖는다고 하자. $x = [a_0; a_1, a_2, \dots]$, $y = r_{n_0}$으로 두고 $p_k$, $q_k$를 $a$의 수렴분수의 분자와 분모라 하자.
    - (i) $y$는 순순환 연분수 $a_{n_0}, a_{n_0 + 1}, \dots$의 값이고 이차 무리수이다.
-   - (ii) $y q_{n_0 - 1} + q_{n_0 - 2} > 0$, $y' q_{n_0 - 1} + q_{n_0 - 2} \ne 0$이고
+   - (ii) $y q_{n_0 - 1} + q_{n_0 - 2} > 0$이고
      $$
      \begin{aligned}
      p_{n_0 - 1} q_{n_0 - 2} &- p_{n_0 - 2} q_{n_0 - 1} \\
@@ -47,7 +47,7 @@ added: 2026-12-08
      \end{aligned}
      $$
      이다.
-   - (iii) $x$는 이차 무리수이고, 제곱수가 아닌 자연수 $d$에 대하여 $y \in \mathbb{Q}(\sqrt{d})$이면 $x \in \mathbb{Q}(\sqrt{d})$이며
+   - (iii) $x$는 이차 무리수이고, 제곱수가 아닌 자연수 $d$에 대하여 $y \in \mathbb{Q}(\sqrt{d})$이면 $x \in \mathbb{Q}(\sqrt{d})$이며, $y' q_{n_0 - 1} + q_{n_0 - 2} \ne 0$이고
      $$
      \begin{gathered}
      x = \frac{y p_{n_0 - 1} + p_{n_0 - 2}}{y q_{n_0 - 1} + q_{n_0 - 2}}, \\
@@ -74,14 +74,14 @@ Arithmetic and order of real numbers and $(-1)^n$ are as in the corresponding en
    - (iii) $y + y' = \dfrac{p_{\ell - 1} - q_{\ell - 2}}{q_{\ell - 1}}$ and $yy' = -\dfrac{p_{\ell - 2}}{q_{\ell - 1}}$.
 2. (Attaching the initial part) Let $a$ be an infinite simple continued fraction $a_0, a_1, a_2, \dots$ with period $\ell$ from $n_0 \ge 1$ on. Put $x = [a_0; a_1, a_2, \dots]$ and $y = r_{n_0}$, and let $p_k$, $q_k$ be the numerators and denominators of the convergents of $a$.
    - (i) $y$ is the value of the purely periodic continued fraction $a_{n_0}, a_{n_0 + 1}, \dots$ and is a quadratic irrational.
-   - (ii) $y q_{n_0 - 1} + q_{n_0 - 2} > 0$, $y' q_{n_0 - 1} + q_{n_0 - 2} \ne 0$, and
+   - (ii) $y q_{n_0 - 1} + q_{n_0 - 2} > 0$ and
      $$
      \begin{aligned}
      p_{n_0 - 1} q_{n_0 - 2} &- p_{n_0 - 2} q_{n_0 - 1} \\
      &= (-1)^{n_0} \ne 0.
      \end{aligned}
      $$
-   - (iii) $x$ is a quadratic irrational; for every nonsquare natural number $d$ with $y \in \mathbb{Q}(\sqrt{d})$ we have $x \in \mathbb{Q}(\sqrt{d})$, and
+   - (iii) $x$ is a quadratic irrational; for every nonsquare natural number $d$ with $y \in \mathbb{Q}(\sqrt{d})$ we have $x \in \mathbb{Q}(\sqrt{d})$; moreover $y' q_{n_0 - 1} + q_{n_0 - 2} \ne 0$, and
      $$
      \begin{gathered}
      x = \frac{y p_{n_0 - 1} + p_{n_0 - 2}}{y q_{n_0 - 1} + q_{n_0 - 2}}, \\
@@ -146,7 +146,7 @@ p_{n_0 - 1} q_{n_0 - 2} &- p_{n_0 - 2} q_{n_0 - 1} \\
 &= (-1)^{(n_0 - 1) + 1} = (-1)^{n_0}
 \end{aligned}
 $$
-이고, $(-1)^{n_0}$은 $1$이나 $-1$이므로 $0$이 아니다. $y' q_{n_0 - 1} + q_{n_0 - 2} \ne 0$은 아래 (iii)에서 이차 무리수 (5)(i)로 얻는다.
+이고, $(-1)^{n_0}$은 $1$이나 $-1$이므로 $0$이 아니다.
 
 (iii) $d$를 $y \in \mathbb{Q}(\sqrt{d})$인 제곱수가 아닌 자연수라 하자. 이차 무리수 (3)에 의해 그런 $d$가 있다. $u = p_{n_0 - 1}$, $v = p_{n_0 - 2}$, $w = q_{n_0 - 1}$, $z = q_{n_0 - 2}$로 두면 이것들은 정수이므로 유리수이고, (ii)에 의해 $wy + z > 0$이어서 $0$이 아니며 $uz - vw = (-1)^{n_0} \ne 0$이다. $x = \dfrac{uy + v}{wy + z}$이므로 이차 무리수 (5)(i)에 의해 $x \in \mathbb{Q}(\sqrt{d})$이고 $wy' + z \ne 0$이며, 이차 무리수 (5)(iii)에 의해 $x$는 이차 무리수이고 $x' = \dfrac{uy' + v}{wy' + z}$이다.
 
