@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처의 Example 은 γ(t) = (cos πt, sin πt), γ′(t) = (cos πt, −sin πt) 가 ℝ² 에서는 앞 Example 의 직선 호모토피로 경로 호모토픽이지만 ℝ² − {(0, 0)} 에서는 경로 호모토픽이 아니라고 적고, 이것이 쉽지 않은 사실이며 연습문제 4.9 의 결과로 볼 수 있다고만 한다. 직선 호모토피가 안 되는 까닭으로 F(½, ½) = (0, 0) 을 든다. 이 항목의 (5)가 그 주장이고, 반례 '위아래 두 반원 사이의 직선 호모토피'가 F(½, ½) = 0 의 계산이다. 출처는 두 경로를 (0, 1) 에서 (0, −1) 로 가는 경로라 적지만, 적힌 식으로는 t = 0 에서 (1, 0), t = 1 에서 (−1, 0) 이다. 이 항목은 1 에서 −1 로 가는 경로로 적었다. 연습문제 4.9 는 n ≥ 2 에서 ℝⁿ − {0} 이 S^{n−1} × (0, ∞) 와 위상동형임을 보이고 단일연결인지 묻는다. 이 항목의 (3)이 n = 2 의 답이다."
   - ref: beck-first-course-complex-analysis
-    loc: "Antiderivatives Again 절, Definition(simply connected), Example ex_simplyconn, Corollary cor_simplyconnectedprimitive 뒤의 둘째 문단, source/sec_antiderivagain.ptx:57–67, 70–82, 108–122"
+    loc: "Antiderivatives Again 절, Definition(simply connected), Example ex_simplyconn, Corollary cor_simplyconnectedprimitive 뒤의 둘째 문단, source/sec_antiderivagain.ptx:56–66, 70–83, 107–122"
     checked: original
     note: "출처 Example ex_simplyconn 은 ℂ − {0} 이 단일연결이 아니라는 까닭으로 단위원이 ℂ − {0} 안에서 축약가능하지 않다는 것을 들고, 뒤 문단은 1/z 가 ℂ − {0} 에서 원시함수를 갖지 않는다는 것(Example ex_antiderivnotexist)에서 ℂ − {0} 이 단일연결이 아니라는 것이 따른다고 하며 이것은 훨씬 쉽게 볼 수 있다고 적는다. 출처의 단일연결은 영역 안의 모든 닫힌 경로가 그 영역 안에서 축약가능하다는 것(γ ∼_G 0)으로 정의한 영역의 성질이다. 이 항목의 (3)의 p = 0 경우가 같은 주장이고, 이 항목은 원시함수 대신 변형 수축과 원의 기본군으로 보인다."
   - ref: lebl-guide-complex-analysis
-    loc: "4.3절 Simply connected domains, Definition 4.3.1 뒤 문단과 Exercise 4.3.1 (p.99)"
+    loc: "4.3절 Simply connected domains, Definition 4.3.1 뒤 문단과 Exercise 4.3.1 (p.99); 4.5절 Homotopy version of Cauchy ★, Exercise 4.5.4 (p.112)"
     checked: original
-    note: "출처 Definition 4.3.1 은 단일연결을 호몰로지(모든 순환의 감는 수가 바깥 점에서 0)로 정의하고, 뒤 문단은 ℂ − {0} 을 단일연결이 아닌 영역의 예로 들며, Exercise 4.3.1(b) 는 ℂ − {0} 이 단일연결이 아님을 보이라고 한다. 이 항목의 (3)의 p = 0 경우가 기본군으로 정의한 단일연결에 대해 같은 주장이다."
+    note: "출처 Definition 4.3.1 은 단일연결을 호몰로지(모든 순환의 감는 수가 바깥 점에서 0)로 정의하고, 뒤 문단은 ℂ − {0} 을 단일연결이 아닌 영역의 예로 들며, Exercise 4.3.1(b) 는 ℂ − {0} 이 단일연결이 아님을 보이라고 한다. 이 항목의 (3)의 p = 0 경우가 기본군으로 정의한 단일연결에 대해 같은 주장이다. 출처 Exercise 4.5.4 는 ℂ − {0} 의 닫힌 조각마다 C¹ 인 경로가 ℂ − {0} 안에서 단위원 위의 경로와, 다시 어떤 n ∈ ℤ 에 대한 e^{int}(t ∈ [0, 2π]) 와 homotopic 임을 보이라는 문제이고, 이 항목의 (1)의 끝 문장(γ 는 n = W(γ, 0) 에 대한 η_n 과 경로 호모토픽)이 연속 경로와 경로 호모토피에 대해 같은 결론이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

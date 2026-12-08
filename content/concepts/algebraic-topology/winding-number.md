@@ -17,7 +17,7 @@ sources:
   - ref: lebl-guide-complex-analysis
     loc: "4.1절 The logarithm and the winding number, 4.1.2 소절 Winding numbers, Definition 4.1.1 과 그 뒤 문단 (p.94), Proposition 4.1.2 와 증명 (pp.94–95)"
     checked: original
-    note: "출처 Definition 4.1.1 은 순환 Γ 에 대하여 n(Γ; p) = (2πi)⁻¹ ∫_Γ (z − p)⁻¹ dz 로 감는 수를 먼저 정의하고, 그 뒤 문단은 t ∈ [0, 2π] 위의 e^{it}, e^{2it}, e^{−it} 의 0 둘레의 감는 수가 1, 2, −1 이라고 적는다. Proposition 4.1.2 의 증명은 log(z − p) 의 가지를 따라가며 그 변화가 2πi 의 정수배라는 것으로 정수임을 보이는데, 이것이 이 항목의 (3)과 같은 발상이다. 이 항목의 (3)은 γ − a 의 연속 로그가 주어졌을 때 그 변화가 2πiW(γ, a) 라는 것만 진술한다."
+    note: "출처 Definition 4.1.1 은 순환 Γ 에 대하여 n(Γ; p) = (2πi)⁻¹ ∫_Γ (z − p)⁻¹ dz 로 감는 수를 먼저 정의하고, 그 뒤 문단은 t ∈ [0, 2π] 위의 e^{it}, e^{2it}, e^{−it} 의 0 둘레의 감는 수가 1, 2, −1 이라고 적는다. Proposition 4.1.2 의 증명은 log(z − p) 의 가지를 따라가며 그 변화가 2πi 의 정수배라는 것으로 정수임을 보이는데, 이것이 이 항목의 (3)과 같은 발상이다. 이 항목의 (3)은 γ − a 의 연속 로그가 주어졌을 때 그 변화가 2πiW(γ, a) 라는 것만 진술한다. 예시 '중심이 $1$이고 반지름이 $2$인 원을 두 바퀴 도는 연속 경로'는 그 문단의 e^{2it} 가 0 둘레를 두 번 돌아 감는 수가 2 라는 것과 같은 발상을 중심 1 에 옮긴 것이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

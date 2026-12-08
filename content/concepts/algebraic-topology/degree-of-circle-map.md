@@ -11,7 +11,7 @@ requires: [set, function, cartesian-product, function-composition, injective-sur
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "3.1절 Applications of π₁(S¹), Corollary 3.5 와 증명 (cc.tex:1100–1108, p. 9); 1절의 Change of base point and unbased homotopies 소절 첫 문단 (cc.tex:479–483, p. 4); 3.1절 Lemma 3.8 과 증명 (cc.tex:1182–1212, p. 10); 4.1절 Fundamental groups of knot and link complements (cc.tex:1719–1720, p. 14)"
+    loc: "3절, 3.4 Applications of π₁(S¹), Corollary 3.5 와 증명 (cc.tex:1100–1109, p. 9); 1절, 1.10 Change of base point and unbased homotopies 의 Lemma 1.11 뒤 문단 (cc.tex:479–483, p. 4); 3.4 Lemma 3.8 과 증명 (cc.tex:1182–1212, p. 10); 4.1절 Fundamental groups of knot and link complements (cc.tex:1719–1720, p. 14)"
     checked: original
     note: "출처 Corollary 3.5 는 n제곱 사상 p_n : (S¹, 1) → (S¹, 1), z → zⁿ 이 π₁(S¹, 1) 위에 [ω] → [ω]ⁿ 을 유도한다고 진술하고, (p_n)_*[ω₁] = [ω₁ⁿ] = [ω_n] 으로 증명한다. 이 항목의 (2)의 q_n 이 출처의 p_n 이고(이 사이트에서 p 는 피복 사상의 이름이라 글자를 바꿨다), (5)는 그 진술을 1 을 1 로 보내는 모든 연속함수로 넓힌 것이다. 출처는 밑점을 지키지 않는 사상과 호모토피를 free maps and free homotopies 라 부르고(p. 4), 이 항목의 '호모토픽'은 그 free homotopy 이다. Lemma 3.8 은 홀함수 S¹ → S¹ 이 홀수배를 유도한다는 것이다. 4.1절은 degree m map S¹ → S¹ 이라는 말을 정의 없이 쓴다. 이 항목은 '차수'라는 이름과 기호 대신 감는 수 W(f∘e₀, 0) 을 쓴다."
   - ref: lebl-guide-complex-analysis

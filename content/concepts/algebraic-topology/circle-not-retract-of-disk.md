@@ -11,9 +11,9 @@ requires: [set, subset, function, function-composition, injective-surjective-bij
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "3절 The fundamental group of the circle, spheres, and lense spaces, 3.4 Applications of π₁(S¹), Theorem 3.6 의 (1)과 그 증명 (cc.tex:1112–1123, p. 9)"
+    loc: "3절 The fundamental group of the circle, spheres, and lense spaces, 3.4 Applications of π₁(S¹), Theorem 3.6 의 (1)과 그 증명 (cc.tex:1112–1122, p. 9); Theorem 3.7 의 증명, p. 9"
     checked: original
-    note: "출처 Theorem 3.6 (Brouwer's fixed point theorem)의 (1)은 원 S¹ 이 원판 D² 의 retract 가 아니라는 것이고, 증명은 포함함수가 유도하는 i_* : ℤ = π₁(S¹) → π₁(D²) = 0 이 단사가 아니므로 Corollary 1.7 에 의해 retract 일 수 없다는 한 줄이다. 이 항목의 (1)이 같은 진술이고 증명도 같은 길이며, 이 항목은 π₁(D²) = 0 을 '축약가능한 공간'의 (6)의 (iii)으로, π₁(S¹) 의 두 원소가 다르다는 것을 '원의 기본군'의 (1)로 짚는다. (2)와 (3)은 그 정리의 진술에 없다."
+    note: "출처 Theorem 3.6 (Brouwer's fixed point theorem)의 (1)은 원 S¹ 이 원판 D² 의 retract 가 아니라는 것이고, 증명은 포함함수가 유도하는 i_* : ℤ = π₁(S¹) → π₁(D²) = 0 이 단사가 아니므로 Corollary 1.7 에 의해 retract 일 수 없다는 한 줄이다. 이 항목의 (1)이 같은 진술이고 증명도 같은 길이며, 이 항목은 π₁(D²) = 0 을 '축약가능한 공간'의 (6)의 (iii)으로, π₁(S¹) 의 두 원소가 다르다는 것을 '원의 기본군'의 (1)로 짚는다. (2)와 (3)은 그 정리의 진술에 없다. (3)의 (i)은 출처 Theorem 3.7 의 증명이 근이 없는 다항식 p 에 대하여 p|S¹(R) 이 ℂ 를 거치므로 ℂ − {0} 안에서 nullhomotopic 이라고 하는 것과 같은 발상이다."
   - ref: fuglede-basic-topology
     loc: "exercises.tex 의 Set #4, 연습문제 4.11 의 (a)와 (c) (155, 157)"
     checked: original

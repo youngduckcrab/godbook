@@ -12,9 +12,9 @@ sources:
   - ref: fuglede-basic-topology
     loc: "Covering spaces and fundamental groups of spheres 절의 Definition(covering space), content/homotopy.tex:326–328; Definition(lifting), content/homotopy.tex:335–337"
     checked: original
-    note: "출처 Definition(326–328)은 위상공간 B 의 피복 공간을 위상공간 E 와 연속 전사 p : E → B 로서 B 의 모든 점 b 에 열린 근방 U 가 있어 p⁻¹(U) 가 E 의 서로소인 열린집합들의 합집합이고 그 하나하나가 p 에 의해 U 와 위상동형으로 옮겨지는 것으로 정의한다. 이 항목의 정의는 같은 내용을 '그런 집합족이 있다'는 꼴(U 위의 판의 족)로 적은 것이고, 공간의 이름을 p : Y → X 로 바꾸었다. 출처는 조각들에 이름을 붙이지 않는다. 출처 Definition(lifting, 335–337)은 피복 사상 p : E → B 와 연속함수 f : X → B 에 대하여 f = p ∘ f̃ 인 'map' f̃ : X → E 를 f 의 lifting 이라 한다. 이 항목은 들어올림이 연속이라는 것을 정의에 적어 둔다. 판의 성질 (1)의 (iii)은 출처의 path lifting lemma 의 유일성 증명(homotopy.tex:438–442)이 쓰는 논법, 곧 연결 집합의 상이 서로소인 열린집합들의 하나에 든다는 것과 같은 내용이다."
+    note: "출처 Definition(326–328)은 위상공간 B 의 피복 공간을 위상공간 E 와 연속 전사 p : E → B 로서 B 의 모든 점 b 에 열린 근방 U 가 있어 p⁻¹(U) 가 E 의 서로소인 열린집합들의 합집합이고 그 하나하나가 p 에 의해 U 와 위상동형으로 옮겨지는 것으로 정의한다. 이 항목의 정의는 같은 내용을 '그런 집합족이 있다'는 꼴(U 위의 판의 족)로 적은 것이고, 공간의 이름을 p : Y → X 로 바꾸었다. 출처는 조각들에 이름을 붙이지 않는다. 출처 Definition(lifting, 335–337)은 피복 사상 p : E → B 와 연속함수 f : X → B 에 대하여 f = p ∘ f̃ 인 'map' f̃ : X → E 를 f 의 lifting 이라 한다. 이 항목은 들어올림이 연속이라는 것을 정의에 적어 둔다. 판의 성질 (1)의 (iii)은 출처의 path lifting lemma 의 유일성 증명(homotopy.tex:437–442)이 쓰는 논법, 곧 연결 집합의 상이 서로소인 열린집합들의 하나에 든다는 것과 같은 내용이다. (2)는 출처의 homotopy lifting lemma 의 증명(homotopy.tex:479)이 p⁻¹({b}) 가 discrete 라고 증명 없이 쓰는 것과 같은 내용이다."
   - ref: moller-fundamental-group-covering-spaces
-    loc: "Definition 2.1, p. 5; 2.1절 첫 문장, p. 5"
+    loc: "Definition 2.1, p. 5; 2절 첫 문장, p. 5"
     checked: original
     note: "출처 Definition 2.1 은 피복 사상을 연속 전사 p : Y → X 로서 모든 x ∈ X 에 근방 U(evenly covered neighborhood)와 이산집합 F 와 위상동형사상 U × F → p⁻¹(U) 가 있어, 이것을 거친 p 가 첫째 성분의 사영과 같은 것으로 정의한다. 이 항목의 판의 족은 그 위상동형사상으로 U × {d} 를 옮긴 집합들에 맞는다. 출처는 그 앞 문장에서 피복 사상이 국소적으로 사영 X × F → X 처럼 보이는 사상이라고 적는다. (4)는 그 사영 자신이 피복 사상이라는 것이다. 출처의 표기 p : Y → X 를 이 항목도 쓴다."
 status: reviewed

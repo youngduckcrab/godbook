@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처 Theorem 2.12 의 (1)은 B 가 연결이면 f(b₀) = x₀ = p(y₀) 를 지키는 f 의 들어올림 (B, b₀) → (Y, y₀) 가 많아야 하나라는 것이다. 증명은 두 들어올림의 값이 같은 점의 집합과 다른 점의 집합이 둘 다 열려 있다는 것을 보인다. 이 항목의 (1), (2)와 같은 진술과 같은 길이고, 이 항목은 고르게 덮인 열린집합 위의 판의 족(covering-map)으로 같은 판과 다른 판을 가른다. 출처는 이 증명에서 evenly covered neighborhood 를 두 번 'evenly neighborhood' 로 적는다."
   - ref: fuglede-basic-topology
-    loc: "Proofs of lifting lemmas 절의 Lemma path-lifting-lemma 의 증명, 유일성 부분, content/homotopy.tex:438–442"
+    loc: "Proofs of lifting lemmas 절의 Lemma path-lifting-lemma 의 증명, 유일성 부분, content/homotopy.tex:437–442"
     checked: original
     note: "출처는 경로 들어올림의 유일성을 [0, 1] 을 나눈 작은 구간마다 연결 집합의 상이 한 조각에 든다는 것으로 보인다. 같은 결론을 이 항목은 정의역 전체의 연결성으로 한꺼번에 얻는다(path-lifting 의 (1)이 이 항목의 (2)를 쓴다)."
 status: reviewed

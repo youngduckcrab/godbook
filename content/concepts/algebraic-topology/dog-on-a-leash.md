@@ -11,9 +11,9 @@ requires: [set, function, real-number-arithmetic, circle-from-interval, fundamen
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.4절 Counting zeros and poles, 5.4.2 소절 Rouché’s theorem, Corollary 5.4.3 (p.139), 그 뒤 문단과 Figure 5.3 과 Rouché 의 증명 (p.140)"
+    loc: "5.4절 Counting zeros and poles, 5.4.2 소절 Rouché’s theorem, Corollary 5.4.3 (p.139), 그 뒤 문단과 Figure 5.3 과 Rouché 의 증명 (p.140), Example 5.4.4 (p.141)"
     checked: original
-    note: "출처 Corollary 5.4.3(Rouché)은 정칙함수 f, g 가 순환 Γ 위에서 |f(z) − g(z)| < |f(z)| + |g(z)| 를 만족하면 V 안의 영점의 개수가 같다는 것이고, 출처는 이 대칭 꼴이 Estermann(1962)의 것이며 고전적인 꼴은 |f(z) − g(z)| < |f(z)| 라고 적는다. 그 뒤 문단은 고전적인 꼴을 나무 둘레를 도는 주인(f(z))과 목줄에 매인 개(g(z))로 설명하고(Figure 5.3), 증명은 φ = f/g 가 Γ 위에서 닫힌집합 (−∞, 0] 을 피하므로 Log∘φ 가 φ′/φ 의 원시함수라는 것과 편각 원리로 한다. 이 항목의 (1)은 영점의 개수 대신 감는 수에 대한 대칭 꼴이고, (2)가 목줄 꼴이다. 이 항목의 증명도 몫 (δ − a)/(γ − a) 가 0 과 음의 실수를 피한다는 같은 발상을 쓰고, 경로 적분 대신 감는 수의 성질의 (6)과 (4)로 마친다. 이 항목의 이름 '목줄 보조정리'는 출처의 dog on a leash 설명에서 왔다."
+    note: "출처 Corollary 5.4.3(Rouché)은 정칙함수 f, g 가 순환 Γ 위에서 |f(z) − g(z)| < |f(z)| + |g(z)| 를 만족하면 V 안의 영점의 개수가 같다는 것이고, 출처는 이 대칭 꼴이 Estermann(1962)의 것이며 고전적인 꼴은 |f(z) − g(z)| < |f(z)| 라고 적는다. 그 뒤 문단은 고전적인 꼴을 나무 둘레를 도는 주인(f(z))과 목줄에 매인 개(g(z))로 설명하고(Figure 5.3), 증명은 φ = f/g 가 Γ 위에서 닫힌집합 (−∞, 0] 을 피하므로 Log∘φ 가 φ′/φ 의 원시함수라는 것과 편각 원리로 한다. 이 항목의 (1)은 영점의 개수 대신 감는 수에 대한 대칭 꼴이고, (2)가 목줄 꼴이다. 이 항목의 증명도 몫 (δ − a)/(γ − a) 가 0 과 음의 실수를 피한다는 같은 발상을 쓰고, 경로 적분 대신 감는 수의 성질의 (6)과 (4)로 마친다. 이 항목의 이름 '목줄 보조정리'는 출처의 dog on a leash 설명에서 왔다. 확인 질문 '$\\delta = \\eta_2 + \\tfrac{1}{2}$의 $0$ 둘레의 감는 수는 무엇인가?'는 출처 Example 5.4.4(p.141)의 둘째 부분이 반지름 1 + ε 인 원 위에서 |P(z) − zⁿ| = 1 < |zⁿ| 으로 zⁿ + 1 을 zⁿ 과 견주는 것과 같은 발상(zⁿ 에 크기가 더 작은 상수를 더한다)이다."
   - ref: beck-first-course-complex-analysis
     loc: "Argument Principle and Rouché's Theorem 절, Theorem rouche 와 그 증명, source/sec_argprinc.ptx:191–206, 249–284"
     checked: original

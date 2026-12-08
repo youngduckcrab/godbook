@@ -11,13 +11,13 @@ requires: [set, function, cartesian-product, function-composition, real-number-a
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "Introduction to homotopy theory 절의 The fundamental group 소절, Proposition product-fundamental-group (content/homotopy.tex:280–286); Covering spaces and fundamental groups of spheres 소절, Theorem fundamental-group-of-spheres 뒤의 Corollary (content/homotopy.tex:306–312)"
+    loc: "Introduction to homotopy theory 절의 The fundamental group 소절, Proposition product-fundamental-group (content/homotopy.tex:280–286); Covering spaces and fundamental groups of spheres 소절, Theorem fundamental-group-of-spheres 뒤의 Corollary (content/homotopy.tex:306–312); Tⁿ 이 연결이라는 Proposition (content/connectedness.tex:123–125); Tⁿ 이 콤팩트라는 Example (content/compactness.tex:116–118)"
     checked: original
-    note: "출처의 Corollary 는 Sⁿ 과 Tᵐ 이 위상동형인 것이 정확히 n = m = 1 일 때라고 진술하고 기본군을 비교해 증명한다. 이 항목의 (3)은 같은 방법(곱공간의 기본군으로 기본군을 계산해 비교한다)으로 원기둥과 원환면을 가른다."
+    note: "출처의 Corollary 는 Sⁿ 과 Tᵐ 이 위상동형인 것이 정확히 n = m = 1 일 때라고 진술하고 기본군을 비교해 증명한다. 이 항목의 (3)은 같은 방법(곱공간의 기본군으로 기본군을 계산해 비교한다)으로 원기둥과 원환면을 가른다. 반례 '콤팩트, 경로연결, 하우스도르프로는 가르지 못한다'가 쓰는 원환면의 성질 가운데 연결성과 콤팩트성은 출처가 Tⁿ 에 대하여 connectedness.tex 의 명제(Sⁿ 과 Tⁿ 은 연결이다)와 compactness.tex 의 예(S¹ 이 콤팩트이면 티호노프 정리로 Tⁿ 도 콤팩트이다)로 적는다."
   - ref: moller-fundamental-group-covering-spaces
-    loc: "3.1절 Applications of π₁(S¹), Corollary 3.5 (cc.tex:1100–1108, p. 9); 4.1절 Fundamental groups of knot and link complements 의 첫 문단 (cc.tex:1647–1653, p. 14)"
+    loc: "3절, 3.4 Applications of π₁(S¹), Corollary 3.5 (cc.tex:1100–1109, p. 9); 4.1절 Fundamental groups of knot and link complements 의 첫 문단 (cc.tex:1647–1654, p. 14)"
     checked: original
-    note: "출처 Corollary 3.5 는 z → zⁿ 이 [ω] → [ω]ⁿ 을 유도한다고 진술한다. 이 항목의 (4)의 '(q_{−1})_* 는 a 를 a⁻¹ 로 보낸다'는 그 n = −1 경우이다. 4.1절 첫 문단은 두 여공간의 기본군 ℤ × ℤ 와 ℤ ∗ ℤ 가 달라 위상동형이 아니라고 적고, 이 항목의 (3)도 기본군이 달라 위상동형이 아니라는 것을 보인다."
+    note: "출처 Corollary 3.5 는 z → zⁿ 이 [ω] → [ω]ⁿ 을 유도한다고 진술한다. 이 항목의 (4)의 끝 문장((q_{−1})_* 는 모든 a 를 a⁻¹ 로 보낸다)은 그 n = −1 경우이다. 4.1절 첫 문단은 두 여공간의 기본군 ℤ × ℤ 와 ℤ ∗ ℤ 가 달라 위상동형이 아니라고 적고, 이 항목의 (3)도 기본군이 달라 위상동형이 아니라는 것을 보인다."
   - ref: lebl-guide-complex-analysis
     loc: "4.5절 Homotopy version of Cauchy ★, 4.5.1 소절 Homotopy, Exercise 4.5.4 (p. 112)"
     checked: original

@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처 연습문제 5.4.10 은 최고차계수가 1 인 P(z) = zⁿ + a_{n−1}z^{n−1} + ⋯ + a₀ 과 M > max{1, Σ|a_j|} 에 대하여 P 가 원판 Δ_M(0) 안에 (중복도를 세어) n 개의 근을 갖고 바깥에는 근이 없음을 대수학의 기본정리를 쓰지 않고 보이라고 한다. 이 항목의 (2)의 (i)이 '바깥에는 근이 없다'와 같은 반지름 조건의 진술이고, (2)의 (ii)의 감는 수 d 는 출처가 편각 원리로 세는 근의 개수 n 에 대응한다. 이 항목은 근의 중복도를 세지 않는다."
   - ref: beck-first-course-complex-analysis
-    loc: "Isolated Singularities and the Residue Theorem 장의 연습문제, 루셰 정리로 대수학의 기본정리를 다시 증명하라는 문제 (source/exercises-chap9.ptx:443–464)"
+    loc: "Isolated Singularities and the Residue Theorem 장의 연습문제, 루셰 정리로 대수학의 기본정리를 다시 증명하라는 문제 (source/exercises-chap9.ptx:443–464); Taking Cauchy's Formulas to the Limit 절, Proposition polynomialestimate (source/sec_cauchytothelimit.ptx:19–55); Argument Principle and Rouché's Theorem 절, Example roucheexample (source/sec_argprinc.ptx:212–248)"
     checked: original
-    note: "출처의 연습문제는 대수학의 기본정리를 루셰 정리로 다시 증명하라고 하고, 힌트로 p 를 f(z) = a_n zⁿ 과 나머지 g 로 나누어 큰 원 위에서 루셰 정리의 조건이 성립하게 하라고 한다. 이 항목의 (2)의 (ii)가 같은 나눔(a_d z^d 와 나머지)을 목줄 보조정리의 (3)에 넣는다."
+    note: "출처의 연습문제는 대수학의 기본정리를 루셰 정리로 다시 증명하라고 하고, 힌트로 p 를 f(z) = a_n zⁿ 과 나머지 g 로 나누어 큰 원 위에서 루셰 정리의 조건이 성립하게 하라고 한다. 이 항목의 (2)의 (ii)가 같은 나눔(a_d z^d 와 나머지)을 목줄 보조정리의 (3)에 넣는다. 그 힌트가 먼저 쓰라고 하는 출처 Proposition polynomialestimate 는 차수 d 인 다항식에 실수 R 이 있어 |z| ≥ R 이면 ½|a_d||z|^d ≤ |p(z)| ≤ 2|a_d||z|^d 라는 것이고, 이 항목의 (2)의 (i)은 R 을 계수로 밝힌 꼴로 그 아래쪽 어림에서 나오는 것과 같은 결론(|z| ≥ R 이면 p(z) ≠ 0)을 진술한다. 출처 Example roucheexample 은 z⁵ + z⁴ + z³ + z² + z + 1 의 근이 모두 반지름 2 인 원 안에 있음을 그 원 위에서 z⁵ 와 견주어 보이고, 예시 '반지름을 정해 근의 자리를 가두기'가 2z² + z + 1 의 근을 같은 반지름 2 의 원 안에 가두는 같은 발상이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

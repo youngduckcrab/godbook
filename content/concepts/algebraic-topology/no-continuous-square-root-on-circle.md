@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처 연습문제 2.2.20 (b)는 f(z)² = z 인 연속함수 f : ℂ ∖ {0} → ℂ 가 없음을 보이라고 하고, '단위원만 보면 된다'는 힌트를 준다. 이 항목의 (1)과 (4)를 합친 것(S = ℂ − {0})이 그 진술이고, (4)의 증명이 그 힌트처럼 𝕋 위의 (1)로 줄인다. 같은 출처 연습문제 5.4.7 은 영역 U 에서 g² = z − p 인 정칙함수 g 가 있으면 n(γ; p) = 1 인 닫힌 경로 γ 가 U 안에 없음을 보이라고 한다. p 둘레를 한 번 도는 닫힌 경로가 있는 곳에는 z − p 의 제곱근이 없다는 같은 쪽의 진술이고, 이 항목은 정칙성 없이 연속성만 쓴다."
   - ref: lebl-guide-complex-analysis
-    loc: "4.1절 The logarithm and the winding number, 4.1.1 The logarithm (p.93)"
+    loc: "4.1절 The logarithm and the winding number, 4.1.1 The logarithm (p.93), Exercise 4.1.1 (p.94)"
     checked: original
-    note: "출처는 로그의 가지(branch)를 정칙이고 L′(z) = 1/z 이며 값이 log z 의 한 값인 함수로 정의하고, '모든 U 에서 로그의 가지를 정할 수 있는 것은 아니다'라고 적으며, 0 을 품지 않는 별 모양 U 에서는 정할 수 있다고 한다. 이 항목의 (3)은 정칙성 없이 연속성만으로 𝕋 위에 exp(L(z)) = z 인 L 이 없다는 것이고, 예시 '음의 실수축을 빼면 제곱근이 있다'는 별 모양 영역 Ω 위의 가지 Log 로 제곱근을 만든다."
+    note: "출처는 로그의 가지(branch)를 정칙이고 L′(z) = 1/z 이며 값이 log z 의 한 값인 함수로 정의하고, '모든 U 에서 로그의 가지를 정할 수 있는 것은 아니다'라고 적으며, 0 을 품지 않는 별 모양 U 에서는 정할 수 있다고 한다. 이 항목의 (3)은 정칙성 없이 연속성만으로 𝕋 위에 exp(L(z)) = z 인 L 이 없다는 것이고, 예시 '음의 실수축을 빼면 제곱근이 있다'는 별 모양 영역 Ω 위의 가지 Log 로 제곱근을 만든다. 출처는 같은 쪽에서 1 에서 원을 따라 log 의 가지를 이어 가면 1 로 돌아왔을 때 가지가 2πi 만큼 어긋난다고 적는데, (3)의 증명과 같은 발상이다. 출처 Exercise 4.1.1 은 원점에서 a 를 지나는 반직선 R_a 를 뺀 ℂ ∖ R_a 에 로그의 가지가 있음을 보이라는 문제이고, 예시 '음의 실수축을 빼면 제곱근이 있다'의 Ω 는 a = −1 인 ℂ ∖ R_{−1} 과 같은 집합이다."
   - ref: beck-first-course-complex-analysis
-    loc: "Logarithms and Complex Exponentials 절, 로그의 가지의 정의와 주 로그가 가지라는 문단, source/sec_logexp.ptx:30–41, 118–132"
+    loc: "Logarithms and Complex Exponentials 절, 로그의 가지의 정의와 주 로그가 가지라는 문단, source/sec_logexp.ptx:30–41, 119–133"
     checked: original
-    note: "출처는 영역 G 위의 연속함수 f : G → ℂ 로서 exp(f(z)) = z 인 것을 로그의 가지(a branch of the logarithm)라 정의한다(30–41). 이 항목의 (3)과 (4)는 그 조건을 𝕋 나 ℂ − {0} 처럼 𝕋 를 품는 집합 위에서 만족하는 연속함수가 없다는 것이다. 출처는 주 로그가 음의 실수 쪽에서 연속이 아니고 ℂ ∖ ℝ_{≤0} 위의 가지라고 적는데(118–123), 예시 '음의 실수축을 빼면 제곱근이 있다'는 그 영역 위의 Log 로 제곱근을 만든다."
+    note: "출처는 영역 G 위의 연속함수 f : G → ℂ 로서 exp(f(z)) = z 인 것을 로그의 가지(a branch of the logarithm)라 정의한다(30–41). 이 항목의 (3)과 (4)는 그 조건을 𝕋 나 ℂ − {0} 처럼 𝕋 를 품는 집합 위에서 만족하는 연속함수가 없다는 것이다. 출처는 주 로그가 음의 실수 쪽에서 연속이 아니고 ℂ ∖ ℝ_{≤0} 위의 가지라고 적는데(120–123), 예시 '음의 실수축을 빼면 제곱근이 있다'는 그 영역 위의 Log 로 제곱근을 만든다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "2절 Covering spaces, Lifting Theorem 의 증명 뒤 문단 (cc.tex:954–956, p. 8)"
     checked: original

@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 n-torus Tⁿ 을 S¹ 을 n 번 곱한 곱공간으로 정의하고(homeomorphisms.tex:238), Theorem fundamental-group-of-spheres 뒤의 Corollary(306–312)에서 Sⁿ ≃ Tᵐ 인 것이 정확히 n = m = 1 일 때라고 진술한다. 그 증명은 Proposition product-fundamental-group 으로 π₁(Tᵐ) 이 ℤ 를 m 번 곱한 것이라 하고, m > 1 이면 ℤᵐ 이 ℤ 와 동형이 아니라는 것을 증명 없이 쓴다. 이 항목은 m = 2 만 다루고, 그 동형이 아니라는 것을 (5)에서 ℤ × ℤ 가 순환군이 아니라는 것으로 증명한다. 이 항목의 (2)는 출처가 동형사상을 적지 않는 Proposition product-fundamental-group(증명은 연습문제 4.8)을 원의 기본군과 합쳐 동형사상을 감는 수로 적은 것이다. 출처의 원 S¹ 은 이 사이트의 𝕋 이고, 원환면은 위상수학 2 의 torus 항목처럼 𝕋 × 𝕋 이다."
   - ref: moller-fundamental-group-covering-spaces
-    loc: "1절, Corollary 1.8 과 증명 (cc.tex:424–441, p. 3); 3절 The fundamental group of the circle, spheres, and lense spaces, Theorem 3.1 (p. 8); 4.1절 Fundamental groups of knot and link complements 의 첫 문단 (cc.tex:1647–1653, p. 14)"
+    loc: "1절, Corollary 1.8 과 증명 (cc.tex:424–441, p. 3); 3절 The fundamental group of the circle, spheres, and lense spaces, Theorem 3.1 (p. 8); 4.1절 Fundamental groups of knot and link complements 의 첫 문단 (cc.tex:1647–1654, p. 14)"
     checked: original
     note: "출처 Corollary 1.8 은 사영 p_X, p_Y 가 유도한 (p_X)_* × (p_Y)_* 가 π₁(X × Y) 에서 π₁(X) × π₁(Y) 로의 동형사상이라고 진술하고, Theorem 3.1 은 n 을 [ω_n] 으로 보내는 함수가 ℤ 에서 π₁(S¹, 1) 로의 동형사상이라고 진술한다. 이 항목의 (2)는 이 둘을 X = Y = 𝕋 에서 합친 것이다(출처의 ω_n 이 이 사이트의 η_n 이다). 4.1절 첫 문단은 서로 얽힌 두 원의 여공간이 (S¹ × S¹) ∨ S² 로 변형 수축되고 그 기본군이 ℤ × ℤ 이며, 얽히지 않은 두 원의 여공간의 기본군 ℤ ∗ ℤ 와 달라 두 여공간이 위상동형이 아니라고 적는다. 기본군이 다르다는 것으로 위상동형이 아님을 보이는 점이 이 항목의 (6)과 같은 발상이다."
 status: reviewed

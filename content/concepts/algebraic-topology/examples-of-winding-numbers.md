@@ -11,9 +11,9 @@ requires: [set, function, real-number-arithmetic, order-properties-of-reals, int
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.4절 Counting zeros and poles, 5.4.2 소절 Rouché’s theorem, Example 5.4.4 (p.141)"
+    loc: "5.4절 Counting zeros and poles, 5.4.2 소절 Rouché’s theorem, Example 5.4.4 (p.141); 4.1절 The logarithm and the winding number, 4.1.2 소절 Winding numbers, Proposition 4.1.3 과 Figure 4.3 (p.95)"
     checked: original
-    note: "출처 Example 5.4.4 는 P(z) = zⁿ + 1 을 먼저 반지름 1 − ε 인 원 위에서 상수 1 과 비교하고, 이어 zⁿ 과 반지름 1 + ε 인 원 위에서 비교해 |P(z) − zⁿ| = 1 < |zⁿ| 이므로 Rouché 로 영점의 개수가 같다고 한다. 이 항목의 (1)은 n = 2, 상수 −1, 반지름 2 인 원 위에서 같은 비교로 감는 수를 구하는 같은 발상이다."
+    note: "출처 Example 5.4.4 는 P(z) = zⁿ + 1 을 먼저 반지름 1 − ε 인 원 위에서 상수 1 과 비교하고, 이어 zⁿ 과 반지름 1 + ε 인 원 위에서 비교해 |P(z) − zⁿ| = 1 < |zⁿ| 이므로 Rouché 로 영점의 개수가 같다고 한다. 이 항목의 (1)은 n = 2, 상수 −1, 반지름 2 인 원 위에서 같은 비교로 감는 수를 구하는 같은 발상이다. 출처 Proposition 4.1.3 은 감는 수가 ℂ ∖ Γ 의 유계가 아닌 성분에서 0 이라는 것을 포함하고, (2)의 (ii)와 (3)의 (ii)가 그 경우이다. 출처 Figure 4.3 은 한 순환의 감는 수가 ℂ ∖ Γ 의 성분마다 0, 1, −1, −2 로 부호가 다른 값을 갖는 그림이고, (3)의 8자 꼴이 두 고리에서 1 과 −1 을 갖는 것과 같은 발상이다."
   - ref: beck-first-course-complex-analysis
     loc: "Argument Principle and Rouché's Theorem 절, Example roucheexample, source/sec_argprinc.ptx:212–248"
     checked: original

@@ -13,7 +13,7 @@ sources:
   - ref: fuglede-basic-topology
     loc: "Covering spaces and fundamental groups of spheres 절의 Example covering-of-circle, content/homotopy.tex:330–333"
     checked: original
-    note: "출처는 p(x) = (cos(2πx), sin(2πx)) 로 정한 p : ℝ → S¹ 이 피복 사상이라고 증명 없이 적는다. 출처의 S¹ 과 p 는 원 𝕋 와 e 이다(circle-from-interval 의 참고 '출처의 원과 같은 공간'). 이 항목의 (1)은 그 주장을 고르게 덮인 열린집합 U_z 와 판 V_s 를 밝혀 증명한 것이고, 국소 역함수를 주 로그로 쓴 것은 이 항목의 길이다. 출처는 정리 fundamental-group-of-spheres 의 n = 1 의 증명(homotopy.tex:373)에서 b = (1, 0) 에 대하여 p⁻¹({b}) = ℤ 라고 적는다. 예 '점 i 위의 두 판'의 판의 족 {V_k : k ∈ ℤ} 가 그 섬유에 맞는다. 같은 증명(383)은 γ_n 의 들어올림에 정수 m 을 더한 m + γ̃_n 을 m 에서 시작하는 γ_n 의 들어올림이라고 적는데, 이것이 (2)의 한 경우다."
+    note: "출처는 p(x) = (cos(2πx), sin(2πx)) 로 정한 p : ℝ → S¹ 이 피복 사상이라고 증명 없이 적는다. 출처의 S¹ 과 p 는 원 𝕋 와 e 이다(circle-from-interval 의 참고 '출처의 원과 같은 공간'). 이 항목의 (1)은 그 주장을 고르게 덮인 열린집합 U_z 와 판 V_s 를 밝혀 증명한 것이고, 국소 역함수를 주 로그로 쓴 것은 이 항목의 길이다. 출처는 정리 fundamental-group-of-spheres 의 n = 1 의 증명(homotopy.tex:373)에서 b = (1, 0) 에 대하여 p⁻¹({b}) = ℤ 라고 적는다. 예 '점 $i$ 위의 두 판'의 판의 족 {V_k : k ∈ ℤ} 가 그 섬유에 맞는다. 같은 증명(383)은 γ_n 의 들어올림에 정수 m 을 더한 m + γ̃_n 을 m 에서 시작하는 γ_n 의 들어올림이라고 적는데, 이것이 (2)의 한 경우다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "Example 2.4, p. 6"
     checked: original

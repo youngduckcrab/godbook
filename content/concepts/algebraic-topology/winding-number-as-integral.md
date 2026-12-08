@@ -11,13 +11,13 @@ requires: [set, function, real-number-arithmetic, interval, definition-of-pi, co
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "4.5절 Homotopy version of Cauchy ★, 4.5.1 소절 Homotopy, Lemma 4.5.3 의 Furthermore 부분과 그 증명 (p.110), Lemma 4.5.3 뒤 문단 (pp.110–111); 4.1절 The logarithm and the winding number, 4.1.2 소절 Winding numbers, Definition 4.1.1 과 그 뒤 문단, Proposition 4.1.2 와 그 증명 (pp.94–95)"
+    loc: "4.5절 Homotopy version of Cauchy ★, 4.5.1 소절 Homotopy, Lemma 4.5.3 의 Furthermore 부분과 그 증명 (p.110), Lemma 4.5.3 뒤 문단 (pp.110–111); 4.1절 The logarithm and the winding number, 4.1.2 소절 Winding numbers, Definition 4.1.1 과 그 뒤 문단, Proposition 4.1.2 와 그 증명 (pp.94–95), Exercise 4.1.2 (p.94), Exercise 4.1.6 (p.96)"
     checked: original
-    note: "출처 Definition 4.1.1 은 순환 Γ 와 그 위에 없는 점 p 에 대하여 감는 수를 적분 n(Γ; p) = (1/2πi)∫_Γ dz/(z − p) 로 정의하고, 그 뒤 문단은 t ∈ [0, 2π] 에서 e^{it}, e^{2it}, e^{−it} 위로 1/z 를 적분하면 감는 수가 1, 2, −1 이 된다고 적는다(예시 '원 경로를 두 바퀴 도는 C¹ 경로'가 그 e^{2it} 의 계산이다). Proposition 4.1.2 는 그것이 정수라는 것을 상을 원판 유한 개로 덮고 원판마다 log(z − p) 의 가지를 차례로 맞춰 고르는 것으로 보인다. Lemma 4.5.3 의 Furthermore 부분은 조각마다 C¹ 인 γ 에서 (1/2πi)∫_γ dz/(z − p) = (θ(b) − θ(a))/2π − i(log|γ(b) − p| − log|γ(a) − p|)/2π 이라는 것이고, 그 뒤 문단은 이것이 Definition 4.5.4 가 Definition 4.1.1 과 맞는다는 것을 보장한다고 적는다. 이 항목의 (1)은 닫힌 C¹ 경로 하나에 대해 그 일치를 진술한 것이고, 증명은 원판과 가지를 고르지 않고 적분 F(t) = ∫_α^t γ′/(γ − a) 와 (γ − a)exp(−F) 의 도함수가 0 이라는 것으로 연속 로그를 만든다. 출처는 순환(경로의 정수 계수 결합)과 조각마다 C¹ 인 경로를 다루고, 이 항목은 C¹ 경로 하나만 다룬다."
+    note: "출처 Definition 4.1.1 은 순환 Γ 와 그 위에 없는 점 p 에 대하여 감는 수를 적분 n(Γ; p) = (1/2πi)∫_Γ dz/(z − p) 로 정의하고, 그 뒤 문단은 t ∈ [0, 2π] 에서 e^{it}, e^{2it}, e^{−it} 위로 1/z 를 적분하면 감는 수가 1, 2, −1 이 된다고 적는다(예시 '원 경로를 두 바퀴 도는 C¹ 경로'가 그 e^{2it} 의 계산이다). Proposition 4.1.2 는 그것이 정수라는 것을 상을 원판 유한 개로 덮고 원판마다 log(z − p) 의 가지를 차례로 맞춰 고르는 것으로 보인다. Lemma 4.5.3 의 Furthermore 부분은 조각마다 C¹ 인 γ 에서 (1/2πi)∫_γ dz/(z − p) = (θ(b) − θ(a))/2π − i(log|γ(b) − p| − log|γ(a) − p|)/2π 이라는 것이고, 그 뒤 문단은 이것이 Definition 4.5.4 가 Definition 4.1.1 과 맞는다는 것을 보장한다고 적는다. 이 항목의 (1)은 닫힌 C¹ 경로 하나에 대해 그 일치를 진술한 것이고, 증명은 원판과 가지를 고르지 않고 적분 F(t) = ∫_α^t γ′/(γ − a) 와 (γ − a)exp(−F) 의 도함수가 0 이라는 것으로 연속 로그를 만든다. 출처는 순환(경로의 정수 계수 결합)과 조각마다 C¹ 인 경로를 다루고, 이 항목은 C¹ 경로 하나만 다룬다. 출처 Exercise 4.1.2 는 단위원을 n 번 도는 e^{int}(t ∈ [0, 2π]) 위의 ∫ dz/z 를 log 의 가지로 계산하라는 문제이고, 예시 '원 경로를 두 바퀴 도는 C¹ 경로'가 n = 2 인 경우이다. 출처 Exercise 4.1.6 은 원판 Δ_r(p) 의 경계를 도는 경로의 감는 수가 원판 밖의 점에서 0, 원판 안의 점에서 1 이라는 것을 보이라는 문제이고, 이 항목의 (3)이 같은 진술이며 확인 질문 '$\\displaystyle\\int_{\\gamma_{1,2}} \\frac{1}{z}\\,dz$는 무엇인가?'가 그 한 경우이다."
   - ref: lebl-basic-analysis-2
     loc: "9.3절 Path independence, Exercise 9.3.10 (p.90)"
     checked: original
-    note: "출처 Exercise 9.3.10 은 ℝ² − {(0, 0)} 위의 미분형식 ω = (−y dx + x dy)/(x² + y²) 와 닫힌 조각마다 매끄러운 경로 γ 에서, γ 가 음의 x 축 R 과 유한 개 k 점에서 만나면 ∫_γ ω = 2πℓ 인 정수 ℓ (|ℓ| ≤ k)이 있음을 보이라는 연습문제이고, Note 는 ℓ 을 winding number 라 부른다. ω 는 1/z 의 경로 적분의 허수부에 해당하므로, 이 항목의 (1)의 '적분을 2πi 로 나눈 값은 정수'와 같은 내용을 R 과의 교점 가정 아래 묻는 것이다."
+    note: "출처 Exercise 9.3.10 은 ℝ² − {(0, 0)} 위의 미분형식 ω = (−y dx + x dy)/(x² + y²) 와 닫힌 조각마다 매끄러운 경로 γ 에서, γ 가 음의 x 축 R 과 유한 개 k 점에서 만나면 ∫_γ ω = 2πℓ 인 정수 ℓ (|ℓ| ≤ k)이 있음을 보이라는 연습문제이고, Note 는 ℓ 을 winding number 라 부른다. ω 는 1/z 의 경로 적분의 허수부에 해당하므로, 이 항목의 (1)의 끝 문장, 곧 적분을 2πi 로 나눈 값이 정수라는 것과 같은 내용을 R 과의 교점 가정 아래 묻는 것이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

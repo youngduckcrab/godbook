@@ -17,7 +17,7 @@ sources:
   - ref: fuglede-basic-topology
     loc: "exercises.tex 의 Set #4, 연습문제 4.11 (c)와 그 뒤 문단 (157–159)"
     checked: original
-    note: "출처 연습문제 4.11 (c)는 연속함수 h : D² → D² 가 고정점을 가짐을 보이라고 하고, 고정점이 없다고 가정해 h 로 retraction r : D² → S¹ 을 만들어 (a)와 어긋남을 이끌라는 힌트를 준다. 이 항목의 (1)과 증명의 길이 그것이다. 출처는 그 문장에서 D² 를 'the unit disk in ℝ³' 이라 하는데, 같은 출처 homeomorphisms.tex:178–180 이 Dⁿ 을 ℝⁿ 의 닫힌 단위 공으로 정의하므로 ℝ² 의 오식이다. 출처의 그 뒤 문단(159)은 이것이 콤팩트이고 볼록인 A ⊂ ℝⁿ 위의 연속함수 A → A 에 대한 Brouwer 고정점 정리의 특별한 경우이고, A = [0, 1] 인 경우가 연습문제 Brouwer-interval-exercise(exercises.tex:92)라고 적는다."
+    note: "출처 연습문제 4.11 (c)는 연속함수 h : D² → D² 가 고정점을 가짐을 보이라고 하고, 고정점이 없다고 가정해 h 로 retraction r : D² → S¹ 을 만들어 (a)와 어긋남을 이끌라는 힌트를 준다. 이 항목의 (1)과 증명의 길이 그것이다. 출처는 그 문장에서 D² 를 'the unit disk in ℝ³' 이라 하는데, 같은 출처 homeomorphisms.tex:178–181 이 Dⁿ 을 ℝⁿ 의 닫힌 단위 공으로 정의하므로 ℝ² 의 오식이다. 출처의 그 뒤 문단(159)은 이것이 콤팩트이고 볼록인 A ⊂ ℝⁿ 위의 연속함수 A → A 에 대한 Brouwer 고정점 정리의 특별한 경우이고, A = [0, 1] 인 경우가 연습문제 Brouwer-interval-exercise(exercises.tex:92)라고 적는다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08
