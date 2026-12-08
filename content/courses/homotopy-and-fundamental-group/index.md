@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, topology-intro, metric-spaces-and-completeness, complex-numbers, complex-analysis, topology-2, group-theory-2]
 status: in-progress
 planned_units:
-  - 수축과 호모토피 동치
   - 원의 기본군과 감는 수
   - 응용
   - 곱과 원환면, 원에서 원으로의 사상
