@@ -17,7 +17,7 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "10.5.3 소절, Proposition 10.5.9 와 그 증명 (p.126–127); 8.5절, Example 8.5.4 (p.54)"
     checked: original
-    note: "Lebl 의 Proposition 10.5.9 는 열린집합 U 와 콤팩트 조르당 가측 집합 S ⊂ U, 단사이고 연속미분가능하며 S 위에서 야코비 행렬식이 0 이 아닌 g : U → ℝⁿ 에 대하여 g(S) 가 유계이고 조르당 가측이라는 진술이다. 증명은 ∂g(S) ⊂ g(∂S) 를 보이고 Proposition 10.3.10 으로 g(∂S) 가 measure zero 임을 쓴다. 포함은 y ∈ ∂g(S) 의 원상 x ∈ S 에서 역함수 정리로 얻은 근방 V 와 열린집합 W, g(S) 밖에서 y 로 가는 점열과 그 국소 역의 상인 점열로 보인다. 증명의 'the restriction f|_V is a one-to-one and onto function from V to W'(줄 6395, p.127)의 f|_V 는 g|_V 이어야 맞다. 이 항목의 (3)의 (i)은 같은 포함을 점열 없이, 내부의 상이 열린집합이라는 열린 사상 정리로 보인다. 확인 질문 '단사가 아닌 사상에도 (4)를 쓸 수 있는가?'의 사상 (x² − y², 2xy) 는 Example 8.5.4 (p.54)의 사상이고, 출처는 그 도함수가 가역이지만 사상이 2 대 1 이라고 적는다."
+    note: "Lebl 의 Proposition 10.5.9 는 열린집합 U 와 콤팩트 조르당 가측 집합 S ⊂ U, 단사이고 연속미분가능하며 S 위에서 야코비 행렬식이 0 이 아닌 g : U → ℝⁿ 에 대하여 g(S) 가 유계이고 조르당 가측이라는 진술이다. 증명은 ∂g(S) ⊂ g(∂S) 를 보이고 Proposition 10.3.10 으로 g(∂S) 가 measure zero 임을 쓴다. 포함은 y ∈ ∂g(S) 의 원상 x ∈ S 에서 역함수 정리로 얻은 근방 V 와 열린집합 W, g(S) 밖에서 y 로 가는 점열과 그 국소 역의 상인 점열로 보인다. 증명의 'the restriction f|_V is a one-to-one and onto function from V to W'(줄 6395, p.127)의 f|_V 는 g|_V 이어야 맞다. 이 항목의 (3)의 (i)은 같은 포함을 점열 없이, 내부의 상이 열린집합이라는 열린 사상 따름정리로 보인다. 확인 질문 '단사가 아닌 사상에도 (4)를 쓸 수 있는가?'의 사상 (x² − y², 2xy) 는 Example 8.5.4 (p.54)의 사상이고, 출처는 그 도함수가 가역이지만 사상이 2 대 1 이라고 적는다."
 status: reviewed
 review_note: "2026-12-03 자기 검토와 지휘자 확인(경계의 상 (3)(i) 증명을 단사 없이 따라가 봄, Lebl 줄 6395 오식과 줄 5754 의 최대 반지름 원문 대조). 독립 검토 없음."
 added: 2026-12-03
@@ -57,7 +57,7 @@ $n$ is a natural number. $\mathbb{R}^n$ carries the euclidean metric and its met
 
 조르당 가측인 것은 유계이고 경계가 부피 $0$인 것입니다. 그래서 $g(S)$가 조르당 가측임을 보이려면 $g(S)$의 경계가 부피 $0$임을 보이면 됩니다. [[image-of-content-zero-under-c1-map|연속미분가능한 사상과 부피가 0 인 집합]]에 의해 $g(\partial S)$는 부피가 $0$이므로, 남는 일은 $g(S)$의 경계가 $g(\partial S)$ 안에 있다는 것, 곧 경계가 아닌 곳에서 새 경계가 생기지 않는다는 것입니다.
 
-전미분이 가역인 곳에서는 사상이 둘레를 열린 채로 보냅니다(열린 사상 정리). $S$의 안쪽 점 $x$는 $S$ 안의 열린집합에 싸여 있고, 그 열린집합의 상은 $g(S)$ 안의 열린집합이므로 $g(x)$는 $g(S)$의 안쪽 점입니다. 그래서 $g(S)$의 경계 점은 경계 점의 상일 수밖에 없습니다. 이 논법은 단사를 쓰지 않습니다. 겹쳐 보내도 안쪽 점은 안쪽 점으로 갑니다. 다만 단사가 아니면 $S$의 경계 점이 다른 점과 같은 곳으로 가서 $g(S)$의 안쪽에 묻힐 수도 있으므로, 거꾸로의 포함은 (3)의 (ii)에서 단사를 더 가정해 증명합니다.
+전미분이 가역인 곳에서는 사상이 둘레를 열린 채로 보냅니다(열린 사상 따름정리). $S$의 안쪽 점 $x$는 $S$ 안의 열린집합에 싸여 있고, 그 열린집합의 상은 $g(S)$ 안의 열린집합이므로 $g(x)$는 $g(S)$의 안쪽 점입니다. 그래서 $g(S)$의 경계 점은 경계 점의 상일 수밖에 없습니다. 이 논법은 단사를 쓰지 않습니다. 겹쳐 보내도 안쪽 점은 안쪽 점으로 갑니다. 다만 단사가 아니면 $S$의 경계 점이 다른 점과 같은 곳으로 가서 $g(S)$의 안쪽에 묻힐 수도 있으므로, 거꾸로의 포함은 (3)의 (ii)에서 단사를 더 가정해 증명합니다.
 
 전미분이 가역이 아닌 점이 있으면 사상이 $S$를 접을 수 있고, 접힌 자리는 $S$의 안쪽 점인데도 $g(S)$의 경계가 됩니다. 아래 반례 '접는 사상과 경계'가 그 경우입니다.
 
@@ -66,7 +66,7 @@ $n$ is a natural number. $\mathbb{R}^n$ carries the euclidean metric and its met
 ## 증명
 
 :::idea
-(4)는 조르당 가측의 경계 판정으로 (3)의 (i)과 [[image-of-content-zero-under-c1-map|연속미분가능한 사상과 부피가 0 인 집합]]의 (1)에서 나옵니다. (3)의 (i)은 열린 사상 정리를 $\operatorname{Int} S$에 쓰는 것이고, 전미분이 $U$ 전체에서 가역이 아닐 때는 (2)의 $U'$로 줄여서 씁니다. (5)는 $\theta$가 위상동형사상이라는 데서 나옵니다.
+(4)는 조르당 가측의 경계 판정으로 (3)의 (i)과 [[image-of-content-zero-under-c1-map|연속미분가능한 사상과 부피가 0 인 집합]]의 (1)에서 나옵니다. (3)의 (i)은 열린 사상 따름정리를 $\operatorname{Int} S$에 쓰는 것이고, 전미분이 $U$ 전체에서 가역이 아닐 때는 (2)의 $U'$로 줄여서 씁니다. (5)는 $\theta$가 위상동형사상이라는 데서 나옵니다.
 :::
 
 :::hint
@@ -82,7 +82,7 @@ $g(S)$는 닫혀 있으므로 그 경계 점 $y$는 $g(S)$에 들고, $y = g(x)$
 
 **3의 증명.** $U'$를 (2)의 것이라 하면, 가정에 의해 $S \subseteq U'$이다.
 
-(i) 하이네–보렐 (3)에 의해 $S$는 닫힌집합이므로 경계 (6)에 의해 $\partial S \subseteq S$이다. $y \in \partial g(S)$라 하자. (1)에 의해 $g(S)$는 닫힌집합이므로 경계 (6)에 의해 $y \in g(S)$이고, $y = g(x)$인 $x \in S$가 있다. $x \notin \partial S$라고 가정하자. [[interior-and-closure]]의 (1)과 경계 (5)에 의해 $x \in S \subseteq \overline{S} = \operatorname{Int} S \cup \partial S$이므로 $x \in \operatorname{Int} S$이다. $\operatorname{Int} S$는 열린집합이고 $\operatorname{Int} S \subseteq S \subseteq U'$이다. (2)에 의해 $g|_{U'}$는 [[open-mapping-corollary|열린 사상 정리]]의 가정을 만족하므로, 그 (1)에 의해 $g(\operatorname{Int} S)$는 열린집합이다. $y = g(x) \in g(\operatorname{Int} S) \subseteq g(S)$이므로 [[interior-and-closure]]의 (2)에 의해 $y \in \operatorname{Int} g(S)$이다. 그런데 경계 (5)에 의해 $\operatorname{Int} g(S) \cap \partial g(S) = \emptyset$이므로 이것은 $y \in \partial g(S)$와 어긋난다. 그래서 $x \in \partial S$이고 $y \in g(\partial S)$이다. 이 논증은 $g$의 단사를 쓰지 않는다.
+(i) 하이네–보렐 (3)에 의해 $S$는 닫힌집합이므로 경계 (6)에 의해 $\partial S \subseteq S$이다. $y \in \partial g(S)$라 하자. (1)에 의해 $g(S)$는 닫힌집합이므로 경계 (6)에 의해 $y \in g(S)$이고, $y = g(x)$인 $x \in S$가 있다. $x \notin \partial S$라고 가정하자. [[interior-and-closure]]의 (1)과 경계 (5)에 의해 $x \in S \subseteq \overline{S} = \operatorname{Int} S \cup \partial S$이므로 $x \in \operatorname{Int} S$이다. $\operatorname{Int} S$는 열린집합이고 $\operatorname{Int} S \subseteq S \subseteq U'$이다. (2)에 의해 $g|_{U'}$는 [[open-mapping-corollary|전미분이 모든 점에서 가역인 사상은 열린 사상]]의 가정을 만족하므로, 그 (1)에 의해 $g(\operatorname{Int} S)$는 열린집합이다. $y = g(x) \in g(\operatorname{Int} S) \subseteq g(S)$이므로 [[interior-and-closure]]의 (2)에 의해 $y \in \operatorname{Int} g(S)$이다. 그런데 경계 (5)에 의해 $\operatorname{Int} g(S) \cap \partial g(S) = \emptyset$이므로 이것은 $y \in \partial g(S)$와 어긋난다. 그래서 $x \in \partial S$이고 $y \in g(\partial S)$이다. 이 논증은 $g$의 단사를 쓰지 않는다.
 
 (ii) (i)에 의해 $g(\partial S) \subseteq \partial g(S)$만 보이면 된다. $x \in \partial S$라 하고 $y = g(x)$라 하자. (i)에 의해 $x \in S$이므로 $y \in g(S)$이고, [[interior-and-closure]]의 (1)과 경계 (5)에 의해 $g(S) \subseteq \operatorname{Int} g(S) \cup \partial g(S)$이다. $y \notin \partial g(S)$라고 가정하면 $y \in \operatorname{Int} g(S)$이고, [[neighborhood]]의 (4)의 (b)에 의해 $B(y, \varepsilon) \subseteq g(S)$인 실수 $\varepsilon > 0$이 있다. $g$가 $x$에서 연속이고 $U$가 열린집합이므로, [[continuity-in-metric-spaces]]의 (1)의 (c)에 의해 $B(x, \delta) \subseteq U$이고 $g(B(x, \delta)) \subseteq B(y, \varepsilon)$인 실수 $\delta > 0$이 있다(앞의 (2)의 증명에서와 같이 두 $\delta$ 중 작은 쪽을 잡는다). $z \in B(x, \delta)$이면 $g(z) \in g(S)$이므로 $g(z) = g(w)$인 $w \in S$가 있고, $g$가 단사이므로 $z = w \in S$이다. 그래서 $B(x, \delta) \subseteq S$이고, [[neighborhood]]의 (4)의 (a)와 [[interior-and-closure]]의 (2)에 의해 $x \in \operatorname{Int} S$이다. 이것은 경계 (5)의 $\operatorname{Int} S \cap \partial S = \emptyset$과 $x \in \partial S$에 어긋난다. 그래서 $y \in \partial g(S)$이다.
 
