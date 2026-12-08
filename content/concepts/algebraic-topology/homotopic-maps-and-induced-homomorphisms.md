@@ -11,11 +11,11 @@ requires: [set, function, function-composition, injective-surjective-bijective, 
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "1.10 Change of base point and unbased homotopies 의 Lemma 1.12 와 그림 증명 (cc.tex:486–527, p. 4), Corollary 1.13 과 증명 (cc.tex:529–542, p. 4), Corollary 1.14 와 증명 (cc.tex:544–573, pp. 4–5)"
+    loc: "1.10 Change of base point and unbased homotopies 의 Lemma 1.12 와 그림 증명 (cc.tex:486–527, p. 4), Corollary 1.13 과 증명 (cc.tex:529–542, p. 4), Corollary 1.14 와 증명 (cc.tex:544–573, pp. 4–5), 그 앞 문단 (cc.tex:479–481, p. 4), f_* 문단 (cc.tex:381–385, p. 3), Example 1.9 (cc.tex:445–451, p. 3), Corollary 1.14 뒤 문단 (cc.tex:575–576, p. 5)"
     checked: original
-    note: "(1)은 출처 Lemma 1.12 의 가환 사각형 h(x₀)·f₁(u) ≃ f₀(u)·h(x₁) 을 x 에서 x′ 로 가는 연속 경로 γ 에 대해 쓴 것이다. 출처의 h(x) 는 t 를 h(x, t) 로 보내는 경로의 경로류이고, 이 항목은 그 경로를 α_x 로 쓴다. 출처는 호모토피 (s, t) ↦ h(u(s), t) 의 왼쪽과 위쪽 변을 아래쪽과 오른쪽 변으로 미는 그림으로만 증명하고(cc.tex:503–526), 이 항목은 그 미는 것을 정사각형의 사상 P 로 식을 들어 적는다. (2)는 출처 Corollary 1.13 이고, 출처는 (f₀)_* 를 [h(x₀)] 의 켤레와 (f₁)_* 의 합성으로 적는다. 이 항목의 기호로 그것은 f_* = β_{α⁻} ∘ g_* 이고 (2)와 같은 말이다. (4)는 출처 Corollary 1.14 의 (2)이고, 출처 증명(570–572)은 f_* 뒤에 동형사상을 합성한 것이 c_* 이어서 자명하다는 것으로, 이 항목의 증명과 같은 길이다. 출처 Corollary 1.14 의 (1)은 호모토피 동치가 동형사상을 유도한다는 것이다."
+    note: "(1)은 출처 Lemma 1.12 의 가환 사각형 h(x₀)·f₁(u) ≃ f₀(u)·h(x₁) 을 x 에서 x′ 로 가는 연속 경로 γ 에 대해 쓴 것이다. 출처의 h(x) 는 t 를 h(x, t) 로 보내는 경로의 경로류이고, 이 항목은 그 경로를 α_x 로 쓴다. 출처는 호모토피 (s, t) ↦ h(u(s), t) 의 왼쪽과 위쪽 변을 아래쪽과 오른쪽 변으로 미는 그림으로만 증명하고(cc.tex:503–526), 이 항목은 그 미는 것을 정사각형의 사상 P 로 식을 들어 적는다. (2)는 출처 Corollary 1.13 이고, 출처는 (f₀)_* 를 [h(x₀)] 의 켤레와 (f₁)_* 의 합성으로 적는다. 이 항목의 기호로 그것은 f_* = β_{α⁻} ∘ g_* 이고 (2)와 같은 말이다. (4)는 출처 Corollary 1.14 의 (2)이고, 출처 증명(570–572)은 f_* 뒤에 동형사상을 합성한 것이 c_* 이어서 자명하다는 것으로, 이 항목의 증명과 같은 길이다. 출처 Corollary 1.14 의 (1)은 호모토피 동치가 동형사상을 유도한다는 것이다. (3)은 출처가 1.10 의 Lemma 1.11 뒤 문단(cc.tex:479–481)에서 밑점에 대해 상대적으로 호모토픽인 두 사상은 같은 준동형을 유도한다고 이미 말했다고 적는 것, 그리고 f_* 가 밑점을 지키는 호모토피류에만 따른다는 문장(cc.tex:381–385, p. 3)과 같다. (6)은 출처 Example 1.9(cc.tex:445–451, p. 3)의 물음에 Corollary 1.14 뒤 문단(cc.tex:575–576, p. 5)이 축약 가능한 공간의 기본군은 자명하다고 답하는 것과 같은 결론이다."
   - ref: fuglede-basic-topology
-    loc: "exercises.tex 의 Set #4, 연습문제 4.11 (b) (153–155)"
+    loc: "exercises.tex 의 Set #4, 연습문제 4.11 의 첫머리와 (b) (153, 156)"
     checked: original
     note: "출처 연습문제 4.11 (b)는 A 의 점을 움직이지 않는 호모토피 F 로 r_* 가 동형사상임을 보이라고 한다. 이 항목의 (3)은 밑점을 움직이지 않는 호모토피에 대해 f_* = g_* 라고 진술하고, 그 연습문제에 쓸 수 있는 꼴이다."
 status: reviewed

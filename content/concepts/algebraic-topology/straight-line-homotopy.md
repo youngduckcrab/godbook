@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Example euclidean-path-homotopy(homotopy.tex:51–62)는 연속 f, g : X → ℝⁿ 에 대하여 F(x, t) = (1 − t)f(x) + tg(x) 가 f 에서 g 로의 호모토피라고 적고, 증명은 적지 않는다. (1)은 공역을 ℂ 의 부분집합 S 로, (2)는 ℝ 의 부분집합 S 로 바꾸고 식의 값이 S 에 머문다는 조건을 둔 것이며, 연속을 복소수 연산과 실수 연산의 연속으로 증명한다. 그 뒤의 예(63–72)는 (0, 1) 에서 (0, −1) 로 가는 두 반원 경로에 이 식을 쓰면 F(1/2, 1/2) = (0, 0) 이어서 ℝ² − {(0, 0)} 안의 호모토피가 되지 않는다고 적는다. 반례 '한 점을 뺀 평면에서 직선이 원점을 지나는 경우'는 같은 발상이다."
   - ref: beck-first-course-complex-analysis
-    loc: "Cauchy's Theorem 절의 Example exam_homotopy, source/sec_cauchythm.ptx:43–68; 4장 연습문제 C-contractible, source/exercises-chap4.ptx:612–626"
+    loc: "Cauchy's Theorem 절의 Example exam_homotopy, source/sec_cauchythm.ptx:43–68; 4장 연습문제 ex_checkhomotopyexample, source/exercises-chap4.ptx:558–566; 4장 연습문제 C-contractible, source/exercises-chap4.ptx:612–626"
     checked: original
-    note: "출처 Example exam_homotopy 는 단위원과 꼭짓점이 ±3 ± 3i 인 정사각형 경로 사이에 h(t, s) = (1 − s)e^{2πit} + 3s × (정사각형의 식) 을 두고, h(t, s) ≠ 0 이라는 것을 확인해 ℂ − {0} 안의 호모토피라고 한다. 값이 S = ℂ − {0} 에 머문다는 것을 확인하는 이 단계가 (1)의 조건이다. 연습문제 C-contractible 은 닫힌 경로가 ℂ 안에서 상수로 줄어든다는 것과 두 닫힌 경로가 ℂ 안에서 호모토픽이라는 것을 묻고, 예 'ℂ 로 가는 연속함수'와 같은 발상이다. 출처의 호모토피는 닫힌 경로 사이의 것(모든 s 에서 h(0, s) = h(1, s))이다."
+    note: "출처 Example exam_homotopy 는 단위원과 꼭짓점이 ±3 ± 3i 인 정사각형 경로 사이에 h(t, s) = (1 − s)e^{2πit} + 3s × (정사각형의 식) 을 두고, 모든 t, s 에서 h(t, s) ≠ 0 이라고 적어 ℂ − {0} 안의 호모토피라고 한다(이것이 호모토피라는 확인은 연습문제 ex_checkhomotopyexample, exercises-chap4.ptx:558–566 로 둔다). 값이 S = ℂ − {0} 에 머문다는 이 조건이 (1)의 조건이다. 연습문제 C-contractible 은 닫힌 경로가 ℂ 안에서 상수로 줄어든다는 것과 두 닫힌 경로가 ℂ 안에서 호모토픽이라는 것을 묻고, 예 'ℂ 로 가는 연속함수'와 같은 발상이다. 출처의 호모토피는 닫힌 경로 사이의 것(모든 s 에서 h(0, s) = h(1, s))이다."
   - ref: fuglede-basic-topology
     loc: "Exercises 의 Set #4, 4.3 (content/exercises.tex:145)"
     checked: original

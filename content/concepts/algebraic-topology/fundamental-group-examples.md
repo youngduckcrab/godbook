@@ -11,9 +11,9 @@ requires: [set, subset, function, real-number-arithmetic, order-properties-of-re
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "exercises.tex 의 Set #4, 연습문제 4.4 (146)"
+    loc: "exercises.tex 의 Set #4, 연습문제 4.4 (146); Introduction to homotopy theory 절의 The fundamental group 소절, simply-connected 의 정의 뒤 문단 (content/homotopy.tex:234), Covering spaces and fundamental groups of spheres 소절의 n = 1 증명 뒤 문단 (386)"
     checked: original
-    note: "출처 연습문제 4.4 는 x ∈ ℚ 에서 π₁(ℚ, x) 를 구하고 ℚ 가 단일연결인지 묻는다. (1)과 그 '특히' 문장이 그 답이다."
+    note: "출처 연습문제 4.4 는 x ∈ ℚ 에서 π₁(ℚ, x) 를 구하고 ℚ 가 단일연결인지 묻는다. (1)과 그 '특히' 문장이 그 답이다. 출처는 경로연결이 아닌 공간에서는 경로 성분마다 한 점을 골라 그 기본군들을 동형을 빼고 모은 것이 위상적 불변량이라고 적고(homotopy.tex:234), n ≥ 2 에서 ℝⁿ 과 Sⁿ 을 기본군으로는 구별할 수 없다고 적는다(386). 반례 '모든 점에서 기본군의 원소가 하나뿐이어도 위상동형이 아닌 두 공간'은 그 뒤의 말과 같은 발상(기본군이 모두 자명해도 위상동형이 아니다)이다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "1.10 Change of base point and unbased homotopies 의 첫 문단 (cc.tex:461–464, p. 4)"
     checked: original

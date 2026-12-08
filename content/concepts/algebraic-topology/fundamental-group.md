@@ -10,9 +10,9 @@ summary: 위상공간 X 의 점 x₀ 에서 출발해 x₀ 로 돌아오는 연�
 requires: [set, subset, power-set, function, binary-operation, group, interval, topological-space, continuous-map, continuous-path, path-homotopy, homotopy-is-an-equivalence-relation, groupoid-laws-for-paths, maps-into-a-product, circle-from-interval]
 sources:
   - ref: fuglede-basic-topology
-    loc: "Introduction to homotopy theory 절의 The fundamental group 소절, loop 의 정의 (content/homotopy.tex:150), Definition (152–154), 군의 Definition (157–165), Proposition 과 증명 (181–186), Example fundemental-group-euclidean (188–195)"
+    loc: "Introduction to homotopy theory 절의 The fundamental group 소절, loop 의 정의 (content/homotopy.tex:151), Definition (152–154), 군의 Definition (157–165), Proposition 과 증명 (181–186), Example fundemental-group-euclidean (188–195)"
     checked: original
-    note: "정의는 출처 Definition(homotopy.tex:152–154)의 '$\\pi_1(X,x)$ is the set of all path homotopy classes of loops based at $x$' 와 같다. 출처는 x 에서 x 로 가는 연속 경로를 loop based at x 라 부르고(150), 이 항목은 '$x_0$ 에서의 닫힌 연속 경로' 라 부른다. 출처는 류의 곱을 ⋆ 로 쓰고, 이 항목은 [γ][δ] 로 쓴다. (2)는 출처 Proposition(181–186)과 같고, 출처 증명은 Theorem concatenation-homotopy 에서 '곧바로 따른다' 고만 한다. 이 항목은 그 정리에 해당하는 경로류의 곱과 군양 법칙의 (2)–(5)를 하나씩 인용한다. 출처의 군의 정의(157–165)는 역원을 주는 전단사를 자료로 포함한다. 출처의 Example fundemental-group-euclidean(188–195)은 ℝⁿ 에서 π₁ 이 원소 하나인 군이라고 하고, 이 항목의 예시 '실수 위의 기본군' 은 그 n = 1 경우이다."
+    note: "정의는 출처 Definition(homotopy.tex:152–154)의 '$\\pi_1(X,x)$ is the set of all path homotopy classes of loops based at $x$' 와 같다. 출처는 x 에서 x 로 가는 연속 경로를 loop based at x 라 부르고(151), 이 항목은 '$x_0$ 에서의 닫힌 연속 경로' 라 부른다. 출처는 류의 곱을 ⋆ 로 쓰고, 이 항목은 [γ][δ] 로 쓴다. (2)는 출처 Proposition(181–186)과 같고, 출처 증명은 Theorem concatenation-homotopy 에서 '곧바로 따른다' 고만 한다. 이 항목은 그 정리에 해당하는 경로류의 곱과 군양 법칙의 (2)–(5)를 하나씩 인용한다. 출처의 군의 정의(157–165)는 역원을 주는 전단사를 자료로 포함한다. 출처의 Example fundemental-group-euclidean(188–195)은 ℝⁿ 에서 π₁ 이 원소 하나인 군이라고 하고, 이 항목의 예시 '실수 위의 기본군' 은 그 n = 1 경우이다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "Definition 1.4 와 그 뒤 문단 (cc.tex:360–379, p. 3), Example 1.9 (cc.tex:445–451, p. 3)"
     checked: original

@@ -11,9 +11,9 @@ requires: [set, subset, function, function-composition, real-number-arithmetic, 
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "Introduction to homotopy theory 절의 Homotopy 소절, Example euclidean-path-homotopy (content/homotopy.tex:51–62)와 그 뒤의 반원의 예 (63–72)"
+    loc: "Introduction to homotopy theory 절의 Homotopy 소절, Example euclidean-path-homotopy (content/homotopy.tex:51–62)와 그 뒤의 반원의 예 (63–72); exercises.tex 의 Set #4, 연습문제 4.4 (146)"
     checked: original
-    note: "(1)은 출처 Example euclidean-path-homotopy 의 둘째 문단(homotopy.tex:59–61: ℝⁿ 에서 x 에서 y 로 가는 두 경로는 경로 호모토픽이고 경로 호모토피의 동치류는 하나뿐이다)을 ℂ 와 ℝ 의 부분집합으로 옮긴 것이다. 같은 예의 첫 문단(53–57)은 ℝⁿ 으로 가는 두 연속함수가 직선 호모토피로 호모토픽이라고 적는다. 예 '복소평면에서 i 를 지나는 연속 경로와 −i 를 지나는 연속 경로' 는 출처의 반원의 예(63–72)와 같은 발상이다. 출처는 (0, 1) 에서 (0, −1) 로 가는 두 반원 γ(t) = (cos πt, sin πt), γ'(t) = (cos πt, −sin πt) 를 들어, 둘이 ℝ² 에서는 경로 호모토픽이고, ℝ² 에서 원점을 뺀 공간에서는 경로 호모토픽이 아니라고 적으며(이것은 뒤의 연습문제의 결과라고 한다), 직선 호모토피가 F(1/2, 1/2) = (0, 0) 이어서 그 공간에서 쓸 수 없다고 적는다. 출처는 두 경로를 (0, 1) 에서 (0, −1) 로 가는 경로라 적지만, 적힌 식의 값은 t = 0 에서 (1, 0), t = 1 에서 (−1, 0) 이다. 이 항목의 예는 삼각함수 대신 두 꺾은선을 쓴다."
+    note: "(1)은 출처 Example euclidean-path-homotopy 의 둘째 문단(homotopy.tex:59–61: ℝⁿ 에서 x 에서 y 로 가는 두 경로는 경로 호모토픽이고 경로 호모토피의 동치류는 하나뿐이다)을 ℂ 와 ℝ 의 부분집합으로 옮긴 것이다. 같은 예의 첫 문단(53–57)은 ℝⁿ 으로 가는 두 연속함수가 직선 호모토피로 호모토픽이라고 적는다. 예 '복소평면에서 i 를 지나는 연속 경로와 −i 를 지나는 연속 경로' 는 출처의 반원의 예(63–72)와 같은 발상이다. 출처는 (0, 1) 에서 (0, −1) 로 가는 두 반원 γ(t) = (cos πt, sin πt), γ'(t) = (cos πt, −sin πt) 를 들어, 둘이 ℝ² 에서는 경로 호모토픽이고, ℝ² 에서 원점을 뺀 공간에서는 경로 호모토픽이 아니라고 적으며(이것은 뒤의 연습문제의 결과라고 한다), 직선 호모토피가 F(1/2, 1/2) = (0, 0) 이어서 그 공간에서 쓸 수 없다고 적는다. 출처는 두 경로를 (0, 1) 에서 (0, −1) 로 가는 경로라 적지만, 적힌 식의 값은 t = 0 에서 (1, 0), t = 1 에서 (−1, 0) 이다. 이 항목의 예는 삼각함수 대신 두 꺾은선을 쓴다. 예시 '유리수의 경로류'는 출처 연습문제 4.4(exercises.tex:146: x ∈ ℚ 에서 π₁(ℚ, x) 를 구하고 ℚ 가 단일연결인지 묻는다)와 같은 대상이다."
   - ref: beck-first-course-complex-analysis
     loc: "4장 연습문제 C-contractible, source/exercises-chap4.ptx:612–627; Cauchy's Theorem 절의 G-homotopic 의 정의, source/sec_cauchythm.ptx:10–32"
     checked: original

@@ -10,9 +10,9 @@ summary: 연속함수 f 에 반대 방향의 연속함수 g 가 있어 g ∘ f �
 requires: [set, subset, function, function-composition, inverse-function, injective-surjective-bijective, real-number-arithmetic, interval, standard-topology-on-reals, topological-space, topology-examples, continuous-map, composition-of-continuous-maps, subspace-topology, subspace-and-continuity, homeomorphism, path-connected-space, continuous-path, complex-number, complex-field, modulus-of-complex-number, complex-plane-as-metric-space, unit-circle-parametrization, homotopy-of-maps, homotopy-is-an-equivalence-relation, straight-line-homotopy, fundamental-group-of-convex-sets, retraction, deformation-retraction]
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "1절 Homotopy theory of paths and loops, Proposition 1.6 뒤의 문단 (cc.tex:393–398, p. 3), Corollary 1.14 와 증명 (cc.tex:544–573, pp. 4–5)"
+    loc: "1절 Homotopy theory of paths and loops, Proposition 1.6 뒤의 문단 (cc.tex:394–398, p. 3), Corollary 1.14 와 증명 (cc.tex:544–573, pp. 4–5), Example 1.9 (cc.tex:445–451, p. 3); 3절의 Theorem 3.7 의 증명 (cc.tex:1163–1168, p. 9); 7절의 Example 7.12 (cc.tex:2840–2842, p. 21)"
     checked: original
-    note: "출처는 homotopy equivalence 라는 말을 Proposition 1.6 뒤의 문단에서 밑점을 가진 공간 사이의 것으로, Corollary 1.14 (1)에서 밑점을 지키지 않는(possibly unbased) 것으로 쓴다. Corollary 1.14 의 증명 첫 문장(cc.tex:555)이 'g 를 f 의 homotopy inverse 로 두어 gf ≃ 1_X, fg ≃ 1_Y 이게 한다'고 적는데, 이 항목의 정의는 이 문장의 두 조건을 정의로 둔 것이다. 출처의 ≃ 는 호모토픽이라는 뜻이고, 이 사이트에서 ≃ 는 위상동형이라는 뜻이므로 이 항목은 기호 없이 말로 쓴다."
+    note: "출처는 homotopy equivalence 라는 말을 Proposition 1.6 뒤의 문단에서 밑점을 가진 공간 사이의 것으로, Corollary 1.14 (1)에서 밑점을 지키지 않는(possibly unbased) 것으로 쓴다. Corollary 1.14 의 증명 첫 문장(cc.tex:555)이 'g 를 f 의 homotopy inverse 로 두어 gf ≃ 1_X, fg ≃ 1_Y 이게 한다'고 적는데, 이 항목의 정의는 이 문장의 두 조건을 정의로 둔 것이다. 출처의 ≃ 는 호모토픽이라는 뜻이고, 이 사이트에서 ≃ 는 위상동형이라는 뜻이므로 이 항목은 기호 없이 말로 쓴다. 출처 Example 7.12(cc.tex:2840–2842)는 X_m 이 중심 원으로 변형 수축되므로 그 원의 포함함수가 homotopy equivalence 라고 적고, (4)와 같은 발상이다. 예시 '원점을 뺀 평면과 원'의 수축사상 z/|z| 는 출처 Theorem 3.7 의 증명(cc.tex:1163–1168)이 합성에 쓰는 함수 ℂ − {0} → S¹ 과 같다. 반례 '한 점에서 실수 전체로'의 ℝ 과 {0} 은 출처 Example 1.9 가 ℝⁿ 이 {0} 을 deformation retract 로 가진다고 하는 것의 n = 1 인 경우와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

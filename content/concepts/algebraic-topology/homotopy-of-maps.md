@@ -12,7 +12,7 @@ sources:
   - ref: fuglede-basic-topology
     loc: "Introduction to homotopy theory 절의 Homotopy 소절, Definition (content/homotopy.tex:6–12), 그 뒤 Lemma 의 증명 (35–50), Example euclidean-path-homotopy (51–62)"
     checked: original
-    note: "호모토피의 정의는 출처 Definition(homotopy.tex:6–12: 연속 f, g : X → Y 에 대하여 모든 x 에서 F(x, 0) = f(x), F(x, 1) = g(x) 인 연속함수 F : X × [0, 1] → Y)와 같다. 출처는 이것을 f ∼ g 로 쓰고, g 가 상수 사상일 때 f 를 null-homotopic 이라 한다(11줄). 이 항목은 호모토픽에 기호를 두지 않는다. (2)의 상수 호모토피 F(x, t) = f(x) 는 출처가 Lemma(호모토피는 동치관계이다)의 반사성 증명에 쓰는 함수와 같다(41줄). 예 '실수 위의 두 함수를 잇는 호모토피'는 출처 Example euclidean-path-homotopy(51–62: ℝⁿ 으로 가는 두 연속함수 사이의 (1 − t)f(x) + tg(x))를 ℝ 의 항등함수와 상수함수 0 에 쓴 것과 같다."
+    note: "호모토피의 정의는 출처 Definition(homotopy.tex:6–12: 연속 f, g : X → Y 에 대하여 모든 x 에서 F(x, 0) = f(x), F(x, 1) = g(x) 인 연속함수 F : X × [0, 1] → Y)와 같다. 출처는 이것을 f ∼ g 로 쓰고, g 가 상수 사상일 때 f 를 null-homotopic 이라 한다(11줄). 이 항목은 호모토픽에 기호를 두지 않는다. (2)의 상수 호모토피 F(x, t) = f(x) 는 출처가 Lemma(호모토피는 동치관계이다)의 반사성 증명에 쓰는 함수와 같다(41줄). 예 '실수 위의 두 함수를 잇는 호모토피'는 출처 Example euclidean-path-homotopy(51–62: ℝⁿ 으로 가는 두 연속함수 사이의 (1 − t)f(x) + tg(x))를 ℝ 의 항등함수와 상수함수 0 에 쓴 것과 같다. (3)의 꼴은 출처가 유도 준동형의 Theorem(245–252)을 증명하며 경로 호모토피 F 에 대해 f ∘ F 가 f ∘ γ 에서 f ∘ γ' 로의 호모토피라고 적는 것(254줄)과 같다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "Lemma 1.12, p. 4"
     checked: original

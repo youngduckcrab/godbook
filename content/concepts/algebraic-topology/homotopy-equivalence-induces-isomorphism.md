@@ -11,9 +11,9 @@ requires: [set, function, function-composition, inverse-function, injective-surj
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "1절 Homotopy theory of paths and loops, Corollary 1.14 (1)과 증명 (cc.tex:544–557, pp. 4–5), Proposition 1.6 뒤의 문단 (cc.tex:393–398, p. 3)"
+    loc: "1절 Homotopy theory of paths and loops, Corollary 1.14 (1)과 증명 (cc.tex:544–568, pp. 4–5), Proposition 1.6 뒤의 문단 (cc.tex:394–398, p. 3), Corollary 1.7 과 증명 (cc.tex:402–421, p. 3)"
     checked: original
-    note: "출처 Corollary 1.14 (1)은 밑점을 지키지 않을 수도 있는(possibly unbased) 호모토피 동치 f : X → Y 가 동형사상 f_* : π₁(X, x₀) → π₁(Y, f(x₀)) 를 유도한다고 하고, 증명은 Lemma 1.12 의 가환 그림에서 g_* 가 단사이고 전사라는 것을 읽은 뒤 f_* 도 전단사라고 한다. 이 항목의 증명도 g ∘ f 와 f ∘ g 의 유도 준동형이 동형사상이라는 데서 g_* 가 전사이고 단사임을 얻는 같은 길이다. 출처의 그림에 있는 세 밑점 x₀, f(x₀), g(f(x₀)) 와 두 번의 밑점 바꾸기를, 이 항목은 '호모토픽한 사상이 유도하는 준동형'의 (5)로 줄여 쓴다. Proposition 1.6 뒤의 문단은 밑점을 가진 공간 사이의 호모토피 동치가 동형사상을 유도한다고 적는데, 이 항목은 밑점을 지키지 않는 경우를 다루므로 그것을 포함한다. (2)는 출처 증명의 'g_* is bijective' 이고, (3)은 (1)에서 바로 나온다."
+    note: "출처 Corollary 1.14 (1)은 밑점을 지키지 않을 수도 있는(possibly unbased) 호모토피 동치 f : X → Y 가 동형사상 f_* : π₁(X, x₀) → π₁(Y, f(x₀)) 를 유도한다고 하고, 증명은 Lemma 1.12 의 가환 그림에서 g_* 가 단사이고 전사라는 것을 읽은 뒤 f_* 도 전단사라고 한다. 이 항목의 증명도 g ∘ f 와 f ∘ g 의 유도 준동형이 동형사상이라는 데서 g_* 가 전사이고 단사임을 얻는 같은 길이다. 출처의 그림에 있는 세 밑점 x₀, f(x₀), g(f(x₀)) 와 두 번의 밑점 바꾸기를, 이 항목은 '호모토픽한 사상이 유도하는 준동형'의 (5)로 줄여 쓴다. Proposition 1.6 뒤의 문단은 밑점을 가진 공간 사이의 호모토피 동치가 동형사상을 유도한다고 적는데, 이 항목은 밑점을 지키지 않는 경우를 다루므로 그것을 포함한다. (2)는 출처 증명의 'g_* is bijective' 이고, (3)은 (1)에서 바로 나온다. 예시 '변형 수축의 경우'의 x₀ ∈ A 인 경우는 출처 Corollary 1.7 (2)(A 가 X 의 deformation retract 이면 i_* 와 r_* 가 서로의 역인 동형사상이다)와 같은 결론이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

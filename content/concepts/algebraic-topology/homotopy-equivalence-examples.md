@@ -11,9 +11,9 @@ requires: [set, subset, function, function-composition, inverse-function, inject
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "exercises.tex 의 Set #4, 연습문제 4.9 (151)"
+    loc: "exercises.tex 의 Set #4, 연습문제 4.9 (151); Introduction to homotopy theory 절의 Homotopy 소절, 반원의 예 (content/homotopy.tex:63–72)"
     checked: original
-    note: "출처 연습문제 4.9 는 n ≥ 2 에서 ℝⁿ ∖ {0} 이 S^{n−1} × (0, ∞) 와 위상동형임을 보이고 ℝⁿ ∖ {0} 이 단일연결인지 묻는다. (2)는 그 앞 절반을 n = 2 에 해당하는 ℂ − {0} 과 𝕋 × (0, ∞) 로 진술한 것이고, 위상동형사상은 z 를 (z/|z|, |z|) 로 보내는 함수이다."
+    note: "출처 연습문제 4.9 는 n ≥ 2 에서 ℝⁿ ∖ {0} 이 S^{n−1} × (0, ∞) 와 위상동형임을 보이고 ℝⁿ ∖ {0} 이 단일연결인지 묻는다. (2)는 그 앞 절반을 n = 2 에 해당하는 ℂ − {0} 과 𝕋 × (0, ∞) 로 진술한 것이고, 위상동형사상은 z 를 (z/|z|, |z|) 로 보내는 함수이다. 반례 '원점을 뺀 실수에서 상수함수로 가는 직선'은 출처의 반원의 예(homotopy.tex:63–72: 직선 호모토피가 F(1/2, 1/2) = (0, 0) 을 지나 원점을 뺀 평면 안의 호모토피가 되지 않는다)와 같은 발상이다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "1절 Homotopy theory of paths and loops, Example 1.9 (cc.tex:445–451, p. 3), Corollary 1.14 뒤의 문단 (cc.tex:575–576, p. 5)"
     checked: original

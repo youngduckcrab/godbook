@@ -11,9 +11,9 @@ requires: [set, function, cartesian-product, homomorphism-kernel-and-image, func
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "Introduction to homotopy theory 절의 The fundamental group 소절, 두 군의 곱 문단과 Proposition product-fundamental-group (content/homotopy.tex:276–286); exercises.tex 의 Set #4, 연습문제 4.8 (150)"
+    loc: "Introduction to homotopy theory 절의 The fundamental group 소절, 두 군의 곱 문단과 Proposition product-fundamental-group (content/homotopy.tex:276–286), Covering spaces and fundamental groups of spheres 소절의 Corollary (307–312); exercises.tex 의 Set #4, 연습문제 4.8 (150)"
     checked: original
-    note: "출처는 두 군의 곱집합에 성분마다의 곱을 준 군 G × H 를 적고(homotopy.tex:276–279), Proposition product-fundamental-group(280–283)에서 π₁(X × Y, (x, y)) 가 π₁(X, x) × π₁(Y, y) 와 동형이라고 진술한다. 출처의 증명은 연습문제로 미룬다는 한 줄(284–286)이고, 연습문제 4.8 은 이 명제를 증명하라고만 한다. 출처는 동형사상을 적지 않는다. 이 항목의 (3)은 두 사영이 유도하는 준동형을 짝지은 것을 동형사상으로 적고, (1), (2)로 증명한다. 두 군의 곱은 이 사이트에서는 군론 2 의 두 군의 직곱이다."
+    note: "출처는 두 군의 곱집합에 성분마다의 곱을 준 군 G × H 를 적고(homotopy.tex:276–279), Proposition product-fundamental-group(280–283)에서 π₁(X × Y, (x, y)) 가 π₁(X, x) × π₁(Y, y) 와 동형이라고 진술한다. 출처의 증명은 연습문제로 미룬다는 한 줄(284–286)이고, 연습문제 4.8 은 이 명제를 증명하라고만 한다. 출처는 동형사상을 적지 않는다. 이 항목의 (3)은 두 사영이 유도하는 준동형을 짝지은 것을 동형사상으로 적고, (1), (2)로 증명한다. 두 군의 곱은 이 사이트에서는 군론 2 의 두 군의 직곱이다. 출처 Corollary(homotopy.tex:307–312)는 이 명제로 π₁(T^m) 을 ℤ 의 m 겹 곱이라 하고, 확인 질문의 𝕋 × 𝕋 는 그 m = 2 인 T² 와 같은 대상이다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "Corollary 1.8 과 증명 (cc.tex:424–441, p. 3)"
     checked: original

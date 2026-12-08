@@ -12,7 +12,7 @@ sources:
   - ref: fuglede-basic-topology
     loc: "Introduction to homotopy theory 절의 The fundamental group 소절, Theorem fundamental-group-independent-of-basepoint 의 Corollary 와 그 뒤 문단 (content/homotopy.tex:223–226), simply-connected 의 Definition (227–229), 그 뒤 Example (230–232), Proposition lifting-correspondence-props 의 증명 둘째 문단 (364–368), Theorem fundamental-group-of-spheres 의 n = 1 일 때의 증명 첫 문단 (373); exercises.tex 의 Set #4, 연습문제 4.3, 4.4 (145–146)"
     checked: original
-    note: "정의는 출처 Definition(homotopy.tex:227–229)의 '경로연결이고 π₁(X) 가 원소 하나로 이루어진다' 와 같다. 출처는 바로 앞의 Corollary(223–225)에서 경로연결 공간의 π₁(X, x) 가 동형을 빼고는 x 에 따르지 않는다고 적고, 그 뒤 문단(226)에서 π₁(X, x) 를 x 를 밝히지 않고 π₁(X) 로 쓰기로 한 뒤 그 기호로 정의한다. 그래서 이 항목은 모든 점에서의 꼴로 적고 (1)에서 한 점의 꼴과 같음을 보인다. 출처 Example(230–232)은 ℝⁿ 이 단일연결이라는 것을 Example fundemental-group-euclidean 에서 얻는다. 출처 Proposition lifting-correspondence-props 의 증명 둘째 문단(364–368)은 단일연결인 E 에서 끝점이 같은 두 들어올림 γ̃, γ̃′ 에 대해 γ̃ ⋆ γ̃′⁻¹ 이 상수 경로와 경로 호모토픽이라는 것으로 [γ] = [γ′] 을 얻는데, 이것은 (2)의 ⇒ 방향의 증명과 같은 계산이다. 출처의 원의 기본군의 증명 첫 문단(373)은 ℝ 이 단일연결이라는 것을 쓴다. 출처 연습문제 4.3 은 ℝⁿ 의 star-shaped 부분집합이 단일연결임을 보이라고 하고, 연습문제 4.4 는 ℚ 의 한 점에서의 기본군을 구하고 ℚ 가 단일연결인지 묻는다."
+    note: "정의는 출처 Definition(homotopy.tex:227–229)의 '경로연결이고 π₁(X) 가 원소 하나로 이루어진다' 와 같다. 출처는 바로 앞의 Corollary(223–225)에서 경로연결 공간의 π₁(X, x) 가 동형을 빼고는 x 에 따르지 않는다고 적고, 그 뒤 문단(226)에서 π₁(X, x) 를 x 를 밝히지 않고 π₁(X) 로 쓰기로 한 뒤 그 기호로 정의한다. 그래서 이 항목은 모든 점에서의 꼴로 적고 (1)에서 한 점의 꼴과 같음을 보인다. 출처 Example(230–232)은 ℝⁿ 이 단일연결이라는 것을 Example fundemental-group-euclidean 에서 얻는다. 출처 Proposition lifting-correspondence-props 의 증명 둘째 문단(364–368)은 단일연결인 E 에서 끝점이 같은 두 들어올림 γ̃, γ̃′ 에 대해 γ̃ ⋆ γ̃′⁻¹ 이 상수 경로와 경로 호모토픽이라는 것으로 [γ] = [γ′] 을 얻는데, 이것은 (2)의 ⇒ 방향의 증명과 같은 계산이다. 출처의 원의 기본군의 증명 첫 문단(373)은 ℝ 이 단일연결이라는 것을 쓴다. 출처 연습문제 4.3 은 ℝⁿ 의 star-shaped 부분집합이 단일연결임을 보이라고 하고, 연습문제 4.4 는 ℚ 의 한 점에서의 기본군을 구하고 ℚ 가 단일연결인지 묻는다. 반례 '두 점 이산공간은 기본군이 모두 자명하지만 단일연결이 아니다'는 이 연습문제의 물음과 같은 발상(모든 점에서 기본군이 자명하지만 경로연결이 아니다)이다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "Definition 1.15 와 그 뒤 문단 (cc.tex:578–585, p. 5), Theorem 3.1 의 증명 첫 문단 (cc.tex:968–971, p. 8)"
     checked: original
@@ -24,7 +24,7 @@ sources:
   - ref: beck-first-course-complex-analysis
     loc: "Antiderivatives Again 절, simply connected 의 정의와 Example ex_simplyconn (source/sec_antiderivagain.ptx:57–83)"
     checked: original
-    note: "출처는 영역 G 가 simply connected 인 것을 G 안의 모든 닫힌 경로 γ 가 G 안에서 0 과 호모토픽(출처의 기호 γ ∼_G 0)일 때로 정의한다(57–66). 출처의 경로는 C¹ 경로이고 출처의 호모토피는 시각마다의 경로가 닫혀 있기만 하면 되며 끝점을 붙잡지 않는다. 그래서 이 항목의 정의와 다르고, 이 사이트는 두 정의를 잇는 진술을 두지 않는다. 출처 Example ex_simplyconn 은 모든 열린 원판 D[a,r] 이 출처의 뜻으로 simply connected 라고 적고, (4)의 (ii)가 B(a, r) 을 이 항목의 뜻으로 단일연결이라 한다."
+    note: "출처는 영역 G 가 simply connected 인 것을 G 안의 모든 닫힌 경로 γ 가 G 안에서 0 과 호모토픽(출처의 기호 γ ∼_G 0)일 때로 정의한다(57–66). 출처의 경로(path)는 닫힌구간 위의 연속함수이고(sec_topologyintro.ptx:239–264) 출처의 호모토피는 시각마다의 경로가 닫혀 있기만 하면 되며 끝점을 붙잡지 않는다. 그래서 이 항목의 정의와 다르고, 이 사이트는 두 정의를 잇는 진술을 두지 않는다. 출처 Example ex_simplyconn 은 모든 열린 원판 D[a,r] 이 출처의 뜻으로 simply connected 라고 적고, (4)의 (iii)이 B(a, r) 을 이 항목의 뜻으로 단일연결이라 한다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

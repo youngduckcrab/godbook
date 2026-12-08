@@ -11,9 +11,9 @@ requires: [set, subset, power-set, function, function-composition, cartesian-pro
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "Introduction to homotopy theory 절의 Homotopy 소절, Lemma 와 그 증명 (content/homotopy.tex:35–50), homotopy class 의 문단 (73); The subspace topology 절의 Remark pasting-closed (content/topological-spaces.tex:447–452)"
+    loc: "Introduction to homotopy theory 절의 Homotopy 소절, Lemma 와 그 증명 (content/homotopy.tex:35–50), Example euclidean-path-homotopy (51–62), homotopy class 의 문단 (73); The subspace topology 절의 Remark pasting-closed (content/topological-spaces.tex:447–452); exercises.tex 의 Set #4, 연습문제 4.4 (146)"
     checked: original
-    note: "(3)과 (4)는 출처 Lemma(homotopy.tex:35–37: 호모토피 ∼ 와 경로 호모토피 ∼_p 는 동치관계이다)와 같다. 출처의 증명(38–50)은 반사성에 F(x, t) = f(x), 대칭성에 G(x, t) = F(x, 1 − t), 추이성에 t ∈ [0, 1/2] 에서 F(x, 2t), t ∈ [1/2, 1] 에서 G(x, 2t − 1) 인 H 를 쓰고 H 의 연속을 Remark pasting-closed 로 얻으며, 같은 함수가 경로 호모토피에서도 경로 호모토피라고 적는다. 이 항목의 (1)과 (2)는 이 두 함수의 연속을 따로 진술한 것이고 증명의 길은 같다. 출처는 G 가 연속함수의 합성이어서 연속이라고 적는다(43줄). (5)는 출처가 [γ] 를 경로 호모토피의 동치류라 부르는 문단(73)과 같다."
+    note: "(3)과 (4)는 출처 Lemma(homotopy.tex:35–37: 호모토피 ∼ 와 경로 호모토피 ∼_p 는 동치관계이다)와 같다. 출처의 증명(38–50)은 반사성에 F(x, t) = f(x), 대칭성에 G(x, t) = F(x, 1 − t), 추이성에 t ∈ [0, 1/2] 에서 F(x, 2t), t ∈ [1/2, 1] 에서 G(x, 2t − 1) 인 H 를 쓰고 H 의 연속을 Remark pasting-closed 로 얻으며, 같은 함수가 경로 호모토피에서도 경로 호모토피라고 적는다. 이 항목의 (1)과 (2)는 이 두 함수의 연속을 따로 진술한 것이고 증명의 길은 같다. 출처는 G 가 연속함수의 합성이어서 연속이라고 적는다(43줄). (5)는 출처가 [γ] 를 경로 호모토피의 동치류라 부르는 문단(73)과 같다. 반례 '호모토피의 동치류와 경로류는 다르다'가 ℝ 에 대해 하는 두 말은 출처 Example euclidean-path-homotopy(51–62)가 ℝⁿ 으로 가는 함수의 호모토피 동치류는 하나뿐이고(57), x 에서 y 로 가는 경로의 경로 호모토피 동치류도 하나뿐이라고(59) 적는 것과 같은 대상이다. 예시 '이산공간의 경로류'는 출처 연습문제 4.4(exercises.tex:146: x ∈ ℚ 에서 π₁(ℚ, x) 를 구하라)와 같은 발상(완전 비연결 공간의 연속 경로는 상수)이다."
   - ref: beck-first-course-complex-analysis
     loc: "4장 연습문제 ex_homotopyEquivalence, source/exercises-chap4.ptx:589–595; Cauchy's Theorem 절의 G-homotopic 의 정의, source/sec_cauchythm.ptx:10–32"
     checked: original

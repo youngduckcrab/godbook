@@ -11,9 +11,9 @@ requires: [set, subset, function, real-number-arithmetic, order-properties-of-re
 proof: full
 sources:
   - ref: fuglede-basic-topology
-    loc: "Introduction to homotopy theory 절의 The fundamental group 소절, Example fundemental-group-euclidean (content/homotopy.tex:188–195); exercises.tex 의 Set #4, 연습문제 4.3 (145)"
+    loc: "Introduction to homotopy theory 절의 The fundamental group 소절, Example fundemental-group-euclidean (content/homotopy.tex:188–195); exercises.tex 의 Set #4, 연습문제 4.3 (145), 4.9 (151)"
     checked: original
-    note: "(1)은 출처 Example fundemental-group-euclidean 을 ℂ 와 ℝ 의 부분집합으로 옮긴 것이다. 출처는 앞의 Example euclidean-path-homotopy 에서 ℝⁿ 의 같은 두 점 사이의 두 경로가 경로 호모토픽임을 보였으므로 x 에서의 고리가 모두 상수 고리 e_x 와 경로 호모토픽이고 π₁(ℝⁿ, x) = {[e_x]} 라고 적는다(homotopy.tex:190–194). 이 항목의 (1)의 증명도 밑점의 상수 연속 경로로 가는 직선 호모토피를 쓴다. 출처 연습문제 4.3 은 ℝⁿ 의 부분집합 A 에 점 a 가 있어 모든 x ∈ A 에서 a 에서 x 로 가는 선분이 A 에 들 때 A 를 star-shaped 라 하고, star-shaped 집합이 simply-connected 임을 보이라고 한다. (2)의 조건은 그 조건을 ℂ 와 ℝ 의 부분집합에 대해 쓴 것이다."
+    note: "(1)은 출처 Example fundemental-group-euclidean 을 ℂ 와 ℝ 의 부분집합으로 옮긴 것이다. 출처는 앞의 Example euclidean-path-homotopy 에서 ℝⁿ 의 같은 두 점 사이의 두 경로가 경로 호모토픽임을 보였으므로 x 에서의 고리가 모두 상수 고리 e_x 와 경로 호모토픽이고 π₁(ℝⁿ, x) = {[e_x]} 라고 적는다(homotopy.tex:190–194). 이 항목의 (1)의 증명도 밑점의 상수 연속 경로로 가는 직선 호모토피를 쓴다. 출처 연습문제 4.3 은 ℝⁿ 의 부분집합 A 에 점 a 가 있어 모든 x ∈ A 에서 a 에서 x 로 가는 선분이 A 에 들 때 A 를 star-shaped 라 하고, star-shaped 집합이 simply-connected 임을 보이라고 한다. (2)의 조건은 그 조건을 ℂ 와 ℝ 의 부분집합에 대해 쓴 것이다. 출처 연습문제 4.9(exercises.tex:151)는 n ≥ 2 에서 ℝⁿ ∖ {0} 이 단일연결인지 묻고, 확인 질문 '원점을 뺀 평면 $\\mathbb{C} - \\{0\\}$에는 (2)의 조건을 만족하는 점 $p$가 있는가? 이 항목은 $\\pi_1(\\mathbb{C} - \\{0\\}, 1)$에 대해 무엇을 말하는가?' 는 그 n = 2 에 해당하는 공간을 다룬다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "Example 1.9 (cc.tex:445–451, p. 3), Corollary 1.14 뒤 문단 (cc.tex:575–576, p. 5)"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: beck-first-course-complex-analysis
     loc: "Antiderivatives Again 절, Example ex_simplyconn (source/sec_antiderivagain.ptx:70–83)"
     checked: original
-    note: "출처 Example ex_simplyconn 은 모든 원판 D[a,r] 과 ℂ ∖ ℝ_{≤0} 이 출처의 뜻으로 simply connected 라고 적는다. 출처의 D[a,r] 은 열린 원판(sec_CIF.ptx:10–11)으로 이 사이트의 B(a, r) 이고, (3)이 B(a, r) 을 예로 든다. 출처의 simply connected 는 영역 안의 닫힌 경로가 모두 그 영역 안에서 축약 가능하다는 것이고(sec_antiderivagain.ptx:57–66), 끝점을 붙잡는 경로 호모토피로 정의한 이 사이트의 기본군과는 정의가 다르다."
+    note: "출처 Example ex_simplyconn 은 모든 원판 D[a,r] 과 ℂ ∖ ℝ_{≤0} 이 출처의 뜻으로 simply connected 라고 적는다. 출처의 D[a,r] 은 열린 원판(sec_CIF.ptx:10–11)으로 이 사이트의 B(a, r) 이고, (3)이 B(a, r) 을 예로 든다. 출처의 simply connected 는 영역 안의 닫힌 경로가 모두 그 영역 안에서 축약 가능하다는 것이고(sec_antiderivagain.ptx:57–66), 끝점을 붙잡는 경로 호모토피로 정의한 이 사이트의 기본군과는 정의가 다르다. 같은 예는 ℂ ∖ {0} 이 출처의 뜻으로 simply connected 가 아니라고(단위원이 ℂ ∖ {0} 안에서 축약 가능하지 않다) 적고, 확인 질문의 ℂ − {0} 과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08
