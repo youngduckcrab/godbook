@@ -6,8 +6,8 @@ kind: theorem
 field: algebraic-topology
 msc: ["55M25"]
 level: undergrad
-summary: 감는 수는 평행이동과 0 이 아닌 복소수배로 바뀌지 않고, 점 a 를 지나지 않으며 닫힌 채로 움직이는 호모토피로 바꾸어도 바뀌지 않는다. 두 닫힌 연속 경로를 이으면 감는 수가 더해지고, 0 둘레의 감는 수는 곱에서 더해지며 역수와 거꾸로 가는 연속 경로에서 부호가 바뀐다. 원을 n 번 도는 η_n 의 감는 수는 n 이고 상수 연속 경로는 0 이다. 주 로그의 영역 안에 머무는 경로와, 원점에서 상의 모든 점보다 멀리 있는 점에서는 0 이고, 상에 들지 않는 점을 연결 부분집합 안에서 움직여도 바뀌지 않는다.
-requires: [set, function, function-composition, real-number-arithmetic, order-properties-of-reals, interval, mathematical-induction, complex-number, complex-field, modulus-of-complex-number, power-of-a-complex-number, complex-exponential-function, addition-law-of-complex-exponential, continuity-of-complex-operations, complex-plane-as-metric-space, principal-logarithm, topological-space, topology-examples, subspace-topology, continuous-map, composition-of-continuous-maps, subspace-and-continuity, product-topology, maps-into-a-product, max-metric-and-product-topology, open-ball, open-ball-is-open, open-set-in-metric-space, closed-set, metric-space-is-hausdorff, compact-subset-of-hausdorff-is-closed, connected-space, locally-constant-function, circle-from-interval, continuous-path, path-homotopy, fundamental-group, covering-map, exponential-covering-of-circle, path-lifting, homotopy-lifting, fundamental-group-of-circle, winding-number]
+summary: 감는 수는 평행이동과 0 이 아닌 복소수배로 바뀌지 않고, 점 a 를 지나지 않으며 닫힌 채로 움직이는 호모토피로 바꾸어도 바뀌지 않는다. 두 닫힌 연속 경로를 이으면 감는 수가 더해지고, 0 둘레의 감는 수는 곱에서 더해지며 역수와 거꾸로 가는 연속 경로에서 부호가 바뀐다. 원을 n 번 도는 η_n 의 감는 수는 n 이고 상수 연속 경로는 0 이다. 주 로그의 영역 안에 머무는 경로와, 원점에서 상의 모든 점보다 멀리 있는 점에서는 0 이고, 상에 들지 않는 점을 연결 부분집합 안에서 움직여도 바뀌지 않는다. 매개변수를 바꾸어도 같고, 거꾸로 가게 바꾸면 부호가 바뀐다.
+requires: [set, function, function-composition, real-number-arithmetic, order-properties-of-reals, interval, mathematical-induction, complex-number, complex-field, modulus-of-complex-number, power-of-a-complex-number, complex-exponential-function, addition-law-of-complex-exponential, continuity-of-complex-operations, complex-plane-as-metric-space, principal-logarithm, topological-space, topology-examples, subspace-topology, continuous-map, composition-of-continuous-maps, subspace-and-continuity, product-topology, maps-into-a-product, max-metric-and-product-topology, open-ball, open-ball-is-open, open-set-in-metric-space, closed-set, metric-space-is-hausdorff, compact-subset-of-hausdorff-is-closed, connected-space, locally-constant-function, circle-from-interval, continuous-path, reparametrization-of-paths, path-homotopy, fundamental-group, covering-map, exponential-covering-of-circle, path-lifting, homotopy-lifting, fundamental-group-of-circle, winding-number]
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
@@ -69,6 +69,9 @@ added: 2026-12-08
    - (i) $a \notin K$이면 $B(a, r) \cap K = \emptyset$인 실수 $r > 0$이 있다. 그런 $r$와 $b \in B(a, r)$에 대하여 $b \notin K$이고 $W(\gamma, b) = W(\gamma, a)$이다.
    - (ii) $A$가 $\mathbb{C}$의 연결 부분집합이고 $A \cap K = \emptyset$이면, $A$의 모든 점 $b$, $b'$에서 $W(\gamma, b) = W(\gamma, b')$이다.
 8. (멀리 있는 점) $\gamma$가 $\gamma(0) = \gamma(1)$인 $\mathbb{C}$의 연속 경로이고, 복소수 $a$가 모든 $t \in [0, 1]$에서 $|\gamma(t)| < |a|$를 만족하면 $a$는 $\gamma$의 상에 들지 않고 $W(\gamma, a) = 0$이다.
+9. (매개변수 바꾸기) $\gamma$가 $\gamma(0) = \gamma(1)$인 $\mathbb{C}$의 연속 경로이고 $a$가 그 상에 들지 않으며, $\varphi : [0, 1] \to [0, 1]$가 연속이라 하자. $\varphi(0) = 0$, $\varphi(1) = 1$이거나 $\varphi(0) = 1$, $\varphi(1) = 0$이면 $\gamma \circ \varphi$는 시작점과 끝점이 같은 $\mathbb{C}$의 연속 경로이고 $a$는 그 상에 들지 않는다. 또
+   - (i) $\varphi(0) = 0$, $\varphi(1) = 1$이면 $W(\gamma \circ \varphi, a) = W(\gamma, a)$이다.
+   - (ii) $\varphi(0) = 1$, $\varphi(1) = 0$이면 $W(\gamma \circ \varphi, a) = -W(\gamma, a)$이다.
 :::
 
 :::english
@@ -111,6 +114,9 @@ Then the following hold.
    - (i) If $a \notin K$, there is a real $r > 0$ with $B(a, r) \cap K = \emptyset$. For such an $r$ and $b \in B(a, r)$, $b \notin K$ and $W(\gamma, b) = W(\gamma, a)$.
    - (ii) If $A$ is a connected subset of $\mathbb{C}$ with $A \cap K = \emptyset$, then $W(\gamma, b) = W(\gamma, b')$ for all points $b$, $b'$ of $A$.
 8. (Distant points) Let $\gamma$ be a path in $\mathbb{C}$ with $\gamma(0) = \gamma(1)$, and let $a$ be a complex number with $|\gamma(t)| < |a|$ for all $t \in [0, 1]$. Then $a$ does not lie in the image of $\gamma$ and $W(\gamma, a) = 0$.
+9. (Reparametrization) Let $\gamma$ be a path in $\mathbb{C}$ with $\gamma(0) = \gamma(1)$, let $a$ not lie in its image, and let $\varphi : [0, 1] \to [0, 1]$ be continuous. If $\varphi(0) = 0$ and $\varphi(1) = 1$, or $\varphi(0) = 1$ and $\varphi(1) = 0$, then $\gamma \circ \varphi$ is a path in $\mathbb{C}$ with equal starting and ending points and $a$ does not lie in its image. Moreover,
+   - (i) if $\varphi(0) = 0$ and $\varphi(1) = 1$, then $W(\gamma \circ \varphi, a) = W(\gamma, a)$;
+   - (ii) if $\varphi(0) = 1$ and $\varphi(1) = 0$, then $W(\gamma \circ \varphi, a) = -W(\gamma, a)$.
 :::
 
 ## 직관
@@ -219,6 +225,12 @@ $$
 \end{aligned}
 $$
 이다(절댓값 (2)와 (4)). 따라서 $(\gamma(t) - a)/c \in B(1, 1)$이고, 로그 (7)에 의해 $B(1, 1) \subseteq \Omega$이므로 (6)에 의해 $W(\gamma, a) = 0$이다.
+
+**(9).** [[reparametrization-of-paths|연속 경로의 매개변수 바꾸기]]의 (1)에 의해 $\gamma \circ \varphi$는 $\gamma(\varphi(0))$에서 $\gamma(\varphi(1))$로 가는 연속 경로이다. 두 경우 모두 $\{\varphi(0), \varphi(1)\} = \{0, 1\}$이고 $\gamma(0) = \gamma(1)$이므로 $\gamma(\varphi(0)) = \gamma(\varphi(1))$이다. $\gamma \circ \varphi$의 값은 $\gamma$의 값이므로 $a$는 그 상에 들지 않고, 모든 $t$에서 $u_{\gamma \circ \varphi, a}(t) = u_{\gamma,a}(\varphi(t))$이다. $\tilde u$를 $u_{\gamma,a}$의 들어올림이라 하면 [[composition-of-continuous-maps|연속사상의 합성]]의 (1)에 의해 $\tilde u \circ \varphi$는 연속이고, 모든 $t$에서 $e(\tilde u(\varphi(t))) = u_{\gamma,a}(\varphi(t))$이므로 $\tilde u \circ \varphi$는 $u_{\gamma \circ \varphi, a}$의 들어올림이다. 따라서
+$$
+W(\gamma \circ \varphi, a) = \tilde u(\varphi(1)) - \tilde u(\varphi(0))
+$$
+이고, 이것은 (i)의 경우 $\tilde u(1) - \tilde u(0) = W(\gamma, a)$, (ii)의 경우 $\tilde u(0) - \tilde u(1) = -W(\gamma, a)$이다.
 :::
 
 ## 예시와 반례

@@ -18,6 +18,10 @@ sources:
     loc: "3절 The fundamental group of the circle, spheres, and lense spaces, ω_n 의 정의와 Theorem 3.1 과 증명, p. 8"
     checked: original
     note: "출처는 3절 첫머리에서 정수 n 마다 원 위의 닫힌 경로 ω_n(s) = (cos(2πns), sin(2πns)) 를 두고(정의식의 닫는 괄호 하나가 빠져 있다), Theorem 3.1 에서 n 을 [ω_n] 으로 보내는 Φ : ℤ → π₁(S¹, 1) 이 군 동형사상이라고 진술한다. 이 항목의 η_n 이 출처의 ω_n 이고, (4)가 Theorem 3.1 이다. 이 사이트는 ω_n 을 1 의 n제곱근에 쓰므로 글자를 η 로 바꿨다. 출처의 증명은 ℝ 이 simply connected 라는 것(Example 1.9)과 Lemma 2.11 로 n 을 [p u_n] 으로 보내는 함수(u_n(t) = nt)가 전단사라는 것을 얻고, u_m 다음에 m + u_n 을 이은 경로가 0 에서 m + n 으로 가므로 Φ(m + n) = Φ(m)Φ(n) 이라는 것으로 준동형을 보인다. 이 항목은 방향을 거꾸로 하여 들어올림 대응 φ_0 이 준동형이라는 것((3))을 먼저 보이고, 그 역함수로 (4)를 얻는다."
+  - ref: lebl-guide-complex-analysis
+    loc: "4.5절 Homotopy version of Cauchy ★, 4.5.1 소절 Homotopy, Example 4.5.2 (p.109); 4.5.2 소절 The real definition of simply connected, Example 4.5.11 (p.113)"
+    checked: original
+    note: "출처 Example 4.5.2 는 열린 단위원판 𝔻 안의 닫힌 경로 γ 를 H(t, s) = (1 − s)γ(t) 로 상수 0 과 homotopic 하게 줄이고, Example 4.5.11 은 ℂ 와 𝔻 가 같은 호모토피로 simply connected 라고 적고 위 반평면에서는 H(t, s) = (1 − s)γ(t) + si 로 상수 i 로 줄인다. 반례 '$\\mathbb{C}$ 안에서 본 $\\eta_1$' 의 직선 호모토피 (1 − t)η_1(s) + t 와 같은 발상이다. 출처의 호모토피는 끝을 붙잡지 않고 상수 0 이나 i 로 가고, 이 반례의 것은 끝점 1 을 붙잡은 채 상수 1 로 가는 경로 호모토피이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08
