@@ -10,9 +10,9 @@ summary: R-준동형의 핵과 상은 부분가군이고, 부분가군의 상과
 requires: [function, matrix-over-a-ring, function-composition, image-and-preimage, injective-surjective-bijective, set-operations, group-homomorphism, homomorphism-kernel-and-image, field, linear-maps-over-a-field, module, modules-vector-spaces-and-abelian-groups, submodule, sum-and-intersection-of-submodules, generated-submodule, module-homomorphism]
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Intro to Modules 장, Module Homomorphisms 절의 Homomorphisms and Isomorphisms 소절: 'Kernel'(def-kernel-mod), source/main.ptx:13990–13997; 'Kernels and Images are Submodules'(prop-kernels-and-images-of-homomorphisms-are-submodule), 13999–14018. 같은 절의 Quotient Modules 소절: 'Module Isomorphism Theorems'(thm-module-isomorphism-thms)의 증명 가운데 Lattice Isomorphism Theorem 부분, 14335–14346"
+    loc: "Intro to Modules 장, Module Homomorphisms 절의 Homomorphisms and Isomorphisms 소절: 'Kernel'(def-kernel-mod), source/main.ptx:13990–13997; 'Kernels and Images are Submodules'(prop-kernels-and-images-of-homomorphisms-are-submodule), 13999–14019. 같은 절의 Quotient Modules 소절: 'Module Isomorphism Theorems'(thm-module-isomorphism-thms)의 증명 가운데 Lattice Isomorphism Theorem 부분, 14335–14346. Intro to Groups 장, Group Homomorphisms 절의 Homomorphism? I Barely Know 'em! 소절: 'Injective and Surjective Homomorphisms'(thm-inj-surj-ghom), 2728–2793"
     checked: original
-    note: "출처는 R-가군 준동형 φ : M → N 의 핵을 ker(φ) = {m ∈ M : φ(m) = 0_N} 으로 정의하고(13993), 핵과 상이 부분가군이라는 것을 명제로 진술한다(13999–14018). 이 항목의 (1)이다. 그 명제 뒤에는 증명 블록이 없다(13999–14018). 출처는 상을 im(φ) 로 쓰고, 이 항목은 체 위의 선형사상과 같은 기호 Ran φ 를 쓴다. (2)의 역상이 부분가군이라는 것은 출처가 격자 동형 정리의 증명에서 표준 사상 π 와 M/N 의 부분가군 T 에 대해 확인한다(14344–14346: π(rm) = rπ(m) ∈ T)."
+    note: "출처는 R-가군 준동형 φ : M → N 의 핵을 ker(φ) = {m ∈ M : φ(m) = 0_N} 으로 정의하고(13993), 핵과 상이 부분가군이라는 것을 명제로 진술한다(13999–14019). 이 항목의 (1)이다. 그 명제 뒤에는 증명 블록이 없다(13999–14019). 출처는 상을 im(φ) 로 쓰고, 이 항목은 체 위의 선형사상과 같은 기호 Ran φ 를 쓴다. (2)의 역상이 부분가군이라는 것은 출처가 격자 동형 정리의 증명에서 표준 사상 π 와 M/N 의 부분가군 T 에 대해 확인한다(14344–14346: π(rm) = rπ(m) ∈ T). (3)의 단사·전사 판정은 출처가 군 준동형에 대해 진술하는 'Injective and Surjective Homomorphisms' 의 두 항목(2734, 2741)과 같은 내용이고, (8)의 (ii)로 그것과 이어진다."
 proof: full
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"

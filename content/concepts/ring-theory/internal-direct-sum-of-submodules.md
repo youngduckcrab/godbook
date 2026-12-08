@@ -11,9 +11,9 @@ requires: [set, subset, function, injective-surjective-bijective, inverse-functi
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Group Products 장, Direct Products 절의 Internal and External Direct Products 소절: 'Recognition Theorem for Direct Products'(thm-dp-recognition), source/main.ptx:8997–9049; 'Internal and External Direct Products'(def-int-ext-dp), 9052–9058. Qualifying Exams 부록, January 2021 절의 Section III: Fields and Galois Theory 소절: 'Problem 9', 26046–26111. June 2012 절의 'Problem 4 (*)', 31331–31359"
+    loc: "Group Products 장, Direct Products 절의 Internal and External Direct Products 소절: 'Recognition Theorem for Direct Products'(thm-dp-recognition), source/main.ptx:8997–9050; 'Internal and External Direct Products'(def-int-ext-dp), 9052–9060. Qualifying Exams 부록, January 2021 절의 Section III: Fields and Galois Theory 소절: 'Problem 9', 26046–26113. June 2012 절의 'Problem 4 (*)', 31331–31359"
     checked: original
-    note: "출처는 군에서 정규부분군 H, K 가 H ∩ K = {e} 이면 θ(h, k) = hk 로 정한 θ : H × K → HK 가 동형사상이라는 것을 증명하고(8997–9049), 이때 HK 를 H 와 K 의 내부 직곱이라 부른다(9052–9058). 이 항목의 (3)과 (4)는 그 덧셈판을 가군으로 옮긴 것이고, 증명도 합을 취하는 사상의 핵이 {0} 이라는 것으로 같다. 출처는 가군의 내부 직합을 정의하지 않고, 자격시험 문제 'Problem 9' 에서 체 위의 벡터공간 V 와 부분공간 W, U 에 대해 'V 가 W 와 U 의 내부 직합'이라는 말을 V = W ⊕ U 로 적어 쓴다(26049–26050). 그 풀이의 둘째 부분은 제2 동형 정리로 (U + W)/W ≅ U/(U ∩ W) 를 쓰고 U ∩ W = {0} 에서 차원을 센다(26092–26106). U + W = V 이고 U ∩ W = {0} 이면 이것은 V/W ≅ U 로, 이 항목의 (5)와 같은 동형이다. June 2012 절의 'Problem 4 (*)' 도 W 의 부분공간 V 의 여공간 U 를 U ⊕ V = W 인 부분공간으로 부른다(31335)."
+    note: "출처는 군에서 정규부분군 H, K 가 H ∩ K = {e} 이면 θ(h, k) = hk 로 정한 θ : H × K → HK 가 동형사상이라는 것을 증명하고(8997–9050), 이때 HK 를 H 와 K 의 내부 직곱이라 부른다(9052–9060). 이 항목의 (3)과 (4)는 그 덧셈판을 가군으로 옮긴 것이고, 증명도 합을 취하는 사상의 핵이 {0} 이라는 것으로 같다. 출처는 가군의 내부 직합을 정의하지 않고, 자격시험 문제 'Problem 9' 에서 체 위의 벡터공간 V 와 부분공간 W, U 에 대해 'V 가 W 와 U 의 내부 직합'이라는 말을 V = W ⊕ U 로 적어 쓴다(26049–26050). 그 풀이의 둘째 부분은 제2 동형 정리로 (U + W)/W ≅ U/(U ∩ W) 를 쓰고 U ∩ W = {0} 에서 차원을 센다(26092–26106). U + W = V 이고 U ∩ W = {0} 이면 이것은 V/W ≅ U 로, 이 항목의 (5)와 같은 동형이다. June 2012 절의 'Problem 4 (*)' 도 W 의 부분공간 V 의 여공간 U 를 U ⊕ V = W 인 부분공간으로 부른다(31335)."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08
