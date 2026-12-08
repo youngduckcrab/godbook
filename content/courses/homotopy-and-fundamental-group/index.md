@@ -5,7 +5,7 @@ summary: 연속함수와 연속 경로를 연속으로 바꾸어 가는 호모�
 level: undergrad
 order: 18
 track: 해석
-requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, topology-intro, metric-spaces-and-completeness, complex-numbers, complex-analysis, topology-2]
+requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, topology-intro, metric-spaces-and-completeness, complex-numbers, complex-analysis, topology-2, group-theory-2]
 status: in-progress
 planned_units:
   - 수축과 호모토피 동치
