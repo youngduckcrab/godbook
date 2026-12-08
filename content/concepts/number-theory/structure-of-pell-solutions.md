@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 定理(50–55행)는 기본해 (x₁, y₁) 에 대하여 펠 방정식의 해 전체가 x + y√D = ±(x₁ + y₁√D)^k(k ∈ ℤ)인 (x, y) 의 집합이라고 진술한다. 이 사이트는 음의 지수를 정의하지 않으므로, 이 항목의 (5)는 같은 집합을 εⁿ, −εⁿ, (ε′)ⁿ, −(ε′)ⁿ(n ≥ 0)으로 쓴다. 출처의 증명(57–72행)은 제1사분면에 다른 해가 있다면 x_k + y_k√D < x + y√D < x_{k+1} + y_{k+1}√D 인 k ≥ 0 이 있다고 두고 x_k − y_k√D 를 곱해 1 과 기본해 사이의 해를 얻는다. 그런 k 가 있다는 것은 증명하지 않는다. 이 항목의 (3)이 그것을 베르누이 부등식, 아르키메데스 성질, 정렬 원리로 증명하고, (4)의 증명이 같은 곱하기 논법이다. 48행은 (x₁ + y₁√D)^k 로 정한 (x_k, y_k) 가 모두 제1사분면의 해라고 적는다(이 항목의 (2))."
   - ref: greicius-elementary-number-theory
-    loc: "Unit groups of quadratic extensions, th_quad_rings_units (2), source/s_quad_ring_units.ptx:61–83; '(1) implies (2)' 의 증명, 168–176; cor_quad_ring_units 의 증명, 192–216"
+    loc: "Unit groups of quadratic extensions, th_quad_rings_units (2), source/s_quad_ring_units.ptx:61–83; '(1) implies (2)' 의 증명, 168–176; cor_quad_ring_units 의 증명, 190–216"
     checked: original
-    note: "출처 th_quad_rings_units (2)는 제곱인수 없는 d 에 대하여 𝒪_K^* = {±ε_dⁿ : n ∈ ℤ} 라고 진술한다. 출처의 𝒪_K^* 는 노름이 −1 인 가역원도 포함하고 d ≡ 1 (mod 4) 이면 반정수 계수를 포함하므로, 이 항목의 (5)의 노름이 1 인 가역원의 집합과는 다른 집합이다. 출처의 '(1) implies (2)' 의 증명(168–176행)은 u 가 (1, ∞) 에 있다고 둘 수 있다는 데까지 적는다. cor_quad_ring_units 의 증명(204–208행)은 εⁿ = r_n + s_n√d 의 점화식 r_{n+1} = r₁r_n + s₁s_nd, s_{n+1} = r₁s_n + r_ns₁ 을 적으며, 이것이 이 항목의 (1)의 점화식이다."
+    note: "출처 th_quad_rings_units (2)는 제곱인수 없는 d 에 대하여 𝒪_K^* = {±ε_dⁿ : n ∈ ℤ} 라고 진술한다. 출처의 𝒪_K^* 는 노름이 −1 인 가역원도 포함하고 d ≡ 1 (mod 4) 이면 반정수 계수를 포함하므로, 이 항목의 (5)의 노름이 1 인 가역원의 집합과는 다른 집합이다. 출처의 '(1) implies (2)' 의 증명(168–176행)은 u 가 (1, ∞) 에 있다고 둘 수 있다는 데까지 적는다. cor_quad_ring_units 의 증명(200–209행)은 εⁿ = r_n + s_n√d 의 점화식 r_{n+1} = r₁r_n + s₁s_nd, s_{n+1} = r₁s_n + r_ns₁ 을 적으며, 이것이 이 항목의 (1)의 점화식이다. 예시 'd = 11: 기본해 (10, 3) 의 거듭제곱'의 표가 이 점화식으로 계산한다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08
