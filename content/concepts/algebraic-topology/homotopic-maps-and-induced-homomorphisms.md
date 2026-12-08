@@ -6,7 +6,7 @@ kind: theorem
 field: algebraic-topology
 msc: ["55"]
 level: undergrad
-summary: F 가 f 에서 g 로의 호모토피이고 α 가 F 의 x₀ 에서의 자취이면 g_* = β_α ∘ f_* 라는 정리. 그 바탕은 연속 경로 γ 에 대해 (f∘γ)∗α_{x′} 와 α_x∗(g∘γ) 가 경로 호모토픽이라는 사각형의 등식이다. 따라서 영호모토픽한 사상은 자명한 준동형을 유도하고, 호모토픽한 두 사상의 유도 준동형은 함께 단사·전사이다.
+summary: F 가 f 에서 g 로의 호모토피이고 α 가 F 의 x₀ 에서의 자취이면 g_* = β_α ∘ f_* 라는 정리. 그 바탕은 연속 경로 γ 에 대해 (f∘γ)∗α_{x′} 와 α_x∗(g∘γ) 가 경로 호모토픽이라는 사각형의 등식이다. 따라서 영호모토픽한 사상은 자명한 준동형을 유도하고(항등함수가 영호모토픽이면 기본군의 원소는 하나뿐이다), 호모토픽한 두 사상의 유도 준동형은 함께 단사·전사이다.
 requires: [set, function, function-composition, injective-surjective-bijective, composition-preserves-injectivity-and-surjectivity, real-number-arithmetic, order-properties-of-reals, interval, group, group-homomorphism, group-isomorphism, topological-space, continuous-map, composition-of-continuous-maps, subspace-and-continuity, product-topology, maps-into-a-product, continuous-path, homotopy-of-maps, straight-line-homotopy, path-homotopy, homotopy-is-an-equivalence-relation, groupoid-laws-for-paths, fundamental-group, change-of-base-point, induced-homomorphism, circle-from-interval, modulus-of-complex-number, continuity-of-complex-operations, addition-law-of-complex-exponential]
 proof: full
 sources:
@@ -43,6 +43,7 @@ added: 2026-12-08
 3. (밑점을 움직이지 않는 호모토피) $x_0 \in X$이고 모든 $t \in [0, 1]$에서 $F(x_0, t) = f(x_0)$이면, $f(x_0) = g(x_0)$이고 $x_0$에서의 $f_*$와 $g_*$는 같은 함수 $\pi_1(X, x_0) \to \pi_1(Y, f(x_0))$이다.
 4. (영호모토픽한 사상) $f$가 영호모토픽이면 모든 $x_0 \in X$에서 $x_0$에서의 $f_* : \pi_1(X, x_0) \to \pi_1(Y, f(x_0))$은 자명한 준동형이다.
 5. (단사와 전사) $x_0 \in X$이면, $x_0$에서의 $f_*$가 단사인 것은 정확히 $g_*$가 단사일 때이고, 전사인 것은 정확히 $g_*$가 전사일 때이며, 동형사상인 것은 정확히 $g_*$가 동형사상일 때이고, 자명한 준동형인 것은 정확히 $g_*$가 자명한 준동형일 때이다.
+6. (항등함수가 영호모토픽인 공간) 위상공간 $Z$의 항등함수 $i_Z : Z \to Z$가 영호모토픽이면, 모든 $z_0 \in Z$에서 $\pi_1(Z, z_0)$의 원소는 하나뿐이다.
 :::
 
 :::english
@@ -65,6 +66,7 @@ The following hold.
 3. (Homotopies fixing the base point) If $x_0 \in X$ and $F(x_0, t) = f(x_0)$ for all $t \in [0, 1]$, then $f(x_0) = g(x_0)$, and $f_*$ and $g_*$ taken at $x_0$ are the same function $\pi_1(X, x_0) \to \pi_1(Y, f(x_0))$.
 4. (Null-homotopic maps) If $f$ is null-homotopic, then for every $x_0 \in X$ the homomorphism $f_* : \pi_1(X, x_0) \to \pi_1(Y, f(x_0))$ taken at $x_0$ is trivial.
 5. (Injectivity and surjectivity) For $x_0 \in X$, $f_*$ taken at $x_0$ is injective exactly when $g_*$ is, surjective exactly when $g_*$ is, an isomorphism exactly when $g_*$ is, and trivial exactly when $g_*$ is.
+6. (Spaces whose identity map is null-homotopic) If the identity map $i_Z : Z \to Z$ of a topological space $Z$ is null-homotopic, then $\pi_1(Z, z_0)$ has exactly one element for every $z_0 \in Z$.
 :::
 
 ## 직관
@@ -120,6 +122,8 @@ $$
 **(4).** $f$가 영호모토픽이면 $Y$의 점 $y_0$이 있어 $f$는 모든 값이 $y_0$인 상수함수 $k : X \to Y$와 호모토픽이다. $f$에서 $k$로의 호모토피를 하나 잡고 그 $x_0$에서의 자취를 $\alpha$라 하면, (2)를 $f$, $k$에 쓰면 $k_* = \beta_\alpha \circ f_*$이다. 유도 (6)에 의해 $k_*$는 자명한 준동형이다. $a \in \pi_1(X, x_0)$이면 $\beta_\alpha(f_*(a))$는 $\pi_1(Y, y_0)$의 항등원이고, 밑점 (3)에 의해 $f_*(a) = \beta_{\alpha^-}(\beta_\alpha(f_*(a)))$는 준동형 $\beta_{\alpha^-}$의 항등원에서의 값이므로 [[group-homomorphism|군 준동형]]의 (1)에 의해 $\pi_1(Y, f(x_0))$의 항등원이다. 따라서 $f_*$는 자명한 준동형이다.
 
 **(5).** (2)에 의해 $g_* = \beta_\alpha \circ f_*$이고, 밑점 (3)에 의해 $\beta_\alpha$는 전단사이며 그 역함수 $\beta_{\alpha^-}$에 대하여 $f_* = \beta_{\alpha^-} \circ g_*$이다. [[composition-preserves-injectivity-and-surjectivity|합성과 단사·전사]]에 의해 $f_*$가 단사이면 $g_* = \beta_\alpha \circ f_*$는 단사이고, $g_*$가 단사이면 $f_* = \beta_{\alpha^-} \circ g_*$는 단사이다. 전사도 같은 방식이다. $f_*$와 $g_*$는 [[induced-homomorphism]]의 (2)에 의해 준동형이므로, 동형사상인 것은 전단사인 것과 같고 앞의 두 결론에서 나온다. 마지막으로 $f_*$가 자명한 준동형이면 모든 $a$에서 $g_*(a) = \beta_\alpha(f_*(a))$는 준동형 $\beta_\alpha$의 항등원에서의 값이므로 [[group-homomorphism|군 준동형]]의 (1)에 의해 항등원이고, 거꾸로 $g_*$가 자명한 준동형이면 같은 방식으로 $f_* = \beta_{\alpha^-} \circ g_*$도 자명한 준동형이다.
+
+**(6).** $z_0 \in Z$라 하자. (4)를 $X = Y = Z$, $f = i_Z$로 쓰면 $z_0$에서의 $(i_Z)_* : \pi_1(Z, z_0) \to \pi_1(Z, z_0)$은 자명한 준동형이고, [[induced-homomorphism]]의 (3)에 의해 $(i_Z)_*$는 $\pi_1(Z, z_0)$ 위의 항등함수이다. 따라서 모든 $a \in \pi_1(Z, z_0)$에서 $a = (i_Z)_*(a)$는 항등원이다. $\pi_1(Z, z_0)$은 [[fundamental-group]]의 (3)에 의해 군이므로 항등원을 원소로 가지고, 그 원소는 항등원 하나뿐이다.
 :::
 
 ## 예시와 반례
@@ -145,5 +149,5 @@ $X = \{p\}$이고 $f, g : X \to \mathbb{R}$를 $f(p) = 0$, $g(p) = 1$로 정하�
 :::
 
 :::check[항등함수 $i_X : X \to X$가 영호모토픽이면 $\pi_1(X, x_0)$에 대해 무엇을 말할 수 있는가?]
-원소가 하나뿐이다. (4)에 의해 $(i_X)_*$는 자명한 준동형이고, [[induced-homomorphism]]의 (3)에 의해 $(i_X)_*$는 $\pi_1(X, x_0)$ 위의 항등함수이다. 따라서 모든 $a \in \pi_1(X, x_0)$에서 $a = (i_X)_*(a)$는 항등원이다.
+원소가 하나뿐이다. (6)을 $Z = X$, $z_0 = x_0$으로 쓴 것이다. (6)의 증명은 (4)에 의해 $(i_X)_*$가 자명한 준동형이고 [[induced-homomorphism]]의 (3)에 의해 $(i_X)_*$가 $\pi_1(X, x_0)$ 위의 항등함수라는 것을 맞대는 것이다.
 :::
