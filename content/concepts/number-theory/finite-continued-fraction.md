@@ -89,7 +89,13 @@ The following hold. Below, $a_0, \dots, a_n$ is a finite continued fraction as a
 1. (Characterization of the value) $u_n = a_n$. For every $0 \le k \le n - 1$, $u_{k+1} \ne 0$ and $u_k = a_k + 1/u_{k+1}$. For every $1 \le k \le n$, $u_k > 0$, and if $a_0 > 0$ then $x = u_0 > 0$. Conversely, if real numbers $s_0, s_1, \dots, s_n$ satisfy $s_n = a_n$ and, for every $0 \le k \le n - 1$, $s_{k+1} \ne 0$ and $s_k = a_k + 1/s_{k+1}$, then $s_k = u_k$ for every $k$; in particular $s_0 = x$. Hence $[a_0;] = a_0$ and $[a_0; a_1] = a_0 + 1/a_1$.
 2. (Tails and reciprocals) If $0 \le k \le n$, then $a_k, a_{k+1}, \dots, a_n$ (renumbered from $0$) is a finite continued fraction and $[a_k; a_{k+1}, \dots, a_n] = u_k$. In particular $[a_k; a_{k+1}, \dots, a_n] > 0$ for $1 \le k \le n$, and if $n \ge 1$ then $[a_0; a_1, \dots, a_n] = a_0 + 1/[a_1; a_2, \dots, a_n]$. If $a_0 > 0$, then $0, a_0, a_1, \dots, a_n$ is a finite continued fraction and $[0; a_0, a_1, \dots, a_n] = 1/x$.
 3. (Replacing the later terms by their value)
-   - (i) If $1 \le k \le n$, then $a_0, \dots, a_{k-1}, [a_k; \dots, a_n]$ is a finite continued fraction with $k + 1$ terms and $x = \bigl[a_0; a_1, \dots, a_{k-1}, [a_k; a_{k+1}, \dots, a_n]\bigr]$.
+   - (i) If $1 \le k \le n$, then $a_0, \dots, a_{k-1}, [a_k; \dots, a_n]$ is a finite continued fraction with $k + 1$ terms and
+     $$
+     \begin{aligned}
+     x = \bigl[&a_0; a_1, \dots, a_{k-1}, \\
+     &[a_k; a_{k+1}, \dots, a_n]\bigr].
+     \end{aligned}
+     $$
    - (ii) (Appending a real number) If $t$ is a positive real number, then $a_0, \dots, a_n, t$ is a finite continued fraction. If $n \ge 1$, then $a_0, \dots, a_{n-1}, a_n + 1/t$ is also a finite continued fraction and $[a_0; a_1, \dots, a_n, t] = [a_0; a_1, \dots, a_{n-1}, a_n + 1/t]$. If $n = 0$, then $[a_0; t] = [a_0 + 1/t;] = a_0 + 1/t$.
    - (iii) (Last term $1$) If $n \ge 2$ and $a_n = 1$, then $x = [a_0; a_1, \dots, a_{n-2}, a_{n-1} + 1]$. If $n = 1$ and $a_1 = 1$, then $x = [a_0 + 1;] = a_0 + 1$.
    - (iv) (Concatenation) If $b_0, b_1, \dots, b_m$ is a finite continued fraction with $b_0 > 0$, then the list $a_0, \dots, a_n, b_0, \dots, b_m$ is a finite continued fraction with $n + m + 2$ terms and $[a_0; a_1, \dots, a_n, b_0, b_1, \dots, b_m] = \bigl[a_0; a_1, \dots, a_n, [b_0; b_1, \dots, b_m]\bigr]$.
