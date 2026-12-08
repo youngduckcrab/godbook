@@ -17,7 +17,7 @@ sources:
   - ref: lebl-guide-complex-analysis
     loc: "5.3절 Residue theorem, Example 5.3.6 과 Figure 5.2 (pp.133–134); 5.3절 연습문제, Exercise 5.3.3 (p.135)"
     checked: original
-    note: "출처 Example 5.3.6(pp.133–134)은 ∫_{−∞}^{∞} 1/(1 + x²) dx 를 사이클 Γ_r = [−r, r] + γ_r(r > 1)과 유수 정리로 π 로 계산한다. 원호 위에서 |1 + z²| ≥ r² − 1 로 원호 위의 적분을 rπ/(r² − 1) 로 누르고, 대칭인 극한 lim_{r→∞} ∫_{−r}^{r} 로 값을 얻은 뒤, 'Why taking the symmetric limit suffices to compute the doubly improper integral is left to the reader. After all, usually one has to take two independent limits.'(p.134)라고 적는다. 이 항목의 (3)은 차수의 가정에서 절대수렴을 먼저 보이고, 두 끝을 함께 보내는 꼴로 그 대칭인 극한이 이상적분의 값과 같다는 것을 증명한다. 출처 Exercise 5.3.3(p.135)은 그 예에서 n(Γ_r; i) = 1 이고 n(Γ_r; −i) = 0 임을 엄밀히 증명하게 한다. 이 항목의 (2)의 증명은 그 자리에 반원 경로열 위의 적분의 (3)의 (i)과 (iii)을 쓴다."
+    note: "출처 Example 5.3.6(pp.133–134)은 ∫_{−∞}^{∞} 1/(1 + x²) dx 를 사이클 Γ_r = [−r, r] + γ_r(r > 1)과 유수 정리로 π 로 계산한다. 원호 위에서 |1 + z²| ≥ r² − 1 로 원호 위의 적분을 rπ/(r² − 1) 로 누르고, 대칭인 극한 lim_{r→∞} ∫_{−r}^{r} 로 값을 얻은 뒤, 'Why taking the symmetric limit suffices to compute the doubly improper integral is left to the reader. After all, usually one has to take two independent limits.'(p.134)라고 적는다. 이 항목의 (3)은 차수의 가정에서 절대수렴을 먼저 보이고, 두 끝을 함께 보내는 꼴로 그 대칭인 극한이 이상적분의 값과 같다는 것을 증명한다. 반례 '차수의 차가 1 인 x/(x² + 1)'은 그 문장이 말하는 대칭인 극한과 두 끝을 따로 보내는 극한의 차이를 보이는 예이다. 출처 Exercise 5.3.3(p.135)은 그 예에서 n(Γ_r; i) = 1 이고 n(Γ_r; −i) = 0 임을 엄밀히 증명하게 한다. 이 항목의 (2)의 증명은 그 자리에 반원 경로열 위의 적분의 (3)의 (i)과 (iii)을 쓴다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

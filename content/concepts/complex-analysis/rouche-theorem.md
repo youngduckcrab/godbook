@@ -11,11 +11,11 @@ requires: [argument-principle-on-circles, number-of-zeros-in-a-disk, principal-l
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.4절 Counting zeros and poles, 5.4.2 소절 Rouché's theorem, Theorem 5.4.2, Corollary 5.4.3 과 그 증명, Example 5.4.4 (pp.139–141)"
+    loc: "5.4절 Counting zeros and poles, 5.4.2 소절 Rouché's theorem, Theorem 5.4.2 와 그 증명, Corollary 5.4.3, Example 5.4.4 (pp.139–141)"
     checked: original
     note: "출처 Theorem 5.4.2(p.139)는 0 과 호몰로그이고 감는 수가 0 또는 1 인 사이클 Γ 와 Γ 위에 영점도 극도 없는 두 유리형 함수 f, g 에 대해 Γ 위에서 |f − g| < |f| + |g| 이면 N_f − P_f = N_g − P_g 라고 진술하고, 각주에서 이 강한 꼴은 Estermann(1962)이 증명했다고 적는다. Corollary 5.4.3 은 정칙함수의 꼴이고, 그 뒤 문단은 정칙함수에서는 이 부등식이 Γ 위의 영점을 막는다고 적고(이 항목의 (1)의 첫 문장), 고전적인 꼴은 부등식 |f − g| < |f| 를 쓴다고 한다. 이 항목은 Γ 를 원 경로 γ_{a,r} 로, 함수를 정칙함수로 좁힌다. 출처의 증명(p.140)은 φ = f/g 가 Γ 위에서 (−∞, 0] 을 피하고 '따라서 Γ 의 근방에서' 피한다고 하고, 그 근방에서 Log∘φ 가 φ′/φ 의 원시함수라는 것과 Corollary 3.2.6 과 편각 원리로 끝낸다. 이 항목의 증명도 같은 길이며, 그 근방을 열린집합 U = {z ∈ G : g(z) ≠ 0, f(z)/g(z) ∈ Ω} 로 정하고 열린집합임을 연속성으로 보인다. 출처는 개와 나무의 그림(Figure 5.3)으로 고전적인 꼴을 설명한다. 반례 '등호가 되는 짝'은 p.139 의 '부등식이 엄격하다는 것이 요점이고, 엄격하지 않은 부등식은 삼각부등식으로 늘 참이다'와 같은 발상이고, 그 대상 z² − 1 은 Example 5.4.4(p.141)의 zⁿ + 1 처럼 영점이 모두 단위원 위에 있는 다항함수이고, 출처는 그 예에서 반지름 1 − ε 와 1 + ε 의 원만 쓴다. 확인 질문 '원 위에서 $|g| < |f|$이면 $N(f - g; a, r) = N(f; a, r)$인가?'는 p.139 의 고전적인 꼴 |f − g| < |f| 와 같은 꼴이고, 확인 질문 '$g(z) \\ne 0$인 점 $z$에서 $|f(z) - g(z)| < |f(z)| + |g(z)|$가 깨지는 것은 $f(z)/g(z)$가 어떤 값일 때인가?'는 p.140 의 증명이 부등식을 |φ − 1| < |φ| + 1 로 쓰고 φ 가 (−∞, 0] 을 피한다고 적는 것과 같은 발상이다."
   - ref: beck-first-course-complex-analysis
-    loc: "The Argument Principle 절, Theorem rouche 와 그 증명, source/sec_argprinc.ptx:187–206, 249–284"
+    loc: "Argument Principle and Rouché's Theorem 절, Theorem rouche 와 그 증명, source/sec_argprinc.ptx:187–206, 249–284"
     checked: original
     note: "출처 Theorem rouche(191–206줄)는 영역 G 의 정칙함수 f, g 와 G 에서 0 과 호모토픽한 양의 방향의 단순 닫힌 조각마다 매끄러운 경로 γ 에 대해 γ 위에서 |f| > |g| 이면 Z(f + g, γ) = Z(f, γ) 라고 진술한다. 이 항목의 (2)가 원 경로에서 그 꼴이다. 출처의 증명(249–284줄)은 f + g = f(1 + g/f) 로 쓰고 1 + g/f 가 γ 위에서 0 이하인 실수를 피하므로 Log(1 + g/f) 가 'γ 위에서' 잘 정의된 정칙함수라고 적는다. 이 항목은 (2)를 (1)에서 얻는다."
 status: reviewed

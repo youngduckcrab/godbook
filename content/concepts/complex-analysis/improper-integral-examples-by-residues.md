@@ -11,9 +11,9 @@ requires: [real-valued-function, square-root-exists, real-power, polynomial-func
 proof: full
 sources:
   - ref: beck-first-course-complex-analysis
-    loc: "9장 연습문제 ex_9_4, source/exercises-chap9.ptx:328–338; 5장 연습문제 ex_1__1_x_4_ 와 ex_cos_x___1_x_2_, source/exercises-chap5.ptx:389–401, 402–456"
+    loc: "9장 연습문제 ex_9_4, source/exercises-chap9.ptx:328–338; 5장 연습문제 ex_1__1_x_4_ 와 ex_cos_x___1_x_2_, source/exercises-chap5.ptx:389–401, 402–456; 9장 연습문제, sin(x)/(1 + x⁴), source/exercises-chap9.ptx:351–358"
     checked: original
-    note: "출처 연습문제 ex_9_4(exercises-chap9.ptx:328–338)는 ∫_{−∞}^{∞} dx/(1 + x²)² 를 계산하게 하고 답을 π/2 로 준다. (4)의 1/(x² + 1)³ 은 같은 분모의 세제곱이고, 극의 위수가 2 가 아니라 3 이다. 출처 연습문제 ex_1__1_x_4_(exercises-chap5.ptx:389–401)는 ∫_{−∞}^{∞} dx/(x⁴ + 1) 을 계산하게 하고 답을 π/√2 로 준다. 출처 연습문제 ex_cos_x___1_x_2_(402–456)는 위 반원 경로로 ∫_{−∞}^{∞} cos(x)/(x² + 1) dx = π/e 를 얻게 한다. (5)와 (6)은 같은 꼴의 계산이고 (6)은 분모가 x² + 1 이며 코사인의 진동수가 2 이다."
+    note: "출처 연습문제 ex_9_4(exercises-chap9.ptx:328–338)는 ∫_{−∞}^{∞} dx/(1 + x²)² 를 계산하게 하고 답을 π/2 로 준다. (4)의 1/(x² + 1)³ 은 같은 분모의 세제곱이고, 극의 위수가 2 가 아니라 3 이다. 출처 연습문제 ex_1__1_x_4_(exercises-chap5.ptx:389–401)는 ∫_{−∞}^{∞} dx/(x⁴ + 1) 을 계산하게 하고 답을 π/√2 로 준다. 출처 연습문제 ex_cos_x___1_x_2_(402–456)는 위 반원 경로로 ∫_{−∞}^{∞} cos(x)/(x² + 1) dx = π/e 를 얻게 한다. (5)와 (6)은 같은 꼴의 계산이고 (6)은 분모가 x² + 1 이며 코사인의 진동수가 2 이다. 출처 9장의 연습문제(exercises-chap9.ptx:351–358)는 ∫_{−∞}^{∞} sin(x)/(1 + x⁴) dx 를 계산하게 한다. (5)와 (6)의 사인 쪽 적분은 같은 꼴(짝함수인 유리함수에 사인을 곱한 함수)이다."
   - ref: lebl-guide-complex-analysis
     loc: "5.3절 Residue theorem, Example 5.3.6 (pp.133–134); 5.3절 연습문제, Exercise 5.3.5 (p.135)"
     checked: original

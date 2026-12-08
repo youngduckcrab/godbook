@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Proposition polynomialestimate(sec_cauchytothelimit.ptx:19–55)는 차수가 d 이고 최고차계수가 a_d 인 다항식 p 에 대하여 어떤 실수 R 이 있어 |z| ≥ R 이면 ½|a_d||z|^d ≤ |p(z)| ≤ 2|a_d||z|^d 라고 진술하고, |p(z)| 에서 a_d z^d 를 묶어 낸 나머지 인수가 z → ∞ 에서 1 로 간다는 연습문제 ex_polynomiallimitaszgrows(exercises-chap3.ptx:188–199)로 증명한다. 이 항목의 (2)는 그 왼쪽 부등식이다. (1)의 위의 어림은 상수가 2|a_d| 대신 계수의 절댓값의 합이고, |z| ≥ 1 인 모든 z 에서 성립한다. 출처 Example ex_eximpropint(sec_cauchytothelimit.ptx:251–329)는 위쪽 반원 위에서 |1/(z² + 1)| ≤ 1/(|z|² − 1) 로 어림하고, 연습문제 ex_pathtoinfty(exercises-chap4.ptx:687–702)는 C[0, r] 위의 ∫ dz/(z³ + 1) 의 위 어림이 r → ∞ 에서 0 으로 가게 하라고 한다. 연습문제 ex_improperintrationalfct(exercises-chap9.ptx:309–327)는 q 의 차수가 p 의 차수보다 2 이상 크다는 가정으로 ∫_{−∞}^{∞} p(x)/q(x) dx 를 유수로 나타내게 하며, (3)과 (4)의 m = 2 가 그 가정에서 나오는 어림이다."
   - ref: lebl-guide-complex-analysis
-    loc: "1.3절, Exercise 1.3.9 (p.20); 5.3절 Residue theorem, Example 5.3.6 (p.134)"
+    loc: "1.3절, Exercise 1.3.9 (p.20); 5.3절 Residue theorem, Example 5.3.6 (p.134); 5.4.2 소절 Rouché's theorem, Example 5.4.5 (p.141)"
     checked: original
-    note: "출처 Exercise 1.3.9(p.20)는 d ≥ 1, a_d ≠ 0 인 다항식 P 에 대하여 lim_{z→∞} P(z) = ∞ 를 보이게 한다. 출처 Example 5.3.6(p.134)은 반지름 r 인 위쪽 반원 위에서 |1 + z²| ≥ r² − 1 이라 하고 그 반원 위의 1/(1 + z²) 의 적분을 rπ/(r² − 1) 이하로 어림한다. 예시 'z² + 4 의 역수'의 직접 어림 |z² + 4| ≥ |z|² − 4 는 이 어림과 같은 방법이다."
+    note: "출처 Exercise 1.3.9(p.20)는 d ≥ 1, a_d ≠ 0 인 다항식 P 에 대하여 lim_{z→∞} P(z) = ∞ 를 보이게 하고, 그 힌트는 a_d = 1 일 때 |z| 가 크면 |P(z)| ≥ (1/2)|z|^d 임을 얻게 한다. 이것은 (2)에서 b = 1 인 꼴이다. 출처 Example 5.3.6(p.134)은 반지름 r 인 위쪽 반원 위에서 |1 + z²| ≥ r² − 1 이라 하고 그 반원 위의 1/(1 + z²) 의 적분을 rπ/(r² − 1) 이하로 어림한다. 예시 'z² + 4 의 역수'의 직접 어림 |z² + 4| ≥ |z|² − 4 는 이 어림과 같은 방법이다. 출처 Example 5.4.5(p.141)는 |z| = 46 + ε 에서 |12z³ + 24z² + 4z + 6| ≤ 46|z|³ 라고 어림한다. 46 은 계수의 절댓값의 합이고, 이것은 (1)을 이 다항함수에 쓴 꼴이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

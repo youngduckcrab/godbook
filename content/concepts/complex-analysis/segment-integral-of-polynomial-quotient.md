@@ -13,7 +13,7 @@ sources:
   - ref: lebl-guide-complex-analysis
     loc: "3.1절 Line integrals, Proposition 3.1.5 앞 문단 (p.55), Definition 3.1.12 (p.60); 5.3절 Residue theorem, Example 5.3.6 (pp.133–134)"
     checked: original
-    note: "출처 Example 5.3.6(pp.133–134)은 1/(1 + x²) 를 1/(1 + z²) 로 'complexify' 한다고 하고(p.134), 이것을 실수 공식에 복소수를 넣는 것이라고 설명한다. 같은 예는 반원 경로 Γ_r 위의 적분을 ∫_{−r}^{r} 1/(1 + x²) dx 와 위쪽 반원 위의 적분의 합으로 쓰는데, 실수축 위의 선분 조각의 경로 적분을 실변수 적분 ∫_{−r}^{r} 1/(1 + x²) dx 로 바로 적는다. 이 항목의 (1)과 (4)가 그 바꿔 쓰기이다. 출처 Proposition 3.1.5 앞 문단(p.55)은 C¹ 경로 γ : [a, b] → ℂ 와 h′ > 0, h(c) = a, h(d) = b 인 연속미분가능한 h : [c, d] → [a, b] 에 대하여 γ∘h 위의 적분이 γ 위의 적분과 같다는 것을 치환적분으로 보인다. (1)의 증명은 h 가 일차함수인 경우를 쓴다. 출처 Definition 3.1.12(p.60)는 서로 다른 두 점 z, w 의 선분 [z, w] 를 [0, 1] 위의 경로 (1 − t)z + tw 로 정의한다. 이것은 이 사이트의 σ_{z,w}(t) = z + t(w − z) 와 같은 함수이다."
+    note: "출처 Example 5.3.6(pp.133–134)은 1/(1 + x²) 를 1/(1 + z²) 로 'complexify' 한다고 하고(p.134), 이것을 실수 공식에 복소수를 넣는 것이라고 설명한다. 같은 예는 반원 경로 Γ_r 위의 적분을 ∫_{−r}^{r} 1/(1 + x²) dx 와 위쪽 반원 위의 적분의 합으로 쓰는데, 실수축 위의 선분 조각의 경로 적분을 실변수 적분 ∫_{−r}^{r} 1/(1 + x²) dx 로 바로 적는다. 이 항목의 (1)과 (4)가 그 바꿔 쓰기이다. 확인 질문 '−2 에서 2 로 가는 선분 위에서 1/(z² + 1) 의 경로 적분을 실적분으로 쓰면?'은 그 바꿔 쓰기에서 r = 2 인 경우이다. 출처 Proposition 3.1.5 앞 문단(p.55)은 C¹ 경로 γ : [a, b] → ℂ 와 h′ > 0, h(c) = a, h(d) = b 인 연속미분가능한 h : [c, d] → [a, b] 에 대하여 γ∘h 위의 적분이 γ 위의 적분과 같다는 것을 치환적분으로 보인다. (1)의 증명은 h 가 일차함수인 경우를 쓴다. 출처 Definition 3.1.12(p.60)는 서로 다른 두 점 z, w 의 선분 [z, w] 를 [0, 1] 위의 경로 (1 − t)z + tw 로 정의한다. 이것은 이 사이트의 σ_{z,w}(t) = z + t(w − z) 와 같은 함수이다."
   - ref: beck-first-course-complex-analysis
     loc: "Taking Cauchy's Formulas to the Limit 절, Example ex_eximpropint, source/sec_cauchytothelimit.ptx:251–329"
     checked: original

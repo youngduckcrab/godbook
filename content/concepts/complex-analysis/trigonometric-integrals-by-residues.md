@@ -11,13 +11,13 @@ requires: [function, interval, riemann-integral, linearity-of-the-integral, orde
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.3절 Residue theorem, Example 5.3.7 앞 문단과 Example 5.3.7 (p.135); 5.3절 연습문제, Exercise 5.3.7 (p.135)"
+    loc: "5.3절 Residue theorem, Example 5.3.7 앞 문단과 Example 5.3.7 (p.135); 5.3절 연습문제, Exercise 5.3.7 (p.135); 7.2.1 소절 The Dirichlet problem in a disc and the Poisson kernel, Proposition 7.2.2 와 그 증명 (pp.171–172)"
     checked: original
-    note: "출처 Example 5.3.7(p.135)은 c > 1 일 때 ∫_0^{2π} 1/(c + cos θ) dθ 를 단위원 위의 −2i ∫ 1/(z² + 2cz + 1) dz 로 바꾸고, 두 단순극 −c ± √(c² − 1) 가운데 단위원 안의 하나 −c + √(c² − 1) 에서의 유수로 2π/√(c² − 1) 을 얻는다. 이것은 (3)에서 a = c, b = 1 인 경우이고, 이 항목의 증명의 분모 bz² + 2az + b 와 계수 −2i 도 같은 꼴이다. 출처는 두 극의 하나가 원 안에, 하나가 밖에 있다고만 적는다. 이 항목은 그것을 (2)의 |z₊| < 1 < |z₋| 로 진술하고 증명한다. 출처 Example 5.3.7 앞 문단(p.135)은 단위원 위에서 z̄ = 1/z 이고 z = e^{iθ} 이면 cos θ = (z + 1/z)/2, sin θ = (z − 1/z)/(2i) 라고 적는다. 출처 Exercise 5.3.7(p.135)은 (a) ∫_0^{2π} cos θ/(2 + cos θ) dθ 와 (b) ∫_0^{π} sin²θ/(2 + cos θ) dθ 를 유수 정리로 계산하게 한다. (a)의 피적분함수는 1 − 2/(2 + cos θ) 와 같다."
+    note: "출처 Example 5.3.7(p.135)은 c > 1 일 때 ∫_0^{2π} 1/(c + cos θ) dθ 를 단위원 위의 −2i ∫ 1/(z² + 2cz + 1) dz 로 바꾸고, 두 단순극 −c ± √(c² − 1) 가운데 단위원 안의 하나 −c + √(c² − 1) 에서의 유수로 2π/√(c² − 1) 을 얻는다. 이것은 (3)에서 a = c, b = 1 인 경우이고, 이 항목의 증명의 분모 bz² + 2az + b 와 계수 −2i 도 같은 꼴이다. 출처는 두 극의 하나가 원 안에, 하나가 밖에 있다고만 적는다. 이 항목은 그것을 (2)의 |z₊| < 1 < |z₋| 로 진술하고 증명한다. 출처 Example 5.3.7 앞 문단(p.135)은 단위원 위에서 z̄ = 1/z 이고 z = e^{iθ} 이면 cos θ = (z + 1/z)/2, sin θ = (z − 1/z)/(2i) 라고 적는다. 출처 Exercise 5.3.7(p.135)은 (a) ∫_0^{2π} cos θ/(2 + cos θ) dθ 와 (b) ∫_0^{π} sin²θ/(2 + cos θ) dθ 를 유수 정리로 계산하게 한다. (a)의 피적분함수는 1 − 2/(2 + cos θ) 와 같다. 출처 Proposition 7.2.2 의 (ii)(pp.171–172)는 0 ≤ r < 1 에서 포아송 핵 P_r(θ) = (1/(2π))(1 − r²)/(1 + r² − 2r cos θ) 의 [−π, π] 위의 적분이 1 이라고 진술하고, 증명에서 그 적분을 원 ∂Δ_r(0) 위의 경로 적분으로 바꾸어 코시 적분 공식으로 계산한다. 0 < r < 1 이면 같은 피적분함수를 a = 1 + r², b = −2r 로 (3)에 쓴 것과 같은 결론이다."
   - ref: beck-first-course-complex-analysis
     loc: "4장 연습문제 ex_4_5 와 ex_poissonkernel, source/exercises-chap4.ptx:703–721, 722–740"
     checked: original
-    note: "출처 연습문제 ex_4_5(exercises-chap4.ptx:703–721)는 사인을 지수함수로 쓰고 z = e^{iφ} 로 바꾸어 실적분 ∫_0^{2π} dφ/(2 + sin φ) 를 계산하게 하며, 답을 2π/√3 으로 준다. 이것은 (4)에서 a = 2, b = 1 인 경우이다. 출처 연습문제 ex_poissonkernel(722–740)은 0 < r < 1 일 때 (1/(2π)) ∫_0^{2π} (1 − r²)/(1 − 2r cos φ + r²) dφ = 1 을 증명하게 한다. 이것은 (3)에서 a = 1 + r², b = −2r 로 둔 경우이고, 그때 √(a² − b²) = 1 − r² 이다."
+    note: "출처 연습문제 ex_4_5(exercises-chap4.ptx:703–721)는 사인을 지수함수로 쓰고 z = e^{iφ} 로 바꾸어 실적분 ∫_0^{2π} dφ/(2 + sin φ) 를 계산하게 하며, 답을 2π/√3 으로 준다. 이것은 (4)에서 a = 2, b = 1 인 경우이다. 출처 연습문제 ex_poissonkernel(722–740)은 0 < r < 1 일 때 (1/(2π)) ∫_0^{2π} (1 − r²)/(1 − 2r cos φ + r²) dφ = 1 을 증명하게 한다. 이것은 (3)에서 a = 1 + r², b = −2r 로 둔 경우이고, 그때 √(a² − b²) = 1 − r² 이다. 예시 '1/(5 − 4 cos t) 의 적분'의 피적분함수의 3 배는 r = 1/2 인 이 포아송 핵 (1 − r²)/(1 − 2r cos φ + r²) 이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

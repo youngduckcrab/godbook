@@ -10,13 +10,13 @@ summary: "닫힌 공 C(a, r) 가 정칙함수 f 의 정의역에 들고 그 안�
 requires: [zeros-of-holomorphic-functions, finitely-many-zeros-in-a-closed-disk, finite-set, number-of-elements-is-unique, disjoint-union-count, cartesian-product, finite-sum-of-reals, real-number-arithmetic, mathematical-induction, complex-number, complex-field, modulus-of-complex-number, power-of-a-complex-number, complex-plane-as-metric-space, open-set-in-metric-space, complex-derivative, complex-derivative-rules, complex-polynomial-function]
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.4절 Counting zeros and poles, 5.4.1 소절 The argument principle, Theorem 5.4.1 과 그 뒤 문단 (p.136); 5.4.3 소절 Hurwitz's theorem, Theorem 5.4.6 의 증명 뒤 문단 (p.142)"
+    loc: "5.4절 Counting zeros and poles, 5.4.1 소절 The argument principle, Theorem 5.4.1 과 그 뒤 문단 (p.136); 5.4.2 소절 Rouché's theorem, Example 5.4.4 (p.141); 5.4.3 소절 Hurwitz's theorem, Theorem 5.4.6 의 증명 뒤 문단 (p.142)"
     checked: original
-    note: "출처 Theorem 5.4.1(p.136)은 영점을 'z_1, …, z_n denote the zeros of f counted with multiplicity' 로 늘어놓고, 바로 뒤 문단에서 중복도 m 인 영점은 m 번 되풀이해 적는다는 뜻이라고 하며 z²(z − 1)³ 의 영점을 0, 0, 1, 1, 1 로 적는다. 출처는 이 개수에 기호를 붙이지 않고, 루셰 정리(Theorem 5.4.2, p.139)에서 감는 수가 1 인 점의 집합 V 에 있는 영점의 개수를 N_f 로 쓴다. 이 항목은 되풀이해 적은 열 대신 순서쌍 (z, j) 의 집합 M(f; a, r) 를 두고 그 원소의 개수로 정의하므로, 영점을 늘어놓는 차례에 상관없이 하나로 정해진다는 것이 정의에서 나온다. 중복도의 합과 같다는 것은 (1)이다. N(f; a, r) 는 출처의 N_f 에 원판의 중심과 반지름을 함께 적은 꼴이다. 예시 '중복도 2 인 영점이 있는 다항함수'는 이 쪽의 z²(z − 1)³ 와 같은 발상(중복도가 2 이상인 영점을 중복도만큼 센다)이다. 반례 '원 위에 있는 영점'은 출처 p.142 의 문단(Theorem 5.4.6 의 증명 뒤)이 f(z) = z − 1 은 단위원 위에서 0 이지만 단위 원판 안에서는 0 이 아니라고 적는 것과 같은 대상이다."
+    note: "출처 Theorem 5.4.1(p.136)은 영점을 'z_1, …, z_n denote the zeros of f counted with multiplicity' 로 늘어놓고, 바로 뒤 문단에서 중복도 m 인 영점은 m 번 되풀이해 적는다는 뜻이라고 하며 z²(z − 1)³ 의 영점을 0, 0, 1, 1, 1 로 적는다. 출처는 이 개수에 기호를 붙이지 않고, 루셰 정리(Theorem 5.4.2, p.139)에서 감는 수가 1 인 점의 집합 V 에 있는 영점의 개수를 N_f 로 쓴다. 이 항목은 되풀이해 적은 열 대신 순서쌍 (z, j) 의 집합 M(f; a, r) 를 두고 그 원소의 개수로 정의하므로, 영점을 늘어놓는 차례에 상관없이 하나로 정해진다는 것이 정의에서 나온다. 중복도의 합과 같다는 것은 (1)이다. N(f; a, r) 는 출처의 N_f 에 원판의 중심과 반지름을 함께 적은 꼴이다. 예시 '중복도 2 인 영점이 있는 다항함수'는 이 쪽의 z²(z − 1)³ 와 같은 발상(중복도가 2 이상인 영점을 중복도만큼 센다)이다. 반례 '원 위에 있는 영점'은 출처 p.142 의 문단(Theorem 5.4.6 의 증명 뒤)이 f(z) = z − 1 은 단위원 위에서 0 이지만 단위 원판 안에서는 0 이 아니라고 적는 것과 같은 대상이고, (4)의 (ii)의 둘째 문장에서 c = 1, b = 1, m = 1 인 경우이다. 출처 Example 5.4.4(p.141)는 zⁿ 이 원판 Δ_{1+ε}(0) 에 영점을 n 개 갖는다고 적는다. 이것은 (4)의 (i)에서 c = 1, b = 0, m = n 인 경우이다."
   - ref: beck-first-course-complex-analysis
-    loc: "The Argument Principle 절, Theorem argprinc, source/sec_argprinc.ptx:106–119"
+    loc: "Argument Principle and Rouché's Theorem 절, Theorem argprinc, source/sec_argprinc.ptx:106–119; Example roucheexample, source/sec_argprinc.ptx:212–248"
     checked: original
-    note: "출처 Theorem argprinc(112–115줄)는 Z(f, γ) 를 'the number of zeros of f inside γ counted according to multiplicity' 로 쓴다. 'inside γ' 는 양의 방향의 단순 닫힌 경로의 안쪽이다. 이 항목은 원판 B(a, r) 에서만 센다."
+    note: "출처 Theorem argprinc(112–115줄)는 Z(f, γ) 를 'the number of zeros of f inside γ counted according to multiplicity' 로 쓴다. 'inside γ' 는 양의 방향의 단순 닫힌 경로의 안쪽이다. 이 항목은 원판 B(a, r) 에서만 센다. 출처 Example roucheexample(sec_argprinc.ptx:212–248)은 z⁵ 이 원점에 중복도 5 인 근 하나만 가지므로 Z(z⁵, C[0, 2]) = 5 라고 적는다. 이것은 (4)의 (i)에서 c = 1, b = 0, m = 5 인 경우이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08
