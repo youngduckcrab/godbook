@@ -11,13 +11,13 @@ requires: [prime-number, well-ordering-principle, even-and-odd, mathematical-ind
 proof: full
 sources:
   - ref: oi-wiki-continued-fraction-pell
-    loc: "连分数, 误差估计 소절, continued-fraction.md:517–557; 用渐近分数逼近实数 소절, 597–619"
+    loc: "连分数, 误差估计 소절, continued-fraction.md:517–557; 用渐近分数逼近实数 소절, 597–619, Hurwitz 定理, 621–693"
     checked: original
-    note: "517–528행의 误差 명제는 1/(q_k(q_k + q_{k+1})) ≤ |x − p_k/q_k| ≤ 1/(q_k q_{k+1}) ≤ 1/q_k² 을 진술하고, 증명(530–557행)은 1 ≤ a_{k+1} ≤ r_{k+1} ≤ a_{k+1} + 1 과 q_{k+1} = a_{k+1}q_k + q_{k−1} 로 어림한다. 이 항목의 (1)은 같은 어림의 두 끝을 a_{k+1} 과 q_k 만으로 다시 적은 것이다. 601–608행의 Dirichlet 정리는 무리수 x 에 |x − p/q| < 1/q² 인 기약분수가 무한히 많다고 진술하고, 610–617행의 증명은 모든 수렴분수가 이 부등식을 만족한다는 것으로 끝낸다. 이 항목의 (3)이 같은 결론을 '모든 N 에 분모가 N 이상인 것이 있다' 꼴로 진술하며, 수렴분수가 서로 다르다는 것을 (2)로 보인다."
+    note: "517–528행의 误差 명제는 1/(q_k(q_k + q_{k+1})) ≤ |x − p_k/q_k| ≤ 1/(q_k q_{k+1}) ≤ 1/q_k² 을 진술하고, 증명(530–557행)은 1 ≤ a_{k+1} ≤ r_{k+1} ≤ a_{k+1} + 1 과 q_{k+1} = a_{k+1}q_k + q_{k−1} 로 어림한다. 이 항목의 (1)은 같은 어림의 두 끝을 a_{k+1} 과 q_k 만으로 다시 적은 것이다. 601–608행의 Dirichlet 정리는 무리수 x 에 |x − p/q| < 1/q² 인 기약분수가 무한히 많다고 진술하고, 610–617행의 증명은 모든 수렴분수가 이 부등식을 만족한다는 것으로 끝낸다. 이 항목의 (3)이 같은 결론을 '모든 N 에 분모가 N 이상인 것이 있다' 꼴로 진술하며, 수렴분수가 서로 다르다는 것을 (2)로 보인다. 621–693행의 Hurwitz 정리는 그 증명의 뒷부분(679–693행)에서 황금비 φ = (√5 + 1)/2 에 대하여 C > √5 이면 |φ − p/q| < 1/(Cq²) 인 기약분수가 유한 개뿐임을 보인다. 확인 질문 '황금비 $\\alpha$에서 (1)은 무엇이 되는가?' 는 같은 대상을 다루며, 큰 항이 없어 1/q_n² 보다 훨씬 가까운 수렴분수가 없다는 같은 쪽의 결론을 (1)로 본다."
   - ref: stein-elementary-number-theory
-    loc: 5.3절 Infinite Continued Fractions, Theorem 5.3.10 의 증명 (p.106), Corollary 5.3.11 (p.107); 5.6절 Recognizing Rational Numbers (p.115)
+    loc: 5.3절 Infinite Continued Fractions, Theorem 5.3.10 의 증명 (p.106), Corollary 5.3.11 (p.107); 5.6절 Recognizing Rational Numbers (p.115); 5.3절, Example 5.3.2 (p.102)
     checked: original
-    note: "Corollary 5.3.11(p.107)은 |x − p_m/q_m| < 1/(q_m q_{m+1}) 을 진술하고, Theorem 5.3.10 의 증명(p.106)은 그 분모를 q_m(a_{m+1}q_m + q_{m−1}) 로 적는다. 이 항목의 (1)의 위 끝은 q_{m+1} ≥ a_{m+1}q_m 으로 이것을 줄인 것이다. 5.6절(p.115)은 유리수를 알아보려면 큰 항 a_n 앞에서 연분수를 자르라고 하며 그 까닭을 '연분수의 꼬리는 많아야 1/a_n' 이라고 적는다. 큰 다음 항이 작은 오차를 준다는 (1)의 위 끝과 같은 발상이다."
+    note: "Corollary 5.3.11(p.107)은 |x − p_m/q_m| < 1/(q_m q_{m+1}) 을 진술하고, Theorem 5.3.10 의 증명(p.106)은 그 분모를 q_m(a_{m+1}q_m + q_{m−1}) 로 적는다. 이 항목의 (1)의 위 끝은 q_{m+1} ≥ a_{m+1}q_m 으로 이것을 줄인 것이다. 5.6절(p.115)은 유리수를 알아보려면 큰 항 a_n 앞에서 연분수를 자르라고 하며 그 까닭을 '연분수의 꼬리는 많아야 1/a_n' 이라고 적는다. 큰 다음 항이 작은 오차를 준다는 (1)의 위 끝과 같은 발상이다. Example 5.3.2(p.102)는 (1 + √5)/2 의 연분수 전개를 계산해 모든 항이 1 이라고 적으며, 확인 질문 '황금비 $\\alpha$에서 (1)은 무엇이 되는가?' 가 쓰는 사실과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

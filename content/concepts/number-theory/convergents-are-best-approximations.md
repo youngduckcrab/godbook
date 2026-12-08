@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "868–869행의 정리는 둘째 종류의 최선 근사가 모두 수렴분수이고 수렴분수가 모두 둘째 종류의 최선 근사라고 진술하며, 이 항목의 (2), (4)와 같은 내용이다. 증명의 앞부분(871–890행)은 둘째 종류의 최선 근사가 첫째 종류의 최선 근사이므로 중간 분수 가운데 수렴분수가 아닌 것만 배제하면 된다는 길로 가고, 이 항목의 (4)는 중간 분수를 쓰지 않고 (1)의 부등식과 가장 작은 m 으로 증명한다. 뒷부분(892–915행)은 p = λp_k + μp_{k−1}, q = λq_k + μq_{k−1} 인 정수 λ, μ 를 Cramer 법칙으로 잡고 λ, μ 의 부호와 q_kx − p_k, q_{k−1}x − p_{k−1} 의 부호로 |qx − p| > |q_kx − p_k| 를 얻으며, 이 항목의 (1)의 증명은 같은 발상을 p_n, p_{n+1} 로 적은 것이다. 892행은 반정수를 제외하면 k > 0 이라 가정해도 된다고 적는데, 무리수 x 에서도 a_1 = 1 이면 c_0 은 최선 근사가 아니다. 이 항목의 (3)이 그 경우를 따로 진술한다."
   - ref: stein-elementary-number-theory
-    loc: 5.2절 Finite Continued Fractions, SAGE Example 5.2.6 뒤의 문단 (p.97)
+    loc: 5.2절 Finite Continued Fractions, SAGE Example 5.2.6 뒤의 문단 (p.97); 5.3절, Example 5.3.2 (p.102); 5.5절 Quadratic Irrationals, Definition 5.5.1 뒤의 문단 (p.111)
     checked: original
-    note: "p.97 은 '뒤에서 보겠지만' 연분수의 수렴분수가 그 값의 best rational approximations 라고 적는다. 책 전체를 'best', 'approximation', 'closer/closest' 로 찾은 범위에서 이 사실을 언급하는 곳은 p.97 의 이 문장뿐이고, 증명은 없다."
+    note: "p.97 은 '뒤에서 보겠지만' 연분수의 수렴분수가 그 값의 best rational approximations 라고 적는다. 책 전체를 'best', 'approximation', 'closer/closest' 로 찾은 범위에서 이 사실을 언급하는 곳은 p.97 의 이 문장들뿐이고(p.95 와 p.103 은 수렴분수를 'good rational approximations' 라 적는다), 증명은 없다. p.111 은 √2 의 연분수가 [1, 2, 2, 2, …] 라고 적으며, 예시 '$\\sqrt{2}$의 최선 근사' 와 같은 대상이다. Example 5.3.2(p.102)는 (1 + √5)/2 의 항이 모두 1 임을 계산하며, 반례 '황금비의 $0$번째 수렴분수' 와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

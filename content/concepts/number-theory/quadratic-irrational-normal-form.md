@@ -11,13 +11,13 @@ requires: [prime-number, well-ordering-principle, even-and-odd, real-number-arit
 proof: full
 sources:
   - ref: oi-wiki-continued-fraction-pell
-    loc: "连分数, 循环连分数 절, 定理（Lagrange）의 증명, continued-fraction.md:1388–1404; 二次无理数的余项递推公式, continued-fraction.md:1474–1490"
+    loc: "连分数, 循环连分数 절, 定理（Lagrange）의 증명, continued-fraction.md:1388–1404; 二次无理数的余项递推公式, continued-fraction.md:1474–1490; Pell 方程, PQa 算法 소절, pell-equation.md:139–153"
     checked: original
-    note: "출처는 라그랑주 정리의 증명 첫머리(1388–1404행)에서 이차 무리수를 정수 P₀, Q₀, D 와 Q₀ | D − P₀² 로 (P₀ + √D)/Q₀ 꼴로 쓸 수 있다고 하고, a + b√D′ 를 p_a/q_a + (p_b/q_b)√D′ 로 쓴 뒤 분자와 분모에 q_a q_b 와 그 제곱을 곱해 P = p_a q_a q_b², Q = (q_a q_b)², D = Q p_b² q_a² D′ 로 두는 방법을 적는다(b < 0 이면 P 와 Q 의 부호를 바꾼다). 이 항목의 (1)은 그 대신 이차식의 계수로 바로 (−b, 2a, b² − 4ac) 를 잡고, (2)는 이미 (P + √D)/Q 꼴인 수의 분자와 분모에 |Q| 를 곱한다. 출처는 D 를 정수라고만 적고 D 가 제곱수가 아니라는 것은 적지 않는다. 1474–1490행은 이 꼴을 이차 무리수의 완전몫의 점화 공식의 출발점으로 다시 적는다."
+    note: "출처는 라그랑주 정리의 증명 첫머리(1388–1404행)에서 이차 무리수를 정수 P₀, Q₀, D 와 Q₀ | D − P₀² 로 (P₀ + √D)/Q₀ 꼴로 쓸 수 있다고 하고, a + b√D′ 를 p_a/q_a + (p_b/q_b)√D′ 로 쓰고 분모 q_a q_b 로 모은 뒤 분자와 분모에 q_a q_b 를 한 번 더 곱해 P = p_a q_a q_b², Q = (q_a q_b)², D = Q p_b² q_a² D′ 로 두는 방법을 적는다(b < 0 이면 P 와 Q 의 부호를 바꾼다). 이 항목의 (1)은 그 대신 이차식의 계수로 바로 (−b, 2a, b² − 4ac) 를 잡고, (2)는 이미 (P + √D)/Q 꼴인 수의 분자와 분모에 |Q| 를 곱한다. 이 증명(1388–1392행)은 D 를 정수라고만 적는다. pell-equation.md 의 PQa 算法 소절(143–153행)은 정수 P₀, Q₀, D 에 Q₀ ≠ 0, D > 0 이고 완전제곱수가 아니며 P₀² ≡ D (mod Q₀) 라는 조건을 두고 (P₀ + √D)/Q₀ 에서 점화식을 시작하며, 이 조건은 이 항목의 (1)의 조건과 같다. 1474–1490행은 이 꼴을 이차 무리수의 완전몫의 점화 공식의 출발점으로 다시 적는다."
   - ref: stein-elementary-number-theory
-    loc: 5.5절 Quadratic Irrationals, Theorem 5.5.5 의 (⇐) 증명 (pp.113–114)
+    loc: 5.5절 Quadratic Irrationals, Theorem 5.5.5 의 (⇐) 증명 (pp.113–114); 5.5.1 소절, Example 5.5.4 (p.112)
     checked: original
-    note: "출처의 Theorem 5.5.5 의 (⇐) 증명은 이 꼴을 쓰지 않고, 완전몫 rₙ 이 만족하는 정수 계수 이차식 Aₙrₙ² + Bₙrₙ + Cₙ = 0 의 계수 (Aₙ, Bₙ, Cₙ) 가 유한 개라는 것으로 한다. 판별식이 Bₙ² − 4AₙCₙ = b² − 4ac 로 모든 n 에서 같다는 것(p.113)은 이 항목의 (3)의 꼴에서 D 가 바뀌지 않는다는 것과 같은 구실을 한다."
+    note: "출처의 Theorem 5.5.5 의 (⇐) 증명은 이 꼴을 쓰지 않고, 완전몫 rₙ 이 만족하는 정수 계수 이차식 Aₙrₙ² + Bₙrₙ + Cₙ = 0 의 계수 (Aₙ, Bₙ, Cₙ) 가 유한 개라는 것으로 한다. 판별식이 Bₙ² − 4AₙCₙ = b² − 4ac 로 모든 n 에서 같다는 것(p.113)은 이 항목의 (3)의 꼴에서 D 가 바뀌지 않는다는 것과 같은 구실을 한다. Example 5.5.4(p.112)는 2α² − 2α − 1 = 0 을 풀어 α = (1 + √3)/2 를 얻으며, 확인 질문 '$\\alpha = \\dfrac{1 + \\sqrt{3}}{2}$를 근으로 갖는 정수 계수 이차식은?' 과 같은 수와 같은 이차식이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08
