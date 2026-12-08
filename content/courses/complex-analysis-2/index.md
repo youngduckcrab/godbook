@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, abstract-algebra, linear-algebra-2, complex-numbers, complex-analysis, improper-integrals]
 status: in-progress
 planned_units:
-  - 로랑 급수
   - 고립 특이점
   - 유수와 유수 정리
   - 유수로 하는 실적분
