@@ -5,6 +5,9 @@ concepts:
   - polynomial-of-linear-map-over-a-field
   - basis-of-quotient-of-polynomial-ring
   - companion-matrix
+  - module-of-a-linear-map
+  - similarity-and-isomorphism-of-modules
+  - characteristic-matrix-presents-the-module
 ---
 
 이 단원은 선형대수 4 강의 1단원의 [[polynomial-of-linear-map|선형사상과 행렬에 다항식 대입하기]]와 3단원의 [[minimal-polynomial-of-linear-map|최소다항식]], 추상대수 강의의 [[quotient-ring|몫환]], 다항식환과 체 강의 2단원의 [[division-algorithm-for-polynomials|다항식의 나눗셈 정리]], 다항식환과 체 강의 4단원의 체 위의 벡터공간과 복소 선형대수 강의 1단원의 체 위의 행렬을 씁니다. 이 단원의 세 항목은 가군을 쓰지 않습니다.
@@ -14,3 +17,5 @@ concepts:
 [[basis-of-quotient-of-polynomial-ring|다항식으로 나눈 몫환의 기저]]는 영이 아닌 $f \in F[X]$로 나눈 몫환 $F[X]/fF[X]$를 $F$ 위의 벡터공간으로 보고, 나머지로 바꾸는 나눗셈 정리로 $1, X, \dots, X^{n-1}$의 잉여류가 기저임을 보입니다. 여기에는 $f$가 기약이라는 가정이 들지 않습니다. $h$를 곱하는 사상 $\mu_h$는 $X$를 곱하는 사상 $\mu_X$에 $h$를 대입한 것이고, $\mu_X$를 영으로 보내는 다항식은 정확히 $f$의 배수입니다. $f$가 모닉이면 계수를 위에서부터 잘라 만든 호너 기저도 기저이고, 그 기저 위에서는 $X$를 곱하는 일이 한 칸 옮기기와 마지막 기저 벡터의 배로 적힙니다.
 
 [[companion-matrix|체 위의 동반행렬]]은 그 계산을 행렬로 적은 것입니다. 마지막 행에 $f$의 계수의 부호를 바꿔 적은 $C_f$는 호너 기저에 관한 $\mu_X$의 행렬이므로, 몫환에서 본 사실이 그대로 $C_f$의 사실이 됩니다. $\det(XI_n - C_f) = f$이고, $g(C_f) = O$인 것은 $f$가 $g$를 나눌 때이며, $e_n$에 $C_f$의 거듭제곱을 곱한 것들이 $F^n$의 기저입니다. 행렬의 꼴은 상미분방정식 입문 강의에서 $n$계 방정식을 연립 방정식으로 바꿀 때 쓴 동반행렬과 같고, 실수일 때 그것과 같은 행렬이라는 것을 진술합니다.
+
+이제 가군으로 돌아갑니다. [[module-of-a-linear-map|선형사상이 정하는 가군]]은 벡터공간 $V$ 위의 선형사상 $T$로 $f$와 $v$의 스칼라배를 $f(T)v$로 정해 $F[X]$-가군 $V_T$를 만들고, 행렬 $A$에는 $F^n_A$를 둡니다. 거꾸로 모든 $F[X]$-가군은 상수배로 본 벡터공간과 $X$를 곱하는 사상의 짝이고, 몫가군 $F[X]/fF[X]$에서 $X$를 곱하는 사상은 위의 $\mu_X$입니다. 부분가군은 $T$-불변 부분공간, 준동형은 $T$와 $S$를 맞바꾸는 선형사상, 소멸 아이디얼은 $I_T$가 됩니다. [[similarity-and-isomorphism-of-modules|닮음과 가군의 동형]]은 두 행렬이 닮은 것이 정확히 두 행렬이 정하는 가군이 동형일 때라는 것을 보이고, 그래서 $F^n_A$가 $F[X]/fF[X]$와 동형이면 $A$는 동반행렬 $C_f$와 닮았습니다. [[characteristic-matrix-presents-the-module|XIₙ − A 의 여핵]]은 다항식 성분의 행렬 $XI_n - A$가 $F^n_A$를 제시한다는 것을 보입니다. 그래서 5단원의 스미스 표준형을 $XI_n - A$에 쓰면 $F^n_A$가 $F[X]/d_iF[X]$들의 직합으로 읽히고, 두 행렬이 닮았는지는 두 스미스 표준형을 비교해 판정합니다. 닮은 행렬의 특성다항식이 같다는 것도 여기서 모든 체에 대해 나옵니다.
