@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, abstract-algebra, linear-algebra-2, complex-numbers, complex-analysis, improper-integrals]
 status: in-progress
 planned_units:
-  - 유수로 하는 실적분
   - 편각 원리, 루셰 정리, 열린 사상 정리
 ---
 
