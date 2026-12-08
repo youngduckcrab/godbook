@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, combinatorics-and-graphs, polynomials-fields-and-galois, ring-theory-2]
 status: in-progress
 planned_units:
-  - 순순환 연분수와 √d
   - 펠 방정식
 ---
 
