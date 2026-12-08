@@ -11,13 +11,13 @@ requires: [annulus, cauchy-theorem-for-star-shaped-sets, cauchy-theorem-on-annul
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "4.4절 Laurent series, Theorem 4.4.2 의 증명 (p.105); 4.1절 연습문제 4.1.8 (p.96)"
+    loc: "4.4절 Laurent series, Theorem 4.4.2 의 증명 (p.105); 4.1절 연습문제 4.1.6, 4.1.8 (p.96); 4.2절 Homology versions of Cauchy, Theorem 4.2.2 와 그 증명, Exercise 4.2.1 (pp.97–98)"
     checked: original
-    note: "출처는 Theorem 4.4.2 의 증명(p.105)에서 r₁ < s₁ < |z − p| < s₂ < r₂ 인 점 z 에 대해 순환 Γ = ∂Δ_{s₂}(p) − ∂Δ_{s₁}(p) 를 두고, 구멍 안의 점과 바깥의 점에서 n(Γ; q) = 0 이라는 것을 보인 뒤 호몰로지판 코시 적분 공식(Theorem 4.2.2)으로 f(z) = (2πi)⁻¹∫_{∂Δ_{s₂}(p)} f(ζ)/(ζ − z) dζ − (2πi)⁻¹∫_{∂Δ_{s₁}(p)} f(ζ)/(ζ − z) dζ 를 얻는다. 이것이 이 항목의 (1)이다. 출처의 연습문제 4.1.8(p.96)은 같은 순환 Γ 에 대해 감는 수가 구멍 안에서 0, 두 원 사이에서 1, 바깥 원 밖에서 0 임을 보이라고 한다. 이 항목의 (2)는 감는 수 대신 두 원 위의 적분이 같다는 것으로 같은 0 을 얻는다. 이 항목은 감는 수를 쓰지 않고, 차분몫을 채운 함수에 모레라 정리와 원환 영역의 코시 정리를 쓴다."
+    note: "출처는 Theorem 4.4.2 의 증명(p.105)에서 r₁ < s₁ < |z − p| < s₂ < r₂ 인 점 z 에 대해 순환 Γ = ∂Δ_{s₂}(p) − ∂Δ_{s₁}(p) 를 두고, 구멍 안의 점과 바깥의 점에서 n(Γ; q) = 0 이라는 것을 보인 뒤 호몰로지판 코시 적분 공식(Theorem 4.2.2)으로 f(z) = (2πi)⁻¹∫_{∂Δ_{s₂}(p)} f(ζ)/(ζ − z) dζ − (2πi)⁻¹∫_{∂Δ_{s₁}(p)} f(ζ)/(ζ − z) dζ 를 얻는다. 이것이 이 항목의 (1)이다. 출처의 연습문제 4.1.8(p.96)은 같은 순환 Γ 에 대해 감는 수가 구멍 안에서 0, 두 원 사이에서 1, 바깥 원 밖에서 0 임을 보이라고 한다. 이 항목의 (2)는 감는 수 대신 두 원 위의 적분이 같다는 것으로 같은 0 을 얻는다. 이 항목은 감는 수를 쓰지 않고, 차분몫을 채운 함수에 모레라 정리와 원환 영역의 코시 정리를 쓴다. 출처 Theorem 4.2.2 의 증명(p.97)도 ζ ≠ z 에서 (f(ζ) − f(z))/(ζ − z), ζ = z 에서 f′(ζ) 인 함수 g(ζ, z) 를 쓰고, Exercise 4.2.1(p.97)은 그것이 연속이고 z 에 대해 정칙임을 보이게 한다. 차분몫을 채운 함수를 쓴다는 점에서 이 항목의 증명과 같은 발상이다(출처는 그 뒤 리우빌 정리를 쓴다). 예시 '상수함수 1 로 본 세 경우'의 I_f(w) 는 f = 1 이므로 순환 ∂Δ_{r₂}(0) − ∂Δ_{r₁}(0) 의 w 에 대한 감는 수이고, 세 값 1, 0, 0 은 출처 Exercise 4.1.8(p.96)의 결론과 같다. 그 계산에 쓰는 원 하나 위의 값(안이면 2πi, 밖이면 0)은 출처 Exercise 4.1.6(p.96)과 같은 내용이다."
   - ref: beck-first-course-complex-analysis
-    loc: "Laurent Series 절, Theorem holomorphiclaurent 의 증명, source/sec_LaurentSeries.ptx:219–237"
+    loc: "Laurent Series 절, Theorem holomorphiclaurent 의 증명, source/sec_LaurentSeries.ptx:219–237; Cauchy's Integral Formula 절의 Theorem cauchyformula, source/sec_CIF.ptx:257–272"
     checked: original
-    note: "출처는 Theorem holomorphiclaurent 의 증명 첫머리(sec_LaurentSeries.ptx:219–237)에서 R₁ < r₁ < |z − z₀| < r₂ < R₂ 인 z 에 대해 f(z) 를 큰 원 위의 적분에서 작은 원 위의 적분을 뺀 것의 (2πi)⁻¹ 배로 쓴다. 출처는 이 식을 g(w) = (f(w) − f(z))/(w − z) 에 코시 정리를 쓰는 앞 장의 논법으로 정당화한다. 이 항목의 (1)과 같은 식이고, 이 항목은 그 코시 정리 자리에 원환 영역의 코시 정리를 쓴다."
+    note: "출처는 Theorem holomorphiclaurent 의 증명 첫머리(sec_LaurentSeries.ptx:219–237)에서 R₁ < r₁ < |z − z₀| < r₂ < R₂ 인 z 에 대해 f(z) 를 큰 원 위의 적분에서 작은 원 위의 적분을 뺀 것의 (2πi)⁻¹ 배로 쓴다. 출처는 이 식을 그림 laurentfig 의 닫힌 경로 γ(바깥 원, 반지름 방향의 선분을 두 방향으로, 안쪽 원을 반대 방향으로)에 Cauchy's Integral Formula(cauchyformula, sec_CIF.ptx:257 — 양의 방향의 단순 닫힌 경로 γ ∼_G 0 의 안쪽 점에서의 공식)를 쓰고 γ 위의 적분을 두 원 위의 적분의 차로 써서 얻는다. 이 항목의 (1)과 같은 식이고, 이 항목은 그 자리에 차분몫을 채운 함수와 원환 영역의 코시 정리를 쓴다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자 확인(독립 검토 없음). 출처 메모의 틀린 부정 주장 1건, 경계 경우에서 거짓인 설명 문장, 근거 번호 인용을 고침"
 added: 2026-12-08

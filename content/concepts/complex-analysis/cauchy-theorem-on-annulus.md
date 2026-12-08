@@ -11,9 +11,9 @@ requires: [annulus, archimedean-property, cauchy-theorem-for-star-shaped-sets, c
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "4.4절 Laurent series, Theorem 4.4.2 (p.104) 와 그 증명 (p.105–106)"
+    loc: "3.1절 Line integrals, Example 3.1.4 (pp.53–54); 3.2절 Starter versions of Cauchy, Theorem 3.2.15 와 그 증명 (pp.69–70), Exercise 3.2.22 (p.70); 4.4절 Laurent series, Theorem 4.4.2 (p.104) 와 그 증명 (p.105–106)"
     checked: original
-    note: "출처 Theorem 4.4.2(p.104)는 원환 ann(p; r₁, r₂) 위의 정칙함수의 로랑 계수를 c_n = (2πi)⁻¹∫_γ f(z)/(z − p)^{n+1} dz 로 주고, γ 는 r₁ < s < r₂ 인 반지름 s 의 원 어느 것이어도 된다고 적는다. n = −1 이면 이 공식의 오른쪽이 (2πi)⁻¹∫_γ f 이므로, 이것이 s 에 무관하다는 것이 이 항목의 (1)과 같은 내용이다. 출처는 증명의 끝(p.106)에서 순환 ∂Δ_s(p) − ∂Δ_{s₁}(p) 가 원환에서 0 과 호몰로지라는 것과 호몰로지판 코시 정리(Theorem 4.2.3)로 두 원 위의 f(z)/(z − p)^{n+1} 의 적분이 같다는 것을 얻는다. 이 항목은 감는 수와 호몰로지를 쓰지 않고, 띠를 부채꼴 조각으로 잘라 조각마다 원판의 코시 정리를 쓴다."
+    note: "출처 Theorem 4.4.2(p.104)는 원환 ann(p; r₁, r₂) 위의 정칙함수의 로랑 계수를 c_n = (2πi)⁻¹∫_γ f(z)/(z − p)^{n+1} dz 로 주고, γ 는 r₁ < s < r₂ 인 반지름 s 의 원 어느 것이어도 된다고 적는다. n = −1 이면 이 공식의 오른쪽이 (2πi)⁻¹∫_γ f 이므로, 이것이 s 에 무관하다는 것이 이 항목의 (1)과 같은 내용이다. 출처는 증명의 끝(p.106)에서 순환 ∂Δ_s(p) − ∂Δ_{s₁}(p) 가 원환에서 0 과 호몰로지라는 것과 호몰로지판 코시 정리(Theorem 4.2.3)로 두 원 위의 f(z)/(z − p)^{n+1} 의 적분이 같다는 것을 얻는다. 이 항목은 감는 수와 호몰로지를 쓰지 않고, 띠를 부채꼴 조각으로 잘라 조각마다 원판의 코시 정리를 쓴다. 출처 Theorem 3.2.15(원판의 코시 적분 공식)의 증명(pp.69–70)은 큰 원 γ 와 그 안의 작은 원 α 사이를 두 선분으로 잘라 닫힌 경로 c₁, c₂ 를 만들고(c₁ + c₂ = γ − α), 각각이 별 모양 영역 안에 있다는 것과 별 모양 영역의 코시 정리(Theorem 3.2.13)로 γ 와 α 위의 적분이 같다는 것을 얻는다. Exercise 3.2.22(p.70)는 그 자르기를 명시하게 한다. 이 항목의 증명은 두 원 사이를 조각으로 잘라 조각마다 코시 정리를 쓴다는 점에서 이것과 같은 발상이다. 예시 '중심을 빼면 정칙인 함수의 거듭제곱'의 계산은 출처 Example 3.1.4(pp.53–54, 중심 0 인 원 위의 zⁿ 의 적분이 n = −1 이면 2πi, 아니면 0)와 같고, 출처도 그 끝(p.54)에서 값이 r 에 따르지 않는다고 적는다."
   - ref: beck-first-course-complex-analysis
     loc: "Laurent Series 절, Theorem holomorphiclaurent 와 그 뒤 문단, source/sec_LaurentSeries.ptx:195–218, 그 증명, 219–311"
     checked: original

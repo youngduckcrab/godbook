@@ -11,13 +11,13 @@ requires: [annulus, cauchy-theorem-for-star-shaped-sets, cauchy-theorem-on-annul
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "3.1절 연습문제 3.1.3 (p.54); 4.4절 연습문제 4.4.5 (p.108); 5.2.2절 Singularities and the Laurent series (p.128); 5.3절 연습문제 5.3.4 (p.135)"
+    loc: "3.1절 연습문제 3.1.3 (p.54); 3.2절 연습문제 3.2.6 (p.62); 4.4절 정리 뒤 e^{1/z} 의 로랑 급수 (p.107), 연습문제 4.4.5 (p.108); 5.2.1절 Types of singularities and Riemann extension (p.125); 5.2.2절 Singularities and the Laurent series (p.128); 5.3절 연습문제 5.3.4 (p.135)"
     checked: original
-    note: "(1)처럼 정칙이 아닌 점으로 평면을 원환 영역들로 나누는 것은 출처 연습문제 4.4.5(p.108: 1/((z − 1)(z − 2)) 를 ann(0; 0, 1), ann(0; 1, 2), ann(0; 2, ∞) 에서 로랑 급수로 전개하기)와 같은 발상이다. (2)의 exp(1/z) 는 출처 5.2.2절(p.128)이 진성 특이점의 첫 예로 드는 함수이고, 출처 연습문제 5.3.4(p.135)는 모든 정수 n 에서 단위원 위의 zⁿ exp(1/z) 의 적분을 구하게 한다. (3)처럼 정칙이 아닌 함수의 원 위의 적분을 구하는 것은 출처 연습문제 3.1.3(p.54: 반지름 r 인 원 위의 z̄ⁿ 의 적분)과 같은 발상이다. 원 위의 z̄ 는 r²/z 이므로, n = 1 의 값 2πi r² 은 (3)의 |z|/z 처럼 r 에 따라 바뀐다."
+    note: "(1)처럼 정칙이 아닌 점으로 평면을 원환 영역들로 나누는 것은 출처 연습문제 4.4.5(p.108: 1/((z − 1)(z − 2)) 를 ann(0; 0, 1), ann(0; 1, 2), ann(0; 2, ∞) 에서 로랑 급수로 전개하기)와 같은 발상이다. (2)의 exp(1/z) 는 출처가 4.4절(p.107)에서 로랑 급수의 예로 들고, 5.2.1절(p.125)에서 진성 특이점의 예로 들며, 5.2.2절(p.128)에서 진성 특이점의 예로 누구나 먼저 떠올리는 함수라고 적는 함수이고, 출처 연습문제 5.3.4(p.135)는 모든 정수 n 에서 단위원 위의 zⁿ exp(1/z) 의 적분을 구하게 한다. (3)처럼 정칙이 아닌 함수의 원 위의 적분을 구하는 것은 출처 연습문제 3.1.3(p.54: 반지름 r 인 원 위의 z̄ⁿ 의 적분)과 같은 발상이다. 원 위의 z̄ 는 r²/z 이므로, n = 1 의 값 2πi r² 은 (3)의 |z|/z 처럼 r 에 따라 바뀐다. (4)의 원시함수가 없다는 결론은 a = 0 에서 출처 연습문제 3.2.6(p.62: Example 3.1.4 로 1/z 가 ℂ ∖ {0} 에서 원시함수를 갖지 않음을 보이기)과 같다."
   - ref: beck-first-course-complex-analysis
-    loc: "4장 연습문제 ex_partfracint, source/exercises-chap4.ptx:776–797, 같은 장 연습문제 ex_funints 의 두 문항, 838–859; Laurent Series 절, source/sec_LaurentSeries.ptx:163–174"
+    loc: "4장 연습문제 ex_partfracint, source/exercises-chap4.ptx:776–797, 같은 장 연습문제 ex_funints 의 두 문항, 838–861; 5장 연습문제 ex_5_2, source/exercises-chap5.ptx:262–271; Laurent Series 절, source/sec_LaurentSeries.ptx:6–30, 46–53, 163–174"
     checked: original
-    note: "(1)의 부분분수 계산은 출처 연습문제 ex_partfracint(exercises-chap4.ptx:776–797: 반지름 r = 1, 3, 5 인 원 C[0, r] 위의 1/(z² − 2z − 8) 의 적분을 부분분수로 구하기)와 같은 발상이고, 출처 연습문제 ex_funints 의 두 문항(838–859: C[0, 2] 와 C[0, 4] 위의 exp(z)/(z(z − 3)) 의 적분)은 (1)과 같이 3 을 사이에 둔 두 원에서 값을 비교한다. 출처는 Laurent Series 절에서 SageMath 가 exp(1/z) 의 로랑 급수를 내지 못한다는 예(sec_LaurentSeries.ptx:163–174)로 (2)의 함수를 든다."
+    note: "(1)의 부분분수 계산은 출처 연습문제 ex_partfracint(exercises-chap4.ptx:776–797: 반지름 r = 1, 3, 5 인 원 C[0, r] 위의 1/(z² − 2z − 8) 의 적분을 부분분수로 구하기)와 같은 발상이고, 출처 연습문제 ex_funints 의 두 문항(838–861: C[0, 2] 와 C[0, 4] 위의 exp(z)/(z(z − 3)) 의 적분)은 (1)과 같이 3 을 사이에 둔 두 원에서 값을 비교한다. 출처는 Laurent Series 절 첫머리(sec_LaurentSeries.ptx:6–30)에서 로랑 급수를 끌어들이는 예로, 그 뒤의 예(46–53)에서 로랑 급수의 예로, SageMath 가 exp(1/z) 의 로랑 급수를 내지 못한다는 예(163–174)에서 (2)의 함수를 든다. 5장 연습문제 ex_5_2(exercises-chap5.ptx:262–271)는 exp(1/z) 가 원시함수를 갖는 영역을 될 수 있는 대로 크게 찾게 한다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자 확인(독립 검토 없음). 출처 메모의 틀린 부정 주장 1건, 경계 경우에서 거짓인 설명 문장, 근거 번호 인용을 고침"
 added: 2026-12-08
