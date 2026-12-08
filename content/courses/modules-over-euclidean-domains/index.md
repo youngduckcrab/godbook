@@ -8,8 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, ring-theory-2, linear-algebra, linear-algebra-2, linear-algebra-4, complex-linear-algebra, analysis-intro]
 status: in-progress
 planned_units:
-  - 행렬과 제시
-  - 스미스 표준형
   - 구조 정리
   - 유한생성 아벨군
   - F[X]-가군과 유리 표준형
