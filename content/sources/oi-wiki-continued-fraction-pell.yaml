@@ -1,0 +1,9 @@
+type: web
+authors: [OI Wiki 기여자]
+title: "OI Wiki — 连分数 (Continued fraction), Pell 方程 (Pell's equation)"
+edition: "GitHub 저장소 OI-wiki/OI-wiki 의 master 가지 커밋 c0dcc577588e6229d72010f5a70e2fbb5b4000e7 (2026-12-07) 에 있는 Markdown 원본 docs/math/number-theory/continued-fraction.md, docs/math/number-theory/pell-equation.md"
+year: 2026
+url: https://github.com/OI-wiki/OI-wiki
+access: open
+license: CC BY-SA 4.0 (와 The Star And Thank Author License)
+note: "중국어로 된 공동 집필 위키이다. 저장소의 README.md '版权声明' 절은 따로 밝힌 것을 빼면 코드가 아닌 부분을 CC BY-SA 4.0 과 덧붙인 The Star And Thank Author License 로 허락한다고 적는다. year 는 이 사이트가 읽은 커밋의 연도이다. 쪽 번호가 없으므로 이 사이트의 loc 는 문서 제목, 절 제목과 원본 파일의 줄(<파일>.md:<줄>)로 적는다. 연분수를 쌍반점 없이 [a_0, a_1, …] 로 쓴다."
