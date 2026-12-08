@@ -5,10 +5,9 @@ summary: 연속함수와 연속 경로를 연속으로 바꾸어 가는 호모�
 level: undergrad
 order: 18
 track: 해석
-requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, topology-intro, metric-spaces-and-completeness, complex-numbers, complex-analysis, topology-2, group-theory-2]
-status: in-progress
-planned_units:
-  - 응용
+requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, topology-2, group-theory-2]
+status: complete
+planned_units: []
 ---
 
 위상수학 입문과 위상수학 2 는 연결, 경로연결, 콤팩트처럼 공간을 구별하는 성질을 다뤘습니다. 그러나 원과 원판은 둘 다 연결이고 경로연결이며 콤팩트여서, 이 세 성질만 보아서는 둘을 가를 수 없습니다. 이 강의는 "공간 안의 닫힌 연속 경로를 한 점으로 오므릴 수 있는가"를 묻는 도구를 만듭니다. 연속함수를 시간에 따라 연속으로 바꾸어 가는 호모토피, 두 끝을 붙잡아 둔 채 연속 경로를 바꾸는 경로 호모토피를 정의하고, 경로 호모토픽인 연속 경로를 모은 경로류의 곱으로 한 점을 밑점으로 하는 군, 곧 기본군을 만듭니다. 원의 기본군이 정수의 덧셈군과 동형이라는 것을 피복 사상과 들어올리기로 증명하고, 그것을 원판에서 원으로의 수축사상이 없다는 것, 원판에서 자기 자신으로 가는 연속함수의 고정점, 복소 다항식의 근의 존재 같은 응용에 씁니다.
