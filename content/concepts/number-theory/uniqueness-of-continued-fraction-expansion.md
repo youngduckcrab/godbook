@@ -11,13 +11,13 @@ requires: [prime-number, well-ordering-principle, even-and-odd, real-number-arit
 proof: full
 sources:
   - ref: stein-elementary-number-theory
-    loc: 5.5절 Quadratic Irrationals, Theorem 5.5.5 의 (⇒) 증명 끝 (p.113)
+    loc: 5.5절 Quadratic Irrationals, Theorem 5.5.5 의 (⇒) 증명 끝 (p.113); 5.8절 Exercises, 5.2 (p.121)
     checked: original
-    note: "Theorem 5.5.5 의 (⇒) 증명 끝(p.113)은 무한 단순 연분수의 값에 연분수 절차를 쓰면 그 연분수가 돌아온다고 적고 이것으로 값이 유리수가 아님을 끌어낸다. 이 항목의 (1)이 같은 내용이고, 이 항목은 그것을 완전몫에 대한 귀납으로 증명한다."
+    note: "Theorem 5.5.5 의 (⇒) 증명 끝(p.113)은 무한 단순 연분수의 값에 연분수 절차를 쓰면 그 연분수가 돌아온다고 적고 이것으로 값이 유리수가 아님을 끌어낸다. 이 항목의 (1)이 같은 내용이고, 이 항목은 그것을 완전몫에 대한 귀납으로 증명한다. 연습문제 5.2(p.121)는 0 이 아닌 유리수가 정확히 두 가지로 유한 단순 연분수로 나타남을 보이라고 하며 1/3 = [0, 3] = [0, 2, 1] 을 들고, 확인 질문 '$\\tfrac{2}{7}$를 값으로 갖는 단순 연분수는 몇 개인가?' 의 유한 표현 부분과 같은 종류이다."
   - ref: oi-wiki-continued-fraction-pell
-    loc: "连分数, 简单连分数 소절, continued-fraction.md:72; 连分数表示的求法 소절, 88"
+    loc: "连分数, 简单连分数 소절, continued-fraction.md:72; 连分数表示的求法 소절, 88; 纯循环连分数 소절, 1677"
     checked: original
-    note: "72행은 모든 무리수가 연분수로 하나뿐인 방식으로 표현된다고 적고, 88행은 연분수 계산 과정이 낳는 열 {a_k} 가 어떤 余项이 정수가 될 때까지 하나로 정해진다고 적는다. 이 항목의 (2)가 72행의 유일성이다."
+    note: "72행은 모든 무리수가 연분수로 하나뿐인 방식으로 표현된다고 적고, 88행은 연분수 계산 과정이 낳는 열 {a_k} 가 어떤 余项이 정수가 될 때까지 하나로 정해진다고 적는다. 이 항목의 (2)가 72행의 유일성이다. 推论의 증명(1677행)은 무리수의 연분수 표현이 하나뿐이라는 것을 써서 √r 의 두 표현의 항을 비교한다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

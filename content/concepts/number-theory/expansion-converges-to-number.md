@@ -11,13 +11,13 @@ requires: [prime-number, well-ordering-principle, even-and-odd, real-number-arit
 proof: full
 sources:
   - ref: stein-elementary-number-theory
-    loc: 5.3절 Infinite Continued Fractions, 5.3.2 소절 Convergence of Infinite Continued Fractions, Theorem 5.3.10 과 그 증명 (pp.106–107), Corollary 5.3.11 (p.107)
+    loc: 5.3절 Infinite Continued Fractions, 5.3.2 소절 Convergence of Infinite Continued Fractions, Theorem 5.3.10 과 그 증명 (pp.106–107), Corollary 5.3.11 (p.107); 5.5절, Theorem 5.5.5 의 (⇐) 증명 (p.113)
     checked: original
-    note: "Theorem 5.3.10(p.106)은 실수 x 가 연분수 절차가 낸 (무한일 수도 있는) 단순 연분수 [a0, a1, a2, …] 의 값이라고 진술한다. 증명(pp.106–107)은 열이 유한하면 Lemma 5.3.5 로 끝내고, 무한하면 Lemma 5.3.5 와 Proposition 5.2.5 로 x = ((1/t_n)p_n + p_{n−1})/((1/t_n)q_n + q_{n−1}) 을 쓴 뒤 x − c_n = (−1)^n/(q_n((1/t_n)q_n + q_{n−1})) 을 계산하고 |x − c_n| < 1/(q_n(a_{n+1}q_n + q_{n−1})) = 1/(q_n q_{n+1}) ≤ 1/(n(n+1)) → 0 을 적는다. 이 항목의 (1)은 같은 계산을 더 약한 1/(q_k(ξ_{k+1}q_k + q_{k−1})) < 1/k 로 끝낸다. 출처의 1/t_n 이 이 항목의 ξ_{n+1} 이고, 이 항목의 (2)는 그것이 꼬리 [a_{n+1}; a_{n+2}, …] 의 값과 같다는 것을 진술한다. Corollary 5.3.11(p.107)은 단순 연분수의 값 x 에 대해 |x − p_m/q_m| < 1/(q_m q_{m+1}) 을 진술하며 (3)의 위 끝과 같다."
+    note: "Theorem 5.3.10(p.106)은 실수 x 가 연분수 절차가 낸 (무한일 수도 있는) 단순 연분수 [a0, a1, a2, …] 의 값이라고 진술한다. 증명(pp.106–107)은 열이 유한하면 Lemma 5.3.5 로 끝내고, 무한하면 Lemma 5.3.5 와 Proposition 5.2.5 로 x = ((1/t_n)p_n + p_{n−1})/((1/t_n)q_n + q_{n−1}) 을 쓴 뒤 x − c_n = (−1)^n/(q_n((1/t_n)q_n + q_{n−1})) 을 계산하고 |x − c_n| < 1/(q_n(a_{n+1}q_n + q_{n−1})) = 1/(q_n q_{n+1}) ≤ 1/(n(n+1)) → 0 을 적는다. 이 항목의 (1)은 같은 계산을 더 약한 1/(q_k(ξ_{k+1}q_k + q_{k−1})) < 1/k 로 끝낸다. 출처의 1/t_n 이 이 항목의 ξ_{n+1} 이고, 이 항목의 (2)는 그것이 꼬리 [a_{n+1}; a_{n+2}, …] 의 값과 같다는 것을 진술한다. Corollary 5.3.11(p.107)은 단순 연분수의 값 x 에 대해 |x − p_m/q_m| < 1/(q_m q_{m+1}) 을 진술하며 (3)의 위 끝과 같다. Theorem 5.5.5 의 (⇐) 증명(p.113)은 이차 무리수 α 의 연분수 전개 [a0, a1, …] 에 대해 r_n = [a_n, a_{n+1}, …] 로 두고 α = [a0, …, a_{n−1}, r_n] 이라고 적으며, 이것은 (2)의 ξ_n = r_n 을 쓴 것이다. 같은 증명은 Theorem 5.3.10 의 증명에서 |α − p_{n−1}/q_{n−1}| < 1/(q_n q_{n−1}) 을 다시 불러 쓴다."
   - ref: oi-wiki-continued-fraction-pell
-    loc: "连分数, 渐近分数 소절 첫머리, continued-fraction.md:113; 误差估计 소절, 517–557"
+    loc: "连分数, 渐近分数 소절 첫머리, continued-fraction.md:113; 误差估计 소절, 517–557; 纯循环连分数 소절의 예, 1679–1703"
     checked: original
-    note: "113행은 실수의 수렴분수를 그 연분수 표현의 앞부분으로 정하고 수렴분수의 열이 x 로 수렴한다고 적으며, 이 항목의 (1)과 같은 내용이다. 517–528행의 误差 명제는 x 의 k번째 余项 r_{k+1} 로 오차를 적고, 530–557행의 증명은 x = [a_0, …, a_k, r_{k+1}] 에서 시작한다. 이 항목의 (3)이 같은 식을 전개 과정의 값 ξ_{k+1} 로 적은 것이다. OI 는 余项 r_k 를 무한 연분수의 꼬리의 값(35행)과 계산 과정의 값(76–86행) 두 가지로 쓰고 둘이 같다는 것을 76행에서 r_k = [a_k, r_{k+1}] 로 바로 쓴다."
+    note: "113행은 실수의 수렴분수를 그 연분수 표현의 앞부분으로 정하고 수렴분수의 열이 x 로 수렴한다고 적으며, 이 항목의 (1)과 같은 내용이다. 517–528행의 误差 명제는 x 의 k번째 余项 r_{k+1} 로 오차를 적고, 530–557행의 증명은 x = [a_0, …, a_k, r_{k+1}] 에서 시작한다. 이 항목의 (3)이 같은 식을 전개 과정의 값 ξ_{k+1} 로 적은 것이다. OI 는 余项 r_k 를 무한 연분수의 꼬리의 값(35행)과 계산 과정의 값(76–86행) 두 가지로 쓰고 둘이 같다는 것을 76행에서 r_k = [a_k, r_{k+1}] 로 바로 쓴다. 1679–1703행의 예는 √74 의 전개를 계산하고 그 余项 r_1, …, r_5 를 각각 순환 연분수로 적으며, 예 '$\\sqrt{6}$의 수렴분수' 의 전개 계산과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08

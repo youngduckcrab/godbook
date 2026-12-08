@@ -10,13 +10,13 @@ summary: 실수 x 에 대하여 x 이하인 정수 가운데 가장 큰 것을 x
 requires: [function, recursion-theorem, prime-number, well-ordering-principle, even-and-odd, division-theorem, real-number-arithmetic, real-order-axioms, order-properties-of-reals, archimedean-property]
 sources:
   - ref: stein-elementary-number-theory
-    loc: 5.3절 Infinite Continued Fractions, 5.3.1 소절 The Continued Fraction Procedure 첫 문단 (pp.101–102); 5.3.1 소절 Example 5.3.4 (p.103); 5.3.2 소절, Theorem 5.3.10 의 증명 (p.107); 2.3절, Algorithm 2.3.11 의 4단계 (p.35)
+    loc: 5.3절 Infinite Continued Fractions, 5.3.1 소절 The Continued Fraction Procedure 첫 문단 (pp.101–102); 5.3.1 소절 Example 5.3.4 (p.103); 5.3.2 소절, Theorem 5.3.10 의 증명 (p.107); 2.3절, Algorithm 2.3.11 의 4단계 (p.35); 1.1.2 소절, Algorithm 1.1.12 와 그 뒤 문단 (p.5); 1.3절 Exercises, 1.10 (p.19); 5.7절, Theorem 5.7.1 의 (⇐) 증명 (p.120)
     checked: original
-    note: "출처는 5.3.1 소절 첫머리(p.101 끝–p.102)에서 실수 x 를 a0 ∈ ℤ, 0 ≤ t0 < 1 인 x = a0 + t0 으로 쓰고 a0 을 x 의 floor 라 부르며 ⌊x⌋ 로도 쓴다고 적는다. 그런 a0 이 있고 하나뿐이라는 것은 증명하지 않는다. 이 항목은 바닥을 아르키메데스 성질의 (4)가 주는 정수로 정의하므로 있음과 유일성이 그 항목에서 이미 증명되어 있고, (1)–(5)는 이 사이트가 진술하고 증명했다. 출처 Algorithm 2.3.11(이진법으로 쓰기)의 4단계(p.35)는 ⌊m/2⌋ 를 'the greatest integer ≤ m/2' 라 적어 쓰며(그림으로 대조했다), 이것은 (1)의 '가장 큰 정수'와 (4)의 b = 2 인 경우와 같은 대상이다. 출처 Example 5.3.4(p.103)는 e 의 연분수의 첫 항 a0 = 2 를 'the floor of 2' 라 적는데, 문맥으로 보아 e 의 바닥이다. Theorem 5.3.10 의 증명 끝(p.107)은 a_{n+1} 을 1/t_n 의 'integer part' 라 부르며, 이것도 같은 바닥이다."
+    note: "출처는 5.3.1 소절 첫머리(p.101 끝–p.102)에서 실수 x 를 a0 ∈ ℤ, 0 ≤ t0 < 1 인 x = a0 + t0 으로 쓰고 a0 을 x 의 floor 라 부르며 ⌊x⌋ 로도 쓴다고 적는다. 그런 a0 이 있고 하나뿐이라는 것은 증명하지 않는다. 이 항목은 바닥을 아르키메데스 성질의 (4)가 주는 정수로 정의하므로 있음과 유일성이 그 항목에서 이미 증명되어 있다. 출처 Algorithm 2.3.11(이진법으로 쓰기)의 4단계(p.35)는 ⌊m/2⌋ 를 'the greatest integer ≤ m/2' 라 적어 쓰며(그림으로 대조했다), 이것은 (1)의 '가장 큰 정수'와 (4)의 b = 2 인 경우와 같은 대상이다. 출처 Example 5.3.4(p.103)는 e 의 연분수의 첫 항 a0 = 2 를 'the floor of 2' 라 적는데, 문맥으로 보아 e 의 바닥이다. Theorem 5.3.10 의 증명 끝(p.107)은 a_{n+1} 을 1/t_n 의 'integer part' 라 부르고 그래서 1/t_n 이하라고 적으며, 이것도 같은 바닥이고 (1)의 첫 부등식을 쓴 것이다. 1.1.2 소절의 Algorithm 1.1.12(Division Algorithm, p.5)는 b ≠ 0 일 때 0 ≤ r < |b| 이고 a = bq + r 인 q, r 을 구한다고 적고, 바로 뒤 문단은 음수를 양수로 나눌 때에도 나머지를 양수(positive)로 만들므로 학교에서 배운 나눗셈과 다를 수 있다고 적는다. 반례 '소수점 아래를 버린 −2.5' 와 확인 질문 '정수 $a = -1$을 $b = 7$로 나눈 몫과 나머지는?' 은 이것과 같은 발상이다. 1.3절 연습문제 1.10(p.19)은 a = 300, b = 17 등에 나눗셈 알고리즘을 써서 q, r 을 구하라고 하며 이 확인 질문과 같은 종류의 계산이다. Theorem 5.7.1 의 (⇐) 증명(p.120)은 Lemma 5.7.5 를 n = ⌊√p⌋ 로 쓴다."
   - ref: oi-wiki-continued-fraction-pell
-    loc: "连分数, 连分数表示的求法, continued-fraction.md:74–96"
+    loc: "连分数, 连分数表示的求法, continued-fraction.md:74–96; 连项式 소절의 예, continued-fraction.md:377"
     checked: original
-    note: "출처는 실수의 연분수 표현을 구하는 절차에서 a_k = ⌊r_k⌋ 를 쓰고(85행), 유리수 p_k/q_k 에서는 a_k = ⌊p_k/q_k⌋ 와 r_{k+1} = q_k/(p_k mod q_k) 를 적으며(93행) 이 계산이 p 와 q 의 호제법이라고 적는다(96행). 이 문서는 바닥 기호의 정의를 적지 않고 쓴다(검색어 lfloor, 取整, floor). (4)는 그 '⌊p_k/q_k⌋ 와 p_k mod q_k 가 나눗셈의 몫과 나머지'라는 것을 진술한 것이다."
+    note: "출처는 실수의 연분수 표현을 구하는 절차에서 a_k = ⌊r_k⌋ 를 쓰고(85행), 유리수 p_k/q_k 에서는 a_k = ⌊p_k/q_k⌋ 와 r_{k+1} = q_k/(p_k mod q_k) 를 적으며(93행) 이 계산이 p 와 q 의 호제법이라고 적는다(96행). 이 문서와 pell-equation.md 는 바닥 기호 ⌊ ⌋ 를 정의 없이 쓴다(검색어 lfloor, 取整, floor, 整数部分). 377행은 분수를 取整하면 연분수의 첫 항을 얻는다고 적는다. (4)는 그 '⌊p_k/q_k⌋ 와 p_k mod q_k 가 나눗셈의 몫과 나머지'라는 것을 진술한 것이다."
 status: reviewed
 review_note: "2026-12-08 자기 검토와 지휘자의 확인"
 added: 2026-12-08
