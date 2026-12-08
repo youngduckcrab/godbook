@@ -1,0 +1,9 @@
+type: book
+authors: [Jiří Lebl]
+title: "Guide to Cultivating Complex Analysis: Working the Complex Field"
+edition: version 1.10 (2026년 11월 5일)
+year: 2026
+url: https://www.jirka.org/ca/
+access: open
+license: CC BY-NC-SA 4.0 또는 CC BY-SA 4.0 (이중 라이선스)
+note: 저자가 PDF 전체와 LaTeX 원본(github.com/jirilebl/ca)을 무료로 공개한다. 표지(PDF 1쪽)에 제목 "Guide to Cultivating Complex Analysis", 부제 "Working the Complex Field", 저자, 날짜 November 5, 2026 과 "(version 1.10)"이 있고, 판권면(PDF 2쪽)에 "Copyright ©2019–2026 Jiří Lebl"과 Creative Commons Attribution-Noncommercial-Share Alike 4.0 International 및 Attribution-Share Alike 4.0 International 의 이중 라이선스가 적혀 있다. 출판사 표시는 없다. 쪽수는 책에 인쇄된 쪽 번호이며 PDF 파일의 쪽 번호와 같다(차례의 5.3절 131쪽이 PDF 131쪽). 정리의 증명은 감는 수와 호몰로지 판 코시 정리에 기대는 곳이 많으므로, 이 사이트가 원과 원환으로 다시 쓴 증명은 출처 메모에 그 차이를 적는다. Σ, ∫, 절댓값 막대는 pdftotext 로 뽑은 텍스트에서 흩어지므로 수식은 PDF 에서 확인한다.

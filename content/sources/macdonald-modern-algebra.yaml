@@ -1,0 +1,9 @@
+type: book
+authors: [Sam Macdonald]
+title: "Modern Algebra: Groups, Rings, Modules, Fields"
+edition: "GitHub 저장소 smakdonald/Modern-Algebra 의 main 가지에 있는 PreTeXt 원본 source/main.ptx (2026-12-08 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2025
+url: https://github.com/smakdonald/Modern-Algebra
+access: open
+license: "CC BY-SA 4.0 (원본 main.ptx 의 colophon 에 적힌 허락 문구. 저장소의 LICENSE 파일은 Oscar Levin 의 이름이 적힌 MIT 문구이다)"
+note: "University of Nebraska–Lincoln 의 대수 수업 817–818 을 바탕으로 쓴 강의 교재이다(원본의 acknowledgement). 원본 colophon 에 저작권 '2020–2025 Sam Macdonald' 와 Creative Commons Attribution-ShareAlike 4.0 International License 가 적혀 있다. 이 사이트는 raw.githubusercontent.com 의 main 가지에서 source/main.ptx 를 2026-12-08 에 받아 기준으로 삼는다(sha256 d00d0d109bae24d2b1c533e9577679181dd0974a2b58549c17684e72f9c94a5a). 쪽 번호가 없고 컴파일하지 않았으므로, loc 는 절 제목, 블록 제목과 그 xml:id, 원본 파일의 줄(source/main.ptx:<줄>)로 적는다. 이 책의 환은 1 을 갖고(def-module) 가군은 왼쪽 가군과 오른쪽 가군을 함께 정의한다. 몇몇 증명은 비어 있다('Coming soon!')."
