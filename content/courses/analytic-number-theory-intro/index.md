@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-3, analysis-intro, linear-algebra, riemann-integral, combinatorics-and-graphs, group-actions-and-sylow, polynomials-fields-and-galois, ring-theory-2]
 status: in-progress
 planned_units:
-  - 이항계수와 체비쇼프 어림
   - 베르트랑 공준
   - 산술함수와 디리클레 곱
   - 체비쇼프 함수와 부분합
