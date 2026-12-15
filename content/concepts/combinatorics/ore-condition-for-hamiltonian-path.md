@@ -13,7 +13,7 @@ sources:
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.3 Hamilton Cycles and Paths, Theorem 5.3.2 의 증명 뒤 문단과 Theorem 5.3.3, p.102; Exercises 5.3 의 2번, p.103"
     checked: original
-    note: "Theorem 5.3.2 의 증명 뒤 문단은 Ore 성질을 가진 그래프에는 Hamilton path 도 있지만 목표가 Hamilton path 이면 조건을 조금 약하게 할 수 있다고 적고, 그 증명이 앞의 증명과 거의 같다(nearly identical)고 적는다. Theorem 5.3.3 은 꼭짓점이 n 개인 단순 그래프에서 v 와 w 가 인접하지 않을 때마다 d(v) + d(w) ≥ n − 1 이면 Hamilton path 가 있다고 진술한다. (1)이 이것이고, 이 사이트는 서로 다르고 인접하지 않는 두 꼭짓점에 대해서만 가정한다. 출처는 증명을 Exercises 5.3 의 2번으로 남긴다. 이 사이트의 증명은 오레 정리의 (5)를 가장 긴 경로에 쓰고, n = 1, 2 를 따로 다룬다."
+    note: "Theorem 5.3.2 의 증명 뒤 문단은 Ore 성질을 가진 그래프에는 Hamilton path 도 있지만 목표가 Hamilton path 이면 조건을 조금 약하게 할 수 있다고 적고, 그 증명이 앞의 증명과 거의 같다(nearly identical)고 적는다. 앞 문장의 'Ore 성질을 가진 그래프에는 Hamilton path 도 있다'는 확인 질문 '오레 조건을 만족하는 그래프는 (1)의 조건도 만족하는가?'와 같은 결론이다. Theorem 5.3.3 은 꼭짓점이 n 개인 단순 그래프에서 v 와 w 가 인접하지 않을 때마다 d(v) + d(w) ≥ n − 1 이면 Hamilton path 가 있다고 진술한다. (1)이 이것이고, 이 사이트는 서로 다르고 인접하지 않는 두 꼭짓점에 대해서만 가정한다. 출처는 증명을 Exercises 5.3 의 2번으로 남긴다. 이 사이트의 증명은 오레 정리의 (5)를 가장 긴 경로에 쓰고, n = 1, 2 를 따로 다룬다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인(경계값 반례, 출처 인용 대조). 독립 검토를 거치지 않았다."
 added: 2026-12-15

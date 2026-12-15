@@ -13,13 +13,13 @@ sources:
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.3 Hamilton Cycles and Paths, Definition 5.3.1 뒤의 문단들과 Figure 5.3.1, 5.3.2, p.100–101; Exercises 5.3 의 1번, p.103; 5.4 Bipartite Graphs, Corollary 5.4.3 의 증명 뒤 세 문단, p.104"
     checked: original
-    note: "Definition 5.3.1 뒤 문단들은 K_n 이 꼭짓점 n 개인 단순 그래프가 가질 수 있는 가장 많은 변을 갖고 Hamilton cycle 이 많다고 적고, cycle C_n 은 변이 n 개뿐이지만 Hamilton cycle 을 갖는다고 적는다. (1)과 (2)의 첫 부분이 이것이다. Figure 5.3.1 은 cycle 보다 변이 조금 많지만 Hamilton cycle 이 없는 그래프 둘을 보이고, Figure 5.3.2 는 K_{n−1} 에 꼭짓점 하나를 변 하나로 이은 그래프가 C(n − 1, 2) + 1 개의 변을 갖지만 Hamilton cycle 이 없다고 보인다. (4)가 이 그래프이고, (4)의 (i)은 그 변의 개수의 2배이다. Exercises 5.3 의 1번은 변이 (n − 1)(n − 2)/2 + 2 개 이상인 꼭짓점 n 개의 단순 그래프에 Hamilton cycle 이 있음을 증명하고, n ≥ 2 마다 변이 (n − 1)(n − 2)/2 + 1 개이고 Hamilton cycle 이 없는 단순 그래프를 찾으라고 한다. (5)와 (4)가 이것이다. 이 사이트는 꼭짓점이 3 개 이상인 경우에 진술하고, n = 2 이면 K_2 가 뒤 물음의 예이다. 5.4 의 세 문단은 Ore 조건을 만족하는 단순 이분 그래프는 K_{n/2,n/2} 뿐이라고 적고, 완전 이분 그래프 K_{m,n} 가운데 Hamilton cycle 이 있는 것은 m = n 인 것뿐이라고 적고, 짝수 길이의 cycle 은 변이 적지만 Hamilton cycle 을 갖는 이분 그래프라고 적는다. (3)은 꼭짓점이 2 개인 K_{1,1} 을 빼서 m = n ≥ 2 로 진술한다."
+    note: "Definition 5.3.1 뒤 문단들은 K_n 이 꼭짓점 n 개인 단순 그래프가 가질 수 있는 가장 많은 변을 갖고 Hamilton cycle 이 많다고 적고, cycle C_n 은 변이 n 개뿐이지만 Hamilton cycle 을 갖는다고 적는다. (1)과 (2)의 첫 부분이 이것이고, 반례 '해밀턴 사이클이 있어도 오레 조건이 성립하지 않는 그래프'의 꼭짓점 5개인 사이클 그래프는 이 C_n 의 n = 5 경우이다. Figure 5.3.1 은 cycle 보다 변이 조금 많지만 Hamilton cycle 이 없는 그래프 둘을 보이고, Figure 5.3.2 는 K_{n−1} 에 꼭짓점 하나를 변 하나로 이은 그래프가 C(n − 1, 2) + 1 개의 변을 갖지만 Hamilton cycle 이 없다고 보인다. (4)가 이 그래프이고, (4)의 (i)은 그 변의 개수의 2배이다. Exercises 5.3 의 1번은 변이 (n − 1)(n − 2)/2 + 2 개 이상인 꼭짓점 n 개의 단순 그래프에 Hamilton cycle 이 있음을 증명하고, n ≥ 2 마다 변이 (n − 1)(n − 2)/2 + 1 개이고 Hamilton cycle 이 없는 단순 그래프를 찾으라고 한다. (5)와 (4)가 이것이다. 이 사이트는 꼭짓점이 3 개 이상인 경우에 진술하고, n = 2 이면 K_2 가 뒤 물음의 예이다. 5.4 의 세 문단은 Ore 조건을 만족하는 단순 이분 그래프는 K_{n/2,n/2} 뿐이라고 적고, 완전 이분 그래프 K_{m,n} 가운데 Hamilton cycle 이 있는 것은 m = n 인 것뿐이라고 적고, 짝수 길이의 cycle 은 변이 적지만 Hamilton cycle 을 갖는 이분 그래프라고 적는다. (3)은 꼭짓점이 2 개인 K_{1,1} 을 빼서 m = n ≥ 2 로 진술한다."
   - ref: levin-discrete-mathematics
     loc: "2.4 Euler Trails and Circuits, Additional Exercises 6번 (source/exercises/gt-paths.ptx:170–179), 7번 (181–195)"
     checked: original
     note: "Additional Exercises 6번은 K_n 에 Hamilton path 와 Hamilton cycle 이 있는 n 을 묻고, 7번은 K_{m,n} 에 그것이 있는 m 과 n 을 묻는다. 7번의 힌트는 Hamilton path 가 한 걸음 걸러 그래프의 어느 쪽에 있어야 하는지 생각하라고 한다. (1)과 (3)이 두 물음의 답이고, (3)의 필요한 방향은 해밀턴 사이클의 필요조건의 (4)로, 충분한 방향은 디랙 정리와 해밀턴 경로의 오레 조건으로 보인다. 예시 'K₃,₄ 의 해밀턴 경로'와 확인 질문 'K₁,₁ 과 K₁,₂ 에는 해밀턴 경로와 해밀턴 사이클이 있는가?'는 7번의 경우들이다."
   - ref: grinberg-introduction-to-graph-theory
-    loc: "2.6.2 Path and cycle graphs, Definition 2.6.3, p.29 (g.txt:1365–1373)"
+    loc: "2.6.2 Path and cycle graphs, Definition 2.6.3, p.29 (g.txt:1365–1374)"
     checked: original
     note: "Definition 2.6.3 은 n > 1 에 대하여 cycle graph C_n 을 꼭짓점 집합 {1, 2, …, n} 과 변 {i, i + 1}(1 ≤ i < n), {n, 1} 의 단순 그래프로 정의한다. (2)의 사이클 그래프는 '생성나무 개수의 예' 항목에서 n ≥ 3 인 이 그래프로 정의한 것이고, (2)의 해밀턴 사이클 c 는 이 꼭짓점들을 번호 순서로 도는 것이다."
 status: reviewed

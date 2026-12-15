@@ -11,15 +11,15 @@ requires: [set, subset, set-operations, function, image-and-preimage, injective-
 proof: full
 sources:
   - ref: grinberg-introduction-to-graph-theory
-    loc: "8.1 Introduction, Remark 8.1.3, p.338; 8.10 Further exercises on matchings, Exercise 8.8, p.367 (g.txt:17740–17754)"
+    loc: "8.1 Introduction, Remark 8.1.3, p.338 (g.txt:16359–16361); 8.10 Further exercises on matchings, Exercise 8.8, p.367 (g.txt:17740–17754)"
     checked: original
-    note: "Exercise 8.8 은 루프 없는 다중그래프의 매칭 M 이 크기가 가장 큰 것은 정확히 M 의 augmenting path 가 없을 때임을 증명하라는 연습문제이고(증명은 싣지 않는다), 힌트는 두 매칭 M, M′ 의 대칭차 (M ∪ M′)∖(M ∩ M′) 에 대해 무엇을 말할 수 있는지 묻는다. (2)와 같은 진술이고, (1)과 (3)의 증명이 대칭차를 쓰는 것은 힌트와 같은 길이다. Remark 8.1.3 은 매칭을 생성 부분그래프 (V, M) 의 모든 꼭짓점의 차수가 1 이하인 변의 부분집합으로도 말할 수 있다고 적는다. (3)의 증명의 (나)는 이것을 N − M 과 M − N 에 각각 써서 H 의 차수가 2 이하임을 얻는다. 이 책의 Theorem 4.9.6 도 Berge's theorem 이라는 이름이지만, 그것은 단순 유향그래프의 해밀턴 경로의 개수에 관한 다른 정리이다(4.9절, p.136, g.txt:6302)."
+    note: "Exercise 8.8 은 다중그래프의 매칭 M 이 크기가 가장 큰 것은 정확히 M 의 augmenting path 가 없을 때임을 증명하라는 연습문제이고(증명은 싣지 않는다), 힌트는 두 매칭 M, M′ 의 대칭차 (M ∪ M′)∖(M ∩ M′) 에 대해 무엇을 말할 수 있는지 묻는다. (2)와 같은 진술이고, (1)과 (3)의 증명이 대칭차를 쓰는 것은 힌트와 같은 길이다. Remark 8.1.3 은 루프 없는 다중그래프의 매칭을 생성 부분그래프 (V, M) 의 모든 꼭짓점의 차수가 1 이하인 변의 부분집합으로도 말할 수 있다고 적는다. (3)의 증명의 (나)는 이것을 N − M 과 M − N 에 각각 써서 H 의 차수가 2 이하임을 얻는다. 이 책의 Theorem 4.9.6 도 Berge's theorem 이라는 이름이지만, 그것은 단순 유향그래프의 해밀턴 경로의 개수에 관한 다른 정리이다(4.9절, p.136, g.txt:6302)."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "4.5 Matchings, Definition 4.5.1 다음 문단과 Theorem 4.5.2 (p.85), Theorem 4.5.2 의 증명 (p.86)"
+    loc: "4.5 Matchings, Definition 4.5.1 다음 문단과 Figure 4.5.3, Theorem 4.5.2 (p.85, cgt.txt:4034–4053), Figure 4.5.4 와 Theorem 4.5.2 의 증명 (p.86, cgt.txt:4056–4083)"
     checked: original
-    note: "Definition 4.5.1 다음 문단은 alternating chain 위의 M 의 변을 M 에서 빼고 chain 위의 M 밖의 변을 더한 M″ 이 매칭이고 M 보다 변이 하나 많다는 것을 '보이기 어렵지 않다'고만 적는다. (1)이 이것을 증명한다. Theorem 4.5.2 는 이분 그래프의 매칭 M 에 alternating chain 이 없으면 M 이 maximum matching 이라는 한 방향을 진술하고, 증명은 더 큰 매칭 N 을 잡아 M, N 가운데 하나에만 있는 변의 그래프 G′ 을 만든다. 증명은 G′ 의 꼭짓점마다 붙은 변이 둘 이하이므로 'G′ 은 서로소인 경로와 사이클로 이루어진다'고 적고, N 의 변이 더 많으므로 경로 하나가 N 의 변으로 시작하고 끝난다고 적은 뒤, 그 경로의 첫 꼭짓점에 M 의 변이 붙어 있지 않음을 보인다. 이분성은 증명에 쓰이지 않는다. 이 항목의 (3)은 같은 그래프 H = (V, M △ N) 을 쓰되, 경로와 사이클로의 분해 대신 N − M 의 변이 M − N 의 변보다 많은 연결 성분을 악수 보조정리로 찾고 '매달린 경로 보조정리'의 (5), (6)으로 그 성분이 경로임을 보이며, 이분 그래프가 아닌 그래프에서도 진술한다. 첫 꼭짓점에 M 의 변이 붙어 있지 않다는 논법(붙어 있다면 그 변이 N 에도 있어 N 의 변 둘이 그 꼭짓점에 붙는다)은 (3)의 증명의 마지막 단계와 같다."
+    note: "Definition 4.5.1 다음 문단은 alternating chain 위의 M 의 변을 M 에서 빼고 chain 위의 M 밖의 변을 더한 M″ 이 매칭이고 M 보다 변이 하나 많다는 것을 '보이기 어렵지 않다'고만 적는다. (1)이 이것을 증명한다. Figure 4.5.3 의 alternating chain 으로 Figure 4.5.4 의 더 큰 매칭을 만드는 것은 예시 '증가 경로를 따라 완전 매칭을 얻기'와 같은 일이다. Theorem 4.5.2 는 이분 그래프의 매칭 M 에 alternating chain 이 없으면 M 이 maximum matching 이라는 한 방향을 진술하고, 증명은 더 큰 매칭 N 을 잡아 M, N 가운데 하나에만 있는 변의 그래프 G′ 을 만든다. 증명은 G′ 의 꼭짓점마다 붙은 변이 둘 이하이므로 'G′ 은 서로소인 경로와 사이클로 이루어진다'고 적고, N 의 변이 더 많으므로 경로 하나가 N 의 변으로 시작하고 끝난다고 적은 뒤, 그 경로의 첫 꼭짓점에 M 의 변이 붙어 있지 않음을 보인다. 이분성은 증명에 쓰이지 않는다. 이 항목의 (3)은 같은 그래프 H = (V, M △ N) 을 쓰되, 경로와 사이클로의 분해 대신 N − M 의 변이 M − N 의 변보다 많은 연결 성분을 악수 보조정리로 찾고 '매달린 경로 보조정리'의 (5), (6)으로 그 성분이 경로임을 보이며, 이분 그래프가 아닌 그래프에서도 진술한다. 첫 꼭짓점에 M 의 변이 붙어 있지 않다는 논법(붙어 있다면 그 변이 N 에도 있어 N 의 변 둘이 그 꼭짓점에 붙는다)은 (3)의 증명의 마지막 단계와 같다."
   - ref: levin-discrete-mathematics
-    loc: "2.7 Matching in Bipartite Graphs, Additional Exercises 3번 (source/exercises/gt-matchings.ptx:165–231)"
+    loc: "2.7 Matching in Bipartite Graphs, Additional Exercises 3번 (source/exercises/gt-matchings.ptx:165–236)"
     checked: original
     note: "3번은 alternating path 와 augmenting path 를 정의한 뒤, 친구의 partial matching 에서 가장 긴 alternating path 를 찾아 augmenting path 인지 보고 '이것이 더 큰 매칭을 찾는 데 어떻게 도움이 되는지' 묻고, 다른 그래프에서 augmenting path 가 있는지와 주어진 partial matching 이 가장 큰지 묻는다. (1)과 (2)가 이 물음에 답하는 사실이다."
 status: reviewed

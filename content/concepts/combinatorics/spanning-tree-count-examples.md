@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: grinberg-introduction-to-graph-theory
-    loc: "2.6.2 Path and cycle graphs, Definition 2.6.3, p.29 (g.txt:1365–1373); 5.4.2 Spanning trees, Example 5.4.4 와 그 증명, p.167–168 (7820–7837)"
+    loc: "2.6.2 Path and cycle graphs, Definition 2.6.3, p.29 (g.txt:1365–1374); 5.4.2 Spanning trees, Example 5.4.4 와 그 증명, p.167–168 (7820–7837); 5.15.2 Application: counting spanning trees of Kn,m, Exercise 5.26, p.258–259 (12301–12314)"
     checked: original
-    note: "Definition 2.6.3 은 n > 1 에 대하여 cycle graph C_n 을 꼭짓점 집합 {1, 2, …, n} 과 변 {i, i + 1}(1 ≤ i < n), {n, 1} 의 단순 그래프로 정의하고, n = 2 이면 변이 하나뿐이라고 적는다. (2)의 그래프가 n ≥ 3 인 이 C_n 이다. 이 항목은 기호 C_n 을 쓰지 않는다. Example 5.4.4 는 C_n 의 생성나무가 정확히 n 개이고 변 하나를 지운 그래프가 모두 생성나무라고 적는다. 그 증명은 꼭짓점 n 개인 나무의 변이 n − 1 개이므로 생성나무는 변 하나를 지운 것뿐이고, 변 하나를 지운 그래프가 경로 그래프 P_n 과 동형이어서 생성나무라고 적는다. (2)의 증명은 앞의 셈이 같고, 뒤의 부분은 변을 지운 그래프가 연결이라는 것을 '그래프의 사이클' 항목의 (5)로 보인다. 이 예에서 출처는 C_2, C_1 을 다중그래프로 고쳐 쓴 정의(Definition 3.3.5)로 n ≥ 1 을 다룬다. 이 사이트는 다중그래프를 쓰지 않으므로 n ≥ 3 만 둔다."
+    note: "Definition 2.6.3 은 n > 1 에 대하여 cycle graph C_n 을 꼭짓점 집합 {1, 2, …, n} 과 변 {i, i + 1}(1 ≤ i < n), {n, 1} 의 단순 그래프로 정의하고, n = 2 이면 변이 하나뿐이라고 적는다. (2)의 그래프가 n ≥ 3 인 이 C_n 이다. 이 항목은 기호 C_n 을 쓰지 않는다. Example 5.4.4 는 C_n 의 생성나무가 정확히 n 개이고 변 하나를 지운 그래프가 모두 생성나무라고 적는다. 그 증명은 꼭짓점 n 개인 나무의 변이 n − 1 개이므로 생성나무는 변 하나를 지운 것뿐이고, 변 하나를 지운 그래프가 경로 그래프 P_n 과 동형이어서 생성나무라고 적는다. (2)의 증명은 앞의 셈이 같고, 뒤의 부분은 변을 지운 그래프가 연결이라는 것을 '그래프의 사이클' 항목의 (5)로 보인다. 이 예에서 출처는 C_2, C_1 을 다중그래프로 고쳐 쓴 정의(Definition 3.3.5)로 n ≥ 1 을 다룬다. 이 사이트는 다중그래프를 쓰지 않으므로 n ≥ 3 만 둔다. Exercise 5.26 은 K_{n,2}(양의 꼭짓점 1, …, n 과 음의 꼭짓점 −1, −2 를 부호가 다른 것끼리 이은 그래프)의 생성나무가 n · 2^{n−1} 개임을 행렬-나무 정리 없이 증명하라고 하고((a)), 변 {−1, −2} 를 더한 K′_{n,2} 의 생성나무의 개수를 묻는다((b)). n = 2 이면 K_{2,2} 는 꼭짓점 넷인 사이클이고 K′_{2,2} 는 K₄ 에서 변 하나를 뺀 그래프이므로, 예시 '꼭짓점 넷인 사이클 그래프'와 'K₄ 에서 변 하나를 뺀 그래프'는 (a)와 (b)의 n = 2 경우와 같은 대상이다."
   - ref: levin-discrete-mathematics
     loc: "2.2 Trees, Additional Exercises 14번 (source/exercises/gt-trees.ptx:483–496)"
     checked: original

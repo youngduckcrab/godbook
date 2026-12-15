@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "소절 Hamilton Paths 의 예는 K_5 의 꼭짓점마다 꼭짓점 하나씩을 매단 그래프에는 바깥 꼭짓점 하나를 방문하는 순간 막히므로 Hamilton path 가 없다고 적는다. 이 그래프는 차수가 1 인 꼭짓점이 다섯이므로 (3)의 (ii)로도 같은 결론이 나온다. Additional Exercises 11번은 Hamilton path 가 있는 그래프에서 차수가 1 인 꼭짓점이 많아야 몇 개인지 묻고, 차수가 1 인 꼭짓점이 없지만 Hamilton path 가 없는 그래프를 찾으라고 한다. (3)의 (ii)의 '2개 이하'가 앞 물음의 상한이다. 12번은 주어진 그래프가 이분 그래프인지와 두 쪽의 꼭짓점 수를 묻고((b)), 그 답으로 Hamilton cycle 이 없음을 보이라고 하며((c)), 한 쪽이 다른 쪽보다 꼭짓점이 둘 이상 많은 이분 그래프에 Hamilton path 가 없음을 증명하라고 한다((d)). (4)의 (i)과 (ii)가 (c)와 (d)의 일반형이다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "5.4 Bipartite Graphs, Corollary 5.4.3 의 증명 뒤 문단, p.104; Exercises 5.3 의 3번, p.103"
+    loc: "5.4 Bipartite Graphs, Corollary 5.4.3 의 증명 뒤 문단과 K_{m,n} 의 문단, p.104 (cgt.txt:4839–4854); Exercises 5.3 의 3번, p.103"
     checked: original
-    note: "이 문단은 이분 그래프의 cycle 은 두 쪽의 꼭짓점을 번갈아 지나므로, 두 쪽이 X, Y 인 이분 그래프에 Hamilton cycle 이 있으면 |X| = |Y| ≥ 2 라고 적는다. (4)의 (i)이 앞의 등식이고, 이 사이트는 이것을 (1)에서 이끌어 낸다. |X| ≥ 2 는 (3)의 (i)의 n ≥ 3 에서 나온다. Exercises 5.3 의 3번은 피터슨 그래프에 Hamilton cycle 과 Hamilton path 가 있는지 묻는다. 반례 '(1)의 조건을 모두 만족하지만 해밀턴 사이클이 없는 그래프'의 끝에 든 Grinberg 의 예가 이 그래프이다."
+    note: "이 문단은 이분 그래프의 cycle 은 두 쪽의 꼭짓점을 번갈아 지나므로, 두 쪽이 X, Y 인 이분 그래프에 Hamilton cycle 이 있으면 |X| = |Y| ≥ 2 라고 적는다. (4)의 (i)이 앞의 등식이고, 이 사이트는 이것을 (1)에서 이끌어 낸다. |X| ≥ 2 는 (3)의 (i)의 n ≥ 3 에서 나온다. 같은 쪽의 마지막 문단은 완전 이분 그래프 K_{m,n} 가운데 Hamilton cycle 이 있는 것은 m = n 인 것뿐이라고 적는다. 반례 '모든 차수가 2 이상이지만 해밀턴 사이클이 없는 그래프'의 K_{2,3} 은 그 m = 2, n = 3 경우이다. Exercises 5.3 의 3번은 피터슨 그래프에 Hamilton cycle 과 Hamilton path 가 있는지 묻는다. 반례 '(1)의 조건을 모두 만족하지만 해밀턴 사이클이 없는 그래프'의 끝에 든 Grinberg 의 예가 이 그래프이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인(경계값 반례, 출처 인용 대조). 독립 검토를 거치지 않았다."
 added: 2026-12-15
