@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "14.3절 연습문제 1 은 B 가 비가산이고 A 에서 B 로의 전사 f 가 있을 때 A 의 크기에 대해 무엇을 말할 수 있는지 묻는다. 이 항목의 (6)이 그 답의 한 꼴(A 도 비가산)이다. 14.4절 연습문제 7 은 A 에서 B 로의 단사와 A 에서 B 로의 전사가 있으면 A 에서 B 로의 전단사가 있는지 증명하거나 반증하라고 한다. A 가 ℕ 의 부분집합이면 이 항목의 (4)가 전사에서 B 에서 A 로의 단사를 주므로 칸토어–베른슈타인 정리로 전단사가 있다."
   - ref: open-logic-project-text
-    loc: "Enumerability, 연습문제(prob), content/sets-functions-relations/size-of-sets/enumerability-alt.tex:77–81; Enumerability, 연습문제(prob), content/sets-functions-relations/size-of-sets/enumerability.tex:268–277"
+    loc: "Enumerations and Enumerable Sets, 연습문제(prob), content/sets-functions-relations/size-of-sets/enumerability-alt.tex:77–81; Enumerations and Enumerable Sets, 연습문제(prob), content/sets-functions-relations/size-of-sets/enumerability.tex:268–277; Reduction 절, content/sets-functions-relations/size-of-sets/reduction.tex:33–39"
     checked: original
-    note: "enumerability-alt.tex:77–81 의 연습문제는 집합 A 가 enumerable 인 것이 A = ∅ 이거나 ℕ 에서 A 로의 전사가 있는 것과 같고, ℕ 으로의 단사가 있는 것과도 같다는 것을 보이라고 한다(이 판은 ℕ 이 0 을 포함한다). enumerability.tex:268–277 의 연습문제는 양의 정수의 집합으로 같은 것을 묻는다. 이 항목의 (5)가 이 세 조건의 동치를 이 사이트의 '가산'으로 진술한 것이다."
+    note: "enumerability-alt.tex:77–81 의 연습문제는 집합 A 가 enumerable 인 것이 A = ∅ 이거나 ℕ 에서 A 로의 전사가 있는 것과 같고, ℕ 으로의 단사가 있는 것과도 같다는 것을 보이라고 한다(이 판은 ℕ 이 0 을 포함한다). enumerability.tex:268–277 의 연습문제는 양의 정수의 집합으로 같은 것을 묻는다. 이 항목의 (5)가 이 세 조건의 동치를 이 사이트의 '가산'으로 진술한 것이다. reduction.tex:33–39 는 A 에서 B 로의 전사가 있으면 A 의 열거를 B 의 열거로 바꿀 수 있다는 것으로 B 가 nonenumerable 이면 A 도 그렇다는 것을 보인다. 이 항목의 (6)과 같은 결론이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인"
 added: 2026-12-15

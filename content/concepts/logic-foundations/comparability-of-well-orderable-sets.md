@@ -11,9 +11,9 @@ summary: 정렬할 수 있는 두 집합 A, B 는 |A| ≤ |B| 이거나 |B| ≤ 
 requires: [set, subset, function, injective-surjective-bijective, image-and-preimage, inverse-function, equal-cardinality, equal-cardinality-is-an-equivalence, comparing-cardinalities, properties-of-cardinality-comparison, cantor-bernstein-theorem, prime-number, well-ordering-principle, natural-numbers-are-infinite, partial-order, chain-and-initial-segment, order-preserving-map, well-ordered-set, initial-segments-of-well-ordered-sets, comparison-of-well-ordered-sets, well-orders-of-products-and-sums]
 sources:
   - ref: open-logic-project-text
-    loc: "Comparability and Hartogs' Lemma 절, content/set-theory/choice/hartogs.tex:49–74"
+    loc: "Comparability and Hartogs' Lemma 절, content/set-theory/choice/hartogs.tex:49–74; The General Idea of an Ordinal 절, content/set-theory/ordinals/idea.tex:21–62"
     checked: original
-    note: "출처는 ZF 에서 '정렬 공리'와 '모든 집합 A, B 에서 |A| ≤ |B| 이거나 |B| ≤ |A|'가 서로 같다는 정리를 진술하고(hartogs.tex:49–56), 앞 방향을 A, B 의 정렬을 서수 α, β 와의 순서동형으로 옮긴 뒤 α ⊆ β 이거나 β ⊆ α 라는 것으로 증명한다(hartogs.tex:59–66). 이 항목의 (2)는 이 앞 방향의 증명이 정렬할 수 있다는 가정만 쓴다는 점을 진술로 한 것이고, 서수 대신 comparison-of-well-ordered-sets 의 비교 정리로 직접 증명한다. 뒤 방향의 증명에서 출처는 단사 f : A → β 로 A 위의 순서 {(a, b) ∈ A × A : f(a) ∈ f(b)} 를 정해 A 를 정렬하고(hartogs.tex:67–74), 이 항목의 (3)은 같은 발상(단사로 정렬을 당겨 오기)을 서수가 아닌 정렬집합 B 에 대해 쓴 것이다. 출처의 정리 가운데 뒤 방향은 하르톡스 보조정리(hartogs.tex:12–14)를 쓰며 이 항목은 다루지 않는다."
+    note: "출처는 ZF 에서 '정렬 공리'와 '모든 집합 A, B 에서 |A| ≤ |B| 이거나 |B| ≤ |A|'가 서로 같다는 정리를 진술하고(hartogs.tex:49–56), 앞 방향을 A, B 의 정렬을 서수 α, β 와의 순서동형으로 옮긴 뒤 α ⊆ β 이거나 β ⊆ α 라는 것으로 증명한다(hartogs.tex:59–66). 이 항목의 (2)는 이 앞 방향의 증명이 정렬할 수 있다는 가정만 쓴다는 점을 진술로 한 것이고, 서수 대신 comparison-of-well-ordered-sets 의 비교 정리로 직접 증명한다. 뒤 방향의 증명에서 출처는 단사 f : A → β 로 A 위의 순서 {(a, b) ∈ A × A : f(a) ∈ f(b)} 를 정해 A 를 정렬하고(hartogs.tex:67–74), 이 항목의 (3)은 같은 발상(단사로 정렬을 당겨 오기)을 서수가 아닌 정렬집합 B 에 대해 쓴 것이다. 출처의 정리 가운데 뒤 방향은 하르톡스 보조정리(hartogs.tex:12–14)를 쓰며 이 항목은 다루지 않는다. 출처 idea.tex:21–62 는 자연수를 보통의 순서, 0 을 맨 뒤로 옮긴 순서, 짝수 뒤에 홀수를 둔 순서로 늘어놓고 '같은 대상을 근본적으로 다른 방식으로 늘어놓았다'(idea.tex:35–37)고 적는다. 이 항목의 (4)와 예시 '짝수와 홀수를 나눈 두 줄'이 같은 순서들(이 사이트는 1 부터 세므로 맨 뒤로 보내는 수가 1)을 쓴다."
   - ref: open-logic-project-text
     loc: "Cardinals as Ordinals 절, content/set-theory/cardinals/cardsasords.tex:18–22"
     checked: original

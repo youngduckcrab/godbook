@@ -11,13 +11,13 @@ requires: [set, subset, power-set, function, injective-surjective-bijective, equ
 proof: full
 sources:
   - ref: hammack-book-of-proof
-    loc: "14.3절 Comparing Cardinalities, 식 (14.2), p.282; 14.4절 연습문제 1, p.290"
+    loc: "14.3절 Comparing Cardinalities, 식 (14.2), p.282; 14.3절 연습문제 4, p.283; 14.4절 연습문제 1, p.290"
     checked: original
-    note: "출처는 14.3절에서 칸토어 정리(Theorem 14.7)를 N 에서 시작해 거듭 써서 사슬 (14.2) ℵ0 = |N| < |P(N)| < |P(P(N))| < ⋯ 을 적고 이것을 서로 다른 무한의 끝없는 열이라 부른다. 이 사슬의 이웃한 두 항 사이의 < 는 칸토어 정리이고, 이웃하지 않은 두 항이 서로 다르다는 것은 < 의 추이(이 항목의 (5))가 필요하며 칸토어–베른슈타인 정리는 그다음 14.4절에서 증명된다. 이 항목의 (7)이 사슬의 앞 세 항에 대한 그 확인이다. (6)의 A ⊆ B 인 경우는 출처의 14.4절 연습문제 1('Show that if A ⊆ B and there is an injection g : B → A, then |A| = |B|')이고 풀이(p.364)는 포함 함수와 칸토어–베른슈타인 정리를 쓴다."
+    note: "출처는 14.3절에서 칸토어 정리(Theorem 14.7)를 N 에서 시작해 거듭 써서 사슬 (14.2) ℵ0 = |N| < |P(N)| < |P(P(N))| < ⋯ 을 적고 이것을 서로 다른 무한의 끝없는 열이라 부른다. 이 사슬의 이웃한 두 항 사이의 < 는 칸토어 정리이고, 이웃하지 않은 두 항이 서로 다르다는 것은 < 의 추이(이 항목의 (5))가 필요하며 칸토어–베른슈타인 정리는 그다음 14.4절에서 증명된다. 이 항목의 (7)이 사슬의 앞 세 항에 대한 그 확인이다. (6)의 A ⊆ B 인 경우는 출처의 14.4절 연습문제 1('Show that if A ⊆ B and there is an injection g : B → A, then |A| = |B|')이고 풀이(p.364)는 포함 함수와 칸토어–베른슈타인 정리를 쓴다. 14.3절 연습문제 4 는 'If A ⊆ B ⊆ C and A and C are countably infinite, then B is countably infinite' 를 증명하거나 반증하라고 하며, 확인 질문 '$A \\subseteq B \\subseteq C$이고 $|A| = |C|$이면 $|B|$에 대해 무엇을 말할 수 있는가?'의 A, C 가 가산 무한인 경우이다."
   - ref: open-logic-project-text
-    loc: "Sets of Different Sizes, and Cantor's Theorem, content/sets-functions-relations/size-of-sets/comparing-size.tex:36–45, 142–147"
+    loc: "Sets of Different Sizes, and Cantor's Theorem, content/sets-functions-relations/size-of-sets/comparing-size.tex:36–45, 142–147; Appendix: Proving Schröder-Bernstein, Proposition sbhelper, content/sets-functions-relations/infinite/card-sb.tex:51–53"
     checked: original
-    note: "출처는 'smaller than' 이 비반사적이고 추이적이라는 것이 분명하다고 하고 연습으로 남긴다(42–43행). 이 문장은 슈뢰더–베른슈타인 정리를 진술하는 절(schroder-bernstein.tex)보다 앞에 있다. 이 항목의 (5)가 그 추이이고, 증명에 칸토어–베른슈타인 정리를 쓴다. 문제 142–147행은 어떤 집합 A 에 대해서도 𝒫(A) 에서 A 로의 단사가 없음을 보이라고 하고, 칸토어 정리의 대각선 논법을 직접 쓰는 힌트를 준다. 이 항목의 (7)의 마지막 문장은 같은 사실을 칸토어 정리와 (2)로 얻는다."
+    note: "출처는 'smaller than' 이 비반사적이고 추이적이라는 것이 분명하다고 하고 연습으로 남긴다(42–43행). 이 문장은 슈뢰더–베른슈타인 정리를 진술하는 절(schroder-bernstein.tex)보다 앞에 있다. 이 항목의 (5)가 그 추이이고, 증명에 칸토어–베른슈타인 정리를 쓴다. 문제 142–147행은 어떤 집합 A 에 대해서도 𝒫(A) 에서 A 로의 단사가 없음을 보이라고 하고, 칸토어 정리의 대각선 논법을 직접 쓰는 힌트를 준다. 이 항목의 (7)의 마지막 문장은 같은 사실을 칸토어 정리와 (2)로 얻는다. 출처 Proposition sbhelper(card-sb.tex:51–53)는 A ⊆ B ⊆ C 이고 |A| = |C| 이면 |A| = |B| 이고 |B| = |C| 라는 것이고, 확인 질문 '$A \\subseteq B \\subseteq C$이고 $|A| = |C|$이면 $|B|$에 대해 무엇을 말할 수 있는가?'의 답과 같다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인"
 added: 2026-12-15

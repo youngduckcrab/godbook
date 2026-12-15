@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, power-set, cartesian-product, function, 
 proof: full
 sources:
   - ref: hammack-book-of-proof
-    loc: "14.4절 The Cantor-Bernstein-Schröder Theorem, Example 14.6, p.288; 14.1절 Example 14.4, p.273; 14.1절 Exercises 1, 3, 11, p.274; 14.4절 Exercises 3, 6, p.290"
+    loc: "14.4절 The Cantor-Bernstein-Schröder Theorem, Example 14.6, p.288; 14.1절 Example 14.4, p.273; 14.1절 Example 14.3, p.273; 14.3절 Exercises 8, p.283; 14.1절 Exercises 1, 3, 11, p.274; 14.4절 Exercises 3, 6, p.290"
     checked: original
-    note: "Example 14.6 은 [0, 1) 과 (0, 1) 의 크기가 같음을, (0, 1) 로의 단사 f(x) = 1/4 + x/2 와 포함 함수 둘로 칸토어–베른슈타인–슈뢰더 정리를 써서 보인다. 이 항목의 (1)은 같은 방법(한쪽은 포함, 다른 쪽은 식으로 쓴 단사)을 [0, 1] 과 ℝ 에 쓴 것이다. Example 14.4 는 ℝ 과 (0, 1) 의 크기가 같음을 전단사로 보이고, 14.1절 연습문제 1, 3, 11 은 ℝ 과 (0, ∞), ℝ 과 (0, 1), [0, 1] 과 (0, 1) 의 크기가 같음을 보이라고 한다. 14.4절 연습문제 6 은 |𝒫(ℕ × ℕ)| = |𝒫(ℕ)| 이고 이 항목의 (2)의 증명이 그것을 쓴다. 14.4절 연습문제 3 은 ℕ 에서 {0, 1} 로의 함수 전체의 집합의 크기를 묻고, 이 항목의 (2)의 둘째 단사는 그 집합의 함수를 값이 1, 2 인 함수로 바꾼 것이다."
+    note: "Example 14.6 은 [0, 1) 과 (0, 1) 의 크기가 같음을, (0, 1) 로의 단사 f(x) = 1/4 + x/2 와 포함 함수 둘로 칸토어–베른슈타인–슈뢰더 정리를 써서 보인다. 이 항목의 (1)은 같은 방법(한쪽은 포함, 다른 쪽은 식으로 쓴 단사)을 [0, 1] 과 ℝ 에 쓴 것이다. Example 14.4 는 ℝ 과 (0, 1) 의 크기가 같음을 전단사로 보이고, 14.1절 연습문제 1, 3, 11 은 ℝ 과 (0, ∞), ℝ 과 (0, 1), [0, 1] 과 (0, 1) 의 크기가 같음을 보이라고 한다. 14.4절 연습문제 6 은 |𝒫(ℕ × ℕ)| = |𝒫(ℕ)| 이고 이 항목의 (2)의 증명이 그것을 쓴다. 14.4절 연습문제 3 은 ℕ 에서 {0, 1} 로의 함수 전체의 집합의 크기를 묻고, 이 항목의 (2)의 둘째 단사는 그 집합의 함수를 값이 1, 2 인 함수로 바꾼 것이다. 출처 Example 14.3(p.273)의 전단사 f(x) = x/(x + 1) : (0, ∞) → (0, 1) 은 이 항목의 (1)의 t 를 x > 0 에 제한한 것과 같은 식이다. 14.3절 연습문제 8(p.283)은 정수의 무한열 전체의 집합이 가산인지 묻는데, (2)의 ℕ^ℕ 와 같은 종류의 집합이다."
   - ref: open-logic-project-text
-    loc: "Reduction, 연습문제(prob) sfr:siz:red:prob:nat-nat, content/sets-functions-relations/size-of-sets/reduction.tex:108–112"
+    loc: "Reduction, 연습문제(prob) sfr:siz:red:prob:nat-nat, content/sets-functions-relations/size-of-sets/reduction.tex:108–112, 114–117; Non-enumerability 절, content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex:155"
     checked: original
-    note: "출처의 이 연습문제는 ℕ 에서 ℕ 으로의 함수 전체의 집합 X 가 enumerable 이 아님을, X 에서 {0, 1} 의 무한열 전체로의 전사를 주어 보이라고 한다. 이 항목의 (2)는 같은 집합 X 의 크기가 𝒫(ℕ) 의 크기와 같다는 것이고, 그 증명의 첫째 단사는 {0, 1} 의 열을 X 안에 넣는 방향이다."
+    note: "출처의 이 연습문제는 ℕ 에서 ℕ 으로의 함수 전체의 집합 X 가 enumerable 이 아님을, X 에서 {0, 1} 의 무한열 전체로의 전사를 주어 보이라고 한다. 이 항목의 (2)는 같은 집합 X 의 크기가 𝒫(ℕ) 의 크기와 같다는 것이고, 그 증명의 첫째 단사는 {0, 1} 의 열을 X 안에 넣는 방향이다. 바로 뒤의 연습문제(reduction.tex:114–117)는 자연수의 무한열 전체의 집합 ℕ^ω 가 nonenumerable 임을 보이라고 하고, non-enumerability-alt.tex:155 는 ℕ 에서 ℕ 으로의 함수 전체의 집합이 nonenumerable 이라고 적는다. 둘 다 (2)의 집합과 같은 집합이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인"
 added: 2026-12-15

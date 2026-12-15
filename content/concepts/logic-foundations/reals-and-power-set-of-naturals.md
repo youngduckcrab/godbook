@@ -13,11 +13,11 @@ sources:
   - ref: hammack-book-of-proof
     loc: "14.4절 The Cantor-Bernstein-Schröder Theorem, Theorem 14.11 과 증명, p.288; 14.4절 Exercises 2, 3, p.290"
     checked: original
-    note: "출처의 Theorem 14.11 은 ℝ 과 𝒫(ℕ) 의 크기가 같다는 것이다. 증명은 |ℝ| = |(0, 1)| = |[0, 1)| 로 옮긴 뒤, [0, 1) 의 수를 9 가 끝없이 이어지지 않는 소수 전개 0.b₁b₂b₃… 로 쓰고 {10b₁, 10²b₂, 10³b₃, …} − {0} 을 대응시키는 단사와, X ⊆ ℕ 에 i ∈ X 이면 b_i = 1, 아니면 b_i = 0 인 소수 0.b₁b₂b₃… 를 대응시키는 단사를 만들어 칸토어–베른슈타인–슈뢰더 정리를 쓴다. 둘째 단사가 단사라는 것은 'they differ in the i th decimal place' 라는 문장으로 보인다. 이 항목은 소수 전개를 쓰지 않는다. (1)은 유리수의 열거로 첫째 단사를 바꾼 것이고, (2)는 출처의 둘째 단사에서 밑 10 과 자리 숫자 1 을 밑 3 과 자리 숫자 2 로 바꾸고, 자리가 처음 다른 곳에서 꼬리를 등비급수로 어림해 단사를 증명한 것이다. 14.4절 연습문제 2 는 |ℝ²| = |ℝ| 를 보이라고 하며 |(0, 1) × (0, 1)| = |(0, 1)| 부터 보이라고 제안하고, 연습문제 3 은 ℕ 에서 {0, 1} 로의 함수 전체의 집합 F 에 대해 |ℝ| = |F| 를 보이라고 한다. 이 항목의 (5)와 (3)이 그 둘이다."
+    note: "출처의 Theorem 14.11 은 ℝ 과 𝒫(ℕ) 의 크기가 같다는 것이다. 증명은 |ℝ| = |(0, 1)| = |[0, 1)| 로 옮긴 뒤, [0, 1) 의 수를 9 가 끝없이 이어지지 않는 소수 전개 0.b₁b₂b₃… 로 쓰고 {10b₁, 10²b₂, 10³b₃, …} − {0} 을 대응시키는 단사와, X ⊆ ℕ 에 i ∈ X 이면 b_i = 1, 아니면 b_i = 0 인 소수 0.b₁b₂b₃… 를 대응시키는 단사를 만들어 칸토어–베른슈타인–슈뢰더 정리를 쓴다. 둘째 단사가 단사라는 것은 'they differ in the i th decimal place' 라는 문장으로 보인다. 이 항목은 소수 전개를 쓰지 않는다. (1)은 유리수의 열거로 첫째 단사를 바꾼 것이고, (2)는 출처의 둘째 단사에서 밑 10 과 자리 숫자 1 을 밑 3 과 자리 숫자 2 로 바꾸고, 자리가 처음 다른 곳에서 꼬리를 등비급수로 어림해 단사를 증명한 것이다. 14.4절 연습문제 2 는 |ℝ²| = |ℝ| 를 보이라고 하며 |(0, 1) × (0, 1)| = |(0, 1)| 부터 보이라고 제안하고, 연습문제 3 은 ℕ 에서 {0, 1} 로의 함수 전체의 집합 F 에 대해 |ℝ| = |F| 를 보이라고 한다. 이 항목의 (5)와 (3)이 그 둘이다. 출처는 Theorem 14.11 의 증명에서 g({1, 3}) = 0.101, g(∅) = 0, g(ℕ) = 0.111… 을 계산하고, 예시 '밑이 3 인 급수의 합의 몇 값'은 같은 집합에서 이 항목의 단사의 값을 계산한다. 출처는 같은 증명에서 0.359999… = 0.360 처럼 한 수에 두 전개가 있다는 것을 적는데, 반례 '밑 2 의 자리 숫자 1 로 적으면 단사가 아니다'가 같은 현상을 밑 2 에서 쓴다."
   - ref: open-logic-project-text
-    loc: "Defining the Basic Operations, Theorem continuumis2aleph0 와 증명의 뼈대, 연습문제(prob), content/set-theory/card-arithmetic/opps.tex:160–180"
+    loc: "Defining the Basic Operations, Theorem continuumis2aleph0 와 증명의 뼈대, 연습문제(prob), content/set-theory/card-arithmetic/opps.tex:160–180; Reduction 절, 연습문제(prob), content/sets-functions-relations/size-of-sets/reduction.tex:134–136"
     checked: original
-    note: "출처의 Theorem continuumis2aleph0 은 |ℝ| = 2^ω 이다. 증명의 뼈대는 𝒫(ω) 와 ℝ 사이에 양쪽으로 단사가 있음을 보이고 슈뢰더–베른슈타인 정리와 Lemma lem:SizePowerset2Exp 를 쓰는 것이며, 두 단사 f : 𝒫(ω) → ℝ 와 g : ℝ → 𝒫(ω) 를 만드는 것은 연습문제로 남긴다(170–179행). 이 항목의 (1), (2)가 그 두 단사이고, (3)이 정리를 이 사이트의 표기로 진술한 것이다."
+    note: "출처의 Theorem continuumis2aleph0 은 |ℝ| = 2^ω 이다. 증명의 뼈대는 𝒫(ω) 와 ℝ 사이에 양쪽으로 단사가 있음을 보이고 슈뢰더–베른슈타인 정리와 Lemma lem:SizePowerset2Exp 를 쓰는 것이며, 두 단사 f : 𝒫(ω) → ℝ 와 g : ℝ → 𝒫(ω) 를 만드는 것은 연습문제로 남긴다(170–179행). 이 항목의 (1), (2)가 그 두 단사이고, (3)이 정리를 이 사이트의 표기로 진술한 것이다. reduction.tex:134–136 의 연습문제는 ℝ 이 nonenumerable 임을 보이라고 하며, 이 항목의 (4)와 같은 결론이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인"
 added: 2026-12-15
