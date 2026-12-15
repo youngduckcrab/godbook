@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 체르멜로가 선택 공리에서 정렬을, 정렬에서 선택 공리를 끌어냈다고 적고 ZF 에서 둘이 같다는 정리를 진술한다(36–40). 오른쪽에서 왼쪽 방향의 증명(48–76)은 집합 A 를 고정하고 𝒫(A) ∖ {∅} 의 선택함수 f 를 잡은 뒤, 서수 위의 초한 재귀로 g(0) = f(A), 그리고 A = g[α] 이면 멈추고 아니면 g(α) = f(A ∖ g[α]) 로 정한다(48–58). 출처의 f 는 이 항목의 'X 의 선택함수' c 이다. 이어서 f 가 선택함수이므로 g(α) ∉ g[α] 이고 그래서 g 가 단사임을 보이고(64–70), 멈추지 않는다면 모든 서수 α 에서 α ≺ 𝒫(A) ∖ {∅} 이 되어 하르톡스 보조정리에 어긋난다고 하며(72–73. 출처의 \\cardless 는 ≺ 이다, open-logic-config.sty:953), g 가 어떤 서수에서 A 로의 전단사이므로 그것으로 A 를 정렬한다고 끝낸다(75). 이 항목의 (1)은 같은 길을 서수 대신 정렬집합 H(X) 위에서 간 것이다. 멈추는 꼴의 재귀는 transfinite-recursion-theorem 의 (2)이고, 하르톡스 정리는 𝒫(X) − {∅} 이 아니라 X 자신에 쓴다. 출처의 'g(α) ∉ g[α]' 는 transfinite-recursion-theorem 의 (2)의 (iii)에 해당한다. 예 '원소 셋인 집합에서 꺼내기'는 출처의 g(0) = f(A), g(α) = f(A ∖ g[α]) 의 꺼내기를 원소 셋인 집합에서 따라간 것이다."
   - ref: sep-axiom-of-choice
-    loc: "1. Origins and Chronology of the Axiom of Choice, sep-ac.txt:198–201, 246–249; 4. Mathematical Applications of the Axiom of Choice, sep-ac.txt:577–581"
+    loc: "1. Origins and Chronology of the Axiom of Choice, sep-ac.txt:102–108, 198–201, 246–249; 4. Mathematical Applications of the Axiom of Choice, sep-ac.txt:577–581"
     checked: original
-    note: "출처는 체르멜로가 선택 공리를 들여온 본래 목적이 '모든 집합은 정렬할 수 있다'는 칸토어 집합론의 원리를 세우는 것이었다고 적고(198–201), 연표의 1904/1908 항목에서 체르멜로가 선택 공리를 명시하고 그것으로 정렬 정리를 증명했다고 적는다(246–249). 4절은 'The Well-Ordering Theorem (Zermelo 1904, 1908). Every set can be well-ordered.' 을 선택 공리의 첫 응용으로 들고, 그 증명 뒤 둘이 같다는 것이 곧 알려졌다고 적는다(577–581). 이 사이트는 선택 공리를 받아들이지 않으므로 이 정리를 집합 하나에 대한 (1)의 꼴로 진술한다."
+    note: "출처는 체르멜로가 선택 공리를 들여온 본래 목적이 '모든 집합은 정렬할 수 있다'는 칸토어 집합론의 원리를 세우는 것이었다고 적고(198–201), 연표의 1904/1908 항목에서 체르멜로가 선택 공리를 명시하고 그것으로 정렬 정리를 증명했다고 적는다(246–249). 4절은 'The Well-Ordering Theorem (Zermelo 1904, 1908). Every set can be well-ordered.' 을 선택 공리의 첫 응용으로 들고, 그 증명 뒤 둘이 같다는 것이 곧 알려졌다고 적는다(577–581). 이 사이트는 선택 공리를 받아들이지 않으므로 이 정리를 집합 하나에 대한 (1)의 꼴로 진술한다. 예 '유한집합에서는 가장 큰 원소를 주는 선택함수'의 가장 큰 원소를 주는 규칙은 출처가 실수의 쌍에서 큰 원소를 주는 함수를 선택함수의 예로 드는 것(102–108)과 같은 발상이다."
   - ref: sep-settheory-early
     loc: "3. Critical Period 절, sep-early.txt:700–703"
     checked: original

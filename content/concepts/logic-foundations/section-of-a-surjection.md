@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, power-set, cartesian-product, function, 
 proof: full
 sources:
   - ref: sep-axiom-of-choice
-    loc: "1. Origins and Chronology of the Axiom of Choice, AC4, sep-ac.txt:142–146; 5. The Axiom of Choice and Logic, sep-ac.txt:835–868"
+    loc: "1. Origins and Chronology of the Axiom of Choice, sep-ac.txt:71–78, AC4, sep-ac.txt:142–146; 5. The Axiom of Choice and Logic, sep-ac.txt:835–868"
     checked: original
-    note: "출처는 'AC4: Any surjective function has a right inverse.' 를 적고, 이것이 관계의 꼴인 AC3 과 보통의 집합론에서 동치라고 적는다(142–146). (6)이 AC4 와 선택 공리의 동치를 이 사이트의 꼴(모든 집합에 선택함수가 있다)로 진술한 것이다. 출처는 5절에서 디아코네스쿠의 논증을 적을 때 동치류로 보내는 사상에 AC4 를 써서 각 동치류에 그 원소를 대응시키는 사상을 얻는다(838–868). (4)가 말하는 대로 전사의 오른쪽 역이 역상들의 선택함수를 주는 한 경우이다."
+    note: "출처는 'AC4: Any surjective function has a right inverse.' 를 적고, 이것이 관계의 꼴인 AC3 과 보통의 집합론에서 동치라고 적는다(142–146). (6)이 AC4 와 선택 공리의 동치를 이 사이트의 꼴(모든 집합에 선택함수가 있다)로 진술한 것이다. 출처는 5절에서 디아코네스쿠의 논증을 적을 때 동치류로 보내는 사상에 AC4 를 써서 각 동치류에 그 원소를 대응시키는 사상을 얻는다(838–868). (4)가 말하는 대로 전사의 오른쪽 역이 역상들의 선택함수를 주는 한 경우이다. 예 '역상의 크기를 곱한 오른쪽 역의 개수'에서 개수를 역상의 크기의 곱으로 세는 것은 출처가 인용하는 체르멜로의 'covering 의 개수는 부분집합 M′ 들의 크기의 곱과 같다'(71–78)와 같은 발상이다."
   - ref: open-logic-project-text
     loc: "Inverses of Functions, content/sets-functions-relations/functions/inverses.tex:54–59, 91–119"
     checked: original
-    note: "출처는 f : A → B 에 대하여 모든 y ∈ B 에서 f(h(y)) = y 인 h : B → A 를 f 의 'right inverse' 라 정의하고(54–59), 전사는 오른쪽 역을 갖는다는 명제(91–95)를 y 마다 f(x_y) = y 인 x_y 를 골라 증명한다(97–113). 그 각주(102–111)는 이 증명이 선택 공리를 가정한다고 적고, A = ℕ 이거나 A 가 유한이거나 f 가 전단사이면 선택 공리가 필요 없다고 적는다. 이 항목의 (1)은 그 증명의 '고르기'를 정의역의 선택함수 하나로 바꾼 것이다. 출처가 말한 경우 가운데 정의역이 ℕ 이거나 유한인 경우에는 정의역에 선택함수가 있고(choice-function 의 (4)), 함수가 전단사인 경우에는 역상들의 집합족의 선택함수가 하나뿐이어서 (4)가 오른쪽 역을 준다. 출처는 오른쪽 역을 갖는 함수가 전사라는 것을 연습문제로 둔다(116–119). 이것은 injections-and-surjections-compared 의 (3)이다."
+    note: "출처는 f : A → B 에 대하여 모든 y ∈ B 에서 f(h(y)) = y 인 h : B → A 를 f 의 'right inverse' 라 정의하고(54–59), 전사는 오른쪽 역을 갖는다는 명제(91–95)를 y 마다 f(x_y) = y 인 x_y 를 골라 증명한다(97–113). 그 각주(102–111)는 이 증명이 선택 공리를 가정한다고 적고, A = ℕ 이거나 A 가 유한이거나 f 가 전단사이면 선택 공리가 필요 없다고 적는다. 이 항목의 (1)은 그 증명의 '고르기'를 정의역의 선택함수 하나로 바꾼 것이다. 출처가 말한 경우 가운데 정의역이 ℕ 이거나 유한인 경우에는 정의역에 선택함수가 있고(choice-function 의 (4)), 함수가 전단사인 경우에는 역상들의 집합족의 선택함수가 하나뿐이어서 (4)가 오른쪽 역을 준다. 출처는 오른쪽 역을 갖는 함수가 전사라는 것을 연습문제로 둔다(116–119). 이것은 injections-and-surjections-compared 의 (3)이다. 확인 질문 '$g$가 전단사이면 오른쪽 역은 무엇인가?'는 각주의 전단사인 경우(110–111)와 같은 관찰이고, 확인 질문 '(1)에서 $B \\subseteq \\mathbb{N}$이고 $c$가 $c_{\\mathbb{N}}$을 제한한 것이면 $s$는 무엇인가?'는 각주가 선택 공리가 필요 없다고 하는 정의역이 ℕ 인 경우(109)와 같은 경우이다."
   - ref: hammack-book-of-proof
     loc: "14.3절 Exercises 1, p.283; 14.4절 Exercises 7, p.290; Solutions for Chapter 14, 14.3절 1, p.363, 14.4절 7, p.364"
     checked: original

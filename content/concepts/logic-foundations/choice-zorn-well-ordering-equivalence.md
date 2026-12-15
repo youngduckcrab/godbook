@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(1)의 (바)는 출처의 Lemma 6 (Unbounded Chain) 의 결론 'For every poset P there exists a chain C ⊆ P with no strict upper bound' 이다. 출처는 Lemma 6 을 선택 공리를 가정해 증명하고, 'Since Zorn’s Lemma implies AC, we immediately have' 로 Corollary 8 'The Unbounded Chain Lemma is equivalent to AC over Zermelo-Fraenkel set theory.' 을 적는다. 초른 보조정리에서 선택 공리가 나온다는 것은 출처에 증명이 없고, 이 항목은 그것을 zorn-lemma-gives-choice-function 의 (2)와 (4)로 증명했다. (가)에서 (바), (바)에서 (마)로 가는 길은 출처의 Lemma 6 과 Corollary 7 의 증명과 같다."
   - ref: sep-axiom-of-choice
-    loc: "3. Maximal Principles and Zorn’s Lemma, sep-ac.txt:538–540, 555–563; 4. Mathematical Applications of the Axiom of Choice, sep-ac.txt:573–581"
+    loc: "1. Origins and Chronology of the Axiom of Choice, AC4, sep-ac.txt:142–146; 3. Maximal Principles and Zorn’s Lemma, sep-ac.txt:459–463, 538–540, 555–563; 4. Mathematical Applications of the Axiom of Choice, sep-ac.txt:573–581"
     checked: original
-    note: "출처는 초른 보조정리와 선택 공리가 집합론적으로 같지만 앞의 것을 뒤의 것에서 끌어내기가 거꾸로보다 훨씬 어렵다고 적는다(sep-ac.txt:538–540). 출처의 연표는 1933년 함부르크에서 처음 적힌 초른 보조정리를 슈발레와 아르틴이 곧 받아들였고, 초른 보조정리가 선택 공리를 준다는 것, 곧 둘이 (집합론의 나머지 공리 위에서) 같다는 것을 처음 알아챈 사람이 아르틴인 것으로 보인다고 적는다(555–563). 출처는 정렬 정리가 체르멜로의 1904년 증명 뒤 곧 선택 공리와 같다는 것이 알려졌다고 적는다(577–581)."
+    note: "출처는 초른 보조정리와 선택 공리가 집합론적으로 같지만 앞의 것을 뒤의 것에서 끌어내기가 거꾸로보다 훨씬 어렵다고 적는다(sep-ac.txt:538–540). 출처의 연표는 1933년 함부르크에서 처음 적힌 초른 보조정리를 슈발레와 아르틴이 곧 받아들였고, 초른 보조정리가 선택 공리를 준다는 것, 곧 둘이 (집합론의 나머지 공리 위에서) 같다는 것을 처음 알아챈 사람이 아르틴인 것으로 보인다고 적는다(555–563). 출처는 정렬 정리가 체르멜로의 1904년 증명 뒤 곧 선택 공리와 같다는 것이 알려졌다고 적는다(577–581). (1)의 (라)는 출처의 'AC4: Any surjective function has a right inverse.'(142–146)이다. 출처는 초른 보조정리를 'Every nonempty inductive partially ordered set has a maximal element.' 로 진술한다(459–463). 확인 질문 '(마)의 가정을 \"$P$의 공집합이 아닌 모든 사슬이 $P$ 안에 상계를 가지면\"으로 바꾸면 그 문장은 선택 공리와 같은가?'는 출처처럼 P 가 공집합이 아니라는 것을 따로 두지 않을 때 공집합인 사슬이 그 구실을 한다는 것을 다룬다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. 국소 꼴 진술과 ZL ⇒ AC 증명 확인, SEP·Incatasciato 위치 대조."
 added: 2026-12-15

@@ -13,11 +13,11 @@ sources:
   - ref: open-logic-project-text
     loc: "The Well-Ordering Problem 절, Theorem thmwochoice 의 증명의 왼쪽에서 오른쪽 방향, content/set-theory/choice/wellorderingproblem.tex:38–46; The General Idea of an Ordinal 절, content/set-theory/ordinals/idea.tex:41–43; The Strength of Replacement 절, content/set-theory/replacement/strength.tex:28–33"
     checked: original
-    note: "출처는 ZF 에서 정렬 공리와 선택 공리가 같다는 정리(38–40)의 한 방향을, 집합들의 집합 A 에 대해 합집합 ⋃A 를 정렬 공리로 정렬하고 'f(x) = x 의 가장 작은 원소'로 두면 이것이 A 의 선택함수라는 것으로 증명한다(43–46). 이 항목의 (1)은 같은 발상을 정렬집합 W 하나에 대해 적은 것이다. 출처는 ⋃A 를 합집합 공리로 만들지만, 이 사이트의 집합족은 집합 X 의 부분집합들의 집합이므로 합집합을 새로 만들지 않고 X 의 정렬을 쓴다((1)의 둘째 문장). 정렬 공리 'Every set can be well-ordered.' 는 content/set-theory/cardinals/cardsasords.tex:36–38 에 있다. 예 '짝수 뒤에 홀수를 둔 정렬의 선택함수'의 정렬 순서는 출처가 짝수를 크기순으로 늘어놓은 뒤 홀수를 크기순으로 두는 순서로 드는 것(The General Idea of an Ordinal 절, content/set-theory/ordinals/idea.tex:41–43; The Strength of Replacement 절, content/set-theory/replacement/strength.tex:28–33)과 같은 순서이다. 출처의 자연수는 0 부터이고 이 사이트의 ℕ 은 1 부터이다."
+    note: "출처는 ZF 에서 정렬 공리와 선택 공리가 같다는 정리(38–40)의 한 방향을, 집합들의 집합 A 에 대해 합집합 ⋃A 를 정렬 공리로 정렬하고 'f(x) = x 의 가장 작은 원소'로 두면 이것이 A 의 선택함수라는 것으로 증명한다(43–46). 이 항목의 (1)은 같은 발상을 정렬집합 W 하나에 대해 적은 것이다. 출처는 ⋃A 를 합집합 공리로 만들지만, 이 사이트의 집합족은 집합 X 의 부분집합들의 집합이므로 합집합을 새로 만들지 않고 X 의 정렬을 쓴다((1)의 셋째 문장). 정렬 공리 'Every set can be well-ordered.' 는 content/set-theory/cardinals/cardsasords.tex:36–38 에 있다. 예 '짝수 뒤에 홀수를 둔 정렬의 선택함수'의 정렬 순서는 출처가 짝수를 크기순으로 늘어놓은 뒤 홀수를 크기순으로 두는 순서로 드는 것(The General Idea of an Ordinal 절, content/set-theory/ordinals/idea.tex:41–43; The Strength of Replacement 절, content/set-theory/replacement/strength.tex:28–33)과 같은 순서이다. 출처의 자연수는 0 부터이고 이 사이트의 ℕ 은 1 부터이다."
   - ref: sep-axiom-of-choice
-    loc: "1. Origins and Chronology of the Axiom of Choice, sep-ac.txt:102–108; 4. Mathematical Applications of the Axiom of Choice, sep-ac.txt:577–581"
+    loc: "1. Origins and Chronology of the Axiom of Choice, sep-ac.txt:71–78, 102–108; 4. Mathematical Applications of the Axiom of Choice, sep-ac.txt:577–581"
     checked: original
-    note: "출처는 실수의 두 원소 집합들의 모임에서 작은 원소를 주는 함수와 큰 원소를 주는 함수를 선택함수의 예로 든다(102–108). 예 '원소 셋인 집합의 정렬과 선택함수'에서 보통의 순서와 거꾸로 된 순서가 주는, 늘 가장 작은 수와 늘 가장 큰 수를 주는 두 선택함수는 같은 발상이다. 출처는 체르멜로가 1904년에 선택 공리에서 정렬 정리를 증명한 뒤 둘이 같다는 것이 곧 알려졌다고 적는다(577–581). 이 항목의 (1)은 그 가운데 정렬에서 선택함수로 가는 쪽이다."
+    note: "출처는 실수의 두 원소 집합들의 모임에서 작은 원소를 주는 함수와 큰 원소를 주는 함수를 선택함수의 예로 든다(102–108). 예 '원소 셋인 집합의 정렬과 선택함수'에서 보통의 순서와 거꾸로 된 순서가 주는, 늘 가장 작은 수와 늘 가장 큰 수를 주는 두 선택함수는 같은 발상이다. 출처는 체르멜로가 1904년에 선택 공리에서 정렬 정리를 증명한 뒤 둘이 같다는 것이 곧 알려졌다고 적는다(577–581). 이 항목의 (1)은 그 가운데 정렬에서 선택함수로 가는 쪽이다. 같은 예에서 선택함수의 개수 24 를 부분집합마다의 가짓수의 곱으로 세는 것은 출처가 인용하는 체르멜로의 'covering 의 개수는 부분집합 M′ 들의 크기의 곱과 같다'(71–78)와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. 선택함수의 개수(3원소 24, 4원소 20736)와 정렬에서 온 것의 개수 재계산, OL·SEP 위치 대조."
 added: 2026-12-15

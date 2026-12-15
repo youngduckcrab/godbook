@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 선택 공리의 이른 응용으로 'Every infinite set has a denumerable subset.' 을 들고, 이 원리가 선택 공리보다 약하지만 집합론의 나머지 공리만으로는 증명할 수 없다고 적는다. 이 항목은 그 원리를 무한집합 X 에 선택함수가 있다는 가정 아래 증명하고, 선택 공리가 성립하면 그 원리가 성립한다는 것을 (4)의 마지막 문장으로 진술한다."
   - ref: open-logic-project-text
-    loc: "Countable Choice, content/set-theory/choice/countablechoice.tex:35–85; Hilbert's Hotel, content/sets-functions-relations/infinite/hilberts-hotel.tex:60–64"
+    loc: "Countable Choice, content/set-theory/choice/countablechoice.tex:35–85; Hilbert's Hotel, content/sets-functions-relations/infinite/hilberts-hotel.tex:25–30, 60–64; Enumerations and Enumerable Sets, content/sets-functions-relations/size-of-sets/enumerability-alt.tex:104–114"
     checked: original
-    note: "countablechoice.tex 의 예(35–85)는 모든 집합 A 에서 ω ≤ |A| 이거나 어떤 n ∈ ω 와 A ≈ n 이라는 정리를 Z⁻ 와 가산 선택에서 진술하고(49–52), 데데킨트의 증명을 적는다. 그 증명은 n 마다 원소가 2ⁿ 개인 부분집합 A_n 을 잡고 B_n = A_n ∖ ⋃_{i<n} A_i 에서 원소 c_n 을 잡으며(54–73), 출처는 이 증명이 가산 선택을 두 번 쓴다고 적는다(78–80). 출처는 코언(1966)이 선택이 없으면 이 결과가 성립하지 않을 수 있음을, 곧 ω 와 비교할 수 없는 집합이 ZF 와 모순되지 않음을 보였다고 적는다(80–84). 이 항목의 (2)는 그 정리의 무한집합 쪽을 X 의 선택함수 하나로 증명한 것이고, 증명은 A_n 을 쓰지 않고 쓴 원소의 유한집합 S(n) 을 재귀로 늘린다. hilberts-hotel.tex:60–64 는 A 에서 A 의 진부분집합으로의 단사가 있는 집합을 'Dedekind infinite' 라 정의한다. (4)의 (c)가 이 조건이다."
+    note: "countablechoice.tex 의 예(35–85)는 모든 집합 A 에서 ω ≤ |A| 이거나 어떤 n ∈ ω 와 A ≈ n 이라는 정리를 Z⁻ 와 가산 선택에서 진술하고(49–52), 데데킨트의 증명을 적는다. 그 증명은 n 마다 원소가 2ⁿ 개인 부분집합 A_n 을 잡고 B_n = A_n ∖ ⋃_{i<n} A_i 에서 원소 c_n 을 잡으며(54–73), 출처는 이 증명이 가산 선택을 두 번 쓴다고 적는다(78–80). 출처는 코언(1966)이 선택이 없으면 이 결과가 성립하지 않을 수 있음을, 곧 ω 와 비교할 수 없는 집합이 ZF 와 모순되지 않음을 보였다고 적는다(80–84). 이 항목의 (2)는 그 정리의 무한집합 쪽을 X 의 선택함수 하나로 증명한 것이고, 증명은 A_n 을 쓰지 않고 쓴 원소의 유한집합 S(n) 을 재귀로 늘린다. hilberts-hotel.tex:60–64 는 A 에서 A 의 진부분집합으로의 단사가 있는 집합을 'Dedekind infinite' 라 정의한다. (4)의 (c)가 이 조건이다. 예시 '자연수 위에서 가장 작은 원소로 꺼내기'의 h(n) = n + 1 과 h(ℕ) = ℕ − {1} 은 출처가 인용하는 힐베르트의 호텔에서 손님을 한 칸씩 옮겨 1번 방을 비우는 것(hilberts-hotel.tex:25–30)과 같은 대상이고, (3)은 같은 발상이다. 예시 '정수를 차례로 꺼내기'에서 정수가 0, 1, −1, 2, −2, … 의 차례로 나오는 것은 출처가 정수를 0, −1, 1, −2, 2, … 로 열거하는 것(enumerability-alt.tex:104–114)과 같은 발상이고 부호의 차례만 다르다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인(경계값, 출처 대조). 독립 검토를 거치지 않았다."
 added: 2026-12-15

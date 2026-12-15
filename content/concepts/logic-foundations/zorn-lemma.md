@@ -17,7 +17,7 @@ sources:
   - ref: sep-axiom-of-choice
     loc: "3. Maximal Principles and Zorn’s Lemma, sep-ac.txt:449–484, 538–568"
     checked: original
-    note: "출처는 모든 사슬이 상계를 갖는 부분순서집합을 'inductive' 라 부르고 초른 보조정리를 'Every nonempty inductive partially ordered set has a maximal element.' 로 진술한다(sep-ac.txt:459–463). 출처는 공집합이 아니라는 것을 따로 적는다. 이 항목의 가정 '모든 사슬이 P 안에 상계를 갖는다' 에는 공집합인 사슬이 들어가므로 P ≠ ∅ 이 따라 나오고, (5)가 두 꼴이 같은 가정이라는 것을 보인다. 출처는 원소를 차례로 '고르는' 비형식적 논증을 적고 그것을 엄밀하게 하면 체르멜로–프렝켈 집합론에서 AC1 으로부터 초른 보조정리가 증명된다고 적는다(sep-ac.txt:464–484). 출처는 초른 보조정리와 선택 공리가 집합론적으로 같지만 앞의 것을 뒤의 것에서 끌어내기가 거꾸로보다 훨씬 어렵다고 적고(538–540), 극대 원리의 연표를 적는다(541–568)."
+    note: "출처는 모든 사슬이 상계를 갖는 부분순서집합을 'inductive' 라 부르고 초른 보조정리를 'Every nonempty inductive partially ordered set has a maximal element.' 로 진술한다(sep-ac.txt:459–463). 출처는 공집합이 아니라는 것을 따로 적는다. 이 항목의 가정 '모든 사슬이 P 안에 상계를 갖는다' 에는 공집합인 사슬이 들어가므로 P ≠ ∅ 이 따라 나오고, (5)가 두 꼴이 같은 가정이라는 것을 보인다. 확인 질문 '$P = \\emptyset$이면 (3)의 가정과 결론은 각각 성립하는가?'도 이 차이를 P = ∅ 에서 따진다. 출처는 원소를 차례로 '고르는' 비형식적 논증을 적고 그것을 엄밀하게 하면 체르멜로–프렝켈 집합론에서 AC1 으로부터 초른 보조정리가 증명된다고 적는다(sep-ac.txt:464–484). 출처는 초른 보조정리와 선택 공리가 집합론적으로 같지만 앞의 것을 뒤의 것에서 끌어내기가 거꾸로보다 훨씬 어렵다고 적고(538–540), 극대 원리의 연표를 적는다(541–568)."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. 국소 꼴 진술과 ZL ⇒ AC 증명 확인, SEP·Incatasciato 위치 대조."
 added: 2026-12-15

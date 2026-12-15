@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 이 결과를 Hartogs(1915, Mathematische Annalen 76 권)의 것으로 소개하고(hartogs.tex:8–10), 'ZF 에서, 모든 집합 A 에 대하여 α 에서 A 로의 단사가 없는 서수 α 가 있다'는 꼴로 진술한다(12–14. 출처의 \\cardnless 는 ⋠ 이다). 증명은 A 의 부분집합 위의 정렬 전체의 집합 C 를 계층 V_{rank(A)+5} 안에서 분리로 만들고(17–24), 치환 공리로 그 순서형 전체의 집합 α 를 만들어 α 가 서수임을 보인 뒤(25–35), 단사 f : α → A 가 있으면 f 로 옮긴 정렬 ⟨ran f, R⟩ 이 C 에 속해 α ∈ α 가 된다는 모순으로 끝낸다(37–44). 이 항목의 (3)의 귀류는 같은 발상이다: 단사로 옮긴 정렬이 𝒲(X) 에 속하고, 그 동치류 앞의 원소 전체가 H(X) 전체와 순서동형이 되어 '정렬집합은 자기의 진부분 시작 마디와 순서동형이 아니다'에 어긋난다. 서수와 치환 대신 동치류의 집합 H(X) 와 (2)를 쓰는 것이 출처와 다르다. 출처의 R = {⟨f(α), f(β)⟩ ∈ A × A : α ∈ β} (41)는 같은 글자 α 를 증명의 서수와 묶인 변수에 함께 쓴다."
   - ref: open-logic-project-text
-    loc: "Ordinals as Order-Types 절, Theorem thmOrdinalRepresentation 의 증명, content/set-theory/ordinals/ordtype.tex:14–43; Corollary ordtypesworklikeyouwant, ordtype.tex:56–62"
+    loc: "Ordinals as Order-Types 절, Theorem thmOrdinalRepresentation 의 증명, content/set-theory/ordinals/ordtype.tex:14–43; Corollary ordtypesworklikeyouwant, ordtype.tex:56–62; The General Idea of an Ordinal 절, content/set-theory/ordinals/idea.tex:21–39"
     checked: original
-    note: "출처는 모든 정렬이 하나뿐인 서수와 순서동형이라는 것을 보일 때 b ∈ B 에 ⟨B_b, ⋖_b⟩ 와 순서동형인 서수 β 를 짝지은 f = {⟨β, b⟩ : …} 를 치환 공리로 만든다(ordtype.tex:25–30). 이 항목의 (2)의 τ_p 는 a ∈ S 에 '(S, R) 를 a 앞까지 자른 정렬'의 동치류를 짝짓는 것으로 같은 발상이고, 값이 H(X) 의 원소이므로 재귀 정리의 (1)로 함수가 된다. 출처의 Corollary 는 'ordtype(A, <) ∈ ordtype(B, ⋖) 인 것은 정확히 어떤 b ∈ B 에 대해 ⟨A, <⟩ 가 ⟨B_b, ⋖_b⟩ 와 순서동형일 때'라고 적고(56–62), H(X) 위의 ≺_H 를 '짧다'로 정한 것은 이것과 같은 꼴이다."
+    note: "출처는 모든 정렬이 하나뿐인 서수와 순서동형이라는 것을 보일 때 b ∈ B 에 ⟨B_b, ⋖_b⟩ 와 순서동형인 서수 β 를 짝지은 f = {⟨β, b⟩ : …} 를 치환 공리로 만든다(ordtype.tex:25–30). 이 항목의 (2)의 τ_p 는 a ∈ S 에 '(S, R) 를 a 앞까지 자른 정렬'의 동치류를 짝짓는 것으로 같은 발상이고, 값이 H(X) 의 원소이므로 재귀 정리의 (1)로 함수가 된다. 출처의 Corollary 는 'ordtype(A, <) ∈ ordtype(B, ⋖) 인 것은 정확히 어떤 b ∈ B 에 대해 ⟨A, <⟩ 가 ⟨B_b, ⋖_b⟩ 와 순서동형일 때'라고 적고(56–62), H(X) 위의 ≺_H 를 '짧다'로 정한 것은 이것과 같은 꼴이다. 예시 '자연수의 집합'의 순서 (ℕ, ≼₁), 곧 1 을 맨 뒤로 보낸 자연수의 순서는 출처가 자연수의 0 을 맨 뒤로 옮긴 순서(idea.tex:21–39)와 같은 모양이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. OL 오식 세 곳 원문 대조, 짝수 꺼내기 예와 |𝒲(X)|·|H(X)| 재계산."
 added: 2026-12-15

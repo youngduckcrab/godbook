@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 ZF 에서 정렬 공리와 선택 공리가 같다는 정리를 진술하고(wellorderingproblem.tex:38–40) 두 방향을 증명한 뒤(42–76), '정렬 공리와 선택 공리는 함께 서거나 함께 넘어진다'고 적는다(78–79). 출처의 정렬 공리는 'Every set can be well-ordered.'(cardinals/cardsasords.tex:36–38)이다. 출처는 따로 hartogs.tex:49–56 에서 정렬 공리와 '모든 A, B 에 대하여 A ≼ B 이거나 B ≼ A' 가 같다는 정리를 진술한다. 이 항목의 (4)의 (가), (나), (다)가 이 두 정리를 함께 적은 것이다. 이 항목은 이것을 집합 하나에 대한 (1)에서 끌어내며, 출처가 공리 전체에 대해 증명하는 동치를 집합마다의 동치로 먼저 적는다. 예 '정수와 자연수의 곱'에서 정수를 0, 1, −1, 2, −2, … 의 차례로 세우는 것은 출처가 정수를 0, −1, 1, −2, 2, … 로 열거하는 것(enumerability-alt.tex:104–114)과 같은 발상이고 부호의 차례만 다르다."
   - ref: sep-axiom-of-choice
-    loc: "4. Mathematical Applications of the Axiom of Choice, sep-ac.txt:573–581"
+    loc: "1. Origins and Chronology of the Axiom of Choice, AC4, sep-ac.txt:142–146; 4. Mathematical Applications of the Axiom of Choice, sep-ac.txt:573–581"
     checked: original
-    note: "출처는 선택 공리의 응용 가운데 여럿이 선택 공리와 형식적으로 같다는 것이 증명되었다고 적고(573–575), 그 첫째로 'The Well-Ordering Theorem (Zermelo 1904, 1908). Every set can be well-ordered.' 을 들며, 체르멜로의 증명 뒤 둘이 같다는 것이 곧 알려졌다고 적는다(577–581). 이 항목의 (4)의 (가)와 (나)가 이 동치이다."
+    note: "출처는 선택 공리의 응용 가운데 여럿이 선택 공리와 형식적으로 같다는 것이 증명되었다고 적고(573–575), 그 첫째로 'The Well-Ordering Theorem (Zermelo 1904, 1908). Every set can be well-ordered.' 을 들며, 체르멜로의 증명 뒤 둘이 같다는 것이 곧 알려졌다고 적는다(577–581). 이 항목의 (4)의 (가)와 (나)가 이 동치이다. (4)의 (라)는 출처의 'AC4: Any surjective function has a right inverse.'이고, 출처는 AC4 가 관계의 꼴인 AC3 과 보통의 집합론에서 동치라고 적는다(142–146)."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. 선택함수의 개수(3원소 24, 4원소 20736)와 정렬에서 온 것의 개수 재계산, OL·SEP 위치 대조."
 added: 2026-12-15
