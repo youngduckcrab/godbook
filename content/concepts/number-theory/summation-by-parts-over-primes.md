@@ -24,7 +24,7 @@ added: 2026-12-15
 ---
 
 :::statement
-수열은 [[sequence|수열]]의 것이고, [[summation-by-parts|부분합으로 바꾸어 더하기]]는 해석학 입문의 그 항목이다. $\operatorname{Pr}(x)$, $|\operatorname{Pr}(x)|$와 소수 위의 합 $\sum_{p \le x}$는 [[prime-counting|x 이하인 소수의 집합과 개수]]의 것이고, 실수의 유한 합 $\sum_{n=m}^{N}$과 빈 합은 [[finite-sum-of-reals|실수의 유한 합]]의 것이다.
+수열은 [[sequence|수열]]의 것이고, [[summation-by-parts|부분합으로 바꾸어 더하기]]는 급수와 멱급수의 그 항목이다. $\operatorname{Pr}(x)$, $|\operatorname{Pr}(x)|$와 소수 위의 합 $\sum_{p \le x}$는 [[prime-counting|x 이하인 소수의 집합과 개수]]의 것이고, 실수의 유한 합 $\sum_{n=m}^{N}$과 빈 합은 [[finite-sum-of-reals|실수의 유한 합]]의 것이다.
 
 소수 $p$마다 실수 $g(p)$가 정해져 있고, $2$ 이상인 정수 $n$마다 실수 $h(n)$이 정해져 있다고 하자. 실수 $y$에 대하여
 $$
@@ -63,7 +63,7 @@ $$
 :::
 
 :::english
-Sequences are as in the entry on sequences, and summation by parts is the entry of that name in the introduction to analysis. $\operatorname{Pr}(x)$, $|\operatorname{Pr}(x)|$ and the sum over primes $\sum_{p \le x}$ are as in the entry on the set and number of primes up to $x$, and finite sums $\sum_{n=m}^{N}$ and empty sums are as in the entry on finite sums of real numbers.
+Sequences are as in the entry on sequences, and summation by parts is the entry of that name in the course on series and power series. $\operatorname{Pr}(x)$, $|\operatorname{Pr}(x)|$ and the sum over primes $\sum_{p \le x}$ are as in the entry on the set and number of primes up to $x$, and finite sums $\sum_{n=m}^{N}$ and empty sums are as in the entry on finite sums of real numbers.
 
 Suppose a real number $g(p)$ is given for each prime $p$ and a real number $h(n)$ for each integer $n \ge 2$. For a real number $y$, let
 $$
@@ -101,7 +101,7 @@ $$
 
 ## 직관
 
-소수 위의 합 $\sum_{p \le N} g(p) h(p)$는 $1$부터 $N$까지의 정수 위의 합으로 보면, 소수가 아닌 자리의 항이 $0$인 합입니다. 그러면 해석학 입문의 부분합으로 바꾸어 더하기를 그대로 쓸 수 있고, 그때 나타나는 부분합이 $G(n)$입니다. 무게 $g(p)$를 잘 아는 함수의 부분합으로 옮기고, 남은 인수 $h$는 차 $h(n) - h(n+1)$로만 남기는 것이 이 공식의 쓸모입니다. $h$가 천천히 변하면 그 차가 작아서 어림하기 쉬워집니다.
+소수 위의 합 $\sum_{p \le N} g(p) h(p)$는 $1$부터 $N$까지의 정수 위의 합으로 보면, 소수가 아닌 자리의 항이 $0$인 합입니다. 그러면 급수와 멱급수의 부분합으로 바꾸어 더하기를 그대로 쓸 수 있고, 그때 나타나는 부분합이 $G(n)$입니다. 무게 $g(p)$를 잘 아는 함수의 부분합으로 옮기고, 남은 인수 $h$는 차 $h(n) - h(n+1)$로만 남기는 것이 이 공식의 쓸모입니다. $h$가 천천히 변하면 그 차가 작아서 어림하기 쉬워집니다.
 
 (3)에서 $h(n) = 1/n$의 차는 $1/(n(n+1))$이고, 소수의 개수 $|\operatorname{Pr}(n)|$은 체비쇼프의 소수 어림으로 위아래가 잡혀 있으므로 소수의 역수의 합을 어림할 수 있게 됩니다. 같은 방법으로 $g(p) = \ln p/p$, $h(n) = 1/\ln n$으로 두면 $\sum_{p \le N} 1/p$를 $\ln p/p$의 부분합으로 다시 쓸 수 있습니다.
 
