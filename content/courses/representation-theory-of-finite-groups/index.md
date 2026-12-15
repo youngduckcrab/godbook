@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, linear-algebra, linear-algebra-2, linear-algebra-4, complex-numbers, complex-linear-algebra, modules-over-euclidean-domains, polynomials-fields-and-galois, analysis-intro, combinatorics-and-graphs, riemann-integral, multivariable-analysis]
 status: in-progress
 planned_units:
-  - 표현과 얽힘 사상
   - 마슈케 정리와 슈어 보조정리
   - 지표와 직교 관계
   - 지표가 정하는 것
