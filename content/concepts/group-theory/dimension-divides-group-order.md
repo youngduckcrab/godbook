@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "출처 Theorem 15.7 은 기약 표현의 차원 n_i 가 |G| 를 나눈다고 진술한다. 증명은 지표의 직교 관계에서 |G| = Σ_j r_j χ_i(g_j) χ_i(g_j^{-1}) 를 쓰고 n_i 로 나누어 Σ_j λ_{ij} χ_i(g_j^{-1}) = |G|/n_i 를 얻은 뒤, 왼쪽이 대수적 정수(Proposition 15.5 와 Lemma 15.6)이고 오른쪽이 유리수라서 정수라고 한다. 이 항목의 (1)은 χ_i(g_j^{-1}) 대신 켤레값 \\overline{χ_V(a_C)} 로 적은 같은 등식이다(지표의 값 항목의 (2)에 의해 두 수는 같다)."
   - ref: singh-representation-theory-of-finite-groups
-    loc: "12.2 Character Table of Some Groups, Example 12.6, p.57"
+    loc: "12.2 Character Table of Some Groups, Example 12.6, p.57; 2장 Representation of a Group, Example 2.16, p.14"
     checked: original
-    note: "예시 'S₃ 의 세 기약 표현에서 (1) 확인하기' 의 켤레류의 크기 1, 3, 2 와 세 기약 지표의 값은 출처 Example 12.6 의 S3 지표표와 같은 대상이다."
+    note: "예시 'S₃ 의 세 기약 표현에서 (1) 확인하기' 의 켤레류의 크기 1, 3, 2 와 세 기약 지표의 값은 출처 Example 12.6 의 S3 지표표와 같은 대상이다. 확인 질문 '차원이 |G| 를 나누는 표현은 기약인가?' 의 S₃ 의 3차원 순열 표현은 Example 2.16(p.14)이 S_n 의 순열 표현을 두 불변 부분공간 ⟨(1, …, 1)⟩ 와 W′ 의 직합으로 적는 것을 n = 3 으로 둔 것과 같은 대상이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "3.8 Character tables, examples, p.40"
     checked: original

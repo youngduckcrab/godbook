@@ -11,13 +11,13 @@ requires: [group, group-homomorphism, complex-field, complex-conjugate, matrices
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "9장 Character Theory, Proposition 9.9 (p.44); 10장 Orthogonality Relations, Exercise 10.9 (p.47)"
+    loc: "5장 Representation Theory of Finite Abelian Groups over C, Exercise 5.7 (2) (p.26); 9장 Character Theory, Proposition 9.9 (p.44); 10장 Orthogonality Relations, Exercise 10.9 (p.47); 12장 Examples, 12.2절 Character Table of Some Groups, Example 12.10 (p.59–60)"
     checked: original
-    note: "출처 Exercise 10.9(p.47)는 \"Let ρ be an irreducible representation and τ be a 1-dimensional representation. Show that ρ ⊗ τ is irreducible\" 이다. 이 항목의 (3)과 (5)가 이것에 답한다. 출처는 텐서곱 ρ ⊗ τ 로 적고, 이 사이트는 텐서곱을 두지 않으므로 같은 공간 V 위에서 g 를 λ(g)ρ(g) 로 보내는 표현으로 정의한다. Proposition 9.9 (2)(p.44)는 두 표현의 텐서곱의 지표가 지표의 곱이라 하고 증명을 'simple exercise involving matrices' 로 남긴다. 이 항목의 (2)가 그 가운데 한쪽이 1차원인 경우이고, 대각합의 선형성으로 보인다."
+    note: "출처 Exercise 10.9(p.47)는 \"Let ρ be an irreducible representation and τ be a 1-dimensional representation. Show that ρ ⊗ τ is irreducible\" 이다. 이 항목의 (3)과 (5)가 이것에 답한다. 출처는 텐서곱 ρ ⊗ τ 로 적고, 이 사이트는 텐서곱을 두지 않으므로 같은 공간 V 위에서 g 를 λ(g)ρ(g) 로 보내는 표현으로 정의한다. Proposition 9.9 (2)(p.44)는 두 표현의 텐서곱의 지표가 지표의 곱이라 하고 증명을 'simple exercise involving matrices' 로 남긴다. 이 항목의 (2)가 그 가운데 한쪽이 1차원인 경우이고, 대각합의 선형성으로 보인다. Example 12.10(p.60)은 S4 의 3차원 기약 지표 χ3 에 부호 지표 χ2 를 곱한 χ4 = χ3·χ2 를 'Perm ⊗ sgn' 의 지표로 두고, 다른 지표와 다르며 ⟨χ4, χ4⟩ = 1 이라 기약이라고 적는다. (2)와 (5)를 이 경우에 쓴 것과 같다. Exercise 5.7 (2)(p.26)의 χ_k = χ_1^k 는 예시 'ℤₙ에서는 곱하면 첨자가 더해진다' 와 같은 대상이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.3절 Examples, 4번 (p.36); 3.8절 Character tables, examples (p.42)"
+    loc: "3.3절 Examples, 1번 (p.35), 4번 (p.36); 3.4절 Duals and tensor products of representations (p.37); 3.8절 Character tables, examples (p.42)"
     checked: original
-    note: "출처 3.3절 Examples 의 4번(p.36)은 S₄ 의 3차원 기약 표현 C₃₋ 를 \"the product of C3+ with the sign representation\" 이라 적고, 3.8절(p.42)은 \"the character of C3− is found by multiplying the character of C3+ by the character of the sign representation\" 이라 적는다. 이 항목의 (2)가 이 계산이고 (5)가 곱한 것이 다시 기약 지표라는 것이다. 출처는 곱한 표현이 기약이라는 것을 따로 증명하지 않는다."
+    note: "출처 3.3절 Examples 의 4번(p.36)은 S₄ 의 3차원 기약 표현 C₃₋ 를 \"the product of C3+ with the sign representation\" 이라 적고, 3.8절(p.42)은 \"the character of C3− is found by multiplying the character of C3+ by the character of the sign representation\" 이라 적는다. 이 항목의 (2)가 이 계산이고 (5)가 곱한 것이 다시 기약 지표라는 것이다. 출처는 곱한 표현이 기약이라는 것을 따로 증명하지 않는다. 3.4절(p.37)은 χ_{V⊗W}(g) = χ_V(g)χ_W(g) 를 적는다. (2)가 W 가 1차원인 경우이다. 3.3절 Examples 의 1번(p.35)의 ℤ_n∨ = {ρ^k : k = 0, …, n − 1} 와 ℤ_n∨ ≅ ℤ_n 은 예시 'ℤₙ에서는 곱하면 첨자가 더해진다' 와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. Singh Ex 2.23 (5) 의 D_n 오류 원문 확인, 7단원이 쓸 진술(아벨군 (5), 교환자 (6))을 더했다."
 added: 2026-12-15

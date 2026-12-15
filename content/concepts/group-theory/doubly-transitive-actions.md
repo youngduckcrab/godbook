@@ -11,13 +11,13 @@ requires: [group, injective-surjective-bijective, finite-set, image-of-finite-se
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "2장 Group Representations, Example 2.16 (p.14); 12장 Examples, 12.2절 Character Table of Some Groups, Example 12.10 (p.59), Exercise 12.15 (p.61)"
+    loc: "2장 Representation of a Group, Example 2.16 (p.14); 12장 Examples, 12.2절 Character Table of Some Groups, Example 12.6 (p.57), Example 12.9 (p.58–59), Example 12.10 (p.59), Exercise 12.15 (p.61)"
     checked: original
-    note: "출처 Exercise 12.15(p.61)는 G 가 X 위에서 doubly transitive 라 두고 (1) X × X 위의 대각 작용에서 (1/|G|) Σ χ_{λ_{X×X}}(g) = 2, (2) k[X] ⊗ k[X] ≅ k[X × X] 이므로 χ_{λ_{X×X}} = χ_{λ_X}², (3) ⟨χ_{λ_X}, χ_{λ_X}⟩ = 2, (4) 노름이 1 임을 보여 W₀ 가 기약임을 묻는다. 출처는 doubly transitive 를 정의하지 않는다. 이 항목은 '원소가 둘 이상'을 정의에 넣었다. 원소가 하나인 X 에서는 대각 작용의 궤도가 하나이므로 (1)의 값 2 가 나오지 않는다. 이 항목의 (1)은 텐서곱 대신 고정점의 집합 (X × X)^g = X^g × X^g 로 (2)의 등식을 얻고, (4)는 (3)과 (4)를 '추이적이면 기약 ⇔ 이중 추이적' 의 꼴로 진술한다. Example 2.16(p.14)은 S_n 의 순열 표현에서 ⟨(1, …, 1)⟩ 와 W′ = {(x₁, …, x_n) : Σ x_i = 0} 이 두 기약 S_n-불변 부분공간이라 적고 증명은 없다. n = 1 이면 W′ = {0} 이라 기약이 아니다. Example 12.10(p.59)은 같은 공간을 'an n − 1 dimensional irreducible representation of S_n' 이라 다시 쓴다. 이 항목의 (5)와 (4)가 n ≥ 2 에서 이것을 증명한다."
+    note: "출처 Exercise 12.15(p.61)는 G 가 X 위에서 doubly transitive 라 두고 (1) X × X 위의 대각 작용에서 (1/|G|) Σ χ_{λ_{X×X}}(g) = 2, (2) k[X] ⊗ k[X] ≅ k[X × X] 이므로 χ_{λ_{X×X}} = χ_{λ_X}², (3) ⟨χ_{λ_X}, χ_{λ_X}⟩ = 2, (4) 노름이 1 임을 보여 W₀ 가 기약임을 묻는다. 출처는 doubly transitive 를 정의하지 않는다. 이 항목은 '원소가 둘 이상'을 정의에 넣었다. 원소가 하나인 X 에서는 대각 작용의 궤도가 하나이므로 (1)의 값 2 가 나오지 않는다. 이 항목의 (1)은 텐서곱 대신 고정점의 집합 (X × X)^g = X^g × X^g 로 (2)의 등식을 얻고, (4)는 (3)과 (4)를 '추이적이면 기약 ⇔ 이중 추이적' 의 꼴로 진술한다. Example 2.16(p.14)은 S_n 의 순열 표현에서 ⟨(1, …, 1)⟩ 와 W′ = {(x₁, …, x_n) : Σ x_i = 0} 이 두 기약 S_n-불변 부분공간이라 적고 증명은 없다. n = 1 이면 W′ = {0} 이라 기약이 아니다. Example 12.10(p.59)은 같은 공간을 'an n − 1 dimensional irreducible representation of S_n' 이라 다시 쓴다. 이 항목의 (5)와 (4)가 n ≥ 2 에서 이것을 증명한다. 예시 'S₃의 2차원 기약 표현' 의 값 2, 0, −1 은 Example 12.6(p.57)의 χ3 행(n3 = 2, a = 0, b = −1)과 같고, 예시 'S₄와 A₄의 3차원 기약 지표' 의 A₄ 의 값 3, 0, −1 은 Example 12.9(p.59)의 χ4 행(n4 = 3, 3-순환치환에서 0, (12)(34) 에서 −1)과 같다. 그 예시의 S₄ 쪽은 Example 12.10 의 χ3 과 같은 대상이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.3절 Examples, 4번 (p.36); 3.8절 Character tables, examples (p.42)"
+    loc: "3.3절 Examples, 4번 (p.36); 3.8절 Character tables, examples (p.40–42)"
     checked: original
-    note: "출처 3.3절 Examples 의 4번(p.36)은 S₄ 의 기약 표현 C₃₋ 의 한 실현으로 \"the space of functions on the set of 4 elements (on which S4 acts by permutations) with zero sum of values\" 를 든다. 3.8절(p.42)은 A₅ 의 기약 표현 C₄ 를 {1, 2, 3, 4, 5} 위의 합이 0 인 함수의 공간으로 실현하고 \"(check that it is irreducible!)\" 이라 적으며, 그 지표가 5차원 순열 표현의 지표에서 자명한 지표를 뺀 것이고 앞의 것의 g 에서의 값이 g 의 고정점의 개수라고 적는다. 이 항목의 (5)의 교대군 쪽과 (4)가 이 확인이다."
+    note: "출처 3.3절 Examples 의 4번(p.36)은 S₄ 의 기약 표현 C₃₋ 의 한 실현으로 \"the space of functions on the set of 4 elements (on which S4 acts by permutations) with zero sum of values\" 를 든다. 3.8절(p.42)은 A₅ 의 기약 표현 C₄ 를 {1, 2, 3, 4, 5} 위의 합이 0 인 함수의 공간으로 실현하고 \"(check that it is irreducible!)\" 이라 적으며, 그 지표가 5차원 순열 표현의 지표에서 자명한 지표를 뺀 것이고 앞의 것의 g 에서의 값이 g 의 고정점의 개수라고 적는다. 이 항목의 (5)의 교대군 쪽과 (4)가 이 확인이다. 예시 'S₃의 2차원 기약 표현' 의 값은 3.8절(p.40)의 S3 지표표의 C2 행(2, 0, −1)과 같고, 예시 'S₄와 A₄의 3차원 기약 지표' 의 A₄ 의 값은 p.41 의 A4 지표표의 C3 행(3, 0, 0, −1)과 같다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. Singh Ex 2.23 (5) 의 D_n 오류 원문 확인, 7단원이 쓸 진술(아벨군 (5), 교환자 (6))을 더했다."
 added: 2026-12-15

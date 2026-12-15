@@ -11,9 +11,9 @@ requires: [group, group-homomorphism, injective-surjective-bijective, normal-sub
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "7장 Some Elementary Results, 7.5절 Lift of a Representation (p.33)"
+    loc: "2장 Representation of a Group, 2.1절 Commutator Subgroup and One Dimensional Representations, Exercise 2.23 (p.15); 7장 Constructing New Representations, 7.5절 Lift of a Representation (p.33); 12장 Examples, 12.2절 Character Table of Some Groups, Example 12.7 (p.57–58), Example 12.10 (p.59–60)"
     checked: original
-    note: "출처 7.5절(p.33)은 정규부분군 N 과 몫사상 π : G → G/N 에 대하여 G/N 의 표현이 합성 G → G/N → GL(V) 로 G 의 표현을 준다고 하고 \"if the representation of G/N is irreducible then the representation of G remains irreducible\" 라 적는다. 증명은 없다. 이 항목의 (3)의 (i)이 이 문장이고, (2)는 같은 것을 아무 전사 준동형에 대해 불변 부분공간이 같다는 것으로 보인다. 거꾸로 N 위에서 항등사상인 G 의 표현이 몫군의 표현에서 온다는 (3)의 (ii)와 기약 지표의 단사 대응 (4)는 출처의 이 절에 없다."
+    note: "출처 7.5절(p.33)은 정규부분군 N 과 몫사상 π : G → G/N 에 대하여 G/N 의 표현이 합성 G → G/N → GL(V) 로 G 의 표현을 준다고 하고 \"if the representation of G/N is irreducible then the representation of G remains irreducible\" 라 적는다. 증명은 없다. 이 항목의 (3)의 (i)이 이 문장이고, (2)는 같은 것을 아무 전사 준동형에 대해 불변 부분공간이 같다는 것으로 보인다. 거꾸로 N 위에서 항등사상인 G 의 표현이 몫군의 표현에서 온다는 (3)의 (ii)와 기약 지표의 단사 대응 (4)는 출처의 이 절에 없다. 예시 'S₃의 두 1차원 지표는 S₃/A₃에서 온다' 는 7.5절 끝 문장의 N = [G, G] 를 Exercise 2.23 (5)(p.15)의 S_n 의 G′ = A_n 과 함께 S₃ 에 쓴 것과 같은 발상이다. Example 12.7(p.57–58)은 Q8 의 1차원 표현 넷을 Z/2Z × Z/2Z 에서 끌어올리고, Example 12.10(p.60)은 S4 의 2차원 기약 지표 χ5 가 S4/V4 ≅ S3 의 2차원 기약 표현에 대응한다고 적는다. 둘 다 (3)의 (i)을 쓰는 곳이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "3.3절 Examples, 3번과 4번 (p.36); 3.8절 Character tables, examples (p.41)"
     checked: original

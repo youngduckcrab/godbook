@@ -13,7 +13,7 @@ sources:
   - ref: singh-representation-theory-of-finite-groups
     loc: "12장 Examples, 12.2절 Character Table of Some Groups, Exercise 12.14 (p.61)"
     checked: original
-    note: "출처 Exercise 12.14(p.61)는 유한집합 X 에 작용하는 G 의 표현 k[X] 에 대하여 (1) 고정되는 함수는 궤도마다 상수인 함수이고 \"In particular, dim_k k[X]^G is the number of orbits of G in X\", (2) 지표의 값은 고정점의 개수, (3) 상수 함수의 공간 W 와 합이 0 인 함수의 공간 W₀ 로 k[X] = W ⊕ W₀ 라는 것을 묻는다. 이 항목의 (1)이 (1)의 둘째 문장이다. (1)의 첫 문장과 (2), (3)은 이 사이트에서 순열 표현의 분해 항목의 (4)와 (3), 순열 표현의 지표 항목의 (2)이다. 이 항목의 (2)의 '궤도의 개수는 고정점의 개수의 평균'이라는 등식과 (3), (4)는 출처에 명제로 적혀 있지 않고, Exercise 12.15 (1)(p.61)이 X × X 위의 작용에서 같은 평균이 2 라는 것을 쓴다."
+    note: "출처 Exercise 12.14(p.61)는 유한집합 X 에 작용하는 G 의 표현 k[X] 에 대하여 (1) 고정되는 함수는 궤도마다 상수인 함수이고 \"In particular, dim_k k[X]^G is the number of orbits of G in X\", (2) 지표의 값은 고정점의 개수, (3) 상수 함수의 공간 W 와 합이 0 인 함수의 공간 W₀ 로 k[X] = W ⊕ W₀ 라는 것을 묻는다. 이 항목의 (1)이 (1)의 둘째 문장이다. (1)의 첫 문장, (2), (3)은 이 사이트에서 차례로 순열 표현의 상수 부분과 합이 0인 부분 항목의 (4), 순열 표현의 지표 항목의 (2), 순열 표현의 상수 부분과 합이 0인 부분 항목의 (3)이다. 이 항목의 (2)의 '궤도의 개수는 고정점의 개수의 평균'이라는 등식과 (3), (4)는 출처에 명제로 적혀 있지 않고, Exercise 12.15 (1)(p.61)이 X × X 위의 작용에서 같은 평균이 2 라는 것을 쓴다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. Singh Ex 2.23 (5) 의 D_n 오류 원문 확인, 7단원이 쓸 진술(아벨군 (5), 교환자 (6))을 더했다."
 added: 2026-12-15

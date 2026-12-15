@@ -22,9 +22,9 @@ sources:
     checked: original
     note: "출처는 대수적 수의 최소다항식과 그 근인 대수적 켤레를 정의하고 'any algebraic conjugate of an algebraic integer is obviously also an algebraic integer' 라고 적는다. 켤레복소수는 같은 유리수 계수 다항식의 근이므로 대수적 켤레의 한 경우이고, (6)은 그 경우를 최소다항식 없이 같은 모닉 정수 계수 다항식으로 보인다."
   - ref: singh-representation-theory-of-finite-groups
-    loc: "15장 Central Characters, Proposition 15.5 의 증명과 Lemma 15.6 의 증명, p.70–71"
+    loc: "15장 Central Characters, Proposition 15.5 의 증명과 Lemma 15.6 의 증명, p.70–71; 5장 Representation Theory of Finite Abelian Groups over C, 5.1.1 An Irreducible Representation of Z/pZ, p.27"
     checked: original
-    note: "출처는 대수적 정수를 정의하지 않고 15.1절(p.71)에서 'Read about this topic.' 이라고만 적는다. Proposition 15.5 의 증명(p.70–71)은 λ_{i1}ℤ ⊕ ⋯ ⊕ λ_{ih}ℤ 가 유한생성 ℤ-가군이고 λ_{ij} 를 곱해 닫혀 있다는 것으로 λ_{ij} 가 대수적 정수라고 결론짓는다. 이것이 (4)의 (ii)의 ⇐ 방향과 같은 발상이다. Lemma 15.6 의 증명(p.71)은 1 의 d제곱근이 X^d − 1 의 근이므로 대수적 정수라고 적는다((5)의 (ii)와 같은 다항식이다)."
+    note: "출처는 대수적 정수를 정의하지 않고 15.1절(p.71)에서 'Read about this topic.' 이라고만 적는다. Proposition 15.5 의 증명(p.70–71)은 λ_{i1}ℤ ⊕ ⋯ ⊕ λ_{ih}ℤ 가 유한생성 ℤ-가군이고 λ_{ij} 를 곱해 닫혀 있다는 것으로 λ_{ij} 가 대수적 정수라고 결론짓는다. 이것이 (4)의 (ii)의 ⇐ 방향과 같은 발상이다. Lemma 15.6 의 증명(p.71)은 1 의 d제곱근이 X^d − 1 의 근이므로 대수적 정수라고 적는다((5)의 (ii)와 같은 다항식이다). 예시 '1 의 세제곱근과 순환하는 정수 행렬' 은 5.1.1(p.27)이 1 의 p제곱근 ζ 를 곱하는 사상을 기저 1, ζ, …, ζ^{p−2} 에서 성분이 0, 1, −1 인 행렬로 적는 것과 같은 발상이다(출처의 행렬은 1 이 대각 바로 아래에 있고 마지막 열이 모두 −1 인 꼴이다)."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인. 독립 검토를 거치지 않았다."
 added: 2026-12-15

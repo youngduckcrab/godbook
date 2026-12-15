@@ -17,7 +17,7 @@ sources:
   - ref: etingof-introduction-to-representation-theory
     loc: "4.4 Frobenius divisibility, Theorem 4.16 의 증명, p.52"
     checked: original
-    note: "출처는 Σ_i λ_i χ_V(g_{C_i}) 가 대수적 정수인 근거로 λ_i 와 χ_V(g_{C_i}) 가 대수적 정수라는 것과 '(iii) A is a ring (Proposition 4.12)' 를 든다. 유한 개의 곱과 합에 그 사실을 쓰는 단계가 이 항목의 (3)이다."
+    note: "출처는 Σ_i λ_i χ_V(g_{C_i}) 가 대수적 정수인 근거로 λ_i 와 χ_V(g_{C_i}) 가 대수적 정수라는 것과 '(iii) A is a ring (Proposition 4.12)' 를 든다. 유한 개의 곱과 합에 그 사실을 쓰는 단계가 이 항목의 (3)이다. 같은 증명의 (ii)의 χ_V(g_{C_i}) 는 1 의 거듭제곱근의 합이고, 예시 '1 의 거듭제곱근들의 합' 과 같은 꼴의 수이다."
   - ref: singh-representation-theory-of-finite-groups
     loc: "15장 Central Characters, Lemma 15.6 의 증명, p.71"
     checked: original

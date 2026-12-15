@@ -11,17 +11,17 @@ requires: [group, number-groups, symmetric-group, complex-field, complex-conjuga
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "15장 Central Characters, Lemma 15.6 과 그 증명, p.71"
+    loc: "15장 Central Characters, Lemma 15.6 과 그 증명, p.71; 9장 Character Theory, Proposition 9.6 (2)와 그 증명, p.43–44"
     checked: original
-    note: "Lemma 15.6 은 모든 s ∈ G 와 표현의 지표 χ 에서 χ(s) 가 대수적 정수라고 진술한다. 증명은 ρ(s) 의 행렬을 대각행렬로 만드는 기저를 잡고(출처의 Corollary 5.4 와 Proposition 9.6 의 증명을 가리킨다), 대각성분이 X^d − 1 의 근이므로 대수적 정수이며 대수적 정수의 합이 대수적 정수라는 것으로 끝낸다. (1)의 증명의 길도 같다. 대각 기저와 대각성분이 1 의 거듭제곱근이라는 것은 역원에서의 지표 항목의 (2)의 (i)로, 대수적 정수의 합은 대수적 정수의 합과 곱 항목의 (3)으로 인용한다. 출처는 ρ(s) 의 위수가 'less than or equal to d' 라고 적는다. 이 항목은 위수를 쓰지 않고 ρ(s)^d = i_V 에서 대각성분이 μ_d 의 원소라는 것을 쓴다. 출처는 차원이 0 인 표현을 따로 다루지 않는다."
+    note: "Lemma 15.6 은 모든 s ∈ G 와 표현의 지표 χ 에서 χ(s) 가 대수적 정수라고 진술한다. 증명은 ρ(s) 의 행렬을 대각행렬로 만드는 기저를 잡고(출처의 Corollary 5.4 와 Proposition 9.6 의 증명을 가리킨다), 대각성분이 X^d − 1 의 근이므로 대수적 정수이며 대수적 정수의 합이 대수적 정수라는 것으로 끝낸다. (1)의 증명의 길도 같다. 대각 기저와 대각성분이 1 의 거듭제곱근이라는 것은 역원에서의 지표 항목의 (2)의 (i)로, 대수적 정수의 합은 대수적 정수의 합과 곱 항목의 (3)으로 인용한다. 출처는 ρ(s) 의 위수가 'less than or equal to d' 라고 적는다. 이 항목은 위수를 쓰지 않고 ρ(s)^d = i_V 에서 대각성분이 μ_d 의 원소라는 것을 쓴다. 출처는 차원이 0 인 표현을 따로 다루지 않는다. Proposition 9.6 (2)(p.44)는 χ(t^{−1}) 가 χ(t) 의 켤레라고 진술하고, 증명에서 ρ(t) 를 대각화해 대각성분이 1 의 d제곱근이라는 것을 쓴다. (2)의 등식이 이것이다."
   - ref: singh-representation-theory-of-finite-groups
     loc: "16장 Burnside’s pq Theorem, 장 첫머리, p.73"
     checked: original
     note: "출처는 16장 첫머리에서 앞 장의 결과로 'the values of characters χ_i(t) are algebraic integers' 를 다시 적는다. (1)이 그 사실이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.4 Frobenius divisibility, Theorem 4.16 의 증명의 (ii), p.52"
+    loc: "4.4 Frobenius divisibility, Theorem 4.16 의 증명의 (ii), p.52; 3.4 Duals and tensor products of representations, p.36"
     checked: original
-    note: "출처는 χ_V(g_{C_i}) 가 1 의 거듭제곱근들의 합이라고 적고, 그 까닭으로 χ_V(g_{C_i}) 가 ρ(g_{C_i}) 의 행렬의 고윳값의 합이고 g_{C_i}^{|G|} = e 이므로 고윳값이 1 의 거듭제곱근이라는 것을 든다. 이 항목은 고윳값의 합 대신 대각 기저에서의 대각합으로 같은 것을 쓴다(역원에서의 지표 항목의 (2)의 (i)). 출처는 같은 증명에서 Σ λ_i χ_V(g_{C_i}) 의 켤레 막대를 χ_V 위에 둔다(PDF 그림으로 확인했다). (2)가 그 켤레가 대수적 정수라는 것이다."
+    note: "출처는 χ_V(g_{C_i}) 가 1 의 거듭제곱근들의 합이라고 적고, 그 까닭으로 χ_V(g_{C_i}) 가 ρ(g_{C_i}) 의 행렬의 고윳값의 합이고 g_{C_i}^{|G|} = e 이므로 고윳값이 1 의 거듭제곱근이라는 것을 든다. 이 항목은 고윳값의 합 대신 대각 기저에서의 대각합으로 같은 것을 쓴다(역원에서의 지표 항목의 (2)의 (i)). 출처는 같은 증명에서 Σ λ_i χ_V(g_{C_i}) 의 켤레 막대를 χ_V 위에 둔다(PDF 그림으로 확인했다). (2)가 그 켤레가 대수적 정수라는 것이다. 3.4절(p.36)은 χ_V(g) 가 g 의 고윳값 λ_i 의 합이고 ρ(g)^{|G|} = Id 이므로 고윳값이 1 의 거듭제곱근이라 적고, 그로써 χ_V(g^{−1}) = Σ λ_i^{−1} 이 χ_V(g) 의 켤레라는 것을 얻는다. (2)의 등식과 같은 계산이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.5 Burnside’s Theorem, Theorem 4.21 의 증명, p.53"
     checked: original

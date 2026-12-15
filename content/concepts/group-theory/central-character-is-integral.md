@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 16장 첫머리에서 앞 장의 결과로 central character 의 값 λ_{ij} = r_j χ_i(g_j)/n_i 가 대수적 정수라는 것을 다시 적는다. (4)가 그 사실이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.4 Frobenius divisibility, Theorem 4.16 의 증명과 Proposition 4.17, p.51"
+    loc: "4.4 Frobenius divisibility, Theorem 4.16 의 증명과 Proposition 4.17, p.51; 3.8 Character tables, examples, S3 의 지표표, p.40"
     checked: original
-    note: "출처는 켤레류 C_i 의 대표 g_{C_i} 로 λ_i = χ_V(g_{C_i})|C_i|/dim V 를 두고, Proposition 4.17 에서 λ_i 가 대수적 정수라고 진술한다. 증명은 P = Σ_{h∈C} h 가 Z[G] 의 중심의 원소이므로 V 에 스칼라 λ 로 작용하고, Z[G] 가 유한생성 ℤ-가군이어서 그 원소가 ℤ 위에서 정수적이므로 λ 가 대수적 정수이며, 대각합을 비교해 λ = |C|χ_V(g)/dim V 라고 한다. (2)의 λ_C 가 이 λ_i 이다. 이 항목은 군환과 정수성의 일반론 없이, 류합의 곱을 쌍의 개수로 펴는 (1)과 (3)을 거쳐 (4)를 얻는다."
+    note: "출처는 켤레류 C_i 의 대표 g_{C_i} 로 λ_i = χ_V(g_{C_i})|C_i|/dim V 를 두고, Proposition 4.17 에서 λ_i 가 대수적 정수라고 진술한다. 증명은 P = Σ_{h∈C} h 가 Z[G] 의 중심의 원소이므로 V 에 스칼라 λ 로 작용하고, Z[G] 가 유한생성 ℤ-가군이어서 그 원소가 ℤ 위에서 정수적이므로 λ 가 대수적 정수이며, 대각합을 비교해 λ = |C|χ_V(g)/dim V 라고 한다. (2)의 λ_C 가 이 λ_i 이다. 이 항목은 군환과 정수성의 일반론 없이, 류합의 곱을 쌍의 개수로 펴는 (1)과 (3)을 거쳐 (4)를 얻는다. 예시 'S₃ 의 두 1차원 표현에서 곱셈 관계 확인하기' 의 켤레류의 크기 1, 3, 2 와 자명한 표현·부호 표현의 값은 3.8절(p.40)의 S3 지표표의 # 행과 C+, C− 행과 같은 대상이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.5 Burnside’s Theorem, Theorem 4.21 의 증명, p.53"
     checked: original
