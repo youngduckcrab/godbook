@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, linear-algebra, linear-algebra-2, linear-algebra-4, complex-numbers, complex-linear-algebra, modules-over-euclidean-domains, polynomials-fields-and-galois, analysis-intro, combinatorics-and-graphs, riemann-integral, multivariable-analysis]
 status: in-progress
 planned_units:
-  - 1차원 표현과 순열 표현
   - 작은 군의 지표표
   - 대수적 정수와 차원의 나눗셈
 ---
