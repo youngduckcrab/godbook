@@ -6,9 +6,7 @@ level: undergrad
 order: 15
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, linear-algebra, linear-algebra-2, linear-algebra-4, complex-numbers, complex-linear-algebra, modules-over-euclidean-domains, polynomials-fields-and-galois, analysis-intro, combinatorics-and-graphs, riemann-integral, multivariable-analysis]
-status: in-progress
-planned_units:
-  - 작은 군의 지표표
+status: complete
 ---
 
 군의 표현은 군의 원소마다 벡터공간의 가역 선형사상을 하나씩 짝지어, 군의 곱이 사상의 합성이 되게 한 것입니다. 추상적인 군을 행렬로 적어 계산할 수 있게 해 주고, 거꾸로 선형대수의 도구로 군의 성질을 읽어 낼 수 있게 해 줍니다. 이 강의는 유한군의 복소 표현을 다룹니다.
