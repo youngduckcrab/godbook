@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Darij Grinberg]
+title: An introduction to graph theory
+edition: arXiv:2308.04512v3
+year: 2025
+url: https://arxiv.org/abs/2308.04512
+arxiv: "2308.04512"
+access: open
+license: CC0 1.0
+note: "Drexel 대학 Math 530 강의 교재이다. arXiv 초록 쪽에 따르면 v1(2023년 8월 2일), v2(2024년 11월 7일), v3(2025년 6월 8일)이 있고 라이선스는 CC0 1.0(퍼블릭 도메인 헌정)이다. 이 사이트가 쓰는 것은 v3 의 PDF(454쪽, 쪽 머리글 'version June 7, 2025')와 같은 판의 LaTeX 원본(graphs.tex)이다. 인쇄된 쪽 번호는 PDF 쪽과 같다. loc 은 '<절 번호와 제목>, <번호>, p. <쪽>' 꼴로 적는다(번호는 PDF 에 찍힌 것. 원본의 줄이 필요하면 graphs.tex:<줄> 을 덧붙인다). 이 책은 그래프를 다중그래프(겹친 변과 고리를 허락한다)와 방향 그래프로 넓혀 다루고, 행렬-나무 정리는 방향 다중그래프의 생성 수형도로 증명하며 그 바탕 경우에 라이프니츠 공식을 쓴다. 이 사이트의 그래프는 단순 그래프뿐이므로 진술과 증명의 길을 인용할 때 그 차이를 메모에 적는다."

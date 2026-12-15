@@ -1,0 +1,10 @@
+type: book
+authors: [Pavel Etingof, Oleg Golberg, Sebastian Hensel, Tiankai Liu, Alex Schwendner, Dmitry Vaintrob, Elena Yudovina]
+title: "Introduction to Representation Theory"
+edition: "arXiv:0901.0827 v5 (2011-02-01)"
+year: 2011
+url: https://arxiv.org/abs/0901.0827
+arxiv: "0901.0827"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0)"
+note: "첫 저자가 2004년 3월 Clay Mathematics Institute 의 연구 프로그램에서 나머지 저자들에게 한 강의와 2008년 가을 MIT 학부 강의를 바탕으로 한 강의 교재이다(Introduction, p.4). 이 사이트는 arXiv 의 v5 PDF(108쪽)와 그 LaTeX 원본 replect.tex 를 2026-12-15 에 받아 기준으로 삼는다(e-print sha256 1deb361f9adb9f75a67f7cb02970c05190062bd4ef2881c0e737c926f9027972). PDF 의 인쇄 쪽은 PDF 쪽과 같고, loc 는 '<절 번호 제목>, <블록 번호>, p.<쪽>' 으로 적는다. 이 책은 표현을 결합대수(군대수 k[G])의 표현으로 다루고 일반 대수적으로 닫힌 체 위에서 쓰며 텐서곱과 쌍대를 일찍 쓴다. 이 사이트는 유한군의 복소 표현 부분(3·4장)의 진술과 용어를 주로 근거로 쓴다."

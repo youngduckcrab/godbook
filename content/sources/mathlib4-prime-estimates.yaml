@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/NumberTheory/Bertrand.lean, Primorial.lean, Chebyshev.lean, SumPrimeReciprocals.lean, Mathlib/Data/Nat/Choose/Central.lean, Mathlib/Data/Nat/Choose/Factorization.lean, Archive/Wiedijk100Theorems/SumOfPrimeReciprocalsDiverges.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-15 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 각 파일 머리에 저작권자와 저자 이름이 있다(Bertrand.lean: Patrick Stevens, Bolton Bailey; Primorial.lean: Patrick Stevens, Yury Kudryashov, Bhavik Mehta; Chebyshev.lean: Alastair Irving, Terry Tao, Ruben Van de Velde; SumPrimeReciprocals.lean: Michael Stoll; Factorization.lean: Bolton Bailey, Patrick Stevens, Thomas Browning; SumOfPrimeReciprocalsDiverges.lean: Manuel Candales). 이 사이트는 raw.githubusercontent.com 의 master 가지에서 2026-12-15 에 받은 파일을 기준으로 삼는다(sha256: Bertrand.lean 0def92a739820e9ff8867e1d08e1be478417ef154f96a15474199607bcd915cb, Primorial.lean f924f5467fec9d29a9167872f2de6a484d92f039791a39f643bd1ed1f47b404b, Chebyshev.lean ef64dee3f745d2ebe7685d286010326fe7698692cac6d552ab0cb1dbce9cc34b, SumPrimeReciprocals.lean 47e6e5419f2eed4901902307cfae2eaf0180b56f9fc3a0f110fc13e89892287c, Central.lean 4c627764fa661222390d65837ca5fda6b422bedeb39c484dbf21d2a82b6a505e, Factorization.lean 17da879882ee9c942603760d5103750aac8af75c06b65408f677c248f7f2f709, SumOfPrimeReciprocalsDiverges.lean 95c827c8d895665c661795e6bff736eccafa01fbc21aafe9927db777440f1862). github.com 의 웹 쪽과 API 가 막혀 있어 커밋 번호는 확인하지 못했다. 쪽 번호가 없으므로 이 사이트의 loc 는 원본 파일 경로, 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 정리의 진술(특히 베르트랑 공준의 n ≥ 512 와 작은 n 의 소수 목록, 4ⁿ < n·C(2n, n), 소수의 곱 ≤ 4ⁿ, 명시적인 체비쇼프 어림)과 파일 머리의 증명 줄거리를 인용하는 데만 쓴다."

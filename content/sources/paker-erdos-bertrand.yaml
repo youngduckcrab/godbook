@@ -1,0 +1,9 @@
+type: paper
+authors: [Meredith Paker]
+title: "Biography of Paul Erdős and discussion of his proof of Bertrand's Postulate"
+edition: arXiv:2109.12740v2
+year: 2021
+url: https://arxiv.org/abs/2109.12740
+arxiv: "2109.12740"
+access: open
+note: "arXiv 에 공개된 글이다. arXiv 초록 쪽에 따르면 v1(2021-09-27 제출)과 v2(2021-09-28)가 있고 이 사이트는 v2 를 쓴다. 라이선스는 arXiv 의 비독점 배포 허락(arXiv.org perpetual, non-exclusive license 1.0)이며 Creative Commons 라이선스는 아니다. 이 사이트는 내용을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. PDF 는 11쪽이고 각 쪽 아래에 찍힌 쪽 번호가 PDF 쪽 번호와 같다. 이 사이트가 쓰는 것은 2.1–2.5절(5–10쪽)의 에르되시의 베르트랑 공준 증명이다: Lemma 2.2(소수의 곱 ≤ 4ⁿ), Lemma 2.3–2.5(중심 이항계수에서 소수의 지수), Lemma 2.6(2n·C(2n, n) > 2^{2n}), Lemma 2.7(n ≥ 4000 에서의 부등식 — 증명은 극한과 로피탈 정리로만 하고 4000 이라는 수를 확인하지 않는다), 2.5절의 소수의 목록. 글쓴이는 몇 곳을 다른 해설(Aigner–Ziegler, Galvin, Nielsen 등)을 따라 다듬었다고 밝힌다(5쪽)."
