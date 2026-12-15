@@ -13,7 +13,7 @@ sources:
   - ref: paker-erdos-bertrand
     loc: 2.1절 Proof of Bertrand's Postulate 의 Theorem 2.1 (p.5)
     checked: original
-    note: "이 항목은 출처의 Theorem 2.1(n ≥ 2 인 정수 n 에 대하여 n < p < 2n 인 소수 p 가 있다, p.5)을 쓰는 따름이다. 출처는 이 항목의 (1), (2)를 진술하지 않는다. Paker 의 글 전체와 mathlib 의 Bertrand.lean, Central.lean, Factorization.lean, Primorial.lean 을 'square', 'perfect', 'factorial', '2p', 'twice' 로 찾아 모든 건을 읽었고, 그 가운데 이 두 따름을 말하는 것은 없었다(Paker 의 'factorial' 은 2.3절의 르장드르 공식, 'twice' 는 2.5절의 소수 목록을 말하는 것이다). 증명은 이 사이트가 쓴 것이다."
+    note: "이 항목은 출처의 Theorem 2.1(n ≥ 2 인 정수 n 에 대하여 n < p < 2n 인 소수 p 가 있다, p.5)을 쓰는 따름이다. 출처는 이 항목의 (1), (2)를 진술하지 않는다. Paker 의 글 전체와 mathlib 의 Bertrand.lean, Central.lean, Factorization.lean, Primorial.lean 을 'square', 'perfect', 'factorial', '2p', 'twice' 로 찾아 모든 건을 읽었고, 그 가운데 이 두 따름을 말하는 것은 없었다(Paker 의 'factorial' 은 2.3절의 르장드르 공식, 'twice' 는 2.5절의 소수 목록을 말하는 것이다). 증명은 이 사이트가 쓴 것이다. 예시 'p = 13 에서 (1)의 소수'의 23 과 확인 질문 '(1)의 $q$는 $p$보다 큰 가장 작은 소수인가?'의 13 은 출처 2.5절의 목록(각 항이 앞 항의 두 배보다 작은 소수의 목록)에서 각각 13, 7 의 다음 수이다(p.10)."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인(주 부등식의 문턱을 다시 계산, F(32) 와 소수 목록 확인). 독립 검토를 거치지 않았다."
 added: 2026-12-15

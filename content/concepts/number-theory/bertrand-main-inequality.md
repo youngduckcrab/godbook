@@ -11,9 +11,9 @@ requires: [prime-number, well-ordering-principle, real-number-arithmetic, real-o
 proof: full
 sources:
   - ref: mathlib4-prime-estimates
-    loc: Mathlib/NumberTheory/Bertrand.lean 의 Bertrand.real_main_inequality (Bertrand.lean:53–118), bertrand_main_inequality (Bertrand.lean:127–139)
+    loc: Mathlib/NumberTheory/Bertrand.lean 의 Bertrand.real_main_inequality (Bertrand.lean:53–117), bertrand_main_inequality (Bertrand.lean:127–139)
     checked: original
-    note: "출처의 real_main_inequality 는 512 ≤ x 인 실수 x 에서 x·(2x)^{√(2x)}·4^{2x/3} ≤ 4^x 를 진술하고(Bertrand.lean:56–57), 증명은 f(x) = log x + √(2x)·log(2x) − (log 4/3)·x 가 x > 0.5 에서 오목함수이고 f(18) ≥ 0, f(512) ≤ 0 이라는 것으로 한다(58–117). 그 독스트링은 이 부등식이 464 ≤ x 에서도 성립한다고 적는다(53–54). bertrand_main_inequality 는 512 ≤ n 인 자연수에서 n·(2n)^{⌊√(2n)⌋}·4^{⌊2n/3⌋} ≤ 4ⁿ 을 진술하고(129–130), 실수 꼴에서 끌어낸다(131–139). 이 항목의 (1), (2)는 이 둘의 양변에 로그를 취한 꼴이고, 등호를 뺀 부등식이다. 증명은 오목성을 쓰지 않는다. 출처의 f 에 t = √(2x) 를 넣은 함수 F(t) = f(t²/2) 의 도함수가 t ≥ 32 에서 음수라는 것을 이계도함수의 부호와 F′(32) < 0 으로 보이고, F(32) = f(512) = −(37/3) ln 2 를 계산한다. 이 계산에 쓰는 ln 2 의 어림은 1/2 < ln 2 하나이다."
+    note: "출처의 real_main_inequality 는 512 ≤ x 인 실수 x 에서 x·(2x)^{√(2x)}·4^{2x/3} ≤ 4^x 를 진술하고(Bertrand.lean:56–57), 증명은 f(x) = log x + √(2x)·log(2x) − (log 4/3)·x 가 x > 0.5 에서 오목함수이고 f(18) ≥ 0, f(512) ≤ 0 이라는 것으로 한다(58–117). 그 독스트링은 이 부등식이 464 ≤ x 에서도 성립한다고 적는다(53–54). bertrand_main_inequality 는 512 ≤ n 인 자연수에서 n·(2n)^{⌊√(2n)⌋}·4^{⌊2n/3⌋} ≤ 4ⁿ 을 진술하고(129–130), 실수 꼴에서 끌어낸다(131–139). 이 항목의 (1), (2)는 이 둘의 양변에 로그를 취한 꼴이고, 등호를 뺀 부등식이다. 증명은 오목성을 쓰지 않는다. 출처의 f 에 t = √(2x) 를 넣은 함수 F(t) = f(t²/2) 의 도함수가 t ≥ 32 에서 음수라는 것을 이계도함수의 부호와 F′(32) < 0 으로 보이고, F(32) = f(512) = −(37/3) ln 2 를 계산한다. 이 계산에 쓰는 ln 2 의 어림은 1/2 < ln 2 하나이다. 확인 질문 '$n = 512$에서 (2)의 두 바닥은?'의 √1024 = 32 는 출처가 f(512) ≤ 0 을 보일 때 쓰는 √(2·512) = 32 와 같은 계산이다(106–107)."
   - ref: paker-erdos-bertrand
     loc: 2.4절 Erdős' proof part four 의 Lemma 2.7 과 그 증명 (pp.9–10)
     checked: original

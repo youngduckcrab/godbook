@@ -13,7 +13,7 @@ sources:
   - ref: oi-wiki-arithmetic-functions
     loc: 狄利克雷卷积 (dirichlet.md), Dirichlet 卷积 절의 例子 dirichlet.md:15–38; 莫比乌斯反演 (mobius.md), 莫比乌斯反演 절의 例子 mobius.md:130–140, 拓展形式 소절의 拓展四 mobius.md:272–300
     checked: original
-    note: "출처의 dirichlet.md 例子는 ε = μ ∗ 1, τ = 1 ∗ 1, σ = id ∗ 1, φ = id ∗ μ 를 들고(dirichlet.md:15–38), mobius.md 例子는 φ 와 σ_k 의 반전 n^k = Σ_{d|n} μ(n/d)σ_k(d) 를 적는다(mobius.md:130–140). 이 항목의 (3)은 그 반전의 k = 1, n = 12 인 경우이다. (2)의 첫 등식은 출처 拓展四(mobius.md:272–300)에 G = 1 을 넣은 식 Σ_{n≤x} μ(n)⌊x/n⌋ = 1 의 x = 10 인 경우이다."
+    note: "출처의 dirichlet.md 例子는 ε = μ ∗ 1, τ = 1 ∗ 1, σ = id ∗ 1, φ = id ∗ μ 를 들고(dirichlet.md:15–38), mobius.md 例子는 φ 와 σ_k 의 반전 n^k = Σ_{d|n} μ(n/d)σ_k(d) 를 적는다(mobius.md:130–140). 이 항목의 (3)은 그 반전의 k = 1, n = 12 인 경우이다. (2)의 첫 등식은 출처 拓展四(mobius.md:272–300)에 G = 1 을 넣은 식 Σ_{n≤x} μ(n)⌊x/n⌋ = 1 의 x = 10 인 경우이다. (2)의 둘째 등식과 예시 '(2)의 둘째 합을 바닥으로 세기'는 출처의 쌍곡선법 식 H(n) = Σ_{x=1}^n f(x)G(⌊n/x⌋)(hyperbola.md:35–39)에 f = g = 1, n = 10 을 넣은 것이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. 디리클레 역의 존재 증명 통독, μ 부분합과 Σφ(d) = n 재계산."
 added: 2026-12-15

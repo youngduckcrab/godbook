@@ -13,7 +13,7 @@ sources:
   - ref: paker-erdos-bertrand
     loc: 2.1절 Proof of Bertrand's Postulate 의 Theorem 2.1 과 그 앞뒤 문단 (p.5); 2.4절 Erdős' proof part four (p.9); 2.5절 Erdős' proof part five 의 소수의 목록 (p.10)
     checked: original
-    note: "출처의 Theorem 2.1 은 'n ≥ 2 인 정수 n 에 대하여 n < p < 2n 인 소수 p 가 있다'이고(p.5), 이 항목의 (2)와 같다. 출처는 n ≥ 4000 은 n 과 2n 사이에 소수가 없다고 가정하고 2^{2n} < 2n·C(2n, n) ≤ 2n·(2n)^{√(2n)}·4^{2n/3} 에서 Lemma 2.7 과 어긋나게 하여 증명하고(p.9), n < 4000 은 각 항이 앞 항의 두 배보다 작은 소수의 목록 2, 3, 5, 7, 13, 23, 43, 83, 163, 317, 631, 1259, 2503, 4001 로 증명한다(p.10). 출처는 이 수들이 소수임을 보이지 않는다. 이 항목은 문턱을 512 로, 아래 어림을 4ⁿ < n·C(2n, n) 으로 하고, 목록은 317 다음을 521 로 끝낸다(mathlib 의 목록과 같다). 목록의 수가 소수임은 증명 안에서 √ 이하의 소수로 나누어 보인다. (3)의 실수 꼴은 출처에 진술로 없고 이 항목이 (1)에서 끌어낸다."
+    note: "출처의 Theorem 2.1 은 'n ≥ 2 인 정수 n 에 대하여 n < p < 2n 인 소수 p 가 있다'이고(p.5), 이 항목의 (2)와 같다. 출처는 n ≥ 4000 은 n 과 2n 사이에 소수가 없다고 가정하고 2^{2n} < 2n·C(2n, n) ≤ 2n·(2n)^{√(2n)}·4^{2n/3} 에서 Lemma 2.7 과 어긋나게 하여 증명하고(p.9), n < 4000 은 각 항이 앞 항의 두 배보다 작은 소수의 목록 2, 3, 5, 7, 13, 23, 43, 83, 163, 317, 631, 1259, 2503, 4001 로 증명한다(p.10). 출처는 이 수들이 소수임을 보이지 않는다. 이 항목은 문턱을 512 로, 아래 어림을 4ⁿ < n·C(2n, n) 으로 하고, 목록은 317 다음을 521 로 끝낸다(mathlib 의 증명도 n < 521 에서 출발해 목록 317, 163, …, 2 를 쓰므로 같은 수들을 쓴다). 목록의 수가 소수임은 증명 안에서 √ 이하의 소수로 나누어 보인다. (3)의 실수 꼴은 출처에 진술로 없고 이 항목이 (1)에서 끌어낸다. 예시 'n = 100 에서 목록의 소수'의 163 과 확인 질문 '$n = 25$이면 증명은 어느 소수를 쓰는가?'의 43 은 출처의 목록에 있는 수이다(p.10)."
   - ref: mathlib4-prime-estimates
     loc: Mathlib/NumberTheory/Bertrand.lean 의 파일 머리 주석 (Bertrand.lean:15–41), Nat.exists_prime_lt_and_le_two_mul_eventually (Bertrand.lean:196–209), Nat.exists_prime_lt_and_le_two_mul (Bertrand.lean:220–240)
     checked: original
