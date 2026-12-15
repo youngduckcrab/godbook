@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Anupam Singh]
+title: "Representation Theory of Finite Groups"
+edition: "arXiv:1001.0462 v2 (2022-12-21, 'Revised November 2022')"
+year: 2022
+url: https://arxiv.org/abs/1001.0462
+arxiv: "1001.0462"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0)"
+note: "IISER Pune 의 학부 강의 노트이다(초판 2009년 12월). 이 사이트는 arXiv 의 v2 PDF(112쪽)와 그 LaTeX 원본 Rep-Theory-22.tex 를 2026-12-15 에 받아 기준으로 삼는다(e-print sha256 7243b8b4d8ea8853da9be55b9526cf2f303a7757a74f09a8920b430c98b51cca). PDF 의 인쇄 쪽은 PDF 쪽과 같고, loc 는 '<장 제목>, <블록 종류와 번호>, p.<쪽>' 으로 적는다. 표현은 유한차원 벡터공간 V 와 준동형 ρ : G → GL(V) 의 쌍이고, 지표의 직교 관계를 행렬 성분의 평균으로 증명한다(Theorem 8.1). 대수적 정수를 다루는 15.1절은 본문 없이 '읽어 보라'고만 적는다."
