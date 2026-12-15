@@ -1,0 +1,9 @@
+type: paper
+authors: [Mark B. Villarino]
+title: "Mertens' Proof of Mertens' Theorem"
+edition: arXiv:math/0504289v3
+year: 2005
+url: https://arxiv.org/abs/math/0504289
+arxiv: "math/0504289"
+access: open
+note: "arXiv 에 공개된 해설 논문이다(분류 math.HO). arXiv 초록 쪽에 따르면 v1(2005-04-14), v2(2005-04-17), v3(2005-05-17) 이 있고 이 사이트는 v3 을 쓴다. 라이선스 표시는 arXiv 의 'assumed-1991-2003' 비독점 배포 허락이며 Creative Commons 라이선스는 아니다. 이 사이트는 내용을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. PDF 는 28쪽이고 각 쪽 아래에 찍힌 쪽 번호가 PDF 쪽 번호와 같다. 1쪽의 날짜는 'April 28, 2005' 이다. 이 사이트가 주로 쓰는 것은 2절 'The Modern Proof'(5–7쪽: Theorem 5 부분합 공식, Grossehilfsatz 1, Theorem 6)와 3.5절 'Proof the the Grossehilfsatz 1'(14–17쪽: Theorem 11 θ(x) < 2x, 르장드르 공식의 쓰임)이다. 3.5절의 증명은 스털링 공식(Theorem 8)과 Σ ln n/n², Σ 1/n² = π²/6 의 값에 기댄다."

@@ -13,7 +13,7 @@ sources:
   - ref: stein-elementary-number-theory
     loc: 1.2.1절 There Are Infinitely Many Primes, Theorem 1.2.1 (Euclid), p.11 (Proposition 1.1.20은 1.1.3절, p.7. 서문 p.ix)
     checked: original
-    note: "출처의 진술은 'There are infinitely many primes'이다(p.11). 이 사이트는 무한집합을 엄밀히 다루지 않았으므로 이 항목은 출처의 증명이 실제로 보이는 내용, 곧 '소수 n개가 주어지면 그것들과 다른 소수가 있다'를 진술로 삼았다. 출처의 증명은 서로 다른 소수 p₁, …, pₙ에 대해 N = p₁p₂⋯pₙ + 1로 두고 Proposition 1.1.20으로 N = q₁q₂⋯q_m을 얻은 뒤, q₁ = pᵢ이면 pᵢ | N이고 pᵢ | N − 1이어서 pᵢ | 1이라는 모순을 이끌어 p_{n+1} = q₁이 새 소수라고 한다(p.11). 이 항목의 증명은 같은 발상이다. 곱 p₁⋯pₙ이 2 이상임과 pᵢ | p₁⋯pₙ을 유한 곱의 성질 (P5), (P4)로 보이고, 'x가 d의 배수이고 y가 d의 배수이면 x − y도 d의 배수'를 그 자리에서 보이며, 소수 pᵢ가 서로 다르다는 가정은 쓰지 않는다. 출처는 p.11에서 2·3·5·7·11·13 + 1 = 30031 = 59·509를 예로 든다. 이 항목의 반례는 같은 예이다. 다른 예(3·5·7 + 1 = 106 등)는 새로 만들었다."
+    note: "출처의 진술은 'There are infinitely many primes'이다(p.11). 이 항목은 출처의 증명이 실제로 보이는 내용, 곧 '소수 n개가 주어지면 그것들과 다른 소수가 있다'를 진술로 삼았고, 소수 전체의 집합이 무한집합이라는 것은 해석적 정수론 입문 강의의 '소수 전체의 집합은 무한집합이다' 항목이 이 진술로 증명한다. 출처의 증명은 서로 다른 소수 p₁, …, pₙ에 대해 N = p₁p₂⋯pₙ + 1로 두고 Proposition 1.1.20으로 N = q₁q₂⋯q_m을 얻은 뒤, q₁ = pᵢ이면 pᵢ | N이고 pᵢ | N − 1이어서 pᵢ | 1이라는 모순을 이끌어 p_{n+1} = q₁이 새 소수라고 한다(p.11). 이 항목의 증명은 같은 발상이다. 곱 p₁⋯pₙ이 2 이상임과 pᵢ | p₁⋯pₙ을 유한 곱의 성질 (P5), (P4)로 보이고, 'x가 d의 배수이고 y가 d의 배수이면 x − y도 d의 배수'를 그 자리에서 보이며, 소수 pᵢ가 서로 다르다는 가정은 쓰지 않는다. 출처는 p.11에서 2·3·5·7·11·13 + 1 = 30031 = 59·509를 예로 든다. 이 항목의 반례는 같은 예이다. 다른 예(3·5·7 + 1 = 106 등)는 새로 만들었다."
   - ref: hammack-book-of-proof
     loc: 6.1절 Proving Statements with Contradiction, 번호 없는 Proposition 'There are infinitely many prime numbers', p.140
     checked: original
@@ -26,13 +26,13 @@ added: 2026-11-16
 :::statement
 $n$이 자연수이고 $p_1, p_2, \dots, p_n$이 소수이면, $p_1, \dots, p_n$ 어느 것과도 다른 소수 $q$가 존재한다. 곧 모든 $i \in \{1, \dots, n\}$에 대하여 $q \ne p_i$이다.
 
-이 사이트에서 "소수는 무한히 많다"는 이 진술을 뜻한다. 이 사이트는 무한집합을 엄밀히 다루지 않았으므로, "소수 전체의 집합이 무한집합이다"는 여기서 주장하지 않는다.
+이 사이트에서 "소수는 무한히 많다"는 이 진술을 뜻한다. 소수 전체의 집합이 무한집합이라는 것은 이 항목에서 주장하지 않으며, 해석적 정수론 입문 강의가 이 진술을 써서 증명한다.
 :::
 
 :::english
 Let $n$ be a natural number and let $p_1, p_2, \dots, p_n$ be primes. Then there is a prime $q$ different from each of $p_1, \dots, p_n$; that is, $q \ne p_i$ for every $i \in \{1, \dots, n\}$.
 
-On this site, "there are infinitely many primes" means this statement. Infinite sets have not been treated rigorously on this site, so the claim that the set of all primes is an infinite set is not made here.
+On this site, "there are infinitely many primes" means this statement. That the set of all primes is an infinite set is not claimed in this entry; the course Introduction to Analytic Number Theory proves it using this statement.
 :::
 
 ## 직관
