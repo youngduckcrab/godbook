@@ -6,9 +6,8 @@ level: undergrad
 order: 2
 track: 기초
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, lebesgue-integration, combinatorics-and-graphs, discrete-probability, linear-algebra]
-status: in-progress
-planned_units:
-  - 초른 보조정리
+status: complete
+planned_units: []
 ---
 
 "수학의 언어"는 전단사와 단사로 두 집합의 크기를 비교하는 법을 정하고 칸토어 정리를 증명했습니다. 이 강의는 그 위에서 시작합니다. 첫 단원은 $A$에서 $B$로의 단사와 $B$에서 $A$로의 단사가 모두 있으면 전단사도 있다는 칸토어–베른슈타인 정리를 함수에 대한 닫힘 하나로 증명하고, 그것으로 실수 전체와 자연수의 멱집합이 같은 크기임을 보입니다. 이어서 부분순서와 정렬집합을 정의하고, 정렬집합 위에서 재귀로 함수를 정하는 법과 주어진 집합으로 단사가 없는 정렬집합을 만드는 하르톡스 정리를 다룹니다. 끝으로 선택함수와 체르멜로의 정렬 정리, 초른 보조정리가 서로 어떻게 이어지는지를 봅니다.
