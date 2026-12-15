@@ -5,7 +5,7 @@ summary: 수학의 언어에서 정의한 크기의 비교 위에서 칸토어�
 level: undergrad
 order: 2
 track: 기초
-requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, lebesgue-integration, combinatorics-and-graphs]
+requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, lebesgue-integration, combinatorics-and-graphs, discrete-probability, linear-algebra]
 status: in-progress
 planned_units:
   - 정렬집합
@@ -20,4 +20,4 @@ planned_units:
 
 이 강의에는 다른 집합론 교재와 다른 약속이 셋 있습니다. 첫째, 선택 공리를 받아들이지 않습니다. "선택 공리"는 "모든 집합에 선택함수가 있다"는 명제의 이름으로만 쓰고, 선택함수를 쓰는 정리는 "이 집합에 선택함수가 있으면" 꼴로 진술합니다. 둘째, 집합은 이미 있는 집합 안에서 조건으로 고른 부분집합, 멱집합, 곱집합, 함수의 집합으로만 만듭니다. 그래서 폰 노이만 서수와, 대상으로서의 기수를 싣지 않습니다. Open Logic 교재가 적듯이 모든 정렬집합이 어떤 서수와 순서동형이라는 것은 치환 공리 없이는 증명되지 않는데, 이 사이트는 치환 공리를 받아들이지 않기 때문입니다. 셋째, "수학의 언어"에서처럼 $|A|$는 대상이 아니고 "$|A| \le |B|$", "$|A| = |B|$"는 함수의 존재를 줄여 쓴 표기입니다. 증명 없이 새로 받아들이는 사실은 없습니다.
 
-"수학의 언어"를 모두 배웠다고 가정합니다. 해석학 입문의 재귀 정리, 정수론 입문의 정렬 원리, 위상수학 입문의 집합족의 합집합과 교집합을 그대로 인용합니다. 1단원의 뒤쪽 네 항목은 해석학 입문의 구간, 절댓값, 유리수의 조밀성, 급수, 르베그 적분과 측도론 강의의 유리수의 열거와 짝짓기 함수, 조합론과 그래프 이론 강의의 함수 전체의 집합 $B^A$도 인용합니다.
+"수학의 언어"를 모두 배웠다고 가정합니다. 해석학 입문의 재귀 정리, 정수론 입문의 정렬 원리, 위상수학 입문의 집합족의 합집합과 교집합을 그대로 인용합니다. 1단원의 뒤쪽 네 항목은 해석학 입문의 구간, 절댓값, 유리수의 조밀성, 급수, 르베그 적분과 측도론 강의의 유리수의 열거와 짝짓기 함수, 조합론과 그래프 이론 강의의 함수 전체의 집합 $B^A$, 이산 확률 강의의 가산집합의 연산, 선형대수 강의의 실수의 계산 법칙도 인용합니다.
