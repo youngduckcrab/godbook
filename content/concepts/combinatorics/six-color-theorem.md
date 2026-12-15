@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, function, image-and-preimage, finite-set
 proof: full
 sources:
   - ref: levin-discrete-mathematics
-    loc: "2.5 Additional Exercises 의 8번 (source/exercises/gt-coloring.ptx:354–364); 2.5 Coloring, The Four Color Theorem 과 뒤 문단 (source/sec_gt-coloring.ptx:315–343)"
+    loc: "2.5 Additional Exercises 의 8번과 9번 (source/exercises/gt-coloring.ptx:354–399); 2.5 Coloring, The Four Color Theorem 과 뒤 문단 (source/sec_gt-coloring.ptx:315–343); 2.8 Chapter Summary 의 Chapter Review 14번 (source/exercises/gt-conc.ptx:566–580)"
     checked: original
-    note: "연습문제 8번은 육색 정리(모든 평면 그래프의 채색수가 6 이하)를 증명하라고 하고, 사색 정리를 쓰지 말되 모든 평면 그래프에 차수가 5 이하인 꼭짓점이 있다는 사실은 받아들여도 된다고 적는다. 풀이는 싣지 않는다. 이 항목은 그 사실을 '평면 회전계를 갖는 그래프의 차수가 작은 꼭짓점'의 (1)로 증명해 쓴다. The Four Color Theorem(315–327)은 평면 그래프의 채색수가 4 이하라고 진술하고, 뒤 문단(329–343)은 이 정리를 증명하지 않으며 지금 알려진 증명은 컴퓨터로 633 개의 reducible configuration 을 확인해야 한다고 적는다."
+    note: "연습문제 8번은 육색 정리(모든 평면 그래프의 채색수가 6 이하)를 증명하라고 하고, 사색 정리를 쓰지 말되 모든 평면 그래프에 차수가 5 이하인 꼭짓점이 있다는 사실은 받아들여도 된다고 적는다. 풀이는 싣지 않는다. 이 항목은 그 사실을 '평면 회전계를 갖는 그래프의 차수가 작은 꼭짓점'의 (1)로 증명해 쓴다. The Four Color Theorem(315–327)은 평면 그래프의 채색수가 4 이하라고 진술하고, 뒤 문단(329–343)은 이 정리를 증명하지 않으며 지금 알려진 증명은 컴퓨터로 633 개의 reducible configuration 을 확인해야 한다고 적는다. Chapter Review 14번은 K_7 의 채색수가 7 이라 하고 사색 정리의 대우로 K_7 이 평면 그래프가 아니라고 답한다(575–577). 반례 '$K_7$'과 같은 대상이고, 이 항목은 평면 회전계가 없다는 것을 'K₅와 K₃,₃은 평면 회전계를 갖지 않는다'의 (2)로 얻는다. 2.5절 연습문제 9번의 풀이는 오각형의 다섯 꼭짓점을 가운데 꼭짓점에 모두 이은 바퀴 그래프가 채색수 4 라고 그린다(377–396). 예시 '꼭짓점 $0$을 사이클에 이은 그래프에서 증명을 따라가기'의 그래프와 같고, 그 예시도 색 넷을 쓴다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "5.10 Coloring Planar Graphs, 사색 정리의 역사 문단 p.126 (cgt.txt:5807–5812); Theorem 5.10.6 의 증명 첫 문단, pp.127–128 (cgt.txt:5860–5868)"
+    loc: "5.10 Coloring Planar Graphs, 사색 정리의 역사 문단 p.126 (cgt.txt:5807–5812); Theorem 5.10.6 의 증명 첫 문단, pp.127–128 (cgt.txt:5861–5870); 5.8 Graph Coloring, Corollary 5.8.11 뒤 문단 p.121 (cgt.txt:5567–5570)"
     checked: original
-    note: "5.10절 첫머리는 사색 정리가 1976 년에 증명되었고, 1879 년 Kempe 의 증명에 1890 년 Heawood 가 오류를 찾았으며 Heawood 가 그 증명을 고쳐 다섯 색이면 충분하다는 것을 보였다고 적는다. 육색 정리는 따로 진술하지 않는다. Theorem 5.10.6(오색 정리)의 증명 첫 문단은 차수 5 이하인 꼭짓점 v 를 잡고 G − v 를 귀납 가정으로 칠한 뒤, v 의 이웃이 색을 네 가지 이하만 쓰면 v 를 남는 색으로 칠한다. 이 항목의 증명은 이 단계만으로 색이 여섯일 때 끝난다."
+    note: "5.10절 첫머리는 사색 정리가 1976 년에 증명되었고, 1879 년 Kempe 의 증명에 1890 년 Heawood 가 오류를 찾았으며 Heawood 가 그 증명을 고쳐 다섯 색이면 충분하다는 것을 보였다고 적는다. 육색 정리는 따로 진술하지 않는다. Theorem 5.10.6(오색 정리)의 증명 첫 문단은 차수 5 이하인 꼭짓점 v 를 잡고 G − v 를 귀납 가정으로 칠한 뒤, v 의 이웃이 색을 네 가지 이하만 쓰면 v 를 남는 색으로 칠한다. 이 항목의 증명은 이 단계만으로 색이 여섯일 때 끝난다. 5.8절(p.121)은 K_n 에서 ∆ = n − 1, χ = n 이라 적는다. 반례 '$K_7$'은 그 n = 7 경우이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. 끼어드는 경로 보조정리 (1)의 증명 통독, Levin·Guichard 검색 대조."
 added: 2026-12-15

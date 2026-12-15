@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "5.1절 Definitions and Notation 의 순환치환 표기(p.59–61); 5.4절 Exercises, 연습문제 32(p.73)"
+    loc: "5.1절 Definitions and Notation 의 소절 Cycle Notation(pp.60–63); 5.4절 Exercises, 연습문제 32(p.73)"
     checked: original
-    note: "출처 연습문제 5.32(p.73)는 치환 σ ∈ S_X 의 궤도 O_{x,σ} 를 정의하고 그것이 동치류라는 것을 보이게 한다. 이 사이트에서는 orbits-of-a-permutation 의 O_σ(x) 이다. 처음 돌아오는 치환과 (1)–(5)는 출처에 없다. 검색어 'first'(5장 11건, 모두 '먼저 적용한다'와 'first row' 같은 뜻), 'return'(5장 0건, 책 전체 3건으로 모두 다른 뜻), 'induced'(책 전체 0건), 'restrict'(5장 0건)를 찾았고, 5.4절 연습문제 1–37 을 처음부터 읽었다. 예시와 반례의 치환은 출처 5.1절(p.59–61)의 순환치환 표기로 적었다."
+    note: "출처 연습문제 5.32(p.73)는 치환 σ ∈ S_X 의 궤도 O_{x,σ} 를 정의하고 그것이 동치류라는 것을 보이게 한다. 이 사이트에서는 orbits-of-a-permutation 의 O_σ(x) 이다. 처음 돌아오는 치환과 (1)–(5)는 출처에 없다. 검색어 'first'(5장 11줄, 모두 'first and then', 'first vertex', 아직 쓰지 않은 'first integer' 같은 다른 뜻), 'return'(5장 0건, 책 전체 3건으로 모두 다른 뜻), 'induced'(책 전체 0건), 'restrict'(5장 0건)를 찾았고, 5.4절 연습문제 1–37 을 처음부터 읽었다. 예시와 반례의 치환은 출처 5.1절 소절 Cycle Notation(pp.60–63)의 순환치환 표기로 적었다. 예시 'A와 만나지 않는 궤도가 사라지는 예'의 σ = (1 2 3)(4 5) ∈ S_5 는 연습문제 5.32(b)가 궤도를 구하게 하는 β = (1 2 3)(4 5) 와 같은 치환이고, 궤도 {1, 2, 3}, {4, 5} 를 쓰는 것도 같다."
   - ref: grinberg-introduction-to-graph-theory
     loc: "책 전체 검색 (g.txt)"
     checked: original

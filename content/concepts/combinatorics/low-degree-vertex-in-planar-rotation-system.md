@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Lemma 5.10.5 는 평면 그래프에 차수가 5 이하인 꼭짓점이 있다고 진술한다. 증명은 연결이 아니면 연결 성분 하나에서 하면 된다고 하고, 모든 꼭짓점의 차수가 5 보다 크다고 하면 2m ≥ 6n 이고 Lemma 5.10.3 에서 6n − 12 ≥ 2m 이므로 어긋난다고 한다. Lemma 5.10.3 은 n ≥ 3 을 가정하는데, 이 증명은 고른 연결 성분의 꼭짓점이 2 개 이하인 경우를 따로 말하지 않는다(그때는 차수가 1 이하이다). 이 항목의 (1)의 증명은 연결 성분으로 줄이지 않고 '평면 회전계를 갖는 그래프의 변의 개수'의 (3)을 써서 |V| ≥ 3 인 경우와 |V| ≤ 2 인 경우로 나눈다."
   - ref: levin-discrete-mathematics
-    loc: "2.3 Additional Exercises 의 13번 (source/exercises/gt-planar.ptx:265–271); 2.5 Additional Exercises 의 8번 (source/exercises/gt-coloring.ptx:354–364)"
+    loc: "2.3 Additional Exercises 의 13번 (source/exercises/gt-planar.ptx:265–271); 2.5 Additional Exercises 의 8번 (source/exercises/gt-coloring.ptx:354–364); 2.8 Chapter Summary 의 Chapter Review 7번 (source/exercises/gt-conc.ptx:307–363); 2.3 Planar Graphs, 소절 Polyhedra 의 정다면체 정리의 증명 Case 1 (source/sec_gt-planar.ptx:825–865)"
     checked: original
-    note: "2.3절 연습문제 13번은 모든 평면 그래프에 차수가 5 이하인 꼭짓점이 있음을 증명하라고 하고 풀이는 싣지 않는다. 이 항목의 (1)이 그것이다. 2.5절 연습문제 8번은 육색 정리를 증명하라고 하면서 '모든 평면 그래프에 차수가 5 이하인 꼭짓점이 있다'는 사실은 받아들여도 된다고 적는다. 이 사이트는 그 사실을 이 항목에서 증명한다."
+    note: "2.3절 연습문제 13번은 모든 평면 그래프에 차수가 5 이하인 꼭짓점이 있음을 증명하라고 하고 풀이는 싣지 않는다. 이 항목의 (1)이 그것이다. 2.5절 연습문제 8번은 육색 정리를 증명하라고 하면서 '모든 평면 그래프에 차수가 5 이하인 꼭짓점이 있다'는 사실은 받아들여도 된다고 적는다. 이 사이트는 그 사실을 이 항목에서 증명한다. Chapter Review 7번은 모든 꼭짓점의 차수가 5 인 그래프가 평면 그래프일 수 있는 가장 작은 꼭짓점의 개수를 묻고, 풀이는 변이 5n/2 개, 면이 (4 + 3n)/2 개라 하고 3f ≤ 2e 에서 n ≥ 12 를 얻어 12 라 답한다(350–357). 정다면체 정리의 증명 Case 1 은 차수 k = 5 일 때 면 20 개의 정이십면체를 얻으며 그 식에서 꼭짓점은 2 + f/2 = 12 개, 변은 3f/2 = 30 개이다(831–865). 확인 질문 '꼭짓점이 $12$개이고 모든 꼭짓점의 차수가 $5$인 그래프가 평면 회전계를 가지면 변은 몇 개인가?'와 같은 수와 같은 등호의 경우이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. 끼어드는 경로 보조정리 (1)의 증명 통독, Levin·Guichard 검색 대조."
 added: 2026-12-15

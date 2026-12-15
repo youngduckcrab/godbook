@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, function, image-and-preimage, injective-
 proof: full
 sources:
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "5.10 Coloring Planar Graphs, Theorem 5.10.6 (Five Color Theorem)과 그 증명, Figure 5.10.4, pp.127–128 (cgt.txt:5859–5903); 사색 정리의 역사 문단 p.126 (cgt.txt:5807–5812)"
+    loc: "5.10 Coloring Planar Graphs, Theorem 5.10.6 (Five Color Theorem)과 그 증명, Figure 5.10.4, pp.127–128 (cgt.txt:5859–5903); 사색 정리의 역사 문단 p.126 (cgt.txt:5807–5812); 5.8 Graph Coloring, Corollary 5.8.11 뒤 문단 p.121 (cgt.txt:5567–5570)"
     checked: original
-    note: "Theorem 5.10.6 은 모든 평면 그래프를 색 5 개로 칠할 수 있다고 진술한다. 증명은 꼭짓점의 개수 n 에 대한 귀납이고 n ≤ 5 이면 자명하다고 한다. 차수 5 이하인 꼭짓점 v 를 잡아 G − v 를 칠하고, 이웃이 색을 네 가지 이하만 쓰면 남는 색으로 v 를 칠한다. 이웃 다섯이 모두 다른 색이면 v_1 에서 v_3 으로 가는 빨강–초록 경로가 있는지로 나눈다. 있으면 그 경로와 v 가 이루는 사이클의 안과 밖에 v_2 와 v_4 가 하나씩 있으므로 v_2 에서 v_4 로 가는 보라–파랑 경로가 없다고 하고, 사이클 안쪽의 보라와 파랑을 맞바꾼다. 없으면 v_1 에서 시작해 빨강과 초록을 충돌이 없어질 때까지 바꾼다. 이 항목은 사이클의 안과 밖 대신 '끼어드는 경로 보조정리'의 (1)을 쓰고, 맞바꾸는 범위를 사이클의 안쪽이 아니라 켐페 사슬 하나로 한다. 출처의 둘째 경우의 바꿈은 v_1 이 든 빨강–초록 켐페 사슬에서의 맞바꿈과 같은 것이다. 이웃이 v 의 둘레에 v_1, …, v_5 의 차례로 놓인다는 것은 출처에서는 그림이고, 이 항목에서는 '끼어드는 경로 보조정리'의 (2)로 회전계에서 정한다. 5.10절 첫머리(5807–5812)는 Kempe 가 1879 년에 사색 정리의 증명을 냈고 1890 년에 Heawood 가 그 오류를 찾아 증명을 고쳐 다섯 색이면 충분하다는 것을 보였으며 사색 정리는 1976 년에 증명되었다고 적는다."
+    note: "Theorem 5.10.6 은 모든 평면 그래프를 색 5 개로 칠할 수 있다고 진술한다. 증명은 꼭짓점의 개수 n 에 대한 귀납이고 n ≤ 5 이면 자명하다고 한다. 차수 5 이하인 꼭짓점 v 를 잡아 G − v 를 칠하고, 이웃이 색을 네 가지 이하만 쓰면 남는 색으로 v 를 칠한다. 이웃 다섯이 모두 다른 색이면 v_1 에서 v_3 으로 가는 빨강–초록 경로가 있는지로 나눈다. 있으면 그 경로와 v 가 이루는 사이클의 안과 밖에 v_2 와 v_4 가 하나씩 있으므로 v_2 에서 v_4 로 가는 보라–파랑 경로가 없다고 하고, 사이클 안쪽의 보라와 파랑을 맞바꾼다. 없으면 v_1 에서 시작해 빨강과 초록을 충돌이 없어질 때까지 바꾼다. 이 항목은 사이클의 안과 밖 대신 '끼어드는 경로 보조정리'의 (1)을 쓰고, 맞바꾸는 범위를 사이클의 안쪽이 아니라 켐페 사슬 하나로 한다. 출처의 둘째 경우의 바꿈은 v_1 이 든 빨강–초록 켐페 사슬에서의 맞바꿈과 같은 것이다. 이웃이 v 의 둘레에 v_1, …, v_5 의 차례로 놓인다는 것은 출처에서는 그림이고, 이 항목에서는 '끼어드는 경로 보조정리'의 (2)로 회전계에서 정한다. 5.10절 첫머리(5807–5812)는 Kempe 가 1879 년에 사색 정리의 증명을 냈고 1890 년에 Heawood 가 그 오류를 찾아 증명을 고쳐 다섯 색이면 충분하다는 것을 보였으며 사색 정리는 1976 년에 증명되었다고 적는다. 5.8절(p.121)은 K_n 에서 ∆ = n − 1, χ = n 이라 적는다. 예시 '$K_4$는 색 넷이 필요하다'와 반례 '$K_6$'은 그 n = 4, 6 경우이다."
   - ref: levin-discrete-mathematics
-    loc: "2.5 Coloring, The Four Color Theorem 과 뒤 문단 (source/sec_gt-coloring.ptx:315–343)"
+    loc: "2.5 Coloring, 소절 Coloring Vertices 의 Example 과 뒤 문단 (source/sec_gt-coloring.ptx:204–296), The Four Color Theorem 과 뒤 문단 (315–343); 2.5 Additional Exercises 의 2번, 9번 (source/exercises/gt-coloring.ptx:23–38, 366–399); 2.8 Chapter Summary 의 Chapter Review 17번 (source/exercises/gt-conc.ptx:623–699)"
     checked: original
-    note: "The Four Color Theorem 은 평면 그래프의 채색수가 4 이하라고 진술하고, 뒤 문단은 이 정리를 증명하지 않으며 지금 알려진 증명은 컴퓨터로 633 개의 reducible configuration 을 확인해야 한다고 적는다. 이 사이트는 사색 정리를 싣지 않는다."
+    note: "The Four Color Theorem 은 평면 그래프의 채색수가 4 이하라고 진술하고, 뒤 문단은 이 정리를 증명하지 않으며 지금 알려진 증명은 컴퓨터로 633 개의 reducible configuration 을 확인해야 한다고 적는다. 이 사이트는 사색 정리를 싣지 않는다. 소절 Coloring Vertices 의 Example 은 K_6 의 채색수가 6 이라 하고(250–253), 2.5절 연습문제 2번의 풀이는 채색수가 6 인 그래프로 K_6 을 들고 사색 정리에 의해 평면 그래프가 아니라고 한다(33–35). 반례 '$K_6$'과 같은 대상이다. 뒤 문단(289–291)은 K_n 의 채색수가 n 이라 적는다(예시 '$K_4$는 색 넷이 필요하다'의 n = 4 경우). 2.5절 연습문제 9번의 풀이는 오각형의 다섯 꼭짓점을 가운데 꼭짓점에 모두 이은 바퀴 그래프가 바깥의 홀수 사이클에 색 셋, 가운데에 색 하나가 더 들어 채색수 4 라 하고(377–396), Chapter Review 17번의 풀이도 이 5-바퀴를 쓴다(661). 예시 '꼭짓점 $0$을 오각형에 이은 그래프에서 맞바꾸기'의 그래프와 같은 대상이다."
   - ref: grinberg-introduction-to-graph-theory
     loc: "6.8 Some recent results, p.319 (g.txt:15366–15371)"
     checked: original

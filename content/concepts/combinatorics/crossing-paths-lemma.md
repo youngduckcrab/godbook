@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "오색 정리의 증명은 v 의 이웃 v_1, …, v_5 가 그림 5.10.4 처럼 v 의 둘레에 차례로 놓여 있다고 하고, v_1 에서 v_3 으로 가는 빨강–초록 경로가 있으면 그 경로와 v 가 사이클을 이루어 v_2 와 v_4 가 그 사이클의 안과 밖에 하나씩 있으므로 v_2 에서 v_4 로 가는 보라–파랑 경로가 있을 수 없다고 적는다. 출처는 사이클이 평면을 안과 밖으로 나눈다는 것을 증명 없이 쓴다(cgt.txt 전체에서 'Jordan' 0건, 'inside'·'outside' 는 이 증명의 5892, 5894 두 줄뿐). 이 항목은 안과 밖 대신 회전계의 면을 세어 같은 결론을 얻는다. 이웃이 둘레에 차례로 놓여 있다는 것은 출처에서는 그림이고, 이 항목에서는 처음 돌아오는 치환에 관한 조건이다((2))."
   - ref: levin-discrete-mathematics
-    loc: "2.3 Planar Graphs, 평면 그래프의 정의 문단 source/sec_gt-planar.ptx:62–67"
+    loc: "2.3 Planar Graphs, 평면 그래프의 정의 문단 source/sec_gt-planar.ptx:62–68"
     checked: original
     note: "출처는 평면 그래프를 변이 서로 만나지 않게 평면에 그릴 수 있는 그래프로 정의하고, 꼭짓점의 둘레를 도는 변의 차례나 다트를 쓰지 않는다. 이 항목은 그림 대신 회전계로 진술한다."
 status: reviewed

@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, cartesian-product, function, injective-s
 proof: full
 sources:
   - ref: levin-discrete-mathematics
-    loc: "2.3 Planar Graphs, 소절 Section Preview 의 investigation, source/sec_gt-planar.ptx:34–60, 평면 그래프의 정의 문단 62–67, 면의 문단 136–148"
+    loc: "2.3 Planar Graphs, 소절 Section Preview 의 investigation, source/sec_gt-planar.ptx:34–61, 평면 그래프의 정의 문단 62–68, 면의 문단 136–149"
     checked: original
-    note: "출처는 평면 그래프를 '변이 서로 만나지 않게 그릴 수 있는 그래프'로 정의하고(62–67), 그렇게 그린 그림이 평면을 나눈 영역을 면이라 한다(136–148). 같은 절의 미리보기(37–41)는 연결 그래프에 대해서만 이 정의를 말한다. 출처의 정의는 그림과 평면의 영역에 기대고, 다트와 회전계는 출처에 없다(검색어 'rotation', 'dart', 'half-edge', 'cyclic order' 를 2.3절 원본과 그 연습문제·연습 파일에서 찾아 0건). 이 항목은 그림 대신 꼭짓점마다 나가는 다트의 순환 순서로 같은 정보를 적는 정의를 이 사이트가 세운 것이다. 회전계가 평면 위의 그림과 같은 것을 가리킨다는 것은 이 사이트에서 증명하지 않는다."
+    note: "출처는 평면 그래프를 '변이 서로 만나지 않게 그릴 수 있는 그래프'로 정의하고(62–68), 그렇게 그린 그림이 평면을 나눈 영역을 면이라 한다(136–149). 같은 절의 미리보기(37–41)는 연결 그래프에 대해서만 이 정의를 말한다. 출처의 정의는 그림과 평면의 영역에 기대고, 다트와 회전계는 출처에 없다(검색어 'rotation', 'dart', 'half-edge', 'cyclic order' 를 2.3절 원본과 그 연습문제·연습 파일에서 찾아 0건). 이 항목은 그림 대신 꼭짓점마다 나가는 다트의 순환 순서로 같은 정보를 적는 정의를 이 사이트가 세운 것이다. 회전계가 평면 위의 그림과 같은 것을 가리킨다는 것은 이 사이트에서 증명하지 않는다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.10 Coloring Planar Graphs, Definition 5.10.1 (p.126)"
     checked: original
-    note: "출처는 그래프가 '변이 교차하지 않게 평면에 그림으로 나타낼 수 있으면' 평면 그래프라 정의한다. 다트와 회전계라는 낱말은 책 전체에 없다(검색어 'rotation' 17건은 모두 6장의 대칭 회전, 'dart' 0건, 'half-edge' 0건)."
+    note: "출처는 그래프가 '변이 교차하지 않게 평면에 그림으로 나타낼 수 있으면' 평면 그래프라 정의한다. 다트와 회전계라는 낱말은 책 전체에 없다(검색어 'rotation' 17줄 20건은 모두 6장의 대칭 회전, 'dart' 0건, 'half-edge' 0건)."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인. 평면성은 회전계로 정의하고 그림과의 동치는 증명하지 않는다"
 added: 2026-12-15
