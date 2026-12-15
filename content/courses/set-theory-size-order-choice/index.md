@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, lebesgue-integration, combinatorics-and-graphs]
 status: in-progress
 planned_units:
-  - 순서 관계
   - 정렬집합
   - 초한 재귀와 하르톡스 정리
   - 선택함수와 정렬 정리
