@@ -5,7 +5,7 @@ summary: 라플라스 행렬로 생성나무를 세는 행렬-나무 정리와 �
 level: undergrad
 order: 14
 track: 대수
-requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, combinatorics-and-graphs]
+requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, analysis-intro, linear-algebra, linear-algebra-2, combinatorics-and-graphs]
 status: in-progress
 planned_units:
   - 해밀턴 사이클
@@ -13,7 +13,6 @@ planned_units:
   - 연결도와 멩거
   - 켐페 사슬과 브룩스
   - 변 색칠
-  - 회전계와 오일러 공식
   - 평면 회전계를 갖는 그래프의 색칠
 ---
 
