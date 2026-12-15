@@ -6,9 +6,8 @@ level: undergrad
 order: 14
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, analysis-intro, linear-algebra, linear-algebra-2, combinatorics-and-graphs]
-status: in-progress
-planned_units:
-  - 평면 회전계를 갖는 그래프의 색칠
+status: complete
+planned_units: []
 ---
 
 조합론과 그래프 이론 강의의 6–8단원에서 그래프, 걸음과 경로, 연결 성분, 나무와 생성나무, 매칭과 홀 정리, 꼭짓점 색칠을 정의했습니다. 이 강의는 그 위에서 그래프 이론의 고전적인 정리들을 이어 갑니다. 첫 단원은 그래프의 생성나무의 개수가 라플라스 행렬에서 한 행과 한 열을 지운 행렬의 행렬식과 같다는 행렬-나무 정리와, 그 따름인 케일리 공식($n \ge 2$이면 완전그래프 $K_n$의 생성나무가 $n^{n-2}$개)입니다.
