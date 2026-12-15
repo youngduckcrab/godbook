@@ -7,7 +7,7 @@ field: combinatorics
 msc: ["05C15"]
 level: undergrad
 summary: 그래프의 변마다 1 부터 k 까지의 정수 하나를 색으로 주는 함수를 k-변 색칠이라 하고, 꼭짓점을 공유하는 서로 다른 두 변의 색이 늘 다르면 올바르다고 한다. 올바른 k-변 색칠이 있는 가장 작은 0 이상의 정수 k 를 변 채색수라 한다. 같은 색의 변은 매칭을 이루고, 한 꼭짓점에 붙은 변의 색은 모두 달라 최대 차수가 변 채색수 이하이며, 변 채색수가 0 인 것은 정확히 변이 없을 때이다. 모든 꼭짓점의 차수가 k 인 그래프의 올바른 k-변 색칠에서는 색마다 변이 완전 매칭을 이룬다.
-requires: [set, subset, set-operations, power-set, function, image-and-preimage, injective-surjective-bijective, inverse-function, adding-or-removing-an-element, finite-set, pigeonhole-principle, number-of-elements-is-unique, subset-of-finite-set, image-of-finite-set, number-of-functions, counting-by-fibres, prime-number, well-ordering-principle, even-and-odd, graph, degree-and-handshake-lemma, subgraph, bounds-for-chromatic-number, graph-coloring, matching-and-hall-theorem]
+requires: [set, subset, set-operations, power-set, function, image-and-preimage, injective-surjective-bijective, inverse-function, adding-or-removing-an-element, finite-set, pigeonhole-principle, number-of-elements-is-unique, subset-of-finite-set, image-of-finite-set, number-of-functions, counting-by-fibres, prime-number, well-ordering-principle, even-and-odd, graph, degree-and-handshake-lemma, subgraph, bounds-for-chromatic-number, graph-coloring, matching-and-hall-theorem, maximum-matching-and-augmenting-path]
 proof: full
 sources:
   - ref: levin-discrete-mathematics
@@ -36,7 +36,7 @@ added: 2026-12-15
 2. (색의 개수를 늘리기) $c$가 $G$의 올바른 $k$-변 색칠이고 $k'$이 $k \le k'$인 정수이면, 공역을 $\{1, \dots, k'\}$으로 선언한 $c$는 $G$의 올바른 $k'$-변 색칠이다. 따라서 정수 $k \ge 0$에 대하여 $G$의 올바른 $k$-변 색칠이 있는 것은 정확히 $k$가 $G$의 변 채색수 이상일 때이다.
 3. (같은 색의 변)
    - (i) $k$-변 색칠 $c$가 올바른 것은 정확히 모든 $j \in \{1, \dots, k\}$에서 역상 $c^{-1}(\{j\})$가 $G$의 매칭일 때이다.
-   - (ii) $M$이 $G$의 매칭이면, $M$의 어떤 변에 속하는 꼭짓점 전체의 집합 $U = \{v \in V : v \in e\text{인 } e \in M\text{이 있다}\}$는 원소를 $2|M|$개 갖는다. 따라서 $2|M| \le |V|$이다. $M$이 완전 매칭이면 $U = V$이고 $|V| = 2|M|$이므로 $|V|$는 짝수이다.
+   - (ii) $M$이 $G$의 매칭이면, $M$이 덮는 꼭짓점의 집합, 곧 $M$의 어떤 변에 속하는 꼭짓점 전체의 집합 $V_M$([[maximum-matching-and-augmenting-path|최대 매칭과 증가 경로]]의 것)은 원소를 $2|M|$개 갖는다. 따라서 $2|M| \le |V|$이다. $M$이 완전 매칭이면 $V_M = V$이고 $|V| = 2|M|$이므로 $|V|$는 짝수이다. 이것은 그 항목의 (2)이다.
 4. (한 꼭짓점에 붙은 변) $c$가 $G$의 올바른 $k$-변 색칠이고 $v \in V$이며 $I = \{e \in E : v \in e\}$라 하자.
    - (i) $c$는 $I$ 위에서 단사이다. 따라서 상 $c(I)$는 원소를 $\deg_G(v)$개 갖고 $\deg_G(v) \le k$이다. 특히 $\Delta(G) \le k$이고, $\Delta(G)$는 $G$의 변 채색수 이하이다.
    - (ii) $\deg_G(v) < k$이면 $c$에서 $v$에 빠진 색이 있다.
@@ -61,7 +61,7 @@ The following hold. Below, $G = (V, E)$ is a graph.
 2. (Enlarging the number of colors) If $c$ is a proper $k$-edge-coloring of $G$ and $k'$ is an integer with $k \le k'$, then $c$, with codomain declared to be $\{1, \dots, k'\}$, is a proper $k'$-edge-coloring of $G$. Hence, for an integer $k \ge 0$, $G$ has a proper $k$-edge-coloring exactly when $k$ is at least the edge chromatic number of $G$.
 3. (Edges of one color)
    - (i) A $k$-edge-coloring $c$ is proper exactly when for every $j \in \{1, \dots, k\}$ the preimage $c^{-1}(\{j\})$ is a matching of $G$.
-   - (ii) If $M$ is a matching of $G$, then the set $U = \{v \in V : v \in e \text{ for some } e \in M\}$ of all vertices lying in some edge of $M$ has $2|M|$ elements. Hence $2|M| \le |V|$. If $M$ is a perfect matching, then $U = V$ and $|V| = 2|M|$, so $|V|$ is even.
+   - (ii) If $M$ is a matching of $G$, then the set $V_M$ of vertices covered by $M$ (as in the entry on maximum matchings and augmenting paths), that is, the set of all vertices lying in some edge of $M$, has $2|M|$ elements. Hence $2|M| \le |V|$. If $M$ is a perfect matching, then $V_M = V$ and $|V| = 2|M|$, so $|V|$ is even. This is (2) of that entry.
 4. (Edges at one vertex) Let $c$ be a proper $k$-edge-coloring of $G$, let $v \in V$ and let $I = \{e \in E : v \in e\}$.
    - (i) $c$ is injective on $I$. Hence the image $c(I)$ has $\deg_G(v)$ elements and $\deg_G(v) \le k$. In particular $\Delta(G) \le k$, and $\Delta(G)$ is at most the edge chromatic number of $G$.
    - (ii) If $\deg_G(v) < k$, then there is a missing color at $v$ in $c$.
@@ -102,7 +102,7 @@ In the proofs we use, for the order of integers, (Z1) of the entry on prime numb
 
 **(3)의 (i)의 증명.** $c$가 올바르다고 하자. $j \in \{1, \dots, k\}$이고 $e, e' \in c^{-1}(\{j\})$, $e \ne e'$이라 하자. $c(e) = j = c(e')$이므로, $e \cap e' \ne \emptyset$이라면 $c$가 올바르다는 것에 어긋난다. 따라서 $e \cap e' = \emptyset$이고 $c^{-1}(\{j\}) \subseteq E$는 [[matching-and-hall-theorem|매칭과 홀의 정리]]의 정의에 의해 매칭이다. 거꾸로 모든 $c^{-1}(\{j\})$가 매칭이라 하자. $e, e' \in E$, $e \ne e'$, $e \cap e' \ne \emptyset$이고 $c(e) = c(e') = j$라면 $e, e' \in c^{-1}(\{j\})$이므로 매칭의 정의에 의해 $e \cap e' = \emptyset$이 되어 어긋난다. 따라서 $c(e) \ne c(e')$이다.
 
-**(3)의 (ii)의 증명.** $M \subseteq E$는 유한집합이다([[subset-of-finite-set|유한집합의 부분집합]]의 1). $e \in M$에 $e \in \mathscr{P}(V)$를 대응시키는 함수 $M \to \mathscr{P}(V)$를 생각하자. 매칭의 정의에 의해 $M$의 서로 다른 두 변은 서로소이고, [[graph|그래프]]의 정의 (iii)에 의해 $M$의 모든 변은 원소를 $2$개 갖는다. 따라서 [[counting-by-fibres|섬유로 나누어 세기]]의 (4)에 의해 $U$는 유한집합이고 $|U| = |M| \cdot 2$이다. $U \subseteq V$이므로 유한집합의 부분집합의 1에 의해 $2|M| = |U| \le |V|$이다. $M$이 완전 매칭이면 정의에 의해 모든 $v \in V$가 $M$의 어떤 변에 속하므로 $V \subseteq U$이고, $U \subseteq V$와 함께 $U = V$이다. 따라서 $|V| = 2|M|$이고, $|M|$이 정수이므로 [[even-and-odd]]의 정의에 의해 $|V|$는 짝수이다.
+**(3)의 (ii)의 증명.** $V_M$이 원소를 $2|M|$개 갖고 $2|M| \le |V|$라는 것은 [[maximum-matching-and-augmenting-path|최대 매칭과 증가 경로]]의 (2)이다. $M$이 완전 매칭이면 그 항목의 정의 문단에 의해 $V_M = V$이므로 $|V| = |V_M| = 2|M|$이고, 그 항목의 (2)에 의해 $|V|$는 짝수이다.
 
 **(4)의 증명.** $I \subseteq E$는 유한집합이고 [[degree-and-handshake-lemma|차수와 악수 보조정리]]의 정의에 의해 $|I| = \deg_G(v)$이다.
 
