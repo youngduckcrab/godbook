@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, analysis-intro, linear-algebra, linear-algebra-2, combinatorics-and-graphs]
 status: in-progress
 planned_units:
-  - 매칭과 쾨니그
   - 연결도와 멩거
   - 켐페 사슬과 브룩스
   - 평면 회전계를 갖는 그래프의 색칠

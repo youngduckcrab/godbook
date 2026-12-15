@@ -1,0 +1,10 @@
+type: paper
+authors: [Daniel W. Cranston, Landon Rabern]
+title: "Brooks' Theorem and Beyond"
+edition: arXiv:1403.0479v1
+year: 2014
+url: https://arxiv.org/abs/1403.0479
+arxiv: "1403.0479"
+access: open
+license: arXiv nonexclusive-distrib 1.0
+note: "브룩스 정리의 여러 증명을 모은 개관 논문이다. arXiv 초록 쪽에 따르면 v1 하나가 있고(PDF 1쪽의 날짜는 '3 March 2014'), 라이선스는 arXiv 의 비독점 배포 허락(arXiv.org perpetual, non-exclusive license 1.0)이며 Creative Commons 라이선스는 아니다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. PDF 는 25쪽이고 인쇄된 쪽 번호는 PDF 쪽과 같다. loc 은 '<절 번호와 제목>, <번호나 증명 이름>, p. <쪽>' 꼴로 적는다. 진술은 2쪽의 'Brooks’ Theorem' 이고, 연결 그래프에 한정하지 않는 꼴이다."
