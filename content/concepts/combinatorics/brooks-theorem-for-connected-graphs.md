@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, adding-or-removing-an-element, finite-se
 proof: full
 sources:
   - ref: levin-discrete-mathematics
-    loc: "2.5 Coloring, 소절 Coloring Vertices 의 Theorem 2.5.7 (Brooks' Theorem), source/sec_gt-coloring.ptx:604–614 와 뒤 문단 616–621; 2.5 Additional Exercises 11, 12번 (source/exercises/gt-coloring.ptx:432–440, 442–465)"
+    loc: "2.5 Coloring, 소절 Coloring Vertices 의 최대 차수 문단 source/sec_gt-coloring.ptx:592–602, Theorem 2.5.7 (Brooks' Theorem, 604–614)와 뒤 문단 616–621; 2.5 Additional Exercises 11, 12번 (source/exercises/gt-coloring.ptx:432–440, 442–465)"
     checked: original
-    note: "Theorem 2.5.7 은 '모든 그래프 G 는 완전그래프나 홀수 사이클이 아니면 χ(G) ≤ Δ(G)' 라고 진술하고 연결 가정을 적지 않는다. 이 항목의 (3)은 연결 그래프에 대한 그 진술이다. 연결 가정이 없으면 반례 '삼각형에 떨어진 꼭짓점 하나를 더한 그래프'와 확인 질문 '꼭짓점이 둘이고 변이 없는 그래프에서 (3)의 결론은 성립하는가?'의 그래프에서 결론이 성립하지 않는다. 616–620 은 증명을 싣지 않고 특수한 경우를 연습문제로 묻는다고 적는데, Additional Exercises 11번이 연결 그래프에 차수가 Δ(G) 보다 작은 꼭짓점이 있으면 채색수가 Δ(G) 이하임을 증명하라는 문제이고 이 항목의 (4)이다(출처에 풀이는 없다). 12번의 풀이는 알파벳 26 글자를 이웃한 글자끼리 이은 그래프(차수가 1 인 꼭짓점 둘과 차수가 2 인 꼭짓점 24 개)에 Theorem 2.5.7 을 써서 채색수가 2 이하라고 한다. 그 그래프는 연결이고 차수가 1 인 꼭짓점이 있으므로 이 항목의 (4)가 같은 결론을 준다."
+    note: "Theorem 2.5.7 은 '모든 그래프 G 는 완전그래프나 홀수 사이클이 아니면 χ(G) ≤ Δ(G)' 라고 진술하고 연결 가정을 적지 않는다. 이 항목의 (3)은 연결 그래프에 대한 그 진술이다. 연결 가정이 없으면 반례 '삼각형에 떨어진 꼭짓점 하나를 더한 그래프'와 확인 질문 '꼭짓점이 둘이고 변이 없는 그래프에서 (3)의 결론은 성립하는가?'의 그래프에서 결론이 성립하지 않는다. 616–620 은 증명을 싣지 않고 특수한 경우를 연습문제로 묻는다고 적는데, Additional Exercises 11번이 연결 그래프에 차수가 Δ(G) 보다 작은 꼭짓점이 있으면 채색수가 Δ(G) 이하임을 증명하라는 문제이고 이 항목의 (4)이다(출처에 풀이는 없다). 12번의 풀이는 알파벳 26 글자를 이웃한 글자끼리 이은 그래프(차수가 1 인 꼭짓점 둘과 차수가 2 인 꼭짓점 24 개)에 Theorem 2.5.7 을 써서 채색수가 2 이하라고 한다. 그 그래프는 연결이고 차수가 1 인 꼭짓점이 있으므로 이 항목의 (4)가 같은 결론을 준다. 정리 앞 문단(592–602)은 K_n 의 채색수가 n 이고 Δ(K_n) = n − 1 이며, 홀수 사이클의 채색수가 3 이고 차수가 모두 2 라고 적는다. 확인 질문 '꼭짓점 다섯인 사이클 그래프와 꼭짓점 여섯인 사이클 그래프의 채색수를 (3)으로 구하면?'의 꼭짓점 다섯인 경우가 그 홀수 사이클의 한 예이다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.8 Graph Coloring, 첫 문단 p.118 (cgt.txt:5426–5429), Theorem 5.8.10 의 증명과 뒤 문단 pp.120–121 (cgt.txt:5542–5564), Corollary 5.8.11 과 Theorem 5.8.12 (Brooks’s Theorem), p.121 (cgt.txt:5566–5573)"
     checked: original
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "Theorem 6.3.2 는 연결이고 고리가 없는 다중그래프가 완전그래프도 길이가 홀수인 사이클도 아니면 최대 차수만큼의 색으로 올바르게 칠할 수 있다고 진술하고 증명은 다른 문헌을 가리킨다. 그래프(다중변이 없다)에 대해 이것은 이 항목의 (3)의 앞 방향이다."
   - ref: cranston-rabern-brooks-theorem
-    loc: "1. Introduction, Brooks’ Theorem, p.2 (cr.txt:55–56); 2. Kempe chains, Proof 2 of Brooks’ Theorem 의 Claim 4, p.5 (cr.txt:196–197)"
+    loc: "번호 없는 서론, Brooks’ Theorem, p.2 (cr.txt:55–56); 1. Greedy coloring, Proof 1 of Brooks’ Theorem 의 첫 경우, p.3 (cr.txt:123–127); 2. Kempe chains, Proof 2 of Brooks’ Theorem 의 Claim 4, p.5 (cr.txt:196–197)"
     checked: original
-    note: "출처의 진술은 연결 가정이 없는 'K_{Δ+1} 을 품는다' 꼴이다. Claim 4 의 첫 문장은 v 의 이웃이 서로 모두 인접하면 G = K_{Δ+1} 이라고 적는다. 연결 그래프에서 K_{Δ+1} 과 동형인 부분그래프가 그래프 전체라는 것이 이 항목의 (1)이다."
+    note: "출처의 진술은 연결 가정이 없는 'K_{Δ+1} 을 품는다' 꼴이다. Claim 4 의 첫 문장은 v 의 이웃이 서로 모두 인접하면 G = K_{Δ+1} 이라고 적는다. 연결 그래프에서 K_{Δ+1} 과 동형인 부분그래프가 그래프 전체라는 것이 이 항목의 (1)이다. Proof 1 의 첫 경우(123–127)는 연결 그래프 G 에 d(v) < Δ 인 꼭짓점 v 가 있으면 v 까지의 거리가 줄어드는 순서로 탐욕 색칠을 하여 Δ 개의 색으로 칠한다고 적는다. 이 항목의 (4)와 같은 진술이고, Guichard 의 Corollary 5.8.11 의 증명과 같은 길이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인(브룩스 보조정리 (2)의 (마)·(사) 통독, 출처 반례 확인). 독립 검토를 거치지 않았다."
 added: 2026-12-15

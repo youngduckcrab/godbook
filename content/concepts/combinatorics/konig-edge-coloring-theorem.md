@@ -11,15 +11,15 @@ requires: [set, subset, set-operations, power-set, function, image-and-preimage,
 proof: full
 sources:
   - ref: levin-discrete-mathematics
-    loc: "2.5 Coloring, 소절 Coloring Edges 의 Theorem 2.5.9 뒤 문단 source/sec_gt-coloring.ptx:720–733"
+    loc: "2.5 Coloring, 소절 Coloring Edges 의 Theorem 2.5.9 뒤 문단 source/sec_gt-coloring.ptx:720–735"
     checked: original
-    note: "출처 725–727 은 이분 그래프가 늘 χ′(G) = Δ(G) 를 만족한다고 적고, 이것을 König 가 1916년에, Vizing 이 그의 정리를 1964년에 증명했다고 적는다. 증명은 출처에 없다. 이 항목의 (2)가 그 진술이고, 출처의 χ′(G) 는 이 사이트의 변 채색수이다. 증명(변의 개수에 대한 귀납과 두 색의 맞바꿈)과 (1)의 '최대 차수 이상의 아무 k' 꼴, (3)은 이 사이트가 적은 것이다."
+    note: "출처 725–728 은 이분 그래프가 늘 χ′(G) = Δ(G) 를 만족한다고 적고, 이것을 König 가 1916년에, Vizing 이 그의 정리를 1964년에 증명했다고 적는다. 증명은 출처에 없다. 이 항목의 (2)가 그 진술이고, 출처의 χ′(G) 는 이 사이트의 변 채색수이다. 증명(변의 개수에 대한 귀납과 두 색의 맞바꿈)과 (1)의 '최대 차수 이상의 아무 k' 꼴, (3)은 이 사이트가 적은 것이다."
   - ref: grinberg-introduction-to-graph-theory
     loc: "6.6 Vizing's theorem, Theorem 6.6.2 뒤 첫 remark, p.317 (g.txt:15260–15261); 8.6 Regular bipartite graphs, Theorem 8.6.7 (Frobenius matching theorem), p.356 (g.txt:17176–17178)"
     checked: original
     note: "6.6절의 첫 remark 는 비징 정리의 α + 1 을 일반적으로 줄일 수 없다는 예로 홀수 길이의 사이클 그래프 C_n 을 든다. 반례 '꼭짓점 5개인 사이클 그래프'는 그 n = 5 경우이고, 이 사이트는 C_n 이라는 기호를 쓰지 않는다. Theorem 8.6.7 은 k > 0 일 때 k-정칙 이분 그래프에 완전 매칭이 있다고 진술한다. 이 항목의 (3)은 변 전체가 서로소인 완전 매칭 k 개로 나뉜다는 것으로, 완전 매칭 하나가 있다는 것보다 많은 것을 말한다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "5.4 Bipartite Graphs 의 연습문제 3, 4, p.105 (cgt.txt:4865–4870)"
+    loc: "5.4 Bipartite Graphs 의 연습문제 3, 4, p.105 (cgt.txt:4866–4871)"
     checked: original
     note: "연습문제 4 는 공통 차수가 1 이상인 정칙 이분 그래프에 완전 매칭이 있음을 보이라고 한다(연습문제 3 은 두 쪽의 크기가 같음). (3)에서 c⁻¹({1}) 이 그런 완전 매칭이다."
 status: reviewed

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "5.7절 첫 문단은 단순 그래프만 다룬다고 밝히고, 꼭짓점 하나를 지워 연결을 끊을 수 있으면 그 꼭짓점을 cutpoint 라 하며 그 그래프의 connectivity 가 1 이라고 적는다. Definition 5.7.1 은 연결 그래프에서 지우면 연결이 끊기는 꼭짓점의 집합을 cutset 이라 하고, 크기 k 인 cutset 이 있고 더 작은 것이 없으면 connectivity 가 k 라 한다. cutset 이 없고 꼭짓점이 둘 이상이면 connectivity 를 n − 1 로, 꼭짓점이 하나이면 정의하지 않으며, 연결 그래프가 아니면 0 으로 정하고, connectivity 가 k 이상인 것을 k-connected, connectivity 를 κ(G) 로 쓴다. 이 사이트는 κ(G) 를 'k-연결인 가장 큰 k' 로 정하고 꼭짓점 절단 집합을 연결 그래프가 아닐 때도 정의한다(그때 ∅ 이 절단 집합이다). 꼭짓점이 둘 이상이면 두 정의의 값이 같다는 것이 (1)의 (ii), (2)의 (ii), (3)이고, 꼭짓점이 하나인 그래프에서는 출처가 정하지 않은 값을 이 사이트는 κ(G) = 0 으로 둔다. 정의 다음 문단은 완전그래프에는 cutset 이 없고, 연결이고 완전그래프가 아니면 인접하지 않는 두 꼭짓점 밖의 n − 2 개를 지워 연결을 끊을 수 있어 connectivity 가 n − 2 이하이며, 그래서 connectivity 가 n − 1 인 것은 완전그래프뿐이라고 적는다. (3)과 (2)의 (ii)의 마지막 부등식이 같은 내용이다. 예시 '완전그래프의 꼭짓점 연결도'는 그 첫 문장의 경우이다. Definition 5.7.8 은 인접하지 않는 두 꼭짓점 v, w 에 대하여 지우면 v 와 w 가 다른 성분에 남는 cutset 을 v 와 w 의 separating set 이라 한다. (4)의 가르는 집합과 같은 뜻이다."
   - ref: grinberg-introduction-to-graph-theory
-    loc: "10.1.4 The vertex-Menger theorem for undirected graphs, Definition 10.1.41, p.426 (g.txt:20717–20724)"
+    loc: "10.1.4 The vertex-Menger theorem for undirected graphs, Definition 10.1.41, p.426 (g.txt:20718–20724); 10.1.3 The vertex-Menger theorem for directed graphs, Example 10.1.31, p.413 (g.txt:20039–20051)"
     checked: original
-    note: "Definition 10.1.41 은 다중그래프의 두 꼭짓점 s, t 에 대하여 V \\ {s, t} 의 부분집합 W 로서 s 에서 t 로 가는 모든 경로가 W 의 꼭짓점을 지나는 것, 곧 V \\ W 위의 유도 부분그래프에 s 에서 t 로 가는 경로가 없는 것을 internal s-t-vertex-separator 라 한다. s 와 t 가 인접하지 않는 단순 그래프에서는 (4)의 가르는 집합과 같은 뜻이다."
+    note: "Definition 10.1.41 은 다중그래프의 두 꼭짓점 s, t 에 대하여 V \\ {s, t} 의 부분집합 W 로서 s 에서 t 로 가는 모든 경로가 W 의 꼭짓점을 지나는 것, 곧 V \\ W 위의 유도 부분그래프에 s 에서 t 로 가는 경로가 없는 것을 internal s-t-vertex-separator 라 한다. s 와 t 가 인접하지 않는 단순 그래프에서는 (4)의 가르는 집합과 같은 뜻이다. Example 10.1.31 은 유향 다중그래프에서 (a) ∅ 이 internal s-t-vertex-separator 인 것은 s 에서 t 로 가는 경로가 없을 때이고, (b) s 에서 t 로 가는 arc 가 없으면 V \\ {s, t} 가 internal s-t-vertex-separator 라고 적는다. (b)는 (4)의 (i)의 첫 문장과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. 국소 멩거 경우 (B) 통독, Guichard Case 2 와 Grinberg 검색 대조."
 added: 2026-12-15
