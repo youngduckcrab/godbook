@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, lebesgue-integration, combinatorics-and-graphs, discrete-probability, linear-algebra]
 status: in-progress
 planned_units:
-  - 초한 재귀와 하르톡스 정리
   - 선택함수와 정렬 정리
   - 초른 보조정리
 ---
