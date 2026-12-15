@@ -11,13 +11,13 @@ requires: [set, finite-set, number-of-elements-is-unique, injective-surjective-b
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "12장 Examples, 12.2절 Character Table of Some Groups, Example 12.6 (p.57); 19장 Fröbenius Reciprocity, Exercise 19.7 (p.89)"
+    loc: "11장 Main Theorem of Character Theory, 11.4절 Exercises on Character Table, Exercise 11.20 (p.52); 12장 Examples, 12.2절 Character Table of Some Groups, Example 12.6 (p.57); 19장 Fröbenius Reciprocity, Exercise 19.7 (p.89)"
     checked: original
-    note: "출처 Example 12.6(p.57)은 S₃ 의 원소 여섯을 적고, 1차원 표현이 자명한 표현과 부호 표현이라는 것을 이미 안다고 한 뒤 6 = 1 + 1 + n₃² 에서 n₃ = 2 를 얻는다. 셋째 지표의 (12), (123) 에서의 값 a, b 는 앞의 두 지표와의 내적이 0 이라는 두 식 3a + 2b = −2, −3a + 2b = −2 를 풀어 a = 0, b = −1 로 구하고, 열의 대표 1, (12), (123) 과 켤레류의 크기 1, 3, 2 를 적은 표를 준다. Exercise 19.7(p.89)은 열 1, (12), (123) 에서 값이 2, 0, −1 인 S₃ 의 지표 φ 를 적고 S₄ 로 유도하게 하는데, φ 가 이 항목의 χ 이다. 이 항목은 셋째 지표를 내적의 식으로 구하지 않고 순열 표현에서 자명한 표현을 뺀 것의 값(고정점의 개수 − 1)으로 직접 적는다."
+    note: "출처 Example 12.6(p.57)은 S₃ 의 원소 여섯을 적고, 1차원 표현이 자명한 표현과 부호 표현이라는 것을 이미 안다고 한 뒤 6 = 1 + 1 + n₃² 에서 n₃ = 2 를 얻는다. 셋째 지표의 (12), (123) 에서의 값 a, b 는 앞의 두 지표와의 내적이 0 이라는 두 식 3a + 2b = −2, −3a + 2b = −2 를 풀어 a = 0, b = −1 로 구하고, 열의 대표 1, (12), (123) 과 켤레류의 크기 1, 3, 2 를 적은 표를 준다. Exercise 19.7(p.89)은 열 1, (12), (123) 에서 값이 2, 0, −1 인 S₃ 의 지표 φ 를 적고 S₄ 로 유도하게 하는데, φ 가 이 항목의 χ 이다. 이 항목은 셋째 지표를 내적의 식으로 구하지 않고 순열 표현에서 자명한 표현을 뺀 것의 값(고정점의 개수 − 1)으로 직접 적는다. Exercise 11.20(p.52)은 두 원소가 켤레인 것은 정확히 모든 (기약) 지표의 값이 같을 때라는 것을 보이게 하는데, 예 'χ의 값으로 켤레를 판정하기' 가 S₃ 에서 χ 하나로 같은 판정을 한다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.3절 Examples, 2번 (p.35); 3.8절 Character tables, examples (p.40)"
+    loc: "3.3절 Examples, 2번 (p.35); 3.8절 Character tables, examples (p.40); 3.9절 Computing tensor product multiplicities using character tables, Example 3.16 (p.42)"
     checked: original
-    note: "출처 3.3절 2번(p.35)은 Sₙ 의 켤레류가 순환 분해의 꼴로 정해지므로 S₃ 의 켤레류가 셋이고, 기약 표현의 차원의 제곱의 합이 6 이므로 1차원 둘과 2차원 하나라고 한다. 2차원 표현은 꼭짓점을 (cos 120°, sin 120°) 등에 둔 정삼각형의 대칭으로 행렬을 적고, ρ((12)) 의 고유벡터와 ρ((123)) 의 고유벡터가 다르다는 것으로 기약성을 보인다. 3.8절(p.40)은 열 Id, (12), (123), 크기 1, 3, 2, 행 C+, C−, C2 의 표를 적고 \"It is obtained by explicitly computing traces in the irreducible representations\" 라고 한다. 이 항목의 (2)의 표가 이 표와 같다. 이 항목은 2차원 표현을 행렬 대신 합이 0 인 함수의 공간으로 실현한다."
+    note: "출처 3.3절 2번(p.35)은 Sₙ 의 켤레류가 순환 분해의 꼴로 정해지므로 S₃ 의 켤레류가 셋이고, 기약 표현의 차원의 제곱의 합이 6 이므로 1차원 둘과 2차원 하나라고 한다. 2차원 표현은 꼭짓점을 (cos 120°, sin 120°) 등에 둔 정삼각형의 대칭으로 행렬을 적고, ρ((12)) 의 고유벡터와 ρ((123)) 의 고유벡터가 다르다는 것으로 기약성을 보인다. 3.8절(p.40)은 열 Id, (12), (123), 크기 1, 3, 2, 행 C+, C−, C2 의 표를 적고 \"It is obtained by explicitly computing traces in the irreducible representations\" 라고 한다. 이 항목의 (2)의 표가 이 표와 같다. 이 항목은 2차원 표현을 행렬 대신 합이 0 인 함수의 공간으로 실현한다. Example 3.16(p.42)은 S₃ 의 기약 표현의 텐서곱의 표에서 C− ⊗ C2 = C2 라고 적는데, 반례 'S₃에서는 부호를 곱해도 χ가 그대로이다' 와 같은 결론이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인(Singh 12.11·12.12 의 출처 주장 대조, S₄ 의 θ 의 상과 핵을 진술 (2)로 올림)"
 added: 2026-12-15

@@ -11,9 +11,9 @@ requires: [set, finite-set, number-of-elements-is-unique, injective-surjective-b
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "12장 Examples, 12.2절 Character Table of Some Groups, Example 12.9 (pp.58–59); 14장 Restriction of a Representation, 14.1절 Character Table of A5, Remark (p.68)"
+    loc: "12장 Examples, 12.2절 Character Table of Some Groups, Example 12.9 (pp.58–59); 14장 Restriction of a Representation, 14.1절 Character Table of A5, Exercise 14.6, Remark (p.68)"
     checked: original
-    note: "출처 Example 12.9(pp.58–59)는 A₄ 의 원소 열둘을 적고 \"We note that the 3 cycles are not conjugate to their inverses\" 라고 한 뒤, H = {1, (12)(34), (13)(24), (14)(23)} ≅ ℤ/2ℤ × ℤ/2ℤ 가 정규부분군이고 A₄/H ≅ ℤ/3ℤ 이므로 ℤ/3ℤ 의 1차원 표현 셋이 A₄ 로 끌어올려진다고 한다. 1 + 1 + 1 + n₄² = 12 에서 n₄ = 3 을 얻고, 넷째 지표의 값 a, b, c 를 앞의 세 지표와의 직교 관계 세 식으로 풀어 표를 적는다. 표의 열은 1, (12)(34), (123), (132) 와 크기 1, 3, 4, 4 이고 넷째 행은 3, −1, 0, 0 이다. 14.1절 끝의 Remark(p.68)는 Sₙ 의 지표의 값은 정수이지만 Aₙ 에서는 그렇지 않다며 \"check A4 and A5\" 라고 적는데, 이 항목의 λ₁ 의 값 ω 가 그 예이다. 이 항목의 (1)은 두 켤레류의 원소를 적고 (1 2 3) 과 (1 3 2) 가 켤레가 아님을 1차원 지표의 값으로 보이며, (2)는 넷째 지표를 직교 관계로 풀지 않고 순열 지표에서 자명한 지표를 뺀 것으로 직접 적는다. 이 항목의 V 가 출처의 H 이다."
+    note: "출처 Example 12.9(pp.58–59)는 A₄ 의 원소 열둘을 적고 \"We note that the 3 cycles are not conjugate to their inverses\" 라고 한 뒤, H = {1, (12)(34), (13)(24), (14)(23)} ≅ ℤ/2ℤ × ℤ/2ℤ 가 정규부분군이고 A₄/H ≅ ℤ/3ℤ 이므로 ℤ/3ℤ 의 1차원 표현 셋이 A₄ 로 끌어올려진다고 한다. 1 + 1 + 1 + n₄² = 12 에서 n₄ = 3 을 얻고, 넷째 지표의 값 a, b, c 를 앞의 세 지표와의 직교 관계 세 식으로 풀어 표를 적는다. 표의 열은 1, (12)(34), (123), (132) 와 크기 1, 3, 4, 4 이고 넷째 행은 3, −1, 0, 0 이다. 14.1절 끝의 Remark(p.68)는 Sₙ 의 지표의 값은 정수이지만 Aₙ 에서는 그렇지 않다며 \"check A4 and A5\" 라고 적는데, 이 항목의 λ₁ 의 값 ω 가 그 예이다. 이 항목의 (1)은 두 켤레류의 원소를 적고 (1 2 3) 과 (1 3 2) 가 켤레가 아님을 1차원 지표의 값으로 보이며, (2)는 넷째 지표를 직교 관계로 풀지 않고 순열 지표에서 자명한 지표를 뺀 것으로 직접 적는다. 이 항목의 V 가 출처의 H 이다. 반례 'S₄에서 켤레인 (1 2 3)과 (1 3 2)가 A₄에서는 켤레가 아니다' 의 A₄ 쪽은 위의 \"the 3 cycles are not conjugate to their inverses\" 와 같은 결론이고, S₄ 쪽은 Exercise 14.6(p.68)이 보이게 하는 \"every element of Sn is conjugate to its own inverse\" 의 n = 4 인 경우이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "3.8절 Character tables, examples (pp.40–41)"
     checked: original
