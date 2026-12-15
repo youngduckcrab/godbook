@@ -11,13 +11,13 @@ requires: [function, prime-number, divisibility, divisibility-is-transitive, wel
 proof: full
 sources:
   - ref: mathlib4-prime-estimates
-    loc: Mathlib/NumberTheory/Primorial.lean 의 primorial (Primorial.lean:36–41), primorial_zero, primorial_one, primorial_two (Primorial.lean:49–53), primorial_dvd_primorial (Primorial.lean:65–66), Mathlib/NumberTheory/Chebyshev.lean 의 theta_eq_log_primorial (Chebyshev.lean:182–187)
+    loc: Mathlib/NumberTheory/Primorial.lean 의 primorial (Primorial.lean:36–41), primorial_zero, primorial_one, primorial_two (Primorial.lean:49–53), primorial_dvd_primorial (Primorial.lean:65–66), Nat.Prime.dvd_primorial_iff (Primorial.lean:92–97), squarefree_primorial (Primorial.lean:146–151), Mathlib/NumberTheory/Chebyshev.lean 의 theta_eq_log_primorial (Chebyshev.lean:182–187)
     checked: original
-    note: "출처는 n# 을 n 이하인 소수 전체의 곱(range (n + 1) 에서 소수만 골라 곱한 것)으로 정의하고 'n#' 이라는 기호를 파일 안에서만 쓰는 표기로 둔다(Primorial.lean:21–27, 36–41). 0# = 1# = 1, 2# = 2 와 m ≤ n 이면 m# | n# 을 진술한다(Primorial.lean:49–53, 65–66). 이 항목은 곱을 유한집합 위의 곱으로 정의하지 않고 N 에 대한 재귀로 정의하며, 자연수 N 에서만 쓴다. Chebyshev.lean 의 theta_eq_log_primorial 은 x 이하인 소수 p 에 걸친 log p 의 합이 log(⌊x⌋#) 라고 진술하며(Chebyshev.lean:182–183), 이 항목의 (3)과 같은 내용이다."
+    note: "출처는 n# 을 n 이하인 소수 전체의 곱(range (n + 1) 에서 소수만 골라 곱한 것)으로 정의하고 'n#' 이라는 기호를 파일 안에서만 쓰는 표기로 둔다(Primorial.lean:21–27, 36–41). 0# = 1# = 1, 2# = 2 와 m ≤ n 이면 m# | n# 을 진술한다(Primorial.lean:49–53, 65–66). 뒤의 것은 이 항목의 (3)과 같다. 출처의 정의에는 OEIS A034386 의 표시가 붙어 있다(Primorial.lean:38). 소수 p 에 대하여 p | n# 이 p ≤ n 과 동치라는 Nat.Prime.dvd_primorial_iff 와 n# 이 squarefree 라는 squarefree_primorial 을 합치면 이 항목의 (1)과 같은 내용이 된다. 이 항목은 곱을 유한집합 위의 곱으로 정의하지 않고 N 에 대한 재귀로 정의하며, 자연수 N 에서만 쓴다. Chebyshev.lean 의 theta_eq_log_primorial 은 x 이하인 소수 p 에 걸친 log p 의 합이 log(⌊x⌋#) 라고 진술하며(Chebyshev.lean:182–183), 이 항목의 (2)와 같은 내용이다."
   - ref: mestrovic-infinitude-of-primes-survey
     loc: 1.3절 Sequences arising from Euclid's proof of IP 의 첫 문단 (p.6)
     checked: original
-    note: "출처는 소수 p 에 대하여 p 이하인 소수 전체의 곱을 p# 으로 쓰고 primorial number 라 부르며, 자연수 n 에 대하여 2 부터 n 까지의 소수의 곱으로 정의하는 둘째 정의(OEIS A034386)도 있다고 적는다(p.6). 이 항목의 정의는 둘째 정의와 같다."
+    note: "출처는 소수 p 에 대하여 p 이하인 소수 전체의 곱을 p# 으로 쓰고 primorial number 라 부르며, 자연수 n 에 대하여 2 부터 n 까지의 소수의 곱으로 정의하는 둘째 정의(OEIS A034386)도 있다고 적는다(p.6). 이 항목의 정의는 둘째 정의와 같다(자연수 N 에서만 쓴다)."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인"
 added: 2026-12-15

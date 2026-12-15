@@ -13,9 +13,9 @@ sources:
   - ref: mestrovic-infinitude-of-primes-survey
     loc: 2.4절, 에르되시의 증명을 소개하는 문단 (p.20); 2.4절 Remarks (p.21)
     checked: original
-    note: "출처 20쪽은 1938 년 에르되시가 소수의 역수의 합이 발산한다는 것을 세는 논법으로 증명했다고 소개한다. 21쪽의 Remarks 는 에르되시의 증명에서 π(x) ≥ log x/(2 log 2) = log₂ x/2 (x ≥ 1)가 쉽게 나온다고 적고 Hardy–Wright 의 Theorem 20 을 가리키며, 그 유도 자체는 적지 않는다. 이 항목의 (3)이 그 부등식이고, (1)과 (2)는 이 항목이 쓴 유도이다. 출처는 같은 문단에서 베르트랑 꼴의 다른 어림 π(x) ≥ log₂ x − 1 도 적는다."
+    note: "출처 20쪽은 1938 년 에르되시가 소수의 역수의 합이 발산한다는 것을 세는 논법으로 증명했다고 소개한다. 21쪽의 Remarks 는 에르되시의 증명에서 π(x) ≥ log x/(2 log 2) = log₂ x/2 (x ≥ 1)가 쉽게 나온다고 적고 Hardy–Wright 의 Theorem 20 을 가리키며, 그 유도 자체는 적지 않는다. 이 항목의 (3)이 그 부등식이고, (1)과 (2)는 이 항목이 쓴 유도이다. 출처는 같은 문단에서 본세 부등식(Bonse's inequality)에서 나온 pₙ ≤ 2ⁿ 으로 얻는 다른 어림 π(x) ≥ log₂ x − 1 (x ≥ 2) 도 적는다."
   - ref: mathlib4-prime-estimates
-    loc: 정리 card_le_two_pow_mul_sqrt, SumOfPrimeReciprocalsDiverges.lean:164–200
+    loc: 정리 card_le_two_pow_mul_sqrt, SumOfPrimeReciprocalsDiverges.lean:162–196
     checked: original
     note: "출처의 card_le_two_pow_mul_sqrt 는 소인수가 모두 k 이하인 x 이하의 자연수(출처의 M x k 를 1 만큼 옮긴 것)가 2^k · Nat.sqrt x 개 이하라는 것을 진술한다. 이 항목의 (1)은 2^k 대신 2^{|Pr(k)|} 로 어림한 같은 꼴이다. 출처의 파일은 이것을 소수의 역수의 합의 발산에만 쓰고 소수의 개수의 아래 어림 (2), (3)은 이 파일에 없다."
   - ref: stein-elementary-number-theory

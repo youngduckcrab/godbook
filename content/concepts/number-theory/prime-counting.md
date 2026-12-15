@@ -10,9 +10,9 @@ summary: 실수 x 에 대하여 x 이하인 소수 전체의 집합을 Pr(x) 로
 requires: [set, subset, set-operations, function, finite-set, number-of-elements-is-unique, subset-of-finite-set, adding-or-removing-an-element, prime-number, well-ordering-principle, real-number-arithmetic, real-order-axioms, order-properties-of-reals, floor-function, finite-sum-of-reals, sum-over-a-finite-set]
 sources:
   - ref: stein-elementary-number-theory
-    loc: 1.2.5 소절 How Many Primes are There?, Question 1.2.8 과 그 뒤 정의 (p.15); Table 1.1 (p.16); 1.3절 Exercises 1.2, 1.7 (p.19)
+    loc: 1.2.2 소절 Enumerating Primes 의 체 예 (p.12); 1.2.5 소절 How Many Primes are There?, Question 1.2.8 과 그 뒤 정의 (p.15); Table 1.1 (p.16); 1.3절 Exercises 1.2, 1.7 (p.19)
     checked: original
-    note: "출처는 π(x) = #{p ∈ N : p ≤ x is a prime} 로 정의하고 π(6) = #{2, 3, 5} = 3 을 예로 든다. 이 항목은 π 를 소수의 개수에 쓰지 않고 집합 Pr(x) 와 그 원소의 개수 |Pr(x)| 로 쓴다. 출처는 Table 1.1(p.16)에 π(x) 의 값을 늘어놓고 Figures 1.1, 1.2 에 그래프를 그린다. 예 '30 이하인 소수' 는 출처의 π(6) 의 예와 같은 발상이고, 출처 1.3절 연습문제 1.2(p.19, 체로 100 까지의 소수를 늘어놓기)와 1.7 (a)(p.19, π(10000) 을 계산하기)도 같은 종류의 계산이다."
+    note: "출처는 π(x) = #{p ∈ N : p ≤ x is a prime} 로 정의하고 π(6) = #{2, 3, 5} = 3 을 예로 든다. 이 항목은 π 를 소수의 개수에 쓰지 않고 집합 Pr(x) 와 그 원소의 개수 |Pr(x)| 로 쓴다. 출처는 Table 1.1(p.16)에 π(x) 의 값을 늘어놓고 Figures 1.1, 1.2 에 그래프를 그린다. 예 '30 이하인 소수' 는 출처의 π(6) 의 예와 같은 발상이고, 출처 1.3절 연습문제 1.2(p.19, 체로 100 까지의 소수를 늘어놓기)와 1.7 (a)(p.19, π(10000) 을 계산하기)도 같은 종류의 계산이다. 출처 1.2.2 소절(p.12)은 체(Algorithm 1.2.3)로 40 보다 작은 소수 2, 3, 5, …, 37 을 늘어놓으며, 이 목록은 예 '30 이하인 소수' 의 열 개를 모두 포함한다."
   - ref: mestrovic-infinitude-of-primes-survey
     loc: 2.3절의 문단 (p.16); 2.4절 Remarks (p.21)
     checked: original

@@ -10,13 +10,13 @@ summary: 자연수 n 이 2 이상인 어떤 자연수의 제곱으로도 나누�
 requires: [set, subset, function, injective-surjective-bijective, power-set, finite-set, number-of-elements-is-unique, subset-of-finite-set, prime-number, well-ordering-principle, strong-induction, divisibility, divisibility-is-transitive, integer-cancellation, euclids-lemma, prime-power-divisors, number-of-functions, real-number-arithmetic, real-order-axioms, order-properties-of-reals, square-root-exists, power-of-a-real-number]
 sources:
   - ref: mathlib4-prime-estimates
-    loc: SumOfPrimeReciprocalsDiverges.lean:12–37 (파일 머리의 증명 줄거리 5단계); 정리 card_le_two_pow, SumOfPrimeReciprocalsDiverges.lean:129–162; 정리 card_le_two_pow_mul_sqrt, SumOfPrimeReciprocalsDiverges.lean:164–179
+    loc: SumOfPrimeReciprocalsDiverges.lean:12–37 (파일 머리의 증명 줄거리 5단계); 정리 card_le_two_pow, SumOfPrimeReciprocalsDiverges.lean:129–160; 정리 card_le_two_pow_mul_sqrt, SumOfPrimeReciprocalsDiverges.lean:162–196
     checked: original
     note: "출처의 줄거리 5단계는 e + 1 = (m + 1)²(r + 1) 로 인수분해해 r + 1 은 squarefree 이고 m + 1 ≤ √x 라 적고, squarefree 수가 [1, k] 의 부분집합에 대응한다고 적는다. card_le_two_pow 는 소인수가 모두 k 이하인 squarefree 수를 소인수의 목록이 이루는 [1, k] 의 부분집합으로 보내 개수를 2^k 로 어림하고, card_le_two_pow_mul_sqrt 는 라이브러리의 분해 보조정리(Nat.sq_mul_squarefree_of_pos')로 n = b²a 꼴을 얻는다. 이 항목은 b 를 b² | n 인 가장 큰 자연수로 정해 분해를 하나로 정하고, 부분집합을 소수만의 집합 P 의 부분집합으로 잡아 2^{|P|} 로 어림한다. squarefree 의 정의(라이브러리의 Squarefree)는 이 파일에 적혀 있지 않다."
   - ref: oi-wiki-arithmetic-functions
-    loc: 狄利克雷卷积, 积性函数 소절의 7번, c_dirichlet.md:310
+    loc: 狄利克雷卷积 (dirichlet.md), Dirichlet 生成函数 절의 Euler 乘积 소절의 예 7번, c_dirichlet.md:310; 莫比乌斯反演 (mobius.md), 莫比乌斯函数 절의 정의, c_mobius.md:9–24
     checked: original
-    note: "출처는 无平方因子数(제곱 인수가 없는 수)의 지시함수를 |μ(n)| = μ²(n) 로 적고 곱셈적 함수라 한다. 제곱 인수가 없는 수의 정의는 이 문서에 따로 적혀 있지 않다(검색어 平方因子, 无平方). 지시함수와 뫼비우스 함수는 이 단원에서 다루지 않는다."
+    note: "출처는 无平方因子数(제곱 인수가 없는 수)의 지시함수를 |μ(n)| = μ²(n) 로 적고 곱셈적 함수라 한다. dirichlet.md 는 제곱 인수가 없는 수를 따로 정의하지 않는다. 같은 출처의 mobius.md 는 뫼비우스 함수의 정의에서 μ(n) = 0 인 경우를 'n is divisible by a square >1' 로 적고 이것을 소인수분해에서 어떤 소인수가 두 번 이상 나오는 경우로 풀어 쓰며(c_mobius.md:9–24), 이 조건의 부정이 이 항목의 정의와 (1)의 (i)의 판정과 같다. 지시함수와 뫼비우스 함수는 이 단원에서 다루지 않는다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인"
 added: 2026-12-15

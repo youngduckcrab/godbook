@@ -11,9 +11,9 @@ requires: [prime-number, well-ordering-principle, even-and-odd, mathematical-ind
 proof: full
 sources:
   - ref: villarino-mertens-proof
-    loc: 3.2절 Euler-Maclurin and Stirling, Theorem 8 (Stirling's Formula), (3.2.4) (p.9)
+    loc: 3.2절 Euler-Maclurin and Stirling, Theorem 8 (Stirling's Formula), (3.2.2), (3.2.4) (p.9)
     checked: original
-    note: "출처는 메르텐스의 증명에 쓰려고 스털링 공식을 증명 없이 인용한다(증명은 출처의 참고문헌 [10] 에 미룬다). (3.2.4) 는 n ≥ 5 인 정수에서 ln(n!) = n ln n − n + (1/2) ln n + ln √(2π) + λ/(12n), |λ| < 1 이다(p.9). 이 항목은 스털링 공식을 쓰지 않고 n ln n − n 과의 차를 1 과 ln n + 1 사이에 끼우는 거친 어림만 증명한다. 출처의 식에서 그 차는 (1/2) ln n + ln √(2π) + λ/(12n) 이고, 이 항목의 (2)는 그 차가 1 이상 ln n + 1 이하라는 것을 모든 자연수 n 에서 말한다."
+    note: "출처는 메르텐스의 증명에 쓰려고 스털링 공식을 증명 없이 인용한다(증명은 출처의 참고문헌 [10] 에 미룬다). (3.2.4) 는 n ≥ 5 인 정수에서 ln(n!) = n ln n − n + (1/2) ln n + ln √(2π) + λ/(12n), |λ| < 1 이다(p.9). 이 항목은 스털링 공식을 쓰지 않고 n ln n − n 과의 차를 1 과 ln n + 1 사이에 끼우는 거친 어림만 증명한다. 출처의 식에서 그 차는 (1/2) ln n + ln √(2π) + λ/(12n) 이고, 이 항목의 (2)는 그 차가 1 이상 ln n + 1 이하라는 것을 모든 자연수 n 에서 말한다. 같은 Theorem 8 의 (3.2.2)는 실수 x ⩾ 4 에서 ln(1 · 2 ⋯ [x]) < x ln x + (1/2) ln x − x + ln √(2π) + 1/(12x) 라는 위 어림이고, (2)의 둘째 부등식과 같은 꼴의 위 어림이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인"
 added: 2026-12-15

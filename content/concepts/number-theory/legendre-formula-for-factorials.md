@@ -15,17 +15,17 @@ sources:
     checked: original
     note: "출처는 양의 정수 n 에 대하여 ν_p(n!) = Σ_{i=1}^∞ ⌊n/pⁱ⌋ = (n − S_p(n))/(p − 1) 을 진술하고(S_p(n) 은 n 을 p 진법으로 쓴 자릿수의 합, factorial.md:301–308), 첫 등식을 n! 의 인수 가운데 p 의 배수 p, 2p, …, ⌊n/p⌋p 를 모아 얻는 점화식 ν_p(n!) = ⌊n/p⌋ + ν_p(⌊n/p⌋!) 을 펼쳐서 보인다(factorial.md:310–323). 출처의 진술의 합은 끝이 ∞ 인 합이고, 둘째 등식의 증명은 n 을 p 진법으로 쓴 마지막 자리의 번호 ℓ 까지의 합 Σ_{i=1}^{ℓ} ⌊n/pⁱ⌋ 로 계산한다(factorial.md:336). 이 항목은 합을 n < p^{L+1} 인 L 에서 자르고, 점화식 대신 n 에 대한 귀납과 (1)의 바닥의 차로 증명한다. 자릿수의 합 꼴은 싣지 않는다. 그 꼴에서 S_p(n) ≥ 1 이므로 지수가 n/(p − 1) 보다 작다는 (3)의 위 어림이 나온다."
   - ref: mathlib4-prime-estimates
-    loc: Mathlib/Data/Nat/Choose/Factorization.lean 의 factorization_factorial (Factorization.lean:41–59), factorization_factorial_le_div_pred (Factorization.lean:96–99)
+    loc: Mathlib/Data/Nat/Choose/Factorization.lean 의 factorization_factorial (Factorization.lean:41–59), sub_one_mul_factorization_factorial (Factorization.lean:61–67), factorization_factorial_le_div_pred (Factorization.lean:96–99)
     checked: original
-    note: "출처의 factorization_factorial 은 '**Legendre's Theorem**' 이라는 설명 주석과 함께, log_p n < b(곧 n < p^b) 인 모든 자연수 b 에서 n! 에서 p 의 지수가 1 ≤ i < b 인 i 에 걸친 n / pⁱ(자연수의 나눗셈의 몫)의 합이라고 진술한다(Factorization.lean:41–46). 이것은 이 항목의 (2)에서 L = b − 1 로 둔 것과 같다. 출처의 증명도 n 에 대한 귀납이고, n + 1 에서 p 의 지수를 pⁱ | n + 1 인 i 의 개수로 쓰고 (n + 1)/pⁱ = n/pⁱ + (pⁱ | n + 1 이면 1, 아니면 0) 을 쓴다(Factorization.lean:47–59). 이것은 이 항목의 (2)의 증명과 (1)의 바닥의 차와 같은 길이다. factorization_factorial_le_div_pred 는 n! 에서 p 의 지수가 n 을 p − 1 로 나눈 몫 이하라고 진술하며(Factorization.lean:96–97), 이 항목의 (3)의 위 어림 e < n/(p − 1) 과 겹친다."
+    note: "출처의 factorization_factorial 은 '**Legendre's Theorem**' 이라는 설명 주석과 함께, log_p n < b(곧 n < p^b) 인 모든 자연수 b 에서 n! 에서 p 의 지수가 1 ≤ i < b 인 i 에 걸친 n / pⁱ(자연수의 나눗셈의 몫)의 합이라고 진술한다(Factorization.lean:41–46). 이것은 이 항목의 (2)에서 L = b − 1 로 둔 것과 같다. 출처의 증명도 n 에 대한 귀납이고, n + 1 에서 p 의 지수를 pⁱ | n + 1 인 i 의 개수로 쓰고 (n + 1)/pⁱ = n/pⁱ + (pⁱ | n + 1 이면 1, 아니면 0) 을 쓴다(Factorization.lean:47–59). 이것은 이 항목의 (2)의 증명과 (1)의 바닥의 차와 같은 길이다. factorization_factorial_le_div_pred 는 n! 에서 p 의 지수가 n 을 p − 1 로 나눈 몫 이하라고 진술하며(Factorization.lean:96–97), 이 항목의 (3)의 위 어림 e < n/(p − 1) 과 겹친다. sub_one_mul_factorization_factorial 은 (p − 1) 과 n! 에서 p 의 지수의 곱이 n 에서 n 의 p 진법 자릿수의 합을 뺀 것이라고 진술하며(Factorization.lean:61–64), 이것은 oi-wiki 출처의 둘째 등식 (n − S_p(n))/(p − 1) 과 같은 내용이다."
   - ref: paker-erdos-bertrand
     loc: 2.3절 Erdős' proof part three, Lemma 2.3 의 증명 (p.7)
     checked: original
     note: "출처는 n! 에서 p 의 지수를 a(n, p) = Σ_{i=1}^∞ ⌊n/pⁱ⌋ 로 적고 증명 없이 쓴다(p.7). 출처는 이것을 'the Lengendre formulas for prime factorization of factorials' 라 부른다."
   - ref: villarino-mertens-proof
-    loc: 3.5절 Proof the the Grossehilfsatz 1, Theorem 11 의 증명 (p.14)
+    loc: 3.5절 Proof the the Grossehilfsatz 1, Theorem 11 의 증명과 그 뒤 문단 (pp.14–15)
     checked: original
-    note: "출처는 르장드르의 정리를 'the prime number p divides the number n! exactly [n/p] + [n/p²] + [n/p³] + ⋯ times' 로 인용하고, 그로부터 ln([x]!) = Σ_{p⩽x}([x/p] + [x/p²] + ⋯) ln p 를 쓴다(p.14). 이 식은 이 항목의 (4)를 n = [x] 에 쓴 것이다."
+    note: "출처는 르장드르의 정리를 'the prime number p divides the number n! exactly [n/p] + [n/p²] + [n/p³] + ⋯ times' 로 인용하고, 그로부터 ln([x]!) = Σ_{p⩽x}([x/p] + [x/p²] + ⋯) ln p 를 쓴다(p.14). 이 식은 이 항목의 (4)를 n = [x] 에 쓴 것이다. 출처는 15쪽에서 같은 정리를 다시 써 ln n! = Σ_{p⩽n} [n/p] ln p + Σ_{p²⩽n} [n/p²] ln p + ⋯ 로 적는다."
   - ref: mestrovic-infinitude-of-primes-survey
     loc: 2.4절의 문단 (pp.20–21)
     checked: original

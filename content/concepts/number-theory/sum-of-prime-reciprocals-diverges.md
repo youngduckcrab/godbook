@@ -11,17 +11,17 @@ requires: [set, subset, set-operations, function, finite-set, number-of-elements
 proof: full
 sources:
   - ref: mathlib4-prime-estimates
-    loc: SumOfPrimeReciprocalsDiverges.lean:12–37 (파일 머리의 증명 줄거리); 정리 sum_lt_half_of_not_tendsto (71행), range_sdiff_eq_biUnion (101행), card_le_mul_sum (118행), card_le_two_pow_mul_sqrt (166행), Real.tendsto_sum_one_div_prime_atTop (198행)
+    loc: SumOfPrimeReciprocalsDiverges.lean:12–37 (파일 머리의 증명 줄거리); 정리 sum_lt_half_of_not_tendsto (71행), range_sdiff_eq_biUnion (101행), card_le_mul_sum (118행), card_le_two_pow_mul_sqrt (166행), Real.tendsto_sum_one_div_prime_atTop (198행); Mathlib/NumberTheory/SumPrimeReciprocals.lean 의 머리 주석 (SumPrimeReciprocals.lean:12–26), one_half_le_sum_primes_ge_one_div (79행), not_summable_one_div_on_primes (102행)
     checked: original
-    note: "출처는 '100 Theorems List' 의 81번(소수의 역수의 합의 발산)을 에르되시의 위·아래 어림으로 형식화한다고 적는다. 줄거리는 (1) 합이 수렴한다고 가정하고, (2) k 보다 큰 소수의 역수의 합이 1/2 보다 작은 k 를 잡고, (3) x 이하의 수를 소인수가 모두 k 이하인 것(M)과 k 보다 큰 소인수를 갖는 것(U)으로 나누고, (4) |U| < x/2, (5) |M| ≤ 2^k √x 를 보이고, (6) x = (2^{k+1})² 으로 두어 모순을 얻는 것이다. 이 항목의 증명은 같은 길을 가되, 수렴 대신 '위로 유계'를 가정해 상한으로 k 를 잡고, U 를 각 원소의 k 보다 큰 가장 작은 소인수로 나누어 세며, |M| 을 2^{|Pr(k)|} 로 어림한다. 출처는 수의 범위를 0 부터 x − 1 로 잡고 e + 1 을 다룬다."
+    note: "출처는 '100 Theorems List' 의 81번(소수의 역수의 합의 발산)을 에르되시의 위·아래 어림으로 형식화한다고 적는다. 줄거리는 (1) 합이 수렴한다고 가정하고, (2) k 보다 큰 소수의 역수의 합이 1/2 보다 작은 k 를 잡고, (3) x 이하의 수를 소인수가 모두 k 이하인 것(M)과 k 보다 큰 소인수를 갖는 것(U)으로 나누고, (4) |U| < x/2, (5) |M| ≤ 2^k √x 를 보이고, (6) x = (2^{k+1})² 으로 두어 모순을 얻는 것이다. 이 항목의 증명은 같은 길을 가되, 수렴 대신 '위로 유계'를 가정해 상한으로 k 를 잡고, U 를 각 원소의 k 보다 큰 가장 작은 소인수로 나누어 세며, |M| 을 2^{|Pr(k)|} 로 어림한다. 출처는 수의 범위를 0 부터 x − 1 로 잡고 e + 1 을 다룬다. 같은 출처의 SumPrimeReciprocals.lean 도 소수의 역수의 합의 발산을 'Proofs from THE BOOK' 에 실린 에르되시의 증명으로 형식화한다고 적고(12–26행), one_half_le_sum_primes_ge_one_div 에서 2N₀ 이하의 수를 소인수가 k 보다 작은 수(smoothNumbers)와 나머지(roughNumbers)로 나누어 세며, not_summable_one_div_on_primes 가 발산을 진술한다(79–122행)."
   - ref: mestrovic-infinitude-of-primes-survey
     loc: 2.4절 (pp.19–20)
     checked: original
-    note: "출처는 1737 년 오일러가 소수의 역수의 합이 발산함을 보였다고 적고(p.19), 1938 년 에르되시의 세는 증명을 소개한다(p.20). 증명의 세부는 적지 않는다."
+    note: "출처는 1737 년 오일러가 소수의 역수의 합이 발산함을 보였다고 적고(p.19), 1938 년 에르되시의 세는 증명을 소개한다(p.20). 증명의 세부는 적지 않는다. 반례 '제곱수의 역수의 합' 의 대상 Σ 1/n² 이 수렴한다는 것은 출처가 실베스터의 곱 ∏(1 + 1/p) 의 논법(p.19)과 반 덴 에인던의 증명(p.20)에서 쓰는 사실과 같은 대상이다."
   - ref: villarino-mertens-proof
-    loc: 1.1절 Euler, Theorem 1 (p.2)
+    loc: 1.1절 Euler, Theorem 1 과 그 뒤 문단 (pp.2–3)
     checked: original
-    note: "출처는 오일러의 Theorema 19 를 Theorem 1 로 옮겨 '소수의 역수의 합은 무한히 크다'고 적는다. 이 항목의 (2)와 같은 내용이고, 출처는 오일러의 증명이 엄밀하지 않다고 적는다. 이 항목의 '오일러 곱으로 하는 다른 증명'은 오일러 곱의 부등식의 (4)의 (ii)를 쓴다."
+    note: "출처는 오일러의 Theorema 19 를 Theorem 1 로 옮겨 '소수의 역수의 합은 무한히 크다'고 적는다. 이 항목의 (2)와 같은 내용이고, 출처는 오일러의 증명을 'Euler's attempted proof' 라 부르며 그 마지막 줄 '1/2 + 1/3 + 1/5 + 1/7 + 1/11 + ⋯ = ln ln ∞' 를 옮긴다(p.3). 이 항목의 '오일러 곱으로 하는 다른 증명'은 오일러 곱의 부등식의 (4)의 (ii)를 쓴다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인"
 added: 2026-12-15

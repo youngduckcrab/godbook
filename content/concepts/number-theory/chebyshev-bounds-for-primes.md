@@ -11,17 +11,17 @@ requires: [set, set-operations, finite-set, number-of-elements-is-unique, prime-
 proof: full
 sources:
   - ref: mathlib4-prime-estimates
-    loc: Mathlib/NumberTheory/Chebyshev.lean 의 pi_ge (Chebyshev.lean:869–873), pi_ge_of_four_le (880–887), theta_le_pi_mul_log (889–890), pi_mul_log_sqrt_le (895–915), pi_le_log4_mul_div (917–921)
+    loc: Mathlib/NumberTheory/Chebyshev.lean 의 pi_ge (Chebyshev.lean:869–873), pi_ge_of_four_le (880–887), theta_le_pi_mul_log (889–890), theta_le_pi_mul_log' (892–893), pi_mul_log_sqrt_le (895–915), pi_le_log4_mul_div (917–921)
     checked: original
-    note: "출처의 theta_le_pi_mul_log 는 자연수 n 에서 θ n ≤ π n · log n 이고 이 항목의 (1)과 같은 내용이다(889–890). pi_mul_log_sqrt_le 는 x ≥ 1 에서 π⌊x⌋ · log √x ≤ log 4 · x + √x · log √x 이고, 증명은 소수마다 log √x ≤ log p + (p ≤ √x 일 때만 log √x) 로 놓고 √x 이하인 소수의 개수를 ⌊√x⌋ 이하로 어림한다(895–915). pi_le_log4_mul_div 는 x > 1 에서 π⌊x⌋ ≤ log 4 · x / log √x + √x 이고 주석은 'A weak but completely explicit upper bound' 이다(917–921). 이 항목의 (2)와 같은 길이다. 아래 어림 pi_ge 는 (n log 2 − log(n + 1))/log n ≤ π n 이고 ψ 의 아래 어림 psi_ge 와 ψ n ≤ π n · log n 으로 증명한다(869–873). pi_ge_of_four_le 는 n ≥ 4 에서 n log 2/log n ≤ π n 이다(880–887). 이 항목의 (4)(5)는 ψ 를 거치지 않고 중심 이항계수의 소인수로 한다."
+    note: "출처의 theta_le_pi_mul_log 는 자연수 n 에서 θ n ≤ π n · log n 이고 이 항목의 (1)과 같은 내용이다(889–890). theta_le_pi_mul_log' 는 실수 x 에서 θ x ≤ π⌊x⌋ · log x 이고(892) 이 항목의 (1)의 실수 꼴과 같다. pi_mul_log_sqrt_le 는 x ≥ 1 에서 π⌊x⌋ · log √x ≤ log 4 · x + √x · log √x 이고, 증명은 소수마다 log √x ≤ log p + (p ≤ √x 일 때만 log √x) 로 놓고 √x 이하인 소수의 개수를 ⌊√x⌋ 이하로 어림한다(895–915). pi_le_log4_mul_div 는 x > 1 에서 π⌊x⌋ ≤ log 4 · x / log √x + √x 이고 주석은 'A weak but completely explicit upper bound' 이다(917–921). 이 항목의 (2)와 같은 길이다. 아래 어림 pi_ge 는 (n log 2 − log(n + 1))/log n ≤ π n 이고 ψ 의 아래 어림 psi_ge 와 ψ n ≤ π n · log n 으로 증명한다(869–873). pi_ge_of_four_le 는 n ≥ 4 에서 n log 2/log n ≤ π n 이다(880–887). 이 항목의 (4)(5)는 ψ 를 거치지 않고 중심 이항계수의 소인수로 한다."
   - ref: villarino-mertens-proof
     loc: 3.5절 Proof the the Grossehilfsatz 1, Theorem 11 과 그 증명, 체비쇼프의 상수를 적은 문단 (pp.14–15)
     checked: original
     note: "출처는 θ(x) := Σ_{p≤x} ln p 로 두고 'Chebyshev's technique' 로 θ(x) < 2x 를 Theorem 11 로 증명한다(p.14). 증명은 ln([x]!) 을 χ(x) = θ(x) + θ(√x) + θ(∛x) + ⋯ 로 쓰고 χ(x) − χ(x/2) 를 스털링 공식으로 어림한 뒤 x, x/2, x/4, … 를 더한다(pp.14–15). 출처는 이어서 체비쇼프가 x ≥ 38750 에서 0.904x < θ(x) < 1.113x 를 증명했다고 적는다(p.15). 이 항목은 θ 의 위 어림으로 체비쇼프 함수 ϑ 의 항목의 x ln 4 를 쓰고, 이것은 ln 4 < 2 이므로 Theorem 11 보다 강하다."
   - ref: mestrovic-infinitude-of-primes-survey
-    loc: 2.4절 Remarks (pp.21–22)
+    loc: 2.4절 Remarks (pp.21–22); 2.8절 Another proofs of IP 의 문단 (p.27)
     checked: original
-    note: "출처는 소수 정리의 역사를 적으며 체비쇼프가 1851–1852년의 두 논문에서 양의 상수 c₁, c₂ 와 x₀ 이 있어 x > x₀ 에서 c₁x/log x ≤ π(x) ≤ c₁x/log x 임을 증명했다고 쓴다(p.22). 오른쪽 상수는 원문에 c₁ 로 적혀 있다. 이 항목의 (3)과 (5)가 이 꼴의 위아래 어림이고, 상수와 범위는 이 항목의 증명이 주는 것이다."
+    note: "출처는 소수 정리의 역사를 적으며 체비쇼프가 1851–1852년의 두 논문에서 양의 상수 c₁, c₂ 와 x₀ 이 있어 x > x₀ 에서 c₁x/log x ≤ π(x) ≤ c₁x/log x 임을 증명했다고 쓴다(p.22). 오른쪽 상수는 원문에 c₁ 로 적혀 있다. 이 항목의 (3)과 (5)가 이 꼴의 위아래 어림이고, 상수와 범위는 이 항목의 증명이 주는 것이다. 출처 27쪽은 시에르핀스키의 증명이 'Chebyshev's estimate π(x) ≥ x/ log x' 를 쓴다고 적고, 충분히 큰 x 에서의 실베스터 판 체비쇼프 부등식 0.9 ≤ π(x) log x/x ≤ 1.1 도 인용한다. 이것들도 (3), (5)와 같은 꼴의 어림이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인"
 added: 2026-12-15

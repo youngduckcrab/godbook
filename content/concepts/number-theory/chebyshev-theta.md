@@ -11,9 +11,9 @@ requires: [set, set-operations, function, finite-set, number-of-elements-is-uniq
 proof: full
 sources:
   - ref: mathlib4-prime-estimates
-    loc: Mathlib/NumberTheory/Chebyshev.lean 의 머리 주석 (Chebyshev.lean:18–47), theta 의 정의 (Chebyshev.lean:75–80), theta_nonneg (84), theta_eq_zero_of_lt_two (133), theta_eq_theta_coe_floor (164), theta_mono (176), theta_eq_log_primorial (182–187), theta_le_log4_mul_x (189–197)
+    loc: Mathlib/NumberTheory/Chebyshev.lean 의 머리 주석 (Chebyshev.lean:18–47), theta 의 정의 (Chebyshev.lean:75–80), theta_nonneg (84), theta_eq_zero_of_lt_two (133), theta_eq_zero_iff (142), theta_eq_theta_coe_floor (164), theta_mono (176), theta_eq_log_primorial (182–187), theta_le_log4_mul_x (189–197)
     checked: original
-    note: "출처는 실수 x 에서 θ x 를 x 이하인 소수 p 에 걸친 log p 의 합으로 정의하고(Chebyshev.lean:75–77), 0 이상, x < 2 이면 0, θ x = θ ⌊x⌋, 단조, θ x = log(⌊x⌋ 의 소수 계승), x ≥ 0 이면 θ x ≤ log 4 · x 를 진술한다. 이 항목의 (1), (2), (4)와 (5)의 (i)이 이 여섯과 같은 내용이다. 마지막 것의 주석은 'Chebyshev's upper bound' 이고(189), 증명은 소수 계승 ≤ 4^⌊x⌋ 과 ⌊x⌋ ≤ x 이다(190–197). 출처는 이 함수를 θ 로 쓰고, 이 사이트는 ϑ 로 쓴다."
+    note: "출처는 실수 x 에서 θ x 를 x 이하인 소수 p 에 걸친 log p 의 합으로 정의하고(Chebyshev.lean:75–77), 0 이상, x < 2 이면 0, θ x = θ ⌊x⌋, 단조, θ x = log(⌊x⌋ 의 소수 계승), x ≥ 0 이면 θ x ≤ log 4 · x 를 진술한다. 이 항목의 (1), (2), (4)와 (5)의 (i)이 이 여섯과 같은 내용이다. 마지막 것의 주석은 'Chebyshev's upper bound' 이고(189), 증명은 소수 계승 ≤ 4^⌊x⌋ 과 ⌊x⌋ ≤ x 이다(190–197). theta_eq_zero_iff 는 θ x = 0 이 x < 2 와 동치라고 진술하며(142행), (1)의 둘째 문장과 그 역이다. 출처는 이 함수를 θ 로 쓰고, 이 사이트는 ϑ 로 쓴다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인"
 added: 2026-12-15
