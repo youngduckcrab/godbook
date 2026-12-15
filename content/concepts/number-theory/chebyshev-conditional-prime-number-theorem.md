@@ -11,9 +11,9 @@ requires: [set, function, finite-set, prime-number, absolute-value, real-number-
 proof: full
 sources:
   - ref: mestrovic-infinitude-of-primes-survey
-    loc: 2.4절, 소수 정리와 체비쇼프의 어림을 소개하는 문단 (p. 22)
+    loc: 2.4절, 소수 정리와 체비쇼프의 어림을 소개하는 Remarks 문단 (pp. 21–22), 2.8절, Abel 과 Siebert 의 결과를 소개하는 문단 (p. 27)
     checked: original
-    note: "출처는 소수 정리를 비 π(x) : (x/log x) 가 x 가 한없이 커질 때 1 로 수렴한다는 꼴로 적고, 체비쇼프가 1851–1852년의 두 논문에서 양의 상수 c1, c2 와 실수 x0 이 있어 x > x0 에서 c1 x/log x ≤ π(x) ≤ c1 x/log x 임을 보였다고 적는다(오른쪽의 c1 은 문맥상 c2 이다). 이 항목은 그 비의 수열이 수렴한다면 극한이 1 밖에 될 수 없다는 것을 보인다. 이 결과와 그 증명은 받은 출처들(이 항목의 두 출처와 같은 강의의 다른 출처)에서 'exists', 'ratio', 'converges', 'lim', 'limit exists', 'equal to 1' 로 찾았으나 나오지 않았고, 증명은 이 사이트가 메르텐스의 제2 정리로 쓴 것이다."
+    note: "출처는 소수 정리를 비 π(x) : (x/log x) 가 x 가 한없이 커질 때 1 로 수렴한다는 꼴로 적고, 체비쇼프가 1851–1852년의 두 논문에서 양의 상수 c1, c2 와 실수 x0 이 있어 x > x0 에서 c1 x/log x ≤ π(x) ≤ c1 x/log x 임을 보였다고 적는다(오른쪽의 c1 은 문맥상 c2 이다). 이 항목은 그 비의 수열이 수렴한다면 극한이 1 밖에 될 수 없다는 것을 보인다. 출처는 2.8절에서 실베스터판 체비쇼프 부등식 0.9 ≤ π(x) log x/x ≤ 1.1(충분히 큰 x)을 적는다(p. 27). 이 항목의 (1)은 같은 비 q_n 의 위아래 어림이고 상수는 0 과 6 이다. 이 결과와 그 증명은 받은 출처들(이 항목의 두 출처와 같은 강의의 다른 출처)에서 'exists', 'ratio', 'converges', 'lim', 'limit exists', 'equal to 1' 로 찾았으나 나오지 않았고, 증명은 이 사이트가 메르텐스의 제2 정리로 쓴 것이다."
   - ref: villarino-mertens-proof
     loc: 2.2절 'The Relation with π(x)' 의 Example 1 (p. 5)
     checked: original

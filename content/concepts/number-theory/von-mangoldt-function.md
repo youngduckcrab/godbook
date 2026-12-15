@@ -11,17 +11,17 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: oi-wiki-arithmetic-functions
-    loc: 莫比乌斯反演 (mobius.md), 莫比乌斯反演 절의 例子 4 mobius.md:146–154, 附：Λ(n) 表达式的证明 mobius.md:156–175
+    loc: 莫比乌斯反演 (mobius.md), 莫比乌斯反演 절의 例子 4 mobius.md:146–154, 附：Λ(n) 表达式的证明 mobius.md:156–175, 例题 'Luogu P5221 Product' 의 解答一 mobius.md:767–783
     checked: original
-    note: "출처는 log n = Σ_{d|n} Λ(d) 를 만족하는 수론 함수 Λ 를 로그의 뫼비우스 반전이라 하고 von Mangoldt 함수라 부르며, Λ(n) = Σ_{d|n} μ(n/d) log d 가 n = p^e(p 는 소수, e ≥ 1)이면 log p, 그 밖에는 0 이라고 적는다(mobius.md:146–154). 그 표현의 증명은 n = p^e, n = 1, 소인수가 둘 이상인 경우로 나누어 μ 의 성질로 계산한다(mobius.md:156–175). 이 항목은 거꾸로 값으로 Λ 를 정의하고 (2)의 Σ_{d|n} Λ(d) = ln n 을 약수를 소수마다 묶어 증명한 뒤, 뫼비우스 반전으로 (3)을 얻는다."
+    note: "출처는 log n = Σ_{d|n} Λ(d) 를 만족하는 수론 함수 Λ 를 로그의 뫼비우스 반전이라 하고 von Mangoldt 함수라 부르며, Λ(n) = Σ_{d|n} μ(n/d) log d 가 n = p^e(p 는 소수, e ≥ 1)이면 log p, 그 밖에는 0 이라고 적는다(mobius.md:146–154). 그 표현의 증명은 n = p^e, n = 1, 소인수가 둘 이상인 경우로 나누어 μ 의 성질로 계산한다(mobius.md:156–175). 이 항목은 거꾸로 값으로 Λ 를 정의하고 (2)의 Σ_{d|n} Λ(d) = ln n 을 약수를 소수마다 묶어 증명한 뒤, 뫼비우스 반전으로 (3)을 얻는다. 출처의 例题 'Luogu P5221 Product' 의 解答一은 F(n) = ∏_{d|n} (n/d)^{μ(d)} 가 n = p^e 이면 p, 그 밖에는 1 이라고 적고, von Mangoldt 함수가 그 자연로그라고 적는다(mobius.md:767–783). 이것은 이 항목의 정의를 지수함수로 옮긴 꼴이다."
   - ref: mathlib4-prime-estimates
     loc: Mathlib/NumberTheory/Chebyshev.lean 의 psi_eq_sum_mul_log_prime (Chebyshev.lean:269–291)
     checked: original
     note: "출처의 psi_eq_sum_mul_log_prime 은 ψ n = Σ_{p ≤ n} (p.log n) · log p 를 증명하며, 1 부터 n 까지의 Λ 의 합을 소수 p 와 지수 1 ≤ k ≤ p.log n 의 거듭제곱 p^k 위의 합으로 다시 묶는다(269–291). 묶을 때 증명은 1 ≤ k ≤ p.log n 이면 p^k ≤ n 이고(pow_le_of_le_log, 275) p^k ≤ n 이면 k ≤ p.log n 이라는 것(le_log_of_pow_le, 282)을 쓴다. 따라서 p.log n 은 p^k ≤ n 인 가장 큰 k 이고, 이 항목의 c_p(n) 과 같은 수이다. 이 항목의 (5)가 그 묶기를 실수 x 와 일반 항 g 로 진술한 것이다."
   - ref: stein-elementary-number-theory
-    loc: 6.3절 'Integer Factorization Using Elliptic Curves', 6.3.1소절 'Pollard’s (p − 1)-Method' 의 Algorithm 6.3.2 'Least Common Multiple of First B Integers' 와 그 증명, p. 129
+    loc: 6.3절 'Integer Factorization Using Elliptic Curves', 6.3.1소절 'Pollard’s (p − 1)-Method' 의 Algorithm 6.3.2 'Least Common Multiple of First B Integers' 와 그 증명, p. 129, SAGE Example 6.3.3, p. 130
     checked: original
-    note: "출처는 1 부터 B 까지의 최소공배수를 B 이하인 소수 p 마다 p^{⌊log_p B⌋} 를 곱해 구하고, 그 까닭으로 p^r 이 p^r ≤ B 인 가장 큰 거듭제곱이며 p^r ≤ B < p^{r+1} 이므로 r = ⌊log_p B⌋ 라고 적는다. 이 r 이 이 항목의 (4)의 c_p(B) 와 같은 수이고, 출처의 'p^r ≤ B < p^{r+1}' 이 (4)의 (i)이다."
+    note: "출처는 1 부터 B 까지의 최소공배수를 B 이하인 소수 p 마다 p^{⌊log_p B⌋} 를 곱해 구하고, 그 까닭으로 p^r 이 p^r ≤ B 인 가장 큰 거듭제곱이며 p^r ≤ B < p^{r+1} 이므로 r = ⌊log_p B⌋ 라고 적는다. 이 r 이 이 항목의 (4)의 c_p(B) 와 같은 수이고, 출처의 'p^r ≤ B < p^{r+1}' 이 (4)의 (i)이다. 예시 'x = 30 에서 c_p(x)'는 출처의 SAGE Example 6.3.3 이 B = 100 에서 소수 p 마다 p^{⌊log_p B⌋} 를 곱하는 계산(p. 130)과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. ψ(16) = ln 720720, Σ_{p≤13} 1/p 재계산, Villarino 의 Λ·Mangoldt 검색 재확인."
 added: 2026-12-15

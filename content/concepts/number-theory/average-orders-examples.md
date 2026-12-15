@@ -13,7 +13,7 @@ sources:
   - ref: oi-wiki-arithmetic-functions
     loc: 狄利克雷双曲线法 (hyperbola.md), Dirichlet 双曲线法 절 hyperbola.md:7–39; 莫比乌斯反演 (mobius.md), 拓展形式 소절의 拓展四와 그 증명 mobius.md:270–300
     checked: original
-    note: "(1)의 첫 등식은 출처가 쌍곡선법에서 x₀ > n 으로 둔 식 H(n) = Σ_{x=1}^{n} f(x)G(⌊n/x⌋)(hyperbola.md:35–39)에 f = g = 1 을 넣은 것과 같은 꼴이고, (2)의 항등식은 출처 拓展四(mobius.md:270–300)의 식 Σ_{n=1}^{N} μ(n)⌊N/n⌋ = 1 을 쓰는 이 강의 sum-of-mobius-over-n 의 (1)을 x = 12 에 쓴 것이다. 수치는 이 항목이 계산했다."
+    note: "(1)의 첫 등식은 출처가 쌍곡선법에서 x₀ > n 으로 둔 식 H(n) = Σ_{x=1}^{n} f(x)G(⌊n/x⌋)(hyperbola.md:35–39)에 f = g = 1 을 넣은 것과 같은 꼴이고, (2)의 항등식은 이 강의 sum-of-mobius-over-n 의 (1)을 x = 12 에 쓴 것이고, 그 (1)이 바탕으로 삼는 식 Σ_{n=1}^{⌊x⌋} μ(n)⌊x/n⌋ = 1 은 출처 拓展四(mobius.md:270–300)에 G = 1 을 넣으면 나오는 식이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. Σd(n) 어림(N ≤ 3000), Σ_{n≤12} μ(n)/n, Lebl 의 Mascheroni 검색 재확인."
 added: 2026-12-15

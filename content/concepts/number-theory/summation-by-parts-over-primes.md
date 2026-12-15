@@ -11,7 +11,7 @@ requires: [set, function, finite-set, number-of-elements-is-unique, mathematical
 proof: full
 sources:
   - ref: villarino-mertens-proof
-    loc: 2.1절 'Partial Summation' 의 Theorem 5 와 (2.1.1) (p. 5), 2.2절 'The Relation with π(x)' 의 Example 1 과 (2.2.1) (p. 5), 3.4절 'Mertens’ Use of Partial Summation' 의 (3.4.1) 과 그 뒤의 계산 (pp. 10–11)
+    loc: 2.1절 'Partial Summation' 의 Theorem 5 와 (2.1.1) (p. 5), 2.2절 'The Relation with π(x)' 의 Example 1 과 (2.2.1) (p. 5), 3.4절 'Mertens’ Use of Partial Summation' 의 (3.4.1) 과 그 뒤의 계산 (pp. 10–12)
     checked: original
     note: "출처의 Theorem 5 (Abel Summation)는 y < x 이고 f 가 [y, x] 위에서 연속인 도함수를 가질 때 Σ_{y<r⩽x} a(r)f(r) = A(x)f(x) − A(y)f(y) − ∫_y^x A(t)f′(t) dt 를 진술하고((2.1.1)), Example 1 은 a(r) 를 소수의 특성함수, f(r) = 1/r, y = 2 로 두어 Σ_{p⩽x} 1/p = π(x)/x + ∫_2^x π(t)/t² dt 를 얻는다((2.2.1)). 이 항목의 (3)은 같은 선택을 정수 N 에서 적분 없이 한 것이고, x = N 이면 π(t) 가 [n, n + 1) 에서 일정하므로 적분이 (3)의 합과 같은 값이 된다(∫_n^{n+1} t⁻² dt = 1/(n(n+1))). 3.4절은 메르텐스가 a(n) 을 n 이 소수 p 일 때 ln p/p, 아닐 때 0 으로, f(n) = 1/(n^ρ ln n) 으로 두고 무한급수에 Σ a(n)f(n) = Σ [A(n) − A(n − 1)]f(n) ((3.4.1))을 써서 A(n)(f(n) − f(n + 1)) 의 급수로 옮기는 계산을 적는다. 이 항목의 (1)은 그 옮기기를 유한 합으로 진술한 것이다."
   - ref: mathlib4-prime-estimates

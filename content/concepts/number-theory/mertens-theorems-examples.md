@@ -11,9 +11,9 @@ requires: [prime-number, real-number-arithmetic, real-order-axioms, order-proper
 proof: full
 sources:
   - ref: villarino-mertens-proof
-    loc: 2.3절 'The First Grossehilfsatz' 의 (2.3.3) (p. 6), 2.3절의 Theorem 6 (p. 7)
+    loc: 1.3절 'Mertens' (p. 4), 2.3절 'The First Grossehilfsatz' 의 (2.3.3) (p. 6), 2.3절의 Theorem 6 (p. 7), 3.5절 'Proof the the Grossehilfsatz 1' 의 끝 (pp. 17–18)
     checked: original
-    note: "출처의 Grossehilfsatz 1 은 Σ_{p⩽x} ln p/p = ln x + R(x), |R(x)| < 2 이고, Theorem 6 은 Σ_{p⩽x} 1/p = ln ln x + B + δ 이다. (1)과 (2)는 이 두 식의 나머지를 이 사이트의 꼴로 x = 2, 3 에서 계산한 것이다."
+    note: "출처의 Grossehilfsatz 1 은 Σ_{p⩽x} ln p/p = ln x + R(x), |R(x)| < 2 이고, Theorem 6 은 Σ_{p⩽x} 1/p = ln ln x + B + δ 이다. (1)의 R(2), R(3) 은 Grossehilfsatz 1 의 R(x) 를 x = 2, 3 에서 계산한 것이고, (2)의 S(3) − ln ln 3 은 Theorem 6 의 B + δ 에 해당하는 수를 메르텐스의 제2 정리의 (1)의 꼴로 x = 3 에서 쓴 것이다. 출처는 Grossehilfsatz 1 의 증명에서 1 ⩽ n ⩽ 4 를 따로 다룬다(p. 17). 예시 'N 이 커질 때의 나머지'의 R(N) 은 출처가 3.5절 끝에 Dusart 의 결과로 극한이 −1.3325822757… 이라고 적는 수(p. 18)와 같은 대상이다. 반례 '작은 N 에서 B 에 가깝다고 보기 어려운 차'가 쓰는 B ≈ 0.2615 는 출처가 메르텐스의 계산값으로 적는 B ≈ 0.2614972128(p. 4)이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. N = 2…10⁵ 에서 세 정리의 어림 재계산, 조건부 정리의 출처 주장 원문 검색."
 added: 2026-12-15

@@ -11,13 +11,13 @@ requires: [set, function, finite-set, number-of-elements-is-unique, prime-number
 proof: full
 sources:
   - ref: villarino-mertens-proof
-    loc: 2.3절 'The First Grossehilfsatz' 의 Grossehilfsatz 1 과 (2.3.3) (p. 6), 3.5절 'Proof the the Grossehilfsatz 1' 의 Theorem 11 과 그 뒤의 증명 (pp. 14–17)
+    loc: 2.3절 'The First Grossehilfsatz' 의 Grossehilfsatz 1 과 (2.3.3) (p. 6), 3.5절 'Proof the the Grossehilfsatz 1' 의 Theorem 11 과 그 뒤의 증명 (pp. 14–18)
     checked: original
-    note: "출처의 Grossehilfsatz 1 은 Σ_{p⩽x} ln p/p = ln x + R(x), |R(x)| < 2 를 진술한다(p. 6). 3.5절의 증명은 르장드르 공식으로 ln n! 을 Σ_{p⩽n} (n/p) ln p + Σ_{p²⩽n} (n/p²) ln p + ⋯ 로 펼치고 n/p 를 [n/p] = n/p − r_p 로 바꾼 뒤 스털링 공식 (3.2.4)(3.2절 Theorem 8, p. 9 — 출처는 증명을 참고문헌 [10] 에 미룬다)를 넣어, n ⩾ 5 에서 ln n − Σ_{p⩽n} ln p/p 를 아래로는 −(1/n)Σ_{p⩽n} ln p 로, 위로는 1 + Σ_{p²⩽n} ln p/p² + Σ_{p³⩽n} ln p/p³ + ⋯ 로 누른다(p. 16). 아래쪽에는 Theorem 11 의 θ(x) < 2x (p. 14)를 쓰고, 위쪽의 거듭제곱 몫은 무한급수 Σ ln n/n² 의 값과 Σ 1/n² = π²/6 으로 9/π² 보다 작다고 계산한다(p. 17). 1 ⩽ n ⩽ 4 는 따로 다룬다. 이 항목은 같은 두 방향의 길을 정수 N 에서 가되, 스털링 공식 대신 계승의 로그의 거친 두 쪽 어림을, Theorem 11 대신 ϑ(x) < x ln 4 를, 무한급수 대신 유한 합 c_N ⩽ Σ_{k=2}^{N} ln k/(k(k − 1)) < ln 2 + 1 을 쓴다. 그래서 얻는 상수는 출처의 2 보다 거칠다(아래로 −2 − ln 2, 위로 ln 4). 출처는 3.5절 끝(p. 17)에 Dusart 의 결과로 Σ_{p⩽x} ln p/p − ln x 의 극한이 −1.3325822757… 이라고 적는다. 출처는 이 정리를 실수 x 에 대해 진술하고, 이 항목은 정수 N 에서만 진술한다."
+    note: "출처의 Grossehilfsatz 1 은 Σ_{p⩽x} ln p/p = ln x + R(x), |R(x)| < 2 를 진술한다(p. 6). 3.5절의 증명은 르장드르 공식으로 ln n! 을 Σ_{p⩽n} [n/p] ln p + Σ_{p²⩽n} [n/p²] ln p + ⋯ 로 펼치고 [n/p] 를 n/p − r_p 로 쓴 뒤 스털링 공식 (3.2.4)(3.2절 Theorem 8, p. 9 — 출처는 증명을 참고문헌 [10] 에 미룬다)를 넣어, n ⩾ 5 에서 ln n − Σ_{p⩽n} ln p/p 가 아래로는 −(1/n)Σ_{p⩽n} ln p/p 와(그 앞의 식 (3.5.7)의 해당 항은 −(1/n)Σ_{p⩽n} r_p ln p 이다), 위로는 1 + Σ_{p²⩽n} ln p/p² + Σ_{p³⩽n} ln p/p³ + ⋯ 사이에 있다고 적는다(p. 16). 아래쪽에는 Theorem 11 의 θ(x) < 2x (p. 14)를 Σ_{p⩽n} ln p < 2n 으로 쓰고, 위쪽의 거듭제곱 몫은 무한급수 Σ ln n/n² 의 값과 Σ 1/n² = π²/6 으로 9/π² 보다 작다고 계산한다(p. 17). 1 ⩽ n ⩽ 4 는 따로 다룬다. 이 항목은 같은 두 방향의 길을 정수 N 에서 가되, 스털링 공식 대신 계승의 로그의 거친 두 쪽 어림을, Theorem 11 대신 ϑ(x) < x ln 4 를, 무한급수 대신 유한 합 c_N ⩽ Σ_{k=2}^{N} ln k/(k(k − 1)) < ln 2 + 1 을 쓴다. 그래서 얻는 상수는 출처의 2 보다 거칠다(아래로 −2 − ln 2, 위로 ln 4). 출처는 3.5절 끝(p. 18)에 Dusart 의 결과로 Σ_{p⩽x} ln p/p − ln x 의 극한이 −1.3325822757… 이라고 적는다. 출처는 이 정리를 실수 x 에 대해 진술하고, 이 항목은 정수 N 에서만 진술한다. 반례 '지수를 N/p 로 바꾸어 위로 누르면'과 확인 질문 '$N = 3$ 에서 $\\ln N! \\ge N A(N)$ 이 성립하는가?'는 출처가 [n/p] 를 n/p − r_p 로 쓰고 r_p 의 항을 아래쪽 어림으로 남기는 것과 같은 발상이다."
   - ref: mestrovic-infinitude-of-primes-survey
     loc: 2.4절의 Remarks 문단 (p. 21)
     checked: original
-    note: "출처는 메르텐스의 첫째 정리가 |Σ_{p≤n} log p/p − log n| 이 유계이고 실제로 4 보다 작다는 것을 말한다고 적고, 이것에서 Σ_p log p/p 의 발산과 소수의 무한성이 따른다고 적는다. 증명은 적지 않고 야글롬 형제의 문제집을 가리킨다."
+    note: "출처는 메르텐스의 첫째 정리가 |Σ_{p≤n} log p/p − log n| 이 유계이고 실제로 4 보다 작다는 것을 말한다고 적고, 이것에서 Σ_p log p/p 의 발산과 소수의 무한성이 따른다고 적는다. 증명은 적지 않고 야글롬 형제의 문제집을 가리킨다. 같은 문단은 그 앞에서 드 폴리냐크 공식(르장드르 공식) ν_p(n!) = Σ_k ⌊n/p^k⌋ 로 Σ_p log p/p 의 발산을 보이는 에르되시와 코헨의 짧은 증명을 소개한다(p. 21). 이 항목의 (1)도 같은 공식으로 ln N! 을 소수 위의 합으로 끼운다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. N = 2…10⁵ 에서 세 정리의 어림 재계산, 조건부 정리의 출처 주장 원문 검색."
 added: 2026-12-15
