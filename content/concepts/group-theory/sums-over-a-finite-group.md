@@ -11,13 +11,13 @@ requires: [finite-set, image-of-finite-set, number-groups, integers-modulo-n, sy
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "3장 Maschke's Theorem, 'Proof of the Maschke's Theorem', p.19; 8장 Matrix Elements, Theorem 8.1 의 증명, p.42; 9장 Character Theory, Proposition 9.6, p.43–44; 12장 Examples, Proposition 12.1 의 (5), p.55"
+    loc: "3장 Maschke's Theorem, 'Proof of the Maschke's Theorem', p.19; 8장 Matrix Elements 첫 문단, p.41, Theorem 8.1 의 증명, p.42; 9장 Character Theory, Proposition 9.6, p.43–44; 12장 Examples, Proposition 12.1 의 (5), p.55, 12.2절 Character Table of Some Groups, Exercise 12.14, p.61"
     checked: original
-    note: "출처의 Maschke 정리(Theorem 3.3)의 증명(p.19)은 π′ = (1/|G|) Σ_{t∈G} ρ(t)⁻¹πρ(t) 가 G-불변임을 보이며 Σ_{t∈G} ρ(tg)⁻¹πρ(tg) 를 Σ_{t∈G} ρ(t)⁻¹πρ(t) 로 바꾸어 쓴다. 이 바꿔 쓰기는 t 에 tg 를 대응시키는 함수가 G 의 전단사라는 것에 기대고, 출처는 그 까닭을 적지 않는다. 이 항목의 (1)이 그 등식이다. Theorem 8.1 의 증명(p.42)도 T⁰ = (1/|G|) Σ_{t∈G} ρ(t)T(ρ′(t))⁻¹ 이 G-선형이라고 같은 방법으로 쓴다. 출처 8장 첫 문단(p.41)이 C[G] 위의 (f₁, f₂) = (1/|G|) Σ_{t∈G} f₁(t)f₂(t⁻¹) 을 대칭이라고 하는 것은 t 를 t⁻¹ 로 바꾸는 (2)를 쓰는 것이다. Proposition 9.6 의 (3)(p.44)은 지표가 켤레 아래에서 변하지 않는다는 것이고, Proposition 12.1 의 (5)(p.55)는 Σ_{t∈G} χ_i(t) conj χ_j(t) 를 켤레류의 대표 g_l 과 류의 원소 수 r_l 로 Σ_{g_l} r_l χ_i(g_l) conj χ_j(g_l) 로 고쳐 쓴다. 이 항목의 (5)는 대표를 고르지 않고 류마다의 합 Σ_{g∈C} f(g) 로 진술하고, 류의 어느 원소 a 에서나 그 합이 |C|·f(a) 라고 진술한다."
+    note: "출처의 Maschke 정리(Theorem 3.3)의 증명(p.19)은 π′ = (1/|G|) Σ_{t∈G} ρ(t)⁻¹πρ(t) 가 G-불변임을 보이며 Σ_{t∈G} ρ(tg)⁻¹πρ(tg) 를 Σ_{t∈G} ρ(t)⁻¹πρ(t) 로 바꾸어 쓴다. 이 바꿔 쓰기는 t 에 tg 를 대응시키는 함수가 G 의 전단사라는 것에 기대고, 출처는 그 까닭을 적지 않는다. 이 항목의 (1)이 그 등식이다. Theorem 8.1 의 증명(p.42)도 T⁰ = (1/|G|) Σ_{t∈G} ρ(t)T(ρ′(t))⁻¹ 이 G-선형이라고 같은 방법으로 쓴다. 출처 8장 첫 문단(p.41)이 C[G] 위의 (f₁, f₂) = (1/|G|) Σ_{t∈G} f₁(t)f₂(t⁻¹) 을 대칭이라고 하는 것은 t 를 t⁻¹ 로 바꾸는 (2)를 쓰는 것이다. Proposition 9.6 의 (3)(p.44)은 지표가 켤레 아래에서 변하지 않는다는 것이고, Proposition 12.1 의 (5)(p.55)는 Σ_{t∈G} χ_i(t) conj χ_j(t) 를 켤레류의 대표 g_l 과 류의 원소 수 r_l 로 Σ_{g_l} r_l χ_i(g_l) conj χ_j(g_l) 로 고쳐 쓴다. 이 항목의 (5)는 대표를 고르지 않고 류마다의 합 Σ_{g∈C} f(g) 로 진술하고, 류의 어느 원소 a 에서나 그 합이 |C|·f(a) 라고 진술한다. 예시 '대칭군 S₃ 위에서 고정점의 개수 더하기' 의 f 는 Exercise 12.14 의 (2)(p.61)가 말하는 {1, 2, 3} 위 순열 표현의 지표와 같은 함수이고, 켤레류마다 묶어 3 + 3·1 + 2·0 으로 더하는 것은 Proposition 12.1 의 (5)의 Σ_{g_l} r_l(⋯) 꼴이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.1절 Maschke's Theorem, Theorem 3.1 의 증명, p.33; 3.5절 Orthogonality of characters, Theorem 3.8 의 증명, p.37"
+    loc: "3.1절 Maschke's Theorem, Theorem 3.1 의 증명, p.33; 3.5절 Orthogonality of characters, Theorem 3.8 의 증명, p.37; 3.8절 Character tables, examples, p.40"
     checked: original
-    note: "출처 Theorem 3.1 의 증명(p.33)은 Σ_{g∈G} ρ(g)Pρ(g⁻¹h) 를 ℓ = h⁻¹g 로 바꾸어 Σ_{ℓ∈G} ρ(hℓ)Pρ(ℓ⁻¹) 로 쓴다. g 를 hℓ 로 바꾸는 이 바꿔 쓰기가 (1)의 꼴이다. Theorem 3.8 의 증명(p.37)은 P = (1/|G|) Σ_{g∈G} g 가 X 를 X^G 위로 보내는 G-불변 사영이라고 쓴다. hP = P 라는 것은 g 를 hg 로 바꾸는 (1)을 쓰는 것이고, 출처는 그 바꿔 쓰기를 적지 않는다."
+    note: "출처 Theorem 3.1 의 증명(p.33)은 Σ_{g∈G} ρ(g)Pρ(g⁻¹h) 를 ℓ = h⁻¹g 로 바꾸어 Σ_{ℓ∈G} ρ(hℓ)Pρ(ℓ⁻¹) 로 쓴다. g 를 hℓ 로 바꾸는 이 바꿔 쓰기가 (1)의 꼴이다. Theorem 3.8 의 증명(p.37)은 P = (1/|G|) Σ_{g∈G} g 가 X 를 X^G 위로 보내는 G-불변 사영이라고 쓴다. hP = P 라는 것은 g 를 hg 로 바꾸는 (1)을 쓰는 것이고, 출처는 그 바꿔 쓰기를 적지 않는다. 3.8절(p.40)의 S₃ 지표표는 켤레류 Id, (12), (123) 의 원소 수를 1, 3, 2 로 적는다. 예시 '대칭군 S₃ 위에서 고정점의 개수 더하기' 가 켤레류마다 묶는 크기와 같다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인. 순열 사상 L_σ 를 (7)로 진술에 올렸다"
 added: 2026-12-15

@@ -11,9 +11,9 @@ requires: [set, function, finite-set, number-of-elements-is-unique, recursion-th
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "2장 Representation of a Group, Example 2.9, p.12; 8장 Matrix Elements 첫 문단, p.41; 9장 Character Theory 첫 문단, p.43"
+    loc: "2장 Representation of a Group, Example 2.9, p.12; 8장 Matrix Elements 첫 문단, p.41; 9장 Character Theory 첫 문단, p.43; 5장 Representation Theory of Finite Abelian Groups over C, Exercise 5.8, p.26; 6장 The Group Algebra k[G], Exercise 6.6, p.30"
     checked: original
-    note: "출처 Example 2.9(p.12)는 유한집합 X 에 대하여 k[X] = {f : X → k} 를 두고 'Clearly, k[X] is a vector space of dimension |X|' 라고 쓰며, x 에서 1 이고 다른 점에서 0 인 함수 e_x 들이 기저라고 적는다. 증명은 없다. 8장 첫 문단(p.41)과 9장 첫 문단(p.43)은 C[G] 를 G 에서 C 로의 함수의 공간으로 두고 차원이 |G| 라고 쓴다. 이 항목은 출처의 k[X], C[G] 대신 F^X 로 쓴다. 이 사이트에서 F[X] 는 체 F 위의 다항식환이기 때문이다. 기저가 '나열한 열'이라는 것과 (6), (7)은 이 사이트의 기저가 벡터의 열이라서 적은 것이다. Example 2.9 는 이어서 군의 작용으로 (ρ(g)(f))(x) = f(g⁻¹x) 인 선형사상을 만든다. 예 'ℤ₂ 위의 함수 공간에서 선형사상 정하기'의 맞바꾸는 사상은 ℤ₂ 의 덧셈 작용에서 g = [1] 인 그 꼴이다."
+    note: "출처 Example 2.9(p.12)는 유한집합 X 에 대하여 k[X] = {f : X → k} 를 두고 'Clearly, k[X] is a vector space of dimension |X|' 라고 쓰며, x 에서 1 이고 다른 점에서 0 인 함수 e_x 들이 기저라고 적는다. 증명은 없다. 8장 첫 문단(p.41)과 9장 첫 문단(p.43)은 C[G] 를 G 에서 C 로의 함수의 공간으로 두고 차원이 |G| 라고 쓴다. 6장(p.30)은 k[G] 를 {f : G → k} 로도 정의하고 Exercise 6.6(p.30)에서 k[G] 가 차원 |G| 인 벡터공간임을 보이게 하며, Exercise 5.8(p.26)은 C[Z/nZ] = {f | f : Z/nZ → C} 로 쓴다. 이 항목은 출처의 k[X], C[G] 대신 F^X 로 쓴다. 이 사이트에서 F[X] 는 체 F 위의 다항식환이기 때문이다. 기저가 '나열한 열'이라는 것과 (6), (7)은 이 사이트의 기저가 벡터의 열이라서 적은 것이다. Example 2.9 는 이어서 군의 작용으로 (ρ(g)(f))(x) = f(g⁻¹x) 인 선형사상을 만든다. 예 'ℤ₂ 위의 함수 공간에서 선형사상 정하기'의 맞바꾸는 사상은 ℤ₂ 의 덧셈 작용에서 g = [1] 인 그 꼴이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인. 순열 사상 L_σ 를 (7)로 진술에 올렸다"
 added: 2026-12-15

@@ -11,9 +11,9 @@ requires: [field, power-in-a-group, finite-sums-in-a-ring, sum-over-a-finite-set
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "9장 Character Theory, Exercise 9.4, p.43; 3장 Maschke's Theorem, Definition 3.5, Lemma 3.6, Remark 3.7, p.18–19; 8장 Matrix Elements, Theorem 8.1 의 증명, p.42; 11장 Main Theorem of Character Theory, Exercise 11.21 의 힌트, p.52"
+    loc: "9장 Character Theory, Exercise 9.4, p.43; 3장 Maschke's Theorem, Definition 3.5, Lemma 3.6, Remark 3.7, p.18–19, Exercise 3.10, 3.11, p.20; 8장 Matrix Elements, Theorem 8.1 의 증명, p.42; 11장 Main Theorem of Character Theory, Exercise 11.21 의 힌트, p.52"
     checked: original
-    note: "출처 Exercise 9.4(p.43)는 지표가 잘 정의된다는 것, 곧 표현 행렬의 대각합이 기저에 무관하다는 것을 보이라는 연습문제이고, 출처 9장은 선형사상의 대각합을 정의 없이 쓴다. 이 항목의 (1)이 그 사실이다. Definition 3.5(p.18)는 π² = π 인 선형사상을 projection 이라 하고, Lemma 3.6(p.18)은 V = ker π ⊕ Im π 이며 π 가 Im π 위에서 항등이라는 것을 증명한다. Remark 3.7(p.18–19)은 적당한 기저에서 π 의 행렬이 diag{0, …, 0, 1, …, 1} 이라고 적는다. 이 항목의 (6)은 그 분해를 다시 증명하고 대각합이 상의 차원이라는 것을 더해 진술한다. Theorem 8.1 의 증명(p.42)은 T⁰ = λ·Id 에서 n·λ = tr(T⁰) 를 쓴다. 이 항목의 (3)의 tr(λ i_V) = (dim V)·λ 가 그 계산이다. Exercise 11.21 의 힌트(p.52)는 치환행렬의 대각합이 고정점의 개수라고 쓴다. 예 'ℤ₂ 위의 함수 공간에서 맞바꾸는 사상'의 대각합 0 은 고정점이 없는 그 경우이다."
+    note: "출처 Exercise 9.4(p.43)는 지표가 잘 정의된다는 것, 곧 표현 행렬의 대각합이 기저에 무관하다는 것을 보이라는 연습문제이고, 출처 9장은 선형사상의 대각합을 정의 없이 쓴다. 이 항목의 (1)이 그 사실이다. Definition 3.5(p.18)는 π² = π 인 선형사상을 projection 이라 하고, Lemma 3.6(p.18)은 V = ker π ⊕ Im π 이며 π 가 Im π 위에서 항등이라는 것을 증명한다. Remark 3.7(p.18–19)은 적당한 기저에서 π 의 행렬이 diag{0, …, 0, 1, …, 1} 이라고 적는다. 이 항목의 (6)은 그 분해를 다시 증명하고 대각합이 상의 차원이라는 것을 더해 진술한다. Exercise 3.10(p.20)은 V = W ⊕ W′ 에서 π(w + w′) = w 가 핵 W′, 상 W 인 projection 이라고 쓰고, Exercise 3.11 의 (2)(p.20)는 x축 위로의 사영을 여공간 y축과 직선 x = y 에 따라 적어 보게 한다. 예 '평면에서 한 직선 위로의 사영' 은 직선 x + y = 0 을 따라 x축 위로 가는 사영이고, 같은 발상이다. Theorem 8.1 의 증명(p.42)은 T⁰ = λ·Id 에서 n·λ = tr(T⁰) 를 쓴다. 이 항목의 (3)의 tr(λ i_V) = (dim V)·λ 가 그 계산이다. Exercise 11.21 의 힌트(p.52)는 치환행렬의 대각합이 고정점의 개수라고 쓴다. 예 'ℤ₂ 위의 함수 공간에서 맞바꾸는 사상'의 대각합 0 은 고정점이 없는 그 경우이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "3.1절 Maschke's Theorem, Theorem 3.1 의 증명, p.33; 3.5절 Orthogonality of characters, Theorem 3.8 의 증명, p.37"
     checked: original

@@ -13,7 +13,7 @@ sources:
   - ref: singh-representation-theory-of-finite-groups
     loc: "3장 Maschke's Theorem, 'Proof of the Maschke's Theorem', p.19; 8장 Matrix Elements 첫 문단, p.41, Theorem 8.1 의 증명, p.42; 9장 Character Theory 첫 문단, p.43; 12장 Examples, Proposition 12.1 의 (5), p.55"
     checked: original
-    note: "출처는 유한군 G 위의 합 Σ_{t∈G} 를 정의 없이 쓴다. Maschke 정리의 증명(p.19)은 π′ = (1/|G|) Σ_{t∈G} ρ(t)⁻¹πρ(t) 처럼 선형사상의 합을, 8장 첫 문단(p.41)은 C[G] 위의 (f₁, f₂) = (1/|G|) Σ_{t∈G} f₁(t)f₂(t⁻¹) 처럼 복소수의 합을, 9장 첫 문단(p.43)은 내적 ⟨f₁, f₂⟩ 를 같은 꼴의 합으로 쓴다. Theorem 8.1 의 증명(p.42)은 T⁰ = (1/|G|) Σ_{t∈G} ρ(t)T(ρ′(t))⁻¹ 의 (i, j) 성분을 Σ_{t∈G} Σ_{l,m} 의 이중 합으로 적는다. Proposition 12.1 의 (5)(p.55)는 Σ_{t∈G} 를 켤레류의 대표 g_l 과 류의 원소 수 r_l 로 Σ_{g_l} r_l(⋯) 로 고쳐 쓴다. 이 항목은 그런 합의 뜻을 아벨군의 유한 합으로 정하고, 출처가 말없이 쓰는 계산(선형사상 합의 합성, 성분, 이중 합, 조각으로 나누기)을 (5), (6), (8), (9)로 증명한다. 켤레류로 나누는 꼴은 유한군 위의 합의 바꿔 쓰기 항목이 이 항목의 (8)로 진술한다."
+    note: "출처는 유한군 G 위의 합 Σ_{t∈G} 를 정의 없이 쓴다. Maschke 정리의 증명(p.19)은 π′ = (1/|G|) Σ_{t∈G} ρ(t)⁻¹πρ(t) 처럼 선형사상의 합을, 8장 첫 문단(p.41)은 C[G] 위의 (f₁, f₂) = (1/|G|) Σ_{t∈G} f₁(t)f₂(t⁻¹) 처럼 복소수의 합을, 9장 첫 문단(p.43)은 내적 ⟨f₁, f₂⟩ 를 같은 꼴의 합으로 쓴다. Theorem 8.1 의 증명(p.42)은 T⁰ = (1/|G|) Σ_{t∈G} ρ(t)T(ρ′(t))⁻¹ 의 (i, j) 성분을 Σ_{t∈G} Σ_{l,m} 의 이중 합으로 적는다. Proposition 12.1 의 (5)(p.55)는 Σ_{t∈G} 를 켤레류의 대표 g_l 과 류의 원소 수 r_l 로 Σ_{g_l} r_l(⋯) 로 고쳐 쓴다. 이 항목은 그런 합의 뜻을 아벨군의 유한 합으로 정하고, 출처가 근거를 적지 않고 쓰는 계산(선형사상 합의 합성, 성분, 이중 합, 조각으로 나누기)을 (5), (6), (8), (9)로 증명한다. 켤레류로 나누는 꼴은 유한군 위의 합의 바꿔 쓰기 항목이 이 항목의 (8)로 진술한다."
   - ref: etingof-introduction-to-representation-theory
     loc: "3.5절 Orthogonality of characters 첫 문단, p.37"
     checked: original

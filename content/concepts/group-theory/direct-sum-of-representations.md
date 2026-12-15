@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, group, group-homomorphism, 
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "3장 Maschke's Theorem, Definition 3.1 뒤 문단과 Definition 3.2 (p.17); 2장 Representation of a Group, Example 2.16 (p.14)"
+    loc: "3장 Maschke's Theorem, Definition 3.1 뒤 문단과 Definition 3.2 (p.17); 2장 Representation of a Group, Example 2.16 (p.14); 7장 Constructing New Representations, 7.2절 Sum of Representations (p.31)"
     checked: original
-    note: "출처 3장의 Definition 3.1 뒤 문단(p.17)은 두 표현 (ρ, V), (ρ′, V′) 의 직합 (ρ ⊕ ρ′, V ⊕ V′) 를 (ρ ⊕ ρ′)(g)(v, v′) = (ρ(g)(v), ρ′(g)(v′)) 로 정의하고, 행렬로는 적당한 기저에서 ρ(g) 와 ρ′(g) 를 대각에 놓은 블록 행렬이라고 쓴다. 이 항목의 정의는 이것을 표현 k 개의 열로 넓힌 것이고, 블록 행렬은 진술에 두지 않았다. Definition 3.2(p.17)는 V = W₁ ⊕ … ⊕ W_r 이고 각 W_i 가 G-invariant 인 기약 표현이면 completely reducible 이라 하며 이를 '기약 표현의 직합' 과 같은 말로 쓴다. 출처는 외부 직합과 부분표현의 내부 직합을 같은 기호로 쓴다. (3)이 내부 직합이 외부 직합과 표현으로서 동형임을 보인다. Example 2.16(p.14)은 S_n 의 순열 표현이 ⟨(1, …, 1)⟩ 과 좌표의 합이 0 인 부분공간의 'direct sum' 이라고 쓴다. 이것은 내부 직합의 뜻이다."
+    note: "출처 3장의 Definition 3.1 뒤 문단(p.17)은 두 표현 (ρ, V), (ρ′, V′) 의 직합 (ρ ⊕ ρ′, V ⊕ V′) 를 (ρ ⊕ ρ′)(g)(v, v′) = (ρ(g)(v), ρ′(g)(v′)) 로 정의하고, 행렬로는 적당한 기저에서 ρ(g) 와 ρ′(g) 를 대각에 놓은 블록 행렬이라고 쓴다. 이 항목의 정의는 이것을 표현 k 개의 열로 넓힌 것이고, 블록 행렬은 진술에 두지 않았다. Definition 3.2(p.17)는 V = W₁ ⊕ … ⊕ W_r 이고 각 W_i 가 G-invariant 인 기약 표현이면 completely reducible 이라 하며 이를 '기약 표현의 직합' 과 같은 말로 쓴다. 출처는 외부 직합과 부분표현의 내부 직합을 같은 기호로 쓴다. (3)이 내부 직합이 외부 직합과 표현으로서 동형임을 보인다. Example 2.16(p.14)은 S_n 의 순열 표현이 ⟨(1, …, 1)⟩ 과 좌표의 합이 0 인 부분공간의 'direct sum' 이라고 쓴다. 이것은 내부 직합의 뜻이다. 7장 7.2절(p.31)은 같은 직합 (ρ ⊕ ρ′, V ⊕ V′) 를 다시 정의하고, V = W ⊕ W′ 가 G-불변 분해이면 ρ 가 두 부분표현의 합이라고 쓰며, 이 정의가 유한 개의 합으로 넓혀진다고 적는다. 정의를 k 개로 넓힌 것과 (3)이 그 두 문장에 해당한다."
   - ref: etingof-introduction-to-representation-theory
     loc: "1.3절 Representations, Definition 1.14, Definition 1.15 와 그 뒤 문단 (p.8)"
     checked: original

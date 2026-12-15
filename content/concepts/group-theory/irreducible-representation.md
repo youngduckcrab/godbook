@@ -11,13 +11,13 @@ requires: [function, group, vector-space-over-a-field, span-and-independence-ove
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "2장 Representation of a Group, Definition 2.14, Example 2.15, Example 2.17 (p.13–14); 3장 Maschke's Theorem, Definition 3.1 (p.17); 4장 Schur's Lemma, Proposition 4.3 (p.23); 6장 The Group Algebra k[G], Exercise 6.7 (p.30)"
+    loc: "2장 Representation of a Group, Definition 2.14, Example 2.15, Example 2.17 (p.13–14); 3장 Maschke's Theorem, Definition 3.1 (p.17); 4장 Schur's Lemma, Proposition 4.3 (p.23); 6장 The Group Algebra k[G], Exercise 6.7 (p.30); 10장 Orthogonality Relations, Exercise 10.8 (p.47)"
     checked: original
-    note: "출처 Definition 2.14(p.13)와 Definition 3.1(p.17)은 G-invariant 부분공간이 0 과 V 뿐인 표현을 irreducible 이라 한다. 출처의 두 정의에는 V ≠ 0 이라는 조건이 없고, Proposition 4.3(p.23)은 두 기약 표현에 '(of dimension ≥ 1)' 을 따로 붙인다. 이 항목은 Etingof 의 정의를 따라 V ≠ {0} 을 요구하므로 영표현은 기약 표현이 아니다. Example 2.15(p.14)는 자명한 표현이 기약인 것은 1차원일 때뿐이라고 쓴다. (5)가 그것이다. Example 2.17(p.14)은 1차원 표현이 늘 기약이라고 쓴다. (1)이 그것이다. Exercise 6.7(p.30)의 (4)는 V 가 irreducible 인 것과 단순 k[G]-가군인 것이 같음을 보이게 한다."
+    note: "출처 Definition 2.14(p.13)와 Definition 3.1(p.17)은 G-invariant 부분공간이 0 과 V 뿐인 표현을 irreducible 이라 한다. 출처의 두 정의에는 V ≠ 0 이라는 조건이 없고, Proposition 4.3(p.23)은 두 기약 표현에 '(of dimension ≥ 1)' 을 따로 붙인다. 이 항목은 Etingof 의 정의를 따라 V ≠ {0} 을 요구하므로 영표현은 기약 표현이 아니다. Example 2.15(p.14)는 자명한 표현이 기약인 것은 1차원일 때뿐이라고 쓴다. (5)가 그것이다. Example 2.17(p.14)은 1차원 표현이 늘 기약이라고 쓴다. (1)이 그것이다. Example 2.17 은 이어서 |G| ≥ 2 이면 정칙 표현이 기약이 아니라고 쓰고, Exercise 10.8(p.47)은 순열 표현과 정칙 표현이 |G| > 1 이면 기약이 아님을 지표의 판정법으로 보이게 한다. 예시 '자리를 바꾸는 표현은 기약 표현이 아니다' 의 표현은 ℤ₂ 의 정칙 표현이고, Example 2.16 에서 n = 2 로 둔 S₂ 의 순열 표현과 같은 행렬을 갖는다. 확인 질문 '$\\mathbb{C}^2$ 위의 자명한 표현은 기약 표현인가?' 는 Example 2.15 의 2차원 경우이다. Exercise 6.7(p.30)의 (4)는 V 가 irreducible 인 것과 단순 k[G]-가군인 것이 같음을 보이게 한다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "1.3절 Representations, Definition 1.12, Definition 1.15 와 그 뒤 문단 (p.8)"
+    loc: "1.1절 What is representation theory? (p.5); 1.3절 Representations, Definition 1.12, Definition 1.15 와 그 뒤 문단 (p.8)"
     checked: original
-    note: "출처 Definition 1.12(p.8)는 'A representation V ≠ 0 of A is irreducible (or simple) if the only subrepresentations of V are 0 and V' 라고 쓴다. 이 항목의 정의가 그것이고, 별칭 '단순 표현' 은 simple 을 옮긴 것이다. Definition 1.15 뒤 문단(p.8)은 기약 표현이 indecomposable(영이 아닌 두 표현의 직합과 동형이 아님)임이 분명하다고 쓴다. (7)이 내부 직합의 꼴로 쓴 그 사실이다."
+    note: "출처 Definition 1.12(p.8)는 'A representation V ≠ 0 of A is irreducible (or simple) if the only subrepresentations of V are 0 and V' 라고 쓴다. 이 항목의 정의가 그것이고, 별칭 '단순 표현' 은 simple 을 옮긴 것이다. 1.1절(p.5)도 'A nonzero representation V of A is said to be irreducible if its only subrepresentations are 0 and V itself' 라고 같은 정의를 먼저 적는다. Definition 1.15 뒤 문단(p.8)은 기약 표현이 indecomposable(영이 아닌 두 표현의 직합과 동형이 아님)임이 분명하다고 쓴다. (7)이 내부 직합의 꼴로 쓴 그 사실이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토와 지휘자의 확인(경계 경우 X = ∅, |G| = 1, 출처 검색). 독립 검토를 거치지 않았다."
 added: 2026-12-15

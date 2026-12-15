@@ -11,9 +11,9 @@ requires: [field, finite-integral-domain-is-a-field, integers-modulo-n, ring-hom
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "9장 Character Theory, Exercise 9.3, p.43"
+    loc: "9장 Character Theory, Exercise 9.3, Exercise 9.4, p.43"
     checked: original
-    note: "출처 Exercise 9.3(p.43)은 A, B ∈ GLn(k) 에 대하여 tr(AB) = tr(BA) 와 tr(A) = tr(BAB⁻¹) 를 보이라는 연습문제이다. 출처는 대각합을 정의하지 않고 쓴다. 이 항목의 (3)은 가역성을 가정하지 않고 크기가 m × n 과 n × m 인 두 행렬에 대해 진술하고, (4)가 둘째 등식이다."
+    note: "출처 Exercise 9.3(p.43)은 A, B ∈ GLn(k) 에 대하여 tr(AB) = tr(BA) 와 tr(A) = tr(BAB⁻¹) 를 보이라는 연습문제이다. 출처는 대각합을 정의하지 않고 쓴다. 이 항목의 (3)은 가역성을 가정하지 않고 크기가 m × n 과 n × m 인 두 행렬에 대해 진술하고, (4)가 둘째 등식이다. Exercise 9.4(p.43)는 이것을 'trace is an invariant of the conjugacy classes of GLn(k)' 라고 다시 적는다."
   - ref: treil-linear-algebra-done-wrong
     loc: "1장 5.5 Trace and matrix multiplication, Theorem 5.1, p.23; 2장 연습문제 8.5, p.73"
     checked: original
