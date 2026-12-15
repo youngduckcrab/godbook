@@ -11,13 +11,13 @@ requires: [group, conjugacy-class, permutation-representation-splits, complex-fi
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "10장 Orthogonality Relations, Theorem 10.1, Corollary 10.2 (p.45), Proposition 10.3 (p.46)"
+    loc: "10장 Orthogonality Relations, Theorem 10.1, Corollary 10.2 (p.45), Proposition 10.3 (p.46); 12장 Examples, Proposition 12.1 (p.55), 12.2절, Example 12.6 (p.57)"
     checked: original
-    note: "출처 Theorem 10.1(p.45)은 기약 지표가 ⟨,⟩ 에 대해 정규직교 집합을 이룬다고 진술하고, 지표를 행렬 성분의 대각합 Σ a_ii 로 쓴 뒤 Theorem 8.1 과 Proposition 9.6 (4)로 계산한다. (1)과 (2)가 이것이고 증명의 길도 같다. 이 항목은 합의 곱을 펴고 순서를 바꾸는 단계에 번호를 달았다. Corollary 10.2(p.45)는 기약 지표가 C[G] 에서 일차독립이고 그 개수가 유한하다(C[G] 의 차원 |G| 이하)고 진술한다. (5)는 같은 논법을 류함수 전체에 써서 개수가 켤레류의 개수 이하라고 진술한 것이다. 출처는 그 뒤(p.46)에 이 개수가 켤레류의 개수와 같다는 것을 뒤에서 증명한다고 적는다. Proposition 10.3(p.46)은 두 기약 표현이 동형인 것은 정확히 지표가 같을 때라고 진술하고 귀류법으로 증명한다. (4)가 이것이고 증명의 길도 같다."
+    note: "출처 Theorem 10.1(p.45)은 기약 지표가 ⟨,⟩ 에 대해 정규직교 집합을 이룬다고 진술하고, 지표를 행렬 성분의 대각합 Σ a_ii 로 쓴 뒤 Theorem 8.1 과 Proposition 9.6 (4)로 계산한다. (1)과 (2)가 이것이고 증명의 길도 같다. 이 항목은 합의 곱을 펴고 순서를 바꾸는 단계에 번호를 달았다. Corollary 10.2(p.45)는 기약 지표가 C[G] 에서 일차독립이고 그 개수가 유한하다(C[G] 의 차원 |G| 이하)고 진술한다. (5)는 같은 논법을 류함수 전체에 써서 개수가 켤레류의 개수 이하라고 진술한 것이다. 출처는 그 뒤(p.46)에 이 개수가 켤레류의 개수와 같다는 것을 뒤에서 증명한다고 적는다. Proposition 10.3(p.46)은 두 기약 표현이 동형인 것은 정확히 지표가 같을 때라고 진술하고 귀류법으로 증명한다. (4)가 이것이고 증명의 길도 같다. 12장 Proposition 12.1 (5)(p.55)는 이 정규직교성을 지표표의 행이 정규직교라는 말로 다시 적는다. 예시 'S₃의 세 기약 지표'는 Example 12.6(p.57)의 S₃ 지표표와 같은 대상이고 값도 같다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.5절 Orthogonality of characters, Theorem 3.8 (p.37)"
+    loc: "3.5절 Orthogonality of characters, Theorem 3.8 (p.37); 2.6절 Characters of representations, Theorem 2.17 (p.27); 3.8절 Character tables, examples (p.40)"
     checked: original
-    note: "출처 Theorem 3.8(p.37)은 아무 두 표현에서 (χ_V, χ_W) = dim Hom_G(W, V) 이고, V, W 가 기약이면 이 값이 V ≅ W 일 때 1, 아닐 때 0 이라고 진술한다. (1)–(3)이 뒤의 진술이다. 출처의 증명은 V ⊗ W* 위의 사영 P = (1/|G|) Σ g 의 대각합으로 한다. 이 항목은 텐서곱 없이 행렬 성분의 직교 관계로 한다. 출처는 정리의 바로 앞 문장에서 기약 지표가 류함수 공간의 정규직교 기저를 이룬다고 적는다. 이 항목은 그 가운데 정규직교라는 것만 진술한다."
+    note: "출처 Theorem 3.8(p.37)은 아무 두 표현에서 (χ_V, χ_W) = dim Hom_G(W, V) 이고, V, W 가 기약이면 이 값이 V ≅ W 일 때 1, 아닐 때 0 이라고 진술한다. (1)–(3)이 뒤의 진술이다. 출처의 증명은 V ⊗ W* 위의 사영 P = (1/|G|) Σ g 의 대각합으로 한다. 이 항목은 텐서곱 없이 행렬 성분의 직교 관계로 한다. 출처는 정리의 바로 앞 문장에서 기약 지표가 류함수 공간의 정규직교 기저를 이룬다고 적는다. 이 항목은 그 가운데 정규직교라는 것만 진술한다. 2.6절 Theorem 2.17 (i)(p.27)은 대수의 서로 다른 기약 표현의 지표가 일차독립이라고 진술한다. (5)의 일차독립과 같은 결론이다. 예시 'S₃의 세 기약 지표'는 3.8절(p.40)의 S₃ 지표표와 같은 대상이고, 출처는 그 앞 문단에서 지표표의 행과 열이 Theorem 3.8 과 3.9 에 의해 정규직교라고 적는다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. S₃ 지표의 내적 재계산, 경계 경우(X = ∅, 부호 표현) 확인."
 added: 2026-12-15

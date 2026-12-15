@@ -11,13 +11,13 @@ requires: [group, subgroup, complex-field, complex-conjugate, complex-finite-sum
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "11장 Main Theorem of Character Theory, 11.2절 The Number of Irreducible Representations, Proposition 11.7 (p.51); 11.4절 Exercises on Character Table, Exercise 11.22 (pp.52–53), Exercise 11.23 (p.53)"
+    loc: "11장 Main Theorem of Character Theory, 11.2절 The Number of Irreducible Representations, Proposition 11.7 (p.51); 11.4절 Exercises on Character Table, Exercise 11.22 (pp.52–53), Exercise 11.23 (p.53); 12장 Examples, Proposition 12.1 (p.55–56), 12.2절, Example 12.6 (p.57)"
     checked: original
-    note: "출처 Proposition 11.7(p.51)은 s 의 켤레류의 원소의 개수를 r_s 라 할 때 Σ χ_i(s) conj χ_i(s) = |G|/r_s 이고, s 와 켤레가 아닌 t 에서 Σ χ_i(s) conj χ_i(t) = 0 이라고 진술한다. 증명은 t 의 켤레류에서 1, 나머지에서 0 인 류함수 f_t 를 Proposition 11.5 로 기약 지표로 펴고 계수 (1/|G|) r_t conj χ_i(t) 를 계산한다. (1)이 이것이고 증명의 길도 같다. 이 항목은 |G|/r_s 를 켤레류의 원소의 개수 공식과 라그랑주 정리로 |C_G(g)| 로 바꿔 쓴다. Exercise 11.22(pp.52–53)는 지표표의 행렬식을 묻고, 힌트는 열 직교 관계로 X^t conj X 가 대각성분 |G|/r_i 인 대각행렬이라고 쓰며 그 곱을 |Z_G(g_i)| 의 곱으로 적는다. (3)은 그 대각행렬의 성분을 지표표의 함수로 적은 것이다. Exercise 11.23(p.53)의 힌트는 켤레 작용의 표현의 지표가 τ(g) = |Z_G(g)| 라고 쓴다. 중심화 부분군의 원소의 개수가 이 항목의 (1)의 값과 같은 수로 나온다."
+    note: "출처 Proposition 11.7(p.51)은 s 의 켤레류의 원소의 개수를 r_s 라 할 때 Σ χ_i(s) conj χ_i(s) = |G|/r_s 이고, s 와 켤레가 아닌 t 에서 Σ χ_i(s) conj χ_i(t) = 0 이라고 진술한다. 증명은 t 의 켤레류에서 1, 나머지에서 0 인 류함수 f_t 를 Proposition 11.5 로 기약 지표로 펴고 계수 (1/|G|) r_t conj χ_i(t) 를 계산한다. (1)이 이것이고 증명의 길도 같다. 이 항목은 |G|/r_s 를 켤레류의 원소의 개수 공식과 라그랑주 정리로 |C_G(g)| 로 바꿔 쓴다. Exercise 11.22(pp.52–53)는 지표표의 행렬식을 묻고, 힌트는 열 직교 관계로 X^t conj X 가 대각성분 |G|/r_i 인 대각행렬이라고 쓰며 그 곱을 |Z_G(g_i)| 의 곱으로 적는다. (3)은 그 대각행렬의 성분을 지표표의 함수로 적은 것이다. Exercise 11.23(p.53)의 힌트는 켤레 작용의 표현의 지표가 τ(g) = |Z_G(g)| 라고 쓴다. 중심화 부분군의 원소의 개수가 이 항목의 (1)의 값과 같은 수로 나온다. 12장 Proposition 12.1 (6)(p.56)이 같은 두 식을 지표표의 열이 직교한다는 말로 다시 적는다. 예시 '열 직교 관계로 S₃의 2차원 기약 지표의 값 구하기'는 Example 12.6(p.57)과 같은 대상·같은 결론이다. 출처는 행의 직교 관계 ⟨χ₃, χ₁⟩ = ⟨χ₃, χ₂⟩ = 0 으로 a = 0, b = −1 을 구한다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.5절 Orthogonality of characters, Theorem 3.9와 그 뒤 Remark (p.38)"
+    loc: "3.5절 Orthogonality of characters, Theorem 3.9와 그 뒤 Remark (p.38); 3.8절 Character tables, examples (p.40)"
     checked: original
-    note: "출처 Theorem 3.9(p.38)는 모든 기약 표현 V 에 걸친 합 Σ χ_V(g) conj χ_V(h) 가 g 와 h 가 켤레이면 |Z_g|, 아니면 0 이라고 진술한다. (1)이 이것이다. 출처의 증명은 V ⊗ V* 와 C[G] 위의 사상 x ↦ gxh⁻¹ 의 대각합으로 하고, 이 항목은 류함수의 전개로 한다. 그 뒤 Remark(p.38)는 성분이 χ_V(g)/√|Z_g| 인 행렬 U 의 행이 정규직교라 U 가 유니터리이고 따라서 열도 정규직교라는 다른 증명을 적는다."
+    note: "출처 Theorem 3.9(p.38)는 모든 기약 표현 V 에 걸친 합 Σ χ_V(g) conj χ_V(h) 가 g 와 h 가 켤레이면 |Z_g|, 아니면 0 이라고 진술한다. (1)이 이것이다. 출처의 증명은 V ⊗ V* 와 C[G] 위의 사상 x ↦ gxh⁻¹ 의 대각합으로 하고, 이 항목은 류함수의 전개로 한다. 그 뒤 Remark(p.38)는 성분이 χ_V(g)/√|Z_g| 인 행렬 U 의 행이 정규직교라 U 가 유니터리이고 따라서 열도 정규직교라는 다른 증명을 적는다. 3.8절 첫 문단(p.40)은 Theorem 3.8 과 3.9 에 의해 지표표의 행과 열이 정규직교라고 적는다. (3)이 열 쪽이다. 예시 '열 직교 관계로 S₃의 2차원 기약 지표의 값 구하기'가 구하는 값은 3.8절(p.40)의 S₃ 지표표의 C₂ 행과 같다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. Irr(G) 유한성의 귀납 증명 통독(선택 없음), Singh Lemma 11.6 원문 대조."
 added: 2026-12-15

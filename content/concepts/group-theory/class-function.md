@@ -11,13 +11,13 @@ requires: [group, complex-field, complex-conjugate, complex-finite-sum, field, f
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "9장 Character Theory, 첫 문단의 내적과 Exercise 9.1 (p.43), Definition 9.7, Exercise 9.8 (p.44); 11장, Exercise 11.20 의 힌트 (p.52)"
+    loc: "9장 Character Theory, 첫 문단의 내적과 Exercise 9.1 (p.43), Definition 9.7, Exercise 9.8 (p.44); 11장, Exercise 11.20 의 힌트 (p.52); 12장 Examples, Proposition 12.1 (p.55), 12.2절, Example 12.6 (p.57)"
     checked: original
-    note: "출처 9장 첫 문단(p.43)은 G 위의 복소수값 함수 전체 C[G] 위에 ⟨f₁, f₂⟩ = (1/|G|) Σ_{t∈G} f₁(t) conj f₂(t) 를 정의하고, Exercise 9.1 (1)이 이것이 내적임을 보이게 한다. (4)가 그 진술이다. 출처는 이 내적을 아래첨자 없이 ⟨f₁, f₂⟩ 로 쓴다. Definition 9.7(p.44)은 켤레류 위에서 상수인 함수를 class function 이라 하고 그 전체를 H 로 쓴다. 이 항목은 그 전체에 기호를 두지 않았다. Exercise 9.8(p.44)은 (1) H 가 부분공간이고 (2) 그 차원이 켤레류의 개수이며 (4) 지표가 H 에 든다는 것을 보이게 한다. (1)과 (2)가 이 셋을 진술로 두고 증명한 것이다. 같은 연습문제의 (3)은 군대수의 중심에 관한 것이고, 이 항목은 군대수를 두지 않는다. Exercise 11.20 의 힌트(p.52)는 켤레류 하나에서 1, 다른 곳에서 0 인 류함수 f_s 를 쓴다. (3)의 Σ_{g∈C} e_g 가 이 함수이다."
+    note: "출처 9장 첫 문단(p.43)은 G 위의 복소수값 함수 전체 C[G] 위에 ⟨f₁, f₂⟩ = (1/|G|) Σ_{t∈G} f₁(t) conj f₂(t) 를 정의하고, Exercise 9.1 (1)이 이것이 내적임을 보이게 한다. (4)가 그 진술이다. 출처는 이 내적을 아래첨자 없이 ⟨f₁, f₂⟩ 로 쓴다. Definition 9.7(p.44)은 켤레류 위에서 상수인 함수를 class function 이라 하고 그 전체를 H 로 쓴다. 이 항목은 그 전체에 기호를 두지 않았다. Exercise 9.8(p.44)은 (1) H 가 부분공간이고 (2) 그 차원이 켤레류의 개수이며 (4) 지표가 H 에 든다는 것을 보이게 한다. (1)과 (2)가 이 셋을 진술로 두고 증명한 것이다. 같은 연습문제의 (3)은 군대수의 중심에 관한 것이고, 이 항목은 군대수를 두지 않는다. Exercise 11.20 의 힌트(p.52)는 켤레류 하나에서 1, 다른 곳에서 0 인 류함수 f_s 를 쓴다. (3)의 Σ_{g∈C} e_g 가 이 함수이다. 12장 Proposition 12.1 (5)(p.55)는 기약 지표에 대하여 Σ_{t∈G} χ_i(t) conj χ_j(t) = Σ_{g_l} r_l χ_i(g_l) conj χ_j(g_l)(r_l 은 켤레류의 원소의 개수)로 적는다. (5)가 같은 꼴의 식이다. 예시 'S₃의 류함수 공간'의 내적 계산은 Example 12.6(p.57)이 켤레류의 크기 1, 3, 2 를 곱해 ⟨χ₃, χ₁⟩ 을 적는 것과 같은 발상이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.2절 Characters, Theorem 3.5 (p.34); 3.5절 Orthogonality of characters, 첫 문단 (p.37)"
+    loc: "3.2절 Characters, Theorem 3.5 (p.34); 3.5절 Orthogonality of characters, 첫 문단 (p.37); 3.3절 Examples, 첫 예 (p.35)"
     checked: original
-    note: "출처 Theorem 3.5(p.34)는 class function 의 공간을 F_c(G, k) 로 쓰고, 그 증명 끝에서 이것을 f(gh) = f(hg) 인 함수 전체로 적는다. 이 조건은 g 를 hg 로 바꾸면 f(hgh⁻¹) = f(g) 와 같다. 3.5절 첫 문단(p.37)은 F_c(G, ℂ) 위에 (f₁, f₂) = (1/|G|) Σ_{g∈G} f₁(g) conj f₂(g) 를 positive definite Hermitian inner product 로 정의한다. 이 항목은 같은 식을 G 위의 모든 함수에 정의하고 류함수로의 제한도 복소 내적임을 (4)에 둔다."
+    note: "출처 Theorem 3.5(p.34)는 class function 의 공간을 F_c(G, k) 로 쓰고, 그 증명 끝에서 이것을 f(gh) = f(hg) 인 함수 전체로 적는다. 이 조건은 g 를 hg 로 바꾸면 f(hgh⁻¹) = f(g) 와 같다. 3.5절 첫 문단(p.37)은 F_c(G, ℂ) 위에 (f₁, f₂) = (1/|G|) Σ_{g∈G} f₁(g) conj f₂(g) 를 positive definite Hermitian inner product 로 정의한다. 이 항목은 같은 식을 G 위의 모든 함수에 정의하고 류함수로의 제한도 복소 내적임을 (4)에 둔다. 예시 '아벨군에서는 모든 함수가 류함수다'의 '켤레류가 모두 원소 하나'는 3.3절의 첫 예(p.35)가 유한 아벨군에서 'Every element of G forms a conjugacy class' 라고 적는 것과 같다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. S₃ 지표의 내적 재계산, 경계 경우(X = ∅, 부호 표현) 확인."
 added: 2026-12-15

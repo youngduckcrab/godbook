@@ -13,11 +13,11 @@ sources:
   - ref: etingof-introduction-to-representation-theory
     loc: "3.5절 Orthogonality of characters, Theorem 3.8 의 증명 (p.37)"
     checked: original
-    note: "출처 Theorem 3.8 의 증명(p.37)은 P = (1/|G|) Σ_{g∈G} g 가 모든 표현 X 에서 불변 벡터의 부분공간 X^G 로의 G-불변 사영이라 적고, 그 대각합이 dim X^G 라는 것을 X = V ⊗ W* 에 써서 (χ_V, χ_W) = dim Hom_G(W, V) 를 얻는다. 이 항목의 (1)은 그 가운데 아무 표현 V 에서 (1/|G|) Σ χ_V(g) = dim V^G 라는 단계를 진술로 둔 것이고, 사영의 대각합은 군에 대한 평균 항목의 (6)의 (iv)를 썼다. (3)은 Theorem 3.8 의 기약 판정을 W 가 자명한 1차원 표현일 때 쓴 것이다."
+    note: "출처 Theorem 3.8 의 증명(p.37)은 P = (1/|G|) Σ_{g∈G} g 가 모든 표현 X 에서 불변 벡터의 부분공간 X^G 로의 G-불변 사영이라 적고, 그 대각합이 dim X^G 라는 것을 X = V ⊗ W* 에 써서 (χ_V, χ_W) = dim Hom_G(W, V) 를 얻는다. 이 항목의 (1)은 그 가운데 아무 표현 V 에서 (1/|G|) Σ χ_V(g) = dim V^G 라는 단계를 진술로 둔 것이고, 사영의 대각합은 군에 대한 평균 항목의 (6)의 (iv)를 썼다. (3)은 Theorem 3.8 의 둘째 진술(V, W 가 기약이면 동형일 때 1, 아닐 때 0)을 W 가 자명한 1차원 표현일 때 쓴 것이다."
   - ref: singh-representation-theory-of-finite-groups
-    loc: "11장 Main Theorem of Character Theory, Exercise 11.24 (p.53); 10장 Orthogonality Relations, Theorem 10.4 (p.46)"
+    loc: "11장 Main Theorem of Character Theory, Exercise 11.24 (p.53); 10장 Orthogonality Relations, Theorem 10.4 (p.46); 12장 Examples, 12.2절, Exercise 12.14 (p.61)"
     checked: original
-    note: "출처 Exercise 11.24(p.53)는 기약 지표 χ 에서 Σ_{g∈G} χ(g) = 0 임을 보이게 하고, 힌트로 자명한 지표와의 내적을 보라고 적는다. 이것은 (3)과 (2)를 합친 것이다. 다만 출처의 진술은 χ 가 자명한 지표일 때(합이 |G|)를 빼지 않고 적는다. 이 항목의 (3)은 그 경우를 나누어 진술한다. Theorem 10.4(p.46)는 V 를 기약 표현의 직합으로 나눌 때 기약 표현 W_j 와 동형인 조각의 개수가 ⟨χ, χ_j⟩ 라 진술한다. W_j 가 자명한 표현일 때 이것은 ⟨χ_V, u_G⟩_G 가 자명한 조각의 개수라는 말이고, (1)은 이 수를 직합 분해 없이 dim V^G 로 적은 것이다."
+    note: "출처 Exercise 11.24(p.53)는 기약 지표 χ 에서 Σ_{g∈G} χ(g) = 0 임을 보이게 하고, 힌트로 자명한 지표와의 내적을 보라고 적는다. 이것은 (3)과 (2)를 합친 것이다. 다만 출처의 진술은 χ 가 자명한 지표일 때(합이 |G|)를 빼지 않고 적는다. 이 항목의 (3)은 그 경우를 나누어 진술한다. Theorem 10.4(p.46)는 V 를 기약 표현의 직합으로 나눌 때 기약 표현 W_j 와 동형인 조각의 개수가 ⟨χ, χ_j⟩ 라 진술한다. W_j 가 자명한 표현일 때 이것은 ⟨χ_V, u_G⟩_G 가 자명한 조각의 개수라는 말이고, (1)은 이 수를 직합 분해 없이 dim V^G 로 적은 것이다. Exercise 12.14 (1)(p.61)은 작용의 표현에서 불변 함수의 공간의 차원이 궤도의 개수라는 것을 보이게 한다. 예시 'S₃의 3차원 순열 표현의 불변 벡터'는 궤도가 하나인 이 경우에 같은 결론(차원 1)을 지표의 평균으로 얻은 것이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. S₃ 지표의 내적 재계산, 경계 경우(X = ∅, 부호 표현) 확인."
 added: 2026-12-15

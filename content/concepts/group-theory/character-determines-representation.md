@@ -11,13 +11,13 @@ requires: [group, complex-field, complex-inner-product-space, strong-induction, 
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "10장 Orthogonality Relations, Proposition 10.3, Corollary 10.5 (p.46)"
+    loc: "10장 Orthogonality Relations, Proposition 10.3, Corollary 10.5 (p.46); 11장, Theorem 11.2 (p.49); 12장 Examples, Proposition 12.1 (p.55)"
     checked: original
-    note: "출처 Proposition 10.3(p.46)은 기약 표현에서, Corollary 10.5 의 (2)(p.46)는 아무 두 표현에서 V ≅ V′ 인 것이 정확히 지표가 같을 때라고 진술한다. (1)이 뒤의 것이다. 출처의 증명은 두 표현을 같은 기약 표현 W₁, …, W_h 의 거듭제곱 W₁^{n₁} ⊕ ⋯ ⊕ W_h^{n_h} 와 동형으로 쓰고 기약 지표의 일차독립으로 n_i = m_i 를 얻는다. 이렇게 쓰려면 두 분해의 조각을 동형류로 모아 같은 순서로 늘어놓아야 한다. 이 항목은 그렇게 모으지 않고, dim V 에 대한 강한 귀납으로 기약 조각을 하나씩 짝지어 떼어 낸다."
+    note: "출처 Proposition 10.3(p.46)은 기약 표현에서, Corollary 10.5 의 (2)(p.46)는 아무 두 표현에서 V ≅ V′ 인 것이 정확히 지표가 같을 때라고 진술한다. (1)이 뒤의 것이다. 출처의 증명은 두 표현을 같은 기약 표현 W₁, …, W_h 의 거듭제곱 W₁^{n₁} ⊕ ⋯ ⊕ W_h^{n_h} 와 동형으로 쓰고 기약 지표의 일차독립으로 n_i = m_i 를 얻는다. 이렇게 쓰려면 두 분해의 조각을 동형류로 모아 같은 순서로 늘어놓아야 한다. 이 항목은 그렇게 모으지 않고, dim V 에 대한 강한 귀납으로 기약 조각을 하나씩 짝지어 떼어 낸다. 12장 Proposition 12.1 (2)(p.55)가 같은 진술을 요약에 다시 적는다. 예시 'ℤ₂의 정칙 표현은 두 1차원 표현의 직합과 동형이다'의 결론은 11장 Theorem 11.2(p.49)(모든 기약 표현이 정칙 표현에 그 차원만큼 들어 있다)를 ℤ₂ 에 쓴 것과 같다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.2절 Characters, Corollary 3.7 (p.35)"
+    loc: "3.2절 Characters, Corollary 3.7 (p.35); 3.1절 Maschke's Theorem, Theorem 3.1 (p.33)"
     checked: original
-    note: "출처 Corollary 3.7(p.35)은 표수가 0 인 체 위에서 표현이 지표로 정해진다, 곧 χ_V = χ_W 이면 V ≅ W 라고 진술하고, 증명을 따로 적지 않는다. 이 항목은 스칼라를 ℂ 로 두고 증명을 직접 쓴다."
+    note: "출처 Corollary 3.7(p.35)은 표수가 0 인 체 위에서 표현이 지표로 정해진다, 곧 χ_V = χ_W 이면 V ≅ W 라고 진술하고, 증명을 따로 적지 않는다. 이 항목은 스칼라를 ℂ 로 두고 증명을 직접 쓴다. 3.1절 Theorem 3.1 (ii)(p.33)의 정칙 표현의 분해 ⊕_i dim(V_i)V_i 를 ℤ₂ 에 쓰면 예시 'ℤ₂의 정칙 표현은 두 1차원 표현의 직합과 동형이다'와 같은 결론이 된다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. Irr(G) 유한성의 귀납 증명 통독(선택 없음), Singh Lemma 11.6 원문 대조."
 added: 2026-12-15

@@ -11,13 +11,13 @@ requires: [group, complex-field, complex-conjugate, complex-finite-sum, complex-
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "10장 Orthogonality Relations, Theorem 10.4, Corollary 10.5 (p.46)"
+    loc: "10장 Orthogonality Relations, Theorem 10.4, Corollary 10.5 (p.46); 11장, Theorem 11.2 (p.49); 2장 Representation of a Group, Example 2.8 (p.12), Example 2.16 (p.14)"
     checked: original
-    note: "출처 Theorem 10.4(p.46)는 V 가 기약 표현의 직합 V₁ ⊕ ⋯ ⊕ V_m 으로 나뉠 때, 고정한 기약 표현 W_j 와 동형인 V_i 의 개수가 ⟨χ, χ_j⟩ 와 같다고 진술하고, χ = φ₁ + ⋯ + φ_m 을 펴서 증명한다. (1)이 이것이고 증명의 길도 같다. Corollary 10.5 의 (1)(p.46)은 이 개수가 분해에 따라 달라지지 않는다는 것이다. (2)가 이것이다. 출처는 이 개수에 이름을 붙이지 않는다. '기약 성분의 개수'는 이 사이트가 붙인 이름이다. (4)의 쌍의 개수는 출처 Theorem 10.6 의 증명(p.47)이 ⟨χ, χ⟩ = Σ n_i² 로 계산하는 것을 두 표현으로 넓혀 쌍의 집합으로 센 것이다."
+    note: "출처 Theorem 10.4(p.46)는 V 가 기약 표현의 직합 V₁ ⊕ ⋯ ⊕ V_m 으로 나뉠 때, 고정한 기약 표현 W_j 와 동형인 V_i 의 개수가 ⟨χ, χ_j⟩ 와 같다고 진술하고, χ = φ₁ + ⋯ + φ_m 을 펴서 증명한다. (1)이 이것이고 증명의 길도 같다. Corollary 10.5 의 (1)(p.46)은 이 개수가 분해에 따라 달라지지 않는다는 것이다. (2)가 이것이다. 10장은 이 개수에 이름을 붙이지 않고, 11장 Theorem 11.2(p.49)는 정칙 표현에 기약 표현 W_i 가 들어 있는 개수를 multiplicity 라 부른다. '기약 성분의 개수'는 이 낱말을 옮긴 이름이다. (4)의 쌍의 개수는 출처 Theorem 10.6 의 증명(p.47)이 ⟨χ, χ⟩ = Σ n_i² 로 계산하는 것을 두 표현으로 넓혀 쌍의 집합으로 센 것이다. 예시 'S₃의 ℂ³에는 부호 표현이 들어 있지 않다'의 순열 표현은 2장 Example 2.8(p.12)의 S_n 순열 표현에서 n = 3 인 것이고, Example 2.16(p.14)은 이 표현이 (1, …, 1) 이 생성하는 부분공간과 합이 0 인 부분이라는 두 기약 부분공간의 직합이라고 적는다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.5절 Orthogonality of characters, Theorem 3.8 (p.37)"
+    loc: "3.5절 Orthogonality of characters, Theorem 3.8 (p.37); 2.7절 The Jordan-Hölder theorem, Theorem 2.18 의 첫째 증명 (p.28)"
     checked: original
-    note: "출처 Theorem 3.8(p.37)은 아무 두 유한차원 표현에서 (χ_V, χ_W) = dim Hom_G(W, V) 라고 진술한다. 이 항목은 얽힘 사상의 공간의 차원을 쓰지 않고, V 를 기약 조각으로 나누어 동형인 조각을 세는 말로 진술한다."
+    note: "출처 Theorem 3.8(p.37)은 아무 두 유한차원 표현에서 (χ_V, χ_W) = dim Hom_G(W, V) 라고 진술한다. 이 항목은 얽힘 사상의 공간의 차원을 쓰지 않고, V 를 기약 조각으로 나누어 동형인 조각을 세는 말로 진술한다. 2.7절 Theorem 2.18 의 첫째 증명(p.28)은 잇단 몫이 기약인 두 필터레이션에서 지표의 합이 같고 기약 지표가 일차독립(Theorem 2.17)이므로 각 기약 표현의 multiplicity 가 두 쪽에서 같다고 적는다. (2)와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. Irr(G) 유한성의 귀납 증명 통독(선택 없음), Singh Lemma 11.6 원문 대조."
 added: 2026-12-15

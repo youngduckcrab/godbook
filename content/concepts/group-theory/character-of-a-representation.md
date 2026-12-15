@@ -11,13 +11,13 @@ requires: [group, complex-field, complex-finite-sum, field, finite-sums-in-a-rin
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "9장 Character Theory, Definition 9.2, Exercise 9.4, Exercise 9.5, Proposition 9.6 (1)(3), Proposition 9.9 (1) (p.43–44)"
+    loc: "9장 Character Theory, Definition 9.2, Exercise 9.4, Exercise 9.5, Proposition 9.6 (1)(3), Proposition 9.9 (1) (p.43–44); 12장 Examples, 12.2절 Character Table of Some Groups, Example 12.5, Example 12.6 (p.57)"
     checked: original
-    note: "출처 Definition 9.2(p.43)는 표현 ρ 의 지표를 χ(t) = tr(ρ(t)) 인 함수 χ : G → ℂ 로 정의하고, 기약 표현의 지표를 irreducible character 라 부르며, 엄밀히는 χ_ρ 이지만 χ 로 줄여 쓴다고 적는다. Exercise 9.4(p.43)는 이 값이 기저에 따라 달라지지 않음을 보이게 하는데, 이 사이트에서는 선형사상의 대각합의 정의가 이미 기저에 무관하다. Exercise 9.5(p.43)는 동형인 두 표현의 지표가 같음을 보이게 하고 그 역은 뒤에서 증명한다고 적는다. (3)이 앞 방향이다. Proposition 9.6(p.43–44)의 (1) χ(1) = n 과 (3) χ(tst⁻¹) = χ(s) 가 (1)과 (2)이다. Proposition 9.9 (1)(p.44)은 두 표현의 합의 지표가 지표의 합이라 진술하고 증명은 'a simple exercise involving matrices' 라고만 한다. (4)가 이것을 내부 직합과 유한 개의 표현의 직합으로 진술하고 대각합의 성질로 증명한 것이다."
+    note: "출처 Definition 9.2(p.43)는 표현 ρ 의 지표를 χ(t) = tr(ρ(t)) 인 함수 χ : G → ℂ 로 정의하고, 기약 표현의 지표를 irreducible character 라 부르며, 엄밀히는 χ_ρ 이지만 χ 로 줄여 쓴다고 적는다. Exercise 9.4(p.43)는 이 값이 기저에 따라 달라지지 않음을 보이게 하는데, 이 사이트에서는 선형사상의 대각합의 정의가 이미 기저에 무관하다. Exercise 9.5(p.43)는 동형인 두 표현의 지표가 같음을 보이게 하고 그 역은 뒤에서 증명한다고 적는다. (3)이 앞 방향이다. Proposition 9.6(p.43–44)의 (1) χ(1) = n 과 (3) χ(tst⁻¹) = χ(s) 가 (1)과 (2)이다. Proposition 9.9 (1)(p.44)은 두 표현의 합의 지표가 지표의 합이라 진술하고 증명은 'a simple exercise involving matrices' 라고만 한다. (4)가 이것을 내부 직합과 유한 개의 표현의 직합으로 진술하고 대각합의 성질로 증명한 것이다. 예시 'S₃의 세 표현의 지표'는 출처 Example 12.6(p.57)의 S₃ 지표표와 같은 대상이고, 2차원 표현의 값 2, 0, −1 도 같다. 예시 'ℤ₄의 1차원 표현의 지표'는 Example 12.5(p.57)의 Z/nZ 의 지표 χ_r(s) = e^{2πirs/n} 에서 n = 4 인 것과 같은 대상이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.2절 Characters (p.34)"
+    loc: "3.2절 Characters (p.34); 3.3절 Examples (p.35); 3.8절 Character tables, examples (p.40)"
     checked: original
-    note: "출처 3.2절 첫 문단(p.34)은 유한군의 유한차원 표현 V 의 지표를 χ_V(g) = tr|_V(ρ(g)) 로 정의하고, 지표가 central 또는 class function 이어서 χ_V(hgh⁻¹) = χ_V(g) 라고 적는다. 기호 χ_V 는 이 출처의 것을 따랐고, (2)가 그 문장이다."
+    note: "출처 3.2절 첫 문단(p.34)은 유한군의 유한차원 표현 V 의 지표를 χ_V(g) = tr|_V(ρ(g)) 로 정의하고, 지표가 central 또는 class function 이어서 χ_V(hgh⁻¹) = χ_V(g) 라고 적는다. 기호 χ_V 는 이 출처의 것을 따랐고, (2)가 그 문장이다. 예시 'S₃의 세 표현의 지표'는 3.8절(p.40)의 S₃ 지표표와 같은 대상이고 값도 같다. 3.3절의 둘째 예(p.35)는 S₃ 의 2차원 기약 표현을 정삼각형의 대칭의 행렬로 적는다. 예시 'ℤ₄의 1차원 표현의 지표'는 3.3절의 첫 예(p.35)의 ρ(m) = e^{2πim/n} 에서 n = 4 인 것과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. S₃ 지표의 내적 재계산, 경계 경우(X = ∅, 부호 표현) 확인."
 added: 2026-12-15

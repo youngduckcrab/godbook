@@ -11,13 +11,13 @@ requires: [group, intertwining-map, complex-field, complex-conjugate, complex-fi
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "11장 Main Theorem of Character Theory, 11.2절 The Number of Irreducible Representations, Theorem 11.4, Proposition 11.5, Lemma 11.6 (p.50); 11.4절 Exercises on Character Table, Exercise 11.20, Exercise 11.21 (p.52)"
+    loc: "11장 Main Theorem of Character Theory, 11.2절 The Number of Irreducible Representations, Theorem 11.4, Proposition 11.5, Lemma 11.6 (p.50); 11.4절 Exercises on Character Table, Exercise 11.20, Exercise 11.21 (p.52); 12장 Examples, Proposition 12.1 (p.55), 12.1절, Theorem 12.2 의 증명 (p.56), 12.2절, Example 12.6 (p.57)"
     checked: original
-    note: "출처 Theorem 11.4(Main Theorem, p.50)는 기약 표현의 개수(동형인 것을 하나로 셈)가 켤레류의 개수와 같다고 진술하고, Proposition 11.5(p.50)는 기약 지표가 류함수 공간의 정규직교 기저라고 진술한다. (3)과 (2)가 이것이다. 출처의 증명은 Lemma 11.6(ρ_f = Σ f(t)ρ(t) = (|G|/n)⟨f, χ̄⟩ Id)을 쓰고, ⟨f, χ_i⟩ = 0 에서 ⟨f, χ̄_i⟩ = 0 을 끌어낸다. 이 단계는 χ̄_i 도 기약 지표라는 것(Exercise 10.7, 쌍대 표현)에 기댄다. 이 항목은 쌍대 표현을 쓰지 않으려고 f 대신 그 켤레 f̄ 의 계수로 Σ f̄(g)ρ(g) 를 만들어 이 단계를 거치지 않는다. 기약 표현이 아닌 표현으로 넓히는 단계와 정칙 표현의 e 에서의 값으로 f = 0 을 얻는 마지막 단계는 출처와 같다. Exercise 11.20(p.52)은 두 원소가 켤레인 것이 정확히 모든 (기약) 지표의 값이 같을 때라는 문제이고, 힌트는 켤레류마다 1 인 류함수와 기약 지표의 생성이다. (6)이 이것이고 증명의 길도 같다. Exercise 11.21(p.52)은 g 와 g⁻¹ 이 켤레인 원소의 류와 실수 값만 갖는 기약 지표의 개수가 같다는 문제이다. 확인 질문 '$g \\in G$에서 모든 기약 지표의 값이 실수인 것은 언제인가?'는 같은 실수성을 원소 하나에서 묻는다."
+    note: "출처 Theorem 11.4(Main Theorem, p.50)는 기약 표현의 개수(동형인 것을 하나로 셈)가 켤레류의 개수와 같다고 진술하고, Proposition 11.5(p.50)는 기약 지표가 류함수 공간의 정규직교 기저라고 진술한다. (3)과 (2)가 이것이다. 출처의 증명은 Lemma 11.6(ρ_f = Σ f(t)ρ(t) = (|G|/n)⟨f, χ̄⟩ Id)을 쓰고, ⟨f, χ_i⟩ = 0 에서 ⟨f, χ̄_i⟩ = 0 을 끌어낸다. 이 단계는 χ̄_i 도 기약 지표라는 것(Exercise 10.7, 쌍대 표현)에 기댄다. 이 항목은 쌍대 표현을 쓰지 않으려고 f 대신 그 켤레 f̄ 의 계수로 Σ f̄(g)ρ(g) 를 만들어 이 단계를 거치지 않는다. 기약 표현이 아닌 표현으로 넓히는 단계와 정칙 표현의 e 에서의 값으로 f = 0 을 얻는 마지막 단계는 출처와 같다. Exercise 11.20(p.52)은 두 원소가 켤레인 것이 정확히 모든 (기약) 지표의 값이 같을 때라는 문제이고, 힌트는 켤레류마다 1 인 류함수와 기약 지표의 생성이다. (6)이 이것이고 증명의 길도 같다. Exercise 11.21(p.52)은 g 와 g⁻¹ 이 켤레인 원소의 류와 실수 값만 갖는 기약 지표의 개수가 같다는 문제이다. 확인 질문 '$g \\in G$에서 모든 기약 지표의 값이 실수인 것은 언제인가?'는 같은 실수성을 원소 하나에서 묻는다. 12장 Proposition 12.1 (1), (5)(p.55)가 (3)과 (2)를 요약에 다시 적는다. 예시 'S₃의 기약 지표는 셋이 전부이다'는 Example 12.6(p.57)과 같은 대상이다. 확인 질문 '$G$가 아벨군이면 $\\operatorname{Irr}(G)$의 원소는 몇 개인가?'의 답 |G| 는 Theorem 12.2 의 증명(p.56)이 아벨군에서 h = |G| 로 쓰는 것과 같다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.2절 Characters, Theorem 3.5, Corollary 3.6 (p.34)"
+    loc: "3.2절 Characters, Theorem 3.5, Corollary 3.6 (p.34); 3.3절 Examples, 첫째·둘째 예 (p.35)"
     checked: original
-    note: "출처 Theorem 3.5(p.34)는 표수가 |G| 를 나누지 않으면 기약 표현의 지표가 류함수 공간 F_c(G, k) 의 기저를 이룬다고 진술하고, Corollary 3.6(p.34)은 기약 표현의 동형류의 개수가 켤레류의 개수와 같다고 진술한다. 출처의 증명은 군대수 k[G] 가 반단순이라는 것과 (A/[A, A])* 의 기저로 한다. 이 항목은 군대수를 쓰지 않고 슈어 보조정리의 따름과 정칙 표현으로 증명한다."
+    note: "출처 Theorem 3.5(p.34)는 표수가 |G| 를 나누지 않으면 기약 표현의 지표가 류함수 공간 F_c(G, k) 의 기저를 이룬다고 진술하고, Corollary 3.6(p.34)은 기약 표현의 동형류의 개수가 켤레류의 개수와 같다고 진술한다. 출처의 증명은 군대수 k[G] 가 반단순이라는 것과 (A/[A, A])* 의 기저로 한다. 이 항목은 군대수를 쓰지 않고 슈어 보조정리의 따름과 정칙 표현으로 증명한다. 3.3절의 첫 예(p.35)는 유한 아벨군에서 원소마다 켤레류이므로 기약 표현의 개수가 |G| 라고 적는다. 확인 질문 '$G$가 아벨군이면 $\\operatorname{Irr}(G)$의 원소는 몇 개인가?'와 같은 결론이다. 3.3절의 둘째 예(p.35)는 S₃ 의 켤레류가 셋이므로 기약 표현이 셋이라고 적는다. 예시 'S₃의 기약 지표는 셋이 전부이다'와 같은 대상·같은 결론이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. Irr(G) 유한성의 귀납 증명 통독(선택 없음), Singh Lemma 11.6 원문 대조."
 added: 2026-12-15

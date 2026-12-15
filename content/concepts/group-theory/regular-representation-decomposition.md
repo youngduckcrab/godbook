@@ -11,13 +11,13 @@ requires: [group, basis-extension-over-a-field, complex-field, complex-conjugate
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "11장 Main Theorem of Character Theory, 11.1절 Regular Representation, Exercise 11.1, Theorem 11.2, Exercise 11.3 (p.49)"
+    loc: "11장 Main Theorem of Character Theory, 11.1절 Regular Representation, Exercise 11.1, Theorem 11.2, Exercise 11.3 (p.49); 12장 Examples, Proposition 12.1 (p.55), 12.2절, Example 12.6 (p.57), Example 12.10 (p.59–60)"
     checked: original
-    note: "출처 Exercise 11.1(p.49)은 정칙 표현의 지표가 1 에서 |G|, 나머지에서 0 이라는 것이다. 이 항목은 이것을 순열 표현의 지표 항목에서 가져온다. Theorem 11.2(p.49)는 모든 기약 표현 W_i 가 정칙 표현에 그 차원 n_i 만큼 들어 있고 l = n_1χ_1 + ⋯ + n_hχ_h 라고 진술하며, 증명은 Theorem 10.4 로 ⟨l, χ_i⟩ = (1/|G|) l(1)χ_i(1) = n_i 를 계산한다. (1), (3)과 (2)의 첫 등식이 이것이고 증명의 길도 같다. Exercise 11.3(p.49)은 (1) Σ n_i² = |G| 와 (2) s ≠ 1 이면 Σ n_iχ_i(s) = 0 을 묻고, 힌트는 l 의 식에 s = 1 과 s ≠ 1 을 넣으라는 것이다. (2)의 둘째·셋째 등식이 이것이고 증명의 길도 같다. 출처는 이 뒤 문단에서 이 관계들이 지표표를 정하는 데 쓰인다고 쓴다. (4)가 그 쓰임의 한 꼴이다."
+    note: "출처 Exercise 11.1(p.49)은 정칙 표현의 지표가 1 에서 |G|, 나머지에서 0 이라는 것이다. 이 항목은 이것을 순열 표현의 지표 항목에서 가져온다. Theorem 11.2(p.49)는 모든 기약 표현 W_i 가 정칙 표현에 그 차원 n_i 만큼 들어 있고 l = n_1χ_1 + ⋯ + n_hχ_h 라고 진술하며, 증명은 Theorem 10.4 로 ⟨l, χ_i⟩ = (1/|G|) l(1)χ_i(1) = n_i 를 계산한다. (1), (3)과 (2)의 첫 등식이 이것이고 증명의 길도 같다. Exercise 11.3(p.49)은 (1) Σ n_i² = |G| 와 (2) s ≠ 1 이면 Σ n_iχ_i(s) = 0 을 묻고, 힌트는 l 의 식에 s = 1 과 s ≠ 1 을 넣으라는 것이다. (2)의 Σ d_χ² = |G| 와 g ≠ e 에서의 Σ χ(e)χ(g) = 0 이 이것이고 증명의 길도 같다. 출처는 이 뒤 문단에서 이 관계들이 지표표를 정하는 데 쓰인다고 쓴다. (4)가 그 쓰임의 한 꼴이다. 12장 Proposition 12.1 (4)(p.55)가 차원의 제곱의 합을 요약에 다시 적는다. 예시 'S₃의 기약 지표를 차원의 제곱의 합으로 확정하기'는 Example 12.6(p.57)이 6 = 1 + 1 + n₃² 로 n₃ = 2 를 얻는 것과 같은 대상이고 같은 식을 쓴다. 확인 질문 '$S_4$에서 $u_G$, $\\operatorname{sgn}$, $\\mathbb{C}^4$의 합이 $0$인 부분의 지표 말고도 기약 지표가 있는가?'는 Example 12.10(p.59–60)과 같은 대상이다. 출처는 그 셋 다음에 χ₄ = χ₃χ₂ 와 2차원인 χ₅ 를 더 찾는다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.1절 Maschke's Theorem, Theorem 3.1 (p.33)"
+    loc: "3.1절 Maschke's Theorem, Theorem 3.1 (p.33); 3.3절 Examples, 둘째·넷째 예 (p.35–36)"
     checked: original
-    note: "출처 Theorem 3.1(ii)(p.33)는 표수가 |G| 를 나누지 않는 체 k 에서 g 를 ⊕_i g|_{V_i} 로 보내는 대수 동형사상 k[G] → ⊕_i End V_i 가 있고, 따라서 정칙 표현 k[G] 가 ⊕_i dim(V_i)V_i 로 분해되며 |G| = Σ_i dim(V_i)² ('sum of squares formula') 라고 진술한다. (2)의 둘째 등식과 (3)이 이것이다. 출처의 증명은 (i)의 반단순성에서 Proposition 2.16 으로 (ii)를 얻고, 이 항목은 지표의 내적으로 한다."
+    note: "출처 Theorem 3.1(ii)(p.33)는 표수가 |G| 를 나누지 않는 체 k 에서 g 를 ⊕_i g|_{V_i} 로 보내는 대수 동형사상 k[G] → ⊕_i End V_i 가 있고, 따라서 정칙 표현 k[G] 가 ⊕_i dim(V_i)V_i 로 분해되며 |G| = Σ_i dim(V_i)² ('sum of squares formula') 라고 진술한다. (2)의 둘째 등식과 (3)이 이것이다. 출처의 증명은 (i)의 반단순성에서 Proposition 2.16 으로 (ii)를 얻고, 이 항목은 지표의 내적으로 한다. 3.3절의 둘째 예(p.35)는 S₃ 의 기약 표현의 차원을 d₁² + d₂² + d₃² = 6 으로 1, 1, 2 로 정한다. 예시 'S₃의 기약 지표를 차원의 제곱의 합으로 확정하기'와 같은 대상이고 같은 식을 쓴다. 넷째 예(p.36)는 S₄ 의 다섯 기약 표현의 차원의 제곱의 합이 24 이므로 자명·부호 표현 말고 차원 2, 3, 3 인 것이 있다고 적는다. 확인 질문 '$S_4$에서 $u_G$, $\\operatorname{sgn}$, $\\mathbb{C}^4$의 합이 $0$인 부분의 지표 말고도 기약 지표가 있는가?'와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-15 자기 검토(docs/self-review.md)와 지휘자의 확인. Irr(G) 유한성의 귀납 증명 통독(선택 없음), Singh Lemma 11.6 원문 대조."
 added: 2026-12-15

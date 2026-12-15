@@ -11,9 +11,9 @@ requires: [group, complex-field, complex-conjugate, complex-finite-sum, complex-
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "10장 Orthogonality Relations, 첫 문단, Corollary 10.2 (p.45); 11장 Main Theorem of Character Theory, 11.4절 Exercises on Character Table 첫 문단 (p.52)"
+    loc: "10장 Orthogonality Relations, 첫 문단, Corollary 10.2 (p.45); 11장 Main Theorem of Character Theory, 11.4절 Exercises on Character Table 첫 문단 (p.52); 12장 Examples, 첫 문단 (p.55), 12.2절, Example 12.5 (p.57); 2장, Example 2.17, Exercise 2.19 (p.14); 10장, Exercise 10.8 (p.47)"
     checked: original
-    note: "출처 10장 첫 문단(p.45)은 기약 표현의 지표를 irreducible characters 라 부르고, 그 개수가 유한하며 켤레류의 개수와 같다는 것을 뒤에서 증명한다고 적는다. 출처는 기약 지표를 χ₁, χ₂, … 로 늘어놓아 쓰고 그 집합에 기호를 두지 않는다. Irr(G) 는 이 사이트가 쓰는 기호이다. Corollary 10.2(p.45)는 기약 지표가 C[G] 에서 일차독립이고 개수가 유한하다(C[G] 의 차원 |G| 이하)고 진술한다. (3)은 같은 논법을 류함수의 공간에 써서 |𝒦| 이하라고 진술하고, 서로 다른 원소의 열을 하나씩 늘리는 귀납으로 Irr(G) 가 유한집합임을 보인다. 11.4절 첫 문단(p.52)은 지표표를 켤레류의 개수 h 를 크기로 하는 복소 정사각행렬 X 로 생각할 수 있다고 적는다. 이 항목은 기약 지표와 켤레류를 늘어놓지 않고 Irr(G) × 𝒦 위의 함수로 정의한다."
+    note: "출처 10장 첫 문단(p.45)은 기약 표현의 지표를 irreducible characters 라 부르고, 그 개수가 유한하며 켤레류의 개수와 같다는 것을 뒤에서 증명한다고 적는다. 출처는 기약 지표를 χ₁, χ₂, … 로 늘어놓아 쓰고 그 집합에 기호를 두지 않는다. Irr(G) 는 이 사이트가 쓰는 기호이다. Corollary 10.2(p.45)는 기약 지표가 C[G] 에서 일차독립이고 개수가 유한하다(C[G] 의 차원 |G| 이하)고 진술한다. (3)은 같은 논법을 류함수의 공간에 써서 |𝒦| 이하라고 진술하고, 서로 다른 원소의 열을 하나씩 늘리는 귀납으로 Irr(G) 가 유한집합임을 보인다. 11.4절 첫 문단(p.52)은 지표표를 켤레류의 개수 h 를 크기로 하는 복소 정사각행렬 X 로 생각할 수 있다고 적는다. 이 항목은 기약 지표와 켤레류를 늘어놓지 않고 Irr(G) × 𝒦 위의 함수로 정의한다. 12장 첫 문단(p.55)은 지표표를 행에 기약 지표, 열에 켤레류를 둔 h × h 행렬로 그리고, 첫 행 χ₁ 의 값을 모두 1, 항등원의 열을 차원 n_i 로 적는다. 예시 'ℤₙ의 기약 지표 전체와 ℤ₃의 지표표'는 Example 12.5(p.57)의 Z/nZ 의 지표 χ_r(s) = e^{2πirs/n} 과 같은 대상이고, 2장 Exercise 2.19(p.14)는 Z/nZ 의 1차원 표현이 정확히 n 개라는 것을 보이게 한다. 반례 '원소가 둘 이상인 군에서 정칙 표현의 지표는 Irr(G)의 원소가 아니다'는 2장 Example 2.17(p.14)의 '|G| ≥ 2 이면 정칙 표현은 기약이 아니다' 와 10장 Exercise 10.8(p.47)과 같은 결론이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "3.3절 Examples (p.35); 3.8절 Character tables, examples (p.40)"
     checked: original
