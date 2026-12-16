@@ -13,7 +13,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "21.3절 Geometric Constructions, Lemma 21.39 와 그 증명 (p.271), Theorem 21.37 의 증명 (p.271)"
     checked: original
-    note: "출처 Lemma 21.39(p.271)는 'If α is a constructible number, then √α is a constructible number' 이고, 증명은 실수 α 에 대한 닮은 삼각형의 비례식 한 줄이다. 출처는 평면을 ℝ² 로, 작도할 수 있는 수를 실수로 다루며 복소수의 제곱근은 다루지 않는다. 이 항목의 (3)은 실수의 제곱근에 닫혀 있다는 것과 사칙연산, 켤레로부터 복소수의 제곱근에 닫혀 있다는 것을 얻는 단계이다. 출처 Theorem 21.37 의 증명(p.271)은 실수 α, β 의 곱과 몫을 닮은 삼각형으로 작도한다."
+    note: "출처 Lemma 21.39(p.271)는 'If α is a constructible number, then √α is a constructible number' 이고, 증명은 실수 α 에 대한 닮은 삼각형의 비례식 한 줄이다. 21.3절은 평면을 ℝ² 로, 작도할 수 있는 수를 실수로 다루며 복소수의 제곱근은 다루지 않는다. 이 항목의 (3)은 실수의 제곱근에 닫혀 있다는 것과 사칙연산, 켤레로부터 복소수의 제곱근에 닫혀 있다는 것을 얻는 단계이다. 출처 Theorem 21.37 의 증명(p.271)은 실수 α, β 의 곱과 몫을 닮은 삼각형으로 작도한다."
   - ref: leinster-galois-theory
     loc: "5.3절 Ruler and compass constructions, Digression 5.3.14 (p.82)"
     checked: original

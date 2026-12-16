@@ -13,7 +13,7 @@ sources:
   - ref: leinster-galois-theory
     loc: "5.3절 Ruler and compass constructions, Proposition 5.3.9 의 증명 (pp.80–81); 직선과 원의 방정식에 관한 문단 (p.78)"
     checked: original
-    note: "출처 Proposition 5.3.9 의 증명(p.80)은 좌표 (x, y) 를 써서 세 경우를 나눈다. 두 직선이면 'two linearly independent equations' ax + by + c = 0, a′x + b′y + c′ = 0 을 풀어 x ∈ L 을 얻고, 직선과 원이면 b = 0 일 때 x = −c/a, 아니면 y 를 없애 L 위의 이차식을 얻으며, 두 원이면 'Subtracting, we reduce to the case of a line and a circle' 라고 적는다. 출처는 x 와 y 를 따로 다루고, 결론은 deg_L(x) ∈ {1, 2} 이다(p.80 과 p.81 첫 문단). 이 항목은 평면을 ℂ 로 두고 z 와 z̄ 의 연립식으로 z 를 한꺼번에 다루며, 밑체가 켤레에 닫혀 있다는 가정으로 계수가 밑체에 들게 한다. 출처 p.78 은 'equations of lines and circles are linear or quadratic' 이라서 작도는 일차·이차 방정식을 푸는 일이 된다고 적는다."
+    note: "출처 Proposition 5.3.9 의 증명(p.80)은 좌표 (x, y) 를 써서 세 경우를 나눈다. 두 직선이면 'two linearly independent equations' ax + by + c = 0, a′x + b′y + c′ = 0 을 풀어 x ∈ L 을 얻고, 직선과 원이면 b = 0 일 때 x = −c/a, 아니면 y 를 없애 L 위의 이차식을 얻으며, 두 원이면 'Subtracting, we reduce to the case of a line and a circle' 라고 적는다. 출처는 x 와 y 를 따로 다루고, 결론은 deg_L(x) ∈ {1, 2} 이다(p.80 과 p.81 첫 문단). 이 항목은 평면을 ℂ 로 두고 z 와 z̄ 의 연립식으로 z 를 한꺼번에 다루며, 밑체가 켤레에 닫혀 있다는 가정으로 계수가 밑체에 들게 한다. 출처 p.78 은 'equations of lines and circles are linear or quadratic' 이라서 작도는 일차·이차 방정식을 푸는 일이 된다고 적는다. 같은 문단은 중심이 (0, 0) 이고 (1, 0) 을 지나는 원과 그 반대 원의 교점을 (1/2, ±√3/2) 로 적고, 예시 '중심이 $0$, $1$인 두 원의 교점' 의 교점 1/2 ± (√3/2)i 가 그 점이다."
   - ref: judson-abstract-algebra
     loc: "21.3절 Geometric Constructions, 세 경우의 문단과 Lemma 21.42 (pp.272–273)"
     checked: original

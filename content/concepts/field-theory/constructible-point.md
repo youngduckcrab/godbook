@@ -11,9 +11,9 @@ requires: [mathematical-induction, set, subset, real-number-arithmetic, absolute
 proof: full
 sources:
   - ref: leinster-galois-theory
-    loc: "5.3절 Ruler and compass constructions, Digression 5.3.1 (p.77), immediately constructible 과 constructible 의 정의 (pp.77–78), 정삼각형의 두 꼭짓점이 나오는 문단 (p.78), Proposition 5.3.9 의 증명 (p.80)"
+    loc: "5.3절 Ruler and compass constructions, Digression 5.3.1 (p.77), immediately constructible 과 constructible 의 정의 (pp.77–78), 두 원의 교점 (1/2, ±√3/2) 를 적는 문단 (p.78), Proposition 5.3.9 의 증명 (p.80)"
     checked: original
-    note: "출처(pp.77–78)는 점 C 가 Σ 에서 constructible 인 것을 'a finite sequence C₁, …, C_n = C of points such that C_i is immediately constructible from Σ ∪ {C₁, …, C_{i−1}} for each i' 가 있을 때로 정한다. 이 항목은 열의 항이 Σ 의 점이어도 되게 했다(그래서 Σ 의 점은 길이 1 인 열로 작도할 수 있다). 출처 Proposition 5.3.9 의 증명(p.80)은 '(x, y) is constructible from {(0, 0), (1, 0)} in n steps' 로 시작해 'If n = 0 then (x, y) is (0, 0) or (1, 0)' 라고 적어 Σ 의 점을 0 단계로 작도한 점으로 다루고, 'points constructible in < n steps' 로 귀납하지만 단계 수를 따로 정의하지 않는다. 이 항목은 단계 수 대신 열의 길이를 쓴다. 출처는 평면을 ℝ² 로 두고 Σ = {(0, 0), (1, 0)} 를 쓴다. 이 항목은 평면을 ℂ 로 두고 Σ = {0, 1} 로 Con 을 정한다. 확인 질문 'Σ = {0, 1}에서 바로 작도할 수 있는 점은 모두 몇 개인가?' 의 1/2 ± (√3/2)i 는 출처 p.78 의 중심이 (0, 0) 이고 (1, 0) 을 지나는 원과 그 반대 원의 교점 (1/2, ±√3/2) 와 같은 점이다. 역사와 맥락의 첫 문단은 출처 Digression 5.3.1(p.77)을 옮긴 것이다."
+    note: "출처(pp.77–78)는 점 C 가 Σ 에서 constructible 인 것을 'a finite sequence C₁, …, C_n = C of points such that C_i is immediately constructible from Σ ∪ {C₁, …, C_{i−1}} for each i' 가 있을 때로 정한다. 이 항목은 열의 항이 Σ 의 점이어도 되게 했다(그래서 Σ 의 점은 길이 1 인 열로 작도할 수 있다). 출처 Proposition 5.3.9 의 증명(p.80)은 '(x, y) is constructible from {(0, 0), (1, 0)} in n steps' 로 시작해 'If n = 0 then (x, y) is (0, 0) or (1, 0)' 라고 적어 Σ 의 점을 0 단계로 작도한 점으로 다루고, 'points constructible in < n steps' 로 귀납하지만 단계 수를 따로 정의하지 않는다. 이 항목은 단계 수 대신 열의 길이를 쓴다. 출처는 평면을 ℝ² 로 두고 Σ = {(0, 0), (1, 0)} 를 쓴다. 이 항목은 평면을 ℂ 로 두고 Σ = {0, 1} 로 Con 을 정한다. 확인 질문 '$\\Sigma = \\{0, 1\\}$에서 바로 작도할 수 있는 점은 모두 몇 개인가?' 의 1/2 ± (√3/2)i 는 출처 p.78 의 중심이 (0, 0) 이고 (1, 0) 을 지나는 원과 그 반대 원의 교점 (1/2, ±√3/2) 와 같은 점이다. 역사와 맥락의 첫 문단은 출처 Digression 5.3.1(p.77)을 옮긴 것이다."
   - ref: judson-abstract-algebra
     loc: "21.3절 Geometric Constructions, 첫 문단들 (p.270), Constructible Numbers 의 정의 (p.271)"
     checked: original

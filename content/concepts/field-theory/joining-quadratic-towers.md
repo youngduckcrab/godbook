@@ -11,13 +11,13 @@ requires: [function, mathematical-induction, rational-and-irrational-numbers, sq
 proof: full
 sources:
   - ref: leinster-galois-theory
-    loc: "5.3절 Ruler and compass constructions, Lemma 5.3.6 과 그 증명, Lemma 5.3.8 과 그 증명 (p.79); Digression 5.3.14 (p.82)"
+    loc: "5.3절 Ruler and compass constructions, Lemma 5.3.6 과 그 증명, Lemma 5.3.8 과 그 증명 (p.79); Digression 5.3.14 (p.82); 8.2절 The theorem, Example 8.2.5 (pp.121–122)"
     checked: original
-    note: "(2)는 출처 Lemma 5.3.8(p.79, 'Let K and L be subfields of R such that the extensions K : Q and L : Q are iterated quadratic. Then there is some subfield M of R such that the extension M : Q is iterated quadratic and K, L ⊆ M')을 ℂ 의 아무 부분체 F 를 밑체로 둔 것이다. 출처의 증명은 합성체 KL_j 의 사슬을 만들고 Lemma 5.3.6([LL′ : L′] ∈ {1, 2})으로 단계의 차수가 1 또는 2 임을 보인 뒤 같은 체가 되풀이되는 단계를 지운다. 이 항목의 증명은 둘째 탑의 근호를 첫째 탑의 꼭대기에 차례로 붙이고, 제곱이 앞 체에 든다는 것을 '붙인 체는 가장 작은 부분체' 로 확인한다. (3)은 출처 Digression 5.3.14(p.82)가 Stewart 를 인용하며 'the smallest subfield of C closed under taking square roots … can also be described as the set of complex numbers contained in some iterated quadratic extension of Q' 라고 진술만 하는 것을 밑체 F 에서 증명한 것이다. 출처는 Example 5.3.2 뒤(p.78)에서 √(√2 + √3) 를 품는 iterated quadratic extension 과 √(√5 + √7) 을 품는 것이 있을 때 둘을 함께 품는 것이 있는가를 묻고 Lemma 5.3.8 로 답한다. 확인 질문 '(2)에서 둘째 탑의 근호 $\\gamma_j$를 새 탑에서 붙일 때 단계의 차수는 늘 $2$인가?' 는 출처 Exercise 5.3.7(p.79, Lemma 5.3.6 에서 [LL′ : L′] = 2 인 예와 1 인 예를 찾으라는 것)과 같은 발상이다."
+    note: "(2)는 출처 Lemma 5.3.8(p.79, 'Let K and L be subfields of R such that the extensions K : Q and L : Q are iterated quadratic. Then there is some subfield M of R such that the extension M : Q is iterated quadratic and K, L ⊆ M')을 ℂ 의 아무 부분체 F 를 밑체로 둔 것이다. 출처의 증명은 합성체 KL_j 의 사슬을 만들고 Lemma 5.3.6([LL′ : L′] ∈ {1, 2})으로 단계의 차수가 1 또는 2 임을 보인 뒤 같은 체가 되풀이되는 단계를 지운다. 이 항목의 증명은 둘째 탑의 근호를 첫째 탑의 꼭대기에 차례로 붙이고, 제곱이 앞 체에 든다는 것을 '붙인 체는 가장 작은 부분체' 로 확인한다. (3)은 출처 Digression 5.3.14(p.82)가 Stewart 를 인용하며 'the smallest subfield of C closed under taking square roots … can also be described as the set of complex numbers contained in some iterated quadratic extension of Q' 라고 진술만 하는 것을 밑체 F 에서 증명한 것이다. 출처는 Example 5.3.2 뒤(p.78)에서 √(√2 + √3) 를 품는 iterated quadratic extension 과 √(√5 + √7) 을 품는 것이 있을 때 둘을 함께 품는 것이 있는가를 묻고 Lemma 5.3.8 로 답한다. 확인 질문 '(2)에서 둘째 탑의 근호 $\\gamma_j$를 새 탑에서 붙일 때 단계의 차수는 늘 $2$인가?' 는 출처 Exercise 5.3.7(p.79, Lemma 5.3.6 에서 [LL′ : L′] = 2 인 예와 1 인 예를 찾으라는 것)과 같은 발상이다. 예시 '두 탑을 합친 탑의 꼭대기' 의 두 꼭대기 ℚ(i), ℚ(√2 i) 와 합친 꼭대기 ℚ(√2, i) 는 출처 Example 8.2.5 의 중간체 그림 (8.3)(p.122)에 있는 체들이다."
   - ref: judson-abstract-algebra
-    loc: "21.3절 Geometric Constructions, Theorem 21.43 (p.273)"
+    loc: "21.3절 Geometric Constructions, Theorem 21.43 (p.273); 23.2절 The Fundamental Theorem, Example 23.25 와 Figure 23.26 (pp.301–302)"
     checked: original
-    note: "출처 Theorem 21.43(p.273)의 체의 열 'Q = F_0 ⊂ F_1 ⊂ ⋯ ⊂ F_k such that F_i = F_{i−1}(√α_i)' 는 이 사이트의 이차 탑에 해당하고, 출처의 증명은 이 열의 존재를 Lemma 21.42 의 직접적 결과라고만 적는다. 두 열을 합치는 단계는 출처의 증명에 적혀 있지 않다."
+    note: "출처 Theorem 21.43(p.273)의 체의 열 'Q = F_0 ⊂ F_1 ⊂ ⋯ ⊂ F_k such that F_i = F_{i−1}(√α_i)' 는 이 사이트의 이차 탑에 해당하고, 출처의 증명은 이 열의 존재를 Lemma 21.42 의 직접적 결과라고만 적는다. 두 열을 합치는 단계는 출처의 증명에 적혀 있지 않다. 예시 '두 탑을 합친 탑의 꼭대기' 의 체 ℚ(i), ℚ(√2 i), ℚ(√2, i) 는 출처 Example 23.25 의 Figure 23.26(a)(p.302)에 ℚ(∜2, i) 의 중간체로 그려져 있다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(차수 진술의 r = 0 경계, 출처 위치·강의 소개 대조)"

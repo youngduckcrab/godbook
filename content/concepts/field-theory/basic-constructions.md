@@ -17,7 +17,7 @@ sources:
   - ref: leinster-galois-theory
     loc: "5.3절 Ruler and compass constructions, 정삼각형에 관한 문단 (p.78), Proposition 5.3.11 의 증명 (p.81), Digression 5.3.14 (p.82)"
     checked: original
-    note: "출처(p.78)는 중심이 (0, 0) 이고 (1, 0) 을 지나는 원과 중심이 (1, 0) 이고 (0, 0) 을 지나는 원이 (1/2, ±√3/2) 에서 만난다고 적는다. Proposition 5.3.11 의 증명(p.81)은 '(0, 0) 과 (1, 0) 을 두 꼭짓점으로 하는 정삼각형' 을 'which can be done by ruler and compass; Figure 5.3' 이라며 쓴다. 이 항목의 (2)는 이것을 아무 두 점 a ≠ b 로 진술한 것이다. 출처 Digression 5.3.14(p.82)는 Stewart 의 책을 들어 평면을 ℂ 로 보면 0 과 1 에서 작도할 수 있는 점 전체가 ℂ 의 부분체라고 적는다. 이 항목의 (1)과 (3)은 그 가운데 덧셈과 부호 바꾸기에 닫혀 있다는 부분이다."
+    note: "출처(p.78)는 중심이 (0, 0) 이고 (1, 0) 을 지나는 원과 중심이 (1, 0) 이고 (0, 0) 을 지나는 원이 (1/2, ±√3/2) 에서 만난다고 적는다. Proposition 5.3.11 의 증명(p.81)은 'Construct an equilateral triangle with (0, 0) and (1, 0) as two of its vertices (which can be done by ruler and compass; Figure 5.3)' 이라고 적는다. 예시 '$\\{0, 1\\}$에서 시작하는 첫 몇 점' 의 ν₊, ν₋ 는 출처 p.78 의 (1/2, ±√3/2) 와 같은 점이다. 이 항목의 (2)는 이것을 아무 두 점 a ≠ b 로 진술한 것이다. 출처 Digression 5.3.14(p.82)는 Stewart 의 책을 들어 평면을 ℂ 로 보면 0 과 1 에서 작도할 수 있는 점 전체가 ℂ 의 부분체라고 적는다. 이 항목의 (1)과 (3)은 그 가운데 덧셈과 부호 바꾸기에 닫혀 있다는 부분이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(출처 Judson 정리 21.43 의 오식 대조, 바로 작도할 수 있는 점의 셈과 ω₈ 의 차수, 경계 경우). 독립 검토를 거치지 않았다."

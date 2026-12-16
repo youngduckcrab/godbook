@@ -11,13 +11,13 @@ requires: [function, mathematical-induction, ring, field, polynomial-ring, evalu
 proof: full
 sources:
   - ref: leinster-galois-theory
-    loc: "5.3절 Ruler and compass constructions, iterated quadratic 의 정의 (p.78), Lemma 5.3.8 의 증명 끝 문장 (p.79), Proposition 5.3.9 의 증명 끝 문단 (p.81)"
+    loc: "5.3절 Ruler and compass constructions, iterated quadratic 의 정의 (p.78), Lemma 5.3.8 의 증명 끝 문장 (p.79), Proposition 5.3.9 의 증명 끝 문단 (p.81); 5.1절, Example 5.1.15 (p.71)"
     checked: original
-    note: "출처의 정의(p.78)는 ℝ 의 부분체 K 에 대하여 'the extension K : Q is iterated quadratic if there is some finite sequence of subfields Q = K_0 ⊆ K_1 ⊆ ⋯ ⊆ K_n = K such that [K_i : K_{i−1}] = 2 for all i' 로, 밑체가 ℚ 이고 단계마다 차수가 정확히 2 인 부분체의 사슬로 정한다. 이 항목은 ℂ 의 아무 부분체 F 를 밑체로 두고, 사슬 대신 제곱이 앞 체에 드는 원소의 열로 정하며, 차수가 1 인 단계를 허락한다. 출처 Lemma 5.3.8 의 증명 끝 문장(p.79)은 차수가 1 또는 2 인 사슬에서 'An extension of degree 1 is an equality, so by ignoring repeats' 로 출처의 정의에 맞추고, Proposition 5.3.9 의 증명 끝 문단(p.81)도 차수가 1 인 경우와 2 인 경우를 나눈다. 이 항목의 (3)은 차수가 1 또는 2 인 사슬을 그대로 이차 탑으로 만드는 진술이다. 예시 '$\\sqrt{2}$와 $i$를 붙인 탑' 은 출처 Example 5.3.2(p.78)의 사슬 ℚ ⊆ ℚ(√2) ⊆ ℚ(√2, √3) ⊆ ⋯ 와 첫 단계가 같은 예이다."
+    note: "출처의 정의(p.78)는 ℝ 의 부분체 K 에 대하여 'the extension K : Q is iterated quadratic if there is some finite sequence of subfields Q = K_0 ⊆ K_1 ⊆ ⋯ ⊆ K_n = K such that [K_i : K_{i−1}] = 2 for all i' 로, 밑체가 ℚ 이고 단계마다 차수가 정확히 2 인 부분체의 사슬로 정한다. 이 항목은 ℂ 의 아무 부분체 F 를 밑체로 두고, 사슬 대신 제곱이 앞 체에 드는 원소의 열로 정하며, 차수가 1 인 단계를 허락한다. 출처 Lemma 5.3.8 의 증명 끝 문장(p.79)은 차수가 1 또는 2 인 사슬에서 'An extension of degree 1 is an equality, so by ignoring repeats' 로 출처의 정의에 맞추고, Proposition 5.3.9 의 증명 끝 문단(p.81)도 차수가 1 인 경우와 2 인 경우를 나눈다. 이 항목의 (3)은 차수가 1 또는 2 인 사슬을 그대로 이차 탑으로 만드는 진술이다. 예시 '$\\sqrt{2}$와 $i$를 붙인 탑' 은 출처 Example 5.3.2(p.78)의 사슬 ℚ ⊆ ℚ(√2) ⊆ ℚ(√2, √3) ⊆ ⋯ 와 첫 단계가 같은 예이고, 그 꼭대기 ℚ(√2, i) 는 출처 Example 5.1.15(p.71)가 {a + b√2 + ci + d√2 i : a, b, c, d ∈ Q} 로 쓰는 체이다."
   - ref: judson-abstract-algebra
-    loc: "21.3절 Geometric Constructions, Theorem 21.43 (p.273)"
+    loc: "21.3절 Geometric Constructions, Theorem 21.43 과 그 앞의 계산 (p.273); 21.2절 Splitting Fields, Example 21.29 (p.268)"
     checked: original
-    note: "출처 Theorem 21.43(p.273)은 작도할 수 있는 실수를 체의 열 'Q = F_0 ⊂ F_1 ⊂ ⋯ ⊂ F_k such that F_i = F_{i−1}(√α_i) with α_i ∈ F_i' 로 특징짓는다. 이 항목의 이차 탑은 이 열에서 √α_i 를 근호 β_i 로 바꾼 것이다. 출처가 적은 'α_i ∈ F_i' 는 α_i = (√α_i)² 이므로 늘 참이고, 뜻이 있으려면 α_i ∈ F_{i−1} 이어야 한다. 출처의 √ 는 실수의 제곱근이므로 α_i ≥ 0 도 함께 필요하지만 출처는 적지 않는다. 이 항목의 정의는 β_i² ∈ F_{i−1} 이고 β_i 는 아무 복소수이다."
+    note: "출처 Theorem 21.43(p.273)은 작도할 수 있는 실수를 체의 열 'Q = F_0 ⊂ F_1 ⊂ ⋯ ⊂ F_k such that F_i = F_{i−1}(√α_i) with α_i ∈ F_i' 로 특징짓는다. 이 항목의 이차 탑은 이 열에서 √α_i 를 근호 β_i 로 바꾼 것이다. 출처가 적은 'α_i ∈ F_i' 는 α_i = (√α_i)² 이므로 늘 참이고, 뜻이 있으려면 α_i ∈ F_{i−1} 이어야 한다. 출처의 √ 는 실수의 제곱근이므로 α_i ≥ 0 도 함께 필요한데, Theorem 21.43 의 진술은 이것을 적지 않는다(Lemma 21.42 앞의 계산(p.273)은 α = B² − 4AC > 0 이라 적는다). 이 항목의 정의는 β_i² ∈ F_{i−1} 이고 β_i 는 아무 복소수이다. 예시 '$\\sqrt{2}$와 $i$를 붙인 탑' 의 꼭대기 ℚ(√2, i) 는 출처 Example 21.29(p.268)가 x⁴ + 2x² − 8 의 분해체로 드는 체이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(차수 진술의 r = 0 경계, 출처 위치·강의 소개 대조)"

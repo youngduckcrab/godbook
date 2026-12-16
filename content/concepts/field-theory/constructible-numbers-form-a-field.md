@@ -17,7 +17,7 @@ sources:
   - ref: leinster-galois-theory
     loc: "5.3절 Ruler and compass constructions, Digression 5.3.14 (p.82)"
     checked: original
-    note: "출처 Digression 5.3.14(p.82)는 Stewart 의 책을 들어, 평면을 ℂ 로 보면 0 과 1 에서 작도할 수 있는 점 전체가 ℂ 의 부분체라고 증명 없이 적는다. 이 항목의 (1)이 그 진술이다. 출처는 그것을 'Q_py' 라 부르지만 이 사이트는 기호 Con 을 쓴다."
+    note: "출처 Digression 5.3.14(p.82)는 Stewart 의 책을 들어, 평면을 ℂ 로 보면 0 과 1 에서 작도할 수 있는 점 전체가 ℂ 의 부분체라고 증명 없이 적는다. 이 항목의 (1)이 그 진술이다. 출처는 Stewart 가 그것을 Q_py, 'the ‘Pythagorean closure’ of Q' 라 부른다고 적고, 이 사이트는 기호 Con 을 쓴다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(Judson 정리 21.43·Lemma 21.39 와 연습문제 겹침 대조, 제곱근 작도의 원과 예의 수치 다시 계산, x = 0 경계). 독립 검토를 거치지 않았다."

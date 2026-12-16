@@ -11,13 +11,13 @@ requires: [mathematical-induction, square-root-exists, subfield, simple-algebrai
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "21.3절 Geometric Constructions, Theorem 21.43 과 그 증명 (p.273); 21.5절 Exercises, 연습문제 2(d) (p.276)"
+    loc: "21.3절 Geometric Constructions, Theorem 21.43 과 그 증명 (p.273); 21.5절 Exercises, 연습문제 2(d) (p.276), 22 (p.277)"
     checked: original
-    note: "출처 Theorem 21.43(p.273)은 실수 α 가 작도할 수 있는 수인 것이 정확히 ℚ = F₀ ⊂ F₁ ⊂ ⋯ ⊂ F_k, F_i = F_{i−1}(√α_i), α ∈ F_k 인 체의 열이 있을 때라고 'if and only if' 로 진술한다. 출처의 증명은 'The existence of the Fi's and the αi's is a direct consequence of Lemma 21.42' 로 시작하는 두 줄이고, 작도할 수 있는 수에서 체의 열을 얻는 방향만 다룬다. 체의 열에서 작도로 가는 방향은 증명에서 다루지 않는다. 이 항목은 그 방향을 '작도할 수 있는 점의 제곱근' 의 (2)와 탑의 길이에 대한 귀납으로 증명한다((4)와 (1)). 진술의 'α_i ∈ F_i' 는 √α_i 를 F_{i−1} 에 붙이므로 α_i ∈ F_{i−1} 이어야 뜻이 맞다(2단원 '작도할 수 있는 점은 이차 탑 안에 있다' 의 메모와 같은 지적이다). 출처는 실수 α 만 다루고, 이 항목은 ℂ 의 점 z 를 다룬다. 예 '$\\iota(\\sqrt{3}) + \\iota(\\sqrt{7})\\, i$의 이차 탑' 의 근호 √3, √7 은 연습문제 21.5.2(d)(p.276)의 체 Q(√3, √5, √7) 의 근호에 들어 있다."
+    note: "출처 Theorem 21.43(p.273)은 실수 α 가 작도할 수 있는 수인 것이 정확히 ℚ = F₀ ⊂ F₁ ⊂ ⋯ ⊂ F_k, F_i = F_{i−1}(√α_i), α ∈ F_k 인 체의 열이 있을 때라고 'if and only if' 로 진술한다. 출처의 증명은 'The existence of the Fi's and the αi's is a direct consequence of Lemma 21.42' 로 시작하는 두 줄이고, 작도할 수 있는 수에서 체의 열을 얻는 방향만 다룬다. 체의 열에서 작도로 가는 방향은 증명에서 다루지 않는다. 이 항목은 그 방향을 '작도할 수 있는 점의 제곱근' 의 (2)와 탑의 길이에 대한 귀납으로 증명한다((4)와 (1)). 진술의 'α_i ∈ F_i' 는 √α_i 를 F_{i−1} 에 붙이므로 α_i ∈ F_{i−1} 이어야 뜻이 맞다(2단원 '작도할 수 있는 점은 이차 탑 안에 있다' 의 메모와 같은 지적이다). 출처는 실수 α 만 다루고, 이 항목은 ℂ 의 점 z 를 다룬다. 예 '$\\iota(\\sqrt{3}) + \\iota(\\sqrt{7})\\, i$의 이차 탑' 의 근호 √3, √7 은 연습문제 21.5.2(d)(p.276)의 체 Q(√3, √5, √7) 의 근호에 들어 있고, 연습문제 21.5.22(p.277)는 같은 두 수로 Q(√3, √7) = Q(√3 + √7) 을 보이라고 한다."
   - ref: leinster-galois-theory
-    loc: "5.3절 Ruler and compass constructions, Digression 5.3.14 (p.82)"
+    loc: "5.3절 Ruler and compass constructions, Digression 5.3.14 (p.82); 4.3절, Warning 4.3.19 (p.64)"
     checked: original
-    note: "출처 Digression 5.3.14(p.82)는 Stewart 의 책을 들어, 0 과 1 에서 작도할 수 있는 ℂ 의 점 전체가 'the smallest subfield of C closed under taking square roots' 이고 'the set of complex numbers contained in some iterated quadratic extension of Q' 로도 쓸 수 있다고 증명 없이 적는다. 앞의 것이 이 항목의 (3), 뒤의 것이 (1)과 (2)이다. 출처의 본문(Proposition 5.3.9, Theorem 5.3.10)은 작도할 수 있는 점의 좌표가 이차 탑 안에 있다는 방향만 증명한다."
+    note: "출처 Digression 5.3.14(p.82)는 Stewart 의 책을 들어, 0 과 1 에서 작도할 수 있는 ℂ 의 점 전체가 'the smallest subfield of C closed under taking square roots' 이고 'the set of complex numbers contained in some iterated quadratic extension of Q' 로도 쓸 수 있다고 증명 없이 적는다. 앞의 것이 이 항목의 (3), 뒤의 것이 (1)과 (2)이다. 출처의 본문(Proposition 5.3.9, Theorem 5.3.10)은 작도할 수 있는 점의 좌표가 이차 탑 안에 있다는 방향만 증명한다. 반례 '$\\operatorname{Con}$에 포함되지 않는 밑체' 의 K = ι(ℚ)(w) 는 출처 Warning 4.3.19(p.64)가 t³ − 2 의 근 α_i 로 만드는 ℚ(α_i) 와 같은 체이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(Judson 정리 21.43·Lemma 21.39 와 연습문제 겹침 대조, 제곱근 작도의 원과 예의 수치 다시 계산, x = 0 경계). 독립 검토를 거치지 않았다."
