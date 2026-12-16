@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, topology-intro, lebesgue-integration, discrete-probability, combinatorics-and-graphs, abstract-algebra]
 status: in-progress
 planned_units:
-  - 1차 논리의 자연연역과 건전성
   - 완전성 정리
   - 콤팩트성과 뢰벤하임–스콜렘
 ---
