@@ -37,7 +37,7 @@ $$
 $$
 Jx = (-x_2,\ x_1)
 $$
-인 함수 $J : \mathbb{R}^2 \to \mathbb{R}^2$를 $\mathbb{R}^2$의 **직각 회전**(rotation by a right angle)이라 한다. $J(x)$를 $Jx$로도 쓴다. 이 강의에서 글자 $J$는 이 사상으로만 쓴다. 조르당 블록 $J_p(\lambda)$는 아래첨자가 늘 붙는 다른 기호이다.
+인 함수 $J : \mathbb{R}^2 \to \mathbb{R}^2$를 $\mathbb{R}^2$의 **직각 회전**(rotation by a right angle)이라 한다. $J(x)$를 $Jx$로도 쓴다. 이 강의에서 아래첨자 없이 사상으로 쓰는 글자 $J$는 이 직각 회전이다. 조르당 블록 $J_p(\lambda)$는 아래첨자가 늘 붙는 다른 기호이다.
 
 다음이 성립한다. 아래에서 $x$, $y$는 $\mathbb{R}^2$의 원소이고, $c$와 $\theta$는 실수, $z$는 복소수이다.
 
@@ -95,7 +95,7 @@ $\mathbb{R}^2$ and its elements are those of "Space of Real-Valued Functions and
 
 **The map from ℝ² to ℂ.** The function $\varpi : \mathbb{R}^2 \to \mathbb{C}$ whose value at $x$ is the complex number $\varpi(x) = x_1 + x_2 i$ is called the **map taking ℝ² to ℂ**. By (4) of "The Field of Complex Numbers", $\varpi(x)$ is the ordered pair $(x_1, x_2) \in \mathbb{R} \times \mathbb{R} = \mathbb{C}$. In this course the letter $\varpi$ is used only for this map.
 
-**The quarter turn.** The function $J : \mathbb{R}^2 \to \mathbb{R}^2$ with $Jx = (-x_2, x_1)$ is called the **rotation by a right angle** of $\mathbb{R}^2$. We also write $Jx$ for $J(x)$. In this course the letter $J$ is used only for this map; the Jordan block $J_p(\lambda)$ is a different symbol that always carries subscripts.
+**The quarter turn.** The function $J : \mathbb{R}^2 \to \mathbb{R}^2$ with $Jx = (-x_2, x_1)$ is called the **rotation by a right angle** of $\mathbb{R}^2$. We also write $Jx$ for $J(x)$. In this course the letter $J$ without subscripts, used as a map, is always this rotation; the Jordan block $J_p(\lambda)$ is a different symbol that always carries subscripts.
 
 The following hold, where $x$, $y \in \mathbb{R}^2$, $c$ and $\theta$ are real numbers and $z$ is a complex number.
 

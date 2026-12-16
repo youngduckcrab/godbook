@@ -9,7 +9,6 @@ requires: [language-of-math, analysis-intro, topology-intro, topology-2, homotop
 status: in-progress
 planned_units:
   - 공간 곡선의 기본정리
-  - 평면 곡선의 부호 곡률과 각 함수
   - 회전 지수 정리
   - 강볼록 곡선과 네 꼭짓점 정리
 ---
