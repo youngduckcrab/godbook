@@ -7,8 +7,7 @@ order: 21
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algebra, analysis-intro, linear-algebra-2, complex-numbers, polynomials-fields-and-galois, ring-theory-2, number-theory-3, analytic-number-theory-intro, field-theory-2, complex-linear-algebra, modules-over-euclidean-domains, representation-theory-of-finite-groups, group-theory-2, group-actions-and-sylow, number-theory-2]
 status: in-progress
-planned_units:
-  - 류수 계산과 실이차체의 가역원
+planned_units: []
 ---
 
 정수 $6$은 $2 \cdot 3$으로 쓰이지만, $\sqrt{-5}$를 붙인 수의 세계에서는 $(1 + \sqrt{-5})(1 - \sqrt{-5})$로도 쓰입니다. 정수의 소인수분해가 하나뿐이라는 사실이 이런 수의 세계에서는 깨질 수 있습니다. 대수적 정수론은 유리수에 대수적인 수를 붙인 체와 그 안의 "정수"를 연구하고, 깨진 유일 인수분해를 원소 대신 아이디얼에서 되살립니다. 이 강의는 그 가장 단순한 경우인 이차 수체, 곧 $\mathbb{Q}$에 $\sqrt{d}$ 하나를 붙인 체에서 이 이야기를 처음부터 끝까지 따라갑니다.
