@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, topology-intro, lebesgue-integration, discrete-probability, combinatorics-and-graphs, abstract-algebra]
 status: in-progress
 planned_units:
-  - 명제 논리의 완전성과 콤팩트성
   - 구조와 만족
   - 1차 논리의 자연연역과 건전성
   - 완전성 정리
