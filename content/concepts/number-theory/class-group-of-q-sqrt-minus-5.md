@@ -11,9 +11,9 @@ requires: [prime-number, maximal-and-prime-ideals, principal-ideal-domain, uniqu
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, Motivation 절 alg-NT/dedekind.tex:5–61, Example [Factoring 6 in the integers of ℚ(√−5)] :404–415, :438–462; Minkowski bound and class groups 장, Example [Ideal classes in ℚ(√−5)] alg-NT/classgrp.tex:39–48, example :598–611, problem [Korea national olympiad 2014] :1176–1197"
+    loc: "Unique factorization (finally!) 장, Motivation 절 alg-NT/dedekind.tex:5–62, Example [Factoring 6 in the integers of ℚ(√−5)] :404–417, :438–462; Minkowski bound and class groups 장, Example [Ideal classes in ℚ(√−5)] alg-NT/classgrp.tex:39–48, example :599–613, problem [Korea national olympiad 2014] :1176–1194"
     checked: original
-    note: "dedekind.tex 28–41행과 404–415행은 ℤ[√−5] 에서 (2) = p², (3) = q₁q₂, (1 + √−5) = pq₁, (1 − √−5) = pq₂ 라고 적는다(p = (1 + √−5, 2), q₁ = (1 + √−5, 3), q₂ = (1 − √−5, 3)). 이 항목의 (2)의 류 관계는 이 등식들에서 나온다. 452–462행은 p 가 주 아이디얼이 아님을 노름이 2 인 원소가 없다는 것으로 보인다. classgrp.tex 39–48행의 예는 (2, 1 + √−5) 가 주 아이디얼이 아니라고 적고 그 격자를 그림으로 보이며, 598–611행의 예는 q₁ = (3, 1 + √−5) 가 주 아이디얼이 아니라고 적는다. 1176–1197행의 문제의 풀이는 'Check that Cl_K has order two using the Minkowski bound' 라고만 적고 그 계산은 하지 않는다. 이 항목의 (1)–(3)이 그 계산을 상수 B_{−5} 로 한 것이다. 같은 풀이는 류군의 원소가 둘이므로 p 위의 두 소 아이디얼의 제곱이 주 아이디얼이라고 쓰고, 이 항목의 (4)의 'I² 은 주 아이디얼이다'가 같은 사실이다. 예시 'd = −5 에서 7 위의 소 아이디얼의 류'의 아이디얼 (7, 3 + √−5) 는 dedekind.tex 59–60행의 규칙 (p) = (p, c + √−5)(p, c − √−5) 에서 p = 7, c = 3 인 경우이다."
+    note: "dedekind.tex 36–41행과 404–417행은 ℤ[√−5] 에서 (2) = p², (3) = q₁q₂, (1 + √−5) = pq₁, (1 − √−5) = pq₂ 라고 적는다(p = (1 + √−5, 2), q₁ = (1 + √−5, 3), q₂ = (1 − √−5, 3)). 이 항목의 (2)의 류 관계는 이 등식들에서 나온다. 451–462행은 p 가 주 아이디얼이 아님을 노름이 2 인 원소가 없다는 것으로 보인다. classgrp.tex 39–48행의 예는 (2, 1 + √−5) 가 주 아이디얼이 아니라고 적고 그 격자를 그림으로 보이며, 599–613행의 예는 q₁ = (3, 1 + √−5) 가 주 아이디얼이 아니라고 적는다. 1176–1194행의 문제의 풀이는 'Check that Cl_K has order two using the Minkowski bound' 라고만 적고 그 계산은 하지 않는다. 이 항목의 (1)–(3)이 그 계산을 상수 B_{−5} 로 한 것이다. 같은 풀이는 류군의 원소가 둘이므로 p 위의 두 소 아이디얼의 제곱이 주 아이디얼이라고 쓰고, 이 항목의 (4)의 'I² 은 주 아이디얼이다'가 같은 사실이다. 예시 'd = −5 에서 7 위의 소 아이디얼의 류'의 아이디얼 (7, 3 + √−5) 는 dedekind.tex 59–60행의 규칙 (p) = (p, c + √−5)(p, c − √−5) 에서 p = 7, c = 3 인 경우이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 류군 계산의 아이디얼 등식과 노름 꼴 진술의 작은 경우를 다시 따졌다"

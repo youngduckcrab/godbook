@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Proposition 6.3.6 은 노름이 정수 B 이하인 정수 아이디얼이 유한 개라고 진술하고, Theorem 7.1.2 는 그것과 모든 류에 노름이 C_{r,s}·√|d_K| 이하인 정수 아이디얼이 있다는 것으로 류군 C_K 가 유한하다고 적는다. 이 항목의 (1)은 같은 길을 이차 수체에서 상수 B_d 로 간 것이고, 실수인 B_d 를 정수에 대한 명제에 넘기려고 바닥 ⌊B_d⌋ 를 쓴다. Lemma 7.3.1 은 Cl(K) 가 p ≤ B_K 인 소수 p 위에 놓인 소 아이디얼들로 생성된다고 진술하고, 증명에서 노름이 B_K 이하인 아이디얼을 소 아이디얼로 분해해 각 인수의 노름도 B_K 이하라고 적는다. 이 항목의 (2)는 같은 내용을 류의 곱으로 진술한 것이다. 예시 'd = −23 에서 류군을 만드는 소 아이디얼'은 Example 7.3.4 가 ℚ(√−6) 에서 상수 아래의 소수 2, 3 위의 소 아이디얼이 류군을 생성한다고 보이는 것과 같은 발상이다. 반례 'd = −1 에서 노름이 B_d 이하인 아이디얼의 개수와 류수'는 Example 7.3.2 가 ℚ(i) 에서 상수 8/π 아래에 노름이 2 인 (1 + i) 가 있지만 그것이 주 아이디얼이어서 류군이 자명하다고 보이는 것과 같은 대상이다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, The class group is finite 절, Corollary [Finiteness of class group] alg-NT/classgrp.tex:628–659; Computation of class numbers 절, definition :662–664, theorem :709–724, proposition :773–834"
+    loc: "Minkowski bound and class groups 장, The class group is finite 절, Corollary [Finiteness of class group] alg-NT/classgrp.tex:628–659; Computation of class numbers 절, definition :662–664, theorem :709–724, proposition :773–819"
     checked: original
-    note: "628–630행의 Corollary 는 류군이 늘 유한하다고 진술하고, 631–659행의 증명은 노름이 M_K 이하인 정수 아이디얼을 소 아이디얼의 곱으로 짓는다고 보고, 소수 (p) 위의 소 아이디얼의 노름이 p 이상이므로 그런 아이디얼이 유한 개라고 적는다. 662–664행은 Cl_K 의 위수를 class number 라 부른다. 이 항목의 이름 '류수'는 이것을 옮긴 것이다. 773–834행의 proposition 은 ℚ(√−17) 에서 M_K < 6 으로 두고 2, 3, 5 를 인수분해해 류군을 만드는 소 아이디얼을 찾는다. 예시 'd = −23 에서 류군을 만드는 소 아이디얼'은 같은 발상이다. 709–724행의 theorem 은 ℚ(i) 에서 M_K < 2 이므로 노름 1 인 아이디얼만 보면 된다고 적는다."
+    note: "628–630행의 Corollary 는 류군이 늘 유한하다고 진술하고, 631–659행의 증명은 노름이 M_K 이하인 정수 아이디얼을 소 아이디얼의 곱으로 짓는다고 보고, 소수 (p) 위의 소 아이디얼의 노름이 p 이상이므로 그런 아이디얼이 유한 개라고 적는다. 662–664행은 Cl_K 의 위수를 class number 라 부른다. 이 항목의 이름 '류수'는 이것을 옮긴 것이다. 773–819행의 proposition 과 그 증명은 ℚ(√−17) 에서 M_K < 6 으로 두고 2, 3, 5 를 인수분해해 류군을 만드는 소 아이디얼을 찾는다. 예시 'd = −23 에서 류군을 만드는 소 아이디얼'은 같은 발상이다. 709–724행의 theorem 은 ℚ(i) 에서 M_K < 2 이므로 노름 1 인 아이디얼만 보면 된다고 적는다. 반례 'd = −1 에서 노름이 B_d 이하인 아이디얼의 개수와 류수'는 같은 체를 상수 B_{−1} = 2 로 본 것이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 열다섯 d 의 어림과 증인 원소를 다시 따졌다"

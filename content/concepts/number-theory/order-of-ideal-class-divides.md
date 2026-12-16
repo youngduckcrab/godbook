@@ -11,9 +11,9 @@ requires: [greatest-common-divisor, common-divisor-divides-gcd, group, power-in-
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, The factoring algorithm 절, example alg-NT/dedekind.tex:404–417, :451–462; Minkowski bound and class groups 장, Computation of class numbers 절, proposition alg-NT/classgrp.tex:773–834; 문제 절, problem :1176–1193, problem :1196–1209"
+    loc: "Unique factorization (finally!) 장, The factoring algorithm 절, example alg-NT/dedekind.tex:404–417, :451–462; Minkowski bound and class groups 장, Computation of class numbers 절, proposition alg-NT/classgrp.tex:773–819; 문제 절, problem :1176–1194, problem :1196–1208"
     checked: original
-    note: "1196–1209행의 문제는 영이 아닌 소 아이디얼 𝔭 마다 그 아이디얼에만 드는 원소를 찾으라는 것이고, 힌트와 풀이는 𝔭ⁿ 이 주 아이디얼인 양의 정수 n 을 잡으라고 하며 예로 n = |Cl_K| 를 든다. 이 항목의 (2)는 그 사실을 이차 수체에서 모든 {0} 이 아닌 아이디얼에 대해 진술한 것이다. 773–834행의 proposition 은 ℚ(√−17) 에서 𝔭² = (2) 이고 𝔭 가 주 아이디얼이 아니므로 [𝔭] 의 위수가 2 라 하고, 라그랑주 정리로 류군의 위수가 2 이거나 4 라고 적는다. 이 항목의 (1)과 같은 생각이다. 1176–1193행의 문제(Korea 2014)의 풀이는 ℚ(√−5) 의 류군의 위수가 2 이므로 𝔭₁², 𝔭₂² 가 주 아이디얼이라고 적는다. dedekind.tex 404–417행과 451–462행은 ℤ[√−5] 에서 (2) = 𝔭² 이고 𝔭 가 주 아이디얼이 아니라고 보인다. 예시 'd = −5 에서 위수가 2 인 류'는 같은 대상에서 위수가 2 임을 보인 것이다."
+    note: "1196–1208행의 문제는 영이 아닌 소 아이디얼 𝔭 마다 그 아이디얼에만 드는 원소를 찾으라는 것이고, 힌트와 풀이는 𝔭ⁿ 이 주 아이디얼인 양의 정수 n 을 잡으라고 하며 예로 n = |Cl_K| 를 든다. 이 항목의 (2)는 그 사실을 이차 수체에서 모든 {0} 이 아닌 아이디얼에 대해 진술한 것이다. 773–819행의 proposition 의 증명은 ℚ(√−17) 에서 𝔭² = (2) 이고 𝔭 가 주 아이디얼이 아니므로 [𝔭] 의 위수가 2 라 하고, 라그랑주 정리로 류군의 위수가 2 이거나 4 라고 적는다. 이 항목의 (1)과 같은 생각이다. 1176–1194행의 문제(Korea 2014)의 풀이는 ℚ(√−5) 의 류군의 위수가 2 이므로 𝔭₁², 𝔭₂² 가 주 아이디얼이라고 적는다. dedekind.tex 404–417행과 451–462행은 ℤ[√−5] 에서 (2) = 𝔭² 이고 𝔭 가 주 아이디얼이 아니라고 보인다. 예시 'd = −5 에서 위수가 2 인 류'는 같은 대상에서 위수가 2 임을 보인 것이다."
   - ref: stein-algebraic-number-theory
     loc: "7.1절, Example 7.1.4, p.78–79; 7.3절, Example 7.3.4, p.85; 12.1절, Theorem 12.1.1 의 증명의 개요, p.128–129"
     checked: original

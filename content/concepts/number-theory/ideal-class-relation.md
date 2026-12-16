@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Definition 7.1.1 은 류군 C_K 를 분수 아이디얼의 군을 주 분수 아이디얼 (a) (a ∈ K) 의 부분군으로 나눈 몫군으로 정의한다. 이 항목은 분수 아이디얼을 두지 않고, 정수환의 {0} 이 아닌 아이디얼 위의 관계 αI = βJ (α, β 는 정수환의 0 이 아닌 원소) 로 같은 구분을 정한다. Example 7.1.4 는 ℚ(√10) 에서 α = (4 + √10)/(2 + √10) = (1 + √10)/3 으로 (3, 2 + √10)·(α) = (3, 4 + √10) 이라 적어 두 아이디얼이 같은 류에 든다고 보인다. 이 α 는 정수환의 원소가 아니고, 이 항목의 꼴로 옮기면 (1 + √10)·(3, 2 + √10) = 3·(3, 4 + √10) 이다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, The class group 절, alg-NT/classgrp.tex:15–38, example :39–78; The class group is finite 절, ques :593–597"
+    loc: "Minkowski bound and class groups 장, The class group 절, alg-NT/classgrp.tex:15–38, example :39–78; The class group is finite 절, ques :593–597; Unique factorization (finally!) 장, The factoring algorithm 절, Example [Factoring 6 in the integers of ℚ(√−5)] alg-NT/dedekind.tex:404–417"
     checked: original
-    note: "17–31행은 분수 아이디얼의 곱셈군 J_K 를 주 분수 아이디얼의 군 P_K 로 나눈 몫 Cl_K = J_K/P_K 를 정의하고, 30–33행의 moral 은 이것을 '영이 아닌 분수 아이디얼을 K 의 상수배로 같게 본 것'이라 적는다. 이 항목의 관계 αI = βJ 는 그 상수배를 정수 아이디얼과 정수환의 원소만으로 적은 꼴이다. 593–597행의 ques 는 (α)·a⁻¹ = (β)·b⁻¹ 이면 어떤 γ ∈ K 로 a = (γ)b 임을 확인하라고 한다. 39–78행의 example(제목 Ideal classes in ℚ(√−5))은 ℚ(√−5) 에서 (2, 1 + √−5) 가 주 아이디얼이 아니라고 적고 그 격자를 그림으로 보인다. 이 항목의 반례 'd = −5 에서 𝒪 와 동치가 아닌 아이디얼' 의 P 가 같은 아이디얼이다."
+    note: "17–31행은 분수 아이디얼의 곱셈군 J_K 를 주 분수 아이디얼의 군 P_K 로 나눈 몫 Cl_K = J_K/P_K 를 정의하고, 30–33행의 moral 은 이것을 '영이 아닌 분수 아이디얼을 K 의 상수배로 같게 본 것'이라 적는다. 이 항목의 관계 αI = βJ 는 그 상수배를 정수 아이디얼과 정수환의 원소만으로 적은 꼴이다. 593–597행의 ques 는 (α)·a⁻¹ = (β)·b⁻¹ 이면 어떤 γ ∈ K 로 a = (γ)b 임을 확인하라고 한다. 39–78행의 example(제목 Ideal classes in ℚ(√−5))은 ℚ(√−5) 에서 (2, 1 + √−5) 가 주 아이디얼이 아니라고 적고 그 격자를 그림으로 보인다. 이 항목의 반례 'd = −5 에서 𝒪 와 동치가 아닌 아이디얼' 의 P 가 같은 아이디얼이다. dedekind.tex 404–417행의 example 은 ℚ(√−5) 에서 𝔭 = (1 + √−5, 2), 𝔮₁ = (1 + √−5, 3) 으로 두고 (2) = 𝔭², (1 + √−5) = 𝔭𝔮₁ 이라 적는다. 예시 'd = −5 에서 노름이 다른 두 동치인 아이디얼'의 P, Q 가 이 𝔭, 𝔮₁ 이고, 예시는 이 두 등식으로 (1 + √−5)P = ι(2)Q 를 얻는다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 비둘기집 어림의 증명 단계와 상수를 다시 따졌다"

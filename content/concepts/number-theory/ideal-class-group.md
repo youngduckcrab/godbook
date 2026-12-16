@@ -11,13 +11,13 @@ requires: [equivalence-class, equivalence-classes-equal-iff-related, ideals-of-q
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "7.1절, Definition 7.1.1, p.77; Example 7.1.3, Example 7.1.4, p.78–79; 7.3절, Example 7.3.4, p.85"
+    loc: "3.1절, Example 3.1.7, p.43–44; 7.1절, Definition 7.1.1, p.77; Example 7.1.3, Example 7.1.4, p.78–79; 7.3절, Example 7.3.4, p.85; 20장 Exercises, 연습문제 43, p.208"
     checked: original
-    note: "Definition 7.1.1 은 류군 C_K 를 분수 아이디얼의 군을 주 분수 아이디얼의 부분군으로 나눈 몫으로 정의하고, 그 뒤 문단은 완전열 0 → O_K^* → K^* → Div(O_K) → C_K → 0 을 적는다. 이 항목은 분수 아이디얼 없이 정수환의 {0} 이 아닌 아이디얼의 몫집합으로 정의하므로, 군이 된다는 것(특히 역원)을 따로 증명한다. Example 7.1.3 은 ℚ(i) 에서 '모든 아이디얼이 주 아이디얼이므로 C_K 는 자명하다'고 적고, 이것은 (2)의 한 방향을 쓴 것이다. Example 7.1.4 는 ℚ(√10) 에서 (2, √10) 의 제곱이 주 아이디얼 2O_K 이므로 그 류의 위수가 2 라고 적는다. Example 7.3.4 는 ℚ(√−6) 에서 p₂ = (2, √−6), p₃ = (3, √−6) 의 제곱이 2O_K, 3O_K 이므로 두 류의 위수가 2 를 나누고, 곱 p₂·p₃ = (√−6) 이 주 아이디얼이므로 두 류가 같다고 적는다. 이 항목의 예 'd = −5 에서 위수가 2 인 류' 는 d = −5 의 P 에서 P² 가 주 아이디얼임을 보이고, P 와 Q 의 류를 Pσ₋₅(Q) 가 주 아이디얼인지로 비교한다."
+    note: "Definition 7.1.1 은 류군 C_K 를 분수 아이디얼의 군을 주 분수 아이디얼의 부분군으로 나눈 몫으로 정의하고, 그 뒤 문단은 완전열 0 → O_K^* → K^* → Div(O_K) → C_K → 0 을 적는다. 이 항목은 분수 아이디얼 없이 정수환의 {0} 이 아닌 아이디얼의 몫집합으로 정의하므로, 군이 된다는 것(특히 역원)을 따로 증명한다. Example 7.1.3 은 ℚ(i) 에서 '모든 아이디얼이 주 아이디얼이므로 C_K 는 자명하다'고 적고, 이것은 (2)의 한 방향을 쓴 것이다. Example 7.1.4 는 ℚ(√10) 에서 (2, √10) 의 제곱이 주 아이디얼 2O_K 이므로 그 류의 위수가 2 라고 적는다. Example 7.3.4 는 ℚ(√−6) 에서 p₂ = (2, √−6), p₃ = (3, √−6) 의 제곱이 2O_K, 3O_K 이므로 두 류의 위수가 2 를 나누고, 곱 p₂·p₃ = (√−6) 이 주 아이디얼이므로 두 류가 같다고 적는다. 이 항목의 예 'd = −5 에서 위수가 2 인 류' 는 d = −5 의 P 에서 P² 가 주 아이디얼임을 보이고, P 와 Q 의 류를 Pσ₋₅(Q) 가 주 아이디얼인지로 비교한다. Example 3.1.7 은 Sage 로 ℚ(√−23)(a² = −23) 에서 I = (2, a/2 − 1/2), J = I² = (4, a/2 + 3/2) 를 두고 I·J = (−a/2 − 3/2) 라고 출력한다. 이 I 는 반례 'd = −23 에서 켤레 아이디얼과 다른 류에 드는 아이디얼'의 σ₋₂₃(I)(표준 기저 (2, 1, 1))와 같은 아이디얼이다. 연습문제 43 은 ℚ(√−23) 의 류군을 Gal(K/ℚ) 위의 가군으로 보고 H⁰ 와 H¹ 을 구하라고 한다. 같은 체의 류군 위의 켤레의 작용을 다룬다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, 머리글 alg-NT/classgrp.tex:5–9; The class group 절, :15–38, :82–83; Lemma [Ideals divide their norms] 뒤 문단 :767–770; Computation of class numbers 절, Remark :665–667"
+    loc: "Minkowski bound and class groups 장, 머리글 alg-NT/classgrp.tex:5–9; The class group 절, :15–38, :80–81; Lemma [Ideals divide their norms] 뒤 문단 :767–770; Computation of class numbers 절, Remark :665–667"
     checked: original
-    note: "17–31행은 Cl_K = J_K/P_K 를 정의하고 이것을 class group 또는 ideal class group 이라 부르며 그 원소를 class 라 부른다. 이 항목의 이름 '아이디얼 류군'과 '아이디얼 류'는 이것을 옮긴 것이다. 8–9행과 82–83행은 모든 아이디얼이 주 아이디얼이면 Cl_K 가 자명하다고 적고, 9행은 류군이 자명하면 O_K 가 PID 라고 적는다. 665–667행의 Remark 는 Cl_K = 1 이면 O_K 가 PID 이고 UFD 라고 적는다. 이 항목의 (2)는 이 두 방향을 이차 수체에서 진술한 것이다. 767–770행은 갈루아 확대이면 Gal(K/ℚ) 의 원소 σ 에 대한 σ(b) 의 곱이 (n) 이라고 적는다. 이 항목이 [I] 의 역원을 [σ_d(I)] 로 보이는 근거 Iσ_d(I) = ι(n)𝒪_d 는 그 등식의 이차 수체판이다."
+    note: "17–31행은 Cl_K = J_K/P_K 를 정의하고 이것을 class group 또는 ideal class group 이라 부르며 그 원소를 class 라 부른다. 이 항목의 이름 '아이디얼 류군'과 '아이디얼 류'는 이것을 옮긴 것이다. 80–81행은 모든 아이디얼이 주 아이디얼이면 Cl_K 가 자명하다고 적고, 7–9행은 류군이 O_K 가 PID 에서 얼마나 먼지를 잰다고 하며 류군이 자명하면 O_K 가 PID 라고 적는다. 665–667행의 Remark 는 Cl_K = 1 이면 O_K 가 PID 이고 UFD 라고 적는다. 이 항목의 (2)는 이 두 방향을 이차 수체에서 진술한 것이다. 767–770행은 갈루아 확대이면 Gal(K/ℚ) 의 원소 σ 에 대한 σ(b) 의 곱이 (n) 이라고 적는다. 이 항목이 [I] 의 역원을 [σ_d(I)] 로 보이는 근거 Iσ_d(I) = ι(n)𝒪_d 는 그 등식의 이차 수체판이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 비둘기집 어림의 증명 단계와 상수를 다시 따졌다"

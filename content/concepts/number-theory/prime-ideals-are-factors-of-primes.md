@@ -11,9 +11,9 @@ requires: [prime-number, ideal, product-of-ideals, maximal-and-prime-ideals, pro
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, Dedekind domains 절, Theorem [Important: prime ideals divide rational primes] alg-NT/dedekind.tex:233–240, 증명 :252–278"
+    loc: "Unique factorization (finally!) 장, Dedekind domains 절, Theorem [Important: prime ideals divide rational primes] alg-NT/dedekind.tex:234–240, 그 뒤 문단 :241–244, 증명 :251–275"
     checked: original
-    note: "233–240행의 정리는 정수환의 영이 아닌 소 아이디얼 𝔭 가 유리 소수 p 를 품고 극대라고 진술한다. 이 항목은 그 p 를 이차 수체의 정수환의 소 아이디얼의 (1)의 'P 아래의 소수'로 두고, 𝔭 가 (p) 의 소 아이디얼 분해의 항이라는 것까지 진술한다. 출처의 증명(252–278행)은 𝔭 의 0 이 아닌 원소의 노름이 𝔭 에 든다는 것으로 정수를 얻어 그 가운데 가장 작은 양의 정수가 소수임을 보이고, 극대성은 O_K/𝔭 가 유한한 정역이라는 것으로 보인다. 이 항목의 증명은 이차 수체의 정수환의 소 아이디얼의 (2)로 ι(p)𝒪_d ⊆ Q 를 얻고 소 아이디얼 분해의 유일성의 (3)(분해를 품는 소 아이디얼은 그 항이다)을 쓴다."
+    note: "234–240행의 정리는 정수환의 영이 아닌 소 아이디얼 𝔭 가 유리 소수 p 를 품고 극대라고 진술한다. 이 항목은 그 p 를 이차 수체의 정수환의 소 아이디얼의 (1)의 'P 아래의 소수'로 두고, 𝔭 가 (p) 의 소 아이디얼 분해의 항이라는 것까지 진술한다. 출처의 증명(251–275행)은 𝔭 의 0 이 아닌 원소의 노름이 𝔭 에 든다는 것으로 정수를 얻어 그 가운데 가장 작은 양의 정수가 소수임을 보이고, 극대성은 O_K/𝔭 가 유한한 정역이라는 것으로 보인다. 이 항목의 증명은 이차 수체의 정수환의 소 아이디얼의 (2)로 ι(p)𝒪_d ⊆ Q 를 얻고 소 아이디얼 분해의 유일성의 (3)(분해를 품는 소 아이디얼은 그 항이다)을 쓴다. 241–244행은 정리의 예로 ℤ[i] 의 (2 + i) 에서 p = 5 라고 적는다. 예시 'd = −1 에서 노름이 10 이하인 소 아이디얼'의 5 위의 두 소 아이디얼 가운데 아이디얼 (5, i − 3) 은 2 + i = (i − 3) + 5 를 품고 노름이 5 이므로 (2 + i) 와 같은 아이디얼이고, 확인 질문 '$d = -1$에서 아이디얼 $(5, i - 3)$과 아이디얼 $(5, i + 2)$는 같은가?'의 아이디얼도 같은 것이다."
   - ref: stein-algebraic-number-theory
     loc: "7.3절 More About Computing Class Groups, 첫 문단, Lemma 7.3.1 과 그 증명, 뒤의 계산 순서 1, p.84"
     checked: original
