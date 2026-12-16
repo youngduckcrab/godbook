@@ -11,13 +11,13 @@ requires: [interval, real-valued-function, function-composition, inverse-functio
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "1 Definitions, C Parametrized curves, p.12, curves.tex:109–127; 2 Length, D Arc-length parametrization, p.19–20, length-new.tex:216–283"
+    loc: "1 Definitions, C Parametrized curves, p.12, curves.tex:109–127; 2 Length, D Arc-length parametrization, p.19–20, length-new.tex:216–273"
     checked: original
     note: "출처는 원이나 구간 사이의 연속인 전사 τ 가 모든 점의 역상이 연결일 때 monotone 이라 하고, γ₁ = γ₂ ∘ τ 이면 γ₂ 가 γ₁ 의 reparametrization 이라 한다(p.12). 각주에서 이 관계는 대칭이 아니어서 동치관계가 아니며, 보통은 그것을 품는 가장 작은 동치관계로 넓힌다고 적는다. 이 항목은 다시 매기는 함수를 전단사이고 도함수가 0 이 되지 않는 k번 연속미분가능한 함수로 좁혀, (3)에서 그 관계가 대칭이고 동치관계의 세 조건을 만족함을 증명한다. 출처 2장 D(p.20)는 'We will be interested in the properties of curves that are invariant under reparametrizations' 라고 적는다. '다시 매긴 곡선', '끝점을 지키는', '끝점을 맞바꾸는' 은 벡터 미적분의 곡선의 다시 매기기의 낱말이다."
   - ref: lebl-basic-analysis-2
-    loc: "9.2절 Path integrals, 9.2.1소절 Piecewise smooth paths, Definition 9.2.5 와 그 뒤 문단 (p.73)"
+    loc: "9.2절 Path integrals, 9.2.1소절 Piecewise smooth paths, Example 9.2.4 (p.73), Definition 9.2.5 와 그 뒤 문단 (p.73)"
     checked: original
-    note: "출처 Definition 9.2.5 는 매끄러운 경로 γ : [a, b] → ℝⁿ 과, 연속미분가능하고 전단사이며 모든 점에서 h′(t) ≠ 0 인 h : [c, d] → [a, b] 의 합성 γ ∘ h 를 smooth reparametrization 이라 하고, h 가 순증가이면 'preserve orientation', 그렇지 않으면 'reverse orientation' 이라 하며, 다시 매긴 경로의 상이 원래 경로의 상과 같다고 적는다((2)의 (i)의 상에 대한 문장과 같다). 이 항목의 '1번 연속미분가능한 가역 다시 매기기'는 닫힌구간에서 그 h 와 같은 조건이고, (5)가 '방향을 지키는'·'방향을 뒤집는'이 끝점을 지키는 것·맞바꾸는 것과 같다는 것을 보인다."
+    note: "출처 Definition 9.2.5 는 매끄러운 경로 γ : [a, b] → ℝⁿ 과, 연속미분가능하고 전단사이며 모든 점에서 h′(t) ≠ 0 인 h : [c, d] → [a, b] 의 합성 γ ∘ h 를 smooth reparametrization 이라 하고, h 가 순증가이면 'preserve orientation', 그렇지 않으면 'reverse orientation' 이라 하며, 다시 매긴 경로의 상이 원래 경로의 상과 같다고 적는다((2)의 (i)의 상에 대한 문장과 같다). 이 항목의 '1번 연속미분가능한 가역 다시 매기기'는 닫힌구간에서 그 h 와 같은 조건이고, (5)가 '방향을 지키는'·'방향을 뒤집는'이 끝점을 지키는 것·맞바꾸는 것과 같다는 것을 보인다. Example 9.2.4(p.73)는 [0, 1] 을 [a, b] 로 보내는 일차함수 t ↦ (1 − t)a + tb 로 그래프 경로를 다시 매기며, (6)의 일차함수 ms + c 와 예 '직선을 두 빠르기로 지나기'의 h(s) = 3s + 1 과 같은 꼴의 다시 매기기이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인. 단원 글의 거짓 문장 하나와 근거 없던 반례 문장을 고치고 출처 Semisolutions 2.12 의 오식을 메모에 적음"

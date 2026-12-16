@@ -11,7 +11,7 @@ requires: [mathematical-induction, real-number-arithmetic, inner-product-space, 
 proof: full
 sources:
   - ref: hefferon-linear-algebra
-    loc: "4장 Determinants, I Definition, I.1 Exploration 의 연습문제(cross product 의 정의와 그 답), src/det/det1.tex:815–857"
+    loc: "4장 Determinants, I Definition, I.1 Exploration 의 연습문제(cross product 의 정의와 그 답), src/det/det1.tex:815–858"
     checked: original
     note: "출처는 이 연습문제에서 ℝ³ 의 두 벡터의 cross product 를 첫 행이 표준기저 e₁, e₂, e₃ 이고 둘째·셋째 행이 x, y 의 성분인 형식적 행렬식으로 정의하고, 두 벡터 각각에 수직임을 보이라고 한다. 답은 그 행렬식을 (x₂y₃ − x₃y₂)e₁ + (x₃y₁ − x₁y₃)e₂ + (x₁y₂ − x₂y₁)e₃ 로 풀어 적고 x 와의 내적, y 와의 내적이 0 임을 성분으로 계산한다. 이 항목의 정의는 이 답의 성분 식과 같고, 성분이 벡터인 행렬의 행렬식을 쓰지 않으려고 성분으로 직접 정의한다. (3)이 이 연습문제의 내용이고, 이 항목은 (2)의 행렬식 꼴에서 같은 두 열로 보인다."
   - ref: treil-linear-algebra-done-wrong
@@ -19,7 +19,7 @@ sources:
     checked: original
     note: "출처는 ℝ³ 의 정규직교 기저 v₁, v₂, v₃ 을 열로 둔 행렬 U 가 직교행렬이고 det U = 1 일 때 회전이라고 적고(p.194), 두 기저가 같은 방향인 것을 기저 바꾸기 행렬의 행렬식이 양수인 것으로 정의하며 표준기저를 양의 방향으로 둔다(6.2, p.194). (2)와 (5)의 det[x y (x × y)] > 0 은 이 정의로 x, y, x × y 가 표준기저와 같은 방향이라는 뜻이다. 출처는 오른손 규칙을 방향을 정하는 규칙의 예로 든다(p.194)."
   - ref: petrunin-curves-and-surfaces
-    loc: "3 Curvature, C Tangent indicatrix, Exercise 3.5, p.30, curve-curvature-new.tex:85–101; 5 Torsion, A Frenet frame, p.47, torsion-new.tex:24–29; Exercise 5.2, 5.5, p.49, torsion-new.tex:154–157, 170–179; 8 Definitions, F Local parametrizations, p.78, surfaces-def.tex:121–124; 9 First-order structure, D Differential of map, p.86, first-order.tex:216–224; F Normal vector and orientation, pp.88–89, first-order.tex:335–340; Semisolutions 5.2, p.190, sol-new.tex:717–721"
+    loc: "3 Curvature, C Tangent indicatrix, Exercise 3.5, p.30, curve-curvature-new.tex:86–102; 5 Torsion, A Frenet frame, p.47, torsion-new.tex:24–29; Exercise 5.2, 5.5, p.49, torsion-new.tex:154–157, 172–181; 8 Definitions, F Local parametrizations, p.78, surfaces-def.tex:121–124; 9 First-order structure, D Differential of map, p.86, first-order.tex:216–224; F Normal vector and orientation, pp.88–89, first-order.tex:335–340; Semisolutions 5.2, p.190, sol-new.tex:717–722"
     checked: original
     note: "출처는 외적을 정의하지 않고 쓴다. Exercise 3.5(b)(p.30)는 곡률을 |γ″ × γ′|/|γ′|³ 로 적으며 '× denotes the vector product (also known as cross product)' 라고 덧붙인다(curve-curvature-new.tex:98–99). 5A(p.47)는 t ⊥ n 이므로 b = t × n 이 단위 벡터라고 하는데, 이것은 이 항목의 (4)(라그랑주 항등식)로 ⟨t, n⟩ = 0 일 때 나오는 것이다. Exercise 5.2(p.49)는 b = t × n 을 미분하라고 하고, 그 풀이(Semisolutions, p.190)는 'By the product rule' 로 b′ = t′ × n + t × n′ 을 적는데, 이것이 (7)의 (iii)이다. Exercise 5.5(p.49)는 b 와 열률을 γ′ × γ″ 로 나타내라고 한다. 8F(p.78)는 s_u, s_v 가 일차독립인 것을 'equivalently s_u × s_v ≠ 0' 이라고 바꿔 말하고, 9F(pp.88–89)는 s_u, s_v 가 일차독립이므로 vector product 가 0 이 아니고 접평면에 수직이라고 하는데, 각각 (5)와 (3)에 해당한다. 9D(p.86)는 jac s = |s_v × s_u| = √(⟨s_u, s_u⟩⟨s_v, s_v⟩ − ⟨s_u, s_v⟩²) 를 적는데, 근호 안이 (4)의 오른쪽과 같은 식이다."
 status: reviewed

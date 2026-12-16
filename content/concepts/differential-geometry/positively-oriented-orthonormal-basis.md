@@ -17,7 +17,7 @@ sources:
   - ref: hefferon-linear-algebra
     loc: "4장 Determinants, II Geometry of Determinants, II.1 Determinants as Size Functions, Remark re:PropertyTwoGivesSign, src/det/det2.tex:150–175; 같은 절의 연습문제 exer:BasisOrient 와 그 답, src/det/det2.tex:866–953"
     checked: original
-    note: "출처의 Remark 는 두 열을 맞바꾸면 행렬식의 부호가 바뀌는 것을 상자의 orientation(sense)으로 설명한다. 연습문제 exer:BasisOrient 의 답은 좌표축 위의 단위벡터로 만든 순서 있는 기저에서 행렬식이 +1 이면 positive orientation, −1 이면 negative orientation 이라 부르고, ℝ³ 에서는 그런 기저 48 개 가운데 반이 표준기저처럼 양의 방향이며 양의 방향을 'right hand orientation' 이라고도 부른다고 적는다. 이 항목의 정의는 이 답의 '행렬식이 +1' 을 정규직교 기저 전체로 넓힌 것이다. 반례 '순서를 바꾼 표준기저' 의 e₂, e₁, e₃ 은 출처가 세는 48 개의 기저 가운데 하나이다."
+    note: "출처의 Remark 는 두 열을 맞바꾸면 행렬식의 부호가 바뀌는 것을 상자의 orientation(sense)으로 설명한다. 연습문제 exer:BasisOrient 의 답은 좌표축 위의 단위벡터로 만든 순서 있는 기저에서 행렬식이 +1 이면 positive orientation, −1 이면 negative orientation 이라 부르고, ℝ³ 에서는 그런 기저 48 개 가운데 반이 표준기저처럼 양의 방향이며 양의 방향을 'right hand orientation' 이라고도 부른다고 적는다. 이 항목의 정의는 이 답의 '행렬식이 +1' 을 정규직교 기저 전체로 넓힌 것이다. 반례 '순서를 바꾼 표준기저' 의 e₂, e₁, e₃ 은 출처가 세는 48 개의 기저 가운데 하나이다. 확인 질문 '$e_3, e_1, e_2$는 양의 방향 정규직교 기저인가?'의 e₃, e₁, e₂ 도 그 48 개 가운데 하나이고, 출처의 답이 양의 방향이라고 세는 반에 든다."
   - ref: petrunin-curves-and-surfaces
     loc: "5 Torsion, A Frenet frame, p.47, torsion-new.tex:24–29; F Fundamental theorem of space curves, Theorem 5.14 의 증명, p.52, torsion-new.tex:306, 393"
     checked: original
