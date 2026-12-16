@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, topology-2, homotopy-and-fundamental-group, riemann-integral, series-and-power-series, linear-algebra, linear-algebra-2, linear-algebra-3, complex-numbers, complex-analysis, fourier-series, multivariable-analysis, multivariable-analysis-2, vector-calculus, ordinary-differential-equations]
 status: in-progress
 planned_units:
-  - ℝ³ 의 외적과 프레네 틀
   - 공간 곡선의 기본정리
   - 평면 곡선의 부호 곡률과 각 함수
   - 회전 지수 정리
