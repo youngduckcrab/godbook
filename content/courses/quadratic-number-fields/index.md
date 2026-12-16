@@ -5,10 +5,9 @@ summary: ℚ 에 제곱 인수가 없는 정수 d 의 제곱근 √d 를 붙인 
 level: undergrad
 order: 21
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algebra, analysis-intro, linear-algebra-2, complex-numbers, polynomials-fields-and-galois, ring-theory-2, number-theory-3, analytic-number-theory-intro, field-theory-2, complex-linear-algebra, modules-over-euclidean-domains, representation-theory-of-finite-groups, group-theory-2, group-actions-and-sylow]
+requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algebra, analysis-intro, linear-algebra-2, complex-numbers, polynomials-fields-and-galois, ring-theory-2, number-theory-3, analytic-number-theory-intro, field-theory-2, complex-linear-algebra, modules-over-euclidean-domains, representation-theory-of-finite-groups, group-theory-2, group-actions-and-sylow, number-theory-2]
 status: in-progress
 planned_units:
-  - 소수의 분해
   - 아이디얼 류군
   - 류수 계산과 실이차체의 가역원
 ---
