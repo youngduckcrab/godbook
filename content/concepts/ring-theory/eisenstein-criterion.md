@@ -1,7 +1,7 @@
 ---
 title: 아이젠슈타인 판정법
 title_en: Eisenstein's Criterion
-aliases: [아이젠슈타인의 판정법, Eisenstein criterion, 원분다항식의 기약성]
+aliases: [아이젠슈타인의 판정법, Eisenstein criterion, 소수 번째 원분다항식의 기약성]
 kind: theorem
 field: ring-theory
 msc: ["12E05", "11R09"]

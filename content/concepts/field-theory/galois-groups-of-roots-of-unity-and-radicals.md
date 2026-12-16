@@ -1,7 +1,7 @@
 ---
 title: 거듭제곱근을 붙인 확대의 갈루아 군
 title_en: Galois Groups of Extensions by Roots of Unity and by Radicals
-aliases: [1 의 거듭제곱근을 붙인 체, 원분체의 갈루아 군, Xⁿ − b 의 갈루아 군, Galois group of x^n - a, cyclotomic extension]
+aliases: [1 의 거듭제곱근을 붙인 체, 1 의 n제곱근을 붙인 체의 자기동형군, Xⁿ − b 의 갈루아 군, Galois group of x^n - a]
 kind: theorem
 field: field-theory
 msc: ["12F10"]

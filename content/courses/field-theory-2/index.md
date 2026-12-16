@@ -5,13 +5,12 @@ summary: 복소평면에서 자와 컴퍼스로 작도할 수 있는 점을 정�
 level: undergrad
 order: 16
 track: 대수
-requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, complex-numbers, number-theory-2, group-theory-2, ring-theory-2, combinatorics-and-graphs]
+requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, complex-numbers, number-theory-2, group-theory-2, ring-theory-2, combinatorics-and-graphs, analytic-number-theory-intro]
 status: in-progress
 planned_units:
   - 작도할 수 있는 점
   - 작도할 수 있는 수의 체
   - 세 가지 작도 문제
-  - 원분다항식
   - 원분체와 갈루아 군
   - 가우스–방첼
   - 원시원 정리
