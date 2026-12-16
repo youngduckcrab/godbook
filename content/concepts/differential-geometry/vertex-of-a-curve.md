@@ -17,7 +17,7 @@ sources:
   - ref: deturck-four-vertex-theorem
     loc: "Abstract, p.1; I. Why is the Four Vertex Theorem true?, 1. A simple construction, p.3"
     checked: original
-    note: "초록은 vertex 를 곡률이 극대나 극소가 되는 점(points where the curvature has a local maximum or local minimum)으로 설명한다. 이 항목의 정의(도함수가 0)는 출처 Petrunin 의 정의를 따른 것이고, 극대나 극소가 되는 안쪽 점이 꼭짓점이라는 것은 (2)이다. 예 '같은 점을 두 번 지나는 곡선에서는 시각마다 따로 센다'의 리마송은 1. A simple construction(p.3)의 극좌표 곡선 r = −1 − 2 sin θ 를 회전한 것과 같은 곡선이고, 그 글은 곡률의 최솟값 5/9 와 최댓값 3 을 적는다."
+    note: "초록은 vertex 를 곡률이 극대나 극소가 되는 점(points where the curvature has a local maximum or local minimum)으로 설명한다. 이 항목의 정의(도함수가 0)는 출처 Petrunin 의 정의를 따른 것이고, 극대나 극소가 되는 안쪽 점이 꼭짓점이라는 것은 (2)이다. 예 '같은 점을 두 번 지나는 곡선에서는 시각마다 따로 센다'의 리마송은 1. A simple construction(p.3)의 극좌표 곡선 r = −1 − 2 sin θ 를 회전한 것과 같은 곡선이고, 그 글은 곡률의 최솟값 5/9 와 최댓값 3 을 적는다. (5)의 k_γ(0) = 5/9, k_γ(π) = 3 이 같은 두 값이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 네 꼭짓점 정리 증명을 통독했다"

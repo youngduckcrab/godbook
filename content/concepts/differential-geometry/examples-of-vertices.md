@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, cosine-and-sine, d
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "7 Supporting curves, F Four-vertex theorem, p.71, supporting-curves.tex:405–413, 425–428"
+    loc: "7 Supporting curves, F Four-vertex theorem, p.71, supporting-curves.tex:405–417, 425–428"
     checked: original
-    note: "출처 p.71 의 그림은 꼭짓점을 표시한 두 곡선을 보이고, 본문은 첫째 곡선이 자기 자신과 한 번 만나고 꼭짓점이 정확히 둘이며 둘째 곡선은 자기 자신과 만나지 않고 꼭짓점이 정확히 넷이라고 적는다. (3)의 리마송이 첫째 곡선과, (2)의 타원이 둘째 곡선과 같은 모양이다. 같은 쪽은 원의 모든 점이 꼭짓점이라고 적는다((1))."
+    note: "출처 p.71 의 그림은 꼭짓점을 표시한 두 곡선을 보이고, 본문은 첫째 곡선이 자기 자신과 한 번 만나고 꼭짓점이 정확히 둘이며 둘째 곡선은 자기 자신과 만나지 않고 꼭짓점이 정확히 넷이라고 적는다. (3)의 리마송이 첫째 곡선과, (2)의 타원이 둘째 곡선과 같은 모양이다. 같은 쪽은 원의 모든 점이 꼭짓점이라고 적는다((1)과 예시 '원에서는 한 주기의 꼭짓점이 유한 개가 아니다')."
   - ref: deturck-four-vertex-theorem
-    loc: "I. Why is the Four Vertex Theorem true?, 1. A simple construction, p.3; III. The converse in the case of strictly positive curvature, 4. Basic idea of the proof for strictly positive curvature, p.9"
+    loc: "I. Why is the Four Vertex Theorem true?, 1. A simple construction, p.3; III. The converse in the case of strictly positive curvature, 4. Basic idea of the proof for strictly positive curvature, p.9; 20. Extensions and generalizations of the Four Vertex Theorem, (2), p.33"
     checked: original
-    note: "1절(p.3)은 극좌표 r = −1 − 2 sin θ 의 곡선의 곡률이 가장 큰 고리의 아래에서 최솟값 5/9, 작은 고리의 아래에서 최댓값 3 을 갖고 그 사이에서 단조라고 적는다. (3)의 리마송이 이 곡선을 회전한 것이고 같은 두 값을 갖는다. 4절(p.9)은 양수인 곡률 함수 κ 가 주어지면 접선의 기울기각 θ 를 매개변수로 하여 α(θ) = ∫_0^θ (cos θ, sin θ) dθ / κ(θ) 로 곡선을 만든다. (4)의 곡선 β 가 같은 발상으로 κ(φ) = 1/(2 + cos 3φ) 에서 만든 곡선이다."
+    note: "1절(p.3)은 극좌표 r = −1 − 2 sin θ 의 곡선의 곡률이 가장 큰 고리의 아래에서 최솟값 5/9, 작은 고리의 아래에서 최댓값 3 을 갖고 그 사이에서 단조라고 적는다. (3)의 리마송이 이 곡선을 회전한 것이고 같은 두 값을 갖는다. 4절(p.9)은 양수인 곡률 함수 κ 가 주어지면 접선의 기울기각 θ 를 매개변수로 하여 α(θ) = ∫_0^θ (cos θ, sin θ) dθ / κ(θ) 로 곡선을 만든다. (4)의 곡선 β 가 같은 발상으로 κ(φ) = 1/(2 + cos 3φ) 에서 만든 곡선이다. 20절의 (2)(p.33)는 핑칼(Pinkall)이 어떤 회전 지수에 대해서도 꼭짓점이 둘뿐인 닫힌 곡선이 있다고 지적했다고 적는다. (3)의 리마송이 회전 지수 2 에서 그런 곡선이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 네 꼭짓점 정리 증명을 통독했다"

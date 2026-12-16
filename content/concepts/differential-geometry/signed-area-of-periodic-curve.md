@@ -11,9 +11,9 @@ requires: [interval, real-valued-function, real-function-space, standard-inner-p
 proof: full
 sources:
   - ref: samarakkody-isoperimetric-formalization
-    loc: "7 Hurwitz's Proof of the Isoperimetric Inequality, 7.2 Step 1: The Area Formula, 7.2.1 The Shoelace Formula, 식 (18) (p.20); 7.3 Step 2: Integration by Parts, Lemma 7.1 과 Lemma 7.2 (p.21)"
+    loc: "7 Hurwitz's Proof of the Isoperimetric Inequality, 7.2 Step 1: The Area Formula, 7.2.1 The Shoelace Formula, 식 (18) (p.20); 7.2.2 Reparametrization, 식 (19) (p.21); 7.3 Step 2: Integration by Parts, Lemma 7.1 과 Lemma 7.2 (p.21)"
     checked: original
-    note: "출처 7.2.1 은 단순 닫힌 곡선 γ 가 둘러싼 부호 있는 넓이를 그린 정리로 A = ½∫_0^L (x(t)y′(t) − y(t)x′(t)) dt (식 (18))로 계산할 수 있다고 적고, 이 식을 shoelace formula 또는 surveyor's formula 라 부른다고 한 뒤, Lean 에서 넓이를 이 적분으로 정의한다(area). 이 항목의 정의는 같은 식을 단순이라는 가정 없이 1번 연속미분가능한 L-주기 곡선마다 정의로 둔 것이고, 둘러싼 영역의 넓이와의 관계는 진술하지 않는다. 출처 Lemma 7.1 은 2π-주기인 f, g 에서 ∫_0^{2π} f g′ = −∫_0^{2π} g f′ 를 부분적분과 주기성으로 보이고, Lemma 7.2 는 그것으로 A = ∫_0^{2π} f g′ 를 얻는다. (2)의 첫 식이 이것을 아무 L 과 아무 시작점 a 로 진술한 것이다. 출처 7.2.2 는 t = Lθ/(2π) 로 바꾼 식 (19)를 적는데, (4)의 h(t) = ct 꼴 다시 매기기의 경우이다."
+    note: "출처 7.2.1 은 단순 닫힌 곡선 γ 가 둘러싼 부호 있는 넓이를 그린 정리로 A = ½∫_0^L (x(t)y′(t) − y(t)x′(t)) dt (식 (18))로 계산할 수 있다고 적고, 이 식을 shoelace formula 또는 surveyor's formula 라 부른다고 한 뒤, Lean 에서 넓이를 이 적분으로 정의한다(area). 이 항목의 정의는 같은 식을 단순이라는 가정 없이 1번 연속미분가능한 L-주기 곡선마다 정의로 둔 것이고, 둘러싼 영역의 넓이와의 관계는 진술하지 않는다. 출처 Lemma 7.1 은 곡선의 두 좌표를 2π-주기로 다시 매긴 f, g 에서 ∫_0^{2π} f g′ = −∫_0^{2π} g f′ 를 곱의 미분법, 미적분의 기본정리, f 와 g 의 2π-주기성으로 보이고, Lemma 7.2 는 그것으로 A = ∫_0^{2π} f g′ 를 얻는다. (2)의 첫 식이 이것을 아무 L 과 아무 시작점 a 로 진술한 것이다. 출처 7.2.2 는 t = Lθ/(2π) 로 바꾼 식 (19)를 적는데, (4)의 h(t) = ct 꼴 다시 매기기의 경우이다."
 status: reviewed
 added: 2026-12-16
 updated: 2026-12-16
