@@ -25,7 +25,7 @@ updated: 2026-12-16
 ---
 
 :::statement
-$\iota$, 유리수를 복소수 자리에 쓰는 약속, $\sigma_d$, $\operatorname{Nm}_d$, 정수환 $\mathcal{O}_d$는 [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 것이고, $k$와 좌표벡터 $[\alpha]_{\mathcal{E}_d}$는 [[quadratic-integer-ring-as-lattice|이차 수체의 정수 기저]]의 것이다. 주 아이디얼 $\alpha\mathcal{O}_d$는 [[ideal|아이디얼]]의 것, 소 아이디얼은 [[maximal-and-prime-ideals|극대 아이디얼과 소 아이디얼]]의 뜻, 나누어떨어짐 $\alpha \mid \beta$, 연관원, 소원은 [[divisibility-in-integral-domains|정역에서의 나누어떨어짐]]의 것이다. 아이디얼의 노름 $[\mathcal{O}_d : I]$는 [[norm-of-an-ideal-in-quadratic-ring|아이디얼의 노름]]의 것, "$Q$ 아래의 소수"는 [[prime-ideals-of-quadratic-integer-ring|이차 수체의 정수환의 소 아이디얼]]의 것, $t_d$, $\eta_r$, 법 $p$ 근, "갈라진다, 분기한다, 관성이다"는 [[splitting-of-primes|이차 수체의 정수환에서 소수의 분해]]의 것이다.
+$\iota$, 유리수를 복소수 자리에 쓰는 약속, $\sigma_d$, $\operatorname{Nm}_d$, 정수환 $\mathcal{O}_d$는 [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 것이고, $k$와 좌표벡터 $[\alpha]_{\mathcal{E}_d}$는 [[quadratic-integer-ring-as-lattice|이차 수체의 정수 기저]]의 것이다. 주 아이디얼 $\alpha\mathcal{O}_d$는 [[ideal|아이디얼]]의 것, 소 아이디얼은 [[maximal-and-prime-ideals|극대 아이디얼과 소 아이디얼]]의 뜻, 나누어떨어짐 $\alpha \mid \beta$, 연관원, 소원은 [[divisibility-in-integral-domains|정역의 나누어떨어짐과 기약원]]의 것이다. 아이디얼의 노름 $[\mathcal{O}_d : I]$는 [[norm-of-an-ideal-in-quadratic-ring|아이디얼의 노름]]의 것, "$Q$ 아래의 소수"는 [[prime-ideals-of-quadratic-integer-ring|이차 수체의 정수환의 소 아이디얼]]의 것, $t_d$, $\eta_r$, 법 $p$ 근, "갈라진다, 분기한다, 관성이다"는 [[splitting-of-primes|이차 수체의 정수환에서 소수의 분해]]의 것이다.
 
 **설정.** $d$는 $1$이 아닌 제곱 인수가 없는 정수이고 $p$는 [[prime-number|소수]]이다.
 
@@ -67,7 +67,7 @@ $p$ 위의 소 아이디얼이 둘이면 그 둘은 서로의 켤레이고, 하�
 :::
 
 :::proof
-**쓰는 사실.** "주 노름의 (n)"은 [[ideal-norm-of-principal-ideal|주 아이디얼의 노름]]의 (n), "소 아이디얼의 (n)"은 [[prime-ideals-of-quadratic-integer-ring|이차 수체의 정수환의 소 아이디얼]]의 (n), "목록의 (n)"은 [[prime-ideals-are-factors-of-primes|소 아이디얼은 소수의 분해에서 나온다]]의 (n), "나눔의 (n)"은 [[divisibility-in-integral-domains|정역에서의 나누어떨어짐]]의 (n)이다. [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 (1)에 의해 $\mathcal{O}_d$는 정역이다.
+**쓰는 사실.** "주 노름의 (n)"은 [[ideal-norm-of-principal-ideal|주 아이디얼의 노름]]의 (n), "소 아이디얼의 (n)"은 [[prime-ideals-of-quadratic-integer-ring|이차 수체의 정수환의 소 아이디얼]]의 (n), "목록의 (n)"은 [[prime-ideals-are-factors-of-primes|소 아이디얼은 소수의 분해에서 나온다]]의 (n), "나눔의 (n)"은 [[divisibility-in-integral-domains|정역의 나누어떨어짐과 기약원]]의 (n)이다. [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 (1)에 의해 $\mathcal{O}_d$는 정역이다.
 
 **1의 증명.** (i)이면 (ii): $|\operatorname{Nm}_d(\alpha)| = p$라 하자. $\operatorname{Nm}_d(0) = 0$이므로 $\alpha \ne 0$이고, 주 노름의 (1)에 의해 $[\mathcal{O}_d : \alpha\mathcal{O}_d] = p$이다. 소 아이디얼의 (6)에 의해 $\alpha\mathcal{O}_d$는 $\{0\}$이 아닌 소 아이디얼이고 그 아래의 소수는 $p$이다. 목록의 (3)의 (i)에 의해 $p$는 관성이 아니고 $\alpha\mathcal{O}_d$는 어떤 법 $p$ 근 $r$에 대하여 아이디얼 $(p, \eta_r)$이다. 따라서 (ii)가 성립하고, [[conjugate-ideal|켤레 아이디얼]]의 (2)와 소수의 분해의 (3)의 (ii)에 의해 $\sigma_d(\alpha)\mathcal{O}_d = \sigma_d(\alpha\mathcal{O}_d)$는 아이디얼 $(p, \eta_{t_d - r})$이다.
 

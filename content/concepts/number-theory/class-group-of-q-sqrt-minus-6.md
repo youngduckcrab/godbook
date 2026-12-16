@@ -7,7 +7,7 @@ field: number-theory
 msc: ["11R29", "11R11"]
 level: undergrad
 summary: d = −6 에서 B_{−6} 이하인 소수 2 와 3 은 둘 다 분기하고, 그 위의 소 아이디얼은 P₂ = 아이디얼 (2, √−6) 과 P₃ = 아이디얼 (3, √−6) 이다. 둘 다 주 아이디얼이 아니고 P₂P₃ = √−6·𝒪_{−6} 이므로 [P₃] = [P₂] 이고, Cl_{−6} = {[𝒪_{−6}], [P₂]} 이며 류수는 2 이다.
-requires: [prime-number, maximal-and-prime-ideals, product-of-ideals, principal-ideal-domain, unique-factorization-domain, ring-of-integers-of-quadratic-field, norm-of-an-ideal-in-quadratic-ring, conjugate-ideal, ideal-generated-by-two-elements-in-quadratic-ring, ideal-norm-of-principal-ideal, multiplicativity-of-ideal-norm, splitting-of-primes, prime-ideals-are-factors-of-primes, primes-of-form-norm, ideal-class-relation, ideal-class-group, class-group-bound, finiteness-of-class-group, class-number-one-iff-pid-iff-ufd]
+requires: [prime-ideals-of-quadratic-integer-ring, prime-number, maximal-and-prime-ideals, product-of-ideals, principal-ideal-domain, unique-factorization-domain, ring-of-integers-of-quadratic-field, norm-of-an-ideal-in-quadratic-ring, conjugate-ideal, ideal-generated-by-two-elements-in-quadratic-ring, ideal-norm-of-principal-ideal, multiplicativity-of-ideal-norm, splitting-of-primes, prime-ideals-are-factors-of-primes, primes-of-form-norm, ideal-class-relation, ideal-class-group, class-group-bound, finiteness-of-class-group, class-number-one-iff-pid-iff-ufd]
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
@@ -21,7 +21,7 @@ updated: 2026-12-16
 ---
 
 :::statement
-$\iota$, 유리수를 복소수 자리에 쓰는 약속, 정수환 $\mathcal{O}_d$는 [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 것이고, 아이디얼의 노름 $[\mathcal{O}_d : I]$는 [[norm-of-an-ideal-in-quadratic-ring|아이디얼의 노름]]의 것, 아이디얼 $(\alpha, \beta)$는 [[ideal-generated-by-two-elements-in-quadratic-ring|두 원소로 생성되는 아이디얼]]의 것, 두 아이디얼의 곱 $IJ$는 [[product-of-ideals|아이디얼의 곱]]의 것이다. 소 아이디얼은 [[maximal-and-prime-ideals|극대 아이디얼과 소 아이디얼]]의 뜻이고, "$R$ 아래의 소수"와 "분기한다"는 [[splitting-of-primes|이차 수체의 정수환에서 소수의 분해]]의 것이다. $\mathcal{I}_d$는 [[ideal-class-relation|아이디얼의 동치]]의 것, $\operatorname{Cl}_d$와 류 $[I]$는 [[ideal-class-group|아이디얼 류군]]의 것, $B_d$는 [[class-group-bound|아이디얼 류의 비둘기집 어림]]의 것, 류수 $|\operatorname{Cl}_d|$는 [[finiteness-of-class-group|아이디얼 류군의 유한성]]의 것이다. 주 아이디얼 정역과 유일 인수분해 정역은 [[principal-ideal-domain|주 아이디얼 정역]]과 [[unique-factorization-domain|유일 인수분해 정역]]의 것이다.
+$\iota$, 유리수를 복소수 자리에 쓰는 약속, 정수환 $\mathcal{O}_d$는 [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 것이고, 아이디얼의 노름 $[\mathcal{O}_d : I]$는 [[norm-of-an-ideal-in-quadratic-ring|아이디얼의 노름]]의 것, 아이디얼 $(\alpha, \beta)$는 [[ideal-generated-by-two-elements-in-quadratic-ring|두 원소로 생성되는 아이디얼]]의 것, 두 아이디얼의 곱 $IJ$는 [[product-of-ideals|아이디얼의 곱]]의 것이다. 소 아이디얼은 [[maximal-and-prime-ideals|극대 아이디얼과 소 아이디얼]]의 뜻이고, "$R$ 아래의 소수"는 [[prime-ideals-of-quadratic-integer-ring|이차 수체의 정수환의 소 아이디얼]]의 (1)의 것이고, "분기한다"는 [[splitting-of-primes|이차 수체의 정수환에서 소수의 분해]]의 것이다. $\mathcal{I}_d$는 [[ideal-class-relation|아이디얼의 동치]]의 것, $\operatorname{Cl}_d$와 류 $[I]$는 [[ideal-class-group|아이디얼 류군]]의 것, $B_d$는 [[class-group-bound|아이디얼 류의 비둘기집 어림]]의 것, 류수 $|\operatorname{Cl}_d|$는 [[finiteness-of-class-group|아이디얼 류군의 유한성]]의 것이다. 주 아이디얼 정역과 유일 인수분해 정역은 [[principal-ideal-domain|주 아이디얼 정역]]과 [[unique-factorization-domain|유일 인수분해 정역]]의 것이다.
 
 이 항목에서 $d = -6$이고, $P_2$는 아이디얼 $(2, \sqrt{-6})$, $P_3$은 아이디얼 $(3, \sqrt{-6})$이다.
 

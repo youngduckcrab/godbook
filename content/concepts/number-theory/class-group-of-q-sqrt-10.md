@@ -7,7 +7,7 @@ field: number-theory
 msc: ["11R29", "11R11"]
 level: undergrad
 summary: d = 10 에서 B_{10} = √10 이하인 소수는 2 와 3 이고, 2 는 분기해 P₂ = 아이디얼 (2, √10) 을, 3 은 갈라져 Q = 아이디얼 (3, √10 − 1) 과 그 켤레를 준다. 노름의 절댓값이 2 나 3 인 원소가 없어 세 아이디얼은 주 아이디얼이 아니고, P₂Q = (2 + √10)𝒪_{10} 이므로 세 류가 모두 [P₂] 와 같다. 따라서 Cl_{10} = {[𝒪_{10}], [P₂]} 이고 류수는 2 이다.
-requires: [prime-number, product-of-ideals, principal-ideal-domain, unique-factorization-domain, ring-of-integers-of-quadratic-field, norm-of-an-ideal-in-quadratic-ring, conjugate-ideal, ideal-generated-by-two-elements-in-quadratic-ring, ideal-norm-of-principal-ideal, multiplicativity-of-ideal-norm, splitting-of-primes, prime-ideals-are-factors-of-primes, primes-of-form-norm, ideal-class-relation, ideal-class-group, class-group-bound, finiteness-of-class-group, class-number-one-iff-pid-iff-ufd, class-group-examples-small, cancellation-and-divisibility-of-ideals]
+requires: [prime-ideals-of-quadratic-integer-ring, prime-number, product-of-ideals, principal-ideal-domain, unique-factorization-domain, ring-of-integers-of-quadratic-field, norm-of-an-ideal-in-quadratic-ring, conjugate-ideal, ideal-generated-by-two-elements-in-quadratic-ring, ideal-norm-of-principal-ideal, multiplicativity-of-ideal-norm, splitting-of-primes, prime-ideals-are-factors-of-primes, primes-of-form-norm, ideal-class-relation, ideal-class-group, class-group-bound, finiteness-of-class-group, class-number-one-iff-pid-iff-ufd, class-group-examples-small, cancellation-and-divisibility-of-ideals]
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
@@ -21,7 +21,7 @@ updated: 2026-12-16
 ---
 
 :::statement
-$\iota$, $\iota(\mathbb{Z})$, 유리수를 복소수 자리에 쓰는 약속, $\sigma_d$, $\operatorname{Nm}_d$, 정수환 $\mathcal{O}_d$는 [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 것이고, 아이디얼의 노름 $[\mathcal{O}_d : I]$는 [[norm-of-an-ideal-in-quadratic-ring|아이디얼의 노름]]의 것, 켤레 아이디얼 $\sigma_d(I)$는 [[conjugate-ideal|켤레 아이디얼]]의 것, 아이디얼 $(\alpha, \beta)$는 [[ideal-generated-by-two-elements-in-quadratic-ring|두 원소로 생성되는 아이디얼]]의 것, 두 아이디얼의 곱 $IJ$는 [[product-of-ideals|아이디얼의 곱]]의 것이다. "$R$ 아래의 소수"와 "갈라진다, 분기한다"는 [[splitting-of-primes|이차 수체의 정수환에서 소수의 분해]]의 것이다. $\mathcal{I}_d$는 [[ideal-class-relation|아이디얼의 동치]]의 것, $\operatorname{Cl}_d$와 류 $[I]$는 [[ideal-class-group|아이디얼 류군]]의 것, $B_d$는 [[class-group-bound|아이디얼 류의 비둘기집 어림]]의 것, 류수 $|\operatorname{Cl}_d|$는 [[finiteness-of-class-group|아이디얼 류군의 유한성]]의 것이다. 주 아이디얼 정역과 유일 인수분해 정역은 [[principal-ideal-domain|주 아이디얼 정역]]과 [[unique-factorization-domain|유일 인수분해 정역]]의 것이다.
+$\iota$, $\iota(\mathbb{Z})$, 유리수를 복소수 자리에 쓰는 약속, $\sigma_d$, $\operatorname{Nm}_d$, 정수환 $\mathcal{O}_d$는 [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 것이고, 아이디얼의 노름 $[\mathcal{O}_d : I]$는 [[norm-of-an-ideal-in-quadratic-ring|아이디얼의 노름]]의 것, 켤레 아이디얼 $\sigma_d(I)$는 [[conjugate-ideal|켤레 아이디얼]]의 것, 아이디얼 $(\alpha, \beta)$는 [[ideal-generated-by-two-elements-in-quadratic-ring|두 원소로 생성되는 아이디얼]]의 것, 두 아이디얼의 곱 $IJ$는 [[product-of-ideals|아이디얼의 곱]]의 것이다. "$R$ 아래의 소수"는 [[prime-ideals-of-quadratic-integer-ring|이차 수체의 정수환의 소 아이디얼]]의 (1)의 것이고, "갈라진다, 분기한다"는 [[splitting-of-primes|이차 수체의 정수환에서 소수의 분해]]의 것이다. $\mathcal{I}_d$는 [[ideal-class-relation|아이디얼의 동치]]의 것, $\operatorname{Cl}_d$와 류 $[I]$는 [[ideal-class-group|아이디얼 류군]]의 것, $B_d$는 [[class-group-bound|아이디얼 류의 비둘기집 어림]]의 것, 류수 $|\operatorname{Cl}_d|$는 [[finiteness-of-class-group|아이디얼 류군의 유한성]]의 것이다. 주 아이디얼 정역과 유일 인수분해 정역은 [[principal-ideal-domain|주 아이디얼 정역]]과 [[unique-factorization-domain|유일 인수분해 정역]]의 것이다.
 
 이 항목에서 $d = 10$이고, $P_2$는 아이디얼 $(2, \sqrt{10})$, $Q$는 아이디얼 $(3, \sqrt{10} - 1)$이다.
 

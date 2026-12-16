@@ -25,7 +25,7 @@ updated: 2026-12-16
 ---
 
 :::statement
-$\iota$, 유리수를 복소수 자리에 쓰는 약속, $\sigma_d$, $\operatorname{Nm}_d$, 정수환 $\mathcal{O}_d$는 [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 것이고, 아이디얼의 노름 $[\mathcal{O}_d : I]$는 [[norm-of-an-ideal-in-quadratic-ring|아이디얼의 노름]]의 것이다. "관성이다"와 "$R$ 아래의 소수"는 [[splitting-of-primes|이차 수체의 정수환에서 소수의 분해]]의 것이고, 르장드르 기호 $\left(\frac{a}{p}\right)$는 [[legendre-symbol|르장드르 기호]]의 것이며, 류수 $|\operatorname{Cl}_d|$는 [[finiteness-of-class-group|아이디얼 류군의 유한성]]의 것이다. 소 아이디얼은 [[maximal-and-prime-ideals|극대 아이디얼과 소 아이디얼]]의 뜻이다.
+$\iota$, 유리수를 복소수 자리에 쓰는 약속, $\sigma_d$, $\operatorname{Nm}_d$, 정수환 $\mathcal{O}_d$는 [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 것이고, 아이디얼의 노름 $[\mathcal{O}_d : I]$는 [[norm-of-an-ideal-in-quadratic-ring|아이디얼의 노름]]의 것이다. "관성이다"는 [[splitting-of-primes|이차 수체의 정수환에서 소수의 분해]]의 것이다. "$R$ 아래의 소수"는 [[prime-ideals-of-quadratic-integer-ring|이차 수체의 정수환의 소 아이디얼]]의 (1)의 것이고, 르장드르 기호 $\left(\frac{a}{p}\right)$는 [[legendre-symbol|르장드르 기호]]의 것이며, 류수 $|\operatorname{Cl}_d|$는 [[finiteness-of-class-group|아이디얼 류군의 유한성]]의 것이다. 소 아이디얼은 [[maximal-and-prime-ideals|극대 아이디얼과 소 아이디얼]]의 뜻이다.
 
 1. (류수가 $1$일 때) $d$가 $1$이 아닌 제곱 인수가 없는 정수이고 $|\operatorname{Cl}_d| = 1$이며 $p$가 홀수인 [[prime-number|소수]]라 하자. $|\operatorname{Nm}_d(\alpha)| = p$인 $\alpha \in \mathcal{O}_d$가 있는 것은 정확히 $\left(\frac{d}{p}\right) \ne -1$일 때이다. 특히 $p \nmid d$이면 정확히 $\left(\frac{d}{p}\right) = 1$일 때이다. 이 조건은, $d \equiv 2, 3 \pmod 4$이면 $|m^2 - dn^2| = p$인 정수 $m$, $n$이 있다는 것과 같고, $d \equiv 1 \pmod 4$이면 $|(2m + n)^2 - dn^2| = 4p$인 정수 $m$, $n$이 있다는 것과 같다.
 2. ($d = -1, -2$) $p$가 홀수인 소수라 하자.
