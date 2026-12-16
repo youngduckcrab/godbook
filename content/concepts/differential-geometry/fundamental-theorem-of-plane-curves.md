@@ -11,9 +11,9 @@ requires: [function-composition, interval, real-number-arithmetic, real-function
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "6 Signed curvature, B Fundamental theorem of plane curves, Theorem 6.2 와 그 증명, p.55–56, plane-curves.tex:101–157"
+    loc: "6 Signed curvature, B Fundamental theorem of plane curves, Theorem 6.2 와 그 증명, p.55–56, plane-curves.tex:101–157; A Definitions, p.54, plane-curves.tex:35–36"
     checked: original
-    note: "출처 Theorem 6.2 는 구간 위의 매끄러운 실함수 k 에 대하여 부호 곡률이 k 인 매끄러운 단위 속력 곡선이 있고 그것이 방향을 지키는 평면의 등거리 사상을 빼고 하나로 정해진다고 진술한다. 출처의 있음 증명은 θ(s) = ∫_{s₀}^s k, tan(s) = (cos θ(s), sin θ(s)), γ(s) = ∫_{s₀}^s tan 으로 곡선을 만들고 γ″ = k·norm 을 계산하는 것이고, (1)이 같은 길이다. 이 항목은 k 를 매끄러운 함수 대신 연속함수로 두고, 시작점 p 와 시작 각 θ₀ 을 진술에 넣었다. 출처의 유일성 증명은 등거리 사상으로 두 곡선의 시작점과 프레네 틀을 맞춘 뒤 (γ_i, tan_i, norm_i) 가 같은 상미분방정식계의 해라는 데서 상미분방정식의 해의 유일성(A.29)을 쓴다. 이 항목의 (2)의 (i)은 상미분방정식 대신 두 각 함수의 도함수가 같으므로 차가 상수라는 것으로 증명하고, (2)의 (ii)는 맞추는 고유 강체 운동을 각의 차로 직접 적으며 그것이 하나뿐이라는 것도 진술한다. 출처는 이 정리가 공간 곡선의 기본정리(Theorem 5.14)의 특별한 경우라고 적는다(p.55)."
+    note: "출처 Theorem 6.2 는 구간 위의 매끄러운 실함수 k 에 대하여 부호 곡률이 k 인 매끄러운 단위 속력 곡선이 있고 그것이 방향을 지키는 평면의 등거리 사상을 빼고 하나로 정해진다고 진술한다. 출처의 있음 증명은 θ(s) = ∫_{s₀}^s k, t(s) = (cos θ(s), sin θ(s)), γ(s) = ∫_{s₀}^s t 로 곡선을 만들고 γ″ = k·n 을 계산하는 것이고, (1)이 같은 길이다. 이 항목은 k 를 매끄러운 함수 대신 연속함수로 두고, 시작점 p 와 시작 각 θ₀ 을 진술에 넣었다. 출처의 유일성 증명은 등거리 사상으로 두 곡선의 시작점과 프레네 틀을 맞춘 뒤 (γ_i, t_i, n_i) 가 같은 상미분방정식계의 해라는 데서 상미분방정식의 해의 유일성(A.29)을 쓴다. 이 항목의 (2)의 (i)은 상미분방정식 대신 두 각 함수의 도함수가 같으므로 차가 상수라는 것으로 증명하고, (2)의 (ii)는 맞추는 고유 강체 운동을 각의 차로 직접 적으며 그것이 하나뿐이라는 것도 진술한다. 출처는 이 정리가 공간 곡선의 기본정리(Theorem 5.14)의 특별한 경우라고 적는다(p.55). 확인 질문 '$\\gamma(t) = (t, t^2)$와 $\\eta(t) = (t, -t^2)$($t \\in \\mathbb{R}$)를 겹치는 고유 강체 운동이 있는가?'가 쓰는 사실은 출처 A절(p.54)의 'If we reverse the parametrization of the curve or change the orientation of the plane, then the signed curvature changes its sign'(plane-curves.tex:35–36)과 같다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(각 함수의 미분가능성 증명 통독). 출처 번호 하나를 원문과 대조해 고치고 경계 경우 설명 문장을 보완"

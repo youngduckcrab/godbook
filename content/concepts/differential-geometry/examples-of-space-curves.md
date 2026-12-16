@@ -11,9 +11,9 @@ requires: [interval, real-valued-function, absolute-value, triangle-inequality, 
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "5 Torsion, F Fundamental theorem of space curves, Theorem 5.14, p.51, torsion-new.tex:296–301; B Torsion, Exercise 5.1, p.48, torsion-new.tex:76–81; Exercise 5.6, p.50, torsion-new.tex:183–185; 2 Length, D Arc-length parametrization, Exercise 2.12, p.20, length-new.tex:260–264"
+    loc: "5 Torsion, F Fundamental theorem of space curves, Theorem 5.14, p.51, torsion-new.tex:296–301; B Torsion, Exercise 5.1, p.48, torsion-new.tex:76–81; Exercise 5.6, p.50, torsion-new.tex:183–185; 2 Length, D Arc-length parametrization, Exercise 2.12, p.20, length-new.tex:260–264; 3 Curvature, E Total curvature, Exercise 3.9, p.31, curve-curvature-new.tex:159–163"
     checked: original
-    note: "출처 Theorem 5.14(p.51)는 smooth 한 κ, τ 에서 곡선이 orientation-preserving isometry 를 빼고 하나로 정해진다고 진술한다. 이 항목의 (1)과 (2)는 그 'orientation-preserving' 이 무엇을 가리는지, (3)과 (4)는 이 사이트의 기본정리가 둔 가정(곡률의 연속미분가능, 같은 속력)이 무엇을 가리는지를 예로 보인다. 출처 Exercise 5.1(p.48)은 나선 (a cos t, a sin t, bt) 의 곡률과 열률을 구하는 연습문제로 (1), (2), (4)와 같은 곡선을 다루고, 그 해답 쪽(p.190)은 b < 0 인 경우를 포함한 (a, b) 를 다룬다. 출처 Exercise 5.6(p.50)은 곡선 (t, t², t³) 의 곡률 κ(t) 와 열률 τ(t) 를 구하라는 연습문제이고 출처는 이 곡선을 moment curve 라 부른다. (5)와 반례 '거울에 비친 모멘트 곡선'이 같은 곡선을 다룬다. 확인 질문 '(4)의 $\\eta$와 $\\mathfrak{h}_{a,b}$를 각각 호의 길이로 다시 매기면 어떻게 되는가?'는 출처 Exercise 2.12(p.20)가 나선 (a cos t, a sin t, bt) 를 호의 길이로 다시 매기라는 것과 같은 계산을 쓴다."
+    note: "출처 Theorem 5.14(p.51)는 smooth 한 κ, τ 에서 곡선이 orientation-preserving isometry 를 빼고 하나로 정해진다고 진술한다. 이 항목의 (1)과 (2)는 그 'orientation-preserving' 이 무엇을 가리는지, (3)과 (4)는 이 사이트의 기본정리가 둔 가정(곡률의 연속미분가능, 같은 속력)이 무엇을 가리는지를 예로 보인다. 출처 Exercise 5.1(p.48)은 나선 (a cos t, a sin t, bt) 의 곡률과 열률을 구하는 연습문제로 (1), (2), (4)와 같은 곡선을 다루고, 그 해답 쪽(p.190)은 b < 0 인 경우를 포함한 (a, b) 를 다룬다. 출처 Exercise 5.6(p.50)은 곡선 (t, t², t³) 의 곡률 κ(t) 와 열률 τ(t) 를 구하라는 연습문제이고 출처는 이 곡선을 moment curve 라 부른다. (5)와 반례 '거울에 비친 모멘트 곡선'이 같은 곡선을 다룬다. 확인 질문 '(4)의 $\\eta$와 $\\mathfrak{h}_{a,b}$를 각각 호의 길이로 다시 매기면 어떻게 되는가?'는 출처 Exercise 2.12(p.20)가 나선 (a cos t, a sin t, bt) 를 호의 길이로 다시 매기라는 것과 같은 계산을 쓴다. (1), (2), (4)가 쓰는 나선의 곡률 a/c² 는 출처 Exercise 3.9(p.31)가 나선 (a·cos t, a·sin t, b·t) 의 곡률을 구하게 하는 것과 같은 계산이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 존재와 유일성 증명을 통독했다"

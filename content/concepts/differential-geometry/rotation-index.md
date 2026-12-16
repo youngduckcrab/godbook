@@ -11,9 +11,9 @@ requires: [interval, intermediate-value-theorem, circle-curve, real-number-arith
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "6 Signed curvature, C Total signed curvature, p.57–58, plane-curves.tex:175–237"
+    loc: "6 Signed curvature, C Total signed curvature, p.57–58, plane-curves.tex:175–237; A Definitions, p.54, plane-curves.tex:35–36; 3 Curvature, F Convex curves, Proposition 3.17, p.33, curve-curvature-new.tex:278–291"
     checked: original
-    note: "출처는 매끄러운 단위 속력 평면 곡선의 전부호곡률 Ψ(γ) = ∫k ds 를 정의하고, 정의역이 [a, b] 이면 Ψ(γ) = θ(b) − θ(a)(θ 는 continuous argument)라고 적으며(p.57), Proposition 6.5 에서 단순 닫힌 매끄러운 곡선의 전부호곡률이 ±2π 라고 진술한다(p.58). 출처는 이 수를 전부호곡률 Ψ 로 말한다. 이 항목의 회전 지수는 L-주기 정칙 곡선의 각 함수가 한 주기에 늘어나는 양을 2π 로 나눈 정수이고, (4)에 의해 단위 속력이면 한 주기에서의 출처의 전부호곡률을 2π 로 나눈 값이다. 출처가 '매개화를 뒤집거나 평면의 방향을 바꾸면 부호 곡률의 부호가 바뀐다'(p.54)고 적은 것에 맞추어, (6)은 회전 지수가 그때 부호를 바꾼다는 것을 진술한다."
+    note: "출처는 매끄러운 단위 속력 평면 곡선의 전부호곡률 Ψ(γ) = ∫k ds 를 정의하고, 정의역이 [a, b] 이면 Ψ(γ) = θ(b) − θ(a)(θ 는 continuous argument)라고 적으며(p.57), Proposition 6.5 에서 단순 닫힌 매끄러운 곡선의 전부호곡률이 ±2π 라고 진술한다(p.58). 출처는 이 수를 전부호곡률 Ψ 로 말한다. 이 항목의 회전 지수는 L-주기 정칙 곡선의 각 함수가 한 주기에 늘어나는 양을 2π 로 나눈 정수이고, (4)에 의해 단위 속력이면 한 주기에서의 출처의 전부호곡률을 2π 로 나눈 값이다. 출처가 'If we reverse the parametrization of the curve or change the orientation of the plane, then the signed curvature changes its sign'(p.54, plane-curves.tex:35–36)이라 적은 것에 맞추어, (6)은 회전 지수가 그때 부호를 바꾼다는 것을 진술한다. 확인 질문 '부호 곡률이 늘 양수인 $2$번 연속미분가능한 $L$-주기 정칙 곡선의 회전 지수가 $1$이면, 각 함수 $\\theta$에 대해 무엇을 말할 수 있는가?'의 결론은 출처 Proposition 3.17(p.33)이 닫힌 볼록 곡선의 tangent indicatrix 가 단조인 사상이라고 진술하는 것과 닮았다. 출처의 가정은 곡선의 볼록성이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(각 함수의 미분가능성 증명 통독). 출처 번호 하나를 원문과 대조해 고치고 경계 경우 설명 문장을 보완"

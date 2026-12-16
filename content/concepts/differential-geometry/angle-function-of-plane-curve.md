@@ -11,9 +11,9 @@ requires: [function-composition, interval, real-number-arithmetic, order-propert
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "6 Signed curvature, B Fundamental theorem of plane curves, 정리 6.2 의 증명과 그 뒤 문단, Corollary 6.3, p.55–56, plane-curves.tex:111–172; C Total signed curvature, p.57, plane-curves.tex:175–190"
+    loc: "6 Signed curvature, B Fundamental theorem of plane curves, 정리 6.2 의 증명과 그 뒤 문단, Corollary 6.3, p.55–56, plane-curves.tex:111–172; C Total signed curvature, p.57, plane-curves.tex:175–190; D Osculating circle, Proposition 6.8 의 증명, p.60, plane-curves.tex:372–388"
     checked: original
-    note: "출처는 매끄러운 단위 속력 평면 곡선 γ 에서 γ′(s) = (cos θ(s), sin θ(s)) 인 연속함수 θ 를 γ 의 continuous argument 라 부르고(p.56), 정리 6.2 의 증명에서 θ(s) = ∫k 로 만든 곡선이 이 조건을 만족한다는 것을 보인 뒤 Corollary 6.3 으로 '매끄러운 단위 속력 평면 곡선에는 continuous argument 가 있고 θ′ = k 이다'를 적는다. 출처는 이것을 '정리의 증명이 다음을 함의한다'는 문장으로만 정당화한다. 이 항목은 단위 속력을 요구하지 않고 연속미분가능한 정칙 곡선에서 각 함수를 정의하며, 있음과 유일성은 호모토피와 기본군 강의의 들어올림으로, 미분가능성은 주 로그로 국소적으로 적은 식으로 증명한다. (4)의 θ′ = ‖γ′‖k_γ 는 단위 속력이면 출처 Corollary 6.3 의 θ′ = k 이다. 출처 C절(p.57)의 전부호곡률 Ψ(γ) = ∫k 가 θ(b) − θ(a) 와 같다는 식은 (4)의 적분 꼴을 단위 속력 곡선의 닫힌구간에 쓴 것이다. 출처는 이름 continuous argument 를 쓰고, 이 강의는 복소수 강의의 편각(argument)과 겹치지 않게 '각 함수'라 부른다."
+    note: "출처는 매끄러운 단위 속력 평면 곡선 γ 에서 γ′(s) = (cos θ(s), sin θ(s)) 인 연속함수 θ 를 γ 의 continuous argument 라 부르고(p.56), 정리 6.2 의 증명에서 θ(s) = ∫k 로 만든 곡선이 이 조건을 만족한다는 것을 보인 뒤 Corollary 6.3 으로 '매끄러운 단위 속력 평면 곡선에는 continuous argument 가 있고 θ′ = k 이다'를 적는다. 출처는 이것을 '정리의 증명이 다음을 함의한다'는 문장으로만 정당화한다. 이 항목은 단위 속력을 요구하지 않고 연속미분가능한 정칙 곡선에서 각 함수를 정의하며, 있음과 유일성은 호모토피와 기본군 강의의 들어올림으로, 미분가능성은 주 로그로 국소적으로 적은 식으로 증명한다. (4)의 θ′ = ‖γ′‖k_γ 는 단위 속력이면 출처 Corollary 6.3 의 θ′ = k 이다. 출처 C절(p.57)의 전부호곡률 Ψ(γ) = ∫k 가 θ(b) − θ(a) 와 같다는 식은 (4)의 적분 꼴을 단위 속력 곡선의 닫힌구간에 쓴 것이다. 출처는 이름 continuous argument 를 쓰고, 이 강의는 복소수 강의의 편각(argument)과 겹치지 않게 '각 함수'라 부른다. 예시 '원의 각 함수'에서 원의 각 함수가 시간의 일차식이라는 것은 출처 Proposition 6.8 의 증명(p.60)이 부호 곡률이 상수 k 인 곡선의 continuous argument 를 θ(s) = k·s 로 적는 것(plane-curves.tex:376–378)과 같은 발상이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(각 함수의 미분가능성 증명 통독). 출처 번호 하나를 원문과 대조해 고치고 경계 경우 설명 문장을 보완"

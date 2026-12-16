@@ -11,9 +11,9 @@ requires: [function, cartesian-product, real-number-arithmetic, order-properties
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "6 Signed curvature, C Total signed curvature, Proposition 6.5 와 그 증명, p.58–59, plane-curves.tex:229–318; 참고문헌 [43], p.211"
+    loc: "6 Signed curvature, C Total signed curvature, Proposition 6.5 와 그 증명, p.58–59, plane-curves.tex:229–318; Exercise 6.6, p.59, plane-curves.tex:320–335; 풀이 p.191, sol-new.tex:859–877; 참고문헌 [43], p.211"
     checked: original
-    note: "출처 Proposition 6.5 는 단순 닫힌 매끄러운 평면 곡선의 전부호곡률이 ±2π 라고 진술하고, 바로 뒤에서 '더 개념적인 증명은 하인츠 호프가 했다'며 참고문헌 [43] H. Hopf, 'Über die Drehung der Tangenten und Sehnen ebener Kurven'(Compositio Math.)과 [44, p. 42](Lecture Notes in Mathematics 1000)를 인용한다. 출처 자신의 증명은 곡선에 내접하는 닫힌 꺾은선 p₁ … pₙ 을 잡고, 꼭짓점에서의 접벡터 vᵢ = γ′(tᵢ) 와 변의 벡터 wᵢ = pᵢ₊₁ − pᵢ 가 이루는 부호 있는 각 αᵢ, βᵢ 를 chord lemma(4.2)로 어림한 뒤 다각형의 내각의 합(A.13)으로 마친다. 현의 방향과 그 끝점의 접벡터를 비교한다는 점이 이 항목의 (3), (4)와 닮았다. 이 항목의 삼각형 Δ_a 위의 사상 S_a 와 그 연속성의 증명은 이 사이트가 썼다."
+    note: "출처 Proposition 6.5 는 단순 닫힌 매끄러운 평면 곡선의 전부호곡률이 ±2π 라고 진술하고, 바로 뒤에서 '더 개념적인 증명은 하인츠 호프가 했다'며 참고문헌 [43] H. Hopf, 'Über die Drehung der Tangenten und Sehnen ebener Kurven'(Compositio Math.)과 [44, p. 42](Lecture Notes in Mathematics 1000)를 인용한다. 출처 자신의 증명은 곡선에 내접하는 닫힌 꺾은선 p₁ … pₙ 을 잡고, 꼭짓점에서의 접벡터 vᵢ = γ′(tᵢ) 와 변의 벡터 wᵢ = pᵢ₊₁ − pᵢ 가 이루는 부호 있는 각 αᵢ, βᵢ 를 chord lemma(4.2)로 어림한 뒤 다각형의 내각의 합(A.13)으로 마친다. 현의 방향과 그 끝점의 접벡터를 비교한다는 점이 이 항목의 (3), (4)와 닮았다. 이 항목의 삼각형 Δ_a 위의 사상 S_a 와 그 연속성의 증명은 이 사이트가 썼다. 반례 '8자 곡선에서는 현의 길이가 0 이 된다'의 8자 곡선은 출처 Exercise 6.6 (a)의 풀이(p.191)의 그림과 같은 모양이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 회전 지수 정리 증명을 통독하고 역사 문장의 출처 주장을 바로잡았다"
