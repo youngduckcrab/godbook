@@ -6,7 +6,7 @@ level: undergrad
 order: 16
 track: 대수
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, complex-numbers, series-and-power-series, number-theory-2, ring-theory-2, combinatorics-and-graphs, analytic-number-theory-intro]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
