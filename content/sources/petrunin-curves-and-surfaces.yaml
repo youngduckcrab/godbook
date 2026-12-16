@@ -1,0 +1,10 @@
+type: book
+authors: [Anton Petrunin, Sergio Zamora Barrera]
+title: "What is differential geometry?: curves and surfaces"
+edition: arXiv:2012.11814 version 7 (2025년 12월 31일)
+year: 2025
+url: https://arxiv.org/abs/2012.11814
+arxiv: "2012.11814"
+access: open
+license: CC BY-SA 4.0
+note: "곡선과 곡면의 미분기하 입문서이다. arXiv 에 PDF 와 LaTeX 원본을 함께 공개하고, 판권 문단(PDF 2쪽, intro.tex)에 CC BY-SA 4.0 이 적혀 있다. 인쇄 쪽 번호는 PDF 쪽 번호와 같다(1장 Definitions 가 10쪽). 이 사이트의 loc 은 '<장 번호> <장 제목>, <절 문자> <절 제목>, <번호 이름>, p.<쪽>, <파일>.tex:<줄>' 꼴로 적고, 줄 번호는 arXiv 원본의 장별 TeX 파일의 줄이다. 이 책의 smooth 는 무한 번 미분가능, regular 는 속도가 0 이 아니라는 뜻이다. 곡선은 연속 사상의 상으로 시작하고 매개화를 따로 둔다."
