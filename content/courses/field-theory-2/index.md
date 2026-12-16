@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, complex-numbers, series-and-power-series, number-theory-2, group-theory-2, ring-theory-2, combinatorics-and-graphs, analytic-number-theory-intro]
 status: in-progress
 planned_units:
-  - 세 가지 작도 문제
   - 가우스–방첼
 ---
 
