@@ -1,0 +1,9 @@
+type: paper
+authors: [Hirotaka Kikyo, Koitaro Nakaura, Akito Tsuboi]
+title: "On chromatic number of countable graphs"
+edition: arXiv:2602.20667v1
+year: 2026
+url: https://arxiv.org/abs/2602.20667
+arxiv: "2602.20667"
+access: open
+note: "arXiv 에 공개된 글이다(v1, 2026-02-24 제출, 분류 math.LO). 라이선스는 arXiv 의 비독점 배포 허락(arXiv.org perpetual, non-exclusive license 1.0)이며 Creative Commons 라이선스는 아니다. 이 사이트는 내용을 옮겨 싣지 않고 진술을 인용하는 데만 쓴다. 각 쪽 아래에 찍힌 쪽 번호가 PDF 쪽 번호와 같다. 이 사이트가 쓰는 것은 2절(3–4쪽)의 Definition 1(채색수)과 Remark 2 의 2(i)이다: 무한 그래프의 채색수가 자연수 n 이면 채색수가 n 인 유한 부분그래프가 있다는 de Bruijn–Erdős 정리를 1차 논리의 콤팩트성으로 짧게 보인다. 이 글은 부분그래프를 유도 부분그래프의 뜻으로 쓴다(3쪽)."
