@@ -1,0 +1,9 @@
+type: book
+authors: [Tom Leinster]
+title: "Galois Theory"
+edition: arXiv:2408.07499v1
+year: 2024
+url: https://arxiv.org/abs/2408.07499
+arxiv: "2408.07499"
+access: open
+note: "에든버러 대학의 학부 강의 교재로, arXiv 에 공개되어 있다(v1, 2024-08-14 제출). 라이선스는 arXiv 의 비독점 배포 허락(arXiv.org perpetual, non-exclusive license 1.0)이며 Creative Commons 라이선스는 아니다. 이 사이트는 내용을 옮겨 싣지 않고 진술·용어·증명의 줄거리를 인용하는 데만 쓴다. 각 쪽 아래에 찍힌 쪽 번호가 PDF 쪽 번호와 같다. 이 사이트가 주로 쓰는 것은 5.3절 Ruler and compass constructions(77–82쪽: 작도의 형식적 정의, iterated quadratic extension, 작도할 수 있는 점의 좌표의 차수가 2의 거듭제곱이라는 것, 세 작도 문제, 페르마 소수와 정다각형에 관한 언급)이다. 출처는 확대체를 M : K 로 쓰고, 정다각형의 가우스–방첼 정리와 원분다항식의 기약성, 원시원 정리는 증명 없이 언급만 한다."
