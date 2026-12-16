@@ -9,7 +9,6 @@ requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, 
 status: in-progress
 planned_units:
   - 명제 논리의 완전성과 콤팩트성
-  - 1차 언어와 논리식
   - 구조와 만족
   - 1차 논리의 자연연역과 건전성
   - 완전성 정리
