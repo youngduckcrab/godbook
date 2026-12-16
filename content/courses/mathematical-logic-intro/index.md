@@ -5,7 +5,7 @@ summary: 논리식을 기호열의 집합으로 정의하고, 명제 논리와 1
 level: undergrad
 order: 3
 track: 기초
-requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, topology-intro, lebesgue-integration, discrete-probability, combinatorics-and-graphs]
+requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, topology-intro, lebesgue-integration, discrete-probability, combinatorics-and-graphs, abstract-algebra]
 status: in-progress
 planned_units:
   - 진릿값과 논리적 귀결

@@ -7,7 +7,7 @@ field: logic-foundations
 msc: ["03B05"]
 level: intro
 summary: 명제 논리식의 집합은 원자 논리식과 연결사의 연산에 대해 유일하게 읽히므로, 거짓 상수와 명제 변수에서의 값, 그리고 부정과 두 자리 연결사마다 "재료와 그 값에서 결과의 값을 정하는 규칙"을 주면 모든 논리식 위의 함수가 정확히 하나 정해진다. 그 예로 논리식에 나오는 연결사의 개수를 재귀로 정한다.
-requires: [recursion-on-uniquely-readable-closure, unique-readability-of-propositional-formulas, propositional-formula, string-of-symbols, closure-under-operations, cartesian-product, function]
+requires: [recursion-on-uniquely-readable-closure, unique-readability-of-propositional-formulas, propositional-formula, string-of-symbols, closure-under-operations, cartesian-product, function, disjoint-union-count]
 proof: full
 sources:
   - ref: open-logic-project-text
@@ -78,7 +78,7 @@ $$
 
 **(3)** (2)에서 $H_\neg(A, y) = N(y)$, $H_\ast((A, y), (B, y')) = M_\ast(y, y')$로 둔다.
 
-**(4)** $Y = \mathbb{Z}$, $y_\bot = 0$, $v(p_n) = 0$, $N(y) = y + 1$, $M_\ast(y, y') = y + y' + 1$로 (3)을 쓰면 $\operatorname{cn}$이 하나로 정해진다. $c(a)$를 $a$가 연결사이면 $1$, 아니면 $0$으로 두고 [[string-of-symbols|기호열]]의 (8)의 무게를 $W_1$이라 하면, 기호열의 (8)에 의해 $W_1(A)$는 $A(i)$가 연결사인 $i$의 개수이다. [[propositional-formula|명제 논리식]]의 (2)의 귀납법으로 $W_1(A) = \operatorname{cn}(A)$를 보인다. 원자 논리식은 연결사가 아닌 기호 하나이므로 $W_1 = 0$이다. $W_1(\neg A) = 1 + W_1(A)$이고 $W_1(\ast A B) = 1 + W_1(A) + W_1(B)$이므로(기호열의 (8)), 귀납 가정과 $\operatorname{cn}$의 등식에 의해 두 값이 같다. 개수이므로 $\operatorname{cn}(A) \ge 0$이다. 원자 논리식이면 $\operatorname{cn} = 0$이고, 원자 논리식이 아니면 명제 논리식의 (3)에 의해 첫째 기호가 연결사이므로 $\operatorname{cn}(A) \ge 1$이다.
+**(4)** $Y = \mathbb{Z}$, $y_\bot = 0$, $v(p_n) = 0$, $N(y) = y + 1$, $M_\ast(y, y') = y + y' + 1$로 (3)을 쓰면 $\operatorname{cn}$이 하나로 정해진다. $c(a)$를 $a$가 연결사이면 $1$, 아니면 $0$으로 두고 [[string-of-symbols|기호열]]의 (8)의 무게를 $W_1$이라 하고, $s \in \Sigma^*$에 대하여 $s(i)$가 연결사인 $i \in \{1, \dots, \operatorname{len}(s)\}$ 전체의 집합을 $P(s)$로 둔다. $P(s)$가 유한집합이고 원소가 $W_1(s)$개라는 것을 길이에 대한 귀납법(기호열의 (7))으로 보인다. $P(\varepsilon) = \emptyset$이고 $W_1(\varepsilon) = 0$이다. $\operatorname{len}(s) = n$이고 $s$에서 맞다고 하자. $t = s \frown \langle a \rangle$이면 $i \le n$에서 $t(i) = s(i)$이고 $t(n + 1) = a$이므로, $a$가 연결사가 아니면 $P(t) = P(s)$이고, 연결사이면 $P(t) = P(s) \cup \{n + 1\}$이며 $P(s) \subseteq \{1, \dots, n\}$이므로 $n + 1 \notin P(s)$이다. [[disjoint-union-count|서로소인 합집합의 원소의 개수]]의 (1)에 의해 어느 경우든 $P(t)$는 유한집합이고 원소가 $W_1(s) + c(a) = W_1(t)$개이다. 그래서 $W_1(A)$는 $A(i)$가 연결사인 $i$의 개수이다. [[propositional-formula|명제 논리식]]의 (2)의 귀납법으로 $W_1(A) = \operatorname{cn}(A)$를 보인다. 원자 논리식은 연결사가 아닌 기호 하나이므로 $W_1 = 0$이다. $W_1(\neg A) = 1 + W_1(A)$이고 $W_1(\ast A B) = 1 + W_1(A) + W_1(B)$이므로(기호열의 (8)), 귀납 가정과 $\operatorname{cn}$의 등식에 의해 두 값이 같다. 개수이므로 $\operatorname{cn}(A) \ge 0$이다. 원자 논리식이면 $\operatorname{cn} = 0$이고, 원자 논리식이 아니면 명제 논리식의 (3)에 의해 첫째 기호가 연결사이므로 $\operatorname{cn}(A) \ge 1$이다.
 :::
 
 ## 예시와 반례
