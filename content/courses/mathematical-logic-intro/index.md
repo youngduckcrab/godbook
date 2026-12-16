@@ -7,8 +7,7 @@ order: 3
 track: 기초
 requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, topology-intro, lebesgue-integration, discrete-probability, combinatorics-and-graphs, abstract-algebra]
 status: in-progress
-planned_units:
-  - 콤팩트성과 뢰벤하임–스콜렘
+planned_units: []
 ---
 
 수학의 증명은 문장을 쓰고 그 문장에서 다른 문장을 이끌어 내는 일입니다. 수리논리는 이 일 자체를 수학의 대상으로 삼습니다. 문장은 기호를 늘어놓은 것으로, 증명은 정해진 규칙으로 쌓은 판단의 모임으로 정의하고, "참이다"는 구조 안에서의 만족으로 정의합니다. 그러고 나면 "증명할 수 있는 것은 참이다"(건전성)와 "모든 구조에서 참인 것은 증명할 수 있다"(완전성)가 수학의 정리가 됩니다.
