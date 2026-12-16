@@ -6,7 +6,7 @@ level: undergrad
 order: 20
 track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, topology-2, homotopy-and-fundamental-group, riemann-integral, series-and-power-series, linear-algebra, linear-algebra-2, linear-algebra-3, complex-numbers, complex-analysis, fourier-series, multivariable-analysis, multivariable-analysis-2, vector-calculus, ordinary-differential-equations]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
