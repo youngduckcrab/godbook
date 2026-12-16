@@ -11,21 +11,21 @@ requires: [divisibility, prime-number, prime-power-divisors, absolute-value, ord
 proof: full
 sources:
   - ref: greicius-elementary-number-theory
-    loc: "Quadratic rings of integers, Ring of integers 소절, th_quad_ring_irr_fact 의 증명 source/s_ring_integers.ptx:536–555; eg_quad_ring_UFD 의 풀이 (2) :588–595"
+    loc: "Quadratic rings of integers, Ring of integers 소절, th_quad_ring_irr_fact 의 증명 source/s_ring_integers.ptx:537–556; eg_quad_ring_UFD 의 풀이 (2) :595–602"
     checked: original
     note: "th_quad_ring_irr_fact 의 증명은 α = βγ 에서 노름의 절댓값을 곱하고 노름의 절댓값이 1 인 원소가 가역원이라는 것(prop_quad_ring_units)을 써서, 인수가 둘 다 가역원이 아니면 두 노름의 절댓값이 |N_K(α)| 보다 작다는 것을 쓴다. 이 항목의 (4)의 (i)가 그 사실이다. eg_quad_ring_UFD 의 풀이 (2)는 ℤ[√−5] 에 노름이 2 나 3 인 원소가 없다는 것으로 2 가 기약원임을 보인다. 이 항목의 (4)를 쓰는 같은 길이다."
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, Example 18.10 (p.229)"
+    loc: "18.2절 Factorization in Integral Domains, Example 18.10 (p.229); 18.4절 Exercises, 연습문제 2 (p.235)"
     checked: original
-    note: "Example 18.10 은 ℤ[√3 i] 에서 ν(a + b√3 i) = a² + 3b² 가 곱을 곱으로 보낸다는 것과 ν(z) = 1 인 원소가 가역원이라는 것으로, 2 를 가역원이 아닌 두 원소의 곱으로 쓰면 두 인수의 ν 가 2 여야 하는데 그런 원소가 없으므로 2 가 기약원이라고 보인다. 이 항목의 (4)를 쓰는 기약성 판정과 같은 길이고, 이 항목은 그것을 𝒪_d 의 노름 Nm_d 로 진술했다."
+    note: "Example 18.10 은 ℤ[√3 i] 에서 ν(a + b√3 i) = a² + 3b² 가 곱을 곱으로 보낸다는 것과 ν(z) = 1 인 원소가 가역원이라는 것으로, 2 를 가역원이 아닌 두 원소의 곱으로 쓰면 두 인수의 ν 가 2 여야 하는데 그런 원소가 없으므로 2 가 기약원이라고 보인다. 이 항목의 (4)를 쓰는 기약성 판정과 같은 길이고, 이 항목은 그것을 𝒪_d 의 노름 Nm_d 로 진술했다. 연습문제 2 는 ℤ[i] 에서 5, 1 + 3i, 6 + 8i, 2 를 기약원의 곱으로 나타내게 한다. 반례 '노름이 같은 2 + i 와 2 − i' 의 두 원소는 5 의 분해에 나오는 기약원이다."
   - ref: stein-algebraic-number-theory
     loc: "3.1절 Dedekind Domains, Example 3.1.13, p.47"
     checked: original
     note: "Example 3.1.13 은 ℚ(√−6) 의 정수환 ℤ[√−6] 에서 c² + 6d² = 2 의 정수해가 없으므로 노름이 2 인 원소가 없고, 그래서 √−6 이 기약원이라고 보인다. 노름이 6 인 원소의 인수의 노름이 2 와 3 이어야 한다는 데서 출발하는, 이 항목의 (4)를 쓰는 판정과 같은 길이다. 같은 예는 이 항목이 노름이 맞지 않으면 연관원이 아니라고 하는 (2)도 쓴다('√−6 is not a unit times 2 or times 3, since again the norms would not match up')."
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, Unique factorization works 절의 각주 alg-NT/dedekind.tex:333–339"
+    loc: "Unique factorization (finally!) 장, Unique factorization works 절의 각주 alg-NT/dedekind.tex:334–342"
     checked: original
-    note: "333–339행의 각주는 '두 더 작은 정수의 곱이 아니다'라는 정의는 기약원의 정의이고 소수의 올바른 정의는 p | bc 이면 p | b 이거나 p | c 라는 것이며, ℤ 에서는 둘이 같다고 적는다. 이 항목은 기약원과 소원을 환론 2 의 뜻으로 쓰고, (8)은 유리 소수 p 를 옮긴 ι(p) 가 𝒪_d 에서 기약원이 아닐 수 있다는 것을 노름으로 판정한다."
+    note: "334–342행의 각주는 '두 더 작은 정수의 곱이 아니다'라는 정의는 기약원의 정의이고 소수의 올바른 정의는 p | bc 이면 p | b 이거나 p | c 라는 것이며, ℤ 에서는 둘이 같다고 적는다. 이 항목은 기약원과 소원을 환론 2 의 뜻으로 쓰고, (8)은 유리 소수 p 를 옮긴 ι(p) 가 𝒪_d 에서 기약원이 아닐 수 있다는 것을 노름으로 판정한다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 노름 유클리드 어림을 다시 계산하고 출처 오류 지적을 원문으로 확인했다"

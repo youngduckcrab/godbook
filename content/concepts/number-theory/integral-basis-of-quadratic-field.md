@@ -11,9 +11,9 @@ requires: [even-and-odd, divisibility, division-theorem, congruence-modulo-n, ra
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "The ring of integers 장, The ring of integers 절, exercise [Annoying but straightforward] alg-NT/norm-trace.tex:261–272; Example [Ring of integers of K = ℚ(√3)] :274–286; Example [Ring of integers of K = ℚ(√5)] :287–297; 일반 공식 :298–305"
+    loc: "The ring of integers 장, The ring of integers 절, exercise [Annoying but straightforward] alg-NT/norm-trace.tex:261–272; Example [Ring of integers of K = ℚ(√3)] :274–286; Example [Ring of integers of K = ℚ(√5)] :287–297; 일반 공식 :298–305; Unique factorization (finally!) 장, The factoring algorithm 절, alg-NT/dedekind.tex:389–397"
     checked: original
-    note: "261–272행의 연습문제는 유리수 a, b 와 제곱 인수가 없는 양의 정수 d 에 대하여, d ≡ 2, 3 (mod 4) 이면 2a, a² − db² ∈ ℤ 인 것이 정확히 a, b ∈ ℤ 일 때이고, d ≡ 1 (mod 4) 이면 정확히 a, b ∈ ℤ 이거나 a − 1/2, b − 1/2 ∈ ℤ 일 때임을 보이라고 하며, 4 로 나눈 나머지를 보라고만 적는다. 이 항목의 (1)은 그 연습문제를 음의 d 까지 진술하고 증명한 것이다. 274–297행의 두 예는 ℚ(√3) 의 정수환이 m + n√3 전체이고 ℚ(√5) 의 정수환이 m + n(1 + √5)/2 전체라고 적고, 뒤의 예는 (1 + √5)/2 가 x² − x − 1 의 근이라는 것을 덧붙인다. 298–305행은 일반 d 에서 정수환이 d ≡ 2, 3 (mod 4) 이면 ℤ[√d], d ≡ 1 (mod 4) 이면 ℤ[(1 + √d)/2] 라고 d 의 부호를 가리지 않고 적는다. 이 항목의 (2)가 그 공식이다. 출처의 연습문제가 양의 d 만 다루므로, 음의 d 의 경우는 출처에서 그 공식 한 줄에만 있다."
+    note: "261–272행의 연습문제는 유리수 a, b 와 제곱 인수가 없는 양의 정수 d 에 대하여, d ≡ 2, 3 (mod 4) 이면 2a, a² − db² ∈ ℤ 인 것이 정확히 a, b ∈ ℤ 일 때이고, d ≡ 1 (mod 4) 이면 정확히 a, b ∈ ℤ 이거나 a − 1/2, b − 1/2 ∈ ℤ 일 때임을 보이라고 하며, 4 로 나눈 나머지를 보라고만 적는다. 이 항목의 (1)은 그 연습문제를 음의 d 까지 진술하고 증명한 것이다. 274–297행의 두 예는 ℚ(√3) 의 정수환이 m + n√3 전체이고 ℚ(√5) 의 정수환이 m + n(1 + √5)/2 전체라고 적고, 뒤의 예는 (1 + √5)/2 가 x² − x − 1 의 근이라는 것을 덧붙인다. 298–305행은 일반 d 에서 정수환이 d ≡ 2, 3 (mod 4) 이면 ℤ[√d], d ≡ 1 (mod 4) 이면 ℤ[(1 + √d)/2] 라고 d 의 부호를 가리지 않고 적는다. 이 항목의 (2)가 그 공식이다. 출처의 연습문제가 양의 d 만 다루므로, 음의 d 의 경우는 출처에서 그 공식 한 줄에만 있다. dedekind.tex:389–397 은 같은 공식을 다시 적는다."
   - ref: stein-algebraic-number-theory
     loc: "2.3.2절, Example 2.3.15, p.30; 2.3.2절, Example 2.3.14, p.30"
     checked: original

@@ -11,13 +11,13 @@ requires: [rational-numbers-field, complex-field, ring-homomorphism, subring, in
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "2.3.2절 Number fields, rings of integers, and orders, Definition 2.3.13, p.30; Example 2.3.14, p.30; Lemma 2.3.19, p.32"
+    loc: "2.3.2절 Number fields, rings of integers, and orders, Definition 2.3.13, p.30; Example 2.3.14, p.30; Lemma 2.3.19, p.32; 2.4절, Corollary 2.4.4 뒤 문단, p.34; Proposition 2.4.5 의 증명, p.35"
     checked: original
-    note: "Definition 2.3.13 은 수체 K 의 정수환 O_K 를 정수 계수 모닉 다항식을 만족하는 K 의 원소 전체로 정의하고, Proposition 2.3.5 에 의해 환이라고 적는다. 이 항목의 정의는 그 정의를 이차 수체 ι(ℚ)(√d) 에서 쓴 것이고, (1)은 그 환 성질을 대수적 정수가 ℂ 의 부분환을 이룬다는 앞 강의의 정리로 얻은 것이다. Example 2.3.14 는 ℚ(i) 의 정수환이 ℤ[i] 라고 적는다. Lemma 2.3.19 는 O_K ∩ ℚ = ℤ 와 ℚO_K = K 를 진술하고, 앞의 것은 기약분수 a/b 에서 ℤ[a/b] 가 유한생성 가군이면 b = 1 이라는 논법으로 증명한다. 이 항목의 (2)는 그 앞의 것을 ι 로 옮겨 진술한 것이고, 증명은 앞 강의의 유리수인 대수적 정수의 항목으로 했다."
+    note: "Definition 2.3.13 은 수체 K 의 정수환 O_K 를 정수 계수 모닉 다항식을 만족하는 K 의 원소 전체로 정의하고, Proposition 2.3.5 에 의해 환이라고 적는다. 이 항목의 정의는 그 정의를 이차 수체 ι(ℚ)(√d) 에서 쓴 것이고, (1)은 그 환 성질을 대수적 정수가 ℂ 의 부분환을 이룬다는 앞 강의의 정리로 얻은 것이다. Example 2.3.14 는 ℚ(i) 의 정수환이 ℤ[i] 라고 적는다. Lemma 2.3.19 는 O_K ∩ ℚ = ℤ 와 ℚO_K = K 를 진술하고, 앞의 것은 기약분수 a/b 에서 ℤ[a/b] 가 유한생성 가군이면 b = 1 이라는 논법으로 증명한다. 이 항목의 (2)는 그 앞의 것을 ι 로 옮겨 진술한 것이고, 증명은 앞 강의의 유리수인 대수적 정수의 항목으로 했다. Corollary 2.4.4 뒤 문단(p.34)은 대수적 정수의 합과 곱이 대수적 정수라는 것으로 원소의 노름과 대각합이 O_L 에 든다고 적고, Proposition 2.4.5 의 증명(p.35)은 'the norms of elements of O_K are integers' 를 쓴다. 이 항목의 (4)와 같은 내용이다."
   - ref: chen-napkin
-    loc: "The ring of integers 장, The ring of integers 절, definition alg-NT/norm-trace.tex:252–257; Algebraic numbers and algebraic integers 절, definition alg-NT/numfield.tex:105–116, Proposition [Rational algebraic integers are rational integers] :140–157"
+    loc: "The ring of integers 장, The ring of integers 절, definition alg-NT/norm-trace.tex:252–257; Norms and traces 절, Proposition [Norms and traces are rational integers] alg-NT/norm-trace.tex:96–102; Algebraic integers 장, Algebraic numbers and algebraic integers 절, definition alg-NT/numfield.tex:108–116, remark :117–124, Proposition [Rational algebraic integers are rational integers] :143–157"
     checked: original
-    note: "출처는 수체 K 의 정수환을 O_K = K ∩ ℤ̄ 로, 곧 K 의 대수적 정수 전체로 정의한다(norm-trace.tex 252–257행). 이 항목의 정의와 같은 꼴이다. 출처는 대수적 정수를 최소다항식의 계수가 정수인 수로 정의하고(numfield.tex 105–116행), 정수 계수 모닉 다항식의 근이기만 하면 된다는 것은 가우스 보조정리로 보일 수 있다고 덧붙인다(117–124행). 이 사이트의 대수적 정수는 정수 계수 모닉 다항식의 근으로 정의되어 있고, 이차 수체에서 두 정의가 같다는 것은 노름과 대각합에 의한 판정의 항목의 (3)이 보인다. numfield.tex 140–157행의 명제는 ℤ̄ ∩ ℚ = ℤ 를 유리근 정리로 증명한다."
+    note: "출처는 수체 K 의 정수환을 O_K = K ∩ ℤ̄ 로, 곧 K 의 대수적 정수 전체로 정의한다(norm-trace.tex 252–257행). 이 항목의 정의와 같은 꼴이다. 출처는 대수적 정수를 최소다항식의 계수가 정수인 수로 정의하고(numfield.tex 108–116행), 정수 계수 모닉 다항식의 근이기만 하면 된다는 것은 가우스 보조정리로 보일 수 있다고 덧붙인다(117–124행). 이 사이트의 대수적 정수는 정수 계수 모닉 다항식의 근으로 정의되어 있고, 이차 수체에서 두 정의가 같다는 것은 노름과 대각합에 의한 판정의 항목의 (3)이 보인다. numfield.tex 143–157행의 명제는 ℤ̄ ∩ ℚ = ℤ 를 유리근 정리로 증명한다. norm-trace.tex 96–102행의 명제는 정수환의 원소의 노름과 대각합이 정수라고 진술한다. 이 항목의 (4)와 같은 내용이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 출처 오기 주장을 원문과 대조했다"

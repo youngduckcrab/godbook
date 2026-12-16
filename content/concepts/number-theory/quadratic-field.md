@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, real-order-axioms, order-properties-of-reals,
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Algebraic integers 장, Number fields 절, alg-NT/numfield.tex:180–222 (definition 187–191, Example [Prototypical example] 192–198, Example [Adjoining an algebraic number] 212–217); Minkowski bound and class groups 장, The discriminant of a number field 절, alg-NT/classgrp.tex:250; The class group 절, Example [Ideal classes in ℚ(√−5)], classgrp.tex:38–40"
+    loc: "Algebraic integers 장, Number fields 절, alg-NT/numfield.tex:180–222 (definition 187–191, Example [Prototypical example] 192–197, Example [Adjoining an algebraic number] 212–217); Minkowski bound and class groups 장, The discriminant of a number field 절, alg-NT/classgrp.tex:250; The class group 절, Example [Ideal classes in ℚ(√−5)], classgrp.tex:39–45; Algebraic integers 장, Algebraic numbers and algebraic integers 절, numfield.tex:50, 129"
     checked: original
-    note: "출처는 수체를 ℚ 를 부분체로 품고 ℚ 위에서 유한차원인 체로 정의하고(187–191행), 대표 예 ℚ(√2) = {a + b√2 : a, b ∈ ℚ} 의 차수가 2 이고 기저가 1, √2 라고 적으며(192–198행), ℚ(α) 의 기저가 1, α, …, α^{m−1} 이라는 예를 든다(212–217행). 이 항목의 (2)는 이 두 예를 d 에 대하여 진술한 것이다. classgrp.tex:250 은 'K = ℚ(√d) for d ≠ 1 squarefree' 로 이차체를 적고, classgrp.tex:40 은 ℚ(√−5) 를 'an imaginary quadratic field' 라 부른다. 이 장들은 ℚ ⊆ ℂ 로 보고 √−3, √−5 같은 기호를 쓰며, d < 0 일 때 √d 가 어느 복소수인지 적지 않는다. 이 항목은 ℚ 를 ι 로 옮긴 ι(ℚ) 위에서 체를 만들고, d < 0 일 때 √d 를 ι(√(−d))·i 로 정했다. (3)의 실수 속 ℚ(√d) 와의 일치, (4)의 실수인 원소에 관한 진술은 이 사이트가 증명했다."
+    note: "출처는 수체를 ℚ 를 부분체로 품고 ℚ 위에서 유한차원인 체로 정의하고(187–191행), 대표 예 ℚ(√2) = {a + b√2 : a, b ∈ ℚ} 의 차수가 2 이고 기저가 1, √2 라고 적으며(192–197행), ℚ(α) 의 기저가 1, α, …, α^{m−1} 이라는 예를 든다(212–217행). 이 항목의 (2)는 이 두 예를 d 에 대하여 진술한 것이다. classgrp.tex:250 은 'K = ℚ(√d) for d ≠ 1 squarefree' 로 이차체를 적고, classgrp.tex:40 은 ℚ(√−5) 를 'an imaginary quadratic field' 라 부른다. 이 장들은 ℚ ⊆ ℂ 로 보고 √−3, √−5 같은 기호를 쓰며, d < 0 일 때 √d 가 어느 복소수인지는 d = −1 에서 'i = √−1' 로 적는 것(numfield.tex:50, 129)밖에는 정하지 않는다. 이 항목은 ℚ 를 ι 로 옮긴 ι(ℚ) 위에서 체를 만들고, d < 0 일 때 √d 를 ι(√(−d))·i 로 정했다. (3)의 실수 속 ℚ(√d) 와의 일치, (4)의 실수인 원소에 관한 진술은 이 사이트가 증명했다."
   - ref: stein-algebraic-number-theory
     loc: "2.3.2절 Number fields, rings of integers, and orders, Definition 2.3.12, p.30; Example 2.3.15, p.30; 7.2절 Class Number 1, p.83; 9.2.1절 Quadratic Extensions, p.102"
     checked: original

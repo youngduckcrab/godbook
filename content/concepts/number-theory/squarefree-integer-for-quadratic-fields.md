@@ -11,9 +11,9 @@ requires: [prime-number, well-ordering-principle, even-and-odd, divisibility, gr
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "The ring of integers 장, The ring of integers 절의 연습 [Annoying but straightforward], alg-NT/norm-trace.tex:261–273; Minkowski bound and class groups 장, The discriminant of a number field 절, alg-NT/classgrp.tex:250; alg-NT/pell.tex:167"
+    loc: "The ring of integers 장, The ring of integers 절의 연습 [Annoying but straightforward], alg-NT/norm-trace.tex:261–272; Minkowski bound and class groups 장, The discriminant of a number field 절, alg-NT/classgrp.tex:250; alg-NT/pell.tex:167"
     checked: original
-    note: "출처는 '제곱 인수가 없는 정수'를 따로 정의하지 않고 'd a squarefree positive integer'(norm-trace.tex:263), 'K = ℚ(√d) for d ≠ 1 squarefree'(classgrp.tex:250), 'Assume d is a squarefree integer'(pell.tex:167)처럼 조건으로 쓴다. norm-trace.tex:261–273 의 연습은 유리수 a, b 에 대하여 2a, a² − db² 가 정수인지를 d 를 4 로 나눈 나머지로 판정하라고 하며, 이 항목의 (3)과 (4)는 그 연습을 풀 때 쓰는 사실이다. 정수의 정의, (1)–(6)의 진술과 증명은 이 사이트가 썼다."
+    note: "출처는 '제곱 인수가 없는 정수'를 따로 정의하지 않고 'd a squarefree positive integer'(norm-trace.tex:263), 'K = ℚ(√d) for d ≠ 1 squarefree'(classgrp.tex:250), 'Assume d is a squarefree integer'(pell.tex:167)처럼 조건으로 쓴다. norm-trace.tex:261–272 의 연습은 유리수 a, b 에 대하여 2a, a² − db² 가 정수인지를 d 를 4 로 나눈 나머지로 판정하라고 하며, 이 항목의 (3)과 (4)는 그 연습을 풀 때 쓰는 사실이다. 제곱 인수가 없는 정수의 정의, (1)–(6)의 진술과 증명은 이 사이트가 썼다."
   - ref: stein-algebraic-number-theory
     loc: "7.2절 Class Number 1, p.83"
     checked: original
