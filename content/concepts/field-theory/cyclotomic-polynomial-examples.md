@@ -21,7 +21,7 @@ sources:
   - ref: macdonald-modern-algebra
     loc: "Qualifying Exams 부록, June 2020 절의 Section III: Fields and Galois Theory 소절, source/main.ptx:26618–26624"
     checked: original
-    note: "출처의 풀이는 ζ = e^{πi/5} 를 'a primitive 10th root of unity' 라 하고 'This is the root a cyclotomic polynomial of degree 9 which is irreducible in Q[x]' 라고 적은 뒤 [K : Q] = 40 이라 한다(K = F(ζ), [F : Q] = 5). ζ 는 원시 10제곱근이므로 그 최소다항식은 이 항목의 (1)의 Φ₁₀ 이고 차수는 φ(10) = 4 이다. 둘째 확인 질문이 같은 대상이다."
+    note: "출처의 풀이는 ζ = e^{πi/5} 를 'a primitive 10th root of unity' 라 하고 'This is the root a cyclotomic polynomial of degree 9 which is irreducible in Q[x]' 라고 적은 뒤 [K : Q] = 40 이라 한다(K = F(ζ), [F : Q] = 5). ζ 는 원시 10제곱근이므로 그 최소다항식은 이 항목의 (1)의 Φ₁₀ 이고 차수는 φ(10) = 4 이다. 출처는 [K : Q] 를 40 이라 하지만, [F : Q] = 5 와 [Q(ζ) : Q] = 4 가 서로소이므로 [K : Q] 는 5 · 4 = 20 이다. 둘째 확인 질문이 같은 대상이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(데데킨트 길의 기약성 증명 통독, Φ_1·Φ_2·n = 4 경계, 앞 강의 네 줄의 word-diff)"

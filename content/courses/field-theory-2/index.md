@@ -10,7 +10,6 @@ status: in-progress
 planned_units:
   - 작도할 수 있는 수의 체
   - 세 가지 작도 문제
-  - 원분체와 갈루아 군
   - 가우스–방첼
 ---
 
