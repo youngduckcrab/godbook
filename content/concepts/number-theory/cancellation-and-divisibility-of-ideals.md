@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "122–128행의 Remark 는 원소 c 와 아이디얼 𝔞 에 대하여 c𝔞 = (c) · 𝔞 라고 적는다. 143–145행의 Definition 은 𝔞 ⊇ 𝔟 일 때 𝔞 가 𝔟 를 나눈다고 하고 𝔞 | 𝔟 로 쓴다. 곧 출처는 나눔을 포함으로 정의한다. 이 항목은 나눔을 J = IL 꼴로 정의하고, 출처의 정의와 같은 뜻임을 (3)으로 증명한다. 146–150행은 (3) 이 (15) 를 나눈다는 것과, ℤ[√−5] 에서 (3, 1 − √−5) 가 (3) 과 (1 − √−5) 를 나눈다는 것을 예로 든다. (3, 1 − √−5) 는 이 항목의 예시 'd = −5 에서 3 을 품는 아이디얼'의 I 의 켤레 아이디얼이고, 그 예시는 I 가 3𝒪_{−5} 를 나눈다는 것을 다룬다."
   - ref: stein-algebraic-number-theory
-    loc: "3.1절 Dedekind Domains, Definition 3.1.9 와 그 뒤 문단, p.44; Theorem 3.1.8, p.44; 20장 Exercises, 연습문제 21, p.204"
+    loc: "3.1절 Dedekind Domains, Definition 3.1.9 와 그 뒤 문단, p.44; Theorem 3.1.8, p.44; 7.3절, Example 7.3.2, p.84; 20장 Exercises, 연습문제 21, p.204"
     checked: original
-    note: "Definition 3.1.9 는 O_K 의 아이디얼 I, J 에 대하여 I ⊃ J 일 때 I 가 J 를 나눈다고 정의하고, 그 뒤 문단은 K = ℚ 에서 이것이 정수의 나눔과 같다는 것을 보인다. 연습문제 21 도 'p | I means that I ⊂ p' 라고 적는다. Theorem 3.1.8 은 분수 아이디얼이 곱셈으로 군을 이룬다는 것이고, 출처는 소거를 그 역원으로 한다(p.46 Theorem 3.1.11 의 증명의 'by Theorem 3.1.8 we can cancel I from both sides'). 이 항목은 분수 아이디얼과 역원을 쓰지 않고 켤레 아이디얼과의 곱으로 소거한다."
+    note: "Definition 3.1.9 는 O_K 의 아이디얼 I, J 에 대하여 I ⊃ J 일 때 I 가 J 를 나눈다고 정의하고, 그 뒤 문단은 K = ℚ 에서 이것이 정수의 나눔과 같다는 것을 보인다. 연습문제 21 도 'p | I means that I ⊂ p' 라고 적는다. Theorem 3.1.8 은 분수 아이디얼이 곱셈으로 군을 이룬다는 것이고, 출처는 소거를 그 역원으로 한다(p.46 Theorem 3.1.11 의 증명의 'by Theorem 3.1.8 we can cancel I from both sides'). 이 항목은 분수 아이디얼과 역원을 쓰지 않고 켤레 아이디얼과의 곱으로 소거한다. Example 7.3.2 는 ℚ(i) 에서 2O_K = (1 + i)² 이라고 적고, 확인 질문 '$d = -1$에서 아이디얼 $(1 + i)$는 $2\\mathcal{O}_{-1}$을 나누는가?' 가 같은 등식에 이른다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 켤레 아이디얼과의 곱의 증명을 통독하고 출처 인용을 원문으로 확인했다"

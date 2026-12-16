@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, rational-numbers-field, complex-field, comple
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "The ring of integers 장, Norms and traces 절, definition alg-NT/norm-trace.tex:10–14, Example [Norm of a+b√2] :74–82; Minkowski bound and class groups 장, The discriminant of a number field 절, alg-NT/classgrp.tex:101–107"
+    loc: "The ring of integers 장, Norms and traces 절, definition alg-NT/norm-trace.tex:10–14, Example [Norm of a+b√2] :74–82; Minkowski bound and class groups 장, The discriminant of a number field 절, alg-NT/classgrp.tex:101–108, Example [Discriminant of ℚ(i)] :207–211; Algebraic integers 장, Motivation from high school algebra 절, alg-NT/numfield.tex:56–79"
     checked: original
-    note: "출처는 대수적 수의 (갈루아) 켤레를 그 최소다항식의 근으로 정의하고(norm-trace.tex:10–14), b ≠ 0 일 때 a + b√2 의 켤레가 a ± b√2 라고 적는다(74–82행). classgrp.tex:101–107 은 ℚ(√2) 를 ℂ 에 넣는 두 매장이 항등함수와 a + b√2 를 a − b√2 로 보내는 켤레라고 적는다. 이 항목의 σ_d 는 그 둘째 매장을 d 에 대하여 정의한 것이고, (2)의 '고정하는 준동형은 둘뿐' 이 출처의 이 문장에 해당한다. 출처는 그것이 체의 자기동형이라는 것을 증명하지 않고, 이 항목의 (1)은 이 사이트가 곱의 식으로 직접 증명했다. (3), (4)는 이 사이트가 덧붙인 진술이다."
+    note: "출처는 대수적 수의 (갈루아) 켤레를 그 최소다항식의 근으로 정의하고(norm-trace.tex:10–14), b ≠ 0 일 때 a + b√2 의 켤레가 a ± b√2 라고 적는다(74–82행). classgrp.tex:101–107 은 ℚ(√2) 를 ℂ 에 넣는 두 매장이 항등함수와 a + b√2 를 a − b√2 로 보내는 켤레라고 적는다. 이 항목의 σ_d 는 그 둘째 매장을 d 에 대하여 정의한 것이고, (2)의 '고정하는 준동형은 둘뿐' 이 출처의 이 문장에 해당한다. 출처는 그것이 체의 자기동형이라는 것을 증명하지 않고, 이 항목의 (1)은 이 사이트가 곱의 식으로 직접 증명했다. numfield.tex:56–79 는 α 를 근으로 갖는 유리수 계수 다항식 A 를 α 의 최소다항식이 나누므로 최소다항식의 다른 근도 A 의 근이라고 적고, 2 + √2 가 A(x) = x³ − 3x² − 2x + 2 의 근이면 2 − √2 도 근이라는 예를 든다. 이 항목의 (3)과 같은 사실을 최소다항식으로 보인 것이다. classgrp.tex:108 은 ℚ(√2) 의 두 매장의 상이 모두 실수라고 적고, 207–211행은 ℚ(i) 를 ℂ 에 넣는 두 매장이 항등함수와 켤레복소수라고 적는다. 이 항목의 (4)의 (ii)와 (4)의 (i)의 d = −1 인 경우와 같은 내용이다."
   - ref: stein-algebraic-number-theory
     loc: "2.4절 Norms and Traces, Example 2.4.1, p.33; 9.1절, Definition 9.1.1 (Galois) 와 그 뒤 문단, p.99"
     checked: original

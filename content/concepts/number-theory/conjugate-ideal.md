@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "9.2절 첫 문단은 K 가 ℚ 의 갈루아 확대이고 σ ∈ Gal(K/ℚ) 이면 O_K 의 아이디얼 I 에 대하여 σ(I) = {σ(x) : x ∈ I} 도 O_K 의 아이디얼이라고 증명 없이 적는다. 이 항목의 정의와 (1)은 이것을 이차 수체의 σ_d 에 쓴 것이다. 같은 쪽의 문단은 σ 가 유한체의 동형 O_K/P → O_K/σ(P) 를 준다고 적고, 그래서 P 와 σ(P) 의 잉여류 차수가 같다고 적는다. 이 항목의 (5)는 그 가운데 소 아이디얼과 극대 아이디얼이 옮겨진다는 부분을 몫환 없이 직접 증명한 것이고, (4)의 노름의 같음은 잉여류 차수가 같다는 것을 영이 아닌 모든 아이디얼의 노름으로 진술한 것이다. 같은 쪽의 식 (9.2.1)은 σ((a)/p) = (σ(a))/σ(p) 꼴의 계산을 쓰고, 이 항목의 (2)와 (3)의 (iii)이 정수 아이디얼에서 같은 꼴의 등식이다."
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, alg-NT/dedekind.tex:404–415, :648–651; Minkowski bound and class groups 장, alg-NT/classgrp.tex:767–770"
+    loc: "Unique factorization (finally!) 장, alg-NT/dedekind.tex:404–415, :646–651; Minkowski bound and class groups 장, alg-NT/classgrp.tex:767–770"
     checked: original
     note: "dedekind.tex 404–415행의 예는 ℤ[√−5] 에서 q₁ = (1 + √−5, 3) 과 q₂ = (1 − √−5, 3) 을 함께 들고, 650행은 (2 + i) 와 (2 − i) 의 노름이 둘 다 5 라고 적는다. 두 쌍은 이 항목의 뜻에서 서로의 켤레 아이디얼이지만 출처는 그 이름을 쓰지 않는다. classgrp.tex 767–770행은 갈루아 확대이면 Gal(K/ℚ) 의 원소 σ 에 대한 σ(b) 의 곱이 (n) 이라고 증명 없이 적고, σ(b) 를 따로 정의하지 않는다."
 status: reviewed

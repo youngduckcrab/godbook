@@ -11,13 +11,13 @@ requires: [prime-number, integer-cancellation, ring-homomorphism, ring-examples,
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "3.1절, Definition 3.1.4, p.42–43; Proposition 3.1.5, p.43; 연습문제 10, p.202"
+    loc: "3.1절, Definition 3.1.4, p.42–43; Proposition 3.1.5, p.43; 7.3절, Example 7.3.3, p.85; 연습문제 10, p.202"
     checked: original
-    note: "Definition 3.1.4 는 데데킨트 정역의 조건 가운데 하나로 영이 아닌 소 아이디얼이 모두 극대 아이디얼일 것을 든다. Proposition 3.1.5 의 증명은 영이 아닌 소 아이디얼 p 의 원소 α 의 최소다항식의 상수항이 p 에 드는 0 이 아닌 정수임을 보이고, O_K/p 가 유한 정역이므로 체라는 것(연습문제 10)으로 p 가 극대임을 보인다. 이 항목의 (3)은 같은 결론을 이차 수체에서 아이디얼의 노름으로 몫환이 유한함을 써서 보인 것이고, 마지막 단계는 같다."
+    note: "Definition 3.1.4 는 데데킨트 정역의 조건 가운데 하나로 영이 아닌 소 아이디얼이 모두 극대 아이디얼일 것을 든다. Proposition 3.1.5 의 증명은 영이 아닌 소 아이디얼 p 의 원소 α 의 최소다항식의 상수항이 p 에 드는 0 이 아닌 정수임을 보이고, O_K/p 가 유한 정역이므로 체라는 것(연습문제 10)으로 p 가 극대임을 보인다. 이 항목의 (3)은 같은 결론을 이차 수체에서 아이디얼의 노름으로 몫환이 유한함을 써서 보인 것이고, 마지막 단계는 같다. Example 7.3.3 은 ℚ(√5) 에서 O_K = ℤ[γ], γ = (1 + √5)/2 가 x² − x − 1 의 근이고 이 다항식이 법 2 로 기약이므로 2O_K 가 소 아이디얼이라고 적는다. 반례 '노름이 소수가 아닌 극대 아이디얼'은 같은 아이디얼 ι(2)𝒪₅ 를 몫의 곱셈표로 다룬다."
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, Theorem [Important: prime ideals divide rational primes] alg-NT/dedekind.tex:234–240, 예 :241–244, proof :251–275; Example [Factoring 6 in the integers of ℚ(√−5)] 뒤의 문단 :421–436; Example [Ideal norm of (2+i) in the Gaussian integers] :648–651"
+    loc: "Unique factorization (finally!) 장, Theorem [Important: prime ideals divide rational primes] alg-NT/dedekind.tex:234–240, 예 :241–244, proof :251–275; Example [Factoring 6 in the integers of ℚ(√−5)] 뒤의 문단 :421–436; Example [Ideal norm of (2+i) in the Gaussian integers] :646–651"
     checked: original
-    note: "234–240행의 정리는 O_K 의 영이 아닌 소 아이디얼이 유리 소수 p 를 품고 극대라고 진술하고, 251–275행의 증명은 O_K/(p) → O_K/p 로 몫이 유한함을 보인 뒤 유한 정역이 체라는 것을 쓴다. 이 항목의 (3)은 같은 결론의 이차 수체판이다. 241–244행은 (2 + i) ⊆ ℤ[i] 에서 p = 5 이고 0 ≤ a, b ≤ 4 인 점으로 잉여류가 다 덮인다고 적는다. 421–436행은 ℤ[√−5] 의 p = (1 + √−5, 2) 에 대하여 O_K/p 를 ℤ[x]/(x² + 5, 2, 1 + x) 로 계산하게 하고 ℤ/2 와 동형이라고 결론짓게 하며, 648–651행은 O_K/(2 + i) ≅ F₅ 라고 적는다. 둘 다 이 항목의 (2)에서 c = 1 인 경우의 예이다."
+    note: "234–240행의 정리는 O_K 의 영이 아닌 소 아이디얼이 유리 소수 p 를 품고 극대라고 진술하고, 251–275행의 증명은 O_K/(p) → O_K/p 로 몫이 유한함을 보인 뒤 유한 정역이 체라는 것을 쓴다. 이 항목의 (3)은 같은 결론의 이차 수체판이다. 241–244행은 (2 + i) ⊆ ℤ[i] 에서 p = 5 이고 0 ≤ a, b ≤ 4 인 점으로 잉여류가 다 덮인다고 적는다. 421–436행은 ℤ[√−5] 의 p = (1 + √−5, 2) 에 대하여 O_K/p 를 ℤ[x]/(x² + 5, 2, 1 + x) 로 계산하게 하고 𝔽₂ 와 동형이라고 결론짓게 하며, 646–651행은 O_K/(2 + i) ≅ F₅ 라고 적는다. 둘 다 이 항목의 (2)에서 c = 1 인 경우의 예이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 표준 기저 판정을 다시 계산하고 출처 주장을 검색했다"

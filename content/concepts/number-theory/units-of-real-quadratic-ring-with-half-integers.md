@@ -13,13 +13,13 @@ sources:
   - ref: chen-napkin
     loc: "Bonus: Let's solve Pell's equation! 장, Finding fundamental units 절, Theorem [Fundamental units of Pell's equations] alg-NT/pell.tex:165–179; Pell's equation 절 :181–224; 연습문제 prob:unit_cubed :244–250"
     checked: original
-    note: "Theorem [Fundamental units of Pell's equations] (b)는 d ≡ 1 (mod 4) 이면 기본 가역원이 x² − dy² = ±1 의 가장 작은 반정수 해에서 온다고 진술하고 증명은 하지 않는다. 181–189행은 d ≡ 1 (mod 4) 이면 정수환이 ℤ[½(1 + √d)] 이어서 기본 가역원이 펠 방정식의 해가 아닐 수 있다고 적고(d = 5 의 (½, ½)), 정수 해는 결국 모두 거듭제곱으로 나온다고 적는다. 이 항목의 (5)의 (iv)가 그 범위를 정확히 진술한 것이다. 예 'x² − 5y² = ±1'(192–224행)은 u = ½ + ½√5 의 거듭제곱 uⁿ(n = −2, …, 6)의 표를 들고, 첫 정수 해가 u³ = 2 + √5 이고 노름 +1 인 첫 해가 u⁶ = 9 + 4√5 이며 세 번째 거듭제곱마다 정수 해가 나온다고 적는다. 이 항목의 (3), (5)의 (ii)를 d = 5 에 쓴 것과 같은 내용이다. 연습문제 prob:unit_cubed 는 양의 제곱 인수가 없는 d 와 기본 가역원 u 에 대하여 u ∈ ℤ[√d] 이거나 uⁿ ∈ ℤ[√d] 인 것이 정확히 3 | n 일 때임을 보이라고 한다. 이 항목의 (3)과 (4)의 (ii)는 그 앞부분(u³ ∈ ℤ[√d], u ∉ ℤ[√d] 이면 u² ∉ ℤ[√d])을 진술한다. 예시 'd = 29 의 기본 가역원과 그 세제곱'은 예 'x² − 5y² = ±1' 과 같은 발상을 d = 29 에 쓴 것이다."
+    note: "Theorem [Fundamental units of Pell's equations] (b)는 d ≡ 1 (mod 4) 이면 기본 가역원이 x² − dy² = ±1 의 가장 작은 반정수 해에서 온다고 진술하고 증명은 하지 않는다. 181–189행은 d ≡ 1 (mod 4) 이면 정수환이 ℤ[½(1 + √d)] 이어서 기본 가역원이 펠 방정식의 해가 아닐 수 있다고 적고(d = 5 의 (½, ½)), 정수 해는 결국 모두 거듭제곱으로 나온다고 적는다. 이 항목의 (5)의 (iv)가 그 범위를 정확히 진술한 것이다. 예 'x² − 5y² = ±1'(192–224행)은 u = ½ + ½√5 의 거듭제곱 uⁿ(n = −2, …, 6)의 표를 들고, 첫 정수 해가 u³ = 2 + √5 이고 노름 +1 인 첫 해가 u⁶ = 9 + 4√5 이며 세 번째 거듭제곱마다 정수 해가 나온다고 적는다. 이 항목의 (3), (5)의 (ii)를 d = 5 에 쓴 것과 같은 내용이다. 연습문제 prob:unit_cubed 는 양의 제곱 인수가 없는 d 와 기본 가역원 u 에 대하여 u ∈ ℤ[√d] 이거나 uⁿ ∈ ℤ[√d] 인 것이 정확히 3 | n 일 때임을 보이라고 한다. 이 항목의 (3)이 모든 가역원에 대해 그 앞부분(u³ ∈ ℤ[√d], u ∉ ℤ[√d] 이면 u² ∉ ℤ[√d])을 진술하고, (4)의 (ii)와 (iii)이 기본 가역원 ε_d 에 대해 같은 것을 진술한다. 예시 'd = 29 의 기본 가역원과 그 세제곱'은 예 'x² − 5y² = ±1' 과 같은 발상을 d = 29 에 쓴 것이다."
   - ref: stein-algebraic-number-theory
     loc: "8.2.1절 Pell's Equation, p.93–94; Exercise 8.2.1, p.94"
     checked: original
     note: "8.2.1절은 Q(√5) 의 가역원군의 생성원 u = √5/2 − 1/2 를 Sage 로 구하고 'The subgroup of cubes gives us the units with integer x, y (not both negative)' 라고 적은 뒤 u, …, u⁶ 을 늘어놓는다. Exercise 8.2.1 은 Q(√5) 의 정수환의 가역원 가운데 x, y 가 정수인 것 S 가 부분군임을 보이고(요점은 역원의 좌표가 정수라는 것이라고 적는다), 세제곱 전체의 부분군 U³ 과 S 가 같음을 보이라고 한다. 이 항목의 (4)의 (i)은 S 가 부분군이라는 것을 모든 d > 1 에서 진술하고, (3)은 U³ ⊆ S 를 d ≡ 1 (mod 4) 인 모든 d 에서 진술한다."
   - ref: greicius-elementary-number-theory
-    loc: "Quadratic rings of integers, Unit groups of quadratic extensions 절, th_quad_ring_units_imaginary 뒤의 remark, source/s_quad_ring_units.ptx:35–44"
+    loc: "Math 336-2 장, Unit groups of quadratic extensions 절, th_quad_ring_units_imaginary 뒤의 remark, source/s_quad_ring_units.ptx:35–44"
     checked: original
     note: "remark 는 정수환의 원소를 어느 경우든 α = m/2 + (n/2)√d(m, n 은 정수)로 쓸 수 있고, d ≡ 2, 3 (mod 4) 이면 m, n 이 짝수여야 하며 d ≡ 1 (mod 4) 이면 m ≡ n (mod 2) 여야 한다고 적는다. 이 항목의 (1)의 앞부분과 같은 내용이다."
 status: reviewed

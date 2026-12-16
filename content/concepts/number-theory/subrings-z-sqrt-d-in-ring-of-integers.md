@@ -11,11 +11,11 @@ requires: [divisibility, even-and-odd, complex-field, power-in-a-group, left-cos
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "2.3.2절, Definition 2.3.17, p.31; 6.2절, Example 6.2.8, p.74; 9.2.1절 Quadratic Extensions, p.103"
+    loc: "2.3.2절, Definition 2.3.17, p.31; 6.2절, Example 6.2.8, p.74; 9.2.1절 Quadratic Extensions, p.103; 20장 Exercises, 연습문제 7, p.202, 연습문제 30, p.205"
     checked: original
-    note: "Definition 2.3.17 은 O_K 의 부분환 R 로서 몫 O_K/R 이 유한인 것을 order 라 하고, ℤ[i] 의 부분환 ℤ + niℤ(n ≠ 0)가 order 이며 ℤ 는 지표가 유한하지 않아 order 가 아니라고 적는다. 이 항목의 (3)의 (iii)은 d ≡ 1 (mod 4) 이면 ι(ℤ)[√d] 가 지표 2 인 부분환, 곧 출처의 뜻에서 order 임을 보인다. 이 사이트는 order 라는 이름을 쓰지 않는다. Example 6.2.8 은 ℚ(√5) 에서 ℤ[√5] 의 판별식 20 과 O_K 의 판별식 5 로부터 [O_K : ℤ[√5]] = 2 를 얻고, 9.2.1절(p.103)은 'the order ℤ[√5] has index 2 in O_K' 라고 적는다. 이 항목은 그 지표를 판별식 없이 좌표로 직접 셌다."
+    note: "Definition 2.3.17 은 O_K 의 부분환 R 로서 몫 O_K/R 이 유한인 것을 order 라 하고, ℤ[i] 의 부분환 ℤ + niℤ(n ≠ 0)가 order 이며 ℤ 는 지표가 유한하지 않아 order 가 아니라고 적는다. 이 항목의 (3)의 (iii)은 d ≡ 1 (mod 4) 이면 ι(ℤ)[√d] 가 지표 2 인 부분환, 곧 출처의 뜻에서 order 임을 보인다. 이 사이트는 order 라는 이름을 쓰지 않는다. Example 6.2.8 은 ℚ(√5) 에서 ℤ[√5] 의 판별식 20 과 O_K 의 판별식 5 로부터 [O_K : ℤ[√5]] = 2 를 얻고, 9.2.1절(p.103)은 'the order ℤ[√5] has index 2 in O_K' 라고 적는다. 이 항목은 그 지표를 판별식 없이 좌표로 직접 셌다. 연습문제 7(p.202)은 ℚ(i) 에서 ℤ[i], ℤ[i/2], ℤ[17i] 가 order 인지 묻고, 연습문제 30(p.205)은 ℚ(√5) 의 정수환 안에 판별식이 20 인 order 가 있는지 묻는다(ℤ[√5] 가 그런 order 이다)."
   - ref: chen-napkin
-    loc: "Bonus: Let's Play Algebraic Number Theory 장의 Unique factorization works 절, Example [What went wrong if 𝒜 is not integrally closed?] alg-NT/dedekind.tex:304–316; The ring of integers 장, The ring of integers 절, 일반 공식 alg-NT/norm-trace.tex:298–305"
+    loc: "Unique factorization (finally!) 장, Unique factorization works 절, Example [What went wrong if 𝒜 is not integrally closed?] alg-NT/dedekind.tex:304–316; The ring of integers 장, The ring of integers 절, 일반 공식 alg-NT/norm-trace.tex:298–305"
     checked: original
     note: "dedekind.tex 304–316행의 예는 𝒜 = ℤ[√−3] 이 정수적으로 닫혀 있지 않은 까닭으로 (1 + √−3)/2 가 x² − x + 1 의 근이면서 𝒜 에 들지 않는다는 것을 들고, 그 환에서 아이디얼 (2, 1 + √−3) 의 제곱이 유일하게 분해되지 않는다고 적는다. 예시 'd = −3 에서 빠지는 원소' 는 그 앞부분과 같은 원소를 다룬다. norm-trace.tex 298–305행은 d ≡ 2, 3 (mod 4) 이면 정수환이 ℤ[√d] 라고 적고, 이 항목의 (2)가 그 경우이다."
 status: reviewed

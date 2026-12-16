@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "7.2절의 첫 문장은 류수가 1 인 수체가 정확히 정수환이 주 아이디얼 정역인 수체라고 적는다. 이 항목의 (1)의 (i)과 (ii)의 동치는 그것을 이차 수체에서 진술한 것이다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, 첫머리 alg-NT/classgrp.tex:3–9, Computation of class numbers 절, remark :665–667; Unique factorization (finally!) 장, Unique factorization works 절, remark dedekind.tex:294–300, :378–386; The factoring algorithm 절, example :404–417, :451–462"
+    loc: "Minkowski bound and class groups 장, 첫머리 alg-NT/classgrp.tex:3–9, Computation of class numbers 절, remark :665–667; Unique factorization (finally!) 장, Unique factorization works 절, remark dedekind.tex:294–302, :378–386; The factoring algorithm 절, example :404–417, :451–462"
     checked: original
-    note: "classgrp.tex 3–4행은 아이디얼의 유일 인수분해가 주 아이디얼 정역에서는 유일 인수분해 정역을 준다고 적고, 9행은 류군이 자명하면 정수환이 주 아이디얼 정역이라고 적는다. 665–667행의 remark 는 Cl_K = 1 이면 정수환이 주 아이디얼 정역이고 따라서 유일 인수분해 정역이라고 적는다. dedekind.tex 294–300행의 remark 는 정역에서 소원과 기약원이 같으면 원소의 유일 인수분해가 된다고 적는다. 이 항목의 (1)의 (iii)과 (iv)의 동치와 같은 생각이다. 378–386행은 주 아이디얼 정역인 데데킨트 정역에서 원소가 유일하게 분해된다고 적고, 386행에서 '(In fact, the converse of this is true.)'라고만 덧붙인다. 이 항목의 (1)의 (iii)에서 (ii)로 가는 방향이 그 역이고, 증명은 (2)의 소원으로 간다. 404–417행의 example 과 451–462행은 ℤ[√−5] 에서 (2) = 𝔭² 이고 a² + 5b² = 2 인 원소가 없어 𝔭 가 주 아이디얼이 아니라고 보인다. 반례 'd = −5 에서 관성이 아닌데 노름으로 나타나지 않는 소수 2'는 같은 대상의 같은 사실이다."
+    note: "classgrp.tex 3–4행은 아이디얼의 유일 인수분해가 주 아이디얼 정역에서는 유일 인수분해 정역을 준다고 적고, 9행은 류군이 자명하면 정수환이 주 아이디얼 정역이라고 적는다. 665–667행의 remark 는 Cl_K = 1 이면 정수환이 주 아이디얼 정역이고 따라서 유일 인수분해 정역이라고 적는다. dedekind.tex 294–302행의 remark 는 정역에서 소원과 기약원이 같으면 원소의 유일 인수분해가 된다고 적는다. 이 항목의 (1)의 (iii)과 (iv)의 동치와 같은 생각이다. 378–386행은 주 아이디얼 정역인 데데킨트 정역에서 원소가 유일하게 분해된다고 적고, 386행에서 '(In fact, the converse of this is true.)'라고만 덧붙인다. 이 항목의 (1)의 (iii)에서 (ii)로 가는 방향이 그 역이고, 증명은 (2)의 소원으로 간다. 404–417행의 example 과 451–462행은 ℤ[√−5] 에서 (2) = 𝔭² 이고 a² + 5b² = 2 인 원소가 없어 𝔭 가 주 아이디얼이 아니라고 보인다. 반례 'd = −5 에서 관성이 아닌데 노름으로 나타나지 않는 소수 2'는 같은 대상의 같은 사실이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 열다섯 d 의 어림과 증인 원소를 다시 따졌다"

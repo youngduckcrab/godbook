@@ -11,9 +11,9 @@ requires: [divisibility, rational-numbers-field, complex-field, ring-basic-prope
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "The ring of integers 장, The ring of integers 절, Example [Rationalizing the denominator] alg-NT/norm-trace.tex:310–316, Theorem [K = ℚ·O_K] :319–330, Theorem [O_K is a free ℤ-module of rank n] :399–408 와 그 뒤 문단 :410–419"
+    loc: "The ring of integers 장, The ring of integers 절, Example [Rationalizing the denominator] alg-NT/norm-trace.tex:310–316, Theorem [K = ℚ·O_K] :319–330, Theorem [O_K is a free ℤ-module of rank n] :399–410 와 그 뒤 문단 :412–419"
     checked: original
-    note: "319–330행의 정리는 수체 K 의 모든 원소 x 에 nx ∈ O_K 인 정수 n 이 있다고 진술하고, 증명은 최소다항식이나 노름을 써 보라는 연습문제로 남긴다. 310–316행의 예는 1/(4 + √3) = (4 − √3)/13 으로 그 경우를 보인다. 예시 '분모 없애기' 는 같은 계산을 1/(5 + √3) 에서 한 것이다. 이 항목의 (6)은 그 정리를 이차 수체에서 진술하고 기저의 좌표로 증명한 것이다. 399–408행의 정리는 차수 n 인 수체의 O_K 가 자유 계수 n 인 자유 ℤ-가군이라고 진술하고 증명을 뒤 장으로 미룬다. 이 항목의 (2)는 n = 2 의 경우를 정수환의 꼴로 직접 보인 것이다. 410–419행은 O_K 를 K 안의 격자로 본다고 적는다."
+    note: "319–330행의 정리는 수체 K 의 모든 원소 x 에 nx ∈ O_K 인 정수 n 이 있다고 진술하고, 증명은 최소다항식이나 노름을 써 보라는 연습문제로 남긴다. 310–316행의 예는 1/(4 + √3) = (4 − √3)/13 으로 그 경우를 보인다. 예시 '분모 없애기' 는 같은 계산을 1/(5 + √3) 에서 한 것이다. 이 항목의 (6)은 그 정리를 이차 수체에서 진술하고 기저의 좌표로 증명한 것이다. 399–408행의 정리는 차수 n 인 수체의 O_K 가 자유 계수 n 인 자유 ℤ-가군이라고 진술하고 증명을 뒤 장으로 미룬다. 이 항목의 (2)는 n = 2 의 경우를 정수환의 꼴로 직접 보인 것이다. 412–419행은 O_K 를 K 안의 격자로 본다고 적는다."
   - ref: stein-algebraic-number-theory
     loc: "2.3.2절, Lemma 2.3.19, p.32; 2.4절, Proposition 2.4.5, p.35; Definition 2.4.2, p.33; 2.3.2절, Example 2.3.15, p.30"
     checked: original

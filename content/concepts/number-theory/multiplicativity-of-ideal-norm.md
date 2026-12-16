@@ -11,13 +11,13 @@ requires: [ring, integral-domain, finite-product, ideal, ideal-generated-by-fini
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "6.3절, Lemma 6.3.3, Proposition 6.3.4 와 그 증명, p.75"
+    loc: "5.1절, Lemma 5.1.2, p.62; 6.3절, Lemma 6.3.3, Proposition 6.3.4 와 그 증명, p.75, Example 6.3.5, p.75–76; 7.3절, Example 7.3.4, p.85"
     checked: original
-    note: "Proposition 6.3.4 는 분수 아이디얼 I, J 에 대하여 Norm(IJ) = Norm(I) · Norm(J) 를 진술한다. 증명은 Lemma 6.3.3 으로 정수 아이디얼의 경우로 줄인 뒤, 서로소인 두 아이디얼에는 중국인의 나머지 정리를, 같은 소 아이디얼의 거듭제곱에는 몫 O_K/p^n 의 거듭제곱 사슬을 쓴다. 이 항목의 (1)이 정수 아이디얼의 경우이고, 증명은 다른 길이다. Lemma 6.3.3 은 a ∈ K 와 정수 아이디얼 I 에 대하여 Norm(aI) = |Norm_{K/ℚ}(a)| Norm(I) 를 진술한다. 이 항목의 (4)는 그 가운데 a 가 정수환의 원소인 경우이다."
+    note: "Proposition 6.3.4 는 분수 아이디얼 I, J 에 대하여 Norm(IJ) = Norm(I) · Norm(J) 를 진술한다. 증명은 Lemma 6.3.3 으로 정수 아이디얼의 경우로 줄인 뒤, 서로소인 두 아이디얼에는 중국인의 나머지 정리를, 같은 소 아이디얼의 거듭제곱에는 몫 O_K/p^n 의 거듭제곱 사슬을 쓴다. 이 항목의 (1)이 정수 아이디얼의 경우이고, 증명은 다른 길이다. Lemma 6.3.3 은 a ∈ K 와 정수 아이디얼 I 에 대하여 Norm(aI) = |Norm_{K/ℚ}(a)| Norm(I) 를 진술한다. 이 항목의 (4)는 그 가운데 a 가 정수환의 원소인 경우이다. Example 6.3.5 는 Sage 로 ℚ(√5) 에서 노름이 5 인 I 와 289 인 J 의 곱의 노름이 1445 라고 계산한다. Example 7.3.4 는 ℚ(√−6) 에서 p₂p₃ ⊂ (√−6) 이고 두 쪽의 노름이 곱셈성에 의해 6 으로 같으므로 p₂p₃ = (√−6) 이라고 하고, 예시 'd = −5 에서 노름이 2 와 3 인 두 아이디얼의 곱'은 d = −5 에서 노름이 2 와 3 인 두 아이디얼의 곱이 노름 6 인 주 아이디얼임을 보인다. Lemma 5.1.2 는 서로소인 두 아이디얼에서 I ∩ J = IJ 라고 진술하고, 반례 'd = −5 에서 P ∩ P 와 P²' 는 서로소가 아닌 P, P 에서 교집합과 곱이 다른 경우이다."
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, The ideal norm 절, Lemma [Properties of the absolute norm] alg-NT/dedekind.tex:664–674, 그 뒤 문단 :675–676"
+    loc: "Unique factorization (finally!) 장, The ideal norm 절, Lemma [Properties of the absolute norm] alg-NT/dedekind.tex:664–674, 그 뒤 문단 :675–676; The factoring algorithm 절, Example [Factoring $6$ in the integers of $\\QQ(\\sqrt{-5})$] :404–417, :449"
     checked: original
-    note: "664–674행의 보조정리 (b)는 영이 아닌 아이디얼 𝔞, 𝔟 에 대하여 N(𝔞𝔟) = N(𝔞)N(𝔟) 를 진술하고, 675–676행은 이 성질들을 증명하지 않겠다고 하고, (a)는 앞에서 정수환이 데데킨트 정역임을 보일 때 이미 했다고 덧붙인다. 이 항목의 (1)이 그 (b)이다."
+    note: "664–674행의 보조정리 (b)는 영이 아닌 아이디얼 𝔞, 𝔟 에 대하여 N(𝔞𝔟) = N(𝔞)N(𝔟) 를 진술하고, 675–676행은 이 성질들을 증명하지 않겠다고 하고, (a)는 앞에서 정수환이 데데킨트 정역임을 보일 때 이미 했다고 덧붙인다. 이 항목의 (1)이 그 (b)이다. 404–417행의 예는 ℤ[√−5] 에서 (1 + √−5) = 𝔭𝔮₁ 이라 적고 449행은 𝔭𝔮₁ 의 계산을 𝔮₁𝔮₂ 와 같은 방법으로 하라고 남긴다. 예시 'd = −5 에서 노름이 2 와 3 인 두 아이디얼의 곱'은 그 계산을 생성원으로 한 것이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 켤레 아이디얼과의 곱의 증명을 통독하고 출처 인용을 원문으로 확인했다"

@@ -19,13 +19,13 @@ sources:
     checked: original
     note: "norm-trace.tex 468–475행의 문제는 α 가 O_K 의 가역원인 것이 정확히 노름이 ±1 일 때라는 것을 보이라고 하고, 힌트는 노름의 곱셈성과 켤레의 곱을 쓰라고 한다. pell.tex 6–10행은 이 판정을 인용하고 가역원 전체를 O_K^× 로 쓴다. 18–40행의 예는 ℤ[√3] 에서 2 + √3 의 노름이 1 이라 가역원이고 그 역원이 2 − √3 이라는 것, 가역원의 거듭제곱도 가역원이라는 것을 적는다. 60–76행의 예는 ℚ(i) 의 1 의 거듭제곱근이 ±1, ±i 이고 ℚ(√−3) 의 것이 ±1, (±1 ± √−3)/2 의 여섯이라고 적는다. 104–127행의 예는 디리클레 가역원 정리로 ℚ(i) 의 가역원이 ±1, ±i 뿐이라고 하고, a + bi 가 가역원인 것이 a² + b² = 1 일 때라는 것과 같다고 적는다. 이 항목의 (4)는 d < 0 의 가역원을 디리클레 정리 없이 (3)의 (iii)의 a² + |d|b² = 4 를 풀어 구한다. 예시 'd = 15 의 가역원 4 + √15' 는 18–40행의 2 + √3 과 같은 발상이다."
   - ref: greicius-elementary-number-theory
-    loc: "Quadratic rings of integers, Ring of integers 소절, d_quad_ring_units source/s_ring_integers.ptx:437–447, prop_quad_ring_units :448–469; Unit groups of quadratic extensions, th_quad_ring_units_imaginary source/s_quad_ring_units.ptx:5–34, 그 뒤 remark :35–48"
+    loc: "Quadratic rings of integers, Ring of integers 소절, d_quad_ring_units source/s_ring_integers.ptx:437–447, prop_quad_ring_units :448–469; Unit groups of quadratic extensions, th_quad_ring_units_imaginary source/s_quad_ring_units.ptx:5–34, 그 뒤 remark :35–44"
     checked: original
-    note: "prop_quad_ring_units 는 O_K 의 원소가 가역원인 것이 정확히 N_K(α) = ±1 일 때라고 진술하고, 증명은 노름의 곱셈성과 ±ᾱ 가 역원이라는 것으로 한다. 이 항목의 (1)과 같은 길이다. th_quad_ring_units_imaginary 는 d = −1 이면 O_K^* = {1, −1, i, −i}, d = −2 이거나 d ≤ −5 이면 O_K^* = {1, −1} 이라고 진술하고, d = −3 의 줄(18–21행)은 ω = 1/2 + (√3/2)i 로 'O_K = {1, ω, …, ω⁵}' 라고 적는데 왼쪽은 O_K^* 여야 한다. 이 정리의 proof 환경(27–30행)은 비어 있다. 이 항목의 (4)가 그 진술이고 증명을 쓴 것이다. 이 항목의 (4)의 (iii)의 (1 + √−3)/2 는 출처의 ω 와 같은 수이다. 뒤의 remark(35–48행)는 O_K 의 모든 원소를 정수 m, n 으로 m/2 + (n/2)√d 로 쓸 수 있다고 적는다. 이 항목의 (3)의 (iii)이 그 꼴의 판정이다."
+    note: "prop_quad_ring_units 는 O_K 의 원소가 가역원인 것이 정확히 N_K(α) = ±1 일 때라고 진술하고, 증명은 노름의 곱셈성과 ±ᾱ 가 역원이라는 것으로 한다. 진술(452행)은 'An element α ∈ O_K if and only if N_K(α) = ±1' 이고 454행은 'O_K = {α ∈ O_K | N_K(α) = ±1}' 이어서 'is a unit' 과 O_K^* 의 * 가 빠져 있으며, 증명(458–468행)은 가역원의 판정을 보인다. 이 항목의 (1)과 같은 길이다. th_quad_ring_units_imaginary 는 d = −1 이면 O_K^* = {1, −1, i, −i}, d = −2 이거나 d ≤ −5 이면 O_K^* = {1, −1} 이라고 진술하고, d = −3 의 줄(18–21행)은 ω = 1/2 + (√3/2)i 로 'O_K = {1, ω, …, ω⁵}' 라고 적는데 왼쪽은 O_K^* 여야 한다. 이 정리의 proof 환경(30–33행)은 비어 있다. 이 항목의 (4)가 그 진술이고 증명을 쓴 것이다. 이 항목의 (4)의 (iii)의 (1 + √−3)/2 는 출처의 ω 와 같은 수이다. 뒤의 remark(35–44행)는 O_K 의 모든 원소를 정수 m, n 으로 m/2 + (n/2)√d 로 쓸 수 있다고 적는다. 이 항목의 (3)의 (iii)이 그 꼴의 판정이다."
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, Example 18.10 (p.229); 18.4절 Exercises, 연습문제 1 (p.235)"
+    loc: "18.2절 Factorization in Integral Domains, Example 18.10 (p.229); 18.4절 Exercises, 연습문제 1 (p.235), 연습문제 11(b) (p.236)"
     checked: original
-    note: "Example 18.10 과 연습문제 1 은 ℤ[√3 i] = {a + b√3 i : a, b ∈ ℤ} 의 가역원이 ±1 뿐이라는 것을 쓴다. 이 환은 이 강의의 ι(ℤ)[√−3] 이고 𝒪_{−3} 의 진부분환이다. 이 항목의 (4)의 (iii)에 의해 𝒪_{−3} 의 가역원은 여섯이다."
+    note: "Example 18.10 과 연습문제 1 은 ℤ[√3 i] = {a + b√3 i : a, b ∈ ℤ} 의 가역원이 ±1 뿐이라는 것을 쓴다. 이 환은 이 강의의 ι(ℤ)[√−3] 이고 𝒪_{−3} 의 진부분환이다. 이 항목의 (4)의 (iii)에 의해 𝒪_{−3} 의 가역원은 여섯이다. 연습문제 11(b)는 ℤ[√2] 의 가역원을 모두 구하게 한다. 이 항목의 (5)의 d = 2 인 경우이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 노름 유클리드 어림을 다시 계산하고 출처 오류 지적을 원문으로 확인했다"

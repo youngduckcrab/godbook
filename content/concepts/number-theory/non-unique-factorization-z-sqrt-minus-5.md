@@ -23,17 +23,17 @@ sources:
     checked: original
     note: "Motivation 절(12행)은 이 항목의 (4)의 등식 6 = 2·3 = (1 + √−5)(1 − √−5) 를 들어 원소의 유일 인수분해가 없다고 적고, 증명은 하지 않는다. 404–416행의 예는 같은 등식에서 시작해 주 아이디얼 (6) 을 소 아이디얼의 곱으로 쓰는 쪽으로 간다."
   - ref: stein-elementary-number-theory
-    loc: "1.1.2절 The Fundamental Theorem of Arithmetic, Remark 1.1.7, p.3"
+    loc: "1.1.1절 Primes, Remark 1.1.7, p.3"
     checked: original
     note: "Remark 1.1.7 은 Z[√−5] 에서 6 = 2·3 = (1 + √−5)(1 − √−5) 를 들어 유일 인수분해가 깨진다고 적고, 인수들이 기약원이라는 것은 보이지 않는다."
   - ref: stein-algebraic-number-theory
-    loc: "3.1절 Dedekind Domains, Example 3.1.13, p.47; 3장 연습문제 16, p.203"
+    loc: "3.1절 Dedekind Domains, Example 3.1.13, p.47; 20장 Exercises, 연습문제 16, p.203"
     checked: original
     note: "Example 3.1.13 은 d = −6 에서 6 = −√−6·√−6 = 2·3 이 두 기약원 분해임을 노름이 2 인 원소가 없다는 것으로 보인다. 확인 질문 '$d = -6$에서 $\\iota(6)$의 두 분해는 본질적으로 다른가?' 와 같은 예이고 같은 논법이다. 연습문제 16 은 같은 d = −6 의 정수환에서 두 가지로 분해되는 원소를 찾게 한다."
   - ref: judson-abstract-algebra
-    loc: "18.2절 Factorization in Integral Domains, Example 18.10 (p.229)"
+    loc: "18.2절 Factorization in Integral Domains, Example 18.10 (p.229); 18.4절 Exercises, 연습문제 16 (p.236)"
     checked: original
-    note: "Example 18.10 은 Z[√3 i] 에서 4 = 2·2 = (1 − √3 i)(1 + √3 i) 가 서로 다른 두 기약원 분해라고 보인다. Z[√3 i] 는 d = −3 의 정수환이 아니라 그 안의 부분환이다. 예 'd = −3 의 정수환에서 4 의 두 곱' 은 같은 등식을 정수환 𝒪_{−3} 에서 본다."
+    note: "Example 18.10 은 Z[√3 i] 에서 4 = 2·2 = (1 − √3 i)(1 + √3 i) 가 서로 다른 두 기약원 분해라고 보인다. Z[√3 i] 는 d = −3 의 정수환이 아니라 그 안의 부분환이다. 예 'd = −3 의 정수환에서 4 의 두 곱' 은 같은 등식을 정수환 𝒪_{−3} 에서 본다. 연습문제 16 은 Z[√5 i] 가 유일 인수분해 정역이 아님을 보이게 한다. 이 항목의 (4)와 같은 내용이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 노름 유클리드 어림을 다시 계산하고 출처 오류 지적을 원문으로 확인했다"

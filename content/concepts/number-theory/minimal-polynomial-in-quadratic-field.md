@@ -11,9 +11,9 @@ requires: [rational-numbers-field, complex-field, field, subfield, polynomial-ri
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "The ring of integers 장, Norms and traces 절, definition alg-NT/norm-trace.tex:10–14, Example [Norm of a+b√2] :74–82; The ring of integers 절, Example [Ring of integers of K = ℚ(√3)] :274–286"
+    loc: "The ring of integers 장, Norms and traces 절, definition alg-NT/norm-trace.tex:10–14, Example [Norm of a+b√2] :74–82; The ring of integers 절, Example [Ring of integers of K = ℚ(√3)] :274–286; Algebraic integers 장, Motivation from high school algebra 절, Example [Examples of minimal polynomials] alg-NT/numfield.tex:46–53, 그 뒤 문단 :56–79"
     checked: original
-    note: "출처는 대수적 수 α 의 켤레를 그 최소다항식의 근으로 정의하고(10–14행), b ≠ 0 이면 a + b√2 와 ℚ(√2) 가 같은 차수 2 를 가지며 켤레가 a ± b√2 라고 적는다(74–82행). 274–286행의 예는 ℚ(√3) 의 원소 a + b√3 의 최소다항식이 b = 0 이면 x − a, b ≠ 0 이면 (x − a)² − 3b² = x² − 2a·x + (a² − 3b²) 이라고 적는다. 이 항목의 (1), (2)는 이 두 경우를 d 에 대하여 진술하고 증명한 것이다. 출처는 그 최소다항식이 왜 그 이차식인지를 적지 않는다."
+    note: "출처는 대수적 수 α 의 켤레를 그 최소다항식의 근으로 정의하고(10–14행), b ≠ 0 이면 a + b√2 와 ℚ(√2) 가 같은 차수 2 를 가지며 켤레가 a ± b√2 라고 적는다(74–82행). 274–286행의 예는 ℚ(√3) 의 원소 a + b√3 의 최소다항식이 b = 0 이면 x − a, b ≠ 0 이면 (x − a)² − 3b² = x² − 2a·x + (a² − 3b²) 이라고 적는다. 이 항목의 (1), (2)는 이 두 경우를 d 에 대하여 진술하고 증명한 것이다. 출처는 그 최소다항식이 왜 그 이차식인지를 적지 않는다. numfield.tex:46–53 의 예는 √2 와 i = √−1 의 최소다항식을 x² − 2, x² + 1 로 적고, 56–68행은 α 를 근으로 갖는 다항식 A 를 최소다항식이 나눈다는 것을 나눗셈으로 보이며, 76–79행은 2 + √2 의 최소다항식이 x² − 4x + 2 라고 적고(까닭은 '(why?)' 로 남긴다) 2 + √2 가 A 의 근이면 2 − √2 도 근이라고 적는다. 이 항목의 (2)의 (i), (ii)와 (3)과 같은 내용이다."
   - ref: stein-algebraic-number-theory
     loc: "2.3.2절, Example 2.3.15, p.30; 2.4절, Example 2.4.1, p.33"
     checked: original

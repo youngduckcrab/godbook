@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 K = ℚ(√5) 에서 ℤ[√5] 의 지표가 2 이므로 p ≠ 2 이면 x² − 5 를 F_p[x] 에서 인수분해해 p 의 분해를 정할 수 있다고 하고, p ≠ 2, 5 이면 x² − 5 가 서로 다른 두 인수로 쪼개지는 것이 (5/p) = 1 과 같다고 적은 뒤 이차 상호법칙으로 (5/p) 를 p ≡ ±1 이면 +1, p ≡ ±2 (mod 5) 이면 −1 로 계산한다. 이 항목의 (1)–(3)이 아무 d 에서 같은 판정이고, 출처의 x² − 5 대신 𝒪_d 의 둘째 기저 원소의 이차식을 쓰므로 p = 2 를 뺄 까닭이 d ≡ 1 (mod 4) 에서도 생기지 않는다. 다만 르장드르 기호가 홀수인 소수에서만 정의되어 있어 p = 2 는 소수의 분해의 (6)이 맡는다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, 문제(Korea national olympiad 2014)의 풀이, alg-NT/classgrp.tex:1176–1192; 문제(p ≡ 1 mod 4 인 소수와 a² + b²)의 주석 처리된 풀이, :1162–1173"
+    loc: "Minkowski bound and class groups 장, 문제(Korea national olympiad 2014) alg-NT/classgrp.tex:1176–1194 의 풀이 :1183–1193; 문제(p ≡ 1 mod 4 인 소수와 a² + b²) :1162–1174 의 주석 처리된 풀이 :1168–1173"
     checked: original
-    note: "1176–1192행의 풀이는 홀수인 소수 p 가 k² + 5 를 나누면 x² + 5 가 법 p 로 (x + k)(x − k) 로 쪼개지므로 (p) = (p, √−5 + k)(p, √−5 − k) 라 하고, 'For p > 5 the prime p does not ramify and we have 𝔭₁ ≠ 𝔭₂, since Δ_K = −20' 이라고 적는다. 이 항목의 (1)이 그 까닭(홀수인 p 는 p | d 일 때만 분기한다)이고, d = −5 에서 (−5/p) = 1 인 홀수 p 는 (2)에 의해 갈라진다. 1162–1173행의 문제의 풀이는 주석으로만 있으며, p ≡ 1 (mod 4) 이면 x² + 1 ≡ (x + t)(x − t) (mod p) 이므로 ℤ[i] 에서 (p) = (p, t + i)(p, t − i) 라고 적는다."
+    note: "1183–1193행의 풀이는 홀수인 소수 p 가 k² + 5 를 나누면 x² + 5 가 법 p 로 (x + k)(x − k) 로 쪼개지므로 (p) = (p, √−5 + k)(p, √−5 − k) 라 하고, 'For p > 5 the prime p does not ramify and we have 𝔭₁ ≠ 𝔭₂, since Δ_K = −20' 이라고 적는다. 이 항목의 (1)이 그 까닭(홀수인 p 는 p | d 일 때만 분기한다)이고, d = −5 에서 (−5/p) = 1 인 홀수 p 는 (2)에 의해 갈라진다. 1162–1174행의 문제의 풀이는 주석(1168–1173행)으로만 있으며, p ≡ 1 (mod 4) 이면 x² + 1 ≡ (x + t)(x − t) (mod p) 이므로 ℤ[i] 에서 (p) = (p, t + i)(p, t − i) 라고 적는다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 분해 정리의 증명 단계와 p = 2 경계를 다시 따지고 출처 오류 지적을 원문으로 확인했다"

@@ -11,9 +11,9 @@ requires: [prime-number, euclids-lemma, maximal-and-prime-ideals, ring-of-intege
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, Motivation 절 alg-NT/dedekind.tex:5–61; Minkowski bound and class groups 장, 문제 절, problem alg-NT/classgrp.tex:1162–1174, problem [Korea national olympiad 2014] :1176–1197"
+    loc: "Unique factorization (finally!) 장, Motivation 절 alg-NT/dedekind.tex:5–62; Minkowski bound and class groups 장, 문제 절, problem alg-NT/classgrp.tex:1162–1174, problem [Korea national olympiad 2014] :1176–1194"
     checked: original
-    note: "dedekind.tex 5–61행은 n = x² + 5y² 의 정수해를 찾으려면 ℤ[√−5] 에서 n 을 아이디얼로 분해하고 거기서 원소의 분해를 되찾으면 된다고 하고, t² + 5 가 법 p 로 (t + c)(t − c) 로 인수분해되면 (p) = (p, c + √−5)(p, c − √−5), 아니면 (p) 가 소 아이디얼이라는 규칙을 증명 없이 적는다. 이 항목의 (3)은 그 길을 류군의 원소가 둘이라는 것으로 끝까지 간 것이다. classgrp.tex 1162–1174행의 문제는 p ≡ 1 (mod 4) 인 소수가 a > b > 0 인 정수로 a² + b² = p 꼴로 하나뿐이라고 보이라 하고 ℚ(i) 에서 인수분해하라는 힌트를 준다. 이 항목의 (2)의 (i)은 그 존재 쪽을 류수가 1 이라는 것으로 얻은 것이다. 1176–1197행의 문제는 p ∣ k² + 5 인 홀수인 소수 p 에 대하여 p² = m² + 5n² 인 양의 정수 m, n 이 있음을 보이라 하고, 풀이는 (p) = p₁p₂ 로 쪼갠 뒤 류군의 원소가 둘이라서 p₁² 이 주 아이디얼이라는 것으로 'from this we can extract the desired factorization' 이라고만 적는다. 이 항목의 (4)가 같은 진술이고, x 와 y 가 0 이 아님을 소거로 따로 보였다. 출처의 풀이는 'For p > 5' 라고 적고, p ∣ k² + 5 인 홀수인 소수에는 p = 3 도 있다(k = 1). 이 항목의 (4)는 p = 3 도 포함한다(3² = 2² + 5·1²)."
+    note: "dedekind.tex 5–62행은 n = x² + 5y² 의 정수해를 찾으려면 ℤ[√−5] 에서 n 을 아이디얼로 분해하고 거기서 원소의 분해를 되찾으면 된다고 하고, t² + 5 가 법 p 로 (t + c)(t − c) 로 인수분해되면 (p) = (p, c + √−5)(p, c − √−5), 아니면 (p) 가 소 아이디얼이라는 규칙을 증명 없이 적는다. 이 항목의 (3)은 그 길을 류군의 원소가 둘이라는 것으로 끝까지 간 것이다. classgrp.tex 1162–1174행의 문제는 p ≡ 1 (mod 4) 인 소수가 a > b > 0 인 정수로 a² + b² = p 꼴로 하나뿐이라고 보이라 하고 ℚ(i) 에서 인수분해하라는 힌트를 준다. 이 항목의 (2)의 (i)은 그 존재 쪽을 류수가 1 이라는 것으로 얻은 것이다. 1176–1194행의 문제는 p ∣ k² + 5 인 홀수인 소수 p 에 대하여 p² = m² + 5n² 인 양의 정수 m, n 이 있음을 보이라 하고, 풀이는 (p) = p₁p₂ 로 쪼갠 뒤 류군의 원소가 둘이라서 p₁² 이 주 아이디얼이라는 것으로 'from this we can extract the desired factorization' 이라고만 적는다. 이 항목의 (4)가 같은 진술이고, x 와 y 가 0 이 아님을 소거로 따로 보였다. 예시 '제곱 p² 의 표현'은 그 진술을 p = 3, 7 에 쓴 것이다. 출처의 풀이는 'For p > 5' 라고 적고, p ∣ k² + 5 인 홀수인 소수에는 p = 3 도 있다(k = 1). 이 항목의 (4)는 p = 3 도 포함한다(3² = 2² + 5·1²)."
   - ref: stein-elementary-number-theory
     loc: "5.7절 Sums of Two Squares, Theorem 5.7.1, p.117; Theorem 5.7.1 의 증명, p.119–120; 연습문제 5.10, p.122"
     checked: original
@@ -25,7 +25,7 @@ updated: 2026-12-16
 ---
 
 :::statement
-$\iota$, 유리수를 복소수 자리에 쓰는 약속, $\sigma_d$, $\operatorname{Nm}_d$, 정수환 $\mathcal{O}_d$는 [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 것이고, 아이디얼의 노름 $[\mathcal{O}_d : I]$는 [[norm-of-an-ideal-in-quadratic-ring|아이디얼의 노름]]의 것이다. "관성이다"와 "$R$ 아래의 소수"는 [[splitting-of-primes|이차 수체의 정수환에서 소수의 분해]]의 것이고, 르장드르 기호 $\left(\frac{a}{p}\right)$는 [[legendre-symbol|르장드르 기호]]의 것이며, 류수 $|\operatorname{Cl}_d|$는 [[finiteness-of-class-group|아이디얼 류군의 유한성]]의 것이다. 소 아이디얼은 [[maximal-and-prime-ideals|극대 아이디얼과 소 아이디얼]]의 뜻이다.
+$\iota$, 유리수를 복소수 자리에 쓰는 약속, $\sigma_d$, $\operatorname{Nm}_d$, 정수환 $\mathcal{O}_d$는 [[ring-of-integers-of-quadratic-field|이차 수체의 정수환]]의 것이고, 아이디얼의 노름 $[\mathcal{O}_d : I]$는 [[norm-of-an-ideal-in-quadratic-ring|아이디얼의 노름]]의 것이다. "관성이다"는 [[splitting-of-primes|이차 수체의 정수환에서 소수의 분해]]의 것이다. "$R$ 아래의 소수"는 [[prime-ideals-of-quadratic-integer-ring|이차 수체의 정수환의 소 아이디얼]]의 (1)의 것이고, 르장드르 기호 $\left(\frac{a}{p}\right)$는 [[legendre-symbol|르장드르 기호]]의 것이며, 류수 $|\operatorname{Cl}_d|$는 [[finiteness-of-class-group|아이디얼 류군의 유한성]]의 것이다. 소 아이디얼은 [[maximal-and-prime-ideals|극대 아이디얼과 소 아이디얼]]의 뜻이다.
 
 1. (류수가 $1$일 때) $d$가 $1$이 아닌 제곱 인수가 없는 정수이고 $|\operatorname{Cl}_d| = 1$이며 $p$가 홀수인 [[prime-number|소수]]라 하자. $|\operatorname{Nm}_d(\alpha)| = p$인 $\alpha \in \mathcal{O}_d$가 있는 것은 정확히 $\left(\frac{d}{p}\right) \ne -1$일 때이다. 특히 $p \nmid d$이면 정확히 $\left(\frac{d}{p}\right) = 1$일 때이다. 이 조건은, $d \equiv 2, 3 \pmod 4$이면 $|m^2 - dn^2| = p$인 정수 $m$, $n$이 있다는 것과 같고, $d \equiv 1 \pmod 4$이면 $|(2m + n)^2 - dn^2| = 4p$인 정수 $m$, $n$이 있다는 것과 같다.
 2. ($d = -1, -2$) $p$가 홀수인 소수라 하자.

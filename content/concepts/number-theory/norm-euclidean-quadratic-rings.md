@@ -11,11 +11,11 @@ requires: [divisibility-in-integral-domains, unique-factorization-domain, princi
 proof: full
 sources:
   - ref: greicius-elementary-number-theory
-    loc: "Quadratic rings of integers, Ring of integers 소절, d_norm_euclidean source/s_ring_integers.ptx:473–493, th_norm_euc :497–526"
+    loc: "Quadratic rings of integers, Ring of integers 소절, d_norm_euclidean source/s_ring_integers.ptx:473–493, th_norm_euc :497–526, 그 앞 문단 :470–472; Factorization in Gaussian integers 절, Division and Euclidean algorithms 소절, th_div_alg_gauss source/s_gauss_factorization.ptx:7–57"
     checked: original
-    note: "d_norm_euclidean 은 모든 α, β ∈ O_K, β ≠ 0 에 대하여 α = γβ + δ 이고 0 ≤ |N_K(δ)| ≤ |N_K(β)| 인 γ, δ 가 있을 때 O_K 가 norm-Euclidean 이라고 정의한다. 둘째 조건은 등호를 허락하고, 이 항목의 (2)는 |Nm_d(r)| < |Nm_d(β)| 이다. th_norm_euc 는 norm-Euclidean 인 O_K 에서 최대공약원과 베주 꼴, 기약원과 소원의 일치, 분해의 존재와 유일성을 진술하고, 증명은 Z[i] 의 경우에서 'adapted immediately' 라고만 한다. 이 항목의 (4)가 같은 결론을 유클리드 정역의 정리들로 얻는다. 출처는 어느 d 에서 O_K 가 norm-Euclidean 인지는 진술하지 않는다."
+    note: "d_norm_euclidean 은 모든 α, β ∈ O_K, β ≠ 0 에 대하여 α = γβ + δ 이고 0 ≤ |N_K(δ)| ≤ |N_K(β)| 인 γ, δ 가 있을 때 O_K 가 norm-Euclidean 이라고 정의한다. 둘째 조건은 등호를 허락하고, 이 항목의 (2)는 |Nm_d(r)| < |Nm_d(β)| 이다. th_norm_euc 는 norm-Euclidean 인 O_K 에서 최대공약원과 베주 꼴, 기약원과 소원의 일치, 분해의 존재와 유일성을 진술하고, 증명은 Z[i] 의 경우에서 'adapted immediately' 라고만 한다. 이 항목의 (4)가 같은 결론을 유클리드 정역의 정리들로 얻는다. d_norm_euclidean 바로 앞 문단(471행)은 Z[i] 를 다룰 때 가우스 노름이 나눗셈 성질을 갖는다는 것을 썼다고 적고, th_div_alg_gauss 는 Z[i] 에서 몫의 실수부와 허수부를 반올림해 s² + t² ≤ 1/4 + 1/4 = 1/2 로 0 ≤ N(r) < N(β) 를 보인다. 이 항목의 (1)–(3)에서 d = −1 인 경우와 같은 길이다. 'Euclidean', 'norm-Euclidean', 'division algorithm' 으로 이 원본을 찾아보면 d = −1 이 아닌 d 에서 O_K 가 norm-Euclidean 인지는 진술되어 있지 않다."
   - ref: judson-abstract-algebra
-    loc: "18.3절 Unique Factorization Domains, Example 18.20 (pp.231–232), Remark 18.33 (p.234); 18.4절 Exercises, 연습문제 11(d) (p.236)"
+    loc: "18.2절 Factorization in Integral Domains, Euclidean Domains 소절, Example 18.20 (pp.231–232), Factorization in D[x] 소절, Remark 18.33 (p.234); 18.4절 Exercises, 연습문제 11(d) (p.236)"
     checked: original
     note: "Example 18.20 은 Z[i] 에서 zw⁻¹ 의 실수부와 허수부를 가장 가까운 정수로 반올림해 ν(a + bi) = a² + b² 가 유클리드 함수임을 보인다. 이 항목의 (1)의 d ≡ 2, 3 (mod 4) 쪽 반올림과 같은 길이다. 출처가 적은 '|n_i/(a² + b²)| ≤ 1/2' 의 분모는 앞의 식에 비추어 c² + d² 이다. 연습문제 11(d)는 Z[√2 i] 가 ν(a + b√2 i) = a² + 2b² 로 유클리드 정역임을 보이게 하고, 이 항목의 (3)에서 d = −2 인 경우와 같다. Remark 18.33 은 유클리드 정역이 아닌 주 아이디얼 정역이 있다고만 적는다."
   - ref: macdonald-modern-algebra
