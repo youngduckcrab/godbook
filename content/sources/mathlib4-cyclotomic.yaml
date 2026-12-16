@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean, Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean, Mathlib/RingTheory/RootsOfUnity/Minpoly.lean, Mathlib/NumberTheory/Cyclotomic/Gal.lean, Mathlib/NumberTheory/Fermat.lean, Mathlib/FieldTheory/PrimitiveElement.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-16 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 같은 저장소의 다른 파일들은 출처 mathlib4-prime-estimates 로 따로 등록되어 있다(받은 날과 파일 묶음이 달라 나누었다). 각 파일 머리에 저작권자와 저자 이름이 있다(Cyclotomic/Basic.lean, Cyclotomic/Roots.lean: Riccardo Brasca; RootsOfUnity/Minpoly.lean: Riccardo Brasca, Johan Commelin; Cyclotomic/Gal.lean: Eric Rodriguez; Fermat.lean: Moritz Firsching, Ralf Stephan; PrimitiveElement.lean: Thomas Browning, Patrick Lutz). 이 사이트는 raw.githubusercontent.com 의 master 가지에서 2026-12-16 에 받은 파일을 기준으로 삼는다(sha256: Cyclotomic/Basic.lean fa5d2c2dc9a966483a74069475c51d55e8f4c30e65ee8053c0f3877aa6223e31, Cyclotomic/Roots.lean 73b18253b96e561320486152ce623f501cd2d7441a51b8cbf22f1cfba9e9e74e, RootsOfUnity/Minpoly.lean bfcd146359892cde9896a352cb511f7204d2f14e8cf5bd3e24bd28e05cffc6b9, Cyclotomic/Gal.lean 0ded5b4c409bbfb458fa4214df0f6da7ec13f55004a3a5545cadb0cceb23a57f, Fermat.lean 953b8936308dc30da57b17c63f79448eedb9c25a27fe40925429a85c2ee95e4a, PrimitiveElement.lean c669a04d9251d22f96bb4e16ae7ea48d3a6c30a1b88a0518cca62d1431c6c6d5). github.com 의 웹 쪽과 API 가 막혀 있어 커밋 번호는 확인하지 못했다. 쪽 번호가 없으므로 이 사이트의 loc 는 원본 파일 경로, 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 정리의 진술(원분다항식의 정의와 정수 계수, Xⁿ − 1 의 분해, 원분다항식의 기약성, 원분체의 갈루아 군과 단원군의 동형, 2ᵘ + 1 이 소수이면 u 가 2 의 거듭제곱이라는 것, 원시원 정리)과 증명의 줄거리를 인용하는 데만 쓴다."

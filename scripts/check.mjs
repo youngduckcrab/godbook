@@ -23,9 +23,11 @@ for (const c of concepts) {
 }
 
 const PROVABLE = new Set(['theorem', 'lemma', 'proposition', 'corollary']);
+const KINDS = new Set(['definition', 'axiom', 'theorem', 'lemma', 'proposition', 'corollary', 'method']); // src/content.config.ts 의 KINDS 와 같게
 for (const c of concepts) {
   const d = c.data;
   const folder = c.file.split('/')[2];
+  if (!KINDS.has(d.kind)) err(c.file, `kind '${d.kind}' 는 쓸 수 없다 (${[...KINDS].join(', ')})`);
   if (!fields[d.field]) err(c.file, `분야 '${d.field}' 가 content/fields.yaml 에 없다`);
   if (d.field !== folder) err(c.file, `폴더(${folder})와 field(${d.field})가 다르다`);
   for (const r of d.requires ?? []) {

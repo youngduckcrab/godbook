@@ -1,0 +1,10 @@
+type: paper
+authors: [Miraj Samarakkody]
+title: "Formalizing the Classical Isoperimetric Inequality in the Two-Dimensional Case"
+edition: "arXiv:2603.14663v1 (2026년 3월 15일 제출, PDF 표지의 날짜는 2026년 3월 17일)"
+year: 2026
+url: https://arxiv.org/abs/2603.14663
+arxiv: "2603.14663"
+access: open
+license: CC BY 4.0
+note: "arXiv 초록 쪽에 CC BY 4.0 으로 공개되어 있다(PDF 본문에는 라이선스 문구가 없다). 평면의 등주 부등식을 Lean 4 로 형식화한 논문이고, 수학 증명은 후르비츠의 푸리에 급수 증명을 따른다. PDF 는 29쪽이고 각 쪽 아래에 찍힌 쪽 번호가 PDF 쪽 번호와 같다. 이 사이트가 쓰는 것은 정리 1.1 의 진술(p.4), 4절의 파스발 정리(p.12), 5절의 비르팅거 부등식(Theorem 5.1 과 5.2 Proof via Parseval, pp.15–16), 7절의 등주 부등식 증명(p.20 부터)이다. 넓이는 신발끈 공식 ½∫(xy′ − yx′) 으로 정의하고, 등주 부등식은 L² ≥ 4πA 만 형식화하며 그 등호 경우는 정리 1.1 의 진술에만 있다."
