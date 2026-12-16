@@ -6,7 +6,7 @@ level: undergrad
 order: 3
 track: 기초
 requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, topology-intro, lebesgue-integration, discrete-probability, combinatorics-and-graphs, abstract-algebra]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
