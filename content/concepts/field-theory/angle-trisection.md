@@ -13,7 +13,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "21.3절 Geometric Constructions, 세 문제 뒤의 문단 (p.270–271)과 Trisecting an Angle (p.274); 21.5절 Exercises, 연습문제 6 (p.276)"
     checked: original
-    note: "출처 p.270–271 은 각의 임의의 삼등분이 불가능하다는 말을 '적어도 한 각은 삼등분할 수 없다' 는 뜻으로 풀고, 30° 의 각을 작도할 수 있으므로 90° 는 삼등분할 수 있지만 20° 의 각은 작도할 수 없으므로 60° 는 삼등분할 수 없다고 적는다. 이 항목의 (2), (3)이 이 두 문장이다. p.274 는 3배각 공식에서 8x³ − 6x − 1 을 얻고 'This polynomial has no factors in Z[x], and hence is irreducible over Q[x]' 라고만 한다. 이 항목의 (1)은 기약성을 유리수 근의 후보 여덟 개에 값을 넣어 보이고, 출처가 증명 없이 쓰는 'The angle θ can be constructed if and only if α = cos θ is constructible' 은 '작도할 수 있는 각' 의 (1)로 대신한다. (4)의 k = 2 경우, 곧 각 2π/9 를 작도할 수 없다는 것은 21.5절 연습문제 6(p.276)이 정 9각형을 작도할 수 없음을 보이라고 하는 것과 같은 물음이다."
+    note: "출처 p.270–271 은 각의 임의의 삼등분이 불가능하다는 말을 'there is at least one angle that is impossible to trisect with a straightedge-and-compass construction' 이라는 뜻으로 풀고, 30° 의 각을 작도할 수 있으므로 90° 는 삼등분할 수 있지만 20° 의 각은 작도할 수 없으므로 60° 는 삼등분할 수 없다고 적는다. 이 항목의 (2), (3)이 이 두 문장이다. p.274 는 3배각 공식에서 8x³ − 6x − 1 을 얻고 'This polynomial has no factors in Z[x], and hence is irreducible over Q[x]' 라고만 한다. 이 항목의 (1)은 기약성을 유리수 근의 후보 여덟 개에 값을 넣어 보이고, 출처가 증명 없이 쓰는 'The angle θ can be constructed if and only if α = cos θ is constructible' 은 '작도할 수 있는 각' 의 (1)로 대신한다. (4)의 k = 2 경우, 곧 각 2π/9 를 작도할 수 없다는 것은 21.5절 연습문제 6(p.276)이 정 9각형을 작도할 수 없음을 보이라고 하는 것과 같은 물음이다."
   - ref: leinster-galois-theory
     loc: "5.3절 Ruler and compass constructions, 세 문제의 목록 (p.76), Figure 5.3 과 Proposition 5.3.11 (p.81)"
     checked: original

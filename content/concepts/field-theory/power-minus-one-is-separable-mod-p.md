@@ -11,17 +11,17 @@ requires: [prime-number, function-composition, power-in-a-group, ring, ring-exam
 proof: full
 sources:
   - ref: mathlib4-cyclotomic
-    loc: "Mathlib/RingTheory/RootsOfUnity/Minpoly.lean 의 separable_minpoly_mod (Minpoly.lean:63–70), squarefree_minpoly_mod (73–76), minpoly_dvd_pow_mod (91–101, 그 안의 hfrob 95–97)"
+    loc: "Mathlib/RingTheory/RootsOfUnity/Minpoly.lean 의 separable_minpoly_mod (Minpoly.lean:63–70), squarefree_minpoly_mod (73–75), minpoly_dvd_pow_mod (91–100, 그 안의 hfrob 95–97), minpoly_eq_pow 의 증명 안의 hfree (150–152)"
     checked: original
-    note: "형식 증명 라이브러리는 원분다항식의 기약성을 증명하는 길에서, p ∤ n 이면 법 p 로 줄인 최소다항식이 X^n − 1 을 나누므로 분리 가능하다는 것(separable_minpoly_mod, 63–70)을 separable_X_pow_sub_C 를 a = 1 에 쓴 것(n 이 ZMod p 에서 0 이 아니고 a ≠ 0 이면 X^n − C a 가 분리 가능)과 Separable.of_dvd 로 얻고, 그로부터 제곱 인수가 없다는 것(squarefree_minpoly_mod, 73–76)을 얻는다. (3)은 이 두 줄을 최소다항식 대신 X^n − 1 자신에 대해 진술한 것이고, 증명은 이 사이트가 형식적 도함수로 직접 썼다. minpoly_dvd_pow_mod 의 증명 안의 hfrob(95–97)은 법 p 로 줄인 Q 에 대하여 Q^p 가 expand p Q 와 같다는 것을 ZMod.expand_card 로 얻는데, 이것이 (2)이고, expand p Q 를 법 p 로 줄이는 것과 줄인 뒤 expand 하는 것이 같다는 map_expand 가 (1)의 (iv)이다. 그 라이브러리의 expand p f 가 이 항목의 f(X^p) 이다."
+    note: "형식 증명 라이브러리는 원분다항식의 기약성을 증명하는 길에서, p ∤ n 이면 법 p 로 줄인 최소다항식이 X^n − 1 을 나누므로 분리 가능하다는 것(separable_minpoly_mod, 63–70)을 separable_X_pow_sub_C 를 a = 1 에 쓴 것(n 이 ZMod p 에서 0 이 아니고 a ≠ 0 이면 X^n − C a 가 분리 가능)과 Separable.of_dvd 로 얻고, 그로부터 제곱 인수가 없다는 것(squarefree_minpoly_mod, 73–75)을 얻는다. (3)은 이 두 줄을 최소다항식 대신 X^n − 1 자신에 대해 진술한 것이고, minpoly_eq_pow 의 증명 안의 hfree(150–152)는 'Squarefree (X ^ n - 1 : (ZMod p)[X])' 를 separable_X_pow_sub_C 로 얻는데 이것이 (3)과 같은 진술이다. 증명은 이 사이트가 형식적 도함수로 직접 썼다. minpoly_dvd_pow_mod 의 증명 안의 hfrob(95–97)은 법 p 로 줄인 Q 에 대하여 Q^p 가 expand p Q 와 같다는 것을 ZMod.expand_card 로 얻는데, 이것이 (2)이고, expand p Q 를 법 p 로 줄이는 것과 줄인 뒤 expand 하는 것이 같다는 map_expand 가 (1)의 (iv)이다. 그 라이브러리의 expand p f 가 이 항목의 f(X^p) 이다."
   - ref: judson-abstract-algebra
     loc: "22.1절 Structure of a Finite Field, Lemma 22.5 와 그 증명 (p.279); 17.5절 Exercises, 연습문제 25 (p.221–222); 22.2절 Polynomial Codes, Example 22.17 (p.284); 22.4절 Exercises, 연습문제 7 (p.289)과 부록 B 의 그 힌트 (p.334)"
     checked: original
     note: "Lemma 22.5(p.279)는 체 F 위의 f 가 분리 가능인 것이 f 와 f′ 가 서로소인 것과 같다고 진술하고, 증명의 둘째 부분은 f(x) = (x − α)^k g(x), k > 1 이면 f′(x) = k(x − α)^{k−1} g(x) + (x − α)^k g′(x) 라서 f 와 f′ 가 공통 인수를 갖는다고 적는다. (3)의 증명은 x − α 대신 차수가 1 이상인 아무 다항식 q 로 같은 계산을 하고, 공통 인수 q 가 f′ = (n·1)X^{n−1} 을 나눈다는 것에서 모순을 끌어낸다. 연습문제 17.25(p.221–222)는 형식적 도함수와 곱의 법칙((d))을 묻고 (e)에서 일차식으로 인수분해되는 f 가 거듭된 인수를 갖지 않는 것이 f 와 f′ 가 서로소인 것과 같음을 묻는다. Example 22.17(p.284)의 ℤ₂[x] 에서의 x⁷ − 1 = (1 + x)(1 + x + x³)(1 + x² + x³) 과 연습문제 22.7(p.289)의 x⁵ − 1, x⁹ − 1 의 인수분해(부록 B 의 힌트 p.334: x⁵ − 1 = (x + 1)(x⁴ + x³ + x² + x + 1), x⁹ − 1 = (x + 1)(x² + x + 1)(x⁶ + x³ + 1))는 모두 p = 2 가 n 을 나누지 않는 경우이고, 인수가 서로 달라 (3)과 맞는다."
   - ref: leinster-galois-theory
-    loc: "2.3절, Examples 2.3.23 의 ii (p.32)"
+    loc: "2.3절, Examples 2.3.23 의 ii (p.32); 7.2절, Example 7.2.4 (p.106); 10.2절, Example 10.2.2 (p.147)"
     checked: original
-    note: "출처는 'In C, there are p different pth roots of unity. But in a field of characteristic p, there is only one: 1 itself' 라고 적는다. 반례 'p 가 n 을 나누면 제곱 인수가 생긴다'의 ℤ₃[X] 에서의 X³ − 1 = (X − 1)³ 은 이 현상을 다항식의 인수로 본 것이다."
+    note: "출처는 'In C, there are p different pth roots of unity. But in a field of characteristic p, there is only one: 1 itself' 라고 적는다. 반례 'p 가 n 을 나누면 제곱 인수가 생긴다'의 ℤ₃[X] 에서의 X³ − 1 = (X − 1)³ 은 이 현상을 다항식의 인수로 본 것이다. Example 10.2.2(p.147)도 같은 예를 들어 'if char K = p then U_p(K) is trivial and ω = 1' 이라 적는다. Example 7.2.4(p.106)는 표수 p 인 체에서 t^p − u = t^p − α^p = (t − α)^p 를 프로베니우스 사상이 준동형이라는 것으로 얻는데, 같은 반례가 (2)로 (X − [1])³ = X³ − [1] 을 얻는 것과 같은 계산이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(데데킨트 길의 기약성 증명 통독, Φ_1·Φ_2·n = 4 경계, 앞 강의 네 줄의 word-diff)"

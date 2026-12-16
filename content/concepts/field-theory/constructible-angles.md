@@ -11,13 +11,13 @@ requires: [complex-conjugate, square-root-exists, absolute-value, power-of-a-rea
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "21.3절 Geometric Constructions, 세 문제 뒤의 문단 (p.270–271)과 Trisecting an Angle (p.274); 4.2절 Multiplicative Group of Complex Numbers (p.51)"
+    loc: "21.3절 Geometric Constructions, 세 문제 뒤의 문단 (p.270–271)과 Trisecting an Angle (p.274); 4.2절 Multiplicative Group of Complex Numbers (p.50–51)"
     checked: original
-    note: "출처 p.274 는 각의 삼등분을 다루며 'The angle θ can be constructed if and only if α = cos θ is constructible' 이라고 증명 없이 쓴다. 출처는 각을 작도한다는 것을 따로 정의하지 않는다. 이 항목은 평면을 ℂ 로 두고 '각 θ 를 작도할 수 있다' 를 exp(iθ) ∈ Con 으로 정의한 뒤, 출처의 이 문장을 (1)로 증명한다. 출처 p.270–271 의 'We can construct a 30° angle; hence, it is possible to trisect a 90° angle' 은 각 π/6 과 π/2 를 작도할 수 있다는 것을 쓰며, 이 항목의 (6)이 두 각을 포함한다. 출처는 각의 이등분, 합, 차를 명제로 진술하지 않는다(검색어 'bisect' 0건, 'sum of two angles' 0건, 'angle' 의 21장 출현을 모두 읽었다). 4장(p.51)은 평면의 0 이 아닌 점을 양의 x 축에서 반시계 방향으로 잰 각 θ 와 원점에서의 거리 r 로 나타낸다고 적는데, 이 항목의 직관에서 점 exp(iθ) 를 각 θ 로 보는 것과 같은 그림이다."
+    note: "출처 p.274 는 각의 삼등분을 다루며 'The angle θ can be constructed if and only if α = cos θ is constructible' 이라고 증명 없이 쓴다. 출처는 각을 작도한다는 것을 따로 정의하지 않는다. 이 항목은 평면을 ℂ 로 두고 '각 θ 를 작도할 수 있다' 를 exp(iθ) ∈ Con 으로 정의한 뒤, 출처의 이 문장을 (1)로 증명한다. 출처 p.270–271 의 'We can construct a 30° angle; hence, it is possible to trisect a 90° angle' 은 각 π/6 과 π/2 를 작도할 수 있다는 것을 쓰며, 이 항목의 (6)이 두 각을 포함한다. 출처는 각의 이등분, 합, 차를 명제로 진술하지 않는다(검색어 'bisect' 0건, 'sum of two angles' 0건, 'angle' 의 21장 출현을 모두 읽었다). 4장(p.50–51)은 평면의 0 이 아닌 점을 양의 x 축에서 반시계 방향으로 잰 각 θ 와 원점에서의 거리 r 로 나타낸다고 적는데, 이 항목의 직관에서 점 exp(iθ) 를 각 θ 로 보는 것과 같은 그림이다."
   - ref: leinster-galois-theory
-    loc: "5.3절 Ruler and compass constructions, 세 문제의 목록 (p.76)과 Proposition 5.3.11 의 증명 (p.81)"
+    loc: "5.3절 Ruler and compass constructions, 세 문제의 목록 (p.76)과 Proposition 5.3.11 의 증명 (p.81), 5.3절 끝의 정다각형 문단 (p.82)"
     checked: original
-    note: "출처 p.76 의 목록은 삼등분을 'given an angle θ, construct the angle θ/3' 으로 적는다. Proposition 5.3.11 의 증명(p.81)은 원점을 꼭짓점으로 하는 각의 삼등분선이 단위원과 만나는 점 (x, y) 에서 x = cos(π/9) 라 하고, 그 점을 작도할 수 있으면 x 의 차수가 2 의 거듭제곱이라는 것을 쓴다. 이 항목의 (1)의 '⇒' 방향, 곧 exp(iθ) ∈ Con 이면 ι(cos θ) ∈ Con 인 것이 이 단계이다. 이 항목의 (4)는 꼭짓점이 원점이 아니고 한 변이 1 을 지나지 않는 각을 같은 기준으로 다루기 위한 것이다."
+    note: "출처 p.76 의 목록은 삼등분을 'given an angle θ, construct the angle θ/3' 으로 적는다. Proposition 5.3.11 의 증명(p.81)은 원점을 꼭짓점으로 하는 각의 삼등분선이 단위원과 만나는 점 (x, y) 에서 x = cos(π/9) 라 하고, 그 점을 작도할 수 있으면 x 의 차수가 2 의 거듭제곱이라는 것을 쓴다. 이 항목의 (1)의 '⇒' 방향, 곧 exp(iθ) ∈ Con 이면 ι(cos θ) ∈ Con 인 것이 이 단계이다. 이 항목의 (4)는 꼭짓점이 원점이 아니고 한 변이 1 을 지나지 않는 각을 같은 기준으로 다루기 위한 것이다. 5.3절 끝의 정다각형 문단(p.82)은 단위원에 내접하고 한 꼭짓점이 1 인 정p각형의 다른 꼭짓점을 e^{2πi/p} 에 두고 그 차수로 작도 가능성을 따지는데, 각 2π/p 를 점 exp(2πi/p) 로 보는 이 항목의 정의와 같은 그림이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(출처의 부정 주장 재검색, 삼등분 진술 (4)의 k 경계와 정 18각형의 차수, cos 20° 의 삼차식). 독립 검토를 거치지 않았다."

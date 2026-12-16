@@ -13,11 +13,11 @@ sources:
   - ref: judson-abstract-algebra
     loc: "21.3절 Geometric Constructions, Doubling the Cube and Squaring the Circle 과 Trisecting an Angle (p.273–274); 17장 Corollary 17.15 (p.217)와 17.5절 Exercises, 연습문제 18 (p.221)"
     checked: original
-    note: "출처 21.3절(p.274)은 입방체 배적에서 '∛2 is a zero of the irreducible polynomial x³ − 2 over Q; hence, [Q(∛2) : Q] = 3' 이라 하고 3 이 2 의 거듭제곱이 아니라는 것으로 결론을 내며, 각의 삼등분에서 8x³ − 6x − 1 에 대해 같은 논법을 쓴다. 출처는 두 다항식마다 이 논법을 쓰고, 이 항목의 (1)–(3)처럼 '기약이고 차수가 2 의 거듭제곱이 아닌 다항식의 근' 전체에 대해 하나의 명제로 진술하지는 않는다. 출처는 x³ − 2 의 기약성에 근거를 적지 않고, 8x³ − 6x − 1 은 'has no factors in Z[x], and hence is irreducible over Q[x]' 라고만 한다. 이 항목의 (4)가 그 근거를 주는 판정이다. Corollary 17.15(p.217)는 정수 계수 모닉 다항식의 유리수 근이 정수이고 상수항을 나눈다는 것이고, 연습문제 18(p.221) 'The Rational Root Theorem' 은 최고차계수가 a_n 일 때 r ∣ a₀, s ∣ a_n 을 보이라는 것이다. (4)의 둘째 문장은 이 사이트의 유리근 정리를 옮긴 것이다."
+    note: "출처 21.3절(p.274)은 입방체 배적에서 '∛2 is a zero of the irreducible polynomial x³ − 2 over Q; hence, [Q(∛2) : Q] = 3' 이라 하고 3 이 2 의 거듭제곱이 아니라는 것으로 결론을 내며, 각의 삼등분에서 8x³ − 6x − 1 에 대해 같은 논법을 쓴다. 출처는 두 다항식마다 이 논법을 쓰고, 이 항목의 (1)–(3)처럼 '기약이고 차수가 2 의 거듭제곱이 아닌 다항식의 근' 전체에 대해 하나의 명제로 진술하지는 않는다. 출처는 x³ − 2 의 기약성에 근거를 적지 않고, 8x³ − 6x − 1 은 'has no factors in Z[x], and hence is irreducible over Q[x]' 라고만 한다. 이 항목의 (4)가 그 근거를 주는 판정이다. Corollary 17.15(p.217)는 상수항 a₀ 이 0 이 아닌 정수 계수 모닉 다항식이 Q 안에 근을 가지면 Z 안에도 근 α 를 갖고 α 가 a₀ 을 나눈다는 것이고, 연습문제 18(p.221) 'The Rational Root Theorem' 은 최고차계수가 a_n 일 때 r ∣ a₀, s ∣ a_n 을 보이라는 것이다. (4)의 둘째 문장은 이 사이트의 유리근 정리를 옮긴 것이다."
   - ref: leinster-galois-theory
-    loc: "5.3절 Ruler and compass constructions, Theorem 5.3.10, Proposition 5.3.11, 5.3.12 (p.81); 3.3절 Irreducible polynomials, Lemma 3.3.1 (p.43)"
+    loc: "5.3절 Ruler and compass constructions, Theorem 5.3.10, Proposition 5.3.11, 5.3.12 (p.81); 3.3절 Irreducible polynomials, Lemma 3.3.1 (p.43); 8.3절 A specific example (p.123)"
     checked: original
-    note: "출처 Proposition 5.3.11 과 5.3.12(p.81)는 Theorem 5.3.10(작도할 수 있는 점의 좌표의 차수는 2 의 거듭제곱)을 cos(π/9) 와 ∛2 에 써서 차수 3 이 2 의 거듭제곱이 아니라는 것으로 결론을 낸다. 출처는 cos(π/9) 의 차수가 3 이라는 것을 'you showed in Assignment 2' 로 미룬다. Lemma 3.3.1 (iv)(p.43)는 차수가 2 나 3 인 다항식은 근이 없으면 기약이라는 것이고, 이 항목의 (4)의 첫 문장이 같은 판정을 정수 계수 삼차식에 쓴 것이다."
+    note: "출처 Proposition 5.3.11 과 5.3.12(p.81)는 Theorem 5.3.10(작도할 수 있는 점의 좌표의 차수는 2 의 거듭제곱)을 cos(π/9) 와 ∛2 에 써서 차수 3 이 2 의 거듭제곱이 아니라는 것으로 결론을 낸다. 출처는 cos(π/9) 의 차수가 3 이라는 것을 'you showed in Assignment 2' 로 미룬다. Lemma 3.3.1 (iv)(p.43)는 차수가 2 나 3 인 다항식은 근이 없으면 기약이라는 것이고, 이 항목의 (4)의 첫 문장이 같은 판정을 정수 계수 삼차식에 쓴 것이다. 8.3절(p.123)은 t⁴ − 2 ∈ Q[t] 를 'which is irreducible by Eisenstein's criterion' 이라 하는데, 확인 질문 '차수가 $4$인 기약 다항식의 근은 작도할 수 없는가?' 가 같은 다항식 X⁴ − 2 와 같은 판정을 쓴다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(출처의 부정 주장 재검색, 삼등분 진술 (4)의 k 경계와 정 18각형의 차수, cos 20° 의 삼차식). 독립 검토를 거치지 않았다."

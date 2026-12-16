@@ -11,11 +11,11 @@ requires: [set, set-operations, function, injective-surjective-bijective, invers
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "23.2절, Theorem 23.19 의 증명 (3) ⇒ (1) (p.299); 17.5절 Exercises, 연습문제 24 (p.221)"
+    loc: "23.2절, Theorem 23.19 의 증명 (3) ⇒ (1) (p.299); 17.5절 Exercises, 연습문제 11, 24 (p.221)"
     checked: original
-    note: "출처는 체의 원소에 걸친 곱을 정의 없이 쓴다. Theorem 23.19 의 증명(p.299)은 군 G 의 작용으로 얻은 서로 다른 근 α₁, …, α_n 으로 g(x) = ∏_{i=1}^n (x − α_i) 를 만들고 'Any automorphism σ in G permutes the factors of g(x) since it permutes these roots; hence, when σ acts on g(x), it must fix the coefficients of g(x)' 라고 적는데, 이 문장이 쓰는 두 사실은 (10)의 (ii)(계수를 옮긴 곱)와 (3)(전단사로 옮겨도 곱이 같다)이다. 예시 '법 3 의 정수 전체에 걸친 일차식의 곱'은 연습문제 17.24(p.221)의 x^p − x = x(x − 1)(x − 2) ⋯ (x − (p − 1)) 의 p = 3 경우와 같은 식이다."
+    note: "출처는 체의 원소에 걸친 곱을 정의 없이 쓴다. Theorem 23.19 의 증명(p.299)은 군 G 의 작용으로 얻은 서로 다른 근 α₁, …, α_n 으로 g(x) = ∏_{i=1}^n (x − α_i) 를 만들고 'Any automorphism σ in G permutes the factors of g(x) since it permutes these roots; hence, when σ acts on g(x), it must fix the coefficients of g(x)' 라고 적는데, 이 문장이 쓰는 두 사실은 (10)의 (ii)(계수를 옮긴 곱)와 (3)(전단사로 옮겨도 곱이 같다)이다. 예시 '법 3 의 정수 전체에 걸친 일차식의 곱'은 연습문제 17.24(p.221)의 x^p − x = x(x − 1)(x − 2) ⋯ (x − (p − 1)) 의 p = 3 경우와 같은 식이다. 반례 '법 6 의 정수에서 두 일차식의 곱' 의 X² + X 는 연습문제 17.11(p.221) 'Prove or disprove: There exists a polynomial p(x) in Z6[x] of degree n with more than n distinct zeros.' 의 답이 되는 예이다."
   - ref: leinster-galois-theory
-    loc: "3.3절 Testing for irreducibility, Digression 3.3.17 (p.48)"
+    loc: "3.3절 Irreducible polynomials, Digression 3.3.17 (p.48)"
     checked: original
     note: "출처는 원분다항식을 Φ_n(t) = ∏_ζ (t − ζ) 로 적고 'the product runs over all primitive nth roots of unity ζ' 라고 하여, 번호가 붙지 않은 유한집합 위의 곱을 정의 없이 쓴다."
   - ref: mathlib4-cyclotomic

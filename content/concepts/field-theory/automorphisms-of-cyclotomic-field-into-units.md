@@ -11,9 +11,9 @@ requires: [divisibility, prime-number, greatest-common-divisor, congruence-modul
 proof: full
 sources:
   - ref: mathlib4-cyclotomic
-    loc: "Mathlib/NumberTheory/Cyclotomic/Gal.lean 의 파일 머리 설명 (Gal.lean:14–31), autToPow_injective (Gal.lean:56–64)"
+    loc: "Mathlib/NumberTheory/Cyclotomic/Gal.lean 의 파일 머리 설명 (Gal.lean:14–41), autToPow_injective (Gal.lean:56–64)"
     checked: original
-    note: "파일 머리 설명(Gal.lean:14–31)은 K(ζₙ) 의 갈루아 군과 (ZMod n)ˣ 의 관계를 'it is always a subgroup, and if the nth cyclotomic polynomial is irreducible, they are isomorphic' 라고 요약한다. 이 항목의 (2), (3)이 앞 절반이다. autToPow_injective(56–64)는 원분 확대 위에서 autToPow 가 단사라는 진술이고, 증명은 두 자기동형이 거듭제곱 기저(power basis)의 생성원에서 같은 값을 가지면 같다는 것으로 한다. 이 항목의 (2)의 단사도 두 자기동형이 F 와 ωₙ 에서 같으면 같다는 것으로 얻는다. 그 라이브러리의 autToPow 의 정의는 받은 파일들 밖(RootsOfUnity 의 다른 파일)에 있다."
+    note: "파일 머리 설명(Gal.lean:14–41)은 K(ζₙ) 의 갈루아 군과 (ZMod n)ˣ 의 관계를 'it is always a subgroup, and if the nth cyclotomic polynomial is irreducible, they are isomorphic' 라고 요약한다. 이 항목의 (2), (3)이 앞 절반이다. autToPow_injective(56–64)는 원분 확대 위에서 autToPow 가 단사라는 진술이고, 증명은 두 자기동형이 거듭제곱 기저(power basis)의 생성원에서 같은 값을 가지면 같다는 것으로 한다. 이 항목의 (2)의 단사도 두 자기동형이 F 와 ωₙ 에서 같으면 같다는 것으로 얻는다. 그 라이브러리의 autToPow 의 정의는 받은 파일들 밖(RootsOfUnity 의 다른 파일)에 있다."
   - ref: leinster-galois-theory
     loc: "9.1절, Lemma 9.1.6 과 증명 (pp.131–132), Exercise 9.1.7 (p.132); 6.3절, Examples 6.3.3 (i) (p.92)"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: macdonald-modern-algebra
     loc: "Galois Theory 장, The Fundamental Theorem of Galois Theory 절의 The Fundamental Theorem: Statement and Uses 소절: Example 'Cyclotomic Extensions Revisited'(exe-cyclotomic-extensions-revisited), source/main.ptx:21648–21653"
     checked: original
-    note: "출처는 char(F) 가 n 을 나누지 않는 체 F 와 그 대수적 폐포 안의 원시 n제곱근 ζ 에서 'F(ζ)/F is a finite Galois extension, and Gal(F(ζ)/F) is a cyclic group that is isomorphic to a subgroup of (Z/n,+)' 라고 증명 없이 적는다. 이 진술에는 오류가 있다. 갈루아 군은 곱셈군 U(n) 의 부분군과 동형이고(이 항목의 (3)), 덧셈군 (ℤ/n, +) 의 부분군과 동형인 것은 아니며, 순환군이 아닐 수도 있다(F = ℚ, n = 8 이면 갈루아 군이 U(8) 과 동형이고 U(8) 은 순환군이 아니다). 또 'ζ\\ov{F}' 는 'ζ ∈ \\ov{F}' 에서 ∈ 가 빠진 것이다. 출처는 F 를 아무 체로 두고 대수적 폐포를 쓰며, 이 항목은 F 를 ℂ 의 부분체로만 둔다."
+    note: "출처는 char(F) 가 n 을 나누지 않는 체 F 와 그 대수적 폐포 안의 원시 n제곱근 ζ 에서 'F(ζ)/F is a finite Galois extension, and Gal(F(ζ)/F) is a cyclic group that is isomorphic to a subgroup of (Z/n,+)' 라고 증명 없이 적는다. 이 항목의 (3)에 의해 갈루아 군은 곱셈군 U(n) 의 부분군과 동형이다. 덧셈군 (ℤ/n, +) 의 부분군은 모두 순환군인데, F = ℚ, n = 8 이면 갈루아 군은 U(8) 과 동형이고 U(8) 은 순환군이 아니다. 또 출처의 'ζ\\ov{F}' 에는 ζ 와 \\ov{F} 사이에 ∈ 가 없다. 출처는 F 를 아무 체로 두고 대수적 폐포를 쓰며, 이 항목은 F 를 ℂ 의 부분체로만 둔다."
   - ref: judson-abstract-algebra
     loc: "23.1절 Field Automorphisms, Example 23.11 (p.296); 23.5절 Exercises, 연습문제 20 (p.309)"
     checked: original

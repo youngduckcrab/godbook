@@ -13,7 +13,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "21.5절 Exercises, 연습문제 6, 7, 8 (p.276); 21장 Example 21.30 (p.268); Hints and Answers 의 21.5.8 (p.333); 21.3절 Geometric Constructions (p.270–271)"
     checked: original
-    note: "(1)은 21.5절 연습문제 6(p.276)의 앞부분 'Show that the regular 9-gon is not constructible with a straightedge and compass' 와 같은 물음이다. (2)는 연습문제 8(p.276) 'Can a cube be constructed with three times the volume of a given cube?' 와 같은 물음이고, 출처의 Hints and Answers(p.333)는 21.5.8 에 'False.' 라고 적는다. x³ − 3 은 Example 21.30(p.268)이 분해체가 아닌 체의 예로 쓰는 다항식과 같다. (3)은 연습문제 7(p.276) 'Prove that the cosine of one degree (cos 1°) is algebraic over Q but not constructible.' 과 같은 물음을 라디안의 각 π/180 으로 적은 것이다. 21.3절 p.270–271 의 '30° 의 각을 작도할 수 있으므로 90° 의 각을 삼등분할 수 있다' 는 (4)와 같은 발상이고, (4)는 이것을 45° 에 쓴 것이다."
+    note: "(1)은 21.5절 연습문제 6(p.276)의 앞부분 'Show that the regular 9-gon is not constructible with a straightedge and compass' 와 같은 물음이다. (2)는 연습문제 8(p.276) 'Can a cube be constructed with three times the volume of a given cube?' 와 같은 물음이고, 출처의 Hints and Answers(p.333)는 21.5.8 에 'False.' 라고 적는다. x³ − 3 은 Example 21.30(p.268)이 분해체가 아닌 체의 예로 쓰는 다항식과 같다. (3)은 연습문제 7(p.276) 'Prove that the cosine of one degree (cos 1°) is algebraic over Q but not constructible.' 과 같은 물음을 라디안의 각 π/180 으로 적은 것이다. 21.3절 p.270–271 의 'We can construct a 30◦ angle; hence, it is possible to trisect a 90◦ angle' 은 (4)와 같은 발상이고, (4)는 이것을 45° 에 쓴 것이다."
   - ref: leinster-galois-theory
     loc: "5.3절 Ruler and compass constructions, Proposition 5.3.11, 5.3.12 (p.81)"
     checked: original

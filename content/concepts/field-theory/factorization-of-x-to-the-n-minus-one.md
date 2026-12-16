@@ -11,7 +11,7 @@ requires: [divisor-pairs, finite-set, injective-surjective-bijective, order-of-a
 proof: full
 sources:
   - ref: mathlib4-cyclotomic
-    loc: "Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean 의 prod_cyclotomic_eq_X_pow_sub_one (Basic.lean:338–347), cyclotomic.dvd_X_pow_sub_one (349–354); Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean 의 cyclotomic_injective (Roots.lean:134–153)"
+    loc: "Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean 의 prod_cyclotomic_eq_X_pow_sub_one (Basic.lean:338–347), cyclotomic.dvd_X_pow_sub_one (349–357); Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean 의 cyclotomic_injective (Roots.lean:134–153)"
     checked: original
     note: "prod_cyclotomic_eq_X_pow_sub_one(338–347)은 아무 가환환 R 위에서 '∏ i ∈ Nat.divisors n, cyclotomic i R = X ^ n - 1' 을 진술하고, 먼저 ℤ 위의 등식을 정수를 ℂ 로 보내는 단사 사상의 계수 사상이 단사라는 것(map_injective, Int.cast_injective)으로 ℂ 위의 등식에서 끌어낸다. 이 항목의 (2)는 같은 길로, 유리수 계수의 다항식을 ι 로 옮기는 동형사상의 단사성으로 ℂ 쪽 등식을 정수 계수 쪽으로 되돌린다. cyclotomic_injective(134–153)는 표수 0 인 환에서 n 과 m 이 다르면 원분다항식이 다르다는 것이고, ℂ 에서 exp(2πi/n) 이 두 원분다항식의 근이 되면 그 위수가 n 이자 m 이라는 것으로 보인다. 이 항목의 (1)에서 Φ_d 들이 서로 다르다는 것을 ω_d 의 위수로 보이는 것과 같은 논법이다."
 status: reviewed

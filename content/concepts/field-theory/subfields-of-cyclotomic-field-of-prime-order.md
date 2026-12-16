@@ -11,13 +11,13 @@ requires: [divisibility, prime-number, integer-cancellation, congruence-modulo-n
 proof: full
 sources:
   - ref: leinster-galois-theory
-    loc: "7.1절, Example 7.1.13 (pp.102–103); 10.3절, Proposition 10.3.6 (p.150)"
+    loc: "7.1절, Example 7.1.13 (pp.102–103); 10.3절, Proposition 10.3.6 (p.150); 10.2절, Example 10.2.4 (p.148); 5.3절 끝의 정다각형 문단 (p.82)"
     checked: original
-    note: "Example 7.1.13 의 끝(p.103)은 소수 p 와 f(t) = 1 + t + ⋯ + t^{p−1} 에서 'In fact, GalQ(f) ≅ C_{p−1} (Workshop 4, question 13)' 이라고 적는다. 이 항목의 (1)이 이 사실이고, 이 항목은 그것을 원분체의 갈루아 군과 U(p) 의 동형, U(p) 의 원시근에서 얻는다. Proposition 10.3.6(p.150)은 유한체 F_{pⁿ} 이 n 의 약수 m 마다 원소가 p^m 개인 부분체를 정확히 하나 갖고 그 밖의 부분체는 없다는 것을, 갈루아 군이 순환군 C_n 이라는 것과 순환군의 부분군이 약수마다 하나라는 것과 기본정리로 보인다. 이 항목의 (2)와 (3)은 같은 논법을 순환군 G 에 쓴 것이다."
+    note: "Example 7.1.13 의 끝(p.103)은 소수 p 와 f(t) = 1 + t + ⋯ + t^{p−1} 에서 'In fact, GalQ(f) ≅ C_{p−1} (Workshop 4, question 13)' 이라고 적는다. 이 항목의 (1)이 이 사실이고, 이 항목은 그것을 원분체의 갈루아 군과 U(p) 의 동형, U(p) 의 원시근에서 얻는다. Proposition 10.3.6(p.150)은 유한체 F_{pⁿ} 이 n 의 약수 m 마다 원소가 p^m 개인 부분체를 정확히 하나 갖고 그 밖의 부분체는 없다는 것을, 갈루아 군이 순환군 C_n 이라는 것과 순환군의 부분군이 약수마다 하나라는 것과 기본정리로 보인다. 이 항목의 (2)와 (3)은 같은 논법을 순환군 G 에 쓴 것이다. Example 10.2.4(p.148)는 'you can check that 3 is a primitive root mod 7, but 2 is not, since 2³ ≡ 1 (mod 7)' 이라 적는데, 예시 'p = 7 의 중간체 넷' 이 σ₃ 을 생성원으로 잡는 근거와 같은 계산이다. 5.3절 끝의 정다각형 문단(p.82)은 정다각형의 작도 가능성이 페르마 소수와 관계됨을 적고 정p각형이 작도 가능하면 p − 1 이 2 의 거듭제곱이라는 방향만 보이며 증명을 하지 않는다고('We will not do the proof, but it involves cyclotomic polynomials') 적는다. 역사 절이 말하는 가우스의 방향(p − 1 이 2 의 거듭제곱이면 작도할 수 있다)과 (6)의 사슬이 그 생략된 쪽에 해당한다."
   - ref: judson-abstract-algebra
-    loc: "23.5절 Exercises, 연습문제 20 (p.309); 22.4절 Exercises, 연습문제 3 (p.289)"
+    loc: "23.5절 Exercises, 연습문제 20 (p.309); 22.4절 Exercises, 연습문제 3 (p.289); 22.1절, Example 22.8 (p.280); 18장 Historical Note (p.234)"
     checked: original
-    note: "연습문제 23.5.20 은 Φ_p 의 근 ω 에서 G(Q(ω)/Q) 가 위수 p − 1 인 아벨군임을 보이라고 하고 (c)에서 그 고정체가 Q 임을 보이라고 한다. (c)는 이 항목의 (5)의 K_1 = ι(ℚ) 를 부분군 G 쪽에서 본 것이다. 연습문제 22.4.3 은 GF(p³⁰) 의 부분체 격자를 묻는데, 답은 30 의 약수의 격자이고 이 항목의 (2)–(4)가 p번째 원분체에서 p − 1 의 약수의 격자를 얻는 것과 같은 꼴이다."
+    note: "연습문제 23.5.20 은 Φ_p 의 근 ω 에서 G(Q(ω)/Q) 가 위수 p − 1 인 아벨군임을 보이라고 하고 (c)에서 그 고정체가 Q 임을 보이라고 한다. (c)는 이 항목의 (5)의 K_1 = ι(ℚ) 를 부분군 G 쪽에서 본 것이다. 연습문제 22.4.3 은 GF(p³⁰) 의 부분체 격자를 묻는데, 답은 30 의 약수의 격자이고 이 항목의 (2)–(4)가 p번째 원분체에서 p − 1 의 약수의 격자를 얻는 것과 같은 꼴이다. Example 22.8(p.280)은 GF(p²⁴) 의 부분체 격자를 Figure 22.9 로 그리는데 같은 꼴의 격자이다. 18장의 Historical Note(p.234)는 가우스가 20 세 전에 정17각형을 자와 컴퍼스로 작도했고 'This was the first new construction of a regular n-sided polygon since the time of the ancient Greeks' 라고 적는데, 역사 절의 '정$17$각형이 그 첫 새 예' 와 같은 내용이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(출처 Judson·Macdonald 의 오류 대조, η 의 최소다항식과 n = 8 의 부분군 다시 셈, n ≤ 2 경계). 독립 검토를 거치지 않았다."

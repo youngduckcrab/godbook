@@ -11,9 +11,9 @@ requires: [divisibility, prime-number, euler-phi-function, integers-modulo-n, gr
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "23.3절 Applications, Solvability by Radicals 소절의 원시 n제곱근의 정의와 Example 23.27 (p.303)"
+    loc: "23.3절 Applications, Solvability by Radicals 소절의 원시 n제곱근의 정의와 Example 23.27 (p.303); 23.5절 Exercises, 연습문제 5(a) (p.308)와 부록 B 의 그 힌트 (p.334)"
     checked: original
-    note: "출처 p.303 은 xⁿ − 1 의 근을 1 의 n제곱근이라 하고, 그것이 순환군을 이루며 그 생성원을 원시 n제곱근(primitive nth root of unity)이라 부른다. Example 23.27(p.303)은 xⁿ − 1 의 근이 1, ω, ω², …, ω^{n−1}(ω = cos(2π/n) + i sin(2π/n))이고 'The splitting field of xn − 1 over Q is Q(ω)' 라고 한다. 이 항목의 (1)의 (i)이 이 문장이다. 출처는 이 체를 Xⁿ − 1 의 분해체로만 부른다."
+    note: "출처 p.303 은 xⁿ − 1 의 근을 1 의 n제곱근이라 하고, 그것이 순환군을 이루며 그 생성원을 원시 n제곱근(primitive nth root of unity)이라 부른다. Example 23.27(p.303)은 xⁿ − 1 의 근이 1, ω, ω², …, ω^{n−1}(ω = cos(2π/n) + i sin(2π/n))이고 'The splitting field of xn − 1 over Q is Q(ω)' 라고 한다. 이 항목의 (1)의 (i)이 이 문장이다. 출처는 이 체를 Xⁿ − 1 의 분해체로만 부른다. 연습문제 23.5.5(a)(p.308)는 x⁴ − 1 의 분해체에서 원시원을 찾으라고 하고 부록 B 의 힌트(p.334)는 '(a) Q(i)' 라 적는데, 예시 'n = 4 의 원분체는 i 를 붙인 체' 와 같은 대상이다."
   - ref: leinster-galois-theory
     loc: "9.1절, Lemma 9.1.6 의 증명 첫 문장 (p.131); 4.2절, Examples 4.2.3 (i) (p.54); 5.1절, Examples 5.1.6 (ii) (p.69); 6.3절, Examples 6.3.3 (i), Exercise 6.3.4 (p.92), Examples 6.3.6 (iii) (p.93); 7.1절, Example 7.1.16 (p.105); 1.1절, Example 1.1.7 (p.8)"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: macdonald-modern-algebra
     loc: "Qualifying Exams 부록, June 2020 절의 Section III: Fields and Galois Theory 소절, Problem 8 의 풀이, source/main.ptx:26618–26624"
     checked: original
-    note: "풀이는 ζ = e^{πi/5} 를 원시 10제곱근이라 하고 'This is the root a cyclotomic polynomial of degree 9 which is irreducible in Q[x]' 라고 쓴다. 차수 9 는 틀렸다. 이 항목의 (2)와 (4)의 (ii)에 의해 원시 10제곱근을 붙인 체의 ℚ 위의 차수는 φ(10) = φ(5) = 4 이고, 그 최소다항식인 원분다항식의 차수도 4 이다. 같은 문단은 F = Q(⁵√2) 에 대하여 K = F(ζ) 의 차수를 '[K:Q]=40' 이라 쓰는데, 이것도 틀렸다. [F : Q] = 5 와 [Q(ζ) : Q] = 4 가 서로소이므로 [K : Q] 는 5 · 4 = 20 이다."
+    note: "풀이는 ζ = e^{πi/5} 를 원시 10제곱근이라 하고 'This is the root a cyclotomic polynomial of degree 9 which is irreducible in Q[x]' 라고 쓴다. 이 항목의 (2)와 (4)의 (ii)에 의해 원시 10제곱근을 붙인 체의 ℚ 위의 차수는 φ(10) = φ(5) = 4 이고, 그 최소다항식인 원분다항식의 차수도 9 가 아니라 4 이다. 같은 문단은 F = Q(⁵√2) 에 대하여 K = F(ζ) 의 차수를 '[K:Q]=40' 이라 쓰는데, [F : Q] = 5 와 [Q(ζ) : Q] = 4 가 서로소이므로 [K : Q] 는 5 · 4 = 20 이다. 확인 질문 '$10$번째 원분체의 $\\iota(\\mathbb{Q})$ 위의 차수는?' 이 같은 차수 φ(10) 을 묻는다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(출처 Judson·Macdonald 의 오류 대조, η 의 최소다항식과 n = 8 의 부분군 다시 셈, n ≤ 2 경계). 독립 검토를 거치지 않았다."

@@ -11,9 +11,9 @@ requires: [prime-number, divisibility, congruence-modulo-n, integers-modulo-n, g
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "23.1절 Field Automorphisms, Example 23.11 (p.296); 21.5절 Exercises, 연습문제 3(b) (p.276); 23.5절 Exercises, 연습문제 4(g) (p.308); 4.5절 Exercises, 연습문제 3(l) (p.56)"
+    loc: "23.1절 Field Automorphisms, Example 23.11 (p.296); 21.5절 Exercises, 연습문제 3(b) (p.276); 23.5절 Exercises, 연습문제 4(g) (p.308)와 부록 B 의 그 힌트 (p.334); 4.5절 Exercises, 연습문제 3(l) (p.56); 4.2절, Example 4.26 (p.53)"
     checked: original
-    note: "Example 23.11(p.296)은 ω = cos(2π/5) + i sin(2π/5) 에서 Q(ω) 의 자기동형 σᵢ(ω) = ωⁱ 을 들고 G(Q(ω)/Q) ≅ Z4 라고 한다. (1)의 (i)이 같은 군의 생성원을 σ₂ 로 정한다. 연습문제 21.5.3(b)(p.276)은 Q 위에서 x⁴ + 1 의 분해체를 구하라고 하고, 그 답이 (2)의 체 E = ι(ℚ)(ω₈) 이다. 연습문제 23.5.4(g)(p.308)은 x⁸ − 1 의 갈루아 군을 구하라고 하는데, 그 분해체도 (2)의 E 이고 갈루아 군은 원분체의 갈루아 군의 (1)에 의해 U(8) 과 동형이다. 연습문제 4.5.3(l)(p.56)은 C* 에서 (1 + i)/√2 가 생성하는 부분군을 나열하라고 하는데, (2)의 (i)에 의해 (1 + i)/√2 = ω₈ 이므로 그 부분군은 μ₈ 이다."
+    note: "Example 23.11(p.296)은 ω = cos(2π/5) + i sin(2π/5) 에서 Q(ω) 의 자기동형 σᵢ(ω) = ωⁱ 을 들고 G(Q(ω)/Q) ≅ Z4 라고 한다. (1)의 (i)이 같은 군의 생성원을 σ₂ 로 정한다. 연습문제 21.5.3(b)(p.276)은 Q 위에서 x⁴ + 1 의 분해체를 구하라고 하고, 그 답이 (2)의 체 E = ι(ℚ)(ω₈) 이다. 연습문제 23.5.4(g)(p.308)은 x⁸ − 1 의 갈루아 군을 구하라고 하는데, 그 분해체도 (2)의 E 이고 갈루아 군은 원분체의 갈루아 군의 (1)에 의해 U(8) 과 동형이다. 부록 B 의 힌트(p.334)는 23.5.4 의 (g)에 'see Example 23.11' 이라고 적는다. 연습문제 4.5.3(l)(p.56)은 C* 에서 (1 + i)/√2 가 생성하는 부분군을 나열하라고 하는데, (2)의 (i)에 의해 (1 + i)/√2 = ω₈ 이므로 그 부분군은 μ₈ 이다. Example 4.26(p.53)은 원시 8제곱근을 ω = √2/2 + (√2/2)i, ω³, ω⁵, ω⁷ 로 나열하는데, 첫째가 (2)의 (i)의 ω₈ 이다."
   - ref: leinster-galois-theory
     loc: "1.1절, Example 1.1.7 (p.8), Example 1.1.12 (p.9); 5.3절 Ruler and compass constructions 의 끝, Digression 5.3.14 다음의 정다각형 문단 (p.82)"
     checked: original

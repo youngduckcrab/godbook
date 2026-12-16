@@ -11,15 +11,15 @@ requires: [prime-number, divisibility, divisor-pairs, order-of-an-element, field
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "17.5절 Exercises, 연습문제 20 (p.221); 23.1절 Field Automorphisms, Example 23.11 (p.296)"
+    loc: "17.5절 Exercises, 연습문제 20 (p.221); 23.1절 Field Automorphisms, Example 23.11 (p.296); 4.2절, Example 4.26 (p.53); 22.4절 Exercises, 연습문제 7 과 부록 B 의 그 힌트 (p.289, p.334)"
     checked: original
-    note: "연습문제 17.5.20(p.221)은 모든 n 에서 Φ_n(x) = (x^n − 1)/(x − 1) = x^{n−1} + x^{n−2} + ⋯ + x + 1 을 'the cyclotomic polynomial' 이라 부르고 Φ_p 의 기약성을 묻는다. 이 항목의 (3)은 그 식이 원분다항식과 같은 것이 정확히 n 이 소수일 때라는 것이고, 반례 'n = 4 에서는 1 + X + X² + X³ 이 원분다항식이 아니다' 는 그 식을 n = 4 에 쓴 것이다. Example 23.11(p.296)은 x⁴ + x³ + x² + x + 1 의 근이 ω^i (i = 1, …, 4, ω = cos(2π/5) + i sin(2π/5))이고 [Q(ω) : Q] = 4 라고 하는데, 이 다항식은 (1)의 Φ₁₀ 계산에 쓰는 Φ₅ 이다."
+    note: "연습문제 17.5.20(p.221)은 모든 n 에서 Φ_n(x) = (x^n − 1)/(x − 1) = x^{n−1} + x^{n−2} + ⋯ + x + 1 을 'the cyclotomic polynomial' 이라 부르고 Φ_p 의 기약성을 묻는다. 이 항목의 (3)은 그 식이 원분다항식과 같은 것이 정확히 n 이 소수일 때라는 것이고, 반례 'n = 4 에서는 1 + X + X² + X³ 이 원분다항식이 아니다' 는 그 식을 n = 4 에 쓴 것이다. Example 23.11(p.296)은 x⁴ + x³ + x² + x + 1 의 근이 ω^i (i = 1, …, 4, ω = cos(2π/5) + i sin(2π/5))이고 [Q(ω) : Q] = 4 라고 하는데, 이 다항식은 (1)의 Φ₁₀ 계산에 쓰는 Φ₅ 이다. Example 4.26(p.53)은 원시 8제곱근을 ω = √2/2 + (√2/2)i 와 ω³, ω⁵, ω⁷ 로 나열하는데, 이 넷이 (1)의 Φ₈ = X⁴ + 1 의 근이다. 연습문제 22.4.7(p.289)의 힌트(p.334)는 Z₂ 에서 x⁵ − 1 = (x + 1)(x⁴ + x³ + x² + x + 1), x⁹ − 1 = (x + 1)(x² + x + 1)(x⁶ + x³ + 1) 이라 적는데, 이 인수들은 Φ₁, Φ₅ 와 Φ₁, Φ₃, (1)의 Φ₉ 의 계수를 법 2 로 줄인 것이다."
   - ref: leinster-galois-theory
-    loc: "3.3절 Testing for irreducibility, Example 3.3.16 (p.47)"
+    loc: "3.3절 Irreducible polynomials, Example 3.3.16 (p.47)"
     checked: original
-    note: "Example 3.3.16(p.47)은 소수 p 에서 Φ_p(t) = (t^p − 1)/(t − 1) = 1 + t + ⋯ + t^{p−1} 이라 두고 기약임을 보인다. 이 항목의 (3)의 '소수이면 같다' 쪽과 같은 등식이다."
+    note: "Example 3.3.16(p.47)은 소수 p 에서 Φ_p(t) = (t^p − 1)/(t − 1) = 1 + t + ⋯ + t^{p−1} 이라 두고 기약임을 보인다. 이 항목의 (3)에서 n 이 소수인 쪽과 같은 등식이다."
   - ref: macdonald-modern-algebra
-    loc: "Qualifying Exams 부록, June 2020 절의 Section III: Fields and Galois Theory 소절, source/main.ptx:26618–26624"
+    loc: "Qualifying Exams 부록, June 2020 절의 Section III: Fields and Galois Theory 소절, Problem 8 의 풀이, source/main.ptx:26618–26624"
     checked: original
     note: "출처의 풀이는 ζ = e^{πi/5} 를 'a primitive 10th root of unity' 라 하고 'This is the root a cyclotomic polynomial of degree 9 which is irreducible in Q[x]' 라고 적은 뒤 [K : Q] = 40 이라 한다(K = F(ζ), [F : Q] = 5). ζ 는 원시 10제곱근이므로 그 최소다항식은 이 항목의 (1)의 Φ₁₀ 이고 차수는 φ(10) = 4 이다. 출처는 [K : Q] 를 40 이라 하지만, [F : Q] = 5 와 [Q(ζ) : Q] = 4 가 서로소이므로 [K : Q] 는 5 · 4 = 20 이다. 둘째 확인 질문이 같은 대상이다."
 status: reviewed
