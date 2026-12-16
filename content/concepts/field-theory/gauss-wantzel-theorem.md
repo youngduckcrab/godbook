@@ -17,7 +17,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "18장 Historical Note (p.234); 21.5 Exercises 6 (p.276)"
     checked: original
-    note: "Historical Note(p.234)는 가우스가 정17각형을 자와 컴퍼스로 작도했고 N = 2^{2^n} + 1 이 소수이면 정 N각형을 작도할 수 있음을 보였다고 적는다. 이것은 (3)의 ⇐ 이다. 예 '정 $17$각형'은 같은 대상이다. 21.5 Exercises 6(p.276)의 'Show that the regular 9-gon is not constructible with a straightedge and compass, but that the regular 20-gon is constructible' 은 확인 질문 '정 $20$각형과 정 $25$각형'의 앞의 것과 같은 n = 20 을 다룬다."
+    note: "Historical Note(p.234)는 가우스가 정17각형을 자와 컴퍼스로 작도했고 N = 2^{2^n} + 1 이 소수이면 정 N각형을 작도할 수 있음을 보였다고 적는다. 이것은 (3)의 ⇐ 이다. 예 '정 $17$각형'은 같은 대상이다. 21.5 Exercises 6(p.276)의 'Show that the regular 9-gon is not constructible with a straightedge and compass, but that the regular 20-gon is constructible' 은 확인 질문 '정 $20$각형과 정 $25$각형을 작도할 수 있는가?'의 앞의 것과 같은 n = 20 을 다룬다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(Judson 역사 노트 대조, φ 판정의 n = 1, 2, 4 경계와 3 ≤ n ≤ 20 의 표 다시 셈, 부분군 근거의 번호). 독립 검토를 거치지 않았다."

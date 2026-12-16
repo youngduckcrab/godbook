@@ -11,9 +11,9 @@ proof: full
 requires: [set, power-set, function, finite-set, subset-of-finite-set, mathematical-induction, well-ordering-principle, group, subgroup, power-in-a-group, ring, subring, integral-domain, real-number-arithmetic, rational-numbers-field, square-root-exists, field-extension-examples, galois-group-examples, field, finite-products-in-a-commutative-ring, characteristic-of-a-ring, polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, subfield, extension-field, algebraic-element-and-minimal-polynomial, simple-algebraic-extension, finite-extension-is-algebraic, splitting-field, separable-polynomial, splitting-fields-in-complex-numbers, order-of-galois-group, fundamental-theorem-of-galois-theory, primitive-element, finitely-many-intermediate-fields, primitive-element-for-two-elements]
 sources:
   - ref: judson-abstract-algebra
-    loc: "23.1절 Field Automorphisms, Theorem 23.13 Primitive Element Theorem 과 그 앞 문단 (p.297)"
+    loc: "23.1절 Field Automorphisms, Theorem 23.13 Primitive Element Theorem 과 그 앞 문단 (p.297); 23.3절 Applications, Theorem 23.34 의 증명 (p.307); 21.1절 Extension Fields, Example 21.20 (p.266); 23.5절 Exercises, 연습문제 5 (p.308)"
     checked: original
-    note: "출처 Theorem 23.13(p.297)은 'Let E be a finite separable extension of a field F. Then there exists an α ∈ E such that E = F(α)' 이다. 이 사이트는 분리 확대를 정의하지 않으므로, (2)는 표수 0 인 체 위의 분해체로, (3)은 ℂ 의 부분체로 진술한다. 출처는 유한체의 경우를 Corollary 22.12 로 넘기고(p.297 의 정리 앞 문단) 증명에서 F(α, β) 만 보인 뒤 'The general case easily follows when we use mathematical induction' 이라 한다. (1)은 그 귀납을 원소를 하나씩 합치는 열로 적은 것이다. 이 항목은 유한체의 경우를 다루지 않는다."
+    note: "출처 Theorem 23.13(p.297)은 'Let E be a finite separable extension of a field F. Then there exists an α ∈ E such that E = F(α)' 이다. 이 사이트는 분리 확대를 정의하지 않으므로, (2)는 표수 0 인 체 위의 분해체로, (3)은 ℂ 의 부분체로 진술한다. 출처는 유한체의 경우를 Corollary 22.12 로 넘기고(p.297 의 정리 앞 문단) 증명에서 F(α, β) 만 보인 뒤 'The general case easily follows when we use mathematical induction' 이라 한다. (1)은 그 귀납을 원소를 하나씩 합치는 열로 적은 것이다. 이 항목은 유한체의 경우를 다루지 않는다. 출처 Theorem 23.34 의 증명(p.307)은 'any finite extension of a field of characteristic zero is a simple extension' 이라고 쓴다. 표수 0 인 체 위에서 진술하는 (2), (3)과 같은 쪽의 말이다. 예시 '분해체 $\\mathbb{Q}(\\sqrt{2}, \\sqrt{5})$'는 출처 p.297 의 Q(√3, √5) = Q(√3 + √5) 와 Example 21.20(p.266)과 같은 발상이고, 23.5절 연습문제 5(b)(p.308)가 원시원을 찾게 하는 x⁴ − 8x² + 15 = (x² − 3)(x² − 5) 의 분해체와 같은 꼴이다."
   - ref: stacks-project-fields
     loc: "Primitive elements 절, Lemma 030N, fields.tex:2300–2307, 2336–2352"
     checked: original
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "출처 :283–294 는 중간체가 유한 개일 때 F 가 무한체이면 induction_on_adjoin 으로 원소를 하나씩 붙이며 primitive_element_inf_aux_of_finite_intermediateField(:170)를 쓴다. (1)의 귀납은 이것과 같은 길이다. 출처 :206 은 유한 분리 확대에서 진술하고, 무한체의 경우는 Judson 의 길을 따르는 primitive_element_inf_aux(:99)를 쓴다."
   - ref: leinster-galois-theory
-    loc: "Digression 7.2.21 (p.111), Digression 10.2.7 (p.148)"
+    loc: "Digression 7.2.21 (p.111), Digression 10.2.7 (p.148), Examples 4.3.14 (i) (p.63)"
     checked: original
-    note: "출처는 이 정리를 'every finite separable extension is simple' 로 이름만 들고 증명하지 않는다(Digression 7.2.21, 'is used in many modern treatments too, but not this one'). 같은 곳의 'whenever α_1, …, α_n are complex numbers algebraic over Q, there is some α ∈ C … such that Q(α_1, …, α_n) = Q(α)' 는 (3)을 F = Q 에 쓴 것과 같은 말이다. Digression 10.2.7(p.148)은 표준 증명이 유한체와 무한체의 두 경우로 나뉘고 유한체의 경우를 그 절에서 했다고 적는다."
+    note: "출처는 이 정리를 'every finite separable extension is simple' 로 이름만 들고 증명하지 않는다(Digression 7.2.21, 'is used in many modern treatments too, but not this one'). 같은 곳의 'whenever α_1, …, α_n are complex numbers algebraic over Q, there is some α ∈ C … such that Q(α_1, …, α_n) = Q(α)' 는 (3)을 F = Q 에 쓴 것과 같은 말이다. Digression 10.2.7(p.148)은 표준 증명이 유한체와 무한체의 두 경우로 나뉘고 유한체의 경우를 그 절에서 했다고 적는다. Digression 7.2.21 이 그 예로 가리키는 Examples 4.3.14 (i)(p.63)의 Q(√2, √3) = Q(√2 + √3) 은 예시 '분해체 $\\mathbb{Q}(\\sqrt{2}, \\sqrt{5})$'와 같은 발상이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(비둘기집 논법과 개수 상한, 원시원 예의 c_k 와 최소다항식 재계산)"

@@ -11,13 +11,13 @@ requires: [constructible-point, constructible-numbers-form-a-field, complex-fiel
 proof: full
 sources:
   - ref: leinster-galois-theory
-    loc: "5.3절 Ruler and compass constructions, Digression 5.3.14 다음의 정다각형 문단 (p.82)"
+    loc: "5.3절 Ruler and compass constructions, Digression 5.3.14 다음의 정다각형 문단 (p.82); Proposition 5.3.11 과 그 증명 (p.81)"
     checked: original
-    note: "출처(p.82)는 'for which integers n is the regular n-sided polygon constructible, starting from just a pair of points in the plane?' 라고 묻고, 소수 p 의 경우에 'Consider the regular p-sided polygon inscribed in the unit circle in C, with one of its vertices at 1. Then another vertex is at e^{2πi/p}' 라고 적는다. 이 항목의 정의는 그 꼭짓점 e^{2πi/n} = ω_n 이 작도할 수 있는 점인 것을 '정 n각형을 작도할 수 있다'로 삼고, (2)에서 작도할 수 있는 아무 두 점에서 시작해도 같음을 보인다."
+    note: "출처(p.82)는 'for which integers n is the regular n-sided polygon constructible, starting from just a pair of points in the plane?' 라고 묻고, 소수 p 의 경우에 'Consider the regular p-sided polygon inscribed in the unit circle in C, with one of its vertices at 1. Then another vertex is at e^{2πi/p}' 라고 적는다. 이 항목의 정의는 그 꼭짓점 e^{2πi/n} = ω_n 이 작도할 수 있는 점인 것을 '정 n각형을 작도할 수 있다'로 삼고, (2)에서 작도할 수 있는 아무 두 점에서 시작해도 같음을 보인다. 출처 Proposition 5.3.11(p.81)의 증명은 (0, 0) 과 (1, 0) 을 두 꼭짓점으로 하는 정삼각형을 자와 컴퍼스로 작도할 수 있다고 하고(Figure 5.3), deg_Q(cos(π/9)) = 3 이라는 것으로 그 각을 삼등분할 수 없다고 보인다. 앞의 것은 (4)의 정삼각형과 같은 대상이고, 뒤의 것은 확인 질문 '정 $18$각형을 작도할 수 있는가?'와 같은 대상이다(cos(2π/18) = cos(π/9) 이고, (1)의 (iii)에 의해 정 18각형의 작도는 이 코사인의 작도와 같다)."
   - ref: judson-abstract-algebra
-    loc: "5.2절 Dihedral Groups (p.65); 21.5 Exercises 6 (p.276)"
+    loc: "5.2절 Dihedral Groups (p.65); 21.5 Exercises 6 (p.276); 21.3절 Geometric Constructions, Trisecting an Angle (p.274)"
     checked: original
-    note: "5.2절(p.65)은 'regular n-sided polygon or n-gon' 을 n = 3, 4, … 에서 쓴다. 이 항목도 n ≥ 3 에서만 정의한다. 반례 '정 $9$각형'과 확인 질문 '정 $18$각형을 작도할 수 있는가?'는 21.5 Exercises 6(p.276)의 앞부분 'Show that the regular 9-gon is not constructible with a straightedge and compass' 와 같은 대상이다."
+    note: "5.2절(p.65)은 'regular n-sided polygon or n-gon' 을 n = 3, 4, … 에서 쓴다. 이 항목도 n ≥ 3 에서만 정의한다. 반례 '정 $9$각형'과 확인 질문 '정 $18$각형을 작도할 수 있는가?'는 21.5 Exercises 6(p.276)의 앞부분 'Show that the regular 9-gon is not constructible with a straightedge and compass' 와 같은 대상이다. 21.3절 Trisecting an Angle(p.274)은 cos 20° 가 기약 삼차식 8x³ − 6x − 1 의 근이어서 20° 각을 작도할 수 없다고 보인다. 확인 질문 '정 $18$각형을 작도할 수 있는가?'는 (1)의 (ii)에 의해 각 2π/18 (곧 20°)을 작도하는 것과 같으므로 같은 대상을 다룬다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(Judson 역사 노트 대조, φ 판정의 n = 1, 2, 4 경계와 3 ≤ n ≤ 20 의 표 다시 셈, 부분군 근거의 번호). 독립 검토를 거치지 않았다."

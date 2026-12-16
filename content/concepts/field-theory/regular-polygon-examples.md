@@ -11,13 +11,13 @@ requires: [constructible-point, constructible-numbers-form-a-field, constructibl
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "21.5 Exercises 6 (p.276)"
+    loc: "21.5 Exercises 6 (p.276); 21.3절 Geometric Constructions, Trisecting an Angle (p.274)"
     checked: original
-    note: "21.5 Exercises 6(p.276)은 'Show that the regular 9-gon is not constructible with a straightedge and compass, but that the regular 20-gon is constructible' 이다. (2)의 n = 9 와 n = 20 이 같은 대상이다."
+    note: "21.5 Exercises 6(p.276)은 'Show that the regular 9-gon is not constructible with a straightedge and compass, but that the regular 20-gon is constructible' 이다. (2)의 n = 9 와 n = 20 이 같은 대상이다. 예시 '정 $9$각형과 두 길'의 뒤의 길(cos(2π/9) 가 기약 삼차식 8X³ − 6X + 1 의 근이어서 차수가 3)은 21.3절 Trisecting an Angle(p.274)이 cos 20° 가 기약 삼차식 8x³ − 6x − 1 의 근이어서 [Q(α) : Q] = 3 이라고 보이는 것과 같은 발상이다."
   - ref: leinster-galois-theory
-    loc: "5.3절 Ruler and compass constructions, Digression 5.3.14 다음의 정다각형 문단 (p.82)"
+    loc: "5.3절 Ruler and compass constructions, Digression 5.3.14 다음의 정다각형 문단 (p.82); Proposition 5.3.11 (p.81)"
     checked: original
-    note: "출처(p.82)는 정 n각형을 작도할 수 있는 n 을 'n = 2^r p_1 ⋯ p_k for some r, k ≥ 0 and distinct Fermat primes p_1, …, p_k' 로 적는다. (2)의 목록은 이 꼴의 n 가운데 3 이상 20 이하인 것과 같다."
+    note: "출처(p.82)는 정 n각형을 작도할 수 있는 n 을 'n = 2^r p_1 ⋯ p_k for some r, k ≥ 0 and distinct Fermat primes p_1, …, p_k' 로 적는다. (2)의 목록은 이 꼴의 n 가운데 3 이상 20 이하인 것과 같다. 예시 '정 $9$각형과 두 길'의 뒤의 길은 출처 Proposition 5.3.11(p.81)이 deg_Q(cos(π/9)) = 3 으로 각을 삼등분할 수 없다고 보이는 것과 같은 발상이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(Judson 역사 노트 대조, φ 판정의 n = 1, 2, 4 경계와 3 ≤ n ≤ 20 의 표 다시 셈, 부분군 근거의 번호). 독립 검토를 거치지 않았다."

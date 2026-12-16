@@ -11,9 +11,9 @@ requires: [set, function, real-number-arithmetic, order-properties-of-reals, squ
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "21.1절 Extension Fields, Example 21.20 (p.266); 23.1절 Field Automorphisms, Theorem 23.13 앞 문단의 원시원의 예 (p.297); 21.5절 Exercises, 연습문제 22 (p.277); 23.5절 Exercises, 연습문제 5 (p.308)"
+    loc: "21.1절 Extension Fields, Example 21.20 (p.266); 23.1절 Field Automorphisms, Theorem 23.13 앞 문단의 원시원의 예 (p.297); 21.5절 Exercises, 연습문제 22 (p.277); 23.5절 Exercises, 연습문제 5 (p.308); 21.1절 Extension Fields, Example 21.21 (p.266); 21.5절 Exercises, 연습문제 1(b) (p.275), 2(e) (p.276)"
     checked: original
-    note: "출처 Example 21.20(p.266)은 √3 + √5 의 최소다항식 x⁴ − 16x² + 4 를 구하고 차수 [ℚ(√3 + √5) : ℚ] = 4 를 기저로 따진다. (1)의 최소다항식과 차수의 계산은 같은 종류의 계산을 세제곱근과 제곱근의 합에 한 것이다. 출처 p.297 은 원시원의 예로 Q(√3, √5) = Q(√3 + √5) 와, 세제곱근과 제곱근을 붙인 체의 Q(∛5, √5 i) = Q(⁶√5 i) 를 든다. 출처 21.5절 연습문제 22(p.277)는 ℚ(√3, √7) = ℚ(√3 + √7) 과 ℚ(√a, √b) = ℚ(√a + √b) 를 보이게 하고, 23.5절 연습문제 5(p.308)는 x⁴ − 1, x⁴ − 8x² + 15, x⁴ − 2x² − 15, x³ − 2 의 분해체의 원시원을 찾게 한다. (1)은 두 생성원의 합이 원시원이라는 같은 꼴의 결론이다."
+    note: "출처 Example 21.20(p.266)은 √3 + √5 의 최소다항식 x⁴ − 16x² + 4 를 구하고 차수 [ℚ(√3 + √5) : ℚ] = 4 를 기저로 따진다. (1)의 최소다항식과 차수의 계산은 같은 종류의 계산을 세제곱근과 제곱근의 합에 한 것이다. 출처 p.297 은 원시원의 예로 Q(√3, √5) = Q(√3 + √5) 와, 세제곱근과 제곱근을 붙인 체의 Q(∛5, √5 i) = Q(⁶√5 i) 를 든다. 출처 21.5절 연습문제 22(p.277)는 ℚ(√3, √7) = ℚ(√3 + √7) 과 ℚ(√a, √b) = ℚ(√a + √b) 를 보이게 하고, 23.5절 연습문제 5(p.308)는 x⁴ − 1, x⁴ − 8x² + 15, x⁴ − 2x² − 15, x³ − 2 의 분해체의 원시원을 찾게 한다. (1)은 두 생성원의 합이 원시원이라는 같은 꼴의 결론이다. 출처 Example 21.21(p.266)은 세제곱근과 제곱근을 붙인 Q(∛5, √5 i) 의 기저를 구해 차수 6 을 얻고, 21.5절 연습문제 2(e)(p.276)는 Q(√2, ∛2) 의 기저와 차수를 묻는다. (1)의 [E : ℚ] = 6 은 같은 꼴의 체의 차수이다. 21.5절 연습문제 1(b)(p.275)는 √3 + ∛5 의 최소다항식을 구하게 한다. (1)의 γ = r + √3 의 최소다항식과 같은 꼴의 계산이다."
   - ref: macdonald-modern-algebra
     loc: "Field Extensions 장, Field Extension Basics 절의 Simple and Generated Extensions 소절: Example(exe-qsqrt2sqrt3), source/main.ptx:19282–19304"
     checked: original

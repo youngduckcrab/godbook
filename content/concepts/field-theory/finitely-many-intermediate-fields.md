@@ -11,17 +11,17 @@ proof: full
 requires: [set, power-set, function, injective-surjective-bijective, inverse-function, finite-set, number-of-elements-is-unique, subset-of-finite-set, number-of-functions, divisibility, group, subgroup, ring, field, characteristic-of-a-ring, polynomial-ring, degree-of-a-polynomial, subfield, rational-numbers-field, square-root-exists, real-number-arithmetic, extension-field, simple-algebraic-extension, finite-extension-is-algebraic, field-extension-examples, splitting-field, separable-polynomial, splitting-fields-in-complex-numbers, automorphism-group-of-extension, fixed-field, order-of-galois-group, fundamental-theorem-of-galois-theory, galois-group-examples]
 sources:
   - ref: judson-abstract-algebra
-    loc: "23.2절 The Fundamental Theorem, Theorem 23.23 (p.300), Example 23.25 (p.301)"
+    loc: "23.2절 The Fundamental Theorem, Example 23.21 과 Figure 23.22 (pp.299–300), Theorem 23.23 (p.300), Example 23.25 와 Figure 23.26 (pp.301–302); 21.5절 연습문제 4 (p.276)"
     checked: original
-    note: "(1)의 증명이 쓰는 전단사는 출처 Theorem 23.23 (1)(p.300)의 대응, 곧 K 에 G(E/K) 를 대응시키는 사상이 'a bijection of subfields K of E containing F with the subgroups of G(E/F)' 라는 것이다. 출처는 이 정리를 표수 0 이거나 유한인 체 위의 유한 정규 확대에서 진술하고, 이 항목은 다항식환과 체 강의의 기본정리의 설정(분해체이고 모닉 기약 인수마다 근이 서로 다르다)에서 쓴다. 출처 Example 23.25(p.301)는 x⁴ − 2 의 분해체 Q(⁴√2, i) 에 포함된 Q 의 확대의 격자를 Figure 23.26(a) 로 그리고 갈루아 군의 부분군의 격자와 견준다."
+    note: "(1)의 증명이 쓰는 전단사는 출처 Theorem 23.23 (1)(p.300)의 대응, 곧 K 에 G(E/K) 를 대응시키는 사상이 'a bijection of subfields K of E containing F with the subgroups of G(E/F)' 라는 것이다. 출처는 이 정리를 표수 0 이거나 유한인 체 위의 유한 정규 확대에서 진술하고, 이 항목은 다항식환과 체 강의의 기본정리의 설정(분해체이고 모닉 기약 인수마다 근이 서로 다르다)에서 쓴다. 출처 Example 23.25(pp.301–302)는 x⁴ − 2 의 분해체 Q(⁴√2, i) 에 포함된 Q 의 확대의 격자를 Figure 23.26(a)(p.302)로 그리고 갈루아 군의 부분군의 격자와 견준다. 출처 Example 23.21 과 Figure 23.22(pp.299–300)는 Q(√3, √5) 의 부분체 Q, Q(√3), Q(√5), Q(√15), Q(√3, √5) 다섯을 갈루아 군 {id, σ, τ, µ} 의 부분군 다섯과 견준다. 예시 '$\\mathbb{Q}(\\sqrt{2}, \\sqrt{5})$의 중간체는 $5$개'는 같은 발상이다. 21.5절 연습문제 4(p.276)는 Q(⁴√3, i) 의 Q 위의 차수가 2 와 4 인 부분체를 모두 찾게 하는, 중간체를 늘어놓는 같은 종류의 물음이다."
   - ref: stacks-project-fields
     loc: "Primitive elements 절, Lemma 030N, fields.tex:2300–2352"
     checked: original
     note: "출처 Lemma 030N 은 유한 확대 E/F 에서 '(1) E/F has a primitive element' 와 '(2) there are finitely many subextensions E/K/F' 가 동치라고 진술하고, (1) ⇒ (2) 를, 중간체 K 위의 원시원 α 의 최소다항식 Q 의 계수가 K 를 생성하고 Q 는 α 의 F 위의 최소다항식 P 의 모닉 인수이므로 가능성이 유한 개라는 것으로 보인다(2311–2322). 그 증명은 'at most finitely many' 라고 말하고 개수의 상한을 수로 적지 않는다. 이 항목은 반대 순서로, 갈루아 대응과 부분군의 개수로 유한성을 먼저 얻는다."
   - ref: mathlib4-cyclotomic
-    loc: "Mathlib/FieldTheory/PrimitiveElement.lean:304 (finite_intermediateField_of_exists_primitive_element), :332"
+    loc: "Mathlib/FieldTheory/PrimitiveElement.lean:304 (finite_intermediateField_of_exists_primitive_element), :332 (exists_primitive_element_iff_finite_intermediateField)"
     checked: original
-    note: "출처 :304 의 정리는 원시원이 있으면 중간체가 유한 개라는 것이고, :332 는 유한 확대에서 원시원의 존재와 중간체의 유한성이 동치라는 것이다. 둘 다 Stacks Lemma 030N 과 같은 방향의 증명이다."
+    note: "출처 :304 의 정리는 대수적 확대에서 원시원이 있으면 중간체가 유한 개라는 것이고, 그 증명은 원시원의 F 위의 최소다항식의 모닉 인수가 유한 개라는 것으로 Stacks Lemma 030N 의 (1) ⇒ (2) 와 같은 길이다. :332 는 '대수적이고 원시원이 있다' 와 '중간체가 유한 개이다' 가 동치라는 것이고, Stacks 030N 의 (1)과 (2)의 동치라는 표시가 붙어 있다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(비둘기집 논법과 개수 상한, 원시원 예의 c_k 와 최소다항식 재계산)"

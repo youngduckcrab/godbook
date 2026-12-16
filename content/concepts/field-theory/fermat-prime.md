@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처(p.82)는 Fermat primes 를 'prime numbers of the form 2^u + 1 for some u ≥ 1' 로 정의하고, 'A little exercise in number theory shows that if 2^u + 1 is prime then u must itself be a power of 2' 라고 증명 없이 적는다. 이 항목은 2^{2^k} + 1 꼴의 소수로 정의하고, 출처가 적은 연습문제를 (1)로 증명해 두 정의가 같음을 보인다. 출처는 알려진 페르마 소수로 2^{2^0} + 1 = 3 부터 2^{2^4} + 1 = 65537 까지의 다섯 수를 들지만 소수임은 보이지 않는다. 이 항목의 (3)은 그 가운데 앞의 넷이 소수임을 나눗셈으로 확인한다."
   - ref: mathlib4-cyclotomic
-    loc: "Mathlib/NumberTheory/Fermat.lean:42–44 (fermatNumber), :129–138 (pow_of_pow_add_prime)"
+    loc: "Mathlib/NumberTheory/Fermat.lean:42–44 (fermatNumber), :129–138 (pow_of_pow_add_prime), :46–48 (fermatNumber_zero, fermatNumber_one, fermatNumber_two), :63 (odd_fermatNumber)"
     checked: original
-    note: "fermatNumber(:42–44)는 2^(2^n) + 1 을 n 번째 Fermat number 로 정의한다. 이 항목은 이 수에 이름이나 기호를 두지 않고 소수인 것에만 이름을 붙인다. pow_of_pow_add_prime(:129–138)은 1 < a 이고 n ≠ 0 이며 a^n + 1 이 소수이면 n 이 2 의 거듭제곱이라고 진술한다. (1)은 그 a = 2 인 경우이다. 그 형식 증명은 n 을 2^k 와 홀수 m 의 곱으로 쓰고 a^{2^k} + 1 이 (a^{2^k})^m + 1 을 나눈다는 것을 쓴다. (1)의 증명도 같은 길이다."
+    note: "fermatNumber(:42–44)는 2^(2^n) + 1 을 n 번째 Fermat number 로 정의한다. 이 항목은 이 수에 이름이나 기호를 두지 않고 소수인 것에만 이름을 붙인다. pow_of_pow_add_prime(:129–138)은 1 < a 이고 n ≠ 0 이며 a^n + 1 이 소수이면 n 이 2 의 거듭제곱이라고 진술한다. (1)은 그 a = 2 인 경우이다. 그 형식 증명은 n 을 2^k 와 홀수 m 의 곱으로 쓰고 a^{2^k} + 1 이 (a^{2^k})^m + 1 을 나눈다는 것을 쓴다. (1)의 증명도 같은 길이다. 출처 :46–48 은 n = 0, 1, 2 에서 그 수가 3, 5, 17 이라고 적는다. (3)의 앞의 세 값과 같다. 출처 :63 의 odd_fermatNumber 는 2^(2^n) + 1 이 홀수라는 것으로, (2)의 '홀수'와 같은 결론이다."
   - ref: judson-abstract-algebra
-    loc: "2장 Historical Note (p.23); 18장 Historical Note (p.234)"
+    loc: "2장 Historical Note (p.23); 2.4 Exercises 28 (p.26); 18장 Historical Note (p.234)"
     checked: original
-    note: "2장 Historical Note(p.23)는 페르마가 모든 n 에서 2^{2^n} + 1 이 소수라고 추측했으나 오일러가 2^{2^5} + 1 = 4,294,967,297 이 합성수임을 보였다고 적는다. 반례 '$k = 5$인 $2^{2^k} + 1$'은 같은 수를 641 · 6700417 로 나누어 확인한다. 18장 Historical Note(p.234)는 가우스가 스무 살이 되기 전에 정17각형을 자와 컴퍼스로 작도했고, N = 2^{2^n} + 1 이 소수이면 정 N각형을 작도할 수 있음을 보였다고 적는다. 출처는 이 수에 이름을 붙이지 않는다."
+    note: "2장 Historical Note(p.23)는 페르마가 모든 n 에서 2^{2^n} + 1 이 소수라고 추측했으나 오일러가 2^{2^5} + 1 = 4,294,967,297 이 합성수임을 보였다고 적는다. 반례 '$k = 5$인 $2^{2^k} + 1$'은 같은 수를 641 · 6700417 로 나누어 확인한다. 18장 Historical Note(p.234)는 가우스가 스무 살이 되기 전에 정17각형을 자와 컴퍼스로 작도했고, N = 2^{2^n} + 1 이 소수이면 정 N각형을 작도할 수 있음을 보였다고 적는다. 출처는 이 수에 이름을 붙이지 않는다. 2.4 Exercises 28(p.26)은 p ≥ 2 이고 2^p − 1 이 소수이면 p 가 소수임을 보이게 한다. 2 의 거듭제곱에 1 을 더하거나 빼 소수가 되면 지수에 조건이 붙는다는, (1)과 같은 꼴의 물음이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(Judson 역사 노트 대조, φ 판정의 n = 1, 2, 4 경계와 3 ≤ n ≤ 20 의 표 다시 셈, 부분군 근거의 번호). 독립 검토를 거치지 않았다."
