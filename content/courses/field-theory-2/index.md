@@ -7,8 +7,7 @@ order: 16
 track: 대수
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, complex-numbers, series-and-power-series, number-theory-2, group-theory-2, ring-theory-2, combinatorics-and-graphs, analytic-number-theory-intro]
 status: in-progress
-planned_units:
-  - 가우스–방첼
+planned_units: []
 ---
 
 자와 컴퍼스만으로 주어진 각을 삼등분할 수 있는가, 부피가 두 배인 정육면체의 모서리를 그릴 수 있는가, 정칠각형을 그릴 수 있는가는 오래된 물음입니다. 이 강의는 이 물음들을 체의 차수에 관한 물음으로 바꾸어 답합니다. 자와 컴퍼스로 새 점을 얻는 일은 대수적으로 이차방정식 하나를 푸는 일이므로, 작도할 수 있는 수는 유리수에서 출발해 제곱근을 하나씩 유한 번 붙여 얻는 수이고 그 차수는 $2$의 거듭제곱이어야 합니다.
