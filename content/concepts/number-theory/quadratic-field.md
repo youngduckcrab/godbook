@@ -20,7 +20,7 @@ sources:
     note: "Definition 2.3.12 는 수체를 ℚ 를 품고 [K : ℚ] 가 유한인 체로 정의한다. Example 2.3.15 는 ℚ(√5) 를 'quadratic number field' 라 부르고, 7.2절은 d 가 'positive and square free' 일 때 K = ℚ(√d) 를 'real quadratic fields' 라 부르며, 9.2.1절은 'Suppose K/ℚ is a quadratic field' 로 시작한다. 7.2절(p.83)의 같은 대목은 이어서 d 가 음수일 때를 'quadratic imaginary fields' 라 부른다. 이 항목의 이름 '허이차 수체' 는 이 이름을 옮긴 것이다."
 status: reviewed
 added: 2026-12-16
-review_note: "2026-12-16 자기 검토와 지휘자의 확인. 틀린 출처 주장 둘("허이차"라는 이름, 명제로 없다)과 거짓이던 반례 제목 하나를 고침"
+review_note: "2026-12-16 자기 검토와 지휘자의 확인. 틀린 출처 주장 둘(허이차라는 이름, 명제로 없다)과 거짓이던 반례 제목 하나를 고침"
 updated: 2026-12-16
 ---
 

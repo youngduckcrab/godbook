@@ -20,7 +20,7 @@ sources:
     note: "7.2절(p.83)은 실이차 수체를 'K = ℚ(√d), with d positive and square free' 라고 적고, 9.2.1절(p.102)은 'Suppose K/ℚ is a quadratic field' 로 시작해 ℚ(√5) 를 예로 든다. 9.1절의 Definition 9.1.1 뒤 문단(p.99)은 'any quadratic extension K/L is Galois over L, since it is of the form L(√a), for some a ∈ L' 이라고 증명 없이 적는다. 이 항목의 (2)의 (ii)는 L = ι(ℚ) 인 경우에 이것을 증명하고, a 를 1 이 아닌 제곱 인수가 없는 정수로 고를 수 있으며 그 정수가 하나뿐임을 더한 것이다. 20장 연습문제 37 의 힌트(p.207)는 d 가 ℚ*/(ℚ*)² 를 돌 때의 ℚ(√d) 들을 붙인 확대를 쓰며 'The index-two open subgroups of X correspond to the quadratic extensions of Q' 라고 적는다. 20장 연습문제 15(p.203)는 ℚ(√11) 과 ℚ(√−6) 의 정수환을 구하게 한다."
 status: reviewed
 added: 2026-12-16
-review_note: "2026-12-16 자기 검토와 지휘자의 확인. 틀린 출처 주장 둘("허이차"라는 이름, 명제로 없다)과 거짓이던 반례 제목 하나를 고침"
+review_note: "2026-12-16 자기 검토와 지휘자의 확인. 틀린 출처 주장 둘(허이차라는 이름, 명제로 없다)과 거짓이던 반례 제목 하나를 고침"
 updated: 2026-12-16
 ---
 
