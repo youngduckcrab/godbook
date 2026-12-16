@@ -11,13 +11,13 @@ requires: [interval, real-valued-function, function-composition, inverse-functio
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "2 Length, D Arc-length parametrization, Proposition 2.11 과 그 앞뒤 문단, p.19–20, length-new.tex:216–283"
+    loc: "2 Length, D Arc-length parametrization, Proposition 2.11 과 그 앞뒤 문단, p.19–20, length-new.tex:216–273"
     checked: original
     note: "출처는 모든 t₁ < t₂ 에서 t₂ − t₁ = length γ|[t₁, t₂] 인 곡선을 arc-length parametrization(natural parametrization)이라 하고, smooth 곡선에서는 그것이 속도 벡터의 길이가 늘 1 인 것과 같다고 하여 unit-speed 곡선이라 부르며, smooth unit-speed 매개화는 저절로 regular 라고 적는다(p.19). Proposition 2.11 은 smooth 곡선의 arc-length parametrization 이 smooth 이고 regular 이며 호의 길이 매개변수가 s(t) = ∫_{t₀}^t |γ′(τ)| dτ 라는 것을, 미적분의 기본정리와 역함수 정리로 증명한다. 이 항목의 (1), (2)는 smooth 대신 k번 연속미분가능에 대해 같은 길로 진술한 것이다. 출처는 Proposition 2.11 뒤에서 arc-length parametrization 은 'differ only by a sign and an additive constant' 라고 적는다(p.20). (4)는 이것을 가역 다시 매기기에 대해 진술하고 증명한 것이다."
   - ref: lebl-basic-analysis-2
-    loc: "9.2절 Path integrals, 9.2.3소절 Path integral of a function, arc-length parametrization 의 정의와 그 뒤 문단 (p.80)"
+    loc: "9.2절 Path integrals, 9.2.3소절 Path integral of a function, arc-length parametrization 의 정의와 그 뒤 문단, Example 9.2.18 (p.80)"
     checked: original
-    note: "출처는 단순한 조각마다 매끄러운 경로 γ : [0, r] → ℝⁿ 이 모든 t ∈ [0, r] 에서 ℓ(γ|[0, t]) = t 이면 arc-length parametrization 이라 하고, 매끄러우면 미적분의 기본정리로 ‖γ′(t)‖ = 1 이 된다고 적는다. (3)의 길이 문장은 그 정의의 조건과 같은 꼴이다."
+    note: "출처는 단순한 조각마다 매끄러운 경로 γ : [0, r] → ℝⁿ 이 모든 t ∈ [0, r] 에서 ℓ(γ|[0, t]) = t 이면 arc-length parametrization 이라 하고, 매끄러우면 미적분의 기본정리로 ‖γ′(t)‖ = 1 이 된다고 적는다. (3)의 길이 문장은 그 정의의 조건과 같은 꼴이다. Example 9.2.18(p.80)은 선분을 (1 − t)x + ty 로 매개화해 도함수가 y − x 이고 길이가 ‖y − x‖ 임을 계산하며, 예 '직선의 호의 길이 매개화'가 다루는 직선의 속력 ‖v‖ 와 같은 계산이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인. 단원 글의 거짓 문장 하나와 근거 없던 반례 문장을 고치고 출처 Semisolutions 2.12 의 오식을 메모에 적음"

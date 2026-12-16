@@ -11,9 +11,9 @@ requires: [interval, real-valued-function, derivative-and-monotonicity, real-fun
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "5 Torsion, chapter introduction, p.47, torsion-new.tex:4–9; C Frenet formulas, Exercise 5.3, p.49, torsion-new.tex:159–162; Semisolutions, Exercise 5.3, p.190, sol-new.tex:724–725; D Curves of constant slope, Exercise 5.10, p.50, torsion-new.tex:216–233"
+    loc: "5 Torsion, chapter introduction, p.47, torsion-new.tex:4–9; C Frenet formulas, Exercise 5.3, p.49, torsion-new.tex:159–162; Semisolutions, Exercise 5.3, p.190, sol-new.tex:724–725; D Curves of constant slope, Proof-guided exercise 5.10, p.50, torsion-new.tex:216–233"
     checked: original
-    note: "출처 Exercise 5.3(p.49)은 곡률이 0 이 되지 않는 smooth 공간 곡선이 한 평면에 놓이는 것은 정확히 열률이 0 일 때라는 것을 보이라는 연습문제이고, 해답 쪽(p.190)은 이것이 b′ = −τ·n 의 결과라고만 적는다. 이 항목의 (1)이 그 동치이다. 이 항목은 평면을 ⟨x, w⟩ = c 꼴의 집합으로 적고, 가운데에 '종법벡터가 상수'라는 조건 (나)를 둔다. (가)에서 (나)로 가는 길이 해답 쪽이 가리키는 b′ = −τ·n 이고, (다)에서 (가)로 가는 길은 ⟨w, t⟩ 가 상수이면 ⟨w, n⟩ = 0 이고 ⟨w, b⟩ 가 상수라는 것을 프레네 공식으로 미분해 τ 를 이끄는 계산이고, 출처 Exercise 5.10(a)(p.50)이 ⟨w, t⟩ 가 상수인 곡선에서 τ·⟨w, b⟩ − κ·⟨w, t⟩ = 0 을 이끄는 계산과 같은 길이다. 출처는 5장 첫머리에서 열률이 공간 곡선이 평면 곡선에서 얼마나 벗어나는지를 잰다고 적는다(p.47)."
+    note: "출처 Exercise 5.3(p.49)은 곡률이 0 이 되지 않는 smooth 공간 곡선이 한 평면에 놓이는 것은 정확히 열률이 0 일 때라는 것을 보이라는 연습문제이고, 해답 쪽(p.190)은 이것이 b′ = −τ·n 의 결과라고만 적는다. 이 항목의 (1)이 그 동치이다. 이 항목은 평면을 ⟨x, w⟩ = c 꼴의 집합으로 적고, 가운데에 '종법벡터가 상수'라는 조건 (나)를 둔다. (가)에서 (나)로 가는 길이 해답 쪽이 가리키는 b′ = −τ·n 이고, (다)에서 (가)로 가는 길은 ⟨w, t⟩ 가 상수이면 ⟨w, n⟩ = 0 이고 ⟨w, b⟩ 가 상수라는 것을 프레네 공식으로 미분해 τ 를 이끄는 계산이고, 출처 Proof-guided exercise 5.10(a)(p.50)이 ⟨w, t⟩ 가 상수인 곡선에서 τ·⟨w, b⟩ − κ·⟨w, t⟩ = 0 을 이끄는 계산과 같은 길이다. 출처는 5장 첫머리에서 열률이 공간 곡선이 평면 곡선에서 얼마나 벗어나는지를 잰다고 적는다(p.47)."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인. 틀린 출처 주장 하나와 loc 범위 셋을 고치고, 읽는 순서를 어기던 4단원 항목 의존을 뺌"

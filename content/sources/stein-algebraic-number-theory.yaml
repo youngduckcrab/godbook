@@ -1,0 +1,9 @@
+type: book
+authors: [William Stein]
+title: "Algebraic Number Theory, a Computational Approach"
+edition: "2012년 11월 14일 판 (표지에 적힌 날짜)"
+year: 2012
+url: https://wstein.org/books/ant/ant.pdf
+access: open
+license: CC BY-SA 3.0
+note: "Harvard 의 2004·2005년 봄 학기 학부 강의 노트를 바탕으로 한 책이다(서문). 서문에 'Copyright: William Stein, 2005, 2007.' 과 'License: Creative Commons Attribution-Share Alike 3.0 License' 가 적혀 있다. 쪽수는 책에 인쇄된 쪽 번호이며 PDF 파일의 쪽 번호와 같다. 일반 수체를 다루며, 정수환·아이디얼 분해·류군의 유한성의 증명은 데데킨트 정역과 분수 아이디얼, 격자와 부피(민코프스키)로 한다. 예와 계산의 많은 부분이 Sage 로 되어 있다. 이 사이트가 2026-12-16 에 받은 PDF 의 sha256 은 4ea5168b966f36326a1b7e1a86471c6f4b8a5fe838e29b96b9f3bde648917107 이다."

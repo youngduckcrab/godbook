@@ -11,9 +11,9 @@ requires: [interval, real-number-arithmetic, absolute-value, real-power, cosine-
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "3 Curvature, B Curvature, Exercise 3.3, p.29, curve-curvature-new.tex:42–49; C Tangent indicatrix, p.29–30, curve-curvature-new.tex:70–79; Semisolutions 3.3, p.188, sol-new.tex:403"
+    loc: "3 Curvature, B Curvature, Exercise 3.3, p.29, curve-curvature-new.tex:42–49; C Tangent indicatrix, p.29–30, curve-curvature-new.tex:70–79; Semisolutions 3.3, p.188, sol-new.tex:403–405"
     checked: original
-    note: "출처 Exercise 3.3 은 smooth 단순 공간 곡선 γ 와 λ > 0 에 대하여 γ_λ(t) = λ·γ(t) 의 곡률이 κ(λ·p)_{γ_λ} = κ(p)_γ/λ 임을 보이라고 하고, 풀이 힌트(Semisolutions 3.3, p.188)는 α(t) := γ_λ(t/λ) 가 단위 속력 매개화라는 것을 보고 연쇄법칙을 두 번 쓰라고 한다. 이 항목의 (3)은 λ ≠ 0 인 실수로 넓힌 같은 진술이고, 증명은 단위 접벡터로 직접 한다. 출처 C Tangent indicatrix 는 일반 매개화의 곡률 κ(t) = |tan′(t)|/|γ′(t)| 를 호의 길이 매개화 s(t) 와 연쇄법칙으로 얻는다. 그 계산이 이 항목의 (1)이 말하는, 곡률이 매개화에 무관하다는 것과 같은 내용이다."
+    note: "출처 Exercise 3.3 은 smooth 단순 공간 곡선 γ 와 λ > 0 에 대하여 γ_λ(t) = λ·γ(t) 의 곡률이 κ(λ·p)_{γ_λ} = κ(p)_γ/λ 임을 보이라고 하고, 풀이 힌트(Semisolutions 3.3, p.188)는 α(t) := γ_λ(t/λ) 가 단위 속력 매개화라는 것을 보고 연쇄법칙을 두 번 쓰라고 한다. 이 항목의 (3)은 λ ≠ 0 인 실수로 넓힌 같은 진술이고, 증명은 단위 접벡터로 직접 한다. 예 '반지름 r 인 원을 단위원에서 얻기'는 그 진술을 단위원과 λ = r 에 쓰는 것으로, 같은 발상이다. 출처 C Tangent indicatrix 는 일반 매개화의 곡률 κ(t) = |tan′(t)|/|γ′(t)| 를 호의 길이 매개화 s(t) 와 연쇄법칙으로 얻는다. 그 계산이 이 항목의 (1)이 말하는, 곡률이 매개화에 무관하다는 것과 같은 내용이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인. 경계 경우(k = 2, b = 0)에서 거짓이던 설명 문장 8건과 근거 없던 미분가능성 문장 5곳을 고치고 requires 둘을 보완"

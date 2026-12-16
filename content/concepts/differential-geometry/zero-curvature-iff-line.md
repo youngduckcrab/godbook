@@ -11,9 +11,9 @@ requires: [interval, real-valued-function, standard-basis, real-number-arithmeti
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "3 Curvature, B Curvature, Exercise 3.2, p.29, curve-curvature-new.tex:38–40; Semisolutions 3.2, p.188, sol-new.tex:397–401; 6 Signed curvature, D Osculating circle, Proposition 6.8, p.60, plane-curves.tex:362–370"
+    loc: "1 Definitions, D Smooth curves, Exercise 1.5, p.13, curves.tex:177–194; 3 Curvature, B Curvature, Exercise 3.2, p.29, curve-curvature-new.tex:38–40; Semisolutions 3.2, p.188, sol-new.tex:397–401; 6 Signed curvature, D Osculating circle, Proposition 6.8, p.60, plane-curves.tex:362–370"
     checked: original
-    note: "출처 Exercise 3.2 는 smooth 단순 공간 곡선의 곡률이 모든 점에서 0 인 것은 정확히 그것이 직선의 선분(a segment of a straight line)일 때임을 보이라고 한다. 풀이 힌트(Semisolutions 3.2, p.188)는 곡률이 0 인 단위 속력 곡선에서 γ″ ≡ 0 이므로 속도 v = γ′ 이 상수이고 γ(t) = p + (t − t₀)·v (p = γ(t₀)) 라고 적는다. 이 항목의 (1)의 (가)에서 (다)는 같은 결론을 단위 속력으로 다시 매기지 않고 호의 길이 함수 s_{γ,t₀} 로 적은 것이다. 이 항목은 단순이라는 가정을 두지 않고 2번 연속미분가능한 정칙 곡선과 아무 n 의 ℝⁿ 에서 진술하며, (2)에서 곡선이 단사라는 것을 결론으로 얻는다. 출처 6장 D Osculating circle 의 Proposition 6.8(p.60)은 평면의 단위 속력 곡선에 대하여 부호 곡률이 0 이면 그 곡선이 직선 σ(s) = p + s·t 라고 적는다. 평면의 단위 속력 곡선에서 이 항목의 (1)의 (가)에서 (다)와 같은 결론이다."
+    note: "출처 Exercise 3.2 는 smooth 단순 공간 곡선의 곡률이 모든 점에서 0 인 것은 정확히 그것이 직선의 선분(a segment of a straight line)일 때임을 보이라고 한다. 풀이 힌트(Semisolutions 3.2, p.188)는 곡률이 0 인 단위 속력 곡선에서 γ″ ≡ 0 이므로 속도 v = γ′ 이 상수이고 γ(t) = p + (t − t₀)·v (p = γ(t₀)) 라고 적는다. 이 항목의 (1)의 (가)에서 (다)는 같은 결론을 단위 속력으로 다시 매기지 않고 호의 길이 함수 s_{γ,t₀} 로 적은 것이다. 이 항목은 단순이라는 가정을 두지 않고 2번 연속미분가능한 정칙 곡선과 아무 n 의 ℝⁿ 에서 진술하며, (2)에서 곡선이 단사라는 것을 결론으로 얻는다. 출처 6장 D Osculating circle 의 Proposition 6.8(p.60)은 평면의 점 p, 단위벡터 t, 실수 k 가 주어지면 p 에서 t 방향으로 출발하고 부호 곡률이 늘 k 인 smooth 단위 속력 곡선 σ : ℝ → ℝ² 가 하나뿐이라고 진술하고, k = 0 이면 그것이 직선 σ(s) = p + s·t 라고 적는다. 평면의 단위 속력 곡선에서 이 항목의 (1)의 (가)에서 (다)와 같은 결론이다. 반례 '정칙이 아니면 꺾일 수 있다'는 출처 Exercise 1.5(p.13)와 같은 발상이다. 그 연습문제는 두 반직선을 이은 L 자 모양 곡선이 smooth 매개화를 갖지만 어느 smooth 매개화도 원점에서 속도가 0 이 되어 정칙 매개화가 없음을 보이라고 한다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인. 경계 경우(k = 2, b = 0)에서 거짓이던 설명 문장 8건과 근거 없던 미분가능성 문장 5곳을 고치고 requires 둘을 보완"

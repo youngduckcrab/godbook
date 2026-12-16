@@ -11,9 +11,9 @@ requires: [interval, real-number-arithmetic, absolute-value, real-power, real-fu
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "6 Signed curvature, A Definitions, p.54–55, plane-curves.tex:10–77; 3 Curvature, Exercise 3.6, p.30, curve-curvature-new.tex:105–110"
+    loc: "6 Signed curvature, A Definitions, p.54–55, plane-curves.tex:10–77; 3 Curvature, C Tangent indicatrix, Exercise 3.6, p.30, curve-curvature-new.tex:105–110"
     checked: original
-    note: "출처는 매끄러운 단위 속력 평면 곡선 γ 에서 tan(s) = γ′(s) 를 시계 반대 방향으로 π/2 돌린 벡터를 norm(s) 로 두고, tan′(s) = k(s)·norm(s) 인 실수 k(s) 를 부호 곡률로 정의한다(식 ➊). 이어 κ(s) = |k(s)| 이고, γ 가 왼쪽으로 돌면 k(s) > 0 이며, 매개화를 뒤집거나 평면의 방향을 바꾸면 부호 곡률의 부호가 바뀐다고 적고, norm′(s) = −k(s)·tan(s)(식 ➋)를 얻어 두 식을 평면 곡선의 프레네 공식이라 부른다. 이 항목은 단위 속력을 요구하지 않고 2번 연속미분가능한 아무 정칙 곡선에서 행렬식 det M_γ 를 속력의 세제곱으로 나눈 값으로 정의하며, (2)의 (v)에서 단위 속력이면 출처의 정의와 같은 식이 됨을 보인다. 출처의 norm 은 이 항목의 J𝐭_γ 이다. (2)의 (ii), (iii)은 출처의 ➊, ➋에 속력을 곱한 꼴이고, (4)와 (5)는 출처의 '매개화를 뒤집거나 평면의 방향을 바꾸면 부호가 바뀐다'를 증명과 함께 진술한 것이다. 예시 '그래프의 부호 곡률'의 식은 출처 Exercise 3.6(p.30)이 그래프 y = f(x) 의 곡률을 |f″(x)|/(1 + f′(x)²)^{3/2} 으로 구하게 하는 것에서 절댓값을 뗀 꼴이다."
+    note: "출처는 매끄러운 단위 속력 평면 곡선 γ 에서 t(s) = γ′(s) 를 시계 반대 방향으로 π/2 돌린 벡터를 n(s) 로 두고, t′(s) = k(s)·n(s) 인 실수 k(s) 를 부호 곡률로 정의한다(식 ➊). 이어 κ(s) = |k(s)| 이고, γ 가 왼쪽으로 돌면 k(s) > 0 이며, 매개화를 뒤집거나 평면의 방향을 바꾸면 부호 곡률의 부호가 바뀐다고 적고(plane-curves.tex:35–36), n′(s) = −k(s)·t(s)(식 ➋)를 얻어 두 식을 평면 곡선의 프레네 공식이라 부른다. 이 항목은 단위 속력을 요구하지 않고 2번 연속미분가능한 아무 정칙 곡선에서 행렬식 det M_γ 를 속력의 세제곱으로 나눈 값으로 정의하며, (2)의 (v)에서 단위 속력이면 출처의 정의와 같은 식이 됨을 보인다. 출처의 n 은 이 항목의 J𝐭_γ 이다. (2)의 (ii), (iii)은 출처의 ➊, ➋에 속력을 곱한 꼴이고, (4)와 (5)는 출처의 'If we reverse the parametrization of the curve or change the orientation of the plane, then the signed curvature changes its sign'(p.54)를 증명과 함께 진술한 것이다. 반례 '같은 원이라도 도는 방향에 따라 부호가 다르다'와 확인 질문 '$\\gamma(t) = (t, t^2)$를 가로축에 대해 뒤집은 곡선 $(t, -t^2)$의 $t = 0$에서의 부호 곡률은 무엇인가?'는 출처의 이 문장을 곡선 하나에서 본 것이다. 예시 '그래프의 부호 곡률'의 식은 출처 Exercise 3.6(p.30)이 그래프 y = f(x) 의 곡률을 |f″(x)|/(1 + f′(x)²)^{3/2} 으로 구하게 하는 것에서 절댓값을 뗀 꼴이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(각 함수의 미분가능성 증명 통독). 출처 번호 하나를 원문과 대조해 고치고 경계 경우 설명 문장을 보완"

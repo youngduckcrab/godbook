@@ -11,9 +11,9 @@ requires: [function, function-composition, real-number-arithmetic, order-propert
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "2. Covering spaces, Theorem 2.5 의 증명 첫 문단, p. 6; Theorem 2.12 (Lifting Theorem) 의 (1)과 그 증명, p. 8; 3.4 Applications of π₁(S¹), p. 10"
+    loc: "2. Covering spaces, Theorem 2.5 의 증명 첫 문단, p. 6; Theorem 2.12 (Lifting Theorem) 의 (1)과 그 증명, p. 8; 3.4 Applications of π₁(S¹), Lemma 3.8 의 증명, p. 10; Theorem 3.1 의 증명, p. 8"
     checked: original
-    note: "출처 Theorem 2.5 의 증명 첫 문단은 경로 u 를 들어올릴 때, 분할의 한 구간이 고르게 덮인 근방 U 로 옮겨지면 그 구간 위의 들어올림을 (p|(U × {ℓ}))⁻¹ ∘ u 로 잇는다. 고르게 덮인 열린집합 안에 머무는 사상의 들어올림이 판 위의 국소 역함수와의 합성이라는 이 논법이 (1)의 (i)이다. Theorem 2.12 의 (1)은 연결공간 B 위에서 한 점을 정한 들어올림이 많아야 하나라는 것이고, (1)의 (ii)가 쓰는 '두 들어올림은 정수 상수만큼 다르다'는 e 에 대한 같은 종류의 사실이다. 출처 3.4소절 Applications of π₁(S¹) 의 홀함수 논법(p.10)은 들어올림이 ω̃(s + 1/2) = ω̃(s) + q/2 (q 는 홀수)를 만족한다는 데서 들어올림의 차가 반정수인 경우를 다루지만, 경로가 원의 위쪽·아래쪽 절반에 머문다는 조건으로 차를 정하는 (2)–(4)의 꼴은 출처에서 찾지 못했다(검색어 half, upper, lower, semicircle, 1/2)."
+    note: "출처 Theorem 2.5 의 증명 첫 문단은 경로 u 를 들어올릴 때, 분할의 한 구간이 고르게 덮인 근방 U 로 옮겨지면 그 구간 위의 들어올림을 (p|(U × {ℓ}))⁻¹ ∘ u 로 잇는다. 고르게 덮인 열린집합 안에 머무는 사상의 들어올림이 판 위의 국소 역함수와의 합성이라는 이 논법이 (1)의 (i)이다. Theorem 2.12 의 (1)은 연결공간 B 위에서 한 점을 정한 들어올림이 많아야 하나라는 것이고, (1)의 (ii)가 쓰는 '두 들어올림은 정수 상수만큼 다르다'는 e 에 대한 같은 종류의 사실이다. 출처 3.4소절 Applications of π₁(S¹) 의 Lemma 3.8 의 증명(p.10)은 들어올림이 ω̃(s + 1/2) = ω̃(s) + q/2 (q 는 홀수)를 만족한다는 데서 들어올림의 차가 반정수인 경우를 다루지만, 경로가 원의 위쪽·아래쪽 절반에 머문다는 조건으로 차를 정하는 (2)–(4)의 꼴은 출처에서 찾지 못했다(검색어 half, upper, lower, semicircle, 1/2). 반례 '원을 한 바퀴 도는 경로'의 경로와 그 들어올림 s ↦ s 는 출처 Theorem 3.1 의 증명(p.8)의 ω₁ 과 그 들어올림 u₁(t) = t 를 이 강의의 e 로 적은 것과 같은 대상이다."
   - ref: petrunin-curves-and-surfaces
     loc: "6 Signed curvature, C Total signed curvature, Proposition 6.5 와 그 뒤 문단, p.58, plane-curves.tex:229–237"
     checked: original

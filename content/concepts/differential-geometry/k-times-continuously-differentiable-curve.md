@@ -11,9 +11,9 @@ requires: [interval, real-valued-function, function-composition, real-function-s
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "1 Definitions, D Smooth curves, p.12–13, curves.tex:142–162; 3 Curvature, A Acceleration of a unit-speed curve, p.28, curve-curvature-new.tex:22–25; 5 Torsion, Exercise 5.6, p.50, torsion-new.tex:183–185"
+    loc: "1 Definitions, C Parametrized curves, p.11, curves.tex:83–88; D Smooth curves, p.12–13, curves.tex:142–162; 3 Curvature, A Acceleration of a unit-speed curve, p.28, curve-curvature-new.tex:19–22; 5 Torsion, Exercise 5.6, p.50, torsion-new.tex:183–185"
     checked: original
-    note: "출처는 실함수가 모든 차수의 도함수를 정의역 전체에서 가질 때 smooth 라 하고, 좌표 함수가 모두 smooth 인 매개화를 smooth 라 하며(parametrized curve 를 smooth 라 할 때는 regular 도 요구한다), 속도 벡터 γ′(t) = (x′(t), y′(t), z′(t)) 를 좌표 함수의 도함수로 적는다(p.13). 이 항목은 무한 번이 아니라 k번 연속미분가능을 성분마다 정한다. 출처의 smooth 매개화는 이 항목의 뜻으로 모든 k 에서 k번 연속미분가능한 곡선이다(실함수의 고계 도함수의 규칙 (1)의 (iv)). 출처는 매개화된 곡선을 연속 사상으로, 곡선을 그 상이나 매개화를 가리키지 않는 말로 쓴다(C Parametrized curves, p.11–12). 이 항목의 곡선은 다변수 해석학의 것, 곧 구간 위의 함수 자신이다. (2)의 (ii)의 내적의 곱 규칙은 출처 3장 A(p.28)가 'Recall that the derivative of a scalar product satisfies the product rule' 로 적는 것이다. 예 '성분이 $t$, $t^2$, $t^3$인 곡선의 고계 도함수'의 곡선은 출처 Exercise 5.6(p.50)이 곡률과 열률을 구하라고 하는 moment curve (t, t², t³) 와 같은 함수이다."
+    note: "출처는 실함수가 모든 차수의 도함수를 정의역 전체에서 가질 때 smooth 라 하고, 좌표 함수가 모두 smooth 인 매개화를 smooth 라 하며(parametrized curve 를 smooth 라 할 때는 regular 도 요구한다), 속도 벡터 γ′(t) = (x′(t), y′(t), z′(t)) 를 좌표 함수의 도함수로 적는다(p.13). 이 항목은 무한 번이 아니라 k번 연속미분가능을 성분마다 정한다. 출처의 smooth 매개화는 이 항목의 뜻으로 모든 k 에서 k번 연속미분가능한 곡선이다(실함수의 고계 도함수의 규칙 (1)의 (iv)). 출처는 매개화된 곡선(parametrized curve)을 원이나 구간 위의 연속 사상으로 정하고, curve 라는 말은 매개화된 곡선인지 단순 곡선인지 밝히지 않을 때 쓴다고 적는다(C Parametrized curves, p.11). 이 항목의 곡선은 다변수 해석학의 것, 곧 구간 위의 함수 자신이다. (2)의 (ii)의 내적의 곱 규칙은 출처 3장 A(p.28)가 'Recall that the derivative of a scalar product satisfies the product rule' 로 적는 것이다. 예 '성분이 $t$, $t^2$, $t^3$인 곡선의 고계 도함수'의 곡선은 출처 Exercise 5.6(p.50)이 곡률과 열률을 구하라고 하는 moment curve (t, t², t³) 와 같은 함수이다."
   - ref: lebl-basic-analysis-2
     loc: "9.2절 Path integrals, 9.2.1소절 Piecewise smooth paths 의 첫 문단 (p.71)"
     checked: original

@@ -11,9 +11,9 @@ requires: [interval, real-valued-function, real-function-space, inner-product-sp
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "5 Torsion, C Frenet formulas, pp.48–49, torsion-new.tex:84–150; Exercise 5.2, p.49, torsion-new.tex:154–157"
+    loc: "5 Torsion, C Frenet formulas, pp.48–49, torsion-new.tex:84–150; Exercise 5.2, p.49, torsion-new.tex:154–157; B Torsion, Exercise 5.1, p.48, torsion-new.tex:76–81; Semisolutions 5.1, p.190, sol-new.tex:683–713"
     checked: original
-    note: "출처 5C(pp.48–49)는 단위 속력 곡선에서 t′ = κ·n 을 다시 적고, n′ = −κ·t + τ·b 를 정규직교성과 세 내적 ⟨n′, t⟩ = −κ, ⟨n′, n⟩ = 0, ⟨n′, b⟩ = τ 로 보이며, b′ = −τ·n 은 b 와의 세 내적으로 보인다. 세 식을 Frenet formulas 라 부르고, 열벡터 (t, n, b) 에 행이 차례로 (0, κ, 0), (−κ, 0, τ), (0, −τ, 0) 인 행렬을 왼쪽에서 곱하는 한 식으로 적는다. 이 항목의 (2)는 세 벡터를 열로 둔 F_γ 에 K_γ 를 오른쪽에서 곱하는 꼴이고, 출처의 행렬은 이 항목의 K_γ 를 속력 1 에서 전치한 것이다. 단위 속력에서 세 식을 적은 (3)이 출처의 세 식이다. 이 항목은 단위 속력을 가정하지 않고 각 식에 속력 v 를 곱한 꼴로 진술한다. 𝐛′ 의 식은 출처 Exercise 5.2(p.49)가 b = t × n 을 미분해 이끌어 보라고 하는 길로 증명한다. 출처는 b′ = −τ·n 이 osculating plane 이 도는 빠르기를 열률이 잰다는 것을 보여 준다고 적는다(p.49). 예시 '나선의 프레네–세레 공식'의 나선은 출처 Exercise 5.1(p.48)의 나선과 같은 꼴이다."
+    note: "출처 5C(pp.48–49)는 단위 속력 곡선에서 t′ = κ·n 을 다시 적고, n′ = −κ·t + τ·b 를 정규직교성과 세 내적 ⟨n′, t⟩ = −κ, ⟨n′, n⟩ = 0, ⟨n′, b⟩ = τ 로 보이며, b′ = −τ·n 은 b 와의 세 내적으로 보인다. 세 식을 Frenet formulas 라 부르고, 열벡터 (t, n, b) 에 행이 차례로 (0, κ, 0), (−κ, 0, τ), (0, −τ, 0) 인 행렬을 왼쪽에서 곱하는 한 식으로 적는다. 이 항목의 (2)는 세 벡터를 열로 둔 F_γ 에 K_γ 를 오른쪽에서 곱하는 꼴이고, 출처의 행렬은 이 항목의 K_γ 를 속력 1 에서 전치한 것이다. 단위 속력에서 세 식을 적은 (3)이 출처의 세 식이다. 이 항목은 단위 속력을 가정하지 않고 각 식에 속력 v 를 곱한 꼴로 진술한다. 𝐛′ 의 식은 출처 Exercise 5.2(p.49)가 b = t × n 을 미분해 이끌어 보라고 하는 길로 증명한다. 출처는 b′ = −τ·n 이 osculating plane 이 도는 빠르기를 열률이 잰다는 것을 보여 준다고 적는다(p.49). 예시 '나선의 프레네–세레 공식'의 나선은 출처 Exercise 5.1(p.48)의 나선과 같은 꼴이고, 그 해답 쪽(p.190)이 적는 κ ≡ a/(a²+b²), τ ≡ b/(a²+b²) 에 a = 2, b = 1 을 넣으면 그 예시의 곡률 2/5 와 열률 1/5 이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인. 틀린 출처 주장 하나와 loc 범위 셋을 고치고, 읽는 순서를 어기던 4단원 항목 의존을 뺌"
