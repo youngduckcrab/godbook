@@ -11,9 +11,9 @@ requires: [validity-and-entailment-first-order, reduct-and-expansion-of-structur
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Expressing the Size of Structures 절, 설명, 적어도 n 개를 말하는 문장의 명제, 정확히 n 개를 말하는 문장의 명제, 무한 구조의 명제, 맺음 설명, content/first-order-logic/models-theories/size-of-structures.tex:13–70"
+    loc: "Expressing the Size of Structures 절, 설명, 적어도 n 개를 말하는 문장의 명제, 정확히 n 개를 말하는 문장의 명제, 무한 구조의 명제, 맺음 설명, content/first-order-logic/models-theories/size-of-structures.tex:13–70; Compactness Theorem 절의 예, content/first-order-logic/completeness/compactness.tex:169–197"
     checked: original
-    note: "출처의 첫 명제(size-of-structures.tex:21–37)는 ∃x₁∃x₂…∃x_n 뒤에 i < j 인 모든 쌍의 x_i ≠ x_j 의 연언을 둔 문장 A_{≥n} 이 정확히 정의역이 적어도 n 개의 원소를 가질 때 참이고, 그래서 ¬A_{≥n+1} 이 정확히 많아야 n 개일 때 참이라고 하며, 연언을 '∧ … ∧' 와 '⋮' 로 적는다. 이 항목은 같은 문장을 재귀로 정의하고(괄호의 위치가 정해진다), n = 1 일 때 쌍이 없으므로 연언 자리에 x₁ ≐ x₁ 을 둔다. 출처의 둘째 명제(39–54)는 정확히 n 개를 A_{≥n} 의 연언 뒤에 ∀y(y = x₁ ∨ … ∨ y = x_n) 을 더한 문장으로 말한다. 이 항목의 (6)은 다른 문장 (A_{≥n} ∧ ¬A_{≥n+1}) 로 같은 조건을 말한다. 출처의 셋째 명제(56–61)는 구조가 무한인 것이 정확히 {A_{≥1}, A_{≥2}, …} 의 모형일 때라는 것이고 이 항목의 (8)이다. 출처의 세 명제에는 증명이 붙어 있지 않다. 맺음 설명(63–70)은 무한을 말하는 문장 하나는 없고 유한성은 문장의 집합으로도 말할 수 없다고 하며, 그것이 콤팩트성 정리와 뢰벤하임–스콜렘 정리에서 나온다고 한다."
+    note: "출처의 첫 명제(size-of-structures.tex:21–37)는 ∃x₁∃x₂…∃x_n 뒤에 i < j 인 모든 쌍의 x_i ≠ x_j 의 연언을 둔 문장 A_{≥n} 이 정확히 정의역이 적어도 n 개의 원소를 가질 때 참이고, 그래서 ¬A_{≥n+1} 이 정확히 많아야 n 개일 때 참이라고 하며, 연언을 '∧ … ∧' 와 '⋮' 로 적는다. 이 항목은 같은 문장을 재귀로 정의하고(괄호의 위치가 정해진다), n = 1 일 때 쌍이 없으므로 연언 자리에 x₁ ≐ x₁ 을 둔다. 출처의 둘째 명제(39–54)는 정확히 n 개를 A_{≥n} 의 연언 뒤에 ∀y(y = x₁ ∨ … ∨ y = x_n) 을 더한 문장으로 말한다. 이 항목의 (6)은 다른 문장 (A_{≥n} ∧ ¬A_{≥n+1}) 로 같은 조건을 말한다. 출처의 셋째 명제(56–61)는 구조가 무한인 것이 정확히 {A_{≥1}, A_{≥2}, …} 의 모형일 때라는 것이고 이 항목의 (8)이다. 출처의 세 명제에는 증명이 붙어 있지 않다. 맺음 설명(63–70)은 무한을 말하는 문장 하나는 없고 유한성은 문장의 집합으로도 말할 수 없다고 하며, 그것이 콤팩트성 정리와 뢰벤하임–스콜렘 정리에서 나온다고 한다. 출처 Compactness Theorem 절의 예(compactness.tex:170–196, FOL 태그를 켠 판)는 Δ = {A_{≥n} : n ≥ 1} 의 모형이 모두 무한이라고 적는데 이것은 (8)과 같은 내용이고, 같은 예가 Δ′ 에 든 가장 큰 n 을 잡아 유한 부분집합의 모형을 얻는 논법은 확인 질문 '$\\Gamma_\\infty$ 의 유한 부분집합은 만족가능한가?'와 같은 발상이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(Open Logic 의 오식·증명 없음 대조, 설명 글의 경계 경우 한 문장 수정). 독립 검토를 거치지 않았다."

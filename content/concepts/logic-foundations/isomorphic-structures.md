@@ -11,7 +11,7 @@ requires: [structure-for-a-language, satisfaction-in-a-structure, satisfaction-d
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Isomorphism of Structures 절, Definition elementarily equivalent, Definition isomorphism, Theorem 동형이면 기초적으로 동치, 증명, 연습문제, Definition automorphism, content/model-theory/basics/isomorphism.tex:26–128"
+    loc: "Isomorphic Structures 절, Definition elementarily equivalent, Definition isomorphism, Theorem 동형이면 기초적으로 동치, 증명, 연습문제, Definition automorphism, content/model-theory/basics/isomorphism.tex:26–128"
     checked: original
     note: "출처의 Definition isomorphism(isomorphism.tex:35–59)은 같은 언어의 두 구조에서 함수 h : |M| → |M′| 이 단사이고 전사이며 상수, 술어, 함수 기호의 해석을 지킬 때 M 과 M′ 이 동형이라 하고 기호 M ≃ M′ 로 적는다(\\simeq). Theorem thm:isom(61–110)은 동형이면 기초적으로 동치라는 것이고, 기초적 동치(26–33)는 모든 L-문장에서 참이 같다는 것으로 기호 ≡ 를 쓴다. 이 항목은 ≡ 와 그 이름을 정의로 두지 않고 (4)를 '같은 문장이 참'이라는 낱말로 진술한다. 출처의 증명은 할당 h∘s 를 써서 항에 대한 주장 a(이 항목의 (2))를 귀납으로 증명하고, 논리식에 대한 주장 b(이 항목의 (3))는 'Part (b) is left as an exercise'(106행)로 두며, 연습문제(112–117)가 동형사상의 다섯 조건이 어디에 쓰이는지 밝혀 b 를 증명하라고 한다. 이 항목의 (3)의 증명에서 전사가 양화사의 경우에, 관계 기호의 조건이 원자 논리식에, 단사가 같음 기호에 쓰인다. 출처 119–122행은 자기 자신으로의 동형사상을 자기동형사상(automorphism)이라 부르고, 이 항목은 그 이름을 두지 않는다. 기호 ≅ 는 출처의 ≃ 대신 쓴다."
 status: reviewed
