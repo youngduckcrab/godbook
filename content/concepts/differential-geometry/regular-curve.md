@@ -45,9 +45,10 @@ $$
    - (ii) $2 \le k$이면 모든 $t \in I$에서
      $$
      \begin{aligned}
-     \mathbf{t}_\gamma'(t) &= \frac{\gamma''(t)}{\lVert \gamma'(t) \rVert} \\
+     &\mathbf{t}_\gamma'(t) = \frac{\gamma''(t)}{\lVert \gamma'(t) \rVert} \\
      &\quad - \frac{\langle \gamma'(t), \gamma''(t) \rangle}{\lVert \gamma'(t) \rVert^3}\,\gamma'(t) \\
-     &= \frac{\gamma''(t) - \langle \mathbf{t}_\gamma(t), \gamma''(t) \rangle\,\mathbf{t}_\gamma(t)}{\lVert \gamma'(t) \rVert}
+     &= \frac{1}{\lVert \gamma'(t) \rVert}\bigl(\gamma''(t) \\
+     &\quad - \langle \mathbf{t}_\gamma(t), \gamma''(t) \rangle\,\mathbf{t}_\gamma(t)\bigr)
      \end{aligned}
      $$
      이고 $\langle \mathbf{t}_\gamma(t), \mathbf{t}_\gamma'(t) \rangle = 0$이다. 또 속력의 도함수는 $\lVert \gamma' \rVert'(t) = \langle \mathbf{t}_\gamma(t), \gamma''(t) \rangle$이다.
@@ -103,7 +104,8 @@ $w(t) = \langle \gamma'(t), \gamma'(t) \rangle^{-1/2}$로 두면 $\mathbf{t}_\ga
 (ii) $2 \le k$라 하고 $v = \lVert \gamma' \rVert$로 쓰자(이 증명 안에서만 쓰는 글자이다). (i)에 의해 $v$와 $1/v$는 $1$번 이상 연속미분가능하므로 미분가능하다. 곡선 (2)의 (iii)을 $\gamma'$에 쓰면($\gamma'$은 $1$번 이상 연속미분가능하고 곡선 (1)의 (ii)에 의해 $(\gamma')' = \gamma''$이다) $v'(t) = \langle \gamma'(t), \gamma''(t) \rangle / v(t) = \langle \mathbf{t}_\gamma(t), \gamma''(t) \rangle$이다. [[derivative-rules|미분법의 기본 규칙]]의 (6)의 역수의 식에 의해 $(1/v)'(t) = -v'(t)\,v(t)^{-2} = -\langle \gamma'(t), \gamma''(t) \rangle\,v(t)^{-3}$이다. 곡선 (2)의 (iv)의 곱의 규칙 $(u\gamma')' = u'\gamma' + u\gamma''$을 $u = 1/v$에 쓰면
 $$
 \begin{aligned}
-\mathbf{t}_\gamma'(t) &= -\frac{\langle \gamma'(t), \gamma''(t) \rangle}{v(t)^3}\,\gamma'(t) + \frac{\gamma''(t)}{v(t)}
+\mathbf{t}_\gamma'(t) &= -\frac{\langle \gamma'(t), \gamma''(t) \rangle}{v(t)^3}\,\gamma'(t) \\
+&\quad + \frac{\gamma''(t)}{v(t)}
 \end{aligned}
 $$
 이다. $\gamma'(t) = v(t)\mathbf{t}_\gamma(t)$를 넣으면 $\langle \gamma'(t), \gamma''(t) \rangle\,\gamma'(t)/v(t)^3 = \langle \mathbf{t}_\gamma(t), \gamma''(t) \rangle\,\mathbf{t}_\gamma(t)/v(t)$이므로 둘째 식이 된다. 수직 조건은 둘째 식과 $\langle \mathbf{t}_\gamma(t), \mathbf{t}_\gamma(t) \rangle = 1$에서

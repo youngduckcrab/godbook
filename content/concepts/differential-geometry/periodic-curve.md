@@ -6,7 +6,7 @@ kind: definition
 field: differential-geometry
 msc: ["53A04"]
 level: undergrad
-summary: "양수 L 에 대하여 모든 t 에서 γ(t + L) = γ(t) 인 곡선 γ : ℝ → ℝⁿ 을 L-주기 곡선이라 하고, 한 주기 [0, L) 에서 같은 점을 두 번 지나지 않으면 단순 L-주기 곡선이라 한다. 성분이 L-주기 함수라는 것, 도함수·속력·단위 접벡터의 주기성, 한 주기로 제한한 것이 벡터 미적분의 닫힌 곡선이고 그 길이가 시작점에 무관하다는 것, 정칙 주기 곡선의 ℝ 위의 호의 길이 매개화, 주기 재매개화, 단순성의 동치 꼴(γ(s) = γ(t) 인 것은 정확히 s − t ∈ Lℤ 일 때), 원 곡선이 단순 2π-주기 정칙 곡선이라는 것을 진술한다."
+summary: "양수 L 에 대하여 모든 t 에서 γ(t + L) = γ(t) 인 곡선 γ : ℝ → ℝⁿ 을 L-주기 곡선이라 하고, 한 주기 [0, L) 에서 같은 점을 두 번 지나지 않으면 단순 L-주기 곡선이라 한다. 성분이 L-주기 함수라는 것, 도함수·속력·단위 접벡터의 주기성, 한 주기로 제한한 것이 벡터 미적분의 닫힌 곡선이고 그 길이가 시작점에 무관하다는 것, 정칙 주기 곡선의 ℝ 위의 호의 길이 매개화, 주기를 지키는 다시 매기기, 단순성의 동치 꼴(γ(s) = γ(t) 인 것은 정확히 s − t ∈ Lℤ 일 때), 원 곡선이 단순 2π-주기 정칙 곡선이라는 것을 진술한다."
 requires: [interval, real-valued-function, real-function-space, standard-inner-product, norm-in-inner-product-space, continuity-of-maps-into-rn, continuity-agrees-with-analysis, oriented-integral, fundamental-theorem-of-calculus-second-form, cosine-and-sine, definition-of-pi, unit-circle-parametrization, periodic-function, integral-of-periodic-function, curves-and-mean-value-inequality, curve-on-a-closed-interval, length-of-a-curve, arc-length-function, circle-curve, rules-for-higher-derivatives-of-real-functions, k-times-continuously-differentiable-curve, regular-curve]
 proof: full
 sources:
@@ -51,7 +51,7 @@ updated: 2026-12-16
    - (iv) $u$에서의 값이 $\gamma\bigl(h(\ell u / (2\pi))\bigr)$인 곡선 $\mathbb{R} \to \mathbb{R}^n$은 $k$번 연속미분가능한 $2\pi$-주기 정칙 곡선이고, 속력은 늘 $\ell/(2\pi)$이며, 한 주기의 길이는 $\ell$이다.
 
    글자 $s$, $h$, $\ell$은 $\gamma$와 $L$에 따라 정해지는 이름이고, 다른 항목은 "주기 곡선의 (4)의 $h$"처럼 가리킨다.
-5. (주기 재매개화) $L'$이 양의 실수이고 $h : \mathbb{R} \to \mathbb{R}$가 함수라 하자.
+5. (주기를 지키는 다시 매기기) $L'$이 양의 실수이고 $h : \mathbb{R} \to \mathbb{R}$가 함수라 하자.
    - (i) 모든 실수 $t$에서 $h(t + L') = h(t) + L$이거나, 모든 실수 $t$에서 $h(t + L') = h(t) - L$이면 $\gamma \circ h$는 $L'$-주기 곡선이다.
    - (ii) (i)의 경우에 $k$가 $0$ 이상인 정수이고 $\gamma$와 $h$가 $k$번 연속미분가능하면 $\gamma \circ h$도 그렇다. $\gamma$가 정칙 곡선이고 $1 \le k$이며 모든 $t$에서 $h'(t) \ne 0$이면 $\gamma \circ h$는 정칙 곡선이다.
    - (iii) $\gamma$와 $h$가 $1$번 연속미분가능하고, 모든 $t$에서 $0 < h'(t)$이며 $h(t + L') = h(t) + L$이거나, 모든 $t$에서 $h'(t) < 0$이며 $h(t + L') = h(t) - L$이면, $\gamma \circ h$의 한 주기의 길이 $\ell((\gamma \circ h)|_{[0, L']})$는 $\gamma$의 한 주기의 길이와 같다.
@@ -108,7 +108,8 @@ $s(t + L) - s(t) = \int_t^{t + L} \lVert \gamma' \rVert$이고 $\lVert \gamma' \
 $$
 \begin{aligned}
 &\ell(\gamma|_{[a, a + (m+1)L]}) \\
-&= \ell(\gamma|_{[a, a + mL]}) + \ell(\gamma|_{[a + mL, a + (m+1)L]})
+&= \ell(\gamma|_{[a, a + mL]}) \\
+&\quad + \ell(\gamma|_{[a + mL, a + (m+1)L]})
 \end{aligned}
 $$
 이다. 여기서 $\gamma|_{[a, a + (m+1)L]}$을 $[a + mL, a + (m+1)L]$로 제한한 것은 $\gamma|_{[a + mL, a + (m+1)L]}$이다. 귀납 가정과 (ii)에 의해 오른쪽은 $m\,\ell(\gamma|_{[0, L]}) + \ell(\gamma|_{[0, L]})$이다.

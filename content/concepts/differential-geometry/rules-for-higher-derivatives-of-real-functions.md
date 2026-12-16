@@ -123,7 +123,10 @@ $$
 :::example[$x \sqrt{x^2 + 1}$]
 $f(x) = x^2 + 1$로 정한 $f : \mathbb{R} \to \mathbb{R}$는 모든 $x$에서 $0 < f(x)$이다. $x$에서의 값이 $x$인 함수는 (2)에 의해 모든 $k$에서 $k$번 연속미분가능하고, (3)과 (2)에 의해 $f$도 그렇다. (6)에 의해 $x$에서의 값이 $\sqrt{x^2 + 1}$인 함수도 모든 $k$에서 $k$번 연속미분가능하고, (3)에 의해 $x\sqrt{x^2 + 1}$도 그렇다. 그 도함수는 곱의 법칙과 (6)의 식으로
 $$
-\sqrt{x^2 + 1} + x \cdot \frac{2x}{2\sqrt{x^2 + 1}} = \frac{2x^2 + 1}{\sqrt{x^2 + 1}}
+\begin{aligned}
+&\sqrt{x^2 + 1} + x \cdot \frac{2x}{2\sqrt{x^2 + 1}} \\
+&\quad = \frac{2x^2 + 1}{\sqrt{x^2 + 1}}
+\end{aligned}
 $$
 이다.
 :::
