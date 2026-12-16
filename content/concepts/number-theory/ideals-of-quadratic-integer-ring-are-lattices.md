@@ -13,11 +13,11 @@ sources:
   - ref: stein-algebraic-number-theory
     loc: "2.4절, Proposition 2.4.5, p.35; 5.2절 첫 문단, p.63; 5.2절, Proposition 5.2.3, p.64; 5.3절, p.66"
     checked: original
-    note: "Proposition 2.4.5 는 O_K 가 계수가 [K : ℚ] 인 아벨군이라고 진술한다. 5.2절 첫 문단(p.63)은 O_K 의 영이 아닌 아이디얼 I 가 O_K 에서 지표가 유한하므로 아벨군으로서 [K : ℚ] 개의 원소로 생성된다고 적는다. 이 항목의 (1)은 그것을 이차 수체에서 진술한 것이고, 증명은 출처처럼 지표의 유한성을 먼저 쓰지 않고 (3)의 표준 기저를 직접 만든다. 5.3절(p.66)은 아이디얼을 O_K 의 기저에 관한 좌표로 나타내고 Hermite normal form 으로 계산할 수 있다고 적는다. (3)의 표준 기저는 이차 수체에서 그 꼴을 정한 것이고, 세 정수 (a, b, c) 의 조건과 그 유일성, (4)의 판정은 출처에 명제로 적혀 있지 않아 이 사이트가 증명했다. 이 항목의 이름 '표준 기저'는 출처에 나오지 않는다. Proposition 5.2.3(p.64)은 데데킨트 정역의 모든 아이디얼이 두 원소로 생성된다고 진술하고 중국인의 나머지 정리로 증명한다."
+    note: "Proposition 2.4.5 는 O_K 가 계수가 [K : ℚ] 인 아벨군이라고 진술한다. 5.2절 첫 문단(p.63)은 O_K 의 영이 아닌 아이디얼 I 가 O_K 에서 지표가 유한하므로 아벨군으로서 [K : ℚ] 개의 원소로 생성된다고 적는다. 이 항목의 (1)은 그것을 이차 수체에서 진술한 것이고, 증명은 출처처럼 지표의 유한성을 먼저 쓰지 않고 (3)의 표준 기저를 직접 만든다. 5.3절(p.66)은 R ≈ ℤⁿ 이면 아이디얼 I, J 를 R 의 기저에 관한 좌표로 기저를 주어 나타낼 수 있고, x + y = 1 인 x ∈ I, y ∈ J 를 찾는 문제가 행렬 방정식 Az = v 가 되어 Hermite normal form 으로 풀린다고 적는다. (3)의 표준 기저는 이차 수체의 아이디얼의 기저 행렬을 그런 삼각 꼴로 정한 것이고, 세 정수 (a, b, c) 의 조건과 그 유일성, (4)의 판정은 출처에 명제로 적혀 있지 않아 이 사이트가 증명했다. 이 항목의 이름 '표준 기저'는 출처에 나오지 않는다. Proposition 5.2.3(p.64)은 데데킨트 정역의 분수 아이디얼이 두 원소로 생성된다고 진술하고, 중국인의 나머지 정리로 얻은 Lemma 5.2.2 와 아이디얼의 유일 인수분해로 증명한다."
   - ref: chen-napkin
-    loc: "The ring of integers 장, The ring of integers 절, Theorem [O_K is a free ℤ-module of rank n] alg-NT/norm-trace.tex:399–408; Bonus: Let's compute the class number 장, classgrp.tex:886–893"
+    loc: "The ring of integers 장, The ring of integers 절, Theorem [O_K is a free ℤ-module of rank n] alg-NT/norm-trace.tex:399–408; Minkowski bound and class groups 장, Optional: Proof that O_K is a free ℤ-module 절의 First proof, alg-NT/classgrp.tex:886–895; Unique factorization (finally!) 장, Example [Ideal norm of (2+i) in the Gaussian integers] alg-NT/dedekind.tex:646–651"
     checked: original
-    note: "norm-trace.tex 의 399–408행은 차수 n 인 수체의 O_K 가 자유 계수 n 인 자유 ℤ-가군이라고 진술한다. classgrp.tex 의 886–893행은 O_K 의 원소 n 개가 생성하는 ℤ-부분가군 A 가 자유 계수 n 일 때 |O_K/A| 가 유한함을 보이라는 연습문제이다. 이 항목의 (1)과 (3)은 이차 수체의 아이디얼이 자유 계수 2 라는 것을 표준 기저로 보인다."
+    note: "norm-trace.tex 의 399–408행은 차수 n 인 수체의 O_K 가 자유 계수 n 인 자유 ℤ-가군이라고 진술한다. classgrp.tex 의 886–888행은 O_K 의 원소 n 개가 생성하는 ℤ-부분가군 A 를 자유 계수 n 인 격자로 두고, 890–895행의 연습문제는 O_K 가 자유 계수 n 이라는 것을 알면 |O_K/A| 가 유한함을 보이라고 한다. 이 항목의 (1)과 (3)은 이차 수체의 아이디얼이 자유 계수 2 라는 것을 표준 기저로 보인다. 확인 질문 '$d = -1$에서 세 정수 $(5, 3, 1)$은 어떤 아이디얼의 표준 기저인가?' 의 아이디얼은 3 + i = (2 − i)(1 + i) 이고 두 노름이 5 로 같으므로 주 아이디얼 (2 − i) 이며, dedekind.tex 646–651행은 같은 아이디얼 (2 − i) 의 노름이 5 라고 적는다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 표준 기저 판정을 다시 계산하고 출처 주장을 검색했다"

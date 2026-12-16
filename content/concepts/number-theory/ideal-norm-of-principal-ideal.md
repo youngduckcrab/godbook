@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Lemma 6.3.3 은 a ∈ K 와 정수 아이디얼 I 에 대하여 Norm(aI) = |Norm_{K/ℚ}(a)| Norm(I) 를 진술하고, 격자의 지표의 성질과 a 를 곱하는 사상의 행렬식이 |Norm_{K/ℚ}(a)| 라는 것으로 증명한다. 이 항목의 (1)은 그 가운데 I = 𝒪_d 인 경우를, 곱셈의 행렬 A_α 를 아이디얼의 노름의 행렬식 공식에 넣어 보인 것이다. Example 6.3.5 는 Sage 로 ℚ(√5) 에서 아이디얼 (√5) 의 노름이 5, (17) 의 노름이 289 = 17² 이라고 계산한다. 이 항목의 (1)과 (3)이 이 두 값을 준다. 연습문제 18 은 소수 p 에 대하여 O_K/(p) 의 원소의 개수를 묻고, 이 항목의 (3)은 이차 수체에서 그 답 p² 을 자연수 n 에 대하여 준다."
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, The ideal norm 절, Example [Ideal norm of (5) in the Gaussian integers] alg-NT/dedekind.tex:638–647, Example [Ideal norm of (2+i) in the Gaussian integers] :648–651, Lemma [Properties of the absolute norm] :669–681, exercise :697–701"
+    loc: "Unique factorization (finally!) 장, The ideal norm 절, Example [Ideal norm of (5) in the Gaussian integers] alg-NT/dedekind.tex:637–644, Example [Ideal norm of (2+i) in the Gaussian integers] :646–651, Lemma [Properties of the absolute norm] :664–676, exercise :693–702; The factoring algorithm 절, :404–415"
     checked: original
-    note: "638–647행은 ℤ[i] 에서 (5) 의 노름이 25 라고 하고, 648–651행은 (2 + i) 와 (2 − i) 의 노름이 5 라고 한다. 669–681행의 보조정리 (c)는 주 아이디얼 (a) 의 노름이 |N_{K/ℚ}(a)| 라고 적고 증명하지 않는다. 697–701행의 연습문제는 |O_K/aO_K| 가 a 를 곱하는 사상의 행렬식의 절댓값과 같음을 납득해 보라고 하고, 그것이 보조정리 (c)의 까닭이라고 적는다. 이 항목의 (1)은 이차 수체에서 그 연습문제를 증명한 것이다. 반례 '노름이 같은 두 주 아이디얼'의 (1 + √−5) 와 (1 − √−5) 는 404–415행의 예에서 서로 다른 소 아이디얼의 곱 pq₁, pq₂ 로 나오는 두 아이디얼이다."
+    note: "637–644행은 ℤ[i] 에서 (5) 의 노름이 25 라고 하고, 646–651행은 (2 + i) 와 (2 − i) 의 노름이 5 라고 한다. 664–674행의 보조정리 (c)는 주 아이디얼 (a) 의 노름이 |N_{K/ℚ}(a)| 라고 적고 증명하지 않는다. 697–700행의 연습문제는 |O_K/aO_K| 가 a 를 곱하는 사상의 행렬식의 절댓값과 같음을 납득해 보라고 하고, 701–702행은 그것이 보조정리 (c)의 까닭이라고 적는다. 이 항목의 (1)은 이차 수체에서 그 연습문제를 증명한 것이다. 반례 '노름이 같은 두 주 아이디얼'의 (1 + √−5) 와 (1 − √−5) 는 404–415행의 예에서 서로 다른 소 아이디얼의 곱 pq₁, pq₂ 로 나오는 두 아이디얼이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 표준 기저 판정을 다시 계산하고 출처 주장을 검색했다"

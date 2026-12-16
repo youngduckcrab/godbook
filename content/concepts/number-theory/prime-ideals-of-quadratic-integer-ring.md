@@ -11,13 +11,13 @@ requires: [divisibility, prime-number, ring, integral-domain, ideal, ideal-gener
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, Dedekind domains 절, Theorem [Important: prime ideals divide rational primes] alg-NT/dedekind.tex:233–240, 그 뒤 문단 :241–244, 증명 :252–278"
+    loc: "Unique factorization (finally!) 장, Dedekind domains 절, Theorem [Important: prime ideals divide rational primes] alg-NT/dedekind.tex:234–240, 그 뒤 문단 :241–244, 증명 :251–275; The factoring algorithm 절, Example [Factoring $6$ in the integers of $\\QQ(\\sqrt{-5})$] :404–417"
     checked: original
-    note: "233–240행의 정리는 정수환의 영이 아닌 소 아이디얼 𝔭 가 유리 소수 p 를 품고 극대라고 진술한다. 증명은 𝔭 의 0 이 아닌 원소 α 의 노름 N(α) 가 𝔭 에 든다는 것에서 𝔭 가 정수를 품는다고 하고, 𝔭 에 드는 가장 작은 양의 정수 p 가 소수라는 것을 'p = xy 이면 x, y 가운데 하나가 𝔭 에 든다'로 보인다. 이 항목의 (1)의 증명이 같은 논법이다(가장 작은 양의 정수는 아이디얼의 ℤ-기저의 (2)의 (ii)의 a 이다). 증명의 둘째 부분은 O_K/(p) 에서 O_K/𝔭 로 가는 전사로 |O_K/𝔭| ≤ p^n 을 얻는다. 이차 수체(n = 2)에서 이 항목의 (3)은 그 개수를 p 나 p² 으로 정한다. 241–244행은 ℤ[i] 의 (2+i) 가 5 를 품는 예를 든다."
+    note: "234–240행의 정리는 정수환의 영이 아닌 소 아이디얼 𝔭 가 유리 소수 p 를 품고 극대라고 진술한다. 증명은 𝔭 의 0 이 아닌 원소 α 의 노름 N(α) 가 𝔭 에 든다는 것에서 𝔭 가 정수를 품는다고 하고, 𝔭 에 드는 가장 작은 양의 정수 p 가 소수라는 것을 'p = xy 이면 x, y 가운데 하나가 𝔭 에 든다'로 보인다. 이 항목의 (1)의 증명이 같은 논법이다(가장 작은 양의 정수는 아이디얼의 ℤ-기저의 (2)의 (ii)의 a 이다). 증명의 둘째 부분은 O_K/(p) 에서 O_K/𝔭 로 가는 전사로 |O_K/𝔭| ≤ p^n 을 얻는다. 이차 수체(n = 2)에서 이 항목의 (3)은 그 개수를 p 나 p² 으로 정한다. 241–244행은 ℤ[i] 의 (2+i) 가 5 를 품는 예를 든다. 404–417행의 예는 ℤ[√−5] 에서 (2) = 𝔭², 𝔭 = (1 + √−5, 2) = (1 − √−5, 2) 라고 적고, 예시 'd = −5 에서 2 아래의 소 아이디얼'이 같은 등식 2𝒪₋₅ = P σ₋₅(P) = P² 에 이른다."
   - ref: stein-algebraic-number-theory
-    loc: "7.3절 More About Computing Class Groups, 첫 문단과 Lemma 7.3.1 의 증명, p.84; 3.1절, Proposition 3.1.5 의 증명, p.43; 20장 Exercises, 연습문제 18, p.203, 연습문제 28, p.205"
+    loc: "7.3절 More About Computing Class Groups, 첫 문단과 Lemma 7.3.1 의 증명, p.84, Example 7.3.2, p.84, Example 7.3.4, p.85; 3.1절, Proposition 3.1.5 의 증명, p.43; 20장 Exercises, 연습문제 18, p.203, 연습문제 28, p.205"
     checked: original
-    note: "7.3절 첫 문단은 O_K 의 소 아이디얼 p 에 대하여 p ∩ ℤ = pℤ 가 ℤ 의 소 아이디얼이라 하고 이때 p 가 p ∈ ℤ 위에 놓인다(lies over)고 하며, 그것은 p 가 pO_K 의 소인수분해에 나오는 소 아이디얼 가운데 하나라는 것과 같다고 적는다. 이 항목의 'P 아래의 소수'가 이 p 이다. Lemma 7.3.1 의 증명은 p_i ∩ ℤ = pℤ 이면 p 가 Norm(p_i) 를 나눈다고 쓴다. 이 항목의 (3)이 이차 수체에서 그 노름을 p 와 p² 로 정한다. Proposition 3.1.5 의 증명은 0 이 아닌 α ∈ p 의 최소다항식의 상수항 a_0 이 p 에 드는 0 이 아닌 정수라는 것으로 O_K/p 가 유한하다고 한다. 연습문제 18 은 O_K/(p) 의 원소의 개수를 p 와 [K : ℚ] 로 나타내라고 하고, 이차 수체에서 그 답 p² 은 주 아이디얼의 노름의 (3)이다. 연습문제 28 은 O_K/p 가 표수 p 인 유한체이면 p = (p, α) 인 α 가 있음을 보이라고 한다."
+    note: "7.3절 첫 문단은 O_K 의 소 아이디얼 p 에 대하여 p ∩ ℤ = pℤ 가 ℤ 의 소 아이디얼이라 하고 이때 p 가 p ∈ ℤ 위에 놓인다(lies over)고 하며, 그것은 p 가 pO_K 의 소인수분해에 나오는 소 아이디얼 가운데 하나라는 것과 같다고 적는다. 이 항목의 'P 아래의 소수'가 이 p 이다. Lemma 7.3.1 의 증명은 p_i ∩ ℤ = pℤ 이면 p 가 Norm(p_i) 를 나눈다고 쓴다. 이 항목의 (3)이 이차 수체에서 그 노름을 p 와 p² 로 정한다. Proposition 3.1.5 의 증명은 0 이 아닌 α ∈ p 의 최소다항식의 상수항 a_0 이 p 에 드는 0 이 아닌 정수라는 것으로 O_K/p 가 유한하다고 한다. 연습문제 18 은 O_K/(p) 의 원소의 개수를 p 와 [K : ℚ] 로 나타내라고 하고, 이차 수체에서 그 답 p² 은 주 아이디얼의 노름의 (3)이다. 연습문제 28 은 O_K/p 가 표수 p 인 유한체이면 p = (p, α) 인 α 가 있음을 보이라고 한다. Example 7.3.2 는 ℚ(i) 에서 2O_K = (1 + i)² 이라 하고 (1 + i) 를 소 아이디얼이라 부르며, 반례 'd = −1 에서 2 가 생성하는 주 아이디얼'은 같은 2𝒪₋₁ 이 소 아이디얼이 아니고 (1 + i) 가 2 아래의 소 아이디얼임을 보인다. Example 7.3.4 는 ℚ(√−6) 에서 p₂ = (2, √−6) 에 대하여 p₂² = 2O_K 라고 적고, 예시 'd = −5 에서 2 아래의 소 아이디얼'의 2𝒪₋₅ = P² 와 같은 꼴이다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자 확인. 켤레 아이디얼과의 곱의 증명을 통독하고 출처 인용을 원문으로 확인했다"
