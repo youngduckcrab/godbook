@@ -12,7 +12,7 @@ sources:
   - ref: kikyo-nakaura-tsuboi-chromatic-countable-graphs
     loc: "2절 Preliminaries and Basic Results 의 첫 문단과 Definition 1, p.3"
     checked: original
-    note: "출처는 그래프를 대칭이고 반사적이지 않은 관계 R ⊂ G² 을 가진 구조 G = (G, R) 로 보고, 부분그래프를 유도 부분그래프의 뜻으로 쓰며('We refer to induced subgraphs simply as subgraphs'), 그래프 G 는 보통 가산 무한이라고 적는다(p.3). 이 항목은 변을 조합론 강의의 그래프처럼 원소를 2개 갖는 꼭짓점의 부분집합으로 둔다. 두 꼴은 변 {a, b} 와 순서쌍 (a, b), (b, a) 의 대응으로 같은 정보를 담는다. 출처의 Definition 1 은 채색수를 색칠 f : G → κ 가 있는 가장 작은 기수 κ 로 정의하고, 이 항목은 색의 집합을 {1, …, k} 로 두고 채색수를 정의하지 않는다."
+    note: "출처는 그래프를 대칭이고 반사적이지 않은 관계 R ⊂ G² 을 가진 구조 G = (G, R) 로 보고, 부분그래프를 유도 부분그래프의 뜻으로 쓰며('We refer to induced subgraphs simply as subgraphs'), 그래프 G 는 보통 가산 무한이라고 적는다(p.3). 이 항목은 변을 조합론 강의의 그래프처럼 원소를 2개 갖는 꼭짓점의 부분집합으로 둔다. 두 꼴은 변 {a, b} 와 순서쌍 (a, b), (b, a) 의 대응으로 같은 정보를 담는다. 출처의 Definition 1 은 채색수를 색칠 f : G → κ 가 있는 가장 작은 기수 κ 로 정의하고, 이 항목은 색의 집합을 {1, …, k} 로 두고 가산 그래프의 채색수는 정의하지 않으며, 꼭짓점이 유한 개일 때만 (3)에서 k-색칠 가능과 조합론 강의의 채색수 χ(G) ≤ k 를 잇는다."
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인(출처의 재귀 정의·Kikyo 원문 대조, 색칠 정리 증명의 통독과 선택을 쓰지 않음, 경계 경우). 독립 검토를 거치지 않았다."
