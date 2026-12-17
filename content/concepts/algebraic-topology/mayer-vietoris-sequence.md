@@ -107,7 +107,8 @@ $$
      H_1(K_1; R) \oplus H_1(K_2; R) \\
      \xrightarrow{\ \nu_1\ } H_1(K; R) \\
      \xrightarrow{\ \tilde{\delta}_1\ } \tilde{H}_0(A; R) \\
-     \xrightarrow{\ \tilde{\mu}_0\ } \tilde{H}_0(K_1; R) \oplus \tilde{H}_0(K_2; R) \\
+     \xrightarrow{\ \tilde{\mu}_0\ } {} \\
+     \tilde{H}_0(K_1; R) \oplus \tilde{H}_0(K_2; R) \\
      \xrightarrow{\ \tilde{\nu}_0\ } \tilde{H}_0(K; R) \to 0
      \end{gathered}
      $$
@@ -211,7 +212,8 @@ Then the following hold, where $p$ is an integer.
      H_1(K_1; R) \oplus H_1(K_2; R) \\
      \xrightarrow{\ \nu_1\ } H_1(K; R) \\
      \xrightarrow{\ \tilde{\delta}_1\ } \tilde{H}_0(A; R) \\
-     \xrightarrow{\ \tilde{\mu}_0\ } \tilde{H}_0(K_1; R) \oplus \tilde{H}_0(K_2; R) \\
+     \xrightarrow{\ \tilde{\mu}_0\ } {} \\
+     \tilde{H}_0(K_1; R) \oplus \tilde{H}_0(K_2; R) \\
      \xrightarrow{\ \tilde{\nu}_0\ } \tilde{H}_0(K; R) \to 0
      \end{gathered}
      $$
