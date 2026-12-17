@@ -13,11 +13,11 @@ sources:
   - ref: avigad-morris-dirichlet-character
     loc: "3.2절 Group characters, main.tex:279 (p.16), main.tex:293 (p.16)"
     checked: original
-    note: "출처(main.tex:279, p.16)는 직교 관계로 'finite Fourier analysis' 를 할 수 있다고 하며, f : G → ℂ 의 'Fourier transform' 을 f̂(χ) = Σ_g f(g)χ(g) 로 정의하고 f = (1/|G|)Σ_χ f̂(χ)χ 라 적은 뒤 'any function from G to the complex numbers can be written as a linear combination of characters' 라 한다. 이 정의 그대로 계산하면 (1/|G|)Σ_χ f̂(χ)χ(h) = (1/|G|)Σ_g f(g)Σ_χ χ(gh) 이고, 직교 관계에 의해 이것은 f(h⁻¹) 이다. f̂ 의 정의에 켤레가 빠져 있어, f̂(χ) = Σ_g f(g) conj χ(g) 로 두어야 이 등식이 f(h) 를 준다. 이 항목의 (3)이 켤레를 넣은 꼴이고, 계수 c_λ 에 |G| 의 역수가 들어간 것이 출처와 다르다. 이 항목은 기호 f̂ 를 쓰지 않는다. 출처(main.tex:293)는 Corollary 3.5 에 이어 'This corollary will enable us to focus on the residue class of m modulo k' 라 한다. 이 항목의 (1), (2)가 그 쓰임을 진술로 적은 것이다."
+    note: "출처(main.tex:279, p.16)는 직교 관계로 'finite Fourier analysis' 를 할 수 있다고 하며, f : G → ℂ 의 'Fourier transform' 을 f̂(χ) = Σ_g f(g)χ(g) 로 정의하고 f = (1/|G|)Σ_χ f̂(χ)χ 라 적은 뒤 'any function from G to the complex numbers can be written as a linear combination of characters' 라 한다. 이 정의 그대로 계산하면 (1/|G|)Σ_χ f̂(χ)χ(h) = (1/|G|)Σ_g f(g)Σ_χ χ(gh) 이고, 직교 관계에 의해 이것은 f(h⁻¹) 이다. f̂ 의 정의에 켤레가 빠져 있어, f̂(χ) = Σ_g f(g) conj χ(g) 로 두어야 이 등식이 f(h) 를 준다. 이 항목의 (3)이 켤레를 넣은 꼴이고, 계수 c_λ 에 |G| 의 역수가 들어간 것이 출처와 다르다. 이 항목은 기호 f̂ 를 쓰지 않는다. 출처(main.tex:293)는 Corollary 3.5 에 이어 'This corollary will enable us to focus on the residue class of m modulo k' 라 한다. 이 항목의 (1), (2)가 그 쓰임을 진술로 적은 것이다. 반례 '골라내는 식에서 켤레를 빼면 다른 원소가 골라진다'는 위의 계산, 곧 켤레가 없는 출처의 f̂ 로 되돌리면 h 가 아니라 h⁻¹ 에서의 값이 나온다는 것과 같은 발상이다."
   - ref: singh-representation-theory-of-finite-groups
     loc: "5장 Representation Theory of Finite Abelian Groups over C, Exercise 5.8, Exercise 5.9 (p.26)"
     checked: original
-    note: "출처 Exercise 5.8(p.26)은 ℤ/nℤ 위의 함수 f 에 f̂(q) = (1/n)Σ_{k=0}^{n−1} f(k)χ_q(−k) 를 정의하고 f(k) = Σ_{q=0}^{n−1} f̂(q)χ_q(k) 와 (1/n)Σ|f(k)|² = Σ|f̂(q)|² 를 보이게 한다. Exercise 5.9(p.26)는 {χ_k} 가 정규직교 기저임을 보이고 f = Σ c_χ χ 의 계수를 내적으로 계산해 앞 연습문제와 견주게 한다. 순환군에서 이 항목의 (3)과 같은 내용이다(χ_q(−k) 가 conj χ_q(k) 이다)."
+    note: "출처 Exercise 5.8(p.26)은 ℤ/nℤ 위의 함수 f 에 f̂(q) = (1/n)Σ_{k=0}^{n−1} f(k)χ_q(−k) 를 정의하고 f(k) = Σ_{q=0}^{n−1} f̂(q)χ_q(k) 와 (1/n)Σ|f(k)|² = Σ|f̂(q)|² 를 보이게 한다. Exercise 5.9(p.26)는 {χ_k} 가 정규직교 기저임을 보이고 f = Σ c_χ χ 의 계수를 내적으로 계산해 앞 연습문제와 견주게 한다. 순환군에서 이 항목의 (3)과 같은 내용이다(χ_q(−k) 가 conj χ_q(k) 이다). 예시 '원소가 넷인 순환군에서 한 원소 골라내기'와 '함수 하나의 전개'는 이 두 연습문제의 ℤ/nℤ 에서 n = 4, n = 2 인 경우와 같은 대상이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 꼬리 어림 증명 통독, 예의 수치와 출처 인용 대조"

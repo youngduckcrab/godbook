@@ -13,7 +13,7 @@ sources:
   - ref: metamath-set-mm
     loc: "set.mm:406719, dchrsum2; set.mm:413296, dchrisumlem1; set.mm:413624, dchrisum"
     checked: original
-    note: "출처의 dchrisumlem1(set.mm:413296)은 주 지표가 아닌 X 에서, u 가 0 이상 N 미만인 모든 u 에 대해 0 부터 u − 1 까지의 합 |Σ_{n∈0..^u} X(L(n))| 이 실수 R 이하라는 가정(dchrisum.10, set.mm:413292–413293)으로부터, 0 이상인 모든 정수 U 에서 |Σ_{n∈0..^U} X(L(n))| ≤ R 을 끌어낸다. 그 증명은 dchrsum 으로 한 주기의 합이 0 이라는 것과 fzosplit, modfzo 로 범위를 나누는 것을 쓴다. 이 항목의 (2)와 (4)의 증명과 같은 길이다. dchrisum(set.mm:413624)의 증명은 그런 R 을 유한 범위 0..^N 위의 최댓값(fimaxre3)으로 잡고 상수를 밝히지 않는다. 이 항목의 상수 φ(q)와 (3)의 개수 셈, 음의 시작점을 다루는 것은 이 사이트가 정한 것이다. 주석은 dchrisumlem1 을 Shapiro 의 Lemma 9.4.1(p. 377)의 보조정리로 적는다. Shapiro 의 번호와 쪽은 set.mm 의 주석이 적는 것이고 이 항목은 그 책으로 확인하지 않았다."
+    note: "출처 dchrsum2(set.mm:406719)는 단원 전체 U 에 걸친 지표 X 의 값의 합이 X 가 주 지표이면 φ(n), 아니면 0 이라는 것이다. 단원이 아닌 잉여류에서 값이 0 이므로, 연속한 q 개의 정수에서 더한 이 항목의 (2)와 같은 값이다. 출처의 dchrisumlem1(set.mm:413296)은 주 지표가 아닌 X 에서, u 가 0 이상 N 미만인 모든 u 에 대해 0 부터 u − 1 까지의 합 |Σ_{n∈0..^u} X(L(n))| 이 실수 R 이하라는 가정(dchrisum.10, set.mm:413292–413293)으로부터, 0 이상인 모든 정수 U 에서 |Σ_{n∈0..^U} X(L(n))| ≤ R 을 끌어낸다. 그 증명은 dchrsum 으로 한 주기의 합이 0 이라는 것과 fzosplit, modfzo 로 범위를 나누는 것을 쓴다. 이 항목의 (2)와 (4)의 증명과 같은 길이다. dchrisum(set.mm:413624)의 증명은 그런 R 을 유한 범위 0..^N 위의 최댓값(fimaxre3)으로 잡고 상수를 밝히지 않는다. 이 항목의 상수 φ(q)와 (3)의 개수 셈, 음의 시작점을 다루는 것은 이 사이트가 정한 것이다. 주석은 dchrisumlem1 을 Shapiro 의 Lemma 9.4.1(p. 377)의 보조정리로 적는다. Shapiro 의 번호와 쪽은 set.mm 의 주석이 적는 것이고 이 항목은 그 책으로 확인하지 않았다."
 status: reviewed
 added: 2026-12-17
 updated: 2026-12-17

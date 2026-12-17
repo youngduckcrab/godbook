@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, fl
 proof: full
 sources:
   - ref: metamath-set-mm
-    loc: "set.mm:415302, dchrisumn0 (주석 415295–415301)"
+    loc: "set.mm:415302, dchrisumn0 (주석 415295–415301); set.mm:398022, leibpi"
     checked: original
-    note: "출처의 dchrisumn0(set.mm:415302)은 주 지표가 아닌 모든 디리클레 지표 X 에서 F(a) = X(L(a))/a 의 부분합 수열의 극한 T 가 0 이 아니라는 것이고, 주석(415295–415301)은 이것을 'The sum sum_ n e. NN , X ( n ) / n is nonzero for all non-principal Dirichlet characters' 라고 적는다. 주석이 이것을 Shapiro 의 책 Lemma 9.4.4(p.382)라고 적는 것은 set.mm 의 주석이 적는 것이고 확인하지 않았다. 이 항목의 (6)은 그 결론을 법 3, 4, 5, 8 에서만, 부분합 하나의 계산으로 얻은 것이다."
+    note: "출처의 dchrisumn0(set.mm:415302)은 주 지표가 아닌 모든 디리클레 지표 X 에서 F(a) = X(L(a))/a 의 부분합 수열의 극한 T 가 0 이 아니라는 것이고, 주석(415295–415301)은 이것을 'The sum sum_ n e. NN , X ( n ) / n is nonzero for all non-principal Dirichlet characters' 라고 적는다. 주석이 이것을 Shapiro 의 책 Lemma 9.4.4(p.382)라고 적는 것은 set.mm 의 주석이 적는 것이고 확인하지 않았다. 이 항목의 (6)은 그 결론을 법 3, 4, 5, 8 에서만, 부분합 하나의 계산으로 얻은 것이다. (2)의 값 π/4 는 leibpi(set.mm:398022)가 진술하는 라이프니츠 급수 Σ_{n≥0} (−1)ⁿ/(2n + 1) 의 합과 같은 대상이다."
   - ref: avigad-morris-dirichlet-character
-    loc: "3.4절 Contemporary proofs of Dirichlet's theorem, main.tex:363 (p.19)"
+    loc: "3.4절 Contemporary proofs of Dirichlet's theorem, main.tex:363 (p.19); 6.6소절 Kronecker, main.tex:834–838 (p.42)"
     checked: original
-    note: "출처(main.tex:363, p.19)는 주 지표가 아닌 모든 지표에서 L(s, χ) 가 s → 1 일 때 'a finite nonzero limit' 을 갖는다는 것을 보이는 것이 증명의 핵심이라고 적는다. 이 항목의 (6)은 그 결론의 작은 법의 경우이다."
+    note: "출처(main.tex:363, p.19)는 주 지표가 아닌 모든 지표에서 L(s, χ) 가 s → 1 일 때 'a finite nonzero limit' 을 갖는다는 것을 보이는 것이 증명의 핵심이라고 적는다. 이 항목의 (6)은 그 결론의 작은 법의 경우이다. 출처(main.tex:834–838, p.42)는 크로네커가 라이프니츠의 급수 π/4 = 1 − 1/3 + 1/5 − 1/7 + ⋯ 를 칭찬했다고 적는다. (2)와 (5)의 (ii)의 L(1, χ) = π/4 가 같은 급수이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 법 3·4·5·8 의 부분합과 구간을 분수로 다시 계산"

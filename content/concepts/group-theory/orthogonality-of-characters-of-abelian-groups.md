@@ -17,11 +17,11 @@ sources:
   - ref: mathlib4-dirichlet
     loc: "Mathlib/Analysis/Fourier/FiniteAbelian/Orthogonality.lean:36 (expect_eq_ite); Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean:142 (exists_apply_ne_zero), 192 (sum_apply_eq_ite); Mathlib/NumberTheory/MulChar/Duality.lean:51–61 (exists_apply_ne_one_of_hasEnoughRootsOfUnity)"
     checked: original
-    note: "출처 Orthogonality.lean:36 의 expect_eq_ite 는 유한 아벨군 위의 덧셈 지표 ψ 의 평균이 ψ = 0 이면 1, 아니면 0 이라는 것이고, PontryaginDuality.lean:192 의 sum_apply_eq_ite 는 한 원소 a 에서 ℂ 값 덧셈 지표 전체의 값의 합이 a = 0 이면 원소의 개수, 아니면 0 이라는 것이다. 덧셈으로 쓴 군에서의 (1), (2)와 같은 내용이다. PontryaginDuality.lean:142 의 exists_apply_ne_zero 는 '(∃ ψ : AddChar α ℂ, ψ a ≠ 1) ↔ a ≠ 0' 이고, Duality.lean:54 의 exists_apply_ne_one_of_hasEnoughRootsOfUnity 는 곱셈 지표에서 a ≠ 1 이면 χ a ≠ 1 인 χ 가 있다는 것이다. 이 항목의 (5)의 둘째 문장이 이것이다."
+    note: "출처 Orthogonality.lean:36 의 expect_eq_ite 는 유한 덧셈군 G(이 절에서는 교환법칙을 가정하지 않는다) 위의, 표수가 0 인 반체 R 값 덧셈 지표 ψ 의 평균이 ψ = 0 이면 1, 아니면 0 이라는 것이고, PontryaginDuality.lean:192 의 sum_apply_eq_ite 는 한 원소 a 에서 ℂ 값 덧셈 지표 전체의 값의 합이 a = 0 이면 원소의 개수, 아니면 0 이라는 것이다. 덧셈으로 쓴 군에서의 (1), (2)와 같은 내용이다. PontryaginDuality.lean:142 의 exists_apply_ne_zero 는 '(∃ ψ : AddChar α ℂ, ψ a ≠ 1) ↔ a ≠ 0' 이고, Duality.lean:54 의 exists_apply_ne_one_of_hasEnoughRootsOfUnity 는 곱셈 지표에서 a ≠ 1 이면 χ a ≠ 1 인 χ 가 있다는 것이다. 이 항목의 (5)의 둘째 문장이 이것이다."
   - ref: singh-representation-theory-of-finite-groups
-    loc: "5장 Representation Theory of Finite Abelian Groups over C, Exercise 5.9 (p.26)"
+    loc: "5장 Representation Theory of Finite Abelian Groups over C, Exercise 5.9 (p.26); 10장 Orthogonality Relations, Theorem 10.1 (p.45); 11.4절 Exercises on Character Table, Exercise 11.20 (p.52); 12.2절 Character Table of Some Groups, Example 12.6 (p.57)"
     checked: original
-    note: "출처 Exercise 5.9(p.26)는 ℤ/nℤ 위의 함수에 ⟨f, f′⟩ = (1/n)Σ_{j=0}^{n−1} f(j) conj f′(j) 를 주고 지표 {χ_k} 가 정규직교 기저임을 증명하게 한다. 순환군에서 이 항목의 (4)와 같은 내용이다."
+    note: "출처 Exercise 5.9(p.26)는 ℤ/nℤ 위의 함수에 ⟨f, f′⟩ = (1/n)Σ_{j=0}^{n−1} f(j) conj f′(j) 를 주고 지표 {χ_k} 가 정규직교 기저임을 증명하게 한다. 순환군에서 이 항목의 (4)와 같은 내용이다. 예시 '원소가 셋인 순환군에서 두 지표의 합'은 이 연습문제의 ℤ/nℤ 에서 n = 3 인 경우와 같은 대상이다. Theorem 10.1(p.45)은 일반 유한군의 기약 지표가 내적 ⟨ , ⟩ 에 대해 정규직교라는 것이고, 아벨군에서 기약 지표가 모두 1차원 지표이므로 이 항목의 (4)와 같은 내용이다. Exercise 11.20(p.52)은 s, t 가 켤레인 것이 모든 기약 지표에서 χ(s) = χ(t) 인 것과 같다는 것을 묻는다. 아벨군에서는 켤레가 같음이므로 (5)의 둘째 문장과 같은 내용이다. 반례 '아벨군이 아니면 1차원 지표만으로 더한 합은 원소를 가르지 못할 수 있다'는 Example 12.6(p.57)이 S₃ 의 1차원 표현을 자명 표현과 부호 표현이라 적는 것과 같은 대상이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 꼬리 어림 증명 통독, 예의 수치와 출처 인용 대조"

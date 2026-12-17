@@ -11,9 +11,9 @@ requires: [group, subgroup, subgroup-criteria, power-in-a-group, complex-field, 
 proof: full
 sources:
   - ref: avigad-morris-dirichlet-character
-    loc: "3.3절 Dirichlet characters, main.tex:357–361 (p.19)"
+    loc: "3.4절 Contemporary proofs of Dirichlet's theorem, main.tex:357–361 (p.19); 7절 Changes in mathematical method, main.tex:1035–1040 (p.50–51)"
     checked: original
-    note: "출처(main.tex:357–361, p.19)는 디리클레 지표를 세 부류, 곧 주 지표, 'characters that take only real values (i.e. 0 or ±1), other than the principal character', 'characters that take at least one complex value' 로 나눈다. 둘째 부류의 '실수값이면 값이 0 이나 ±1' 을 디리클레 지표가 아닌 유한 아벨군의 1차원 지표로 옮기면 이 항목의 (1)에서 (i)과 (iv)가 같다는 것이다(1차원 지표의 값은 0 이 아니므로 0 은 빠진다). 셋째 부류의 이름 'complex' 는 이 항목이 쓰지 않는다. 이 사이트에서 모든 1차원 지표는 복소수값이고, 셋째 부류를 '실수값이 아닌 지표' 라 부른다."
+    note: "출처(main.tex:357–361, p.19)는 디리클레 지표를 세 부류, 곧 주 지표, 'characters that take only real values (i.e. 0 or ±1), other than the principal character', 'characters that take at least one complex value' 로 나눈다. 둘째 부류의 '실수값이면 값이 0 이나 ±1' 을 디리클레 지표가 아닌 유한 아벨군의 1차원 지표로 옮기면 이 항목의 (1)에서 (i)과 (iv)가 같다는 것이다(1차원 지표의 값은 0 이 아니므로 0 은 빠진다). 셋째 부류의 이름 'complex' 는 이 항목이 쓰지 않는다. 이 사이트에서 모든 1차원 지표는 복소수값이고, 셋째 부류를 '실수값이 아닌 지표' 라 부른다. 출처(main.tex:1035–1040, p.50–51)는 표기의 예로 법 k 의 지표 전체 C 를 자명 지표의 집합 C_triv, 'the set of real characters' C_real, 'the set of complex characters' C_complex 로 나누어 합을 세 조각으로 쪼개는 식을 적는다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 꼬리 어림 증명 통독, 예의 수치와 출처 인용 대조"

@@ -11,9 +11,9 @@ requires: [group, power-in-a-group, group-homomorphism, cyclic-subgroup, order-o
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "5장 Representation Theory of Finite Abelian Groups over C, Exercise 5.7 (p.26); 2장 Representation of a Group, 2.1절 Commutator Subgroup and One Dimensional Representations, Exercise 2.26 (p.15)"
+    loc: "5장 Representation Theory of Finite Abelian Groups over C, Exercise 5.7 (p.26); 2장 Representation of a Group, 2.1절 Commutator Subgroup and One Dimensional Representations, Exercise 2.26 (p.15); 12장 Examples, 12.2절 Character Table of Some Groups, Example 12.5 (p.57); 19장 Fröbenius Reciprocity, Example 19.4 (p.88–89)"
     checked: original
-    note: "출처 Exercise 5.7 (2)(p.26)는 ℤ/nℤ 의 지표 전체가 χ₁(r) = e^{2πir/n}, χ_k = χ₁^k 로 정한 {χ_k | 0 ≤ k ≤ n − 1} 이고 χ₁ 이 생성하는 위수 n 인 군이라는 것을 증명하게 한다. 이 항목의 (1)의 (i), (iii)이 같은 내용이다. Exercise 2.26(p.15)은 G = ℤ/nℤ, S_n, D_n 의 Ĝ 를 직접 계산하게 한다. 그 가운데 ℤ/nℤ 가 (1)과 같은 대상이다. Exercise 5.7 (1)(p.26)은 G = G₁ × G₂ 이면 Ĝ ≅ Ĝ₁ × Ĝ₂ 임을 증명하게 한다. (4)는 G₁ = G₂ = ℤ₂ 에서 Ĝ 의 네 원소를 직접 적은 것이다."
+    note: "출처 Exercise 5.7 (2)(p.26)는 ℤ/nℤ 의 지표 전체가 χ₁(r) = e^{2πir/n}, χ_k = χ₁^k 로 정한 {χ_k | 0 ≤ k ≤ n − 1} 이고 χ₁ 이 생성하는 위수 n 인 군이라는 것을 증명하게 한다. 이 항목의 (1)의 (i), (iii)이 같은 내용이다. Exercise 2.26(p.15)은 G = ℤ/nℤ, S_n, D_n 의 Ĝ 를 직접 계산하게 한다. 그 가운데 ℤ/nℤ 가 (1)과 같은 대상이다. Exercise 5.7 (1)(p.26)은 G = G₁ × G₂ 이면 Ĝ ≅ Ĝ₁ × Ĝ₂ 임을 증명하게 한다. (4)는 G₁ = G₂ = ℤ₂ 에서 Ĝ 의 네 원소를 직접 적은 것이다. Example 12.5(p.57)는 ℤ/nℤ 의 지표가 χ_r(s) = e^{2πirs/n} 인 n 개라고 적는다. (1)의 (i)과 같은 대상이다. Example 19.4(p.88–89)는 클라인 4원군 V₄ = {e, a, b, c} 의 네 지표 φ₁, …, φ₄ 의 값이 모두 ±1 인 표를 적는다. (4)와 반례 '원소의 개수가 같아도 지표군의 모양은 다를 수 있다'의 ℤ₂ × ℤ₂ 와 같은 대상이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "3.3절 Examples, 1번 (p.35)"
     checked: original

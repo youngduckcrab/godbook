@@ -13,7 +13,7 @@ sources:
   - ref: metamath-set-mm
     loc: "set.mm:409216, lgsdchrval; set.mm:409237, lgsdchr"
     checked: original
-    note: "출처 lgsdchr(set.mm:409237)는 N 이 홀수인 자연수이면 ℤ/Nℤ 의 원소 L(m) 을 (m /L N) 으로 보내는 함수 X 가 법 N 의 디리클레 지표이고 값이 실수라는 것이다(X e. D /\\ X : B --> RR). 주석은 이 함수를 'The Legendre symbol function' 이라 부르고 'a real Dirichlet character modulo N' 이라 한다. set.mm 의 /L 은 홀수인 N 에서 야코비 기호와 같은 값을 갖는 기호이다. lgsdchrval(set.mm:409216)은 X(L(A)) = (A /L N) 이라는 것이다. 이 항목의 (1)이 같은 내용이고, set.mm 의 함수는 ℤ/Nℤ 위의 함수, 이 항목의 함수는 ℤ 위의 함수이다."
+    note: "출처 lgsdchr(set.mm:409237)는 N 이 홀수인 자연수이면 ℤ/Nℤ 의 원소 L(m) 을 (m /L N) 으로 보내는 함수 X 가 법 N 의 디리클레 지표이고 값이 실수라는 것이다(X e. D /\\ X : B --> RR). 주석은 이 함수를 'The Legendre symbol function' 이라 부르고 'a real Dirichlet character modulo N' 이라 한다. set.mm 의 /L 은 df-lgs(set.mm:407888)의 주석대로 크로네커 기호이고, 양의 홀수에 제한하면 야코비 기호이다. lgsdchrval(set.mm:409216)은 X(L(A)) = (A /L N) 이라는 것이다. 이 항목의 (1)이 같은 내용이고, set.mm 의 함수는 ℤ/Nℤ 위의 함수, 이 항목의 함수는 ℤ 위의 함수이다."
   - ref: dirichlet-1837-arithmetic-progressions
     loc: "§. 1, main.tex:86–107 (p.2)"
     checked: original

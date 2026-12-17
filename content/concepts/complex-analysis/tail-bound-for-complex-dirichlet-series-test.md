@@ -11,9 +11,9 @@ requires: [mathematical-induction, real-number-arithmetic, real-order-axioms, or
 proof: full
 sources:
   - ref: lebl-basic-analysis
-    loc: "2.5.7절 Exercise 2.5.17 (p.99)"
+    loc: "2.5.7절 Exercise 2.5.17 (p.99); 2.6.6절 Exercise 2.6.12 (p.111); 5.4.3절 Exercise 5.4.4 (p.212)"
     checked: original
-    note: "출처 Exercise 2.5.17(p.99, 'Challenging')은 'Abel's theorem' 이라는 이름으로, 실수 항 Σ x_n 의 부분합 수열이 유계이고 lim λ_n = 0 이며 Σ |λ_{n+1} − λ_n| 이 수렴하면 Σ λ_n x_n 이 수렴한다는 정리를 증명하게 한다. 이 항목의 (3)은 λ_n 이 단조감소인 경우를 복소수 항 a_n 으로 진술한 것이고, (2)와 (3)의 어림 B b_M 은 실수 항에서 디리클레 판정법 (1)의 |S| ≤ B b_1 과 같은 꼴이다."
+    note: "출처 Exercise 2.5.17(p.99, 'Challenging')은 'Abel's theorem' 이라는 이름으로, 실수 항 Σ x_n 의 부분합 수열이 유계이고 lim λ_n = 0 이며 Σ |λ_{n+1} − λ_n| 이 수렴하면 Σ λ_n x_n 이 수렴한다는 정리를 증명하게 한다. 이 항목의 (3)은 λ_n 이 단조감소인 경우를 복소수 항 a_n 으로 진술한 것이고, (2)와 (3)의 어림 B b_M 은 실수 항의 디리클레 판정법 항목의 (1)의 |S| ≤ B b_1 과 같은 꼴이다. 반례 '무게가 단조감소가 아니면 0으로 수렴해도 급수가 발산할 수 있다'는 Exercise 2.6.12(p.111, 'Challenging')가 교대급수 판정법에서 단조성이 필요함을, 곧 0 으로 수렴하는 양수열 x_n 으로 Σ(−1)^n x_n 이 발산하는 것을 찾게 하는 것과 같은 발상이다. 예시 '주기가 4인 부호와 1/n'의 허수부 1/2 − 1/4 + 1/6 − ⋯ 는 Exercise 5.4.4(p.212)가 극한을 구하게 하는 교대 조화급수 1 − 1/2 + 1/3 − ⋯ 의 절반이다."
   - ref: lebl-basic-analysis-2
     loc: "11.1.2절 Complex numbers and limits (pp.141–142)"
     checked: original

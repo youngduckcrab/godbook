@@ -13,15 +13,15 @@ sources:
   - ref: mathlib4-dirichlet
     loc: "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean:61 (sum_characters_eq_zero), 71 (sum_characters_eq), 82 (sum_char_inv_mul_char_eq)"
     checked: original
-    note: "출처(Orthogonality.lean:57–67)의 sum_characters_eq_zero 는 ZMod n 의 원소 a ≠ 1 에서 법 n 의 디리클레 지표 전체에 걸친 χ a 의 합이 0 이라는 것이고, 증명(63–67)은 χ a ≠ 1 인 χ 를 잡아 지표를 곱하는 전단사로 합이 그 χ a 배와 같음을 보인다. 71줄의 sum_characters_eq 는 그 합이 a = 1 이면 n.totient, 아니면 0 이라는 것이고 이 항목의 (4)이다. 82줄의 sum_char_inv_mul_char_eq 는 a 가 단원이면 χ(a⁻¹)χ(b) 의 합이 a = b 이면 n.totient, 아니면 0 이라는 것이고 이 항목의 (3)이다(단원에서 χ(a⁻¹) 은 χ(a) 의 켤레이다). 출처의 지표는 ZMod n 위의 함수이고 이 항목의 지표는 ℤ 위의 함수이다. 이 항목은 두 식을 유한 아벨군의 지표의 직교 관계에서 옮겨 얻는다."
+    note: "출처(Orthogonality.lean:58–66)의 sum_characters_eq_zero 는 ZMod n 의 원소 a ≠ 1 에서 법 n 의 디리클레 지표 전체에 걸친 χ a 의 합이 0 이라는 것이고, 증명(63–66)은 χ a ≠ 1 인 χ 를 잡아 지표를 곱하는 전단사로 합이 그 χ a 배와 같음을 보인다. 71줄의 sum_characters_eq 는 그 합이 a = 1 이면 n.totient, 아니면 0 이라는 것이고 이 항목의 (4)이다. 82줄의 sum_char_inv_mul_char_eq 는 a 가 단원이면 χ(a⁻¹)χ(b) 의 합이 a = b 이면 n.totient, 아니면 0 이라는 것이고 이 항목의 (3)이다(단원에서 χ(a⁻¹) 은 χ(a) 의 켤레이다). 출처의 지표는 ZMod n 위의 함수이고 이 항목의 지표는 ℤ 위의 함수이다. 이 항목은 두 식을 유한 아벨군의 지표의 직교 관계에서 옮겨 얻는다."
   - ref: avigad-morris-dirichlet-character
-    loc: "3.2절 Group characters, Corollary 3.5 (main.tex:281–291, p.16); 3.4절 Contemporary proofs of Dirichlet's theorem, main.tex:343–353 (p.18); 6.4절 De la Vallée-Poussin, main.tex:732–756 (p.37)"
+    loc: "3.2절 Group characters, Corollary 3.5 (main.tex:281–291, p.16); 3.4절 Contemporary proofs of Dirichlet's theorem, main.tex:343–353 (p.18); 6.4절 De la Vallée-Poussin, main.tex:732–762 (p.37–38)"
     checked: original
-    note: "출처 Corollary 3.5(main.tex:281–287, p.16)는 유한 아벨군 G 의 g, h 에서 Σ_{χ∈Ĝ} χ(g) conj χ(h) 가 g = h 이면 |G|, 아니면 0 이라는 것이다. 출처(main.tex:343–353, p.18)는 log L(s, χ) 의 식 양쪽에 conj χ(m) 을 곱해 법 k 의 디리클레 지표 전체에 걸쳐 더하고, 합의 순서를 바꾼 뒤 Corollary 3.5 로 q ≡ m (mod k) 인 소수 q 만 남긴다('the crucial use of Corollary 3.5 to pick out the primes in the relevant residue class'). 이 항목의 (5)가 그 계산을 유한 합에서 진술한 것이다. 출처(main.tex:732–756, p.37)는 드 라 발레 푸생이 1896년 논문에서 지표 전체에 걸친 합 S_χ χ(n) 이 n ≡ 1 (mod M) 이 아니면 0 이고 그때는 φ(M) 이라고 적었다고 인용한다. 이 항목의 (4)가 이것이다."
+    note: "출처 Corollary 3.5(main.tex:281–287, p.16)는 유한 아벨군 G 의 g, h 에서 Σ_{χ∈Ĝ} χ(g) conj χ(h) 가 g = h 이면 |G|, 아니면 0 이라는 것이다. 출처(main.tex:343–353, p.18)는 log L(s, χ) 의 식 양쪽에 conj χ(m) 을 곱해 법 k 의 디리클레 지표 전체에 걸쳐 더하고, 합의 순서를 바꾼 뒤 Corollary 3.5 로 q ≡ m (mod k) 인 소수 q 만 남긴다('the crucial use of Corollary 3.5 to pick out the primes in the relevant residue class'). 이 항목의 (5)가 그 계산을 유한 합에서 진술한 것이다. 출처(main.tex:732–762, p.37–38)는 드 라 발레 푸생이 1896년 논문에서 지표 전체에 걸친 합 S_χ χ(n) 이 n ≡ 1 (mod M) 이 아니면 0 이고 그때는 φ(M) 이라고 적었다고 인용한다. 이 항목의 (4)가 이것이다."
   - ref: dirichlet-1837-arithmetic-progressions
-    loc: "§. 6, main.tex:746–788 (p.13)"
+    loc: "§. 1, main.tex:90–98, 150–155 (p.2–3); §. 6, main.tex:746–788 (p.13–14)"
     checked: original
-    note: "출처(§. 6, main.tex:746–788, p.13)는 법이 소수 p 인 경우에 1, Ω, …, Ω^{p−2} 에 대응하는 식들에 차례로 1, Ω^{−γ_m}, …, Ω^{−(p−2)γ_m} 을 곱해 더하고, 1 + Ω^{hγ−γ_m} + ⋯ + Ω^{(p−2)(hγ−γ_m)} 이 hγ − γ_m ≡ 0 (mod p − 1) 일 때 p − 1, 아니면 0 이며 이 합동이 q^h ≡ m (mod p) 와 같다고 적는다. 지표를 원시근의 지수 γ 로 쓴 꼴의 (3)과 (5)이다. 출처는 원시근 c 를 하나 고정하고 Ω 를 1 의 원시 (p − 1) 제곱근으로 둔다."
+    note: "출처(§. 6, main.tex:746–788, p.13–14)는 법이 소수 p 인 경우에 1, Ω, …, Ω^{p−2} 에 대응하는 식들에 차례로 1, Ω^{−γ_m}, …, Ω^{−(p−2)γ_m} 을 곱해 더하고, 1 + Ω^{hγ−γ_m} + ⋯ + Ω^{(p−2)(hγ−γ_m)} 이 hγ − γ_m ≡ 0 (mod p − 1) 일 때 p − 1, 아니면 0 이며 이 합동이 q^h ≡ m (mod p) 와 같다고 적는다. 지표를 원시근의 지수 γ 로 쓴 꼴의 (3)과 (5)이다. 출처는 § 1(main.tex:90–98, 150–155, p.2–3)에서 원시근 c 를 하나 고정해 n 의 지수 γ_n 을 정하고, ω^{p−1} = 1 의 p − 1 개의 근을 한 근 Ω 의 거듭제곱 Ω^0, …, Ω^{p−2} 로 쓴다. 예시 '법 5 의 지표 넷으로 잉여류 골라내기'는 이 계산에서 p = 5, 원시근 c = 2 로 둔 경우와 같은 발상이다(지표의 값을 생성원 [2] 에서의 값 ω ∈ {1, i, −1, −i} 의 거듭제곱으로 정한다)."
   - ref: metamath-set-mm
     loc: "set.mm:406765, dchrsum; set.mm:406852, sumdchr; set.mm:406871, dchr2sum; set.mm:406904, sum2dchr"
     checked: original
