@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra
 status: in-progress
 planned_units:
   - 0차·1차 호몰로지와 뿔
-  - 스미스 표준형으로 계산하기
   - 사슬 복합체와 단체 사상
   - 완전열과 마이어–비토리스
   - 곡면 모양 복합체의 계산
