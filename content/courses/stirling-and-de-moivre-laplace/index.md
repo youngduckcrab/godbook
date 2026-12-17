@@ -5,7 +5,7 @@ summary: 월리스 적분과 월리스 곱, 계승의 크기를 재는 스털링
 level: undergrad
 order: 22
 track: 해석
-requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, series-and-power-series, complex-numbers, polynomials-fields-and-galois, discrete-probability]
+requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, series-and-power-series, improper-integrals, complex-numbers, polynomials-fields-and-galois, discrete-probability]
 status: in-progress
 planned_units:
   - 스털링 공식
