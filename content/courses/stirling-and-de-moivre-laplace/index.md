@@ -5,10 +5,9 @@ summary: 월리스 적분과 월리스 곱, 계승의 크기를 재는 스털링
 level: undergrad
 order: 22
 track: 해석
-requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, series-and-power-series, improper-integrals, analytic-number-theory-intro, complex-numbers, polynomials-fields-and-galois, discrete-probability]
+requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, series-and-power-series, improper-integrals, analytic-number-theory-intro, number-theory-3, complex-numbers, polynomials-fields-and-galois, discrete-probability]
 status: in-progress
 planned_units:
-  - 표준정규 누적함수
   - 드무아브르–라플라스 국소 극한 정리
   - 드무아브르–라플라스 정리
   - 응용과 비교
