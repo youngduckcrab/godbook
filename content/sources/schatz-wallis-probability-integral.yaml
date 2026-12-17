@@ -1,0 +1,10 @@
+type: paper
+authors: [James R. Schatz]
+title: "Wallis's Formula and the Probability Integral"
+edition: arXiv:2209.12670v1
+year: 2022
+url: https://arxiv.org/abs/2209.12670
+arxiv: "2209.12670"
+access: open
+license: CC BY-SA 4.0
+note: "arXiv 에 공개된 해설 글이다(분류 math.HO). arXiv 초록 쪽에 따르면 v1(2022-08-20) 하나가 있고 이 사이트는 v1 을 쓴다. PDF 는 12쪽이고 각 쪽 위에 찍힌 쪽 번호가 PDF 쪽 번호와 같다. 2절 Theorem 2.1–2.2 는 E_n = ∫_0^∞ xⁿe^{−x²} dx 의 점화식과 월리스 공식과의 동치, 3절 Theorem 3.1–3.6 은 월리스 적분 I_n = ∫_0^{π/2} cosⁿx dx, ∫_0^∞ (1 + x²)^{−n} dx = I_{2n−2}, 확률 적분 ∫_0^∞ e^{−x²} dx = √π/2 의 증명, 4절은 적분 기호 아래의 미분으로 하는 다른 증명, 5절은 월리스 공식의 변형이다. PDF sha256 0e537e37cb7b9e420dd0bfeec2454f7562113b159ef7d4ea1bf7093dc73f9708."

@@ -1,0 +1,9 @@
+type: book
+authors: [Teo Lee Peng]
+title: "Mathematical Analysis Volume II"
+edition: arXiv:2312.17402v1
+year: 2023
+url: https://arxiv.org/abs/2312.17402
+arxiv: "2312.17402"
+access: open
+note: "arXiv 에 공개된 강의 교재다(분류 math.HO). arXiv 초록 쪽에 따르면 v1(2023-12-29) 하나가 있고 이 사이트는 v1 을 쓴다. 라이선스 표시는 arXiv 의 비독점 배포 허락(nonexclusive-distrib 1.0)이며 Creative Commons 라이선스는 아니다. 이 사이트는 내용을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. PDF 는 650쪽이고 인쇄 쪽 = PDF 쪽 − 6 이다(PDF 515쪽의 쪽 머리글이 509). 6.7절 'Some Important Integrals and Their Applications' 의 Proposition 6.78 은 극좌표로 ∫_{−∞}^{∞} e^{−ax²} dx = √(π/a) 를, Theorem 6.79 는 t = x² 치환으로 Γ(1/2) = √π 를 보인다. PDF sha256 9802c72bae4491c943189ebe9ebccd9655deb70532711b8f530f7146c8107014."
