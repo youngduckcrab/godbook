@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, series-and-power-series, improper-integrals, analytic-number-theory-intro, number-theory-3, complex-numbers, polynomials-fields-and-galois, combinatorics-and-graphs, discrete-probability]
 status: in-progress
 planned_units:
-  - 드무아브르–라플라스 정리
   - 응용과 비교
 ---
 
