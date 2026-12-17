@@ -1,0 +1,11 @@
+type: paper
+authors: [Peter Gustav Lejeune Dirichlet]
+title: "There are infinitely many prime numbers in all arithmetic progressions with first term and difference coprime"
+edition: "Ralf Stephan 의 영어 번역, arXiv:0808.1408v2"
+year: 1837
+journal: "Abhandlungen der Königlich Preussischen Akademie der Wissenschaften von 1837, 45–81 (원문, 독일어)"
+url: https://arxiv.org/abs/0808.1408
+arxiv: "0808.1408"
+access: open
+license: "arXiv 에 표시된 라이선스는 Creative Commons public domain 이다(번역문)."
+note: "디리클레의 1837년 논문을 Ralf Stephan 이 영어로 옮긴 것이다(arXiv 분류 math.HO). arXiv 초록 쪽에 따르면 v1 은 2008-08-10, v2 는 2014-11-24 에 올라왔고 이 사이트는 v2 를 쓴다. year 는 원 논문의 연도이다. 번역문 PDF 는 22쪽이고 각 쪽 위의 번호가 PDF 쪽 번호와 같다. 원문은 § 1–§ 11 로 나뉘며(번역의 LaTeX 원본 main.tex 의 86, 241, 315, 421, 608, 746, 817, 933, 1015, 1113줄에서 § 1–§ 10 이 시작한다), 먼저 법이 홀수인 소수인 경우를 다루고(§ 6) 일반 법은 § 7 이후에 다룬다. 증명은 실변수 s = 1 + ϱ 와 로그, 이차 형식의 류수 공식을 쓴다. 이 사이트는 정리의 진술과 역사를 인용하는 데만 쓴다."

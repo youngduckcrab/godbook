@@ -1,0 +1,9 @@
+type: web
+authors: [Norman Megill, The Metamath contributors]
+title: "Metamath set.mm — 디리클레 지표와 등차수열 속 소수 부분 (dchr*, dchrisum*, dchrvmasum*, rpvmasum*, dirith)"
+edition: "GitHub 저장소 metamath/set.mm 의 develop 가지에 있는 set.mm 파일 (2026-12-17 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/metamath/set.mm
+access: open
+license: CC0 1.0 (파일 머리 28줄의 Public Domain Dedication)
+note: "Metamath 형식 언어로 쓴 집합론과 수학의 증명 데이터베이스 한 파일이다. 디리클레 정리 부분(dchr 로 시작하는 정리, rpvmasum, dirith 등)은 Mario Carneiro 가 2016 년에 썼고, 정리마다 붙은 주석이 비형식 근거로 Shapiro, Introduction to the Theory of Numbers 의 9.4 절의 식·보조정리 번호와 쪽을 적는다(이 사이트는 그 책을 받지 못해 번호를 확인하지 못했다). 이 사이트는 raw.githubusercontent.com 의 develop 가지에서 2026-12-17 에 받은 파일을 기준으로 삼는다(52,310,122 바이트, sha256 b00291f845190d6fbf5da1c404737ff2d32d0abcea90fdcf0870b6a2fb1655ad). 파일이 계속 바뀌므로 줄 번호는 이 판에서만 맞는다. 쪽 번호가 없으므로 이 사이트의 loc 는 'set.mm:<줄>, <정리 이름>' 으로 적고, 줄은 정리 진술($p 또는 $a)이 시작하는 줄이다. 이 사이트는 형식 증명을 옮기지 않고, 주석의 설명과 정리의 진술(가정 $e 포함)을 증명의 길과 상수의 근거로 인용하는 데만 쓴다. 진술의 O(1) 은 상수를 밝히지 않으므로 이 사이트가 쓰는 상수는 출처의 것이 아니다."
