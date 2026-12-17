@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, divisibility, division-theorem, greatest-comm
 proof: full
 sources:
   - ref: stein-elementary-number-theory
-    loc: "1.2.4절 Primes of the Form ax + b, Proposition 1.2.5 와 Theorem 1.2.7, pp.13–14"
+    loc: "1.2.4 소절 Primes of the Form ax + b, Proposition 1.2.5 와 Theorem 1.2.7, pp.13–14; 1.3절 Exercises, 연습 1.5 (p.19)"
     checked: original
-    note: "출처 1.2.4절은 Proposition 1.2.5 에서 4x − 1 꼴의 소수가 무한히 많다는 것을 유클리드식 논법으로 증명하고, 그 증명은 4x − 1 을 4x + 1 로 바꾸면 듣지 않는다고 적은 뒤(4x − 1 꼴 소수들의 곱이 4x + 1 꼴일 수 있기 때문), Theorem 1.2.7(p.14)로 gcd(a, b) = 1 인 ax + b 꼴의 소수가 무한히 많다는 디리클레 정리를 증명 없이 진술한다. 이 항목의 (3)은 그 정리를 a = 10 인 꼴로 쓴 것이다."
+    note: "출처 1.2.4절은 Proposition 1.2.5 에서 4x − 1 꼴의 소수가 무한히 많다는 것을 유클리드식 논법으로 증명하고, 그 증명은 4x − 1 을 4x + 1 로 바꾸면 듣지 않는다고 적은 뒤(4x − 1 꼴 소수들의 곱이 4x + 1 꼴일 수 있기 때문), Theorem 1.2.7(p.14)로 gcd(a, b) = 1 인 ax + b 꼴의 소수가 무한히 많다는 디리클레 정리를 증명 없이 진술한다. 이 항목의 (3)은 그 정리를 a = 10 인 꼴로 쓴 것이다. 예시 '법 3 과 법 10 의 수치' 가 한 잉여류의 소수가 전체 소수에서 차지하는 몫을 계산으로 보는 것은, x 이하의 4k − 1 꼴의 소수의 개수 ψ(x) 와 π(x) 의 비의 극한을 컴퓨터로 추측하라는 출처 연습 1.5(p.19)와 같은 발상이다."
   - ref: villarino-mertens-proof
     loc: 1.3절 'Mertens' 의 Theorem 3 과 B 의 값 (p. 4)
     checked: original

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 dchrisumn0(415302)은 주 지표가 아닌 디리클레 지표 X 에서 Σ_{n∈ℕ} X(n)/n 의 합 T 가 0 이 아니라는 정리이고, 주석은 이것이 dchrmusum2 와 dchrvmasumif 의 조건을 없애는 핵심 결과라 적으며 Shapiro 의 책의 Lemma 9.4.4 라 적는다. dchrmusum(415351, 주석 Equation 9.4.16)은 주 지표가 아닌 X 에서 X(n)μ(n)/n 의 x 까지의 합이, dchrvmasum(415365, 주석 Equation 9.4.8)은 X(n)Λ(n)/n 의 x 까지의 합이 O(1) 이라는 정리이다. Shapiro 의 번호는 set.mm 의 주석이 적는 것이고 확인하지 않았다. 이 항목의 (1)이 dchrisumn0 에, (2)와 (3)이 dchrmusum 과 dchrvmasum 에 해당한다. 출처는 O(1) 로만 진술하고, (2), (3)의 상수는 이 사이트가 4단원에서 정한 것이다."
   - ref: avigad-morris-dirichlet-character
-    loc: "3.4절 Contemporary proofs of Dirichlet's theorem, main.tex:363 (p.19)"
+    loc: "3.4절 Contemporary proofs of Dirichlet's theorem, main.tex:357–365 (p.19)"
     checked: original
-    note: "출처(main.tex:363, p.19)는 주 지표가 아닌 모든 지표 χ 에서 L(s, χ) 가 s → 1 일 때 'a finite nonzero limit' 을 갖는다는 것을 보이는 것이 'The real work' 라고 적는다. 이 항목의 (1)은 그 결론을 s = 1 의 값 L(1, χ) 에 대해 진술한 것이다."
+    note: "출처(main.tex:363, p.19)는 주 지표가 아닌 모든 지표 χ 에서 L(s, χ) 가 s → 1 일 때 'a finite nonzero limit' 을 갖는다는 것을 보이는 것이 'The real work' 라고 적는다. 이 항목의 (1)은 그 결론을 s = 1 의 값 L(1, χ) 에 대해 진술한 것이다. 예시 '법 7 에서 두 갈래가 함께 쓰인다' 의 두 갈래는 출처가 주 지표가 아닌 지표를 나누는 둘째 부류(실수값만 갖는 것)와 셋째 부류(실수가 아닌 값을 하나라도 갖는 것)이고(main.tex:357–361), 출처는 셋째 부류는 어렵지 않고 둘째 부류는 'much harder' 라고 적는다(main.tex:365)."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 구간 (M, M^2] 의 어림과 무한집합 논법을 따라가 보고 q = 4 의 최대 차와 C(1) 을 다시 계산, set.mm dchrisumn0 주석을 원문으로"

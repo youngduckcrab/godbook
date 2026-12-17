@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, absolute-value, divisibility, greatest-common
 proof: full
 sources:
   - ref: stein-elementary-number-theory
-    loc: "1.2.4절, Theorem 1.2.7, p.14"
+    loc: "1.2.4 소절 Primes of the Form ax + b, 첫머리 (p.13), Proposition 1.2.5 뒤 문단과 Theorem 1.2.7 (p.14); 1.3절 Exercises, 연습 1.3 (p.19)"
     checked: original
-    note: "출처 Theorem 1.2.7(p.14)은 'Let a and b be integers with gcd(a, b) = 1. Then there are infinitely many primes of the form ax + b.' 라고 진술하고, 증명은 이 책의 범위를 넘는다고 적는다. 진술에 a ≠ 0 이 적혀 있지 않은데, a = 0, b = 1 이면 gcd(0, 1) = 1 이지만 0x + 1 = 1 은 소수가 아니다. 이 항목은 a ≠ 0 을 가정에 넣고, 반례 'a = 0, b = 1 에서는 ax + b 꼴의 소수가 없다' 에 그 경우를 적는다. 출처의 x 의 범위는 적혀 있지 않고, 이 항목은 x 를 정수로 둔다."
+    note: "출처 Theorem 1.2.7(p.14)은 'Let a and b be integers with gcd(a, b) = 1. Then there are infinitely many primes of the form ax + b.' 라고 진술하고, 증명은 이 책의 범위를 넘는다고 적는다. 정리의 진술에는 a 의 범위가 없지만, 1.2.4 소절의 첫머리(p.13)는 a > 1 인 고정된 정수 a, b 와 자연수 x 를 놓고 시작한다. a = 0, b = 1 이면 gcd(0, 1) = 1 이지만 0x + 1 = 1 은 소수가 아니다. 이 항목은 a ≠ 0 인 정수 a(음수를 허락한다)와 정수 x 로 진술하고, 반례 'a = 0, b = 1 에서는 ax + b 꼴의 소수가 없다' 에 a = 0 인 경우를 적는다. 예시 'a = −4, b = 1' 의 소수는 법 4 로 1 과 합동인 소수, 곧 출처가 Proposition 1.2.5 의 증명이 듣지 않는다고 적는 4x + 1 꼴의 소수(p.14)와 같은 대상이다. 확인 질문 '$a = 6$, $b = -1$에서 (1)이 $y = 20$에 대해 주는 소수 가운데 가장 작은 것은 무엇입니까?' 의 6x − 1 꼴의 소수는 출처 연습 1.3(p.19)이 무한히 많음을 증명하라고 하는 대상과 같다."
   - ref: mathlib4-dirichlet
     loc: "Mathlib/NumberTheory/LSeries/PrimesInAP.lean:455, forall_exists_prime_gt_and_zmodEq"
     checked: original

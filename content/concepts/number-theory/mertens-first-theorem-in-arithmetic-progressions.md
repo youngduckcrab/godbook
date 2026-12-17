@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처의 summable_residueClass_non_primes_div(185)는 한 잉여류에 제한한 Λ(n)/n 을 소수가 아닌 n 에서만 남긴 급수가 수렴한다는 보조정리이고, 주석은 이것이 잉여류 위의 폰 망골트 함수의 결과를 등차수열 속의 소수에 대한 결과로 옮기는 데 쓰인다고 적는다. 이 항목의 (2)가 같은 역할을 유한 합의 부등식으로 한다."
   - ref: avigad-morris-dirichlet-character
-    loc: "3.4절 Contemporary proofs of Dirichlet's theorem, main.tex:343–353 (p.19)"
+    loc: "3.4절 Contemporary proofs of Dirichlet's theorem, main.tex:340–353 (p.18)"
     checked: original
-    note: "출처(main.tex:343–353)는 log L(s, χ) 를 소수 위의 급수로 쓴 등식에 χ(m) 의 켤레를 곱해 모든 지표 위에서 더하고 직교 관계로 잉여류를 골라내어, 그 합이 φ(k) 에 m 과 합동인 소수 q 위의 1/q^s 의 합을 곱한 것과 O(1) 만큼 다르다고 적는다. 이 항목은 같은 골라내기를 s = 1 의 유한 합 Λ(n)/n 위에서 하고, log L(s, χ) 대신 4단원과 6단원의 폰 망골트 합의 어림을 쓴다."
+    note: "출처(main.tex:340–353, p.18)는 log L(s, χ) 를 소수 위의 급수로 쓴 등식에 χ(m) 의 켤레를 곱해 모든 지표 위에서 더하고 직교 관계로 잉여류를 골라내어, 그 합이 φ(k) 에 m 과 합동인 소수 q 위의 1/q^s 의 합을 곱한 것과 O(1) 만큼 다르다고 적는다. 이 항목은 같은 골라내기를 s = 1 의 유한 합 Λ(n)/n 위에서 하고, log L(s, χ) 대신 4단원과 6단원의 폰 망골트 합의 어림을 쓴다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 구간 (M, M^2] 의 어림과 무한집합 논법을 따라가 보고 q = 4 의 최대 차와 C(1) 을 다시 계산, set.mm dchrisumn0 주석을 원문으로"

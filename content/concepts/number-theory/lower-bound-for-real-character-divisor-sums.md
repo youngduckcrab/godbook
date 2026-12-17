@@ -11,13 +11,13 @@ requires: [function, real-number-arithmetic, order-properties-of-reals, floor-fu
 proof: full
 sources:
   - ref: metamath-set-mm
-    loc: "set.mm:414542, dchrisum0fno1 (가정 dchrisum0fno1.a 414536–414537, 주석 414538–414540)"
+    loc: "set.mm:414542, dchrisum0fno1 (가정 dchrisum0fno1.a 414537–414538, 주석 414539–414541)"
     checked: original
     note: "출처의 dchrisum0fno1(set.mm:414542)은 약수 합 F 에 대해, 양의 실수 x 에서 값이 Σ_{k=1}^{⌊x⌋} F(k)/√k 인 함수가 O(1) 이라는 가정(dchrisum0fno1.a)에서 모순을 끌어내는 정리이고, 주석은 이 합이 'divergent (i.e. not eventually bounded)' 라 하며 Shapiro 의 책의 Equation 9.4.30(p.383)이라 적는다. Shapiro 의 번호는 set.mm 의 주석이 적는 것이고 확인하지 않았다. 이 항목은 같은 합이 ½ ln x 보다 크다는 아래 어림으로 진술하고, 상수 ½ 은 이 사이트가 정한 것이다."
   - ref: veklych-nonvanishing-real-characters
-    loc: "main.tex:33 (p.2)"
+    loc: "main.tex:30–33 (p.2)"
     checked: original
-    note: "출처(main.tex:33, p.2)는 c_n ≥ 0 이므로 Σ c_n n^{−1/2} 가 n = m² 인 항만의 합 이상이고, c_{m²} ≥ 1 이므로 그것이 1 + 1/2 + 1/3 + ⋯ 이상이라 발산한다고 적는다. 이 항목의 증명이 같은 길이고, 출처의 무한 합 대신 x 까지의 유한 합에서 ln(⌊√x⌋ + 1) 로 어림한다."
+    note: "출처(main.tex:33, p.2)는 c_n ≥ 0 이므로 Σ c_n n^{−1/2} 가 n = m² 인 항만의 합 이상이고, c_{m²} ≥ 1 이므로 그것이 1 + 1/2 + 1/3 + ⋯ 이상이라 발산한다고 적는다. 이 항목의 증명이 같은 길이고, 출처의 무한 합 대신 x 까지의 유한 합에서 ln(⌊√x⌋ + 1) 로 어림한다. 반례 '제곱수가 아닌 n 에서는 r(n) = 0 일 수 있다' 의 r(n) = 0 은 출처(main.tex:30, p.2)가 지수 a 가 홀수일 때 소수 p 의 기여로 0 을 드는 것과 같은 경우이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 아래 한계의 유도와 set.mm·Avigad·Veklych 근거 줄을 확인"

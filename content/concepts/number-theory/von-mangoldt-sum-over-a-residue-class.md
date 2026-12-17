@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, floor-function, su
 proof: full
 sources:
   - ref: mathlib4-dirichlet
-    loc: "Mathlib/NumberTheory/LSeries/PrimesInAP.lean:91 (residueClass), 222 (residueClass_apply), 232 (residueClass_eq); 머리 주석 16–30"
+    loc: "Mathlib/NumberTheory/LSeries/PrimesInAP.lean:91–93 (residueClass), 222 (residueClass_apply), 232 (residueClass_eq); 머리 주석 16–30"
     checked: original
-    note: "PrimesInAP.lean:91 은 n 이 법 q 로 a 이면 Λ(n), 아니면 0 인 함수 ℕ → ℝ 를 residueClass a 로 정하고, 222 의 residueClass_apply 는 a 가 단원일 때 모든 n 에서 그 값이 (φ(q))⁻¹ Σ_χ χ(a⁻¹)χ(n)Λ(n) 이라는 것이며 232 의 residueClass_eq 는 같은 것을 함수의 등식으로 적는다. 머리 주석(16–30)은 증명의 둘째 단계를 'Show that this function can be written as a linear combination of functions of the form χ * Λ (pointwise product) with Dirichlet characters χ mod q' 라 적는다. mathlib 은 χ(a⁻¹) 를 쓰고 이 항목은 χ(a) 의 켤레를 쓴다(직교 관계의 (3)의 꼴). mathlib 은 이 등식을 n 마다 두고 L 급수로 넘어가며, 이 항목은 x 까지 더한 꼴로 진술한다."
+    note: "PrimesInAP.lean:91–93 은 n 이 법 q 로 a 이면 Λ(n), 아니면 0 인 함수 ℕ → ℝ 를 residueClass a 로 정하고, 222 의 residueClass_apply 는 a 가 ZMod q 의 가역원(IsUnit)일 때 모든 n 에서 그 값이 (φ(q))⁻¹ Σ_χ χ(a⁻¹)χ(n)Λ(n) 이라는 것이며 232 의 residueClass_eq 는 같은 것을 함수의 등식으로 적는다. 머리 주석(16–30)은 증명의 둘째 단계를 'Show that this function can be written as a linear combination of functions of the form χ * Λ (pointwise product) with Dirichlet characters χ mod q' 라 적는다. mathlib 은 χ(a⁻¹) 를 쓰고 이 항목은 χ(a) 의 켤레를 쓴다(직교 관계의 (3)의 꼴). mathlib 은 이 등식을 n 마다 두고 L 급수로 넘어가며, 이 항목은 x 까지 더한 꼴로 진술한다."
   - ref: metamath-set-mm
     loc: "set.mm:414620, rpvmasum2"
     checked: original
