@@ -17,7 +17,7 @@ sources:
   - ref: open-logic-project-text
     loc: "Arithmetization of Syntax 장, Substitution 절, Proposition subst-primrec 과 그 증명, Proposition free-for 와 문제, content/incompleteness/arithmetization-syntax/substitution.tex:12–54"
     checked: original
-    note: "(4)는 출처의 Proposition subst-primrec(18–24행)에 해당한다. 출처의 Subst(x, y, z) 는 논리식, 항, 변수의 괴델 수를 이 차례로 받고, 이 항목의 Sb(a, c, b) 는 논리식의 괴델 수, 변수의 기호의 부호, 항의 괴델 수를 받는다. 출처의 증명(26–40행)은 자리를 하나씩 보며 그 자리가 변수의 자유로운 나옴(FreeOcc)이면 항의 괴델 수를 이어 붙이고 아니면 그 기호를 붙이는 원시 재귀 hSubst 이고, FreeOcc 는 앞 절에서 증명 없이(Exercise) 둔 것이다. 이 항목은 원자 논리식에서만 (3)의 바꿔 넣기를 쓰고, 논리식에서는 substitution-of-closed-terms 의 절을 옮긴 값의 경로 재귀로 정한다. 출처는 아무 항이나 대입하므로 항이 변수에 대해 자유로운지의 관계 FreeFor 를 둔다(42–50행, 증명은 'Exercise', 52–54행의 문제가 요구한다). 이 사이트는 닫힌 항만 대입하므로 그 관계가 필요 없다."
+    note: "(4)는 출처의 Proposition subst-primrec(18–24행)에 해당한다. 출처의 Subst(x, y, z) 는 논리식, 항, 변수의 괴델 수를 이 차례로 받고, 이 항목의 Sb(a, c, b) 는 논리식의 괴델 수, 변수의 기호의 부호, 항의 괴델 수를 받는다. 출처의 증명(26–40행)은 자리를 하나씩 보며 그 자리가 변수의 자유로운 나옴(FreeOcc)이면 항의 괴델 수를 이어 붙이고 아니면 그 기호를 붙이는 원시 재귀 hSubst 이고, FreeOcc 는 앞 절에서 증명 없이(Exercise) 둔 것이다. 이 항목은 원자 논리식에서만 (3)의 바꿔 넣기를 쓰고, 논리식에서는 substitution-of-closed-terms 의 절을 옮긴 값의 경로 재귀로 정한다. 출처는 아무 항이나 대입하므로 항이 변수에 대해 자유로운지의 관계 FreeFor 를 둔다(42–50행, 증명은 'Exercise', 52–54행의 문제가 요구한다). 이 사이트는 닫힌 항만 대입하므로 그 관계가 필요 없다. 반례 '논리식 전체에 바꿔 넣기를 쓰면' 이 보이는 '묶인 자리는 바꾸지 않는다'는 점은 출처의 hSubst 가 FreeOcc 인 자리만 바꾸는 것과 같다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 기호의 부호 값, OL Frm 증명의 부호 크기 주장을 원문으로 확인"

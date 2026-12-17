@@ -13,7 +13,7 @@ sources:
   - ref: open-logic-project-text
     loc: "The Normal Form Theorem 절, content/computability/recursive-functions/normal-form.tex:12–44"
     checked: original
-    note: "출처는 원시 재귀 관계 T(e, x, s) 와 원시 재귀 함수 U(s) 가 있어 모든 부분 재귀 함수 f 에 어떤 e 가 있어 모든 x 에서 f(x) 와 U(μs T(e, x, s)) 가 같은 곳에서 정의되고 같은 값이라는 정리를 한 변수 꼴로 진술한다(12–21행). 증명은 'involved' 라 하고 기본 생각만 적는다(23–34행). 이어서 표준형 정리는 어떤 부분 재귀 함수의 정의에도 제한 없는 찾기가 한 번이면 된다는 것을 보여 준다고 적고(36–37행), 정리의 식으로 정한 함수를 φ_e 로 쓰며, 한 부분 재귀 함수에 그런 e 가 여럿, 사실은 무한히 많다고 적는다(39–44행). 이 항목의 (3)은 그 정리를 k자리 부분함수에 대해 진술하고 증명한 것이고, (4)는 '무한히 많다'를 '어떤 수보다도 큰 것이 있다'는 꼴로 증명한 것이다."
+    note: "출처는 원시 재귀 관계 T(e, x, s) 와 원시 재귀 함수 U(s) 가 있어 모든 부분 재귀 함수 f 에 어떤 e 가 있어 모든 x 에서 f(x) 와 U(μs T(e, x, s)) 가 같은 곳에서 정의되고 같은 값이라는 정리를 한 변수 꼴로 진술한다(12–21행). 증명은 'involved' 라 하고 기본 생각만 적는다(23–34행). 이어서 표준형 정리는 어떤 부분 재귀 함수의 정의에도 제한 없는 찾기가 한 번이면 된다는 것을 보여 준다고 적고(36–37행), 정리의 식으로 정한 함수를 φ_e 로 쓰며, 한 부분 재귀 함수에 그런 e 가 여럿, 사실은 무한히 많다고 적는다(39–44행). 이 항목의 (3)은 그 정리를 k자리 부분함수에 대해 진술하고 증명한 것이고, (4)는 '무한히 많다'를 '어떤 수보다도 큰 것이 있다'는 꼴로 증명한 것이다. 예시 '덧셈을 정하는 수' 의 덧셈 표기는 출처의 덧셈 표기 Rec₁[Proj¹₀, Comp_{1,3}[Succ, Proj³₂]](content/computability/recursive-functions/notation-pr-functions.tex:30–43)와 첨자를 1 부터 매기는 것만 다른 같은 표기이다."
   - ref: open-logic-project-text
     loc: "The Normal Form Theorem 절, content/computability/computability-theory/normal-form.tex:27–97"
     checked: original

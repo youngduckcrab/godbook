@@ -12,7 +12,7 @@ sources:
   - ref: open-logic-project-text
     loc: "Coding Computations 절, content/computability/computability-theory/coding-computations.tex:12–44"
     checked: original
-    note: "출처는 어느 계산 모형에서나 계산 가능 함수의 정의를 체계적으로 적고, 주어진 입력에서의 계산의 완전한 기록을 적고, 그것이 바른 기록인지 판정하고, 기록에서 값을 꺼낼 수 있다고 말하고(12–31행), 정의와 기록을 수로 부호화하면 's 가 입력 x 에서 정의 e 의 계산 기록을 부호화한다'는 관계와 '기록 s 의 출력'이라는 함수가 원시 재귀라고 적는다(33–40행). 이 항목은 이 사이트의 표기와 계산 관계에 대해 그 관계와 함수를 정의하고 원시 재귀임을 증명한 것이다. 기록으로는 계산 관계의 형성열을 쓴다."
+    note: "출처는 어느 계산 모형에서나 계산 가능 함수의 정의를 체계적으로 적고, 주어진 입력에서의 계산의 완전한 기록을 적고, 그것이 바른 기록인지 판정하고, 기록에서 값을 꺼낼 수 있다고 말하고(12–31행), 정의와 기록을 수로 부호화하면 's 가 입력 x 에서 정의 e 의 계산 기록을 부호화한다'는 관계와 '기록 s 의 출력'이라는 함수가 원시 재귀라고 적는다(33–40행). 이 항목은 이 사이트의 표기와 계산 관계에 대해 그 관계와 함수를 정의하고 원시 재귀임을 증명한 것이다. 기록으로는 계산 관계의 형성열을 쓴다. 예시 '1 + 1 의 계산 기록' 이 쓰는 덧셈 표기는 출처의 덧셈 표기 Rec₁[Proj¹₀, Comp_{1,3}[Succ, Proj³₂]](content/computability/recursive-functions/notation-pr-functions.tex:30–43)와 첨자를 1 부터 매기는 것만 다른 같은 표기이다."
   - ref: open-logic-project-text
     loc: "The Normal Form Theorem 절, content/computability/computability-theory/normal-form.tex:38–67"
     checked: original

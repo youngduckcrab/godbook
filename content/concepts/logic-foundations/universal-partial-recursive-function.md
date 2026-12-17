@@ -13,11 +13,11 @@ sources:
   - ref: open-logic-project-text
     loc: "The Universal Partial Computable Function 절, content/computability/computability-theory/universal-part-function.tex:12–40"
     checked: original
-    note: "출처는 Un(e, x) 가 부분 계산 가능 함수이고 모든 부분 계산 가능 함수 f 에 어떤 e 가 있어 모든 x 에서 f(x) 와 Un(e, x) 가 같은 곳에서 정의되고 같은 값이라는 정리를 한 변수 꼴로 진술하고(12–21행), 증명으로 Un(e, x) 를 U(μs T(e, x, s)) 로 정의하면 된다고만 적는다(23–26행). 이어서 이것이 부분 계산 가능 함수의 효과적인 열거를 말한다고 설명하고, 여러 인자는 수열의 부호로 다룰 수 있다고 적는다(28–40행). 이 항목은 k자리마다 Univ_k 를 두고 같은 식으로 증명한다. 기호는 출처의 Un 대신 Univ_k 를 쓴다."
+    note: "출처는 Un(e, x) 가 부분 계산 가능 함수이고 모든 부분 계산 가능 함수 f 에 어떤 e 가 있어 모든 x 에서 f(x) 와 Un(e, x) 가 같은 곳에서 정의되고 같은 값이라는 정리를 한 변수 꼴로 진술하고(12–21행), 증명으로 Un(e, x) 를 U(μs T(e, x, s)) 로 정의하면 된다고만 적는다(23–26행). 이어서 이것이 부분 계산 가능 함수의 효과적인 열거를 말한다고 설명하고, 여러 인자는 수열의 부호로 다룰 수 있다고 적는다(28–40행). 이 항목은 k자리마다 Univ_k 를 두고 같은 식으로 증명한다. 기호는 출처의 Un 대신 Univ_k 를 쓴다. 예시 '덧셈과 다음 수 함수를 계산하는 Univ' 의 덧셈 표기는 출처 recursive-functions 장의 덧셈 표기 Rec₁[Proj¹₀, Comp_{1,3}[Succ, Proj³₂]](content/computability/recursive-functions/notation-pr-functions.tex:30–43)와 첨자를 1 부터 매기는 것만 다른 같은 표기이다."
   - ref: open-logic-project-text
     loc: "No Universal Computable Function 절, content/computability/computability-theory/no-universal-function.tex:12–49"
     checked: original
-    note: "출처는 모든 전역 계산 가능 함수 f 에 대해 f(x) = Un′(k, x) 인 k 가 있는 함수 Un′ 은 계산 가능하지 않다는 정리를 d(x) = Un′(x, x) + 1 의 대각선 논법으로 증명하고(16–33행), Un 은 전역이 아니어서 이 논법을 피한다고 설명하며(35–40행), 연습문제로 f(x) 를 Un(x, x) + 1 로 정한 부분함수의 e 에서의 값을 묻는다(43–49행). 확인 질문 '보편 함수를 전역으로 만들 수 있는가?' 는 그 정리와 연습문제와 같은 논법이다."
+    note: "출처는 모든 전역 계산 가능 함수 f 에 대해 f(x) = Un′(k, x) 인 k 가 있는 함수 Un′ 은 계산 가능하지 않다는 정리를 d(x) = Un′(x, x) + 1 의 대각선 논법으로 증명하고(16–33행), Un 은 전역이 아니어서 이 논법을 피한다고 설명하며(35–40행), 연습문제로 f(x) 를 Un(x, x) + 1 로 정한 부분함수의 e 에서의 값을 묻는다(43–49행). 확인 질문 '보편 함수를 전역으로 만들 수 있는가?' 는 그 정리와 연습문제와 같은 논법이다. 반례 'Univ_k 는 전역이 아니다' 의 결론은 출처 35–40행의 'Un … just isn't total' 과 같다."
   - ref: mathlib4-computability
     loc: "Mathlib/Computability/PartrecCode.lean, exists_code(528–530), eval_part(1011–1015)"
     checked: original

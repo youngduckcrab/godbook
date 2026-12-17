@@ -13,11 +13,11 @@ sources:
   - ref: open-logic-project-text
     loc: "Rice's Theorem 절, Theorem (Rice's Theorem)과 따름정리, content/computability/computability-theory/rice-theorem.tex:23–124"
     checked: original
-    note: "출처는 C 가 부분 계산 가능 함수의 집합이고 A = {n : φ_n ∈ C} 가 계산 가능하면 C 는 공집합이거나 부분 계산 가능 함수 전체라는 정리를 진술한다(23–28행). 같은 함수를 계산하는 두 첨자가 함께 들거나 함께 들지 않는 집합을 'index set' 이라 하고, 정리의 A 가 그런 집합이며 거꾸로 index set 은 그 첨자들이 계산하는 함수의 집합 C 로 A = {n : φ_n ∈ C} 꼴이라고 적는다(30–35행). 증명은 어디서도 정의되지 않는 함수 f 가 C 에 들지 않는다고 놓고(아니면 C 와 그 여집합을 바꾼다), g ∈ C 로 h(x, y) 를 Proj²₀(g(y), Un(x, x)) 로 만들어 s-m-n 정리의 s 로 x ∈ K 인 것과 s(e, x) ∈ A 인 것이 같게 한다(53–107행). 따름정리는 17 이 값으로 나오는 것, 상수인 것, 전역인 것, 정의된 곳에서 순증가하는 것의 첨자 집합이 결정가능하지 않다고 하고 모두 자명하지 않은 index set 이라고만 증명한다(111–124행). 이 항목의 (1)은 출처의 정리에 그 역(자명한 C 이면 결정가능)을 더한 것이고, (2)가 index set 의 설명, (4)의 (i), (iii)이 따름정리의 셋째, 첫째이다. 출처의 첨자 0 의 사영 Proj²₀ 은 이 사이트의 Proj^2_1 이다."
+    note: "출처는 C 가 부분 계산 가능 함수의 집합이고 A = {n : φ_n ∈ C} 가 계산 가능하면 C 는 공집합이거나 부분 계산 가능 함수 전체라는 정리를 진술한다(23–28행). 같은 함수를 계산하는 두 첨자가 함께 들거나 함께 들지 않는 집합을 'index set' 이라 하고, 정리의 A 가 그런 집합이며 거꾸로 index set 은 그 첨자들이 계산하는 함수의 집합 C 로 A = {n : φ_n ∈ C} 꼴이라고 적는다(30–35행). 증명은 어디서도 정의되지 않는 함수 f 가 C 에 들지 않는다고 놓고(아니면 C 와 그 여집합을 바꾼다), g ∈ C 로 h(x, y) 를 Proj²₀(g(y), Un(x, x)) 로 만들어 s-m-n 정리의 s 로 x ∈ K 인 것과 s(e, x) ∈ A 인 것이 같게 한다(53–107행). 따름정리는 17 이 값으로 나오는 것, 상수인 것, 전역인 것, 정의된 곳에서 순증가하는 것의 첨자 집합이 결정가능하지 않다고 하고 모두 자명하지 않은 index set 이라고만 증명한다(111–124행). 이 항목의 (1)은 출처의 정리에 그 역(자명한 C 이면 결정가능)을 더한 것이고, (2)가 index set 의 설명, (4)의 (i), (iii)이 따름정리의 셋째, 첫째이다. 출처의 첨자 0 의 사영 Proj²₀ 은 이 사이트의 Proj^2_1 이다. 출처의 설명(37–51행)은 '입력 0 에서 멈추는가', '어디선가 멈추는가' 같은 물음도 결정할 수 없다고 적는데, (4)의 (ii)와 (iv)가 같은 물음이다. 반례 '1자리 표기인 수 전체'는 출처 30–35행의 index set 이 아닌 집합의 예이다."
   - ref: open-logic-project-text
     loc: "Totality is Undecidable 절, Proposition prop:total, content/computability/computability-theory/total.tex:12–52"
     checked: original
-    note: "출처는 전역인 함수의 첨자 전체 Tot 이 계산 가능하지 않다는 명제를, x ∈ K 이면 0 이고 아니면 정의되지 않는 h(x, y) 에 s-m-n 정리를 써서 K 를 Tot 으로 옮기는 것으로 증명한다(19–52행). 이 항목의 (4)(i)이 그 명제이고, 라이스 정리의 증명이 이 논법을 C 에 드는 아무 함수 g 로 넓힌 것이라고 출처가 rice-theorem.tex 의 12–18행에서 적는다."
+    note: "출처는 전역인 함수의 첨자 전체 Tot 이 계산 가능하지 않다는 명제를, x ∈ K 이면 0 이고 아니면 정의되지 않는 h(x, y) 에 s-m-n 정리를 써서 K 를 Tot 으로 옮기는 것으로 증명한다(19–52행). 이 항목의 (4)(i)이 그 명제이고, 라이스 정리의 증명이 이 논법을 C 에 드는 아무 함수 g 로 넓힌 것이라고 출처가 rice-theorem.tex 의 12–18행에서 적는다. 예시 '전역성의 경우에 정지 집합을 옮기는 σ' 는 출처의 k(x) 와 같은 발상이고, 출처의 h 가 상수 0 을 주는 곳에서 예시는 Succ 를 쓴다."
   - ref: open-logic-project-text
     loc: "Properties of Reducibility 절, content/computability/computability-theory/prop-reduce.tex:68–71"
     checked: original

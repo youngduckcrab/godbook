@@ -16,7 +16,7 @@ sources:
   - ref: carneiro-formalizing-computability
     loc: "5.1 Codes for functions, 11쪽"
     checked: original
-    note: "출처는 코드의 뜻을 '평가' 함수 eval : code → ℕ →. ℕ 로 정의해 보이고(11쪽), find′ f (a, m) = (μn. f(a, n + m) = 0) + m 이 find 와 같은 함수족을 준다고 적는다. 이 항목의 (3)은 출처의 'f 가 부분 재귀 함수이면 f = eval f̂ 인 코드가 있다'에 쓰이는 평가와 표기의 뜻이 일치한다는 것을, 이 사이트의 여러 변수 표기에 대해 진술한 것이다."
+    note: "출처는 코드의 뜻을 '평가' 함수 eval : code → ℕ →. ℕ 로 정의해 보이고(11쪽), find′ f (a, m) = (μn. f(a, n + m) = 0) + m 이 find 와 같은 함수족을 준다고 적는다. 출처는 'f 가 부분 재귀 함수인 것은 정확히 f = eval f̂ 인 코드 f̂ 가 있을 때'라는 동치를 평가의 정의에서 바로 따르는 것으로 적는다(11쪽). 이 항목의 (3)은 그 동치에 쓰이는 평가와 표기의 뜻이 일치한다는 것을, 이 사이트의 여러 변수 표기에 대해 진술한 것이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 출처 줄 범위와 표준형 증명 스케치의 위치, 0자리 Zero 의 표기를 확인"
