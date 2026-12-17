@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra
 status: in-progress
 planned_units:
   - 계산 가능 열거 집합과 정지 문제
-  - 𝖰 와 표현가능성
   - 대각화 보조정리와 불완전성
   - 결정 불가능성
 ---
