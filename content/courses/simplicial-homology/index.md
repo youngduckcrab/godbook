@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, riemann-integral, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, complex-linear-algebra, modules-over-euclidean-domains, representation-theory-of-finite-groups, combinatorics-and-graphs]
 status: in-progress
 planned_units:
-  - 사슬과 호몰로지
   - 0차·1차 호몰로지와 뿔
   - 스미스 표준형으로 계산하기
   - 사슬 복합체와 단체 사상
