@@ -6,9 +6,7 @@ level: undergrad
 order: 22
 track: 해석
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, series-and-power-series, improper-integrals, analytic-number-theory-intro, number-theory-3, complex-numbers, polynomials-fields-and-galois, combinatorics-and-graphs, discrete-probability]
-status: in-progress
-planned_units:
-  - 응용과 비교
+status: complete
 ---
 
 공정한 동전을 $100$번 던지면 앞면이 정확히 $50$번 나올 확률은 얼마일까요? 이항계수로 정확한 값을 쓸 수는 있지만, 그 수가 대략 얼마인지, 던지는 횟수가 늘면 어떻게 줄어드는지는 이항계수의 식만 보아서는 알 수 없습니다. 이 강의는 이런 물음에 상수를 밝힌 부등식과 극한으로 답합니다. 앞면이 정확히 반 나올 확률은 대략 $1/\sqrt{n\pi}$이고($2n$번 던질 때), 더 일반적으로 이항분포의 확률들은 하나의 종 모양 곡선, 곧 표준정규 밀도함수로 어림됩니다. 이것이 드무아브르–라플라스 정리입니다. 복소수 강의의 [[de-moivre-formula|드무아브르 공식]]과는 다른 정리입니다.
