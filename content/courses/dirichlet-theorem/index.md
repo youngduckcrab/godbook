@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, analytic-number-theory-intro, abstract-algebra, combinatorics-and-graphs, group-actions-and-sylow, group-theory-2, analysis-intro, linear-algebra, complex-linear-algebra, riemann-integral, improper-integrals, series-and-power-series, fourier-series, complex-numbers, polynomials-fields-and-galois, representation-theory-of-finite-groups]
 status: in-progress
 planned_units:
-  - 실수값이 아닌 지표에서 L(1, χ) ≠ 0
   - 실 지표에서 L(1, χ) ≠ 0
   - 등차수열 속의 소수
 ---
