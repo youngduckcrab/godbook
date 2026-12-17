@@ -1,7 +1,7 @@
 ---
 title: L(1, χ)
 title_en: The Value L(1, χ)
-aliases: [디리클레 L 값, 디리클레 지표의 급수, χ(n)/n 의 급수, L-value at 1, L(1, chi)]
+aliases: [디리클레 L 값, 디리클레 지표의 급수, χ(n)/n 의 급수, L-value at 1, "L(1, chi)"]
 kind: theorem
 field: number-theory
 msc: ["11M06", "40A05"]

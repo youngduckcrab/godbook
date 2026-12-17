@@ -5,10 +5,9 @@ summary: 첫째 항과 공차가 서로소인 등차수열에 소수가 무한�
 level: undergrad
 order: 25
 track: 대수
-requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, analytic-number-theory-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, analysis-intro, linear-algebra, complex-linear-algebra, riemann-integral, improper-integrals, series-and-power-series, complex-numbers, polynomials-fields-and-galois, representation-theory-of-finite-groups]
+requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, analytic-number-theory-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, analysis-intro, linear-algebra, complex-linear-algebra, riemann-integral, improper-integrals, series-and-power-series, fourier-series, complex-numbers, polynomials-fields-and-galois, representation-theory-of-finite-groups]
 status: in-progress
 planned_units:
-  - 지표 급수의 꼬리와 L(1, χ)
   - 지표와 폰 망골트 함수의 합
   - 실수값이 아닌 지표에서 L(1, χ) ≠ 0
   - 실 지표에서 L(1, χ) ≠ 0
