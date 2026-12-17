@@ -5,7 +5,7 @@ summary: 정수를 꼭짓점으로 하는 유한 단체 복합체에서 시작�
 level: undergrad
 order: 23
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, riemann-integral, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, complex-linear-algebra, modules-over-euclidean-domains, representation-theory-of-finite-groups, combinatorics-and-graphs]
+requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, riemann-integral, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, ring-theory-2, linear-algebra-4, complex-linear-algebra, modules-over-euclidean-domains, representation-theory-of-finite-groups, combinatorics-and-graphs]
 status: in-progress
 planned_units:
   - 0차·1차 호몰로지와 뿔
