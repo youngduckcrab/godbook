@@ -153,7 +153,10 @@ const closure = (id, seen = new Set()) => {
   for (const r of ids.get(id)?.data.requires ?? []) if (!seen.has(r)) { seen.add(r); closure(r, seen); }
   return seen;
 };
+const BLOCK_NAMES = new Set(['statement', 'english', 'idea', 'hint', 'proof', 'example', 'counterexample', 'remark', 'check', 'exercise', 'solution']);
 function lintBody(file, body, requires, self) {
+  // src/plugins/remark-blocks.mjs 가 모르는 블록 이름(예: :::answer, :::hints)은 상자가 되지 않고, 안에 든 ::: 가 바깥 블록을 닫아 화면에 ":::" 가 남는다.
+  for (const m of body.matchAll(/^:::([a-z]+)/gm)) if (!BLOCK_NAMES.has(m[1])) err(file, `알 수 없는 블록 :::${m[1]} (쓸 수 있는 것: ${[...BLOCK_NAMES].join(', ')})`);
   // 번호 목록의 항목 안에 줄 수식($$)을 들여쓰지 않고 쓰면 목록이 거기서 끊겨 뒤 번호가 한 문단에 글자로 붙어 보인다.
   {
     const lines = body.split('\n');

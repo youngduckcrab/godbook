@@ -53,9 +53,20 @@ $$
    이다. 둘째 급수도 수렴한다.
 2. ($\Phi$의 급수) 모든 실수 $x$에서 $k$에서의 값이 $(-1)^k w_k(x)$인 0부터 번호가 붙은 수열의 급수는 수렴하고
    $$
-   \Phi(x) = \frac{1}{2} + \frac{1}{\sqrt{2\pi}}\sum_{k=0}^{\infty}(-1)^k w_k(x)
+   \begin{aligned}
+   \Phi(x) &= \frac{1}{2} \\
+   &\quad + \frac{1}{\sqrt{2\pi}}\sum_{k=0}^{\infty}(-1)^k w_k(x)
+   \end{aligned}
    $$
-   이다. 곧 $\Phi(x) = 1/2 + (1/\sqrt{2\pi})\sum_{k=0}^{\infty}(-1)^k x^{2k+1}/\bigl(2^k k!(2k + 1)\bigr)$이다.
+   이다. 곧
+   $$
+   \begin{aligned}
+   \Phi(x) &= 1/2 \\
+   &\quad + (1/\sqrt{2\pi})\sum_{k=0}^{\infty}(-1)^k \\
+   &\qquad x^{2k+1}/\bigl(2^k k!(2k + 1)\bigr)
+   \end{aligned}
+   $$
+   이다.
 3. (부분합의 어림) $0 \le x$이고 $x^2 \le 6$이라 하자. 그러면 $0$ 이상인 모든 정수 $k$에서 $0 \le w_{k+1}(x) \le w_k(x)$이고, $0$ 이상인 모든 정수 $N$에서 $\Phi(x)$는 $A_N(x)$와 $A_{N+1}(x)$ 사이에 있다. 곧 $N$이 짝수이면 $A_{N+1}(x) \le \Phi(x) \le A_N(x)$이고, $N$이 홀수이면 $A_N(x) \le \Phi(x) \le A_{N+1}(x)$이다. 따라서
    $$
    |\Phi(x) - A_N(x)| \le \frac{w_{N+1}(x)}{\sqrt{2\pi}}
