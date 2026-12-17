@@ -1,0 +1,10 @@
+type: paper
+authors: [Jeremy Avigad, Rebecca Morris]
+title: "The concept of \"character\" in Dirichlet's theorem on primes in an arithmetic progression"
+edition: arXiv:1209.3657v3
+year: 2013
+url: https://arxiv.org/abs/1209.3657
+arxiv: "1209.3657"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "디리클레 정리의 증명에서 '지표' 개념이 어떻게 자리 잡았는지를 다룬 역사 논문이다(arXiv 분류 math.HO). arXiv 초록 쪽에 따르면 v1(2012-09-17), v2(2013-06-10), v3(2013-06-26) 이 있고 이 사이트는 v3 을 쓴다. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 역사와 용어의 출처를 인용하는 데만 쓴다. PDF 는 66쪽이고 각 쪽 아래의 번호가 PDF 쪽 번호와 같다. LaTeX 원본(main.tex)의 줄 번호로 위치를 적을 수 있다."

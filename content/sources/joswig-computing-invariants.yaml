@@ -1,0 +1,10 @@
+type: paper
+authors: [Michael Joswig]
+title: Computing Invariants of Simplicial Manifolds
+edition: arXiv:math/0401176v1
+year: 2004
+url: https://arxiv.org/abs/math/0401176
+arxiv: "math/0401176"
+access: open
+license: arXiv assumed-1991-2003
+note: "단체 복합체와 단체 다양체의 위상 불변량을 계산하는 알고리즘을 개관하는 글이다. arXiv 초록 쪽에 따르면 2004년 1월 15일에 제출되었고, 라이선스 표시는 arXiv 의 'assumed-1991-2003'(비독점 배포 허락으로 본다)이며 Creative Commons 라이선스는 아니다. 이 사이트는 문장을 옮겨 싣지 않고 정의와 계산의 길을 인용하는 데만 쓴다. 꼭짓점 집합을 [n] 으로 두고 면을 증가하는 차례로 적는 방식으로 사슬군과 경계를 정의한다. 기준은 arXiv 에서 받은 LaTeX 원본(invariants-body.tex)이고 loc 은 '절 제목, invariants-body.tex:<줄>' 꼴로 적는다."

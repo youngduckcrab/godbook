@@ -1,0 +1,10 @@
+type: paper
+authors: [Sanjay Mishra]
+title: Simplicial Homology Groups
+edition: arXiv:2511.03326v1
+year: 2025
+url: https://arxiv.org/abs/2511.03326
+arxiv: "2511.03326"
+access: open
+license: CC BY 4.0
+note: "유한 단체 복합체의 단체 호몰로지를 소개하는 해설 글이다. arXiv 초록 쪽에 따르면 2025년 11월 5일에 제출된 v1 하나가 있고 라이선스는 CC BY 4.0 이다. 이 사이트는 arXiv 에서 받은 LaTeX 원본 5HomologyGroups.tex(1962줄)와 PDF(31쪽)를 기준으로 삼는다. 절과 정의·정리에 번호가 없어 loc 은 '절 제목, 블록 이름, 5HomologyGroups.tex:<줄>' 꼴로 적는다. 기하적 단체 복합체는 앞 장에서 정의한 것으로 가정하고 이 글 안에서는 정의하지 않는다."
