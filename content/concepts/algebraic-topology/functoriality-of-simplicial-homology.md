@@ -11,9 +11,9 @@ summary: "항등 단체 사상은 항등 사슬 사상을, 단체 사상의 합�
 requires: [function, function-composition, inverse-function, image-and-preimage, module, module-homomorphism, free-module-on-a-finite-set, euclidean-domain, torsion-free-finitely-generated-module-is-free, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, ordered-simplex-symbol, simplicial-map, chain-group, boundary-map, simplicial-homology, homology-of-small-complexes, betti-numbers-and-torsion-coefficients, euler-characteristic-of-a-complex, chain-map-and-induced-map, chain-map-of-a-simplicial-map]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.5 Homomorphisms Induced by Simplicial Maps 소절, Theorem 4.1.18, p. 63 (postol.txt:3226–3230); 4.1.6 Topological Invariance 소절, p. 64 (postol.txt:3257)"
+    loc: "4.1.5 Homomorphisms Induced by Simplicial Maps 소절, Theorem 4.1.18, p. 63 (postol.txt:3226–3230); 4.1.6 Topological Invariance 소절, p. 64 (postol.txt:3253–3257); 4.1.7 소절, Theorem 4.1.32 뒤 문단, p. 69 (postol.txt:3484–3486)"
     checked: original
-    note: "출처 Theorem 4.1.18 은 항등 단체 사상 i : K → K 의 i∗ 가 모든 p 에서 항등 준동형이고, 단체 사상 f : K → L, g : L → M 에서 (gf)∗ = g∗f∗ 라고 진술하며, 이것이 호몰로지를 함자로 만든다고 적는다(3226–3230). 이 항목의 (1)과 (2)이고, 출처의 f∗ 는 이 항목의 H_p(f#) 이다. 4.1.6 소절은 역사상을 갖는 단체 사상이 있는 두 단체 복합체는 같은 호몰로지 군을 갖는다는 것을 이미 안다고 적는다(3257). 이 항목의 (3)이다."
+    note: "출처 Theorem 4.1.18 은 항등 단체 사상 i : K → K 의 i∗ 가 모든 p 에서 항등 준동형이고, 단체 사상 f : K → L, g : L → M 에서 (gf)∗ = g∗f∗ 라고 진술하며, 이것이 호몰로지를 함자로 만든다고 적는다(3226–3230). 이 항목의 (1)과 (2)이고, 출처의 f∗ 는 이 항목의 H_p(f#) 이다. 4.1.6 소절은 역사상을 갖는 단체 사상이 있는 두 단체 복합체는 같은 호몰로지 군을 갖는다는 것을 이미 안다고 적는다(3257). 이 항목의 (3)이다. 같은 소절 첫머리는 호몰로지 군이 같다고 해서 두 공간이 위상동형인 것은 아니라고 적고(3253–3256), 반례 '호몰로지가 같아도 동형이 아닌 두 복합체' 가 같은 방향의 주의이다. 4.1.7 소절은 대척 사상의 차수를 설명하며 ℝ^{n+1} 의 좌표 하나에 −1 을 곱하는 반사의 차수가 −1 이라고 적는다(3484–3486). 예시 '삼각형의 둘레를 돌리는 사상과 뒤집는 사상' 에서 뒤집는 사상이 1번째 호몰로지에 −1 배를 유도하는 것이 같은 발상이다."
   - ref: robins-algebraic-topology
     loc: "Basic properties of homology groups 소절, arxiv_version.tex:460–462"
     checked: original

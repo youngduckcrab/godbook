@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Theorem 4.1.36 은 β_p = rank(H_p(K)/T_p(K)) 로 두고 χ(K) = Σ(−1)^p β_p 라고 진술하며, 바로 앞 문장에서 Munkres 가 이것을 증명한다고만 적는다. 증명은 출처에 없다. 이 항목의 (1)의 D = ℤ 인 경우가 이 진술이다."
   - ref: robins-algebraic-topology
-    loc: "Basic properties of homology groups 소절, arxiv_version.tex:474"
+    loc: "Basic properties of homology groups 소절, arxiv_version.tex:474; Smith normal form for homology 소절, arxiv_version.tex:878–882"
     checked: original
-    note: "출처는 Euler-Poincaré theorem 이라는 이름으로 베티 수의 교대합이 오일러 지표와 같다고 적고 Munkres 를 가리킨다. 증명은 출처에 없다."
+    note: "출처는 Euler-Poincaré theorem 이라는 이름으로 베티 수의 교대합이 오일러 지표와 같다고 적고 Munkres 를 가리킨다. 증명은 출처에 없다. Smith normal form for homology 소절은 k-단체의 개수 m_k 와 경계 행렬의 스미스 표준형의 영이 아닌 대각성분의 개수 l_k 로 베티 수를 m_k − l_k − l_{k+1} 이라고 적는다(878–882). 이 셈을 k 에 대해 교대로 더하면 l_k 가 지워지므로, 이 항목의 (4)의 단체의 개수와 베티 수 사이의 등식과 같은 셈이다."
 status: reviewed
 added: 2026-12-17
 updated: 2026-12-17

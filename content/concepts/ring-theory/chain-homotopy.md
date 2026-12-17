@@ -10,9 +10,9 @@ summary: 두 사슬 사상 f, g 에 대하여 g_p − f_p = ∂_{p+1}∘h_p + h_
 requires: [function, module, module-homomorphism, quotient-module, chain-complex, chain-map-and-induced-map]
 sources:
   - ref: stacks-project-homology
-    loc: "Complexes 절(Section 010V): 호모토피의 정의, homology.tex:2832–2843; Lemma 010W, 2847–2865; Definition 010X, 2872–2883; Lemma 0110, 2951–2965"
+    loc: "Complexes 절(Section 010V): 호모토피의 정의, homology.tex:2832–2843; Lemma 010W, 2847–2865; Definition 010X, 2872–2883; Definition 010Z, 2936–2948; Lemma 0110, 2951–2965"
     checked: original
-    note: "출처는 사슬 복합체의 두 사상 f, g 사이의 호모토피를 사상 h_i : A_i → B_{i+1} 의 족으로서 모든 i 에서 f_i − g_i = d_{i+1} ∘ h_i + h_{i−1} ∘ d_i 인 것으로 정의한다(2832–2843). 이 항목의 'f 에서 g 로의 사슬 호모토피' 는 등식의 왼쪽이 g_p − f_p 이므로, 출처의 'f 와 g 사이의 호모토피' 는 이 항목에서 g 에서 f 로의 사슬 호모토피이다. Lemma 010W 는 h 가 f 와 g 사이의 호모토피이면 c_{i+1} ∘ h_i ∘ a_i 가 c ∘ f ∘ a 와 c ∘ g ∘ a 사이의 호모토피라고 진술하고 증명을 생략한다(2847–2865). 이 항목의 (3)이다. Definition 010X 는 b ∘ a 가 id_A 와, a ∘ b 가 id_B 와 호모토픽인 b 가 있는 a 를 homotopy equivalence 라 부른다(2872–2883). Lemma 0110 은 (1) 호모토픽인 두 사상이 같은 H_i 를 유도하고 (2) homotopy equivalence 는 quasi-isomorphism(모든 H_i 가 동형)이라고 진술하고 증명을 생략한다(2951–2965). 이 항목의 (1)과 (5)이다."
+    note: "출처는 사슬 복합체의 두 사상 f, g 사이의 호모토피를 사상 h_i : A_i → B_{i+1} 의 족으로서 모든 i 에서 f_i − g_i = d_{i+1} ∘ h_i + h_{i−1} ∘ d_i 인 것으로 정의한다(2832–2843). 이 항목의 'f 에서 g 로의 사슬 호모토피' 는 등식의 왼쪽이 g_p − f_p 이므로, 출처의 'f 와 g 사이의 호모토피' 는 이 항목에서 g 에서 f 로의 사슬 호모토피이다. Lemma 010W 는 h 가 f 와 g 사이의 호모토피이면 c_{i+1} ∘ h_i ∘ a_i 가 c ∘ f ∘ a 와 c ∘ g ∘ a 사이의 호모토피라고 진술하고 증명을 생략한다(2847–2865). 이 항목의 (3)이다. Definition 010X 는 b ∘ a 가 id_A 와, a ∘ b 가 id_B 와 호모토픽인 b 가 있는 a 를 homotopy equivalence 라 부른다(2872–2883). Lemma 0110 은 (1) 호모토픽인 두 사상이 같은 H_i 를 유도하고 (2) homotopy equivalence 는 quasi-isomorphism(모든 H_i 가 동형)이라고 진술하고 증명을 생략한다(2951–2965). 이 항목의 (1)과 (5)이다. Definition 010Z 는 모든 H_i 가 영인 사슬 복합체를 acyclic 이라 부르며(2936–2948), 반례 '호몰로지가 모두 영가군이지만 항등 사상이 영 사슬 사상과 사슬 호모토픽이 아닌 사슬 복합체' 의 사슬 복합체가 그 뜻에서 acyclic 이다."
   - ref: postol-algebraic-topology-for-data-scientists
     loc: "4.1.5 절, Definition 4.1.21, Theorem 4.1.19, p. 64; 8.1 절, Example 8.1.2, p. 161"
     checked: original

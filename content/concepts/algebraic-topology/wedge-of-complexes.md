@@ -16,7 +16,7 @@ sources:
   - ref: postol-algebraic-topology-for-data-scientists
     loc: "8.3 Cup Products 절, Definition 8.3.3, Example 8.3.1, Example 8.3.2, p. 175 (postol.txt:8722–8738); 9.7.1 Products and One Point Union of Spaces 소절, p. 209 (postol.txt:10460–10463)"
     checked: original
-    note: "출처 Definition 8.3.3 은 두 위상공간 X, Y 의 쐐기곱(wedge product) X ∨ Y 를 'the union of X and Y with one point in common' 으로 정의하고(8722–8723), Example 8.3.1 은 S¹ ∨ S¹ 이 8자 모양이라 한다(8724). Example 8.3.2 는 속이 빈 사면체에 삼각형 둘을 붙인 것(S¹ ∨ S¹ ∨ S²)의 호몰로지군과 코호몰로지군이 원환면의 것과 같다고 적는다(8725–8738). 9.7.1 소절은 x₀ ∈ X 와 y₀ ∈ Y 를 같게 놓은 한 점 합 X ∨ Y 에 대하여 n > 0 이면 H_n(X ∨ Y) ≅ H_n(X) ⊕ H_n(Y) 이고, 마이어–비토리스 완전열을 쓸 수 있다고 적는다(10460–10463). 아래 예시의 8자 모양 복합체가 Example 8.3.1 과, 확인 질문 '속이 빈 사면체 모양에 삼각형의 둘레 둘을 한 꼭짓점에서 붙이면 호몰로지는 무엇인가?' 의 복합체가 Example 8.3.2 의 그림과 같은 모양이다. 출처는 공간을 다루고, 이 항목은 단체 복합체를 다룬다."
+    note: "출처 Definition 8.3.3 은 두 위상공간 X, Y 의 쐐기곱(wedge product) X ∨ Y 를 'the union of X and Y with one point in common' 으로 정의하고(8722–8723), Example 8.3.1 은 S¹ ∨ S¹ 이 8자 모양이라 한다(8724). Example 8.3.2 는 속이 빈 사면체에 삼각형 둘을 붙인 것(S¹ ∨ S¹ ∨ S²)의 호몰로지군과 코호몰로지군이 원환면의 것과 같다고 적는다(8725–8738). 9.7.1 소절은 x₀ ∈ X 와 y₀ ∈ Y 를 같게 놓은 한 점 합 X ∨ Y 에 대하여 n > 0 이면 H_n(X ∨ Y) ≅ H_n(X) ⊕ H_n(Y) 이고, 마이어–비토리스 완전열을 쓸 수 있다고 적는다(10460–10463). 예시 '8자 모양 복합체: 삼각형의 둘레 둘을 꼭짓점 하나에서 붙이기' 의 복합체가 Example 8.3.1 과, 확인 질문 '속이 빈 사면체 모양에 삼각형의 둘레 둘을 한 꼭짓점에서 붙이면 호몰로지는 무엇인가?' 의 복합체가 Example 8.3.2 의 그림과 같은 모양이다. 출처는 공간을 다루고, 이 항목은 단체 복합체를 다룬다."
 proof: full
 status: reviewed
 added: 2026-12-17

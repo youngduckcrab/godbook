@@ -10,9 +10,9 @@ summary: "단체 복합체의 오일러 지표는 p-단체의 개수에 (−1)^p
 requires: [abstract-simplicial-complex, subcomplex-and-skeleton, disjoint-union-count, simplicial-complex-examples, even-and-odd, prime-power-divisors, finite-sums-in-a-ring, binomial-coefficient, binomial-coefficient-identities]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.7 Application: Maps of Spheres and Fixed Point Theorems, and Euler Number 소절, Definition 4.1.33, p.69 (postol.txt:3515–3519)"
+    loc: "4.1.7 Application: Maps of Spheres and Fixed Point Theorems, and Euler Number 소절, Definition 4.1.33, p.69 (postol.txt:3515–3519); Theorem 4.1.36 뒤 문단, p.69 (postol.txt:3525–3527); 4.1.2 Homology Groups 소절, Example 4.1.4, Example 4.1.5, p.57 (postol.txt:2847–2860)"
     checked: original
-    note: "출처 Definition 4.1.33 은 유한 복합체 K 의 오일러 지표 χ(K) 를 (−1)^p rank(C_p(K)) 의 합으로 정의하고, 2차원이면 꼭짓점의 수 − 변의 수 + 면의 수라고 적는다. 사슬군의 자유 계수는 p-단체의 개수이므로 이 항목의 정의와 같은 수이다. 이 항목은 기호를 두지 않고, 합의 범위를 0 부터 |V(K)| − 1 까지로 정한다."
+    note: "출처 Definition 4.1.33 은 유한 복합체 K 의 오일러 지표 χ(K) 를 (−1)^p rank(C_p(K)) 의 합으로 정의하고, 2차원이면 꼭짓점의 수 − 변의 수 + 면의 수라고 적는다. 사슬군의 자유 계수는 p-단체의 개수이므로 이 항목의 정의와 같은 수이다. 이 항목은 기호를 두지 않고, 합의 범위를 0 부터 |V(K)| − 1 까지로 정한다. Theorem 4.1.36 뒤 문단은 X = S² 이면 β_0 = β_2 = 1, β_1 = 0 이므로 χ(X) = 2 라고 적고, 확인 질문 '$\\{0, 1, 2, 3\\}$ 위의 단체의 둘레의 오일러 지표는?' 의 값이 같은 2 이다. 예시 '대각선으로 나눈 정사각형과 그 둘레' 의 두 복합체는 Example 4.1.5 의 대각선을 그은 꽉 찬 정사각형과 Example 4.1.4 의 정사각형의 둘레와 같은 모양이다. 출처의 두 예는 호몰로지를 계산한다."
   - ref: robins-algebraic-topology
     loc: "Basic properties of homology groups 소절, arxiv_version.tex:471–473, 480–484"
     checked: original

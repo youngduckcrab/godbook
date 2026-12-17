@@ -11,13 +11,13 @@ summary: "정사각형의 둘레, 대각선으로 나눈 정사각형, 꼭짓점
 requires: [abstract-simplicial-complex, field, simplicial-complex-examples, direct-sum-of-modules, structure-theorem-invariant-factor-form, elementary-matrix-over-a-ring, equivalent-matrices, smith-normal-form, boundary-map, boundary-matrix, homology-vanishes-above-dimension, homology-as-a-cokernel, betti-numbers-and-torsion-coefficients, homology-with-field-coefficients, euler-characteristic-of-a-complex, euler-poincare-formula]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.2 Homology Groups 소절, Example 4.1.4와 Example 4.1.5, p.57 (postol.txt:2847–2862); 4.1.7 소절, Theorem 4.1.36 뒤 문단, p.69 (postol.txt:3526–3527)"
+    loc: "4.1.2 Homology Groups 소절, Example 4.1.4와 Example 4.1.5, p.57 (postol.txt:2847–2860); 4.1.7 소절, Theorem 4.1.36 뒤 문단, p.69 (postol.txt:3526–3527)"
     checked: original
     note: "출처 Example 4.1.4 는 정사각형의 둘레에서 1-순환을 변의 계수의 연립방정식으로 구해 H_1 = Z_1 ≅ ℤ 를 얻고, Example 4.1.5 는 대각선 변을 더한 꽉 찬 정사각형에서 Z_1 의 기저 둘이 두 삼각형의 경계임을 보여 H_1 = 0 과 H_2 = 0 을 얻는다. 이 항목의 (2), (3)이 같은 두 복합체이고, 같은 결과를 경계 행렬의 스미스 표준형으로 얻는다. Theorem 4.1.36 뒤 문단은 X = S² 이면 β_0 = β_2 = 1, β_1 = 0 이고 χ(X) = 2 라고 적는데, 이 항목의 (4)의 E 의 베티 수와 오일러 지표가 같은 값이다."
   - ref: mishra-simplicial-homology
-    loc: "Example 'Homology Group of Boundary of Square', 5HomologyGroups.tex:1474–1580; Example 'Homology Group of Triangulated Boundary of Square', 5HomologyGroups.tex:1582–1743; Example '2-Cycle', 5HomologyGroups.tex:1147–1191"
+    loc: "Example 'Homology Group of Boundary of Square', 5HomologyGroups.tex:1474–1580; Example 'Homology Group of Triangulated Boundary of Square', 5HomologyGroups.tex:1582–1743; Example '2-Cycle', 5HomologyGroups.tex:1147–1191; Example '2-Boundaries of a Tetrahedron', 5HomologyGroups.tex:1227–1249"
     checked: original
-    note: "출처 'Homology Group of Boundary of Square' 는 정사각형의 둘레의 호몰로지를, 'Homology Group of Triangulated Boundary of Square' 는 대각선으로 나눈 정사각형의 호몰로지를 계산한다. 뒤의 것의 Step 3(1737–1742)은 ker ∂_1 과 im ∂_2 의 rank 가 둘 다 2 라는 것에서 H_1(K) ≅ 0 이라고 결론짓는다. rank 가 같은 것만으로는 몫에 꼬임이 남을 수 있으므로(ℤ 안의 2ℤ), 이 항목의 (3)은 [∂_2] 의 스미스 표준형의 대각성분이 1 이라는 것으로 이 결론을 얻는다. '2-Cycle' 은 사면체의 네 삼각형으로 만든 2-사슬 σ_1 − σ_2 + σ_3 − σ_4 의 경계가 0 임을 계산하고, 이 항목의 (4)의 증명에서 E 의 [∂_2] 의 넷째 열이 첫째 − 둘째 + 셋째 열이라는 것이 같은 계산이다."
+    note: "출처 'Homology Group of Boundary of Square' 는 정사각형의 둘레의 호몰로지를, 'Homology Group of Triangulated Boundary of Square' 는 대각선으로 나눈 정사각형의 호몰로지를 계산한다. 뒤의 것의 Step 3(1737–1742)은 ker ∂_1 과 im ∂_2 의 rank 가 둘 다 2 라는 것에서 H_1(K) ≅ 0 이라고 결론짓는다. rank 가 같은 것만으로는 몫에 꼬임이 남을 수 있으므로(ℤ 안의 2ℤ), 이 항목의 (3)은 [∂_2] 의 스미스 표준형의 대각성분이 1 이라는 것으로 이 결론을 얻는다. '2-Cycle' 은 사면체의 네 삼각형으로 만든 2-사슬 σ_1 − σ_2 + σ_3 − σ_4 의 경계가 0 임을 계산하고, 이 항목의 (4)의 증명에서 E 의 [∂_2] 의 넷째 열이 첫째 − 둘째 + 셋째 열이라는 것이 같은 계산이다. 확인 질문 '$E$에서 0이 아닌 2-순환 하나는?' 의 답도 같은 2-사슬이다. '2-Boundaries of a Tetrahedron' 은 사면체의 네 삼각형 각각의 경계를 적고, 이것이 E 의 [∂_2] 의 네 열이다. 반례 '자유 계수가 같다는 것만으로는 1번째 호몰로지가 영가군이라고 할 수 없다' 가 위 Step 3 의 결론에 대한 주의와 같은 점을 다룬다."
 status: reviewed
 added: 2026-12-17
 updated: 2026-12-17

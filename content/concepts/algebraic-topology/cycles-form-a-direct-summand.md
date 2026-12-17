@@ -11,15 +11,15 @@ summary: "자유 가군으로 가는 전사 준동형 φ : M → F 에는 φ∘s
 requires: [set, function, finite-set, finite-preimages-lemma, abstract-simplicial-complex, module, module-homomorphism, submodule, sum-and-intersection-of-submodules, kernel-and-image-of-module-homomorphism, direct-sum-of-modules, internal-direct-sum-of-submodules, independence-and-basis-of-modules, free-module, euclidean-domain, field, submodules-of-free-module-over-euclidean-domain, rank-of-free-module-over-a-domain, dimension-over-a-field, chain-group, boundary-map, cycles-and-boundaries, quotient-module]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.4 소절, Theorem 4.1.13, p.60; Theorem 4.1.15, p.61; Theorem 4.1.15 의 Outline of Proof, p.62 (postol.txt:3026, 3091–3105, 3108–3146)"
+    loc: "4.1.4 소절, Theorem 4.1.13, p.60; Theorem 4.1.15, p.61; Theorem 4.1.15 의 Outline of Proof, p.62 (postol.txt:3026–3027, 3091–3105, 3108–3146); 3.2 절, Theorem 3.2.5 와 그 증명, Corollary 3.2.6, p.40 (postol.txt:2076–2116)"
     checked: original
-    note: "출처 Theorem 4.1.15 는 각 C_p 가 유한 계수의 자유 아벨군인 사슬 복합체에서 C_p = U_p ⊕ V_p ⊕ W_p 인 부분군이 있다고 진술한다. Outline of Proof 는 Step 2 에서 ∂_p 의 행렬이 스미스 표준형이 되는 기저 e_1, …, e_n 을 잡고 e_{k+1}, …, e_n 이 Z_p 의 기저라는 것을 Munkres 가 보인다고 적으며, Step 3 에서 U_p 를 e_1, …, e_k 가 생성하는 군으로 두어 C_p = U_p ⊕ Z_p 를 얻는다. W_p 가 Z_p 의 직합 성분이라는 것은 Munkres 를 가리킨다. 이 항목의 (2)는 C_p 를 Z_p 와 부분가군 U 의 직합으로 나누는 것이고, 스미스 표준형 대신 (1)의 갈라짐으로 U 를 얻는다. Theorem 4.1.13 은 자유 아벨군의 부분군이 자유이고 계수가 작거나 같다고 진술하고 증명은 Munkres 를 가리킨다. 이 항목의 (2)의 (i)은 그것을 가군 강의의 항목으로 쓴다."
+    note: "출처 Theorem 4.1.15 는 각 C_p 가 유한 계수의 자유 아벨군인 사슬 복합체에서 C_p = U_p ⊕ V_p ⊕ W_p 인 부분군이 있다고 진술한다. Outline of Proof 는 Step 2 에서 ∂_p 의 행렬이 스미스 표준형이 되는 기저 e_1, …, e_n 을 잡고 e_{k+1}, …, e_n 이 Z_p 의 기저라는 것을 Munkres 가 보인다고 적으며, Step 3 에서 U_p 를 e_1, …, e_k 가 생성하는 군으로 두어 C_p = U_p ⊕ Z_p 를 얻는다. W_p 가 Z_p 의 직합 성분이라는 것은 Munkres 를 가리킨다. 이 항목의 (2)는 C_p 를 Z_p 와 부분가군 U 의 직합으로 나누는 것이고, 스미스 표준형 대신 (1)의 갈라짐으로 U 를 얻는다. Theorem 4.1.13 은 자유 아벨군의 부분군이 자유이고 계수가 작거나 같다고 증명 없이 진술한다(4.1.4 소절 첫머리는 이 소절이 Munkres 의 계산 방법을 간추린 것이라고 밝힌다). 이 항목의 (2)의 (i)은 그것을 가군 강의의 항목으로 쓴다. 3.2 절의 Theorem 3.2.5 는 짧은 완전열 0 → A_1 → A_2 → A_3 → 0 에서 열이 갈라진다는 것과 ψ ∘ j = i_{A_3} 인 j : A_3 → A_2 가 있다는 것이 동치라고 진술하고, (3)에서 (1)로 가는 증명은 x = (x − j(ψ(x))) + j(ψ(x)) 로 나누어 A_2 = (ker ψ) ⊕ j(A_3) 를 보인다. Corollary 3.2.6 은 A_3 이 자유 아벨군이면 기저 원소 e 마다 ψ⁻¹(e) 의 원소를 하나 골라 j(e) 로 두어 열이 갈라진다고 증명한다. 이 항목의 (1)의 (ii)가 Theorem 3.2.5 의 그 분해와 같은 길이고, (1)의 (i)은 기저 원소마다 원상을 고르는 대신 유한 열의 원상 보조정리로 원상의 열을 얻는다."
   - ref: robins-algebraic-topology
     loc: "Smith normal form for homology 소절, arxiv_version.tex:878–879"
     checked: original
     note: "출처는 경계 행렬 A_k 의 스미스 표준형 D_k 에서 경계군 B_k 의 계수가 D_{k+1} 의 영이 아닌 행의 개수 l_{k+1} 이고, 순환군 Z_k 의 계수가 D_k 의 영인 열의 개수 m_k − l_k 라고 적는다. 이 항목의 (3)의 (i)이 Z_p 의 자유 계수와 B_{p−1} 의 자유 계수의 합이 p-단체의 개수 m_p 라는 꼴로 같은 셈을 한다."
   - ref: stacks-project-homology
-    loc: "Abelian categories 절, Definition 010F, Lemma 010G, homology.tex:775–809"
+    loc: "Abelian categories 절, Definition 010F, Lemma 010G, homology.tex:775–806"
     checked: original
     note: "출처 Definition 010F 는 아벨 범주의 짧은 완전열 0 → A → B → C → 0 이 갈라진다는 것을 정의하고, Lemma 010G 의 (1)은 B → C 의 오른쪽 역사상 s : C → B 가 주어지면 그 열을 갈라지게 하는 π : B → A 가 하나뿐이라고 진술한다. 이 항목의 (1)의 (ii)는 가군에서 오른쪽 역 s 로 M 을 Ker φ 와 Ran s 의 내부 직합으로 나누는 것이다."
 status: reviewed

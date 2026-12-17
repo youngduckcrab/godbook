@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "출처 Definition 3.1.15 는 자유 아벨군 ℤ ⊕ ⋯ ⊕ ℤ 의 ℤ 의 개수를 계수(rank)라 하고, 대수적 위상수학에서는 이것을 베티 수라고도 부른다고 적는다. Theorem 3.1.12 는 유한생성 아벨군의 기본정리를 t_i > 1, t_1 | t_2 | ⋯ | t_k 인 꼴로 진술하고, ℤ 의 개수를 G 의 베티 수 β 라 부른다. 이 항목의 정의 (1)이 호몰로지 가군에 대해 같은 수를 정한다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.4 소절, Theorem 4.1.16 의 증명과 Example 4.1.6, p.63 (postol.txt:3173–3204)"
+    loc: "4.1.4 소절, Theorem 4.1.16 의 증명과 Example 4.1.6, p.63 (postol.txt:3176–3204)"
     checked: original
     note: "출처는 Theorem 4.1.16 의 증명 끝에서 차원 p − 1 의 꼬임 계수를 ∂_p 의 스미스 표준형에서 얻고, 차원 p 의 베티 수를 Z_p 의 계수에서 W_p 의 계수를 뺀 수로 얻는다고 적는다. Example 4.1.6 은 이미 스미스 표준형인 ∂_2 와 ∂_1 에서 Z_1 의 계수 6, W_1 의 계수 4, 꼬임 계수 3, 6, 12 를 읽어 H_1(K) ≅ ℤ ⊕ ℤ ⊕ ℤ_3 ⊕ ℤ_6 ⊕ ℤ_12 를 얻는다. 확인 질문 '경계 행렬의 스미스 표준형만 주어졌을 때 호몰로지 군은?' 은 같은 발상이다."
   - ref: robins-algebraic-topology

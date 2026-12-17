@@ -10,9 +10,9 @@ summary: "단체 복합체 K 를 두 부분 복합체 K₁, K₂ 로 덮을 때,
 requires: [abstract-simplicial-complex, subcomplex-and-skeleton, graph-of-a-simplicial-complex, simplicial-complex-examples, module, module-homomorphism, kernel-and-image-of-module-homomorphism, direct-sum-of-modules, chain-group, boundary-map, cycles-and-boundaries, simplicial-homology, augmentation-and-reduced-homology, cone-is-acyclic, homology-of-small-complexes, homology-of-simplex-and-its-boundary, homology-of-a-graph, computing-homology-examples, mayer-vietoris-sequence, wedge-of-complexes, suspension-of-a-complex]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.2.2 Mayer-Vietoris Sequences 소절, Theorem 4.2.3, p. 71 (postol.txt:3618–3623), Theorem 4.2.4 의 증명, p. 73 (postol.txt:3685–3689); 4.1.2 Homology Groups 소절, Example 4.1.4, Example 4.1.5, p. 57 (postol.txt:2847–2860)"
+    loc: "4.2.2 Mayer-Vietoris Sequences 소절, Theorem 4.2.3, p. 71 (postol.txt:3618–3623), Theorem 4.2.4 의 증명, p. 73 (postol.txt:3684–3689); 4.1.2 Homology Groups 소절, Example 4.1.4, Example 4.1.5, p. 57 (postol.txt:2847–2860)"
     checked: original
-    note: "출처 Theorem 4.2.3 은 마이어–비토리스 완전열을 진술하고 A ≠ ∅ 이면 축약 호몰로지에도 비슷한 열이 있다고 적는다(3618–3623). Theorem 4.2.4 의 증명은 현수를 두 뿔 K0, K1 로 나눠 K0 ∩ K1 = K 라 하고, 뿔이 비순환이라 축약판 완전열의 양 끝 항이 영이므로 가운데 사상이 동형이라고 마친다(3685–3689). 이 항목의 (2)는 이 논법에서 '두 조각이 비순환' 이라는 것만 남긴 것이다. Example 4.1.4 는 정사각형의 둘레의 H₁ 이 ℤ 이라고 계산하고(2847–2852), Example 4.1.5 는 대각선으로 나눈 꽉 찬 정사각형의 H₁ 과 H₂ 가 0 이라고 계산한다(2853–2860). 반례 '교집합이 비순환이 아니면 비순환인 두 조각의 합집합이 비순환이 아닐 수 있다' 의 K 가 Example 4.1.4 의 복합체와 같은 모양이고, (3)의 (i)의 Q 가 Example 4.1.5 의 복합체와 같은 모양이다. 출처는 정수 계수로 순환을 직접 풀어 계산하고, 이 항목은 마이어–비토리스 완전열로 계산한다."
+    note: "출처 Theorem 4.2.3 은 마이어–비토리스 완전열을 진술하고 A ≠ ∅ 이면 축약 호몰로지에도 비슷한 열이 있다고 적는다(3618–3623). Theorem 4.2.4 의 증명은 현수를 두 뿔 K0, K1 로 나눠 K0 ∩ K1 = K 라 하고, 뿔이 비순환이라 축약판 완전열의 양 끝 항이 영이므로 가운데 사상이 동형이라고 마친다(3684–3689). 이 항목의 (2)는 이 논법에서 '두 조각이 비순환' 이라는 것만 남긴 것이다. Example 4.1.4 는 정사각형의 둘레의 H₁ 이 ℤ 이라고 계산하고(2847–2851), Example 4.1.5 는 대각선으로 나눈 꽉 찬 정사각형의 H₁ 과 H₂ 가 0 이라고 계산한다(2853–2860). 반례 '교집합이 비순환이 아니면 비순환인 두 조각의 합집합이 비순환이 아닐 수 있다' 의 K 가 Example 4.1.4 의 복합체와 같은 모양이고, (3)의 (i)의 Q 가 Example 4.1.5 의 복합체와 같은 모양이다. 출처는 정수 계수로 순환을 직접 풀어 계산하고, 이 항목은 마이어–비토리스 완전열로 계산한다."
   - ref: robins-algebraic-topology
     loc: "Homological algebra 소절, arxiv_version.tex:550–556"
     checked: original
