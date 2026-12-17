@@ -5,7 +5,7 @@ summary: 원시 재귀 함수와 부분 재귀 함수로 "계산 가능한 함�
 level: undergrad
 order: 26
 track: 기초
-requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, riemann-integral, combinatorics-and-graphs, lebesgue-integration, mathematical-logic-intro]
+requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, riemann-integral, combinatorics-and-graphs, lebesgue-integration, mathematical-logic-intro, set-theory-size-order-choice]
 status: in-progress
 planned_units:
   - 최소화, 부분 재귀 함수, 결정가능 집합
@@ -25,7 +25,7 @@ planned_units:
 
 이름에 대해 하나 밝혀 둡니다. "재귀 함수", "원시 재귀 함수", "부분 재귀 함수", "계산 가능 열거 집합"은 이 강의에서 한 덩어리 이름으로만 씁니다. 해석학 입문의 재귀 정리로 정한 함수를 "재귀적으로 정의한 함수"라 부르던 말은 그대로 두는데, 그것은 정의하는 방식을 말할 뿐 이 강의의 "재귀 함수"와는 다른 말입니다.
 
-수학의 언어와 수리논리 입문 전체 위에 서 있습니다. 해석학 입문의 재귀 정리, 정수론 입문의 정렬 원리와 나눗셈 정리, 소수, 계승, 유한 개의 정수의 곱, 리만 적분 강의의 실수의 유한 합, 조합론과 그래프 이론 강의의 함수 전체의 집합 $B^A$ 와 피보나치 수, 르베그 적분과 측도론 강의의 짝짓기 함수를 그대로 인용합니다. 수는 $0$ 이상인 정수이고, $k$자리 함수는 $0$ 이상인 정수의 길이 $k$인 기호열에서 $0$ 이상인 정수로 가는 함수입니다($k = 0$ 도 허락합니다).
+수학의 언어와 수리논리 입문 전체 위에 서 있습니다. 해석학 입문의 재귀 정리, 정수론 입문의 정렬 원리와 나눗셈 정리, 소수, 계승, 유한 개의 정수의 곱, 리만 적분 강의의 실수의 유한 합, 조합론과 그래프 이론 강의의 함수 전체의 집합 $B^A$ 와 피보나치 수, 르베그 적분과 측도론 강의의 짝짓기 함수, 집합론 기초 강의의 부분함수를 그대로 인용합니다. 수는 $0$ 이상인 정수이고, $k$자리 함수는 $0$ 이상인 정수의 길이 $k$인 기호열에서 $0$ 이상인 정수로 가는 함수입니다($k = 0$ 도 허락합니다).
 
 내용은 Open Logic Project 의 *The Open Logic Text*(출처 항목 `open-logic-project-text`)의 계산 가능성과 불완전성 부분을 바탕으로 합니다. 출처가 증명을 생략하거나 다르게 한 곳은 각 항목의 출처 메모에 적습니다.
 
