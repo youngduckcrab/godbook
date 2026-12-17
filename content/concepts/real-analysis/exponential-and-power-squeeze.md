@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: cerf-revisiting-de-moivre-laplace
-    loc: "1절 Introduction 의 식 (2), p.3 (cerf.txt 줄 110–117); 2.1 Upper bound 의 식 (14), (15), p.5 (줄 255–266)"
+    loc: "1절 Introduction 의 식 (2), p.3 (cerf.txt 줄 114–123); 2.1 Upper bound 의 식 (14), (15), p.5 (줄 255–266)"
     checked: original
     note: "출처는 식 (2) 'exp(t) ≥ 1 + t' 를 모든 실수 t 에서 쓰는 기본 부등식으로 두고(p.3), 그것이 exp(t) − 1 = ∫_0^t exp(s) ds 에서 쉽게 나온다고 적는다. 이 항목은 같은 부등식을 이 사이트의 지수함수의 덧셈 법칙 항목의 (4)에서 가져온다. 출처 2.1절은 곱 π(j, n) = ∏_{1≤ℓ≤j}(1 − j/(n+ℓ)) 의 인수마다 (2)를 써서 π(j, n) ≤ exp(−Σ j/(n+ℓ)) 를 얻는다(식 (15), p.5). 0 이상인 인수 1 − t 를 exp(−t) 로 눌러 곱을 지수함수로 누르는 것이 이 항목의 (1)의 (i)과 같은 발상이고, 이 항목은 인수가 모두 같은 1 − y/n 인 경우이다."
   - ref: lebl-basic-analysis

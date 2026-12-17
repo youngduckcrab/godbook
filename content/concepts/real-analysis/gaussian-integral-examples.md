@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, power-of-a-real-nu
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "5.2 Important Densities, Normal Density p.212 (prob.txt 10721–10731줄); 6.3 Continuous Random Variables, Example 6.27 의 끝 p.274 (13866–13878줄)"
+    loc: "5.2 Important Densities, Normal Density p.212–214 (prob.txt 10721–10731줄, 10776–10800줄); 6.3 Continuous Random Variables, Example 6.27 의 끝 p.274 (13866–13878줄); 7.2 Sums of Continuous Random Variables, Example 7.7 p.295–296 (14969–14997줄)"
     checked: original
-    note: "출처는 매개변수 μ, σ 인 정규 밀도를 e^{−(x−μ)²/(2σ²)}/(√(2π)σ) 로 두고 μ 를 밀도의 가운데, σ 를 퍼진 정도라 부른다(p.212). 이 항목의 (3)의 함수 c⁻¹φ((x − a)/c) 는 μ = a, σ = c 인 그 밀도와 같은 식이다. Example 6.27 의 끝은 이 밀도를 가진 확률변수의 평균이 μ, 분산이 σ² 라는 것을 표준정규의 경우에서 옮겨 얻는다(p.274). 이 항목의 (3)의 둘째, 셋째 등식은 그 두 값에 해당하는 적분을 일차 치환으로 계산한 것이다."
+    note: "출처는 매개변수 μ, σ 인 정규 밀도를 e^{−(x−μ)²/(2σ²)}/(√(2π)σ) 로 두고 μ 를 밀도의 가운데, σ 를 퍼진 정도라 부른다(p.212). 이 항목의 (3)의 함수 c⁻¹φ((x − a)/c) 는 μ = a, σ = c 인 그 밀도와 같은 식이다. Example 6.27 의 끝은 이 밀도를 가진 확률변수의 평균이 μ, 분산이 σ² 라는 것을 표준정규의 경우에서 옮겨 얻는다(p.274). 이 항목의 (3)의 둘째, 셋째 등식은 그 두 값에 해당하는 적분을 일차 치환으로 계산한 것이다. 5.2절(p.213–214)은 표준정규 확률변수 Z 에 대하여 X = σZ + µ 의 밀도가 (1/σ)f_Z((x − µ)/σ) 라는 것을 계산한다. 이 항목의 (3)의 g 와 같은 함수이다. Example 7.7(p.295–296)은 표준정규 확률변수 X 의 제곱의 밀도를 r > 0 에서 e^{−r/2}/√(2πr) 로 얻고 감마 밀도라 부른다. 이 함수는 (4)의 피적분함수를 s = 1/2 에 쓰고 1/√(2π) 를 곱한 것이고, (4)는 그 넓이가 1 이라는 것을 준다."
   - ref: teo-mathematical-analysis-2
-    loc: "6.7 Some Important Integrals and Their Applications, Proposition 6.78 p.509 (2312.17402.txt 19878–19882줄)"
+    loc: "6.7 Some Important Integrals and Their Applications, Proposition 6.78 p.509 (2312.17402.txt 19878–19882줄), 그 뒤 문단 p.510–511 (19949–19968줄), Theorem 6.79 p.511–512 (19988–20021줄); 7.5 Fourier Transforms, 식 (7.8) 과 그 뒤 p.591–592 (23552–23580줄)"
     checked: original
-    note: "출처 Proposition 6.78 은 양수 a 에서 ∫_{−∞}^{∞} e^{−ax²} dx = √(π/a) 를 진술한다. 이 항목의 (1)은 그것을 가로로 옮긴 꼴이다."
+    note: "출처 Proposition 6.78 은 양수 a 에서 ∫_{−∞}^{∞} e^{−ax²} dx = √(π/a) 를 진술한다. 이 항목의 (1)은 그것을 가로로 옮긴 꼴이다. 그 뒤 문단(p.510–511)과 7.5절의 식 (7.8) 뒤(p.592)는 평균 µ, 표준편차 σ 인 정규 밀도를 (1/(√(2π)σ))exp(−(x − µ)²/(2σ²)) 로 적는다. 이 항목의 (3)의 g 와 같은 함수이다. Theorem 6.79(p.511–512)는 Γ(1/2) = ∫_0^∞ t^{−1/2}e^{−t} dt = √π 이고, 확인 질문 '(4)의 첫째 등식을 s = 1 에 쓰면 어떤 값과 같은가?' 의 값과 같다."
 status: reviewed
 added: 2026-12-17
 updated: 2026-12-17

@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: schatz-wallis-probability-integral
-    loc: "3. Wallis Integrals, Theorem 3.4 (a)와 그 증명 p.7 (2209.12670.txt 369–402줄), 바로 뒤의 특수한 경우 p.7 (417–422줄)"
+    loc: "3. Wallis Integrals, Theorem 3.4 (a)와 그 증명 p.7 (2209.12670.txt 369–403줄), 바로 뒤의 특수한 경우 p.7 (417–422줄), 그 뒤의 식 p.8 (426–431줄)"
     checked: original
-    note: "출처 Theorem 3.4 (a)는 n ≥ 1 에서 ∫_0^∞ 1/(1 + x²)ⁿ dx = I_{2n−2} 를 진술한다. 출처의 I_m 은 ∫_0^{π/2} cos^m x dx 로 정한 수이고, 이 사이트의 월리스 적분 항목의 (2)에 의해 W_m 과 같다. 증명은 0 < r < π/2 인 r 마다 [0, r] 위에서 x 를 sin x / cos x 로 보내는 삼각함수로 치환해 ∫_0^r cos^{2n−2} x dx 를 얻고, 'Taking the limit as r approaches π/2 from the left' 로 마친다. 이 항목의 (1)과 같은 진술, 같은 치환이다. 이 항목은 r 을 보내는 단계 대신 이상적분의 치환 정리를 한 번 쓰고, 그 정리의 가정인 '치환 함수가 정의역의 오른쪽 끝에서 ∞ 로 발산한다'를 코사인과 사인의 두 점 차 어림으로 보인다. 출처 417–422줄(p.7)은 n = 1 인 경우 ∫_0^∞ 1/(1 + x²) dx = π/2 를 따로 적는다. (2)의 양의 실수 a 는 이 항목이 더한 것이다."
+    note: "출처 Theorem 3.4 (a)는 n ≥ 1 에서 ∫_0^∞ 1/(1 + x²)ⁿ dx = I_{2n−2} 를 진술한다. 출처의 I_m 은 ∫_0^{π/2} cos^m x dx 로 정한 수이고, 이 사이트의 월리스 적분 항목의 (2)에 의해 W_m 과 같다. 증명은 0 < r < π/2 인 r 마다 [0, r] 위에서 φ(x) = tan x (φ′(x) = sec²x) 로 치환해 ∫_0^r cos^{2n−2} x dx 를 얻고, 'Taking the limit as r approaches π/2 from the left' 로 마친다. 이 항목의 (1)과 같은 진술, 같은 치환이다. 이 항목은 r 을 보내는 단계 대신 이상적분의 치환 정리를 한 번 쓰고, 그 정리의 가정인 '치환 함수가 정의역의 오른쪽 끝에서 ∞ 로 발산한다'를 코사인과 사인의 두 점 차 어림으로 보인다. 출처 417–422줄(p.7)은 n = 1 인 경우 ∫_0^∞ 1/(1 + x²) dx = π/2 를 따로 적는다. (2)의 양의 실수 a 는 출처의 Theorem 3.4 와 그 뒤에 없다. 출처 p.8(426–431줄)은 Theorem 3.1 과 3.4 에서 n ≥ 2 일 때 ∫_0^∞ 1/(1 + x²)ⁿ dx = (π/2)(1/2)(3/4)⋯((2n − 3)/(2n − 2)) 를 적는다. 예시 'n = 3 과 a = 4 의 값' 의 3π/16 은 이 식의 n = 3 인 값이다."
   - ref: lebl-basic-analysis
     loc: "5.5 Improper integrals, Example 5.5.9 p.218"
     checked: original
-    note: "출처는 1/(1 + x²) 의 원시함수를 미적분에서 아는 것으로 쓰고 두 겹의 극한으로 ∫_{−∞}^{∞} 1/(1 + x²) dx = π 를 계산한다. 이 값은 이 항목의 (1)의 n = 1 인 값 π/2 의 두 배이다."
+    note: "출처는 1/(1 + x²) 의 원시함수 arctan 을 써서 두 겹의 극한으로 ∫_{−∞}^{∞} 1/(1 + x²) dx = π 를 계산한다. 이 값은 이 항목의 (1)의 n = 1 인 값 π/2 의 두 배이다."
 status: reviewed
 added: 2026-12-17
 updated: 2026-12-17

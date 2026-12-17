@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(1)의 값은 출처의 점화식 (48)과 닫힌 꼴 (50), (51)에 n = 1, 2, 3 을 넣은 것이다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "3.2 Combinations, 연습문제 14, p.115"
+    loc: "3.2 Combinations, Figure 3.3 Pascal's triangle, p.94 (prob.txt 4800–4803줄)과 연습문제 14, p.115"
     checked: original
-    note: "출처의 연습문제 14 는 공정한 동전을 2n 번 던져 앞면이 정확히 n 번 나올 확률 b(2n, .5, n) 을 1/√(πn) 과 n = 10 부터 25 까지 비교하게 한다. (3)은 같은 대상 C(2n, n)/4ⁿ 을 n = 5 에서 중심 이항계수의 월리스 어림으로 끼운 것이다."
+    note: "출처의 연습문제 14 는 공정한 동전을 2n 번 던져 앞면이 정확히 n 번 나올 확률 b(2n, .5, n) 을 1/√(πn) 과 n = 10 부터 25 까지 비교하게 한다. (3)은 같은 대상 C(2n, n)/4ⁿ 을 n = 5 에서 중심 이항계수의 월리스 어림으로 끼운 것이다. (3)의 C(10, 5) = 252 는 3.2절 Figure 3.3 의 파스칼 삼각형(p.94)의 n = 10 인 줄에 있다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토. 지휘자가 W_n² 의 양쪽 어림(n = 0–3, 7), 중심 이항계수의 월리스 어림(n = 1, 2, 5, 10), w_5 의 π 어림을 다시 계산하고 세 출처에 cos 가 나오지 않음을 확인했다"

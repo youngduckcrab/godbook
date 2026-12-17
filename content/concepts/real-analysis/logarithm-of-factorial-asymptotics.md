@@ -11,9 +11,9 @@ requires: [natural-numbers-are-infinite, factorial, real-number-arithmetic, orde
 proof: full
 sources:
   - ref: villarino-mertens-proof
-    loc: "3.2 Euler-Maclurin and Stirling, Theorem 8 (Stirling's Formula), (3.2.4), p.9"
+    loc: "3.2 Euler-Maclurin and Stirling, 첫머리 p.8, Theorem 8 (Stirling's Formula), (3.2.2), (3.2.4), p.9"
     checked: original
-    note: "출처 Theorem 8 의 (3.2.4)는 n ⩾ 5 인 모든 정수에서 ln(n!) = n ln n − n + (1/2) ln n + ln √(2π) + λ/(12n), |λ| < 1 이다(p.9). 출처는 이것을 메르텐스의 증명에 쓰려고 인용하며, 3.2절 첫머리에 그 증명은 참고문헌 [10] 에서 찾을 수 있다고 적는다(p.8). 이 항목의 (1)은 같은 꼴을 모든 자연수 n 에서 진술하고, λ = 12nθₙ 은 12n/(12n + 1) 보다 크고 1 보다 작다."
+    note: "출처 Theorem 8 의 (3.2.4)는 n ⩾ 5 인 모든 정수에서 ln(n!) = n ln n − n + (1/2) ln n + ln √(2π) + λ/(12n), |λ| < 1 이다(p.9). 출처는 이것을 메르텐스의 증명에 쓰려고 인용하며, 3.2절 첫머리에 그 증명은 참고문헌 [10] 에서 찾을 수 있다고 적는다(p.8). 이 항목의 (1)은 같은 꼴을 모든 자연수 n 에서 진술하고, λ = 12nθₙ 은 12n/(12n + 1) 보다 크고 1 보다 작다. 같은 Theorem 8 의 (3.2.2)는 x ⩾ 4 인 실수 x 에서 ln Γ(x + 1) 꼴의 위 어림을 적는데, 정수 x = n 에서는 (1)의 위 어림 θₙ < 1/(12n) 과 같은 내용이다."
   - ref: bshouty-stirling-bounds
     loc: "1. Introduction, p.1 (1802.07046.txt 줄 32–36)"
     checked: original
