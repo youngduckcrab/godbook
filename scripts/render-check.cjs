@@ -23,11 +23,19 @@ const ROOT = path.join(__dirname, '..', 'content', 'concepts');
     if (!res || res.status() !== 200) { problems.push(`${id}: HTTP ${res && res.status()}`); continue; }
     const info = await page.evaluate(() => {
       const text = document.querySelector('article.prose')?.innerText ?? '';
+      // 수식(.katex)을 뺀 글. KaTeX 는 ⟦ 를 [ 두 개로 그리므로 "[[" 검사는 이것으로 한다.
+      const art = document.querySelector('article.prose');
+      let plain = '';
+      if (art) {
+        const c = art.cloneNode(true);
+        c.querySelectorAll('.katex').forEach((k) => k.remove());
+        plain = c.textContent;
+      }
       return {
         katex: document.querySelectorAll('.katex-error').length,
         overflow: document.documentElement.scrollWidth - window.innerWidth,
         rawBlock: /(^|\n):::/.test(text),
-        rawLink: /\[\[[a-z0-9-]+/.test(text),
+        rawLink: /\[\[[a-z0-9-]+/.test(plain),
         rawMath: (text.match(/\$[^$\n]{1,40}\$/g) || []).slice(0, 2),
         missing: document.querySelectorAll('a.wikilink.missing').length,
         head: (document.querySelector('h1')?.innerText ?? '') + ' ' + (document.querySelector('p.lead')?.innerText ?? ''),

@@ -30,6 +30,10 @@ for (const c of concepts) {
   if (!KINDS.has(d.kind)) err(c.file, `kind '${d.kind}' 는 쓸 수 없다 (${[...KINDS].join(', ')})`);
   if (!fields[d.field]) err(c.file, `분야 '${d.field}' 가 content/fields.yaml 에 없다`);
   if (d.field !== folder) err(c.file, `폴더(${folder})와 field(${d.field})가 다르다`);
+  // 따옴표 없는 YAML 목록 안의 쉼표는 원소를 쪼개고, 숫자만 남은 원소는 문자열이 아니어서 빌드가 멈춘다.
+  for (const key of ['title', 'title_en', 'summary']) if (d[key] != null && typeof d[key] !== 'string') err(c.file, `${key} 가 문자열이 아니다 (따옴표로 감싼다)`);
+  for (const a of d.aliases ?? []) if (typeof a !== 'string') err(c.file, `aliases 의 원소 ${JSON.stringify(a)} 가 문자열이 아니다 (쉼표가 든 별명은 따옴표로 감싼다)`);
+  for (const a of d.aliases ?? []) if (typeof a === 'string' && [...'([{'].some((o, i) => a.split(o).length !== a.split(')]}'[i]).length)) err(c.file, `aliases 의 원소 ${JSON.stringify(a)} 의 괄호가 짝이 맞지 않는다 (쉼표가 든 별명은 따옴표로 감싼다)`);
   for (const r of d.requires ?? []) {
     if (r === c.id) err(c.file, '자기 자신을 선행 항목으로 둘 수 없다');
     else if (!ids.has(r)) err(c.file, `선행 항목 '${r}' 가 없다`);
@@ -149,7 +153,10 @@ const closure = (id, seen = new Set()) => {
   for (const r of ids.get(id)?.data.requires ?? []) if (!seen.has(r)) { seen.add(r); closure(r, seen); }
   return seen;
 };
+const BLOCK_NAMES = new Set(['statement', 'english', 'idea', 'hint', 'proof', 'example', 'counterexample', 'remark', 'check', 'exercise', 'solution']);
 function lintBody(file, body, requires, self) {
+  // src/plugins/remark-blocks.mjs 가 모르는 블록 이름(예: :::answer, :::hints)은 상자가 되지 않고, 안에 든 ::: 가 바깥 블록을 닫아 화면에 ":::" 가 남는다.
+  for (const m of body.matchAll(/^:::([a-z]+)/gm)) if (!BLOCK_NAMES.has(m[1])) err(file, `알 수 없는 블록 :::${m[1]} (쓸 수 있는 것: ${[...BLOCK_NAMES].join(', ')})`);
   // 번호 목록의 항목 안에 줄 수식($$)을 들여쓰지 않고 쓰면 목록이 거기서 끊겨 뒤 번호가 한 문단에 글자로 붙어 보인다.
   {
     const lines = body.split('\n');

@@ -1,7 +1,7 @@
 ---
 title: 회오리 벡터장
 title_en: The Vortex Vector Field
-aliases: [회오리 벡터장, vortex vector field, (−y, x)/(x² + y²)]
+aliases: [회오리 벡터장, vortex vector field, "(−y, x)/(x² + y²)"]
 kind: proposition
 field: real-analysis
 msc: ["26B20"]

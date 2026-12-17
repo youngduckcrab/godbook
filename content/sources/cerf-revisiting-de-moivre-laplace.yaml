@@ -1,0 +1,10 @@
+type: paper
+authors: [Raphaël Cerf]
+title: "Revisiting De Moivre-Laplace"
+edition: arXiv:2512.22330v1
+year: 2025
+url: https://arxiv.org/abs/2512.22330
+arxiv: "2512.22330"
+access: open
+license: CC BY 4.0
+note: "arXiv 에 공개된 논문이다(분류 math.PR). arXiv 초록 쪽에 따르면 v1(2025-12-26) 하나가 있고 이 사이트는 v1 을 쓴다. PDF 첫 쪽의 제목은 대문자 'REVISITING DE MOIVRE–LAPLACE' 이다. PDF 는 17쪽이고 각 쪽 위에 찍힌 쪽 번호가 PDF 쪽 번호와 같다. 번호 붙은 식 (1)–(90) 으로 위치를 적는다. 1절은 정리(Theorem 1)와 쓰는 부등식, 2절은 p = 1/2 의 경우(2.1 위 어림, 2.2 아래 어림, 2.3 결론, 2.4 홀수 n, 2.5 'Avoiding Stirling’s formula' — 월리스 적분, 2.6 비점근 부등식), 3절은 일반 p 의 경우다. PDF sha256 a471714c1f60973a409ac400cb2e79bb1620604b6aa0d5e3ba09cc74fbe1dcb0."

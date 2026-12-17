@@ -1,7 +1,7 @@
 ---
 title: 두 원소를 하나로
 title_en: Two Elements by One
-aliases: [두 원소의 원시원, 원시원 정리의 두 원소 경우, F(α, β) = F(α + cβ), primitive element for two elements, two generators by one]
+aliases: [두 원소의 원시원, 원시원 정리의 두 원소 경우, "F(α, β) = F(α + cβ)", primitive element for two elements, two generators by one]
 kind: theorem
 field: field-theory
 msc: ["12F05"]

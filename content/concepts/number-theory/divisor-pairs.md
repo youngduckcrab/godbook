@@ -63,7 +63,7 @@ $$
    - (i) $d_1 \in \operatorname{Div}(m)$이고 $d_2 \in \operatorname{Div}(n)$이면 $\gcd(d_1, d_2) = 1$이다.
    - (ii) $(d_1, d_2)$에 $d_1 d_2$를 대응시키는 함수 $\operatorname{Div}(m) \times \operatorname{Div}(n) \to \operatorname{Div}(mn)$은 전단사이다. 그 역함수는 $d$를 $\bigl(\gcd(d, m), \gcd(d, n)\bigr)$로 보낸다.
    - (iii) $\bigl((a_1, b_1), (a_2, b_2)\bigr)$에 $(a_1 a_2, b_1 b_2)$를 대응시키는 함수 $\operatorname{Div}_2(m) \times \operatorname{Div}_2(n) \to \operatorname{Div}_2(mn)$은 전단사이다.
-5. (곱이 $x$ 이하인 쌍 위의 합) $x$가 $0 \le x$인 실수이고, 이 항목 안에서
+5. (곱이 $x$ 이하인 쌍 위의 합) $x$가 $0 \le x$인 실수이고,
    $$
    \begin{aligned}
    H(x) = \{(a, b) \in {}&\mathbb{N} \times \mathbb{N} : \\

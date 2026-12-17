@@ -1,7 +1,7 @@
 ---
 title: 베르트랑의 소수가 없을 때의 위 어림
 title_en: Upper Bound for the Central Binomial Coefficient Without a Bertrand Prime
-aliases: [중심 이항계수의 위 어림 (베르트랑), C(2n, n) 의 소인수를 네 조각으로 나누기, upper bound for the central binomial coefficient, central binomial coefficient without a prime between n and 2n]
+aliases: [중심 이항계수의 위 어림 (베르트랑), "C(2n, n) 의 소인수를 네 조각으로 나누기", upper bound for the central binomial coefficient, central binomial coefficient without a prime between n and 2n]
 kind: lemma
 field: number-theory
 msc: ["11N05", "05A10"]

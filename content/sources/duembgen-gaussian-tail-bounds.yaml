@@ -1,0 +1,10 @@
+type: paper
+authors: [Lutz Dümbgen]
+title: "Bounding Standard Gaussian Tail Probabilities"
+edition: arXiv:1012.2063v4
+year: 2026
+url: https://arxiv.org/abs/1012.2063
+arxiv: "1012.2063"
+access: open
+license: CC BY-NC-SA 4.0
+note: "arXiv 에 공개된 논문이다(분류 math.ST). arXiv 초록 쪽에 따르면 v1(2010-12-09)부터 v4(2026-12-03)까지 있고 이 사이트는 v4 를 쓴다. PDF 는 20쪽이고 각 쪽 아래에 찍힌 쪽 번호가 PDF 쪽 번호와 같다. 1절은 Φ 의 멱급수와 고든(1941)의 어림 φ(x)/(x + 1/x) < 1 − Φ(x) < φ(x)/x (x > 0) 등 알려진 어림을 모으고(증명 없이), 2절 'First Steps' 는 Δ(x) = φ(x)/h(x) − Φ(−x) 의 도함수의 부호로 그 어림들을 증명하는 'Recipe' 를 준다. 3절 이후는 연분수 꼴의 더 날카로운 어림이다. PDF sha256 5c1491be632d627e55c462576e5c276e0bba126c8bee44c07e9d5c0657664d37."

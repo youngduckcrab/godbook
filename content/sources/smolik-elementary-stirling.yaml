@@ -1,0 +1,10 @@
+type: paper
+authors: [Jakub Smolík]
+title: "An elementary proof of Stirling's formula"
+edition: arXiv:2310.04872v2
+year: 2023
+url: https://arxiv.org/abs/2310.04872
+arxiv: "2310.04872"
+access: open
+license: CC BY 4.0
+note: "arXiv 에 공개된 2쪽짜리 짧은 글이다(분류 math.CO). arXiv 초록 쪽에 따르면 v1(2023-10-07), v2(2026-08-02) 가 있고 이 사이트는 v2 를 쓴다. PDF 첫 쪽 아래의 날짜는 'October 2023' 이다. 쪽 번호는 PDF 쪽 번호와 같다(1–2쪽). Lemma 1(수열 n!/(√n nⁿe⁻ⁿ) 이 감소하고 아래로 유계), Definition 2, Observation 3, Lemma 4(월리스 곱에서 얻는 극한), Theorem 5(상수 √(2π)), Corollary 6 으로 이루어진다. 월리스 곱 자체는 증명하지 않고 Wästlund(2007) 를 인용한다. PDF sha256 894db7c8e1ee9c18ef323a833539504b986f453339eb3a890ab33e26d4f6c744."

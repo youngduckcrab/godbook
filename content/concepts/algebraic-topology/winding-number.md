@@ -1,7 +1,7 @@
 ---
 title: 감는 수
 title_en: Winding Number
-aliases: [W(γ, a), 연속 편각, 연속 로그, 점 둘레의 감는 수, winding number, index of a closed path, continuous argument, continuous logarithm]
+aliases: ["W(γ, a)", 연속 편각, 연속 로그, 점 둘레의 감는 수, winding number, index of a closed path, continuous argument, continuous logarithm]
 kind: definition
 field: algebraic-topology
 msc: ["55M25"]

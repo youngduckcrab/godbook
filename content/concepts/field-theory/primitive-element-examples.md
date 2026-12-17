@@ -1,7 +1,7 @@
 ---
 title: 원시원의 예
 title_en: Examples of Primitive Elements
-aliases: [세제곱근과 제곱근을 합친 원시원, ℚ(∛2, √3) 의 원시원, examples of primitive elements, primitive element of Q(cube root of 2, sqrt 3)]
+aliases: [세제곱근과 제곱근을 합친 원시원, "ℚ(∛2, √3) 의 원시원", examples of primitive elements, "primitive element of Q(cube root of 2, sqrt 3)"]
 kind: proposition
 field: field-theory
 msc: ["12F05"]

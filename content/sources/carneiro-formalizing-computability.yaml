@@ -1,0 +1,10 @@
+type: paper
+authors: [Mario Carneiro]
+title: "Formalizing computability theory via partial recursive functions"
+edition: arXiv:1810.08380v3
+year: 2019
+url: https://arxiv.org/abs/1810.08380
+arxiv: "1810.08380"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "Lean 의 수학 라이브러리 mathlib 에 계산 가능성 이론을 형식화한 것을 설명하는 논문이다(ITP 2019 발표, LaTeX 원본의 \\EventLongTitle 은 '10th International Conference on Interactive Theorem Proving (ITP 2019)'). arXiv 초록 쪽에 따르면 v1(2018-10-19), v2(2019-04-01), v3(2019-07-18) 이 있고 이 사이트는 v3 을 쓴다. arXiv 판은 LIPIcs 머리글을 숨긴 판이다(원본 \\hideLIPIcs). Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 정의와 증명의 길을 인용하는 데만 쓴다. PDF 는 17쪽이고 각 쪽의 인쇄 번호가 PDF 쪽 번호와 같다. 형식 증명 자체는 출처 mathlib4-computability 의 PartrecCode.lean 에 있다. 5절이 코드(code), 평가(eval), 걸음 수를 제한한 평가(evaln)와 그것이 원시 재귀라는 것, 클리니 표준형을 다른 말로 적은 꼴, s-m-n(curry), 고정점 정리와 라이스 정리, 정지 문제를 설명한다."

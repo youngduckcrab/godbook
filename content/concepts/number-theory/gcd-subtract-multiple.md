@@ -1,7 +1,7 @@
 ---
 title: 한 수에서 다른 수의 배수를 빼도 최대공약수는 같다
 title_en: Subtracting a Multiple of One Number from the Other Does Not Change the Greatest Common Divisor
-aliases: [gcd(a, b) = gcd(a, b − an), 최대공약수의 뺄셈 성질]
+aliases: ["gcd(a, b) = gcd(a, b − an)", 최대공약수의 뺄셈 성질]
 kind: proposition
 field: number-theory
 msc: ["11A05"]

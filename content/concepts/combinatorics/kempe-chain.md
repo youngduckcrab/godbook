@@ -1,7 +1,7 @@
 ---
 title: 켐페 사슬과 맞바꾸기
 title_en: Kempe Chains and Swaps
-aliases: [켐페 사슬, 켐페 맞바꾸기, (i, j)-부분그래프, 두 색의 맞바꿈, 색 다시 칠하기, Kempe chain, Kempe swap, Kempe change]
+aliases: [켐페 사슬, 켐페 맞바꾸기, "(i, j)-부분그래프", 두 색의 맞바꿈, 색 다시 칠하기, Kempe chain, Kempe swap, Kempe change]
 kind: definition
 field: combinatorics
 msc: ["05C15"]

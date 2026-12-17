@@ -1,7 +1,7 @@
 ---
 title: 갈루아 군의 예
 title_en: Examples of Galois Groups
-aliases: [Q(√2, √5) 의 갈루아 군, 중간체와 부분군의 대응의 예, examples of Galois groups, Galois group of Q(sqrt 2, sqrt 5)]
+aliases: ["Q(√2, √5) 의 갈루아 군", 중간체와 부분군의 대응의 예, examples of Galois groups, "Galois group of Q(sqrt 2, sqrt 5)"]
 kind: proposition
 field: field-theory
 msc: ["12F10"]

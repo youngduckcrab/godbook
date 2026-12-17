@@ -1,7 +1,7 @@
 ---
 title: 중심 이항계수의 어림
 title_en: Bounds for the Central Binomial Coefficient
-aliases: [중심 이항계수, central binomial coefficient, C(2n, n) 의 어림, 4^n 과 C(2n, n)]
+aliases: [중심 이항계수, central binomial coefficient, "C(2n, n) 의 어림", "4^n 과 C(2n, n)"]
 kind: theorem
 field: number-theory
 msc: ["05A10", "11B65"]
