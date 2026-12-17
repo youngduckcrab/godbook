@@ -1,7 +1,7 @@
 ---
 title: 디리클레 지표의 예
 title_en: Examples of Dirichlet Characters
-aliases: [법 3 의 디리클레 지표, 법 4 의 디리클레 지표, 법 5 의 디리클레 지표, 법 8 의 디리클레 지표, Dirichlet characters modulo 3, 4, 5 and 8]
+aliases: [법 3 의 디리클레 지표, 법 4 의 디리클레 지표, 법 5 의 디리클레 지표, 법 8 의 디리클레 지표, "Dirichlet characters modulo 3, 4, 5 and 8"]
 kind: proposition
 field: number-theory
 msc: ["11A25"]
