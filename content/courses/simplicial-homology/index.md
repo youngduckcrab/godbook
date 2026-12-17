@@ -5,12 +5,11 @@ summary: 정수를 꼭짓점으로 하는 유한 단체 복합체에서 시작�
 level: undergrad
 order: 23
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-3, multivariable-analysis, riemann-integral, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, ring-theory-2, linear-algebra-4, complex-linear-algebra, modules-over-euclidean-domains, representation-theory-of-finite-groups, combinatorics-and-graphs]
+requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-3, multivariable-analysis, riemann-integral, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, ring-theory-2, linear-algebra-4, complex-linear-algebra, modules-over-euclidean-domains, representation-theory-of-finite-groups, combinatorics-and-graphs, topology-2, homotopy-and-fundamental-group]
 status: in-progress
 planned_units:
   - 완전열과 마이어–비토리스
   - 곡면 모양 복합체의 계산
-  - 기하적 실현
 ---
 
 호모토피와 기본군 강의는 원과 원판을 기본군으로 구별했습니다. 이 강의는 공간을 꼭짓점과 변, 삼각형, 사면체 같은 조각을 붙여 만든 유한한 조합적 대상, 곧 단체 복합체로 나타내고, 그 조각들 사이의 경계 관계에서 가군을 만들어 "구멍"을 셉니다. 이것이 단체 호몰로지입니다. 계산이 유한한 행렬의 문제로 바뀌므로, 가군과 유클리드 정역 위의 구조 정리 강의의 스미스 표준형으로 정수 계수의 호몰로지를 끝까지 계산할 수 있습니다.
