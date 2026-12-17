@@ -11,25 +11,25 @@ summary: ℝⁿ 의 부분집합 S 의 점 p 가 있어 S 의 모든 점에서 p
 requires: [set, subset, set-operations, function, real-number-arithmetic, interval, vector-space, real-function-space, euclidean-metric-on-rn, metric-space-examples, topology-examples, standard-topology-on-reals, metric-subspace-topology, subspace-topology, product-topology, max-metric-and-product-topology, maps-into-a-product, continuous-map, composition-of-continuous-maps, subspace-and-continuity, continuity-of-maps-into-rn, open-ball, convex-set, path-connected-space, homotopy-of-maps, contractible-space, abstract-simplicial-complex, simplicial-complex-examples, cone-is-acyclic, geometric-simplex, geometric-realization, path-components-of-a-realization]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.6 Topological Invariance 소절, Definition 4.1.29, Example 4.1.7, Theorem 4.1.26, p.66"
+    loc: "4.1.1 소절, Definition 4.1.3 뒤 문단, p.53; 4.1.6 Topological Invariance 소절, Definition 4.1.29, Example 4.1.7, Theorem 4.1.26, p.66; 8.5 절, Example 8.5.4, p.181"
     checked: original
-    note: "출처 Definition 4.1.29 는 축약가능을 '한 점의 호모토피 형을 갖는다'로 정의하고, Example 4.1.7 은 단위 공 Bⁿ 에서 F(x, t) = (1 − t)x 로 두어 F(x, 0) = x, F(x, 1) = 0 을 적는 것으로 단위 공이 축약가능하다고 한다. 출처는 F 의 연속을 보이지 않는다. 이 항목의 (1)은 같은 식을 0 대신 아무 점 p 로 모으는 꼴이고 연속을 곱위상과 최대 거리로 증명한다. 이 사이트의 축약가능은 contractible-space 의 정의(공집합이 아니고 항등함수가 영호모토픽)이며 그 항목의 (3)이 출처의 정의와 같음을 진술한다. 이 자리의 출처는 단체의 실현이나 뿔의 실현을 다루지 않는다. 출처 8.5절 Example 8.5.4(p.181)는 표준 단체의 곱 ∆p × ∆q 가 축약가능하다고 증명 없이 쓴다. 이 항목은 곱을 다루지 않는다. 출처 Theorem 4.1.26 은 |K| 가 축약가능하면 K 가 비순환이라고 하지만, 이 강의는 호모토피 불변성을 다루지 않으므로 (3)에서 비순환을 이끌어 내지 않는다."
+    note: "출처 Definition 4.1.29 는 축약가능을 '한 점의 호모토피 형을 갖는다'로 정의하고, Example 4.1.7 은 단위 공 Bⁿ 에서 F(x, t) = (1 − t)x 로 두어 F(x, 0) = x, F(x, 1) = 0 을 적는 것으로 단위 공이 축약가능하다고 한다. 출처는 F 의 연속을 보이지 않는다. 이 항목의 (1)은 같은 식을 0 대신 아무 점 p 로 모으는 꼴이고 연속을 곱위상과 최대 거리로 증명한다. 이 사이트의 축약가능은 contractible-space 의 정의(공집합이 아니고 항등함수가 영호모토픽)이며 그 항목의 (3)이 출처의 정의와 같음을 진술한다. 이 자리의 출처는 단체의 실현이나 뿔의 실현을 다루지 않는다. 출처 8.5절 Example 8.5.4(p.181)는 표준 단체의 곱 ∆p × ∆q 가 축약가능하다고 증명 없이 쓴다. 이 항목은 곱을 다루지 않는다. 출처 Theorem 4.1.26 은 |K| 가 축약가능하면 K 가 비순환이라고 하지만, 이 강의는 호모토피 불변성을 다루지 않으므로 (4)에서 비순환을 이끌어 내지 않는다. Definition 4.1.3 뒤 문단(p.53)은 n-단체가 Bⁿ 과 위상동형이라고 적는다. 이것과 Example 4.1.7 을 합하면 단체가 축약가능하다는 것이 나오고, (4)의 (i)은 이것을 볼록성으로 직접 보인다."
   - ref: postol-algebraic-topology-for-data-scientists
     loc: "4.1.2 Homology Groups 소절, Definition 4.1.15 뒤 문단, p.58; 4.2.2 Mayer-Vietoris Sequences 소절, Definition 4.2.2 앞 문단, p.72"
     checked: original
-    note: "p.58 의 문단은 공간의 뿔을 '바깥의 한 점을 잡고 X 의 모든 점을 그 점에 직선으로 잇는다'고 설명하고 단체 복합체의 뿔 w ∗ K 를 만든다. p.72 의 문단은 뿔이 구멍을 막고 'contractible which means they are also acyclic' 이라고 적는다. 이 항목의 (3)의 (iii)이 뿔의 실현의 축약가능성이고 증명은 출처의 '직선으로 잇는다'를 운반 단체 안의 선분으로 쓴다. 출처의 기호 w ∗ K 대신 이 강의는 Cone_w(K) 를 쓴다."
+    note: "p.58 의 문단은 공간의 뿔을 '바깥의 한 점을 잡고 X 의 모든 점을 그 점에 직선으로 잇는다'고 설명하고 단체 복합체의 뿔 w ∗ K 를 만든다. p.72 의 문단은 뿔이 구멍을 막고 'contractible which means they are also acyclic' 이라고 적는다. 이 항목의 (4)의 (iii)이 뿔의 실현의 축약가능성이고 증명은 출처의 '직선으로 잇는다'를 운반 단체 안의 선분으로 쓴다. 출처의 기호 w ∗ K 대신 이 강의는 Cone_w(K) 를 쓴다."
   - ref: robins-algebraic-topology
-    loc: "Homotopy of spaces 소절, arxiv_version.tex:212–213"
+    loc: "Homotopy of spaces 소절, arxiv_version.tex:212–213; Homological algebra 소절, arxiv_version.tex:505–506"
     checked: original
-    note: "출처는 한 점의 호모토피 형을 갖는 공간을 contractible 이라 하고, 그런 공간의 기본군은 자명하며 이것이 단일연결보다 훨씬 강하다고 적는다(S² 는 단일연결이지만 축약가능하지 않다는 예)."
+    note: "출처는 한 점의 호모토피 형을 갖는 공간을 contractible 이라 하고, 그런 공간의 기본군은 자명하며 이것이 단일연결보다 훨씬 강하다고 적는다(S² 는 단일연결이지만 축약가능하지 않다는 예). Homological algebra 소절은 축약가능한 공간의 단체 사슬 복합체에서는 k ≥ 1 에서 im d_{k+1} = ker d_k 여서 호몰로지군이 자명하다고 적는다(505–506). 이 강의는 이 사실을 쓰지 않는다."
   - ref: joswig-computing-invariants
     loc: "Homology 절, Definitions 소절, invariants-body.tex:56"
     checked: original
     note: "출처는 'Contractible complexes are R-acyclic for arbitrary R' 라고 적는다. 이 강의는 호모토피 불변성을 다루지 않으므로 이 사실을 쓰지 않는다. 뿔의 비순환성은 cone-is-acyclic 이 사슬 수준에서 따로 증명한다."
   - ref: lebl-basic-analysis-2
-    loc: "8.1.4 Convexity, 정의와 그 뒤 문단, p.16; 9.3.1 Path independent integrals, Definition 9.3.5 와 그 뒤 문단, p.86"
+    loc: "8.1.4 Convexity, 정의와 그 뒤 문단, Proposition 8.1.20, p.16; 9.3.1 Path independent integrals, Definition 9.3.5 와 그 뒤 문단, p.86–87; 9.3.3 Exercises, Exercise 9.3.4, p.89"
     checked: original
-    note: "p.16 의 정의는 볼록집합을 두 점을 잇는 선분 (1 − t)x + ty 를 품는 집합으로 정하고, 뒤 문단은 ℝ² − {0} 을 볼록이 아닌 연결집합의 예로 든다. 반례 '원점을 뺀 평면에는 선분이 모이는 점이 없다'가 같은 집합이다. Definition 9.3.5 는 ℝⁿ 의 열린집합 U 가 p 에 대해 star-shaped 인 것을 모든 x ∈ U 에서 (1 − t)p + tx ∈ U 로 정하고, 뒤 문단은 볼록이면 star-shaped 이지만 거꾸로는 아니라고 적는다. 이 항목의 (1)의 조건은 열린집합이라는 가정이 없는 같은 꼴(t 와 1 − t 를 바꾼 것)이고, 예시 '볼록이 아닌 L 자'가 볼록이 아닌 예이다."
+    note: "p.16 의 정의는 볼록집합을 두 점을 잇는 선분 (1 − t)x + ty 를 품는 집합으로 정하고, 뒤 문단은 ℝ² − {0} 을 볼록이 아닌 연결집합의 예로 든다. 반례 '원점을 뺀 평면에는 선분이 모이는 점이 없다'가 같은 집합이다. Definition 9.3.5 는 ℝⁿ 의 열린집합 U 가 p 에 대해 star-shaped 인 것을 모든 x ∈ U 에서 (1 − t)p + tx ∈ U 로 정하고, 뒤 문단은 볼록이면 star-shaped 이지만 거꾸로는 아니라고 적는다. 이 항목의 (1)의 조건은 열린집합이라는 가정이 없는 같은 꼴(t 와 1 − t 를 바꾼 것)이고, 예시 '볼록이 아닌 L 자'가 볼록이 아닌 예이다. Proposition 8.1.20 은 ℝⁿ 의 열린 공 B(x, r) 가 볼록이라고 증명하고, (2)의 B(p, r) 가 같은 공이다. Exercise 9.3.4 는 별 모양 영역이 경로연결임을 보이게 하는데, (4)의 (iv)는 (1)의 조건을 만족하는 실현이 경로연결이라는 같은 꼴의 사실이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 직선 호모토피의 연속 증명을 통독하고 출처 Example 4.1.7 이 연속을 보이지 않는다는 것을 확인"

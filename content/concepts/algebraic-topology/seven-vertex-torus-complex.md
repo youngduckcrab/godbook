@@ -11,9 +11,9 @@ summary: 꼭짓점 0부터 6까지와 삼각형 열넷으로 만든 원환면 �
 requires: [set, subset, set-operations, function, finite-set, power-set, well-ordering-principle, even-and-odd, module, module-homomorphism, submodule, generated-submodule, quotient-module, kernel-and-image-of-module-homomorphism, direct-sum-of-modules, internal-direct-sum-of-submodules, graph, walk-and-path-in-a-graph, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, graph-of-a-simplicial-complex, ordered-simplex-symbol, chain-group, boundary-map, cycles-and-boundaries, simplicial-homology, augmentation-and-reduced-homology, homology-of-a-graph, elementary-collapse, attaching-a-maximal-simplex]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.2 소절, Theorem 4.1.6, p.58; 4.3.3 소절, Example 4.3.4, p.79–80"
+    loc: "4.1.2 소절, Theorem 4.1.6, p.58; 4.1.7 소절, Theorem 4.1.36 뒤 문단, p.69; 4.3.3 소절, Example 4.3.4, p.79–80; 8.4 절, Example 8.4.3, p.178"
     checked: original
-    note: "출처는 Theorem 4.1.6 으로 '밑공간이 원환면인 복합체 T 에서 H₁(T) ≅ ℤ ⊕ ℤ, H₂(T) ≅ ℤ'를 진술하고 증명은 적지 않는다(L2884–2886). Example 4.3.4 에서는 직사각형을 접어 만든 원환면을 2-세포 하나, 1-세포 둘, 0-세포 하나인 CW 복합체로 보고, 모든 2-단체의 합의 상 γ 가 2-순환이고 2-경계가 없으므로 H₂ ≅ ℤ, 1-사슬의 생성원 둘이 순환이고 1-경계가 없으므로 H₁ ≅ ℤ ⊕ ℤ 라고 계산한다(L4018–4040). 이 항목은 꼭짓점 일곱인 단체 복합체 하나를 정해 그 단체 호몰로지를 아무 R 에서 계산하고, R = ℤ 이면 (3)이 출처의 값과 같다. (2)의 w 는 출처의 γ 처럼 모든 2-단체에 계수를 준 2-순환이다. 밑공간이 원환면이라는 것은 이 항목이 주장하지 않는다."
+    note: "출처는 Theorem 4.1.6 으로 '밑공간이 원환면인 복합체 T 에서 H₁(T) ≅ ℤ ⊕ ℤ, H₂(T) ≅ ℤ'를 진술하고 증명은 적지 않는다(L2884–2886). Example 4.3.4 에서는 직사각형을 접어 만든 원환면을 2-세포 하나, 1-세포 둘, 0-세포 하나인 CW 복합체로 보고, 모든 2-단체의 합의 상 γ 가 2-순환이고 2-경계가 없으므로 H₂ ≅ ℤ, 1-사슬의 생성원 둘이 순환이고 1-경계가 없으므로 H₁ ≅ ℤ ⊕ ℤ 라고 계산한다(L4018–4040). 이 항목은 꼭짓점 일곱인 단체 복합체 하나를 정해 그 단체 호몰로지를 아무 R 에서 계산하고, R = ℤ 이면 (3)이 출처의 값과 같다. (2)의 w 는 출처의 γ 처럼 모든 2-단체에 계수를 준 2-순환이다. 밑공간이 원환면이라는 것은 이 항목이 주장하지 않는다. 4.1.7 소절의 Theorem 4.1.36 뒤 문단은 원환면의 베티 수가 β₀ = β₂ = 1, β₁ = 2 이고 오일러 수가 0 이라고 적는다(L3526–3527). 이 항목의 (3)의 R = ℤ 경우와 같은 수이다. Example 8.4.3 은 보편 계수 정리로 원환면의 ℤ₂ 계수 호몰로지를 H₁ ≅ ℤ₂ ⊕ ℤ₂, H₂ ≅ ℤ₂ 로 계산한다(L8868–8886). 이 항목의 (3)의 R = ℤ₂ 경우와 같은 값이고, 예시 '계수가 $\\mathbb{F}_2$일 때의 $2$-순환'도 같은 계수를 다룬다."
   - ref: robins-algebraic-topology
     loc: "Simplicial homology groups 소절, arxiv_version.tex:431; Forman's discrete Morse theory 소절, Figure 9 설명, arxiv_version.tex:780"
     checked: original

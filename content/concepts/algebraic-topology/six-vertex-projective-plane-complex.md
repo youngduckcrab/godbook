@@ -11,17 +11,17 @@ summary: 꼭짓점 0부터 5까지와 삼각형 열로 만든 사영평면 모�
 requires: [set, subset, set-operations, function, finite-set, power-set, well-ordering-principle, even-and-odd, module, module-homomorphism, submodule, generated-submodule, quotient-module, kernel-and-image-of-module-homomorphism, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, graph-of-a-simplicial-complex, ordered-simplex-symbol, chain-group, boundary-map, cycles-and-boundaries, simplicial-homology, augmentation-and-reduced-homology, homology-of-simplex-and-its-boundary, elementary-collapse, attaching-a-maximal-simplex, seven-vertex-torus-complex]
 sources:
   - ref: joswig-computing-invariants
-    loc: "Elimination Strategies and Discrete Morse Theory 소절, Figure 'rp2-morse' 설명과 경계 행렬 그림, invariants-body.tex:199–207, 226–259, 262–266"
+    loc: "Homology 절의 Examples 소절, invariants-body.tex:141–144; Elimination Strategies and Discrete Morse Theory 소절, Figure 'rp2-morse' 설명과 경계 행렬 그림, invariants-body.tex:199–207, 226–259, 262–266"
     checked: original
-    note: "출처는 정이십면체의 경계에서 대척점을 같게 보아 얻은 사영평면의 삼각분할 ℝP²₆ 을 들고, 그것이 f-벡터 (6, 15, 10) 인 가장 작은 삼각분할이라고 적는다(200–202). 이 항목의 열 삼각형은 출처의 경계 행렬 ∂₂ 의 행 이름 012, 014, 023, 035, 045, 125, 134, 135, 234, 245 와 같다(230–239). 출처는 모스 짝짓기의 임계 단체가 꼭짓점 4, 변 45, 삼각형 012 의 셋이라 적고(203), 그 소거로 세 세포의 세포 분해를 얻는다고 적는다(262–266). 이 항목은 같은 삼각형 012 를 빼고 기본 붕괴로 {3, 4, 5} 위의 단체의 둘레에 닿는다. 붕괴 표의 짝은 출처의 짝짓기와 다르다(출처는 014 를 변 04 와, 이 항목은 변 01 과 짝짓는다)."
+    note: "출처는 정이십면체의 경계에서 대척점을 같게 보아 얻은 사영평면의 삼각분할 ℝP²₆ 을 들고, 그것이 f-벡터 (6, 15, 10) 인 가장 작은 삼각분할이라고 적는다(200–202). 이 항목의 열 삼각형은 출처의 경계 행렬 ∂₂ 의 행 이름 012, 014, 023, 035, 045, 125, 134, 135, 234, 245 와 같다(230–239). 출처는 모스 짝짓기의 임계 단체가 꼭짓점 4, 변 45, 삼각형 012 의 셋이라 적고(203), 그 소거로 세 세포의 세포 분해를 얻는다고 적는다(262–266). 이 항목은 같은 삼각형 012 를 빼고 기본 붕괴로 {3, 4, 5} 위의 단체의 둘레에 닿는다. 붕괴 표의 짝은 출처의 짝짓기와 다르다(출처는 014 를 변 04 와, 이 항목은 변 01 과 짝짓는다). Examples 소절은 1번째 정수 호몰로지가 ℤ/k 인 복합체 C(k) 가운데 C(2) 가 실사영평면과 위상동형이라고 적는다(141–144). C(2) 의 1번째 정수 호몰로지 ℤ/2 와 2번째 정수 호몰로지 0 은 이 항목의 (4)의 R = ℤ 값과 같다. C(2) 는 꼭짓점이 열 개여서 이 항목의 P 와 다른 복합체이다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.2 소절, Theorem 4.1.8, p.58; 4.3.4 소절, Theorem 4.3.12, p.82"
+    loc: "2.4.3 소절, Figure 2.4.2 뒤 문단, p.18; 4.1.2 소절, Theorem 4.1.8, p.58; 4.3.4 소절, Theorem 4.3.12, p.82"
     checked: original
-    note: "출처는 Theorem 4.1.8 로 '밑공간이 사영평면인 복합체 P² 에서 H₁(P²) ≅ ℤ₂, H₂(P²) ≅ 0'을 진술하고 증명은 적지 않는다(L2893–2896). Theorem 4.3.12 는 세포 호몰로지로 사영공간의 축약 호몰로지를 계산하며, P²ⁿ 에서는 0 < i < 2n 인 홀수 i 에서 ℤ/2 이고 나머지는 0 이다(L4189–4199). 이 항목은 꼭짓점 여섯인 단체 복합체 하나를 정해 그 단체 호몰로지를 아무 R 에서 계산하고, R = ℤ 이면 (4)가 출처의 값과 같다. 밑공간이 사영평면이라는 것은 이 항목이 주장하지 않는다."
+    note: "출처는 Theorem 4.1.8 로 '밑공간이 사영평면인 복합체 P² 에서 H₁(P²) ≅ ℤ₂, H₂(P²) ≅ 0'을 진술하고 증명은 적지 않는다(L2893–2896). Theorem 4.3.12 는 세포 호몰로지로 사영공간의 축약 호몰로지를 계산하며, P²ⁿ 에서는 0 < i < 2n 인 홀수 i 에서 ℤ/2 이고 나머지는 0 이다(L4189–4199). 이 항목은 꼭짓점 여섯인 단체 복합체 하나를 정해 그 단체 호몰로지를 아무 R 에서 계산하고, R = ℤ 이면 (4)가 출처의 값과 같다. 밑공간이 사영평면이라는 것은 이 항목이 주장하지 않는다. 2.4.3 소절은 직사각형의 긴 변과 짧은 변을 모두 비틀어 붙이면 실사영평면이 되고, 구면의 대척점을 모두 붙여서도 얻는다고 적는다(L1080–1085)."
   - ref: robins-algebraic-topology
-    loc: "Simplicial homology groups 소절, arxiv_version.tex:432; Basic properties of homology groups 소절, arxiv_version.tex:450"
+    loc: "Examples 소절(Homotopy), arxiv_version.tex:226; Simplicial homology groups 소절, arxiv_version.tex:432; Basic properties of homology groups 소절, arxiv_version.tex:450"
     checked: original
-    note: "출처는 사영평면이 H₀ = ℤ, H₁ = ℤ₂ 이고 k ≥ 2 에서 Hₖ = {0} 이며, 곡면을 덮는 2-사슬이 2-순환이 아니라고 적는다(432). 또 사영평면의 H₁ = ℤ₂ 는 곡면 전체를 나타내는 2-사슬의 경계가 생성하는 1-순환의 2배이기 때문이라고 적는다(450). 이 항목의 (2)의 ∂₂(x_P) = 2u_P 가 그 말을 이 복합체에서 계산한 것이다."
+    note: "출처는 사영평면이 H₀ = ℤ, H₁ = ℤ₂ 이고 k ≥ 2 에서 Hₖ = {0} 이며, 곡면을 덮는 2-사슬이 2-순환이 아니라고 적는다(432). 또 사영평면의 H₁ = ℤ₂ 는 곡면 전체를 나타내는 2-사슬의 경계가 생성하는 1-순환의 2배이기 때문이라고 적는다(450). 이 항목의 (2)의 ∂₂(x_P) = 2u_P 가 그 말을 이 복합체에서 계산한 것이다. 출처는 사영평면을 단위 원판의 경계의 대척점을 같게 보아 정의한다(226)."
 status: reviewed
 added: 2026-12-17
 updated: 2026-12-17

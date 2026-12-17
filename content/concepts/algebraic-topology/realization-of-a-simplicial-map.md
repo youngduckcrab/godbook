@@ -11,13 +11,13 @@ summary: 단체 사상 f 는 꼭짓점 e_v 를 e_{f(v)} 로 보내고 무게중�
 requires: [set, subset, set-operations, function, injective-surjective-bijective, inverse-function, function-composition, image-and-preimage, finite-set, maximum-of-finite-set, real-number-arithmetic, order-properties-of-reals, real-function-space, standard-basis, linear-map, sum-over-a-finite-set, sum-over-a-finite-set-in-an-abelian-group, free-module-on-a-finite-set, euclidean-metric-on-rn, metric-space-examples, topology-examples, subspace-topology, open-ball, open-ball-is-open, continuous-map, subspace-and-continuity, continuity-of-maps-into-rn, homeomorphism, continuous-image-of-compact, connected-space, convex-set, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, simplicial-map, geometric-simplex, geometric-realization, realization-is-compact-hausdorff]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1절, Theorem 4.1.2 와 그 뒤 문단, p.54"
+    loc: "4.1절, Theorem 4.1.2 와 그 뒤 문단, p.54; 4.1.5 소절 첫 문단, p.63; 6.4 절 첫 문단, p.135"
     checked: original
-    note: "출처 Theorem 4.1.2 는 꼭짓점 사이의 함수 f 가 한 단체를 이루는 꼭짓점을 L 의 단체를 이루는 꼭짓점으로 보내면, x = Σ t_i v_i 일 때 g(x) = Σ t_i f(v_i) 인 연속 사상 g : |K| → |L| 로 넓혀진다고 진술하고, 그 g 를 f 가 유도하는 단체 사상이라 부른다. 증명은 싣지 않는다. 그 뒤 문단은 f(v_i) 가 서로 다르기를 요구하지 않는다는 것, f(v_i) 가 서로 다르고 f 가 전단사이면 g 가 위상동형사상이 된다는 것, 두 단체 사상의 합성이 단체 사상이라는 것을 적는다. 이 항목의 (2)의 (iii)이 그 식이고, (3)이 연속, (4)가 합성, (5)가 위상동형이다. 출처의 '전단사' 조건을 이 항목은 단체 동형사상(역함수도 단체 사상)으로 둔다. 이 항목은 X_f 를 좌표의 식으로 정의하고, 그 식이 ℝ^{n_K} 위의 선형사상이라는 것(1)으로 연속을 얻는다."
+    note: "출처 Theorem 4.1.2 는 꼭짓점 사이의 함수 f 가 한 단체를 이루는 꼭짓점을 L 의 단체를 이루는 꼭짓점으로 보내면, x = Σ t_i v_i 일 때 g(x) = Σ t_i f(v_i) 인 연속 사상 g : |K| → |L| 로 넓혀진다고 진술하고, 그 g 를 f 가 유도하는 단체 사상이라 부른다. 증명은 싣지 않는다. 그 뒤 문단은 f(v_i) 가 서로 다르기를 요구하지 않는다는 것, f(v_i) 가 서로 다르고 f 가 전단사이면 g 가 위상동형사상이 된다는 것, 두 단체 사상의 합성이 단체 사상이라는 것을 적는다. 이 항목의 (2)의 (iii)이 그 식이고, (3)이 연속, (4)가 합성, (5)가 위상동형이다. 출처의 '전단사' 조건을 이 항목은 단체 동형사상(역함수도 단체 사상)으로 둔다. 이 항목은 X_f 를 좌표의 식으로 정의하고, 그 식이 ℝ^{n_K} 위의 선형사상이라는 것(1)으로 연속을 얻는다. 4.1.5 소절 첫 문단(p.63)은 단체 사상을 각 단체를 같거나 낮은 차원의 단체 안으로 보내는 연속 사상 |K| → |L| 로 다시 말하고 그것이 Theorem 4.1.2 의 사상과 같다고 적는다(L3210–3213). (2)의 (iv)가 단체의 상에 관한 그 성질이다. 6.4 절 첫 문단(p.135)은 단체 사상이 꼭짓점에서의 값으로 정해지고 f(v_i) 가 서로 다를 필요가 없다는 것을, 2-단체 [v₀, v₁, v₂] 를 f(v₀) = v₀, f(v₁) = f(v₂) = v₁ 로 변 [v₀, v₁] 위에 접는 예로 보인다(L6803–6810). 예시 '삼각형을 변 위로 접기'가 같은 사상이다."
   - ref: robins-algebraic-topology
     loc: "Simplicial complexes 소절, arxiv_version.tex:348–349"
     checked: original
-    note: "출처는 추상 단체 복합체를 유클리드 공간에 넣은 것(embedded complex)을 그 복합체의 geometric realization 이라 부른다. 이 항목의 (6)은 부분 복합체 L 의 실현 X_L 과, K 의 실현 안에 놓인 X_K(L) 이 위상동형이라는 것이다."
+    note: "출처는 추상 단체 복합체를 유클리드 공간에 넣은 것(embedded complex)을 그 복합체의 geometric realization 이라 부른다. 이 항목의 (6)은 부분 복합체 L′ 의 실현 X_{L′} 과, K 의 실현 안에 놓인 X_K(L′) 이 위상동형이라는 것이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 직선 호모토피의 연속 증명을 통독하고 출처 Example 4.1.7 이 연속을 보이지 않는다는 것을 확인"

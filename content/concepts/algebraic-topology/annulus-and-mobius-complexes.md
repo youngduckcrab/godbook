@@ -11,15 +11,15 @@ summary: 삼각형 여섯 개로 만든 원환 모양 복합체와 삼각형 다
 requires: [set, subset, set-operations, function, finite-set, power-set, well-ordering-principle, even-and-odd, module, module-homomorphism, submodule, generated-submodule, quotient-module, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, ordered-simplex-symbol, chain-group, boundary-map, cycles-and-boundaries, simplicial-homology, homology-of-simplex-and-its-boundary, elementary-collapse]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "2.1.2 소절, Figure 2.1.2 앞 문단, p.7; 2.4 절, Figure 2.4.1 뒤 문단, p.17"
+    loc: "2.1.2 소절, Figure 2.1.2 앞 문단, p.7; 2.4.3 소절, Figure 2.4.1 뒤 문단, p.17; 9.3 절, Definition 9.3.5 뒤 문단, p.194"
     checked: original
-    note: "출처는 원과 구간의 곱 S¹ × I 를 원기둥이라 하고, 뫼비우스 띠는 원기둥처럼 보이지만 비틀림이 있다고 적으며 그림 2.1.2 에 둘을 그린다(L586–595). 2.4 절에서는 직사각형의 짧은 두 변을 비틀어 붙이면 뫼비우스 띠가 된다고 적는다(L1058–1062). 이 항목은 공간을 다루지 않고, 그 이름을 빌린 단체 복합체 둘의 호몰로지를 계산한다."
+    note: "출처는 원과 구간의 곱 S¹ × I 를 원기둥이라 하고, 뫼비우스 띠는 원기둥처럼 보이지만 비틀림이 있다고 적으며 그림 2.1.2 에 둘을 그린다(L586–595). 2.4 절에서는 직사각형의 짧은 두 변을 비틀어 붙이면 뫼비우스 띠가 된다고 적는다(L1058–1062). 9.3 절은 다발 공간을 국소적으로는 곱이지만 비틀림이 있을 수 있는 공간이라 하고, 이 점에서 뫼비우스 띠가 S¹ × I 인 원기둥과 다르다고 적는다(L9669–9670). 이 항목은 공간을 다루지 않고, 그 이름을 빌린 단체 복합체 둘의 호몰로지를 계산한다."
   - ref: robins-algebraic-topology
-    loc: "Examples 소절(Homotopy), arxiv_version.tex:224"
+    loc: "Homotopy of spaces 소절, arxiv_version.tex:198–209; Examples 소절(Homotopy), arxiv_version.tex:224"
     checked: original
-    note: "출처는 원과 호모토피 동치인 공간으로 원환(annulus), 뫼비우스 띠, 원기둥, 원점을 뺀 평면을 들고 그 기본군이 원의 것과 같다고 적는다. 이 항목의 (1)과 (2)에서 두 복합체의 호몰로지가 모두 삼각형의 둘레의 것과 같은 것은 그 말과 같은 방향의 사실이다."
+    note: "출처는 원과 호모토피 동치인 공간으로 원환(annulus), 뫼비우스 띠, 원기둥, 원점을 뺀 평면을 들고 그 기본군이 원의 것과 같다고 적는다. 이 항목의 (1)과 (2)에서 두 복합체의 호몰로지가 모두 삼각형의 둘레의 것과 같은 것은 그 말과 같은 방향의 사실이다. Homotopy of spaces 소절(198–209)은 극좌표로 정한 원환 A = {(r, θ) : 1 ≤ r ≤ 2} 가 단위원과 같은 호모토피 형을 갖는다는 것을 포함 사상, 반지름 방향의 사영, 호모토피 F(r, θ, t) = (1 + t(r − 1), θ) 로 보이고, 이것을 변형 수축의 예라 한다. 이 항목의 (1)에서 원환 모양 복합체 A 가 기본 붕괴로 삼각형의 둘레에 닿는 것은 같은 이름의 대상에 대한 단체 복합체 쪽의 사실이다."
   - ref: joswig-computing-invariants
-    loc: "Homology 절, Examples 소절, invariants-body.tex:146–151"
+    loc: "Homology 절, Examples 소절, invariants-body.tex:145–150"
     checked: original
     note: "출처는 복합체 C(k) 와 삼각분할한 원기둥 S¹ × [0,1] 을 쐐기로 거듭 이으면 모든 유한생성 아벨군이 순수 2차원 단체 복합체의 첫째 정수 호몰로지군으로 나타난다고 적는다. 원기둥이 기여하는 몫은 ℤ 하나이고, 이것은 이 항목의 (1)의 H_1(A; ℤ) ≅ ℤ 와 같다."
 status: reviewed
