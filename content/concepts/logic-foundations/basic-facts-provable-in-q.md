@@ -11,7 +11,7 @@ requires: [robinson-arithmetic, nonstandard-model-of-arithmetic, recursion-theor
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Representability in Q 장, Basic Functions are Representable in Q 절, Lemma q-proves-neq 와 그 증명, Lemma q-proves-add 와 그 증명, Lemma q-proves-mult 와 문제, content/incompleteness/representability-in-q/basic-representable.tex:70–108, 150–214"
+    loc: "Representability in Q 장, Basic Functions are Representable in Q 절, Lemma q-proves-neq 와 그 증명, Lemma q-proves-add 와 그 증명, Lemma q-proves-mult 와 문제, content/incompleteness/representability-in-q/basic-representable.tex:73–108, 150–214"
     checked: original
     note: "(4)는 Lemma q-proves-neq(73–76행)이고 증명(78–100행)은 n 에 대한 귀납으로 Q₂ 와 Q₁ 을 쓴다. 귀납 단계의 m = 0 경우를 출처는 'handled as above' 라고만 하고, 이 항목은 앞의 ¬ 0̇ ≐ ṡ n̄ 에 같음의 대칭을 더해 ¬ ṡ n̄ ≐ 0̇ 을 얻는다. 102–108행은 이 귀납이 Q 바깥의 귀납이라고 적는다. (2)의 덧셈은 Lemma q-proves-add(150–153행)이고 증명(155–165행)은 m 에 대한 귀납으로 Q₄, Q₅ 를 쓴다. 이 항목의 증명과 같은 길이다. 곱셈은 Lemma q-proves-mult(200–203행)이고 출처의 증명은 'Exercise'(205행)이며 207–209행의 문제가 그 증명을 요구한다. 이 항목은 둘째 인자에 대한 귀납으로 Q₆, Q₇ 과 덧셈의 경우를 써서 증명한다."
   - ref: open-logic-project-text

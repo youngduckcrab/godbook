@@ -11,7 +11,7 @@ requires: [godel-first-incompleteness-theorem, omega-consistency, tarski-undefin
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Theories and Computability 장, Q has no Complete, Consistent, Axiomatizable Extensions 절, 정리 뒤의 설명, content/incompleteness/theories-computability/first-incompleteness.tex:26–43"
+    loc: "Theories and Computability 장, Q has no Complete, Consistent, Axiomatizable Extensions 절, 정리 뒤의 설명, content/incompleteness/theories-computability/first-incompleteness.tex:14–43"
     checked: original
     note: "출처는 𝖰 의 완전하고 무모순이며 공리화 가능한 확장이 없다는 정리(14–18행) 뒤의 설명에서, 셋 가운데 하나를 버리면 나머지 둘은 가질 수 있다고 하며 'the set of true sentences of arithmetic is complete and consistent, but it is not computably axiomatized'(42–43행)라고 적는다. (2)는 이 문장의 마지막 부분이다. 출처는 그 정리를, 𝖰 의 무모순이고 결정가능한 확장이 없다는 것과 완전하고 공리화 가능한 이론은 결정가능하다는 것으로 증명하고(20–24행), 이 항목은 (1)을 괴델의 제1 불완전성 정리의 (4), (5)로 보인다."
   - ref: open-logic-project-text

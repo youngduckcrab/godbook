@@ -13,7 +13,7 @@ sources:
   - ref: open-logic-project-text
     loc: "Theories and Computability 장, Consistent Extensions of Q are Undecidable 절, Lemma, content/incompleteness/theories-computability/extensions-of-q-not-decidable.tex:24–37"
     checked: original
-    note: "출처는 이항 계산 가능 관계 R(x, y) 가운데, 모든 일항 계산 가능 관계 S(y) 에 대해 어떤 k 가 있어 모든 y 에서 S(y) 와 R(k, y) 가 같아지는 것을 universal computable relation 이라 하고 그런 것이 없다고 진술한다. 증명은 S(y) 를 ¬R(y, y) 로 두고 y = k 에서 모순을 얻는다. 출처는 S 가 계산 가능하다는 것을 근거 없이 말한다. 이 항목은 이것을 재귀 관계의 여집합과 대입으로 보이고, 어긋나는 자리 y = e 를 진술 (1)에 두었다."
+    note: "출처는 이항 계산 가능 관계 R(x, y) 가운데, 모든 일항 계산 가능 관계 S(y) 에 대해 어떤 k 가 있어 모든 y 에서 S(y) 와 R(k, y) 가 같아지는 것을 universal computable relation 이라 하고 그런 것이 없다고 진술한다. 증명은 S(y) 를 ¬R(y, y) 로 두고 y = k 에서 모순을 얻는다. 출처는 'Since S(y) is computable'(33행)이라고만 적는다. 이 항목은 이것을 재귀 관계의 여집합과 대입으로 보이고, 어긋나는 자리 y = e 를 진술 (1)에 두었다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자의 확인(참인 산술의 따름정리에 증명이 없다는 출처 주장을 원문 대조, 모순인 Γ 의 경우)"
