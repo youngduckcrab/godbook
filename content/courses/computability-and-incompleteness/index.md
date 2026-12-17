@@ -5,7 +5,7 @@ summary: 원시 재귀 함수와 부분 재귀 함수로 "계산 가능한 함�
 level: undergrad
 order: 26
 track: 기초
-requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, riemann-integral, combinatorics-and-graphs, lebesgue-integration, mathematical-logic-intro, set-theory-size-order-choice]
+requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, abstract-algebra, ring-theory-2, riemann-integral, combinatorics-and-graphs, lebesgue-integration, mathematical-logic-intro, set-theory-size-order-choice]
 status: in-progress
 planned_units:
   - 표기와 클리니 표준형
