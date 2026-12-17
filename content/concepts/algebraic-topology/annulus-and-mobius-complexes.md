@@ -8,7 +8,7 @@ field: algebraic-topology
 msc: ["55U10"]
 level: undergrad
 summary: 삼각형 여섯 개로 만든 원환 모양 복합체와 삼각형 다섯 개로 만든 뫼비우스 띠 모양 복합체는 기본 붕괴를 거듭해 삼각형의 둘레에 닿으므로 둘 다 0번째와 1번째 호몰로지가 R 와 동형이고 나머지는 영가군이다. 삼각형 하나에만 드는 변으로 이루어진 가장자리 사이클의 류는 원환 모양에서는 생성원이고, 뫼비우스 띠 모양에서는 생성원의 2배이다.
-requires: [set, subset, set-operations, function, finite-set, power-set, well-ordering-principle, even-and-odd, module, module-homomorphism, submodule, generated-submodule, quotient-module, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, ordered-simplex-symbol, chain-group, boundary-map, cycles-and-boundaries, simplicial-homology, homology-of-simplex-and-its-boundary, elementary-collapse]
+requires: [set, subset, set-operations, function, finite-set, power-set, well-ordering-principle, even-and-odd, module, module-homomorphism, submodule, generated-submodule, quotient-module, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, ordered-simplex-symbol, chain-group, boundary-map, cycles-and-boundaries, simplicial-homology, homology-of-simplex-and-its-boundary, elementary-collapse, ring-examples, integers-modulo-n, finite-integral-domain-is-a-field]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
     loc: "2.1.2 소절, Figure 2.1.2 앞 문단, p.7; 2.4.3 소절, Figure 2.4.1 뒤 문단, p.17; 9.3 절, Definition 9.3.5 뒤 문단, p.194"
