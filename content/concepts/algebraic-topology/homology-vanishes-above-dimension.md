@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 복합체의 차원을 가장 큰 면의 차원으로 두고, k > dim Δ 이면 C_k(Δ; R) = 0 이고 따라서 H_k(Δ; R) = 0 이라고 적는다. 이 항목의 (1)의 (iii)이 이에 해당한다."
   - ref: robins-algebraic-topology
-    loc: "Simplicial homology groups 소절, arxiv_version.tex:467"
+    loc: "Basic properties of homology groups 소절, arxiv_version.tex:467"
     checked: original
     note: "출처는 성질 목록에서 복합체의 모든 단체의 차원이 m 이하이면 k > m 에서 H_k = {0} 이라고 적는다. 이 항목의 (1)의 (iii)이 이에 해당한다."
   - ref: postol-algebraic-topology-for-data-scientists

@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "출처 Definition 4.1.10 은 p-사슬을 방향을 준 p-단체 위의 정수값 함수로서 반대 방향에서 값의 부호가 바뀌고 유한 개를 빼고 0 인 것으로 정의하고, 값을 더해 아벨군 C_p(K) 를 만든다. 바로 뒤에서 p > dim K 이거나 p < 0 이면 C_p(K) = 0 으로 둔다. Theorem 4.1.3 은 단체마다 방향을 하나 정해 기본 사슬(Definition 4.1.11)을 모으면 기저가 된다고 진술하고 증명은 적지 않는다. 이 항목은 방향을 준 단체 대신 단체 자체 위의 함수 R^{K^{(p)}} 를 사슬군으로 두고, 방향은 방향 기호 [w_0, …, w_p] = ±e_σ 로 나타낸다. 계수는 정수 대신 단위원을 갖는 가환환 R 이다. 출처의 '단체마다 방향을 정한다'는 이 항목에서 크기순 꼭짓점 열의 방향 기호 [u_0, …, u_p] = e_σ 에 해당한다((3))."
   - ref: mishra-simplicial-homology
-    loc: "Group of Oriented p-chains 절, Definition 'p-chain on Simplicial Complex', Definition 'p-chain group', Theorem (C_p(K) 는 자유 아벨군), Definition 'Elementary Chain', Lemma 'Computing Bases of Chain Groups via Elementary Chains', 5HomologyGroups.tex:431–437, 514–524, 586–632, 706–773"
+    loc: "Group of Oriented p-chains 절, Definition 'p-chain on Simplicial Complex', Definition 'p-chain group', Theorem (C_p(K) 는 자유 아벨군), Definition 'Elementary Chain', Lemma 'Computing Bases of Chain Groups via Elementary Chains', 5HomologyGroups.tex:432–438, 514–524, 586–632, 706–773"
     checked: original
     note: "출처 Definition 'p-chain on Simplicial Complex' 와 'p-chain group' 은 Postol 과 같은 함수꼴로 사슬을 정의한다. 자유 아벨군임을 보이는 정리(586)의 증명은 δ_σ 를 σ 에서 1, 나머지 모든 방향을 준 단체에서 0 인 함수로 두는데(595–602), p ≥ 1 이면 이 함수는 반대 방향 σ′ 에서 값이 0 이어서 정의의 조건 c(σ′) = −c(σ) 를 만족하지 않는다. Lemma 'Computing Bases of Chain Groups via Elementary Chains' 의 증명은 반대 방향에서 −1 인 기본 사슬 δ_σ 를 쓰지만, 방향을 준 단체 전체에 대한 {δ_σ} 를 기저라 하고 'σ and σ̄ are treated as different elements in the basis' 라고 적는다(756). 이 기본 사슬은 δ_σ̄ = −δ_σ 를 만족하므로, 기저가 되는 것은 Lemma 의 진술처럼 단체마다 방향을 하나씩 정한 것이다. 이 항목의 기저는 단체마다 하나인 e_σ 이다((2))."
   - ref: joswig-computing-invariants

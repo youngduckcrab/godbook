@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처 Theorem 4.1.5 는 구면 Sⁿ 의 호몰로지가 p ≥ 1, p ≠ n 에서 0 이고 n ≥ 1 에서 H_n(Sⁿ) ≅ ℤ 라고 진술하고, 바로 앞 문장에서 증명은 참고문헌이나 교과서를 보라고 적는다. 이 항목은 위상 공간을 쓰지 않고, 원소가 n + 1 개인 집합 위의 단체의 둘레라는 복합체에서 같은 꼴의 값을 (2)와 (3)으로 증명한다(그 복합체의 차원은 n − 1 이다)."
   - ref: robins-algebraic-topology
-    loc: "Simplicial homology 절, 친숙한 공간의 호몰로지 목록, arxiv_version.tex:426–433"
+    loc: "Simplicial homology groups 소절, 친숙한 공간의 호몰로지 목록, arxiv_version.tex:426–433"
     checked: original
     note: "출처는 구면의 호몰로지가 H_0(Sⁿ) = ℤ, H_n(Sⁿ) = ℤ, 나머지 차원에서 0 이라는 것을 다른 공간의 호몰로지와 함께 목록으로 적는다."
   - ref: mishra-simplicial-homology
-    loc: "Example '2-Cycle', 5HomologyGroups.tex:1147–1184; Example 'Homology Group of Boundary of Triangle', :1377–1415"
+    loc: "Homology Groups 절, Example '2-Cycle', 5HomologyGroups.tex:1147–1191; Computation of Homology Group of Simplicial Complex 절, Example 'Homology Group of Boundary of Triangle', :1377–1472"
     checked: original
     note: "출처 Example '2-Cycle' 은 사면체의 네 삼각형으로 만든 2-사슬 σ_1 − σ_2 + σ_3 − σ_4 의 경계가 0 임을 항마다 전개해 확인한다. 이 항목의 예 '꼭짓점 넷인 단체의 둘레'의 순환 z_V 는 그 사슬의 −1 배이다. Example 'Homology Group of Boundary of Triangle' 은 n = 2 의 경우를 연립방정식으로 계산해 H_1 ≅ ℤ 를 얻는다."
 status: reviewed

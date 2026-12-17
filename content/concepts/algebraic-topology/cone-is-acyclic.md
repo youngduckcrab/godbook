@@ -11,13 +11,13 @@ summary: 복합체의 모든 단체에 꼭짓점 w 를 더한 것이 다시 단�
 requires: [set, subset, set-operations, function, injective-surjective-bijective, finite-set, adding-or-removing-an-element, number-of-elements-is-unique, subset-of-finite-set, well-ordering-principle, even-and-odd, module, module-homomorphism, submodule, kernel-and-image-of-module-homomorphism, quotient-module, free-module-on-a-finite-set, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, ordered-simplex-symbol, chain-group, boundary-map, boundary-of-boundary-is-zero, cycles-and-boundaries, simplicial-homology, homology-of-small-complexes, augmentation-and-reduced-homology]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.2 소절, Definition 4.1.15 뒤의 뿔 문단과 Theorem 4.1.11, p.58"
+    loc: "4.1.2 소절, Example 4.1.5, p.57; Definition 4.1.15 뒤의 뿔 문단과 Theorem 4.1.11, p.58"
     checked: original
-    note: "출처는 복합체 K 의 단체 σ = [a_0, …, a_p] 마다 [w, a_0, …, a_p] 와 그 모든 부분을 넣어 뿔 w ∗ K 를 만들고, Theorem 4.1.11 에서 뿔의 축약 호몰로지가 모든 p 에서 0 이라고 진술한다. 그 정리 바로 뒤의 문단은 증명 대신 차원이 1 보다 큰 단체가 한 차원 낮은 단체의 뿔이므로 그 호몰로지를 안다고 적고, 다음 문단은 상대 호몰로지로 넘어간다. 이 항목의 (3)과 (4)가 Theorem 4.1.11 에 해당하고, (5)는 꼭짓점이 하나나 둘인 꽉 찬 단체도 포함한다. 이 항목은 기호 ∗ 를 쓰지 않고 뿔 연산자 κ^w_p 로 증명한다."
+    note: "출처는 복합체 K 의 단체 σ = [a_0, …, a_p] 마다 [w, a_0, …, a_p] 와 그 모든 부분을 넣어 뿔 w ∗ K 를 만들고, Theorem 4.1.11 에서 뿔의 축약 호몰로지가 모든 p 에서 0 이라고 진술한다. 그 정리 바로 뒤의 문단은 증명 대신 점의 축약 호몰로지가 0 이라고 적고, 차원이 1 보다 큰 단체가 한 차원 낮은 단체의 뿔이므로 그 호몰로지를 안다고 적고, 다음 문단은 상대 호몰로지로 넘어간다. 이 항목의 (3)과 (4)가 Theorem 4.1.11 에 해당하고, (5)는 꼭짓점이 둘인 꽉 찬 단체(차원 1)까지 모든 꽉 찬 단체를 다룬다. 이 항목은 기호 ∗ 를 쓰지 않고 뿔 연산자 κ^w_p 로 증명한다. Example 4.1.5(p.57)는 대각선으로 나눈 속 찬 정사각형에서 H_1 = 0 을 계산하며, 이 항목의 예시 '대각선으로 나눈 정사각형의 둘레를 메우는 사슬' 의 복합체와 같다."
   - ref: joswig-computing-invariants
     loc: "Homology 절, Definitions 소절, invariants-body.tex:55–60"
     checked: original
-    note: "출처는 축약 호몰로지가 모두 0 인 복합체를 R-acyclic 이라 부르는 정의를 둔다. 이 항목의 (3)의 결론이 그 뜻의 비순환이다."
+    note: "출처는 연결이고 k > 0 인 모든 H_k(Δ; R) 가 0 인 복합체를 R-acyclic 이라 부르고, 축약 가능한 복합체는 모든 R 에서 R-acyclic 이라고 적은 뒤(55–56) 축약 호몰로지를 정의한다(56–60). 이 사이트의 비순환은 첨가 사상과 축약 호몰로지의 (4)에 의해 이 조건과 같고, 이 항목의 (3)의 결론이 그 뜻의 비순환이다."
 status: reviewed
 added: 2026-12-17
 updated: 2026-12-17

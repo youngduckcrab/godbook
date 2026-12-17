@@ -10,9 +10,9 @@ summary: 0-사슬의 계수를 모두 더하는 첨가 사상 ε 은 경계를 0
 requires: [set, subset, function, injective-surjective-bijective, finite-set, abstract-simplicial-complex, simplicial-complex-examples, graph-of-a-simplicial-complex, components-of-a-graph, finite-sums-in-a-ring, sum-over-a-finite-set-in-an-abelian-group, module, module-homomorphism, submodule, kernel-and-image-of-module-homomorphism, quotient-module, first-isomorphism-theorem-for-modules, direct-sum-of-modules, internal-direct-sum-of-submodules, independence-and-basis-of-modules, free-module, free-module-on-a-finite-set, integral-domain, rank-of-free-module-over-a-domain, chain-group, boundary-map, cycles-and-boundaries, simplicial-homology, homology-of-small-complexes, homology-vanishes-above-dimension, zeroth-homology-and-components]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.2 소절, Definition 4.1.14, Theorem 4.1.10, Definition 4.1.15, p.58"
+    loc: "4.1.2 소절, Definition 4.1.14, Theorem 4.1.10, Definition 4.1.15, Theorem 4.1.11 뒤 문단, p.58"
     checked: original
-    note: "출처 Definition 4.1.14 는 꼭짓점마다 ϵ(v) = 1 인 전사 준동형 ϵ : C_0(K) → ℤ 를 augmentation map 이라 하고, ϵ(c) 가 c 의 꼭짓점에서의 값의 합이라는 것과 ϵ(∂_1[v_0, v_1]) = 1 − 1 = 0 에서 im ∂_1 ⊂ ker ϵ 임을 적은 뒤 H̃_0(K) = ker ϵ / im ∂_1, p ≥ 1 이면 H̃_p(K) = H_p(K) 로 정의한다. Theorem 4.1.10 은 H̃_0(K) 가 자유 아벨군이고 H̃_0(K) ⊕ ℤ ≅ H_0(K) 라고 진술하고, 뒤 문단은 |K| 가 연결이면 H̃_0(K) = 0 이며 한 성분의 꼭짓점 v_{α_0} 를 고정하면 v_α − v_{α_0} 들이 H̃_0(K) 의 기저라고 적는다. Definition 4.1.15 는 축약 호몰로지가 모든 차원에서 0 인 복합체를 acyclic 이라 한다. 이 항목의 정의와 (1), (2), (3), 비순환의 정의가 이에 해당하고, 이 항목은 R 계수로 쓰며 빈 복합체에는 축약 호몰로지를 두지 않는다."
+    note: "출처 Definition 4.1.14 는 꼭짓점마다 ϵ(v) = 1 인 전사 준동형 ϵ : C_0(K) → ℤ 를 augmentation map 이라 하고, ϵ(c) 가 c 의 꼭짓점에서의 값의 합이라는 것과 ϵ(∂_1[v_0, v_1]) = 1 − 1 = 0 에서 im ∂_1 ⊂ ker ϵ 임을 적은 뒤 H̃_0(K) = ker ϵ / im ∂_1, p ≥ 1 이면 H̃_p(K) = H_p(K) 로 정의한다. Theorem 4.1.10 은 H̃_0(K) 가 자유 아벨군이고 H̃_0(K) ⊕ ℤ ≅ H_0(K) 라고 진술하고, 뒤 문단은 |K| 가 연결이면 H̃_0(K) = 0 이며 한 성분의 꼭짓점 v_{α_0} 를 고정하면 v_α − v_{α_0} 들이 H̃_0(K) 의 기저라고 적는다. Definition 4.1.15 는 축약 호몰로지가 모든 차원에서 0 인 복합체를 acyclic 이라 한다. 이 항목의 정의와 (1), (2), (3), 비순환의 정의가 이에 해당하고, 이 항목은 R 계수로 쓰며 빈 복합체에는 축약 호몰로지를 두지 않는다. Theorem 4.1.11 뒤 문단은 점의 축약 호몰로지가 0 이고 차원이 1 보다 큰 단체도 그렇다고 적는데, 이 항목의 (5)의 점 복합체와 꽉 찬 단체에 해당한다."
   - ref: joswig-computing-invariants
     loc: "Homology 절, Definitions 소절, invariants-body.tex:55–60"
     checked: original

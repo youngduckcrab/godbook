@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 p-사슬을 방향을 준 p-단체에서 정수로 가는 함수로서 반대 방향에서 부호가 바뀌는 것으로 정의하고(Definition 4.1.10), 기본 사슬(Definition 4.1.11)을 두어 Theorem 4.1.3 에서 'Cp (K) is a free abelian group. The basis is obtained by orienting each p-simplex and using the corresponding elementary chains.' 라고 진술한다. 증명은 적지 않는다. 이 항목은 정수 대신 단위원을 갖는 가환환 R 에서, 방향을 따지지 않는 유한집합 X 위의 함수 전체로 같은 꼴의 기저를 증명한다. R = ℤ, X = K^{(p)} 인 경우가 출처의 사슬군과 같은 꼴이다."
   - ref: mishra-simplicial-homology
-    loc: "Group of Oriented p-chains 절, Theorem (thm:CpK-is-free) 과 그 증명, 5HomologyGroups.tex:586–617; Definition 'Elementary Chain', :621–632; Lemma 'Computing Bases of Chain Groups via Elementary Chains', :706–777; Corollary 'Universal Mapping Property of Chain Group', :786–790"
+    loc: "Group of Oriented p-chains 절, Theorem (thm:CpK-is-free) 과 그 증명, 5HomologyGroups.tex:586–617; Definition 'Elementary Chain', :621–632; Lemma 'Computing Bases of Chain Groups via Elementary Chains', :706–773; Corollary 'Universal Mapping Property of Chain Group', :786–788"
     checked: original
-    note: "출처의 정리(586–588)는 p-사슬군이 자유 아벨군이고 방향을 준 p-단체 전체가 그 기저라고 진술하고, 증명(590–617)에서 τ = σ 일 때 1, 그 밖에서 0 인 함수 δ_σ 가 일차독립이고 모든 사슬을 Σ c(σ)δ_σ 로 쓴다는 것을 보인다. (3)의 f = Σ f(x)e_x 는 그 증명의 식과 같은 꼴이다. 바로 뒤의 Definition 'Elementary Chain'(621–632)은 반대 방향의 단체에서 값이 −1 인 함수를 기본 사슬로 정의한다. Corollary 'Universal Mapping Property of Chain Group'(786–790)은 방향을 준 p-단체에서 아벨군 G 로 가는 함수가 f(−σ) = −f(σ) 를 만족하면 C_p(K) → G 인 준동형으로 하나뿐으로 넓혀진다고 진술하고 증명은 적지 않는다. (5)는 같은 꼴의 보편 성질을 R-가군 값에서 증명한다."
+    note: "출처의 정리(586–588)는 p-사슬군이 자유 아벨군이고 방향을 준 p-단체 전체가 그 기저라고 진술하고, 증명(590–617)에서 τ = σ 일 때 1, 그 밖에서 0 인 함수 δ_σ 가 일차독립이고 모든 사슬을 Σ c(σ)δ_σ 로 쓴다는 것을 보인다. (3)의 f = Σ f(x)e_x 는 그 증명의 식과 같은 꼴이다. 바로 뒤의 Definition 'Elementary Chain'(621–632)은 반대 방향의 단체에서 값이 −1 인 함수를 기본 사슬로 정의한다. Corollary 'Universal Mapping Property of Chain Group'(786–788)은 방향을 준 p-단체에서 아벨군 G 로 가는 함수가 f(−σ) = −f(σ) 를 만족하면 C_p(K) → G 인 준동형으로 하나뿐으로 넓혀진다고 진술하고 증명은 적지 않는다. (5)는 같은 꼴의 보편 성질을 R-가군 값에서 증명한다."
   - ref: joswig-computing-invariants
     loc: "Homology 절, Definitions 소절, invariants-body.tex:39–45"
     checked: original

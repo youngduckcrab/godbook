@@ -10,11 +10,11 @@ summary: 단체 복합체 K 와 p ≥ 1 에서 K^{(p)} 가 비어 있지 않을 
 requires: [set, subset, function, injective-surjective-bijective, finite-set, abstract-simplicial-complex, ordered-simplex-symbol, module, module-homomorphism, kernel-and-image-of-module-homomorphism, generated-submodule, independence-and-basis-of-modules, free-module-on-a-finite-set, ring-homomorphism, restriction-of-scalars, matrix-over-a-ring, matrix-product-over-a-ring, invertible-matrix-over-a-domain, equivalent-matrices, matrix-of-homomorphism-of-free-modules, chain-group, boundary-map, boundary-of-boundary-is-zero, cycles-and-boundaries]
 sources:
   - ref: mishra-simplicial-homology
-    loc: "Homology Groups 절, Algorithm(제목 Computation of p-th Homology Group H_p(K)), Example 'Homology Group of Boundary of Triangle', 5HomologyGroups.tex:1334–1373, 1377–1472"
+    loc: "Computation of Homology Group of Simplicial Complex 절, Algorithm(제목 Computation of p-th Homology Group H_p(K)), Example 'Homology Group of Boundary of Triangle', 5HomologyGroups.tex:1334–1373, 1377–1472"
     checked: original
     note: "출처 Algorithm 은 각 차원의 단체를 방향을 정해 나열하고, 경계 사상을 성분이 +1, −1, 0 인 행렬로 나타낸 뒤 핵과 상을 구하라고 적는다. 이 항목의 정의와 (1)이 이에 해당한다. Example 'Homology Group of Boundary of Triangle' 은 1-단체를 [a_0, a_1], [a_1, a_2], [a_2, a_0] 의 순서로 나열해 ∂_1 의 행렬을 쓰고, 핵을 연립방정식으로 구한다. 셋째 기저가 [a_2, a_0] 이어서 그 행렬의 셋째 열은 크기순 꼭짓점 열 [a_0, a_2] 를 기저로 쓴 행렬의 셋째 열에 −1 을 곱한 것이다. 이 항목은 기저를 늘 e_σ(크기순 꼭짓점 열의 방향 기호)로 둔다. 이 항목의 '삼각형의 둘레의 경계 행렬' 은 같은 복합체에서 둘째·셋째 1-단체의 나열 순서와 셋째 기저의 부호를 바꾼 계산이다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.2 소절, Definition 4.1.18, p.60"
+    loc: "4.1.4 소절, Theorem 4.1.13 뒤 문단과 Definition 4.1.18, p.60"
     checked: original
     note: "출처는 호몰로지 군을 계산하려면 경계 사상의 행렬로 일한다고 적고, Definition 4.1.18 에서 두 자유 아벨군의 기저에 관한 준동형 f 의 행렬을 f(a_j) = Σ λ_ij a′_i 의 정수 λ_ij 로 정의한다. 이 항목은 자유 가군 사이 준동형의 행렬을 ∂_p 에 쓴 것이다."
   - ref: robins-algebraic-topology

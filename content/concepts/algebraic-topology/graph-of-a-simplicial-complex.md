@@ -10,17 +10,17 @@ summary: 빈 복합체가 아닌 단체 복합체 K 의 꼭짓점과 1-단체로
 requires: [set, subset, set-operations, function, image-and-preimage, finite-set, number-of-elements-is-unique, equivalence-relation, partition, graph, subgraph, walk-and-path-in-a-graph, components-of-a-graph, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, simplicial-map]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1절, Definition 4.1.7 뒤 문단, p.54; Theorem 4.1.9 와 그 증명의 개요, p.58"
+    loc: "4.1절, Definition 4.1.5 와 그 뒤 문단, p.53; Theorem 4.1.9 와 그 증명의 개요, p.58"
     checked: original
-    note: "출처는 꼭짓점과 변만 남긴 복합체를 1-뼈대라 부르고(Definition 4.1.7 뒤 문단), Theorem 4.1.9 의 증명 개요에서 실현 |K| 의 같은 연결 성분에 있는 두 꼭짓점은 1-단체 [v, a_1], [a_1, a_2], …, [a_{n−1}, w] 의 길로 이어진다는 것과 한 단체는 한 성분에만 놓인다는 것을 쓴다. 이 항목은 실현 없이 1-단체로 만든 그래프 G_K 의 연결 성분으로 복합체의 성분을 정의하고, 한 단체가 한 성분에만 든다는 것을 (2)에서 증명한다."
+    note: "출처는 꼭짓점과 변만 남긴 복합체를 1-뼈대라 부르고(Definition 4.1.5 와 그 뒤 문단), Theorem 4.1.9 의 증명 개요에서 실현 |K| 의 같은 연결 성분에 있는 두 꼭짓점은 1-단체 [v, a_1], [a_1, a_2], …, [a_{n−1}, w] 의 길로 이어진다는 것과 한 단체는 한 성분에만 놓인다는 것을 쓴다. 이 항목은 실현 없이 1-단체로 만든 그래프 G_K 의 연결 성분으로 복합체의 성분을 정의하고, 한 단체가 한 성분에만 든다는 것을 (2)에서 증명한다."
   - ref: robins-algebraic-topology
-    loc: "Computational topology 절, The fundamental group of a simplicial complex 소절, arxiv_version.tex:814–818"
+    loc: "Computational topology 절, The fundamental group of a simplicial complex 소절, arxiv_version.tex:814–819"
     checked: original
-    note: "출처는 연결된 유한 단체 복합체의 1-뼈대를 그래프로 보아 그 생성나무를 '1-뼈대의 연결된 부분그래프'로 적는다. 이 항목의 G_K 가 그 그래프이다."
+    note: "출처는 연결된 유한 단체 복합체의 1-뼈대를 그래프로 보아 그 생성나무를 'a connected, contractible subgraph of the 1-skeleton that contains every vertex' 로 적는다(819). 이 항목의 G_K 가 그 그래프이다."
   - ref: joswig-computing-invariants
-    loc: "Homology 절, Definitions 소절, invariants-body.tex:53–55"
+    loc: "Homology 절, Definitions 소절, invariants-body.tex:54–56; Fundamental Group 절, :556–557"
     checked: original
-    note: "출처는 ∂_0 = 0 으로 두면 H_0(Δ; R) ≅ R 인 것은 정확히 Δ 가 연결일 때라고 적고, 연결인 복합체에 대하여 R-비순환을 정의한다. 연결이라는 낱말을 따로 정의하지 않는다. 이 항목의 연결된 복합체가 그 낱말의 이 사이트에서의 뜻이다."
+    note: "출처는 ∂_0 = 0 으로 두면 H_0(Δ; R) ≅ R 인 것은 정확히 Δ 가 연결일 때라고 적고, 연결인 복합체에 대하여 R-비순환을 정의한다. 연결이라는 낱말을 따로 정의하지 않는다. 이 항목의 연결된 복합체가 그 낱말의 이 사이트에서의 뜻이다. Fundamental Group 절(556–557)은 1-뼈대 Δ^{(1)} 의 생성나무 S 를 잡아 기본군의 생성원을 정하며, 1-뼈대를 그래프로 보는 것은 이 항목의 G_K 와 같다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 출처의 부정 주장과 오류 지적을 원문으로 대조"

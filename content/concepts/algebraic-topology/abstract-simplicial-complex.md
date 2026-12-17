@@ -10,17 +10,17 @@ summary: 단체 복합체는 정수의 유한집합 V 의 공집합이 아닌 �
 requires: [set, subset, empty-set-is-subset, set-operations, power-set, function, injective-surjective-bijective, finite-set, adding-or-removing-an-element, number-of-elements-is-unique, subset-of-finite-set, number-of-functions, image-of-finite-set, prime-number, well-ordering-principle, real-number-arithmetic, order-properties-of-reals, upper-bound-and-supremum, maximum-of-finite-set]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1절, Definition 4.1.4, p.53; Definition 4.1.8 과 그 뒤 문단, p.55"
+    loc: "4.1절, Definition 4.1.4, p.53; Definition 4.1.8 과 그 뒤 문단, Example 4.1.1, p.55"
     checked: original
-    note: "출처의 Definition 4.1.8 은 추상 단체 복합체를 '공집합이 아닌 집합들의 모임 S 로서 원소 A 의 공집합이 아닌 부분집합이 모두 S 의 원소인 것'으로 정의하고, A 의 원소의 개수보다 하나 작은 수를 A 의 차원이라 한다. 모임이나 원소가 유한하다는 조건은 적지 않는다. 이 사이트는 꼭짓점을 정수의 유한집합에서 잡아 K 와 그 원소가 모두 유한하게 하고, 꼭짓점마다 {v} 가 원소라는 조건을 정의에 넣는다. 정의 바로 뒤 문단은 'in an abstract simplicial complex, any two simplices have to intersect in an edge' 라고 적는데, 공통 원소가 없는 두 단체 {1} 과 {2} 로 이루어진 복합체에서는 그렇지 않다. 같은 문단은 극대 단체(더 큰 단체에 들어 있지 않은 단체)를 정하고 그 모든 부분집합을 넣어 복합체를 만드는 방법을 적고, (5)는 이 방법을 진술하고 증명한다. Definition 4.1.4(p.53)는 ℝⁿ 안의 단체들로 이루어진 기하적 단체 복합체의 정의이다."
+    note: "출처의 Definition 4.1.8 은 추상 단체 복합체를 '공집합이 아닌 집합들의 모임 S 로서 원소 A 의 공집합이 아닌 부분집합이 모두 S 의 원소인 것'으로 정의하고, A 의 원소의 개수보다 하나 작은 수를 A 의 차원이라 한다. 모임이나 원소가 유한하다는 조건은 적지 않는다. 이 사이트는 꼭짓점을 정수의 유한집합에서 잡아 K 와 그 원소가 모두 유한하게 하고, 꼭짓점마다 {v} 가 원소라는 조건을 정의에 넣는다. 정의 바로 뒤 문단은 'in an abstract simplicial complex, any two simplices have to intersect in an edge' 라고 적는데, 공통 원소가 없는 두 단체 {1} 과 {2} 로 이루어진 복합체에서는 그렇지 않다. 같은 문단은 극대 단체(더 큰 단체에 들어 있지 않은 단체)를 정하고 그 모든 부분집합을 넣어 복합체를 만드는 방법을 적고, (5)는 이 방법을 진술하고 증명한다. 바로 뒤의 Example 4.1.1 도 극대 단체 몇 개를 적고 그 면을 모두 넣어 복합체를 만든다. Definition 4.1.4(p.53)는 ℝⁿ 안의 단체들로 이루어진 기하적 단체 복합체의 정의이다."
   - ref: joswig-computing-invariants
     loc: "Homology 절, Definitions 소절, invariants-body.tex:34–37"
     checked: original
     note: "출처는 유한 단체 복합체 Δ 의 k차원 단체 전체를 Δ^{(k)} 로 쓰고, 꼭짓점 집합을 [n] 으로 두어 k-단체를 v_0 < v_1 < … < v_k 인 집합 {v_0, …, v_k} 로 나타낸다. 이 사이트의 K^{(p)} 는 이 기호와 같은 뜻이고, 꼭짓점을 정수로 두는 것도 같은 발상이다."
   - ref: robins-algebraic-topology
-    loc: "Simplicial complexes 소절, arxiv_version.tex:347"
+    loc: "Simplicial complexes 소절, arxiv_version.tex:347; Simplicial homology groups 소절, 그림 fig:triangle 의 설명, :401"
     checked: original
-    note: "출처는 집합 V 가 주어졌을 때 V 의 유한 부분집합들의 모임 𝒞 로서 원소 σ^k 의 모든 부분집합(faces)이 다시 𝒞 의 원소인 것을 추상 단체 복합체라 한다. '모든 부분집합'에 공집합을 빼라는 말은 적지 않는다. 이 사이트는 공집합을 단체로 보지 않는다."
+    note: "출처는 집합 V 가 주어졌을 때 V 의 유한 부분집합들의 모임 𝒞 로서 원소 σ^k 의 모든 부분집합(faces)이 다시 𝒞 의 원소인 것을 추상 단체 복합체라 한다. '모든 부분집합'에 공집합을 빼라는 말은 적지 않는다. 이 사이트는 공집합을 단체로 보지 않는다. 그림의 설명(401)은 삼각형의 복합체가 2-단체 하나, 1-단체 셋, 꼭짓점 셋으로 이루어진다고 적는데, 이 항목의 예시 '삼각형 하나가 생성하는 복합체' 와 같은 대상이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 출처의 부정 주장과 오류 지적을 원문으로 대조"

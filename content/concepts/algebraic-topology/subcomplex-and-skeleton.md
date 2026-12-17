@@ -18,13 +18,13 @@ sources:
     checked: original
     note: "출처는 부분 복합체 L ⊆ K 를 정의 없이 쓰고, 뒤의 예(1771–1786)에서 삼각형의 둘레 K 와 변 둘과 꼭짓점 셋으로 이루어진 부분 복합체 L 을 적는다. 그 예는 K 와 L 을 적을 때 0-단체 {a_0} 을 세 번 적고 {a_1}, {a_2} 를 적지 않는다."
   - ref: joswig-computing-invariants
-    loc: "Homology 절, Definitions 소절, invariants-body.tex:140–145"
+    loc: "Homology 절, Definitions 소절, invariants-body.tex:144–145"
     checked: original
     note: "출처는 꼭짓점 {a, b, c} 위의 'induced subcomplex' 라는 말을 정의 없이 쓴다. (4)의 K[W] 는 W 에 들어가는 단체 전체로 그 뜻을 정한 것이다."
   - ref: robins-algebraic-topology
-    loc: "Simplicial homology groups 소절, arxiv_version.tex:481; Cellular homology 문단, :572; Fundamental group 의 계산 문단, :816–819"
+    loc: "Basic properties of homology groups 소절, arxiv_version.tex:480–484; Other homology theories 소절의 cellular homology 문단, :572; The fundamental group of a simplicial complex 소절, :816–819"
     checked: original
-    note: "출처 481 은 공간이 두 부분 복합체 A, B 의 합집합 X = A ∪ B 일 때의 오일러 지표의 포함배제를 적는다. (2)는 두 부분 복합체의 합집합과 교집합이 다시 복합체라는 것을 진술한다. 출처 816–819 는 복합체의 1-뼈대(1-skeleton)를 𝒞^{(1)} 로 쓴다. 이 사이트의 K^{(1)} 은 1-단체 전체이고 1-뼈대는 K^{≤1} 이다."
+    note: "출처 480–484 는 공간이 두 부분 복합체 A, B 의 합집합 X = A ∪ B 일 때의 오일러 지표의 포함배제를 적는다. (2)는 두 부분 복합체의 합집합과 교집합이 다시 복합체라는 것을 진술한다. 출처 572 는 세포 복합체의 1-뼈대를 X^{(1)} 로 쓰고, 816–819 는 복합체의 1-뼈대(1-skeleton)를 𝒞^{(1)} 로 쓴다. 이 사이트의 K^{(1)} 은 1-단체 전체이고 1-뼈대는 K^{≤1} 이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 출처의 부정 주장과 오류 지적을 원문으로 대조"

@@ -11,13 +11,13 @@ summary: 부분 복합체의 순환을 영으로 넓혀 류를 보내는 준동�
 requires: [set, subset, set-operations, function, injective-surjective-bijective, finite-set, adding-or-removing-an-element, number-of-elements-is-unique, subset-of-finite-set, mathematical-induction, well-ordering-principle, even-and-odd, module, module-homomorphism, submodule, kernel-and-image-of-module-homomorphism, quotient-module, first-isomorphism-theorem-for-modules, free-module-on-a-finite-set, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, ordered-simplex-symbol, chain-group, boundary-map, boundary-of-boundary-is-zero, cycles-and-boundaries, simplicial-homology, augmentation-and-reduced-homology, homology-of-disjoint-union, cone-is-acyclic]
 sources:
   - ref: joswig-computing-invariants
-    loc: "Elimination Strategies and Discrete Morse Theory 소절, invariants-body.tex:217–223, 그림 inv:fig:rpp:elimination 의 설명 :255–259; Algorithms and Complexity 소절, :122–129"
+    loc: "Elimination Strategies and Discrete Morse Theory 소절, invariants-body.tex:218–223, 그림 inv:fig:rpp:elimination 의 설명 :255–259; Algorithms and Complexity 소절, :122–129"
     checked: original
-    note: "출처는 하세 그림의 변 σ ⋖ τ 하나가 경계 행렬 ∂_k 의 ±1 성분 하나에 대응하므로 그 성분으로 τ 의 행과 σ 의 열의 다른 성분을 모두 소거할 수 있고, 하세 그림의 변의 집합이 서로 간섭하지 않는 소거 단계들의 열에 대응하는 것은 정확히 그 집합이 모스 짝짓기일 때라고 적는다(217–223). 그림의 설명은 상자 친 성분을 아무 순서로 피벗으로 쓰면 호몰로지 가군을 계산하는 소거 전략이 된다고 적는다(255–259). 또 단체의 경계 행렬의 성분은 1, −1, 0 뿐이어서 가우스 소거를 몇 단계는 늘 할 수 있고 실제 응용에서 소거 알고리즘이 자주 쓰인다고 적는다(122–129). 이 항목의 증명이 τ 의 계수 ±1 로 σ 의 경계를 빼는 것은 그 소거 한 단계에 해당한다."
+    note: "출처는 하세 그림의 변 σ ⋖ τ 하나가 경계 행렬 ∂_k 의 ±1 성분 하나에 대응하므로 그 성분으로 τ 의 행과 σ 의 열의 다른 성분을 모두 소거할 수 있고, 하세 그림의 변의 집합이 서로 간섭하지 않는 소거 단계들의 열에 대응하는 것은 정확히 그 집합이 모스 짝짓기일 때라고 적는다(218–223). 그림의 설명은 상자 친 성분을 아무 순서로 피벗으로 쓰면 호몰로지 가군을 계산하는 소거 전략이 된다고 적는다(255–259). 또 단체의 경계 행렬의 성분은 1, −1, 0 뿐이어서 가우스 소거를 몇 단계는 늘 할 수 있고 실제 응용에서 소거 알고리즘이 자주 쓰인다고 적는다(122–129). 이 항목의 증명이 τ 의 계수 ±1 로 σ 의 경계를 빼는 것은 그 소거 한 단계에 해당한다."
   - ref: robins-algebraic-topology
-    loc: "Forman's discrete Morse theory 소절, 그림 fig:discrete_morse 의 설명, arxiv_version.tex:777–783"
+    loc: "Forman's discrete Morse theory 소절, 그림 fig:discrete_morse 의 설명, arxiv_version.tex:772–783"
     checked: original
-    note: "출처의 그림은 원환면의 위상을 갖는 복합체의 단체들을 기울기 벡터장의 짝으로 묶은 것이고, 설명은 임계 단체가 꼭짓점 하나, 변 둘, 삼각형 하나라고 적는다."
+    note: "출처의 그림은 원환면의 위상을 갖는 복합체의 단체들을 기울기 벡터장의 짝으로 묶은 것이고, 설명은 임계 단체가 꼭짓점 하나, 변 둘, 삼각형 하나라고 적는다. 그 앞(772–775)은 이산 벡터장을 차원이 하나 차이 나는 단체의 짝 (α^{(p)}, β^{(p+1)}), α < β 의 모임으로서 각 단체가 많아야 한 짝에 드는 것으로 정의한다. 이 항목의 기본 붕괴의 짝 (τ, σ)((2)의 (i)의 |σ| = |τ| + 1)가 그런 짝 하나이다."
 status: reviewed
 added: 2026-12-17
 updated: 2026-12-17

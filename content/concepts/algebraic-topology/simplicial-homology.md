@@ -14,17 +14,17 @@ sources:
     checked: original
     note: "출처 Definition 'Homology Group' 은 H_p(K) = Z_p(K)/B_p(K) 로 정의하고 원소를 z + B_p(K) 꼴로 적는다. 바로 뒤의 Theorem 은 B_p ⊆ Z_p 에서 몫이 아벨군이라는 것을 보인다. 이 항목은 계수를 가환환 R 로 두고 몫가군으로 정의하며, 원소 z + B_p(K; R) 를 호몰로지류라 부른다. Definition 'Homologous Chains' 는 두 p-사슬의 차가 경계일 때 호몰로그하다고 정의하고, Remark 은 c = ∂_{p+1}(d) 이면 c 가 0 과 호몰로그하다고 적고, 그때 d 를 '(p + 1)-simplex' 라 부른다(d 는 (p + 1)-사슬이다). 이 항목의 '호몰로그' 정의가 이에 해당한다. Example 'Non-zero Homologous 1-Chains' 는 꽉 찬 삼각형에서 [a_1, a_2] + [a_0, a_1] 과 [a_0, a_2] 가 호몰로그하다는 것을 보이고, 이 항목의 '꽉 찬 삼각형에서 호몰로그한 두 1-사슬' 과 같은 계산이다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1절, Definition 4.1.13, Example 4.1.5 뒤 문단, p.57"
+    loc: "4.1절, Definition 4.1.13, Example 4.1.5 뒤 문단, p.57; Theorem 4.1.9 뒤 문단, p.58"
     checked: original
-    note: "출처 Definition 4.1.13 은 몫군 H_p(K) = Z_p(K)/B_p(K) 를 p번째 호몰로지 군이라 한다. 뒤 문단은 두 사슬 c_1, c_2 가 어떤 사슬 d 로 c_1 − c_2 = ∂d 일 때 homologous 라 하고, 호몰로그한 사슬이 호몰로지 군의 같은 원소를 나타낸다고 적는다. 이 항목의 (2)가 이 문장을 순환에 대해 진술한 것이다."
+    note: "출처 Definition 4.1.13 은 몫군 H_p(K) = Z_p(K)/B_p(K) 를 p번째 호몰로지 군이라 한다. 뒤 문단은 두 사슬 c_1, c_2 가 어떤 사슬 d 로 c_1 − c_2 = ∂d 일 때 homologous 라 하고, 호몰로그한 사슬이 호몰로지 군의 같은 원소를 나타낸다고 적는다. 이 항목의 (2)가 이 문장을 순환에 대해 진술한 것이다. Theorem 4.1.9 뒤 문단은 변의 경로의 1-사슬의 경계가 w − v 이므로 두 꼭짓점이 호몰로그하다고 적고, 이 항목의 예시 '변의 두 끝점은 같은 류를 준다' 는 그 경로의 길이가 1 인 경우이다."
   - ref: joswig-computing-invariants
     loc: "Homology 절, Definitions 소절, invariants-body.tex:47–51, 72–73"
     checked: original
     note: "출처는 몫 H_k(Δ; R) = Z_k(Δ; R)/B_k(Δ; R) 를 R 계수 k번째 homology module 이라 부르고(47–51), H_k(Δ; ℤ) 를 H_k(Δ) 로 줄여 쓴다고 적는다(72–73). 이 항목의 이름 '호몰로지 가군' 과 기호 H_p(K; R), H_p(K) 가 이에 해당한다."
   - ref: robins-algebraic-topology
-    loc: "Simplicial homology groups 소절, arxiv_version.tex:417–420"
+    loc: "Simplicial homology groups 소절, arxiv_version.tex:415–420"
     checked: original
-    note: "출처는 H_k = Z_k/B_k 를 k번째 호몰로지 군이라 하고, 두 k-순환의 차가 B_k 에 들 때 같은 동치류에 든다고 하며 그런 순환을 homologous 라 부르고, 그 류를 [z] 로 쓴다. 이 항목은 류를 몫가군의 잉여류 z + B_p(K; R) 로 쓰고 새 괄호 기호를 두지 않는다."
+    note: "출처는 H_k = Z_k/B_k 를 k번째 호몰로지 군이라 하고, 두 k-순환의 차가 B_k 에 들 때 같은 동치류에 든다고 하며 그런 순환을 homologous 라 부르고, 그 류를 [z] 로 쓴다. 이 항목은 류를 몫가군의 잉여류 z + B_p(K; R) 로 쓰고 새 괄호 기호를 두지 않는다. 바로 앞(415)에서 꽉 찬 삼각형의 0-경계를 c − b, c − a 로 적는 것은 이 항목의 예시 '변의 두 끝점은 같은 류를 준다' 와 같은 발상이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. H_0 의 동형 증명과 경계 행렬의 진술 대조"

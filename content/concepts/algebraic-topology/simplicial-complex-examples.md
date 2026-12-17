@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, power-set, finite-set, adding-or-removin
 proof: full
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1절, Definition 4.1.15 뒤의 뿔 문단, p.58"
+    loc: "4.1절, Example 4.1.2, p.55; Example 4.1.4 와 Example 4.1.5, p.57; Definition 4.1.15 뒤의 뿔 문단, p.58"
     checked: original
-    note: "출처는 복합체 K 와 점 w 에서 뿔 w ∗ K 를, K 의 단체 σ = [a_0, …, a_p] 마다 [w, a_0, …, a_p] 와 그 모든 부분을 넣어 만든다고 적고, 차원이 p > 0 인 단체는 차원이 p − 1 인 단체의 뿔로 얻을 수 있다고 적는다. (5)는 w 가 K 의 꼭짓점이 아니라는 조건을 두고 이 구성을 집합으로 정의해 단체 복합체임을 보이며, (5)의 (iii)의 꽉 찬 단체가 꽉 찬 단체의 뿔이라는 것이 뒤 문장의 집합판이다. 이 사이트는 기호 ∗ 를 쓰지 않고 Cone_w(K) 로 쓴다."
+    note: "출처는 복합체 K 와 점 w 에서 뿔 w ∗ K 를, K 의 단체 σ = [a_0, …, a_p] 마다 [w, a_0, …, a_p] 와 그 모든 부분을 넣어 만든다고 적고, 차원이 p > 0 인 단체는 차원이 p − 1 인 단체의 뿔로 얻을 수 있다고 적는다. (4)는 w 가 K 의 꼭짓점이 아니라는 조건을 두고 이 구성을 집합으로 정의해 단체 복합체임을 보이며, (4)의 (iv)의 '꽉 찬 단체의 뿔은 꽉 찬 단체' 가 뒤 문장의 집합판이다. 이 사이트는 기호 ∗ 를 쓰지 않고 Cone_w(K) 로 쓴다. Example 4.1.2(p.55)는 그래프(hypergraph 의 경우)를 꼭짓점과 변으로 된 복합체로 보는 예이고(출처는 고리를 허락한다), (3)의 그래프의 복합체와 같은 발상이다. Example 4.1.4(p.57)의 정사각형의 둘레(변 e_1, …, e_4)는 (5)의 P 와, Example 4.1.5 의 대각선 e_5 로 나눈 속 찬 정사각형은 (5)의 Q 와 같은 꼴이다."
   - ref: mishra-simplicial-homology
-    loc: "Computation of Homology Group of Simplicial Complex 절, Example 'Homology Group of Boundary of Triangle', 5HomologyGroups.tex:1377–1415; Example 'Homology Group of Boundary of Square', :1474–1527; Example 'Homology Group of Triangulated Boundary of Square', :1582–1650"
+    loc: "Computation of Homology Group of Simplicial Complex 절, Example 'Homology Group of Boundary of Triangle', 5HomologyGroups.tex:1377–1472; Example 'Homology Group of Boundary of Square', :1474–1580; Example 'Homology Group of Triangulated Boundary of Square', :1582–1743"
     checked: original
-    note: "(2)의 |V| = 3 인 단체의 둘레는 Example 'Homology Group of Boundary of Triangle' 이 1412 에 적은 복합체(꼭짓점 셋과 변 셋)와 같은 꼴이다. (6)의 둘레 P 는 Example 'Homology Group of Boundary of Square' 가 1521–1527 에 적은 복합체(꼭짓점 넷과 변 넷)와 같은 꼴이다. (6)의 Q 는 Example 'Homology Group of Triangulated Boundary of Square' 가 1628–1650 에 적은 복합체(대각선 {a_0, a_2} 와 2-단체 둘)와 같은 꼴이다. 그 예의 제목과 그림의 제목(1626)은 'Triangulated Boundary of Square' 이지만 본문(1628)은 대각선으로 두 삼각형으로 나눈 정사각형을 다룬다."
+    note: "(2)의 |V| = 3 인 단체의 둘레는 Example 'Homology Group of Boundary of Triangle' 이 1412 에 적은 복합체(꼭짓점 셋과 변 셋)와 같은 꼴이다. (5)의 둘레 P 는 Example 'Homology Group of Boundary of Square' 가 1521–1527 에 적은 복합체(꼭짓점 넷과 변 넷)와 같은 꼴이다. (5)의 Q 는 Example 'Homology Group of Triangulated Boundary of Square' 가 1628–1650 에 적은 복합체(대각선 {a_0, a_2} 와 2-단체 둘)와 같은 꼴이다. 그 예의 제목과 그림의 제목(1625)은 'Triangulated Boundary of Square' 이지만 본문(1628)은 대각선으로 두 삼각형으로 나눈 정사각형을 다룬다."
   - ref: joswig-computing-invariants
     loc: "Homology 절, Definitions 소절, invariants-body.tex:34–37"
     checked: original

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Example 'Homology Group of Boundary of Triangle' 은 삼각형의 둘레에서 ∂_1 의 행렬로 핵을 연립방정식으로 구해 ker ∂_1 이 [a_0, a_1] + [a_1, a_2] + [a_2, a_0] 으로 생성되고, C_2 = 0 이므로 H_1 ≅ ker ∂_1 ≅ ℤ 라고 계산한다. 이 항목의 (5)가 같은 계산이고, 같은 1-순환 z 를 쓴다. 바로 앞 문장(1375)은 이 예를 'the boundary of a square' 의 계산이라고 소개한다. Example 'Chain Homologous to Zero' 는 꽉 찬 삼각형에서 세 변의 1-사슬이 ∂_2[a_0, a_1, a_2] 와 같아 호몰로지에서 영이라고 적고, 이 항목의 (4)의 B_1(T; R) 계산과 같은 계산이다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.2 소절, Theorem 4.1.9 와 그 뒤 문단, p.58"
+    loc: "4.1.2 소절, Theorem 4.1.9 와 그 뒤 문단, Theorem 4.1.11 뒤 문단, p.58"
     checked: original
-    note: "출처 Theorem 4.1.9 는 성분마다 꼭짓점 하나의 류가 H_0(K) 의 기저이고, 특히 |K| 가 연결이면 H_0(K) ≅ ℤ 라고 진술한다. 뒤 문단은 꼭짓점 v 에서 w 로 가는 변의 경로의 1-사슬의 경계가 w − v 이므로 w 가 v 와 호몰로그하다고 적는다. 이 항목의 (1)은 한 꼭짓점이 다른 모든 꼭짓점과 변 하나로 이어진 경우이고, 경로의 길이가 1 이다."
+    note: "출처 Theorem 4.1.9 는 성분마다 꼭짓점 하나의 류가 H_0(K) 의 기저이고, 특히 |K| 가 연결이면 H_0(K) ≅ ℤ 라고 진술한다. 뒤 문단은 꼭짓점 v 에서 w 로 가는 변의 경로의 1-사슬의 경계가 w − v 이므로 w 가 v 와 호몰로그하다고 적는다. 이 항목의 (1)은 한 꼭짓점이 다른 모든 꼭짓점과 변 하나로 이어진 경우이고, 경로의 길이가 1 이다. Theorem 4.1.11 뒤 문단은 점의 축약 호몰로지가 0 이라고 적고, 이 항목의 (2)의 점 복합체의 계산(H_0 ≅ R, p ≠ 0 에서 0)은 같은 사실을 축약하지 않은 호몰로지로 적은 것이다."
   - ref: robins-algebraic-topology
     loc: "Simplicial homology groups 소절, arxiv_version.tex:405–415, 421–423"
     checked: original

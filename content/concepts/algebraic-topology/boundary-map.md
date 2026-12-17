@@ -14,13 +14,13 @@ sources:
     checked: original
     note: "출처 Definition 4.1.12 는 방향을 준 단체 σ = [v_0, v_1, …, v_p](p > 0)에서 ∂_p σ = Σ_{i=0}^{p} (−1)^i [v_0, …, v̂_i, …, v_p] 로 경계 사상을 정하고, p < 0 이면 C_p(K) = 0 이므로 p ≤ 0 이면 ∂_p = 0 이라고 적는다. 방향을 준 단체 위에서 정의하므로 같은 단체의 다른 꼭짓점 열에서 값이 맞는지는 적지 않는다. 이 항목은 크기순 꼭짓점 열에서만 정의하고, 아무 꼭짓점 열에서 같은 공식이 성립한다는 것을 (3)으로 증명한다. Example 4.1.3 은 ∂_1[v_0, v_1] = v_1 − v_0, ∂_2[v_0, v_1, v_2] = [v_1, v_2] − [v_0, v_2] + [v_0, v_1] 을 계산하고, 이것이 (4)의 처음 두 식이다."
   - ref: mishra-simplicial-homology
-    loc: "Boundary Operator 절, Definition 'Boundary Operator', Remark, Theorem 'Boundary Operator as Homomorphism', 5HomologyGroups.tex:830–904; Example 'Computation of Boundary Operator for 1-simplex', 'for 2-simplex', 'for 3-simplex', 906–1011"
+    loc: "Boundary Operator 절, Definition 'Boundary Operator', Remark, Theorem 'Boundary Operator as Homomorphism', 5HomologyGroups.tex:830–904; Example 'Computation of Boundary Operator for 1-simplex', 'for 2-simplex', 'for 3-simplex', 906–1010"
     checked: original
     note: "출처 Definition 'Boundary Operator' 는 Postol 과 같은 교대합으로 p ≥ 1 의 경계 사상을 정의하고, 바로 뒤 Remark 의 (2)는 p < 0 이면 C_p(K) 가 자명군이므로 p ≤ 0 이면 ∂_p 가 자명 준동형이라고 설명한다. Theorem 'Boundary Operator as Homomorphism' 은 ∂_p 가 잘 정의된 군 준동형이고 ∂_p(−σ) = −∂_p(σ) 라고 진술하는데, 증명(877–904)은 '∂_p(−σ) := −∂_p(σ)' 로 정의한다고 적은 뒤 그 식에서 같은 등식을 읽는다. 반대 방향의 꼭짓점 열에 교대합 공식을 그대로 썼을 때의 값이 −∂_p(σ) 와 같은지는 증명하지 않는다. 이 항목에서 그 사실은 (3)의 특수한 경우이다. 세 Example 은 (4)의 세 식을 계산하고, 1-단체와 2-단체의 Example 은 꼭짓점의 순서를 바꾼 경우의 값도 직접 계산한다."
   - ref: joswig-computing-invariants
-    loc: "Homology 절, Definitions 소절, invariants-body.tex:34–45, 54"
+    loc: "Homology 절, Definitions 소절, invariants-body.tex:34–45, 54–60"
     checked: original
-    note: "출처는 꼭짓점 집합을 [n] 으로 두고 k-단체를 v_0 < v_1 < … < v_k 인 v_0v_1⋯v_k 로만 적어, 이 순서에서 ∂(v_0⋯v_k) = Σ_{i=0}^{k} (−1)^i v_0⋯v_{i−1}v_{i+1}⋯v_k 로 정하고 그 R-선형 확장을 ∂_k 라 한다. 이 항목의 정의는 꼭짓점을 정수로 두어 같은 방법으로 크기순 열에서만 정한 것이다. 54 는 ∂_0 을 정하는 데 선택의 여지가 있고 보통 ∂_0 = 0 으로 둔다고 적으며, 빈 집합을 (−1)차원 단체로 보면 축약 호몰로지가 나온다고 덧붙인다. 이 항목은 ∂_0 = 0 으로 둔다."
+    note: "출처는 꼭짓점 집합을 [n] 으로 두고 k-단체를 v_0 < v_1 < … < v_k 인 v_0v_1⋯v_k 로만 적어, 이 순서에서 ∂(v_0⋯v_k) = Σ_{i=0}^{k} (−1)^i v_0⋯v_{i−1}v_{i+1}⋯v_k 로 정하고 그 R-선형 확장을 ∂_k 라 한다. 이 항목의 정의는 꼭짓점을 정수로 두어 같은 방법으로 크기순 열에서만 정한 것이다. 54 는 ∂_0 을 정하는 데 선택의 여지가 있고 보통 ∂_0 = 0 으로 둔다고 적으며, 56–60 은 빈 집합을 (−1)차원 단체로 보면 축약 호몰로지가 나온다고 덧붙인다. 이 항목은 ∂_0 = 0 으로 둔다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 경계의 경계 증명의 부호 계산 통독, 출처 인용 대조"
