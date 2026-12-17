@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, riemann-integral, combinatorics-and-graphs, lebesgue-integration, mathematical-logic-intro]
 status: in-progress
 planned_units:
-  - 유한열의 부호와 아커만 함수
   - 최소화, 부분 재귀 함수, 결정가능 집합
   - 표기와 클리니 표준형
   - 계산 가능 열거 집합과 정지 문제
