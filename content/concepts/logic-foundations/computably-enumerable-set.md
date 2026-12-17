@@ -20,7 +20,7 @@ sources:
   - ref: open-logic-project-text
     loc: "Union and Intersection of C.E. Sets 절, content/computability/computability-theory/ce-closed-cup-cap.tex:17–34"
     checked: original
-    note: "출처는 계산 가능 열거 집합 A, B 의 A ∩ B, A ∪ B 가 계산 가능 열거 집합이라는 정리를 진술하고(17–20행), 첫 증명에서 열거 함수 f, g 로 μy(f(y) = x ∨ g(y) = x) 와 μy(f((y)_0) = x ∧ g((y)_1) = x) 의 정의역을 쓴다(27–34행). 이 항목의 (2)는 같은 정리이고, 교집합에서 증인 둘을 짝 하나로 묶는 발상이 같다."
+    note: "출처는 계산 가능 열거 집합 A, B 의 A ∩ B, A ∪ B 가 계산 가능 열거 집합이라는 정리를 진술하고(17–20행), 첫 증명에서 열거 함수 f, g 로 μy(f(y) = x ∨ g(y) = x) 와 μy(f((y)_0) = x ∧ g((y)_1) = x) 의 정의역을 쓴다(27–34행). 이 항목의 (2)는 같은 정리이고, 교집합에서 증인 둘을 짝 하나로 묶는 발상이 같다. 확인 질문 '(2)의 교집합에서 증인을 $y$ 하나로 두지 않고 \"$R(x, y)$이고 $S(x, y)$\"로 두면 왜 안 되는가?'가 묻는 것도 출처의 j(x) 가 y 하나 대신 (y)_0, (y)_1 을 쓰는 까닭이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 재귀 관계의 최소화 진술과 유계 한정의 경계값 y = 0, 출처 complement-ce 의 d 와 e 를 확인"

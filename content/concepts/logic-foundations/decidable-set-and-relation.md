@@ -12,7 +12,7 @@ sources:
   - ref: open-logic-project-text
     loc: "Computable Sets 절, content/computability/computability-theory/computable-sets.tex:15–30"
     checked: original
-    note: "출처는 자연수의 집합 S 를 특성함수가 계산 가능할 때 computable 이라 하고, 관계도 특성함수가 계산 가능할 때 computable 이라 하며, 둘을 decidable 이라고도 부른다고 정의한다(15–30행). 이 항목은 '계산 가능'을 재귀 함수로 읽은 같은 정의이다. 관계를 이 사이트의 k자리 관계(길이 k 인 기호열의 집합)로 두고, 집합 A ⊆ ℤ≥0 과 1자리 관계 {⟨x⟩ : x ∈ A} 를 (7)로 잇는다. (2), (3), (4), (6)은 이 사이트의 원시 재귀 관계 항목의 (2), (3), (5), (4)와 같은 꼴을 재귀 관계에 대해 진술한 것이고, 출처가 원시 재귀 관계에 대해 진술하는 논리 연산·유계 한정·경우 나누기의 명제(content/computability/recursive-functions/pr-relations.tex:47–51, 87–91, 138–150)와도 같은 꼴이다."
+    note: "출처는 자연수의 집합 S 를 특성함수가 계산 가능할 때 computable 이라 하고, 관계도 특성함수가 계산 가능할 때 computable 이라 하며, 둘을 decidable 이라고도 부른다고 정의한다(15–30행). 이 항목은 '계산 가능'을 재귀 함수로 읽은 같은 정의이다. 관계를 이 사이트의 k자리 관계(길이 k 인 기호열의 집합)로 두고, 집합 A ⊆ ℤ≥0 과 1자리 관계 {⟨x⟩ : x ∈ A} 를 (7)로 잇는다. (2), (3), (4), (6)은 이 사이트의 원시 재귀 관계 항목의 (2), (3), (5), (4)와 같은 꼴을 재귀 관계에 대해 진술한 것이고, 출처가 원시 재귀 관계에 대해 진술하는 논리 연산·유계 한정·경우 나누기의 명제(content/computability/recursive-functions/pr-relations.tex:48–58, 88–99, 140–156)와도 같은 꼴이다."
   - ref: open-logic-project-text
     loc: "Partial Recursive Functions 절, content/computability/recursive-functions/partial-functions.tex:89–96"
     checked: original

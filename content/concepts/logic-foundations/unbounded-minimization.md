@@ -12,7 +12,7 @@ sources:
   - ref: open-logic-project-text
     loc: "Partial Recursive Functions 절, content/computability/recursive-functions/partial-functions.tex:64–96"
     checked: original
-    note: "출처는 부분함수 f(x, z⃗) 에서 μx f(x, z⃗) 를 'f(0, z⃗), f(1, z⃗), …, f(x, z⃗) 가 모두 정의되고 f(x, z⃗) = 0 인 가장 작은 x' 로, 그런 x 가 없으면 정의되지 않는 것으로 정의하고 이것이 μx f(x, z⃗) 를 하나로 정한다고 한다(64–73행). 관계 R(x, z⃗) 에는 μx R(x, z⃗) := μx(1 ∸ χ_R(x, z⃗)) 로 두고, f 가 전역이면 μx f(x, z⃗) 는 μx(f(x, z⃗) = 0) 와 같다고 한다(89–96행). 이 항목의 정의역의 조건과 (3)의 관계 꼴은 이것과 같다. 출처는 최소화하는 변수를 첫 자리에 두고, 이 항목은 원시 재귀의 재귀 변수와 맞추어 마지막 자리에 둔다. '그런 y 가 많아야 하나'라는 (1)의 증명은 이 항목이 썼다."
+    note: "출처는 부분함수 f(x, z⃗) 에서 μx f(x, z⃗) 를 'f(0, z⃗), f(1, z⃗), …, f(x, z⃗) 가 모두 정의되고 f(x, z⃗) = 0 인 가장 작은 x' 로, 그런 x 가 없으면 정의되지 않는 것으로 정의하고 이것이 μx f(x, z⃗) 를 하나로 정한다고 한다(64–73행). 관계 R(x, z⃗) 에는 μx R(x, z⃗) := μx(1 ∸ χ_R(x, z⃗)) 로 두고, f 가 전역이면 μx f(x, z⃗) 는 μx(f(x, z⃗) = 0) 와 같다고 한다(89–96행). 이 항목의 정의역의 조건과 (3)의 관계 꼴은 이것과 같다. 출처는 최소화하는 변수를 첫 자리에 두고, 이 항목은 원시 재귀의 재귀 변수와 맞추어 마지막 자리에 둔다. '그런 y 가 많아야 하나'라는 (1)의 증명은 이 항목이 썼다. 반례 '뒤에 영점이 있어도 정의되지 않는 경우'는 출처의 정의(69–73행)가 앞의 값이 모두 정의될 것을 요구하는 점, 그리고 explain(75–87행)이 중간 계산 가운데 하나라도 끝나지 않으면 μx f(x, z⃗) 의 계산도 끝나지 않는다고 적는 것과 같은 발상이다."
   - ref: open-logic-project-text
     loc: "General Recursive Functions 절, content/computability/recursive-functions/general-recursive-functions.tex:12–18"
     checked: original

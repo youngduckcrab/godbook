@@ -10,13 +10,13 @@ summary: 기본 함수에서 시작해 부분함수의 합성, 원시 재귀, �
 requires: [unbounded-minimization, partial-functions-of-several-variables, primitive-recursive-function, basic-primitive-recursive-functions, primitive-recursive-relation, closure-under-operations, string-of-symbols]
 sources:
   - ref: open-logic-project-text
-    loc: "Partial Recursive Functions 절, content/computability/recursive-functions/partial-functions.tex:98–115"
+    loc: "Partial Recursive Functions 절, content/computability/recursive-functions/partial-functions.tex:98–115; Equivalent Definitions of Computably Enumerable Sets 절, Theorem thm:ce-equiv 의 증명, content/computability/computability-theory/equiv-ce-defs.tex:49–50"
     checked: original
-    note: "출처는 부분 재귀 함수 전체를 '0, 다음 수, 사영을 포함하고 합성, 원시 재귀, 유계가 없는 찾기에 대해 닫힌 가장 작은 부분함수의 집합'으로 정의하고(98–103행), 재귀 함수를 '전역인 부분 재귀 함수'로 정의한다(108–112행). 재귀 함수를 '전역 재귀 함수'라고도 부른다고 적는다(114–115행). 이 항목의 정의는 이것을 원시 재귀 함수 항목과 같이 규칙에 대한 닫힘 Clo 로 적은 것이다. 출처의 0 은 1자리 함수이고 이 항목의 기본 함수 Zero 는 0자리 함수이다(원시 재귀 함수 항목과 같다). (4)–(6)은 이 항목이 닫힘의 귀납 원리와 앞 두 항목으로 증명했다."
+    note: "출처는 부분 재귀 함수 전체를 '0, 다음 수, 사영을 포함하고 합성, 원시 재귀, 유계가 없는 찾기에 대해 닫힌 가장 작은 부분함수의 집합'으로 정의하고(98–103행), 재귀 함수를 '전역인 부분 재귀 함수'로 정의한다(108–112행). 재귀 함수를 '전역 재귀 함수'라고도 부른다고 적는다(114–115행). 이 항목의 정의는 이것을 원시 재귀 함수 항목과 같이 규칙에 대한 닫힘 Clo 로 적은 것이다. 출처의 0 은 1자리 함수이고 이 항목의 기본 함수 Zero 는 0자리 함수이다(원시 재귀 함수 항목과 같다). (4)–(6)은 이 항목이 닫힘의 귀납 원리와 앞 두 항목으로 증명했다. 예시 '어디서도 정의되지 않는 부분 재귀 함수'는 출처가 공집합을 어디서도 정의되지 않는 부분 계산 가능 함수(the partial computable function that is nowhere defined)의 치역으로 드는 곳(equiv-ce-defs.tex:49–50)과 같은 대상이다."
   - ref: open-logic-project-text
     loc: "General Recursive Functions 절, content/computability/recursive-functions/general-recursive-functions.tex:12–39"
     checked: original
-    note: "출처는 정칙 함수에만 유계가 없는 찾기를 쓰는 일반 재귀 함수를 정의하고(12–27행), 일반 재귀 함수는 모두 전역이라는 것과 두 정의가 겉보기와 달리 같은 집합을 준다는 것을 적는다(29–39행). 이 항목의 (7)은 앞의 것, 곧 일반 재귀 함수가 재귀 함수라는 한 방향을 닫힘의 귀납 원리로 증명한 것이다."
+    note: "출처는 정칙 함수에만 유계가 없는 찾기를 쓰는 일반 재귀 함수를 정의하고(12–27행), 일반 재귀 함수는 모두 전역이라는 것과 두 정의가 겉보기와 달리 같은 집합을 준다는 것을 적는다(29–39행). 이 항목의 (7)은 앞의 것, 곧 일반 재귀 함수가 재귀 함수라는 한 방향을 닫힘의 귀납 원리로 증명한 것이다. 반례 '정칙이 아닌 함수의 최소화가 전역인 경우'는 출처 29–36행이 재귀 함수의 정의에서는 도중에 부분 재귀 함수를 써도 되고 끝에 얻은 함수만 전역이면 된다고 적는 것과 같은 발상이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 계산표 증명을 지휘자가 통독했고 계산표 판정을 프로그램으로 대조"
