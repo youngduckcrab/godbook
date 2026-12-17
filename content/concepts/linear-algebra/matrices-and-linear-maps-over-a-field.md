@@ -1,7 +1,7 @@
 ---
 title: 체 위의 행렬과 선형사상
 title_en: Matrices and Linear Maps over a Field
-aliases: [체 위의 선형사상의 공간, 체 위의 선형사상의 행렬, L(V, W) over a field, matrix of a linear map over a field]
+aliases: [체 위의 선형사상의 공간, 체 위의 선형사상의 행렬, "L(V, W) over a field", matrix of a linear map over a field]
 kind: theorem
 field: linear-algebra
 msc: ["15A04"]

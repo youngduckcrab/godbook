@@ -1,7 +1,7 @@
 ---
 title: 분해체의 예
 title_en: Examples of Splitting Fields
-aliases: [이차 다항식의 분해체, 크로네커 체는 이차 다항식의 분해체, Q(√2, √5) 는 분해체, examples of splitting fields]
+aliases: [이차 다항식의 분해체, 크로네커 체는 이차 다항식의 분해체, "Q(√2, √5) 는 분해체", examples of splitting fields]
 kind: proposition
 field: field-theory
 msc: ["12F05"]

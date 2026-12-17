@@ -1,7 +1,7 @@
 ---
 title: 중심 이항계수의 소인수
 title_en: Prime Factors of the Central Binomial Coefficient
-aliases: [중심 이항계수의 소인수분해, C(2n, n) 에서 소수의 지수, prime factorization of the central binomial coefficient, Erdős's lemmas for Bertrand's postulate]
+aliases: [중심 이항계수의 소인수분해, "C(2n, n) 에서 소수의 지수", prime factorization of the central binomial coefficient, Erdős's lemmas for Bertrand's postulate]
 kind: theorem
 field: number-theory
 msc: ["11A51", "05A10"]

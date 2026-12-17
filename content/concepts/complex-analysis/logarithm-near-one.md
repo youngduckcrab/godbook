@@ -1,7 +1,7 @@
 ---
 title: 1 근처의 복소 로그
 title_en: The Complex Logarithm near 1
-aliases: [1 근처의 로그, 로그의 멱급수 (복소), 원판 B(1, 1) 위의 로그, complex logarithm near 1, logarithm on the disc around 1]
+aliases: [1 근처의 로그, 로그의 멱급수 (복소), "원판 B(1, 1) 위의 로그", complex logarithm near 1, logarithm on the disc around 1]
 kind: theorem
 field: complex-analysis
 msc: ["30B10", "33B10"]

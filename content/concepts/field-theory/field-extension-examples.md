@@ -1,7 +1,7 @@
 ---
 title: 체의 확대의 예
 title_en: Examples of Field Extensions
-aliases: [실수의 부분체의 예, 제곱근을 붙인 체, Q(√2, √5), Q(√2 + √5), 세제곱근을 붙인 체, examples of field extensions]
+aliases: [실수의 부분체의 예, 제곱근을 붙인 체, "Q(√2, √5)", Q(√2 + √5), 세제곱근을 붙인 체, examples of field extensions]
 kind: proposition
 field: field-theory
 msc: ["12F05"]

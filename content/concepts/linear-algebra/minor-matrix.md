@@ -1,7 +1,7 @@
 ---
 title: 소행렬
 title_en: Minor Matrix
-aliases: [(j, k) 소행렬, 행과 열을 지운 행렬, minor matrix]
+aliases: ["(j, k) 소행렬", 행과 열을 지운 행렬, minor matrix]
 kind: definition
 field: linear-algebra
 msc: ["15A15"]

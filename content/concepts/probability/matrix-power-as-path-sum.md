@@ -1,7 +1,7 @@
 ---
 title: 행렬의 거듭제곱과 경로의 합
 title_en: Matrix Powers as Sums over Paths
-aliases: [n단계 경로, 경로의 합, 거듭제곱의 성분, Ω_n(i, j), θ_A(ω), path sum, n-step path, entries of matrix powers]
+aliases: [n단계 경로, 경로의 합, 거듭제곱의 성분, "Ω_n(i, j)", θ_A(ω), path sum, n-step path, entries of matrix powers]
 kind: theorem
 field: probability
 msc: ["15B51", "60J10"]

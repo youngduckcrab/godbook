@@ -1,7 +1,7 @@
 ---
 title: 원의 기본군
 title_en: The Fundamental Group of the Circle
-aliases: [π₁(𝕋, 1) ≅ ℤ, 원의 기본군은 정수의 덧셈군, 원은 단일연결이 아니다, 닫힌 연속 경로 η_n, fundamental group of the circle, pi_1 of the circle is Z]
+aliases: ["π₁(𝕋, 1) ≅ ℤ", 원의 기본군은 정수의 덧셈군, 원은 단일연결이 아니다, 닫힌 연속 경로 η_n, fundamental group of the circle, pi_1 of the circle is Z]
 kind: theorem
 field: algebraic-topology
 msc: ["55"]

@@ -1,7 +1,7 @@
 ---
 title: 단사의 개수와 순열의 수
 title_en: Number of Injections and Permutation Numbers
-aliases: [순열의 수, k-순열, 내림 곱, 단사의 개수, 전단사의 개수, number of injections, k-permutations, falling factorial, P(n, k)]
+aliases: [순열의 수, k-순열, 내림 곱, 단사의 개수, 전단사의 개수, number of injections, k-permutations, falling factorial, "P(n, k)"]
 kind: theorem
 field: combinatorics
 msc: ["05A05", "05A10"]

@@ -1,7 +1,7 @@
 ---
 title: 선형사상의 공간
 title_en: The Space of Linear Maps
-aliases: [L(V, W), 선형사상 전체의 공간, 선형사상의 합, 선형사상의 스칼라배, space of linear maps, sum of linear maps, scalar multiple of a linear map]
+aliases: ["L(V, W)", 선형사상 전체의 공간, 선형사상의 합, 선형사상의 스칼라배, space of linear maps, sum of linear maps, scalar multiple of a linear map]
 kind: proposition
 field: linear-algebra
 msc: ["15A04"]

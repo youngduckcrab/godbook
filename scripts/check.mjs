@@ -33,6 +33,7 @@ for (const c of concepts) {
   // 따옴표 없는 YAML 목록 안의 쉼표는 원소를 쪼개고, 숫자만 남은 원소는 문자열이 아니어서 빌드가 멈춘다.
   for (const key of ['title', 'title_en', 'summary']) if (d[key] != null && typeof d[key] !== 'string') err(c.file, `${key} 가 문자열이 아니다 (따옴표로 감싼다)`);
   for (const a of d.aliases ?? []) if (typeof a !== 'string') err(c.file, `aliases 의 원소 ${JSON.stringify(a)} 가 문자열이 아니다 (쉼표가 든 별명은 따옴표로 감싼다)`);
+  for (const a of d.aliases ?? []) if (typeof a === 'string' && [...'([{'].some((o, i) => a.split(o).length !== a.split(')]}'[i]).length)) err(c.file, `aliases 의 원소 ${JSON.stringify(a)} 의 괄호가 짝이 맞지 않는다 (쉼표가 든 별명은 따옴표로 감싼다)`);
   for (const r of d.requires ?? []) {
     if (r === c.id) err(c.file, '자기 자신을 선행 항목으로 둘 수 없다');
     else if (!ids.has(r)) err(c.file, `선행 항목 '${r}' 가 없다`);
