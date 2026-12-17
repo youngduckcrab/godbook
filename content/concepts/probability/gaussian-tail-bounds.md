@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, co
 proof: full
 sources:
   - ref: duembgen-gaussian-tail-bounds
-    loc: "1 Introduction, 식 (3) p.2 (1012.2063.txt 69–73줄)과 첫 문단 p.1 (11–14줄); 2 First Steps, 2.1 Some first bounds of type ϕ/h 의 Δ 와 H, Recipe 1(h) p.3 (143–163줄)와 'Affine functions h' p.4 (181–182줄); 2.2 Some refined bounds with h(x) = x + 1/g(x) 의 Recipe 1(g) 와 'Affine functions g' p.6 (300–331줄)"
+    loc: "1 Introduction, 식 (3) p.2 (1012.2063.txt 69–73줄)과 초록(Abstract) p.1 (11–14줄); 2 First Steps, 2.1 Some first bounds of type ϕ/h 의 Δ 와 H, Recipe 1(h) p.3 (143–163줄)와 'Affine functions h' p.4 (181–182줄); 2.2 Some refined bounds with h(x) = x + 1/g(x) 의 Recipe 1(g) 와 'Affine functions g' p.6 (300–331줄)"
     checked: original
     note: "출처 식 (3)은 x > 0 에서 ϕ(x)/(x + 1/x) < Φ(−x) < ϕ(x)/x 를 진술하고 Gordon (1941) 에게 돌린다(p.2). 출처 2.1절은 Δ(x) = ϕ(x)/h(x) − Φ(−x) 의 도함수가 (ϕ(x)/h(x)²)H(x), H = h² − xh − h′ 이라는 것과 Δ(∞) = 0 에서 Δ 의 부호를 얻는 Recipe 1(h) 를 주고, h(x) = x 이면 H ≡ −1 이어서 위 끝이 나온다고 적는다(p.3–4). 2.2절은 h = x + 1/g 로 Recipe 1(g) 를 주고 g(x) = x 이면 G ≡ −2 이어서 아래 끝이 나온다고 적는다(p.6). 이 항목의 (2)는 같은 두 끝을 ≤ 로 진술하고, 도함수의 부호 대신 (1)의 두 적분을 이상적분의 단조성으로 비교해 증명한다. ϕ(x)/(x + 1/x) 는 xϕ(x)/(1 + x²) 와 같은 수이다. 출처 초록은 (1 − Φ)/ϕ 를 Mills’ ratio 라 부른다(p.1). (3)은 그 비에 x 를 곱한 것이 x²/(1 + x²) 와 1 사이에 있다는 것이다."
 status: reviewed

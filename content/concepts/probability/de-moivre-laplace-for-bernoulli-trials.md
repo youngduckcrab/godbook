@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, se
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.1 Central Limit Theorem for Bernoulli Trials, Theorem 9.2 p.330 (prob.txt 16687–16693줄); 같은 절 Example 9.2 p.332 (16776–16798줄), Example 9.3 p.332–333 (16806–16824줄)"
+    loc: "9.1 Central Limit Theorem for Bernoulli Trials, Theorem 9.2 p.330 (prob.txt 16687–16693줄); 같은 절 Example 9.2 p.332 (16776–16798줄), Example 9.3 p.332–333 (16806–16824줄); 8.1절 Example 8.1 p.306 (15523–15530줄)"
     checked: original
-    note: "출처 Theorem 9.2 는 S_n 이 성공 확률 p 인 n 번의 베르누이 시행의 성공 횟수이고 a, b 가 고정된 실수일 때 lim P(a ≤ (S_n − np)/√(npq) ≤ b) = ∫_a^b φ(x) dx 라고 진술하고 'Central Limit Theorem for Bernoulli Trials' 라 부른다(p.330). 이 항목의 (3)은 그 꼴을 성공 횟수 k 로 진술한다. Example 9.2 는 동전을 100 번 던져 앞면이 40 이상 60 이하일 확률을 1/2 보정으로 .9642 로 어림하고 실제 값 .96480 과 견주며(p.332), 예시 '동전 100 번에서 앞면이 40 이상 60 이하' 는 같은 사건을 보정 없이 Φ(2) − Φ(−2) 와 견준다. Example 9.3 은 P(S_1700 > 1060) = P(S_1700 ≥ 1061) 을 한쪽 꼬리의 넓이로 어림한다(p.332–333)."
+    note: "출처 Theorem 9.2 는 S_n 이 성공 확률 p 인 n 번의 베르누이 시행의 성공 횟수이고 a, b 가 고정된 실수일 때 lim P(a ≤ (S_n − np)/√(npq) ≤ b) = ∫_a^b φ(x) dx 라고 진술하고 'Central Limit Theorem for Bernoulli Trials' 라 부른다(p.330). 이 항목의 (3)은 그 꼴을 성공 횟수 k 로 진술한다. Example 9.2 는 동전을 100 번 던져 앞면이 40 이상 60 이하일 확률을 1/2 보정으로 .9642 로 어림하고 실제 값 .96480 과 견주며(p.332), 예시 '동전 100 번에서 앞면이 40 이상 60 이하' 는 같은 사건을 보정 없이 Φ(2) − Φ(−2) 와 견준다. Example 9.3 은 P(S_1700 > 1060) = P(S_1700 ≥ 1061) 을 한쪽 꼬리의 넓이로 어림한다(p.332–333). (1)의 마지막 부등식은 출처 Example 8.1(p.306)이 평균에서 표준편차의 k 배 넘게 벗어날 확률이 1/k² 이하라고 적는 것을 성공 횟수에 쓴 꼴이다. 확인 질문 '(1)의 마지막 부등식을 n = 100, p = 1/2, A = 2 에 쓰면 무엇을 말하는가?'는 Example 9.2 가 동전 100번에서 표준편차의 두 배를 넘게 벗어나지 않을 확률을 묻는다고 적는 것(p.332)의 여사건이다."
   - ref: cerf-revisiting-de-moivre-laplace
     loc: "1 Introduction, Theorem 1 p.2 (cerf.txt 52–59줄)"
     checked: original

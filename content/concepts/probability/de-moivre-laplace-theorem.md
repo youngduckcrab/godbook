@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, tr
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.1 Central Limit Theorem for Bernoulli Trials, Theorem 9.2 p.330 (prob.txt 16687–16693줄)과 그 뒤 문단 p.330 (16697–16699줄); 같은 절, Figure 9.4 뒤의 1/2 보정 p.331–332 (16726–16769줄)과 Example 9.2 p.332 (16774–16793줄)"
+    loc: "9.1 Central Limit Theorem for Bernoulli Trials, Theorem 9.2 p.330 (prob.txt 16687–16693줄)과 그 뒤 문단 p.330 (16697–16699줄); 같은 절, Approximation of Binomial Probabilities 소절의 1/2 보정 p.330–332 (16712–16769줄, 사이에 Figure 9.4)와 Example 9.2 p.332 (16776–16798줄); 9.1절 연습문제 1 p.338 (17052–17058줄); 3.2절 Table 3.8 p.99 (5063–5075줄)"
     checked: original
-    note: "출처 Theorem 9.2 는 S_n 이 성공 확률 p 인 n 번의 베르누이 시행의 성공 횟수이고 a, b 가 고정된 실수이면 lim P(a ≤ (S_n − np)/√(npq) ≤ b) = ∫_a^b φ(x) dx 라고 진술하고 'Central Limit Theorem for Bernoulli Trials' 라 부른다(p.330). 바로 뒤에서 Theorem 9.1 의 어림을 더해 증명할 수 있고 더 일반적인 중심극한정리의 특수한 경우라고 적는다(p.330). 이 항목의 (3)은 같은 극한을 이항확률의 합으로 진술한다. 출처는 이어서 i ≤ S_n ≤ j 의 확률을 (i − 1/2 − np)/√(npq) 와 (j + 1/2 − np)/√(npq) 사이의 넓이로 어림하는 것이 조금 더 정확하다고 하고(p.331–332), Example 9.2 에서 동전 100 번에 이 보정을 쓴다(p.332). 반례 'n = 100 에서 [−1, 1] 과 [−0.99, 0.99] 의 합은 0.09 넘게 다르다'는 같은 보정이 왜 필요한지를 보인다."
+    note: "출처 Theorem 9.2 는 S_n 이 성공 확률 p 인 n 번의 베르누이 시행의 성공 횟수이고 a, b 가 고정된 실수이면 lim P(a ≤ (S_n − np)/√(npq) ≤ b) = ∫_a^b φ(x) dx 라고 진술하고 'Central Limit Theorem for Bernoulli Trials' 라 부른다(p.330). 바로 뒤에서 Theorem 9.1 의 어림을 더해 증명할 수 있고 더 일반적인 중심극한정리의 특수한 경우라고 적는다(p.330). 이 항목의 (3)은 같은 극한을 이항확률의 합으로 진술한다. 출처는 이어서 i ≤ S_n ≤ j 의 확률을 (i − 1/2 − np)/√(npq) 와 (j + 1/2 − np)/√(npq) 사이의 넓이로 어림하는 것이 조금 더 정확하다고 하고(p.330, 332), Example 9.2 에서 동전 100 번에 이 보정을 쓴다(p.332). 반례 'n = 100 에서 [−1, 1] 과 [−0.99, 0.99] 의 합은 0.09 넘게 다르다'는 같은 보정이 왜 필요한지를 보인다. 예시 '공정한 동전에서 [−1, 1] 사이에 드는 확률'의 n = 100 의 합은 출처 Table 3.8(p.99)에 적힌 k = 45, …, 55 의 열한 확률의 합이고, 반례의 [−0.99, 0.99] 의 합은 9.1절 연습문제 1 (b)가 묻는 P(45 < S_100 < 55) 이다(p.338). 반례의 b_{100,1/2}(55) 는 출처 Example 9.1(p.329)의 확률이다."
   - ref: cerf-revisiting-de-moivre-laplace
-    loc: "1 Introduction, Theorem 1 p.2 (cerf.txt 52–59줄); 3 de Moivre–Laplace theorem, (68)–(71) p.13–14 (803–854줄), (79)–(83) p.15 (923–960줄), (88)–(90)과 그 뒤 문단 p.16–17 (1030–1086줄)"
+    loc: "1 Introduction, Theorem 1 p.2 (cerf.txt 52–59줄); 3 de Moivre–Laplace theorem, (68)–(71) p.13–14 (803–854줄), (79)–(83) p.15 (923–973줄), (88)–(90)과 그 뒤 문단 p.16–17 (1030–1086줄)"
     checked: original
-    note: "출처 Theorem 1 은 0 < p < 1 이고 X_1, …, X_n 이 모수 p 인 독립 베르누이 확률변수일 때 실수 a < b 에서 lim P(a < (X_1 + ⋯ + X_n − np)/√(np(1 − p)) < b) = (1/√(2π))∫_a^b e^{−s²/2} ds 라고 진술한다(p.2). 부등식이 이 항목의 ≤ 와 달리 엄격하다. 출처 3절은 가운데 항의 번호 m 에서 출발해 P_n(x) = P(m ≤ S_n < m + x√(npq)) 를 이웃한 이항확률의 비의 곱으로 쓰고((71)), 그 비를 지수함수로 위아래에서 눌러 합을 적분과 견주는 두 부등식 (83), (89)를 얻은 뒤, 1 − p 로 바꾼 확률변수로 음의 쪽을 얻고 '대칭인 경우처럼' 임의의 구간 [a, b] 로 넓힌다고 적는다(p.13–17). 이 항목은 가운데 항에서의 비 대신 국소 극한 정리의 (2)와 격자 합의 어림 (2)를 더한다."
+    note: "출처 Theorem 1 은 0 < p < 1 이고 X_1, …, X_n 이 모수 p 인 독립 베르누이 확률변수일 때 실수 a < b 에서 lim P(a < (X_1 + ⋯ + X_n − np)/√(np(1 − p)) < b) = (1/√(2π))∫_a^b e^{−s²/2} ds 라고 진술한다(p.2). 부등식이 이 항목의 ≤ 와 달리 엄격하다. 출처 3절은 가운데 항의 번호 m 에서 출발해 P_n(x) = P(m ≤ S_n < m + x√(npq)) 를 이웃한 이항확률의 비의 곱으로 쓰고((71)), 그 비를 지수함수로 위아래에서 눌러 합을 적분과 견주는 두 부등식 (83), (89)를 얻은 뒤, 1 − p 로 바꾼 확률변수로 음의 쪽을 얻고 대칭인 경우처럼('As in the symmetric case') 임의의 구간 [a, b] 로 넓힌다고 적는다(p.13–17). 이 항목은 가운데 항에서의 비 대신 국소 극한 정리의 (2)와 격자 합의 어림 (2)를 더한다."
 status: reviewed
 added: 2026-12-17
 updated: 2026-12-17

@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, tr
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.1절 Central Limit Theorem for Bernoulli Trials, Approximation of Binomial Probabilities 소절과 Example 9.2 (p.330–332, prob.txt 줄 16712–16798), 9.1절 연습문제 12 (p.339, 줄 17123–17125)"
+    loc: "9.1절 Central Limit Theorem for Bernoulli Trials, Approximation of Binomial Probabilities 소절과 Example 9.2 (p.330–332, prob.txt 줄 16712–16798), 9.1절 연습문제 1 (p.338, 줄 17052–17058), 12 (p.339, 줄 17123–17125); 3.2절 Combinations, Table 3.8 (p.99, 줄 5063–5075)"
     checked: original
-    note: "출처는 P(i ≤ S_n ≤ j) 를 i − 1/2 와 j + 1/2 를 표준화한 두 점 사이의 정규 넓이로 어림하는 것이 'a slightly more accurate approximation' 이라고 적고(p.330–332), 뒤에서 이것을 'the 1/2 correction' 이라 부른다(p.332). 이 항목의 반 칸 보정한 정규 근사값은 그 어림이다. 출처는 근사가 'only approximations' 이며 때로 실제 값과 멀다고 적는다(p.332, 연습문제 12 를 가리킨다). 출처 Example 9.2(p.332)는 동전 100번에 앞면이 40번부터 60번까지일 확률을 2NA(0, 2.1) ≈ .9642, 실제 값 .96480 으로, 35번부터 65번까지를 2NA(0, 3.1) = .9980, 실제 값 .99821 로 적는다. 예시 '동전 $100$번에 앞면이 $40$번부터 $60$번까지'는 이 예와 같은 n, p, 범위이고, 이 항목은 보정하지 않은 값과 (1)–(3)의 어림을 더한다. 다시 계산하면 보정한 값은 0.964271… 과 0.998064… 이고 실제 값은 0.964799… 과 0.998210… 이다. 출처 9.1절 연습문제 12(p.339)는 동전 400번에서 앞면의 수가 200 − x 와 200 + x 사이일 확률이 대략 .80 이 되는 x 를 묻는다."
+    note: "출처는 P(i ≤ S_n ≤ j) 를 i − 1/2 와 j + 1/2 를 표준화한 두 점 사이의 정규 넓이로 어림하는 것이 'a slightly more accurate approximation' 이라고 적고(p.330–332), 뒤에서 이것을 'the 1/2 correction' 이라 부른다(p.332). 이 항목의 반 칸 보정한 정규 근사값은 그 어림이다. 출처는 근사가 'only approximations' 이며 때로 실제 값과 멀다고 적는다(p.332, 연습문제 12 를 가리킨다). 출처 Example 9.2(p.332)는 동전 100번에 앞면이 40번부터 60번까지일 확률을 2NA(0, 2.1) ≈ .9642, 실제 값 .96480 으로, 35번부터 65번까지를 2NA(0, 3.1) = .9980, 실제 값 .99821 로 적는다. 예시 '동전 $100$번에 앞면이 $40$번부터 $60$번까지'는 이 예와 같은 n, p, 범위이고, 이 항목은 보정하지 않은 값과 (1)–(3)의 어림을 더한다. 다시 계산하면 보정한 값은 0.964271… 과 0.998064… 이고 실제 값은 0.964799… 과 0.998210… 이다. 출처 9.1절 연습문제 12(p.339)는 동전 400번에서 앞면의 수가 200 − x 와 200 + x 사이일 확률이 대략 .80 이 되는 x 를 묻는다. 예시 '동전 $100$번에 앞면이 $45$번부터 $55$번까지'의 T_{45,55} 는 출처 Table 3.8(p.99)에 적힌 열한 확률의 합이고, 9.1절 연습문제 1 (b)(p.338)는 같은 동전에서 끝점을 뺀 P(45 < S_100 < 55) 를 어림하라고 묻는다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. 반 칸 보정의 반례(n = 20, p = 3/10), 동전 100번의 꼬리, n = 10^4 의 어림을 다시 계산"

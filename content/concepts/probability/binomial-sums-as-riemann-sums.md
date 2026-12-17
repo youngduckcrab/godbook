@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, tr
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.1 Central Limit Theorem for Bernoulli Trials, Theorem 9.2 앞 문단 p.330 (prob.txt 16677–16685줄)과 Theorem 9.2 뒤 첫 문장 p.330 (16697–16699줄)"
+    loc: "9.1 Central Limit Theorem for Bernoulli Trials, Theorem 9.2 앞 문단 p.330 (prob.txt 16677–16685줄)과 Theorem 9.2 뒤 첫 문장 p.330 (16697–16699줄); 같은 절 Figure 9.2 뒤 문단 p.327 (16540–16553줄), Example 9.1 p.329 (16653–16667줄); 3.2절 Table 3.8 p.99 (5063–5075줄)"
     checked: original
-    note: "출처는 구간 안의 확률을 구하려면 막대그래프의 높이를 더하고, 표준화한 합이 a* 와 b* 사이에 드는 확률로 바꾸어 볼 수 있으며, n 이 커지면 그 넓이의 합이 표준정규 밀도 아래의 넓이에 가까워지리라 기대할 수 있다고 적는다(p.330). Theorem 9.2 뒤에서는 그 정리를 Theorem 9.1 의 어림을 더해서 증명할 수 있다고만 하고 계산은 하지 않는다(p.330). 이 항목은 그 '더하기'의 해석 쪽 절반, 곧 격자 점에서의 φ 의 값의 합과 적분의 차를 상수를 밝혀 어림한다."
+    note: "출처는 구간 안의 확률을 구하려면 막대그래프의 높이를 더하고, 표준화한 합이 a* 와 b* 사이에 드는 확률로 바꾸어 볼 수 있으며, n 이 커지면 그 넓이의 합이 표준정규 밀도 아래의 넓이에 가까워지리라 기대할 수 있다고 적는다(p.330). Theorem 9.2 뒤에서는 그 정리를 Theorem 9.1 의 어림을 더해서 증명할 수 있다고만 하고 계산은 하지 않는다(p.330). 이 항목은 그 더하기('adding together')의 해석 쪽 절반, 곧 격자 점에서의 φ 의 값의 합과 적분의 차를 상수를 밝혀 어림한다. 출처 p.327 은 이웃한 막대 사이의 간격이 1/√(npq) 이므로 막대의 높이에 √(npq) 를 곱해야 넓이가 1 인 곡선과 맞는다고 적는데, 이 항목의 합 (1/s)Σφ(x_k) 는 그 간격을 곱한 직사각형 넓이의 합이다. 예시 's = 5, c = 50, [−1, 1] 에서의 합'의 격자는 출처 Example 9.1(p.329)과 Table 3.8(p.99)의 n = 100, p = 1/2 의 격자이고, (1/5)φ(x_k) 는 Table 3.8 의 k = 45, …, 55 의 이항확률 각각의 국소 어림이다."
   - ref: cerf-revisiting-de-moivre-laplace
     loc: "3절 de Moivre–Laplace theorem, (80)과 (81) p.15 (cerf.txt 929–941줄)"
     checked: original

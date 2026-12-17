@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.1 Central Limit Theorem for Bernoulli Trials, Figure 9.4 p.331 (prob.txt 16730–16755줄)과 그 앞 문단 p.330 (16697–16709줄); 8.2 Law of Large Numbers for Continuous Random Variables, 연습문제 5 p.321 (16290–16298줄); Appendix A, Normal distribution table p.500 (25194–25240줄)"
+    loc: "9.1 Central Limit Theorem for Bernoulli Trials, Figure 9.4 p.331 (prob.txt 16730–16755줄)과 그 앞 문단 p.330 (16697–16709줄); 8.2 Law of Large Numbers for Continuous Random Variables, 연습문제 5 p.321 (16289–16298줄); Appendix A, Normal distribution table p.500 (25194–25240줄); 5.2 Important Densities, Example 5.8 p.214–215 (10833–10867줄); 9.1절 Theorem 9.1 뒤 문단 p.328 (16603–16607줄)"
     checked: original
-    note: "출처 Figure 9.4 는 0 부터 z 까지의 표준정규 밀도 아래 넓이 NA(0, z) 를 넷째 자리까지 적은 표이고, z = 1, 2, 3 에서 .3413, .4772, .4987 이다(p.331). 이 수들은 Φ(z) − 1/2 와 같은 넓이이다. 같은 절은 그 넓이를 적분할 간단한 방법이 없어 표나 수치 적분 프로그램을 쓴다고 하고, 대칭으로 −2 와 3 사이의 넓이를 0 부터 2 까지와 0 부터 3 까지의 넓이의 합으로 구한다고 적는다(p.330). 확인 질문 'Φ(3) − Φ(−2) 는 어느 범위에 있는가?'는 같은 넓이를 묻는다. 연습문제 8.2.5 (b)는 −1 과 1, −2 와 2, −3 과 3 사이의 넓이를 .6827, .9545, .9973 이라 적고 Appendix A 의 표를 가리킨다(p.321). 이 항목의 (3), (4), (5)는 그 세 넓이에 대한 부등식이다. Appendix A 는 같은 넓이를 소수 둘째 자리의 z 마다 적은 더 큰 표이다(p.500)."
+    note: "출처 Figure 9.4 는 0 부터 z 까지의 표준정규 밀도 아래 넓이 NA(0, z) 를 넷째 자리까지 적은 표이고, z = 1, 2, 3 에서 .3413, .4772, .4987 이다(p.331). 이 수들은 Φ(z) − 1/2 와 같은 넓이이다. 같은 절은 그 넓이를 적분할 간단한 방법이 없어 표나 수치 적분 프로그램을 쓴다고 하고, 대칭으로 −2 와 3 사이의 넓이를 0 부터 2 까지와 0 부터 3 까지의 넓이의 합으로 구한다고 적는다(p.330). 확인 질문 'Φ(3) − Φ(−2) 는 어느 범위에 있는가?'는 같은 넓이를 묻는다. 연습문제 8.2.5 (b)는 −1 과 1, −2 와 2, −3 과 3 사이의 넓이를 .6827, .9545, .9973 이라 적고 Appendix A 의 표를 가리킨다(p.321). 이 항목의 (3), (4), (5)는 그 세 넓이에 대한 부등식이다. Appendix A 는 같은 넓이를 소수 둘째 자리의 z 마다 적은 더 큰 표이다(p.500). 5.2절 Example 5.8 은 (4)의 Φ(2) − Φ(−2) 와 같은 넓이를 표의 값 F_Z(2) = .9772, F_Z(−2) = .0228 로 .9544 라 적는다(p.215). 반례 '(1)의 어림만으로는 Φ(1) 의 소수 둘째 자리가 정해지지 않는다'가 다루는 1/√(2π) 를 출처는 Theorem 9.1 뒤에서 .3989… 로 적는다(p.328)."
 status: reviewed
 added: 2026-12-17
 updated: 2026-12-17

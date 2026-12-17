@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.1절 Central Limit Theorem for Bernoulli Trials, Theorem 9.1 과 그 증명 (p.328–329, prob.txt 줄 16596–16626); 9.1절 끝의 Historical Remarks (p.337); 3.1절 Permutations, Theorem 3.3 (p.81)"
+    loc: "9.1절 Central Limit Theorem for Bernoulli Trials, Theorem 9.1 과 그 증명 (p.328–329, prob.txt 줄 16596–16626); 9.1절 Example 9.1 과 그 뒤 문단 (p.329, prob.txt 줄 16653–16674); 9.1절 끝의 Historical Remarks (p.337); 3.1절 Permutations, Theorem 3.3 (p.81); 3.2절 Combinations, Table 3.8 (p.99)과 연습문제 14 (p.115)"
     checked: original
-    note: "출처 Theorem 9.1 의 증명(p.328–329)은 스털링 공식(출처 Theorem 3.3)으로 증명할 수 있다고 하고, x = 0 이고 np 가 정수인 경우만 보인다. 곧 √(npq) b(n, p, np) = √(npq) p^{np} q^{nq} n!/((np)!(nq)!) 의 세 계승에 기호 ∼ 로 스털링 공식을 넣어 1/√(2π) 로 정리된다고 적는다. 이 항목의 (2)는 그 계산을 1 ≤ k ≤ n − 1 인 모든 정수 k 에서 ∼ 대신 등식으로 한 것이고, 스털링 공식의 나머지 θ_n − θ_k − θ_(n−k) 를 그대로 남겨 (3)에서 어림한다. 예시 '$k = np$인 경우'가 출처의 경우(u = v = 0)이다. 출처 9.1절 끝의 Historical Remarks(p.337)는 드무아브르의 증명이 지금 스털링 공식이라 부르는 계승의 어림을 썼고, 드무아브르 자신은 그 공식을 스털링보다 먼저 얻었으나 상수 √(2π) 의 정확한 값은 정하지 않았다고 말했다고 적는다."
+    note: "출처 Theorem 9.1 의 증명(p.328–329)은 스털링 공식(출처 Theorem 3.3)으로 증명할 수 있다고 하고, x = 0 이고 np 가 정수인 경우만 보인다. 곧 √(npq) b(n, p, np) = √(npq) p^{np} q^{nq} n!/((np)!(nq)!) 의 세 계승에 기호 ∼ 로 스털링 공식을 넣어 1/√(2π) 로 정리된다고 적는다. 이 항목의 (2)는 그 계산을 1 ≤ k ≤ n − 1 인 모든 정수 k 에서 ∼ 대신 등식으로 한 것이고, 스털링 공식의 나머지 θ_n − θ_k − θ_(n−k) 를 그대로 남겨 (3)에서 어림한다. 예시 '$k = np$인 경우'가 출처의 경우(u = v = 0)이고, 그 예시의 n = 100, p = 1/2 의 b_{100,1/2}(50) 은 출처 Table 3.8(p.99)의 k = 50 칸 .0796 과 p.329 의 프로그램 CLTBernoulliLocal 문단이 어림 .0798, 실제 .0796 으로 적는 확률이다. 3.2절 연습문제 14(p.115)는 스털링 공식으로 b(2n, .5, n) ∼ 1/√(πn) 을 보이라고 하는데, 이것도 k = np, p = 1/2 의 경우이다. 예시 '$n = 100$, $p = 1/2$, $k = 55$에서 세 덩어리'는 출처 Example 9.1(p.329)과 같은 n, p, k 이다. 출처 9.1절 끝의 Historical Remarks(p.337)는 드무아브르의 증명이 지금 스털링 공식이라 부르는 계승의 어림을 썼고, 드무아브르 자신은 그 공식을 스털링보다 먼저 얻었으나 상수 √(2π) 의 정확한 값은 정하지 않았다고 말했다고 적는다."
   - ref: cerf-revisiting-de-moivre-laplace
     loc: "1절 Introduction (p.4, cerf.txt 줄 151–154)"
     checked: original

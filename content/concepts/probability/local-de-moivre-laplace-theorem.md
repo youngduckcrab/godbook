@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, tr
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.1절 Central Limit Theorem for Bernoulli Trials, Theorem 9.1 과 그 앞뒤 (p.328–329, prob.txt 줄 16585–16626); 9.1절 끝의 Historical Remarks (p.336–337, prob.txt 줄 16984–17042)"
+    loc: "9.1절 Central Limit Theorem for Bernoulli Trials, Theorem 9.1 과 그 앞뒤 (p.328–329, prob.txt 줄 16585–16626); 9.1절 Example 9.1 뒤 문단 (p.329, prob.txt 줄 16669–16674); 9.1절 끝의 Historical Remarks (p.336–337, prob.txt 줄 16986–17042)"
     checked: original
-    note: "출처 Theorem 9.1(p.328)은 ⟨a⟩ 를 a 에 가장 가까운 정수로 두고 lim √(npq) b(n, p, ⟨np + x√(npq)⟩) = φ(x) 라고 진술한다. 증명은 스털링 공식으로 할 수 있다고 하고, x = 0 이고 np 가 정수인 경우만 기호 ∼ 로 계산해 1/√(2π) 를 얻는다(p.328–329). 이 항목의 (4)는 그 진술을 가장 가까운 정수 대신 |k_n − np − x√(npq)| ≤ 1 인 정수열로 넓힌 것이고, ⌊np + x√(npq)⌋ 도 출처의 ⟨np + x√(npq)⟩ 도 이 조건을 만족한다. 이 항목은 모든 x 와 모든 0 < p < 1 에서 (1)의 명시적 어림을 거쳐 증명한다. 출처의 Historical Remarks(p.336–337)는 베르누이 시행에 대한 이 극한 정리를 드무아브르가 처음 증명해 The Doctrine of Chances 에 실었고, 그 증명이 지금 스털링 공식이라 부르는 계승의 어림을 썼다고 적는다."
+    note: "출처 Theorem 9.1(p.328)은 ⟨a⟩ 를 a 에 가장 가까운 정수로 두고 lim √(npq) b(n, p, ⟨np + x√(npq)⟩) = φ(x) 라고 진술한다. 증명은 스털링 공식으로 할 수 있다고 하고, x = 0 이고 np 가 정수인 경우만 기호 ∼ 로 계산해 1/√(2π) 를 얻는다(p.328–329). 이 항목의 (4)는 그 진술을 가장 가까운 정수 대신 |k_n − np − x√(npq)| ≤ 1 인 정수열로 넓힌 것이고, ⌊np + x√(npq)⌋ 도 출처의 ⟨np + x√(npq)⟩ 도 이 조건을 만족한다. 이 항목은 모든 x 와 모든 0 < p < 1 에서 (1)의 명시적 어림을 거쳐 증명한다. 확인 질문 '(4)에서 $x = 0$이고 $np$가 정수이면 $k_n$으로 무엇을 잡을 수 있는가?'는 출처가 계산하는 그 경우이다. 예시 '$n = 100$, $p = 1/2$, $k = 50$에서 (1)이 주는 범위'는 출처 p.329 의 프로그램 CLTBernoulliLocal 문단이 어림 .0798, 실제 .0796 으로 적는 확률과 같은 대상이고, 확인 질문 '$n = 36$, $p = 1/6$에서 $k = 12$는 (1)의 가정을 만족하는가?'는 같은 문단의 주사위 36번 예와 같은 n, p 이다. 출처의 Historical Remarks(p.336–337)는 베르누이 시행에 대한 이 극한 정리를 드무아브르가 처음 증명해 The Doctrine of Chances 에 실었고, 그 증명이 지금 스털링 공식이라 부르는 계승의 어림을 썼다고 적는다."
   - ref: cerf-revisiting-de-moivre-laplace
     loc: "2.3절 Conclusion 의 (35) (p.8, cerf.txt 줄 442–445); 3절 de Moivre–Laplace theorem 의 첫머리와 (83), (89) 와 그 뒤 문단 (p.13–17, cerf.txt 줄 803–1086); 1절 Introduction (p.3–4, cerf.txt 줄 90–108, 151–154)"
     checked: original
