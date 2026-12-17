@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-3, multivariable-analysis, riemann-integral, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, ring-theory-2, linear-algebra-4, complex-linear-algebra, modules-over-euclidean-domains, representation-theory-of-finite-groups, combinatorics-and-graphs]
 status: in-progress
 planned_units:
-  - 사슬 복합체와 단체 사상
   - 완전열과 마이어–비토리스
   - 곡면 모양 복합체의 계산
   - 기하적 실현
