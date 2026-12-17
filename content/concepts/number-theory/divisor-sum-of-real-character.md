@@ -18,6 +18,10 @@ sources:
     loc: "Mathlib/NumberTheory/LSeries/Nonvanishing.lean:84 (zetaMul), 88 (isMultiplicative_zetaMul), 99 (zetaMul_prime_pow_nonneg), 115 (zetaMul_nonneg)"
     checked: original
     note: "출처는 상수함수 1 인 산술함수와 χ 의 디리클레 곱을 zetaMul χ 로 정의하고(84줄, 그 위의 주석 82–83줄은 'the convolution of the constant function 1 with χ' 라 한다), isMultiplicative_zetaMul(88줄)은 지표에 다른 가정 없이 그것이 곱셈적이라는 것이다. zetaMul_prime_pow_nonneg(99줄)는 χ ^ 2 = 1 인 지표와 소수 p 에서 zetaMul χ (p ^ k) 가 0 이상이라는 것이고, 증명(105–112줄)은 χ(p) 가 0, 1, −1 인 세 경우로 나눈다. zetaMul_nonneg(115줄)는 모든 n 에서 0 이상이라는 것이고, 소인수분해에 따른 곱으로 소수의 거듭제곱의 경우로 돌린다(119–121줄). 이 항목의 (2), (3), (4)의 첫 문장이 같은 내용이다. 머리 주석(74–79줄)은 이 함수가 χ 가 이차 지표일 때 곱셈적이고 0 이상인 실수 값을 갖는다는 것을 보인다고 적는다."
+  - ref: veklych-nonvanishing-real-characters
+    loc: "main.tex:28–33 (pp.1–2)"
+    checked: original
+    note: "출처(main.tex:28, p.1)는 ζ(s) 와 L(s, χ) 의 디리클레 급수를 곱한 급수의 계수 c_n 이 1 과 χ 의 디리클레 곱, 곧 n 의 약수 l 에서 χ(l) 을 더한 것이고, χ 의 곱셈성에 의해 n 을 나누는 소수 p 마다 1 + χ(p) + ⋯ + χ(p)^a 꼴의 인수의 곱이라고 적는다(a 는 n 에서 p 의 지수). 이어 χ(p) 가 1, −1, 0 만 될 수 있으므로 a 가 홀수이면 그 인수가 1 + a, 0, 1 가운데 하나이고 짝수이면 1 + a, 1 가운데 하나라 적고(main.tex:30–31, p.2), 그래서 c_n ≥ 0 이고 n 이 제곱수이면 c_n ≥ 1 이라 적는다(main.tex:33, p.2). χ 가 실수값일 때 c_n 이 이 항목의 r(n) 이고, 출처의 두 경우는 이 항목의 (3), 결론은 (4)이다."
 status: reviewed
 added: 2026-12-17
 review_note: "2026-12-17 자기 검토와 지휘자 확인. set.mm 의 근거 줄과 폰 망골트 합의 어림을 수치로 확인"

@@ -1,0 +1,10 @@
+type: paper
+authors: [Bogdan Veklych]
+title: "A one-formula proof of the nonvanishing of L-functions of real characters at 1"
+edition: arXiv:1412.5162v1
+year: 2014
+url: https://arxiv.org/abs/1412.5162
+arxiv: "1412.5162"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "arXiv 에 공개된 두 쪽짜리 짧은 글이다(분류 math.NT). arXiv 초록 쪽에 따르면 v1(2014-12-15) 하나뿐이다. Creative Commons 라이선스가 아니므로 이 사이트는 내용을 옮겨 싣지 않고 발상과 진술을 인용하는 데만 쓴다. 각 쪽에 찍힌 쪽 번호(1쪽은 아래, 2쪽은 위)가 PDF 쪽 번호와 같다. 이 사이트가 받은 LaTeX 원본(main.tex, 50줄)의 줄 번호로 위치를 적을 수 있다: 24줄은 서론(복소해석을 피하는 증명으로 Monsky 와 Apostol 의 것을 든다), 26–35줄은 증명이다. 증명은 ζ 와 L 함수가 Re s > 0 에서 정칙이라는 것(해석적 연속)을 쓰므로 이 사이트는 증명을 옮기지 않고, 그 안의 c_n = Σ_{l|n} χ(l) ≥ 0, c_{m²} ≥ 1 이라는 발상만 인용한다."
