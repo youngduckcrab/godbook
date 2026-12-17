@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, abstract-algebra, ring-theory-2, riemann-integral, combinatorics-and-graphs, lebesgue-integration, mathematical-logic-intro, set-theory-size-order-choice]
 status: in-progress
 planned_units:
-  - 표기와 클리니 표준형
   - 계산 가능 열거 집합과 정지 문제
   - 𝖰 와 표현가능성
   - 대각화 보조정리와 불완전성

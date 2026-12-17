@@ -98,7 +98,16 @@ $\mathrm{T}_k(e, \vec{x}, s)$이면 (2)에 의해 $\langle e, \operatorname{code
 ## 예시와 반례
 
 :::example[1 + 1 의 계산 기록]
-[[evaluation-relation|계산 관계]]의 예시 '1 + 1 의 계산'의 여섯 걸음 $t_1, \dots, t_6$은 차례로 $B_{\mathrm{E}}$의 원소이거나 앞의 걸음을 전제로 하는 규칙의 결론이므로 형성열입니다. 마지막 걸음은 $t_6 = \langle d, \operatorname{code}(1, 1), 2 \rangle$입니다. 따라서
+$p = \operatorname{code}(2, 1, 1)$, $q = \operatorname{code}(2, 3, 3)$, $g = \operatorname{code}(3, 3, \operatorname{code}(1, 1), \operatorname{code}(\langle q \rangle))$, $d = \operatorname{code}(4, 2, p, g)$로 둡니다. 표기의 규칙에 의해 $p$, $q$는 사영의 표기, $g$는 $3$자리 합성 표기, $d$는 $2$자리 재귀 표기입니다. 다음 여섯 걸음 $t_1, \dots, t_6$은 각각 $B_{\mathrm{E}}$의 원소이거나 앞의 걸음을 전제로 하는 $R_{\mathrm{E}}$의 규칙의 결론입니다([[evaluation-relation|계산 관계]]의 정의).
+
+1. $t_1 = \langle p, \operatorname{code}(1), 1 \rangle$: $B_{\mathrm{E}}$의 셋째 꼴의 원소입니다($k = 1$, $i = 1$).
+2. $t_2 = \langle d, \operatorname{code}(1, 0), 1 \rangle$: $t_1$을 전제로 하는 첫째 재귀 계산 규칙의 결론입니다.
+3. $t_3 = \langle q, \operatorname{code}(1, 0, 1), 1 \rangle$: $B_{\mathrm{E}}$의 셋째 꼴의 원소입니다($k = 3$, $i = 3$).
+4. $t_4 = \langle \operatorname{code}(1, 1), \operatorname{code}(1), 2 \rangle$: $B_{\mathrm{E}}$의 둘째 꼴의 원소입니다($a = 1$).
+5. $t_5 = \langle g, \operatorname{code}(1, 0, 1), 2 \rangle$: $t_3$, $t_4$를 전제로 하는 합성 계산 규칙의 결론입니다.
+6. $t_6 = \langle d, \operatorname{code}(1, 1), 2 \rangle$: $t_2$, $t_5$를 전제로 하는 둘째 재귀 계산 규칙($a = 0$, $v = 1$)의 결론입니다.
+
+따라서 $\langle t_1, \dots, t_6 \rangle$은 형성열이고 마지막 걸음은 $\langle d, \operatorname{code}(1, 1), 2 \rangle$입니다. 계산 관계의 예시 '1 + 1 의 계산'과 같은 계산입니다.
 $$
 s = \operatorname{code}(\langle \operatorname{code}(t_1), \dots, \operatorname{code}(t_6) \rangle)
 $$
