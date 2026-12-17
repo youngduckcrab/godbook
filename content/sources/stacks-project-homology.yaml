@@ -1,0 +1,9 @@
+type: book
+authors: [The Stacks project authors]
+title: "The Stacks project, Chapter 'Homological Algebra'"
+edition: "GitHub 저장소 stacks/stacks-project 의 master 가지에 있는 LaTeX 원본 homology.tex (2026-12-17 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2025
+url: https://github.com/stacks/stacks-project
+access: open
+license: "GNU Free Documentation License 1.2 이상 (저장소의 COPYING)"
+note: "여러 사람이 함께 쓰는 공개 교재이다. 이 사이트는 raw.githubusercontent.com 의 master 가지에서 homology.tex 를 2026-12-17 에 받아 기준으로 삼는다(sha256 9e5d1678fde50afcc21e41ad919adce127d09f81cd83d56610ae424ac20e28f9, 7947줄). 커밋 번호는 확인하지 못했다. 쪽 번호가 없으므로 loc 은 절 제목, 원본의 라벨과 그 Stacks 태그(저장소의 tags/tags 파일에서 찾은 네 글자, 예: Lemma 0110), 원본 파일의 줄(homology.tex:<줄>)로 적는다. 사슬 복합체를 아벨 범주(additive category) 안에서 다루므로, 이 사이트는 아벨군(ℤ-가군)이나 체 위의 벡터공간의 경우로만 옮긴다. 여러 보조정리의 증명을 생략한다."
