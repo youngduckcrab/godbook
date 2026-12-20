@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, topology-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, field-theory-2, ring-theory-2, modules-over-euclidean-domains, complex-linear-algebra, combinatorics-and-graphs]
 status: in-progress
 planned_units:
-  - 정보 자리, 표준형, 검사 행렬의 열
   - 증후와 잉여류 복호
   - 해밍 부호
   - 순환 부호
