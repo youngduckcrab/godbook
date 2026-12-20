@@ -6,10 +6,8 @@ level: undergrad
 order: 24
 track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, linear-algebra, linear-algebra-2, linear-algebra-3, multivariable-analysis, multivariable-analysis-2, vector-calculus, complex-numbers, differential-geometry-of-curves, ordinary-differential-equations]
-status: in-progress
-planned_units:
-  - 측지선
-  - 국소 가우스–보네 (직교 매개화의 좌표 직사각형)
+status: complete
+planned_units: []
 ---
 
 곡선의 미분기하 강의는 곡선이 얼마나 휘는지를 곡률과 열률로 쟀습니다. 이 강의는 같은 물음을 곡면에 던집니다. 곡면은 방향마다 휘는 정도가 다를 수 있어서, 한 점에서의 휨을 수 하나가 아니라 접평면 위의 대칭 선형사상인 모양 연산자로 잽니다. 그 고윳값이 주곡률이고, 그 곱과 평균이 가우스 곡률과 평균 곡률입니다.
