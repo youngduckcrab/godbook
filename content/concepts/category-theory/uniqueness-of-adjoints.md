@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, composition-preserves-injec
 proof: full
 sources:
   - ref: leinster-basic-category-theory
-    loc: 2.1절 Definition and examples, Remarks 2.1.2(d), p.43 (bct.txt:2050–2054). 4.3절 Consequences of the Yoneda lemma, Example 4.3.13, p.105 (bct.txt:4800–4807), 연습문제 4.3.18, p.106 (bct.txt:4833–4844)
+    loc: 2.1절 Definition and examples, Remarks 2.1.2(d), p.43 (bct.txt:2051–2053), Definition 2.1.7 뒤 문단, pp.48–49 (bct.txt:2309–2310), Lemma 2.1.8, p.49 (bct.txt:2313–2318), Example 2.1.9, p.49 (bct.txt:2319–2325). 4.3절 Consequences of the Yoneda lemma, Example 4.3.13, p.105 (bct.txt:4800–4807), 연습문제 4.3.18, p.106 (bct.txt:4833–4844)
     checked: original
-    note: "출처 Remarks 2.1.2(d)(p.43)는 'if it does, it is unique up to isomorphism … The same goes for right adjoints. We prove this later (Example 4.3.13)' 라고 진술만 한다. 출처 Example 4.3.13(p.105)은 왼쪽 수반 함자의 유일성을 요네다 보조정리의 따름정리(Corollary 4.3.10)로 보이고, 'this isomorphism is natural in A' 라고 쓰며, 오른쪽 수반 함자는 'Dually' 라고 하고 연습문제 4.3.18을 가리킨다. 연습문제 4.3.18(c)(p.106)은 오른쪽 수반 함자의 유일성을 요네다 매장이 충실하고 충만하다는 것으로 보이라고 한다. 이 항목은 요네다 보조정리 대신 보편 화살이 동형사상 하나로 이어진다는 것(쉼표 범주 항목의 (5)의 (i)과 (6), 시작 대상의 유일성)으로 증명했다. 출처 Example 4.3.13은 자연 동형이 단위와 맞는 하나뿐인 것이라는 것, 수반이 그 자연 동형으로 옮겨진다는 식, 그리고 (3)의 역방향을 적지 않고, 이 항목의 (1)–(3)이 그것을 진술한다."
+    note: "출처 Remarks 2.1.2(d)(p.43)는 'if it does, it is unique up to isomorphism … The same goes for right adjoints. We prove this later (Example 4.3.13)' 라고 진술만 한다. 출처 Example 4.3.13(p.105)은 왼쪽 수반 함자의 유일성을 요네다 보조정리의 따름정리(Corollary 4.3.10)로 보이고, 'this isomorphism is natural in A' 라고 쓰며, 오른쪽 수반 함자는 'Dually' 라고 하고 연습문제 4.3.18을 가리킨다. 연습문제 4.3.18(c)(p.106)은 오른쪽 수반 함자의 유일성을 요네다 매장이 충실하고 충만하다는 것으로 보이라고 한다. 이 항목은 요네다 보조정리 대신 보편 화살이 동형사상 하나로 이어진다는 것(쉼표 범주 항목의 (5)의 (i)과 (6), 시작 대상의 유일성)으로 증명했다. 출처 Example 4.3.13은 자연 동형이 단위와 맞는 하나뿐인 것이라는 것, 수반이 그 자연 동형으로 옮겨진다는 식, 그리고 (3)의 역방향을 적지 않고, 이 항목의 (1)–(3)이 그것을 진술한다. 반례 '왼쪽 수반 함자가 둘인 경우'는 출처 Example 2.1.9(p.49)의 수반(범주에서 1 로의 함자의 왼쪽 수반이 시작 대상)을 시작 대상이 둘인 범주에서 본 것이고, 출처 Lemma 2.1.8(p.49)은 두 시작 대상 사이에 동형사상이 정확히 하나 있다는 것이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

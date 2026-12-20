@@ -11,7 +11,7 @@ requires: [function, function-composition, recursion-theorem, cartesian-product,
 proof: full
 sources:
   - ref: leinster-basic-category-theory
-    loc: 5.1절 Limits, 소제목 Products, Example 5.1.3, Example 5.1.4, Example 5.1.5, pp.109–110. Example 5.1.23, p.121. Exercise 5.1.33 과 Exercise 5.1.36, p.124. 3.1절 Constructions with sets, 소제목 Products, p.68. 6.2절 Limits and colimits of presheaves, p.151
+    loc: "5.1절 Limits: definition and examples, 소제목 Products, Example 5.1.3, Example 5.1.4, Example 5.1.5, pp.109–110. Example 5.1.23, p.121. Exercise 5.1.33 과 Exercise 5.1.36, p.124. 3.1절 Constructions with sets, 소제목 Products, p.68. 6.2절 Limits and colimits of presheaves, p.151"
     checked: original
     note: "(1)은 출처 Example 5.1.3(Set 에서 곱집합과 보통의 사영이 곱이고, 사상은 f̄(a) = (f₁(a), f₂(a)) 이며 그것이 하나뿐이라는 증명)을 𝔘 안의 범주에서 진술한 것이고, 증명도 같은 길이다. (3)은 출처 Example 5.1.4(Top 에서 곱위상을 준 곱집합과 사영이 곱이고, 곱으로 가는 함수가 연속인 것은 정확히 성분마다 연속일 때이다)와 같고, 출처는 그것을 곱위상의 성질로 설명할 뿐 곱의 정의를 확인하지는 않는다. (4)는 출처 Example 5.1.5(벡터공간의 직합과 두 선형 사영이 Vect 의 곱이다)와 Exercise 5.1.33(그것을 확인하라)을 가환환 위의 가군으로 진술한 것이다. 출처 Example 5.1.23 은 같은 공식이 Grp, Ring, Vect 같은 대수의 범주에서 극한을 준다고 적고, (2)가 군에 대한 그 경우이다. 출처는 Set, Top 등을 모든 집합의 범주로 다루므로 곱이 늘 있다. 바탕 집합이 𝔘 에 들어 있다는 가정, (5)의 𝔘 를 넓히는 문장, (6)의 곱이 없는 경우는 이 강의가 𝔘 안의 범주를 쓰기 때문에 덧붙인 것이다. 출처 3.1절의 소제목 Products(p.68)는 두 집합의 곱 A × B 의 원소가 순서쌍이고 두 순서쌍이 같은 것은 성분이 각각 같을 때라고 적으며, (1)의 (i)의 증명이 그것을 쓴다. 출처 Exercise 5.1.36(b) 는 두 대상의 이산 범주, A = Set, A = 1 일 때 (a)(사영과의 합성이 모두 같은 두 사상은 같다)가 무슨 뜻인지 묻고, (1)의 (i)의 유일성이 그 답과 같은 내용이다. 예시 '곱집합이 아닌 대상의 곱'은 출처 6.2절(p.151)의 S × 1 ≅ S 를 Set 에서 본 것이고, 확인 질문 'Y × X 와 맞바꾼 사영도 X 와 Y 의 곱인가?' 는 같은 곳의 S × T ≅ T × S 와 같은 대상을 다룬다. 반례 '사영이 연속이어도 곱이 아닌 위상'은 출처 Example 5.1.4 의 문장(곱위상은 두 사영을 연속으로 하는 가장 작은 위상이다)과 같은 성질을 다룬다."
 status: reviewed

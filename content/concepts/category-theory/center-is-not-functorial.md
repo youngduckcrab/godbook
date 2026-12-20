@@ -13,7 +13,7 @@ sources:
   - ref: leinster-basic-category-theory
     loc: 1.2절 Functors, Exercises, 연습문제 1.2.24, p.26
     checked: original
-    note: "출처 연습문제 1.2.24(p.26)는 '모든 군 G 에서 Z(G) 가 G 의 중심인 함자 Z : Grp → Grp 가 있는가?' 라고 묻는다. 이 항목의 (2)가 그 물음에 대한 답을, 모든 군의 범주 대신 S_X 를 품는 𝔘 의 Grp_𝔘 에서 적은 것이다. 출처에서 중심(centre)은 이 연습문제에만 나오고(색인의 'centre, 26' 하나뿐), 답이나 힌트는 출처에 없다. 그래서 증명은 이 사이트가 썼다. (1)의 일반 꼴과 (3)의 모든 대상이 아벨군인 경우는 이 항목이 덧붙였다."
+    note: "출처 연습문제 1.2.24(p.26)는 'Is there a functor Z : Grp → Grp with the property that Z(G) is the centre of G for all groups G?' 라고 묻는다. 이 항목의 (2)가 그 물음에 대한 답을, 모든 군의 범주 대신 S_X 를 품는 𝔘 의 Grp_𝔘 에서 적은 것이다. 출처에서 중심(centre)은 이 연습문제에만 나오고(색인의 'centre, 26' 하나뿐), 답이나 힌트는 출처에 없다. 그래서 증명은 이 사이트가 썼다. (1)의 일반 꼴과 (3)의 모든 대상이 아벨군인 경우는 이 항목이 덧붙였다."
   - ref: judson-abstract-algebra
     loc: 5.4절 Exercises, 연습문제 33, p.73
     checked: original

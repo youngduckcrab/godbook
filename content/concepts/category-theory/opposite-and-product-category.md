@@ -12,7 +12,7 @@ sources:
   - ref: leinster-basic-category-theory
     loc: 1.1절 Categories, Construction 1.1.9, Remark 1.1.10, Construction 1.1.11, p.16 과 Exercise 1.1.14, p.17
     checked: original
-    note: "출처 Construction 1.1.9 는 ob(A^op) = ob(A), A^op(B, A) = A(A, B) 로 두고 항등사상은 A 의 것과 같으며 합성은 '인자를 뒤집은' A 의 합성이라고 정의한다. 출처는 A 의 사상 f : A → B 에 대응하는 A^op 의 사상 B → A 도 f 라 부르고, 다른 이름(f^op 등)을 좋아하는 사람도 있다고 적는다. 이 항목은 Mor 𝒜^op = Mor 𝒜 로 두고 dom 과 cod 를 맞바꾸므로 사상의 이름이 바뀌지 않으며, (1)의 사상 집합의 등식이 출처의 정의식이다. 출처 Remark 1.1.10 은 쌍대 원리를 '비형식적으로' 진술한다(모든 범주론적 정의, 정리, 증명에는 화살을 뒤집어 얻는 쌍대가 있다). 이 사이트는 그 원리를 정리로 두지 않고, 쌍대 진술이 필요할 때 반대 범주에 앞의 정리를 쓰는 식으로 각각 증명한다(범주론 입문 강의 1단원 글). 출처 Construction 1.1.11 은 곱 범주의 대상과 사상 집합을 정하고 합성과 항등사상은 Exercise 1.1.14 로 남기며 '이치에 맞는 방법은 하나뿐'이라 한다. 이 항목의 곱 범주의 합성과 항등사상(성분마다)이 그 연습문제의 답이다."
+    note: "출처 Construction 1.1.9 는 ob(A^op) = ob(A), A^op(B, A) = A(A, B) 로 두고 항등사상은 A 의 것과 같으며 합성은 A 의 합성의 인자를 뒤집은 것('the same as in A, but with the arguments reversed')이라고 정의한다. 출처는 A 의 사상 f : A → B 에 대응하는 A^op 의 사상 B → A 도 f 라 부르고, 다른 이름(f^op 등)을 좋아하는 사람도 있다고 적는다. 이 항목은 Mor 𝒜^op = Mor 𝒜 로 두고 dom 과 cod 를 맞바꾸므로 사상의 이름이 바뀌지 않으며, (1)의 사상 집합의 등식이 출처의 정의식이다. 출처 Remark 1.1.10 은 쌍대 원리를 비형식적으로('Informally') 진술한다(모든 범주론적 정의, 정리, 증명에는 화살을 뒤집어 얻는 쌍대가 있다). 이 사이트는 그 원리를 정리로 두지 않고, 쌍대 진술이 필요할 때 반대 범주에 앞의 정리를 쓰는 식으로 각각 증명한다(범주론 입문 강의 1단원 글). 출처 Construction 1.1.11 은 곱 범주의 대상과 사상 집합을 정하고 합성과 항등사상은 Exercise 1.1.14 로 남기며 'There is only one sensible way to define them' 이라 한다. 이 항목의 곱 범주의 합성과 항등사상(성분마다)이 그 연습문제의 답이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

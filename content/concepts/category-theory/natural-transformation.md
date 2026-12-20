@@ -10,7 +10,7 @@ summary: "정의역과 공역이 같은 두 함자 F, G 사이의 자연 변환�
 requires: [function, cartesian-product, power-set, category, opposite-and-product-category, functor, functors-on-a-product-category, small-categories-as-structures, monoid, examples-of-functors, group, symmetric-group]
 sources:
   - ref: leinster-basic-category-theory
-    loc: 1.3절 Natural transformations, 절 첫머리, pp.27–28, Definition 1.3.1, p.28, Remarks 1.3.2, pp.28–29, Example 1.3.3, p.29, Construction 1.3.6, p.30, 연습문제 1.3.29, p.39. 역사는 1장 첫머리, p.9
+    loc: 1.3절 Natural transformations, 절 첫머리, pp.27–28, Definition 1.3.1, p.28, Remarks 1.3.2, pp.28–29, Example 1.3.3, p.29, Construction 1.3.6, p.30, 연습문제 1.3.27, p.39, 연습문제 1.3.29, p.39. 역사는 1장 첫머리, p.9
     checked: original
     note: "출처 Definition 1.3.1(p.28)은 자연 변환을 B 의 사상의 족 (F(A) → G(A))_{A∈A} 로서 모든 사상 f : A → A′ 에서 네모 (1.3)이 가환인 것으로 정의하고, α_A 를 성분(components)이라 부른다. 이 항목은 족을 함수 Ob 𝒜 → Mor ℬ 로 두고 네모의 가환을 등식 (N2)로 적는다. 자연 변환 전체의 집합 Nat(F, G) 는 이 사이트가 붙인 이름이고, 출처는 Construction 1.3.6(p.30)에서 함자 범주의 사상 집합으로만 다룬다. (2), (3)의 성분 (β∘α)_A = β_A∘α_A 와 (1_F)_A = 1_{F(A)} 는 Construction 1.3.6 의 정의이고, 출처는 그것이 자연 변환이라는 것과 (4)를 증명하지 않는다. (5)는 이산 범주에 대한 출처 Example 1.3.3(p.29)의 'the only maps in A are the identities, and when f is an identity, this axiom holds automatically' 를 사상이 항등사상뿐인 범주로 적은 것이다. (6)은 출처가 명제로 적지 않고 이 항목이 증명했다. 출처 연습문제 1.3.27(p.39)의 [𝒜^op, ℬ^op] ≅ [𝒜, ℬ]^op 을 보일 때 쓰이는 사실이다(함자 범주 항목의 (6)). (7)의 (i)은 출처 연습문제 1.3.29(p.39)의 진술이고(출처의 기호 F^A, F_B 는 이 사이트의 F(A, −), F(−, B) 이다), 증명은 출처에 없다(연습문제이다). (7)의 (ii)는 이 항목이 (i)을 첫째 자리가 반대 범주인 함자에 풀어 적은 것이다. Remarks 1.3.2(a)(pp.28–29)는 f 하나에서 F(A) → G(A′) 인 사상이 정확히 하나 만들어지도록 정의가 짜여 있다고 설명한다. 이 항목의 직관 둘째 문단이 그 설명을 옮긴 것이다."
 status: reviewed

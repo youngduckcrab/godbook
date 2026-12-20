@@ -13,7 +13,7 @@ sources:
   - ref: leinster-basic-category-theory
     loc: 2.1절 Definition and examples, Remark 2.1.11, p.49 (bct.txt:2331–2346). 2.2절 Adjunctions via units and counits, Lemma 2.2.4, pp.52–53 (bct.txt:2486–2500). 2.3절 Adjunctions via initial objects, 연습문제 2.3.8, p.63 (bct.txt:3003–3004)
     checked: original
-    note: "(3)은 출처 Remark 2.1.11(p.49)이다. 출처는 F ⊣ G 와 F′ ⊣ G′ 에서 F′∘F ⊣ G∘G′ 을 얻는다고 하고, 근거로 A′′(F′(F(A)), A′′) ≅ A′(F(A), G′(A′′)) ≅ A(A, G(G′(A′′))) 가 'naturally in A and A′′' 라는 한 줄만 적는다. 이 항목의 (1)은 그 두 전단사를 차례로 쓴 것이 수반이라는 것을 전단사 조건과 두 자연성으로 확인한 것이다. 출처 Remark 2.1.11 은 합성한 수반의 단위와 쌍대단위의 식, 결합법칙, 항등 수반을 적지 않고, 이 항목의 (2)와 (4)가 그것을 더했다. (2)의 계산에 쓰는 '짝을 단위와 쌍대단위로 쓰는 식'은 출처 Lemma 2.2.4(pp.52–53)이고, 이 사이트에서는 unit-counit-and-triangle-identities 의 (2)이다. 예시 '정수의 덧셈 모노이드에서 합성한 수반'은 출처 연습문제 2.3.8(p.63) 'What can be said about adjunctions between groups (regarded as one-object categories)?' 이 묻는 경우의 하나(군 (ℤ, +))를 본 것이다."
+    note: "(3)은 출처 Remark 2.1.11(p.49)이다. 출처는 F ⊣ G 와 F′ ⊣ G′ 에서 F′∘F ⊣ G∘G′ 을 얻는다고 하고, 근거로 A′′(F′(F(A)), A′′) ≅ A′(F(A), G′(A′′)) ≅ A(A, G(G′(A′′))) 가 'naturally in A and A′′' 라는 한 줄만 적는다. 이 항목의 (1)은 그 두 전단사를 차례로 쓴 것이 수반이라는 것을 전단사 조건과 두 자연성으로 확인한 것이다. 출처 Remark 2.1.11 은 합성한 수반의 단위와 쌍대단위의 식, 결합법칙, 항등 수반을 적지 않고, 이 항목의 (2)와 (4)가 그것을 더했다. (2)의 계산에 쓰는, 짝을 단위와 쌍대단위로 쓰는 식은 출처 Lemma 2.2.4(pp.52–53)이고, 이 사이트에서는 unit-counit-and-triangle-identities 의 (2)이다. 예시 '정수의 덧셈 모노이드에서 합성한 수반'은 출처 연습문제 2.3.8(p.63) 'What can be said about adjunctions between groups (regarded as one-object categories)?' 이 묻는 경우의 하나(군 (ℤ, +))를 본 것이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

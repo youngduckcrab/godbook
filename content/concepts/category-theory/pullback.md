@@ -10,7 +10,7 @@ summary: "공역이 같은 두 사상 s : X → Z, t : Y → Z 의 당김은 대
 requires: [recursion-theorem, function, cartesian-product, image-and-preimage, set-operations, category, isomorphism-in-a-category, preorder, small-categories-as-structures, functor, categories-of-structures, initial-and-terminal-objects, product-in-a-category, products-in-categories-of-structures, cone-and-limit]
 sources:
   - ref: leinster-basic-category-theory
-    loc: 5.1절 Limits, 소제목 Pullbacks, Definition 5.1.16, pp.114–115, 그 뒤 문단, p.115, Examples 5.1.17, pp.115–117. 소제목 The definition of limit, 식 (5.13), (5.14), p.117, Examples 5.1.21(c), p.120
+    loc: "5.1절 Limits: definition and examples, 소제목 Pullbacks, Definition 5.1.16, pp.114–115, 그 뒤 문단, p.115, Examples 5.1.17, pp.115–116, 그 뒤 문단, p.117. 소제목 The definition of limit, 식 (5.13), (5.14), p.117, Examples 5.1.21(c), p.120"
     checked: original
     note: "정의는 출처 Definition 5.1.16(pullback)의 것이고, 출처는 그 네모를 pullback square 라 부르며 'Remarks 5.1.2 apply' 라 적는다. 이 항목의 (2)(동형사상 하나로 하나뿐이다)가 그 가운데 유일성이다. 출처는 당김의 다른 이름으로 fibred product 를 들고, Z 가 끝 대상이면 당김이 X 와 Y 의 곱이라 적는다. 이 항목의 (4)가 그것을 증명한다. 출처 식 (5.14) 는 당김 모양의 범주 P 를 그림으로만 주고, 이 항목은 그것을 {1, 2, 3} 위의 준순서가 정하는 범주 𝖯 로 정의했다. 출처 Examples 5.1.21(c) 는 모양 P 의 도식 위의 뿔이 가환 네모와 같고 극한이 당김이라 적으며, 이 항목의 (3)이 그것을 증명한다. 출처 Examples 5.1.17 은 Set 에서 {(x, y) ∈ X × Y : s(x) = t(y)} 와 두 사영이 당김이라 하고(증명은 적지 않는다), (a) 역상 f⁻¹Y′ 이 당김이라는 것을 자세히 증명하며, (b) 두 부분집합의 교집합이 당김이고 그것이 (a)의 특별한 경우라 적는다. 이 항목의 (5)가 첫째를, (6)이 (a)를 𝔘 안의 범주에서 진술한 것이고, (6)의 증명은 출처 (a)의 증명과 같은 길이다. 예시 '두 부분집합의 교집합'이 출처 (b)이다. 출처 p.117 은 f⁻¹Y′ 을 'pulling Y′ back' 으로 얻는다고 하여 이름을 설명한다. 반례 '끝 대상 위의 당김이 없는 경우'는 이 항목의 (4)를 '집합·군·위상공간·가군의 범주에서의 곱' 항목의 (6)에 쓴 것이다."
 status: reviewed

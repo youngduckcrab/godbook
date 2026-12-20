@@ -10,9 +10,9 @@ summary: 범주의 사상이 동형사상이라는 것은 양쪽에서 항등사
 requires: [category, relation, equivalence-relation, function, function-composition, composition-is-associative, inverse-function]
 sources:
   - ref: leinster-basic-category-theory
-    loc: 1.1절 Categories, Definition 1.1.4, p.12 과 Exercise 1.1.13, p.16. 오른쪽 역(section)은 3.1절 Constructions with sets 의 'Choice', p.71. 동형사상이 모노사상이자 에피사상이라는 문장은 5.2절 Example 5.2.18 의 둘째 문단, p.134
+    loc: 1.1절 Categories, Definition 1.1.4, p.12, Examples 1.1.8(c), p.14 과 Exercise 1.1.13, p.16. 오른쪽 역(section)은 3.1절 Constructions with sets 의 'Choice', p.71. 동형사상이 모노사상이자 에피사상이라는 문장은 5.2절 Example 5.2.18 의 둘째 문단, p.134
     checked: original
-    note: "정의와 기호 f⁻¹, A ≅ B 는 출처 Definition 1.1.4(p.12)와 그 뒤 문단의 것이다. 출처는 역사상을 'the inverse' 라 부르고 'the' 의 근거로 Exercise 1.1.13(p.16, '사상은 역사상을 많아야 하나 갖는다')을 든다. (1)이 그 연습문제의 진술이다. 출처 3.1절(p.71)은 f ∘ i = 1_B 인 i 를 f 의 section(또는 right inverse)이라 부른다. 이 항목의 (5)의 '오른쪽 역'이 그것이다. 출처 p.134(5.2절 Example 5.2.18 의 둘째 문단)는 'Any isomorphism in any category is both monic and epic' 이라 하고, 이 항목의 (6)은 그 내용을 소거의 꼴로 적은 것이다."
+    note: "정의와 기호 f⁻¹, A ≅ B 는 출처 Definition 1.1.4(p.12)와 그 뒤 문단의 것이다. 출처는 역사상을 'the inverse' 라 부르고 'the' 의 근거로 Exercise 1.1.13(p.16, 'Show that a map in a category can have at most one inverse')을 든다. (1)이 그 연습문제의 진술이다. 출처 3.1절(p.71)은 f ∘ i = 1_B 인 i 를 f 의 section(또는 right inverse)이라 부른다. 이 항목의 (5)의 '오른쪽 역'이 그것이다. 출처 p.134(5.2절 Example 5.2.18 의 둘째 문단)는 'Any isomorphism in any category is both monic and epic' 이라 하고, 이 항목의 (6)은 그 내용을 소거의 꼴로 적은 것이다. 예시 '대상이 하나이고 모든 사상이 동형사상인 범주'는 출처 Examples 1.1.8(c)(p.14)의 대상이 하나이고 모든 사상이 동형사상인 범주(군)와 같은 대상이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

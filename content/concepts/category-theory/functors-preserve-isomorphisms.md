@@ -13,7 +13,7 @@ sources:
   - ref: leinster-basic-category-theory
     loc: 1.2절 Functors, Exercises, 연습문제 1.2.21, p.26, 4.3절 Corollary 4.3.10 뒤 문단, p.104
     checked: original
-    note: "(1)의 뒷부분 'A ≅ A′ 이면 F(A) ≅ F(A′)' 이 출처 연습문제 1.2.21(p.26, 'Show that functors preserve isomorphism')의 진술이고, 증명은 출처에 없다(연습문제이다). 출처 Corollary 4.3.10 뒤 문단(p.104)도 'functors always preserve isomorphism (Exercise 1.2.21)' 이라 이 연습문제를 인용한다. (1)의 앞부분과 (2), (3)은 이 항목이 그 연습문제를 사상 하나와 한쪽 역, 반변 함자로 넓혀 적은 것이다."
+    note: "(1)의 뒷부분(A ≅ A′ 이면 F(A) ≅ F(A′))이 출처 연습문제 1.2.21(p.26, 'Show that functors preserve isomorphism. That is, prove that if F : A → B is a functor and A, A′ ∈ A with A ≅ A′, then F(A) ≅ F(A′)')의 진술이고, 증명은 출처에 없다(연습문제이다). 출처 Corollary 4.3.10 뒤 문단(p.104)도 'functors always preserve isomorphism (Exercise 1.2.21)' 이라 이 연습문제를 인용한다. (1)의 앞부분과 (2), (3)은 이 항목이 그 연습문제를 사상 하나와 한쪽 역, 반변 함자로 넓혀 적은 것이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

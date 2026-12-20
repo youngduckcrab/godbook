@@ -12,7 +12,7 @@ sources:
   - ref: leinster-basic-category-theory
     loc: 1.1절 Categories, Examples 1.1.8(d), p.15. 준동형은 1.2절 Functors, Example 1.2.7, pp.21–22. 가역원 전체는 2.1절 Definition and examples, Examples 2.1.3(d), p.45
     checked: original
-    note: "출처 Examples 1.1.8(d)(p.15)는 모노이드를 'a set equipped with an associative binary operation and a two-sided unit element' 라 하고, 예로 집합 X 위의 함수 X → X 전체와 합성(단위원은 항등함수), (N, +, 0), (N, ·, 1) 을 든다. 출처의 N = {0, 1, 2, …} 은 이 사이트의 ℤ_{≥0} 이다(이 사이트의 ℕ 은 1 부터이다). 이 항목은 결합법칙과 항등원을 추상대수의 이항연산 항목의 뜻으로 쓰고 모노이드를 쌍 (M, ∗) 로 적는다. 출처 Example 1.2.7(pp.21–22)은 대상이 하나인 두 범주 사이의 함자가 'a function F : G → H such that F(g′g) = F(g′)F(g) for all g′, g ∈ G, and F(1) = 1' 과 같다고 하고 이것을 모노이드의 준동형이라 부른다. 이 항목의 준동형의 정의는 그 두 조건이다. 출처 Examples 2.1.3(d)(p.45)는 모노이드 M 에서 'the submonoid of M consisting of all the invertible elements' 를 군으로 쓴다. 이 항목의 (5)의 M^× 가 그것이다."
+    note: "출처 Examples 1.1.8(d)(p.15)는 모노이드를 'a set equipped with an associative binary operation and a two-sided unit element' 라 하고, 예로 집합 X 위의 함수 X → X 전체와 합성(단위원은 항등함수), (N, +, 0), (N, ·, 1) 을 든다. 출처의 N = {0, 1, 2, …} 은 이 사이트의 ℤ_{≥0} 이다(이 사이트의 ℕ 은 1 부터이다). 이 항목은 결합법칙과 항등원을 추상대수의 이항연산 항목의 뜻으로 쓰고 모노이드를 쌍 (M, ∗) 로 적는다. 출처 Example 1.2.7(pp.21–22)은 대상이 하나인 두 범주 사이의 함자가 'a function F : G → H such that F(g′g) = F(g′)F(g) for all g′, g ∈ G, and F(1) = 1' 과 같다고 하고 이것을 모노이드의 준동형이라 부른다. 이 항목의 준동형의 정의는 그 두 조건이다. 출처 Examples 2.1.3(d)(p.45)는 모노이드 M 에서 'the submonoid of M consisting of all the invertible elements' 를 군으로 쓴다. 이 항목의 (5)의 M^× 가 그것이다. 예시 '함수 전체의 모노이드의 가역원'은 출처 Examples 1.1.8(d)(p.15)가 나란히 드는 X → X 함수 전체의 모노이드와 전단사 전체의 군과 같은 대상이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

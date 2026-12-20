@@ -11,9 +11,9 @@ requires: [set, subset, function, ring, ring-homomorphism, field, ring-examples,
 proof: full
 sources:
   - ref: leinster-basic-category-theory
-    loc: 2.1절 Definition and examples, Example 2.1.3(e), p.46 (bct.txt:2189–2193). 4장 Representables 의 도입, p.83 (bct.txt:3817–3823). 6.3절 Interactions between adjoint functors and limits, Example 6.3.5, p.159 (bct.txt:7304–7311)
+    loc: 0장 Introduction, Example 0.2, p.2 (bct.txt:189–191). 2.1절 Definition and examples, Example 2.1.3(e), p.46 (bct.txt:2189–2193). 4장 Representables 의 도입, p.83 (bct.txt:3817–3823). 6.3절 Interactions between adjoint functors and limits, Example 6.3.5, p.159 (bct.txt:7304–7311)
     checked: original
-    note: "출처 Example 2.1.3(e)는 Field 를 체와 환 준동형의 범주로 두고 'The forgetful functor Field → Set does not have a left adjoint' 라 적은 뒤 증명을 Example 6.3.5 로 미룬다. Example 6.3.5 는 U 에 왼쪽 수반 F 가 있으면 F 가 시작 대상을 지켜 F(∅) 가 Field 의 시작 대상이 되는데 'Field has no initial object, since there are no maps between fields of different characteristic' 라고 증명한다. 이 항목의 (2)가 그 논법이다. 4장 도입은 'Any ring homomorphism between fields is injective' 와 표수가 다른 두 체 사이에는 준동형이 없다는 것을 적고 Field 를 표수별 부분범주 Field0, Field2, Field3, … 의 합으로 본다. 이 항목의 (1)이 그 두 사실이고, 출처의 환 준동형은 0장 Example 0.2 의 약속대로 1 을 1 로 보낸다. 출처의 Field 는 𝔘 를 정하지 않은 범주이므로 표수가 다른 두 체가 늘 있다. 이 사이트의 Field_𝔘 에서는 𝔘 에 따라 그런 체가 없을 수 있어서 (2)를 'Field_𝔘 에 표수가 다른 두 체가 있으면' 꼴로 진술했다. (3)의 ℤ₂, ℤ₃ 과 (4)의 𝔘 = ∅ 은 이 사이트가 든 경우이다."
+    note: "출처 Example 2.1.3(e)는 Field 를 체와 환 준동형의 범주로 두고 'The forgetful functor Field → Set does not have a left adjoint' 라 적은 뒤 증명을 Example 6.3.5 로 미룬다. Example 6.3.5 는 U 에 왼쪽 수반 F 가 있으면 F 가 시작 대상을 지켜 F(∅) 가 Field 의 시작 대상이 되는데 'Field has no initial object, since there are no maps between fields of different characteristic' 라고 증명한다. 이 항목의 (2)가 그 논법이다. 4장 도입은 'Any ring homomorphism between fields is injective' 와 표수가 다른 두 체 사이에는 준동형이 없다는 것을 적고 Field 를 표수별 부분범주 Field0, Field2, Field3, … 의 합으로 본다. 이 항목의 (1)이 그 두 사실이고, 출처의 환 준동형은 0장 Example 0.2 의 약속대로 1 을 1 로 보낸다. 출처의 Field 는 𝔘 를 정하지 않은 범주이므로 표수가 다른 두 체가 늘 있다. 이 사이트의 Field_𝔘 에서는 𝔘 에 따라 그런 체가 없을 수 있어서 (2)를 Field_𝔘 에 표수가 다른 두 체가 있다는 가정을 둔 꼴로 진술했다. (3)의 ℤ₂, ℤ₃ 과 (4)의 𝔘 = ∅ 은 이 사이트가 든 경우이다."
 status: reviewed
 added: 2026-12-20
 updated: 2026-12-20

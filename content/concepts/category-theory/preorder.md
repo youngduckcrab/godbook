@@ -12,7 +12,7 @@ sources:
   - ref: leinster-basic-category-theory
     loc: 1.1절 Categories, Examples 1.1.8(e), pp.15–16. 순서를 지키는 함수는 1.2절 Functors, Example 1.2.9, p.22
     checked: original
-    note: "출처 Examples 1.1.8(e)(p.15)는 준순서를 'a reflexive transitive binary relation' 으로, 준순서집합 (S, ≤) 를 집합과 그 위의 준순서의 쌍으로 정의하고, 예로 ℝ 의 보통의 ≤, {1, …, 10} 의 부분집합들의 ⊆, ℤ 위의 나누어떨어짐을 든다. 이어서 order 를 'A ≤ B 이고 B ≤ A 이면 A = B' 인 준순서라 하고(p.15), 나누어떨어짐이 order 가 아닌 예로 '2 | −2 and −2 | 2 but 2 ≠ −2' 를 든다(p.16). 이 사이트에서 order 는 집합론 기초의 부분순서이고, (1)과 (2)가 출처의 이 두 문장이다. 출처는 준순서를 ≤ 로 쓰고, 이 항목은 집합론 기초의 부분순서와 같은 기호 ≼ 를 쓴다. 출처 Example 1.2.9(p.22)는 (pre)ordered set 사이의 order-preserving map 을 'a function f : A → B such that a ≤ a′ ⟹ f(a) ≤ f(a′)' 으로 적는다. 이 항목의 (6)의 정의가 그것이다. 예시 '제곱으로 비교하는 준순서'의 1 과 −1 은 출처의 나누어떨어짐의 예 2 와 −2 와 같은 구실을 한다."
+    note: "출처 Examples 1.1.8(e)(p.15)는 준순서를 'a reflexive transitive binary relation' 으로, 준순서집합 (S, ≤) 를 집합과 그 위의 준순서의 쌍으로 정의하고, 예로 ℝ 의 보통의 ≤, {1, …, 10} 의 부분집합들의 ⊆, ℤ 위의 나누어떨어짐을 든다. 이어서 order 를 'if A ≤ B and B ≤ A then A = B' 인 준순서라 하고(p.15), 나누어떨어짐이 order 가 아닌 예로 '2 | −2 and −2 | 2 but 2 ≠ −2' 를 든다(p.16). 이 사이트에서 order 는 집합론 기초의 부분순서이고, (1)과 (2)가 출처의 이 두 문장이다. 출처는 준순서를 ≤ 로 쓰고, 이 항목은 집합론 기초의 부분순서와 같은 기호 ≼ 를 쓴다. 출처 Example 1.2.9(p.22)는 (pre)ordered set 사이의 order-preserving map 을 'a function f : A → B such that a ≤ a′ ⟹ f(a) ≤ f(a′)' 으로 적는다. 이 항목의 (6)의 정의가 그것이다. 예시 '제곱으로 비교하는 준순서'의 1 과 −1 은 출처의 나누어떨어짐의 예 2 와 −2 와 같은 구실을 한다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

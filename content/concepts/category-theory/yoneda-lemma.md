@@ -11,7 +11,7 @@ requires: [set, function, inverse-function, injective-surjective-bijective, cate
 proof: full
 sources:
   - ref: leinster-basic-category-theory
-    loc: 4.2절 The Yoneda lemma, Theorem 4.2.1, p.94 (bct.txt:4307–4309), 증명 pp.95–98 (bct.txt:4360–4512), 연습문제 4.2.2, p.99 (bct.txt:4518)
+    loc: 4.2절 The Yoneda lemma, Theorem 4.2.1, p.94 (bct.txt:4307–4309), 증명 pp.95–98 (bct.txt:4356–4514), 연습문제 4.2.2, p.99 (bct.txt:4518)
     checked: original
     note: "출처 Theorem 4.2.1(p.94)은 국소적으로 작은 범주 A 에 대하여 [A^op, Set](H_A, X) ≅ X(A) 가 A ∈ A 와 X ∈ [A^op, Set] 에 대하여 자연스럽다고 진술하고, 그 앞(p.94)에서 'A natural transformation H_A → X is an element of X(A).' 라고 풀어 쓴다. 출처의 증명(pp.95–98)은 α 를 α̂ = α_A(1_A) 로, x 를 x̃_B(f) = (X f)(x) 로 보내는 두 함수를 정하고 서로 역임을 보이며, 그 가운데 등식 (4.5) (X f)(α_A(1_A)) = α_B(f) 를 자연성 네모를 1_A 에서 계산해 얻는다. 이 항목의 (1)이 같은 두 함수와 같은 등식이다. 출처는 자연성을 두 함자 A^op × [A^op, Set] → Set 사이의 자연 동형으로 말하고, 증명에서는 Lemma 1.3.11 과 연습문제 1.3.29 로 A 와 X 각각의 자연성 네모 둘로 줄여 확인한다. 이 항목은 그 두 네모를 (2)와 (3)의 등식으로 진술한다. 출처의 X 는 Set 값이고, 이 항목은 Set_𝔙 값의 X 를 사상 집합을 품는 Set_𝔙′ 로 넓혀 비교한다. 출처 연습문제 4.2.2(p.99)는 요네다 보조정리의 쌍대를 적어 보라고 한다. 이 항목의 (4)가 함자 X 와 H^A 에 대한 판이다."
 status: reviewed

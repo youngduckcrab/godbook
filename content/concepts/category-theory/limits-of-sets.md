@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, inverse-function, function-
 proof: full
 sources:
   - ref: leinster-basic-category-theory
-    loc: 5.1절 Limits, 소제목 The definition of limit, Examples 5.1.21(d), p.120, Example 5.1.22, pp.120–121, Example 5.1.23, Example 5.1.24, Definition 5.1.25 의 뒤 문단, p.121, Exercise 5.1.37, p.124
+    loc: "5.1절 Limits: definition and examples, 소제목 The definition of limit, Examples 5.1.21(d), p.120, Example 5.1.22, pp.120–121, Example 5.1.23, Example 5.1.24, Definition 5.1.25 의 뒤 문단, p.121, Exercise 5.1.37, p.124"
     checked: original
-    note: "출처 Example 5.1.22 는 Set 으로 가는 도식 D 의 극한이 식 (5.16) 의 집합 {(x_I)_{I∈I} : 모든 I 에서 x_I ∈ D(I), 모든 u : I → J 에서 (Du)(x_I) = x_J} 와 사영 p_J((x_I)) = x_J 라 하고, 그 집합을 Set(1, lim D) 에서 꼭짓점이 1 인 뿔의 집합을 거쳐 얻는다(두 동형). 그것이 정말 극한이라는 것은 Exercise 5.1.37 로 남긴다. 이 항목의 L_D 는 (5.16) 의 족 (x_I) 을 함수 Ob I → 𝔘 로 적은 것이고, (1)이 그 연습문제를 증명한 것이다. 출처는 모든 집합의 범주 Set 에서 말하므로 '그래서 Set 에서는 모든 극한이 있다'고 적는다. 이 강의는 𝔘 안의 범주를 쓰므로 (3)에 L_D ⊆ 𝔘 라는 가정을 두었고, (2), (4), (5), (6)은 그 가정이 없을 때를 다룬 것이다. (2)의 (ii)의 증명은 출처가 (5.16) 을 꼭짓점이 1 인 뿔로 읽은 것과 같은 길이다. 출처 Example 5.1.23, 5.1.24 는 같은 식이 군·환·벡터공간의 범주와 Top 의 극한을 준다고 적는다. 예시 '줄어드는 집합열의 교집합'은 출처 Examples 5.1.21(d) 의 사슬 · · · ⊆ X₂ ⊆ X₁ ⊆ X₀ 의 극한이 교집합이라는 것과 같은 대상이고, 이 항목은 번호를 1 부터 붙였다. 반례 '𝔘 가 작아 극한이 없는 도식'은 '집합·군·위상공간·가군의 범주에서의 곱' 항목의 (6)과 같은 도식이다."
+    note: "출처 Example 5.1.22 는 Set 으로 가는 도식 D 의 극한이 식 (5.16) 의 집합 {(x_I)_{I∈I} : 모든 I 에서 x_I ∈ D(I), 모든 u : I → J 에서 (Du)(x_I) = x_J} 와 사영 p_J((x_I)) = x_J 라 하고, 그 집합을 Set(1, lim D) 에서 꼭짓점이 1 인 뿔의 집합을 거쳐 얻는다(lim D ≅ Set(1, lim D) ≅ 꼭짓점이 1 인 뿔의 집합 ≅ (5.16) 의 세 동형). 그것이 정말 극한이라는 것은 Exercise 5.1.37 로 남긴다. 이 항목의 L_D 는 (5.16) 의 족 (x_I) 을 함수 Ob I → 𝔘 로 적은 것이고, (1)이 그 연습문제를 증명한 것이다. 출처는 모든 집합의 범주 Set 에서 말하므로 'So in Set, all limits exist.' 라고 적는다. 이 강의는 𝔘 안의 범주를 쓰므로 (3)에 L_D ⊆ 𝔘 라는 가정을 두었고, (2), (4), (5), (6)은 그 가정이 없을 때를 다룬 것이다. (2)의 (ii)의 증명은 출처가 (5.16) 을 꼭짓점이 1 인 뿔로 읽은 것과 같은 길이다. 출처 Example 5.1.23, 5.1.24 는 같은 식이 군·환·벡터공간의 범주와 Top 의 극한을 준다고 적는다. 예시 '줄어드는 집합열의 교집합'은 출처 Examples 5.1.21(d) 의 사슬 · · · ⊆ X₂ ⊆ X₁ ⊆ X₀ 의 극한이 교집합이라는 것과 같은 대상이고, 이 항목은 번호를 1 부터 붙였다. 반례 '𝔘 가 작아 극한이 없는 도식'은 '집합·군·위상공간·가군의 범주에서의 곱' 항목의 (6)과 같은 도식이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"
