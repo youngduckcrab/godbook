@@ -1,0 +1,9 @@
+type: paper
+authors: [Teo Lee Peng]
+title: "The Brioschi Formula for the Gaussian Curvature"
+edition: arXiv:2404.00835v2
+year: 2024
+url: https://arxiv.org/abs/2404.00835
+arxiv: "2404.00835"
+access: open
+note: "arXiv 에 공개된 짧은 글(PDF 8쪽)이다. arXiv 초록 쪽의 제출 기록에 따르면 v1(2024-04-01)과 v2(2024-04-02)가 있고 이 사이트는 v2 를 쓴다. 라이선스 표시는 arXiv 의 비독점 배포 허락(nonexclusive-distrib 1.0)이며 Creative Commons 라이선스는 아니다. 이 사이트는 내용을 옮겨 싣지 않고 정의·진술과 증명의 길을 인용하는 데만 쓴다. 쪽수는 PDF 쪽이고 인쇄된 쪽 번호와 같다. 2절 'Classical Theory of Surfaces' 는 제1·제2 기본 형식, 가우스 사상과 바인가르텐 사상(Weingarten map), 크리스토펠 기호를 정리하고, 3절 Theorem 3.1 이 브리오스키 공식을 행렬식 항등식(Lemma 3.2)으로 크리스토펠 기호 없이 증명한다. 글이 쓰는 좌표 조각(surface patch)은 매끄러운 단사 사상이다. 글의 머리에는 저자가 LEE-PENG TEO, 소속이 Xiamen University Malaysia 로 적혀 있고, arXiv 의 제출자 이름은 Lee Peng Teo 이다. 저자 표기는 teo-mathematical-analysis-2 의 것을 따랐다. loc 의 줄 번호는 arXiv 가 배포하는 LaTeX 원본 Brioschi_Formula_for_Gaussian_Curvature.tex 의 것이다. v2 PDF sha256 f14e61e5ad33157da17495582059cd2a100a9ab187951b5be938308152a7605f."
