@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro
 status: in-progress
 planned_units:
   - 해밍 부호
-  - BCH 부호와 리드–솔로몬 부호
 ---
 
 이 강의의 "부호"는 영어 error-correcting code 를 옮긴 말입니다. 정보를 보낼 때 몇 자리가 잘못 전해져도 받는 쪽이 그것을 알아채거나 바로잡을 수 있도록, 보낼 수 있는 단어를 미리 골라 두는 방법을 다룹니다. 치환의 부호나 기호열의 부호와 섞이지 않도록, 이 강의에서는 낱말 "부호"를 혼자 쓰지 않고 늘 블록 부호, 선형 부호, 순환 부호, 부호어처럼 꾸밈말을 붙여 씁니다.
