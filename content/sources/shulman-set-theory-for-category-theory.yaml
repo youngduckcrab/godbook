@@ -1,0 +1,10 @@
+type: paper
+authors: [Michael A. Shulman]
+title: "Set theory for category theory"
+edition: "arXiv:0810.1279v2 (2008-10-07)"
+year: 2008
+url: https://arxiv.org/abs/0810.1279
+arxiv: "0810.1279"
+access: open
+license: arXiv nonexclusive-distrib 1.0
+note: "범주론에서 집합과 클래스의 크기 문제를 여러 집합론의 틀(ZFC, NBG, 그로텐디크 우주 등)로 비교한 해설 논문이다. arXiv 초록 쪽의 라이선스는 arXiv 의 비독점 배포 허락(nonexclusive-distrib 1.0)이며 Creative Commons 라이선스는 아니다. 이 사이트는 문장을 옮겨 싣지 않고 선택에 관한 진술의 위치를 가리키는 데만 쓴다. 기준은 arXiv 에서 받은 v2 의 LaTeX 원본 묶음(sha256 13cee4541fe4e8f0c9f2f92b5a8df7e6bd06de9ea6e0ca3179c13e36d831f312)을 조판한 PDF 이고, 첫 쪽 왼쪽 여백에 'arXiv:0810.1279v2 [math.CT] 7 Oct 2008' 이 찍힌다. 원본의 날짜는 조판 매크로(\\today)라 조판한 날(November 26, 2024)이 찍힌다. 인쇄된 쪽 번호는 PDF 쪽과 같다. loc 은 '<절 번호와 제목>, <번호>, p. <쪽>' 꼴로 적는다."

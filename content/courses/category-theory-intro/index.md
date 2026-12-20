@@ -5,10 +5,9 @@ summary: 대상과 사상, 합성으로 이루어진 범주를 정의하고, 집
 level: undergrad
 order: 29
 track: 대수
-requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, abstract-algebra, topology-intro, modules-over-euclidean-domains, combinatorics-and-graphs, group-actions-and-sylow, group-theory-2, homotopy-and-fundamental-group]
+requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, abstract-algebra, topology-intro, modules-over-euclidean-domains, combinatorics-and-graphs, group-actions-and-sylow, group-theory-2, homotopy-and-fundamental-group, complex-linear-algebra]
 status: in-progress
 planned_units:
-  - 자연 변환과 동치
   - 표현가능 함자와 요네다 보조정리
   - 극한과 쌍대극한
   - 수반 함자
