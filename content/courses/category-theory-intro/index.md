@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, abstract-algebra, topology-intro, modules-over-euclidean-domains, combinatorics-and-graphs, group-actions-and-sylow, group-theory-2, homotopy-and-fundamental-group]
 status: in-progress
 planned_units:
-  - 함자
   - 자연 변환과 동치
   - 표현가능 함자와 요네다 보조정리
   - 극한과 쌍대극한
