@@ -1,0 +1,126 @@
+---
+title: 순환 부호의 예
+title_en: Examples of Cyclic Codes
+aliases: [길이 7인 이진 순환 부호, 길이 6인 이진 순환 부호, cyclic code examples, binary cyclic codes of length 7]
+kind: proposition
+proof: full
+field: information-theory
+msc: ["94B15"]
+level: undergrad
+summary: 이진 체 위에서 X⁷ − 1 은 서로 다른 세 기약 다항식 X + 1, X³ + X + 1, X³ + X² + 1 의 곱이어서 길이 7 인 이진 순환 부호는 여덟 개이다. X³ + X + 1 이 생성하는 순환 부호는 차원이 4 이고 0 이 아닌 부호어 15 개의 해밍 무게가 3 이 일곱, 4 가 일곱, 7 이 하나여서 최소 거리가 3 이다. 길이 6 에서 X³ + 1 이 생성하는 순환 부호는 세 비트를 두 번 되풀이하는 단어 전체이고, X² + X + 1 이 생성하는 순환 부호의 최소 거리 2 는 생성 다항식의 해밍 무게 3 보다 작다.
+requires: [set, subset, block-code-examples, field, integers-modulo-n, finite-integral-domain-is-a-field, polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, divisibility-in-integral-domains, principal-ideal-domain, irreducible-polynomial, vector-space-over-a-field, block-code-and-minimum-distance, hamming-weight, linear-code, minimum-distance-of-linear-code, cyclic-shift-and-cyclic-code, vectors-as-residues-mod-xn-minus-one, cyclic-codes-are-ideals, generator-polynomial-of-cyclic-code, dimension-of-cyclic-code, check-polynomial-of-cyclic-code, number-of-cyclic-codes]
+sources:
+  - ref: judson-abstract-algebra
+    loc: "22.2절 Polynomial Codes, Example 22.14, p.282, Example 22.15, p.283, Example 22.17, p.284, Example 22.19, p.285; 22.4절 Exercise 7, 9, 10, p.289"
+    checked: original
+    note: "출처 Example 22.17 은 x⁷ − 1 = (1 + x)(1 + x + x³)(1 + x² + x³) 으로 인수분해하고, g(t) = 1 + t + t³ 이 R_7 에서 (7, 4)-블록 부호를 생성한다고 하며 그 생성 행렬을 적는다. Example 22.19 는 같은 부호의 h = 1 + x + x² + x⁴ 와 검사 행렬을 적는다. 이 항목의 (1), (2)는 그 부호를 x⁷ − 1 의 다른 모닉 약수들과 함께 늘어놓고 부호어의 해밍 무게를 모두 센 것이다. Example 22.15 는 g = 1 + x³ 으로 (6, 3)-부호를 만들고 그것이 Example 22.14 의 G₁ 의 부호라 하며 'Since the smallest weight of any nonzero codeword is 2, this code has the ability to detect all single errors' 라 한다. 이 항목의 (3)의 (i)이 그 부호를 생성 다항식으로 다시 본 것이다. Exercise 7 은 x⁵ − 1, x⁹ − 1 등의 ℤ₂ 위의 인수분해를, Exercise 9 는 길이 6, 7, 8, 10 인 순환 부호의 개수를 묻는다. (1)의 개수 8 과 (3)의 X⁶ − 1 의 인수분해는 Exercise 9 의 n = 7, 6 경우와 같은 계산이다. 확인 질문 '길이 $3$인 이진 순환 부호를 모두 늘어놓으면?' 은 Exercise 9 의 셈을 n = 3 에 한 것이고, 그 가운데 생성 다항식이 X + 1 인 부호가 합이 0 인 부호라는 것은 Exercise 10 이 짝수 무게 단어 전체라고 보이라 하는 ⟨t + 1⟩ 의 n = 3 경우이다. (4)의 {abab : a, b ∈ ℤ₃} 는 Example 22.15 의 g = 1 + x³ 이 주는 세 비트를 두 번 되풀이하는 부호와 같은 꼴(g = X^m + 1)을 ℤ₃, n = 4 에서 본 것이다."
+status: reviewed
+added: 2026-12-20
+review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"
+updated: 2026-12-20
+---
+
+:::statement
+순환 부호와 $\operatorname{cyc}$는 [[cyclic-shift-and-cyclic-code|순환 자리옮김과 순환 부호]]의 것, $\operatorname{pol}$은 [[vectors-as-residues-mod-xn-minus-one|단어와 Xⁿ − 1 로 나눈 나머지의 대응]]의 것, 생성 다항식, 단어 $c_g$, "$g$가 생성하는 길이 $n$인 순환 부호"는 [[generator-polynomial-of-cyclic-code|순환 부호의 생성 다항식]]의 것, 차원은 [[dimension-of-cyclic-code|순환 부호의 차원]]의 것, 검사 다항식은 [[check-polynomial-of-cyclic-code|순환 부호의 검사 다항식]]의 것이다. 해밍 무게 $\operatorname{wt}$는 [[hamming-weight|해밍 무게]]의 것, 최소 거리 $d_{\min}$은 [[block-code-and-minimum-distance|블록 부호와 최소 거리]]의 것이다. 기약은 [[irreducible-polynomial|기약 다항식]]의 뜻이다.
+
+$\mathbb{Z}_p$의 원소 $[0], [1], \dots$을 $0, 1, \dots$로 줄여 쓰고, 단어 $(a_1, \dots, a_n)$을 $a_1 a_2 \cdots a_n$으로도 쓴다. $\mathbb{Z}_2[X]$에서는 $-1 = 1$이므로 $X^n - 1 = X^n + 1$이다.
+
+1. (길이 $7$인 이진 순환 부호) $\mathbb{Z}_2[X]$에서
+   $$
+   \begin{aligned}
+   X^7 - 1 &= (X + 1)(X^3 + X + 1) \\
+   &\qquad \cdot (X^3 + X^2 + 1)
+   \end{aligned}
+   $$
+   이고, 오른쪽의 세 다항식은 서로 다른 모닉 기약 다항식이다. 따라서 길이 $7$인 이진 순환 부호는 정확히 $8$개이고, 차원마다 그 생성 다항식은 다음과 같다.
+
+   - 차원 $7$: $1$
+   - 차원 $6$: $X + 1$
+   - 차원 $4$: $X^3 + X + 1$, $X^3 + X^2 + 1$
+   - 차원 $3$: $(X + 1)(X^3 + X + 1)$, $(X + 1)(X^3 + X^2 + 1)$
+   - 차원 $1$: $(X^3 + X + 1)(X^3 + X^2 + 1)$
+   - 차원 $0$: $X^7 - 1$
+
+2. (차원 $4$인 길이 $7$인 이진 순환 부호) $C$를 $X^3 + X + 1$이 생성하는 길이 $7$인 이진 순환 부호라 하자.
+   - (i) $C$의 차원은 $4$이고 검사 다항식은 $X^4 + X^2 + X + 1$이다.
+   - (ii) $C$의 부호어는 $0000000$, $1111111$과, $1101000$을 $\operatorname{cyc}$로 $0$번부터 $6$번까지 옮긴 일곱 단어
+     $$
+     \begin{aligned}
+     &1101000,\ 0110100,\ 0011010, \\
+     &0001101,\ 1000110,\ 0100011, \\
+     &1010001
+     \end{aligned}
+     $$
+     과, 그 각각의 모든 좌표를 바꾼(곧 $1111111$을 더한) 일곱 단어이다.
+   - (iii) $0$이 아닌 부호어 $15$개 가운데 해밍 무게가 $3$인 것이 $7$개, $4$인 것이 $7$개, $7$인 것이 $1$개이다. 따라서 $d_{\min}(C) = 3$이다.
+   - (iv) $X^3 + X^2 + 1$이 생성하는 길이 $7$인 이진 순환 부호는 $C$와 차원이 같지만 $C$와 다르다.
+3. (길이 $6$인 이진 순환 부호) $\mathbb{Z}_2[X]$에서 $X^6 - 1 = (X + 1)^2(X^2 + X + 1)^2$이다.
+   - (i) $X^3 + 1$이 생성하는 길이 $6$인 이진 순환 부호는 $\{abcabc : a, b, c \in \mathbb{Z}_2\}$이고, 차원이 $3$이며 최소 거리가 $2$이다.
+   - (ii) $X^2 + X + 1$이 생성하는 길이 $6$인 이진 순환 부호 $D$는 차원이 $4$이고 $d_{\min}(D) = 2$이다. 생성 다항식 $g = X^2 + X + 1$의 단어 $c_g = 111000$의 해밍 무게는 $3$이다.
+4. (원소가 셋인 체) $X^2 + 1$이 생성하는 $\mathbb{Z}_3$ 위의 길이 $4$인 순환 부호는 $\{abab : a, b \in \mathbb{Z}_3\}$이고, 차원이 $2$이며 최소 거리가 $2$이다.
+:::
+
+:::english
+Over $\mathbb{Z}_2$:
+
+1. $X^7 - 1 = (X + 1)(X^3 + X + 1)(X^3 + X^2 + 1)$ with three distinct monic irreducible factors, so there are exactly $8$ binary cyclic codes of length $7$; their generator polynomials, grouped by dimension, are as listed.
+2. Let $C$ be generated by $X^3 + X + 1$ ($n = 7$). Its dimension is $4$, its check polynomial is $X^4 + X^2 + X + 1$, its codewords are $0$, $1111111$, the seven cyclic shifts of $1101000$ and their complements; it has $7$ words of weight $3$, $7$ of weight $4$, $1$ of weight $7$, so $d_{\min}(C) = 3$. The code generated by $X^3 + X^2 + 1$ has the same dimension but is different.
+3. $X^6 - 1 = (X + 1)^2(X^2 + X + 1)^2$. The code generated by $X^3 + 1$ is $\{abcabc\}$, of dimension $3$ and minimum distance $2$. The code generated by $X^2 + X + 1$ has dimension $4$ and minimum distance $2$, while its generator polynomial has weight $3$.
+4. Over $\mathbb{Z}_3$, the code of length $4$ generated by $X^2 + 1$ is $\{abab\}$, of dimension $2$ and minimum distance $2$.
+:::
+
+## 직관
+
+순환 부호를 모두 늘어놓는 일은 $X^n - 1$을 기약 다항식으로 나누는 일입니다. $n = 7$에서 기약 인수가 셋이고 모두 한 번씩 나오므로 약수는 $2^3 = 8$개이고, 생성 다항식의 차수가 차원을 정합니다.
+
+순환 부호는 자리옮김에 닫혀 있으므로 부호어가 자리옮김의 묶음으로 나뉩니다. (2)의 부호에서는 $c_g = 1101000$의 일곱 자리옮김과 그 보수, 그리고 $0$과 $1111111$로 부호어 $16$개가 모두 나와서 무게를 한눈에 셀 수 있습니다.
+
+$\{0\}$이 아닌 순환 부호에서 $c_g$의 무게는 최소 거리의 상한이지만, 최소 거리와 같을 필요는 없습니다. (3)의 (ii)에서 $X^2 + X + 1$은 무게가 $3$인데 그 배수 $(X + 1)(X^2 + X + 1) = X^3 + 1$은 무게가 $2$입니다. 곱해서 항이 지워지는 일이 일어나기 때문입니다.
+
+## 증명
+
+:::idea
+인수분해는 곱을 계산해 확인하고, 기약성은 차수 $3$ 이하에서 근이 없다는 것으로 본다. 개수와 차원은 순환 부호의 개수와 순환 부호의 차원을 쓴다. 부호어는 순환 부호의 차원의 (1)로 $g$의 배수를 늘어놓거나, 순환 부호가 자리옮김과 덧셈에 닫혀 있다는 것으로 만든 뒤 개수를 맞춘다.
+:::
+
+:::proof
+[[generator-polynomial-of-cyclic-code|순환 부호의 생성 다항식]]을 "생성 다항식", [[number-of-cyclic-codes|순환 부호의 개수]]를 "개수 정리"로 줄여 부른다.
+
+**(1).** $\mathbb{Z}_2[X]$에서 $(X + 1)(X^3 + X + 1) = X^4 + X^3 + X^2 + 1$이고, 이것에 $X^3 + X^2 + 1$을 곱하면 $X^7 + 1$이다(계수를 차례로 계산하면 $X^7$과 $1$의 계수만 $1$이다). $X + 1$은 차수가 $1$이어서 [[irreducible-polynomial|기약 다항식]]의 (3)의 (ii)에 의해 기약이다. $X^3 + X + 1$과 $X^3 + X^2 + 1$은 $0$과 $1$에서의 값이 모두 $1$이어서 $\mathbb{Z}_2$에 근이 없으므로 기약 다항식의 (5)에 의해 기약이다. 세 다항식은 계수가 달라 서로 다르다. 따라서 개수 정리의 (3)에 의해 길이 $7$인 이진 순환 부호는 $2 \cdot 2 \cdot 2 = 8$개이고, 개수 정리의 (2)의 (i)에 의해 생성 다항식은 세 인수의 거듭제곱(지수 $0$ 또는 $1$)의 곱 여덟 개이다. 차원은 순환 부호의 차원의 (3)에 의해 $7$에서 생성 다항식의 차수를 뺀 것이고, 차수는 [[degree-of-a-polynomial|다항식의 차수]]의 (5)에 의해 인수의 차수의 합이다.
+
+**(2)의 (i).** 차원은 $7 - 3 = 4$이다. $(X^3 + X + 1)(X^4 + X^2 + X + 1) = X^7 + 1$이므로 [[check-polynomial-of-cyclic-code|순환 부호의 검사 다항식]]의 (5)에 의해 검사 다항식은 $X^4 + X^2 + X + 1$이다.
+
+**(2)의 (ii).** $\operatorname{pol}(1101000) = X^3 + X + 1$이므로 생성 다항식의 (2)의 (ii)에 의해 $1101000 \in C$이고, $C$가 순환 부호이므로 그 자리옮김 여섯도 $C$에 든다. $\operatorname{pol}(1111111) = X^6 + \cdots + X + 1$은 곱을 계산하면 $(X^3 + X + 1)(X^3 + X^2 + 1)$과 같으므로 $1111111 \in C$이다. $C$는 선형 부호이므로 $0$과, 일곱 단어에 $1111111$을 더한 단어도 $C$에 든다. 일곱 단어는 무게가 $3$이고 서로 다르며, 그 보수 일곱은 무게가 $4$이고 서로 다르므로, 이렇게 얻은 $1 + 1 + 7 + 7 = 16$개의 단어는 서로 다르다. 순환 부호의 차원의 (3)에 의해 $|C| = 2^4 = 16$이므로 이것이 $C$의 부호어 전체이다.
+
+**(2)의 (iii).** (ii)의 목록에서 무게를 세면 된다. [[minimum-distance-of-linear-code|선형 부호의 최소 거리는 최소 해밍 무게이다]]에 의해 $d_{\min}(C)$는 $0$이 아닌 부호어의 무게의 최솟값 $3$이다.
+
+**(2)의 (iv).** 두 부호의 생성 다항식 $X^3 + X + 1$과 $X^3 + X^2 + 1$은 다르므로 생성 다항식의 (3)에 의해 두 부호는 다르다. 차원은 둘 다 $7 - 3 = 4$이다.
+
+**(3).** $\mathbb{Z}_2[X]$에서 $(X + 1)(X^2 + X + 1) = X^3 + 1$이고 $(X^3 + 1)^2 = X^6 + 1$이므로 $X^6 - 1 = (X + 1)^2(X^2 + X + 1)^2$이다. 특히 $X^3 + 1$과 $X^2 + X + 1$은 $X^6 - 1$을 나누는 모닉 다항식이다.
+
+(i): 차원은 $6 - 3 = 3$이다. 순환 부호의 차원의 (1)에 의해 부호어의 다항식은 정확히 $(X^3 + 1)(a + bX + cX^2) = a + bX + cX^2 + aX^3 + bX^4 + cX^5$이고, 그 단어는 $abcabc$이다. 그 무게는 $abc$의 무게의 두 배여서 $0$이 아니면 $2$ 이상이고, $100100$의 무게가 $2$이므로 선형 부호의 최소 거리는 최소 해밍 무게이다에 의해 최소 거리는 $2$이다.
+
+(ii): 차원은 $6 - 2 = 4$이다. $X^3 + 1 = (X + 1)(X^2 + X + 1)$이므로 생성 다항식의 (2)의 (ii)에 의해 $100100 \in D$이고 그 무게는 $2$이다. 무게가 $1$인 단어의 다항식은 영이 아닌 계수 $1$ 하나를 가진 $X^j$($0 \le j \le 5$)이다. $g = X^2 + X + 1$은 $0$과 $1$에서의 값이 $1$이어서 [[irreducible-polynomial|기약 다항식]]의 (5)에 의해 기약이고, 그 (1)과 [[principal-ideal-domain|주 아이디얼 정역]]의 (2), (6)에 의해 $\mathbb{Z}_2[X]$의 소원이다. $j \ge 1$이고 $g \mid X^j$라면 주 아이디얼 정역의 (7)에 의해 $g \mid X$이고, $X = gm$에서 $m \ne 0$이므로 [[degree-of-a-polynomial|다항식의 차수]]의 (1)에 의해 $1 = 2 + \deg m$이 되어 어긋난다. $j = 0$이고 $g \mid 1$이라면 [[divisibility-in-integral-domains|정역의 나누어떨어짐과 기약원]]의 (3)에 의해 $g$는 가역원이어서 다항식의 차수의 (7)에 의해 상수인데 $\deg g = 2$이다. 그러므로 생성 다항식의 (2)의 (ii)에 의해 무게가 $1$인 단어는 $D$에 들지 않는다. 따라서 무게가 $1$인 부호어는 없고, 선형 부호의 최소 거리는 최소 해밍 무게이다에 의해 $d_{\min}(D) = 2$이다. $\operatorname{pol}(c_g) = X^2 + X + 1$이므로 $\operatorname{wt}(c_g) = 3$이다.
+
+**(4).** $\mathbb{Z}_3[X]$에서 $(X^2 + 1)(X^2 - 1) = X^4 - 1$이므로 $X^2 + 1$은 $X^4 - 1$을 나누는 모닉 다항식이고, 차원은 $4 - 2 = 2$이다. 순환 부호의 차원의 (1)에 의해 부호어의 다항식은 정확히 $(X^2 + 1)(a + bX) = a + bX + aX^2 + bX^3$이고 그 단어는 $abab$이다. 무게는 $ab$의 무게의 두 배이므로 (3)의 (i)과 같이 최소 거리는 $2$이다.
+:::
+
+## 예시와 반례
+
+:::example[길이 7인 이진 순환 부호의 포함 관계]
+(1)의 여덟 부호를 [[generator-polynomial-of-cyclic-code|순환 부호의 생성 다항식]]의 (3)으로 비교하면, 생성 다항식이 $X^3 + X + 1$인 부호는 생성 다항식이 $X + 1$인 부호에 들고, 생성 다항식이 $(X + 1)(X^3 + X + 1)$인 부호를 품습니다. 그런데 $X^3 + X + 1$과 $X^3 + X^2 + 1$은 서로를 나누지 않으므로, (2)의 $C$와 (2)의 (iv)의 부호는 어느 쪽도 다른 쪽에 들지 않습니다. 실제로 $1101000 \in C$이지만 $X^3 + X^2 + 1 \nmid X^3 + X + 1$이므로 $1101000$은 다른 쪽 부호에 없습니다.
+:::
+
+:::counterexample[최소 거리가 생성 다항식의 해밍 무게보다 작은 순환 부호]
+(3)의 (ii)의 $D$에서 $c_g = 111000$은 무게가 $3$이지만 $d_{\min}(D) = 2$입니다. $\{0\}$이 아닌 순환 부호에서는 $c_g$가 $0$이 아닌 부호어이므로 최소 거리가 $\operatorname{wt}(c_g)$ 이하이지만, 같을 필요는 없습니다. 무게가 $2$인 부호어 $100100$은 $c_g$와 $\operatorname{cyc}(c_g) = 011100$의 합입니다.
+:::
+
+## 확인 질문
+
+:::check[길이 $3$인 이진 순환 부호를 모두 늘어놓으면?]
+$X^3 - 1 = (X + 1)(X^2 + X + 1)$이고 두 인수는 서로 다른 모닉 기약 다항식이므로 넷입니다. 생성 다항식 $1$, $X + 1$, $X^2 + X + 1$, $X^3 - 1$에 차례로 $\mathbb{Z}_2^3$, $\{000, 110, 011, 101\}$, $\{000, 111\}$, $\{000\}$이 대응합니다. 둘째와 셋째는 부호어의 다항식이 차수가 $2$ 이하인 $X + 1$의 배수 $0$, $1 + X$, $X + X^2$, $1 + X^2$와, $X^2 + X + 1$의 배수 $0$, $1 + X + X^2$인 것에서 읽습니다. [[block-code-examples|블록 부호의 예]]의 합이 $0$인 부호 $U_3$과 반복 부호 $R_3$입니다.
+:::
+
+:::check[$1110100$은 (2)의 $C$의 부호어인가?]
+아닙니다. 무게가 $4$인 부호어는 (2)의 (ii)의 보수 일곱 단어 $0010111$, $1001011$, $1100101$, $1110010$, $0111001$, $1011100$, $0101110$뿐인데 $1110100$은 그 가운데 없습니다.
+:::

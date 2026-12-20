@@ -13,7 +13,7 @@ sources:
   - ref: etingof-introduction-to-representation-theory
     loc: "4.3 Algebraic numbers and algebraic integers, Proposition 4.12, p.50"
     checked: original
-    note: "Proposition 4.12 는 (i) 대수적 정수 전체 A 가 환이고 (ii) 대수적 수 전체가 체, 곧 ℚ 의 대수적 폐포라고 진술한다. 이 항목은 (i)만 다루고 (ii)는 싣지 않는다. 출처는 Definition 4.10(정수 성분 행렬의 고윳값)을 쓰고, α 가 A 의, β 가 B 의 고윳값이면 α ± β 가 A ⊗ Id_m ± Id_n ⊗ B 의, αβ 가 A ⊗ B 의 고윳값이며 고유벡터가 둘 다 v ⊗ w 라는 것으로 증명한다. 이 사이트에는 행렬의 텐서곱이 없으므로, 이 항목은 텐서곱 v ⊗ w 의 성분에 해당하는 수 α^t β^s (0 ≤ t < m, 0 ≤ s < n) 를 한 줄로 늘어놓은 열 w 를 두고, 대수적 정수 항목의 (4)의 정수 계수 일차결합 판정으로 증명한다. 출처의 증명은 'Let α be an eigenvalue of A ∈ Mat_n(C)' 로 적어 행렬의 성분이 정수(또는 유리수)라는 가정을 적지 않는다."
+    note: "Proposition 4.12 는 (i) 대수적 정수 전체 A 가 환이고 (ii) 대수적 수 전체가 체, 곧 ℚ 의 대수적 폐포라고 진술한다. 이 항목은 (i)만 다루고 (ii)는 싣지 않는다. 출처는 Definition 4.10(정수 성분 행렬의 고윳값)을 쓰고, α 가 A 의, β 가 B 의 고윳값이면 α ± β 가 A ⊗ Id_m ± Id_n ⊗ B 의, αβ 가 A ⊗ B 의 고윳값이며 고유벡터가 둘 다 v ⊗ w 라는 것으로 증명한다. 이 항목은 행렬의 텐서곱을 쓰지 않고, 텐서곱 v ⊗ w 의 성분에 해당하는 수 α^t β^s (0 ≤ t < m, 0 ≤ s < n) 를 한 줄로 늘어놓은 열 w 를 두고, 대수적 정수 항목의 (4)의 정수 계수 일차결합 판정으로 증명한다. 출처의 증명은 'Let α be an eigenvalue of A ∈ Mat_n(C)' 로 적어 행렬의 성분이 정수(또는 유리수)라는 가정을 적지 않는다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.4 Frobenius divisibility, Theorem 4.16 의 증명, p.52"
     checked: original

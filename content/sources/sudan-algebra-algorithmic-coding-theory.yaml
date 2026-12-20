@@ -1,0 +1,10 @@
+type: paper
+authors: [Madhu Sudan]
+title: "Algebra in Algorithmic Coding Theory"
+edition: arXiv:2512.06478v2
+year: 2025
+url: https://arxiv.org/abs/2512.06478
+arxiv: "2512.06478"
+access: open
+license: CC BY 4.0
+note: "부호 이론에서 대수가 하는 일을 개관한 글이다. arXiv 초록 쪽에 따르면 v1(2025-12-06)과 v2(2025-12-16)가 있고 이 사이트는 v2 를 쓴다. PDF 는 20쪽이고 각 쪽 아래에 찍힌 쪽 번호가 PDF 쪽 번호와 같다. 이 사이트가 쓰는 것은 2절 Theorem 2.1 의 싱글턴 한계(상대 거리 δ ≤ 1 − R 꼴)와 그 증명(4–5쪽), 그리고 3절 The Reed-Solomon Codes 의 Definition 3.1(리드–솔로몬 부호)과 Theorem 3.2(최소 거리)와 그 증명(5–6쪽)이다. Theorem 2.1 의 1(싱글턴 한계)의 증명은 처음 ℓ 개의 자리로 보내는 사영과 비둘기집 원리로, 사영이 같은 두 부호어의 거리가 n − ℓ 이하라는 것을 보인다."

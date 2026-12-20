@@ -1,0 +1,10 @@
+type: paper
+authors: [Michael Huber]
+title: "Coding Theory and Algebraic Combinatorics"
+edition: arXiv:0811.1254v1
+year: 2008
+url: https://arxiv.org/abs/0811.1254
+arxiv: "0811.1254"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "부호 이론과 조합 디자인의 관계를 정리한 개관 글이다. arXiv 초록 쪽에 따르면 v1(2008-11-08 제출) 하나가 있다. Creative Commons 라이선스가 아니므로 이 사이트는 내용을 옮겨 싣지 않고 진술과 용어를 인용하는 데만 쓴다. PDF 는 36쪽이고 각 쪽 위에 찍힌 쪽 번호가 PDF 쪽 번호와 같다. 이 사이트가 쓰는 것은 1.2절(2–3쪽)의 반지름 e 인 구(sphere, ball) S_e(x), Theorem 1.1 의 구 채우기 한계(sphere packing bound, Hamming bound), 그 바로 뒤의 완전 부호(perfect code)의 정의, 14–15쪽의 q진 해밍 부호가 완전 부호라는 Example 1.12 와 자명한 완전 부호를 말하는 문단이다."
