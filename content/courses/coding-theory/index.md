@@ -5,12 +5,11 @@ summary: 유한체 F 위의 Fⁿ 에서 해밍 거리와 해밍 무게를 정의
 level: undergrad
 order: 27
 track: 대수
-requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, topology-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, field-theory-2, complex-linear-algebra, combinatorics-and-graphs]
+requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, topology-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, field-theory-2, ring-theory-2, modules-over-euclidean-domains, complex-linear-algebra, combinatorics-and-graphs]
 status: in-progress
 planned_units:
   - 정보 자리, 표준형, 검사 행렬의 열
   - 증후와 잉여류 복호
-  - 부호의 한계
   - 해밍 부호
   - 순환 부호
   - BCH 부호와 리드–솔로몬 부호
