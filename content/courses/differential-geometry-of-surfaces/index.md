@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, linear-algebra, linear-algebra-2, linear-algebra-3, multivariable-analysis, multivariable-analysis-2, vector-calculus, complex-numbers, differential-geometry-of-curves, ordinary-differential-equations]
 status: in-progress
 planned_units:
-  - "곡면 위의 곡선: 법곡률과 측지 곡률"
   - 측지선
   - 국소 가우스–보네 (직교 매개화의 좌표 직사각형)
 ---
