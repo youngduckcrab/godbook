@@ -17,7 +17,7 @@ sources:
   - ref: singh-representation-theory-of-finite-groups
     loc: "7장 Constructing New Representations, 7.3 Adjoint Representation, Exercise 7.3, Exercise 7.4 (p.32); Exercise 7.5 (p.33)"
     checked: original
-    note: "출처 7.3절(p.32)은 ρ*(g) = ρ(g⁻¹)* 로 V* 위의 표현을 정의하고 'the inverse in this definition is forced to make ρ* a group homomorphism' 이라 적으며, 행렬 꼴 τ*(g) = ᵗτ(g)⁻¹ 를 준다. 출처는 이것을 'adjoint representation' 이라 부르고, 이 사이트는 그 이름을 쓰지 않는다. Exercise 7.4(p.32)는 (1) ρ* 가 같은 차원의 표현, (2) 행렬 꼴이 τ*, (3) ρ 가 기약이면 ρ* 도 기약임을 보이게 하고, Exercise 7.3(p.32)은 쌍대기저에 관한 T* 의 행렬이 전치행렬임을 보이게 한다. Exercise 7.5(p.33)는 ℂ 위에서 χ* = χ̄ 이고 χ 가 기약인 것과 χ* 가 기약인 것이 같다고 적는다. 이 항목의 (1), (3), (2), (4)가 차례로 이것들이고, (4)는 출처가 괄호 안에 적은 대로 지표의 내적으로 증명한다. 반례 '역원 없이 쌍대사상을 취하면 준동형이 아닌 예' 는 출처가 역원이 'forced' 라고 적은 까닭을 S₃ 에서 확인한 것이다."
+    note: "출처 7.3절(p.32)은 ρ*(g) = ρ(g⁻¹)* 로 V* 위의 표현을 정의하고 'the inverse in this definition is forced to make ρ* a group homomorphism' 이라 적으며, 행렬 꼴 τ*(g) = ᵗτ(g)⁻¹ 를 준다. 출처는 이것을 'adjoint representation' 이라 부르고, 이 사이트는 그 이름을 쓰지 않는다. Exercise 7.4(p.32)는 (1) ρ* 가 같은 차원의 표현, (2) 행렬 꼴이 τ*, (3) ρ 가 기약이면 ρ* 도 기약임을 보이게 하고, Exercise 7.3(p.32)은 쌍대기저에 관한 T* 의 행렬이 전치행렬임을 보이게 한다. Exercise 7.5(p.33)는 ℂ 위에서 χ* = χ̄ 이고 χ 가 기약인 것과 χ* 가 기약인 것이 같다고 적는다. Exercise 7.4 의 (1)이 이 항목의 (1), 7.4 의 (2)와 Exercise 7.3 이 (3), 7.4 의 (3)이 (4)이고, Exercise 7.5 가 (2)와 (4)이다. (4)는 출처가 괄호 안에 적은 대로 지표의 내적으로 증명한다. 반례 '역원 없이 쌍대사상을 취하면 준동형이 아닌 예' 는 출처가 역원이 'forced' 라고 적은 까닭을 S₃ 에서 확인한 것이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

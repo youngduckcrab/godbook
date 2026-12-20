@@ -11,13 +11,13 @@ requires: [group, complex-field, symmetric-group, cycle-permutation, alternating
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.9절 Computing tensor product multiplicities using character tables, Example 3.16 (p.42–43)"
+    loc: "3.9절 Computing tensor product multiplicities using character tables, Example 3.16 (p.42–43); 3.10절 Problems, Problem 3.17 (b) (p.43)"
     checked: original
-    note: "출처 3.9절(p.42)은 N_{ij}^k = (χ_iχ_j, χ_k) 로 텐서곱의 기약 성분의 개수를 지표표로 구한다고 적고, Example 3.16(p.42–43)은 S₃, S₄, A₅ 의 기약 표현의 텐서곱을 표로 적는다. 이 항목의 (1)의 (i)은 그 S₃ 표의 C² ⊗ C² = C₊ ⊕ C₋ ⊕ C² 와 같은 결론이다. 출처의 S₄ 표기에서 C₃₊ 는 호환에서 값이 −1 인 3차원 표현(p.41 의 지표표)이므로 이 사이트의 sgn χ 에, C₃₋ 는 χ 에 해당한다. (3)의 (i)은 출처 표의 C₃₋ ⊗ C₃₋ = C₊ ⊕ C₂ ⊕ C₃₊ ⊕ C₃₋ 와, (3)의 (iii)은 C₂ ⊗ C₂ = C₊ ⊕ C₋ ⊕ C₂ 와 같은 결론이다. 출처의 A₅ 표(p.43)는 C₃₋ ⊗ C₃₋ 의 칸에 C ⊕ C₅ ⊕ C₃₊ 를 적는데, 출처 p.41 의 A₅ 지표표로 내적을 계산하면 이 텐서곱은 C₃₊ 를 품지 않고 C₃₋ 를 하나 품으므로 C ⊕ C₅ ⊕ C₃₋ 이다(C₃₊ ⊗ C₃₊ 의 칸 C ⊕ C₅ ⊕ C₃₊ 와 짝을 이룬다). 이 항목은 A₅ 를 다루지 않는다."
+    note: "출처 3.9절(p.42)은 N_{ij}^k = (χ_iχ_j, χ_k) 로 텐서곱의 기약 성분의 개수를 지표표로 구한다고 적고, Example 3.16(p.42–43)은 S₃, S₄, A₅ 의 기약 표현의 텐서곱을 표로 적는다. 이 항목의 (1)의 (i)은 그 S₃ 표의 C² ⊗ C² = C₊ ⊕ C₋ ⊕ C² 와, (1)의 (iii)은 같은 표의 C₋ ⊗ C² = C² 와 같은 결론이다. 3.10절 Problem 3.17 (b)(p.43)는 정N각형의 대칭군의 2차원 표현 V 의 V ⊗ V 를 기약 표현의 직합으로 나누라고 하는데, N = 3 이면 (1)의 (i)과 같은 물음이다. 출처의 S₄ 표기에서 C₃₊ 는 호환에서 값이 −1 인 3차원 표현(p.41 의 지표표)이므로 이 사이트의 sgn χ 에, C₃₋ 는 χ 에 해당한다. (3)의 (i)은 출처 표의 C₃₋ ⊗ C₃₋ = C₊ ⊕ C₂ ⊕ C₃₊ ⊕ C₃₋ 와, (3)의 (iii)은 C₂ ⊗ C₂ = C₊ ⊕ C₋ ⊕ C₂ 와 같은 결론이다. 출처의 A₅ 표(p.43)는 C₃₋ ⊗ C₃₋ 의 칸에 C ⊕ C₅ ⊕ C₃₊ 를 적는데, 출처 p.41 의 A₅ 지표표로 내적을 계산하면 이 텐서곱은 C₃₊ 를 품지 않고 C₃₋ 를 하나 품으므로 C ⊕ C₅ ⊕ C₃₋ 이다(C₃₊ ⊗ C₃₊ 의 칸 C ⊕ C₅ ⊕ C₃₊ 와 짝을 이룬다). 이 항목은 A₅ 를 다루지 않는다."
   - ref: singh-representation-theory-of-finite-groups
-    loc: "7장 Constructing New Representations, 7.6 Tensor Product of two Representations, Exercise 7.11, Exercise 7.12 (p.35); 7.7 Decomposition of the Representation V ⊗ V, Theorem 7.15 (p.37)"
+    loc: "7장 Constructing New Representations, 7.6 Tensor Product of two Representations, Exercise 7.11, Exercise 7.12 (p.35); 7.7 Decomposition of the Representation V ⊗ V, Theorem 7.15 (p.37); 13장 Character Table of S5 (p.63–64)"
     checked: original
-    note: "출처 Exercise 7.11(p.35)은 ρ^{⊗m} 의 지표가 χ^m 임을 보이게 하고, Exercise 7.12 는 V^{⊗n} 을 Sym^i(V) 와 ∧^j(V) 로 분해할 수 있는지 묻는다. 이 항목의 계산은 n = 2 에서 표현의 텐서곱의 지표 공식과 Theorem 7.15(p.37)의 대칭 제곱·교대 제곱의 지표 공식을 S₃, A₄, S₄ 에 쓴 것이다."
+    note: "출처 Exercise 7.11(p.35)은 ρ^{⊗m} 의 지표가 χ^m 임을 보이게 하고, Exercise 7.12 는 V^{⊗n} 을 Sym^i(V) 와 ∧^j(V) 로 분해할 수 있는지 묻는다. 이 항목의 계산은 n = 2 에서 표현의 텐서곱의 지표 공식과 Theorem 7.15(p.37)의 대칭 제곱·교대 제곱의 지표 공식을 S₃, A₄, S₄ 에 쓴 것이다. 예시 'S₃의 2차원 기약 표현의 세제곱'은 Exercise 7.11 의 m = 3 인 경우를 S₃ 에서 본 것이다. 13장(p.63–64)은 S₅ 의 4차원 기약 지표 χ₃ 의 χ_A, χ_S 를 계산해 χ_A 가 기약이고 χ_S = χ₁ + χ₃ + ψ 라고 적는데, 이 항목처럼 대칭 제곱·교대 제곱의 지표를 지표표로 나누는 같은 발상이다(군은 다르다)."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

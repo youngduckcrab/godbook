@@ -11,13 +11,13 @@ requires: [subgroup, lagrange-theorem, group, sum-over-a-finite-set-in-an-abelia
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "12장, Proposition 12.3 과 증명, Corollary 12.4 (p.56–57); 19장, Exercise 19.3 (p.88)"
+    loc: "12장, Proposition 12.3 과 증명, Corollary 12.4 (p.56–57); 17장, Example 17.4 (p.80–81); 18장, Example 18.2 (p.84); 19장, Exercise 19.3 (p.88)"
     checked: original
-    note: "출처 Proposition 12.3(p.56)은 A 가 G 의 아벨 부분군이면 모든 기약 표현의 차원 n_i 가 |G|/|A| 이하라고 진술한다. 증명(p.56–57)은 기약 표현을 A 로 제한한 표현의 1차원 불변 부분공간 ⟨v⟩ 를 잡고, V 가 잉여류의 대표 g_i 에서의 ρ(g_i)v 로 생성된다는 것으로 차원을 어림한다. 이 항목의 (3)은 같은 결론을 상호법칙과 유도 표현의 차원으로 얻고 대표를 쓰지 않는다. Corollary 12.4(p.57)는 이면체군의 기약 표현의 차원이 1 이거나 2 라는 것이다. 이 항목의 예 '이면체군과 사원수군'이 그것을 (3)으로 다시 얻는다. Exercise 19.3 의 (2)(p.88)는 상호법칙을 ⟨W, Res_H^G V⟩_H = ⟨Ind_H^G W, V⟩_G 의 꼴로 보이게 한다. 이 항목의 (1)의 마지막 등식은 그 등식을 기약 지표에 쓴 것이다."
+    note: "출처 Proposition 12.3(p.56)은 A 가 G 의 아벨 부분군이면 모든 기약 표현의 차원 n_i 가 |G|/|A| 이하라고 진술한다. 증명(p.56–57)은 기약 표현을 A 로 제한한 표현의 1차원 불변 부분공간 ⟨v⟩ 를 잡고, V 가 잉여류의 대표 g_i 에서의 ρ(g_i)v 로 생성된다는 것으로 차원을 어림한다. 이 항목의 (3)은 같은 결론을 상호법칙과 유도 표현의 차원으로 얻고 대표를 쓰지 않는다. Corollary 12.4(p.57)는 이면체군의 기약 표현의 차원이 1 이거나 2 라는 것이다. 이 항목의 예 '이면체군과 사원수군'이 그것을 (3)으로 다시 얻는다. Exercise 19.3 의 (2)(p.88)는 상호법칙을 ⟨W, Res_H^G V⟩_H = ⟨Ind_H^G W, V⟩_G 의 꼴로 보이게 한다. 이 항목의 (1)의 마지막 등식은 그 등식을 기약 지표에 쓴 것이다. 출처 Example 17.4(p.80–81)는 자명한 부분군의 1차원 표현을 유도한 표현이 정칙 표현이라고 적고, Example 18.2(p.84)는 그 지표를 계산한다. 예시 'H = {e} 이면 차원의 제곱의 합이 다시 나온다'와 같은 대상이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.11절 Examples (p.57)"
     checked: original
-    note: "출처 4.11 은 'Using the Frobenius reciprocity, we obtain' 으로 시작해 S₃ 의 ℤ₂, ℤ₃ 과 S₄ 의 S₃ 에서 유도한 표현을 기약 표현의 직합으로 적는다. 그 분해들은 모두 이 항목의 (2)의 차원 셈과 맞는다. 예를 들어 S₄ 의 S₃ 에서 2차원 표현을 유도한 것은 C² ⊕ C³₋ ⊕ C³₊ 이고 2 · 4 = 2 + 3 + 3 이다."
+    note: "출처 4.11 은 S₃ 의 ℤ₂, ℤ₃ 과 S₄ 의 S₃ 에서 유도한 표현을 기약 표현의 직합으로 적고, 첫째 예에 'Using the Frobenius reciprocity, we obtain' 이라고 쓴다. 그 분해들은 모두 이 항목의 (2)의 차원 셈과 맞는다. 예를 들어 S₄ 의 S₃ 에서 2차원 표현을 유도한 것은 C² ⊕ C³₋ ⊕ C³₊ 이고 2 · 4 = 2 + 3 + 3 이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

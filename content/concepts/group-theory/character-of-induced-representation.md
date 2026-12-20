@@ -11,13 +11,13 @@ requires: [function, subset, finite-set, group, group-basic-properties, subgroup
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "18장 Character of the Induced Representation, Theorem 18.1 과 증명 (p.83), ḟ 와 Ind 의 정의 (p.84); 19장 Fröbenius Reciprocity, 첫머리와 Exercise 19.1 (p.87)"
+    loc: "18장 Character of the Induced Representation, Theorem 18.1 과 증명 (p.83), Example 18.2, ḟ 와 Ind 의 정의 (p.84); 19장 Fröbenius Reciprocity, 첫머리와 Exercise 19.1 (p.87), Exercise 19.6 (p.89)"
     checked: original
-    note: "출처 Theorem 18.1(p.83)은 잉여류의 대표 s_1 = e, s_2, …, s_r 로 Ind_H^G θ(g) = Σ_{s_i⁻¹gs_i∈H} θ(s_i⁻¹gs_i) = (1/|H|) Σ_{x∈G, xgx⁻¹∈H} θ(xgx⁻¹) 를 진술하고, 증명은 V = s_1W ⊕ ⋯ ⊕ s_rW 의 기저로 행렬을 쓴다. 이 항목의 (3)과 (5)가 첫 식이고 (1), (5)가 둘째 식이다(둘째 식의 x 를 x⁻¹ 로 바꾸면 이 항목의 x⁻¹gx 꼴이 된다). 같은 장 p.84 는 f ∈ ℂ[H] 를 H 밖에서 0 으로 늘린 ḟ 로 Ind_H^G f 를 아무 f 에 정의한다. 이 항목의 정의가 이것이다. 19장 첫머리(p.87)는 같은 함수를 Ind_H^G f(g) = Σ_{i=1}^{r} ḟ(s_igs_i⁻¹) = (1/|H|) Σ_{x∈G} ḟ(xgx⁻¹) 로 적는다. 첫 합의 켤레는 Theorem 18.1 의 s_i⁻¹gs_i 와 방향이 다르게 적혀 있다. Exercise 19.1 의 (1)은 f 가 H 의 류함수이면 Ind_H^G f 가 G 의 류함수라는 것을 보이게 하고 '둘째 식을 보면 분명하다' 고 적는다. 이 항목의 (2)는 같은 것을 f 에 류함수 가정 없이 진술한다."
+    note: "출처 Theorem 18.1(p.83)은 잉여류의 대표 s_1 = e, s_2, …, s_r 로 Ind_H^G θ(g) = Σ_{s_i⁻¹gs_i∈H} θ(s_i⁻¹gs_i) = (1/|H|) Σ_{x∈G, xgx⁻¹∈H} θ(xgx⁻¹) 를 진술하고, 증명은 V = s_1W ⊕ ⋯ ⊕ s_rW 의 기저로 행렬을 쓴다. 이 항목의 (3)과 (5)가 첫 식이고 (1), (5)가 둘째 식이다(둘째 식의 x 를 x⁻¹ 로 바꾸면 이 항목의 x⁻¹gx 꼴이 된다). 같은 장 p.84 는 f ∈ ℂ[H] 를 H 밖에서 0 으로 늘린 ḟ 로 Ind_H^G f 를 아무 f 에 정의한다. 이 항목의 정의가 이것이다. 19장 첫머리(p.87)는 같은 함수를 Ind_H^G f(g) = Σ_{i=1}^{r} ḟ(s_igs_i⁻¹) = (1/|H|) Σ_{x∈G} ḟ(xgx⁻¹) 로 적는다. 첫 합의 켤레는 Theorem 18.1 의 s_i⁻¹gs_i 와 방향이 다르게 적혀 있다. Exercise 19.1 의 (1)은 f 가 H 의 류함수이면 Ind_H^G f 가 G 의 류함수라는 것을 보이게 하고 '둘째 식을 보면 분명하다' 고 적는다. 이 항목의 (2)는 같은 것을 f 에 류함수 가정 없이 진술한다. 확인 질문 '$H = \\{e\\}$이면 $\\operatorname{Ind}_{\\{e\\}}^G f$는 무엇인가?' 는 Example 18.2(p.84)가 자명한 부분군의 자명한 지표를 유도해 정칙 표현의 지표를 얻는 계산과 같다. 예시 'S₃ 의 원소 두 개인 부분군에서 자명한 지표를 유도하기' 와 'S₃ 의 A₃ 에서 자명한 지표를 유도하기' 는 Exercise 19.6(p.89)이 S₃ 의 아벨 부분군에서 유도한 표현을 구하게 하는 것과 같은 대상이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.9절 The Mackey formula, Theorem 4.32, Remark, 증명 (p.55–56)"
+    loc: "4.9절 The Mackey formula, Theorem 4.32, Remark, 증명 (p.55–56); 4.11절 Examples (p.57)"
     checked: original
-    note: "출처 Theorem 4.32(p.55)는 오른쪽 잉여류 σ 마다 대표 x_σ 를 골라 χ(g) = Σ_{σ∈H\\G: x_σgx_σ⁻¹∈H} χ_V(x_σgx_σ⁻¹) 를 진술하고, 출처는 이 식을 'The Mackey formula' 라 부른다. 바로 뒤의 Remark 는 체의 표수가 |H| 와 서로소이면 이 식이 χ(g) = (1/|H|) Σ_{x∈G: xgx⁻¹∈H} χ_V(xgx⁻¹) 가 된다고 적는다. 증명(p.55–56)은 V_σ 로 나눈 대각 블록의 대각합을 더하고, σg = σ 일 때 α(f) = f(x_σ) 로 V_σ 위의 작용을 V 위의 h = x_σgx_σ⁻¹ 의 작용으로 옮긴다. 이 항목의 (5)의 증명이 왼쪽 잉여류 꼴로 같은 길을 가고, 잉여류마다 그 원소 하나를 쓸 뿐 대표의 족을 고르지 않는다."
+    note: "출처 Theorem 4.32(p.55)는 오른쪽 잉여류 σ 마다 대표 x_σ 를 골라 χ(g) = Σ_{σ∈H\\G: x_σgx_σ⁻¹∈H} χ_V(x_σgx_σ⁻¹) 를 진술하고, 출처는 이 식을 'The Mackey formula' 라 부른다. 바로 뒤의 Remark 는 체의 표수가 |H| 와 서로소이면 이 식이 χ(g) = (1/|H|) Σ_{x∈G: xgx⁻¹∈H} χ_V(xgx⁻¹) 가 된다고 적는다. 증명(p.55–56)은 V_σ 로 나눈 대각 블록의 대각합을 더하고, σg = σ 일 때 α(f) = f(x_σ) 로 V_σ 위의 작용을 V 위의 h = x_σgx_σ⁻¹ 의 작용으로 옮긴다. 이 항목의 (5)의 증명이 왼쪽 잉여류 꼴로 같은 길을 가고, 잉여류마다 그 원소 하나를 쓸 뿐 대표의 족을 고르지 않는다. 예시 'S₃ 의 원소 두 개인 부분군에서 자명한 지표를 유도하기' 의 값 3, 1, 0 과 'S₃ 의 A₃ 에서 자명한 지표를 유도하기' 의 값 2, 0, 2 는 출처 4.11절(p.57)의 (1)의 Ind C₊ = C² ⊕ C₊ 와 (2)의 Ind C₊ = C₊ ⊕ C₋ 의 지표와 같다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

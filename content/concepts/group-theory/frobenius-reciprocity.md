@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, subgroup, group-basic-prope
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.10절 Frobenius reciprocity, Theorem 4.33 과 증명 (p.56)"
+    loc: "4.10절 Frobenius reciprocity, Theorem 4.33 과 증명 (p.56); 4.11절 Examples (p.57)"
     checked: original
-    note: "출처 Theorem 4.33 은 Hom_G(V, Ind_H^G W) 가 Hom_H(Res_H^G V, W) 와 자연스럽게 동형이라고 진술한다. 증명은 F(α)v = (αv)(e), (F′(β)v)(x) = β(xv) 로 두 사상을 정하고 (a)–(e) 다섯 가지를 확인한다. 출처의 유도 표현은 f(hx) = hf(x) 인 함수의 공간이라 F′ 의 식에 x 가 그대로 들어간다. 이 항목의 (1)이 같은 두 사상이고, 유도 표현을 f(xh) = σ(h)⁻¹f(x) 로 정의한 이 사이트의 꼴에 맞추어 F′ 에 ρ(x)⁻¹ 를 넣었다. 확인하는 다섯 가지는 출처의 (a)–(e) 와 하나씩 대응한다."
+    note: "출처 Theorem 4.33 은 Hom_G(V, Ind_H^G W) 가 Hom_H(Res_H^G V, W) 와 자연스럽게 동형이라고 진술한다. 증명은 F(α)v = (αv)(e), (F′(β)v)(x) = β(xv) 로 두 사상을 정하고 (a)–(e) 다섯 가지를 확인한다. 출처의 유도 표현은 f(hx) = hf(x) 인 함수의 공간이라 F′ 의 식에 x 가 그대로 들어간다. 이 항목의 (1)이 같은 두 사상이고, 유도 표현을 f(xh) = σ(h)⁻¹f(x) 로 정의한 이 사이트의 꼴에 맞추어 F′ 에 ρ(x)⁻¹ 를 넣었다. 확인하는 다섯 가지는 출처의 (a)–(e) 와 하나씩 대응한다. 출처 4.11절의 첫째 예(p.57)는 S₃ 의 ℤ₂ 에서 C₊ 를 유도한 것이 C² ⊕ C₊ 라고 적는다. 반례 'ψ 가 류함수가 아니면 (2)의 등식이 깨질 수 있다'의 Ind_H^{S₃} u_H 가 같은 대상이다. 둘째 예(p.57)는 S₃ 의 ℤ₃ 에서 C₊ 를 유도한 것이 C₊ ⊕ C₋ 라고 적는다. 예시 'S₄ 의 A₄ 에서 자명한 지표를 유도하기'는 원소의 개수의 비가 2 인 부분군에서 자명한 표현을 유도해 자명한 표현과 부호 표현의 합을 얻는 같은 발상이다."
   - ref: singh-representation-theory-of-finite-groups
     loc: "19장 Fröbenius Reciprocity, Theorem 19.2 와 증명, Exercise 19.3 (p.87–88); 18장, Proposition 18.8 (p.86)"
     checked: original

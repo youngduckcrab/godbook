@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Problem 4.31(p.55)은 K ⊂ H ⊂ G 이고 V 가 K 의 표현일 때 Ind_H^G Ind_K^H V 가 Ind_K^G V 와 동형임을 보이게 한다. 이 항목의 (2)가 그 내용이고, (1)은 그것을 함수에 대해 진술한 것이다."
   - ref: singh-representation-theory-of-finite-groups
-    loc: "18.2절 Induced Representations via Invariant-functions, Exercise 18.10 (p.86); 17장 Induced Representation, Example 17.6 (p.81)"
+    loc: "18.2절 Induced Representations via Invariant-functions, Exercise 18.10 (p.86); 17장 Induced Representation, Example 17.6 (p.81); 18장 Character of the Induced Representation, Example 18.2 (p.84)"
     checked: original
-    note: "출처 Exercise 18.10(p.86)은 K ⊂ H ⊂ G 이고 W 가 K-가군일 때 Ind_H^G Ind_K^H W = Ind_K^G W 임을 보이게 한다. 이 항목의 (2)가 그 내용이다. 예시 '부분군의 정칙 표현을 유도하기' 는 Example 17.6(p.81)이 H 의 정칙 표현을 유도하면 G 의 정칙 표현이 된다고 적는 것과 같은 내용이다."
+    note: "출처 Exercise 18.10(p.86)은 K ⊂ H ⊂ G 이고 W 가 K-가군일 때 Ind_H^G Ind_K^H W = Ind_K^G W 임을 보이게 한다. 이 항목의 (2)가 그 내용이다. 예시 '부분군의 정칙 표현을 유도하기' 는 Example 17.6(p.81)이 H 의 정칙 표현을 유도하면 G 의 정칙 표현이 된다고 적는 것과 같은 내용이다. 예시 'S₃ 에서 두 단계로 유도하기' 의 한 번에 유도한 값은 Example 18.2(p.84)가 자명한 부분군의 자명한 지표를 유도해 정칙 표현의 지표를 얻는 것과 같은 계산이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

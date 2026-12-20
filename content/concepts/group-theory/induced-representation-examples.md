@@ -11,13 +11,13 @@ requires: [function, finite-set, group, group-basic-properties, subgroup, left-c
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "17장 Induced Representation, Example 17.4, 17.6 (p.80–81), 17.7 (p.81), 17.10 (p.82); 18장 Character of the Induced Representation, Example 18.2, 18.3 (p.84)"
+    loc: "17장 Induced Representation, Example 17.4, 17.6 (p.80–81), 17.7 (p.81), 17.10 (p.82); 18장 Character of the Induced Representation, Example 18.2, 18.3 (p.84); 19장 Fröbenius Reciprocity, Example 19.5, Exercise 19.6 (p.89); 20장 Mackey’s Irreducibility Criteria, Exercise 20.11 (p.95)"
     checked: original
-    note: "(2)는 출처 Example 17.4(p.80–81)가 자명한 부분군 H = {1} 의 1차원 표현에서 유도한 표현이 정칙 표현이라고 적는 것, Example 18.2(p.84)가 그 지표가 정칙 표현의 지표라고 계산하는 것과 같은 내용이다. Example 17.6(p.81)은 아무 부분군 H 의 정칙 표현을 유도하면 G 의 정칙 표현이 된다고 적는다. (4)는 Example 17.7(p.81)이 D_m 의 회전 부분군의 1차원 표현에서 유도한 2차원 표현의 행렬을 적고, Example 18.3(p.84)이 그 지표의 값을 항등원에서 2, 회전에서 e^{2πi/m} + e^{−2πi/m} 꼴, 반사에서 0 으로 계산하는 것과 같은 내용이다. (5)는 Example 17.10(p.82)이 Q₈ 의 부분군 ⟨i⟩ 의 1차원 표현에서 유도한 2차원 표현의 행렬을 적는 것과 같은 대상이다."
+    note: "(2)는 출처 Example 17.4(p.80–81)가 자명한 부분군 H = {1} 의 1차원 표현에서 유도한 표현이 정칙 표현이라고 적는 것, Example 18.2(p.84)가 그 지표가 정칙 표현의 지표라고 계산하는 것과 같은 내용이다. Example 17.6(p.81)은 아무 부분군 H 의 정칙 표현을 유도하면 G 의 정칙 표현이 된다고 적는다. (4)는 Example 17.7(p.81)이 D_m 의 회전 부분군의 1차원 표현에서 유도한 2차원 표현의 행렬을 적고, Example 18.3(p.84)이 그 지표의 값을 항등원에서 2, 회전에서 e^{2πi/m} + e^{−2πi/m} 꼴, 반사에서 0 으로 계산하는 것과 같은 내용이다. (5)는 Example 17.10(p.82)이 Q₈ 의 부분군 ⟨i⟩ 의 1차원 표현에서 유도한 2차원 표현의 행렬을 적는 것과 같은 대상이다. 확인 질문 '(4)에서 $n \\mid 2j$이면 유도 표현은 기약인가?' 는 Example 19.5(p.89)가 θ_r(a) ≠ ±1 이면 유도한 지표가 2차원 기약 지표라 적는 것, Exercise 20.11(p.95)이 φ(a) ≠ ±1 이면 φ 와 φ^b 가 동형이 아니라는 것으로 유도 표현의 기약성을 보이게 하는 것과 같은 대상이다. 예시 '$S_3$의 원소 두 개인 부분군에서 부호를 유도하기', '$A_3$의 1차원 지표 $\\theta$를 유도하기' 와 확인 질문 '(5)에서 $\\theta$ 대신 $a^k$에서 $(-1)^k$인 1차원 지표를 유도하면 어떻게 되는가?' 는 Exercise 19.6(p.89)이 S₃, Q₈ 의 아벨 부분군에서 유도한 표현을 구하게 하는 것과 같은 대상이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.11절 Examples (p.57)"
     checked: original
-    note: "출처 4.11절(p.57)의 (1)은 S₃ 의 원소 두 개인 부분군의 두 1차원 표현에서 유도한 표현을 Ind C_+ = C² ⊕ C_+, Ind C_− = C² ⊕ C_− 로, (2)는 원소 세 개인 부분군에서 유도한 표현을 Ind C_+ = C_+ ⊕ C_−, Ind C_ε = C² 로 적는다. 예시 '$S_3$의 원소 두 개인 부분군에서 부호를 유도하기' 와 '$A_3$의 1차원 지표 $\\theta$를 유도하기' 의 지표값은 이 두 식의 지표와 같다."
+    note: "출처 4.11절(p.57)의 (1)은 S₃ 의 원소 두 개인 부분군의 두 1차원 표현에서 유도한 표현을 Ind C_+ = C² ⊕ C_+, Ind C_− = C² ⊕ C_− 로, (2)는 원소 세 개인 부분군에서 유도한 표현을 Ind C_+ = C_+ ⊕ C_−, Ind C_ε = C² 로 적는다. 예시 '$S_3$의 원소 두 개인 부분군에서 부호를 유도하기' 와 '$A_3$의 1차원 지표 $\\theta$를 유도하기' 의 지표값은 이 두 식의 지표와 같다. 반례 '유도 표현은 기약이 아닐 수 있다' 의 값 3, 1, 0 은 (1)의 Ind C_+ = C² ⊕ C_+ 의 지표와 같다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

@@ -11,9 +11,9 @@ requires: [group, subgroup, normal-subgroup, left-coset, lagrange-theorem, index
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "14장 Restriction of a Representation, Corollary 14.4 (p.66)"
+    loc: "14장 Restriction of a Representation, Example 14.1 (p.65), Corollary 14.4 (p.66), 14.1 Character Table of A5 (p.66–67); 12장 Examples, Example 12.9, Example 12.10 (p.58–60)"
     checked: original
-    note: "출처 Corollary 14.4(p.66)는 H 가 'subgroup of index 2' 이고 χ 가 G 의 기약 지표이면 (1) Res χ 가 H 의 기약 지표이고 이것은 정확히 H 밖의 어떤 g 에서 χ(g) ≠ 0 일 때이거나, (2) Res χ = ψ_1 + ψ_2(ψ_1, ψ_2 는 H 의 기약 지표)이고 이것은 정확히 H 밖의 모든 g 에서 χ(g) = 0 일 때라고 진술한다. 증명은 Theorem 14.3 의 Σ d_i² ≤ 2 에서 d_1 = d_2 = 1 이거나 d_1 = 1 이라는 것이다. 이 항목의 (3)과 (4)의 첫 문장이 이것이다. 출처의 진술은 ψ_1 ≠ ψ_2 를 Σ d_i² 의 셈으로만 담고, 두 차원이 같다는 것과 켤레로 옮겨진다는 것은 진술하지 않는다. 이 항목의 (4)의 나머지, ε_H 를 곱한 지표와의 판정 ((1), (2), (3)의 (ii)), (5)의 내적 공식과 (6)은 이 사이트가 덧붙인 것이다(출처 Singh 의 13·14장에서 'index', 'sign', 'Res' 로 찾고 14장의 Example 14.1, Exercise 14.6 을 읽었다). 출처는 이 따름정리를 14.1절(p.66–67)에서 S₅ 와 A₅ 에 쓴다."
+    note: "출처 Corollary 14.4(p.66)는 H 가 'subgroup of index 2' 이고 χ 가 G 의 기약 지표이면 (1) Res χ 가 H 의 기약 지표이고 이것은 정확히 H 밖의 어떤 g 에서 χ(g) ≠ 0 일 때이거나, (2) Res χ = ψ_1 + ψ_2(ψ_1, ψ_2 는 H 의 기약 지표)이고 이것은 정확히 H 밖의 모든 g 에서 χ(g) = 0 일 때라고 진술한다. 증명은 Theorem 14.3 의 Σ d_i² ≤ 2 에서 d_1 = d_2 = 1 이거나 d_1 = 1 이라는 것이다. 이 항목의 (3)과 (4)의 첫 문장이 이것이다. 출처의 진술은 ψ_1 ≠ ψ_2 를 Σ d_i² 의 셈으로만 담고, 두 차원이 같다는 것과 켤레로 옮겨진다는 것은 진술하지 않는다. 이 항목의 (4)의 나머지, ε_H 를 곱한 지표와의 판정 ((1), (2), (3)의 (ii)), (5)의 내적 공식과 (6)은 출처 Singh 에 일반 명제로 없다(13·14장에서 'index', 'sign', 'Res', 'conjugate' 로 찾고 13·14장을 처음부터 끝까지 읽었다). 출처는 이 따름정리를 14.1절(p.66–67)에서 S₅ 와 A₅ 에 쓴다. 그 자리(p.67)에서 S₅ 의 지표표로부터 Resχ₁ = Resχ₂, Resχ₃ = Resχ₄, Resχ₆ = Resχ₇ 이라 적는 것은 G = S₅, H = A₅ 에서 (2)의 (ε_Hχ)|_H = χ|_H 이고, A₅ 의 남은 두 기약 지표가 Resχ₅ 에만 나올 수 있다는 것을 Theorem 14.3 으로 이끄는 것은 (6)과 같은 발상이다. 예시 '$S_4$에서 $A_4$로의 제한' 이 잇는 두 지표표는 출처 Example 12.9(A₄, p.58–59)와 Example 12.10(S₄, p.59–60)의 표와 같은 대상이고, 예시 '$S_3$에서 $\\{i\\} \\cup C$로의 제한' 은 Example 14.1(p.65)과 같은 발상이다(S₃ 는 원소가 6 개인 이면체군과 같은 꼴이다)."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

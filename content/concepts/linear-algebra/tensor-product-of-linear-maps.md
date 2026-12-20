@@ -17,7 +17,7 @@ sources:
   - ref: singh-representation-theory-of-finite-groups
     loc: "7장 Constructing New Representations, 7.6 Tensor Product of two Representations, T ⊗ S 의 정의와 Exercise 7.7, Exercise 7.8, Exercise 7.10(p.34)"
     checked: original
-    note: "출처는 T ∈ End(V), S ∈ End(V′) 에 대해 (T ⊗ S)(Σ v ⊗ v′) = Σ T(v) ⊗ S(v′) 로 T ⊗ S 를 정의한다(같은 공간 위의 사상만). Exercise 7.7 은 기저 {e_r ⊗ e′_s} 에 관한 T ⊗ S 의 행렬이 블록 꼴 (a_{ij}B) 가 된다고 하고, Exercise 7.8 은 Trace(T ⊗ S) = Trace(T)Trace(S) 를 보이라고 한다. 이 항목의 (5)는 Exercise 7.7 의 내용을 이중 첨자의 계수로 적은 것(블록 행렬로 늘어놓지 않는다)이고, (6)은 Exercise 7.8 이다. Exercise 7.10 은 텐서곱 표현의 지표가 χχ′ 임을 보이라는 문제이고 (6)을 쓰면 나온다. 출처는 V ⊗ V′ 를 몫공간으로 정의하지만 '실제로는 다음 성질로 다룬다'며 순수 텐서의 합의 계산 규칙만 쓴다. 이 사이트의 텐서곱은 쌍대공간의 곱 위의 쌍선형 범함수이다."
+    note: "출처는 T ∈ End(V), S ∈ End(V′) 에 대해 (T ⊗ S)(Σ v ⊗ v′) = Σ T(v) ⊗ S(v′) 로 T ⊗ S 를 정의한다(같은 공간 위의 사상만). Exercise 7.7 은 기저 {e_r ⊗ e′_s} 에 관한 T ⊗ S 의 행렬이 블록 꼴 (a_{ij}B) 가 된다고 하고, Exercise 7.8 은 Trace(T ⊗ S) = Trace(T)Trace(S) 를 보이라고 한다. 이 항목의 (5)는 Exercise 7.7 의 내용을 이중 첨자의 계수로 적은 것(블록 행렬로 늘어놓지 않는다)이고, (6)은 Exercise 7.8 이다. Exercise 7.10 은 텐서곱 표현의 지표가 χχ′ 임을 보이라는 문제이고 (6)을 쓰면 나온다. 출처는 V ⊗ V′ 를 몫공간으로 정의한 뒤 'a more practical way' 로 순수 텐서의 합의 계산 규칙을 적고, 그 뒤로는 그 규칙만 쓴다. 이 사이트의 텐서곱은 쌍대공간의 곱 위의 쌍선형 범함수이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음. 대각합 진술 (6)(7)과 차원 진술을 보완"

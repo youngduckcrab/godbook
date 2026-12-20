@@ -11,13 +11,13 @@ requires: [group, group-homomorphism, homomorphism-kernel-and-image, external-di
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "12장 Examples, 12.3 Characters of Direct Product, Exercise 12.16, Exercise 12.17 (p.61)"
+    loc: "12장 Examples, 12.3 Characters of Direct Product, Exercise 12.16, Exercise 12.17 (p.61), Exercise 12.19 (p.62)"
     checked: original
-    note: "출처 12.3절(p.61)은 G 의 표현 (ρ, V) 와 G′ 의 표현 (ρ′, V′) 에서 (ρ ⊗ ρ′)(g, g′)(Σ v ⊗ v′) = Σ ρ(g)(v) ⊗ ρ(g′)(v′) 로 G × G′ 의 V ⊗ V′ 위의 표현을 정의한다. 같은 줄의 사상 이름은 ρ × ρ′ 로, 오른쪽 둘째 인자는 ρ(g′)(v′) 로 적혀 있다(정의대로라면 ρ′(g′)(v′) 이다). Exercise 12.16 은 이것이 G × G′ 의 표현임을, Exercise 12.17 은 그 지표가 (χχ′)(g, g′) = χ(g)χ′(g′) 임을 보이게 한다. 이 항목의 정의와 (1), (2)가 이것이다. 출처는 기호 ⊗ 를 쓰고, 같은 군의 두 표현의 텐서곱(7.6절)과 같은 기호이다. 이 항목은 둘을 구별하려고 ⊠ 를 쓰고, (4)에서 두 구성의 관계를 진술한다."
+    note: "출처 12.3절(p.61)은 G 의 표현 (ρ, V) 와 G′ 의 표현 (ρ′, V′) 에서 (ρ ⊗ ρ′)(g, g′)(Σ v ⊗ v′) = Σ ρ(g)(v) ⊗ ρ(g′)(v′) 로 G × G′ 의 V ⊗ V′ 위의 표현을 정의한다. 같은 줄의 사상 이름은 ρ × ρ′ 로, 오른쪽 둘째 인자는 ρ(g′)(v′) 로 적혀 있다(정의대로라면 ρ′(g′)(v′) 이다). Exercise 12.16 은 이것이 G × G′ 의 표현임을, Exercise 12.17 은 그 지표가 (χχ′)(g, g′) = χ(g)χ′(g′) 임을 보이게 한다. 이 항목의 정의와 (1), (2)가 이것이다. 출처는 기호 ⊗ 를 쓰고, 같은 군의 두 표현의 텐서곱(7.6절)과 같은 기호이다. 이 항목은 둘을 구별하려고 ⊠ 를 쓰고, (4)에서 두 구성의 관계를 진술한다. 예시 '두 순환군의 직곱의 1차원 지표' 는 출처가 이 절 끝(p.62)에서 아벨군을 순환군의 곱으로 쓰고 순환군의 기약 표현을 1 의 거듭제곱근으로 적어 이 구성으로 아벨군의 표현을 모두 적는 방법이라 하는 것, 그리고 Exercise 12.19(p.62)가 원소가 25 개 이하인 아벨군의 지표표를 구하게 하는 것과 같은 발상이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.6절 Representations of products, Theorem 4.25 (p.54)"
+    loc: "4.6절 Representations of products, Theorem 4.25 (p.54); 3.9절 Computing tensor product multiplicities using character tables, Example 3.16 (p.42)"
     checked: original
-    note: "출처 Theorem 4.25(p.54)는 G × H 의 기약 표현이 V_i ⊗ W_j 라고 진술하면서 V ⊗ W 를 G × H 의 표현으로 쓰고, 작용을 따로 적지 않는다. 이 항목의 정의는 그 V ⊗ W 위의 작용을 (g, h) 가 g ⊗ h 로 작용하는 것으로 적은 것이다."
+    note: "출처 Theorem 4.25(p.54)는 G × H 의 기약 표현이 V_i ⊗ W_j 라고 진술하면서 V ⊗ W 를 G × H 의 표현으로 쓰고, 작용을 따로 적지 않는다. 이 항목의 정의는 그 V ⊗ W 위의 작용을 (g, h) 가 g ⊗ h 로 작용하는 것으로 적은 것이다. 예시 '같은 표현 둘의 외부 텐서곱과 텐서곱' 의 S₃ 의 2차원 기약 표현의 텐서곱은 출처 Example 3.16(p.42)의 S₃ 의 표가 C² ⊗ C² = C₊ ⊕ C₋ ⊕ C² 로 적는 것과 같은 대상이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

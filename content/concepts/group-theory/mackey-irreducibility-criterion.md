@@ -11,13 +11,13 @@ requires: [function, subset, group, group-basic-properties, subgroup, left-coset
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "20장 20.2절 Mackey-Wigner Irreducibility Criteria, Definition 20.7, Proposition 20.8, Theorem 20.9 (Mackey) 와 증명 (p.93–94); 20.1절 Theorem 20.6 (p.92)"
+    loc: "20장 20.2절 Mackey-Wigner Irreducibility Criteria, Definition 20.7, Proposition 20.8, Theorem 20.9 (Mackey) 와 증명 (p.93–94); 20.1절 Theorem 20.6 (p.92); 17장, Example 17.4 (p.80–81)"
     checked: original
-    note: "출처 Theorem 20.9(p.93)는 (φ, W) 를 유도한 표현이 기약인 것은 정확히 W 가 기약이고, 모든 s ∈ G − H 에서 H_s = sHs⁻¹ ∩ H 의 두 표현 (φ_s, W_s) 와 Res^H_{H_s} W 가 disjoint 일 때라고 진술한다. Definition 20.7(p.93)은 두 표현을 기약 표현의 합으로 썼을 때 공통인 기약 표현이 없는 것을 disjoint 라 하고, Proposition 20.8(p.93)은 지표가 직교하면 disjoint 라고 적는다. 이 항목의 (3)의 (ii)는 disjoint 라는 낱말 대신 지표의 내적이 0 이라는 식으로 쓴다. 출처의 증명(p.93–94)은 이중 잉여류 H\\G/H 의 대표 s 를 고르고, 유도 표현을 다시 H 로 제한하는 공식(Theorem 20.6, p.92)과 상호법칙을 써서 ⟨Ind θ, Ind θ⟩ 를 대표 s 마다의 0 이상인 정수의 합으로 쓴다. 이 항목은 대표를 고르지 않고 x ∈ G 전체에 걸친 합 (1)을 상호법칙의 류함수 꼴과 유도 류함수의 식에서 직접 얻는다. 그래서 각 항에 |K_x| 가 곱해지고 전체를 |H|² 으로 나눈다. 출처가 진술에서는 s ∈ G − H 모두를 말하고 증명에서는 대표 s 만 더하는 것은, 이 항목의 (3)에서는 x ∈ G − H 모두에 대한 조건으로 하나가 된다. Theorem 20.6 의 제한 공식은 이 항목이 쓰지 않는다."
+    note: "출처 Theorem 20.9(p.93)는 (φ, W) 를 유도한 표현이 기약인 것은 정확히 W 가 기약이고, 모든 s ∈ G − H 에서 H_s = sHs⁻¹ ∩ H 의 두 표현 (φ_s, W_s) 와 Res^H_{H_s} W 가 disjoint 일 때라고 진술한다. Definition 20.7(p.93)은 두 표현을 기약 표현의 합으로 썼을 때 공통인 기약 표현이 없는 것을 disjoint 라 하고, Proposition 20.8(p.93)은 지표가 직교하면 disjoint 라고 적는다. 이 항목의 (3)의 (ii)는 disjoint 라는 낱말 대신 지표의 내적이 0 이라는 식으로 쓴다. 출처의 증명(p.93–94)은 이중 잉여류 H\\G/H 의 대표 s 를 고르고, 유도 표현을 다시 H 로 제한하는 공식(Theorem 20.6, p.92)과 상호법칙을 써서 ⟨Ind θ, Ind θ⟩ 를 대표 s 마다의 0 이상인 정수의 합으로 쓴다. 이 항목은 대표를 고르지 않고 x ∈ G 전체에 걸친 합 (1)을 상호법칙의 류함수 꼴과 유도 류함수의 식에서 직접 얻는다. 그래서 각 항에 |K_x| 가 곱해지고 전체를 |H|² 으로 나눈다. 출처가 진술에서는 s ∈ G − H 모두를 말하고 증명에서는 대표 s 만 더하는 것은, 이 항목의 (3)에서는 x ∈ G − H 모두에 대한 조건으로 하나가 된다. Theorem 20.6 의 제한 공식은 이 항목이 쓰지 않는다. 출처 Example 17.4(p.80–81)는 자명한 부분군의 1차원 표현을 유도한 표현이 정칙 표현이라고 적는다. 예시 'H 와 xHx⁻¹ 이 항등원만 공유하면'의 H = {e} 경우와 같은 대상이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.9절 The Mackey formula, Theorem 4.32 (p.55); 4.10절 Frobenius reciprocity, Theorem 4.33 (p.56); 4.26절 Representations of semidirect products, Theorem 4.75 (p.76)"
+    loc: "4.9절 The Mackey formula, Theorem 4.32 (p.55); 4.10절 Frobenius reciprocity, Theorem 4.33 (p.56); 4.11절 Examples (p.57); 4.26절 Representations of semidirect products, Theorem 4.75 (p.76)"
     checked: original
-    note: "출처에서 Mackey 라는 이름은 4.9절 Theorem 4.32 의 유도 표현의 지표 공식(The Mackey formula, p.55)과 4.26절 Theorem 4.75 (iv) 의 'Mackey-type formula'(p.76)에 붙어 있다. Theorem 4.75(p.76)는 A 가 아벨군인 반직곱에서 궤도와 안정자의 기약 표현으로 만든 유도 표현 V(O,U) 가 기약이라고 진술한다. 이 항목의 판정과 그 증명의 길은 Singh 의 Theorem 20.9 를 따르고, 계산에 쓰는 상호법칙은 출처 Theorem 4.33(p.56)의 것과 같은 사실이다."
+    note: "출처에서 Mackey 라는 이름은 4.9절 Theorem 4.32 의 유도 표현의 지표 공식(The Mackey formula, p.55)과 4.26절 Theorem 4.75 (iv) 의 'Mackey-type formula'(p.76)에 붙어 있다. Theorem 4.75(p.76)는 A 가 아벨군인 반직곱에서 궤도와 안정자의 기약 표현으로 만든 유도 표현 V(O,U) 가 기약이라고 진술한다. 이 항목의 판정과 그 증명의 길은 Singh 의 Theorem 20.9 를 따르고, 계산에 쓰는 상호법칙은 출처 Theorem 4.33(p.56)의 것과 같은 사실이다. 출처 4.11절의 첫째 예(p.57)는 S₃ 의 ℤ₂ 에서 C₋ 를 유도한 것이 C² ⊕ C₋ 라고 적는다. 예시 'S₃ 의 원소 두 개인 부분군에서 부호를 유도하면 기약이 아니다'와 같은 대상이고, 기약이 아니라는 결론이 같다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

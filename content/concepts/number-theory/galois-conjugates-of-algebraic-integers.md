@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 원시 d제곱근 ζ 를 붙인 K = Q(ζ) 의 갈루아 군을 두고, α 가 대수적 정수이므로 σ(α) 도 대수적 정수이고 그 곱 N(α) = ∏_{σ∈Gal(K/Q)} σ(α) 가 대수적 정수이며, N(α) 가 모든 σ 로 고정되므로 유리수이고 따라서 정수라고 적는다. (2)와 (3)이 이 세 단계이다. 출처는 이 사실들의 근거로 'Section 14.5 [DF]' 를 가리키고 증명을 적지 않는다. 이 항목은 노름에 기호를 두지 않고 곱을 그대로 쓰며, 군은 Aut(E/ι(ℚ)) 로 쓴다. 고정되는 원소가 ι(ℚ) 의 원소라는 것은 갈루아 이론의 기본정리의 (1)로, 정수라는 것은 유리수인 대수적 정수 항목의 (1)로 인용한다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.3 Algebraic numbers and algebraic integers, Proposition 4.13 의 증명 뒤의 문단, p.50"
+    loc: "4.3 Algebraic numbers and algebraic integers, Proposition 4.13 의 증명 뒤의 문단, p.50–51"
     checked: original
-    note: "출처는 'any algebraic conjugate of an algebraic integer is obviously also an algebraic integer' 라고 적는다. 출처의 켤레는 최소다항식의 근이고, 이 항목의 (2)는 그 가운데 자기동형의 상 σ(α) 를 같은 까닭(같은 모닉 정수 계수 다항식의 근)으로 다룬다."
+    note: "출처는 p.51 첫머리에 'any algebraic conjugate of an algebraic integer is obviously also an algebraic integer' 라고 적는다. 출처의 켤레는 최소다항식의 근이고, 이 항목의 (2)는 그 가운데 자기동형의 상 σ(α) 를 같은 까닭(같은 모닉 정수 계수 다항식의 근)으로 다룬다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.5 Burnside’s Theorem, Lemma 4.22 의 증명, p.53"
     checked: original
-    note: "출처는 'the product of all algebraic conjugates of a is an integer' 라고만 적고 증명을 적지 않으며, 그 곱이 0 이면 a = 0 이라는 단계도 'Therefore, a = 0' 으로 넘긴다. (3)의 (ii)와 (4)가 이 두 단계이다. 출처의 곱은 a 의 서로 다른 켤레 전체에 대한 것이고, 이 항목의 곱은 자기동형 전체에 대한 것이다."
+    note: "출처는 'the product of all algebraic conjugates of a is an integer' 라고만 적고 증명을 적지 않으며, 곱이 0 이라는 데서 a = 0 으로 가는 단계는 'Therefore, a = 0.' 이라고만 적는다. (3)의 (ii)와 (4)가 이 두 단계이다. 출처의 곱은 a 의 서로 다른 켤레 전체에 대한 것이고, 이 항목의 곱은 자기동형 전체에 대한 것이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.3 Algebraic numbers and algebraic integers, Problem 4.15 (b) 뒤의 Remark, p.51"
     checked: original

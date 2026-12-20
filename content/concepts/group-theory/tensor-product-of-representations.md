@@ -11,13 +11,13 @@ requires: [group, group-homomorphism, complex-field, complex-conjugate, vector-s
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.4절 Duals and tensor products of representations (p.37)"
+    loc: "3.4절 Duals and tensor products of representations (p.37); 3.8절 Character tables, examples, S₄ 의 C₃₋ 를 말하는 문단 (p.42)"
     checked: original
-    note: "출처 3.4절(p.37)은 V, W 가 표현이면 V ⊗ W 도 ρ_{V⊗W}(g) = ρ_V(g) ⊗ ρ_W(g) 로 표현이고 따라서 χ_{V⊗W}(g) = χ_V(g)χ_W(g) 라고 적는다. 이 항목의 정의와 (1), (2)가 이것이다. 이 항목의 (1)은 준동형임을 선형사상의 텐서곱의 (2)의 (P₂⊗Q₂)∘(P⊗Q) = (P₂∘P)⊗(Q₂∘Q) 로 보이고, (2)는 그 (6)의 tr(P ⊗ Q) = tr P · tr Q 로 보인다. 같은 쪽은 기약 표현 V, W 의 V ⊗ W 를 기약 표현의 직합으로 나누는 것을 'An interesting problem' 이라 부른다."
+    note: "출처 3.4절(p.37)은 V, W 가 표현이면 V ⊗ W 도 ρ_{V⊗W}(g) = ρ_V(g) ⊗ ρ_W(g) 로 표현이고 따라서 χ_{V⊗W}(g) = χ_V(g)χ_W(g) 라고 적는다. 이 항목의 정의와 (1), (2)가 이것이다. 이 항목의 (1)은 준동형임을 선형사상의 텐서곱의 (2)의 (P₂⊗Q₂)∘(P⊗Q) = (P₂∘P)⊗(Q₂∘Q) 로 보이고, (2)는 그 (6)의 tr(P ⊗ Q) = tr P · tr Q 로 보인다. 같은 쪽은 기약 표현 V, W 의 V ⊗ W 를 기약 표현의 직합으로 나누는 것을 'An interesting problem' 이라 부른다. 3.8절(p.42)은 S₄ 의 C₃₋ 의 지표를 C₃₊ 의 지표에 부호 표현의 지표를 곱해 얻는데, 이 항목의 (6)과 같은 발상이다."
   - ref: singh-representation-theory-of-finite-groups
-    loc: "7장 Constructing New Representations, 7.6 Tensor Product of two Representations, Exercise 7.9, Exercise 7.10 (p.34), 절 끝 (p.35); 7.7 Decomposition of the Representation V ⊗ V (p.35–36)"
+    loc: "7장 Constructing New Representations, 7.6 Tensor Product of two Representations, Exercise 7.9, Exercise 7.10 (p.34), 절 끝 (p.35); 7.7 Decomposition of the Representation V ⊗ V (p.35–36); 9장, Proposition 9.9 (p.44); 12장 Examples, Example 12.10 (p.59–60); 13장 Character Table of S5 (p.63)"
     checked: original
-    note: "출처 7.6절(p.34)은 (ρ ⊗ ρ′)(t)(Σ v ⊗ v′) = Σ ρ(t)(v) ⊗ ρ′(t)(v′) 로 V ⊗ V′ 위의 표현을 정의하고, Exercise 7.9 는 그 행렬을, Exercise 7.10 은 지표가 χχ′ 임을 보이게 한다. 이 항목의 정의와 (1), (2)가 이것이다. 7.6절 끝(p.35)은 기약 표현에서 시작해도 'the above-constructed representations need not be irreducible (for example V ⊗ V given above)' 라고 적는다. 7.7절 첫머리(p.35–36)는 같은 정의를 다시 적고 'even if ρ and ρ′ are irreducible ρ ⊗ ρ′ need not be irreducible' 라고 적으며 V ⊗ V 를 예로 든다. 반례 '기약 표현 둘의 텐서곱이 기약이 아닌 예' 가 이것을 S₃ 의 2차원 기약 표현에서 지표로 확인한 것이다."
+    note: "출처 7.6절(p.34)은 (ρ ⊗ ρ′)(t)(Σ v ⊗ v′) = Σ ρ(t)(v) ⊗ ρ′(t)(v′) 로 V ⊗ V′ 위의 표현을 정의하고, Exercise 7.9 는 그 행렬을, Exercise 7.10 은 지표가 χχ′ 임을 보이게 한다. 이 항목의 정의와 (1), (2)가 이것이다. 7.6절 끝(p.35)은 기약 표현에서 시작해도 'the above-constructed representations need not be irreducible (for example V ⊗ V given above)' 라고 적는다. 7.7절 첫머리(p.35–36)는 같은 정의를 다시 적고 'even if ρ and ρ′ are irreducible ρ ⊗ ρ′ need not be irreducible' 라고 적으며 V ⊗ V 를 예로 든다. 반례 '기약 표현 둘의 텐서곱이 기약이 아닌 예' 가 이것을 S₃ 의 2차원 기약 표현에서 지표로 확인한 것이다. Proposition 9.9 (2)(p.44)는 텐서곱 표현의 지표가 두 지표의 곱이라고 다시 진술하고 증명을 'a simple exercise involving matrices' 라고만 한다. Example 12.10(p.59–60)은 S₄ 의 χ₄ = χ₃·χ₂ 를 'Perm ⊗ sgn' 의 지표로 얻고, 13장(p.63)은 S₅ 의 sgn⊗V 의 지표 χ₂χ₃ 의 내적이 1 이라서 기약이라고 적는다. 이 둘은 이 항목의 (6)과 확인 질문 '(V, ρ)가 기약이고 (W, ρ′)이 1차원이면 V ⊗ W는 기약인가?'와 같은 발상이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

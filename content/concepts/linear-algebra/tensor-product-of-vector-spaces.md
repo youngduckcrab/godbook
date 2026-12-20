@@ -21,7 +21,7 @@ sources:
   - ref: singh-representation-theory-of-finite-groups
     loc: "7장 Constructing New Representations, 7.6 Tensor Product of two Representations(p.33–34)"
     checked: original
-    note: "출처는 텐서곱을 보편 성질로 말한 뒤 자유 벡터공간의 몫으로 만들고, '더 실용적인 방법' 으로 V ⊗ V′ 를 유한 합 Σ v_i ⊗ v_i′ 의 집합으로 쓰고 그 계산 규칙을 적는다. 이어 e_i ⊗ e′_j 가 기저이고 차원이 nm 이라 하고(이 항목의 (2)), 'V ⊗ V′ 의 원소는 꼭 v ⊗ v′ 꼴이 아니라 그런 것의 유한 합' 이라고 경고한다(이 항목의 (3)과 반례 '두 순수 텐서의 합은 순수 텐서가 아닐 수 있다'). 출처는 이 기저 주장을 증명하지 않는다."
+    note: "출처는 텐서곱을 보편 성질로 말한 뒤 자유 벡터공간의 몫으로 만들고, 'a more practical way' 로 V ⊗ V′ 를 유한 합 Σ v_i ⊗ v_i′ 의 집합으로 쓰고 그 계산 규칙을 적는다. 이어 e_i ⊗ e′_j 가 기저이고 차원이 nm 이라 하고(이 항목의 (2)), 'Elements of V ⊗ V′ are not exactly of kind v ⊗ v′ but they are supposed to be a finite sum of these ones' 라고 경고한다(이 항목의 (3)과 반례 '두 순수 텐서의 합은 순수 텐서가 아닐 수 있다'). 출처는 이 기저 주장을 증명하지 않는다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음. 대각합 진술 (6)(7)과 차원 진술을 보완"

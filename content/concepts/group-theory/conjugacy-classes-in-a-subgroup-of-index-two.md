@@ -11,13 +11,13 @@ requires: [group, subgroup, normal-subgroup, left-coset, lagrange-theorem, index
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "14.1 Character Table of A5 (p.66); 11장 Exercise 11.27 (p.53)"
+    loc: "14.1 Character Table of A5 (p.66); 11장 Exercise 11.27 (p.53); 12장 Examples, Example 12.9, Example 12.10 (p.58–60)"
     checked: original
-    note: "출처 14.1절(p.66)은 A₅ 의 켤레류와 그 원소의 개수 1, 20, 15, 12, 12 와 대표 1, (123), (12)(34), (12345), (13452) 를 증명 없이 적고 이것을 S₅ 의 지표표와 Corollary 14.4 에 쓴다. Exercise 11.27(p.53)은 정규부분군이 켤레류의 서로소인 합집합이라고 진술한다. 이 항목의 (1)의 둘째 포함이 그 경우이다. [G : H] = 2 일 때 G 의 켤레류가 H 에서 하나로 남거나 둘로 갈라진다는 일반 진술((2)–(5))은 출처 Singh 에서 찾지 못했다('split', 'centraliz', 'index 2', 'conjugacy class' 로 찾고 13·14장과 Exercise 14.6 을 읽었다). 증명은 이 사이트가 썼다."
+    note: "출처 14.1절(p.66)은 A₅ 의 켤레류와 그 원소의 개수 1, 20, 15, 12, 12 와 대표 1, (123), (12)(34), (12345), (13452) 를 증명 없이 적고 이것을 S₅ 의 지표표와 Corollary 14.4 에 쓴다. Exercise 11.27(p.53)은 정규부분군이 켤레류의 서로소인 합집합이라고 진술한다. 이 항목의 (1)의 둘째 포함이 그 경우이다. [G : H] = 2 일 때 G 의 켤레류가 H 에서 하나로 남거나 둘로 갈라진다는 일반 진술((2)–(5))은 출처 Singh 에서 찾지 못했다('split', 'centraliz', 'index 2', 'conjugacy class' 로 찾고 13·14장과 Exercise 14.6 을 읽었다). 증명은 이 사이트가 썼다. 예시 '$S_4$의 켤레류와 $A_4$' 의 A₄ 의 네 켤레류는 출처 Example 12.9(p.58–59)의 표의 열 1, (12)(34), (123), (132) 와 원소의 개수 1, 3, 4, 4 와 같은 대상이고, 출처는 그 자리(p.58)에서 3-순환치환이 그 역원과 켤레가 아니라고 적는다. S₄ 의 다섯 켤레류는 Example 12.10(p.60)의 표의 열과 같다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.2 Example 3.15 (p.41), Theorem 3.9 (p.38)"
+    loc: "3.8 Character tables, examples, A₄ 의 지표표 (p.40–41), Example 3.15 (p.41); 3.5 Orthogonality of characters, Theorem 3.9 (p.38)"
     checked: original
-    note: "출처 Example 3.15(p.41)는 A₅ 의 지표표의 열을 Id, (123), (12)(34), (12345), (13245) 로 적는다. Theorem 3.9(p.38)는 g 의 중심화 부분군 Z_g 의 원소 개수를 쓰는 열 직교 관계이다. [G : H] = 2 일 때 켤레류가 갈라지는 일반 진술은 출처 Etingof 에서 찾지 못했다('split', 'centraliz', 'index 2', 'alternating' 로 찾았다)."
+    note: "출처 Example 3.15(p.41)는 A₅ 의 지표표의 열을 Id, (123), (12)(34), (12345), (13245) 로 적는다. Theorem 3.9(p.38)는 g 의 중심화 부분군 Z_g 의 원소 개수를 쓰는 열 직교 관계이다. [G : H] = 2 일 때 켤레류가 갈라지는 일반 진술은 출처 Etingof 에서 찾지 못했다('split', 'centraliz', 'index 2', 'alternating' 로 찾았다). 예시 '$S_4$의 켤레류와 $A_4$' 의 A₄ 의 켤레류는 출처 3.8절(p.40–41)의 A₄ 지표표의 열 Id, (123), (132), (12)(34) 와 원소의 개수 1, 4, 4, 3 과 같은 대상이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

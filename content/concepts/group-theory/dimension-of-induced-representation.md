@@ -11,13 +11,13 @@ requires: [function, finite-set, number-of-elements-is-unique, group, group-basi
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.8절 Induced Representations, Remark 4.30 (p.55); 4.9절 The Mackey formula, Theorem 4.32 의 증명 (p.55–56)"
+    loc: "4.8절 Induced Representations, Remark 4.30 (p.55); 4.9절 The Mackey formula, Theorem 4.32 의 증명 (p.55–56); 4.11절 Examples (p.57)"
     checked: original
-    note: "출처 Remark 4.30(p.55)은 오른쪽 잉여류 σ 마다 대표 x_σ 를 고르면 f ∈ Ind_H^G V 가 값 {f(x_σ)} 로 하나로 정해진다고 적고, 그래서 dim Ind_H^G V = dim V·|G|/|H| 라고 적는다. 이 항목의 (3), (4)가 이것이고, 이 항목은 대표의 족을 고르지 않고 잉여류 하나마다 그 원소 a 를 써서 (3)을 진술한다. Theorem 4.32 의 증명(p.55–56)은 V_σ = {f ∈ Ind_H^G V | f(g) = 0 ∀g ∉ σ} 를 두고 Ind_H^G V = ⊕_σ V_σ 라고 적으며, α(f) = f(x_σ) 가 V_σ → V 의 동형사상이라고 적는다. 이 항목의 V_C 와 (2), (3)이 왼쪽 잉여류 꼴의 같은 것이다."
+    note: "출처 Remark 4.30(p.55)은 오른쪽 잉여류 σ 마다 대표 x_σ 를 고르면 f ∈ Ind_H^G V 가 값 {f(x_σ)} 로 하나로 정해진다고 적고, 그래서 dim Ind_H^G V = dim V·|G|/|H| 라고 적는다. 이 항목의 (3), (4)가 이것이고, 이 항목은 대표의 족을 고르지 않고 잉여류 하나마다 그 원소 a 를 써서 (3)을 진술한다. Theorem 4.32 의 증명(p.55–56)은 V_σ = {f ∈ Ind_H^G V | f(g) = 0 ∀g ∉ σ} 를 두고 Ind_H^G V = ⊕_σ V_σ 라고 적으며, α(f) = f(x_σ) 가 V_σ → V 의 동형사상이라고 적는다. 이 항목의 V_C 와 (2), (3)이 왼쪽 잉여류 꼴의 같은 것이다. 예시 'S₃ 의 원소 두 개인 부분군' 은 출처 4.11절(p.57)의 (1)이 같은 부분군의 두 1차원 표현에서 유도한 3차원 표현을 C² ⊕ C₊, C² ⊕ C₋ 로 적는 것과 같은 대상이다."
   - ref: singh-representation-theory-of-finite-groups
-    loc: "17장 Induced Representation, Proposition 17.2 (p.79–80); 18장 Character of the Induced Representation, 18.2 Induced Representations via Invariant-functions, Exercise 18.7 (p.85)"
+    loc: "17장 Induced Representation, Proposition 17.2 (p.79–80), Example 17.4 (p.80–81); 18장 Character of the Induced Representation, 18.2 Induced Representations via Invariant-functions, Exercise 18.7 (p.85)"
     checked: original
-    note: "출처 Proposition 17.2(p.79–80)는 Definition 17.1 의 유도 표현에서 (1) s_iW = s_ihW, (2) s_iW ∩ s_jW = {0}, (3) G 가 {s_iW} 를 옮긴다, (4) dim V = |G/H| dim W 를 진술한다. 이 항목의 (1), (2), (4)가 함수 공간 꼴의 같은 내용이다. Exercise 18.7 의 (2)(p.85)는 g ∈ s_iH 이면 f(g) = f(s_ih) = h⁻¹f(s_i) 라고 적는다. 이 항목의 (3)의 (i)이 이 식이다. 같은 연습문제의 (3)은 dim V = r·dim(W) 를 보이게 하고 (4)는 s_iH 위에서만 0 이 아닌 함수 f_i 를 생각하게 한다."
+    note: "출처 Proposition 17.2(p.79–80)는 Definition 17.1 의 유도 표현에서 (1) s_iW = s_ihW, (2) s_iW ∩ s_jW = {0}, (3) G 가 {s_iW} 를 옮긴다, (4) dim V = |G/H| dim W 를 진술한다. 이 항목의 (1), (2), (4)가 함수 공간 꼴의 같은 내용이다. Exercise 18.7 의 (2)(p.85)는 g ∈ s_iH 이면 f(g) = f(s_ih) = h⁻¹f(s_i) 라고 적는다. 이 항목의 (3)의 (i)이 이 식이다. 같은 연습문제의 (3)은 dim V = r·dim(W) 를 보이게 하고 (4)는 s_iH 위에서만 0 이 아닌 함수 f_i 를 생각하게 한다. 예시 'H = {e} 일 때의 조각' 은 Example 17.4(p.80–81)가 자명한 부분군에서 유도한 정칙 표현의 기저를 {se₁ : s ∈ G} 로 적는 것과 같은 대상이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

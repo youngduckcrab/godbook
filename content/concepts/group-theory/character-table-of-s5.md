@@ -11,9 +11,9 @@ requires: [set, finite-set, group, complex-field, symmetric-group, order-of-symm
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "13장 Character Table of S5 (pp.63–64)"
+    loc: "13장 Character Table of S5 (pp.63–64); 12장 Examples, Exercise 12.14, Exercise 12.15 (p.61)"
     checked: original
-    note: "출처 13장(pp.63–64)이 이 항목과 같은 길로 표를 만든다. 자명한 표현과 부호 표현에서 시작해 Example 2.16 의 합이 0 인 부분공간을 4차원 기약 표현 χ₃ 으로 쓰고, χ₄ = χ₂χ₃ 의 기약성을 ⟨χ₂χ₃, χ₂χ₃⟩ = 1 로 확인한다. 이어서 χ = χ₃ 의 χ_A, χ_S 의 값을 적고 ⟨χ_A, χ_A⟩ = 1 로 χ₅ = χ_A 가 기약이라 하며, ⟨χ_S, χ_S⟩ = 3, ⟨χ_S, χ₁⟩ = ⟨χ_S, χ₃⟩ = 1 과 Σm_i² = 3 으로 'χ_S = χ₁ + χ₃ + ψ, where ψ is an irreducible character' 를 얻은 뒤 χ₆ = ψ, χ₇ = χ₂χ₆ 로 표를 마친다. 출처의 열의 차례는 1, (12), (123), (12)(34), (1234), (12)(345), (12345) 이고, 이 항목의 열 𝒞₁, …, 𝒞₇ 과는 셋째와 넷째가 바뀌어 있다(출처의 (12)(345) 는 𝒞₆ 의 원소이다). 출처의 χ₁, …, χ₇ 이 차례로 이 항목의 u_{S₅}, sgn, χ, sgn·χ, η, ψ, sgn·ψ 이고 값이 같다. 출처는 앞의 네 지표를 적은 뒤 'We need to find 4 more irreducible characters' 라 하고 일곱 개를 찾아 표를 마친다. 이 항목은 일곱이 전부라는 것을 차원의 제곱의 합으로 본다."
+    note: "출처 13장(pp.63–64)이 이 항목과 같은 길로 표를 만든다. 자명한 표현과 부호 표현에서 시작해 Example 2.16 의 합이 0 인 부분공간을 4차원 기약 표현 χ₃ 으로 쓰고, χ₄ = χ₂χ₃ 의 기약성을 ⟨χ₂χ₃, χ₂χ₃⟩ = 1 로 확인한다. 이어서 χ = χ₃ 의 χ_A, χ_S 의 값을 적고 ⟨χ_A, χ_A⟩ = 1 로 χ₅ = χ_A 가 기약이라 하며, ⟨χ_S, χ_S⟩ = 3, ⟨χ_S, χ₁⟩ = ⟨χ_S, χ₃⟩ = 1 과 Σm_i² = 3 으로 'χ_S = χ₁ + χ₃ + ψ, where ψ is an irreducible character' 를 얻은 뒤 χ₆ = ψ, χ₇ = χ₂χ₆ 로 표를 마친다. 출처의 열의 차례는 1, (12), (123), (12)(34), (1234), (12)(345), (12345) 이고, 이 항목의 열 𝒞₁, …, 𝒞₇ 과는 셋째와 넷째가 바뀌어 있다(출처의 (12)(345) 는 𝒞₆ 의 원소이다). 출처의 χ₁, …, χ₇ 이 차례로 이 항목의 u_{S₅}, sgn, χ, sgn·χ, η, ψ, sgn·ψ 이고 값이 같다. 출처는 자명한 지표, 부호, 4차원 지표의 세 지표를 표에 넣은 뒤 'We need to find 4 more irreducible characters' 라 하고 일곱 개를 찾아 표를 마친다. 이 항목은 일곱이 전부라는 것을 차원의 제곱의 합으로 본다. (1)에서 χ 가 기약이고 χ(σ) = |X^σ| − 1 이라는 것을 이중 추이적 작용으로 얻는 길은 출처 Exercise 12.14(p.61, 순열 표현의 지표가 고정점의 개수이고 공간이 상수함수와 합이 0 인 함수로 나뉜다)와 Exercise 12.15(p.61, 작용이 이중 추이적이면 합이 0 인 부분공간 W₀ 이 기약임을 지표의 내적으로 보이게 한다)와 같은 발상이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "3.8 Character tables, examples, Example 3.15 (pp.41–42)"
     checked: original

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 7.7의 Theorem 7.14(p.36–37)는 C-표현 (ρ, V) 에서 'V ⊗ V = Sym2(V) ⊕ ∧2(V) where each of the subspaces Sym2(V) and ∧2(V) are G-invariant' 를 진술하고, 증명에서 θ(x) = x, θ(x) = −x 인 텐서로 두 부분공간을 정의하며 차원 n(n+1)/2, n(n−1)/2 를 적고 'V ⊗ V = Sym2(V) ⊕ ∧2(V) as G-spaces' 로 끝맺는다. 이 항목의 (1)이 이것이다. Theorem 7.15(p.37)는 두 지표를 χS(g) = ½(χ(g)² + χ(g²)), χA(g) = ½(χ(g)² − χ(g²)) 로 적고 ρ(g) 를 대각화해 고윳값으로 증명한다. 이 항목의 (2)가 그 식이고, 증명은 대각화 대신 대칭 텐서와 교대 텐서의 (7)의 대각합 공식을 P = ρ(g) 에 쓴다. 7.6절 끝(p.35)은 V ⊗ V, Sym^d V, ∧^d(V) 가 표현이 된다고 적는다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "1.10절 Tensor products, Problem 1.49 (d), (e), (f) (p.18); 4.1절 Frobenius-Schur indicator, Theorem 4.4 의 증명 (p.47–48); 3.9절, Example 3.16 (p.42)"
+    loc: "1.10절 Tensor products, Problem 1.49 (d), (e), (f) (p.18); 4.1절 Frobenius-Schur indicator, Theorem 4.4 의 증명 (p.47–48); 3.9절, Example 3.16 (p.42); 3.10절 Problems, Problem 3.17 (b) (p.43)"
     checked: original
-    note: "출처 Problem 1.49 (d)(p.18)는 SⁿV, ∧ⁿV 를 V^{⊗n} 의 몫공간으로 정의하고, (e)는 표수 0 에서 이들을 T = sT, T = −sT 인 텐서의 공간과 동일시하게 하며, (f)는 SⁿA, ∧ⁿA 의 대각합을 고윳값으로 구하게 한다. 이 항목은 몫공간을 쓰지 않고 (e)의 꼴, 곧 대칭 텐서와 교대 텐서의 부분공간으로 둔다. Theorem 4.4 의 증명(p.47–48)은 Tr|S²V(A ⊗ A) = Σ_{i≤j} λ_iλ_j, Tr|Λ²V(A ⊗ A) = Σ_{i<j} λ_iλ_j 에서 둘의 차가 Tr(A²) 임을 보이고 χ_V(g²) = χ_{S²V}(g) − χ_{Λ²V}(g) 로 쓴다. 이 항목의 (2)의 마지막 식이 그것이다. 3.9절 Example 3.16(p.42)의 S₃ 표는 C² ⊗ C² = C₊ ⊕ C₋ ⊕ C² 를 적는데, 반례 'S₃의 2차원 기약 표현의 대칭 제곱은 기약이 아니다' 의 표현과 같은 대상의 텐서곱 제곱이다."
+    note: "출처 Problem 1.49 (d)(p.18)는 SⁿV, ∧ⁿV 를 V^{⊗n} 의 몫공간으로 정의하고, (e)는 표수 0 에서 이들을 T = sT, T = −sT 인 텐서의 공간과 동일시하게 하며, (f)는 SⁿA, ∧ⁿA 의 대각합을 고윳값으로 구하게 한다. 이 항목은 몫공간을 쓰지 않고 (e)의 꼴, 곧 대칭 텐서와 교대 텐서의 부분공간으로 둔다. Theorem 4.4 의 증명(p.47–48)은 Tr|S²V(A ⊗ A) = Σ_{i≤j} λ_iλ_j, Tr|Λ²V(A ⊗ A) = Σ_{i<j} λ_iλ_j 에서 둘의 차가 Tr(A²) 임을 보이고 χ_V(g²) = χ_{S²V}(g) − χ_{Λ²V}(g) 로 쓴다. 이 항목의 (2)의 마지막 식이 그것이다. 3.9절 Example 3.16(p.42)의 S₃ 표는 C² ⊗ C² = C₊ ⊕ C₋ ⊕ C² 를 적는데, 반례 'S₃의 2차원 기약 표현의 대칭 제곱은 기약이 아니다' 의 표현과 같은 대상의 텐서곱 제곱이다. 3.10절 Problem 3.17 (b)(p.43)도 정N각형의 대칭군의 2차원 표현 V 의 V ⊗ V 를 나누라고 하는데, N = 3 이면 같은 대상이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

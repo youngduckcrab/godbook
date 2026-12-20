@@ -13,7 +13,7 @@ sources:
   - ref: etingof-introduction-to-representation-theory
     loc: "3.5절 Orthogonality of characters, Theorem 3.8 과 그 증명 (p.37)"
     checked: original
-    note: "출처 Theorem 3.8(p.37)은 아무 두 표현 V, W 에서 (χ_V, χ_W) = dim Hom_G(W, V) 이고, V, W 가 기약이면 이 값이 V ≅ W 일 때 1, 아닐 때 0 이라고 진술한다. 출처의 (f₁, f₂) 는 둘째 자리에 켤레를 붙이므로 이 사이트의 ⟨f₁, f₂⟩_G 와 같은 식이다. 출처의 V 와 W 를 바꾸어 적으면 이 항목의 (1)의 첫 등식 ι(d) = ⟨χ_W, χ_V⟩_G 이고, (4)가 둘째 문장이다. 출처의 증명은 χ_V(g) 와 χ_W(g) 의 켤레의 곱을 V ⊗ W* 의 지표로 보고, 평균 P = (1/|G|)Σ g 가 불변 벡터로의 사영이라 그 대각합이 dim (V ⊗ W*)^G = dim Hom_G(W, V) 라고 한다. 이 항목은 같은 길을 선형사상 공간 위의 표현의 (2), (3)과 불변 벡터의 공간의 차원의 (1)로 간다."
+    note: "출처 Theorem 3.8(p.37)은 아무 두 표현 V, W 에서 (χ_V, χ_W) = dim Hom_G(W, V) 이고, V, W 가 기약이면 이 값이 V ≅ W 일 때 1, 아닐 때 0 이라고 진술한다. 출처의 (f₁, f₂) 는 둘째 자리에 켤레를 붙이므로 이 사이트의 ⟨f₁, f₂⟩_G 와 같은 식이다. 출처의 V 와 W 를 바꾸어 적으면 이 항목의 (1)의 첫 등식 ι(d) = ⟨χ_W, χ_V⟩_G 이고, (4)가 둘째 문장이다. 출처의 증명은 χ_V(g) 와 χ_W(g) 의 켤레의 곱을 V ⊗ W* 의 지표로 보고, 평균 P = (1/|G|)Σ g 가 불변 벡터로의 사영이라 그 대각합이 dim (V ⊗ W*)^G = dim Hom_G(W, V) 라고 한다. 이 항목은 같은 길을 선형사상 공간 위의 표현의 (2), (3)과 불변 벡터의 공간의 차원의 (1)로 간다. 같은 증명의 dim Hom_G(C, V ⊗ W*) = dim (V ⊗ W*)^G 는 자명한 표현에서 나가는 얽힘 사상의 공간을 불변 벡터의 공간으로 읽는 것이고, 예시 '자명한 1차원 표현에서 나가는 얽힘 사상'과 같은 발상이다."
   - ref: singh-representation-theory-of-finite-groups
     loc: "2장 Representation of a Group, Example 2.16 (p.14); 19장 Fröbenius Reciprocity, Exercise 19.3 (1) (p.88)"
     checked: original

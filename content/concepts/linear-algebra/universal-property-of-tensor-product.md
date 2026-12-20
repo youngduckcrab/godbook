@@ -11,9 +11,9 @@ requires: [function, function-composition, inverse-function, field, vector-space
 proof: full
 sources:
   - ref: treil-linear-algebra-done-wrong
-    loc: "8장 Dual spaces and tensors, 5.2.1 Lifting a multilinear function to a linear transformation on the tensor product 의 Proposition 5.4, 그 뒤 Remark 와 증명(p.242–243), 5.2.2 Dual of a tensor product(p.243)"
+    loc: "8장 Dual spaces and tensors, 5.2.1 Lifting a multilinear function to a linear transformation on the tensor product 의 Proposition 5.4, 그 뒤 Remark 와 증명(p.242–243), 5.2.2 Dual of a tensor product(p.243); 7장 Bilinear and quadratic forms, Exercises 1.2(p.199)"
     checked: original
-    note: "출처 Proposition 5.4 는 모든 다중선형 함수 F 에 대하여 F(v₁, …, v_p) = T v₁ ⊗ … ⊗ v_p 인 선형사상 T 가 하나뿐으로 있다고 진술하고, 그 뒤 Remark 는 거꾸로 선형사상 T 에서 만든 F 가 다중선형이라고 한다. 이 항목의 (1)과 (2)가 p = 2 인 경우이다. 출처의 증명은 기저 (5.5) 위에서 T 를 정하고 '선형으로 늘린' 뒤 좌표 전개로 (5.6)을 확인한다. 이 항목은 T 를 계수의 식 Σ B(b_i^∨, c_j^∨) β(b_i, c_j) 로 바로 정해 같은 확인을 한다. 출처의 증명은 (5.6)을 확인하는 데서 끝나고 유일성을 다루는 문장이 없다. 이 항목은 유일성을 (4)로 따로 진술해 증명한다. 5.2.2 는 Proposition 5.4 와 Remark 로 다중선형 범함수와 텐서곱 위의 선형 범함수 사이에 '자연스러운 일대일 대응' 이 있다고 하는데, 이 항목의 (3)에서 U = F 로 둔 경우이다. 이 항목의 (3)은 그 대응이 선형이라는 것까지 진술한다."
+    note: "출처 Proposition 5.4 는 모든 다중선형 함수 F 에 대하여 F(v₁, …, v_p) = T v₁ ⊗ … ⊗ v_p 인 선형사상 T 가 하나뿐으로 있다고 진술하고, 그 뒤 Remark 는 거꾸로 선형사상 T 에서 만든 F 가 다중선형이라고 한다. 이 항목의 (1)과 (2)가 p = 2 인 경우이다. 출처의 증명은 기저 (5.5) 위에서 T 를 정하고 '선형으로 늘린' 뒤 좌표 전개로 (5.6)을 확인한다. 이 항목은 T 를 계수의 식 Σ B(b_i^∨, c_j^∨) β(b_i, c_j) 로 바로 정해 같은 확인을 한다. 출처의 증명은 (5.6)을 확인하는 데서 끝나고 유일성을 다루는 문장이 없다. 이 항목은 유일성을 (4)로 따로 진술해 증명한다. 5.2.2 는 Proposition 5.4 와 Remark 로 다중선형 범함수와 텐서곱 위의 선형 범함수 사이에 '자연스러운 일대일 대응' 이 있다고 하는데, 이 항목의 (3)에서 U = F 로 둔 경우이다. 이 항목의 (3)은 그 대응이 선형이라는 것까지 진술한다. 7장 Exercises 1.2(p.199)의 ℝ² 위의 쌍선형 형식 L(x, y) = det[x, y] 는 예시 'ℚ² 위의 넓이 꼴 쌍선형 범함수'의 β(x, y) = x₁y₂ − x₂y₁ 과 같은 식이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "1.10절 Tensor products, Problem 1.49 (a)(p.18)"
     checked: original

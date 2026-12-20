@@ -11,13 +11,13 @@ requires: [group, external-direct-product, finite-set, cartesian-product, inject
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "12장 Examples, 12.3 Characters of Direct Product, Proposition 12.18 (p.61–62), Exercise 12.19, Exercise 12.20 (p.62)"
+    loc: "12장 Examples, 12.3 Characters of Direct Product, Proposition 12.18 (p.61–62), Exercise 12.19, Exercise 12.20 (p.62); 7.7 Decomposition of the Representation V ⊗ V (p.35–36); 19장 Fröbenius Reciprocity, Example 19.4 (p.88–89)"
     checked: original
-    note: "출처 Proposition 12.18(p.61)은 ρ, ρ′ 이 G, G′ 의 기약 표현이면 ρ ⊗ ρ′ 이 G × G′ 의 기약 표현이라고 진술하고, ⟨χχ′, χχ′⟩ 을 G 위의 합과 G′ 위의 합의 곱으로 나눠 ⟨χ, χ⟩⟨χ′, χ′⟩ = 1 로 증명한다. 이 항목의 (1)과 (2)가 이것이다. 이어서(p.62) ρ_i ⊗ ρ′_j 가 기약 표현이라고 적고, 아벨군은 순환군의 곱이므로 'This section gives a complete method to writing down all representations for an Abelian group explicitly' 라고 적는다. (3)의 '이것이 기약 지표 전체이고 서로 다르다' 는 진술과 증명을 출처 Singh 에서 'all irreducible', 'direct product', 'G × H' 로 찾고 12장의 연습문제(12.1–12.20)를 읽었으나 찾지 못했다. Exercise 12.19 는 원소가 25 개 이하인 아벨군의 지표표를 구하게 하고, Exercise 12.20 은 반직곱에서는 Proposition 12.18 이 성립하지 않을 수 있음을 이면체군으로 보이게 한다."
+    note: "출처 Proposition 12.18(p.61)은 ρ, ρ′ 이 G, G′ 의 기약 표현이면 ρ ⊗ ρ′ 이 G × G′ 의 기약 표현이라고 진술하고, ⟨χχ′, χχ′⟩ 을 G 위의 합과 G′ 위의 합의 곱으로 나눠 ⟨χ, χ⟩⟨χ′, χ′⟩ = 1 로 증명한다. 이 항목의 (1)과 (2)가 이것이다. 이어서(p.62) ρ_i ⊗ ρ′_j 가 기약 표현이라고 적고, 아벨군은 순환군의 곱이므로 'This section gives a complete method to writing down all representations for an Abelian group explicitly' 라고 적는다. (3)의 '이것이 기약 지표 전체이고 서로 다르다' 는 진술과 증명을 출처 Singh 에서 'all irreducible', 'every irreducible', 'direct product', 'G × G′' 로 찾고 12장의 연습문제(12.1–12.20)를 읽었으나 찾지 못했다. Exercise 12.19 는 원소가 25 개 이하인 아벨군의 지표표를 구하게 하고, Exercise 12.20 은 반직곱에서는 Proposition 12.18 이 성립하지 않을 수 있음을 이면체군으로 보이게 한다. 예시 '$\\mathbb{Z}_2 \\times \\mathbb{Z}_2$의 기약 지표' 의 표는 출처 Example 19.4(p.89)의 클라인 4원군 V₄ = {e, a, b, c} 의 지표표와 같은 대상이고, a, b, c 를 x₁₀, x₀₁, x₁₁ 에 맞추면 네 행의 값이 같다. 반례 '대각으로 끌어올리면 기약이 아니게 되는 외부 텐서곱' 은 출처 7.7절(p.36)이 같은 군의 두 기약 표현의 텐서곱이 기약이 아닐 수 있다고 적는 것과 같은 내용이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.6절 Representations of products, Theorem 4.25 (p.54); 2.6절의 Theorem 2.26 (p.31)"
+    loc: "4.6절 Representations of products, Theorem 4.25 (p.54); 2.10절 Representations of tensor products, Theorem 2.26 (p.31–32); 3.9절 Computing tensor product multiplicities using character tables, Example 3.16 (p.42)"
     checked: original
-    note: "출처 Theorem 4.25(p.54)는 G × H 의 기약 표현이 G 와 H 의 기약 표현 V_i, W_j 로 만든 V_i ⊗ W_j 라고 진술하고, 증명은 'This follows from Theorem 2.26' 한 줄이다. Theorem 2.26(p.31)은 두 대수 A, B 의 텐서곱 A ⊗ B 의 유한차원 기약 표현이 V ⊗ W 꼴이고 V, W 가 하나로 정해진다는 정리이다. 출처는 체 k 를 따로 말하지 않으면 대수적으로 닫힌 체로 둔다(1.1절의 약속). 이 항목의 (2), (3)이 ℂ 위에서 이 진술이다. 이 항목은 대수의 텐서곱을 쓰지 않고 (1)의 내적의 곱과 정칙 표현의 분해의 차원 셈으로 증명한다."
+    note: "출처 Theorem 4.25(p.54)는 G × H 의 기약 표현이 G 와 H 의 기약 표현 V_i, W_j 로 만든 V_i ⊗ W_j 라고 진술하고, 증명은 'This follows from Theorem 2.26' 한 줄이다. Theorem 2.26(p.31)은 두 대수 A, B 의 유한차원 기약 표현 V, W 에 대하여 (i) V ⊗ W 가 A ⊗ B 의 기약 표현이고 (ii) A ⊗ B 의 유한차원 기약 표현은 모두 이 꼴이며 V, W 가 하나로 정해진다는 정리이다. 출처는 체 k 를 따로 말하지 않으면 대수적으로 닫힌 체로 두고(1.2절 첫머리의 약속), Theorem 4.25 는 k 의 표수를 'of any characteristic' 이라 적는다. 이 항목의 (2), (3)이 ℂ 위에서 이 진술이다. 이 항목은 대수의 텐서곱을 쓰지 않고 (1)의 내적의 곱과 정칙 표현의 분해의 차원 셈으로 증명한다. 반례 '대각으로 끌어올리면 기약이 아니게 되는 외부 텐서곱' 의 S₃ 의 텐서곱은 출처 Example 3.16(p.42)의 S₃ 의 표가 C² ⊗ C² = C₊ ⊕ C₋ ⊕ C² 로 적는 것과 같은 대상이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

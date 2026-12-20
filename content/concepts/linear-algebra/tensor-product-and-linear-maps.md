@@ -11,9 +11,9 @@ requires: [function, function-composition, inverse-function, field, vector-space
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "1.10절 Tensor products, Problem 1.49 (c)(p.18); 3.5절 Orthogonality of characters, Theorem 3.8 의 증명(p.37)"
+    loc: "1.10절 Tensor products, Definition 1.48 뒤 문단과 텐서의 형을 말하는 문단(p.17), Problem 1.49 (c)(p.18); 3.5절 Orthogonality of characters, Theorem 3.8 의 증명(p.37)"
     checked: original
-    note: "출처 Problem 1.49 (c)는 V 가 유한차원일 때 자연스러운 동형사상 V* ⊗ W → Hom(V, W) 를 만들라는 문제이고, '자연스러운'은 기저를 고르지 않고 정의한다는 뜻이라고 적는다. 이 항목의 (1)이 그 동형사상 κ_{V,W} 이고, 보편 성질로 기저 없이 정의한 뒤 기저는 동형임을 보일 때만 쓴다. Theorem 3.8 의 증명은 (χ_V, χ_W) 를 χ_V(g)χ_{W*}(g) = χ_{V⊗W*}(g) 의 평균으로 고쳐 쓰고, 끝에서 dim(V ⊗ W*)^G = dim Hom_G(W, V) 라고 적는다. 이 마지막 등식은 V ⊗ W* 와 Hom(W, V) 의 대응을 쓰는데, 이 항목의 κ_{W,V} 는 W^∨ ⊗ V 에서 출발하므로 (2)의 자리 바꾸기를 거친 것과 같다."
+    note: "출처 Problem 1.49 (c)는 V 가 유한차원일 때 자연스러운 동형사상 V* ⊗ W → Hom(V, W) 를 만들라는 문제이고, '자연스러운'은 기저를 고르지 않고 정의한다는 뜻이라고 적는다. 이 항목의 (1)이 그 동형사상 κ_{V,W} 이고, 보편 성질로 기저 없이 정의한 뒤 기저는 동형임을 보일 때만 쓴다. Theorem 3.8 의 증명은 (χ_V, χ_W) 를 χ_V(g)χ_{W*}(g) = χ_{V⊗W*}(g) 의 평균으로 고쳐 쓰고, 끝에서 dim(V ⊗ W*)^G = dim Hom_G(W, V) 라고 적는다. 이 마지막 등식은 V ⊗ W* 와 Hom(W, V) 의 대응을 쓰는데, 이 항목의 κ_{W,V} 는 W^∨ ⊗ V 에서 출발하므로 (2)의 자리 바꾸기를 거친 것과 같다. 1.10절(p.17)은 V ⊗ V* 꼴인 (1, 1) 형 텐서를 'linear operators' 라 부르는데, κ_{V,V} 가 이 대응을 기저 없이 준 것이다. 같은 쪽의 'in general, there are elements of V ⊗ W which are not pure tensors' 를 반례 'ℚ² 의 항등사상은 순수 텐서에 대응하지 않는다'가 κ 를 거쳐 ℚ² 에서 본 것이다."
   - ref: treil-linear-algebra-done-wrong
     loc: "8장 Dual spaces and tensors, 5.3.1 Linear transformations as tensors 의 Proposition 5.5 와 그 증명, 뒤의 Remark(p.244–245)"
     checked: original

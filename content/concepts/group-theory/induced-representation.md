@@ -11,9 +11,9 @@ requires: [function, cartesian-product, finite-set, group, group-basic-propertie
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "18장 Character of the Induced Representation, 18.2 Induced Representations via Invariant-functions, Exercise 18.7, Warning (p.85–86); 17장 Induced Representation, Definition 17.1 (p.79)"
+    loc: "18장 Character of the Induced Representation, 18.2 Induced Representations via Invariant-functions, Exercise 18.7, Warning (p.85–86); 17장 Induced Representation, Definition 17.1 (p.79), Example 17.4 (p.80–81)"
     checked: original
-    note: "출처 18.2절(p.85)은 V = {f : G → W | f(xh⁻¹) = hf(x)} 에 (gf)(x) = f(g⁻¹x) 로 G 를 작용시킨다. 조건의 h 를 h⁻¹ 로 바꾸면 이 항목의 조건 f(xh) = σ(h)⁻¹f(x) 와 같다. Exercise 18.7 의 (1)은 gf ∈ V 를 한 줄 계산으로 보이고, (2)는 f 가 잉여류의 대표 s_1, …, s_r 에서의 값으로 정해진다고 적으며, (3)은 dim V = r·dim(W) 를, (4)는 이 V 가 Definition 17.1(p.79)의 유도 표현과 동형이라는 것을 보이게 한다. 이 항목의 (1), (2)가 (1)과 그 나머지 확인(선형성, 준동형)이고, 이 항목은 대표를 고르지 않는다. 같은 쪽의 Warning(p.86)은 왼쪽 H-불변 함수를 쓰면 G 를 오른쪽에서 작용시켜야 한다고 적는다. Definition 17.1 은 G 의 표현 V 안의 H-부분표현 W 에 대하여 V 가 잉여류의 대표 g 에 대한 gW 들의 직합일 때 V 를 W 에서 유도되었다고 부른다. 이 항목은 그 정의를 쓰지 않는다."
+    note: "출처 18.2절(p.85)은 V = {f : G → W | f(xh⁻¹) = hf(x)} 에 (gf)(x) = f(g⁻¹x) 로 G 를 작용시킨다. 조건의 h 를 h⁻¹ 로 바꾸면 이 항목의 조건 f(xh) = σ(h)⁻¹f(x) 와 같다. Exercise 18.7 의 (1)은 gf ∈ V 를 한 줄 계산으로 보이고, (2)는 f 가 잉여류의 대표 s_1, …, s_r 에서의 값으로 정해진다고 적으며, (3)은 dim V = r·dim(W) 를, (4)는 이 V 가 Definition 17.1(p.79)의 유도 표현과 동형이라는 것을 보이게 한다. 이 항목의 (1), (2)가 (1)과 그 나머지 확인(선형성, 준동형)이고, 이 항목은 대표를 고르지 않는다. 같은 쪽의 Warning(p.86)은 왼쪽 H-불변 함수를 쓰면 G 를 오른쪽에서 작용시켜야 한다고 적는다. Definition 17.1 은 G 의 표현 V 안의 H-부분표현 W 에 대하여 V 가 잉여류의 대표 g 에 대한 gW 들의 직합일 때 V 를 W 에서 유도되었다고 부른다. 이 항목은 그 정의를 쓰지 않는다. 예시 'H = {e} 이고 W = ℂ¹ 일 때' 는 Example 17.4(p.80–81)가 자명한 부분군의 1차원 표현에서 유도한 표현이 정칙 표현이라고 적는 것과 같은 대상이고, 반례 '오른쪽에서 옮기면 공간을 벗어나는 예' 는 Warning(p.86)과 같은 발상이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.8절 Induced Representations, Definition 4.28, Remark 4.29 (p.54–55)"
     checked: original

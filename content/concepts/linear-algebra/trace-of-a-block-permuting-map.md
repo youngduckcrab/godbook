@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Theorem 4.32 의 증명(p.55–56)은 유도 표현을 오른쪽 잉여류 σ 마다의 부분공간 V_σ 의 직합으로 쓰고, χ(g) 를 'the trace of the diagonal block of ρ(g) corresponding to V_σ' 의 합으로 나눈 뒤 'χ_σ(g) = 0 if σ ≠ σg' 라고 적는다. 이 항목의 (3)은 그 셈을 유한집합을 첨수로 하는 내부 직합과 조각을 옮기는 아무 선형사상으로 떼어 낸 것이고, 증명은 기저와 행렬 대신 성분 사상 P_i 와 대각합의 성질로 한다."
   - ref: singh-representation-theory-of-finite-groups
-    loc: "17장 Induced Representation, Proposition 17.2 (4)와 증명 (p.79–80); 18장 Character of the Induced Representation, Theorem 18.1 의 증명 (p.83)"
+    loc: "17장 Induced Representation, Proposition 17.2 (4)와 증명 (p.79–80); 18장 Character of the Induced Representation, Theorem 18.1 의 증명 (p.83); 11장 Exercise 11.21 의 힌트 (p.52); 12장 Exercise 12.14 (p.61)"
     checked: original
-    note: "출처 Theorem 18.1 의 증명(p.83)은 V = s_1W ⊕ ⋯ ⊕ s_rW 의 기저로 행렬을 쓰고 'When g.s_iW ≠ s_iW it contributes 0 to the trace.' 라고 적어, 제자리에 있는 조각의 대각합만 더한다. 이 항목의 (3)이 이 셈이다. Proposition 17.2 의 (4)(p.80)는 dim V = |G/H| dim W 를 진술하고 증명은 조각마다의 기저를 이어 붙인다. 이 항목의 (2)의 차원 등식은 같은 셈을 아무 내부 직합에 쓴 것이다."
+    note: "출처 Theorem 18.1 의 증명(p.83)은 V = s_1W ⊕ ⋯ ⊕ s_rW 의 기저로 행렬을 쓰고 'When g.s_iW ≠ s_iW it contributes 0 to the trace.' 라고 적어, 제자리에 있는 조각의 대각합만 더한다. 이 항목의 (3)이 이 셈이다. Proposition 17.2 의 (4)(p.80)는 dim V = |G/H| dim W 를 진술하고 증명은 조각마다의 기저를 이어 붙인다. 이 항목의 (2)의 차원 등식은 같은 셈을 아무 내부 직합에 쓴 것이다. 예시 '자리를 옮기는 사상의 대각합' 의 결론, 곧 치환이 좌표를 옮기는 사상의 대각합이 고정점의 개수라는 것은 출처 Exercise 11.21 의 힌트(p.52)의 'the trace of a permutation matrix is the number of fixed points' 와 Exercise 12.14 의 (2)(p.61)와 같은 내용이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"
