@@ -17,7 +17,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "22장 Finite Fields, 22.2절 Polynomial Codes 의 BCH Codes 소절, 정의 문단, p.287"
     checked: original
-    note: "출처의 BCH 부호의 정의는 ℤ₂ 위에서만 하고, 이 사이트의 BCH 부호 항목이 그것을 아무 유한체로 넓혔다. 이 항목은 그 넓힌 정의에서 E = F 인 경우이다. 출처에서 Reed, Solomon, MDS, Singleton 으로 찾으면 8장 Algebraic Coding Theory 의 머리 문단(p.98)에 나오는 Reed-Muller (32, 6)-block codes 와, 다른 장의 참고문헌에 나오는 저자 이름 Solomon 만 나온다."
+    note: "출처의 BCH 부호의 정의는 ℤ₂ 위에서만 하고, 이 사이트의 BCH 부호 항목이 그것을 아무 유한체로 넓혔다. 이 항목은 그 넓힌 정의에서 E = F 인 경우이다. 출처에서 Reed, Solomon, MDS, Singleton 으로 찾으면 8장 Algebraic Coding Theory 8.1절 끝의 Historical Note(p.98)에 나오는 Reed-Muller (32, 6)-block codes 와, 다른 장의 참고문헌에 나오는 저자 이름 Solomon 만 나온다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

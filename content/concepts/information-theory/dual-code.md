@@ -13,7 +13,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "8.6절 Exercise 25, p.112; 8.2절 Example 8.20, p.100"
     checked: original
-    note: "출처 Exercise 25 는 이진 (n, k)-선형 부호 C 의 dual 또는 orthogonal code 를 C^⊥ = {x ∈ ℤ₂ⁿ : x · y = 0 for all y ∈ C} 로 정의하고, (a) 주어진 행렬로 정한 선형 부호의 C^⊥ 를 구하고, (b) C^⊥ 가 (n, n − k)-선형 부호임을 보이고, (c) C 와 C^⊥ 의 standard generator matrix 와 parity-check matrix 를 구하고 일반적으로 어떻게 되는지 추측해 증명하라고 한다. 이 항목은 이것을 아무 유한체 위로 넓혀 (1), (3)으로 진술하고 증명한다. 이름은 '쌍대 부호' 만 쓴다. (3)의 증명은 생성 행렬 G 로 C^⊥ 를 T_{Gᵀ} 의 핵으로 적고, 체 위의 행렬과 전치의 계수의 (2)의 (ii)를 쓴다. (4)의 (C^⊥)^⊥ = C 와 (6)의 자기 쌍대 부호는 출처 8장에 없고, 8.6절의 연습문제 1–26 을 처음부터 읽었고, 검색어 'dual', 'orthogonal', '⊥', 'self-dual' 로 8장 전체를 찾았을 때 나온 것은 Exercise 25 뿐이었다. 예시 '부호어가 넷인 이진 선형 부호의 쌍대 부호' 의 C 는 Example 8.20 의 행렬 H 의 null space 이다."
+    note: "출처 Exercise 25 는 이진 (n, k)-선형 부호 C 의 dual 또는 orthogonal code 를 C^⊥ = {x ∈ ℤ₂ⁿ : x · y = 0 for all y ∈ C} 로 정의하고, (a) 주어진 행렬로 정한 선형 부호의 C^⊥ 를 구하고, (b) C^⊥ 가 (n, n − k)-선형 부호임을 보이고, (c) C 와 C^⊥ 의 standard generator matrix 와 parity-check matrix 를 구하고 일반적으로 어떻게 되는지 추측해 증명하라고 한다. 이 항목은 이것을 아무 유한체 위로 넓혀 (1), (3)으로 진술하고 증명한다. 이름은 '쌍대 부호' 만 쓴다. (3)의 증명은 생성 행렬 G 로 C^⊥ 를 T_{Gᵀ} 의 핵으로 적고, 체 위의 행렬과 전치의 계수의 (2)의 (ii)를 쓴다. (4)의 (C^⊥)^⊥ = C 와 (6)의 자기 쌍대 부호는 출처 8장에 없고, 8.6절의 연습문제 1–26 을 처음부터 읽었고, 검색어 'dual', 'orthogonal', '⊥', 'self-dual' 로 8장 전체를 찾았을 때 나온 것은 Exercise 25 뿐이었다. 예시 '부호어가 넷인 이진 선형 부호의 쌍대 부호' 의 C 는 Example 8.20 의 행렬 H 의 null space 이고, 그 예시의 C^⊥ 는 H 의 세 행이 생성하는 부호이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

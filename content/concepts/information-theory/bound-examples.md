@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "Table 8.5 는 반복 부호 {000, 111} 에서 길이 3 인 이진 단어 여덟 개가 두 부호어 가운데 꼭 하나와 거리가 1 이하라는 것을 보이고, 이것은 (1)의 (i)에서 t = 1 인 경우이다. Table 8.12 는 첫 세 비트가 정보이고 넷째 비트가 짝수 패리티 검사 비트인 4비트 부호어 여덟 개의 거리를 적어 최소 거리가 2 라고 하며, 이 부호는 (2)의 U_n 에서 F = ℤ₂, n = 4 인 경우이다. Example 8.14 의 블록 부호 {00000, 00111, 11100, 11011} 과 그 거리표 Table 8.15 가 (3)의 선형 부호와 같다."
   - ref: huber-coding-theory-algebraic-combinatorics
-    loc: "1.2절 Background, Theorem 1.1 과 그 뒤 문단, p.3"
+    loc: "1.2절 Background, Theorem 1.1 과 그 뒤 문단, p.3; 1.3.2절 Example 1.8, p.12"
     checked: original
-    note: "출처의 구 채우기 한계와 그 등호로 정한 완전 부호(p.3)가 (1)–(4)에서 쓰는 판정과 같은 꼴이다."
+    note: "출처의 구 채우기 한계와 그 등호로 정한 완전 부호(p.3)가 (1)–(4)에서 쓰는 판정과 같은 꼴이다. Example 1.8(12쪽)의 이진 [7, 4, 3] Hamming code 는 부호어가 2⁴ = 16 개여서 (5)의 (i)의 해밍 한계 |C| ≤ 16 에 이르고, 출처는 그 부호를 'a perfect single-error-correcting code' 라 적는다."
   - ref: borges-rifa-zinoviev-mds-completely-regular
-    loc: "2.2 Properties of completely regular and Hamming codes, p.8; 3. Trivial MDS codes, p.10"
+    loc: "2.2 Properties of completely regular and Hamming codes, p.8; 3. Trivial MDS codes 와 Example 14, p.10; 4.3 MDS codes with length n ≤ q ≤ 5, Theorem 23 (iv) 와 그 증명, p.15–16"
     checked: original
-    note: "출처 10쪽은 반복 부호 [n, 1, n]_q 를 MDS 부호로 들고, q = 2 이면 packing radius e = ⌊(n − 1)/2⌋ 와 covering radius ρ = ⌊n/2⌋ 를 비교해 'CR is a perfect code if n is odd' 이고 n 이 짝수이면 그렇지 않다(quasi-perfect)고 적는다. 이것은 (1)의 (i), (ii), (iv)와 같은 결론이다. 같은 쪽은 쌍대 부호 [n, n − 1, 2]_q 를 드는데 이것이 (2)의 U_n 과 같은 매개변수이다. 8쪽의 'The only self-dual perfect code is the ternary Hamming [4, 2, 3]_3 code' 와 해밍 부호가 m = 2 일 때 MDS 라는 문장이 (4)와 같은 대상이다."
+    note: "출처 10쪽은 반복 부호 [n, 1, n]_q 를 MDS 부호로 들고, q = 2 이면 packing radius e = ⌊(n − 1)/2⌋ 와 covering radius ρ = ⌊n/2⌋ 를 비교해 'CR is a perfect code if n is odd' 이고 n 이 짝수이면 그렇지 않다(quasi-perfect)고 적는다. 이것은 (1)의 (i), (ii), (iv)와 같은 결론이다. 같은 쪽은 q > 2, n > 2 이면 covering radius 가 ρ = n − ⌈n/q⌉ 이라고 적고(4번 문헌의 Thm. 1 을 가리킨다), 이것을 packing radius ⌊(n − 1)/2⌋ 와 견주면 (1)의 (iii)에서 n ≥ 3 인 경우와 같은 결론이 나온다. Example 14 는 원소가 셋인 체 위의 길이 4 인 반복 부호 {0000, 1111, 2222} 를 다루는데, 반례 '원소가 셋인 체 위의 길이 3인 반복 부호' 와 같은 체 위의 반복 부호이다. 같은 쪽은 쌍대 부호 [n, n − 1, 2]_q 를 드는데 이것이 (2)의 U_n 과 같은 매개변수이다. 8쪽의 'The only self-dual perfect code is the ternary Hamming [4, 2, 3]_3 code' 와 해밍 부호가 m = 2 일 때 MDS 라는 문장이 (4)와 같은 대상이다. Theorem 23 (iv)(15–16쪽)의 [4, 2, 3]_5 부호는 부호어가 5² = 25 개여서 (5)의 (ii)의 싱글턴 한계 |C| ≤ 25 에 이른다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

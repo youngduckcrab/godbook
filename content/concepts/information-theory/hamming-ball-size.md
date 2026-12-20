@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Theorem 8.7 의 증명은 이진 n-튜플을 보낼 때 정확히 k 자리에서 오류가 나는 경우를 세며 'The number of possible error patterns with exactly k errors occurring is equal to' n!/(k!(n − k)!) 라고 적는다. 이진에서 오류가 난 자리의 집합이 받은 단어를 정하므로, 이것은 이 항목의 (1)에서 q = 2 인 경우와 같은 셈이다. Table 8.5 는 길이 3 인 이진 단어 여덟 개마다 000 과 111 까지의 거리를 적는다. 표에서 000 까지의 거리가 1 이하인 단어는 000, 001, 010, 100 의 넷이고, 이것은 (4)의 1 + n(q − 1) 에서 n = 3, q = 2 인 경우이다. 출처는 거리가 t 이하인 단어 전체의 집합에 이름을 붙이지 않고 그 원소의 개수를 진술하지 않는다(책 전체에서 'sphere', 'ball', 'radius', 'packing' 을 찾았고 8장과 22장의 연습문제를 읽었다. 'sphere' 와 'packing' 은 참고문헌 제목에만 있고 'radius' 는 21장의 원에만 있다). 이 항목은 Theorem 8.7 이 증명 없이 쓰는 셈(오류의 자리를 고르는 방법의 수)을 아무 유한체에서 섬유로 나누어 세기로 증명하고, 0 이 아닌 값을 놓는 (q − 1)^i 가지를 함께 센다."
   - ref: huber-coding-theory-algebraic-combinatorics
-    loc: "1.2절 Background, S_e(x) 의 정의와 Theorem 1.1, p.3"
+    loc: "1.2절 Background, S_e(x) 의 정의와 Theorem 1.1, p.3; 1.3.3절 Perfect codes and designs 의 Example 1.12, p.14; 1.7절 Exercises 의 (7)과 그 풀이, p.25–26"
     checked: original
-    note: "출처는 1.2절에서 부호어 x 를 중심으로 하는 반지름 e 인 'sphere (or ball)' S_e(x) := {y ∈ F^n | d(x, y) ≤ e} 를 정의한다. 이것은 이 항목의 해밍 공에서 중심을 부호어로 둔 것과 같은 집합이다. 출처는 'Counting the number of codewords in a sphere of radius e yields to the subsequent sphere packing (or Hamming) Bound' 라고 적고 Theorem 1.1 의 왼쪽에 합 Σ_{i=0}^{e} C(n, i)(q − 1)^i 을 쓴다. 그 셈 자체는 증명 없이 쓰이고, 이 항목의 (2)가 그 셈이다."
+    note: "출처는 1.2절에서 부호어 x 를 중심으로 하는 반지름 e 인 'sphere (or ball)' S_e(x) := {y ∈ F^n | d(x, y) ≤ e} 를 정의한다. 이것은 이 항목의 해밍 공에서 중심을 부호어로 둔 것과 같은 집합이다. 출처는 'Counting the number of codewords in a sphere of radius e yields to the subsequent sphere packing (or Hamming) Bound' 라고 적고 Theorem 1.1 의 왼쪽에 합 Σ_{i=0}^{e} C(n, i)(q − 1)^i 을 쓴다. 그 셈 자체는 증명 없이 쓰이고, 이 항목의 (2)가 그 셈이다. 1.7절 Exercises (7)은 Theorem 1.1 의 증명을 연습문제로 두고, 그 풀이(26쪽)도 그 합이 'counts the number of words in a sphere of radius e' 라고만 적는다. Example 1.12(14쪽)는 S_1(x) = 1 + n(q − 1) = q^m 이라고 적는데(출처는 집합과 그 원소의 개수를 같은 기호로 쓴다), 이것이 (4)의 반지름 1 인 경우이고, 예시 '길이 7인 이진 단어의 해밍 공' 의 반지름 1 인 해밍 공의 원소 8 개는 그 식에서 q = 2, m = 3 인 경우이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

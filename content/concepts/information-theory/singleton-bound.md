@@ -13,7 +13,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "8.1절 Block Codes 소절, Example 8.14 와 Table 8.15, p.98"
     checked: original
-    note: "출처는 싱글턴 한계를 진술하지 않는다(책 전체에서 'Singleton', 'projection', 'maximum distance', 'MDS', 'puncture' 를 찾았고 모두 0 건이다. 8장과 22장의 연습문제를 읽었다). Example 8.14 의 이진 블록 부호 {00000, 00111, 11100, 11011} 은 Table 8.15 에 따라 최소 거리가 3 이고, 이 항목의 (1)에서 n = 5, d = 3 이면 n − d + 1 = 3 이므로 부호어가 2³ = 8 개 이하여야 한다. 그 부호의 부호어 넷은 처음 세 자리 000, 001, 111, 110 이 서로 다르다. 이 항목의 증명(아무 n − d + 1 개의 자리로 제한하는 함수가 단사)은 이 사이트가 쓴 것이다."
+    note: "출처는 싱글턴 한계를 진술하지 않는다(책 전체에서 'Singleton', 'projection', 'maximum distance', 'MDS', 'puncture' 를 찾았고 모두 0 건이다. 8장과 22장의 연습문제를 읽었다). Example 8.14 의 이진 블록 부호 {00000, 00111, 11100, 11011} 은 Table 8.15 에 따라 최소 거리가 3 이고, 이 항목의 (1)에서 n = 5, d = 3 이면 n − d + 1 = 3 이므로 부호어가 2³ = 8 개 이하여야 한다. 그 부호의 부호어 넷은 처음 세 자리 000, 001, 111, 110 이 서로 다르다. 반례 '선형 부호의 최소 거리는 n − k + 1 보다 작을 수 있다' 의 C 가 이 블록 부호이고, 확인 질문 '길이 5인 이진 블록 부호의 최소 거리가 3이면 부호어는 많아야 몇 개인가? 해밍 한계와 비교하라.' 도 이 블록 부호와 같은 길이와 최소 거리를 다룬다. 이 항목의 증명(아무 n − d + 1 개의 자리로 제한하는 함수가 단사)은 이 사이트가 쓴 것이다."
   - ref: borges-rifa-zinoviev-mds-completely-regular
     loc: "1. Introduction, 식 (2), p.3"
     checked: original

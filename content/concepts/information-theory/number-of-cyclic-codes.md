@@ -13,7 +13,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "22.2절 Polynomial Codes, Theorem 22.16 뒤의 문단, p.284; 22.4절 Exercise 9, p.289"
     checked: original
-    note: "출처는 Theorem 22.16 뒤에서 'knowing the ideals of Rn is equivalent to knowing the linear cyclic codes in ℤ₂ⁿ' 라 하고, R_n 의 아이디얼 C 마다 xⁿ − 1 을 나누는 모닉 다항식 g 가 하나 있어 C = ⟨g(t)⟩ 라고 적는다. Exercise 9 는 길이 6, 7, 8, 10 인 (이진) 순환 부호의 개수를 구하라 한다. 이 항목의 (1)은 그 대응을 순환 부호와 모닉 약수 사이의 전단사로 진술하고, (2)와 (3)은 Exercise 9 의 셈을 일반으로 한 것이다. 확인 질문 '길이 6인 이진 순환 부호는 몇 개인가?' 는 Exercise 9 의 n = 6 경우이다."
+    note: "출처는 Theorem 22.16 뒤에서 'knowing the ideals of Rn is equivalent to knowing the linear cyclic codes in ℤ₂ⁿ' 라 하고, R_n 의 아이디얼 C 마다 xⁿ − 1 을 나누는 모닉 다항식 g 가 하나 있어 C = ⟨g(t)⟩ 라고 적는다. Exercise 9 는 길이 6, 7, 8, 10 인 (이진) 순환 부호의 개수를 구하라 한다. 이 항목의 (1)은 그 대응을 순환 부호와 모닉 약수 사이의 전단사로 진술하고, (2)와 (3)은 Exercise 9 의 셈을 일반으로 한 것이다. 확인 질문 '길이 $6$인 이진 순환 부호는 몇 개인가?' 는 Exercise 9 의 n = 6 경우이고, 예시 '길이 4인 이진 순환 부호 다섯'은 Exercise 9 의 셈을 n = 4 에 한 것이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

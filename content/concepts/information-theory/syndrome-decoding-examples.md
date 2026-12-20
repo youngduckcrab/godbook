@@ -13,7 +13,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "8.4절 Efficient Decoding 의 Example 8.38, Example 8.39, Table 8.40, Example 8.41, Table 8.42, p.107–108; 8.6절 Exercises 13, 15, p.111, Exercise 26, p.112–113"
     checked: original
-    note: "(1)의 이진 선형 부호의 검사 행렬은 출처 Example 8.38 의 3 × 6 행렬과 크기가 같고 마지막 세 열이 단위행렬인 점이 같으며, 출처의 행렬의 앞 세 열은 (1, 0, 1), (0, 1, 1), (1, 1, 1) 이다. 출처 Example 8.38 은 그 행렬로 받은 단어의 증후가 어느 열과도 같지 않으면 오류가 둘 이상이라고 결론짓는다. (1)의 (iii)의 복호표는 출처 Table 8.42 의 꼴(증후와 coset leader 의 짝)이고, 해밍 무게가 가장 작은 원소가 여럿인 잉여류는 출처 Table 8.40 의 (10100) + C 와 (00110) + C 에도 있다. 출처 Example 8.41 은 r = (01111) 을 복호표로 복호한다. (1)의 검사 행렬의 열은 0 이 아닌 F³ 의 원소 가운데 (1, 1, 1) 하나만 빠진 것인데, Exercise 26(d) 는 열이 0 이 아닌 증후를 모두 쓰지 않는 경우에 'some syndromes can represent multiple errors' 인 예를 들라고 한다. Exercise 13 은 이진 3 × 5 행렬에서 두 자리 오류의 증후를 계산하라고 하고, Exercise 15 는 잉여류와 복호표를 만들라고 한다. (2)의 선형 부호는 이 사이트의 standard-form-examples 의 (3)의 것이다."
+    note: "(1)의 이진 선형 부호의 검사 행렬은 출처 Example 8.38 의 3 × 6 행렬과 크기가 같고 마지막 세 열이 단위행렬인 점이 같으며, 출처의 행렬의 앞 세 열은 (1, 0, 1), (0, 1, 1), (1, 1, 1) 이다. 출처 Example 8.38 은 그 행렬로 받은 단어의 증후가 어느 열과도 같지 않으면 오류가 둘 이상이라고 결론짓는다. (1)의 (ii)의 복호표는 출처 Table 8.42 의 꼴(증후와 coset leader 의 짝)이고, 해밍 무게가 가장 작은 원소가 여럿인 잉여류는 출처 Table 8.40 의 (10100) + C 와 (00110) + C 에도 있다. 출처 Example 8.41 은 r = (01111) 을 복호표로 복호한다. (1)의 검사 행렬의 열은 0 이 아닌 F³ 의 원소 가운데 (1, 1, 1) 하나만 빠진 것인데, Exercise 26(d) 는 열이 0 이 아닌 증후를 모두 쓰지 않는 경우에 'some syndromes can represent multiple errors' 인 예를 들라고 한다. Exercise 13 은 이진 3 × 5 행렬에서 두 자리 오류의 증후를 계산하라고 하고, Exercise 15 는 잉여류와 복호표를 만들라고 한다. (2)의 선형 부호는 이 사이트의 standard-form-examples 의 (3)의 것이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"
