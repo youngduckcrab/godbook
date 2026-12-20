@@ -1,0 +1,8 @@
+type: book
+authors: [Theodore Shifrin]
+title: "Differential Geometry: A First Course in Curves and Surfaces"
+edition: 2021년 4월판(저자 공개 PDF)
+year: 2021
+url: https://www.math.uga.edu/directory/people/theodore-shifrin
+access: open
+note: "조지아 대학교 수업 교재로 저자가 공개한 PDF(128쪽)이다. 표지의 날짜는 'April, 2021' 이고, 저자 쪽(www.math.uga.edu 의 Theodore Shifrin 쪽)의 링크에서 받았다. 판권 문단(PDF 1쪽)은 저자의 서면 허락 없이 복제하지 말라고 하되 인쇄본을 원하는 독자를 위한 실비의 복제는 허락한다. 열린 라이선스가 아니므로 이 사이트는 내용을 옮겨 싣지 않고 정의·진술과 증명의 길을 인용하는 데만 쓴다. 인쇄 쪽 번호 = PDF 쪽 번호 − 2(목차의 2장 1절이 35쪽, PDF 37쪽). 이 사이트의 loc 은 '<장>.<절> <절 제목>, <번호 이름 또는 블록 이름>, p.<인쇄 쪽>' 꼴로 적는다. 책의 매개화는 C³ 이고 단사이며(2장 1절 Definition), 단위 법벡터는 n, 모양 연산자는 S_P = −D n, 둘째 기본 형식의 성분은 ℓ, m, n, 평균 곡률은 H = ½(k₁ + k₂) 이다."
