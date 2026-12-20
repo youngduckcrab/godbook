@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-numbers, complex-linear-algebra, modules-over-euclidean-domains, polynomials-fields-and-galois, field-theory-2, analysis-intro, combinatorics-and-graphs, riemann-integral, multivariable-analysis, representation-theory-of-finite-groups]
 status: in-progress
 planned_units:
-  - 쌍대 표현, 텐서곱 표현, Hom 표현
   - 직곱의 표현과 제한, S₅ 와 A₅
   - 프로베니우스 상호법칙과 맥키 판정
 ---
