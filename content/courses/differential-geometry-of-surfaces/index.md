@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, linear-algebra, linear-algebra-2, linear-algebra-3, multivariable-analysis, multivariable-analysis-2, vector-calculus, complex-numbers, differential-geometry-of-curves, ordinary-differential-equations]
 status: in-progress
 planned_units:
-  - 주곡률, 가우스 곡률, 평균 곡률
   - "곡면 위의 곡선: 법곡률과 측지 곡률"
   - 크리스토펠 기호, 가우스·코다치 방정식, 빼어난 정리
   - 측지선
