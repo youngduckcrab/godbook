@@ -9,7 +9,6 @@ requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, m
 status: in-progress
 planned_units:
   - "곡면 위의 곡선: 법곡률과 측지 곡률"
-  - 크리스토펠 기호, 가우스·코다치 방정식, 빼어난 정리
   - 측지선
   - 국소 가우스–보네 (직교 매개화의 좌표 직사각형)
 ---
