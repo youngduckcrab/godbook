@@ -6,9 +6,8 @@ level: undergrad
 order: 28
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-numbers, complex-linear-algebra, modules-over-euclidean-domains, polynomials-fields-and-galois, field-theory-2, analysis-intro, combinatorics-and-graphs, riemann-integral, multivariable-analysis, representation-theory-of-finite-groups]
-status: in-progress
-planned_units:
-  - 프로베니우스 상호법칙과 맥키 판정
+status: complete
+planned_units: []
 ---
 
 유한군의 표현론 강의에서는 표현 하나를 기약 표현으로 나누고 그 지표를 읽었습니다. 이 강의는 이미 있는 표현에서 새 표현을 만드는 방법을 다룹니다. 표현의 쌍대를 잡고, 두 표현을 텐서곱으로 곱하고, 부분군의 표현을 군 전체의 표현으로 올리는 유도 표현을 만듭니다. 그렇게 만든 표현의 지표를 계산해 더 큰 군의 지표표를 얻고, 끝으로 지표의 산술로 군 자신에 관한 정리인 번사이드의 $p^aq^b$ 정리를 증명합니다.

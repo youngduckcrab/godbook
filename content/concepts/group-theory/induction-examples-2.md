@@ -1,26 +1,26 @@
 ---
 title: 유도로 만든 기약 표현의 예
 title_en: Examples of Irreducible Representations Obtained by Induction
-aliases: [유도 표현의 분해의 예, 원소가 21 개인 군의 지표, induction examples]
+aliases: [유도 표현의 분해의 예, 원소가 21 개인 군의 지표, A₅ 로의 유도, induction examples]
 kind: proposition
 field: group-theory
 msc: ["20C15"]
 level: undergrad
-summary: "S₄ 에서 4 를 고정하는 원소 여섯 개의 부분군 H 위의 세 지표 — 자명한 지표, 부호의 제한, 2차원 기약 지표의 제한 — 를 유도하면 각각 u + χ, sgn + sgnχ, χ + sgnχ + ξ 로 분해된다. 또 ℤ₇ 위의 일차함수 x ↦ ax + b (a = 1, 2, 4) 로 원소가 21 개인 비아벨군을 만들고, 원소가 7 개인 정규부분군의 1차원 지표를 유도해 3차원 기약 지표 둘을 얻어 지표 다섯 개를 모두 적는다."
-requires: [function, subset, injective-surjective-bijective, group, group-basic-properties, subgroup, subgroup-criteria, power-in-a-group, order-of-an-element, cyclic-subgroup, lagrange-theorem, normal-subgroup, symmetric-group, cycle-permutation, alternating-group, integers-modulo-n, prime-number, greatest-common-divisor, coprime-divides-product, sum-over-a-finite-set-in-an-abelian-group, complex-field, complex-conjugate, roots-of-unity, representation-of-a-group, character-of-a-representation, class-function, irreducible-characters, irreducibility-criterion, regular-representation-decomposition, linear-characters, character-table-of-s4, induced-representation, character-of-induced-representation, induced-representation-examples, frobenius-reciprocity, frobenius-reciprocity-consequences, conjugate-representation-of-a-subgroup, induction-from-a-normal-subgroup, characters-of-groups-of-order-pq]
+summary: "S₄ 에서 4 를 고정하는 원소 여섯 개의 부분군 H 위의 세 지표 — 자명한 지표, 부호의 제한, 2차원 기약 지표의 제한 — 를 유도하면 각각 u + χ, sgn + sgnχ, χ + sgnχ + ξ 로 분해된다. 또 ℤ₇ 위의 일차함수 x ↦ ax + b (a = 1, 2, 4) 로 원소가 21 개인 비아벨군을 만들고, 원소가 7 개인 정규부분군의 1차원 지표를 유도해 3차원 기약 지표 둘을 얻어 지표 다섯 개를 모두 적는다. 끝으로 A₅ 에서 5 를 고정하는 원소 열두 개의 부분군과 길이 5 인 순환치환이 생성하는 부분군의 1차원·3차원 지표를 유도해 A₅ 의 기약 지표로 분해한다."
+requires: [function, subset, injective-surjective-bijective, group, group-basic-properties, subgroup, subgroup-criteria, power-in-a-group, order-of-an-element, cyclic-subgroup, lagrange-theorem, normal-subgroup, symmetric-group, cycle-permutation, alternating-group, integers-modulo-n, prime-number, greatest-common-divisor, coprime-divides-product, sum-over-a-finite-set-in-an-abelian-group, complex-field, complex-conjugate, roots-of-unity, representation-of-a-group, character-of-a-representation, class-function, irreducible-characters, irreducibility-criterion, regular-representation-decomposition, linear-characters, character-table-of-s4, induced-representation, character-of-induced-representation, induced-representation-examples, frobenius-reciprocity, frobenius-reciprocity-consequences, conjugate-representation-of-a-subgroup, induction-from-a-normal-subgroup, characters-of-groups-of-order-pq, order-of-an-element, square-root-exists, cosine-and-sine, definition-of-pi, unit-circle-parametrization, representation-examples, character-table-of-a4, conjugacy-classes-of-s5-and-a5, character-table-of-s5, character-table-of-a5]
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.11절 Examples (p.57)"
+    loc: "4.11절 Examples (p.57), Problem 4.34 (p.57–58)"
     checked: original
-    note: "출처 4.11절(p.57)의 셋째 예는 S₄ 의 부분군 S₃ 에서 C₊, C₋, C² 를 유도하면 각각 C₊ ⊕ C³₊, C₋ ⊕ C³₋, C² ⊕ C³₋ ⊕ C³₊ 가 된다고 적는다. 이 항목의 (1)이 같은 세 분해를, 4 를 고정하는 원소 전체의 부분군 H 와 S₄ 의 지표의 제한으로 계산한 것이다. 출처의 S₄ 지표표(3.8절)의 C₊, C₋, C², C³₊, C³₋ 는 이 사이트의 u_{S₄}(부분군에서는 u_H), sgn, ξ, sgnχ, χ 에 대응한다(출처의 C³₊ 는 호환에서 값이 −1, C³₋ 는 1 이다)."
+    note: "출처 4.11절(p.57)의 셋째 예는 S₄ 의 부분군 S₃ 에서 C₊, C₋, C² 를 유도하면 각각 C₊ ⊕ C³₊, C₋ ⊕ C³₋, C² ⊕ C³₋ ⊕ C³₊ 가 된다고 적는다. 이 항목의 (1)이 같은 세 분해를, 4 를 고정하는 원소 전체의 부분군 H 와 S₄ 의 지표의 제한으로 계산한 것이다. 출처의 S₄ 지표표(3.8절)의 C₊, C₋, C², C³₊, C³₋ 는 이 사이트의 u_{S₄}(부분군에서는 u_H), sgn, ξ, sgnχ, χ 에 대응한다(출처의 C³₊ 는 호환에서 값이 −1, C³₋ 는 1 이다). 같은 절의 Problem 4.34(p.57–58)는 A₅ 의 표현을 ℤ₂, ℤ₃, ℤ₅, A₄, ℤ₂ × ℤ₂ 의 모든 기약 표현에서 유도해 기약 표현으로 분해하라는 문제이다. 이 항목의 (3)의 (iii)은 그 (d)를 5 를 고정하는 원소의 부분군 H₄ 에서, (v)는 그 (c)를 ⟨γ⟩ 에서 계산한 것이다."
   - ref: singh-representation-theory-of-finite-groups
     loc: "19장, Exercise 19.7 (p.89–90); 21장 21.1.1, Example 21.8, Exercise 21.9, Theorem 21.10 (p.99)"
     checked: original
     note: "출처 Exercise 19.7(p.89–90)은 S₃ 의 지표 φ(값 2, 0, −1)를 마지막 문자 4 를 고정하는 부분군으로 본 S₃ 에서 S₄ 로 유도해 χ₃ + χ₄ + χ₅ 로 분해하라는 연습이다. 이 항목의 (1)의 (iii)이 그 분해이다(출처의 χ₃, χ₄, χ₅ 가 이 사이트의 χ, sgnχ, ξ). 출처 Example 21.8(p.99)은 원소가 21 개인 군 Z/3Z ⋉ Z/7Z 를 생성원과 관계식으로 적고, 남은 기약 표현이 원소 7 개인 부분군의 1차원 표현을 유도해 얻은 차원 3 의 표현이라고 말하며, Exercise 21.9 가 그 마지막 단계를 연습으로 둔다. 이 항목의 (2)는 반직곱과 생성원·관계식 대신 ℤ₇ 위의 일차함수로 군을 만들고 그 단계를 계산한다."
 status: reviewed
 added: 2026-12-20
-review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"
+review_note: "2026-12-20 자기 검토와 지휘자의 확인(A₅ 부분 포함). 독립 검토 없음"
 updated: 2026-12-20
 ---
 
@@ -54,6 +54,36 @@ updated: 2026-12-20
      \end{aligned}
      $$
      이고, 적은 다섯은 서로 다르며 $d$는 차례로 $1$, $1$, $1$, $3$, $3$이다. $\operatorname{Ind}_Q^{G_{21}} \theta_1$과 $\operatorname{Ind}_Q^{G_{21}} \theta_3$의 $t$에서의 값은 각각 $\nu$, $\nu'$이다.
+3. ($A_5$의 부분군에서 유도) 이 번호의 $\chi$, $\psi$는 (1)의 $S_4$의 것이 아니라 [[character-table-of-s5|S₅ 의 지표표]]의 $S_5$의 기약 지표이다. $X = \{1, 2, 3, 4, 5\}$, $S_5$, $A_5$, $\gamma = (1\ 2\ 3\ 4\ 5)$, $A_5$의 켤레류 $\mathcal{D}_1, \dots, \mathcal{D}_5$는 [[conjugacy-classes-of-s5-and-a5|S₅ 와 A₅ 의 켤레류]], $\alpha$, $\beta$, $\eta_1$, $\eta_2$는 [[character-table-of-a5|A₅ 의 지표표]], $A_4$와 그 부분집합 $C$, $D$는 [[alternating-group|교대군]]의 (5), $A_4$의 1차원 지표 $\lambda_0$, $\lambda_1$, $\lambda_2$는 [[character-table-of-a4|A₄ 의 지표표]]의 것이고, $\omega_3$, $\omega_5$는 [[roots-of-unity|1 의 거듭제곱근]]의 것이다.
+   $$
+   H_4 = \{\sigma \in A_5 : \sigma(5) = 5\}
+   $$
+   로 두고, $\sigma \in H_4$를 $\{1, 2, 3, 4\}$로 제한한 함수를 $r(\sigma)$로 쓴다. 이 번호의 이름 $H_4$, $r$, 아래의 $\kappa_k$, $\zeta_k$는 이 항목에서만 쓴다.
+   - (i) ($H_4$) $H_4$는 $A_5$의 부분군이다. $H_4$의 원소는 $i$, 그리고 $D$와 $C$에 적은 열한 치환을 $5$를 고정하는 $X$의 치환으로 본 것이다. 따라서 $|H_4| = 12$이고, $H_4 \cap \mathcal{D}_2$는 $D$의 세 치환, $H_4 \cap \mathcal{D}_3$은 $C$의 여덟 치환이며, $H_4$는 $\mathcal{D}_4$, $\mathcal{D}_5$와 만나지 않는다. 모든 $\sigma \in H_4$에서 $r(\sigma) \in A_4$이고, $r : H_4 \to A_4$는 군 동형사상이다.
+   - (ii) ($H_4$의 지표) $k = 0, 1, 2$이면 $\kappa_k = \lambda_k \circ r$로 두고, $\kappa_3 = \chi|_{H_4} - u_{H_4}$로 둔다. 네 함수는 모두 $H_4$의 표현의 지표이다. $\kappa_k$($k \le 2$)는 $i$와 $H_4 \cap \mathcal{D}_2$에서 $1$이고 $H_4 \cap \mathcal{D}_3$ 위의 값의 합은 $k = 0$이면 $8$, $k = 1, 2$이면 $-4$이다. $\kappa_3$은 $i$, $H_4 \cap \mathcal{D}_2$, $H_4 \cap \mathcal{D}_3$에서 차례로 $3$, $-1$, $0$이다.
+   - (iii) ($H_4$에서 유도)
+     $$
+     \begin{aligned}
+     \operatorname{Ind}_{H_4}^{A_5} \kappa_0 &= u_{A_5} + \chi|_{A_5}, \\
+     \operatorname{Ind}_{H_4}^{A_5} \kappa_1 &= \operatorname{Ind}_{H_4}^{A_5} \kappa_2 = \psi|_{A_5}, \\
+     \operatorname{Ind}_{H_4}^{A_5} \kappa_3 &= \chi|_{A_5} + \psi|_{A_5} \\
+     &\quad + \eta_1 + \eta_2
+     \end{aligned}
+     $$
+     이다.
+   - (iv) ($\omega_5$의 두 합) $\omega_5 + \omega_5^4 = -\beta$이고 $\omega_5^2 + \omega_5^3 = -\alpha$이다.
+   - (v) ($\langle \gamma \rangle$에서 유도) $\langle \gamma \rangle = \{\gamma^j : 0 \le j \le 4\}$는 원소가 $5$개인 $A_5$의 부분군이다. $k \in \{0, 1, 2, 3, 4\}$마다 모든 정수 $j$에서 $\zeta_k(\gamma^j) = \omega_5^{jk}$인 함수 $\zeta_k : \langle \gamma \rangle \to \mathbb{C}$가 정확히 하나 있고, $\zeta_k$는 $\langle \gamma \rangle$의 1차원 지표이다. 또
+     $$
+     \begin{aligned}
+     &\operatorname{Ind}_{\langle \gamma \rangle}^{A_5} \zeta_0 \\
+     &\quad = u_{A_5} + \psi|_{A_5} + \eta_1 + \eta_2, \\
+     &\operatorname{Ind}_{\langle \gamma \rangle}^{A_5} \zeta_1 = \operatorname{Ind}_{\langle \gamma \rangle}^{A_5} \zeta_4 \\
+     &\quad = \chi|_{A_5} + \psi|_{A_5} + \eta_1, \\
+     &\operatorname{Ind}_{\langle \gamma \rangle}^{A_5} \zeta_2 = \operatorname{Ind}_{\langle \gamma \rangle}^{A_5} \zeta_3 \\
+     &\quad = \chi|_{A_5} + \psi|_{A_5} + \eta_2
+     \end{aligned}
+     $$
+     이다.
 :::
 
 :::english
@@ -71,6 +101,12 @@ Characters, class functions and inner products, $\operatorname{Irr}$, $d_\chi$, 
    - (iv) If $7 \nmid c$, then $\operatorname{Ind}_Q^{G_{21}} \theta_c \in \operatorname{Irr}(G_{21})$ has degree $3$, vanishes off $Q$, and takes the value $\omega^{ck} + \omega^{2ck} + \omega^{4ck}$ at $t^k$; moreover $\operatorname{Ind} \theta_c = \operatorname{Ind} \theta_{2c} = \operatorname{Ind} \theta_{4c}$.
    - (v) $\lambda_m(f_{[2^j],b}) = \omega_3^{mj}$ ($j \in \{0, 1, 2\}$) defines a one-dimensional character, and $\lambda_0, \lambda_1, \lambda_2$ are distinct.
    - (vi) With $\nu = \omega + \omega^2 + \omega^4$ and $\nu' = \omega^3 + \omega^5 + \omega^6$, $\nu + \nu' = -1$, $\nu\nu' = 2$, $\nu \ne \nu'$, and $\operatorname{Irr}(G_{21}) = \{\lambda_0, \lambda_1, \lambda_2, \operatorname{Ind} \theta_1, \operatorname{Ind} \theta_3\}$, five distinct characters of degrees $1, 1, 1, 3, 3$; the last two take the values $\nu$, $\nu'$ at $t$.
+3. (Induction to $A_5$) In this item $\chi$, $\psi$ are the irreducible characters of $S_5$ from its character table (not those of $S_4$ in (1)); $\gamma$, $\mathcal{D}_1, \dots, \mathcal{D}_5$, $\alpha$, $\beta$, $\eta_1$, $\eta_2$, $C$, $D$, $\lambda_0, \lambda_1, \lambda_2$ are those of the corresponding entries. Let $H_4 = \{\sigma \in A_5 : \sigma(5) = 5\}$ and let $r(\sigma)$ be the restriction of $\sigma$ to $\{1, 2, 3, 4\}$; these names and $\kappa_k$, $\zeta_k$ below are local to this entry.
+   - (i) $H_4$ is a subgroup of order $12$ consisting of $i$ and the permutations of $D$ and $C$; it meets $\mathcal{D}_2$ in the three of $D$, $\mathcal{D}_3$ in the eight of $C$, and does not meet $\mathcal{D}_4$, $\mathcal{D}_5$. The map $r : H_4 \to A_4$ is a group isomorphism.
+   - (ii) For $k = 0, 1, 2$ let $\kappa_k = \lambda_k \circ r$, and let $\kappa_3 = \chi|_{H_4} - u_{H_4}$. All four are characters of representations of $H_4$; $\kappa_3$ takes the values $3$, $-1$, $0$ at $i$, on $H_4 \cap \mathcal{D}_2$, on $H_4 \cap \mathcal{D}_3$.
+   - (iii) $\operatorname{Ind}_{H_4}^{A_5} \kappa_0 = u_{A_5} + \chi|_{A_5}$, $\operatorname{Ind}_{H_4}^{A_5} \kappa_1 = \operatorname{Ind}_{H_4}^{A_5} \kappa_2 = \psi|_{A_5}$, and $\operatorname{Ind}_{H_4}^{A_5} \kappa_3 = \chi|_{A_5} + \psi|_{A_5} + \eta_1 + \eta_2$.
+   - (iv) $\omega_5 + \omega_5^4 = -\beta$ and $\omega_5^2 + \omega_5^3 = -\alpha$.
+   - (v) $\langle \gamma \rangle$ is a subgroup with $5$ elements, and for $k \in \{0, \dots, 4\}$, $\zeta_k(\gamma^j) = \omega_5^{jk}$ defines a one-dimensional character. Inducing to $A_5$ gives $u_{A_5} + \psi|_{A_5} + \eta_1 + \eta_2$ for $k = 0$, $\chi|_{A_5} + \psi|_{A_5} + \eta_1$ for $k = 1, 4$, and $\chi|_{A_5} + \psi|_{A_5} + \eta_2$ for $k = 2, 3$.
 :::
 
 ## 직관
@@ -79,10 +115,12 @@ Characters, class functions and inner products, $\operatorname{Irr}$, $d_\chi$, 
 
 (2)에서 $G_{21}$은 정수 $7$로 나눈 나머지 위에서 "$2$, $4$, $1$배 하고 옮기는" 함수들입니다. 옮기기만 하는 원소들 $Q$는 원소 $7$개인 정규부분군이고, 그 1차원 지표 $\theta_c$를 $G_{21}$의 원소로 켤레를 취하면 $c$가 $2c$, $4c$로 바뀝니다. $7 \nmid c$이면 $\theta_c$가 움직이므로 [[induction-from-a-normal-subgroup|정규부분군에서의 유도]]에 의해 유도한 지표가 기약이고, $c$가 $\{1, 2, 4\}$와 $\{3, 6, 5\}$의 두 무리로 나뉘어 $3$차원 기약 지표가 둘 나옵니다.
 
+(3)은 다시 상호법칙의 계산입니다. $A_5$의 기약 지표 다섯의 값은 모두 실수이고, 부분군의 원소가 $A_5$의 어느 켤레류에 드는지만 알면 내적이 나옵니다. $5$를 고정하는 원소들의 부분군 $H_4$에는 길이 $5$인 순환치환이 없고 $\eta_1$과 $\eta_2$는 $\mathcal{D}_1$, $\mathcal{D}_2$, $\mathcal{D}_3$에서 값이 같으므로 둘이 같은 계수로 나오지만, $\langle \gamma \rangle$의 $\zeta_1, \dots, \zeta_4$에서는 $\gamma$와 $\gamma^2$가 서로 다른 켤레류 $\mathcal{D}_4$, $\mathcal{D}_5$에 들어 $\eta_1$과 $\eta_2$가 갈립니다. 어느 쪽이 나오는지는 $\omega_5 + \omega_5^4$가 $-\beta$와 $-\alpha$ 가운데 어느 것인지로 정해지고, 그것은 $\cos(2\pi/5) > 0$이 정합니다.
+
 ## 증명
 
 :::idea
-(1)은 [[frobenius-reciprocity|상호법칙]]의 (2)로 계수를 셉니다. (2)는 일차함수의 합성 공식 $f_{a,b} \circ f_{c,d} = f_{ac,\,ad+b}$에서 모든 것이 나오고, 기약성은 정규부분군에서의 유도의 (1), 기약 지표가 그것뿐이라는 것은 차원의 제곱의 합이 $21$이라는 것으로 봅니다.
+(1)은 [[frobenius-reciprocity|상호법칙]]의 (2)로 계수를 셉니다. (2)는 일차함수의 합성 공식 $f_{a,b} \circ f_{c,d} = f_{ac,\,ad+b}$에서 모든 것이 나오고, 기약성은 정규부분군에서의 유도의 (1), 기약 지표가 그것뿐이라는 것은 차원의 제곱의 합이 $21$이라는 것으로 봅니다. (3)은 부분군의 원소를 $A_5$의 켤레류로 나누고 상호법칙의 (2)로 계수를 셉니다.
 :::
 
 :::proof
@@ -148,7 +186,58 @@ $$
 &= 3 + (-1) = 2
 \end{aligned}
 $$
-이다. $\nu = \nu'$이면 $\nu = -\tfrac{1}{2}$이고 $\nu\nu' = \tfrac{1}{4} \ne 2$이므로 $\nu \ne \nu'$이다. (iv)에 의해 $\operatorname{Ind}_Q^{G_{21}} \theta_1$과 $\operatorname{Ind}_Q^{G_{21}} \theta_3$의 $t$에서의 값은 $\omega + \omega^2 + \omega^4 = \nu$와 $\omega^3 + \omega^6 + \omega^{12} = \nu'$이므로($\omega^{12} = \omega^5$) 둘은 다르다. 1차원 지표의 (3)에 의해 $\lambda_m \in \operatorname{Irr}(G_{21})$이고 $d_{\lambda_m} = 1$이며, 두 유도는 $d = 3$이므로 적은 다섯은 서로 다르다. 그 $d$의 제곱의 합은 $1 + 1 + 1 + 9 + 9 = 21 = |G_{21}|$이므로 [[regular-representation-decomposition|정칙 표현의 분해]]의 (4)에 의해 이 다섯이 $\operatorname{Irr}(G_{21})$ 전체이다. $\blacksquare$
+이다. $\nu = \nu'$이면 $\nu = -\tfrac{1}{2}$이고 $\nu\nu' = \tfrac{1}{4} \ne 2$이므로 $\nu \ne \nu'$이다. (iv)에 의해 $\operatorname{Ind}_Q^{G_{21}} \theta_1$과 $\operatorname{Ind}_Q^{G_{21}} \theta_3$의 $t$에서의 값은 $\omega + \omega^2 + \omega^4 = \nu$와 $\omega^3 + \omega^6 + \omega^{12} = \nu'$이므로($\omega^{12} = \omega^5$) 둘은 다르다. 1차원 지표의 (3)에 의해 $\lambda_m \in \operatorname{Irr}(G_{21})$이고 $d_{\lambda_m} = 1$이며, 두 유도는 $d = 3$이므로 적은 다섯은 서로 다르다. 그 $d$의 제곱의 합은 $1 + 1 + 1 + 9 + 9 = 21 = |G_{21}|$이므로 [[regular-representation-decomposition|정칙 표현의 분해]]의 (4)에 의해 이 다섯이 $\operatorname{Irr}(G_{21})$ 전체이다.
+
+**(3)의 (i).** $i(5) = 5$이고, $\sigma(5) = \tau(5) = 5$이면 $(\sigma\tau)(5) = 5$, $\sigma^{-1}(5) = 5$이며 $A_5$는 $S_5$의 부분군이므로([[alternating-group|교대군]]의 (1)) [[subgroup-criteria|부분군 판정법]]의 (1)에 의해 $H_4$는 $A_5$의 부분군이다. [[conjugacy-classes-of-s5-and-a5|S₅ 와 A₅ 의 켤레류]]의 (2)에 의해 $A_5 = \mathcal{C}_1 \cup \mathcal{C}_3 \cup \mathcal{C}_4 \cup \mathcal{C}_7$이고, 그 (1)에 의해 $\mathcal{C}_7$은 길이 $5$인 순환치환 전체, $\mathcal{C}_4$는 길이 $3$인 순환치환 전체, $\mathcal{C}_3$은 서로 다른 $a, b, c, d$의 $(a\ b)(c\ d)$ 전체이다. 길이 $5$인 순환치환은 $X$의 모든 원소를 옮기므로 $H_4$에 들지 않는다. $(a\ b\ c)$가 $5$를 고정하는 것은 정확히 $5 \notin \{a, b, c\}$일 때이고, 그런 순환치환은 $\{1, 2, 3, 4\}$의 길이 $3$인 순환치환으로서 교대군의 (8)에 의해 $C$의 여덟 원소이다. $(a\ b)(c\ d)$가 $5$를 고정하는 것은 정확히 $\{a, b, c, d\} = \{1, 2, 3, 4\}$일 때이고, $\{1, 2, 3, 4\}$를 원소 두 개씩의 두 쌍으로 나누는 방법은 $\{1, 2\}, \{3, 4\}$와 $\{1, 3\}, \{2, 4\}$와 $\{1, 4\}, \{2, 3\}$의 셋이므로 그런 치환은 $D$의 세 원소이다. 교대군의 (5)에 의해 이 열두 치환은 서로 다르므로 $|H_4| = 12$이다. 켤레류의 (3)에 의해 $\mathcal{D}_2 = \mathcal{C}_3$, $\mathcal{D}_3 = \mathcal{C}_4$이고 $\mathcal{D}_4 \cup \mathcal{D}_5 = \mathcal{C}_7$이므로 교집합에 대한 주장이 나온다.
+
+$\sigma \in H_4$이면 $\sigma$는 단사이고 $\sigma(5) = 5$이므로 $x \in \{1, 2, 3, 4\}$에서 $\sigma(x) \ne 5$이다. 따라서 $r(\sigma)$는 $\{1, 2, 3, 4\}$에서 자기 자신으로 가는 단사, 곧 전단사이고, 그 순환치환 꼴은 $\sigma$와 같으므로 $r$는 $H_4$의 열두 원소를 $A_4 = \{i\} \cup C \cup D$(교대군의 (5))의 열두 원소로 하나씩 보낸다. 곧 $r : H_4 \to A_4$는 전단사이다. $\sigma, \tau \in H_4$이고 $x \in \{1, 2, 3, 4\}$이면 $\tau(x) \in \{1, 2, 3, 4\}$이므로 $r(\sigma\tau)(x) = \sigma(\tau(x)) = (r(\sigma) \circ r(\tau))(x)$이다. 따라서 $r$는 군 동형사상이다.
+
+**(3)의 (ii).** $k \le 2$라 하자. [[character-table-of-a4|A₄ 의 지표표]]의 (2)에 의해 $\lambda_k$는 $A_4$의 1차원 지표이므로, [[linear-characters|1차원 지표]]의 (2)에 의해 $\lambda_k$를 지표로 갖는 $A_4$의 $1$차원 표현 $(\mathbb{C}^1, \rho)$가 있다. [[representation-examples|표현의 예]]의 (5)에 의해 $(\mathbb{C}^1, \rho \circ r)$는 $H_4$의 표현이고, [[character-of-a-representation|표현의 지표]]의 정의에 의해 그 지표의 $h \in H_4$에서의 값은 $\rho(r(h))$의 대각합, 곧 $\lambda_k(r(h))$이다. 따라서 $\kappa_k$는 $H_4$의 표현의 지표이다. A₄ 의 지표표의 (2)의 표에 의해 $\lambda_k$는 $i$와 $D$에서 $1$이고, (1)의 두 켤레류 $\operatorname{cl}((1\ 2\ 3))$, $\operatorname{cl}((1\ 3\ 2))$(원소가 $4$개씩이고 합집합이 $C$이다)에서 각각 $\omega_3^k$, $\omega_3^{2k}$이다. 그러므로 $\kappa_k$는 $i$와 $H_4 \cap \mathcal{D}_2$에서 $1$이고, $H_4 \cap \mathcal{D}_3$ 위의 값의 합은 $4\omega_3^k + 4\omega_3^{2k}$이다. 이것은 $k = 0$이면 $8$이고, $k = 1, 2$이면 $\omega_3^3 = 1$에 의해 $4(\omega_3 + \omega_3^2)$이며 [[roots-of-unity|1 의 거듭제곱근]]의 (6)에 의해 $1 + \omega_3 + \omega_3^2 = 0$이므로 $-4$이다.
+
+A₄ 의 지표표의 (2)의 $3$차원 기약 지표는 $i$, $D$, $C$에서 차례로 $3$, $-1$, $0$이고, $A_4$의 어떤 표현의 지표이다([[irreducible-characters|기약 지표 전체]]의 정의). 앞 문단과 같이 $r$로 끌어올리면 $i$, $H_4 \cap \mathcal{D}_2$, $H_4 \cap \mathcal{D}_3$에서 차례로 $3$, $-1$, $0$인 $H_4$의 표현의 지표가 된다. 한편 [[character-table-of-s5|S₅ 의 지표표]]의 (3)에 의해 $\chi$는 $\mathcal{C}_1$, $\mathcal{C}_3$, $\mathcal{C}_4$에서 차례로 $4$, $0$, $1$이므로, $\kappa_3 = \chi|_{H_4} - u_{H_4}$는 $i$, $H_4 \cap \mathcal{D}_2$, $H_4 \cap \mathcal{D}_3$에서 $3$, $-1$, $0$이다. 두 함수는 $H_4$의 모든 원소에서 같으므로 $\kappa_3$은 $H_4$의 표현의 지표이다.
+
+**(3)의 (iii).** [[character-table-of-a5|A₅ 의 지표표]]의 (3)에 의해 $\operatorname{Irr}(A_5) = \{u_{A_5}, \chi|_{A_5}, \psi|_{A_5}, \eta_1, \eta_2\}$이고 그 값은 모두 실수이다. $\varphi \in \operatorname{Irr}(A_5)$이고 $\varphi(\mathcal{D}_j)$가 $\mathcal{D}_j$에서의 값이라 하면, (i)과 켤레가 실수를 바꾸지 않는다는 것([[complex-conjugate|켤레복소수]]의 (4))에 의해
+$$
+\begin{aligned}
+&\langle \kappa, \varphi|_{H_4} \rangle_{H_4} \\
+&\quad = \tfrac{1}{12}\Bigl(\kappa(i)\varphi(\mathcal{D}_1) \\
+&\qquad + \varphi(\mathcal{D}_2) \sum_{h \in H_4 \cap \mathcal{D}_2} \kappa(h) \\
+&\qquad + \varphi(\mathcal{D}_3) \sum_{h \in H_4 \cap \mathcal{D}_3} \kappa(h)\Bigr)
+\end{aligned}
+$$
+이다([[sum-over-a-finite-set-in-an-abelian-group|아벨군 값의 유한집합 위의 합]]의 (7)의 (ii)). (ii)의 값과 지표표의 $(\mathcal{D}_1, \mathcal{D}_2, \mathcal{D}_3)$ 열의 값 $u_{A_5} = (1, 1, 1)$, $\chi|_{A_5} = (4, 0, 1)$, $\psi|_{A_5} = (5, 1, -1)$, $\eta_1 = \eta_2 = (3, -1, 0)$을 넣으면 $\langle \kappa, \varphi|_{H_4} \rangle_{H_4}$는 다음과 같다.
+
+| $\kappa$ | $u_{A_5}$ | $\chi\vert_{A_5}$ | $\psi\vert_{A_5}$ | $\eta_1$ | $\eta_2$ |
+|---|---|---|---|---|---|
+| $\kappa_0$ | $1$ | $1$ | $0$ | $0$ | $0$ |
+| $\kappa_1$, $\kappa_2$ | $0$ | $0$ | $1$ | $0$ | $0$ |
+| $\kappa_3$ | $0$ | $1$ | $1$ | $1$ | $1$ |
+
+예를 들어 $\kappa = \kappa_1$, $\varphi = \psi|_{A_5}$이면 $\frac{1}{12}(5 + 1 \cdot 3 + (-1)(-4)) = 1$이고, $\kappa = \kappa_3$, $\varphi = \eta_1$이면 $\frac{1}{12}(3 \cdot 3 + (-1)(-3) + 0) = 1$이다. (ii)에 의해 각 $\kappa$는 $H_4$의 표현의 지표이므로, (1)의 증명과 같이 [[character-of-induced-representation|유도 표현의 지표]]의 (5), 기약 지표 전체의 (5), [[frobenius-reciprocity|상호법칙]]의 (2)에 의해 표의 각 행이 (iii)의 분해를 준다.
+
+**(3)의 (iv).** $\omega = \omega_5$, $s = \omega + \omega^4$라 하자. 1 의 거듭제곱근의 (2)에 의해 $\omega^5 = 1$이므로 $s^2 = \omega^2 + 2 + \omega^8 = \omega^2 + \omega^3 + 2$이고, (6)에 의해 $\omega + \omega^2 + \omega^3 + \omega^4 = -1$이므로 $s^2 + s = 1$이다. 따라서 $(-s)^2 - (-s) - 1 = 0$이고, A₅ 의 지표표의 (2)에 의해 $-s \in \{\alpha, \beta\}$이다.
+
+1 의 거듭제곱근의 (2)에 의해 $\omega \in \mathbb{T}$이고 $\omega^4 = \omega^{-1}$이므로, [[unit-circle-parametrization|원 𝕋 의 매개화]]의 (1)에 의해 $\omega^4 = \overline{\omega}$이다. 켤레복소수의 (3)에 의해 $s = \omega + \overline{\omega}$는 실수 $2\operatorname{Re}\omega$이고, $\omega = \exp(2\pi i / 5)$이므로 [[cosine-and-sine|코사인과 사인]]의 정의에 의해 $\operatorname{Re}\omega = \cos(2\pi/5)$이다. [[definition-of-pi|원주율]]의 (1)에 의해 $0 < \pi/2$이므로 $0 \le 2\pi/5 < \pi/2$이고, 그 (2)의 (ii)에 의해 $\cos(2\pi/5) > 0$이다. 따라서 $s > 0$이다. 한편 $\sqrt{5} \ge 0$([[square-root-exists|제곱근의 존재]])이므로 $\alpha > 0$이고 $-s < 0$이다. 그러므로 $-s \ne \alpha$이고 $-s = \beta$, 곧 $\omega + \omega^4 = -\beta$이다. 또 $\omega^2 + \omega^3 = -1 - s = -1 + \beta = -\alpha$이다(A₅ 의 지표표의 (2)의 $\alpha + \beta = 1$).
+
+**(3)의 (v).** 켤레류의 (6)에 의해 $i = \gamma^0$, $\gamma$, $\gamma^2$, $\gamma^3$, $\gamma^4$는 서로 다르고 $\gamma^5 = i$이다. 따라서 [[order-of-an-element|원소의 위수]]의 (2)에 의해 $\operatorname{ord}(\gamma)$는 $5$를 나누고 $1$이 아니므로 $5$이며, 그 (3)에 의해 $\gamma^j = \gamma^l$인 것은 정확히 $5 \mid j - l$일 때이다. 그러므로 $\langle \gamma \rangle = \{\gamma^j : 0 \le j \le 4\}$는 원소가 $5$개이고, 1 의 거듭제곱근의 (1)에 의해 $\omega_5^{jk}$는 $\gamma^j$에만 기대므로 $\zeta_k$가 정해진다. (2)의 (iii)의 증명과 같이 $\zeta_k$는 곱을 곱으로 보내고 $\zeta_k(i) = 1$이므로 1차원 지표의 (1)에 의해 1차원 지표이고, 1차원 지표의 (2)에 의해 $\langle \gamma \rangle$의 $1$차원 표현의 지표이다.
+
+$\varphi \in \operatorname{Irr}(A_5)$라 하자. 켤레류의 (6)에 의해 $\gamma, \gamma^4 \in \mathcal{D}_4$이고 $\gamma^2, \gamma^3 \in \mathcal{D}_5$이므로, $\varphi$가 실숫값이라는 것과 상호법칙의 (2)에 의해
+$$
+\begin{aligned}
+&\langle \operatorname{Ind}_{\langle \gamma \rangle}^{A_5} \zeta_k, \varphi \rangle_{A_5} \\
+&\quad = \tfrac{1}{5}\bigl(\varphi(\mathcal{D}_1) + (\omega_5^k + \omega_5^{4k})\varphi(\mathcal{D}_4) \\
+&\qquad\quad + (\omega_5^{2k} + \omega_5^{3k})\varphi(\mathcal{D}_5)\bigr)
+\end{aligned}
+$$
+이다. $\omega_5^5 = 1$과 (iv)에 의해 두 괄호의 값은 $k = 0$이면 $2$, $2$이고, $k = 1, 4$이면 $-\beta$, $-\alpha$이며($\omega_5^{16} = \omega_5$, $\omega_5^{8} = \omega_5^3$, $\omega_5^{12} = \omega_5^2$), $k = 2, 3$이면 $-\alpha$, $-\beta$이다($\omega_5^{6} = \omega_5$, $\omega_5^{8} = \omega_5^3$, $\omega_5^{9} = \omega_5^4$, $\omega_5^{12} = \omega_5^2$). 지표표의 $(\mathcal{D}_1, \mathcal{D}_4, \mathcal{D}_5)$ 열의 값 $u_{A_5} = (1, 1, 1)$, $\chi|_{A_5} = (4, -1, -1)$, $\psi|_{A_5} = (5, 0, 0)$, $\eta_1 = (3, \alpha, \beta)$, $\eta_2 = (3, \beta, \alpha)$와 A₅ 의 지표표의 (2)의 $\alpha + \beta = 1$, $\alpha\beta = -1$, $\alpha^2 + \beta^2 = 3$을 넣으면 내적은 다음과 같다.
+
+| $k$ | $u_{A_5}$ | $\chi\vert_{A_5}$ | $\psi\vert_{A_5}$ | $\eta_1$ | $\eta_2$ |
+|---|---|---|---|---|---|
+| $0$ | $1$ | $0$ | $1$ | $1$ | $1$ |
+| $1$, $4$ | $0$ | $1$ | $1$ | $1$ | $0$ |
+| $2$, $3$ | $0$ | $1$ | $1$ | $0$ | $1$ |
+
+예를 들어 $k = 1$, $\varphi = \eta_1$이면 $\frac{1}{5}(3 - \beta\alpha - \alpha\beta) = \frac{1}{5}(3 + 2) = 1$이고, $\varphi = \eta_2$이면 $\frac{1}{5}(3 - \beta^2 - \alpha^2) = 0$이다. (iii)과 같이 표의 각 행이 (v)의 분해를 준다. $\blacksquare$
 :::
 
 ## 예시와 반례
@@ -158,7 +247,7 @@ $G_{21}$은 원소가 $3 \cdot 7$개인 비아벨군이므로 [[characters-of-gr
 :::
 
 :::example[상호법칙의 따름정리의 차원 셈으로 확인하기]
-[[frobenius-reciprocity-consequences|상호법칙의 따름정리]]의 (2)는 유도 표현에 나타나는 기약 지표의 개수와 차원을 곱해 더하면 $[G : H] \cdot \dim W$라고 말합니다. (1)에서 $[S_4 : H] = 4$이므로 (ii), (iii)은 $1 + 3 = 4$, (iv)는 $3 + 3 + 2 = 4 \cdot 2$입니다. (2)의 (iv)에서는 $[G_{21} : Q] \cdot 1 = 3$이고 유도한 지표 하나가 차원 $3$입니다.
+[[frobenius-reciprocity-consequences|상호법칙의 따름정리]]의 (2)는 유도 표현에 나타나는 기약 지표의 개수와 차원을 곱해 더하면 $[G : H] \cdot \dim W$라고 말합니다. (1)에서 $[S_4 : H] = 4$이므로 (ii), (iii)은 $1 + 3 = 4$, (iv)는 $3 + 3 + 2 = 4 \cdot 2$입니다. (2)의 (iv)에서는 $[G_{21} : Q] \cdot 1 = 3$이고 유도한 지표 하나가 차원 $3$입니다. (3)에서는 $[A_5 : H_4] = 5$이므로 (iii)은 $1 + 4 = 5$, $5$, $4 + 5 + 3 + 3 = 5 \cdot 3$이고, $[A_5 : \langle \gamma \rangle] = 12$이므로 (v)는 $1 + 5 + 3 + 3 = 12$와 $4 + 5 + 3 = 12$입니다.
 :::
 
 :::counterexample[7 이 c 를 나누면 유도한 지표는 기약이 아니다]
@@ -169,6 +258,10 @@ $7 \mid c$이면 [[roots-of-unity|1 의 거듭제곱근]]의 (1)에 의해 모�
 
 :::check[$\operatorname{Ind}_Q^{G_{21}} \theta_2$의 $t$에서의 값은 무엇인가?]
 (2)의 (iv)에 의해 $\omega^2 + \omega^4 + \omega^8 = \omega^2 + \omega^4 + \omega = \nu$입니다. $\theta_2 = {}^{u^2}\theta_1$이므로 $\operatorname{Ind}_Q^{G_{21}} \theta_1$과 같은 지표입니다.
+:::
+
+:::check[(3)의 (iii)에서 $\kappa_1$을 유도한 표현은 기약 표현인가?]
+그렇습니다. (3)의 (iii)에 의해 그 지표는 $\psi|_{A_5}$이고, [[character-table-of-a5|A₅ 의 지표표]]의 (3)에 의해 이것은 $\operatorname{Irr}(A_5)$의 원소이므로 [[irreducible-characters|기약 지표 전체]]의 (2)에 의해 그 표현은 기약입니다. $\kappa_3$을 유도한 표현의 지표는 서로 다른 기약 지표 넷의 합이므로 기약 지표 전체의 (1)에 의해 제곱 노름이 $4$이고, [[irreducibility-criterion|기약 판정]]의 (3)에 의해 기약이 아닙니다.
 :::
 
 :::check[(1)의 (ii)를 $e$에서의 값으로 확인하라]
