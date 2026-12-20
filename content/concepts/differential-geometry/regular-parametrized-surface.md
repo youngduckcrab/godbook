@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 열린 영역 U ⊆ ℝ² 위의 매끄러운(smooth, 출처에서는 무한 번 미분가능) 사상 s 의 야코비 행렬이 최대 계수일 때 s 를 regular 라 하고, 이것이 s_u, s_v 가 모든 점에서 일차독립이라는 것, 곧 s_u × s_v ≠ 0 이라는 것과 같다고 적는다(p.78). 이 항목의 정칙 매개 곡면은 같은 조건을 연속미분가능한 사상에 둔 것이고, 미분 횟수는 'k번 연속미분가능한 정칙 매개 곡면'처럼 따로 적는다. 출처는 곡면을 ℝ³ 의 부분집합으로 정의하고(B Smooth surfaces, p.76: 각 점 근처에서 알맞은 좌표계의 매끄러운 함수의 그래프인 연결 집합) 국소 매개화를 그 부분집합으로의 사상으로 다룬다. 이 항목은 부분집합을 정의하지 않고 사상 𝐱 자체를 대상으로 하며, 단사를 요구하지 않는다. (1)의 네 조건이 같다는 것은 출처가 증명 없이 적는 동치를 이 사이트의 외적·계수 항목으로 증명한 것이다. 출처의 편도함수 s_u, s_v 는 이 항목에서 ∂₁𝐱, ∂₂𝐱 로 쓴다."
   - ref: shifrin-differential-geometry
-    loc: "2.1 Parametrized Surfaces and the First Fundamental Form, Definition (regular parametrization), p.35; 각주 1, p.35; 2.2 The Gauss Map and the Second Fundamental Form, Example 6, p.49"
+    loc: "2.1 Parametrized Surfaces and the First Fundamental Form, Definition (regular parametrization), p.35; 각주 1, p.35; Example 1 (a), p.35; 2.2 The Gauss Map and the Second Fundamental Form, Example 6, p.49"
     checked: original
-    note: "출처는 부분집합 M ⊆ ℝ³ 의 regular parametrization 을 열린집합 U ⊆ ℝ² 위의 C³ 단사 함수 𝐱 : U → M 으로 𝐱_u × 𝐱_v ≠ 0 인 것으로 정의하고, 각주 1 에서 역함수 𝐱⁻¹ : 𝐱(U) → U 의 연속도 요구해야 하지만 이 과정에서는 다루지 않는다고 적는다. 이 항목은 미분 횟수를 k 로 두고(k ≥ 1) 단사와 역함수의 연속을 요구하지 않는다. 출처의 기호 𝐱 를 그대로 쓰고, 매개변수 평면의 점은 출처의 (u, v) 대신 굵지 않은 p, q 로 쓴다. 예시 '외적의 셋째 성분이 늘 1인 매개 곡면'의 사상 (p₁, p₂, p₁p₂) 는 출처 2.2절 Example 6(p.49)의 saddle surface (u, v, uv) 와 같고, 출처는 거기서 𝐱_u = (1, 0, v), 𝐱_v = (0, 1, u) 와 단위 법벡터를 계산한다."
+    note: "출처는 부분집합 M ⊆ ℝ³ 의 regular parametrization 을 열린집합 U ⊆ ℝ² 위의 C³ 단사 함수 𝐱 : U → M 으로 𝐱_u × 𝐱_v ≠ 0 인 것으로 정의하고, 각주 1 에서 역함수 𝐱⁻¹ : 𝐱(U) → U 의 연속도 요구해야 하지만 이 과정에서는 다루지 않는다고 적는다. 이 항목은 미분 횟수를 k 로 두고(k ≥ 1) 단사와 역함수의 연속을 요구하지 않는다. 출처의 기호 𝐱 를 그대로 쓰고, 매개변수 평면의 점은 출처의 (u, v) 대신 굵지 않은 p, q 로 쓴다. 예시 '외적의 셋째 성분이 늘 1인 매개 곡면'의 사상 (p₁, p₂, p₁p₂) 는 출처 2.2절 Example 6(p.49)의 saddle surface (u, v, uv) 와 같고, 출처는 거기서 𝐱_u = (1, 0, v), 𝐱_v = (0, 1, u) 와 단위 법벡터를 계산한다. 그 외적의 셋째 성분이 1 이라는 것은 2.1절 Example 1 (a)(p.35)가 그래프 매개화 x(u, v) = (u, v, f(u, v)) 에서 x_u × x_v = (−f_u, −f_v, 1) 로 계산하는 것과 같은 발상이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

@@ -11,13 +11,13 @@ requires: [real-function-space, cosine-and-sine, derivatives-of-cosine-and-sine,
 proof: full
 sources:
   - ref: shifrin-differential-geometry
-    loc: "2.2 The Gauss Map and the Second Fundamental Form, Proposition 2.1 과 그 증명, p.45–46; Remark, p.47; 2.2 Exercises, 연습문제 2, p.53"
+    loc: "2.2 The Gauss Map and the Second Fundamental Form, Proposition 2.1 과 그 증명, p.45–46; Remark, p.47; Example 6, p.49; 2.2 Exercises, 연습문제 2, p.53"
     checked: original
-    note: "출처는 Proposition 2.1(p.45)에서 모양 연산자 S_P 가 접평면 위의 대칭인 선형사상, 곧 모든 U, V ∈ T_P M 에서 S_P(U)·V = U·S_P(V) 라고 진술한다. 증명(p.45–46)은 n·x_u = 0 과 n·x_v = 0 을 미분해 S_P(x_u)·x_v = −n_u·x_v = n·x_vu = n·x_uv = −n_v·x_u = S_P(x_v)·x_u 를 얻고 'Symmetry is our first important application of the equality of mixed partial derivatives' 라고 적은 뒤, 일반의 U, V 는 쌍선형성으로 얻는다. (1)의 증명은 같은 길을 제2 기본 형식의 (5)를 거쳐 간다. 출처의 p.47 Remark 는 대칭인 선형사상의 정규직교 기저(더 일반적으로 길이가 같은 벡터로 된 직교 기저)에 관한 행렬이 대칭행렬이라고 적는다. (2)가 그 정규직교 기저의 경우이다. 같은 쪽은 기저 x_u, x_v 에 관한 S_P 의 행렬이 I_P⁻¹II_P 라고 적고(연습문제 2.2.2), Remark 는 직교이고 길이가 같은 기저에서 I_P 가 단위행렬의 스칼라배라 곱이 대칭으로 남는다고 설명한다. 확인 질문 '기저 ∂₁𝐱(p), ∂₂𝐱(p) 에 관한 모양 연산자의 행렬도 언제나 대칭행렬인가?'가 같은 발상이다. 그 답의 나선면에서 두 기저 벡터는 수직이고, 길이가 같은 것(w = 1)과 행렬이 대칭인 것이 같다. 출처는 매개화를 C³ 이고 단사로 가정한다(2.1 Definition, p.35)."
+    note: "출처는 Proposition 2.1(p.45)에서 모양 연산자 S_P 가 접평면 위의 대칭인 선형사상, 곧 모든 U, V ∈ T_P M 에서 S_P(U)·V = U·S_P(V) 라고 진술한다. 증명(p.45–46)은 n·x_u = 0 과 n·x_v = 0 을 미분해 S_P(x_u)·x_v = −n_u·x_v = n·x_vu = n·x_uv = −n_v·x_u = S_P(x_v)·x_u 를 얻고 'Symmetry is our first important application of the equality of mixed partial derivatives' 라고 적은 뒤, 일반의 U, V 는 쌍선형성으로 얻는다. (1)의 증명은 같은 길을 제2 기본 형식의 (5)를 거쳐 간다. 출처의 p.47 Remark 는 대칭인 선형사상의 정규직교 기저(더 일반적으로 길이가 같은 벡터로 된 직교 기저)에 관한 행렬이 대칭행렬이라고 적는다. (2)가 그 정규직교 기저의 경우이다. 같은 쪽은 기저 x_u, x_v 에 관한 S_P 의 행렬이 I_P⁻¹II_P 라고 적고(연습문제 2.2.2), Remark 는 직교이고 길이가 같은 기저에서 I_P 가 단위행렬의 스칼라배라 곱이 대칭으로 남는다고 설명한다. 확인 질문 '기저 ∂₁𝐱(p), ∂₂𝐱(p) 에 관한 모양 연산자의 행렬도 언제나 대칭행렬인가?'가 같은 발상이다. 그 답의 나선면에서 두 기저 벡터는 수직이고, 길이가 같은 것(w = 1)과 행렬이 대칭인 것이 같다. Example 6(p.49)은 안장 x(u, v) = (u, v, uv) 의 기저 x_u, x_v 에 관한 S_P 의 행렬을 구하고 '(Note that this matrix is, in general, not symmetric.)' 라고 적는다. 그 확인 질문의 답과 같은 결론이다. 출처는 매개화를 C³ 이고 단사로 가정한다(2.1 Definition, p.35)."
   - ref: petrunin-curves-and-surfaces
-    loc: "10 Curvatures, D Shape operator, 10.5 Exercise, p.95, surfaces-curvature.tex:282–286; 10.6 Corollary 와 그 뒤의 문단, p.95–96, surfaces-curvature.tex:290–309"
+    loc: "10 Curvatures, D Shape operator, 10.5 Exercise, p.95, surfaces-curvature.tex:282–286; 10.6 Corollary 와 그 뒤의 문단, p.95–96, surfaces-curvature.tex:290–309; Semisolutions 10.5, p.195, sol-new.tex:1340–1341"
     checked: original
-    note: "출처는 모양 연산자가 자기수반이라는 것, 곧 ⟨Shape v, w⟩ = ⟨v, Shape w⟩ 를 10.5 Exercise 로 두고, 10.6 Corollary 뒤에서 '헤세 행렬이 대칭이므로 이 따름정리가 Shape 가 자기수반임을 함축하고, 이것이 10.5 를 푸는 한 방법' 이라고 적는다. 이 항목은 접평면과 법선 좌표를 쓰지 않고 10.4 Theorem 과 같은 계산(제2 기본 형식의 (3))으로 증명한다. 출처는 매끄러운 곡면을 다룬다."
+    note: "출처는 모양 연산자가 자기수반이라는 것, 곧 ⟨Shape v, w⟩ = ⟨v, Shape w⟩ 를 10.5 Exercise 로 두고, 10.6 Corollary 뒤에서 'Since the Hessian matrix is symmetric, the corollary also implies that Shape is self-adjoint which gives a way to solve 10.5' 라고 적는다. 이 항목은 접평면과 법선 좌표를 쓰지 않고 10.4 Theorem 과 같은 계산(제2 기본 형식의 (3))으로 증명한다. 10.5 의 풀이(p.195, sol-new.tex:1340–1341)는 주어진 두 접벡터 u⃗, v⃗ 에 대하여 s_u(0, 0) = u⃗, s_v(0, 0) = v⃗ 인 사상 s 에 10.4 Theorem 을 쓰라고 한다. 이 항목의 증명과 같은 길이다. 출처는 매끄러운 곡면을 다룬다."
   - ref: teo-brioschi-formula
     loc: "2 Classical Theory of Surfaces, 바인가르텐 사상, p.3, Brioschi_Formula_for_Gaussian_Curvature.tex:120–124"
     checked: original

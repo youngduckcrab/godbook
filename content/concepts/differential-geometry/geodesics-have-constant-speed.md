@@ -17,7 +17,7 @@ sources:
   - ref: shifrin-differential-geometry
     loc: "2.4 Covariant Differentiation, Parallel Translation, and Geodesics, Example 1, p.67; Proposition 4.2, Definition (geodesic) 아래 문단, p.70; Example 6 (a), (b), p.72"
     checked: original
-    note: "출처는 측지선을 정의한 뒤 'since parallel translation preserves lengths, α must have constant speed, although it may not be arclength-parametrized' 라고 적는다. 길이를 지킨다는 것은 같은 쪽의 Proposition 4.2(평행 이동은 길이와 각을 지킨다)이고, 그 증명은 평행인 두 벡터장의 내적을 미분해 0 을 얻는다. 이 항목의 (1)은 평행 이동 없이 같은 미분을 가속도와 속도에 직접 한다. 예시 '구면의 경선을 두 배 빠르게'의 경선은 출처 Example 1(p.67)이 단위 접벡터가 평행이라고 보이는 대원이고, Example 6 (b)(p.72)가 구면 좌표의 측지선 방정식의 해 u(t) = t, v(t) = v₀ 로 드는 '북극을 지나는 대원'과 같은 곡선이다(출처의 u 는 북극에서 잰 각이다). 확인 질문 'c(t) = (t³, 0) 은 평면 𝐱(p) = (p₁, p₂, 0) 의 측지선인가?'는 출처 Example 6 (a)(p.72)가 평면의 측지선을 직선 (a₁t + b₁, a₂t + b₂) 로 구하고 'Note that α does in fact have constant speed' 라고 적는 것과 같은 평면을 다룬다."
+    note: "출처는 측지선을 정의한 뒤 'since parallel translation preserves lengths, α must have constant speed, although it may not be arclength-parametrized' 라고 적는다. 길이를 지킨다는 것은 같은 쪽의 Proposition 4.2(평행 이동은 길이와 각을 지킨다)이고, 그 증명은 평행인 두 벡터장의 내적을 미분해 0 을 얻는다. 이 항목의 (1)은 평행 이동 없이 같은 미분을 가속도와 속도에 직접 한다. 예시 '구면의 경선을 두 배 빠르게'의 경선은 출처 Example 1(p.67)이 단위 접벡터가 평행이라고 보이는 대원이고, Example 6 (b)(p.72)가 구면 좌표의 측지선 방정식의 해 u(t) = t, v(t) = v₀ 로 드는 북극을 지나는 대원(great circles through the north pole)과 같은 곡선이다(출처의 u 는 북극에서 잰 각이다). 확인 질문 'c(t) = (t³, 0) 은 평면 𝐱(p) = (p₁, p₂, 0) 의 측지선인가?'는 출처 Example 6 (a)(p.72)가 평면의 측지선을 직선 (a₁t + b₁, a₂t + b₂) 로 구하고 'Note that α does in fact have constant speed' 라고 적는 것과 같은 평면을 다룬다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

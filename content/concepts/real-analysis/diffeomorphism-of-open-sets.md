@@ -13,7 +13,7 @@ sources:
   - ref: petrunin-curves-and-surfaces
     loc: "8 Definitions, G Global parametrizations, p.81, surfaces-def.tex:252–262; 8.10 Exercise, 8.11 Advanced exercise, p.81, surfaces-def.tex:263–268; Semisolutions 8.10, 8.11, p.194, sol-new.tex:1223–1239; Appendix A, G Multivariable calculus, A.25 Inverse function theorem, p.182, prelim.tex:662–675"
     checked: original
-    note: "출처는 diffeomorphism 을 두 매끄러운 곡면 사이의 사상으로 정의한다(p.81: 매끄러운 매장 f : Σ → ℝ³ 이 모든 차트 s 에서 f ∘ s 가 regular 일 때 f 를 Σ 에서 Σ* = f(Σ) 로의 diffeomorphism 이라 한다). 이 항목은 ℝⁿ 의 두 열린집합 사이의 사상으로 정의하고 미분 횟수 k 를 이름에 적는다. 8.10 Exercise 는 diffeomorphism 의 역이 diffeomorphism 임을 보이라고 하고, 이 항목의 (3)의 (ii)가 열린집합판이다. 출처의 풀이(p.194)는 역함수 정리를 차트에서 쓰라고 한다. 8.11 Advanced exercise 는 평면의 열린집합들이 서로 diffeomorphic 임을 보이라고 하고, 그 풀이(p.194)는 'diffeomorphism from one open subset of the plane to another' 라는 말로 이 항목과 같은 뜻의 낱말을 쓴다. 출처의 역함수 정리 A.25(p.182)는 국소판이고, 이 항목의 (2)가 쓰는 전역판은 이 사이트의 k번 연속미분가능한 역함수 정리 (3)이다."
+    note: "출처는 diffeomorphism 을 두 매끄러운 곡면 사이의 사상으로 정의한다(p.81: 매끄러운 매장 f : Σ → ℝ³ 이 모든 차트 s 에서 f ∘ s 가 regular 일 때 f 를 Σ 에서 Σ* = f(Σ) 로의 diffeomorphism 이라 한다). 이 항목은 ℝⁿ 의 두 열린집합 사이의 사상으로 정의하고 미분 횟수 k 를 이름에 적는다. 8.10 Exercise 는 diffeomorphism 의 역이 diffeomorphism 임을 보이라고 하고, 이 항목의 (3)의 (ii)가 열린집합판이다. 출처의 풀이(p.194)는 역함수 정리를 차트에서 쓰라고 한다. 8.11 Advanced exercise 는 평면의 열린집합 가운데 (a) 점 n 개의 여집합끼리, (b) 매끄러운 닫힌 곡선으로 둘러싸인 열린 볼록집합끼리, (c) 아무 두 열린 볼록집합끼리, (d) 열린 별 모양 집합끼리가 diffeomorphic 임을 보이라고 하고, 그 풀이(p.194)는 'diffeomorphism from one open subset of the plane to another' 라는 말로 이 항목과 같은 뜻의 낱말을 쓴다. 출처의 역함수 정리 A.25(p.182)는 국소판이고, 이 항목의 (2)가 쓰는 전역판은 이 사이트의 k번 연속미분가능한 역함수 정리 (3)이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

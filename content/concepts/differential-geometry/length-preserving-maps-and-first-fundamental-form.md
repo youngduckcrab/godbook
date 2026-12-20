@@ -11,7 +11,7 @@ requires: [real-function-space, total-derivative, open-ball, continuity-of-sum-a
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "18 Comparison theorems, G Intrinsic isometries, p.160, polar-chart.tex:684–692; 18.16 Theorem 의 증명, p.161–162, polar-chart.tex:773–792"
+    loc: "18 Semigeodesic charts, G Intrinsic isometries, p.160, polar-chart.tex:684–692; H The remarkable theorem, 18.16 Theorem 의 증명, p.161–162, polar-chart.tex:773–792"
     checked: original
     note: "출처는 두 곡면 사이의 사상 f 가 모든 곡선 γ 에서 f ∘ γ 의 길이를 같게 하면 length-preserving 이라 하고, 매끄러운 전단사이기도 하면 intrinsic isometry 라 한다(p.160). 그 바로 뒤의 예는 s(x, y) = (cos x, sin x, y) 로 평면을 원기둥에 감는 사상이다. 18.16 Theorem(빼어난 정리)의 증명(p.161–162)은 차트 s 와 s* = f ∘ s 에서 좌표선 t ↦ s(t, v), t ↦ s(u, t) 의 길이가 지켜지는 것으로 ⟨s_u, s_u⟩ = ⟨s*_u, s*_u⟩, ⟨s_v, s_v⟩ = ⟨s*_v, s*_v⟩ 를 얻고, 곡선 t ↦ s(t, c − t) 의 길이가 지켜지는 것과 앞의 두 등식으로 ⟨s_u, s_v⟩ = ⟨s*_u, s*_v⟩ 를 얻는다. 출처는 길이가 지켜지는 것에서 곧바로 'we get the first and the third identities' 라고 적는다. 이 항목의 (1)의 (다) ⇒ (가)는 그 논법을 매개변수 평면의 곡선으로 진술하고, 길이의 등식에서 피적분함수의 값의 등식으로 가는 단계를 짧은 곡선의 귀류로 쓴 것이다. 출처의 대각선 방향은 e₁ − e₂ 이고 이 항목은 e₁ + e₂ 를 쓴다. 이 항목은 곡면 사이의 사상을 두지 않고 같은 매개변수 평면 위의 두 매개화를 비교한다."
   - ref: shifrin-differential-geometry

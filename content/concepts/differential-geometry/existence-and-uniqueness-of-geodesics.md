@@ -11,11 +11,11 @@ requires: [real-function-space, standard-inner-product, norm-in-inner-product-sp
 proof: full
 sources:
   - ref: shifrin-differential-geometry
-    loc: "2.4 Covariant Differentiation, Parallel Translation, and Geodesics, Proposition 4.3과 그 앞 문장, p.71; Appendix, Theorem 3.1, pp.118–119"
+    loc: "2.4 Covariant Differentiation, Parallel Translation, and Geodesics, Proposition 4.3과 그 앞 문장, p.71; Proposition 4.5 와 Example 7 뒤 Remark, pp.74–75; Appendix, Theorem 3.1, pp.118–119"
     checked: original
-    note: "출처 Proposition 4.3 은 곡면 M 의 점 P 와 접벡터 V ≠ 0 이 주어지면 ε > 0 과, α(0) = P, α′(0) = V 인 측지선 α : (−ε, ε) → M 이 하나뿐으로 있다고 진술하고, 바로 앞 문장에서 이것이 미분방정식의 기본 결과(부록 Theorem 3.1)의 따름이라고만 적는다. 부록 Theorem 3.1 은 f 가 연속이고 x 에 대해 립시츠이면 x′ = f(t, x), x(t₀) = x₀ 의 해가 어느 구간 위에 하나뿐으로 있다고 진술하고 증명은 다른 책을 가리킨다. 부록 Theorem 3.1 은 f 가 C^k 이면 해가 t 와 초깃값에 대해 C^k 라는 것도 적는다. 이 항목의 (3)과 (4)가 이 명제를 매개변수 평면의 곡선으로 진술한 것이고, (3)은 V = 0 인 경우도 담는다. 이 항목은 측지선 방정식을 위치와 속도를 이어 적은 1계 연립 방정식으로 바꾸고((2)) 그 오른쪽 변이 국소 립시츠임을 확인한 뒤((1)) 상미분방정식 입문의 정리를 쓴다. 출처 p.75 는 모든 매개화된 측지선이 모든 시각에 정의되는 곡면을 'complete' surface 라 부르며 그런 곡면에서 두 점이 가장 짧은 측지선으로 이어진다는 결과를 소개한다. 이 항목의 (5)는 최대 측지선을 정의하고, 반례 '열린 원판 위의 평면에서 최대 구간은 ℝ 가 아니다'에서 그 정의역이 ℝ 가 아닌 경우를 보인다."
+    note: "출처 Proposition 4.3 은 곡면 M 의 점 P 와 접벡터 V ≠ 0 이 주어지면 ε > 0 과, α(0) = P, α′(0) = V 인 측지선 α : (−ε, ε) → M 이 하나뿐으로 있다고 진술하고, 바로 앞 문장에서 이것이 미분방정식의 기본 결과(부록 Theorem 3.1)의 따름이라고만 적는다. 부록 Theorem 3.1 은 f 가 연속이고 x 에 대해 립시츠이면 x′ = f(t, x), x(t₀) = x₀ 의 해가 어느 구간 위에 하나뿐으로 있다고 진술하고 증명은 다른 책을 가리킨다. 부록 Theorem 3.1 은 f 가 C^k 이면 해가 t 와 초깃값에 대해 C^k 라는 것도 적는다. 이 항목의 (3)과 (4)가 이 명제를 매개변수 평면의 곡선으로 진술한 것이고, (3)은 V = 0 인 경우도 담는다. 이 항목은 측지선 방정식을 위치와 속도를 이어 적은 1계 연립 방정식으로 바꾸고((2)) 그 오른쪽 변이 국소 립시츠임을 확인한 뒤((1)) 상미분방정식 입문의 정리를 쓴다. 출처 pp.74–75 의 Remark 는 모든 매개화된 측지선이 모든 시각에 정의되는 곡면을 'complete' surface 라 부르며 그런 곡면에서 두 점이 가장 짧은 측지선으로 이어진다는 결과를 소개한다. 이 항목의 (5)는 최대 측지선을 정의하고, 반례 '열린 원판 위의 평면에서 최대 구간은 ℝ 가 아니다'에서 그 정의역이 ℝ 가 아닌 경우를 보인다."
   - ref: petrunin-curves-and-surfaces
-    loc: "15 Geodesics, B Existence and uniqueness, 15.6 Proposition, p.124, geodesics-new.tex:80–97; Proof of 15.6, p.125, geodesics-new.tex:172–218"
+    loc: "15 Geodesics, B Existence and uniqueness, 15.6 Proposition, p.124, geodesics-new.tex:80–97; Proof of 15.6, pp.125–126, geodesics-new.tex:172–218"
     checked: original
     note: "출처 15.6 Proposition 은 경계 없는 매끄러운 곡면 Σ 의 점 p 와 접벡터 v 에 대해, γ(0) = p, γ′(0) = v 인 측지선 γ 가 0 을 품는 최대 열린구간 위에 하나뿐으로 있다고 진술하고, (p, v, t) 에 대한 매끄러운 의존과 Σ 가 proper 이면 그 구간이 ℝ 라는 것을 덧붙인다. 증명은 접평면-법선 좌표의 그래프에서 15.7 Lemma 의 이계 연립 방정식에 상미분방정식의 정리를 써서 (−ε, ε) 위의 해를 얻고, 같은 초기 자료의 두 측지선이 어떤 t₀ > 0 에서 처음 갈라진다고 하면 그 점에서 다시 정리를 써 모순을 얻는다. 이 항목의 (5)는 곡면 대신 매개 곡면의 매개변수 평면에서 최대 측지선을 정의하고, 최대 해의 항목으로 존재와 유일성을 얻는다. 매끄러운 의존과 proper 인 곡면의 경우는 이 항목이 다루지 않는다. 반례 '열린 원판 위의 평면에서 최대 구간은 ℝ 가 아니다'는 출처가 둘째 부분에서 가정하는 proper 가 빠지면 최대 구간이 ℝ 가 아닐 수 있다는 것과 같은 현상이다."
 status: reviewed

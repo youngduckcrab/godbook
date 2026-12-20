@@ -17,7 +17,7 @@ sources:
   - ref: petrunin-curves-and-surfaces
     loc: "11 Curves in a surface, A Darboux frame, p.98, surfaces-curvature.tex:477–491"
     checked: original
-    note: "출처는 단위 속력 곡선의 가속도가 접벡터에 수직이므로 γ″(s) = k_g(s)·μ(s) + k_n(s)·Norm(s) 로 쓸 수 있다고 하고, k_g 와 k_n 을 측지 곡률과 법곡률이라 부르며, k_g = ⟨γ″, μ⟩ = ⟨tan′, μ⟩, k_n = ⟨γ″, Norm⟩ = ⟨tan′, Norm⟩ 이라고 적는다. (1)의 (iii)과 (2)가 이것을 일반 속력으로 넓힌 것이다(단위 속력이면 ‖γ′‖ = 1). 출처의 μ 는 이 사이트에서 ν_𝐱(c(t)) × 𝐭_γ(t) 이다."
+    note: "출처는 단위 속력 곡선의 가속도가 접벡터에 수직이므로 γ″(s) = k_g(s)·μ(s) + k_n(s)·ν(s) 로 쓸 수 있다고 하고, k_g 와 k_n 을 측지 곡률과 법곡률이라 부르며, k_g = ⟨γ″, μ⟩ = ⟨t′, μ⟩, k_n = ⟨γ″, ν⟩ = ⟨t′, ν⟩ 이라고 적는다. (1)의 (iii)과 (2)가 이것을 일반 속력으로 넓힌 것이다(단위 속력이면 ‖γ′‖ = 1). 출처의 μ 는 이 사이트에서 ν_𝐱(c(t)) × 𝐭_γ(t) 이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

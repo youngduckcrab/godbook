@@ -13,7 +13,7 @@ sources:
   - ref: shifrin-differential-geometry
     loc: "2.2 The Gauss Map and the Second Fundamental Form, p.49; 2.3 Exercises, 연습문제 9, p.65"
     checked: original
-    note: "출처는 p.49 에서 단위 법벡터 n 의 방향을 뒤집으면 주곡률의 부호가 바뀌고, 가우스 곡률은 둘의 곱이라 단위 법벡터의 선택에 따르지 않으며, 평균 곡률의 부호는 그 선택에 따른다고 적는다. (4)가 매개변수를 바꿔 단위 법벡터가 −1 배가 될 때(ε = −1) 같은 것을 모양 연산자의 행렬식, 대각합, 고윳값으로 진술한 것이다. 2.3 Exercises 의 연습문제 9(p.65)는 국소적으로 합동이 아닌 두 매개 곡면으로 I = I 인 것과 II = II 인 것의 예를 들라고 하고, (b)에 '가장 간단한 곡면들의 매개변수를 바꿔 보라'는 힌트를 단다. 매개변수를 바꿀 때 제2 기본 형식이 (2)대로 바뀐다는 것이 그 힌트가 기대는 사실이다. 출처는 곡면 M 위에서 단위 법벡터와 모양 연산자를 정의하고 II_P 를 접벡터의 쌍선형형식으로 두며, 매개변수를 바꿀 때 행렬 II_P 가 어떻게 바뀌는지를 명제나 연습문제로 적지 않는다. 2.1 Exercises 의 연습문제 14(b)(p.43)와 2.3 Exercises 의 연습문제 18(c)(p.66)는 매개변수를 바꿔 제1 기본 형식을 원하는 꼴로 만드는 문제이고 제2 기본 형식은 다루지 않는다."
+    note: "출처는 p.49 에서 단위 법벡터 n 의 방향을 뒤집으면 주곡률의 부호가 바뀌고, 가우스 곡률은 둘의 곱이라 단위 법벡터의 선택에 따르지 않으며, 평균 곡률의 부호는 그 선택에 따른다고 적는다. (4)가 매개변수를 바꿔 단위 법벡터가 −1 배가 될 때(ε = −1) 같은 것을 모양 연산자의 행렬식, 대각합, 고윳값으로 진술한 것이다. 2.3 Exercises 의 연습문제 9(p.65)는 국소적으로 합동이 아닌 두 매개 곡면으로 I = I 인 것과 II = II 인 것의 예를 들라고 하고, (b)에 'Try reparametrizing some of our simplest surfaces' 라는 힌트를 단다. 매개변수를 바꿀 때 제2 기본 형식이 (2)대로 바뀐다는 것이 그 힌트가 기대는 사실이다. 출처는 곡면 M 위에서 단위 법벡터와 모양 연산자를 정의하고 II_P 를 접벡터의 쌍선형형식으로 두며, 매개변수를 바꿀 때 행렬 II_P 가 어떻게 바뀌는지를 명제나 연습문제로 적지 않는다. 2.1 Exercises 의 연습문제 14(b)(p.43)와 2.3 Exercises 의 연습문제 18(c)(p.66)는 매개변수를 바꿔 제1 기본 형식을 원하는 꼴로 만드는 문제이고 제2 기본 형식은 다루지 않는다."
   - ref: petrunin-curves-and-surfaces
     loc: "10 Curvatures, B Principal curvatures, p.93, surfaces-curvature.tex:114; C More curvatures, p.93–94, surfaces-curvature.tex:148, 170; D Shape operator, 10.4 Theorem, p.94–95, surfaces-curvature.tex:218–280"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: teo-brioschi-formula
     loc: "3 Brioschi Formula, p.5, Brioschi_Formula_for_Gaussian_Curvature.tex:168"
     checked: original
-    note: "출처는 브리오스키 공식 앞에서 '곡면의 제2 기본 형식은 곡면의 방향에 따르지만 가우스 곡률은 그렇지 않다'고 적는다. (2)의 ε 와 (4)의 행렬식이 이 문장의 매개 곡면판이다."
+    note: "출처는 브리오스키 공식 앞에서 'Although the second fundamental form of a surface depends on the orientation of a surface, the Gaussian curvature does not' 라고 적는다. (2)의 ε 와 (4)의 행렬식이 이 문장의 매개 곡면판이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

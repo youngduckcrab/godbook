@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, hyperbolic-cosine-
 proof: full
 sources:
   - ref: shifrin-differential-geometry
-    loc: "2.2 The Gauss Map and the Second Fundamental Form, Definition (Gaussian curvature, mean curvature, minimal surface, flat), p.49; 2.2 Exercises, 연습문제 3(c), (d), p.53, 연습문제 20, p.55–56; 2.3 Exercises, 연습문제 6, p.64"
+    loc: "2.2 The Gauss Map and the Second Fundamental Form, Definition (Gaussian curvature, mean curvature, minimal surface, flat), p.49; Example 6, p.49–50; 2.2 Exercises, 연습문제 3(c), (d), p.53, 연습문제 20, p.55–56; 2.3 Exercises, 연습문제 6, p.64"
     checked: original
-    note: "출처의 Definition(p.49)은 'We say M is a minimal surface if H = 0 and flat if K = 0.' 이라고 정의한다. 이 항목의 정의가 이것이고, 출처의 곡면 M 대신 매개 곡면에 이름을 붙인다. 연습문제 3(p.53)은 (c) 나선면 x(u, v) = (u cos v, u sin v, bv) 와 (d) 현수면 x(u, v) = a(cosh u cos v, cosh u sin v, u) 의 H 와 K 를 구하라 한다. (4)의 (ii), (iii)이 그 계산이다. 연습문제 20(p.55–56)은 극소 곡면인 회전면을 경선을 그래프 y = h(u), z = u 로 써서 분석하게 하고, (b)에서 H = 0 인 것이 h(u)h″(u) = 1 + h′(u)² 일 때임을, (c)에서 그 해가 h(u) = (1/c)cosh(cu + b) 임을 얻게 한다. 이 항목은 그 분류를 진술하지 않는다. (4)의 (iii)의 현수면은 c = 1, b = 0 인 경우를 z축 둘레로 돌린 것이다. 2.3 절의 연습문제 6(p.64)은 ℝ³ 안에 콤팩트한 극소 곡면이 없음을 보이라 한다."
+    note: "출처의 Definition(p.49)은 'We say M is a minimal surface if H = 0 and flat if K = 0.' 이라고 정의한다. 이 항목의 정의가 이것이고, 출처의 곡면 M 대신 매개 곡면에 이름을 붙인다. 연습문제 3(p.53)은 (c) 나선면 x(u, v) = (u cos v, u sin v, bv) 와 (d) 현수면 x(u, v) = a(cosh u cos v, cosh u sin v, u) 의 H 와 K 를 구하라 한다. (4)의 (ii), (iii)이 그 계산이다. 연습문제 20(p.55–56)은 극소 곡면인 회전면을 경선을 그래프 y = h(u), z = u 로 써서 분석하게 하고, (b)에서 H = 0 인 것이 h(u)h″(u) = 1 + h′(u)² 일 때임을, (c)에서 그 해가 h(u) = (1/c)cosh(cu + b) 임을 얻게 한다. 이 항목은 그 분류를 진술하지 않는다. (4)의 (iii)의 현수면은 c = 1, b = 0 인 경우를 z축 둘레로 돌린 것이다. 2.3 절의 연습문제 6(p.64)은 ℝ³ 안에 콤팩트한 극소 곡면이 없음을 보이라 한다. 반례 '원점에서 평균 곡률이 0 인 안장은 극소 곡면이 아니다'의 안장은 2.2절 Example 6(p.49–50)의 안장 x(u, v) = (u, v, uv) 와 같은 대상이고, 출처가 계산한 두 주곡률의 합은 uv = 0 일 때만 0 이다."
   - ref: petrunin-curves-and-surfaces
     loc: "10 Curvatures, C More curvatures, p.94, surfaces-curvature.tex:172; 11 Curves in a surface, 11.8 Exercise 와 11.9 Exercise, p.101, surfaces-curvature.tex:630–642"
     checked: original

@@ -11,9 +11,9 @@ requires: [real-function-space, standard-inner-product, norm-in-inner-product-sp
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "15 Geodesics, A Definition, p.123–124, geodesics-new.tex:5–11, 15.5 Exercise, geodesics-new.tex:63–67"
+    loc: "15 Geodesics, A Definition, p.123–124, geodesics-new.tex:5–11, 15.5 Exercise, geodesics-new.tex:63–67; E Shortest paths are geodesics, 15.13 Exercise, p.129, geodesics-new.tex:336–340"
     checked: original
-    note: "출처는 매끄러운 곡면 위의 매끄러운 곡선 γ 가 모든 t 에서 가속도 γ″(t) 가 접평면 T_{γ(t)} 에 수직일 때 geodesic 이라 한다. 이 항목의 정의가 이것을 매개 곡면 𝐱 와 매개변수 평면의 곡선 c 로 옮긴 것이고, 매끄러움 대신 두 번 연속미분가능을 가정한다. 출처의 연습문제 15.1 은 나선 (cos t, sin t, t) 가 원기둥 x² + y² = 1 의 측지선임을 보이라고 한다. 예시 '원기둥의 나선'에서 r = 1, a = ω = 1, b = φ = 0 으로 둔 것이 이 곡선이다. 출처의 연습문제 15.5 는 평면에 대해 거울 대칭인 곡면과 그 평면이 만나는 곡선을 호의 길이로 매개화하면 측지선임을 보이라고 한다. 반례 '적도가 아닌 위선'의 끝에 든 적도는 평면 y₃ = 0 에 대해 대칭인 구면의 경우이다."
+    note: "출처는 매끄러운 곡면 위의 매끄러운 곡선 γ 가 모든 t 에서 가속도 γ″(t) 가 접평면 T_{γ(t)} 에 수직일 때 geodesic 이라 한다. 이 항목의 정의가 이것을 매개 곡면 𝐱 와 매개변수 평면의 곡선 c 로 옮긴 것이고, 매끄러움 대신 두 번 연속미분가능을 가정한다. 출처의 연습문제 15.1 은 나선 (cos t, sin t, t) 가 원기둥 x² + y² = 1 의 측지선임을 보이라고 한다. 예시 '원기둥의 나선'에서 r = 1, a = ω = 1, b = φ = 0 으로 둔 것이 이 곡선이다. 출처의 연습문제 15.13(p.129)도 같은 나선 (cos t, sin t, t) 를 [0, 2π] 위에서 보며 측지선이지만 최단 경로는 아님을 보이라고 한다. 출처의 연습문제 15.5 는 평면에 대해 거울 대칭인 곡면과 그 평면이 만나는 곡선을 호의 길이로 매개화하면 측지선임을 보이라고 한다. 반례 '적도가 아닌 위선'의 끝에 든 적도는 평면 y₃ = 0 에 대해 대칭인 구면의 경우이다."
   - ref: shifrin-differential-geometry
     loc: "2.4 Covariant Differentiation, Parallel Translation, and Geodesics, Definition (covariant derivative), p.67; Definition (geodesic)과 그 앞 문단, p.70; Example 5, p.71; Example 6 (a), p.72; 2.4 Exercises, 연습문제 4, 6, p.75"
     checked: original

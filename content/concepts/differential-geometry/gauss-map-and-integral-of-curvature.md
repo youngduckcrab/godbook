@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, standard-inner-pro
 proof: full
 sources:
   - ref: shifrin-differential-geometry
-    loc: "2.2 The Gauss Map and the Second Fundamental Form, 첫 문단과 Example 1, p.44; Example 7 뒤의 Remark, p.51"
+    loc: "2.2 The Gauss Map and the Second Fundamental Form, 첫 문단과 Example 1, p.44; Example 2, p.46; Example 7 뒤의 Remark, p.51"
     checked: original
-    note: "출처는 곡면 M 의 각 점 P 에 단위 법벡터 n(P) 를 대응시키는 함수 n : M → Σ(단위 구면)를 Gauss map 이라 부르고(p.44), Example 1 에서 (a) 평면에서는 Gauss map 이 상수, (b) 원기둥에서는 곡면 전체를 구면의 적도로 보낸다, (c) 원점 중심 구면에서는 (정규화한) 위치벡터, (d) 안장에서는 Gauss map 이 '“reverse orientation”' 하는 것처럼 보인다고 적는다. 이 항목은 출처의 n 을 매개변수 영역 위의 사상 ν_𝐱 로 두고, (b)와 (d)를 반례 '원기둥의 가우스 사상은 어디서도 정칙 매개 곡면이 아니다' 와 예 '안장의 원점에서 가우스 사상의 방향' 에서 계산한다. p.51 의 Remark 는 주방향을 변으로 하는 작은 곡선 직사각형이 가우스 사상으로 변이 k₁h₁, k₂h₂ 인 직사각형에 가까운 것으로 옮겨지므로 'K = k₁k₂ is the factor by which n distorts signed area as it maps M to Σ' 라는 가우스의 원래 해석을 적고, 원기둥에서는 직사각형이 선분으로 납작해지고 안장에서는 방향이 뒤집혀 가우스 곡률이 음수라고 적는다. 이 항목의 (1)–(4)는 그 해석을 넓이의 적분과 단위 법벡터의 부호로 진술하고 증명한 것이다."
+    note: "출처는 곡면 M 의 각 점 P 에 단위 법벡터 n(P) 를 대응시키는 함수 n : M → Σ(단위 구면)를 Gauss map 이라 부르고(p.44), Example 1 에서 (a) 평면에서는 Gauss map 이 상수, (b) 원기둥에서는 곡면 전체를 구면의 적도로 보낸다, (c) 원점 중심 구면에서는 (정규화한) 위치벡터, (d) 안장에서는 Gauss map 이 '“reverse orientation”' 하는 것처럼 보인다고 적는다. 이 항목은 출처의 n 을 매개변수 영역 위의 사상 ν_𝐱 로 두고, (b)와 (d)를 반례 '원기둥의 가우스 사상은 어디서도 정칙 매개 곡면이 아니다' 와 예 '안장의 원점에서 가우스 사상의 방향' 에서 계산한다. 예시 '반구의 가우스 사상은 넓이를 r⁻² 배한다'의 ν = r⁻¹𝐱 는 (c)와, 반지름 a 인 원점 중심 구면에서 n = (1/a)x 라 적는 Example 2(p.46)와 같은 계산이다. p.51 의 Remark 는 주방향을 변으로 하는 작은 곡선 직사각형이 가우스 사상으로 변이 k₁h₁, k₂h₂ 인 직사각형에 가까운 것으로 옮겨지므로 'K = k₁k₂ is the factor by which n distorts signed area as it maps M to Σ' 라는 가우스의 원래 해석을 적고, 원기둥에서는 직사각형이 선분으로 납작해지고 안장에서는 방향이 뒤집혀 가우스 곡률이 음수라고 적는다. 이 항목의 (1)–(4)는 그 해석을 넓이의 적분과 단위 법벡터의 부호로 진술하고 증명한 것이다."
   - ref: petrunin-curves-and-surfaces
     loc: "9 First-order structure, F Normal vector and orientation, p.88, first-order.tex:321–330; 10 Curvatures, D Shape operator, 10.7 Corollary 와 그 증명, p.96, surfaces-curvature.tex:330–362"
     checked: original

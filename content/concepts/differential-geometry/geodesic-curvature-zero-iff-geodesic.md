@@ -11,9 +11,9 @@ requires: [real-function-space, standard-inner-product, norm-in-inner-product-sp
 proof: full
 sources:
   - ref: shifrin-differential-geometry
-    loc: "2.4 Covariant Differentiation, Parallel Translation, and Geodesics, Definition (geodesic) 아래 문단과 Figure 4.3 아래 문단, p.70–71; 2.4 Exercises, 연습문제 3, p.75"
+    loc: "2.4 Covariant Differentiation, Parallel Translation, and Geodesics, Definition (geodesic) 아래 문단과 Figure 4.3 아래 문단, p.70–71; 2.4 Exercises, 연습문제 1, 3, p.75"
     checked: original
-    note: "출처는 호의 길이로 매개화된 곡선 α 의 곡률 벡터를 다르부 틀로 나눈 뒤 'This terminology arises from the fact that α is a geodesic if and only if its geodesic curvature vanishes' 라고 적는다(p.71). 출처는 측지선을 정의한 문단(p.70)에서 매개화되지 않은 곡선은 호의 길이 매개화가 측지선일 때 측지선이라 부른다고 하므로, 이 문장은 (3)의 꼴과 같다. 연습문제 2.4.3 은 호의 길이로 매개화되지 않은 곡선의 속도 벡터가 평행인 것이 정확히 κ_g = 0 이고 υ′ = 0 일 때임을 보이라고 한다. (1)이 같은 조건을 속도의 평행 대신 측지선(가속도가 접평면에 수직)으로 진술한 것이다."
+    note: "출처는 호의 길이로 매개화된 곡선 α 의 곡률 벡터를 다르부 틀로 나눈 뒤 'This terminology arises from the fact that α is a geodesic if and only if its geodesic curvature vanishes' 라고 적는다(p.71). 출처는 측지선을 정의한 문단(p.70)에서 매개화되지 않은 곡선은 호의 길이 매개화가 측지선일 때 측지선이라 부른다고 하므로, 이 문장은 (3)의 꼴과 같다. 연습문제 2.4.3 은 호의 길이로 매개화되지 않은 곡선의 속도 벡터가 평행인 것이 정확히 κ_g = 0 이고 υ′ = 0 일 때임을 보이라고 한다. (1)이 같은 조건을 속도의 평행 대신 측지선(가속도가 접평면에 수직)으로 진술한 것이고, 반례 '점점 빨라지는 가로 원'은 그 연습문제의 υ′ = 0 이 깨지는 경우이다. 연습문제 2.4.1 은 원기둥 x² + y² = a² 위의 원 x² + y² = a², z = 0 을 따라 벡터 (0, 0, 1) 을 평행 이동하게 하며, 예시 '원기둥의 가로 원'과 같은 곡선을 다룬다."
   - ref: petrunin-curves-and-surfaces
     loc: "16 Parallel transport, D Total geodesic curvature, p.137, parallel-new.tex:144–149; 15 Geodesics, A Definition, 15.5 Exercise, p.124, geodesics-new.tex:63–67"
     checked: original

@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, hyperbolic-cosine-and-sine, regular-curve, si
 proof: full
 sources:
   - ref: shifrin-differential-geometry
-    loc: "2.2 The Gauss Map and the Second Fundamental Form, Example 8, p.51–52; 2.2 Exercises, 연습문제 6, p.54; 2.3 Exercises, 연습문제 1, 2(c), p.64; 3.1 Exercises, 연습문제 8, p.90"
+    loc: "2.2 The Gauss Map and the Second Fundamental Form, Example 8, p.51–52; Definition (parabolic point), p.50; 2.2 Exercises, 연습문제 6, p.54; 2.3 Exercises, 연습문제 1, 2(c), p.64; 3.1 Exercises, 연습문제 8, p.90"
     checked: original
-    note: "Example 8(p.51–52)은 견인선(tractrix)을 x축 둘레로 돌린 유사구 x(u, v) = (u − tanh u, sech u cos v, sech u sin v)(u > 0)에서 k₁ = −1/sinh u, k₂ = sinh u, K = −1 을 얻는다. (5)의 회전면은 이것과 같은 생성 곡선을 z축 둘레로 돌린 꼴이고, 주곡률 −1/sinh t, sinh t 는 출처의 것과 같다. 연습문제 2.2.6(p.54)은 유사구의 두 기본 형식을 계산해 Example 8 의 주곡률과 가우스 곡률을 확인하라 한다. (5)의 증명이 그 계산이다. 2.3 절의 연습문제 1 과 2(c)(p.64)는 원뿔 x(u, v) = (u cos v, u sin v, u) 와 (u cos v, u sin v, cu) 의 크리스토펠 기호를 구하라 한다. 3.1 절의 연습문제 8(p.90)은 포물면 x(u, v) = (u cos v, u sin v, u²) 의 K 를 직접 구하고 전곡률을 계산하라 한다. (2)의 포물면은 같은 상을 그래프로 매개화한 것이다."
+    note: "Example 8(p.51–52)은 견인선(tractrix)을 x축 둘레로 돌린 유사구 x(u, v) = (u − tanh u, sech u cos v, sech u sin v)(u > 0)에서 k₁ = −1/sinh u, k₂ = sinh u, K = −1 을 얻는다. (5)의 회전면은 이것과 같은 생성 곡선을 z축 둘레로 돌린 꼴이고, 주곡률 −1/sinh t, sinh t 는 출처의 것과 같다. 연습문제 2.2.6(p.54)은 유사구의 두 기본 형식을 계산해 Example 8 의 주곡률과 가우스 곡률을 확인하라 한다. (5)의 증명이 그 계산이다. 2.3 절의 연습문제 1 과 2(c)(p.64)는 원뿔 x(u, v) = (u cos v, u sin v, u) 와 (u cos v, u sin v, cu) 의 크리스토펠 기호를 구하라 한다. 3.1 절의 연습문제 8(p.90)은 포물면 x(u, v) = (u cos v, u sin v, u²) 의 K 를 직접 구하고 전곡률을 계산하라 한다. (2)의 포물면은 같은 상을 그래프로 매개화한 것이다. 반례 '가우스 곡률이 0 이라고 평면점은 아니다'는 출처 p.50 의 Definition 이 K = 0 이지만 평면점이 아닌 점을 parabolic point 라 따로 부르는 것과 같은 구별이다."
   - ref: petrunin-curves-and-surfaces
-    loc: "10 Curvatures, B Principal curvatures, p.92, surfaces-curvature.tex:106–110; 11 Curves in a surface, 11.7 Exercise 와 그 뒤의 문단, p.100–101, surfaces-curvature.tex:591–627; 11.14 Exercise, p.101, surfaces-curvature.tex:657–662"
+    loc: "10 Curvatures, B Principal curvatures, p.92, surfaces-curvature.tex:106–110; 11 Curves in a surface, 11.7 Exercise 와 그 뒤의 문단, p.100–101, surfaces-curvature.tex:591–627; 11.11 Exercise, p.101, surfaces-curvature.tex:657–661"
     checked: original
-    note: "출처는 접평면–법선 좌표에서 곡면을 그래프 z = f(x, y) 로 나타내면 주곡률이 f 의 헤세 행렬의 고윳값이라고 적는다(:106–110). (1)은 접평면이 수평이 아닌 점까지 그래프의 곡률을 일계·이계 편도함수로 나타낸 것이다. 11.7 Exercise 는 x축 둘레의 회전면에서 위선 방향과 경선 방향의 주곡률이 |x′|/y 와 −y″/|x′| 임을 보이고, (c)에서 가우스 곡률이 −1 인 것은 y″ = y 일 때라고 보이라 한다. 그 뒤 문단은 y = e^{−s} 인 경우의 생성 곡선을 견인선, 회전면을 유사구라 부르고 가우스 곡률이 늘 −1 이라고 적는다(:626–627). (5)의 생성 곡선을 속력이 1 이 되게 다시 매기면 회전축까지의 거리가 e^{−s} 가 된다. 11.14 Exercise 는 가우스 곡률이 0 인 회전면의 생성 그래프가 일차함수임을 보이라 한다. (4)의 원뿔은 생성 곡선이 선분인 경우이다."
+    note: "출처는 접평면–법선 좌표에서 곡면을 그래프 z = f(x, y) 로 나타내면 주곡률이 f 의 헤세 행렬의 고윳값이라고 적는다(:106–110). (1)은 접평면이 수평이 아닌 점까지 그래프의 곡률을 일계·이계 편도함수로 나타낸 것이다. 11.7 Exercise 는 x축 둘레의 회전면에서 위선 방향과 경선 방향의 주곡률이 |x′|/y 와 −y″/|x′| 임을 보이고, (c)에서 가우스 곡률이 −1 인 것은 y″ = y 일 때라고 보이라 한다. 그 뒤 문단은 y = e^{−s} 인 경우의 생성 곡선을 견인선, 회전면을 유사구라 부르고 가우스 곡률이 늘 −1 이라고 적는다(:626–627). (5)의 생성 곡선을 속력이 1 이 되게 다시 매기면 회전축까지의 거리가 e^{−s} 가 된다. 11.11 Exercise 는 가우스 곡률이 0 인 회전면의 생성 그래프가 일차함수임을 보이라 한다. (4)의 원뿔은 생성 곡선이 선분인 경우이다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

@@ -13,7 +13,7 @@ sources:
   - ref: petrunin-curves-and-surfaces
     loc: "16 Parallel transport, D Total geodesic curvature, p.137, parallel-new.tex:144–178; 6 Signed curvature, C Total signed curvature, p.57, plane-curves.tex:175–185"
     checked: original
-    note: "출처는 매끄러운 단위 속력 곡선 γ : 𝕀 → Σ 의 전체 측지 곡률을 'tgc γ := ∫_𝕀 k_g(t)·dt' 로 정의하고, 조각마다 매끄러운 곡선에는 조각들의 전체 측지 곡률에 이음점의 부호 있는 바깥각을 더한 것으로 정의한다. 이 항목은 앞의 정의를 일반 속력으로 쓴 것이고((4)가 단위 속력의 경우이다), 기호 tgc 를 출처에서 가져와 곡면과 매개변수 평면의 곡선을 함께 적는다. 바깥각을 더하는 정의는 두지 않는다. 출처는 평면에서 측지 곡률이 부호 곡률과 같으므로 같은 기호를 쓴다고 적는다. 확인 질문 '평면을 그대로 매개화한 곡면 위의 곡선이면 전체 측지 곡률은?'의 답 θ(b) − θ(a) 는 출처 2장의 전체 부호 곡률의 식(6장 C 절의 tgc γ = θ(b) − θ(a))과 같다."
+    note: "출처는 매끄러운 단위 속력 곡선 γ : 𝕀 → Σ 의 전체 측지 곡률을 'Ψ(γ) := ∫_𝕀 k_g(t)·dt' 로 정의하고(원본의 매크로 이름은 tgc 이고 인쇄된 기호는 Ψ 이다), 조각마다 매끄러운 곡선에는 조각들의 전체 측지 곡률에 이음점의 부호 있는 바깥각을 더한 것으로 정의한다. 이 항목은 앞의 정의를 일반 속력으로 쓴 것이고((4)가 단위 속력의 경우이다), 기호 tgc 에 곡면과 매개변수 평면의 곡선을 함께 적는다. 바깥각을 더하는 정의는 두지 않는다. 출처는 평면에서 측지 곡률이 부호 곡률과 같으므로 같은 기호를 쓴다고 적는다. 확인 질문 '평면을 그대로 매개화한 곡면 위의 곡선이면 전체 측지 곡률은?'의 답 θ(b) − θ(a) 는 출처 6장 C 절의 전체 부호 곡률의 식 Ψ(γ) = θ(b) − θ(a) 와 같다."
   - ref: shifrin-differential-geometry
     loc: "3.1 Holonomy and the Gauss-Bonnet Theorem, Example 1, p.81; p.82; Theorem 1.6 and Corollary 1.7, p.83; Remark after Example 3, p.84; Exercises 3.1, 1, 8(a), 9(a), pp.89–90"
     checked: original

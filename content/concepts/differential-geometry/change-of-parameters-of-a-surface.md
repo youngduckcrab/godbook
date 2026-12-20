@@ -17,7 +17,7 @@ sources:
   - ref: shifrin-differential-geometry
     loc: "2.1 Parametrized Surfaces and the First Fundamental Form, Remark, p.38–39; Exercises 2.1 의 15, p.43"
     checked: original
-    note: "출처는 접평면 T_P M 을 정칙 매개화 x 의 x_u, x_v 의 생성으로 정의한 뒤(p.38), Remark 에서 두 사람이 서로 다른 매개화를 고르면 같은 평면이 나오는지를 묻고 이 과정에서는 깊이 다루지 않겠다며 Exercise 15 를 풀어 보라고 한다(p.38–39). Exercise 15(p.43)는 같은 점 P 근처의 두 매개화 x, y 에서 Span(x_u, x_v) = Span(y_s, y_t) 를 보이게 하고, 힌트로 f = x⁻¹ ∘ y 가 C¹ 사상이라는 것을 주고 연쇄법칙으로 y_s, y_t ∈ Span(x_u, x_v) 를 보이라고 한다. 이 항목의 (3)은 그 결론을 𝐱 ∘ φ 의 꼴에서 진술한 것이다. 출처가 힌트에서 주는 'x⁻¹ ∘ y 가 C¹' 은 이 사이트에서는 두 매개화의 전이 사상 항목이 증명한다."
+    note: "출처는 접평면 T_P M 을 정칙 매개화 x 의 x_u, x_v 의 생성으로 정의한 뒤(p.38), Remark 에서 두 사람이 서로 다른 매개화를 고르면 같은 평면이 나오는지를 묻고 이 과정에서는 깊이 다루지 않겠다며 Exercise 15 를 풀어 보라고 한다(p.38–39). Exercise 15(p.43)는 같은 점 P 근처의 두 매개화 x, y 에서 Span(x_u, x_v) = Span(y_s, y_t) 를 보이게 하고, 힌트로 f = x⁻¹ ∘ y 가 C¹ 사상이라는 것을 주고 연쇄법칙으로 y_s, y_t ∈ Span(x_u, x_v) 를 보이라고 한다. 이 항목의 (3)은 그 결론을 𝐱 ∘ φ 의 꼴에서 진술한 것이다. 출처가 힌트에서 주는 사실, 곧 x⁻¹ ∘ y 가 C¹ 사상이라는 것은 이 사이트에서는 두 매개화의 전이 사상 항목이 증명한다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

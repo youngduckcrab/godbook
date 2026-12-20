@@ -11,9 +11,9 @@ requires: [real-function-space, standard-basis, standard-inner-product, norm-in-
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "9 First-order structure, A Tangent plane, 9.1 Definition, 9.2 Proposition and definition, p.82, first-order.tex:3–45; 9.4 Exercise, p.83, first-order.tex:53–56"
+    loc: "9 First-order structure, A Tangent plane, 9.1 Definition, 9.2 Proposition and definition, p.82–83, first-order.tex:3–45; 9.4 Exercise, p.83, first-order.tex:53–56"
     checked: original
-    note: "출처는 매끄러운 곡면 Σ ⊆ ℝ³ 의 점 p 에서, Σ 안을 달리며 p 에서 속도가 w 인 곡선이 있을 때 w 를 접벡터라 하고(9.1 Definition), 접벡터 전체가 평면을 이루며 국소 차트 s 에서 s_u, s_v 가 그것을 생성한다는 것을 증명과 함께 적고 그 평면을 tangent plane T_p 라 부른다(9.2 Proposition and definition, p.82). 증명은 곡선을 s(u(t), v(t)) 로 쓰고 연쇄법칙으로 γ′ = s_u u′ + s_v v′ 를 얻은 뒤 'The smooth functions t ↦ u(t) and t ↦ v(t) can be chosen arbitrarily' 로 거꾸로를 맺는다. 출처는 T_p 를 ℝ³ 의 선형 부분공간으로도, p 를 지나는 평행한 평면(affine tangent plane)으로도 볼 수 있다고 적는다. 이 항목은 접평면을 사상 𝐱 와 매개변수 점 p 에 대해 두 편도함수의 생성으로 정의하고, 출처의 9.2 를 (2)로 진술한다. (2)의 (ii)는 출처가 '마음대로 고를 수 있다'고 하는 곡선을 직선 p + s(a, b) 로 정한 것이다. 9.4 Exercise 는 p 근처가 그래프 z = f(x, y) 인 것과 T_p 가 수직(vertical)이 아닌 것이 같다는 것을 보이게 한다. (5)의 (i)의 e₃ ∉ T_p𝐱 는 그 한 방향의 그래프 쪽 사실이다."
+    note: "출처는 매끄러운 곡면 Σ ⊆ ℝ³ 의 점 p 에서, Σ 안을 달리며 p 에서 속도가 w 인 곡선이 있을 때 w 를 접벡터라 하고(9.1 Definition), 접벡터 전체가 평면을 이루며 국소 차트 s 에서 s_u, s_v 가 그것을 생성한다는 것을 증명과 함께 적고 그 평면을 tangent plane T_p 라 부른다(9.2 Proposition and definition, p.82). 증명은 곡선을 s(u(t), v(t)) 로 쓰고 연쇄법칙으로 γ′ = s_u u′ + s_v v′ 를 얻은 뒤 'The smooth functions t ↦ u(t) and t ↦ v(t) can be chosen arbitrarily' 로 거꾸로를 맺는다. 출처는 T_p 를 ℝ³ 의 선형 부분공간으로도, p 를 지나는 평행한 평면(affine tangent plane)으로도 볼 수 있다고 적는다. 이 항목은 접평면을 사상 𝐱 와 매개변수 점 p 에 대해 두 편도함수의 생성으로 정의하고, 출처의 9.2 를 (2)로 진술한다. (2)의 (ii)는 출처가 'can be chosen arbitrarily' 라고 하는 함수 u(t), v(t) 로 정하는 곡선을 직선 p + s(a, b) 로 정한 것이다. 9.4 Exercise 는 p 근처가 그래프 z = f(x, y) 인 것과 T_p 가 수직(vertical)이 아닌 것이 같다는 것을 보이게 한다. (5)의 (i)의 e₃ ∉ T_p𝐱 는 그 한 방향의 그래프 쪽 사실이다."
   - ref: shifrin-differential-geometry
     loc: "2.1 Parametrized Surfaces and the First Fundamental Form, Definition (tangent plane), p.38; Remark, p.38–39; 2.2 The Gauss Map and the Second Fundamental Form, Example 6, p.49"
     checked: original

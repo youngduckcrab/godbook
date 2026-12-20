@@ -11,7 +11,7 @@ requires: [real-function-space, standard-inner-product, norm-in-inner-product-sp
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "8 Definitions, B Smooth surfaces, Examples, p.76–77, surfaces-def.tex:29–53; 11 Curvature, Euler's formula, 11.9 Exercise, p.101, surfaces-curvature.tex:638–642"
+    loc: "8 Definitions, B Smooth surfaces, Examples, p.76–77, surfaces-def.tex:29–53; 11 Curves in a surface, B Euler's formula, 11.9 Exercise, p.101, surfaces-curvature.tex:638–642"
     checked: original
     note: "출처 B 절의 Examples(p.76–77)는 평면을 일차함수의 그래프로, 단위 구를 열린 단위 원판 위의 여섯 그래프 z = ±√(1 − x² − y²) 등으로 덮어 곡면임을 보인다. 이 항목의 (1)의 그래프 매개화, (2)의 평면, (3)의 위반구가 그 쓰임이다(출처는 반지름 1, 이 항목은 반지름 r). 출처 11.9 Exercise(p.101)의 나선면은 s(u, v) = (u sin v, u cos v, v) 이고, (7)은 첫 두 성분을 바꾸고 셋째 성분에 b 를 곱한 꼴이다."
   - ref: shifrin-differential-geometry

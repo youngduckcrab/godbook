@@ -13,7 +13,7 @@ sources:
   - ref: petrunin-curves-and-surfaces
     loc: "9 First-order structure, F Normal vector and orientation, p.88–89, first-order.tex:311–342; 9.10 Exercise, p.89, first-order.tex:344–347"
     checked: original
-    note: "출처는 곡면 Σ 위의 연속 사상 ν 로 늘 ν(p) ⊥ T_p 이고 |ν(p)| = 1 인 것을 단위 법벡터장(normal field)이라 하고, 그런 ν 를 갖춘 곡면을 oriented 라 하며 'Each orientable surface admits two orientations: ν and −ν' 라고 적는다(p.88). 이어서 차트 s(u, v) 마다 ν = s_u × s_v / |s_u × s_v| 가 방향을 준다고 하고, s_u, s_v 가 일차독립이라 외적이 0 이 아니며 접평면에 수직이라는 것과 'Evidently' 연속이라는 것을 근거로 든다(p.88–89). 이 항목의 정의는 이 식을 매개 곡면 𝐱 에 둔 것이고, (1)과 (3)의 연속은 출처가 근거로 드는 두 사실을 이 사이트의 항목으로 증명한 것이다. 출처의 '두 방향'은 연결인 곡면 위의 연속 단위 법벡터장에 관한 말이고, 이 항목의 (1)의 '±ν_𝐱(p) 뿐'은 한 점에서의 단위벡터에 관한 것이다. 9.10 Exercise 는 단위 법벡터가 상수인 곡면이 평면 안에 있음을 보이게 한다. (5)의 (ii)는 그 거꾸로 쪽인, 평면의 매개화의 단위 법벡터가 상수라는 것이다."
+    note: "출처는 곡면 Σ 위의 연속 사상 ν 로 늘 ν(p) ⊥ T_p 이고 |ν(p)| = 1 인 것을 단위 법벡터장(normal field)이라 하고, 그런 ν 를 갖춘 곡면을 oriented 라 하며 'Each orientable surface admits two orientations: ν and −ν' 라고 적는다(p.88). 이어서 차트 s(u, v) 마다 ν = s_u × s_v / |s_u × s_v| 가 방향을 준다고 하고, s_u, s_v 가 일차독립이라 외적이 0 이 아니며 접평면에 수직이라는 것과 'Evidently' 연속이라는 것을 근거로 든다(p.88–89). 이 항목의 정의는 이 식을 매개 곡면 𝐱 에 둔 것이고, (1)과 (3)의 연속은 출처가 근거로 드는 두 사실을 이 사이트의 항목으로 증명한 것이다. 출처의 'two orientations' 는 곡면 위의 연속 단위 법벡터장에 관한 말이고, 이 항목의 (1)에서 접평면에 수직인 단위벡터가 ν_𝐱(p) 와 −ν_𝐱(p) 뿐이라는 것은 한 점에서의 단위벡터에 관한 것이다. 9.10 Exercise 는 단위 법벡터가 상수인 곡면이 평면 안에 있음을 보이게 한다. (5)의 (ii)는 그 거꾸로 쪽인, 평면의 매개화의 단위 법벡터가 상수라는 것이다."
   - ref: shifrin-differential-geometry
     loc: "2.1 Parametrized Surfaces and the First Fundamental Form, unit normal, p.39; Example 4, Example 5, p.39; Example 1 (d), p.37; Exercises 2.1 의 5, p.42"
     checked: original

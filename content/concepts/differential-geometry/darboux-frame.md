@@ -17,7 +17,7 @@ sources:
   - ref: petrunin-curves-and-surfaces
     loc: "11 Curves in a surface, A Darboux frame, p.98, surfaces-curvature.tex:449–475"
     checked: original
-    note: "출처는 매끄러운 곡면 Σ 위의 단위 속력 곡선 γ 에 대하여 tan(s), Norm(s) 가 수직이므로 'there is a unique unit vector μ(s) such that tan(s), μ(s), Norm(s) is an oriented orthonormal basis; it is called the Darboux frame of γ in Σ' 라고 정의하고, μ(s) 가 접평면에 있으며 'a counterclockwise rotation of tan(s) by the angle π/2 in the tangent plane' 이고 μ(s) = Norm(s) × tan(s) 로도 정의할 수 있다고 적는다. (3)이 이 '직각 돌리기'를 접평면의 모든 벡터에 대해 진술한 것이다. 이 항목은 둘째 벡터에 기호를 두지 않고 늘 ν_𝐱(c(t)) × 𝐭_γ(t) 로 쓴다. 출처는 'Without loss of generality, we may assume that γ is unit-speed' 라고 하고 단위 속력 곡선에서만 말한다."
+    note: "출처는 매끄러운 곡면 Σ 위의 단위 속력 곡선 γ 에 대하여 t(s), ν(s) 가 수직이므로 'there is a unique unit vector μ(s) such that t(s), μ(s), ν(s) is an oriented orthonormal basis; it is called the Darboux frame of γ in Σ' 라고 정의하고, μ(s) 가 접평면에 있으며 'a counterclockwise rotation of t(s) by the angle π/2 in the tangent plane' 이고 μ(s) = ν(s) × t(s) 로도 정의할 수 있다고 적는다. (3)이 이 '직각 돌리기'를 접평면의 모든 벡터에 대해 진술한 것이다. 이 항목은 둘째 벡터에 기호를 두지 않고 늘 ν_𝐱(c(t)) × 𝐭_γ(t) 로 쓴다. 출처는 'Without loss of generality, we may assume that γ is unit-speed' 라고 하고 단위 속력 곡선에서만 말한다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

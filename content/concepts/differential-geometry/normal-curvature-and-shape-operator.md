@@ -17,7 +17,7 @@ sources:
   - ref: petrunin-curves-and-surfaces
     loc: "11 Curves in a surface, A Darboux frame, 11.1 Proposition 과 그 앞뒤 문단, p.99, surfaces-curvature.tex:493–517"
     checked: original
-    note: "출처는 0 = ⟨tan(s), Norm(s)⟩′ = ⟨tan′(s), Norm(s)⟩ + ⟨tan(s), Norm′(s)⟩ 을 써서 11.1 Proposition 'k_n(s₀) = ⟨Shape_p(v), v⟩' 를 단위 속력 곡선에 대해 얻고, 'the normal curvature of a smooth curve in Σ is completely determined by the velocity vector v' 이므로 법곡률을 k_v 로도 쓴다고 적는다. (1)의 증명이 같은 길이다. 출처는 이 식으로 'for any unit vector v in T_p' 에 k_v 를 정한다. 이 항목은 k_v 라는 기호를 두지 않고 ⟨Shape_𝐱(p)(v), v⟩ 로 쓰며, (3)은 v 마다 c_v(s) = p + s(a, b) 가 그 방향으로 지나는 곡선이라는 것을 진술에 두어 이 값이 곡선의 법곡률임을 보인다."
+    note: "출처는 0 = ⟨t(s), ν(s)⟩′ = ⟨t′(s), ν(s)⟩ + ⟨t(s), ν′(s)⟩ 을 써서 11.1 Proposition 'k_n(s₀) = ⟨Shape_p(v), v⟩' 를 단위 속력 곡선에 대해 얻고, 'the normal curvature of a smooth curve in Σ is completely determined by the velocity vector v' 이므로 법곡률을 k_v 로도 쓴다고 적는다. (1)의 증명이 같은 길이다. 출처는 이 식으로 'for any unit vector v in T_p' 에 k_v 를 정한다. 이 항목은 k_v 라는 기호를 두지 않고 ⟨Shape_𝐱(p)(v), v⟩ 로 쓰며, (3)은 v 마다 c_v(s) = p + s(a, b) 가 그 방향으로 지나는 곡선이라는 것을 진술에 두어 이 값이 곡선의 법곡률임을 보인다."
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음"

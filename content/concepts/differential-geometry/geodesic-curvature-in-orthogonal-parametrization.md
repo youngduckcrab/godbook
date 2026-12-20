@@ -11,11 +11,11 @@ requires: [real-function-space, standard-inner-product, norm-in-inner-product-sp
 proof: full
 sources:
   - ref: shifrin-differential-geometry
-    loc: "3.1 Holonomy and the Gauss-Bonnet Theorem, Proposition 1.1, p.80; Proposition 1.3, p.81; Remark, p.82"
+    loc: "3.1 Holonomy and the Gauss-Bonnet Theorem, Proposition 1.1, p.80; Proposition 1.3, p.81; Remark, p.82; Example 3, p.84"
     checked: original
-    note: "출처의 Proposition 1.1 은 직교 매개화에서 e₁ = x_u/√E, e₂ = x_v/√G 로 두고, 곡선 α(t) = x(u(t), v(t)) 를 따라 φ₁₂ = e₁′·e₂ 가 φ₁₂ = (1/(2√(EG)))(−E_v u′ + G_u v′) 임을 보인다. (3)의 첫 식이 이것이다(이 항목의 𝐮₁, 𝐮₂ 가 출처의 e₁, e₂ 이다). Proposition 1.3 은 호의 길이로 매개화한 곡선에서 T = cos θ e₁ + sin θ e₂ 이면 κ_g = φ₁₂ + θ′ 이라 하고, 증명은 n × T = −sin θ e₁ + cos θ e₂ 를 쓴다. (4)가 이것을 일반 속력으로 진술한 것이다. 출처는 T = cos θ e₁ + sin θ e₂ 인 C¹ 함수 θ 를 1장 Lemma 3.6(평면 곡선의 각 함수)을 'cf.' 로 가리키며 잡는다(p.81). 이 항목은 θ 대신 단위 접벡터의 좌표 a, b 로 (3)을 진술하고, θ 는 (4)에서 가정으로 둔다. (2)의 ν × 𝐭 = a𝐮₂ − b𝐮₁ 이 출처의 n × T 의 식이다. 직관의 두 몫(틀이 도는 빠르기와 틀에 대하여 도는 빠르기)으로 나누는 설명은 출처 p.82 의 Proposition 1.3 뒤 Remark 와 같다."
+    note: "출처의 Proposition 1.1 은 직교 매개화에서 e₁ = x_u/√E, e₂ = x_v/√G 로 두고, 곡선 α(t) = x(u(t), v(t)) 를 따라 φ₁₂ = e₁′·e₂ 가 φ₁₂ = (1/(2√(EG)))(−E_v u′ + G_u v′) 임을 보인다. (3)의 첫 식이 이것이다(이 항목의 𝐮₁, 𝐮₂ 가 출처의 e₁, e₂ 이다). Proposition 1.3 은 호의 길이로 매개화한 곡선에서 T = cos θ e₁ + sin θ e₂ 이면 κ_g = φ₁₂ + θ′ 이라 하고, 증명은 n × T = −sin θ e₁ + cos θ e₂ 를 쓴다. (4)가 이것을 일반 속력으로 진술한 것이다. 출처는 T = cos θ e₁ + sin θ e₂ 인 C¹ 함수 θ 를 1장 Lemma 3.6(평면 곡선의 각 함수)을 'cf.' 로 가리키며 잡는다(p.81). 이 항목은 θ 대신 단위 접벡터의 좌표 a, b 로 (3)을 진술하고, θ 는 (4)에서 가정으로 둔다. (2)의 ν × 𝐭 = a𝐮₂ − b𝐮₁ 이 출처의 n × T 의 식이다. 직관의 두 몫(틀이 도는 빠르기와 틀에 대하여 도는 빠르기)으로 나누는 설명은 출처 p.82 의 Proposition 1.3 뒤 Remark 와 같다. 출처 Example 3(p.84)이 v-곡선을 따라 θ = π/2 여서 κ_g = φ₁₂ 라고 하는 것은 (5)의 (ii)와 같은 계산이다."
   - ref: petrunin-curves-and-surfaces
-    loc: "18 Semigeodesic charts, D Rotation of a vector field, p.155, polar-chart.tex:442"
+    loc: "18 Semigeodesic charts, D Rotation of a vector field, p.155, polar-chart.tex:442–450"
     checked: original
     note: "출처는 단순 고리 γ 의 근방에서 정의된 단위 접벡터장 u 와 v = Norm × u 에 대하여 회전 rot_γ u = ∫⟨u′, v⟩ 를 정의한다. (3)의 ⟨𝐮₁′(t), 𝐮₂(t)⟩ 가 u = 𝐮₁ 일 때 이 적분의 피적분함수이다(ν × 𝐮₁ = 𝐮₂ 이므로 v = 𝐮₂)."
 status: reviewed
