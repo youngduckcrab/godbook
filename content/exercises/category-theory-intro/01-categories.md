@@ -70,10 +70,12 @@ $$
 
 범주의 동형사상의 (1)에 의해 $g^{-1}$도 동형사상이다. (C3)과 (C4)에 의해
 $$
-\begin{gathered}
-f = 1_B \circ f = (g^{-1} \circ g) \circ f = g^{-1} \circ (g \circ f), \\
-h = h \circ 1_C = h \circ (g \circ g^{-1}) = (h \circ g) \circ g^{-1}
-\end{gathered}
+\begin{aligned}
+f &= 1_B \circ f = (g^{-1} \circ g) \circ f \\
+&= g^{-1} \circ (g \circ f), \\
+h &= h \circ 1_C = h \circ (g \circ g^{-1}) \\
+&= (h \circ g) \circ g^{-1}
+\end{aligned}
 $$
 이고, 오른쪽은 모두 동형사상의 합성이므로 범주의 동형사상의 (3)에 의해 $f$와 $h$도 동형사상이다.
 :::

@@ -26,9 +26,10 @@ $\omega = \omega_8$이고 $E = \iota(\mathbb{Q})(\omega)$, $G = \operatorname{Au
 3. [[galois-group-of-cyclotomic-field|원분체의 갈루아 군]]의 (2)의 (iii)에 의해 $G = \{\sigma_1, \sigma_3, \sigma_5, \sigma_7\}$이고 넷은 서로 다르며, (2)의 (i)에 의해 $\sigma_a(\omega) = \omega^a$이다. $\sigma_a$는 $\iota(\mathbb{Q})$의 원소를 고정하는 환 준동형이므로 $\sigma_a(\alpha) = \iota(2)^{-1}(1 + \omega^a)$이다. $\omega^7 = \omega^{-1}$, $\omega^5 = \omega^{-3}$이므로
    $$
    \begin{aligned}
-   (1 + \omega)(1 + \omega^7) &= 2 + t, \\
-   (1 + \omega^3)(1 + \omega^5) &= 2 + \omega^3 + \omega^{-3} \\
-   &= 2 - t
+   &(1 + \omega)(1 + \omega^7) = 2 + t, \\
+   &(1 + \omega^3)(1 + \omega^5) \\
+   &\quad = 2 + \omega^3 + \omega^{-3} \\
+   &\quad = 2 - t
    \end{aligned}
    $$
    이고, 2에 의해 네 수의 곱은 $(2 + t)(2 - t) = 4 - t^2 = 2$이다. 따라서 $P = \iota(2)^{-4} \cdot 2 = \iota(1/8)$이다.

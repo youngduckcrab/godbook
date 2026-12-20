@@ -120,7 +120,10 @@ $L = 0$이면 $LN - M^2 = -M^2 < 0$이므로 $M \ne 0$이고 $Q(h) = h_2(2Mh_1 +
 
 **3.** 3단원 연습문제의 문제 '사상 (p₁, p₁p₂, p₂²) 의 모양 연산자의 행렬'의 2에서 $L = 0$, $M = -2/3$, $N = 2/3$이므로
 $$
-Q(h) = -\tfrac{4}{3}h_1h_2 + \tfrac{2}{3}h_2^2 = \tfrac{2}{3}h_2(h_2 - 2h_1)
+\begin{aligned}
+Q(h) &= -\tfrac{4}{3}h_1h_2 + \tfrac{2}{3}h_2^2 \\
+&= \tfrac{2}{3}h_2(h_2 - 2h_1)
+\end{aligned}
 $$
 이다. 문제 '사상 (p₁, p₁p₂, p₂²) 의 가우스 곡률과 평균 곡률'의 1에서 $K = -4/81 < 0$이고, $Z$는 두 직선 $h_2 = 0$과 $h_2 = 2h_1$의 합집합이다.
 :::
@@ -141,7 +144,10 @@ $$
 
 **2.** $K = k_\alpha\lambda_\alpha$이므로 그 문제의 1에서
 $$
-|K_{\mathbf{x}}(p)| = \frac{2}{(1 + t^2)(1 + 4t^2)^2} \quad (t = p_1)
+\begin{gathered}
+|K_{\mathbf{x}}(p)| = \frac{2}{(1 + t^2)(1 + 4t^2)^2} \quad \\
+(t = p_1)
+\end{gathered}
 $$
 이다. [[angle-and-orthogonal-parametrization|각과 직교 매개화]]의 (5)의 (i)에서 $\sqrt{EG - F^2} = \sqrt{1 + 4t^2}\,(1 + t^2)$이므로 가우스 사상과 곡률의 적분의 (1)에 의해
 $$

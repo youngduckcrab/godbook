@@ -148,11 +148,16 @@ $X = \{1, 2, 3, 4\}$이고 $Y$는 원소가 $2$개인 $X$의 부분집합 전체
 3. 류함수와 그 내적의 (5)로 다섯 기약 지표와의 내적을 구하면($\operatorname{sgn}\chi$는 다섯 켤레류에서 $3$, $-1$, $-1$, $0$, $1$)
    $$
    \begin{aligned}
-   \langle \chi_Y, u \rangle &= \tfrac{1}{24}(6 + 12 + 6) = 1, \\
-   \langle \chi_Y, \operatorname{sgn} \rangle &= \tfrac{1}{24}(6 - 12 + 6) = 0, \\
-   \langle \chi_Y, \chi \rangle &= \tfrac{1}{24}(18 + 12 - 6) = 1, \\
-   \langle \chi_Y, \operatorname{sgn}\chi \rangle &= \tfrac{1}{24}(18 - 12 - 6) = 0, \\
-   \langle \chi_Y, \xi \rangle &= \tfrac{1}{24}(12 + 0 + 12) = 1
+   \langle \chi_Y, u \rangle &= \tfrac{1}{24}(6 + 12 + 6) \\
+   &= 1, \\
+   \langle \chi_Y, \operatorname{sgn} \rangle &= \tfrac{1}{24}(6 - 12 + 6) \\
+   &= 0, \\
+   \langle \chi_Y, \chi \rangle &= \tfrac{1}{24}(18 + 12 - 6) \\
+   &= 1, \\
+   \langle \chi_Y, \operatorname{sgn}\chi \rangle &= \tfrac{1}{24}(18 - 12 - 6) \\
+   &= 0, \\
+   \langle \chi_Y, \xi \rangle &= \tfrac{1}{24}(12 + 0 + 12) \\
+   &= 1
    \end{aligned}
    $$
    이다. [[irreducible-characters|기약 지표 전체]]의 (5)에 의해 $\chi_Y = u + \chi + \xi$이고, 값으로도 $1 + 3 + 2 = 6$, $1 + 1 + 0 = 2$, $1 - 1 + 2 = 2$, $1 + 0 - 1 = 0$, $1 - 1 + 0 = 0$이다. $\chi_{\rho_X} = u + \chi$와 공통인 성분이 $u$, $\chi$의 둘이어서 2의 차원 $2$와 맞는다.

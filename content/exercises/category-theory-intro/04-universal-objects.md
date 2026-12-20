@@ -80,7 +80,10 @@ $$
 :::exercise[곱의 곱과 세 대상의 족의 곱]
 $\mathscr{A}$가 범주이고 $X, Y, Z \in \operatorname{Ob}\mathscr{A}$이며, $(P, p_1, p_2)$가 $X$와 $Y$의 곱, $(Q, q_1, q_2)$가 $P$와 $Z$의 곱이라 하자. $\{1, 2, 3\}$ 위의 대상의 족 $W$를 $W_1 = X$, $W_2 = Y$, $W_3 = Z$로, $Q$에서 $W$로의 사상족 $r$을
 $$
-r_1 = p_1 \circ q_1, \quad r_2 = p_2 \circ q_1, \quad r_3 = q_2
+\begin{gathered}
+r_1 = p_1 \circ q_1, \quad r_2 = p_2 \circ q_1, \\
+r_3 = q_2
+\end{gathered}
 $$
 로 정하자. $(Q, r)$가 $W$의 곱임을 증명하라.
 :::

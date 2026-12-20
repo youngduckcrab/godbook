@@ -28,7 +28,8 @@ $$
 $$
 \begin{aligned}
 &\partial_1 \mathbf{x}(p) \times \partial_2 \mathbf{x}(p) \\
-&\quad = (p_2 \cdot 2p_2 - 0 \cdot p_1,\ 0 \cdot 0 - 1 \cdot 2p_2, \\
+&\quad = (p_2 \cdot 2p_2 - 0 \cdot p_1,\ \\
+&\qquad 0 \cdot 0 - 1 \cdot 2p_2, \\
 &\qquad 1 \cdot p_1 - p_2 \cdot 0) \\
 &\quad = (2p_2^2,\ -2p_2,\ p_1)
 \end{aligned}
@@ -163,27 +164,31 @@ $$
 $$
 \begin{aligned}
 &\bigl(-\tfrac{1}{2}p_2 S s + R c\bigr)S - \tfrac{1}{2}p_2 C \cdot Cs \\
-&= RcS - \tfrac{1}{2}p_2 s(S^2 + C^2) = RcS - \tfrac{1}{2}p_2 s
+&= RcS - \tfrac{1}{2}p_2 s(S^2 + C^2) \\
+&= RcS - \tfrac{1}{2}p_2 s
 \end{aligned}
 $$
 이고, 둘째 성분은
 $$
 \begin{aligned}
 &\tfrac{1}{2}p_2 C \cdot Cc - \bigl(-\tfrac{1}{2}p_2 S c - R s\bigr)S \\
-&= \tfrac{1}{2}p_2 c(C^2 + S^2) + RsS = RsS + \tfrac{1}{2}p_2 c
+&= \tfrac{1}{2}p_2 c(C^2 + S^2) + RsS \\
+&= RsS + \tfrac{1}{2}p_2 c
 \end{aligned}
 $$
 이며, 셋째 성분은
 $$
 \begin{aligned}
-&\bigl(-\tfrac{1}{2}p_2 S c - R s\bigr)Cs - \bigl(-\tfrac{1}{2}p_2 S s + R c\bigr)Cc \\
+&\bigl(-\tfrac{1}{2}p_2 S c - R s\bigr)Cs \\
+&\quad - \bigl(-\tfrac{1}{2}p_2 S s + R c\bigr)Cc \\
 &= -RC(s^2 + c^2) = -RC
 \end{aligned}
 $$
 이다. 여기서 [[cosine-and-sine|코사인과 사인]]의 (4)의 $C^2 + S^2 = 1$, $c^2 + s^2 = 1$을 썼다. 노름의 제곱을 전개하면 첫째와 둘째 성분의 엇갈린 항은 $-RcSp_2s + RsSp_2c = 0$으로 지워지므로
 $$
 \begin{aligned}
-&R^2S^2(c^2 + s^2) + \tfrac{1}{4}p_2^2(s^2 + c^2) + R^2C^2 \\
+&R^2S^2(c^2 + s^2) + \tfrac{1}{4}p_2^2(s^2 + c^2) \\
+&\quad + R^2C^2 \\
 &\quad = R^2 + \tfrac{1}{4}p_2^2
 \end{aligned}
 $$
@@ -195,7 +200,8 @@ $$
 $$
 \begin{aligned}
 \nu_{\mathbf{x}}((2\pi, 0)) &= N(\mathbf{x}((2\pi, 0))) \\
-&= N(\mathbf{x}((0, 0))) = \nu_{\mathbf{x}}((0, 0))
+&= N(\mathbf{x}((0, 0))) \\
+&= \nu_{\mathbf{x}}((0, 0))
 \end{aligned}
 $$
 이다. 2에 의해 왼쪽은 $-\nu_{\mathbf{x}}((0, 0))$이므로 $\nu_{\mathbf{x}}((0, 0)) = 0_{\mathbb{R}^3}$이 되어, 단위 법벡터의 (1)의 $\lVert \nu_{\mathbf{x}}((0, 0)) \rVert = 1$에 어긋난다. 실제로 1에서 $p = (0, 0)$이면 $C = 1$, $S = 0$, $c = 1$, $s = 0$, $R = 2$이므로 외적은 $(0, 0, -2)$이고 $\nu_{\mathbf{x}}((0, 0)) = (0, 0, -1)$, $\nu_{\mathbf{x}}((2\pi, 0)) = (0, 0, 1)$이다. 두 매개변수의 상은 같은 점 $(2, 0, 0)$이다. 단위 법벡터는 상의 점이 아니라 매개변수 영역의 점에 붙는다.

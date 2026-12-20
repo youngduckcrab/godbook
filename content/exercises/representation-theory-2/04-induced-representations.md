@@ -30,8 +30,10 @@ $D_4$, $r$, $s$는 [[dihedral-group|이면체군]]의 것이고 $H = \{e, s\}$�
 2. 이면체군의 (2)에 의해 $x$는 어떤 정수 $k$에 대한 $r^k$이거나 $r^k s$이다. (4)에 의해 $(r^k)^{-1} = r^{-k}$, $(r^k s)^{-1} = r^k s$이고, (3)의 곱셈 규칙으로
    $$
    \begin{aligned}
-   r^{-k} s\, r^k &= r^{-k}(r^0 s) r^k = r^{-2k} s, \\
-   (r^k s)\, s\, (r^k s) &= r^k\,(r^k s) = r^{2k} s
+   r^{-k} s\, r^k &= r^{-k}(r^0 s) r^k \\
+   &= r^{-2k} s, \\
+   (r^k s)\, s\, (r^k s) &= r^k\,(r^k s) \\
+   &= r^{2k} s
    \end{aligned}
    $$
    이다. (3)에 의해 $r^{\pm 2k} s = s$인 것은 정확히 $4 \mid 2k$, 곧 $k$가 짝수일 때이다. $k$가 짝수인 $r^k$, $r^k s$는 (4)의 목록에서 $e$, $r^2$, $s$, $r^2 s$이다.
@@ -99,7 +101,8 @@ $G$는 유한군이고 $H$는 그 부분군이다. $f \in \mathbb{C}^H$이고 $\
    $$
    \begin{aligned}
    &\operatorname{Ind}_H^G(\psi|_H f)(g) \\
-   &\quad = \tfrac{1}{|H|} \sum_{x \in E_g} \psi(x^{-1}gx) f(x^{-1}gx)
+   &\quad = \tfrac{1}{|H|} \sum_{x \in E_g} \psi(x^{-1}gx) \\
+   &\qquad\qquad f(x^{-1}gx)
    \end{aligned}
    $$
    이다. $\psi$는 류함수이므로 $\psi(x^{-1}gx) = \psi(g)$이고, 합에서 $\psi(g)$를 묶어 내면 오른쪽은 $\psi(g) \cdot \frac{1}{|H|} \sum_{x \in E_g} f(x^{-1}gx) = \psi(g)\,(\operatorname{Ind}_H^G f)(g)$이다. 다시 (1)을 쓴 것이다.
@@ -107,8 +110,9 @@ $G$는 유한군이고 $H$는 그 부분군이다. $f \in \mathbb{C}^H$이고 $\
 2. [[restriction-of-characters|제한한 지표]]의 (1)에 의해 $(V, \rho|_H)$의 지표는 $\chi_V|_H$이고, [[tensor-product-of-representations|표현의 텐서곱]]의 (2)를 군 $H$에 쓰면 $H$의 텐서곱의 지표는 $\chi_V|_H\,\chi_W$이다. 유도 표현의 지표의 (5)와 1(지표는 류함수이다: [[character-of-a-representation|표현의 지표]]의 (2))에 의해 유도한 표현의 지표는
    $$
    \begin{aligned}
-   \operatorname{Ind}_H^G(\chi_V|_H\,\chi_W) &= \chi_V \cdot \operatorname{Ind}_H^G \chi_W \\
-   &= \chi_V\, \chi_{\operatorname{Ind}_H^G W}
+   &\operatorname{Ind}_H^G(\chi_V|_H\,\chi_W) \\
+   &\quad = \chi_V \cdot \operatorname{Ind}_H^G \chi_W \\
+   &\quad = \chi_V\, \chi_{\operatorname{Ind}_H^G W}
    \end{aligned}
    $$
    이고, 이것은 표현의 텐서곱의 (2)에 의해 $(V \otimes \operatorname{Ind}_H^G W, \rho \otimes \widetilde{\sigma})$의 지표이다. 두 표현의 지표가 같으므로 [[character-determines-representation|지표가 표현을 정한다]]의 (1)에 의해 두 표현은 동형이다.
