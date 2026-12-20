@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, abstract-algebra, topology-intro, modules-over-euclidean-domains, combinatorics-and-graphs, group-actions-and-sylow, group-theory-2, homotopy-and-fundamental-group, complex-linear-algebra]
 status: in-progress
 planned_units:
-  - 극한과 쌍대극한
   - 수반 함자
   - 수반의 예
 ---
