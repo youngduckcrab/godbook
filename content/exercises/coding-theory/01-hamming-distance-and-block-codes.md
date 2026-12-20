@@ -52,7 +52,10 @@ $$
 
 **1.** $x \in U_n$이면 [[vector-space-over-a-field|체 위의 벡터공간]]의 (3)의 (i)의 덧셈의 정의와 환의 유한 합의 (6)의 (i)에 의해
 $$
-\sum_{i=1}^{n} (x + e_1)_i = \sum_{i=1}^{n} x_i + \sum_{i=1}^{n} (e_1)_i = 0 + 1 = 1
+\begin{aligned}
+\sum_{i=1}^{n} (x + e_1)_i &= \sum_{i=1}^{n} x_i + \sum_{i=1}^{n} (e_1)_i \\
+&= 0 + 1 = 1
+\end{aligned}
 $$
 이므로 $x + e_1 \in V_n$이다. 같은 계산으로 $y \in V_n$이면 $\sum_{i=1}^{n} (y - e_1)_i = 1 - 1 = 0$이므로(같은 항목의 (6)의 (ii)) $y - e_1 \in U_n$이다. $(x + e_1) - e_1 = x$이고 $(y - e_1) + e_1 = y$이므로 $y$를 $y - e_1$로 보내는 함수 $V_n \to U_n$은 $x$를 $x + e_1$로 보내는 함수의 역함수이고, 따라서 이 함수는 전단사이다. 거리의 등식은 [[hamming-weight|해밍 무게]]의 (4)의 (i)에서 $z = e_1$로 둔 것이다.
 
@@ -126,7 +129,8 @@ $F$가 유한체, $n \ge 2$이고, $\pi : F^n \to F^{n-1}$을 $\pi(x) = (x_1, \d
 $$
 \begin{aligned}
 |D - \{n\}| &= |D - (D \cap \{n\})| \\
-&= |D| - |D \cap \{n\}| \ge |D| - 1
+&= |D| - |D \cap \{n\}| \\
+&\ge |D| - 1
 \end{aligned}
 $$
 이다.

@@ -59,9 +59,9 @@ $G_1$, $G_2$가 유한군이고 $e_1$, $e_2$가 각각 그 항등원이다. $\ch
 1. [[irreducible-representations-of-direct-product|직곱의 기약 표현]]의 (2)에 의해 $\theta \in \operatorname{Irr}(G_1 \times G_2)$이다. [[external-direct-product|두 군의 직곱]]의 (4)에 의해 $H$는 $G_1 \times G_2$의 부분군이고 $g$를 $(g, e_2)$로 보내는 함수는 $G_1$에서 $H$로의 전단사이며, 같은 항목의 (3)과 [[lagrange-theorem|라그랑주 정리]]의 (1)에 의해 $[G_1 \times G_2 : H] = |G_2|$이다. [[character-of-a-representation|표현의 지표]]의 (1)에 의해 $\theta(g, e_2) = \chi_1(g)\,\chi_2(e_2) = d_{\chi_2}\,\chi_1(g)$이므로, [[sum-over-a-finite-set-in-an-abelian-group|아벨군 값의 유한집합 위의 합]]의 (3)으로 $H$ 위의 합을 $G_1$ 위의 합으로 옮기면
    $$
    \begin{aligned}
-   \langle \theta|_H, \theta|_H \rangle_H
-   &= \frac{d_{\chi_2}^{\,2}}{|G_1|} \sum_{g \in G_1} |\chi_1(g)|^2 \\
-   &= d_{\chi_2}^{\,2}\, \langle \chi_1, \chi_1 \rangle_{G_1} = d_{\chi_2}^{\,2}
+   &\langle \theta|_H, \theta|_H \rangle_H \\
+   &\quad = \frac{d_{\chi_2}^{\,2}}{|G_1|} \sum_{g \in G_1} |\chi_1(g)|^2 \\
+   &\quad = d_{\chi_2}^{\,2}\, \langle \chi_1, \chi_1 \rangle_{G_1} = d_{\chi_2}^{\,2}
    \end{aligned}
    $$
    이다([[irreducible-characters|기약 지표 전체]]의 (1)). 제한한 지표의 (3)에 의해 이 값은 $[G_1 \times G_2 : H] = |G_2|$ 이하이다.
@@ -95,9 +95,9 @@ $G$가 유한군이고 $e$가 그 항등원이다. $G \times G$가 $G$에 $(g, h
    이다(같은 항목의 (4)의 (iv): $h$에 대한 합은 $h = x^{-1}gx$인 항만 남는다). [[character-of-a-representation|표현의 지표]]의 (2)에 의해 $\chi_2(x^{-1}gx) = \chi_2(g)$이므로 안쪽 합은 $x$와 무관하고, 같은 항목의 (4)의 (iii)으로
    $$
    \begin{aligned}
-   \langle \pi, \chi_1 \boxtimes \chi_2 \rangle
-   &= \frac{1}{|G|} \sum_{g} \overline{\chi_2(g)}\,\overline{\chi_1(g)} \\
-   &= \langle \overline{\chi_2}, \chi_1 \rangle_G
+   &\langle \pi, \chi_1 \boxtimes \chi_2 \rangle \\
+   &\quad = \frac{1}{|G|} \sum_{g} \overline{\chi_2(g)}\,\overline{\chi_1(g)} \\
+   &\quad = \langle \overline{\chi_2}, \chi_1 \rangle_G
    \end{aligned}
    $$
    이다.

@@ -15,15 +15,19 @@ $X = \{a, b\}$($a \ne b$)이고 $M = (\mathbb{Z}, \cdot)$([[monoid|모노이드]
 :::solution
 **1.** [[free-monoid|자유 모노이드]]의 (2)에 의해 $f(\varepsilon) = 1$이고 $f(s \frown \langle x \rangle) = f(s) \cdot w(x)$이다(이 풀이에서 $\varepsilon$은 빈 기호열이다). 길이 $n$에 대한 귀납으로 보인다. $n = 0$이면 $s = \varepsilon$이고 $n_a(s) = n_b(s) = 0$이므로 양변이 $1$이다. 길이가 $n + 1$인 $t$는 [[string-of-symbols|기호열]]의 (4)의 (i)에 의해 길이 $n$인 $s$와 $x \in X$로 $t = s \frown \langle x \rangle$이다. $t$의 정의역은 $\{1, \ldots, n + 1\}$이고 $k \le n$에서 $t(k) = s(k)$, $t(n + 1) = x$이다. 그래서 $x = a$이면 $n_a(t) = n_a(s) + 1$, $n_b(t) = n_b(s)$이고
 $$
-f(t) = 2^{n_a(s)}(-1)^{n_b(s)} \cdot 2 = 2^{n_a(t)}(-1)^{n_b(t)}
+\begin{aligned}
+f(t) &= 2^{n_a(s)}(-1)^{n_b(s)} \cdot 2 \\
+&= 2^{n_a(t)}(-1)^{n_b(t)}
+\end{aligned}
 $$
 이다. $x = b$이면 $n_b$만 하나 늘고 곱하는 수가 $-1$이어서 같은 식이 성립한다.
 
 **2.** 길이가 $4$이면 $n_a(s) + n_b(s) = 4$이고, $i = n_a(s)$에 따라 $f(s)$는 $i = 0, 1, 2, 3, 4$에서 차례로
 $$
 \begin{gathered}
-(-1)^4 = 1, \ 2 \cdot (-1)^3 = -2, \ 4 \cdot (-1)^2 = 4, \\
-8 \cdot (-1) = -8, \ 16
+(-1)^4 = 1, \ 2 \cdot (-1)^3 = -2, \\
+4 \cdot (-1)^2 = 4, \ 8 \cdot (-1) = -8, \\
+16
 \end{gathered}
 $$
 이다. $f(s) = 4$인 것은 정확히 $n_a(s) = 2$일 때이다. 길이 $4$인 기호열은 $\{1, 2, 3, 4\}$에서 $X$로의 함수이므로 $s(k) = a$인 자리의 집합 $K$로 정해지고, 거꾸로 $K$마다 그런 $s$가 하나 있다. $\{1, 2, 3, 4\}$의 원소 둘인 부분집합은

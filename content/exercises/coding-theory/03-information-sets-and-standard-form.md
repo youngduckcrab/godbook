@@ -25,8 +25,10 @@ $$
 **2.** [[systematic-generator-matrix|표준형 생성 행렬]]의 (3)에 의해 $x = (1, 2, 3)$의 부호어 $Gx$는 처음 세 좌표가 $1, 2, 3$이고
 $$
 \begin{aligned}
-(Gx)_4 &= 4 \cdot 1 + 4 \cdot 2 + 4 \cdot 3 = 24 = 4, \\
-(Gx)_5 &= 4 \cdot 1 + 3 \cdot 2 + 2 \cdot 3 = 16 = 1
+(Gx)_4 &= 4 \cdot 1 + 4 \cdot 2 + 4 \cdot 3 \\
+&= 24 = 4, \\
+(Gx)_5 &= 4 \cdot 1 + 3 \cdot 2 + 2 \cdot 3 \\
+&= 16 = 1
 \end{aligned}
 $$
 이므로 $Gx = 12341$이다. 실제로 $H \cdot 12341 = (1 + 2 + 3 + 4,\ 1 + 4 + 9 + 1) = (10, 15) = (0, 0)$이다.

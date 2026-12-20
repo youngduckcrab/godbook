@@ -37,7 +37,10 @@ $$
 
 **2.** $p = (1, 1)$이면 $E = 2$, $F = 1$, $G = 5$이다. [[angle-and-orthogonal-parametrization|각과 직교 매개화]]의 (2)에 의해
 $$
-\cos \angle\bigl(\partial_1 \mathbf{y}(p),\ \partial_2 \mathbf{y}(p)\bigr) = \frac{1}{\sqrt{2 \cdot 5}} = \frac{1}{\sqrt{10}}
+\begin{aligned}
+\cos \angle\bigl(\partial_1 \mathbf{y}(p),\ \partial_2 \mathbf{y}(p)\bigr) &= \frac{1}{\sqrt{2 \cdot 5}} \\
+&= \frac{1}{\sqrt{10}}
+\end{aligned}
 $$
 이다.
 
@@ -54,7 +57,10 @@ $\alpha(t) = (\cosh t,\ t)$의 회전면 $\mathbf{x} = \mathbf{x}_\alpha$, 곧 [
 :::solution
 **1.** 각과 직교 매개화의 (5)의 (ii)에 의해 $\mathbf{x}$는 $U_{\mathbb{R}} = \mathbb{R}^2$ 위의 등각 매개화이고 $E_{\mathbf{x}}(p) = G_{\mathbf{x}}(p) = (\cosh p_1)^2$, $F_{\mathbf{x}}(p) = 0$이다. $c(t) = 0_{\mathbb{R}^2} + t(e_1 + e_2)$이고 $U_{\mathbb{R}} = \mathbb{R}^2$이다. [[curve-on-a-parametrized-surface|매개 곡면 위의 곡선과 그 길이]]의 (3)의 (ii)를 $p = 0$, $v = e_1 + e_2$, $h = a$로 쓰면 근호 안은 $c(t)$에서의 $E + 2F + G = 2(\cosh t)^2$이다. [[hyperbolic-cosine-and-sine|쌍곡코사인과 쌍곡사인]]의 (3)의 (i)에 의해 $\cosh t \ge 1 > 0$이므로 [[square-root-exists|제곱근의 존재]]의 (2)에 의해 $\sqrt{2(\cosh t)^2} = \sqrt{2}\cosh t$이다. 쌍곡코사인과 쌍곡사인의 (4)에 의해 $\sinh' = \cosh$이고 $\cosh$는 연속이므로 [[fundamental-theorem-of-calculus-first-form|미적분학의 기본정리 (첫째 꼴)]]의 (2)와 쌍곡코사인과 쌍곡사인의 (1)의 $\sinh 0 = 0$에 의해
 $$
-\ell(\mathbf{x} \circ c) = \sqrt{2}\int_0^a \cosh t\,dt = \sqrt{2}\sinh a
+\begin{aligned}
+\ell(\mathbf{x} \circ c) &= \sqrt{2}\int_0^a \cosh t\,dt \\
+&= \sqrt{2}\sinh a
+\end{aligned}
 $$
 이다.
 

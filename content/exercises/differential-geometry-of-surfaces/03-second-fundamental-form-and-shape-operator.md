@@ -86,7 +86,8 @@ $$
 $$
 \begin{aligned}
 \partial_1 \partial_1 \mathbf{x}(p) &= (2\cos p_2,\ 2\sin p_2,\ 0), \\
-\partial_2 \partial_1 \mathbf{x}(p) &= (-2p_1\sin p_2,\ 2p_1\cos p_2,\ 0), \\
+\partial_2 \partial_1 \mathbf{x}(p) &= (-2p_1\sin p_2,\ \\
+&\qquad 2p_1\cos p_2,\ 0), \\
 \partial_2 \partial_2 \mathbf{x}(p) &= \bigl(-(1 + p_1^2)\cos p_2, \\
 &\qquad -(1 + p_1^2)\sin p_2,\ 0\bigr)
 \end{aligned}
@@ -94,11 +95,12 @@ $$
 이다. 1단원 연습문제의 그 문제의 1에서 $\nu_{\mathbf{x}}(p) = (1 + 4p_1^2)^{-1/2}(-\cos p_2, -\sin p_2, 2p_1)$이다. [[second-fundamental-form|제2 기본 형식]]의 정의에 넣고 [[cosine-and-sine|코사인과 사인]]의 (4)의 $\cos^2 + \sin^2 = 1$을 쓰면
 $$
 \begin{aligned}
-L &= \frac{-2\cos^2 p_2 - 2\sin^2 p_2}{\sqrt{1 + 4p_1^2}} \\
-&= \frac{-2}{\sqrt{1 + 4p_1^2}}, \\
-M &= \frac{2p_1(\sin p_2\cos p_2 - \cos p_2\sin p_2)}{\sqrt{1 + 4p_1^2}} \\
-&= 0, \\
-N &= \frac{(1 + p_1^2)(\cos^2 p_2 + \sin^2 p_2)}{\sqrt{1 + 4p_1^2}}
+&L = \frac{-2\cos^2 p_2 - 2\sin^2 p_2}{\sqrt{1 + 4p_1^2}} \\
+&\quad = \frac{-2}{\sqrt{1 + 4p_1^2}}, \\
+&M \\
+&= \frac{2p_1(\sin p_2\cos p_2 - \cos p_2\sin p_2)}{\sqrt{1 + 4p_1^2}} \\
+&\quad = 0, \\
+&N = \frac{(1 + p_1^2)(\cos^2 p_2 + \sin^2 p_2)}{\sqrt{1 + 4p_1^2}}
 \end{aligned}
 $$
 이고 마지막은 보이려는 $N$이다.
@@ -138,7 +140,10 @@ $$
 
 **3.** 앞 문제 '사상 (p₁, p₁p₂, p₂²) 의 모양 연산자의 행렬'의 1에서 $\partial_1 \partial_1 \mathbf{y}(p) = 0_{\mathbb{R}^3}$이다. $p = (1, 1)$에서
 $$
-\det\begin{pmatrix} 1 & 0 & 0 \\ 1 & 1 & 0 \\ 0 & 2 & 2 \end{pmatrix} = 1 \cdot (1 \cdot 2 - 0 \cdot 2) = 2
+\begin{aligned}
+\det\begin{pmatrix} 1 & 0 & 0 \\ 1 & 1 & 0 \\ 0 & 2 & 2 \end{pmatrix} &= 1 \cdot (1 \cdot 2 - 0 \cdot 2) \\
+&= 2
+\end{aligned}
 $$
 이고 외적의 노름은 $3$이므로 $N_{\mathbf{y}}(p) = 2/3$이다. 이것은 그 문제의 1의 $2p_1/w(p) = 2/3$과 같다. 2에 의해 $\det \operatorname{Shape}_{\mathbf{y}}(p) = -(2/3)^2/9 = -4/81$이다.
 :::

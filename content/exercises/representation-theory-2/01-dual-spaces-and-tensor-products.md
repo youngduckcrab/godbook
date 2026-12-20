@@ -176,7 +176,10 @@ $F$가 체이고 $n \ge 1$이며 $e_1, \dots, e_n$은 $F^n$의 표준기저이�
 :::solution
 1. $v$를 고정하면 $w$에서의 값이 $\sum_k v_k w_k$인 함수는 [[dual-space|쌍대공간과 쌍대기저]]의 (6)에 의해 $\sum_k v_k e_k^\vee$이므로 선형이고, $w$를 고정해도 같다. 텐서곱의 보편 성질의 (1)에 의해
    $$
-   T_\beta(B) = \sum_{i=1}^{n} \sum_{j=1}^{n} B(e_i^\vee, e_j^\vee)\, \beta(e_i, e_j)
+   \begin{aligned}
+   &T_\beta(B) \\
+   &\quad = \sum_{i=1}^{n} \sum_{j=1}^{n} B(e_i^\vee, e_j^\vee)\, \beta(e_i, e_j)
+   \end{aligned}
    $$
    이고, $\beta(e_i, e_j)$는 $i = j$일 때 $1$, 아닐 때 $0$이므로 $j$에 대한 합에서 한 항만 남는다([[sum-over-a-finite-set-in-an-abelian-group|아벨군 값의 유한집합 위의 합]]의 (4)의 (iv)).
 

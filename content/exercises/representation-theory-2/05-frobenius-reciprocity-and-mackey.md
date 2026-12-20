@@ -22,8 +22,9 @@ $n \ge 3$이고 $D_n$, $r$, $s$는 [[dihedral-group|이면체군]]의 것, $\var
 1. 이면체군의 (5)에 의해 $s^2 = e$이므로 $H = \langle s \rangle$이고 [[cyclic-subgroup|순환 부분군]]의 (1)에 의해 부분군이다. 기약 지표 $\varphi$는 류함수이므로([[irreducible-characters|기약 지표 전체]]의 (1)) [[frobenius-reciprocity|프로베니우스 상호법칙]]의 (2)에 의해
    $$
    \begin{aligned}
-   \langle \operatorname{Ind}_H^{D_n} u_H, \varphi \rangle_{D_n} &= \langle u_H, \varphi|_H \rangle_H \\
-   &= \tfrac{1}{2}\bigl(\overline{\varphi(e)} + \overline{\varphi(s)}\bigr)
+   &\langle \operatorname{Ind}_H^{D_n} u_H, \varphi \rangle_{D_n} \\
+   &\quad = \langle u_H, \varphi|_H \rangle_H \\
+   &\quad = \tfrac{1}{2}\bigl(\overline{\varphi(e)} + \overline{\varphi(s)}\bigr)
    \end{aligned}
    $$
    이다. 이면체군의 지표표의 (6)에서 $D_n$의 기약 지표의 값은 모두 실수이므로($\psi_j$는 (1)) 켤레를 떼어도 된다.
@@ -90,9 +91,11 @@ $X = \{1, \dots, 5\}$, $S_5$, $\mathcal{C}_1, \dots, \mathcal{C}_7$은 [[conjuga
    $$
    \begin{aligned}
    &\langle \chi|_H, \chi|_H \rangle_H \\
-   &\quad = \tfrac{1}{24}(16 + 24 + 0 + 8 + 0) = 2, \\
+   &\quad = \tfrac{1}{24}(16 + 24 + 0 + 8 + 0) \\
+   &\quad = 2, \\
    &\langle \chi|_H, u_H \rangle_H \\
-   &\quad = \tfrac{1}{24}(4 + 12 + 0 + 8 + 0) = 1
+   &\quad = \tfrac{1}{24}(4 + 12 + 0 + 8 + 0) \\
+   &\quad = 1
    \end{aligned}
    $$
    이다. [[restriction-of-characters|제한한 지표]]의 (1), (3)에 의해 $\chi|_H = \sum_{\varphi} \iota(m_\varphi)\varphi$ ($\varphi \in \operatorname{Irr}(H)$)이고 $\sum m_\varphi^2 = 2$이므로, 정확히 두 기약 지표에서 $m_\varphi = 1$이고 나머지에서 $0$이다. $u_H \in \operatorname{Irr}(H)$이고 $m_{u_H} = 1$이므로 다른 하나를 $\varphi_1$이라 하면 $\chi|_H = u_H + \varphi_1$, 곧 $\kappa = \varphi_1 \in \operatorname{Irr}(H)$이다. $\kappa$의 값은 $3, 1, -1, 0, -1$이다.
@@ -101,9 +104,11 @@ $X = \{1, \dots, 5\}$, $S_5$, $\mathcal{C}_1, \dots, \mathcal{C}_7$은 [[conjuga
    $$
    \begin{aligned}
    &\langle \psi|_H, \psi|_H \rangle_H \\
-   &\quad = \tfrac{1}{24}(25 + 6 + 3 + 8 + 6) = 2, \\
+   &\quad = \tfrac{1}{24}(25 + 6 + 3 + 8 + 6) \\
+   &\quad = 2, \\
    &\langle \psi|_H, \kappa \rangle_H \\
-   &\quad = \tfrac{1}{24}(15 + 6 - 3 + 0 + 6) = 1
+   &\quad = \tfrac{1}{24}(15 + 6 - 3 + 0 + 6) \\
+   &\quad = 1
    \end{aligned}
    $$
    이다. 2와 같은 논법으로 $\psi|_H = \kappa + \varphi_2$인 $\varphi_2 \in \operatorname{Irr}(H)$가 있고 $\theta = \varphi_2 \in \operatorname{Irr}(H)$이다. $\theta$의 값은 $5 - 3, 1 - 1, 1 + 1, -1 - 0, -1 + 1$, 곧 $2, 0, 2, -1, 0$이다.
@@ -132,8 +137,9 @@ $S_4$, $i$, $T$, $D$, $C$, $F$, $\chi$, $\xi$, $\Pi$, $P_1$, $P_2$, $P_3$은 [[c
    $x \notin H$라 하자. $c^2$의 중심화 부분군 $C_{S_4}(c^2)$는 S₄ 의 지표표의 (1)에 의해 $\operatorname{cl}(c^2) = D$이고 $|D| = 3$이므로 [[class-equation|류 방정식]]의 (4)의 (ii)에 의해 원소가 $8$개이고, $c$와 $t$가 $c^2$와 교환되므로 그 곱인 $H$의 모든 원소(1)도 $c^2$와 교환되어 $H \subseteq C_{S_4}(c^2)$, 곧 $H = C_{S_4}(c^2)$이다. $x^{-1}c^2x = c^2$인 것은 정확히 $x \in C_{S_4}(c^2) = H$일 때이므로 $x^{-1}c^2x \ne c^2$이고, $x^{-1}c^2x \in D$이므로 ${}^{x}\lambda(c^2) = \lambda(x^{-1}c^2x) = \nu$이다. $y$를 $x^{-1}yx$로 보내는 함수는 $D$에서 $D$로의 전단사이므로 $(1\ 2)(3\ 4)$와 $(1\ 4)(2\ 3)$의 상은 $c^2$와 나머지 하나이고, ${}^{x}\lambda$는 이 두 원소에서 $1$과 $\nu$를 순서대로든 거꾸로든 갖는다. 값이 실수이므로
    $$
    \begin{aligned}
-   \langle \lambda|_V, {}^{x}\lambda \rangle_V &= \tfrac{1}{4}\bigl(1 + \nu + \nu(1 + \nu)\bigr) \\
-   &= \tfrac{1}{4}(2 + 2\nu)
+   &\langle \lambda|_V, {}^{x}\lambda \rangle_V \\
+   &\quad = \tfrac{1}{4}\bigl(1 + \nu + \nu(1 + \nu)\bigr) \\
+   &\quad = \tfrac{1}{4}(2 + 2\nu)
    \end{aligned}
    $$
    이다($\nu^2 = 1$). $1$차원 표현은 기약이므로([[irreducible-representation|기약 표현]]의 (1)) [[mackey-irreducibility-criterion|맥키의 기약 판정]]의 (3)에 의해 유도 표현이 기약인 것은 정확히 이 값이 모든 $x \notin H$에서 $0$, 곧 $\nu = -1$일 때이다.

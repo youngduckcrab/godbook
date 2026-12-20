@@ -37,8 +37,10 @@ $\mathbb{Z}_2$의 덧셈으로 이루는 모노이드를 $M$이라 하자([[inte
 함자 $F$가 있다고 하자. $A = F_{\mathrm{Ob}}([0]) \subseteq \mathfrak{U}$이고, [[functor|함자]]의 (F1)에 의해 $F([1])$은 $A$에서 $A$로의 사상이므로 [[categories-of-structures|집합·군·위상공간의 범주]]의 (1)에 의해 $F([1]) = (A, A, g)$인 함수 $g : A \to A$가 있다. (F3)에 의해 $F_{\mathrm{Mor}}([0]) = 1_A = (A, A, i_A)$이고, (F2)에 의해
 $$
 \begin{aligned}
-(A, A, i_A) &= F_{\mathrm{Mor}}([0]) = F([1] + [1]) \\
-&= F([1]) \circ F([1]) = (A, A, g \circ g)
+(A, A, i_A) &= F_{\mathrm{Mor}}([0]) \\
+&= F([1] + [1]) \\
+&= F([1]) \circ F([1]) \\
+&= (A, A, g \circ g)
 \end{aligned}
 $$
 이므로 $g \circ g = i_A$이다. $F$에 $(A, g)$를 대응시키면 $F$의 두 성분은 $F_{\mathrm{Ob}}([0]) = A$, $F_{\mathrm{Mor}}([0]) = (A, A, i_A)$, $F_{\mathrm{Mor}}([1]) = (A, A, g)$로 $(A, g)$가 정하므로 이 대응은 단사이다.
@@ -71,9 +73,9 @@ $\mathscr{A}$가 범주이고 $(S, \preceq)$가 준순서집합이라 하자.
 거꾸로 조건이 성립하면 $f \in \operatorname{Mor}\mathscr{A}$에서의 값이 $(h(\operatorname{dom} f), h(\operatorname{cod} f))$인 함수 $F_{\mathrm{Mor}}$를 정한다. 조건에 의해 이 순서쌍은 $\preceq$의 원소, 곧 $\mathscr{C}_{\preceq}$의 사상이다. $F = (h, F_{\mathrm{Mor}})$가 함자임을 보이자. (F1)은 $\mathscr{C}_{\preceq}$에서 $(x, y)$의 정의역이 $x$, 공역이 $y$라는 것에서 나온다. $(g, f)$가 합성할 수 있고 $f : X \to Y$, $g : Y \to Z$이면 [[category|범주]]의 (C2)에 의해 $g \circ f : X \to Z$이므로
 $$
 \begin{aligned}
-F(g \circ f) &= (h(X), h(Z)) \\
-&= (h(Y), h(Z)) \circ (h(X), h(Y)) \\
-&= F(g) \circ F(f)
+&F(g \circ f) = (h(X), h(Z)) \\
+&\quad = (h(Y), h(Z)) \circ (h(X), h(Y)) \\
+&\quad = F(g) \circ F(f)
 \end{aligned}
 $$
 이고 (F2)가 성립한다. (C1)에 의해 $F(1_X) = (h(X), h(X)) = 1_{h(X)}$이므로 (F3)이 성립한다.
@@ -116,7 +118,10 @@ $\mid$를 나누어떨어짐을 $D = \{1, 2, 3, 6\}$으로 제한한 부분순�
 
 $a = f(1)$, $d = f(6)$으로 나누어 세면, $a \mid d$이고 $f(2)$, $f(3)$은 각각 $a \mid y \mid d$인 $y \in D$ 가운데 아무것이나 된다. 그런 $y$의 개수를 $c(a, d)$라 하면 $c(1, 1) = c(2, 2) = c(3, 3) = c(6, 6) = 1$, $c(1, 2) = c(1, 3) = c(2, 6) = c(3, 6) = 2$, $c(1, 6) = 4$이다. 함자의 개수는 $a \mid d$인 아홉 쌍 $(a, d)$마다 $c(a, d)^2$을 더한
 $$
-1 + 1 + 1 + 1 + 4 + 4 + 4 + 4 + 16 = 36
+\begin{aligned}
+&1 + 1 + 1 + 1 + 4 + 4 \\
+&\quad + 4 + 4 + 16 = 36
+\end{aligned}
 $$
 이다.
 
