@@ -10,7 +10,6 @@ status: in-progress
 planned_units:
   - 증후와 잉여류 복호
   - 해밍 부호
-  - 순환 부호
   - BCH 부호와 리드–솔로몬 부호
 ---
 
