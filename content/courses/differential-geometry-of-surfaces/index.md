@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, linear-algebra, linear-algebra-2, linear-algebra-3, multivariable-analysis, multivariable-analysis-2, vector-calculus, complex-numbers, differential-geometry-of-curves, ordinary-differential-equations]
 status: in-progress
 planned_units:
-  - "제1 기본 형식: 길이, 각, 넓이"
   - 제2 기본 형식과 모양 연산자
   - 주곡률, 가우스 곡률, 평균 곡률
   - "곡면 위의 곡선: 법곡률과 측지 곡률"
