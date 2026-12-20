@@ -5,12 +5,11 @@ summary: 대상과 사상, 합성으로 이루어진 범주를 정의하고, 집
 level: undergrad
 order: 29
 track: 대수
-requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, abstract-algebra, topology-intro, modules-over-euclidean-domains, combinatorics-and-graphs]
+requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, analysis-intro, abstract-algebra, topology-intro, modules-over-euclidean-domains, combinatorics-and-graphs, group-actions-and-sylow, group-theory-2, homotopy-and-fundamental-group]
 status: in-progress
 planned_units:
   - 함자
   - 자연 변환과 동치
-  - 시작·끝 대상과 곱
   - 표현가능 함자와 요네다 보조정리
   - 극한과 쌍대극한
   - 수반 함자
@@ -23,6 +22,6 @@ planned_units:
 
 이 강의에는 다른 범주론 교재와 다른 약속이 있습니다. 교재는 "모든 집합의 범주", "모든 군의 범주"를 말하지만, 이 사이트는 모든 집합의 모임을 집합으로 다루지 않고 치환 공리도 받아들이지 않습니다(집합론 기초 강의가 서수를 싣지 않은 것과 같은 까닭입니다). 그래서 범주의 대상과 사상은 늘 집합을 이루는 것으로 정의하고, 집합·군·위상공간의 범주는 집합 $\mathfrak{U}$를 하나 정해 바탕 집합이 $\mathfrak{U}$의 부분집합인 것만 모은 $\mathbf{Set}_{\mathfrak{U}}$, $\mathbf{Grp}_{\mathfrak{U}}$, $\mathbf{Top}_{\mathfrak{U}}$ 등으로 바꿉니다. 1단원 글이 이 선택을 자세히 설명합니다. 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리를 쓰지 않습니다. 교재가 무언가를 고르는 곳은 "고른 것이 주어지면" 꼴로 진술합니다.
 
-수학의 언어, 집합론 기초(부분순서와 순서를 지키는 함수), 추상대수(군, 환, 체와 준동형), 위상수학 입문(위상공간과 연속함수), 가군과 유클리드 정역 위의 구조 정리(가군과 준동형), 해석학 입문의 재귀 정리, 정수론 입문의 정렬 원리와 나누어떨어짐, 조합론과 그래프 이론의 함수의 개수를 그대로 인용합니다.
+수학의 언어, 집합론 기초(부분순서와 순서를 지키는 함수), 추상대수(군, 환, 체와 준동형), 위상수학 입문(위상공간과 연속함수), 가군과 유클리드 정역 위의 구조 정리(가군과 준동형), 해석학 입문의 재귀 정리, 정수론 입문의 정렬 원리와 나누어떨어짐, 조합론과 그래프 이론의 함수의 개수, 군의 작용과 실로우 정리의 군의 작용과 치환의 부호, 군론 2 의 대칭군의 중심과 최소공배수, 호모토피와 기본군의 기본군과 유도 준동형을 그대로 인용합니다.
 
 내용은 Tom Leinster 의 *Basic Category Theory*(출처 항목 `leinster-basic-category-theory`)를 바탕으로 합니다. 출처와 다르게 한 곳은 각 항목의 출처 메모에 적습니다.
