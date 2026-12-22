@@ -13,8 +13,8 @@ export const KIND: Record<string, string> = {
 };
 export const LEVEL: Record<string, string> = { intro: '입문', undergrad: '학부', grad: '대학원', research: '연구' };
 export const STATUS: Record<string, { label: string; desc: string }> = {
-  reviewed: { label: '재검토 완료', desc: '출처와 대조했고, 별도의 검토 에이전트가 진술과 증명을 독립적으로 다시 검사했습니다.' },
-  'source-checked': { label: '출처 대조', desc: '출처와 대조했지만 독립 재검토는 아직 하지 않았습니다.' },
+  reviewed: { label: '재검토 완료', desc: '출처와 대조했고, 진술과 증명을 정해진 절차로 다시 검토했습니다. 별도의 검토자가 보았는지는 항목 아래의 검토 기록에 적혀 있습니다.' },
+  'source-checked': { label: '출처 대조', desc: '출처와 대조했지만 재검토는 아직 하지 않았습니다.' },
   unverified: { label: '미확인', desc: '출처 원문을 열어 대조하지 못했습니다.' },
 };
 export const CHECKED: Record<string, string> = { original: '원문 확인', mirror: '미러본으로 확인', 'not-opened': '원문 미확인' };

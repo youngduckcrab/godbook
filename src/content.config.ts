@@ -1,6 +1,18 @@
 import { defineCollection } from 'astro:content';
 import { z } from 'astro/zod';
-import { glob } from 'astro/loaders';
+import { glob, type Loader } from 'astro/loaders';
+
+// Reads Markdown files without rendering them: src/lib/markdown.mjs renders each body when its page is generated.
+const markdown = (options: Parameters<typeof glob>[0]): Loader => {
+  const loader = glob(options);
+  return {
+    ...loader,
+    load: (context) => loader.load({
+      ...context,
+      entryTypes: new Map([...context.entryTypes!].map(([ext, type]) => [ext, { ...type, getRenderFunction: undefined }])),
+    } as typeof context),
+  };
+};
 
 const base = (p: string) => p.split('/').pop()!.replace(/\.(md|yaml)$/, '');
 
@@ -9,7 +21,7 @@ export const LEVELS = ['intro', 'undergrad', 'grad', 'research'] as const;
 export const STATUSES = ['reviewed', 'source-checked', 'unverified'] as const;
 
 const concepts = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './content/concepts', generateId: ({ entry }) => base(entry), deferRender: true }),
+  loader: markdown({ pattern: '**/*.md', base: './content/concepts', generateId: ({ entry }) => base(entry) }),
   schema: z.object({
     title: z.string(),
     title_en: z.string(),
@@ -56,7 +68,7 @@ const sources = defineCollection({
 });
 
 const courses = defineCollection({
-  loader: glob({ pattern: '*/index.md', base: './content/courses', generateId: ({ entry }) => entry.split('/')[0], deferRender: true }),
+  loader: markdown({ pattern: '*/index.md', base: './content/courses', generateId: ({ entry }) => entry.split('/')[0] }),
   schema: z.object({
     title: z.string(),
     title_en: z.string(),
@@ -71,7 +83,7 @@ const courses = defineCollection({
 });
 
 const units = defineCollection({
-  loader: glob({ pattern: '*/!(index).md', base: './content/courses', generateId: ({ entry }) => entry.replace(/\.md$/, ''), deferRender: true }),
+  loader: markdown({ pattern: '*/!(index).md', base: './content/courses', generateId: ({ entry }) => entry.replace(/\.md$/, '') }),
   schema: z.object({
     title: z.string(),
     summary: z.string(),
@@ -80,7 +92,7 @@ const units = defineCollection({
 });
 
 const exercises = defineCollection({
-  loader: glob({ pattern: '*/*.md', base: './content/exercises', generateId: ({ entry }) => entry.replace(/\.md$/, ''), deferRender: true }),
+  loader: markdown({ pattern: '*/*.md', base: './content/exercises', generateId: ({ entry }) => entry.replace(/\.md$/, '') }),
   schema: z.object({
     written_by: z.string(),
     status: z.enum(['reviewed', 'unreviewed']),

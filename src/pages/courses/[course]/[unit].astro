@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { render, getEntry } from 'astro:content';
+import { getEntry } from 'astro:content';
+import Markdown from '../../../components/Markdown.astro';
 import { loadAll, url, unitSlug, unitNo, KIND } from '../../../lib/site';
 export async function getStaticPaths() {
   const { units } = await loadAll();
@@ -13,9 +14,7 @@ const course = courses.find((c) => c.id === courseId);
 const siblings = unitsOf(courseId);
 const i = siblings.findIndex((u) => u.id === unit.id);
 const prev = siblings[i - 1], next = siblings[i + 1];
-const { Content } = await render(unit);
 const ex = await getEntry('exercises', unit.id);
-const Exercises = ex ? (await render(ex)).Content : null;
 const nEx = ex ? (ex.body.match(/^:::exercise\[/gm) ?? []).length : 0;
 const link = (u) => url(`/courses/${courseId}/${unitSlug(u.id)}/`);
 ---
@@ -25,7 +24,7 @@ const link = (u) => url(`/courses/${courseId}/${unitSlug(u.id)}/`);
   <p class="lead">{unit.data.summary}</p>
   <div class="progress" data-progress={unit.data.concepts.join(',')}><i></i></div><span class="small muted" data-progress-label></span>
   {nEx > 0 && <p class="small"><a href="#exercises">이 단원의 연습문제 {nEx}문제로 바로 가기 ↓</a></p>}
-  <div class="prose"><Content /></div>
+  <div class="prose"><Markdown body={unit.body} /></div>
 
   <h2>이 단원에서 읽을 항목</h2>
   <p class="small muted">위에서부터 순서대로 읽으세요. 각 항목 아래의 "다음" 버튼이 이 순서를 따라갑니다.</p>
@@ -37,10 +36,10 @@ const link = (u) => url(`/courses/${courseId}/${unitSlug(u.id)}/`);
   </ol>
 
   <h2 id="exercises">연습문제</h2>
-  {Exercises ? (
+  {ex ? (
     <>
       <p class="small muted">작성: {ex.data.written_by} · {ex.data.status === 'reviewed' ? '풀이 재검토 완료' : '풀이 재검토 전'}</p>
-      <div class="prose"><Exercises /></div>
+      <div class="prose"><Markdown body={ex.body} /></div>
     </>
   ) : <p class="muted">이 단원의 연습문제는 아직 준비되지 않았습니다.</p>}
 

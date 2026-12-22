@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { render } from 'astro:content';
+import Markdown from '../../components/Markdown.astro';
 import { getCollection } from 'astro:content';
 import { loadAll, url, KIND, LEVEL, STATUS, CHECKED, FIELDS, prerequisiteOrder, unitSlug, unitNo } from '../../lib/site';
 export async function getStaticPaths() {
@@ -10,7 +10,6 @@ export async function getStaticPaths() {
 const { concept } = Astro.props;
 const d = concept.data;
 const { byId, usedBy, courses, sequence, sources } = await loadAll();
-const { Content } = await render(concept);
 const direct = d.requires.map((id) => byId.get(id)).filter(Boolean);
 const path = prerequisiteOrder(concept.id, byId);
 const users = (usedBy.get(concept.id) ?? []).sort((a, b) => a.data.title.localeCompare(b.data.title, 'ko'));
@@ -57,7 +56,7 @@ const cite = (s) => `${s.authors.join(', ')}, ${s.title}${s.edition ? ` (${s.edi
     </div>
   )}
 
-  <article class="prose"><Content /></article>
+  <article class="prose"><Markdown body={concept.body} /></article>
 
   <p data-pagefind-ignore><button class="read" data-id={concept.id} aria-pressed="false">읽음으로 표시</button></p>
 
