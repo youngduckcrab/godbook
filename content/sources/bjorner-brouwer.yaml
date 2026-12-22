@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Anders Björner, Jiří Matoušek, Günter M. Ziegler]
+title: Using Brouwer's fixed point theorem
+year: 2017
+edition: arXiv:1409.7890v2
+url: https://arxiv.org/abs/1409.7890
+arxiv: "1409.7890"
+access: open
+license: "arXiv 비독점 배포 라이선스 1.0 (arXiv 초록 쪽의 표시)"
+note: "브라우어 고정점 정리의 응용을 모은 글이고, 4절이 호프 대각합 공식(출처의 말로 'the Hopf trace theorem')과 레프셰츠 고정점 정리를 진술한다. 인쇄 쪽은 PDF 쪽과 같고, loc 은 '<절 번호 제목>, <번호>, p.<쪽>' 으로 적는다."

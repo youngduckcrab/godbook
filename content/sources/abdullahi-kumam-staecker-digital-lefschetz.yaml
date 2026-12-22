@@ -1,0 +1,10 @@
+type: paper
+authors: [Muhammad Sirajo Abdullahi, Poom Kumam, P. Christopher Staecker]
+title: Lefschetz numbers and fixed point theory in digital topology
+year: 2020
+edition: arXiv:2004.07550v1
+url: https://arxiv.org/abs/2004.07550
+arxiv: "2004.07550"
+access: open
+license: "arXiv 비독점 배포 라이선스 (arXiv 초록 쪽의 표시)"
+note: "디지털 위상의 논문이지만 2.4절의 Theorem 21 이 사슬 복합체의 호프 대각합 공식을 진술하고 증명한다. 인쇄 쪽은 PDF 쪽과 같고, loc 은 '<절 번호 제목>, <번호>, p.<쪽>' 으로 적는다."
