@@ -1,7 +1,7 @@
 ---
 title: 정의역에 관한 물음의 산술 위계에서의 자리
 title_en: Where Questions about Domains Sit in the Arithmetical Hierarchy
-aliases: [전역성과 유한성의 자리, 지표 집합의 자리, index sets in the arithmetical hierarchy, TOT, FIN, totality is Pi^0_2, finiteness is Sigma^0_2]
+aliases: [전역성과 유한성의 자리, index sets in the arithmetical hierarchy, TOT, FIN, totality is Pi^0_2, finiteness is Sigma^0_2]
 kind: proposition
 field: logic-foundations
 msc: ["03D55", "03D25"]

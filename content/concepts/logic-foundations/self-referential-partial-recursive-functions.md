@@ -1,7 +1,7 @@
 ---
 title: 자기 표기를 쓰는 부분 재귀 함수
 title_en: Partial Recursive Functions Using Their Own Notation
-aliases: [자기 자신의 표기를 내는 부분 재귀 함수, 자기 재생산 프로그램, 정지 집합은 지표 집합이 아니다, quine, self-reproducing program, self-referential partial recursive functions]
+aliases: [자기 자신의 표기를 내는 부분 재귀 함수, 자기 재생산 프로그램, quine, self-reproducing program, self-referential partial recursive functions]
 kind: proposition
 field: logic-foundations
 msc: ["03D20"]
