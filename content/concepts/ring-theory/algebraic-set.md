@@ -10,17 +10,17 @@ summary: 체 위의 여러 변수 다항식들의 공통 영점 전체를 대수
 requires: [set, subset, set-operations, function, injective-surjective-bijective, finite-set, subset-of-finite-set, image-of-finite-set, natural-numbers-are-infinite, mathematical-induction, ring, field, integral-domain, ring-homomorphism, ideal, product-of-ideals, ideal-generated-by-finitely-many-elements, noetherian-ring, factor-theorem-for-polynomials, polynomial-ring-in-several-variables, substitution-in-several-variables, separating-one-indeterminate, properties-of-polynomial-rings-in-several-variables]
 sources:
   - ref: grinberg-algebra-of-rings-and-fields
-    loc: "6.4 Solving polynomial systems using Gröbner bases, Definition 6.4.1, Proposition 6.4.2 와 그 증명 (p.507–508)"
+    loc: "6.4 Solving polynomial systems using Gröbner bases, Definition 6.4.1, Proposition 6.4.2 와 그 증명 (pp.507–508), 각주 196 (p.509)"
     checked: original
-    note: "출처는 다항식의 유한 열 (b₁, …, b_k) 의 가환 대수 A 안의 근을 정의하고, 그것이 생성한 아이디얼만으로 정해진다는 것(이 항목의 (2))을 보인다. 이 항목은 계수체 F 안의 영점만 다루고, 다항식의 아무 집합에 대해서도 정의한다. 근의 집합에 붙이는 기호와 '대수적 집합'이라는 이름은 아래 두 출처의 것을 따른다."
+    note: "출처는 다항식의 유한 열 (b₁, …, b_k) 의 가환 대수 A 안의 근을 정의하고, 그것이 생성한 아이디얼만으로 정해진다는 것(이 항목의 (2))을 보인다. 이 항목은 계수체 F 안의 영점만 다루고, 다항식의 아무 집합에 대해서도 정의한다. 근의 집합에 붙이는 기호와 '대수적 집합'이라는 이름은 아래 두 출처의 것을 따른다. 각주 196 은 ab = bc = ca = 0 의 해가 세 좌표축의 합집합이라고 적는다. 예시 '한 평면과 한 직선의 합집합'과 같은 종류의 예이다."
   - ref: goel-patil-verma-nullstellensaetze
     loc: "2.3 Affine K-algebraic sets (p.5–6), 2.4 Examples (2) (p.6), 2.5 (p.7), 2.6 Zariski K-topology (p.8)"
     checked: original
     note: "출처는 체의 확대 L | K 를 두고 계수는 K, 점은 Lⁿ 에서 잡으며 집합을 V_L 로 쓴다. 이 항목은 K = L = F 인 경우이고 𝐙 로 쓴다. (3)에 대하여 출처는 힐베르트 기저 정리로 주어진 다항식들 가운데 유한 개를 골라낸다. 이 항목은 유한 개의 다항식이 있다는 것만 진술한다. (5)는 2.6 이 'It is easy to check'라고 하는 닫힌집합의 공리에 들어 있다. (6)의 부정원이 하나인 경우는 2.4 (2)와, 무한이고 L 과 다른 부분집합은 대수적 집합이 아니라는 2.5 의 예와 같은 사실이고, 확인 질문 '유한체 위에서 $F^n$의 부분집합 가운데 대수적 집합이 아닌 것이 있는가?'의 답도 2.5 에 적혀 있다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.1 Basic facts of algebraic geometry in affine space I, Definition 2.5, (2.69), (2.70) (p.23), Definition 2.10 뒤의 Remark (2.79), (2.80) (p.25), Proposition 2.11 의 1 (p.25), Exercise 2.2 의 3, Exercise 2.4 (p.49)"
+    loc: "2.4.1 Basic facts of algebraic geometry in affine space I, Definition 2.5, (2.69), (2.70)과 그 뒤의 예 (p.23), Definition 2.10 뒤의 Remark (2.79), (2.80)과 그 뒤의 문단 (p.25), Proposition 2.11 의 1 (p.25), Exercise 2.2 의 3, Exercise 2.4 (p.49); 2.4.4 Basic facts of algebraic geometry in affine space II, 첫 문단과 Figure 2.9 (p.40)"
     checked: original
-    note: "(2.69)와 (2.70)은 이 항목의 (2)이다. (2.80)이 (5)의 합집합의 등식이고, 출처는 그 증명을 연습문제 2.4 로 둔다. 연습문제 2.2 의 3 은 두 아이디얼의 합, 교집합, 곱의 공통 영점을 구하는 문제이다. 예시 '한 평면과 한 직선의 합집합'은 같은 종류의 계산이다."
+    note: "(2.69)와 (2.70)은 이 항목의 (2)이다. (2.80)이 (5)의 합집합의 등식이고, 출처는 그 증명을 연습문제 2.4 로 둔다. 연습문제 2.2 의 3 은 두 아이디얼의 합, 교집합, 곱의 공통 영점을 구하는 문제이다. 예시 '한 평면과 한 직선의 합집합'은 같은 종류의 계산이다. (2.80) 뒤의 문단은 복소평면에서 절댓값이 1 이상인 점 전체가 닫힌집합이 아니라는 예를 든다. 반례 '정수 좌표의 점으로 이루어진 $\\mathbb{R}^1$의 부분집합'과 같이 부정원이 하나일 때의 무한집합의 예이다. 40쪽은 x² − y², x³ + y³ − z² 의 공통 영점이 한 직선과 한 곡선으로 나뉜다고 적는다."
   - ref: mathlib4-multivariate-polynomials
     loc: "Mathlib/RingTheory/Nullstellensatz.lean:40–58 (zeroLocus, zeroLocus_anti_mono, zeroLocus_bot, zeroLocus_top), 96–99 (zeroLocus_span)"
     checked: original

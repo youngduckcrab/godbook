@@ -19,11 +19,11 @@ sources:
     checked: original
     note: "출처는 이 정리를 'Hilbert’s theorem of zeros, or Nullstellensatz as it is usually called' 라 부르고, 공통 영점이 없는 아이디얼은 환 전체라는 특별한 경우를 'weak Nullstellensatz' 라 부른다. '역사와 맥락'의 근거이다. 4쪽은 두 점에서 접하는 두 원뿔곡선에서 두 점을 지나는 직선의 식은 아이디얼에 들지 않고 그 제곱은 든다는 예를 말로 적는다. 첫째 예시는 그런 원과 쌍곡선을 식으로 적은 것이다. 이어서 두 곡선의 모든 교점을 지나는 곡선에 관한 네토의 1885년 결과를 소개하는데, 이것은 (2)의 특별한 경우이다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.1 Basic facts of algebraic geometry in affine space I, Theorem 2.8 (p.24), Definition 2.9 와 식 (2.78) (p.24–25), Proposition 2.11 뒤의 문단 (p.25)"
+    loc: "2.4.1 Basic facts of algebraic geometry in affine space I, Theorem 2.8과 그 뒤의 문단 (p.24), Definition 2.9 와 식 (2.78) (p.24–25), Proposition 2.11 뒤의 문단 (p.25)"
     checked: original
-    note: "출처는 Theorem 2.8 의 증명을 다른 책으로 넘긴다. 공통 영점이 같은 두 아이디얼의 근기가 같다는 말((3))과 근기 아이디얼과 닫힌집합의 일대일대응((4))도 25쪽에 있다."
+    note: "출처는 Theorem 2.8 의 증명을 다른 책으로 넘긴다. 공통 영점이 같은 두 아이디얼의 근기가 같다는 말((3))과 근기 아이디얼과 닫힌집합의 일대일대응((4))도 25쪽에 있다. Theorem 2.8 뒤의 문단은 한 변수의 (x − 1)² 과 x − 1 을 예로 든다. 확인 질문 '$n = 1$이고 $I = X_1^2(X_1 - 1)P$이면 $\\operatorname{Van}(\\mathbf{Z}(I))$는?'이 같은 발상이다."
   - ref: mathlib4-multivariate-polynomials
-    loc: "Mathlib/RingTheory/Nullstellensatz.lean:170–182 (vanishingIdeal_zeroLocus_eq_radical)"
+    loc: "Mathlib/RingTheory/Nullstellensatz.lean:170–181 (vanishingIdeal_zeroLocus_eq_radical)"
     checked: original
     note: "(1)을 형식화한 것이다. 형식 증명은 라비노비치의 논법 대신 근기가 극대 아이디얼들의 교집합이라는 성질을 쓴다."
 status: reviewed

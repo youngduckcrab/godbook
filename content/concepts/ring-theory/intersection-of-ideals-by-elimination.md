@@ -11,9 +11,9 @@ summary: 두 아이디얼의 생성원을 알아도 교집합의 생성원은 �
 requires: [set, subset, set-operations, field, ring-homomorphism, ideal, ideal-generated-by-finitely-many-elements, exponent-vectors, polynomial-ring-in-several-variables, substitution-in-several-variables, separating-one-indeterminate, monomial-order, standard-monomial-orders, leading-exponent, groebner-basis, reduced-groebner-basis, elimination-order, elimination-theorem]
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.3 Application of Gröbner basis, Intersection of ideals, Proposition 2.28과 증명 (pp.39–40); 2.6 Exercises, Exercise 2.2 (pp.48–49)"
+    loc: "2.4.3 Application of Gröbner basis, Intersection of ideals, 첫 문단, Proposition 2.28과 증명 (pp.39–40); 2.6 Exercises, Exercise 2.2 (pp.48–49)"
     checked: original
-    note: "진술과 증명의 길은 출처의 것과 같다. 출처는 한쪽 아이디얼에 t 를, 다른 쪽에 1 − t 를 곱한 것들로 생성한 아이디얼을 다항식환과 교집합하고, 증명에서 t 에 1 과 0 을 대입한다. 이 항목은 원래의 환과 t 를 더한 환을 나누어 적고, 생성원의 열로 진술한다. 출처의 Exercise 2.2 는 두 아이디얼의 교집합이 아이디얼임을 보이고 한 쌍의 교집합의 생성원을 구하게 한다."
+    note: "진술과 증명의 길은 출처의 것과 같다. 출처는 한쪽 아이디얼에 t 를, 다른 쪽에 1 − t 를 곱한 것들로 생성한 아이디얼을 다항식환과 교집합하고, 증명에서 t 에 1 과 0 을 대입한다. 이 항목은 원래의 환과 t 를 더한 환을 나누어 적고, 생성원의 열로 진술한다. 출처의 첫 문단은 두 아이디얼의 합과 곱의 생성원은 쉽게 얻지만 교집합은 계산하기 어렵다고 적는다. 직관의 첫 문단이 같은 대비로 시작한다. 출처의 Exercise 2.2 는 두 아이디얼의 교집합이 아이디얼임을 보이고 한 쌍의 교집합의 생성원을 구하게 한다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

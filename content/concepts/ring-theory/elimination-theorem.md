@@ -11,9 +11,9 @@ summary: 아이디얼의 원소 가운데 처음 몇 개의 부정원이 나타�
 requires: [set, subset, function, injective-surjective-bijective, field, ring, subring, ring-homomorphism, ideal, ideal-generated-by-finitely-many-elements, exponent-vectors, polynomial-ring-in-several-variables, substitution-in-several-variables, separating-one-indeterminate, monomial-order, standard-monomial-orders, leading-exponent, groebner-basis, reduced-groebner-basis, buchberger-product-criterion, elimination-order]
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.3 Application of Gröbner basis, Elimination theory, Theorem 2.26과 그 뒤의 문단 (p.37)"
+    loc: "2.4.3 Application of Gröbner basis, Example 2.24 (p.35), Elimination theory, Theorem 2.26과 그 뒤의 문단 (p.37)"
     checked: original
-    note: "출처는 F[y₁, …, y_m, z₁, …, z_n] 의 아이디얼 I 와 F[z₁, …, z_n] 의 교집합을 'elimination ideal' 이라 하고, y 들이 앞서는 사전식 순서에 관한 그뢰브너 기저에서 z 만 나타나는 것들이 이 아이디얼을 생성한다고 진술한다. 증명은 다른 책을 가리킨다('See Cox, Little and O’Shea [CLO15]'). 이 항목은 아무 소거 순서에서 진술하고, 골라낸 것이 생성할 뿐 아니라 그뢰브너 기저라는 것까지 증명한다. 증명은 이 사이트가 썼다."
+    note: "출처는 F[y₁, …, y_m, z₁, …, z_n] 의 아이디얼 I 와 F[z₁, …, z_n] 의 교집합을 'elimination ideal' 이라 하고, y 들이 앞서는 사전식 순서에 관한 그뢰브너 기저에서 z 만 나타나는 것들이 이 아이디얼을 생성한다고 진술한다. 증명은 다른 책을 가리킨다('See Cox, Little and O’Shea [CLO15]'). 이 항목은 아무 소거 순서에서 진술하고, 골라낸 것이 생성할 뿐 아니라 그뢰브너 기저라는 것까지 증명한다. 증명은 이 사이트가 썼다. Example 2.24 는 grevlex 순서로 구한 기저에 한 변수만의 식이 나온 예이다. 예시 '한 부정원만의 식을 찾기'처럼 기저에서 한 변수만의 식을 읽는다."
   - ref: bigatti-et-al-solving-polynomial-systems
     loc: "1.4 Polynomial System Solving, Theorem 1.31과 그 앞의 문단 (p.19)"
     checked: original

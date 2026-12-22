@@ -10,17 +10,17 @@ summary: 연립다항방정식을 사전식 순서에 관한 축소 그뢰브너
 requires: [set, subset, function, finite-set, field, integral-domain, ring-homomorphism, complex-field, polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, factor-theorem-for-polynomials, ideal, ideal-generated-by-finitely-many-elements, exponent-vectors, polynomial-ring-in-several-variables, substitution-in-several-variables, separating-one-indeterminate, monomial-order, standard-monomial-orders, leading-exponent, groebner-basis, reduced-groebner-basis, buchberger-product-criterion, buchberger-algorithm, ideal-membership-by-groebner-basis, groebner-basis-under-field-extension, elimination-order, elimination-theorem]
 sources:
   - ref: grinberg-algebra-of-rings-and-fields
-    loc: "6.4 Solving polynomial systems using Gröbner bases, Proposition 6.4.2 (p.507), Example 6.4.3 (pp.508–509)과 그 뒤의 문단 (p.509), Example 6.4.4 (pp.509–511)"
+    loc: "5.5.1 Annihilating polynomials and minimal polynomials, Definition 5.5.1 의 예 (p.412); 6.4 Solving polynomial systems using Gröbner bases, Proposition 6.4.2 (pp.507–508), Example 6.4.3 (pp.508–509)과 그 뒤의 문단, 각주 196 (p.509), Example 6.4.4 (pp.509–511), Exercise 6.4.1 (p.511)"
     checked: original
-    note: "출처는 같은 아이디얼을 생성하는 두 연립방정식의 해가 같다는 것을 명제로 증명하고, 사전식 순서에 관한 그뢰브너 기저를 구해 마지막 변수만의 식부터 푸는 예를 든다. 이 절차는 그 예의 풀이를 일반적인 단계로 적은 것이다. Example 6.4.4 는 세제곱근의 합이 만족하는 방정식을 소거로 구한다. 예시 '두 제곱근의 합이 만족하는 방정식'과 방법이 같다."
+    note: "출처는 같은 아이디얼을 생성하는 두 연립방정식의 해가 같다는 것을 명제로 증명하고, 사전식 순서에 관한 그뢰브너 기저를 구해 마지막 변수만의 식부터 푸는 예를 든다. 이 절차는 그 예의 풀이를 일반적인 단계로 적은 것이다. Example 6.4.4 는 세제곱근의 합이 만족하는 방정식을 소거로 구한다. 예시 '두 제곱근의 합이 만족하는 방정식'과 방법이 같다. Definition 5.5.1 의 예는 √2 + √3 을 근으로 갖는 다항식으로 이 예시의 다항식과 같은 x⁴ − 10x² + 1 을 든다. 각주 196 은 해가 무한히 많으면 이 방법이 대개 통하지 않는다고 하고 ab = bc = ca = 0 을 예로 든다. Exercise 6.4.1 은 이차식 셋의 연립방정식을 그뢰브너 기저로 풀게 한다."
   - ref: bigatti-et-al-solving-polynomial-systems
     loc: "1.4 Polynomial System Solving, Remark 1.24 (p.18), Theorem 1.31과 그 뒤의 문단 (p.19)"
     checked: original
     note: "출처는 해가 유한 개인 연립방정식에서 사전식 축소 그뢰브너 기저가 마지막 변수의 식부터 층을 이룬다고 진술하고, 마지막 변수부터 근을 구해 나가는 것을 해를 구하는 전략으로 설명한다. 이 항목은 해의 개수를 가정하지 않고, 한 변수 방정식이 모두 0 = 0 이 되는 단계도 허락한다. (2)는 Remark 1.24 의 한 방향이다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.3 Application of Gröbner basis, Example 2.27 (pp.38–39); 2.6 Exercises, Exercise 2.5 (p.49), Exercise 2.8 (p.50)"
+    loc: "2.4.3 Application of Gröbner basis, Example 2.24 (p.35), Example 2.27 (pp.38–39); 2.6 Exercises, Exercise 2.5 (p.49), Exercise 2.8 (p.50)"
     checked: original
-    note: "Example 2.27 은 합, 제곱의 합과 곱에 관한 세 식의 연립방정식을 소거로 푼다. 예시 '합과 제곱의 합과 곱이 주어진 세 수'와 같은 종류의 연립방정식이다. Exercise 2.5 는 두 변수를 없애 한 변수의 식을 얻고 공통 영점의 개수를 묻는다. Exercise 2.8 의 다항식 x⁴ − 10x² + 1 은 예시 '두 제곱근의 합이 만족하는 방정식'의 다항식과 같다."
+    note: "Example 2.27 은 합, 제곱의 합과 곱에 관한 세 식의 연립방정식을 소거로 푼다. 예시 '합과 제곱의 합과 곱이 주어진 세 수'와 같은 종류의 연립방정식이다. Example 2.24 의 끝은 기저의 둘째 다항식에 x 만 나타나므로 x 를 먼저 풀고 그것으로 y 를 푼다고 적는다. Exercise 2.5 의 1 은 두 변수를 없애 한 변수의 식을 얻고 공통 영점의 개수를 묻는다. Exercise 2.8 의 다항식 x⁴ − 10x² + 1 은 예시 '두 제곱근의 합이 만족하는 방정식'의 다항식과 같다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

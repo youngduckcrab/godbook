@@ -10,9 +10,9 @@ summary: 체 F 에서 체 E 로 가는 환 준동형으로 다항식의 계수�
 requires: [field, ring-homomorphism, ring-examples, ideal, ideal-generated-by-finitely-many-elements, rational-numbers-field, sqrt2-is-irrational, polynomial-ring-in-several-variables, substitution-in-several-variables, monomial-order, standard-monomial-orders, leading-exponent, multivariate-division, normal-form-modulo-an-ideal, groebner-basis, reduced-groebner-basis, s-polynomial, buchberger-criterion, buchberger-algorithm]
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4 Elementary computational algebraic geometry methods, Buchberger's Algorithm, 첫째 비고 (p.33)"
+    loc: "2.4 Elementary computational algebraic geometry methods, Buchberger's Algorithm, 첫째 비고 (p.33); 2.4.1 Basic facts of algebraic geometry in affine space I, Theorem 2.6 뒤의 Remark 의 (2.71) (p.23)"
     checked: original
-    note: "출처는 나눗셈과 부흐베르거 알고리즘이 계수체의 덧셈, 곱셈, 나눗셈만 쓰므로, 작은 체에 계수를 둔 다항식을 큰 체에서 계산해도 그뢰브너 기저의 계수는 작은 체에 있다고 말로 설명한다. 한 체를 다른 체의 부분집합으로 본다. 이 항목은 환 준동형 ι 로 옮긴다. 진술 (1)–(6)과 증명은 이 사이트가 적었다."
+    note: "출처는 나눗셈과 부흐베르거 알고리즘이 계수체의 덧셈, 곱셈, 나눗셈만 쓰므로, 작은 체에 계수를 둔 다항식을 큰 체에서 계산해도 그뢰브너 기저의 계수는 작은 체에 있다고 말로 설명한다. 한 체를 다른 체의 부분집합으로 본다. 이 항목은 환 준동형 ι 로 옮긴다. 진술 (1)–(6)의 꼴과 증명은 이 사이트가 적었다. (2.71) 뒤의 문장은 큰 체에서 공통 영점이 없을 때 1 을 생성원의 배수의 합으로 쓰는 다항식들의 계수를 작은 체에서 잡을 수 있다고 적는다. (5)의 (ii)와 첫 확인 질문이 이어지는 내용이다."
 proof: full
 status: reviewed
 added: 2026-12-22

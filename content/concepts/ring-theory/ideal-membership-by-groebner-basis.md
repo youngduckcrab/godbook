@@ -10,13 +10,13 @@ summary: 다항식이 유한 개의 다항식으로 생성한 아이디얼에 �
 requires: [field, ideal, ideal-generated-by-finitely-many-elements, polynomial-ring-in-several-variables, substitution-in-several-variables, monomial-order, standard-monomial-orders, multivariate-division, groebner-basis, reduced-groebner-basis, s-polynomial, buchberger-algorithm]
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.3 Application of Gröbner basis, Ideal membership and fraction reduction (p.34); 2.4 Elementary computational algebraic geometry methods, Buchberger's Algorithm, Proposition 2.20 (p.31), Example 2.21 (pp.32–33)"
+    loc: "2.4.3 Application of Gröbner basis, Ideal membership and fraction reduction (p.34); 2.4 Elementary computational algebraic geometry methods, Buchberger's Algorithm, Proposition 2.20 (p.31), Example 2.21 (pp.32–33); 2.4.2 Gröbner basis, One-variable case, Example 2.12 의 둘째 점 (p.26); 2.4.1 Basic facts of algebraic geometry in affine space I, Example 2.7 (pp.23–24); 2.6 Exercises, Exercise 2.3, Exercise 2.6 (p.49)"
     checked: original
-    note: "출처는 그뢰브너 기저로 나눈 나머지가 0 인 것과 아이디얼에 속하는 것이 같다고 적고, 두 다항식의 차를 나누어 몫환에서 같은지를 알아낸다. Proposition 2.20 은 축소 그뢰브너 기저가 생성원을 어떻게 잡았는지와 무관하다는 것이고 (3)의 바탕이다. Example 2.21 은 알고리즘의 도중 관계를 모두 적어 새 기저를 처음 두 다항식의 배수의 합으로 쓴다. (5)가 같은 방법이다."
+    note: "출처는 그뢰브너 기저로 나눈 나머지가 0 인 것과 아이디얼에 속하는 것이 같다고 적고, 두 다항식의 차를 나누어 몫환에서 같은지를 알아낸다. Proposition 2.20 은 축소 그뢰브너 기저가 생성원을 어떻게 잡았는지와 무관하다는 것이고 (3)의 바탕이다. Example 2.21 은 알고리즘의 도중 관계를 모두 적어 새 기저를 처음 두 다항식의 배수의 합으로 쓴다. (5)가 같은 방법이다. 34쪽은 이런 관계를 계산에서 적어 두고 분수식을 줄이는 데 쓰며, Exercise 2.6 은 그뢰브너 기저와 함께 그 관계를 구하게 한다. Example 2.12 의 둘째 점은 그뢰브너 기저가 아닌 열로 나눈 나머지로는 소속을 알 수 없다는 예이고, 예시 '두 다항식의 소속 판정'의 끝 문단과 같은 내용이다. Example 2.7 의 (2.73)과 Exercise 2.3 은 공통 영점이 없는 다항식들의 배수의 합으로 1 을 쓰는 것으로, 예시 '공통 영점이 없다는 증명서'와 같은 종류이다."
   - ref: guo-et-al-groebner-lean
-    loc: "3.3 Gröbner Basis, Theorem 3 (p.7)"
+    loc: "3.3 Gröbner Basis, Theorem 3 (p.7), Proposition 6 (p.8)"
     checked: original
-    note: "출처는 나머지가 0 인 것과 아이디얼에 속하는 것의 동치를 진술하고, 이것이 소속을 판정하는 기준이 된다고 적는다."
+    note: "출처는 나머지가 0 인 것과 아이디얼에 속하는 것의 동치를 진술하고, 이것이 소속을 판정하는 기준이 된다고 적는다. Proposition 6 은 거꾸로 아이디얼의 모든 원소의 나머지가 0 인 것으로 그뢰브너 기저를 특징짓는다."
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "6.3.2 The case of arbitrary ideals, Example 6.3.15 (pp.503–504)"
     checked: original

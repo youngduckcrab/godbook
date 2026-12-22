@@ -11,11 +11,11 @@ summary: 부정원에 주어진 다항식을 대입하는 준동형의 핵은 �
 requires: [subset, function, injective-surjective-bijective, function-composition, field, integral-domain, subring, ring-homomorphism, ideal, ideal-generated-by-finitely-many-elements, quotient-ring, maximal-and-prime-ideals, exponent-vectors, polynomial-ring-in-several-variables, substitution-in-several-variables, separating-one-indeterminate, properties-of-polynomial-rings-in-several-variables, monomial-order, standard-monomial-orders, leading-exponent, normal-form-modulo-an-ideal, groebner-basis, reduced-groebner-basis, buchberger-product-criterion, elimination-order, elimination-theorem]
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.3 Application of Gröbner basis, Elimination theory, Theorem 2.26 (p.37); 2.6 Exercises, Exercise 2.5 (p.49)"
+    loc: "2.4.3 Application of Gröbner basis, Elimination theory, Theorem 2.26과 그 뒤의 문단 (p.37); 2.6 Exercises, Exercise 2.5 (p.49)"
     checked: original
-    note: "출처의 소거 정리를 새 부정원을 더한 환에 쓰는 것이 이 항목의 방법이다. 이 항목의 진술과 증명은 이 사이트가 적었다. Exercise 2.5 의 (2)는 두 식의 공통 영점으로 주어진 곡선을 좌표평면에 사영한 것의 방정식을 소거로 구하게 한다."
+    note: "출처의 소거 정리를 새 부정원을 더한 환에 쓰는 것이 이 항목의 방법이다. 출처는 소거 아이디얼이 남은 변수 z₁, …, z_n 사이의 관계를 말해 준다고 적는다. 이 항목의 진술의 꼴과 증명은 이 사이트가 적었다. Exercise 2.5 의 2 는 두 식의 공통 영점으로 주어진 곡선을 좌표평면에 사영한 것의 방정식을 소거로 구하게 한다."
   - ref: grinberg-algebra-of-rings-and-fields
-    loc: "6.3 Gröbner bases, Exercise 6.3.4 (p.504)"
+    loc: "6.3.2 The case of arbitrary ideals, Exercise 6.3.4 (p.504)"
     checked: original
     note: "출처의 연습문제는 x² − y 와 x³ − z 로 생성한 아이디얼의 그뢰브너 기저를 다룬다. 예시 'T 의 제곱과 세제곱 사이의 관계식'의 아이디얼과 부정원의 이름만 다르다."
 status: reviewed

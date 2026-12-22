@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 상수가 아닌 f 를 새 부정원 Y_i = X_i − a_iX_n 으로 고쳐 써서 X_n 의 가장 높은 거듭제곱의 계수가 f_d(a₁, …, a_{n−1}, 1) 이 되게 하고, 무한체에서 이 값이 0 이 아닌 a 를 잡는다. 이 항목은 f 에 X_i + λ_iX_n 을 대입한 다항식으로 적었고(출처의 a 가 이 항목의 λ), 공통 영점이 전단사로 옮겨진다는 (2)를 함께 진술한다. 출처는 아무 체에서 Y_i = X_i − X_n^{γ_i} 꼴의 좌표 바꾸기가 같은 일을 한다는 것도 보인다. 이 항목은 일차식을 더하는 꼴만 다루고, 그 꼴이 유한체에서 실패하는 예를 (5)에 둔다."
   - ref: stevens-early-proofs-nullstellensatz
-    loc: "4 Kronecker's elimination theory, Example 4.3 뒤의 문단 (p.16)"
+    loc: "4 Kronecker's elimination theory, 둘째 문단 (p.14), Example 4.3 뒤의 문단 (p.16)"
     checked: original
-    note: "소거를 거듭하려면 변수가 'general'이어야 하고 뇌터는 미정 계수의 행렬로 변수를 바꾼다고 설명하는 곳이다. 이 항목은 미정 계수 대신 체의 원소 λ 를 잡는다."
+    note: "14쪽은 차수가 l 인 다항식에 x₁^l 이 0 이 아닌 계수로 나타나는 것을 'regular in x₁' 이라 하고, 그렇지 않은 경우는 일반적인 일차 좌표 변환으로 피할 수 있다고 적는다. 이 항목의 (3)이 하는 일이다. 16쪽은 소거를 거듭하려면 변수가 'general'이어야 하고 뇌터는 미정 계수의 행렬로 변수를 바꾼다고 설명한다. 이 항목은 미정 계수 대신 체의 원소 λ 를 잡는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

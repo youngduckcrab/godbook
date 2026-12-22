@@ -10,9 +10,9 @@ summary: 처음 몇 개의 부정원이 나타나는 단항식이 그 부정원�
 requires: [set, subset, function, injective-surjective-bijective, partial-order, field, exponent-vectors, polynomial-ring-in-several-variables, separating-one-indeterminate, monomial-order, standard-monomial-orders, leading-exponent]
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4 Elementary computational algebraic geometry methods, Definition 2.13 뒤의 목록의 'Block order' (p.27); 2.4.3 Application of Gröbner basis, Elimination theory, Theorem 2.26과 그 뒤의 문단 (p.37)"
+    loc: "2.4 Elementary computational algebraic geometry methods, Definition 2.13 뒤의 목록의 'Block order' (p.27), Example 2.14 (p.28); 2.4.3 Application of Gröbner basis, Elimination theory, Theorem 2.26과 그 뒤의 문단 (p.37)"
     checked: original
-    note: "출처는 변수를 여러 묶음으로 나누어 묶음마다 차례로 비교하는 순서를 'block order' 라 하고, 앞쪽 변수를 없애는 정리를 사전식 순서로 진술한 뒤 실제 계산에는 사전식 순서 대신 두 묶음의 block order 를 자주 쓴다고 적는다. 이 항목은 이런 순서들이 함께 갖는 성질을 정의로 삼았다. 두 묶음의 block order 는 이 정의를 만족한다."
+    note: "출처는 변수를 여러 묶음으로 나누어 묶음마다 차례로 비교하는 순서를 'block order' 라 하고, 앞쪽 변수를 없애는 정리를 사전식 순서로 진술한 뒤 실제 계산에는 사전식 순서 대신 두 묶음의 block order 를 자주 쓴다고 적는다. 이 항목은 이런 순서들이 함께 갖는 성질을 정의로 삼았다. 두 묶음의 block order 는 이 정의를 만족한다. Example 2.14 는 x 를 앞 묶음, y 와 z 를 뒤 묶음으로 한 block order 에서 x 가 y² 보다 크고 y 는 z² 보다 작다고 적는다. 예시 '세 부정원에서 앞의 하나와 앞의 둘'도 세 부정원에서 이런 비교를 한다."
   - ref: de-loera-et-al-graph-coloring-ideals
     loc: "2.2절, Theorem 2.7 (p.6), Theorem 2.7 의 증명 (p.7)"
     checked: original

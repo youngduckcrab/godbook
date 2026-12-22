@@ -10,9 +10,9 @@ summary: 가환환의 아이디얼 I 에 대하여 거듭제곱이 I 에 드는 
 requires: [set, subset, set-operations, function, mathematical-induction, prime-number, divisibility, ring, ring-basic-properties, ring-examples, field, integral-domain, ideal, maximal-and-prime-ideals, product-of-ideals, ideal-generated-by-finitely-many-elements, finite-sums-in-a-ring, finite-products-in-a-commutative-ring, binomial-theorem, polynomial-ring, polynomial-ring-in-several-variables, substitution-in-several-variables, properties-of-polynomial-rings-in-several-variables, algebraic-set, vanishing-ideal]
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.1 Basic facts of algebraic geometry in affine space I, Definition 2.9 의 (2.76) (p.24), (2.78) 뒤의 문장 (p.25), Exercise 2.2 의 1, 2 (p.48), 3 (p.49)"
+    loc: "2.4.1 Basic facts of algebraic geometry in affine space I, Definition 2.9 의 (2.76)과 그 앞의 문단 (p.24), (2.78) 뒤의 문장 (p.25), Exercise 2.2 의 1, 2 (p.48), 3 (p.49)"
     checked: original
-    note: "출처는 다항식환의 아이디얼 I 에 대하여 √I 를 거듭제곱의 지수가 양의 정수인 꼴로 정의하고, √I = I 인 아이디얼을 'radical'이라 부른다. 이 항목은 단위원을 갖는 아무 가환환에서 정의하고 rad I 로 쓴다. 근기가 아이디얼이라는 것은 연습문제 2.2 의 1, (3)의 rad(I ∩ J) = rad(IJ) 는 연습문제 2.2 의 2 에 있다. 연습문제 2.2 의 3 은 두 아이디얼의 교집합과 곱의 근기의 생성원을 구하는 문제로, 예시 '단항식 하나로 생성한 아이디얼의 근기'와 같은 종류의 물음이다."
+    note: "출처는 다항식환의 아이디얼 I 에 대하여 √I 를 거듭제곱의 지수가 양의 정수인 꼴로 정의하고, √I = I 인 아이디얼을 'radical'이라 부른다. 이 항목은 단위원을 갖는 아무 가환환에서 정의하고 rad I 로 쓴다. 근기가 아이디얼이라는 것은 연습문제 2.2 의 1, (3)의 rad(I ∩ J) = rad(IJ) 는 연습문제 2.2 의 2 에 있다. 연습문제 2.2 의 3 은 두 아이디얼의 교집합과 곱의 근기의 생성원을 구하는 문제로, 예시 '단항식 하나로 생성한 아이디얼의 근기'와 같은 종류의 물음이다. Definition 2.9 앞의 문단은 (x − 1)² 으로 생성한 아이디얼에 x − 1 은 들지 않고 그 제곱은 든다는 예이고, 마지막 확인 질문이 같은 발상이다."
   - ref: goel-patil-verma-nullstellensaetze
     loc: "2.1 Notation and Preliminaries 의 (3) (p.3–4), 2.3 Affine K-algebraic sets (p.5), 2.5 (p.7)"
     checked: original
@@ -22,9 +22,9 @@ sources:
     checked: original
     note: "정의가 같고, Remark 1.30 은 Z(I) = Z(√I) 를 쓴다."
   - ref: grinberg-algebra-of-rings-and-fields
-    loc: "2.8 Ideals and kernels, Exercise 2.8.6 (c), Exercise 2.8.7 (p.81)"
+    loc: "2.8 Ideals and kernels, Exercise 2.8.6, Exercise 2.8.7 (p.81)"
     checked: original
-    note: "가환환의 멱영 원소 전체가 아이디얼이라는 것은 이 항목의 (1)에서 I = {0} 인 경우이다. ℤ/n 에서 그 아이디얼을 구하는 연습문제 2.8.7 은 예시 '정수환에서 $12\\mathbb{Z}$의 근기'와 같은 내용을 몫환에서 묻는다."
+    note: "Exercise 2.8.6 의 (c)는 가환환의 멱영 원소 전체가 아이디얼이라는 것이고, 이 항목의 (1)에서 I = {0} 인 경우이다. 그 연습문제의 첫머리는 ℤ/8 에서 6 의 세제곱이 0 이라는 예를 든다. 첫 확인 질문의 답도 이런 환이다. ℤ/n 에서 그 아이디얼을 구하는 연습문제 2.8.7 은 예시 '정수환에서 $12\\mathbb{Z}$의 근기'와 같은 내용을 몫환에서 묻는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

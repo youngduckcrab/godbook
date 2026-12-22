@@ -10,17 +10,17 @@ summary: 체 위의 여러 변수 다항식 유한 개가 주어졌을 때 그�
 requires: [field, ideal-generated-by-finitely-many-elements, recursion-theorem, polynomial-ring, greatest-common-divisor-in-a-pid, exponent-vectors, polynomial-ring-in-several-variables, separating-one-indeterminate, dickson-lemma, upward-closed-sets-of-exponents, monomial-order, standard-monomial-orders, leading-exponent, multivariate-division, normal-form-modulo-an-ideal, groebner-basis, reduced-groebner-basis, s-polynomial, buchberger-criterion, buchberger-product-criterion]
 sources:
   - ref: bigatti-et-al-solving-polynomial-systems
-    loc: "1.3 Buchberger's Algorithm, Algorithm 4와 그 뒤의 문단 (pp.16–17), Example 1.23 (p.17)"
+    loc: "1.2 Polynomial Division and Polynomial Reduction, Proposition 1.17, Theorem 1.18 (p.11), Algorithm 3 (p.12); 1.3 Buchberger's Algorithm, Algorithm 4와 그 뒤의 문단 (pp.16–17), Example 1.23 (p.17)"
     checked: original
-    note: "출처의 알고리즘은 아직 보지 않은 쌍의 목록에서 하나를 골라 지우고, 나머지가 0 이 아니면 열에 덧붙이며 새 쌍을 목록에 넣는다. 쌍을 고르는 차례는 정하지 않는다. 이 항목은 차례를 정했다. 한 번 본 쌍을 다시 보지 않는 까닭은 (5)에 있다. 출처는 끝나는 까닭을 선두 단항식의 아이디얼이 진짜로 커지는 열이 환이 뇌터라서 끝없이 이어지지 않는다는 것으로 설명한다. 이 항목은 지수의 집합으로 같은 일을 한다. Example 1.23 은 덧붙인 원소의 선두항이 앞 원소의 선두항을 나누면 앞 원소를 버리는 예이다."
+    note: "출처의 알고리즘은 아직 보지 않은 쌍의 목록에서 하나를 골라 지우고, 나머지가 0 이 아니면 열에 덧붙이며 새 쌍을 목록에 넣는다. 쌍을 고르는 차례는 정하지 않는다. 이 항목은 차례를 정했다. 한 번 본 쌍을 다시 보지 않는 까닭은 (5)에 있다. 출처는 끝나는 까닭을 선두 단항식의 아이디얼이 진짜로 커지는 열이 환이 뇌터라서 끝없이 이어지지 않는다는 것으로 설명한다. 이 항목은 지수의 집합으로 같은 일을 한다. Example 1.23 은 덧붙인 원소의 선두항이 앞 원소의 선두항을 나누면 앞 원소를 버리는 예이다. Algorithm 3 은 다항식의 열을 서로로 나눈 나머지로 거듭 바꾸고 끝에 선두계수를 1 로 만드는 절차이고, Theorem 1.18 은 그래도 생성하는 아이디얼이 그대로라는 것을 포함한다. (6)의 두 단계와 목적이 같다."
   - ref: grinberg-algebra-of-rings-and-fields
-    loc: "6.3.2 The case of arbitrary ideals, Theorem 6.3.13 (pp.502–503), Example 6.3.14 (p.503), Example 6.3.15 (pp.503–504)"
+    loc: "6.3.2 The case of arbitrary ideals, Theorem 6.3.13 (pp.502–503), Example 6.3.14 (p.503), Example 6.3.15 (pp.503–504), Exercise 6.3.4, Exercise 6.3.5, Exercise 6.3.6 (p.504)"
     checked: original
-    note: "Theorem 6.3.13 은 체 위에서 이 절차가 유한 번에 끝나고 그뢰브너 기저를 준다는 진술이고, 증명은 다른 책을 가리킨다. 입력은 영이 아닌 다항식의 열이다. 출처는 쌍을 다루는 차례에 따라 다른 그뢰브너 기저가 나올 수 있다고 적는다. 두 예는 부정원이 셋인 계산이다."
+    note: "Theorem 6.3.13 은 체 위에서 이 절차가 유한 번에 끝나고 그뢰브너 기저를 준다는 진술이고, 증명은 다른 책을 가리킨다. 입력은 영이 아닌 다항식의 열이다. 출처는 쌍을 다루는 차례에 따라 다른 그뢰브너 기저가 나올 수 있다고 적는다. 두 예는 부정원이 셋인 계산이다. Exercise 6.3.4 부터 6.3.6 은 부정원이 셋인 아이디얼의 그뢰브너 기저를 구하게 하는 문제로, 예시들과 같은 종류의 계산이다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4 Elementary computational algebraic geometry methods, Buchberger's Algorithm, Algorithm 3 (p.30), Proposition 2.20의 증명 (p.31), Example 2.21 (pp.32–33), 그 뒤의 셋째 비고 (p.33)"
+    loc: "2.4.2 Gröbner basis, One-variable case, Example 2.12 의 둘째 점 (p.26), Algorithm 1 (p.27); 2.4 Elementary computational algebraic geometry methods, Buchberger's Algorithm, Algorithm 3 (p.30), Proposition 2.20의 증명 (p.31), Example 2.21 (pp.32–33), 그 뒤의 셋째 비고 (p.33)"
     checked: original
-    note: "Algorithm 3 은 쌍의 줄을 앞에서부터 처리하고 새 쌍을 줄 끝에 붙인다. Proposition 2.20 의 증명은 그뢰브너 기저에서 선두항이 다른 것으로 나누어지는 원소를 버리고, 남은 것을 서로로 나눈 나머지로 바꾸고, 선두계수를 1 로 만드는 절차를 적는다. (6)이 같은 목적의 절차이다. Example 2.21 은 x³ − 2xy, x² y − 2y² + x 에서 시작해 축소 그뢰브너 기저 x², xy, y² − x/2 까지 가는 계산이다. 셋째 비고는 입력이 모두 일차식이면 결과가 선형대수의 사다리꼴이라는 것이고, 확인 질문 '일차식 X + Y − 1, X − Y에 이 절차를 쓰면 무엇을 하게 되는가?'가 그 예이다."
+    note: "Algorithm 3 은 쌍의 줄을 앞에서부터 처리하고 새 쌍을 줄 끝에 붙인다. Proposition 2.20 의 증명은 그뢰브너 기저에서 선두항이 다른 것으로 나누어지는 원소를 버리고, 남은 것을 서로로 나눈 나머지로 바꾸고, 선두계수를 1 로 만드는 절차를 적는다. (6)이 같은 목적의 절차이다. Example 2.21 은 x³ − 2xy, x² y − 2y² + x 에서 시작해 축소 그뢰브너 기저 x², xy, y² − x/2 까지 가는 계산이다. 셋째 비고는 입력이 모두 일차식이면 결과가 선형대수의 사다리꼴이라는 것이고, 확인 질문 '일차식 $X + Y - 1$, $X - Y$에 이 절차를 쓰면 무엇을 하게 되는가?'가 그 예이다. Example 2.12 의 둘째 점은 한 변수의 두 다항식 x³ − x² + 3x − 3, x² − 3x + 2 로 생성한 아이디얼의 생성원 x − 1 을 유클리드 호제법으로 구한다. (7)과 예시 '한 변수에서 최대공약원 구하기'가 같은 상황이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

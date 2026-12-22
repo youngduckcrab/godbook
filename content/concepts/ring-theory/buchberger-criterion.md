@@ -16,7 +16,7 @@ sources:
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "6.3.2 The case of arbitrary ideals, Theorem 6.3.8, Example 6.3.9, Example 6.3.10 (pp.500–502)"
     checked: original
-    note: "출처는 선두계수가 가역원인 가환환 위의 다항식에서 진술하고, 모든 i < j 에서 S-다항식을 0 으로 줄일 수 있다는 조건을 쓴다. 증명은 적지 않고 다른 책들을 가리킨다. Example 6.3.9 는 xy + 1, y + 1 의 S-다항식 1 − x 가 더 줄지 않는다는 예이고, 반례 '나머지가 0이 아닌 쌍이 있는 열'이 같은 발상이다. Example 6.3.10 은 세 쌍을 차례로 확인하는 예이고, 예시 '세 쌍을 확인한 열'과 방법이 같다."
+    note: "출처는 선두계수가 가역원인 가환환 위의 다항식에서 진술하고, 모든 i < j 에서 S-다항식을 0 으로 줄일 수 있다는 조건을 쓴다. 증명은 적지 않고 다른 책들을 가리킨다. Example 6.3.9 는 xy + 1, y + 1 의 S-다항식 1 − x 가 더 줄지 않는다는 예이고, 반례 '나머지가 0이 아닌 쌍이 있는 열'이 같은 발상이다. Example 6.3.10 은 세 쌍을 차례로 확인하는 예이고, 예시 '세 쌍을 확인한 열'과 방법이 같다. 출처의 예에서는 셋째 쌍이 0 으로 줄지 않아 그뢰브너 기저가 아니라는 결론이 난다."
   - ref: guo-et-al-groebner-lean
     loc: "3.4 Buchberger Criteria, Theorem 8, Example 1 (pp.9–10)"
     checked: original

@@ -13,15 +13,15 @@ sources:
   - ref: goel-patil-verma-nullstellensaetze
     loc: "2.1 Notation and Preliminaries 의 (5) (p.4), 2.8 Hilbert's Nullstellensatz (HNS 1′: Classical Version) 와 증명 (p.9), 2.10 Theorem 의 (1′), (3′) (p.10)과 (1) ⇒ (3), (3) ⇒ (3′)의 증명 (p.11)"
     checked: original
-    note: "출처는 아무 대수적으로 닫힌 체에서 진술하고, 이 항목은 복소수체에서만 진술한다. 증명의 뼈대(n 에 대한 귀납, 마지막 부정원 떼기, 기울이기로 모닉인 원소 얻기, 앞 좌표를 넣은 한 변수 아이디얼의 근)는 출처의 것이다. 출처는 n = 1 을 주 아이디얼 정역으로 따로 다루고 n ≥ 2 에서 귀납하며, 이 항목은 n = 0 을 바탕으로 두고 n ≥ 1 을 한꺼번에 다룬다. 출처는 앞 좌표의 영점을 잡은 뒤에 기울이기를 말하고, 이 항목은 기울인 아이디얼에서 앞 좌표의 영점을 잡는다. 한 변수 아이디얼이 전체가 아니라는 단계는 앞 항목의 (3)을 쓴다(출처는 종결식). (4)는 출처의 (3′)이고, 출처는 유한생성 체 확대에 관한 자리스키의 보조정리를 거쳐 얻는다. 이 항목은 (1)에서 바로 얻는다. 2.1 의 (5)는 ℝ[X] 의 극대 아이디얼 ⟨X² + 1⟩ 이 실수점에서 오지 않는다고 적는데, (5)의 n = 1 인 경우와 같은 아이디얼이다."
+    note: "출처는 아무 대수적으로 닫힌 체에서 진술하고, 이 항목은 복소수체에서만 진술한다. 증명의 뼈대(n 에 대한 귀납, 마지막 부정원 떼기, 기울이기로 모닉인 원소 얻기, 앞 좌표를 넣은 한 변수 아이디얼의 근)는 출처의 것이다. 출처는 n = 0 은 보일 것이 없다 하고 n = 1 을 아이디얼의 생성원 하나로 따로 다루고 n ≥ 2 에서 귀납하며, 이 항목은 n = 0 을 바탕으로 두고 n ≥ 1 을 한꺼번에 다룬다. 출처는 앞 좌표의 영점을 잡은 뒤에 기울이기를 말하고, 이 항목은 기울인 아이디얼에서 앞 좌표의 영점을 잡는다. 한 변수 아이디얼이 전체가 아니라는 단계는 앞 항목의 (3)을 쓴다(출처는 종결식). (4)는 출처의 (3′)이고, 출처는 유한생성 체 확대에 관한 자리스키의 보조정리를 거쳐 얻는다. 이 항목은 (1)에서 바로 얻는다. 2.1 의 (5)는 ℝ[X] 의 극대 아이디얼 ⟨X² + 1⟩ 이 실수점에서 오지 않는다고 적는데, (5)의 n = 1 인 경우와 같은 아이디얼이다."
   - ref: stevens-early-proofs-nullstellensatz
-    loc: "Introduction (p.1), 4 Kronecker's elimination theory, Remark 4.4 (p.16–17), 5 Hilbert's proof 의 첫 문단 (p.17)"
+    loc: "Introduction (p.1), 4 Kronecker's elimination theory, Proposition 4.2 (p.15), Remark 4.4 (p.16–17), 5 Hilbert's proof 의 첫 문단 (p.17)"
     checked: original
-    note: "Remark 4.4 는 변수의 개수에 대한 귀납으로 약한 꼴을 증명하는 길을 요약한다(대우인, 공통 영점이 없으면 1 이 아이디얼에 속한다는 말을 귀납한다). '역사와 맥락'의 문장들은 1쪽과 17쪽을 근거로 한다."
+    note: "Proposition 4.2 는 연립방정식에 해가 없으면 1 이 아이디얼에 속한다는 것을 크로네커의 소거에서 얻는다. Remark 4.4 는 변수의 개수에 대한 귀납으로 약한 꼴을 증명하는 길을 요약한다(대우인, 공통 영점이 없으면 1 이 아이디얼에 속한다는 말을 귀납한다). '역사와 맥락'의 문장들은 1쪽과 17쪽을 근거로 한다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.1 Basic facts of algebraic geometry in affine space I, Theorem 2.6 과 그 뒤의 Remark (p.23), Exercise 2.3 (p.49)"
+    loc: "2.4.1 Basic facts of algebraic geometry in affine space I, Theorem 2.6 과 그 뒤의 Remark (p.23), Example 2.7 (pp.23–24), Exercise 2.3 (p.49)"
     checked: original
-    note: "출처는 증명 없이 진술하고, 체가 대수적으로 닫혀 있어야 하는 까닭으로 ℚ 위의 ⟨x² − 2⟩ 를 든다. (5)는 같은 종류의 예를 ℝ 에서 든 것이다. 연습문제 2.3 은 한 변수의 두 다항식으로 1 을 만드는 문제이다."
+    note: "출처는 증명 없이 진술하고, 체가 대수적으로 닫혀 있어야 하는 까닭으로 ℚ 위의 ⟨x² − 2⟩ 를 든다. (5)는 같은 종류의 예를 ℝ 에서 든 것이다. 연습문제 2.3 은 한 변수의 두 다항식으로 1 을 만드는 문제이다. Example 2.7 은 변수가 넷인 다항식 다섯에 공통 영점이 없다는 것에서 그 배수의 합으로 1 을 쓰는 식 (2.73)을 얻는다. (3)을 쓰는 예이다."
   - ref: bigatti-et-al-solving-polynomial-systems
     loc: "1.4 Polynomial System Solving, Remark 1.24 (p.18)"
     checked: original

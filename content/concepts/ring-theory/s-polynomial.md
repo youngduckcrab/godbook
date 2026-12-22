@@ -12,7 +12,7 @@ sources:
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "6.3.2 The case of arbitrary ideals, Definition 6.3.6 (pp.498–499), Example 6.3.7 (p.499)"
     checked: original
-    note: "진술의 정의는 출처의 것과 같다. 출처는 선두계수가 가역원인 가환환 위의 다항식에서 정하고, 두 지수의 성분마다 큰 쪽을 잡은 단항식을 m 으로 쓴다. 출처는 이것이 선두항을 지우는 가장 간단한 일차결합이라고 설명한다. Example 6.3.7 의 셋째 예는 전체 차수가 2 인 두 다항식에서 전체 차수가 3 인 것이 나오는 예이고, 예시 '두 순서로 계산한 S-다항식'에도 차수가 커지는 계산이 있다."
+    note: "진술의 정의는 출처의 것과 같다. 출처는 선두계수가 가역원인 가환환 위의 다항식에서 정하고, 두 지수의 성분마다 큰 쪽을 잡은 단항식을 m 으로 쓴다. 출처는 이것이 선두항을 지우는 가장 간단한 일차결합이라고 설명한다. Example 6.3.7 의 셋째 예는 전체 차수가 2 인 두 다항식에서 전체 차수가 3 인 것이 나오는 예이고, 예시 '두 순서로 계산한 S-다항식'에도 차수가 커지는 계산이 있다. p.499 는 두 선두 단항식의 곱 pq 가 아니라 최소공배 단항식을 잡는 까닭이 곱하는 단항식의 차수를 낮게 하려는 것이라고 적는다. 첫 확인 질문이 곱에 맞춘 식과 S-다항식의 관계를 묻는다."
   - ref: bigatti-et-al-solving-polynomial-systems
     loc: "1.3 Buchberger's Algorithm, Definition 1.21과 그 뒤의 문단 (p.14), Theorem 1.22 증명의 (1.3) (p.15)"
     checked: original
@@ -26,9 +26,9 @@ sources:
     checked: original
     note: "출처는 한 변수의 유클리드 호제법에서 선두항을 지우는 단계가 S-다항식의 동기라고 설명한다. 직관의 설명과 (6)의 (iii)이 같은 내용이다."
   - ref: mathlib4-multivariate-polynomials
-    loc: "Mathlib/RingTheory/MvPolynomial/MonomialOrder.lean:1150–1159 (sPolynomial, sPolynomial_def), 1231–1246 (sPolynomial_antisymm, sPolynomial_self), 1268–1286 (degree_sPolynomial, degree_sPolynomial_lt_sup_degree)"
+    loc: "Mathlib/RingTheory/MvPolynomial/MonomialOrder.lean:1150–1162 (sPolynomial, sPolynomial_def), 1231–1246 (sPolynomial_antisymm, sPolynomial_self), 1268–1286 (degree_sPolynomial, degree_sPolynomial_lt_sup_degree); Mathlib/RingTheory/MvPolynomial/Ideal.lean:223–226 (sPolynomial_mem_ideal)"
     checked: original
-    note: "출처의 정의는 상대의 선두계수를 곱하는 꼴이다. degree_sPolynomial 이 (1)의 둘째 문장, sPolynomial_antisymm 과 sPolynomial_self 가 (3)의 앞의 두 등식에 해당한다."
+    note: "출처의 정의는 상대의 선두계수를 곱하는 꼴이다. degree_sPolynomial 이 (1)의 둘째 문장, sPolynomial_antisymm 과 sPolynomial_self 가 (3)의 앞의 두 등식에 해당한다. sPolynomial_mem_ideal 은 두 다항식이 한 아이디얼에 속하면 S-다항식도 거기 속한다는 것이고, (2)가 말하는 사실이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
