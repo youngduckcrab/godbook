@@ -18,3 +18,5 @@ differential-geometry: { title: 미분기하, title_en: Differential geometry, m
 probability: { title: 확률론, title_en: Probability theory, msc: "60" }
 category-theory: { title: 범주론, title_en: Category theory, msc: "18" }
 information-theory: { title: 정보 이론, title_en: "Information and communication theory, circuits", msc: "94" }
+convex-geometry: { title: 볼록기하, title_en: Convex and discrete geometry, msc: "52" }
+optimization: { title: 최적화, title_en: "Operations research, mathematical programming", msc: "90" }

@@ -1,0 +1,10 @@
+type: paper
+authors: [Xavier Allamigeon, Ricardo D. Katz]
+title: "A formalization of convex polyhedra based on the simplex method"
+edition: "arXiv:1706.10269v2 (2018-08-10)"
+year: 2018
+url: https://arxiv.org/abs/1706.10269
+arxiv: "1706.10269"
+access: open
+license: arXiv 비독점 배포 라이선스 (열린 라이선스가 아님)
+note: "인쇄 쪽 = PDF 쪽. 볼록 다면체의 이론을 증명 보조기 Coq 에서 심플렉스 방법으로 세우는 논문이다. 주어진 문제를 최소화 문제(min ⟨c, x⟩, 조건 Ax ≥ b)로 적고, 최적값에 ±∞ 를 허락한다(p.4)."

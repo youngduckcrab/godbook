@@ -1,0 +1,10 @@
+type: paper
+authors: [Jeff Calder]
+title: "An Elementary Proof of a Minimax Theorem"
+edition: "arXiv:2511.19416v2 (2025-12-19)"
+year: 2025
+url: https://arxiv.org/abs/2511.19416
+arxiv: "2511.19416"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "arXiv 에 공개된 6쪽의 논문이다. 인쇄 쪽 = PDF 쪽. 번호 붙은 Lemma, Example, Definition, Proposition, Theorem 과 식 번호로 위치를 적는다. 출처에서는 x 쪽이 값을 크게, y 쪽이 작게 한다."

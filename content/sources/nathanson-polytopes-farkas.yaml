@@ -1,0 +1,10 @@
+type: paper
+authors: [Melvyn B. Nathanson]
+title: "Polytopes, polyhedra, and the Farkas lemma"
+edition: "arXiv:2212.00221v2 (2023-01-18)"
+year: 2023
+url: https://arxiv.org/abs/2212.00221
+arxiv: "2212.00221"
+access: open
+license: CC BY 4.0
+note: "arXiv 에 공개된 16쪽의 논문이다. 인쇄 쪽 = PDF 쪽. 연습문제는 없다. 벡터를 열벡터로 쓰고, 두 벡터 사이의 부등식은 모든 성분 사이의 부등식이다(p.1). 뿔(cone)은 공집합이 아니고 0 이상인 배수에 닫힌 집합이다(p.5)."

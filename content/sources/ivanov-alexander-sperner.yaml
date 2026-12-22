@@ -1,0 +1,10 @@
+type: paper
+authors: [Nikolai V. Ivanov]
+title: The lemmas of Alexander and Sperner
+edition: arXiv:1909.00940v1
+year: 2019
+url: https://arxiv.org/abs/1909.00940
+arxiv: "1909.00940"
+access: open
+license: "arXiv 비독점 배포 라이선스 1.0 (arXiv 초록 쪽의 표시)"
+note: "단체 근사와 알렉산더·슈페르너의 보조정리로 브라우어 정리와 호몰로지의 위상 불변성을 증명하는 해설이다(55쪽). 사슬은 원소가 둘인 체 위에서만 다룬다. arXiv 초록 쪽의 라이선스는 arXiv 의 비독점 배포 허락이고 Creative Commons 라이선스가 아니므로, 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 인쇄된 쪽 = PDF 쪽이다. 정리와 보조정리 대부분에 번호가 없어 loc 은 '<절 번호와 제목>, <소제목이나 블록 이름>, p. <쪽>' 꼴로 적는다."

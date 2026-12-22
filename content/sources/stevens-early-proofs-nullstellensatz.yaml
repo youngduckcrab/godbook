@@ -1,0 +1,10 @@
+type: paper
+authors: [Jan Stevens]
+title: "Early proofs of Hilbert's Nullstellensatz"
+edition: arXiv:2309.14024v1 (2023년 9월 25일 판)
+year: 2023
+url: https://arxiv.org/abs/2309.14024
+arxiv: "2309.14024"
+access: open
+license: CC BY 4.0 (arXiv 초록 쪽의 표시)
+note: "힐베르트의 영점정리의 초기 증명들(크로네커와 헨첼트의 소거, 힐베르트의 원래 증명, 라스커의 준소 분해)을 오늘날의 말로 설명하고 역사를 정리한 글이다. PDF(33쪽, sha256 1c48afb524336603124594e28a6d9712b6eead5832623ad518a12b1752ea51e5)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

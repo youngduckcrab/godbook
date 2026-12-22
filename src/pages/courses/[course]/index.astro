@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { render, getCollection } from 'astro:content';
+import { getCollection } from 'astro:content';
+import Markdown from '../../../components/Markdown.astro';
 import { loadAll, url, LEVEL, COURSE_STATUS, unitSlug, unitNo, KIND } from '../../../lib/site';
 export async function getStaticPaths() {
   const { courses } = await loadAll();
@@ -10,7 +11,6 @@ const { course } = Astro.props;
 const { byId, unitsOf, sequence, courses } = await loadAll();
 const units = unitsOf(course.id);
 const ids = sequence(course.id).map((x) => x.id);
-const { Content } = await render(course);
 const exCount = new Map((await getCollection('exercises')).map((e) => [e.id, (e.body.match(/^:::exercise\[/gm) ?? []).length]));
 const title = (id) => courses.find((c) => c.id === id)?.data.title ?? id;
 ---
@@ -21,7 +21,7 @@ const title = (id) => courses.find((c) => c.id === id)?.data.title ?? id;
     {course.data.requires.length > 0 && <span class="badge wrap">먼저: {course.data.requires.map(title).join(', ')}</span>}</div>
   <p class="lead">{course.data.summary}</p>
   <div class="progress" data-progress={ids.join(',')}><i></i></div><span class="small muted" data-progress-label></span>
-  <div class="prose"><Content /></div>
+  <div class="prose"><Markdown body={course.body} /></div>
 
   <h2>단원</h2>
   {units.map((u) => (

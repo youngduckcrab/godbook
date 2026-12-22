@@ -1,0 +1,10 @@
+type: book
+authors: [Darij Grinberg]
+title: "An introduction to the algebra of rings and fields"
+edition: "arXiv:2508.13165v2 (쪽 머리에 적힌 판 2026-09-20)"
+year: 2025
+url: https://arxiv.org/abs/2508.13165
+arxiv: "2508.13165"
+license: "CC0 1.0"
+access: open
+note: "Drexel University 의 수업 Math 332 (Winter 2023, Winter 2025) 의 강의 교재이다. 583쪽이고, 쪽 머리에 적힌 번호가 PDF 쪽과 같으므로 이 사이트의 쪽수는 그 번호로 적는다. 이 사이트는 2026-12-22 에 받은 PDF 를 기준으로 삼는다(sha256 7189d9e9bbbe02878f2d1fa5df9289f900d5fe44aab89d0f9e2a6a1877acdf30). 이 책의 N 은 0 을 포함하고, 환은 1 을 갖지만 영환도 환으로 본다. 여러 변수의 다항식환은 자유 아벨 모노이드의 모노이드 대수로 정의한다(4.2.3). 6장은 여러 변수의 다항식의 나눗셈과 그뢰브너 기저를 다룬다."

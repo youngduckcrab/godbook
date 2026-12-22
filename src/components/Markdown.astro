@@ -1,0 +1,8 @@
+---
+import { getCollection } from 'astro:content';
+import { BASE } from '../lib/site';
+import { renderMarkdown } from '../lib/markdown.mjs';
+const { body } = Astro.props;
+const html = await renderMarkdown(body, { concepts: await getCollection('concepts'), base: BASE });
+---
+<Fragment set:html={html} />

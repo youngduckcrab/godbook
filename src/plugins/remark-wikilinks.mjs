@@ -1,10 +1,9 @@
-// [[concept-id]] or [[concept-id|표시할 글]] -> link to the concept page.
+// [[concept-id]] or [[concept-id|표시할 글]] -> link to the concept page. `titles` maps ids to titles.
 import { visit } from 'unist-util-visit';
-import { loadConcepts, WIKILINK } from '../lib/content-index.mjs';
+import { WIKILINK } from '../lib/content-index.mjs';
 
-export function remarkWikiLinks({ base = '' } = {}) {
+export function remarkWikiLinks({ base = '', titles }) {
   return (tree) => {
-    const titles = new Map(loadConcepts().map((c) => [c.id, c.data?.title ?? c.id]));
     visit(tree, 'text', (node, index, parent) => {
       if (!parent || index == null || !node.value.includes('[[')) return;
       const parts = [];

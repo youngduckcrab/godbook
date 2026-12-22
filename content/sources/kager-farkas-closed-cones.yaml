@@ -1,0 +1,10 @@
+type: paper
+authors: [Wouter Kager]
+title: "A short simple proof of closedness of convex cones and Farkas' lemma"
+edition: "arXiv:2208.11678v2 (2023-06-09)"
+year: 2023
+url: https://arxiv.org/abs/2208.11678
+arxiv: "2208.11678"
+access: open
+license: CC BY 4.0
+note: "arXiv 에 공개된 2쪽의 논문이다. 인쇄 쪽 = PDF 쪽. 번호 붙은 정리는 없고 Farkas' lemma 와 Lemma 가 하나씩 있다."
