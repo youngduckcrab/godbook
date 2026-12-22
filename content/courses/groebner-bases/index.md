@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, combinatorics-and-graphs, representation-theory-of-finite-groups, set-theory-size-order-choice]
 status: in-progress
 planned_units:
-  - 나눗셈과 그뢰브너 기저
   - 부흐베르거 판정과 알고리즘
   - 소거
   - 대수적 집합과 영점정리
