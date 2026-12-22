@@ -11,11 +11,11 @@ proof: full
 requires: [closed-matrix-group, lie-algebra-of-a-matrix-group, matrix-exponential, path-component, connected-component, left-coset, normal-subgroup, lagrange-theorem, complex-matrix-exponential-laws, closed-subgroup-theorem, neighborhood-generates-connected-matrix-group, matrix-space-metric, continuous-path, path-connected-space, clopen-sets-and-components, partition, compact-space]
 sources:
   - ref: hall-groups-and-representations
-    loc: "Chapter 2 Matrix Lie Groups, 5절 Connectedness, Proposition 2.6과 증명 (p.16); Chapter 3 Lie Algebras and the Exponential Mapping, 6절 Properties of the Lie Algebra, Proposition 3.14 (p.40); 7절 The Exponential Mapping, Corollary 3.26과 증명 (p.45–46)"
+    loc: "Chapter 2 Matrix Lie Groups, 4절 Connectedness, Definition 2.5 다음의 설명, Proposition 2.6과 증명 (p.16); Chapter 3 Lie Algebras and the Exponential Mapping, 5절 The Lie Algebra of a Matrix Lie Group, 5.5소절 (p.38); 6절 Properties of the Lie Algebra, Proposition 3.14 (p.40); 7절 The Exponential Mapping, Corollary 3.26과 증명 (p.45–46); 10절 Exercises, Exercise 15 (p.52)"
     checked: original
-    note: "출처 Proposition 2.6 은 단위행렬 성분이 부분군임을 경로를 곱해 보인다. 정규라는 말은 그 명제에 없다. Proposition 3.14 는 exp(X) 가 단위행렬 성분에 든다는 것이고, Corollary 3.26 은 연결인 G 의 원소가 지수의 유한 곱이라는 것이다. 이 항목은 연결을 가정하지 않고 지수의 곱 전체가 경로 성분과 같음을 보인다."
+    note: "출처 Proposition 2.6 은 단위행렬 성분이 부분군임을 경로를 곱해 보인다. 정규라는 말은 그 명제에 없다. Proposition 3.14 는 exp(X) 가 단위행렬 성분에 든다는 것이고, Corollary 3.26 은 연결인 G 의 원소가 지수의 유한 곱이라는 것이다. 이 항목은 연결을 가정하지 않고 지수의 곱 전체가 경로 성분과 같음을 보인다. Definition 2.5 다음의 설명은 행렬 리 군에서는 연결과 경로연결이 같다고 적는다((5)의 (가)와 (나)). 예시 '직교군의 두 조각' 은 5.5소절의 첫 문장이 말하는 O(n) 의 단위행렬 성분을, 반례 '지수 하나로는 모자라는 연결인 군' 은 Exercise 15 가 다루는 SL(2; ℝ) 을 쓴다."
   - ref: gorodnik-lie-groups
-    loc: "3절 Finite-dimensional representations, Lemma 3.3 (p.18), Theorem 3.5 앞의 증명의 마지막 문장 (p.20)"
+    loc: "3절 Finite-dimensional representations, Lemma 3.3 (p.18), Lemma 3.7 의 증명의 마지막 문장 (p.20)"
     checked: original
     note: "출처는 연결인 리 군이 공집합이 아닌 모든 열린 부분집합으로 생성된다고 진술한다. p.20 은 이것에서 exp(L(G)) 가 연결인 G 를 생성한다고 말한다. (5)의 (가)이면 (다)라는 것과 같다."
   - ref: alexandrino-bettiol-lie-groups
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "Proposition 1.22 는 단위원을 포함하는 연결 성분 G⁰ 이 정규인 리 부분군이고 모든 성분이 gG⁰ 꼴이며, 단위원의 열린 근방이 G⁰ 을 생성한다는 것이다. (2)와 (3)에 해당한다. Theorem 1.23 은 부분 리 대수마다 그것을 리 대수로 갖는 연결인 리 부분군이 하나 있다는 것이고, (6)은 그 유일성 부분을 닫힌 행렬군에서 말한 것이다."
   - ref: etingof-lie-groups
-    loc: "2.4절 The connected component of 1, Proposition 2.6과 그 앞의 문장 (p.20)"
+    loc: "2.4절 The connected component of 1, Proposition 2.6과 그 앞의 문장 (p.20); 3.4절 Generation of connected Lie groups by a neighborhood of the identity, Proposition 3.15 (i) (p.25)"
     checked: original
-    note: "단위원의 연결 성분이 정규부분군이고 g 의 성분이 gG° 이며 G/G° 가 이산이고 셀 수 있다는 것이다. 정규라는 것을 출처는 경로를 켤레하여, 이 항목은 지수를 켤레하여 보인다."
+    note: "단위원의 연결 성분이 정규부분군이고 g 의 성분이 gG° 이며 G/G° 가 이산이고 셀 수 있다는 것이다. 정규라는 것을 출처는 경로를 켤레하여, 이 항목은 지수를 켤레하여 보인다. Proposition 3.15 의 (i)은 연결인 리 군이 단위원의 아무 근방으로나 생성된다는 것이다((5)의 (가)이면 (다))."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

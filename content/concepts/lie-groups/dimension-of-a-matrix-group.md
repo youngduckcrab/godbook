@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 지수 사상을 쓰면 리 군이 국소적으로 차원이 dim(L(G)) 인 유클리드 공간처럼 보인다고 적는다. 이 항목은 이 수를 군의 차원의 정의로 삼는다."
   - ref: hall-groups-and-representations
-    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 7절 The Exponential Mapping, Theorem 3.23 (p.44)"
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 7절 The Exponential Mapping, Theorem 3.23 (p.44); 5절 The Lie Algebra of a Matrix Lie Group, 5.2–5.5소절 (p.37–38); Chapter 2 Matrix Lie Groups, 2.4소절 (p.11)"
     checked: original
-    note: "(1), (2), (3)의 증명은 출처 Theorem 3.23 에 해당하는 닫힌 부분군 정리를 쓴다. (4)의 표는 5.2–5.5소절(p.37–38)이 구한 리 대수들의 차원을 센 것이다."
+    note: "(1), (2), (3)의 증명은 출처 Theorem 3.23 에 해당하는 닫힌 부분군 정리를 쓴다. (4)의 표는 5.2–5.5소절(p.37–38)이 구한 리 대수들의 차원을 센 것이다. Chapter 2 의 2.4소절(p.11)은 SO(n) 의 차원이 O(n) 과 같고 SU(n) 의 차원이 U(n) 보다 하나 작다고 적는다((4)의 표에서 읽을 수 있다)."
   - ref: etingof-lie-groups
     loc: "6.1절 First examples of classical groups, Exercise 6.5 (p.37)"
     checked: original

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 exp 의 O 에서의 미분이 항등사상이므로 역함수 정리에 의해 exp 가 O 의 한 근방과 I 의 한 근방 사이의 해석적인 전단사를 준다고 적는다. 이 항목은 미분과 역함수 정리 대신 두 값의 차의 어림과 '항등사상에 가까운 사상의 국소 역'을 써서 근방의 크기를 수로 밝히고, 결론은 위상동형까지만 진술한다."
   - ref: hall-groups-and-representations
-    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 3절 The Matrix Logarithm, Theorem 3.6 (p.32); 1절 The Matrix Exponential, Proposition 3.3 의 5 (p.28)"
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 3절 The Matrix Logarithm, Theorem 3.6 (p.32); 1절 The Matrix Exponential, Proposition 3.3 의 5 (p.28); 2절 Computing the Exponential of a Matrix, 2.1소절의 예 (p.30)"
     checked: original
-    note: "출처는 로그를 급수로 정의하고, Theorem 3.6 에서 ‖A − I‖ < 1 이면 e^{log A} = A 이고 ‖X‖ < log 2 이면 ‖e^X − I‖ < 1 이며 log e^X = X 라고 진술한다(노름은 연산자 노름이다). 이 항목은 급수 없이 방정식 exp(X) = A 의 해로 로그를 정한다."
+    note: "출처는 로그를 급수로 정의하고, Theorem 3.6 에서 ‖A − I‖ < 1 이면 e^{log A} = A 이고 ‖X‖ < log 2 이면 ‖e^X − I‖ < 1 이며 log e^X = X 라고 진술한다(노름은 연산자 노름이다). 이 항목은 급수 없이 방정식 exp(X) = A 의 해로 로그를 정한다. 반례 '작지 않은 행렬에서는 되돌아오지 않는 예' 의 행렬은 2.1소절의 예 (0 −a; a 0) 에서 a = 2π 인 것이다."
   - ref: etingof-lie-groups
     loc: "6.1절 First examples of classical groups, 지수함수와 로그를 정하는 문단과 성질 (1)–(6), Proposition 6.3 (p.36–37)"
     checked: original

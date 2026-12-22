@@ -11,9 +11,9 @@ requires: [absolute-value, modulus-of-complex-number, matrix-over-a-ring, matrix
 proof: full
 sources:
   - ref: hall-groups-and-representations
-    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 1절 The Matrix Exponential, Proposition 3.1 과 증명 (p.27–28), Proposition 3.3 의 6 (p.28)"
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 1절 The Matrix Exponential, Proposition 3.1 과 증명 (p.27–28), Proposition 3.3 의 6 (p.28); 2절 Computing the Exponential of a Matrix, 2.1소절의 예, 2.2소절 (p.30)"
     checked: original
-    note: "출처는 연산자 노름(‖Ax‖/‖x‖ 의 상한)을 쓴다. Proposition 3.1 의 증명은 ‖X^m‖ ≤ ‖X‖^m 으로 절대수렴을 보이고, 부분합이 유계인 집합 위에서 고르게 수렴한다는 것으로 e^X 의 연속을 얻는다. 이 항목은 프로베니우스 노름을 쓰고, 연속은 두 값의 차의 어림 (4)에서 얻는다. 출처 Proposition 3.3 의 6 은 ‖e^X‖ ≤ e^{‖X‖} 이다. 프로베니우스 노름에서는 이 부등식이 반례 '지수의 노름이 노름의 지수보다 큰 예'에서처럼 깨지므로, 이 항목의 (2)는 exp(X) 에 다른 행렬을 곱한 것의 노름을 어림한다."
+    note: "출처는 연산자 노름(‖Ax‖/‖x‖ 의 상한)을 쓴다. Proposition 3.1 의 증명은 ‖X^m‖ ≤ ‖X‖^m 으로 절대수렴을 보이고, 부분합이 유계인 집합 위에서 고르게 수렴한다는 것으로 e^X 의 연속을 얻는다. 이 항목은 프로베니우스 노름을 쓰고, 연속은 두 값의 차의 어림 (4)에서 얻는다. 출처 Proposition 3.3 의 6 은 ‖e^X‖ ≤ e^{‖X‖} 이다. 프로베니우스 노름에서는 이 부등식이 반례 '지수의 노름이 노름의 지수보다 큰 예'에서처럼 깨지므로, 이 항목의 (2)는 exp(X) 에 다른 행렬을 곱한 것의 노름을 어림한다. 예시 '이차식으로 어림한 회전' 의 행렬은 2.1소절의 예 (0 −a; a 0) 에서 a = 1/10 인 것이다. 확인 질문 'N² = O인 n × n 행렬 N에서 (3)의 p = 2인 부등식의 왼쪽은 얼마인가?' 는 2.2소절이 멱영행렬에서 급수가 유한 번에 끝난다고 하는 것과 겹친다."
   - ref: gorodnik-lie-groups
     loc: "1.1절 Lie groups and one-parameter groups (p.4)"
     checked: original

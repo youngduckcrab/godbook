@@ -11,9 +11,9 @@ requires: [absolute-value, matrix-over-a-ring, matrix-product-over-a-ring, conju
 proof: full
 sources:
   - ref: hall-groups-and-representations
-    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 1절 The Matrix Exponential, Proposition 3.3 과 증명 (p.28–29), Proposition 3.4 와 증명 (p.29); 4절 Further Properties of the Matrix Exponential, Theorem 3.10 과 증명 (p.34–35); 10절 Exercises, Exercise 1 (p.50), Exercise 5, 9 (p.51)"
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 1절 The Matrix Exponential, Proposition 3.3 과 증명 (p.28–29), Proposition 3.4 와 증명 (p.29); 4절 Further Properties of the Matrix Exponential, Theorem 3.10 과 증명 (p.34–35); 5절 The Lie Algebra of a Matrix Lie Group, 5.3소절, 5.4소절 (p.37); 10절 Exercises, Exercise 1 (p.50), Exercise 5, 9 (p.51)"
     checked: original
-    note: "출처 Proposition 3.3 은 n × n 실행렬이나 복소 행렬에 대하여 (1)–(6) 여섯 성질을 진술하고, 교환하는 두 행렬의 성질은 두 멱급수를 항별로 곱해 증명한다. 이 항목의 (1)은 복소 행렬을 두 배 크기의 실행렬로 옮겨 이미 증명한 실행렬의 법칙에서 얻는다. 출처 Proposition 3.4 는 e^{tX} 의 도함수가 Xe^{tX} = e^{tX}X 라고 진술하고 멱급수를 항별로 미분한다. 출처 Theorem 3.10 은 det(e^X) = e^{trace(X)} 를 X 가 대각화 가능할 때, 멱영일 때, 일반일 때로 나누어 증명한다. 이 항목의 (4)는 슈어 삼각화로 한 번에 한다. 출처 Exercise 1 은 행렬값 함수의 곱의 미분법을 보이라 한다. 이 항목의 (5)의 (ii)에 든다. 예시 '성분이 허수인 행렬의 지수'의 행렬은 Exercise 9 의 E₃ 의 두 배이다. 반례 '시각 1에서 값이 같은 두 행렬'은 e^X 가 단위행렬인데 X 가 영행렬이 아닌 예로, 출처 Exercise 5 의 물음(e^X 가 G 의 원소이지만 X 는 G 의 리 대수의 원소가 아닌 예)에도 G 가 단위행렬 하나로 이루어진 군일 때의 답이 된다."
+    note: "출처 Proposition 3.3 은 n × n 실행렬이나 복소 행렬에 대하여 (1)–(6) 여섯 성질을 진술하고, 교환하는 두 행렬의 성질은 두 멱급수를 항별로 곱해 증명한다. 이 항목의 (1)은 복소 행렬을 두 배 크기의 실행렬로 옮겨 이미 증명한 실행렬의 법칙에서 얻는다. 출처 Proposition 3.4 는 e^{tX} 의 도함수가 Xe^{tX} = e^{tX}X 라고 진술하고 멱급수를 항별로 미분한다. 출처 Theorem 3.10 은 det(e^X) = e^{trace(X)} 를 X 가 대각화 가능할 때, 멱영일 때, 일반일 때로 나누어 증명한다. 이 항목의 (4)는 슈어 삼각화로 한 번에 한다. 출처 Exercise 1 은 행렬값 함수의 곱의 미분법을 보이라 한다. 이 항목의 (5)의 (ii)에 든다. 예시 '성분이 허수인 행렬의 지수'의 행렬은 Exercise 9 의 E₃ 의 두 배이다. 반례 '시각 1에서 값이 같은 두 행렬'은 e^X 가 단위행렬인데 X 가 영행렬이 아닌 예로, 출처 Exercise 5 의 물음(e^X 가 G 의 원소이지만 X 는 G 의 리 대수의 원소가 아닌 예)에도 G 가 단위행렬 하나로 이루어진 군일 때의 답이 된다. 확인 질문 'X* = −X인 복소 행렬 X의 지수는 어떤 행렬인가?' 는 5.4소절이 유니터리 군의 리 대수를 구하는 계산과, 확인 질문 '복소 행렬 X에서 det exp(X) = 1이면 tr X = 0인가?' 는 5.3소절이 모든 t 에서 t·trace(X) 가 2πi 의 정수배라고 하는 논법과 겹친다."
   - ref: gorodnik-lie-groups
     loc: "1.1절 Lie groups and one-parameter groups, Lemma 1.3 (p.3)과 증명 (p.4)"
     checked: original

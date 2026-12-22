@@ -11,7 +11,7 @@ requires: [vector-space, inner-product-space, norm-in-inner-product-space, trian
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "8.5절 The inverse and implicit function theorems, Theorem 8.5.1 의 증명, pp.51–53"
+    loc: "8.5절 Inverse and implicit function theorems, Theorem 8.5.1 의 증명, pp.51–54"
     checked: original
     note: "출처는 역함수 정리의 증명에서 φ_y(x) = x + A⁻¹(y − f(x)) 를 두고, 도함수의 어림으로 이것이 상수 1/2 의 축소임을 얻은 뒤 닫힌 공을 자신으로 보내는 것을 확인해 고정점 정리를 쓴다. (3)의 증명은 A = I 인 이 논법이다. 출처는 열린 공 위의 사상과 그 도함수에서 출발하지만, 이 항목은 항등사상과의 차가 거리를 절반 이하로 줄인다는 가정을 직접 두고, 미분을 쓰지 않으며, 풀리는 b 의 범위와 해의 크기를 반지름 r 로 적는다. 출처의 정리에 있는 역함수의 미분은 다루지 않는다."
 status: reviewed

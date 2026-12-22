@@ -13,11 +13,11 @@ sources:
   - ref: hall-groups-and-representations
     loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 5절 The Lie Algebra of a Matrix Lie Group, 5.2–5.5소절 (p.37–38); 9절 The Complexification of a Real Lie Algebra의 끝 (p.50); 10절 Exercises, Exercise 9 (p.51)"
     checked: original
-    note: "(1)–(4)는 출처 5.2–5.5소절의 계산이다. 특수선형군에서 출처는 t tr X 가 모든 t 에서 2πi 의 정수배라는 것으로 tr X = 0 을 얻고, 이 항목은 같은 것을 1 × 1 행렬의 지수로 말한다. O(n) 과 SO(n) 의 리 대수가 같다는 것을 출처는 SO(n) 이 O(n) 의 단위행렬 성분이라는 것으로 보이고, 반대칭행렬의 대각성분과 대각합이 0 이라는 것도 적는다. 이 항목은 뒤의 것으로 같음을 보인다. (6)의 n × n 복소 행렬을 u(n) 의 두 원소로 나누는 식은 p.50 에 있다. Exercise 9 는 su(2) 의 기저를 준다."
+    note: "(1)–(4)는 출처 5.2–5.5소절의 계산이다. 특수선형군에서 출처는 t tr X 가 모든 t 에서 2πi 의 정수배라는 것으로 tr X = 0 을 얻고, 이 항목은 같은 것을 1 × 1 행렬의 지수로 말한다. O(n) 과 SO(n) 의 리 대수가 같다는 것을 출처는 SO(n) 이 O(n) 의 단위행렬 성분이라는 것으로 보이고, 반대칭행렬의 대각성분과 대각합이 0 이라는 것도 적는다. 이 항목은 뒤의 것으로 같음을 보인다. (6)의 n × n 복소 행렬을 u(n) 의 두 원소로 나누는 식은 p.50 에 있다. Exercise 9 는 su(2) 의 기저를 준다. 5.5소절의 끝은 복소 행렬에서 전치만 쓴 so(n; ℂ) 가 su(n) 과 다르다고 적고, 반례 '복소 행렬에서 전치만 쓴 조건' 과 겹친다. 반례 '행렬식 조건을 한 시각에서만 보기' 는 5.3소절이 모든 t 를 쓰는 까닭을 보여 주는 경우이고, 확인 질문 'O(n)이 SO(n)보다 큰데 리 대수가 같은 까닭은 무엇인가?' 의 물음은 5.5소절에 답이 있다."
   - ref: gorodnik-lie-groups
-    loc: "1.2절 Lie algebras, Definition 1.6 다음의 두 예 (p.6)"
+    loc: "1.2절 Lie algebras, Definition 1.6 다음의 두 예 (p.6); O₂(ℝ) 의 계산 (p.11)"
     checked: original
-    note: "출처는 SL_d(ℝ) 와 O_d(ℝ) 의 리 대수를 det exp(X) = exp(tr X) 등을 쓰면 얻을 수 있다고 적는다."
+    note: "출처는 SL_d(ℝ) 와 O_d(ℝ) 의 리 대수를 det exp(X) = exp(tr X) 등을 쓰면 얻을 수 있다고 적는다. p.11 은 O₂(ℝ) 의 리 대수를 수 하나로 적고, (7)의 (ii)에 해당한다."
   - ref: alexandrino-bettiol-lie-groups
     loc: "1.4절 Closed subgroups, Exercise 1.54 (p.22–23)"
     checked: original

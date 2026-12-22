@@ -11,9 +11,9 @@ proof: full
 requires: [closed-matrix-group, lie-algebra-of-a-matrix-group, matrix-space-metric, matrix-exponential, local-matrix-logarithm, homeomorphism, dimension, lie-algebras-of-classical-groups, orthogonal-projection, orthogonal-complement, exponential-estimates, small-directions-lemma, near-identity-map-lemma, matrix-group-examples]
 sources:
   - ref: hall-groups-and-representations
-    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 7절 The Exponential Mapping, Theorem 3.23과 증명 (p.44–45), Definition 3.25 (p.45)"
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 7절 The Exponential Mapping, Theorem 3.23과 증명 (p.44–45), Definition 3.25 (p.45); Chapter 2 Matrix Lie Groups, 8절 Exercises, Exercise 1 (p.22); Chapter 4 의 4절, H₀ 의 예 (p.64)"
     checked: original
-    note: "출처는 g 의 영의 근방 U 와 G 의 단위행렬의 근방 V 가 있어 지수 사상이 U 를 V 로 위상동형으로 옮긴다고 진술한다. (2)가 이것이고, 이 항목은 반지름을 하나의 수 r 로 적는다. 출처는 e^Xe^Y 의 국소 역을 역함수 정리로 얻고 수열과 부분수열로 귀류하며, 이 항목은 어림의 상수를 밝혀 축소 사상에서 나온 보조정리를 쓴다. 역함수의 연속을 출처는 콤팩트성으로, 이 항목은 국소 로그의 연속으로 얻는다."
+    note: "출처는 g 의 영의 근방 U 와 G 의 단위행렬의 근방 V 가 있어 지수 사상이 U 를 V 로 위상동형으로 옮긴다고 진술한다. (2)가 이것이고, 이 항목은 반지름을 하나의 수 r 로 적는다. 출처는 e^Xe^Y 의 국소 역을 역함수 정리로 얻고 수열과 부분수열로 귀류하며, 이 항목은 어림의 상수를 밝혀 축소 사상에서 나온 보조정리를 쓴다. 역함수의 연속을 출처는 콤팩트성으로, 이 항목은 국소 로그의 연속으로 얻는다. Chapter 2 의 Exercise 1 과 Chapter 4 의 4절은 무리수의 비로 감기는 부분군을 다루고, 반례 '무리수 기울기로 감긴 부분군' 과 겹친다."
   - ref: gorodnik-lie-groups
     loc: "1.2절 Lie algebras, Proposition 1.10과 증명 (p.8–9), 좌표 φ(x) = g exp(x) 의 정의 (p.9)"
     checked: original
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "출처는 리 군의 닫힌 부분군이 묻힌 리 부분군이라고 진술한다. 그 증명의 마지막 단계 Claim 1.50 은 영의 근방 W 에서 H ∩ exp(W) = exp(h ∩ W) 라는 것이고, (1)과 (2)가 행렬군에서 이 말에 해당한다."
   - ref: etingof-lie-groups
-    loc: "3.3절 Closed Lie subgroups, Theorem 3.13 (p.25); 6.1절 First examples of classical groups, Proposition 6.3 (p.37); 36절의 끝, Exercise 36.13 (p.187–188)"
+    loc: "3.3절 Closed Lie subgroups, Theorem 3.13, Example 3.14 (p.25); 6.1절 First examples of classical groups, 예 1 (p.36), Proposition 6.3 (p.37); 36절의 끝, Exercise 36.13 (p.187–188)"
     checked: original
-    note: "Theorem 3.13 은 리 군의 닫힌 부분군이 닫힌 리 부분군이라는 진술이고, 증명은 Exercise 36.13 에 다섯 단계의 문제로 나누어 둔다. Proposition 6.3 은 고전적인 군에서 지수와 로그가 단위행렬 근처의 서로 역인 사상이라는 것으로, (2)를 그 군들에서 말한 것에 해당한다."
+    note: "Theorem 3.13 은 리 군의 닫힌 부분군이 닫힌 리 부분군이라는 진술이고, 증명은 Exercise 36.13 에 다섯 단계의 문제로 나누어 둔다. Proposition 6.3 은 고전적인 군에서 지수와 로그가 단위행렬 근처의 서로 역인 사상이라는 것으로, (2)를 그 군들에서 말한 것에 해당한다. Example 3.14 의 1 은 SL_n 이 GL_n 의 닫힌 리 부분군이라는 것이고 6.1절의 예 1 은 그 단위행렬 근방을 로그로 적는다. 예시 '행렬식이 1인 행렬의 근방' 과 겹친다. Example 3.14 의 2 는 기울기가 무리수인 원환면 안의 부분군이고 반례 '무리수 기울기로 감긴 부분군' 과 겹친다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -13,7 +13,7 @@ sources:
   - ref: hall-groups-and-representations
     loc: "5장 Basic Representation Theory, 4절 The Irreducible Representations of su(2), Theorem 5.9, p.76, 그 증명 끝의 (5.10)과 뒤의 글, p.78–79; 3절 Examples of Representations, 3.4 Some Representations of SU(2), Proposition 5.7 과 그 증명, p.72–73; 10절 Exercises, 연습문제 6, p.96"
     checked: original
-    note: "Theorem 5.9 는 정수 m ≥ 0 마다 차원 m + 1 의 기약 표현이 있고 차원이 같은 두 기약 표현은 동형이라고 진술한다. (1)의 식은 (5.10)이고, 출처는 그 식이 관계식을 만족한다는 확인과 기약이라는 것을 연습문제 6 으로 넘긴다. 이 항목은 두 가지를 모두 증명한다. 출처의 표현 π_m 은 두 변수의 동차다항식의 공간 위의 것이고, 이 항목은 ℂ^{m+1} 위에서 (5.10)으로 바로 정한다. 기약의 증명은 다르다. 출처는 Proposition 5.7 에서 불변 부분공간의 원소에 π_m(X) 를 되풀이해 기저의 한 원소의 배수를 얻고, 이 항목은 불변 부분공간도 표현이라는 것과 σ(X) 의 핵이 1차원이라는 것을 쓴다."
+    note: "Theorem 5.9 는 정수 m ≥ 0 마다 차원 m + 1 의 기약 표현이 있고 차원이 같은 두 기약 표현은 동형이라고 진술한다. (1)의 식은 (5.10)이고, 출처는 그 식이 관계식을 만족한다는 확인과 기약이라는 것을 연습문제 6 으로 넘긴다. 이 항목은 두 가지를 모두 증명한다. 출처의 표현 π_m 은 두 변수의 동차다항식의 공간 위의 것이고, 이 항목은 ℂ^{m+1} 위에서 (5.10)으로 바로 정한다. 기약의 증명은 다르다. 출처는 Proposition 5.7 에서 불변 부분공간의 원소에 π_m(X) 를 되풀이해 기저의 한 원소의 배수를 얻고, 이 항목은 불변 부분공간도 표현이라는 것과 σ(X) 의 핵이 1차원이라는 것을 쓴다. p.79 의 글은 π_m 에서 기저를 골라 (5.10)을 얻고, 같은 (5.10)을 만족하는 두 표현은 기저를 기저로 보내는 사상으로 동형이라고 한다((4), (5))."
   - ref: etingof-lie-groups
     loc: "11절 Representations of Lie groups and Lie algebras, 11.4 Representations of sl_2, V_0, V_1, V_2 에 관한 문장, Theorem 11.16 (i), (iii), p.63, (iii)의 증명, p.64; 16절 16.1 Semisimple and reductive Lie algebras, the radical, Example 16.5, p.82"
     checked: original

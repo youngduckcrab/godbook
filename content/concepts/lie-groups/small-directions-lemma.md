@@ -11,7 +11,7 @@ proof: full
 requires: [closed-matrix-group, lie-algebra-of-a-matrix-group, matrix-exponential, matrix-space-metric, orthogonal-complement, exponential-estimates, floor-function, complex-matrix-exponential-laws, compact-space]
 sources:
   - ref: hall-groups-and-representations
-    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 7절 The Exponential Mapping, Lemma 3.24와 증명 (p.44–45)"
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 7절 The Exponential Mapping, Lemma 3.24와 증명 (p.44), Theorem 3.23의 증명 (p.44–45)"
     checked: original
     note: "(1)은 출처의 Lemma 3.24 에, (2)는 Theorem 3.23 의 증명 안의 한 단계에 해당한다. 출처 Lemma 3.24 는 G 의 원소의 열 g_n → I 의 로그 Y_n 에 대해 Y_n/‖Y_n‖ → Y 이면 Y 가 리 대수에 든다고 진술하고, 정수 m_n 을 m_n‖Y_n‖ → t 이도록 잡아 증명한다. (1)은 수열 대신 r 마다 Y 가 있다는 조건으로 진술한다. 출처는 직교 여공간의 단위구에서 수렴하는 부분수열을 잡고, 이 항목은 콤팩트성의 유한 합집합 보조정리를 쓴다."
   - ref: gorodnik-lie-groups

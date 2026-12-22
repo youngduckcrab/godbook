@@ -11,21 +11,21 @@ proof: full
 requires: [closed-matrix-group, matrix-space-metric, matrix-exponential, lie-algebra, one-parameter-subgroup, matrix-over-a-ring, realification-of-complex-matrices, interval, complex-matrix-exponential-laws, lie-product-formula, open-set-in-metric-space, exponential-estimates, matrix-group-examples]
 sources:
   - ref: hall-groups-and-representations
-    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 5절 The Lie Algebra of a Matrix Lie Group, Definition 3.13과 이어지는 설명 (p.36–37); 6절 Properties of the Lie Algebra, Proposition 3.15, Theorem 3.16과 증명 (p.40–41); 10절 Exercises, Exercise 8 (p.51), Exercise 19 (p.52)"
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 5절 The Lie Algebra of a Matrix Lie Group, Definition 3.13과 이어지는 설명 (p.36–37), 5.2소절 (p.37); 6절 Properties of the Lie Algebra, Proposition 3.15, Theorem 3.16과 증명 (p.40–41); 8절 Lie Algebras, Proposition 3.30 (p.47); 10절 Exercises, Exercise 8 (p.51), Exercise 19 (p.52); Chapter 4, 4절의 Definition 4.6 (p.64)"
     checked: original
-    note: "정의와 (1), (2), (3)의 증명의 길은 출처를 따른다. 출처는 합을 리 곱 공식의 극한으로, 괄호를 exp(tX)Y exp(−tX) 의 미분으로 얻는다. 이 항목은 극한 대신 오차의 부등식을 쓴다. (3)에서 출처는 벡터공간 안의 곡선의 도함수가 그 공간에 든다는 것을 쓰고, 이 항목은 그것을 부분공간이 닫혀 있다는 것으로 보인다. (7)은 출처 Exercise 19 이고, 출처는 매끄러운 곡선에 대해 묻고 로그를 쓰는 Proposition 3.8 을 힌트로 준다. 이 항목은 0 에서만 미분가능하면 되는 꼴을 로그 없이 증명한다. Exercise 8 은 SU(n) 의 리 대수에서 (2), (3)을 직접 확인하라는 문제이다."
+    note: "정의와 (1), (2), (3)의 증명의 길은 출처를 따른다. 출처는 합을 리 곱 공식의 극한으로, 괄호를 exp(tX)Y exp(−tX) 의 미분으로 얻는다. 이 항목은 극한 대신 오차의 부등식을 쓴다. (3)에서 출처는 벡터공간 안의 곡선의 도함수가 그 공간에 든다는 것을 쓰고, 이 항목은 그것을 부분공간이 닫혀 있다는 것으로 보인다. (7)은 출처 Exercise 19 이고, 출처는 매끄러운 곡선에 대해 묻고 로그를 쓰는 Proposition 3.8 을 힌트로 준다. 이 항목은 0 에서만 미분가능하면 되는 꼴을 로그 없이 증명한다. Exercise 8 은 SU(n) 의 리 대수에서 (2), (3)을 직접 확인하라는 문제이다. Proposition 3.30 은 행렬 리 군의 리 대수가 실수 위의 리 대수라는 것이고 (3)에 해당한다. 5.2소절의 끝은 GL(n;ℝ) 의 부분군의 리 대수가 실행렬로 이루어진다고 적는다((6)의 (ii)). Definition 4.6 은 닫혀 있다고 하지 않은 부분군에 같은 조건을 쓰고, 반례 '닫혀 있지 않은 부분군과 극한' 도 그런 부분군을 다룬다."
   - ref: gorodnik-lie-groups
     loc: "1.2절 Lie algebras, Definition 1.6, Proposition 1.7 (p.6)과 증명 (p.7–8), Remark 1.11 (p.9)"
     checked: original
-    note: "출처는 GL_d(ℝ) 의 닫힌 부분군에 대해 L(G) 를 같은 조건으로 정의하고, 합과 괄호를 모두 'C_n → 0, s_nC_n → D 이면 D ∈ L(G)' 라는 관찰 (1.3) 하나로 얻는다. Remark 1.11 은 L(G) 가 단위행렬에서의 접공간이라고 적는다."
+    note: "출처는 GL_d(ℝ) 의 닫힌 부분군에 대해 L(G) 를 같은 조건으로 정의하고, 합과 괄호를 모두 관찰 (1.3), 곧 exp(C_n) ∈ G, C_n → 0, s_nC_n → D 이면 D ∈ L(G) 라는 것 하나로 얻는다. Remark 1.11 은 L(G) 가 단위행렬에서의 접공간이라고 적는다."
   - ref: alexandrino-bettiol-lie-groups
     loc: "1.4절 Closed subgroups, Theorem 1.45의 증명, Claim 1.47 (p.20)"
     checked: original
     note: "출처는 리 군의 닫힌 부분군에 대해 같은 조건으로 정한 집합이 벡터공간임을 두 지수의 곱의 전개로 보인다."
   - ref: etingof-lie-groups
-    loc: "36절 Proof of the Peter–Weyl theorem의 끝, Exercise 36.13, (i)–(iii) (p.187–188)"
+    loc: "36절 Proof of the Peter–Weyl theorem의 끝, Exercise 36.13, (i)–(iii) (p.187–188); 8절 Lie algebras, Proposition 8.9 (i) (p.46)"
     checked: original
-    note: "출처의 문제는 리 군의 닫힌 부분군 H 에 대해, H 의 원소의 열의 로그를 실수배한 것의 극한 전체가 exp(ta) 가 늘 H 에 드는 a 전체와 같고 리 대수임을 보이라고 한다. (1)과 (3)이 이 결론에 해당한다. 출처는 괄호를 네 지수의 곱으로 얻게 하고, 이 항목은 켤레를 미분해 얻는다."
+    note: "출처의 문제는 리 군의 닫힌 부분군 H 에 대해, H 의 원소의 열의 로그를 실수배한 것의 극한 전체가 exp(ta) 가 늘 H 에 드는 a 전체와 같고 리 대수임을 보이라고 한다. (1)과 (3)이 이 결론에 해당한다. 출처는 괄호를 네 지수의 곱으로 얻게 하고, 이 항목은 켤레를 미분해 얻는다. Proposition 8.9 의 (i)은 리 부분군의 리 대수가 부분 리 대수라는 것이고, (3)에 해당한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

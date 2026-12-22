@@ -11,9 +11,9 @@ proof: full
 requires: [lie-algebra-of-a-matrix-group, matrix-exponential, matrix-group-examples, rotation-about-an-axis, quaternion, lie-algebras-of-classical-groups, complex-matrix-exponential-laws, rank-nullity-theorem, rotation-group, one-parameter-subgroup, derivatives-of-cosine-and-sine, unit-quaternions, closed-matrix-group]
 sources:
   - ref: hall-groups-and-representations
-    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 2절 Computing the Exponential of a Matrix, 2.2소절 (p.30); 5절 The Lie Algebra of a Matrix Lie Group, Definition 3.13 다음의 설명 (p.37), 5.8소절 (p.39), 5.9소절 (p.39–40); 10절 Exercises, Exercise 5 (p.51), Exercise 17 (p.52)"
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 2절 Computing the Exponential of a Matrix, 2.1소절의 예, 2.2소절 (p.30); 5절 The Lie Algebra of a Matrix Lie Group, Definition 3.13 다음의 설명 (p.37), 5.8소절 (p.39), 5.9소절 (p.39–40); 10절 Exercises, Exercise 5 (p.51), Exercise 17 (p.52); Chapter 4 The Baker-Campbell-Hausdorff Formula, 1절, Theorem 4.1 (p.54), 5절 Exercises, Exercise 1 (p.65–66)"
     checked: original
-    note: "(1)의 리 대수와 지수의 식은 5.8소절과 2.2소절에 있고, 지수가 전단사라는 것은 Exercise 17 이다. (2)의 유클리드 군은 5.9소절이고, 이 항목은 아핀 군을 함께 다룬다. (6)은 p.37 의 설명과 Exercise 5 가 예를 찾으라고 하는 상황이다."
+    note: "(1)의 리 대수와 지수의 식은 5.8소절과 2.2소절에 있고, 지수가 전단사라는 것은 Exercise 17 이다. (2)의 유클리드 군은 5.9소절이고, 이 항목은 아핀 군을 함께 다룬다. (6)은 p.37 의 설명과 Exercise 5 가 예를 찾으라고 하는 상황이다. (3)의 지수는 2.1소절의 예이고, (6)의 X 는 그 예에서 a = 2π 인 것이다. 예시 '하이젠베르크 군에서 두 지수를 곱하기' 는 Chapter 4 의 Theorem 4.1 과 그 장의 Exercise 1 이 다루는 곱이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

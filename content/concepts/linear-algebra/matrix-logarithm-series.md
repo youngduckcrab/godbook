@@ -11,9 +11,9 @@ requires: [absolute-value, matrix-over-a-ring, matrix-product-over-a-ring, inver
 proof: full
 sources:
   - ref: hall-groups-and-representations
-    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 3절 The Matrix Logarithm, Theorem 3.6 과 증명 (p.32–33), Proposition 3.7 과 증명 (p.33); 10절 Exercises, Exercise 4 (p.51), Exercise 17 (p.52)"
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 3절 The Matrix Logarithm, Theorem 3.6 과 증명 (p.32–33), Proposition 3.7 과 증명 (p.33); 2절 Computing the Exponential of a Matrix, 2.2소절 (p.30); 10절 Exercises, Exercise 4 (p.51), Exercise 17 (p.52)"
     checked: original
-    note: "출처 Theorem 3.6 은 연산자 노름으로 ‖A − I‖ < 1 일 때 급수로 정한 log A 가 연속이고 e^{log A} = A 라고 진술한다. 증명은 A 가 대각화 가능하면 고윳값마다 수의 등식을 쓰고, 아니면 A 로 수렴하는 대각화 가능한 행렬의 수열을 잡아 극한으로 넘어간다(그런 수열은 Exercise 4 의 것이다). 이 항목은 행렬의 수열을 잡지 않고, tB 의 급수의 합을 Λ(t) 라 할 때 exp(−Λ(t))(I + tB) 의 도함수가 영행렬임을 보인다. 출처 Proposition 3.7 은 ‖B‖ < 1/2 에서 ‖log(I + B) − B‖ ≤ c‖B‖² 인 상수 c 가 있다고 진술한다. 이 항목의 (1)의 둘째 부등식이 상수를 밝힌 꼴이다. 출처 Exercise 17 은 하이젠베르크 군의 리 대수에서 그 군으로 가는 지수사상이 일대일이고 위로의 사상임을 보이라 한다. 예시 '대각성분이 1인 3 × 3 위삼각행렬의 로그'는 그 가운데 위로의 사상이라는 부분과 같은 계산이다."
+    note: "출처 Theorem 3.6 은 연산자 노름으로 ‖A − I‖ < 1 일 때 급수로 정한 log A 가 연속이고 e^{log A} = A 라고 진술한다. 증명은 A 가 대각화 가능하면 고윳값마다 수의 등식을 쓰고, 아니면 A 로 수렴하는 대각화 가능한 행렬의 수열을 잡아 극한으로 넘어간다(그런 수열은 Exercise 4 의 것이다). 이 항목은 행렬의 수열을 잡지 않고, tB 의 급수의 합을 Λ(t) 라 할 때 exp(−Λ(t))(I + tB) 의 도함수가 영행렬임을 보인다. 출처 Proposition 3.7 은 ‖B‖ < 1/2 에서 ‖log(I + B) − B‖ ≤ c‖B‖² 인 상수 c 가 있다고 진술한다. 이 항목의 (1)의 둘째 부등식이 상수를 밝힌 꼴이다. 출처 Exercise 17 은 하이젠베르크 군의 리 대수에서 그 군으로 가는 지수사상이 일대일이고 위로의 사상임을 보이라 한다. 예시 '대각성분이 1인 3 × 3 위삼각행렬의 로그'는 그 가운데 위로의 사상이라는 부분과 같은 계산이다. 2.2소절은 거꾸로 대각성분이 0 인 3 × 3 위삼각행렬의 지수를 계산한다."
   - ref: etingof-lie-groups
     loc: "6.1절 First examples of classical groups, log(A) 를 정하는 급수와 성질 (1) (p.36)"
     checked: original

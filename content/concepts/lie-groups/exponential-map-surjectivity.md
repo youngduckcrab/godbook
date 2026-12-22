@@ -13,7 +13,7 @@ sources:
   - ref: hall-groups-and-representations
     loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 7절 The Exponential Mapping의 첫 설명 (p.44); 10절 Exercises, Exercises 15–18 (p.52)"
     checked: original
-    note: "출처는 지수 사상이 일반적으로 단사도 전사도 아니라고 적는다. Exercise 18 이 (1)의 U(n), Exercise 17 이 (6)의 하이젠베르크 군이다. Exercise 15 는 SL(2;ℝ) 에서 지수의 상이 대각합이 −2 보다 큰 행렬과 −I 로 이루어진다는 것을 고윳값으로 보이라는 문제이다. (4)는 대각합이 −2 이상이라는 것까지만, B² = (tr B)B − I 로 보인다."
+    note: "출처는 지수 사상이 일반적으로 단사도 전사도 아니라고 적는다. Exercise 18 이 (1)의 U(n), Exercise 17 이 (6)의 하이젠베르크 군이다. Exercise 15 는 SL(2;ℝ) 에서 지수의 상이 대각합이 −2 보다 큰 행렬과 −I 로 이루어진다는 것을 고윳값으로 보이라는 문제이다. (4)는 대각합이 −2 이상이라는 것까지만, B² = (tr B)B − I 로 보인다. Exercise 15 의 물음 가운데 −I 가 상에 든다는 것은 예시 '−1배 행렬은 지수이다' 와, 고윳값이 겹치는 행렬의 경우는 예시 '대각합이 −2인데 지수가 아닌 실행렬' 과 겹친다. Exercise 16 은 GL(n; ℂ) 에서 지수의 상이 조밀함을 보이라는 문제이다."
   - ref: alexandrino-bettiol-lie-groups
     loc: "1.3절 Exponential map and adjoint representation, Remark 1.33 앞의 문단 (p.15); 2.2절 Bi–invariant metrics, Theorem 2.20과 증명, Exercise 2.21 (p.35)"
     checked: original

@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 연속인 준동형 ℝ → GL_d(ℝ) 를 one-parameter group 이라 부르고, 모두 exp(tA) 꼴임을 보인다. 증명은 단위행렬 근처에서 제곱근이 하나뿐이라는 것으로 σ(ε/2^m) = exp(εA/2^m) 를 얻고, 이진 유리수에서의 등식을 연속으로 모든 실수에 넓힌다. 이 항목은 제곱근을 쓰지 않고 적분으로 미분가능을 먼저 얻는다. 출처는 이 정리에서 연속인 준동형이 저절로 해석적이라는 것이 나온다고 적는다."
   - ref: hall-groups-and-representations
-    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 4절 Further Properties of the Matrix Exponential, Definition 3.11, Theorem 3.12 (p.35)와 증명 (p.35–36); 2절 Computing the Exponential of a Matrix, 2.1소절의 예 (p.29–30); Chapter 2 Matrix Lie Groups, 8절 Exercises, Exercise 16 (p.25)"
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 4절 Further Properties of the Matrix Exponential, Definition 3.11, Theorem 3.12 (p.35)와 증명 (p.35–36); 2절 Computing the Exponential of a Matrix, 2.1소절의 예 (p.30); Chapter 2 Matrix Lie Groups, 8절 Exercises, Exercise 16 (p.25)"
     checked: original
     note: "출처 Definition 3.11 은 연속, A(0) = I, A(t + s) = A(t)A(s) 를 만족하는 함수 ℝ → GL(n; ℂ) 를 one-parameter group 이라 한다. Theorem 3.12 의 증명은 매끄러운 함수 f 를 곱해 적분한 ∫A(t + s)f(s)ds = A(t)∫A(s)f(s)ds 로 A 가 매끄러움을 보이고, A(t) = A(t/m)^m 의 극한으로 exp(tX) 를 얻는다. 이 항목은 f 없이 길이 a 인 구간에서의 적분을 쓰고, 마지막은 γ(t)exp(−tX) 의 도함수가 영행렬이라는 것으로 한다. 예시 '값이 회전행렬인 한 매개변수 부분군'의 행렬 지수는 출처 2.1소절의 예 가운데 하나이다. 예시 '실수에서 원으로 가는 연속인 준동형'은 출처 Exercise 16 의 물음이고, 출처도 Theorem 3.12 에서 n = 1 로 두면 그 답이 나온다고 적는다."
 status: reviewed
