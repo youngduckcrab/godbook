@@ -96,7 +96,7 @@ Complex numbers, $i$, the complex exponential function $\exp$, the number $\pi$ 
 :::
 
 :::proof
-**(1).** $u(x) = \exp(-2\pi t|x|)$는 연속함수의 합성이므로 연속이고 $|u(x)| \le 1$이다. $y = |x|$로 두면 [[limits-of-exponential-logarithm-and-powers|지수·로그·거듭제곱의 극한]]의 (6)에 의해 $M > 0$이 있어 $y \ge M$이면 $y^2\exp(-2\pi t y) \le 1$이고, $y < M$이면 $y^2\exp(-2\pi t y) \le M^2$이다. 따라서 $x^2|u(x)| \le 1 + M^2$이고, [[function-of-moderate-decrease|알맞게 감소하는 함수]]의 (5)에 의해 $u$는 알맞게 감소한다.
+**(1).** $u(x) = \exp(-2\pi t|x|)$는 연속함수의 합성이므로 연속이고 $|u(x)| \le 1$이다. $y = |x|$로 두면 [[limits-of-exponential-logarithm-and-powers|지수·로그·거듭제곱의 무한대에서의 극한]]의 (6)에 의해 $M > 0$이 있어 $y \ge M$이면 $y^2\exp(-2\pi t y) \le 1$이고, $y < M$이면 $y^2\exp(-2\pi t y) \le M^2$이다. 따라서 $x^2|u(x)| \le 1 + M^2$이고, [[function-of-moderate-decrease|알맞게 감소하는 함수]]의 (5)에 의해 $u$는 알맞게 감소한다.
 
 $c = 2\pi(t + i\xi)$로 두면 $\operatorname{Re} c = 2\pi t > 0$이고, $x \ge 0$에서 $u(x)\exp(-2\pi i x\xi) = \exp(-cx)$이다. $P(x) = -\exp(-cx)/c$는 [[derivative-of-complex-valued-function|실변수 복소수값 함수의 미분]]의 (8)에 의해 $P'(x) = \exp(-cx)$이고, $|P(x)| = \exp(-2\pi t x)/|c|$이므로 $[0, \infty)$에서 오른쪽 끝값이 $0$이다. [[calculus-of-complex-valued-improper-integrals|복소수값 이상적분의 치환과 부분적분]]의 (4)에 의해
 $$

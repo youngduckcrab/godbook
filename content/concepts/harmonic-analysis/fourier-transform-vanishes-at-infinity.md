@@ -76,7 +76,7 @@ $f$가 고르게 연속이므로 $|\xi|$가 크면 이 차이는 모든 $x$에�
 :::
 
 :::proof
-**(1).** $a = \frac{1}{2\xi}$로 두고 $f_a(x) = f(x - a)$라 하자. [[fourier-transform-symmetries|옮기기·크기 바꾸기와 푸리에 변환]]의 (1)에 의해 $\mathsf{F}(f_a)(\xi) = \exp(-2\pi i a\xi)\,\mathsf{F}f(\xi) = \exp(-i\pi)\,\mathsf{F}f(\xi)$이고, [[periodicity-of-trigonometric-functions|삼각함수의 주기]]의 (1)에 의해 $\exp(i\pi) = -1$이므로 $\exp(-i\pi) = -1$이다. 따라서 $2\,\mathsf{F}f(\xi) = \mathsf{F}f(\xi) - \mathsf{F}(f_a)(\xi)$이고, [[fourier-transform|푸리에 변환]]의 (3)의 부등식이 결론을 준다.
+**(1).** $a = \frac{1}{2\xi}$로 두고 $f_a(x) = f(x - a)$라 하자. [[fourier-transform-symmetries|옮기기·크기 바꾸기와 푸리에 변환]]의 (1)에 의해 $\mathsf{F}(f_a)(\xi) = \exp(-2\pi i a\xi)\,\mathsf{F}f(\xi) = \exp(-i\pi)\,\mathsf{F}f(\xi)$이고, [[periodicity-of-trigonometric-functions|삼각함수의 주기성]]의 (1)에 의해 $\exp(i\pi) = -1$이므로 $\exp(-i\pi) = -1$이다. 따라서 $2\,\mathsf{F}f(\xi) = \mathsf{F}f(\xi) - \mathsf{F}(f_a)(\xi)$이고, [[fourier-transform|푸리에 변환]]의 (3)의 부등식이 결론을 준다.
 
 **(2).** $f$가 상수 $A$로 알맞게 감소한다고 하고 $\varepsilon > 0$을 잡는다. $|\xi| \ge \frac{1}{2}$이고 $a = \frac{1}{2\xi}$이면 $|a| \le 1$이므로, [[function-of-moderate-decrease|알맞게 감소하는 함수]]의 (3)의 (ii)에 의해 $f_a$는 상수 $2(1 + a^2)A \le 4A$로 알맞게 감소한다. 따라서 $h = f - f_a$는 상수 $5A$로 알맞게 감소한다(그 항목의 (2)의 (i)). $S = 1 + \frac{10A}{\varepsilon}$으로 두면 그 항목의 (1)의 (ii)에 의해
 $$
