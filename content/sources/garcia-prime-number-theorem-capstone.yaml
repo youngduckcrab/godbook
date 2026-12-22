@@ -1,0 +1,10 @@
+type: paper
+authors: [Stephan Ramon Garcia]
+title: "The Prime Number Theorem as a Capstone in a Complex Analysis Course"
+edition: arXiv:2005.12694v3
+year: 2020
+url: https://arxiv.org/abs/2005.12694
+arxiv: "2005.12694"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "복소해석 강의의 마무리로 쓰도록 뉴먼과 자기어의 길로 소수 정리를 증명한 해설이다(arXiv 분류 math.HO, 2020-07-12 의 v3). Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 인용만 한다. PDF 26쪽이고 인쇄 쪽 = PDF 쪽. 번호는 절마다 정리·보조정리·주의·식이 이어진다. pdftotext 결과는 부등호와 괄호, 적분 기호가 다른 글자로 바뀌므로 수식은 PDF 나 LaTeX 원본(PNT.tex)에서 확인한다. 출처의 π(x), log 는 이 사이트의 |Pr(x)|, ln 이다. PDF sha256 9bba40105138e2cdeee393d0834a4c3d0806077e023a2dede0e7d712586e8737."
