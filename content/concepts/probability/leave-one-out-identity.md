@@ -13,7 +13,7 @@ sources:
   - ref: barbour-chen-stein-magic-method
     loc: "6 The concentration inequality approach, 식 (6.2)–(6.8) p.11; 2 Normal approximation, 식 (2.6) 앞의 계산 p.4"
     checked: original
-    note: "출처의 6절은 같은 분포를 갖는 항의 합 Wₙ 에서 마지막 항을 뺀 Wₙ₋₁ 로 E{f′(Wₙ) − Wₙf(Wₙ)} 를 적는다. 식 (6.4)의 함수 K(t) = nEXₙ[I(0 < t < Xₙ) − I(Xₙ < t < 0)] 를 정하고, (6.8)에서 f′(Wₙ₋₁ + Xₙ) − f′(Wₙ₋₁ + t) 를 K(t) 로 적분한다. 이 항목의 (4)는 그 적분을 차분몫으로 적어 유한 합과 가산집합 위의 합만 쓴다. 분포가 서로 다른 항을 다루므로 항마다 따로 뺀 합 Wᵢ 가 나온다. 2절은 분포가 서로 다른 독립인 항에서 Xᵢ 와 W − Xᵢ 의 독립으로 E{Wf(W)} 를 펼치는 계산을 적는다."
+    note: "출처의 6절은 같은 분포를 갖는 항의 합 Wₙ 에서 마지막 항을 뺀 Wₙ₋₁ 로 E{f′(Wₙ) − Wₙf(Wₙ)} 를 적는다. 식 (6.4)의 함수 K(t) = nEXₙ[I(0 < t < Xₙ) − I(Xₙ < t < 0)] 를 정하고, (6.8)에서 f′(Wₙ₋₁ + Xₙ) − f′(Wₙ₋₁ + t) 를 K(t) 로 적분한다. 이 항목의 (4)는 그 적분을 차분몫으로 적어 유한 합과 가산집합 위의 합만 쓴다. 분포가 서로 다른 항을 다루므로 항마다 따로 뺀 합 Wᵢ 가 나온다. 2절은 분포가 서로 다른 독립인 항에서 Xᵢ 와 W − Xᵢ 의 독립으로 E{Wf(W)} 를 펼치는 계산을 적는다. 식 (6.6)은 K(t) 의 적분이 1 이라고 하며, 확인 질문 '(4)의 무게 μᵢ(u)μᵢ(v)u² 을 모두 더하면 얼마인가?'가 (4)의 무게로 같은 것을 묻는다."
   - ref: ross-fundamentals-stein-method
     loc: "3.1 Sum of independent random variables, Lemma 3.3 과 식 (3.4) p.10–11"
     checked: original

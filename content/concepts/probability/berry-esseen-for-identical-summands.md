@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 기댓값 0, 둘째 적률 1/n 인 같은 분포의 항에서 |Fₙ(z) − Φ(z)| ≤ Cβn^{−1/2} 로 진술하고 C 의 값을 적지 않는다. 출처의 β = n^{3/2}E|X₁|³ 은 이 항목의 L 이다. 이 항목은 출처의 집중 부등식을 고친 것으로 C 를 13/2 로 잡는다."
   - ref: ross-fundamentals-stein-method
-    loc: "1 Introduction, Theorem 1.1 p.2; 3.1 Sum of independent random variables, Theorem 3.2 뒤의 문단 p.10"
+    loc: "1 Introduction, Theorem 1.1 p.2; 3.1 Sum of independent random variables, Theorem 3.2 뒤의 문단 p.10; 3.6 Normal approximation in the Kolmogorov metric, 첫 문단 p.33"
     checked: original
-    note: "Theorem 1.1 은 분산이 1 인 항에서 상수 1.88 인 꼴을 증명 없이 진술한다. Theorem 3.2 뒤의 문단은 같은 분포일 때 n^{−1/2} 이 가능한 가장 좋은 차수라고 말하는데, 이것은 바서슈타인 거리에 관한 것이다. (3)과 (4)는 누적분포함수의 차에 관한 것이다."
+    note: "Theorem 1.1 은 분산이 1 인 항에서 상수 1.88 인 꼴을 증명 없이 진술한다. Theorem 3.2 뒤의 문단은 같은 분포일 때 n^{−1/2} 이 가능한 가장 좋은 차수라고 말하는데, 이것은 바서슈타인 거리에 관한 것이다. (3)과 (4)는 누적분포함수의 차에 관한 것이다. 3.6절의 첫 문단은 표준화한 이항분포에서는 누적분포함수의 차와 바서슈타인 거리가 모두 n^{−1/2} 차수라고 증명 없이 말한다. (3)은 성공 확률이 1/2 인 경우의 아래쪽 어림을 준다."
   - ref: vershynin-berry-esseen
     loc: "식 (0.1) 과 그 뒤의 문장 p.1"
     checked: original

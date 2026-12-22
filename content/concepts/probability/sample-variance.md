@@ -10,9 +10,9 @@ summary: "확률변수 n 개의 표본분산은 표본평균과의 차의 제곱
 requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, square-root-exists, limit-of-sequence, basic-limits, limit-of-sum-and-product, squeeze-lemma, continuous-function, finite-sum-of-reals, linearity-and-order-of-finite-sums, discrete-probability-space, properties-of-probability, random-variable-and-its-distribution, independent-random-variables, expectation, expectation-from-distribution, linearity-of-expectation, variance, covariance-and-correlation, variance-of-a-sum, weak-law-of-large-numbers, cumulative-distribution-function, convergence-in-probability, law-of-large-numbers-with-finite-mean]
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "6.2절 Variance of Discrete Random Variables, 연습문제 17, 18 (p.265–266); 9.3절 Central Limit Theorem for Continuous Independent Trials, 소절 Sample Mean 과 Sample Variance (p.360)"
+    loc: "6.2절 Variance of Discrete Random Variables, 연습문제 10 (p.264), 17, 18 (p.265–266); 9.3절 Central Limit Theorem for Continuous Independent Trials, 소절 Sample Mean 과 Sample Variance (p.360)"
     checked: original
-    note: "6.2절 연습문제 17 은 표본평균 x̄ 와 표본분산 s² 을 정하는데 나누는 수가 n 이고, 많은 통계학자가 1/n 대신 1/(n−1) 을 쓰며 그러면 기댓값이 σ² 과 같다고 덧붙인다. 이 항목은 1/(n−1) 꼴을 정의로 한다. 연습문제 18 은 (c)에서 n 으로 나눈 꼴의 기댓값이 (n−1)σ²/n 임을, (d)에서 n − 1 로 나눈 꼴의 기댓값이 σ² 임을 보이게 하고, 기댓값이 어림하려는 수와 같은 것을 'unbiased' 라 부른다. (2)가 (d)이다. 연습문제 18 의 힌트는 제곱을 참 평균 µ 를 중심으로 펴고, 이 항목은 0 을 중심으로 편 (1)의 (i)을 쓴다. 9.3절은 표본분산을 다시 1/n 꼴로 정하고, 큰 수의 법칙을 확률변수 (Xᵢ − µ̄)² 에 써서 n 이 크면 σ² 에 가깝다고 설명한다. 이 확률변수들은 모두 같은 µ̄ 를 담고 있다. (3)의 증명은 큰 수의 법칙을 Xᵢ² 과 Xᵢ 에 따로 쓴다."
+    note: "6.2절 연습문제 17 은 표본평균 x̄ 와 표본분산 s² 을 정하는데 나누는 수가 n 이고, 많은 통계학자가 1/n 대신 1/(n−1) 을 쓰며 그러면 기댓값이 σ² 과 같다고 덧붙인다. 이 항목은 1/(n−1) 꼴을 정의로 한다. 연습문제 18 은 (c)에서 n 으로 나눈 꼴의 기댓값이 (n−1)σ²/n 임을, (d)에서 n − 1 로 나눈 꼴의 기댓값이 σ² 임을 보이게 하고, 기댓값이 어림하려는 수와 같은 것을 'unbiased' 라 부른다. (2)가 (d)이다. 연습문제 18 의 힌트는 제곱을 참 평균 µ 를 중심으로 펴고, 이 항목은 0 을 중심으로 편 (1)의 (i)을 쓴다. 9.3절은 표본분산을 다시 1/n 꼴로 정하고, 큰 수의 법칙을 확률변수 (Xᵢ − µ̄)² 에 써서 n 이 크면 σ² 에 가깝다고 설명한다. 이 확률변수들은 모두 같은 µ̄ 를 담고 있다. (3)의 증명은 큰 수의 법칙을 Xᵢ² 과 Xᵢ 에 따로 쓴다. 6.2절 연습문제 10 은 확률변수에 상수를 더해도 표준편차가 그대로이고 c 를 곱하면 |c| 배가 됨을 보이게 하는데, 확인 질문 '모든 값에 같은 수를 더하면 표본분산은 어떻게 되는가?'가 표본분산에서 같은 것을 묻는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

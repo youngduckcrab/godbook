@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, tr
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "8.1절 Law of Large Numbers for Discrete Random Variables, Theorem 8.2 (p.307), 연습문제 14 (p.313); 8.2절 Law of Large Numbers for Continuous Random Variables, 소절 Cauchy Case 의 Example 8.8 (p.320); 9.2절 Central Limit Theorem for Discrete Independent Trials, 연습문제 9 (p.355)"
+    loc: "6.1절 Expected Value of Discrete Random Variables, Example 6.3 (p.227); 8.1절 Law of Large Numbers for Discrete Random Variables, Theorem 8.2 (p.307), 연습문제 11, 14 (p.313); 8.2절 Law of Large Numbers for Continuous Random Variables, Theorem 8.4 뒤의 문장 (p.317), 소절 Cauchy Case 의 Example 8.8 (p.320); 9.2절 Central Limit Theorem for Discrete Independent Trials, 연습문제 9 (p.355)"
     checked: original
-    note: "Theorem 8.2 는 기댓값과 분산이 모두 유한한 독립 시행에서 P(|Sₙ/n − µ| ≥ ε) → 0 을 진술하고 체비쇼프 부등식으로 증명한다. 이 항목은 같은 결론을 분산의 가정 없이, 서로 독립 대신 쌍마다 독립으로 진술하고, 값을 잘라 분산이 있는 부분에만 분산의 어림을 쓴다. Example 8.8 은 기댓값이 정해지지 않는 코시 밀도에서 평균 Aₙ 의 밀도가 n 에 따라 달라지지 않아 큰 수의 법칙이 성립하지 않는다고 적는다. 반례 '기댓값이 없는 분포에서 평균이 모이지 않음'이 이산 분포로 같은 일을 보인다. 8.1절 연습문제 14 는 X 와 E(X) 의 차가 ε 이상일 확률을 E(|X − E(X)|)/ε 로 어림하게 하는데, (2)에서 (3)을 얻는 데 쓰는 부등식이다. 9.2절 연습문제 9 는 중심극한정리로 큰 수의 법칙을 증명하게 한다."
+    note: "Theorem 8.2 는 기댓값과 분산이 모두 유한한 독립 시행에서 P(|Sₙ/n − µ| ≥ ε) → 0 을 진술하고 체비쇼프 부등식으로 증명한다. 이 항목은 같은 결론을 분산의 가정 없이, 서로 독립 대신 쌍마다 독립으로 진술하고, 값을 잘라 분산이 있는 부분에만 분산의 어림을 쓴다. Example 8.8 은 기댓값이 정해지지 않는 코시 밀도에서 평균 Aₙ 의 밀도가 n 에 따라 달라지지 않아 큰 수의 법칙이 성립하지 않는다고 적는다. 반례 '기댓값이 없는 분포에서 평균이 모이지 않음'이 이산 분포로 같은 일을 보인다. 8.1절 연습문제 14 는 X 와 E(X) 의 차가 ε 이상일 확률을 E(|X − E(X)|)/ε 로 어림하게 하는데, (2)에서 (3)을 얻는 데 쓰는 부등식이다. 9.2절 연습문제 9 는 중심극한정리로 큰 수의 법칙을 증명하게 한다. 이 반례의 분포는 Example 6.3 이 St. Petersburg Paradox 라 부르는, 2ⁿ 을 확률 2^{−n} 으로 받는 게임의 분포이고, 출처는 기댓값이 없다는 것까지 다룬다. 8.2절은 연속인 경우의 정리 뒤에서(p.317) 분산이 무한하면 정리가 성립하지 않을 수 있다고 적으며 Example 8.8 을 가리키는데, 그 예는 기댓값도 정해지지 않는 경우이다. 8.1절 연습문제 11 은 두 동전 가운데 하나를 골라 n번 던질 때 앞면의 비율을 예측할 수 있는지 묻는다. 반례 '독립을 뺀 같은 항의 평균'과 같이 처음에 한 번 정해진 우연이 평균에 남는 경우이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

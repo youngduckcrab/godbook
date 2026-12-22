@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.1절 Central Limit Theorem for Bernoulli Trials, 소절 Applications to Statistics 의 Example 9.4 와 Figure 9.5, 9.6 (p.333–336), 연습문제 11 (p.339)"
+    loc: "8.1절 Law of Large Numbers for Discrete Random Variables, 소절 Historical Remarks (p.310–311); 9.1절 Central Limit Theorem for Bernoulli Trials, 소절 Applications to Statistics 의 Example 9.4 와 Figure 9.5, 9.6 (p.333–336), 연습문제 11 (p.339)"
     checked: original
-    note: "Example 9.4 는 여론조사에서 p̄ = Sₙ/n 과 q̄ = 1 − p̄ 로 구간 (p̄ − 2√(p̄q̄)/√n, p̄ + 2√(p̄q̄)/√n) 을 만들고 'the 95 percent confidence interval' 이라 부른다. (1)은 2 대신 z_{α/2} 를 쓰고 닫힌구간으로 한 것의 극한이다. 출처는 확률을 ≈ .954 로 적고, Figure 9.5 의 모의실험은 p = .54, n = 1200 에서 p̄ 이 p 의 3% 안에 든 것이 표본 10,000개 가운데 9648개였다고 적는다. 같은 n, p 에서 이항분포로 셈한 확률은 약 .9655 이다. 연습문제 11 은 p = .3 인 베르누이 시행 10,000번으로 95% 신뢰구간을 만드는 일을 100번 되풀이해 .3 이 든 횟수를 세게 한다. 예시 'n 과 p 에 따른 실제 확률'이 p = 0.3 의 다른 n 에서 같은 것을 확률로 셈한다. Example 9.4 가 전체 인구에 비해 표본이 작으면 초기하분포를 이항분포로 어림한다고 한 단계는 이 항목에 없고, 처음부터 독립 시행을 가정한다."
+    note: "Example 9.4 는 여론조사에서 p̄ = Sₙ/n 과 q̄ = 1 − p̄ 로 구간 (p̄ − 2√(p̄q̄)/√n, p̄ + 2√(p̄q̄)/√n) 을 만들고 'the 95 percent confidence interval' 이라 부른다. (1)은 2 대신 z_{α/2} 를 쓰고 닫힌구간으로 한 것의 극한이다. 출처는 확률을 ≈ .954 로 적고, Figure 9.5 의 모의실험은 p = .54, n = 1200 에서 p̄ 이 p 의 3% 안에 든 것이 표본 10,000개 가운데 9648개였다고 적는다. 같은 n, p 에서 이항분포로 셈한 확률은 약 .9655 이다. 연습문제 11 은 p = .3 인 베르누이 시행 10,000번으로 95% 신뢰구간을 만드는 일을 100번 되풀이해 .3 이 든 횟수를 세게 한다. 예시 'n 과 p 에 따른 실제 확률'이 p = 0.3 의 다른 n 에서 같은 것을 확률로 셈한다. Example 9.4 가 전체 인구에 비해 표본이 작으면 초기하분포를 이항분포로 어림한다고 한 단계는 이 항목에 없고, 처음부터 독립 시행을 가정한다. 8.1절의 Historical Remarks 는 베르누이가 모르는 확률 p 를 시행을 되풀이해 얻은 비율 p̄ 로 어림하는 문제를 다루었다고 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

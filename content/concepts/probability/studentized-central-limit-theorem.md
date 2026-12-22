@@ -13,7 +13,7 @@ sources:
   - ref: grinstead-snell-introduction-to-probability
     loc: "9.1절 Central Limit Theorem for Bernoulli Trials, 소절 Applications to Statistics 의 Example 9.4 (p.333–336); 9.3절 Central Limit Theorem for Continuous Independent Trials, 소절 Sample Variance 와 t-Density (p.360)"
     checked: original
-    note: "Example 9.4 는 p, q 를 모를 때 p̄, q̄ 를 대신 넣어도 'without too much danger' 라고 하고 다음 식으로 넘어간다. 9.3절은 큰 수의 법칙을 들어 표본분산 σ̄² 을 σ² 대신 쓸 수 있다고 하고, 실제 문제 대부분에서 그렇다는 것이 경험으로 알려져 있다고 덧붙이며('Experience has shown that, in most practical problems of this type'), 오차의 분포가 정규인 경우에 Tₙ* 이 Sₙ* 의 좋은 어림일 것이라고 말한다. (1)과 (2)는 이 두 곳에서 바꾸어 넣은 것의 극한이 그대로임을 증명한다. 출처가 Tₙ* 로 인쇄한 식은 (Sₙ − nµ̄)/(√n σ̄) 인데, µ̄ 를 같은 쪽 위에서 정한 표본평균으로 읽으면 분자는 0 이다. 이 항목은 참 기댓값 μ 를 뺀 꼴을 쓴다. 'Student' 는 출처의 각주 13 이 적는 Gosset 의 필명이고, 이 항목은 그가 다룬 t-밀도를 다루지 않는다."
+    note: "Example 9.4 는 p, q 를 모를 때 p̄, q̄ 를 대신 넣어도 'without too much danger' 라고 하고 다음 식으로 넘어간다. 9.3절은 큰 수의 법칙을 들어 표본분산 σ̄² 을 σ² 대신 쓸 수 있다고 하고, 실제 문제 대부분에서 그렇다는 것이 경험으로 알려져 있다고 덧붙이며('Experience has shown that, in most practical problems of this type'), 오차의 분포가 정규인 경우에 Tₙ* 이 Sₙ* 의 좋은 어림일 것이라고 말한다. (1)과 (2)는 이 두 곳에서 바꾸어 넣은 것의 극한이 그대로임을 증명한다. 출처가 Tₙ* 로 인쇄한 식은 (Sₙ − nµ̄)/(√n σ̄) 인데, µ̄ 를 같은 쪽 위에서 정한 표본평균으로 읽으면 분자는 0 이다. 이 항목은 참 기댓값 μ 를 뺀 꼴을 쓴다. 'Student' 는 출처의 각주 13 이 적는 Gosset 의 필명이고, 이 항목은 그가 다룬 t-밀도를 다루지 않는다. 9.3절의 σ̄² 은 n 으로 나눈 꼴이므로 예시 'n 으로 나눈 표본분산'의 경우이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

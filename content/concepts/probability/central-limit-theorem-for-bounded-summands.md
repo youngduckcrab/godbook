@@ -11,17 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, tr
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.5 (p.345)"
+    loc: "6.1 Expected Value of Discrete Random Variables, 소절 Records 의 Example 6.11 (p.234–235); 6.2 Variance of Discrete Random Variables, 연습문제 24 (p.267); 9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.5 (p.345)"
     checked: original
-    note: "출처는 서로 독립인 이산 확률변수의 열 X₁, X₂, … 하나에 대하여, 모든 n 에서 |X_n| ≤ A 이고 s_n → ∞ 이면 a < b 일 때 표준화한 합이 a 와 b 사이에 있을 확률이 수렴한다고 진술하고 증명은 적지 않는다. 이 항목은 n 마다 항을 새로 두는 삼각배열로 진술하고, 구간의 확률은 (2)에 적는다. 출처는 이런 열을 'uniformly bounded' 라 부르고, s_n → ∞ 가 필요하다는 것은 연습문제 15 에 맡긴다."
+    note: "출처는 서로 독립인 이산 확률변수의 열 X₁, X₂, … 하나에 대하여, 모든 n 에서 |X_n| ≤ A 이고 s_n → ∞ 이면 a < b 일 때 표준화한 합이 a 와 b 사이에 있을 확률이 수렴한다고 진술하고 증명은 적지 않는다. 이 항목은 n 마다 항을 새로 두는 삼각배열로 진술하고, 구간의 확률은 (2)에 적는다. 출처는 이런 열을 'uniformly bounded' 라 부르고, s_n → ∞ 가 필요하다는 것은 연습문제 15 에 맡긴다. 6.2절 연습문제 24 는 j번째 문제를 맞힐 확률이 p_j 인 독립 시행의 성공 횟수를 다루며, (3)과 같은 대상이다. Example 6.11 은 j번째 해가 적설량의 기록일 확률이 1/j 임을 보이고 기록의 수의 기댓값을 1 + 1/2 + ⋯ + 1/n 로 구한다. 예시 '성공 확률이 1/j 인 시행'의 기댓값과 같은 합이다."
   - ref: grinstead-snell-introduction-to-probability
     loc: "9.2 Central Limit Theorem for Discrete Independent Trials, 연습문제 15 (p.356)"
     checked: original
     note: "합의 분산이 ∞ 로 가지 않고 합이 점근적으로 정규분포를 따르지 않는, 고르게 유계인 열을 찾으라는 문제이다. 반례 '첫 항만 움직이는 배열' 이 그 답의 하나와 같은 꼴이다."
   - ref: kahle-stump-inversions-descents
-    loc: "6.1. Conditions for limit theorems, Proposition 6.14 와 그 증명 (p.22)"
+    loc: "6.1. Conditions for limit theorems, Proposition 6.14 와 그 증명, Proposition 6.15 (p.22); 6.2. Proofs of Theorems 6.1 and 6.2 and Corollaries 6.5 and 6.8, 식 (6.2) 와 Theorem 6.2 의 증명 (p.22)"
     checked: original
-    note: "이 항목의 (1)과 같은 진술이고, εs_n 이 유계의 상한을 넘으면 큰 값의 몫이 0 이라는 증명도 같다. 출처는 기댓값을 빼는 것을 따로 말하지 않고, 여기서는 기댓값을 뺀 항을 2A 로 누른다."
+    note: "이 항목의 (1)과 같은 진술이고, εs_n 이 유계의 상한을 넘으면 큰 값의 몫이 0 이라는 증명도 같다. 출처는 기댓값을 빼는 것을 따로 말하지 않고, 여기서는 기댓값을 뺀 항을 2A 로 누른다. 6.2절은 성공 확률이 서로 다를 수 있는 독립인 베르누이 확률변수의 합 (6.2)에 Proposition 6.14 를 쓴다. (3)과 같은 쓰임이고, 예시 '성공 확률이 1/2 과 1/3 을 번갈아 갖는 시행'과 예시 '성공 확률이 1/j 인 시행'도 그런 합이다. Proposition 6.15 는 평균을 뺀 합의 값이 간격이 고정된 격자에 있고 중심극한정리가 성립하면 분산이 ∞ 로 간다고 한다. 반례 '첫 항만 움직이는 배열'은 분산이 1 에 머물러 결론이 깨지는 경우이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

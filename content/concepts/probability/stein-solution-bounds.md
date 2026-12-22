@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, in
 proof: full
 sources:
   - ref: ross-fundamentals-stein-method
-    loc: "2 Normal Approximation, Lemma 2.2 의 증명 p.7; 3.6 Normal approximation in the Kolmogorov metric, Lemma 3.25 p.33"
+    loc: "2 Normal Approximation, Lemma 2.2 의 증명 p.7, Lemma 2.5 의 1 p.9; 3.6 Normal approximation in the Kolmogorov metric, Lemma 3.25 p.33"
     checked: original
-    note: "출처는 닫힌 꼴과 꼬리의 어림 1 − Φ(w) ⩽ min{1/2, 1/(w√(2π))}e^{−w²/2} (w > 0) 에서 ‖f_x‖ ⩽ √(π/2) 를 얻는다(p.7). Lemma 3.25 는 ‖f_x‖ ⩽ √(π/2), ‖f_x′‖ ⩽ 2 와 함께 상수 √(2π)/4 가 든 부등식 |(w + u)f_x(w + u) − (w + v)f_x(w + v)| ⩽ (|w| + √(2π)/4)(|u| + |v|) 를 증명 없이 진술한다. √(π/2) 는 √(2π)/2 이므로 이 항목의 (1)의 상수 √(2π)/4 의 두 배이고, 이 항목의 (2)의 상수 1 은 출처의 2 의 절반이다. (1)의 상수와 등호 조건, (2)는 이 사이트가 증명을 썼다."
+    note: "출처는 닫힌 꼴과 꼬리의 어림 1 − Φ(w) ⩽ min{1/2, 1/(w√(2π))}e^{−w²/2} (w > 0) 에서 ‖f_x‖ ⩽ √(π/2) 를 얻는다(p.7). Lemma 2.5 의 1 은 유계인 h 의 해 f_h 에서 ‖f_h‖ ⩽ √(π/2)‖h − Φ(h)‖, ‖f_h′‖ ⩽ 2‖h − Φ(h)‖ 라고 진술하고 증명은 다른 문헌을 가리킨다. Lemma 3.25 는 ‖f_x‖ ⩽ √(π/2), ‖f_x′‖ ⩽ 2 와 함께 상수 √(2π)/4 가 든 부등식 |(w + u)f_x(w + u) − (w + v)f_x(w + v)| ⩽ (|w| + √(2π)/4)(|u| + |v|) 를 증명 없이 진술한다. √(π/2) 는 √(2π)/2 이므로 이 항목의 (1)의 상수 √(2π)/4 의 두 배이고, 이 항목의 (2)의 상수 1 은 출처의 2 의 절반이다. (1)의 상수와 등호 조건, (2)는 이 사이트가 증명을 썼다."
   - ref: vershynin-berry-esseen
     loc: "9 Properties of the solution of Stein’s ODE, Lemma 9.1 p.13"
     checked: original

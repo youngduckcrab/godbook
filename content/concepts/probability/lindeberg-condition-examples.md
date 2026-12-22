@@ -11,17 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.2 Central Limit Theorem for Discrete Independent Trials, 연습문제 15 (p.356)"
+    loc: "5.1 Important Distributions, 소절 Poisson Distribution (p.189); 9.2 Central Limit Theorem for Discrete Independent Trials, 연습문제 15 (p.356)"
     checked: original
-    note: "합의 분산이 ∞ 로 가지 않고 합이 점근적으로 정규분포를 따르지 않는, 고르게 유계이고 독립인 이산 확률변수의 열을 찾으라는 문제이다. (2)의 배열이 그런 열에서 처음 n 개를 늘어놓은 꼴이다."
+    note: "합의 분산이 ∞ 로 가지 않고 합이 점근적으로 정규분포를 따르지 않는, 고르게 유계이고 독립인 이산 확률변수의 열을 찾으라는 문제이다. (2)의 배열이 그런 열에서 처음 n 개를 늘어놓은 꼴이다. 5.1절은 성공 확률이 λ/n 인 시행 n번에서 성공이 없을 확률 (1 − λ/n)ⁿ 이 n 이 크면 e^{−λ} 에 가깝다고 적는다. (4)와 반례 '성공 확률이 2/n 인 시행에서 값 하나에 남는 확률'이 쓰는 극한이다."
   - ref: ross-fundamentals-stein-method
-    loc: "3.5.2 Lindeberg-Feller condition, 식 (3.34) 아래의 문장 (p.30)"
+    loc: "3.5.2 Lindeberg-Feller condition, 식 (3.34) 아래의 문장 (p.30); 4.1 Law of small numbers, 첫 문장 (p.40)"
     checked: original
-    note: "출처는 한 항만 표준정규이고 나머지가 0 인 배열을 든다. (2)는 그 자리에 공정한 부호를 둔 것이다."
+    note: "출처는 한 항만 표준정규이고 나머지가 0 인 배열을 든다. (2)는 그 자리에 공정한 부호를 둔 것이다. 4.1절은 시행 횟수가 n, 성공 확률이 λ/n 인 이항분포가 포아송 분포로 간다는 것이 잘 알려져 있다고 적는다. (4)의 S_n 이 그 이항분포를 따른다."
   - ref: kahle-stump-inversions-descents
-    loc: "6.1. Conditions for limit theorems, 'maximum condition' 과 Theorem 6.11 (p.21)"
+    loc: "6.1. Conditions for limit theorems, 'maximum condition', Theorem 6.11, Proposition 6.12 와 Lemma 6.13 (p.21)"
     checked: original
-    note: "출처는 린데베르그 조건이 중심극한정리와 'maximum condition' 을 합한 것과 같다고 적는다. (4)는 'maximum condition' 만 성립하는 배열이다."
+    note: "출처는 린데베르그 조건이 중심극한정리와 'maximum condition' 을 합한 것과 같다고 적는다. (4)는 'maximum condition' 만 성립하는 배열이다. Proposition 6.12 와 Lemma 6.13 은 {0, 1, …, d − 1} 위의 균등 분포를 따르고 크기가 서로 다른 독립인 항의 합에서, 가장 큰 항의 크기와 s_n 의 비가 0 으로 가는 것이 중심극한정리가 성립하는 것과 같다고 한다. (1)도 가장 큰 항의 크기 n 을 s_n 과 견주는 같은 방법으로 린데베르그 조건을 확인한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

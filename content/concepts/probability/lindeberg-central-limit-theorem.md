@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: chin-clt-individual-swapping
-    loc: "3. The Lindeberg–Feller CLT, Theorem 3 과 그 증명 (p.4–6)"
+    loc: "1. Introduction, Theorem 1 (p.1); 3. The Lindeberg–Feller CLT, Theorem 3 과 그 증명 (p.4–6)"
     checked: original
-    note: "(2)의 진술이 Theorem 3 이다. 출처는 충분히 큰 n 에서 시험함수의 기댓값의 차가 2ε 이하임을 보인다. 큰 값의 몫과 작은 값의 몫을 나누어 누르는 것은 같고, (1)은 그것을 n 마다의 부등식으로 적은 것이다. 출처가 정규 확률변수의 넷째 적률로 누르는 식 (7)의 자리에 여기서는 표준편차의 세제곱의 합이 온다. 가장 큰 분산이 0 으로 간다는 식 (8)을 쓰는 것은 같다."
+    note: "(2)의 진술이 Theorem 3 이다. 출처는 충분히 큰 n 에서 시험함수의 기댓값의 차가 2ε 이하임을 보인다. 큰 값의 몫과 작은 값의 몫을 나누어 누르는 것은 같고, (1)은 그것을 n 마다의 부등식으로 적은 것이다. 출처가 정규 확률변수의 넷째 적률로 누르는 식 (7)의 자리에 여기서는 표준편차의 세제곱의 합이 온다. 가장 큰 분산이 0 으로 간다는 식 (8)을 쓰는 것은 같다. 출처는 Theorem 3 을 같은 분포의 합에 관한 Theorem 1 보다 일반적인 정리라고 부른다. 예시 '같은 분포의 합에서 다시 얻는 중심극한정리'가 그 관계를 다룬다."
   - ref: kahle-stump-inversions-descents
     loc: "6.1. Conditions for limit theorems, Theorem 6.11 (p.21)"
     checked: original
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "출처는 조건이 'not sufficient' 라고 적고 X_{1,n} 을 표준정규로, 나머지를 0 으로 두는 배열을 든다. 이 배열은 조건을 만족하지 않으면서 합이 표준정규이므로, 보여 주는 것은 조건이 필요하지 않다는 것이다. 반례 '한 항이 이미 Φ 에 가까운 배열' 은 그 표준정규 자리에 공정한 부호의 합을 √n 으로 나눈 것을 둔 것이다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.2 Central Limit Theorem for Discrete Independent Trials, 소절 A More General Central Limit Theorem (p.344–345)"
+    loc: "9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.4 (p.343), 소절 A More General Central Limit Theorem (p.344)"
     checked: original
-    note: "출처는 린데베르그가 찾은 조건이 있다고 말로 소개하고 정확한 진술은 펠러의 책에 맡긴다. 또 펠러가 그 조건이 필요하다는 것도 보였다고 적으면서, 조건이 성립하지 않으면 합이 점근적으로 정규분포를 따르지 않는다고 풀어 쓴다. 출처가 말하는 것은 확률변수의 열 하나이고, 이 항목의 반례는 한 항의 분산이 작아지지 않는 삼각배열이다."
+    note: "출처는 린데베르그가 찾은 조건이 있다고 말로 소개하고 정확한 진술은 펠러의 책에 맡긴다. 또 펠러가 그 조건이 필요하다는 것도 보였다고 적으면서, 조건이 성립하지 않으면 합이 점근적으로 정규분포를 따르지 않는다고 풀어 쓴다. 출처가 말하는 것은 확률변수의 열 하나이고, 이 항목의 반례는 한 항의 분산이 작아지지 않는 삼각배열이다. 예시 '같은 분포의 합에서 다시 얻는 중심극한정리'의 결론은 Theorem 9.4 와 같은 정리이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

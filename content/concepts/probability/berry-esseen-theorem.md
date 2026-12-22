@@ -13,9 +13,9 @@ sources:
   - ref: vershynin-berry-esseen
     loc: "Theorem 0.1 p.1; Part II, 6–11절 p.9–17; References [1], [4], [5] p.17"
     checked: original
-    note: "Theorem 0.1 은 분산의 합이 1 이고 기댓값이 0 인 독립인 확률변수의 합에서 sup |P{Sₙ ≤ a} − P{G ≤ a}| ≤ C ΣE|X_k|³ 이라고 진술하며 C 를 'an absolute constant' 라고만 한다. (1)은 C 를 8 로 적은 것이다. 출처의 둘째 증명은 스타인의 방법과 지시함수를 매끄럽게 하기, n 에 대한 귀납으로 한다. 이 항목은 귀납과 매끄럽게 하기 대신 집중 부등식을 쓴다."
+    note: "Theorem 0.1 은 분산의 합이 1 이고 기댓값이 0 인 독립인 확률변수의 합에서 sup |P{Sₙ ≤ a} − P{G ≤ a}| ≤ C ΣE|X_k|³ 이라고 진술하며 C 를 'an absolute constant' 라고만 한다. (1)은 C 를 8 로 적은 것이다. 출처의 둘째 증명은 스타인의 방법과 지시함수를 매끄럽게 하기, n 에 대한 귀납으로 한다. 이 항목은 귀납과 매끄럽게 하기 대신 집중 부등식을 쓴다. 출처의 귀납의 첫 단계(p.17)는 항이 하나이면 차가 1 이하이고 셋째 적률이 1 이상이라는 것으로 끝나는데, 확인 질문 'n = 1 이면 (1)은 무엇을 말하는가?'가 같은 계산이다. 식 (10.3) 뒤(p.14)에서 차가 1 이하라는 것만으로 어림이 자명한 경우를 떼어 내는 것은 이 항목의 증명이 β > 1/8 을 다루는 방법과 같다."
   - ref: barbour-chen-stein-magic-method
-    loc: "6 The concentration inequality approach, 식 (6.1) p.10 과 식 (6.8) 뒤의 문단 p.12; 1 Introduction p.1–2"
+    loc: "6 The concentration inequality approach, 식 (6.1) p.10 과 식 (6.8) 뒤의 문단 p.12; 1 Introduction p.1"
     checked: original
     note: "출처는 같은 분포를 갖는 항의 베리–에센 정리 (6.1)을 상수 C 로 진술하고, 집중 부등식을 쓰면 식 (6.8)의 오른쪽이 요구되는 크기로 눌린다고 적은 뒤 집중 부등식만 증명한다. 이 항목의 증명은 그 길을 따라 상수를 계산한다. 출처의 1절은 베리와 에센의 정리가 1941년에야 증명되었다고 적는다."
   - ref: ross-fundamentals-stein-method

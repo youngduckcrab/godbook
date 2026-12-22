@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, sq
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.2 Discrete Independent Trials, Example 9.5 p.343"
+    loc: "5.1 Important Distributions, 소절 Poisson Distribution p.187–189; 6.2 Variance of Discrete Random Variables, 연습문제 24 p.267; 9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.3 뒤의 문단 p.342, Example 9.5 p.343, 연습문제 1 p.354"
     checked: original
-    note: "출처의 예는 주사위를 420번 던져 눈의 합이 1400 이상 1550 이하일 확률을 정규 근사로 구하고, μ = 7/2, σ² = 35/12, σ(S₄₂₀) = 35 를 적는다. (1)과 그 예시는 같은 합의 근사 오차를 어림한다."
+    note: "출처의 예는 주사위를 420번 던져 눈의 합이 1400 이상 1550 이하일 확률을 정규 근사로 구하고, μ = 7/2, σ² = 35/12, σ(S₄₂₀) = 35 를 적는다. (1)과 그 예시는 같은 합의 근사 오차를 어림한다. 예시 '주사위 100개와 420개'의 420번이 이 예의 횟수와 같다. Theorem 9.3 뒤의 문단은 주사위 6번과 24번에서 합이 한 값일 확률을 실제 값과 정규 근사로 견주고, 9.2절 연습문제 1 은 24번 던진 합의 확률을 어림하게 한다. 6.2절 연습문제 24 는 성공 확률이 p_j 로 서로 다른 독립 시행의 성공 횟수를 다루며 (2)와 같은 대상이다. 5.1절은 성공 확률이 λ/n 인 시행 n번에서 성공이 없을 확률 (1 − λ/n)ⁿ 과 포아송 분포로의 어림을 적는다. (3)과 예시 '성공 확률이 1/n 인 시행의 실제 차'는 λ = 1 인 경우이다."
   - ref: vershynin-berry-esseen
     loc: "Theorem 0.1 p.1; 10 Preparing the induction, 식 (10.3) 과 그 뒤의 계산 p.14"
     checked: original

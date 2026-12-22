@@ -10,9 +10,9 @@ summary: "0 과 1 사이의 실수 α 에 대하여 Φ(z) = 1 − α 인 실수 
 requires: [real-number-arithmetic, order-properties-of-reals, power-of-a-real-number, square-root-exists, interval, continuous-function, intermediate-value-theorem, derivative-and-monotonicity, limit-at-infinity, factorial-from-zero, cosine-and-sine, derivatives-of-cosine-and-sine, definition-of-pi, trigonometric-values-and-pi-estimates, standard-normal-cumulative-function, power-series-of-normal-cumulative-function]
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.1절 Central Limit Theorem for Bernoulli Trials, 소절 Applications to Statistics 의 Example 9.4 (p.334), 연습문제 12 (p.339)"
+    loc: "9.1절 Central Limit Theorem for Bernoulli Trials, Figure 9.4 (p.331), 소절 Applications to Statistics 의 Example 9.4 (p.334), 연습문제 12 (p.339)"
     checked: original
-    note: "Example 9.4 는 95% 를 위해 표준편차의 두 배를 쓰고 그 확률을 약 .954 로 적는다. 이 항목의 말로는 z_{1/40} 자리에 2 를 쓴 것이고, (4)는 z_{1/40} 이 1.95 와 1.97 사이에 있음을 보인다. 연습문제 12 는 동전 400번에서 앞면의 수가 200 − x 와 200 + x 사이에 있을 확률이 약 .80 이 되는 x 를 찾게 하는데, (3)을 α = 1/5 에 쓰는 문제이다."
+    note: "Example 9.4 는 95% 를 위해 표준편차의 두 배를 쓰고 그 확률을 약 .954 로 적는다. 이 항목의 말로는 z_{1/40} 자리에 2 를 쓴 것이고, (4)는 z_{1/40} 이 1.95 와 1.97 사이에 있음을 보인다. 연습문제 12 는 동전 400번에서 앞면의 수가 200 − x 와 200 + x 사이에 있을 확률이 약 .80 이 되는 x 를 찾게 하는데, (3)을 α = 1/5 에 쓰는 문제이다. 예시 '2 를 대신 쓰면'이 Example 9.4 와 같은 어림을 다룬다. Figure 9.4 는 0 부터 z 까지의 넓이를 .1 간격으로 적은 표이고 z = 1.9 에서 .4713, z = 2.0 에서 .4772 이다. 가운데 넓이가 .95 가 되는 z 는 이 표에서도 그 사이에 있다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
