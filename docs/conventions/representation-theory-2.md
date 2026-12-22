@@ -21,6 +21,7 @@
 ## 용어
 
 - 유한군의 표현론 2 의 용어: **선형 범함수**·**쌍대공간**·**쌍대기저**·**이중 쌍대 사상**(`dual-space`), **쌍대사상**(`dual-map`), **쌍선형사상**·**쌍선형 범함수**(`bilinear-map-over-a-field`), **텐서곱**·**순수 텐서**(`tensor-product-of-vector-spaces`), **대칭 텐서**·**교대 텐서**·**대칭 제곱**·**교대 제곱**(`symmetric-and-alternating-tensors`), **쌍대 표현**(`dual-representation`), 표현의 **텐서곱**(`tensor-product-of-representations`), **선형사상 공간 위의 표현**(`hom-representation`), **외부 텐서곱**(`external-tensor-product-of-representations`), **H 의 부호 지표**(`restriction-to-a-subgroup-of-index-two`), **부분공간의 족**·**내부 직합**·**V_i-성분**(`trace-of-a-block-permuting-map`), **유도한 표현**(`induced-representation`), **유도한 함수**(`character-of-induced-representation`), **켤레로 옮긴 표현**·**켤레로 옮긴 함수**(`conjugate-representation-of-a-subgroup`), **프로베니우스 상호법칙**(`frobenius-reciprocity`), **맥키의 기약 판정**(`mackey-irreducibility-criterion`), **번사이드의 p^a q^b 정리**(`burnside-paqb-theorem`). 같은 말의 다른 뜻: "쌍대사상" T^∨ 는 선형대수 3 의 수반사상 T* 와 다르다. "내부 직합"은 가군 강의의 부분가군의 내부 직합과 같은 생각을 유한 첨수의 부분공간의 족으로 넓힌 것이다. "프로베니우스"는 선형대수 3 의 프로베니우스 노름, 다항식환과 체의 프로베니우스 사상과 다른 이름이다. "번사이드의 p^a q^b 정리"는 궤도를 세는 "번사이드 보조정리"(이 사이트에 그 이름의 항목은 없다)와 다르다.
+- 쌍대공간 V^∨ 의 ∨ 와 자유군과 피복 공간의 쐐기공간 X ∨ Y(`wedge-of-spaces`)는 다르다. 그 강의의 왼쪽 대표계 T 와 rep_T(g)(`schreier-transversal`)는 유도 표현에 쓰지 않는다(여기서는 대표를 고르지 않는다).
 
 ## 증명되어 번호로 인용하는 것
 

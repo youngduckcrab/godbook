@@ -34,6 +34,7 @@
 ## 용어
 
 - 군론 2 의 용어: **S 의 원소와 역원으로 된 열**·**생성하는 부분군**·**생성한다**·**생성 집합**(`subgroup-generated-by-a-subset`), 부분집합의 **곱**(`product-of-subsets-of-a-group`), **유도하는 준동형**(`homomorphism-through-a-quotient`), **교환자 부분군**(`commutator-subgroup`), **이면체군**·**회전**·**반사**(`dihedral-group`. 회전·반사는 D_n 의 원소에만 쓴다), **꼭짓점**·**변**·**변을 변으로 보낸다**(`dihedral-group-and-polygon` 안의 말), **사원수군**(`quaternion-group`), **양의 공배수**·**최소공배수**(`least-common-multiple`), **직곱**(`external-direct-product`), **군의 열**·**i번째 성분**·**빈 직곱**·**이어 붙인 열**(`finite-direct-product`), **내부 직곱**(`internal-direct-product`), **m-꼬임 부분군**·**m제곱 부분군**(`torsion-subsets-of-abelian-groups`), **p-성분**(`primary-decomposition-of-finite-abelian-groups`), **위수가 가장 큰 원소**(`splitting-off-a-cyclic-subgroup`), **불변 인자의 열**·**기본 인자의 열**(`fundamental-theorem-of-finite-abelian-groups`), **(p, k) 셈 불변량**(`counting-invariants-of-finite-abelian-groups`), **순환형**·**순환형이 같다**(`cycle-type-of-a-permutation`), **길이 3 인 순환치환의 열**(`products-of-three-cycles`), **유도열**(`derived-series`), **위수가 2 인 원소의 개수**(`groups-of-small-order`). 항목 제목의 "위수 2p인 군", "위수 p²인 군의 분류", "위수가 작은 군"의 "위수"는 군의 원소의 개수이고, 진술은 "원소를 2p 개 갖는 군", "|G| = p²" 처럼 원소의 개수로 쓴다.
+- D_n 은 n ≥ 3 에서만 쓴다. 자유군과 피복 공간의 **무한 이면체군** \operatorname{D}_\infty 와 표시 P_n = ⟨a, b ∣ aⁿ = 1, b² = 1, bab⁻¹ = a⁻¹⟩(n ≥ 0. n = 1, 2 도 이면체군이라 부르지 않는다)은 다른 기호이고, 그 P_n 은 여기의 P_m(G) 나 정수론의 P_n 이 아니다. 교환자 부분군에 의한 몫군의 이름 **아벨화**는 그 강의가 쓴다(기호는 없다).
 
 ## 증명되어 번호로 인용하는 것
 

@@ -40,7 +40,7 @@ p진수 입문 강의 전체에서 지킨 것: **받아들이는 사실을 새�
 | p진 로그 | $\log_p$ | `p-adic-logarithm`: log_p : 1 + pẑ_p → ℚ_p. **밑이 p 인 로그가 아니다**(밑이 p 인 실수의 로그는 ln x/ln p 로 쓴다). 정수론 2 의 이산로그 log_g 와 다르다. 정의역은 1 + pẑ_p 이고 exp_p 의 상 1 + q_pẑ_p 보다 p = 2 일 때 크다 |
 | p진 정수 지수의 거듭제곱 | $u^s$ | `p-adic-exponential-logarithm-examples`: u ∈ 1 + q_pẑ_p, s ∈ ẑ_p 일 때 exp_p(s log_p(u)). s 가 정수이면 보통의 거듭제곱과 같다((3)(i)). 6^{1/2} 처럼 실수의 거듭제곱으로도 읽히면 "ℚ_5 에서의 6^{1/2}"로 밝힌다 |
 | 법 p로 줄인 다항식 | $\bar f$ | `hensel-lemma-simple-roots`: f ∈ ẑ_p[X] 의 계수를 red_1 로 옮긴 ℤ_p[X] 의 다항식. 계수가 정수이면 `evaluation-homomorphism` (10)의 것과 같다. 다항식의 켤레 \overline{f}(ℂ[X]), 몫공간에 유도한 함수 f̄ 와 다르다 |
-| ℚ_p의 1의 거듭제곱근 | $\mathsf{W}_p$ | `roots-of-unity-in-p-adic-numbers` **안에서만** 쓰는 집합의 이름. ℂ 안의 1 의 n제곱근 전체와 다르다. 곧은 산세리프 W 는 다른 강의에서 함수의 이름(𝖶(s))으로도 쓰이므로 첨자 p 를 빼지 않는다 |
+| ℚ_p의 1의 거듭제곱근 | $\mathsf{W}_p$ | `roots-of-unity-in-p-adic-numbers` **안에서만** 쓰는 집합의 이름. ℂ 안의 1 의 n제곱근 전체와 다르다. 푸리에 변환과 제타 함수의 함수 방정식 강의의 정함수 𝖶(s)(`theta-tail-integral`)와 글자가 같으므로 첨자 p 를 빼지 않는다 |
 | p진수체 사이의 준동형 | $\varphi$, $\psi$ | `p-adic-fields-are-not-isomorphic`, `automorphisms-of-p-adic-numbers`. **1 을 1 로 보내는 환 준동형**. **ℚ_p 의 자기동형**은 ℚ_p 에서 자신으로의 환 동형사상이고 Aut 기호를 쓰지 않는다. 연속을 가정하지 않는다 |
 | 정리한 계수 | $a', b', c'$, $s, u, v, w$ | `reduction-of-ternary-diagonal-forms`: a = sa′u², b = sb′v², c = sc′w². 프라임은 도함수가 아니다. a′, b′, c′ 은 음수여도 된다 |
 
