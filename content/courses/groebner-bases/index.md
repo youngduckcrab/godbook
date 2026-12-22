@@ -6,10 +6,8 @@ level: undergrad
 order: 33
 track: 대수
 requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, complex-numbers, polynomials-fields-and-galois, field-theory-2, ring-theory-2, combinatorics-and-graphs, representation-theory-of-finite-groups, set-theory-size-order-choice]
-status: in-progress
-planned_units:
-  - 소거
-  - 응용
+status: complete
+planned_units: []
 ---
 
 일차 연립방정식은 한 식의 몇 배를 다른 식에 더해 가며 변수를 없애면 풀립니다. 한 변수의 다항식 여러 개가 함께 $0$이 되는 값은 유클리드 호제법으로 최대공약원을 구해 찾습니다. $X^2 + Y^2 = 1$, $XY = 1$처럼 변수가 여럿이고 차수도 높은 연립방정식에는 이 둘을 한꺼번에 넓힌 방법이 필요합니다. 그뢰브너 기저가 그 방법입니다.
