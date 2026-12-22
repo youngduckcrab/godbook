@@ -5,7 +5,7 @@ summary: 여러 변수의 다항식으로 이루어진 연립방정식을 대수
 level: undergrad
 order: 33
 track: 대수
-requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, combinatorics-and-graphs, representation-theory-of-finite-groups, set-theory-size-order-choice]
+requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, complex-numbers, polynomials-fields-and-galois, field-theory-2, ring-theory-2, combinatorics-and-graphs, representation-theory-of-finite-groups, set-theory-size-order-choice]
 status: in-progress
 planned_units:
   - 부흐베르거 판정과 알고리즘
