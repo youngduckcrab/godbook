@@ -5,8 +5,8 @@ summary: 행렬 공간의 거리와 닫힌 행렬군, 회전군과 특수 유니
 level: undergrad
 order: 36
 track: 대수
-requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, polynomials-fields-and-galois, topology-intro, topology-2, metric-spaces-and-completeness, riemann-integral, series-and-power-series, complex-numbers, multivariable-analysis, ordinary-differential-equations, homotopy-and-fundamental-group, modules-over-euclidean-domains, number-theory-3, representation-theory-of-finite-groups, markov-chains, differential-geometry-of-curves, representation-theory-2, complex-analysis, simplicial-homology-2, differential-geometry-of-surfaces]
-status: in-progress
+requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, group-theory-2, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, polynomials-fields-and-galois, topology-intro, topology-2, metric-spaces-and-completeness, riemann-integral, series-and-power-series, complex-numbers, multivariable-analysis, ordinary-differential-equations, homotopy-and-fundamental-group, modules-over-euclidean-domains, number-theory-3, representation-theory-of-finite-groups, markov-chains, differential-geometry-of-curves, representation-theory-2, complex-analysis, simplicial-homology-2, differential-geometry-of-surfaces]
+status: complete
 planned_units: []
 ---
 
