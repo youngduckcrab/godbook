@@ -10,17 +10,17 @@ summary: 세 변의 길이가 모두 유리수인 직각삼각형의 넓이가 �
 requires: [rational-and-irrational-numbers, rational-numbers-field, real-number-arithmetic, order-properties-of-reals, absolute-value, irrationality-of-square-root-of-nonsquare, squarefree-number]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.5.3절 The Congruent Number Problem, Definition 6.5.6 과 그 뒤의 예와 목록, p.142, Proposition 6.5.7, p.143, Example 6.5.11, p.144, Example 6.5.13, p.145"
+    loc: "6.5.3절 The Congruent Number Problem, Definition 6.5.6 과 그 뒤의 예와 목록, p.142, Proposition 6.5.7, p.143, Example 6.5.11, p.144, SAGE Example 6.5.13, pp.144–145"
     checked: original
-    note: "출처는 0 이 아닌 유리수 n 에 대하여 ±n 이 유리수 변의 직각삼각형의 넓이이면 합동수라 한다. 이 항목은 자연수 n 에 대해서만 정의한다. 출처의 정의에 붙은 연립방정식은 변의 부호를 묻지 않으며, 이것이 (1)의 조건과 같은 꼴이다. Proposition 6.5.7 은 (4)의 한 방향(합동수이면 A − n, A, A + n 이 유리수의 제곱)이고 A = (c/2)² 이다. 넓이가 6 인 (3, 4, 5)와 넓이가 5 인 (3/2, 20/3, 41/6)은 출처의 정의 뒤의 예이고, 20 과 24 는 같은 자리의 50 이하의 합동수 목록에 있다."
+    note: "출처는 0 이 아닌 유리수 n 에 대하여 ±n 이 유리수 변의 직각삼각형의 넓이이면 합동수라 한다. 이 항목은 자연수 n 에 대해서만 정의한다. 출처의 정의에 붙은 연립방정식은 변의 부호를 묻지 않으며, 이것이 (1)의 조건과 같은 꼴이다. Proposition 6.5.7 은 (4)의 한 방향(합동수이면 A − n, A, A + n 이 유리수의 제곱)이고 A = (c/2)² 이다. 넓이가 6 인 (3, 4, 5)와 넓이가 5 인 (3/2, 20/3, 41/6)은 출처의 정의 뒤의 예이고, 7, 20, 24 는 같은 자리의 50 이하의 합동수 목록에 있다. SAGE Example 6.5.13 은 넓이가 6 과 5 인 같은 두 삼각형을 계산해 낸다. 확인 질문 '(4)의 방법으로 공차가 $5$인 등차수열을 이루는 유리수의 제곱 세 개를 찾아보세요.'의 가운데 제곱 1681/144 는 Example 6.5.11 이 2(−4, −6) 의 x좌표로 얻는 수와 같다."
   - ref: dalawat-congruent-numbers
     loc: "§1 Congruent numbers 의 첫 문단, Definition 1 과 그 뒤의 두 문단, p.2–3, Proposition 2 뒤의 목록 (2), p.4"
     checked: original
     note: "출처는 제곱 인수가 없는 양의 정수에 대해서만 합동수를 정의하고, 그 앞에서 α 가 유리수 직각삼각형의 넓이이면 0 이 아닌 유리수 β 에 대하여 αβ² 도 그렇다는 것을 보인다. 이 항목의 (3)은 자연수 n 과 nk² 에 대한 같은 사실이다. (4)의 두 방향은 Definition 1 뒤의 문단에 있다. 출처는 이름 'congruent' 가 이 공차를 뜻하는 라틴어 congruum 에서 왔다고 적는다."
   - ref: halbeisen-hungerbuhler-congruent
-    loc: "1절 Introduction 의 첫 두 문단, p.1"
+    loc: "1절 Introduction 의 첫 두 문단, p.1, 대응 (1), (2) 와 그 뒤의 문단, p.2"
     checked: original
-    note: "출처는 양의 정수 A 가 세 변이 유리수인 직각삼각형의 넓이이면 합동수라 하며, 이것이 이 항목의 정의와 같다. 넓이가 7 인 (24/5, 35/12, 337/60)은 이 출처의 예이다."
+    note: "출처는 양의 정수 A 가 세 변이 유리수인 직각삼각형의 넓이이면 합동수라 하며, 이것이 이 항목의 정의와 같다. 넓이가 7 인 (24/5, 35/12, 337/60)은 이 출처의 예이다. 출처는 p.2 에서 a, b, c 가 음수인 것도 허락하고 |a|, |b|, |c| 가 직각삼각형의 변의 길이라고 적으며, 이것이 (1)에 해당한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

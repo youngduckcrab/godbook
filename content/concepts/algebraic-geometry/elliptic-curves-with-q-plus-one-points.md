@@ -13,7 +13,7 @@ sources:
   - ref: stein-elementary-number-theory
     loc: "6.6절 Exercises, 연습문제 6.4 (p.146); Answers and Hints, Chapter 6 의 4 (p.153)"
     checked: original
-    note: "연습문제 6.4 는 y² = x³ + 1 에 대하여 p = 5, 7, 11, 13, 17, 19, 23, 29 일 때의 N_p 를 적고, p ≡ 2 (mod 3) 인 소수에서의 규칙을 짐작해 증명하라고 한다. 답은 'the pattern is that Np = p + 1' 이라 하고, 증명의 힌트로 'when p ≡ 2 (mod 3), the map x ↦ x³ on (Z/pZ)∗ is an automorphism, so x ↦ x³ + 1 is a bijection' 과 4장의 제곱에 관한 사실을 쓰라고 한다. (2)는 이것을 b ≠ 0 인 y² = x³ + b 와 원소가 q 개인 유한체로 넓힌 것이고, 세제곱의 역함수를 (c^k)³ = c 인 지수 k 로 직접 적는다."
+    note: "연습문제 6.4 는 y² = x³ + 1 에 대하여 p = 5, 7, 11, 13, 17, 19, 23, 29 일 때의 N_p 를 적고, p ≡ 2 (mod 3) 인 소수에서의 규칙을 짐작해 증명하라고 한다. 답은 'the pattern is that Np = p + 1' 이라 하고, 증명의 힌트로 'when p ≡ 2 (mod 3), the map x ↦ x³ on (Z/pZ)∗ is an automorphism, so x ↦ x³ + 1 is a bijection' 과 4장의 제곱에 관한 사실을 쓰라고 한다. (2)는 이것을 b ≠ 0 인 y² = x³ + b 와 원소가 q 개인 유한체로 넓힌 것이고, 세제곱의 역함수를 (c^k)³ = c 인 지수 k 로 직접 적는다. 예시 '원소가 11개인 체에서 두 조건이 함께 성립하는 경우'와 반례 '원소가 7개인 체 위의 $y^2 = x^3 + 1$'의 점의 개수 12 는 연습문제의 목록에 있는 N_11, N_7 과 같다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

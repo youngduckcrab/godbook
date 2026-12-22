@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처의 연습문제 6.9 는 x² + y⁴ = z⁴ 에 xyz ≠ 0 인 정수해가 없다는 것((4)와 같은 진술)을 z 자리의 수가 가장 작은 해에서 더 작은 해를 만들어 보이게 하고, 그것에서 지수 4 의 페르마 정리((5))를 얻게 한다. 연습문제 6.11 은 1 이 합동수가 아니라는 것을 타원곡선 y² = x³ − x 의 유리수점으로 보이게 한다. 이 항목의 증명은 타원곡선을 쓰지 않는다."
   - ref: metamath-set-mm
-    loc: "set.mm:421399, nna4b4nsq; set.mm:421462, flt4"
+    loc: "set.mm:421399, nna4b4nsq; set.mm:421452, 주석으로 막아 둔 fermrtt; set.mm:421462, flt4"
     checked: original
-    note: "nna4b4nsq 는 자연수 A, B, C 에 대하여 A⁴ + B⁴ ≠ C² 이고, flt4 는 A⁴ + B⁴ ≠ C⁴ 이다. 뒤의 것이 (5)에 해당하며, 출처는 이것을 앞의 것에서 얻는다. 이 항목은 (5)를 (4)에서 얻는다."
+    note: "nna4b4nsq 는 자연수 A, B, C 에 대하여 A⁴ + B⁴ ≠ C² 이고, flt4 는 A⁴ + B⁴ ≠ C⁴ 이다. 뒤의 것이 (5)에 해당하며, 출처는 이것을 앞의 것에서 얻는다. 이 항목은 (5)를 (4)에서 얻는다. (4)에 해당하는 A⁴ − B⁴ ≠ C² 은 'Fermat's right triangle theorem' 이라는 이름으로 주석 안에 증명 없이 적혀 있다."
   - ref: mathlib4-elliptic-curves
     loc: "정리 not_fermat_42, Four.lean:256; 정리 fermatLastTheoremFour, Four.lean:266"
     checked: original

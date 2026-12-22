@@ -11,9 +11,9 @@ summary: 6 과 서로소인 정수 N 에 대하여, 타원곡선의 덧셈 공�
 requires: [prime-number, divisibility, divisibility-is-transitive, greatest-common-divisor, common-divisor-divides-gcd, euclids-lemma, prime-factorization-exists, division-theorem, residues-modulo-n, congruence-modulo-n, congruence-is-an-equivalence-relation, congruence-arithmetic, inverse-modulo-n, integers-modulo-n, power-in-a-group, ring-examples, finite-products-in-a-commutative-ring, finite-integral-domain-is-a-field, characteristic-of-a-ring, elliptic-curve, points-of-an-elliptic-curve, slope-of-chord-or-tangent, addition-on-elliptic-curve]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.2절 The Group Structure on an Elliptic Curve, Algorithm 6.2.1 (p.126); 6.3.3 소절 Lenstra's Elliptic Curve Factorization Method, Algorithm 6.3.10 의 3단계 (p.133); 6.3.5 소절 A Heuristic Explanation (p.135)"
+    loc: "6.2절 The Group Structure on an Elliptic Curve, Algorithm 6.2.1 (p.126); 6.3.3 소절 Lenstra's Elliptic Curve Factorization Method, Algorithm 6.3.10 의 3단계 (p.133); 6.3.4 소절 Examples (p.134); 6.3.5 소절 A Heuristic Explanation (p.135)"
     checked: original
-    note: "Algorithm 6.3.10 의 3단계는 Algorithm 6.2.1 의 3단계에서 분모가 N 과 서로소가 아니면 그 분모와 N 의 최대공약수를 구하라고 한다. 6.3.5 소절은 'We will not define E(Z/NZ) when N is composite' 라 하고, 서로 다른 소수의 곱인 N 에 대하여 E(Z/NZ) 가 E(Z/p_iZ) 들의 곱처럼 행동한다는 설명을 따옴표를 붙여 발견적으로만 적는다. 이 항목도 법 N 의 점의 집합을 군으로 정의하지 않으며, (2)–(4)는 그 설명 가운데 이 사이트가 증명할 수 있는 부분을 소인수마다 진술한 것이다. 출처의 Algorithm 6.2.1 은 2단계에서 x₁ = x₂, y₁ = −y₂ 이면 R = O 로 끝내는데, 이 항목의 현 계산은 x좌표가 법 N 으로 같으면 분모와 N 의 최대공약수가 N 이 되어 멈춘다. 출처는 N 이 6 과 서로소라고 가정하지 않는다."
+    note: "Algorithm 6.3.10 의 3단계는 Algorithm 6.2.1 의 3단계에서 분모가 N 과 서로소가 아니면 그 분모와 N 의 최대공약수를 구하라고 한다. 6.3.5 소절은 'We will not define E(Z/NZ) when N is composite' 라 하고, 서로 다른 소수의 곱인 N 에 대하여 E(Z/NZ) 가 E(Z/p_iZ) 들의 곱처럼 행동한다는 설명을 따옴표를 붙여 발견적으로만 적는다. 이 항목도 법 N 의 점의 집합을 군으로 정의하지 않으며, (2)–(4)는 그 설명 가운데 이 사이트가 증명할 수 있는 부분을 소인수마다 진술한 것이다. 출처의 Algorithm 6.2.1 은 2단계에서 x₁ = x₂, y₁ = −y₂ 이면 R = O 로 끝내는데, 이 항목의 현 계산은 x좌표가 법 N 으로 같으면 분모와 N 의 최대공약수가 N 이 되어 멈춘다. 6.3.4 소절에서 x₁ − x₂ = 1414 와 5959 의 최대공약수로 101 을 얻는 것은 (5)의 멈춤 값의 예이다. 출처는 N 이 6 과 서로소라고 가정하지 않는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

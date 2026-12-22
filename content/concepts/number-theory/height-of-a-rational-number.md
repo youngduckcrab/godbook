@@ -10,9 +10,9 @@ summary: 유리수 x 를 기약분수 k/l 로 쓸 때 |k| 와 l 가운데 큰 �
 requires: [finite-set, subset-of-finite-set, image-of-finite-set, number-of-functions, greatest-common-divisor, euclids-lemma, common-divisor-divides-gcd, squarefree-number, rational-and-irrational-numbers, rational-numbers-field, real-number-arithmetic, order-properties-of-reals, absolute-value]
 sources:
   - ref: li-mordell-weil
-    loc: "2.2절 The Descent Procedure and Height Function on Q, Definiton 2.2.1, 2.2.2, Lemma 2.2.1, p.17, 증명 안의 분자와 분모의 약분에 관한 문장, p.17"
+    loc: "2.2절 The Descent Procedure and Height Function on Q, Definiton 2.2.1, 2.2.2, Lemma 2.2.1, p.17, 증명 안의 분자와 분모의 약분에 관한 문장, p.17, (c)의 증명, p.19"
     checked: original
-    note: "출처 Definiton 2.2.1(원문의 철자)은 기약분수 t = p/q 의 높이를 H(t) = max{|p|, |q|} 로 정의하며, 이 항목의 정의와 같다. 출처는 타원곡선의 점의 높이로는 x 좌표의 높이의 로그 h_x 를 쓴다(Definiton 2.2.2). (3)의 (i)은 출처가 Lemma 2.2.1 의 증명에서 'cancellation between numerator and denominator can only decrease the height' 라고 하는 사실이다. 같은 보조정리의 (c)는 {P : h_x(P) ≥ C₃} 가 유한집합이라고 적혀 있는데, 유한한 것은 부등호가 ≤ 인 집합이다. 이 항목의 (4)는 유리수에 대하여 ≤ 의 꼴로 진술한다."
+    note: "출처 Definiton 2.2.1(원문의 철자)은 기약분수 t = p/q 의 높이를 H(t) = max{|p|, |q|} 로 정의하며, 이 항목의 정의와 같다. 출처는 타원곡선의 점의 높이로는 x 좌표의 높이의 로그 h_x 를 쓴다(Definiton 2.2.2). (3)의 (i)은 출처가 Lemma 2.2.1 의 증명에서 'cancellation between numerator and denominator can only decrease the height' 라고 하는 사실이다. 같은 보조정리의 (c)는 {P : h_x(P) ≥ C₃} 가 유한집합이라고 적혀 있는데, 유한한 것은 부등호가 ≤ 인 집합이고 그 증명(p.19)은 ≤ 로 쓴다. 그 증명은 {t ∈ Q : H(t) ≤ C} 가 'obviously finite' 라고 적으며, 이 항목의 (4)가 이 사실이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

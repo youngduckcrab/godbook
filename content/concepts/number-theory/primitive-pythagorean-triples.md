@@ -11,25 +11,25 @@ requires: [even-and-odd, even-square-implies-even, odd-square-is-odd, greatest-c
 proof: full
 sources:
   - ref: dalawat-congruent-numbers
-    loc: "§1 Congruent numbers, Proposition 2 와 그 앞의 두 문단, p.3"
+    loc: "§1 Congruent numbers, Proposition 2 와 그 앞의 두 문단, p.3, 그 뒤의 문단, pp.3–4"
     checked: original
-    note: "출처는 a² + b² = c² 의 양의 유리수 해 가운데 a, b, c 가 정수이고 공통인 소인수가 없는 것을 primitive 라 하고, mod 4 로 a, b 중 정확히 하나가 짝수임을 보인 뒤 (3)의 존재를 증명한다. 이 항목의 증명도 c + b = 2u, c − b = 2v 로 두는 같은 길이다. 출처는 t² = uv 와 gcd(u, v) = 1 에서 u 와 v 가 제곱수라는 것을 근거를 적지 않고 쓰며, 이 항목은 그것을 (1)로 두고 소수의 지수로 증명한다. 출처의 원시 조건은 세 수에 공통인 소인수가 없다는 것이고, 이 항목은 gcd(a, b) = 1 로 정의한다. a² + b² = c² 이면 a 와 b 를 함께 나누는 소수는 c 도 나누므로 두 조건은 같다."
+    note: "출처는 a² + b² = c² 의 양의 유리수 해 가운데 a, b, c 가 정수이고 공통인 소인수가 없는 것을 primitive 라 하고, mod 4 로 a, b 중 정확히 하나가 짝수임을 보인 뒤 (3)의 존재를 증명한다. 이 항목의 증명도 c + b = 2u, c − b = 2v 로 두는 같은 길이다. 출처는 t² = uv 와 gcd(u, v) = 1 에서 u 와 v 가 제곱수라는 것을 근거를 적지 않고 쓰며, 이 항목은 그것을 (1)로 두고 소수의 지수로 증명한다. 출처의 원시 조건은 세 수에 공통인 소인수가 없다는 것이고, 이 항목은 gcd(a, b) = 1 로 정의한다. a² + b² = c² 이면 a 와 b 를 함께 나누는 소수는 c 도 나누므로 두 조건은 같다. (4)의 넓이의 식 mn(m² − n²) 과, 예시 '작은 r, s 가 주는 세 수'의 첫 줄인 쌍 (2, 1) 과 넓이 6 은 Proposition 2 뒤의 문단에 있다."
   - ref: stein-elementary-number-theory
     loc: "6.6절 Exercises, 연습문제 6.8, p.147"
     checked: original
     note: "출처는 서로소인 정수 a, b, c 가 a² + b² = c² 을 만족하면 c = x² + y² 이고 a, b 가 x² − y² 과 2xy 라는 것을 연습문제로 낸다."
   - ref: mathlib4-elliptic-curves
-    loc: "정리 PythagoreanTriple.even_odd_of_coprime, PythagoreanTriples.lean:116; 정리 PythagoreanTriple.coprime_classification, PythagoreanTriples.lean:526; 정리 PythagoreanTriple.classification, PythagoreanTriples.lean:606"
+    loc: "정리 PythagoreanTriple.even_odd_of_coprime, PythagoreanTriples.lean:116; 정리 PythagoreanTriple.gcd_dvd, PythagoreanTriples.lean:147; 정리 PythagoreanTriple.normalize, PythagoreanTriples.lean:162; 정리 PythagoreanTriple.coprime_of_coprime, PythagoreanTriples.lean:220; 정리 PythagoreanTriple.coprime_classification, PythagoreanTriples.lean:526; 정리 PythagoreanTriple.classification, PythagoreanTriples.lean:606"
     checked: original
-    note: "출처의 coprime_classification 은 음수와 0 을 허락한 정수의 세 수에 대하여 (3)과 (4)를 함께 진술하고, classification 은 서로소가 아닌 경우까지 다룬다. 출처의 증명은 원의 유리 매개화(점 (−1, 0)을 지나는 직선의 기울기)를 쓰며 이 항목의 증명과 다르다."
+    note: "even_odd_of_coprime 과 coprime_of_coprime 은 (2)의 짝홀과 gcd(b, c) = 1 에, gcd_dvd 와 normalize 는 (5)에 해당한다. 출처의 coprime_classification 은 음수와 0 을 허락한 정수의 세 수에 대하여 (3)과 (4)를 함께 진술하고, classification 은 서로소가 아닌 경우까지 다룬다. 출처의 증명은 원의 유리 매개화(점 (−1, 0)을 지나는 직선의 기울기)를 쓰며 이 항목의 증명과 다르다."
   - ref: metamath-set-mm
-    loc: "set.mm:201020, coprimeprodsq; set.mm:201591, pythagtrip"
+    loc: "set.mm:201020, coprimeprodsq; set.mm:201591, pythagtrip; set.mm:421102, flt4lem4"
     checked: original
-    note: "coprimeprodsq 는 C² = AB 이고 세 수의 최대공약수가 1 이면 A = gcd(A, C)² 이라는 정리로, (1)에 해당하는 사실을 최대공약수로 준다. pythagtrip 은 서로소가 아닌 경우까지 포함하는 매개화이다."
+    note: "coprimeprodsq 는 C² = AB 이고 세 수의 최대공약수가 1 이면 A = gcd(A, C)² 이라는 정리로, (1)에 해당하는 사실을 최대공약수로 준다. flt4lem4 는 서로소인 두 자연수의 곱이 제곱수이면 두 수가 각각 최대공약수의 제곱이라는 정리로, (1)과 가정이 같다. pythagtrip 은 서로소가 아닌 경우까지 포함하는 매개화이다."
   - ref: judson-abstract-algebra
-    loc: "2.4 Exercises, 연습문제 19, p.25"
+    loc: "2.4 Exercises, 연습문제 19, 20, p.25"
     checked: original
-    note: "(1)은 출처의 연습문제 19(서로소인 자연수 x, y 의 곱 xy 가 제곱수이면 x 와 y 가 모두 제곱수이다)와 같은 진술이다."
+    note: "(1)은 출처의 연습문제 19(서로소인 자연수 x, y 의 곱 xy 가 제곱수이면 x 와 y 가 모두 제곱수이다)와 같은 진술이다. 연습문제 20 은 제곱수가 4k 나 4k + 1 꼴이라는 것이고, (2)의 증명에서 두 홀수의 제곱의 합이 제곱수가 아님을 보이는 데 쓰는 사실과 같다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

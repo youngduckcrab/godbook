@@ -11,9 +11,9 @@ summary: 유리함수체 위의 비튼 곡선의 점의 열에서 0번째 점의
 requires: [polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, factor-theorem-for-polynomials, irreducible-polynomial, divisibility-in-integral-domains, unique-factorization-of-polynomials, uniqueness-when-irreducibles-are-prime, product-over-a-finite-set-in-a-commutative-ring, squares-in-a-finite-field, elliptic-curve, cubic-multiple-root-criterion, addition-on-elliptic-curve, x-coordinates-of-sum-and-difference, point-count-by-quadratic-character, quadratic-twist-point-count, twisted-curve-over-rational-functions, degree-recurrence-of-manin]
 sources:
   - ref: ruiz-duarte-top-hasse-weil
-    loc: "1절 Manin's proof of the Hasse inequality for genus one, p.2; 3절의 Proposition 3.5 와 그 증명 (pp.7–8), Proposition 3.6 (p.8)"
+    loc: "1절 Manin's proof of the Hasse inequality for genus one, p.2; 3절의 Proposition 3.2 의 증명 (p.6), Proposition 3.5 와 그 증명 (pp.7–8), Proposition 3.6 (p.8)"
     checked: original
-    note: "1절은 d_n = n² + (q + 1 − #E(F_q))n + q 를 적지만 d_{−1} 의 값을 따로 계산하지 않는다. 종수 2 인 곡선에 대한 Proposition 3.5 가 δ_{−1} = #H(F_q) + q + 1 을, F_q 의 원소 α 마다 f(α) 가 0 이 아닌 제곱인 경우, 0 인 경우, 제곱이 아닌 경우로 나누어 x − α 가 약분되는 횟수(0번, 1번, 2번)를 세어 증명한다. 이 항목의 (4)와 증명은 그 세는 방법을 타원곡선에 쓴 것이다. Proposition 3.6 (p.8)의 δ₁ = 3(q + 1) − #H(F_q) 는 예시 '1번째 차수' 의 d₁ = 2q + 2 − N 에 해당하는 종수 2 의 식이고, 분자의 마지막 항의 부호만 바뀐다고 적는다."
+    note: "1절은 d_n = n² + (q + 1 − #E(F_q))n + q 를 적지만 d_{−1} 의 값을 따로 계산하지 않는다. 종수 2 인 곡선에 대한 Proposition 3.5 가 δ_{−1} = #H(F_q) + q + 1 을, F_q 의 원소 α 마다 f(α) 가 0 이 아닌 제곱인 경우, 0 인 경우, 제곱이 아닌 경우로 나누어 x − α 가 약분되는 횟수(0번, 1번, 2번)를 세어 증명한다. 이 항목의 (4)와 증명은 그 세는 방법을 타원곡선에 쓴 것이다. Proposition 3.6 (p.8)의 δ₁ = 3(q + 1) − #H(F_q) 는 예시 '1번째 차수' 의 d₁ = 2q + 2 − N 에 해당하는 종수 2 의 식이고, 분자의 마지막 항의 부호만 바뀐다고 적는다. 같은 예시가 쓰는, 곡선과 비튼 곡선의 점의 개수의 합이 2q + 2 라는 것은 종수 2 인 곡선에 대하여 p.6 에 있다. 출처는 f(α) = 0 일 때 약분이 한 번뿐임을 f 에 중근이 없다는 것에서 얻으며(p.8), 반례 '중근이 있는 삼차식에서 약분이 늘어나는 곳'은 그 가정이 없는 경우이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

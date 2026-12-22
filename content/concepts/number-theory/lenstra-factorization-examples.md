@@ -11,9 +11,9 @@ summary: 렌스트라의 타원곡선 소인수분해를 N = 35, 25, 5959 에 �
 requires: [prime-number, greatest-common-divisor, euclidean-algorithm, order-of-an-element, order-divides-group-order, division-theorem, congruence-modulo-n, inverse-modulo-n, integers-modulo-n, finite-integral-domain-is-a-field, factorial, points-of-an-elliptic-curve, addition-on-elliptic-curve, group-law-on-elliptic-curve, points-of-elliptic-curves-examples, double-and-add, elliptic-curve-arithmetic-modulo-n, lenstra-factorization]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.3.2 소절 Motivation for the Elliptic Curve Method (pp.132–133); 6.3.4 소절 Examples (p.134)"
+    loc: "6.3.2 소절 Motivation for the Elliptic Curve Method (pp.132–133); 6.3.4 소절 Examples 와 SAGE Example 6.3.11 (p.134); 6.6절 Exercises, 연습문제 6.3 (p.146)과 그 답 (p.153)"
     checked: original
-    note: "6.3.4 소절은 N = 5959 와 m = lcm(1, 2, …, 20) = 232792560 으로, a = 1201 에서는 2^i·P (i ∈ {4, 5, 6, 7, 8, 13, 21, 22, 23, 24, 26, 27}) 를 구해 더하는 동안 'during no step of this computation does a number not coprime to 5959 appear in any denominator' 라 하고, a = 389 에서는 P = (2051, 5273) 과 Q = (637, 1292) 를 더할 때 x₁ − x₂ = 1414 와 5959 의 최대공약수 101 을 얻는다고 적는다. 6.3.2 소절은 5959 = 59 · 101 을 든다. 이 항목의 (4)와 (5)는 같은 N, m, a 를 렌스트라의 타원곡선 소인수분해의 절차, 곧 높은 자리부터 하는 두 배와 더하기로 계산한 것이다. 거치는 배수가 출처와 달라서, (4)는 출처와 다른 점의 덧셈에서 같은 101 을 얻고, (5)는 출처가 약수를 얻지 못한 a = 1201 에서 27 배를 만드는 덧셈에서 59 를 얻는다."
+    note: "6.3.4 소절은 N = 5959 와 m = lcm(1, 2, …, 20) = 232792560 으로, a = 1201 에서는 2^i·P (i ∈ {4, 5, 6, 7, 8, 13, 21, 22, 23, 24, 26, 27}) 를 구해 더하는 동안 'during no step of this computation does a number not coprime to 5959 appear in any denominator' 라 하고, a = 389 에서는 P = (2051, 5273) 과 Q = (637, 1292) 를 더할 때 x₁ − x₂ = 1414 와 5959 의 최대공약수 101 을 얻는다고 적는다. 6.3.2 소절은 5959 = 59 · 101 을 든다. 이 항목의 (4)와 (5)는 같은 N, m, a 를 렌스트라의 타원곡선 소인수분해의 절차, 곧 높은 자리부터 하는 두 배와 더하기로 계산한 것이다. 거치는 배수가 출처와 달라서, (4)는 출처와 다른 점의 덧셈에서 같은 101 을 얻고, (5)는 출처가 약수를 얻지 못한 a = 1201 에서 27 배를 만드는 덧셈에서 59 를 얻는다. SAGE Example 6.3.11 도 B = 20 으로 5959 에서 101 을 얻는다. 예시 '법 35 에서 잡히는 소인수가 7 인 까닭'에 나오는 원소가 5 개인 체 위의 y² = x³ + x + 1 은 점 9개를 구하는 연습문제 6.3 의 곡선이고, 그 답은 이 군이 위수 9 인 순환군이라고 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

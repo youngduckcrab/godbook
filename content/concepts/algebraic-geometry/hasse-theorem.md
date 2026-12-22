@@ -11,9 +11,9 @@ summary: 원소가 q 개인 유한체 위의 타원곡선의 점의 개수 N 은
 requires: [order-of-a-finite-field, elliptic-curve, points-of-an-elliptic-curve, squares-in-a-finite-field, mathematical-induction, square-root-exists, point-count-by-quadratic-character, twisted-curve-over-rational-functions, degree-recurrence-of-manin, initial-degrees-of-manin]
 sources:
   - ref: ruiz-duarte-top-hasse-weil
-    loc: "1절 Theorem 1.1 (p.1)과 Manin's proof of the Hasse inequality for genus one, 식 (1) (p.2); 3절의 Corollary 3.18 과 그 증명 (pp.14–16)"
+    loc: "1절 Theorem 1.1 (p.1)과 Manin's proof of the Hasse inequality for genus one, 식 (1) (p.2); 3절의 Proposition 3.2 (pp.5–6), Corollary 3.18 과 그 증명 (pp.14–16)"
     checked: original
-    note: "Theorem 1.1 은 종수 g 인 곡선에 대한 부등식 |#C(F_q) − (q + 1)| ≤ 2g√q 이고 g = 1 이면 (3)이다. 이 글은 Theorem 1.1 을 증명 없이 옮겨 적는다. 식 (1)이 이 항목의 (1)에 해당한다. 출처는 이차식 d_n 이 0 이상이라는 것에서 곧바로 'the discriminant of this quadratic polynomial in n is non-positive' 라고 적는다. n 이 정수일 때만 0 이상임을 아는 데서 그 결론으로 가는 단계는 1절에 적혀 있지 않다. 종수 2 인 곡선의 Corollary 3.18 의 증명은 이 단계를 두 실근 사이에 정수가 없다는 것과 작은 경우의 나눔으로 다룬다. 이 항목은 n 의 값 하나와 q 가 홀수라는 것으로 다룬다. 같은 증명의 첫머리(p.15)는 Ψ_n 이 상수인 n 이 있으면 q = n² 이고 부등식의 등호가 성립한다고 적는데, (4)와 예시 'P_n 이 무한원점이 되는 경우' 는 그 타원곡선판에 해당한다."
+    note: "Theorem 1.1 은 종수 g 인 곡선에 대한 부등식 |#C(F_q) − (q + 1)| ≤ 2g√q 이고 g = 1 이면 (3)이다. 이 글은 Theorem 1.1 을 증명 없이 옮겨 적는다. 식 (1)이 이 항목의 (1)에 해당한다. 출처는 이차식 d_n 이 0 이상이라는 것에서 곧바로 'the discriminant of this quadratic polynomial in n is non-positive' 라고 적는다. n 이 정수일 때만 0 이상임을 아는 데서 그 결론으로 가는 단계는 1절에 적혀 있지 않다. 종수 2 인 곡선의 Corollary 3.18 의 증명은 이 단계를 두 실근 사이에 정수가 없다는 것과 작은 경우의 나눔으로 다룬다. 이 항목은 n 의 값 하나와 q 가 홀수라는 것으로 다룬다. 같은 증명의 첫머리(p.15)는 Ψ_n 이 상수인 n 이 있으면 q = n² 이고 부등식의 등호가 성립한다고 적는데, (4)와 예시 'P_n 이 무한원점이 되는 경우' 는 그 타원곡선판에 해당한다. 출처는 그 사실을 Proposition 3.2 로 증명한다. 반례 '정수에서만 0 이상인 이차식'은 p.15 가 다루는, 두 실근 사이에 정수가 없는 경우의 예이다."
   - ref: dalawat-congruent-numbers
     loc: "THEOREM 22 (H. Hasse, 1933) (p.16)"
     checked: original

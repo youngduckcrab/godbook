@@ -12,7 +12,7 @@ sources:
   - ref: stein-elementary-number-theory
     loc: "6.3.2 소절 Motivation for the Elliptic Curve Method (pp.132–133); 6.3.3 소절 Lenstra's Elliptic Curve Factorization Method, Algorithm 6.3.10 과 그 뒤의 문단 (pp.133–134); 6.3.4 소절 Examples (p.134); 6.3.5 소절 A Heuristic Explanation (p.135)"
     checked: original
-    note: "Algorithm 6.3.10 은 m = lcm(1, 2, …, B) 를 구하고, 4a³ + 27 이 법 N 의 가역원인 a 를 골라 P = (0, 1) 의 m 배를 'an elliptic curve analog of Algorithm 2.3.13' 으로 계산해 보며, 분모가 N 과 서로소가 아닌 단계에서 그 분모와 N 의 최대공약수 g 를 구해 'If g is a nontrivial divisor, output it' 하고, 모든 분모가 서로소이면 'Fail' 을 출력한다. 이 항목은 m 을 아무 자연수로 두고, 4a³ + 27 과 N 의 최대공약수를 1단계에서 보며, 배수는 두 배와 더하기로 계산한다. 출처의 Algorithm 2.3.13 (p.35)은 2^i 제곱을 차례로 구해 곱하는 절차여서 거치는 배수가 이 항목과 다르다. 6.3.5 소절은 소인수마다 법 p 로 옮긴 점이 O 가 되는 소수와 그렇지 않은 소수가 함께 있을 때 약수를 얻는다고 발견적으로 설명하고, 6.3.2 소절은 이 방법을 폴라드의 p − 1 방법과 견준다. (나)–(라)는 그 설명을 소인수마다 진술해 증명한 것이다. 출처는 N 이 6 과 서로소라고 가정하지 않는다."
+    note: "Algorithm 6.3.10 은 m = lcm(1, 2, …, B) 를 구하고, 4a³ + 27 이 법 N 의 가역원인 a 를 골라 P = (0, 1) 의 m 배를 'an elliptic curve analog of Algorithm 2.3.13' 으로 계산해 보며, 분모가 N 과 서로소가 아닌 단계에서 그 분모와 N 의 최대공약수 g 를 구해 'If g is a nontrivial divisor, output it' 하고, 모든 분모가 서로소이면 'Fail' 을 출력한다. 이 항목은 m 을 아무 자연수로 두고, 4a³ + 27 과 N 의 최대공약수를 2단계에서 보며, 배수는 두 배와 더하기로 계산한다. 출처의 Algorithm 2.3.13 (p.35)은 2^i 제곱을 차례로 구해 곱하는 절차여서 거치는 배수가 이 항목과 다르다. 6.3.5 소절은 소인수마다 법 p 로 옮긴 점이 O 가 되는 소수와 그렇지 않은 소수가 함께 있을 때 약수를 얻는다고 발견적으로 설명하고, 6.3.2 소절은 이 방법을 폴라드의 p − 1 방법과 견준다. (나)–(라)는 그 설명을 소인수마다 진술해 증명한 것이다. 한 곡선으로 실패하면 다른 곡선으로 다시 해 볼 수 있다는 직관의 말은 출처 p.133 에도 있다. 출처는 N 이 6 과 서로소라고 가정하지 않는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

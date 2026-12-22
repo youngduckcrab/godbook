@@ -11,9 +11,9 @@ summary: 원소가 q 개인 유한체 F 위의 타원곡선을 다항식 g = T³
 requires: [order-of-a-finite-field, polynomial-ring, degree-of-a-polynomial, field-of-fractions, ring-homomorphism, unique-factorization-of-polynomials, unique-factorization-domain, uniqueness-when-irreducibles-are-prime, divisibility-in-integral-domains, squares-in-a-finite-field, frobenius-map, elliptic-curve, points-of-an-elliptic-curve, group-law-on-elliptic-curve, x-coordinates-of-sum-and-difference, quadratic-twist-point-count]
 sources:
   - ref: ruiz-duarte-top-hasse-weil
-    loc: "1절 Manin's proof of the Hasse inequality for genus one, p.2"
+    loc: "1절 Manin's proof of the Hasse inequality for genus one, p.2; 3절의 Proposition 3.5 의 증명, pp.7–8"
     checked: original
-    note: "출처는 매닌의 논법을 타원곡선 E 의 자기준동형 ψ_n = φ + [n] 으로 요약한다(φ 는 q제곱 프로베니우스). ψ_n 의 x좌표를 서로소인 다항식의 비 u_{1,n}/u_{2,n} 으로 적고, ψ_n 의 차수 d_n 이 두 다항식의 차수 가운데 큰 것이라고 다른 문헌을 가리키며 적는다. 이 항목은 자기준동형 대신 유리함수체 위의 비튼 곡선의 점 P_n = P₀ + n · Q₀ 를 쓴다. P₀ 이 φ 에, Q₀ 이 항등사상에 해당하고, (4)의 차수가 d_n 에 해당한다. 비튼 곡선은 출처의 1절에 나오지 않는다."
+    note: "출처는 매닌의 논법을 타원곡선 E 의 자기준동형 ψ_n = φ + [n] 으로 요약한다(φ 는 q제곱 프로베니우스). ψ_n 의 x좌표를 서로소인 다항식의 비 u_{1,n}/u_{2,n} 으로 적고, ψ_n 의 차수 d_n 이 두 다항식의 차수 가운데 큰 것이라고 다른 문헌을 가리키며 적는다. 이 항목은 자기준동형 대신 유리함수체 위의 비튼 곡선의 점 P_n = P₀ + n · Q₀ 를 쓴다. P₀ 이 φ 에, Q₀ 이 항등사상에 해당하고, (4)의 차수가 d_n 에 해당한다. 출처는 ψ_n = 0 이면 d_n = 0 으로 두며, (4)의 (iii)이 그것에 해당한다. 비튼 곡선은 출처의 1절에 나오지 않는다. 예시 '원소가 5개인 체에서 P₋₁ 구하기'에서 약분되는 일차식을 삼차식의 값에 따라 세는 것은 종수 2 인 곡선에 대한 Proposition 3.5 의 증명과 같은 방법이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

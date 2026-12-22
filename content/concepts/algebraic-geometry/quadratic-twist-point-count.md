@@ -11,9 +11,9 @@ summary: 유한체 위의 타원곡선 y² = x³ + ax + b 와 0 이 아닌 d 에
 requires: [integral-domain, function, injective-surjective-bijective, inverse-function, bijective-iff-inverse-is-a-function, number-groups, sum-over-a-finite-set-in-an-abelian-group, field, ring-basic-properties, characteristic-of-a-ring, finite-products-in-a-commutative-ring, order-of-a-finite-field, finite-field-examples, elliptic-curve, points-of-an-elliptic-curve, squares-in-a-finite-field, points-of-elliptic-curves-examples, point-count-by-quadratic-character, elliptic-curves-with-q-plus-one-points]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.4.3 소절 The Elliptic Curve Discrete Logarithm Problem, Problem 6.4.3 뒤의 문단 (p.139)"
+    loc: "6.4.3 소절 The Elliptic Curve Discrete Logarithm Problem, Problem 6.4.3 뒤의 문단 (p.139); 6.6절 Exercises, 연습문제 6.3 (p.146)"
     checked: original
-    note: "p.139 는 x 마다 x³ + ax + b 가 제곱인지를 세어 #E(Z/pZ) 를 구하는 방법을 'The naive algorithm' 이라 부른다. 이 항목의 (2)는 그 셈에서 x 를 dx 로 바꾸면 각 항이 d 의 제곱 판정값만큼 부호가 바뀐다는 것을 적은 것이고, '비튼 곡선' 이라는 이름과 증명은 이 강의가 정한 것이다."
+    note: "p.139 는 x 마다 x³ + ax + b 가 제곱인지를 세어 #E(Z/pZ) 를 구하는 방법을 'The naive algorithm' 이라 부른다. 이 항목의 (2)는 그 셈에서 x 를 dx 로 바꾸면 각 항이 d 의 제곱 판정값만큼 부호가 바뀐다는 것을 적은 것이다. 출처의 이 문단은 비튼 곡선을 다루지 않는다. 예시 '원소가 5개인 체에서 2로 비튼 곡선'의 원래 곡선 y² = x³ + x + 1 은 연습문제 6.3 의 곡선이고, 확인 질문 '원소가 $7$개인 체에서 $(1, 1)$을 $3$으로 비튼 곡선은 무엇이고, 점은 몇 개입니까?'의 원래 곡선은 Problem 6.4.3 뒤의 예(점 5개)와 같다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

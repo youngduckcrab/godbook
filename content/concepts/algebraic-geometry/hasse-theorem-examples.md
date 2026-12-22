@@ -11,9 +11,9 @@ summary: 원소가 5개인 체에서는 하세 정리가 허락하는 점의 개
 requires: [prime-number, finite-integral-domain-is-a-field, elliptic-curve, addition-on-elliptic-curve, group-law-on-elliptic-curve, order-of-an-element, order-divides-group-order, cyclic-subgroup, squares-in-a-finite-field, finite-field-examples, point-count-by-quadratic-character, quadratic-twist-point-count, hasse-theorem]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.3.2 소절 Motivation for the Elliptic Curve Method (pp.132–133)"
+    loc: "6.3.2 소절 Motivation for the Elliptic Curve Method (pp.132–133); 6.6절 Exercises, 연습문제 6.3, 6.4 (p.146)"
     checked: original
-    note: "출처는 원소가 59 개인 체 위의 y² = x³ + x + 54 의 점의 군이 위수 57 인 순환군이라는 것을 점을 세어 알 수 있다고 적는다. (2)는 같은 곡선이고, 점을 모두 세는 대신 점 하나의 위수와 하세 정리로 개수를 정한다. 출처는 또 |s| < 2√p 인 값이 모두 어떤 곡선에서 나타난다고 증명 없이 적는다. (1)은 p = 5 인 경우를 표로 확인한 것이다."
+    note: "출처는 원소가 59 개인 체 위의 y² = x³ + x + 54 의 점의 군이 위수 57 인 순환군이라는 것을 점을 세어 알 수 있다고 적는다. (2)는 같은 곡선이고, 점을 모두 세는 대신 점 하나의 위수와 하세 정리로 개수를 정한다. 출처는 또 |s| < 2√p 인 값이 모두 어떤 곡선에서 나타난다고 증명 없이 적는다. (1)은 p = 5 인 경우를 표로 확인한 것이다. 그 표의 y² = x³ + x + 1(점 9개)과 y² = x³ + 1(점 6개)은 연습문제 6.3 과 6.4 에 있다. (2)의 증명에 나오는 범위 45 이상 75 이하는 출처가 59 + 1 ± s, s ≤ 15 로 적는 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

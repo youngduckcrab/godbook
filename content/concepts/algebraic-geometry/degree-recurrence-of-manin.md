@@ -11,9 +11,9 @@ summary: 유리함수체 위의 비튼 곡선에서 점 P_n 의 x좌표를 약�
 requires: [degree-of-a-polynomial, field-of-fractions, universal-property-of-field-of-fractions, unique-factorization-of-polynomials, uniqueness-when-irreducibles-are-prime, divisibility-in-integral-domains, elliptic-curve, points-of-an-elliptic-curve, doubling-formula, x-coordinates-of-sum-and-difference, twisted-curve-over-rational-functions]
 sources:
   - ref: ruiz-duarte-top-hasse-weil
-    loc: "1절 Manin's proof of the Hasse inequality for genus one, p.2"
+    loc: "1절 Manin's proof of the Hasse inequality for genus one, p.2; 3절의 Corollary 3.16, Theorem 3.17 과 그 증명, pp.13–14"
     checked: original
-    note: "출처는 등식 d_{n−1} + d_{n+1} = 2d_n + 2 를 'the basic identity' 라 부르고 증명은 다른 문헌([2, Lemma 8.5])을 가리킨다. 분자의 차수가 분모의 차수보다 크다는 것은 ψ_n(∞) = ∞ 에서 나온다고 한 문장으로 적는다. 이 항목의 증명은 자기준동형을 쓰지 않고 합과 차의 x좌표의 공식에서 두 사실을 함께 끌어낸다."
+    note: "출처는 등식 d_{n−1} + d_{n+1} = 2d_n + 2 를 'the basic identity' 라 부르고 증명은 다른 문헌([2, Lemma 8.5])을 가리킨다. 분자의 차수가 분모의 차수보다 크다는 것은 ψ_n(∞) = ∞ 에서 나온다고 한 문장으로 적는다. 이 항목의 증명은 자기준동형을 쓰지 않고 합과 차의 x좌표의 공식에서 두 사실을 함께 끌어낸다. 종수 2 인 곡선에서 (3)에 해당하는 등식은 Theorem 3.17 의 δ_{n−1} + δ_{n+1} = 2δ_n + 4 이고, 출처는 그것을 교차수로 증명한다. 그 증명은 Ψ_n 이 상수이면 δ_n = 0, δ_{n±1} = 2 임을 따로 확인하는데, 예시 '무한원점에서 한 걸음'의 첫 계산이 그 타원곡선판이다. 같은 예시의 차수 n² 은 Corollary 3.16 의 [n]*Θ ∼ n²Θ 와 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

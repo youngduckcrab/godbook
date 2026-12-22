@@ -10,9 +10,9 @@ summary: 군의 원소 P 와 자연수 k 에서 k 를 2로 거듭 나누어 이�
 requires: [group, number-groups, power-in-a-group, laws-of-exponents, division-theorem, strong-induction, mathematical-induction, well-ordering-principle, prime-number, prime-power-divisors, group-of-units-modulo-n, order-modulo-n]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "2.3.2절 How to Compute a^m (mod n), pp.34–36; Algorithm 2.3.11 (Write a Number in Binary), pp.34–35; Algorithm 2.3.13 (Compute Power), p.35; Example 2.3.14, pp.35–36"
+    loc: "2.3.2절 How to Compute a^m (mod n), pp.34–36; Algorithm 2.3.11 (Write a Number in Binary), pp.34–35; SAGE Example 2.3.12, p.35; Algorithm 2.3.13 (Compute Power), p.35; Example 2.3.14, pp.35–36"
     checked: original
-    note: "출처는 정수의 거듭제곱 a^m 을 법 n 으로 계산하는 절차로 쓴다. Algorithm 2.3.11 이 m 을 2로 거듭 나누어 이진 자리를 낮은 자리부터 구하고, Algorithm 2.3.13 이 a, a^2, a^4, … 을 거듭 제곱으로 구한 뒤 자리가 1인 것만 곱한다. 이 항목은 아무 군의 원소에 대하여 쓰고, 높은 자리부터 읽어 지금까지의 값을 두 배 하고 필요하면 P 를 더하는 순서로 한다. 그러면 거듭제곱의 목록을 따로 두지 않는다. 출처는 두 알고리즘에 증명을 붙이지 않고, 횟수에 관하여 'the number of operations needed grows with the number of binary digits of m' 이라고 적는다. 진술의 (가)–(마)와 그 증명은 이 항목이 쓴 것이다. 출처의 예는 7^91 을 법 100 으로 구하는 것이다."
+    note: "출처는 정수의 거듭제곱 a^m 을 법 n 으로 계산하는 절차로 쓴다. Algorithm 2.3.11 이 m 을 2로 거듭 나누어 이진 자리를 낮은 자리부터 구하고, Algorithm 2.3.13 이 a, a^2, a^4, … 을 거듭 제곱으로 구한 뒤 자리가 1인 것만 곱한다. 이 항목은 아무 군의 원소에 대하여 쓰고, 높은 자리부터 읽어 지금까지의 값을 두 배 하고 필요하면 P 를 더하는 순서로 한다. 그러면 거듭제곱의 목록을 따로 두지 않는다. 출처는 두 알고리즘에 증명을 붙이지 않고, 횟수에 관하여 'the number of operations needed grows with the number of binary digits of m' 이라고 적는다. (마)를 법 n 의 거듭제곱에 쓰면 출처의 두 알고리즘이 구하는 a^m 이 된다. 출처의 예는 7^91 을 법 100 으로 구하는 것이고, 예시 '$3^{50}$을 $101$로 나눈 나머지'가 같은 종류의 계산이다. 확인 질문 '$100 \\cdot P$를 이 절차로 구할 때 $Q$의 값과 덧셈의 횟수는 무엇입니까?'에 쓰는 100 의 이진 자리는 SAGE Example 2.3.12 에 있다."
   - ref: stein-elementary-number-theory
     loc: "6.3.3절 Algorithm 6.3.10 의 3단계, p.133; 6.3.4절 Examples, p.134"
     checked: original

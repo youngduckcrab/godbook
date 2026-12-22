@@ -11,9 +11,9 @@ summary: 원소가 q 개인 유한체 위의 타원곡선의 점의 개수는 q 
 requires: [function, injective-surjective-bijective, finite-set, number-of-elements-is-unique, disjoint-union-count, set-operations, number-groups, sum-over-a-finite-set-in-an-abelian-group, field, characteristic-of-a-ring, order-of-a-finite-field, elliptic-curve, points-of-an-elliptic-curve, squares-in-a-finite-field, points-of-elliptic-curves-examples]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.3.2 소절 Motivation for the Elliptic Curve Method (pp.132–133); 6.4.3 소절 The Elliptic Curve Discrete Logarithm Problem, Problem 6.4.3 뒤의 문단 (p.139)"
+    loc: "6.3.2 소절 Motivation for the Elliptic Curve Method (pp.132–133); 6.4.3 소절 The Elliptic Curve Discrete Logarithm Problem, Problem 6.4.3 뒤의 문단 (p.139); 6.6절 Exercises, 연습문제 6.3 (p.146)과 그 답 (p.153)"
     checked: original
-    note: "p.139 는 'The naive algorithm to compute #E(Z/pZ) is to try each value of x ∈ Z/pZ and count how often x³ +ax+b is a perfect square mod p' 라고 적는다. (1)은 이 세는 방법을 제곱 판정값의 합으로 적은 것이고, 이 항목은 원소가 p 개인 체 대신 표수가 2 도 3 도 아닌 유한체에서 다룬다. pp.132–133 은 #E(Z/pZ) = p + 1 ± s 이고 s < 2√p 라는 것을 [Sil86, §V.1] 을 가리키며 증명 없이 적는다. 이 항목의 (3)은 그보다 약한 범위이다."
+    note: "p.139 는 'The naive algorithm to compute #E(Z/pZ) is to try each value of x ∈ Z/pZ and count how often x³ +ax+b is a perfect square mod p' 라고 적는다. (1)은 이 세는 방법을 제곱 판정값의 합으로 적은 것이고, 이 항목은 원소가 p 개인 체 대신 표수가 2 도 3 도 아닌 유한체에서 다룬다. pp.132–133 은 #E(Z/pZ) = p + 1 ± s 이고 s < 2√p 라는 것을 [Sil86, §V.1] 을 가리키며 증명 없이 적는다. 이 항목의 (3)은 그보다 약한 범위이다. 예시 '원소가 5개인 체 위의 $y^2 = x^3 + x + 1$을 공식으로 세기'의 곡선은 점 9개를 모두 적으라는 연습문제 6.3 의 곡선과 같다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

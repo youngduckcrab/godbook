@@ -10,13 +10,13 @@ summary: 유한 아벨군 A 와 원소 B 를 함께 정해 둔 두 사람이 각
 requires: [group, number-groups, power-in-a-group, laws-of-exponents, order-of-an-element, double-and-add, discrete-logarithm-problem, group-of-units-modulo-n, integers-modulo-n, congruence-modulo-n, congruence-arithmetic, greatest-common-divisor]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "3.2절 The Diffie-Hellman Key Exchange, pp.51–52; 3.1절 Playing with Fire, pp.49–51; 3.2.3절 The Man in the Middle Attack, p.56; 3.5절 Exercise 3.4, pp.67–68, Exercise 3.5, p.68"
+    loc: "3.2절 The Diffie-Hellman Key Exchange, pp.51–52; 3.2.1절 The Discrete Log Problem, pp.52–53; 3.1절 Playing with Fire, pp.49–51; 3.2.3절 The Man in the Middle Attack, p.56; 3.5절 Exercise 3.4, pp.67–68, Exercise 3.5, p.68"
     checked: original
-    note: "출처는 소수 p 와 1 < g < p 인 수 g 를 정하고 g^n, g^m 을 법 p 로 주고받아 (g^n)^m ≡ (g^m)^n ≡ g^(nm) 을 함께 얻는 절차로 적는다. 이 항목은 같은 절차를 아무 유한 아벨군에서 덧셈 표기로 적는다. (가)는 출처의 6단계의 식이고, (나)는 출처 p.52 가 말로 적은 것(g 와 g^n 에서 n 을 구하면 공통의 키를 구한다)을 진술로 만든 것이다. 예시 '법 $59$의 단원군'은 출처의 p = 97 인 예, Exercise 3.4 와 같은 종류의 계산이다. 반례 '덧셈군 $(\\mathbb{Z}_{100}, +)$에서 주고받기'는 3.1절에서 출처가 틀린 절차로 소개하는 것(g^n 대신 ng 를 주고받는 것)과 같은 발상이고, 확인 질문 '법 $17$의 단원군에서 $B = [3]$이고 주고받은 값이 $[10]$과 $[13]$이라면, 공통값은 무엇입니까?'는 Exercise 3.5 와 같은 발상이다. 출처는 3.2.3절에서 제삼자가 메시지를 가로채 바꾸는 경우를 다룬다."
+    note: "출처는 소수 p 와 1 < g < p 인 수 g 를 정하고 g^n, g^m 을 법 p 로 주고받아 (g^n)^m ≡ (g^m)^n ≡ g^(nm) 을 함께 얻는 절차로 적는다. 이 항목은 같은 절차를 아무 유한 아벨군에서 덧셈 표기로 적는다. (가)는 출처의 6단계의 식이고, (나)는 출처 p.52 가 말로 적은 것(g 와 g^n 에서 n 을 구하면 공통의 키를 구한다)을 진술로 만든 것이다. p.53 도 이산로그 문제를 효율적으로 풀면 주고받는 메시지를 읽을 수 있다고 적는다. 예시 '법 $59$의 단원군'은 출처의 p = 97 인 예, Exercise 3.4 와 같은 종류의 계산이다. 반례 '덧셈군 $(\\mathbb{Z}_{100}, +)$에서 주고받기'는 3.1절에서 출처가 틀린 절차로 소개하는 것(g^n 대신 ng 를 주고받는 것)과 같은 발상이고, 확인 질문 '법 $17$의 단원군에서 $B = [3]$이고 주고받은 값이 $[10]$과 $[13]$이라면, 공통값은 무엇입니까?'는 Exercise 3.5 와 같은 발상이다. 출처는 3.2.3절에서 제삼자가 메시지를 가로채 바꾸는 경우를 다룬다."
   - ref: stein-elementary-number-theory
     loc: "6.4.1절 Elliptic Curve Analogs of Diffie-Hellman, pp.135–136"
     checked: original
-    note: "출처는 군을 소수 법의 타원곡선 위의 점들의 군으로 바꾸어 mP, nP 를 주고받는 같은 절차를 적는다."
+    note: "출처는 군을 소수 법의 타원곡선 위의 점들의 군으로 바꾸어 mP, nP 를 주고받는 같은 절차를 적고, 이산로그 문제를 풀지 않고는 nmP 를 구할 수 없을 것으로 짐작한다고 한다('Presumably, an adversary can not compute nmP without solving the discrete logarithm problem')."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
