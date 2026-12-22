@@ -13,7 +13,7 @@ sources:
   - ref: habring-convex-optimization
     loc: "2.2절 convex functions, Example 2.22 (p.26), Example 2.27 (p.28)"
     checked: original
-    note: "(1)은 Example 2.22 (ii), (2)의 (i)은 Example 2.22 (i)이고 출처는 두 함수가 볼록이라는 진술만 적는다. (3)의 함수는 Example 2.27 의 Least squares 에 1/2 배를 하지 않은 것이다. 출처는 이 목록에도 증명을 적지 않는다."
+    note: "(1)은 Example 2.22 (ii)이고, Example 2.27 의 Perspective of a function y·g(x/y) 에서 g 가 제곱인 경우이기도 하다. (2)의 (i)은 Example 2.22 (i)이고 출처는 두 함수가 볼록이라는 진술만 적는다. (3)의 함수는 Example 2.27 의 Least squares 에 1/2 배를 하지 않은 것이다. 출처는 이 목록에도 증명을 적지 않는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

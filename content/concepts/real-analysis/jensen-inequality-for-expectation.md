@@ -13,7 +13,7 @@ sources:
   - ref: mathlib4-convexity
     loc: "Mathlib/Analysis/Convex/Integral.lean:54 (Convex.integral_mem), 194 (ConvexOn.map_integral_le), 263 (StrictConvexOn.ae_eq_const_or_map_average_lt)"
     checked: original
-    note: "출처는 일반 확률측도와 바나흐 공간의 볼록집합에서 진술하고, 집합이 닫혀 있고 함수가 연속이며 합성한 함수까지 적분가능하다고 가정한다. 이 항목은 이산 확률공간과 구간으로 좁히는 대신 구간이 닫혔다거나 f 가 연속이라고 가정하지 않는다. (3)은 ConvexOn.map_integral_le, (4)는 StrictConvexOn.ae_eq_const_or_map_average_lt 와 견줄 수 있다."
+    note: "출처는 일반 확률측도(263 의 정리는 유한측도와 평균)와 바나흐 공간의 볼록집합에서 진술하고, 집합이 닫혀 있고 함수가 연속이며 합성한 함수까지 적분가능하다고 가정한다. 이 항목은 이산 확률공간과 구간으로 좁히는 대신 구간이 닫혔다거나 f 가 연속이라고 가정하지 않는다. (1)의 첫 문장은 Convex.integral_mem, (3)은 ConvexOn.map_integral_le, (4)는 StrictConvexOn.ae_eq_const_or_map_average_lt 와 견줄 수 있다."
   - ref: habring-convex-optimization
     loc: "2.2절 convex functions, Theorem 2.12 (Jensen) (p.21)"
     checked: original

@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, real-function-spac
 proof: full
 sources:
   - ref: von-stengel-zero-sum-lp-duality
-    loc: "4 The theorems of Gordan and Ville, 식 (20), (21), Proposition 4, p.9 (증명은 p.10 까지 이어진다)"
+    loc: "4 The theorems of Gordan and Ville, 식 (20), (21), Proposition 4, p.9 (증명은 p.10 까지 이어진다); 5 The theorems of Stiemke and Loomis, Proposition 5, pp.11–12"
     checked: original
-    note: "출처의 식 (20)이 (1), (21)이 (2)이다. Proposition 4 는 (20)과 (21)에서 서로를 얻는다. (20)에서 (21)은 여유 변수를 더해서, (21)에서 (20)은 등식을 두 부등식으로 써서 얻는다. 이 항목은 둘을 파르카스 보조정리에서 바로 얻는다. 0 이 아닌 해를 성분의 합이 1 이 되게 늘이거나 줄이는 것((3)의 (i))은 p.10 의 증명에 나온다('otherwise scale x so that x ∈ X')."
+    note: "출처의 식 (20)이 (1), (21)이 (2)이다. Proposition 4 는 (20)과 (21)에서 서로를 얻는다. (20)에서 (21)은 여유 변수를 더해서, (21)에서 (20)은 등식을 두 부등식으로 써서 얻는다. 이 항목은 둘을 파르카스 보조정리에서 바로 얻는다. 0 이 아닌 해를 성분의 합이 1 이 되게 늘이거나 줄이는 것((3)의 (i))은 p.10 의 증명에 나온다('otherwise scale x so that x ∈ X'). Proposition 5 는 슈팀케의 정리에서 (20)을 얻는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

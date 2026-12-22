@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, upper-bound-and-su
 proof: full
 sources:
   - ref: von-stengel-zero-sum-lp-duality
-    loc: "2 LP duality and the minimax theorem, Theorem 1 (LP duality), p.5; 3 The Lemma of Farkas and LP duality, Proposition 2, p.8"
+    loc: "2 LP duality and the minimax theorem, Theorem 1 (LP duality), p.5; 3 The Lemma of Farkas and LP duality, Proposition 2, p.8; 7 Proving Tucker’s Theorem from Gordan’s Theorem, Theorem 6, pp.15–17; 8 Extending Dantzig’s game, Theorem 7, pp.18–19"
     checked: original
-    note: "출처의 Theorem 1 은 대칭 꼴의 두 문제가 모두 가능하면 값이 같은 가능한 점 x, y 가 있다는 것이고, 이 항목의 (v)에서 (vi)이 나온다는 것이다. 출처의 Proposition 2 는 x 와 y 를 한꺼번에 미지수로 하는 일차부등식계 (16)에 파르카스 보조정리를 쓰고 t > 0 과 t = 0 으로 나눈다. 이 항목의 증명은 다르다. 최적값을 상한 β 로 먼저 정하고, y 는 따라 나오는 부등식의 정리로, x 는 x 만을 미지수로 하는 계에 파르카스 보조정리를 써서 따로 얻는다. 출처는 p.6 에서 이 정리가 general form 의 문제에도 성립한다고 말한다."
+    note: "출처의 Theorem 1 은 대칭 꼴의 두 문제가 모두 가능하면 값이 같은 가능한 점 x, y 가 있다는 것이고, 이 항목의 (v)에서 (vi)이 나온다는 것이다. 출처의 Proposition 2 는 x 와 y 를 한꺼번에 미지수로 하는 일차부등식계 (16)에 파르카스 보조정리를 쓰고 t > 0 과 t = 0 으로 나눈다. 이 항목의 증명은 다르다. 최적값을 상한 β 로 먼저 정하고, y 는 따라 나오는 부등식의 정리로, x 는 x 만을 미지수로 하는 계에 파르카스 보조정리를 써서 따로 얻는다. 출처는 p.6 에서 이 정리가 general form 의 문제에도 성립한다고 말한다. 출처는 이 정리를 다른 두 길로도 얻는다. 7절은 고르당 정리에서 터커의 정리를 거치고, 8절은 최소최대 정리를 쓴다."
   - ref: allamigeon-katz-convex-polyhedra
     loc: "2. Polyhedra, Linear Programming and Duality, Theorem 1 (Strong duality), p.4; 7. Outcome of the Effective Approach, strong_duality_primal_dual_feasible, p.16"
     checked: original

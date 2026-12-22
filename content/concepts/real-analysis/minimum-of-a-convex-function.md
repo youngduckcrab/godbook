@@ -13,7 +13,7 @@ sources:
   - ref: habring-convex-optimization
     loc: "2.2절 convex functions, Definition 2.14, Proposition 2.15 (p.22), Theorem 2.16 (p.23)"
     checked: original
-    note: "출처의 Definition 2.14 는 점 x* 를 최소라 부르고, 이 항목은 '점에서 최솟값을 갖는다'라고 적는다. (3)에서 편도함수가 모두 0 이면 최소라는 방향은 Proposition 2.15 이다. 출처의 진술에는 f 가 볼록이라는 말이 없지만, 증명은 'By the first-order characterization of convexity'로 시작해 볼록을 쓴다. 최소이면 기울기가 0 이라는 방향은 Theorem 2.16 이고, 출처는 x* 가 정의역의 내부에 있다고 가정한다. 이 항목은 정의역이 열린집합이라고 가정한다."
+    note: "출처의 Definition 2.14 는 점 x* 를 최소라 부르고, 이 항목은 점에서 최솟값을 갖는다고 적는다. (3)에서 편도함수가 모두 0 이면 최소라는 방향은 Proposition 2.15 이다. 출처의 진술에는 f 가 볼록이라는 말이 없지만, 증명은 'By the first-order characterization of convexity'로 시작해 볼록을 쓴다. 최소이면 기울기가 0 이라는 방향은 Theorem 2.16 이고, 출처는 x* 가 정의역의 내부에 있다고 가정한다. 이 항목은 정의역이 열린집합이라고 가정한다."
   - ref: mathlib4-convexity
     loc: "Mathlib/Analysis/Convex/Function.lean:870 (StrictConvexOn.eq_of_isMinOn); Mathlib/Analysis/Convex/Deriv.lean:695–711 (isMinOn_of_leftDeriv_nonpos_of_rightDeriv_nonneg 등)"
     checked: original

@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, real-order-axioms, order-properties-of-reals,
 proof: full
 sources:
   - ref: habring-convex-optimization
-    loc: "2.2절 convex functions, Theorem 2.12 (Jensen) (p.21)"
+    loc: "2.1절 convex sets, Lemma 2.2 (p.15); 2.2절 convex functions, Theorem 2.12 (Jensen) (p.21)"
     checked: original
-    note: "(2)는 Theorem 2.12 이다. 출처는 k ∈ ℕ 과 합이 1 이고 0 이상인 λ 로 적고, 이 부등식이 모든 k, λ, x_i 에서 성립하는 것과 볼록이 동치라고 진술하며 증명을 적지 않는다."
+    note: "(1)은 Lemma 2.2 의 한 방향이고 출처는 증명을 'Exercise.'라고만 적는다. (2)는 Theorem 2.12 이다. 출처는 k ∈ ℕ 과 합이 1 이고 0 이상인 λ 로 적고, 이 부등식이 모든 k, λ, x_i 에서 성립하는 것과 볼록이 동치라고 진술하며 증명을 적지 않는다."
   - ref: mathlib4-convexity
     loc: "Mathlib/Analysis/Convex/Jensen.lean:53–64 (ConvexOn.map_centerMass_le, ConvexOn.map_sum_le), 97 (StrictConvexOn.map_sum_lt), 164 (StrictConvexOn.map_sum_eq_iff_of_pos), 178 (StrictConvexOn.map_sum_eq_iff_of_nonneg), 289 (ConvexOn.le_sup_of_mem_convexHull)"
     checked: original

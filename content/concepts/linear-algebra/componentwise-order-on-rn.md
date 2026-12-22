@@ -10,11 +10,11 @@ summary: ℝⁿ 의 두 원소 x, y 에 대해 모든 성분에서 x_k ≤ y_k �
 requires: [real-number-arithmetic, real-order-axioms, order-properties-of-reals, absolute-value, real-function-space, finite-sum-of-vectors, sum-over-a-finite-set, standard-basis, matrix, matrix-vector-product, matrix-product, standard-inner-product, partial-order, stochastic-matrix, rn-identifications-and-concatenation]
 sources:
   - ref: nathanson-polytopes-farkas
-    loc: "1. Notation and definitions, p.1"
+    loc: "1. Notation, p.1"
     checked: original
     note: "출처는 두 열벡터 u, v 에 대해 모든 성분에서 u_i ≤ v_i 일 때 u ≤ v 로 쓰고, v ≥ 0 인 벡터를 nonnegative, v ≤ 0 인 벡터를 nonpositive 라 한다. 이 항목의 정의가 이것이다. 출처는 t ≥ 0 일 때 배수가 순서를 지킨다는 것((2)의 (ii)), u ≤ 0 이고 v ≥ 0 이면 두 벡터의 곱의 합이 0 이하라는 것((4)와 같은 계산), 모든 성분이 0 이하인 행렬 A 와 v ≥ 0 에서 Av ≤ 0 이라는 것((3)과 같은 계산)을 증명 없이 적는다."
   - ref: von-stengel-zero-sum-lp-duality
-    loc: "2 The minimax theorem and LP duality, p.4"
+    loc: "2 LP duality and the minimax theorem, p.4; 4 The theorems of Gordan and Ville, (20), (21), p.9"
     checked: original
     note: "출처는 x ≥ 0 과 같은 벡터나 행렬 사이의 부등식이 모든 성분 사이에서 성립하는 것이라고 약속한다('hold between all components'). 엄격한 부등식 < 도 식 (20), (21)(p.9)에서 모든 성분 사이의 것으로 쓴다."
 status: reviewed

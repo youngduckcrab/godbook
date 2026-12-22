@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "두 양수의 산술–기하 평균 부등식과 등호 조건을 증명하라는 문제로, (2)의 k = 2 인 경우이다. 출처는 제곱근으로 적는다."
   - ref: shifrin-differential-geometry
-    loc: "Appendix A.1 연습문제 2 (p.116)"
+    loc: "Appendix A.1 연습문제 2 (p.116); 1장 3절 등주 부등식의 증명 (p.31)"
     checked: original
-    note: "두 양수의 산술–기하 평균 부등식과 등호 조건을 코시–슈바르츠 부등식으로 한 줄에 증명하라는 문제이다."
+    note: "두 양수의 산술–기하 평균 부등식과 등호 조건을 코시–슈바르츠 부등식으로 한 줄에 증명하라는 문제이다. p.31 은 이 부등식과 등호 조건을 등주 부등식의 증명에 쓴다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

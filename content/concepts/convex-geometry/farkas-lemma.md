@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처의 Theorem 5 는 n × p 행렬 W 와 b ∈ ℝⁿ 에 대해 y ≥ 0 이고 Wy = b 인 y 가 있다는 것과, vᵗW 의 모든 성분이 0 이하이고 vᵗb > 0 인 v 가 있다는 것 가운데 정확히 하나가 성립한다는 것이다. v 의 부호를 바꾸면 이 항목의 (2)이다. 출처는 유한생성인 볼록 뿔이 {x : Ax ≤ 0} 의 꼴이라는 바일의 정리(Theorem 4)를 거쳐 증명하고, 바일의 정리를 다면체의 사영에 관한 Theorem 1(소거)로 증명한다. 이 항목은 소거에서 (1)을 바로 얻고 (3)을 거쳐 (2)를 얻는다. 출처 p.8 의 증명은 AW 의 모든 열이 0 이하라는 것에서 'the m × h matrix AW is nonnegative' 라고 적는데, 앞 문장과 그 뒤의 vᵗW ≤ 0 에 맞는 말은 nonpositive 이고 W 의 열의 개수는 p 이다."
   - ref: von-stengel-zero-sum-lp-duality
-    loc: "3 The Lemma of Farkas and LP duality, Proposition 1 과 증명, 식 (13)–(15), pp.7–8; 5 The theorems of Stiemke and Loomis, Lemma 1, 식 (22), p.10"
+    loc: "3 The Lemma of Farkas and LP duality, Proposition 1 과 증명, 식 (13)–(15), pp.7–8; 5 The theorems of Stiemke and Loomis, Lemma 1, 식 (22), p.10; 6 The minimax theorem and LP duality, Proposition 6–8, pp.14–15; 10 Minimally infeasible sets of inequalities, Theorem 10 과 (15)의 증명, pp.26–27"
     checked: original
-    note: "출처의 식 (15), (13), (14)가 차례로 이 항목의 (1), (2), (3)이고, Lemma 1 의 식 (22)가 (4)이다((22)는 조건을 yᵀb ≠ 0 으로 적는다. y 의 부호를 바꾸면 < 0 으로 할 수 있다). 출처의 Proposition 1 은 (13)–(15) 가운데 하나에서 나머지를 얻는 것을 보인다. (13)에서 (14)는 여유 변수를 더해서, (14)에서 (13)은 등식을 두 부등식으로 써서, (14)에서 (15)는 x 를 0 이상인 두 벡터의 차로 써서, (15)에서 (14)는 x ≥ 0 을 부등식으로 더해서 얻는다. 이 항목이 (2)와 (3)을 (1)에서 얻는 방법은 뒤의 것과 같은 종류이다. 'theorems of the alternative' 라는 말도 p.8 에 있다. (4)의 증명은 출처의 계수(rank)를 쓰는 증명과 다르다."
+    note: "출처의 식 (15), (13), (14)가 차례로 이 항목의 (1), (2), (3)이고, Lemma 1 의 식 (22)가 (4)이다((22)는 조건을 yᵀb ≠ 0 으로 적는다. y 의 부호를 바꾸면 < 0 으로 할 수 있다). 출처의 Proposition 1 은 (13)–(15) 가운데 하나에서 나머지를 얻는 것을 보인다. (13)에서 (14)는 여유 변수를 더해서, (14)에서 (13)은 등식을 두 부등식으로 써서, (14)에서 (15)는 x 를 0 이상인 두 벡터의 차로 써서, (15)에서 (14)는 x ≥ 0 을 부등식으로 더해서 얻는다. 이 항목이 (2)와 (3)을 (1)에서 얻는 방법은 뒤의 것과 같은 종류이다. 'theorems of the alternative' 라는 말도 p.8 에 있다. (4)의 증명은 출처의 계수(rank)를 쓰는 증명과 다르다. 출처 10절은 (15)를 다른 길로도 증명한다. 어느 부등식을 빼도 해가 생기는 불가능한 계에서는 부등식을 모두 등식으로 바꾼 계도 불가능하다는 것(Theorem 10)을 보이고 Lemma 1 을 쓴다. p.27 은 소거로 (15)를 얻는 길도 문장으로 설명하며, 이 항목의 증명이 소거의 길이다. Proposition 6–8 은 파르카스 보조정리와 터커의 보조정리가 서로에게서 나온다는 것이고, 이 항목은 터커의 보조정리를 다루지 않는다."
   - ref: gallier-convex-sets
-    loc: "3.1 Separation Theorems and Farkas Lemma, Proposition 3.12, p.31; Lemma 3.13, pp.31–32; Lemma 3.14, p.32"
+    loc: "3.1 Separation Theorems and Farkas Lemma, Lemma 3.11, pp.30–31; Proposition 3.12, p.31; Lemma 3.13, pp.31–32; Lemma 3.14, p.32; 4.4 Fourier-Motzkin Elimination and Cones, Lemma 4.24, pp.64–65"
     checked: original
-    note: "출처의 Lemma 3.13(Farkas Lemma, Version II)이 (2)와, Lemma 3.14(Version III)가 (1)과 같은 진술이다. 출처는 닫힌 볼록 뿔에 관한 분리 정리(Proposition 3.12)를 A 의 열들이 생성하는 볼록 뿔에 써서 Lemma 3.13 을 얻는다."
+    note: "출처의 Lemma 3.13(Farkas Lemma, Version II)이 (2)와, Lemma 3.14(Version III)가 (1)과 같은 진술이다. 출처는 닫힌 볼록 뿔에 관한 분리 정리(Proposition 3.12)를 A 의 열들이 생성하는 볼록 뿔에 써서 Lemma 3.13 을 얻고, 여유 변수를 더하고 부호 제한이 없는 변수를 0 이상인 두 변수의 차로 바꾸어 Lemma 3.14 를 얻는다. Lemma 3.11(Version I)은 해의 성분의 합이 1 이라는 조건을 더한 것이고, Lemma 4.24(Version IV)는 볼록 껍질과 볼록 뿔의 합에 관한 것이다. 이 항목은 둘을 싣지 않는다."
   - ref: kager-farkas-closed-cones
     loc: "Farkas' lemma, p.1; 증명, p.2"
     checked: original

@@ -13,11 +13,11 @@ sources:
   - ref: mathlib4-convexity
     loc: "Mathlib/Analysis/Convex/Slope.lean:28–38 (ConvexOn.slope_mono_adjacent), 51 (StrictConvexOn.slope_strict_mono_adjacent), 76–161 (역방향과 동치), 172–254 (secant_mono, secant_strict_mono); Mathlib/Analysis/Convex/Deriv.lean:368 (ConvexOn.slope_mono), 407 (bddAbove_slope_gt_of_mem_interior), 447 (hasDerivWithinAt_sSup_slope_of_mem_interior)"
     checked: original
-    note: "(1)의 (가)와 (라)의 동치는 convexOn_iff_slope_mono_adjacent, 순볼록의 경우는 strictConvexOn_iff_slope_strict_mono_adjacent 이다. (2)는 ConvexOn.secant_mono 와 ConvexOn.slope_mono, 순볼록의 경우는 StrictConvexOn.secant_strict_mono 이다. (3)의 증명에서 쓰는 '왼쪽 기울기의 상한'은 hasDerivWithinAt_sSup_slope_of_mem_interior 에 나온다. 그 보조정리는 이 상한이 왼쪽 미분계수라는 것을 말하고, 이 항목은 한쪽 미분계수를 쓰지 않고 상한이 받침 직선의 기울기가 된다는 것만 보인다."
+    note: "(1)의 (가)와 (라)의 동치는 convexOn_iff_slope_mono_adjacent, 순볼록의 경우는 strictConvexOn_iff_slope_strict_mono_adjacent 이다. (2)는 ConvexOn.secant_mono 와 ConvexOn.slope_mono, 순볼록의 경우는 StrictConvexOn.secant_strict_mono 이다. (3)의 증명에서 쓰는, c 의 왼쪽 점에서 잰 기울기의 상한은 hasDerivWithinAt_sSup_slope_of_mem_interior 에 나온다. 그 보조정리는 이 상한이 왼쪽 미분계수라는 것을 말하고, 이 항목은 한쪽 미분계수를 쓰지 않고 상한이 받침 직선의 기울기가 된다는 것만 보인다."
   - ref: habring-convex-optimization
-    loc: "3장 Subgradients, Definition 3.3, Example 3.4 의 (i) (p.31), Theorem 3.8 (p.33)"
+    loc: "3장 Subgradients, Definition 3.3, Example 3.4 의 (i) (p.31), Example 3.6 의 (ii) (p.32), Theorem 3.8 (p.33; 증명은 pp.35–36)"
     checked: original
-    note: "(3)의 받침 직선의 기울기 m 은 Definition 3.3 의 subgradient 에 해당하고, (3)의 첫 부분은 Theorem 3.8(정의역의 내부의 점에서 subdifferential 이 공집합이 아니다)의 한 변수의 경우이다. 출처는 받침 초평면 정리로 증명하고, 이 항목은 기울기의 상한으로 증명한다. 예시 '받침 직선이 여러 개인 점'은 Example 3.4 의 (i)에서 노름이 한 변수의 절댓값인 경우이다."
+    note: "(3)의 받침 직선의 기울기 m 은 Definition 3.3 의 subgradient 에 해당하고, (3)의 첫 부분은 Theorem 3.8(정의역의 내부의 점에서 subdifferential 이 공집합이 아니다)의 한 변수의 경우이다. 출처는 받침 초평면 정리로 증명하고, 이 항목은 기울기의 상한으로 증명한다. 예시 '받침 직선이 여러 개인 점'은 Example 3.6 의 (ii)와 같은 예이다. 거기서 |x| 의 0 에서의 subdifferential 이 [−1, 1] 이라고 적는다. Example 3.4 의 (i)은 일반 노름의 0 에서의 subdifferential 을 적은 것이다."
   - ref: lebl-basic-analysis
     loc: "3.2절 연습문제 3.2.19 (p.129)"
     checked: original

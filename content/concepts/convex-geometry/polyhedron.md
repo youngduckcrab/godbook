@@ -10,13 +10,13 @@ summary: 다면체는 m × n 행렬 A 와 b ∈ ℝᵐ 로 {x ∈ ℝⁿ | Ax �
 requires: [finite-set, mathematical-induction, family-of-sets, real-number-arithmetic, order-properties-of-reals, real-function-space, finite-sum-of-vectors, standard-basis, linear-map, matrix, matrix-vector-product, matrix-product, transpose, matrix-of-a-linear-map, system-of-linear-equations, standard-inner-product, rn-identifications-and-concatenation, componentwise-order-on-rn, open-set-in-metric-space, topological-space, topology-examples, continuous-map, closed-set, absolute-value, euclidean-metric-on-rn, continuity-of-maps-into-rn, convex-set]
 sources:
   - ref: nathanson-polytopes-farkas
-    loc: "2. Polyhedra, p.2; 4. Convex cones, Theorem 4 의 증명, p.7; 6. Structure of polyhedra, p.11"
+    loc: "2. Convex sets and polyhedra, p.2; 4. Convex cones, Theorem 4 의 증명, p.7; 6. Structure of polyhedra, pp.11–12"
     checked: original
-    note: "출처는 a ∈ ℝⁿ 과 실수 b 로 {x : aᵗx ≤ b} 를 반공간이라 하고(a = 0 도 허락해 이때는 공집합이거나 ℝⁿ 이다), 다면체를 유한 개의 반공간의 교집합으로 정의한 뒤 {x : Ax ≤ b} 로 적는다. 행마다의 조건으로 읽는 (2)의 (i)이 두 말을 잇는다. 6절 첫머리(p.11)는 부등식 세 개로 정한 삼각형을 유한 개의 점의 볼록 껍질로도 적는 예를 든다. 예시 '평면의 삼각형과 그것을 정하는 두 행렬'도 삼각형이지만 부등식이 다르다. ≥ 와 = 로 된 조건을 ≤ 로 바꾸어 적는 것((2)의 (iii))과 다면체가 볼록이라는 것((5)의 앞부분)도 이 절에 있다. p.7 의 증명은 Wy = x, y ≥ 0 이라는 조건을 −I, W, −W 와 0, −I, I 를 놓은 블록 행렬 하나로 모아 적는다. (1)의 쌓은 행렬이 그 표기를 정의한 것이다."
+    note: "출처는 a ∈ ℝⁿ 과 실수 b 로 {x : aᵗx ≤ b} 를 반공간이라 하고(a = 0 도 허락해 이때는 공집합이거나 ℝⁿ 이다), 다면체를 유한 개의 반공간의 교집합으로 정의한 뒤 {x : Ax ≤ b} 로 적는다. 행마다의 조건으로 읽는 (2)의 (i)이 두 말을 잇는다. 6절 첫머리(p.11)는 세 점 (0, 0), (2, 0), (0, 2) 의 볼록 껍질인 삼각형을 부등식 0 ≤ x₁ ≤ 2, 0 ≤ x₂ ≤ 2 − x₁ 로도 적는다. 예시 '평면의 삼각형과 그것을 정하는 두 행렬'도 좌표축에 두 변이 놓인 삼각형이지만 꼭짓점이 다르다. p.12 의 다면체 P₂ 는 조건 −4 ≤ x₁ − x₂ ≤ 4 를 갖고 벡터 (1, 1) 이 생성하는 볼록 뿔과 유계인 집합의 합으로 적힌다. 예시 '유계가 아닌 다면체에서 끝없이 갈 수 있는 방향'의 띠도 x₁ − x₂ 를 위아래로 묶고 (1, 1) 방향으로 끝없이 간다. ≥ 와 = 로 된 조건을 ≤ 로 바꾸어 적는 것((2)의 (iii))과 다면체가 볼록이라는 것((5)의 앞부분)도 이 절에 있다. p.7 의 증명은 Wy = x, y ≥ 0 이라는 조건을 −I, W, −W 와 0, −I, I 를 놓은 블록 행렬 하나로 모아 적는다. (1)의 쌓은 행렬이 그 표기를 정의한 것이다."
   - ref: gallier-convex-sets
-    loc: "4.1 Polyhedra, H-Polytopes and V-Polytopes, Definition 4.1, p.41"
+    loc: "4.1 Polyhedra, H-Polytopes and V-Polytopes, Definition 4.1, p.41; p.42"
     checked: original
-    note: "출처는 아핀공간에서 유한 개의 닫힌 반공간의 교집합을 H-polyhedron 이라 부른다. 이 항목은 V-polyhedron 이나 polytope 에 해당하는 낱말을 정의하지 않는다."
+    note: "출처는 아핀공간에서 유한 개의 닫힌 반공간의 교집합을 H-polyhedron 이라 부르고, p.42 에서 다면체가 볼록이고 닫혀 있다고 적는다((5)). 이 항목은 V-polyhedron 이나 polytope 에 해당하는 낱말을 정의하지 않는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

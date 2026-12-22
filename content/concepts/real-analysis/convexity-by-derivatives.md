@@ -13,7 +13,7 @@ sources:
   - ref: habring-convex-optimization
     loc: "2.2절 convex functions, Theorem 2.13 (pp.21–22), Theorem 2.17 (pp.23–24), Theorem 2.18 (pp.24–25), Example 2.27 (pp.28–29)"
     checked: original
-    note: "출처는 볼록집합 C ⊆ ℝ^d 위의 연속미분가능한 함수에 대해 진술하고, 이 항목은 그 한 변수의 경우를 미분가능만 가정하고 다룬다. (2)의 (가)와 (다)는 Theorem 2.13, (가)와 (나)는 Theorem 2.17 의 d = 1 인 경우이다. 출처는 Theorem 2.17 의 기울기가 단조이면 볼록이라는 방향을 적분으로 증명하고, 이 항목은 평균값 정리로 증명한다. (4)의 첫 문장은 Theorem 2.18 의 (i)이다. 출처의 Theorem 2.18 의 (ii)는 순볼록과 이계도함수가 양의 정부호라는 것을 동치로 적고 증명은 첫 진술만 한다. 두 조건은 동치가 아니며, 반례 '이계도함수가 한 점에서 $0$인 순볼록함수'의 x⁴ 이 어긋나는 예이다. (5)의 exp 와 거듭제곱, 로그는 Example 2.27 에 있다. 확인 질문 '$x \\ln x$는 $\\mathbb{R}_{>0}$에서 볼록인가?'의 함수도 그 예의 목록에 있다."
+    note: "출처는 볼록집합 C ⊆ ℝ^d 위의 연속미분가능한 함수에 대해 진술하고, 이 항목은 그 한 변수의 경우를 미분가능만 가정하고 다룬다. (2)의 (가)와 (다)는 Theorem 2.13, (가)와 (나)는 Theorem 2.17 의 d = 1 인 경우이다. Theorem 2.17 바로 앞(p.23)에 한 변수에서 미분가능한 함수의 볼록이 도함수의 단조성으로 정해진다는 문장이 있다. 출처는 Theorem 2.17 의 기울기가 단조이면 볼록이라는 방향을 적분으로 증명하고, 이 항목은 평균값 정리로 증명한다. (4)의 첫 문장은 Theorem 2.18 의 (i)이다. 출처의 Theorem 2.18 의 (ii)는 순볼록과 이계도함수가 양의 정부호라는 것을 동치로 적고 증명은 첫 진술만 한다. 두 조건은 동치가 아니며, 반례 '이계도함수가 한 점에서 $0$인 순볼록함수'의 x⁴ 이 어긋나는 예이다. (5)의 exp 와 거듭제곱, 로그는 Example 2.27 에 있다. 확인 질문 '$x \\ln x$는 $\\mathbb{R}_{>0}$에서 볼록인가?'의 함수도 그 예의 목록에 있다."
   - ref: mathlib4-convexity
     loc: "Mathlib/Analysis/Convex/Deriv.lean:36 (MonotoneOn.convexOn_of_deriv), 157 (StrictMonoOn.strictConvexOn_of_deriv), 215 (convexOn_of_deriv2_nonneg), 267 (strictConvexOn_of_deriv2_pos), 584–607 (도함수는 오른쪽 기울기 이하), 678 (monotoneOn_derivWithin)"
     checked: original

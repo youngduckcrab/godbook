@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, upper-bound-and-su
 proof: full
 sources:
   - ref: von-stengel-zero-sum-lp-duality
-    loc: "3 The Lemma of Farkas and LP duality, Proposition 3, pp.8–9"
+    loc: "3 The Lemma of Farkas and LP duality, Proposition 3, pp.8–9; 8 Extending Dantzig’s game, Theorem 7 의 (b)와 그 설명, pp.18–19"
     checked: original
-    note: "출처의 Proposition 3 의 둘째 문장은 대칭 꼴에서 주어진 문제가 불가능하고 쌍대 문제가 가능하면 쌍대 문제가 유계가 아니라는 것이고, 증명은 파르카스 보조정리의 증거를 쌍대 문제의 가능한 점에 배수로 더하는 것이다(p.9). (3)의 (ii)와 (1)의 (다)가 이것이다."
+    note: "출처의 Proposition 3 의 둘째 문장은 대칭 꼴에서 주어진 문제가 불가능하고 쌍대 문제가 가능하면 쌍대 문제가 유계가 아니라는 것이고, 증명은 파르카스 보조정리의 증거를 쌍대 문제의 가능한 점에 배수로 더하는 것이다(p.9). (3)의 (ii)와 (1)의 (다)가 이것이다. Theorem 7 의 (b)는 (1), (2) 가운데 하나라도 불가능하면 Ax ≤ 0, x ≥ 0, Aᵀy ≥ 0, y ≥ 0, bᵀy − cᵀx < 0 인 x, y 가 나온다는 것이다. p.19 는 이때 cᵀx > 0 이거나 bᵀy < 0 이고, 한쪽 문제가 가능하면 그 문제가 유계가 아니라고 적는다. (2)의 (ii)의 두 증거를 한 부등식에 모은 꼴이다."
   - ref: allamigeon-katz-convex-polyhedra
     loc: "2. Polyhedra, Linear Programming and Duality, Theorem 1 과 그 아래 문단, 각주 3, p.4; 7. Outcome of the Effective Approach, strong_duality_primal_feasible_dual_infeasible 와 strong_duality_primal_infeasible_dual_feasible, p.16"
     checked: original
