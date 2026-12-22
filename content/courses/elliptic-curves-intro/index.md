@@ -5,10 +5,9 @@ summary: 방정식 y² = x³ + ax + b 의 해에 무한원점을 더한 집합�
 level: undergrad
 order: 34
 track: 대수
-requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, ring-theory-2, modules-over-euclidean-domains, groebner-bases, lebesgue-integration, representation-theory-of-finite-groups, field-theory-2, combinatorics-and-graphs, analytic-number-theory-intro, linear-algebra-4]
-status: in-progress
-planned_units:
-  - 유리 2-꼬임이 모두 있는 곡선의 모델 정리
+requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, linear-algebra, analysis-intro, riemann-integral, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, ring-theory-2, modules-over-euclidean-domains, groebner-bases, lebesgue-integration, representation-theory-of-finite-groups, field-theory-2, combinatorics-and-graphs, analytic-number-theory-intro, linear-algebra-4]
+status: complete
+planned_units: []
 ---
 
 방정식 $y^2 = x^3 + ax + b$의 해 $(x, y)$를 하나 또는 둘 알면, 그 점들을 지나거나 그 점에서 접하는 직선이 곡선과 다시 만나는 점에서 또 다른 해를 얻을 때가 많습니다. 이 작도를 조금 고치면 해의 집합에 덧셈이 생기고, 놀랍게도 그 덧셈은 군의 법칙을 모두 만족합니다. 타원곡선은 이렇게 방정식의 해를 군으로 다룰 수 있게 해 주는 곡선이고, 유한체 위에서는 암호와 소인수분해에, 유리수 위에서는 합동수처럼 오래된 문제에 쓰입니다.
