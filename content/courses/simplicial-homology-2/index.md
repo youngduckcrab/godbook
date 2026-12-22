@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, complex-numbers, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, complex-linear-algebra, metric-spaces-and-completeness, multivariable-analysis, riemann-integral, combinatorics-and-graphs, modules-over-euclidean-domains, representation-theory-of-finite-groups, homotopy-and-fundamental-group, differential-geometry-of-curves, simplicial-homology]
 status: in-progress
 planned_units:
-  - 메시와 반복 세분
   - 세분과 호몰로지
   - 단체 근사
   - 연속함수가 유도하는 준동형
