@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처는 단체 근사 정리의 증명 안에서, 덮개의 르베그 수가 ε 이고 세분의 단체의 지름의 최댓값이 ε/2 보다 작으면 열린 별의 지름이 ε 보다 작고 따라서 덮개의 한 원소에 포함된다고 말한다. (1)과 (2)가 이것을 따로 진술한 것이다. 출처의 르베그 보조정리의 증명은 자연수 m 마다 지름이 1/m 이하인 집합과 그 점을 고르고 수렴하는 부분수열로 옮겨 간다. 이 항목은 르베그 수 보조정리를 인용하고 점의 열을 고르지 않는다. p. 15 는 닫힌 무게중심 별(barycentric star)의 지름이 단체의 지름의 최댓값의 두 배보다 작다고 적는다."
   - ref: blumberg-mandell-quantitative-homotopy
-    loc: "4절 Review of Simplicial Approximation, Theorem 4.5 와 그 증명, p.7; 8절 The Proof of Lemma 7.6, p.15"
+    loc: "4절 Review of Simplicial Approximation, 르베그 수의 정의, pp.6–7; Theorem 4.5 와 그 증명, p.7; 8절 The Proof of Lemma 7.6, p.15"
     checked: original
     note: "Theorem 4.5 의 증명은 X′ 의 꼭짓점 v 의 별 St(v) 의 지름이 2 Mesh(X′) 이하라는 한 문장이다. (1)이 이것이다. 정리의 가정 Mesh(X′) < λ/2 도 (2)의 증명의 조건과 같다. 출처의 르베그 수는 지름이 ε 이하인 집합이 덮개의 한 원소에 든다는 수이고, 이 항목이 쓰는 르베그 수는 반지름이 δ 인 열린 공으로 정한 것이다. 8절은 |X| × |Z| 에 두 거리의 최댓값인 거리를 주고 그 열린 덮개의 르베그 수를 잡아 두 쪽을 모두 세분한다. (3)은 |Z| 자리에 [0, 1] 을 두고 세분 대신 k 등분을 쓴 것이다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.7 Barycentric Subdivision 소절, Theorem 4.1.21 과 그 앞의 문장, p.65"
+    loc: "4.1.6 Topological Invariance 소절, Theorem 4.1.21 과 그 앞의 문장, p.65"
     checked: original
     note: "출처는 단체 근사를 찾는 생각을, 꼭짓점의 별마다 L 의 꼭짓점 w 의 h⁻¹(St(w)) 가운데 하나에 들 때까지 K 를 세분하는 것이라고 적는다. (2)를 덮개 {h⁻¹(St(w))} 에 쓴 것이 이것이다. 증명은 적지 않는다."
 status: reviewed

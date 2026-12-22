@@ -10,7 +10,7 @@ summary: 단체 복합체 K 의 단체마다 그 번호를 꼭짓점으로 두�
 requires: [set, subset, set-operations, power-set, function, injective-surjective-bijective, image-and-preimage, finite-set, number-of-elements-is-unique, subset-of-finite-set, image-of-finite-set, prime-number, well-ordering-principle, mathematical-induction, maximum-of-finite-set, increasing-listing-of-finite-set, factorial, number-of-injections, abstract-simplicial-complex, simplicial-complex-examples, simplicial-map, ordered-simplex-symbol, code-of-a-finite-set-of-integers]
 sources:
   - ref: blumberg-mandell-quantitative-homotopy
-    loc: "3절, Example 3.5, p.5"
+    loc: "3절 Review of Subdivision, Example 3.5, p.5"
     checked: original
     note: "출처는 X = (V, S)의 단체 σ = {v₀, …, vₙ}마다 무게중심 b_σ = (v₀ + ⋯ + vₙ)/(n + 1) ∈ ℝ^V 를 두고, 무게중심 전체를 꼭짓점 집합 V′으로, σ₀ ⊂ ⋯ ⊂ σₙ 인 무게중심의 집합 {b_{σ₀}, …, b_{σₙ}} 전체를 S′으로 하는 X′ = (V′, S′)을 'the barycentric subdivision' 이라 부른다. 이 항목은 꼭짓점 b_σ 자리에 정수 c(σ)를 둔 것이고, 열의 이웃한 두 단체가 서로 다르다는 조건을 정의에 적었다."
   - ref: mishra-subdivision
@@ -18,7 +18,7 @@ sources:
     checked: original
     note: "Definition 3.2 는 0-뼈대에서 시작해 (p + 1)-단체마다 그 무게중심에서 이미 세분한 둘레 위로 뿔을 붙이는 귀납으로 세분을 정의하고 Bsd(K)로 쓴다. Lemma 3.3 은 그것이 이 항목의 꼴, 곧 단체의 열마다 무게중심들이 이루는 단체 전체와 같다고 증명 없이 진술한다. Lemma 3.3 은 단체를 큰 것부터 적으며, 인쇄된 식 'b_{σ₁} b_{σ₂} ⋯ b_{σ₂}, where σ₁ > σ₂ ⋯ > σₙ' 의 마지막 첨자는 뒤의 조건의 σₙ 과 맞지 않는다. 기호도 Definition 3.2 의 Bsd 와 달리 Sd 로 적혀 있다. 이 항목은 작은 것부터 적는다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1절 Simplicial Homology, Definition 4.1.25 뒤 두 문단과 Figure 4.1.7, pp.64–65"
+    loc: "4.1.6 Topological Invariance 소절, Definition 4.1.25 뒤 두 문단과 Figure 4.1.7, pp.64–65"
     checked: original
     note: "출처도 뼈대의 차원에 대한 귀납으로 sd(K)를 만들고 'the first barycentric subdivision of K' 라 부르며, 원래의 꼭짓점을 sd(K)에 그대로 넣는다. 이 항목에서는 K 의 꼭짓점 v 자리에 정수 c({v})가 온다."
 status: reviewed

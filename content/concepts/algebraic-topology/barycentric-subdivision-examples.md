@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처는 삼각형 [v₀ v₁ v₂]의 꼭짓점 v₀ 에 변 [v₀ w]를 단 복합체를 한 번과 두 번 세분하고, 한 번 세분하면 변마다 두 변, 삼각형이 여섯 2-단체가 되며 두 번 세분하면 삼각형 쪽이 36개의 삼각형, 단 변 쪽이 네 변이 된다고 적는다. (2)의 (i)의 여섯 2-단체는 Step 3 이 적는 여섯 2-단체와 같은 꼴이다. (3)은 같은 꼴의 복합체를 정수 꼭짓점 0, 1, 2, 3 으로 두고 한 번 세분한 단체를 센 것이고, 예시 '두 번 세분한 단체의 개수'도 같은 복합체이다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1절 Simplicial Homology, Figure 4.1.7, p.65"
+    loc: "4.1.6 Topological Invariance 소절, Figure 4.1.7, p.65"
     checked: original
     note: "출처의 그림도 삼각형의 한 꼭짓점에 변을 하나 단 복합체 K 와 그 첫째, 둘째 세분을 보인다. (3)과 같은 꼴이다."
   - ref: blumberg-mandell-quantitative-homotopy
-    loc: "3절, Example 3.5, p.5"
+    loc: "3절 Review of Subdivision, Example 3.5, p.5"
     checked: original
     note: "무게중심 세분의 정의에만 쓴다."
 status: reviewed

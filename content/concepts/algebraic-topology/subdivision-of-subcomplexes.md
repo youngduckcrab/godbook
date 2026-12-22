@@ -11,9 +11,9 @@ summary: L 이 단체 복합체 K 의 부분 복합체이면 Sd L 은 Sd K 의 �
 requires: [set, subset, set-operations, power-set, finite-set, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, cone-is-acyclic, code-of-a-finite-set-of-integers, barycentric-subdivision]
 sources:
   - ref: mishra-subdivision
-    loc: "3절 Barycentric subdivision of complex, Definition 3.2, p.10; Example 3.3, pp.10–11"
+    loc: "2절 Subdivision of complex, Definition 2.4, Example 2.2, p.4; Algorithm 1, pp.7–8; 3절 Barycentric subdivision of complex, Definition 3.2, p.10; Example 3.3, pp.10–11"
     checked: original
-    note: "출처는 (p + 1)-단체 σ 마다 무게중심 b_σ 에서 세분한 둘레 L_σ 위로 붙인 뿔 b_σ ∗ L_σ 를 더해 가며 세분을 정의한다. 이 항목의 (4)는 깃발로 정의한 세분에서 같은 뿔 꼴을 증명한 것이다. 출처의 L_σ 는 이미 세분한 복합체를 둘레 Bd(σ)로 제한한 것이고, 이 항목의 L_σ 는 세분하기 전의 진부분집합 전체이다. Example 3.3 의 Step 3 은 삼각형 하나에서 여섯 2-단체를 이 뿔로 적는다. 예시 '변의 세분을 뿔로 보기'는 Step 2 의, 변을 가운데 점으로 두 변으로 나누는 것과 같은 그림이다."
+    note: "출처는 (p + 1)-단체 σ 마다 무게중심 b_σ 에서 세분한 둘레 L_σ 위로 붙인 뿔 b_σ ∗ L_σ 를 더해 가며 세분을 정의한다. 이 항목의 (4)는 깃발로 정의한 세분에서 같은 뿔 꼴을 증명한 것이다. 출처의 L_σ 는 이미 세분한 복합체를 둘레 Bd(σ)로 제한한 것이고, 이 항목의 L_σ 는 세분하기 전의 진부분집합 전체이다. Example 3.3 의 Step 3 은 삼각형 하나에서 여섯 2-단체를 이 뿔로 적는다. 예시 '변의 세분을 뿔로 보기'는 Step 2 의, 변을 가운데 점으로 두 변으로 나누는 것과 같은 그림이다. Algorithm 1 은 무게중심 자리에 단체 내부의 아무 점 w_σ 를 두고 같은 뿔로 세분을 만든다. Definition 2.4 는 K 의 세분 K′ 의 단체 가운데 부분 복합체 K₀ 의 |K₀| 에 포함되는 것 전체를 K′ 이 유도하는 K₀ 의 세분이라 한다. 무게중심 세분에서 Sd L 이 Sd K 의 부분 복합체라는 (1)이 이것에 해당하고, 이 항목은 |K₀| 에 포함된다는 조건 대신 꼭대기 단체가 L 에 든다는 조건으로 판정한다. Example 2.2 는 변 위의 한 점으로 삼각형을 둘로 나눈 세분이 그 변에 유도하는 세분을 적는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

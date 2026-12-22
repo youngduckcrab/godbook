@@ -10,11 +10,11 @@ summary: 단체 복합체 K 의 단체 하나를, 그 단체를 무게중심 세
 requires: [function, set-operations, mathematical-induction, maximum-of-finite-set, factorial, injective-surjective-bijective, sum-over-a-finite-set-in-an-abelian-group, sign-of-a-permutation, module, module-homomorphism, free-module-on-a-finite-set, abstract-simplicial-complex, subcomplex-and-skeleton, ordered-simplex-symbol, chain-group, boundary-map, boundary-of-boundary-is-zero, augmentation-and-reduced-homology, cone-is-acyclic, chain-map-and-induced-map, chain-map-of-a-simplicial-map, cone-carrier-lemma, code-of-a-finite-set-of-integers, barycentric-subdivision, subdivision-of-subcomplexes]
 sources:
   - ref: ivanov-alexander-sperner
-    loc: "2. A lemma of Alexander 절, Subdivision of chains 소제목과 Corollary, pp. 9–10 (ivanov.txt:399–442); A.1. Barycentric subdivisions 절, Centers-generated subdivisions 소제목, p. 47 (ivanov.txt:2219–2241)"
+    loc: "2. A lemma of Alexander 절, Subdivision of chains 소제목과 Corollary, pp. 9–10 (ivanov.txt:399–445); A.1. Barycentric subdivisions 절, Centers-generated subdivisions 소제목, p. 47 (ivanov.txt:2219–2234)"
     checked: original
     note: "출처는 원소가 2개인 체를 계수로 하는 사슬에서, 기하적 단체 복합체 S 의 아무 세분 S′ 과 m-단체 σ 에 대하여 σ 에 포함되는 S′ 의 m-단체 전체의 합을 ⟦σ⟧ 로 쓰고 선형으로 넓힌다('subdivision of α with respect to S′'). 무게중심 세분에서 이것은 이 항목의 (3)의 식을 그 체의 계수로 읽은 것이다. 그 체에서는 1 과 −1 이 같아 부호가 나타나지 않는다. 뒤의 Corollary 는 ∂⟦α⟧ = ⟦∂α⟧, 곧 이 항목의 (4)의 앞부분인데, 출처는 (n − 1)-단체가 n-단체 하나나 둘의 면이라는 성질을 'geometrically obvious' 라며 받아들여 증명한다. 이 항목은 그 성질을 쓰지 않고 뿔 연산자의 항등식으로 증명한다. 부록 A.1 은 세분을 뼈대의 차원에 대한 귀납으로 단체마다 가운데 점에서 둘레의 세분 위로 뿔을 붙여 만든다. 이 항목의 정의는 그 만들기를 사슬에서 따라 한 것이다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.6 Topological Invariance 소절, Definition 4.1.26, p. 65 (postol.txt:3305–3310)"
+    loc: "4.1.6 Topological Invariance 소절, Definition 4.1.26, p. 65 (postol.txt:3305–3309)"
     checked: original
     note: "출처는 λ 를 'the chain map representing subdivision' 이라 부르고, 정의는 Munkres 의 책 17절에 맡긴다. 기호 λ 는 여기에서 가져왔다."
 status: reviewed

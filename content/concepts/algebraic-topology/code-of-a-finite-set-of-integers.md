@@ -10,7 +10,7 @@ summary: 정수 v 의 자리 μ(v) 를 v 가 0 이상이면 2v, 음수이면 −
 requires: [set, subset, set-operations, function, injective-surjective-bijective, image-and-preimage, finite-set, number-of-elements-is-unique, adding-or-removing-an-element, subset-of-finite-set, image-of-finite-set, even-and-odd, prime-number, well-ordering-principle, mathematical-induction, order-properties-of-reals, maximum-of-finite-set, power-of-a-real-number, sum-over-a-finite-set]
 sources:
   - ref: blumberg-mandell-quantitative-homotopy
-    loc: "3절, Example 3.5, p.5"
+    loc: "3절 Review of Subdivision, Example 3.5, p.5"
     checked: original
     note: "출처는 무게중심 세분의 꼭짓점을 단체 σ 의 무게중심 b_σ, 곧 벡터공간 ℝ^V 의 점으로 둔다. 이 사이트의 단체 복합체는 꼭짓점이 정수이므로, 단체마다 정수 하나를 정해 주는 이 번호를 b_σ 대신 꼭짓점으로 쓴다. 번호 c(σ)와 그 성질의 진술과 증명은 이 출처의 것이 아니다."
 status: reviewed

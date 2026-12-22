@@ -11,13 +11,13 @@ summary: 단체 복합체 K 의 단체 s 마다 L 의 부분 복합체 Φ(s) 와
 requires: [function, set-operations, mathematical-induction, sum-over-a-finite-set-in-an-abelian-group, module, submodule, module-homomorphism, free-module-on-a-finite-set, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, ordered-simplex-symbol, simplicial-map, chain-group, boundary-map, boundary-of-boundary-is-zero, cycles-and-boundaries, simplicial-homology, augmentation-and-reduced-homology, cone-is-acyclic, chain-complex, chain-map-and-induced-map, chain-homotopy, chain-map-of-a-simplicial-map, contiguous-simplicial-maps]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "11.3.2 Acyclic Carriers 소절, Definition 11.3.2, Theorem 11.3.1, p. 250 (postol.txt:12424–12459); 4.1.2 Homology Groups 소절, 상대 사슬을 정의한 Definition 4.1.16 뒤 문단, p. 59 (postol.txt:2957–2959)"
+    loc: "11.3.2 Acyclic Carriers 소절, Definition 11.3.2, Theorem 11.3.1, p. 250 (postol.txt:12424–12458); 4.1.2 Homology Groups 소절, 상대 사슬을 정의한 Definition 4.1.16 뒤 문단, p. 59 (postol.txt:2957–2959)"
     checked: original
     note: "Theorem 11.3.1 은 군이 작용하는 사슬 복합체에서 진술한 비순환 운반자 정리이다. 기저의 원소 σ 마다 비순환인 부분 복합체 𝒞(σ) 가 주어지고 경계에 나타나는 원소로 가면 𝒞 가 작아질 때, 𝒞 가 운반하는 사슬 사상은 𝒞 가 운반하는 사슬 호모토피를 빼면 하나뿐이라는 결론이 이 항목의 (3)에 해당한다. 출처의 정리는 부분 복합체에서 정해진 사슬 사상을 전체로 넓히는 것도 말하는데, 이 항목은 그것을 진술하지 않는다. 다른 점은 넷이다. 첫째, 군의 작용을 두지 않는다. 둘째, 출처는 비순환이라는 가정에서 경계가 주어진 사슬 x 를 얻고 'Choose any such x' 라고 적어 하나를 고르는데, 이 항목은 뿔 조건을 가정하고 뿔 연산자의 식으로 정하므로 고르는 곳이 없다. 셋째, 출처는 유일성을 K × I 에 넓히기를 써서 얻고, 이 항목은 사슬 호모토피를 직접 만든다. 넷째, 출처의 이 정리는 첨가 사상에 관한 조건을 적지 않지만 그 조건이 없으면 결론이 성립하지 않는 경우가 있다('점 복합체의 항등 사슬 사상과 영 사슬 사상'). 부분 복합체 안에 있는 사슬의 정의는 출처의 p. 59 의 문장 'We say that a chain is carried by a subcomplex if it is zero for every simplex not in the subcomplex.' 와 같고, 경계가 다시 그 부분 복합체 안에 있다는 (1)의 (iii)도 거기에 적혀 있다."
   - ref: mishra-simplicial-homology
-    loc: "Computation of Homology Group of Simplicial Complex 절, Definition 'Chain carried by Subcomplex', 5HomologyGroups.tex:1767–1769"
+    loc: "Computation of Homology Group of Simplicial Complex 절, Definition 'Chain carried by Subcomplex', 5HomologyGroups.tex:1767–1769; 그 뒤의 Example, 5HomologyGroups.tex:1771–1786"
     checked: original
-    note: "출처는 L 에 들지 않는 모든 p-단체에서 값이 0 인 사슬을 부분 복합체 L 이 운반하는(carried by) 사슬이라 부른다. 이 항목에서 부분 복합체 안에 있다고 하는 것과 같은 말이다."
+    note: "출처는 L 에 들지 않는 모든 p-단체에서 값이 0 인 사슬을 부분 복합체 L 이 운반하는(carried by) 사슬이라 부른다. 이 항목에서 부분 복합체 안에 있다고 하는 것과 같은 말이다. 뒤의 Example 은 삼각형의 둘레에서 두 변이 이루는 부분 복합체가 1-사슬 2[a₀, a₁] + 3[a₁, a₂] 를 운반한다고 적는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

@@ -11,15 +11,15 @@ summary: 단체 복합체 K 의 무게중심 세분 Sd K 의 꼭짓점 c(σ) 의
 requires: [set, subset, set-operations, function, injective-surjective-bijective, inverse-function, image-and-preimage, finite-set, number-of-elements-is-unique, image-of-finite-set, well-ordering-principle, mathematical-induction, real-number-arithmetic, order-properties-of-reals, absolute-value, maximum-of-finite-set, increasing-listing-of-finite-set, real-function-space, standard-basis, linear-map, sum-over-a-finite-set, sum-over-a-finite-set-in-an-abelian-group, free-module-on-a-finite-set, continuous-map, subspace-and-continuity, continuity-of-maps-into-rn, homeomorphism, continuous-image-of-compact, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, geometric-simplex, geometric-realization, realization-is-compact-hausdorff, code-of-a-finite-set-of-integers, barycentric-subdivision, subdivision-of-subcomplexes]
 sources:
   - ref: blumberg-mandell-quantitative-homotopy
-    loc: "3절, Definition 3.1, Example 3.5, p.5"
+    loc: "3절 Review of Subdivision, Definition 3.1 과 그 뒤의 문단, Example 3.5, p.5"
     checked: original
-    note: "출처의 Definition 3.1 은 X = (V, S)의 세분을, 꼭짓점 집합 V′이 |X| 의 부분집합이고 선형사상 |X′| → ℝ^V 가 위상동형사상 |X′| ≅ |X| 로 지나가는 단체 복합체 X′으로 정의한다. Example 3.5 는 무게중심 세분이 이 뜻의 세분이라고 진술하고 증명은 다른 문헌([8, 3.3.9])에 맡긴다. 이 항목의 (2)와 (3)이 같은 사실을 정수 꼭짓점 c(σ)의 세분에 대하여 증명한 것이고, 단사와 전사의 증명, 역사상의 식은 이 출처에 적혀 있지 않다."
+    note: "출처의 Definition 3.1 은 X = (V, S)의 세분을, 꼭짓점 집합 V′이 |X| 의 부분집합이고 선형사상 |X′| → ℝ^V 가 위상동형사상 |X′| ≅ |X| 로 지나가는 단체 복합체 X′으로 정의한다. Example 3.5 는 무게중심 세분이 이 뜻의 세분이라고 진술하고 증명은 다른 문헌([8, 3.3.9])에 맡긴다. 이 항목의 (2)와 (3)이 같은 사실을 정수 꼭짓점 c(σ)의 세분에 대하여 증명한 것이고, 단사와 전사의 증명, 역사상의 식은 이 출처에 적혀 있지 않다. Definition 3.1 뒤의 문단은 세분의 열린 단체 Op(σ) 가, |σ| 의 상을 품는 가장 작은 단체 τ 의 열린 단체 Op(τ) 안으로 간다고 적고 증명은 [8, 3.3.3] 에 맡긴다. (1)의 (ii)가 무게중심 세분에서 그 τ 가 꼭대기 단체임을 말한다."
   - ref: mishra-subdivision
-    loc: "3절 Barycentric subdivision of complex, Definition 3.1, p.9; Example 3.1, p.9; Example 3.2, p.9; Definition 3.2, p.10"
+    loc: "2절 Subdivision of complex, Definition 2.1, Theorem 2.2, p.2; 3절 Barycentric subdivision of complex, Definition 3.1, Example 3.1, Example 3.2, p.9; Definition 3.2, p.10"
     checked: original
-    note: "Definition 3.1 은 단체 [v₀ v₁ … v_p]의 무게중심을 꼭짓점의 산술평균, 같은 말로 무게중심 좌표가 모두 1/(p + 1)인 하나뿐인 점으로 정의한다. (1)의 (i)이 이 항목에서 그 두 말이 같다는 것이다. Example 3.1 과 3.2 는 1-단체와 2-단체의 무게중심을 좌표로 적는다. Definition 3.2 는 세분이 'which is a subdivision of K' 라고 적는다."
+    note: "Definition 3.1 은 단체 [v₀ v₁ … v_p]의 무게중심을 꼭짓점의 산술평균, 같은 말로 무게중심 좌표가 모두 1/(p + 1)인 하나뿐인 점으로 정의한다. (1)의 (i)이 이 항목에서 그 두 말이 같다는 것이다. Example 3.1 과 3.2 는 1-단체와 2-단체의 무게중심을 좌표로 적는다. Definition 3.2 는 세분이 'which is a subdivision of K' 라고 적는다. Theorem 2.2 는 K 와 그 세분 L 의 단체들의 합집합이 같아 |L| 과 |K| 가 같은 부분공간이라고 하고, 두 포함을 세분의 정의(Definition 2.1)의 두 조건으로 증명한다. 거기서 위상동형사상은 항등함수이고, 이 항목에서는 두 실현이 다른 공간에 놓이므로 β_K 가 그 자리에 온다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1절 Simplicial Homology, Definition 4.1.25, p.64; 그 뒤 두 문단, pp.64–65"
+    loc: "4.1.6 Topological Invariance 소절, Definition 4.1.25, p.64; 그 뒤 두 문단, pp.64–65"
     checked: original
     note: "출처는 복합체 K′이 K 의 세분이라는 것을, K′의 단체마다 K 의 어떤 단체에 들고 K 의 단체마다 K′의 유한 개 단체의 합집합이라는 것으로 정의한다. (5)가 이 두 조건을 β_K 로 옮긴 단체들에 대하여 말한다. 무게중심 σ̂ 는 무게중심 좌표가 모두 같은 점으로 적는다."
 status: reviewed

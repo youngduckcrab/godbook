@@ -10,7 +10,7 @@ summary: 변 하나, 삼각형, 삼각형의 둘레, 음수 꼭짓점을 갖는 
 requires: [function, module, free-module-on-a-finite-set, abstract-simplicial-complex, simplicial-complex-examples, chain-group, ordered-simplex-symbol, sign-of-a-permutation, boundary-map, cycles-and-boundaries, simplicial-homology, homology-of-small-complexes, chain-map-and-induced-map, chain-homotopy, simplicial-map, chain-map-of-a-simplicial-map, code-of-a-finite-set-of-integers, barycentric-subdivision, iterated-barycentric-subdivision, cone-carrier-lemma, subdivision-chain-map, last-vertex-map, subdivision-preserves-homology]
 sources:
   - ref: ivanov-alexander-sperner
-    loc: "2. A lemma of Alexander 절, Subdivision of chains 소제목, p. 9 (ivanov.txt:399–415)"
+    loc: "2. A lemma of Alexander 절, Subdivision of chains 소제목, p. 9 (ivanov.txt:399–413)"
     checked: original
     note: "출처는 원소가 2개인 체를 계수로 하여, 단체 σ 의 세분 사슬을 σ 안에 있는 같은 차원의 작은 단체 전체의 합으로 정한다. 그래서 부호가 나타나지 않는다. 이 항목의 (1), (3), (4)의 값에서 부호를 지운 것이 그 합이다."
 proof: full

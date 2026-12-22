@@ -10,17 +10,17 @@ summary: 단체 복합체 K 를 N 번 거듭 무게중심 세분한 복합체 Sd
 requires: [set, subset, power-set, function, function-composition, injective-surjective-bijective, inverse-function, image-and-preimage, adding-or-removing-an-element, number-of-elements-is-unique, mathematical-induction, recursion-theorem, family-of-sets, real-function-space, linear-map, group-homomorphism, sum-over-a-finite-set-in-an-abelian-group, homeomorphism, abstract-simplicial-complex, subcomplex-and-skeleton, geometric-simplex, geometric-realization, code-of-a-finite-set-of-integers, barycentric-subdivision, subdivision-of-subcomplexes, realization-of-barycentric-subdivision, diameter-of-a-geometric-simplex]
 sources:
   - ref: mishra-subdivision
-    loc: "3절 Barycentric subdivision of complex, Definition 3.2 의 끝, p.10; Example 3.3, pp.10–11"
+    loc: "2절 Subdivision of complex, Theorem 2.3, pp.3–4; 3절 Barycentric subdivision of complex, Definition 3.2 의 끝, p.10; Example 3.3, pp.10–11"
     checked: original
-    note: "출처는 Bsd¹(K) := Bsd(K), n ≥ 2 에서 Bsdⁿ(K) := Bsd(Bsdⁿ⁻¹(K)) 로 거듭한 세분을 정의하고 'the nth barycentric subdivisions of K' 라 부른다. 이 항목은 N = 0 에서 Sd⁰ K = K 로도 둔다. 출처의 세분은 원래 복합체와 같은 공간을 나누는 기하적 복합체이고, 이 항목의 Sd^N K 는 정수를 꼭짓점으로 하는 복합체이므로 K 의 실현과 잇는 사상 β_K^N 을 함께 정의한다. Example 3.3 은 삼각형의 한 꼭짓점에 선분을 붙인 복합체를 한 번과 두 번 세분한다."
+    note: "출처는 Bsd¹(K) := Bsd(K), n ≥ 2 에서 Bsdⁿ(K) := Bsd(Bsdⁿ⁻¹(K)) 로 거듭한 세분을 정의하고 'the nth barycentric subdivisions of K' 라 부른다. 이 항목은 N = 0 에서 Sd⁰ K = K 로도 둔다. 출처의 세분은 원래 복합체와 같은 공간을 나누는 기하적 복합체이고, 이 항목의 Sd^N K 는 정수를 꼭짓점으로 하는 복합체이므로 K 의 실현과 잇는 사상 β_K^N 을 함께 정의한다. Example 3.3 은 삼각형의 한 꼭짓점에 선분을 붙인 복합체를 한 번과 두 번 세분한다. Theorem 2.3 은 세분의 세분이 원래 복합체의 세분이라는 것이다."
   - ref: blumberg-mandell-quantitative-homotopy
-    loc: "3절 Review of Subdivision, Example 3.5 뒤의 문단, p.5; 4절, Example 4.6, p.7"
+    loc: "3절 Review of Subdivision, Example 3.5 뒤의 문단, p.5; 4절 Review of Simplicial Approximation, Example 4.6, p.7"
     checked: original
     note: "출처는 위상동형사상 |X′| ≅ |X| 를 써서 X′ 의 세분을 X 의 세분으로 볼 수 있다고 하고, 무게중심 세분을 거듭하면 'successively finer partitions of the open simplices of |X|' 를 주는 세분들이 나온다고 적는다. (2)의 (i)과 (ii)가 그 위상동형사상들을 합성으로 적은 것이다. Example 4.6 은 삼각형의 둘레 ∂Δ[2] 의 k 번째 무게중심 세분의 꼭짓점이 3(2^k) 개라고 적는다. '변의 거듭한 세분의 꼭짓점과 변의 개수' 의 마지막 문장이 같은 수이다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.7 Barycentric Subdivision 소절, p.65"
+    loc: "4.1.6 Topological Invariance 소절, Figure 4.1.7 앞의 문단, Theorem 4.1.21, p.65"
     checked: original
-    note: "출처는 첫째 무게중심 세분을 만든 뒤 같은 과정을 한 번 더 한 것을 둘째 무게중심 세분 sd²(K) 라 하고, 이렇게 이어 갈 수 있다고 적는다. 그 뒤 Theorem 4.1.21 에서 sd^N(K) 라는 기호를 쓴다."
+    note: "출처는 첫째 무게중심 세분을 만든 뒤 같은 과정을 한 번 더 한 것을 둘째 무게중심 세분 sd²(K) 라 하고, 이렇게 이어 갈 수 있다고 적는다. 그 뒤 Theorem 4.1.21 에서 sd^N(K) 라는 기호를 쓴다. Figure 4.1.7 은 삼각형의 한 꼭짓점에 변을 단 복합체의 첫째와 둘째 세분을 그린다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

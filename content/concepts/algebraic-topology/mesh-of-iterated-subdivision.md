@@ -11,19 +11,19 @@ summary: 공집합이 아닌 단체 복합체 K 를 N 번 무게중심 세분하
 requires: [subset, injective-surjective-bijective, number-of-elements-is-unique, mathematical-induction, real-number-arithmetic, order-properties-of-reals, square-root-exists, power-of-a-real-number, upper-bound-and-supremum, maximum-of-finite-set, limit-of-sequence, geometric-sequence-limit, standard-basis, norm-in-inner-product-space, euclidean-metric-on-rn, compact-metric-closed-and-bounded, diameter, abstract-simplicial-complex, geometric-simplex, geometric-realization, code-of-a-finite-set-of-integers, barycentric-subdivision, diameter-of-a-geometric-simplex, iterated-barycentric-subdivision]
 sources:
   - ref: ivanov-alexander-sperner
-    loc: "A.1. Barycentric subdivisions, 소제목 Barycentric subdivisions 의 둘째 Lemma, p. 49; 6. Homology groups and their topological invariance, 소제목 Barycentric subdivisions, p. 26"
+    loc: "A.1. Barycentric subdivisions, 소제목 Barycentric subdivisions 의 둘째 Lemma 와 소제목 Iterated barycentric subdivisions, p. 49; 6. Homology groups and their topological invariance, 소제목 Barycentric subdivisions, p. 26"
     checked: original
-    note: "둘째 Lemma 는 n-단체의 무게중심 세분의 모든 단체의 지름이 원래 지름의 n/(n + 1) 배 이하라는 것이고, 증명은 두 꼭짓점이 한쪽이 다른 쪽의 면인 두 면의 무게중심이라는 데서 출발한다. (4)의 증명이 같은 길을 따른다. p. 26 은 세분을 거듭하면 모든 단체의 지름이 ε 보다 작은 세분을 만들 수 있다고 적는다. (6)이 이것을 N₀ 이상의 모든 N 에서 말한 것이다."
+    note: "둘째 Lemma 는 n-단체의 무게중심 세분의 모든 단체의 지름이 원래 지름의 n/(n + 1) 배 이하라는 것이고, 증명은 두 꼭짓점이 한쪽이 다른 쪽의 면인 두 면의 무게중심이라는 데서 출발한다. (4)의 증명이 같은 길을 따른다. p. 26 은 세분을 거듭하면 모든 단체의 지름이 ε 보다 작은 세분을 만들 수 있다고 적는다. p. 49 의 Iterated barycentric subdivisions 는 b⁰S = S, bⁱS = b(bⁱ⁻¹S) 로 두고 n/(n + 1) < 1 에서 bⁱS 의 단체의 지름이 'for all sufficiently big i' 에서 ε 보다 작다고 적는다. (6)이 이것이다."
   - ref: mishra-subdivision
     loc: "3절 Barycentric subdivision of complex, Theorem 3.4, p.12"
     checked: original
-    note: "출처는 유한 단체 복합체와 그 실현 위의 거리, ε > 0 에 대하여 Bsd^N(K) 의 모든 단체의 지름이 ε 보다 작은 N 이 있다고 진술한다. 증명은 mesh(L) 을 단체의 지름의 최댓값으로 정하고 c = n/(n + 1) 에서 mesh Bsd^m(K) ≤ c^m mesh(K) 를 쓰는 것으로, (4)–(6)과 같은 차례이다. 축소율 n/(n + 1) 은 'A standard estimate shows that' 로 적고 계산은 적지 않는다. 진술은 실현 위의 주어진 거리로 말하지만 축소율은 유클리드 공간 안의 단체에서 말하고, 이 항목은 ℝⁿ 의 유클리드 거리로만 말한다."
+    note: "출처는 유한 단체 복합체와 그 실현 위의 거리, ε > 0 에 대하여 Bsd^N(K) 의 모든 단체의 지름이 ε 보다 작은 N 이 있다고 진술한다. 증명은 mesh(L) 을 단체의 지름의 최댓값으로 정하고 c = n/(n + 1) 에서 mesh Bsd^m(K) ≤ c^m mesh(K) 를 쓰는 것으로, (4)–(6)과 같은 차례이다. 축소율 n/(n + 1) 은 'A standard estimate shows that' 로 적고, 까닭으로 세분한 단체의 꼭짓점이 원래 단체의 꼭짓점들의 평균이고 평균을 거듭하면 거리가 그 비율로 준다는 한 문장을 적으며, 계산은 적지 않는다. 진술은 실현 위의 주어진 거리로 말하지만 축소율은 유클리드 공간 안의 단체에서 말하고, 이 항목은 ℝⁿ 의 유클리드 거리로만 말한다."
   - ref: blumberg-mandell-quantitative-homotopy
     loc: "3절 Review of Subdivision, Definition 3.6, p.5; 그 뒤의 두 문단, p.6"
     checked: original
     note: "출처는 세분 X′ 의 기하적 단체들이 |X| 에서 갖는 상의 지름의 상한을 mesh size Mesh(X′) 이라 한다. 이 항목의 정의가 이것이다. 이 수가 X′ 의 1-단체의 두 꼭짓점 사이의 거리의 상한과 같다는 것이 (1)이고, X′ = X 이면 √2 라는 것이 (3)이다. 출처는 무게중심 세분의 mesh size 가 1 이하라고 적는데, '첫 세분의 메시' 의 값 √(d/(d + 1)) 이 이것을 확인해 준다. 출처는 n 번 거듭한 세분의 mesh size 가 1/√(2^{n−1}) 이하라고도 적는다. '모든 차원에 통하는 축소율 1/√2' 의 계산에서 차원 7 인 단체의 두 번 세분의 메시는 √(9463/17920) 이상이고 이것은 1/√2 보다 크므로, 이 어림은 n = 2, 차원 7 에서 성립하지 않는다. 이 항목은 차원에 딸린 축소율 d/(d + 1) 을 쓴다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.7 Barycentric Subdivision 소절, p.65"
+    loc: "4.1.6 Topological Invariance 소절, Figure 4.1.7 앞의 문단, p.65"
     checked: original
     note: "출처는 세분을 이어 가면 'we can make the simplices in K as small as we want' 라고 적고, 증명은 적지 않는다."
 status: reviewed

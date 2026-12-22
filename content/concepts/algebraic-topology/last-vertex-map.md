@@ -10,13 +10,13 @@ summary: 단체 복합체 K 의 단체의 번호를 그 단체의 가장 큰 꼭
 requires: [subset, power-set, cartesian-product, function, function-composition, injective-surjective-bijective, inverse-function, image-and-preimage, adding-or-removing-an-element, mathematical-induction, recursion-theorem, maximum-of-finite-set, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-map, geometric-realization, code-of-a-finite-set-of-integers, barycentric-subdivision, subdivision-of-subcomplexes, realization-of-barycentric-subdivision, iterated-barycentric-subdivision, open-star-of-a-vertex]
 sources:
   - ref: ivanov-alexander-sperner
-    loc: "2. A lemma of Alexander 절, Pseudo-identical maps 소제목, pp. 10–11 (ivanov.txt:444–470); 6. Homology groups and their topological invariance 절, 마지막 Lemma, p. 29 (ivanov.txt:1302–1315)"
+    loc: "2. A lemma of Alexander 절, Pseudo-identical maps 소제목, pp. 10–11 (ivanov.txt:447–470); 6. Homology groups and their topological invariance 절, 마지막 Lemma, p. 29 (ivanov.txt:1302–1315)"
     checked: original
-    note: "출처는 기하적 복합체 S 의 아무 세분 S′ 에서 S 로 가는 단체 사상 φ 가 S′ 의 꼭짓점 v 마다 v 의 운반 단체(v 를 품는 S 의 가장 작은 단체)의 꼭짓점을 값으로 가지면 'pseudo-identical' 이라 부르고, 꼭짓점의 함수가 이 조건을 만족하면 단체 사상이라는 것을 보인다. 무게중심 세분에서 단체 σ 의 무게중심의 운반 단체는 σ 이므로 이 항목의 ℓ_K 는 그런 사상 가운데 하나이고, 값을 가장 큰 꼭짓점으로 정한 것이다. 증명은 이 항목의 (1)과 같은 생각이다. 확인 질문 '가장 큰 꼭짓점 대신 가장 작은 꼭짓점을 쓰면' 의 답이 말하는 함수 전체가 무게중심 세분에서의 pseudo-identical 인 사상이다. 6절의 Lemma 는 v 가 w 의 운반 단체의 꼭짓점이면 st(w, S′) ⊂ st(v, S) 임을 보이는데, 이것이 이 항목의 (2)에 해당한다."
+    note: "출처는 기하적 복합체 S 의 아무 세분 S′ 에서 S 로 가는 단체 사상 φ 가 S′ 의 꼭짓점 v 마다 v 의 운반 단체(v 를 품는 S 의 가장 작은 단체)의 꼭짓점을 값으로 가지면 'pseudo-identical' 이라 부르고, 꼭짓점의 함수가 이 조건을 만족하면 단체 사상이라는 것을 보인다. 이 조건은 항등함수의 단체 근사라는 조건을 이 경우에 풀어 쓴 것이라고 적는다. 무게중심 세분에서 단체 σ 의 무게중심의 운반 단체는 σ 이므로 이 항목의 ℓ_K 는 그런 사상 가운데 하나이고, 값을 가장 큰 꼭짓점으로 정한 것이다. 증명은 이 항목의 (1)과 같은 생각이다. 확인 질문 '가장 큰 꼭짓점 대신 가장 작은 꼭짓점을 쓰면' 의 답이 말하는 함수 전체가 무게중심 세분에서의 pseudo-identical 인 사상이다. 6절의 Lemma 는 v 가 w 의 운반 단체의 꼭짓점이면 st(w, S′) ⊂ st(v, S) 임을 보이는데, 이것이 이 항목의 (2)에 해당한다."
   - ref: blumberg-mandell-quantitative-homotopy
-    loc: "4절, Theorem 4.7, p. 7 (quanthom.txt:324–341)"
+    loc: "4절 Review of Simplicial Approximation, Definition 4.1, Theorem 4.4, p. 6 (quanthom.txt:292–294); Theorem 4.7, p. 7 (quanthom.txt:324–341)"
     checked: original
-    note: "출처는 X 의 세분 X′ 에서 위상동형사상 |X′| ≅ |X| 의 단체 근사가 있음을 보이면서, 꼭짓점 v′ 마다 v′ 을 내부에 품는 단체의 꼭짓점 하나를 값으로 하는 아무 함수 g 를 고른다. 이 항목은 고르는 대신 가장 큰 꼭짓점을 값으로 한다. 출처의 단체 근사 조건은 점의 상이 놓이는 단체로 적혀 있어 열린 별로 적은 (2)와 꼴이 다르다."
+    note: "출처는 X 의 세분 X′ 에서 위상동형사상 |X′| ≅ |X| 의 단체 근사가 있음을 보이면서, 꼭짓점 v′ 마다 v′ 을 내부에 품는 단체의 꼭짓점 하나를 값으로 하는 아무 함수 g 를 고른다. 이 항목은 고르는 대신 가장 큰 꼭짓점을 값으로 한다. 출처는 단체 근사를 점의 상이 놓이는 단체로 정의하고(Definition 4.1), 그것이 꼭짓점마다 φ(St(v)) ⊂ St(f(v)) 라는 것과 동치라고 Theorem 4.4 에서 진술한다. (2)는 뒤의 꼴이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
