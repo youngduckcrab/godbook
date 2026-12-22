@@ -11,7 +11,7 @@ const list = [...sources].sort((a, b) => citing(b.id).length - citing(a.id).leng
   <p class="lead">모든 항목은 아래 문헌 가운데 하나 이상을 근거로 합니다. 문장을 옮겨 적지 않고 내용을 다시 서술했습니다.</p>
   {list.map((s) => (
     <div class="card" id={s.id}>
-      <div class="badges"><span class="badge">{TYPE[s.data.type]}</span><span class="badge">{s.data.access === 'open' ? '공개 자료' : '비공개 자료'}</span>{s.data.license && <span class="badge">{s.data.license}</span>}</div>
+      <div class="badges"><span class="badge">{TYPE[s.data.type]}</span><span class="badge">{s.data.access === 'open' ? '공개 자료' : '비공개 자료'}</span>{s.data.license && <span class="badge wrap">{s.data.license}</span>}</div>
       <h3><a href={s.data.url} rel="noopener">{s.data.title}</a></h3>
       <p class="small">{s.data.authors.join(', ')} · {[s.data.edition, s.data.publisher ?? s.data.journal, s.data.year].filter(Boolean).join(' · ')}</p>
       {s.data.note && <p class="small muted">{s.data.note}</p>}
