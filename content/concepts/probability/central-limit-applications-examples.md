@@ -11,9 +11,9 @@ requires: [injective-surjective-bijective, real-number-arithmetic, order-propert
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.2 Central Limit Theorem for Discrete Independent Trials, Example 9.6 p.343–344, Exercise 4 p.354 와 Exercise 7 p.355"
+    loc: "5.1 Important Distributions, Hypergeometric Distribution 소절 p.193; 6.3 Continuous Random Variables, Exercise 15 p.280; 9.1 Central Limit Theorem for Bernoulli Trials p.332 와 Example 9.4 p.333; 9.2 Central Limit Theorem for Discrete Independent Trials, Example 9.6 p.343–344, Exercise 1 과 Exercise 4 p.354, Exercise 7 p.355"
     checked: original
-    note: "출처의 Example 9.6 은 성적을 적을 때 생기는 오차가 0 에 대해 대칭인 분포를 따를 때 30개의 합이 작을 확률을 정규 근사로 어림한다. Exercise 4 는 끝자리가 0 부터 9 까지 고른 난수 1000개의 평균을 다루고, Exercise 7 은 오차가 −2, −1, 0, 1, 2 에 고른 측정 18번의 평균을 묻는다. (1)은 오차가 −4 부터 5 까지 고르게 나와 평균이 0 이 아닌 경우이다. 확인 질문 '(1)에서 끝자리가 5 일 때 반은 올리고 반은 내리면 무엇이 달라지는가?'의 분포는 Example 9.6 처럼 0 에 대해 대칭이다."
+    note: "출처의 Example 9.6 은 성적을 적을 때 생기는 오차가 0 에 대해 대칭인 분포를 따를 때 30개의 합이 작을 확률을 정규 근사로 어림한다. Exercise 4 는 끝자리가 0 부터 9 까지 고른 난수 1000개의 평균을 다루고, Exercise 7 은 오차가 −2, −1, 0, 1, 2 에 고른 측정 18번의 평균을 묻는다. (1)은 오차가 −4 부터 5 까지 고르게 나와 평균이 0 이 아닌 경우이다. 확인 질문 '(1)에서 끝자리가 5 일 때 반은 올리고 반은 내리면 무엇이 달라지는가?'의 분포는 Example 9.6 처럼 0 에 대해 대칭이다. 6.3절 Exercise 15 는 [0, 20] 에서 고르게 뽑은 수를 내림한 것과 가장 가까운 정수로 반올림한 것의 오차를 견주게 한다. 9.2절 Exercise 1 은 주사위 24개의 눈의 합이 평균 84 보다 클 확률과 84 와 같을 확률을 어림하는 문제이고, 평균에 대해 대칭인 분포에서 평균 자신의 확률이 만드는 차라는 점에서 (2)와 같은 발상이다. 9.1절은 i 이상 j 이하일 확률을 어림할 때 끝점을 i − 1/2 과 j + 1/2 로 옮기며(p.332) 이것을 '1/2 correction' 이라 부른다. 예시 '네 수의 역전에서 반 칸 보정'이 같은 보정이다. 같은 쪽은 중심극한정리로 얻은 값이 실제 값과 그리 가깝지 않을 때도 있다고 주의를 준다. 5.1절은 공의 수가 뽑는 수보다 훨씬 많으면 되돌려 넣는지가 확률에 큰 영향을 주지 않아 초기하분포가 이항분포로 다가간다고 설명하고, Example 9.4 는 여론조사의 표본에 이것을 쓴다. (4)는 공의 절반을 뽑아 두 분포의 분산이 다른 채로 남는 경우이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

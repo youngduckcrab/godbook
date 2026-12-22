@@ -11,13 +11,13 @@ requires: [set, subset, cartesian-product, function, injective-surjective-biject
 proof: full
 sources:
   - ref: kahle-stump-inversions-descents
-    loc: "2 Probability distributions from Coxeter group statistics, Inv(π) 의 정의 p.3 과 식 (2.2) p.4; 6.2절의 식 (6.1) p.22"
+    loc: "2 Probability distributions from Coxeter group statistics, Inv(π) 의 정의 p.3, 순열 [2, 5, 1, 3, 6, 4] 의 역전 p.3–4, 식 (2.2) p.4; 3 The Mahonian distribution, Proposition 3.3 과 그 증명, A_n 형의 차수 p.6; 6.2절의 식 (6.1) p.22"
     checked: original
-    note: "출처는 Inv(π) = {(i, j) | 1 ≤ i < j ≤ n, π(i) > π(j)} 로 역전을 정하고, 역전의 수의 생성함수가 [1]_z[2]_z ⋯ [n]_z 꼴의 곱이라는 것을 다른 문헌을 인용해 (2.2)로 적는다. (6.1)은 그 곱에서 역전의 수를 {0, …, d_i − 1} 위에 균등한 서로 독립인 확률변수들의 합으로 나타낸 것이다. 이 항목의 (2)와 (3)은 그 확률변수를 순열 위의 함수 c_k 로 직접 적은 꼴이고, 증명은 생성함수를 쓰지 않는다."
+    note: "출처는 Inv(π) = {(i, j) | 1 ≤ i < j ≤ n, π(i) > π(j)} 로 역전을 정하고, 계수가 n 이고 차수가 d_1, …, d_n 인 유한 콕세터 군에서 역전의 수의 생성함수가 [d_1]_z ⋯ [d_n]_z 라는 것을 다른 문헌을 인용해 (2.2)로 적는다. A_n = S_{n+1} 의 차수는 2, 3, …, n + 1 이므로(p.6) S_n 에서는 [2]_z[3]_z ⋯ [n]_z 이다. (6.1)은 그 곱에서 역전의 수를 {0, …, d_i − 1} 위에 균등한 서로 독립인 확률변수들의 합으로 나타낸 것이다. 이 항목의 (2)와 (3)은 그 확률변수를 순열 위의 함수 c_k 로 직접 적은 꼴이고, 증명은 생성함수를 쓰지 않는다. Proposition 3.3 의 증명도 [d_1]_z ⋯ [d_n]_z 를 생성함수로 갖는 확률변수를 균등한 서로 독립인 확률변수들의 합으로 적는다. 출처는 순열 [2, 5, 1, 3, 6, 4] 의 역전을 모두 늘어놓는다. 예시 'n = 3 인 순열 여섯 개의 역전표'도 순열을 값의 열로 적고 역전을 센다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "3.1 Permutations 의 Records 소절, Definition 3.4 p.83; 6.1 Expected Value of Discrete Random Variables 의 Example 6.11 (Records) p.234–235"
+    loc: "3.1 Permutations 의 Records 소절, Definition 3.4 p.83; 3.1 의 Exercise 23 p.92; 6.1 Expected Value of Discrete Random Variables 의 Example 6.11 (Records) p.234–235"
     checked: original
-    note: "출처의 Definition 3.4 는 i = 1 이거나 모든 j = 1, …, i − 1 에서 σ(j) < σ(i) 인 i 를 순열 σ 의 기록(record)이라 한다. 이 항목의 정의와 같다. Example 6.11 은 j 번째가 기록일 확률이 1/j 이라는 것을 대칭으로 설명하고 기록의 수의 기댓값 1 + 1/2 + ⋯ + 1/n 을 구한다. 확인 질문 '기록의 수의 기댓값은 얼마인가?'의 답이 이 식이다."
+    note: "출처의 Definition 3.4 는 i = 1 이거나 모든 j = 1, …, i − 1 에서 σ(j) < σ(i) 인 i 를 순열 σ 의 기록(record)이라 한다. 이 항목의 정의와 같다. Example 6.11 은 j 번째가 기록일 확률이 1/j 이라는 것을 대칭으로 설명하고 기록의 수의 기댓값 1 + 1/2 + ⋯ + 1/n 을 구한다. 확인 질문 '기록의 수의 기댓값은 얼마인가?'의 답이 이 식이다. 3.1절 Exercise 23 은 n 명의 지원자가 무작위 순서로 올 때 지금까지 만난 사람 가운데의 순위만 알 수 있는 상황을 다룬다. 1 위를 가장 큰 값으로 읽으면 k 번째 사람이 처음 k 명 가운데 차지하는 순위는 c_k + 1 이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

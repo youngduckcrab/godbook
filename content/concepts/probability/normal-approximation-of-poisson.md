@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.4 p.343; 6.2 Variance of Discrete Random Variables, Poisson Distribution 소절 p.263; 10.1 Generating Functions for Discrete Distributions, Example 10.4 p.368"
+    loc: "5.1 Important Distributions, Poisson Distribution 소절 p.188 과 Exercise 32 p.202; 6.2 Variance of Discrete Random Variables, Poisson Distribution 소절 p.263 과 Exercise 29 p.268; 9.1 Central Limit Theorem for Bernoulli Trials, Example 9.2 p.332; 9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.4 p.343; 10.1 Generating Functions for Discrete Distributions, Example 10.4 p.368"
     checked: original
-    note: "출처의 Theorem 9.4 는 같은 분포를 갖는 서로 독립인 이산 확률변수의 합에 대한 중심극한정리이다. 이 항목은 포아송분포를 모수가 λ/N 인 포아송분포를 따르는 항 N 개의 합의 분포로 적어 이 사이트의 베리–에센 어림을 쓰고, 왼쪽이 N 과 무관하다는 것으로 상수 13/2 를 얻는다. 넷째 적률은 이웃한 값의 비로 구한다. 출처는 분산이 λ 라는 것을 6.2절에서 이항분포로 짐작하고 그 증명을 Exercise 29 에 맡기며, 10.1절에서 적률생성함수로 평균과 분산이 모두 λ 임을 계산한다."
+    note: "출처의 Theorem 9.4 는 같은 분포를 갖는 서로 독립인 이산 확률변수의 합에 대한 중심극한정리이다. 이 항목은 포아송분포를 모수가 λ/N 인 포아송분포를 따르는 항 N 개의 합의 분포로 적어 이 사이트의 베리–에센 어림을 쓰고, 왼쪽이 N 과 무관하다는 것으로 상수 13/2 를 얻는다. 넷째 적률은 이웃한 값의 비로 구한다. 출처는 분산이 λ 라는 것을 6.2절에서 이항분포로 짐작하고 그 증명을 Exercise 29 에 맡기며, 10.1절에서 적률생성함수로 평균과 분산이 모두 λ 임을 계산한다. 5.1절은 정해진 시간에 걸려 오는 전화의 수를 다루면서 시간을 길이가 같은 n 개의 조각으로 나누고, 조각마다의 수를 0 이나 1 로 보아 이항분포로 어림한다. 이 항목의 직관은 같은 보기를 쓰되 조각마다의 수가 포아송분포를 따르는 것으로 둔다. Exercise 32 는 독립이고 포아송분포를 따르는 두 수의 합이 모수를 더한 포아송분포를 따른다는 것을 보이라고 하며, 항 N 개로 나누는 것이 이 사실을 되풀이해 쓴 꼴이다. Example 9.2 는 동전 100번의 앞면이 40번 이상 60번 이하일 확률을 끝점을 39.5 와 60.5 로 옮겨 어림하고 실제 값과 견준다. 예시 '평균이 100 인 포아송분포에서 90 이상 110 이하일 확률'이 같은 보정을 포아송분포에서 한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

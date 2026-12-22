@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "5.1 Important Distributions, Negative Binomial Distribution 소절 p.186–187; 9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.4 p.343"
+    loc: "5.1 Important Distributions, Negative Binomial Distribution 소절 p.186–187; 6.2 Variance of Discrete Random Variables, Example 6.19 p.262 와 Exercise 26 p.267–268; 7.1 Sums of Discrete Random Variables p.289; 9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.4 p.343 과 Exercise 5 p.354"
     checked: original
-    note: "출처는 k번째 앞면이 나올 때까지 던진 횟수의 분포를 음이항분포라 하고(p.187), 이것을 'the sum of k outcomes of a geometrically distributed experiment with parameter p' 로 이해할 수 있다고 적는다. 이 항목은 그 합에 같은 분포를 갖는 항의 중심극한정리(출처의 Theorem 9.4)와 상수를 밝힌 베리–에센 어림을 쓴다. 출처의 k 가 이 항목의 r 이다. 출처의 9.2절 Exercise 5(p.354)는 주사위 눈의 합이 700 이상이 될 때까지 던진 횟수의 확률을 정규 근사로 어림하는 문제로, 정해진 양에 이를 때까지의 횟수를 다룬다는 점이 비슷하다."
+    note: "출처는 k번째 앞면이 나올 때까지 던진 횟수의 분포를 음이항분포라 하고(p.187), 이것을 'the sum of k outcomes of a geometrically distributed experiment with parameter p' 로 이해할 수 있다고 적는다. 이 항목은 그 합에 같은 분포를 갖는 항의 중심극한정리(출처의 Theorem 9.4)와 상수를 밝힌 베리–에센 어림을 쓴다. 출처의 k 가 이 항목의 r 이다. 출처의 9.2절 Exercise 5(p.354)는 주사위 눈의 합이 700 이상이 될 때까지 던진 횟수의 확률을 정규 근사로 어림하는 문제로, 정해진 양에 이를 때까지의 횟수를 다룬다는 점이 비슷하다. 7.1절도 모수가 같은 기하분포 k 개의 합성곱이 음이항분포라고 적는다(p.289). 6.2절 Exercise 26 은 (j − 1)번째 성공 뒤 j 번째 성공까지의 시행 횟수 X_j 를 더한 T_n 의 기댓값과 분산을 구하고, 동전의 앞면이 n 번 나올 때까지 던진 횟수에 쓰라고 한다. (2)의 평균과 분산, 예시 '앞면이 100번 나올 때까지 던진 횟수'가 다루는 것과 같은 대상이다. Example 6.19 는 기하분포의 분산을 기하급수를 거듭 미분해 구한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

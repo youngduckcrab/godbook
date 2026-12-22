@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, power-of-a-real-nu
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.1 Central Limit Theorem for Bernoulli Trials, Exercise 9 p.339; 5.1 Important Distributions, Exercise 12 p.199"
+    loc: "5.1 Important Distributions, Exercise 12 p.199 와 Exercise 23 p.200; 5.2 Important Densities, G_n(x) 의 식 p.207; 9.1 Central Limit Theorem for Bernoulli Trials, Exercise 9 p.339"
     checked: original
-    note: "출처의 5.1절 Exercise 12 는 포아송분포의 값의 합이 1 이라는 것을 보이라고 한다. 9.1절 Exercise 9 는 성공 확률이 .8 인 베르누이 시행에서 P(S_n < .8n + .8√n) 따위의 극한 넷을 묻는다. 이 항목의 (3)은 끊는 자리를 평균에서 √n 의 상수배만큼 옮긴다는 점에서 그 (c)와 같은 꼴의 물음을 포아송분포에서 다룬다."
+    note: "출처의 5.1절 Exercise 12 는 포아송분포의 값의 합이 1 이라는 것을 보이라고 한다. 9.1절 Exercise 9 는 성공 확률이 .8 인 베르누이 시행에서 P(S_n < .8n + .8√n) 따위의 극한 넷을 묻는다. 이 항목의 (3)은 끊는 자리를 평균에서 √n 의 상수배만큼 옮긴다는 점에서 그 (c)와 같은 꼴의 물음을 포아송분포에서 다룬다. 5.1절 Exercise 23 은 모수가 m 인 포아송분포에서 확률이 가장 큰 값이 m − 1 ≤ k ≤ m 인 정수 k 임을 보이고 그런 값이 둘인 때를 물으며, m = n 이면 k = n − 1 과 k = n 두 곳이고 직관이 말하는 것과 같다. 5.2절은 모수가 λ 인 지수분포를 따르는 독립인 확률변수 n 개의 합의 누적분포함수를 x > 0 에서 G_n(x) = 1 − e^{−λx}(1 + λx/1! + ⋯ + (λx)^{n−1}/(n−1)!) 로 적는다. λx = n 이면 1 에서 빼는 수가 (2)의 둘째 극한의 n 번째 항이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

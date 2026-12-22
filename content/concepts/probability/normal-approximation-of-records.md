@@ -11,13 +11,13 @@ requires: [mathematical-induction, real-number-arithmetic, order-properties-of-r
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "3.1 Permutations 의 Records 소절, Definition 3.4 p.83; 6.1 Expected Value of Discrete Random Variables, Example 6.11 (Records) p.234–235; 9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.5 p.345 와 Exercise 15 p.356"
+    loc: "3.1 Permutations 의 Records 소절, Definition 3.4 와 모의실험 p.83–84; 6.1 Expected Value of Discrete Random Variables, Example 6.11 (Records) p.234–235; 9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.5 p.345 와 Exercise 15 p.356"
     checked: original
-    note: "출처의 Definition 3.4 가 기록을 정하고, Example 6.11 은 기록의 수의 기댓값이 1 + 1/2 + ⋯ + 1/n 이며 'E(S_n) ∼ log n' 이라고 적는다. Theorem 9.5 는 고르게 유계인 서로 독립인 항의 합에서 분산이 ∞ 로 발산하면 표준화한 합의 구간 확률이 정규 넓이로 수렴한다는 정리이고, 증명 없이 진술한다. (3)은 그 가정이 성립하는 경우이고, (2)의 상수는 이 사이트의 베리–에센 정리에서 나온다. 9.2절 Exercise 15(p.356)는 고르게 유계이지만 합의 분산이 ∞ 로 가지 않고 합이 정규분포에 다가가지 않는 서로 독립인 열을 찾으라고 한다. 반례 '성공 확률이 제곱의 역수인 경우'가 이 물음의 보기에 해당한다."
+    note: "출처의 Definition 3.4 가 기록을 정하고, Example 6.11 은 기록의 수의 기댓값이 1 + 1/2 + ⋯ + 1/n 이며 'E(S_n) ∼ log n' 이라고 적는다. Theorem 9.5 는 고르게 유계인 서로 독립인 항의 합에서 분산이 ∞ 로 발산하면 표준화한 합의 구간 확률이 정규 넓이로 수렴한다는 정리이고, 증명 없이 진술한다. (3)은 그 가정이 성립하는 경우이고, (2)의 상수는 이 사이트의 베리–에센 정리에서 나온다. 9.2절 Exercise 15(p.356)는 고르게 유계이지만 합의 분산이 ∞ 로 가지 않고 합이 정규분포에 다가가지 않는 서로 독립인 열을 찾으라고 한다. 반례 '성공 확률이 제곱의 역수인 경우'가 이 물음의 보기에 해당한다. 출처는 3.1절에서 기록이 k 개일 확률과 기록의 수의 평균을 모의실험으로 어림할 수 있다고 하고, n = 10, 20, 30 에서 얻은 평균 2.968, 3.656, 3.960 을 log n 과 견준다(p.84). 예시 '네 수의 순열에서 기록의 수의 분포'는 n = 4 에서 그 분포를 정확히 센 것이다. Example 6.11 은 더 정확한 어림으로 log n + γ + 1/(2n) 을 적으며(γ 는 약 .5772), 예시 '기록의 수의 실제 차'가 말하는 H_n 과 ln n 의 차가 이 γ 에서 나온다."
   - ref: kahle-stump-inversions-descents
-    loc: "6.1절의 Proposition 6.14 와 Proposition 6.15 p.22"
+    loc: "6 Limit theorems, Example 6.7 p.20; 6.1절의 Proposition 6.14 와 Proposition 6.15 p.22"
     checked: original
-    note: "Proposition 6.14 는 고르게 유계인 확률변수의 삼각배열에서 합의 분산이 ∞ 로 발산하면 중심극한정리가 성립한다는 것이고, Proposition 6.15 는 값이 격자에 있으면 거꾸로 분산이 ∞ 로 발산해야 한다는 것이다. 앞의 것이 이 항목의 (3)이 쓰는 까닭과 같고, 뒤의 것은 반례 '성공 확률이 제곱의 역수인 경우'에서 표준화한 합이 Φ 로 분포수렴하지 않는 까닭을 일반적으로 말한다."
+    note: "Proposition 6.14 는 고르게 유계인 확률변수의 삼각배열에서 합의 분산이 ∞ 로 발산하면 중심극한정리가 성립한다는 것이고, Proposition 6.15 는 값에서 기댓값을 뺀 것이 번호와 상관없이 정해진 격자 δℤ 에 있고 중심극한정리가 성립하면 분산이 ∞ 로 발산한다는 것이다. 앞의 것이 이 항목의 (3)이 쓰는 까닭과 같고, 반례 '성공 확률이 제곱의 역수인 경우'도 정수값이고 분산이 유계인 합이 Φ 로 분포수렴하지 않는 경우이다. 이 반례에서는 기댓값이 n 마다 달라 하나의 δ 로 격자를 잡을 수 없으므로 Proposition 6.15 를 그대로 쓰는 것은 아니다. Example 6.7 의 (1)과 (2)는 하강의 수의 분산이 1/i 의 합처럼 커지면 중심극한정리가 성립하고 1/i² 의 합처럼 유계이면 성립하지 않는 군의 열을 든다. (3)과 이 반례가 이루는 짝과 같은 대비이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

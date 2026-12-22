@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: kahle-stump-inversions-descents
-    loc: "3 The Mahonian distribution, Theorem 3.1 p.5 과 Corollary 3.2 p.6; 6 Limit theorems, Theorem 6.1 p.18; 6.1절의 Proposition 6.12 p.21; 6.2절의 식 (6.1) 과 Proof of Theorem 6.1 p.22"
+    loc: "1 Introduction p.2; 3 The Mahonian distribution, Theorem 3.1 p.5, Corollary 3.2 와 Proposition 3.3 p.6; 6 Limit theorems, Theorem 6.1 p.18 과 Corollary 6.5 p.19; 6.1절의 Proposition 6.12 와 Lemma 6.13 p.21; 6.2절의 식 (6.1) 과 Proof of Theorem 6.1 p.22"
     checked: original
-    note: "출처는 유한 콕세터 군의 역전의 수를 다루고, 대칭군은 A 형이다. Theorem 3.1 은 평균과 분산을 군의 차수 d_k 로 적고, Corollary 3.2 는 A_n 형에서 평균 n(n + 1)/4, 분산 (2n³ + 9n² + 7n)/72 를 적는다. n 을 n − 1 로 바꾸면 이 항목의 (1)이다. Theorem 6.1 은 표준화한 역전의 수가 표준정규분포로 분포수렴하는 것이 d_n/s_n → 0 과 같다는 정리이고, 그 증명은 (6.1)의 균등한 확률변수들의 합에 린데베르그 조건을 쓴다(Proposition 6.12). 이 항목은 같은 합에 베리–에센 정리를 써서 n 하나에서의 어림을 얻는다. 출처는 이 분포를 'Mahonian probability distribution' 이라 부른다(p.3)."
+    note: "출처는 유한 콕세터 군의 역전의 수를 다루고, 대칭군은 A 형이다. Theorem 3.1 은 평균과 분산을 군의 차수 d_k 로 적고, Corollary 3.2 는 A_n 형에서 평균 n(n + 1)/4, 분산 (2n³ + 9n² + 7n)/72 를 적는다. n 을 n − 1 로 바꾸면 이 항목의 (1)이다. Theorem 6.1 은 표준화한 역전의 수가 표준정규분포로 분포수렴하는 것이 d_n/s_n → 0 과 같다는 정리이고, 그 증명은 (6.1)의 균등한 확률변수들의 합에 린데베르그 조건을 쓴다(Proposition 6.12). 이 항목은 같은 합에 베리–에센 정리를 써서 n 하나에서의 어림을 얻는다. 출처는 이 분포를 'Mahonian probability distribution' 이라 부른다(p.3). (1)을 균등 분포의 평균 (d − 1)/2 와 분산 (d² − 1)/12 을 더해 얻는 것은 출처의 Proposition 3.3 의 증명과 같은 계산이다. 출처의 1절은 대칭군에서 역전의 수의 중심극한정리가 이미 알려져 있고 여러 증명이 있다고 적는다(p.2). Corollary 6.5 는 바일 군의 열에서 역전의 수가 중심극한정리를 만족한다는 것이고, (3)이 대칭군인 경우이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
