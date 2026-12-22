@@ -7,7 +7,7 @@ order: 39
 track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, analysis-intro, linear-algebra, linear-algebra-2, abstract-algebra, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, topology-2, lebesgue-integration, group-actions-and-sylow, polynomials-fields-and-galois, ring-theory-2, analytic-number-theory-intro, elliptic-curves-intro, quadratic-number-fields]
 status: in-progress
-planned_units: ["4단원. p진수의 구성", "5단원. p진 정수환의 대수와 위상", "6단원. p진 급수, 지수와 로그", "7단원. 헨젤 보조정리", "8단원. 국소와 대역"]
+planned_units: ["5단원. p진 정수환의 대수와 위상", "6단원. p진 급수, 지수와 로그", "7단원. 헨젤 보조정리", "8단원. 국소와 대역"]
 ---
 
 두 유리수가 가깝다는 것을 보통은 수직선 위의 거리로 잽니다. 소수 $p$를 하나 정하고, 두 수의 차가 $p$의 큰 거듭제곱으로 나누어떨어질수록 가깝다고 해도 거리가 됩니다. 이 거리로 유리수의 빈틈을 메우면 실수체와는 전혀 다른 체, $p$진수체 $\mathbb{Q}_p$를 얻습니다.
