@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Alexander Gorodnik]
+title: Lie groups, algebraic groups and lattices
+edition: arXiv:1210.0222v1
+year: 2012
+url: https://arxiv.org/abs/1210.0222
+arxiv: "1210.0222"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0)"
+note: "2011년 여름 폴란드 바나흐 센터의 여름학교 강의를 넓힌 강의록이다(p.1). 이 사이트는 arXiv 에서 받은 v1 PDF(45쪽)를 기준으로 삼고, 인쇄된 쪽 = PDF 쪽이다. 1절 Lie groups and Lie algebras(p.2부터)를 쓴다. 이 문헌에서 (matrix) Lie group 은 GL_d(ℝ) 의 닫힌 부분군이다(Definition 1.1, p.3)."

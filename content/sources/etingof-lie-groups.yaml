@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Pavel Etingof]
+title: "Lie groups and Lie algebras"
+edition: "arXiv:2201.09397 v7 (2026-12-14)"
+year: 2026
+url: https://arxiv.org/abs/2201.09397
+arxiv: "2201.09397"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "저자가 MIT 에서 한 두 학기 강의를 넓힌 강의록이다. 이 사이트는 arXiv 의 v7 PDF(271쪽)를 기준으로 삼는다. 인쇄 쪽은 PDF 쪽과 같고, 번호는 절마다 이어진다."
