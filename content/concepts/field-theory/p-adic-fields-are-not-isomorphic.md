@@ -11,11 +11,11 @@ requires: [prime-number, divisibility, euclids-lemma, greatest-common-divisor, c
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "20장 Exercises, 연습문제 12 (p.210)"
+    loc: "20장 Exercises 의 둘째 묶음, 연습문제 12 (p.210); 14.2.2절 The Field of p-adic Numbers (p.151)"
     checked: original
-    note: "출처는 서로 다른 소수 p, q 에서 ℚ_{pq} 가 ℚ_p × ℚ_q 와 동형임을 보이라고 하고, ℚ_{p²} 이 ℚ_p × ℚ_p 나 ℚ_p 와 동형인지 묻는다. p진수체들을 환으로서 견주는 물음이라는 점이 이 항목과 같고, 견주는 대상은 다르다."
+    note: "출처는 서로 다른 소수 p, q 에서 ℚ_{pq} 가 ℚ_p × ℚ_q 와 동형임을 보이라고 하고, ℚ_{p²} 이 ℚ_p × ℚ_p 나 ℚ_p 와 동형인지 묻는다. p진수체들을 환으로서 견주는 물음이라는 점이 이 항목과 같고, 견주는 대상은 다르다. p.151 은 pq = 10 인 경우를 본문에서 적는다."
   - ref: judson-abstract-algebra
-    loc: "16.7 Exercises, 연습문제 7 (p.205)"
+    loc: "16.7 Exercises, 연습문제 7과 8 (p.205)"
     checked: original
     note: "출처는 ℝ 이 ℂ 와 동형이 아님을 보이라고 한다. −1 이 ℂ 에서는 제곱이고 ℝ 에서는 아니라는 것으로 풀 수 있고, 이 항목의 증명도 제곱인 정수를 견준다. 같은 절의 연습문제 8 은 ℚ(√2) 와 ℚ(√3) 이 동형인지 묻는다."
 status: reviewed

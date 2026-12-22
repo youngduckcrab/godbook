@@ -11,17 +11,17 @@ requires: [prime-number, p-adic-integers, integers-modulo-n, p-adic-numbers, eva
 proof: full
 sources:
   - ref: aitken-lemmermeyer-hasse
-    loc: "부록 A, Proposition 5와 그 뒤의 Remark (p.16); 부록 B, Lemma 14 (p.17)"
+    loc: "부록 A, Proposition 5와 그 뒤의 Remark (p.16); 부록 B, Lemma 14 (p.17), Theorem 5의 증명 (p.18)"
     checked: original
-    note: "Proposition 5 가 (2)의 (i)이고 증명은 적혀 있지 않다. 뒤의 Remark 는 법 p 에서 도함수의 값이 0 이 되는 경우를 다루는 더 정밀한 꼴이 있다고만 한다. Lemma 14 는 aT⁴ + bT² + c 의 법 p 의 근이 단순근임을 확인하고 Proposition 5 를 쓴다."
+    note: "Proposition 5 가 (2)의 (i)이고 증명은 적혀 있지 않다. 뒤의 Remark 는 법 p 에서 도함수의 값이 0 이 되는 경우를 다루는 더 정밀한 꼴이 있다고만 한다. Lemma 14 는 aT⁴ + bT² + c 의 법 p 의 근이 단순근임을 확인하고 Proposition 5 를 쓴다. Theorem 5 의 증명은 dT² − (av⁴ + bv² + c) 의 법 p 의 근에 같은 방법을 쓴다."
   - ref: semmes-p-adic-numbers
     loc: "p.9, 식 (53)–(58)"
     checked: original
     note: "f(z) 가 p 의 배수이고 f′(z) 의 절댓값이 1 일 때 근을 얻는 부분이 (2)의 (i)의 존재이다. 출처는 도함수의 크기가 1 인 이 경우를 먼저 증명하고 일반적인 가정으로 넓힌다. 이 항목은 거꾸로 일반형에서 끌어낸다."
   - ref: stein-algebraic-number-theory
-    loc: "20장 Exercises, 연습문제 5 (p.209)와 14 (p.210)"
+    loc: "20장 Exercises 의 둘째 묶음, 연습문제 5 (p.209)와 14 (p.210)"
     checked: original
-    note: "연습문제 5 는 삼차식의 근이 모두 5진수체에 있음을 보이라는 것이고 헨젤 보조정리를 쓸 수 있다고 적는다. 연습문제 14 는 X³ − 3X² + 2X + 3 의 3진수체 안의 근을 구하라는 것이다. 이 다항식은 법 3 에서 서로 다른 단순근을 셋 가지므로 (3)의 경우이다."
+    note: "연습문제 5 는 삼차식 x³ − 3x² + 2x + 5 의 근이 모두 5진수체에 있음을 보이라는 것이고 헨젤 보조정리를 쓸 수 있다고 적는다. 연습문제 14 는 X³ − 3X² + 2X + 3 의 3진수체 안의 근을 구하라는 것이다. 두 다항식은 차례로 법 5 와 법 3 에서 서로 다른 단순근을 셋 가지므로 (3)의 경우이다. 예시 '법 7 에서 단순근이 셋인 삼차식'과 '근을 법 49 로 다듬기'가 같은 종류의 계산이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

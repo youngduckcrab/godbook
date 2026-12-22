@@ -11,17 +11,17 @@ requires: [power-of-a-real-number, prime-number, p-adic-integers, p-adic-numbers
 proof: full
 sources:
   - ref: caruso-p-adic-computations
-    loc: "1.2.1절 Hensel's Lemma, Theorem 1.6 (p.10)과 그 증명 (p.10–11)"
+    loc: "1.2.1절 Hensel's Lemma, Theorem 1.6 (p.10)과 그 증명 (p.10–11), Remark 1.8 (p.11); 3.2.3절 Newton iteration, Corollary 3.32 와 증명 (p.68)"
     checked: original
-    note: "Theorem 1.6 이 (1)의 존재와 유일성, (3)의 수열과 z 까지의 거리의 어림이다. 출처의 수열은 번호 0 부터 시작하므로 이 항목의 n 번째 항이 출처의 n − 1 번째 항이다. 증명은 도함수의 크기가 그대로이고 값의 크기가 제곱으로 줄어든다는 귀납으로, 이 항목과 같은 길이다. 유일성도 두 근의 차로 묶어 낸다."
+    note: "Theorem 1.6 이 (1)의 존재와 유일성, (3)의 수열과 z 까지의 거리의 어림이다. 출처의 수열은 번호 0 부터 시작하므로 이 항목의 n 번째 항이 출처의 n − 1 번째 항이다. 증명은 도함수의 크기가 그대로이고 값의 크기가 제곱으로 줄어든다는 귀납으로, 이 항목과 같은 길이다. 유일성도 두 근의 차로 묶어 낸다. Remark 1.8 은 수열이 뉴턴 방법의 식을 정확히 따르지 않고 조금 벗어나도 결론이 그대로라고 적는다. Corollary 3.32 는 유한차원 ℚ_p-벡터공간 사이의 C² 함수에 대한 꼴이고, 근의 존재와 유일성, 수렴의 빠르기를 함께 적는다."
   - ref: semmes-p-adic-numbers
     loc: "p.9, 식 (53)–(60); p.10, 식 (61)–(63)"
     checked: original
     note: "p.9 앞부분은 도함수의 크기가 1 인 경우이고, 식 (59) 뒤가 (1)의 존재 부분과 같은 가정이다. 출처는 유일성과 거리의 식을 적지 않는다. 9쪽의 식 (54)는 부호가 더하기로 인쇄되어 있어 식 (53)과 맞지 않는다. 도함수의 크기가 1 인 경우의 진술은 출발점 z 가 Q_p 의 원소라고 적혀 있는데, 출발점이 p진 정수가 아니면 그 진술은 성립하지 않는다(f = pX² − X, z = 1/p 이면 f(z) = 0, f′(z) = 1 이지만 z 와의 차가 p 의 배수인 p진 정수는 없다). 식 (59)에서는 z 가 Z_p 의 원소이다."
   - ref: mathlib4-p-adic-numbers
-    loc: "hensels_lemma, NumberTheory/Padics/Hensel.lean:456–463; soln_dist_to_a, 424–425; newton_seq_norm_le, 276–278"
+    loc: "hensels_lemma, NumberTheory/Padics/Hensel.lean:456–463; soln_dist_to_a, 424–425; newton_seq_deriv_norm, 272–274; newton_seq_norm_le, 276–278; newton_seq_dist, 320–321"
     checked: original
-    note: "hensels_lemma 가 p진 정수 안에서의 (1)과 (2)의 (ii)이고, soln_dist_to_a 가 f(a) 가 0 이 아닐 때 (2)의 (i)이다. 형식 증명은 f(a) = 0 인 경우를 따로 다룬다. newton_seq_norm_le 가 (3)의 값의 어림이다. 파일 머리말은 Keith Conrad 의 글을 대체로 따랐다고 적는다."
+    note: "hensels_lemma 가 p진 정수 안에서의 (1)과 (2)의 (ii)이고, soln_dist_to_a 가 f(a) 가 0 이 아닐 때 (2)의 (i)이다. 형식 증명은 f(a) = 0 인 경우를 따로 다룬다. newton_seq_deriv_norm 과 newton_seq_norm_le 가 (3)의 도함수의 크기와 값의 어림이고, newton_seq_dist 는 수열의 두 항 사이의 거리를 (3)의 z 까지의 거리와 같은 한계로 누른다. 파일 머리말은 Keith Conrad 의 글을 대체로 따랐다고 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

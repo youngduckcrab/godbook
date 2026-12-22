@@ -11,9 +11,9 @@ requires: [prime-number, p-adic-integers, p-adic-numbers, polynomial-ring, evalu
 proof: full
 sources:
   - ref: caruso-p-adic-computations
-    loc: "1.2.1절 Hensel's Lemma, Lemma 1.7과 그 증명 (p.10)"
+    loc: "1.2.1절 Hensel's Lemma, Lemma 1.7과 그 증명 (p.10), Theorem 1.6의 증명 (p.11)"
     checked: original
-    note: "(1)의 부등식과 (2)의 부등식이 Lemma 1.7 의 (ii)와 (i)이다. 출처는 고계 도함수를 계승으로 나눈 다항식의 계수가 p진 정수라는 것과 테일러 공식으로 증명한다. 이 항목은 다항식에 X 를 곱하고 더하는 귀납으로 (1)의 등식을 얻는다."
+    note: "(1)의 부등식과 (2)의 부등식이 Lemma 1.7 의 (ii)와 (i)이다. 출처는 고계 도함수를 계승으로 나눈 다항식의 계수가 p진 정수라는 것과 테일러 공식으로 증명한다. 이 항목은 다항식에 X 를 곱하고 더하는 귀납으로 (1)의 등식을 얻는다. p.11 에서 뉴턴 수열을 따라 도함수의 크기가 그대로라는 것을 보이는 부분은 (3)과, 유일성을 보이는 부분은 (4)와 같은 논법이다."
   - ref: semmes-p-adic-numbers
     loc: "p.8, 식 (47)–(51); p.9, 식 (52)"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: mathlib4-p-adic-numbers
     loc: "padic_polynomial_dist, NumberTheory/Padics/Hensel.lean:44; a_soln_is_unique, NumberTheory/Padics/Hensel.lean:103"
     checked: original
-    note: "padic_polynomial_dist 가 (2)이다. a_soln_is_unique 는 근 a 와의 거리가 a 에서의 도함수의 크기보다 작은 근은 a 뿐이라는 것이고, (4)와 같은 내용이다. 증명도 근의 차로 묶어 내는 같은 방법이다."
+    note: "padic_polynomial_dist 가 (2)이다. a_soln_is_unique 는 근 a 와의 거리가 a 에서의 도함수의 크기보다 작은 근은 a 뿐이라는 것이고, (4)와 같은 내용이다. 증명도 근의 차로 묶어 내는 같은 방법이고, 그 안에서 쓰는 binom_expansion 이 (1)의 등식에 대응한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

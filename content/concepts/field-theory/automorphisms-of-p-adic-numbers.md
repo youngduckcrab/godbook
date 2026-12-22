@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 절댓값이 1 인 p진수가 제곱인지를 법 p(p = 2 이면 법 8)로 판정하는 방법을 적는다. (1)의 증명이 쓰는 도구이다. 출처의 이 부분은 자기동형을 다루지 않는다."
   - ref: judson-abstract-algebra
-    loc: "23.1 Field Automorphisms, Proposition 23.1 (p.293), Example 23.3 (p.294)"
+    loc: "23.1 Field Automorphisms, Proposition 23.1 (p.293), Example 23.3 (p.294); 23.5 Exercises, 연습문제 15 (p.309)"
     checked: original
-    note: "출처는 체의 자기동형 전체가 합성에 대하여 군을 이룬다는 것을 보이고, 켤레복소수를 취하는 함수가 ℂ 의 자기동형이라는 것을 예로 든다. 예시 '복소수체의 항등이 아닌 자기동형'과 겹친다."
+    note: "출처는 체의 자기동형 전체가 합성에 대하여 군을 이룬다는 것을 보이고, 켤레복소수를 취하는 함수가 ℂ 의 자기동형이라는 것을 예로 든다. 예시 '복소수체의 항등이 아닌 자기동형'과 겹친다. 연습문제 15 는 실수체의 자기동형이 양수를 양수로 보낸다는 것을 묻는다. 예시 '실수체에서 자기 자신으로 가는 준동형'의 첫 단계와 같은 사실이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
