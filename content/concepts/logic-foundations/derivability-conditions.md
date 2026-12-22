@@ -7,7 +7,7 @@ field: logic-foundations
 msc: ["03F40", "03F45"]
 level: undergrad
 summary: 자유변수가 많아야 x₁ 인 산술의 논리식 Prv 와 문장 집합 Γ 에 대해, 도출되면 Prv 도 도출된다는 (P1), 함의를 나눈다는 (P2), Prv 를 한 번 더 붙일 수 있다는 (P3)을 도출가능성 조건이라 한다. 증명 관계를 𝖰 에서 표현하는 논리식으로 만든 것은 (P1)을 만족한다. 세 조건을 만족해도 Prv 가 "도출된다"를 뜻하지는 않을 수 있다.
-requires: [substitution-of-closed-terms, free-variables-and-sentences, term-and-first-order-formula, derivability-first-order, godel-numbering-of-strings, nonstandard-model-of-arithmetic, structure-for-a-language, satisfaction-depends-on-free-variables, robinson-arithmetic, axiomatizable-theory, representable-function-and-relation, recursive-functions-are-representable-in-q, definable-relation-in-standard-model, godel-first-incompleteness-theorem]
+requires: [induction-rule-in-peano-arithmetic, substitution-of-closed-terms, free-variables-and-sentences, term-and-first-order-formula, derivability-first-order, godel-numbering-of-strings, nonstandard-model-of-arithmetic, structure-for-a-language, satisfaction-depends-on-free-variables, robinson-arithmetic, axiomatizable-theory, representable-function-and-relation, recursive-functions-are-representable-in-q, definable-relation-in-standard-model, godel-first-incompleteness-theorem]
 sources:
   - ref: open-logic-project-text
     loc: "Incompleteness and Provability 장, The Derivability Conditions for PA 절, 조건 P1–P4 와 그 앞뒤 설명, content/incompleteness/incompleteness-provability/provability-conditions.tex:30–67; Löb's Theorem 절, 연습문제, content/incompleteness/incompleteness-provability/lob-thm.tex:140–151; Introduction to Incompleteness 장, Overview of Incompleteness Results 절, content/incompleteness/introduction/overview.tex:84–98"
@@ -72,7 +72,7 @@ For an $L_A$-formula $\operatorname{Prv}$ with free variables among $x_1$ and an
 ## 증명
 
 :::idea
-(2)는 항과 논리식에 대한 귀납이다. 변수 $x$ 자리에 들어간 닫힌 항에는 $y$가 없으므로 뒤의 대입이 그것을 건드리지 않는다. (3)은 도출의 부호 $d$를 숫자항으로 넣어 $\exists$를 넣는다. (4)는 (P1)로 함의를 $\operatorname{Prv}$ 안에 넣고 (P2)로 나눈다.
+(3)은 도출의 부호 $d$를 숫자항으로 넣어 $\exists$를 넣는다. (4)는 (P1)로 함의를 $\operatorname{Prv}$ 안에 넣고 (P2)로 나눈다.
 :::
 
 :::proof
@@ -80,9 +80,7 @@ For an $L_A$-formula $\operatorname{Prv}$ with free variables among $x_1$ and an
 
 **(1)** 숫자항은 닫힌 $L_A$-항이므로([[nonstandard-model-of-arithmetic|산술의 비표준 모형]]의 (1)) 대입 (3)에 의해 $\operatorname{Prv}[A]$는 $L_A$-문장이다. 두 등식은 대입의 정의에서 나온다. $C$는 문장이므로 대입 (4)에 의해 $C(\underline{a}/x_1) = C$이다.
 
-**(2)** 먼저 $M$-항 $s$에 대한 귀납([[term-and-first-order-formula|항과 1차 논리식]]의 (2))으로 보인다. $s = \langle x \rangle$이면 $x \ne y$이므로 $s(t/x)(u/y) = t(u/y)$이고 $s(u/y)(t/x) = \langle x \rangle(t/x) = t$이다. $t$는 닫힌 항이므로 대입 (1)에 의해 $t(u/y) = t$이다. $s = \langle y \rangle$이면 $s(t/x)(u/y) = \langle y \rangle(u/y) = u$이고 $s(u/y)(t/x) = u(t/x) = u$이다. $x$도 $y$도 아닌 변수 $z$에서 $s = \langle z \rangle$이면 두 쪽이 모두 $\langle z \rangle$이다. $s = f s_1 \dots s_k$이면 두 대입이 모두 $s_1, \dots, s_k$마다 이루어지므로 귀납 가정에 의해 두 쪽이 같다.
-
-이제 $M$-논리식 $A$에 대한 귀납으로 보인다. $A$가 원자 논리식이면 $\bot$이거나, 대입이 그 안의 항마다 이루어지므로 앞의 결과에서 나온다. $\neg B$와 $(B \ast C)$에서는 대입이 각 부분에 이루어지므로 귀납 가정에서 나온다. $Q$가 $\forall$이나 $\exists$이고 $A = Q z B$라 하자. $z$가 $x$도 $y$도 아니면 두 쪽은 $Q z\, B(t/x)(u/y)$와 $Q z\, B(u/y)(t/x)$이고 귀납 가정에 의해 같다. $z = x$이면 $(Q x B)(t/x) = Q x B$이고 $y \ne x$이므로 $A(t/x)(u/y) = Q x\, B(u/y)$이며, $A(u/y)(t/x) = (Q x\, B(u/y))(t/x) = Q x\, B(u/y)$이다. $z = y$인 경우도 $x$와 $y$, $t$와 $u$의 역할을 바꾸면 같다.
+**(2)** [[induction-rule-in-peano-arithmetic|페아노 산술의 귀납 규칙]]의 (1)의 두 등식이다.
 
 **(3)** 관계의 표현의 정의에 의해 $\operatorname{FV}(P) \subseteq \{x_1, x_2\}$이므로 $\operatorname{FV}(\operatorname{Prv}) = \operatorname{FV}(P) - \{x_2\} \subseteq \{x_1\}$이다. $A$를 $L_A$-문장, $a = \ulcorner A \urcorner$라 하자. $x_2 \ne x_1$이므로 대입의 정의에 의해 $\operatorname{Prv}[A] = \exists x_2\, P(\underline{a}/x_1)$이다.
 

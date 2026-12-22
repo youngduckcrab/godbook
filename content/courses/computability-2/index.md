@@ -5,10 +5,9 @@ summary: 자기 자신의 표기를 쓰는 부분 재귀 함수를 주는 클리
 level: undergrad
 order: 37
 track: 기초
-requires: [language-of-math, number-theory-intro, analysis-intro, mathematical-logic-intro, set-theory-size-order-choice, computability-and-incompleteness]
-status: in-progress
-planned_units:
-  - 제2 불완전성 정리
+requires: [language-of-math, number-theory-intro, analysis-intro, mathematical-logic-intro, computability-and-incompleteness]
+status: complete
+planned_units: []
 ---
 
 앞 강의 "계산 가능성과 불완전성 정리"는 정지 집합 $\mathrm{K}$가 계산 가능 열거 집합이지만 결정가능 집합이 아니라는 것을 증명했습니다. 그다음 물음이 여럿 남습니다. 결정가능하지 않은 집합들은 서로 얼마나 어려울까요? 계산 가능 열거 집합 가운데 $\mathrm{K}$보다 쉬우면서도 결정가능하지 않은 것이 있을까요? 전역인 $\llbracket e \rrbracket_1$의 수 $e$ 전체처럼, 계산 가능 열거 집합도 아니고 그 여집합도 아닌 집합은 어디에 놓일까요? 이 강의는 이 물음들을 다루고, 끝에서 불완전성 정리로 돌아갑니다.
