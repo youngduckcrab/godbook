@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/GroupTheory/FreeGroup/Basic.lean, Mathlib/GroupTheory/FreeGroup/Reduce.lean, Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean, Mathlib/GroupTheory/CoprodI.lean, Mathlib/GroupTheory/PushoutI.lean, Mathlib/GroupTheory/PresentedGroup.lean, Mathlib/GroupTheory/Schreier.lean, Mathlib/Topology/Homotopy/Lifting.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-22 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: "Apache License 2.0 (각 파일 머리의 허락 문구)"
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 자유군, 자유곱, 표시, 슈라이어 보조정리, 피복 사상의 들어올림에 관한 파일을 묶어 등록했고, 같은 저장소의 다른 파일들은 다른 출처 항목으로 따로 등록되어 있다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. 각 파일 머리의 저자: FreeGroup/Basic.lean: Kenny Lau; FreeGroup/Reduce.lean: Kenny Lau; FreeGroup/NielsenSchreier.lean: David Wärn; CoprodI.lean: David Wärn, Joachim Breitner; PushoutI.lean: Chris Hughes; PresentedGroup.lean: Michael Howes, Newell Jensen, Osman Safa; Schreier.lean: Thomas Browning; Homotopy/Lifting.lean: Junyan Xu. 받은 파일의 sha256: FreeGroup/Basic.lean 6d3ba2385de9abac1d6fd720b14e075c1e445ecab6f6c384ea07fb02599a49f6, FreeGroup/Reduce.lean ae44cd9752904ec9c9ca52d87bcc8a6cb7f0dbc943adb2cf261a5d1f31d4a92c, FreeGroup/NielsenSchreier.lean 6e39a18a44bc7e83235d13eada8068139cb7f773da4b269aa3056870a5fb0ee7, CoprodI.lean 57010f1a71ff416292f6853d904f0360788d9e44aad0a673bae335b9a4f59dfe, PushoutI.lean eab3aa14f0719cf141745ab05ccbbd2a615f2f787147e750b64fca8e76db0f6b, PresentedGroup.lean 0d14c0c7ff90deded606748440b6402c7e52f5bdc17f58938450297d454f3491, Schreier.lean d264e76d8013e64dda12902a980b61ec9f7ebe5120ef19439b0a8a786b67dbbd, Homotopy/Lifting.lean f3d13adb884455a6856dcbc1d98bc1cf5cf4f7507c7592e46649a31ee7d82e30."
