@@ -13,6 +13,7 @@ ordinary-differential-equations: { title: 상미분방정식, title_en: Ordinary
 harmonic-analysis: { title: 조화해석, title_en: Harmonic analysis on Euclidean spaces, msc: "42" }
 functional-analysis: { title: 함수해석, title_en: Functional analysis, msc: "46" }
 topology: { title: 일반위상, title_en: General topology, msc: "54" }
+algebraic-geometry: { title: 대수기하, title_en: Algebraic geometry, msc: "14" }
 algebraic-topology: { title: 대수적 위상, title_en: Algebraic topology, msc: "55" }
 differential-geometry: { title: 미분기하, title_en: Differential geometry, msc: "53" }
 probability: { title: 확률론, title_en: Probability theory, msc: "60" }
