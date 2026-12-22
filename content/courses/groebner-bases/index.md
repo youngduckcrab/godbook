@@ -8,10 +8,7 @@ track: 대수
 requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, complex-numbers, polynomials-fields-and-galois, field-theory-2, ring-theory-2, combinatorics-and-graphs, representation-theory-of-finite-groups, set-theory-size-order-choice]
 status: in-progress
 planned_units:
-  - 부흐베르거 판정과 알고리즘
   - 소거
-  - 대수적 집합과 영점정리
-  - 해가 유한 개인 연립방정식
   - 응용
 ---
 
