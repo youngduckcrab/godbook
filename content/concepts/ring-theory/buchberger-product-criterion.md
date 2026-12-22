@@ -17,6 +17,10 @@ sources:
     loc: "6.3.3 Monomial orders, Example 6.3.17 (p.505), Exercise 6.3.8 (a) (p.506)"
     checked: original
     note: "출처의 x² − y, y² − z, z² − x 는 차수 사전식 순서에서 선두 지수가 둘씩 서로소이고, 출처는 이 열이 그대로 그뢰브너 기저이지만 사전식 순서에서는 그뢰브너 기저가 아니라고 적는다. Exercise 6.3.8 (a)는 이것을 변수가 n 개인 경우로 넓혀 묻는다. 두 경우 모두 (4)로 답할 수 있다. 확인 질문 '차수 사전식 순서에서 $(X^2 - Y,\\ Y^2 - X)$는 그뢰브너 기저인가? 사전식 순서에서는?'가 변수가 둘인 같은 꼴이다."
+  - ref: de-loera-et-al-graph-coloring-ideals
+    loc: "2.2 The Extra Hardness of Colorful Gröbner bases, Lemma 2.11 (p.7)과 증명 (p.8); 3.3 Correctness, Proposition 3.4 (p.11)"
+    checked: original
+    note: "Proposition 3.4 는 유한집합 P 의 서로소인 두 원소의 S-다항식이 P 로 0 까지 줄어든다는 진술이고, (3)의 첫 문장에 해당한다. 출처는 'relatively prime' 을 다항식에 대한 말로 적고, 12쪽에서 쓸 때는 한 다항식의 선두 단항식이 다른 다항식들과 서로소라는 것을 확인한다. 증명은 적지 않고 콕스, 리틀, 오셰이의 책을 가리킨다. Lemma 2.11 은 서로 겹치지 않는 변수를 쓰는 다항식 집합들의 합집합이 생성한 아이디얼의 축소 그뢰브너 기저가 각각의 축소 그뢰브너 기저의 합집합이라는 것이고, 선두항이 생성한 아이디얼로 증명한다. 다항식마다 다른 부정원 하나만 쓰는 경우는 (4)의 둘째 문장으로도 그뢰브너 기저임을 알 수 있고, 예시 '계산 없이 확인하는 그뢰브너 기저'가 그런 열이다."
 proof: full
 status: reviewed
 added: 2026-12-22
