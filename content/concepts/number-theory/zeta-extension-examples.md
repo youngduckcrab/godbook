@@ -13,7 +13,7 @@ sources:
   - ref: perez-marco-riemann-hypothesis
     loc: "2.2절 Value at negative integers, p.10; 2.3절 First proof of the functional equation, pp.11–12"
     checked: original
-    note: "음의 정수에서의 값과 자명한 영점, 함수 방정식을 적은 곳이다. 이 항목은 그 방정식을 실수부가 음수인 s 에 넣은 것이다. p.10 의 값 −1/12, 1/120, −1/252, 1/240 의 부호가 (3)의 부호와 맞는다."
+    note: "음의 정수에서의 값과 자명한 영점, 함수 방정식을 적은 곳이다. 이 항목은 그 방정식을 실수부가 음수인 s 에 넣은 것이다. p.10 의 값 −1/12, 1/120, −1/252, 1/240 의 부호가 (3)의 부호와 맞는다. 예시 's = −1 을 (2)에 넣기'의 값 −1/12 과 확인 질문 '제곱을 모두 더하면 0 인가요?'의 ζ(−2) = 0 도 p.10 에 있다."
   - ref: mathlib4-zeta
     loc: "zeta_eq_tsum_one_div_nat_cpow (RiemannZeta.lean:204–210)"
     checked: original

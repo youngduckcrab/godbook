@@ -11,9 +11,9 @@ requires: [zeta-on-the-punctured-plane, extended-gamma-function, complex-power-o
 proof: full
 sources:
   - ref: perez-marco-riemann-hypothesis
-    loc: "2.3절 First proof of the functional equation, pp.11–12, 식 (2.1)"
+    loc: "2.2절 Value at negative integers, p.10; 2.3절 First proof of the functional equation, pp.11–12, 식 (2.1)"
     checked: original
-    note: "식 (2.1)은 ζ(s) 를 ζ(1 − s) 로 나타낸 꼴이고 인수가 2^s π^(s−1) sin(πs/2) Γ(1 − s) 이다. (3)에서 두 지수함수의 차를 i 로 나눈 것이 2 sin(πs/2) 에 해당한다. 출처는 이 꼴을 먼저 경로 적분으로 얻고 p.12 에서 감마함수의 두 공식으로 대칭꼴을 끌어낸다. 이 항목은 거꾸로 대칭꼴에서 이 꼴로 간다. 출처는 복소수에서의 사인을 쓴다."
+    note: "식 (2.1)은 ζ(s) 를 ζ(1 − s) 로 나타낸 꼴이고 인수가 2^s π^(s−1) sin(πs/2) Γ(1 − s) 이다. (3)에서 두 지수함수의 차를 i 로 나눈 것이 2 sin(πs/2) 에 해당한다. 출처는 이 꼴을 먼저 경로 적분으로 얻고 p.12 에서 감마함수의 두 공식으로 대칭꼴을 끌어낸다. 이 항목은 거꾸로 대칭꼴에서 이 꼴로 간다. 출처는 복소수에서의 사인을 쓴다. 확인 질문 '실수에서의 (3)'의 식은 (2.1)을 실수에서 쓴 것이다. p.11 은 (2.1)에 s = 1 − 2n 을 넣어 ζ(2n) 을 구하고, 예시 'x = 2 와 x = 4'는 같은 두 값의 관계를 ζ(2), ζ(4) 에서 ζ(−1), ζ(−3) 쪽으로 쓴다. 그 두 값 −1/12, 1/120 은 p.10 에 있다."
   - ref: mathlib4-zeta
     loc: "riemannZeta_one_sub (RiemannZeta.lean:175–179)"
     checked: original

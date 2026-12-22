@@ -11,9 +11,9 @@ requires: [zeta-on-the-punctured-plane, completed-zeta-function, gamma-limit-pro
 proof: full
 sources:
   - ref: perez-marco-riemann-hypothesis
-    loc: "2.2절 Value at negative integers, p.10; 2.3절 First proof of the functional equation, p.12"
+    loc: "2.2절 Value at negative integers, p.10; 2.3절 First proof of the functional equation, p.12; 2.5절 The Riemann Hypothesis, p.14"
     checked: original
-    note: "출처는 1 − n 에서의 값을 베르누이 수로 적고, 거기에서 ζ(0) = −1/2 과 ζ(−2k) = 0 을 읽어 'trivial zeros' 라는 이름을 붙인다. 이 항목은 완비 제타 함수와 감마함수의 역수의 영점으로 증명한다. p.12 는 ξ 의 영점이 자명한 것을 뺀 ζ 의 영점이고 실수부가 1 보다 크거나 0 보다 작으면 ξ 가 0 이 아니라고 적는다. (2)는 실수부가 1 이거나 0 인 직선까지 넣은 것이다."
+    note: "출처는 1 − n 에서의 값을 베르누이 수로 적고, 거기에서 ζ(0) = −1/2 과 ζ(−2k) = 0 을 읽어 'trivial zeros' 라는 이름을 붙인다. 이 항목은 완비 제타 함수와 감마함수의 역수의 영점으로 증명한다. p.12 는 ξ 의 영점이 자명한 것을 뺀 ζ 의 영점이고 실수부가 1 보다 크거나 0 보다 작으면 ξ 가 0 이 아니라고 적는다. (2)는 실수부가 1 이거나 0 인 직선까지 넣은 것이다. 확인 질문 'ζ(−1) 은 왜 0 이 아닌가요?'의 수는 p.10 이 값 −1/12 로 적은 것이다. 반례 '(4)를 0 < Re s < 1 로 넓혀 읽기'의 14.1347… 은 p.14 에 실린 γ_1 = 14.134725… 와 같은 수이다."
   - ref: mathlib4-zeta
     loc: "riemannZeta_zero (RiemannZeta.lean:149–151), riemannZeta_neg_two_mul_nat_add_one (RiemannZeta.lean:171–173)"
     checked: original

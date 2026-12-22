@@ -13,7 +13,7 @@ sources:
   - ref: perez-marco-riemann-hypothesis
     loc: "2.3절 First proof of the functional equation, p.12; 2.5절 The Riemann Hypothesis, pp.13–14"
     checked: original
-    note: "p.12 는 ξ 의 영점이 실수부가 0 이상 1 이하인 'critical strip' 안에 있고, 실수가 아닌 영점 ρ 마다 1 − ρ, ρ 의 켤레, 1 − ρ 의 켤레도 영점이라고 적는다. 이 항목의 임계띠에는 경계의 두 직선을 넣지 않는다. p.14 는 리만 가설을 'Non-real zeros of the Riemann zeta function ζ are located in the critical line' 으로 진술하고, 역사와 맥락 절의 인용과 하디의 결과도 거기에 있다. p.14 의 리만의 계산값 14.134725 를 직관에 적었다."
+    note: "p.12 는 ξ 의 영점이 실수부가 0 이상 1 이하인 'critical strip' 안에 있고, 실수가 아닌 영점 ρ 마다 1 − ρ, ρ 의 켤레, 1 − ρ 의 켤레도 영점이라고 적는다. 이 항목의 임계띠에는 경계의 두 직선을 넣지 않는다. p.14 는 리만 가설을 'Non-real zeros of the Riemann zeta function ζ are located in the critical line' 으로 진술하고, 역사와 맥락 절의 인용과 하디의 결과도 거기에 있다. p.14 의 리만의 계산값 14.134725 를 직관에 적었다. p.13 은 Ξ(t) 의 영점이 t 의 허수부가 −1/2 이상 1/2 이하인 띠에만 있다는 리만의 말을 옮기는데, s = 1/2 + it 로 옮기면 (1)의 띠에 경계를 넣은 것이다."
   - ref: gelbart-miller-riemann-zeta
     loc: "1절, pp.3–4"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: loeffler-stoll-formalizing-zeta
     loc: "1.2절, p.45; 5절, pp.52–53"
     checked: original
-    note: "리만 가설의 형식화된 진술을 설명한다. p.45 는 음의 짝수의 자명한 영점을 뺀 모든 영점의 실수부가 1/2 이라고 적는다. 5절은 형식화에서 ζ(1) 에도 값을 주기 때문에 그 값이 0 이 아님을 확인해야 했던 사정을 적는다. 이 사이트에서는 1 이 정의역에 들지 않는다."
+    note: "리만 가설의 형식화된 진술을 설명한다. p.45 는 음의 짝수의 자명한 영점을 뺀 모든 영점의 실수부가 1/2 이라고 적는다. 5절은 형식화에서 ζ(1) 에도 값을 주기 때문에 그 값이 0 이 아님을 확인해야 했던 사정을 적는다. 이 사이트에서는 1 이 정의역에 들지 않는다. 반례 '(다)에서 뺀 점 1'이 다루는 점과 같은 점이다."
   - ref: mathlib4-zeta
     loc: "RiemannHypothesis (RiemannZeta.lean:181–186)"
     checked: original
