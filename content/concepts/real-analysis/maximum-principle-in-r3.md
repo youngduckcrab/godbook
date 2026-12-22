@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "평면의 연결 열린집합 위의 조화함수가 최댓값을 가지면 상수임을 평균값 성질로 보이게 하는 연습문제이다. (2)는 이것을 공간으로 옮긴 것이다."
   - ref: lebl-guide-complex-analysis
-    loc: "7.1.2 소절 Identity and the maximum principle, Theorem 7.1.11 과 그 증명, Exercise 7.1.11 (p.170); 7.1.1 소절, Exercise 7.1.9 와 그 각주 (p.168); 7.2절, Exercise 7.2.12 (p.178)"
+    loc: "7.1.2 소절 Identity and the maximum principle, Theorem 7.1.11 과 그 증명, Exercise 7.1.11 (p.170); 7.1.1 소절, Exercise 7.1.9 와 그 각주 (p.168); 7.2.1 소절, Proposition 7.2.1 (p.171); 7.2.2 소절, Exercise 7.2.12 (p.178); 7.2.3 소절, Exercise 7.2.24 (p.182)"
     checked: original
-    note: "Theorem 7.1.11 은 평면의 최대 원리를 정칙함수의 열린 사상 정리로 증명한다. Exercise 7.2.12 는 같은 것을 평균값 성질로 바로 보이게 한다. (3)은 Exercise 7.1.11 과 같은 종류의 진술로, 그 연습문제는 유계인 연결 열린집합의 폐포에서 연속이고 안에서 조화인 함수가 경계에서 최댓값과 최솟값을 갖는다고 한다. Exercise 7.1.9 는 평면 전체에서 음이 아닌 조화함수가 상수임을 묻고, 각주는 유계인 함수에 대한 짧은 증명으로 E. Nelson 의 논문(Proc. Amer. Math. Soc. 12 (1961), 995)을 가리킨다. (4)는 공간에서 유계인 경우이다. 이 항목은 그 논문과 대조하지 않았다."
+    note: "Theorem 7.1.11 은 평면의 최대 원리를 정칙함수의 열린 사상 정리로 증명한다. Exercise 7.2.12 는 같은 것을 평균값 성질로 바로 보이게 한다. (3)은 Exercise 7.1.11 과 같은 종류의 진술로, 그 연습문제는 유계인 연결 열린집합의 폐포에서 연속이고 안에서 조화인 함수가 경계에서 최댓값과 최솟값을 갖는다고 한다. (3)의 (ii)는 공간에서 하는 Proposition 7.2.1 과 같은 종류의 진술이다. Exercise 7.1.9 는 평면 전체에서 음이 아닌 조화함수가 상수임을 묻고, 각주는 유계인 함수에 대한 증명으로 E. Nelson 의 논문(Proc. Amer. Math. Soc. 12 (1961), 995)을 가리킨다. 각주는 그 증명의 내용을 적지 않는다. Exercise 7.2.24 는 Exercise 7.1.9 와 같은 진술을 하르나크 부등식으로 보이게 한다. (4)는 공간에서 유계인 경우이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -13,7 +13,7 @@ sources:
   - ref: guichard-calculus-online
     loc: "16.9 The Divergence Theorem, Theorem 16.9.1"
     checked: original
-    note: "(1)–(4)의 증명이 쓰는 발산 정리의 출처이다. 이 항목의 등식은 발산 정리의 벡터장을 함수와 그래디언트의 곱으로 잡은 것이다."
+    note: "(1)–(4)의 증명이 쓰는 발산 정리의 출처이다. 출처는 정리를 'Under suitable conditions' 라는 말로 진술한다. 이 항목의 등식은 발산 정리의 벡터장을 함수와 그래디언트의 곱으로 잡은 것이다."
   - ref: lebl-basic-analysis-2
     loc: "10.6절 Green's theorem, Example 10.6.6 (p.132), Exercise 10.6.3 (p.133)"
     checked: original

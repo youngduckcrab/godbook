@@ -11,9 +11,9 @@ requires: [set-operations, real-number-arithmetic, order-properties-of-reals, fi
 proof: full
 sources:
   - ref: guichard-calculus-online
-    loc: "16.7 Surface Integrals, Exercise 16.7.12"
+    loc: "16.7 Surface Integrals, Exercise 16.7.12; 16.1 Vector Fields, 식 (16.1.1)과 그 앞의 문단, Exercise 16.1.7; 16.3 The Fundamental Theorem of Line Integrals, Example 16.3.2, Exercise 16.3.11"
     checked: original
-    note: "전하가 만드는 전기장의 닫힌 겉면 위의 유량이 안에 든 전하에 비례한다는 가우스 법칙을 적고, 원점에서 뻗는 벡터장 ⟨x, y, z⟩ 와 정육면체에서 전하를 구하게 한다. (3)은 점전하 유한 개의 전기장에 해당하는 벡터장에서 가우스 법칙의 유량을 증명한 것이다. 예시 '정육면체의 한 면을 지나는 유량'은 같은 정육면체를 쓴다."
+    note: "전하가 만드는 전기장의 닫힌 겉면 위의 유량이 안에 든 전하에 비례한다는 가우스 법칙을 적고, 원점에서 뻗는 벡터장 ⟨x, y, z⟩ 와 정육면체에서 전하를 구하게 한다. (3)은 점전하 유한 개의 전기장에 해당하는 벡터장에서 가우스 법칙의 유량을 증명한 것이다. 예시 '정육면체의 한 면을 지나는 유량'은 같은 정육면체를 쓴다. 16.1절은 원점을 향하는 벡터장 −F_0 을 'inverse square law' 의 예로 들고 원점까지의 거리의 역수의 그래디언트로 적으며, Exercise 16.1.7 이 그것을 확인하게 한다. 확인 질문 'F_q 는 어떤 조화함수의 그래디언트와 관계있는가?'의 관계식과 같다. Example 16.3.2 와 Exercise 16.3.11 은 같은 벡터장의 선적분을 구한다."
   - ref: sadun-differential-forms
     loc: "2. Stokes' Theorem, 2절 뒤의 Exercise 8 (p.16)"
     checked: original

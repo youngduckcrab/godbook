@@ -11,13 +11,13 @@ requires: [set-operations, function, real-number-arithmetic, order-properties-of
 proof: full
 sources:
   - ref: carbery-brouwer-borsuk-ulam
-    loc: "1절 (p.1)"
+    loc: "1. Brouwer fixed point theorem (p.1)"
     checked: original
-    note: "출처는 닫힌 단위 공에서 구면으로 가고 구면의 점을 고정하는 연속미분가능한 사상이 있다고 가정한 뒤, 도함수의 행렬식의 적분이 한편으로 0 이고 스토크스 정리로는 공의 부피와 같다는 모순을 얻는다. 이 항목은 공 대신 상자에서 같은 계산을 하고, 사상을 두 번 연속미분가능한 것으로 제한한다. 출처는 이 증명을 do Carmo 의 책이 E. Lima 에게 돌린다고 적는다."
+    note: "출처는 닫힌 단위 공에서 구면으로 가고 구면의 점을 고정하는 연속미분가능한 사상이 있다고 가정한 뒤, 도함수의 행렬식의 적분이 한편으로 0 이고 스토크스 정리로는 공의 부피와 같다는 모순을 얻는다. 이 항목은 공 대신 상자에서 같은 계산을 하고, 사상을 두 번 연속미분가능한 것으로 제한한다. 출처는 do Carmo 의 책 Differential Forms and Applications 가 이런 줄기의 논법을 본질적으로 E. Lima 에게 돌린다고 적는다."
   - ref: liu-jacobian-determinant
-    loc: "Theorem 1.1 과 그 바로 뒤의 따름 (p.1)"
+    loc: "1. Introduction, Theorem 1.1 과 그 바로 뒤의 문단 (p.1); 2. Proof of Theorem 1.1 (pp.2–3); 3. Another proof using differential forms (pp.3–4)"
     checked: original
-    note: "유계인 영역에서 정해지고 경계에서 같은 두 번 연속미분가능한 두 사상의 도함수의 행렬식의 적분이 같다는 진술과, 그것에서 공의 수축사상이 없음을 얻는 말이 있다. (1)은 상자의 경우이다. 증명은 이 출처에서 가져오지 않았다."
+    note: "유계인 영역에서 정해지고 경계에서 같은 두 번 연속미분가능한 두 사상의 도함수의 행렬식의 적분이 같다는 진술과, 그것에서 공의 수축사상이 없음을 얻는 말이 있다. (1)은 상자의 경우이다. 출처의 2절은 여인수로 만든 벡터장의 발산이 0 이라는 것과 발산 정리로 증명하고, 3절은 도함수의 행렬식을 외미분으로 적어 스토크스 정리로 증명한다. (1)의 증명은 3절과 같은 발상이고, 경계에서 두 형식의 적분이 같다는 것을 입방체의 경계로 보인다."
   - ref: liu-zhang-change-of-variables
     loc: "Corollary 3.3 (p.5)"
     checked: original
@@ -25,7 +25,7 @@ sources:
   - ref: sadun-differential-forms
     loc: "5. de Rham Cohomology, 3절 Integration over a fiber and the Poincare Lemma, Exercise 5 (p.37)"
     checked: original
-    note: "공에서 구면으로 가는 수축사상이 없다는 것을 코호몰로지로 보이게 하는 연습문제이다. 이 항목의 증명과 다르다."
+    note: "수축사상 r : X → A 가 있으면 코호몰로지에서 r 이 주는 사상이 전사이고 포함사상이 주는 사상이 단사임을 보이게 하는 연습문제이다. 대괄호 안의 설명은 이것을 푸앵카레 보조정리, 구면의 코호몰로지와 함께 쓰면 단위 공에서 단위 구면으로 가는 수축사상이 없다는 또 다른 증명이 된다고 적는다. 이 항목은 코호몰로지를 쓰지 않는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

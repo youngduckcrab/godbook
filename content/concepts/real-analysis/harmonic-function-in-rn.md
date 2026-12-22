@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, real-valued-function, interval, square-root-e
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "7.1절 Harmonic functions, Definition 7.1.1 (p.165), 라플라시안의 각주 (p.166), Exercise 7.1.4 (p.168); 7.2.2 소절 Mean-value property, 첫 문단 (p.177)"
+    loc: "7.1절 Harmonic functions, Definition 7.1.1 (p.165), 라플라시안의 각주 (p.166), 정상 온도를 말하는 첫 문단 (p.165), Definition 7.1.5 뒤의 문단 (p.167), Exercise 7.1.2, Exercise 7.1.4, Exercise 7.1.6 (p.168); 7.2.2 소절 Mean-value property, 첫 문단 (p.177)"
     checked: original
-    note: "Definition 7.1.1 은 평면의 열린집합에서 두 번 연속미분가능하고 라플라시안이 0 인 실숫값 함수를 조화함수라 한다. 각주는 라플라시안을 아무 n 의 ℝⁿ 에서도 같은 식으로 정하고 조화함수가 모든 차원에 있다고 적는다. (4)는 7.2.2 소절의 첫 문단이 말하는 것으로, 그 문단은 한 변수의 조화함수가 일차식 Ax + B 라고 한다. Exercise 7.1.4 는 평면에서 정칙함수를 먼저 합성해도 조화함수라는 것을 묻는다. (3)의 (ii)는 닮음만 합성하는 대신 차원에 제한이 없다."
+    note: "Definition 7.1.1 은 평면의 열린집합에서 두 번 연속미분가능하고 라플라시안이 0 인 실숫값 함수를 조화함수라 한다. 각주는 라플라시안을 아무 n 의 ℝⁿ 에서도 같은 식으로 정하고 조화함수가 모든 차원에 있다고 적는다. (4)는 7.2.2 소절의 첫 문단이 말하는 것으로, 그 문단은 한 변수의 조화함수가 일차식 Ax + B 라고 한다. Exercise 7.1.4 는 평면에서 정칙함수를 먼저 합성해도 조화함수라는 것을 묻는다. (3)의 (ii)는 닮음만 합성하는 대신 차원에 제한이 없다. 직관이 드는 정상 온도는 7.1절의 첫 문단에도 있다. Exercise 7.1.2 의 b) 의 함수 xy 는 예시 '이차식의 라플라시안'의 x₁x₂ 와 같은 식이다. 원점을 뺀 평면에서 log|z| 가 조화함수라는 것(p.167)은 (5)의 n = 2 인 경우에 든다. Exercise 7.1.6 은 정칙함수의 절댓값의 제곱이 조화함수이면 그 정칙함수가 상수임을 묻고, 반례 '조화함수의 제곱이 조화함수가 아닌 경우'와 같은 종류의 물음이다."
   - ref: trench-real-analysis
-    loc: "5.4 The Chain Rule and Taylor's Theorem, 연습문제 5.4.9, trench_real_analysis.tex:25414–25425"
+    loc: "5.4 The Chain Rule and Taylor's Theorem, 연습문제 5.4.9, 5.4.10, 5.4.12 의 (b), trench_real_analysis.tex:25414–25424, 25429–25433, 25445–25454"
     checked: original
-    note: "극좌표로 쓴 평면의 라플라시안을 연습문제로 묻는다. 각에 따르지 않는 함수이면 그 식은 (5)의 식에서 n = 2 인 것이다."
+    note: "극좌표로 쓴 평면의 라플라시안을 연습문제로 묻는다. 각에 따르지 않는 함수이면 그 식은 (5)의 식에서 n = 2 인 것이다. 연습문제 5.4.10 은 a_u = b_v, a_v = −b_u 인 사상 (a, b)를 먼저 합성하면 f_xx + f_yy 에 a_u² + a_v² 이 곱해진다는 것을 묻고, 5.4.12 의 (b)는 (u + v, u − v)를 먼저 합성한 경우를 묻는다. 뒤의 것은 (3)의 (ii)에서 n = 2, λ = √2 인 경우와 같은 식이다."
   - ref: lebl-basic-analysis-2
     loc: "10.6절 Green's theorem, Example 10.6.6 (p.132), Exercise 10.6.7 의 a) (p.133)"
     checked: original

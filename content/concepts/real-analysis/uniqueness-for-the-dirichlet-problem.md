@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, function, real-number-arithmetic, order-
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "7.2절 The Dirichlet problem in a disc and applications, 첫 문단과 Proposition 7.2.1 과 그 증명 (pp.170–171), Exercise 7.2.5, Exercise 7.2.7, Exercise 7.2.8 (p.176)"
+    loc: "7.2절 The Dirichlet problem in a disc and applications, 7.2.1 소절 The Dirichlet problem in a disc and the Poisson kernel, 첫 문단과 Proposition 7.2.1 과 그 증명 (pp.170–171), Exercise 7.2.5, Exercise 7.2.7, Exercise 7.2.8 (p.176); 7.3절 Extending harmonic functions, Exercise 7.3.6 (p.187)"
     checked: original
-    note: "Proposition 7.2.1 은 평면의 유계인 연결 열린집합에서, 폐포에서 연속이고 안에서 조화인 두 함수가 경계에서 같으면 같다는 진술이고 최대 원리로 증명한다. 이 항목은 영역을 입방체가 매개하는 것으로, 함수를 영역을 포함하는 열린집합에서 두 번 연속미분가능한 것으로 제한하는 대신 차원에 제한이 없고, 최대 원리 대신 그린의 첫째 항등식을 쓴다. 디리클레 문제의 해가 있다는 것은 진술하지 않는다. Exercise 7.2.5 는 상반평면에서 유일하지 않다는 것을 묻고, 반례 '유계가 아닌 영역에서 구면의 값만 같은 두 조화함수'와 같은 종류이다. Exercise 7.2.7 의 c) 는 유계인 열린집합에 경계에서 0 이고 안에서 양수인 조화함수가 없다는 것을 묻는다. Exercise 7.2.8 은 두 원에서 값이 상수로 주어진 평면의 문제이고, 예시 '두 구면에서 값을 정한 조화함수'는 같은 물음을 공간에서 한다."
+    note: "Proposition 7.2.1 은 평면의 유계인 연결 열린집합에서, 폐포에서 연속이고 안에서 조화인 두 함수가 경계에서 같으면 같다는 진술이고 최대 원리로 증명한다. 이 항목은 영역을 입방체가 매개하는 것으로, 함수를 영역을 포함하는 열린집합에서 두 번 연속미분가능한 것으로 제한하는 대신 차원에 제한이 없고, 최대 원리 대신 그린의 첫째 항등식을 쓴다. 디리클레 문제의 해가 있다는 것은 진술하지 않는다. Exercise 7.2.5 는 상반평면에서 유일하지 않다는 것을 묻고, 반례 '유계가 아닌 영역에서 구면의 값만 같은 두 조화함수'와 같은 종류이다. Exercise 7.2.7 의 a) 는 상반평면에서 양수이고 실수축에서 0 인 조화함수를 찾게 하고, 반례 '경계의 일부에서만 0 인 조화함수'의 x₃ 과 같은 발상이다. Exercise 7.2.7 의 c) 는 유계인 열린집합에 경계에서 0 이고 안에서 양수인 조화함수가 없다는 것을 묻는다. Exercise 7.2.8 은 두 원에서 값이 상수로 주어진 평면의 문제이고, 예시 '두 구면에서 값을 정한 조화함수'는 같은 물음을 공간에서 한다. Exercise 7.3.6 은 상반평면에서 두 해의 차가 유계이면 두 해가 같다는 것을 묻는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
