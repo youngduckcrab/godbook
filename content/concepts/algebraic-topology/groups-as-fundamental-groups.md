@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, function, image-and-preimage, function-c
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "4절 The van Kampen theorem, Corollary 4.12 와 그 증명, p. 14"
+    loc: "4절 The van Kampen theorem, Corollary 4.12 와 그 증명, 그 뒤의 문장, p. 14; 7.14 소절 Cayley tables, Cayley graphs, and Cayley complexes, pp. 23–24"
     checked: original
-    note: "출처는 모든 군 G 에 대하여 π₁(X_G) ≅ G 인 2차원 CW 복합체 X_G 가 있다고 진술하고, 표시를 하나 골라 생성원마다 원을 하나씩 둔 쐐기공간에 관계를 따라 2차원 원판을 붙인다. 이 항목은 생성원과 관계가 유한 개일 때만 다루는 대신, 공간을 유클리드 공간의 콤팩트 부분집합으로 얻는다. 원판을 하나씩 붙이는 귀납과 좌표를 늘리는 식은 이 자리의 출처 증명에 없다."
+    note: "출처는 모든 군 G 에 대하여 π₁(X_G) ≅ G 인 2차원 CW 복합체 X_G 가 있다고 진술하고, 표시를 하나 골라 생성원마다 원을 하나씩 둔 쐐기공간에 관계를 따라 2차원 원판을 붙인다. 이 항목은 생성원과 관계가 유한 개일 때만 다루는 대신, 공간을 유클리드 공간의 콤팩트 부분집합으로 얻는다. 원판을 하나씩 붙이는 귀납과 좌표를 늘리는 식은 이 자리의 출처 증명에 없다. 7.14 소절은 같은 공간을 군의 표시에서 다시 만들고, Example 7.15 에서 C₂ = ⟨a | a²⟩ 이면 그 공간이 ℝP² 라고 적는다. Corollary 4.12 뒤의 문장은 두 군의 자유곱에는 두 공간의 쐐기공간이 대응한다고 적는다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "4절 The van Kampen theorem, Corollary 4.11 뒤의 문단, p. 13"
     checked: original

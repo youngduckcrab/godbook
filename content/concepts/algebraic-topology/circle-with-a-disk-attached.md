@@ -13,27 +13,27 @@ sources:
   - ref: moller-fundamental-group-covering-spaces
     loc: "4절 The van Kampen theorem, Corollary 4.11 뒤의 문단, p. 13"
     checked: original
-    note: "출처는 어떤 군이 공간의 기본군으로 나타나는지 물으면서, 군과 공간을 같은 줄에 놓아 'C_m = S¹ ∪_m D²' 라고 적는다. (2)가 이 문장이다. 출처는 붙인 공간을 식으로 주지 않고, 증명은 바로 앞의 Corollary 4.8 에 맡긴다. 이 항목은 붙인 공간을 ℂ × ℂ 의 부분집합으로 정하고 원판을 붙인 공간의 조건을 직접 확인한다."
+    note: "출처는 어떤 군이 공간의 기본군으로 나타나는지 물으면서, 군과 공간을 같은 줄에 놓아 'C_m = S¹ ∪_m D²' 라고 적는다. (2)가 이 문장이다. 출처는 붙인 공간을 식으로 주지 않고, 이 문장에 증명을 붙이지 않는다. 같은 쪽의 Corollary 4.8 을 X = S¹ 에 쓰면 이 문장이 나온다. 같은 쪽 Corollary 4.10 의 π₁(N_g) = ⟨a₁, …, a_g | ∏a_i²⟩ 에서 g = 1 이면 (2)의 n = 2 인 표시이다. 이 항목은 붙인 공간을 ℂ × ℂ 의 부분집합으로 정하고 원판을 붙인 공간의 조건을 직접 확인한다."
   - ref: moller-fundamental-group-covering-spaces
-    loc: "3절 The fundamental group of the circle, spheres, and lense spaces, Corollary 3.3 과 그 증명, p. 9; 7절, Example 7.15, p. 24"
+    loc: "3절 The fundamental group of the circle, spheres, and lense spaces, Corollary 3.3 과 그 증명, Corollary 3.5, p. 9; 7.14 소절 Cayley tables, Cayley graphs, and Cayley complexes, Example 7.15, p. 24, Example 7.19, pp. 25–26"
     checked: original
-    note: "Corollary 3.3 은 n > 1 이면 π₁(ℝPⁿ) = C₂ 라고 진술하고 피복 공간으로 증명한다. (4)의 (iii)은 n = 2 인 경우인데, 이 항목은 피복 공간 대신 (2)와 위상동형사상으로 얻는다. 출처가 두 원소를 나타내는 데 쓰는 경로 ω_j(s) = (cos(2πjs), sin(2πjs), 0, …, 0) 은 N 에서 (−1)^j N 으로 간다고 적혀 있으나, 이 식은 s = 1 에서 다시 N 이다. 끝점이 (−1)^j N 이 되려면 각이 πjs 여야 한다. (4)의 (iii)의 경로는 각을 πs 로 한 j = 1 인 경우이다. Example 7.15 는 군 C_m 의 케일리 복합체를 군으로 나눈 것이 원의 m 제곱 함수의 사상뿔이라고 적고, m = 2 이면 그것이 ℝP² 라고 적는다."
+    note: "Corollary 3.3 은 n > 1 이면 π₁(ℝPⁿ) = C₂ 라고 진술하고 피복 공간으로 증명한다. (4)의 (iii)은 n = 2 인 경우인데, 이 항목은 피복 공간 대신 (2)와 위상동형사상으로 얻는다. 출처가 두 원소를 나타내는 데 쓰는 경로 ω_j(s) = (cos(2πjs), sin(2πjs), 0, …, 0) 은 N 에서 (−1)^j N 으로 간다고 적혀 있으나, 이 식은 s = 1 에서 다시 N 이다. 끝점이 (−1)^j N 이 되려면 각이 πjs 여야 한다. (4)의 (iii)의 경로는 각을 πs 로 한 j = 1 인 경우이다. Example 7.15 는 군 C_m 의 케일리 복합체를 군으로 나눈 것이 원의 m 제곱 함수의 사상뿔이라고 적고, m = 2 이면 그것이 ℝP² 라고 적는다. (4)의 (ii)가 이 사실에 해당한다. Example 7.19 는 원에 원판을 m 개 붙인 공간이 이 사상뿔의 보편 피복 공간이고 m = 2 이면 그것이 구면이라고 적는다. Corollary 3.5 는 z 를 zⁿ 으로 보내는 함수가 원의 기본군에서 n제곱을 유도한다고 진술한다. (1)의 (ii)에서 원판의 테두리가 원을 n바퀴 도는 것과 같은 함수이다."
   - ref: chen-napkin
-    loc: "Constructions 장, The torus, Klein bottle, RPⁿ, CPⁿ 절의 Real projective space 소절, topology/constructions.tex:497–520"
+    loc: "Some topological constructions 장, The torus, Klein bottle, RPⁿ, CPⁿ 절의 Real projective space 소절, topology/constructions.tex:496–556, 656–665"
     checked: original
-    note: "출처는 사각형의 변을 붙이는 그림에서 ℝP² 를 시작하고, 이것이 테두리의 반을 나머지 반과 같게 본 원판과 같다고 설명한다. (4)의 (ii)가 이 설명을 식으로 적은 것이다."
+    note: "출처는 사각형의 변을 붙이는 그림에서 ℝP² 를 시작하고, 이것이 테두리의 반을 나머지 반과 같게 본 원판과 같다고 설명한다. 또 ℝP² 의 점을 원점을 지나는 직선으로 보고, 단위구면의 마주 보는 두 점이 같은 직선에 대응한다고 설명한다. 이 항목의 정의가 뒤의 것이다. (4)의 (ii)는 소절 끝의 예 ℝPⁿ as a cell complex 의 (c)와 같은 대상을 다룬다. 출처는 거기서 ℝP² 가 2차원 세포의 테두리를 ℝP¹ 에 두 번 감아 얻어진다고 적는다."
   - ref: chen-napkin
-    loc: "Covering projections 장, Regular coverings 절의 예 RP² 와 Fundamental group of RP², topology/cover-project.tex:519–556"
+    loc: "Covering projections 장, Regular coverings 절의 예 RP² 와 Fundamental group of RP², topology/cover-project.tex:517–562"
     checked: original
-    note: "출처는 원소가 둘인 군이 구면의 점을 마주 보는 점으로 보내는 작용의 궤도 전체로 ℝP² 를 다시 얻는다. 이 항목의 정의와 같은 두 점씩의 묶음이다. 이어 피복 S² → ℝP² 를 써서 기본군을 구한다."
+    note: "출처는 원소가 둘인 군이 구면의 점을 마주 보는 점으로 보내는 작용의 궤도 전체로 ℝP² 를 다시 얻는다. 이 항목의 정의와 같은 두 점씩의 묶음이다. 출처는 적도 아래의 점을 적도 위의 점과 합치고 적도의 점은 반만 남긴 뒤 펴서, 테두리를 반만 갖는 원판을 얻는다. (4)의 (ii)와 같은 발상이다. 이어 피복 S² → ℝP² 의 올이 두 점이라는 것에서 기본군의 원소가 둘이라는 것을 얻는다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "2.4.3 소절, Figure 2.4.3 앞의 문단, p. 18"
+    loc: "2.4.3 소절 Quotient Spaces, Figure 2.4.3 앞의 문단, p. 18; 4.3.4 소절 Projective Spaces, Definition 4.3.7 과 Theorem 4.3.7, p. 80; 12.3.4 소절 Pseudo-projective Spaces, Definition 12.3.2, p. 288"
     checked: original
-    note: "출처는 직사각형의 긴 변과 짧은 변을 모두 비틀어 붙인 것과, 구면에서 마주 보는 점(antipodal)끼리 붙인 것의 두 가지로 사영평면을 설명한다. 이 항목의 정의는 뒤의 것이다."
+    note: "출처는 직사각형의 긴 변과 짧은 변을 모두 비틀어 붙인 것과, 구면에서 마주 보는 점(antipodal)끼리 붙인 것의 두 가지로 사영평면을 설명한다. 이 항목의 정의는 뒤의 것이고, Definition 4.3.7 의 n = 2 인 경우이다. Theorem 4.3.7 은 Pⁿ 이 0 이상 n 이하의 차원마다 세포를 하나씩 갖는 CW 복합체라고 진술하고, 열린 북반구를 n차원 세포로 쓴다. (4)의 h 가 위쪽 반구를 원판으로 보는 것과 같은 발상이다. Definition 12.3.2 는 Sⁿ 에 (n + 1)차원 세포를 차수 h > 0 인 함수로 붙인 공간을 pseudo-projective space 라 한다. n = 1 이면 𝐌_h 와 같은 방식으로 붙인 공간이다."
   - ref: robins-algebraic-topology
-    loc: "Examples 소절(Homotopy), arxiv_version.tex:226–236"
+    loc: "Homotopy Theory 절, Homotopy of paths 소절, arxiv_version.tex:117–121; Examples 소절, arxiv_version.tex:226–236"
     checked: original
-    note: "출처는 사영평면을 단위원판의 테두리에서 마주 보는 점을 같게 본 것, 또는 구면에서 마주 보는 점을 같게 본 것으로 정하고 기본군이 ℤ₂ 와 동형이라고 적는다. 두 정의가 같다는 것이 (4)의 (ii)이다. 출처는 원판의 중심에서 위로 가서 (0, 1) 과 같은 점인 (0, −1) 을 거쳐 돌아오는 경로를 180° 돌려, 그 경로류가 자신의 역원과 같다는 것을 그림으로 설명한다."
+    note: "출처는 사영평면을 단위원판의 테두리에서 마주 보는 점을 같게 본 것, 또는 구면에서 마주 보는 점을 같게 본 것으로 정하고 기본군이 ℤ₂ 와 동형이라고 적는다. 두 정의가 같다는 것이 (4)의 (ii)이다. 출처는 원판의 중심에서 위로 가서 (0, 1) 과 같은 점인 (0, −1) 을 거쳐 돌아오는 경로를 180° 돌려, 그 경로류가 자신의 역원과 같다는 것을 그림으로 설명한다. 예시 '사영평면에서 반 바퀴와 한 바퀴'에서 구면의 적도를 북극 쪽으로 끌어 올리는 것은 117–121줄의 예와 같은 발상이다. 출처의 호모토피는 밑점을 묶어 두지 않는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

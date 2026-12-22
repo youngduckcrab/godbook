@@ -11,21 +11,21 @@ requires: [set, subset, set-operations, cartesian-product, function, image-and-p
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "4절 The van Kampen theorem, Corollary 4.10, p. 13"
+    loc: "4절 The van Kampen theorem, Corollary 4.6 뒤의 문장, p. 12, Corollary 4.10 과 그 뒤의 문단, p. 13"
     checked: original
-    note: "출처는 종수 g 인 콤팩트 곡면의 기본군을 π₁(M_g) = ⟨a₁, b₁, …, a_g, b_g | ∏[a_i, b_i]⟩, π₁(N_g) = ⟨a₁, …, a_g | ∏a_i²⟩ 로 적고 증명을 적지 않는다. (2)가 앞의 식의 g = 1 인 경우이다. 클라인 병은 g = 2 인 뒤의 경우이고, 관계는 a₁²a₂² 이다. (3)의 관계 aba⁻¹b 와는 생성원이 다르며, a₁ = a, a₂ = a⁻¹b 로 두면 관계 aba⁻¹b 는 a₁(a₁a₂)a₁⁻¹(a₁a₂) = a₁²a₂² 이 된다."
+    note: "출처는 종수 g 인 콤팩트 곡면의 기본군을 π₁(M_g) = ⟨a₁, b₁, …, a_g, b_g | ∏[a_i, b_i]⟩, π₁(N_g) = ⟨a₁, …, a_g | ∏a_i²⟩ 로 적고 증명을 적지 않는다. (2)가 앞의 식의 g = 1 인 경우이다. 클라인 병은 g = 2 인 뒤의 경우이고, 관계는 a₁²a₂² 이다. (3)의 관계 aba⁻¹b 와는 생성원이 다르며, a₁ = a, a₂ = a⁻¹b 로 두면 관계 aba⁻¹b 는 a₁(a₁a₂)a₁⁻¹(a₁a₂) = a₁²a₂² 이 된다. 뒤의 문단은 아벨화로 곡면들을 구별한다. (5)와 같은 발상이다. 거기에는 π₁(N_g) 의 아벨화가 ℤ^g × ℤ/2 라고 적혀 있으나, 위의 표시에서 계산하면 ℤ^{g−1} × ℤ/2 이고 g = 2 이면 (4)의 (ii)의 ℤ × ℤ₂ 이다. 예시 '한 점을 뺀 원환면과 클라인 병'은 Corollary 4.6 뒤의 문장 'punctured compact surfaces have free fundamental groups' 의 두 경우이다."
   - ref: moller-fundamental-group-covering-spaces
-    loc: "4.1절 Fundamental groups of knot and link complements, Corollary 4.13 뒤의 문단, p. 14"
+    loc: "4.1절 Fundamental groups of knot and link complements, Corollary 4.13 앞뒤의 문단, p. 14; 7절 The classification theorem, Example 7.13, p. 23"
     checked: original
-    note: "출처는 두 뫼비우스 띠의 합집합이 클라인 병이고 ℝ³ 에 넣을 수 없다고 증명 없이 적는다. 이 항목은 클라인 병을 ℂ × ℂ 안에 만들고, ℝ³ 에 관한 것은 다루지 않는다."
+    note: "출처는 두 뫼비우스 띠의 합집합이 클라인 병이고 ℝ³ 에 넣을 수 없다고 증명 없이 적는다. 이 항목은 클라인 병을 ℂ × ℂ 안에 만들고, ℝ³ 에 관한 것은 다루지 않는다. 출처의 X_{mn} 의 기본군은 ⟨a, b | a^m = b^n⟩ 이고 클라인 병은 m = n = 2 인 경우이다. 출처는 m 과 n 이 서로소인 경우를 다루는 자리에서 a^m = b^n 이 중심에 든다고 적는다. 확인 질문 '$\\pi_1(\\mathbf{K}, x_0)$에서 $[\\alpha]^2$은 $[\\beta]$와 교환되는가?'와 같은 발상이다. Example 7.13 은 이 군의 아벨화가 ℤ × ℤ/d(d 는 m 과 n 의 최대공약수)라고 적고, m = n = 2 이면 (4)의 (ii)이다."
   - ref: chen-napkin
-    loc: "Constructions 장, The torus, Klein bottle, RPⁿ, CPⁿ 절의 The torus 와 The Klein bottle 소절, topology/constructions.tex:377–495"
+    loc: "Some topological constructions 장, The torus, Klein bottle, RPⁿ, CPⁿ 절의 The torus 와 The Klein bottle 소절, topology/constructions.tex:378–494"
     checked: original
-    note: "출처는 사각형의 변을 짝지어 붙이는 그림으로 두 공간을 만들고, 2차원 세포가 붙는 차례를 원환면에서는 aba⁻¹b⁻¹, 클라인 병에서는 abab⁻¹ 로 적는다. (1)의 네 경로류의 곱이 출처의 attaching word 에 해당한다. 클라인 병의 글자는 a 와 b 의 구실이 이 항목과 반대이다. 출처의 abab⁻¹ 에서 a 와 b 를 맞바꾸면 baba⁻¹ 이고, 이것은 aba⁻¹b 의 켤레이다."
+    note: "출처는 사각형의 변을 짝지어 붙이는 그림으로 두 공간을 만들고, 2차원 세포가 붙는 차례를 원환면에서는 aba⁻¹b⁻¹, 클라인 병에서는 abab⁻¹ 로 적는다. (1)의 네 경로류의 곱이 출처의 attaching word 에 해당한다. 클라인 병의 글자는 a 와 b 의 구실이 이 항목과 반대이다. 출처의 abab⁻¹ 에서 a 와 b 를 맞바꾸면 baba⁻¹ 이고, 이것은 aba⁻¹b 의 켤레이다. 출처도 클라인 병을 3차원에서는 자기 자신과 만나지 않게 만들 수 없다고 적고, 자기 자신과 만나는 그림을 싣는다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "2.4.3 소절, Figure 2.4.1 과 그 설명, pp. 16–17; 4.3절, Example 4.3.4, pp. 79–80"
+    loc: "2.4.3 소절 Quotient Spaces, Figure 2.4.1 과 그 설명, p. 17; 4.3.2 소절 CW Complexes, Example 4.3.1, p. 76; 4.3.3 소절 Homology of CW Complexes, Example 4.3.4, pp. 79–80"
     checked: original
-    note: "출처는 직사각형의 마주 보는 변을 그대로 붙이면 원환면이고, 짧은 두 변을 비틀어 붙이고 긴 두 변을 그대로 붙이면 클라인 병이라고 설명한다. 뒤의 예에서는 두 공간을 직사각형을 접어 만든 것으로 보고 호몰로지를 구한다. (3)의 함수 κ 는 변 s = 0 과 s = 1 을 비틀어 붙이고 t = 0 과 t = 1 을 그대로 붙이는 함수이다."
+    note: "출처는 직사각형의 마주 보는 변을 그대로 붙이면 원환면이고, 짧은 두 변을 비틀어 붙이고 긴 두 변을 그대로 붙이면 클라인 병이라고 설명한다. Example 4.3.1 은 원환면을 2차원 세포 하나, 1차원 세포 둘, 0차원 세포 하나로 나눈다. Example 4.3.4 는 두 공간을 직사각형을 접어 만든 것으로 보고 호몰로지를 구한다. 클라인 병의 H₁ 은 ℤ ⊕ ℤ₂ 이고, (4)의 (ii)의 아벨화와 같은 군이다. (3)의 함수 κ 는 변 s = 0 과 s = 1 을 비틀어 붙이고 t = 0 과 t = 1 을 그대로 붙이는 함수이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
