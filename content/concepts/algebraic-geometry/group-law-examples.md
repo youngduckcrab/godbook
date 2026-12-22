@@ -11,9 +11,9 @@ summary: 유리수체 위의 타원곡선 세 개와 원소가 7개인 체 위�
 requires: [rational-numbers-field, finite-integral-domain-is-a-field, laws-of-exponents, order-of-an-element, cyclic-subgroup, points-of-an-elliptic-curve, points-of-elliptic-curves-examples, slope-of-chord-or-tangent, addition-on-elliptic-curve, group-law-on-elliptic-curve]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.2절 The Group Structure on an Elliptic Curve, SAGE Example 6.2.3 (p.126), FIGURE 6.3 (p.127); 6.4.3절 The Elliptic Curve Discrete Logarithm Problem, Problem 6.4.3 뒤의 예 (p.139); 6.6절 Exercises, 연습문제 6.2 (p.146)와 그 답 (p.153), 연습문제 6.4 (p.146)"
+    loc: "6.2절 The Group Structure on an Elliptic Curve, SAGE Example 6.2.3 (p.126), FIGURE 6.3 (p.127); 6.4.3절 The Elliptic Curve Discrete Logarithm Problem, Problem 6.4.3 뒤의 예 (p.139); 6.6절 Exercises, 연습문제 6.2 (p.146)와 그 답 (p.153), 연습문제 6.4 (p.146); 6.5.2절 The Rank of E(Q), 첫 문단과 SAGE Example 6.5.4 (p.141)"
     checked: original
-    note: "(1)의 곡선과 두 점, 두 합은 Example 6.2.3 의 것이다. 출처는 P + Q + Q + Q + Q 의 좌표를 Sage 로 구하고 과정을 적지 않으며, 이 항목은 중간의 점을 적어 계산한다. (2)의 곡선과 점은 연습문제 6.2 의 것이다. 출처의 답 'The second point of intersection is (129/100, 383/1000).' 은 접선이 곡선과 다시 만나는 점이고, 2·P 는 그 점의 부호를 바꾼 (129/100, −383/1000) 이다. (3)의 곡선은 연습문제 6.4 의 것인데, 출처는 거기에서 유한체 위의 점의 개수를 묻는다. (4)의 곡선과 다섯 점, 그리고 (2, 2) 의 3배가 (0, 6) 이라는 것은 6.4.3절의 예에 있다."
+    note: "(1)의 곡선과 두 점, 두 합은 Example 6.2.3 의 것이다. 출처는 P + Q + Q + Q + Q 의 좌표를 Sage 로 구하고 과정을 적지 않으며, 이 항목은 중간의 점을 적어 계산한다. p.141 은 같은 곡선에서 E(Q)/E(Q)_tor 가 점 (0, 2) 로 생성된다고 증명 없이 적는다. (2)의 곡선과 점은 연습문제 6.2 의 것이다. 출처의 답 'The second point of intersection is (129/100, 383/1000).' 은 접선이 곡선과 다시 만나는 점이고, 2·P 는 그 점의 부호를 바꾼 (129/100, −383/1000) 이다. (3)의 곡선은 연습문제 6.4 의 것인데, 출처는 거기에서 유한체 위의 점의 개수를 묻는다. Example 6.5.4 에는 이 곡선의 계수(rank)가 0 이라는 출력이 있다. (4)의 곡선과 다섯 점, 그리고 (2, 2) 의 3배가 (0, 6) 이라는 것은 6.4.3절의 예에 있다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

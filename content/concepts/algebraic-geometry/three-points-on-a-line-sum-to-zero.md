@@ -13,7 +13,7 @@ sources:
   - ref: stein-elementary-number-theory
     loc: "6.2절 The Group Structure on an Elliptic Curve, Theorem 6.2.2 뒤의 문단과 Proposition 6.2.4 (Geometric Group Law) (p.126), 그 증명 (p.127)"
     checked: original
-    note: "출처는 x좌표가 다른 두 점을 지나는 직선이 곡선과 만나는 나머지 점 Q = (λ² − x₁ − x₂, λx₃ + ν) 를 구한다. 이것을 합의 정의와 맞추면 (4)가 된다. 출처는 P₁ = P₂ 인 경우의 기하학적 설명에는 알맞은 해석이 필요하다고만 적는다. 이 항목은 겹치는 세 점을 삼차식의 인수분해로 나타내고, 그 꼴로 (1)–(3)을 진술하고 증명한다."
+    note: "출처는 x좌표가 다른 두 점을 지나는 직선이 곡선과 만나는 나머지 점 Q = (λ² − x₁ − x₂, λx₃ + ν) 를 구한다. 이것을 합의 정의와 맞추면 (4)가 된다. 출처는 알고리즘의 1, 2단계의 경우와 P₁ = P₂ 인 경우의 기하학적 설명에는 알맞은 해석이 필요하다고('requires suitable interpretation') 적는다. 이 항목은 겹치는 세 점을 삼차식의 인수분해로 나타내고, 그 꼴로 (1)–(3)을 진술하고 증명한다."
   - ref: zwegers-group-law
     loc: "4절 Geometric interpretation, 첫 문단 (p.5)"
     checked: original

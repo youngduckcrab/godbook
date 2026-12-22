@@ -11,9 +11,9 @@ summary: 타원곡선의 세 점이 두 기울기의 등식의 조건을 만족�
 requires: [field, elliptic-curve, points-of-an-elliptic-curve, slope-of-chord-or-tangent, addition-on-elliptic-curve, slope-identity-on-elliptic-curve, rational-numbers-field]
 sources:
   - ref: zwegers-group-law
-    loc: "1절 Introduction and statement of results, Theorem 1.5 와 그 뒤의 문단 (p.2); 2절 Proof of Lemma 1.1 and Theorem 1.5, Proof of Theorem 1.5 (p.4); 4절 Geometric interpretation (p.5–6)"
+    loc: "1절 Introduction and statement of results, Theorem 1.5 와 그 뒤의 문단 (p.2); 2절 Proof of Lemma 1.1 and Theorem 1.5, Proof of Theorem 1.5 (p.4); 3절 Proof of Theorem 1.4, Proof of Theorem 1.4 의 마지막 문단 (p.5); 4절 Geometric interpretation (p.5–6)"
     checked: original
-    note: "(1)은 Theorem 1.5 이고 c₁, c₂ 는 출처의 기호이다. 증명의 계산도 출처의 것을 따른다. (2)는 출처가 Theorem 1.4 의 증명 끝에서 공식이 P₁ 과 P₃ 을 바꾸어도 그대로라는 말로 쓰는 것을 따로 진술한 것이다. 직관의 포물선은 출처의 4절에 있다. 출처는 K = R 에서 세 점을 지나는 포물선 y = y₂ + (x − x₂)(c₁ + xc₂) 가 곡선과 만나는 넷째 점이 −(P₁ + P₂ + P₃) 임을 보이고, 두 점이나 세 점이 같은 경우도 다룬다."
+    note: "(1)은 Theorem 1.5 이고 c₁, c₂ 는 출처의 기호이다. 증명의 계산도 출처의 것을 따른다. (2)는 출처가 Theorem 1.4 의 증명 끝에서 공식이 P₁ 과 P₃ 을 바꾸어도 그대로라는 말로 쓰는 것을 따로 진술한 것이다. 직관의 포물선은 출처의 4절에 있다. 출처는 K = R 에서 세 점을 지나는 포물선 y = y₂ + (x − x₂)(c₁ + xc₂) 가 곡선과 만나는 넷째 점이 −(P₁ + P₂ + P₃) 임을 보이고, 두 점이 같은 경우도 다룬다. 세 점이 같은 경우에는 넷째 점의 x좌표를 적고 그 점이 −3P₁ 이라는 확인은 독자에게 맡긴다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

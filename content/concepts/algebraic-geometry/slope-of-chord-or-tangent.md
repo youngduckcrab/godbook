@@ -11,9 +11,9 @@ summary: 타원곡선의 좌표를 갖는 두 점 P₁, P₂ 가 서로 부호�
 requires: [field, polynomial-ring, elliptic-curve, points-of-an-elliptic-curve, line-and-elliptic-curve, multiple-roots-and-derivative, rational-numbers-field]
 sources:
   - ref: zwegers-group-law
-    loc: "1절 Introduction and statement of results, Lemma 1.1 (p.1); 2절 Proof of Lemma 1.1 and Theorem 1.5, 첫 문단 (p.2); 3절 Proof of Theorem 1.4, Lemma 3.1 (b) 의 증명 (p.4)"
+    loc: "1절 Introduction and statement of results, Lemma 1.1 (p.1); 2절 Proof of Lemma 1.1 and Theorem 1.5, 첫 문단 (p.2); 3절 Proof of Theorem 1.4, Lemma 3.1 (b) 의 증명 (p.4); 4절 Geometric interpretation, 첫 문단 (p.5)"
     checked: original
-    note: "기울기의 두 식과 x₃, y₃ 의 식은 Lemma 1.1 의 것이고, 출처의 α(P₁, P₂) 가 이 항목의 λ(P₁, P₂) 이다. 출처는 y₃ 의 두 식 −y₁ − α(x₃ − x₁) 과 −y₂ − α(x₃ − x₂) 를 함께 적고, 증명 끝에서 (1)의 다항식의 등식을 적는다. 이 항목은 직선 위의 두 근에서 셋째 근을 구하는 계산을 앞 항목에서 가져온다. (3)의 부호를 바꾼 두 점의 기울기는 Lemma 3.1 (b) 의 증명에 있다. (4)는 이 항목이 뒤의 인용을 위해 따로 적은 것이다."
+    note: "기울기의 두 식과 x₃, y₃ 의 식은 Lemma 1.1 의 것이고, 출처의 α(P₁, P₂) 가 이 항목의 λ(P₁, P₂) 이다. 출처는 y₃ 의 두 식 −y₁ − α(x₃ − x₁) 과 −y₂ − α(x₃ − x₂) 를 함께 적고, 증명 끝에서 (1)의 다항식의 등식을 적는다. 이 항목은 직선 위의 두 근에서 셋째 근을 구하는 계산을 앞 항목에서 가져온다. (3)의 부호를 바꾼 두 점의 기울기는 Lemma 3.1 (b) 의 증명에 있다. (4)에서 두 점이 같은 경우는 출처 4절이 K = R 에서 접한다는 성질이 직선을 하나로 정한다고 적는 것과 같은 내용이고, 이 항목은 아무 체에서 중근으로 진술한다."
   - ref: stein-elementary-number-theory
     loc: "6.2절 The Group Structure on an Elliptic Curve, Algorithm 6.2.1 의 3, 4단계와 그 뒤의 문장 (p.126)"
     checked: original

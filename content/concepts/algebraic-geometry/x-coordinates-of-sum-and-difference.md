@@ -11,11 +11,11 @@ summary: 타원곡선의 두 점 P, Q 에 대하여 P + Q 와 P − Q 의 x좌�
 requires: [field, elliptic-curve, points-of-an-elliptic-curve, slope-of-chord-or-tangent, addition-on-elliptic-curve, group-law-on-elliptic-curve, doubling-formula, unique-factorization-domain, divisibility-in-integral-domains, uniqueness-when-irreducibles-are-prime, universal-property-of-field-of-fractions, integral-domain, rational-numbers-field]
 sources:
   - ref: li-mordell-weil
-    loc: "2.4절 Heights on Elliptic Curves, Theorem 2.4.1 의 증명 (p.27–28)"
+    loc: "2.4절 Heights on Elliptic Curves, Theorem 2.4.1 의 증명 (p.27–28); 2.2절 The Descent Procedure and Height Function on Q, Lemma 2.2.1 (a) 의 증명 (p.17), (b) 의 증명 (p.18)"
     checked: original
-    note: "(2)의 두 식이 p.27 에 증명 없이 있다(출처는 분모를 (x₁ + x₂)² − 4x₁x₂ 로 적는다). 출처는 두 점의 x좌표 [α₁, β₁], [α₂, β₂] 에 [β₁β₂, α₁β₂ + α₂β₁, α₁α₂] 를 대응시키고, 합과 차의 세쌍이 처음 두 점의 세쌍의 이차식이라는 그림으로 (4)를 말한다. 두 점이 𝓞 이 아니라고 두고 시작하며, 두 점의 x좌표가 같은 경우는 따로 말하지 않는다. 그 이차식의 둘째 성분은 p.27 에 2u(At + v) 로, p.28 에 2u(At + v) + 4Bt² 으로 적혀 있고, (4)의 V 와 맞는 것은 뒤의 것이다. (5), (6)은 이 항목이 뒤의 계산에 쓰려고 더했다."
+    note: "(2)의 두 식이 p.27 에 증명 없이 있다(출처는 분모를 (x₁ + x₂)² − 4x₁x₂ 로 적는다). 출처는 두 점의 x좌표 [α₁, β₁], [α₂, β₂] 에 [β₁β₂, α₁β₂ + α₂β₁, α₁α₂] 를 대응시키고, 합과 차의 세쌍이 처음 두 점의 세쌍의 이차식이라는 그림으로 (4)를 말한다. 두 점이 𝓞 이 아니라고 두고 시작하며, 두 점의 x좌표가 같은 경우는 따로 말하지 않는다. 그 이차식의 둘째 성분은 p.27 에 2u(At + v) 로, p.28 에 2u(At + v) + 4Bt² 으로 적혀 있고, (4)의 V 와 맞는 것은 뒤의 것이다. (4)에서 U, V, W 가 모두 0 인 일이 없다는 것은 출처가 p.28 에서 그 세 이차식에 자명하지 않은 공통근이 없음을 보이는 것에 해당한다. (3)의 두 성분은 p.18 의 동차다항식 F(X, Z), G(X, Z) 의 값이다. p.17 에는 합 하나의 x좌표를 두 점의 x좌표와 yy₀ 로 적은 식이 있고, y₀ 의 부호를 바꾼 것과 더하면 (2)의 첫째 식이 된다. (5), (6)은 이 항목이 뒤의 계산에 쓰려고 더했다."
   - ref: mathlib4-elliptic-curves
-    loc: "정의 addSubMap, AddSubMap.lean:45–51; 정의 sym2x, AddSubMap.lean:145–154; 정리 addSubMap_sym2x_some_some, AddSubMap.lean:205–213; 정리 sym2x_add_sub_eq_addSubMap_sym2x, AddSubMap.lean:244–268"
+    loc: "정의 addSubMap, AddSubMap.lean:45–51; 정의 sym2x, AddSubMap.lean:145–154; 정리 addSubMap_sym2x_some_some, AddSubMap.lean:205–213; 정리 sym2x_add_sub_eq_addSubMap_sym2x, AddSubMap.lean:244–266"
     checked: original
     note: "(4)의 진술이 마지막 정리와 같은 말이다. 출처의 sym2x 는 두 점의 x좌표의 비에서 만든 세쌍 (ff′, fg′ + f′g, gg′) 이고, 정리는 P + Q 와 P − Q 의 세쌍의 0 이 아닌 배수가 P 와 Q 의 세쌍에 addSubMap 을 쓴 값과 같다고 말한다. 일반 바이어슈트라스 방정식의 꼴이고, y² = x³ + ax + b 에서는 b₂ = 0, b₄ = 2a, b₆ = 4b, b₈ = −a² 이라 세 성분이 차례로 이 항목의 W, V, U 이다. 출처의 증명은 P = Q, P = −Q, 하나가 무한원점, 나머지로 경우를 나누고, 마지막 경우의 계산은 기호 계산 명령에 맡긴다. 이 항목은 (2)에서 그 계산을 손으로 한다. 파일 머리의 주석은 이 사상을 높이의 어림에 쓰려 한다고 적는다."
 status: reviewed

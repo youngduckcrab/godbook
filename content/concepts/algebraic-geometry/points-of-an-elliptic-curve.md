@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 E(K) = {(x, y) ∈ K × K : y² = x³ + ax + b} ∪ {O} 라 쓰고 O 는 'at infinity' 에 있는 E 의 점으로 생각할 수 있다고 적는다. O 가 어떤 대상인지는 정하지 않는다. 이 항목은 O 를 𝐨 로 쓰고, F × F 에 들지 않는 대상 하나로 정했다. 출처의 E(K) 에는 계수가 기호에 없고, 이 항목은 계수를 아래첨자로 적는다. 부호를 바꾼 점은 출처의 Algorithm 6.2.1 에서 x₁ = x₂, y₁ = −y₂ 인 두 점의 합을 O 로 두는 단계에 나타난다. 확인 질문 '타원곡선 $y^2 = x^3 - x$의 점 $P$ 가운데 $P = -P$인 것을 $\\mathbb{R}$ 위에서 모두 구하라.' 의 곡선은 Example 6.5.12 의 E₁ 이고, 출처는 거기서 y ≠ 0 인 (유리수)점이 없다고 적는다."
   - ref: zwegers-group-law
-    loc: "1절 Introduction and statement of results, 첫 문단, Definition 1.2 와 Theorem 1.3 뒤의 문단 (p.1); 2절 첫 문단 (p.2)"
+    loc: "1절 Introduction and statement of results, 첫 문단, Definition 1.2 와 Theorem 1.3 뒤의 문단 (p.1); 2절 첫 문단 (p.2); 3절 Proof of Theorem 1.4, Lemma 3.1 (a) 와 그 증명 (p.4)"
     checked: original
-    note: "출처는 타원곡선을 {(x, y) ∈ K² | y² = x³ + ax + b} ∪ {𝒪} 라는 집합 자체로 두고 𝒪 를 'the point at infinity' 라 부른다. −P := (x, −y), −𝒪 = 𝒪 는 덧셈을 정의한 뒤 역원으로 나온다. 이 항목은 덧셈보다 먼저 이것을 정의로 둔다. (2)는 출처 2절 첫머리의 'if x₁ = x₂, then we have y₁² = y₂², so y₁ = ±y₂' 와 같은 내용이다."
+    note: "출처는 타원곡선을 {(x, y) ∈ K² | y² = x³ + ax + b} ∪ {𝒪} 라는 집합 자체로 두고 𝒪 를 'the point at infinity' 라 부른다. −P := (x, −y), −𝒪 = 𝒪 는 덧셈을 정의한 뒤 역원으로 나온다. 이 항목은 덧셈보다 먼저 이것을 정의로 둔다. (1)의 −(−P) = P 는 Lemma 3.1 (a) 이다. (2)는 출처 2절 첫머리의 'if x₁ = x₂, then we have y₁² = y₂², so y₁ = ±y₂' 와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

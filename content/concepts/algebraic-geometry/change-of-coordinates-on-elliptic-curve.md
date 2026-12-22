@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(5)가 연습문제 6.7 이다. 출처는 정수 계수의 방정식 가운데 해의 집합이 처음 방정식의 해의 집합과 일대일로 대응하는 것이 있음을 보이라고 하고, 답에서 방정식의 양변에 공통분모의 거듭제곱을 곱해 x 와 y 에 흡수시키라고 힌트를 준다. (1), (2)는 그 대응이 군의 동형사상임을 아무 체에서 보인 것이고, 증명은 이 항목이 썼다."
   - ref: dalawat-congruent-numbers
-    loc: "1절 Congruent numbers, Corollary 9 뒤의 문단 (p.7)"
+    loc: "1절 Congruent numbers, Corollary 9 뒤의 문단 (p.7); 6절 Elliptic curves : results and conjectures, THEOREM 18 뒤의, ℚ_p 위의 타원곡선을 다루는 문단 (p.15)"
     checked: original
-    note: "출처는 y 에 √α y 를 대응시키면 곡선 αy² = x³ − x 와 y² = x³ − x 가 ℚ(√α) 위에서 동형이라고 적는다. (4)는 d 가 체 안의 제곱이면 계수가 d²a, d³b 인 곡선이 처음 곡선과 같은 군을 준다는, 같은 종류의 사실이다."
+    note: "출처는 y 에 √α y 를 대응시키면 곡선 αy² = x³ − x 와 y² = x³ − x 가 ℚ(√α) 위에서 동형이라고 적는다. (4)는 d 가 체 안의 제곱이면 계수가 d²a, d³b 인 곡선이 처음 곡선과 같은 군을 준다는, 같은 종류의 사실이다. p.15 는 ℚ_p 위의 타원곡선의 계수를 변수를 바꾸어 ℤ_p 의 원소로 둘 수 있다고 적으며, (5)의 정수 계수로 바꾸기와 같은 종류의 일이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

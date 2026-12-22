@@ -11,9 +11,9 @@ summary: 타원곡선 y² = x³ + ax + b 의 점의 위수가 3 인 것은 x좌�
 requires: [field, polynomial-ring, evaluation-homomorphism, factor-theorem-for-polynomials, formal-derivative, multiple-roots-and-derivative, elliptic-curve, cubic-multiple-root-criterion, points-of-an-elliptic-curve, slope-of-chord-or-tangent, addition-on-elliptic-curve, group-law-on-elliptic-curve, doubling-formula, order-of-an-element, torsion-subsets-of-abelian-groups, order-of-a-finite-field, cauchy-theorem, order-divides-group-order, p-group, points-of-elliptic-curves-examples, rational-numbers-field]
 sources:
   - ref: zwegers-group-law
-    loc: "4절 Geometric interpretation, 첫 문단 (p.5)"
+    loc: "4절 Geometric interpretation, 첫 문단 (p.5)과 마지막 문단 (p.6)"
     checked: original
-    note: "출처는 실수 위에서, 접선이 곡선과 만나는 셋째 점이 겹친 횟수를 세어 −(P₁ + P₂) 라고 풀이한다. (2)의 (iii)은 이것을 P₁ = P₂ = P 이고 셋째 점도 P 인 경우에 다항식의 등식으로 적은 것이다. (1), (3), (4), (5)와 그 증명은 이 항목이 배점 공식에서 끌어냈다."
+    note: "출처는 실수 위에서, 접선이 곡선과 만나는 셋째 점이 겹친 횟수를 세어 −(P₁ + P₂) 라고 풀이한다. (2)의 (iii)은 이것을 P₁ = P₂ = P 이고 셋째 점도 P 인 경우에 다항식의 등식으로 적은 것이다. 출처의 마지막 문단은 세 점이 모두 P₁ 일 때 c₂ = (3x₁ − α²)/(2y₁) 로 두고 −3P₁ 을 넷째 점으로 적는데, (2)의 (ii)는 이 분자가 0 이라는 조건이다. (1), (3), (4), (5)는 이 출처가 다루지 않으며, 이 항목은 배점 공식에서 끌어낸다."
   - ref: stein-elementary-number-theory
     loc: "6.6절 Exercises, 연습문제 6.3 (p.146)과 그 답 (p.153)"
     checked: original

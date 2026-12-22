@@ -12,7 +12,7 @@ sources:
   - ref: stein-elementary-number-theory
     loc: "6.1절 The Definition, Definition 6.1.1 (p.124), Remark 6.1.3 (p.125); 6.6절 Exercises, 연습문제 6.1 (p.146)"
     checked: original
-    note: "출처는 체 K 위의 타원곡선을 a, b ∈ K 이고 −16(4a³ + 27b²) ≠ 0 인 방정식 y² = x³ + ax + b 로 정해지는 'curve' 라고 정의하고, 체의 표수를 정의에 적지 않는다. 표수가 2 이면 −16(4a³ + 27b²) 이 늘 0 이라 이 정의로는 타원곡선이 없고, 표수 3 에서도 'a similar problem' 이 있다고 Remark 6.1.3 에 적는다. 이 항목은 처음부터 표수가 2 와 3 인 체를 빼므로 (1)에 의해 두 조건 4a³ + 27b² ≠ 0 과 −16(4a³ + 27b²) ≠ 0 이 같다. 출처의 곡선을 이 항목은 쌍 (a, b) 로 정했다. 연습문제 6.1 은 −16(4a³ + 27b²) = 0 인 방정식을 하나 쓰게 하며, 반례 '두 근이 겹치는 삼차식' 이 그런 방정식이다."
+    note: "출처는 체 K 위의 타원곡선을 a, b ∈ K 이고 −16(4a³ + 27b²) ≠ 0 인 방정식 y² = x³ + ax + b 로 정해지는 'curve' 라고 정의하고, 체의 표수를 정의에 적지 않는다. 표수가 2 이면 −16(4a³ + 27b²) 이 늘 0 이라 이 정의로는 타원곡선이 없고, 표수 3 에서도 'a similar problem' 이 있다고 Remark 6.1.3 에 적는다. 같은 Remark 는 xy, y, x² 의 항을 더 넣은 방정식 y² + a₁xy + a₃y = x³ + a₂x² + a₄x + a₆ 을 쓰면 표수 2, 3 에서도 타원곡선을 정의할 수 있다고 적으며, 직관의 마지막 문단이 같은 말을 한다. 이 항목은 처음부터 표수가 2 와 3 인 체를 빼므로 (1)에 의해 두 조건 4a³ + 27b² ≠ 0 과 −16(4a³ + 27b²) ≠ 0 이 같다. 출처의 곡선을 이 항목은 쌍 (a, b) 로 정했다. 연습문제 6.1 은 −16(4a³ + 27b²) = 0 인 방정식을 하나 쓰게 하며, 반례 '두 근이 겹치는 삼차식' 이 그런 방정식이다."
   - ref: zwegers-group-law
     loc: "1절 Introduction and statement of results, 첫 문단 (p.1)"
     checked: original

@@ -13,7 +13,7 @@ sources:
   - ref: zwegers-group-law
     loc: "1절 Introduction and statement of results, Lemma 1.1 (p.1); 2절 Proof of Lemma 1.1 and Theorem 1.5, 첫 문단 (p.2), Lemma 2.1 의 증명 (p.2–3); 4절 Geometric interpretation, 첫 문단 (p.5)"
     checked: original
-    note: "출처는 Lemma 1.1 의 증명에서 f(x) = x³ + ax + b − (y₁ + α(x − x₁))² 의 근을 x₁, x₂ 로 확인하고(x₁ = x₂ 이면 f′(x₁) = 0 으로), 남은 일차 인수의 근을 x² 의 계수를 비교해 α² − x₁ − x₂ 로 구한다. (1)–(3)은 그 계산이고, 이 항목은 기울기를 미리 정하지 않고 아무 λ, ν 에 대해 진술한다. 출처의 α 가 이 항목의 λ 이고, y₁ − αx₁ 이 ν 이다. (3)의 역방향, 곧 중근이면 2y₁λ = 3x₁² + a 라는 것과 (4)는 이 항목이 따로 진술한 것이다. y₁ = 0 인 점에서 x₁ 이 x³ + ax + b 의 중근이 되면 가정에 어긋난다는 논법은 출처의 Lemma 2.1 의 증명 끝에도 있다. 출처의 4절은 K = R 에서 P₂ = P₁ 일 때의 직선이 곡선에 접한다고 하고, 셋째 만나는 점을 'counting multiplicities' 로 센다."
+    note: "출처는 Lemma 1.1 의 증명에서 f(x) = x³ + ax + b − (y₁ + α(x − x₁))² 의 근을 x₁, x₂ 로 확인하고(x₁ = x₂ 이면 f′(x₁) = 0 으로), 남은 일차 인수의 근을 x² 의 계수를 비교해 α² − x₁ − x₂ 로 구한다. (1)–(3)은 그 계산이고, 이 항목은 기울기를 미리 정하지 않고 아무 λ, ν 에 대해 진술한다. 출처의 α 가 이 항목의 λ 이고, y₁ − αx₁ 이 ν 이다. (3)의 역방향, 곧 중근이면 2y₁λ = 3x₁² + a 라는 것은 출처가 4절에서 K = R 일 때 P₁ 에서 접한다는 성질이 직선을 하나로 정한다고('This property uniquely determines ℓ') 적는 것에 해당한다. (4)는 이 항목이 따로 진술한 것이다. y₁ = 0 인 점에서 x₁ 이 x³ + ax + b 의 중근이 되면 가정에 어긋난다는 논법은 출처의 Lemma 2.1 의 증명 끝에도 있다. 출처의 4절은 K = R 에서 P₂ = P₁ 일 때의 직선이 곡선에 접한다고 하고, 셋째 만나는 점을 'counting multiplicities' 로 센다."
   - ref: stein-elementary-number-theory
     loc: "6.2절 The Group Structure on an Elliptic Curve, Algorithm 6.2.1 의 3, 4단계, Proposition 6.2.4 (p.126)와 그 증명 (p.127); 6.6절 Exercises, 연습문제 6.2 (p.146)"
     checked: original

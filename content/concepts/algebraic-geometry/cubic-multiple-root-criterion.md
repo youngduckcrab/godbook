@@ -13,7 +13,7 @@ sources:
   - ref: zwegers-group-law
     loc: "1절 Introduction and statement of results, 첫 문단 (p.1); 2절 Proof of Lemma 1.1 and Theorem 1.5, Lemma 2.1 의 증명 (p.2–3)"
     checked: original
-    note: "출처는 4a³ + 27b² ≠ 0 이 x³ + ax + b 에 중근이 없음을 보장한다고('ensures that the polynomial x³ + ax + b has no multiple zeroes') 증명 없이 적고, Lemma 2.1 의 증명 끝에서 y좌표가 0 인 점을 두고 이 사실을 쓴다. (1)이 그 사실이고, 여기 적은 증명은 이 사이트가 썼다."
+    note: "출처는 4a³ + 27b² ≠ 0 이 x³ + ax + b 에 중근이 없음을 보장한다고('ensures that the polynomial x³ + ax + b has no multiple zeroes') 증명 없이 적고, Lemma 2.1 의 증명 끝에서 y좌표가 0 인 점을 두고 이 사실을 쓴다. (3)의 (i)이 그 사실이고, 여기 적은 증명은 이 사이트가 썼다."
   - ref: stein-elementary-number-theory
     loc: "6.1절 The Definition, Definition 6.1.1 뒤의 문단 (p.124); 6.6절 Exercises, 연습문제 6.1 (p.146)"
     checked: original

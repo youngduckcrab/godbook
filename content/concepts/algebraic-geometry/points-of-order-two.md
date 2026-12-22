@@ -11,7 +11,7 @@ summary: 타원곡선 y² = x³ + ax + b 의 위수가 2 인 점은 x³ + ax + b
 requires: [field, polynomial-ring, factor-theorem-for-polynomials, evaluation-homomorphism, degree-of-a-polynomial, elliptic-curve, cubic-multiple-root-criterion, points-of-an-elliptic-curve, slope-of-chord-or-tangent, addition-on-elliptic-curve, group-law-on-elliptic-curve, doubling-formula, order-of-an-element, torsion-subsets-of-abelian-groups, order-of-a-finite-field, cauchy-theorem, order-divides-group-order, lagrange-theorem, cyclic-subgroup, rational-numbers-field, gauss-lemma, points-of-elliptic-curves-examples]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.5.3절 The Congruent Number Problem, Theorem 6.5.14 뒤의 문단 (p.145); 6.5.1절 The Torsion Subgroup of E(Q), 첫 문단의 예와 SAGE Example 6.5.3 (p.141)"
+    loc: "6.5.3절 The Congruent Number Problem, Theorem 6.5.14 뒤의 문단 (p.145); 6.5.1절 The Torsion Subgroup of E(Q), 둘째 문단의 예와 SAGE Example 6.5.3 (p.141)"
     checked: original
     note: "출처는 곡선 y² = x³ − n²x 의 위수가 유한한 유리수점이 𝓞, (0, 0), (n, 0), (−n, 0) 이라고 증명 없이 적는다. (3)은 이 네 점이 두 배 하면 무한원점인 점의 전부라는 것까지만 준다. p.141 의 예는 y² = x³ − 5x + 4 의 위수가 유한한 유리수점이 𝓞 과 (1, 0) 이라는 것이고, 예시 '근이 하나뿐인 삼차식' 이 같은 곡선을 쓴다. Example 6.5.3 에는 y² = x³ − 4x 의 위수가 유한한 유리수점의 군이 원소 2개인 순환군 둘의 직곱과 동형이라는 출력도 있다. (3)의 마지막 문장에서 n = 2 인 경우의 곡선이다."
   - ref: li-mordell-weil

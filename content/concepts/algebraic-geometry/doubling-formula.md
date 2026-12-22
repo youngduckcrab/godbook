@@ -11,11 +11,11 @@ summary: 타원곡선의 점을 두 배 한 점의 좌표를 처음 점의 좌�
 requires: [ring, field, polynomial-ring, evaluation-homomorphism, elliptic-curve, cubic-multiple-root-criterion, points-of-an-elliptic-curve, slope-of-chord-or-tangent, addition-on-elliptic-curve, group-law-on-elliptic-curve, rational-numbers-field]
 sources:
   - ref: li-mordell-weil
-    loc: "1절 Basic Properties of Elliptic Curves, Remark 1 (d), p.4; 2.2절 The Descent Procedure and Height Function on Q, Lemma 2.2.1 (b) 의 증명과 Sublemma 2.2.1, p.18; 2.4절 Heights on Elliptic Curves, Theorem 2.4.1 의 증명, p.28"
+    loc: "1절 Basic Properties of Elliptic Curves, Remark 1 (d), p.4; 2.2절 The Descent Procedure and Height Function on Q, Lemma 2.2.1 (b) 의 증명과 Sublemma 2.2.1, p.18–19; 2.4절 Heights on Elliptic Curves, Theorem 2.4.1 의 증명, p.28"
     checked: original
-    note: "x좌표의 식은 두 곳에 있다. p.4 는 일반 바이어슈트라스 방정식의 꼴이고, p.18 의 꼴이 y² = x³ + Ax + B 에서 이 항목의 (1)의 x좌표와 같다. 출처는 두 곳 모두에서 이 식을 증명 없이 적는다. (3)의 둘째 등식은 p.28 의 (12X² + 16A)φ(X) − (3X³ − 5AX − 27B)ψ(X) = 4(4A³ + 27B²) 를 4 로 나눈 것이고(출처의 φ 가 이 항목의 분자, ψ 가 분모이다), Sublemma 2.2.1 의 첫째 등식 f₁F − g₁G = 4ΔZ⁷ 에 Z = 1 을 넣고 4 로 나눈 꼴이다. 출처는 뒤의 등식을 ℚ[X, Z] 에서 적고, 이 항목은 가환환의 원소의 등식으로 적어 직접 전개한다. y좌표의 식과 (2), (4)의 증명은 이 항목이 썼다."
+    note: "x좌표의 식은 두 곳에 있다. p.4 는 일반 바이어슈트라스 방정식의 꼴이고, p.18 의 꼴이 y² = x³ + Ax + B 에서 이 항목의 (1)의 x좌표와 같다. 출처는 p.4 에서 이 식을 덧셈의 식의 특수한 경우라고 하고, 두 곳 모두 계산은 적지 않는다. (3)의 둘째 등식은 p.28 의 (12X² + 16A)φ(X) − (3X³ − 5AX − 27B)ψ(X) = 4(4A³ + 27B²) 를 4 로 나눈 것이고(출처의 φ 가 이 항목의 분자, ψ 가 분모이다), Sublemma 2.2.1 의 첫째 등식 f₁F − g₁G = 4ΔZ⁷ 에 Z = 1 을 넣고 4 로 나눈 꼴이다. 출처는 뒤의 등식을 ℚ[X, Z] 에서 적고, 이 항목은 가환환의 원소의 등식으로 적어 직접 전개한다. (4)는 출처가 p.28 에서 이 등식으로 φ(x) = 0 과 ψ(x) = 0 이 함께 성립할 수 없음을 보이는 것과 같은 내용이고, 이 항목은 (3)의 첫째 등식과 중근이 없다는 사실로 증명한다. 확인 질문 '$a$, $b$, $c$가 정수이고 $4a^3 + 27b^2 = 31$이라 하자. $c^3 + ac + b$와 $c^4 - 2ac^2 - 8bc + a^2$을 모두 나누는 자연수는 무엇일 수 있는가?' 의 발상은 출처가 p.18–19 에서 F(a, b) 와 G(a, b) 의 최대공약수가 4Δ 를 나눈다고 하는 것과 같다. 출처는 p.4 에서 합의 y좌표를 기울기로 적으며, 이 항목은 그것을 x 와 y 의 식으로 고쳐 (1)에 적는다."
   - ref: mathlib4-elliptic-curves
-    loc: "정리 addSubMap_sym2x_some_self 와 그 앞의 주석, AddSubMap.lean:215–222"
+    loc: "정리 addSubMap_sym2x_some_self 와 그 앞의 주석, AddSubMap.lean:215–223"
     checked: original
     note: "주석은 결과가 'the numerator and denominator of the duplication map on `x`-coordinates' 를 담는다고 적는다. 일반 바이어슈트라스 방정식의 b₂, b₄, b₆, b₈ 로 쓴 꼴이고, y² = x³ + ax + b 에서는 b₂ = 0, b₄ = 2a, b₆ = 4b, b₈ = −a² 이라 분자와 분모가 이 항목의 것이 된다."
   - ref: halbeisen-hungerbuhler-congruent

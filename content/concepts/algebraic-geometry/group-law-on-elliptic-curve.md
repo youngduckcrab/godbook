@@ -13,7 +13,7 @@ sources:
   - ref: zwegers-group-law
     loc: "1절 Introduction and statement of results, Theorem 1.3 과 그 뒤의 문단 (p.1), Theorem 1.4 (p.2); 3절 Proof of Theorem 1.4, Lemma 3.1 (p.4–5), Proof of Theorem 1.4 (p.5)"
     checked: original
-    note: "결합법칙의 증명은 출처의 것을 따른다. 출처는 O 가 있는 경우, P₃ = P₁, P₃ = −P₁, P₂ = −P₁, P₂ = −P₃, P₁ + P₂ = −P₃ 의 경우와 나머지로 나눈다. P₂ + P₃ = −P₁ 인 경우에는 앞 경우에서 P₁ 과 P₃ 을 바꾸면 P₁ + P₂ = −P₃ 과 같은 말임을 보이고 마지막 경우로 넘어간다. 이 항목은 이것을 경우 6 으로 따로 적는다. (4)와 (5)는 이 항목이 더한 것이다."
+    note: "결합법칙의 증명은 출처의 것을 따른다. 출처는 O 가 있는 경우, P₃ = P₁, P₃ = −P₁, P₂ = −P₁, P₂ = −P₃, P₁ + P₂ = −P₃ 의 경우와 나머지로 나눈다. P₂ + P₃ = −P₁ 인 경우에는 앞 경우에서 P₁ 과 P₃ 을 바꾸면 P₁ + P₂ = −P₃ 과 같은 말임을 보이고 마지막 경우로 넘어간다. 이 항목은 이것을 경우 6 으로 따로 적는다. (4)와 (5)는 이 출처가 다루지 않는다."
   - ref: stein-elementary-number-theory
     loc: "6.2절 The Group Structure on an Elliptic Curve, Theorem 6.2.2 (p.126), Proposition 6.2.4 의 증명 뒤의 문단들 (p.127–128), SAGE Example 6.2.5 (p.128)"
     checked: original
