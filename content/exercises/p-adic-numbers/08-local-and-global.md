@@ -1,6 +1,11 @@
 ---
 written_by: Claude
 status: reviewed
+sources:
+  - ref: aitken-lemmermeyer-hasse
+    loc: "2. Background, Example 2 의 뒷부분, p.3 — 문제 '한 곳만 빼고 모두 풀리는 x⁸ = 16'과 겹친다(출처는 16 이 모든 소수를 법으로 8제곱이고 X⁸ − 16Y⁸ = 0 이 법 32 에서 풀리지 않는다고 적는다)"
+  - ref: aitken-lemmermeyer-hasse
+    loc: "6. Counterexamples to the Hasse principle, Lemma 6, p.11–12, Theorem 4 와 Example 4, p.12 — 문제 '17 의 자리에 다른 소수를 넣은 x⁴ − qy⁴ = 2z²'과 겹친다(출처는 같은 가정의 q 를 U² − qW² = 2Z², UW = V² 의 꼴로 다룬다)"
 added: 2026-12-22
 ---
 
