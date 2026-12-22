@@ -8,10 +8,8 @@ track: 기초
 requires: [language-of-math, number-theory-intro, analysis-intro, mathematical-logic-intro, set-theory-size-order-choice, computability-and-incompleteness]
 status: in-progress
 planned_units:
-  - 생산적 집합, 창조적 집합, 단순 집합
   - 산술 위계
   - 지표 집합의 자리와 산술의 논리식
-  - 페아노 산술
   - 제2 불완전성 정리
 ---
 

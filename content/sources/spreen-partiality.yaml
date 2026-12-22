@@ -1,0 +1,10 @@
+type: paper
+authors: [Dieter Spreen]
+title: "How Much Partiality Is Needed for a Theory of Computability?"
+edition: arXiv v2 (2023년 11월 9일)
+year: 2023
+url: https://arxiv.org/abs/2305.06982
+arxiv: "2305.06982"
+access: open
+license: CC BY 4.0
+note: "2026-12-22 에 받은 PDF 를 확인했다. 인쇄 쪽 = PDF 쪽. 전역 함수와, 정의역이 자연수의 시작 구간인 유한 함수만으로 된 함수 모임의 번호 매기기 θ 로 계산 가능성 이론을 세우는 논문이라, 5절의 생산적·창조적 집합도 그 θ 가 정하는 계산 가능 열거 집합의 번호 매기기 W^A 로 정의한다. 28쪽은 이것이 고전적인 생산적·창조적 집합과 일치한다고 적는다. 이 사이트는 고전적인 부분 재귀 함수의 표기로 쓰므로 진술의 꼴과 증명의 발상만 인용한다."
