@@ -11,17 +11,17 @@ requires: [set, function, injective-surjective-bijective, number-of-elements-is-
 proof: full
 sources:
   - ref: robins-algebraic-topology
-    loc: "Examples 소절(Homotopy 절), arxiv_version.tex:219, 238–240"
+    loc: "Examples 소절(Homotopy Theory 절), arxiv_version.tex:219, 238–240"
     checked: original
     note: "출처는 꼭짓점이 v 개, 변이 e 개인 연결 그래프의 기본군이 생성원 n = e − (v − 1) 개의 자유군이라고 적고, n 을 'the number of edges in excess of a spanning tree' 라고 설명하며, 그래서 기본군이 아벨군이 아닐 수 있다고 덧붙인다. (1)과 (4)의 내용이다. 219 줄은 연결인 나무의 기본군이 자명하다고 적는다. (2)의 한 방향이다. 출처에 증명은 없다."
   - ref: kapovich-myasnikov-stallings-foldings
     loc: "Lemma 6.1, p.12–13, Lemma 8.2, p.20"
     checked: original
-    note: "출처는 위상공간 대신 방향과 이름표가 있는 접힌 그래프 Γ 에서, 꼭짓점 v 에서의 닫힌 경로가 읽는 원소들의 부분군을 다룬다. 생성나무 T 에 없는 변 e 마다 p_e = [v, o(e)]_T e [t(e), v]_T 로 두면 이들이 읽는 원소가 자유 기저라는 것이 Lemma 6.1 이고, T 에 없는 변의 개수가 변의 개수에서 꼭짓점의 개수를 빼고 1 을 더한 수라는 셈이 Lemma 8.2 의 증명에 있다. (1)의 자유 기저가 같은 꼴이다. 이 항목은 변 경로군에서 얻는다."
+    note: "출처는 위상공간 대신 방향과 이름표가 있는 접힌 그래프 Γ 에서, 꼭짓점 v 에서의 닫힌 경로가 읽는 원소들의 부분군을 다룬다. 생성나무 T 에 없는 변 e 마다 p_e = [v, o(e)]_T e [t(e), v]_T 로 두면 이들이 읽는 원소가 자유 기저라는 것이 Lemma 6.1 이고, T 에 없는 변의 개수가 변의 개수에서 꼭짓점의 개수를 빼고 1 을 더한 수라는 것이 Lemma 8.2 의 진술이다. 증명은 나무에서 꼭짓점의 개수가 변의 개수보다 하나 많다는 것((2)의 (다))을 쓴다. (1)의 자유 기저가 같은 꼴이다. 이 항목은 변 경로군에서 얻는다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "9.2 The Fundamental Group 절, p.192"
+    loc: "9.2 The Fundamental Group 절, p.192; 8.3 Cup Products 절, Example 8.3.2, p.175"
     checked: original
-    note: "출처는 8자 꼴의 기본군이 두 원소가 생성하는 비가환 자유군이라고 적는다. 예 '꼭짓점 하나를 함께 쓰는 두 삼각형' 과 같은 발상이다."
+    note: "출처는 8자 꼴의 기본군이 두 원소가 생성하는 비가환 자유군이라고 적는다. 예시 '꼭짓점 하나를 함께 쓰는 두 삼각형'과 같은 발상이다. Example 8.3.2 의 복합체에서 두 원에 해당하는 부분은 꼭짓점 a 를 함께 쓰는 두 삼각형 둘레 [a, b] + [b, c] + [c, a] 와 [a, d] + [d, e] + [e, a] 이고, 이 예시의 그래프와 같은 모양이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

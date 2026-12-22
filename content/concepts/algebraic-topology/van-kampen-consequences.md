@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, function, image-and-preimage, function-c
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "4절 The van Kampen theorem, Corollary 4.7 과 그 뒤 문단, Corollary 4.8 의 증명, Corollary 4.11 의 증명, p. 13; Corollary 4.6 의 증명, p. 12"
+    loc: "4절 The van Kampen theorem, Corollary 4.7 과 그 뒤 문단, Corollary 4.8 과 증명, Corollary 4.11 의 증명, p. 13; Corollary 4.6 의 증명과 그 뒤 문장, p. 12"
     checked: original
-    note: "(5)는 Corollary 4.7 뒤의 문단이 'As a very special case' 로 드는 것이다. 출처는 이어서 이것이 n > 1 일 때 Sⁿ 이 단일연결임을 다시 보여 준다고 적는다. 예 '2차원 이상의 구면'이 그 계산이고, 출처는 두 열린집합을 적지 않는다. (1)의 교집합이 축약가능한 경우는 출처가 Corollary 4.6 의 증명에서 쓴다. (2)의 (i)은 출처가 세포를 붙인 공간의 기본군을 구하는 Corollary 4.8 의 증명(p. 13)에서, B 가 축약가능하므로 π₁(Y) 는 π₁(A ∩ B) 의 상을 품는 가장 작은 정규부분군으로 π₁(A) 를 나눈 몫이라고 말하는 단계와 같다. (3)은 같은 증명의 n > 2 인 경우와, 차원이 3 이상인 다양체에서 점 하나를 빼는 Corollary 4.11 의 증명이 쓰는 것이다. 이 항목은 이것들을 융합곱의 성질에서 따로 떼어 증명한다."
+    note: "(5)는 Corollary 4.7 뒤의 문단이 'As a very special case' 로 드는 것이다. 출처는 이어서 이것이 n > 1 일 때 Sⁿ 이 단일연결임을 다시 보여 준다고 적는다. 예시 '2차원 이상의 구면'이 그 계산이고, 출처는 두 열린집합을 적지 않는다. (1)의 교집합이 축약가능한 경우는 출처가 Corollary 4.6 의 증명에서 쓴다. (2)의 (i)은 출처가 세포를 붙인 공간의 기본군을 구하는 Corollary 4.8 의 증명(p. 13)에서, B 가 축약가능하므로 π₁(Y) 는 π₁(A ∩ B) 의 상을 품는 가장 작은 정규부분군으로 π₁(A) 를 나눈 몫이라고 말하는 단계와 같다. (3)은 같은 증명의 n > 2 인 경우와, 차원이 3 이상인 다양체에서 점 하나를 빼는 Corollary 4.11 의 증명이 쓰는 것이다. Corollary 4.8 의 n = 2 인 경우는 세포를 붙인 경로의 류들이 생성하는 정규부분군으로 나눈 몫이다. 예시 '구멍 하나를 메우기'와 같은 발상이다. Corollary 4.6 의 뒤 문장은 콤팩트 곡면에서 점을 뺀 공간의 기본군이 자유군이라고 적는다. 예시 '두 점을 뺀 평면'과 같은 발상이다. 이 항목은 이것들을 융합곱의 성질에서 따로 떼어 증명한다."
   - ref: chen-napkin
     loc: "Fundamental groups 장, 문제 절의 문제 Special case of Seifert-van Kampen, topology/fundamental-group.tex:692–699"
     checked: original
-    note: "(5)의 기본군 부분이 이 문제이다. 출처는 X 가 U ∪ V 이고 교집합이 공집합이 아니며 경로연결일 때 두 기본군이 자명하면 X 의 기본군도 자명함을 보이라고 한다."
+    note: "(5)의 기본군 부분이 이 문제이다. 출처는 X 가 연결인 열린집합 U, V 의 합집합이고 교집합이 공집합이 아니며 경로연결일 때 두 기본군이 자명하면 X 의 기본군도 자명함을 보이라고 한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 첨자 집합 J 의 군들에 대하여, 준동형 φ 에 φ∘φ_j 들을 대응시키는 함수가 모든 군 H 에서 전단사인 군을 'coproduct (or free product)' 라 하고 기호 ⨿ 를 쓴다. 두 군일 때 (2)와 같은 조건이다. 만드는 방법은 다른 책을 가리킨다. 이어서 각 군이 자유곱의 부분군으로 들어 있다는 것((1)), 표시의 생성원과 관계를 각각 합친 것이 자유곱의 표시라는 것((7)), 자유곱에서 직곱으로 가는 준동형이 있다는 것((10)의 첫 문장)을 적는다. 이 항목은 곱셈표 표시로 군을 먼저 만들고 두 군의 경우만 다룬다."
   - ref: mathlib4-free-groups
-    loc: "CoprodI.lean:90–97 (Rel, CoprodI), 116–118 (of), 137–153 (lift), 176–177 (of_injective), 193–197 (mclosure_iUnion_range_of), 911–926 (FreeGroupBasis.coprodI 와 그 따름); PresentedGroup.lean:234–253 (coprodPresentations)"
+    loc: "CoprodI.lean:90–97 (Rel, CoprodI), 116–118 (of), 137–153 (lift), 172–177 (of_leftInverse, of_injective), 193–197 (mclosure_iUnion_range_of), 253–257 (range_eq_iSup), 911–926 (FreeGroupBasis.coprodI 와 그 따름); PresentedGroup.lean:234–253 (coprodPresentations)"
     checked: original
-    note: "출처는 모노이드의 족의 자유곱을 꼬리표 붙은 원소 전체 위의 자유 모노이드의 몫으로 만든다. 나누는 관계는 꼬리표 붙은 항등원을 지우는 것과 꼬리표가 같은 두 원소를 곱하는 것 둘이고, 주석에서 이것을 'categorical coproduct' 라 부른다. lift 는 (2)의 대응이 전단사라는 것이고, of_injective 는 (1)의 단사를 한쪽을 항등함수로 하는 준동형으로 보인다. FreeGroupBasis.coprodI 는 자유 기저들의 합이 자유곱의 자유 기저라는 것으로 (8)의 (i)이고, coprodPresentations 는 (7)에 해당한다."
+    note: "출처는 모노이드의 족의 자유곱을 꼬리표 붙은 원소 전체 위의 자유 모노이드의 몫으로 만든다. 나누는 관계는 꼬리표 붙은 항등원을 지우는 것과 꼬리표가 같은 두 원소를 곱하는 것 둘이고, 주석에서 이것을 'categorical coproduct' 라 부른다. lift 는 (2)의 대응이 전단사라는 것이고, of_injective 는 (1)의 단사를 한쪽을 항등함수로 하는 준동형으로 보인다. FreeGroupBasis.coprodI 는 자유 기저들의 합이 자유곱의 자유 기저라는 것으로 (8)의 (i)이고, coprodPresentations 는 (7)에 해당한다. mclosure_iUnion_range_of 는 (1)의 생성에, range_eq_iSup 은 (2)의 상에 대한 문장에 해당한다."
   - ref: leinster-basic-category-theory
     loc: "5.2절 Colimits: definition and examples, Definition 5.2.2, p.127"
     checked: original

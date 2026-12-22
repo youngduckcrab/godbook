@@ -10,17 +10,17 @@ summary: 군 C 에서 두 군 A 와 B 로 가는 준동형이 있을 때, 자유
 requires: [set, subset, set-operations, function, injective-surjective-bijective, inverse-function, function-composition, finite-set, group, subgroup, normal-subgroup, group-homomorphism, homomorphism-kernel-and-image, group-isomorphism, subgroup-generated-by-a-subset, quotient-group, canonical-homomorphism, homomorphism-through-a-quotient, first-isomorphism-theorem, number-groups, cyclic-subgroup, power-in-a-group, order-of-an-element, finite-preimages-lemma, category, categories-of-structures, isomorphism-in-a-category, coproduct, colimits-coequalizers-pushouts, free-group, universal-property-of-free-groups, normal-closure, group-presentation, changing-a-presentation, presentations-of-abelian-group-examples, free-product-of-groups]
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "4절 The van Kampen theorem, 식 (4.3)과 그 뒤, p. 11; Corollary 4.7, p. 13, Corollary 4.12 다음의 보기, p. 14; 7절, p. 22 의 X = X₁ ∪ X₂ 로 시작하는 문단"
+    loc: "4절 The van Kampen theorem, 식 (4.3)과 그 뒤, p. 11; Corollary 4.7, Corollary 4.8 의 증명, p. 13, Corollary 4.12 다음의 보기, p. 14; 7절, p. 22 의 X = X₁ ∪ X₂ 로 시작하는 문단, Example 7.13, p. 23"
     checked: original
-    note: "출처는 기본군의 자유곱에서 교집합의 원소마다 두 상의 몫을 모아 그것을 포함하는 가장 작은 정규부분군으로 나누는 것을 식 (4.3) 뒤에서 쓰고, Corollary 4.7 에서 그 군을 아래첨자가 붙은 ⨿ 로 적으며 'a push out, amalgamated product, of groups' 라 부른다. 정의의 몫군이 이것이다. p. 14 의 보기는 원환면 매듭의 여집합의 기본군을 두 무한 순환군의 융합곱으로 구해 생성원 a, b 와 관계 aᵐ = bⁿ 하나로 적는다. 예시 '두 무한 순환군을 배수로 붙이기'의 군은 m = 2, n = 3 인 경우이다. p. 22 의 문단은 두 준동형이 단사이면 두 군이 융합곱에 단사로 들어간다는 것을 'the Normal Form Theorem for Free Products with Amalgamation' 이라는 이름으로 다른 책에서 인용한다."
+    note: "출처는 기본군의 자유곱에서 교집합의 원소마다 두 상의 몫을 모아 그것을 포함하는 가장 작은 정규부분군으로 나누는 것을 식 (4.3) 뒤에서 쓰고, Corollary 4.7 에서 그 군을 아래첨자가 붙은 ⨿ 로 적으며 'a push out, amalgamated product, of groups' 라 부른다. 정의의 몫군이 이것이다. p. 14 의 보기는 원환면 매듭의 여집합의 기본군을 두 무한 순환군의 융합곱으로 구해 생성원 a, b 와 관계 aᵐ = bⁿ 하나로 적는다. 예시 '두 무한 순환군을 배수로 붙이기'의 군은 m = 2, n = 3 인 경우이다. Example 7.13 은 같은 군을 두 사상기둥을 붙인 공간의 기본군으로 다시 구한다. Corollary 4.8 의 증명은 한쪽 군이 자명할 때 융합곱을 다른 쪽 군의 몫, 곧 C 의 상을 품는 가장 작은 정규부분군으로 나눈 것으로 읽는다. (7)의 (i)이다. p. 22 의 문단은 두 준동형이 단사이면 두 군이 융합곱에 단사로 들어간다는 것을 'the Normal Form Theorem for Free Products with Amalgamation' 이라는 이름으로 다른 책에서 인용한다."
   - ref: mathlib4-free-groups
-    loc: "PushoutI.lean:51–60 (con, PushoutI), 88–97 (of_comp_eq_base), 99–108 (lift), 146–156 (homEquiv), 578–592 (of_injective)"
+    loc: "PushoutI.lean:12–17 (머리의 주석), 51–60 (con, PushoutI), 88–97 (of_comp_eq_base), 99–108 (lift), 145–156 (homEquiv), 578–593 (of_injective)"
     checked: original
     note: "출처는 군 하나에서 군의 족으로 가는 준동형들의 밂을 자유곱의 몫으로 정의하고, 파일 머리의 주석에서 모든 준동형이 단사인 경우를 따로 'amalgamated product' 라 부른다. 이 항목은 단사가 아닌 경우에도 융합곱이라 부른다. of_comp_eq_base 가 (1)의 등식, lift 와 homEquiv 가 (2)이다. of_injective 는 모든 준동형이 단사이면 각 군이 밂에 단사로 들어간다는 정리이고, 증명은 잉여류의 대표계를 하나 잡는다."
   - ref: leinster-basic-category-theory
-    loc: "5.2절 Colimits: definition and examples, Definition 5.2.11, Example 5.2.13, pp.130–131"
+    loc: "5.2절 Colimits: definition and examples, Definition 5.2.11, p.130, Examples 5.2.13, 5.2.14, p.131"
     checked: original
-    note: "출처는 밂을 쌍대극한으로 정의하고, 시작 대상에서 나가는 두 사상의 밂이 두 대상의 합(쌍대곱)이라고 적는다. (6)은 군에서 C 가 자명군인 경우로 같은 내용이다. (4)는 이 사이트의 밂의 정의로 읽은 것이고, 융합곱과 동형인 군이 𝔘 안에 주어진다는 가정을 둔다."
+    note: "출처는 밂을 쌍대극한으로 정의하고, 시작 대상에서 나가는 두 사상의 밂이 두 대상의 합(쌍대곱)이라고 적는다. (6)은 군에서 C 가 자명군인 경우로 같은 내용이다. (4)는 이 사이트의 밂의 정의로 읽은 것이고, 융합곱과 동형인 군이 𝔘 안에 주어진다는 가정을 둔다. Example 5.2.14 는 판 카펜 정리를, 조건을 더 만족하는 위상공간의 밂을 기본군으로 옮기면 군의 밂이 된다는 말로 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

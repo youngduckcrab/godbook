@@ -13,9 +13,9 @@ sources:
   - ref: moller-fundamental-group-covering-spaces
     loc: "4절 The van Kampen theorem, Example 4.2, p. 10, Corollary 4.12 다음의 보기, p. 14; 7절의 Example 7.20, p. 26, Example 7.21, p. 27"
     checked: original
-    note: "Example 4.2 는 위수가 2 인 두 순환군의 자유곱이 정수의 덧셈군과 위수가 2 인 군의 반직접곱과 같다는 것을 표시를 바꾸는 식 한 줄로 보이고((1)), 위수가 2 와 3 인 두 순환군의 자유곱이 PSL(2, Z) 라는 것은 더 어렵다고만 적는다. p. 14 의 보기는 위수가 m 과 n 인 두 순환군의 자유곱에서 위수가 유한한 원소의 위수 가운데 가장 큰 것과 아벨화의 위수로 {m, n} 을 되찾는다. (6)의 (ii)와 같은 논법이다. Example 7.20 은 (1)의 군의 몫군으로 위수가 6 인 이면체군을 들고, Example 7.21 은 (4)의 군의 케일리 복합체의 첫 부분을 그린다. 이 항목은 PSL(2, Z) 를 다루지 않는다."
+    note: "Example 4.2 는 위수가 2 인 두 순환군의 자유곱이 정수의 덧셈군과 위수가 2 인 군의 반직접곱과 같다는 것을 표시를 바꾸는 식 한 줄로 보이고((1)), 위수가 2 와 3 인 두 순환군의 자유곱이 PSL(2, Z) 라는 것은 더 어렵다고만 적는다. p. 14 의 보기는 위수가 m 과 n 인 두 순환군의 자유곱에서 위수가 유한한 원소의 위수 가운데 가장 큰 것과 아벨화의 위수로 {m, n} 을 되찾는다. (6)의 (ii)와 같은 논법이다. 같은 보기의 표시 ⟨a, b | aᵐ, bⁿ⟩ 이 (3)의 것이다. p. 14 는 또 ℤ ∗ ℤ 와 ℤ × ℤ 를 기본군으로 갖는 두 여집합이 위상동형이 아니라고 적는데, 두 군이 동형이 아니라는 (2)의 마지막 문장을 쓰는 것이다. Example 7.20 은 (1)의 군의 원소를 …, ba, b, e, a, ab, … 로 한 줄에 늘어놓은 그래프를 그린다. 예시 '$\\mathbb{Z}_2 \\amalg \\mathbb{Z}_2$의 원소를 두 가지로 적기'와 같은 대상이다. 이어서 이 군의 몫군으로 위수가 6 인 이면체군을 들고, Example 7.21 은 (4)의 군의 케일리 복합체의 첫 부분을 그린다. 이 항목은 PSL(2, Z) 를 다루지 않는다."
   - ref: mathlib4-free-groups
-    loc: "CoprodI.lean:928–942 (freeGroupEquivCoprodI)"
+    loc: "CoprodI.lean:930–938 (freeGroupEquivCoprodI)"
     checked: original
     note: "출처는 아무 집합 위의 자유군이 원소 하나 위의 자유군들의 자유곱과 동형임을 보인다. 원소가 둘인 집합일 때가 (2)이다."
 status: reviewed

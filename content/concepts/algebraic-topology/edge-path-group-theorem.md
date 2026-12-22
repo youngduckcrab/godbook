@@ -11,9 +11,9 @@ requires: [set, subset, cartesian-product, function, image-and-preimage, family-
 proof: full
 sources:
   - ref: joswig-computing-invariants
-    loc: "Fundamental Group 절, invariants-body.tex:556–562"
+    loc: "Fundamental Group 절, invariants-body.tex:556–564"
     checked: original
-    note: "출처는 연결된 유한 단체 복합체 Δ 와 생성나무의 변 집합 S 로 유한 표시 군 E(Δ, S) 를 정하고 'E(Δ,S) ≅ π(Δ)' 라고 적는다. (2)의 동형이다. 증명은 적지 않고 기본군의 조합적 접근은 Seifert 와 Threlfall 의 책 7장을 보라고 한다. 이 항목은 동형사상을 Ψ 로 밝히고, 열린 별과 르베그 수로 증명한다."
+    note: "출처는 연결된 유한 단체 복합체 Δ 와 생성나무의 변 집합 S 로 유한 표시 군 E(Δ, S) 를 정하고 'E(Δ,S) ≅ π(Δ)' 라고 적는다. (2)의 동형이다. 증명은 적지 않고 기본군의 조합적 접근은 Seifert 와 Threlfall 의 책 7장을 보라고 한다. 이 항목은 동형사상을 Ψ 로 밝히고, 열린 별과 르베그 수로 증명한다. 564 줄은 유한 표시를 갖는 군이 모두 어떤 유한 단체 복합체의 기본군이라고 적는다. (5)의 역이고 이 항목은 다루지 않는다."
   - ref: robins-algebraic-topology
     loc: "The fundamental group of a simplicial complex 소절, arxiv_version.tex:812–839"
     checked: original

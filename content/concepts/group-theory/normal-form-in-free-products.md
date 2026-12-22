@@ -11,13 +11,13 @@ requires: [set, set-operations, function, injective-surjective-bijective, functi
 proof: full
 sources:
   - ref: mathlib4-free-groups
-    loc: "CoprodI.lean:101–111 (Word), 273–280 (prod), 294–345 (Pair, rcons, rcons_inj), 421–428 (equivPair), 474–492 (summandAction 과 그 뒤), 576–601 (prod_smul, equiv), 612–622 (NeWord)"
+    loc: "CoprodI.lean:101–111 (Word), 273–280 (prod), 292–363 (Pair, rcons, rcons_inj), 421–428 (equivPair), 474–492 (summandAction 과 그 뒤), 576–601 (prod_smul, equiv), 611–617 (NeWord)"
     checked: original
     note: "출처의 Word 는 꼬리표 붙은 원소의 목록으로서 1 이 없고 이웃한 두 원소의 꼬리표가 다른 것이며, 이 항목의 교대 열이다. equiv 는 자유곱의 원소와 Word 사이의 전단사로 (1)에 해당한다. 증명의 길도 출처의 것과 같다. Word 를 첫 원소와 나머지의 쌍으로 바꾸어(equivPair) 각 군이 Word 에 작용하게 하고(summandAction), 이것을 자유곱의 작용으로 합친 뒤 빈 목록에 작용시킨다. 출처는 모노이드의 족에 대해 하고, 이 항목은 두 군에 대해 대칭군으로 가는 준동형으로 적는다. 머리의 주석은 참고 문헌으로 van der Waerden 의 1948년 논문을 든다."
   - ref: moller-fundamental-group-covering-spaces
-    loc: "4절 The van Kampen theorem, Corollary 4.12 다음의 보기, p. 14"
+    loc: "4절 The van Kampen theorem, 식 (4.1) 다음 문장과 Example 4.2, p. 10; Corollary 4.12 다음의 보기, p. 14"
     checked: original
-    note: "출처는 원환면 매듭의 여집합의 기본군을 다루면서, 자명군이 아닌 두 군의 자유곱은 원소가 두 군의 원소를 번갈아 늘어놓은 것이므로 중심이 자명하다고 괄호 안에 적고((4)의 (iii)), 위수가 m 과 n 인 두 순환군의 자유곱에서 위수가 유한한 원소는 두 군 가운데 하나의 원소와 켤레라고 적는다((5)의 특별한 경우)."
+    note: "출처는 원환면 매듭의 여집합의 기본군을 다루면서, 자명군이 아닌 두 군의 자유곱은 원소가 두 군의 원소를 번갈아 늘어놓은 것이므로 중심이 자명하다고 괄호 안에 적고((4)의 (iii)), 위수가 m 과 n 인 두 순환군의 자유곱에서 위수가 유한한 원소는 두 군 가운데 하나의 원소와 켤레라고 적는다((5)의 특별한 경우). p. 10 은 자유곱에 부분군으로 든 군들이 서로 교환되지 않는다고 적는다((4)의 (i)). Example 4.2 의 표시에서 위수가 2 인 두 생성원의 곱 c 는 무한 순환군을 생성한다. 반례 '위수가 유한한 두 원소의 곱의 위수가 무한한 경우'와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

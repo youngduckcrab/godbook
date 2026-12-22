@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: mathlib4-free-groups
-    loc: "CoprodI.lean:792–909 (lift_word_ping_pong, lift_injective_of_ping_pong)"
+    loc: "CoprodI.lean:792–909 (lift_word_ping_pong, lift_injective_of_ping_pong), 940–1056 (FreeGroup.injective_lift_of_ping_pong)"
     checked: original
-    note: "출처는 군의 족에 대해 진술하고 자유곱에서 나가는 준동형이 단사라고 결론짓는다. 가정은 첨자마다 공집합이 아닌 집합이 있고 이들이 둘씩 서로소라는 것, 첨자가 셋 이상이거나 원소가 셋 이상인 군이 있다는 것이다(802–811). 정리 앞의 설명은 원소가 셋 이상인 군이 있어야 한다는 조건이 첨자가 둘일 때만 필요하다고 적는다. 이 항목은 군이 둘인 경우만 진술하고, 서로소라는 가정 대신 두 집합이 같지 않다는 것만 가정하며, 두 군이 자명군이 아니라고 가정한다. (2)의 (i), (ii)는 lift_word_ping_pong(813–824), (1)의 증명에서 1 도 아니고 첫 항의 역원도 아닌 원소로 켤레를 취하는 단계는 lift_word_prod_nontrivial_of_head_card(840–853)의 길이다."
+    note: "출처는 군의 족에 대해 진술하고 자유곱에서 나가는 준동형이 단사라고 결론짓는다. 가정은 첨자마다 공집합이 아닌 집합이 있고 이들이 둘씩 서로소라는 것, 어느 군의 1 이 아닌 원소든 다른 첨자의 집합을 자기 첨자의 집합 안으로 보낸다는 것, 첨자가 셋 이상이거나 원소가 셋 이상인 군이 있다는 것이다(802–811). 첨자가 둘 이상이라는 가정은 833 줄에 따로 있다. 정리 앞의 설명은 원소가 셋 이상인 군이 있어야 한다는 조건이 첨자가 둘일 때만 필요하다고 적는다. 이 항목은 군이 둘인 경우만 진술하고, 서로소라는 가정 대신 두 집합이 같지 않다는 것만 가정하며, 두 군이 자명군이 아니라고 가정한다. (2)의 (i), (ii)는 lift_word_ping_pong(813–824), (1)의 증명에서 1 도 아니고 첫 항의 역원도 아닌 원소로 켤레를 취하는 단계는 lift_word_prod_nontrivial_of_head_card(840–853)의 길이다. 940–1056 은 이 정리를 무한 순환군들에 써서 자유군의 핑퐁 보조정리를 얻는다. 예시 '평면에서 밀기와 두 좌표 맞바꾸기'가 ℤ 쪽에서 0 이 아닌 모든 거듭제곱을 확인하는 것과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

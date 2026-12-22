@@ -11,17 +11,17 @@ requires: [set, function, group, group-homomorphism, group-isomorphism, number-g
 proof: full
 sources:
   - ref: robins-algebraic-topology
-    loc: "Examples 소절(2.4), arxiv_version.tex:226–230, 239–240"
+    loc: "Examples 소절(Homotopy Theory 절), arxiv_version.tex:226–229, 242; The fundamental group of a simplicial complex 소절, arxiv_version.tex:827–833, 845"
     checked: original
-    note: "출처는 공간으로서의 사영평면의 기본군이 원소가 둘인 군 ℤ₂ 와 동형이라고 하고 원판의 중심을 지나는 고리로 까닭을 설명하며, 원환면의 기본군은 𝕋 = S¹ × S¹ 에서 ℤ × ℤ 라고 적는다. (1)과 (2)는 같은 이름을 붙인 복합체의 변 경로군에 대한 계산이고, 복합체의 실현이 이 공간들과 위상동형이라는 것은 이 항목이 주장하지 않는다."
+    note: "출처는 공간으로서의 사영평면의 기본군이 원소가 둘인 군 ℤ₂ 와 동형이라고 하고 원판의 중심을 지나는 고리로 까닭을 설명하며, 원환면의 기본군은 𝕋 = S¹ × S¹ 에서 ℤ × ℤ 라고 적는다. (1)과 (2)는 같은 이름을 붙인 복합체의 변 경로군에 대한 계산이고, 복합체의 실현이 이 공간들과 위상동형이라는 것은 이 항목이 주장하지 않는다. 827–833 의 그림은 원환면 모양의 단체 복합체에 생성나무를 표시한 것이고, 845 는 그 복합체에서 나무 대신 삼각형 여덟 개로 된 부분 복합체를 쓰면 생성원이 더 줄어든다는 예이다. (2)와 같은 종류의 대상이고 복합체는 다르다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1절, Theorem 4.1.6–4.1.8, p.58"
+    loc: "4.1절, Theorem 4.1.6–4.1.8, p.58; 4.3절, Example 4.3.4, p.79–80"
     checked: original
-    note: "출처는 원환면, 클라인 병, 사영평면의 1차 호몰로지 군이 차례로 Z ⊕ Z, Z ⊕ Z₂, Z₂ 라고 진술한다. (2), (3), (1)의 군의 아벨화와 같은 군이다. 출처의 이 정리들은 호몰로지만 다룬다."
+    note: "출처는 원환면, 클라인 병, 사영평면의 1차 호몰로지 군이 차례로 Z ⊕ Z, Z ⊕ Z₂, Z₂ 라고 진술한다. (2), (3), (1)의 군의 아벨화와 같은 군이다. 출처의 이 정리들은 호몰로지만 다룬다. Example 4.3.4 는 원환면과 클라인 병의 호몰로지를 직사각형의 변을 붙여 계산한다. 예시 '호몰로지와 맞추어 보기'의 두 군이 거기에 나온다."
   - ref: joswig-computing-invariants
-    loc: "Fundamental Group 절, invariants-body.tex:556–562"
+    loc: "Fundamental Group 절, invariants-body.tex:556–562, 583–585"
     checked: original
-    note: "생성나무를 정하고 나무에 없는 변을 생성원, 삼각형을 관계로 하는 유한 표시로 기본군을 구하는 방법의 근거이다."
+    note: "생성나무를 정하고 나무에 없는 변을 생성원, 삼각형을 관계로 하는 유한 표시로 기본군을 구하는 방법의 근거이다. 583–585 줄은 1차 호몰로지 군이 기본군을 교환자 부분군으로 나눈 몫이고, 기본군이 아벨군이면 둘이 동형이라고 적는다. 예시 '호몰로지와 맞추어 보기'가 이것을 쓴다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

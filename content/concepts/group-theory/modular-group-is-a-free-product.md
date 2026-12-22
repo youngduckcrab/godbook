@@ -11,9 +11,9 @@ requires: [set, set-operations, function, injective-surjective-bijective, strong
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "4절 The van Kampen theorem, Example 4.2, p. 10; 7절의 Example 7.21, p. 27"
+    loc: "4절 The van Kampen theorem, Example 4.2, p. 10, Corollary 4.12 다음의 보기, p. 14; 7절의 Example 7.21, p. 27"
     checked: original
-    note: "Example 4.2 는 위수가 2 와 3 인 두 순환군의 자유곱이 PSL(2, Z) 와 같다고 적고, 증명은 하지 않으며 'the second one is more difficult' 라고만 한다. (4)가 이것이다. Example 7.21 도 같은 등식으로 시작한다. 출처의 PSL(2, Z) 가 이 항목의 몫군 SL₂(ℤ)/E 이고, 이 항목은 이 몫군에 따로 기호를 두지 않는다."
+    note: "Example 4.2 는 위수가 2 와 3 인 두 순환군의 자유곱이 PSL(2, Z) 와 같다고 적고, 증명은 하지 않으며 'the second one is more difficult' 라고만 한다. (4)가 이것이다. Example 7.21 도 같은 등식으로 시작한다. 출처의 PSL(2, Z) 가 이 항목의 몫군 SL₂(ℤ)/E 이고, 이 항목은 이 몫군에 따로 기호를 두지 않는다. p. 14 의 보기는 표시 ⟨a, b | aᵐ = bⁿ⟩ 의 군에서 aᵐ = bⁿ 이 중심에 있고, 그것이 생성하는 부분군으로 나누면 두 순환군의 자유곱이 되며 이 자유곱의 중심은 자명하다고 적는다. (2)의 M² = N³ = −I₂ 로 나누는 (4), 그리고 반례 '몫군으로 가지 않은 $SL_2(\\mathbb{Z})$ 자신'과 같은 발상이다."
   - ref: mathlib4-free-groups
     loc: "CoprodI.lean:792–909 (lift_injective_of_ping_pong)"
     checked: original

@@ -11,17 +11,17 @@ requires: [set, subset, set-operations, cartesian-product, function, image-and-p
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Some topological constructions 장, Disjoint union and wedge sum 절의 정의 wedge sum 과 예 S¹ ∨ S¹ is a figure eight, topology/constructions.tex:231–258"
+    loc: "Some topological constructions 장, Disjoint union and wedge sum 절의 정의 wedge sum 과 예 S¹ ∨ S¹ is a figure eight, 그 뒤 문단, topology/constructions.tex:233–263"
     checked: original
-    note: "출처는 쐐기공간을 서로소인 합 X ⨿ Y 에서 두 밑점만 같다고 한 몫공간으로 정의한다. 이 항목은 곱공간의 부분공간으로 정의하고, 두 정의를 잇는 성질인 '두 조각에서 정한 연속함수가 하나로 이어진다'를 (2)로 증명한다. 출처는 밑점이 무엇인지 분명하거나 상관없을 때 적지 않는다고 말한다. 이 항목의 기호 X ∨ Y 도 밑점을 적지 않는다."
+    note: "출처는 쐐기공간을 서로소인 합 X ⨿ Y 에서 두 밑점만 같다고 한 몫공간으로 정의한다. 이 항목은 곱공간의 부분공간으로 정의하고, 두 조각에서 정한 연속함수를 하나로 이을 수 있다는 성질을 (2)로 증명한다. 출처는 밑점이 무엇인지 분명하거나 상관없을 때 적지 않는다고 말한다. 이 항목의 기호 X ∨ Y 도 밑점을 적지 않는다. 예시 '두 원의 쐐기공간'은 출처의 예와 같은 대상이다."
   - ref: moller-fundamental-group-covering-spaces
-    loc: "4절 The van Kampen theorem, Corollary 4.6 과 증명, p. 12"
+    loc: "4절 The van Kampen theorem, Corollary 4.6 과 증명, p. 12; 4.1 Fundamental groups of knot and link complements, p. 14"
     checked: original
-    note: "(4)는 Corollary 4.6 에서 공간이 둘인 경우이다. 출처는 경로연결 공간의 집합 전체의 쐐기공간에 대하여, 밑점마다 그 점이 변형 수축인 열린 근방이 있으면 기본군이 자유곱이라고 진술한다. 증명의 길도 같다. 출처는 조각 Xⱼ 를 다른 조각들의 근방으로 두껍게 한 열린집합 Xⱼ′ 에 판 카펜 정리를 쓰고, 둘 이상의 교집합이 축약가능하며 Xⱼ 가 Xⱼ′ 의 변형 수축이라고 적는다. 이 항목은 그 변형 수축을 식으로 적어 확인한다."
+    note: "(4)는 Corollary 4.6 에서 공간이 둘인 경우이다. 출처는 경로연결 공간의 집합 전체의 쐐기공간에 대하여, 밑점마다 그 점이 변형 수축인 열린 근방이 있으면 기본군이 자유곱이라고 진술한다. 증명의 길도 같다. 출처는 조각 Xⱼ 를 다른 조각들의 근방으로 두껍게 한 열린집합 Xⱼ′ 에 판 카펜 정리를 쓰고, 둘 이상의 교집합이 축약가능하며 Xⱼ 가 Xⱼ′ 의 변형 수축이라고 적는다. 이 항목은 그 변형 수축을 식으로 적어 확인한다. p. 14 는 서로 걸린 두 원의 여집합이 (S¹ × S¹) ∨ S² 로 변형 수축된다고 적는다. 예시 '원환면과 원의 쐐기공간'과 같이 원환면에 다른 공간을 한 점에서 붙인 것이다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "8.3 절, Definition 8.3.3, Example 8.3.1, p. 175"
+    loc: "8.3 Cup Products 절, Definition 8.3.3, Examples 8.3.1, 8.3.2, p. 175–176"
     checked: original
-    note: "출처는 X ∨ Y 를 wedge product 라 부르고 'the union of X and Y with one point in common' 이라고 정한다. 예로 든 S¹ ∨ S¹ 이 8자 꼴이라는 것은 예 '두 원의 쐐기공간'과 같다."
+    note: "출처는 X ∨ Y 를 wedge product 라 부르고 'the union of X and Y with one point in common' 이라고 정한다. 예로 든 S¹ ∨ S¹ 이 8자 꼴이라는 것은 예시 '두 원의 쐐기공간'과 같다. Example 8.3.2 는 S¹ ∨ S¹ ∨ S² 를 원환면과 견주어, 호몰로지 군이 같지만 호모토피 동치가 아님을 코호몰로지 환으로 보인다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
