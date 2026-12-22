@@ -35,6 +35,7 @@
 ## 용어
 
 - 중심극한정리의 용어: **누적분포함수**·**확률공간의 열**(`cumulative-distribution-function`), **연속인 누적분포함수**·**분포수렴한다**·**표준화한** 확률변수(`convergence-in-distribution`), **공정한 부호**(`sums-of-random-signs`), **확률수렴한다**(`convergence-in-probability`), **표준정규 밀도로 잰 h 의 평균**(`normal-mean-of-bounded-continuous-function`), **이음 함수**(`smooth-transition-polynomial`), **시험함수**(`smoothed-indicator-function`), **I 의 좌표로 정해진다**(`independence-of-grouped-variables`), **표준화한 합**(`central-limit-theorem`), **삼각배열**·**표준화된/표준화한 삼각배열**·**린데베르그 조건**(`lindeberg-condition`), **랴푸노프의 조건**(`lyapunov-central-limit-theorem`), **스타인 해**(`stein-solution-for-half-line`), **독립 합의 가정**·**뺀 합**(`leave-one-out-identity`), **표본평균**·**표본분산**·**표본표준편차**(`sample-variance`), **상위 α 분위수**(`upper-normal-quantile`), **근사 신뢰구간**(`asymptotic-confidence-interval`), **순열**·**역전**·**역전표**·**기록**(`inversion-code-of-permutation`). "슬러츠키의 정리"는 `perturbation-of-convergence-in-distribution` 의 별칭으로만, "부호 다발"은 `sign-bundle-comparison` 의 제목과 글에만 쓴다. "랴푸노프"·"슬러츠키"의 역사 서술은 두지 않는다. 구별: 확률변수의 "분포수렴"·"확률수렴"은 점별 수렴·고른 수렴과 다른 말이고, `uniform-convergence-of-distribution-functions` 의 고른 수렴은 누적분포함수의 고른 수렴이다. "콜모고로프 거리"는 항목 id 에만 있고 기호가 없다.
+- 미분형식과 스토크스 정리의 이름과 구별: 치환의 역전의 수 inv(σ) 와 두 집합 사이의 역전의 수 inv(I, J)(`wedge-product`)는 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

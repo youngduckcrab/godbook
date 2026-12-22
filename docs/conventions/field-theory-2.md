@@ -29,6 +29,7 @@
 ## 용어
 
 - 체론 2: 작도와 원분다항식의 용어: **차수가 2인 확대**(`degree-two-extension`), **이차 탑**·**꼭대기**·**F 위의 이차 탑 안에 있다**(`quadratic-tower` — 근호 탑 가운데 지수가 모두 2인 것), **켤레에 닫혀 있다**(`conjugation-closed-subfield`), **a, b 를 지나는 직선**·**중심이 a 이고 b 를 지나는 원**(`lines-and-circles-through-points` — ℂ 의 부분집합이고 기호를 두지 않는다. 복소해석의 원 경로·위상수학의 원 𝕋 와 다른 쓰임), **Σ 로 그은 직선과 원**·**바로 작도할 수 있는 점**·**작도 열**·**작도할 수 있는 점**(`constructible-point` — "작도할 수 있는 수"는 제목·별칭의 말로만 쓴다), **각 θ 를 작도할 수 있다**(`constructible-angles`), **가환환 값의 유한집합 위의 곱**·**나열**(`product-over-a-finite-set-in-a-commutative-ring` — "나열"은 유한군의 표현론의 `sum-over-a-finite-set-in-an-abelian-group` 과 같은 뜻), **X 에 X^m 을 대입한 다항식**(`power-minus-one-is-separable-mod-p`), **원분다항식**(`cyclotomic-polynomial`), **Φ_n 에 대응하는 정수 계수 다항식**(`cyclotomic-polynomial-is-irreducible` (2)), **n번째 원분체**·**E 로 제한한 켤레**(`cyclotomic-field`), **페르마 소수**(`fermat-prime`), **정 n각형을 작도할 수 있다**(`constructible-regular-polygon` — n ≥ 3. 군론 2 의 이면체군 D_n 이 쓰는 정다각형과 잇는 진술은 없다), **원시원**(`primitive-element`), **F 위의 켤레**(`galois-group-and-conjugates`). "원시"는 이 강의에서 원시원에만 쓰고, 1 의 원시 n제곱근(다항식환과 체), 원시 다항식(환론 2), 원시근(정수론 2), 복소 원시함수(복소해석)와 다른 말이다. "켤레"도 복소켤레, 군의 켤레(켤레류), 이 강의의 "E 로 제한한 켤레"와 "F 위의 켤레"가 서로 다른 뜻이다.
+- 미분형식과 스토크스 정리의 이름과 구별: **입방체 배적**의 입방체는 정육면체이고, 그 강의의 **k-입방체**(`cube-in-rn`)는 상자에서 ℝⁿ 으로 가는 사상이다.
 
 ## 증명되어 번호로 인용하는 것
 

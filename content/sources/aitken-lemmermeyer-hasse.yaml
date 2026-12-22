@@ -1,0 +1,10 @@
+type: paper
+authors: [Wayne Aitken, Franz Lemmermeyer]
+title: "Counterexamples to the Hasse principle"
+edition: "arXiv:1108.6310v1"
+year: 2011
+url: https://arxiv.org/abs/1108.6310
+arxiv: "1108.6310"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)"
+note: "PDF 는 18쪽이고 인쇄 쪽과 PDF 쪽이 같다. 제목은 PDF 첫 쪽에 인쇄된 것이다. p진수를 본문에서 쓰지 않고 '모든 p^k 를 법으로 하는 원시해가 있다'는 것으로 국소에서 풀린다는 말을 정한다. p진수와의 관계는 부록 A 에 있다."

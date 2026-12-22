@@ -1,0 +1,10 @@
+type: paper
+authors: [Xavier Caruso, Marc Mezzarobba, Nobuki Takayama, Tristan Vaccon]
+title: "Fast evaluation of some p-adic transcendental functions"
+edition: "arXiv:2106.09315v1"
+year: 2021
+url: https://arxiv.org/abs/2106.09315
+arxiv: "2106.09315"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)"
+note: "15쪽. 인쇄 쪽과 PDF 쪽이 같다. ℚ_p 의 유한 확대체 K 위에서 p진 함수의 값을 계산하는 알고리즘을 다룬다. 이 사이트는 p진 로그와 지수함수를 정하는 3.1절과 3.2절(3–5쪽)만 쓴다. 출처의 ℤ_p 는 이 사이트의 p진 정수환이다."

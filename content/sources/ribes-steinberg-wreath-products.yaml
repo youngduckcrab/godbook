@@ -1,0 +1,10 @@
+type: paper
+authors: [Luis Ribes, Benjamin Steinberg]
+title: "A Wreath Product Approach to Classical Subgroup Theorems"
+edition: "arXiv:0812.0027v2 (2008-12-04)"
+year: 2008
+url: https://arxiv.org/abs/0812.0027
+arxiv: "0812.0027"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "arXiv 의 PDF 는 20쪽이고 쪽수는 PDF 쪽(인쇄된 쪽 번호와 같다)이다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 닐센–슈라이어 정리를 보편 성질의 직접 확인으로 증명한다(3절). 슈라이어 대표계의 존재에는 초른 보조정리를 쓴다(Lemma 3.1.1). 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-22 에 받은 PDF 의 sha256 은 9e1c107af355487ba8a9489a9e2d32cce00aa5e825498ad2be3f7e929138acc4 이다."

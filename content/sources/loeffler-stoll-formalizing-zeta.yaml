@@ -1,0 +1,11 @@
+type: paper
+authors: [David Loeffler, Michael Stoll]
+title: Formalizing zeta and L-functions in Lean
+edition: "arXiv v4"
+year: 2025
+publisher: "Annals of Formalized Mathematics 1, 43–56"
+url: https://arxiv.org/abs/2503.00959v4
+arxiv: "2503.00959"
+access: open
+license: CC BY 4.0
+note: "PDF 14쪽. 인쇄 쪽 = PDF 쪽 + 42(인쇄 쪽 43–56). loc 의 쪽은 인쇄 쪽이다. sha256 (PDF): 1a3268fc1934d65b0409d8d4603de633b1104f03bed625dfd19fe886d840ab11"

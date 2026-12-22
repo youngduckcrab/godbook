@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Xavier Caruso]
+title: "Computations with p-adic numbers"
+edition: "arXiv:1701.06794v1"
+year: 2017
+url: https://arxiv.org/abs/1701.06794
+arxiv: "1701.06794"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)"
+note: "84쪽. 인쇄 쪽과 PDF 쪽이 같다. p진수의 계산 알고리즘에 관한 강의록이고, 이 사이트는 p진수를 소개하는 1.1절과 1.2절(3–15쪽)만 쓴다. 하세–민코프스키 정리(Theorem 1.10)는 증명 없이 인용한다."

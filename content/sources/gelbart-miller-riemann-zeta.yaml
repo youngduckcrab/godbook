@@ -1,0 +1,10 @@
+type: paper
+authors: [Stephen S. Gelbart, Stephen D. Miller]
+title: "Riemann's Zeta Function and Beyond"
+edition: "arXiv v1 (2003)"
+year: 2003
+url: https://arxiv.org/abs/math/0309478v1
+arxiv: "math/0309478"
+access: open
+license: "arXiv 의 2004년 이전 문서 표시(assumed-1991-2003). 열린 라이선스가 아니다"
+note: "PDF 63쪽. 인쇄 쪽 = PDF 쪽. 문장과 예를 옮기지 않고 진술과 용어의 근거로만 쓴다. 세타 함수를 앞에 1/2 을 붙여 정의한다(이 사이트의 세타 함수의 절반). sha256 (PDF): 6b11a3ca31094d053fbe8c2676088d280651fba91e434daa4bdd77bb99d0f1f9"

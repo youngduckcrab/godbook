@@ -1,0 +1,10 @@
+type: paper
+authors: [Jingbo Liu, Bruce McOsker]
+title: "A new proof of Legendre's theorem on the Diophantine equation ax²+by²+cz²=0"
+edition: "arXiv:1912.11750v5"
+year: 2022
+url: https://arxiv.org/abs/1912.11750
+arxiv: "1912.11750"
+access: open
+license: CC BY 4.0
+note: "8쪽. 인쇄 쪽과 PDF 쪽이 같다. 르장드르 정리를 하세–민코프스키 정리를 인용하여 증명한다. year 는 v5 의 날짜(2022-03-26)이다."

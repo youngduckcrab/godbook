@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Richard S. Laugesen]
+title: Harmonic Analysis Lecture Notes
+edition: "arXiv v2 (2017-05-17)"
+year: 2017
+url: https://arxiv.org/abs/0903.3845v2
+arxiv: "0903.3845"
+access: open
+license: "CC BY-NC-ND 4.0 (문서 안의 표시). arXiv 쪽의 표시는 arXiv 비독점 배포 라이선스"
+note: "PDF 176쪽. 인쇄 쪽 = PDF 쪽. 라이선스가 변경을 허락하지 않으므로 문장을 옮기거나 번역하지 않고 진술과 용어의 근거로만 쓴다. 푸리에 변환을 ∫ f(x) exp(−iξx) dx 로 정의하고 지수에 2π 를 넣지 않는다(이 사이트의 정의와 ξ 의 눈금이 다르다). 르베그 적분을 쓴다. sha256 (PDF): b1ef00490b91e492cd9906849256a172a0ea261f7d19fa6b6265ef425d78d51c"

@@ -17,9 +17,10 @@ function fix(children) {
       const prev = children[i - 1];
       const next = children[i + 1];
       if (isInlineMath(prev)) {
-        // 수식 바로 뒤: 닫는 따옴표
-        if (node.value.startsWith('“') || node.value.startsWith('"')) node.value = '”' + node.value.slice(1);
-        else if (node.value.startsWith('‘') || node.value.startsWith("'")) node.value = '’' + node.value.slice(1);
+        // 수식 바로 뒤: 닫는 따옴표. 사이에 닫는 괄호만 있는 것("섬유의 ($n$)"은)도 같다.
+        node.value = node.value
+          .replace(/^([)\]]*)[“"]/, '$1”')
+          .replace(/^([)\]]*)[‘']/, '$1’');
       }
       if (isInlineMath(next)) {
         // 수식 바로 앞: 그 앞이 글의 처음이거나 공백·여는 괄호이면 여는 따옴표

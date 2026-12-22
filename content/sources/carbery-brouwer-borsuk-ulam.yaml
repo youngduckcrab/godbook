@@ -1,0 +1,9 @@
+type: paper
+authors: [Anthony Carbery]
+title: "The Brouwer fixed point theorem and the Borsuk–Ulam theorem"
+edition: arXiv:1205.4540v1
+year: 2012
+url: https://arxiv.org/abs/1205.4540
+arxiv: "1205.4540"
+access: open
+note: "arXiv 초록 쪽에 따르면 v1(2012-05-21) 하나가 있고, 라이선스 표시는 arXiv 의 비독점 배포 허락(nonexclusive-distrib 1.0)이다. 쪽 머리글의 번호가 PDF 쪽과 같다. 1절이 det Dg 의 적분과 스토크스 정리로 매끄러운 수축사상이 없다는 것을 보인다. PDF sha256 f4d0716f8e129d9f9116c0ef7df39ea422d2ef822964fc21c6d0c3669229a372."

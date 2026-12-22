@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — p진수, 오스트로프스키 정리, 헨젤 보조정리와 초거리 공간의 파일들 (Mathlib/NumberTheory/Padics 등)"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 5159a472ee098f02aac7e2a09a2849a51a57ecff (2026-12-22)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 쪽 번호가 없으므로 이 사이트의 loc 는 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 진술과 이름, 증명의 길을 가리키는 데만 쓴다. Mathlib/ 아래의 파일과 sha256: NumberTheory/Ostrowski.lean dc8ff68108254958124f7d41209bbfab123b00ccb0242132279af4218e07b39a, NumberTheory/Padics/Hensel.lean ecc114f97d7105461f2a3d37aa5a1a87436c9709431066af63f133837622076b, NumberTheory/Padics/PadicIntegers.lean beb4f9acebec04ac375ca38676cfe1f7533f7903dc53e9545f757a93b194e62f, NumberTheory/Padics/PadicNorm.lean 86a6c9f6184bd1b1d1988e752655bb0bf8082b3485bf708b16beba0670cd985d, NumberTheory/Padics/PadicNumbers.lean 3fbb6ec17d1ad444147b9c838f396c8d8ffabe3d93a838308081beb51f4081ba, NumberTheory/Padics/PadicVal/Basic.lean 20abbe7d2951dabe1e08b48f3a761148706bd92c56d4a07a06adb48f056b28c7, NumberTheory/Padics/ProperSpace.lean baba87231bf090b7e96efe38a107e7d9f62d85aab46ef70dc31024642635ad8e, NumberTheory/Padics/RingHoms.lean a9c8af8e50f01d17f69ef7743a11c5cdb93b2545451e265b73951aea2d9ad032, NumberTheory/NumberField/ProductFormula.lean 5be995f77235237a298749b29aa4061f24a069f9468f8cc66c915e41dd1fcca0, Analysis/AbsoluteValue/Equivalence.lean bc417193b0edec34a20e52d9e1427a9e1b9185d66a2b5ffa4f86887625f43402, Analysis/Normed/Ring/Ultra.lean 27f55618100416fa610123573c2f2e5ae6056589fabbe72d7b2a6901e2a0e750, Topology/MetricSpace/Completion.lean de2a35cc4b5fcf38034bdb5f3ab06a10e381b981bbe55bbf21167b56e37224f9, Topology/MetricSpace/Kuratowski.lean 7410bb9f1909f948968d5ce111994552a3344aeffccde4bb841fa256df3169a1, Topology/MetricSpace/Ultra/Basic.lean e2562ae555d06c726b2aed45de0ac3e2ef0b571d0b44138a8d565e01ec574976."

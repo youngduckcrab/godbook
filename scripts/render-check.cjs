@@ -15,10 +15,14 @@ const ROOT = path.join(__dirname, '..', 'content', 'concepts');
     for (const f of fs.readdirSync(path.join(ROOT, dir))) if (f.endsWith('.md')) ids.push(f.replace(/\.md$/, ''));
   }
   const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 390, height: 800 } });
   const problems = [];
+  // 탭 여럿이 목록을 나눠 연다(JOBS 로 개수를 바꾼다).
+  let nextIndex = 0;
+  const worker = async () => {
+  const page = await browser.newPage({ viewport: { width: 390, height: 800 } });
   page.on('pageerror', (e) => problems.push('스크립트 오류: ' + e.message));
-  for (const id of ids) {
+  while (nextIndex < ids.length) {
+    const id = ids[nextIndex++];
     const res = await page.goto(`${BASE}/c/${id}/`, { waitUntil: 'domcontentloaded' });
     if (!res || res.status() !== 200) { problems.push(`${id}: HTTP ${res && res.status()}`); continue; }
     const info = await page.evaluate(() => {
@@ -54,6 +58,9 @@ const ROOT = path.join(__dirname, '..', 'content', 'concepts');
     // 줄 수식이 상자보다 넓으면 가로로 밀어야 보인다. 오류는 아니므로 WIDE=1 일 때만 알린다(새 항목을 쓸 때 본다).
     if (process.env.WIDE && info.wide) console.log(`  (넓은 줄 수식) ${id}: ${info.wide}개`);
   }
+  await page.close();
+  };
+  await Promise.all(Array.from({ length: Number(process.env.JOBS) || 3 }, worker));
   await browser.close();
   console.log(`항목 페이지 ${ids.length}개 확인`);
   if (problems.length) { console.log(problems.map((p) => '  - ' + p).join('\n')); process.exit(1); }
