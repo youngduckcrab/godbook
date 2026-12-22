@@ -1,0 +1,10 @@
+type: paper
+authors: [Anders Forsgren, Margaret H. Wright]
+title: "An elementary proof of linear programming optimality conditions without using Farkas' lemma"
+edition: "arXiv:1407.1240v1 (2014-07-04)"
+year: 2014
+url: https://arxiv.org/abs/1407.1240
+arxiv: "1407.1240"
+access: open
+license: arXiv 비독점 배포 라이선스 (열린 라이선스가 아님)
+note: "인쇄 쪽 = PDF 쪽. 선형계획 문제를 최소화 꼴 min cᵀx, 조건 A_E x = b_E 와 A_I x ≥ b_I 로 적고 c ≠ 0, A ≠ 0 을 가정한다(p.3). 쌍대 문제의 변수에 해당하는 것을 multiplier λ 라 부른다."

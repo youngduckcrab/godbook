@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-
 status: in-progress
 planned_units:
   - 극점과 크레인–밀만 정리
-  - 선형계획법의 쌍대성
   - 다면체의 극점과 심플렉스 방법
   - 행렬 게임과 조합 응용
 ---
