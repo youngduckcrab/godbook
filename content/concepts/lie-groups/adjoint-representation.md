@@ -10,17 +10,17 @@ summary: 닫힌 행렬군의 원소 A 가 켤레 X ↦ AXA⁻¹ 로 리 대수�
 requires: [closed-matrix-group, lie-algebra-of-a-matrix-group, lie-algebra, matrix-exponential, complex-matrix-exponential-laws, continuous-homomorphism-of-matrix-groups, derivative-of-a-continuous-homomorphism, identity-component-and-exponentials, connected-space, subgroup-examples, matrix-in-bases, change-of-basis-and-similarity, matrix-space-metric, composition-of-continuous-maps, conjugation-by-unit-quaternions, quaternion, rotation-about-an-axis, cross-product, standard-basis, lie-algebras-of-classical-groups, rotation-group, special-unitary-group, matrix-group-examples]
 sources:
   - ref: hall-groups-and-representations
-    loc: "3장 Lie Algebras and the Exponential Mapping, 6절 Properties of the Lie Algebra, Definition 3.19, Proposition 3.20 과 그 다음 문단, p.43; 10절 Exercises, 연습문제 12, p.51; 5장 Basic Representation Theory, 3.3소절 The Adjoint Representation, p.70; 5장의 연습문제 4, p.96"
+    loc: "1장 Groups, 5절 Exercises, 연습문제 7, p.6; 3장 Lie Algebras and the Exponential Mapping, 6절 Properties of the Lie Algebra, Definition 3.19, Proposition 3.20 과 그 다음 문단, p.43; 10절 Exercises, 연습문제 12, p.51; 5장 Basic Representation Theory, 3.3소절 The Adjoint Representation, p.70; 5장 10절 Exercises, 연습문제 4, p.96, 연습문제 17, p.99"
     checked: original
-    note: "Definition 3.19 는 (Ad A)(X) = AXA⁻¹ 를 딸림 사상(adjoint mapping)이라 부르고, Proposition 3.20 은 Ad(A) 가 괄호를 지키는 가역 선형사상이고 Ad 가 군 준동형이라는 것이다. 출처의 증명은 쉽다는 한마디이고, 연속도 쉽게 보일 수 있다고만 한다. 3장 연습문제 12 는 Ad(A) 가 리 대수의 자기동형이라는 것이다((1)). 5장 연습문제 4 는 SO(3) 의 딸림 표현이 표준 표현과 동치라는 것으로 (6)의 둘째 식에 해당한다."
+    note: "Definition 3.19 는 (Ad A)(X) = AXA⁻¹ 를 딸림 사상(adjoint mapping)이라 부르고, Proposition 3.20 은 Ad(A) 가 가역 선형사상이고 역이 Ad(A⁻¹) 이며 Ad 가 군 준동형이라는 것이다. 출처의 증명은 'Easy.' 와, AXA⁻¹ 이 리 대수에 든다는 것은 Proposition 3.15 가 보장한다는 말이다. 다음 문단은 GL(𝔤) 를 GL(k; ℝ) 로 보고((3)) 연속은 쉽게 보일 수 있다고만 한다. 3장 연습문제 12 는 Ad(A) 가 리 대수의 자기동형이라는 것이다((1)). 5장 연습문제 4 는 SO(3) 의 딸림 표현이 표준 표현과 동치라는 것으로 (6)의 (ii)에 해당한다. 5장 연습문제 17 은 SU(2) 의 딸림 표현의 상이 SO(3) 이고 핵이 {I, −I} 임을 보이라는 것으로, (6)의 (i)과 첫째 확인 질문에 겹친다. 1장 연습문제 7 은 h 를 ghg⁻¹ 로 보내는 자기동형과, g 에 그것을 대응시키는 준동형의 핵이 중심이라는 것이다."
   - ref: alexandrino-bettiol-lie-groups
     loc: "1.3절 Exponential map and adjoint representation, Definition 1.39 와 식 (1.3.2)–(1.3.4), p.17; Exercise 1.41, p.18; 1.4절 Closed subgroups, Corollary 1.55 의 (i)과 증명, p.23"
     checked: original
     note: "출처는 Ad(g) 를 켤레 함수의 단위원에서의 미분으로 정의하고 켤레한 것의 지수의 식을 적는다. (1)의 마지막 문장과 (2)이다. Exercise 1.41 의 (ii)는 행렬군에서 Ad(g)Y = gYg⁻¹ 임을 보이라는 것이고, Corollary 1.55 의 (i)은 연결인 리 군의 중심이 Ad 의 핵이라는 것이다((4)의 둘째 문장)."
   - ref: etingof-lie-groups
-    loc: "4.5절 Left translation, right translation, and adjoint action, Definition 4.18, p.30; 9.2절 The center of G and g, Proposition 9.8, p.50–51"
+    loc: "4.5절 Left translation, right translation, and adjoint action, Definition 4.18, p.30; 7.1절 The exponential map, Theorem 7.5 의 (iv), p.42; 7.2절 The commutator, Proposition 7.11 의 (ii), p.44; 9.2절 The center of G and g, Proposition 9.8 과 증명, p.50–51"
     checked: original
-    note: "Proposition 9.8 은 연결인 리 군의 중심이 딸림 표현의 핵이라는 것을 포함한다((4)의 둘째 문장). 연결이 아닌 군에서의 (4)는 단위행렬의 경로 성분으로 적었다."
+    note: "Theorem 7.5 의 (iv)는 켤레한 것의 지수의 식이고((2)), Proposition 7.11 의 (ii)는 딸림 작용이 괄호를 지킨다는 것이다((1)). Proposition 9.8 의 증명은 연결인 리 군의 중심이 딸림 표현의 핵이라는 것을 보인다((4)의 둘째 문장). 연결이 아닌 군에서의 (4)는 단위행렬의 경로 성분으로 적었다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

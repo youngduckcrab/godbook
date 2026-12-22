@@ -11,17 +11,17 @@ proof: full
 requires: [unit-circle-parametrization, complex-field, complex-exponential-function, addition-law-of-complex-exponential, periodicity-of-trigonometric-functions, power-of-a-complex-number, power-in-a-group, group-homomorphism, group-isomorphism, homeomorphism, continuous-map, composition-of-continuous-maps, matrix-space-metric, matrix-exponential, one-parameter-subgroup, special-unitary-group, rotation-group, lie-algebra-of-a-matrix-group, lie-algebras-of-classical-groups, lie-algebra, continuous-homomorphism-of-matrix-groups, derivative-of-a-continuous-homomorphism, mathematical-induction, definition-of-pi]
 sources:
   - ref: hall-groups-and-representations
-    loc: "2장 Matrix Lie Groups, 8절 Exercises, 연습문제 16, p.25"
+    loc: "2장 Matrix Lie Groups, 8절 Exercises, 연습문제 16, p.25; 5장 Basic Representation Theory, 9.1소절 Examples, p.95; 10절 Exercises, 연습문제 7, p.97"
     checked: original
-    note: "ℝ 에서 S¹ 으로의 리 군 준동형이 모두 e^{iax} 꼴임을 보이라는 문제이다((1)). 출처는 어려운 문제로 표시한다. 이 항목은 한 매개변수 부분군이 행렬 지수라는 정리를 1 × 1 행렬에 써서 얻는다."
+    note: "ℝ 에서 S¹ 으로의 리 군 준동형이 모두 e^{iax} 꼴임을 보이라는 문제이다((1)). 출처는 'Harder.' 라고 표시한다. 이 항목은 한 매개변수 부분군이 행렬 지수라는 정리를 1 × 1 행렬에 써서 얻는다. 5장 9.1소절은 x 를 e^{ix} 로 보내는 것이 S¹ 의 보편 피복이라고 적는다. 5장 연습문제 7 은 𝔰𝔬(3) 의 2차원 표현이 SO(3) 의 표현에서 오지 않는다는 것이고, 힌트는 e^X = I 인 X 를 쓰는 것이다. 반례 '군 준동형에서 오지 않는 리 대수 준동형' 의 논법과 같다."
   - ref: gorodnik-lie-groups
     loc: "1.3절 Lie-group homomorphisms, Corollary 1.13 다음의 문단, p.11; Theorem 1.15, p.11–12"
     checked: original
-    note: "출처는 단일연결이 아닌 군에서는 리 대수 준동형이 군 준동형에서 오지 않을 수 있다는 예로 평면의 직교군을 들고, 각에 c 를 곱하는 것이 c 가 정수일 때만 준동형을 준다고 적는다((3)). Theorem 1.15 는 단일연결이면 언제나 온다는 정리이고, 이 항목은 다루지 않는다."
+    note: "출처는 단일연결이 아닌 군에서는 리 대수 준동형이 군 준동형에서 오지 않을 수 있다는 예로 평면의 직교군 O₂(ℝ) 를 든다. 리 대수에서 θ 를 cθ 로 보내는 선형사상은 모두 리 대수 준동형이지만, 군 준동형에 대응하는 것은 c 가 정수일 때뿐이라고 적는다((3)). 반례 '군 준동형에서 오지 않는 리 대수 준동형' 은 c = 1/2 인 경우이다. Theorem 1.15 는 단일연결이면 언제나 온다는 정리이고, 이 항목은 다루지 않는다."
   - ref: etingof-lie-groups
-    loc: "3.2절 Coverings of Lie groups, Example 3.8, p.24"
+    loc: "3.1절 A crash course on coverings, Example 3.2 의 1, 2, p.23; 3.2절 Coverings of Lie groups, Example 3.8, p.24"
     checked: original
-    note: "z 를 zⁿ 으로 보내는 것이 원의 n겹 피복이고 x 를 e^{ix} 로 보내는 것이 ℝ 에서 원으로의 보편 피복이라는 예이다. (1)과 (2)의 함수와 같다."
+    note: "z 를 zⁿ 으로 보내는 것이 원의 n겹 피복이고 x 를 e^{ix} 로 보내는 것이 ℝ 에서 원으로의 보편 피복이라는 예이다. Example 3.2 는 같은 두 함수를 군 구조를 말하지 않고 든다. (1)과 (2)의 함수와 같다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

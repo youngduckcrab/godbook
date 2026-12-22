@@ -11,9 +11,9 @@ proof: full
 requires: [closed-matrix-group, continuous-homomorphism-of-matrix-groups, lie-algebra-of-a-matrix-group, lie-algebra, matrix-exponential, matrix-space-metric, one-parameter-subgroup, complex-matrix-exponential-laws, lie-product-formula, linear-map, composition-of-continuous-maps, continuity-preserves-convergence, limit-unique-in-hausdorff, metric-space-is-hausdorff, group-homomorphism, orthonormal-basis-exists, orthonormal-list, cauchy-schwarz-inequality, dimension-of-subspace, continuity-in-metric-spaces, open-set-in-metric-space, interval, lie-algebras-of-classical-groups, special-unitary-group, rotation-group]
 sources:
   - ref: hall-groups-and-representations
-    loc: "3장 Lie Algebras and the Exponential Mapping, 6절 Properties of the Lie Algebra, Theorem 3.18 과 그 다음 두 문단, p.41, 증명 p.42–43; 10절 Exercises, 연습문제 6, p.51"
+    loc: "2장 Matrix Lie Groups, 7절 Lie Groups, Proposition 2.16, p.22; 3장 Lie Algebras and the Exponential Mapping, 6절 Properties of the Lie Algebra, Theorem 3.18 과 그 다음 두 문단, p.41, 증명 p.42–43; 10절 Exercises, 연습문제 6, p.51"
     checked: original
-    note: "출처는 모든 X 에서 e^X 의 φ 에 의한 값이 X 의 상의 지수가 되는 실선형사상이 하나 있다고 진술하고, 켤레, 괄호, 0 에서의 도함수, 합성의 식을 더한다. (1)–(5)와 같은 내용이다. 합을 지킨다는 것에는 출처도 리 곱 공식을 쓰고, 괄호를 지킨다는 것은 출처도 켤레의 식을 0 에서 미분하여 얻는다. 미분과 실선형사상을 바꾸는 근거인 (6)은 이 항목이 따로 진술하고 증명한다. 연습문제 6 은 동형인 두 군의 리 대수가 동형이라는 것이다((5)의 (iii))."
+    note: "출처는 모든 X 에서 e^X 의 φ 에 의한 값이 X 의 상의 지수가 되는 실선형사상이 하나 있다고 진술하고, 켤레, 괄호, 0 에서의 도함수, 합성의 식을 더한다. (1)–(4)와 (5)의 (i)의 합성의 식에 해당한다. 합을 지킨다는 것에는 출처도 리 곱 공식을 쓰고, 괄호를 지킨다는 것은 출처도 켤레의 식을 0 에서 미분하여 얻는다. 미분과 실선형사상을 바꾸는 근거인 (6)은 이 항목이 따로 진술하고 증명한다. 출처는 Step 5 에서 'a derivative commutes with a linear transformation' 이라고만 적는다. Proposition 2.16 은 행렬군의 연속 준동형이 매끄럽다는 진술이고, 증명은 다른 책을 가리킨다. 연습문제 6 은 동형인 두 군의 리 대수가 동형이라는 것이다((5)의 (iii))."
   - ref: gorodnik-lie-groups
     loc: "1.3절 Lie-group homomorphisms, Theorem 1.12 와 증명, p.10; Corollary 1.13, p.11"
     checked: original
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "미분가능한 준동형 φ 에 대하여 φ ∘ exp 과 exp ∘ dφ 가 같다는 명제이다. 출처의 리 군 준동형은 매끄러운 것이고, 이 항목은 연속만 가정한다. Corollary 1.52 는 연속 준동형이 매끄럽다는 것을 그래프가 닫힌 부분군이라는 것으로 보인다."
   - ref: etingof-lie-groups
-    loc: "7.1절 The exponential map, Theorem 7.5 의 (iii), p.42"
+    loc: "7.1절 The exponential map, Theorem 7.5 의 (iii), p.42; 7.2절 The commutator, 첫 문단, p.43, Proposition 7.11 의 (i), p.44; 3.2절 Coverings of Lie groups, Example 3.8 의 1, p.24"
     checked: original
-    note: "지수 함수가 준동형과 교환한다는 진술이다((1)의 식)."
+    note: "지수 함수가 준동형과 교환한다는 진술이다((1)의 식). Proposition 7.11 의 (i)은 준동형의 미분이 괄호를 지킨다는 것이다((2)). 7.2절은 일반적으로 exp(x + y) 와 exp(x)exp(y) 가 다르다는 말로 시작하고, 이것은 반례 '합을 지키지 않는 규칙' 과 겹친다. Example 3.8 의 1 은 z 를 zⁿ 으로 보내는 원의 준동형이고, 둘째 확인 질문은 n = 3 인 경우이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

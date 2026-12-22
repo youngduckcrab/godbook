@@ -11,9 +11,9 @@ proof: full
 requires: [lie-algebra, lie-algebras-of-classical-groups, quaternion, unit-quaternions, rotation-about-an-axis, cross-product, standard-basis, conjugation-by-unit-quaternions, su2-to-so3, lie-algebra-examples, continuous-homomorphism-of-matrix-groups, derivative-of-a-continuous-homomorphism, group-isomorphism]
 sources:
   - ref: hall-groups-and-representations
-    loc: "3장 Lie Algebras and the Exponential Mapping, 10절 Exercises, 연습문제 9, 10, 11, p.51; 2장 Matrix Lie Groups, 6.1소절 Example: SU(2) and SO(3), p.20"
+    loc: "3장 Lie Algebras and the Exponential Mapping, 10절 Exercises, 연습문제 9, 10, 11, p.51; 2장 Matrix Lie Groups, 6.1소절 Example: SU(2) and SO(3), p.20; 5장 Basic Representation Theory, 8절 Group Versus Lie Algebra Representations, p.88–89 의 두 기저와 Lemma 5.32, p.90; 10절 Exercises, 연습문제 17, p.99"
     checked: original
-    note: "연습문제 9 는 (1)의 E₁, E₂, E₃ 과 외적을 괄호로 한 ℝ³ 과의 동형을, 연습문제 10 은 𝔰𝔲(2) 와 𝔰𝔬(3) 의 동형을 묻고 군 SU(2) 와 SO(3) 은 동형이 아니라고 덧붙인다. 연습문제 11 은 𝔰𝔲(2) 와 𝔰𝔩(2; ℝ) 이 동형이 아니라는 것을, 2차원 부분 리 대수가 있는지로 보이라고 한다. 둘째 확인 질문이 그 힌트와 같은 사실이다. 이 항목은 [h, x] = 2x 인 두 원소로 보인다. 출처는 2장의 준동형을 대각합이 0 인 에르미트 행렬의 켤레로 만든다."
+    note: "연습문제 9 는 (1)의 E₁, E₂, E₃ 과 외적을 괄호로 한 ℝ³ 과의 동형을, 연습문제 10 은 𝔰𝔲(2) 와 𝔰𝔬(3) 의 동형을 묻고 군 SU(2) 와 SO(3) 은 동형이 아니라고 덧붙인다((4), 반례 '리 대수가 동형이지만 동형이 아닌 두 연결 군'). 연습문제 11 은 𝔰𝔲(2) 와 𝔰𝔩(2; ℝ) 이 동형이 아니라는 것을, 2차원 부분 리 대수가 있는지로 보이라고 한다. 둘째 확인 질문이 그 힌트와 같은 사실이다. 이 항목은 [h, x] = 2x 인 두 원소로 보인다. 출처는 2장의 준동형을 대각합이 0 인 에르미트 행렬의 켤레로 만든다. 5장 8절은 (1)과 같은 두 기저를 E₁, E₂, E₃ 과 F₁, F₂, F₃ 으로 적고 F_i 를 E_i 로 보내는 것이 리 대수의 동형이라고 한다. Lemma 5.32 의 3)은 SU(2) 에서 SO(3) 로 가는 준동형의 미분이 E_i 를 F_i 로 보낸다는 것으로 (3)에 해당하고, 연습문제 17 은 그것을 딸림 표현으로 보이라고 한다."
   - ref: etingof-lie-groups
     loc: "13.1절 The statement of the Poincaré–Birkhoff–Witt theorem, Example 13.10, p.71"
     checked: original

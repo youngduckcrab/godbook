@@ -11,17 +11,17 @@ proof: full
 requires: [closed-matrix-group, lie-algebra-of-a-matrix-group, lie-algebra, matrix-exponential, complex-matrix-exponential-laws, continuous-homomorphism-of-matrix-groups, derivative-of-a-continuous-homomorphism, kernel-and-uniqueness-of-homomorphisms, adjoint-representation, identity-component-and-exponentials, connected-space, subgroup-examples, matrix-in-bases, power-of-linear-map, matrix-space-metric, conjugation-by-unit-quaternions, su2-and-so3-lie-algebras, rotation-about-an-axis, quaternion, lie-algebras-of-classical-groups, special-unitary-group, rotation-group, unitary-groups-are-path-connected]
 sources:
   - ref: hall-groups-and-representations
-    loc: "3장 Lie Algebras and the Exponential Mapping, 6절 Properties of the Lie Algebra, Proposition 3.21 과 증명, p.44; 8절 Lie Algebras, Definition 3.32, Proposition 3.33 과 식 (3.17), p.47–48; 10절 Exercises, 연습문제 13, p.51"
+    loc: "3장 Lie Algebras and the Exponential Mapping, 6절 Properties of the Lie Algebra, Proposition 3.21 과 증명, p.44; 8절 Lie Algebras, Definition 3.32, Proposition 3.33 과 식 (3.17), p.47–48; 10절 Exercises, 연습문제 13, p.51; 5장 Basic Representation Theory, 10절 Exercises, 연습문제 17, p.99"
     checked: original
-    note: "Proposition 3.21 은 Ad 가 주는 리 대수 준동형의 X 에서의 값이 Y 를 [X, Y] 로 보낸다는 것((1)), 식 (3.17)은 (2)의 첫째 식이다. 출처의 증명도 켤레를 t 로 미분한다. 연습문제 13 은 (2)의 급수를 거듭제곱의 전개로 직접 확인하라는 것이다. 이 항목은 (1)과 연속 준동형의 일반 정리로 얻는다."
+    note: "Proposition 3.21 은 Ad 가 주는 리 대수 준동형의 X 에서의 값이 Y 를 [X, Y] 로 보낸다는 것((1)), 식 (3.17)은 (2)의 첫째 식이다. Proposition 3.21 의 증명도 켤레를 t 로 미분하고, (3.17)도 (1)과 준동형의 일반 정리에서 얻는다. Definition 3.32 는 ad 를 리 괄호로 정의하고, Proposition 3.33 은 ad 가 리 대수 준동형이라는 것이다. 연습문제 13 은 (2)의 급수를 거듭제곱의 전개로 직접 확인하라는 것이다. 5장 연습문제 17 은 SU(2) 에서 ad E_i 를 행렬로 쓰면 𝔰𝔬(3) 의 기저 F_i 가 된다는 것으로, 예시 '단위 사원수의 딸림 표현을 미분하기' 와 겹친다."
   - ref: alexandrino-bettiol-lie-groups
-    loc: "1.3절 Exponential map and adjoint representation, 식 (1.3.5)–(1.3.7), p.17; Proposition 1.40, p.17–18; Proposition 1.42, p.18–19; Remark 1.43, p.19; 1.4절 Closed subgroups, Corollary 1.55 와 증명, p.23"
+    loc: "1.3절 Exponential map and adjoint representation, 식 (1.3.5)–(1.3.7), p.17; Proposition 1.40, p.17–18; Exercise 1.41 의 (iii), p.18; Proposition 1.42, p.18–19; Remark 1.43, p.19; 1.4절 Closed subgroups, Corollary 1.55 와 증명, Remark 1.56, Exercise 1.57 의 (i), p.23"
     checked: original
-    note: "출처는 ad 를 Ad 의 미분으로 정의하고((1.3.5)) Ad(exp(X)) = exp(ad(X)) 를 적은 뒤((1.3.7)), Proposition 1.40 에서 캠벨 공식으로 ad(X)Y = [X, Y] 를 얻는다((1)). 이 항목은 ad 를 리 괄호로 정의한 것에서 출발해 켤레를 직접 미분한다. Proposition 1.42 는 연결인 리 군이 아벨군인 것이 리 대수가 가환일 때라는 것으로 (4)의 둘째 문장이고, 그 증명에 (3)의 양쪽 방향의 논법이 들어 있다. Remark 1.43 은 교환하는 두 원소의 합의 지수가 지수의 곱이라는 것이다. Corollary 1.55 는 연결인 리 군의 중심이 리 부분군이고 그 리 대수가 리 대수의 중심이라는 것으로 (5)와 같다."
+    note: "출처는 ad 를 Ad 의 미분으로 정의하고((1.3.5)) Ad(exp(X)) = exp(ad(X)) 를 적은 뒤((1.3.7)), Proposition 1.40 에서 캠벨 공식으로 ad(X)Y = [X, Y] 를 얻는다((1)). 이 항목은 ad 를 리 괄호로 정의한 것에서 출발해 켤레를 직접 미분한다. Proposition 1.42 는 연결인 리 군이 아벨군인 것이 리 대수가 가환일 때라는 것으로 (4)의 둘째 문장이고, 그 증명에 (3)의 양쪽 방향의 논법이 들어 있다. Remark 1.43 은 교환하는 두 원소의 합의 지수가 지수의 곱이라는 것이다. Corollary 1.55 는 연결인 리 군의 중심이 리 부분군이고 그 리 대수가 리 대수의 중심이라는 것으로 (5)와 같다. Exercise 1.41 의 (iii)은 행렬군에서 [X, Y] = XY − YX 임을 보이라는 것이다. Remark 1.56 은 Corollary 1.55 에서 (4)의 둘째 문장의 한 방향을 다시 얻는다. Exercise 1.57 의 (i)은 U(3) 의 중심이 절댓값이 1 인 수의 스칼라행렬 전체라는 것으로, 예시 '유니터리 군의 중심' 과 겹친다."
   - ref: etingof-lie-groups
-    loc: "9.2절 The center of G and g, Proposition 9.8, p.50–51"
+    loc: "7.2절 The commutator, Proposition 7.11 의 (iv), p.44; 8.1절 The Jacobi identity, Proposition 8.3, p.45; 9.2절 The center of G and g, Proposition 9.8 과 증명, Remark 9.9, p.50–51"
     checked: original
-    note: "연결인 리 군의 중심이 닫힌 부분군이고 그 리 대수가 리 대수의 중심이라는 것으로 (5)와 같다. 출처도 딸림 표현의 핵으로 본다."
+    note: "Proposition 7.11 의 (iv)의 끝은 ad 가 Ad 의 1 에서의 미분이라는 것이고((1)), Proposition 8.3 은 exp(ad x) = Ad(exp x) 이다((2)의 첫째 식). 출처는 둘이 같은 미분방정식을 만족한다는 것으로 증명한다. Proposition 9.8 은 연결인 리 군의 중심이 닫힌 부분군이고 그 리 대수가 리 대수의 중심이라는 것으로 (5)와 같다. 출처도 딸림 표현의 핵으로 본다. Remark 9.9 는 연결이 아닐 수도 있는 군의 중심의 리 대수를 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

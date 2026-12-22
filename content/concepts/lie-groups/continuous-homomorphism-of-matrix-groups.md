@@ -10,17 +10,17 @@ summary: 닫힌 행렬군 사이의 연속인 군 준동형과, 역함수도 연
 requires: [closed-matrix-group, matrix-space-metric, group-homomorphism, homomorphism-kernel-and-image, group-isomorphism, normal-subgroup, continuous-map, continuity-criteria, composition-of-continuous-maps, subspace-and-continuity, subspace-topology, homeomorphism, closed-subset-of-compact, continuous-image-of-compact, compactness-of-matrix-groups, metric-space-is-hausdorff, special-linear-group, realification-of-complex-matrices, matrix-over-a-ring, matrix-product-over-a-ring, special-unitary-group, rotation-group, conjugation-by-unit-quaternions, su2-to-so3, matrix-group-examples, natural-logarithm, sqrt2-is-irrational, addition-law-of-complex-exponential, continuity-of-complex-exponential]
 sources:
   - ref: hall-groups-and-representations
-    loc: "2장 Matrix Lie Groups, 6절 Homomorphisms and Isomorphisms, Definition 2.13과 그 다음 두 문단, p.19; 6.1소절 Example: SU(2) and SO(3), p.20; 8절 Exercises, 연습문제 1, p.22"
+    loc: "1장 Groups, 4.1소절 Examples 와 5절 Exercises, 연습문제 7, p.6; 2장 Matrix Lie Groups, 6절 Homomorphisms and Isomorphisms, Definition 2.13과 그 다음 두 문단, p.19; 6.1소절 Example: SU(2) and SO(3), p.20; 8절 Exercises, 연습문제 1, p.22; 3장 Lie Algebras and the Exponential Mapping, 10절 Exercises, 연습문제 10, p.51"
     checked: original
-    note: "Definition 2.13 은 연속인 군 준동형을 'Lie group homomorphism', 전단사이고 역함수도 연속인 것을 'Lie group isomorphism' 이라 부른다. 이 항목은 리 군이라는 말을 정의하지 않으므로 행렬군의 연속 준동형, 행렬군의 동형사상이라 한다. 다음 문단은 연속이라는 조건을 기술적인 것으로 여기라고 하면서, 연속이 아닌 준동형의 예를 드는 것이 아주 어렵다고 적는다. 6.1소절은 SU(2) 에서 SO(3) 로 가는 둘 대 하나인 준동형을 만든다((5)의 (iv)). 반례 '상이 닫힌 행렬군이 아닌 연속 준동형' 의 상은 연습문제 1 의 군과 같은 꼴이다."
+    note: "Definition 2.13 은 연속인 군 준동형을 'Lie group homomorphism', 전단사이고 역함수도 연속인 것을 'Lie group isomorphism' 이라 부른다. 이 항목은 리 군이라는 말을 정의하지 않으므로 행렬군의 연속 준동형, 행렬군의 동형사상이라 한다. 다음 문단은 연속이라는 조건을 기술적인 것으로 여기라고 하면서, 연속이 아닌 준동형의 예를 드는 것이 아주 어렵다고 적는다. 6.1소절은 SU(2) 에서 SO(3) 로 가는 둘 대 하나인 준동형을 만든다((5)의 (iv)). 3장 연습문제 10 의 덧붙임은 SO(3) 이 SU(2)/{I, −I} 와 동형이라고 적는다. 1장 4.1소절의 예에는 자명한 준동형과 항등함수, 핵이 SL(n; ℝ) 인 행렬식이 있고((3)의 (i), (5)의 (i)), 1장 연습문제 7 은 h 를 ghg⁻¹ 로 보내는 것이 군의 자기동형임을 묻는다((3)의 (iv)와 관련된다). 반례 '상이 닫힌 행렬군이 아닌 연속 준동형' 의 상은 연습문제 1 의 군과 같은 꼴이다."
   - ref: gorodnik-lie-groups
     loc: "1.3절 Lie-group homomorphisms, Theorem 1.12 의 첫 문장, p.10"
     checked: original
     note: "출처도 닫힌 행렬군 사이의 연속인 준동형을 다룬다. 핵과 상에 관한 진술은 이 정리에 없다."
   - ref: etingof-lie-groups
-    loc: "3.2절 Coverings of Lie groups, Exercise 3.9, p.24; 4.2절 Lie subgroups, Proposition 4.7, p.28"
+    loc: "3.2절 Coverings of Lie groups, Exercise 3.9, p.24; 3.3절 Closed Lie subgroups, Example 3.14 의 2, p.25; 4.2절 Lie subgroups, Example 4.6 의 1 과 Proposition 4.7, p.28"
     checked: original
-    note: "리 군의 준동형의 핵은 닫힌 정규 리 부분군이고, 상은 리 부분군이며 그것이 닫힌 것은 정확히 매장된 부분다양체일 때라는 명제이다. (2)와 (4)의 (i)에 해당하는 부분이 있다. 출처는 뒤의 절에서 증명한다. 이 항목은 다양체를 쓰지 않고 콤팩트한 군의 상만 다룬다. Exercise 3.9 는 SU(2) 에서 SO(3) 로 가는 전사 준동형과 그 핵이다((5)의 (iv))."
+    note: "리 군의 준동형의 핵은 닫힌 정규 리 부분군이고, 상은 리 부분군이며 그것이 닫힌 것은 정확히 매장된 부분다양체일 때라는 명제이다. (2)와 (4)의 (i)에 해당하는 부분이 있다. 출처는 뒤의 절에서 증명한다. 이 항목은 다양체를 쓰지 않고 콤팩트한 군의 상만 다룬다. Exercise 3.9 는 SU(2) 에서 SO(3) 로 가는 전사 준동형과 그 핵이다((5)의 (iv)). Example 3.14 의 2 와 Example 4.6 의 1 은 x 를 (e^{ix}, e^{ix√2}) 로 보내는 준동형의 상이 닫힌 리 부분군이 아니라는 예로, 반례 '상이 닫힌 행렬군이 아닌 연속 준동형' 의 상과 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

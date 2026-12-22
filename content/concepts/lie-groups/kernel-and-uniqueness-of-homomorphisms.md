@@ -11,17 +11,17 @@ proof: full
 requires: [closed-matrix-group, continuous-homomorphism-of-matrix-groups, derivative-of-a-continuous-homomorphism, lie-algebra-of-a-matrix-group, dimension-of-a-matrix-group, identity-component-and-exponentials, closed-subgroup-theorem, neighborhood-generates-connected-matrix-group, connected-space, continuous-image-of-connected, homomorphism-kernel-and-image, group-homomorphism, normal-subgroup, subgroup-examples, isomorphic-iff-equal-dimension, injective-iff-surjective-equal-dimension, rank-nullity-theorem, linear-maps-over-a-field, complex-matrix-exponential-laws, matrix-space-metric, topology-examples, matrix-exponential, subspace-and-continuity, rotation-group, special-unitary-group, lie-algebras-of-classical-groups, conjugation-by-unit-quaternions, su2-to-so3, rotation-group-is-path-connected, unitary-groups-are-path-connected]
 sources:
   - ref: hall-groups-and-representations
-    loc: "3장 Lie Algebras and the Exponential Mapping, 6절 Properties of the Lie Algebra, Theorem 3.18 다음의 두 번째 문단, p.41; 7절 The Exponential Mapping, Corollary 3.26, p.45"
+    loc: "3장 Lie Algebras and the Exponential Mapping, 6절 Properties of the Lie Algebra, Theorem 3.18 다음의 두 번째 문단, p.41; 7절 The Exponential Mapping, Corollary 3.26, p.45; 5장 Basic Representation Theory, 8절 Group Versus Lie Algebra Representations, Lemma 5.32, p.90, Theorem 5.33 의 1, p.91 과 증명의 Step 1, p.92; 9절 Covering Groups, Proposition 5.38, p.95; 10절 Exercises, 연습문제 18, p.99"
     checked: original
-    note: "p.41 의 문장은 G 가 연결이고 단일연결이면 리 대수 준동형마다 연속 준동형이 하나씩 있다는 것이다. 이 항목의 (2)는 그 가운데 하나뿐이라는 쪽이고, 단일연결이라는 가정을 쓰지 않는다. Corollary 3.26 은 (2)의 증명이 쓰는, 연결인 군의 원소가 지수의 유한 곱이라는 사실이다."
+    note: "p.41 의 문장은 G 가 연결이고 단일연결이면 리 대수 준동형마다 연속 준동형이 하나씩 있다는 것이다. 이 항목의 (2)는 그 가운데 하나뿐이라는 쪽이고, 단일연결이라는 가정을 쓰지 않는다. Corollary 3.26 은 (2)의 증명이 쓰는, 연결인 군의 원소가 지수의 유한 곱이라는 사실이다. Theorem 5.33 의 1 은 (2)와 같은 진술이고, 출처도 Corollary 3.26 으로 지수의 곱에서의 값을 비교하여 증명한다. Proposition 5.38 과 연습문제 18 은 단위원 근처에서 위상동형인 준동형이 주는 리 대수 준동형이 동형이라는 것으로 (3), (4)와 관련된다. 연습문제 18 의 힌트는 단사를 보일 때 단위원으로 수렴하는 핵의 원소들을 쓴다. Lemma 5.32 의 준동형은 예시 '단위 사원수에서 회전으로' 의 것과 같은 대상이다."
   - ref: alexandrino-bettiol-lie-groups
-    loc: "1.2절 Lie subgroups and Lie homomorphisms, Proposition 1.26 과 증명, p.11–12; Lemma 1.27 과 증명, p.12; 1.4절 Closed subgroups, Lemma 1.51 과 증명, p.21–22; 3.1절 Proper actions and fiber bundles, Exercise 3.26, p.51"
+    loc: "1.2절 Lie subgroups and Lie homomorphisms, Proposition 1.26 과 증명, p.11–12; Lemma 1.27 과 증명, p.12; 1.4절 Closed subgroups, Lemma 1.51 과 증명, p.21–22; 3.1절 Proper actions and fiber bundles, Exercise 3.26, 3.27, p.51"
     checked: original
-    note: "Lemma 1.27 은 (2)와 같은 진술이다. 출처는 준동형의 그래프를 곱 G₁ × G₂ 의 부분군으로 보아 증명하고, 이 항목은 지수의 곱에서의 값을 비교한다. Proposition 1.26 은 연결인 두 리 군 사이의 준동형이 피복 사상인 것이 단위원에서의 미분이 동형일 때라는 것이고, 그 증명의 앞부분이 (4)의 전사, 뒷부분이 (3)의 이산인 핵이다. 이 항목은 피복 사상을 말하지 않는다. Lemma 1.51 의 (iii)은 핵의 접공간이 미분의 핵이라는 것으로 (1)과 같다. Exercise 3.26 의 (i)은 보편 피복의 핵이 닫힌 이산 정규부분군이고 모든 원소와 교환한다는 것이며, (6)의 한 경우이다."
+    note: "Lemma 1.27 은 (2)와 같은 진술이다. 출처는 준동형의 그래프를 곱 G₁ × G₂ 의 부분군으로 보아 증명하고, 이 항목은 지수의 곱에서의 값을 비교한다. Proposition 1.26 은 연결인 두 리 군 사이의 준동형이 피복 사상인 것이 단위원에서의 미분이 동형일 때라는 것이고, 그 증명의 앞부분이 (4)의 전사, 뒷부분이 (3)의 이산인 핵이다. 이 항목은 피복 사상을 말하지 않는다. Lemma 1.51 의 (iii)은 핵의 접공간이 미분의 핵이라는 것으로 (1)과 같다. Exercise 3.26 의 (i)은 보편 피복의 핵이 닫힌 이산 정규부분군이고 모든 원소와 교환한다는 것이며, (6)의 한 경우이다. Exercise 3.27 은 SU(2) 가 SO(3) 의 보편 피복임을 단위 사원수의 켤레로 보이라는 것으로, 예시 '단위 사원수에서 회전으로' 와 같은 대상이다."
   - ref: etingof-lie-groups
-    loc: "3.4절 Generation of connected Lie groups by a neighborhood of the identity, Proposition 3.15 의 (ii), p.25; 7.1절 The exponential map, Proposition 7.6 과 증명, p.42–43"
+    loc: "3.2절 Coverings of Lie groups, Proposition 3.5 의 (ii), Exercise 3.9 의 (ii), p.24; 3.4절 Generation of connected Lie groups by a neighborhood of the identity, Proposition 3.15 의 (ii), p.25; 7.1절 The exponential map, Proposition 7.6 과 증명, p.42–43; 9.1절 Proofs of Theorem 3.13, Proposition 4.12, Proposition 4.7, Corollary 9.5, p.50"
     checked: original
-    note: "Proposition 3.15 의 (ii)는 K 가 연결이고 단위원에서의 미분이 전사이면 준동형이 전사라는 것으로 (4)와 같다. Proposition 7.6 은 G 가 연결이면 준동형이 그 미분으로 정해진다는 것으로 (2)와 같고, 출처도 단위원 근처의 원소가 지수라는 것과 근방이 군을 생성한다는 것을 쓴다."
+    note: "Proposition 3.15 의 (ii)는 K 가 연결이고 단위원에서의 미분이 전사이면 준동형이 전사라는 것으로 (4)와 같다. Proposition 7.6 은 G 가 연결이면 준동형이 그 미분으로 정해진다는 것으로 (2)와 같고, 출처도 단위원 근처의 원소가 지수라는 것과 근방이 군을 생성한다는 것을 쓴다. Corollary 9.5 는 핵의 리 대수가 미분의 핵이라는 것을 포함한다((1)). Proposition 3.5 의 (ii)는 보편 피복의 핵이 중심에 드는 부분군이라는 것으로 (6)의 한 경우이고, Exercise 3.9 의 (ii)는 SU(2) 에서 SO(3) 로 가는 준동형이 전사이고 핵이 ±1 임을 묻는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
