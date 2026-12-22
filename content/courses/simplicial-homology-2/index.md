@@ -5,10 +5,9 @@ summary: 단체 복합체의 무게중심 세분에서 시작해, 세분이 호�
 level: undergrad
 order: 31
 track: 해석
-requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, ring-theory-2, complex-numbers, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, complex-linear-algebra, metric-spaces-and-completeness, multivariable-analysis, riemann-integral, combinatorics-and-graphs, modules-over-euclidean-domains, representation-theory-of-finite-groups, homotopy-and-fundamental-group, differential-geometry-of-curves, simplicial-homology]
+requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, ring-theory-2, complex-numbers, analysis-intro, topology-intro, topology-2, linear-algebra, linear-algebra-2, linear-algebra-3, complex-linear-algebra, metric-spaces-and-completeness, multivariable-analysis, riemann-integral, combinatorics-and-graphs, modules-over-euclidean-domains, representation-theory-of-finite-groups, homotopy-and-fundamental-group, differential-geometry-of-curves, simplicial-homology, markov-chains]
 status: in-progress
 planned_units:
-  - 구면과 브라우어 고정점 정리
   - 사상도와 벡터장
 ---
 
