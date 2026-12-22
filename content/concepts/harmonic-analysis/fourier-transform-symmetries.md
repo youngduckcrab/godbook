@@ -11,9 +11,9 @@ requires: [complex-number, complex-conjugate, complex-field, complex-exponential
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "14장 Fourier transforms: basic properties, Theorem 14.2 (p.80)"
+    loc: "14장 Fourier transforms: basic properties, Theorem 14.2, Corollary 14.3 (p.80)"
     checked: original
-    note: "(1), (2), (3), (5)의 첫 식은 출처 Theorem 14.2 의 translation, modulation, matrix dilation, conjugation 줄에서 d = 1 로 두고 ξ 의 눈금을 바꾼 것이다. 출처의 dilation 줄은 |det A| 를 함수 쪽에 곱해 둔다. 출처는 증명을 Exercise 로 남긴다."
+    note: "(1), (2), (3), (5)의 첫 식은 출처 Theorem 14.2 의 translation, modulation, matrix dilation, conjugation 줄에서 d = 1 로 두고 ξ 의 눈금을 바꾼 것이다. 출처의 dilation 줄은 |det A| 를 함수 쪽에 곱해 둔다. 출처는 이 줄들의 증명을 Exercise 로 남긴다. (6)의 (i)에서 짝함수에 대한 부분은 방사함수의 변환이 방사함수라는 Corollary 14.3 의 d = 1 인 경우이다."
   - ref: limani-uncertainty-principle
     loc: "4.1절 The Fourier transform on the real line (p.75)"
     checked: original

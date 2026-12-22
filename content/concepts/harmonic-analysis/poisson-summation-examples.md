@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Example 23.7 은 가우스 핵의 주기화를 푸아송 합 공식으로 푸리에 급수로 적은 것으로, 정규화를 맞추면 (1)이다. 출처는 그 뒤에 이 등식에서 t 와 1/t 를 맞바꾸는 세타 함수의 변환식을 얻는다. Example 23.6 은 유리함수인 푸아송 핵을 주기화해 원판의 푸아송 핵을 얻는데, 이 항목의 (2)와 (3)은 그 변환인 양쪽 지수함수 쪽을 주기화하므로 두 함수의 구실이 서로 바뀌어 있다."
   - ref: mathlib4-fourier-gamma
-    loc: "Real.tsum_exp_neg_mul_int_sq (Mathlib/Analysis/SpecialFunctions/Gaussian/PoissonSummation.lean:119)"
+    loc: "Complex.tsum_exp_neg_quadratic (Mathlib/Analysis/SpecialFunctions/Gaussian/PoissonSummation.lean:83–85), Real.tsum_exp_neg_mul_int_sq (PoissonSummation.lean:119)"
     checked: original
-    note: "출처의 정리는 (1)에서 x = 0 으로 둔 등식이다."
+    note: "앞의 정리는 실수부가 양수인 a 와 복소수 b 에서 exp(−πan² + 2πbn) 의 합을 바꾸는 식이고, a = 1/t, b = ix 로 두면 모든 실수 x 에서의 (1)이다. 뒤의 정리는 (1)에서 x = 0 으로 둔 등식이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

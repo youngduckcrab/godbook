@@ -11,9 +11,9 @@ requires: [complex-number, complex-field, complex-conjugate, modulus-of-complex-
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "14장 Fourier transforms: basic properties, Notation (p.79), Theorem 14.2 (p.80)"
+    loc: "14장 Fourier transforms: basic properties, Notation (p.79), Theorem 14.2 (p.80); 23장 Periodization and Poisson summation, Theorem 23.5 의 식 (23.1) (p.137)"
     checked: original
-    note: "출처는 푸리에 변환을 L¹ 함수에 대해 정의한다. 이 항목의 함수는 연속이고 이상적분이 절대수렴하므로 L¹ 함수의 일부이다. 출처의 Notation 은 무한대에서 0 으로 가는 연속함수의 공간을 C₀(ℝ^d) 로 쓰며, (4)의 끝값이 0 이라는 것이 이 항목의 함수가 거기에 든다는 말이다. 같은 곳에 무한대에서의 행동 때문에 L² 에는 들고 L¹ 에는 들지 않는 예로 1/(1 + |x|) 가 있고, 반례 '이상적분이 발산하는 함수: 1/(1 + |x|)'가 같은 함수를 쓴다."
+    note: "출처는 푸리에 변환을 L¹ 함수에 대해 정의한다. 이 항목의 함수는 연속이고 이상적분이 절대수렴하므로 L¹ 함수의 일부이다. 출처의 Notation 은 무한대에서 0 으로 가는 연속함수의 공간을 C₀(ℝ^d) 로 쓰며, (4)의 끝값이 0 이라는 것이 이 항목의 함수가 거기에 든다는 말이다. 같은 곳에 무한대에서의 행동 때문에 L² 에는 들고 L¹ 에는 들지 않는 예로 1/(1 + |x|) 가 있고, 반례 '이상적분이 발산하는 함수: 1/(1 + |x|)'가 같은 함수를 쓴다. 출처의 푸아송 합 공식(Theorem 23.5)은 |f(x)| ≤ C/(1 + |x|)^{d+ε} 를 가정하는데, d = 1, ε = 1 이면 상수를 바꾸어 이 항목의 조건과 같은 조건이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

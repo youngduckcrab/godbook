@@ -13,7 +13,7 @@ sources:
   - ref: laugesen-harmonic-analysis
     loc: "14장 Fourier transforms: basic properties, Example 14.8 의 4번 (pp.81–82), Table 14.1 (p.82)"
     checked: original
-    note: "출처는 exp(−x²/2) 의 변환 g 가 g′(ξ) = −ξg(ξ) 를 만족한다는 것을 적분 안의 미분과 부분적분으로 얻고, g(0) 의 값과 함께 미분방정식을 푼다. 이 항목의 (1)의 증명은 t = 1 에서 같은 길이고, 적분 안의 미분과 부분적분은 앞 항목의 두 식으로 대신했다. 상수가 다른 것은 정규화가 다르기 때문이다."
+    note: "출처는 exp(−x²/2) 의 변환 g 가 g′(ξ) = −ξg(ξ) 를 만족한다는 것을 적분 안의 미분과 부분적분으로 얻고, g(0) 의 값과 함께 미분방정식을 푼다. 이 항목은 (2)를 같은 길로 증명하고 (1)은 크기 바꾸기로 얻는다. 적분 안의 미분과 부분적분은 앞 항목의 두 식으로 대신했다. 상수가 다른 것은 정규화가 다르기 때문이다. 예시 '지수가 −x²/2 인 함수의 변환'은 출처의 4번과 같은 함수이고, 거기서 η 로 적은 식이 출처의 식이다."
   - ref: gelbart-miller-riemann-zeta
     loc: "2.1절 Mellin Transforms of Theta Functions, 첫 문단 (p.6)"
     checked: original

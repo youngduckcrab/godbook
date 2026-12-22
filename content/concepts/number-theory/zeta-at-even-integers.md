@@ -11,17 +11,17 @@ requires: [riemann-zeta-function, definition-of-pi, factorial-from-zero, rationa
 proof: full
 sources:
   - ref: loeffler-stoll-formalizing-zeta
-    loc: "4절 Special values of L-functions (pp.51–52)"
+    loc: "4절 Special values of L-functions (p.51)"
     checked: original
     note: "출처는 주기적으로 연장한 베르누이 다항식의 푸리에 계수를 구하고 푸리에 급수의 값으로 ζ(2k) 를 얻으며, ζ(2) = π²/6 이 특별한 경우라고 적는다. 이 항목의 증명은 다른 길로, x coth x 의 멱급수의 계수를 비교한다."
   - ref: mathlib4-fourier-gamma
-    loc: "riemannZeta_two_mul_nat (Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean:208–211), riemannZeta_two (HurwitzZetaValues.lean:228), riemannZeta_four (HurwitzZetaValues.lean:234), hasSum_zeta_nat (Mathlib/NumberTheory/ZetaValues.lean:429–432), hasSum_zeta_two (ZetaValues.lean:450), hasSum_zeta_four (ZetaValues.lean:455)"
+    loc: "riemannZeta_two_mul_nat (Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean:208–210), riemannZeta_two (HurwitzZetaValues.lean:228), riemannZeta_four (HurwitzZetaValues.lean:234), hasSum_zeta_nat (Mathlib/NumberTheory/ZetaValues.lean:429–432), hasSum_zeta_two (ZetaValues.lean:450), hasSum_zeta_four (ZetaValues.lean:455)"
     checked: original
     note: "출처는 ζ(2k) = (−1)^{k+1} 2^{2k−1} π^{2k} B_{2k}/(2k)! 을 베르누이 수 B_{2k} 로 진술한다. 이 항목은 베르누이 수를 정의하지 않고 b_k 로 진술하며, 두 식을 견주면 b_k = 2^{2k} B_{2k}/(2k)! 이다. ζ(2) 와 ζ(4) 의 값은 따로 진술되어 있다."
   - ref: perez-marco-riemann-hypothesis
-    loc: "1절 Euler transalgebraic world (pp.2–3); 2.3절 First proof of the functional equation 의 끝 (p.11)"
+    loc: "1절 Euler transalgebraic world (pp.2–3); 2.2절 Value at negative integers (p.10); 2.3절 First proof of the functional equation 의 끝 (p.11)"
     checked: original
-    note: "출처는 1절에서 사인의 무한 곱과 멱급수의 계수를 비교해 ζ(2) 와 ζ(4) 를 얻는 오일러의 논법을 적고, 같은 방법으로 모든 양의 정수 k 의 ζ(2k) 를 얻는다고 적는다. p.11 에서는 함수 방정식에서 ζ(2n) 의 식을 얻고 그것이 π^{2n} 의 유리수배라고 적는다. 역사 문장의 근거는 1절의 첫 문단(p.2)이다."
+    note: "출처는 1절에서 사인의 무한 곱과 멱급수의 계수를 비교해 ζ(2) 와 ζ(4) 를 얻는 오일러의 논법을 적고, 같은 방법으로 모든 양의 정수 k 의 ζ(2k) 를 얻는다고 적는다. p.11 에서는 함수 방정식에서 ζ(2n) 의 식을 얻고 그것이 π^{2n} 의 유리수배라고 적는다. 역사 문장의 근거는 1절의 첫 문단(p.2)이다. 반례 '다음 값도 분자가 1 이라는 짐작'에 나오는 691 은 출처 2.2절이 베르누이 수 B₁₂ = −691/2730 의 분자로 드는 수와 같다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

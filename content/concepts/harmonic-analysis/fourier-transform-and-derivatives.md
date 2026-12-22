@@ -11,9 +11,9 @@ requires: [complex-number, complex-exponential-function, derivative-of-complex-v
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "14장 Fourier transforms: basic properties, Smoothness and decay, Theorem 14.10 (pp.83–84)"
+    loc: "14장 Fourier transforms: basic properties, Smoothness and decay, Theorem 14.10 (pp.83–84); 16장 Fourier transforms in L¹(ℝ^d), and Fourier inversion, Table 16.1 (p.96)"
     checked: original
-    note: "출처 (a)는 콤팩트 받침을 갖는 연속미분가능한 함수(더 일반으로 W^{1,1})에서 도함수의 변환을 부분적분으로 구하고, (b)는 (1 + |x|)f(x) 가 적분가능할 때 변환이 연속미분가능하다는 것을 차분몫과 우세 수렴 정리로 증명한다. 이 항목의 (1)은 부분적분이라는 같은 길이고, (2)는 다른 길이다. 도함수의 후보를 적분한 뒤 적분의 순서를 바꾸고 미적분의 기본정리를 쓴다. 가정도 이상적분에 맞추어 알맞게 감소하는 함수로 바꾸었다."
+    note: "출처 (a)는 콤팩트 받침을 갖는 연속미분가능한 함수(더 일반으로 W^{1,1})에서 도함수의 변환을 부분적분으로 구하고, (b)는 (1 + |x|)f(x) 가 적분가능할 때 변환이 연속미분가능하다는 것을 차분몫과 우세 수렴 정리로 증명한다. 이 항목의 (1)은 부분적분이라는 같은 길이고, (2)는 다른 길이다. 도함수의 후보를 적분한 뒤 적분의 순서를 바꾸고 미적분의 기본정리를 쓴다. 가정도 이상적분에 맞추어 알맞게 감소하는 함수로 바꾸었다. 반례 '(2)의 가정이 깨지고 변환이 한 점에서 미분가능하지 않은 함수'와 예시 '1/(1 + x²) 의 도함수의 변환'의 함수 1/(1 + x²) 은 d = 1 일 때 Table 16.1 의 푸아송 함수의 상수배이고, 출처는 그 변환을 exp(−|ξ|) 로 적는다."
   - ref: mathlib4-fourier-gamma
     loc: "Mathlib/Analysis/Fourier/FourierTransformDeriv.lean, 정리 hasDerivAt_fourier (766), deriv_fourier (786), fourier_deriv (794)"
     checked: original

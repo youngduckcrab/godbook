@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 급감소함수에 대한 (2)를 'the polarized Plancherel identity' 라 부르며 (1)과 함께 증명 없이 적는다."
   - ref: mathlib4-fourier-gamma
-    loc: "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean, 정리 integral_sesq_fourier_fourier (280), integral_inner_fourier_fourier (347); Mathlib/Analysis/Fourier/LpSpace.lean, 정리 norm_fourier_eq (88)"
+    loc: "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean, 정리 integral_sesq_fourier_fourier (280), integral_inner_fourier_fourier (347), integral_norm_sq_fourier (351); Mathlib/Analysis/Fourier/LpSpace.lean, 정리 norm_fourier_eq (88), inner_fourier_eq (93)"
     checked: original
-    note: "앞의 두 정리는 급감소함수에 대한 (2)이다. 켤레를 넣은 곱셈 공식과 반전 공식으로 증명한다. norm_fourier_eq 는 L² 함수에 대한 (1)이다."
+    note: "앞의 두 정리는 급감소함수에 대한 (2)이다. 켤레를 넣은 곱셈 공식과 반전 공식으로 증명한다. integral_norm_sq_fourier 는 급감소함수에 대한 (1)이다. norm_fourier_eq 와 inner_fourier_eq 는 L² 함수에 대한 (1)과 (2)이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

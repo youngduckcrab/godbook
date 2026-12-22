@@ -11,9 +11,9 @@ requires: [complex-number, complex-field, modulus-of-complex-number, complex-exp
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "14장 Fourier transforms: basic properties, Definition 14.1 (p.79), Theorem 14.2 (p.80)"
+    loc: "14장 Fourier transforms: basic properties, Definition 14.1 (p.79), Theorem 14.2 (p.80), Example 14.8 의 2번 (p.81)"
     checked: original
-    note: "출처는 ℝ^d 의 L¹ 함수에 대해 exp(−iξx) 를 곱한 르베그 적분으로 정의한다. 이 항목의 𝖥f(ξ) 는 d = 1 일 때 출처의 변환의 2πξ 에서의 값이다. 이 항목은 알맞게 감소하는 함수에서만 이상적분으로 정의한다. (1)의 어림, (2)의 연속, (3)의 선형성은 출처 Theorem 14.2 에 있다. 출처는 고르게 연속이라는 것까지 진술하고 우세 수렴 정리로 증명한다. (3)의 두 변환의 차의 어림은 출처의 f_m → f in L¹ 이면 변환이 L^∞ 에서 수렴한다는 줄과 같은 내용이다."
+    note: "출처는 ℝ^d 의 L¹ 함수에 대해 exp(−iξx) 를 곱한 르베그 적분으로 정의한다. 이 항목의 𝖥f(ξ) 는 d = 1 일 때 출처의 변환의 2πξ 에서의 값이다. 이 항목은 알맞게 감소하는 함수에서만 이상적분으로 정의한다. (1)의 어림, (2)의 연속, (3)의 선형성은 출처 Theorem 14.2 에 있다. 출처는 고르게 연속이라는 것까지 진술하고 우세 수렴 정리로 증명한다. (3)의 두 변환의 차의 어림은 출처의 f_m → f in L¹ 이면 변환이 L^∞ 에서 수렴한다는 줄과 같은 내용이다. 확인 질문 'f 가 실숫값 함수이면 푸리에 변환의 값도 실수인가?'의 함수는 Example 14.8 의 2번의 함수 (1 − |x|)1_{[−1,1]}(x) 를 1 만큼 옮긴 것이다."
   - ref: gelbart-miller-riemann-zeta
     loc: "2절 Riemann's Integral Representation (1859), 식 (2.2) (p.5)"
     checked: original

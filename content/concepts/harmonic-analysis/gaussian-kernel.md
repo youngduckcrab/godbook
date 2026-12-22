@@ -11,9 +11,9 @@ requires: [complex-field, complex-triangle-inequality, exponential-function, law
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "15장 Fourier integrals: summability in norm, Definition 15.1 (p.87), Example 15.2 (p.88), Example 15.6 (pp.90–91), Theorem 15.7 (p.92)"
+    loc: "15장 Fourier integrals: summability in norm, Definition 15.1 (p.87), Example 15.2 (p.88), Example 15.6 (pp.90–91), Theorem 15.7 (p.92); 16장 Fourier transforms in L¹(ℝ^d), and Fourier inversion, Example 16.3 과 Table 16.1 (p.96)"
     checked: original
-    note: "d = 1 일 때 출처의 가우스 핵은 G(x) = (2π)^{−1/2}exp(−x²/2) 로 만든 G_ω(x) = ωG(ωx) 이다. 이 항목의 핵은 t = 2π/ω² 으로 둔 것이고, ω 가 커지는 것이 t 가 0 에 가까워지는 것이다. (1)의 적분과 (2)는 출처가 summability kernel 이라 부르는 조건 (SR1), (SR3)이며, 출처는 (SR3)을 우세 수렴 정리로 보인다. 이 항목은 지수함수의 어림으로 상수를 밝힌다. (3)의 (ii)는 출처 Theorem 15.7 의 (b)를 가우스 핵에 쓴 것이다. 출처는 무한대에서 0 으로 가는 연속함수로 진술하고 고른 연속을 쓴다. (3)의 (i)의 부등식은 그 논법의 어림을 밝힌 것이다."
+    note: "d = 1 일 때 출처의 가우스 핵은 G(x) = (2π)^{−1/2}exp(−x²/2) 로 만든 G_ω(x) = ωG(ωx) 이다. 이 항목의 핵은 t = 2π/ω² 으로 둔 것이고, ω 가 커지는 것이 t 가 0 에 가까워지는 것이다. (1)의 (ii)의 𝖥𝖪_t 는 Table 16.1 의 가우스 함수의 줄이다. (1)의 적분과 (2)는 출처가 summability kernel 이라 부르는 조건 (SR1), (SR3)이며, 출처는 (SR3)을 우세 수렴 정리로 보인다. 이 항목은 지수함수의 어림으로 상수를 밝힌다. (3)의 (ii)는 출처 Theorem 15.7 의 (b)를 가우스 핵에 쓴 것이다. 출처는 무한대에서 0 으로 가는 연속함수로 진술하고 고른 연속을 쓴다. (3)의 (i)의 부등식은 그 논법의 어림을 밝힌 것이다."
   - ref: mathlib4-fourier-gamma
     loc: "Mathlib/Analysis/Fourier/Inversion.lean, 보조정리 tendsto_integral_gaussian_smul' (110–157)"
     checked: original

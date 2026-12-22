@@ -13,7 +13,7 @@ sources:
   - ref: laugesen-harmonic-analysis
     loc: "14장 Fourier transforms: basic properties, Convolution 소절, Definition 14.12, Theorem 14.13 (pp.85–86), Example 14.14 와 Convolution facts 1번, 2번 (p.86)"
     checked: original
-    note: "정의와 (3)은 출처 Definition 14.12, Theorem 14.13 에서 d = 1 로 둔 것이다. 출처는 L¹ 함수로 진술하고, 합성곱의 L¹ 노름이 두 노름의 곱 이하라는 것을 함께 적으며, 증명은 원 위의 정리(Theorem 1.11)와 같다고 한다. 이 항목은 알맞게 감소하는 함수로 진술하고, 합성곱이 알맞게 감소한다는 것과 그 상수를 (1)에 두었다. (3)의 증명에서는 적분 하나를 닫힌구간으로 잘라 순서를 바꾼 뒤 극한을 취한다. (2)는 출처 1번에 있다. 출처 1번은 결합법칙도 적는다. 출처 Example 14.14 의 뒤 문장은 합성곱이 함수를 매끄럽게 한다고 설명한다. (4)와 (5)가 그런 종류의 사실이다."
+    note: "정의와 (3)은 출처 Definition 14.12, Theorem 14.13 에서 d = 1 로 둔 것이다. 출처는 L¹ 함수로 진술하고, 합성곱의 L¹ 노름이 두 노름의 곱 이하라는 것을 함께 적으며, 증명은 원 위의 정리(Theorem 1.11)와 같다고 한다. 이 항목은 알맞게 감소하는 함수로 진술하고, 합성곱이 알맞게 감소한다는 것과 그 상수를 (1)에 두었다. (3)의 증명에서는 적분 하나를 닫힌구간으로 잘라 순서를 바꾼 뒤 극한을 취한다. (2)는 출처 1번에 있다. 출처 1번은 결합법칙도 적는다. 출처 Example 14.14 의 뒤 문장은 합성곱이 함수를 매끄럽게 한다고 설명한다. (4)와 (5)가 그런 종류의 사실이고, 예시 '뾰족한 점이 사라지는 합성곱'도 같은 발상이다. Example 14.14 자신은 1_{[−1/2,1/2]} 의 자기 자신과의 합성곱이 연속인 삼각형 모양 함수가 되는 예이다."
   - ref: limani-uncertainty-principle
     loc: "4.1절 The Fourier transform on the real line (p.75)"
     checked: original

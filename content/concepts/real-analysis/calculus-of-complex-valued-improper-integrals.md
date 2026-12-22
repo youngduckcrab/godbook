@@ -11,9 +11,9 @@ requires: [improper-integral-of-complex-valued-function, complex-number, complex
 proof: full
 sources:
   - ref: trench-real-analysis
-    loc: "3.4 Improper Integrals, 소절 Change of Variable in an Improper Integral, Theorem 3.4.13 과 그 앞 문단, trench_real_analysis.tex:11898–11925; Example 3.4.17, tex:11942–11957"
+    loc: "3.4 Improper Integrals, 소절 Change of Variable in an Improper Integral, Theorem 3.4.13 과 그 앞 문단, trench_real_analysis.tex:11900–11924; Example 3.4.16, tex:11926–11940; Example 3.4.17, tex:11942–11954; Example 3.4.5, tex:11244–11251; 연습문제 3.4.5 의 (a), tex:12009–12022"
     checked: original
-    note: "출처 Theorem 3.4.13 은 φ 가 단조이고 φ′ 이 반열린구간에서 국소 적분가능하며 그 구간을 J 위로 보내고 f 가 J 에서 국소 적분가능하면 f 의 이상적분과 f(φ(t))|φ′(t)| 의 이상적분이 함께 수렴하거나 발산하고 값이 같다는 것이며, 열린구간의 판을 덧붙인다. 증명은 적지 않는다('We omit the proof'). 이 항목의 (1)은 f 가 연속인 복소수값 함수이고 φ 가 연속미분가능하고 순증가하거나 순감소하는 경우로 좁힌 것이고, |φ′| 을 써서 두 경우를 한 식으로 적는 것은 출처와 같다. Example 3.4.17 의 치환 φ(t) = 1/t 가 이 항목의 (3)의 치환이다."
+    note: "출처 Theorem 3.4.13 은 φ 가 단조이고 φ′ 이 반열린구간에서 국소 적분가능하며 그 구간을 J 위로 보내고 f 가 J 에서 국소 적분가능하면 f 의 이상적분과 f(φ(t))|φ′(t)| 의 이상적분이 함께 수렴하거나 발산하고 값이 같다는 것이며, 열린구간의 판을 덧붙인다. 증명은 적지 않는다('We omit the proof'). 이 항목의 (1)은 f 가 연속인 복소수값 함수이고 φ 가 연속미분가능하고 순증가하거나 순감소하는 경우로 좁힌 것이고, |φ′| 을 써서 두 경우를 한 식으로 적는 것은 출처와 같다. Example 3.4.17 의 치환 φ(t) = 1/t 가 이 항목의 (3)의 치환이다. 예시 '역수 치환으로 구하는 적분'도 같은 치환으로 [1, ∞) 를 (0, 1] 로 옮긴다. Example 3.4.16 은 치환 x = √t 로 sin(x²) 의 적분을 바꾸며, 확인 질문 '연속인 f 의 0 보다 큰 실수 위의 이상적분을 x = t² 으로 바꾸면 어떤 식이 되는가?'가 그 거꾸로의 치환이다. 연습문제 3.4.5 의 (a)는 exp(−x)xⁿ 의 적분을 구하게 하고, n = 1 인 경우가 예시 '부분적분으로 구하는 t exp(c₀t) 의 적분'에서 c₀ = −1 로 둔 것이다. Example 3.4.5 는 cos x 의 [0, ∞) 위의 적분이 발산한다는 것이고, 반례 '유계이지만 오른쪽 끝값이 없는 exp(it)'의 결론에서 허수부가 그 적분이다."
   - ref: mathlib4-fourier-gamma
     loc: "Mathlib/Analysis/MellinTransform.lean, 정리 mellin_comp_mul_left (132–147), mellin_comp_inv (153–155)"
     checked: original

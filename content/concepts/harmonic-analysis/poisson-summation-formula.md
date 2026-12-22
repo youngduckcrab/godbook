@@ -11,9 +11,9 @@ requires: [complex-number, complex-field, complex-exponential-function, definiti
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "23장 Periodization and Poisson summation, Theorem 23.5 와 그 증명 (pp.137–138)"
+    loc: "23장 Periodization and Poisson summation, Theorem 23.5 와 그 증명 (pp.137–138); 14장 Fourier transforms: basic properties, Example 14.8 의 2번과 Table 14.1 (pp.81–82)"
     checked: original
-    note: "출처는 ℝ^d 의 연속인 L¹ 함수 f 와 그 변환이 둘 다 C/(1 + |x|)^{d+ε} 꼴로 눌린다고 가정하고, 2πn 만큼 옮긴 값의 합에 (2π)^d 를 곱한 것이 모든 점에서 푸리에 급수와 같다고 진술한다. 이 항목은 d = 1 이고, 변환의 정규화가 달라 2π 가 붙지 않는다. f 쪽의 가정은 1/(1 + x²) 으로 누르는 것으로, 변환 쪽의 가정은 정수에서의 값이 양쪽으로 절대수렴한다는 것으로 적었다. 증명의 길(주기화의 푸리에 계수, 절대수렴하는 푸리에 급수, 계수의 유일성, 주기화의 연속)은 출처와 같다."
+    note: "출처는 ℝ^d 의 연속인 L¹ 함수 f 와 그 변환이 둘 다 C/(1 + |x|)^{d+ε} 꼴로 눌린다고 가정하고, 2πn 만큼 옮긴 값의 합에 (2π)^d 를 곱한 것이 모든 점에서 푸리에 급수와 같다고 진술한다. 이 항목은 d = 1 이고, 변환의 정규화가 달라 2π 가 붙지 않는다. f 쪽의 가정은 1/(1 + x²) 으로 누르는 것으로, 변환 쪽의 가정은 정수에서의 값이 양쪽으로 절대수렴한다는 것으로 적었다. 증명의 길(주기화의 푸리에 계수, 절대수렴하는 푸리에 급수, 계수의 유일성, 주기화의 연속)은 출처와 같다. 예시 '삼각형 모양 함수에서 양쪽이 모두 1 인 것'의 함수는 Example 14.8 의 2번의 함수이다."
   - ref: gelbart-miller-riemann-zeta
     loc: "2절 Riemann's Integral Representation (1859), 식 (2.1), (2.2)와 그 아래 문단 (p.5)"
     checked: original
@@ -29,7 +29,7 @@ sources:
   - ref: mathlib4-fourier-gamma
     loc: "Real.tsum_eq_tsum_fourier (Mathlib/Analysis/Fourier/PoissonSummation.lean:100–104), Real.tsum_eq_tsum_fourier_of_rpow_decay_of_summable (PoissonSummation.lean:191–196), Real.tsum_eq_tsum_fourier_of_rpow_decay (PoissonSummation.lean:201–207), SchwartzMap.tsum_eq_tsum_fourier (PoissonSummation.lean:217–219)"
     checked: original
-    note: "둘째 정리는 f 가 연속이고 b > 1 인 |x|^{−b} 꼴로 눌리며 변환의 정수에서의 값의 합이 수렴한다는 가정에서 (1)을 진술한다. 가정의 꼴이 이 항목과 같다. 셋째는 변환도 같은 꼴로 눌릴 때, 넷째는 급감소함수일 때이다."
+    note: "첫째 정리는 f 가 연속이고, 모든 콤팩트 집합에서 옮긴 함수의 최대 절댓값의 급수와 변환의 정수에서의 값의 급수가 수렴한다는 가정에서 (1)을 진술한다. 둘째 정리는 f 가 연속이고 b > 1 인 |x|^{−b} 꼴로 눌리며 변환의 정수에서의 값의 합이 수렴한다는 가정에서 (1)을 진술한다. 가정의 꼴이 이 항목과 같다. 셋째는 변환도 같은 꼴로 눌릴 때, 넷째는 급감소함수일 때이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

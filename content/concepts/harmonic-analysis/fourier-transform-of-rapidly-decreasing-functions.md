@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 콤팩트 받침을 갖는 매끄러운 함수의 변환이 무한대에서 빨리 감소한다는 것을 Theorem 14.11 을 되풀이해 얻는다고 적는다. (2)의 부등식에서 k = 0 인 경우가 같은 논법이다."
   - ref: mathlib4-fourier-gamma
-    loc: "Mathlib/Analysis/Fourier/FourierTransformDeriv.lean, 정리 iteratedDeriv_fourier (807), fourier_iteratedDeriv (823), one_add_pow_mul_norm_fourier_le (843); Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean, 정의 fourierTransformCLM (54)"
+    loc: "Mathlib/Analysis/Fourier/FourierTransformDeriv.lean, 정리 iteratedDeriv_fourier (807), fourier_iteratedDeriv (823), one_add_pow_mul_norm_fourier_le (843), one_add_sq_mul_norm_fourier_le (859); Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean, 정의 fourierTransformCLM (54)"
     checked: original
-    note: "출처의 앞의 두 정리는 유한 번 미분할 때의 가정으로 (1)의 두 식을 준다. one_add_pow_mul_norm_fourier_le 는 도함수의 적분으로 변환의 감소를 어림하며, (2)의 부등식에서 k = 0 인 경우와 같은 종류이다. fourierTransformCLM 은 푸리에 변환을 슈바르츠 공간에서 자기 자신으로 가는 연속 선형사상으로 만든 것이고, 값이 다시 슈바르츠 함수라는 것이 (3)이다."
+    note: "출처의 앞의 두 정리는 유한 번 미분할 때의 가정으로 (1)의 두 식을 준다. one_add_pow_mul_norm_fourier_le 는 도함수의 적분으로 변환의 감소를 어림하며, (2)의 부등식에서 k = 0 인 경우와 같은 종류이다. one_add_sq_mul_norm_fourier_le 는 2계 도함수까지 쓰는 경우이고, 예시 '2계 도함수로 변환의 크기를 어림하기'와 같은 상수 1/(4π²) 이 나온다. fourierTransformCLM 은 푸리에 변환을 슈바르츠 공간에서 자기 자신으로 가는 연속 선형사상으로 만든 것이고, 값이 다시 슈바르츠 함수라는 것이 (3)이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

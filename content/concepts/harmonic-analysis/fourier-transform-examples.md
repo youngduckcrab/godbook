@@ -11,9 +11,9 @@ requires: [complex-number, complex-exponential-function, definition-of-pi, absol
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "14장 Fourier transforms: basic properties, Example 14.8 의 3번 (p.82), Table 14.1 (p.82)"
+    loc: "14장 Fourier transforms: basic properties, Example 14.8 의 3번 (p.82), Table 14.1 (p.82); 15장 Fourier integrals: summability in norm, Example 15.5 (p.90)"
     checked: original
-    note: "출처는 exp(−|x|) 의 변환을 두 반직선 위의 적분의 합 1/(1 + iξ) + 1/(1 − iξ) 로 구한다. (1)은 t 를 넣고 정규화를 바꾼 같은 계산이다."
+    note: "출처는 exp(−|x|) 의 변환을 두 반직선 위의 적분의 합 1/(1 + iξ) + 1/(1 − iξ) 로 구한다. (1)은 t 를 넣고 정규화를 바꾼 같은 계산이다. 예시 '한쪽만 남긴 지수함수를 다루지 않는 까닭'의 반직선 위의 적분은 그 합의 첫 항 1/(1 + iξ) 에 해당한다. (1)의 오른쪽의 함수는 Example 15.5 의 푸아송 핵 P_ω 에서 d = 1, ω = 1/t 로 둔 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

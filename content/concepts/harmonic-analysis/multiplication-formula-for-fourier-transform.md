@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "integral_fourier_mul_eq 는 급감소함수에 대한 (1)의 등식이다. integral_fourierIntegral_smul_eq_flip 은 적분가능한 두 함수에 대한 꼴이고, 두 적분의 순서를 바꾸어 증명한다. (1)의 증명은 같은 길이다. 이 항목은 알맞게 감소하는 함수로 진술하고, 순서 바꾸기는 이 강의의 정리로 한다."
   - ref: laugesen-harmonic-analysis
-    loc: "14장 Fourier transforms: basic properties, Convolution 소절의 Convolution facts 4번 (p.86); Problem 18 (p.157)"
+    loc: "14장 Fourier transforms: basic properties, Convolution 소절의 Convolution facts 4번 (p.86); 17장 Fourier transforms in L²(ℝ^d), Theorem 17.1 의 증명 (p.98); Assignment 3, Problem 18 (p.157)"
     checked: original
-    note: "출처의 4번은 P(x) 가 적분가능한 함수 Q 의 진동 적분일 때 P 와 f 의 합성곱을 Q 와 f 의 변환의 곱의 적분으로 쓰는 식 (14.2)이다. (2)에서 g = Q 로 두고 g 의 변환과 f 를 합성곱으로 읽으면 같은 내용이고, 증명도 순서 바꾸기이다. Problem 18 은 L² 위의 푸리에 변환의 수반을 묻는다."
+    note: "출처의 4번은 P(x) 가 적분가능한 함수 Q 의 진동 적분일 때 P 와 f 의 합성곱을 Q 와 f 의 변환의 곱의 적분으로 쓰는 식 (14.2)이다. (2)에서 g = Q 로 두고 g 의 변환과 f 를 합성곱으로 읽으면 같은 내용이고, 증명도 순서 바꾸기이다. Problem 18 은 L² 위의 푸리에 변환의 수반을 묻는다. Theorem 17.1 의 증명도 f(x)exp(−iξx) 에 f 의 변환과 가우스 함수를 곱한 것의 두 적분의 순서를 푸비니 정리로 바꾼다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -13,7 +13,7 @@ sources:
   - ref: mathlib4-fourier-gamma
     loc: "cot_series_rep (Mathlib/Analysis/SpecialFunctions/Trigonometric/Cotangent.lean:228–235)"
     checked: original
-    note: "증명의 출발점인 부분분수 급수의 근거이다. 출처의 진술은 정수가 아닌 복소수에서의 코탄젠트의 것이다. 이 항목의 증명은 그 급수의 항을 등비급수로 펼치고 합의 순서를 바꾸는 것으로, 이 사이트가 썼다."
+    note: "증명의 출발점인 부분분수 급수의 근거이다. 출처의 진술은 정수가 아닌 복소수에서의 코탄젠트의 것이다. 이 항목의 증명은 그 급수의 항을 등비급수로 펼치고 합의 순서를 바꾼다."
   - ref: perez-marco-riemann-hypothesis
     loc: "1절 Euler transalgebraic world (pp.2–3)"
     checked: original

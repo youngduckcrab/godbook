@@ -11,9 +11,9 @@ requires: [improper-integral-of-complex-valued-function, integral-of-complex-val
 proof: full
 sources:
   - ref: lebl-basic-analysis
-    loc: "6.2.4소절 Exercises, Exercise 6.2.15 (p.244), Exercise 6.2.22 (p.245)"
+    loc: "6.2절 Interchange of limits, Theorem 6.2.4 (p.237); 6.2.5소절 Exercises, Exercise 6.2.15 (p.244), Exercise 6.2.22 (p.245)"
     checked: original
-    note: "출처 Exercise 6.2.15 는 ℝ 의 모든 [−k, k] 위에서 고르게 수렴하는 함수열의 극한이 연속이고, 닫힌구간 위의 적분이 극한의 적분으로 간다는 것을 증명하게 한다. 이 항목의 (1)의 연속과, (2)의 증명에서 [c, d] 위의 적분을 다루는 단계가 이것과 같은 내용이다. Exercise 6.2.22 는 0 으로 고르게 수렴하는데 ℝ 위의 이상적분이 모두 1 인 함수열을 찾게 한다. 반례 '0 으로 고르게 수렴하는데 이상적분은 모두 1 인 함수열'이 그 물음의 [0, ∞) 꼴이다."
+    note: "출처 Exercise 6.2.15 는 ℝ 의 모든 [−k, k] 위에서 고르게 수렴하는 함수열의 극한이 연속이고, 닫힌구간 위의 적분이 극한의 적분으로 간다는 것을 증명하게 한다. 이 항목의 (1)의 연속과, (2)의 증명에서 [c, d] 위의 적분을 다루는 단계가 이것과 같은 내용이다. Exercise 6.2.22 는 0 으로 고르게 수렴하는데 ℝ 위의 이상적분이 모두 1 인 함수열을 찾게 한다. 반례 '0 으로 고르게 수렴하는데 이상적분은 모두 1 인 함수열'이 그 물음의 [0, ∞) 꼴이다. 닫힌구간 위에서 극한과 적분의 순서를 바꾸는 정리는 출처 Theorem 6.2.4 이다."
   - ref: laugesen-harmonic-analysis
     loc: "14장 (p.80), 16장 (p.96)"
     checked: original

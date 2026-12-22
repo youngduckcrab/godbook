@@ -11,9 +11,9 @@ requires: [modulus-of-complex-number, derivative-of-complex-valued-function, fun
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "14장 Fourier transforms: basic properties, Lemma 14.5, Lemma 14.6, Corollary 14.7 (p.81), Theorem 14.11 (pp.84–85)"
+    loc: "14장 Fourier transforms: basic properties, Lemma 14.5, Lemma 14.6, Corollary 14.7 (p.81), Example 14.8 의 3번 (p.82), Theorem 14.11 (pp.84–85)"
     checked: original
-    note: "(1)은 출처 Lemma 14.5(Difference formula)에서 나오는 부등식의 d = 1 인 경우이고, (2)는 Corollary 14.7(Riemann–Lebesgue lemma)이다. 출처는 L¹ 함수를 옮기는 것이 L¹ 노름에 대해 연속이라는 Lemma 14.6 을 쓰고, 그 보조정리를 콤팩트 받침을 갖는 연속함수의 조밀성으로 증명한다. 이 항목은 알맞게 감소하는 함수의 고른 연속과 꼬리의 어림으로 직접 보인다. (3)은 Theorem 14.11 의 (b)와 같은 내용이다. 출처는 콤팩트 받침을 갖는 연속미분가능한 함수로 진술하고, 증명은 도함수의 변환에 (1)과 (2)에 해당하는 것을 쓰는 같은 길이다."
+    note: "(1)은 출처 Lemma 14.5(Difference formula)에서 나오는 부등식의 d = 1 인 경우이고, (2)는 Corollary 14.7(Riemann–Lebesgue lemma)이다. 출처는 L¹ 함수를 옮기는 것이 L¹ 노름에 대해 연속이라는 Lemma 14.6 을 쓰고, 그 보조정리를 콤팩트 받침을 갖는 연속함수의 조밀성으로 증명한다. 이 항목은 알맞게 감소하는 함수의 고른 연속과 꼬리의 어림으로 직접 보인다. (3)은 Theorem 14.11 의 (b)와 같은 내용이다. 출처는 콤팩트 받침을 갖는 연속미분가능한 함수로 진술하고, 증명은 도함수의 변환에 (1)과 (2)에 해당하는 것을 쓰는 같은 길이다. 예시 '뾰족한 점이 있어도 0 으로 가는 변환'의 함수는 눈금을 바꾸면 Example 14.8 의 3번의 exp(−|x|) 이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

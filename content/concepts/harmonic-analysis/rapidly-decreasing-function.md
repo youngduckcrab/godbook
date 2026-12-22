@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 0 이상인 모든 정수 M, N 에서 (1 + |x|)^M |f^{(N)}(x)| 가 유계인 매끄러운 함수의 모임을 'the Schwartz class' 라 부른다. 이 항목의 정의는 (1 + |x|)^M 대신 거듭제곱 |x|^n 을 쓴다. n 을 0 과 M 으로 두어 더하면 출처의 조건이 나오므로 같은 모임이다. 출처는 미분과 곱에 닫혀 있다는 것을 증명 없이 적는다(p.76). (1)과 (3)의 (ii)가 그 증명이다."
   - ref: mathlib4-fourier-gamma
-    loc: "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean, 구조 SchwartzMap (72–82)"
+    loc: "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean, 구조 SchwartzMap (72–80), 정의 smulLeftCLM (742–747)"
     checked: original
-    note: "출처는 매끄럽고, 모든 k, n 에서 ‖x‖^k 와 n계 도함수의 노름의 곱이 유계인 사상으로 정의한다. ℝ 에서 ℂ 로 가는 경우가 이 항목의 정의이다. 출처의 같은 파일은 도함수가 다항식 정도로 커지는 함수(HasTemperateGrowth)를 급감소함수에 곱하는 연산을 정의하고, (3)의 (i)의 가정이 그 조건과 같은 꼴이다."
+    note: "출처는 매끄럽고, 모든 k, n 에서 ‖x‖^k 와 n계 도함수의 노름의 곱이 유계인 사상으로 정의한다. ℝ 에서 ℂ 로 가는 경우가 이 항목의 정의이다. 출처의 같은 파일은 도함수가 다항식 정도로 커지는 함수(HasTemperateGrowth)를 급감소함수에 곱하는 연산 smulLeftCLM 을 정의하고, (3)의 (i)의 가정이 그 조건과 같은 꼴이다."
   - ref: gelbart-miller-riemann-zeta
     loc: "2절 Riemann's Integral Representation (1859), 식 (2.2) 와 그 뒤의 문단 (p.5); 2.1절 Mellin Transforms of Theta Functions, 첫 문단 (p.6)"
     checked: original

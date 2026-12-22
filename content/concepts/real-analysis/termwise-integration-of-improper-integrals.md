@@ -13,11 +13,11 @@ sources:
   - ref: mathlib4-fourier-gamma
     loc: "Mathlib/NumberTheory/LSeries/MellinEqDirichlet.lean, 보조정리 hasSum_mellin 의 진술과 증명 첫머리 (24–34)"
     checked: original
-    note: "출처는 exp(−p_i t) 꼴 항의 급수의 멜린 변환을 항마다 구할 때, 절댓값의 적분의 합이 유한하면 항별 적분이 된다는 라이브러리 정리 hasSum_integral_of_summable_integral_norm 을 쓴다. 이 항목이 이상적분에 대해 증명하는 것이 그 가정과 결론의 꼴이다. 출처의 적분은 르베그 적분이고 고른 수렴을 요구하지 않는다. 이 항목은 연속과 닫힌 부분구간 위의 고른 수렴을 더 가정한다."
+    note: "출처는 exp(−p_i t) 꼴 항의 급수의 멜린 변환을 항마다 구할 때, 절댓값의 적분의 합이 유한하면 항별 적분이 된다는 라이브러리 정리 hasSum_integral_of_summable_integral_norm 을 쓴다. 이 항목이 이상적분에 대해 증명하는 것이 그 가정과 결론의 꼴이다. 출처의 적분은 르베그 적분이고 고른 수렴을 요구하지 않는다. 이 항목은 연속과 닫힌 부분구간 위의 고른 수렴을 더 가정한다. 예시 't/(exp t − 1) 의 적분을 급수로 쓰기'는 출처의 hasSum_mellin 에서 계수가 모두 1 이고 p_n = n, s = 2 인 경우와 같은 계산이다."
   - ref: lebl-basic-analysis
-    loc: "6.2.4소절 Exercises, Exercise 6.2.22 (p.245)"
+    loc: "6.2.5소절 Exercises, Exercise 6.2.22 (p.245); 5.5.1소절 Integral test for series, Example 5.5.14 (pp.223–224)"
     checked: original
-    note: "출처의 연습문제는 0 으로 고르게 수렴하는데 ℝ 위의 이상적분이 모두 1 인 함수열을 찾게 한다. 반례 '부분합이 0 으로 고르게 수렴하는데 항별로 적분하면 합이 1 인 급수'의 부분합이 그 물음의 [0, ∞) 꼴이다."
+    note: "출처의 연습문제는 0 으로 고르게 수렴하는데 ℝ 위의 이상적분이 모두 1 인 함수열을 찾게 한다. 반례 '부분합이 0 으로 고르게 수렴하는데 항별로 적분하면 합이 1 인 급수'의 부분합이 그 물음의 [0, ∞) 꼴이다. Example 5.5.14 는 1/n² 의 급수를 유한 합으로 어림할 때의 오차를 적분으로 누르며, 확인 질문 '위의 예에서 합을 100 번째 항까지만 더하면 적분값과의 차는 얼마 이하인가?'가 같은 급수의 꼬리를 어림한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

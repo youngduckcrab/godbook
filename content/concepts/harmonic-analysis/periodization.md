@@ -11,9 +11,9 @@ requires: [complex-number, complex-field, modulus-of-complex-number, complex-exp
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "23장 Periodization and Poisson summation, Definition 23.1 (p.135), Lemma 23.3 (pp.135–136); Theorem 23.5 의 증명의 마지막 두 문단 (p.138); Assignment 3, Problem 19 (p.157)"
+    loc: "23장 Periodization and Poisson summation, Definition 23.1 (p.135), Lemma 23.3 (pp.135–136); Theorem 23.5 의 증명의 마지막 두 문단 (p.138); Assignment 3, Problem 19 (p.157); 14장 Fourier transforms: basic properties, Example 14.8 의 2번과 Table 14.1 (pp.81–82)"
     checked: original
-    note: "출처는 ℝ^d 의 L¹ 함수에 대해 2πn 만큼 옮긴 값을 더하고 앞에 (2π)^d 를 곱한 것을 주기화라 한다. 이 항목은 d = 1 에서 정수만큼 옮기고 상수를 곱하지 않으므로 주기가 1 이고, 푸리에 변환의 지수에 2π 가 들어 있어 (4)에 다른 상수가 나오지 않는다. 출처 Lemma 23.3 은 급수가 거의 모든 점에서 절대수렴하고 푸리에 계수가 푸리에 변환의 정수에서의 값과 같다고 진술하고 증명을 Problem 19 로 넘긴다. 연속과 고른 수렴은 출처가 Theorem 23.5 의 증명에서 감소 가정 (23.1)로 얻으며 연습(exercise)이라고만 적는다."
+    note: "출처는 ℝ^d 의 L¹ 함수에 대해 2πn 만큼 옮긴 값을 더하고 앞에 (2π)^d 를 곱한 것을 주기화라 한다. 이 항목은 d = 1 에서 정수만큼 옮기고 상수를 곱하지 않으므로 주기가 1 이고, 푸리에 변환의 지수에 2π 가 들어 있어 (4)에 다른 상수가 나오지 않는다. 출처 Lemma 23.3 은 급수가 거의 모든 점에서 절대수렴하고 푸리에 계수가 푸리에 변환의 정수에서의 값과 같다고 진술하고 증명을 Problem 19 로 넘긴다. 연속과 고른 수렴은 출처가 Theorem 23.5 의 증명에서 감소 가정 (23.1)로 얻으며 연습(exercise)이라고만 적는다. 예시 '주기화가 상수함수인 삼각형 모양 함수'의 함수는 Example 14.8 의 2번의 함수이고, 출처는 그 변환을 직접 계산한다."
   - ref: limani-uncertainty-principle
     loc: "4.1절 The Fourier transform on the real line, Theorem 4.1 의 증명 (pp.76–77)"
     checked: original

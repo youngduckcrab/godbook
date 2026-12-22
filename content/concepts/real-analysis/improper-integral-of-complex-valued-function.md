@@ -12,15 +12,15 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "11.1.3소절 Complex-valued functions, 첫 두 문단 (p.142)"
     checked: original
-    note: "출처(p.142)는 f = u + iv 로 쓰고 u 와 v 가 리만 적분가능할 때 f 가 리만 적분가능하다고 하며 ∫f 를 ∫u + i∫v 로 정한 뒤, 'We make the same definition for every other type of integral (improper, multivariable, etc.)'라고 적는다. 이 항목의 정의가 그 improper 의 경우이다. 출처의 이 소절은 정의만 적고, 구간의 꼴을 나누거나 성질을 진술하지 않는다."
+    note: "출처(p.142)는 f = u + iv 로 쓰고 u 와 v 가 리만 적분가능할 때 f 가 리만 적분가능하다고 하며 ∫f 를 ∫u + i∫v 로 정한 뒤, 'We make the same definition for every other type of integral (improper, multivariable, etc.)'라고 적는다. 이 항목의 정의가 그 improper 의 경우이다. 같은 소절은 이어서 f = u + iv 의 도함수를 u′ + iv′ 으로 정한다."
   - ref: trench-real-analysis
-    loc: "3.4 Improper Integrals, Definition 3.4.1–3.4.3 과 그 뒤 문단들, trench_real_analysis.tex:11056–11139; Example 3.4.7, tex:11265–11282; Theorem 3.4.9 와 그 증명, tex:11706–11729; 연습문제 3.4.2, tex:11977–11979"
+    loc: "3.4 Improper Integrals, Definition 3.4.1–3.4.3 과 그 뒤 문단들, trench_real_analysis.tex:11056–11139; Example 3.4.7, tex:11265–11282; Theorem 3.4.4, tex:11284–11297; Theorem 3.4.5, tex:11318–11331; Theorem 3.4.6, tex:11365–11385; Theorem 3.4.9 와 그 증명, tex:11706–11729; 연습문제 3.4.2, tex:11977–11979; 연습문제 3.4.4 의 (c), (d), 3.4.5 의 (b), tex:11986–12022"
     checked: original
-    note: "출처는 실함수의 이상적분을 [a, b), (a, b], (a, b) 의 세 꼴로 정하고(Definition 3.4.1–3.4.3, a = −∞ 와 b = ∞ 를 허락한다) 값이 나누는 점에 따르지 않는다는 것을 연습문제 3.4.2 로 둔다. 이 항목의 '이상적분의 구간'은 그 세 꼴을 한 이름으로 부르는 것이다. 출처는 이상적분에 관한 정리를 [a, b) 에 대해 진술하고 다른 두 꼴은 독자에게 맡긴다(tex:11134–11139). 반례 '대칭 구간 위의 적분은 모두 0 인데 이상적분은 발산하는 예: 값이 it 인 함수'는 Example 3.4.7 의 함수 x 에 i 를 곱한 것이다. 이 항목은 (3)의 판정을 먼저 증명해 세 꼴을 함께 다룬다. Theorem 3.4.9(절대수렴하면 수렴한다)의 복소수값 꼴이 (6)의 (i)에 들어 있고, 증명은 실수부와 허수부에 비교 판정법을 쓴다."
+    note: "출처는 실함수의 이상적분을 [a, b), (a, b], (a, b) 의 세 꼴로 정하고(Definition 3.4.1–3.4.3, a = −∞ 와 b = ∞ 를 허락한다) 값이 나누는 점에 따르지 않는다는 것을 연습문제 3.4.2 로 둔다. 이 항목의 '이상적분의 구간'은 그 세 꼴을 한 이름으로 부르는 것이다. 출처는 이상적분에 관한 정리를 [a, b) 에 대해 진술하고 다른 두 꼴은 독자에게 맡긴다(tex:11134–11139). 반례 '대칭 구간 위의 적분은 모두 0 인데 이상적분은 발산하는 예: 값이 it 인 함수'는 Example 3.4.7 의 함수 x 에 i 를 곱한 것이다. 이 항목은 (3)의 판정을 먼저 증명해 세 꼴을 함께 다룬다. Theorem 3.4.9(절대수렴하면 수렴한다)의 복소수값 꼴이 (6)의 (i)에 들어 있고, 증명은 실수부와 허수부에 비교 판정법을 쓴다. (5)의 선형성은 Theorem 3.4.4 의 복소수값 꼴이고, (6)의 (ii)의 유계 판정은 0 이상인 함수에 대한 Theorem 3.4.5 와, (6)의 (i)의 비교는 Theorem 3.4.6 과 같은 종류의 판정이다. 예시 '실수부가 음수인 상수를 곱한 지수함수의 적분'은 연습문제 3.4.4 의 (c)(exp(−px) 의 적분)와 같은 종류이고, 그 예에서 c₀ = −1 + i 로 둔 값의 허수부가 3.4.5 의 (b)(exp(−x) sin x 의 적분)이다. 확인 질문 '0 보다 크고 1 이하인 실수 t 에서 값이 (1 + i)/√t 인 함수의 이상적분은 수렴하는가?'의 실수부와 허수부는 연습문제 3.4.4 의 (d)(x^{−p} 의 (0, 1] 위의 적분)에서 p = 1/2 인 경우이다."
   - ref: lebl-basic-analysis
-    loc: "5.5절 Improper integrals, Proposition 5.5.10 (p.219); 5.5.2소절 Exercises, Exercise 5.5.11 (p.225)"
+    loc: "5.5절 Improper integrals, Proposition 5.5.2 (p.214), Proposition 5.5.10, Example 5.5.11 (p.219); 5.5.2소절 Exercises, Exercise 5.5.5 (p.224), Exercise 5.5.11 (p.225)"
     checked: original
-    note: "출처 Proposition 5.5.10 의 끝 문장은 ℝ 위의 이상적분이 수렴하면 [−a, a] 위의 적분이 그 값으로 간다는 것이고, 이 항목의 (4)의 (ii)가 다른 소진 구간열과 복소수값 함수에서도 같은 결론을 말한다. Exercise 5.5.11 은 [0, n] 위의 적분의 수열은 수렴하지만 이상적분은 없는 함수를 찾게 한다. 소진 구간열 하나에서의 수렴이 이상적분의 수렴을 뜻하지 않는다는 반례의 결론과 같은 발상이다."
+    note: "출처 Proposition 5.5.10 의 끝 문장은 ℝ 위의 이상적분이 수렴하면 [−a, a] 위의 적분이 그 값으로 간다는 것이고, 이 항목의 (4)의 (ii)가 다른 소진 구간열과 복소수값 함수에서도 같은 결론을 말한다. Exercise 5.5.11 은 [0, n] 위의 적분의 수열은 수렴하지만 이상적분은 없는 함수를 찾게 한다. 소진 구간열 하나에서의 수렴이 이상적분의 수렴을 뜻하지 않는다는 반례의 결론과 같은 발상이다. Example 5.5.11 은 x/|x| 의 [−a, a] 위의 적분이 모두 0 이지만 ℝ 위의 이상적분은 수렴하지 않는다는 예로, 반례 '대칭 구간 위의 적분은 모두 0 인데 이상적분은 발산하는 예: 값이 it 인 함수'와 같은 발상이다. 확인 질문 '0 보다 크고 1 이하인 실수 t 에서 값이 (1 + i)/√t 인 함수의 이상적분은 수렴하는가?'에 쓰는 적분은 Proposition 5.5.2 에서 p = 1/2 인 경우이고, Exercise 5.5.5(1/√|x| 의 [−1, 1] 위의 적분)의 반쪽이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

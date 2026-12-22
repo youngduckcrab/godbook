@@ -11,7 +11,7 @@ requires: [real-valued-function, hyperbolic-cosine-and-sine, exponential-functio
 proof: full
 sources:
   - ref: mathlib4-fourier-gamma
-    loc: "cot_series_rep' (Mathlib/Analysis/SpecialFunctions/Trigonometric/Cotangent.lean:222–226), cot_series_rep (Cotangent.lean:228–235), Complex.tendsto_euler_sin_prod (Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean:273–274), Real.tendsto_euler_sin_prod (EulerSineProd.lean:296–298)"
+    loc: "cot_series_rep' (Mathlib/Analysis/SpecialFunctions/Trigonometric/Cotangent.lean:222–226), cot_series_rep (Cotangent.lean:228–235), Complex.tendsto_euler_sin_prod (Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean:273–276), Real.tendsto_euler_sin_prod (EulerSineProd.lean:297–300)"
     checked: original
     note: "출처의 앞의 두 정리는 정수가 아닌 복소수 x 에서 코탄젠트의 부분분수 전개를 진술하고, 이 항목의 (2)는 그 x 가 순허수인 경우를 쌍곡코탄젠트로 적은 것에 해당한다. 출처는 사인의 곱 공식의 로그 도함수로 부분분수 전개를 얻는다. 이 항목은 거꾸로 부분분수 전개를 푸아송 합 공식의 예에서 얻고 그것을 적분해 곱 (4)를 얻는다. 뒤의 두 정리가 복소수와 실수에서의 사인의 곱 공식이다."
   - ref: laugesen-harmonic-analysis

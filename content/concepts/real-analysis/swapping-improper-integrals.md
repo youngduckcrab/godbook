@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 닫힌 직사각형 위의 연속함수에 대해 두 반복 적분이 같다고 적는다(p.106). 이 항목의 증명은 그 정리를 닫힌 직사각형에서 쓰고 끝으로 보낸다. 출처의 이 절은 이상적분을 본문에서 다루지 않는다. Exercise 10.2.6 은 (x² − y²)/(x² + y²)² 의 두 반복 적분을 이상적분으로 읽어 구하게 한다. 반례 '두 순서의 반복 이상적분이 모두 수렴하지만 부호가 다른 함수'는 두 순서의 값이 다르다는 같은 현상을 다른 함수로 보인 것이다. Exercise 10.2.5 는 곱 g(x)h(y) 꼴 함수의 직사각형 위의 적분이 두 적분의 곱이라는 것이고, 확인 질문 'p 와 q 의 이상적분이 절대수렴하면 곱 p(x)q(y) 의 반복 이상적분은 무엇인가?'가 그 이상적분 꼴이다."
   - ref: mathlib4-fourier-gamma
-    loc: "Mathlib/Analysis/Fourier/FourierTransform.lean, 정리 integral_fourierIntegral_swap (183–201)"
+    loc: "Mathlib/Analysis/Fourier/FourierTransform.lean, 정리 integral_fourierIntegral_swap (183–211)"
     checked: original
     note: "출처는 적분가능한 f, g 에서 f(x)·g(ξ)·(크기 1 인 수) 꼴의 함수의 두 반복 적분이 같다는 것을, 곱 ‖g(ξ)‖·‖f(x)‖ 가 누른다는 것으로 증명한다. 이 항목의 (2)의 누르는 함수 u(x)v(y) 가 같은 꼴이다. 출처의 적분은 르베그 적분이다."
 status: reviewed
