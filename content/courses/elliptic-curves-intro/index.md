@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, ring-theory-2, modules-over-euclidean-domains, groebner-bases, lebesgue-integration, representation-theory-of-finite-groups, combinatorics-and-graphs, analytic-number-theory-intro, linear-algebra-4]
 status: in-progress
 planned_units:
-  - 점의 덧셈과 군 구조
   - 배점과 위수가 작은 점
   - 유한체 위의 점의 개수와 하세 정리
   - 스칼라배, 암호, 소인수분해
