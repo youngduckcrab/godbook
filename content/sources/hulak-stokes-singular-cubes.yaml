@@ -1,0 +1,10 @@
+type: paper
+authors: [David B. Hulak, Arthur F. Ramos, Ruy J. G. B. de Queiroz]
+title: "Stokes' Theorem for Smooth Singular Cubes in Lean 4: True Pullback, Bridges to mathlib4, and Chain-Level d^2=0"
+edition: arXiv:2605.01028v1
+year: 2026
+url: https://arxiv.org/abs/2605.01028
+arxiv: "2605.01028"
+access: open
+license: CC BY 4.0 (arXiv 초록 쪽의 라이선스 표시)
+note: "매끄러운 특이 입방체 위의 스토크스 정리를 Lean 4 로 형식화한 논문으로, 수학의 진술과 증명의 짜임을 글로도 적는다. v1(2026-05-01)을 쓴다. 특이 입방체는 단위 정육면체 [0,1]^d 를 정의역으로 하고 ℝ^d 전체에서 C^∞ 인 사상이며, 사슬은 정수 계수의 형식적 합이다. 쪽수는 PDF 쪽으로 적는다. PDF sha256 eb44a985af81225452d6eb57f85327f72514ffb1762819017f843df2399e86f5."

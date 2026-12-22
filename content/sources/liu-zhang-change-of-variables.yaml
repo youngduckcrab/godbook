@@ -1,0 +1,9 @@
+type: paper
+authors: [Shibo Liu, Yashan Zhang]
+title: "On the change of variables formula for multiple integrals"
+edition: arXiv:1603.08428v2
+year: 2017
+url: https://arxiv.org/abs/1603.08428
+arxiv: "1603.08428"
+access: open
+note: "arXiv 초록 쪽에 따르면 v1(2016-03-28)과 v2(2017-05-15)가 있고, 라이선스 표시는 arXiv 의 비독점 배포 허락(nonexclusive-distrib 1.0)이다. 이 사이트는 진술과 증명의 길을 인용하는 데만 쓴다. 6쪽이고 쪽 머리글의 번호가 PDF 쪽과 같다. 조각마다 연속미분가능한 경계를 갖는 영역의 발산 정리(Theorem 2.1)로 변수 바꾸기 공식(Theorem 3.1)과 수축사상이 없다는 것(Corollary 3.3)을 보인다. PDF sha256 685c7bf373a72faa4db42b3f2601ea576556f8a1e9e50b6654f3850e063a40a0."
