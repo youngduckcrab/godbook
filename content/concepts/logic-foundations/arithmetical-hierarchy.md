@@ -10,7 +10,7 @@ summary: 재귀 관계에서 시작해 "어떤 y 가 있다"와 "모든 y 에서
 requires: [primitive-recursive-function, partial-functions-of-several-variables, primitive-recursive-relation, decidable-set-and-relation, power-set, string-of-symbols, recursion-theorem, halting-problem, kleene-t-predicate, kleene-normal-form-theorem]
 sources:
   - ref: sep-recursive-functions
-    loc: "3.6.1절 The arithmetical hierarchy, Definition 3.14, Definition 3.15 와 그 앞뒤의 설명, Theorem 3.10 뒤의 Figure 3"
+    loc: "3.6.1절 The arithmetical hierarchy, Definition 3.14, Definition 3.15 와 그 앞뒤의 설명, Theorem 3.11 뒤의 Figure 3; 3.6절 The Arithmetical and Analytical Hierarchies 머리글"
     checked: original
     note: "출처는 먼저 산술의 언어의 논리식을 Δ⁰₀(유계 양화만 쓴 것), Σ⁰₁, Π⁰₁ 로 나누고(Definition 3.14), 'the classes Σ⁰₀ and Π⁰₀ are both used as alternative names for the class Δ⁰₀' 라 한 뒤 Π⁰ₙ 논리식 앞에 ∃ 를 늘어놓은 것을 Σ⁰ₙ₊₁, Σ⁰ₙ 논리식 앞에 ∀ 를 늘어놓은 것을 Π⁰ₙ₊₁ 로 정하며(Definition 3.15), 그 논리식으로 정의되는 관계도 같은 이름으로 부른다. 이 항목은 논리식을 거치지 않고 재귀 관계에서 시작해 관계에 직접 '어떤 y' 와 '모든 y' 를 붙인다. 그래서 0단이 출처와 다르다. 출처의 0단은 유계 양화만 쓴 논리식으로 정의되는 관계이고 이 항목의 0단은 재귀 관계 전체이다. 출처는 한 번에 양화사를 여러 개 붙이는 것을 허락하고(∃y⃗) 이 항목은 하나만 붙인다. 출처는 이 위계를 클리니(1943년)와 모스토프스키(1947년)가 시작했다고 적는다(3.6절 머리글). 예시 '모든 수에서 정의된다' 는 출처가 정의 뒤에 드는 예 TOT 와 같고, 예시 '정지 집합' 은 출처가 K 는 Σ⁰₁, 그 여집합은 Π⁰₁ 이라고 적는 것과 같다."
   - ref: coq-synthetic-computability
@@ -20,7 +20,7 @@ sources:
   - ref: open-logic-project-text
     loc: "Totality is Undecidable, content/computability/computability-theory/total.tex:12–17, 54–58"
     checked: original
-    note: "예시 '모든 수에서 정의된다' 의 집합은 출처의 Tot(모든 y 에서 φ_x(y) 가 정의되는 x 전체)이다. 출처는 Tot 이 계산 가능 열거 집합도 아니고 그 복잡도가 'further up on the “arithmetical hierarchy”' 에 있다고만 적고 넘어간다."
+    note: "예시 '모든 수에서 정의된다' 의 집합은 출처의 Tot(모든 y 에서 φ_x(y) 가 정의되는 x 전체)이다. 출처는 Tot 이 계산 가능 열거 집합도 아니고 그 복잡도가 'further up on the “arithmetical hierarchy.”' 에 있다고만 적고 넘어간다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

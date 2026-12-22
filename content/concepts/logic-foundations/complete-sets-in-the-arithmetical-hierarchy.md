@@ -11,9 +11,9 @@ summary: Σ⁰ₙ-집합이면서 모든 Σ⁰ₙ-집합이 다대일 환원되�
 requires: [many-one-reduction, arithmetical-hierarchy, universal-relations-in-the-arithmetical-hierarchy, pairing-on-nonnegative-integers, many-one-complete-ce-set, halting-problem, closure-of-the-arithmetical-hierarchy, arithmetical-hierarchy-theorem, first-level-of-the-arithmetical-hierarchy, partial-recursive-function, many-one-equivalence-and-join, kleene-t-predicate, kleene-normal-form-theorem]
 sources:
   - ref: sep-recursive-functions
-    loc: "3.6.1절 The arithmetical hierarchy, Theorem 3.10 뒤의 설명과 Theorem 3.11"
+    loc: "3.6.1절 The arithmetical hierarchy, Theorem 3.10 뒤의 설명과 Theorem 3.11; 3.5.1절 The many-one degrees, Proposition 3.5, Definition 3.4 와 그 뒤의 설명, Proposition 3.6"
     checked: original
-    note: "정의는 출처가 Theorem 3.11 앞에서 말로 주는 정의(Σ⁰ₙ 로 정의되고, Σ⁰ₙ 로 정의되는 모든 B 에서 B ≤_m A)를 관계의 위계로 옮긴 것이다. (5)의 K 와 그 여집합에 관한 것도 출처의 같은 자리에 있다. 출처는 단마다 완전 집합이 있다는 것을 Theorem 3.11(포스트 1944년)에서 거듭 뜀(jump) ∅⁽ⁿ⁾ 으로 말하고, 이 항목은 (1)에서 보편 관계로 보인다. (3)의 앞 문장에 해당하는 것을 출처는 ∅⁽ⁿ⁾ 에 대해 Theorem 3.11 뒤에서 말한다."
+    note: "정의는 출처가 Theorem 3.11 앞에서 말로 주는 정의(Σ⁰ₙ 로 정의되고, Σ⁰ₙ 로 정의되는 모든 B 에서 B ≤_m A)를 관계의 위계로 옮긴 것이다. (5)의 K 와 그 여집합에 관한 것도 출처의 같은 자리에 있다. 출처는 단마다 완전 집합이 있다는 것을 Theorem 3.11(포스트 1944년)에서 거듭 뜀(jump) ∅⁽ⁿ⁾ 으로 말하고, 이 항목은 (1)에서 보편 관계로 보인다. (3)의 앞 문장에 해당하는 것을 출처는 ∅⁽ⁿ⁾ 에 대해 Theorem 3.11 뒤에서 말한다. 3.5.1절은 Definition 3.4 뒤에서 HP = {⟨i, n⟩ : φ_i(n) 이 정의된다} 가 완전한 계산 가능 열거 집합이라는 것을, A = W_i 를 n 에 ⟨i, n⟩ 을 주는 함수로 환원해 보인다. (1)의 M₁ 은 짝을 수로 부호화하는 방법만 정하면 이 집합이고, (1)의 환원은 모든 단에서 이와 같은 꼴이다. n = 0 에 관한 반례의 바탕인 사실, 곧 ∅ 도 ℕ 도 아닌 계산 가능한 집합이 모두 서로 환원된다는 것은 출처의 Proposition 3.6 에 있다."
   - ref: coq-synthetic-computability
     loc: "theories/PostsTheorem/PostsTheorem.v:269–294"
     checked: original

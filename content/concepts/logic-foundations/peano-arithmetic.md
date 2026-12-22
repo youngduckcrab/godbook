@@ -10,13 +10,13 @@ summary: 로빈슨 산술의 여덟 공리에, 산술의 언어의 논리식마�
 requires: [first-order-language, term-and-first-order-formula, free-variables-and-sentences, substitution-of-closed-terms, structure-for-a-language, satisfaction-in-a-structure, satisfaction-depends-on-free-variables, substitution-lemma, bounded-quantifier-and-sigma1-formulas, robinson-arithmetic]
 sources:
   - ref: open-logic-project-text
-    loc: "Introduction to Incompleteness 장, Definitions 절, 귀납꼴과 Peano arithmetic 의 정의, content/incompleteness/introduction/definitions.tex:123–135"
+    loc: "Introduction to Incompleteness 장, Definitions 절, 귀납꼴과 Peano arithmetic 의 정의, content/incompleteness/introduction/definitions.tex:96–101, 123–135"
     checked: original
-    note: "출처는 논리식 A(x) 와 그 나머지 자유변수 y_1, …, y_n 에 대해 앞에 ∀y_1 … ∀y_n 을 붙이고 안쪽을 (A(0) ∧ ∀x(A(x) → A(x′))) → ∀x A(x) 로 적는다. A(x′) 은 변수 x 자리에 변수가 든 항 x′ 을 넣은 것이다. 이 사이트의 대입은 닫힌 항만 넣으므로, 이 항목은 A(x′) 자리에 ∀y(y ≐ ṡx → ∀x(x ≐ y → B)) 를 둔다. (3)은 이것이 모든 구조에서 '다음 수에서 만족된다' 는 뜻임을 보인다. 출처는 Q 의 공리와 귀납꼴의 문장 모두에서 논리적으로 따르는 문장 전체를 PA 라 하고(정의 94–101행의 '공리로 정한 이론'), 이 항목의 PA 는 공리의 집합 자체이다. 출처는 양화사로 묶는 변수를 A 의 자유변수로 말하고, 이 항목은 자유변수가 아닌 변수를 더 묶는 것도 허락한다."
+    note: "출처는 논리식 A(x) 와 그 나머지 자유변수 y_1, …, y_n 에 대해 앞에 ∀y_1 … ∀y_n 을 붙이고 안쪽을 (A(0) ∧ ∀x(A(x) → A(x′))) → ∀x A(x) 로 적는다. A(x′) 은 변수 x 자리에 변수가 든 항 x′ 을 넣은 것이다. 이 사이트의 대입은 닫힌 항만 넣으므로, 이 항목은 A(x′) 자리에 ∀y(y ≐ ṡx → ∀x(x ≐ y → B)) 를 둔다. (3)은 이것이 모든 구조에서 x 의 다음 수에서 B 가 만족된다는 뜻임을 보인다. 출처는 Q 의 공리와 귀납꼴의 문장 모두에서 논리적으로 따르는 문장 전체를 PA 라 하고(공리로 정한 이론의 정의는 96–101행), 이 항목의 PA 는 공리의 집합 자체이다. 출처는 양화사로 묶는 변수를 A 의 자유변수로 말하고, 이 항목은 자유변수가 아닌 변수를 더 묶는 것도 허락한다."
   - ref: open-logic-project-text
-    loc: "Representability in Q 장, Introduction 절, content/incompleteness/representability-in-q/introduction.tex:55–72; Theories and Their Models 장, Examples of First-Order Theories 절, content/first-order-logic/models-theories/theories.tex:40–60"
+    loc: "Representability in Q 장, Introduction 절, content/incompleteness/representability-in-q/introduction.tex:55–72; Theories and Their Models 장, Examples of First-Order Theories 절, content/first-order-logic/models-theories/theories.tex:40–60; Metatheory of Second-order Logic 장, Second-order Arithmetic 절, content/second-order-logic/metatheory/second-order-arithmetic.tex:13–47"
     checked: original
-    note: "앞의 곳은 PA 를 Q 에 귀납꼴을 더한 것으로 다시 적고, 자유변수가 더 있으면 앞에 전칭 양화사를 붙여 문장으로 만든다고 설명한다(61–68행). 뒤의 곳은 Q_3 에 해당하는 문장 없이 일곱 문장과 귀납꼴을 적고, 귀납꼴은 여기 적은 것보다 조금 더 복잡하다고 괄호 안에 적는다(56–57행)."
+    note: "앞의 곳은 PA 를 Q 에 귀납꼴을 더한 것으로 다시 적고, 자유변수가 더 있으면 앞에 전칭 양화사를 붙여 문장으로 만든다고 설명한다(61–68행). 뒤의 곳은 Q_3 에 해당하는 문장 없이 일곱 문장과 귀납꼴을 적고, 귀납꼴은 여기 적은 것보다 조금 더 복잡하다고 괄호 안에 적는다(56–57행). 셋째 곳은 Q 의 여덟 공리에 귀납꼴을 더한 PA 를 다시 적고, 귀납꼴이 논리식마다 하나씩 문장을 준다고 말한다. 이어서 이차 논리의 귀납 공리를, 정의역의 부분집합 X 가 0 을 품고 다음 수에 닫혀 있으면 X 가 정의역 전체라는 뜻으로 읽는다(38–42행). (3)의 조건은 이 읽기에서 X 를 논리식 B 가 정하는 집합으로 둔 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

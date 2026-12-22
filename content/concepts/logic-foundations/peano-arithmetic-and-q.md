@@ -11,9 +11,9 @@ requires: [peano-arithmetic, arithmetic-in-peano-arithmetic, peano-arithmetic-is
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Models of Arithmetic 장, Models of PA 절, content/model-theory/models-of-arithmetic/models-of-pa.tex:17–27; 같은 장, Models of Q 절, content/model-theory/models-of-arithmetic/models-of-q.tex:17–22, 113–118, 133–174"
+    loc: "Models of Arithmetic 장, Models of PA 절, content/model-theory/models-of-arithmetic/models-of-pa.tex:17–27; 같은 장, Models of Q 절, content/model-theory/models-of-arithmetic/models-of-q.tex:16–22, 26–119, 121–131, 133–174"
     checked: original
-    note: "출처는 표준이 아닌 원소가 하나뿐인 Q 의 모형 K 를 들고(이 사이트의 𝔎), 그런 간단한 구조는 PA 의 모형이 아니라고 적는다. 까닭으로 PA 가 ∀x x ≠ x′ 와 ∀x∀y (x + y) = (y + x) 를 증명한다는 것을 든다(models-of-pa.tex 24–27행). 출처는 K 에서 ∀x ¬ x < x 가 거짓이므로 이 문장이 Q 에서 증명되지 않는다는 것과(models-of-q.tex 115–118행), K 의 덧셈이 교환된다는 것을 적고(113–114행), 교환법칙이 거짓인 Q 의 모형으로 원소 둘을 더한 L 을 따로 든다(133–174행). 이 항목은 L 을 쓰지 않으며, 교환법칙이 Q 에서 도출되는지는 진술하지 않는다. 확인 질문 '𝔎 로 덧셈의 교환법칙이 𝖰 에서 도출되지 않는다는 것을 보일 수 있는가?' 의 답은 출처의 그 두 문장과 같은 내용이다."
+    note: "출처는 표준이 아닌 원소가 하나뿐인 Q 의 모형 K 를 들고(이 사이트의 𝔎), 그런 간단한 구조는 PA 의 모형이 아니라고 적는다. 까닭으로 PA 가 ∀x x ≠ x′ 와 ∀x∀y (x + y) = (y + x) 를 증명한다는 것을 든다(models-of-pa.tex 24–27행). 출처는 K 에서 ∀x ¬ x < x 가 거짓이므로 이 문장이 Q 에서 증명되지 않는다는 것과(models-of-q.tex 115–118행), K 의 덧셈이 교환된다는 것을 적고(113–114행), 교환법칙이 거짓인 Q 의 모형으로 원소 둘을 더한 L 을 따로 든다(133–174행). 이 항목은 L 을 쓰지 않으며, 교환법칙이 Q 에서 도출되는지는 진술하지 않는다. 확인 질문 '𝔎 로 덧셈의 교환법칙이 𝖰 에서 도출되지 않는다는 것을 보일 수 있는가?' 의 답은 출처의 그 두 문장과 같은 내용이다. 다음 수 기호만 나오고 𝔑 에서 참이지만 K 에서 거짓인 문장을 찾으라는 출처의 문제(129–130행)에는 (1)과 (2)에서 쓰는 ∀x ¬ x ≐ ṡx 가 답이 된다."
   - ref: open-logic-project-text
     loc: "Representability in Q 장, Introduction 절, content/incompleteness/representability-in-q/introduction.tex:46–50, 69–72"
     checked: original

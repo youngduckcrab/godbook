@@ -10,7 +10,7 @@ summary: 산술의 언어의 Δ₀ 논리식 앞에 ∃ 와 ∀ 를 번갈아 n 
 requires: [term-and-first-order-formula, free-variables-and-sentences, substitution-of-closed-terms, structure-for-a-language, bounded-quantifier-and-sigma1-formulas, satisfaction-in-a-structure, definable-relation-in-standard-model, partial-functions-of-several-variables, arithmetical-hierarchy, primitive-recursive-function, unique-readability-of-first-order-formulas, satisfaction-depends-on-free-variables, nonstandard-model-of-arithmetic, substitution-lemma, closure-of-the-arithmetical-hierarchy]
 sources:
   - ref: sep-recursive-functions
-    loc: "3.6.1절 The arithmetical hierarchy, Definition 3.14, Definition 3.15 와 그 사이의 설명"
+    loc: "3.6.1절 The arithmetical hierarchy, Definition 3.14, Definition 3.15 와 그 사이의 설명, Definition 3.14 앞의 예, Theorem 3.10 앞의 설명"
     checked: original
     note: "출처는 Σ⁰ₙ, Π⁰ₙ 이라는 이름을 논리식과 관계에 함께 쓴다. 이 사이트는 관계에는 위 첨자 0 을 붙이고 논리식에는 붙이지 않는다. 출처는 양화사를 한 번에 여러 개 붙이는 것을 허락하고(∃y⃗) 묶음이 비어 있는 것도 허락한다('it is conventional to allow that blocks of quantifiers may be empty'). 이 항목은 앞 강의의 Σ₁ 논리식처럼 하나씩만 붙이므로, 이 항목의 Σₙ 논리식은 출처의 Σ⁰ₙ 논리식이지만 거꾸로는 아니다. 확인 질문 '짝수 전체를 정의하는 논리식은 어느 단에 있는가?' 의 두 논리식은 출처가 Definition 3.14 뒤에 드는 짝수의 예와 같은 발상이다. 출처의 유계 논리식은 ∃y<x(x = 0 ∨ y + y = x) 인데, x = 0 이면 y < x 인 y 가 없어 적힌 그대로는 0 을 짝수로 넣지 않는다. 예시 '소수가 끝없이 있다는 문장' 에서 소수를 곱셈으로 적는 것은 출처가 Definition 3.14 앞에서 소수를 정의하는 논리식 ∀y∀z(y × z = x → y = s(0) ∨ y = x) 와 같은 발상이다. 출처의 논리식은 x = 1 에서도 참이고(y × z = 1 이면 y = 1), 예시는 x > 1 이라는 조건을 따로 두며 유계 양화사를 쓴다."
   - ref: open-logic-project-text

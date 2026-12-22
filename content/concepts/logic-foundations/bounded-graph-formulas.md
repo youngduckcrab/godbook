@@ -11,7 +11,7 @@ summary: 재귀 함수의 그래프는 산술의 표준 모형에서 Σ₁ 논�
 requires: [structure-for-a-language, bounded-quantifier-and-sigma1-formulas, sigma-n-formulas, free-variables-and-sentences, primitive-recursive-function, partial-functions-of-several-variables, partial-recursive-function, decidable-set-and-relation, arithmetical-hierarchy, nonstandard-model-of-arithmetic, class-c-functions, unbounded-minimization, primitive-recursive-relation]
 sources:
   - ref: open-logic-project-text
-    loc: "Composition is Representable in Q, Proposition(rep-composition), content/incompleteness/representability-in-q/composition-representable.tex:74–93; Regular Minimization is Representable in Q, content/incompleteness/representability-in-q/minimization-representable.tex:12–21"
+    loc: "Composition is Representable in Q, Proposition(rep-composition), content/incompleteness/representability-in-q/composition-representable.tex:74–99; Regular Minimization is Representable in Q, content/incompleteness/representability-in-q/minimization-representable.tex:12–24"
     checked: original
     note: "출처는 재귀 함수를 𝖰 에서 표현하는 논리식을 합성과 정칙 최소화를 따라 만든다. 합성에는 안쪽 함수의 값 y₀, …, y_{k−1} 이 있다고 말하는 ∃ 를 k개 붙이고, 최소화에는 y 에서 값이 0 이라는 것과 y 보다 작은 모든 w 에서 값이 0 이 아니라는 것을 ∧ 로 잇는다. 이 항목의 논리식도 같은 틀에서 만든다. 다른 점은 둘이다. 첫째, 출처의 ∃ 는 범위가 없고, 이 항목은 범위를 새 변수 b 하나로 묶어 논리식을 Δ₀ 로 두고 b 에 대해 단조롭다는 조건을 함께 증명한다. 둘째, 출처는 𝖰 에서의 도출을 보이고 이 항목은 𝔑 에서의 참만 다룬다. 출처는 합성의 일반형의 증명을 연습문제로 남긴다."
   - ref: sep-recursive-functions

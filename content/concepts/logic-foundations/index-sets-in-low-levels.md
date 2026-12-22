@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 TOT 을 ∀y∃z τ₁(x, y, z) 로, FIN 을 ∃u∀y∀z(u < y → ¬τ₁(x, y, z)) 로 적어 각각 Π⁰₂, Σ⁰₂ 라 한다. (3)과 (4)가 이것이다. (4)의 증명은 같은 식을 쓰고, 유한하다는 것과 상계가 있다는 것이 같다는 것을 (1)로 따로 증명한다. 출처의 Z(값이 모두 0 인 함수의 수 전체)는 (5)의 뒤 문장에서 b 를 상수함수의 표기로 잡은 것이다."
   - ref: open-logic-project-text
-    loc: "Totality is Undecidable 절, content/computability/computability-theory/total.tex:12–17"
+    loc: "Totality is Undecidable 절, content/computability/computability-theory/total.tex:12–17; Rice's Theorem 절, content/computability/computability-theory/rice-theorem.tex:111–124"
     checked: original
-    note: "(3)의 집합의 정의가 출처의 Tot 이다."
+    note: "(3)의 집합의 정의가 출처의 Tot 이다. 라이스 정리의 따름정리도 이 집합을 결정 불가능한 집합의 예로 든다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

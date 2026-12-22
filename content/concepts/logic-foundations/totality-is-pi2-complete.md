@@ -11,9 +11,9 @@ summary: Π⁰₂-집합 A 마다 원시 재귀 함수 σ 가 있어, x 가 A �
 requires: [index-sets-in-low-levels, complete-sets-in-the-arithmetical-hierarchy, domain-of-a-numbered-partial-function, arithmetical-hierarchy, decidable-set-and-relation, well-ordering-principle, mathematical-induction, more-many-one-complete-ce-sets, first-level-of-the-arithmetical-hierarchy, closure-of-the-arithmetical-hierarchy, s-m-n-theorem, kleene-normal-form-theorem, pairing-on-nonnegative-integers, many-one-reduction, notation-for-partial-recursive-functions, primitive-recursive-function, basic-primitive-recursive-functions, partial-recursive-function, computably-enumerable-set, finite-set, arithmetical-hierarchy-theorem, many-one-equivalence-and-join]
 sources:
   - ref: sep-recursive-functions
-    loc: "3.6.1절 The arithmetical hierarchy, Theorem 3.11 앞의 설명과 Definition 3.15 뒤의 설명; 3.5.1절 The many-one degrees, Definition 3.5 앞의 설명; 3.5.2절 The Turing degrees, Figure 2 뒤의 설명"
+    loc: "3.6.1절 The arithmetical hierarchy, Theorem 3.11 앞의 설명과 Definition 3.15 뒤의 설명; 3.5.1절 The many-one degrees, Definition 3.5 앞의 설명; 3.5.2절 The Turing degrees, Figure 2 뒤의 설명; 3.2절 Non-Computable Functions and Undecidable Problems, 집합 Z, TOT, FIN 의 정의와 Proposition 3.1"
     checked: original
-    note: "출처는 증명 없이 'INF is Σ⁰₂-complete, and TOT is Π⁰₂-complete' 라고 적는다. INF 의 뜻은 따로 적지 않는다. 출처의 FIN 은 정의역이 유한집합인 수 전체이고(3.2절), 같은 3.6.1절이 FIN 을 Σ⁰₂ 로 정의된다고 한다. 이 항목이 (3)에서 Σ⁰₂-완전이라고 보이는 것은 정의역이 유한집합인 쪽이고, 무한집합인 쪽은 Π⁰₂-완전이며 Σ⁰₂-집합이 아니다. 3.5.1절은 K 가 TOT 으로 다대일 환원되고 거꾸로는 되지 않는다고 말하고, 3.5.2절은 TOT 과 FIN 의 튜링 차수가 0″ 으로 같다고 적는다."
+    note: "출처는 증명 없이 'INF is Σ⁰₂-complete, and TOT is Π⁰₂-complete' 라고 적는다. INF 의 뜻은 따로 적지 않는다. 출처의 FIN 은 정의역이 유한집합인 수 전체이고(3.2절), 같은 3.6.1절이 FIN 을 Σ⁰₂ 로 정의된다고 한다. 이 항목이 (3)에서 Σ⁰₂-완전이라고 보이는 것은 정의역이 유한집합인 쪽이고, 무한집합인 쪽은 Π⁰₂-완전이며 Σ⁰₂-집합이 아니다. 3.5.1절은 K 가 TOT 으로 다대일 환원되고 거꾸로는 되지 않는다고 말하고, 3.5.2절은 TOT 과 FIN 의 튜링 차수가 0″ 으로 같다고 적는다. (4)의 (i)의 집합은 3.2절의 Z(모든 n 에서 값이 0 인 함수의 수 전체)이고, 출처는 그곳에서 Z 의 특성함수가 계산 가능하지 않다고 적는다(Proposition 3.1)."
   - ref: open-logic-project-text
     loc: "Totality is Undecidable 절, content/computability/computability-theory/total.tex:19–58"
     checked: original

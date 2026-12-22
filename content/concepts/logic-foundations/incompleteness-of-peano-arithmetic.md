@@ -11,11 +11,11 @@ requires: [peano-arithmetic, peano-arithmetic-is-axiomatizable-and-true, robinso
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Introduction to Incompleteness 장, Definitions 절, content/incompleteness/introduction/definitions.tex:155–167, 192–199; 같은 장, Undecidability and Incompleteness 절, content/incompleteness/introduction/undecidability.tex:58–72"
+    loc: "Introduction to Incompleteness 장, Definitions 절, content/incompleteness/introduction/definitions.tex:155–167, 192–199; 같은 장, Undecidability and Incompleteness 절, content/incompleteness/introduction/undecidability.tex:58–72; 같은 장, Overview of Incompleteness Results 절, content/incompleteness/introduction/overview.tex:77–82"
     checked: original
-    note: "출처는 PA 가 산술의 참을 모두 증명하는지, 결정가능한지를 물음으로 내놓고 답이 모두 아니라고 예고하며(definitions.tex), Q 를 품는 이론 PA 도 결정가능하지 않다고 적는다(undecidability.tex 58–64행). 이 항목은 그 답을 앞의 정리들을 PA 에 써서 적은 것이다."
+    note: "출처는 PA 가 산술의 참을 모두 증명하는지, 결정가능한지를 물음으로 내놓고 답이 모두 아니라고 예고하며(definitions.tex), Q 를 품는 이론 PA 도 결정가능하지 않다고 적는다(undecidability.tex 58–64행). 이 항목은 그 답을 앞의 정리들을 PA 에 써서 적은 것이다. 출처도 Q 가 재귀 함수와 재귀 관계를 모두 표현하므로 불완전성 정리를 Q 와 PA 에 쓸 수 있다고 적는다(overview.tex)."
   - ref: open-logic-project-text
-    loc: "The First Incompleteness Theorem 절, content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:107–112; Models of Arithmetic 장, Introduction 절, content/model-theory/models-of-arithmetic/introduction.tex:55–71"
+    loc: "The First Incompleteness Theorem 절, content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:107–112; Models of Arithmetic 장, Introduction 절, content/model-theory/models-of-arithmetic/introduction.tex:55–70"
     checked: original
     note: "예시 '괴델 문장이 거짓인 𝖯𝖠 의 모형' 는 앞의 곳의 문제(Q 에 괴델 문장의 부정을 더한 집합이 무모순이라는 것)와 같은 발상이다. 뒤의 곳은 PA 에 무모순성 문장의 부정을 더한 집합의 모형을 같은 까닭으로 든다. 이 항목은 무모순성 문장을 다루지 않고 괴델 문장으로 한다."
 status: reviewed

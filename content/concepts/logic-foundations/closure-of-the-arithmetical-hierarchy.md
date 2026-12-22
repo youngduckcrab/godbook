@@ -11,13 +11,13 @@ summary: Σ⁰ₙ-관계와 Π⁰ₙ-관계는 재귀 함수의 대입, 교집�
 requires: [arithmetical-hierarchy, partial-functions-of-several-variables, primitive-recursive-relation, partial-recursive-function, code-of-finite-sequence, decidable-set-and-relation, primitive-recursive-function, pairing-on-nonnegative-integers, well-ordering-principle, kleene-normal-form-theorem, kleene-t-predicate, halting-problem]
 sources:
   - ref: sep-recursive-functions
-    loc: "3.6.1절 The arithmetical hierarchy, Definition 3.15 뒤의 포함 관계와 Theorem 3.10 의 앞"
+    loc: "3.6.1절 The arithmetical hierarchy, Definition 3.15 뒤의 포함 관계와 Theorem 3.10 의 앞; 3.3절 Computable and Computably Enumerable Sets, Proposition 3.3; 3.5.1절 The many-one degrees, Proposition 3.5"
     checked: original
-    note: "(2)의 포함 관계는 출처가 'Σ⁰ₙ ⊆ Δ⁰ₙ₊₁ ⊆ Σ⁰ₙ₊₁', 'Π⁰ₙ ⊆ Δ⁰ₙ₊₁ ⊆ Π⁰ₙ₊₁' 이라고 적는 것이다. 출처는 그 근거로 정의의 양화사 묶음이 비어 있어도 된다는 것을 든다. 이 사이트의 정의는 양화사를 하나씩 붙이므로, 쓰지 않는 자리를 하나 더하는 것과 귀납법으로 보인다. 예시 '유한 개의 수에서만 정의된다' 는 출처가 Definition 3.15 뒤에서 FIN 이 Σ⁰₂ 라고 적는 것과 같다."
+    note: "(2)의 포함 관계는 출처가 'Σ⁰ₙ ⊆ Δ⁰ₙ₊₁ ⊆ Σ⁰ₙ₊₁', 'Π⁰ₙ ⊆ Δ⁰ₙ₊₁ ⊆ Π⁰ₙ₊₁' 이라고 적는 것이다. 출처는 그 근거로 정의의 양화사 묶음이 비어 있어도 된다는 것을 든다. 이 사이트의 정의는 양화사를 하나씩 붙이므로, 쓰지 않는 자리를 하나 더하는 것과 귀납법으로 보인다. 예시 '유한 개의 수에서만 정의된다' 는 출처가 Definition 3.15 뒤에서 FIN 이 Σ⁰₂ 라고 적는 것과 같다. 3.3절의 Proposition 3.3(계산 가능 열거 집합은 합집합과 교집합에 닫혀 있다)은 (4)의 Σ⁰₁-집합의 경우이고, 3.5.1절의 Proposition 3.5(A ≤_m B 이고 B 가 계산 가능하거나 계산 가능 열거이면 A 도 그렇다)는 (1)의 마지막 문장에서 m = 1 이고 0단과 1단의 Σ 인 경우이다."
   - ref: coq-synthetic-computability
     loc: "theories/PostsTheorem/ArithmeticalHierarchySemantic.v:129–137, 140–161, 164–189, 209–214, 217–228, 231–262, 305–457, 784–808, 824–862"
     checked: original
-    note: "출처의 보조정리들이 이 항목의 진술에 하나씩 대응한다. (1)은 isΣsem_m_red_closed(140–161행), (2)는 isΣΠn_In_ΣΠSn(129–137행)과 isΣΠn_In_ΠΣSn(217–228행), (3)은 isΣsemE(183–189행)와 isΠsemA(209–214행), (4)는 isΣsem_and_closed(231–262행)와 isΣsem_or_closed(784–808행), isΠsem_or_closed(824–862행), (5)의 ∀ 쪽은 isΣΠball(305–457행)이다. (3)의 증명에서 두 인자를 짝 하나로 묶는 것(isΣsemTwoEx, 164–180행)과 (4)의 교집합, (5)에서 증인의 유한열을 수 하나로 부호화하는 것도 출처와 같은 발상이다. 출처의 부호화는 길이가 정해진 벡터와 자연수 사이의 전단사를 가정한 것이고, 이 항목은 '유한열의 부호' 항목의 부호를 쓰며 증인을 z 마다 가장 작은 것으로 정한다. 합집합은 출처가 0 인지로 경우를 나누는 관계로 보이고(797–806행) 이 항목은 '어떤 y' 를 합집합 바깥으로 꺼낸다. 출처는 배중률을 쓰지 않아 Π 쪽의 합집합에 가정을 하나 더 둔다(824–825행). 이 항목은 여집합을 잡아 Σ 쪽에서 얻는다."
+    note: "출처의 보조정리들이 이 항목의 진술에 하나씩 대응한다. (1)은 isΣsem_m_red_closed(140–161행), (2)는 isΣΠn_In_ΣΠSn(129–137행)과 isΣΠn_In_ΠΣSn(217–228행), (3)은 isΣsemE(183–189행)와 isΠsemA(209–214행), (4)는 isΣsem_and_closed(231–262행)와 isΣsem_or_closed(784–808행), isΠsem_or_closed(824–862행), (5)의 ∀ 쪽은 isΣΠball(305–457행)이다. (3)의 증명에서 두 인자를 짝 하나로 묶는 것(isΣsemTwoEx, 164–180행)과 (4)의 교집합, (5)에서 증인의 유한열을 수 하나로 부호화하는 것도 출처와 같은 발상이다. 출처의 부호화는 길이가 정해진 벡터와 자연수 사이의 전단사를 가정한 것이고, 이 항목은 '유한열의 부호' 항목의 부호를 쓰며 증인을 z 마다 가장 작은 것으로 정한다. 합집합은 출처가 0 인지로 경우를 나누는 관계로 보이고(797–807행) 이 항목은 '어떤 y' 를 합집합 바깥으로 꺼낸다. 출처는 배중률을 쓰지 않아 Π 쪽의 합집합에 가정을 하나 더 둔다(824–825행). 이 항목은 여집합을 잡아 Σ 쪽에서 얻는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

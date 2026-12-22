@@ -11,9 +11,9 @@ summary: 산술 위계의 첫째 단은 이미 아는 것들이다. Σ⁰₁-집
 requires: [arithmetical-hierarchy, partial-functions-of-several-variables, partial-recursive-function, decidable-set-and-relation, computably-enumerable-set, kleene-t-predicate, halting-problem, closure-of-the-arithmetical-hierarchy, code-of-finite-sequence, decidable-iff-set-and-complement-ce, unbounded-minimization, kleene-normal-form-theorem, complement-of-halting-set-not-ce, pairing-on-nonnegative-integers]
 sources:
   - ref: sep-recursive-functions
-    loc: "3.6.1절 The arithmetical hierarchy, Proposition 3.8, Proposition 3.9 와 Definition 3.15 뒤의 예"
+    loc: "3.6.1절 The arithmetical hierarchy, Proposition 3.8, Proposition 3.9 와 Definition 3.15 뒤의 예; 3.3절 Computable and Computably Enumerable Sets, Proposition 3.2, Proposition 3.4, Corollary 3.1"
     checked: original
-    note: "출처의 Proposition 3.8 은 관계가 계산 가능 열거인 것은 Σ⁰₁ 논리식으로 정의될 때이고, 계산 가능한 것은 Δ⁰₁ 논리식으로 정의될 때라는 것이다. 이 항목의 (1), (2)는 논리식 대신 이 사이트의 산술 위계로 진술한 것이다. 출처는 뒤의 것을 'if R is recursive then both R and R̄ are c.e.' 로 한 방향만 설명하고, 이 항목은 두 방향을 결정가능 집합의 판정에서 얻는다. (3)의 T_k 꼴은 출처의 Proposition 3.9 에 해당한다. (4)의 앞부분은 출처가 K 는 Σ⁰₁ 이고 그 여집합은 Π⁰₁ 이라고 적는 것이다."
+    note: "출처의 Proposition 3.8 은 관계가 계산 가능 열거인 것은 Σ⁰₁ 논리식으로 정의될 때이고, 계산 가능한 것은 Δ⁰₁ 논리식으로 정의될 때라는 것이다. 이 항목의 (1), (2)는 논리식 대신 이 사이트의 산술 위계로 진술한 것이다. 출처는 뒤의 것을 'if R is recursive then both R and R̄ are c.e.' 로 한 방향만 설명하고, 이 항목은 두 방향을 결정가능 집합의 판정에서 얻는다. (3)의 T_k 꼴은 출처의 Proposition 3.9 에 해당한다. (4)의 앞부분은 출처가 K 는 Σ⁰₁ 이고 그 여집합은 Π⁰₁ 이라고 적는 것이다. 3.3절에는 같은 사실이 위계의 말 없이 있다. Proposition 3.2 는 계산 가능 열거 집합, 계산 가능한 관계에 ∃y 를 붙인 집합, 부분 계산 가능 함수의 정의역이 같다는 것이고((1)과, k = 1 일 때 (3)의 (i), (ii)), Proposition 3.4(포스트 1944년)는 A 가 계산 가능한 것은 A 와 여집합이 모두 계산 가능 열거일 때라는 것이며((2)), Corollary 3.1 은 K 가 계산 가능 열거이고 그 여집합은 아니라는 것이다((4))."
   - ref: coq-synthetic-computability
     loc: "theories/PostsTheorem/ArithmeticalHierarchySemantic.v:100–112"
     checked: original
