@@ -6,7 +6,7 @@ level: undergrad
 order: 40
 track: 해석
 requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, abstract-algebra, topology-intro, group-actions-and-sylow, polynomials-fields-and-galois, riemann-integral, metric-spaces-and-completeness, series-and-power-series, combinatorics-and-graphs, multivariable-analysis, multivariable-analysis-2, complex-numbers, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces]
-status: in-progress
+status: complete
 planned_units: []
 ---
 

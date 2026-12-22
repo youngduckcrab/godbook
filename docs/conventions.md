@@ -84,6 +84,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | p진수 입문 | [`p-adic-numbers.md`](conventions/p-adic-numbers.md) |
 | 자유군과 피복 공간 | [`free-groups-and-covering-spaces.md`](conventions/free-groups-and-covering-spaces.md) |
 | 푸리에 변환과 제타 함수의 함수 방정식 | [`fourier-transform-and-zeta.md`](conventions/fourier-transform-and-zeta.md) |
+| 미분형식과 스토크스 정리 | [`differential-forms-and-stokes.md`](conventions/differential-forms-and-stokes.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 
