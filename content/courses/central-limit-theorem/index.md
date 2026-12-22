@@ -8,8 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, number-theory-3, analytic-number-theory-intro, linear-algebra, analysis-intro, linear-algebra-2, riemann-integral, improper-integrals, series-and-power-series, lebesgue-integration, combinatorics-and-graphs, group-actions-and-sylow, polynomials-fields-and-galois, discrete-probability, stirling-and-de-moivre-laplace, abstract-algebra]
 status: in-progress
 planned_units:
-  - 매끄러운 시험함수
-  - 하나씩 바꾸기와 중심극한정리
   - 린데베르그 조건
   - 스타인의 방법과 베리–에센 정리
   - 표본평균과 신뢰구간
