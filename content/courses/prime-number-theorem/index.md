@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, analysis-intro, linear-algebra, number-theory-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, improper-integrals, combinatorics-and-graphs, number-theory-3, complex-analysis-2, analytic-number-theory-intro, representation-theory-of-finite-groups, dirichlet-theorem]
 status: in-progress
 planned_units:
-  - Re s = 1 위의 비소멸
   - 체비쇼프 함수의 점근
   - 소수 정리와 따름
 ---
