@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "정의와 (1), (2), (3)의 근거이다. 출처는 구면의 점마다 접벡터를 대응시키는 것을 접벡터장이라 하고 x 에서의 접벡터는 x 와의 내적이 0 이어야 한다고 적으며, 0 이 아닌 접벡터장이 있는 것은 정확히 n 이 홀수일 때라고 진술한다. n = 2k − 1 이면 v(x) = (−x_2, x_1, …, −x_{2k}, x_{2k−1}) 을 쓰고, 거꾸로는 h(x) = v(x)/||v(x)|| 가 x 도 −x 도 아니어서 사상도가 (−1)^{n+1} 이면서 1 이라는 것을 쓴다. 출처의 정의는 연속을 따로 적지 않고, 증명에서 h 를 구면에서 구면으로의 사상으로 쓴다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.7 소절, Theorem 4.1.35 뒤 문단, p.69; 11.9절 Vector Bundles and Stiefel-Whitney Classes 의 첫 문단, p.270"
+    loc: "4.1.7 소절, Theorem 4.1.35 뒤 문단, p.69; 11.9절 Vector Bundles and Stiefel-Whitney Classes 의 첫 문단, p.270; 11.9.1 소절 Vector Bundles, Definition 11.9.4 뒤 문장, p.271"
     checked: original
-    note: "출처는 이 정리를 머리카락을 모두 납작하게 빗을 수 없다는 말로 풀고, 11장에서 구면의 0 이 아닌 접벡터장 문제를 벡터다발의 예로 다시 든다."
+    note: "출처는 이 정리를 머리카락을 모두 납작하게 빗을 수 없다는 말로 풀고, 11장에서 Theorem 4.1.35 가 다룬 이 문제를 대수적 위상수학이 미분기하의 문제를 푸는 예로 다시 든다. p.271 은 다양체의 벡터장을 접다발의 단면으로 정한다. 이 항목은 구면에서 ℝ^{n+1} 로 가는 함수로만 정의한다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

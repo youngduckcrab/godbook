@@ -11,13 +11,13 @@ summary: 레프셰츠 고정점 정리를 구체적인 복합체에 쓴다. 어�
 requires: [abstract-simplicial-complex, simplicial-complex-examples, simplicial-map, augmentation-and-reduced-homology, euler-characteristic-of-a-complex, seven-vertex-torus-complex, six-vertex-projective-plane-complex, klein-bottle-complex, complex-with-prescribed-first-homology, geometric-realization, realization-of-a-simplicial-map, lefschetz-number, lefschetz-fixed-point-theorem, homotopy-of-maps, contractible-space, retraction, tree, field, integers-modulo-n, field-coefficients-detect-torsion, continuous-map, composition-of-continuous-maps, topological-invariance-of-homology, realization-of-a-simplex-is-contractible, homology-distinguishes-realizations, homology-of-a-graph, chain-map-of-a-simplicial-map]
 sources:
   - ref: bjorner-brouwer
-    loc: "4.1 Lefschetz' theorem, Theorem 4.2, p.40; 4.2 The theorems of Smith and Oliver, Example 4.3, pp.40–41; 4절 끝의 Exercises 1, p.42"
+    loc: "4.1 Lefschetz' theorem, Theorem 4.2, p.40; 4.2 The theorems of Smith and Oliver, Example 4.3, pp.40–41; Theorem 4.6, p.42; 4절 끝의 Exercises 1, p.42"
     checked: original
-    note: "(1)의 (i)은 Theorem 4.2 의 둘째 문장이다. 출처는 어떤 소수 p 에서 Z_p 계수로 비순환인 경우로 적고, 이 항목은 아무 체로 적었다. 출처의 비순환은 Z_p 계수 축약 호몰로지가 사라진다는 뜻이다. 출처는 이어서 ∆ 가 공을 삼각분할할 때가 브라우어 고정점 정리라고 적는다((1)의 (iii)). (3)은 Exercises 1 과 같다. 그 연습문제는 직접 증명하라고 한 뒤 레프셰츠 정리에서 어떻게 나오는지 묻고, 풀이는 적지 않는다. 확인 질문 '꽉 찬 삼각형을 돌리면'은 삼각형의 꼭짓점을 차례로 옮기는 Example 4.3 의 작용과 같은 함수이고, 출처도 고정점이 삼각형의 중심뿐이라고 적는다."
+    note: "(1)의 (i)은 Theorem 4.2 의 둘째 문장이다. 출처는 어떤 소수 p 에서 Z_p 계수로 비순환인 경우로 적고, 이 항목은 아무 체로 적었다. 출처의 비순환은 Z_p 계수 축약 호몰로지가 사라진다는 뜻이다. 출처는 이어서 ∆ 가 공을 삼각분할할 때가 브라우어 고정점 정리라고 적는다((1)의 (iii)). (3)은 Exercises 1 과 같다. 그 연습문제는 직접 증명하라고 한 뒤 레프셰츠 정리에서 어떻게 나오는지 묻고, 풀이는 적지 않는다. 확인 질문 '꽉 찬 삼각형을 돌리면'은 삼각형의 꼭짓점을 차례로 옮기는 Example 4.3 의 작용과 같은 함수이고, 출처도 고정점이 삼각형의 중심뿐이라고 적는다. 출처의 Theorem 4.6 은 (1)의 (i)을 ℚ 계수로 비순환인 복합체에 작용하는 순환군의 생성원에 써서, 군 전체가 고정하는 점이 있다는 것을 얻는다."
   - ref: abdullahi-kumam-staecker-digital-lefschetz
-    loc: "3. Simplicial Lefschetz Number, Example 28, p.8, Example 29, p.9"
+    loc: "3. Simplicial Lefschetz Number, Example 28, p.8, Example 29, p.9; Theorem 35, Theorem 36, p.10"
     checked: original
-    note: "출처는 디지털 상을 180° 돌리는 함수의 레프셰츠 수를 자신으로 가는 단체의 부호를 세어 구한다. (5)의 (ii)와 확인 질문 '원환면 모양 복합체의 꼭짓점을 한 칸씩 옮기면'에서 자신으로 가는 단체가 없으면 수가 0 이라는 셈은 Example 29 와 같은 방법이다."
+    note: "출처는 디지털 상을 180° 돌리는 함수의 레프셰츠 수를 자신으로 가는 단체의 부호를 세어 구한다. (5)의 (ii)와 확인 질문 '원환면 모양 복합체의 꼭짓점을 한 칸씩 옮기면'에서 자신으로 가는 단체가 없으면 수가 0 이라는 셈은 Example 29 와 같은 방법이다. Theorem 35 는 항등함수와 'strong homotopic' 이고 오일러 지표가 0 이 아닌 경우를, Theorem 36 은 'strongly contractible' 인 디지털 상을 다룬다. 각각 (4)의 앞 문장, (1)의 (iii)과 같은 꼴이고, 결론은 고정점이 있거나 적어도 둘의 근사 고정점이 있다는 것이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

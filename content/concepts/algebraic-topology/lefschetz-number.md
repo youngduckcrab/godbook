@@ -11,13 +11,13 @@ summary: 단체 복합체의 실현에서 자신으로 가는 연속함수가 �
 requires: [abstract-simplicial-complex, chain-group, simplicial-homology, augmentation-and-reduced-homology, chain-map-of-a-simplicial-map, geometric-realization, realization-of-a-simplicial-map, subdivision-preserves-homology, simplicial-approximation, induced-homomorphism-of-a-continuous-map, homotopy-of-maps, homeomorphism, contractible-space, euler-characteristic-of-a-complex, field, homology-with-field-coefficients, trace-of-linear-map-over-a-field, continuous-map, topological-space, hopf-trace-formula, homotopy-invariance-of-homology, restriction-of-scalars, functoriality-for-continuous-maps, matrix-in-bases-over-a-field, trace-over-a-field, subdivision-chain-map, simplicial-approximation-theorem, topological-invariance-of-homology, simplicial-complex-examples, simplicial-approximation-examples, integers-modulo-n, realization-of-a-simplex-is-contractible]
 sources:
   - ref: bjorner-brouwer
-    loc: "4.1 Lefschetz' theorem, p.39"
+    loc: "4절 Appendix: Fixed point theorems and homology, 4.1 Lefschetz' theorem, pp.38–39"
     checked: original
     note: "정의의 근거이다. 출처는 유한 단체 복합체 ∆ 와 아무 체 k 에서 f : ‖∆‖ → ‖∆‖ 의 레프셰츠 수 L_k(f) 를 이 항목과 같은 교대합으로 정의하고, 꼬임 부분군으로 나눈 정수 호몰로지로 정수 L(f) 를 따로 정의한 뒤 보편 계수 정리에 의해 L_Q(f) = L(f) 라고 적는다. (6)은 그 정수를 꼬임이나 보편 계수 정리 없이 단체 근사의 대각성분으로 얻는다. (3)의 (i)은 출처가 같은 쪽에서 오일러 지표가 항등함수의 레프셰츠 수와 같다고 적은 것이다. 출처는 같은 쪽에서 호프 대각합 공식이 f 의 호모토피류에만 달린 양을 간단한 셈으로 구하게 해 준다고 적는다((2), (5)). 이 절은 자세한 증명을 적지 않는다고 38쪽에서 밝힌다."
   - ref: abdullahi-kumam-staecker-digital-lefschetz
-    loc: "3. Simplicial Lefschetz Number, Definition 22, Example 23, p.7; Example 26, Theorem 27, Example 28, p.8"
+    loc: "3. Simplicial Lefschetz Number, Definition 22, Example 23, p.7; Example 26, Theorem 27, Example 28 과 그 뒤 문단, p.8; Example 30, p.9; Theorem 36 의 증명, p.10"
     checked: original
-    note: "출처는 디지털 상의 함수에서 같은 꼴의 교대합을 정의하고, 상수함수에서 1(Example 23), 항등함수에서 오일러 지표(Example 26)임을 보인다. (3)과 같은 셈이다. 출처의 Theorem 27 은 'strongly homotopic' 인 함수에서 같은 수가 나온다고 진술한다. 디지털 상의 호모토피는 이 항목의 호모토피와 다른 개념이다. Example 28 은 (5)의 (ii)처럼 사슬군의 대각합으로 셈한다."
+    note: "출처는 디지털 상의 함수에서 같은 꼴의 교대합을 정의하고, 상수함수에서 1(Example 23), 항등함수에서 오일러 지표(Example 26)임을 보인다. (3)과 같은 셈이다. 출처의 Theorem 27 은 'strongly homotopic' 인 함수에서 같은 수가 나온다고 진술한다. 디지털 상의 호모토피는 이 항목의 호모토피와 다른 개념이다. Example 28 은 (5)의 (ii)처럼 사슬군의 대각합으로 셈하고, 그 뒤 문단은 그 대각합이 자신으로 가는 단체를 방향의 부호를 붙여 센 수라고 적는다. 확인 질문 '꼭짓점을 공유하는 두 삼각형의 둘레를 맞바꾸면 레프셰츠 수는 얼마인가?'는 Example 30 과 같은 셈이다. 그 예에서도 자신으로 가는 것이 꼭짓점 하나뿐이어서 수가 1 이다. Theorem 36 의 증명은 'strongly contractible' 인 디지털 상의 모든 함수의 수가 상수함수의 것과 같은 1 이라고 적는다. (7)의 둘째 문장과 같은 꼴이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

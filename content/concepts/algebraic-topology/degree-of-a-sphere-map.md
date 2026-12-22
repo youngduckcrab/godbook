@@ -22,9 +22,9 @@ sources:
     checked: original
     note: "예시 '삼각형의 둘레의 꼭짓점을 섞는 사상'과 같다. 출처는 단체의 둘레 ∂∆[2] 를 원의 모형으로 보고, 꼭짓점의 짝치환은 사상도가 1 인 원의 자기 사상을, 홀치환은 사상도가 −1 인 자기 사상을 준다고 적는다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "9.2절 The Fundamental Group, 원의 기본군의 예, p.192; 9.6절 Higher Homotopy Groups, π_n(S^n) 에 관한 문단, p.202"
+    loc: "4.1.7 소절 첫 문단, p.67; 9.2절 The Fundamental Group, 원의 기본군의 예, p.192; 9.6.1 소절 Definition of Higher Homotopy Groups, π_n(S^n) 에 관한 문단, p.202; 11.1절 Steenrod's Original Motivation, 첫 문단, p.244"
     checked: original
-    note: "출처는 사상도가 구면의 자기 사상의 호모토피류를 정한다고 적는다. 이 항목은 (2)의 방향, 곧 호모토픽하면 사상도가 같다는 것만 진술한다."
+    note: "출처는 네 곳에서 구면의 자기 사상의 호모토피류가 사상도로 분류된다고 적는다. 이 항목은 (2)의 방향, 곧 호모토픽하면 사상도가 같다는 것만 진술한다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

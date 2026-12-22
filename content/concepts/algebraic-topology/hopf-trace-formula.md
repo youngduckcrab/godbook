@@ -11,13 +11,13 @@ summary: 단체 복합체의 체 계수 사슬 복합체에서 자신으로의 �
 requires: [field, abstract-simplicial-complex, simplicial-complex-examples, chain-group, cycles-and-boundaries, simplicial-homology, homology-of-simplex-and-its-boundary, chain-map-and-induced-map, chain-map-of-a-simplicial-map, homology-with-field-coefficients, matrix-in-bases-over-a-field, trace-of-linear-map-over-a-field, trace-on-subspace-and-quotient, sum-over-a-finite-set-in-an-abelian-group, finite-sums-in-a-ring, euler-characteristic-of-a-complex, euler-poincare-formula, quotient-module, integers-modulo-n]
 sources:
   - ref: abdullahi-kumam-staecker-digital-lefschetz
-    loc: "2.4 Traces in Homology, Theorem 21, pp.6–7"
+    loc: "2.4 Traces in Homology, Theorem 21, pp.6–7; 3. Simplicial Lefschetz Number, Example 23 과 Definition 24 뒤 문단, p.7"
     checked: original
-    note: "진술과 증명의 길의 근거이다. 출처는 B_{−1} = B_n = 0 을 가정한 사슬 복합체에서 C_q 와 Z_q, Z_q 와 B_q 에 Lemma 20 을 차례로 쓰고 C_q/Z_q 를 B_{q−1} 과 동일시해 tr(f_q) 를 세 항으로 나눈 뒤, 교대합에서 B_q 의 항이 부호가 반대로 두 번 나와 지워진다고 적는다. 이 등식을 문헌에서 흔히 'the Hopf Trace Formula' 라 부른다고도 적는다. 출처의 대각합은 유한생성 아벨군의 준동형의 것이고 이 항목의 것은 체 위의 선형사상의 것이다."
+    note: "진술과 증명의 길의 근거이다. 출처는 B_{−1} = B_n = 0 을 가정한 사슬 복합체에서 C_q 와 Z_q, Z_q 와 B_q 에 Lemma 20 을 차례로 쓰고 C_q/Z_q 를 B_{q−1} 과 동일시해 tr(f_q) 를 세 항으로 나눈 뒤, 교대합에서 B_q 의 항이 부호가 반대로 두 번 나와 지워진다고 적는다. 이 등식을 문헌에서 흔히 'the Hopf Trace Formula' 라 부른다고도 적는다. 출처의 대각합은 유한생성 아벨군의 준동형의 것이고 이 항목의 것은 체 위의 선형사상의 것이다. Definition 24 뒤 문단은 Theorem 21 을 항등사상에 써서 오일러 지표의 두 식이 같다고 하고, (3)이 같은 셈이다. 확인 질문 '$K \\ne \\emptyset$이고 $g$가 상수 단체 사상이면 (2)의 두 합은 무엇인가?'는 상수함수를 다루는 Example 23 과 같은 물음이다. 출처는 호몰로지에서 셈하고, 확인 질문은 사슬군에서 셈한다."
   - ref: bjorner-brouwer
     loc: "4.1절, Theorem 4.1, p.39"
     checked: original
-    note: "출처는 'The Hopf trace theorem' 이라는 이름으로 유한 단체 복합체와 아무 체 k 에서 진술하고, 증명은 단체 호몰로지의 정의와 간단한 선형대수를 쓴다고 하며 다른 책으로 미룬다."
+    note: "출처는 'The Hopf trace theorem' 이라는 이름으로 유한 단체 복합체와 아무 체 k 에서 진술하고, 증명은 단체 호몰로지의 정의와 간단한 선형대수를 쓴다고 하며 다른 책으로 미룬다. 출처는 정수 계수에서도 호몰로지를 꼬임 부분군으로 나눈 몫의 대각합으로 같은 등식이 성립한다고 적는다. 이 항목은 체 계수만 다룬다. (3)은 출처가 같은 쪽에서 이 정리를 항등사상에 쓰면 오일러–푸앵카레 공식이 된다고 적은 것이다."
 status: reviewed
 added: 2026-12-22
 updated: 2026-12-22

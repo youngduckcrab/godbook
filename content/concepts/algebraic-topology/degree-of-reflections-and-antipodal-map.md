@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "(5)의 식 v 의 근거이다. 출처는 n = 2k − 1 일 때 v(x) = (−x_2, x_1, −x_4, x_3, …, −x_{2k}, x_{2k−1}) 이 x 에 수직이라는 것을 접벡터장의 예로 쓴다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.3.4 소절, 사영공간의 호몰로지의 증명, p.81"
+    loc: "4.3.4 소절 Projective Spaces, Theorem 4.3.10 의 증명, p.81"
     checked: original
-    note: "(3)을 쓰는 곳이다. 출처는 대척 사상 S^{n−1} → S^{n−1} 의 사상도가 (−1)^n 이라는 것으로 사영공간의 순환의 경계를 셈한다."
+    note: "(3)을 쓰는 곳이다. 출처는 대척 사상 S^{n−1} → S^{n−1} 의 사상도가 (−1)^n 이라는 것으로 구면 S^n 의 사슬 γ_n 의 경계가 0 임을 보이고, 몫사상이 유도하는 준동형을 셈한다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
