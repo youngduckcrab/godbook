@@ -6,9 +6,8 @@ level: undergrad
 order: 41
 track: 해석
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, combinatorics-and-graphs, topology-intro, topology-2, complex-numbers, complex-analysis, homotopy-and-fundamental-group, discrete-probability, mathematical-logic-intro, computability-and-incompleteness, polynomials-fields-and-galois, modules-over-euclidean-domains, category-theory-intro, matrix-groups-and-lie-algebras, simplicial-homology, simplicial-homology-2, metric-spaces-and-completeness, linear-algebra-3, multivariable-analysis, differential-geometry-of-curves, riemann-integral, linear-algebra-4, set-theory-size-order-choice, complex-linear-algebra]
-status: in-progress
-planned_units:
-  - 피복의 분류
+status: complete
+planned_units: []
 ---
 
 군을 주는 방법 가운데 하나는 생성하는 원소와 그 사이의 등식을 적는 것입니다. 이 강의는 등식을 하나도 적지 않은 군, 곧 자유군에서 시작합니다. 자유군의 원소는 글자를 늘어놓은 낱말이고, 군이면 늘 성립하는 상쇄 말고는 아무 등식이 없습니다. 여기에 등식을 더한 것이 군의 표시이고, 두 군을 등식 없이 나란히 놓은 것이 자유곱입니다.
