@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Stephen Semmes]
+title: "Notes on p-adic numbers"
+edition: "arXiv:math/0502560v1"
+year: 2005
+url: https://arxiv.org/abs/math/0502560
+arxiv: math/0502560
+access: open
+license: "arXiv 1991–2003 묵시적 배포 라이선스 (assumed-1991-2003. 열린 라이선스가 아니다)"
+note: "13쪽. 인쇄 쪽과 PDF 쪽이 같다. 절 번호가 없고 식 번호만 있으므로 loc 는 'p.<쪽>, 식 (<번호>)' 로 적는다. 9쪽의 식 (54) 는 식 (53) 과 부호가 맞지 않는다(인쇄된 더하기가 빼기여야 (53) 과 같은 식이 된다)."
