@@ -1,0 +1,10 @@
+type: paper
+authors: [Yaguang Yang]
+title: "On the facet pivot simplex method for linear programming"
+edition: "arXiv:2107.08468v3 (2026-05-02)"
+year: 2026
+url: https://arxiv.org/abs/2107.08468
+arxiv: "2107.08468"
+access: open
+license: CC BY 4.0
+note: "인쇄 쪽 = PDF 쪽. 처음 올라온 것은 2021년이다. 꼭짓점을 옮겨 가는 심플렉스 방법과 다른 facet pivot 방법을 제안하는 논문이고, 이 사이트는 되돌아옴과 블랜드 규칙에 관한 설명(4.10절)을 쓴다."

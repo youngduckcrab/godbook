@@ -1,0 +1,10 @@
+type: paper
+authors: [J. A. J. Hall, K. I. M. McKinnon]
+title: "The simplest examples where the simplex method cycles and conditions where EXPAND fails to prevent cycling"
+edition: "arXiv:math/0012242v1 (2000-12-22)"
+year: 2000
+url: https://arxiv.org/abs/math/0012242
+arxiv: "math/0012242"
+access: open
+license: arXiv 이 1991–2003년 제출물에 적용하는 배포 라이선스 (열린 라이선스가 아님)
+note: "인쇄 쪽 = PDF 쪽. 심플렉스 방법이 같은 기저로 되돌아오는 작은 문제들을 만드는 논문이다."

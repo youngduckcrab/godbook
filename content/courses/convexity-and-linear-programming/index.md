@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, topology-intro, metric-spaces-and-completeness, riemann-integral, series-and-power-series, lebesgue-integration, multivariable-analysis, multivariable-analysis-2, combinatorics-and-graphs, graph-theory-2, representation-theory-of-finite-groups, simplicial-homology, discrete-probability, markov-chains, set-theory-size-order-choice]
 status: in-progress
 planned_units:
-  - 다면체의 극점과 심플렉스 방법
   - 행렬 게임과 조합 응용
 ---
 
