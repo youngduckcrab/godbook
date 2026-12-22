@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Lorenzo Sadun]
+title: "Lecture Notes on Differential Forms"
+edition: arXiv:1604.07862v1
+year: 2016
+url: https://arxiv.org/abs/1604.07862
+arxiv: "1604.07862"
+access: open
+note: "arXiv 에 공개된 강의록이다. arXiv 초록 쪽에 따르면 v1(2016-04-26) 하나가 있고, 라이선스 표시는 arXiv 의 비독점 배포 허락(nonexclusive-distrib 1.0)이며 Creative Commons 라이선스는 아니다. 이 사이트는 내용을 옮겨 싣지 않고 진술·용어와 증명의 길을 인용하는 데만 쓴다. 쪽 머리글의 쪽 번호가 PDF 쪽과 같다(PDF 4쪽의 머리글이 4). 정리와 연습문제의 번호는 장마다 다시 시작하므로 loc 에는 장 제목을 함께 적는다(예: '1. Forms on Rn, 2절, Theorem 2.1'). 다양체와 1의 분할을 쓰는 부분이 있다. PDF sha256 6f4affbc4bcadbc696af9d9a3a22060d8250e49f4ad7db01e947acd8dfeb55ad."
