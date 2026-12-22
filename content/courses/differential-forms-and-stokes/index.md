@@ -5,10 +5,9 @@ summary: 교대형식과 쐐기곱에서 시작해 ℝⁿ 의 열린집합 위�
 level: undergrad
 order: 40
 track: 해석
-requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, abstract-algebra, topology-intro, group-actions-and-sylow, polynomials-fields-and-galois, riemann-integral, metric-spaces-and-completeness, combinatorics-and-graphs, multivariable-analysis, multivariable-analysis-2, complex-numbers, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces]
+requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, abstract-algebra, topology-intro, group-actions-and-sylow, polynomials-fields-and-galois, riemann-integral, metric-spaces-and-completeness, series-and-power-series, combinatorics-and-graphs, multivariable-analysis, multivariable-analysis-2, complex-numbers, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces]
 status: in-progress
-planned_units:
-  - 조화함수와 역제곱 벡터장
+planned_units: []
 ---
 
 미적분의 기본정리는 도함수를 구간에서 적분한 값이 두 끝점에서의 값의 차라고 말합니다. 평면의 그린 정리는 영역 위의 이중적분을 그 둘레를 도는 선적분으로 바꿉니다. 공간의 발산 정리와 고전적 스토크스 정리도 안쪽에서의 적분과 경계에서의 적분을 잇습니다. 이 강의의 목표는 이 정리들을 하나의 정리로 묶어 증명하는 것입니다.
