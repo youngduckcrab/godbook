@@ -1,0 +1,10 @@
+type: paper
+authors: [A. D. Barbour, Louis H. Y. Chen]
+title: "Stein's (magic) method"
+edition: arXiv:1411.1179v1
+year: 2014
+url: https://arxiv.org/abs/1411.1179
+arxiv: "1411.1179"
+access: open
+license: arXiv 비독점 배포 허락 (Creative Commons 아님)
+note: "스타인의 방법에 관한 개관 논문이다(분류 math.PR, v1 2014-11-05). 첫 쪽에 스타인의 90세 생일(2010년)을 기념해 썼다고 적혀 있다. 6절 The concentration inequality approach 가 같은 분포를 갖는 항의 합의 집중 부등식을 증명한다. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 인용만 한다. 인쇄된 쪽 번호가 PDF 쪽 번호와 같다. PDF sha256 f21de02b0dcbd8575f00954a700192dc0f5349659a19619ef6c556c1a0673c6a."

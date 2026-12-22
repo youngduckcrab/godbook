@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Brian C. Hall]
+title: An Elementary Introduction to Groups and Representations
+edition: arXiv:math-ph/0005032v1
+year: 2000
+url: https://arxiv.org/abs/math-ph/0005032
+arxiv: math-ph/0005032
+access: open
+license: "arXiv 초기 논문의 묵시적 배포 허락(assumed 1991–2003). 열린 라이선스가 아니다"
+note: "행렬로 된 리 군과 리 대수, 그 유한차원 표현을 다루는 강의록이다. 이 사이트는 arXiv 에서 받은 v1 PDF(128쪽)를 기준으로 삼고, 인쇄된 쪽 = PDF 쪽 − 6 이다. 정의와 명제 번호는 장마다 하나로 이어진다. 이 문헌에서 matrix Lie group 은 GL(n; ℂ) 의 닫힌 부분군이고(Definition 2.2, p.9), 실행렬의 군도 GL(n; ℂ) 의 부분군으로 본다."

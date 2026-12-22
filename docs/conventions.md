@@ -77,6 +77,10 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 단체 호몰로지 2: 위상 불변성과 브라우어 고정점 정리 | [`simplicial-homology-2.md`](conventions/simplicial-homology-2.md) |
 | 볼록집합과 선형계획법 | [`convexity-and-linear-programming.md`](conventions/convexity-and-linear-programming.md) |
 | 그뢰브너 기저와 다항식 연립방정식 | [`groebner-bases.md`](conventions/groebner-bases.md) |
+| 계산 가능성 2: 환원, 산술 위계, 제2 불완전성 정리 | [`computability-2.md`](conventions/computability-2.md) |
+| 중심극한정리 | [`central-limit-theorem.md`](conventions/central-limit-theorem.md) |
+| 타원곡선 입문 | [`elliptic-curves-intro.md`](conventions/elliptic-curves-intro.md) |
+| 행렬군과 리 대수 입문 | [`matrix-groups-and-lie-algebras.md`](conventions/matrix-groups-and-lie-algebras.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 

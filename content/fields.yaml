@@ -5,6 +5,7 @@ number-theory: { title: 정수론, title_en: Number theory, msc: "11" }
 linear-algebra: { title: 선형대수, title_en: Linear and multilinear algebra, msc: "15" }
 group-theory: { title: 군론, title_en: Group theory, msc: "20" }
 ring-theory: { title: 환론, title_en: Rings and algebras, msc: "13/16" }
+lie-groups: { title: 리 군과 리 대수, title_en: Lie groups and Lie algebras, msc: "17/22" }
 field-theory: { title: 체론, title_en: Field theory, msc: "12" }
 real-analysis: { title: 실해석, title_en: Real functions, msc: "26" }
 measure-theory: { title: 측도와 적분, title_en: Measure and integration, msc: "28" }
@@ -13,6 +14,7 @@ ordinary-differential-equations: { title: 상미분방정식, title_en: Ordinary
 harmonic-analysis: { title: 조화해석, title_en: Harmonic analysis on Euclidean spaces, msc: "42" }
 functional-analysis: { title: 함수해석, title_en: Functional analysis, msc: "46" }
 topology: { title: 일반위상, title_en: General topology, msc: "54" }
+algebraic-geometry: { title: 대수기하, title_en: Algebraic geometry, msc: "14" }
 algebraic-topology: { title: 대수적 위상, title_en: Algebraic topology, msc: "55" }
 differential-geometry: { title: 미분기하, title_en: Differential geometry, msc: "53" }
 probability: { title: 확률론, title_en: Probability theory, msc: "60" }

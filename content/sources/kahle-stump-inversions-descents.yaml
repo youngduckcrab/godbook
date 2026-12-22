@@ -1,0 +1,10 @@
+type: paper
+authors: [Thomas Kahle, Christian Stump]
+title: "Counting inversions and descents of random elements in finite Coxeter groups"
+edition: arXiv:1802.01389v4
+year: 2019
+url: https://arxiv.org/abs/1802.01389
+arxiv: "1802.01389"
+access: open
+license: arXiv 비독점 배포 허락 (Creative Commons 아님)
+note: "arXiv 에 공개된 논문이다(분류 math.CO, v4 2019-08-22). PDF 는 26쪽이고 인쇄된 쪽 번호가 PDF 쪽 번호와 같다. 2절이 순열의 역전과 그 생성함수를, 6절 Limit theorems 가 삼각배열의 중심극한정리와 그 쓰임을 다룬다. 이 사이트는 대칭군의 경우만 쓴다. PDF sha256 045a4715ffb12c5bfa034375a98be28369b5afbc45b62e024e544eb45b5e7297."

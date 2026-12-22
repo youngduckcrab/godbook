@@ -1,0 +1,10 @@
+type: paper
+authors: [Taishi Kurahashi]
+title: "Rosser provability and the second incompleteness theorem"
+edition: arXiv v2 (2019년 8월 21일)
+year: 2019
+url: https://arxiv.org/abs/1902.06863
+arxiv: "1902.06863"
+access: open
+license: arXiv 비독점 배포 라이선스
+note: "인쇄 쪽 = PDF 쪽. 도출가능성 조건 D1, D2, D3 의 순서가 이 사이트의 (P1), (P2), (P3)과 같다. 모스토프스키의 논리식(1절, 2쪽), 조건을 만족하는 논리식에 대한 제2 불완전성 정리(Theorem 2.9, 5쪽), 로서 증명가능성 논리식에 대한 명제(Proposition 3.2, 6쪽; Corollary 3.3, 7쪽)를 인용하는 데 쓴다."

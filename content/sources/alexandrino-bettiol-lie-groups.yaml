@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Marcos M. Alexandrino, Renato G. Bettiol]
+title: Introduction to Lie groups, isometric and adjoint actions and some generalizations
+edition: "arXiv:0901.2374 v3 (2010-08-27)"
+year: 2010
+url: https://arxiv.org/abs/0901.2374
+arxiv: "0901.2374"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "리 군과 리 대수의 기초에서 시작해 등거리 작용과 딸림 작용을 다루는 강의록이다. 이 사이트는 arXiv 의 v3 PDF(129쪽)를 기준으로 삼고, 인쇄된 쪽 = PDF 쪽 − 6 이다. 이 문헌의 리 군은 매끄러운 다양체로 정의한 것이고, 이 사이트는 행렬로 된 군의 경우만 근거로 쓴다."

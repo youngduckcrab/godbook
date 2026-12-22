@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/AlgebraicGeometry/EllipticCurve/Affine/AddSubMap.lean, Affine/Point.lean, Mathlib/NumberTheory/Height/EllipticCurve.lean, Mathlib/GroupTheory/Descent.lean, Mathlib/NumberTheory/PythagoreanTriples.lean, Mathlib/NumberTheory/FLT/Four.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 5159a472ee098f02aac7e2a09a2849a51a57ecff (2026-12-22)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 쪽 번호가 없으므로 이 사이트의 loc 는 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 진술과 이름, 주석이 적는 증명의 길을 가리키는 데만 쓴다. sha256: AddSubMap.lean d8c4b4af32b8dbfd9a660af9b5812402c206f09a0a87e4dbf40cebe98d43148b, Point.lean 0e45a4a857006dddefcd08a893ee805815333c32c703f34287d4109c35f0c8e3, Height/EllipticCurve.lean 769c08ffd6e9c63a1c0a851616221b69433e74cedd58efa2ff0915e94cfd98ef, Descent.lean 3128b4a673dbc3008403ca20867e2882a039dcc5a047edc8c48ef124658295bc, PythagoreanTriples.lean 5aedce9d50ea71575898193ca09304a3e9d77df9ebcc50ab9eb576d5628db80e, FLT/Four.lean 603e1e2ccd18b3ff7d96a012bf9dfb70a1b7fe3d48c469c21601ca82348a9c14."

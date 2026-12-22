@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Probability/CentralLimitTheorem.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-22 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 파일 머리에 적힌 저자는 Thomas Zhu, Etienne Marion, Ivo Malinowski 이다. 쪽 번호가 없으므로 이 사이트의 loc 는 정리 이름과 줄(CentralLimitTheorem.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 진술을 견주는 데만 쓴다. sha256: 404c7c76e17f7f14a6afda26a337d27fea7bbe789299451cfdac9c9f55946493. 등록된 다른 mathlib4 출처와는 받은 파일이 달라 따로 둔다."
