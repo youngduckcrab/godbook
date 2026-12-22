@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 차원이 m 인 아핀공간의 볼록집합의 가족 K_1, …, K_n 에서 n ≥ m + 2 이고 어느 m + 1 개도 만나면 전체가 만난다고 진술한다. 증명은 개수에 대한 귀납이고, 집합 하나씩을 뺀 교집합 C_i 가운데 둘이 만나면 끝난다고 한 뒤, 모두 서로소일 때 C_i 마다 점 a_i 를 뽑아 라돈의 정리를 쓴다. 이 항목은 라돈의 정리를 점이 겹쳐도 되는 목록 꼴로 쓰므로 그 경우를 나누지 않는다. 개수가 m + 1 이면 가정이 곧 결론이라는 것은 출처의 증명이 귀납의 시작으로 쓰고, 이 항목은 그 경우도 진술에 넣었다."
   - ref: mathlib4-convexity
-    loc: "Convex/Radon.lean:18–23 (머리말), 82–89 (helly_theorem'), 138–145 (helly_theorem), 153–159 (helly_theorem_set'), 168–176 (helly_theorem_set)"
+    loc: "Convex/Radon.lean:18–23 (머리말), 82–89 (helly_theorem'), 138–146 (helly_theorem), 153–160 (helly_theorem_set'), 168–177 (helly_theorem_set)"
     checked: original
     note: "출처는 첨자가 붙은 가족의 꼴(helly_theorem', helly_theorem)과 집합들의 유한집합의 꼴(helly_theorem_set', helly_theorem_set)을 따로 진술한다. 이 항목의 (1)과 (2)가 그 두 꼴이다. 작은따옴표가 붙은 꼴은 d + 1 개 이하의 집합마다 만난다고 가정하고 집합의 개수에 조건을 두지 않으며, 붙지 않은 꼴은 집합이 d + 1 개 이상이고 꼭 d + 1 개마다 만난다고 가정한다. 이 항목의 가정은 뒤의 꼴이다."
 status: reviewed

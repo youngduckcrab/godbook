@@ -11,23 +11,23 @@ requires: [set, subset, function, standard-inner-product, norm-in-inner-product-
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "3.2 Supporting Hyperplanes and Minkowski's Proposition, Proposition 3.17 과 증명, pp.34–35"
+    loc: "3.2 Supporting Hyperplanes and Minkowski's Proposition, Proposition 3.17 과 증명, pp.34–35, Proposition 3.18, p.35"
     checked: original
-    note: "출처는 공집합이 아닌 닫힌 볼록집합의 경계점마다 받침 초평면이 있다고 진술한다. 이 항목의 (2)는 닫혀 있다는 가정이 없고 점도 내부 밖의 아무 점이다. 출처의 증명은 내부가 비어 있으면 집합을 품는 초평면을 쓰고, 비어 있지 않으면 한–바나흐 정리로 내부와 점을 분리한다. 이 항목은 두 경우를 나누지 않고 단위구면의 콤팩트성으로 유한집합의 경우 (1)로 옮긴다. 출처의 3.1절 Theorem 3.15 뒤의 Remarks (1)(p.33)은 사영공간의 콤팩트성을 쓰는 분리 정리의 증명이 Berger 의 책에 있다고 적는다."
+    note: "출처는 공집합이 아닌 닫힌 볼록집합의 경계점마다 받침 초평면이 있다고 진술한다. 이 항목의 (2)는 닫혀 있다는 가정이 없고 점도 내부 밖의 아무 점이다. 출처의 증명은 내부가 비어 있으면 집합을 품는 초평면을 쓰고, 비어 있지 않으면 한–바나흐 정리로 내부와 점을 분리한다. 이 항목은 두 경우를 나누지 않고 단위구면의 콤팩트성으로 유한집합의 경우 (1)로 옮긴다. 출처의 3.1절 Theorem 3.15 뒤의 Remarks (1)(p.33)은 사영공간의 콤팩트성을 쓰는 분리 정리의 증명이 Berger 의 책에 있다고 적는다. 내부가 비어 있으면 집합을 품는 초평면이 모든 점에서 받침 초평면이라는 단계는 예시 '내부가 비어 있는 볼록집합'과 같은 상황이다. Proposition 3.18 은 거꾸로 내부가 공집합이 아닌 닫힌집합의 경계점마다 받침 초평면이 있으면 그 집합이 볼록이라고 진술하고 증명은 연습으로 남긴다. 반례 '볼록이 아닌 집합의 경계점'의 집합은 내부가 공집합이 아닌 닫힌집합이고, 받침 초평면이 없는 경계점을 갖는다."
   - ref: gallier-convex-sets
-    loc: "2.3 Vertices, Extremal Points and Krein and Milman's Theorem, Definition 2.2 와 뒤의 문단, p.15"
+    loc: "2.3 Vertices, Extremal Points and Krein and Milman's Theorem, Definition 2.2 와 뒤의 문단, p.15, Figure 2.1 과 Definition 2.3, p.16"
     checked: original
-    note: "출처의 받침 초평면은 집합의 점 a 를 지나고 a 와 집합을 분리하는 초평면이다. 이 항목은 폐포의 점에서도 정의한다. (3)의 한 방향, 곧 내부의 점에는 받침 초평면이 없다는 것을 출처는 열린 공으로 설명한다. 출처는 볼록이 아니면 받침 초평면이 없을 수 있고 하나가 아닐 수도 있다고 적는다."
+    note: "출처의 받침 초평면은 집합의 점 a 를 지나고 a 와 집합을 분리하는 초평면이다. 이 항목은 폐포의 점에서도 정의한다. (3)의 한 방향, 곧 내부의 점에는 받침 초평면이 없다는 것을 출처는 열린 공으로 설명한다. 출처는 볼록이 아니면 받침 초평면이 없을 수 있고 하나가 아닐 수도 있다고 적는다. Figure 2.1 은 모서리의 점에서 받침 직선이 여럿인 그림이고, Definition 2.3 은 받침 초평면이 하나뿐인 경계점을 smooth 라 한다. 예시 '정사각형의 모서리와 변'이 두 경우를 정사각형에서 보인다."
   - ref: gallier-convex-sets
     loc: "3.1 Separation Theorems and Farkas Lemma, Corollary 3.2 와 Proposition 3.4, p.25"
     checked: original
     note: "볼록집합의 내부와 폐포가 볼록이라는 것((4)의 일부)이다. 출처는 폐포의 경우를 연습으로 남긴다."
   - ref: habring-convex-optimization
-    loc: "3 subgradients, Lemma 3.9 와 증명 pp.33–34, Lemma 3.10 과 Theorem 3.11, 증명 pp.34–35"
+    loc: "3 subgradients, Lemma 3.9 와 증명, p.34; Lemma 3.10 과 증명, p.34; Theorem 3.11 과 증명, p.35"
     checked: original
     note: "출처의 Theorem 3.11 은 볼록집합의 경계점에서의 진술이고, 닫혀 있다는 가정이 없다. 증명은 내부가 비어 있는지로 경우를 나누고, 비어 있지 않을 때 분리 정리(Theorem 2.9, 출처에 증명이 없다)를 쓴다. (4)의 내부가 볼록이라는 증명은 출처의 Lemma 3.9 의 증명과 같은 계산이다. 출처의 받침 초평면 정리의 증명은 유한차원에서만 한다."
   - ref: habring-convex-optimization
-    loc: "2.1 convex sets, Lemma 2.6 (ii), p.17"
+    loc: "2.1 convex sets, Lemma 2.6 (ii), p.17 (증명을 연습으로 남긴다는 말은 p.18)"
     checked: original
     note: "볼록집합들에 실수를 곱해 더한 집합이 볼록이라는 진술이고 증명은 연습으로 남겼다. (4)의 합과 차가 그 경우이다."
 status: reviewed

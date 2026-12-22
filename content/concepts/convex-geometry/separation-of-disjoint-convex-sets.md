@@ -11,13 +11,13 @@ requires: [set, subset, function, standard-inner-product, norm-in-inner-product-
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "3.1 Separation Theorems and Farkas Lemma, Corollary 3.8 과 증명 pp.28–29, Corollary 3.9 p.29, Theorem 3.15 와 증명 pp.32–33"
+    loc: "3.1 Separation Theorems and Farkas Lemma, 첫 문단 p.23, Corollary 3.8 과 증명 pp.28–29, Corollary 3.9 p.29, Theorem 3.15 와 증명 pp.32–33"
     checked: original
-    note: "출처의 Theorem 3.15 가 (1)이다. 출처는 먼저 한 집합의 내부가 공집합이 아닌 경우를 두 집합의 차 A − B 와 한–바나흐 정리로 보이고(Corollary 3.8), 일반의 경우는 A 의 차원에 대한 내려가는 귀납으로 앞의 경우에 옮긴다. 이 항목은 차의 집합을 같은 방법으로 쓰되, 내부에 대한 가정이 없는 받침 초평면 정리의 (2)를 써서 귀납 없이 마친다. 둘 다 열려 있으면 두 열린 반공간에 하나씩 든다는 Corollary 3.9 는 (2)를 두 집합에 함께 쓴 것이다."
+    note: "출처의 Theorem 3.15 가 (1)이다. 출처는 먼저 한 집합의 내부가 공집합이 아닌 경우를 두 집합의 차 A − B 와 한–바나흐 정리로 보이고(Corollary 3.8), 일반의 경우는 A 의 차원에 대한 내려가는 귀납으로 앞의 경우에 옮긴다. 이 항목은 차의 집합을 같은 방법으로 쓰되, 내부에 대한 가정이 없는 받침 초평면 정리의 (2)를 써서 귀납 없이 마친다. 둘 다 열려 있으면 두 열린 반공간에 하나씩 든다는 Corollary 3.9 는 (2)를 두 집합에 함께 쓴 것이다. 3.1절의 첫 문단은 서로소인 두 볼록집합이 두 열린 반평면에 하나씩 들지 않을 수 있지만, 둘 다 열려 있거나 분리의 뜻을 약하게 하면 결론이 성립한다고 적는다. 예시 '두 열린 원판'은 둘 다 열려 있는 경우이다."
   - ref: habring-convex-optimization
-    loc: "2.1 convex sets, Theorem 2.9, p.19"
+    loc: "2.1 convex sets, Theorem 2.9 와 Figure 2.3, p.19"
     checked: original
-    note: "출처는 한 집합이 열려 있을 때 두 집합의 점의 내적 값 사이에 엄격한 부등식이 성립한다고 진술하고 증명은 적지 않는다. (2)는 엄격한 부등식을 β 와의 비교로 진술한다."
+    note: "출처는 한 집합이 열려 있을 때 두 집합의 점의 내적 값 사이에 엄격한 부등식이 성립한다고 진술하고 증명은 적지 않는다. (2)는 엄격한 부등식을 β 와의 비교로 진술한다. Figure 2.3 은 볼록이 아니면 분리가 안 될 수 있다는 그림이고, 반례 '하나가 볼록이 아닐 때'가 그런 경우이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

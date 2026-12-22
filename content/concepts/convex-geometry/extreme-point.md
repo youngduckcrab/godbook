@@ -18,7 +18,7 @@ sources:
     checked: original
     note: "출처는 직선의 콤팩트이고 한 점이 아닌 구간에 극점이 두 개, 곧 두 끝점이 있다고 적는다. (6)은 ℝ 의 볼록집합 전체에 대한 진술이다. Theorem 2.5 의 증명은 A 의 받침 초평면 H 에 대하여 A ∩ H 의 극점 전체가 A 의 극점 전체와 H 의 교집합이라는 것을 'easily verified' 라고 적는다. (4)의 (ii)가 그 내용이다."
   - ref: mathlib4-convexity
-    loc: "Analysis/Convex/KreinMilman.lean:24–26, 95–106"
+    loc: "Analysis/Convex/KreinMilman.lean:24–26, 93–106"
     checked: original
     note: "출처는 선형함수가 가장 큰 값을 갖는 점들의 집합을 exposed subset 이라 부르고, 그 극점이 원래 집합의 극점이라는 것을 다른 파일의 정리로 인용해 쓴다. (4)의 (ii)와 같은 내용이다."
 status: reviewed

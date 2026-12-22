@@ -11,13 +11,13 @@ requires: [set, subset, function, standard-inner-product, norm-in-inner-product-
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "3.1 Separation Theorems and Farkas Lemma, Corollary 3.9 뒤의 주의와 Corollary 3.10, 증명의 개요, pp.29–30"
+    loc: "3.1 Separation Theorems and Farkas Lemma, 첫 문단, p.23; Corollary 3.9 뒤의 주의와 Corollary 3.10, 증명의 개요, pp.29–30"
     checked: original
-    note: "출처는 (1)과 (2)의 경우를 Corollary 3.10 으로 진술하고 증명의 개요를 적는다. 두 집합 사이의 거리를 주는 두 점이 있다는 것까지는 이 항목과 같고, 그 뒤 출처는 두 집합을 거리의 절반보다 작은 ε 만큼 부풀린 열린 볼록집합을 분리한다. 이 항목은 두 점을 잇는 벡터가 분리한다는 것을 가장 가까운 점의 판정으로 보인다. 출처는 닫힌 볼록집합에서는 엄격한 분리가 안 될 수 있다고 주의하고 예는 들지 않는다. (3)이 그 예이다."
+    note: "출처는 (1)과 (2)의 경우를 Corollary 3.10 으로 진술하고 증명의 개요를 적는다. 두 집합 사이의 거리를 주는 두 점이 있다는 것까지는 이 항목과 같고, 그 뒤 출처는 두 집합을 거리의 절반보다 작은 ε 만큼 부풀린 열린 볼록집합을 분리한다. 이 항목은 두 점을 잇는 벡터가 분리한다는 것을 가장 가까운 점의 판정으로 보인다. 출처는 닫힌 볼록집합에서는 엄격한 분리가 안 될 수 있다고 주의하고 예는 들지 않는다. (3)이 그 예이다. 3.1절의 첫 문단은 서로소인 두 볼록집합이 두 열린 반평면에 하나씩 들지 않을 수 있고, 둘 다 닫혀 있고 유계가 아닐 때 그런 일이 있다고 하며 예는 '(find an example)' 로 독자에게 맡긴다."
   - ref: habring-convex-optimization
     loc: "2.1 convex sets, Theorem 2.9, p.19"
     checked: original
-    note: "출처는 둘 다 닫혀 있고 하나가 콤팩트이면 두 집합의 내적 값 사이에 양수 ε 만큼의 간격이 있게 분리된다고 진술하고 증명은 적지 않는다. 이 간격이 이 사이트의 엄격한 분리의 뜻이다. Figure 2.3 은 볼록이 아니면 분리가 안 될 수 있다는 그림이다."
+    note: "출처는 둘 다 닫혀 있고 하나가 콤팩트이면 두 집합의 내적 값 사이에 양수 ε 만큼의 간격이 있게 분리된다고 진술하고 증명은 적지 않는다. 이 간격이 이 사이트의 엄격한 분리의 뜻이다. Figure 2.3 은 볼록이 아니면 분리가 안 될 수 있다는 그림이다. 반례 '볼록이 아닌 콤팩트 집합'이 같은 현상을 직선 위의 두 점과 가운데 점으로 보인다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

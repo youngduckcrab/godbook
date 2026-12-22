@@ -11,9 +11,9 @@ requires: [set, subset, function, standard-inner-product, norm-in-inner-product-
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "3.1 Separation Theorems and Farkas Lemma, Corollary 3.10 과 증명의 개요, p.30"
+    loc: "3.1 Separation Theorems and Farkas Lemma, Corollary 3.10 과 증명의 개요, p.30; Lemma 3.11 의 증명, p.31"
     checked: original
-    note: "출처의 Corollary 3.10 은 서로소인 두 닫힌 볼록집합 가운데 하나가 콤팩트이면 엄격하게 분리된다는 것이고, 이 항목은 콤팩트 집합이 한 점인 경우이다. 출처의 'strictly' 는 두 열린 반공간에 하나씩 든다는 뜻이다. 출처의 증명은 두 집합을 조금 부풀려 열린 볼록집합의 분리로 옮긴다. 이 항목은 가장 가까운 점의 판정에서 바로 얻는다."
+    note: "출처의 Corollary 3.10 은 서로소인 두 닫힌 볼록집합 가운데 하나가 콤팩트이면 엄격하게 분리된다는 것이고, 이 항목은 콤팩트 집합이 한 점인 경우이다. 출처의 'strictly' 는 두 열린 반공간에 하나씩 든다는 뜻이다. 출처의 증명은 두 집합을 조금 부풀려 열린 볼록집합의 분리로 옮긴다. 이 항목은 가장 가까운 점의 판정에서 바로 얻는다. Lemma 3.11 의 증명은 유한 개의 점의 볼록 껍질과 그 밖의 한 점에 Corollary 3.10 을 쓴다. 이 항목의 (1)에서 닫힌 볼록집합이 그런 볼록 껍질인 경우이다."
   - ref: kager-farkas-closed-cones
     loc: "Proof of Farkas' lemma, p.2"
     checked: original

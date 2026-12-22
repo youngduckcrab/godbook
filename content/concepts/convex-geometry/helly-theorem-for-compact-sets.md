@@ -11,7 +11,7 @@ requires: [set, subset, set-operations, function, image-and-preimage, family-of-
 proof: full
 sources:
   - ref: mathlib4-convexity
-    loc: "Convex/Radon.lean:21–23 (머리말), 185–210 (helly_theorem_compact'), 212–217 (helly_theorem_compact), 236–240 (helly_theorem_set_compact'), 257–262 (helly_theorem_set_compact)"
+    loc: "Convex/Radon.lean:21–23 (머리말), 185–210 (helly_theorem_compact'), 212–221 (helly_theorem_compact), 236–244 (helly_theorem_set_compact'), 257–267 (helly_theorem_set_compact)"
     checked: original
     note: "출처는 유한차원 공간의 콤팩트 볼록집합들의 가족이나 집합에 대하여, 무한 개여도 d + 1 개마다 만나면 전체가 만난다고 진술하고, 유한 개의 경우를 모든 유한 부분가족에 쓴 뒤 콤팩트 집합의 유한 교집합 성질로 마친다. 이 항목의 증명도 유한 개로 줄이는 같은 길이고, 여집합의 덮개로 적었다. 출처의 네 정리는 집합이 모두 콤팩트라고 가정한다. 이 항목의 (1)은 모두 닫혀 있고 하나만 콤팩트이면 된다는 꼴이고, (2)가 출처의 꼴이다. 머리말은 콤팩트라는 가정이 없으면 무한 개에서 거짓이 되는 예로 Set.Ioo 0 (1 / n) 을 든다. 반례 '0 으로 줄어드는 열린구간'이 그 예이다."
 status: reviewed

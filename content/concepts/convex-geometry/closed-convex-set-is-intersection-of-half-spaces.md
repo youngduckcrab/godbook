@@ -11,9 +11,9 @@ requires: [set, subset, function, standard-inner-product, norm-in-inner-product-
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "3.2 Supporting Hyperplanes and Minkowski's Proposition, Proposition 3.19 와 증명, p.35"
+    loc: "3.2 Supporting Hyperplanes and Minkowski's Proposition, Proposition 3.19 와 증명, p.35; 4.1 Polyhedra, H-Polytopes and V-Polytopes, 첫 문단들과 Definition 4.1, p.41"
     checked: original
-    note: "출처는 공집합이 아닌 닫힌 볼록집합이 그것을 품는 닫힌 반공간 전체의 교집합이라고 진술하고, 교집합의 점 가운데 집합 밖의 점을 분리해 모순을 얻는다. (1)의 증명도 같은 분리를 쓴다. (1)은 공집합과 ℝⁿ 도 넣어 진술한다."
+    note: "출처는 공집합이 아닌 닫힌 볼록집합이 그것을 품는 닫힌 반공간 전체의 교집합이라고 진술하고, 교집합의 점 가운데 집합 밖의 점을 분리해 모순을 얻는다. (1)의 증명도 같은 분리를 쓴다. (1)은 공집합과 ℝⁿ 도 넣어 진술한다. 4.1절은 닫힌 반공간 유한 개의 교집합을 H-polyhedron 이라 한다. 확인 질문 '반공간이 유한 개로 충분한가'는 닫힌 원판이 그런 집합이 아니라는 것을 보인다. 출처는 유한 개의 점의 볼록 껍질이 닫힌 반공간 유한 개의 교집합이라는 것도 적고, 확인 질문 '볼록집합이 아닌 집합을 깎으면'의 삼각형이 그 예이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

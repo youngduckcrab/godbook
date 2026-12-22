@@ -11,9 +11,9 @@ requires: [set, subset, function, finite-set, number-of-elements-is-unique, orde
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "2.4 Radon's and Helly's Theorems and Centerpoints, Theorem 2.7 의 증명 뒤 문단, p.20; 2.1 Convex Sets, Lemma 2.1 뒤의 마지막 문단, p.12"
+    loc: "2.4 Radon's and Helly's Theorems and Centerpoints, Theorem 2.7 의 증명 뒤 문단, p.20; 2.1 Convex Sets, Lemma 2.1 뒤의 마지막 문단, p.12; 2.2 Carathéodory's Theorem, Theorem 2.2 의 증명 뒤 문단, p.14; 4.1 Polyhedra, H-Polytopes and V-Polytopes, 표준 n-cube 를 정하는 문단, pp.45–46"
     checked: original
-    note: "출처는 헬리의 정리의 'amusing corollary' 로, 평면의 평행한 선분 n ≥ 4 개에서 어느 세 개도 한 직선과 만나면 모든 선분이 한 직선과 만난다고 적고 증명은 적지 않는다. (3)의 (i)이 같은 내용을 세로 선분과 세로가 아닌 직선으로 적은 것이고, 직선을 기울기와 절편의 점으로 바꾸어 헬리의 정리를 쓰는 증명을 붙였다. 선분이 꼭 세 개이면 가정이 곧 결론이므로 세 개 이상으로 진술한다. 출처의 2.1절은 평면의 볼록 껍질이 S 의 점을 꼭짓점으로 하는 삼각형들의 합집합이라고 적고, (2)의 (ii)는 정사각형에서 그 삼각형을 두 개로 적은 것이다."
+    note: "출처는 헬리의 정리의 'amusing corollary' 로, 평면의 평행한 선분 n ≥ 4 개에서 어느 세 개도 한 직선과 만나면 모든 선분이 한 직선과 만난다고 적고 증명은 적지 않는다. (3)의 (i)이 같은 내용을 세로 선분과 세로가 아닌 직선으로 적은 것이고, 직선을 기울기와 절편의 점으로 바꾸어 헬리의 정리를 쓰는 증명을 붙였다. 선분이 꼭 세 개이면 가정이 곧 결론이므로 세 개 이상으로 진술한다. 출처의 2.1절은 평면의 볼록 껍질이 S 의 점을 꼭짓점으로 하는 삼각형들의 합집합이라고 적고, (2)의 (ii)는 정사각형에서 그 삼각형을 두 개로 적은 것이다. 삼각형들의 합집합이라는 말은 p.14 에도 있다. 4.1절은 성분의 절댓값이 모두 1 이하인 점의 집합을 표준 n-cube 라 하고 유한 개의 점의 볼록 껍질(V-polytope)이라고 적는다. (2)의 (i)은 성분이 0 과 1 사이인 정사각형에서 그 네 점을 밝힌 것이다."
   - ref: lebl-basic-analysis-2
     loc: "8.1.4 Convexity, Example 8.1.24, p.18; Exercise 8.1.14, p.19"
     checked: original

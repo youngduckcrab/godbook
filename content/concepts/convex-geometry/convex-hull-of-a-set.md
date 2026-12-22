@@ -10,17 +10,17 @@ summary: 벡터공간의 부분집합 S 의 볼록 껍질은 S 의 유한 개의
 requires: [set, subset, set-operations, function, image-and-preimage, family-of-sets, finite-set, number-of-elements-is-unique, adding-or-removing-an-element, image-of-finite-set, disjoint-union-count, mathematical-induction, real-number-arithmetic, order-properties-of-reals, vector-space, vector-space-over-a-field, vector-space-basic-properties, real-function-space, standard-basis, linear-map, sum-over-a-finite-set, sum-over-a-finite-set-in-an-abelian-group, convex-set, geometric-simplex, archimedean-property]
 sources:
   - ref: gallier-convex-sets
-    loc: "2.1 Convex Sets, conv(S) 를 정하는 문단(Lemma 2.1 의 앞), Lemma 2.1 과 증명, pp.11–12"
+    loc: "2.1 Convex Sets, conv(S) 를 정하는 문단(Lemma 2.1 의 앞), Lemma 2.1 과 증명, pp.11–12; Lemma 2.1 뒤의 첫 문단, p.12; 3.1 Separation Theorems and Farkas Lemma, Proposition 3.4 뒤의 문단, p.25"
     checked: original
-    note: "출처는 아핀공간 E 의 부분집합 S 의 볼록 껍질 C(S), conv(S) 를 S 를 품는 볼록집합 전체의 교집합으로 정하고, Lemma 2.1 에서 점의 가족 (a_i) 의 볼록 결합 Σ λ_i a_i 전체가 그 볼록 껍질이라고 진술한다. 증명은 볼록 결합을 두 점씩의 볼록 결합으로 귀납해 얻을 수 있다는 것과 볼록 결합 전체가 볼록 결합에 닫혀 있다는 것을 말로 적는다. 가족이 비면 계수의 합이 1 이라는 조건 때문에 볼록 결합 전체가 공집합이라는 것도 적는다. 이 항목은 순서를 바꾸어 볼록 결합 전체를 정의로 삼고, 교집합과 같다는 것을 (2)의 (iii)에 두었다. 가족이 아니라 유한 부분집합의 볼록 결합으로 정의하고, 출처의 가족 꼴은 (3)이다. 아핀공간 대신 실수 벡터공간에서 진술한다."
+    note: "출처는 아핀공간 E 의 부분집합 S 의 볼록 껍질 C(S), conv(S) 를 S 를 품는 볼록집합 전체의 교집합으로 정하고, Lemma 2.1 에서 점의 가족 (a_i) 의 볼록 결합 Σ λ_i a_i 전체가 그 볼록 껍질이라고 진술한다. 증명은 볼록 결합을 두 점씩의 볼록 결합으로 귀납해 얻을 수 있다는 것과 볼록 결합 전체가 볼록 결합에 닫혀 있다는 것을 말로 적는다. 가족이 비면 계수의 합이 1 이라는 조건 때문에 볼록 결합 전체가 공집합이라는 것도 적는다. 이 항목은 순서를 바꾸어 볼록 결합 전체를 정의로 삼고, 교집합과 같다는 것을 (2)의 (iii)에 두었다. 가족이 아니라 유한 부분집합의 볼록 결합으로 정의하고, 출처의 가족 꼴은 (3)이다. 아핀공간 대신 실수 벡터공간에서 진술한다. 아핀 부분공간이 볼록이라는 것은 Lemma 2.1 뒤에 적혀 있고, 확인 질문 '부분공간의 볼록 껍질'이 쓰는 사실이다. 볼록성이 아핀사상의 상과 역상에서 보존된다는 것은 3.1절에 증명 없이 적혀 있고, (4)의 선형사상과 평행이동이 그 경우이다."
   - ref: habring-convex-optimization
-    loc: "2 convexity, Definition 2.3, Lemma 2.4 와 증명, p.16"
+    loc: "2.1 convex sets, Lemma 2.2, p.15; Definition 2.3, Lemma 2.4 와 증명, p.16; Example 2.5, pp.16–17; Lemma 2.6 (iv), p.18"
     checked: original
-    note: "출처는 벡터공간 V 의 부분집합 C 의 볼록 껍질을 C 를 품는 볼록집합 전체의 교집합으로 정의하고(Definition 2.3), 자연수 n 과 C 의 점 x_1, …, x_n, 합이 1 인 0 이상의 계수로 만든 Σ λ_i x_i 전체와 같다는 것을 Lemma 2.4 로 증명한다. 증명은 양쪽 포함을 보이며, 볼록집합이 유한 개의 볼록 결합에 닫혀 있다는 것은 따로 증명하지 않고 쓴다. (2)의 (ii)의 증명이 그 부분을 귀납으로 보인다. 출처의 점 x_i 는 겹쳐도 되므로 출처의 꼴은 이 항목의 (3)에 가깝다."
+    note: "출처는 벡터공간 V 의 부분집합 C 의 볼록 껍질을 C 를 품는 볼록집합 전체의 교집합으로 정의하고(Definition 2.3), 자연수 n 과 C 의 점 x_1, …, x_n, 합이 1 인 0 이상의 계수로 만든 Σ λ_i x_i 전체와 같다는 것을 Lemma 2.4 로 증명한다. 증명은 양쪽 포함을 보이며, 볼록집합이 유한 개의 볼록 결합에 닫혀 있다는 사실을 쓴다. 출처는 그 사실을 Lemma 2.2 로 진술하고 증명은 연습으로 남긴다. (2)의 (ii)의 증명이 그 부분을 귀납으로 보인다. 출처의 점 x_i 는 겹쳐도 되므로 출처의 꼴은 이 항목의 (3)에 가깝다. 선형사상의 상과 역상이 볼록이라는 Lemma 2.6 (iv)는 (4)와 이어지고 증명은 연습으로 남겨져 있다. Example 2.5 는 벡터공간과 아핀 부분공간을 볼록집합의 예로 들고, 확인 질문 '부분공간의 볼록 껍질'이 같은 대상을 다룬다."
   - ref: lebl-basic-analysis-2
-    loc: "8.1.4 Convexity, Proposition 8.1.23 뒤 문단, p.17; Example 8.1.24, Proposition 8.1.25, p.18; Exercise 8.1.14, p.19"
+    loc: "8.1.4 Convexity, Example 8.1.21 과 Proposition 8.1.23 뒤 문단, p.17; Example 8.1.24, Proposition 8.1.25, p.18; Exercise 8.1.14, p.19"
     checked: original
-    note: "출처는 벡터공간의 부분집합 S 의 convex hull co(S) 를 S 를 품는 볼록집합 전체의 교집합으로 정의하고 S 를 품는 가장 작은 볼록집합이라고 적는다. (2)의 (iii)이 그 정의와 이 항목의 정의가 같은 집합을 준다는 것이다. Example 8.1.24 는 ℝ 에서 {0, 1} 의 볼록 껍질이 [0, 1] 임을 보이고, (1)의 (ii)는 같은 내용을 벡터공간의 두 점에서 진술한다. Proposition 8.1.25 는 선형사상이 볼록집합을 볼록집합으로 보낸다는 것이고 (4)의 증명이 쓰는 사실이다. Exercise 8.1.14 는 ℝ² 의 세 점의 볼록 껍질을 구하는 문제이고, 예시 '세 점에서 두 점의 볼록 결합만 모은 집합'도 ℝ² 의 세 점의 볼록 껍질을 다룬다."
+    note: "출처는 벡터공간의 부분집합 S 의 convex hull co(S) 를 S 를 품는 볼록집합 전체의 교집합으로 정의하고 S 를 품는 가장 작은 볼록집합이라고 적는다. (2)의 (iii)이 그 정의와 이 항목의 정의가 같은 집합을 준다는 것이다. Example 8.1.24 는 ℝ 에서 {0, 1} 의 볼록 껍질이 [0, 1] 임을 보이고, (1)의 (ii)는 같은 내용을 벡터공간의 두 점에서 진술한다. Proposition 8.1.25 는 선형사상이 볼록집합을 볼록집합으로 보낸다는 것이고 (4)의 증명이 쓰는 사실이다. Exercise 8.1.14 는 ℝ² 의 세 점의 볼록 껍질을 구하는 문제이고, 예시 '세 점에서 두 점의 볼록 결합만 모은 집합'도 ℝ² 의 세 점의 볼록 껍질을 다룬다. Example 8.1.21 은 부분공간이 볼록이라는 것이고, 확인 질문 '부분공간의 볼록 껍질'이 쓰는 사실이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

@@ -11,9 +11,9 @@ requires: [set-operations, finite-set, order-properties-of-reals, maximum-of-fin
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "2.3 Vertices, Extremal Points and Krein and Milman's Theorem, Definition 2.4 뒤의 문단, p.16, Figure 2.2, p.17"
+    loc: "2.3 Vertices, Extremal Points and Krein and Milman's Theorem, Definition 2.4 뒤의 문단, p.16, Figure 2.2, p.17; 4.1 Polyhedra, H-Polytopes and V-Polytopes, 표준 n-cube 를 정하는 문단, pp.45–46"
     checked: original
-    note: "출처는 전체 공간의 차원이 3 이상이면 콤팩트 볼록집합의 극점 전체의 집합이 닫혀 있지 않을 수 있다고 적고 예는 들지 않는다. (3)이 그런 집합의 예이고 증명은 이 사이트가 썼다. 출처의 Figure 2.2 는 포물선의 호와 선분으로 둘러싸인 집합에서 호의 점이 모두 극점이라는 그림이다. (2)의 닫힌 공처럼 극점이 무한히 많은 예이다."
+    note: "출처는 전체 공간의 차원이 3 이상이면 콤팩트 볼록집합의 극점 전체의 집합이 닫혀 있지 않을 수 있다고 적고 예는 들지 않는다. (3)이 그런 집합의 예이고 증명은 이 사이트가 썼다. 출처의 Figure 2.2 는 포물선의 호와 선분으로 둘러싸인 집합에서 호의 점이 모두 극점이라는 그림이다. (2)의 닫힌 공처럼 극점이 무한히 많은 예이다. 구간의 극점이 두 끝점이라는 것도 p.16 에 있고, 확인 질문 '직선 위의 반공간'은 끝점이 하나인 경우이다. 4.1절의 표준 n-cube 는 성분의 절댓값이 모두 1 이하인 점의 집합이고, (1)의 상자와 같은 종류의 집합이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

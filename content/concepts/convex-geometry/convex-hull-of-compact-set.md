@@ -11,9 +11,9 @@ requires: [set, subset, function, image-and-preimage, finite-set, image-of-finit
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "3.1 Separation Theorems and Farkas Lemma, Corollary 3.2 뒤의 주의 문단, p.25"
+    loc: "3.1 Separation Theorems and Farkas Lemma, Corollary 3.2 뒤의 주의 문단, p.25; Lemma 3.11 의 증명, p.31"
     checked: original
-    note: "출처는 닫힌집합의 볼록 껍질이 닫혀 있지 않을 수 있다고 하고 예는 '(Find a counter-example.)' 라는 말로 독자에게 맡긴다. 콤팩트 집합의 볼록 껍질이 콤팩트라는 것은 'it can be shown that' 이라고만 적고 증명하지 않는다. 이 항목은 콤팩트의 경우를 카라테오도리의 정리로 증명하고, 닫히지 않는 예를 (3)에 식으로 든다."
+    note: "출처는 닫힌집합의 볼록 껍질이 닫혀 있지 않을 수 있다고 하고 예는 '(Find a counter-example.)' 라는 말로 독자에게 맡긴다. 콤팩트 집합의 볼록 껍질이 콤팩트라는 것은 'it can be shown that' 이라고만 적고 증명하지 않는다. 이 항목은 콤팩트의 경우를 카라테오도리의 정리로 증명하고, 닫히지 않는 예를 (3)에 식으로 든다. Lemma 3.11 의 증명은 유한 개의 점의 볼록 껍질이 'obviously closed' 라고만 적는다. 유한집합은 콤팩트이므로 (1)이 그 경우를 포함한다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

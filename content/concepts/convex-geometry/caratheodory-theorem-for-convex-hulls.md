@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "2.2 Carathéodory's Theorem, Theorem 2.2 와 증명, pp.12–14; 2.1 Convex Sets, Lemma 2.1 뒤의 마지막 문단, p.12"
+    loc: "2.2 Carathéodory's Theorem, Theorem 2.2 와 증명, pp.13–14, 증명 뒤의 문단, p.14; 2.1 Convex Sets, Lemma 2.1 뒤의 마지막 문단, p.12"
     checked: original
-    note: "출처는 차원이 m 인 아핀공간의 비어 있지 않은 점의 가족 S 의 볼록 껍질이 S 의 점 m + 1 개의 가족의 볼록 결합 전체와 같다고 진술한다. 증명은 점의 개수 q 가 가장 적은 표현에서 q ≥ m + 2 라 하고 아핀 종속의 계수 μ 로 계수를 λ + tμ 로 움직여, 어느 계수가 처음 0 이 되는 t = α 에서 점을 하나 줄이는 귀류이다. 이 항목의 (2)의 증명은 같은 논법을 유한집합 A 와 τ = min t(a)/c(a) 로 적은 것이다. 출처는 가족을 쓰므로 점의 개수를 꼭 m + 1 개로 적고, 이 항목은 집합을 쓰므로 n + 1 개 이하로 적는다. 출처의 2.1절은 평면에서 볼록 껍질이 S 의 점을 꼭짓점으로 하는 삼각형들의 합집합이라는 예를 들고, 직관의 첫 문단이 같은 그림을 쓴다. 고른 점들이 기하적으로 독립이라는 것은 출처의 진술에 없고 mathlib 의 진술에 있다."
+    note: "출처는 차원이 m 인 아핀공간의 비어 있지 않은 점의 가족 S 의 볼록 껍질이 S 의 점 m + 1 개의 가족의 볼록 결합 전체와 같다고 진술한다. 증명은 점의 개수 q 가 가장 적은 표현에서 q ≥ m + 2 라 하고 아핀 종속의 계수 μ 로 계수를 λ + tμ 로 움직여, 어느 계수가 처음 0 이 되는 t = α 에서 점을 하나 줄이는 귀류이다. 이 항목의 (2)의 증명은 같은 논법을 유한집합 A 와 τ = min t(a)/c(a) 로 적은 것이다. 출처는 가족을 쓰므로 점의 개수를 꼭 m + 1 개로 적고, 이 항목은 집합을 쓰므로 n + 1 개 이하로 적는다. 출처의 2.1절은 평면에서 볼록 껍질이 S 의 점을 꼭짓점으로 하는 삼각형들의 합집합이라는 예를 들고, 직관의 첫 문단이 같은 그림을 쓴다. 고른 점들이 기하적으로 독립이라는 것은 출처의 진술에 없고 mathlib 의 진술에 있다. 증명 뒤의 문단은 평면에서는 삼각형들, 3차원 아핀공간에서는 사면체들의 합집합이라고 적는다. 확인 질문 'ℝ³ 에서 필요한 점의 개수'의 4 개가 사면체의 꼭짓점의 개수이다."
   - ref: mathlib4-convexity
-    loc: "Convex/Caratheodory.lean:10–35 (머리말), 50–52 (mem_convexHull_erase), 104–105 (convexHull_eq_union), 121–122 (eq_pos_convex_span_of_mem_convexHull)"
+    loc: "Convex/Caratheodory.lean:10–37 (머리말), 50–98 (mem_convexHull_erase), 104–106 (convexHull_eq_union), 121–125 (eq_pos_convex_span_of_mem_convexHull)"
     checked: original
-    note: "출처의 convexHull_eq_union 은 순서체 위의 벡터공간에서 집합 s 의 볼록 껍질이 s 의 아핀 독립인 유한 부분집합들의 볼록 껍질의 합집합이라고 진술하고, 머리말은 유한차원에서는 (d + 1) 개의 점으로 된다고 적는다. mem_convexHull_erase 는 아핀 독립이 아닌 유한집합의 볼록 껍질의 점은 어떤 원소 하나를 뺀 집합의 볼록 껍질에도 든다는 것으로, 이 항목의 (2)의 증명에서 점 하나를 빼는 단계와 같은 내용이다. 출처의 eq_pos_convex_span_of_mem_convexHull 은 계수를 모두 양수로 잡을 수 있다는 꼴이다."
+    note: "출처의 convexHull_eq_union 은 순서체 위의 벡터공간에서 집합 s 의 볼록 껍질이 s 의 아핀 독립인 유한 부분집합들의 볼록 껍질의 합집합이라고 진술하고, 머리말은 유한차원에서는 (d + 1) 개의 점으로 된다고 적는다. mem_convexHull_erase 는 아핀 독립이 아닌 유한집합의 볼록 껍질의 점은 어떤 원소 하나를 뺀 집합의 볼록 껍질에도 든다는 것으로, 이 항목의 (2)의 증명에서 점 하나를 빼는 단계와 같은 내용이다. 출처의 eq_pos_convex_span_of_mem_convexHull 은 계수를 모두 양수로 잡을 수 있다는 꼴이다. 그 증명도 아핀 종속의 계수 g 가 양수인 점들 가운데 비 f/g 가 가장 작은 점을 골라 계수를 옮기고, 이 항목의 τ 가 그 가장 작은 비이다. 머리말은 고른 아핀 독립인 가족이 점 x 에 따라 달라진다고 적고, 반례 '점마다 다른 세 점이 필요한 정사각형'이 같은 점을 다룬다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

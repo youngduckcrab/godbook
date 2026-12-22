@@ -13,7 +13,7 @@ sources:
   - ref: habring-convex-optimization
     loc: "4 projected subgradient descent, Theorem 4.1 과 증명 pp.38–39, Lemma 4.2 와 증명 pp.39–40, Proposition 4.3 과 증명 p.40"
     checked: original
-    note: "출처는 가장 가까운 점을 proj_C(x) 로 쓰고 (1)의 존재와 유일성을 Theorem 4.1 로, (2)의 한 방향을 Lemma 4.2 로, (3)의 립시츠 부등식을 Proposition 4.3 으로 진술한다. Theorem 4.1 은 가정에 내적공간이라고만 적고, 증명은 유계인 수열의 수렴하는 부분수열을 쓴다. 이 항목은 ℝⁿ 에서만 진술하고, 존재는 콤팩트 집합 위의 최솟값으로, 유일성은 평행사변형 법칙으로 증명한다. (2)의 증명에서 출처는 t 를 0 으로 보내는 극한을 쓰고, 이 항목은 t 를 식으로 잡는다. 부분공간에서 x − proj_C(x) 가 부분공간과 직교한다는 것은 Lemma 4.2 의 뒷부분이고 출처는 연습으로 남긴다."
+    note: "출처는 가장 가까운 점을 proj_C(x) 로 쓰고 (1)의 존재와 유일성을 Theorem 4.1 로, (2)의 한 방향을 Lemma 4.2 로, (3)의 립시츠 부등식을 Proposition 4.3 으로 진술한다. Theorem 4.1 은 가정에 내적공간이라고만 적고, 증명은 유계인 수열의 수렴하는 부분수열을 쓴다. 이 항목은 ℝⁿ 에서만 진술하고, 존재는 콤팩트 집합 위의 최솟값으로, 유일성은 평행사변형 법칙으로 증명한다. (2)의 증명에서 출처는 t 를 0 으로 보내는 극한을 쓰고, 이 항목은 t 를 식으로 잡는다. 부분공간에서 x − proj_C(x) 가 부분공간과 직교한다는 것은 Lemma 4.2 의 뒷부분이고 출처는 연습으로 남긴다. 유일성의 증명은 출처도 두 점의 중점을 쓰고, 평행사변형 법칙 대신 영의 부등식(Young's inequality)으로 어림한 뒤 등호가 되는 경우를 따진다."
   - ref: kager-farkas-closed-cones
     loc: "Remark 1, p.2"
     checked: original

@@ -11,11 +11,11 @@ requires: [cauchy-schwarz-inequality, set-operations, finite-set, image-of-finit
 proof: full
 sources:
   - ref: mathlib4-convexity
-    loc: "Analysis/Convex/KreinMilman.lean:95–106"
+    loc: "Analysis/Convex/KreinMilman.lean:62–78, 93–106"
     checked: original
-    note: "출처는 크레인–밀만 정리의 증명 안에서, 콤팩트 볼록집합 위의 연속 선형함수가 가장 큰 값을 갖는 점들의 집합이 공집합이 아닌 콤팩트 집합이고 그 집합의 극점이 원래 집합의 극점이라는 것을 써서 그 값을 갖는 극점을 얻는다. (3)의 (i)이 같은 논법이다."
+    note: "출처는 크레인–밀만 정리의 증명 안에서, 콤팩트 볼록집합 위의 연속 선형함수가 가장 큰 값을 갖는 점들의 집합이 공집합이 아닌 콤팩트 집합이고 그 집합의 극점이 원래 집합의 극점이라는 것을 써서 그 값을 갖는 극점을 얻는다. (3)의 (i)이 같은 논법이다. 극점이 있다는 보조정리의 증명(62–78)도 선형함수가 가장 큰 값을 갖는 점들의 집합으로 줄이는 논법을 쓴다."
   - ref: gallier-convex-sets
-    loc: "2.3 Vertices, Extremal Points and Krein and Milman's Theorem, Theorem 2.5 의 증명, p.17"
+    loc: "2.3 Vertices, Extremal Points and Krein and Milman's Theorem, Theorem 2.5 의 증명, pp.17–18"
     checked: original
     note: "출처는 받침 초평면 H 에 대하여 A ∩ H 의 극점 전체의 볼록 껍질이 A ∩ H 이고 그 극점이 A 의 극점이라는 것을 크레인–밀만 정리의 증명의 한 단계로 쓴다. (3)의 (ii)는 그 내용을 선형함수가 최댓값을 갖는 점들에 대한 말로 적은 것이다."
 status: reviewed

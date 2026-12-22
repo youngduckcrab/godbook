@@ -11,9 +11,9 @@ requires: [set, subset, function, standard-inner-product, norm-in-inner-product-
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "2.3 Vertices, Extremal Points and Krein and Milman's Theorem, Definition 2.2 뒤의 문단 p.15, Definition 2.3 과 뒤의 문단 p.16"
+    loc: "2.3 Vertices, Extremal Points and Krein and Milman's Theorem, Definition 2.2 뒤의 문단 p.15, Figure 2.1, Definition 2.3 과 뒤의 문단 p.16; 3.1 Separation Theorems and Farkas Lemma, 첫 문단, p.23"
     checked: original
-    note: "출처는 받침 초평면이 볼록이 아니면 없을 수 있고, 하나가 아닐 수 있다고 적으며, 경계점에서 받침 초평면이 하나뿐이면 그 점을 매끄럽다(smooth)고 하고, 받침 초평면 전체의 교집합이 한 점이면 꼭짓점(vertex)이라 한다. (3)의 모서리는 출처의 뜻으로 꼭짓점이고, (3)의 (ii)의 점과 (4)의 점은 매끄러운 점이다."
+    note: "출처는 받침 초평면이 볼록이 아니면 없을 수 있고, 하나가 아닐 수 있다고 적으며, 경계점에서 받침 초평면이 하나뿐이면 그 점을 매끄럽다(smooth)고 하고, 받침 초평면 전체의 교집합이 한 점이면 꼭짓점(vertex)이라 한다. (3)의 모서리는 출처의 뜻으로 꼭짓점이고, (3)의 (ii)의 점과 (4)의 점은 매끄러운 점이다. Figure 2.1 은 모서리의 점에서 받침 직선이 여럿인 그림이다. 3.1절의 첫 문단은 서로소인 두 볼록집합이 두 열린 반평면에 하나씩 들지 않을 수 있다고 적고, (2)의 두 집합이 그런 쌍이다."
   - ref: habring-convex-optimization
     loc: "2.1 convex sets, Figure 2.3, p.19"
     checked: original
