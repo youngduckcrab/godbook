@@ -1,0 +1,10 @@
+type: paper
+authors: [Nathan Ross]
+title: "Fundamentals of Stein's method"
+edition: arXiv:1109.1880v1
+year: 2011
+url: https://arxiv.org/abs/1109.1880
+arxiv: "1109.1880"
+access: open
+license: arXiv 비독점 배포 허락 (Creative Commons 아님)
+note: "arXiv 에 공개된 해설 논문이다(분류 math.PR, v1 2011-09-09). PDF 는 86쪽이고 인쇄된 쪽 번호가 PDF 쪽 번호와 같다. 2절 Normal Approximation 이 정규 근사의 스타인 방정식과 그 해를, 3절이 어림의 방법들을 다룬다. 부등호를 ⩽ 로 적는다. PDF sha256 78cb3b0b439fea213c638d69d80b629123298b5e673683d2338d4b8da394115b."

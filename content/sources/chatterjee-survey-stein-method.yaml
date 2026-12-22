@@ -1,0 +1,10 @@
+type: paper
+authors: [Sourav Chatterjee]
+title: "A short survey of Stein's method"
+edition: arXiv:1404.1392v1
+year: 2014
+url: https://arxiv.org/abs/1404.1392
+arxiv: "1404.1392"
+access: open
+license: arXiv 비독점 배포 허락 (Creative Commons 아님)
+note: "스타인의 방법에 관한 짧은 개관 논문이다. 1절이 분포수렴의 정의로 시작한다. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 인용만 한다. PDF 25쪽이고 인쇄 쪽 = PDF 쪽. PDF sha256 3ecf05ef194362d7f3b4c36485343cbeed4b77f8e7905c97854bcbfa6bb2325f."

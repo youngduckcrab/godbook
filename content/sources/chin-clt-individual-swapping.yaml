@@ -1,0 +1,10 @@
+type: paper
+authors: [Calvin Wooyoung Chin]
+title: "A Short and Elementary Proof of the Central Limit Theorem by Individual Swapping"
+edition: arXiv:2106.00871v1
+year: 2021
+url: https://arxiv.org/abs/2106.00871
+arxiv: "2106.00871"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "특성함수를 쓰지 않고 합의 항을 하나씩 표준정규확률변수로 바꾸어 중심극한정리를 증명한 짧은 논문이다. 끝에서 린데베르그–펠러 꼴로 고치는 법을 적는다. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 인용만 한다. PDF 6쪽이고 인쇄 쪽 = PDF 쪽. PDF sha256 ab98b8d3950e1f8b39e8c4d5425ef2776d313e938b3c0523f376bde58f1d6a2e."
