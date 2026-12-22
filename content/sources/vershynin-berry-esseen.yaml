@@ -1,0 +1,10 @@
+type: paper
+authors: [Roman Vershynin]
+title: "Two friendly proofs of the Berry-Esseen theorem"
+edition: arXiv:2602.06234v2
+year: 2026
+url: https://arxiv.org/abs/2602.06234
+arxiv: "2602.06234"
+access: open
+license: CC BY 4.0
+note: "arXiv 에 공개된 해설 논문이다(분류 math.PR, v2 2026-07-30). PDF 는 17쪽이고 인쇄된 쪽 번호가 PDF 쪽 번호와 같다. 앞부분은 푸리에 해석으로, Part II(6–11절)는 스타인의 방법으로 베리–에센 정리를 증명한다. PDF 첫 쪽의 제목은 대문자 'TWO FRIENDLY PROOFS OF THE BERRY–ESSEEN THEOREM' 이다. PDF sha256 0acf8847d94c5a17a67c1b15d844ff4f343eb66ce34e444e2c3754daf28e38d2."
