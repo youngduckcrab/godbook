@@ -5,12 +5,11 @@ summary: 볼록 껍질과 카라테오도리·라돈·헬리의 정리, 가장 �
 level: undergrad
 order: 32
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, topology-intro, metric-spaces-and-completeness, riemann-integral, series-and-power-series, multivariable-analysis, multivariable-analysis-2, combinatorics-and-graphs, graph-theory-2, representation-theory-of-finite-groups, simplicial-homology, discrete-probability, markov-chains, set-theory-size-order-choice]
+requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, topology-intro, metric-spaces-and-completeness, riemann-integral, series-and-power-series, lebesgue-integration, multivariable-analysis, multivariable-analysis-2, combinatorics-and-graphs, graph-theory-2, representation-theory-of-finite-groups, simplicial-homology, discrete-probability, markov-chains, set-theory-size-order-choice]
 status: in-progress
 planned_units:
   - 가장 가까운 점과 분리 정리
   - 극점과 크레인–밀만 정리
-  - 볼록함수
   - 일차부등식계와 파르카스 보조정리
   - 선형계획법의 쌍대성
   - 다면체의 극점과 심플렉스 방법
