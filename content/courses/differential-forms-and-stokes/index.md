@@ -5,7 +5,7 @@ summary: 교대형식과 쐐기곱에서 시작해 ℝⁿ 의 열린집합 위�
 level: undergrad
 order: 40
 track: 해석
-requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, abstract-algebra, topology-intro, group-actions-and-sylow, polynomials-fields-and-galois, riemann-integral, metric-spaces-and-completeness, combinatorics-and-graphs, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-geometry-of-curves]
+requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, abstract-algebra, topology-intro, group-actions-and-sylow, polynomials-fields-and-galois, riemann-integral, metric-spaces-and-completeness, combinatorics-and-graphs, multivariable-analysis, multivariable-analysis-2, complex-numbers, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces]
 status: in-progress
 planned_units:
   - 미분형식과 외미분

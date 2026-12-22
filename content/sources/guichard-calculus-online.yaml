@@ -1,0 +1,10 @@
+type: book
+authors: [David Guichard]
+title: "Calculus: early transcendentals (온라인 HTML 판), 16장 Vector Calculus"
+edition: "저자의 Whitman College 누리집에 있는 HTML 판 (2026-12-22 에 받음, 판 번호는 확인하지 못함)"
+year: 2026
+publisher: "저자가 Whitman College 에서 공개하는 교재"
+url: https://www.whitman.edu/mathematics/calculus_online/
+access: open
+license: CC BY-NC-SA 4.0 (책 첫 쪽의 허락 문구가 적는 주소)
+note: "저자가 무료로 공개하는 미적분 교재의 웹 판이다. year 는 받은 해이다. 쪽 번호가 없으므로 loc 는 절 번호와 제목, 정리·예·연습문제 번호로 적는다(예: '16.9 The Divergence Theorem, Theorem 16.9.1'). 등록된 출처 guichard-combinatorics-and-graph-theory 와는 다른 책이다. 받은 파일의 sha256: section16.07.html 6f2d61c672203dd6dcb7f80ac95124b51c339086227155dc56920ca7446e50e6, section16.08.html eb147de2ae82033e64384548d1c778741d68288d49a47adfe1756eef5448e944, section16.09.html 2f4d94d878f60bfe2a03433f26710e972b679433041f2a588703523ed904a442."
