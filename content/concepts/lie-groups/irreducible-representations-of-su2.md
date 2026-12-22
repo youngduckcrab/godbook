@@ -11,13 +11,13 @@ requires: [set, function, function-composition, group-homomorphism, complex-fiel
 proof: full
 sources:
   - ref: hall-groups-and-representations
-    loc: "5장 Basic Representation Theory, 3절 Examples of Representations, 3.4 Some Representations of SU(2), (5.1)–(5.5), p.71–72, Proposition 5.7 과 증명, p.72–73; 4절 The Irreducible Representations of su(2), Theorem 5.9, p.76, 증명의 끝, p.79; 8절 Group Versus Lie Algebra Representations, p.88 의 셋째 문단"
+    loc: "5장 Basic Representation Theory, 3절 Examples of Representations, 3.4 Some Representations of SU(2), (5.1)–(5.5), p.71–72, Proposition 5.7 과 증명, p.72–73; 4절 The Irreducible Representations of su(2), Theorem 5.9, p.76, 증명의 끝, p.79; 8절 Group Versus Lie Algebra Representations, p.88 의 셋째 문단, Proposition 5.31 의 증명, p.89–90"
     checked: original
-    note: "공간 V_m 과 Π_m 은 (5.1), (5.2)이고, 역행렬을 쓰는 까닭도 p.71 에 있다. (4)의 H, X, Y 의 식은 p.72 의 H 에 관한 식과 (5.5)이다. 출처는 편미분의 연쇄법칙으로 (5.3)을 얻고, 이 항목은 변수를 고정하고 곱의 미분만 쓴다. 출처는 Π_m 이 연속이라는 것을 따로 적지 않는다. 기약의 증명은 다르다. 출처는 Proposition 5.7 에서 불변 부분공간의 원소에 π_m(X) 를 되풀이하고, 이 항목은 표준 모형과의 동형으로 보인다. p.79 는 u_k = (−1)^k (m!/(m − k)!) z₁^k z₂^{m−k} 를 기저로 잡아 같은 동형을 적는다. (6)의 첫째 문장은 p.71 이, 둘째 문장은 p.88 이 말한다."
+    note: "공간 V_m 과 Π_m 은 (5.1), (5.2)이고, 역행렬을 쓰는 까닭도 p.71 에 있다. (4)의 H, X, Y 의 식은 p.72 의 H 에 관한 식과 (5.5)이다. 출처는 편미분의 연쇄법칙으로 (5.3)을 얻고, 이 항목은 변수를 고정하고 곱의 미분만 쓴다. 출처는 Π_m 이 연속이라는 것을 따로 적지 않는다. 기약의 증명은 다르다. 출처는 Proposition 5.7 에서 불변 부분공간의 원소에 π_m(X) 를 되풀이하고, 이 항목은 표준 모형과의 동형으로 보인다. p.79 는 u_k = (−1)^k (m!/(m − k)!) z₁^k z₂^{m−k} 를 기저로 잡아 같은 동형을 적는다. (6)의 (i)은 p.71 이, (ii)는 p.88 이 말한다. p.71 은 Π_m 이 모두 기약이라는 것도 함께 적는다((5)). 식 (5.3)이 𝔰𝔩(2; ℂ) 의 원소에서도 성립한다는 것을 p.72 는 복소 선형으로 넓히는 방법이 하나뿐이라는 것으로 보인다((4)의 증명의 뒷부분). p.89–90 은 E₁ = (i/2)H 의 고윳값 (i/2)(m − 2k) 로 exp(2πE₁) = −I 에서의 값을 구해, m 이 짝수이면 Π_m(−I) = I 임을 보인다. 이것은 (3)의 둘째 문장, 또 두 확인 질문의 계산과 겹친다."
   - ref: etingof-lie-groups
-    loc: "11.4절 Representations of sl_2, 첫 문단, Theorem 11.16 (i), (iii), p.63"
+    loc: "11.4절 Representations of sl_2, 첫 문단, Theorem 11.16 (i), (iii), p.63, (iii)의 증명, p.64; 27.3절 Representations of GL_n(ℂ), p.139; 32.5절 Representations of complex, real and quaternionic type, Example 32.13, p.167"
     checked: original
-    note: "두 변수의 n 차 다항식의 공간 V_n 위의 𝔰𝔩₂ 의 표현을 e = x∂_y, f = y∂_x, h = x∂_x − y∂_y 로 준다. 변수를 행렬로 바로 바꾼 것이라 이 항목의 식과 부호와 변수의 역할이 다르다. V_0 이 자명하고 V_1 이 행렬에 의한 표현이라는 문장은 (7)과 겹친다."
+    note: "두 변수의 n 차 다항식의 공간 V_n 위의 𝔰𝔩₂ 의 표현을 e = x∂_y, f = y∂_x, h = x∂_x − y∂_y 로 준다. 변수를 행렬로 바로 바꾼 것이라 이 항목의 식과 부호와 변수의 역할이 다르다. V_0 이 자명하고 V_1 이 행렬에 의한 표현이라는 문장은 (7)과 겹친다. V_2 는 딸림 표현이라고 적으며, 첫째 예시가 m = 2 인 경우이다. Theorem 11.16 의 (i), (iii)은 𝔰𝔩₂ 의 표현에 관한 것으로 (5), (6)에 대응하고, p.64 는 w_m 을 n(n − 1)…(n − m + 1)x^{n−m}y^m 으로 보내는 동형을 준다. Example 32.13 은 차원이 n + 1 인 기약 표현을 L_n = SⁿV (V = ℂ²) 로 적는다. 반례 'U(2)에는 1차원 기약 연속 표현이 여럿 있다' 의 행렬식은 p.139 가 GL_n 의 1차원 표현('determinant character')으로 든다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -11,17 +11,17 @@ requires: [set, function, function-composition, equivalence-relation, group-homo
 proof: full
 sources:
   - ref: hall-groups-and-representations
-    loc: "5장 Basic Representation Theory, 1절 Representations, Definition 5.1, 5.2, 5.3, p.67–68, Proposition 5.4, 5.5, p.68; 4절 The Irreducible Representations of su(2), Proposition 5.8, p.75–76; 8절 Group Versus Lie Algebra Representations, Corollary 5.35 의 1, p.91; 10절 Exercises, 연습문제 1, 2, p.96"
+    loc: "5장 Basic Representation Theory, 1절 Representations, Definition 5.1, 5.2, 5.3, p.67–68, Proposition 5.4, 5.5, p.68; 3절 Examples of Representations, 3.1, 3.2소절, p.70, 𝔰𝔩(2; ℂ) 의 원소를 𝔰𝔲(2) 의 원소로 쓰는 식, p.72; 4절 The Irreducible Representations of su(2), Proposition 5.8 과 증명, p.75; 7절 Schur's Lemma, Corollary 5.30, p.87; 8절 Group Versus Lie Algebra Representations, (5.12) 와 그 뒤의 글, p.90, Corollary 5.35 의 1, p.91; 10절 Exercises, 연습문제 1, 2, 5, p.96; 3장 10절 Exercises, 연습문제 14, p.52; 6장 1절 Preliminaries, Proposition 6.1, p.101"
     checked: original
-    note: "Definition 5.1 은 GL(n; ℂ) (n ≥ 1) 로, 또는 차원이 1 이상인 유한차원 복소 벡터공간 V 의 GL(V) 로 가는 준동형을 표현이라 한다. (3)은 Proposition 5.4 의 앞부분이다. (4)는 연습문제 2 이고, (5)는 연습문제 1 과 Corollary 5.35 의 1 이다. 출처는 뒤의 것을 준동형의 유일성으로 보이고, 이 항목은 행렬 지수의 급수를 직접 쓴다. (6)의 (i)은 Proposition 5.5 이고 출처는 3장의 연습문제로 넘긴다. (6)의 (ii)의 기약에 관한 문장은 n = 2 일 때 Proposition 5.8 이다. 출처에서 기약은 자명하지 않은 불변 부분공간이 없다는 것이다."
+    note: "Definition 5.1 은 GL(n; ℂ) (n ≥ 1) 로, 또는 차원이 1 이상인 유한차원 복소 벡터공간 V 의 GL(V) 로 가는 준동형을 표현이라 한다. (3)은 Proposition 5.4 의 앞부분이다. (4)의 (ii)는 연습문제 2 이고, (5)의 동형에 관한 문장은 연습문제 1 과 Corollary 5.35 의 1 이다. 출처는 뒤의 것을 준동형의 유일성으로 보이고, 이 항목은 행렬 지수의 급수를 직접 쓴다. (6)의 (i)은 Proposition 5.5 에서 실수 위의 리 대수가 𝔰𝔲(n) 인 경우이고, 출처는 증명을 3장의 연습문제 14 로 넘긴다. (6)의 (ii)의 불변 부분공간과 기약에 관한 문장은 n = 2 일 때 Proposition 5.8 과 그 증명이다. (7)의 기약에 관한 문장은 n = 3 일 때 Proposition 6.1 에 있다. 출처에서 기약은 자명하지 않은 불변 부분공간이 없다는 것이다. 3.1, 3.2소절은 표준 표현과 1차원 자명한 표현을 들고 뒤의 것이 기약이라고 적는다((2)의 (ii), (iii)). (8)의 (Σ ∘ φ)_* 의 식은 p.90 에서 SU(2) → SO(3) 의 준동형에 대하여 쓰인다. 𝔰𝔲(2) 의 원소로 𝔰𝔩₂(ℂ) 의 원소를 적는 예시는 p.72 의 X = (X − X*)/2 + i(X + X*)/(2i) 와, E₁, E₂, E₃ 이 𝔰𝔩(2; ℂ) 의 복소 기저라는 연습문제 5 와 겹친다. 가환인 군의 기약 복소 표현은 1차원이라는 Corollary 5.30 에서도 확인 질문 'SO(2)의 표준 연속 표현은 기약인가?' 의 답이 나온다."
   - ref: gorodnik-lie-groups
     loc: "3절 Finite-dimensional representations, 첫 문단, p.18, Lemma 3.7 과 증명, p.20"
     checked: original
-    note: "표현을 연속 준동형 G → GL_d(ℂ) 로 정의한다. 이 항목의 정의와 같다. Lemma 3.7 은 G 가 연결일 때 부분공간이 군에 대하여 불변인 것과 리 대수에 대하여 불변인 것이 같다는 것으로, (4)이다. 증명도 t = 0 에서의 미분과 지수가 G 를 생성한다는 것을 쓴다."
+    note: "표현을 연속 준동형 G → GL_d(ℂ) 로 정의한다. 이 항목의 정의와 같다. Lemma 3.7 은 G 가 연결일 때 부분공간이 군에 대하여 불변인 것과 리 대수에 대하여 불변인 것이 같다는 것으로, (4)의 (ii)의 앞부분이다. 증명도 t = 0 에서의 미분과 지수가 G 를 생성한다는 것을 쓴다."
   - ref: etingof-lie-groups
-    loc: "4.3절 Actions and representations of Lie groups, Definition 4.10, 4.11, p.28; 11.1절 Representations, Corollary 11.2 (i), (ii), p.59, Definition 11.5, p.60"
+    loc: "4.3절 Actions and representations of Lie groups, Definition 4.10, 4.11, p.28; 11.1절 Representations, Corollary 11.2 (i), (ii), Example 11.3 의 1, p.59, Definition 11.5, p.60, Example 11.8, p.61; 11.2절 Schur's lemma, SO(2) 에 관한 글, Corollary 11.10, p.61, Example 11.11, p.61–62; 35.1절 Unitary representations, Corollary 35.2 뒤의 문단, p.177"
     checked: original
-    note: "Corollary 11.2 의 (i), (ii)는 군의 표현이 리 대수의 표현 ρ_* 를 주고, 군의 표현 사이의 사상은 리 대수의 표현 사이의 사상이며 G 가 연결이면 거꾸로도 그렇다는 것이다((3), (5)). 아래첨자 * 는 이 출처의 표기이다."
+    note: "Corollary 11.2 의 (i), (ii)는 군의 표현이 리 대수의 표현 ρ_* 를 주고, 군의 표현 사이의 사상은 리 대수의 표현 사이의 사상이며 G 가 연결이면 거꾸로도 그렇다는 것이다((3), (5)). 아래첨자 * 는 이 출처의 표기이다. Definition 4.10 은 실수 위의 군의 표현을 실해석적인 것으로 정의한다. 모든 값이 1 인 표현의 ρ_* 가 0 이라는 Example 11.3 의 1 은 (3)과 겹친다. p.177 은 SU(n) 의 표현이 𝔰𝔲(n) 의 표현, 또 그 복소화 𝔰𝔩_n 의 표현과 같은 것이라고 적는다((7)). 예시 'U(1)의 1차원 연속 표현' 은 Example 11.11 의 S¹ 의 기약 표현 χ_n(z) = zⁿ 이고, 같은 예의 ℝ^× 의 표현 χ_{s,+}, χ_{s,−} 는 s = 0 일 때 {1, −1} 위에서 반례 '동형이 아니지만 리 대수의 표현은 같은 두 연속 표현' 의 둘이 된다. 확인 질문 'SO(2)의 표준 연속 표현은 기약인가?' 의 회전은 p.61 이 ℝ² 위의 실표현으로 다루고, 가환인 군의 기약 복소 표현이 1차원이라는 것은 Corollary 11.10 이다. 둘째 확인 질문이 쓰는 GL₂(ℂ) 의 표준 연속 표현이 기약이라는 것은 Example 11.8 에 있다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

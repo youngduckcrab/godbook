@@ -11,13 +11,13 @@ requires: [set, function, function-composition, group-homomorphism, homomorphism
 proof: full
 sources:
   - ref: hall-groups-and-representations
-    loc: "5장 Basic Representation Theory, 8절 Group Versus Lie Algebra Representations, p.88–89 의 SO(3) 에 관한 글, Proposition 5.31, p.89, 증명, p.89–90, (5.12), p.90; 10절 Exercises, 연습문제 7, p.97, 연습문제 17, p.99"
+    loc: "5장 Basic Representation Theory, 3절 Examples of Representations, 3.1소절, p.70; 8절 Group Versus Lie Algebra Representations, p.88–89 의 SO(3) 에 관한 글, Proposition 5.31, p.89, 증명, p.89–90, Lemma 5.32, (5.12), p.90; 9절 Covering Groups, Theorem 5.41, p.96; 10절 Exercises, 연습문제 4, p.96, 연습문제 7, p.97, 연습문제 16, 17, 19, p.99"
     checked: original
-    note: "Proposition 5.31 은 𝔰𝔬(3) 의 기약 표현 σ_m 이 m 이 짝수일 때 SO(3) 의 표현에서 오고 홀수이면 오지 않는다는 것으로, (5)이다. 짝수일 때의 증명은 Π_m(−I) = I 이므로 Σ_m(R) = Π_m(U) 로 정할 수 있다는 것이고, (1)과 같은 생각이다. 출처가 'It is easy to see' 로 넘기는 부분을 이 항목은 콤팩트한 군에서 나가는 준동형의 정리로 보인다. 홀수일 때 출처는 exp(2πF₁) = I 와 exp(2πσ_m(F₁)) = −I 를 비교하고, 이 항목은 −𝟏 에서의 값을 비교한다. m = 1 인 경우가 연습문제 7 이다. 이 항목의 둘째 확인 질문은 m = 1 일 때 p.89–90 의 계산과 연습문제 7 의 힌트를 따른다. 출처의 F₁ 은 이 사이트의 K_{e₁} 이다. p.89 는 l = m/2 가 정수인 것을 'integer spin', 나머지를 'half-integer spin' 이라 부르는 물리 문헌의 이름을 소개한다."
+    note: "Proposition 5.31 은 𝔰𝔬(3) 의 기약 표현 σ_m 이 m 이 짝수일 때 SO(3) 의 표현에서 오고 홀수이면 오지 않는다는 것으로, (5)의 마지막 문장이다. (5)의 앞부분, 곧 𝔰𝔬(3) 의 기약 표현이 σ_m = π_m ∘ φ 꼴이라는 것은 그 앞의 글(p.89)에 있다. 짝수일 때의 증명은 Π_m(−I) = I 이므로 Σ_m(R) = Π_m(U) 로 정할 수 있다는 것이고, (1)과 같은 생각이다. 출처가 'It is easy to see' 로 넘기는 부분을 이 항목은 콤팩트한 군에서 나가는 준동형의 정리로 보인다. 홀수일 때 출처는 exp(2πF₁) = I 와 exp(2πσ_m(F₁)) = −I 를 비교하고, 이 항목은 −𝟏 에서의 값을 비교한다. m = 1 인 경우가 연습문제 7 이다. 이 항목의 둘째 확인 질문은 m = 1 일 때 p.89–90 의 계산과 연습문제 7 의 힌트를 따른다. 출처의 F₁ 은 이 사이트의 K_{e₁} 이다. p.89 는 l = m/2 가 정수인 것을 'integer spin', 나머지를 'half-integer spin' 이라 부르는 물리 문헌의 이름을 소개한다. Theorem 5.41(증명은 연습문제 19)은 리 대수의 표현이 G 의 표현에서 오는 것과 덮는 군의 표현의 핵이 덮는 준동형의 핵을 포함하는 것이 같다는 것으로, (1)의 조건 Ker Φ_rot ⊆ Ker Σ_m 의 일반형이다. (4)의 표준 표현은 3.1소절이 ℝ³ 위의 것으로 들고, 연습문제 4 는 그것이 딸림 표현과 동형임을 보이라고 한다. 첫째 예시에 나오는 회전의 고윳값 exp(iθ), 1, exp(−iθ) 는 연습문제 16 의 힌트에 있다."
   - ref: etingof-lie-groups
-    loc: "35절 Representations of compact Lie groups, Exercise 35.7 (ii), p.181"
+    loc: "35절 Representations of compact Lie groups, 35.4 An alternative formulation of the Peter-Weyl theorem, Exercise 35.7 (ii), p.181; 32.5절 Representations of complex, real and quaternionic type, Example 32.13, p.167; 38.2절 Bound states, p.195–196; 39.3절 Spin, p.199–200"
     checked: original
-    note: "'the irreducible representations are L_{2m} for m ≥ 0' 라고 증명 없이 쓴다. (2)와 같은 사실이고, 출처의 L_{2m} 은 차원이 2m + 1 인 표현이다."
+    note: "'the irreducible representations are L_{2m} for m ≥ 0' 라고 증명 없이 쓴다. (2)와 같은 사실이고, 출처의 L_{2m} 은 차원이 2m + 1 인 표현이므로(L_n 의 차원이 n + 1 이라는 것은 Example 32.13) 이 항목의 Σ′_{2m} 에 대응한다. p.195–196 은 구면 위의 함수의 공간을 L_{2ℓ} 들로 쪼개고, L_{2ℓ} 안에서 한 축 둘레의 각 θ 에 exp(imθ) 로 따르는 함수를 −ℓ ≤ m ≤ ℓ 마다 하나씩 든다. 이 지수들은 (3)의 지수들과 같다. p.200 은 L_n 의 n 이 홀수인 것들의 합이 SO(3) 의 표현이 아니라 −Id 가 −1 로 작용하는 SU(2) 의 표현이라고 적는다((1))."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
