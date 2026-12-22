@@ -24,14 +24,16 @@ for (const c of concepts) {
 
 const PROVABLE = new Set(['theorem', 'lemma', 'proposition', 'corollary']);
 const KINDS = new Set(['definition', 'axiom', 'theorem', 'lemma', 'proposition', 'corollary', 'method']); // src/content.config.ts 의 KINDS 와 같게
+const LEVELS = new Set(['intro', 'undergrad', 'grad', 'research']); // src/content.config.ts 의 LEVELS 와 같게
 for (const c of concepts) {
   const d = c.data;
   const folder = c.file.split('/')[2];
   if (!KINDS.has(d.kind)) err(c.file, `kind '${d.kind}' 는 쓸 수 없다 (${[...KINDS].join(', ')})`);
+  if (!LEVELS.has(d.level)) err(c.file, `level '${d.level}' 는 쓸 수 없다 (${[...LEVELS].join(', ')})`);
   if (!fields[d.field]) err(c.file, `분야 '${d.field}' 가 content/fields.yaml 에 없다`);
   if (d.field !== folder) err(c.file, `폴더(${folder})와 field(${d.field})가 다르다`);
   // 따옴표 없는 YAML 목록 안의 쉼표는 원소를 쪼개고, 숫자만 남은 원소는 문자열이 아니어서 빌드가 멈춘다.
-  for (const key of ['title', 'title_en', 'summary']) if (d[key] != null && typeof d[key] !== 'string') err(c.file, `${key} 가 문자열이 아니다 (따옴표로 감싼다)`);
+  for (const key of ['title', 'title_en', 'summary']) if (typeof d[key] !== 'string') err(c.file, `${key} 가 문자열이 아니다 (따옴표로 감싼다)`);
   for (const a of d.aliases ?? []) if (typeof a !== 'string') err(c.file, `aliases 의 원소 ${JSON.stringify(a)} 가 문자열이 아니다 (쉼표가 든 별명은 따옴표로 감싼다)`);
   for (const a of d.aliases ?? []) if (typeof a === 'string' && [...'([{'].some((o, i) => a.split(o).length !== a.split(')]}'[i]).length)) err(c.file, `aliases 의 원소 ${JSON.stringify(a)} 의 괄호가 짝이 맞지 않는다 (쉼표가 든 별명은 따옴표로 감싼다)`);
   for (const r of d.requires ?? []) {
@@ -76,6 +78,8 @@ for (const id of ids.keys()) dfs(id, []);
 
 const courseIds = new Set(courses.map((c) => c.id));
 for (const course of courses) {
+  // 값을 비운 planned_units: 는 null 이 되어 빌드가 멈춘다.
+  if (course.data && 'planned_units' in course.data && !Array.isArray(course.data.planned_units)) err(course.file ?? course.id, 'planned_units 가 목록이 아니다 (없으면 [] 로 적는다)');
   if (!course.data) { err(course.file, '머리말이 없다'); continue; }
   for (const r of course.data.requires ?? []) if (!courseIds.has(r)) err(course.file, `선행 강의 '${r}' 가 없다`);
   const seen = new Set();
