@@ -81,6 +81,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 중심극한정리 | [`central-limit-theorem.md`](conventions/central-limit-theorem.md) |
 | 타원곡선 입문 | [`elliptic-curves-intro.md`](conventions/elliptic-curves-intro.md) |
 | 행렬군과 리 대수 입문 | [`matrix-groups-and-lie-algebras.md`](conventions/matrix-groups-and-lie-algebras.md) |
+| p진수 입문 | [`p-adic-numbers.md`](conventions/p-adic-numbers.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 
