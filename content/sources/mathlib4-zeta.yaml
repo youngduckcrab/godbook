@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/NumberTheory/LSeries/RiemannZeta.lean, Convolution.lean, Nonvanishing.lean, ZetaAsymp.lean, Mathlib/NumberTheory/EulerProduct/DirichletLSeries.lean, Mathlib/Analysis/Complex/LocallyUniformLimit.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-22 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 각 파일 머리에 저자 이름이 있다(RiemannZeta.lean: David Loeffler; Convolution.lean, DirichletLSeries.lean: Michael Stoll; Nonvanishing.lean: Michael Stoll, David Loeffler, Terence Tao; ZetaAsymp.lean: David Loeffler, Terence Tao; LocallyUniformLimit.lean: Vincent Beffara). 쪽 번호가 없으므로 이 사이트의 loc 는 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 진술과 이름을 가리키는 데만 쓴다. sha256: RiemannZeta.lean 3a3070c381c37aa5a4a394f554e1e47bb5dabf9a67cba8942072b52f0911a4aa, Convolution.lean 6590d01105cc3bfd630ba2c62bbea44fa9931974fc0da94d7934e4c375e0b87b, DirichletLSeries.lean a65f6ca7ac1e1edfa468db6fe47391fad8ca68a771558150634172772a8071a8, Nonvanishing.lean e6e3285c217022f5e5067b9473b6b274226d2331e6b0628290d41d51260b5d74, ZetaAsymp.lean 71a215a52fff0377eaec68fbcc545e0fa486529b2839883e1050c9813a239afa, LocallyUniformLimit.lean 4a66e45ea527cc4800444295ea72c8dc00c34ee0473337d6625ab4af958357ba. 등록된 출처 mathlib4-dirichlet 과는 받은 날이 달라 따로 둔다."

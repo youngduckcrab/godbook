@@ -1,0 +1,9 @@
+type: web
+authors: [John Harrison]
+title: "HOL Light — 100/pnt.ml"
+edition: "GitHub 저장소 jrh13/hol-light 의 master 가지에 있는 HOL Light 원본 (2026-12-22 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/jrh13/hol-light
+access: open
+license: HOL Light 의 BSD 꼴 허락 (저장소의 LICENSE 파일)
+note: "소수 정리의 형식 증명의 원본 파일이다. 머리 주석은 '\"Second proof\" of Prime Number Theorem from Newman's book.' 이다. 파일 머리에 저자 이름이 없고, 저자는 저장소 LICENSE 의 저작권 표시를 따랐다. 쪽 번호가 없으므로 이 사이트의 loc 는 정리 이름과 줄(pnt.ml:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 진술과 증명의 길을 가리키는 데만 쓴다. sha256 496fae090d825d01374c66dcfd855e325afe6e4bcd8f079380e4beca9f5d38e8."
