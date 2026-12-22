@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "모수가 p 인 기하분포를 따르는 N 에 대하여 'It is well known that as p → 0, pN converges weakly to an exponential distribution' 이라고 적고, 그 뒤에서 오차의 어림을 구한다. (1)은 p = λ/n 으로 두고 N/n 을 보는 꼴이고, 극한 F_λ 가 지수분포의 누적분포함수이다. 출처의 pN 은 (1)의 λX_n/n 이다. (1)의 증명은 출처의 결합 대신 복리의 극한으로 썼다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "5.1 Important Distributions, Example 5.1 p.186 (9408–9425줄); 5.2 Important Densities, p.206 (10385–10400줄)"
+    loc: "5.1 Important Distributions, Example 5.1 p.186 (9408–9425줄), 소절 Poisson Distribution p.189 (9553–9560줄), 연습문제 17 p.199 (10034–10036줄); 5.2 Important Densities, p.206 (10385–10400줄)"
     checked: original
-    note: "Example 5.1 은 손님이 작은 시간 단위마다 확률 p 로 오는 줄에서 다음 손님까지의 시간 T 가 기하분포를 따르고 P(T > k) = q^k 라고 한다. (1)의 증명이 쓰는 꼬리 확률이고, 직관의 버스 이야기가 같은 종류의 상황이다. 5.2절은 모수 λ 인 지수 밀도의 누적분포함수를 x ≥ 0 에서 1 − e^{−λx} 로 구하고, 지수 밀도와 기하분포가 모두 기억이 없다는 성질을 갖는다고 적는다."
+    note: "Example 5.1 은 손님이 작은 시간 단위마다 확률 p 로 오는 줄에서 다음 손님까지의 시간 T 가 기하분포를 따르고 P(T > k) = q^k 라고 한다. (1)의 증명이 쓰는 꼬리 확률이고, 직관의 버스 이야기가 같은 종류의 상황이다. p.189 는 p = λ/n 인 n 번의 시행에서 한 번도 성공하지 못할 확률 (1 − λ/n)ⁿ 이 큰 n 에서 e^{−λ} 에 가깝다고 적고, 연습문제 17 은 확률이 1/649740 인 일이 n 번 동안 한 번도 없을 확률이 1/e 보다 작아지는 n 을 묻는다. 예시 '$\\lambda = 1$일 때 $n$번이 넘도록 성공하지 못할 확률'이 같은 발상이다. 5.2절은 모수 λ 인 지수 밀도의 누적분포함수를 x ≥ 0 에서 1 − e^{−λx} 로 구하고, 지수 밀도와 기하분포가 모두 기억이 없다는 성질을 갖는다고 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

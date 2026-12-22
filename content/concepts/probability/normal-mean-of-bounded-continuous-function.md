@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, tr
 proof: full
 sources:
   - ref: chin-clt-individual-swapping
-    loc: "2. Proof of Theorem 1, Lemma 2 와 그 증명 (p.2–3)"
+    loc: "2. Proof of Theorem 1, Lemma 2 (p.2, 97–103줄)와 그 증명 (p.2–3, 106–124줄)"
     checked: original
-    note: "출처는 표준정규확률변수 Z 에 대한 E[f(Z)] 를 쓴다. 이 사이트의 확률변수는 이산 확률공간 위에만 있으므로 이 항목은 Z 를 두지 않고 적분 ∫h(x)φ(x)dx 를 대신 정의한다. Lemma 2 의 증명은 t ≤ x − η 이면 1, t ≥ x 이면 0 인 f 에서 'E[f(Z)] ≥ P(Z ≤ x − η)', t ≤ x 이면 1, t ≥ x + η 이면 0 인 F 에서 'E[F(Z)] ≤ P(Z ≤ x + η)' 를 까닭 없이 쓴다(p.3). 이 항목의 (3)이 그 두 부등식이다. (4)의 격자 어림은 이 증명에 나오지 않는다."
+    note: "출처는 표준정규확률변수 Z 에 대한 E[f(Z)] 를 쓴다. 이 사이트의 확률변수는 이산 확률공간 위에만 있으므로 이 항목은 Z 를 두지 않고 적분 ∫h(x)φ(x)dx 를 대신 정의한다. Lemma 2 의 증명은 t ≤ x − η 이면 1, t ≥ x 이면 0 인 f 에서 'E[f(Z)] ≥ P(Z ≤ x − η)', t ≤ x 이면 1, t ≥ x + η 이면 0 인 F 에서 'E[F(Z)] ≤ P(Z ≤ x + η)' 를 까닭을 따로 적지 않고 쓴다(p.3). 이 항목의 (3)이 그 두 부등식이다. (4)의 격자 어림은 이 증명에 나오지 않는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

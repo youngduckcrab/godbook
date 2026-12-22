@@ -21,7 +21,7 @@ sources:
   - ref: vershynin-berry-esseen
     loc: "4. Characteristic functions, 옌센 부등식을 쓰는 곳 (p.7); 10. Preparing the induction, 식 (10.3) 뒤 (p.14)"
     checked: original
-    note: "출처는 E|X_k|³ 이 E X_k² 의 3/2 제곱 이상임을 까닭 없이 쓰고(p.14), p.7 에서는 'σ ≤ ρ by Jensen’s inequality' 라 적는다. 기댓값이 0 이고 셋째 적률이 유한한 항에서 이것이 (4)의 부등식이다. (4)의 증명은 이 사이트가 썼다."
+    note: "출처는 E|X_k|³ 이 E X_k² 의 3/2 제곱 이상임을 까닭을 따로 적지 않고 쓰고(p.14), p.7 에서는 'σ ≤ ρ by Jensen’s inequality' 라 적는다. 기댓값이 0 이고 셋째 적률이 유한한 항에서 이것이 (4)의 부등식이다. (4)의 증명은 이 사이트가 썼다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

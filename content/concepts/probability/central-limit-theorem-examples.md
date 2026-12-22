@@ -11,13 +11,13 @@ requires: [set, real-number-arithmetic, order-properties-of-reals, absolute-valu
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.2절 Central Limit Theorem for Discrete Independent Trials, Example 9.5 (p.343), Example 9.6 (p.343–344), 연습문제 1, 2, 8, 9 (p.354–355); 9.1절 Central Limit Theorem for Bernoulli Trials, 반 칸 넓힌 어림 (p.332)"
+    loc: "9.2절 Central Limit Theorem for Discrete Independent Trials, Example 9.5 (p.343), Example 9.6 (p.343–344), 연습문제 1, 2, 8, 9 (p.354–355); Theorem 9.3 뒤의 주사위 계산 (p.342); 9.1절 Central Limit Theorem for Bernoulli Trials, Theorem 9.1 뒤의 계산 (p.329)과 그다음 문단 (p.330), Example 9.2 (p.332), 연습문제 9 (p.339)"
     checked: original
-    note: "Example 9.5 는 주사위 420번의 눈의 합이 1400 과 1550 사이일 확률을 양 끝을 1/2 씩 넓혀 .9670 으로 어림한다. (1)과 '주사위 105번의 눈의 합'이 같은 분포를 쓴다. 연습문제 1 은 24번의 합이 84 보다 클 확률과 84 일 확률을, 연습문제 8 은 S₃₀ = 0 의 확률을 어림하게 하며, (3)은 그런 값 하나의 확률이 0 으로 간다는 것까지만 말한다. 연습문제 2 는 100 걸음 뒤 출발점에서 10 걸음 넘게 떨어질 확률이다. 연습문제 9 는 중심극한정리로 큰 수의 법칙을 증명하게 한다."
+    note: "Example 9.5 는 주사위 420번의 눈의 합이 1400 과 1550 사이일 확률을 양 끝을 1/2 씩 넓혀 .9670 으로 어림한다. (1)과 '주사위 105번의 눈의 합'이 같은 분포를 쓴다. 연습문제 1 은 24번의 합이 84 보다 클 확률과 84 일 확률을, 연습문제 8 은 S₃₀ = 0 의 확률을 어림하게 하며, (3)은 그런 값 하나의 확률이 0 으로 간다는 것까지만 말한다. 연습문제 2 는 100 걸음 뒤 출발점에서 10 걸음 넘게 떨어질 확률이고, 예시 '공정한 부호의 합이 0 일 확률'의 T_n 과 같은 걷기를 쓴다. 연습문제 9 는 중심극한정리로 큰 수의 법칙을 증명하게 한다. p.342 는 주사위 6번의 합이 21 일 확률과 24번의 합이 72 일 확률을 실제 값과 견준다. 9.1절의 Example 9.2 는 동전 100번의 앞면이 40 이상 60 이하일 확률을 39.5 와 60.5 로 넓혀 어림하며, 예시 '주사위 105번의 눈의 합'이 같은 보정을 쓴다. p.329 는 동전 100번에서 앞면이 정확히 50번일 확률의 실제 값을 .0796 으로 적는데, 이것이 예시 '공정한 부호의 합이 0 일 확률'의 n = 100 인 값이다. p.330 은 이항분포의 값 하나의 확률이 n 이 커질 때 0 으로 간다고 적고, 9.1절 연습문제 9 의 (a)는 성공 비율이 정확히 .8 일 확률의 극한을, (c)는 S_n < .8n + .8√n 일 확률의 극한을 묻는다. 앞의 것은 (3)과, 뒤의 것은 폭이 √n 에 비례하는 (1)과 확인 질문 '(4)에서 bₙ = √n 이면 결론이 성립하는가?'와 같은 발상이다."
   - ref: chin-clt-individual-swapping
-    loc: "1. Introduction, Theorem 1 (p.1)"
+    loc: "1. Introduction, Theorem 1 (p.1)과 그 뒤 (p.2, 76–78줄)"
     checked: original
-    note: "Theorem 1 의 가정은 기댓값 0 과 분산 1 뿐이고 셋째 적률을 요구하지 않는다. (2)의 분포가 그 가정을 표준화한 뒤에 만족한다."
+    note: "Theorem 1 의 가정은 기댓값 0 과 분산 1 뿐이고 셋째 적률을 요구하지 않는다. (2)의 분포가 그 가정을 표준화한 뒤에 만족한다. p.2 는 특성함수를 피하는 여러 증명이 Theorem 1 보다 강한 조건, 이를테면 E[|X₁|³] < ∞ 를 요구한다고 적는다. (2)의 분포는 그 조건을 만족하지 않는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

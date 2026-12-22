@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, sq
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.2절 Central Limit Theorem for Discrete Independent Trials, 소절 Central Limit Theorem for a Discrete Independent Trials Process 의 Theorem 9.4 (p.343); 10.3절 Generating Functions for Continuous Densities, 소절 Sketch of the Proof of the Central Limit Theorem (p.397–399)"
+    loc: "9.2절 Central Limit Theorem for Discrete Independent Trials, 소절 Central Limit Theorem for a Discrete Independent Trials Process 의 Theorem 9.4 (p.343), Example 9.5 (p.343), Theorem 9.3 뒤의 주사위 계산 (p.342), 연습문제 9 (p.355); 9.1절 Central Limit Theorem for Bernoulli Trials, Theorem 9.2 (p.330); 10.3절 Generating Functions for Continuous Densities, 소절 Sketch of the Proof of the Central Limit Theorem (p.397–400), 소절 Cauchy Density (p.400–401)"
     checked: original
-    note: "Theorem 9.4 는 같은 분포를 갖는 이산 독립 확률변수의 합에 대하여 a < b 일 때 P(a < (Sₙ − nμ)/√(nσ²) < b) 의 극한을 적는다. (3)이 그 꼴이다. 출처는 σ² 이 0 이 아니라는 가정을 적지 않는다. 출처는 증명을 10.3절로 미루고, 그 절은 유계인 경우에 적률생성함수로 개요만 적은 뒤 분포함수의 수렴은 증명하지 않는다고 말한다. 이 항목의 증명은 Chin 의 길을 따른다."
+    note: "Theorem 9.4 는 같은 분포를 갖는 이산 독립 확률변수의 합에 대하여 a < b 일 때 P(a < (Sₙ − nμ)/√(nσ²) < b) 의 극한을 적는다. (3)이 그 꼴이다. 출처는 σ² 이 0 이 아니라는 가정을 적지 않는다. 출처는 증명을 10.3절로 미루고, 그 절은 유계인 연속 확률변수(p.397–399)와 정수 값을 갖는 유계인 이산 확률변수(p.399–400)에 대하여 적률생성함수로 개요를 적는다. 적률생성함수의 수렴에서 분포함수의 수렴을 얻는 부분은 증명하지 않는다고 말한다(p.399). 이 항목의 증명은 Chin 의 길을 따른다. 예시 '성공 횟수에서는 드무아브르–라플라스 정리'의 경우가 출처의 Theorem 9.2 이고, 예시 '값이 여섯 개인 주사위'는 p.342 의 계산과 Example 9.5 와 같은 분포를 쓴다. 확인 질문 'Sₙ 을 √n 이 아니라 n 으로 나누면 어떻게 되는가?'는 중심극한정리로 큰 수의 법칙을 증명하게 하는 연습문제 9 와 닿아 있다. 반례 '분산이 없는 분포'는 분산이 유한하지 않은 코시 분포에서 평균의 분포가 한 항의 분포와 같다고 적는 p.400–401 과 같이 분산의 가정이 깨지는 경우이고, 출처의 분포는 기댓값도 없는 연속분포이다."
   - ref: chin-clt-individual-swapping
     loc: "1. Introduction, Theorem 1 (p.1); 2. Proof of Theorem 1 (p.2–4)"
     checked: original

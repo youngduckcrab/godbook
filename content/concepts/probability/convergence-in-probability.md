@@ -10,11 +10,11 @@ summary: 자연수 n 마다 정해진 확률변수 D_n 이 실수 c 로 확률�
 requires: [function, real-number-arithmetic, order-properties-of-reals, absolute-value, triangle-inequality, square-root-exists, limit-of-sequence, limit-is-unique, limit-of-sum-and-product, squeeze-lemma, continuous-function, discrete-probability-space, properties-of-probability, random-variable-and-its-distribution, joint-distribution, expectation, expectation-from-distribution, linearity-of-expectation, variance, markov-inequality-for-random-variables, chebyshev-inequality, weak-law-of-large-numbers, law-of-large-numbers-for-bernoulli-trials, cumulative-distribution-function]
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "8.1 Law of Large Numbers for Discrete Random Variables, Theorem 8.2 p.307 (15551–15562줄), 연습문제 12 와 14 p.313"
+    loc: "8.1 Law of Large Numbers for Discrete Random Variables, Theorem 8.2 p.307 (15551–15562줄), 연습문제 12 와 14 p.313, 연습문제 17 p.315 (15988–16009줄); 9.1 Central Limit Theorem for Bernoulli Trials, Example 9.4 p.333–334"
     checked: original
-    note: "Theorem 8.2(큰 수의 법칙)의 결론이 모든 ε > 0 에서 P(|S_n/n − µ| ≥ ε) → 0 이다. 이 항목의 정의는 이 결론의 S_n/n 을 아무 확률변수로 바꾼 것이고, (6)은 그 정리를 이 말로 다시 적은 것이다. 연습문제 12 는 분포가 다른 독립 확률변수의 합으로 같은 꼴을, 연습문제 14 는 P(|X − E(X)| ≥ ε) ≤ E(|X − E(X)|)/ε 를 증명하게 한다. 뒤의 것이 (2)의 (i)의 첫째 경우에 쓰는 부등식이다."
+    note: "Theorem 8.2(큰 수의 법칙)의 결론이 모든 ε > 0 에서 P(|S_n/n − µ| ≥ ε) → 0 이다. 이 항목의 정의는 이 결론의 S_n/n 을 아무 확률변수로 바꾼 것이고, (6)은 그 정리를 이 말로 다시 적은 것이다. 연습문제 12 는 분포가 다른 독립 확률변수의 합으로 같은 꼴을, 연습문제 14 는 P(|X − E(X)| ≥ ε) ≤ E(|X − E(X)|)/ε 를 증명하게 한다. 뒤의 것이 (2)의 (i)의 첫째 경우에 쓰는 부등식이다. 연습문제 17 은 S_n/n → p 가 확률 1 로 성립한다는 것(강한 큰 수의 법칙)에서 연속함수 f 에 대하여 f(S_n/n) → f(p) 를 얻는다. (4)는 확률수렴에서 같은 꼴의 결론을 말한다. 예시 '성공 비율로 만든 분산의 어림'은 Example 9.4 가 여론조사에서 모르는 p, q 자리에 성공 비율 p̄ 와 q̄ = 1 − p̄ 를 넣는 것과 같은 발상이다."
   - ref: ross-fundamentals-stein-method
-    loc: "3.5 Zero-bias coupling, Theorem 3.23 과 그 뒤 p.31 (1567–1579줄), p.32 (1636–1640줄)"
+    loc: "3.5 Zero-bias coupling, Theorem 3.23 과 그 뒤 p.31 (1567–1577줄), 그 증명 p.32 (1618–1621줄, 1636–1640줄)"
     checked: original
     note: "'in probability as n → ∞' 라는 말로 확률변수의 열이 0 으로 확률수렴한다는 것을 적는다. 출처는 이 말의 정의를 따로 적지 않고 쓴다."
 status: reviewed

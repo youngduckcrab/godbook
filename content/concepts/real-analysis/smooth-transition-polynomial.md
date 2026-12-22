@@ -13,7 +13,7 @@ sources:
   - ref: chin-clt-individual-swapping
     loc: "2. Proof of Theorem 1, Lemma 2 (p.2)와 그 증명 (p.2–3)"
     checked: original
-    note: "출처는 Lemma 2 의 증명에서 t ≤ x − η 이면 f(t) = 1, t ≥ x 이면 f(t) = 0 이고 처음 세 도함수가 유계인 세 번 미분가능한 함수 f : ℝ → [0, 1] 를 쓰고, 이런 함수를 'smooth transition functions' 라 부른다고 적는다(p.3). 그런 함수의 식은 적지 않는다. 이 항목은 0 에서 1 로 올라가는 함수 하나를 7차식으로 적고, 출처가 유계라고만 한 세 도함수의 상한을 수로 계산한다. 식과 상한의 계산은 이 사이트가 썼다."
+    note: "출처는 Lemma 2 의 증명에서 t ≤ x − η 이면 f(t) = 1, t ≥ x 이면 f(t) = 0 이고 처음 세 도함수가 유계인 세 번 미분가능한 함수 f : ℝ → [0, 1] 를 쓰고, 이런 함수를 때로 'smooth transition functions' 라 부른다고 적는다(p.3, 112–115줄). 그런 함수의 식은 적지 않는다. 이 항목은 0 에서 1 로 올라가는 함수 하나를 7차식으로 적고, 출처가 유계라고만 한 세 도함수의 상한을 수로 계산한다. 식과 상한의 계산은 이 사이트가 썼다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

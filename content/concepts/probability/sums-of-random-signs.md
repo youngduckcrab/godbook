@@ -11,9 +11,9 @@ requires: [mathematical-induction, real-number-arithmetic, order-properties-of-r
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "12.1 Random Walks in Euclidean Space, 소절 Random Walks on the Real Line 과 Returns and First Returns, Theorem 12.1 p.472–473 (23776–23827줄); 9.2 Central Limit Theorem for Discrete Independent Trials, 연습문제 2 p.354 (17809–17812줄); 4.1 Discrete Conditional Probability, 연습문제 7 p.151 (7618–7625줄)"
+    loc: "12.1 Random Walks in Euclidean Space, 소절 Random Walks on the Real Line 과 Returns and First Returns, Theorem 12.1 p.472–473 (23776–23827줄); 9.2 Central Limit Theorem for Discrete Independent Trials, 연습문제 2 p.354 (17809–17812줄); 1.1 Simulation of Discrete Probabilities, Example 1.4 p.5–6 (403–447줄); 4.1 Discrete Conditional Probability, 연습문제 7 p.151 (7619–7625줄)"
     checked: original
-    note: "12.1절은 값이 ±1 이고 확률이 1/2 씩인 X_n 의 합 S_n 을 직선 위의 걷기로 다루고, Theorem 12.1 이 시각 2m 에 원점으로 돌아올 확률을 u_{2m} = C(2m, m)2^{−2m}, 홀수 시각에는 0 이라고 한다. (4)와, m 이 홀수일 때를 묻는 확인 질문의 답이 이것이고, 출처의 증명은 원점에서 시작해 원점에서 끝나는 길의 개수를 세는 것이며 이 항목은 이항분포로 옮겨 쓴다. 9.2절 연습문제 2 는 같은 걷기가 100걸음 뒤 출발점에서 10걸음보다 멀리 있을 확률을 어림하게 한다. 예시 '백 걸음 뒤에 열 걸음 안에 있을 확률'은 그 여사건이다. 4.1절 연습문제 7 은 동전 두 번의 첫째가 앞면, 둘째가 앞면, 둘이 같다는 세 사건이 쌍마다 독립이지만 독립이 아님을 보이게 한다. 반례의 세 부호는 이 세 사건을 1 과 −1 로 적은 것이다. 적률 (1), (2)는 이 사이트의 기댓값 항목으로 증명했다."
+    note: "12.1절은 값이 ±1 이고 확률이 1/2 씩인 X_n 의 합 S_n 을 직선 위의 걷기로 다루고, Theorem 12.1 이 시각 2m 에 원점으로 돌아올 확률을 u_{2m} = C(2m, m)2^{−2m}, 홀수 시각에는 0 이라고 한다. (4)와, m 이 홀수일 때를 묻는 확인 질문의 답이 이것이고, 출처의 증명은 원점에서 시작해 원점에서 끝나는 길의 개수를 세는 것이며 이 항목은 이항분포로 옮겨 쓴다. 9.2절 연습문제 2 는 같은 걷기가 100걸음 뒤 출발점에서 10걸음보다 멀리 있을 확률을 어림하게 한다. 예시 '백 걸음 뒤에 열 걸음 안에 있을 확률'은 그 여사건이다. 1.1절의 Example 1.4 는 공정한 동전을 40번 던져 앞면이면 1페니를 따고 뒷면이면 1페니를 잃는 놀이로 T_40 과 같은 대상을 다루고, 딴 돈이 0 일 확률이 가장 크리라고 추측한 뒤 모의실험의 결과를 보인다. 4.1절 연습문제 7 은 동전 두 번의 첫째가 앞면, 둘째가 앞면, 둘이 같다는 세 사건이 쌍마다 독립이지만 독립이 아님을 보이게 한다. 반례의 세 부호는 이 세 사건을 1 과 −1 로 적은 것이다. 적률 (1), (2)는 이 사이트의 기댓값 항목으로 증명했다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -13,7 +13,7 @@ sources:
   - ref: chin-clt-individual-swapping
     loc: "2. Proof of Theorem 1, 정리 1 의 증명의 식 (3), (4)와 그 뒤 (p.3–4); 3. The Lindeberg–Feller CLT, Theorem 3 의 가정 (p.4)"
     checked: original
-    note: "출처는 사건 A 위에서만 센 기댓값을 E[R; A] 로 쓰고(p.3), 식 (4)의 오른쪽 (M/n)E[X_i²; |X_i| > δ√n] 이 'If n is large enough, then the last display is less than ε/2n' 이라고 까닭 없이 적는다(p.4). 이 항목의 (5)가 그 까닭이다. Theorem 3 은 같은 꼴의 양을 더한 것이 0 으로 수렴한다는 것을 가정으로 둔다."
+    note: "출처는 사건 A 위에서만 센 기댓값을 E[R; A] 로 쓰고(p.3), 식 (4)의 오른쪽 (M/n)E[X_i²; |X_i| > δ√n] 이 'If n is large enough, then the last display is less than ε/2n' 이라고 까닭을 따로 적지 않고 말한다(p.4). 이 항목의 (5)가 그 까닭이다. Theorem 3 은 같은 꼴의 양을 더한 것이 0 으로 수렴한다는 것을 가정으로 둔다."
   - ref: grinstead-snell-introduction-to-probability
     loc: "6.1절 Expected Value of Discrete Random Variables, Example 6.3 (p.227)"
     checked: original

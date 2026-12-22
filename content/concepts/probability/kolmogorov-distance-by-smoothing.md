@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처의 Lemma 7.1 은 직선으로 이은 함수 h_a 로 두 누적분포함수의 차의 상한을 기댓값의 차의 상한과 Mε 의 합으로 누른다. (1)이 같은 꼴의 부등식이고, 여기서는 한쪽을 적분 ∫hφ 로 두며 비탈을 이음 다항식으로 하고 둘째 항이 δ/(2√(2π)) 이다."
   - ref: ross-fundamentals-stein-method
-    loc: "1.1절의 Proposition 1.2 의 2 와 그 증명 (p.5–6)"
+    loc: "1.1.1 Probability Metrics, Proposition 1.2 의 2 (p.5)와 그 증명 (p.6)"
     checked: original
     note: "출처는 립시츠 상수가 1 인 함수들의 기댓값의 차에서 누적분포함수의 차를 √(2C·d_W) 로 얻고, 그때 ε 을 두 항이 맞도록 고른다. (2)의 (iii)은 셋째 도함수의 상한에서 시작해 같은 방법으로 δ 를 고른 것이라 제곱근 대신 네제곱근이 나온다."
   - ref: chatterjee-survey-stein-method

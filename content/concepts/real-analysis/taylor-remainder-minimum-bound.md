@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, tr
 proof: full
 sources:
   - ref: chin-clt-individual-swapping
-    loc: "2. Proof of Theorem 1, 정리 1 의 증명의 식 (2)–(4) (p.3–4); 3. The Lindeberg–Feller CLT, 식 (6)과 그 뒤 (p.5)"
+    loc: "2. Proof of Theorem 1, 정리 1 의 증명의 식 (2)–(4) (p.3, 145–162줄); 3. The Lindeberg–Feller CLT, 식 (6)과 그 뒤 (p.5, 229–247줄)"
     checked: original
     note: "출처는 f, f′, f″, f‴ 이 유계인 세 번 미분가능한 f 에 테일러 정리를 써서 이차까지 뺀 나머지를 (f″(C) − f″(S))X²/(2n) 꼴로 적고(식 (2)), |X| ≤ δ√n 인 곳에서는 f‴ 의 유계로 εX²/(2n) 이하, |X| > δ√n 인 곳에서는 |f″| ≤ M 으로 MX²/n 이하임을 쓴다(식 (3), (4)). 이 항목의 (3)은 두 어림을 자르는 자리 없이 최솟값 하나로 적은 것이다. B₂y² 은 식 (4)의 어림과 같은 것이고, B₃|y|³/6 은 식 (3)의 평균값 정리 대신 셋째 도함수의 라그랑주 나머지를 쓴 것이다."
   - ref: lebl-basic-analysis

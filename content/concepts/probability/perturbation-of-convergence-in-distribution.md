@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, sq
 proof: full
 sources:
   - ref: chin-clt-individual-swapping
-    loc: "2. Proof of Theorem 1, Lemma 2 의 증명 p.2–3 (106–127줄)"
+    loc: "2. Proof of Theorem 1, Lemma 2 의 증명 p.2–3 (106–124줄)"
     checked: original
-    note: "Lemma 2 의 증명은 Z 의 누적분포함수가 연속이라는 것으로 P(Z ≤ x) − ε < P(Z ≤ x − η), P(Z ≤ x + η) < P(Z ≤ x) + ε 인 η > 0 을 잡고, P(S_n ≤ x) 를 x − η 와 x + η 에서의 값 사이에 끼운다. (1)의 증명에서 δ 를 잡아 t − δ 와 t + δ 로 끼우는 것이 같은 방법이다. 출처는 이것을 시험함수의 기댓값의 수렴에서 분포수렴을 얻는 데 쓰고, 이 항목은 작은 확률변수를 더하는 데 쓴다."
+    note: "Lemma 2 의 증명은 Z 가 연속인 확률밀도함수를 갖는다는 것('Since Z has a continuous probability density function')으로 P(Z ≤ x) − ε < P(Z ≤ x − η), P(Z ≤ x + η) < P(Z ≤ x) + ε 인 η > 0 을 잡고, P(S_n ≤ x) 를 x − η 와 x + η 에서의 값 사이에 끼운다. (1)의 증명에서 δ 를 잡아 t − δ 와 t + δ 로 끼우는 것이 같은 방법이다. 출처는 이것을 시험함수의 기댓값의 수렴에서 분포수렴을 얻는 데 쓰고, 이 항목은 작은 확률변수를 더하는 데 쓴다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -14,13 +14,13 @@ sources:
     checked: original
     note: "'A sequence of real-valued random variables Zn is said to converge in distribution to a limiting random variable Z if' 라 하고, t ↦ P(Z ≤ t) 가 연속인 모든 t 에서 lim P(Z_n ≤ t) = P(Z ≤ t) 일 것을 조건으로 든다. 이 항목은 극한이 되는 함수가 모든 점에서 연속일 때만 정의하므로 조건은 모든 t 에서의 수렴이 된다. 또 극한을 확률변수 Z 대신 함수 F 로 적는다. 직관의 '극한이 연속인 점에서만 수렴을 요구하는 더 넓은 정의'가 이 출처의 정의이다."
   - ref: chin-clt-individual-swapping
-    loc: "Theorem 1 p.1 (28–33줄); 2. Proof of Theorem 1, p.2 (94–96줄)"
+    loc: "Theorem 1 p.1 (29–33줄); 2. Proof of Theorem 1, p.2 (94–96줄)"
     checked: original
     note: "Theorem 1(중심극한정리)은 결론을 lim P((X_1 + ⋯ + X_n)/√n ≤ x) = P(Z ≤ x) for all x ∈ ℝ 꼴로 적고, p.2 가 이 꼴의 수렴을 'the type of convergence (called convergence in distribution) that Theorem 1 asserts' 라고 부른다. 출처의 Z 는 연속 확률변수이고 이 항목은 Φ 를 함수로만 쓴다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.4 p.343 (17310–17317줄); 9.1 Central Limit Theorem for Bernoulli Trials, 연습문제 15 p.339–340"
+    loc: "9.2 Central Limit Theorem for Discrete Independent Trials, Theorem 9.4 p.343 (17310–17316줄); 9.1 Central Limit Theorem for Bernoulli Trials, Theorem 9.2 p.330 (16687–16693줄), 연습문제 15 p.339–340 (17143–17161줄)"
     checked: original
-    note: "Theorem 9.4 는 a < b 일 때 P(a < (S_n − nµ)/√(nσ²) < b) 의 극한으로 중심극한정리를 진술한다. (3)의 (ii)는 분포수렴에서 이 꼴의 결론이 나온다는 것을 보인다. 9.1절은 이항분포의 S_n 을 표준화한 것을 S_n* 로 쓰고, 연습문제 15 의 (b)가 S_n* 의 누적분포를 그리게 한다."
+    note: "Theorem 9.4 는 a < b 일 때 P(a < (S_n − nµ)/√(nσ²) < b) 의 극한으로 중심극한정리를 진술한다. (3)의 (ii)는 분포수렴에서 이 꼴의 결론이 나온다는 것을 보인다. 9.1절은 이항분포의 S_n 을 표준화한 것을 S_n* 로 쓰고, 연습문제 15 의 (b)가 S_n* 의 누적분포를 그리게 하고 (c)가 그것을 정규분포의 누적분포와 견주게 한다. 예시 '성공 횟수를 표준화한 확률변수'는 이 S_n* 와 같은 대상이고, Theorem 9.2 는 그 S_n* 에 대하여 P(a ≤ S_n* ≤ b) 의 극한을 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

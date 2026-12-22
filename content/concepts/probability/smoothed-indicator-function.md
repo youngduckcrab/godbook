@@ -17,15 +17,15 @@ sources:
   - ref: vershynin-berry-esseen
     loc: "6.1. Smoothing, 식 (6.2) (p.10); 7. Smoothing, Lemma 7.1 과 그 증명 (p.12)"
     checked: original
-    note: "출처의 h_a 는 a 까지 1, a + ε 부터 0 이고 그 사이가 직선인 함수이고 'ε-smoothing function' 이라 부른다. 식 (7.1)은 지시함수 둘 사이에 h_a 가 있다는 것으로, (2)의 증명이 쓰는 것과 같은 부등식이다. 출처의 함수는 꺾이는 점에서 미분가능하지 않다."
+    note: "출처의 h_a 는 a 까지 1, a + ε 부터 0 이고 그 사이가 직선인 함수이고 'ε-smoothing function' 이라 부른다. 식 (7.1)은 지시함수 둘 사이에 h_a 가 있다는 것으로, (2)의 증명이 쓰는 것과 같은 부등식이다. 출처의 함수는 꺾이는 점에서 미분가능하지 않다. 반례 '직선으로 이은 비탈'의 함수가 이 h_a 와 같은 꼴이다."
   - ref: ross-fundamentals-stein-method
-    loc: "1.1절의 Proposition 1.2 의 2 와 그 증명 (p.5–6)"
+    loc: "1.1.1 Probability Metrics, Proposition 1.2 의 2 (p.5, 201–213줄)와 그 증명 (p.6, 219–229줄)"
     checked: original
-    note: "증명이 직선으로 이은 함수 h_{x,ε} 를 쓰고, 밀도가 C 이하이면 평균의 차가 Cε/2 이하임을 쓴다. (3)의 δ/(2√(2π)) 는 C = 1/√(2π) 인 이 어림과 같은 크기이다."
+    note: "증명이 직선으로 이은 함수 h_{x,ε} 를 쓰고, 밀도가 C 이하이면 평균의 차가 Cε/2 이하임을 쓴다. (3)의 δ/(2√(2π)) 는 이 어림에서 C = 1/√(2π), ε = δ 로 둔 값과 같다. 반례 '직선으로 이은 비탈'의 함수가 h_{x,ε} 와 같은 꼴이다."
   - ref: chatterjee-survey-stein-method
     loc: "1. Introduction, Proposition 1.1 의 증명 (p.2–3)"
     checked: original
-    note: "같은 모양의 직선으로 이은 함수 g 를 쓰고, 표준정규 밀도가 1/√(2π) 이하라는 것으로 평균의 차를 ε/√(2π) 이하로 누른다."
+    note: "같은 모양의 직선으로 이은 함수 g 를 쓰고, 표준정규 밀도가 1/√(2π) 이하라는 것으로 평균의 차를 ε/√(2π) 이하로 누른다. g 도 반례 '직선으로 이은 비탈'의 함수와 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
