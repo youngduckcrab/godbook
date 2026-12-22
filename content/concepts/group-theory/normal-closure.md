@@ -12,7 +12,7 @@ sources:
   - ref: macdonald-modern-algebra
     loc: "Normal Subgroups 절의 소절 The New Normal, Exercise 'Generated Normal Subgroup' (exe-generated-normal-subgroup), source/main.ptx:5472–5496; Presentations 절의 소절 What is a Presentation?, Definition 'Generated Normal Subgroup' (def-gen-normal-subgroup), source/main.ptx:6524–6535, Theorem 'UMP of a Presentation' (thm-ump-presentation)의 증명, source/main.ptx:6572–6580"
     checked: original
-    note: "출처는 이 부분군을 두 번 정의한다. 연습문제에서는 A 를 포함하는 정규부분군 전체의 교집합으로 정의하고 정규부분군이라는 것과 원소의 꼴을 보이라고 하며, 정의에서는 원소의 꼴 (2)로 정의한다. 두 곳 모두 기호는 ⟨R⟩^N 이다. 이 항목은 켤레 전체의 집합이 생성하는 부분군으로 정의하고 (1)과 (2)에서 두 정의와 같음을 증명한다. 표시의 보편 성질의 증명은 (3)의 한 방향을 'smallest normal subgroup containing' 이라는 말로 쓴다."
+    note: "출처는 이 부분군을 두 번 정의한다. 연습문제에서는 A 를 포함하는 정규부분군 전체의 교집합으로 정의하고 정규부분군이라는 것과 원소의 꼴을 보이라고 하며, 정의에서는 원소의 꼴 (2)로 정의한다. 기호는 연습문제에서 ⟨A⟩^N, 정의에서 ⟨R⟩^N 이다. 이 항목은 켤레 전체의 집합이 생성하는 부분군으로 정의하고 (1)과 (2)에서 두 정의와 같음을 증명한다. 표시의 보편 성질의 증명은 (3)의 한 방향을 'smallest normal subgroup containing' 이라는 말로 쓴다."
   - ref: mathlib4-free-groups
     loc: "PresentedGroup.lean:80–95 (map, mk_eq_one_iff, one_of_mem), 147–155 (closure_rels_subset_ker), 182–189 (equivPresentedGroup)"
     checked: original

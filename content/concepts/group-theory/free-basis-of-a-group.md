@@ -18,7 +18,7 @@ sources:
     checked: original
     note: "출처의 lift 를 B 에서 G 로의 포함 함수에 쓴 것이 이 항목의 λ_B 이고, 그 상이 B 가 생성하는 부분군이라는 것이 range_lift_eq_closure 이다."
   - ref: macdonald-modern-algebra
-    loc: "Free Groups 절, Definition 'Free Group' 과 Theorem 'Universal Mapping Property for Free Groups', source/main.ptx:6445–6497"
+    loc: "Free Groups 절, Definition 'Free Group' 과 Theorem 'Universal Mapping Property for Free Groups', source/main.ptx:6445–6458, 6476–6496"
     checked: original
     note: "출처는 집합 A 에서 만든 자유군 F(A) 를 다룬다. (3)의 첫 문장과 (4)의 (가) ⇒ (나)는 F(A) 와 그 보편 성질을 아무 군과 그 부분집합의 말로 옮긴 것이다."
 status: reviewed

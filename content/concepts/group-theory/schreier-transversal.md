@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처의 슈라이어 대표계는 오른쪽 잉여류의 대표계이고 앞부분에 닫혀 있다. 이 항목은 왼쪽 잉여류와 뒷부분을 쓰며, 두 정의는 역원을 취해 서로 옮겨진다((2)의 (iii)). 출처는 'The existence of Schreier transversals is a standard exercise in Zorn’s Lemma.' 라 적고 Lemma 3.1.1 에서 초른 보조정리로 존재를 증명한다. (4)의 증명은 그 논법에서 극대 원소를 원소의 개수가 가장 많은 것으로 바꾼 것이고, 그래서 지표가 유한한 부분군만 다룬다. (3)은 글자의 정렬 순서에서 대표계를 정하므로 초른 보조정리를 쓰지 않는다."
   - ref: kapovich-myasnikov-stallings-foldings
-    loc: "Proposition 6.7, p. 15; Historical Note 6.9, p. 15–16"
+    loc: "Definition 6.5 와 Lemma 6.6, p. 14; Proposition 6.7, p. 15; Historical Note 6.9, p. 15–16"
     checked: original
-    note: "출처는 밑점까지의 길이가 가장 짧은 경로로 된 생성나무로 자유 기저를 만든다. 낱말로 옮기면 잉여류마다 길이가 가장 짧은 대표를 뽑는 것이고, (3)의 대표계도 길이가 가장 짧은 대표로 되어 있다. Historical Note 6.9 는 닐센의 논법이 'a particular choice of well-ordering on F(X)' 를 쓴다고 적는다."
+    note: "출처는 밑점까지의 길이가 가장 짧은 경로로 된 생성나무로 자유 기저를 만든다. 그런 나무가 있다는 것이 Lemma 6.6 이고, 증명은 나무를 귀납으로 만든다. 낱말로 옮기면 잉여류마다 길이가 가장 짧은 대표를 뽑는 것이고, (3)의 대표계도 길이가 가장 짧은 대표로 되어 있다. Historical Note 6.9 는 닐센의 논법이 'a particular choice of well-ordering on F(X)' 를 쓴다고 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

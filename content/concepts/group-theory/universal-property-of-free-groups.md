@@ -11,13 +11,13 @@ requires: [set, subset, function, injective-surjective-bijective, inverse-functi
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Free Groups 절, Theorem 'Universal Mapping Property for Free Groups' (thm-ump-free), source/main.ptx:6476–6497; Bases, Free Modules, Vector Spaces 장의 소절 Generated Modules (subsec-generated-modules), source/main.ptx:14457"
+    loc: "Free Groups 절, Theorem 'Universal Mapping Property for Free Groups' (thm-ump-free), source/main.ptx:6476–6496; Bases, Free Modules, Vector Spaces 장의 소절 Generated Modules (subsec-generated-modules), source/main.ptx:14454–14458"
     checked: original
     note: "출처의 진술은 (1)의 첫 문장이다. 출처는 값을 (1)의 식으로 정하고 이웃한 역글자 쌍을 지워도 값이 같다는 것을 보인 뒤, 준동형이라는 것과 유일성은 'left as an exercise' 라 적는다. 소절 Generated Modules 에는 모든 군이 자유군의 몫이라는 말이 있고, 이것은 (2)의 (i)의 마지막 문장과 준동형 정리를 합친 것이다. 이 항목은 값을 낱말의 자유 모노이드 위에서 먼저 정하고 줄인 낱말로 제한한다."
   - ref: mathlib4-free-groups
-    loc: "FreeGroup/Basic.lean:618–630 (ext_hom), 652–735 (lift 와 그 성질), 740–847 (map, freeGroupCongr), 850–864 (prod)"
+    loc: "FreeGroup/Basic.lean:618–630 (ext_hom), 652–735 (lift 와 그 성질), 740–847 (map, freeGroupCongr), 850–864 (prod), 886–918 (sum)"
     checked: original
-    note: "출처의 lift 는 함수 α → β 전체와 준동형 FreeGroup α →* β 전체 사이의 전단사로, (1)의 마지막 문장과 같은 꼴이다. range_lift_eq_closure 와 lift_surjective_iff_closure_range_eq_top 이 (2)의 (i), map 과 map.id, map.comp, map_injective, map_surjective, map_bijective 가 (4)에 해당한다. prod 는 (2)의 (i)의 마지막 문장에 나오는, 항등함수가 정하는 준동형이다. 단사인 h 에서 map h 가 단사라는 것을 출처는 h 의 왼쪽 역함수로 보이고, 이 항목은 줄인 낱말이 줄인 낱말로 간다는 것으로 보인다."
+    note: "출처의 lift 는 함수 α → β 전체와 준동형 FreeGroup α →* β 전체 사이의 전단사로, (1)의 마지막 문장과 같은 꼴이다. range_lift_eq_closure 와 lift_surjective_iff_closure_range_eq_top 이 (2)의 (i), map 과 map.id, map.comp, map_injective, map_surjective, map_bijective 가 (4)에 해당한다. prod 는 (2)의 (i)의 마지막 문장에 나오는, 항등함수가 정하는 준동형이다. sum 은 덧셈군 α 에서 항등함수가 정하는 값이고 sum.map_mul 이 곱을 합으로 옮긴다는 식이다. 예시 '지수의 합'은 모든 글자의 값을 1 로 두는 같은 종류의 준동형이다. 단사인 h 에서 map h 가 단사라는 것을 출처는 h 의 왼쪽 역함수로 보이고, 이 항목은 줄인 낱말이 줄인 낱말로 간다는 것으로 보인다."
   - ref: niu-finitely-generated-free-groups
     loc: "Appendix A, Theorem 8, Corollary 1, p. 8"
     checked: original

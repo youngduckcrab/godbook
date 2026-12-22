@@ -11,9 +11,9 @@ requires: [set, subset, function, injective-surjective-bijective, inverse-functi
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Bases, Free Modules, Vector Spaces 장의 소절 Generated Modules (subsec-generated-modules), source/main.ptx:14454–14458; Presentations 절의 소절 What is a Presentation?, Theorem 'UMP of a Presentation' (thm-ump-presentation), source/main.ptx:6564–6581"
+    loc: "Bases, Free Modules, Vector Spaces 장의 소절 Generated Modules (subsec-generated-modules), source/main.ptx:14454–14458; Finitely Presented Modules 절 (sec-modpres) 첫머리, source/main.ptx:16389–16392; Sage and Groups 절의 소절 Sage and Finitely Presented Groups (subsec-sage-presentation), source/main.ptx:22833–22837; Presentations 절의 소절 What is a Presentation?, Theorem 'UMP of a Presentation' (thm-ump-presentation), source/main.ptx:6564–6581"
     checked: original
-    note: "소절 Generated Modules 는 모든 군에 표시가 있고 그래서 'every group can be expressed as the quotient of a free group' 이라고 증명 없이 적는다. (1)이 그 말이다. Presentations 절의 소절 Every Group is a Quotient of a Free Group (source/main.ptx:6609–6613)은 제목만 있고 본문이 비어 있다. 증명은 표시의 보편 성질과 준동형 정리로 이 사이트가 썼다."
+    note: "소절 Generated Modules 는 모든 군에 표시가 있고 그래서 'every group can be expressed as the quotient of a free group' 이라고 증명 없이 적는다. (1)이 그 말이다. Presentations 절의 소절 Every Group is a Quotient of a Free Group (source/main.ptx:6609–6613)은 제목만 있고 본문이 비어 있다. Finitely Presented Modules 절은 'We proved that every group was the quotient of a free group' 이라고 되돌아보고, 소절 Sage and Finitely Presented Groups 도 'all groups can be constructed as quotients of free groups' 라고 적는다. 증명은 표시의 보편 성질과 준동형 정리로 이 사이트가 썼다."
   - ref: mathlib4-free-groups
     loc: "FreeGroup/Basic.lean:850–864 (prod); PresentedGroup.lean:125–136 (generated_by), 157–174 (toGroup, toGroup.unique)"
     checked: original

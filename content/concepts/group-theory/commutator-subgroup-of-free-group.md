@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 글자가 둘인 자유군 G 와 H = [G, G] 에서 잉여류의 케일리 그래프가 평면을 정사각형으로 채우는 그림이 되고 변에 aba⁻¹b⁻¹ 이 적힌다고 적는다. (1)의 대표계 T 는 그 그림의 꼭짓점마다 가는 길을 하나씩 정한 것이다."
   - ref: niu-finitely-generated-free-groups
-    loc: "부록 B, Theorem 14, p. 10; Theorem 2 의 증명, p. 4"
+    loc: "부록 B, Theorem 14, p. 10; 부록 A, Corollary 2, p. 8; Theorem 3 의 증명, p. 4; Theorem 2 와 그 증명, p. 2–3"
     checked: original
-    note: "Theorem 14 는 유한생성 자유군의 자명하지 않은 정규부분군의 지표가 무한하면 그 부분군은 유한생성이 아니라는 것이다. 글자가 둘일 때의 (3)은 이것을 교환자 부분군에 쓴 경우이다. 부록에는 Theorem 14 의 증명이 적혀 있지 않다. 이 항목은 자유 기저를 적어 보여서 증명한다."
+    note: "Theorem 14 는 유한생성 자유군의 자명하지 않은 정규부분군의 지표가 무한하면 그 부분군은 유한생성이 아니라는 것이다. 글자가 둘일 때의 (3)은 이것을 교환자 부분군에 쓴 경우이다. 부록 A 의 Corollary 2 도 같은 진술이고, 부록에는 둘 다 증명이 적혀 있지 않다. Theorem 3 의 증명이 이것을 쓴다. 이 항목은 자유 기저를 적어 보여서 증명한다. Theorem 2 는 F_m 이 F_n 과 동형인 부분군을 갖는 m, n 을 묻는다. m, n 이 2 이상이면 랭크가 다른 두 자유군이 서로의 부분군과 동형이고, 반례 '서로의 부분군과 동형이지만 동형이 아닌 두 군'은 한쪽의 랭크가 유한하지 않은 경우이다."
   - ref: kapovich-myasnikov-stallings-foldings
     loc: "14절 첫머리, p. 38"
     checked: original

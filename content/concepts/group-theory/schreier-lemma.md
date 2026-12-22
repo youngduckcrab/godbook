@@ -11,7 +11,7 @@ requires: [set, subset, cartesian-product, finite-set, number-of-elements-is-uni
 proof: full
 sources:
   - ref: mathlib4-free-groups
-    loc: "GroupTheory/Schreier.lean:67–94 (closure_mul_image_mul_eq_top), 96–111 (closure_mul_image_eq), 141–170 (exists_finset_card_le_mul, fg_of_index_ne_zero, rank_le_index_mul_rank)"
+    loc: "GroupTheory/Schreier.lean:67–94 (closure_mul_image_mul_eq_top), 96–111 (closure_mul_image_eq), 141–178 (exists_finset_card_le_mul, fg_of_index_ne_zero, rank_le_index_mul_rank)"
     checked: original
     note: "출처는 오른쪽 대표계 R 과 원소 g·(g 의 대표)⁻¹ 로 진술하고, 이 항목은 왼쪽 대표계로 진술한다. 출처는 1 ∈ R 을 가정한다. 이 항목의 (1)은 T 가 항등원을 원소로 갖는다고 가정하지 않으며, 그 대신 증명에서 T ∩ H 의 원소 t₀ 으로 켤레를 취한다. (2)의 개수의 상계는 exists_finset_card_le_mul 의 것이다."
 status: reviewed

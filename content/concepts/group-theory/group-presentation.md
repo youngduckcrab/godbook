@@ -18,9 +18,9 @@ sources:
     checked: original
     note: "정의는 자유군을 normalClosure rels 로 나눈 몫이다. mk_eq_one_iff 와 mk_eq_mk_of_mul_inv_mem 이 (1), closure_range_of 가 (2), toGroup 과 toGroup.unique 가 (3)의 존재와 유일성, map 이 (8)에 해당한다. map 의 가정은 관계가 관계로 간다는 것이고, (8)은 관계가 정규닫힘 안으로 간다는 것만 가정한다."
   - ref: moller-fundamental-group-covering-spaces
-    loc: "4.1절, p. 14 (매듭의 군)"
+    loc: "4.1절, p. 14 (매듭의 군); 7절의 Example 7.13, p. 23; 4절의 Example 4.2, p. 10"
     checked: original
-    note: "출처는 두 수 m, n 에 대한 매듭의 여공간의 기본군으로 표시 ⟨a, b | a^m = b^n⟩ 를 얻는다. 확인 질문의 표시는 m = 2, n = 3 인 경우이다."
+    note: "4.1절은 서로소인 두 자연수 m, n 이 정하는 매듭의 여공간의 기본군으로 표시 ⟨a, b | a^m = b^n⟩ 를 얻고, Example 7.13 은 서로소라는 가정 없이 다른 공간의 기본군으로 같은 표시를 얻는다. 확인 질문의 표시는 m = 2, n = 3 인 경우이다. Example 4.2 는 위수가 2, 3 인 두 순환군의 자유곱이 PSL(2, ℤ) 라고 증명 없이 적는다. 그 자유곱은 표시 ⟨a, b | a², b³⟩ 으로 정한 군이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

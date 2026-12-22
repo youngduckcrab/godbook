@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "Corollary 8.4 는 유한생성 자유군 F 와 지표가 i 인 부분군 H 에서 'rk(H) − 1 = i(rk(F) − 1)' 이라는 것이고, (1)과 같은 식이다. 출처는 부분군의 그래프의 변과 꼭짓점의 개수에서 이 식을 얻고, 이 항목은 자명한 쌍의 개수를 센다. 꼭짓점이 왼쪽 대표계의 원소에, 생성나무의 변이 자명한 쌍에 해당한다."
   - ref: niu-finitely-generated-free-groups
-    loc: "부록 B, Theorem 15 와 그 증명, p. 10"
+    loc: "부록 B, Theorem 15 와 그 증명, p. 10; Theorem 3 과 그 증명, p. 3–4"
     checked: original
-    note: "출처는 랭크가 n 인 자유군의 지표가 e 인 부분군이 랭크가 '1 + e(n − 1)' 인 자유군이라는 것을 Nielsen-Schreier theorem 이라는 이름으로 적고, 피복 공간의 오일러 지표로 증명한다. 이 항목은 공간을 쓰지 않는다."
+    note: "출처는 랭크가 n 인 자유군의 지표가 e 인 부분군이 랭크가 '1 + e(n − 1)' 인 자유군이라는 것을 Nielsen-Schreier theorem 이라는 이름으로 적고, 피복 공간의 오일러 지표로 증명한다. 이 항목은 공간을 쓰지 않는다. Theorem 3 은 F_m 이 F_n 과 동형인 정규부분군을 갖는 m, n 을 묻고, 증명에서 이 공식으로 나누어떨어진다는 조건을 얻는다. 확인 질문 '랭크가 $3$인 자유군이 랭크가 $4$인 부분군을 지표가 유한하게 가질 수 있는가?'가 같은 조건을 쓴다."
   - ref: moller-fundamental-group-covering-spaces
-    loc: "7절, Exercise 7.18, p. 25"
+    loc: "7절, Example 7.16 의 셋째 예와 Exercise 7.18, p. 25"
     checked: original
-    note: "출처는 랭크가 유한한 자유군 G 와 부분군 H 에서 H 가 자유군임과 |G : H|(rk(G) − 1) = rk(H) − 1 을 보이라는 연습문제로 싣고, 오일러 지표를 쓰면 쉽게 풀린다고 적는다. 지표가 유한하다는 가정은 문장에 적혀 있지 않다."
+    note: "Exercise 7.18 은 랭크가 유한한 자유군 G 와 부분군 H 에서 H 가 자유군임과 |G : H|(rk(G) − 1) = rk(H) − 1 을 보이라는 문제이고, 오일러 지표를 쓰면 쉽게 풀린다고 적는다. 지표가 유한하다는 가정은 문장에 적혀 있지 않다. Example 7.16 의 셋째 예는 글자가 둘인 자유군에서 제곱을 모두 포함하는 가장 작은 부분군이고 잉여류 넷을 적는다. 예시 '랭크가 $2$이고 지표가 $4$인 부분군'의 부분군과 같다."
   - ref: mathlib4-free-groups
     loc: "GroupTheory/Schreier.lean:170–178 (rank_le_index_mul_rank)"
     checked: original

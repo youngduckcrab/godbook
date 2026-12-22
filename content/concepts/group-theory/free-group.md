@@ -20,7 +20,7 @@ sources:
   - ref: kapovich-myasnikov-stallings-foldings
     loc: "3절 첫머리, p. 5–6"
     checked: original
-    note: "출처는 유한집합 X 에 대해 줄인 낱말 전체에 '이어 붙이고 줄이기'의 곱을 주어 F(X) 를 정의하며, 이 항목과 같은 구성이다. 군이 된다는 것은 'not quite trivial' 이라 적고 다른 문헌을 인용한다. 원소의 줄인 낱말의 길이에 기호를 준다."
+    note: "출처는 유한집합 X 에 대해 줄인 낱말 전체에 이어 붙인 뒤 줄이는 곱을 주어 F(X) 를 정의하며, 이 항목과 같은 구성이다. 군이 된다는 것은 'not quite trivial' 이라 적고 다른 문헌을 인용한다. 원소의 줄인 낱말의 길이에 기호를 준다."
   - ref: niu-finitely-generated-free-groups
     loc: "Appendix A, Definition 1, Theorem 7, p. 8"
     checked: original

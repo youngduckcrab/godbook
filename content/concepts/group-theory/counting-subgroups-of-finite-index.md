@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "Proposition 8.3 은 자유군 F(X) 의 부분군 H 의 지표가 유한한 것이 H 의 그래프가 유한하고 X-정칙인 것과 같고, 지표가 꼭짓점의 개수라는 것이다. X-정칙은 꼭짓점마다 글자와 역글자 하나하나에 대해 나가는 변이 정확히 하나씩 있다는 뜻이다. 꼭짓점에 1, …, k 의 이름을 붙이면 글자마다 치환이 하나씩 나오고, 이것이 (1)과 (2)의 증명에서 세는 준동형이다. 이 항목은 그 준동형의 개수에서 부분군의 개수를 얻는다."
   - ref: niu-finitely-generated-free-groups
-    loc: "Theorem 5, p. 5; Theorem 6 의 증명, p. 6–7"
+    loc: "Theorem 5 와 그 증명, p. 5–6; Theorem 6 의 증명, p. 6–7"
     checked: original
     note: "Theorem 5 는 글자가 둘인 자유군의 지표가 3 인 부분군을 모두 적으라는 문제이고, Theorem 6 의 증명은 지표가 3 인 피복 공간의 그림 가운데 넷이 정규라고 적는다. (5)에서 n = 2, p = 3 으로 두어도 정규부분군은 4 개이다."
 status: reviewed

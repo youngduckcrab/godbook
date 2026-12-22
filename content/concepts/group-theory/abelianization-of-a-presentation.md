@@ -13,11 +13,11 @@ sources:
   - ref: macdonald-modern-algebra
     loc: "Products and the Isomorphism Theorems 절의 소절 The First Isomorphism Theorem, Example 'Abelianization' (ex-abelianization), source/main.ptx:5940–5957"
     checked: original
-    note: "출처는 군을 교환자 부분군으로 나눈 몫군을 아벨화라 부르고, 아벨군으로 가는 준동형이 그것을 하나뿐인 방법으로 거친다고 설명한다. 표시로 정한 군의 아벨화를 계산하는 (2)–(5)의 진술과 증명은 이 사이트가 썼다."
+    note: "출처는 군을 교환자 부분군으로 나눈 몫군을 아벨화라 부르고, 아벨군으로 가는 준동형이 그것을 하나뿐인 방법으로 거친다고 설명한다. 이 항목의 (2)–(5)는 군이 표시로 주어졌을 때 그 아벨화를 계산하는 진술이고, 출처의 이 예는 표시를 다루지 않는다."
   - ref: moller-fundamental-group-covering-spaces
-    loc: "7절의 Example 7.13, p. 23"
+    loc: "7절의 Example 7.13, p. 23; 4절의 Corollary 4.10 과 그 뒤의 문장, p. 13"
     checked: original
-    note: "출처는 관계 하나 aᵐ = bⁿ 으로 정한 군의 아벨화가 정수의 덧셈군과 위수가 d 인 순환군의 직곱이라고 적는다(d 는 m 과 n 의 최대공약수). 관계에 ab = ba 를 더한 표시로 아벨화를 적는 것이 (3)의 방법이고, 둘째 확인 질문은 m = 4, n = 6 인 경우이다."
+    note: "출처는 관계 하나 aᵐ = bⁿ 으로 정한 군의 아벨화가 정수의 덧셈군과 위수가 d 인 순환군의 직곱이라고 적는다(d 는 m 과 n 의 최대공약수). 관계에 ab = ba 를 더한 표시로 아벨화를 적는 것이 (3)의 방법이고, 둘째 확인 질문은 m = 4, n = 6 인 경우이다. Corollary 4.10 은 콤팩트 곡면의 기본군을 관계가 하나인 표시로 적고, 그 뒤에서 아벨화를 증명 없이 적는다. 방향을 줄 수 있는 곡면에서 g = 1 인 경우가 (7)의 ⟨a, b | ab = ba⟩ 이다. 방향을 줄 수 없는 곡면에서는 표시 ⟨a₁, …, a_g | ∏aᵢ²⟩ 의 아벨화를 ℤ^g × ℤ/2 라고 인쇄했는데, (5)로 계산하면 ℤ 의 개수는 g − 1 이다. g = 1 이면 이 군은 위수가 2 이다."
   - ref: kapovich-myasnikov-stallings-foldings
     loc: "6절의 Remark 6.10, p. 16"
     checked: original

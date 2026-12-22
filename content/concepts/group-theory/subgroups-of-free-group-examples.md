@@ -13,7 +13,7 @@ sources:
   - ref: moller-fundamental-group-covering-spaces
     loc: "7절, Example 7.16 과 Exercise 7.17, p. 24–25"
     checked: original
-    note: "Example 7.16 의 첫 예 H = ⟨a², ab, b²⟩ 는 (1)의 H₃ 과 같은 부분군이다. 출처는 지표가 2 라서 정규부분군이라는 것과 랭크가 3 이라는 것을 적는다. Exercise 7.17 의 H = ⟨a², b², aba⁻¹, bab⁻¹⟩ 는 지표가 3 인 부분군으로, 잉여류 위의 두 글자의 움직임을 그리라는 문제이다. (3)의 부분군도 두 글자가 잉여류를 둘씩 맞바꾸는 같은 종류의 예이다. 출처는 오른쪽 잉여류를 쓴다."
+    note: "Example 7.16 의 첫 예 H = ⟨a², ab, b²⟩ 는 (1)의 H₃ 과 같은 부분군이다. 출처는 지표가 2 라서 정규부분군이라는 것과 랭크가 3 이라는 것을 적는다. Exercise 7.17 의 H = ⟨a², b², aba⁻¹, bab⁻¹⟩ 는 지표가 3 인 부분군으로, 잉여류 위의 두 글자의 움직임을 그리라는 문제이다. a, b 를 x, y 로 바꾸면 반례 '$C$를 켤레한 것은 $C$와 다르다'의 xCx⁻¹ 이다. (3)의 부분군도 두 글자가 잉여류를 둘씩 맞바꾸는 같은 종류의 예이다. 출처는 오른쪽 잉여류를 쓴다."
   - ref: niu-finitely-generated-free-groups
     loc: "Theorem 5 와 그 증명, p. 5–6; Theorem 6 의 증명, p. 6–7"
     checked: original

@@ -11,13 +11,13 @@ requires: [set, subset, function, finite-set, number-of-elements-is-unique, grou
 proof: full
 sources:
   - ref: mathlib4-free-groups
-    loc: "FreeGroup/Reduce.lean:406–422 (eq_of_commute_of_of, isCyclic_iff_subsingleton, isMulCommutative_iff_subsingleton), 439–477 (norm, norm_inv_eq, norm_of_zpow)"
+    loc: "FreeGroup/Reduce.lean:406–422 (eq_of_commute_of_of, isCyclic_iff_subsingleton, isMulCommutative_iff_subsingleton), 395–404 (eq_of_of_zpow_eq_of_zpow, eq_of_of_pow_eq_of_pow), 439–477 (norm, norm_inv_eq, norm_of_zpow)"
     checked: original
-    note: "eq_of_commute_of_of 는 두 생성원이 교환되면 같다는 것으로 (4)의 첫 문장이고, isMulCommutative_iff_subsingleton 은 자유군이 아벨군인 것이 생성원의 집합의 원소가 하나 이하인 것과 같다는 것으로 (4)의 (i)과 (ii)의 아벨군에 관한 부분이다. norm 은 이 사이트의 길이이고, norm_of_zpow 는 생성원 하나의 거듭제곱의 길이를 준다. (1)의 (ii)는 아무 원소의 거듭제곱의 길이를 준다."
+    note: "eq_of_commute_of_of 는 두 생성원이 교환되면 같다는 것으로 (4)의 첫 문장이고, isMulCommutative_iff_subsingleton 은 자유군이 아벨군인 것이 생성원의 집합의 원소가 하나 이하인 것과 같다는 것으로 (4)의 (i)과 (ii)의 아벨군에 관한 부분이다. eq_of_of_zpow_eq_of_zpow 는 서로 다른 두 생성원의 거듭제곱이 같으면 지수가 둘 다 0 이라는 것이고, (4)의 첫 문장의 증명에서 t 가 s 의 거듭제곱이 아니라고 하는 것이 그 특수한 경우이다. norm 은 이 사이트의 길이이고, norm_of_zpow 는 생성원 하나의 거듭제곱의 길이를 준다. (1)의 (ii)는 아무 원소의 거듭제곱의 길이를 준다."
   - ref: kapovich-myasnikov-stallings-foldings
     loc: "Proposition 7.10 의 증명, p. 19; Remark 9.13, p. 28"
     checked: original
-    note: "Proposition 7.10 의 증명은 g = f d f⁻¹ 로 쓰고 부분 낱말 d 가 'cyclically reduced' 이면 모든 i ≥ 1 에서 gⁱ 의 줄인 꼴이 f dⁱ f⁻¹ 이라는 것을 증명 없이 쓴다. 이것이 (1)의 (ii)이고, d 가 (1)의 c 이다. Remark 9.13 은 'cyclically reduced' 를 첫 글자가 끝 글자의 역이 아니라는 뜻으로 설명한다."
+    note: "Proposition 7.10 의 증명은 g = f d f⁻¹ 로 쓰고 모든 i ≥ 1 에서 gⁱ 의 줄인 꼴이 f dⁱ f⁻¹ 이라는 것을 증명 없이 쓴다. 이것이 (1)의 (ii)이고, d 가 (1)의 c 이다. 출처에는 'the subword f of g is cyclically reduced' 라고 인쇄되어 있는데, 이 조건이 필요한 부분 낱말은 f 가 아니라 d 이다. Remark 9.13 은 'cyclically reduced' 를 첫 글자가 끝 글자의 역이 아니라는 뜻으로 설명한다."
   - ref: niu-finitely-generated-free-groups
     loc: "Theorem 2 의 증명 첫 문단, p. 2"
     checked: original
