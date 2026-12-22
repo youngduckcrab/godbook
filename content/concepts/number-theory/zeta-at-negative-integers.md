@@ -14,8 +14,8 @@ sources:
     loc: "2.2절 Value at negative integers, p.10; 2.3절 First proof of the functional equation, p.11"
     checked: original
     note: "출처는 z/(exp(z) − 1) 의 전개식의 계수로 정한 베르누이 수 B_n 과 경로 적분으로 ζ(1 − n) = (−1)^(1−n) B_n/n 을 얻고, 여기에서 0, −1, −3, −5, −7 에서의 값을 적는다. 값은 (3)과 같다. −9 에서의 값은 출처의 B_10 = 5/66 을 그 식에 넣으면 나온다. p.11 은 함수 방정식으로 거꾸로 짝수에서의 값을 구한다. p.10 에는 B_1 = 1 로 인쇄되어 있는데, 그 전개식의 z 의 계수는 −1/2 이고 ζ(0) = −1/2 은 −1/2 을 넣은 값이다. 예시 '분모를 다시 세기'의 −1/252 와 확인 질문 'ζ(−1) 을 (1)로'의 −1/12 는 p.10 에 있는 값이고, p.11 은 (1)과 같은 관계를 반대 방향으로 써서 ζ(2n) 이 유리수에 π^(2n) 을 곱한 수임을 읽는다(확인 질문 '유리수라는 말이 놀라운가요?'의 첫 문장)."
-  - ref: mathlib4-zeta
-    loc: "riemannZeta_two_mul_nat (HurwitzZetaValues.lean:200–214), riemannZeta_neg_nat_eq_bernoulli' (HurwitzZetaValues.lean:241–249), riemannZeta_neg_nat_eq_bernoulli (HurwitzZetaValues.lean:255–259), riemannZeta_neg_three (HurwitzZetaValues.lean:265–267), riemannZeta_neg_five (HurwitzZetaValues.lean:269–271)"
+  - ref: mathlib4-fourier-gamma
+    loc: "riemannZeta_two_mul_nat (Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean:200–214), riemannZeta_neg_nat_eq_bernoulli' (Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean:241–249), riemannZeta_neg_nat_eq_bernoulli (Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean:255–259), riemannZeta_neg_three (Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean:265–267), riemannZeta_neg_five (Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean:269–271)"
     checked: original
     note: "0 이하의 정수에서의 값을 베르누이 수로 적은 두 꼴과, −3 과 −5 에서의 값이다. riemannZeta_two_mul_nat 의 주석은 ζ(2k) 의 공식과 음의 정수에서의 값이 함수 방정식을 거쳐 동치라고 적는다. (1)이 그 관계이다."
   - ref: loeffler-stoll-formalizing-zeta
