@@ -5,10 +5,9 @@ summary: 집합 위의 자유군과 생성원·관계로 군을 주는 표시, �
 level: undergrad
 order: 41
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, combinatorics-and-graphs, topology-intro, topology-2, complex-numbers, complex-analysis, homotopy-and-fundamental-group, discrete-probability, mathematical-logic-intro, computability-and-incompleteness, category-theory-intro, matrix-groups-and-lie-algebras]
+requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, combinatorics-and-graphs, topology-intro, topology-2, complex-numbers, complex-analysis, homotopy-and-fundamental-group, discrete-probability, mathematical-logic-intro, computability-and-incompleteness, modules-over-euclidean-domains, category-theory-intro, matrix-groups-and-lie-algebras]
 status: in-progress
 planned_units:
-  - 자유군
   - 군의 표시
   - 자유곱과 융합곱
   - 자유군의 부분군
