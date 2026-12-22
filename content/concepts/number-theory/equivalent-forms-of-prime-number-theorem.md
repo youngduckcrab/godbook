@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, real-order-axioms, order-properties-of-reals,
 proof: full
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "13절 Completion of the Proof, Theorem 13.1 의 증명의 Step 1–3 (pp. 23–24); 12절 Asymptotic Behavior of ϑ(x), Remark 12.4 (p. 23); 2절 Prime Number Theorem, Remark 2.3 (p. 5)"
+    loc: "13절 Completion of the Proof, Theorem 13.1 의 증명의 Step 1–3 (pp. 23–24); 12절 Asymptotic Behavior of ϑ(x), Remark 12.4 (p. 23); 2절 Prime Number Theorem, Table 1 과 Remark 2.3 (p. 5)"
     checked: original
-    note: "진술 (1)의 오른쪽 부등식은 출처의 Step 1, 왼쪽 부등식은 Step 2 의 것이다. 출처는 ϑ(x)/x 가 1 로 수렴한다는 것을 앞에서 얻은 뒤 이 두 부등식에서 상극한과 하극한으로 π(x)log x/x 가 1 로 수렴한다는 것을 얻는다. 거꾸로 π(x) ∼ x/log x 에서 ϑ(x) ∼ x 가 나온다는 것은 Remark 12.4 가 증명 없이 'One can show that' 으로 적고 두 식이 서로 동치라고 말한다. 이 항목은 극한이 1 이라는 가정 없이 비의 차가 0 으로 간다는 것을 ε 꼴로 보여 두 방향과 임의의 극한 L 을 함께 얻고, 출처의 상극한·하극한은 쓰지 않는다. ψ 를 포함한 비교는 체비쇼프 함수 ψ 항목의 (4)와 (5)로 한다. 출처의 Remark 2.3 은 f(x) = x² + x, g(x) = x² 를 들어 f(x) ∼ g(x) 이어도 f(x) − g(x) 가 유계가 아닐 수 있다고 적으며, 반례 '(3)을 함수의 차로 읽으면: ψ 와 ϑ' 와 발상이 같다."
+    note: "진술 (1)의 오른쪽 부등식은 출처의 Step 1, 왼쪽 부등식은 Step 2 의 것이다. 출처는 ϑ(x)/x 가 1 로 수렴한다는 것을 앞에서 얻은 뒤 이 두 부등식에서 상극한과 하극한으로 π(x)log x/x 가 1 로 수렴한다는 것을 얻는다. 거꾸로 π(x) ∼ x/log x 에서 ϑ(x) ∼ x 가 나온다는 것은 Remark 12.4 가 증명 없이 'One can show that' 으로 적고 두 식이 서로 동치라고 말한다. 이 항목은 극한이 1 이라는 가정 없이 비의 차가 0 으로 간다는 것을 ε 꼴로 보여 두 방향과 임의의 극한 L 을 함께 얻고, 출처의 상극한·하극한은 쓰지 않는다. ψ 를 포함한 비교는 체비쇼프 함수 ψ 항목의 (4)와 (5)로 한다. 출처의 Remark 2.3 은 f(x) = x² + x, g(x) = x² 를 들어 f(x) ∼ g(x) 이어도 f(x) − g(x) 가 유계가 아닐 수 있다고 적으며, 반례 '(3)을 함수의 차로 읽으면: ψ 와 ϑ' 와 발상이 같다. 예 '세 비의 값' 이 쓰는 소수의 개수 168 과 78498 은 Table 1 에도 있다."
   - ref: stein-elementary-number-theory
     loc: "1.2.5 소절 How Many Primes are There?, Question 1.2.8 뒤의 정의와 Table 1.1 (pp. 15–16)"
     checked: original

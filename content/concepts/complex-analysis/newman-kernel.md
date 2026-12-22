@@ -11,7 +11,7 @@ requires: [complex-number, complex-field, complex-conjugate, modulus-of-complex-
 proof: full
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "10절 Newman's Tauberian Theorem, Step 5 와 (10.7), (10.8) (p.18), Step 6a (pp.18–19)"
+    loc: "10절 Newman's Tauberian Theorem, Step 5 와 (10.7), (10.8) (p.18), Step 6a (p.18)"
     checked: original
     note: "(2)는 출처의 (10.7), (3)은 (10.8)이다. 출처의 (10.7)은 절댓값의 등식 |1/z + z/R²| = 2|Re z|/R² 이고, 이 항목은 절댓값을 취하기 전의 등식 k_R(z) = 2 Re z/R² 를 적는다. (4)는 출처의 Step 5 와 Step 6a 가 (10.4), (10.5)와 함께 두 번 하는 어림을 하나로 묶은 것이다. 출처는 1/z + z/R² 에 이름과 기호를 붙이지 않는다."
 status: reviewed

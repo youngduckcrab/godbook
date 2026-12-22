@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처의 진술은 자연수 n 에서 정한 비 CARD {p | prime p /\\ p <= n} / (n / log n) 의 수열이 1 로 수렴한다는 것이고, 진술 (3)과 같은 꼴이다. 출처는 (log p)/p 의 합에 관한 극한(MERTENS_LIMIT)에서 부분합으로 이것을 얻는다."
   - ref: stein-elementary-number-theory
-    loc: "1.2.5 소절 How Many Primes are There?, Table 1.1 (p. 16)"
+    loc: "1.2.5 소절 How Many Primes are There?, Table 1.1, Theorem 1.2.10 과 그 앞뒤의 문단 (p. 16); 1.3 Exercises, Exercise 1.4 (p. 19)"
     checked: original
-    note: "출처의 Table 1.1 은 π(1000) = 168 을 싣고, 예 '비의 값' 이 같은 값을 쓴다."
+    note: "Theorem 1.2.10 은 진술 (1)과 같은 극한이고, 출처는 이 책에서 증명하지 않는다고 적는다. 그 바로 뒤에서 π(x)/x 의 극한이 0 이라는 것을 이끌어 내고 Exercise 1.4 에서 다시 묻는다. 진술 (4)가 그것이다. Table 1.1 은 π(1000) = 168 을 싣고, 예 '비의 값' 이 같은 값을 쓴다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

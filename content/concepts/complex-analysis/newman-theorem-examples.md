@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "두 예가 보이는 것은 출처의 Theorem 10.1 의 가정(Re z ≥ 0 의 근방으로의 해석적 연장)이다."
   - ref: trench-real-analysis
-    loc: "3.4 Improper Integrals, Example 3.4.5, trench_real_analysis.tex:11244–11251; 연습문제 3.4.4 (c), tex:11986–12008"
+    loc: "3.4 Improper Integrals, Example 3.4.5, trench_real_analysis.tex:11244–11251; 연습문제 3.4.4 (c), tex:11986–12007; 연습문제 3.4.5 (b), tex:12009–12021"
     checked: original
-    note: "Example 3.4.5 는 cos x 의 0 부터 c 까지의 적분이 sin c 이고 c 를 키울 때 극한이 없어 이상적분이 발산한다는 것이고, (2)의 (iii)과 같은 사실이다. 연습문제 3.4.4 (c)는 e^{−px} 의 0 부터 ∞ 까지의 이상적분이 있는 p 를 묻고, (1)의 (ii)의 이상적분과 같은 대상이다."
+    note: "Example 3.4.5 는 cos x 의 0 부터 c 까지의 적분이 sin c 이고 c 를 키울 때 극한이 없어 이상적분이 발산한다는 것이고, (2)의 (iii)과 같은 사실이다. 연습문제 3.4.4 (c)는 e^{−px} 의 0 부터 ∞ 까지의 이상적분이 있는 p 를 묻고, (1)의 (ii)의 이상적분과 같은 대상이다. 연습문제 3.4.5 (b)는 e^{−x} sin x 의 0 부터 ∞ 까지의 적분을 구하는 문제이고, 확인 질문 '$f(t) = \\exp(-t)\\cos t$이면 정리를 쓸 수 있는가?' 의 적분은 거기서 사인을 코사인으로 바꾼 것이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

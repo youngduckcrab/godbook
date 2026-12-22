@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "로그 적분의 정의와 진술 (3)은 출처의 Theorem 2.1 이고, 출처는 이것을 소수 정리의 첫 꼴로 적는다. 진술 (2)는 p. 4 의 로피탈 계산이다. 출처는 도함수의 비를 계산한 식만 적고, 이 항목은 분모의 도함수가 0 이 되는 점 때문에 범위를 exp(1) 보다 큰 곳으로 줄이는 것까지 적는다. 출처는 (2)로 두 꼴이 동치라고 한 뒤 x/log x 꼴을 증명하고, 이 항목의 (3)도 그 순서를 따른다. Remark 2.3 은 비가 1 로 간다고 해서 차가 작게 남는 것은 아니라고 하며 x² + x 와 x² 를 들고, 예 '로그 적분과 $x/\\ln x$의 차' 는 같은 점을 로그 적분에서 본다."
   - ref: stein-elementary-number-theory
-    loc: "1.2.5 소절 How Many Primes are There?, Conjecture 1.2.11 과 그 앞뒤의 문단 (p. 18)"
+    loc: "1.2.5 소절 How Many Primes are There?, Conjecture 1.2.11 과 그 앞뒤의 문단, Example 1.2.12 (p. 18)"
     checked: original
-    note: "출처는 같은 식으로 Li(x) 를 정하고 Li(2) = 0 이라고 적는다. 출처가 Li(x) 를 쓰는 곳은 리만 가설과 동치라고 적은 추측이고, 이 항목은 그 추측을 다루지 않는다."
+    note: "출처는 같은 식으로 Li(x) 를 정하고 Li(2) = 0 이라고 적는다. 출처가 Li(x) 를 쓰는 곳은 리만 가설과 동치라고 적은 추측이고, 이 항목은 그 추측을 다루지 않는다. Example 1.2.12 는 x = 4 · 10²² 에서 π(x), Li(x), x/(log(x) − 1) 의 값을 나란히 적는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

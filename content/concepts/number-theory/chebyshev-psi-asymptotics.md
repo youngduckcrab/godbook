@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처의 Theorem 12.1 은 ϑ(x) ∼ x 이고, 이 항목의 (2)와 같은 말이다. 출처는 ϑ 의 이상적분이 수렴한다는 Lemma 11.1 에서 ϑ 의 단조성으로 바로 얻는다. 그 논법은 '단조함수의 이상적분과 비의 극한' 에 따로 있고, 이 항목은 그것을 ψ 에 써서 (1)을 얻은 뒤 두 함수의 차를 어림해 (2)를 얻는다."
   - ref: hol-light-prime-number-theorem
-    loc: "MERTENS_LIMIT, pnt.ml:3428"
+    loc: "MERTENS_LIMIT, pnt.ml:3428–3457"
     checked: original
     note: "출처는 n 이하인 소수 p 에 걸친 (log p)/p 의 합에서 log n 을 뺀 수열이 수렴한다는 것을 소수 정리보다 먼저 증명한다. 확인 질문 '$\\sum \\Lambda(n)/n$에서 $\\ln x$를 뺀 것의 극한은?' 은 폰 망골트 함수로 쓴 같은 종류의 극한이다."
 status: reviewed

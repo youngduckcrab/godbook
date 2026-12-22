@@ -11,7 +11,7 @@ requires: [circular-arc-path, path-in-the-complex-plane, path-integral, length-o
 proof: full
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "10절 Newman's Tauberian Theorem, Step 3 과 Figure 3 (p.17), Step 6a (pp.18–19)와 Figure 4 (p.19)"
+    loc: "10절 Newman's Tauberian Theorem, Step 3 과 Figure 3 (p.17), Step 6a (p.18)와 Figure 4 (p.19)"
     checked: original
     note: "출처의 경로 C_R 은 원 |z| = R 과 수직선 Re z = −δ_R 로 만든 것이어서, 원호가 허수축을 지나 왼쪽으로 조금 더 간 뒤 수직선과 만난다. 이 항목은 원호를 ±iR 에서 끝내고 수평 선분 둘과 수직 선분 하나로 잇는다. 그러면 원호의 각이 δ 에 따라 변하지 않는다. 출처는 δ_R 이 있다는 것을 선분 [−iR, iR] 이 콤팩트여서 유한 개의 열린 원판으로 덮인다는 것으로 설명하고(Figure 3), 이 항목은 르베그 수 보조정리를 쓴다. (4)의 두 반원은 출처가 Step 6a 에서 g_T 의 적분을 옮긴 원 전체이다. 출처는 Step 4 에서 C_R 에 코시 적분 공식을 쓰고, 이 항목은 그 자리에 쓸 1/z 의 적분을 (4)에서 직접 계산한다."
 status: reviewed

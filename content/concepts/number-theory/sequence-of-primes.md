@@ -10,13 +10,13 @@ summary: "p₁ = 2 이고 p_{n+1} 이 p_n 보다 큰 가장 작은 소수인 수
 requires: [set, subset, function, injective-surjective-bijective, mathematical-induction, finite-set, number-of-elements-is-unique, real-number-arithmetic, real-order-axioms, order-properties-of-reals, archimedean-property, prime-number, well-ordering-principle, recursion-theorem, floor-function, set-of-primes-is-infinite, prime-counting]
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "2절 Prime Number Theorem, Remark 2.4 (p. 5)"
+    loc: "2절 Prime Number Theorem, π(x) 의 정의 (p. 3), Remark 2.4 (p. 5)"
     checked: original
-    note: "출처는 'p_n denotes the nth prime number' 라고만 적고 π(p_n) = n 을 증명 없이 쓴다. 그 식은 이 항목의 (3)의 (i)이다. 이 항목은 재귀 정리로 수열을 정하고, 모든 소수가 나온다는 것과 (3)을 증명한다."
+    note: "출처는 'p_n denotes the nth prime number' 라고만 적고 π(p_n) = n 을 증명 없이 쓴다. 그 식은 이 항목의 (3)의 (i)이다. 이 항목은 재귀 정리로 수열을 정하고, 모든 소수가 나온다는 것과 (3)을 증명한다. 출처가 p. 3 에서 드는 π(10.5) = 4 는 확인 질문 '$|\\operatorname{Pr}(x)| = 4$인 실수 $x$를 모두 구하라.' 의 답에 드는 x 하나에서의 값이다."
   - ref: stein-elementary-number-theory
-    loc: "1.2절 The Sequence of Prime Numbers, 1.2.2 소절 Enumerating Primes 의 체 예 (p. 12); 1.2.5 소절의 Table 1.1 (p. 16)"
+    loc: "1.2절 The Sequence of Prime Numbers, Theorem 1.2.1 의 증명과 그 뒤의 예 (p. 11), 1.2.2 소절 Enumerating Primes 의 체 예 (p. 12); 1.2.5 소절의 Table 1.1 (p. 16)"
     checked: original
-    note: "출처는 체로 40 보다 작은 소수를 작은 것부터 늘어놓는다. 예 '처음 몇 소수' 의 열 개는 그 목록의 앞부분이고, 같은 예에서 쓰는 100 이하인 소수의 개수 25 는 Table 1.1 의 값이다."
+    note: "출처는 체로 40 보다 작은 소수를 작은 것부터 늘어놓는다. 예 '처음 몇 소수' 의 열 개는 그 목록의 앞부분이고, 같은 예에서 쓰는 100 이하인 소수의 개수 25 는 Table 1.1 의 값이다. Theorem 1.2.1 의 증명은 서로 다른 소수를 모두 곱해 1 을 더한 수의 소인수를 새 소수로 잡고, 이어 2 · 3 · 5 · 7 · 11 · 13 + 1 = 59 · 509 를 들어 그 수 자신은 소수가 아닐 수 있다고 적는다. 반례 '\"가장 작은\"을 빼면: 앞의 수를 모두 곱해 1 을 더하는 수열' 의 수열도 앞의 항을 모두 곱해 1 을 더한다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

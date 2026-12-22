@@ -11,13 +11,13 @@ requires: [finite-set, number-of-elements-is-unique, prime-number, divisibility,
 proof: full
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "2절 Prime Number Theorem, Table 1 (p. 5)"
+    loc: "2절 Prime Number Theorem, Table 1 (p. 5); 5절의 Remark 5.6 (p. 11)"
     checked: original
-    note: "예 '로그 적분과 $x/\\ln x$ 를 소수의 개수와 견준 표' 는 이 표의 네 줄에서 두 차를 계산한 것이다. 출처의 표는 정수로 반올림한 값이다. 출처는 표의 설명에서 로그 적분이 x/log x 보다 더 나은 어림이라고 적고, 이 항목은 그것을 표에서 보이는 것으로만 적는다."
+    note: "예 '로그 적분과 $x/\\ln x$ 를 소수의 개수와 견준 표' 는 이 표의 네 줄에서 두 차를 계산한 것이다. 출처의 표는 정수로 반올림한 값이다. 출처는 표의 설명에서 로그 적분이 x/log x 보다 더 나은 어림이라고 적고, 이 항목은 그것을 표에서 보이는 것으로만 적는다. 반례 '(2)를 개수가 같다는 말로 읽으면: $x = 10^6$' 의 78498 과 1229 도 이 표에 있다. Remark 5.6 은 소수의 역수의 합이 발산하고 제곱수의 역수의 합은 유한하다는 것에서 소수가 제곱수보다 자연수 속에 더 빽빽하다고 적는다. 진술 (4)는 같은 견주기를 개수의 비로 한다."
   - ref: stein-elementary-number-theory
-    loc: "1.2.5 소절 How Many Primes are There?, 첫 문단들 (p. 15), Table 1.1 과 Theorem 1.2.10 뒤의 문단 (p. 16), Table 1.2 (p. 17); 1.3 Exercises, Exercise 1.2, 1.7 (p. 19)"
+    loc: "1.2.2 소절 Enumerating Primes, Algorithm 1.2.3 (p. 12); 1.2.5 소절 How Many Primes are There?, 첫 문단들 (p. 15), Table 1.1 과 Theorem 1.2.10 뒤의 문단 (p. 16), Table 1.2 (p. 17); 1.3 Exercises, Exercise 1.2, 1.7 (p. 19)"
     checked: original
-    note: "진술 (3)은 출처가 p. 16 에서 소수 정리에서 이끌어 내는 x/(log(x) − a) 의 극한이고, 계산도 같다. 출처는 a = 1 이 가장 좋은 선택이라고 적으며 다른 책을 가리키고, 이 항목은 그것을 진술하지 않는다. 진술 (4)가 견주는 제곱수의 개수는 출처가 p. 15 에서 x 이하인 제곱수의 개수가 대략 √x 라고 하며 소수의 개수를 묻는 대목에 나온다. 진술 (1)의 개수 25 는 Table 1.1 에 있고, Exercise 1.2 는 체로 100 까지의 소수의 목록을 만드는 문제이다. 예 '$x/(\\ln x - 1)$ 과 견주기' 의 x = 1000, 5000, 10000 의 값은 Table 1.2 에 있고, Exercise 1.7 은 x = 10000 에서 소수의 개수와 x/log(x) 를 견주는 문제이다."
+    note: "진술 (3)은 출처가 p. 16 에서 소수 정리에서 이끌어 내는 x/(log(x) − a) 의 극한이고, 계산도 같다. 출처는 a = 1 이 가장 좋은 선택이라고 적으며 다른 책을 가리키고, 이 항목은 그것을 진술하지 않는다. 진술 (4)가 견주는 제곱수의 개수는 출처가 p. 15 에서 x 이하인 제곱수의 개수가 대략 √x 라고 하며 소수의 개수를 묻는 대목에 나온다. 진술 (1)의 개수 25 는 Table 1.1 에 있고, Exercise 1.2 는 Algorithm 1.2.3 의 체로 100 까지의 소수의 목록을 만드는 문제이다. (1)의 증명도 작은 소수의 배수를 지운다. 예 '$x/(\\ln x - 1)$ 과 견주기' 의 x = 1000, 5000, 10000 의 값은 Table 1.2 에 있고, Exercise 1.7 은 x = 10000 에서 소수의 개수와 x/log(x) 를 견주는 문제이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
