@@ -1,0 +1,8 @@
+type: web
+authors: [Yannick Forster, Felix Jahn, Dominik Kirst, Fabian Kunze, Nils Lauermann, Niklas Mück, Haoyi Zeng]
+title: "Synthetic Computability Theory in Coq (uds-psl/coq-synthetic-computability)"
+year: 2026
+url: https://github.com/uds-psl/coq-synthetic-computability
+access: open
+license: MIT License
+note: "GitHub 저장소의 main 가지에 있는 Coq 원본을 2026-12-22 에 raw.githubusercontent.com 에서 받았다(커밋 번호는 확인하지 못했다). 쪽 번호가 없어 loc 은 theories/<경로>.v:<줄>로 적는다. 저자 이름은 저장소 README 의 Author(s) 목록을 따랐다. 이 라이브러리는 '모든 함수가 계산 가능하다'는 공리를 두는 종합적(synthetic) 계산 가능성이라 이 사이트의 정의와 바탕이 다르다. 형식 증명을 옮기지 않고 정의의 꼴과 구성의 발상만 인용한다. sha256: ReducibilityDegrees/simple.v bcd174ed…, simple_construction.v ac4a8d5e…, PostsTheorem/ArithmeticalHierarchySemantic.v 54c41d8e…"
