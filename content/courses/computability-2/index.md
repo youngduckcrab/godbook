@@ -8,8 +8,6 @@ track: 기초
 requires: [language-of-math, number-theory-intro, analysis-intro, mathematical-logic-intro, set-theory-size-order-choice, computability-and-incompleteness]
 status: in-progress
 planned_units:
-  - 산술 위계
-  - 지표 집합의 자리와 산술의 논리식
   - 제2 불완전성 정리
 ---
 
