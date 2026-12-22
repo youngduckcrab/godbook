@@ -8,8 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, linear-algebra-2, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, complex-analysis-2, fourier-series, improper-integrals, multivariable-analysis, stirling-and-de-moivre-laplace, prime-number-theorem]
 status: in-progress
 planned_units:
-  - 복소수값 이상적분과 급감소함수
-  - 푸리에 변환
   - 반전 공식과 플랑셰렐 공식
   - 푸아송 합 공식
   - 세타 함수
