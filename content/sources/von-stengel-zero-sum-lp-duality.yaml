@@ -1,0 +1,10 @@
+type: paper
+authors: [Bernhard von Stengel]
+title: "Zero-Sum Games and Linear Programming Duality"
+edition: "arXiv:2205.11196v6 (2023-10-22)"
+year: 2023
+url: https://arxiv.org/abs/2205.11196
+arxiv: "2205.11196"
+access: open
+license: CC BY 4.0
+note: "arXiv 에 공개된 논문이다. 인쇄 쪽 = PDF 쪽. 번호 붙은 식과 Proposition, Lemma, Theorem 번호로 위치를 적는다. 벡터를 열벡터로 쓰고, 부등식은 모든 성분 사이에서 성립하는 것이다(p.4)."
