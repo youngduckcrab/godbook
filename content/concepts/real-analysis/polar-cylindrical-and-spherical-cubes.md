@@ -11,17 +11,17 @@ requires: [set, subset, function, image-and-preimage, injective-surjective-bijec
 proof: full
 sources:
   - ref: trench-real-analysis
-    loc: "7.3 Change of Variables in Multiple Integrals, trench_real_analysis.tex:35584–35624 (단위 원판의 넓이), 35757–35775 (Polar Coordinates), 35864–35891 (Spherical Coordinates, 식 (7.3.58), (7.3.59)), 35893–35925 (Example 7.3.4)"
+    loc: "7.3 Change of Variables in Multiple Integrals, trench_real_analysis.tex:35584–35624 (단위 원판의 넓이), 35757–35775 (Polar Coordinates), 35864–35891 (Spherical Coordinates, 식 (7.3.58), (7.3.59)), 35893–35927 (Example 7.3.4), 36384–36395 (Exercise 7.3.22)"
     checked: original
-    note: "단위 원판을 닫힌 상자 [0, 1] × [0, 2π] 의 상으로 나타내고 넓이 π 를 구하는 대목이 (1)의 r = 1 인 경우이다. 식 (7.3.58)의 구면 좌표는 좌표의 순서와 위도를 쓰는 것까지 b_{0,r} 의 식과 같고, 행렬식 r²cos φ 도 (3)의 것과 같다. 35621–35624행은 G(r, 0) = G(r, 2π) 이고 이 사상이 단사가 아니라서 앞의 변수 바꾸기 정리를 쓸 수 없다고 적으며, 앞의 등식은 (6)의 (i)에 있다. Example 7.3.4 는 공의 여덟 조각 가운데 하나의 부피 πa³/6 을 같은 좌표로 구한다."
+    note: "단위 원판을 닫힌 상자 [0, 1] × [0, 2π] 의 상으로 나타내고 넓이 π 를 구하는 대목이 (1)의 r = 1 인 경우이다. 식 (7.3.58)의 구면 좌표는 좌표의 순서와 위도를 쓰는 것까지 b_{0,r} 의 식과 같고, 행렬식 r²cos φ 도 (3)의 것과 같다. 35621–35624행은 G(r, 0) = G(r, 2π) 이고 이 사상이 단사가 아니라서 앞의 변수 바꾸기 정리를 쓸 수 없다고 적으며, 앞의 등식은 (6)의 (i)에 있다. Example 7.3.4 는 공의 여덟 조각 가운데 하나의 부피 πa³/6 을 같은 좌표로 구한다. Exercise 7.3.22 의 (c)는 단위 공의 위쪽 절반에서 z² 의 적분을 반복 적분으로 적어 구하게 하며, 예시 '공에서 높이의 제곱의 적분'의 절반이다."
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, Cells 절, tex/diffgeo/stokes.tex:232–251 (Area of a circle), 911–953 (Spherical coordinates)"
+    loc: "Integrating differential forms 장, Cells 절, tex/diffgeo/stokes.tex:232–251 (Area of a circle); Boundaries 절, tex/diffgeo/stokes.tex:389–426 (Boundary of a unit disk); 연습문제, tex/diffgeo/stokes.tex:911–953 (Spherical coordinates)"
     checked: original
-    note: "232–251행은 [0, R] × [0, 2π] 위의 2-cell 로 원판의 넓이 πR² 을 구한다. q_{0,R} 과 같은 식이다. 911–953행의 연습문제는 순서가 (ρ, φ, θ) 이고 φ 가 여위도인 3-cell 에서 행렬식 ρ² sin φ 를 구한다."
+    note: "232–251행은 [0, R] × [0, 2π] 위의 2-cell 로 원판의 넓이 πR² 을 구한다. q_{0,R} 과 같은 식이다. 911–953행의 연습문제는 순서가 (ρ, φ, θ) 이고 φ 가 여위도인 3-cell 에서 행렬식 ρ² sin φ 를 구한다. 389–426행의 예는 원판의 2-cell 에서 두 변이 서로 지워지고 한 변이 원점으로 가는 상수함수라고 적으며, (6)의 (i)과 같은 관찰이다."
   - ref: teo-mathematical-analysis-2
-    loc: "6.5.2 Polar Coordinates, Theorem 6.63 (p.469), 6.5.3 Spherical Coordinates, Theorem 6.64 (p.479), Example 6.58 (p.481–482)"
+    loc: "6.5.2 Polar Coordinates, Theorem 6.63 (p.469), Example 6.56 (p.474–475), 6.5.3 Spherical Coordinates, Theorem 6.64 (p.479), Example 6.58 (p.481–482), Example 6.59 (p.482)"
     checked: original
-    note: "두 정리는 각마다 반지름의 범위가 두 연속함수 사이인 영역에서 극좌표와 구면 좌표의 적분 식을 준다. 원판과 공이 그 특별한 경우이고, (5)의 q 와 b 부분에 해당한다. 구면 좌표의 각은 여위도이고 적분 순서는 ρ, φ, θ 이다. Example 6.58 (p.481–482) 은 반지름이 3 인 공에서 x² 의 적분을 구면 좌표와 대칭으로 구하는데, 예시 '공에서 높이의 제곱의 적분'과 같은 종류의 적분이다."
+    note: "두 정리는 각마다 반지름의 범위가 두 연속함수 사이인 영역에서 극좌표와 구면 좌표의 적분 식을 준다. 원판과 공이 그 특별한 경우이고, (5)의 q 와 b 부분에 해당한다. 구면 좌표의 각은 여위도이고 적분 순서는 ρ, φ, θ 이다. Example 6.58 은 반지름이 3 인 공의 위쪽 절반에서 x² + 4z 의 적분을 구면 좌표와 대칭으로 구하고, Example 6.59 는 공의 여덟 조각 가운데 하나에서 x⁴ 의 적분을 대칭으로 z⁴ 의 적분으로 바꾸어 구한다. 예시 '공에서 높이의 제곱의 적분'과 같은 종류의 적분이다. Example 6.56 은 (3)의 부피 4πa³/3 을 원판 위의 이중적분과 극좌표로 구한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

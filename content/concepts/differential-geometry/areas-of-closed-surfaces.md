@@ -19,11 +19,11 @@ sources:
     checked: original
     note: "출처는 부록 A.17 의 증명에서 단위 구면의 넓이가 4π 라는 것을 이미 아는 것으로 떠올리고('Recall that'), 두 경선 사이의 조각의 넓이가 2α 라는 것을(α 는 두 경선이 이루는 각) 비례로 얻는다. 이 항목의 (4)의 (i)에서 r = 1 이면 앞의 값이고, (4)의 (ii)에서 r = 1 이고 위도의 범위가 전체이면 뒤의 값이다. 출처의 적분은 차트의 상에 드는 영역마다 정하고 그런 영역으로 나눈 합으로 넓히며(p.87), 이 항목은 구면 전체를 2-입방체 하나로 덮는다."
   - ref: guichard-calculus-online
-    loc: "16.6 Vector Functions for Surfaces, Exercises 16.6.7, 16.6.8; 16.7 Surface Integrals, Example 16.7.1, Exercises 16.7.1, 16.7.4"
+    loc: "16.6 Vector Functions for Surfaces, Exercises 16.6.6–16.6.8, 16.6.14; 16.7 Surface Integrals, Example 16.7.1, Exercises 16.7.1, 16.7.4"
     checked: original
-    note: "출처의 Example 16.7.1 은 단위 반구면을 ⟨cos θ sin φ, sin θ sin φ, cos φ⟩ (0 ≤ φ ≤ π/2, 0 ≤ θ ≤ 2π)로 매개화해 밀도가 z 인 껍질의 질량과 무게중심을 구하고, Exercise 16.7.1 은 밀도가 x² + y² 인 반구면의 무게중심을 묻는다. Exercises 16.6.7, 16.6.8 은 반지름이 a 인 구면의 첫째 팔분공간에 드는 부분과, 반지름이 b 인 원판 위쪽에 놓이는 부분의 넓이를 구하게 한다. 예 '구면 위에서 좌표의 제곱의 적분' 은 같은 방법으로 구면 전체에서 (x₃ − p₃)² 을 적분한 것이다. Exercise 16.7.4 는 직원뿔 옆면의 중심을 묻고, 예 '원뿔 옆면의 넓이' 는 그 옆면의 넓이를 계산한 것이다."
+    note: "출처의 Example 16.7.1 은 단위 반구면을 ⟨cos θ sin φ, sin θ sin φ, cos φ⟩ (0 ≤ φ ≤ π/2, 0 ≤ θ ≤ 2π)로 매개화해 밀도가 z 인 껍질의 질량과 무게중심을 구하고, Exercise 16.7.1 은 밀도가 x² + y² 인 반구면의 무게중심을 묻는다. Exercises 16.6.7, 16.6.8 은 반지름이 a 인 구면의 첫째 팔분공간에 드는 부분과, 반지름이 b 인 원판 위쪽에 놓이는 부분의 넓이를 구하게 한다. 예 '구면 위에서 좌표의 제곱의 적분' 은 같은 방법으로 구면 전체에서 (x₃ − p₃)² 을 적분한 것이다. Exercise 16.7.4 는 직원뿔 옆면의 중심을 묻고, 예 '원뿔 옆면의 넓이' 는 그 옆면의 넓이를 계산한 것이다. Exercise 16.6.6 은 원뿔면 z = √(x² + y²) 의 z = 2 아래쪽의 넓이를, Exercise 16.6.14 는 z = k√(x² + y²) 가운데 넓이가 A 인 영역 위에 놓인 부분의 넓이를 구하게 하며, 같은 예의 h = r = 2 인 경우와, 영역이 원판이고 k = h/r 인 경우이다."
   - ref: sadun-differential-forms
-    loc: "1. Forms on Rn, 4절 Integration, Exercise 11, p.11"
+    loc: "1. Forms on Rn, 6절 Integration on oriented manifolds, Exercise 11, p.11"
     checked: original
     note: "출처의 Exercise 11 은 단위 공의 경계로 방향을 준 단위 구면 위에서 2-형식 x dy∧dz + y dz∧dx + z dx∧dy 의 적분을, 방향을 지키는 차트로 ℝ² 의 부분집합에 당겨서 계산하게 하고, 측도가 0 인 집합을 빠뜨린 좌표조각 하나로 충분하다고 적는다. (2)의 외적의 식과 바깥 방향은 그런 매개화에 필요한 계산이다."
 status: reviewed

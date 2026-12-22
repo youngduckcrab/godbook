@@ -11,17 +11,17 @@ requires: [set, subset, function, function-composition, image-and-preimage, real
 proof: full
 sources:
   - ref: guichard-calculus-online
-    loc: "16.8 Stokes's Theorem, 정리의 증명 부분; 16.7 Surface Integrals, Exercises 16.7.5–16.7.10"
+    loc: "16.8 Stokes's Theorem, 정리의 증명 부분; 16.7 Surface Integrals, Exercises 16.7.5–16.7.10; 16.6 Vector Functions for Surfaces, Exercise 16.6.16"
     checked: original
-    note: "16.8절은 곡면을 z = g(x, y) 로 두고 ⟨x, y, g(x, y)⟩ 의 외적 ⟨−g_x, −g_y, 1⟩ 과 벡터장의 내적을 적분한다. (1)의 식이 이 계산을 일반 벡터장에 쓴 것이다. Exercises 16.7.5–16.7.10 은 그래프 곡면의 유량을 구하게 한다. 16.7.9 의 곡면은 z = xy 로, 예시 '안장 모양의 그래프'와 곡면의 식이 같고 벡터장과 영역이 다르다."
+    note: "16.8절은 곡면을 z = g(x, y) 로 두고 ⟨x, y, g(x, y)⟩ 의 외적 ⟨−g_x, −g_y, 1⟩ 과 벡터장의 내적을 적분한다. (1)의 식이 이 계산을 일반 벡터장에 쓴 것이다. Exercises 16.7.5–16.7.10 은 그래프 곡면의 유량을 구하게 한다. 16.7.9 의 곡면은 z = xy 로, 예시 '안장 모양의 그래프'와 곡면의 식이 같고 벡터장과 영역이 다르다. Exercise 16.6.16 은 그래프를 ⟨x, y, f(x, y)⟩ 로 매개해 넓이의 적분을 세우게 하며, (1)의 매개와 같다."
   - ref: chen-napkin
     loc: "Integrating differential forms 장, Cells 절, tex/diffgeo/stokes.tex:205–251"
     checked: original
     note: "입방체(출처의 cell)와 그 위의 적분의 정의, 원판을 매개해 넓이 형식을 적분하는 예가 있다. (2)–(5)의 정의의 근거이다."
   - ref: sadun-differential-forms
-    loc: "1. Forms on Rn, 6절 Integration on oriented manifolds, Exercise 10 (p.11)"
+    loc: "1. Forms on Rn, 6절 Integration on oriented manifolds, Exercise 10 (p.11); 2. Stokes' Theorem, 2절 뒤의 Exercise 10 (p.16)"
     checked: original
-    note: "단위원에서 x dy − y dx 의 적분을 원을 매개해 구하게 한다. (2)의 마지막 등식에서 m = 1 인 경우이다."
+    note: "단위원에서 x dy − y dx 의 적분을 원을 매개해 구하게 한다. (2)의 마지막 등식에서 m = 1 인 경우이다. 2장의 Exercise 10 은 원점을 뺀 평면으로 가는 원 위의 매끄러운 사상이 원점을 도는 횟수가 k 이면 (x dy − y dx)/(x² + y²) 을 당겨 적분한 값이 2πk 임을 보이게 한다. 상이 단위원인 c_m 에서는 (2)의 마지막 등식과 같은 값이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

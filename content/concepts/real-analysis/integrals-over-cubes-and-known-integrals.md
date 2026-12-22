@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Definition 9.2.9 는 1-형식의 경로 위의 적분을 ω_j(γ(t))γ_j′(t) 의 합의 적분으로 정하고, Definition 9.3.8 뒤의 등식은 벡터장의 적분이 그 성분을 계수로 하는 1-형식의 적분과 같다고 적는다. (2)의 등식과 같은 내용이다. 출처의 경로는 닫힌구간 위의 사상이고 도함수가 0 이 아닌 것이며, 이 항목은 ℝ¹ 의 상자에서 정의된 1-입방체와 닫힌구간 위의 곡선을 (1)로 잇는다."
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, Cells 절, tex/diffgeo/stokes.tex:205–219; 연습문제, tex/diffgeo/stokes.tex:889–897"
+    loc: "Integrating differential forms 장, Motivation: line integrals 절, tex/diffgeo/stokes.tex:71–74; Cells 절, tex/diffgeo/stokes.tex:205–219, 282–294; Back to Earth: A comparison to what you learned in vector calculus 절, tex/diffgeo/stokes.tex:646–657, 673–690; 연습문제, tex/diffgeo/stokes.tex:889–897"
     checked: original
-    note: "1-cell 이 곡선이라고 적는다(212행). (1)의 대응이다. 889–897행의 연습문제는 곡선의 길이를 주는 1-형식이 없음을 보이게 한다. 확인 질문 '함수의 선적분 ∫f ds 도 어떤 1-형식의 적분으로 나타낼 수 있는가?'의 물음과 같고, 답은 곡선을 뒤집어 얻는다."
+    note: "1-cell 이 곡선이라고 적는다(213행). (1)의 대응이다. 71–74행은 1-형식의 곡선 위의 적분을 점 c(t) 에서 c′(t) 에 형식을 쓴 값의 적분으로 정하고, 673–690행은 벡터장의 일의 적분이 대응하는 1-형식의 적분이라고 적는다. (2)와 같은 내용이다. 646–657행은 구간, 직사각형, 상자 위의 보통의 적분을 n-형식의 적분으로 읽으며, (4)에 해당한다. 282–294행의 정리는 방향을 뒤집는 매개변수 바꾸기에서 적분의 부호가 바뀐다고 진술하고, 반례 '상이 같고 적분의 부호가 다른 두 입방체'의 두 입방체가 그런 짝이다. 889–897행의 연습문제는 곡선의 길이를 주는 1-형식이 없음을 보이게 한다. 확인 질문 '함수의 선적분 ∫f ds 도 어떤 1-형식의 적분으로 나타낼 수 있는가?'의 물음과 같고, 답은 곡선을 뒤집어 얻는다."
   - ref: sadun-differential-forms
     loc: "1. Forms on Rn, 4절 Integration, 식 (7) (p.8); 2. Stokes' Theorem, 2절 뒤의 Exercise 1 (p.16)"
     checked: original

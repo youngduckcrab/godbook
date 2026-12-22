@@ -11,11 +11,11 @@ requires: [set, subset, function, function-composition, image-and-preimage, real
 proof: full
 sources:
   - ref: hulak-stokes-singular-cubes
-    loc: "2.4절, Theorem 2.8 (p.7), Definition 2.9 (p.8)"
+    loc: "2.3절 Proof Strategy (p.6–7); 2.4절 The Main Theorem, Theorem 2.8 (p.7–8); 2.5절 Chain-Level Extension, Definition 2.9 (p.8), Remark 2.11 (p.9)"
     checked: original
-    note: "입방체 위의 정리를 외미분과 당김의 교환으로 상자 위의 정리로 옮겨 증명하고, 정수 계수 사슬로 넓힌다. (1)의 증명의 순서가 같다. 출처는 전체 공간에서 매끄러운 입방체와 형식을 쓰고, 이 항목은 두 번 연속미분가능한 사슬과 연속미분가능한 형식에서 진술한다."
+    note: "입방체 위의 정리를 외미분과 당김의 교환으로 상자 위의 정리로 옮겨 증명하고, 정수 계수 사슬로 넓힌다. (1)의 증명의 순서가 같다. 출처는 전체 공간에서 매끄러운 입방체와 형식을 쓰고, 이 항목은 두 번 연속미분가능한 사슬과 연속미분가능한 형식에서 진술한다. 2.4절 끝은 반지름이 1 과 2 인 두 원 사이를 극좌표로 매개하고 ω = ½(x dy − y dx) 로 양쪽을 계산해 넓이 3π 를 얻는다. 예시 '원판의 넓이를 둘레에서 구하기'와 같은 발상이다."
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, Stokes' theorem 절, tex/diffgeo/stokes.tex:433–447; 연습문제, tex/diffgeo/stokes.tex:899–909"
+    loc: "Integrating differential forms 장, Stokes' theorem 절, tex/diffgeo/stokes.tex:433–446; 연습문제, tex/diffgeo/stokes.tex:899–909"
     checked: original
     note: "k-cell 에서 같은 등식을 증명 없이 진술하고, 구간이면 미적분의 기본정리라고 적는다. 닫힌 형식이면 왼쪽이 0 이라는 말이 (3)의 (i)에 해당한다. 899–909행의 연습문제는 동심원 둘 위의 완전 1-형식의 적분이 같음을 두 원 사이의 집합과 이 정리로 보이게 한다. 형식의 적분을 경계가 같은 사슬끼리 견주는 (3)의 (iii)과 같은 쓰임이다."
   - ref: sadun-differential-forms

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "반공간 위의 콤팩트 받침 (n − 1)-형식에서 같은 정리를 증명한다. 형식을 dx_i 하나를 뺀 곱들의 합으로 쓰고, i번째 좌표로 먼저 적분해 한 변수의 기본정리를 쓰는 순서가 (1)–(3)의 증명과 같다. 출처는 콤팩트 받침을 쓰므로 한 면만 남고, 이 항목은 상자의 두 면을 모두 남긴다."
   - ref: hulak-stokes-singular-cubes
-    loc: "3.3절, Theorem 4.1, Theorem 4.2 (p.10)"
+    loc: "3.3절 Boundary Integral (p.10); 4절 Box Stokes: Main Theorem, Theorem 4.1, Theorem 4.2 (p.10–11); 6절 Dimensional Specializations (p.12)"
     checked: original
-    note: "상자의 경계 위의 적분을 면마다의 적분의 합으로 적고, 상자 위의 발산 꼴의 정리에서 스토크스 정리를 얻는다. (4)의 등식이 출처의 발산 꼴에 해당한다."
+    note: "상자의 경계 위의 적분을 면마다의 적분의 합으로 적고, 상자 위의 발산 꼴의 정리에서 스토크스 정리를 얻는다. (4)의 등식이 출처의 발산 꼴에 해당한다. 6절은 구간에서 미적분의 기본정리, 직사각형에서 P dx + Q dy 의 등식, 일반 차원에서 발산의 등식을 특별한 경우로 적고, 직사각형의 경계의 적분을 네 변의 적분으로 나눈다. 예시 '직사각형에서 양쪽을 계산하기'의 네 변의 계산과 부호가 같다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

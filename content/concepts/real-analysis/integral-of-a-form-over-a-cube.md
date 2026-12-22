@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "Definition 2.6 은 d-형식 ω 의 특이 d-입방체 σ 위의 적분을 (σ^*ω)(x)(e₀, …, e_{d−1}) 의 [0, 1]^d 위의 적분으로 정한다. Definition 2.5 를 넣으면 이 항목의 정의에서 T = [0, 1]^d 인 경우의 식이다. 이 항목은 정의역을 비퇴화 닫힌 상자로 하고 k = 0 인 경우를 따로 정한다."
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, Cells 절, tex/diffgeo/stokes.tex:221–267"
+    loc: "Integrating differential forms 장, Cells 절, tex/diffgeo/stokes.tex:221–266"
     checked: original
-    note: "221–227행이 [0, 1]^k 위의 k-cell 에 대한 정의이고 228–230행이 그것을 f dx₁∧…∧dx_k 의 반복 적분으로 읽는 법이다. 232–251행은 원판의 넓이를 이 정의로 구하는 예이다. 253–259행은 적분을 'signed hypervolume' 을 더하는 것으로 설명하며, 직관의 설명과 같은 생각이다."
+    note: "221–226행이 [0, 1]^k 위의 k-cell 에 대한 정의이고 227–230행이 그것을 f dx₁∧…∧dx_k 의 반복 적분으로 읽는 법이다. 232–251행은 원판의 넓이를 이 정의로 구하는 예이다. 253–257행은 적분을 'signed hypervolume' 을 더하는 것으로 설명하며, 직관의 설명과 같은 생각이다."
   - ref: sadun-differential-forms
-    loc: "1. Forms on Rn, 4절 Integration, 식 (7) 과 그 뒤 문단 (p.8)"
+    loc: "1. Forms on Rn, 4절 Integration, 식 (7) 과 그 뒤 문단 (p.8); 6절 Integration on oriented manifolds, Exercise 10 의 앞 문단 (p.11)"
     checked: original
-    note: "콤팩트 받침을 갖는 n-형식의 ℝⁿ 위의 적분을 계수함수의 적분으로 정하고, 변수의 순서가 ℝⁿ 의 표준 방향을 쓰는 것이라고 적는다. n = 0 이면 형식은 수이고 적분은 그 수라고 따로 정한다. 이 항목의 (7)의 (iii)과 k = 0 인 경우에 해당한다."
+    note: "콤팩트 받침을 갖는 n-형식의 ℝⁿ 위의 적분을 계수함수의 적분으로 정하고, 변수의 순서가 ℝⁿ 의 표준 방향을 쓰는 것이라고 적는다. n = 0 이면 형식은 수이고 적분은 그 수라고 따로 정한다. 이 항목의 (7)의 (iii)과 k = 0 인 경우에 해당한다. p.11 은 0차원 다양체 위의 적분을 점마다 방향의 부호를 붙인 값의 합으로 정하며, 점 하나에 + 부호를 준 것이 이 항목의 k = 0 인 적분이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -11,7 +11,7 @@ requires: [set, subset, set-operations, function, image-and-preimage, injective-
 proof: full
 sources:
   - ref: trench-real-analysis
-    loc: "7.3 Change of Variables in Multiple Integrals, Theorem 7.3.15 와 그 증명, trench_real_analysis.tex:35633–35746; 그 앞의 논의, trench_real_analysis.tex:35584–35632; Definition 6.3.2, trench_real_analysis.tex:28856–28864; Exercise 7.3.11, trench_real_analysis.tex:36268–36279; Example 7.3.7, trench_real_analysis.tex:36016–36129"
+    loc: "7.3 Change of Variables in Multiple Integrals, Theorem 7.3.15 와 그 증명, trench_real_analysis.tex:35633–35746; 그 앞의 논의, trench_real_analysis.tex:35584–35632; Definition 6.3.2, trench_real_analysis.tex:28856–28864; Exercise 7.3.11, trench_real_analysis.tex:36271–36279; Example 7.3.7, trench_real_analysis.tex:36016–36129"
     checked: original
     note: "Theorem 7.3.15 는 G 가 콤팩트 조르당 가측 집합 S 를 품는 유계 열린집합 N 에서 연속미분가능하고 S 의 내부에서 regular(Definition 6.3.2: 단사이고 연속미분가능하며 JG 가 0 이 아니다)이며, G(S) 가 조르당 가측이고 N 에 포함된 모든 정육면체 C 에서 G(C) 가 조르당 가측이고, f 가 G(S) 위에서 연속이면 ∫_{G(S)} f(X) dX = ∫_S f(G(Y))|JG(Y)| dY 라고 진술한다. 이 항목의 (2)는 이 정리와 같은 종류이고, 상들이 조르당 가측이라는 두 가정을 두지 않으며 S 의 내부 대신 S − V 의 부피가 0 인 열린집합 V 를 쓴다. 증명의 길도 다르다. Trench 는 S 의 경계를 부피의 합이 작은 정육면체들로 덮고, 나머지에는 Theorem 7.3.8 을 쓰고, 덮은 부분의 상 위의 적분은 G′ 의 노름의 최댓값의 n제곱으로 어림한다. 두 적분을 나누는 단계는 Exercise 7.3.11 로 남긴다. 이 항목은 f 가 0 이상인 경우로 줄여 V 와 g(V) 를 각각 안쪽에서 상자들로 채운다. 정리 앞의 논의는 극좌표가 직사각형의 경계에서 단사가 아니라는 것을 이 정리가 필요한 까닭으로 든다. Example 7.3.7 은 성분이 x² − y², 2xy 인 사상이 고리 모양 영역에서 단사가 아니어서 영역을 사분면마다 나누어 이 정리를 쓴다. 예시 '반으로 접히는 변을 가진 직사각형' 과 반례 '안쪽에서 두 번 덮는 정사각형' 이 같은 사상을 상자 위에서 쓴다."
   - ref: lebl-basic-analysis-2
@@ -21,11 +21,11 @@ sources:
   - ref: teo-mathematical-analysis-2
     loc: "6.5절, Theorem 6.63 과 그 증명 (p.469–470); Example 6.60 (p.482–483); 6.6절, Theorem 6.65 (p.487)"
     checked: original
-    note: "Teo 는 극좌표의 직사각형이 단사가 아닌 경계를 가질 때 반지름의 아래 끝을 ε 으로 올려 극한을 취하고, 각의 폭이 2π 이면 두 조각으로 나누어 변수 바꾸기 정리를 쓴다. 이 항목은 극한 대신 부피의 차가 ε 보다 작은 콤팩트 집합으로 같은 일을 한꺼번에 한다. Theorem 6.65 는 폐포가 정의역 O 에 드는 조르당 가측 집합 D 와 O 에서 단사인 사상에 대한 일반 정리이다. Example 6.60 은 성분이 x² − y², xy 인 사상을 단사인 반평면 y > 0 에서 쓰고, 예시 '반으로 접히는 변을 가진 직사각형' 의 사상과 둘째 성분의 배수만 다르다."
+    note: "Teo 는 극좌표의 직사각형이 반지름이 0 인 변을 가질 때 반지름의 범위의 양 끝을 ε 만큼 올려 ε → 0⁺ 의 극한을 취하고, 각의 폭이 2π 이면 두 조각으로 나누어 변수 바꾸기 정리를 쓴다. 이 항목은 극한 대신 부피의 차가 ε 보다 작은 콤팩트 집합으로 같은 일을 한꺼번에 한다. Theorem 6.65 는 폐포가 정의역 O 에 드는 조르당 가측 집합 D 와 O 에서 단사인 사상에 대한 일반 정리이다. Example 6.60 은 성분이 x² − y², xy 인 사상을 단사인 반평면 y > 0 에서 쓰고, 예시 '반으로 접히는 변을 가진 직사각형' 의 사상과 둘째 성분의 배수만 다르다."
   - ref: liu-zhang-change-of-variables
-    loc: "4절 General domains (p.5–6), Theorem 3.1 (p.3)"
+    loc: "1. Introduction, Theorem 1.1 (p.1); 3. Domains with singly parametrized boundary, Theorem 3.1 (p.3); 4. General domains (p.5–6)"
     checked: original
-    note: "이 논문은 경계가 매끄러운 유계 영역 Ω, D 와 경계를 미분동형으로 옮기는 사상을 다룬다. 4절의 증명은 f 를 0 이상인 두 함수의 차로 쓰고, Ω 안의 서로소인 공들 위의 적분으로 ∫_Ω 를 ε 까지 아래에서 어림해 한쪽 부등식을 얻은 뒤, 역사상으로 역할을 바꾼다. (2)의 증명의 두 부등식이 이 길과 같은 꼴이고, 공 대신 작은 상자들의 합집합을 쓴다."
+    note: "Theorem 1.1 은 조각마다 연속미분가능한 경계를 갖는 유계 영역 Ω, D 와 그 사이의 연속미분가능한 미분동형 φ : Ω → D 에 대한 변수 바꾸기 공식이고, Theorem 3.1 은 Ω 의 경계가 매개 하나로 덮이고 φ 가 경계를 경계로 미분동형으로 옮길 때의 공식이다. 4절의 Theorem 1.1 의 증명은 f 를 0 이상인 두 함수의 차로 쓰고, Ω 안의 서로소인 공들 위의 적분으로 ∫_Ω 를 ε 까지 아래에서 어림해 한쪽 부등식을 얻은 뒤, 역사상으로 역할을 바꾼다. (2)의 증명의 두 부등식이 이 길과 같은 꼴이고, 공 대신 작은 상자들의 합집합을 쓴다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

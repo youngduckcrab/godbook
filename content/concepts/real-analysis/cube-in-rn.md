@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Definition 2.2 는 ℝⁿ⁺¹ 전체에서 C^∞ 인 사상 σ : ℝⁿ⁺¹ → ℝᵐ 을 매끄러운 특이 (n+1)-입방체라 하고 단위 정육면체 위에서 적분한다. Remark 2.1 은 위상수학의 관례에서 매끄러움을 정육면체 위에서만 요구한다는 것과 이 조건이 그보다 강하다는 것을 적는다. 이 항목은 정의역을 비퇴화 닫힌 상자로 하고, 상자를 품는 열린집합 위로 늘일 수 있기만 하면 되며, 미분 횟수를 r 로 밝힌다."
   - ref: chen-napkin
-    loc: "Integrating differential forms 장의 Cells 절, tex/diffgeo/stokes.tex:198–219"
+    loc: "Integrating differential forms 장의 Cells 절, tex/diffgeo/stokes.tex:198–219; Motivation: line integrals 절의 각주, tex/diffgeo/stokes.tex:90–92"
     checked: original
-    note: "출처는 상자 [a₁, b₁] × … × [a_k, b_k] 에서 V 로 가는 매끄러운 함수를 k-cell 이라 하고, 상자의 끝점에서 매끄럽다는 말의 뜻은 따로 적지 않는다. 0-cell 이 점 하나이고 1-cell 이 곡선이라는 것은 출처의 예 (a), (b)이다."
+    note: "출처는 상자 [a₁, b₁] × … × [a_k, b_k] 에서 V 로 가는 매끄러운 함수를 k-cell 이라 하고, 이 절에는 상자의 끝점에서 매끄럽다는 말의 뜻을 적지 않는다. 앞 절의 각주(90–92행)는 [a, b] 가 열린집합이 아니므로 (a − ε, b + ε) 처럼 써야 한다고 적으며, 상자를 품는 열린집합으로 늘이는 이 항목의 정의와 같은 생각이다. 0-cell 이 점 하나이고 1-cell 이 곡선이라는 것은 출처의 예 (a), (b)이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

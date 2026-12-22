@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "(1)의 (ii)의 n = 3 인 경우가 Exercise 16.9.12 이고, (1)의 (iii)의 상수 벡터장의 유량이 Exercise 16.9.11 이다. Exercise 16.9.8 은 원뿔 모양 영역의 겉면 위의 유량을 구한다. 예시 '포물면으로 덮인 영역의 부피'의 포물면은 Exercise 16.7.7 의 것과 같고 벡터장이 다르다."
   - ref: sadun-differential-forms
-    loc: "1. Forms on Rn, Exercise 11 (p.11); 2. Stokes' Theorem, 2절 뒤의 Exercise 2 (p.16)"
+    loc: "1. Forms on Rn, 6절 Integration on oriented manifolds, Exercise 11 (p.11); 2. Stokes' Theorem, 2절 뒤의 Exercise 2 (p.16)"
     checked: original
     note: "단위구면 위에서 위치 벡터장의 유량 형식을 매개화로 직접 적분하는 연습문제가 있다. (4)의 앞 식에서 r = 1, p = 0 인 경우이다. 2-형식의 적분이 유량이라는 것은 둘째 연습문제이다."
 status: reviewed

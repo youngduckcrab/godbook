@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, derivative, contin
 proof: full
 sources:
   - ref: guichard-calculus-online
-    loc: "16.9 The Divergence Theorem, Theorem 16.9.1 과 그 증명, Exercises 16.9.9–16.9.11"
+    loc: "16.9 The Divergence Theorem, 첫머리, Theorem 16.9.1 과 그 증명, Exercises 16.9.9–16.9.11"
     checked: original
-    note: "정리의 가정을 'Under suitable conditions' 라고만 적고, 세 좌표의 어느 순서로도 반복 적분할 수 있는 공간의 영역에서 증명한다. 이 항목은 ℝⁿ 에서 입방체가 매개하는 영역으로 진술하고 스토크스 정리에서 얻으므로 가정과 증명이 다르다. (4)의 (ii)는 Exercise 16.9.10, 확인 질문의 상수 벡터장은 Exercise 16.9.11 과 같은 사실이다."
+    note: "정리의 가정을 'Under suitable conditions' 라고만 적고, 세 좌표의 어느 순서로도 반복 적분할 수 있는 공간의 영역에서 증명한다. 이 항목은 ℝⁿ 에서 입방체가 매개하는 영역으로 진술하고 스토크스 정리에서 얻으므로 가정과 증명이 다르다. (4)의 (ii)는 Exercise 16.9.10, 확인 질문의 상수 벡터장은 Exercise 16.9.11 과 같은 사실이다. 절의 첫머리는 그린 정리를 평면의 발산으로 쓴 식 (16.5.2)를 되짚고 거기서 이 정리로 넘어간다. (1)의 n = 2 인 등식이 그 식에 해당한다."
   - ref: liu-zhang-change-of-variables
     loc: "2. Integral over hypersurface, Theorem 2.1 (p.2–3)"
     checked: original
@@ -23,7 +23,7 @@ sources:
     checked: original
     note: "형식의 스토크스 정리에서 유량, 미적분의 기본정리, 그린 정리를 읽어 내게 하는 연습문제이다. (1)과 (5)의 길이 이것이다."
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, Back to Earth: A comparison to what you learned in vector calculus 절, tex/diffgeo/stokes.tex:804–807, 810–830"
+    loc: "Integrating differential forms 장, Back to Earth: A comparison to what you learned in vector calculus 절, tex/diffgeo/stokes.tex:801–809, 811–830"
     checked: original
     note: "스토크스 정리의 특별한 경우 여섯을 늘어놓으며 n = 3 의 마지막 것을 발산 정리라 부른다. 그 앞에서 외미분을 두 번 하면 0 이라는 것의 한 경우로 컬의 유량이 0 이라고 적는데, (4)의 (ii)가 그것을 경계 사슬에서 말한 것이다."
 status: reviewed

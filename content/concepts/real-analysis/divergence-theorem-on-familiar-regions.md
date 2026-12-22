@@ -11,9 +11,9 @@ requires: [injective-surjective-bijective, real-number-arithmetic, order-propert
 proof: full
 sources:
   - ref: guichard-calculus-online
-    loc: "16.9 The Divergence Theorem, Theorem 16.9.1 의 증명, Example 16.9.2, Example 16.9.3, Exercises 16.9.2, 16.9.4–16.9.6"
+    loc: "16.9 The Divergence Theorem, Theorem 16.9.1 의 증명, Example 16.9.2, Example 16.9.3, Exercises 16.9.1, 16.9.2, 16.9.4–16.9.8"
     checked: original
-    note: "정리의 증명에서 두 그래프 사이의 영역의 겉면을 위, 아래, 옆으로 나누고 옆면에서 한 방향 성분의 몫이 없다는 것을 쓴다. (6)의 (ii)의 식에서 F 의 마지막 성분만 있는 경우가 그 계산이다. 정육면체와 원기둥의 겉면을 면마다 매개해 유량을 구하는 예가 있고, 연습문제에는 상자, 공, 반구, 두 그래프 사이의 영역이 있다. 예시 '공에서 발산이 거리의 제곱인 벡터장'의 발산은 상수배를 빼면 Exercise 16.9.5 의 것과 같다."
+    note: "정리의 증명에서 두 그래프 사이의 영역의 겉면을 위, 아래, 옆으로 나누고 옆면에서 한 방향 성분의 몫이 없다는 것을 쓴다. 출처는 첫 성분만 있는 벡터장과 x = g₂(y, z), x = g₁(y, z) 꼴의 두 면으로 적으며, 좌표의 이름을 바꾸면 (6)의 (ii)의 식에서 F 의 마지막 성분만 있는 경우가 그 계산이다. 정육면체와 원기둥의 겉면을 면마다 매개해 유량을 구하는 예가 있고, 연습문제에는 원기둥(16.9.1, 16.9.7), 상자(16.9.2), 두 그래프 사이의 영역(16.9.4), 공(16.9.5), 반구(16.9.6), 원뿔(16.9.8)이 있다. 반례 '반구를 그래프로 보면 (6)의 가정을 만족하지 않는다'의 도형은 Exercise 16.9.6 의 것이고, 출처도 그것을 0 ≤ z ≤ √(1 − x² − y²) 로 적는다. 예시 '공에서 발산이 거리의 제곱인 벡터장'의 발산은 상수배를 빼면 Exercise 16.9.5 의 것과 같다."
   - ref: liu-zhang-change-of-variables
     loc: "2. Integral over hypersurface, Theorem 2.1 의 증명 (p.2–3)"
     checked: original

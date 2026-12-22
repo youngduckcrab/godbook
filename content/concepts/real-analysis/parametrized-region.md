@@ -13,7 +13,7 @@ sources:
   - ref: liu-zhang-change-of-variables
     loc: "2. Integral over hypersurface, 식 (2.1)–(2.3) (p.2)"
     checked: original
-    note: "ℝᵐ 의 초곡면을 m − 1 개의 매개변수로 적고, 매개화의 편도함수로 만든 소행렬식을 부호를 붙여 늘어놓은 벡터 N(u) 를 법벡터로 쓴다. (4)의 면 벡터는 이것과 같은 식의 벡터를 입방체의 면에 쓴 것이고, 부호를 n 개의 편도함수의 행렬식에 맞춰 정했다. 출처는 N(u) 가 법벡터라는 것을 잘 알려져 있다고만 적는다."
+    note: "ℝᵐ 의 초곡면을 m − 1 개의 매개변수로 적고, 매개화의 편도함수로 만든 소행렬식을 부호를 붙여 늘어놓은 벡터 N(u) 를 법벡터로 쓴다. (4)의 면 벡터는 이것과 같은 식의 벡터를 입방체의 면에 쓴 것이고, 부호를 n 개의 편도함수의 행렬식에 맞춰 정했다. 출처는 N(u) 가 법벡터라는 것을 잘 알려져 있다고만 적는다. 출처의 매개화는 영역의 안쪽에서만 단사일 것을 요구하는데, 이 항목의 정의도 단사를 상자의 안쪽에서만 요구한다."
   - ref: sadun-differential-forms
     loc: "4. Integration, 3절 Integration Over Manifolds, Exercise 2 와 그 앞 문단 (p.30), Exercise 3 (p.31)"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: guichard-calculus-online
     loc: "16.9 The Divergence Theorem, Example 16.9.2, Example 16.9.3"
     checked: original
-    note: "겉면을 조각마다 매개하고, 외적이 안쪽을 향하면 부호를 바꾼다. (4)의 (iii)의 n = 3 인 식은 이 부호를 처음부터 맞춰 둔 것이다."
+    note: "겉면을 조각마다 매개하고, 외적이 안쪽을 향하면 부호를 바꾼다. (4)의 (iii)의 n = 3 인 식은 이 부호를 처음부터 맞춰 둔 것이다. Example 16.9.3 은 원기둥의 윗면의 원판을 (각, 반지름)의 순서로 매개해 외적이 아래를 향하므로 부호를 바꾼다. 예시 '두 좌표를 맞바꾸어 부호를 고친 원판'의 c′ 과 매개변수의 순서가 같다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

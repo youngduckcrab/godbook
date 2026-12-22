@@ -14,11 +14,11 @@ sources:
     checked: original
     note: "출처 16.7절은 넓이의 적분에서 |r_u × r_v| du dv 를 dS 로 줄여 쓰는 것이 자연스럽다고 한 뒤('it is reasonable to abbreviate it $dS$'), 곡면의 벡터함수 r(u, v) 로 f 의 적분을 ∫_a^b ∫_c^d f(x(u,v), y(u,v), z(u,v)) |r_u × r_v| du dv 로 계산한다. 이 항목의 정의는 이 식이고, 출처의 dS 를 dA 로 쓴다. 출처의 dA 는 평면 영역 위의 적분의 기호이다. 출처의 16.7절은 r 이 단사이거나 외적이 0 이 아닐 것을 조건으로 적지 않는다. Example 16.7.1 은 밀도가 z 인 단위 반구면의 질량과 무게중심을, Exercises 16.7.1–16.7.4 는 밀도가 주어진 반구면, z = xy, 원뿔의 조각의 무게중심과 직원뿔 옆면의 중심을 구하게 한다. 16.6절의 Example 16.6.4 는 나선면의 한 조각의 넓이를 구한다. 예 '나선면 조각 위의 적분' 은 그 곡면 위에서 넓이가 아니라 함수 √(1 + x₁² + x₂²) 를 적분한 것이고, 같은 식의 밀도가 Exercise 16.7.2 의 곡면 z = xy 에 쓰인다."
   - ref: petrunin-curves-and-surfaces
-    loc: "9 First-order structure, E Surface integral and area, p.86–87, first-order.tex:226–252"
+    loc: "9 First-order structure, E Surface integral and area, p.86–87, first-order.tex:226–271"
     checked: original
-    note: "출처는 곡면 Σ 의 보렐 집합 R 이 차트 s : U → Σ 의 상에 들 때 함수 h 의 적분을 ∬_R h := ∬_{s⁻¹(R)} h ∘ s · jac s du dv 로 정의하고, 그 값이 차트에 기대지 않는다는 것을 'By the substitution rule' 이라고 적으며, 넓이를 area R = ∬_R 1 로 정한다. 출처의 적분은 곡면(점의 집합)의 영역 R 에 붙고 이 항목의 적분은 사상 c 에 붙는다. 이 항목의 (7)의 (ii)는 출처의 차트 사이의 바꾸기에 해당하는 진술이고, 상자의 변에서 단사와 가역을 요구하지 않는다."
+    note: "출처는 곡면 Σ 의 보렐 집합 R 이 차트 s : U → Σ 의 상에 들 때 함수 h 의 적분을 ∬_R h := ∬_{s⁻¹(R)} h ∘ s · jac s du dv 로 정의하고, 그 값이 차트에 기대지 않는다는 것을 'By the substitution rule' 이라고 적으며, 넓이를 area R = ∬_R 1 로 정한다. 출처의 적분은 곡면(점의 집합)의 영역 R 에 붙고 이 항목의 적분은 사상 c 에 붙는다. 이 항목의 (7)의 (ii)는 출처의 차트 사이의 바꾸기에 해당하는 진술이고, 상자의 변에서 단사와 가역을 요구하지 않는다. 9.8 Area formula 는 곡면 사이의 미분동형 s 에 대하여 ∬_R (f ∘ s)·jac s = ∬_{s(R)} f 라고 진술한다. (8)은 s 가 강체 운동이면 jac s = 1, 0 이 아닌 λ 배의 닮음이면 jac s = λ² 인 경우에 해당한다."
   - ref: chen-napkin
-    loc: "Differential forms, Tangential remark: Arc length ds is not a 1-form, tex/diffgeo/forms.tex:619–694; Integrating differential forms, Back to Earth: A comparison to what you learned in vector calculus, tex/diffgeo/stokes.tex:658–670"
+    loc: "Differential forms, Tangential remark: Arc length ds is not a 1-form, tex/diffgeo/forms.tex:619–704; Integrating differential forms, Back to Earth: A comparison to what you learned in vector calculus, tex/diffgeo/stokes.tex:660–670"
     checked: original
     note: "출처는 호의 길이 ds 가 선형이 아니어서 1-형식이 아니라고 설명하고, 뒤 장에서 함수의 선적분과 면적분은 미분형식의 적분이 아니라고 적은 뒤 'Similarly, surface area isn't a differential form either.' 라고 한다. 예 '넓이는 교대형식이 아니다' 는 그 문장의 까닭을 두 벡터의 외적의 노름으로 계산해 본 것이다."
 status: reviewed

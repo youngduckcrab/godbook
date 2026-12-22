@@ -11,9 +11,9 @@ requires: [set, subset, function, function-composition, injective-surjective-bij
 proof: full
 sources:
   - ref: hulak-stokes-singular-cubes
-    loc: "10.1–10.2절 (p.16–17)"
+    loc: "7.2절 Paired Codimension-2 Face Cancellation (p.14); 10.1–10.2절 (p.16–17)"
     checked: original
-    note: "면의 면을 번호의 쌍으로 적고, i ≤ j 이면 (j + 1, i), i > j 이면 (j, i − 1) 로 보내는 뒤집기로 모든 항이 짝을 이루어 지워진다고 증명한다. 이 항목의 (2)의 증명은 같은 짝짓기를 1부터 세는 번호로 쓴 것이다."
+    note: "면의 면을 번호의 쌍으로 적고, i ≤ j 이면 (j + 1, i), i > j 이면 (j, i − 1) 로 보내는 뒤집기로 모든 항이 짝을 이루어 지워진다고 증명한다. 이 항목의 (2)의 증명은 같은 짝짓기를 1부터 세는 번호로 쓴 것이다. 7.2절과 10.1절은 상자의 같은 면에 이르는 두 길의 부호가 반대라는 것을 먼저 보인다. 10.2절은 ∂(∂σ) 위의 적분이 0 이라는 것도 적으며, (3)과 같은 내용이다."
   - ref: chen-napkin
     loc: "Integrating differential forms 장, Boundaries 절, tex/diffgeo/stokes.tex:343–387, 428–431; 연습문제, tex/diffgeo/stokes.tex:860–866"
     checked: original

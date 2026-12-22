@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, standard-inner-product, norm-in-inner-product
 proof: full
 sources:
   - ref: guichard-calculus-online
-    loc: "16.9 The Divergence Theorem, Example 16.9.2, Example 16.9.3, Exercises 16.9.3, 16.9.6, 16.9.7; 16.7 Surface Integrals, Exercise 16.7.12"
+    loc: "16.9 The Divergence Theorem, Example 16.9.2, Example 16.9.3, Exercises 16.9.1–16.9.3, 16.9.6, 16.9.7; 16.7 Surface Integrals, Exercises 16.7.8, 16.7.12"
     checked: original
-    note: "정육면체와 원기둥에서 겉면의 유량과 안쪽의 적분을 모두 계산하는 두 예가 있고, (1)과 (2)는 상자의 크기와 반지름과 벡터장이 다른 같은 종류의 계산이다. Exercise 16.9.7 의 벡터장은 (2)의 것과 첫 성분이 같은 꼴이다. Exercise 16.9.6 은 반공의 겉면, Exercise 16.7.12 는 중심에서 뻗는 벡터장의 정육면체 위의 유량을 다룬다."
+    note: "정육면체와 원기둥에서 겉면의 유량과 안쪽의 적분을 모두 계산하는 두 예가 있고, (1)과 (2)는 상자의 크기와 반지름과 벡터장이 다른 같은 종류의 계산이다. Exercise 16.9.7 의 벡터장은 (2)의 것과 첫 성분이 같은 꼴이다. Exercise 16.9.6 은 반공의 겉면, Exercise 16.7.12 는 중심에서 뻗는 벡터장의 정육면체 위의 유량을 다룬다. Exercises 16.9.2, 16.9.3 은 상자와 단위 정육면체, Exercise 16.9.1 은 원기둥에서 같은 종류의 계산을 시킨다. (1)의 벡터장은 Exercise 16.7.8 이 그래프 곡면 위에서 적분하는 ⟨xy, yz, zx⟩ 와 같다."
   - ref: sadun-differential-forms
-    loc: "2. Stokes' Theorem, 2절 뒤의 Exercises 6, 8 (p.16)"
+    loc: "1. Forms on Rn, 6절 Integration on oriented manifolds, Exercise 11 (p.11); 2. Stokes' Theorem, 2절 뒤의 Exercises 6, 8 (p.16)"
     checked: original
-    note: "Exercise 6 의 힌트는 윗반구에 다른 곡면을 덧대어 3차원 도형의 경계로 만들라는 것으로, (3)과 같은 방법이다. Exercise 8 은 (4)의 유량 형식이 닫혔지만 완전하지 않다는 것을 묻는다."
+    note: "Exercise 6 의 힌트는 윗반구에 다른 곡면을 덧대어 3차원 도형의 경계로 만들라는 것으로, (3)과 같은 방법이다. Exercise 8 은 (4)의 유량 형식이 닫혔지만 완전하지 않다는 것을 보이게 한다. 1장의 Exercise 11 은 단위 구면 위에서 x dy∧dz + y dz∧dx + z dx∧dy 의 적분을 구하게 하며, r = 1 이면 (4)의 (ii)와 같은 적분이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

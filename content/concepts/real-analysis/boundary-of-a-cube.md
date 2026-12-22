@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, function, function-composition, image-an
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, Boundaries 절, tex/diffgeo/stokes.tex:316–426"
+    loc: "Integrating differential forms 장, Boundaries 절, tex/diffgeo/stokes.tex:317–426"
     checked: original
-    note: "정의역이 [0, 1]ᵏ 인 k-cell 의 경계를 Σ(−1)^{i+1}(c_i^stop − c_i^start) 로 정하고(320–336행), 337–341행의 물음에서 일반의 상자로 넓히게 한다. 이 항목의 정의는 일반의 상자에서 적은 같은 식이다. 1-cell 의 경계가 {c(b)} − {c(a)} 라는 것은 317행에 있다. (5)의 네 변과 (7)의 원판에서 두 변이 지워지고 하나가 점으로 오그라든다는 것은 이 절의 두 예에 있다."
+    note: "정의역이 [0, 1]ᵏ 인 k-cell 의 경계를 Σ(−1)^{i+1}(c_i^stop − c_i^start) 로 정하고(320–336행), 337–341행의 물음에서 일반의 상자로 넓히게 한다. 이 항목의 정의는 일반의 상자에서 적은 같은 식이다. 1-cell 의 경계가 {c(b)} − {c(a)} 라는 것은 318행에 있다. (5)의 네 변과 (7)의 원판에서 두 변이 지워지고 하나가 점으로 오그라든다는 것은 이 절의 두 예에 있다."
   - ref: hulak-stokes-singular-cubes
-    loc: "2.3절, Definition 2.4 (p.5), Definition 2.6 (p.6); 7.1절 (p.13–14)"
+    loc: "2.1절 Smooth Singular Cubes, Definition 2.4 (p.5); 2.4절 The Main Theorem (p.7–8); 2.5절 Chain-Level Extension (p.8); 6절 Dimensional Specializations (p.12); 7.1절 Two-Box Additivity and Shared-Face Cancellation (p.13–14)"
     checked: original
-    note: "면을 상자의 한 좌표를 묶는 포함 사상과의 합성으로 정하고, 부호를 붙여 더한 것을 경계로 한다. 출처는 좌표의 번호를 0부터 세고 정수 계수만 쓰며, 입방체가 전체 공간에서 매끄럽다고 가정한다. 7.1절은 맞닿은 두 상자의 공통 면이 지워지는 것을 다룬다."
+    note: "면을 상자의 한 좌표를 묶는 포함 사상과의 합성으로 정하고, 부호를 붙여 더한 것을 경계로 한다. 출처는 좌표의 번호를 0부터 세고 정수 계수만 쓰며, 입방체가 전체 공간에서 매끄럽다고 가정한다. 7.1절은 맞닿은 두 상자의 공통 면이 지워지는 것을 다룬다. 2.4절 끝의 고리 모양 예는 각의 양 끝 변의 적분이 주기성으로 지워진다고 적는데, (6)과 (7)에서 두 면이 지워지는 까닭과 같다. 6절은 직사각형의 경계의 적분을 오른쪽 − 왼쪽 − 위 + 아래로 적으며, (5)의 첫 식과 부호가 같다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

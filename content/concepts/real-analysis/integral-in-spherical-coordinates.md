@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "두 정리는 각마다 반지름의 범위가 두 연속함수 사이인 영역에서, 반지름으로 먼저 적분하고 각으로 나중에 적분하는 반복 적분의 식을 준다. (1)과 (4)는 반지름의 범위가 각에 따르지 않는 경우이고 적분의 순서가 반대이다. 출처의 구면 좌표의 각 φ 는 여위도이므로 cos t₂ 자리에 sin φ 가 있다. Example 6.58 은 반지름 3 인 반구에서 x² + 4z 를 적분하며 x² 의 적분을 x² + y² + z² 의 적분의 3분의 1로 바꾼다. 예시 '방사형이 아닌 함수'는 공껍질에서 좌표의 제곱 하나를 적분한다."
   - ref: trench-real-analysis
-    loc: "7.3 Change of Variables in Multiple Integrals, trench_real_analysis.tex:35757–35775 (Polar Coordinates), 35864–35891 (Spherical Coordinates, 식 (7.3.58), (7.3.59))"
+    loc: "7.3 Change of Variables in Multiple Integrals, trench_real_analysis.tex:35757–35775 (Polar Coordinates), 35778–35813 (Example 7.3.2), 35864–35891 (Spherical Coordinates, 식 (7.3.58), (7.3.59)), 36363–36370 (Exercise 7.3.19)"
     checked: original
-    note: "극좌표와 구면 좌표의 변수 바꾸기 식을 매개변수의 집합 S 위의 적분으로 적는다. 구면 좌표의 순서가 (반지름, 경도, 위도)이고 행렬식이 r²cos φ 인 것이 이 항목과 같다. 반지름과 방향을 나눈 반복 적분의 꼴은 이 항목이 상자 위의 반복 적분으로 얻는다."
+    note: "극좌표와 구면 좌표의 변수 바꾸기 식을 매개변수의 집합 S 위의 적분으로 적는다. 구면 좌표의 순서가 (반지름, 경도, 위도)이고 행렬식이 r²cos φ 인 것이 이 항목과 같다. 반지름과 방향을 나눈 반복 적분의 꼴은 이 항목이 상자 위의 반복 적분으로 얻는다. Example 7.3.2 는 반지름이 1 과 2 인 두 원 사이에서 x² + y 를 극좌표로 적분하며, (4)의 K₂ 와 같은 꼴의 집합이다. Exercise 7.3.19 는 반지름이 3 과 5 인 공껍질에서 e^{x²+y²+z²}/√(x²+y²+z²) 의 적분을 구하게 하며, (3)을 쓸 수 있는 방사형 함수이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
