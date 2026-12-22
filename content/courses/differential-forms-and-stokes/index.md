@@ -10,7 +10,6 @@ status: in-progress
 planned_units:
   - 스토크스 정리
   - 면적분과 고전적 스토크스 정리
-  - 발산 정리
   - 조화함수와 역제곱 벡터장
 ---
 
