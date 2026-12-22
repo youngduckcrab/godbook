@@ -11,13 +11,13 @@ requires: [second-incompleteness-theorem, formalized-lob-theorem, theory-with-de
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Models of Arithmetic 장, Introduction 절, content/model-theory/models-of-arithmetic/introduction.tex:55–71; Incompleteness and Provability 장, The First Incompleteness Theorem 절, Lemma omega-cons-G-unref 와 연습문제, content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:85–112"
+    loc: "Models of Arithmetic 장, Introduction 절, content/model-theory/models-of-arithmetic/introduction.tex:55–70; Incompleteness and Provability 장, The First Incompleteness Theorem 절, Lemma omega-cons-G-unref 와 연습문제, content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:85–112"
     checked: original
     note: "출처의 앞의 곳은 PA 가 Con_PA 도 ¬Con_PA 도 도출하지 않아 'either can be consistently added to PA' 라고 적고, PA ∪ {¬Con_PA} 의 모형은 𝔑 이 아니며 표준 수가 아닌 원소를 ⊥ 의 도출의 부호 자리에 갖는다고 설명한다. (4)는 이 설명을 조건을 만족하는 Γ 에 대해 ω-무모순의 말로 적은 것이다. 뒤의 곳의 연습문제(107–112행)는 Q ∪ {¬G_Q} 가 무모순이지만 ω-무모순이 아님을 보이라는 것이고, (4)는 더하는 문장을 Prv[⊥] 로 바꾼 것이다. (5)의 마지막 문장은 출처의 Lemma(85–88행)의 ω-무모순을 무모순으로 바꿀 수 없게 하는 P 의 예이다. (2), (3), (5)의 증명은 이 사이트가 썼다."
   - ref: sep-goedel-incompleteness
-    loc: "2.5절 The First Incompleteness Theorem—Proof Completed; 4.3절 Reflection Principles and Löb's Theorem"
+    loc: "2.5절 The First Incompleteness Theorem—Proof Completed; 2.6절 Incompleteness and Non-standard Models; 4.3절 Reflection Principles and Löb's Theorem"
     checked: original
-    note: "출처는 괴델 문장의 부정이 도출되지 않는다는 쪽에는 1-무모순이나 ω-무모순이 필요하다고 적는다. (5)는 무모순만으로는 모자란 예이다. 4.3절의 반사 원리는 (2)의 증명에서 B_{n+1} → B_n 의 꼴로 쓰인다."
+    note: "출처는 괴델 문장의 부정이 도출되지 않는다는 쪽에는 1-무모순이나 ω-무모순이 필요하다고 적는다. (5)는 무모순만으로는 모자란 예이다. 2.6절은 ¬G_F 를 만족하는 모형에서는 ∃x Prf_F(x, ⌜G_F⌝) 의 증인이 있지만, F 가 자연수 n 마다 ¬Prf_F(n, ⌜G_F⌝) 를 증명하므로 그 증인은 자연수가 아니라고 설명한다. (4)의 C 도 이런 꼴이다. 4.3절의 반사 원리는 (2)의 증명에서 B_{n+1} → B_n 의 꼴로 쓰인다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

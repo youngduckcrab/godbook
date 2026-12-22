@@ -11,21 +11,21 @@ requires: [derivability-conditions, lob-theorem, mostowski-provability-formula, 
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Incompleteness and Provability 장, The Second Incompleteness Theorem 절, Theorem second-incompleteness 와 Theorem second-incompleteness-gen, content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex:13–31, 96–103; Löb's Theorem 절, 정리 뒤 문단, content/incompleteness/incompleteness-provability/lob-thm.tex:121–127; The Derivability Conditions for PA 절, content/incompleteness/incompleteness-provability/provability-conditions.tex:55–62, 69–76; Models of Arithmetic 장, Introduction 절, content/model-theory/models-of-arithmetic/introduction.tex:55–71"
+    loc: "Incompleteness and Provability 장, The Second Incompleteness Theorem 절, Theorem second-incompleteness 와 Theorem second-incompleteness-gen, content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex:13–103; Löb's Theorem 절, 정리 뒤 문단, content/incompleteness/incompleteness-provability/lob-thm.tex:121–127; The Derivability Conditions for PA 절, content/incompleteness/incompleteness-provability/provability-conditions.tex:55–62, 69–76; Models of Arithmetic 장, Introduction 절, content/model-theory/models-of-arithmetic/introduction.tex:55–70"
     checked: original
-    note: "(1)은 출처의 Theorem second-incompleteness-gen(98–103행)이고, 증명은 출처가 Löb's Theorem 절에서 적는 짧은 증명(lob-thm.tex:121–127)이다. 출처의 일반형은 T 가 공리화된 이론이라고 가정하지만 이 항목은 그 가정을 쓰지 않는다. 출처는 앞에서 PA 에 대한 정리(20–24행)를 괴델 문장으로 증명한다(57–94행). 그 길은 이 강의에서 formalized-lob-theorem 의 (3)이 다룬다. 출처의 무모순성 문장은 PA 에서는 ¬Prov(⌜0 = 1⌝)(16–17행)이고 유도에서는 ¬Prov(⌜⊥⌝)(82–83행)이다. 확인 질문 '⊥ 대신 0 = 1 을 말하는 문장으로 무모순성을 적으면 어떻게 되는가?'가 둘을 잇는다. PA 가 세 조건을 만족한다는 것을 출처는 증명하지 않고 'take it on faith'(provability-conditions.tex:60–61)라고 적는다. 출처는 Models of Arithmetic 장의 Introduction 에서 PA 가 Con_PA 도 ¬Con_PA 도 도출하지 않아 'either can be consistently added to PA'라고 적고, ¬Con_PA 를 더한 것의 모형은 모두 비표준이라고 설명한다(55–71행). (3)의 앞부분은 ¬Con 을 더하는 쪽에 해당한다. '역사와 맥락'의 괴델의 1931년 논문에 관한 말은 provability-conditions.tex 의 69–76행이다."
+    note: "(1)은 출처의 Theorem second-incompleteness-gen(98–103행)이고, 증명은 출처가 Löb's Theorem 절에서 적는 짧은 증명(lob-thm.tex:121–127)이다. 출처의 일반형은 T 가 공리화된 이론이라고 가정하지만 이 항목은 그 가정을 쓰지 않는다. 출처는 앞에서 PA 에 대한 정리(20–24행)를 괴델 문장으로 증명한다(57–94행). 그 길은 이 강의에서 '뢰브 정리의 안쪽 꼴과 괴델 문장' 항목의 (3)이 다룬다. 출처의 무모순성 문장은 PA 에서는 ¬Prov(⌜0 = 1⌝)(16–17행)이고 유도에서는 ¬Prov(⌜⊥⌝)(82–83행)이다. 확인 질문 '⊥ 대신 0 = 1 을 말하는 문장으로 무모순성을 적으면 어떻게 되는가?'가 둘을 잇는다. PA 가 세 조건을 만족한다는 것을 출처는 증명하지 않고 'take it on faith'(provability-conditions.tex:60–61)라고 적는다. 출처는 Models of Arithmetic 장의 Introduction 에서 PA 가 Con_PA 도 ¬Con_PA 도 도출하지 않아 'either can be consistently added to PA'라고 적고, ¬Con_PA 를 더한 것의 모형은 모두 비표준이라고 설명한다(55–70행). (3)의 앞부분은 ¬Con 을 더하는 쪽에 해당한다. '역사와 맥락'의 괴델의 1931년 논문에 관한 말은 provability-conditions.tex 의 69–76행이다."
   - ref: kurahashi-rosser-provability
-    loc: "2절, Theorem 2.9, p.5; Theorem 2.11, p.6"
+    loc: "2절, Definition 2.7, Theorem 2.9, p.5; Theorem 2.11, p.6"
     checked: original
-    note: "Theorem 2.9 는 PA 를 품는 이론 T 와 D1, D2, D3 을 만족하는 Σ₁ 논리식에 대한 (1)이다. 출처의 무모순성 문장은 ¬Pr_T(⌜0 ≠ 0⌝)이다. 출처는 Gödel 의 논리식 Prov_T(x) 가 조건을 만족한다고 증명 없이 적고 Theorem 2.11 을 얻는다."
+    note: "Theorem 2.9 는 PA 를 품는 이론 T 와 D1, D2, D3 을 만족하는 Σ₁ 논리식에 대한 (1)이다. 출처의 무모순성 문장은 ¬Pr_T(⌜0 ≠ 0⌝)이다(Definition 2.7). 출처는 Gödel 의 논리식 Prov_T(x) 가 조건을 만족한다고 증명 없이 적고 Theorem 2.11 을 얻는다."
   - ref: sep-goedel-incompleteness
     loc: "3.1절 Preliminaries; 3.2절 Derivability Conditions; 4.3절 마지막 문단"
     checked: original
-    note: "출처는 제2 정리가 증명가능성 논리식을 어떻게 적느냐에 기대는 정리라고 설명한다(3.1절). 뢰브의 정리에서 제2 정리가 쉽게 나온다는 것은 4.3절의 마지막 문단에 있다. '역사와 맥락'의 1939년 책과 1955년 논문은 3.2절에 있다."
+    note: "출처는 제2 정리가 증명가능성 논리식을 어떻게 적느냐에 기대는 정리라고 설명한다(3.1절). 3.1절은 무모순성 문장을 ¬Prov(⌜⊥⌝)로 적으면서, 산술의 이론에서는 ⊥ 로 0 = 1 을 잡는 것이 표준이라고 적는다. 뢰브의 정리에서 제2 정리가 쉽게 나온다는 것은 4.3절의 마지막 문단에 있다. '역사와 맥락'의 1939년 책과 1955년 논문은 3.2절에 있다."
   - ref: sep-logic-provability
-    loc: "4.1절 Arithmetical soundness, 마지막 문단"
+    loc: "4.1절 Arithmetical soundness, 마지막 문단; 2.1절 Axioms and rules, GL 의 정리의 예"
     checked: original
-    note: "출처는 뢰브의 정리의 A 에 ⊥ 을 넣으면 제2 불완전성 정리의 대우가 된다고 적는다."
+    note: "출처는 뢰브의 정리의 A 에 ⊥ 을 넣으면 제2 불완전성 정리의 대우가 된다고 적는다. 2.1절은 모든 A, B 에서 □◇A → □B 가 GL 의 정리라고 적는다(◇A 는 ¬□¬A). 이것은 어떤 문장이 도출되지 않는다는 것이 도출되면 모든 문장이 도출된다는 말을 안쪽에서 적은 꼴이고, (2)와 이어진다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

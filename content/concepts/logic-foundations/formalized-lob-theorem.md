@@ -13,11 +13,11 @@ sources:
   - ref: sep-logic-provability
     loc: "1절 The history of provability logic, 뢰브의 정리의 형식화된 꼴; 2.1절 Axioms and rules, 공리 (GL); 4.1절 Arithmetical soundness"
     checked: original
-    note: "(1)은 출처가 페아노 산술에 대해 'a formalized version of his theorem'이라고 적는 함의이고, 출처의 공리 (GL)을 문장으로 읽은 것이다. 출처는 증명을 'the proof of the formalized version is similar'라고만 하고 뢰브의 정리의 증명을 싣는다. 이 항목의 (1)의 증명은 뢰브의 정리를 문장 Prv[Prv[A] → A] → Prv[A] 자신에 쓰는 것이다."
+    note: "(1)은 출처가 페아노 산술에 대해 'a formalized version of his theorem'이라고 적는 함의이고, 출처의 공리 (GL)을 문장으로 읽은 것이다. 출처는 증명을 'the proof of the formalized version is similar'라고만 하고 뢰브의 정리의 증명을 싣는다. 이 항목의 (1)의 증명은 뢰브의 정리를 문장 Prv[Prv[A] → A] → Prv[A] 자신에 쓰는 것이다. 2.1절은 공리 (GL)에서 A 를 ⊥ 로 둔 □(□⊥ → ⊥) → □⊥ 를 예로 든다. (2)는 이것의 대우에 해당한다."
   - ref: open-logic-project-text
-    loc: "Incompleteness and Provability 장, The Second Incompleteness Theorem 절, 유도 G2-1–G2-9 와 연습문제, content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex:51–94, 105–107"
+    loc: "Incompleteness and Provability 장, The Second Incompleteness Theorem 절, 유도 G2-1–G2-9 와 연습문제, content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex:33–94, 105–107"
     checked: original
-    note: "(3)의 한 방향 ¬Prv[⊥] → D 는 출처의 유도(57–86행)이고, 거꾸로 방향 D → ¬Prv[⊥] 은 출처의 연습문제(105–107행)이다. 출처는 PA 와 그 괴델 문장에 대해 적고, 이 항목은 조건을 만족하는 Γ, Prv 와 Γ ⊢ D ↔ ¬Prv[D] 인 모든 문장 D 에 대해 적는다."
+    note: "(3)의 한 방향 ¬Prv[⊥] → D 는 출처의 유도(57–86행)이고, 거꾸로 방향 D → ¬Prv[⊥] 은 출처의 연습문제(105–107행)이다. 출처는 PA 와 그 괴델 문장에 대해 적고, 이 항목은 조건을 만족하는 Γ, Prv 와 Γ ⊢ D ↔ ¬Prv[D] 인 모든 문장 D 에 대해 적는다. 확인 질문 '(3)과 괴델 문장이 도출되지 않는다는 것만으로 제2 불완전성 정리를 얻을 수 있는가?' 의 길은 출처가 유도 앞에서 말로 적는 괴델의 논법(33–55행)이다."
   - ref: sep-goedel-incompleteness
     loc: "3.1절 Preliminaries; 3.2절 Derivability Conditions, 조건 목록 뒤의 문단"
     checked: original

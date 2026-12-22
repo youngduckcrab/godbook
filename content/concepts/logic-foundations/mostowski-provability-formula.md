@@ -11,7 +11,7 @@ requires: [derivability-conditions, diagonal-lemma, axiomatizable-theory, repres
 proof: full
 sources:
   - ref: kurahashi-rosser-provability
-    loc: "1절 Introduction, p.2, 모스토프스키의 논리식 Pr^M_T(x) 와 로서 논리식에 관한 문단; 3절, Proposition 3.2, p.6; Corollary 3.3, p.7"
+    loc: "1절 Introduction, p.2, 모스토프스키의 논리식 Pr^M_T(x) 와 로서 논리식에 관한 문단; 2절, Theorem 2.10 의 증명, p.5; 3절, Proposition 3.2, p.6; Corollary 3.3, p.7"
     checked: original
     note: "P^M 은 출처가 Mostowski 의 것이라고 적는 Σ₁ 논리식 ∃y(Prf_T(x, y) ∧ ¬Prf_T(⌜0 ≠ 0⌝, y))에서 0 ≠ 0 을 ⊥ 로 바꾼 것이다. 출처는 PA 를 품는 이론 T 와 Δ₁(PA) 논리식 Prf_T 를 쓰고, 그때 ¬Pr^M_T(⌜0 ≠ 0⌝) 이 'trivially provable in PA' 이며 이 논리식은 'satisfies D1 and D3, it does not satisfy D2'라고 적는다. 출처의 D2, D3 은 이 사이트의 (P2), (P3)이다. 이 항목은 P 가 𝖰 에서 W_Γ 를 표현한다는 것만 가정하므로 (P3)이 성립한다는 것을 말하지 않고, (3)은 둘 가운데 적어도 하나가 깨진다는 것까지만 진술한다. (3)의 세 문장을 고른 방법은 출처 Theorem 2.10 의 증명(p.5)처럼 ϕ ↔ ¬Pr_T(⌜ϕ⌝) 인 문장을 쓰는 것이다. 출처는 로서 증명가능성 논리식에서도 무모순성을 말하는 문장이 PA 에서 도출된다고 적고(Proposition 3.2), 그래서 D2 와 D3 을 모두 만족하는 로서 증명가능성 논리식은 없다고 적는다(Corollary 3.3)."
   - ref: open-logic-project-text

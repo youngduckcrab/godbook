@@ -11,9 +11,9 @@ requires: [derivability-conditions, diagonal-lemma, derivability-first-order, ro
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Incompleteness and Provability 장, Löb's Theorem 절, Theorem lob 과 그 증명, 앞뒤 설명, content/incompleteness/incompleteness-provability/lob-thm.tex:23–134"
+    loc: "Incompleteness and Provability 장, Löb's Theorem 절, Theorem lob 과 그 증명, 앞뒤 설명, content/incompleteness/incompleteness-provability/lob-thm.tex:13–134"
     checked: original
-    note: "(1)의 한 방향은 출처의 Theorem lob(48–53행)이고, 거꾸로 방향은 출처가 앞 설명에서 'Certainly all those where A itself is derivable'(45행)라고 적는 것이다. 증명은 출처의 증명(85–119행)과 같은 순서로, 출처의 L-1 부터 L-12 까지를 도출의 규칙 번호를 달아 적었다. 출처는 T 가 'an axiomatizable theory extending Q' 라고 가정하고, 이 항목은 Γ 가 결정가능하다거나 공리화 가능하다고 가정하지 않는다. 증명이 쓰는 것은 대각화 보조정리와 세 조건뿐이다. (2)의 H 가 도출된다는 것은 출처의 정리 뒤 문단(127–134행)이고, 출처는 이런 문장의 물음을 정리 앞에서 꺼낸다(23–33행). 출처는 Prov(⌜A⌝) → A 꼴을 'a reflection principle'이라 부른다(35–38행). 직관의 '만약 이 문장이 참이면' 이야기는 출처의 산타클로스 논법(59–83행)이다."
+    note: "(1)의 한 방향은 출처의 Theorem lob(48–53행)이고, 거꾸로 방향은 출처가 앞 설명에서 'Certainly all those where A itself is derivable'(45행)라고 적는 것이다. 증명은 출처의 증명(85–119행)과 같은 순서로, 출처의 L-1 부터 L-12 까지를 도출의 규칙 번호를 달아 적었다. 출처는 T 가 'an axiomatizable theory extending Q' 라고 가정하고, 이 항목은 Γ 가 결정가능하다거나 공리화 가능하다고 가정하지 않는다. 증명이 쓰는 것은 대각화 보조정리와 세 조건뿐이다. (2)의 H 가 도출된다는 것은 출처의 정리 뒤 문단(127–134행)이고, 출처는 이런 문장의 물음을 정리 앞에서 꺼낸다(23–33행). 출처는 Prov(⌜A⌝) → A 꼴을 'a reflection principle'이라 부른다(35–38행). 직관의 '만약 이 문장이 참이면' 이야기는 출처의 산타클로스 논법(59–83행)이다. H 와 괴델 문장을 견주는 확인 질문의 내용은 출처의 첫 두 문단(13–33행)에 있고, 예시 'A 가 ⊥ 인 경우' 의 뒷부분은 출처가 제2 불완전성 정리를 얻는 논법(121–127행)이다."
   - ref: sep-goedel-incompleteness
     loc: "4.3절 Reflection Principles and Löb's Theorem"
     checked: original
