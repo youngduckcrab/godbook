@@ -13,15 +13,15 @@ sources:
   - ref: von-stengel-zero-sum-lp-duality
     loc: "2 LP duality and the minimax theorem, (6)–(9), Theorem 2 (The minimax theorem), p.6; (10)–(12), pp.6–7"
     checked: original
-    note: "출처의 (9)가 (2)이고 Theorem 2 가 (1)이다. 출처는 Theorem 2 를 두 길로 얻는다. 하나는 부호 조건이 없는 변수와 등식이 섞인 선형계획 문제 (7), (8)에 강 쌍대성을 쓰는 것이고, 다른 하나는 이득에 상수를 더해 대칭 꼴의 두 문제 (11), (12)를 쓰는 것이다. 이 항목의 증명은 둘째 길이고 (11), (12)가 (3)의 두 문제이다. 출처는 (12) 뒤에서 두 문제가 가능하고 최적해가 0 이 아니라고 말하고 이유는 적지 않는다. 이 항목은 둘 다 증명한다."
+    note: "출처의 (9)가 (2)이고 Theorem 2 가 (1)이다. 출처는 Theorem 2 를 두 길로 얻는다. 하나는 부호 조건이 없는 변수와 등식이 섞인 선형계획 문제 (7), (8)에 강 쌍대성을 쓰는 것이고, 다른 하나는 이득에 상수를 더해 대칭 꼴의 두 문제 (11), (12)를 쓰는 것이다. 이 항목의 증명은 둘째 길이고 (11), (12)가 (3)의 두 문제이다. 출처는 (12) 뒤에서 두 문제가 가능하고 최적해가 0 이 아니라고 말하고 이유는 적지 않는다. 이 항목은 둘 다 증명한다. 이득에 상수를 더하면 게임의 값도 그만큼 옮겨진다는 말이 (10) 뒤에 있고, (4)에서 λ = 1 인 경우이다."
   - ref: von-stengel-zero-sum-lp-duality
     loc: "5 The theorems of Stiemke and Loomis, Proof of Theorem 2, (31)–(34), pp.12–13"
     checked: original
     note: "출처가 'Our favorite proof' 라 부르는 증명은 행과 열의 개수에 대한 귀납이고 선형계획법의 쌍대성을 쓰지 않는다. 이 항목은 그 증명을 쓰지 않는다. (31)의 부등식은 이 항목에서 게임의 값이 하나뿐임을 보이는 부등식과 같은 것이다."
   - ref: von-stengel-zero-sum-lp-duality
-    loc: "6 The minimax theorem and LP duality, Theorem 5 (Dantzig), pp.13–14"
+    loc: "6 The minimax theorem and LP duality, Theorem 5 (Dantzig)와 증명, pp.13–14"
     checked: original
-    note: "최소최대 정리에서 거꾸로 강 쌍대성을 얻으려는 단치히의 길과, 그 길이 다루지 못하는 경우가 있다는 설명이 여기 있다. '역사와 맥락' 의 둘째 문단은 이것을 옮긴 것이다."
+    note: "최소최대 정리에서 거꾸로 강 쌍대성을 얻으려는 단치히의 길과, 그 길이 다루지 못하는 경우가 있다는 설명이 여기 있다. '역사와 맥락' 의 둘째 문단은 이것을 옮긴 것이다. B = −Bᵀ 이면 게임의 값이 0 이라는 말은 p.13 의 Theorem 5 의 증명 첫머리에 있다."
   - ref: calder-elementary-minimax
     loc: "1 Introduction, p.1; Lemma 1, p.2; Example 1, p.2"
     checked: original

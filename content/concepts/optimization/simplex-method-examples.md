@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, matrix, standard-i
 proof: full
 sources:
   - ref: allamigeon-katz-convex-polyhedra
-    loc: "3.1. Bases and Basic Points, 3.2. Reduced Costs, 3.3. Pivoting, pp.5–7"
+    loc: "3.1. Bases and Basic Points, 3.2. Reduced Costs, 3.3. Pivoting, pp.5–7; Figure 1, p.3"
     checked: original
-    note: "세 문제를 푸는 절차의 근거이다. 이 항목은 부등호와 최대화·최소화의 방향이 출처와 거꾸로이다. (1)의 문제는 이 사이트의 선형계획법의 쌍대성의 예의 (1)과 같은 문제이다."
+    note: "세 문제를 푸는 절차의 근거이다. 이 항목은 부등호와 최대화·최소화의 방향이 출처와 거꾸로이다. (1)의 문제는 이 사이트의 선형계획법의 쌍대성의 예의 (1)과 같은 문제이다. 변수가 둘인 문제의 그림에 점마다 그것을 정하는 기저를 적은 것이 p.3 의 Figure 1 이고, (1)과 (3)에서 점과 번호의 집합을 짝지은 것과 같은 종류이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

@@ -10,13 +10,13 @@ summary: 조건 Ax ≤ b 의 행 가운데 일차독립인 n 개의 번호를 �
 requires: [finite-set, number-of-elements-is-unique, number-of-subsets-of-given-size, sum-over-a-finite-set-in-an-abelian-group, vector-space-over-a-field, order-properties-of-reals, matrix, matrix-vector-product, transpose, invertible-matrix, one-sided-inverse-of-square-matrix, rank-of-a-matrix, standard-inner-product, inner-product-space, componentwise-order-on-rn, polyhedron, extreme-point, extreme-points-of-a-polyhedron, linear-program, dual-linear-program, weak-duality-theorem, strong-duality-theorem, complementary-slackness]
 sources:
   - ref: allamigeon-katz-convex-polyhedra
-    loc: "3.1. Bases and Basic Points, p.5; 3.2. Reduced Costs, pp.5–6; 되돌아옴에 관한 문단 3.3, p.7; Figure 2, p.8"
+    loc: "3.1. Bases and Basic Points, p.5; 3.2. Reduced Costs, pp.5–6; 되돌아옴에 관한 문단 3.3, p.7; Figure 2, p.8; 5.2. Effective Definition of Feasibility, and Farkas’ Lemma, p.12"
     checked: original
-    note: "출처는 조건을 Ax ≥ b 로 적고 최소화한다. 원소가 n 개이고 그 행들의 부분행렬이 가역인 번호의 집합을 basis, 그것이 정하는 점을 basic point, 이 항목의 u_B 에 해당하는 벡터를 reduced cost vector 라 부른다. (4)와 (5)의 (i)에 해당하는 것이 3.2절에 있다. 여러 basis 가 한 점에 대응할 수 있다는 말은 p.7 에 있고, 사각뿔의 꼭대기가 네 basis 에 대응하는 그림이 p.8 의 Figure 2 이다. 예시 '사각뿔의 꼭대기'는 그 그림과 같은 발상이다."
+    note: "출처는 조건을 Ax ≥ b 로 적고 최소화한다. 원소가 n 개이고 그 행들의 부분행렬이 가역인 번호의 집합을 basis, 그것이 정하는 점을 basic point, 이 항목의 u_B 에 해당하는 벡터를 reduced cost vector 라 부른다. x_B 와 u_B 를 부분행렬의 역행렬로 적은 두 식은 p.5 에 있다. (4)와 (5)의 (i)에 해당하는 것이 3.2절에 있다. 여러 basis 가 한 점에 대응할 수 있다는 말은 p.7 에 있고, 사각뿔의 꼭대기가 네 basis 에 대응하는 그림이 p.8 의 Figure 2 이다. 예시 '사각뿔의 꼭대기'는 그 그림과 같은 발상이다. 조건에 x ≥ 0 이 있을 때 단위행렬의 행들의 번호를 기저로 잡는 것이 p.12 에 있다."
   - ref: forsgren-wright-lp-optimality
-    loc: "4. Vertices and their properties, p.5; Proposition 5.1, p.7"
+    loc: "4. Vertices and their properties, p.5; Proposition 5.1, p.7; 6. Optimality at a degenerate vertex, Definition 6.1 과 그 아래, p.7"
     checked: original
-    note: "Proposition 5.1 은 등호가 되는 행이 꼭 n 개인 vertex 에서 최적이라는 것과 계수가 모두 0 이상이라는 것이 같다는 명제이고, (5)의 (i)과 (ii)를 합친 것에 해당한다. 출처는 가역인 부분행렬로 방향을 만들어 증명하고, 이 항목은 (ii)를 강 쌍대성과 상보 여유 조건으로 증명한다."
+    note: "Proposition 5.1 은 등호가 되는 행이 꼭 n 개인 vertex 에서 최적이라는 것과 계수가 모두 0 이상이라는 것이 같다는 명제이고, (5)의 (i)과 (ii)를 합친 것에 해당한다. 출처는 가역인 부분행렬로 방향을 만들어 증명하고, 이 항목은 (ii)를 강 쌍대성과 상보 여유 조건으로 증명한다. 출처에는 등식 조건도 있어서 부등식에 붙은 계수만 0 이상인지 본다. vertex 마다 등호가 되는 일차독립인 행 n 개를 골라 가역행렬을 만들 수 있고 그것이 계수 벡터를 하나로 정한다는 말이 Definition 6.1(working set) 아래에 있다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

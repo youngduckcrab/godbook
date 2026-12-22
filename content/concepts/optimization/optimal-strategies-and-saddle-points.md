@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "값보다 이득이 낮은 행은 어차피 행 쪽이 고르지 않는다는 말이 귀납의 설명에 있다. (4)의 (ii)가 이것이다."
   - ref: von-stengel-zero-sum-lp-duality
-    loc: "6 The minimax theorem and LP duality, Theorem 5 의 증명, pp.13–14"
+    loc: "6 The minimax theorem and LP duality, Theorem 5 (Dantzig)와 증명, p.13"
     checked: original
-    note: "B = −Bᵀ 인 게임을 symmetric 이라 부르고 값이 0 이며 min-max strategy 가 max-min strategy 이기도 하다고 말한다. (8)의 (iii)이 이것이다."
+    note: "Theorem 5 는 B = −Bᵀ 인 특정한 꼴의 게임의 값이 0 이고 max-min strategy 이기도 한 min-max strategy 가 있다고 진술하며, 증명에서 이 게임을 symmetric 이라 부른다. (8)의 (iii)이 이것이다."
   - ref: von-stengel-zero-sum-lp-duality
     loc: "5 The theorems of Stiemke and Loomis, p.13"
     checked: original

@@ -11,11 +11,11 @@ requires: [number-of-elements-is-unique, sum-over-a-finite-set, transpose, matri
 proof: full
 sources:
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "4.5 Matchings, Definition 4.5.3, Theorem 4.5.4, Theorem 4.5.6, p.88 (cgt.txt:4141–4153, 4180–4181)"
+    loc: "4.5 Matchings, Definition 4.5.3, Theorem 4.5.4, Theorem 4.5.6, p.88 (cgt.txt:4141–4157, 4180–4181); 연습문제 4.5.1, p.89 (cgt.txt:4207–4209)"
     checked: original
-    note: "Theorem 4.5.4 는 아무 그래프에서 매칭의 크기가 꼭짓점 덮개의 크기 이하라는 것이고, (2)의 |F| ≤ ω ≤ |C| 가 그것을 다시 준다. Theorem 4.5.6 은 'In a bipartite graph G, the size of a maximum matching is the same as the size of a minimum vertex cover.' 이고 (3)과 같은 내용이다. 출처의 증명은 이름표를 붙이는 알고리즘을 쓰고, 이 항목은 선형계획법의 쌍대성을 쓴다."
+    note: "Theorem 4.5.4 는 아무 그래프에서 매칭의 크기가 꼭짓점 덮개의 크기 이하라는 것이고, (2)의 |F| ≤ ω ≤ |C| 가 그것을 다시 준다. 크기가 같은 매칭과 꼭짓점 덮개를 찾으면 하나는 최대, 하나는 최소라는 말이 그 뒤에 있다. Theorem 4.5.6 은 'In a bipartite graph G, the size of a maximum matching is the same as the size of a minimum vertex cover.' 이고 (3)과 같은 내용이다. 출처의 증명은 이름표를 붙이는 알고리즘을 쓰고, 이 항목은 선형계획법의 쌍대성을 쓴다. 연습문제 4.5.1 은 그림으로 준 이분 그래프에서 최대 매칭과 최소 꼭짓점 덮개를 구하는 문제이고, 예시 '다섯 꼭짓점의 이분 그래프'와 같은 종류이다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "5.11 Directed Graphs, Corollary 5.11.8 과 그 앞 문단, p.133–134 (cgt.txt:6140–6175)"
+    loc: "5.11 Directed Graphs, Corollary 5.11.8 과 그 앞 문단, pp.133–134 (cgt.txt:6140–6175)"
     checked: original
     note: "같은 정리를 최대 흐름과 최소 절단의 정리에서 다시 끌어낸다. 최적화 문제 둘의 값이 같다는 것과 값이 모두 정수인 최대 흐름을 써서 매칭과 덮개를 얻는 점이 이 항목의 증명과 닮았다."
   - ref: mathlib4-convexity

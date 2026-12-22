@@ -13,11 +13,11 @@ sources:
   - ref: forsgren-wright-lp-optimality
     loc: "4. Vertices and their properties, Definition 4.1 과 그 아래 문단들, p.5; 증명 방법은 Lemma 4.4 의 증명, pp.6–7"
     checked: original
-    note: "출처는 조건을 Ax ≥ b 로 적고, 가능한 점에서 등호가 되는 행들로 만든 행렬의 계수가 n 일 때 그 점을 vertex 라고 정의한다. vertex 가 극점과 같은 말이라는 것은 다른 책을 인용해 적는다. 이 항목은 극점의 정의에서 출발해 그 조건을 (2)로 증명한다. A 의 계수가 n 보다 작으면 vertex 가 없다는 것((5)의 한 방향), vertex 가 정칙인 부분행렬의 연립방정식의 하나뿐인 해라는 것((3)), 개수가 m 개에서 n 개를 고르는 방법의 수 이하라는 것((4)), 등식 꼴의 문제는 가능하면 vertex 를 갖는다는 것((6)의 (iii))도 p.5 에 있다. (5)의 증명처럼 등호가 되는 행을 하나씩 늘려 가는 방법은 Lemma 4.4 의 증명의 절차와 같은 발상이고, 이 항목은 되풀이하는 대신 등호가 되는 번호가 가장 많은 점을 잡는다."
+    note: "출처는 조건을 등식 A_E x = b_E 와 부등식 A_I x ≥ b_I 를 함께 둔 꼴로 적고, 가능한 점에서 등식의 행과 등호가 되는 부등식의 행으로 만든 행렬의 계수가 n 일 때 그 점을 vertex 라고 정의한다. vertex 가 극점과 같은 말이라는 것은 다른 책을 인용해 적는다. 이 항목은 극점의 정의에서 출발해 그 조건을 (2)로 증명한다. A 의 계수가 n 보다 작으면 vertex 가 없다는 것((5)의 한 방향), vertex 가 정칙인 부분행렬의 연립방정식의 하나뿐인 해라는 것((3)), 개수가 m 개에서 n 개를 고르는 방법의 수 이하라는 것((4)), 등식 꼴의 문제는 가능하면 vertex 를 갖는다는 것((6)의 (iii))도 p.5 에 있다. (5)의 증명처럼 등호가 되는 행을 하나씩 늘려 가는 방법은 Lemma 4.4 의 증명의 절차와 같은 발상이고, 이 항목은 되풀이하는 대신 등호가 되는 번호가 가장 많은 점을 잡는다. 예시 '평면에서 부등식 하나로 정한 다면체'는 p.5 에서 변수가 둘이고 부등식이 x₁ + x₂ ≥ 1 하나여서 vertex 가 없는 문제와 같은 발상이고, 예시 '부등식 네 개로 정한 삼각형'의 점 (3, 0) 처럼 등호가 되는 부등식이 n 개보다 많은 극점을 출처는 degenerate vertex 라 부른다(p.5)."
   - ref: gallier-convex-sets
-    loc: "4.1 Polyhedra, H-Polytopes and V-Polytopes, Proposition 4.6 (2), 진술과 증명 p.50"
+    loc: "4.1 Polyhedra, H-Polytopes and V-Polytopes, Definition 4.2 와 Proposition 4.6, pp.49–50; 4.2 The Equivalence of H-Polytopes and V-Polytopes, Theorem 4.7, p.50"
     checked: original
-    note: "내부가 공집합이 아닌 다면체에서 면으로 정의한 꼭짓점이 극점과 같다는 명제이다. 이 항목은 면을 쓰지 않고, 내부에 관한 가정도 두지 않는다."
+    note: "Proposition 4.6 은 내부가 공집합이 아닌 다면체에서 받침 초평면으로 정의한 꼭짓점(Definition 2.3, p.16)이 0차원 면과 같고((1)), 극점과도 같다((2))는 명제이다. 이 항목은 면과 받침 초평면을 쓰지 않고, 내부에 관한 가정도 두지 않는다. Theorem 4.7 은 유계인 다면체의 극점이 유한 개라는 것을 면이 유한 개라는 것에서 얻고, 이 항목의 (4)는 유계가 아닌 다면체에서도 성립한다."
   - ref: allamigeon-katz-convex-polyhedra
     loc: "3.1. Bases and Basic Points, p.5"
     checked: original

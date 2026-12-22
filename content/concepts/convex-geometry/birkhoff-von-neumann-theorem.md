@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(1)의 앞부분과 그 증명의 근거이다. 출처도 이중확률행렬의 0 이상인 배수로 진술해 치환행렬을 뺄 때마다 나누는 일을 피하고(주석 80–87줄), 0 이 아닌 성분의 개수에 대한 강한 귀납과 홀의 정리로 증명한다. 출처의 permMatrix 는 (i, σ(i)) 성분이 1 인 행렬이고 이 항목의 치환행렬 P_σ 는 (σ(k), k) 성분이 1 인 행렬이므로, 출처의 σ 는 이 항목의 증명에서 ρ 에 해당한다. 출처는 첨자의 집합이 공집합인 경우도 다루고, 순서체 위에서 진술한다."
   - ref: mathlib4-convexity
-    loc: "Convex/Birkhoff.lean:158–172 (doublyStochastic_eq_convexHull_permMatrix), 174–196 (extremePoints_doublyStochastic)"
+    loc: "Convex/Birkhoff.lean:158–172 (doublyStochastic_eq_convexHull_permMatrix), 174–196 (extremePoints_doublyStochastic); Convex/KreinMilman.lean:46–47"
     checked: original
-    note: "(2)와 (3)의 근거이다. (2)는 출처와 같은 길이다. (3)에서 치환행렬이 극점임을 출처는 성분마다 0 과 1 이 열린구간 (0, 1) 에 들지 않는다는 것으로 보이고, 이 항목은 그 치환행렬에서만 가장 큰 값을 갖는 선형함수로 보인다."
+    note: "(2)와 (3)의 근거이다. (2)는 출처와 같은 길이다. (3)에서 치환행렬이 극점임을 출처는 성분마다 0 과 1 이 열린구간 (0, 1) 에 들지 않는다는 것으로 보이고, 이 항목은 그 치환행렬에서만 가장 큰 값을 갖는 선형함수로 보인다. KreinMilman.lean 의 주석은 버코프의 정리를 이중확률행렬 전체와 그 극점인 치환행렬에 민코프스키–카라테오도리 정리를 쓴 것이라고 적는다. 이 항목은 그 길을 따르지 않는다."
   - ref: mathlib4-convexity
     loc: "Convex/DoublyStochasticMatrix.lean:101–105 (convex_doublyStochastic), 107–110 (permMatrix_mem_doublyStochastic), 141–167 (exists_mem_doublyStochastic_eq_smul_iff); Hall/Basic.lean:121 (Finset.all_card_le_biUnion_card_iff_exists_injective)"
     checked: original

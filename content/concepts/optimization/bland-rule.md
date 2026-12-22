@@ -13,11 +13,11 @@ sources:
   - ref: yang-facet-pivot
     loc: "4.10 Finite iterations of the facet pivot simplex algorithm, pp.19–20"
     checked: original
-    note: "출처는 꼭짓점을 옮겨 가는 심플렉스 방법이 되돌아오지 않으면 유한 번에 최적해를 찾고 블랜드 규칙을 쓰면 그렇다고 진술하면서 R. G. Bland 의 논문을 인용한다(p.19). 이어서 출처가 제안하는 facet pivot 방법에서, 블랜드 규칙과 비슷하게 들어오는 제약을 고를 때와 떠나는 제약이 여럿일 때 가장 작은 번호를 잡으면 유한 번에 끝난다고 적고, 그 정리(Theorem 4.7, p.20)도 다른 논문을 인용해 진술한다. 기저가 유한 개라는 것과 되돌아올 때 목적함수의 값이 변하지 않는다는 말도 p.19 에 있다."
+    note: "출처는 꼭짓점을 옮겨 가는 심플렉스 방법이 되돌아오지 않으면 유한 번에 최적해를 찾고 블랜드 규칙을 쓰면 그렇다고 진술하면서 R. G. Bland 의 논문을 인용한다(p.19). 이어서 출처가 제안하는 facet pivot 방법에서, 블랜드 규칙과 비슷하게 들어오는 제약을 고를 때와 떠나는 제약이 여럿일 때 가장 작은 번호를 잡으면 유한 번에 끝난다고 적고, 그 정리(Theorem 4.7, p.20)도 다른 논문을 인용해 진술한다. 기저의 개수가 조합의 수 이하로 유한하다는 것과 되돌아올 때 목적함수의 값이 변하지 않는다는 말도 p.19 에 있다."
   - ref: allamigeon-katz-convex-polyhedra
-    loc: "3.3. Pivoting, p.7; 3.2. Reduced Costs, p.6; 8. Conclusion, p.17"
+    loc: "3.3. Pivoting, p.7; 3.2. Reduced Costs, p.6; 5.1. Phase II, p.10; 8. Conclusion, p.17"
     checked: original
-    note: "여러 basis 가 한 점에 대응하는 것이 심플렉스 방법이 끝나는 데 유일한 장애라고 적고(p.7), 이 논문은 블랜드 규칙 대신 사전식 규칙(lexicographic rule)을 구현했다고 적는다(p.17). 심플렉스 방법이 끝난다는 것에서 쌍대성 정리가 나온다는 (3)의 발상이 p.6 에 있다."
+    note: "여러 basis 가 한 점에 대응하는 것이 심플렉스 방법이 끝나는 데 유일한 장애라고 적고(p.7), 이 논문은 블랜드 규칙 대신 사전식 규칙(lexicographic rule)을 구현했다고 적는다(p.17). 심플렉스 방법이 끝난다는 것에서 쌍대성 정리가 나온다는 (3)의 발상이 p.6 에 있다. 같은 기저가 두 번 나오지 않고 기저가 유한 개이므로 끝난다는 논법은 사전식 규칙에 대하여 p.10 에 있다."
   - ref: hall-mckinnon-cycling
     loc: "1 Introduction, p.1; 2 Introductory example, 식 (1), pp.3–4"
     checked: original

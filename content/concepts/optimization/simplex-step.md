@@ -11,9 +11,9 @@ requires: [finite-set, adding-or-removing-an-element, maximum-of-finite-set, ord
 proof: full
 sources:
   - ref: allamigeon-katz-convex-polyhedra
-    loc: "3.3. Pivoting, pp.6–7, 식 (2), p.7"
+    loc: "3.3. Pivoting, pp.6–7, 식 (2), p.7; 4.3. Pivoting over lex-feasible bases, p.10"
     checked: original
-    note: "출처는 조건을 Ax ≥ b 로 적고 최소화하므로 부등호의 방향이 거꾸로이다. 떠나는 번호와 들어오는 번호(출처는 leaving variable, entering variable 이라 부른다), 방향 벡터, 막는 부등식이 없으면 유계가 아니라는 것, 비의 최솟값인 식 (2), 새 집합이 가능한 기저 번호 집합이고 목적함수의 값이 나빠지지 않는다는 것이 모두 이 절에 있다. 출처는 마지막 것을 보일 수 있다고만 적고, 이 항목은 증명한다."
+    note: "출처는 조건을 Ax ≥ b 로 적고 최소화하므로 부등호의 방향이 거꾸로이다. 떠나는 번호와 들어오는 번호(출처는 leaving variable, entering variable 이라 부른다), 방향 벡터, 막는 부등식이 없으면 유계가 아니라는 것, 비의 최솟값인 식 (2), 새 집합이 가능한 기저 번호 집합이고 목적함수의 값이 나빠지지 않는다는 것이 모두 이 절에 있다. 출처는 마지막 것을 보일 수 있다고만 적고, 이 항목은 증명한다. 비의 최솟값이 0 이면 점이 그대로이고 번호의 집합만 바뀐다는 (4)의 경우도 p.7 에 있다. 우변을 흔들어 사전식 순서로 견주는 판에서는 새 집합이 가능한 기저라는 것과 값이 순감소한다는 것을 p.10 에서 증명한다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

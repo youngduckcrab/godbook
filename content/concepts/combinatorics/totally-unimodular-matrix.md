@@ -17,7 +17,7 @@ sources:
   - ref: mathlib4-convexity
     loc: "TotallyUnimodular.lean:84–88 (IsTotallyUnimodular.transpose), 119–157 (IsTotallyUnimodular.fromRows_unitlike), 166–169 (fromRows_one_isTotallyUnimodular_iff)"
     checked: original
-    note: "(2)의 전치행렬과 쌓은 행렬에 관한 부분의 근거이다. 출처는 행마다 0 이 아닌 성분이 많아야 하나이고 그것이 1 이나 −1 인 행렬을 아래에 쌓는 경우까지 진술하고, 차수에 대한 귀납과 그런 행을 따라 전개하는 것으로 증명한다. 이 항목은 단위행렬과 그 −1 배만 쌓고 같은 방법으로 증명한다. 받은 파일은 다면체와 그래프를 다루지 않는다. (3)–(5)의 증명은 이 사이트의 항목들을 바탕으로 썼다."
+    note: "(2)의 전치행렬과 쌓은 행렬에 관한 부분의 근거이다. 출처는 행마다 0 이 아닌 성분이 많아야 하나이고 그것이 1 이나 −1 인 행렬을 아래에 쌓는 경우까지 진술하고, 차수에 대한 귀납과 그런 행을 따라 전개하는 것으로 증명한다. 이 항목은 단위행렬과 그 −1 배만 쌓고 같은 방법으로 증명한다. TotallyUnimodular.lean 은 다면체와 그래프를 다루지 않는다. (3)–(5)의 증명은 이 사이트의 항목들을 바탕으로 썼다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

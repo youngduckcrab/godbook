@@ -11,13 +11,13 @@ requires: [finite-set, maximum-of-finite-set, absolute-value, order-properties-o
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "4.2 The Equivalence of H-Polytopes and V-Polytopes, Theorem 4.7, p.50"
+    loc: "4.2 The Equivalence of H-Polytopes and V-Polytopes, Theorem 4.7, p.50, Proposition 4.10, p.51; 4.4 Fourier-Motzkin Elimination and Cones, pp.62–63; 4.1 Polyhedra, H-Polytopes and V-Polytopes, p.46"
     checked: original
-    note: "(3)의 첫 문장에 해당하는 정리이다. 출처는 유계인 다면체가 유한집합의 볼록 껍질이라는 방향을 면이 유한 개라는 것과 크레인–밀만 정리로 보이고, 거꾸로의 방향을 쌍대(극성)로 보인다. 이 항목은 앞 방향에서 면 대신 다면체의 극점의 (4)를 쓰고, 뒤 방향은 볼록 계수 전체의 집합의 선형상으로 보고 푸리에–모츠킨 소거를 쓴다."
+    note: "Theorem 4.7 이 (3)의 첫 문장에 해당하는 정리이다. 출처는 그 증명에서 유계인 다면체가 유한집합의 볼록 껍질이라는 방향을 면이 유한 개라는 것과 크레인–밀만 정리로 보이고, 거꾸로의 방향을 쌍대(극성)로 보인다. 이 항목은 앞 방향에서 면 대신 다면체의 극점의 (4)를 쓰고, 뒤 방향은 볼록 계수 전체의 집합의 선형상으로 보고 푸리에–모츠킨 소거를 쓴다. 점과 방향으로 만든 집합을 계수까지 변수로 둔 다면체의 사영으로 보고 소거로 부등식을 얻는 길은 출처의 4.4절(pp.62–63)에도 있으며, 거기서는 소거에 관한 명제를 증명 없이 진술한다. 유계인 다면체의 아핀사상에 의한 상이 다시 그렇다는 것이 Proposition 4.10 이다. 예시 '점으로 적은 사각형을 부등식으로 적기'의 도형은 p.46 의 standard n-cross-polytope 의 n = 2 인 경우이다."
   - ref: nathanson-polytopes-farkas
     loc: "6. Structure of polyhedra, pp.11–12, Theorem 8, p.12"
     checked: original
-    note: "출처는 유한집합의 볼록 껍질을 polytope 라 부르고(p.11), 다면체가 정확히 polytope 와 유한 개로 생성된 볼록 뿔의 합이라는 정리(Theorem 8)를 증명한다. 이 항목은 유계인 경우만 다룬다."
+    note: "출처는 유한집합의 볼록 껍질을 polytope 라 부르고(p.11), 다면체가 정확히 polytope 와 유한 개로 생성된 볼록 뿔의 합이라는 정리(Theorem 8)를 증명한다. 이 항목은 유계인 경우만 다룬다. 예시 '두 삼각형의 교집합'의 S 의 볼록 껍질은 p.11 에서 부등식으로도 적은 삼각형 T 이고, 반례 '극점의 볼록 껍질보다 큰 유계가 아닌 다면체'의 집합은 p.11 에서 다면체를 볼록 뿔과 polytope 의 합으로 적을 때 쓰는 볼록 뿔 C₁ 이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

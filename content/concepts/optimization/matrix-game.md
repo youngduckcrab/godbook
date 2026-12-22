@@ -10,9 +10,9 @@ summary: 행렬 하나로 정해지는 두 사람의 게임을 정의한다. 두
 requires: [real-number-arithmetic, order-properties-of-reals, maximum-of-finite-set, real-function-space, finite-sum-of-vectors, sum-over-a-finite-set, matrix, matrix-vector-product, transpose, standard-basis, standard-inner-product, componentwise-order-on-rn, stochastic-matrix, convex-set, geometric-simplex, discrete-probability-space, random-variable-and-its-distribution, joint-distribution, independent-random-variables, expectation, absolutely-summable-function, expectation-from-distribution]
 sources:
   - ref: von-stengel-zero-sum-lp-duality
-    loc: "2 LP duality and the minimax theorem, (4), (5), p.5; (6), (10), p.6"
+    loc: "2 LP duality and the minimax theorem, 첫 문단, p.4, (4), (5), p.5; (6), (10), p.6"
     checked: original
-    note: "행을 고르는 사람이 크게, 열을 고르는 사람이 작게 하는 게임, 순수 전략과 혼합 전략, 혼합 전략의 집합 Y 와 X 가 (4)와 (5)에 있다. 출처는 혼합 전략을 확률분포로, yᵀAx 를 기대 이득으로 말한다. 이 항목은 ⟨y, Ax⟩ 를 먼저 이득으로 정하고 기댓값과 같다는 것을 (7)로 증명한다. (3)의 최댓값은 출처의 (6)이고, 이득에 상수를 더하는 (5)는 출처의 (10)이다. 출처는 벡터를 열벡터로 쓰고 모든 성분이 1 인 벡터를 굵은 1 로 첨자 없이 쓴다."
+    note: "행을 고르는 사람이 크게, 열을 고르는 사람이 작게 하는 게임, 순수 전략과 혼합 전략, 혼합 전략의 집합 Y 와 X 가 (4)와 (5)에 있다. 출처는 혼합 전략을 확률분포로, yᵀAx 를 기대 이득으로 말한다. 이 항목은 ⟨y, Ax⟩ 를 먼저 이득으로 정하고 기댓값과 같다는 것을 (7)로 증명한다. (3)의 최댓값은 출처의 (6)이고, 이득에 상수를 더하는 (5)는 출처의 (10)이다. 출처는 벡터를 열벡터로 쓰고 모든 성분이 1 인 벡터를 굵은 1 로 첨자 없이 쓴다(p.4)."
   - ref: calder-elementary-minimax
     loc: "1 Introduction, p.1"
     checked: original
