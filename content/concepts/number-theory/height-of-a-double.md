@@ -11,13 +11,13 @@ summary: 정수 계수 타원곡선의 유리점을 두 배 하면 높이가 처
 requires: [divisibility, greatest-common-divisor, bezout-identity, prime-number, euclids-lemma, squarefree-number, common-divisor-divides-gcd, absolute-value, triangle-inequality, order-properties-of-reals, power-of-a-real-number, finite-set, image-of-finite-set, maximum-of-finite-set, rational-numbers-field, order-of-an-element, height-of-a-rational-number, height-of-a-rational-point, elliptic-curve, points-of-an-elliptic-curve, group-law-on-elliptic-curve, doubling-formula, x-coordinates-of-sum-and-difference]
 sources:
   - ref: li-mordell-weil
-    loc: "2.2절 The Descent Procedure and Height Function on Q, Lemma 2.2.1 (b) 의 증명과 Sublemma 2.2.1, p.17–19"
+    loc: "2.2절 The Descent Procedure and Height Function on Q, Lemma 2.2.1 (b) 의 증명과 Sublemma 2.2.1, p.17–19; 2.4절 Heights on Elliptic Curves, Theorem 2.4.1 의 증명 속의 등식, p.28"
     checked: original
-    note: "(2)의 부등식에 로그를 취하면 출처의 h_x([2]P) ≥ 4h_x(P) − C₂ 가 되고, 증명의 길이 같다. 출처는 [2]P = O 인 점을 상수를 크게 잡아 먼저 빼고, 이 항목은 x좌표의 비로 적어 그런 점도 함께 다룬다. Sublemma 2.2.1 의 둘째 등식은 출처에 f₂F − g₂G = 4ΔX⁷ 로 적혀 있는데, 출처가 적은 f₂, g₂, F, G 로는 성립하지 않고 가운데 부호를 + 로 바꾼 것이 성립한다. 이 항목은 + 인 등식을 전개하여 증명한다. 출처의 상수 C 는 f₁, g₁, f₂, g₂ 의 어림에서 나온다고만 적혀 있고 식으로 주어지지 않는다(p.19 의 그 부등식은 ≥ 로 적혀 있으며, 다음 줄에서 쓰는 것은 ≤ 이다). 이 항목은 상수를 식으로 적는다."
+    note: "(2)의 부등식에 로그를 취하면 출처의 h_x([2]P) ≥ 4h_x(P) − C₂ 가 되고, 증명의 길이 같다. (1)의 공약수에 관한 부분은 출처가 δ = gcd(F(a, b), G(a, b)) 로 두고 δ 가 4Δ 를 나눈다고 하는 것이다(p.18–19). 출처는 [2]P = O 인 점을 상수를 크게 잡아 먼저 빼고, 이 항목은 x좌표의 비로 적어 그런 점도 함께 다룬다. Sublemma 2.2.1 의 둘째 등식은 출처에 f₂F − g₂G = 4ΔX⁷ 로 적혀 있는데, 출처가 적은 f₂, g₂, F, G 로는 성립하지 않고 가운데 부호를 + 로 바꾼 것이 성립한다. p.18 의 마지막 식에서 a, b 를 넣은 꼴도 − 로 적혀 있다. 첫째 등식에서 Z = 1 로 둔 것은 p.28 에도 나온다. 이 항목은 + 인 등식을 전개하여 증명한다. 출처의 상수 C 는 f₁, g₁, f₂, g₂ 의 어림에서 나온다고만 적혀 있고 식으로 주어지지 않는다(p.19 의 그 부등식은 ≥ 로 적혀 있으며, 다음 줄에서 쓰는 것은 ≤ 이다). 이 항목은 상수를 식으로 적는다."
   - ref: mathlib4-elliptic-curves
-    loc: "정리 finite_torsion, Height/EllipticCurve.lean:118–122; 정리 CommGroup.finite_torsion_of_descent, Descent.lean:187–209"
+    loc: "정리 finite_torsion, Height/EllipticCurve.lean:118–122; 정리 Monoid.finite_set_isOfFiniteOrder_of_descent, Descent.lean:156–181; 정리 CommGroup.finite_torsion_of_descent, Descent.lean:183–199; 정리 CommGroup.finite_torsion_of_descent', Descent.lean:201–218"
     checked: original
-    note: "출처는 높이의 성질에서 꼬임점이 유한 개라는 것을 끌어낸다. (3)은 꼬임점의 높이의 상한을 상수로 적은 것이다."
+    note: "출처는 높이의 성질에서 꼬임점이 유한 개라는 것을 끌어낸다. Descent.lean:170–181 의 증명은 위수가 유한한 원소의 거듭제곱 전체에서 높이의 최댓값을 잡고 그 원소에 h(xⁿ) ≥ b·h(x) − c₀ 을 써서 최댓값이 c₀/(b − 1) 이하임을 보인다. (3)의 증명과 같은 논법이다. (3)은 그 상한을 곡선의 a, b 로 정한 상수로 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

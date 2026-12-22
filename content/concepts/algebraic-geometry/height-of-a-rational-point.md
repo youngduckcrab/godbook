@@ -10,13 +10,13 @@ summary: 유리수체 위의 타원곡선의 점의 높이를 x좌표의 높이�
 requires: [finite-set, number-of-elements-is-unique, disjoint-union-count, subset-of-finite-set, image-of-finite-set, injective-surjective-bijective, inverse-function, greatest-common-divisor, euclids-lemma, squarefree-number, common-divisor-divides-gcd, order-properties-of-reals, absolute-value, rational-numbers-field, height-of-a-rational-number, elliptic-curve, points-of-an-elliptic-curve, group-law-on-elliptic-curve, x-coordinates-of-sum-and-difference, denominators-of-rational-points]
 sources:
   - ref: li-mordell-weil
-    loc: "2.2절 The Descent Procedure and Height Function on Q, Definiton 2.2.2 와 Lemma 2.2.1 (c), p.17, Lemma 2.2.1 의 증명, p.18–19"
+    loc: "2.2절 The Descent Procedure and Height Function on Q, Definiton 2.2.2 와 Lemma 2.2.1 (c), p.17, Lemma 2.2.1 의 증명, p.17–19; 2.4절 Heights on Elliptic Curves, Theorem 2.4.1 의 증명의 첫머리, p.27"
     checked: original
-    note: "출처 Definiton 2.2.2(원문의 철자)는 P ≠ O 이면 h_x(P) = log H(x(P)), P = O 이면 0 으로 정한다. 이 항목의 높이는 로그를 취하기 전의 값이고, 로그가 0 인 것은 높이가 1 인 것에 해당한다. (3)의 등식은 출처가 p.18 첫머리에서 H(x(P)) = max{|a|, |d|²} 으로 적는 것이다. (4)는 Lemma 2.2.1 (c)이며, 출처는 p.19 에서 높이가 C 이하인 유리수가 유한 개이고 x 마다 y 가 많아야 둘이라고 증명한다. p.17 의 (c)의 진술에는 부등호가 h_x(P) ≥ C₃ 으로 적혀 있고, p.19 의 증명에는 ≤ 로 적혀 있다. 유한한 것은 ≤ 인 집합이다."
+    note: "출처 Definiton 2.2.2(원문의 철자)는 P ≠ O 이면 h_x(P) = log H(x(P)), P = O 이면 0 으로 정한다. 이 항목의 높이는 로그를 취하기 전의 값이고, 로그가 0 인 것은 높이가 1 인 것에 해당한다. (3)의 등식은 출처가 p.18 첫머리에서 H(x(P)) = max{|a|, |d|²} 으로 적는 것이다. (4)는 Lemma 2.2.1 (c)이며, 출처는 p.19 에서 높이가 C 이하인 유리수의 집합이 'obviously finite' 라 하고, x 마다 y 가 많아야 둘이라는 것을 더해 결론을 얻는다. p.17 의 (c)의 진술에는 부등호가 h_x(P) ≥ C₃ 으로 적혀 있고, p.19 의 증명에는 ≤ 로 적혀 있다. 유한한 것은 ≤ 인 집합이다. (1)의 H(−P) = H(P) 와 H(𝐨) = 1 은 출처가 p.27 에서 h_x(−P) = h_x(P), h_x(O) = 0 으로 적는 것이다. (2)에서 최대공약수로 나누는 것과 관련하여 출처는 p.17 에서 분자와 분모의 약분은 높이를 줄이기만 한다고 적는다."
   - ref: mathlib4-elliptic-curves
-    loc: "정의 Point.naiveHeight, Height/EllipticCurve.lean:35–38; 보조정리 finite_naiveHeight_le, Height/EllipticCurve.lean:109–114"
+    loc: "정의 Point.naiveHeight, Height/EllipticCurve.lean:36–38; Northcott 성질의 instance, Height/EllipticCurve.lean:100–106; 보조정리 finite_naiveHeight_le, Height/EllipticCurve.lean:110–114"
     checked: original
-    note: "출처는 점의 x좌표의 비의 로그 높이를 'naïve logarithmic height' 라 부르고, 무한원점도 같은 식으로 다룬다. (4)와 같은 유한성은 finite_naiveHeight_le 이다."
+    note: "출처는 점의 x좌표의 비의 로그 높이를 'naïve logarithmic height' 라 부르고, 무한원점도 같은 식으로 다룬다. (4)와 같은 유한성은 finite_naiveHeight_le 이다. 그 근거인 100–106 줄은 x좌표가 같은 점이 유한 개라는 것으로 유리수 쪽의 유한성을 점으로 옮기며, (4)의 증명과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

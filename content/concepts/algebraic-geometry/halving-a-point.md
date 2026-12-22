@@ -11,13 +11,13 @@ summary: x³ + ax + b 의 세 근이 모두 체 안에 있는 타원곡선에서
 requires: [ring, field, integral-domain, polynomial-ring, evaluation-homomorphism, elliptic-curve, points-of-an-elliptic-curve, slope-of-chord-or-tangent, addition-on-elliptic-curve, group-law-on-elliptic-curve, points-of-order-two, doubling-formula, irrationality-of-square-root-of-nonsquare]
 sources:
   - ref: li-mordell-weil
-    loc: "2.1절 Weak Mordell-Weil Theorem, Lemma 2.1.3 과 증명, p.12–13"
+    loc: "2.1절 Weak Mordell-Weil Theorem, Lemma 2.1.3 과 증명, p.12–13, 그 앞의 완전열, p.12"
     checked: original
-    note: "출처는 위수가 2 인 점의 좌표가 모두 유리수일 때 H¹(Q, E[2]) 가 Q^×/Q^×2 둘의 직곱과 동형이라는 것을 써서, 두 배를 무시한 점을 제곱을 무시한 유리수의 쌍으로 분류한다. (2)는 그 분류에서 세 값이 모두 제곱인 점이 두 배인 점이라는 것에 해당한다. 이 항목의 증명은 좌표의 계산으로 직접 적은 것이다."
+    note: "출처는 위수가 2 인 점의 좌표가 모두 유리수일 때 H¹(Q, E[2]) 가 Q^×/Q^×2 둘의 직곱과 동형이라는 것을 써서, 셀머 군 S^(2)(E/Q) 의 원소를 제곱을 무시한 유리수의 쌍으로 나타낸다. p.12 의 완전열에 따르면 E(Q)/2E(Q) 는 이 셀머 군에 단사로 들어간다. (2)는 유리수체에서 이 단사성에 해당한다. 출처의 이 증명은 대응을 x좌표에서 근을 뺀 값으로 적지는 않는다. 이 항목의 증명은 좌표의 계산으로 직접 적은 것이다."
   - ref: stein-elementary-number-theory
-    loc: "6.5.3절 The Congruent Number Problem, Example 6.5.11, p.144"
+    loc: "6.5.3절 The Congruent Number Problem, Example 6.5.11, p.144, Theorem 6.5.14 뒤의 문단, p.145"
     checked: original
-    note: "출처는 y² = x³ − 25x 의 점 (−4, −6) 의 두 배가 (1681/144, 62279/1728) 이라고 적는다. 예시 '네 개의 반'은 y좌표의 부호를 바꾼 점에서 반이 되는 점을 모두 구한다."
+    note: "출처는 y² = x³ − 25x 의 점 (−4, −6) 의 두 배가 (1681/144, 62279/1728) 이라고 적는다. 예시 '네 개의 반'은 y좌표의 부호를 바꾼 점에서 반이 되는 점을 모두 구한다. 예시 '두 배가 아닌 점'의 (−4, 6) 도 (−4, −6) 의 y좌표의 부호를 바꾼 것이다. 확인 질문 '근이 셋 다 있을 때 점 (e₁, 0) 이 두 배가 되는 것은 언제인가요?'에서 얻는 결론, 곧 y² = x³ − 25x 에 위수가 4 인 유리점이 없다는 것은 출처가 p.145 에서 증명 없이 적는 E_n(Q)_tor = {O, (0, 0), (n, 0), (−n, 0)} 에서도 나온다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

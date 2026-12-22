@@ -11,21 +11,21 @@ summary: 유리수 계수의 타원곡선 y² = x³ + ax + b 에서 x³ + ax + b
 requires: [well-ordering-principle, finite-set, subset-of-finite-set, disjoint-union-count, image-of-finite-set, maximum-of-finite-set, order-properties-of-reals, polynomial-ring, evaluation-homomorphism, rational-numbers-field, order-of-an-element, subgroup-generated-by-a-subset, finitely-generated-abelian-group, elliptic-curve, points-of-an-elliptic-curve, group-law-on-elliptic-curve, points-of-order-two, change-of-coordinates-on-elliptic-curve, torsion-points-are-integral, height-of-a-rational-point, height-of-sum-and-difference, height-of-a-double, finiteness-modulo-doubling]
 sources:
   - ref: li-mordell-weil
-    loc: "2.2절 The Descent Procedure and Height Function on Q, Proposition 2.2.1 (Descent theorem) 과 증명, p.15–16, 절의 마지막 문장, p.19"
+    loc: "2.2절 The Descent Procedure and Height Function on Q, Proposition 2.2.1 (Descent theorem) 과 증명, p.15–16, 절의 마지막 문장, p.19; 2절 Mordell Weil Theorem, Theorem 2.1, p.6; 2.4절 Heights on Elliptic Curves, Theorem 2.4.2, p.30"
     checked: original
-    note: "출처는 높이 함수가 세 조건을 만족하고 A/mA 가 유한하면 A 가 유한생성이라는 하강 정리를 증명하고, 약한 모델–베유 정리와 합쳐 유리수체 위의 모든 타원곡선에서 유리점의 군이 유한생성임을 얻는다. 출처의 증명은 점 P 에서 시작해 P₁, P₂, … 을 차례로 만들며 높이를 줄인다. 이 항목은 높이가 가장 작은 점 하나로 귀류하여 점의 열을 만들지 않으며, 근이 모두 유리수인 곡선만 다룬다."
+    note: "출처는 높이 함수가 세 조건을 만족하고 A/mA 가 유한하면 A 가 유한생성이라는 하강 정리를 증명하고, 약한 모델–베유 정리와 합쳐 유리수체 위의 모든 타원곡선에서 유리점의 군이 유한생성임을 얻는다. 출처의 증명은 점 P 에서 시작해 P₁, P₂, … 을 차례로 만들며 높이를 줄인다. 이 항목은 높이가 가장 작은 점 하나로 귀류하여 점의 열을 만들지 않으며, 근이 모두 유리수인 곡선만 다룬다. (1)의 T 처럼 출처도 대표 Q₁, …, Q_r 와 높이가 상수 이하인 원소를 합친 유한집합이 생성한다고 하고, 그 상수에는 대표마다의 상수 가운데 가장 큰 것을 쓴다(p.16). 수체 위의 일반적인 정리는 Theorem 2.1 과 Theorem 2.4.2 이다."
   - ref: mathlib4-elliptic-curves
-    loc: "정리 Group.fg_of_descent, Descent.lean:66–99; 정리 CommGroup.fg_of_descent, Descent.lean:110"
+    loc: "정리 Group.fg_of_descent, Descent.lean:59–90; 정리 CommGroup.fg_of_descent, Descent.lean:92–129"
     checked: original
     note: "출처의 하강 정리도 유한 개의 대표와 높이가 상수 이하인 원소로 생성한 부분군을 두고, 그 밖의 원소 가운데 높이가 가장 작은 것에서 모순을 얻는다. (1)의 증명과 같은 논법이다."
   - ref: stein-elementary-number-theory
-    loc: "6.5절 Elliptic Curves Over the Rational Numbers, Theorem 6.5.1, p.140; 6.6절 Exercises, 연습문제 6.5, p.146, 연습문제 6.7, p.147"
+    loc: "6.5절 Elliptic Curves Over the Rational Numbers, Theorem 6.5.1 과 그 뒤의 문단, p.140, 6.5.3절 Example 6.5.11, p.144, Theorem 6.5.14 뒤의 문단, p.145; 6.6절 Exercises, 연습문제 6.5, p.146, 연습문제 6.7, p.147, 답 p.153–154"
     checked: original
-    note: "출처는 유리수 위의 모든 타원곡선에서 E(Q) 가 유한생성이라는 정리(Mordell)를 증명 없이 진술한다. 이 항목은 그 가운데 근이 모두 유리수인 곡선의 경우이다. 연습문제 6.7 은 유리수 계수의 식을 정수 계수로 바꾸는 것이고 (2)의 증명의 둘째 문단에 쓰는 바꾸기와 같다. 연습문제 6.5 는 실수체 위의 점의 군이 유한생성이 아님을 묻는다."
+    note: "출처는 유리수 위의 모든 타원곡선에서 E(Q) 가 유한생성이라는 정리(Mordell)를 증명 없이 진술한다. 이 항목은 그 가운데 근이 모두 유리수인 곡선의 경우이다. 연습문제 6.7 은 유리수 계수의 식을 정수 계수로 바꾸는 것이고 (2)의 증명의 둘째 문단에 쓰는 바꾸기와 같다. 연습문제 6.5 는 실수체 위의 점의 군이 유한생성이 아님을 묻는다. 반례 '생성하는 점을 찾는 방법으로 읽을 때'는 출처가 p.140 에서 하강으로 생성하는 점을 구하는 방법이 언제나 성공한다는 것이 증명되지 않았고, 어려움은 어떤 곡선에 유리점이 있는지 판정하는 데 있다고 적는 것과 같은 내용이다. 예시 'y² = x³ − 25x'와 예시 '한 걸음의 하강'의 두 점은 Example 6.5.11 의 (−4, −6) 과 그 두 배에서 y좌표의 부호를 바꾼 것이다. y² = x³ − n²x 에서 y 가 0 이 아닌 유리점의 위수가 무한하다는 것은 p.145 에 증명의 길만 적혀 있다."
   - ref: dalawat-congruent-numbers
-    loc: "§6 Elliptic curves : results and conjectures, Theorem 17 과 그 뒤의 두 문단, p.14"
+    loc: "§6 Elliptic curves : results and conjectures, Theorem 17 과 그 뒤의 두 문단, p.14; §1 Congruent numbers, Theorem 3 의 증명 뒤의 문단, p.5"
     checked: original
-    note: "출처는 이 정리를 L. Mordell, 1922 로 적고, 증명이 페르마의 무한 강하법을 넓힌 것이며 두 부분으로 되어 있다고 설명한다. 증명은 싣지 않는다."
+    note: "출처는 이 정리를 L. Mordell, 1922 로 적고, 모델의 증명이 페르마의 무한 강하법을 넓힌 것이고 오늘날의 서술은 두 부분으로 되어 있다고 설명한다. 둘째 부분으로 드는 것은 그런 높이 함수를 갖는 가환군 Γ 에서 Γ/2Γ 가 유한하면 Γ 가 유한생성이라는 진술이다. 증명은 싣지 않고 다른 책을 가리킨다. p.5 에서는 1 이 합동수가 아니라는 증명에서 삼각형을 줄이는 것을 y² = x³ − x 위에서 ±2 로 나누는 것으로 볼 수 있고, 세 변의 크기라는 생각이 유리점의 높이로 이어진다고 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

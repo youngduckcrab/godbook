@@ -11,9 +11,9 @@ summary: 정수 계수이고 x³ + ax + b 의 세 근이 모두 유리수인 타
 requires: [prime-number, divisibility, squarefree-number, euclids-lemma, greatest-common-divisor, common-divisor-divides-gcd, exponent-of-a-prime-is-additive, absolute-value, order-properties-of-reals, finite-set, subset-of-finite-set, disjoint-union-count, image-of-finite-set, number-of-elements-of-finite-vector-space, finite-preimages-lemma, cartesian-product, polynomial-ring, evaluation-homomorphism, gauss-lemma, rational-numbers-field, torsion-subsets-of-abelian-groups, left-coset, quotient-group, elliptic-curve, points-of-an-elliptic-curve, addition-on-elliptic-curve, group-law-on-elliptic-curve, points-of-order-two, denominators-of-rational-points, halving-a-point]
 sources:
   - ref: li-mordell-weil
-    loc: "2.1절 Weak Mordell-Weil Theorem, Theorem 2.1.1, p.6, Lemma 2.1.3 과 증명, p.12–13"
+    loc: "2.1절 Weak Mordell-Weil Theorem, Theorem 2.1.1, p.6, Lemma 2.1.3 과 증명, p.12–13, Lemma 2.1.4, p.13, 특수한 경우의 증명이 쓴 사실 (a)–(c), p.14"
     checked: original
-    note: "(5)는 출처 Theorem 2.1.1(약한 모델–베유 정리)에서 체가 유리수체이고 m = 2 이며 위수가 2 인 점의 좌표가 모두 유리수인 경우이다. 출처는 두 가지로 증명하는데, 둘째 증명은 위수가 2 인 점의 좌표가 모두 유리수인 경우를 Lemma 2.1.3 에서 먼저 다룬다. 거기서도 유리수의 제곱을 무시한 두 수로 분류하고, 나타날 수 있는 소수가 2Δ 를 나누는 것뿐이어서 가짓수가 유한하다고 한다. 출처는 갈루아 코호몰로지와 셀머 군으로 말하고, 이 항목은 유리수의 소수의 지수와 두 배인 점의 판정으로 같은 생각을 적었다."
+    note: "(5)는 출처 Theorem 2.1.1(약한 모델–베유 정리)에서 체가 유리수체이고 m = 2 이며 위수가 2 인 점의 좌표가 모두 유리수인 경우이다. 출처는 두 가지로 증명하는데, 둘째 증명은 위수가 2 인 점의 좌표가 모두 유리수인 경우를 Lemma 2.1.3 에서 먼저 다룬다. 거기서도 유리수의 제곱을 무시한 두 수로 분류하고, 나타날 수 있는 소수가 2Δ 를 나누는 것뿐이어서 가짓수가 유한하다고 한다. 출처는 갈루아 코호몰로지와 셀머 군으로 말하고, 이 항목은 유리수의 소수의 지수와 두 배인 점의 판정으로 같은 생각을 적었다. 반례 '근이 하나만 유리수인 곡선에서 (2)의 증명'과 관련하여, 출처는 p.14 에서 위의 특수한 경우의 증명이 쓴 사실로 위수가 2 인 점의 좌표가 모두 유리수라는 것을 들고, Lemma 2.1.4 로 큰 체 L 로 옮겨 일반적인 경우를 증명한다."
   - ref: dalawat-congruent-numbers
     loc: "§6 Elliptic curves : results and conjectures, Theorem 17 과 그 뒤의 두 문단, p.14"
     checked: original

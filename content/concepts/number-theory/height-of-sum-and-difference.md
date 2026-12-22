@@ -11,13 +11,13 @@ summary: 정수 계수 타원곡선의 두 유리점 P, Q 에서 P + Q 와 P −
 requires: [greatest-common-divisor, prime-number, common-divisor-divides-gcd, absolute-value, triangle-inequality, order-properties-of-reals, rational-numbers-field, ring-homomorphism, unique-factorization-domain, euclidean-domain, euclidean-domain-is-a-ufd, divisibility-in-integral-domains, universal-property-of-field-of-fractions, height-of-a-rational-number, height-of-a-rational-point, elliptic-curve, points-of-an-elliptic-curve, group-law-on-elliptic-curve, x-coordinates-of-sum-and-difference]
 sources:
   - ref: li-mordell-weil
-    loc: "2.2절 The Descent Procedure and Height Function on Q, Lemma 2.2.1 (a) 와 그 증명, p.17–18; 2.4절 Heights on Elliptic Curves, Theorem 2.4.1 과 그 증명, p.27–29"
+    loc: "2.2절 The Descent Procedure and Height Function on Q, Lemma 2.2.1 (a) 와 그 증명, p.17–18; 2.4절 Heights on Elliptic Curves, Theorem 2.4.1 과 그 증명, p.27–29, Corollary 1 (a), p.30"
     checked: original
-    note: "(3)의 부등식에 로그를 취하면 Lemma 2.2.1 (a)의 h_x(P + P₀) ≤ 2h_x(P) + C₁ 꼴이 되고, (2)의 부등식에 로그를 취하면 Theorem 2.4.1 의 h_f(P + Q) + h_f(P − Q) = 2h_f(P) + 2h_f(Q) + O(1) 의 한쪽 부등식이 된다. (a)의 출처 증명은 P 와 P₀ 의 좌표를 분모가 d² 과 d³ 인 분수로 적고 x(P + P₀) 의 분자와 분모를 직접 어림하며, 상수가 P₀ 에도 달려 있다. p.18 의 마지막 줄 H(x(P + P₀)) ≤ C₁max{|a|², |d|⁴} = C₁H(x(P)) 에서 가운데의 최댓값은 H(x(P)) 의 제곱이다. 이 항목은 Theorem 2.4.1 의 증명처럼 P + Q 와 P − Q 의 x좌표를 한꺼번에 다루고, 상수를 a 와 b 의 식으로 적는다. (1)은 그 증명이 p.29 에서 쓰는 h(α₁) + h(α₂) − log 4 ≤ h([1, α₁ + α₂, α₁α₂]) 의 로그를 취하기 전의 꼴에 해당하고, 상수가 4 대신 2 이다."
+    note: "(3)의 부등식에 로그를 취하면 Lemma 2.2.1 (a)의 h_x(P + P₀) ≤ 2h_x(P) + C₁ 꼴이 되고, (2)의 부등식에 로그를 취하면 Theorem 2.4.1 의 h_f(P + Q) + h_f(P − Q) = 2h_f(P) + 2h_f(Q) + O(1) 의 한쪽 부등식이 된다. (a)의 출처 증명은 P 와 P₀ 의 좌표를 분모가 d² 과 d³ 인 분수로 적고 x(P + P₀) 의 분자와 분모를 직접 어림하며, 상수가 P₀ 에도 달려 있다. (a)의 증명의 마지막 식(p.18) H(x(P + P₀)) ≤ C₁max{|a|², |d|⁴} = C₁H(x(P)) 에서 가운데의 최댓값은 H(x(P)) 의 제곱이다. 이 항목은 Theorem 2.4.1 의 증명처럼 P + Q 와 P − Q 의 x좌표를 한꺼번에 다루고, 상수를 a 와 b 의 식으로 적는다. (1)은 그 증명이 p.29 에서 쓰는 h(α₁) + h(α₂) − log 4 ≤ h([1, α₁ + α₂, α₁α₂]) 의 로그를 취하기 전의 꼴에 해당하고, 상수가 4 대신 2 이다. (2)에서 (3)을 얻는 길은 출처의 Corollary 1 (a)와 같다. 출처는 P − Q 의 높이가 0 이상이라는 것을 써서 h_f(P + Q) ≤ 2h_f(P) + O(1) 을 얻는다. 확인 질문 '증명의 정수 k 의 절댓값이 크면 부등식은 어떻게 될까요?'의 답은 출처가 p.17 에서 분자와 분모의 약분은 높이를 줄이기만 한다고 적는 것과 같은 내용이다."
   - ref: mathlib4-elliptic-curves
-    loc: "정리 approx_parallelogram_law, Height/EllipticCurve.lean:81–95; 보조정리 abs_logHeight_sym2x_sub_le, Height/EllipticCurve.lean:51–62"
+    loc: "정리 approx_parallelogram_law, Height/EllipticCurve.lean:81–94; 보조정리 abs_logHeight_sym2x_sub_le, Height/EllipticCurve.lean:51–61; 정리 CommGroup.fg_of_descent', Descent.lean:131–154"
     checked: original
-    note: "출처는 로그 높이 h 에서 |h(P + Q) + h(P − Q) − 2(h(P) + h(Q))| ≤ C 인 상수 C 가 있다고 진술하고, 주석에서 'approximate parallelogram law' 라 부른다. (2)는 그 위쪽 부등식에 해당한다. (1)은 두 x좌표의 비에서 만든 세쌍의 높이를 두 높이의 곱과 비교하는 뒤의 보조정리의 한쪽 부등식에 해당한다."
+    note: "출처는 로그 높이 h 에서 |h(P + Q) + h(P − Q) − 2(h(P) + h(Q))| ≤ C 인 상수 C 가 있다고 진술하고, 주석에서 'approximate parallelogram law' 라 부른다. (2)는 그 위쪽 부등식에 해당한다. (1)은 두 x좌표의 비에서 만든 세쌍의 로그 높이를 두 로그 높이의 합과 비교하는 보조정리 abs_logHeight_sym2x_sub_le 의 한쪽 부등식에 해당한다. (2)에서 (3)을 얻는 것처럼 한 점의 높이만의 부등식을 끌어내는 일은 fg_of_descent' 의 증명(Descent.lean:153)에 있다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

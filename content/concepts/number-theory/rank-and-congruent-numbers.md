@@ -11,13 +11,13 @@ summary: 유리점의 군이 유한생성인 타원곡선의 계수를, 그 군�
 requires: [finite-set, quotient-group, polynomial-ring, evaluation-homomorphism, rational-numbers-field, group-isomorphism, order-of-an-element, external-direct-product, direct-sum-of-modules, finitely-generated-abelian-group, torsion-free-finitely-generated-module-is-free, fundamental-theorem-of-finitely-generated-abelian-groups, squarefree-number, irrationality-of-square-root-of-nonsquare, elliptic-curve, points-of-an-elliptic-curve, group-law-on-elliptic-curve, points-of-order-two, congruent-number, congruent-number-curve, one-is-not-a-congruent-number, torsion-of-congruent-number-curve, mordell-theorem-with-rational-two-torsion]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.5.2절 The Rank of E(Q), p.141–142; 6.5.3절 The Congruent Number Problem, Proposition 6.5.10, p.144, Theorem 6.5.14 뒤의 문단, p.145; 6.6절 Exercises, 연습문제 6.6, p.146"
+    loc: "6.5.1절 The Torsion Subgroup of E(Q), 첫 문단, p.140–141; 6.5.2절 The Rank of E(Q), p.141–142; 6.5.3절 The Congruent Number Problem, p.142, Proposition 6.5.10 과 Example 6.5.12, p.144, SAGE Example 6.5.13, p.144–145, Theorem 6.5.14 뒤의 문단, p.145; 6.6절 Exercises, 연습문제 6.6, p.146, 연습문제 6.11, p.147, 연습문제 6.6 의 답, p.153–154"
     checked: original
-    note: "출처는 E(Q)/E(Q)_tor 가 유한생성 자유 아벨군이므로 어떤 정수 r 에서 Z^r 와 동형이라 하고 그 r 를 'the rank of E(Q)' 라 부른다. 이 항목의 계수와 같은 수이다. p.141–142 에서 y² = x³ − 5x + 4, y² = x³ + 1 등의 계수를 Sage 로 계산하여 1, 0, 2, 3, 4 를 얻은 예를 보인다. (3)은 Proposition 6.5.10 과 꼬임 부분군에 관한 p.145 의 문장을 합친 것에 해당한다. (2)의 첫 문장의 유한성은 연습문제 6.6 이 아무 유한생성 아벨군에서 묻는 것이다."
+    note: "출처는 E(Q)/E(Q)_tor 가 유한생성 자유 아벨군이므로 어떤 정수 r 에서 Z^r 와 동형이라 하고 그 r 를 'the rank of E(Q)' 라 부른다. 이 항목의 계수와 같은 수이다. p.141–142 에서 y² = x³ − 5x + 4, y² = x³ + 1 등의 계수를 Sage 로 계산하여 1, 0, 2, 3, 4 를 얻은 예를 보인다. (3)은 Proposition 6.5.10 과 꼬임 부분군에 관한 p.145 의 문장을 합친 것에 해당한다. (2)의 첫 문장의 유한성은 연습문제 6.6 이 아무 유한생성 아벨군에서 묻는 것이고, p.140 은 이것으로 E(Q)_tor 가 유한하다고 한다. SAGE Example 6.5.13 의 함수는 E_n 에 쓴 Sage 의 gens() 가 빈 목록이면 False 를 돌려주며, n = 1 이 그 경우이다. 계수가 0 인지로 합동수를 가리는 (3)과 같은 발상이다. 예시 '계수가 1 이상인 곡선'의 두 삼각형은 p.142 와 p.145 에 있다. 예시 '계수가 0 인 곡선의 모든 유리점'은 Example 6.5.12 와 연습문제 6.11 과 같은 곡선이다. 연습문제 6.11 에는 유리수해가 (0, ±1) 과 (0, 0) 으로 적혀 있는데, 이 곡선의 점은 (±1, 0) 과 (0, 0) 이다. 확인 질문 'n = 24 와 n = 6 의 곡선의 계수는 어떤 관계인가요?'의 두 수는 p.142 의 50 까지의 합동수 목록에 함께 들어 있다."
   - ref: dalawat-congruent-numbers
-    loc: "§1 Congruent numbers, Corollary 9, p.7; §6 Elliptic curves : results and conjectures, Theorem 18 과 그 뒤의 문단, p.15"
+    loc: "§1 Congruent numbers, 첫 문단, p.2, Theorem 3, p.4, Corollary 9, p.7; §6 Elliptic curves : results and conjectures, p.14 의 마지막 문단, Theorem 18 과 그 뒤의 문단, p.15"
     checked: original
-    note: "출처는 주어진 E 에서 E(Q) 의 계수를 정하는, 추측에 기대지 않는 방법이 알려져 있지 않다고 적고, 계수가 0 인지 0 보다 큰지를 정하는 문제에 집중한다. Corollary 9 는 제곱 인수가 없는 α 가 합동수인 것과 αy² = x³ − x 의 유리수해가 무한히 많은 것이 같다는 진술이다."
+    note: "출처는 주어진 E 에서 E(Q) 의 계수를 정하는, 추측에 기대지 않는 방법이 알려져 있지 않다고 적고, 계수가 0 인지 0 보다 큰지를 정하는 문제에 집중한다. Corollary 9 는 제곱 인수가 없는 α 가 합동수인 것과 αy² = x³ − x 의 유리수해가 무한히 많은 것이 같다는 진술이며, (2)의 (iii)과 (3)을 합친 것에 해당한다. (4)의 제곱 인수 떼기는 p.2 의 첫 문단이 삼각형의 변에 유리수를 곱해 넓이를 제곱 인수가 없는 정수로 바꾸는 것에 대응한다. (3)의 꼬임점이 네 개라는 것은 p.14 에 αy² = x³ − x 의 꼬임 부분군이 O 와 위수가 2 인 세 점으로 되어 있다는 문장으로 증명 없이 나온다. y² = x³ − x 의 계수가 0 이라는 것은 Theorem 3 의 1 이 합동수가 아니라는 것에 해당한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
