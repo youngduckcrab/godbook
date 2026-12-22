@@ -161,30 +161,30 @@ $$
 ## 예시와 반례
 
 :::example[4차원 표준 모형의 행렬]
-$m = 3$이면 $k(m - k + 1)$은 $k = 1, 2, 3$에서 $3$, $4$, $3$이다. $\mathcal{V}_3$의 세 사상의 행렬은 $[\mathsf{h}_3] = \operatorname{diag}(3, 1, -1, -3)$과
+$m = 3$이면 $k(m - k + 1)$은 $k = 1, 2, 3$에서 $3$, $4$, $3$입니다. $\mathcal{V}_3$의 세 사상의 행렬은 $[\mathsf{h}_3] = \operatorname{diag}(3, 1, -1, -3)$과
 $$
 \begin{aligned}
 [\mathsf{e}_3] &= \begin{pmatrix} 0 & 3 & 0 & 0 \\ 0 & 0 & 4 & 0 \\ 0 & 0 & 0 & 3 \\ 0 & 0 & 0 & 0 \end{pmatrix}, \\
 [\mathsf{f}_3] &= \begin{pmatrix} 0 & 0 & 0 & 0 \\ 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \end{pmatrix}
 \end{aligned}
 $$
-이다. $[\mathsf{e}_3][\mathsf{f}_3] = \operatorname{diag}(3, 4, 3, 0)$이고 $[\mathsf{f}_3][\mathsf{e}_3] = \operatorname{diag}(0, 3, 4, 3)$이므로 그 차는 $\operatorname{diag}(3, 1, -1, -3) = [\mathsf{h}_3]$이다.
+입니다. $[\mathsf{e}_3][\mathsf{f}_3] = \operatorname{diag}(3, 4, 3, 0)$이고 $[\mathsf{f}_3][\mathsf{e}_3] = \operatorname{diag}(0, 3, 4, 3)$이므로 그 차는 $\operatorname{diag}(3, 1, -1, -3) = [\mathsf{h}_3]$입니다.
 :::
 
 :::counterexample[차원은 같지만 동형이 아닌 두 표현]
-$\mathbb{C}^3$ 위의 자명한 표현과 $\mathcal{V}_2$는 둘 다 $3$차원이다. $T : \mathbb{C}^3 \to \mathbb{C}^3$이 자명한 표현에서 $\mathcal{V}_2$로의 얽힘 사상이면 $\mathsf{h}_2 \circ T = T \circ o = o$이고 $\mathsf{e}_2 \circ T = o$이다. 그래서 $T$의 값은 $\operatorname{Ker} \mathsf{h}_2 = \operatorname{span}_{\mathbb{C}}(u_1)$과 $\operatorname{Ker} \mathsf{e}_2 = \operatorname{span}_{\mathbb{C}}(u_0)$에 함께 속하고, $T = o$이다. 따라서 두 표현은 동형이 아니다. 자명한 표현은 $3$차원이므로 기약 표현이 아니고, (5)에서 기약이라는 가정을 뺄 수 없다.
+$\mathbb{C}^3$ 위의 자명한 표현과 $\mathcal{V}_2$는 둘 다 $3$차원입니다. $T : \mathbb{C}^3 \to \mathbb{C}^3$이 자명한 표현에서 $\mathcal{V}_2$로의 얽힘 사상이면 $\mathsf{h}_2 \circ T = T \circ o = o$이고 $\mathsf{e}_2 \circ T = o$입니다. 그래서 $T$의 값은 $\operatorname{Ker} \mathsf{h}_2 = \operatorname{span}_{\mathbb{C}}(u_1)$과 $\operatorname{Ker} \mathsf{e}_2 = \operatorname{span}_{\mathbb{C}}(u_0)$에 함께 속하고, $T = o$입니다. 따라서 두 표현은 동형이 아닙니다. 자명한 표현은 $3$차원이므로 기약 표현이 아니고, (5)에서 기약이라는 가정을 뺄 수 없습니다.
 :::
 
 :::counterexample[고유공간이 모두 1차원이지만 기약이 아닌 표현]
-$A \in \mathfrak{sl}_2(\mathbb{C})$에 대하여 $\sigma(A) \in L(\mathbb{C}^3, \mathbb{C}^3)$을, $(x_1, x_2, x_3)$에서의 값의 처음 두 성분이 $A(x_1, x_2)$이고 셋째 성분이 $0$인 사상이라 하자. 표준 표현과 자명한 표현을 나란히 놓은 것이므로 $\sigma$는 표현이다. $\sigma(H)$의 고윳값은 $1$, $-1$, $0$이고 고유공간은 $e_1$, $e_2$, $e_3$이 하나씩 생성하는 $1$차원 부분공간이다. 그러나 $\operatorname{span}_{\mathbb{C}}(e_3)$이 $\sigma$-불변이므로 기약 표현이 아니다. (3)의 고윳값의 꼴과 견주면, 기약 표현의 고윳값은 서로 이웃한 것끼리 $2$씩 차이가 나는데 여기서는 $1$, $0$, $-1$이다.
+$A \in \mathfrak{sl}_2(\mathbb{C})$에 대하여 $\sigma(A) \in L(\mathbb{C}^3, \mathbb{C}^3)$을, $(x_1, x_2, x_3)$에서의 값의 처음 두 성분이 $A(x_1, x_2)$이고 셋째 성분이 $0$인 사상이라 합시다. 표준 표현과 자명한 표현을 나란히 놓은 것이므로 $\sigma$는 표현입니다. $\sigma(H)$의 고윳값은 $1$, $-1$, $0$이고 고유공간은 $e_1$, $e_2$, $e_3$이 하나씩 생성하는 $1$차원 부분공간입니다. 그러나 $\operatorname{span}_{\mathbb{C}}(e_3)$이 $\sigma$-불변이므로 기약 표현이 아닙니다. (3)의 고윳값의 꼴과 견주면, 기약 표현의 고윳값은 서로 이웃한 것끼리 $2$씩 차이가 나는데 여기서는 $1$, $0$, $-1$입니다.
 :::
 
 ## 확인 질문
 
 :::check[$\mathfrak{sl}_2(\mathbb{C})$의 기약 표현 $(V, \sigma)$에서 $5$가 $\sigma(H)$의 고윳값이다. $V$의 차원에 대해 무엇을 말할 수 있는가?]
-차원은 $6$ 이상인 짝수이다. (5)에 의해 $(V, \sigma) \cong \mathcal{V}_m$이고, 동형사상은 고윳값을 옮기므로 (3)에 의해 $5 = m - 2k$인 $k \in \{0, \dots, m\}$이 있다. 그래서 $m = 5 + 2k$는 $5$ 이상인 홀수이고 차원은 $m + 1$이다. 거꾸로 $m$이 $5$ 이상인 홀수이면 $5$는 $\mathsf{h}_m$의 고윳값이다.
+차원은 $6$ 이상인 짝수입니다. (5)에 의해 $(V, \sigma) \cong \mathcal{V}_m$이고, 동형사상은 고윳값을 옮기므로 (3)에 의해 $5 = m - 2k$인 $k \in \{0, \dots, m\}$이 있습니다. 그래서 $m = 5 + 2k$는 $5$ 이상인 홀수이고 차원은 $m + 1$입니다. 거꾸로 $m$이 $5$ 이상인 홀수이면 $5$는 $\mathsf{h}_m$의 고윳값입니다.
 :::
 
 :::check[$0$이 $\mathsf{h}_m$의 고윳값인 것은 언제인가?]
-$m$이 짝수일 때, 곧 $\mathcal{V}_m$의 차원이 홀수일 때이다. $m - 2k = 0$인 정수 $k$가 $0 \le k \le m$에 있는 것은 정확히 $m$이 짝수일 때이고, 그때 $k = m/2$이다.
+$m$이 짝수일 때, 곧 $\mathcal{V}_m$의 차원이 홀수일 때입니다. $m - 2k = 0$인 정수 $k$가 $0 \le k \le m$에 있는 것은 정확히 $m$이 짝수일 때이고, 그때 $k = m/2$입니다.
 :::

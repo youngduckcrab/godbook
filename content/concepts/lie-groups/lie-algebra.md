@@ -275,27 +275,27 @@ H &= \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}, \\
 X &= \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}
 \end{aligned}
 $$
-라 하자. $HX = X$이고 $XH = -X$이므로 $[H, X] = 2X$이다. (5)의 (iii)에 의해 $W = \operatorname{span}_{\mathbb{R}}(H, X)$는 부분 리 대수이다. $W$의 원소는 대각합이 $0$인 $2 \times 2$ 위삼각행렬이다. $W$는 $\mathfrak{sl}_2(\mathbb{R})$의 아이디얼은 아니다. $(2, 1)$ 성분만 $1$이고 나머지가 $0$인 $Y$에서 $YH = Y$, $HY = -Y$이므로 $[Y, H] = 2Y$이고, 이것은 위삼각행렬이 아니다.
+라 합시다. $HX = X$이고 $XH = -X$이므로 $[H, X] = 2X$입니다. (5)의 (iii)에 의해 $W = \operatorname{span}_{\mathbb{R}}(H, X)$는 부분 리 대수입니다. $W$의 원소는 대각합이 $0$인 $2 \times 2$ 위삼각행렬입니다. $W$는 $\mathfrak{sl}_2(\mathbb{R})$의 아이디얼은 아닙니다. $(2, 1)$ 성분만 $1$이고 나머지가 $0$인 $Y$에서 $YH = Y$, $HY = -Y$이므로 $[Y, H] = 2Y$이고, 이것은 위삼각행렬이 아닙니다.
 :::
 
 :::example[외적의 리 대수에서 괄호의 결합법칙]
-(4)의 리 대수 $\mathbb{R}^3$에서 $e_1 \times (e_1 \times e_2) = e_1 \times e_3 = -e_2$이지만 $(e_1 \times e_1) \times e_2 = 0 \times e_2 = 0$이다. 그래서 이 리 대수의 괄호는 결합법칙을 만족하지 않는다. 야코비 항등식에 $x = y = e_1$, $z = e_2$를 넣으면 세 항은 $-e_2$, $e_1 \times (e_2 \times e_1) = e_2$, $e_2 \times (e_1 \times e_1) = 0$이고 합은 $0$이다.
+(4)의 리 대수 $\mathbb{R}^3$에서 $e_1 \times (e_1 \times e_2) = e_1 \times e_3 = -e_2$이지만 $(e_1 \times e_1) \times e_2 = 0 \times e_2 = 0$입니다. 그래서 이 리 대수의 괄호는 결합법칙을 만족하지 않습니다. 야코비 항등식에 $x = y = e_1$, $z = e_2$를 넣으면 세 항은 $-e_2$, $e_1 \times (e_2 \times e_1) = e_2$, $e_2 \times (e_1 \times e_1) = 0$이고 합은 $0$입니다.
 :::
 
 :::counterexample[표수가 2인 체에서 부호 조건만 만족하는 쌍선형 연산]
-$F = \mathbb{Z}_2$는 체이고([[finite-integral-domain-is-a-field|유한 정역은 체이다]]의 (3)) $1 + 1 = 0$이다. $V = F^2$에서 $\beta(x, y) = x_1 y_1 e_2$라 하자. $\beta$는 쌍선형이고 $\beta(y, x) = \beta(x, y) = -\beta(x, y)$이다. $\beta$의 값은 첫째 성분이 $0$이므로 $\beta(x, \beta(y, z)) = 0$이고, 야코비 항등식의 세 항이 모두 $0$이다. 그러나 $\beta(e_1, e_1) = e_2 \ne 0$이므로 $V$는 $\beta$에 관하여 리 대수가 아니다. (1)의 (iii)에서 $1 + 1 \ne 0$을 뺄 수 없다.
+$F = \mathbb{Z}_2$는 체이고([[finite-integral-domain-is-a-field|유한 정역은 체이다]]의 (3)) $1 + 1 = 0$입니다. $V = F^2$에서 $\beta(x, y) = x_1 y_1 e_2$라 합시다. $\beta$는 쌍선형이고 $\beta(y, x) = \beta(x, y) = -\beta(x, y)$입니다. $\beta$의 값은 첫째 성분이 $0$이므로 $\beta(x, \beta(y, z)) = 0$이고, 야코비 항등식의 세 항이 모두 $0$입니다. 그러나 $\beta(e_1, e_1) = e_2 \ne 0$이므로 $V$는 $\beta$에 관하여 리 대수가 아닙니다. (1)의 (iii)에서 $1 + 1 \ne 0$을 뺄 수 없습니다.
 :::
 
 :::counterexample[리 대수의 아이디얼이지만 환의 아이디얼이 아닌 것]
-$n = 2$, $F = \mathbb{R}$이라 하자. (6)에 의해 $\mathfrak{sl}_2(\mathbb{R})$은 리 대수 $\mathfrak{gl}_2(\mathbb{R})$의 아이디얼이다. 그러나 행렬의 [[ring-examples|환]] $M_2(\mathbb{R})$의 아이디얼은 아니다. 첫 예시의 $X$, $Y$에서 $X \in \mathfrak{sl}_2(\mathbb{R})$이지만 $XY$는 $(1, 1)$ 성분만 $1$이고 나머지가 $0$인 행렬이어서 대각합이 $1$이다. 두 곱의 차 $XY - YX = H$는 대각합이 $0$이다.
+$n = 2$, $F = \mathbb{R}$이라 합시다. (6)에 의해 $\mathfrak{sl}_2(\mathbb{R})$은 리 대수 $\mathfrak{gl}_2(\mathbb{R})$의 아이디얼입니다. 그러나 행렬의 [[ring-examples|환]] $M_2(\mathbb{R})$의 아이디얼은 아닙니다. 첫 예시의 $X$, $Y$에서 $X \in \mathfrak{sl}_2(\mathbb{R})$이지만 $XY$는 $(1, 1)$ 성분만 $1$이고 나머지가 $0$인 행렬이어서 대각합이 $1$입니다. 두 곱의 차 $XY - YX = H$는 대각합이 $0$입니다.
 :::
 
 ## 확인 질문
 
 :::check[대각합 $\operatorname{tr} : \mathfrak{gl}_n(F) \to F$는 리 대수 준동형인가? ($F$는 (3)처럼 괄호를 $0$으로 둔 가환 리 대수로 본다.)]
-그렇다. $\operatorname{tr}$는 선형이고, (6)에 의해 $\operatorname{tr}[A, B] = 0$이며 오른쪽의 괄호 $[\operatorname{tr} A, \operatorname{tr} B]$도 $0$이다. 그 핵이 $\mathfrak{sl}_n(F)$이므로 (7)의 (ii)로도 $\mathfrak{sl}_n(F)$가 아이디얼임을 알 수 있다.
+그렇습니다. $\operatorname{tr}$는 선형이고, (6)에 의해 $\operatorname{tr}[A, B] = 0$이며 오른쪽의 괄호 $[\operatorname{tr} A, \operatorname{tr} B]$도 $0$입니다. 그 핵이 $\mathfrak{sl}_n(F)$이므로 (7)의 (ii)로도 $\mathfrak{sl}_n(F)$가 아이디얼임을 알 수 있습니다.
 :::
 
 :::check[$W = \operatorname{span}_{\mathbb{R}}(e_1, e_2)$는 외적의 리 대수 $\mathbb{R}^3$의 부분 리 대수인가?]
-아니다. $e_1 \times e_2 = e_3 \notin W$이다. 반면 $1$차원 부분공간 $\operatorname{span}_{\mathbb{R}}(u)$는 $u \times u = 0$이므로 (5)의 (iii)에 의해 부분 리 대수이다.
+아닙니다. $e_1 \times e_2 = e_3 \notin W$입니다. 반면 $1$차원 부분공간 $\operatorname{span}_{\mathbb{R}}(u)$는 $u \times u = 0$이므로 (5)의 (iii)에 의해 부분 리 대수입니다.
 :::

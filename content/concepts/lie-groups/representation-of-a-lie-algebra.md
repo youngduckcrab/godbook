@@ -192,27 +192,27 @@ $$
 ## 예시와 반례
 
 :::example[특수선형 리 대수의 2차원 표준 표현]
-$\mathfrak{sl}_2(\mathbb{C})$의 $\mathbb{C}^2$ 위의 표준 표현 $\sigma(A) = T_A$는 기약 표현이다. $U$가 $\{0\}$도 $\mathbb{C}^2$도 아닌 $\sigma$-불변 부분공간이라 하면 $U$는 $1$차원이고, $U = \operatorname{span}_{\mathbb{C}}(u)$인 $u \ne 0$은 $T_H$의 고유벡터이다([[invariant-subspace-over-a-field|체 위의 불변 부분공간]]의 (1)의 (iv)). $Hu = (u_1, -u_2)$가 $u$의 배수이면 $u_1 = 0$이거나 $u_2 = 0$이다. $u_2 = 0$이면 $Yu = (0, u_1)$이고, $u_1 = 0$이면 $Xu = (u_2, 0)$인데, 둘 다 $0$이 아니고 $u$의 배수도 아니어서 불변이라는 것과 어긋난다.
+$\mathfrak{sl}_2(\mathbb{C})$의 $\mathbb{C}^2$ 위의 표준 표현 $\sigma(A) = T_A$는 기약 표현입니다. $U$가 $\{0\}$도 $\mathbb{C}^2$도 아닌 $\sigma$-불변 부분공간이라 하면 $U$는 $1$차원이고, $U = \operatorname{span}_{\mathbb{C}}(u)$인 $u \ne 0$은 $T_H$의 고유벡터이다([[invariant-subspace-over-a-field|체 위의 불변 부분공간]]의 (1)의 (iv)). $Hu = (u_1, -u_2)$가 $u$의 배수이면 $u_1 = 0$이거나 $u_2 = 0$입니다. $u_2 = 0$이면 $Yu = (0, u_1)$이고, $u_1 = 0$이면 $Xu = (u_2, 0)$인데, 둘 다 $0$이 아니고 $u$의 배수도 아니어서 불변이라는 것과 어긋납니다.
 :::
 
 :::example[특수선형 리 대수의 1차원 표현]
-$\dim_{\mathbb{C}} V = 1$이면 $V$ 위의 선형사상은 모두 스칼라를 곱하는 사상이므로 서로 교환한다. $(V, \sigma)$가 $\mathfrak{sl}_2(\mathbb{C})$의 표현이면 (7)의 세 등식의 왼쪽이 모두 $o$이고, 따라서 $\sigma(X) = o$, $\sigma(Y) = o$, $\sigma(H) = o$이다. 곧 $\mathfrak{sl}_2(\mathbb{C})$의 $1$차원 표현은 자명한 표현뿐이다. 다른 리 대수에서는 자명하지 않은 $1$차원 표현이 있을 수 있다. 괄호가 $0$인 $L = \mathbb{C}$에서는 복소수 $c$마다 $\sigma(x) = (cx)\,i_{\mathbb{C}}$가 $\mathbb{C}$ 위의 $1$차원 표현이다.
+$\dim_{\mathbb{C}} V = 1$이면 $V$ 위의 선형사상은 모두 스칼라를 곱하는 사상이므로 서로 교환합니다. $(V, \sigma)$가 $\mathfrak{sl}_2(\mathbb{C})$의 표현이면 (7)의 세 등식의 왼쪽이 모두 $o$이고, 따라서 $\sigma(X) = o$, $\sigma(Y) = o$, $\sigma(H) = o$입니다. 곧 $\mathfrak{sl}_2(\mathbb{C})$의 $1$차원 표현은 자명한 표현뿐입니다. 다른 리 대수에서는 자명하지 않은 $1$차원 표현이 있을 수 있습니다. 괄호가 $0$인 $L = \mathbb{C}$에서는 복소수 $c$마다 $\sigma(x) = (cx)\,i_{\mathbb{C}}$가 $\mathbb{C}$ 위의 $1$차원 표현입니다.
 :::
 
 :::counterexample[불변인 여공간이 없는 불변 부분공간]
-$L = \mathbb{C}$를 괄호가 $0$인 리 대수로 보고 $N = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$이라 하자. $\sigma(x) = xT_N$은 $L$의 $\mathbb{C}^2$ 위의 표현이다. $L$은 $1$ 하나로 생성되므로 (1)의 (ii)에 의해 $\sigma$-불변은 $T_N$-불변과 같다. $U = \operatorname{span}_{\mathbb{C}}(e_1)$은 $Ne_1 = 0$이므로 불변이다. $u \ne 0$이 $T_N$의 고유벡터이면 $Nu = (u_2, 0) = \lambda u$에서 $\lambda u_2 = 0$이고 $u_2 = \lambda u_1$이다. $u_2 \ne 0$이면 $\lambda = 0$이고 $u_2 = 0$이 되어 모순이므로 $u_2 = 0$이다. 그래서 $1$차원 불변 부분공간은 $U$ 하나뿐이고, $U \cap U' = \{0\}$이고 $U + U' = \mathbb{C}^2$인 불변 부분공간 $U'$은 없다.
+$L = \mathbb{C}$를 괄호가 $0$인 리 대수로 보고 $N = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$이라 합시다. $\sigma(x) = xT_N$은 $L$의 $\mathbb{C}^2$ 위의 표현입니다. $L$은 $1$ 하나로 생성되므로 (1)의 (ii)에 의해 $\sigma$-불변은 $T_N$-불변과 같습니다. $U = \operatorname{span}_{\mathbb{C}}(e_1)$은 $Ne_1 = 0$이므로 불변입니다. $u \ne 0$이 $T_N$의 고유벡터이면 $Nu = (u_2, 0) = \lambda u$에서 $\lambda u_2 = 0$이고 $u_2 = \lambda u_1$입니다. $u_2 \ne 0$이면 $\lambda = 0$이고 $u_2 = 0$이 되어 모순이므로 $u_2 = 0$입니다. 그래서 $1$차원 불변 부분공간은 $U$ 하나뿐이고, $U \cap U' = \{0\}$이고 $U + U' = \mathbb{C}^2$인 불변 부분공간 $U'$은 없습니다.
 :::
 
 :::counterexample[전치로 정한 선형사상]
-$A \in \mathfrak{sl}_2(\mathbb{C})$에서의 값이 $T_{A^T}$인 함수 $\sigma'$은 선형이지만 표현이 아니다. $X^T = Y$, $Y^T = X$, $H^T = H$이므로 $\sigma'([X, Y]) = T_H$이지만 $[\sigma'(X), \sigma'(Y)] = [T_Y, T_X] = -T_H$이다. 부호를 바꾼 $\sigma(A) = -T_{A^T}$는 표현이다. $(AB)^T = B^T A^T$이므로 $-[A, B]^T = A^T B^T - B^T A^T = [-A^T, -B^T]$이다.
+$A \in \mathfrak{sl}_2(\mathbb{C})$에서의 값이 $T_{A^T}$인 함수 $\sigma'$은 선형이지만 표현이 아닙니다. $X^T = Y$, $Y^T = X$, $H^T = H$이므로 $\sigma'([X, Y]) = T_H$이지만 $[\sigma'(X), \sigma'(Y)] = [T_Y, T_X] = -T_H$입니다. 부호를 바꾼 $\sigma(A) = -T_{A^T}$는 표현입니다. $(AB)^T = B^T A^T$이므로 $-[A, B]^T = A^T B^T - B^T A^T = [-A^T, -B^T]$입니다.
 :::
 
 ## 확인 질문
 
 :::check[$\sigma$가 표현이고 $V \ne \{0_V\}$일 때, 모든 $x \in L$에서 $\sigma(x) = i_V$일 수 있는가?]
-없다. $\sigma$는 선형이므로 $\sigma(0_L) = o$이고, $V \ne \{0_V\}$이면 $o \ne i_V$이다.
+없습니다. $\sigma$는 선형이므로 $\sigma(0_L) = o$이고, $V \ne \{0_V\}$이면 $o \ne i_V$입니다.
 :::
 
 :::check[행렬의 곱으로 $XX = O$이다. $\mathfrak{sl}_2(\mathbb{C})$의 모든 표현에서 $\sigma(X) \circ \sigma(X) = o$인가?]
-아니다. 표현은 괄호를 지킬 뿐 행렬의 곱을 지키지 않는다. 딸림 표현에서 $\operatorname{ad}(X)Y = H$이고 $\operatorname{ad}(X)H = [X, H] = -2X$이므로 $\operatorname{ad}(X)(\operatorname{ad}(X)Y) = -2X \ne O$이다.
+아닙니다. 표현은 괄호를 지킬 뿐 행렬의 곱을 지키지 않습니다. 딸림 표현에서 $\operatorname{ad}(X)Y = H$이고 $\operatorname{ad}(X)H = [X, H] = -2X$이므로 $\operatorname{ad}(X)(\operatorname{ad}(X)Y) = -2X \ne O$입니다.
 :::

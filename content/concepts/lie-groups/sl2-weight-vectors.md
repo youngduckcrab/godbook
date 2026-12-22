@@ -132,7 +132,7 @@ $$
 ## 예시와 반례
 
 :::example[딸림 표현에서 H의 고유벡터]
-$\mathfrak{sl}_2(\mathbb{C})$의 딸림 표현에서 $\mathsf{h} = \operatorname{ad}(H)$이고 $[H, H] = O$, $[H, X] = 2X$, $[H, Y] = -2Y$이므로 $H$, $X$, $Y$는 고윳값 $0$, $2$, $-2$에 속하는 고유벡터이다. $v = X$는 $\mathsf{e}X = [X, X] = O$를 만족한다. $u_0 = X$에서 시작하면
+$\mathfrak{sl}_2(\mathbb{C})$의 딸림 표현에서 $\mathsf{h} = \operatorname{ad}(H)$이고 $[H, H] = O$, $[H, X] = 2X$, $[H, Y] = -2Y$이므로 $H$, $X$, $Y$는 고윳값 $0$, $2$, $-2$에 속하는 고유벡터입니다. $v = X$는 $\mathsf{e}X = [X, X] = O$를 만족합니다. $u_0 = X$에서 시작하면
 $$
 \begin{aligned}
 u_1 &= [Y, X] = -H, \\
@@ -140,11 +140,11 @@ u_2 &= [Y, -H] = -2Y, \\
 u_3 &= [Y, -2Y] = O
 \end{aligned}
 $$
-이다. 따라서 $m = 2$이고 (4)의 (i)대로 $\lambda = 2$이다. (2)의 (ii)는 $\mathsf{e}u_1 = 1 \cdot 2\,u_0 = 2X$와 $\mathsf{e}u_2 = 2 \cdot 1\,u_1 = -2H$라고 말하고, 직접 계산한 $[X, -H] = 2X$, $[X, -2Y] = -2H$와 맞는다.
+입니다. 따라서 $m = 2$이고 (4)의 (i)대로 $\lambda = 2$입니다. (2)의 (ii)는 $\mathsf{e}u_1 = 1 \cdot 2\,u_0 = 2X$와 $\mathsf{e}u_2 = 2 \cdot 1\,u_1 = -2H$라고 말하고, 직접 계산한 $[X, -H] = 2X$, $[X, -2Y] = -2H$와 맞습니다.
 :::
 
 :::counterexample[무한차원 공간에서 끝나지 않는 내려가기]
-$V$를 $0$ 이상인 정수 전체의 집합에서 $\mathbb{C}$로의 함수 전체라 하고 점마다의 덧셈과 스칼라배를 준다. $\lambda \in \mathbb{C}$에 대하여 $a \in V$에서
+$V$를 $0$ 이상인 정수 전체의 집합에서 $\mathbb{C}$로의 함수 전체라 하고 점마다의 덧셈과 스칼라배를 줍니다. $\lambda \in \mathbb{C}$에 대하여 $a \in V$에서
 $$
 \begin{aligned}
 (\mathsf{h}a)(n) &= (\lambda - 2n)a(n), \\
@@ -153,15 +153,15 @@ $$
 (\mathsf{f}a)(0) &= 0
 \end{aligned}
 $$
-로 두면 세 사상은 선형이다. $(\mathsf{e}(\mathsf{f}a))(n) = (n + 1)(\lambda - n)a(n)$이고 $(\mathsf{f}(\mathsf{e}a))(n) = n(\lambda - n + 1)a(n)$이므로 차는 $(\lambda - 2n)a(n)$이다. 나머지 두 관계식도 $n$에서의 값을 비교하면 성립한다. 그러나 $0$에서의 값이 $1$이고 나머지 값이 $0$인 $v$는 $\mathsf{h}v = \lambda v$, $\mathsf{e}v = 0$을 만족하고, $u_k$는 $k$에서의 값이 $1$이고 나머지 값이 $0$인 함수여서 언제나 $0$이 아니다. $\lambda = 1/2$이어도 된다. $V$가 유한차원이 아니므로 이것은 표현의 정의에 들지 않고, (4)에서 유한차원이라는 가정을 뺄 수 없음을 보여 준다.
+로 두면 세 사상은 선형입니다. $(\mathsf{e}(\mathsf{f}a))(n) = (n + 1)(\lambda - n)a(n)$이고 $(\mathsf{f}(\mathsf{e}a))(n) = n(\lambda - n + 1)a(n)$이므로 차는 $(\lambda - 2n)a(n)$입니다. 나머지 두 관계식도 $n$에서의 값을 비교하면 성립합니다. 그러나 $0$에서의 값이 $1$이고 나머지 값이 $0$인 $v$는 $\mathsf{h}v = \lambda v$, $\mathsf{e}v = 0$을 만족하고, $u_k$는 $k$에서의 값이 $1$이고 나머지 값이 $0$인 함수여서 언제나 $0$이 아닙니다. $\lambda = 1/2$이어도 됩니다. $V$가 유한차원이 아니므로 이것은 표현의 정의에 들지 않고, (4)에서 유한차원이라는 가정을 뺄 수 없음을 보여 줍니다.
 :::
 
 ## 확인 질문
 
 :::check[$\mathsf{e}v = 0_V$이면서 $\mathsf{f}v = 0_V$인 고유벡터 $v$의 고윳값은 얼마인가?]
-$0$이다. $v \ne 0_V$이고 $u_1 = \mathsf{f}v = 0_V$이므로 (4)의 $m$은 $0$이고 $\lambda = 0$이다. 관계식으로 바로 보아도 $\lambda v = \mathsf{h}v = \mathsf{e}(\mathsf{f}v) - \mathsf{f}(\mathsf{e}v) = 0_V$이다.
+$0$입니다. $v \ne 0_V$이고 $u_1 = \mathsf{f}v = 0_V$이므로 (4)의 $m$은 $0$이고 $\lambda = 0$입니다. 관계식으로 바로 보아도 $\lambda v = \mathsf{h}v = \mathsf{e}(\mathsf{f}v) - \mathsf{f}(\mathsf{e}v) = 0_V$입니다.
 :::
 
 :::check[$\lambda = 3$이고 $v \ne 0_V$, $\mathsf{e}v = 0_V$이면 $\mathsf{e}u_1$, $\mathsf{e}u_2$, $\mathsf{e}u_3$은 각각 무엇인가?]
-$\mathsf{e}u_1 = 1 \cdot 3\,u_0 = 3u_0$, $\mathsf{e}u_2 = 2 \cdot 2\,u_1 = 4u_1$, $\mathsf{e}u_3 = 3 \cdot 1\,u_2 = 3u_2$이다. (4)에 의해 $u_3 \ne 0_V$이고 $u_4 = 0_V$이며, 식 $4(3 - 4 + 1)u_3 = 0_V$와 맞는다.
+$\mathsf{e}u_1 = 1 \cdot 3\,u_0 = 3u_0$, $\mathsf{e}u_2 = 2 \cdot 2\,u_1 = 4u_1$, $\mathsf{e}u_3 = 3 \cdot 1\,u_2 = 3u_2$입니다. (4)에 의해 $u_3 \ne 0_V$이고 $u_4 = 0_V$이며, 식 $4(3 - 4 + 1)u_3 = 0_V$와 맞습니다.
 :::
