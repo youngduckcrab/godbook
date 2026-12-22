@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 수열 x_0, x_1, … 을 정하고 점 a 를 n 번째 항이 d(a, x_n) − d(x_0, x_n) 인 유계 수열로 보낸다. 이 사상이 거리를 늘리지 않는다는 것(52–58줄)과, 수열의 값이 조밀하면 거리를 보존한다는 것(61–83줄)을 증명해, 조밀한 가산 부분집합을 갖는 거리공간을 유계 실수열의 공간에 넣는다. 이 항목은 수열 대신 공간의 모든 점에서 값을 재는 함수를 쓴다. 그러면 거리를 보존한다는 것이 y = x′ 에서의 값 하나로 끝나고, 조밀한 가산 부분집합이 필요 없다. 출처의 이 파일은 완비화를 만드는 데 이 사상을 쓰지 않는다."
   - ref: stein-algebraic-number-theory
-    loc: "14.2절 Completeness, Definition 14.2.1 (p.147)"
+    loc: "14.2절 Completeness, Definition 14.2.1 뒤의 문단 (p.147)"
     checked: original
     note: "출처는 완비화를 코시 수열의 동치류의 집합으로 만들고, 그것이 완비라는 것은 'one can show' 라고 적으며 증명하지 않는다. 이 항목은 다른 길로 만든다."
 status: reviewed

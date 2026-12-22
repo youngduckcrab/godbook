@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 유리수의 p진 코시 수열을 정의하고, 이웃한 항의 차가 0 으로 수렴하면 p진 코시 수열이라는 것을 강한 삼각부등식에서 얻는다. ℚ 를 p진 거리로 완비화하여 ℚ_p 를 얻는다고 적고, ℚ 자신이 p진 거리로 완비인지는 이 대목에서 말하지 않는다."
   - ref: chen-napkin
-    loc: "A hint of p-adic numbers 장, Algebraic perspective 절, Constructing ℚ_p 소절의 연습 [Unimportant but tricky], tex/calculus/p-adic.tex:244–248; Analytic perspective 절, Philosophical notes 소절의 문장, 511–515"
+    loc: "Bonus: A hint of p-adic numbers 장, Algebraic perspective 절, Constructing ℚ_p 소절의 연습 [Unimportant but tricky], tex/calculus/p-adic.tex:244–248; Analytic perspective 절, Philosophical notes 소절의 문장, 496–498, 511–515; More fun with geometric series 소절의 Proposition, 430–440"
     checked: original
-    note: "출처는 511–512행에서 ℚ 가 p진 절댓값으로도 완비가 아니라고 증명 없이 적는다. (2)의 첫 문장이 이것이다. 244–248행의 연습은 유리수가 언젠가부터 주기적인 p진 전개와 꼭 대응한다는 것이다. (1)의 수열의 극한은 자릿수 1 이 제곱수 번째 자리에만 있는 전개에 해당하므로 그 연습에서도 유리수가 아님을 알 수 있다. 이 항목은 전개를 쓰지 않고 정수의 크기를 견주어 증명한다."
+    note: "출처는 511–512행에서 ℚ 가 p진 절댓값으로도 완비가 아니라고 증명 없이 적는다. (2)의 첫 문장이 이것이다. 244–248행의 연습은 유리수가 언젠가부터 주기적인 p진 전개와 꼭 대응한다는 것이다. (1)의 수열의 극한은 자릿수 1 이 제곱수 번째 자리에만 있는 전개에 해당하므로 그 연습에서도 유리수가 아님을 알 수 있다. 이 항목은 전개를 쓰지 않고 정수의 크기를 견주어 증명한다. 496–498행은 1, 1.4, 1.41, 1.414, … 를 들어 보통 절댓값의 ℚ 에서 수렴하지 않는 수열을 말하고, (3)과 같은 사실이다. 반례 '1을 고르게 놓은 수열'의 극한은 430–440행의 등비급수의 합이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

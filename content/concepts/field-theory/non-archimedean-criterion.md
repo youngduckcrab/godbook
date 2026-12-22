@@ -11,9 +11,9 @@ requires: [absolute-value-on-a-field, non-archimedean-absolute-value, field, rin
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "13.2 Types of Valuations, Lemma 13.2.10 과 증명, p.140–141"
+    loc: "13.2 Types of Valuations, Lemma 13.2.10 과 그 뒤의 문장, 증명, p.140–141; 14.2 Completeness, Corollary 14.2.4, p.148"
     checked: original
-    note: "출처의 진술은 (1)의 (i)과 (ii)가 같다는 것이다. 증명은 (1 + a)ⁿ 을 이항정리로 펼치고 n제곱근의 극한을 쓰는 것으로, 이 항목도 같은 길을 따른다. 출처는 |a| ≤ 1 인 a 에서 |1 + a|ⁿ 을 어림하면서 j = 0 부터 n 까지의 합을 n 이하로 적는데, 이 합의 항은 n + 1 개이다. 이 항목은 n + 1 로 어림하고, 정수배의 값이 유계라는 것만 가정한 (iii)에서 출발한다."
+    note: "출처의 진술은 (1)의 (i)과 (ii)가 같다는 것이다. 증명은 (1 + a)ⁿ 을 이항정리로 펼치고 n제곱근의 극한을 쓰는 것으로, 이 항목도 같은 길을 따른다. 출처는 |a| ≤ 1 인 a 에서 |1 + a|ⁿ 을 어림하면서 j = 0 부터 n 까지의 합을 n 이하로 적는데, 이 합의 항은 n + 1 개이다. 이 항목은 n + 1 로 어림하고, 정수배의 값이 유계라는 것만 가정한 (iii)에서 출발한다. Lemma 13.2.10 뒤의 문장은 K 의 표수가 p > 0 일 수 있다는 것을 적는다. (3)은 그 경우에 (1)을 쓴 것이다. Corollary 14.2.4 의 앞부분은 완비화 K_v 에서 비아르키메데스인 것이 K 에서 그런 것과 같다는 것이고, (4)의 특수한 경우이다."
   - ref: semmes-p-adic-numbers
     loc: "p.2, 식 (13), (14); p.3, 식 (17)–(19)"
     checked: original

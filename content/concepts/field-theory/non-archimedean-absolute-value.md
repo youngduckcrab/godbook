@@ -18,11 +18,11 @@ sources:
     checked: original
     note: "출처는 이 부등식을 삼각부등식의 ultrametric version 이라 부른다. 자명한 절댓값(출처는 이름을 붙이지 않는다)이 이 부등식을 만족한다는 말도 p.1 에 있다."
   - ref: chen-napkin
-    loc: "p-adic numbers 장, Analytic perspective 절, Ultrametric space 소절의 Proposition, tex/calculus/p-adic.tex:365–374"
+    loc: "Bonus: A hint of p-adic numbers 장, Analytic perspective 절, Ultrametric space 소절의 Proposition, tex/calculus/p-adic.tex:365–374"
     checked: original
     note: "출처는 p진 정수에서 이 부등식을 'strong triangle inequality' 라 부르고, 두 절댓값이 다르면 등호가 성립한다고 적는다. (2)의 (i)이 이에 해당한다. 증명은 적혀 있지 않다."
   - ref: mathlib4-p-adic-numbers
-    loc: "NumberTheory/Padics/PadicNorm.lean:191 (nonarchimedean), :222 (add_eq_max_of_ne), :284 (sum_le)"
+    loc: "NumberTheory/Padics/PadicNorm.lean:191 (nonarchimedean), :222 (add_eq_max_of_ne), :279 (sum_lt), :284 (sum_le)"
     checked: original
     note: "p진 절댓값의 경우의 강한 삼각부등식, (2)의 (i), (3)의 (i)에 해당하는 정리이다."
 status: reviewed

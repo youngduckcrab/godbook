@@ -10,7 +10,7 @@ summary: "두 점의 거리가 다른 한 점까지의 두 거리 가운데 큰 
 requires: [metric-space, metric-space-examples, absolute-value, order-properties-of-reals, sequence-in-a-space, absolute-value-on-a-field, non-archimedean-absolute-value, p-adic-absolute-value, even-and-odd, square-root-exists]
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "14.2 Completeness, Proposition 14.2.8 과 증명, p.149–150; 14.2.3 The Topology of Q_N (is Weird), p.152"
+    loc: "14.2.1 p-adic Numbers, Proposition 14.2.8 과 증명, p.149–150; 14.2.3 The Topology of Q_N (is Weird), p.152"
     checked: original
     note: "출처는 유리수체의 N진 거리에서 이 부등식을 증명하고 '“nonarchimedean” triangle inequality' 라 부른다. 증명은 x − z = (x − y) + (y − z) 로 쓰는 것이고, 이 항목의 (3)의 증명도 같다."
   - ref: caruso-p-adic-computations

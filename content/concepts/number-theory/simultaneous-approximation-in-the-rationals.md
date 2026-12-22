@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처의 정리는 아무 체에서 서로 동치가 아닌 자명하지 않은 절댓값 유한 개에 대한 것이고, (4)는 유리수체에서의 이 정리이다. 출처는 한 절댓값에서는 1 보다 크고 나머지에서는 1 보다 작은 원소 c 를 귀납으로 찾고 cʳ/(1 + cʳ) 의 합을 쓴다. 이 항목의 (2)는 그런 원소를 소수의 곱의 비로 바로 적은 꼴이다. 출처도 p진 절댓값만 있을 때 정리가 중국인의 나머지 정리와 관계있다고 적는다(p.154). Example 14.3.3 은 2진 절댓값과 보통 절댓값에서의 계산 예이다."
   - ref: stein-algebraic-number-theory
-    loc: "20장 Exercises, 연습문제 6, p.209; 18.4, Theorem 18.4.4 (Strong Approximation), p.193"
+    loc: "20장 Exercises, 연습문제 6, p.209; 18.4 Strong Approximation, Theorem 18.4.4 (Strong Approximation), p.193"
     checked: original
     note: "연습문제 6 은 7진, 11진, 보통 절댓값에서 정해진 세 정수에 1/10 보다 가까운 유리수를 찾으라는 것이고 (1)의 한 경우이다. Theorem 18.4.4 는 절댓값 하나를 뺀 나머지 모두에서 조건을 거는 정리이다. (3)은 유리수체에서 보통 절댓값을 뺀 경우와 같은 종류의 진술이다."
   - ref: mathlib4-p-adic-numbers
@@ -23,7 +23,7 @@ sources:
     checked: original
     note: "아무 체에서 자명하지 않고 둘씩 동치가 아닌 절댓값 유한 개에 대한 정리를 조밀성의 꼴로 적은 것이다. (4)는 유리수체의 경우를 부등식으로 적은 것이다."
   - ref: chen-napkin
-    loc: "p-adic numbers 장, Problems 절의 연습문제, tex/calculus/p-adic.tex:685–693"
+    loc: "Bonus: A hint of p-adic numbers 장, Problems 절의 연습문제, tex/calculus/p-adic.tex:685–693"
     checked: original
     note: "보통 거리로 0 에, p진 거리로 2021 에 수렴하는 유리수의 수열을 찾는 문제이다. (2)에서 s = 1, a₁ = 2021, r = 0 으로 둔 수열이 그런 수열이다."
 status: reviewed

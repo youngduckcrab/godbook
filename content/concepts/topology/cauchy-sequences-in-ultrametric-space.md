@@ -11,21 +11,21 @@ requires: [ultrametric-space, metric-space, cauchy-sequence-in-metric-space, com
 proof: full
 sources:
   - ref: semmes-p-adic-numbers
-    loc: "p.4, 식 (24)와 그 뒤의 문단; p.5, 식 (30)–(33)"
+    loc: "p.4, 식 (24)와 그 뒤의 문단; p.5, 식 (30)–(34)와 그 사이의 문단"
     checked: original
-    note: "출처는 유리수체의 p진 거리에서, 코시 수열이면 이웃한 두 항의 차가 0 으로 간다는 것은 보통 거리에서도 성립하고 거꾸로는 p진 거리에서 초거리 부등식 때문에 성립한다고 적는다. 식 (31)은 p진수체에서의 같은 진술이다. (1)은 이것을 아무 초거리 공간에서 진술한 것이다. 식 (32), (33)은 |x − y| < |x| 이면 |x| = |y| 라는 것으로, (3)의 (i)의 증명이 쓰는 사실이다."
+    note: "출처는 유리수체의 p진 거리에서, 코시 수열이면 이웃한 두 항의 차가 0 으로 간다는 것은 보통 거리에서도 성립하고 거꾸로는 p진 거리에서 초거리 부등식 때문에 성립한다고 적는다. 식 (31)은 p진수체에서의 같은 진술이다. (1)은 이것을 아무 초거리 공간에서 진술한 것이다. 식 (32), (33)은 |x − y| < |x| 이면 |x| = |y| 라는 것으로, (3)의 (i)의 증명이 쓰는 사실이다. 그 뒤의 문단은 p진수의 급수가 일반항이 0 으로 갈 때 수렴한다고 적는다."
   - ref: caruso-p-adic-computations
     loc: "1.1.4 Completeness, Corollary 1.3 과 증명, p.7"
     checked: original
     note: "출처의 진술은 p진수의 급수가 수렴하는 것이 정확히 일반항이 0 으로 갈 때라는 것이다. 증명은 부분합이 코시 수열임을 초거리 부등식으로 보이는 것이고, (1)의 증명도 같은 길이다."
   - ref: chen-napkin
-    loc: "p-adic numbers 장, Analytic perspective 절, Ultrametric space 소절의 Proposition '|x_k|_p → 0 iff convergence of series', tex/calculus/p-adic.tex:404–425"
+    loc: "Bonus: A hint of p-adic numbers 장, Analytic perspective 절, Ultrametric space 소절의 Proposition '|x_k|_p → 0 iff convergence of series', tex/calculus/p-adic.tex:404–425"
     checked: original
     note: "출처는 p진수의 급수에서 같은 진술을 하고 실수의 조화급수와 대비한다. 증명은 법 p, 법 p² 으로 부분합의 나머지가 차례로 정해진다는 것이다. (4)는 조화급수의 부분합으로 이 대비를 적은 것이다."
   - ref: stein-algebraic-number-theory
-    loc: "14.2 Completeness, Corollary 14.2.4 의 증명, p.148"
+    loc: "14.2 Completeness, Corollary 14.2.4 의 증명, p.148; 20장 Exercises, 연습문제 9, p.209"
     checked: original
-    note: "출처는 비아르키메데스 절댓값의 완비화에서 값의 집합이 늘지 않는다는 것을 보이면서 |b − c| < |b| 이면 |b| = |c| 라는 것을 쓴다. (3)의 (i)도 이 사실에서 나온다."
+    note: "출처는 비아르키메데스 절댓값의 완비화에서 값의 집합이 늘지 않는다는 것을 보이면서 |b − c| < |b| 이면 |b| = |c| 라는 것을 쓴다. (3)의 (i)도 이 사실에서 나온다. 연습문제 9 는 계승으로 만든 급수가 N진수의 공간에서 수렴함을 보이라는 것으로, 예시 '항이 p진으로 0에 가는 급수'와 같은 발상이다."
   - ref: mathlib4-p-adic-numbers
     loc: "NumberTheory/Padics/PadicNumbers.lean:180 (stationary)"
     checked: original

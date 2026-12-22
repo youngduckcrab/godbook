@@ -10,13 +10,13 @@ summary: 절댓값을 갖는 체 K 의 완비화는 완비인 체 L 과 절댓�
 requires: [function, function-composition, injective-surjective-bijective, recursion-theorem, square-root-exists, limit-of-sum-and-product, limits-preserve-inequalities, metric-space, sequence-in-a-space, convergence-in-metric-spaces, metric-space-is-hausdorff, limit-unique-in-hausdorff, continuity-preserves-convergence, cauchy-sequence-in-metric-space, complete-metric-space, field, ring-homomorphism, rational-numbers-field, absolute-value-on-a-field, continuity-of-field-operations, non-archimedean-absolute-value, non-archimedean-criterion, p-adic-absolute-value, countably-infinite-set, rationals-are-countable, convergence-of-complex-sequences, metric-completion, existence-of-metric-completion, extension-to-the-completion]
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "14.2절 Completeness, Definition 14.2.2, Theorem 14.2.3 과 증명, Corollary 14.2.4 와 증명 (p.147–148); 20장 Exercises, 연습문제 11 (p.210)"
+    loc: "14.2절 Completeness, Definition 14.2.2, Theorem 14.2.3 과 증명, Corollary 14.2.4 와 증명 (p.147–148); 14.2.1절 p-adic Numbers, 첫 문단 (p.148), Definition 14.2.9 (p.150); 20장 Exercises, 연습문제 11 (p.210)"
     checked: original
-    note: "출처 Theorem 14.2.3 은 valuation 을 갖는 모든 체 K 를, K 가 조밀하도록 완비인 체 K_v 에 넣을 수 있고 K_v 가 'unique up to a unique isomorphism fixing K' 라고 진술한다. 증명은 K_v 를 코시 수열의 동치류의 집합으로 두고, 체의 연산이 연속이므로 항마다 한 연산이 동치류 위의 연산을 정한다고 적는다. 이 항목은 완비화를 세 조건으로 정의하고, ℕ 에서의 전사가 있는 체로 좁힌 뒤 거리공간의 완비화 위에서 연산을 극한으로 정한다. (2)의 (i)은 출처가 'well-defined' 라고 적은 것에 해당하고, 절댓값을 극한으로 정하는 것은 출처의 증명과 같다. (4)는 Corollary 14.2.4 이다. 출처의 증명은 |a| > 1 인 a 로 b 에 가까운 점을 하나 만든 뒤 그 가까이의 K 의 원소를 잡고, 이 항목은 b 까지의 거리가 |b| 보다 작은 K 의 원소를 바로 잡는다. (5)의 유리수체의 경우는 Definition 14.2.2 앞의 문단에 있다. 연습문제 11 은 1 보다 큰 정수 N 마다 정한 거리로 ℚ 를 완비화한 ℚ_N 에 환의 구조가 있다는 것과 N 이 소수이면 체라는 것을 보이라는 문제이다."
+    note: "출처 Theorem 14.2.3 은 valuation 을 갖는 모든 체 K 를, K 가 조밀하도록 완비인 체 K_v 에 넣을 수 있고 K_v 가 'unique up to a unique isomorphism fixing K' 라고 진술한다. 증명은 K_v 를 코시 수열의 동치류의 집합으로 두고, 체의 연산이 연속이므로 항마다 한 연산이 동치류 위의 연산을 정한다고 적는다. 이 항목은 완비화를 세 조건으로 정의하고, ℕ 에서의 전사가 있는 체로 좁힌 뒤 거리공간의 완비화 위에서 연산을 극한으로 정한다. (2)의 (i)은 출처가 'well-defined' 라고 적은 것에 해당하고, 절댓값을 극한으로 정하는 것은 출처의 증명과 같다. (4)는 Corollary 14.2.4 이다. 출처의 증명은 |a| > 1 인 a 로 b 에 가까운 점을 하나 만든 뒤 그 가까이의 K 의 원소를 잡고, 이 항목은 b 까지의 거리가 |b| 보다 작은 K 의 원소를 바로 잡는다. (5)의 유리수체의 경우는 Definition 14.2.2 앞의 문단에 있다. 14.2.1절은 p진수체 ℚ_p 를 ℚ 의 p진 완비화로 소개하고, Definition 14.2.9 는 N진 거리로 ℚ_N 을 정한다. 연습문제 11 은 1 보다 큰 정수 N 마다 정한 거리로 ℚ 를 완비화한 ℚ_N 에 환의 구조가 있다는 것과 N 이 소수이면 체라는 것을 보이라는 문제이다."
   - ref: semmes-p-adic-numbers
     loc: "p.4, 식 (25)–(28)이 있는 문단; p.5, 식 (32), (33)"
     checked: original
-    note: "출처는 유리수의 p진 완비화에 덧셈과 곱셈, 절댓값이 넓혀지고 유리수가 조밀하다고 증명 없이 적는다. 식 (32), (33)은 |x − y|_p < |x|_p 인 유리수 y 를 잡아 |x|_p = |y|_p 를 얻는 것으로, (4)의 (ii)의 증명과 같은 방법이다."
+    note: "출처는 유리수의 p진 완비화에 덧셈과 곱셈, 절댓값이 넓혀지고 유리수가 조밀하다고 증명 없이 적는다. 식 (32), (33)은 |x − y|_p < |x|_p 인 유리수 y 를 잡아 |x|_p = |y|_p 를 얻는 것으로, (4)의 (ii)의 증명과 같은 방법이다. 출처는 여기서 |x|_p 가 p 의 정수 거듭제곱이라는 것을 얻는다. (4)의 (ii)의 값의 집합이 같다는 것의 p진 경우이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

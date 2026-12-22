@@ -13,11 +13,11 @@ sources:
   - ref: stein-algebraic-number-theory
     loc: "13.3 Examples of Valuations, Theorem 13.3.2 (Ostrowski), p.141, 증명의 아르키메데스 경우와 식 (13.3.1), (13.3.2), p.142–143"
     checked: original
-    note: "출처의 정리 가운데 아르키메데스 경우이다. 출처는 자연수를 a진법으로 전개하고 거듭제곱의 지수를 키워 (4)와 같은 어림을 얻은 뒤 두 정수의 자리를 바꾸어 견준다. 이 항목은 자릿수의 합 대신 나눗셈 정리와 귀납으로 어림한다. p.143 에 'Our assumption that |·| is nonarchimedean implies' 로 시작하는 문장이 있는데, 이 부분은 절댓값이 아르키메데스인 경우를 다루고 있다."
+    note: "출처의 정리 가운데 아르키메데스 경우이다. 출처는 자연수를 a진법으로 전개하고 거듭제곱의 지수를 키워 (4)와 같은 어림을 얻은 뒤 두 정수의 자리를 바꾸어 견준다. (2)의 (ii)는 식 (13.3.1) 뒤의 괄호 안의 말이다. 이 항목은 자릿수의 합 대신 나눗셈 정리와 귀납으로 어림한다. p.143 에 'Our assumption that |·| is nonarchimedean implies' 로 시작하는 문장이 있는데, 이 부분은 절댓값이 아르키메데스인 경우를 다루고 있다."
   - ref: semmes-p-adic-numbers
     loc: "p.2–3, 식 (11)–(16)"
     checked: original
-    note: "출처도 유리수체의 아르키메데스 경우를 자연수의 전개와 로그로 어림해 보통 절댓값의 거듭제곱임을 보인다."
+    note: "출처도 유리수체의 아르키메데스 경우를 자연수의 전개와 로그로 어림해 보통 절댓값의 거듭제곱임을 보인다. 지수는 N(x) 가 |x| 의 a제곱의 상수배 이하가 되는 양수 a 전체의 하한으로 잡는다."
   - ref: mathlib4-p-adic-numbers
     loc: "NumberTheory/Ostrowski.lean:271 (apply_le_sum_digits), :295 (one_lt_of_not_bounded), :382 (le_pow_log), :407 (equiv_real_of_unbounded)"
     checked: original

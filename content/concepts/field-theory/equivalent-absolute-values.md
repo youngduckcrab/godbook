@@ -11,17 +11,17 @@ requires: [absolute-value-on-a-field, powers-of-an-absolute-value, non-archimede
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "13.1 Valuations, Definition 13.1.2, p.135–136; 14.1 Topology, Lemma 14.1.1, p.145; Lemma 14.1.3 과 Proposition 14.1.4 와 증명, p.145–146"
+    loc: "13.1 Valuations, Definition 13.1.2, p.135–136; 14.1 Topology, Lemma 14.1.1, p.145; Lemma 14.1.3 과 Proposition 14.1.4 와 증명, p.145–146; 14.3 Weak Approximation, Remark 14.3.2, p.154"
     checked: original
-    note: "출처는 (c)를 동치의 정의로 삼고, Lemma 14.1.1 에서 (c)이면 (a)임을, Lemma 14.1.3 과 Proposition 14.1.4 에서 (a)이면 (c)임을 보인다. 그 증명은 (b)를 거친다. (b)에서 (c)로 갈 때 출처는 두 원소 w, z 의 정수 거듭제곱의 곱을 쓰고 로그의 비를 유리수와 견준다. 이 항목은 z 의 자리에 값이 1 보다 큰 원소 a 를 하나 고정하고 같은 비교를 한다."
+    note: "출처는 (c)를 동치의 정의로 삼고, Lemma 14.1.1 에서 (c)이면 (a)임을, Lemma 14.1.3 과 Proposition 14.1.4 에서 (a)이면 (c)임을 보인다. 그 증명은 (b)를 거친다. (b)에서 (c)로 갈 때 출처는 두 원소 w, z 의 정수 거듭제곱의 곱을 쓰고 로그의 비를 유리수와 견준다. 이 항목은 z 의 자리에 값이 1 보다 큰 원소 a 를 하나 고정하고 같은 비교를 한다. Remark 14.3.2 는 자명하지 않은 두 valuation 에서 |a|₁ < 1 이면 |a|₂ < 1 이라는 한 방향만으로 역이 따라 나옴을 보인다. (1)의 뒤 문장이 이에 해당한다."
   - ref: stein-algebraic-number-theory
     loc: "13.2 Types of Valuations, 첫 문단, p.137; Definition 13.2.4 뒤의 문단, p.138; Lemma 13.2.7 과 증명, p.139"
     checked: original
-    note: "출처는 비아르키메데스라는 성질이 동치인 valuation 끼리 같다고 적는다. (4)가 이에 해당한다. Lemma 13.2.7 은 비아르키메데스인 두 valuation 이 동치인 것이 정수환이 같은 것과 같다는 진술이고, 확인 질문 '값이 1 이하인 원소들이 같으면 동치일까요?'는 비아르키메데스라는 가정 없이 같은 것을 묻는다."
+    note: "출처는 비아르키메데스라는 성질이 동치인 valuation 끼리 같다고 적는다. (4)가 이에 해당한다. Lemma 13.2.7 은 비아르키메데스인 두 valuation 이 동치인 것이 정수환이 같은 것과 같다는 진술이고, '값이 1 이하인 원소들이 같으면 동치일까요?'로 시작하는 확인 질문은 비아르키메데스라는 가정 없이 같은 것을 묻는다."
   - ref: mathlib4-p-adic-numbers
-    loc: "Analysis/AbsoluteValue/Equivalence.lean:33 (IsEquiv), :97 (isEquiv_trivial_iff_eq_trivial), :104 (isEquiv_iff_lt_one_iff), :115 (isEquiv_of_lt_one_imp), :339 (isEquiv_iff_exists_rpow_eq), :385 (isEquiv_iff_isHomeomorph)"
+    loc: "Analysis/AbsoluteValue/Equivalence.lean:33 (IsEquiv), :97 (isEquiv_trivial_iff_eq_trivial), :104 (isEquiv_iff_lt_one_iff), :115 (isEquiv_of_lt_one_imp), :309 (log_div_log_eq_log_div_log), :339 (isEquiv_iff_exists_rpow_eq), :385 (isEquiv_iff_isHomeomorph); NumberTheory/Ostrowski.lean:452 (not_real_isEquiv_padic)"
     checked: original
-    note: "동치를 두 원소의 크기 비교가 같다는 것으로 정의한다. :104 는 (b), :339 는 (c), :385 는 (a)와의 동치이고, :115 는 (1)의 뒤 문장, :97 은 (3)의 첫 문장이다."
+    note: "동치를 두 원소의 크기 비교가 같다는 것으로 정의한다. :104 는 (b), :339 는 (c), :385 는 (a)와의 동치이고, :115 는 (1)의 뒤 문장, :97 은 (3)의 첫 문장이다. :309 는 로그의 비가 원소에 따라 달라지지 않는다는 것으로 (3)의 식에 해당한다. Ostrowski.lean:452 는 예시 'p진 절댓값과 보통 절댓값은 동치가 아니다'와 같은 사실이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

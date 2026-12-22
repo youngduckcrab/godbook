@@ -10,13 +10,13 @@ summary: "체에서 실수로 가는 함수가 0 이상이고 0 에서만 0 이�
 requires: [field, ring, ring-basic-properties, finite-sums-in-a-ring, finite-products-in-a-commutative-ring, integral-domain, real-number-arithmetic, real-order-axioms, order-properties-of-reals, absolute-value, triangle-inequality, power-of-a-real-number, real-power, modulus-of-complex-number, complex-triangle-inequality, complex-plane-as-metric-space, rational-numbers-field, ring-homomorphism, subfield, order-of-a-finite-field, metric-space, metric-space-examples, topology-examples, recursion-theorem, function, square-root-exists]
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "13.1 Valuations, Definition 13.1.1 과 그 뒤의 설명, p.135; Proposition 13.1.3, p.136; 14.1 Topology, Lemma 14.1.1 뒤의 문단, p.145; 20장 Exercises, 연습문제 2, p.209"
+    loc: "13.1 Valuations, Definition 13.1.1 과 그 뒤의 설명, p.135; Definition 13.1.2 뒤의 문단과 Proposition 13.1.3, p.136; Proposition 13.1.3 의 증명 뒤의 문단과 Lemma 13.1.4, p.137; 14.1 Topology, Lemma 14.1.1 뒤의 문단, p.145; 18.1 Global Fields, Example 18.1.3, p.182"
     checked: original
-    note: "출처의 Definition 13.1.1 은 valuation 이라는 이름으로, 이 항목의 조건 (i), (ii)와 'there is a constant C ≥ 1 such that |1 + a| ≤ C whenever |a| ≤ 1' 을 요구한다. 삼각부등식을 요구하지 않으므로 이 항목의 정의와 다르다. 출처는 C = 2 로 잡을 수 있으면 삼각부등식이 성립함을 Proposition 13.1.3 에서 증명하고, 14.1절에서는 삼각부등식을 만족하는 valuation 만 다룬다고 밝힌 뒤 a 와 b 사이의 거리를 |a − b| 로 정한다. 이 항목은 삼각부등식을 정의에 넣는다. |1| = 1, wⁿ = 1 이면 |w| = 1, |−a| = |a|, 유한체의 valuation 은 자명한 것뿐이라는 것((1)의 (i)과 (6))은 Definition 13.1.1 뒤의 설명에 있다. 반례 '실수의 제곱'의 함수는 Definition 13.1.1 뒤의 말(p.136)대로 valuation 의 거듭제곱이므로 출처의 뜻으로는 valuation 이다."
+    note: "출처의 Definition 13.1.1 은 valuation 이라는 이름으로, 이 항목의 조건 (i), (ii)와 'there is a constant C ≥ 1 such that |1 + a| ≤ C whenever |a| ≤ 1' 을 요구한다. 삼각부등식을 요구하지 않으므로 이 항목의 정의와 다르다. 출처는 C = 2 로 잡을 수 있으면 삼각부등식이 성립함을 Proposition 13.1.3 에서 증명하고, 14.1절에서는 삼각부등식을 만족하는 valuation 만 다룬다고 밝힌 뒤 a 와 b 사이의 거리를 |a − b| 로 정한다. 이 항목은 삼각부등식을 정의에 넣는다. |1| = 1, wⁿ = 1 이면 |w| = 1, |−a| = |a|, 유한체의 valuation 은 자명한 것뿐이라는 것((1)의 (i)과 (6))은 Definition 13.1.1 뒤의 설명에 있다. 반례 '실수의 제곱'의 함수는 Definition 13.1.2 뒤의 말(p.136)대로 valuation 의 거듭제곱이므로 출처의 뜻으로는 valuation 이다. 출처는 p.137 에서 복소수의 절댓값의 제곱도 valuation 이라 부르겠다고 적는다. (2)의 (i)의 왼쪽 부등식은 Lemma 13.1.4 이다. 예시 '켤레로 당긴 절댓값'은 Example 18.1.3 이 ℚ(√2) 를 실수체에 넣는 두 방법으로 얻는 두 절댓값과 같은 발상이다."
   - ref: semmes-p-adic-numbers
     loc: "p.1, 식 (1)–(3); p.2, 식 (11), (12)"
     checked: original
-    note: "출처는 유리수 위의 함수 N 에 대하여 곱의 등식 (1)과 삼각부등식 (3)을 적고 N(1) = N(−1) = 1 을 식 (11), (12)로 적는다. 이 항목은 아무 체에서 정의한다."
+    note: "출처는 유리수 위의 함수 N 에 대하여 곱의 등식 (1)과 삼각부등식 (3)을 적고 N(1) = N(−1) = 1 을 식 (11), (12)로 적는다. 이 항목은 아무 체에서 정의한다. (4)의 유리수체의 보통 절댓값과 (3)의 (i)의 자명한 절댓값이 조건을 만족한다는 말도 p.1 에 있다. 뒤의 것에 출처는 이름을 붙이지 않는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -17,13 +17,13 @@ sources:
   - ref: semmes-p-adic-numbers
     loc: "p.7, 식 (44)와 그 뒤의 문단"
     checked: original
-    note: "출처는 p진수체에서 식 (44)의 닫힌 공을 cell 이라 부르고, cell 이 열린집합이면서 닫힌집합이라는 것, p진수체가 완전 비연결이라는 것, 두 cell 은 한쪽이 다른 쪽에 포함되거나 서로 만나지 않는다는 것을 증명 없이 적는다. 식 (44)의 cell 은 반지름이 p 의 l제곱인데 지름은 p 의 −l제곱으로 인쇄되어 있다. 이 cell 의 지름은 p 의 l제곱이다."
+    note: "출처는 p진수체에서 식 (44)의 닫힌 공을 cell 이라 부르고, cell 이 열린집합이면서 닫힌집합이라는 것, p진수체가 완전 비연결이라는 것, 두 cell 은 한쪽이 다른 쪽에 포함되거나 서로 만나지 않는다는 것을 증명 없이 적는다. 식 (44)의 cell 은 반지름이 p 의 l제곱인데 지름은 p 의 −l제곱으로 인쇄되어 있다. 이 cell 의 지름은 p 의 l제곱이다. cell 안의 점과 밖의 점 사이의 거리가 cell 의 지름 이상이라는 말은 (2)의 (ii)와 견줄 수 있다. ℤ_p 가 pⁿℤ_p 를 평행이동한 집합들의 서로소인 합집합이라는 말은 예시 '3진 거리의 정수를 세 공으로 나누기'와 같은 발상이다."
   - ref: caruso-p-adic-computations
-    loc: "1.1.3 Valuation and norm, p.6–7"
+    loc: "1.1.3 Valuation and norm, p.6–7; 1.1.5 Tree representation, p.8"
     checked: original
-    note: "출처는 p진수체에서 반지름이 양수인 닫힌 공이 열린 공이기도 하고 거꾸로도 그렇다고 적는다. 이것은 p진 거리의 값이 띄엄띄엄 있다는 것에서 나오며, 닫힌 공이 열린집합이라는 (3)과는 다른 말이다."
+    note: "출처는 p진수체에서 반지름이 양수인 닫힌 공이 열린 공이기도 하고 거꾸로도 그렇다고 적는다. 이것은 p진 거리의 값이 띄엄띄엄 있다는 것에서 나오며, 닫힌 공이 열린집합이라는 (3)과는 다른 말이다. 1.1.5절은 p진 정수의 닫힌 공을 interval 이라 부르고, 높이가 h 인 interval 이 법 pʰ 의 동치류마다 하나씩 모두 pʰ 개라고 적는다. 예시 '3진 거리의 정수를 세 공으로 나누기'와 같은 발상이다."
   - ref: chen-napkin
-    loc: "p-adic numbers 장, Problems 절의 문제 'Totally disconnected', tex/calculus/p-adic.tex:679–683"
+    loc: "Bonus: A hint of p-adic numbers 장, Problems 절의 문제 'Totally disconnected', tex/calculus/p-adic.tex:679–683"
     checked: original
     note: "p진 정수의 공간과 p진수체가 완전 비연결임을 보이라는 문제이다. (4)는 아무 초거리 공간에서의 진술이다."
   - ref: mathlib4-p-adic-numbers

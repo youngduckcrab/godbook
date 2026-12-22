@@ -10,17 +10,17 @@ summary: "소수 p 를 정하고, 0 이 아닌 유리수의 p진 절댓값을 �
 requires: [exponent-of-a-prime-in-a-rational-number, exponent-of-a-prime-is-additive, absolute-value-on-a-field, non-archimedean-absolute-value, rational-numbers-field, real-power, prime-number, congruence-modulo-n]
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "13.2 Types of Valuations, Example 13.2.9, p.140; 14.2.1 p-adic Numbers, Definition 14.2.6, 14.2.7, Proposition 14.2.8 과 증명, p.149–150"
+    loc: "13.2 Types of Valuations, Example 13.2.9, p.140; 14.2.1 p-adic Numbers, Definition 14.2.6, 14.2.7, Proposition 14.2.8 과 증명, p.149–150; 18.1 Global Fields, 유리수체의 정규화된 절댓값, p.182"
     checked: original
-    note: "출처의 Example 13.2.9 는 pⁿ · a/b(a, b 는 p 와 서로소)의 값을 p⁻ⁿ 으로 정하고, 이것이 discrete 이고 non-archimedean 이며 정수환이 분모가 p 로 나누어떨어지지 않는 유리수의 환이고 그 극대 아이디얼이 p 로 생성된다고 증명 없이 적는다. (1)과 (4)의 (iii)이 이에 해당한다. 같은 예의 마지막 문장은 ord(pⁿ · a/b) = pⁿ 으로 인쇄되어 있는데, Definition 13.2.3 대로이면 n 이다. Definition 14.2.6 은 소수가 아닌 N 에 대해서도 지수를 정하고 14.2.7 에서 N 진 거리를 정한다. 반례 '6으로 나누어지는 횟수'의 함수는 N = 6 일 때의 이 거리로 잰 0 까지의 거리이다. 정수 93427 과 13427 이 10진 거리로 가깝다는 보기가 Definition 14.2.7 뒤에 있고, 예시 '정수의 2진 거리'는 소수 2 와 다른 수로 같은 것을 본다."
+    note: "출처의 Example 13.2.9 는 pⁿ · a/b(a, b 는 p 와 서로소)의 값을 p⁻ⁿ 으로 정하고, 이것이 discrete 이고 non-archimedean 이며 정수환이 분모가 p 로 나누어떨어지지 않는 유리수의 환이고 그 극대 아이디얼이 p 로 생성된다고 증명 없이 적는다. (1)과 (4)의 (iii)이 이에 해당한다. 같은 예의 마지막 문장은 ord(pⁿ · a/b) = pⁿ 으로 인쇄되어 있는데, Definition 13.2.3 대로이면 n 이다. Definition 14.2.6 은 소수가 아닌 N 에 대해서도 지수를 정하고 14.2.7 에서 N 진 거리를 정한다. 반례 '6으로 나누어지는 횟수'의 함수는 N = 6 일 때의 이 거리로 잰 0 까지의 거리이다. 정수 93427 과 13427 이 10진 거리로 가깝다는 보기가 Definition 14.2.7 뒤에 있고, 예시 '정수의 2진 거리'는 소수 2 와 다른 수로 같은 것을 본다. p.182 는 p진 절댓값을 p 의 −ord_p(x) 제곱으로 다시 적는다."
   - ref: semmes-p-adic-numbers
-    loc: "p.1, p진 절댓값의 정의가 있는 마지막 문단; p.4, 식 (22)"
+    loc: "p.1, p진 절댓값의 정의가 있는 마지막 문단; p.4, 식 (22); p.6, 식 (38)의 앞뒤"
     checked: original
-    note: "출처는 이 항목과 같은 값으로 정의하고 강한 삼각부등식을 만족한다고 적는다. 식 (22)는 p진 거리의 정의이다."
+    note: "출처는 이 항목과 같은 값으로 정의하고 강한 삼각부등식을 만족한다고 적는다. 식 (22)는 p진 거리의 정의이다. 정수의 p진 절댓값이 1 이하라는 (3)의 (i)은 p.6 에 있고, 식 (38)의 집합 {x ∈ ℚ : |x|_p ≤ 1} 은 (4)의 R_p 이다."
   - ref: chen-napkin
-    loc: "p-adic numbers 장, Analytic perspective 절, Definition 소절, tex/calculus/p-adic.tex:327–346; Ultrametric space 소절의 Proposition, 365–374"
+    loc: "Bonus: A hint of p-adic numbers 장, Analytic perspective 절, Definition 소절, tex/calculus/p-adic.tex:327–350; Ultrametric space 소절의 Proposition, 365–374"
     checked: original
-    note: "출처는 p진수에서 지수와 절댓값을 함께 정의한다. 유리수에서도 같은 정의가 된다는 말은 같은 절의 Completeness 소절에 있다. 출처는 0 의 지수를 +∞ 로 두지만 이 항목은 0 의 지수를 두지 않고 |0| 을 따로 정한다."
+    note: "출처는 p진수에서 지수와 절댓값을 함께 정의한다. 유리수에서도 같은 정의가 된다는 말은 같은 절의 Completeness 소절에 있다. 출처는 0 의 지수를 +∞ 로 두지만 이 항목은 0 의 지수를 두지 않고 |0| 을 따로 정한다. 347–350줄은 법 pᵉ 으로 같아 보이는 두 수가 p진 거리로 가깝다는 말이고, (5)가 이에 해당한다."
   - ref: mathlib4-p-adic-numbers
     loc: "NumberTheory/Padics/PadicNorm.lean:92 (padicNorm_p_of_prime), :96 (padicNorm_of_prime_of_ne), :163 (of_int), :191 (nonarchimedean), :226 (dvd_iff_norm_le), :239 (int_eq_one_iff)"
     checked: original

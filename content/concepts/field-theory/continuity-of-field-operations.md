@@ -11,13 +11,13 @@ requires: [absolute-value-on-a-field, field, sequence-in-a-space, convergence-in
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "14.1 Topology, Lemma 14.1.2 와 증명, p.145, Proposition 14.1.4 의 증명의 첫 문장, p.146; 20장 Exercises, 연습문제 2, p.209"
+    loc: "14.1 Topology, Lemma 14.1.2 와 증명, p.145, Proposition 14.1.4 의 증명의 첫 문장, p.146; 14.2 Completeness, Theorem 14.2.3 의 증명, p.147–148; 20장 Exercises, 연습문제 2, p.209"
     checked: original
-    note: "출처의 Lemma 14.1.2 는 절댓값이 정하는 위상에서 합, 곱, 역원이 연속이라고 진술하고, 증명은 곱의 경우의 부등식만 보기로 적는다. 연습문제 2 가 같은 진술이다. 이 항목은 수열의 극한으로 진술하고 역원의 경우를 (3)에서 증명한다. |x| < 1 인 것과 xⁿ 이 0 으로 수렴하는 것이 같다는 것((5))은 Proposition 14.1.4 의 증명이 쓴다."
+    note: "출처의 Lemma 14.1.2 는 절댓값이 정하는 위상에서 합, 곱, 역원이 연속이라고 진술하고, 증명은 곱의 경우의 부등식만 보기로 적는다. 연습문제 2 가 같은 진술이다. 이 항목은 수열의 극한으로 진술하고 역원의 경우를 (3)에서 증명한다. |x| < 1 인 것과 xⁿ 이 0 으로 수렴하는 것이 같다는 것((5))은 Proposition 14.1.4 의 증명이 쓴다. Theorem 14.2.3 의 증명은 체의 연산이 연속이므로 코시 수열의 동치류 위에서 항마다 하는 연산이 정해진다고 적는다. (6)의 (ii), (iii)이 이 대목에 해당한다."
   - ref: semmes-p-adic-numbers
-    loc: "p.4, 식 (23), (24)와 그 사이의 문단"
+    loc: "p.4, 식 (23), (24)와 그 사이의 문단; p.5, 식 (29) 뒤의 문장"
     checked: original
-    note: "출처는 p진 거리를 준 유리수의 수열에서 합과 곱의 극한이 극한의 합과 곱이라고 증명 없이 적는다. 수렴하는 수열이 코시 수열이라는 말도 같은 쪽에 있다. 이 항목의 (2)는 아무 체의 절댓값에서 그것을 증명한다."
+    note: "출처는 p진 거리를 준 유리수의 수열에서 합과 곱의 극한이 극한의 합과 곱이라고 증명 없이 적는다. 수렴하는 수열이 코시 수열이라는 말도 같은 쪽에 있다. p.5 에는 p진수체의 수열에 대한 같은 말이 있다. 이 항목의 (2)는 아무 체의 절댓값에서 그것을 증명한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

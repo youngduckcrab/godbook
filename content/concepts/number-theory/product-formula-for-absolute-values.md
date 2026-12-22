@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처의 정리는 대역체에서 정규화된 절댓값 전체의 곱이 1 이라는 것이고, 이 항목은 유리수체의 경우이다. 출처는 유리수체로 줄인 뒤 곱셈성으로 소수와 −1 에서만 확인한다. 이 항목은 소수의 거듭제곱의 곱으로 x 를 다시 만들어 증명하고, 그 과정에서 (4)를 얻는다. (2)의 유한성은 Lemma 18.1.2 의 증명 첫머리가 유리수체에서 드는 까닭과 같다. Example 18.1.3 은 이차체에서의 계산 예이다."
   - ref: stein-algebraic-number-theory
-    loc: "13.3 Examples of Valuations, Remark 13.3.4, p.143; 18.3, Remark 18.3.9, p.190; 20장 Exercises, 연습문제 24, p.211"
+    loc: "13.3 Examples of Valuations, Remark 13.3.4, p.143; 18.3 The Adele Ring, Remark 18.3.9, p.190; 20장 Exercises, 연습문제 24, p.211"
     checked: original
     note: "p.143 의 Remark 13.3.4 는 유리함수체의 절댓값을 정의할 때 지수에 기약다항식의 차수를 곱하는 까닭으로 곱 공식을 든다. (6)은 유리수체에서 이처럼 지수를 맞추어야 하는 까닭을 진술한 것이다. Remark 18.3.9 는 하르 측도를 쓰는 다른 증명을 말하고, 연습문제 24 는 유한체 위의 유리함수체에서의 곱 공식이다."
   - ref: mathlib4-p-adic-numbers

@@ -12,7 +12,7 @@ sources:
   - ref: stein-algebraic-number-theory
     loc: "14.2절 Completeness, Definition 14.2.1 과 그 뒤의 두 문단, Theorem 14.2.3 (p.147)"
     checked: original
-    note: "출처 Definition 14.2.1 은 거리공간 X 의 completion 을 X 의 코시 수열 전체를, 두 수열의 거리 d(x_n, y_n) 이 0 으로 수렴할 때 동치로 보아 나눈 집합으로 정의하고, 완비라는 것은 보일 수 있다고만 적는다. 이 항목은 그 집합을 만들지 않고, 완비 거리공간과 거리를 보존하는 사상의 쌍을 세 조건으로 정의한다. 출처 Theorem 14.2.3 은 절댓값을 갖는 체 K 를 완비인 체 K_v 에 K_v 가 K 의 폐포가 되도록 넣을 수 있다고 진술하며, 상이 조밀하다는 조건 (iii)은 이 꼴과 같다. 정의 뒤의 문단은 보통 절댓값의 거리로 ℚ 를 완비화한 것이 실수체 ℝ 이라고 적는다. 이것이 (4)이다."
+    note: "출처는 거리공간과 코시 수열을 정한 Definition 14.2.1 뒤의 문단에서 거리공간 X 의 completion 을 X 의 코시 수열 전체를, 두 수열의 거리 d(x_n, y_n) 이 0 으로 수렴할 때 동치로 보아 나눈 집합으로 정의하고, 완비라는 것은 보일 수 있다고만 적는다. 이 항목은 그 집합을 만들지 않고, 완비 거리공간과 거리를 보존하는 사상의 쌍을 세 조건으로 정의한다. 출처 Theorem 14.2.3 은 절댓값을 갖는 체 K 를 완비인 체 K_v 에 K_v 가 K 의 폐포가 되도록 넣을 수 있다고 진술하며, 상이 조밀하다는 조건 (iii)은 이 꼴과 같다. 정의 뒤의 문단은 보통 절댓값의 거리로 ℚ 를 완비화한 것이 실수체 ℝ 이라고 적는다. 이것이 (4)이다."
   - ref: mathlib4-p-adic-numbers
     loc: "UniformSpace.Completion.coe_isometry, Topology/MetricSpace/Completion.lean:160"
     checked: original

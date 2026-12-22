@@ -11,17 +11,17 @@ requires: [p-adic-absolute-value, absolute-value-on-a-field, continuity-of-field
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "p-adic numbers 장, Analytic perspective 절, More fun with geometric series 소절의 Proposition 'Geometric series' 와 증명, tex/calculus/p-adic.tex:430–440; Problems 절의 연습문제, 685–693"
+    loc: "Bonus: A hint of p-adic numbers 장, Analytic perspective 절, More fun with geometric series 소절의 Proposition 'Geometric series' 와 증명, tex/calculus/p-adic.tex:430–440; Problems 절의 연습문제, 685–693"
     checked: original
-    note: "출처의 Proposition 은 p진 정수 x 가 |x| < 1 이면 등비급수가 1/(1−x) 로 수렴한다는 것이다. (2)는 유리수에서의 이 진술이다. 출처의 증명은 1 부터 xⁿ 까지의 합을 (1 − xⁿ)/(1 − x) 로 적는데, 항이 n + 1 개인 이 합의 분자는 1 − xⁿ⁺¹ 이다. 685줄부터의 연습문제는 보통 거리로 0 에, p진 거리로 2021 에 수렴하는 유리수의 수열을 찾으라는 것이고, (4)의 a = 2021, b = 0 인 경우이다. p = 3 일 때의 합 −1/2 이 Constructing 소절의 예(217–233줄)와 442줄에 있다."
+    note: "출처의 Proposition 은 p진 정수 x 가 |x| < 1 이면 등비급수가 1/(1−x) 로 수렴한다는 것이다. (2)는 유리수에서의 이 진술이다. 출처의 증명은 1 부터 xⁿ 까지의 합을 (1 − xⁿ)/(1 − x) 로 적는데, 항이 n + 1 개인 이 합의 분자는 1 − xⁿ⁺¹ 이다. 685줄부터의 연습문제는 보통 거리로 0 에, p진 거리로 2021 에 수렴하는 유리수의 수열을 찾으라는 것이고, (4)의 a = 2021, b = 0 인 경우이다. p = 3 일 때의 합 −1/2 이 Constructing 소절의 예(217–233줄)와 442줄에 있다. 보통 거리로 0 에, 7진으로 3 에 수렴하는 유리수의 수열을 만드는 확인 질문은 685줄부터의 연습문제와 같은 발상이다."
   - ref: stein-algebraic-number-theory
-    loc: "14.3 Weak Approximation, Theorem 14.3.1 의 증명과 Example 14.3.3, p.154–155; 20장 Exercises, 연습문제 6, p.209"
+    loc: "14.3 Weak Approximation, Theorem 14.3.1 의 증명과 Example 14.3.3, p.154–155; 20장 Exercises, 연습문제 6, 9, p.209"
     checked: original
-    note: "출처의 정리는 서로 동치가 아닌 자명하지 않은 절댓값 여럿에 대하여 원하는 원소들에 한꺼번에 가까운 원소가 있다는 것이고, 증명은 cʳ/(1 + cʳ) 이 한 절댓값에서는 1 로, 다른 절댓값에서는 0 으로 가는 것을 쓴다. (3)과 (4)는 유리수체의 보통 절댓값과 p진 절댓값에서 이것을 식으로 적은 것이다. Example 14.3.3 의 bᵣ 은 (4)에서 p = 2, a = 8, b = −1 로 둔 수열과 같다. 그 예의 b₆ 은 −56/55 로 인쇄되어 있고, 식대로 계산하면 −56/65 이다. 연습문제 6 은 7진, 11진, 보통 절댓값 셋에 대한 같은 종류의 문제이다."
+    note: "출처의 정리는 서로 동치가 아닌 자명하지 않은 절댓값 여럿에 대하여 원하는 원소들에 한꺼번에 가까운 원소가 있다는 것이고, 증명은 cʳ/(1 + cʳ) 이 한 절댓값에서는 1 로, 다른 절댓값에서는 0 으로 가는 것을 쓴다. (3)과 (4)는 유리수체의 보통 절댓값과 p진 절댓값에서 이것을 식으로 적은 것이다. Example 14.3.3 의 bᵣ 은 (4)에서 p = 2, a = 8, b = −1 로 둔 수열과 같다. 그 예의 b₆ 은 −56/55 로 인쇄되어 있고, 식대로 계산하면 −56/65 이다. 연습문제 6 은 7진, 11진, 보통 절댓값 셋에 대한 같은 종류의 문제이다. 연습문제 9 는 부호를 번갈아 붙인 계승의 급수가 N진수의 공간에서 수렴함을 보이라는 것이고, 예시 '계승의 수열'과 같은 대상을 다룬다."
   - ref: semmes-p-adic-numbers
-    loc: "p.4, 식 (23); p.5, 식 (35), (36)"
+    loc: "p.4, 식 (23); p.5, 식 (35)–(37); p.6, 식 (38) 앞의 두 문단"
     checked: original
-    note: "식 (23)은 유리수의 수열의 p진 수렴의 정의이고, 식 (35), (36)은 p진수에서 등비합의 등식이다. 이 항목의 (2)의 증명도 같은 등식을 쓴다."
+    note: "식 (23)은 유리수의 수열의 p진 수렴의 정의이고, 식 (35), (36)은 p진수에서 등비합의 등식이다. 이 항목의 (2)의 증명도 같은 등식을 쓴다. 식 (37)은 |x|_p < 1 일 때의 등비급수의 합이고 (2)와 같은 진술이다. p.6 은 정수 w 에 대하여 1/(1 − pw) 가 정수의 수열의 p진 극한이라고 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
