@@ -11,9 +11,9 @@ requires: [cube-in-rn, cross-product, surface-integral-of-a-function, flux-throu
 proof: full
 sources:
   - ref: guichard-calculus-online
-    loc: "16.7 Surface Integrals, Example 16.7.1 과 유량을 설명하는 문단; 16.8 Stokes's Theorem, Examples 16.8.4, 16.8.5"
+    loc: "16.7 Surface Integrals, Example 16.7.1 과 유량을 설명하는 문단, Exercise 16.7.1; 16.8 Stokes's Theorem, Examples 16.8.4, 16.8.5, Exercises 16.8.2, 16.8.3"
     checked: original
-    note: "Example 16.7.1 은 밀도가 z 인 단위 반구면의 질량과 무게중심을 구한다. 그 질량이 r = 1 일 때 (3)의 첫 적분과 같은 수이다. Example 16.8.5 는 반지름 1 인 원기둥과 평면 y + z = 2 가 만나는 타원에서 ⟨−y², x, z²⟩ 의 선적분을 양쪽으로 계산하고, (2)는 평면과 벡터장과 반지름을 바꾸어 같은 방법을 쓴다. Example 16.8.4 는 반구를 원판으로 바꾸어 컬의 유량을 구한다. 유량을 설명하는 문단은 뫼비우스 띠에서는 법벡터를 어떻게 고르더라도 아주 가까이에서 반대 방향을 향하는 것이 생긴다고 적으며, (4)의 (i)은 식으로 정한 띠에서 그 까닭을 한 점의 두 외적으로 보인다."
+    note: "Example 16.7.1 은 밀도가 z 인 단위 반구면의 질량과 무게중심을 구한다. 그 질량이 r = 1 일 때 (3)의 첫 적분과 같은 수이다. Example 16.8.5 는 반지름 1 인 원기둥과 평면 y + z = 2 가 만나는 타원에서 ⟨−y², x, z²⟩ 의 선적분을 양쪽으로 계산하고, (2)는 평면과 벡터장과 반지름을 바꾸어 같은 방법을 쓴다. Example 16.8.4 는 반구를 원판으로 바꾸어 컬의 유량을 구한다. 유량을 설명하는 문단은 뫼비우스 띠에서는 법벡터를 어떻게 고르더라도 아주 가까이에서 반대 방향을 향하는 것이 생긴다고 적으며, (4)의 (i)은 식으로 정한 띠에서 그 까닭을 한 점의 두 외적으로 보인다. Exercise 16.7.1 은 밀도가 x² + y² 인 같은 반구면의 무게중심을 구하게 한다((3)은 밀도가 일정한 경우이다). Exercise 16.8.2 는 원을 테두리로 갖는 포물면 조각을 지나는 컬의 유량을 묻고, Exercise 16.8.3 은 원기둥 안에 든 비스듬한 평면 조각의 경계를 도는 선적분을 물으므로 각각 (1), (2)와 같은 방법을 쓰는 문제이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

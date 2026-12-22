@@ -11,15 +11,15 @@ requires: [euclidean-metric-on-rn, cube-in-rn, integral-of-a-form-over-a-cube, b
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, 연습문제 Green's theorem, tex/diffgeo/stokes.tex:850–860; Back to Earth 절, tex/diffgeo/stokes.tex:825–826"
+    loc: "Integrating differential forms 장, Boundaries 절의 예 Boundary of a unit disk, tex/diffgeo/stokes.tex:389–426; Back to Earth: A comparison to what you learned in vector calculus 절, tex/diffgeo/stokes.tex:821–822; 연습문제 Green's theorem, tex/diffgeo/stokes.tex:849–858; 연습문제, tex/diffgeo/stokes.tex:899–909"
     checked: original
-    note: "평면의 2-cell c 와 매끄러운 두 함수에서 (1)의 첫 등식을 보이게 하고, 1-형식에 스토크스 정리를 바로 쓰라는 힌트를 준다. (1)의 증명이 그 풀이이다."
+    note: "평면의 2-cell c 와 매끄러운 두 함수에서 (1)의 첫 등식을 보이게 하고, 1-형식에 스토크스 정리를 바로 쓰라는 힌트를 준다. (1)의 증명이 그 풀이이다. 389–426 은 극좌표로 매개한 단위 원판의 네 변에서 두 변이 지워지고 하나가 상수 함수임을 그림으로 보이며, (3)에서 원 하나만 남는 까닭과 같다. 899–909 의 연습문제는 중심이 같은 두 원에서 완전 1-형식의 적분이 같음을 원환으로 보이게 한다. 예시 '원점이 빠진 원환'은 완전 형식이 아닌 닫힌 형식에서 같은 원환을 쓴다."
   - ref: sadun-differential-forms
-    loc: "2. Stokes' Theorem, 2절 뒤의 Exercise 4 (p.16)"
+    loc: "2. Stokes' Theorem, 2절 뒤의 Exercise 4, Exercise 7 (p.16)"
     checked: original
-    note: "평면의 유계 영역에서 스토크스 정리를 적고 고전적인 그린 정리와 견주어 보게 한다. (2)와 (5)가 입방체로 매개된 집합에서 그 비교를 한 것이다."
+    note: "평면의 유계 영역에서 스토크스 정리를 적고 고전적인 그린 정리와 견주어 보게 한다. (2)와 (5)가 입방체로 매개된 집합에서 그 비교를 한 것이다. Exercise 7 은 예시 '원점이 빠진 원환'의 P, Q 로 된 1-형식이 닫힌 형식이지만 어떤 함수의 외미분도 아님을 보이게 한다."
   - ref: hulak-stokes-singular-cubes
-    loc: "2.4절, Theorem 2.8 뒤의 문단 (p.7–8)"
+    loc: "2.4절 The Main Theorem, Theorem 2.8 (p.7) 뒤의 문단 (p.8)"
     checked: original
     note: "반지름이 1과 2인 원환을 극좌표로 매개한 2-입방체와 1-형식 (x dy − y dx)/2 에서 정리의 양쪽이 3π 임을 계산하고, 각이 0 인 변과 1 인 변이 주기성 때문에 지워진다고 적는다. (4)는 아무 원환과 아무 P, Q 에서 같은 두 변이 지워지는 것을 쓴다."
 status: reviewed

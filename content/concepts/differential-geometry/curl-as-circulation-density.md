@@ -11,9 +11,9 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: guichard-calculus-online
-    loc: "16.5 Divergence and Curl, 첫머리의 설명; 16.8 Stokes's Theorem, Theorem 16.8.1"
+    loc: "16.5 Divergence and Curl, 첫머리의 설명, 식 (16.5.1)과 그 뒤의 문단, Exercise 16.5.5; 16.8 Stokes's Theorem, Theorem 16.8.1"
     checked: original
-    note: "출처는 16.5절에서 컬이 한 점 둘레로 유체가 도는 경향을 잰다고 말로 설명한다. (2)와 (3)은 그 말을 작은 원의 선적분에 대한 부등식으로 적은 것이고, 증명은 16.8절의 정리를 원판에 쓴다."
+    note: "출처는 16.5절에서 컬이 한 점 둘레로 유체가 도는 경향을 잰다고 말로 설명한다. (2)와 (3)은 그 말을 작은 원의 선적분에 대한 부등식으로 적은 것이고, 증명은 16.8절의 정리를 원판에 쓴다. 첫머리는 컬의 크기가 도는 세기를, 방향이 도는 축을 나타낸다고도 적으며, 예시 '한 축을 도는 강체의 속도'가 그 말을 식으로 확인한다. Exercise 16.5.5 는 벡터장 ⟨y, −x⟩ 를 단위원을 따라 선적분하게 하는데, 같은 예시에서 a = −e₃ 인 경우이다. 식 (16.5.1) 뒤의 문단은 영역의 점마다의 작은 회전을 더한 것이 경계를 도는 회전과 같다고 말로 적으며, (1)의 등식을 평면에서 읽은 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

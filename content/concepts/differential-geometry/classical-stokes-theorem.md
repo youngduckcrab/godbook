@@ -11,15 +11,15 @@ requires: [euclidean-metric-on-rn, cube-in-rn, chain-of-cubes, boundary-of-a-cub
 proof: full
 sources:
   - ref: guichard-calculus-online
-    loc: "16.8 Stokes's Theorem, Theorem 16.8.1 과 그 증명, Examples 16.8.2–16.8.5, Example 16.8.3 뒤의 문단, Exercises 16.8.1–16.8.7"
+    loc: "16.8 Stokes's Theorem, Theorem 16.8.1 과 그 증명, Examples 16.8.2–16.8.5, Example 16.8.3 뒤의 문단, Exercises 16.8.1–16.8.7; 16.9 The Divergence Theorem, Exercise 16.9.10"
     checked: original
-    note: "방향을 줄 수 있는 곡면에서 법벡터에 대해 반시계 방향으로 도는 경계를 써서 정리를 진술하고, 곡면이 그래프인 경우를 그린 정리로 증명한다. 이 항목은 입방체와 그 경계 사슬로 진술하고 스토크스 정리의 특별한 경우로 증명한다. Example 16.8.3 뒤의 문단은 경계가 같은 두 곡면에서 컬의 유량이 같다는 (4)와 같은 결론을 적고, Example 16.8.4 가 그것을 반구와 원판에 쓴다. Exercise 16.8.1 은 평면의 조각과 포물면의 조각이 같은 곡선을 테두리로 갖는 경우를 다룬다. Exercises 16.8.6, 16.8.7 은 컬이 0 인 두 벡터장에서 경계 위의 선적분이 0 임을 보이게 하며, (5)를 쓰는 문제이다."
+    note: "방향을 줄 수 있는 곡면에서 법벡터에 대해 반시계 방향으로 도는 경계를 써서 정리를 진술하고, 곡면이 그래프인 경우를 그린 정리로 증명한다. 이 항목은 입방체와 그 경계 사슬로 진술하고 스토크스 정리의 특별한 경우로 증명한다. Example 16.8.3 뒤의 문단은 경계가 같은 두 곡면에서 컬의 유량이 같다는 (4)와 같은 결론을 적고, Example 16.8.4 가 그것을 반구와 원판에 쓴다. Exercise 16.8.1 은 평면의 조각과 포물면의 조각이 같은 곡선을 테두리로 갖는 경우를 다룬다. Exercises 16.8.6, 16.8.7 은 컬이 0 인 두 벡터장에서 경계 위의 선적분이 0 임을 보이게 하며, (5)를 쓰는 문제이다. Exercise 16.9.10 은 닫힌 곡면을 지나는 컬의 유량이 0 임을 보이게 하며 (3)과 같은 결론이다. 예시 '같은 원을 테두리로 갖는 반구와 원판'은 Example 16.8.4 와 같은 방법을 다른 벡터장에 쓴다."
   - ref: sadun-differential-forms
-    loc: "2. Stokes' Theorem, 2절 뒤의 Exercise 5 (p.16)"
+    loc: "2. Stokes' Theorem, 2절 뒤의 Exercise 5, Exercise 6, Exercise 7 (p.16)"
     checked: original
-    note: "경계가 있고 방향이 있는 곡면과 벡터장에 짝지은 1-형식에 스토크스 정리를 써서 고전적 스토크스 정리를 얻게 한다. (1)과 (2)의 증명이 그 길이다."
+    note: "Exercise 5 는 경계가 있고 방향이 있는 곡면과 벡터장에 짝지은 1-형식에 스토크스 정리를 써서 고전적 스토크스 정리를 얻게 한다. (1)과 (2)의 증명이 그 길이다. Exercise 6 은 위쪽 반구에서의 2-형식의 적분을 다른 곡면으로 바꾸어 구하라는 힌트를 주는데, 두 곡면이 3차원 다양체의 경계를 이룬다는 것을 쓰므로 (4)와는 다른 길이다. 반례 '축을 도는 벡터장과 축에 막힌 곡면'의 일 형식은 Exercise 7 의 1-형식과 같은 식이다."
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, Back to Earth 절의 Stokes' theorem 문단, tex/diffgeo/stokes.tex:813–833"
+    loc: "Integrating differential forms 장, Back to Earth: A comparison to what you learned in vector calculus 절의 Stokes' theorem 문단, tex/diffgeo/stokes.tex:811–830"
     checked: original
     note: "선적분에서 유량으로 가는 경우의 스토크스 정리를 곡면을 지나는 유량이 그 경계에서의 일과 같다는 말로 적는다. (1)의 말로 쓴 꼴이다."
 status: reviewed

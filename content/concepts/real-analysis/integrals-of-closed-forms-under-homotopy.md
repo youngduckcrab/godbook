@@ -13,7 +13,7 @@ sources:
   - ref: sadun-differential-forms
     loc: "2. Stokes' Theorem, 2절 뒤의 Exercise 9, Exercise 10 (p.16); 5. de Rham Cohomology, 3절 Integration over a fiber and the Poincare Lemma, Theorem 3.3 (p.37)"
     checked: original
-    note: "Exercise 9 는 경계가 없는 콤팩트이고 방향이 있는 n차원 다양체 X 에서 Y 로 가는 호모토픽한 두 사상으로 Y 의 닫힌 n-형식을 당겨 적분한 값이 같음을 보이게 하고, Theorem 3.3 은 호모토픽한 두 사상이 코호몰로지에 같은 사상을 준다고 진술한다. 이 항목은 다양체를 쓰지 않고, 가장자리가 있는 입방체에서 옆면의 적분을 남긴 등식 (2)로 진술한다. 경계가 없다는 가정의 자리에 (3)의 옆면에 대한 조건이 온다. Exercise 10 은 원에서 원점을 뺀 평면으로 가는 사상으로 각 형식을 당겨 적분하면 2π 에 감는 수를 곱한 값이 됨을 보이게 하며, 예 '타원을 원으로 변형해 적분 하나를 계산하기'는 한 바퀴 도는 타원의 경우이다."
+    note: "Exercise 9 는 경계가 없는 콤팩트이고 방향이 있는 n차원 다양체 X 에서 Y 로 가는 호모토픽한 두 사상으로 Y 의 닫힌 n-형식을 당겨 적분한 값이 같음을 보이게 하고, Theorem 3.3 은 호모토픽한 두 사상이 코호몰로지에 같은 사상을 준다고 진술한다. 이 항목은 다양체를 쓰지 않고, 가장자리가 있는 입방체에서 옆면의 적분을 남긴 등식 (2)로 진술한다. 경계가 없다는 가정의 자리에 (3)의 옆면에 대한 조건이 온다. Exercise 10 은 원에서 원점을 뺀 평면으로 가는 사상으로 각 형식을 당겨 적분하면 2π 에 감는 수를 곱한 값이 됨을 보이게 하며, 예시 '타원을 원으로 변형해 적분 하나를 계산하기'는 한 바퀴 도는 타원의 경우이다. 반례 '원점을 지나가는 변형'의 두 곡선은 감는 수가 1 과 0 인 경우이고, 확인 질문 '(3)의 (i)에서 가장자리만 고정하고 안쪽은 마음대로 움직여도 되는가?'도 같은 1-형식을 쓴다."
   - ref: chen-napkin
     loc: "Integrating differential forms 장, 연습문제, tex/diffgeo/stokes.tex:899–909"
     checked: original

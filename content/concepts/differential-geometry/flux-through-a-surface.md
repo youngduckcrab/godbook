@@ -11,15 +11,15 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: guichard-calculus-online
-    loc: "16.7 Surface Integrals, 유량을 설명하는 문단과 그 뒤의 식, Example 16.7.2, Exercises 16.7.5–16.7.11"
+    loc: "16.7 Surface Integrals, 유량을 설명하는 문단과 그 뒤의 식, Example 16.7.2, Exercises 16.7.5–16.7.12; 16.9 The Divergence Theorem, Example 16.9.3, Exercises 16.9.11, 16.9.12"
     checked: original
-    note: "유량을 F·N 의 면적분으로 설명하고, 매개 곡면에서 (r_u × r_v)/|r_u × r_v| 를 N 으로 쓰면 F·(r_u × r_v) 의 이중적분이 된다는 식을 적는다. (1)과 (2)의 (i)이 그 식이다. 원하는 방향이 되도록 r_v × r_u 를 써야 할 수도 있다는 말은 (4)의 좌표 맞바꾸기에 해당한다. Example 16.7.2 는 원뿔을 아래쪽으로 지나는 유량을 구하고, Exercises 16.7.5–16.7.10 은 그래프 곡면을 위쪽으로 지나는 유량을 구하게 하므로 (5)를 쓰는 문제이다. Exercise 16.7.11 은 반지름 2 인 원기둥 옆면의 절반을 지나는 유량을 묻는다."
+    note: "유량을 F·N 의 면적분으로 설명하고, 매개 곡면에서 (r_u × r_v)/|r_u × r_v| 를 N 으로 쓰면 F·(r_u × r_v) 의 이중적분이 된다는 식을 적는다. (1)과 (2)의 (i)이 그 식이다. 원하는 방향이 되도록 r_v × r_u 를 써야 할 수도 있다는 말은 (4)의 좌표 맞바꾸기에 해당한다. Example 16.7.2 는 원뿔을 아래쪽으로 지나는 유량을 구하고, Exercises 16.7.5–16.7.10 은 그래프 곡면을 위쪽으로 지나는 유량을 구하게 하므로 (5)를 쓰는 문제이다. Exercise 16.7.11 은 반지름 2 인 원기둥 옆면의 절반을 지나는 유량을 묻는다. Example 16.9.3 은 원기둥의 옆면과 위아래 원판을 지나는 유량을 따로 구하며 (6)의 (iii), (iv)와 같은 곡면을 쓴다. Exercise 16.9.11 은 상수 벡터장이 닫힌 곡면을 지나는 유량이 0 임을 보이게 하고, 반례 '구면을 지나는 유량이 0 인 상수 벡터장'은 구면의 경우이다. Exercise 16.9.12 는 부피가 ⟨x, y, z⟩ 의 유량의 1/3 임을 보이게 하고 Exercise 16.7.12 는 같은 벡터장이 정육면체를 지나는 유량을 쓰는 문제이며, 예시 '점의 위치를 값으로 갖는 벡터장'은 구면과 원환면에서 그 유량을 계산한다."
   - ref: sadun-differential-forms
-    loc: "2. Stokes' Theorem, 2절 뒤의 Exercise 2 (p.16); 4장 3절 Exercise 3 (p.31)"
+    loc: "1. Forms on ℝⁿ, 6절 Integration on oriented manifolds, Exercise 11 (p.11); 2. Stokes' Theorem, 2절 뒤의 Exercise 2 (p.16); 4장 3절 Exercise 3 (p.31)"
     checked: original
-    note: "앞의 것은 벡터장에 짝지은 2-형식을 곡면에서 적분한 것이 그 곡면을 지나는 유량임을 보이게 하고, 뒤의 것은 부피 형식에 벡터장을 끼워 넣은 형식이 같은 역할을 함을 평행사변형의 어림으로 보이게 한다. 이 항목은 형식의 적분을 유량의 정의로 삼고 (1)과 (2)로 그 식과 잇는다."
+    note: "Exercise 2 는 벡터장에 짝지은 2-형식을 곡면에서 적분한 것이 그 곡면을 지나는 유량임을 보이게 하고, Exercise 3 은 부피 형식에 벡터장을 끼워 넣은 형식이 같은 역할을 함을 평행사변형의 어림으로 보이게 한다. 이 항목은 형식의 적분을 유량의 정의로 삼고 (1)과 (2)로 그 식과 잇는다. 1장의 Exercise 11 은 단위구면에서 x dy∧dz + y dz∧dx + z dx∧dy 를 당겨서 적분하게 하며, 예시 '점의 위치를 값으로 갖는 벡터장'의 구면에서 r = 1 인 경우이다."
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, Back to Earth 절의 1-forms and 2-forms 문단, tex/diffgeo/stokes.tex:672–741"
+    loc: "Integrating differential forms 장, Back to Earth: A comparison to what you learned in vector calculus 절의 1-forms and 2-forms 문단, tex/diffgeo/stokes.tex:672–741"
     checked: original
     note: "유량을 F(r(u,v))·(r_u × r_v) 의 이중적분으로 적고, 그것이 F₁ dx₂∧dx₃ + F₂ dx₃∧dx₁ + F₃ dx₁∧dx₂ 를 당긴 것의 적분임을 설명한다. (1)과 같은 식이다."
 status: reviewed

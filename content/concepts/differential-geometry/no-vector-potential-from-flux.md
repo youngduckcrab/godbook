@@ -11,9 +11,9 @@ requires: [norm-in-inner-product-space, euclidean-metric-on-rn, chain-of-cubes, 
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "2. Stokes' Theorem, 2절 뒤의 Exercise 8 (p.16)"
+    loc: "2. Stokes' Theorem, 2절 뒤의 Exercise 8 (p.16); 5. de Rham Cohomology, 3절 Integration over a fiber and the Poincare Lemma, Exercise 3, Exercise 4 (p.37)"
     checked: original
-    note: "원점을 뺀 공간에서 (x dy∧dz − y dx∧dz + z dx∧dy)/(x² + y² + z²)^{3/2} 이 닫힌 형식이지만 완전 형식이 아님을 보이게 한다. (3)의 유량 형식이 이 형식이고, (i)–(iii)이 그 풀이이다."
+    note: "Exercise 8 은 원점을 뺀 공간에서 (x dy∧dz − y dx∧dz + z dx∧dy)/(x² + y² + z²)^{3/2} 이 닫힌 형식이지만 완전 형식이 아님을 보이게 한다. (3)의 유량 형식이 이 형식이고, (i)–(iii)이 그 풀이이다. 5장의 Exercise 3 은 ℝ³ 전체에서는 발산이 0 인 것과 컬로 쓸 수 있는 것이 동치임을 보이게 하고, Exercise 4 는 3차원 원환면에서 발산이 0 이지만 컬이 아닌 벡터장을 만들게 한다. (3)은 원점을 뺀 공간에서 그 동치가 깨지는 경우이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

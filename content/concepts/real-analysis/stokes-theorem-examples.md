@@ -11,13 +11,13 @@ requires: [cube-in-rn, integral-of-a-form-over-a-cube, chain-of-cubes, boundary-
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, Boundaries 절의 두 예, tex/diffgeo/stokes.tex:344–426"
+    loc: "Integrating differential forms 장, Boundaries 절의 두 예, tex/diffgeo/stokes.tex:343–426"
     checked: original
     note: "평면의 2-cell 의 네 변에 붙는 부호와, 극좌표로 매개한 단위 원판에서 두 변이 적분할 때 지워지고 하나가 상수 함수로 퇴화한다는 것을 그림으로 설명한다. (1)은 반지름이 각에 따라 바뀌는 경우이고, (4)는 맞붙은 두 변이 지워지지 않는 경우이다."
   - ref: hulak-stokes-singular-cubes
-    loc: "2.4절, Theorem 2.8 뒤의 문단 (p.7–8)"
+    loc: "2.4절 The Main Theorem, Theorem 2.8 (p.7) 뒤의 문단 (p.8)"
     checked: original
-    note: "원환을 극좌표로 매개하고 1-형식 (x dy − y dx)/2 로 양쪽을 계산해 넓이 3π 를 얻는다. (1)은 같은 1-형식을 쓴다."
+    note: "원환을 극좌표로 매개하고 1-형식 (x dy − y dx)/2 로 양쪽을 계산해 넓이 3π 를 얻는다. (1)은 같은 1-형식을 쓴다. 각이 0 인 변과 1 인 변이 주기성 때문에 지워진다고 적는데, 반례 '지워지는 변과 지워지지 않는 변'의 비틀지 않은 띠에서 지워지는 두 변이 이와 같다."
   - ref: guichard-calculus-online
     loc: "16.7 Surface Integrals, 유량을 설명하는 문단과 Figure 16.7.1"
     checked: original
