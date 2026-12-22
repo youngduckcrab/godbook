@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Anna Maria Bigatti, Alessio Caminata, Tor Kristian Ellingsen, Evelina Lanteri, Andrea Sanguineti, Irene Villa]
+title: "Solving Polynomial Systems with Gröbner Bases: An Introduction to F4 and FGLM"
+edition: arXiv:2509.03346
+year: 2025
+url: https://arxiv.org/abs/2509.03346
+arxiv: "2509.03346"
+access: open
+license: CC BY-NC-SA 4.0 (arXiv 초록 쪽의 표시)
+note: "그뢰브너 기저를 계산하는 F4 와 FGLM 알고리즘을 소개하는 글이고, 1절이 단항식 순서(출처의 말로 'term order'), 선두항, 그뢰브너 기저, 나눗셈, S-다항식을 복습한다. PDF(55쪽, sha256 348503dd84fe74fb270b15e39f1a94b7d772bb887174a65c0835fbfaebda521a)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다. 출처는 계수를 뺀 것을 'leading term', 계수를 붙인 것을 'leading monomial' 이라 한다(Definition 1.7). 다른 출처와 두 말의 뜻이 서로 바뀌어 있다."

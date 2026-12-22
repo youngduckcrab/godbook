@@ -1,0 +1,10 @@
+type: paper
+authors: [Junyu Guo, Hao Shen, Junqi Liu, Lihong Zhi]
+title: "Formalizing Gröbner Basis Theory in Lean"
+edition: arXiv:2602.12772v1
+year: 2026
+url: https://arxiv.org/abs/2602.12772
+arxiv: "2602.12772"
+access: open
+license: CC BY 4.0 (arXiv 초록 쪽의 표시)
+note: "그뢰브너 기저 이론을 증명 보조기 Lean 4 로 형식화한 것을 설명하는 논문이다. 2절이 단항식 순서와 선두항, 나눗셈, 그뢰브너 기저의 정의를 말로 정리한다. PDF(16쪽, sha256 84e02b1258d1e6ce695c4fe467f15d85ab500abe0c8b1b6c2ba1c093645355d4)를 기준으로 삼고, 쪽수는 PDF 쪽 번호이다."
