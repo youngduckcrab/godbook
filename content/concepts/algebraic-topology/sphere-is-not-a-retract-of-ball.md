@@ -11,17 +11,17 @@ summary: 단위구면의 항등함수는 상수함수와 호모토픽하지 않�
 requires: [unit-sphere-in-rn, homology-of-spheres, cross-polytope-complex, homotopy-of-maps, homotopy-is-an-equivalence-relation, contractible-space, retraction, composition-of-continuous-maps, subspace-topology, subspace-and-continuity, adding-or-removing-an-element, open-ball, convex-set, connected-space, continuous-image-of-connected, continuity-of-maps-into-rn, euclidean-metric-on-rn, max-metric-and-product-topology, maps-into-a-product, plane-and-complex-plane, unit-circle-parametrization, complex-plane-as-metric-space, circle-not-retract-of-disk, homeomorphism, homotopy-invariance-of-homology, functoriality-for-continuous-maps, induced-homomorphism-of-a-continuous-map, norm-in-inner-product-space]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.7 소절 Application: Maps of Spheres and Fixed Point Theorems, and Euler Number, Theorem 4.1.29 의 2 와 그 증명, Theorem 4.1.30 과 그 증명, p.68"
+    loc: "4.1.7 소절 Application: Maps of Spheres and Fixed Point Theorems, and Euler Number, Theorem 4.1.29 의 2 와 그 증명, Theorem 4.1.30 과 그 증명, p.68; 소절 첫머리의 두 문단, p.67–68"
     checked: original
-    note: "(3)의 근거이다. 출처는 수축사상 r : B^{n+1} → S^n 이 없다고 진술하고, r 은 항등함수의 연장인데 공으로 연장되는 함수의 사상도는 0 이고 항등함수의 사상도는 1 이라는 것으로 증명한다. 공으로 연장되는 함수의 사상도가 0 이라는 것은 포함함수와의 합성이 호몰로지에서 공의 호몰로지를 지난다는 것으로 보인다. 이 항목은 사상도 대신 호모토피로 말한다. (2)는 연장에서 상수함수로의 호모토피를 식으로 적은 것이고, (1)은 구면이 축약가능하지 않다는 것이다. 출처의 n 은 (3)의 n − 1 이다."
+    note: "(3)의 근거이다. 출처는 수축사상 r : B^{n+1} → S^n 이 없다고 진술하고, r 은 항등함수의 연장인데 공으로 연장되는 함수의 사상도는 0 이고 항등함수의 사상도는 1 이라는 것으로 증명한다. 공으로 연장되는 함수의 사상도가 0 이라는 것은 포함함수와의 합성이 호몰로지에서 공의 호몰로지를 지난다는 것으로 보인다. 이 항목은 사상도 대신 호모토피로 말한다. (2)는 연장에서 상수함수로의 호모토피를 식으로 적은 것이고, (1)은 구면이 축약가능하지 않다는 것이다. 출처의 n 은 (3)의 n − 1 이다. 소절 첫머리는 (2)의 반대쪽, 곧 단체의 둘레에서 정한 함수가 상수함수와 호모토픽하면 단체의 안쪽으로 연장된다는 것을 증명 없이 적는다."
   - ref: ivanov-alexander-sperner
     loc: "5. Brouwer's fixed-point theorem 절, The no-retraction theorem 과 그 증명, p.21"
     checked: original
     note: "출처는 (3)에 해당하는 것을 단체 δ 와 그 둘레 bd δ 에 대하여 진술하고, 단체 근사와 알렉산더의 보조정리로 증명한다."
   - ref: bjorner-brouwer
-    loc: "1.2절, Theorem 1.4 의 증명, p.8"
+    loc: "1.2절, Theorem 1.4 의 증명, p.8; 2.2절, Lemma 2.3 과 그 증명, p.18–19; 2장 연습문제 3, p.22"
     checked: original
-    note: "(2)의 식과 같다. 출처는 연속함수 f : B^d → S^{d−1} 의 구면으로의 제한이 영호모토픽임을 h(x; t) := f((1 − t)x) 로 보인다. 같은 증명은 반대로 영호모토픽인 함수 S^{d−1} → S^{d−1} 을 공으로 연장하는 식도 적는다. 확인 질문 '구면의 점을 제자리에 두는 연속함수 $C(0, 1) \\to C(0, 1)$은 전사인가?' 는 2장 연습문제 3(p.22), 곧 공의 경계를 경계 전체로 보내는 연속함수가 전사가 아닐 수 있음을 보이라는 문제와 관계있다."
+    note: "(2)의 식과 같다. 출처는 연속함수 f : B^d → S^{d−1} 의 구면으로의 제한이 영호모토픽임을 h(x; t) := f((1 − t)x) 로 보인다. 같은 증명은 반대로 영호모토픽인 함수 S^{d−1} → S^{d−1} 을 공으로 연장하는 식도 적는다. 확인 질문 '구면의 점을 제자리에 두는 연속함수 $C(0, 1) \\to C(0, 1)$은 전사인가?' 는 2장 연습문제 3(p.22), 곧 공의 경계를 경계 전체로 보내는 연속함수가 전사가 아닐 수 있음을 보이라는 문제와 관계있다. Lemma 2.3 은 볼록 다면체에서 면마다 자기 자신 안으로 보내는 연속함수가 전사라는 것이고, 값이 아닌 점에서 뻗는 반직선으로 경계로 가는 함수를 만들어 브라우어 고정점 정리로 증명한다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

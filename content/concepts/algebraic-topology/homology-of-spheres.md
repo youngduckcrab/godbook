@@ -11,9 +11,9 @@ summary: 실현이 n차원 단위구면과 호모토피 동치인 단체 복합�
 requires: [abstract-simplicial-complex, simplicial-complex-examples, simplicial-homology, augmentation-and-reduced-homology, module, module-homomorphism, boundary-map, homeomorphism, homotopy-equivalence, contractible-space, unit-sphere-in-rn, cross-polytope-complex, topological-invariance-of-homology, homology-of-simplex-and-its-boundary, euler-characteristic-of-a-complex, euler-poincare-formula, field, dimension-over-a-field, linear-maps-over-a-field, geometric-realization, realization-of-barycentric-subdivision, realization-is-compact-hausdorff, continuous-image-of-compact, metric-space-is-hausdorff, continuity-of-maps-into-rn, subspace-and-continuity, composition-of-continuous-maps, maximum-of-finite-set, sum-over-a-finite-set, norm-in-inner-product-space, standard-basis]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.2 소절 Homology Groups, Theorem 4.1.5, p.57"
+    loc: "4.1.2 소절 Homology Groups, Theorem 4.1.5 와 그 앞 문단, p.57; 4.1.7 소절, Theorem 4.1.36 뒤 문단, p.69"
     checked: original
-    note: "(2)의 (i)의 근거이다. 출처는 p ≥ 1, p ≠ n 이면 H_p(S^n) = 0 이고 n ≥ 1 이면 H_n(S^n) ≅ Z 라고 적고, 바로 앞 문장에서 증명은 참고문헌 [111]이나 교과서를 보라고 한다. 이 항목은 구면을 실현으로 갖는 복합체에 대해, 가환환 R 계수로 진술하고 증명한다."
+    note: "(2)의 (i)의 근거이다. 출처는 p ≥ 1, p ≠ n 이면 H_p(S^n) = 0 이고 n ≥ 1 이면 H_n(S^n) ≅ Z 라고 적고, 바로 앞 문단에서 증명은 참고문헌 [111]이나 교과서를 보라고 한다. 이 항목은 구면을 실현으로 갖는 복합체에 대해, 가환환 R 계수로 진술하고 증명한다. p.69 는 S^2 에서 β₀ = β₂ = 1, β₁ = 0 이라 오일러 지표가 2 라고 적는다. (3)에서 n = 2 인 경우이다."
   - ref: postol-algebraic-topology-for-data-scientists
     loc: "4.1.1 소절 Simplicial Complexes, Definition 4.1.4 앞 문단, p.53"
     checked: original

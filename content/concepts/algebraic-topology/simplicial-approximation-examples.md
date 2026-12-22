@@ -11,9 +11,9 @@ summary: 세분하지 않으면 단체 근사가 없지만 한 번 세분하면 
 requires: [subset, function, function-composition, inverse-function, real-number-arithmetic, continuous-map, homeomorphism, abstract-simplicial-complex, simplicial-complex-examples, simplicial-map, geometric-realization, realization-of-a-simplicial-map, contiguous-simplicial-maps, code-of-a-finite-set-of-integers, barycentric-subdivision, barycentric-subdivision-examples, realization-of-barycentric-subdivision, iterated-barycentric-subdivision, open-star-of-a-vertex, last-vertex-map, simplicial-approximation, simplicial-approximations-are-contiguous, simplicial-approximation-theorem]
 sources:
   - ref: blumberg-mandell-quantitative-homotopy
-    loc: "4절 Review of Simplicial Approximation, Theorem 4.4 의 앞 문장, p.6; Example 4.6, p.7"
+    loc: "4절 Review of Simplicial Approximation, Theorem 4.4 의 앞 문장, p.6; Example 4.6 과 그 앞의 문장, Theorem 4.7 뒤의 문장, p.7"
     checked: original
-    note: "출처는 연속함수의 단체 근사가 늘 있지는 않다고 적고, Example 4.6 에서 단체의 둘레 ∂∆[2] 를 원으로 보고 원을 d 번 감는 함수를 다룬다. (2)는 같은 복합체에서 두 바퀴 도는 함수 하나를 적은 것이다. 출처는 d 번 감는 함수가 Sd^{d−1} ∂∆[2] 에서는 단체 근사를 갖지 않고 Sd^d ∂∆[2] 에서는 갖는다고 증명 없이 적는다. d = 1 인 항등함수는 Sd^0 에서 단체 근사를 갖고, d = 2 인 (2)의 함수는 Sd^1 에서 단체 근사를 갖는다."
+    note: "출처는 연속함수의 단체 근사가 늘 있지는 않다고 적고, Example 4.6 에서 단체의 둘레 ∂∆[2] 를 원으로 보고 원을 d 번 감는 함수를 다룬다. (2)는 같은 복합체에서 두 바퀴 도는 함수 하나를 적은 것이다. 출처는 d 번 감는 함수가 Sd^{d−1} ∂∆[2] 에서는 단체 근사를 갖지 않고 Sd^d ∂∆[2] 에서는 갖는다고 증명 없이 적는다. d = 1 인 항등함수는 Sd^0 에서 단체 근사를 갖고, d = 2 인 (2)의 함수는 Sd^1 에서 단체 근사를 갖는다. Example 4.6 앞의 문장은 이 예가 더 큰('larger') 호모토피류를 얻으려면 거듭 세분해야 한다는 것을 보인다고 적고, (4)는 필요한 횟수에 한계가 없다는 같은 발상이다. Theorem 4.7 뒤의 문장은 단체 근사가 하나뿐일 필요는 없다고('need not be unique') 적고, (3)이 그 예이다."
   - ref: ivanov-alexander-sperner
     loc: "5. Brouwer's fixed-point theorem 절, Simplicial approximations 소제목, p. 19 (ivanov.txt:864–866)"
     checked: original

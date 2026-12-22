@@ -13,15 +13,15 @@ sources:
   - ref: postol-algebraic-topology-for-data-scientists
     loc: "4.1.6 Topological Invariance 소절, Theorem 4.1.21 과 그 앞의 문장, p. 65 (postol.txt:3300–3303)"
     checked: original
-    note: "출처의 정리는 K 가 유한할 때 연속함수 h : |K| → |L| 이 sd^N(K) 에서 L 로의 단체 근사를 갖는 정수 N 이 있다는 것이고 증명은 적지 않는다. 앞의 문장이 생각을 말한다. 꼭짓점의 별이 모두 h⁻¹(St(w)) 꼴의 집합 하나에 들 때까지 K 를 세분한다는 것이다. 이 사이트의 단체 복합체는 늘 유한하다. (2)는 어떤 N 하나가 아니라 N₀ 이상인 모든 N 에서 단체 근사가 있다고 진술한다."
+    note: "출처의 정리는 K 가 유한할 때 연속함수 h : |K| → |L| 이 sd^N(K) 에서 L 로의 단체 근사를 갖는 정수 N 이 있다는 것이고 증명은 적지 않는다. 앞의 문장이 생각을 말한다. 꼭짓점의 별마다 h⁻¹(St(w)) 꼴의 집합 하나에 들 때까지 K 를 세분한다는 것이다. 이 사이트의 단체 복합체는 늘 유한하다. (2)는 어떤 N 하나가 아니라 N₀ 이상인 모든 N 에서 단체 근사가 있다고 진술한다."
   - ref: ivanov-alexander-sperner
-    loc: "5. Brouwer's fixed-point theorem 절, The simplicial approximation theorem 과 그 증명, p. 20 (ivanov.txt:882–909)"
+    loc: "5. Brouwer's fixed-point theorem 절, The simplicial approximation theorem 과 그 증명, p. 20 (ivanov.txt:882–909); 같은 절의 Lebesgue lemma for open coverings, p. 20 (ivanov.txt:869–880)"
     checked: original
-    note: "출처는 아무 세분에서 단체의 지름이 충분히 작으면 단체 근사가 있다고 진술한다. 증명은 열린 별의 역상으로 된 열린 덮개의 르베그 수를 쓰고, 세분의 꼭짓점마다 조건에 맞는 꼭짓점 하나를 고른 다음('let us choose one of such vertices w') 단체 사상임을 확인한다. (2)의 증명은 같은 덮개를 쓴다. 르베그 수에 관한 부분은 앞 항목으로 떼어 두었고, 고르는 대신 가장 작은 꼭짓점을 쓴다. 단체 사상이라는 확인은 단체 근사의 정의를 다룬 항목에 있다."
+    note: "출처는 아무 세분에서 단체의 지름이 충분히 작으면 단체 근사가 있다고 진술한다. 증명은 열린 별의 역상으로 된 열린 덮개의 르베그 수를 쓰고, 세분의 꼭짓점마다 조건에 맞는 꼭짓점 하나를 고른 다음('let us choose one of such vertices w') 단체 사상임을 확인한다. (2)의 증명은 같은 덮개를 쓴다. 르베그 수가 있다는 것은 바로 앞의 보조정리가 진술한다. 르베그 수에 관한 부분은 앞 항목으로 떼어 두었고, 고르는 대신 가장 작은 꼭짓점을 쓴다. 단체 사상이라는 확인은 단체 근사의 정의를 다룬 항목에 있다."
   - ref: blumberg-mandell-quantitative-homotopy
-    loc: "4절 Review of Simplicial Approximation, Theorem 4.4 바로 뒤의 문장, p.6; Theorem 4.5 와 그 증명, p.7"
+    loc: "4절 Review of Simplicial Approximation, Theorem 4.4 바로 뒤의 문장, p.6–7; Theorem 4.5 와 그 증명, p.7"
     checked: original
-    note: "Theorem 4.4 뒤의 문장은 단체 근사가 있는 것이 정확히 꼭짓점 v 마다 St(v) ⊂ φ⁻¹(St(w)) 인 꼭짓점 w 가 있을 때라고 적는다. (1)이 이것을 N 번 세분한 복합체에서 쓰고 가장 작은 w 의 식을 더한 것이다. Theorem 4.5 는 덮개가 르베그 수 λ 를 갖는다는 가정에서 메시가 λ/2 보다 작은 모든 세분에 단체 근사가 있다고 한다. 출처의 진술에는 복합체가 유한하다는 가정이 없고, 르베그 수가 있다는 것이 가정에 들어 있다."
+    note: "Theorem 4.4 뒤의 문장은 단체 근사가 있는 것이 정확히 꼭짓점 v 마다 St(v) ⊂ φ⁻¹(St(w)) 인 꼭짓점 w 가 있을 때라고 적는다. (1)이 이것을 N 번 세분한 복합체에서 쓰고 가장 작은 w 의 식을 더한 것이다. Theorem 4.5 는 덮개가 르베그 수 λ 를 갖는다는 가정에서 메시가 λ/2 보다 작은 모든 세분에 단체 근사가 있다고 한다. 출처의 진술에는 복합체가 유한하다는 가정이 없고, 르베그 수가 있다는 것이 가정에 들어 있다. 정리 앞의 문장은 공간이 콤팩트하면 모든 열린 덮개에 르베그 수가 있다고 적는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

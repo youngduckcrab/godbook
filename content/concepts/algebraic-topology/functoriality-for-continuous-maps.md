@@ -11,9 +11,9 @@ summary: 연속함수가 호몰로지에 유도하는 준동형은 항등함수�
 requires: [subset, function, function-composition, injective-surjective-bijective, inverse-function, continuous-map, composition-of-continuous-maps, homeomorphism, module, module-homomorphism, abstract-simplicial-complex, subcomplex-and-skeleton, simplicial-complex-examples, simplicial-map, simplicial-homology, augmentation-and-reduced-homology, chain-map-and-induced-map, chain-map-of-a-simplicial-map, functoriality-of-simplicial-homology, homology-of-simplex-and-its-boundary, geometric-realization, realization-of-a-simplicial-map, homology-of-a-graph, iterated-barycentric-subdivision, last-vertex-map, subdivision-preserves-homology, simplicial-approximation, composition-of-simplicial-approximations, induced-homomorphism-of-a-continuous-map]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.6 Topological Invariance, Theorem 4.1.22, 4.1.23, p. 65 (postol.txt:3311–3316)"
+    loc: "4.1.6 Topological Invariance, Theorem 4.1.22, 4.1.23, p. 65 (postol.txt:3311–3316); Example 4.1.8, p. 66 (postol.txt:3374–3379); 4.1.7 Application: Maps of Spheres and Fixed Point Theorems, and Euler Number, Theorem 4.1.29 의 4, Theorem 4.1.30, p. 68 (postol.txt:3446–3461); Theorem 4.1.32 뒤 문단, p. 69"
     checked: original
-    note: "출처 Theorem 4.1.22 는 항등함수가 항등 준동형을 유도하고 (kh)∗ = k∗h∗ 이며 축약 호몰로지에서도 같다는 것을 증명 없이 적는다. Theorem 4.1.23 은 위상동형사상이 유도하는 준동형이 동형사상이라는 것이고, h 와 h⁻¹ 을 합성해서 얻는다고 적는다. (1), (2), (6)이 앞의 정리, (3)의 (i)이 뒤의 정리이다."
+    note: "출처 Theorem 4.1.22 는 항등함수가 항등 준동형을 유도하고 (kh)∗ = k∗h∗ 이며 축약 호몰로지에서도 같다는 것을 증명 없이 적는다. Theorem 4.1.23 은 위상동형사상이 유도하는 준동형이 동형사상이라는 것이고, h 와 h⁻¹ 을 합성해서 얻는다고 적는다. (1), (2), (6)이 앞의 정리, (3)의 (i)이 뒤의 정리이다. 예시 '두 바퀴 도는 함수를 되풀이하기'는 합성의 degree 가 degree 의 곱이라는 Theorem 4.1.29 의 4 를 원에서 쓴 것과 같고, 예시 '삼각형의 실현을 둘레로 밀어 넣기'는 공에서 구면으로의 수축사상이 없다는 Theorem 4.1.30 의 원판의 경우와 같은 내용이다. 확인 질문 '거꾸로 합성한 것'의 답에 나오는 둘레와 한 점은 Example 4.1.8 의 원과 한 점이고, 확인 질문 '두 위상동형사상'의 −1배는 좌표 하나의 부호를 바꾸는 사상의 degree 가 −1 이라는 p. 69 의 문장과 관계있다."
   - ref: ivanov-alexander-sperner
     loc: "6. Homology groups and their topological invariance 절, The topological invariance theorem for homology groups 와 증명, p. 27–28 (ivanov.txt:1205–1279)"
     checked: original

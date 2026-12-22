@@ -10,15 +10,15 @@ summary: 절댓값이 n + 1 이하인 0 이 아닌 정수를 꼭짓점으로 하
 requires: [unit-sphere-in-rn, abstract-simplicial-complex, simplicial-complex-examples, suspension-of-a-complex, ordered-simplex-symbol, chain-group, boundary-map, cycles-and-boundaries, simplicial-homology, augmentation-and-reduced-homology, euler-characteristic-of-a-complex, simplicial-map, chain-map-of-a-simplicial-map, chain-map-and-induced-map, geometric-realization, realization-of-a-simplicial-map, realization-of-barycentric-subdivision, realization-is-compact-hausdorff, module, independence-and-basis-of-modules, quotient-module, sum-over-a-finite-set-in-an-abelian-group, sum-over-a-finite-set, finite-product-of-reals, number-of-functions, image-of-finite-set, symmetric-group, sign-of-a-permutation, parity-of-a-permutation, product-of-transpositions, linear-map, matrix-vector-product, norm-in-inner-product-space, determinant, determinant-of-transpose, continuity-of-maps-into-rn, composition-of-continuous-maps, subspace-and-continuity, metric-subspace-topology, metric-space-is-hausdorff, continuous-image-of-compact, homeomorphism, plane-and-complex-plane]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.2절, Definition 4.2.2 와 그 뒤 문단, p.72"
+    loc: "4.2절, Definition 4.2.2 와 그 뒤 문단, Theorem 4.2.4, p.72"
     checked: original
-    note: "(2)와 (5)의 길의 근거이다. 출처는 두 뿔의 합집합으로 현수를 정의하고, 현수가 구면의 차원을 하나 올린다는 것과 구면의 현수의 p 차원 호몰로지가 처음 구면의 p − 1 차원 호몰로지와 같다는 것을 말로 적는다. 이 항목은 원소가 둘인 복합체에서 시작해 현수를 되풀이한 복합체를 한 번에 적은 것이다."
+    note: "(2)와 (5)의 길의 근거이다. 출처는 두 뿔의 합집합으로 현수를 정의하고, 현수가 구면의 차원을 하나 올린다는 것과 구면의 현수의 p 차원 호몰로지가 처음 구면의 p − 1 차원 호몰로지와 같다는 것을 말로 적고, 이어서 현수의 축약 호몰로지가 차원 하나 아래의 축약 호몰로지와 동형이라는 것을 Theorem 4.2.4 로 진술한다. 이 항목은 원소가 둘인 복합체에서 시작해 현수를 되풀이한 복합체를 한 번에 적은 것이다."
   - ref: postol-algebraic-topology-for-data-scientists
     loc: "4.1.7 소절, Theorem 4.1.32 뒤 문단, p.69"
     checked: original
     note: "(6)의 (iv)와 같은 발상이다. 출처는 대척점을 주는 함수의 사상도가 (−1)^{n+1} 이라는 정리의 증명의 생각으로, 좌표 하나에 −1 을 곱하는 함수의 사상도가 −1 이고 그런 함수 n + 1 개를 합성한다고 적으며, 단체 근사를 고려한 완전한 증명은 다른 책으로 미룬다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.3.4 소절, 사영공간의 호몰로지의 증명, pp.81–82"
+    loc: "4.3.4 소절 Projective Spaces, Theorem 4.3.10 의 증명, pp.81–82"
     checked: original
     note: "출처는 대척점을 주는 함수가 단체 사상이 되게 S^n 을 삼각분할할 수 있다는 것을 다른 책의 정리로 인용하고, 반구의 기본 순환 c_n 으로 만든 γ_n = c_n + (−1)^{n−1} a_#(c_n) 이 순환이고 다른 순환의 배수가 아니라고 적는다. 이 항목의 (4)의 순환과 (6)의 (iv)의 사상이 그런 삼각분할의 하나를 준다."
 status: reviewed

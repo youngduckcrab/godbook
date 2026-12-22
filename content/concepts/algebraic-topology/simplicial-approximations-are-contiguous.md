@@ -13,7 +13,7 @@ sources:
   - ref: blumberg-mandell-quantitative-homotopy
     loc: "4절 Review of Simplicial Approximation, Theorem 4.8, 진술 p.7, 증명 p.8; Example 4.9, p.8"
     checked: original
-    note: "Theorem 4.8 은 한 연속함수의 단체 근사 여러 개가 서로 인접한다는 것이고, (1)은 둘인 경우이다. 출처는 단체 σ 마다 열린 단체의 점 하나를 고르고('choose a point') 그 점의 상을 품는 단체를 쓴다. 이 항목은 고르는 대신 무게중심을 쓴다. 출처는 정의역의 복합체를 고정하고, 세분한 횟수 N 을 적지 않는다. 확인 질문 '한 연속함수의 단체 근사가 될 수 없는 짝' 의 두 사상은 Example 4.9 의 f, g 와 같다. 출처는 거기서 두 사상이 인접하지 않는 것을 보인다."
+    note: "Theorem 4.8 은 한 연속함수의 단체 근사 여러 개가 서로 인접한다는 것이고, (1)은 둘인 경우이다. 출처는 단체 σ 마다 열린 단체의 점 하나를 고르고('choose a point') 그 점의 상을 품는 단체를 쓴다. 이 항목은 고르는 대신 무게중심을 쓴다. 출처는 정의역의 복합체를 고정하고, 세분한 횟수 N 을 적지 않는다. 확인 질문 '한 연속함수의 단체 근사가 될 수 없는 짝' 의 두 사상은 Example 4.9 의 f, g 와 같다. 출처는 거기서 두 사상이 인접하지 않는 것을 보인다. 확인 질문 '단체 하나에서 쓴 점' 은 Theorem 4.8 의 증명이 고른 점에 관한 것이다."
   - ref: ivanov-alexander-sperner
     loc: "6. Homology groups and their topological invariance 절, p. 28 의 Lemma (ivanov.txt:1292–1299)"
     checked: original

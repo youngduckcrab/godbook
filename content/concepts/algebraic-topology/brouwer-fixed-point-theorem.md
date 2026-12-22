@@ -11,17 +11,17 @@ summary: n 이 자연수일 때 ℝⁿ 의 닫힌 단위 공에서 자기 자신
 requires: [open-ball, unit-sphere-in-rn, sphere-is-not-a-retract-of-ball, contraction-mapping, banach-fixed-point-theorem, retraction, homeomorphism, homotopy-of-maps, homotopy-is-an-equivalence-relation, composition-of-continuous-maps, subspace-topology, subspace-and-continuity, maps-into-a-product, max-metric-and-product-topology, euclidean-metric-on-rn, continuity-of-maps-into-rn, norm-in-inner-product-space, interval, intermediate-value-theorem, continuity-agrees-with-analysis, continuity-of-sum-and-product, absolute-value, plane-and-complex-plane, brouwer-fixed-point-theorem-dim-2]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.7 소절 Application: Maps of Spheres and Fixed Point Theorems, and Euler Number, Theorem 4.1.31 과 그 증명, p.68"
+    loc: "4.1.7 소절 Application: Maps of Spheres and Fixed Point Theorems, and Euler Number, Theorem 4.1.31 과 그 증명, p.68; Definition 4.1.32, Theorem 4.1.33, p.69"
     checked: original
-    note: "(1)과 그 증명의 근거이다. 출처는 연속함수 φ : B^n → B^n 이 고정점을 갖는다고 진술한다. 고정점이 없다고 하고 h(x) = (x − φ(x))/||x − φ(x)|| 의 구면으로의 제한 f 를 두 가지로 본다. f 는 공으로 연장되므로 사상도가 0 이고, H(u, t) = (u − tφ(u))/||u − tφ(u)|| 가 f 와 항등함수 사이의 호모토피이므로 사상도가 1 이라는 것이 어긋난다. 이 항목은 같은 두 가지를 사상도 없이 말한다. 곧 f 가 상수함수와 호모토픽하고 항등함수와도 호모토픽하다는 것에서 구면의 항등함수가 상수함수와 호모토픽하다는 어긋남을 얻는다."
+    note: "(1)과 그 증명의 근거이다. 출처는 연속함수 φ : B^n → B^n 이 고정점을 갖는다고 진술한다. 고정점이 없다고 하고 h(x) = (x − φ(x))/||x − φ(x)|| 의 구면으로의 제한 f 를 두 가지로 본다. f 는 공으로 연장되므로 사상도가 0 이고, H(u, t) = (u − tφ(u))/||u − tφ(u)|| 가 f 와 항등함수 사이의 호모토피이므로 사상도가 1 이라는 것이 어긋난다. 이 항목은 같은 두 가지를 사상도 없이 말한다. 곧 f 가 상수함수와 호모토픽하고 항등함수와도 호모토픽하다는 것에서 구면의 항등함수가 상수함수와 호모토픽하다는 어긋남을 얻는다. 반례 '구면에서 반대쪽 점으로 보내는 함수' 는 Definition 4.1.32 의 대척점을 주는 함수이고, Theorem 4.1.33 은 S^n 의 자기 사상의 사상도가 이 함수의 사상도 (−1)^{n+1} 과 다르면 고정점이 있다고 적는다."
   - ref: ivanov-alexander-sperner
-    loc: "5. Brouwer's fixed-point theorem 절, Brouwer's fixed-point theorem 과 그 증명, p.21"
+    loc: "5. Brouwer's fixed-point theorem 절, Brouwer's fixed-point theorem 과 그 증명, p.21; A proof of Brouwer's fixed-point theorem by KKM argument, p.22"
     checked: original
-    note: "출처는 단체 δ 에 대하여 연속함수 δ → δ 가 고정점을 갖는다고 진술하고, 단체가 공과 위상동형이라는 것으로 공의 경우에 옮긴다. 고정점이 없는 f 가 있으면 f(x) 에서 x 로 가는 반직선이 구면과 만나는 점으로 수축사상을 정해 어긋남을 얻는다. 이 항목의 증명은 만나는 점을 쓰지 않는다."
+    note: "출처는 단체 δ 에 대하여 연속함수 δ → δ 가 고정점을 갖는다고 진술하고, 단체가 공과 위상동형이라는 것으로 공의 경우에 옮긴다. 고정점이 없는 f 가 있으면 f(x) 에서 x 로 가는 반직선이 구면과 만나는 점으로 수축사상을 정해 어긋남을 얻는다. 이 항목의 증명은 만나는 점을 쓰지 않는다. p.22 에는 무게중심 좌표와 KKM 정리로 하는 다른 증명도 있다."
   - ref: bjorner-brouwer
-    loc: "1.2절, Theorem 1.4 와 그 증명과 그 뒤 문단, p.8; 1장 연습문제 1, 2, p.12"
+    loc: "1.2절, Theorem 1.4 와 그 증명과 그 뒤 문단, p.8; 1장 연습문제 1, 2, p.12; 4.1절, Theorem 4.2 와 그 뒤의 문장, p.40"
     checked: original
-    note: "출처 Theorem 1.4 는 공의 자기 사상, 공에서 구면으로 가는 함수, 구면의 영호모토픽한 자기 사상이 각각 고정점을 갖는다는 세 진술이 동치이고 참이라고 적는다. 뒤 문단은 공과 위상동형인 정의역의 자기 사상에도 정리가 적용된다고 적는다((2)의 근거). 연습문제 1 은 저은 커피의 표면에 속도가 0 인 점이 있음을, 연습문제 2 는 구겨서 공책 위에 놓은 종이에 처음 자리 바로 위에 놓인 점이 있음을 보이게 한다. 확인 질문 '고정점은 하나뿐인가?' 는 연습문제 2 의 둘째 물음(그런 점이 정확히 둘일 수 있는가)과 관계있다."
+    note: "출처 Theorem 1.4 는 공의 자기 사상, 공에서 구면으로 가는 함수, 구면의 영호모토픽한 자기 사상이 각각 고정점을 갖는다는 세 진술이 동치이고 참이라고 적는다. 뒤 문단은 공과 위상동형인 정의역의 자기 사상에도 정리가 적용된다고 적는다((2)의 근거). 연습문제 1 은 저은 커피의 표면에 속도가 0 인 점이 있음을, 연습문제 2 는 구겨서 공책 위에 놓은 종이에 처음 자리 바로 위에 놓인 점이 있음을 보이게 한다. 확인 질문 '고정점은 하나뿐인가?' 는 연습문제 2 의 둘째 물음(그런 점이 정확히 둘일 수 있는가)과 관계있다. Theorem 4.2 는 레프셰츠 고정점 정리이고, 뒤의 문장은 공을 삼각분할한 복합체의 경우가 브라우어 고정점 정리라고 적는다."
   - ref: lebl-basic-analysis
     loc: "3.3절 Extreme and intermediate value theorems, 3.3.3소절 Exercises, Exercise 3.3.10, p.137"
     checked: original

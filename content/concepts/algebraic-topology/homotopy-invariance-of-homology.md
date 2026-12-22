@@ -11,13 +11,13 @@ summary: 두 단체 복합체의 실현 사이의 호모토픽한 두 연속함�
 requires: [subset, function, inverse-function, image-and-preimage, continuous-map, compact-space, product-topology, interval, finite-set, maximum-of-finite-set, real-number-arithmetic, module, module-homomorphism, free-module-on-a-finite-set, chain-group, abstract-simplicial-complex, simplicial-complex-examples, simplicial-map, cycles-and-boundaries, simplicial-homology, augmentation-and-reduced-homology, chain-map-of-a-simplicial-map, contiguous-simplicial-maps, homology-of-simplex-and-its-boundary, geometric-realization, realization-of-a-simplicial-map, iterated-barycentric-subdivision, open-star-of-a-vertex, small-stars-after-subdivision, last-vertex-map, simplicial-approximation, homotopy-of-maps, contractible-space, realization-of-a-simplex-is-contractible, induced-homomorphism-of-a-continuous-map]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.6 Topological Invariance, Definition 4.1.27, p. 65; Theorem 4.1.24, p. 66 (postol.txt:3319–3331)"
+    loc: "4.1.6 Topological Invariance, Definition 4.1.27, p. 65; Theorem 4.1.24, p. 66 (postol.txt:3319–3329); 4.1.7 Application: Maps of Spheres and Fixed Point Theorems, and Euler Number, Theorem 4.1.29 의 1, p. 68 (postol.txt:3446–3458)"
     checked: original
-    note: "출처 Theorem 4.1.24 는 h 와 k 가 호모토픽하면 h∗ 와 k∗ 가 같고 축약 호몰로지에서도 같다는 것을 증명 없이 적는다. (2)가 이 정리이다. (1)은 (2)의 증명에 쓰는 보조 사실을 따로 적은 것이다."
+    note: "출처 Theorem 4.1.24 는 h 와 k 가 호모토픽하면 h∗ 와 k∗ 가 같고 축약 호몰로지에서도 같다는 것을 증명 없이 적는다. (2)가 이 정리이다. (1)은 (2)의 증명에 쓰는 보조 사실을 따로 적은 것이다. Theorem 4.1.29 의 1 은 호모토픽한 두 구면의 자기 사상의 degree 가 같다는 것이고, 출처는 같은 까닭으로 얻는다."
   - ref: blumberg-mandell-quantitative-homotopy
     loc: "4절 Review of Simplicial Approximation, Proposition 4.3, p. 6; Example 4.9, p. 8"
     checked: original
-    note: "출처 Example 4.9 는 삼각형의 둘레 ∂∆[2] 에서 자기 자신으로 가는 단체 사상 가운데 꼭짓점의 짝치환은 차수 1 인 함수를, 홀치환은 차수 −1 인 함수를 주고, 차수가 같은 함수는 모두 호모토픽하지만 그 가운데 어느 둘도 인접하지 않는다고 적는다. 확인 질문 '인접하지 않는 두 단체 사상'의 두 단체 사상은 그 가운데 항등과 순환치환이고, 이 항목은 호모토픽하다는 부분을 쓰지 않는다. 예시 '꼭짓점 둘을 바꾸는 사상'은 홀치환의 경우이다."
+    note: "출처 Example 4.9 는 삼각형의 둘레 ∂∆[2] 에서 자기 자신으로 가는 단체 사상 가운데 꼭짓점의 짝치환은 차수 1 인 함수를, 홀치환은 차수 −1 인 함수를 주고, 차수가 같은 함수는 모두 호모토픽하지만 그 가운데 어느 둘도 인접하지 않는다고 적는다. 확인 질문 '인접하지 않는 두 단체 사상'의 두 단체 사상은 그 가운데 항등과 순환치환이고, 이 항목은 호모토픽하다는 부분을 쓰지 않는다. 예시 '꼭짓점 둘을 바꾸는 사상'은 홀치환의 경우이다. Proposition 4.3 은 연속함수와 그 단체 근사의 실현이 호모토픽하다는 것이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

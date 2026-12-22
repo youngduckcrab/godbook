@@ -11,9 +11,9 @@ summary: 두 연속함수의 합성의 단체 근사를 각각의 단체 근사�
 requires: [subset, function, function-composition, image-and-preimage, inverse-function, continuous-map, composition-of-continuous-maps, homeomorphism, abstract-simplicial-complex, simplicial-complex-examples, simplicial-map, geometric-realization, realization-of-a-simplicial-map, barycentric-subdivision-examples, realization-of-barycentric-subdivision, iterated-barycentric-subdivision, open-star-of-a-vertex, last-vertex-map, simplicial-approximation, simplicial-approximation-theorem]
 sources:
   - ref: ivanov-alexander-sperner
-    loc: "5. Brouwer's fixed-point theorem 절, Simplicial approximations and compositions 소제목, p. 20 (ivanov.txt:911–914); 6. Homology groups and their topological invariance 절, 마지막 Theorem 의 증명, p. 29 (ivanov.txt:1331–1333)"
+    loc: "5. Brouwer's fixed-point theorem 절, Simplicial approximations and compositions 소제목, p. 20 (ivanov.txt:911–914); 6. Homology groups and their topological invariance 절, The topological invariance theorem for homology groups 의 증명, p. 27–28 (ivanov.txt:1213–1256); 마지막 Theorem 의 증명, p. 29 (ivanov.txt:1331–1333)"
     checked: original
-    note: "출처는 세 복합체 S, P, Q 에서 φ 와 ψ 가 f 와 g 의 단체 근사이면 ψ ∘ φ 가 g ∘ f 의 단체 근사라는 것을 'obviously' 라는 말과 함께 적는다. 이것은 (1)의 M = N = 0 인 경우이다. (1)은 가운데 복합체를 M 번 세분한 경우를 적은 것이고, 그래서 첫째 함수를 세분의 실현으로 옮기는 (β_L^M)⁻¹ 이 들어간다. p. 29 는 항등함수의 단체 근사 λ 를 앞에 합성한다. (2)는 뒤에 합성하는 것이다."
+    note: "출처는 세 복합체 S, P, Q 에서 φ 와 ψ 가 f 와 g 의 단체 근사이면 ψ ∘ φ 가 g ∘ f 의 단체 근사라는 것을 'obviously' 라는 말과 함께 적는다. 이것은 (1)의 M = N = 0 인 경우이다. (1)은 가운데 복합체를 M 번 세분한 경우를 적은 것이고, 그래서 첫째 함수를 세분의 실현으로 옮기는 (β_L^M)⁻¹ 이 들어간다. p. 29 는 항등함수의 단체 근사 λ 를 앞에 합성한다. (2)는 뒤에 합성하는 것이다. p. 27–28 은 (1)처럼 가운데 복합체를 세분한 경우를 쓴다. 역함수 g 의 단체 근사 ϑ 를 S 의 세분 S′ 으로 가게 잡고, φ : S′ → Q 와의 합성 φ ∘ ϑ 가 f ∘ g 의 단체 근사라고 적는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

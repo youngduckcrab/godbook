@@ -14,13 +14,13 @@ sources:
     checked: original
     note: "출처는 좌표의 제곱의 합이 1 인 점 전체를 'the hollow n−sphere' 라 하고 S^n 으로 쓴다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.6 소절 Topological Invariance, Theorem 4.1.27, pp.66–67"
+    loc: "4.1.6 소절 Topological Invariance, Example 4.1.7, p.66; Theorem 4.1.27, pp.66–67"
     checked: original
-    note: "(2)의 근거이다. 출처는 S^{n−1} 이 원점을 뺀 R^n 의 변형 수축임을 진술하고 F(x, t) = (1 − t)x + tx/||x|| 를 적는다. 식의 값이 원점이 아니라는 것과 F 가 연속이라는 것은 이 항목의 증명에서 따로 보인다."
+    note: "(2)의 근거이다. 출처는 S^{n−1} 이 원점을 뺀 R^n 의 변형 수축임을 진술하고 F(x, t) = (1 − t)x + tx/||x|| 를 적는다. 식의 값이 원점이 아니라는 것과 F 가 연속이라는 것은 이 항목의 증명에서 따로 보인다. Example 4.1.7 은 단위 공이 축약가능하다는 것을 F(x, t) = (1 − t)x 로 보인다. (6)에 있는 것이다."
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.7 소절, Theorem 4.1.33 의 증명, p.69"
+    loc: "4.1.7 소절, Theorem 4.1.33 의 증명, Theorem 4.1.35 와 그 증명, p.69"
     checked: original
-    note: "(3)의 식과 같은 발상이다. 출처는 고정점이 없는 h : S^n → S^n 과 대척점을 주는 함수 a 에 대하여 (1 − t)h(x) + t(−x) 를 그 노름으로 나눈 것을 호모토피로 쓰고, 분모가 0 이면 노름을 비교해 1 − t = t = 1/2 이고 h(x) = x 가 된다고 적는다. 이 항목은 h 와 a 자리에 두 연속함수 f, g 를 둔다."
+    note: "(3)의 식과 같은 발상이다. 출처는 고정점이 없는 h : S^n → S^n 과 대척점을 주는 함수 a 에 대하여 (1 − t)h(x) + t(−x) 를 그 노름으로 나눈 것을 호모토피로 쓰고, 분모가 0 이면 노름을 비교해 1 − t = t = 1/2 이고 h(x) = x 가 된다고 적는다. 이 항목은 h 와 a 자리에 두 연속함수 f, g 를 둔다. Theorem 4.1.35 의 증명은 홀수 차원 구면에서 좌표를 둘씩 묶어 v(x) = (−x₂, x₁, …) 로 접벡터장을 만들고, x 와 수직인 단위벡터를 값으로 갖는 함수는 x 도 −x 도 값으로 갖지 않는다는 것을 쓴다. 예시 '반대쪽 점을 피하는 함수의 짝' 과 반례 '(3)의 식을 쓸 수 없지만 호모토픽한 두 함수' 는 n = 1 에서 같은 함수를 쓴다."
 status: reviewed
 added: 2026-12-22
 updated: 2026-12-22

@@ -11,9 +11,9 @@ summary: 단체 호몰로지의 위상 불변성을 앞에서 계산한 복합�
 requires: [set, subset, finite-set, divisibility, module, module-homomorphism, quotient-module, integers-modulo-n, field, dimension-over-a-field, characteristic-of-a-ring, graph, components-of-a-graph, tree, abstract-simplicial-complex, simplicial-complex-examples, graph-of-a-simplicial-complex, simplicial-homology, augmentation-and-reduced-homology, betti-numbers-and-torsion-coefficients, homology-of-simplex-and-its-boundary, homology-of-a-graph, seven-vertex-torus-complex, six-vertex-projective-plane-complex, klein-bottle-complex, complex-with-prescribed-first-homology, field-coefficients-detect-torsion, geometric-realization, homeomorphism, homotopy-equivalence, contractible-space, realization-of-a-simplex-is-contractible, topological-invariance-of-homology]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.6 Topological Invariance, Theorem 4.1.26, Example 4.1.8, p. 66 (postol.txt:3356–3357, 3374–3379); Theorem 4.1.28, p. 67 (postol.txt:3393–3400)"
+    loc: "4.1.6 Topological Invariance, Theorem 4.1.26, Example 4.1.8, p. 66 (postol.txt:3356–3357, 3374–3379); Theorem 4.1.28, p. 67 (postol.txt:3393–3399); 4.1.2 Homology Groups, Theorem 4.1.5, p. 57, Theorem 4.1.6, 4.1.7, 4.1.8, p. 58 (postol.txt:2878–2896)"
     checked: original
-    note: "출처 Example 4.1.8 은 H₁(S¹) ≅ ℤ 이고 한 점의 H₁ 이 0 이라는 것으로 원이 한 점으로 변형 수축되지 않는다는 것을 보인다. (5)에서 n = 2 이고 축약가능하지 않다는 부분과 같은 논법이다. Theorem 4.1.28 의 증명은 차원이 다른 두 구면의 호몰로지 군이 다르다는 것을 쓴다. (5)의 마지막 부분은 구면 대신 단체의 둘레의 실현으로 같은 것을 말한다."
+    note: "출처 Example 4.1.8 은 H₁(S¹) ≅ ℤ 이고 한 점의 H₁ 이 0 이라는 것으로 원이 한 점으로 변형 수축되지 않는다는 것을 보인다. (5)에서 n = 2 이고 축약가능하지 않다는 부분과 같은 논법이다. Theorem 4.1.28 의 증명은 차원이 다른 두 구면의 호몰로지 군이 다르다는 것을 쓴다. (5)의 마지막 부분은 구면 대신 단체의 둘레의 실현으로 같은 것을 말한다. Theorem 4.1.6, 4.1.7, 4.1.8 은 원환면, 클라인 병, 사영평면을 실현으로 갖는 복합체의 H₁ 과 H₂ 를 증명 없이 적는다. (1)이 견주는 세 호몰로지가 이것이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

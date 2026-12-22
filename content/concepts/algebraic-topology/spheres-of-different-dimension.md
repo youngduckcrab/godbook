@@ -11,13 +11,13 @@ summary: 차원이 다른 두 단위구면은 호모토피 동치가 아니고, 
 requires: [unit-sphere-in-rn, cross-polytope-complex, homology-of-spheres, homeomorphism, homotopy-equivalence, homotopy-of-maps, contractible-space, removing-a-point, euclidean-metric-on-rn, continuity-of-maps-into-rn, subspace-topology, homology-distinguishes-realizations, max-metric-and-product-topology, maps-into-a-product]
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "4.1.6 소절 Topological Invariance, Theorem 4.1.28 과 그 증명, p.67"
+    loc: "4.1.6 소절 Topological Invariance, Example 4.1.7, p.66; Theorem 4.1.28 과 그 증명, 그 뒤 두 문단, p.67"
     checked: original
-    note: "(3)의 근거이다. 출처는 m ≠ n 이면 R^m 과 R^n 이 위상동형이 아니라고 진술한다. 증명은 'Assume m, n > 1 as otherwise, we can remove a point and R1 becomes disconnected' 로 시작해, 한 점씩 빼고 구면과의 변형 수축으로 옮긴 다음 H_{m−1}(S^{m−1}) ≅ Z 와 H_{m−1}(S^{n−1}) = 0 을 비교한다. 이 항목도 한 점을 빼는 길을 따르고, 축약 호몰로지로 비교해 m = 1 이나 n = 1 인 경우를 나누지 않는다. 구면끼리의 비교를 (1)로, 원점을 뺀 공간끼리의 비교를 (2)로 따로 진술한다."
+    note: "(3)의 근거이다. 출처는 m ≠ n 이면 R^m 과 R^n 이 위상동형이 아니라고 진술한다. 증명은 'Assume m, n > 1 as otherwise, we can remove a point and R^1 becomes disconnected' 로 시작해, 한 점씩 빼고 구면과의 변형 수축으로 옮긴 다음 H_{m−1}(S^{m−1}) ≅ Z 와 H_{m−1}(S^{n−1}) = 0 을 비교한다. 이 항목도 한 점을 빼는 길을 따르고, 축약 호몰로지로 비교해 m = 1 이나 n = 1 인 경우를 나누지 않는다. 구면끼리의 비교를 (1)로, 원점을 뺀 공간끼리의 비교를 (2)로 따로 진술한다. 정리 뒤의 문단은 점 하나를 더해 S^n 으로 옮겨도 비슷하게 할 수 있다고 적고, 북극을 뺀 S^2 이 입체사영으로 R^2 와 위상동형이라고 적는다. 확인 질문 '$y \\in \\mathbb{S}^n$일 때 $\\mathbb{S}^n - \\{y\\}$는 어떤 구면과 호모토피 동치인가?' 가 이것과 관계있다. Example 4.1.7 은 단위 공이 축약가능하지만 원점과 위상동형이 아니라는 것이고, 반례 '(3)에서 위상동형을 호모토피 동치로 바꿀 때' 와 같은 발상이다."
   - ref: ivanov-alexander-sperner
-    loc: "3. Brouwer's invariance of dimension theorem 절, Brouwer's invariance of dimension theorem 과 그 증명, p.15"
+    loc: "3. Brouwer's invariance of dimension theorem 절, Brouwer's invariance of dimension theorem 과 그 증명, Invariance of dimension for polyhedra 와 그 증명, p.15"
     checked: original
-    note: "출처는 m < n 이면 내부가 비어 있지 않은 R^n 의 부분집합이 R^m 의 부분집합과 위상동형이 아니라고 진술하고, 특히 n ≠ m 이면 R^n 이 R^m 과 위상동형이 아니라고 적는다. 뒤의 말이 (3)이다. 증명은 닫힌집합으로 된 덮개의 차수로 한다. 이 항목은 앞의 말을 다루지 않는다."
+    note: "출처는 m < n 이면 내부가 비어 있지 않은 R^n 의 부분집합이 R^m 의 부분집합과 위상동형이 아니라고 진술하고, 특히 n ≠ m 이면 R^n 이 R^m 과 위상동형이 아니라고 적는다. 뒤의 말이 (3)이다. 증명은 닫힌집합으로 된 덮개의 차수로 한다. 이 항목은 앞의 말을 다루지 않는다. 이어서 차원이 다른 두 단체 복합체의 다면체는 위상동형이 아니라고 진술한다. 예시 '단체의 둘레로 다시 읽기' 의 두 둘레는 그 특수한 경우이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
