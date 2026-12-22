@@ -5,10 +5,9 @@ summary: 서로 독립인 확률변수를 많이 더해 표준화하면 그 누�
 level: undergrad
 order: 35
 track: 해석
-requires: [language-of-math, number-theory-intro, number-theory-3, analytic-number-theory-intro, linear-algebra, analysis-intro, linear-algebra-2, riemann-integral, improper-integrals, series-and-power-series, lebesgue-integration, combinatorics-and-graphs, group-actions-and-sylow, polynomials-fields-and-galois, discrete-probability, stirling-and-de-moivre-laplace, abstract-algebra]
+requires: [language-of-math, number-theory-intro, number-theory-3, analytic-number-theory-intro, linear-algebra, analysis-intro, linear-algebra-2, riemann-integral, improper-integrals, series-and-power-series, lebesgue-integration, combinatorics-and-graphs, group-actions-and-sylow, polynomials-fields-and-galois, complex-numbers, discrete-probability, stirling-and-de-moivre-laplace, abstract-algebra]
 status: in-progress
 planned_units:
-  - 린데베르그 조건
   - 스타인의 방법과 베리–에센 정리
   - 표본평균과 신뢰구간
   - 포아송, 순열, 기하분포의 정규 근사
