@@ -11,17 +11,17 @@ requires: [set-operations, standard-basis, linear-map, sum-over-a-finite-set, po
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "1. Forms on Rn, 2절 Derivatives of forms, 식 (2)와 그 뒤 문단, p.5; Exercise 1 의 (c), p.6; 3. Tensors, 5절 Reconciliation, 식 (20), (21), p.25"
+    loc: "1. Forms on Rn, 2절 Derivatives of forms, 식 (2)와 그 뒤 문단, p.5; Exercise 1 의 (c), p.6; 3. Tensors, 5절 Reconciliation, 식 (20), (21), p.25; 2. Stokes’ Theorem, 1절 Stokes’ Theorem on Euclidean Space, Theorem 1.1 의 증명, p.13; 4. Integration, 3절 Integration Over Manifolds, Exercise 5, p.31"
     checked: original
-    note: "정의는 1장 2절의 dα = Σ_{I,j} (∂_jα_I) dx^j ∧ dx^I 이다. 이 항목은 j 에 대한 합을 dω_I 로 먼저 묶는다. 출처는 x^i 를 함수로 보면 d(x^i) = dx^i 라고 적는다. (6)의 (i)이다. 연습문제 1 의 (c)는 ℝ³ 에서 벡터장의 2-형식의 외미분이 발산 곱하기 dx ∧ dy ∧ dz 라는 것이고, (5)의 n = 3 인 경우를 벡터장으로 적은 것이다. 식 (20)의 d(dx^I) = 0 은 (6)의 (ii)의 특수한 경우이다. 출처는 그것을 외미분의 두 규칙에서 귀납으로 얻는다. 식 (2)는 ℝ² 의 1-형식 xy dx + e^x dy 의 외미분을 계산하는 예이고, 예시 '1-형식의 외미분'과 같은 종류의 계산이다."
+    note: "정의는 1장 2절의 dα = Σ_{I,j} (∂_jα_I) dx^j ∧ dx^I 이다. 이 항목은 j 에 대한 합을 dω_I 로 먼저 묶는다. 출처는 x^i 를 함수로 보면 d(x^i) = dx^i 라고 적는다. (6)의 (i)이다. 연습문제 1 의 (c)는 ℝ³ 에서 벡터장의 2-형식의 외미분이 발산 곱하기 dx ∧ dy ∧ dz 라는 것이고, (5)의 n = 3 인 경우를 벡터장으로 적은 것이다. 식 (20)의 d(dx^I) = 0 은 (6)의 (ii)의 특수한 경우이다. 출처는 그것을 외미분의 두 규칙에서 귀납으로 얻는다. 식 (2)는 ℝ² 의 1-형식 xy dx + e^x dy 의 외미분을 계산하는 예이고, 예시 '1-형식의 외미분'과 같은 종류의 계산이다. 2장 Theorem 1.1 의 증명은 번호 j 를 뺀 dx^{I_j} 에 대해 ω_j dx^{I_j} 의 외미분을 (−1)^{j−1} ∂_jω_j dx^1 ∧ ⋯ ∧ dx^n 으로 적는다. (5)에서 항이 하나인 경우이다. 4장의 연습문제 5 는 ℝⁿ 의 벡터장 v 를 부피 형식의 첫째 자리에 넣은 형식의 외미분을 계산하라는 것이고, (5)를 벡터장으로 적은 것이다."
   - ref: chen-napkin
-    loc: "Differential forms 장, Exterior derivatives 절, tex/diffgeo/forms.tex:363–429; Pictures of exterior derivatives 절, tex/diffgeo/forms.tex:152–187"
+    loc: "Differential forms 장, Exterior derivatives 절, tex/diffgeo/forms.tex:363–429; Pictures of exterior derivatives 절, tex/diffgeo/forms.tex:152–204"
     checked: original
-    note: "출처는 371–373행에서 함수의 외미분을 전미분으로 정하고 404–409행에서 dα = Σ_I df_I ∧ de_I 로 정의한다. 이 항목의 정의와 같다. 376–378행은 좌표 함수의 외미분을 묻는 물음이고 (6)의 (i)에 해당한다. 183–187행은 1-형식의 외미분을 두 벡터가 만드는 평행사변형의 둘레를 따라 잰 양으로 그림으로 설명하며, 이 항목의 직관도 같은 그림을 쓴다. 413–429행은 ℝ³ 의 함수의 외미분을 계산하는 예이다. 다음 장의 연습문제(tex/diffgeo/stokes.tex:868–877)는 벡터장의 2-형식의 외미분이 발산으로 정해지는 3-형식임을 보이라는 것이고, (5)의 n = 3 인 경우이다."
+    note: "출처는 371–373행에서 함수의 외미분을 전미분으로 정하고 404–409행에서 dα = Σ_I df_I ∧ de_I 로 정의한다. 이 항목의 정의와 같다. 376–378행은 좌표 함수의 외미분을 묻는 물음이고 (6)의 (i)에 해당한다. 188–198행은 1-형식의 외미분을 두 벡터가 만드는 평행사변형의 둘레를 따라 잰 양으로 그림으로 설명하며, 이 항목의 직관도 같은 그림을 쓴다. 413–429행은 ℝ³ 의 함수의 외미분을 계산하고 그것을 한 번 더 외미분해 0 을 얻는 예이다. 다음 장의 연습문제(tex/diffgeo/stokes.tex:868–877)는 벡터장의 2-형식의 외미분이 발산으로 정해지는 3-형식임을 보이라는 것이고, (5)의 n = 3 인 경우이다."
   - ref: hulak-stokes-singular-cubes
-    loc: "3.2절 Exterior Derivative, p.9; 5절 Bridge: From mathlib4 Exterior Derivative to Box Stokes, Theorem 5.2 와 그 뒤 설명, p.11"
+    loc: "3.2절 Exterior Derivative, p.9; 5절 Bridge: From mathlib4 Exterior Derivative to Box Stokes, Theorem 5.2 와 그 뒤 설명, p.11; 8절 Algebraic Properties, p.15"
     checked: original
-    note: "3.2절은 (5)의 식을 외미분의 정의로 쓴다. 번호를 0 에서 시작하므로 부호가 (−1)^i 이다. 5절은 벡터장이 상수일 때 외미분의 값이 'an alternating sum of directional derivatives' 라고 적고, (2)의 (i)이 그 식이다. 출처는 이 식을 형식화 라이브러리 mathlib4 의 정리로 인용한다."
+    note: "3.2절은 (5)의 식을 외미분의 정의로 쓴다. 번호를 0 에서 시작하므로 부호가 (−1)^i 이다. 5절은 벡터장이 상수일 때 외미분의 값이 'an alternating sum of directional derivatives' 라고 적고, (2)의 (i)이 그 식이다. 출처는 이 식을 형식화 라이브러리 mathlib4 의 정리로 인용한다. 8절은 외미분의 선형성을 식 (2)–(5)로 적고((3)의 앞부분이다), 상수 형식의 외미분이 0 이라고 적는다((6)의 (ii)이다)."
   - ref: lebl-basic-analysis-2
     loc: "9.3.1소절 Path independent integrals, Theorem 9.3.6 과 그 뒤 문단, p.87"
     checked: original

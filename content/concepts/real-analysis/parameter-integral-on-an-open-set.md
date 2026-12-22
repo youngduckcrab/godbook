@@ -11,9 +11,9 @@ requires: [set, subset, function, cartesian-product, adding-or-removing-an-eleme
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "9.1절 Differentiation under the integral, Theorem 9.1.1 과 그 증명 (p.65–66), Exercise 9.1.5 (p.68), Exercise 9.1.6 (p.69); 9.3절, Theorem 9.3.6 의 증명 (p.87)"
+    loc: "9.1절 Differentiation under the integral, Theorem 9.1.1 과 그 증명 (p.65–66), Exercise 9.1.5 (p.68), Exercise 9.1.6, 9.1.7 (p.69); 9.3절, Theorem 9.3.6 의 증명 (p.87)"
     checked: original
-    note: "Theorem 9.1.1 은 직사각형 [a, b] × [c, d] 위에서 매개변수가 하나인 경우이고, 이 항목의 (2)는 좌표 방향마다 이 규칙을 쓴다. Exercise 9.1.5 는 매개변수가 ℝⁿ 의 열린집합 U 의 점이고 적분 구간이 [0, 1] 일 때 (3)에 해당하는 사실을 보이라는 문제이고 증명은 적지 않는다. 이 항목은 구간을 [a, b] 로 하고 (1), (2)를 나누어 적는다. (4)는 Theorem 9.3.6(푸앵카레 보조정리)의 증명이 적분 기호 아래에서 x_j 로 미분하는 곳에 쓰는 꼴이다. 출처는 그 자리에서 편도함수를 포함해 모든 것이 연속이라 허용된다고 적는다. Exercise 9.1.6 은 (0, 0) 에서만 연속이 깨지는 분수식의 매개변수 적분을 다루고, 반례 '한 변수씩은 연속인 함수' 와 같은 종류이다."
+    note: "Theorem 9.1.1 은 직사각형 [a, b] × [c, d] 위에서 매개변수가 하나인 경우이고, 이 항목의 (2)는 좌표 방향마다 이 규칙을 쓴다. 매개변수가 하나일 때의 (1)은 p.65 가 I권의 Proposition 7.5.12 를 인용해 적는다. Exercise 9.1.5 는 매개변수가 ℝⁿ 의 열린집합 U 의 점이고 적분 구간이 [0, 1] 일 때 (3)에 해당하는 사실을 보이라는 문제이고 증명은 적지 않는다. 이 항목은 구간을 [a, b] 로 하고 (1), (2)를 나누어 적는다. (4)는 Theorem 9.3.6(푸앵카레 보조정리)의 증명이 적분 기호 아래에서 x_j 로 미분하는 곳에 쓰는 꼴이다. 출처는 그 자리에서 편도함수를 포함해 모든 것이 연속이라 허용된다고 적는다. Exercise 9.1.6 은 (0, 0) 에서만 연속이 깨지는 분수식의 매개변수 적분을 다루고, 반례 '한 변수씩은 연속인 함수' 와 같은 종류이다. 두 변수의 이름을 바꾸면 그 함수 xy³/(x² + y²)² 은 반례의 H 에 매개변수의 절반을 곱한 것이다. Exercise 9.1.7 은 연속인 함수의 편도함수가 (0, 0) 에서 연속이 아니어서 편도함수의 적분이 없는 예이고, (2)에서 ∂_jH 의 연속이 필요함을 보인다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

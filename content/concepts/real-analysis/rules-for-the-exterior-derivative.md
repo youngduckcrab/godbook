@@ -11,21 +11,21 @@ requires: [set-operations, standard-basis, mathematical-induction, sum-over-a-fi
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "1. Forms on Rn, 2절 Derivatives of forms, Theorem 2.1 과 식 (3), (4), (5), pp.5–6; 3. Tensors, 5절 Reconciliation, 식 (20), p.25"
+    loc: "1. Forms on Rn, 2절 Derivatives of forms, Theorem 2.1 과 식 (3), (4), (5), pp.5–6; 3. Tensors, 5절 Reconciliation, 식 (20), p.25; 5. de Rham Cohomology, 1. Closed and exact forms, p.33"
     checked: original
-    note: "Theorem 2.1 의 (1), (2)가 이 항목의 (1), (2)이다. 증명의 길도 같다. 출처의 이 절은 형식이 몇 번 미분가능한지 따로 적지 않고, 이 항목은 (1)에 연속미분가능, (2)에 두 번 연속미분가능을 가정한다. 출처의 증명은 두 형식이 항 하나씩인 경우를 계산하고 일반의 경우는 선형성에 맡긴다. 식 (4)의 d(df) 계산은 부호가 반대인 두 합이 같다는 꼴이고, 이 항목의 (3)은 i < j 인 항끼리 묶는다. 식 (20)의 d(dx^i ∧ dx^j) = 0 은 (4)에서 f_0 이 상수인 경우이다."
+    note: "Theorem 2.1 의 (1), (2)가 이 항목의 (1), (2)이다. 증명의 길도 같다. 출처의 이 절은 형식이 몇 번 미분가능한지 따로 적지 않고, 이 항목은 (1)에 연속미분가능, (2)에 두 번 연속미분가능을 가정한다. 출처의 증명은 두 형식이 항 하나씩인 경우를 계산하고 일반의 경우는 선형성에 맡긴다. 식 (4)의 d(df) 계산은 부호가 반대인 두 합이 같다는 꼴이고, 이 항목의 (3)은 i < j 인 항끼리 묶는다. 식 (20)의 d(dx^i ∧ dx^j) = 0 은 (4)에서 f_0 이 상수인 경우이다. 5장 1절은 닫힌 두 형식의 쐐기곱이 닫혀 있음을 곱의 규칙으로 계산하고, 확인 질문 '외미분이 0 인 두 형식의 곱'과 같은 계산이다."
   - ref: chen-napkin
-    loc: "Differential forms 장, Exterior derivatives 절, tex/diffgeo/forms.tex:431–459; 연습문제, tex/diffgeo/forms.tex:763–770"
+    loc: "Differential forms 장, Exterior derivatives 절, tex/diffgeo/forms.tex:413–459; 연습문제, tex/diffgeo/forms.tex:763–770"
     checked: original
-    note: "431–436행이 (2)이고 증명은 연습문제로 돌린다. 763–770행의 연습문제의 힌트는 혼합 편도함수가 대칭이라는 것이 필요하다고 적는다. 447–448행이 (1)이다. 출처는 'one can show that' 이라 적고 증명을 싣지 않는다. 451–455행은 이 성질들을 만족하는 사상이 외미분 하나뿐이라고 말한다. 이 항목은 그 유일성을 다루지 않는다."
+    note: "431–436행이 (2)이고 증명은 연습문제로 돌린다. 763–770행의 연습문제의 힌트는 혼합 편도함수가 대칭이라는 것이 필요하다고 적는다. 447–448행이 (1)이다. 출처는 'one can show that' 이라 적고 증명을 싣지 않는다. 451–456행은 이 성질들을 만족하는 사상이 외미분 하나뿐이라고 말한다. 이 항목은 그 유일성을 다루지 않는다. 413–429행은 ℝ³ 의 다항함수 하나를 두 번 외미분해 0 을 얻는 계산이고, (2)의 k = 0 인 경우의 예이다."
   - ref: lebl-basic-analysis-2
-    loc: "9.3.1소절 Path independent integrals, Theorem 9.3.6 뒤 문단, p.87"
+    loc: "9.3.1소절 Path independent integrals, Theorem 9.3.6 뒤 문단, p.87; 8.6.1소절 Exercises, Exercise 8.6.2, p.62"
     checked: original
-    note: "출처는 두 번 연속미분가능한 f 에서 df = ω 이면 ∂ω_j/∂x_k = ∂ω_k/∂x_j 임을 이계 편도함수의 순서 바꾸기로 설명한다. (2)와 (3)의 함수인 경우이다."
+    note: "출처는 두 번 연속미분가능한 f 에서 df = ω 이면 ∂ω_j/∂x_k = ∂ω_k/∂x_j 임을 이계 편도함수의 순서 바꾸기로 설명한다. (2)와 (3)의 함수인 경우이다. Exercise 8.6.2 는 원점에서 두 혼합 편도함수가 다른 함수 xy(x² − y²)/(x² + y²) 을 다룬다. 반례 '두 번 연속미분가능하지 않은 함수'와 같은 현상을 다른 함수로 보인다."
   - ref: hulak-stokes-singular-cubes
-    loc: "8절, Proposition 8.2 (Product Rule / Leibniz), p.15"
+    loc: "8절, Proposition 8.2 (Product Rule / Leibniz), p.15; 10절 The d² = 0 Identity from mathlib4, p.16"
     checked: original
-    note: "함수와 (n − 1)-형식의 곱의 외미분을 좌표로 적은 식이다. (1)의 특히 부분에서 η 가 (n − 1)-형식인 경우이다."
+    note: "함수와 (n − 1)-형식의 곱의 외미분을 좌표로 적은 식이다. (1)의 특히 부분에서 η 가 (n − 1)-형식인 경우이다. 10절은 매끄러운 n-형식에서 d(dω) = 0 을 mathlib4 의 정리를 인용해 적는다. (2)이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

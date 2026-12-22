@@ -11,13 +11,13 @@ requires: [standard-inner-product, real-function-space, sum-over-a-finite-set, o
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "1. Forms on Rn, 2절 뒤의 Exercise 1, p.6"
+    loc: "1. Forms on Rn, 2절 뒤의 Exercise 1, p.6; 4. Integration, 3절 Integration Over Manifolds, Exercise 5, p.31; 5. de Rham Cohomology, 3절의 Exercise 2, 3, p.37"
     checked: original
-    note: "출처의 연습문제는 ℝ³ 의 벡터장 v 에 1-형식 ω¹_v 와 2-형식 ω²_v 를 대응시키고 함수, ω¹_v, ω²_v 의 외미분이 각각 그래디언트, 컬, 발산에 해당함을 보이라고 한다. (2), (4), (3)에서 n = 3 인 경우이다. 이 항목의 wk_F 와 fl_F 가 출처의 ω¹ 과 ω² 이다."
+    note: "출처의 연습문제는 ℝ³ 의 벡터장 v 에 1-형식 ω¹_v 와 2-형식 ω²_v 를 대응시키고 함수, ω¹_v, ω²_v 의 외미분이 각각 그래디언트, 컬, 발산에 해당함을 보이라고 한다. (2), (4), (3)에서 n = 3 인 경우이다. 이 항목의 wk_F 와 fl_F 가 출처의 ω¹ 과 ω² 이다. 4장의 연습문제 5 는 ℝⁿ 의 벡터장을 부피 형식의 첫째 자리에 넣은 형식의 외미분을 계산하라는 것이고 (3)이다. 5장의 연습문제 2 와 3 은 ℝ³ 전체에서 컬이 0 인 벡터장이 그래디언트이고 발산이 0 인 벡터장이 컬임을 보이라는 것이고, 그 거꾸로 방향이 (6)의 (i)이다."
   - ref: guichard-calculus-online
-    loc: "16.5 Divergence and Curl, 그래디언트, 발산, 컬의 식, Theorem 16.5.1, Theorem 16.5.2, Example 16.5.3 뒤의 설명, Exercises 16.5.7–16.5.9"
+    loc: "16.5 Divergence and Curl, 그래디언트, 발산, 컬의 식, Theorem 16.5.1, Theorem 16.5.2, Example 16.5.3 과 그 뒤의 설명, Exercises 16.5.5–16.5.9"
     checked: original
-    note: "n = 3 인 그래디언트, 발산, 컬의 정의가 이 항목과 같다. Theorem 16.5.1 과 16.5.2 가 (6)의 (i)이고, 증명은 연습문제 16.5.7 과 16.5.8 이다. 출처는 평면의 벡터장 ⟨P, Q, 0⟩ 의 컬의 셋째 성분이 Q_x − P_y 임을 계산하고, 이것이 확인 질문 '평면의 벡터장을 공간의 벡터장으로 볼 때'의 계산이다. 연습문제 16.5.9 는 i번째 성분이 x_i 에 따르지 않는 벡터장의 발산이 0 임을 묻는다. 예시 '성분이 다항식인 벡터장'은 출처의 Sage 예와 같은 종류의 계산이다."
+    note: "n = 3 인 그래디언트, 발산, 컬의 정의가 이 항목과 같다. Theorem 16.5.1 과 16.5.2 가 (6)의 (i)이고, 증명은 연습문제 16.5.7 과 16.5.8 이다. 출처는 평면의 벡터장 ⟨P, Q, 0⟩ 의 컬의 셋째 성분이 Q_x − P_y 임을 계산하고, 이것이 확인 질문 '평면의 벡터장을 공간의 벡터장으로 볼 때'의 계산이다. 연습문제 16.5.9 는 i번째 성분이 x_i 에 따르지 않는 벡터장의 발산이 0 임을 묻는다. 예시 '성분이 다항식인 벡터장'은 출처의 Sage 예와 같은 종류의 계산이다. Example 16.5.3 은 ⟨e^z, 1, xe^z⟩ 의 컬이 0 임을 계산하고 퍼텐셜을 구한다. (2)와 (6)의 (i)의 예이다. 연습문제 16.5.5 의 ⟨y, −x⟩ 는 예시 '한 축을 도는 흐름'에서 a = (0, 0, −1) 일 때의 처음 두 성분이고, 연습문제 16.5.6 의 ⟨x, y⟩ 는 (3)의 F(x) = x 에서 n = 2 인 경우이다."
   - ref: chen-napkin
     loc: "Integrating differential forms 장, Back to Earth: A comparison to what you learned in vector calculus 절, tex/diffgeo/stokes.tex:672–704, 743–809; 연습문제, tex/diffgeo/stokes.tex:868–877"
     checked: original
@@ -25,7 +25,7 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "8.3.3소절 Gradients, curves, and directional derivatives, p.40; 9.3.2소절 Vector fields, p.88"
     checked: original
-    note: "미분가능한 함수의 그래디언트를 정의한다. 연속미분가능한 함수에서는 이 항목의 정의와 같다. 9.3.2소절은 벡터장 v 의 선적분을 1-형식 v₁ dx₁ + ⋯ + v_n dx_n 의 적분으로 정하고, v 가 f 의 그래디언트일 때 f 를 v 의 퍼텐셜이라 한다. (1)의 (i)의 첫 식과 (2)이다."
+    note: "미분가능한 함수의 그래디언트를 정의한다. 연속미분가능한 함수에서는 이 항목의 정의와 같다. 9.3.2소절은 벡터장 v 의 선적분을 v(γ(t)) · γ′(t) 의 적분으로 정의하고, 정의를 풀면 1-형식 v₁ dx₁ + ⋯ + v_n dx_n 의 적분이 된다고 적으며, v 가 f 의 그래디언트일 때 f 를 v 의 퍼텐셜이라 한다. (1)의 (i)의 첫 식과 (2)이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

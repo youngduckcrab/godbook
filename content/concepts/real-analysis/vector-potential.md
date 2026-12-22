@@ -11,13 +11,13 @@ requires: [open-ball, euclidean-metric-on-rn, open-set-in-metric-space, standard
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "5. de Rham Cohomology, 3절의 Exercise 3, p.37; 1. Forms on Rn, 2절 뒤의 Exercise 1, p.6"
+    loc: "5. de Rham Cohomology, 3절의 Exercise 3, Exercise 4, p.37; 2. Stokes’ Theorem, 2절 뒤의 Exercise 8, p.16; 1. Forms on Rn, 2절 뒤의 Exercise 1, p.6"
     checked: original
-    note: "5장의 Exercise 3 은 ℝ³ 위의 벡터장이 컬로 쓰이는 것이 발산이 0 인 것과 같음을 보이라고 한다. (2)와 (3)을 U = ℝ³ 에서 합친 진술이고, 출처의 벡터장은 매끄럽다. 1장의 Exercise 1 은 2-형식 ω²_v 와 컬, 발산의 관계이고 (1)이 이것을 쓴다."
+    note: "5장의 Exercise 3 은 ℝ³ 위의 벡터장이 컬로 쓰이는 것이 발산이 0 인 것과 같음을 보이라고 한다. (2)와 (3)을 U = ℝ³ 에서 합친 진술이고, 출처는 벡터장이 몇 번 미분가능한지 적지 않는다. 1장의 Exercise 1 은 2-형식 ω²_v 와 컬, 발산의 관계이고 (1)이 이것을 쓴다. 2장의 Exercise 8 은 원점을 뺀 ℝ³ 에서 (x dy ∧ dz − y dx ∧ dz + z dx ∧ dy)/(x² + y² + z²)^{3/2} 이 닫혔지만 완전하지 않음을 보이라고 한다. 발산이 0 이지만 벡터 퍼텐셜이 없는 벡터장의 예이고, (3)의 결론이 별 모양이 아닌 U 에서는 성립하지 않을 수 있음을 보인다. 5장의 Exercise 4 는 3차원 원환면에서 발산이 0 이지만 컬이 아닌 벡터장을 만들라고 한다."
   - ref: guichard-calculus-online
-    loc: "16.5 Divergence and Curl, Theorem 16.5.1, Exercise 16.5.7"
+    loc: "16.5 Divergence and Curl, Theorem 16.5.1, Exercise 16.5.7, Exercise 16.5.9"
     checked: original
-    note: "Theorem 16.5.1 은 컬의 발산이 0 이라는 것이고, 증명은 Exercise 16.5.7 로 둔다. (2)와 같은 내용이다."
+    note: "Theorem 16.5.1 은 컬의 발산이 0 이라는 것이고, 증명은 Exercise 16.5.7 로 둔다. (2)와 같은 내용이다. Exercise 16.5.9 는 i번째 성분이 x_i 에 따르지 않는 벡터장의 발산이 0 임을 보이라고 하며, 예시 '더 간단한 벡터 퍼텐셜'의 e₃ 과 확인 질문 '축을 도는 흐름의 벡터 퍼텐셜'의 벡터장이 그런 꼴이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

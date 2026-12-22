@@ -11,13 +11,13 @@ requires: [open-ball, connected-space, euclidean-metric-on-rn, open-set-in-metri
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "1. Forms on Rn, 2절 뒤의 Exercise 2, p.6; 5. de Rham Cohomology, 1. Closed and exact forms, p.33–34, 2. Pullbacks in Cohomology, p.34–35"
+    loc: "1. Forms on Rn, 2절 뒤의 Exercise 2, p.6; 2. Stokes’ Theorem, 2절 뒤의 Exercise 8, p.16; 5. de Rham Cohomology, 1. Closed and exact forms, p.33–34, 2. Pullbacks in Cohomology, p.34–35"
     checked: original
-    note: "출처는 다양체 위의 매끄러운 형식에서 닫힌 형식과 완전 형식을 정의한다. 완전 형식은 닫혀 있다는 것, 닫힌 0-형식은 국소 상수라는 것, n-형식은 늘 닫혀 있다는 것(p.33), 닫힌 형식과 완전 형식의 쐐기곱(p.33–34), 당김이 두 성질을 지킨다는 것(p.34–35)이 이 항목의 (1), (6), (7), (2), (4)의 (i)에 해당한다. 출처는 형식이 매끄러운 경우만 다루므로 완전 형식이면 바로 닫혀 있다고 하지만, 이 항목은 η 가 한 번 연속미분가능하기만 해도 완전 형식이라 하므로 (1)에 두 번 연속미분가능하다는 가정을 둔다. 출처는 k = 0 이면 형식 0 도 완전하다고 하고, 이 항목은 0-형식에 이 말을 쓰지 않는다. 확인 질문 '직선 위의 1-형식'은 p.34 의 X = R 인 예와 겹친다."
+    note: "출처는 다양체 위의 매끄러운 형식에서 닫힌 형식과 완전 형식을 정의한다. 완전 형식은 닫혀 있다는 것, 닫힌 0-형식은 국소 상수라는 것, n-형식은 늘 닫혀 있다는 것(p.33), 닫힌 형식과 완전 형식의 쐐기곱(p.33–34), 당김이 두 성질을 지킨다는 것(p.34–35)이 이 항목의 (1), (6), (7), (2), (4)의 (i)에 해당한다. 출처는 형식이 매끄러운 경우만 다루므로 완전 형식이면 바로 닫혀 있다고 하지만, 이 항목은 η 가 한 번 연속미분가능하기만 해도 완전 형식이라 하므로 (1)에 두 번 연속미분가능하다는 가정을 둔다. 출처는 k = 0 이면 형식 0 도 완전하다고 하고, 이 항목은 0-형식에 이 말을 쓰지 않는다. 확인 질문 '직선 위의 1-형식'은 p.34 의 X = R 인 예와 겹친다. 예시 '조각마다 다른 상수인 닫힌 0-형식'은 p.33 이 닫힌 0-형식을 연결 성분마다 상수인 함수라고 적는 것의 예이다. 1장의 Exercise 2 도 두 낱말을 정의한다. 2장의 Exercise 8 은 원점을 뺀 ℝ³ 에서 닫혔지만 완전하지 않은 2-형식을 다룬다."
   - ref: chen-napkin
-    loc: "Differential forms 장, Closed and exact forms 절, tex/diffgeo/forms.tex:706–717"
+    loc: "Differential forms 장, Closed and exact forms 절, tex/diffgeo/forms.tex:706–717; Integrating differential forms 장, 연습문제, tex/diffgeo/stokes.tex:899–909"
     checked: original
-    note: "닫힌 형식과 완전 형식의 정의가 있고, 완전 형식이 닫혀 있다는 것은 독자에게 묻는 문제로 둔다. 출처는 k = 0 이면 α = 0 일 때만 완전하다고 정한다."
+    note: "닫힌 형식과 완전 형식의 정의가 있고, 완전 형식이 닫혀 있다는 것은 독자에게 묻는 문제로 둔다. 출처는 k = 0 이면 α = 0 일 때만 완전하다고 정한다. stokes.tex 의 899–909행은 완전 형식을 다시 정의하고, 평면의 완전 1-형식을 동심원 둘을 따라 적분한 값이 같음을 보이라고 한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

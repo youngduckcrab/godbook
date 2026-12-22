@@ -11,17 +11,17 @@ requires: [open-set-in-metric-space, euclidean-metric-on-rn, standard-inner-prod
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Differential forms 장, Closed and exact forms 절, Example (The angle form), tex/diffgeo/forms.tex:724–746, 그 뒤의 설명, 748–754"
+    loc: "Differential forms 장, Closed and exact forms 절, Example (The angle form), tex/diffgeo/forms.tex:724–746, 그 뒤의 설명, 748–754; Integrating differential forms 장, 연습문제, tex/diffgeo/stokes.tex:899–909"
     checked: original
-    note: "각 형식을 정하고, 닫혀 있지만 원점을 한 바퀴 돌 수 있으므로 완전하지 않다고 설명한다. (1)이고, 직관의 첫 문단이 이 설명을 따른다. 출처는 이것을 계산으로 증명하지는 않는다."
+    note: "각 형식을 정하고, 닫혀 있지만 원점을 한 바퀴 돌 수 있으므로 완전하지 않다고 설명한다. (1)이고, 직관의 첫 문단이 이 설명을 따른다. 출처의 이 자리는 설명이고 적분을 계산하지 않는다. stokes.tex 의 899–909행은 평면의 완전 1-형식을 동심원 둘을 따라 적분한 값이 같음을 보이라는 연습문제이다."
   - ref: sadun-differential-forms
     loc: "1. Forms on Rn, 2절 뒤의 Exercise 2, p.6; 2. Stokes’ Theorem, 2절 뒤의 Exercise 7, Exercise 10, p.16"
     checked: original
     note: "1장의 Exercise 2 는 이 형식이 닫혀 있음을 보이라고 하고, 2장의 Exercise 7 은 완전하지 않음을 보이라고 한다. Exercise 10 은 원점을 도는 횟수가 k 인 사상으로 당겨 적분하면 2πk 라는 것이다."
   - ref: lebl-basic-analysis-2
-    loc: "9.3절 Path independence, 9.3.1소절 Path independent integrals, Example 9.3.7, p.88; 9.3.3소절 Exercises, Exercise 9.3.5, p.89, Exercise 9.3.10, p.90"
+    loc: "9.3절 Path independence, 9.3.1소절 Path independent integrals, Example 9.3.7, p.88; 9.2.2소절 Path integral of a one-form, Example 9.2.11, p.75; 9.3.3소절 Exercises, Exercise 9.3.5, 9.3.6, p.89, Exercise 9.3.10, p.90"
     checked: original
-    note: "Example 9.3.7 은 푸앵카레 보조정리에서 U 에 대한 가정이 필요함을 이 1-형식으로 보인다. 단위원을 따라 적분하면 2π 인데, df = ω 인 f 가 있으면 0 이어야 한다는 것이다. (2)의 (i)의 증명이 같은 방법을 반지름이 r 인 원에 쓴다. Exercise 9.3.5 는 음의 x축과 원점을 뺀 평면이 별 모양임을 묻는다."
+    note: "Example 9.3.7 은 푸앵카레 보조정리에서 U 에 대한 가정이 필요함을 이 1-형식으로 보인다. 단위원을 따라 적분하면 2π 인데(이 계산은 Example 9.2.11 에 있다), df = ω 인 f 가 있으면 0 이어야 한다는 것이다. (2)의 (i)의 증명이 같은 방법을 반지름이 r 인 원에 쓴다. Exercise 9.3.5 는 음의 x축과 원점을 뺀 평면이 별 모양임을 보이고 기준점이 될 수 있는 점을 모두 찾으라고 한다. 이 집합이 (3)의 H 이다. Exercise 9.3.6 은 두 열린집합의 교집합이 경로연결이면 외미분이 같은 두 함수를 하나로 붙일 수 있다는 것이고, (4)는 교집합 H ∩ H′ 이 두 조각이라 붙일 수 없는 경우이다. Exercise 9.3.10 은 닫힌 경로를 따른 이 형식의 적분이 2π 의 정수배이고 그 정수가 원점을 도는 횟수라는 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

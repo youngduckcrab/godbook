@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "1장은 dx_1, …, dx_n 을 뜻 없는 기호로 두고 Σ_I f_I(x) dx_I 꼴의 식을 k-형식이라 하며, 크기순 번호만 쓰는 것이 보통이라고 적는다(p.4). 3장 5절은 k-형식을 점 x 에서의 값이 접벡터 k 개를 받는 교대텐서인 것으로 다시 정하고, 두 정의가 ℝⁿ 에서 같다고 설명한다. 이 항목은 뒤의 정의를 쓰고 앞의 식을 (1)에서 얻는다. 출처의 dx_i 는 그 식의 기호와 쌍대기저를 함께 뜻한다. 1장 1절의 곱의 규칙은 (2)의 (iii)과 같은 내용이다."
   - ref: chen-napkin
-    loc: "Differential forms 장, Pictures of differential forms 절, tex/diffgeo/forms.tex:80–93; Differential forms 절, tex/diffgeo/forms.tex:244–287"
+    loc: "Differential forms 장, Pictures of differential forms 절, tex/diffgeo/forms.tex:80–93; Differential forms 절, tex/diffgeo/forms.tex:244–327"
     checked: original
     note: "출처는 k-형식을 U 에서 ⋀^k(V^∨) 로 가는 무한 번 미분가능한 사상으로 정의하고, 기저를 잡아 α = Σ_I f_I de_I 로 줄여 쓴다. 이 항목은 연속도 요구하지 않고 매끄러움을 따로 말한다. 출처의 ⋀^k(V^∨) 자리에는 교대형식의 공간을 둔다. 291–308행은 1-형식의 곱의 값을 행렬식으로 정하며, (3)의 증명이 쓰는 dx_I 의 정의와 같은 식이다. 310–327행은 ℝ³ 의 2-형식을 한 점에서 두 벡터에 쓰는 계산이고, 예시 '한 점에서 두 벡터를 넣은 값'과 같은 종류의 계산이다."
   - ref: lebl-basic-analysis-2
     loc: "9.2.2소절 Path integral of a one-form, Definition 9.2.7, p.74"
     checked: original
-    note: "출처는 연속함수 ω_1, …, ω_n 으로 만든 ω = ω_1 dx_1 + ω_2 dx_2 + ⋯ + ω_n dx_n 꼴의 대상을 one-form 이라 한다. 이 항목의 연속인 1-형식에 해당한다. 출처의 정의역은 ℝⁿ 의 아무 부분집합이고, dx_i 가 무엇인지는 따로 정하지 않는다."
+    note: "출처는 연속함수 ω_1, …, ω_n 으로 만든 ω = ω_1 dx_1 + ω_2 dx_2 + ⋯ + ω_n dx_n 꼴의 대상을 one-form 이라 한다. 이 항목의 연속인 1-형식에 해당한다. 출처의 정의역은 ℝⁿ 의 아무 부분집합이고, 정의는 ω 를 그런 꼴의 대상이라고만 하며, dx_j 는 경로를 따라 적분할 때 γ_j′(t) dt 가 된다고 설명한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -11,9 +11,9 @@ requires: [set-operations, real-function-space, finite-sum-of-vectors, linear-ma
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "4. Integration, 3절 Integration Over Manifolds, 형식 ω 의 정의, p.30, i_w α 의 정의와 Exercise 3, 4, p.31; 1. Forms on Rn, 2절 Derivatives of forms, Exercise 1, p.6"
+    loc: "4. Integration, 3절 Integration Over Manifolds, 형식 ω 의 정의, p.30, i_w α 의 정의와 Exercise 3, 4, p.31; 1. Forms on Rn, 2절 Derivatives of forms, Exercise 1, p.6; 3. Tensors, 2절 Alternating Tensors, Exercise 7, p.21"
     checked: original
-    note: "출처는 k-형식 α 와 벡터장 w 에 대해 첫째 자리에 w 를 넣은 (k − 1)-형식을 i_w α 로 정의하고(p.31), i_v i_w = −i_w i_v 라고 적는다. (2)의 (i)이다. p.30 의 ω(v_1, …, v_{n−1}) = dV(n, v_1, …, v_{n−1}) 은 단위법선 n 의 유량 형식과 같은 식이다. 연습문제 3 은 ℝ³ 에서 i_v(dx ∧ dy ∧ dz) 의 두 벡터에서의 값이 두 벡터가 만드는 평행사변형을 지나는 v 의 유량임을 보이라는 것이고, (7)의 (ii)가 그 값의 식이다. 1장의 연습문제 1 은 벡터장 v 에 1-형식 ω^1_v = v1 dx + v2 dy + v3 dz 와 2-형식 ω^2_v = v1 dy ∧ dz + v2 dz ∧ dx + v3 dx ∧ dy 를 대응시킨다. 점마다 보면 (5)의 일 형식과 (7)의 (i)의 유량 형식이고, 4장의 연습문제 4 는 i_v(dx ∧ dy ∧ dz) 가 앞에서 무엇이라 부른 것인지 묻는다."
+    note: "출처는 k-형식 α 와 벡터장 w 에 대해 첫째 자리에 w 를 넣은 (k − 1)-형식을 i_w α 로 정의하고(p.31), i_v i_w = −i_w i_v 라고 적는다. (2)의 (i)이다. p.30 의 ω(v_1, …, v_{n−1}) = dV(n, v_1, …, v_{n−1}) 은 단위법선 n 의 유량 형식과 같은 식이다. 연습문제 3 은 ℝ³ 에서 i_v(dx ∧ dy ∧ dz) 의 두 벡터에서의 값이 두 벡터가 만드는 평행사변형을 지나는 v 의 유량임을 보이라는 것이고, (7)의 (ii)가 그 값의 식이다. 1장의 연습문제 1 은 벡터장 v 에 1-형식 ω^1_v = v1 dx + v2 dy + v3 dz 와 2-형식 ω^2_v = v1 dy ∧ dz + v2 dz ∧ dx + v3 dx ∧ dy 를 대응시킨다. 점마다 보면 (5)의 일 형식과 (7)의 (i)의 유량 형식이고, 4장의 연습문제 4 는 i_v(dx ∧ dy ∧ dz) 가 앞에서 무엇이라 부른 것인지 묻는다. 3장의 연습문제 7 은 두 벡터를 세 좌표평면으로 정사영한 평행사변형의 부호 있는 넓이를 쌍대기저의 쐐기곱으로 적는 것이고, 그 세 수가 (7)의 (i)의 dx_i ∧ dx_j 의 값이다(x-z 평면의 것은 부호가 반대이다)."
   - ref: chen-napkin
     loc: "Integrating differential forms 장, Back to Earth: A comparison to what you learned in vector calculus 절, 1-forms and 2-forms, tex/diffgeo/stokes.tex:672–741"
     checked: original

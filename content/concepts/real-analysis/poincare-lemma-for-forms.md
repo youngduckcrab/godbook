@@ -11,9 +11,9 @@ requires: [open-ball, power-function-is-continuous, derivative-of-power, derivat
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "5. de Rham Cohomology, 3. Integration over a fiber and the Poincare Lemma, Theorem 3.1, p.35–36, Theorem 3.2, p.37; 1. Forms on Rn, 2절 뒤의 Exercise 2, p.6"
+    loc: "5. de Rham Cohomology, 3. Integration over a fiber and the Poincare Lemma, Theorem 3.1, p.35–36, Theorem 3.2, Exercise 2, Exercise 6, p.37; 1. Forms on Rn, 2절 뒤의 Exercise 2, p.6"
     checked: original
-    note: "출처의 Theorem 3.2 는 ℝⁿ 이나 그것과 미분동형인 다양체 위에서 1차 이상의 닫힌 형식이 모두 완전하다고 진술하고, 증명은 Theorem 3.1 의 따름이다. Theorem 3.1 의 증명은 ℝ × X 위의 형식에서 dt 가 든 부분을 t 로 적분하는 연산 P 를 만들고 1 − π*s₀* = dP + Pd 를 계산한다. 이 항목은 별 모양 열린집합 위에서 기준점으로 가는 선분을 따라 바로 적분하고, 같은 꼴의 등식 (2)를 좌표 없는 외미분의 식과 미적분의 기본정리로 증명한다. 출처의 형식은 매끄럽고, 이 항목은 필요한 만큼의 미분가능성을 (1)에서 따로 본다. 확인 질문 '직선 위에서 (5)'는 p.34 의 X = R 인 예와 겹친다."
+    note: "출처의 Theorem 3.2 는 ℝⁿ 이나 그것과 미분동형인 다양체 위에서 1차 이상의 닫힌 형식이 모두 완전하다고 진술하고, 증명은 Theorem 3.1 의 따름이다. Theorem 3.1 의 증명은 ℝ × X 위의 형식에서 dt 가 든 부분을 t 로 적분하는 연산 P 를 만들고 1 − π*s₀* = dP + Pd 를 계산한다. 이 항목은 별 모양 열린집합 위에서 기준점으로 가는 선분을 따라 바로 적분하고, 같은 꼴의 등식 (2)를 좌표 없는 외미분의 식과 미적분의 기본정리로 증명한다. 출처의 형식은 매끄럽고, 이 항목은 필요한 만큼의 미분가능성을 (1)에서 따로 본다. 확인 질문 '직선 위에서 (5)'는 p.34 의 X = R 인 예와 겹친다. 5장의 Exercise 2 는 ℝ³ 에서 벡터장이 그래디언트인 것이 컬이 0 인 것과 같다는 것이고 (4)에서 U = ℝ³ 인 경우이다. Exercise 6 은 ℝⁿ 이 한 점으로 변형 수축되는 것으로 같은 정리를 다시 얻는다. 반례 '원점을 뺀 직선 위의 0-형식'은 p.33 의 닫힌 0-형식은 국소 상수라는 말의 예이다."
   - ref: lebl-basic-analysis-2
     loc: "9.3절 Path independence, 9.3.1소절 Path independent integrals, Definition 9.3.5, p.86, Theorem 9.3.6 과 그 증명, p.87"
     checked: original

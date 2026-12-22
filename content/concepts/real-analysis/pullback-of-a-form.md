@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처의 1장은 함수의 당김이 합성이고 쐐기곱과 외미분을 지키는 선형사상으로 당김을 정하고, 식 (6)을 얻는다. 3장 5절은 미분으로 벡터를 옮겨 재는 정의에서 같은 식을 얻는다. 이 항목은 뒤의 정의를 쓴다. 식 (6)이 (3)의 (ii)이고, 증명에 나오는 g^*(dy^i) = dg^i 가 (3)의 (i)의 특수한 경우이다. Theorem 3.1 의 (1)은 k = 0 인 당김의 정의이고, 그 (2)는 이 항목의 (2)의 셋째 등식이다. Theorem 3.1 의 (3), 곧 당김과 외미분의 순서 바꾸기는 여기서 함수에 대해서만 보인다. 연습문제 4 는 (5)에서 f = 1 인 경우이다. 연습문제 5 와 3장의 연습문제 15 는 (4)의 합성이다. 연습문제 6 은 극좌표 사상과 그 역사상으로 형식을 당기는 계산이다."
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, Pullbacks 절, tex/diffgeo/stokes.tex:96–196; Cells 절, tex/diffgeo/stokes.tex:232–251; 연습문제, tex/diffgeo/stokes.tex:879–887, 911–953"
+    loc: "Integrating differential forms 장, Pullbacks 절, tex/diffgeo/stokes.tex:96–196; Cells 절, tex/diffgeo/stokes.tex:232–251; Back to Earth: A comparison to what you learned in vector calculus 절, Change of variables, tex/diffgeo/stokes.tex:832–844; 연습문제, tex/diffgeo/stokes.tex:879–887, 911–953"
     checked: original
-    note: "150–157행의 정의가 이 항목의 정의와 같다. 169–173행이 (3)의 (ii)의 식이고, 출처는 두 정의가 같다는 확인을 'A diligent reader can check these definitions are equivalent.' 라는 말로 독자에게 맡긴다. 188–194행은 선형성, 쐐기곱, 합성의 순서를 적고 증명하지 않는다. (2)와 (4)이다. 175–185행은 ℝ² 에서 ℝ³ 으로 가는 사상으로 2-형식을 당기는 계산이고, 예시 '평면에서 공간으로 가는 사상으로 당기기'와 같은 종류의 계산이다. 232–251행과 연습문제(911–953행)는 극좌표와 구면 좌표로 부피 형식을 당기는 계산이고 (5)의 경우이다. 879–887행의 연습문제는 당김과 외미분의 순서를 바꾸는 것이고, (3)의 (i)은 0-형식인 경우이다."
+    note: "150–157행의 정의가 이 항목의 정의와 같다. 169–173행이 (3)의 (ii)의 식이고, 출처는 두 정의가 같다는 확인을 'A diligent reader can check these definitions are equivalent.' 라는 말로 독자에게 맡긴다. 188–194행은 선형성, 쐐기곱, 합성의 순서를 적고 증명하지 않는다. (2)와 (4)이다. 175–185행은 ℝ² 에서 ℝ³ 으로 가는 사상으로 2-형식을 당기는 계산이고, 예시 '평면에서 공간으로 가는 사상으로 당기기'와 같은 종류의 계산이다. 232–251행과 연습문제(911–953행)는 극좌표와 구면 좌표로 부피 형식을 당기는 계산이고 (5)의 경우이다. 879–887행의 연습문제는 당김과 외미분의 순서를 바꾸는 것이고, (3)의 (i)은 0-형식인 경우이다. 832–844행은 2차원에서 f · e_1^∨ ∧ e_2^∨ 의 당김을 (f ∘ φ) det(Dφ) du ∧ dv 로 적고, 극좌표에서 이 행렬식이 r 이라고 한다. (5)에서 n = 2 인 경우이다. 출처는 적분에 방향이 있으므로 절댓값이 필요 없다고 적고, 이 항목의 직관도 변수 바꾸기 정리의 절댓값과 견준다."
   - ref: hulak-stokes-singular-cubes
-    loc: "2.2절 True Pullback via Fréchet Derivative, Definition 2.5, p.6"
+    loc: "2.2절 True Pullback via Fréchet Derivative, Definition 2.5, p.6; 2.4절, p.8"
     checked: original
-    note: "ℝ^d 에서 ℝ^m 으로 가는 매끄러운 사상에 의한 k-형식의 당김을 이 항목과 같은 식으로 정의한다."
+    note: "ℝ^d 에서 ℝ^m 으로 가는 매끄러운 사상에 의한 k-형식의 당김을 이 항목과 같은 식으로 정의한다. p.8 은 원환을 매개하는 사상 σ(r, θ) = ((1 + r) cos 2πθ, (1 + r) sin 2πθ) 로 dx ∧ dy 를 당긴 계수가 det Dσ = 2π(1 + r) 이라고 계산한다. (5)에서 n = 2 인 경우의 예이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -11,15 +11,15 @@ requires: [function-composition, sum-over-a-finite-set, number-of-subsets-of-giv
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "1. Forms on Rn, 3절 Pullbacks, Theorem 3.1 의 (3) 과 그 증명, Exercise 3, p.7"
+    loc: "1. Forms on Rn, 3절 Pullbacks, Theorem 3.1 의 (3) 과 그 증명, Exercise 3, p.7; 3. Tensors, 5절 Reconciliation, p.25"
     checked: original
-    note: "출처는 당김을 정하는 세 성질 가운데 하나로 g^*(dα) = d(g^*(α)) 를 적고, 그 확인을 'left as an exercise in definition-chasing' 이라 하며 연습문제 3 으로 둔다. 출처의 사상은 smooth map 이다. 이 항목은 사상이 몇 번 연속미분가능해야 하는지를 (1)과 (2)로 나누어 적고 증명한다."
+    note: "출처는 당김을 정하는 세 성질 가운데 하나로 g^*(dα) = d(g^*(α)) 를 적고, 그 확인을 'left as an exercise in definition-chasing' 이라 하며 연습문제 3 으로 둔다. 출처의 사상은 smooth map 이다. 이 항목은 사상이 몇 번 연속미분가능해야 하는지를 (1)과 (2)로 나누어 적고 증명한다. 3장 5절은 미분으로 벡터를 옮기는 당김의 정의에서도 같은 식이 나오므로 이 등식이 따라온다고 적는다."
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, 연습문제, tex/diffgeo/stokes.tex:879–887; Differential forms 장, Exterior derivatives 절, tex/diffgeo/forms.tex:457–459"
+    loc: "Integrating differential forms 장, 연습문제, tex/diffgeo/stokes.tex:879–887; Differential forms 장, Exterior derivatives 절, tex/diffgeo/forms.tex:457–458"
     checked: original
-    note: "879–887행의 연습문제가 (2)이다. 457–459행은 외미분이 기저를 고르는 데 따르지 않는다고 적는다. (4)는 선형사상이 아닌 사상으로 좌표를 바꿀 때의 진술이다."
+    note: "879–887행의 연습문제가 (2)이다. 457–458행은 외미분이 기저를 고르는 데 따르지 않는다고 적는다. (4)는 이것을 선형이 아닌 사상으로 좌표를 바꿀 때까지 넓힌 진술이다."
   - ref: hulak-stokes-singular-cubes
-    loc: "2.3절 Proof Strategy, Step 1: Naturality of pullback, p.6"
+    loc: "2.3절 Proof Strategy, Step 1: Naturality of pullback, pp.6–7"
     checked: original
     note: "모든 횟수로 미분가능한 사상과 형식에서 (2)의 등식을 적고, 형식화 라이브러리 mathlib4 의 정리 extDeriv_pullback 을 인용한다."
 status: reviewed

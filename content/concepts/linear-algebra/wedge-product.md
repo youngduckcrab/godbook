@@ -10,13 +10,13 @@ summary: k-교대형식과 l-교대형식을 곱해 (k + l)-교대형식을 만�
 requires: [set-operations, finite-set, number-of-elements-is-unique, disjoint-union-count, subset-of-finite-set, injective-surjective-bijective, function-composition, real-function-space, finite-sum-of-vectors, linear-map, power-of-a-real-number, increasing-listing-of-finite-set, number-of-subsets-of-given-size, sum-over-a-finite-set, alternating-form, basis-of-alternating-forms]
 sources:
   - ref: sadun-differential-forms
-    loc: "3. Tensors, 2절 Alternating Tensors, p.20; 1. Forms on Rn, 1절 What is a form?, pp.4–5; 4. Integration, 2절 Integrals in 2 or More Dimensions, p.29"
+    loc: "3. Tensors, 2절 Alternating Tensors, pp.19–20; 1. Forms on Rn, 1절 What is a form?, pp.4–5; 4. Integration, 2절 Integrals in 2 or More Dimensions, p.29"
     checked: original
     note: "출처는 α ∧ β = C_{k,ℓ}Alt(α ⊗ β) 로 정의한다. Alt 는 k개의 자리의 모든 치환에 부호를 붙여 더하고 k! 로 나눈 것이다(p.19). 상수 C_{k,ℓ} 를 정하는 두 관습을 견주어, 'Most authors, including Spivak' 이 (k + ℓ)!/(k!ℓ!) 을 쓰고 Guillemin 과 Pollack 은 1 을 쓴다고 적으며, 출처 자신은 앞의 것을 쓴다. 앞의 상수를 쓰면 이 항목의 정의와 값이 같다. 치환 (k + ℓ)! 개를 처음 k 자리에 들어가는 번호의 집합 J 로 묶으면 묶음마다 같은 항이 k!ℓ! 개씩 나오기 때문이다. 1장 1절은 dx^i 들의 형식적인 곱에서 I 와 J 가 만나면 dx^I ∧ dx^J = 0 이고, 0-형식과의 곱은 보통의 곱이라고 적는다. (7)과 (5)에 해당한다. 4장 2절은 상수가 1 이면 dx ∧ dy 의 값이 직사각형 넓이의 절반이 된다고 적는다."
   - ref: chen-napkin
     loc: "Differential forms 장, Digression: ⋀^k(V^∨) versus (⋀^k(V))^∨ 절, tex/diffgeo/forms.tex:579–617"
     checked: original
-    note: "610–615행은 2-형식 α 와 1-형식 β 에 대해 (α ∧ β) 의 세 벡터에서의 값을 α(v_1 ∧ v_2)β(v_3) − α(v_1 ∧ v_3)β(v_2) + α(v_2 ∧ v_3)β(v_1) 로 적는다. 정의에서 k = 2, l = 1 인 경우이고 (6)의 (iii)이다. 579–592행은 평균을 내는 방식으로 곱을 정하면 e_1^∨ ∧ e_2^∨ 의 (e_1, e_2) 에서의 값이 1/2 이 되어 k! 을 곱해 고쳐야 한다고 적는다."
+    note: "610–615행은 2-형식 α 와 1-형식 β 에 대해 (α ∧ β) 의 세 벡터에서의 값을 α(v_1 ∧ v_2)β(v_3) − α(v_1 ∧ v_3)β(v_2) + α(v_2 ∧ v_3)β(v_1) 로 적는다. 정의에서 k = 2, l = 1 인 경우이고 (6)의 (iii)이다. 579–592행은 평균을 내는 방식으로 곱을 정하면 e_1^∨ ∧ e_2^∨ 의 (e_1, e_2) 에서의 값이 1/2 이 되어 k! 을 곱해 고쳐야 한다고 적는다. 594–604행은 dx ∧ dy 와 dz 의 표준기저에서의 값이 1 이고 그 곱의 e_1, e_2, e_3 에서의 값이 1 이어야 한다고 적는다. (7)의 (i)에서 I = {1, 2}, J = {3} 인 경우이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

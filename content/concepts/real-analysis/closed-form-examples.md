@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "(4)와 (5)에서 쓰는 각 형식의 출처이다."
   - ref: lebl-basic-analysis-2
-    loc: "9.3절 Path independence, 9.3.1소절 Path independent integrals, Theorem 9.3.6 과 Example 9.3.7, p.87–88"
+    loc: "9.3절 Path independence, 9.3.1소절 Path independent integrals, Theorem 9.3.6 과 Example 9.3.7, p.87–88; 9.3.3소절 Exercises, Exercise 9.3.5, p.89"
     checked: original
-    note: "별 모양이라는 가정과, 그 가정이 없을 때 결론이 성립하지 않는 예이다. (4)–(6)은 같은 물음을 다른 정의역에서 본다."
+    note: "별 모양이라는 가정과, 그 가정이 없을 때 결론이 성립하지 않는 예이다. (4)–(6)은 같은 물음을 다른 정의역에서 본다. 확인 질문 '소용돌이 모양의 1-형식'에서 쓰는 잘린 평면 H 가 별 모양이라는 것은 Exercise 9.3.5 이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

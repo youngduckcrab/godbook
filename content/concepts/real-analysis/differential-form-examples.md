@@ -11,17 +11,17 @@ requires: [real-number-arithmetic, standard-basis, linear-map, determinant, stan
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Integrating differential forms 장, Cells 절, tex/diffgeo/stokes.tex:232–251; 연습문제, tex/diffgeo/stokes.tex:889–897, 911–953; Differential forms 장, Tangential remark: Arc length ds is not a 1-form 절, tex/diffgeo/forms.tex:619–704; Closed and exact forms 절, tex/diffgeo/forms.tex:724–746; 연습문제, tex/diffgeo/forms.tex:757–761"
+    loc: "Integrating differential forms 장, Cells 절, tex/diffgeo/stokes.tex:232–251; 연습문제, tex/diffgeo/stokes.tex:889–897, 911–953; Differential forms 장, Pictures of differential forms 절, tex/diffgeo/forms.tex:95–105; Tangential remark: Arc length ds is not a 1-form 절, tex/diffgeo/forms.tex:619–704; Closed and exact forms 절, tex/diffgeo/forms.tex:724–746; 연습문제, tex/diffgeo/forms.tex:757–761"
     checked: original
-    note: "232–251행이 (1)의 계산이다. 911–953행의 구면 좌표는 z축에서 잰 각 φ 를 둘째 자리에 쓰므로 계수가 ρ² sin φ 이고, (2)는 경도를 둘째, 위도를 셋째 자리에 쓴다. 724–746행은 각 형식을 정의하고 닫혔음을 직접 확인할 수 있다고 적으며, 757–761행의 연습문제가 그 확인이다. (3)의 (ii)이다. 619–704행은 호의 길이 ds 가 1-형식이 아닌 까닭을 설명하고, 889–897행의 연습문제는 적분이 모든 곡선의 길이를 주는 1-형식이 없음을 보이라고 하며 그 힌트가 (4)의 식 α_p(v) = ‖v‖ 를 적는다."
+    note: "232–251행이 (1)의 계산이다. 911–953행의 구면 좌표는 z축에서 잰 각 φ 를 둘째 자리에 쓰므로 계수가 ρ² sin φ 이고, (2)는 경도를 둘째, 위도를 셋째 자리에 쓴다. 724–746행은 각 형식을 정의하고 닫혔음을 직접 확인할 수 있다고 적으며, 757–761행의 연습문제가 그 확인이다. (3)의 (ii)이다. forms.tex 의 95–105행과 619–704행은 호의 길이 ds 가 1-형식이 아닌 까닭을 설명하고(687행은 ds_p(v) = ‖v‖ 로 적는다), 889–897행의 연습문제는 적분이 모든 곡선의 길이를 주는 1-형식이 없음을 보이라고 하며 그 힌트가 (4)의 식 α_p(v) = ‖v‖ 를 적는다."
   - ref: sadun-differential-forms
-    loc: "1. Forms on Rn, 2절 뒤의 Exercise 2, p.6; 3절 Pullbacks, Exercise 6, pp.7–8"
+    loc: "1. Forms on Rn, 2절 뒤의 Exercise 2, p.6; 3절 Pullbacks, Exercise 6, pp.7–8; 4. Integration, 2절 Integrals in 2 or More Dimensions, Exercise 1, p.29"
     checked: original
-    note: "연습문제 2 는 (x dy − y dx)/(x² + y²) 의 외미분이 0 임을 보이라는 것이고 (3)의 (ii)이다. 연습문제 6 은 극좌표 사상으로 dx, dy, dx ∧ dy 를 당기는 계산이고 (1)이다. 출처의 극좌표 사상은 단사인 정의역 (0, ∞) × (0, 2π) 위의 것이다."
+    note: "연습문제 2 는 (x dy − y dx)/(x² + y²) 의 외미분이 0 임을 보이라는 것이고 (3)의 (ii)이다. 연습문제 6 은 극좌표 사상으로 dx, dy, dx ∧ dy 를 당기는 계산이고 (1)이다. 출처의 극좌표 사상은 단사인 정의역 (0, ∞) × (0, 2π) 위의 것이다. 4장의 연습문제 1 은 극좌표의 작은 직사각형의 두 변에서 dx ∧ dy 의 값을 구하는 것이고, (1)의 계수 y₁ 이 뜻하는 것과 같은 계산이다."
   - ref: lebl-basic-analysis-2
-    loc: "9.2.2소절 Path integral of a one-form, Example 9.2.8, p.74"
+    loc: "9.2.2소절 Path integral of a one-form, Example 9.2.8, p.74; 9.3.1소절 Path independent integrals, Example 9.3.7, p.88; 8.5절의 Exercise 8.5.8, p.59"
     checked: original
-    note: "(3)의 각 형식을 원점을 뺀 평면 위의 1-형식의 예로 든다. 이름은 붙이지 않는다."
+    note: "(3)의 각 형식을 원점을 뺀 평면 위의 1-형식의 예로 든다. 이름은 붙이지 않는다. Example 9.3.7 은 그 두 계수의 편도함수가 같음을 계산하고, (3)의 (ii)의 dϑ = 0 이다. Exercise 8.5.8 은 (1)에서 p = 0 인 극좌표 사상이 연속미분가능하고 r ≠ 0 에서 미분이 가역임을 보이라고 한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -10,9 +10,9 @@ summary: ℝⁿ 의 벡터 k개를 받아 실수를 내는 함수가 자리마�
 requires: [finite-set, real-function-space, finite-sum-of-vectors, linear-map, linear-maps-form-a-vector-space, subspace, linear-combination-and-span, linear-independence, linear-dependence-criterion, dimension, independent-and-spanning-bounds, symmetric-group, cycle-permutation, finite-product-in-a-group, product-of-transpositions, sign-of-a-permutation, mathematical-induction]
 sources:
   - ref: sadun-differential-forms
-    loc: "3. Tensors, 2절 Alternating Tensors, p.19; 1. Forms on Rn, 1절 What is a form?, p.4"
+    loc: "3. Tensors, 2절 Alternating Tensors, p.19, Exercise 7, p.21; 1. Forms on Rn, 1절 What is a form?, p.4"
     checked: original
-    note: "출처는 벡터공간 V 위의 k-텐서 α 가 모든 치환 σ 에서 α(v_{σ1}, …, v_{σk}) = sign(σ)α(v_1, …, v_k) 일 때 alternating 이라 하고, 그 전체를 Λ^k(V*) 로 쓰며 Λ^1(V*) = V*, Λ^0(V*) = ℝ 라고 적는다. 이 항목은 V = ℝⁿ 에서 '서로 다른 두 자리의 벡터가 같으면 0' 을 정의로 삼고 출처의 조건을 (4)로 얻는다. 거꾸로 출처의 조건에서 이 정의가 나오는 것은 확인 질문 '부호가 바뀌는 것으로 정의해도 되는가'와 같은 계산이다. 1장 1절은 ℝ³ 에 차수가 3보다 큰 형식은 0 뿐이라고 적는다. (5)의 (iv)에서 n = 3 인 경우이다."
+    note: "출처는 벡터공간 V 위의 k-텐서 α 가 모든 치환 σ 에서 α(v_{σ1}, …, v_{σk}) = sign(σ)α(v_1, …, v_k) 일 때 alternating 이라 하고, 그 전체를 Λ^k(V*) 로 쓰며 Λ^1(V*) = V*, Λ^0(V*) = ℝ 라고 적는다. 이 항목은 V = ℝⁿ 에서 서로 다른 두 자리의 벡터가 같으면 0 이라는 조건을 정의로 삼고 출처의 조건을 (4)로 얻는다. 거꾸로 출처의 조건에서 이 정의가 나오는 것은 확인 질문 '부호가 바뀌는 것으로 정의해도 되는가'와 같은 계산이다. 1장 1절은 ℝ³ 에 차수가 3보다 큰 형식은 0 뿐이라고 적는다. (5)의 (iv)에서 n = 3 인 경우이다. 예시 '공간에서 두 좌표만 보는 형식'의 α 는 연습문제 7 의 β, 곧 두 벡터를 x-z 평면으로 정사영해 만든 평행사변형의 부호 있는 넓이와 같은 형식이다."
   - ref: chen-napkin
     loc: "Differential forms 장, Digression: ⋀^k(V^∨) versus (⋀^k(V))^∨ 절, tex/diffgeo/forms.tex:465–617"
     checked: original

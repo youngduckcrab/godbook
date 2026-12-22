@@ -11,13 +11,13 @@ requires: [finite-set, real-function-space, finite-sum-of-vectors, linear-map, s
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "3. Tensors, 2절 Alternating Tensors, pp.20–21; Exercise 7, 8, 9, 10, p.21; 1. Forms on Rn, 1절 What is a form?, p.4"
+    loc: "3. Tensors, 2절 Alternating Tensors, p.21; Exercise 7, 8, 9, 10, p.21; 1. Forms on Rn, 1절 What is a form?, p.4"
     checked: original
-    note: "출처는 φ^I = φ^{i_1} ∧ ⋯ ∧ φ^{i_k} (번호는 크기순) 들이 Λ^k(V*) 의 기저이고 차원이 n!/(k!(n − k)!) 이라고, dx^i 들의 쐐기곱에서 얻은 결과를 옮겨 적는다. (2)와 (4)는 연습문제 8 과 9 에 있다. 연습문제 8 은 번호의 두 열이 서로의 치환이면 ±1, 아니면 0 이라는 꼴이고, 연습문제 9 는 α_I = α(b_{i_1}, …, b_{i_k}) 로 두면 α = Σ α_Iφ^I 라는 것이다. 이 항목은 쐐기곱 대신 행렬식으로 dx_I 를 정의한다. 두 정의를 잇는 식은 출처의 연습문제 10 이다. 예시 '공간의 두 벡터에서 좌표평면마다 뽑은 값'은 연습문제 7 이 묻는 세 좌표평면으로의 정사영과 같은 세 수를 계산한다. 1장 1절은 I 가 빈 열이면 dx^I = 1 로 두고, 번호를 크기순으로 적은 dx^I 만 쓴다."
+    note: "출처는 φ^I = φ^{i_1} ∧ ⋯ ∧ φ^{i_k} (번호는 크기순) 들이 Λ^k(V*) 의 기저이고 차원이 n!/(k!(n − k)!) 이라고, dx^i 들의 쐐기곱에서 얻은 결과를 옮겨 적는다. (2)와 (4)는 연습문제 8 과 9 에 있다. 연습문제 8 은 번호의 두 열이 서로의 치환이면 ±1, 아니면 0 이라는 꼴이고, 연습문제 9 는 α_I = α(b_{i_1}, …, b_{i_k}) 로 두면 α = Σ α_Iφ^I 라는 것이다. 이 항목은 쐐기곱 대신 행렬식으로 dx_I 를 정의한다. 두 정의를 잇는 식은 출처의 연습문제 10 이다. 예시 '공간의 두 벡터에서 좌표평면마다 뽑은 값'은 연습문제 7 이 묻는 세 좌표평면으로의 정사영과 같은 세 수를 계산한다. 1장 1절은 I 가 빈 열이면 dx^I = 1 로 두고, 번호를 크기순으로 적은 dx^I 만 쓰는 것이 보통이라고 적는다."
   - ref: chen-napkin
-    loc: "Differential forms 장, Differential forms 절, tex/diffgeo/forms.tex:273–327"
+    loc: "Differential forms 장, Differential forms 절, tex/diffgeo/forms.tex:275–327"
     checked: original
-    note: "출처는 k-형식을 Σ_I f_I de_I 꼴로 적고 기저의 원소가 \\binom nk 개라고 한다(273–287행). V 위의 선형함수들의 쐐기곱을 벡터에서 계산한 값은 행렬식으로 정의한다(291–308행). 정의의 dx_I 는 그 정의에서 선형함수를 좌표로 둔 것이다. 310–327행의 예는 ℝ³ 의 2-형식을 두 벡터에서 2 × 2 행렬식으로 계산한다. 예시 '공간의 두 벡터에서 좌표평면마다 뽑은 값'도 같은 종류의 계산이다."
+    note: "출처는 k-형식을 Σ_I f_I de_I 꼴로 적고 기저의 원소가 C(n, k)개라고 한다(275–287행). V 위의 선형함수들의 쐐기곱을 벡터에서 계산한 값은 행렬식으로 정의한다(291–308행). 정의의 dx_I 는 그 정의에서 선형함수를 좌표로 둔 것이다. 310–327행의 예는 ℝ³ 의 2-형식을 두 벡터에서 2 × 2 행렬식으로 계산한다. 예시 '공간의 두 벡터에서 좌표평면마다 뽑은 값'도 같은 종류의 계산이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
