@@ -11,9 +11,9 @@ summary: 그래프의 꼭짓점마다 복소수 부정원을 하나씩 두고, �
 requires: [subset, function, injective-surjective-bijective, finite-set, number-of-elements-is-unique, ring, field, integral-domain, finite-sums-in-a-ring, ideal, ideal-generated-by-finitely-many-elements, polynomial-ring, evaluation-homomorphism, product-over-a-finite-set-in-a-commutative-ring, complex-field, power-of-a-complex-number, roots-of-unity, cyclotomic-polynomial, graph, graph-coloring, polynomial-ring-in-several-variables, substitution-in-several-variables, standard-monomial-orders, reduced-groebner-basis, standard-monomials, buchberger-product-criterion, ideal-membership-by-groebner-basis, algebraic-set, radical-of-an-ideal, ideals-containing-split-polynomials]
 sources:
   - ref: de-loera-et-al-graph-coloring-ideals
-    loc: "1 Introduction, 꼭짓점 다항식과 변 다항식의 정의와 Theorem 1.1 (p.2); 3.3 Correctness, Theorem 3.3 (p.11)"
+    loc: "1 Introduction, 꼭짓점 다항식과 변 다항식의 정의와 Theorem 1.1 (p.2); 3.1 Preliminaries 의 S_k 의 정의 (p.9); 3.2 The algorithm (p.11); 3.3 Correctness, Theorem 3.3 (p.11), Theorem 3.7 (p.12)"
     checked: original
-    note: "출처는 vertex polynomial xᵢᵏ − 1 과 변마다 edge polynomial 을 놓은 같은 아이디얼을 쓰고, Theorem 1.1 에서 k-색칠할 수 있는 것과 공통근이 있는 것, 1 이 속하지 않는 것이 같다고 다른 문헌을 인용해 진술한다. 몫환의 차원은 'equals k! times the number of distinct k-colorings of G' 라고 적으며 색칠을 세는 방법을 따로 밝히지 않는다. 이 항목의 (4)는 함수로서의 올바른 k-색칠의 개수로 진술한다. 꼭짓점이 둘이고 변이 없는 그래프에서 k = 3 이면 이 개수와 차원은 9 이다. (5)의 근기에 관한 문장은 Theorem 3.3 이 Seidenberg 의 보조정리로 증명하는 것과 같은 말이다. 이 항목의 증명은 유한집합의 곱을 영점으로 갖는 아이디얼의 성질을 쓰고, 이 사이트가 적었다."
+    note: "출처는 vertex polynomial xᵢᵏ − 1 과 변마다 edge polynomial 을 놓은 같은 아이디얼을 쓰고, Theorem 1.1 에서 k-색칠할 수 있는 것과 공통근이 있는 것, 1 이 속하지 않는 것이 같다고 다른 문헌을 인용해 진술한다. 몫환의 차원은 'equals k! times the number of distinct k-colorings of G' 라고 적으며 색칠을 세는 방법을 따로 밝히지 않는다. 이 항목의 (4)는 함수로서의 올바른 k-색칠의 개수로 진술한다. 꼭짓점이 둘이고 변이 없는 그래프에서 k = 3 이면 이 개수와 차원은 9 이다. (5)의 근기에 관한 문장은 Theorem 3.3 이 Seidenberg 의 보조정리로 증명하는 것과 같은 말이다. 이 항목의 증명은 유한집합의 곱을 영점으로 갖는 아이디얼의 성질을 쓰고, 이 사이트가 적었다. 출처의 3절은 길이가 4 이상인 사이클마다 현이 있는 그래프에서 꼭짓점마다 완전 동차 대칭다항식 하나를 두어 사전식 순서의 그뢰브너 기저를 만든다. 예시 '두 색과 세 색으로 칠하는 삼각형'의 k = 3 인 기저가 그것이다. 예시 '같은 색일 수밖에 없는 두 꼭짓점'의 그래프도 그런 그래프이고, 출처의 방법이 주는 X₁ + X₂ + X₃ 에서 X₂ + X₃ + X₄ 를 빼면 X₁ − X₄ 가 된다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

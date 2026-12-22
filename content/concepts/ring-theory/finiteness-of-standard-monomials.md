@@ -11,9 +11,9 @@ requires: [set, subset, finite-set, number-of-elements-is-unique, subset-of-fini
 proof: full
 sources:
   - ref: bigatti-et-al-solving-polynomial-systems
-    loc: "1.4 Polynomial System Solving, Theorem 1.25 의 2, 3 과 Definition 1.26 (p.18), 2.1 The Idea of the Algorithm (p.23–24)"
+    loc: "1.4 Polynomial System Solving, Theorem 1.25 의 2, 3 과 Definition 1.26 (p.18), 2.1 The Idea of the Algorithm (p.23–24), 2.2 The Property of the Staircase and the Border, Example 2.1 (p.24)"
     checked: original
-    note: "Theorem 1.25 는 증명 없이 진술한다. 2.1 절은 1, x_i, x_i², …, x_i^D (D 는 몫환의 차원)이 일차종속이라는 것에서 x_i 만의 다항식을 얻는 방법을 적는다. (1)의 (b)에서 (c)로 가는 증명과 (3)은 이 방법이다. 출처는 조건을 만족하는 아이디얼을 'zero-dimensional' 이라 부르고, 이 항목은 그 이름을 쓰지 않는다."
+    note: "Theorem 1.25 는 증명 없이 진술한다. 2.1 절은 1, x_i, x_i², …, x_i^D (D 는 몫환의 차원)이 일차종속이라는 것에서 x_i 만의 다항식을 얻는 방법을 적는다. (1)의 (b)에서 (c)로 가는 증명과 (3)은 이 방법이다. 출처는 조건을 만족하는 아이디얼을 'zero-dimensional' 이라 부르고, 이 항목은 그 이름을 쓰지 않는다. Example 2.1 은 축소 그뢰브너 기저가 xy² − y, y⁴ − x², x³ − y³ 인 예에서 표준 단항식 여덟 개를 평면의 격자점으로 그려 몫환의 차원을 얻는다. 확인 질문 '$F[X, Y]$의 아이디얼 $I$의 그뢰브너 기저의 선두 지수가 $(3, 0)$, $(1, 1)$, $(0, 2)$이면 $\\dim_F P/I$는?'의 셈과 같은 방법이다."
   - ref: goel-patil-verma-nullstellensaetze
     loc: "2.12 Theorem (Finiteness Theorem)의 (ii), (iii)과 (ii) ⇒ (iii), (iii) ⇒ (ii) 의 증명 (p.12–13)"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: zhang-multiloop-integral-reduction
     loc: "2.4.3 Application of Gröbner basis, Theorem 2.23 과 그 뒤의 문단, Example 2.24 (p.35)"
     checked: original
-    note: "차원을 그뢰브너 기저의 선두항으로 나누어떨어지지 않는 단항식의 개수로 센다. Example 2.24 의 선두항은 y², x² 이고 표준 단항식은 1, x, y, xy 이다."
+    note: "차원을 그뢰브너 기저의 선두항으로 나누어떨어지지 않는 단항식의 개수로 센다. Example 2.24 의 선두항은 y², x² 이고 표준 단항식은 1, x, y, xy 이다. 예시 '$X^2 - Y$와 $Y^2 - X$로 생성한 아이디얼'의 두 선두항도 X², Y² 이다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

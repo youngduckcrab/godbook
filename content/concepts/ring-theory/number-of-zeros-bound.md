@@ -11,13 +11,13 @@ requires: [set, subset, function, finite-set, number-of-elements-is-unique, addi
 proof: full
 sources:
   - ref: goel-patil-verma-nullstellensaetze
-    loc: "2.13 Theorem (Stickelberger)의 증명의 첫 두 문장 (p.13), 5.1 Theorem 의 증명 (p.33)"
+    loc: "2.4 Examples 의 (2) (p.6), 2.13 Theorem (Stickelberger)의 증명의 첫 두 문장 (p.13), 5.1 Theorem 의 증명 (p.33)"
     checked: original
-    note: "(1)의 다항식은 2.13 의 증명에 나오는 g₁ 과 같은 꼴이다. 거기서는 점 하나에서만 0 이 아니라는 성질을 고유벡터를 만드는 데 쓴다. 다항식에 유한 개의 점에서의 값을 대응시키는 준동형은 5.1 의 증명에 나온다."
+    note: "(1)의 다항식은 2.13 의 증명에 나오는 g₁ 과 같은 꼴이다. 거기서는 점 하나에서만 0 이 아니라는 성질을 고유벡터를 만드는 데 쓴다. 다항식에 유한 개의 점에서의 값을 대응시키는 준동형은 5.1 의 증명에 나온다. 2.4 의 (2)는 대수적으로 닫힌 체 위의 한 변수 다항식 f 의 서로 다른 영점이 deg f 개 이하이고, 중복도로 세면 deg f 개라고 적는다. n = 1 일 때의 (5)와 같은 상황이다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.3 Application of Gröbner basis, Theorem 2.23 (p.35), Example 2.24 (p.35)"
+    loc: "2.4.3 Application of Gröbner basis, Theorem 2.23 (p.35), Example 2.24 (p.35); 2.4.4 Basic facts of algebraic geometry in affine space II, Proposition 2.30 뒤의 문단 (p.41)"
     checked: original
-    note: "출처는 중복도를 세어 해의 개수와 차원이 같다고 적고 증명은 다른 책으로 넘긴다. 이 항목은 중복도를 정의하지 않고 부등식과 등호 조건만 진술한다."
+    note: "출처는 중복도를 세어 해의 개수와 차원이 같다고 적고 증명은 다른 책으로 넘긴다. 이 항목은 중복도를 정의하지 않고 부등식과 등호 조건만 진술한다. p.41 은 ℂ[x] 에서 (x − 1)² 이 생성한 아이디얼의 영점이 하나이고 중복도가 2 라고 적는다. 확인 질문 '$F[X, Y]$에서 $I = X^2P + YP$이면 (5)의 두 수는 각각 얼마인가?'와 같은 현상이다."
   - ref: bigatti-et-al-solving-polynomial-systems
     loc: "1.4 Polynomial System Solving, Theorem 1.25 (p.18)"
     checked: original

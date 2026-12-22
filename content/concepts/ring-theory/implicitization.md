@@ -11,9 +11,9 @@ summary: 다항식 매개식의 값으로 이루어진 집합을 품는 가장 �
 requires: [set, subset, function, image-and-preimage, finite-set, field, integral-domain, ring-homomorphism, ideal, ideal-generated-by-finitely-many-elements, polynomial-ring-in-several-variables, substitution-in-several-variables, separating-one-indeterminate, polynomials-vanishing-everywhere-in-several-variables, monomial-order, standard-monomial-orders, leading-exponent, groebner-basis, elimination-order, elimination-theorem, kernel-by-elimination, algebraic-set, vanishing-ideal, nth-roots-of-complex-numbers]
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.1 Basic facts of algebraic geometry in affine space I, Proposition 2.11과 증명 (p.25); 2.4.3 Application of Gröbner basis, Elimination theory, Theorem 2.26 (p.37); 2.6 Exercises, Exercise 2.5 (p.49)"
+    loc: "2.4.1 Basic facts of algebraic geometry in affine space I, Proposition 2.11과 증명 (p.25); 2.4.3 Application of Gröbner basis, Elimination theory, Theorem 2.26 (p.37); 2.6 Exercises, Exercise 2.5 (p.49), Exercise 2.7 (p.50)"
     checked: original
-    note: "Proposition 2.11 의 3은 점집합 V 에서 0 인 다항식 전체의 공통 영점이 V 를 품는 가장 작은 닫힌집합이라고 진술한다. (2)는 이것을 매개식의 상에 쓰고 그 아이디얼을 매개식을 대입하는 준동형의 핵으로 바꾼 것이다. Exercise 2.5 의 (2)는 두 식의 공통 영점인 곡선을 좌표평면에 사영한 것의 방정식을 구하게 한다."
+    note: "Proposition 2.11 의 3은 점집합 V 에서 0 인 다항식 전체의 공통 영점이 V 를 품는 가장 작은 닫힌집합이라고 진술한다. (2)는 이것을 매개식의 상에 쓰고 그 아이디얼을 매개식을 대입하는 준동형의 핵으로 바꾼 것이다. Exercise 2.5 의 (2)는 두 식의 공통 영점인 곡선을 좌표평면에 사영한 것의 방정식을 구하게 한다. Exercise 2.7 은 거꾸로 방정식으로 주어진 집합을 기약인 조각으로 나누어 조각마다 매개식을 구하게 한다."
   - ref: stevens-early-proofs-nullstellensatz
     loc: "7 Modern algebra, 체 Ω 와 아이디얼 p 에 관한 문단들 (pp.27–28)"
     checked: original

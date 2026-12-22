@@ -11,13 +11,13 @@ summary: 일차식의 곱 (T − c₁)⋯(T − cₙ)을 전개한 계수는 부
 requires: [mathematical-induction, ring, subring, ring-homomorphism, field, finite-products-in-a-commutative-ring, finite-sums-in-a-ring, polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, complex-field, polynomials-and-polynomial-functions, rational-numbers-field, polynomial-ring-in-several-variables, substitution-in-several-variables, elementary-symmetric-polynomials, fundamental-theorem-of-symmetric-polynomials]
 sources:
   - ref: stacks-project-algebra
-    loc: "Syntomic morphisms 절, Example 00SR, algebra.tex:36645–36652"
+    loc: "Syntomic morphisms 절, Example 00SR, algebra.tex:36644–36653 (2026-12-22 에 받은 판의 줄. 출처 정보에 적은 판의 줄과 다를 수 있다)"
     checked: original
     note: "출처는 x^n + a_1x^{n−1} + ⋯ + a_n = ∏(x + α_i) 가 성립하는 환 사상이 a_i 를 α_1, …, α_n 의 i번째 기본대칭다항식으로 보낸다고 적는다. (1)은 여기서 α_i = −c_i 로 둔 것이고, 부호 (−1)^k 이 그래서 붙는다."
   - ref: chen-napkin
-    loc: "The ring of integers 장, Norms and traces 절, alg-NT/norm-trace.tex:95–102"
+    loc: "The ring of integers 장, Norms and traces 절, alg-NT/norm-trace.tex:96–102, 185–199"
     checked: original
-    note: "출처는 대수적 정수의 노름과 대각합이 정수라는 명제의 증명을 문제로 남기며 'Vieta formula.' 라고만 적는다. (5)의 (ii)를 최소다항식과 𝔢_1, 𝔢_n 에 쓰는 것에 해당한다."
+    note: "출처는 대수적 정수의 노름과 대각합이 정수라는 명제의 증명을 문제로 남기며 'Vieta formula.' 라고만 적는다. (5)의 (ii)를 최소다항식과 𝔢_1, 𝔢_n 에 쓰는 것에 해당한다. 185–199 줄에서는 α 를 곱하는 사상의 행렬식이 노름이라는 것을 보이며, 최소다항식의 상수항과 근의 곱의 관계를 'Vieta's formulas' 라는 이름으로 쓴다."
   - ref: bu-groebner-elementary-symmetric
     loc: "1 Introduction, Definition 2 뒤의 문단 (p.1)"
     checked: original

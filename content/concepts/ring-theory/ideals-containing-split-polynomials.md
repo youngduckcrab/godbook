@@ -11,13 +11,13 @@ requires: [set, subset, function, injective-surjective-bijective, power-set, fin
 proof: full
 sources:
   - ref: goel-patil-verma-nullstellensaetze
-    loc: "5.1 Theorem (Combinatorial Nullstellensatz — N. Alon, 1999)과 그 증명 (p.33)"
+    loc: "5.1 Theorem (Combinatorial Nullstellensatz — N. Alon, 1999)과 그 증명, 5.2 Corollary (p.33)"
     checked: original
     note: "(1)의 (i)은 출처의 I_K(Λ) = ⟨g₁(X₁), …, g_n(X_n)⟩ 이다. 나머지의 차수를 줄이고 다항식의 항등 정리로 나머지가 0 임을 보이는 논법도 출처의 것이다. 출처의 증명은 앞부분에서 대수적 폐포와 영점정리를 거치고, 이 항목은 거치지 않는다. 출처의 5.2 Corollary 는 이 정리에서 상자 안에 0 이 아닌 값이 있다는 판정을 얻는다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.3 Application of Gröbner basis, Example 2.25 (p.35–36)"
+    loc: "2.4.3 Application of Gröbner basis, Example 2.25 (p.35–38)"
     checked: original
-    note: "스도쿠의 칸마다 (x − 1)(x − 2)⋯(x − 9) 를 두어 값을 아홉 개로 묶고, 서로 다르다는 조건을 다른 다항식으로 더하는 예. (5)의 상황이다."
+    note: "스도쿠의 칸마다 (x − 1)(x − 2)⋯(x − 9) 를 두어 값을 아홉 개로 묶고, 서로 다르다는 조건을 다른 다항식으로 더하는 예. (5)의 상황이다. 출처는 둘째 스도쿠의 해가 두 개라는 것을 그뢰브너 기저의 선두항으로 센다(p.37)."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

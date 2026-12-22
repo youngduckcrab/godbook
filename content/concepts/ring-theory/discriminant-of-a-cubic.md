@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 표수가 0 인 체 위의 근이 서로 다른 다항식에서 ∆ = ∏_{i<j}(α_i − α_j) 의 제곱 ∆² 을 판별식이라 하고, x² + bx + c 이면 b² − 4c, x³ + px + q 이면 −4p³ − 27q² 임을 보이라는 연습문제를 낸다. 앞의 것이 (7), 뒤의 것이 (3)의 (i)과 (2)이다. 이 항목은 이차항이 있는 삼차식까지, 단위원을 갖는 가환환에서 진술한다. ∆² 이 밑체에 든다는 (c)는 (2)와 같은 내용이다."
   - ref: judson-abstract-algebra
-    loc: "17.6 Additional Exercises: Solving the Cubic and Quartic Equations, 연습문제 1, 2 (p.222), 7 (p.223)"
+    loc: "17.6 Additional Exercises: Solving the Cubic and Quartic Equations, 연습문제 1, 2 (p.222), 7, 8 (p.223)"
     checked: original
-    note: "출처의 연습문제 7 은 y³ + py + q = 0 의 판별식을 ∆ = p³/27 + q²/4 로 정하고, ∆ = 0 이면 실근 셋 가운데 적어도 둘이 같고, ∆ > 0 이면 실근 하나와 켤레인 허근 둘, ∆ < 0 이면 서로 다른 실근 셋임을 보이라고 한다. 이것이 (6)이고, 출처의 ∆ 는 이 항목의 𝔇(f) 를 −108 로 나눈 수라 부호가 반대이다. 연습문제 2 는 x = y − b/3 을 대입해 이차항을 없애는 것으로 (5)의 (ii)이고, 연습문제 1 은 ax² + bx + c = 0 의 판별식 b² − 4ac 와 근의 종류를 적는다."
+    note: "출처의 연습문제 7 은 y³ + py + q = 0 의 판별식을 ∆ = p³/27 + q²/4 로 정하고, ∆ = 0 이면 실근 셋 가운데 적어도 둘이 같고, ∆ > 0 이면 실근 하나와 켤레인 허근 둘, ∆ < 0 이면 서로 다른 실근 셋임을 보이라고 한다. 이것이 (6)이고, 출처의 ∆ 는 이 항목의 𝔇(f) 를 −108 로 나눈 수라 부호가 반대이다. 연습문제 2 는 x = y − b/3 을 대입해 이차항을 없애는 것으로 (5)의 (ii)이고, 연습문제 1 은 ax² + bx + c = 0 의 판별식 b² − 4ac 와 근의 종류를 적는다. 연습문제 8 의 (c)는 x³ − 3x + 2 = 0 을 풀게 하며, 예시 '부호가 다른 세 삼차식'의 둘째 식이다."
   - ref: mathlib4-polynomial-discriminant
-    loc: "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean:957–959 (discr_of_degree_eq_two), 1018–1025 (discr_of_degree_eq_three)"
+    loc: "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean:957–959 (discr_of_degree_eq_two), 1018–1024 (discr_of_degree_eq_three)"
     checked: original
-    note: "출처는 종결식으로 정한 판별식이 차수가 3 인 다항식에서 a_2²a_1² − 4a_3a_1³ − 4a_2³a_0 − 27a_3²a_0² + 18a_3a_2a_1a_0 과 같다고 적는다(a_i 는 i차 계수). 최고차계수가 1 이면 이 항목의 𝔇(f) 와 같은 식이다. 이 항목은 종결식을 쓰지 않는다."
+    note: "출처는 f 와 그 도함수의 실베스터 행렬의 마지막 행을 고친 행렬의 행렬식에 부호를 붙여 판별식을 정하고, 그것이 차수가 3 인 다항식에서 a_2²a_1² − 4a_3a_1³ − 4a_2³a_0 − 27a_3²a_0² + 18a_3a_2a_1a_0 과 같다고 적는다(a_i 는 i차 계수). 최고차계수가 1 이면 이 항목의 𝔇(f) 와 같은 식이다. 이 항목은 그 행렬을 쓰지 않는다."
   - ref: chen-napkin
     loc: "More properties of the discriminant 장, 문제 [Root representation of Δ_K] alg-NT/discriminant.tex:51–64"
     checked: original

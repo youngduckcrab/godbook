@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "증명의 길이 이 파일의 것이다. 출처는 사전식 순서에 관한 대칭다항식의 가장 큰 지수가 약하게 감소하는 열이라는 것((1)), 기본대칭다항식의 곱의 가장 큰 지수가 지수들의 뒤에서부터의 부분합이라는 것((2)), 그 대응이 단사라는 것에서 유일성을, 가장 큰 항을 지우는 귀납에서 존재를 얻는다. 출처는 부정원의 개수와 기본대칭다항식의 개수가 다른 경우도 함께 다룬다. 이 항목은 둘이 같은 경우만 다루고, 형식 증명을 옮기지 않고 (3)의 증명을 다시 썼다."
   - ref: stacks-project-algebra
-    loc: "Syntomic morphisms 절, Example 00SR, algebra.tex:36652–36657"
+    loc: "Syntomic morphisms 절, Example 00SR, algebra.tex:36653–36657 (2026-12-22 에 받은 판의 줄. 출처 정보에 적은 판의 줄과 다를 수 있다)"
     checked: original
     note: "출처는 'the usual theory of elementary symmetric polynomials (details omitted)' 라고 적고 증명 없이 쓴다. 거기서 쓰는 것은 다항식환이 기본대칭다항식들이 생성하는 부분환 위에서 유한 자유 가군이라는 사실이고, 이 항목은 그것을 다루지 않는다."
 status: reviewed

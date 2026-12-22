@@ -11,17 +11,17 @@ requires: [set, function, finite-set, number-of-elements-is-unique, image-of-fin
 proof: full
 sources:
   - ref: goel-patil-verma-nullstellensaetze
-    loc: "2.12 Theorem (Finiteness Theorem)과 그 증명 (p.12–13)"
+    loc: "2.4 Examples 의 (4) (p.6), 2.12 Theorem (Finiteness Theorem)과 그 증명 (p.12–13)"
     checked: original
-    note: "(1)은 출처가 대수적으로 닫힌 체 위의 진아이디얼에서 진술하는 동치이다. 좌표마다 일차식을 곱한 다항식을 만들고 강한 꼴을 쓰는 길도 출처의 (i) ⇒ (iii) 과 같다. 출처는 먼저 아이디얼을 근기로 바꾸어 근기 아이디얼이라고 두고, 이 항목은 바꾸지 않고 거듭제곱을 쓴다."
+    note: "(1)은 출처가 대수적으로 닫힌 체 위의 진아이디얼에서 진술하는 동치이다. 좌표마다 일차식을 곱한 다항식을 만들고 강한 꼴을 쓰는 길도 출처의 (i) ⇒ (iii) 과 같다. 출처는 먼저 아이디얼을 근기로 바꾸어 근기 아이디얼이라고 두고, 이 항목은 바꾸지 않고 거듭제곱을 쓴다. 2.4 의 (4)는 대수적으로 닫힌 체에서 n ≥ 2 이면 다항식 하나의 공통 영점이 무한히 많다고 적고, 최고차계수가 0 이 아닌 점마다 마지막 좌표를 구해 증명한다. 확인 질문 '$n = 2$일 때 상수가 아닌 다항식 하나로 이루어진 연립방정식 $f = 0$의 복소수 해가 유한 개일 수 있는가?'와 같은 결론이고, 이 항목은 (c)로 답한다."
   - ref: bigatti-et-al-solving-polynomial-systems
-    loc: "1.4 Polynomial System Solving, Theorem 1.25 와 Definition 1.26 (p.18)"
+    loc: "1.4 Polynomial System Solving, Remark 1.24, Theorem 1.25, Definition 1.26 과 Theorem 1.29 (p.18)"
     checked: original
-    note: "세 조건의 동치를 증명 없이 적는다. 출처의 공통 영점은 대수적 폐포 위의 것이다."
+    note: "세 조건의 동치를 증명 없이 적는다. 출처의 공통 영점은 대수적 폐포 위의 것이다. Remark 1.24 는 해가 없는 것과 I = R 인 것이 같다고 적는다. 확인 질문 '$\\mathbf{Z}(I) = \\emptyset$이면 (2)의 세 수는?'의 상황이다. Theorem 1.29 는 근기 아이디얼이고 마지막 좌표가 해마다 다를 때 사전식 축소 그뢰브너 기저의 마지막 다항식의 차수가 해의 개수와 같다고 적는다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.3 Application of Gröbner basis, Theorem 2.23 (p.35)"
+    loc: "2.4.3 Application of Gröbner basis, Theorem 2.23 과 Example 2.24 (p.35); 2.4.4 Basic facts of algebraic geometry in affine space II, Proposition 2.30 뒤의 문단 (p.41)"
     checked: original
-    note: "출처는 해를 중복도로 센 개수가 몫환의 차원과 같다고 적는다. (2)는 중복도를 쓰지 않고 서로 다른 해의 개수를 근기로 나눈 몫환의 차원으로 적는다."
+    note: "출처는 해를 중복도로 센 개수가 몫환의 차원과 같다고 적는다. (2)는 중복도를 쓰지 않고 서로 다른 해의 개수를 근기로 나눈 몫환의 차원으로 적는다. Example 2.24 는 선두항이 x², y² 인 두 식의 ℂ² 안의 해를 네 개로 세며, 예시 '두 포물선 $y = x^2$과 $x = y^2$'과 같은 꼴이다. p.41 의 ℂ[x] 의 아이디얼 ((x − 1)²) 은 예시 '접하는 직선이 있을 때'에서 $Y$를 없앤 뒤에 남는 식과 같다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
