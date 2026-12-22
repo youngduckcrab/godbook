@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, ring-theory-2, modules-over-euclidean-domains, groebner-bases, lebesgue-integration, representation-theory-of-finite-groups, field-theory-2, combinatorics-and-graphs, analytic-number-theory-intro, linear-algebra-4]
 status: in-progress
 planned_units:
-  - 유리수 위의 꼬임점
   - 합동수
   - 유리 2-꼬임이 모두 있는 곡선의 모델 정리
 ---

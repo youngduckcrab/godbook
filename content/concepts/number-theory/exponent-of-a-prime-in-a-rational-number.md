@@ -10,17 +10,17 @@ summary: 0 이 아닌 유리수 x = a/b 에서 소수 p 의 지수를 분자의 
 requires: [integer-cancellation, even-and-odd, divisibility, prime-number, mathematical-induction, prime-power-divisors, euclids-lemma, sum-of-two-squares-theorem, exponent-of-a-prime-is-additive, squarefree-number, irrationality-of-square-root-of-nonsquare, rational-and-irrational-numbers, rational-numbers-field, real-number-arithmetic, absolute-value, power-of-a-real-number, subring]
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "13.2절 Types of Valuations, Example 13.2.9, p.140; 14.2.1절 p-adic Numbers 의 The N-adic Numbers, Lemma 14.2.5, Definition 14.2.6, p.149, Proposition 14.2.8 의 증명, p.150"
+    loc: "13.2절 Types of Valuations, Definition 13.2.3 과 그 뒤의 식, p.138, Lemma 13.2.5, pp.138–139, Example 13.2.9, p.140; 14.2.1절 p-adic Numbers 의 The N-adic Numbers, Lemma 14.2.5, Definition 14.2.6, p.149, Proposition 14.2.8 의 증명, p.150"
     checked: original
-    note: "출처 Lemma 14.2.5 는 자연수 N 과 0 이 아닌 유리수 α 에 대해 α = Nᵉ·(a/b)(N ∤ a, gcd(a, b) = 1, gcd(N, b) = 1)인 e 가 하나뿐임을 보이고, Definition 14.2.6 은 이 e 를 N-adic valuation 이라 하고 ord_N(α) 로 쓰며 0 의 값은 ∞ 로 둔다. 이 항목은 N 이 소수인 경우만 다루고, 0 의 지수를 정의하지 않으며, 기호를 두지 않는다. 진술 (4)(i)의 부등식은 출처 Proposition 14.2.8 의 증명에 있다. 진술 (7)의 R_p 는 출처 Example 13.2.9 의 ℤ_(p) 이다."
+    note: "출처 Lemma 14.2.5 는 자연수 N 과 0 이 아닌 유리수 α 에 대해 α = Nᵉ·(a/b)(N ∤ a, gcd(a, b) = 1, gcd(N, b) = 1)인 e 가 하나뿐임을 보이고, Definition 14.2.6 은 이 e 를 N-adic valuation 이라 하고 ord_N(α) 로 쓰며 0 의 값은 ∞ 로 둔다(정의의 문장은 양의 유리수 α 로 적혀 있다). 이 항목은 N 이 소수인 경우만 다루고, 0 의 지수를 정의하지 않으며, 기호를 두지 않는다. 진술 (4)(i)의 부등식은 출처 Proposition 14.2.8 의 증명에 있다. 일반적인 부치에 대하여 (3)(i)은 p.138 의 ord(ab) = ord(a) + ord(b) 에, (4)(ii)는 Lemma 13.2.5(|b| < |a| 이면 |a + b| = |a|)에 해당한다. 진술 (7)의 R_p 는 출처 Example 13.2.9 의 ℤ_(p) 이다."
   - ref: mondal-chalil-banerjee-nagell-lutz
-    loc: "2절, p-adic value 의 정의, p.4"
+    loc: "2절 Proof of the main theorem, p-adic value 의 정의, p.4"
     checked: original
     note: "출처는 이차 수체의 0 이 아닌 원소 x = a/b 를 a/b = pʳ·(a₁/b₁), p ∤ a₁b₁ 로 쓰고 r 을 x 의 p-adic value 라 한다. 이 항목의 (2)는 유리수에서 같은 꼴이다."
   - ref: metamath-set-mm
-    loc: "set.mm:201689, df-pc; set.mm:202012, pcqmul; set.mm:202420, pcz; set.mm:202630, pcadd; set.mm:202697, pcadd2"
+    loc: "set.mm:201689, df-pc; set.mm:202012, pcqmul; set.mm:202083, pcqdiv; set.mm:202097, pcrec; set.mm:202106, pcexp; set.mm:202203, pcdvdsb; set.mm:202271, pcneg; set.mm:202420, pcz; set.mm:202630, pcadd; set.mm:202697, pcadd2; set.mm:203016, qexpz"
     checked: original
-    note: "출처는 유리수에서 소수의 지수를 prime count function 이라 하고 0 에서의 값을 +∞ 로 둔다. pcqmul 은 (3)의 (i), pcz 는 (5)의 (i), pcadd 와 pcadd2 는 (4)의 (i)과 (ii)에 해당한다. 이 항목의 증명은 형식 증명을 옮긴 것이 아니다."
+    note: "출처는 유리수에서 소수의 지수를 prime count function 이라 하고 0 에서의 값을 +∞ 로 둔다. pcneg 와 pcdvdsb 는 (1)의 (ii)와 (iii), pcqmul 은 (3)의 (i), pcrec 와 pcqdiv 는 (3)의 (ii), pcexp 는 (3)의 (iii), pcz 와 qexpz 는 (5)의 (i)과 (ii), pcadd 와 pcadd2 는 (4)의 (i)과 (ii)에 해당한다. 이 항목의 증명은 형식 증명을 옮긴 것이 아니다."
   - ref: dalawat-congruent-numbers
     loc: "§3 Local number fields 의 첫 문단, p.9"
     checked: original
