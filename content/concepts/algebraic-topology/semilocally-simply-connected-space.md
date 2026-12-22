@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "출처 Definition 7.2 는 x 의 모든 근방이, x 에서의 그 안의 닫힌 경로가 모두 X 에서 줄어드는 근방 U 를 품는다는 꼴이다. 이 항목은 그런 근방이 하나 있다는 꼴로 정의하고 (1)에서 두 꼴이 같음을 보인다. 정의 바로 뒤 문장은 'All locally simply connected spaces are semi-locally simply connected.' 이고, (4)의 (ii)는 점마다 단일연결인 근방이 하나만 있으면 된다는 꼴이다. Lemma 7.3 의 증명은 경로연결이고 조건을 만족하는 근방 U 에서 x 에서 z 로 가는 경로의 경로류가 하나뿐이라는 것과, 그런 U 전체가 X 의 기저를 이룬다는 것을 쓴다. (2)와 (3)이 그것이다. Corollary 7.6 의 증명 둘째 문단은 단일연결인 피복 공간이 있으면 고르게 덮인 U 의 포함사상이 Y 를 거치므로 π₁(U) → π₁(X) 가 자명하다고 적는다. (5)의 (ii)는 같은 논법을 Y 가 반국소 단일연결인 경우로 넓힌 것이다."
   - ref: chen-napkin
-    loc: "Covering projections 장, The algebra of fundamental groups 절의 정의 semi-locally simply connected 와 그 뒤 예, topology/cover-project.tex:649–660"
+    loc: "Covering projections 장, The algebra of fundamental groups 절의 정의 semi-locally simply connected 와 그 뒤 예, topology/cover-project.tex:650–661"
     checked: original
     note: "출처는 점마다 열린 근방 U 가 있어 U 안의 닫힌 경로가 모두 줄어드는 것으로 정의하고 '(But the contraction need not take place in $U$.)' 라고 덧붙인다. 이 항목의 정의와 같은 꼴이며, 출처의 정의에는 닫힌 경로의 밑점이 적혀 있지 않다. 밑점을 가리지 않는다는 것은 U 가 경로연결일 때의 (2)이다. 예시 '$\\mathbb{C}$ 안의 $\\mathbb{C} - \\{0\\}$' 은 괄호 안의 말을 보여 준다."
 status: reviewed

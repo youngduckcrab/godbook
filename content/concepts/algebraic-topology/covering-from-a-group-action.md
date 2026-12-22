@@ -11,13 +11,13 @@ requires: [group-action, orbit-of-an-action, quotient-topology, homeomorphism, h
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "2절 Definition 2.1 뒤의 문단과 Definition 2.2, Example 2.3, p. 5; Corollary 3.3 의 증명, p. 9"
+    loc: "2절 Definition 2.1 뒤의 문단과 Definition 2.2, Example 2.3, p. 5; Theorem 3.1 의 증명, p. 8; Corollary 3.3 의 증명, p. 9; Corollary 7.9 뒤의 문단, p. 20"
     checked: original
-    note: "출처는 왼쪽 작용의 궤도공간 G\\Y 로 가는 몫사상이 열린 사상임을 열린집합의 포화 GU = ⋃ gU 로 보이고((1)), 점마다 옮긴 집합 gU 들이 서로소인 근방 U 가 있는 작용을 covering space action 이라 부른다. 이 항목의 '판을 가르는 작용' 이고, 이름은 우리말로 새로 정했다. 출처는 정의의 앞 문장에서 몫사상이 피복 사상이 되는 작용을 골라낸다고만 하고 (2)의 증명을 적지 않는다. Corollary 3.3 의 증명은 사영공간과 렌즈공간에서 섬유와 군의 전단사, 단일연결인 구면의 경로로 궤도공간의 기본군을 구한다. (4)는 같은 길을 일반의 작용에 쓰고, Y 가 단일연결이 아닐 때의 핵까지 적은 것이다. Example 2.3 은 원을 돌리는 ℤ 의 작용 하나를 들어 궤도가 조밀해서 이런 작용이 아니라고 적는다. 유리수만큼 옮기는 반례도 궤도가 조밀하다."
+    note: "출처는 왼쪽 작용의 궤도공간 G\\Y 로 가는 몫사상이 열린 사상임을 열린집합의 포화 GU = ⋃ gU 로 보이고((1)), 점마다 옮긴 집합 gU 들이 서로소인 근방 U 가 있는 작용을 covering space action 이라 부른다. 이 항목의 '판을 가르는 작용' 이고, 이름은 우리말로 새로 정했다. 출처는 정의의 앞 문장에서 몫사상이 피복 사상이 되는 작용을 골라낸다고만 하고 (2)의 증명을 적지 않는다. Corollary 3.3 의 증명은 사영공간과 렌즈공간에서 섬유와 군의 전단사, 단일연결인 구면의 경로로 궤도공간의 기본군을 구한다. (4)는 같은 길을 일반의 작용에 쓰고, Y 가 단일연결이 아닐 때의 핵까지 적은 것이다. Example 2.3 은 원을 돌리는 ℤ 의 작용 하나를 들어 궤도가 조밀해서 이런 작용이 아니라고 적는다. 유리수만큼 옮기는 반례도 궤도가 조밀하다. 예시 '정수만큼 옮기는 작용'은 Example 2.3 의 첫째 작용 (n, t) ↦ n + t 이고, 그 섬유로 원의 기본군을 얻는 것은 Theorem 3.1 의 증명이다. 출처는 Definition 2.1 뒤에서 'Some covering spaces, but not all (7.22), arise from left group actions.' 라 적고, p. 20 에서는 보편 피복 공간에 π₁(X) 가 작용하며 그 궤도공간이 X 라고 적는다."
   - ref: chen-napkin
-    loc: "Covering projections 장, Regular coverings 절의 첫 문단과 정의 regular, 예 ℝ → S¹ is regular, 절 끝의 질문, topology/cover-project.tex:453–479, 564–567"
+    loc: "Covering projections 장, Regular coverings 절의 첫 문단과 정의 regular, 예 ℝ → S¹ is regular, 절 끝의 질문, topology/cover-project.tex:453–505, 564–567"
     checked: original
-    note: "출처는 각 g 의 x ↦ g·x 가 연속이고 모든 점의 안정자가 자명할 것만 요구하고, 궤도로 가는 사영을 regular 라 부르며 절의 첫 문장에서 이것으로 covering 을 얻는다고 말한다. 이 두 조건만으로는 궤도로 가는 함수가 피복 사상이 아닐 수 있다. 반례 '유리수만큼 옮기는 작용' 이 두 조건을 만족하지만, 거기서 궤도로 가는 함수는 피복 사상이 아니다. 출처의 X, X/G 는 이 항목의 Y, G\\Y 이다. 절 끝의 질문은 x ↦ g·x 가 위상동형사상임을 보이라는 것이고, 정의 뒤의 한 문장이 그 답이다."
+    note: "출처는 각 g 의 x ↦ g·x 가 연속이고 모든 점의 안정자가 자명할 것만 요구하고, 궤도로 가는 사영을 regular 라 부르며 절의 첫 문장에서 이것으로 covering 을 얻는다고 말한다. 이 두 조건만으로는 궤도로 가는 함수가 피복 사상이 아닐 수 있다. 반례 '유리수만큼 옮기는 작용' 이 두 조건을 만족하지만, 거기서 궤도로 가는 함수는 피복 사상이 아니다. 출처의 X, X/G 는 이 항목의 Y, G\\Y 이다. 절 끝의 질문은 x ↦ g·x 가 위상동형사상임을 보이라는 것이고, 정의 뒤의 한 문장이 그 답이다. 예시 '정수만큼 옮기는 작용'은 출처의 예 ℝ → S¹ is regular 와 같은 작용 n·x = n + x 이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

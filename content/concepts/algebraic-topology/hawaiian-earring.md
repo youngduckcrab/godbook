@@ -13,7 +13,7 @@ sources:
   - ref: moller-fundamental-group-covering-spaces
     loc: "7절 Example 7.7, p. 19"
     checked: original
-    note: "출처는 이 공간을 원 C_{1/n} 들의 합집합으로 적고, 원의 무한 곱과 함께 'connected and locally path connected but not semi-locally simply connected' 이며 따라서 단일연결인 피복 공간이 없다고 증명 없이 적는다. 출처는 C_{1/n} 의 중심과 반지름을 이 예에서 다시 적지 않는다. 이 항목은 중심이 1/n 이고 반지름이 1/n 인 원으로 정한다. (2)의 경로연결과 국소 경로연결, (4), (5)가 출처의 주장이다. 출처는 이어서 원들의 무한 쐐기에는 단일연결인 피복 공간이 있다고 적는다. 이 항목은 쐐기와의 비교를 진술하지 않는다."
+    note: "출처는 이 공간을 원 C_{1/n} 들의 합집합으로 적고, 원의 무한 곱과 함께 'connected and locally path connected but not semi-locally simply connected' 이며 따라서 단일연결인 피복 공간이 없다고 증명 없이 적는다. 출처는 C_{1/n} 의 중심과 반지름을 이 예에서 다시 적지 않는다. 이 항목은 중심이 1/n 이고 반지름이 1/n 인 원으로 정한다. (2)의 국소 경로연결과 (4), (5)가 출처의 주장이고, (2)의 경로연결은 출처가 connected 라고만 적는 것을 경로연결로 진술한 것이다. 출처는 이어서 원들의 무한 쐐기에는 단일연결인 피복 공간이 있다고 적는다. 이 항목은 쐐기와의 비교를 진술하지 않는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

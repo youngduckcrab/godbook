@@ -11,9 +11,9 @@ requires: [covering-from-a-group-action, deck-transformation, covering-map, numb
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "2절 Example 2.3, p. 5; Example 2.4, p. 6; Corollary 3.3, p. 9"
+    loc: "2절 Example 2.3, p. 5; Example 2.4, p. 6; Corollary 3.3, p. 9; 7절 Example 7.11, p. 21; 8절 Lemma 8.3 의 증명, p. 28"
     checked: original
-    note: "출처 Example 2.3 은 (±1, x) 를 ±x 로 보내는 ℤ/2 의 Sⁿ 위의 작용을 covering space action 의 예로 들고 그 궤도공간을 real projective space RPⁿ 이라 적는다. Example 2.4 는 n ≥ 1 에서 Sⁿ → RPⁿ 이 피복 사상이라고 적는다. (3)의 정의와 (i)이다. Corollary 3.3 은 n > 1 이면 π₁(RPⁿ) = C₂ 라고 하고, 구면이 단일연결이라는 것에서 섬유와 기본군의 전단사를 얻어 증명한다. (3)의 (iii)은 같은 결과를 '군의 작용으로 얻는 피복' 의 (4)로 얻은 것이다."
+    note: "출처 Example 2.3 은 (±1, x) 를 ±x 로 보내는 ℤ/2 의 Sⁿ 위의 작용을 covering space action 의 예로 들고 그 궤도공간을 real projective space RPⁿ 이라 적는다. Example 2.4 는 n ≥ 1 에서 Sⁿ → RPⁿ 이 피복 사상이라고 적는다. (3)의 정의와 (i)이다. Corollary 3.3 은 n > 1 이면 π₁(RPⁿ) = C₂ 라고 하고, 구면이 단일연결이라는 것에서 섬유와 기본군의 전단사를 얻어 증명한다. (3)의 (iii)은 같은 결과를 '군의 작용으로 얻는 피복' 의 (4)로 얻은 것이다. 예시 '$\\mathbb{R}\\mathrm{P}^2$에서 두 번 돌면 줄어드는 길'은 그 증명이 사영공간에서 N 과 −N 을 잇는 구면의 경로를 내리는 것과 같은 발상이다. 출처는 그 경로를 (cos(2πjs), sin(2πjs), 0, …, 0) 으로 적고 N 에서 (−1)^jN 으로 간다고 하는데, 그 식의 끝점은 N 이다. 예시의 경로는 각이 πs 이다. Example 7.11 은 n·(x, t) = (x + n, (−1)ⁿt) 인 ℤ 의 ℝ × [−1, 1] 위의 작용으로 뫼비우스 띠를 얻고 장수가 짝수인 피복 공간은 cylinder 라고 적는다. (2)의 α 가 ℝ × ℝ 위의 같은 꼴이고, 확인 질문 '$m$이 짝수인 $\\alpha^m\\beta^n$ 전체가 이루는 부분군의 궤도공간은 무엇인가?'는 짝수 번 뒤집으면 뒤집힘이 없어진다는 같은 발상이다. Lemma 8.3 의 증명은 Sp(1) → SO(3) 이 S³ → RP³ 과 같은 피복이라고 적는다. (3)의 (v)와 견줄 수 있다."
   - ref: chen-napkin
     loc: "Covering projections 장, Regular coverings 절의 예 The torus, ℝP², Fundamental group of ℝP², topology/cover-project.tex:507–562"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: chen-napkin
     loc: "Some topological constructions 장, The torus, Klein bottle, ℝPⁿ, ℂPⁿ 절, topology/constructions.tex:450–494, 496–665"
     checked: original
-    note: "출처는 Real projective space 소절에서 ℝPⁿ 을 정의하고 그 안의 예에서 ℝP¹ 이 원임을 설명한다. (3)의 (iv)이다. The Klein bottle 소절은 정사각형의 변을 한 쌍은 같은 방향으로, 한 쌍은 뒤집어 붙인 공간을 Klein bottle 이라 부른다. (2)의 α 와 β 는 [0, 1] × [0, 1] 의 변을 그렇게 짝짓는 두 옮기기이다. 이 항목은 (2)의 궤도공간을 군과 몫공간으로만 다루고, 다른 방법으로 만든 공간과 위상동형이라고 주장하지 않는다."
+    note: "출처는 Real projective space 소절에서 ℝPⁿ 을 정의하고 그 안의 예에서 ℝP¹ 이 원임을 설명한다. (3)의 (iv)이다. The Klein bottle 소절은 정사각형의 변을 한 쌍은 같은 방향으로, 한 쌍은 뒤집어 붙인 공간을 Klein bottle 이라 부른다. (2)에서 [0, 1] × [0, 1] 의 변을 그렇게 짝짓는 것은 아래 변을 위 변으로 옮기는 β 와, 왼쪽 변의 (0, t) 를 오른쪽 변의 (1, 1 − t) 로 옮기는 βα 이다. 이 항목은 (2)의 궤도공간을 군과 몫공간으로만 다루고, 다른 방법으로 만든 공간과 위상동형이라고 주장하지 않는다."
   - ref: fuglede-basic-topology
     loc: "연습문제 4.10, content/exercises.tex:152"
     checked: original

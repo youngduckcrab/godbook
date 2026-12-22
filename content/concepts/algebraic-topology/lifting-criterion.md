@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 (1)은 B 가 연결이면 f : B → X 의 들어올림으로서 b₀ 을 y₀ 으로 보내는 것이 많아야 하나라는 것이고, (2)는 B 가 경로연결이고 국소 경로연결일 때 그런 들어올림이 있는 것이 f∗π₁(B, b₀) ⊂ p∗π₁(Y, y₀) 과 같은 말이라는 것이다. (2)의 증명은 b₀ 에서 b 로 가는 아무 경로 u_b 를 잡아 f̃(b) = y₀ · [f u_b] 로 정하고, 두 경로가 같은 값을 준다는 것을 Lemma 2.11 로 보인다. 연속은 근방 하나를 잡은 뒤 'It is evident what f̃ does on this neighborhood of b.' 라고만 적는다. 이 항목의 (1)과 (3)이 그 진술과 식이고, 연속은 판을 통한 역함수로 끝까지 적었다. 출처의 B, b₀ 은 여기의 Z, z₀ 이다. 증명 뒤에 출처는 f : B → S¹ 의 n제곱근이 있을 조건을 증명 없이 적는다."
   - ref: chen-napkin
-    loc: "Covering projections 장, Lifting theorem 절의 정리 General lifting criterion 과 그 뒤의 질문과 remark, topology/cover-project.tex:293–369"
+    loc: "Covering projections 장, Lifting theorem 절의 정리 General lifting criterion 과 그 뒤의 질문과 remark, topology/cover-project.tex:293–370"
     checked: original
-    note: "출처는 Y 가 경로연결이고 국소 경로연결일 때 같은 판정을 증명 없이 진술한다(출처의 Y, E, B 는 여기의 Z, Y, X 이다). 바로 뒤의 질문은 Y = [0, 1] 로 두면 무엇이 되는지 묻고, 첫째 remark 는 [0, 1] × [0, 1] 이 단일연결이라 호모토피가 들어올려진다고 적는다. 확인 질문 '$Z = [0, 1]$이고 $z_0 = 0$이면 (4)는 무엇을 말하는가?' 는 그 질문과 같은 것을 묻는다. 둘째 remark 는 바르샤바 원을 들어 국소 경로연결 조건이 정말로 필요하다고 적는다. 직관의 마지막 문단은 그 말을 옮긴 것이고 이 항목은 그 예를 증명하지 않는다."
+    note: "출처는 Y 가 경로연결이고 국소 경로연결일 때 같은 판정을 증명 없이 진술한다(출처의 Y, E, B 는 여기의 Z, Y, X 이다). 바로 뒤의 질문은 Y = [0, 1] 로 두면 무엇이 되는지 묻고, 첫째 remark 는 [0, 1] × [0, 1] 이 단일연결이라 호모토피가 들어올려진다고 적는다. 확인 질문 '$Z = [0, 1]$이고 $z_0 = 0$이면 (4)는 무엇을 말하는가?' 는 그 질문과 같은 것을 묻는다. 둘째 remark 는 바르샤바 원을 들어 국소 경로연결 조건이 정말로 필요하다고 적는다. 직관의 마지막 문단은 그 말을 옮긴 것이고 이 항목은 그 예를 증명하지 않는다. Lifting theorem 절의 마지막 문장(370줄)은 이 판정법의 또 다른 응용으로 complex logarithm 장을 가리킨다. 예시 '별 모양 열린집합 위의 연속인 편각'과 같은 쪽의 응용이다."
   - ref: mathlib4-free-groups
     loc: "Homotopy/Lifting.lean:503–521 (existsUnique_continuousMap_lifts), Homotopy/Lifting.lean:523–549 (existsUnique_continuousMap_lifts_of_range_le)"
     checked: original

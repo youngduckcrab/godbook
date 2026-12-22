@@ -11,15 +11,15 @@ requires: [injective-surjective-bijective, topology-examples, product-topology, 
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "Corollary 2.7, p. 7; Lemma 2.11, p. 7"
+    loc: "Corollary 2.7, pp. 6–7; Definition 2.8, p. 7; Lemma 2.11, p. 7; Theorem 3.1 의 증명, p. 8"
     checked: original
-    note: "출처 Corollary 2.7 (1)은 y · [u] 를 y 에서 시작하는 u 의 들어올림의 끝점으로 정한 사상 p⁻¹(x₀) × π₁(X, x₀) → p⁻¹(x₀) 을 적고, 그 뒤 Definition 2.8 은 섬유를 오른쪽 π₁(X, x)-집합이라 부른다. (1)이 그 등식이다. Lemma 2.11 (1)은 X 가 경로연결일 때 Y 가 경로연결인 것이 π₁(X, x₀) 이 섬유에 추이적으로 작용하는 것과 같다고 하고, (2)는 X 와 Y 가 경로연결일 때 π₁(Y, y₀)\\π₁(X, x₀) 과 p⁻¹(x₀) 사이의 전단사를 π₁(Y, y₀)u ↦ y₀ · u 로 준다. (3)의 (iii)과 (5)의 (iii)이 그것이고, 출처도 부분군을 왼쪽에 둔 잉여류, 곧 이 사이트의 오른쪽 잉여류를 쓴다. Lemma 2.11 은 첫 줄에서 p : X → Y 라고 적지만 섬유 p⁻¹(x₀) 을 Y 의 부분집합으로 쓰므로 p : Y → X 로 읽었다. 출처는 π₁(Y, y₀) 을 p∗ 의 상과 구별하지 않고 쓴다."
+    note: "출처 Corollary 2.7 (1)은 y · [u] 를 y 에서 시작하는 u 의 들어올림의 끝점으로 정한 사상 p⁻¹(x₀) × π₁(X, x₀) → p⁻¹(x₀) 을 적고, 그 뒤 Definition 2.8 은 섬유를 오른쪽 π₁(X, x)-집합이라 부른다. (1)이 그 등식이다. Lemma 2.11 (1)은 X 가 경로연결일 때 Y 가 경로연결인 것이 π₁(X, x₀) 이 섬유에 추이적으로 작용하는 것과 같다고 하고, (2)는 X 와 Y 가 경로연결일 때 π₁(Y, y₀)\\π₁(X, x₀) 과 p⁻¹(x₀) 사이의 전단사를 π₁(Y, y₀)u ↦ y₀ · u 로 준다. (3)의 (iii)과 (5)의 (iii)이 그것이고, 출처도 부분군을 왼쪽에 둔 잉여류, 곧 이 사이트의 오른쪽 잉여류를 쓴다. Lemma 2.11 은 첫 줄에서 p : X → Y 라고 적지만 섬유 p⁻¹(x₀) 을 Y 의 부분집합으로 쓰므로 p : Y → X 로 읽었다. 출처는 π₁(Y, y₀) 을 p∗ 의 상과 구별하지 않고 쓴다. (2)의 부분군과 확인 질문 '(1)의 작용에서 $y$의 안정자와 궤도는 무엇인가?'의 안정자는 출처가 Lemma 2.11 의 증명에서 isotropy subgroup 이라 부르는 것이다. 예시 '정수만큼 옮기기'의 피복 공간과 섬유 ℤ 는 원의 기본군을 구하는 Theorem 3.1 의 증명이 쓰는 것과 같다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "7절 Theorem 7.8 의 증명, p. 19"
     checked: original
     note: "출처는 p₁ = p₂ f 인 사상 f 가 두 섬유 함자 사이의 자연 변환을 준다고 적는다. (6)의 등식 h(y · a) = h(y) · a 가 그 자연성을 한 점에서의 기본군으로 좁힌 것이다."
   - ref: mathlib4-free-groups
-    loc: "Homotopy/Lifting.lean:396–404 (monodromy), Homotopy/Lifting.lean:453–460 (monodromy_refl, monodromy_trans_apply), Homotopy/Lifting.lean:462–476 (fundamentalGroupMulAction, monodromyPerm)"
+    loc: "Homotopy/Lifting.lean:396–404 (monodromy), Homotopy/Lifting.lean:453–460 (monodromy_refl, monodromy_trans_apply), Homotopy/Lifting.lean:462–472 (fundamentalGroupMulAction, monodromyPerm)"
     checked: original
     note: "출처는 경로류를 따라 섬유의 점을 옮기는 함수를 monodromy 라 부르고, 이은 경로류로 옮긴 것이 차례로 옮긴 것과 같다는 것을 증명한 뒤 기본군의 섬유 위의 작용으로 묶는다. (1)에 해당한다."
 status: reviewed

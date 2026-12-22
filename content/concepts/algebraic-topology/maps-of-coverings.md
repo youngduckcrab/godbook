@@ -13,9 +13,9 @@ sources:
   - ref: moller-fundamental-group-covering-spaces
     loc: "7절 Definition 7.1, p. 18; Theorem 7.8 과 Corollary 7.9 뒤의 문단, pp. 19–20; Covering spaces of the circle 문단, pp. 20–21"
     checked: original
-    note: "출처 Definition 7.1 은 X 위의 피복 사상을 대상으로 하고 p₁ = p₂f 인 연속함수 f 를 사상으로 하는 범주를 둔다. 이 항목의 'X 위의 사상' 은 그 f 이고, 범주는 만들지 않는다. 출처는 Corollary 7.9 뒤에서 X 가 경로연결, 국소 경로연결, 반국소 단일연결일 때 연결인 두 피복 공간 사이의 사상 전체를 π₁(Y₂)\\N(π₁(Y₁), π₁(Y₂)) 로 적는다. (4)와 (7)은 그 집합이 비지 않을 조건과 위상동형사상이 있을 조건을 들어올림으로 직접 보인 것이고 반국소 단일연결을 가정하지 않는다. 원의 피복 공간을 다룬 문단은 nℤ\\ℝ → mℤ\\ℝ 가 있는 것이 m|n 과 같은 말이고 그때 사상이 m 개라고 적는다. 출처가 적는 사상의 식 ζz^(m/n) 은 q_n 에서 q_m 으로 가는 사상으로 옮기면 지수가 n/m 이어야 한다. 예시 '$q_n$에서 $q_m$으로 가는 사상' 이 앞의 반을 밑점을 정해 본 것이다."
+    note: "출처 Definition 7.1 은 X 위의 피복 사상을 대상으로 하고 p₁ = p₂f 인 연속함수 f 를 사상으로 하는 범주를 둔다. 이 항목의 'X 위의 사상' 은 그 f 이고, 범주는 만들지 않는다. 출처는 Corollary 7.9 뒤에서 X 가 경로연결, 국소 경로연결, 반국소 단일연결일 때 연결인 두 피복 공간 사이의 사상 전체를 π₁(Y₂)\\N(π₁(Y₁), π₁(Y₂)) 로 적는다. (4)와 (7)은 그 집합이 비지 않을 조건과 위상동형사상이 있을 조건을 들어올림으로 직접 보인 것이고 반국소 단일연결을 가정하지 않는다. 원의 피복 공간을 다룬 문단은 nℤ\\ℝ → mℤ\\ℝ 가 있는 것이 m|n 과 같은 말이고 그때 사상이 m 개라고 적는다. 출처가 적는 사상의 식 ζz^(m/n) 은 q_n 에서 q_m 으로 가는 사상으로 옮기면 지수가 n/m 이어야 한다. 예시 '$q_n$에서 $q_m$으로 가는 사상' 이 앞의 반을 밑점을 정해 본 것이다. 예시 '실직선에서 $q_n$으로 가는 사상'은 그 문단의 목록에서 정의역이 n = 0 인 피복 공간일 때이고, 확인 질문 '$q_2$와 $q_3$ 사이에 $\\mathbb{T}$ 위의 사상이 있는가?'의 답은 m|n 이라는 조건의 한 경우이다."
   - ref: chen-napkin
-    loc: "Covering projections 장, The algebra of fundamental groups 절의 정의 map of covering projections 와 정리 Group theory via covering spaces, topology/cover-project.tex:622–687"
+    loc: "Covering projections 장, The algebra of fundamental groups 절의 정의 map of covering projections 와 정리 Group theory via covering spaces, topology/cover-project.tex:622–686"
     checked: original
     note: "출처는 p₂ ∘ f = p₁ 인 연속함수 f 를 map of covering projections 라 하고, 서로 역인 두 사상이 있을 때 두 피복이 isomorphic 이라 한다. 이 항목의 'X 위의 사상' 과 'X 위에서 위상동형' 이다. 출처의 정의는 f ∘ g = id_{E₁}, g ∘ f = id_{E₂} 라고 적는데, f : E₁ → E₂ 이므로 두 항등함수의 자리가 바뀌어 있다. 분류 정리 뒤에서는 H₁ ⊆ H₂ 이면 H₂ 에 짝지어진 공간이 H₁ 에 짝지어진 공간으로 덮인다고 적는다. (4)와 (5)를 함께 쓴 것이다."
   - ref: niu-finitely-generated-free-groups

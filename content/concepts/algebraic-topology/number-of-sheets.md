@@ -11,17 +11,17 @@ requires: [injective-surjective-bijective, equal-cardinality, finite-set, number
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "Example 2.4, p. 6; Corollary 2.7 (1), p. 7; Lemma 2.11 (2), p. 7"
+    loc: "Example 2.4, p. 6; Corollary 2.7 (1), pp. 6–7; Lemma 2.11 (2), p. 7; 8절 Lemma 8.3 과 그 앞 문단, p. 28"
     checked: original
-    note: "출처 Corollary 2.7 (1)은 x₁ 에서 x₂ 로 가는 경로를 곱하면 x₁ 위의 섬유가 x₂ 위의 섬유로 전단사로 옮겨진다고 적는다. (1)이 그것이다. Lemma 2.11 (2)는 X 와 Y 가 경로연결이면 |π₁(X, x₀) : π₁(Y, y₀)| = |p⁻¹(x₀)| 이라고 적는다. (2)가 그것이고, 유한하지 않은 경우를 나눈 것과 잉여류의 좌우를 맞춘 것은 이 항목의 길이다. Example 2.4 는 p_n(z) = zⁿ 이 섬유가 ℤ/nℤ 인 원의 피복 사상이라고 n ∈ ℤ 전체에 대하여 증명 없이 적는데, n = 0 이면 p_0 은 상수함수라 전사가 아니다. (4)는 n ≥ 1 에서 판을 밝혀 증명한다. 출처의 p_n 은 이 사이트의 q_n 이다."
+    note: "출처 Corollary 2.7 (1)은 x₁ 에서 x₂ 로 가는 경로를 곱하면 x₁ 위의 섬유가 x₂ 위의 섬유로 전단사로 옮겨진다고 적는다. (1)이 그것이다. Lemma 2.11 (2)는 X 와 Y 가 경로연결이면 |π₁(X, x₀) : π₁(Y, y₀)| = |p⁻¹(x₀)| 이라고 적는다. (2)가 그것이고, 유한하지 않은 경우를 나눈 것과 잉여류의 좌우를 맞춘 것은 이 항목의 길이다. Example 2.4 는 p_n(z) = zⁿ 이 섬유가 ℤ/nℤ 인 원의 피복 사상이라고 n ∈ ℤ 전체에 대하여 증명 없이 적는데, n = 0 이면 p_0 은 상수함수라 전사가 아니다. (4)는 n ≥ 1 에서 판을 밝혀 증명한다. 출처의 p_n 은 이 사이트의 q_n 이다. (4)의 (ii)는 같은 예의 섬유가 ℤ 인 p_∞ 이다. 8절은 Sp(1) → SO(3) 이 double covering 이고 SO(3) 의 기본군이 {±1} 이라고 적는다. (4)의 (iii)과 확인 질문 '$\\pi_1(\\operatorname{SO}(3), I_3)$의 원소는 몇 개인가?'와 같은 결과이다."
   - ref: niu-finitely-generated-free-groups
     loc: "Theorem 11, p. 9"
     checked: original
     note: "출처는 두 공간이 경로연결일 때 'The number of sheets' 가 기본군의 상의 지표와 같다는 것을 증명 없이 적는다. (2)의 진술이다."
   - ref: chen-napkin
-    loc: "Covering projections 장, The algebra of fundamental groups 절의 예 Subgroups of ℤ, topology/cover-project.tex:600–614"
+    loc: "Covering projections 장, The algebra of fundamental groups 절의 예 Subgroups of ℤ, topology/cover-project.tex:600–614; Even coverings and covering projections 절의 예 Tautological covering projection 과 Covering of S¹ by itself, topology/cover-project.tex:65–75, 144–148; Regular coverings 절의 예 Fundamental group of ℝP², topology/cover-project.tex:552–562"
     checked: original
-    note: "출처는 ℤ 의 자명한 부분군에 ℝ → S¹ 을, n ≥ 1 인 nℤ 에 z ↦ zⁿ 을 짝짓는다. (4)의 (i)의 부분군 {[η_{nk}] : k ∈ ℤ} 가 그 nℤ 이다."
+    note: "출처는 ℤ 의 자명한 부분군에 ℝ → S¹ 을, n ≥ 1 인 nℤ 에 z ↦ zⁿ 을 짝짓는다. (4)의 (i)의 부분군 {[η_{nk}] : k ∈ ℤ} 가 그 nℤ 이다. 예시 '$q_3$의 세 판'은 출처의 예 Covering of S¹ by itself 와 같은 z ↦ z³ 이며, 출처는 이것이 왜 피복인지를 독자에게 묻는다. 반례 '단일연결 공간 위의 두 조각짜리 피복 공간'은 B 를 n 벌 늘어놓는 예 Tautological covering projection 에서 n = 2 인 꼴이다. ℝP² 의 예는 섬유의 크기가 2 라는 것에서 기본군의 원소의 개수를 얻는다. (2)의 단일연결인 경우와 같은 셈이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

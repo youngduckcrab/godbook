@@ -11,13 +11,13 @@ requires: [set, function, cartesian-product, inverse-function, injective-surject
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "2절 Example 2.4, p. 6; 7절 Corollary 7.10 뒤의 Covering spaces of the circle 문단, p. 20 끝에서 p. 21 까지; Covering spaces of projective spaces 문단과 Covering spaces of surfaces 문단, p. 21; 8절 Lemma 8.3, p. 28"
+    loc: "2절 Example 2.4, p. 6; 7절 Corollary 7.10 뒤의 Covering spaces of the circle 문단, p. 20 끝에서 p. 21 까지; Covering spaces of projective spaces, Covering spaces of lense spaces, Covering spaces of surfaces 문단, p. 21; 8절 Lemma 8.3, p. 28"
     checked: original
-    note: "Example 2.4 는 zⁿ 과 ℝ → S¹, Sⁿ → RPⁿ (n ≥ 1) 을 피복 사상의 예로 든다. 원을 다룬 문단은 경로연결인 피복이 n = 0, 1, 2, … 에 대한 nℤ\\ℝ → ℤ\\ℝ 이고, nℤ\\ℝ → mℤ\\ℝ 인 사상은 m | n 일 때만 있으며 그때 m 개라고 적는다. (1)의 (i)과 (iii)이 그것이다. 출처의 그림은 그 사상을 1 의 m제곱근 ζ 에 대한 ζz^{m/n} 으로 적었는데, zⁿ = (ζz^k)^m 이려면 지수 k 가 n/m 이어야 한다. (1)의 (iii)은 그 꼴이다. 사영공간을 다룬 문단은 n ≥ 2 에서 연결 피복 공간이 항등함수와 Sⁿ → RPⁿ 둘이라고 적는다. (3)의 (iii)이 그것이다. 곡면을 다룬 다음 문단은 곡면 M_g 의 경로연결 피복이 π₁(M_g) 의 orbit category 로 주어지고 구체적으로 적기는 더 어렵다고 한다. (2)는 원환면에서 장수가 2 인 것을 적은 것이다. 8절 Lemma 8.3 은 Sp(1) → SO(3) 이 SO(3) 의 보편 피복이고 기본군이 {±1} 이라는 것이며, 그 증명은 이것이 S³ → RP³ 과 같은 피복이라고 덧붙인다. (3)의 (ii)는 거기서 나온다. 이 문단들은 분류 정리의 예로 증명 없이 적혀 있다."
+    note: "Example 2.4 는 zⁿ 과 ℝ → S¹, Sⁿ → RPⁿ (n ≥ 1) 을 피복 사상의 예로 든다. 원을 다룬 문단은 경로연결인 피복이 n = 0, 1, 2, … 에 대한 nℤ\\ℝ → ℤ\\ℝ 이고, nℤ\\ℝ → mℤ\\ℝ 인 사상은 m | n 일 때만 있으며 그때 m 개라고 적는다. (1)의 (i)과 (iii)이 그것이다. 출처의 그림은 그 사상을 1 의 m제곱근 ζ 에 대한 ζz^{m/n} 으로 적었는데, zⁿ = (ζz^k)^m 이려면 지수 k 가 n/m 이어야 한다. (1)의 (iii)은 그 꼴이다. 사영공간을 다룬 문단은 n ≥ 2 에서 연결 피복 공간이 항등함수와 Sⁿ → RPⁿ 둘이라고 적는다. (3)의 (iii)이 그것이다. 렌즈공간을 다룬 문단은 기본군이 C_m 인 렌즈공간의 피복 공간이 m 의 약수 r 마다 하나씩 있다고 적는다. m = 2 이면 (3)의 (i)처럼 둘이다. 곡면을 다룬 문단은 곡면 M_g 의 경로연결 피복이 π₁(M_g) 의 orbit category 로 주어지고 구체적으로 적기는 더 어렵다고 한다. (2)는 원환면에서 장수가 2 인 것을 적은 것이다. 8절 Lemma 8.3 은 Sp(1) → SO(3) 이 SO(3) 의 보편 피복이고 기본군이 {±1} 이라는 것이며, 그 증명은 이것이 S³ → RP³ 과 같은 피복이라고 덧붙인다. (3)의 (ii)는 거기서 나온다. Lemma 8.3 에는 증명이 있고, 7절의 네 문단은 분류 정리의 예로 증명 없이 적혀 있다. 예시 '$q_6$에서 $q_2$와 $q_3$으로 가는 사상들'은 원을 다룬 문단의 사상을 n = 6 에서 적은 것이다."
   - ref: chen-napkin
-    loc: "Covering projections 장, The algebra of fundamental groups 절의 예 Subgroups of ℤ 와 그 뒤 문단, topology/cover-project.tex:600–620; Regular coverings 절의 예 The torus, topology/cover-project.tex:507–515"
+    loc: "Covering projections 장, The algebra of fundamental groups 절의 예 Subgroups of ℤ 와 그 뒤 문단, topology/cover-project.tex:600–620; Regular coverings 절의 예 The torus, topology/cover-project.tex:507–515; Even coverings and covering projections 절의 예 Tautological covering projection, topology/cover-project.tex:65–75"
     checked: original
-    note: "예는 ℤ 의 부분군 {0} 과 nℤ (n ≥ 1) 에 ℝ → S¹ 과 z → zⁿ 을 짝짓고, 뒤 문단은 이것이 경로연결 공간에서 S¹ 로 가는 피복의 전부라고 적는다. (1)의 (i)이다. 증명은 적혀 있지 않다. 원환면의 예는 보편 피복 ℝ² → S¹ × S¹ 이다."
+    note: "예는 ℤ 의 부분군 {0} 과 nℤ (n ≥ 1) 에 ℝ → S¹ 과 z → zⁿ 을 짝짓고, 뒤 문단은 이것이 경로연결 공간에서 S¹ 로 가는 피복의 전부라고 적는다. (1)의 (i)이다. 증명은 적혀 있지 않다. 원환면의 예는 보편 피복 ℝ² → S¹ × S¹ 이다. 확인 질문 '$\\operatorname{SO}(3)$으로 가는 피복 사상으로서 장수가 $3$인 것이 있는가?'의 경로연결이 아닌 피복은 예 Tautological covering projection 에서 n = 3 인 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

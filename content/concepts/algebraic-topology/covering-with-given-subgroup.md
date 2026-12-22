@@ -11,11 +11,11 @@ requires: [set, subset, power-set, function, injective-surjective-bijective, inv
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "7절 Definition 7.1 뒤의 문단, p. 18; Lemma 7.3 과 그 증명, p. 19; (7.5)와 그 뒤 문단, Corollary 7.6, p. 19"
+    loc: "7절 Definition 7.1 뒤의 문단, p. 18; Lemma 7.3 과 그 증명, p. 19; (7.5)와 그 뒤 문단, Corollary 7.6, p. 19; Corollary 7.10 뒤의 Covering spaces of the circle 문단, pp. 20–21"
     checked: original
-    note: "출처 Lemma 7.3 은 X 가 국소 경로연결이고 반국소 단일연결일 때(그 절은 경로연결도 가정한다) X 의 기본 군양에서 집합의 범주로 가는 함자 F 마다 섬유의 합집합 Y(F) 에 위상을 주어 피복 공간을 만든다. 경로연결이고 줄어드는 조건을 만족하는 근방 U 와 x 위의 점 y 마다 집합 (U, y) 를 정하고 이것들이 위상의 기저라는 것이 증명의 핵심이고, 판이 되는 것과 기저의 교집합 조건은 한 문장으로 적는다. 출처는 단일연결인 피복 공간을 F = π(X)(x₀, −), 곧 x₀ 에서 시작하는 경로류 전체로 얻는다. 이 항목은 함자를 쓰지 않고 연속 경로의 동치류로 Y_H 를 만들며, 집합 U[γ] 가 출처의 (U, y) 에 해당한다. H = {e} 일 때가 출처의 F = π(X)(x₀, −) 이다. (4)와 (5)는 출처가 (7.5) 로 얻는 것을 들어올림의 식으로 직접 보인 것이다. (6)의 (ii)는 Corollary 7.6 과 그 증명의 둘째 문단이다."
+    note: "출처 Lemma 7.3 은 X 가 국소 경로연결이고 반국소 단일연결일 때(그 절은 경로연결도 가정한다) X 의 기본 준군에서 집합의 범주로 가는 함자 F 마다 섬유의 합집합 Y(F) 에 위상을 주어 피복 공간을 만든다. 증명은 경로연결이고 줄어드는 조건을 만족하는 근방 U 에서 U × F(x) → p⁻¹(U) 가 전단사라는 것으로 x 위의 점 y 마다 집합 (U, y) 를 정하고, 이것들이 위상의 기저라는 것은 'The sets (U, y) then form a basis for a topology on Y.' 라고 적는다. 기저의 교집합 조건을 확인하는 계산은 적혀 있지 않다. 출처는 단일연결인 피복 공간을 F = π(X)(x₀, −), 곧 x₀ 에서 시작하는 경로류 전체로 얻는다. 이 항목은 함자를 쓰지 않고 연속 경로의 동치류로 Y_H 를 만들며, 집합 U[γ] 가 출처의 (U, y) 에 해당한다. H = {e} 일 때가 출처의 F = π(X)(x₀, −) 이다. (4)와 (5)는 출처가 (7.5) 로 얻는 것을 들어올림의 식으로 직접 보인 것이다. (6)의 (ii)는 Corollary 7.6 과 그 증명의 둘째 문단이다. 예시 '원 위의 $Y_H$'의 피복 공간들은 원을 다룬 문단의 nℤ\\ℝ → ℤ\\ℝ 이다."
   - ref: chen-napkin
-    loc: "Covering projections 장, The algebra of fundamental groups 절의 정리 Group theory via covering spaces, topology/cover-project.tex:662–675"
+    loc: "Covering projections 장, The algebra of fundamental groups 절의 정리 Group theory via covering spaces, topology/cover-project.tex:663–675"
     checked: original
     note: "출처는 'locally connected, semi-locally simply connected' 인 공간에서 π₁(B) 의 부분군마다 E 가 경로연결인 피복 p : E → B 가 동형을 빼고 하나씩 있고 그 부분군이 p_♯ 의 상이라고 증명 없이 적는다. (5)는 그 가운데 있다는 쪽이다. 이 항목은 국소 연결이 아니라 국소 경로연결을 가정한다."
   - ref: niu-finitely-generated-free-groups

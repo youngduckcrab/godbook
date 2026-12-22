@@ -10,9 +10,9 @@ summary: 피복 사상 p 의 덮개 변환은 피복 공간에서 자기 자신�
 requires: [covering-map, maps-of-coverings, homeomorphism, inverse-function, symmetric-group, group-action, connected-space, path-connected-space, locally-path-connected-space, fundamental-group-acts-on-a-fiber, number-of-sheets, subgroup, exponential-covering-of-circle, roots-of-unity, su2-covers-so3, subgroup-criteria, group-action-examples, finite-set, subset-of-finite-set, number-of-elements-is-unique, path-lifting, max-metric-and-product-topology, continuous-map, circle-from-interval, simply-connected-space, unit-circle-parametrization, continuity-of-complex-operations, subspace-and-continuity, power-of-a-complex-number, group-isomorphism, unit-quaternions, matrix-space-metric, continuity-in-metric-spaces, fundamental-group-of-circle]
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "7.22절 Definition 7.23 과 그 뒤의 문장, p. 27; 7절의 Cov(X)(p, p) 의 식, p. 20"
+    loc: "7.22절 Definition 7.23 과 그 뒤의 문장, p. 27; 7절의 Cov(X)(p, p) 의 식, p. 20; Example 2.4, p. 6; 8절 Lemma 8.3 앞의 문단, p. 28"
     checked: original
-    note: "출처는 피복 사상 p : Y → X 에서 자기 자신으로 가는 Cov(X)(Y, Y) 의 원소를 deck transformations 라 부른다. 이름을 따로 정의하지는 않고 정규 피복의 정의에서 쓴다. (6)은 그 정의 바로 뒤의 문장 'If the action is transitive at some point, then it is transitive at all points.' 이고, 출처는 증명을 적지 않는다. p. 20 은 X 가 경로연결이고 국소 경로연결이며 반국소 단일연결이라는 그 절의 가정 아래에서, 연결인 피복 공간의 Cov(X)(p, p) 가 π₁(Y)\\N(π₁(Y)) 와 같다고 적는다. (5)는 어느 점이 어느 점으로 옮겨지는지를 들어올림으로 말한 것이고, X 가 국소 경로연결이고 Y 가 경로연결이라는 것만 가정한다. (7)의 (i)과 (ii)의 피복 사상은 Example 2.4(p. 6)의 p_∞ 와 p_n 이다."
+    note: "출처는 피복 사상 p : Y → X 에서 자기 자신으로 가는 Cov(X)(Y, Y) 의 원소를 deck transformations 라 부른다. 이름을 따로 정의하는 자리는 없고 정규 피복의 정의와 그 앞의 예에서 쓴다. (6)은 그 정의 바로 뒤의 문장 'If the action is transitive at some point, then it is transitive at all points.' 이고, 출처는 증명을 적지 않는다. p. 20 은 X 가 경로연결이고 국소 경로연결이며 반국소 단일연결이라는 그 절의 가정 아래에서, 연결인 피복 공간의 Cov(X)(p, p) 가 π₁(Y)\\N(π₁(Y)) 와 같다고 적는다. (5)는 어느 점이 어느 점으로 옮겨지는지를 들어올림으로 말한 것이고, X 가 국소 경로연결이고 Y 가 경로연결이라는 것만 가정한다. (7)의 (i)과 (ii)의 피복 사상은 Example 2.4(p. 6)의 p_∞ 와 p_n 이다. 예시 '$q_4$의 덮개 변환 넷'의 피복 사상도 그 p_n 이다. (7)의 (iii)은 8절이 SO(3) = {±1}\\Sp(1) 로 적는 두 겹 피복이다."
   - ref: mathlib4-free-groups
     loc: "Homotopy/Lifting.lean:589–607"
     checked: original

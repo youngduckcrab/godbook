@@ -11,13 +11,13 @@ requires: [set, function, injective-surjective-bijective, inverse-function, fini
 proof: full
 sources:
   - ref: moller-fundamental-group-covering-spaces
-    loc: "6절 Proposition 6.8, p. 18; 7절 Corollary 7.9 뒤의 문단, p. 20; Example 7.20, p. 26; 7.22 소절 Normal covering maps 의 Definition 7.23, Corollary 7.24 와 그 뒤의 한 문장, p. 27; Lemma 7.26 의 증명 뒤의 식, p. 27"
+    loc: "6절 Proposition 6.8, p. 18; 7절 Corollary 7.9 뒤의 문단, p. 20; Example 7.16 의 예들, p. 25; Example 7.20, p. 26; 7.22 소절 Normal covering maps 의 Definition 7.23, Corollary 7.24 와 그 뒤의 한 문장, p. 27; Lemma 7.26 의 증명 뒤의 식, p. 27"
     checked: original
-    note: "출처의 정의(Definition 7.23)는 경로연결 공간 사이의 피복 사상에서 덮개 변환군이 어떤 점 위의 섬유에 추이적으로 작용하는 것이고, 바로 뒤에서 한 점에서 추이적이면 모든 점에서 그렇다고 적는다. Corollary 7.24 는 X 가 경로연결, 국소 경로연결, 반국소 단일연결일 때 이것이 부분군이 정규라는 것과 같다고 한다. 이 항목은 거꾸로 부분군이 정규라는 것을 정의로 삼았고, (3)이 두 정의를 잇는다. 출처의 증명은 분류로 섬유를 잉여류로 바꾸어 읽는데 이 항목은 들어올림으로 직접 보이므로 반국소 단일연결을 쓰지 않는다. (4)는 Corollary 7.9 뒤의 문단이 Cov(X)(p, p) = π₁(Y)\\N(π₁(Y)) 로 적는 것이고 군의 구조는 Proposition 6.8 에 있다. (6)의 (i)에서 장수가 2 인 경우는 출처의 'All double covering maps are normal since all index two subgroups are normal.' 이다. 반례 '장수가 3이고 덮개 변환이 항등함수뿐인 피복'은 Example 7.20 의 마지막 문단이 RP² 둘을 한 점에서 붙인 공간에서 드는 것과 같은 현상이다. 거기서도 H 의 지표가 3 이고 N(H) = H 이다."
+    note: "출처의 정의(Definition 7.23)는 경로연결 공간 사이의 피복 사상에서 덮개 변환군이 어떤 점 위의 섬유에 추이적으로 작용하는 것이고, 바로 뒤에서 한 점에서 추이적이면 모든 점에서 그렇다고 적는다. Corollary 7.24 는 X 가 경로연결, 국소 경로연결, 반국소 단일연결일 때 이것이 부분군이 정규라는 것과 같다고 한다. 이 항목은 거꾸로 부분군이 정규라는 것을 정의로 삼았고, (3)이 두 정의를 잇는다. 출처의 증명은 분류로 섬유를 잉여류로 바꾸어 읽는데 이 항목은 들어올림으로 직접 보이므로 반국소 단일연결을 쓰지 않는다. (4)는 Corollary 7.9 뒤의 문단이 Cov(X)(p, p) = π₁(Y)\\N(π₁(Y)) 로 적는 것이고 군의 구조는 Proposition 6.8 에 있다. (6)의 (i)에서 장수가 2 인 경우는 출처의 'All double covering maps are normal since all index two subgroups are normal.' 이다. 반례 '장수가 3이고 덮개 변환이 항등함수뿐인 피복'은 Example 7.20 의 마지막 문단이 RP² 둘을 한 점에서 붙인 공간에서 드는 것과 같은 현상이다. 거기서도 H 의 지표가 3 이고 N(H) = H 이다. 같은 예의 앞부분은 정규인 부분군 ⟨(ab)³⟩ 의 피복 공간에서 덮개 변환군이 H\\G 라고 적는다. (5)의 (i)의 예이다. Example 7.16 은 S¹ ∨ S¹ 의 피복에서 지표가 2 라 정규인 부분군과, 제곱을 모두 품는 가장 작은 부분군 G² 의 잉여류 넷을 든다. 뒤의 것은 예시 '덮개 변환군이 원소 넷인 피복'과 같은 발상이다. Lemma 7.26 의 증명 뒤의 식은 두 피복 가운데 하나가 정규일 때 X 위의 사상 전체가 잉여류 전체이거나 공집합이라는 것이다. 그 식의 조건은 π₁(Y₂) ⊂ π₁(Y₁) 으로, 바로 아래 설명의 조건은 π₁(Y₁) ⊂ π₁(Y₂) 로 적혀 있고, '피복의 분류'의 (3)과 맞는 것은 아래의 것이다."
   - ref: chen-napkin
-    loc: "Covering projections 장, Regular coverings 절의 정의 regular 와 예들, topology/cover-project.tex:450–551; The algebra of fundamental groups 절의 정리 Group theory via covering spaces 의 둘째 항목, topology/cover-project.tex:671–673"
+    loc: "Covering projections 장, Regular coverings 절의 정의 regular 와 예들, topology/cover-project.tex:450–551; The algebra of fundamental groups 절의 정리 Group theory via covering spaces 의 둘째 항목, topology/cover-project.tex:672–673; Even coverings and covering projections 절의 예 Tautological covering projection, topology/cover-project.tex:65–75"
     checked: original
-    note: "출처는 군의 작용의 궤도로 보내는 사영을 regular 라 부르고, 정규부분군이 정확히 regular 인 피복에 짝지어진다고 증명 없이 적는다. (5)의 (iii)과 (iv)가 두 말을 잇는다. 출처의 예 ℝ → S¹, ℝ² → S¹ × S¹, S² → ℝP² 는 예 '원과 원환면과 실사영공간의 피복'에 나온다."
+    note: "출처는 군의 작용의 궤도로 보내는 사영을 regular 라 부르고, 정규부분군이 정확히 regular 인 피복에 짝지어진다고 증명 없이 적는다. (5)의 (iii)과 (iv)가 두 말을 잇는다. 출처의 예 ℝ → S¹, ℝ² → S¹ × S¹, S² → ℝP² 는 예 '원과 원환면과 실사영공간의 피복'에 나온다. 반례 '경로연결이 아닌 피복 공간의 덮개 변환군'의 피복은 예 Tautological covering projection 에서 B 가 원이고 n = 2 인 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
