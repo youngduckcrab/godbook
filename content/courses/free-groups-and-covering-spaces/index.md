@@ -5,7 +5,7 @@ summary: 집합 위의 자유군과 생성원·관계로 군을 주는 표시, �
 level: undergrad
 order: 41
 track: 해석
-requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, combinatorics-and-graphs, topology-intro, topology-2, complex-numbers, complex-analysis, homotopy-and-fundamental-group, discrete-probability, mathematical-logic-intro, computability-and-incompleteness, modules-over-euclidean-domains, category-theory-intro, matrix-groups-and-lie-algebras]
+requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, combinatorics-and-graphs, topology-intro, topology-2, complex-numbers, complex-analysis, homotopy-and-fundamental-group, discrete-probability, mathematical-logic-intro, computability-and-incompleteness, modules-over-euclidean-domains, category-theory-intro, matrix-groups-and-lie-algebras, simplicial-homology-2, linear-algebra-3, multivariable-analysis, differential-geometry-of-curves]
 status: in-progress
 planned_units:
   - 군의 표시
@@ -13,7 +13,6 @@ planned_units:
   - 자유군의 부분군
   - 판 카펜 정리
   - 복합체의 기본군
-  - 피복 공간과 기본군
   - 피복의 분류
 ---
 
