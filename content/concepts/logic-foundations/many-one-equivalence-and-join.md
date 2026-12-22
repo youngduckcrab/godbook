@@ -101,10 +101,13 @@ $A \le_{\mathrm{m}} B$를 "$A$는 $B$보다 어렵지 않다"로 읽으면, $A \
 
 **(3)** $x$를 $2x$로, $x$를 $2x + 1$로 보내는 함수는 [[basic-primitive-recursive-functions|덧셈, 곱셈, 거듭제곱, 잘린 뺄셈은 원시 재귀 함수이다]]의 (1), (2)와 [[primitive-recursive-function|원시 재귀 함수]]의 (4)에 의해 원시 재귀 함수이고, 정의에서 본 대로 $A$와 $B$를 결합으로 환원한다. $f$가 $A$를 $C$로, $g$가 $B$를 $C$로 환원한다고 하자. $\operatorname{quo}(2, x)$와 $\operatorname{rem}(2, x)$는 $x$를 $2$로 나눈 몫과 나머지이고 [[division-and-primes-are-primitive-recursive|나누어떨어짐, 몫과 나머지, 소수는 원시 재귀이다]]의 (2)에 의해 원시 재귀 함수이다.
 $$
-h(x) = \begin{cases}
+\begin{aligned}
+&h(x) = \\
+&\begin{cases}
 f(\operatorname{quo}(2, x)) & (\operatorname{rem}(2, x) = 0) \\
 g(\operatorname{quo}(2, x)) & (\operatorname{rem}(2, x) \ne 0)
 \end{cases}
+\end{aligned}
 $$
 인 $h$는 [[partial-recursive-function|부분 재귀 함수와 재귀 함수]]의 (5)와 재귀 관계와 결정가능 집합의 (3), (4)에 의해 재귀 함수이다. $x = 2u$이면 $h(x) = f(u)$이므로 $h(x) \in C$인 것은 정확히 $u \in A$, 곧 $x \in \operatorname{join}(A, B)$일 때이다. $x = 2u + 1$이면 $h(x) = g(u)$이므로 같은 까닭으로 $h(x) \in C$인 것은 정확히 $u \in B$, 곧 $x \in \operatorname{join}(A, B)$일 때이다.
 

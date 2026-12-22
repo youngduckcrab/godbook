@@ -24,8 +24,9 @@ added: 2026-12-22
 $\llbracket e \rrbracket_1$은 [[kleene-normal-form-theorem|클리니 표준형 정리]]의 것이고, 계산 가능 열거 집합은 [[computably-enumerable-set|계산 가능 열거 집합]]의 것이며, 무한집합은 [[finite-set|유한집합과 원소의 개수]]의 것이다. 부분 재귀 함수는 [[partial-recursive-function|부분 재귀 함수와 재귀 함수]]의 것이다.
 $$
 \begin{aligned}
-M = \{e \in \mathbb{Z}_{\ge 0} : {}&i < e \text{인 모든 수 } i\text{에서} \\
-&\llbracket i \rrbracket_1 \ne \llbracket e \rrbracket_1\}
+&M = \{e \in \mathbb{Z}_{\ge 0} : {} \\
+&\quad i < e \text{인 모든 수 } i\text{에서} \\
+&\quad \llbracket i \rrbracket_1 \ne \llbracket e \rrbracket_1\}
 \end{aligned}
 $$
 로 둔다. $M$의 원소는 자기가 정하는 $1$자리 부분함수를 정하는 수 가운데 가장 작은 것이다.

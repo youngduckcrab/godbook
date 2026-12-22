@@ -33,8 +33,8 @@ $\llbracket e \rrbracket_k$는 [[kleene-normal-form-theorem|클리니 표준형 
 **수가 정하는 정의역.** 수 $e$에 대하여 $\llbracket e \rrbracket_1$이 $\langle x \rangle$에서 정의되는 수 $x$ 전체의 집합을 $\operatorname{dmn}(e)$로 쓴다.
 $$
 \begin{aligned}
-\operatorname{dmn}(e) = \{x \in \mathbb{Z}_{\ge 0} : {}&\llbracket e \rrbracket_1 \text{이} \\
-&\langle x \rangle \text{에서 정의된다}\}
+&\operatorname{dmn}(e) = \{x \in \mathbb{Z}_{\ge 0} : {} \\
+&\quad \llbracket e \rrbracket_1 \text{이 } \langle x \rangle \text{에서 정의된다}\}
 \end{aligned}
 $$
 이것은 [[ce-sets-equivalent-definitions|계산 가능 열거 집합의 동치인 정의]]에서 $\llbracket e \rrbracket_1$의 정의역에 드는 수 전체라 부른 집합이다.

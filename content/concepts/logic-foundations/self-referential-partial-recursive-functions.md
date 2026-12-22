@@ -35,7 +35,10 @@ $\llbracket e \rrbracket_1$은 [[kleene-normal-form-theorem|클리니 표준형 
 4. (자기 자신보다 큰 수에서만 정의되는 함수) $\operatorname{dmn}(e) = \{x \in \mathbb{Z}_{\ge 0} : x > e\}$인 $1$자리 표기 $e$가 있다.
 5. (자기 호출) $h(x, 0) = 1$이고, $\langle x, y + 1 \rangle$에서는 $h$가 $\langle x, y \rangle$에서 정의되고 $\operatorname{Univ}_1$이 $\langle x, y \rangle$에서 정의될 때만 정의되며 그때
    $$
-   h(x, y + 1) = \operatorname{Univ}_1(x, y) \cdot (y + 1)
+   \begin{aligned}
+   &h(x, y + 1) \\
+   &\quad = \operatorname{Univ}_1(x, y) \cdot (y + 1)
+   \end{aligned}
    $$
    인 $2$자리 부분함수 $h$는 부분 재귀 함수이다. 수 $e$가 모든 $y$에서 "$\llbracket e \rrbracket_1$이 $\langle y \rangle$에서 정의되는 것은 정확히 $h$가 $\langle e, y \rangle$에서 정의될 때이고 그때 두 값이 같다"를 만족하면 $\llbracket e \rrbracket_1 = \operatorname{fac}$이고, 그런 $1$자리 표기 $e$가 있다.
 6. (정지 집합은 부분함수만으로 정해지지 않는다) $\llbracket e \rrbracket_1 = \llbracket e' \rrbracket_1$이고 $e \in \mathrm{K}$이며 $e' \notin \mathrm{K}$인 수 $e$, $e'$이 있다. 따라서 $1$자리 부분 재귀 함수의 집합 $C$로 $\mathrm{K} = \{e : \llbracket e \rrbracket_1 \in C\}$라 쓸 수 없다.
