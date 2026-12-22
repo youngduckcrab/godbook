@@ -10,9 +10,9 @@ summary: "유리수를 계수로 갖는 방정식이 실수체에서도 풀리�
 requires: [prime-number, divisibility, rational-numbers-field, field, finite-products-in-a-commutative-ring, ring-homomorphism, evaluation-homomorphism, square-root-exists, order-properties-of-reals, well-ordering-principle, absolute-value, exponent-of-a-prime-in-a-rational-number, congruence-modulo-n, p-adic-numbers, p-adic-integers, hensel-lemma-examples]
 sources:
   - ref: aitken-lemmermeyer-hasse
-    loc: "2. Background, p.2 의 첫 두 문단과 Theorem 2 뒤의 문단, p.3 의 Theorem 3; Appendix A, Proposition 4, p.15"
+    loc: "2. Background, p.2 의 둘째, 셋째 문단과 Theorem 2 뒤의 문단, p.3 의 Example 2 와 Theorem 3; Appendix A, Proposition 4, p.15"
     checked: original
-    note: "출처는 0 이 아닌 해를 'nontrivial', 최대공약수가 1 인 정수해를 'primitive' 라 하고, 소수 p 의 모든 거듭제곱을 법으로 하는 원시해가 있을 때 'p-locally solvable', 모든 소수에서 그렇고 0 이 아닌 실수해가 있을 때 'locally solvable' 이라 한다. 이 항목은 법 pᵏ 의 합동식 대신 p진수체의 해로 정의한다. 정수 계수의 동차식에서 두 정의가 같다는 것이 출처의 Proposition 4 이고, (3)의 (ii)는 그 한 방향이다. 출처는 실수체를 ∞ 라는 첨자를 붙여 p진수체와 나란히 적기도 한다(p.3). (1)은 출처의 'Global solvability clearly implies local solvability' 이고, (4)는 p.2 의 첫 문단에 동차성에서 나온다고 적혀 있다."
+    note: "출처는 0 이 아닌 해를 'nontrivial', 최대공약수가 1 인 정수해를 'primitive' 라 하고, 소수 p 의 모든 거듭제곱을 법으로 하는 원시해가 있을 때 'p-locally solvable', 모든 소수에서 그렇고 0 이 아닌 실수해가 있을 때 'locally solvable' 이라 한다. 이 항목은 법 pᵏ 의 합동식 대신 p진수체의 해로 정의한다. 정수 계수의 동차식에서 두 정의가 같다는 것이 출처의 Proposition 4 이고, (3)의 (ii)는 그 한 방향이다. 출처는 실수체를 ∞ 라는 첨자를 붙여 p진수체와 나란히 적기도 한다(p.3). (1)은 출처의 'Global solvability clearly implies local solvability' 이고, (4)는 p.2 의 셋째 문단에 동차성에서 나온다고 적혀 있다. Example 2 가 인용하는 가우스의 정리(홀수인 모든 소수를 법으로 제곱인 정수는 제곱수이다)는 (2)와 같은 종류의 사실이다."
   - ref: caruso-p-adic-computations
     loc: "1.3.2절 Local-global principle, 식 (1.4)와 그 뒤, p.15"
     checked: original

@@ -11,9 +11,9 @@ requires: [prime-number, divisibility, greatest-common-divisor, congruence-modul
 proof: full
 sources:
   - ref: aitken-lemmermeyer-hasse
-    loc: "2. Background, 식 (4), (5)와 그 둘레의 문단, p.4; 6. Counterexamples to the Hasse principle, Proposition 3, p.11, Lemma 6, p.11–12, Theorem 4 와 Example 3, p.12"
+    loc: "2. Background, 식 (4), (5)와 그 둘레의 문단, p.4; 6. Counterexamples to the Hasse principle, Proposition 3, p.11, Lemma 6, p.11–12, Theorem 4 와 Example 3, p.12; 7. Further Issues, Lemma 11, p.14"
     checked: original
-    note: "출처는 연립방정식 U² − 17W² = 2Z², UW = V² 을 다루고(Example 3), 이것이 식 (5) X⁴ − 17Y⁴ = 2Z² 으로 옮겨진다고 적는다. 출처의 진술은 0 이 아닌 정수해가 없고 모든 소수의 거듭제곱을 법으로 하는 원시해와 실수해가 있다는 것이며, 17 과 2 대신 조건을 만족하는 소수 q 와 정수 d 에 대한 정리(Theorem 4)의 한 경우이다. 이 항목은 네제곱 방정식 하나를 바로 다루고 p진수체의 해로 말한다. 유리수해가 없다는 증명은 Lemma 6 의 생각이다: z 의 소인수가 모두 17 의 이차잉여이므로 2 가 법 17 의 네제곱이어야 한다. 출처는 u² 과 w² 이 네제곱수라는 것을 서로소인 두 수의 곱에서 얻지만, 이 항목에서는 처음부터 x⁴ 과 y⁴ 이다."
+    note: "출처는 연립방정식 U² − 17W² = 2Z², UW = V² 을 다루고(Example 3), 이것이 식 (5) X⁴ − 17Y⁴ = 2Z² 으로 옮겨진다고 적는다(옮기는 식은 Lemma 11). 출처의 진술은 0 이 아닌 정수해가 없고 모든 소수의 거듭제곱을 법으로 하는 원시해와 실수해가 있다는 것이며, 17 과 2 대신 조건을 만족하는 소수 q 와 정수 d 에 대한 정리(Theorem 4)의 한 경우이다. 이 항목은 네제곱 방정식 하나를 바로 다루고 p진수체의 해로 말한다. 유리수해가 없다는 증명은 Lemma 6 의 생각이다: z 의 소인수가 모두 17 의 이차잉여이므로 2 가 법 17 의 네제곱이어야 한다. 출처는 u² 과 w² 이 네제곱수라는 것을 서로소인 두 수의 곱에서 얻지만, 이 항목에서는 처음부터 x⁴ 과 y⁴ 이다."
   - ref: aitken-lemmermeyer-hasse
     loc: "5. Solutions modulo prime powers, Proposition 1 과 Theorem 2, p.9–10, Proposition 2 와 Theorem 3, p.10; Appendix A, Proposition 4, p.15"
     checked: original

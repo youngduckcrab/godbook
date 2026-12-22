@@ -13,7 +13,7 @@ sources:
   - ref: aitken-lemmermeyer-hasse
     loc: "3. Parametrizing Conics, Lemma 3 과 그 증명, 뒤의 두 Remark, p.7"
     checked: original
-    note: "출처의 Lemma 3 은 소수 p 와 원소가 p 개인 체의 0 이 아닌 a, b 에 대하여 ax₀² + by₀² = 1 인 x₀, y₀ 이 있다는 것이고, p = 2 도 넣는다. (1)은 p 가 홀수일 때 오른쪽을 아무 e 로 둔 것이다. 출처의 증명은 b⁻¹(1 − at²) 이 모든 t 에서 제곱이 아니라고 하고 오일러의 판정법으로 근이 너무 많은 다항식을 얻는 것이다. 이 항목은 다항식을 쓰지 않고 두 집합의 원소를 센다. 출처의 Remark 는 이 결과를 오일러의 것이라 하고 네 제곱수의 합의 문제에서 나왔다고 적는다."
+    note: "출처의 Lemma 3 은 소수 p 와 원소가 p 개인 체의 0 이 아닌 a, b 에 대하여 ax₀² + by₀² = 1 인 x₀, y₀ 이 있다는 것이고, p = 2 도 넣는다. (1)은 p 가 홀수일 때 오른쪽을 아무 e 로 둔 것이다. 출처의 증명은 b⁻¹(1 − at²) 이 모든 t 에서 제곱이 아니라고 하고 오일러의 판정법으로 근이 너무 많은 다항식을 얻는 것이다. 이 항목은 다항식을 쓰지 않고 두 집합의 원소를 센다. 출처의 Remark 는 이 결과를 오일러의 것이라 하고 네 제곱수의 합의 문제에서 나왔다고 적는다. 거기에 쓰이는 방정식으로 든 원소가 p 개인 체의 −x² − y² = 1 은 확인 질문 '$x^2 + y^2 + z^2 = 0$은 어느 $\\mathbb{Q}_p$에서 풀립니까?' 에서 p 가 홀수인 경우와 같은 방정식이다. 둘째 Remark 는 원소가 7 개인 체에서 x² + y² = 1 의 점 8 개를 그린 그림을 들고, 예시 '법 7 에서 3x² + 5y² = 1 풀기' 는 계수가 다른 같은 꼴의 방정식이다."
   - ref: aitken-lemmermeyer-hasse
     loc: "2. Background 의 Example 1, p.3 과 Exercise 1–4, p.5; Appendix A, Proposition 5, p.16"
     checked: original

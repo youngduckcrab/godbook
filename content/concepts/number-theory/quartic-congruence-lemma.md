@@ -11,9 +11,9 @@ requires: [prime-number, integers-modulo-n, integral-domain, field, finite-produ
 proof: full
 sources:
   - ref: aitken-lemmermeyer-hasse
-    loc: "3. Parametrizing Conics, Lemma 1 과 식 (7), p.6, Lemma 2 와 Lemma 3, p.7; 4. Solutions modulo odd primes, Lemma 4, p.8 과 Theorem 1, p.9"
+    loc: "3. Parametrizing Conics, 첫머리와 식 (6), p.5–6, Lemma 1 과 식 (7), p.6, Lemma 2 와 Lemma 3, p.7; 4. Solutions modulo odd primes, Lemma 4, p.8 과 Theorem 1, p.9"
     checked: original
-    note: "(1)은 출처의 Theorem 1 이다. d = 1 로 옮기는 것, 이차식 q₁, q₂, q₃ 과 등식 (7), q₁(t)q₂(t) 가 제곱인 t 를 찾는다는 흐름은 출처의 것이다. 두 곳이 다르다. 출처는 q₁ 과 q₂ 가 서로의 상수배가 아니라는 것을 Lemma 1 에서 일차항을 보고 증명하고, 모든 t 에서 르장드르 기호가 서로 반대이면 두 식이 서로의 상수배라는 것을 Lemma 4 에서 ℤ_p[T] 의 유일 인수분해(Lemma 2)로 증명한다. 이 항목은 두 단계를 도함수 하나로 바꾸었다: q₁ᵐ = −q₂ᵐ 이면 q₁′q₂ − q₁q₂′ = 0 이어야 하는데 이 다항식은 −2q₃ 이다. 그래서 x₀ 이나 y₀ 이 0 인 경우를 따로 나누지 않는다. 출처의 b 는 이 항목의 c 이다."
+    note: "(1)은 출처의 Theorem 1 이다. d = 1 로 옮기는 것, 이차식 q₁, q₂, q₃ 과 등식 (7), q₁(t)q₂(t) 가 제곱인 t 를 찾는다는 흐름은 출처의 것이다. 두 곳이 다르다. 출처는 q₁ 과 q₂ 가 서로의 상수배가 아니라는 것을 Lemma 1 에서 일차항을 보고 증명하고, 모든 t 에서 르장드르 기호가 서로 반대이면 두 식이 서로의 상수배라는 것을 Lemma 4 에서 ℤ_p[T] 의 유일 인수분해(Lemma 2)로 증명한다. 이 항목은 두 단계를 도함수 하나로 바꾸었다: q₁ᵐ = −q₂ᵐ 이면 q₁′q₂ − q₁q₂′ = 0 이어야 하는데 이 다항식은 −2q₃ 이다. 그래서 x₀ 이나 y₀ 이 0 인 경우를 따로 나누지 않는다. Lemma 1 의 b 는 이 항목의 c 이다. 직관 절의 기울기로 하는 매개화와 피타고라스 세 수는 출처 3절의 첫머리에 있다."
   - ref: aitken-lemmermeyer-hasse
     loc: "7. Further Issues, Lemma 11, p.14; Appendix B, Lemma 13, p.17"
     checked: original

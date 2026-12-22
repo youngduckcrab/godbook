@@ -11,13 +11,13 @@ requires: [local-solvability, p-adic-numbers, p-adic-integers, prime-number, leg
 proof: full
 sources:
   - ref: aitken-lemmermeyer-hasse
-    loc: "2. Background, Example 2, p.3; 하세 원리의 정의와 그 뒤 문단, p.4"
+    loc: "2. Background, Example 2, p.3; 하세 원리의 정의와 그 뒤 문단, p.4; 각주 8, p.5"
     checked: original
-    note: "출처는 하세 원리가 성립하는 방정식의 종류를 정의하고 일반으로는 성립하지 않는다('the Hasse principle fails in general')고 적는다. 출처의 반례는 동차인 방정식이나 연립방정식이고, 이 항목은 변수가 하나인 다항식 방정식의 예를 든다. Example 2 는 홀수인 모든 소수를 법으로 제곱인 정수는 제곱수라는 가우스의 정리를 인용하고, 16 이 모든 소수를 법으로 여덟제곱이지만 X⁸ − 16Y⁸ = 0 은 법 32 에서 막힌다고 적는다. 이 항목의 다항식은 (4)에서 보듯 소수의 거듭제곱을 법으로 해도 막히지 않는다."
+    note: "출처는 하세 원리가 성립하는 방정식의 종류를 정의하고 일반으로는 성립하지 않는다('the Hasse principle fails in general')고 적는다. 각주 8 은 'A less interesting, but simpler counterexample' 로 (X² − 2Y²)(X² − 17Y²)(X² − 34Y²) = 0 을 든다. 이 항목의 f 는 여기에 Y = 1 을 넣은 다항식이다. 각주는 법 pᵏ 의 해를 르장드르 기호의 성질과 Proposition 1, 2 로 찾으라고만 적고, 이 항목은 그 확인을 p진수체에서 적는다. Example 2 는 홀수인 모든 소수를 법으로 제곱인 정수는 제곱수라는 가우스의 정리를 인용하고, 16 이 모든 소수를 법으로 여덟제곱이지만 X⁸ − 16Y⁸ = 0 은 법 32 에서 막힌다고 적는다. 가우스의 정리는 확인 질문 '유리수 r 에 대한 다항식 X² − r 하나로 이런 예를 만들 수 있습니까?' 의 답과 같은 종류의 사실이다. 이 항목의 다항식은 (4)에서 보듯 소수의 거듭제곱을 법으로 해도 막히지 않는다."
   - ref: caruso-p-adic-computations
     loc: "1.3.2절 Local-global principle, 식 (1.4)와 그 뒤, p.15"
     checked: original
-    note: "출처는 모든 곳에서 국소에서 풀리는 다항식 방정식에 유리수해가 있느냐는 물음에 일반으로는 그렇지 않다('the answer is negative in general')고 답한다. (2)와 (3)이 그 예이다. 서로 다른 두 이차식과 그 상수항의 곱으로 셋째 이차식을 만드는 이런 다항식은 널리 알려진 꼴이고, 이 항목의 증명은 이 사이트가 적은 것이다."
+    note: "출처는 모든 곳에서 국소에서 풀리는 다항식 방정식에 유리수해가 있느냐는 물음에 일반으로는 그렇지 않다('the answer is negative in general')고 답한다. (2)와 (3)이 그 예이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -11,9 +11,9 @@ requires: [reduction-of-ternary-diagonal-forms, squarefree-integer-for-quadratic
 proof: full
 sources:
   - ref: liu-mcosker-legendre
-    loc: "1절 Introduction, Theorem 1.1, p.2; 필요성의 증명, 3절, p.4–5"
+    loc: "1절 Introduction, Theorem 1.1, p.2; 필요성의 증명, 3절, p.4–5; 4절 Examples, Example 4.1, 4.2, p.7"
     checked: original
-    note: "출처의 Theorem 1.1 은 (1)의 진술이고 해를 유리수에서 찾는다. 합동 조건은 'quadratic residues modulo a, b, c' 라는 말로 적는다. 출처의 필요성 증명은 해를 둘씩 서로소인 정수로 잡고 c 와 x₀ 가 서로소임을 보이는 것으로, 이 항목의 증명과 같은 생각이다. 출처의 충분성 증명은 하세–민코프스키 원리를 인용하고 하세 불변량을 계산하는 것이다. 이 항목의 충분성 증명은 그 원리를 쓰지 않고 비둘기집 원리와 두 제곱수의 합 정리를 쓰며, 이 사이트가 적은 것이다. 역사 절의 1785년이라는 해는 출처 p.2 의 말이다."
+    note: "출처의 Theorem 1.1 은 (1)의 진술이고 해를 유리수에서 찾는다. 합동 조건은 'quadratic residues modulo a, b, c' 라는 말로 적는다. 출처의 필요성 증명은 해를 둘씩 서로소인 정수로 잡고 c 와 x₀ 가 서로소임을 보이는 것으로, 이 항목의 증명과 같은 생각이다. 출처의 충분성 증명은 하세–민코프스키 원리를 인용하고 하세 불변량을 계산하는 것이다. 이 항목의 충분성 증명은 그 원리를 쓰지 않고 비둘기집 원리와 두 제곱수의 합 정리를 쓰며, 이 사이트가 적은 것이다. 역사 절의 1785년이라는 해는 출처 p.2 의 말이다. 4절은 3x² + 5y² − 2z² = 0 과 3x² − 5y² + z² = 0 의 부호와 합동 조건을 하나씩 확인하고, 예시 '2x² + 3y² − 11z² = 0 의 두 조건' 과 확인 질문 '$5x^2 + 3y^2 - 7z^2 = 0$은 $(0, 0, 0)$이 아닌 정수해를 갖습니까?' 는 계수를 바꾸어 같은 일을 한다."
   - ref: aitken-lemmermeyer-hasse
     loc: "2. Background, 첫 문단과 각주 1, p.1; 2절 끝의 Exercise 1–4, p.5"
     checked: original
