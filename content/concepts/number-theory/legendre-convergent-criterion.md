@@ -1,7 +1,7 @@
 ---
 title: 르장드르의 수렴분수 판정
 title_en: Legendre's Criterion for Convergents
-aliases: [르장드르 판정, 르장드르 판정법, 르장드르 정리, Legendre's theorem on continued fractions, Legendre criterion]
+aliases: [르장드르 판정, 르장드르 판정법, Legendre's theorem on continued fractions, Legendre criterion]
 kind: theorem
 field: number-theory
 msc: ["11A55", "11J70"]
