@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, linear-algebra-2, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, complex-analysis-2, fourier-series, improper-integrals, multivariable-analysis, stirling-and-de-moivre-laplace, prime-number-theorem, lebesgue-integration, differential-geometry-of-surfaces]
 status: in-progress
 planned_units:
-  - 제타 함수의 함수 방정식
   - 영점과 특별한 값
 ---
 
