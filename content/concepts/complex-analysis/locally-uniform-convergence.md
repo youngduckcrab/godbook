@@ -10,9 +10,9 @@ summary: "복소평면의 열린집합 위의 복소함수열이 정의역의 �
 requires: [complex-number, complex-field, modulus-of-complex-number, power-of-a-complex-number, complex-plane-as-metric-space, open-set-in-metric-space, compact-space, pointwise-convergence, uniform-convergence, uniform-convergence-and-complex-valued-integrals, continuous-map, open-ball-is-open, compact-subsets-of-complex-plane, subspace-and-continuity, uniform-limit-of-continuous-maps, complex-triangle-inequality, power-of-a-real-number, geometric-sequence-limit, real-power, principal-logarithm]
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "3.4.2 소절 Convergence of sequences of holomorphic functions, Definition 3.4.4 와 그 뒤 문단, p.84"
+    loc: "3.4.2 소절 Convergence of sequences of holomorphic functions, Definition 3.4.4 와 그 뒤 문단, p.84; 6.1.3 소절 Exercise 6.1.10, p.153; B.1.1 소절 Exercise B.1.1, p.267"
     checked: original
-    note: "출처 Definition 3.4.4 는 열린집합 U 위의 함수열이 모든 콤팩트 K ⊂ U 로 제한해 고르게 수렴할 때 'converges uniformly on compact subsets' 라고 정의한다. 이 항목은 점마다 열린 공이 있다는 꼴로 정의하고, 출처의 정의와 같은 말이라는 것을 (2)에서 증명한다. 출처는 정의 뒤의 문단에서 고른 극한이 연속이라는 정리와 닫힌 원판 근방으로 (3)의 결론을 말한다. 출처의 U, Δ_r(p) 는 여기의 G, B(p, r) 이다."
+    note: "출처 Definition 3.4.4 는 열린집합 U 위의 함수열이 모든 콤팩트 K ⊂ U 로 제한해 고르게 수렴할 때 'converges uniformly on compact subsets' 라고 정의한다. 이 항목은 점마다 열린 공이 있다는 꼴로 정의하고, 출처의 정의와 같은 말이라는 것을 (2)에서 증명한다. 출처는 정의 뒤의 문단에서 고른 극한이 연속이라는 정리와 닫힌 원판 근방으로 (3)의 결론을 말한다. 출처의 U, Δ_r(p) 는 여기의 G, B(p, r) 이다. 반례 '점별 수렴하지만 국소적으로 고르게 수렴하지 않는 열'의 함수는 출처 Exercise 6.1.10 의 nx/(1 + (nx)²)([−1, 1] 위에서 점별로 0 으로 가지만 고르게 수렴하지 않음을 보이라)에서 x 대신 |z| 를 넣은 것이다. 출처 Exercise B.1.1 은 [0, 1] 위의 x^n 이 점별 수렴하지만 고르게 수렴하지 않음을 묻고, (5)의 z^n 과 같은 식이다."
   - ref: garcia-prime-number-theorem-capstone
     loc: "3절 식 (3.1) 뒤의 문단, p.6"
     checked: original

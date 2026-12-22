@@ -11,9 +11,9 @@ requires: [natural-logarithm, real-power, complex-power-of-a-positive-real, comp
 proof: full
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "3절 식 (3.1) 뒤의 문단, p.6; 4절 Theorem 4.1 의 증명, pp.7–8"
+    loc: "3절 식 (3.1) 뒤의 문단, p.6; 4절 Theorem 4.1 의 증명, pp.7–8; 9절 Theorem 9.3 의 증명, p.16"
     checked: original
-    note: "출처는 n^{−s} 이 s 의 함수로 정칙이라는 것(p.6)과 등식 1/n^s − 1/(n+1)^s = s∫_n^{n+1} dx/x^{s+1}(pp.7–8), Re s > 1 에서 1 부터 ∞ 까지의 1/x^s 의 적분이 1/(s − 1) 이라는 것(p.8)을 증명 없이 계산에 쓴다. 이 항목의 (1), (4)의 증명 속 등식, (3)이 각각 그것의 유한 구간 꼴이고, 증명은 이 사이트의 도함수 규칙과 미적분의 기본정리로 썼다."
+    note: "출처는 n^{−s} 이 s 의 함수로 정칙이라는 것(p.6)과 등식 1/n^s − 1/(n+1)^s = s∫_n^{n+1} dx/x^{s+1}(p.7, p.16), Re s > 1 에서 1 부터 ∞ 까지의 1/x^s 의 적분이 1/(s − 1) 이라는 것(p.8)을 증명 없이 계산에 쓴다. 이 항목의 (1), (4)의 증명 속 등식, (3)이 각각 그것의 유한 구간 꼴이고, 증명은 이 사이트의 도함수 규칙과 미적분의 기본정리로 썼다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

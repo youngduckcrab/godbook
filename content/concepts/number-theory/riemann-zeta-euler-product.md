@@ -11,19 +11,19 @@ requires: [prime-number, divisibility, divisibility-is-transitive, squarefree-nu
 proof: full
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "3절 Theorem 3.2 와 그 증명, pp.6–7; Remark 3.4, p.6; Remark 3.5, 3.6, 3.8, p.7"
+    loc: "3절 Theorem 3.2 와 그 증명, p.6; Remark 3.4, p.6; Remark 3.5, 3.6, 3.8, p.7; Remark 5.6, p.11"
     checked: original
-    note: "출처 Theorem 3.2 는 Re s > 1 에서 ζ(s) = ∏_p(1 − p^{−s})^{−1} 이고 수렴이 국소적으로 고르다는 것까지 진술한다. 무한 곱을 N 이하인 소수에 걸친 부분곱의 극한으로 읽는다는 것은 Remark 3.4 이고 (3)의 (ii)가 그 꼴이다. 출처의 증명은 인수마다 등비급수로 펼쳐 곱하고, 남는 항을 Σ_{n>N} 로 누른다. 이 항목은 등비급수를 펼치지 않고 ζ(s) 에 인수를 하나씩 곱한다. Remark 3.6 의 식 (3.7) ζ(s)∏_p(1 − p^{−s}) = 1 이 (2)에서 나오는 것과 같은 식이다. 반례 's = 1 에서의 부분곱'은 인수가 모두 0 이 아니어도 극한이 0 일 수 있다는 Remark 3.5 와 같은 발상이고(출처의 예는 인수가 모두 1/2 인 곱이다), 예시 '소수가 무한히 많다는 것의 다른 증명'은 Remark 3.8 과 같은 발상이다."
+    note: "출처 Theorem 3.2 는 Re s > 1 에서 ζ(s) = ∏_p(1 − p^{−s})^{−1} 이고 수렴이 국소적으로 고르다는 것까지 진술한다. 무한 곱을 N 이하인 소수에 걸친 부분곱의 극한으로 읽는다는 것은 Remark 3.4 이고 (3)의 (ii)가 그 꼴이다. 출처의 증명은 인수마다 등비급수로 펼쳐 곱하고, 남는 항을 Σ_{n>N} 로 누른다. 이 항목은 등비급수를 펼치지 않고 ζ(s) 에 인수를 하나씩 곱한다. Remark 3.6 의 식 (3.7) ζ(s)∏_p(1 − p^{−s}) = 1 이 (2)에서 나오는 것과 같은 식이다. 반례 's = 1 에서의 부분곱'은 인수가 모두 0 이 아니어도 극한이 0 일 수 있다는 Remark 3.5 와 같은 발상이고(출처의 예는 인수가 모두 1/2 인 곱이다), 예시 '소수가 무한히 많다는 것의 다른 증명'은 Remark 3.8 과 같은 발상이다. Remark 5.6 은 오일러 곱의 로그에서 소수의 역수의 합이 발산한다는 것을 끌어내고, 역사와 맥락 절이 말하는 오일러의 결론이 이것이다."
   - ref: hol-light-prime-number-theorem
     loc: "오일러 곱 부분의 머리 주석과 SERIES_DIVISORS_LEMMA, EULER_PRODUCT_LEMMA, EULER_PRODUCT_MULTIPLY, EULER_PRODUCT, pnt.ml:382–578"
     checked: original
     note: "머리 주석은 'Nice proof from Ahlfors' book avoiding any messing round with the geometric series.' 이다. EULER_PRODUCT_LEMMA 는 소수의 유한집합 ps 에 대하여 ∏_{p∈ps}(1 − p^{−s})·ζ(s) 가 ps 의 원소로 나누어떨어지지 않는 n 에 걸친 n^{−s} 의 급수의 합이라는 것을 집합에 대한 귀납으로 보인다. (1)과 그 증명이 이 길을 따른다. 출처는 p 의 배수에 걸친 부분 급수를 빼는 보조정리로 한 걸음을 하고, 이 항목은 디리클레 급수의 곱으로 한다. (2)와 (3)의 (ii)는 EULER_PRODUCT_MULTIPLY 와 EULER_PRODUCT 에 해당한다."
   - ref: mathlib4-zeta
-    loc: "riemannZeta_eulerProduct 와 파일 머리의 설명, DirichletLSeries.lean:11–26, 98–104"
+    loc: "riemannZeta_eulerProduct 와 파일 머리의 설명, DirichletLSeries.lean:11–25, 98–104"
     checked: original
     note: "출처는 1 < Re s 에서 n 보다 작은 소수 p 에 걸친 (1 − p^{−s})^{−1} 의 유한 곱이 n 이 커질 때 ζ(s) 로 수렴한다고 진술한다. (3)의 (ii)는 N 이하인 소수에 걸친 같은 진술이다."
   - ref: avigad-morris-dirichlet-character
-    loc: "3.1절, Theorem 3.2 뒤의 두 문단, pp.13–14"
+    loc: "3.1절, Theorem 3.2 뒤의 오일러 곱 공식과 로그를 취하는 문단, pp.13–14"
     checked: original
     note: "역사 절의 근거이다. 출처는 실수 s > 1 에서 이 등식을 오일러 곱 공식이라 부르고, 등비급수로 펼친 뒤 소인수분해의 유일성으로 항 n^{−s} 이 정확히 한 번 나온다는 증명의 줄거리를 적는다. 이어서 곱에 로그를 취해 소수의 역수의 합이 발산한다는 오일러의 정리를 끌어내는 줄거리를 적는다."
 status: reviewed

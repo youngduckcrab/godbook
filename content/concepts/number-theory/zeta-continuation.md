@@ -13,19 +13,19 @@ sources:
   - ref: garcia-prime-number-theorem-capstone
     loc: "4절 Theorem 4.1 과 그 증명, pp.7–9"
     checked: original
-    note: "출처는 ζ(s) 가 s = 1 의 단순극(유수 1)을 빼고 Re s > 0 으로 해석적으로 연속된다고 진술하고, (2)가 그 내용이다. 출처는 Re s > 2 에서 급수를 바꾸어 (4.2) ζ(s) = 1/(s − 1) + 1 − s∫_1^∞ (x − ⌊x⌋)/x^{s+1} dx 를 얻고 오른쪽의 적분이 Re s > 0 에서 정칙임을 보인다. 이 항목은 이상적분 대신 급수로 정한 𝖹 를 s − 1 로 나눈다. (3)의 (ii)에 의해 두 방법이 주는 함수는 같다."
+    note: "출처는 ζ(s) 가 s = 1 의 단순극(유수 1)을 빼고 Re s > 0 으로 해석적으로 연속된다고 진술하고, (2)가 그 내용이다. 출처는 Re s > 2 에서 급수를 바꾸어 (4.2) ζ(s) = 1/(s − 1) + 1 − s∫_1^∞ (x − ⌊x⌋)/x^{s+1} dx 를 얻고 오른쪽의 적분이 Re s > 0 에서 정칙임을 보인다. 이 항목은 이상적분 대신 급수로 정한 𝖹 를 s − 1 로 나눈다. (3)의 (ii)에 의해 두 방법이 주는 함수는 같고, 첫째 확인 질문의 식이 이 (4.2)이다."
   - ref: garcia-prime-number-theorem-capstone
     loc: "8절 Theorem 8.2 의 증명의 끝부분, p.14"
     checked: original
     note: "(7)의 등식 ζ′(s)/ζ(s) = −1/(s − 1) + Z′(s)/Z(s) 가 같은 계산으로 나온다."
   - ref: garcia-prime-number-theorem-capstone
-    loc: "4절 Remark 4.5, p.9"
+    loc: "4절 Remark 4.5, p.9, Figure 2, p.10"
     checked: original
     note: "역사와 맥락 절의 근거이다. 출처는 ℂ − {1} 로의 연속, 함수 방정식, 자명한 영점과 비자명한 영점, 리만 가설을 증명 없이 소개한다."
   - ref: mathlib4-zeta
-    loc: "zeta_eq_tsum_one_div_nat_cpow 앞의 주석, RiemannZeta.lean:204–206; riemannZeta_residue_one, 241–243; riemannZeta_conj, ZetaAsymp.lean:447–453"
+    loc: "zeta_eq_tsum_one_div_nat_cpow 앞의 주석, RiemannZeta.lean:204–206; riemannZeta_residue_one, 241–243; differentiableAt_riemannZeta, 137–139; riemannZeta_conj, ZetaAsymp.lean:447–453; log_deriv_riemannZeta_eq_neg_inv_sub_add, 643–645"
     checked: original
-    note: "주석은 'when re s ≤ 1 the sum is divergent' 라고 적는다. 이 항목의 (5)는 그 가운데 실수 s 의 경우만 진술하고 증명한다. riemannZeta_residue_one 은 (s − 1)ζ(s) 가 1 에서 1 로 수렴한다는 것이고, riemannZeta_conj 는 (6)에 해당한다. 출처는 s = 1 에도 값을 하나 정해 두지만 이 항목은 1 에서 값을 정하지 않는다."
+    note: "주석은 'when re s ≤ 1 the sum is divergent' 라고 적는다. 이 항목의 (5)는 그 가운데 실수 s 의 경우만 진술하고 증명한다. riemannZeta_residue_one 은 (s − 1)ζ(s) 가 1 에서 1 로 수렴한다는 것이고, riemannZeta_conj 는 (6)에 해당한다. differentiableAt_riemannZeta 는 1 이 아닌 모든 점에서 미분가능하다는 것이고, log_deriv_riemannZeta_eq_neg_inv_sub_add 는 1 가까이에서의 (7)이다. 출처는 s = 1 에도 값을 하나 정해 두지만 이 항목은 1 에서 값을 정하지 않는다."
   - ref: hol-light-prime-number-theorem
     loc: "HOLOMORPHIC_ZETA, pnt.ml:374–376"
     checked: original

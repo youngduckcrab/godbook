@@ -11,9 +11,9 @@ requires: [arithmetic-function, dirichlet-convolution, von-mangoldt-function, di
 proof: full
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "8절 Theorem 8.2 의 증명의 앞부분, 식 (8.3)과 그 다음 계산, pp.13–14"
+    loc: "8절 Theorem 8.2 의 증명의 앞부분, 식 (8.3)과 그 다음 계산, pp.13–14; 5절 Lemma 5.1 의 식 (5.4), p.10, Lemma 5.5, p.11"
     checked: original
-    note: "출처는 오일러 곱에 로그를 취한 log ζ(s) = −Σ_p log(1 − p^{−s}) 를 항별로 미분해 −ζ′(s)/ζ(s) = Σ_p (log p)p^{−s}/(1 − p^{−s}) = Σ_p (log p)/p^s + Σ_p (log p)/(p^s(p^s − 1)) 를 얻는다. 소수의 거듭제곱을 한꺼번에 모으면 (2)의 오른쪽이다. 출처는 폰 망골트 함수를 쓰지 않는다고 밝히고(p.2) 앞의 합 Φ(s) = Σ_p (log p)/p^s 를 쓴다. 이 항목은 log ζ 를 정하지 않고 디리클레 곱 Λ ∗ 𝟏 = ln 에서 (2)를 얻는다."
+    note: "출처는 오일러 곱에 로그를 취한 log ζ(s) = −Σ_p log(1 − p^{−s}) 를 항별로 미분해 −ζ′(s)/ζ(s) = Σ_p (log p)p^{−s}/(1 − p^{−s}) = Σ_p (log p)/p^s + Σ_p (log p)/(p^s(p^s − 1)) 를 얻는다. 소수의 거듭제곱을 한꺼번에 모으면 (2)의 오른쪽이다. 출처는 폰 망골트 함수를 쓰지 않는다고 밝히고(p.2) 앞의 합 Φ(s) = Σ_p (log p)/p^s 를 쓴다. 이 항목은 log ζ 를 정하지 않고 디리클레 곱 Λ ∗ 𝟏 = ln 에서 (2)를 얻는다. 반례 '소수에서의 항만 더한 급수'의 급수가 출처의 Φ(s) 이다. Lemma 5.5 의 log |ζ(s)| = Σ c_n cos(t log n)/n^σ 는 (3)과 같은 꼴이고, 식 (5.4)의 c_n 에 ln n 을 곱하면 Λ(n) 이다."
   - ref: hol-light-prime-number-theorem
     loc: "'The logarithmic derivative of the zeta function' 부분, pnt.ml:856–1036"
     checked: original

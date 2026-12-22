@@ -11,9 +11,9 @@ requires: [zeta-comparison-terms, regularized-zeta-function, zeta-continuation, 
 proof: full
 sources:
   - ref: mathlib4-zeta
-    loc: "tendsto_riemannZeta_sub_one_div, ZetaAsymp.lean:333–335 (진술); 파일 머리의 'Outline of arguments', 34–43; term_tsum_one, 141–153"
+    loc: "tendsto_riemannZeta_sub_one_div, ZetaAsymp.lean:333–335 (진술); 파일 머리의 'Outline of arguments', 34–43; term_tsum_one, 141–153; isBigO_riemannZeta_sub_one_div, 367–368"
     checked: original
-    note: "ζ(s) − 1/(s − 1) 이 s → 1 에서 γ 로 간다는 것이 (2)이다. 출처는 실수 s 에서 ∫_n^{n+1} (x − n)/x^{s+1} dx 의 합 F(s) 가 [1, ∞) 에서 연속이고 F(1) = 1 − γ 임을 보여 오른쪽 극한을 얻고, 제거가능 특이점의 판정으로 복소수의 극한으로 옮긴다. F(1) 의 계산은 부분합을 로그와 조화수로 적는 것이라 이 항목의 (1)의 증명과 같은 셈이다. 이 항목은 연속 대신 급수의 항별 미분을 쓴다."
+    note: "ζ(s) − 1/(s − 1) 이 s → 1 에서 γ 로 간다는 것이 (2)이다. 출처는 실수 s 에서 ∫_n^{n+1} (x − n)/x^{s+1} dx 의 합 F(s) 가 [1, ∞) 에서 연속이고 F(1) = 1 − γ 임을 보여 오른쪽 극한을 얻고, 제거가능 특이점의 판정으로 복소수의 극한으로 옮긴다. F(1) 의 계산은 부분합을 로그와 조화수로 적는 것이라 이 항목의 (1)의 증명과 같은 셈이다. 이 항목은 연속 대신 급수의 항별 미분을 쓴다. isBigO_riemannZeta_sub_one_div 는 1 가까이에서 유계라는 것으로 (3)에 해당한다."
   - ref: mathlib4-zeta
     loc: "riemannZeta₀, ZetaAsymp.lean:554–556; differentiable_riemannZeta₀, 573–581; deriv_riemannZeta₁_one, 591–595"
     checked: original

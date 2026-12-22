@@ -11,9 +11,9 @@ requires: [arithmetic-function, dirichlet-convolution, divisor-pairs, dirichlet-
 proof: full
 sources:
   - ref: mathlib4-zeta
-    loc: "파일 머리의 설명과 LSeriesHasSum.convolution, LSeries_convolution', LSeries_convolution, LSeriesSummable.convolution, Convolution.lean:13–24, 139–168"
+    loc: "파일 머리의 설명과 LSeriesHasSum.convolution, LSeries_convolution', LSeries_convolution, LSeriesSummable.convolution, Convolution.lean:13–24, 139–168; 산술함수로 적은 LSeriesHasSum_mul, LSeries_mul', LSeries_mul, LSeriesSummable_mul, 184–208"
     checked: original
-    note: "출처는 복소수열 f, g 의 L-series 가 s 에서 절대수렴하면 디리클레 합성곱의 L-series 도 그렇고 합은 두 합의 곱이라는 것을 진술한다. (1)과 (2)가 실숫값인 산술함수에서의 같은 내용이다. 출처의 증명은 두 합의 곱을 모든 순서쌍에 걸친 합으로 바꾼 뒤 km = n 인 쌍끼리 묶는 것이다. 이 항목은 순서쌍 전체에 걸친 무한 합을 쓰지 않고 유한 합의 차를 (3)의 부등식으로 누른다."
+    note: "출처는 복소수열 f, g 의 L-series 가 s 에서 절대수렴하면 디리클레 합성곱의 L-series 도 그렇고 합은 두 합의 곱이라는 것을 진술한다. (1)과 (2)가 실숫값인 산술함수에서의 같은 내용이다. 184–208줄은 복소숫값 산술함수의 곱으로 같은 것을 다시 적는다. 출처의 증명은 두 합의 곱을 모든 순서쌍에 걸친 합으로 바꾼 뒤 km = n 인 쌍끼리 묶는 것이다. 이 항목은 순서쌍 전체에 걸친 무한 합을 쓰지 않고 유한 합의 차를 (3)의 부등식으로 누른다."
   - ref: veklych-nonvanishing-real-characters
     loc: "'Multiplying for Re s > 1 …' 로 시작하는 문단, p. 1"
     checked: original

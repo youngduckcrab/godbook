@@ -11,7 +11,7 @@ requires: [arithmetic-function, dirichlet-convolution, mobius-function, dirichle
 proof: full
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "Theorem 3.2 와 그 증명, pp.6–7; Remark 3.5, Remark 3.6 과 식 (3.7), p.7"
+    loc: "Theorem 3.2 와 그 증명, p.6; Remark 3.5, Remark 3.6 과 식 (3.7), p.7"
     checked: original
     note: "출처는 Re s > 1 에서 ζ(s) ≠ 0 이라는 것을 오일러 곱과 함께 진술하고, 0 이 아닌 부분곱의 국소적으로 고른 극한이라는 것에 후르비츠 정리를 써서 증명한다. Remark 3.6 은 ζ(s)∏_p(1 − p^{−s}) = 1 이라는 식 (3.7)에서 0 이 아니라는 것이 바로 나온다고 적는다. 이 항목은 소수에 걸친 곱 대신 뫼비우스 함수의 디리클레 급수를 ζ(s) 에 곱하고, 후르비츠 정리를 쓰지 않는다. 출처에는 뫼비우스 함수가 나오지 않는다."
   - ref: hol-light-prime-number-theorem

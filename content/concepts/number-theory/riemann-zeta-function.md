@@ -10,13 +10,13 @@ summary: "실수부가 1 보다 큰 복소수 s 에서 n 의 -s 제곱을 모든
 requires: [arithmetic-function, dirichlet-series, product-of-dirichlet-series, dirichlet-convolution, natural-logarithm, real-power, complex-number, complex-field, complex-conjugate, modulus-of-complex-number, complex-power-of-a-positive-real, complex-series, absolute-convergence-of-complex-series, right-half-plane, complex-derivative, sum-of-a-series, p-series, integral-test-for-series, integrals-with-logarithm-and-exponential, derivative-and-monotonicity, limit-of-sequence, limit-is-unique, harmonic-series-diverges]
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "3절 식 (3.1)과 그 뒤의 계산, pp.5–6"
+    loc: "3절 식 (3.1)과 그 뒤의 계산, pp.5–6; Remark 3.8, p.7; Remark 5.6, p.11"
     checked: original
-    note: "출처는 Re s > 1 에서 ζ(s) = Σ 1/n^s 로 정의하고, Re s ≥ σ > 1 이면 |n^s| = n^{Re s} ≥ n^σ 이므로 M 판정법에 의해 절대수렴하고 고르게 수렴하며, σ 가 임의이므로 합이 Re s > 1 에서 정칙이라고 한다. (1)의 수렴과 정칙이 같은 내용이다. (4)는 그 문단의 부등식 |Σ 1/n^s| ≤ Σ 1/n^σ 를 σ = Re s 로 쓴 것이다. 정칙을 출처는 analytic 이라 쓴다."
+    note: "출처는 Re s > 1 에서 ζ(s) = Σ 1/n^s 로 정의하고, Re s ≥ σ > 1 이면 |n^s| = n^{Re s} ≥ n^σ 이므로 M 판정법에 의해 절대수렴하고 고르게 수렴하며, σ 가 임의이므로 합이 Re s > 1 에서 정칙이라고 한다. (1)의 수렴과 정칙이 같은 내용이다. (4)는 그 문단의 부등식 |Σ 1/n^s| ≤ Σ 1/n^σ 를 σ = Re s 로 쓴 것이다. 정칙을 출처는 analytic 이라 쓴다. s 가 1 로 갈 때 급수의 항이 조화급수의 항으로 간다는 것은 Remark 3.8 에 있고, 예시에 나오는 ζ(2) 는 Remark 5.6 이 π²/6 이라고 적는 값이다."
   - ref: mathlib4-zeta
-    loc: "zeta_eq_tsum_one_div_nat_cpow 와 그 앞 주석, RiemannZeta.lean:204–209; tsum_riemannZetaSummand, DirichletLSeries.lean:61–66"
+    loc: "zeta_eq_tsum_one_div_nat_cpow 와 그 앞 주석, RiemannZeta.lean:204–210; tendsto_sub_mul_tsum_nat_rpow, 253–262; tsum_riemannZetaSummand, DirichletLSeries.lean:61–66"
     checked: original
-    note: "출처는 제타 함수를 다른 식으로 정의하고 1 < Re s 에서 이 급수의 합과 같다는 것을 정리로 진술한다. 앞 주석은 Re s ≤ 1 이면 합이 발산하고 다른 정의를 쓴다고 적는다. 이 항목은 급수의 합을 정의로 삼고 1 < Re s 에서만 정한다."
+    note: "출처는 제타 함수를 다른 식으로 정의하고 1 < Re s 에서 이 급수의 합과 같다는 것을 정리로 진술한다. 앞 주석은 Re s ≤ 1 이면 합이 발산하고 다른 정의를 쓴다고 적는다. 이 항목은 급수의 합을 정의로 삼고 1 < Re s 에서만 정한다. tendsto_sub_mul_tsum_nat_rpow 는 실수 s 가 1 보다 큰 쪽에서 1 로 갈 때 (s − 1)Σ 1/n^s 가 1 로 간다는 것이고, (3)의 마지막 부등식에서 나오는 결론과 같다."
   - ref: avigad-morris-dirichlet-character
     loc: "3.1절, p.13"
     checked: original
@@ -24,7 +24,7 @@ sources:
   - ref: stein-elementary-number-theory
     loc: "1.2.4 소절, 표 1.2 앞의 문장, pp.16–17"
     checked: original
-    note: "출처는 ζ(s) 를 '{1} 을 뺀 복소평면 위의 해석함수로서 급수로 정한 함수를 넓힌 것'으로 소개한다. 이 항목이 정하는 것은 그 급수로 정한 쪽이다."
+    note: "출처는 ζ(s) 를 'a complex analytic function on C \\ {1} that extends the function' 뒤에 급수를 적어 소개한다. 이 항목이 정하는 것은 그 급수로 정한 쪽이다."
   - ref: hol-light-prime-number-theorem
     loc: "ZETA_CONVERGES 와 COMPLEX_DERIVATIVE_ZETA_CONVERGES, pnt.ml:172–184"
     checked: original

@@ -10,9 +10,9 @@ summary: "실수 c 에 대하여 실수부가 c 보다 큰 복소수 전체의 �
 requires: [complex-number, complex-field, modulus-of-complex-number, complex-plane-as-metric-space, open-set-in-metric-space, star-shaped-open-set, zero-derivative-on-a-region, complex-triangle-inequality, open-sets-of-a-metric-space, principal-logarithm]
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "5절 Lemma 5.1 의 증명 첫 문장, p.10"
+    loc: "5절 Lemma 5.1 의 증명 첫 문장, p.10; 9절 Theorem 9.1, p.15"
     checked: original
-    note: "용어의 근거이다. 출처는 정의 없이 'The open half plane Re s > 1' 이라 쓰고 단일연결임을 말한다. 기호 ℍ_c 는 이 사이트가 붙였다."
+    note: "용어의 근거이다. 출처는 정의 없이 'The open half plane Re s > 1' 이라 쓰고 단일연결임을 말한다. Theorem 9.1 의 'the half plane Re z > B' 는 이 항목의 ℍ_B 와 같은 집합이다. 기호 ℍ_c 는 이 사이트가 붙였다."
   - ref: lebl-guide-complex-analysis
     loc: "3.2.2 소절, Definition 3.2.8, p.62, Exercise 3.2.10, p.65; 3.2.3 소절, Definition 3.2.10 과 그 뒤 문장, p.66; 2.2절 Exercise 2.2.16, p.37; 3.4.2 소절 Exercise 3.4.10, p.86; 1.1절, p.11"
     checked: original

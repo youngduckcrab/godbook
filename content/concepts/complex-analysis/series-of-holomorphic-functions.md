@@ -11,9 +11,9 @@ requires: [open-set-in-metric-space, complex-plane-as-metric-space, complex-deri
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "2.3.2 소절, Exercise 2.3.5 와 Exercise 2.3.8 (Weierstrass M-test), p.44; 3.4.2 소절, Theorem 3.4.5, p.84, Exercise 3.4.7, p.85"
+    loc: "2.3.2 소절, Proposition 2.3.1 (iii), p.41, Exercise 2.3.5 와 Exercise 2.3.8 (Weierstrass M-test), p.44; 3.4.2 소절, Theorem 3.4.5, p.84, Exercise 3.4.7, p.85"
     checked: original
-    note: "출처 Exercise 2.3.8 은 집합 X 위에서 |f_n| ≤ M_n 이고 ΣM_n < ∞ 이면 Σf_n 이 X 에서 고르게 절대수렴한다는 M 판정법이고, Theorem 3.4.5 는 정칙함수열의 극한과 도함수의 수렴이다. 이 항목은 둘을 부분합 사상의 열에 이어 붙인 것이다. 반례 '실함수의 급수는 항별 미분이 안 될 수 있다'의 사인 꼴 함수는 출처 Exercise 3.4.7(p.85: sin(nz)/n 이 실수 위에서는 0 으로 고르게 수렴하지만 실수축을 품는 직사각형 위에서는 그렇지 않음을 보이고 도함수가 수렴하지 않는 점을 찾으라)과 같은 발상이고, 급수 Σz^n/n² 을 묻는 확인 질문의 급수는 출처 Exercise 2.3.5(p.44)의 것과 같다."
+    note: "출처 Exercise 2.3.8 은 집합 X 위에서 |f_n| ≤ M_n 이고 ΣM_n < ∞ 이면 Σf_n 이 X 에서 고르게 절대수렴한다는 M 판정법이고, Theorem 3.4.5 는 정칙함수열의 극한과 도함수의 수렴이다. 이 항목은 둘을 부분합 사상의 열에 이어 붙인 것이다. 반례 '실함수의 급수는 항별 미분이 안 될 수 있다'의 사인 꼴 함수는 출처 Exercise 3.4.7(p.85: sin(nz)/n 이 실수 위에서는 0 으로 고르게 수렴하지만 어떤 구간 [a, b] 에서도 그것을 가운데에 둔 직사각형 위에서 고르게 수렴하게 하는 높이 δ > 0 이 없음을 보이고, 구간마다 도함수가 수렴하지 않는 점을 찾으라)과 같은 발상이고, 급수 Σz^n/n² 을 묻는 확인 질문의 급수는 출처 Exercise 2.3.5(p.44)의 것과 같다. 원판 |z| ≤ r < 1 마다 기하급수가 고르게 수렴한다는 것은 출처 Proposition 2.3.1 (iii)에 있고, f_n(z) = z^n 을 묻는 확인 질문이 n = 1 부터의 같은 급수를 다룬다."
   - ref: garcia-prime-number-theorem-capstone
     loc: "3절 식 (3.1) 뒤의 문단, p.6; 4절 Theorem 4.1 의 증명 끝, pp.8–9; 8절 Theorem 8.2 의 증명의 항별 미분, p.14"
     checked: original

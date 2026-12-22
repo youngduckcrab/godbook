@@ -11,9 +11,9 @@ requires: [complex-power-of-a-positive-real, calculus-of-complex-powers, real-po
 proof: full
 sources:
   - ref: hol-light-prime-number-theorem
-    loc: "NEARZETA_BOUND_LEMMA, pnt.ml:70–75 (진술); NEARZETA_TERMS_SUM, pnt.ml:246–251 (진술)"
+    loc: "NEARZETA_BOUND_LEMMA, pnt.ml:70–75 (진술); NEARZETA_TERMS_SUM, pnt.ml:246–251 (진술); SUMS_GAMMA, 584–601"
     checked: original
-    note: "출처의 항 (s − 1)/m^s − (1/m^{s−1} − 1/(m+1)^{s−1}) 이 이 항목의 c_m(s) 와 같은 식이다. NEARZETA_BOUND_LEMMA 는 0 ≤ Re s + 1 에서 이 항의 절댓값이 |s(s − 1)/n^{s+1}| 이하라는 것으로 (3)과 같고, NEARZETA_TERMS_SUM 은 (4)와 같다. 출처는 (3)을 테일러 어림으로, (4)를 N 에 대한 귀납으로 보인다. 이 항목은 (3)을 (2)의 적분으로 보인다."
+    note: "출처의 항 (s − 1)/m^s − (1/m^{s−1} − 1/(m+1)^{s−1}) 이 이 항목의 c_m(s) 와 같은 식이다. NEARZETA_BOUND_LEMMA 는 0 ≤ Re s + 1 에서 이 항의 절댓값이 |s(s − 1)/n^{s+1}| 이하라는 것으로 (3)과 같고, NEARZETA_TERMS_SUM 은 (4)와 같다. 출처는 (3)을 테일러 어림으로, (4)를 N 에 대한 귀납으로 보인다. 이 항목은 (3)을 (2)의 적분으로 보인다. SUMS_GAMMA 가 더하는 항 1/i − (log(i + 1) − log i) 는 (5)의 c_i′(1) 과 같다."
   - ref: garcia-prime-number-theorem-capstone
     loc: "4절 Theorem 4.1 의 증명의 f_n, pp.8–9"
     checked: original

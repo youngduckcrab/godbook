@@ -10,9 +10,9 @@ summary: "실수부가 양수인 모든 복소수 s 에서 1 에 합과 적분�
 requires: [zeta-comparison-terms, riemann-zeta-function, right-half-plane, complex-power-of-a-positive-real, real-power, complex-number, complex-field, complex-conjugate, modulus-of-complex-number, complex-triangle-inequality, complex-plane-as-metric-space, complex-derivative, complex-derivative-rules, series-of-holomorphic-functions, complex-series, complex-finite-sum, absolute-convergence-of-complex-series, convergence-of-complex-sequences, limit-laws-for-complex-sequences, sum-of-a-series, p-series]
 sources:
   - ref: hol-light-prime-number-theorem
-    loc: "NEARZETA_CONVERGES, pnt.ml:257–265 (진술); NEARZETA_BOUND_SHARP, pnt.ml:2569–2576 (진술)"
+    loc: "NEARZETA_CONVERGES, pnt.ml:257–265 (진술); HOLOMORPHIC_NEARZETA, 326–332 (진술); NEARZETA_BOUND_SHARP, pnt.ml:2569–2576 (진술)"
     checked: original
-    note: "출처의 NEARZETA_CONVERGES 를 n = 1 로 읽으면 0 < Re s 에서 c_m(s) 의 급수가 (s − 1)(ζ(s) − 1/(s − 1)) 로 수렴한다는 것이고, 이것이 𝖹(s) − 1 이다. 출처는 제타 함수를 다른 파일에서 먼저 정하고 이 등식을 정리로 보인다. 이 항목은 급수의 합으로 𝖹 를 정한다. NEARZETA_BOUND_SHARP 는 꼬리의 합을 |s(s − 1)|(1/n + 1/Re s)/n^{Re s} 로 누르고, 이 항목의 (4)는 꼬리의 급수를 그대로 둔다."
+    note: "출처의 NEARZETA_CONVERGES 를 n = 1 로 읽으면 0 < Re s 에서 c_m(s) 의 급수가 (s − 1)(ζ(s) − 1/(s − 1)) 로 수렴한다는 것이고, 이것이 𝖹(s) − 1 이다. 출처는 제타 함수를 다른 파일에서 먼저 정하고 이 등식을 정리로 보인다. 이 항목은 급수의 합으로 𝖹 를 정한다. HOLOMORPHIC_NEARZETA 는 같은 식이 아무 집합 위에서나 정칙이라는 것이고, n = 1 일 때 (1)의 정칙에 해당한다. NEARZETA_BOUND_SHARP 는 꼬리의 합을 |s(s − 1)|(1/n + 1/Re s)/n^{Re s} 로 누르고, 이 항목의 (4)는 꼬리의 급수를 그대로 둔다."
   - ref: garcia-prime-number-theorem-capstone
     loc: "8절 Theorem 8.2 의 증명의 끝부분, p.14"
     checked: original

@@ -10,13 +10,13 @@ summary: "산술함수 f 와 복소수 s 에 대하여 f(n) 에 n 의 -s 제곱�
 requires: [arithmetic-function, natural-logarithm, real-power, complex-number, complex-field, complex-conjugate, modulus-of-complex-number, complex-power-of-a-positive-real, calculus-of-complex-powers, complex-finite-sum, complex-series, absolute-convergence-of-complex-series, sum-of-a-series, right-half-plane, complex-derivative, complex-derivative-rules, series-of-holomorphic-functions, p-series, limits-of-exponential-logarithm-and-powers, real-number-arithmetic, harmonic-series-diverges, alternating-series-test, complex-exponential-function]
 sources:
   - ref: garcia-prime-number-theorem-capstone
-    loc: "3절 식 (3.1)과 그 뒤의 계산, pp.5–6; 8절 식 (8.1)과 그 뒤의 계산, p.13; 1절, p.2"
+    loc: "3절 식 (3.1)과 그 뒤의 계산, pp.5–6; 8절 식 (8.1)과 그 뒤의 계산, p.13; 5절 Lemma 5.1, p.10; 1절, p.2"
     checked: original
-    note: "출처는 디리클레 급수를 정의하지 않고 'we avoid the introduction of general infinite products and Dirichlet series'(p.2)라고 밝힌다. 이 항목의 (1)–(3)은 출처가 ζ(s)(pp.5–6)와 Σ_p (log p)/p^s(p.13)에 대해 따로 하는 계산, 곧 |n^s| = n^{Re s} 로 항을 실수부만의 식으로 누르고 바이어슈트라스 M 판정법으로 국소적으로 고른 수렴과 정칙을 얻는 계산을 산술함수 하나로 묶어 적은 것이다. (4)에 해당하는 로그의 어림을 출처는 적분 판정법으로 하고(p.13), 이 항목은 p-급수로 한다."
+    note: "출처는 디리클레 급수를 정의하지 않고 'we avoid the introduction of general infinite products and Dirichlet series'(p.2)라고 밝힌다. 이 항목의 (1)–(3)은 출처가 ζ(s)(pp.5–6)와 Σ_p (log p)/p^s(p.13)에 대해 따로 하는 계산, 곧 |n^s| = n^{Re s} 로 항을 실수부만의 식으로 누르고 바이어슈트라스 M 판정법으로 국소적으로 고른 수렴과 정칙을 얻는 계산을 산술함수 하나로 묶어 적은 것이다. (4)에 해당하는 로그의 어림을 출처는 적분 판정법으로 하고(p.13), 이 항목은 p-급수로 한다. Lemma 5.1 의 log ζ(s) = Σ c_n/n^s (c_n ≥ 0)도 이 항목의 말로는 디리클레 급수이다."
   - ref: mathlib4-zeta
     loc: "LSeriesHasSum.convolution 과 LSeries_convolution, Convolution.lean:139–161"
     checked: original
-    note: "출처는 복소수열 f 와 복소수 s 에서 항 f(n)/n^s 의 급수를 L-series 라 부르고 LSeries f s 로 쓴다. 이 항목은 실숫값인 산술함수에서만 정하고 따로 기호를 두지 않는다."
+    note: "출처는 복소수열 f 의 L-series 를 LSeries f s 로 쓴다. 그 정의(항이 f(n)/n^s 인 급수)는 이 파일이 가져오는 다른 파일에 있다. 이 항목은 실숫값인 산술함수에서만 정하고 따로 기호를 두지 않는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
