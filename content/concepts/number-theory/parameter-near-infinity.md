@@ -11,9 +11,9 @@ summary: 정수 계수 타원곡선의 유리수점 가운데 x 좌표의 분모
 requires: [mathematical-induction, polynomial-ring, rational-numbers-field, exponent-of-a-prime-in-a-rational-number, subgroup-criteria, elliptic-curve, points-of-an-elliptic-curve, slope-of-chord-or-tangent, addition-on-elliptic-curve, group-law-on-elliptic-curve, group-law-examples, denominators-of-rational-points]
 sources:
   - ref: mondal-chalil-banerjee-nagell-lutz
-    loc: "2절 Proof of the main theorem, Remark 3, p.3, E_r 의 정의와 Lemma 3, 4, p.5–6, Lemma 5, p.6, Lemma 6, p.6–7, Remark 4 의 첫 문장, p.7"
+    loc: "2절 Proof of the main theorem, Remark 3, p.3, p-adic value g_p 의 정의, p.4, E_r 의 정의와 Lemma 3, 4, p.5–6, Lemma 5, p.6, Lemma 6, p.6–7, Remark 4 의 첫 문장, p.7; 2.1절 Extended Nagell-Lutz for non-ED, Lemma 9–12, p.11–13"
     checked: original
-    note: "출처는 류수가 1 인 허이차 수체 위에서 E_r = {(x, y) : g_p(x) ≤ −2r, g_p(y) ≤ −3r} ∪ {∞} 와 s = 1/y, t = x/y 를 두고, 세로선 t = k 가 E_r 의 점을 많아야 하나 지난다는 것(Lemma 4), 직선 s = αt + β 의 α 의 식(Lemma 5), E_r 의 상이 부분군이라는 것(Lemma 6)과 t(p₁) + t(p₂) ≡ t(p₃) (mod p^{5r})(Remark 4)를 보인다. 이 항목은 유리수에서 같은 길을 따른다. 다른 점은 다음과 같다. 출처는 같은 점에서의 α 를 미분으로 구하고, 이 항목은 접선의 기울기의 식에서 직접 계산한다. 출처는 (x, y) 평면의 직선이 (t, s) 평면에서 s = αt + β 꼴이 되는 까닭과 두 평면의 셋째 교점이 대응하는 까닭을 적지 않으며, 이 항목은 이것을 증명의 둘째와 넷째 단계에서 보인다. 출처의 p.7 에서 t² 의 계수는 2Aαβ + 3α²βB 인데 그다음 식의 분자에는 2Aαβ + 2Bα²β 로 적혀 있다."
+    note: "출처는 류수가 1 인 허이차 수체 위에서 E_r = {(x, y) : g_p(x) ≤ −2r, g_p(y) ≤ −3r} ∪ {∞} 와 s = 1/y, t = x/y 를 두고, (x, y) ∈ E_r 인 것과 p^{3r} ∣ s 가 동치이며 그때 p^r ∣ t 라는 것(Lemma 3), p ∣ k 인 상수 k 에 대하여 세로선 t = k 가 p ∣ s 인 점 (t, s) 를 많아야 하나 지나고 그 점에서 접하지 않는다는 것(Lemma 4), 직선 s = αt + β 의 α 의 식(Lemma 5), E_r 의 상이 부분군이라는 것(Lemma 6)과 t(p₁) + t(p₂) ≡ t(p₃) (mod p^{5r})(Remark 4)를 보인다. Lemma 3 은 (1)의 (iii), (iv)에, Lemma 4 는 (2)에, Lemma 6 과 Remark 4 는 (3)과 (4)에 해당한다. 2.1절의 Lemma 9–12 는 정수환의 아이디얼로 나누어떨어짐을 적어 같은 진술을 되풀이한다. 이 항목은 유리수에서 같은 길을 따른다. 다른 점은 다음과 같다. 출처는 같은 점에서의 α 를 미분으로 구하고, 이 항목은 접선의 기울기의 식에서 직접 계산한다. 출처는 (x, y) 평면의 직선이 (t, s) 평면에서 s = αt + β 꼴이 되는 까닭과 두 평면의 셋째 교점이 대응하는 까닭을 적지 않으며, 이 항목은 이것을 증명의 둘째와 넷째 단계에서 보인다. 출처의 p.7 에서 t² 의 계수는 2Aαβ + 3α²βB 인데 그다음 식의 분자에는 2Aαβ + 2Bα²β 로 적혀 있다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

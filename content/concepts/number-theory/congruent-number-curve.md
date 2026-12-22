@@ -11,9 +11,9 @@ requires: [order-properties-of-reals, absolute-value, injective-surjective-bijec
 proof: full
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.5.3절 The Congruent Number Problem, Proposition 6.5.9, p.143–144, Proposition 6.5.10, p.144, Example 6.5.11, p.144"
+    loc: "6.5.3절 The Congruent Number Problem, Definition 6.5.6 뒤의 예, p.142, Proposition 6.5.9, p.143–144, Proposition 6.5.10, p.144, Example 6.5.11, 6.5.12, p.144, Example 6.5.13, p.144–145"
     checked: original
-    note: "(1)의 두 함수는 출처의 f 와 g 이다. 출처는 n 을 유리수로 두며, 이 명제를 'we will not prove it in this book' 이라 적고 증명하지 않는다. 그래서 (1)의 계산은 이 항목이 직접 적었다. (2)는 Proposition 6.5.10 이고 (1)에서 얻는 길이 같다. 출처는 n = 5 에서 점 (−4, −6) 에 g 를 써서 (−3/2, −20/3, −41/6) 을 얻고 −1 을 곱한다. 예시 '넓이가 5 인 삼각형과 점'은 그 부호를 바꾼 점 (−4, 6) 이다."
+    note: "(1)의 두 함수는 출처의 f 와 g 이다. 출처는 n 을 유리수로 두며, 이 명제를 'we will not prove it in this book' 이라 적고 증명하지 않는다. 그래서 (1)의 계산은 이 항목이 직접 적었다. (2)는 Proposition 6.5.10 이고 (1)에서 얻는 길이 같다. 출처는 n = 5 에서 점 (−4, −6) 에 g 를 써서 (−3/2, −20/3, −41/6) 을 얻고 −1 을 곱한다. 예시 '넓이가 5 인 삼각형과 점'은 그 부호를 바꾼 점 (−4, 6) 이다. 예시 '넓이가 6 인 삼각형과 점'의 삼각형 (3, 4, 5) 는 p.142 와 Example 6.5.13 에 있다. Example 6.5.12 는 n = 1 인 곡선 y² = x³ − x 를 다루며, 반례 'y좌표가 0 인 점'과 n = 1 을 묻는 확인 질문이 같은 경우를 본다."
   - ref: halbeisen-hungerbuhler-congruent
     loc: "1절 Introduction, 식 (1), (2)와 그 뒤의 문단, p.2"
     checked: original

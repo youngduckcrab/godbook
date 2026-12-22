@@ -11,13 +11,13 @@ summary: 정수 a, b 에 대한 타원곡선 y² = x³ + ax + b 의 유리수점
 requires: [squarefree-number, rational-numbers-field, exponent-of-a-prime-in-a-rational-number, order-of-an-element, finitely-generated-abelian-group, elliptic-curve, points-of-an-elliptic-curve, group-law-on-elliptic-curve, group-law-examples, change-of-coordinates-on-elliptic-curve, small-torsion-examples, denominators-of-rational-points, parameter-near-infinity]
 sources:
   - ref: mondal-chalil-banerjee-nagell-lutz
-    loc: "2절 Proof of the main theorem, Remark 4, Proposition 1, p.7"
+    loc: "2절 Proof of the main theorem, Lemma 2 와 증명, p.3–4, Remark 4, Proposition 1, p.7; Remark 2, p.2–3"
     checked: original
-    note: "출처 Proposition 1 은 류수가 1 인 허이차 수체 위에서 위수가 유한하고 2-꼬임점이 아닌 점의 좌표가 정수환에 속한다고 진술하고, 2-꼬임점의 x 좌표는 Lemma 2(p.3)에서 다룬다. Remark 4 는 E′₁ 의 점 p 의 위수를 m 이라 하고 'Assume that p ∤ m' 과 'If p | m' 의 두 문장을 적은 뒤 0 ≡ m·t(p) (mod p^{5r}) 에서 p^{5r} ∣ t(p) 를 끌어낸다. 이 추론은 소수 p 가 m 을 나누지 않을 때 성립하고, 나눌 때의 논증은 따로 적혀 있지 않다. 이 항목은 위수가 소수 ℓ 인 배수로 옮기고 ℓ 에서 p 의 지수가 1 이하라는 것을 써서 p = ℓ 인 경우와 아닌 경우를 함께 다룬다."
+    note: "출처 Proposition 1 은 류수가 1 인 허이차 수체 위에서 위수가 유한하고 2-꼬임점이 아닌 점의 좌표가 정수환에 속한다고 진술하고, 2-꼬임점의 x 좌표는 Lemma 2(p.3–4)에서 다룬다. Remark 4 는 E′₁ 의 점 p 의 위수를 m 이라 하고 'Assume that p ∤ m' 과 'If p | m' 의 두 문장을 적은 뒤 0 ≡ m·t(p) (mod p^{5r}) 에서 p^{5r} ∣ t(p) 를 끌어낸다. 이 추론은 소수 p 가 m 을 나누지 않을 때 성립하고, 나눌 때의 논증은 따로 적혀 있지 않다. 이 항목은 위수가 소수 ℓ 인 배수로 옮기고 ℓ 에서 p 의 지수가 1 이하라는 것을 써서 p = ℓ 인 경우와 아닌 경우를 함께 다룬다. Remark 2 는 ℚ(√D) 의 원소를 계수로 하는 식을 X = D²x, Y = D³y 로 정수환의 원소를 계수로 하는 식으로 바꾼다. 반례 '계수가 정수가 아닌 곡선 y² = x³ + 1/64 의 꼬임점'은 이런 좌표 바꾸기를 거꾸로 쓴다."
   - ref: stein-elementary-number-theory
-    loc: "6.6절 Exercises, 연습문제 6.2, p.146"
+    loc: "6.6절 Exercises, 연습문제 6.2, 6.3, p.146, 연습문제 6.7, p.147; Answers and Hints, 6장의 2번, p.153"
     checked: original
-    note: "반례 '정수점이지만 꼬임점이 아닌 점'의 곡선과 점 (3, 5) 는 이 연습문제의 것이다. 출처는 (3, 5) 에서 접선을 그어 다른 유리수 해를 찾으라고 한다."
+    note: "반례 '정수점이지만 꼬임점이 아닌 점'의 곡선과 점 (3, 5) 는 연습문제 6.2 의 것이다. 출처는 (3, 5) 에서 접선을 그어 다른 유리수 해를 찾으라고 하며, 답은 (129/100, 383/1000) 이다. 이 점에서 y 의 부호를 바꾸면 반례의 2·(3, 5) 이다. 예시 'y² = x³ + x + 1 의 점 (0, 1)의 위수'의 방정식은 연습문제 6.3 이 Z/5Z 위에서 쓰는 것이다. 연습문제 6.7 은 유리수 계수의 방정식을 해가 일대일로 대응하는 정수 계수의 방정식으로 바꾸라고 한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

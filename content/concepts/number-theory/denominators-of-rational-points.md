@@ -11,17 +11,17 @@ summary: 정수 a, b 에 대한 타원곡선 y² = x³ + ax + b 의 유리수점
 requires: [prime-number, even-and-odd, greatest-common-divisor, euclids-lemma, common-divisor-divides-gcd, squarefree-number, irrationality-of-square-root-of-nonsquare, order-properties-of-reals, rational-numbers-field, exponent-of-a-prime-in-a-rational-number, elliptic-curve, points-of-an-elliptic-curve, group-law-examples]
 sources:
   - ref: mondal-chalil-banerjee-nagell-lutz
-    loc: "2절 Proof of the main theorem, Lemma 1, p.3"
+    loc: "2절 Proof of the main theorem, Lemma 1, p.3, p-adic value 의 정의 뒤의 문장, p.4"
     checked: original
-    note: "출처는 류수가 1 인 허이차 수체 ℚ(√D) 의 정수환 𝒪_K 의 원소를 계수로 하는 곡선에서 p ∣ den(x) 와 p ∣ den(y) 가 동치임을 보이고, 증명에서 두 지수를 2q, 3q 로 얻는다. 이 항목의 (1)은 유리수와 정수에서의 같은 진술이다. 출처는 좌표를 분수로 써서 통분해 비교하고, 이 항목은 합의 지수로 비교한다. 역방향은 출처에 'Converse is also true' 라고만 적혀 있다."
+    note: "출처는 류수가 1 인 허이차 수체 ℚ(√D) 의 정수환 𝒪_K 의 원소를 계수로 하는 곡선에서 p ∣ den(x) 와 p ∣ den(y) 가 동치임을 보이고, 증명에서 두 지수를 2q, 3q 로 얻는다. 이 항목의 (1)은 유리수와 정수에서의 같은 진술이다. 출처는 좌표를 분수로 써서 통분해 비교하고, 이 항목은 합의 지수로 비교한다. 역방향은 출처에 'Converse is also true' 라고만 적혀 있다. p.4 는 p-adic value g_p 를 정의한 뒤 Lemma 1 을 g_p(x) = −2q, g_p(y) = −3q 로 다시 적으며, 이 꼴이 (1)의 지수와 같다."
   - ref: li-mordell-weil
     loc: "2.2절 The Descent Procedure and Height Function on Q, Lemma 2.2.1 의 증명, p.17"
     checked: original
     note: "출처는 점 P 를 (a/d², b/d³) 으로 쓰고 'we can write the coordinates in this form because of the form of the Weierstrass Equation' 이라고 까닭을 적는다. (2)는 이 꼴이 있고 하나뿐이라는 것을 증명한다."
   - ref: stein-elementary-number-theory
-    loc: "6.6절 Exercises, 연습문제 6.2, p.146"
+    loc: "6.6절 Exercises, 연습문제 6.2, p.146; Answers and Hints, 6장의 2번, p.153"
     checked: original
-    note: "예시 '분모가 제곱과 세제곱인 점'의 곡선 y² = x³ − 2 와 점 (3, 5) 는 이 연습문제의 것이다."
+    note: "예시 '분모가 제곱과 세제곱인 점'의 곡선 y² = x³ − 2 와 점 (3, 5) 는 이 연습문제의 것이다. 출처의 답은 접선의 둘째 교점 (129/100, 383/1000) 이고, 예시의 2·P 는 그 점에서 y 의 부호를 바꾼 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

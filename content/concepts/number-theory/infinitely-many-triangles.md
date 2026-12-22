@@ -11,13 +11,13 @@ requires: [order-properties-of-reals, absolute-value, order-of-an-element, finit
 proof: full
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.5.3절 The Congruent Number Problem, Theorem 6.5.14 와 그 뒤의 문단, p.145"
+    loc: "6.5.3절 The Congruent Number Problem, Proposition 6.5.7, p.143, Example 6.5.11 의 끝, p.144, Theorem 6.5.14 와 그 뒤의 문단, p.145"
     checked: original
-    note: "(2)는 출처 Theorem 6.5.14 이다. 출처는 증명하지 않고, 꼬임 부분군을 구하면 삼각형과 점의 전단사에서 무한히 많다는 것이 나온다고만 설명한다. 이 항목도 그 길을 따르고, 부호를 떼어도 무한히 많다는 것을 빗변의 비교로 덧붙여 확인한다."
+    note: "(2)는 출처 Theorem 6.5.14 이다. 출처는 증명하지 않고, 꼬임 부분군을 구하면 삼각형과 점의 전단사에서 무한히 많다는 것이 나온다고만 설명한다. 이 항목도 그 길을 따르고, 부호를 떼어도 무한히 많다는 것을 빗변의 비교로 덧붙여 확인한다. Example 6.5.11 은 n = 5 에서 삼각형을 하나 더 만든 뒤 'This example foreshadows Theorem 6.5.14' 라고 적는다. (3)은 (2)의 삼각형을 Proposition 6.5.7 의 대응으로 옮긴 것이다."
   - ref: halbeisen-hungerbuhler-congruent
-    loc: "1절 Introduction, Theorem 1, p.3; 2절 A Theorem of Fermat, Theorem 3, p.4"
+    loc: "1절 Introduction, Theorem 1, p.3; 2절 A Theorem of Fermat, 첫 문단과 Theorem 3, p.3–4"
     checked: original
-    note: "Theorem 1 의 끝 문장이 (2)와 같은 진술이다. Theorem 3 은 페르마의 작도를 되풀이해 얻는 삼각형들의 빗변의 길이가 모두 다르다는 것으로, 점으로 말하면 1배, 2배, 4배, 8배 한 점들의 빗변을 견주는 것이다. (1)은 모든 자연수 배를 견주며, 출처의 2 의 지수를 따지는 증명 대신 위수가 무한하다는 것을 쓴다."
+    note: "Theorem 1 의 끝 문장이 (2)와 같은 진술이다. 다만 출처의 세쌍은 음수를 허락한다. 2절의 첫 문단은 페르마가 자기 알고리즘에서 그런 삼각형이 무한히 많이 나온다고 주장했고 증명은 주지 않았다고 적는다. Theorem 3 은 페르마의 작도를 되풀이해 얻는 삼각형들의 빗변의 길이가 모두 다르다는 것으로, 점으로 말하면 1배, 2배, 4배, 8배 한 점들의 빗변을 견주는 것이다. (1)은 모든 자연수 배를 견주며, 출처의 2 의 지수를 따지는 증명 대신 위수가 무한하다는 것을 쓴다."
   - ref: dalawat-congruent-numbers
     loc: "§1 Congruent numbers, Corollary 8, p.6, Corollary 9 뒤의 목록, p.7"
     checked: original

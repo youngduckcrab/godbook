@@ -11,13 +11,13 @@ requires: [even-and-odd, even-square-implies-even, odd-square-is-odd, divisibili
 proof: full
 sources:
   - ref: halbeisen-hungerbuhler-congruent
-    loc: "1절 Introduction, Theorem 1 과 그 뒤의 문단, p.3; 2절 A Theorem of Fermat, Theorem 3 과 증명, p.4–6; Theorem 1 의 증명, p.7–8"
+    loc: "1절 Introduction, Theorem 1 과 그 뒤의 문단, p.3; 2절 A Theorem of Fermat, Theorem 3 과 증명, p.4–6; 3절 Doubling points with Fermat's Algorithm, Theorem 1 을 다시 적은 문장과 증명, p.7–8"
     checked: original
-    note: "출처 Theorem 1 은 A 가 합동수이고 (x₀, y₀) 이 y₀ ≠ 0 인 유리수점이면 위수가 무한하다는 것으로 (3)에 해당하며, A 에 제곱 인수가 없다는 조건이 없다. 출처는 페르마의 작도를 되풀이할 때 빗변에서 2 의 지수가 계속 줄어든다는 것을 보여 증명하고, 꼬임점의 좌표가 정수라는 정리를 쓰지 않는다. 이 항목은 그 정리와 두 배인 점의 세 제곱을 써서 다르게 증명한다. 출처는 코블리츠의 책이 디리클레 정리로, 차할의 글이 루츠–나겔 정리로 증명한다고 적는다."
+    note: "출처 Theorem 1 은 A 가 합동수이고 (x₀, y₀) 이 y₀ ≠ 0 인 유리수점이면 위수가 무한하다는 것으로 (3)에 해당하며, A 에 제곱 인수가 없다는 조건이 없다. p.3 은 위수가 2 인 점이 (0, 0), (±A, 0) 뿐이라고 적고, p.7 은 Theorem 1 을 합동수 A 의 곡선에 이 셋 말고는 위수가 유한한 유리수점이 없다는 꼴로 다시 적는다. A 가 합동수일 때 (1), (2)의 꼬임점의 목록과 같은 진술이다. 출처는 페르마의 작도를 되풀이할 때 빗변에서 2 의 지수가 계속 줄어든다는 것을 보여 증명하고, 꼬임점의 좌표가 정수라는 정리를 쓰지 않는다. 이 항목은 그 정리와 두 배인 점의 세 제곱을 써서 다르게 증명한다. 출처는 코블리츠의 책이 디리클레 정리로, 차할의 글이 루츠–나겔 정리로 증명한다고 적는다."
   - ref: stein-elementary-number-theory
-    loc: "6.5.3절 The Congruent Number Problem, Theorem 6.5.14 뒤의 문단, p.145; 6.6절 Exercises, 연습문제 6.11, p.147"
+    loc: "6.5.1절 The Torsion Subgroup of E(Q), SAGE Example 6.5.3, p.141; 6.5.3절 The Congruent Number Problem, Example 6.5.12, p.144, Theorem 6.5.14 뒤의 문단, p.145; 6.6절 Exercises, 연습문제 6.11, p.147"
     checked: original
-    note: "출처는 꼬임 부분군이 {O, (0, 0), (n, 0), (−n, 0)} 이라는 것을 증명 없이 적고, 그것에서 삼각형이 무한히 많다는 정리가 나온다고 설명한다. 연습문제 6.11 은 n = 1 인 곡선 y² = x³ − x 의 유리수점을 다룬다."
+    note: "출처는 꼬임 부분군이 {O, (0, 0), (n, 0), (−n, 0)} 이라는 것을 증명 없이 적고, 그것에서 삼각형이 무한히 많다는 정리가 나온다고 설명한다. Example 6.5.12 와 연습문제 6.11 은 n = 1 인 곡선 y² = x³ − x 의 유리수점을 다루며, 예시 'n = 4 의 곡선'은 이 곡선을 옮긴 것이다. 연습문제 6.11 은 그 점들을 (0, ±1) 과 (0, 0) 으로 적는데, 이 곡선의 점은 (±1, 0) 과 (0, 0) 이다. Example 6.5.3 의 Sage 출력에는 n = 2 인 곡선 y² = x³ − 4x 의 꼬임 부분군이 (2, 2) 로 나온다."
   - ref: dalawat-congruent-numbers
     loc: "§1 Congruent numbers, Proposition 6 뒤의 문단, p.6, Corollary 9, p.7; §6 Elliptic curves : results and conjectures, Theorem 18 앞의 문단, p.14"
     checked: original

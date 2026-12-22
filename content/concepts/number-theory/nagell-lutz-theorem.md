@@ -13,7 +13,7 @@ sources:
   - ref: mondal-chalil-banerjee-nagell-lutz
     loc: "1절 Introduction and statement of results, 첫 두 문단과 Theorem 1, p.1–2; 2절, Proposition 1, p.7; 3.1절 Torsion of a family of elliptic curves over Q(i), p.14"
     checked: original
-    note: "출처는 류수가 1 인 허이차 수체로 넓힌 꼴(Theorem 1, 'Extended Nagell-Lutz Theorem')을 좌표가 정수환에 속한다는 부분만 진술하고, 유리수의 경우를 'The Nagell-Lutz theorem' 이라 부른다. y² 이 4a³ + 27b² 을 나눈다는 부분은 Theorem 1 과 Proposition 1 의 진술에 들어 있지 않은데, 3.1절은 ℚ(i) 위의 곡선 y² = x³ + (a + ib)x 에 'By the Nagell-Lutz theorem proved in the previous section' 이라며 y² ∣ 4(a + ib)³ 을 쓴다. 이 항목은 앞부분을 앞 항목 '꼬임점의 좌표는 정수'의 (2)로 인용하고, 뒷부분은 배점 공식과 다항식의 항등식으로 보인다."
+    note: "출처는 류수가 1 인 허이차 수체로 넓힌 꼴(Theorem 1, 'Extended Nagell-Lutz Theorem')을 진술하고, 유리수의 경우를 'The Nagell-Lutz theorem' 이라 부른다. Theorem 1 은 2-꼬임점이 아닌 꼬임점의 두 좌표가 ℤ(√D) 에 속한다는 것이고, Proposition 1 은 정수환 𝒪_K 에 속한다는 것이다. y² 이 4a³ + 27b² 을 나눈다는 부분은 Theorem 1 과 Proposition 1 의 진술에 들어 있지 않은데, 3.1절은 ℚ(i) 위의 곡선 y² = x³ + (a + ib)x 에 'By the Nagell-Lutz theorem proved in the previous section' 이라며 y² ∣ 4(a + ib)³ 을 쓴다. 이 항목은 앞부분을 앞 항목 '꼬임점의 좌표는 정수'의 (2)로 인용하고, 뒷부분은 배점 공식과 다항식의 항등식으로 보인다. p.1 은 이 정리가 'a finite set of possibilities' 를 준다고 적으며, 이것은 (2)에 해당한다."
   - ref: li-mordell-weil
     loc: "2.2절 The Descent Procedure and Height Function on Q, Sublemma 2.2.1, p.18"
     checked: original

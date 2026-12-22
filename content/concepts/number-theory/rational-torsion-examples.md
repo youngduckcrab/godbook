@@ -11,9 +11,9 @@ summary: 정수 계수의 타원곡선 여섯 개에서 유리 꼬임점을 모�
 requires: [prime-power-divisors, common-divisor-divides-gcd, exponent-of-a-prime-in-a-rational-number, integers-modulo-n, rational-numbers-field, cyclic-subgroup, order-of-cyclic-subgroup, elliptic-curve, points-of-an-elliptic-curve, group-law-on-elliptic-curve, points-of-order-two, small-torsion-examples, torsion-points-are-integral, nagell-lutz-theorem, reduction-modulo-p-of-torsion]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.5.1절 The Torsion Subgroup of E(Q), 첫 문단과 SAGE Example 6.5.3, p.140–141; 6.5.2절 The Rank of E(Q), 첫 문단, p.141; 6.6절 Exercises, 연습문제 6.2, 6.4, p.146"
+    loc: "6.5.1절 The Torsion Subgroup of E(Q), 첫 문단과 SAGE Example 6.5.3, p.140–141; 6.5.2절 The Rank of E(Q), 첫 문단과 SAGE Example 6.5.4, p.141; 6.5.3절 The Congruent Number Problem, Example 6.5.12, p.144, Theorem 6.5.14 뒤의 문단, p.145; 6.6절 Exercises, 연습문제 6.2, 6.4, p.146, 연습문제 6.11, p.147"
     checked: original
-    note: "(4)의 곡선 y² = x³ − 5x + 4 에서 E(Q)_tor = {O, (1, 0)} 이라는 것은 6.5.1절 첫 문단에, (4)와 (6)의 꼬임 부분군이 원소 2개, 7개인 순환군과 동형이라는 것은 Example 6.5.3 에 있다. 출처는 증명 없이 적거나 Sage 의 출력으로 보인다. 6.5.2절은 (4)의 곡선에서 E(Q)/E(Q)_tor 가 (0, 2) 로 생성된다는 것을 증명할 수 있다고 적는다. 이 항목은 (0, 2) 의 위수가 무한하다는 것만 보인다. (5)의 곡선과 점 (3, 5) 는 연습문제 6.2 의 것이다. (1)의 곡선은 연습문제 6.4 의 것이고, 출처는 거기에서 N₅ = 6 이라는 값을 적는다."
+    note: "(4)의 곡선 y² = x³ − 5x + 4 에서 E(Q)_tor = {O, (1, 0)} 이라는 것은 6.5.1절 첫 문단에, (4)와 (6)의 꼬임 부분군이 원소 2개, 7개인 순환군과 동형이라는 것은 Example 6.5.3 에 있다. 출처는 증명 없이 적거나 Sage 의 출력으로 보인다. 6.5.2절은 (4)의 곡선에서 E(Q)/E(Q)_tor 가 (0, 2) 로 생성된다는 것을 증명할 수 있다고 적는다. 이 항목은 (0, 2) 의 위수가 무한하다는 것만 보인다. (5)의 곡선과 점 (3, 5) 는 연습문제 6.2 의 것이다. (1)의 곡선은 연습문제 6.4 의 것이고, 출처는 거기에서 N₅ = 6 이라는 값을 적는다. Example 6.5.4 의 Sage 출력은 (1)의 곡선의 계수(rank)가 0 이라는 것이다. (2)의 곡선 y² = x³ − x 는 Example 6.5.12 와 연습문제 6.11 의 것이고, 그 꼬임점은 Theorem 6.5.14 뒤의 문단이 적는 {O, (0, 0), (n, 0), (−n, 0)} 에서 n = 1 인 경우이다."
   - ref: dalawat-congruent-numbers
     loc: "§6 Elliptic curves : results and conjectures, p.14 의 마지막 문단"
     checked: original

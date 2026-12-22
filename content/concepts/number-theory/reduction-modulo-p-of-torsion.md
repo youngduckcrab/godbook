@@ -11,9 +11,9 @@ summary: 정수 a, b 에 대한 타원곡선과, 2 도 3 도 아니고 4a³ + 27
 requires: [prime-number, common-divisor-divides-gcd, evaluation-homomorphism, integers-modulo-n, finite-integral-domain-is-a-field, characteristic-of-a-ring, rational-numbers-field, exponent-of-a-prime-in-a-rational-number, subgroup, group-homomorphism, homomorphism-kernel-and-image, group-isomorphism, order-of-an-element, lagrange-theorem, elliptic-curve, points-of-an-elliptic-curve, points-of-elliptic-curves-examples, addition-on-elliptic-curve, three-points-on-a-line-sum-to-zero, group-law-on-elliptic-curve, group-law-examples, small-torsion-examples, torsion-points-are-integral]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.5.1절 The Torsion Subgroup of E(Q), 첫 문단, p.140–141"
+    loc: "6.5.1절 The Torsion Subgroup of E(Q), 첫 문단, p.140–141; 6.4.3절 The Elliptic Curve Discrete Logarithm Problem, p.139; 6.6절 Exercises, 연습문제 6.2–6.4, p.146; Answers and Hints, 6장의 2번과 3번, p.153"
     checked: original
-    note: "출처는 E(Q)_tor 가 유한하다는 것을 단사인 'reduction homomorphism' E(Q)_tor → E(Z/pZ) 가 있는 소수 p 가 있다는 것으로도 보일 수 있다고 증명 없이 적는다. 이 항목은 정수 계수의 곡선에서 그런 p 의 조건을 밝히고 증명한다. 증명은 이 사이트가 앞 항목들로 썼다."
+    note: "출처는 E(Q)_tor 가 유한하다는 것을 단사인 'reduction homomorphism' E(Q)_tor → E(Z/pZ) 가 있는 소수 p 가 있다는 것으로도 보일 수 있다고 증명 없이 적는다. 이 항목은 정수 계수의 곡선에서 그런 p 의 조건을 밝히고 증명한다. 증명은 이 사이트가 앞 항목들로 썼다. 예시 'y² = x³ + x + 1 의 유리 꼬임점'이 쓰는 두 개수 가운데 Z/5Z 위의 9 는 연습문제 6.3 과 그 답에, Z/7Z 위의 다섯 점은 6.4.3절에 있다. 반례 '꼬임점이 아닌 점을 법 p로 줄이려 할 때'의 곡선과 점 (3, 5) 는 연습문제 6.2 의 것이다. 반례 'p = 2 나 p = 3 으로 줄일 때'의 곡선 y² = x³ + 1 은 연습문제 6.4 가 p ≥ 5 에서 다룬다."
   - ref: dalawat-congruent-numbers
     loc: "§6 Elliptic curves : results and conjectures, good reduction 을 정의하는 문단, p.15"
     checked: original

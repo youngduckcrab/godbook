@@ -11,17 +11,17 @@ requires: [irrationality-of-square-root-of-nonsquare, congruent-number, primitiv
 proof: full
 sources:
   - ref: stein-elementary-number-theory
-    loc: "6.5.3절 The Congruent Number Problem, Definition 6.5.6 뒤의 예와 목록, p.142, Example 6.5.11, Example 6.5.12, p.144, Example 6.5.13, p.144–145"
+    loc: "6.5.3절 The Congruent Number Problem, Definition 6.5.6 뒤의 예와 목록, p.142, Proposition 6.5.7, p.143, Example 6.5.11, Example 6.5.12, p.144, Example 6.5.13, p.144–145, Theorem 6.5.14, p.145"
     checked: original
-    note: "(1)의 삼각형과 점은 Example 6.5.11 의 것이고, 출처는 점 (−4, −6) 에서 시작해 y 의 부호가 다르다. (4)의 삼각형은 Example 6.5.13 의 계산 결과이며, 같은 곳에 (1), (2)의 삼각형도 있다. (6)의 n = 1 인 경우가 Example 6.5.12 이다. (5)의 네 수는 p.142 의 50 이하의 합동수 목록에 있으며, 출처는 거기에 삼각형을 적지 않는다. 확인 질문에 나오는 28 도 그 목록에 있다."
+    note: "(1)의 삼각형과 점은 Example 6.5.11 의 것이고, 출처는 점 (−4, −6) 에서 시작해 y 의 부호가 다르다. (4)의 삼각형은 Example 6.5.13 의 계산 결과이며, 같은 곳에 (1), (2)의 삼각형도 있다. (6)의 n = 1 인 경우가 Example 6.5.12 이다. (5)의 네 수는 p.142 의 50 이하의 합동수 목록에 있으며, 출처는 거기에 삼각형을 적지 않는다. 확인 질문에 나오는 28 도 그 목록에 있다. p.142 는 1, 2, 3, 4 가 합동수가 아니라고 적으며 그 가운데 1 과 4 는 (6)의 경우이다. (7)은 Theorem 6.5.14 를 쓴 것이고, 예시 '간격이 7 인 세 제곱'은 Proposition 6.5.7 의 세 제곱을 n = 7 에서 계산한 것이다."
   - ref: halbeisen-hungerbuhler-congruent
     loc: "1절 Introduction, 첫 두 문단, p.1"
     checked: original
-    note: "(3)의 삼각형 (24/5, 35/12, 337/60) 은 이 출처의 예이다."
+    note: "(3)의 삼각형 (24/5, 35/12, 337/60) 은 이 출처의 예이다. p.1 의 합동수 목록에 이 항목의 여덟 수와 확인 질문의 28 이 모두 있다."
   - ref: dalawat-congruent-numbers
-    loc: "§1 Congruent numbers, Proposition 2 뒤의 문단과 목록 (2), p.3–4"
+    loc: "§1 Congruent numbers, Proposition 2 뒤의 문단과 목록 (2), p.3–4, Corollary 8, p.6"
     checked: original
-    note: "출처는 원시 피타고라스 세 수의 넓이에서 제곱 부분을 떼어 합동수의 목록을 만드는 방법을 적고, 목록 (2)에 이 항목의 여덟 수가 모두 있다. 예시 '매개화로 합동수 찾기'가 그 방법이다."
+    note: "출처는 원시 피타고라스 세 수의 넓이에서 제곱 부분을 떼어 합동수의 목록을 만드는 방법을 적고, 목록 (2)에 이 항목의 여덟 수가 모두 있다. 예시 '매개화로 합동수 찾기'가 그 방법이다. 표의 첫 줄 (2, 1) 은 출처가 p.4 에서 6 을 얻는 쌍이다. 출처는 목록에 아직 나오지 않은 수를 두고 'it may simply be that they haven’t yet shown up on the list' 라고 적으며, 반례 '작은 수만 찾아보고 내리는 결론'이 같은 것을 말한다. Corollary 8 은 제곱 인수가 없는 수에 대한 (7)에 해당한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
