@@ -10,9 +10,9 @@ summary: n × n 유니터리 행렬 전체의 군을 유니터리 군 U(n), 그 
 requires: [unitary-matrix, conjugate-transpose, determinant-over-a-commutative-ring, matrix-space-metric, special-linear-group, closed-matrix-group, rotation-group, unit-circle-parametrization, group-of-units-modulo-n, group-homomorphism, normal-subgroup, group-isomorphism, homeomorphism, realification-of-complex-matrices, matrix-over-a-ring, subgroup-criteria, orthogonal-matrix, determinant-over-a-field, determinant-function-over-a-commutative-ring, first-isomorphism-theorem]
 sources:
   - ref: hall-groups-and-representations
-    loc: "2장 2.4 The unitary and special unitary groups, U(n) and SU(n), p.11; 2장 3.1 Examples of compact groups, p.15; 2장 2.9 The groups R*, C*, S¹, R, and Rⁿ, p.13–14; 2장 8절 연습문제 3, p.23, 연습문제 8, p.24"
+    loc: "2장 2.4 The unitary and special unitary groups, U(n) and SU(n), p.11; 2장 3.1 Examples of compact groups, p.15; 2장 2.9 The groups R*, C*, S¹, R, and Rⁿ, p.14; 2장 8절 연습문제 3, p.23, 연습문제 8, p.24"
     checked: original
-    note: "출처는 유니터리 행렬을 열이 정규직교인 복소 행렬로 정의하고, 행렬식의 절댓값이 1 이며 U(n) 과 SU(n) 이 닫힌 행렬군임을 적는다. 행렬식의 절댓값을 출처는 det A* 가 det A 의 켤레라는 것으로 보이고, 이 항목은 크기가 두 배인 실행렬로 옮겨 보인다. 출처 p.13–14 는 절댓값이 1 인 복소수의 군이 U(1) 과 동형이라고 적는다. 연습문제 8 은 SU(2) 의 원소를 첫째 열이 α, β 인 꼴로 쓰고 α, β 가 하나로 정해짐을 보이라고 한다. (4)는 같은 집합을 첫째 행이 α, β 인 꼴로 쓴 것이다."
+    note: "출처는 유니터리 행렬을 열이 정규직교인 복소 행렬로 정의하고, 행렬식의 절댓값이 1 이며 U(n) 과 SU(n) 이 닫힌 행렬군임을 적는다. 행렬식의 절댓값을 출처는 det A* 가 det A 의 켤레라는 것으로 보이고, 이 항목은 크기가 두 배인 실행렬로 옮겨 보인다. p.11 은 유니터리 행렬의 행렬식이 절댓값이 1 인 수 e^{iθ} 를 모두 값으로 갖는다고 적는다. (2)에 있는 것이다. 출처 p.14 는 절댓값이 1 인 복소수의 군이 U(1) 과 동형이라고 적는다. 연습문제 3 은 A*A = I 가 ℂⁿ 의 내적을 보존하는 것과 같음을 보이라고 한다. 연습문제 8 은 SU(2) 의 원소를 첫째 열이 α, β 인 꼴로 쓰고 α, β 가 하나로 정해짐을 보이라고 한다. (4)는 같은 집합을 첫째 행이 α, β 인 꼴로 쓴 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -12,7 +12,7 @@ sources:
   - ref: krishnaswami-sachdev-quaternions
     loc: "3절 Quaternions and rotations, 식 (16)과 그 앞뒤 문단, pp.6–7"
     checked: original
-    note: "출처는 단위 사원수에 의한 켤레를 계산해 벡터 v 를 단위벡터 n̂ 둘레로 θ 만큼 돌린 것이 cos θ v + sin θ n̂ × v + (1 − cos θ)(n̂ · v) n̂ 임을 식 (16)으로 얻는다. 이 항목은 같은 식을 회전의 정의로 삼는다. (2)의 식이 이것이다. 출처는 v 가 축과 수직이면 셋째 항이 없다고 적는다. (2)의 끝에 있는 말이다."
+    note: "출처는 단위 사원수에 의한 켤레를 계산해 벡터 v 를 단위벡터 n̂ 둘레로 θ 만큼 돌린 것이 cos θ v + sin θ n̂ × v + (1 − cos θ)(n̂ · v) n̂ 임을 식 (16)으로 얻는다. 이 항목은 같은 식을 회전의 정의로 삼는다. (2)의 식이 이것이다. 출처는 v 가 축과 수직이면 셋째 항이 없다고 적는다. (2)의 끝에 있는 말이다. '역사와 맥락' 의 로드리게스와 1840년은 식 (16) 다음 문장(p.7)에 있다."
   - ref: treil-linear-algebra-done-wrong
     loc: "1장 8.2절 3-dimensional graphics, pp.33–34; 1장 6절 연습문제 6.11, p.30; 5장 6절 연습문제 6.9 b), p.151"
     checked: original

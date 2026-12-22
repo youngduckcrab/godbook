@@ -10,9 +10,9 @@ summary: 행렬식이 1 인 n × n 행렬 전체의 군을 특수선형군이라
 requires: [determinant-over-a-commutative-ring, invertible-matrix-over-a-domain, field, matrix-space-metric, closed-matrix-group, normal-subgroup, group-homomorphism, determinant-over-a-field, determinant-function-over-a-commutative-ring, first-isomorphism-theorem, continuity-criteria]
 sources:
   - ref: hall-groups-and-representations
-    loc: "2장 2.2 The special linear groups SL(n; R) and SL(n; C), p.10; 2장 3절 Compactness, p.15–16; 1장 3.1, p.5; 1장 4.1, p.6; 1장 5절 연습문제 13, p.7"
+    loc: "2장 2.2 The special linear groups SL(n; R) and SL(n; C), p.10; 2장 3.2 Examples of non-compact groups, p.16; 1장 3.1, p.5; 1장 4.1, p.6; 1장 5절 연습문제 2 (d), p.6, 연습문제 13, p.7"
     checked: original
-    note: "출처 p.10 은 행렬식이 연속이므로 행렬식이 1 인 행렬열의 극한도 행렬식이 1 이라는 것으로 닫혀 있음을 보인다. (1)이 이것이다. 1장 4.1 은 행렬식이 GL(n; ℝ) 에서 0 이 아닌 실수의 곱셈군으로 가는 준동형이고 핵이 SL(n; ℝ) 임을 적고, 연습문제 13 은 SL(n; ℝ) 이 정규부분군임을 보이라고 한다. (3)의 유계가 아니라는 것을 출처 p.16 은 대각성분이 n, 1/n, 1, …, 1 인 대각행렬로 보인다. 이 항목의 증명도 같은 꼴의 행렬을 쓴다."
+    note: "출처 p.10 은 행렬식이 연속이므로 행렬식이 1 인 행렬열의 극한도 행렬식이 1 이라는 것으로 닫혀 있음을 보인다. (1)이 이것이다. 1장 3.1 은 역행렬과 곱의 행렬식으로 SL(n; ℝ) 이 GL(n; ℝ) 의 부분군임을 확인한다. 1장 4.1 은 행렬식이 GL(n; ℝ) 에서 0 이 아닌 실수의 곱셈군으로 가는 준동형이고 핵이 SL(n; ℝ) 임을 적고, 연습문제 13 은 SL(n; ℝ) 이 정규부분군임을 보이라고 한다. 연습문제 2 (d)는 SL(n; ℝ) 의 원소 가운데 성분이 모두 정수인 것 전체가 부분군인지를 묻는다. 예시 '성분이 정수인 SL₂(ℝ)의 원소' 와 같은 대상을 다룬다. (3)의 유계가 아니라는 것을 출처 p.16 은 대각성분이 n, 1/n, 1, …, 1 인 대각행렬로 보인다. 이 항목의 증명도 같은 꼴의 행렬을 쓴다."
   - ref: gorodnik-lie-groups
     loc: "1.1절 Lie groups and one-parameter groups, Definition 1.1 뒤의 예, p.3"
     checked: original

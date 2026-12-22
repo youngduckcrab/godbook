@@ -12,7 +12,7 @@ sources:
   - ref: krishnaswami-sachdev-quaternions
     loc: "1절 Introduction, 식 (5), p.3; 3절 Quaternions and rotations, 식 (13), (15), (16), pp.6–7"
     checked: original
-    note: "틀은 식 (5)의 곱, 식 (15)의 반각 꼴, 켤레 작용이 준동형이라는 것을 차례로 쓴 것이다. 틀 (3)의 식은 식 (5)에 식 (15)의 꼴 둘을 넣은 것이다."
+    note: "틀은 식 (5)의 곱, 식 (15)의 반각 꼴, 켤레 작용이 준동형이라는 것(p.7)을 차례로 쓴 것이다. 틀 (3)의 식은 식 (5)에 식 (15)의 꼴 둘을 넣은 것이다."
   - ref: hall-groups-and-representations
     loc: "5장, Lemma 5.32 와 그 뒤의 문단, p.90"
     checked: original

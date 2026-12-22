@@ -11,9 +11,9 @@ proof: full
 requires: [rotation-group, continuous-path, path-connected-space, path-component, connected-component, standard-inner-product, orthonormal-list, matrix-space-metric, trigonometric-addition-formulas, orthogonal-vectors, orthogonal-matrix, derivatives-of-cosine-and-sine, orthonormal-basis-exists, unit-circle-parametrization, cosine-and-sine, determinant-function-over-a-commutative-ring, continuous-image-of-path-connected, clopen-sets-and-components]
 sources:
   - ref: hall-groups-and-representations
-    loc: "2장 8절 연습문제 11, p.24–25; 2장 4절 Connectedness, Definition 2.5, p.16, 끝의 표, p.18; 7장 Cumulative exercises 3, p.119"
+    loc: "2장 8절 연습문제 11, p.24–25; 2장 4절 Connectedness, Definition 2.5, p.16, 끝의 표, p.18; 7장 Cumulative exercises 3 d), p.119"
     checked: original
-    note: "연습문제 11 은 SO(n) 이 연결임(출처의 뜻은 경로로 이을 수 있다는 것)을 보이라고 하며, 단위벡터를 SO(n) 안의 연속 경로로 e₁ 까지 돌리고 SO(n − 1) 의 원소로 옮겨 귀납하라는 줄거리를 준다. 이 항목의 (2)는 그 줄거리를 따르고 증명은 이 사이트가 썼다. p.18 의 표는 SO(n) 의 성분이 하나, O(n) 의 성분이 둘이라고 적는다. 7장의 문제 3 은 SO(n) 의 지수 사상이 전사임을 보이라고 하고 그것이 SO(n) 이 연결이라는 다른 증명이 된다고 적는다."
+    note: "연습문제 11 은 SO(n) 이 연결임(출처의 뜻은 경로로 이을 수 있다는 것)을 보이라고 하며, 단위벡터를 SO(n) 안의 연속 경로로 e₁ 까지 돌리고 SO(n − 1) 의 원소로 옮겨 귀납하라는 줄거리를 준다. 이 항목의 (2)는 그 줄거리를 따르고 증명은 이 사이트가 썼다. p.18 의 표는 SO(n) 의 성분이 하나, O(n) 의 성분이 둘이라고 적는다. 7장의 문제 3 d)는 SO(n) 의 지수 사상이 전사임을 보이라고 하고 그것이 SO(n) 이 연결이라는 다른 증명이 된다고 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

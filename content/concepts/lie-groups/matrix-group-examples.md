@@ -11,9 +11,9 @@ requires: [closed-matrix-group, matrix-space-metric, rotation-group, rational-an
 proof: full
 sources:
   - ref: hall-groups-and-representations
-    loc: "2장 1.1 Counterexamples, p.9–10; 2장 2.8 The Heisenberg group H, p.13; 2장 2.10 The Euclidean and Poincaré groups, p.14–15; 2장 8절 연습문제 1, p.22, 연습문제 10, p.24"
+    loc: "2장 1.1 Counterexamples, p.9–10; 2장 2.8 The Heisenberg group H, p.13; 2장 2.10 The Euclidean and Poincaré groups, p.14–15; 2장 8절 연습문제 1, p.22, 연습문제 10, p.24, 연습문제 15, p.25; 1장 5절 연습문제 2 (e), p.6; 4장 4절 Subgroups and Subalgebras, p.64"
     checked: original
-    note: "출처 p.9–10 은 성분이 모두 유리수인 가역행렬의 군과, a 가 무리수일 때 대각성분이 e^{it}, e^{ita} 인 행렬의 군이 GL(n; ℂ) 와 GL(2, ℂ) 에서 닫혀 있지 않은 예라고 한다. 둘째 예에서 −I 에 얼마든지 가까이 갈 수 있다는 것은 'It is left to the reader to verify this.'라고 적고 연습문제 1 로 돌린다. 연습문제 1 은 a 가 무리수일 때 e^{2πina} (n 은 정수) 전체가 원에서 조밀함을 보이고 이 군의 닫힘을 구하라고 한다. (5)의 증명은 이 부분을 비둘기집 원리로 채운다. p.13 은 하이젠베르크 군의 역행렬의 식을 적고 닫혀 있음을 말하며, 연습문제 10 은 이 군의 중심을 구하라고 한다. p.14–15 는 유클리드 군을 거리를 보존하는 전단사 전체의 군으로 정의한 뒤 (2)의 행렬의 군과 동형이라고 하며, 거리를 보존하는 전단사가 직교행렬과 평행이동으로 쓰인다는 것은 증명 없이 적는다. 이 항목은 행렬의 군만 다룬다."
+    note: "출처 p.9–10 은 성분이 모두 유리수인 가역행렬의 군과, a 가 무리수일 때 대각성분이 e^{it}, e^{ita} 인 행렬의 군이 GL(n; ℂ) 와 GL(2, ℂ) 에서 닫혀 있지 않은 예라고 한다. 1장 연습문제 2 (e)는 성분이 모두 유리수인 GL(n; ℝ) 의 원소 전체가 부분군인지를 묻는다. (4)에 있는 것이다. 둘째 예에서 −I 에 얼마든지 가까이 갈 수 있다는 것은 'It is left to the reader to verify this.'라고 적고 연습문제 1 로 돌린다. 연습문제 1 은 a 가 무리수일 때 e^{2πina} (n 은 정수) 전체가 원에서 조밀함을 보이고 이 군의 닫힘이 실수 t, s 에 대한 diag(e^{it}, e^{is}) 전체임을 보이라고 한다. (5)의 증명은 −I 에 가까이 가는 부분을 비둘기집 원리로 채운다. 4장 p.64 는 같은 군의 닫힘을 다시 쓴다. p.13 은 하이젠베르크 군의 역행렬의 식을 적고 닫혀 있음을 말하며, 연습문제 10 은 이 군의 중심을 구하고 중심에 의한 몫군이 아벨군임을 보이라고 한다. p.14–15 는 유클리드 군을 거리를 보존하는 전단사 전체의 군으로 정의한 뒤 (2)의 행렬의 군과 동형이라고 하며, 거리를 보존하는 전단사가 직교행렬과 평행이동으로 쓰인다는 것은 증명 없이 적는다. 연습문제 15 는 평행이동 전체가 유클리드 군의 정규부분군이고 그 몫군이 O(n) 과 동형임을 보이라고 한다. 이 항목은 행렬의 군만 다룬다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -10,13 +10,13 @@ summary: n × n 직교행렬 전체의 군을 직교군 O(n), 그 가운데 행�
 requires: [orthogonal-matrix, determinant-over-a-commutative-ring, matrix-space-metric, special-linear-group, closed-matrix-group, normal-subgroup, unit-circle-parametrization, group-isomorphism, homeomorphism, orthonormal-list, cross-product, realification-of-complex-matrices, subgroup-criteria, left-coset, lagrange-theorem, index-two-subgroup-is-normal, orthogonal-matrices-2x2, cosine-and-sine, positively-oriented-orthonormal-basis]
 sources:
   - ref: hall-groups-and-representations
-    loc: "2장 2.3 The orthogonal and special orthogonal groups, O(n) and SO(n), p.10–11; 2장 3.1 Examples of compact groups, p.15; 2장 8절 연습문제 2, p.22, 연습문제 6, p.23"
+    loc: "2장 2.3 The orthogonal and special orthogonal groups, O(n) and SO(n), p.10–11; 2장 3.1 Examples of compact groups, p.15; 2장 8절 연습문제 2, p.22, 연습문제 6, p.23; 7장 Cumulative exercises 3 a), p.119"
     checked: original
-    note: "출처는 직교행렬을 열이 정규직교인 행렬로 정의하고, 직교행렬의 행렬식이 1 이거나 −1 이며 O(n) 과 SO(n) 이 닫힌 행렬군임을 보인다. p.15 는 열이 단위벡터이므로 성분의 절댓값이 1 이하라는 것으로 유계임을 보인다. 이 항목은 노름의 값 √n 으로 적는다. 연습문제 6 은 각이 θ 인 회전의 행렬이 SO(2) 에 들고, SO(2) 의 원소가 모두 그 꼴이며, O(2) 의 원소는 두 꼴 가운데 하나임을 보이라고 한다. (4)가 이것을 포함한다. 출처 p.11 은 O(n) 에서 SO(n) 의 원소가 기하로는 회전이라고 적는다."
+    note: "출처는 직교행렬을 열이 정규직교인 행렬로 정의하고, 직교행렬의 행렬식이 1 이거나 −1 이며 O(n) 과 SO(n) 이 닫힌 행렬군임을 보인다. p.15 는 열이 단위벡터이므로 성분의 절댓값이 1 이하라는 것으로 유계임을 보인다. 이 항목은 노름의 값 √n 으로 적는다. 연습문제 2 는 AᵗʳA = I 가 내적을 보존하는 것과 같음을 보이라고 한다. 연습문제 6 은 각이 θ 인 회전의 행렬이 SO(2) 에 들고, SO(2) 의 원소가 모두 그 꼴이며, O(2) 의 원소는 두 꼴 가운데 하나임을 보이라고 한다. (4)가 이것을 포함한다. 출처 p.11 은 O(n) 에서 SO(n) 의 원소가 기하로는 회전이라고 적는다. 7장의 문제 3 a)는 행렬식이 −1 인 O(2) 의 원소가 고윳값 1, −1 에 대한 서로 직교하는 실고유벡터를 가짐을 보이라고 한다. (4)의 (ii)의 행렬에 관한 것이다."
   - ref: gorodnik-lie-groups
-    loc: "1.1절 Lie groups and one-parameter groups, Definition 1.1 뒤의 예, p.3"
+    loc: "1.1절 Lie groups and one-parameter groups, Definition 1.1 뒤의 예, p.3; 1.3절 Lie-group homomorphisms, p.11"
     checked: original
-    note: "출처는 직교군 O_d(ℝ) 를 행렬 리 군의 예로 든다."
+    note: "출처는 직교군 O_d(ℝ) 를 행렬 리 군의 예로 든다. p.11 은 O₂(ℝ) 를 각이 θ 인 회전의 행렬과 그 −1 배 전체로 적는다. −1 배도 회전의 행렬이므로 그 집합은 (4)의 SO(2) 이고, 행렬식이 −1 인 (4)의 (ii)의 원소는 들어 있지 않다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

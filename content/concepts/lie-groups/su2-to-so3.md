@@ -13,13 +13,13 @@ sources:
   - ref: krishnaswami-sachdev-quaternions
     loc: "3절 Quaternions and rotations, 식 (15), (16)과 그 뒤의 문단, pp.6–7"
     checked: original
-    note: "출처는 q = cos(θ/2) e + sin(θ/2) n̂ 을 식 (13)에 넣어 축이 n̂ 이고 각이 θ 인 회전을 얻는다. (1)과 같은 계산이다. 이어서 이 사상이 SO(3) 위로의 준동형이고 핵이 ±e 라고 적고, SU(2) 를 SO(3) 의 double cover 라 부른다. 전사라는 것은 모든 회전이 축과 각으로 적힌다는 오일러의 결과에서 나온다. (2), (3)에 있는 것이다. 이 항목은 위상수학의 뜻의 피복이라는 말을 진술에 쓰지 않는다."
+    note: "출처는 q = cos(θ/2) e + sin(θ/2) n̂ 을 식 (13)에 넣어 축이 n̂ 이고 각이 θ 인 회전을 얻는다. (1)과 같은 계산이다. p.6 은 스칼라부가 cos(θ/2) 이고 축이 벡터부 방향의 단위벡터라고 적는다. (5)에 있는 것이다. 이어서 이 사상이 SO(3) 위로의 준동형이고 핵이 ±e 라고 적고, SU(2) 를 SO(3) 의 double cover 라 부른다. 전사라는 것은 모든 회전이 축과 각으로 적힌다는 오일러의 결과에서 나온다. (2), (3)에 있는 것이다. 이 항목은 위상수학의 뜻의 피복이라는 말을 진술에 쓰지 않는다."
   - ref: hall-groups-and-representations
-    loc: "2장 6.1절 Example: SU(2) and SO(3), p.20; 5장, Lemma 5.32, p.90; 5장 10절 Exercises, 연습문제 17, p.99"
+    loc: "2장 6.1절 Example: SU(2) and SO(3), p.20; 3장 10절 Exercises, 연습문제 10 의 Note, p.51; 5장, Lemma 5.32, p.90; 5장 10절 Exercises, 연습문제 17, p.99"
     checked: original
-    note: "Lemma 5.32 는 SU(2) 에서 SO(3) 위로의 리 군 준동형으로서 핵이 {I, −I} 인 것이 있다는 진술이고, 증명은 연습문제 17 로 남긴다. 2장 6.1절도 둘씩 겹치는 전사라는 것을 다른 책에 맡긴다. (2), (3)에 있는 것이다."
+    note: "Lemma 5.32 는 SU(2) 에서 SO(3) 위로의 리 군 준동형으로서 핵이 {I, −I} 인 것이 있다는 진술이고, 증명은 연습문제 17 로 남긴다. 연습문제 17 은 SU(2) 의 su(2) 위의 켤레 작용 Ad 의 상이 SO(3) 이고 핵이 {I, −I} 임을 보이라고 한다. 3장 연습문제 10 의 Note 는 SO(3) 가 SU(2)/{I, −I} 와 동형이라고 적는다. (4)에 있는 것이다. 2장 6.1절도 둘씩 겹치는 전사라는 것을 다른 책에 맡긴다. (2), (3)에 있는 것이다."
   - ref: etingof-lie-groups
-    loc: "3.2절, Exercise 3.9 (ii), p.24"
+    loc: "3.2절 Coverings of Lie groups, Exercise 3.9 (ii), p.24"
     checked: original
     note: "출처는 이 준동형이 전사이고 핵이 ±1 임을 보이라고 한다. (2), (3)에 있는 것이다. 같은 문제가 이것이 보편 피복 사상임을 묻는데, 이 항목의 (6)은 그 증명에 쓸 수 있는 국소 단면을 식으로 적은 것이다."
 status: reviewed

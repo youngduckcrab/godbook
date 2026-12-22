@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 GL_d(ℝ) 의 닫힌 부분군을 (matrix) Lie group 이라 부른다. F = ℝ 일 때 이 항목의 정의와 같다."
   - ref: hall-groups-and-representations
-    loc: "2장 1절 Definition of a Matrix Lie Group, Definition 2.1, Definition 2.2 와 그 뒤의 설명, p.9; 2장 2.9 The groups R*, C*, S¹, R, and Rⁿ, p.13–14; 2장 3.2 Examples of non-compact groups, p.16; 1장 5절 연습문제 9, p.7"
+    loc: "2장 1절 Definition of a Matrix Lie Group, Definition 2.1, Definition 2.2 와 그 뒤의 설명, p.9; 2장 2.1 The general linear groups, p.10; 2장 2.9 The groups R*, C*, S¹, R, and Rⁿ, p.13–14; 2장 3.2 Examples of non-compact groups, p.16; 1장 5절 연습문제 1, 5, p.6, 연습문제 9, p.7"
     checked: original
-    note: "출처는 GL(n; ℂ) 의 부분군 H 가운데, H 의 행렬열이 수렴하면 그 극한이 H 에 들거나 가역이 아닌 것을 matrix Lie group 이라 하고, 이것이 GL(n; ℂ) 의 닫힌 부분군이라는 것과 같으며 모든 행렬의 공간에서 닫혀 있다는 것과는 다르다고 설명한다. 이 항목은 수열 대신 (1)의 (다)의 꼴을 쓴다. 출처는 실행렬의 군도 GL(n; ℂ) 의 부분군으로 보며, 이 항목에서 그 관계는 (6)이다. 예시의 양수인 1 × 1 행렬의 군은 출처 p.14 에서 실수의 덧셈군과 동형인 군으로 나온다. 가역행렬의 군이 행렬 전체의 공간에서 닫혀 있지 않다는 것은 출처 p.16 이 가역행렬의 극한이 가역이 아닐 수 있다는 말로 적는다. 1장 연습문제 9 는 군의 중심이 부분군임을 보이라고 한다."
+    note: "출처는 GL(n; ℂ) 의 부분군 H 가운데, H 의 행렬열이 수렴하면 그 극한이 H 에 들거나 가역이 아닌 것을 matrix Lie group 이라 하고, 이것이 GL(n; ℂ) 의 닫힌 부분군이라는 것과 같으며 모든 행렬의 공간에서 닫혀 있다는 것과는 다르다고 설명한다. 이 항목은 수열 대신 (1)의 (다)의 꼴을 쓴다. 출처는 실행렬의 군도 GL(n; ℂ) 의 부분군으로 보며, 이 항목에서 그 관계는 (6)이다. p.10 은 GL(n; ℂ) 와 GL(n; ℝ) 가 이 정의를 만족함을 보인다. 예시의 양수인 1 × 1 행렬의 군은 출처 p.14 에서 실수의 덧셈군과 동형인 군으로 나오고, 1장 연습문제 5 는 양의 실수 전체가 ℝ* 의 부분군이고 ℝ 과 동형임을 보이라고 한다. 가역행렬의 군이 행렬 전체의 공간에서 닫혀 있지 않다는 것은 출처 p.16 이 가역행렬의 극한이 가역이 아닐 수 있다는 말로 적는다. 1장 연습문제 1 과 9 는 모두 군의 중심이 부분군임을 보이라고 한다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

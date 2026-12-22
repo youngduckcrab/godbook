@@ -11,7 +11,7 @@ proof: full
 requires: [closed-matrix-group, matrix-space-metric, connected-space, connected-component, path-component, subgroup-generated-by-a-subset, homeomorphism, topological-space, clopen-sets-and-components]
 sources:
   - ref: hall-groups-and-representations
-    loc: "3장 7절, Corollary 3.26과 그 증명, p.45–46"
+    loc: "3장 7절 The Exponential Mapping, Corollary 3.26과 그 증명, p.45–46"
     checked: original
     note: "출처는 연결인 matrix Lie group 의 원소가 지수의 유한 곱임을 보이면서, 그런 곱 전체의 집합이 단위행렬의 근방을 품고 열려 있고 닫혀 있다는 논법을 쓴다. 이 항목은 그 논법을 지수와 상관없이 부분군에 대해 진술한다. 닫혀 있다는 것을 출처는 수렴하는 행렬열로, 이 항목은 여집합의 원소에 근방을 곱해 보인다."
   - ref: gorodnik-lie-groups
