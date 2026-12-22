@@ -5,10 +5,9 @@ summary: x 이하인 소수의 개수와 x/ln x 의 비가 1 로 수렴한다는
 level: undergrad
 order: 30
 track: 대수
-requires: [language-of-math, analysis-intro, linear-algebra, number-theory-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, improper-integrals, combinatorics-and-graphs, number-theory-3, complex-analysis-2, analytic-number-theory-intro, representation-theory-of-finite-groups, dirichlet-theorem]
-status: in-progress
-planned_units:
-  - 소수 정리와 따름
+requires: [language-of-math, analysis-intro, linear-algebra, number-theory-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, improper-integrals, combinatorics-and-graphs, number-theory-2, number-theory-3, complex-analysis-2, analytic-number-theory-intro, representation-theory-of-finite-groups, dirichlet-theorem]
+status: complete
+planned_units: []
 ---
 
 $100$ 이하인 소수는 $25$개, $1000$ 이하인 소수는 $168$개, $10^6$ 이하인 소수는 $78498$개입니다. 소수는 뒤로 갈수록 드물어지는데, 얼마나 드물어지는지를 한 줄로 말하는 것이 소수 정리입니다. $x$ 이하인 소수의 개수를 $x/\ln x$로 나눈 비는 $x$가 커질 때 $1$로 수렴합니다. 해석적 정수론 입문 강의는 이 비가 두 양의 상수 사이에 있다는 것과, 극한이 있다면 $1$이라는 것까지 증명했습니다. 이 강의가 증명하는 것은 극한이 있다는 것입니다.
