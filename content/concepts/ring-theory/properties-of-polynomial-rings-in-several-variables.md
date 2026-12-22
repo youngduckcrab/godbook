@@ -10,17 +10,17 @@ summary: 계수환이 정역, 유일 인수분해 정역, 뇌터 환이면 부�
 requires: [set, function, injective-surjective-bijective, mathematical-induction, exponent-vectors, ring, ring-examples, integral-domain, field, ring-homomorphism, ideal, finite-products-in-a-commutative-ring, polynomial-ring, divisibility-in-integral-domains, factorization-into-irreducibles, unique-factorization-domain, polynomial-ring-over-ufd-is-ufd, principal-ideal-domain, ideal-generated-by-finitely-many-elements, noetherian-ring, quotient-of-noetherian-ring, hilbert-basis-theorem, polynomial-ring-in-several-variables, substitution-in-several-variables, separating-one-indeterminate]
 sources:
   - ref: grinberg-algebra-of-rings-and-fields
-    loc: "6.2.3 Leading coefficients, monomials and terms, Corollary 6.2.11 과 그 뒤의 문장 (p.489); 2.15.2 Irreducible factorizations and UFDs, 정의 뒤의 예 (p.181); 6.1.4 More examples? (p.482)"
+    loc: "6.2.3 Leading coefficients, monomials and terms, Corollary 6.2.11 과 그 뒤의 문장 (p.489); 2.15.2 Irreducible factorizations and UFDs, 정의 뒤의 예 (p.181); 6.1.4 More examples? (p.482), Warning 6.1.10 (p.483); 2.8.4 Other examples of ideals (p.78); 4.3.6 F[x] is a Euclidean domain, Warning 4.3.25 (p.360)"
     checked: original
-    note: "출처는 여러 변수의 다항식환이 정역이라는 것을 단항식의 전순서로 얻고(Corollary 6.2.11), 부정원의 개수에 대한 귀납으로도 된다고 적는다. 이 항목의 (1)은 그 귀납의 길이다. 체 위의 부정원 둘의 다항식환이 주 아이디얼 정역이 아니라는 것은 6.1.4 에, Z[x] 와 Q[x, y] 가 유일 인수분해 정역이지만 주 아이디얼 정역이 아니라는 것은 2.15.2 의 예에 있다."
+    note: "출처는 여러 변수의 다항식환이 정역이라는 것을 단항식의 전순서로 얻고(Corollary 6.2.11), 부정원의 개수에 대한 귀납으로도 된다고 적는다. 이 항목의 (1)은 그 귀납의 길이다. 체 위의 부정원 둘의 다항식환이 주 아이디얼 정역이 아니라는 것은 6.1.4 에, Z[x] 와 Q[x, y] 가 유일 인수분해 정역이지만 주 아이디얼 정역이 아니라는 것은 2.15.2 의 예에 있다. p.78 과 Warning 4.3.25 는 Q[x, y] 에서 상수항이 0 인 다항식 전체의 아이디얼이 주 아이디얼이 아니라고 적는다. (4)에서 n = 2 인 경우이고, 반례 '생성원 하나로 적을 수 없는 아이디얼'도 이런 아이디얼이다. p.78 은 Z[x] 에서 상수항이 짝수인 다항식 전체도 주 아이디얼이 아니라고 적는다. 첫째 확인 질문의 답에 나오는 아이디얼이다. Warning 6.1.10 은 체 위의 부정원 둘의 다항식환에서 차수 d 인 단항식 전부가 생성하는 아이디얼이 d 개 이하의 원소로 생성되지 않는다고 적는다."
   - ref: macdonald-modern-algebra
-    loc: "main.ptx:12498, 12852–12854"
+    loc: "Domains 장, Principal Ideal Domains (PIDs) 절: Examples of Principal Ideals(ex-principal-ideals), source/main.ptx:12497–12500; Principal Ideal Domains 소절의 연습문제 'Polynomial Rings PID iff Field'(exe-fx-is-a-pid), 12518–12522; Unique Factorization Domains (UFDs) 절: Examples of UFDs(ex-ufd-exs), 12850–12854; 연습문제 ex-zx-not-a-pid, 12859–12865; 'Polynomial Rings over UFDs are UFDs'(thm-polynomials-over-ufd-ufd), 12875–12881"
     checked: original
-    note: "출처는 체 F 위의 F[x₁, …, x_n] 의 모든 아이디얼이 유한생성이라는 것을 힐베르트 기저 정리의 결과로 증명 없이 적고(12498), R 이 유일 인수분해 정역이면 R[x] 도 그렇다는 것에서 F[x₁, …, x_n] 이 유일 인수분해 정역임이 따른다고 적으며 n > 1 이면 주 아이디얼 정역이 아니라고 덧붙인다(12852–12854)."
+    note: "출처는 체 F 위의 F[x₁, …, x_n] 의 모든 아이디얼이 유한생성이라는 것을 힐베르트 기저 정리의 결과로 증명 없이 적고(12497–12500), R 이 유일 인수분해 정역이면 R[x] 도 그렇다는 것에서 F[x₁, …, x_n] 이 유일 인수분해 정역임이 따른다고 적으며 n > 1 이면 주 아이디얼 정역이 아니라고 덧붙인다(12850–12854). exe-fx-is-a-pid 는 R[x] 가 주 아이디얼 정역인 것이 R 이 체일 때와 같다는 것이고, ex-zx-not-a-pid 는 Z[x] 에서 2 와 x 가 생성하는 아이디얼이 주 아이디얼이 아니라는 것이다. 첫째 확인 질문이 묻는 것과 같다."
   - ref: judson-abstract-algebra
-    loc: "17.3절 Irreducible Polynomials, Example 17.21 (p.218); 17.5 Exercises 6, 7, 12, 27 (p.221–222)"
+    loc: "17.3절 Irreducible Polynomials, Example 17.21 (p.218); 17.5 Exercises 6, 7, 12, 27 (p.221–222); 18.2절 Factorization in Integral Domains, Corollary 18.32 (p.234)"
     checked: original
-    note: "Example 17.21 은 F[x, y] 에서 x 와 y 로 생성한 아이디얼, 곧 상수항이 없는 다항식 전체가 주 아이디얼이 아니라는 것이다. 이 항목의 (4)는 같은 아이디얼을 정역 위의 부정원 n 개로 쓴다. 연습문제 12 와 27 은 체와 정역 위의 R[x₁, …, x_n] 이 정역이라는 것이고, 6 은 Z[x] 의 가역원을 묻는다. 7 은 Z₄[x] 에서 차수가 1 보다 큰 가역원을 찾으라는 것으로, 반례 '정역이 아닌 계수환의 상수가 아닌 가역원'과 같은 환에서 같은 현상을 다룬다."
+    note: "Example 17.21 은 F[x, y] 에서 x 와 y 로 생성한 아이디얼, 곧 상수항이 없는 다항식 전체가 주 아이디얼이 아니라는 것이다. 이 항목의 (4)는 같은 아이디얼을 정역 위의 부정원 n 개로 쓴다. 연습문제 12 와 27 은 체와 정역 위의 R[x₁, …, x_n] 이 정역이라는 것이고, 6 은 Z[x] 의 가역원을 묻는다. 7 은 Z₄[x] 에서 차수가 1 보다 큰 가역원을 찾으라는 것으로, 반례 '정역이 아닌 계수환의 상수가 아닌 가역원'과 같은 환에서 같은 현상을 다룬다. Corollary 18.32 는 D 가 유일 인수분해 정역이면 D[x₁, …, x_n] 도 그렇다는 것이다."
 proof: full
 status: reviewed
 added: 2026-12-22

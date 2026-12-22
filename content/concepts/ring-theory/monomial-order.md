@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "출처는 'term order' 를 단항식 전체의 집합 T 위의 전순서로 정하면서 두 조건을 둔다: 같은 단항식을 곱해도 순서가 바뀌지 않는다는 것과, m₁ 이 m₂ 를 나누면 m₁ 이 m₂ 이하라는 것. 뒤의 조건은 지수로 옮기면 α ≤ β 이면 α ⪯ β 라는 이 항목의 (5)의 (가2)이고, 이 항목의 (가)와는 (5)에 의해 같은 말이다. Remark 1.2 는 뒤의 조건을 모든 변수 x_i 에서 1 <_τ x_i 라는 조건으로 바꿀 수 있다고 증명 없이 적는다. 그것이 (5)의 (가3)이다. 이 항목은 단항식 대신 지수 벡터 위에서 정의한다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "Definition 2.13 (p.27)"
+    loc: "2.4.2 Gröbner basis, Definition 2.13 (p.27)"
     checked: original
     note: "출처는 'monomial order' 를 계수가 1 인 단항식의 집합 위의 전순서로서 곱을 지키고(u ≺ v 이면 uw ≺ vw), 상수가 아닌 모든 단항식이 1 보다 큰 것으로 정한다. 엄격한 부분으로 적은 것이고, 이 항목의 (1)에 의해 이 항목의 정의와 같은 말이다."
   - ref: guo-et-al-groebner-lean

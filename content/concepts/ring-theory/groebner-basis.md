@@ -10,21 +10,21 @@ summary: 아이디얼 I 의 영이 아닌 원소의 유한 열 가운데, I 의 
 requires: [set, subset, finite-set, field, ideal, ideal-generated-by-finitely-many-elements, polynomial-ring, degree-of-a-polynomial, exponent-vectors, polynomial-ring-in-several-variables, substitution-in-several-variables, dickson-lemma, upward-closed-sets-of-exponents, monomial-order, standard-monomial-orders, leading-exponent, multivariate-division, normal-form-modulo-an-ideal]
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4 Elementary computational algebraic geometry methods, Gröbner basis, Definition 2.15 (p.28); Multivariate polynomial division, Proposition 2.16 (pp.29–30)"
+    loc: "2.4.2 Gröbner basis, One-variable case, Example 2.12 (p.26)와 p.28–29 의 이어지는 설명; Gröbner basis, Definition 2.15 (p.28); Multivariate polynomial division, Proposition 2.16 (pp.29–30); Buchberger's Algorithm, 비고 2 (p.33)"
     checked: original
-    note: "출처는 I 를 생성하고 I 의 원소마다 선두항이 그 선두항을 나누는 원소가 있는 집합을 그뢰브너 기저라 한다. 이 항목은 생성한다는 조건을 정의에 넣지 않고 (1)에서 증명한다. Proposition 2.16 은 나머지가 열의 순서에 따라 변하지 않는다는 것과, 아이디얼에 속하는 다항식의 나머지가 0 이라는 것이고, (3)에 있다."
+    note: "출처는 I 를 생성하고 I 의 원소마다 선두항이 그 선두항을 나누는 원소가 있는 집합을 그뢰브너 기저라 한다. 이 항목은 생성한다는 조건을 정의에 넣지 않고 (1)에서 증명한다. Proposition 2.16 은 나머지가 열의 순서에 따라 변하지 않는다는 것과, 아이디얼에 속하는 다항식의 나머지가 0 이라는 것이고, (3)에 있다. Example 2.12 는 한 변수에서 x³ − x² + 3x − 3 과 x² − 3x + 2 가 생성하는 아이디얼을 다루며, 이 둘은 그뢰브너 기저가 아니고 최대공약수 x − 1 하나로 이루어진 집합은 그뢰브너 기저라고 적는다(p.29). 앞의 것은 반례 '생성하지만 그뢰브너 기저가 아닌 열'과 같은 발상이고, 뒤의 것은 n = 1 인 경우를 묻는 확인 질문과 이어진다. 비고 2 는 그뢰브너 기저의 꼴이 단항식 순서에 크게 달라진다고 적는다."
   - ref: bigatti-et-al-solving-polynomial-systems
     loc: "1.1 Term Ordering and Gröbner Bases, Example 1.11, Definition 1.12, Lemma 1.13 (p.8); 1.2 Polynomial Division and Polynomial Reduction, Theorem 1.15 뒤의 문단 (p.10); 1.3 Buchberger's Algorithm, Proposition 1.20 (p.13)"
     checked: original
     note: "출처는 I 의 유한 부분집합 G 의 선두 단항식들이 생성하는 아이디얼이 LT(I) 와 같을 때 G 를 그뢰브너 기저라 한다. (2)의 (ii)가 이것을 지수의 말로 적은 것이다. Lemma 1.13 은 (1)이고, 선두항을 하나씩 지우며 끝남을 무한 내림 열로 보인다. Proposition 1.20 은 나눗셈의 나머지가 늘 0 이라는 것, 나머지가 0 인 나눗셈이 있다는 것과의 동치이고 (2)의 (iii)에 가깝다. Example 1.11 은 x² + y², xy 가 생성하는 아이디얼에 y³ 이 속한다는 예로, 반례 '생성하지만 그뢰브너 기저가 아닌 열'과 같은 발상이다."
   - ref: grinberg-algebra-of-rings-and-fields
-    loc: "6.3.2 The case of arbitrary ideals, Definition 6.3.5 (e)와 그 뒤의 문단 (p.498), Definition 6.3.11 (p.502), Theorem 6.3.13 (pp.502–503); 6.3.3 Monomial orders, Example 6.3.17 (p.505)"
+    loc: "6.3.2 The case of arbitrary ideals, Definition 6.3.5 (e)와 그 뒤의 문단 (p.498), Example 6.3.9 (p.500), Definition 6.3.11 (p.502), Theorem 6.3.13 (pp.502–503); 6.3.3 Monomial orders, Example 6.3.17 (p.505)"
     checked: original
-    note: "출처는 모든 다항식의 나머지가 하나뿐인 열을 그뢰브너 기저라 하고, 그것이 I 를 생성하면 I 의 그뢰브너 기저라 한다. 여기서 나머지는 번호의 차례를 정하지 않고 아무 차례로나 줄여서 얻는 것이다. 열에 같은 다항식이 두 번 나와도 된다고 적는다. Theorem 6.3.13 은 체 위에서 모든 아이디얼에 그뢰브너 기저가 있다는 진술이고, 증명은 다른 책을 가리킨다. Example 6.3.17 은 차수 사전식 순서의 그뢰브너 기저가 사전식 순서에서는 그뢰브너 기저가 아닌 예이다. 반례 '다른 순서에서 본 그뢰브너 기저'가 같은 발상이다."
+    note: "출처는 모든 다항식의 나머지가 하나뿐인 열을 그뢰브너 기저라 하고, 그것이 I 를 생성하면 I 의 그뢰브너 기저라 한다. 여기서 나머지는 번호의 차례를 정하지 않고 아무 차례로나 줄여서 얻는 것이다. 열에 같은 다항식이 두 번 나와도 된다고 적는다. Theorem 6.3.13 은 체 위에서 모든 아이디얼에 그뢰브너 기저가 있다는 진술이고, 증명은 다른 책을 가리킨다. Example 6.3.17 은 차수 사전식 순서의 그뢰브너 기저가 사전식 순서에서는 그뢰브너 기저가 아닌 예이다. 반례 '다른 순서에서 본 그뢰브너 기저'가 같은 발상이다. Example 6.3.9 는 xy + 1, y + 1 이 그뢰브너 기저가 아니라는 것을 S-다항식으로 확인한다. 반례 '생성하지만 그뢰브너 기저가 아닌 열'과 같은 종류의 예이다."
   - ref: guo-et-al-groebner-lean
     loc: "3.3 Gröbner Basis, Definition 7, Theorem 2, Theorem 3 (p.7), Propositions 4–6, Theorem 7 (p.8)"
     checked: original
-    note: "출처의 그뢰브너 기저는 유한하지 않아도 되는 부분집합이고, Theorem 2 가 변수가 유한 개일 때 유한한 것이 있다고 진술한다. Theorem 3 은 나머지가 0 인 것과 I 에 속하는 것이 같다는 것, Proposition 4 는 I 를 생성한다는 것, Proposition 6 은 I 의 모든 원소의 나머지가 0 이라는 것과의 동치, Theorem 7 은 나머지의 유일성이다."
+    note: "출처의 그뢰브너 기저는 유한하지 않아도 되는 부분집합이고, Theorem 2 가 변수가 유한 개일 때 유한한 것이 있다고 진술한다. Theorem 3 은 나머지가 0 인 것과 I 에 속하는 것이 같다는 것, Proposition 4 는 I 를 생성한다는 것, Proposition 5 는 I 를 생성하면서 I 의 영이 아닌 원소마다 그 선두 단항식을 나누는 선두 단항식을 갖는 원소가 있다는 것과의 동치, Proposition 6 은 I 의 모든 원소의 나머지가 0 이라는 것과의 동치, Theorem 7 은 나머지의 유일성이다."
   - ref: li-groebner-solvable-polynomial-algebras
     loc: "1.3 The Noetherianess, Theorem 1.3.2 (p.16)"
     checked: original

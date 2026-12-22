@@ -22,7 +22,7 @@ sources:
     checked: original
     note: "출처의 LT(f) 는 받침에서 가장 큰 항, LM(f) 는 가장 큰 지수 벡터의 단항식이다. 출처는 다항식 0 에도 선두항과 선두 단항식을 정하여 0 으로 둔다. 이 항목은 영다항식에 선두 지수와 선두계수를 정의하지 않는다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "Example 2.14 와 그 뒤의 문단 (p.28)"
+    loc: "2.4.2 Gröbner basis, Example 2.14 와 그 뒤의 문단 (p.28)"
     checked: original
     note: "출처는 선두항을 순서로 가장 높은 단항식에 계수를 붙인 것으로 정한다. Example 2.14 는 lex 에서 x 가 y² 보다 크고 그래서 전체 차수가 지켜지지 않는다고 적는다. 반례 '사전식 순서에서 본 전체 차수'가 같은 두 단항식을 비교한다."
   - ref: mathlib4-multivariate-polynomials

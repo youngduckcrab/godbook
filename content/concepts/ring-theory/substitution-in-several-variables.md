@@ -10,13 +10,13 @@ summary: 부정원 n 개의 다항식에 길이 n 인 열을 대입한 값을 �
 requires: [set, subset, function, function-composition, injective-surjective-bijective, inverse-function, finite-set, subset-of-finite-set, image-of-finite-set, exponent-vectors, ring, ring-homomorphism, ring-examples, integers-modulo-n, subring, finite-products-in-a-commutative-ring, sum-over-a-finite-set-in-an-abelian-group, polynomial-ring, evaluation-homomorphism, polynomial-ring-in-several-variables]
 sources:
   - ref: grinberg-algebra-of-rings-and-fields
-    loc: "4.2.5 Evaluation, aka substitution for multivariate polynomials, Definition 4.2.10 (p.327), Theorem 4.2.11 과 그 증명 (p.327–329), Exercise 4.2.1 (p.329)"
+    loc: "4.2.5 Evaluation, aka substitution for multivariate polynomials, Definition 4.2.10 (p.327), Theorem 4.2.11 과 그 증명 (p.327–329), Exercise 4.2.1 (p.329); 4.2.10 Polynomials commute with algebra morphisms, Proposition 4.2.19 (pp.334–335); 4.2.11 Associativity of substitution, Theorem 4.2.21, Exercise 4.2.3 (p.336); 4.3.3 Roots, Exercise 4.3.10, 4.3.11 (p.351)"
     checked: original
-    note: "출처는 R-대수 A 의 서로 교환되는 원소 a₁, …, a_n 을 대입한 p(a₁, …, a_n) 을 정하고, 대입이 R-대수 준동형임을 보인다. 증명은 곱을 지키는 것을 단항식에서만 확인하는 길(Lemma 4.2.9)이다. 이 항목은 가환환 S 와 환 준동형 φ : R → S 로 진술하고, 곱은 유한 합의 곱을 곱집합 위의 합으로 바꾸어 직접 계산한다. p(x₁, …, x_n) = p 라는 것은 출처의 Definition 4.2.10 뒤의 문단에 있다. 확인 질문의 두 부정원을 맞바꾸는 대입은 Exercise 4.2.1 의 f(y, x) 와 같은 것이고, 그 연습문제는 f(x, y) − f(y, x) 가 x − y 로 나누어떨어진다는 것을 묻는다."
+    note: "출처는 R-대수 A 의 서로 교환되는 원소 a₁, …, a_n 을 대입한 p(a₁, …, a_n) 을 정하고, 대입이 R-대수 준동형임을 보인다. 증명은 곱을 지키는 것을 단항식에서만 확인하는 길(Lemma 4.2.9)이다. 이 항목은 가환환 S 와 환 준동형 φ : R → S 로 진술하고, 곱은 유한 합의 곱을 곱집합 위의 합으로 바꾸어 직접 계산한다. p(x₁, …, x_n) = p 라는 것은 출처의 Definition 4.2.10 뒤의 문단에 있다. 확인 질문의 두 부정원을 맞바꾸는 대입은 Exercise 4.2.1 의 f(y, x) 와 같은 것이고, 그 연습문제는 f(x, y) − f(y, x) 가 x − y 로 나누어떨어진다는 것을 묻는다. Proposition 4.2.19 는 대입한 뒤에 R-대수 준동형을 적용한 것이 원소들의 상을 대입한 것과 같다는 것이고, (5)에서 계수환을 바꾸지 않는 경우이다. Theorem 4.2.21 은 다항식에 다항식들을 대입한 뒤 다시 값을 대입하는 것이 차례로 대입하는 것과 같다는 것이고 증명은 Exercise 4.2.3 으로 남긴다. (8)의 (ii)와 (iii)이 이것이다. Exercise 4.3.10 은 부정원이 하나일 때 계수마다 환 준동형을 적용하는 함수가 환 준동형이라는 것((3)), Exercise 4.3.11 은 계수를 R-대수 A 로 옮긴 다항식에 A 의 원소를 대입해도 값이 같다는 것((4))이다."
   - ref: mathlib4-multivariate-polynomials
     loc: "Mathlib/Algebra/MvPolynomial/Eval.lean, eval₂Hom (Eval.lean:157), comp_eval₂Hom (Eval.lean:188), map (Eval.lean:329), eval₂_eq_eval_map (Eval.lean:351), map_injective_iff (Eval.lean:402), map_surjective_iff (Eval.lean:416), support_map_subset (Eval.lean:464)"
     checked: original
-    note: "계수를 준동형으로 옮기고 부정원에 값을 넣는 준동형(eval₂Hom), 그 뒤에 준동형을 합성한 것(comp_eval₂Hom), 계수 사상(map)과 그 단사·전사, 옮긴 다항식의 받침에 관한 형식화된 진술이다. 이 항목의 (3), (5), (6)과 같은 내용이다."
+    note: "계수를 준동형으로 옮기고 부정원에 값을 넣는 준동형(eval₂Hom), 그 뒤에 준동형을 합성한 것(comp_eval₂Hom), 계수 사상(map)과 그 단사·전사, 옮긴 다항식의 받침에 관한 형식화된 진술이다. map 에 관한 것은 이 항목의 (3), eval₂Hom 과 eval₂_eq_eval_map 은 (4), comp_eval₂Hom 은 (5)에 해당한다."
 proof: full
 status: reviewed
 added: 2026-12-22

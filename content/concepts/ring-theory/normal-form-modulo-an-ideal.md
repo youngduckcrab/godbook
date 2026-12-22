@@ -11,9 +11,9 @@ requires: [set, subset, well-ordered-set, transfinite-induction, field, ideal, e
 proof: full
 sources:
   - ref: bigatti-et-al-solving-polynomial-systems
-    loc: "1.1 Term Ordering and Gröbner Bases, Definition 1.8 (p.8); 1.2 Polynomial Division and Polynomial Reduction, Theorem 1.15 과 그 뒤의 문단 (p.10)"
+    loc: "1.1 Term Ordering and Gröbner Bases, Definition 1.8, Remark 1.10, Example 1.11 (p.8); 1.2 Polynomial Division and Polynomial Reduction, Theorem 1.15 과 그 뒤의 문단 (p.10)"
     checked: original
-    note: "(2)는 Theorem 1.15 이다. 출처는 f = g + r, g ∈ I 이고 r = 0 이거나 r 의 받침이 LT(I) 와 만나지 않는 g, r 이 하나뿐이라고 진술한다. 존재는 그뢰브너 기저로 나누어 보이고, 유일성은 (2)의 증명과 같다. 이 항목은 존재를 그뢰브너 기저 없이 선두 지수에 대한 초한 귀납으로 보인다. 출처의 LT(I) 는 선두 단항식들이 생성하는 아이디얼이고 Lead(I) 는 지수 벡터의 집합이다. 출처는 나머지를 NF(f, I) 로 쓴다."
+    note: "(2)는 Theorem 1.15 이다. 출처는 f = g + r, g ∈ I 이고 r = 0 이거나 r 의 받침이 LT(I) 와 만나지 않는 g, r 이 하나뿐이라고 진술한다. 존재는 그뢰브너 기저로 나누어 보이고, 유일성은 (2)의 증명과 같다. 이 항목은 존재를 그뢰브너 기저 없이 선두 지수에 대한 초한 귀납으로 보인다. 출처의 LT(I) 는 선두 단항식들이 생성하는 아이디얼이고 Lead(I) 는 지수 벡터의 집합이다. 출처는 나머지를 NF(f, I) 로 쓴다. Remark 1.10 은 생성원의 선두 단항식이 생성하는 아이디얼이 일반적으로 LT(I) 보다 작다고 적고, Example 1.11 이 x² + y² 와 xy 로 그 예를 든다. 반례 '생성원의 선두 지수만으로 정한 집합'과 같은 발상이다."
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "6.3.1 The case of principal ideals, Exercise 6.3.1 (p.493)"
     checked: original

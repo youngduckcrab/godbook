@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 변수가 유한 개인 체 위의 다항식환에서 유한한 그뢰브너 기저가 있다고 진술하고, 그 까닭을 다항식환이 뇌터 환이라는 것에서 찾는다. 이 항목은 거꾸로 딕슨 보조정리에서 그뢰브너 기저를, 그뢰브너 기저에서 유한생성을 얻는다."
   - ref: grinberg-algebra-of-rings-and-fields
-    loc: "6.3.2 The case of arbitrary ideals, Definition 6.3.11, Theorem 6.3.13 (pp.502–503)"
+    loc: "6.1.4 More examples?, Theorem 6.1.9 (Hilbert's basis theorem), Warning 6.1.10 (p.483), Exercise 6.1.1 (p.484); 6.3.2 The case of arbitrary ideals, Definition 6.3.11, Theorem 6.3.13 (pp.502–503)"
     checked: original
-    note: "출처에서 I 의 그뢰브너 기저는 I 를 생성하는 유한 열이므로, 체 위에서 그뢰브너 기저가 있다는 Theorem 6.3.13 에는 I 가 유한생성이라는 것이 들어 있다."
+    note: "Theorem 6.1.9 는 체 위의 부정원 n 개의 다항식환에서 모든 아이디얼이 유한생성이라는 진술, 곧 (1)의 첫 문장이고, 증명은 다른 책들을 가리킨다. Warning 6.1.10 은 부정원이 둘이면 필요한 생성원의 개수가 얼마든지 커질 수 있다고 적고, Exercise 6.1.1 은 부정원이 무한히 많은 정수 계수 다항식환에서 상수항이 0 인 다항식 전체가 유한생성이 아니라는 것을 묻는다. 출처에서 I 의 그뢰브너 기저는 I 를 생성하는 유한 열이므로, 체 위에서 그뢰브너 기저가 있다는 Theorem 6.3.13 에는 I 가 유한생성이라는 것이 들어 있다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

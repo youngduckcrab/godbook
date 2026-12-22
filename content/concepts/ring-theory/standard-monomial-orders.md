@@ -19,7 +19,7 @@ sources:
     checked: original
     note: "출처는 차수 사전식 순서와 사전식 순서를 이 항목과 같게 정의한다. Proposition 6.2.7 은 차수 사전식 순서에 대하여 전순서일 것 (a), 곱을 지킬 것 (b), 1 이 가장 작을 것 (c), 주어진 단항식보다 작은 단항식이 유한 개일 것 (d)를 진술하고, 이 네 가지의 증명은 독자에게 맡긴다('LTTR'). p.505 는 (d)가 변수가 둘 이상인 사전식 순서에서 깨진다고 적고, x₁ 이 x₂ 의 모든 거듭제곱보다 크다는 것을 까닭으로 든다. (5)의 (ii)의 증명이 드는 원소가 이것이다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "Definition 2.13 뒤의 목록 (p.27), Example 2.14 (p.28)"
+    loc: "2.4.2 Gröbner basis, Definition 2.13 뒤의 목록 (p.27), Example 2.14 (p.28)"
     checked: original
     note: "출처는 lex, grlex, grevlex 와 변수를 여러 묶음으로 나누어 묶음마다 차례로 비교하는 'block order' 를 말로 정한다. 이름 grlex, grevlex 는 이 항목의 차수 사전식, 차수 역사전식이다. Example 2.14 는 세 변수의 차수 2 이하의 단항식을 네 순서로 늘어놓고, grlex 와 grevlex 의 차이로 xz 와 y² 의 비교를 든다. (6)의 (iii)의 증명이 비교하는 두 지수 벡터를 n = 3 에서 보면 같은 두 단항식이다."
   - ref: guo-et-al-groebner-lean
@@ -29,7 +29,7 @@ sources:
   - ref: li-groebner-solvable-polynomial-algebras
     loc: "1.1절, Definition 1.1.1 뒤의 문단과 1.1.2. Definition (pp.3–4)"
     checked: original
-    note: "출처는 자연수의 쌍 (m₁, …, m_n) 으로 단항식의 무게 붙은 차수 m₁α₁ + ⋯ + m_nα_n 을 정하고, 모든 m_i 가 양수일 때 작은 단항식의 무게 붙은 차수가 큰 단항식의 것 이하인 단항식 순서를 'graded monomial ordering' 이라 한다. (3)의 순서는 무게의 성분이 모두 양수이면 이 뜻의 예이다."
+    note: "출처는 자연수의 n중쌍 (m₁, …, m_n) 으로 단항식의 무게 붙은 차수 m₁α₁ + ⋯ + m_nα_n 을 정하고, 모든 m_i 가 양수일 때 작은 단항식의 무게 붙은 차수가 큰 단항식의 것 이하인 단항식 순서를 'graded monomial ordering' 이라 한다. (3)의 순서는 무게의 성분이 모두 양수이면 이 뜻의 예이다."
   - ref: mathlib4-multivariate-polynomials
     loc: "Mathlib/Data/Finsupp/MonomialOrder.lean:188–215 (MonomialOrder.lex 와 예); Mathlib/Data/Finsupp/MonomialOrder/DegLex.lean:102–145 (DegLex.lt_def, lt_iff, le_iff), 199–217 (degLex)"
     checked: original

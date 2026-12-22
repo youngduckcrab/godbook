@@ -11,13 +11,13 @@ requires: [set, subset, well-ordering-principle, well-ordered-set, transfinite-i
 proof: full
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4 Elementary computational algebraic geometry methods, Multivariate polynomial division, 식 (2.88)과 Algorithm 2 (p.29)"
+    loc: "2.4.2 Gröbner basis, Multivariate polynomial division, 식 (2.88)과 Algorithm 2 (p.29)"
     checked: original
     note: "출처는 나눗셈을 알고리즘으로 준다. 선두항을 나누는 다항식 가운데 번호가 가장 작은 것으로 빼고, 없으면 선두항을 나머지로 옮긴다. 이 항목의 조각 Δ₁, …, Δ_s, Δ₀ 는 그 선택을 지수 벡터의 집합으로 적은 것이다. 출처는 같은 쪽에서 나머지가 나누는 다항식의 순서에 따라 달라진다고 말한다."
   - ref: bigatti-et-al-solving-polynomial-systems
     loc: "1.2 Polynomial Division and Polynomial Reduction, Definition 1.14, Algorithm 1 (p.9), Algorithm 2 (p.10)"
     checked: original
-    note: "Definition 1.14 는 f = q₁g₁ + ⋯ + q_cg_c + r 이면서 q_i = 0 이거나 LT(q_ig_i) ≤ LT(f) 인 식을 나눗셈이라 하고, r 의 받침 전체에 조건을 걸면 'complete' 라 한다. 이어서 'It is important to notice that there is not a unique way to perform a division' 이라고 적는다. 이 항목의 (나)는 그보다 강한 조건이고, 그래서 몫과 나머지가 하나로 정해진다. Algorithm 1 은 번호가 가장 작은 다항식을 쓴다."
+    note: "Definition 1.14 는 f = q₁g₁ + ⋯ + q_cg_c + r 이면서 q_i = 0 이거나 LT(q_ig_i) ≤ LT(f) 이고, r = 0 이거나 LT(r) 이 LT(g₁), …, LT(g_c) 가 생성하는 아이디얼에 들지 않는 식을 나눗셈이라 하고, r 의 받침 전체에 조건을 걸면 'complete' 라 한다. 이어서 'It is important to notice that there is not a unique way to perform a division' 이라고 적는다. 이 항목의 (나)는 그보다 강한 조건이고, 그래서 몫과 나머지가 하나로 정해진다. Algorithm 1 은 번호가 가장 작은 다항식을 쓴다."
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "6.3.1 The case of principal ideals, Theorem 6.3.1 (p.490)과 증명의 힌트 (p.491); 6.3.2 The case of arbitrary ideals, Definition 6.3.5 (pp.496–498)"
     checked: original

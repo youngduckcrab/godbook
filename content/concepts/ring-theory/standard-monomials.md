@@ -11,17 +11,17 @@ requires: [set, subset, finite-set, adding-or-removing-an-element, number-of-ele
 proof: full
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4.3 Application of Gröbner basis, Ideal membership and fraction reduction, Proposition 2.22 (p.34)"
+    loc: "2.4.2 Gröbner basis, One-variable case, Example 2.12 (p.26); 2.4.3 Application of Gröbner basis, Ideal membership and fraction reduction, Proposition 2.22 (p.34); Solve polynomial equations with Gröbner basis, Theorem 2.23 뒤의 문단, Example 2.24 (p.35)"
     checked: original
-    note: "출처는 그뢰브너 기저의 어느 선두항으로도 나누어떨어지지 않는 단항식의 잉여류들이 R/I 의 F-선형 기저라고 진술하고 증명한다. (2)와 (5)를 합친 것이다. 출처의 증명은 그뢰브너 기저로 나눈 나머지를 쓰고, 이 항목은 표준꼴을 쓴다. 차원에 관한 (3)과 순서를 바꾸는 (4)는 기저의 길이가 하나로 정해진다는 것에서 나온다."
+    note: "출처는 그뢰브너 기저의 어느 선두항으로도 나누어떨어지지 않는 단항식의 잉여류들이 R/I 의 F-선형 기저라고 진술하고 증명한다. (2)와 (5)를 합친 것이다. 출처의 증명은 그뢰브너 기저로 나눈 나머지를 쓰고, 이 항목은 표준꼴을 쓴다. 차원에 관한 (3)과 순서를 바꾸는 (4)는 기저의 길이가 하나로 정해진다는 것에서 나온다. p.35 는 R/I 의 차원을 그뢰브너 기저의 선두항으로 나누어떨어지지 않는 단항식을 세어 얻는다고 적고, Example 2.24 는 선두항이 y², x² 인 경우에 기저 [1], [x], [y], [xy] 를 든다. Example 2.12 의 첫 부분은 x³ − x − 1 로 나눈 몫환의 기저 [1], [x], [x²] 로, (6)의 n = 1 인 경우이다."
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "6.3.1 The case of principal ideals, Corollary 6.3.2 (p.492)와 그 뒤의 예 (pp.492–493), Exercise 6.3.3 (a) (pp.493–494); 6.3.2 The case of arbitrary ideals, Corollary 6.3.12 (Macaulay's basis theorem) (p.502)"
     checked: original
     note: "Corollary 6.3.12 는 선두계수가 가역원인 그뢰브너 기저가 있을 때 가환환 위에서 P/I 의 원소가 줄여진 단항식의 일차결합으로 한 가지로 쓰인다는 진술이고, 증명은 독자에게 맡긴다('LTTR'). Corollary 6.3.2 는 주 아이디얼의 경우이고, 그 뒤의 예 가운데 b = xy 인 것이 예시 '유한차원이 아닌 몫환'과 같은 아이디얼이다. Exercise 6.3.3 (a)는 xy² 으로 나눈 몫환에서 같은 종류의 무한한 기저를 묻는다."
   - ref: bigatti-et-al-solving-polynomial-systems
-    loc: "1.2 Polynomial Division and Polynomial Reduction, Theorem 1.15 (p.10)"
+    loc: "1.2 Polynomial Division and Polynomial Reduction, Theorem 1.15 (p.10); 2 FGLM Algorithm 의 첫머리 (p.23); 2.2 The Property of the Staircase and the Border, Example 2.1 (p.24)"
     checked: original
-    note: "f = g + r 의 유일한 표현이 (2)의 근거인 표준꼴이다."
+    note: "f = g + r 의 유일한 표현이 (2)의 근거인 표준꼴이다. 2절의 첫머리는 R/I 가 유한차원인 경우에 그뢰브너 기저의 어느 선두 단항식으로도 나누어떨어지지 않는 단항식들이 k-벡터공간 R/I 의 기저라는 것을 매콜리의 정리로 인용하고, Example 2.1 은 차원이 8 인 예에서 그 단항식을 늘어놓는다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"

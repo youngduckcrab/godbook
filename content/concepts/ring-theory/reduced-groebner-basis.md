@@ -11,17 +11,17 @@ requires: [set, subset, injective-surjective-bijective, finite-set, number-of-el
 proof: full
 sources:
   - ref: bigatti-et-al-solving-polynomial-systems
-    loc: "1.1 Term Ordering and Gröbner Bases, Definition 1.12 (p.8)"
+    loc: "1.1 Term Ordering and Gröbner Bases, Definition 1.12 (p.8); 1.2 Polynomial Division and Polynomial Reduction, Definition 1.16 과 그 뒤의 문단 (pp.10–11)"
     checked: original
-    note: "출처의 'reduced' 는 세 조건이다. 선두 단항식들이 LT(I) 를 최소로 생성하고, 선두계수가 모두 1 이고, g_i 의 받침과 LT(I) 의 공통부분이 g_i 의 선두 단항식 하나이다. 이 항목의 정의는 (가)와 (나)이고, 두 정의가 같은 열을 가리킨다는 것은 (2)와 표준꼴 항목의 (7)에서 나온다."
+    note: "출처의 'reduced' 는 세 조건이다. 선두 단항식들이 LT(I) 를 최소로 생성하고, 선두계수가 모두 1 이고, g_i 의 받침과 LT(I) 의 공통부분이 g_i 의 선두 단항식 하나이다. 이 항목의 정의는 (가)와 (나)이고, 두 정의가 같은 열을 가리킨다는 것은 (2)와 표준꼴 항목의 (7)에서 나온다. Definition 1.16 은 어느 원소의 받침도 다른 원소의 선두 단항식으로 줄일 수 없는 열을 'interreduced' 라 하고, p.11 은 모닉이고 서로 다르며 interreduced 인 원소들의 그뢰브너 기저가 축소 그뢰브너 기저라고 적는다."
   - ref: guo-et-al-groebner-lean
-    loc: "3.5 Reduced Gröbner Basis, Definition 9 (Minimal Gröbner Basis), Definition 10 (Reduced Gröbner Basis) (pp.10–11), Theorem 9 (p.11)"
+    loc: "3.4 Buchberger Criteria, Example 1 (pp.9–10); 3.5 Reduced Gröbner Basis, Definition 9 (Minimal Gröbner Basis), Definition 10 (Reduced Gröbner Basis) (pp.10–11), Example 1 의 이어지는 부분 (pp.10–11), Theorem 9 (p.11)"
     checked: original
     note: "Definition 10 은 그뢰브너 기저이고, 모든 원소의 선두계수가 1 이고, 서로 다른 두 원소 p, q 에서 p 에 나타나는 단항식이 q 의 선두 단항식으로 나누어떨어지지 않는다는 세 조건이다. 이 항목의 정의와 같고, 출처는 열 대신 집합으로 말한다. Theorem 9 가 존재와 유일성의 진술이다. 출처의 Example 1 은 선두항만 맞고 줄일 수 있는 항이 남은 기저를 한 번 줄여 축소 그뢰브너 기저를 얻는다. 반례 '줄일 수 있는 항이 남은 그뢰브너 기저'가 같은 발상이다."
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4 Elementary computational algebraic geometry methods, Buchberger's Algorithm, Definition 2.19, Proposition 2.20 (p.31), Example 2.21 (pp.32–33), Example 2.21 뒤의 비고 3 (p.33)"
+    loc: "2.4.2 Gröbner basis, Buchberger's Algorithm, Definition 2.19, Proposition 2.20 (p.31), Example 2.21 (pp.32–33), Example 2.21 뒤의 비고 3 (p.33)"
     checked: original
-    note: "Proposition 2.20 은 축소 그뢰브너 기저가 늘어놓는 순서를 빼면 하나뿐이라는 진술이고, 증명은 다른 책을 가리킨다. 이어서 그뢰브너 기저에서 축소 그뢰브너 기저를 얻는 두 단계를 적는다. 선두항이 다른 원소의 선두항으로 나누어떨어지는 원소를 빼고, 남은 원소를 나머지 원소들로 나눈 나머지로 바꾼다. (4)가 이 방법이고, 두 번째 단계를 원래의 그뢰브너 기저로 나누는 것으로 적었다. 비고 3 은 식이 모두 일차이면 축소 그뢰브너 기저가 선형대수의 사다리꼴이라고 말한다. 예시 '일차식으로 생성한 아이디얼'이 그 작은 경우이다."
+    note: "Proposition 2.20 은 축소 그뢰브너 기저가 늘어놓는 순서를 빼면 하나뿐이라는 진술이고, 증명은 다른 책을 가리킨다. 이어서 그뢰브너 기저에서 축소 그뢰브너 기저를 얻는 두 단계를 적는다. 선두항이 다른 원소의 선두항으로 나누어떨어지는 원소를 빼고, 남은 원소를 나머지 원소들로 나눈 나머지로 바꾼다. (4)가 이 방법이고, 두 번째 단계를 원래의 그뢰브너 기저로 나누는 것으로 적었다. Example 2.21 은 x³ − 2xy 와 x²y − 2y² + x 에서 다섯 원소의 그뢰브너 기저를 얻고 두 단계로 축소 그뢰브너 기저 x², xy, y² − x/2 에 이른다. 비고 3 은 식이 모두 일차이면 축소 그뢰브너 기저가 선형대수의 사다리꼴이라고 말한다. 예시 '일차식으로 생성한 아이디얼'이 그 작은 경우이다."
   - ref: li-groebner-solvable-polynomial-algebras
     loc: "1.3 The Noetherianess, Theorem 1.3.2 (p.16)"
     checked: original

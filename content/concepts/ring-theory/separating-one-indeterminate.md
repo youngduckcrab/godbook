@@ -10,7 +10,7 @@ summary: 부정원 n 개의 다항식환은 부정원 n − 1 개의 다항식�
 requires: [set, subset, function, function-composition, injective-surjective-bijective, inverse-function, finite-set, image-of-finite-set, well-ordering-principle, sum-over-a-finite-set, exponent-vectors, ring, ring-homomorphism, subring, integral-domain, finite-products-in-a-commutative-ring, product-over-a-finite-set-in-a-commutative-ring, polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, polynomial-ring-in-several-variables, substitution-in-several-variables]
 sources:
   - ref: grinberg-algebra-of-rings-and-fields
-    loc: "6.1.1 Example 1, Proposition 6.1.4 와 그 증명 (p.478–479); 6.1.3 Indeterminates one at a time, Proposition 6.1.5, 6.1.6, 6.1.7 (p.480–482)"
+    loc: "6.1.2 Example 2: R[x, y]/(x² + y² − 1), Proposition 6.1.4 와 그 증명 (p.478–479); 6.1.3 Indeterminates one at a time, Proposition 6.1.5, 6.1.6, 6.1.7 (p.481–482)"
     checked: original
     note: "출처는 R[x, y] 와 (R[x])[y] 가 같아 보이는 다항식을 서로 보내는 동형으로 이어진다는 것을 증명하고(Proposition 6.1.4), 부정원이 n 개일 때 마지막 부정원 x_n 을 떼는 꼴(Proposition 6.1.7)은 첨자만 늘린 같은 증명이라고 적는다. 두 환이 엄밀하게는 다르다는 것도 Proposition 6.1.4 의 증명 첫머리에 있다. 이 항목의 (3)은 Proposition 6.1.7 이고, 증명은 (R[x₁, …, x_{n−1}])[x_n] 에서 나가는 준동형을 만들어 계수를 비교하는 길로 썼다."
   - ref: grinberg-algebra-of-rings-and-fields

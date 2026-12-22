@@ -16,7 +16,7 @@ sources:
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "6.2.1 Degrees, Definition 6.2.3 과 그 뒤의 예 (p.484)"
     checked: original
-    note: "출처는 계수가 0 이 아닌 단항식을 f 에 '나타난다'(appear)고 말한다. 이 항목의 받침은 f 에 나타나는 단항식의 지수 벡터 전체이다."
+    note: "출처는 계수가 0 이 아닌 단항식이 f 에 나타난다('appear')고 말한다. 이 항목의 받침은 f 에 나타나는 단항식의 지수 벡터 전체이다."
   - ref: judson-abstract-algebra
     loc: "17.1절 Polynomial Rings, Theorem 17.4 뒤의 문단 (p.212)"
     checked: original

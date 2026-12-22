@@ -10,9 +10,9 @@ summary: 여러 변수의 다항식을 영이 아닌 다항식의 유한 열로 
 requires: [field, transfinite-induction, ideal-generated-by-finitely-many-elements, exponent-vectors, polynomial-ring-in-several-variables, monomial-order, monomial-orders-are-well-orderings, standard-monomial-orders, leading-exponent, multivariate-division]
 sources:
   - ref: zhang-multiloop-integral-reduction
-    loc: "2.4 Elementary computational algebraic geometry methods, Multivariate polynomial division, Algorithm 2 (p.29)"
+    loc: "2.4.2 Gröbner basis, One-variable case, Example 2.12 (p.26); Multivariate polynomial division, Algorithm 2 (p.29)"
     checked: original
-    note: "진술의 절차는 Algorithm 2 와 같다. 번호를 1 부터 훑어 처음으로 선두항을 나누는 다항식을 쓰고, 없으면 선두항을 나머지로 옮긴다. 출처는 이어서 두 결점을 적는다. 나머지가 열의 순서에 따라 달라지고, 아이디얼에 속하는 다항식의 나머지가 0 이 아닐 수 있다는 것이다. 예시 '차례를 바꾸면 나머지가 달라지는 나눗셈'이 두 결점을 함께 보인다."
+    note: "진술의 절차는 Algorithm 2 와 같다. 번호를 1 부터 훑어 처음으로 선두항을 나누는 다항식을 쓰고, 없으면 선두항을 나머지로 옮긴다. 출처는 이어서 두 결점을 적는다. 나머지가 열의 순서에 따라 달라지고, 아이디얼에 속하는 다항식의 나머지가 0 이 아닐 수 있다는 것이다. 예시 '차례를 바꾸면 나머지가 달라지는 나눗셈'이 두 결점을 함께 보인다. 뒤의 결점은 Example 2.12 의 한 변수 예에도 있다. x³ − x² + 3x − 3 과 x² − 3x + 2 가 생성하는 아이디얼의 원소 2x² + x − 3 을 나누면 나머지가 7x − 7 이다. 첫째 확인 질문이 같은 현상을 묻는다."
   - ref: bigatti-et-al-solving-polynomial-systems
     loc: "1.2 Polynomial Division and Polynomial Reduction, Algorithm 1 (p.9), Algorithm 2 (p.10)"
     checked: original

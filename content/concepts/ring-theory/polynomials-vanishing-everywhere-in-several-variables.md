@@ -10,9 +10,9 @@ summary: 정역 위의 영이 아닌 여러 변수 다항식은, 부정원마다
 requires: [set, subset, function, injective-surjective-bijective, finite-set, number-of-elements-is-unique, adding-or-removing-an-element, mathematical-induction, integers-modulo-n, fermats-little-theorem, ring, ring-examples, integral-domain, product-over-a-finite-set-in-a-commutative-ring, polynomial-ring, degree-of-a-polynomial, factor-theorem-for-polynomials, exponent-vectors, polynomial-ring-in-several-variables, substitution-in-several-variables, separating-one-indeterminate]
 sources:
   - ref: grinberg-algebra-of-rings-and-fields
-    loc: "4.3.3 Roots, Exercise 4.3.12 (p.352); 4.3.4 Application to Z/p: Wilson revisited 의 첫머리 (p.352)"
+    loc: "4.3.3 Roots, Exercise 4.3.12 (p.352); 4.3.4 Application to Z/p: Wilson revisited 의 첫머리 (p.352)와 Proposition 4.3.20 (p.353); 4.2.4 Evaluation, aka substitution for univariate polynomials, Example 4.2.7 (p.324); 4.3.3 Roots, Theorem 4.3.16 (p.349), Remark 4.3.17 (p.350); 4.3.7 Lagrange interpolation, Exercise 4.3.30 (p.367)"
     checked: original
-    note: "Exercise 4.3.12 는 부정원이 둘인 경우의 (2)이다. x 에 대한 차수가 n 이하, y 에 대한 차수가 m 이하인 정역 위의 다항식이 서로 다른 n + 1 개의 a_i 와 m + 1 개의 b_j 로 만든 모든 점 (a_i, b_j) 에서 0 이면 0 이라는 것이고, 부정원이 n 개인 꼴도 비슷하게 얻는다고 적는다. 힌트는 한 변수의 근의 개수 정리를 거듭 쓰는 것이다. 4.3.4 의 첫머리는 Z/p 계수의 다항식 x^p − x 가 0 이 아니지만 모든 점에서 값이 0 이라는 것이다."
+    note: "Exercise 4.3.12 는 부정원이 둘인 경우의 (2)이다. x 에 대한 차수가 n 이하, y 에 대한 차수가 m 이하인 정역 위의 다항식이 서로 다른 n + 1 개의 a_i 와 m + 1 개의 b_j 로 만든 모든 점 (a_i, b_j) 에서 0 이면 0 이라는 것이고, 부정원이 n 개인 꼴도 비슷하게 얻는다고 적는다. 힌트는 한 변수의 근의 개수 정리를 거듭 쓰는 것이다. 4.3.4 의 첫머리는 Z/p 계수의 다항식 x^p − x 가 0 이 아니지만 모든 점에서 값이 0 이라는 것이고, Proposition 4.3.20 은 그것이 일차식 x − u 전부의 곱과 같다는 것이다. Example 4.2.7 은 Z/2 위의 x² + x 가 영다항식이 아니면서 모든 원소에서 0 이라는 예로, 첫째 확인 질문과 같은 현상이다. Theorem 4.3.16 은 정역 위의 차수 n 이하인 영이 아닌 다항식의 근이 n 개 이하라는 것이고, 둘째 확인 질문이 묻는 n = 1 인 경우이다. Remark 4.3.17 은 정역이 아닌 Z/8 에서 x² − 1 의 근이 넷이라는 예로, 반례 '정역이 아닌 계수환의 상자'와 같은 현상이다. Exercise 4.3.30 (a)는 체 위에서 x 와 y 에 대한 차수를 정해 두면 상자의 점마다 준 값을 갖는 다항식이 하나뿐이라는 것이고, 하나뿐이라는 쪽이 부정원이 둘인 (2)이다."
   - ref: goel-patil-verma-nullstellensaetze
     loc: "2.4 Examples, (3) 과 그 증명 (p.6)"
     checked: original
@@ -22,9 +22,9 @@ sources:
     checked: original
     note: "무한 정역에서, 부정원마다 무한한 부분집합을 주었을 때 그 곱 위의 값이 모두 같은 두 다항식은 같다는 것의 형식화된 진술과 증명이다. 부정원의 개수에 대한 귀납으로 부정원 하나를 떼어 증명한다. 이 항목의 (3)에 해당한다."
   - ref: judson-abstract-algebra
-    loc: "17.5 Exercises 24 (p.221)"
+    loc: "17.5 Exercises 11, 24 (p.221)"
     checked: original
-    note: "출처의 연습문제는 x^p − x 가 Z_p 안에 서로 다른 영점을 p 개 갖는다는 것을 보이고 일차식의 곱으로 쓰게 한다. 이 항목의 (4)에서 n = 1 이고 R = A = Z_p 인 경우의 두 다항식이다."
+    note: "연습문제 24 는 x^p − x 가 Z_p 안에 서로 다른 영점을 p 개 갖는다는 것을 보이고 일차식의 곱으로 쓰게 한다. 이 항목의 (4)에서 n = 1 이고 R = A = Z_p 인 경우의 두 다항식이다. 연습문제 11 은 Z₆[x] 에서 차수보다 많은 영점을 갖는 다항식을 찾게 한다. 반례 '정역이 아닌 계수환의 상자'와 같은 현상이다."
 proof: full
 status: reviewed
 added: 2026-12-22

@@ -12,7 +12,7 @@ sources:
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "6.2.1 Degrees, Definition 6.2.2, 6.2.3 (p.484), Definition 6.2.4 와 그 뒤의 예, Proposition 6.2.5 (p.485)"
     checked: original
-    note: "출처는 영다항식의 차수를 −∞ 로 두고, 이 항목은 영다항식에 전체 차수를 정하지 않는다. Proposition 6.2.5 의 (a)는 곱의 차수의 부등식, (b)는 정역에서의 등식이다. 출처는 (b)를 단항식의 전순서를 써서 얻고(6.2.3 의 Proposition 6.2.10 뒤의 문장), 이 항목은 가장 높은 동차 부분의 곱이 0 이 아니라는 것으로 증명한다."
+    note: "출처는 영다항식의 차수를 −∞ 로 두고, 이 항목은 영다항식에 전체 차수를 정하지 않는다. Proposition 6.2.5 의 (a)는 곱의 차수의 부등식, (b)는 정역에서의 등식이다. 출처는 (b)를 단항식의 전순서를 써서 얻고(6.2.3 의 Proposition 6.2.10 뒤의 문장), 이 항목은 가장 높은 동차 부분의 곱이 0 이 아니라는 것으로 증명한다. Definition 6.2.4 뒤의 예 가운데 (x + y + 1)³ − (x + y)³ 의 차수가 2 라는 것은 예시 '가장 높은 동차 부분이 지워진 뒤의 전체 차수'와 같은 발상이다."
   - ref: goel-patil-verma-nullstellensaetze
     loc: "2.9 Lemma (Tilting of Axes Lemma) 와 그 증명 (p.10)"
     checked: original

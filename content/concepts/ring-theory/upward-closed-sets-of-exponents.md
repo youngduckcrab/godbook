@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 지수의 집합 s 의 단항식들이 생성하는 아이디얼에 다항식이 속하는 것은 받침의 모든 원소가 s 의 어떤 원소 이상일 때와 같다고 진술한다. 이 항목의 (4)의 M_U 를 U = S^↑ 에 쓴 것과 (6)의 (i)을 합치면 같은 내용이다. 출처의 s 는 무한집합이어도 되고 변수의 첨자 집합도 무한집합이어도 된다. 이 항목은 변수가 n 개인 경우만 다루고, 그 대신 생성원을 극소 원소에 대응하는 유한 개의 단항식으로 줄인다((5))."
   - ref: li-groebner-solvable-polynomial-algebras
-    loc: "1.3절, 1.3.2. Theorem 과 그 앞의 문단 (p.16)"
+    loc: "1.3 The Noetherianess, 1.3.2. Theorem 과 그 앞의 문단 (p.16)"
     checked: original
     note: "출처는 왼쪽 아이디얼의 원소의 선두 단항식 전체 가운데 나눔에 관하여 극소인 것이 유한 개라는 것을 딕슨 보조정리에서 얻는다. 지수의 집합의 극소 원소 유한 개로 전체를 되찾는 (2)와 같은 쓰임이다."
   - ref: bigatti-et-al-solving-polynomial-systems
-    loc: "1.1 Term Ordering and Gröbner Bases, Example 1.11 (p.8); 2.2 The Property of the Staircase and the Border (pp.24–25)"
+    loc: "1.1 Term Ordering and Gröbner Bases, Example 1.11 (p.8); 2 FGLM Algorithm 의 첫머리 (p.23); 2.2 The Property of the Staircase and the Border, Example 2.1 (p.24), Proposition 2.2 (p.25)"
     checked: original
-    note: "출처 2.2절은 선두 단항식이 생성하는 아이디얼에 들지 않는 단항식의 집합을 'staircase' 라 하고, 두 변수의 예를 좌표평면의 점으로 그려 계단 모양을 보인다. 직관의 계단 그림은 그 바깥쪽, 곧 아이디얼에 드는 단항식 쪽을 칠한 것이다. 출처는 staircase 가 약수에 관하여 닫혀 있다는 것도 적는데, 위로 닫혀 있다는 것을 여집합으로 말한 것이다. 둘째 확인 질문의 두 단항식 x², xy 로 생성한 아이디얼은 Example 1.11 에도 나온다. 출처는 거기서 이 아이디얼을 그뢰브너 기저가 아닌 생성원의 예에 쓴다."
+    note: "출처 2절의 첫머리는 그뢰브너 기저의 어느 선두 단항식으로도 나누어떨어지지 않는 단항식을 순서대로 늘어놓은 것을 'staircase' 라 하고, Example 2.1 은 두 변수의 예를 좌표평면의 점으로 그려 계단 모양을 보인다. 직관의 계단 그림은 그 바깥쪽, 곧 아이디얼에 드는 단항식 쪽을 칠한 것이다. Proposition 2.2 는 staircase 의 원소의 약수도 staircase 에 속한다는 것인데, 위로 닫혀 있다는 것을 여집합으로 말한 것이다. 둘째 확인 질문의 두 단항식 x², xy 로 생성한 아이디얼은 Example 1.11 에도 나온다. 출처는 거기서 이 아이디얼을 그뢰브너 기저가 아닌 생성원의 예에 쓴다."
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
