@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 계산 가능 열거 집합이고 여집합이 무한이지만 무한 계산 가능 열거 부분집합을 품지 않는 집합을 단순 집합(simple sets)이라 하고, 포스트가 1944년에 그런 집합이 있다는 것을 보였다고 적는다. 단순 집합이 결정가능하지 않다는 것은 'It is easy to see' 라고만 적는다. 구성은 적지 않는다."
   - ref: coq-synthetic-computability
-    loc: "theories/ReducibilityDegrees/simple.v:79–94; simple_construction.v:198–199, 305–323, 334–335, 379–399, 404–453, 559–577"
+    loc: "theories/ReducibilityDegrees/simple.v:79–94; simple_construction.v:198–199, 305–323, 334–335, 379–399, 404–453, 559–584"
     checked: original
-    note: "simple.v 79–80행이 정의이고 이 항목의 정의와 같은 꼴이다. 구성은 simple_construction.v 에 있다. 번호 c 의 열거 가능한 술어에 드는 x 가운데 x > 2c 인 것을 찾는 psi 의 값 전체를 S 로 두고(198–199, 305–323, 334–335행), 무한 부분 술어와 만난다는 것(379–399행), 2n 이하인 S 의 원소가 많아야 n 개라는 것(404–453행)에서 여집합이 유한이 아니라는 것(559–571행)을 얻는다. (3)–(5)는 이 구성을 클리니의 T 관계와 최소화로 쓴 것이다."
+    note: "simple.v 79–80행이 정의이고 이 항목의 정의와 같은 꼴이다. simple_non_enumerable(82–87행)과 simple_undecidable(89–94행)은 (1)의 마지막 문장에 해당한다. 구성은 simple_construction.v 에 있다. 번호 c 의 열거 가능한 술어에 드는 x 가운데 x > 2c 인 것을 찾는 psi 의 값 전체를 S 로 두고(198–199, 305–323, 334–335행), 무한 부분 술어와 만난다는 것(379–399행), 2n 이하인 S 의 원소가 많아야 n 개라는 것(404–453행)에서 여집합이 유한이 아니라는 것(559–571행)을 얻고, 이것들을 모아 S 가 단순하다고 맺는다(575–584행). (3)–(5)는 이 구성을 클리니의 T 관계와 최소화로 쓴 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

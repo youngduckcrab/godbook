@@ -11,11 +11,11 @@ summary: 같은 부분함수를 정하는 수는 함께 들거나 함께 들지 
 requires: [kleene-normal-form-theorem, kleene-fixed-point-theorem, decidable-set-and-relation, basic-primitive-recursive-functions, partial-recursive-function, notation-for-partial-recursive-functions, domain-of-a-numbered-partial-function]
 sources:
   - ref: open-logic-project-text
-    loc: "Rice's Theorem 절, content/computability/computability-theory/rice-theorem.tex:23–35, 53–107"
+    loc: "Rice's Theorem 절, content/computability/computability-theory/rice-theorem.tex:23–51, 53–107"
     checked: original
-    note: "출처는 라이스 정리를 s-m-n 정리로 정지 집합을 옮겨 증명한다(53–107행). 이 항목은 같은 정리의 다른 증명이고, 가정은 출처가 index set 이라 부르는 조건(30–35행)을 n자리 부분함수로 쓴 것이다. (2)의 n = 1 인 경우가 출처의 정리를 index set 으로 말한 것이다."
+    note: "출처는 라이스 정리를 s-m-n 정리로 정지 집합을 옮겨 증명한다(53–107행). 이 항목은 같은 정리의 다른 증명이고, 가정은 출처가 index set 이라 부르는 조건(30–35행)을 n자리 부분함수로 쓴 것이다. (2)의 n = 1 인 경우가 출처의 정리를 index set 으로 말한 것이다(38–39행). 출처가 이 정리로 답하는 물음의 예에 프로그램이 입력 0 에서 멈추는가가 있고(48–49행), 예시 '입력이 없는 계산이 끝나는가'는 입력이 없는 경우이다."
   - ref: sep-recursive-functions
-    loc: "3.4절 The Recursion Theorem, Theorem 3.5"
+    loc: "3.4절 The Recursion Theorem, Theorem 3.5; 3.2절 Non-Computable Functions and Undecidable Problems, Theorem 3.4"
     checked: original
     note: "증명에 쓰는 재귀 정리의 진술이다. 출처는 라이스 정리(Theorem 3.4)를 3.2절에 두고, 정지 집합을 옮기는 증명을 준다."
 status: reviewed

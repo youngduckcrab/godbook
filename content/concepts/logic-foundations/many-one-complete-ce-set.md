@@ -11,9 +11,9 @@ summary: 모든 계산 가능 열거 집합이 다대일 환원되는 계산 가
 requires: [many-one-reduction, computably-enumerable-set, halting-problem, domain-of-a-numbered-partial-function, notation-for-partial-recursive-functions, primitive-recursive-function, decidable-set-and-relation, finite-set, partial-recursive-function, complement-of-halting-set-not-ce, decidable-iff-set-and-complement-ce, fixed-points-with-parameters]
 sources:
   - ref: open-logic-project-text
-    loc: "Complete Computably Enumerable Sets 절, content/computability/computability-theory/complete-ce-sets.tex:12–45"
+    loc: "Complete Computably Enumerable Sets 절, content/computability/computability-theory/complete-ce-sets.tex:12–49; An Example of Reducibility 절, content/computability/computability-theory/k-1.tex:47–81; Totality is Undecidable 절, content/computability/computability-theory/total.tex:24–52"
     checked: original
-    note: "출처는 다대일 환원으로 완전을 정의하고(12–19행), K, K₀, K₁ 이 모두 완전하다고 진술한다(25–27행). 출처의 증명은 K₀ 이 완전하다는 것을 W_e 의 수로 바로 보이고, K₁ 은 K₀ 을 환원해 얻으며, K 에 대해서는 'K can be reduced to K₀ in much the same way' 라고 적고 끝낸다(29–45행). K 가 완전하다는 것에는 거꾸로 완전한 집합을 K 로 환원하는 것이 필요하다. K 를 K₀ 으로 환원하는 것은 연습문제이다(47–49행). (1)은 K 를 바로 다루고, 출처가 K₁ 을 다룰 때처럼 s-m-n 정리로 둘째 인자에 관계없는 부분함수를 만든다."
+    note: "출처는 다대일 환원으로 완전을 정의하고(12–19행), K, K₀, K₁ 이 모두 완전하다고 진술한다(25–27행). 출처의 증명은 K₀ 이 완전하다는 것을 W_e 의 수로 바로 보이고, K₁ 은 K₀ 을 환원해 얻으며, K 에 대해서는 'K can be reduced to K₀ in much the same way' 라고 적고 끝낸다(29–45행). K 가 완전하다는 것에는 거꾸로 완전한 집합을 K 로 환원하는 것이 필요하다. K 를 K₀ 으로 환원하는 것은 연습문제이다(47–49행). (1)은 K 를 바로 다루고, 출처가 K₁ 을 다룰 때처럼(k-1.tex 47–81행) s-m-n 정리로 둘째 인자에 관계없는 부분함수를 만든다. 출처가 K 를 전역인 함수의 수 전체 Tot 로 환원할 때 쓰는 k(x) 도 x ∈ K 이면 전역이고 아니면 어디서도 정의되지 않는 부분함수의 수이고(total.tex 24–52행), B = K 일 때의 σ 와 같은 구실을 한다."
   - ref: sep-recursive-functions
     loc: "3.5.1절 The many-one degrees, Definition 3.4 와 그 뒤의 설명"
     checked: original

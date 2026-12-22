@@ -11,9 +11,9 @@ summary: 부분 재귀 함수가 매개변수 a 를 더 가질 때, 클리니의
 requires: [kleene-normal-form-theorem, notation-for-partial-recursive-functions, partial-functions-of-several-variables, domain-of-a-numbered-partial-function, decidable-set-and-relation, partial-recursive-function, primitive-recursive-function, s-m-n-theorem, basic-primitive-recursive-functions, unbounded-minimization, universal-partial-recursive-function, primitive-recursive-relation, halting-problem]
 sources:
   - ref: open-logic-project-text
-    loc: "The Fixed-Point Theorem 절, content/computability/computability-theory/fixed-point-thm.tex:104–149; The s-m-n Theorem 절, content/computability/computability-theory/s-m-n.tex:19–28"
+    loc: "The Fixed-Point Theorem 절, content/computability/computability-theory/fixed-point-thm.tex:104–149; The s-m-n Theorem 절, content/computability/computability-theory/s-m-n.tex:19–28; Applying the Fixed-Point Theorem 절, content/computability/computability-theory/application-fixed-point.tex:12–19"
     checked: original
-    note: "출처는 매개변수가 없는 정리만 진술하고 증명한다. 이 항목의 (1)의 증명은 출처의 증명에서 diag(x) 자리에 매개변수까지 고정한 S(x, x, a) 를 넣은 것이고, m = 0 이면 출처의 증명이 된다."
+    note: "출처는 매개변수가 없는 정리만 진술하고 증명한다. 이 항목의 (1)의 증명은 출처의 증명에서 diag(x) 자리에 매개변수까지 고정한 S(x, x, a) 를 넣은 것이고, m = 0 이면 출처의 증명이 된다. 확인 질문 '모든 a 에서 ⟦ν(a)⟧₁(y) = a·y + ν(a) 인 원시 재귀 함수 ν 가 있는가?'의 부분함수는 출처의 예 φ_e(y) = e + y(application-fixed-point.tex 12–19행)에 매개변수를 넣은 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

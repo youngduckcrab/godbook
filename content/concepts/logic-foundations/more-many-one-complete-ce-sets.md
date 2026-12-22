@@ -11,13 +11,13 @@ summary: 정지 관계의 두 수를 짝지은 집합, 정해진 수 a 에서 �
 requires: [many-one-complete-ce-set, many-one-reduction, halting-problem, domain-of-a-numbered-partial-function, pairing-on-nonnegative-integers, finite-set, computably-enumerable-set, kleene-t-predicate, primitive-recursive-relation, decidable-set-and-relation, subset-of-finite-set, kleene-normal-form-theorem, partial-recursive-function, s-m-n-theorem]
 sources:
   - ref: open-logic-project-text
-    loc: "An Example of Reducibility 절, content/computability/computability-theory/k-1.tex:14–81; Complete Computably Enumerable Sets 절, content/computability/computability-theory/complete-ce-sets.tex:25–45; Rice's Theorem 절, content/computability/computability-theory/rice-theorem.tex:111–124"
+    loc: "An Example of Reducibility 절, content/computability/computability-theory/k-1.tex:14–81; Complete Computably Enumerable Sets 절, content/computability/computability-theory/complete-ce-sets.tex:25–45; Rice's Theorem 절, content/computability/computability-theory/rice-theorem.tex:47–50, 111–124; Totality is Undecidable 절, content/computability/computability-theory/total.tex:12–58"
     checked: original
-    note: "출처의 K₀ 은 φ_e(x) 가 정의되는 부호 ⟨e, x⟩ 의 집합이고 K₁ 은 φ_e(0) 이 정의되는 e 의 집합이다. (1)이 K₀ 에, (2)의 a = 0 인 경우가 K₁ 에 해당하며 짝을 부호화하는 함수는 다르다. 출처는 둘이 완전하다고 진술하고, K₀ 을 K₁ 로 환원할 때 (2)의 증명처럼 입력을 쓰지 않는 부분함수를 만든다. 예시 '17 을 값으로 갖는 부분함수의 수'의 집합은 출처가 라이스 정리의 따름정리에서 결정가능하지 않다고 적은 첫째 집합이고(115행), 이 예시는 완전하다는 것까지 보인다."
+    note: "출처의 K₀ 은 φ_e(x) 가 정의되는 부호 ⟨e, x⟩ 의 집합이고 K₁ 은 φ_e(0) 이 정의되는 e 의 집합이다. (1)이 K₀ 에, (2)의 a = 0 인 경우가 K₁ 에 해당하며 짝을 부호화하는 함수는 다르다. 출처는 둘이 완전하다고 진술하고, K₀ 을 K₁ 로 환원할 때 (2)의 증명처럼 입력을 쓰지 않는 부분함수를 만든다. 예시 '17 을 값으로 갖는 부분함수의 수'의 집합은 출처가 라이스 정리의 따름정리에서 결정가능하지 않다고 적은 첫째 집합이고(114행), 이 예시는 완전하다는 것까지 보인다. (2)의 a = 0 인 경우와 (3)은 출처가 라이스 정리로 답하는 물음으로 든 것 가운데 입력 0 에서 멈추는가, 한 번이라도 멈추는가에 해당한다(rice-theorem.tex 48–49행). 확인 질문 '{e : dmn(e) 가 전체이다} 로도 σ 가 K 를 환원한다. 이 집합도 다대일로 완전한가?'의 집합은 출처의 Tot 이고, 출처는 K 를 Tot 로 환원한 뒤 Tot 가 계산 가능 열거 집합도 아니라고 증명 없이 적는다(total.tex 24–58행)."
   - ref: sep-recursive-functions
-    loc: "3.5.1절 The many-one degrees, Proposition 3.5"
+    loc: "3.5.1절 The many-one degrees, Proposition 3.5 뒤의 설명과 Definition 3.4 뒤의 설명"
     checked: original
-    note: "출처는 K 를 정지 문제의 집합 HP 로 환원하는 것을 다대일 환원의 첫 예로 든다. (1)의 환원이 같은 대각선 짝을 쓴다."
+    note: "출처는 Proposition 3.5 를 쓰는 예로 K 를 정지 문제의 집합 HP 로 환원하는 f(x) = ⟨x, x⟩ 를 든다. (1)의 환원이 같은 대각선 짝을 쓴다. 출처는 Definition 3.4 뒤에서 HP 를 완전한 집합의 예로 들고, A = W_i 를 n ↦ ⟨i, n⟩ 으로 HP 에 바로 환원한다. 또 K 는 TOT 로 환원되지만 TOT 는 K 로 환원되지 않는다고 적는데, TOT 는 마지막 확인 질문의 집합이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

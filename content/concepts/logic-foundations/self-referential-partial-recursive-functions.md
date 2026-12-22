@@ -11,13 +11,13 @@ summary: 클리니의 고정점 정리로, 모든 입력에서 자기 자신의 
 requires: [kleene-normal-form-theorem, notation-for-partial-recursive-functions, domain-of-a-numbered-partial-function, halting-problem, universal-partial-recursive-function, basic-primitive-recursive-functions, kleene-fixed-point-theorem, partial-recursive-function, primitive-recursive-relation, unbounded-minimization, partial-functions-of-several-variables, mathematical-induction, pairing-on-nonnegative-integers, division-and-primes-are-primitive-recursive, kleene-t-predicate]
 sources:
   - ref: open-logic-project-text
-    loc: "Applying the Fixed-Point Theorem 절, content/computability/computability-theory/application-fixed-point.tex:12–19; Defining Functions using Self-Reference 절, content/computability/computability-theory/def-functions-self-reference.tex:12–55"
+    loc: "Applying the Fixed-Point Theorem 절, content/computability/computability-theory/application-fixed-point.tex:12–19; Defining Functions using Self-Reference 절, content/computability/computability-theory/def-functions-self-reference.tex:12–55; No Universal Computable Function 절 연습문제, content/computability/computability-theory/no-universal-function.tex:43–49"
     checked: original
-    note: "출처는 φ_e(y) = e + y 인 e 가 있다는 것을 예로 들고 자기 자신을 찍는 프로그램을 말한다(application-fixed-point.tex 12–19행). (2)가 앞의 예이다. 출처는 자기 호출로 정한 함수를 고정점 정리로 얻는 방법을 l(y) = 0 이면 k(y), 아니면 f(m(y)) 인 f 로 설명하고, 최대공약수를 그 예로 든다(def-functions-self-reference.tex 12–47행). (5)는 같은 방법을 계승에 쓴 것이고, 확인 질문 '유클리드 호제법을 자기 호출로 쓰면 부분 재귀 함수가 되는가?'는 출처의 예이다."
+    note: "출처는 φ_e(y) = e + y 인 e 가 있다는 것을 예로 들고 자기 자신을 찍는 프로그램을 말한다(application-fixed-point.tex 12–19행). (2)가 앞의 예이다. 출처는 자기 호출로 정한 함수를 고정점 정리로 얻는 방법을 l(y) = 0 이면 k(y), 아니면 f(m(y)) 인 f 로 설명하고, 최대공약수를 그 예로 든다(def-functions-self-reference.tex 12–47행). (5)는 같은 방법을 계승에 쓴 것이고, 확인 질문 '유클리드 호제법을 자기 호출로 쓰면 부분 재귀 함수가 되는가?'는 출처의 예이다. 출처의 연습문제는 f(x) ≃ Un(x, x) + 1 의 수 e 에서 f(e) 에 대해 무엇을 말할 수 있는지 묻는데(no-universal-function.tex 43–49행), 값이 자기보다 1 커야 해서 정의되지 않는다는 점이 반례 '자기보다 1 큰 값을 내라는 요구'와 같다."
   - ref: sep-recursive-functions
-    loc: "3.4절 The Recursion Theorem, Corollary 3.2 뒤의 예"
+    loc: "3.4절 The Recursion Theorem, Corollary 3.2 뒤의 예; 3.2절 Non-Computable Functions and Undecidable Problems, Proposition 3.1 뒤의 설명"
     checked: original
-    note: "출처는 따름정리의 쉬운 귀결로 φ_n(x) = x + n, W_n = {n}, φ_n(x) = n 인 n 이 있다는 것을 든다. 차례로 (2), (3), (1)이다. 셋째를 만족하는 프로그램을 자기 재생산하는 프로그램이라 부른다. 출처는 이어서 h(0) = k, h(y + 1) = g(h(y)) 꼴의 정의가 재귀 정리로 계산 가능한 함수를 준다는 것도 설명하는데, (5)와 같은 발상이다."
+    note: "출처는 따름정리의 쉬운 귀결로 φ_n(x) = x + n, W_n = {n}, φ_n(x) = n 인 n 이 있다는 것을 든다. 차례로 (2), (3), (1)이다. 셋째를 만족하는 프로그램을 자기 재생산하는 프로그램이라 부른다. 출처는 이어서 h(0) = k, h(y + 1) = g(h(y)) 꼴의 정의가 재귀 정리로 계산 가능한 함수를 준다는 것도 설명하는데, (5)와 같은 발상이다. 3.2절은 K 를 Z, TOT, FIN 과 함께 적고 이 집합들이 모두 index set, 곧 같은 부분함수의 수를 함께 품거나 함께 품지 않는 집합이라고 적는다. (6)은 K 가 이 조건을 만족하지 않는다는 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

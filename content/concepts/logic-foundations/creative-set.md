@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 C 가 계산 가능 열거 집합이고 여집합이 A-생산적이면 C 를 A-창조적(A-creative)이라 부르고, K^A 가 A-창조적이라는 것을 바로 앞의 결과에서 얻는다. 여집합이 생산적이라는 조건은 이 항목과 같은 꼴이다."
   - ref: coq-synthetic-computability
-    loc: "theories/ReducibilityDegrees/simple.v:69–77"
+    loc: "theories/ReducibilityDegrees/simple.v:28–33, 69–77"
     checked: original
-    note: "many_one_complete_subpredicate 는 다대일로 완전한 술어의 여집합이 무한이고 열거 가능한 부분 술어를 갖는다는 보조정리이다. (4)의 첫 문장과 결론이 같고, 가정은 창조적 대신 다대일로 완전이다."
+    note: "K0_productive(28–33행)는 W c c 인 c 의 집합 K0 의 여집합이 생산적이라는 것이고 (1)의 증명에 쓰는 사실이다. many_one_complete_subpredicate(69–77행)는 다대일로 완전한 술어의 여집합이 무한이고 열거 가능한 부분 술어를 갖는다는 보조정리이다. (4)의 첫 문장과 결론이 같고, 가정은 창조적 대신 다대일로 완전이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

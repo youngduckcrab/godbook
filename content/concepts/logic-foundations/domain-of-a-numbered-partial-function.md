@@ -10,17 +10,17 @@ summary: 수 e 가 정하는 1자리 부분함수 ⟦e⟧₁ 이 정의되는 �
 requires: [kleene-normal-form-theorem, notation-for-partial-recursive-functions, partial-functions-of-several-variables, kleene-t-predicate, halting-problem, computably-enumerable-set, decidable-set-and-relation, primitive-recursive-function, partial-recursive-function, ce-sets-equivalent-definitions, primitive-recursive-relation, unbounded-minimization, s-m-n-theorem, pairing-on-nonnegative-integers, code-of-finite-sequence, basic-primitive-recursive-functions, complement-of-halting-set-not-ce]
 sources:
   - ref: open-logic-project-text
-    loc: "Applying the Fixed-Point Theorem 절, content/computability/computability-theory/application-fixed-point.tex:21–26; Reducibility 절, content/computability/computability-theory/reducibility.tex:31–42"
+    loc: "Equivalent Definitions of Computably Enumerable Sets 절, content/computability/computability-theory/equiv-ce-defs.tex:129–135; Applying the Fixed-Point Theorem 절, content/computability/computability-theory/application-fixed-point.tex:21–26; Reducibility 절, content/computability/computability-theory/reducibility.tex:31–42"
     checked: original
-    note: "출처는 e 마다 φ_e 의 정의역을 W_e 로 쓰고 W₀, W₁, W₂, … 가 계산 가능 열거 집합을 늘어놓는다고 적으며(application-fixed-point.tex 21–23행), K = {x : x ∈ W_x} 라고 적는다(reducibility.tex 36행). 이 항목의 dmn(e) 는 출처의 W_e 이다. 기호를 바꾼 것은 이 사이트에서 W_k 가 길이 k 인 기호열 전체이고 W_Γ 가 도출의 관계이기 때문이다."
+    note: "출처는 e 마다 φ_e 의 정의역을 W_e 로 쓰고 계산 가능 열거 집합 A 는 어떤 e 에서 A = W_e 라고 적는다(equiv-ce-defs.tex 129–135행). (2)가 이것에 해당한다. 출처는 다시 W₀, W₁, W₂, … 가 계산 가능 열거 집합을 늘어놓는다고 적으며(application-fixed-point.tex 21–23행), K = {x : x ∈ W_x} 라고 적는다(reducibility.tex 36행). 이 항목의 dmn(e) 는 출처의 W_e 이다. 기호를 바꾼 것은 이 사이트에서 W_k 가 길이 k 인 기호열 전체이고 W_Γ 가 도출의 관계이기 때문이다."
   - ref: open-logic-project-text
-    loc: "Computably Enumerable Sets are Closed under Union and Intersection 절, content/computability/computability-theory/ce-closed-cup-cap.tex:17–44"
+    loc: "Computably Enumerable Sets are Closed under Union and Intersection 절, content/computability/computability-theory/ce-closed-cup-cap.tex:17–42, 78–91"
     checked: original
-    note: "출처는 두 계산 가능 열거 집합의 합집합과 교집합이 계산 가능 열거 집합이라는 것을 최소화로 증명하고, 교집합에서는 두 증인을 짝지은 수를 찾는다. (5)의 (i), (ii)는 같은 최소화를 수 d, e 에 대해 고르게 쓴 것이다."
+    note: "출처는 두 계산 가능 열거 집합의 합집합과 교집합이 계산 가능 열거 집합이라는 것을 최소화로 증명하고, 교집합에서는 두 증인을 짝지은 수를 찾는다. (5)의 (i), (ii)는 같은 최소화를 수 d, e 에 대해 고르게 쓴 것이다. 출처의 마지막 증명은 φ_d 와 φ_e 의 정의역의 합집합을 μy (T(d, x, y) ∨ T(e, x, y)) 의 정의역으로 적는데(78–85행), (i)의 증인 관계가 이것과 같다."
   - ref: sep-recursive-functions
-    loc: "3.4절 The Recursion Theorem, Theorem 3.5 뒤의 설명; 3.5.1절 The many-one degrees, Definition 3.4 뒤의 설명"
+    loc: "3.3절 Computable and Computably Enumerable Sets, Proposition 3.2 뒤의 설명과 Proposition 3.3; 3.5.1절 The many-one degrees, Definition 3.4 뒤의 설명"
     checked: original
-    note: "출처도 φ_i 의 정의역을 W_i 로 쓴다. 3.5.1절에서 계산 가능 열거 집합 A = W_i 에 대해 φ_i(x) 가 정의되면 1 이고 아니면 정의되지 않는 f(x, y) 에 s-m-n 정리를 써서 수를 얻는데, (4)는 같은 방법을 매개변수가 여럿인 재귀 관계에 쓴 것이다."
+    note: "출처도 φ_e 의 정의역을 W_e 로 쓴다. Proposition 3.3 은 A = W_i, B = W_j 일 때 A ∪ B 와 A ∩ B 의 수를 내는 계산 가능 함수 un(x, y), int(x, y) 가 있다고 진술하고, (5)의 (i), (ii)가 이것에 해당한다. 3.5.1절에서 계산 가능 열거 집합 A = W_i 에 대해 φ_i(x) 가 정의되면 1 이고 아니면 정의되지 않는 f(x, y) 에 s-m-n 정리를 써서 수를 얻는데, (4)는 같은 방법을 매개변수가 여럿인 재귀 관계에 쓴 것이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

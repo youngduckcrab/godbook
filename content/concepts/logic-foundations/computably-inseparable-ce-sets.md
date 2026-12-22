@@ -11,9 +11,9 @@ summary: 자기 자신에서의 값이 0 인 수 전체와 1 인 수 전체는 �
 requires: [kleene-normal-form-theorem, partial-functions-of-several-variables, halting-problem, computably-enumerable-set, decidable-set-and-relation, partial-recursive-function, many-one-complete-ce-set, computable-inseparability-of-q, kleene-t-predicate, primitive-recursive-relation, basic-primitive-recursive-functions, s-m-n-theorem, many-one-reduction, notation-for-partial-recursive-functions]
 sources:
   - ref: open-logic-project-text
-    loc: "Sentences Provable and Refutable in Q are Computably Inseparable 절, content/incompleteness/theories-computability/inseparability.tex:15–23; Rosser's Theorem 절 연습문제, content/incompleteness/incompleteness-provability/rosser-thm.tex:123–134"
+    loc: "Sentences Provable and Refutable in Q are Computably Inseparable 절, content/incompleteness/theories-computability/inseparability.tex:15–23; Rosser's Theorem 절 연습문제, content/incompleteness/incompleteness-provability/rosser-thm.tex:124–134"
     checked: original
-    note: "출처는 서로소인 두 집합 A, B 에서 A ⊆ C 이고 B ⊆ C 의 여집합인 계산 가능 집합 C 가 없는 것을 계산 가능하게 분리되지 않는다고 하고(15–19행), 로빈슨 산술에서 도출되는 문장과 부정이 도출되는 문장의 짝이 그렇다고 진술한다(21–23행). 연습문제는 그것을 품는 무모순인 공리화 가능 이론으로 넓힌다. 이 항목은 같은 성질을 산술의 문장 대신 부분 재귀 함수의 값으로 정한 짝에서 다룬다. 본문의 정의는 서로소인 두 집합에 대한 것이고, 연습문제(123–134행)의 정의는 이 항목처럼 서로소를 요구하지 않는다."
+    note: "출처는 서로소인 두 집합 A, B 에서 A ⊆ C 이고 B ⊆ C 의 여집합인 계산 가능 집합 C 가 없는 것을 계산 가능하게 분리되지 않는다고 하고(15–19행), 로빈슨 산술에서 도출되는 문장과 부정이 도출되는 문장의 짝이 그렇다고 진술한다(21–23행). 연습문제는 그것을 품는 무모순인 공리화 가능 이론으로 넓힌다. 이 항목은 같은 성질을 산술의 문장 대신 부분 재귀 함수의 값으로 정한 짝에서 다룬다. 본문의 정의는 서로소인 두 집합에 대한 것이고, 연습문제(124–134행)의 정의는 이 항목처럼 서로소를 요구하지 않는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

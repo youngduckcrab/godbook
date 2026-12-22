@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처는 다대일 환원의 정의에 이어, A 와 B 가 서로 환원될 때 다대일 동치라 하고 A ≡_m B 로 쓴다."
   - ref: sep-recursive-functions
-    loc: "3.5.1절 The many-one degrees, Definition 3.5–3.7, Proposition 3.6"
+    loc: "3.5.1절 The many-one degrees, Definition 3.5–3.7, Proposition 3.6; 3.5.2절 The Turing degrees, A ⊕ B 를 정의하는 곳"
     checked: original
-    note: "출처는 다대일 동치류를 다대일 차수라 부르고, 두 차수에 최소상계가 있다고 증명 없이 적는다(Proposition 3.6 의 vi). (3)은 그 최소상계가 되는 집합을 준다. 계산 가능 열거 집합의 차수 가운데 K 의 차수가 가장 크다는 v 가 (2)에, 결정가능 집합의 차수에 대한 ii, iii 이 예시 '결정가능 집합의 다대일 동치'에 해당한다. 이 항목은 차수를 정의하지 않는다."
+    note: "출처는 다대일 동치류를 다대일 차수라 부르고, 두 차수에 최소상계가 있다고 증명 없이 적는다(Proposition 3.6 의 vi). (3)은 그 최소상계가 되는 집합을 준다. 계산 가능 열거 집합의 차수 가운데 K 의 차수가 가장 크다는 v 가 (2)에, 결정가능 집합의 차수에 대한 ii, iii 이 예시 '결정가능 집합의 다대일 동치'에 해당한다. 3.5.2절은 A ⊕ B = {2n : n ∈ A} ∪ {2n + 1 : n ∈ B} 를 effective join 이라 부르는데, 이 항목의 join(A, B) 와 같은 집합이다. 출처는 A 와 B 가 계산 가능 열거 집합이면 A ⊕ B 도 그렇다고 적고((4)의 한 방향), 이것을 튜링 차수의 최소상계를 주는 데 쓴다. 이 항목은 차수를 정의하지 않는다."
   - ref: mathlib4-reducibility
-    loc: "Reduce.lean:130–151, 249–269"
+    loc: "Reduce.lean:130–152, 249–269"
     checked: original
     note: "ManyOneEquiv 가 동치관계라는 것과, 두 술어의 서로소 합에 대해 disjoin_left, disjoin_right, disjoin_le 가 있다. 뒤의 셋이 (3)에 해당한다. 출처의 서로소 합은 합의 형 위의 술어이고, 이 항목은 짝수와 홀수로 수의 집합을 만든다."
 status: reviewed

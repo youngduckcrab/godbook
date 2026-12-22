@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Theorem 5.18 (2)는 C 가 A-생산적인 것, ω∖K 가 C 로 일대일 환원되는 것, 다대일 환원되는 것이 같다고 진술한다. 증명은 매개변수가 있는 재귀 정리로 W_{g(i)} 가 i ∈ K 이면 {p(g(i))}, 아니면 공집합인 함수 g 를 얻고 두 경우를 나눈다. (2)의 증명은 이것을 따르되, 일대일을 요구하지 않아 p 와 g 를 일대일로 고치는 단계가 없고, p 가 전역이라고 가정하지 않아 p(ν(z)) 가 정의된다는 것을 함께 보인다. Theorem 5.19 는 일대일로 완전, 다대일로 완전, A-창조적, K^A 와 계산 가능하게 동형이 모두 같다고 진술한다. 출처가 27쪽에서 'Myhill’s theorem' 이라 부르는 것은 일대일 동치와 계산 가능한 동형이 같다는 정리이고, 이 항목의 정리와 다른 진술이다."
   - ref: coq-synthetic-computability
-    loc: "theories/ReducibilityDegrees/simple.v:57–77"
+    loc: "theories/ReducibilityDegrees/simple.v:28–33, 57–77"
     checked: original
-    note: "productive_red(57–67행)와 K0_productive 를 합해 다대일로 완전한 술어의 여집합이 생산적이라는 것을 many_one_complete_subpredicate 의 증명 안에서 쓴다(69–77행). (4)의 (ii)에서 (i)로 가는 방향과 같은 논법이다."
+    note: "productive_red(57–67행)와 K0_productive(28–33행)를 합해 다대일로 완전한 술어의 여집합이 생산적이라는 것을 many_one_complete_subpredicate 의 증명 안에서 쓴다(69–77행). (4)의 (ii)에서 (i)로 가는 방향과 같은 논법이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

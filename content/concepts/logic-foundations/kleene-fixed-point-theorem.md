@@ -11,7 +11,7 @@ summary: 부분 재귀 함수 g(x, y) 마다, 자기 자신의 표기 e 를 첫 
 requires: [kleene-normal-form-theorem, notation-for-partial-recursive-functions, partial-functions-of-several-variables, partial-recursive-function, recursion-theorem, s-m-n-theorem, primitive-recursive-function, universal-partial-recursive-function, basic-primitive-recursive-functions, primitive-recursive-relation, decidable-set-and-relation]
 sources:
   - ref: open-logic-project-text
-    loc: "The Fixed-Point Theorem 절, Lemma lem:fixed-equiv 와 정리, content/computability/computability-theory/fixed-point-thm.tex:60–149"
+    loc: "The Fixed-Point Theorem 절, Lemma lem:fixed-equiv 와 정리, content/computability/computability-theory/fixed-point-thm.tex:60–208"
     checked: original
     note: "출처는 부분 계산 가능한 g(x, y) 마다 φ_e(y) ≃ g(e, y) 인 e 가 있다는 것과, 계산 가능한 f 마다 φ_e(y) ≃ φ_{f(e)}(y) 인 e 가 있다는 것이 동치라는 보조정리를 두고(60–93행) 앞의 것을 증명한다(104–149행). 이 항목의 (1)의 n = 1 인 경우와 (2)가 그 둘이고, (1)의 증명과 (3)의 증명은 출처의 것을 따른다. 출처의 diag 는 이 항목의 증명의 d 와 같은 일을 하는 함수이고, 출처는 보편 함수에 s-m-n 정리를 써서 얻는다. 출처의 진술은 1자리 부분함수에 관한 것이며, 이 항목은 n자리로 진술했다. 직관의 자기 자신을 찍는 프로그램의 비유는 출처의 설명(151–208행)과 같은 발상이다."
   - ref: sep-recursive-functions

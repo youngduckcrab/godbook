@@ -10,15 +10,15 @@ summary: 재귀 함수 f 가 있어 x 가 A 에 드는 것이 정확히 f(x) 가
 requires: [partial-recursive-function, primitive-recursive-relation, decidable-set-and-relation, computably-enumerable-set, halting-problem, finite-set, partial-functions-of-several-variables, primitive-recursive-function, mathematical-induction, basic-primitive-recursive-functions, adding-or-removing-an-element, complement-of-halting-set-not-ce, division-and-primes-are-primitive-recursive, kleene-normal-form-theorem]
 sources:
   - ref: open-logic-project-text
-    loc: "Reducibility 절, content/computability/computability-theory/reducibility.tex:50–61; Properties of Reducibility 절, content/computability/computability-theory/prop-reduce.tex:19–78"
+    loc: "Reducibility 절, content/computability/computability-theory/reducibility.tex:50–61; Properties of Reducibility 절, content/computability/computability-theory/prop-reduce.tex:19–89"
     checked: original
-    note: "출처의 정의는 계산 가능 함수 f 가 있어 모든 자연수 x 에서 x ∈ A iff f(x) ∈ B 라는 것이고 A ≤_m B 로 쓴다. (1)의 추이는 Proposition prop:trans-red(prop-reduce.tex 19–27행), (3)과 (4)는 Proposition prop:reduce(35–61행)이고, (2)는 연습문제이다(63–66행). 출처는 (3)을 특성함수의 합성으로 증명하는 것을 연습문제로 둔다(68–71행). (6)은 출처가 정지 관계의 집합 K₀ 의 여집합이 K₀ 으로 환원되지 않는다고 적은 것(76–78행)과 같은 까닭에서 나온다."
+    note: "출처의 정의는 계산 가능 함수 f 가 있어 모든 자연수 x 에서 x ∈ A iff f(x) ∈ B 라는 것이고 A ≤_m B 로 쓴다. (1)의 추이는 Proposition prop:trans-red(prop-reduce.tex 19–27행)이고 두 환원의 합성으로 보이는 것은 연습문제이며(29–33행), (3)과 (4)는 Proposition prop:reduce(35–61행)이고, (2)는 연습문제이다(63–66행). 출처는 (3)을 특성함수의 합성으로 증명하는 것을 연습문제로 둔다(68–71행). (6)은 출처가 정지 관계의 집합 K₀ 의 여집합이 K₀ 으로 환원되지 않는다고 적은 것(76–78행)과 같은 까닭에서 나온다. 직관에서 질문을 한 번만 하고 받은 답을 뒤집지 않는다고 한 것은 출처가 튜링 환원과 견주며 적은 두 제약(83–86행)과 같다."
   - ref: sep-recursive-functions
     loc: "3.5.1절 The many-one degrees, Definition 3.3, Proposition 3.5, Definition 3.5 뒤의 설명, Proposition 3.6"
     checked: original
-    note: "출처도 같은 정의를 쓰고, Proposition 3.5 가 (3)과 (4)이다. 추이를 설명하면서 두 환원의 합성을 f(g(x)) 로 적는데, f 가 A 를 B 로, g 가 B 를 C 로 환원하면 (1)처럼 g(f(x)) 이다. 출처는 공집합과 자연수 전체가 저마다 혼자 하나의 차수를 이룬다고 적는데, (5)의 둘째 문장이 그 까닭이 되는 사실이다(Proposition 3.6 의 ii). (5)의 마지막 문장은 결정가능 집합의 차수가 둘을 빼면 하나뿐이고 가장 낮다는 iii 에 해당한다. K 와 그 여집합의 차수가 다르다는 것도 적는다."
+    note: "출처도 같은 정의를 쓰고, Proposition 3.5 가 (3)과 (4)이다. 추이를 설명하면서 두 환원의 합성을 f(g(x)) 로 적는데, f 가 A 를 B 로, g 가 B 를 C 로 환원하면 (1)처럼 g(f(x)) 이다. 출처는 공집합과 자연수 전체가 저마다 혼자 하나의 차수를 이룬다고 적는데, (5)의 둘째 문장이 그 까닭이 되는 사실이다(Proposition 3.6 의 ii). (5)의 마지막 문장은 결정가능 집합의 차수가 둘을 빼면 하나뿐이고 가장 낮다는 iii 에 해당한다. K 와 그 여집합의 차수가 다르다는 것도 적는다. K 를 정지 문제의 집합 HP 로 환원해 HP 가 계산 가능하지 않다는 것을 얻는 설명은 확인 질문 'B 가 결정가능 집합이 아니라는 것을 보이려면 K 를 B 로 옮겨야 하는가, B 를 K 로 옮겨야 하는가?'의 답과 같은 쓰임이다."
   - ref: mathlib4-reducibility
-    loc: "Reduce.lean:36–59, 116"
+    loc: "Reduce.lean:36–59, 116–121"
     checked: original
     note: "ManyOneReducible 의 정의와 반사, 추이, 결정가능 집합을 옮기는 정리 computable_of_manyOneReducible 이 있다. 출처는 형 α, β 위의 술어로 정의하고, 이 항목은 수의 집합으로 정의한다."
 status: reviewed

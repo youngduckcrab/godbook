@@ -11,9 +11,9 @@ summary: 계산 가능 열거 집합의 수 e 를 받아, 그 집합이 결정�
 requires: [kleene-normal-form-theorem, notation-for-partial-recursive-functions, domain-of-a-numbered-partial-function, decidable-set-and-relation, partial-recursive-function, universal-partial-recursive-function, basic-primitive-recursive-functions, unbounded-minimization, kleene-fixed-point-theorem, primitive-recursive-relation, kleene-t-predicate, s-m-n-theorem, pairing-on-nonnegative-integers]
 sources:
   - ref: open-logic-project-text
-    loc: "Applying the Fixed-Point Theorem 절, 정리와 증명, content/computability/computability-theory/application-fixed-point.tex:21–68"
+    loc: "Applying the Fixed-Point Theorem 절, 정리와 증명, content/computability/computability-theory/application-fixed-point.tex:21–68; Computably Enumerable Sets not Closed under Complement 절, content/computability/computability-theory/complement-ce.tex:28–42"
     checked: original
-    note: "출처의 정리는 W_e 가 계산 가능하면 f(e) 가 정의되고 φ_{f(e)} 가 그 특성함수인 부분 계산 가능 함수 f 가 없다는 것이다(28–32행). 이 항목의 (2)가 그 정리이고, 증명은 출처의 것을 따른다(34–68행). 출처의 증명은 W_e 가 ∅ 이거나 {0} 인 e 를 만드는데 그것을 진술에 올린 것이 (1)이다. 출처의 진술은 f 를 부분 계산 가능 함수라 하고 증명은 'Let f be any computable function' 으로 시작한다(35행). 이 항목의 증명은 f 가 정의되지 않는 경우를 함께 다룬다."
+    note: "출처의 정리는 W_e 가 계산 가능하면 f(e) 가 정의되고 φ_{f(e)} 가 그 특성함수인 부분 계산 가능 함수 f 가 없다는 것이다(28–32행). 이 항목의 (2)가 그 정리이고, 증명은 출처의 것을 따른다(34–68행). 출처의 증명은 W_e 가 ∅ 이거나 {0} 인 e 를 만드는데 그것을 진술에 올린 것이 (1)이다. 출처의 진술은 f 를 부분 계산 가능 함수라 하고 증명은 'Let f be any computable function' 으로 시작한다(35행). 이 항목의 증명은 f 가 정의되지 않는 경우를 함께 다룬다. 예시 '여집합의 수까지 주면 고르게 얻을 수 있다'의 찾기는 출처가 집합과 여집합이 모두 계산 가능 열거 집합이면 계산 가능하다는 것을 보일 때 쓰는 h(x) = μs (T(d, x, s) ∨ T(e, x, s)) 와 같다(complement-ce.tex 28–42행)."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

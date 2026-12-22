@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 결정가능한 차수와 K 의 차수 사이에 놓이는 계산 가능 열거 차수가 있다는 것을 진술하고, 포스트가 1944년에 단순 집합은 다대일로 완전하지 않다는 것을 보여 이것을 증명했다고 적는다. 증명은 적지 않는다. 같은 물음을 튜링 환원으로 바꾼 것(Question 3.1)은 포스트가 답하지 못했고 프리드버그(1957)와 무치니크(1956)가 따로 답했다고 적는다."
   - ref: coq-synthetic-computability
-    loc: "theories/ReducibilityDegrees/simple.v:69–77, 96–102; summary_reducibility_degrees.v:11–33"
+    loc: "theories/ReducibilityDegrees/simple.v:69–77, 96–102; summary_reducibility_degrees.v:11–32"
     checked: original
     note: "simple_m_incomplete(96–102행)는 다대일로 완전한 술어의 여집합이 무한이고 열거 가능한 부분 술어를 갖는다는 것(69–77행)에서 단순한 술어가 다대일로 완전하지 않다는 것을 얻는다. (1), (2)의 길과 같다. Posts_problem_many_one 은 단순하고, 결정가능하지 않으며, 번호 매긴 술어 W 가 다대일 환원되지 않는 술어가 있다는 정리이고 (3)에 해당한다."
   - ref: open-logic-project-text
