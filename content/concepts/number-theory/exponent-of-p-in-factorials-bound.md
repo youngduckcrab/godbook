@@ -13,13 +13,13 @@ sources:
   - ref: oi-wiki-arithmetic-functions
     loc: 阶乘取模 (factorial.md), 幂次的计算 절의 Legendre 公式와 그 증명, factorial.md:297–343
     checked: original
-    note: "출처는 양의 정수 n 에 대하여 ν_p(n!) = (n − S_p(n))/(p − 1) 을 진술한다(factorial.md:301–308). S_p(n) 은 n 을 p 진법으로 쓴 자릿수의 합이다. 자연수 n 에서 S_p(n) ≥ 1 이므로 이 항목의 (1)이 나오고, n = p^m 이면 S_p(n) = 1 이므로 (2)의 등호가 나온다. 이 항목은 자릿수의 합을 쓰지 않고 르장드르 공식 항목의 (2), (3)에서 바로 얻는다. 출처의 증명에 나오는 합 Σ_{i=1}^k p^{k−i} = (p^k − 1)/(p − 1)(factorial.md:334–343)은 이 항목의 (2)의 계산과 같다."
+    note: "출처는 양의 정수 n 에 대하여 ν_p(n!) = (n − S_p(n))/(p − 1) 을 진술한다(factorial.md:301–308). S_p(n) 은 n 을 p 진법으로 쓴 자릿수의 합이다. 자연수 n 에서 S_p(n) ≥ 1 이므로 이 항목의 (1)이 나오고, n = p^m 이면 S_p(n) = 1 이므로 (2)의 등호가 나온다. 이 항목은 자릿수의 합을 쓰지 않고 르장드르 공식 항목의 (2), (3)에서 바로 얻는다. 출처의 증명에 나오는 합 Σ_{i=1}^k p^{k−i} = (p^k − 1)/(p − 1)(factorial.md:334–343)은 이 항목의 (2)의 계산과 같다. 출처는 특히 ν_2(n!) = n − S_2(n) 이라고 적는다. 예시 '2진 크기와 8!'의 지수 7 = 8 − 1 이 그 한 경우이다."
   - ref: mathlib4-prime-estimates
     loc: Mathlib/Data/Nat/Choose/Factorization.lean 의 sub_one_mul_factorization_factorial (Factorization.lean:61–67), factorization_factorial_le_div_pred (Factorization.lean:96–99)
     checked: original
     note: "앞의 정리는 p − 1 과 n! 에서 p 의 지수의 곱이 n 에서 p 진법의 자릿수의 합을 뺀 것이라고 진술하고, 이 항목의 (1), (2)와 겹친다. 뒤의 정리는 지수가 n 을 p − 1 로 나눈 몫 이하라는 것으로, (1)보다 약한 어림이다."
   - ref: caruso-p-adic-computations
-    loc: "Proposition 3.26 (Legendre's formula), p.64"
+    loc: "3.2.2절 Everyday life examples revisited, Polynomial evaluation and interpolation 문단, Proposition 3.26 (Legendre's formula), p.64"
     checked: original
     note: "출처는 val_p(n!) = ⌊n/p⌋ + ⌊n/p²⌋ + ⋯ 를 진술하고 증명을 'Exercise.' 로 남긴다. 이어서 이 공식에서 지수의 아래 어림을 이끌어 행렬식의 p진 크기를 재는 데 쓴다. 이 항목은 같은 공식에서 위 어림을 이끈다."
 status: reviewed

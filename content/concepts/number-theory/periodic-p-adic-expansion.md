@@ -11,9 +11,9 @@ requires: [function, recursion-theorem, prime-number, divisibility, division-the
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "A hint of p-adic numbers 장, Algebraic perspective 절, Constructing ℚ_p 소절의 연습문제 [Unimportant but tricky], tex/calculus/p-adic.tex:244–248"
+    loc: "Bonus: A hint of p-adic numbers 장, Algebraic perspective 절, Constructing ℚ_p 소절의 연습문제 [Unimportant but tricky], tex/calculus/p-adic.tex:244–248"
     checked: original
-    note: "출처의 연습문제는 유리수가 어느 자리부터 주기적인 p진법 전개와 정확히 대응한다는 (3)의 내용을 풀이 없이 적는다. 이 항목의 증명은 이 사이트가 썼다. 한 방향은 나머지의 열이 유계라는 것과 비둘기집 원리로, 다른 방향은 되풀이되는 부분이 만족하는 일차방정식으로 한다. 같은 장의 217–233행이 자릿수가 모두 1 인 3진 정수에 −2 를 곱해 그것이 −1/2 임을 보이는 예이고, (2)의 가장 간단한 경우이다."
+    note: "출처의 연습문제는 유리수가 어느 자리부터 주기적인 p진법 전개와 정확히 대응한다는 (3)의 내용을 풀이 없이 적는다. 이 항목의 증명은 이 사이트가 썼다. 한 방향은 나머지의 열이 유계라는 것과 비둘기집 원리로, 다른 방향은 되풀이되는 부분이 만족하는 일차방정식으로 한다. 같은 장의 217–233행이 자릿수가 모두 1 인 3진 정수에 −2 를 곱해 그것이 −1/2 임을 보이는 예이고, (2)에서 되풀이되는 마디가 한 자리인 경우이다. 확인 질문 'x 의 5진 자릿수가 낮은 자리부터 2 만 되풀이되면 x 는 얼마인가?'의 답도 −1/2 이며, 출처의 예와 소수만 다른 같은 발상이다."
   - ref: caruso-p-adic-computations
     loc: "1.1.1절 Down-to-earth definition, p진법 전개를 구하는 방법 (p.3–4)과 Figure 1.1 (p.4)"
     checked: original

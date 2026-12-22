@@ -13,13 +13,13 @@ sources:
   - ref: stein-algebraic-number-theory
     loc: "15.1절 Finite Residue Field Case, Definition 15.1.5, Corollary 15.1.6 과 증명, Remark 15.1.7 (p.159)"
     checked: original
-    note: "Corollary 15.1.6 은 점 x 가 콤팩트 집합 x + O 안에 근방을 갖는다는 것으로 이 체가 국소 콤팩트임을 보인다. (3)의 n = 0 인 경우이다. 출처의 정의 15.1.5 는 한 점마다 근방을 품는 콤팩트 집합이 하나 있으면 된다는 것이다. (3)은 근방마다 그 안에 콤팩트하고 열린 근방이 있다고 하므로 더 많은 것을 말한다. Remark 15.1.7 은 거꾸로 국소 콤팩트이면 완비이고 잉여류체가 유한하며 값이 띄엄띄엄 있다는 것이고, 이 항목은 다루지 않는다."
+    note: "Corollary 15.1.6 은 점 x 가 콤팩트 집합 x + O 안에 근방을 갖는다는 것으로 이 체가 국소 콤팩트임을 보인다. 이 집합은 (3)의 식에서 n 을 0 으로 바꾼 것이고, (3)의 n 은 자연수이다. 출처의 정의 15.1.5 는 한 점마다 근방을 품는 콤팩트 집합이 하나 있으면 된다는 것이다. (3)은 근방마다 그 안에 콤팩트하고 열린 근방이 있다고 하므로 더 많은 것을 말한다. Remark 15.1.7 은 거꾸로 국소 콤팩트이면 완비이고 잉여류체가 유한하며 값이 띄엄띄엄 있다는 것이고, 이 항목은 다루지 않는다."
   - ref: semmes-p-adic-numbers
     loc: "p.7, 식 (44) 뒤의 둘째 문단의 마지막 문장과 셋째 문단의 첫 두 문장"
     checked: original
     note: "출처는 cell(닫힌 공)이 콤팩트하므로 p진수체의 닫혀 있고 유계인 부분집합이 콤팩트하다고 적는다. (1)의 (ii)의 한 방향이다. 이어서 cell 위의 연속 실함수를 다루는데, 거기서 쓰는 것은 최대·최소가 아니라 고른 연속이다."
   - ref: chen-napkin
-    loc: "p-adic numbers 장, Problems 절의 문제 [ℤ_p is compact], tex/calculus/p-adic.tex:674–678"
+    loc: "Bonus: A hint of p-adic numbers 장, Problems 절의 문제 [ℤ_p is compact], tex/calculus/p-adic.tex:674–678"
     checked: original
     note: "문제의 앞부분이 p진수체가 콤팩트하지 않다는 (2)이다."
   - ref: mathlib4-p-adic-numbers

@@ -13,17 +13,17 @@ sources:
   - ref: semmes-p-adic-numbers
     loc: "p.7, 식 (44)와 그 뒤의 두 문단"
     checked: original
-    note: "출처는 (1)의 닫힌 공을 cell 이라 부르고, cell 하나가 서로 만나지 않는 pⁿ 개의 더 작은 cell 의 합집합이라는 것과, 모든 cell 이 p진 정수환을 옮기고 늘여서 얻어진다는 것을 적는다. (2)와 (7)의 내용이다. 증명은 p진 정수환이 pⁿ 의 배수 전체의 평행이동으로 나뉜다는 한 문장이다. cell 이 열린집합이면서 닫힌집합이고 p진수체가 완전 비연결이라는 것도 같은 문단에 있다. 출처는 cell 을 반지름 p^l 인 닫힌 공으로 정하고 그 지름을 p^{−l} 이라 적는데, 두 지수의 부호가 서로 맞지 않는다."
+    note: "출처는 (1)의 닫힌 공을 cell 이라 부르고, cell 하나가 서로 만나지 않는 pⁿ 개의 더 작은 cell 의 합집합이라는 것과, 모든 cell 이 p진 정수환을 옮기고 늘여서 얻어진다는 것을 적는다. (2)와 (7)의 내용이다. 증명은 p진 정수환이 pⁿ 의 배수 전체의 평행이동으로 나뉜다는 한 문장이다. cell 이 열린집합이면서 닫힌집합이고 p진수체가 완전 비연결이라는 것은 식 (44) 바로 뒤의 문단에 있고, 두 cell 은 한쪽이 다른 쪽에 포함되거나 서로 만나지 않는다는 것도 거기에 있다. 뒤의 것은 (1)의 (iii)과 이어진다. 출처는 cell 을 반지름 p^l 인 닫힌 공으로 정하고 그 지름을 p^{−l} 이라 적는데, 두 지수의 부호가 서로 맞지 않는다."
   - ref: caruso-p-adic-computations
-    loc: "1.1.3절 Valuation and norm 의 끝에서 둘째 문단 (p.6–7); 1.1.4절 Completeness, Proposition 1.2 의 증명의 마지막 문단 (p.7); 1.1.5절 Tree representation, Definition 1.4 와 그 뒤의 문단 (p.8)"
+    loc: "1.1.3절 Valuation and norm 의 끝에서 둘째 문단 (p.6–7); 1.1.4절 Completeness, Proposition 1.2 의 증명의 마지막 문단 (p.7); 1.1.5절 Tree representation, Definition 1.4 와 그 뒤의 문단 (p.8), Definition 1.5 (p.9)"
     checked: original
-    note: "출처는 p진 거리의 값이 띄엄띄엄 있어서 반지름이 양수인 닫힌 공이 열린 공이기도 하다고 적는다. (1)에서 두 종류의 공이 같은 꼴로 나오는 까닭이다. 1.1.5절은 p진 정수환 안의 공을 interval 이라 부르고, 높이가 h 인 것이 정확히 pʰ 개 있다고 적으며, 공들의 포함 관계를 나무로 그린다. (2)를 되풀이한 그림이다. 정수 전체가 p진 정수환에서 조밀하다는 것은 Proposition 1.2 의 증명 안에 있고, 거기서 쓰는 부분합은 0 이상인 정수이므로 (6)의 자연수 꼴과 거의 같다."
+    note: "출처는 p진 거리의 값이 띄엄띄엄 있어서 반지름이 양수인 닫힌 공이 열린 공이기도 하다고 적는다. (1)에서 두 종류의 공이 같은 꼴로 나오는 까닭이다. 1.1.5절은 p진 정수환 안의 공을 interval 이라 부르고, 높이가 h 인 것이 정확히 pʰ 개 있다고 적으며, 공들의 포함 관계를 나무로 그린다. (2)를 되풀이한 그림이다. 정수 전체가 p진 정수환에서 조밀하다는 것은 Proposition 1.2 의 증명 안에 있고, 거기서 쓰는 부분합은 0 이상인 정수이므로 (6)의 자연수 꼴과 거의 같다. Definition 1.5 는 중심이 p진수이고 반지름이 p^{−h} 인 닫힌 공을 ℚ_p 의 bounded interval 이라 부른다. (1)의 공과 같은 대상이다."
   - ref: stein-algebraic-number-theory
-    loc: "14.2.3 The Topology of Q_N (is Weird), Lemma 14.2.11, Lemma 14.2.12, Proposition 14.2.13 (p.152)"
+    loc: "14.2.3절 The Topology of Q_N (is Weird), Lemma 14.2.11, Lemma 14.2.12, Proposition 14.2.13 (p.152); 15.1절 Finite Residue Field Case, Remark 15.1.10 뒤의 식 (p.160)"
     checked: original
-    note: "출처는 N진수의 공간에서 열린 공이 닫힌집합이기도 하다는 것과 연결 부분집합이 공집합과 한 점 집합뿐이라는 것을 증명한다. (3)의 (ii), (iii)에 해당한다."
+    note: "출처는 N진수의 공간에서 열린 공이 닫힌집합이기도 하다는 것과 연결 부분집합이 공집합과 한 점 집합뿐이라는 것을 증명한다. (3)의 (ii), (iii)에 해당한다. Lemma 14.2.11 은 중심 사이의 거리가 r 이상이면 반지름이 r 인 두 열린 공이 만나지 않는다는 것이고, (1)의 (iii)의 뒷부분과 겹친다. p.160 은 잉여류 a + πⁿO 를 서로 만나지 않는 q 개의 더 작은 잉여류로 나눈다. ℚ_p 이면 (2)의 m = 1 인 경우이다."
   - ref: chen-napkin
-    loc: "p-adic numbers 장, Problems 절의 문제 [Totally disconnected], tex/calculus/p-adic.tex:679–683"
+    loc: "Bonus: A hint of p-adic numbers 장, Problems 절의 문제 [Totally disconnected], tex/calculus/p-adic.tex:679–683"
     checked: original
     note: "p진 정수의 공간과 p진수체가 완전 비연결임을 보이라는 문제이다. (3)의 (iii)이다."
   - ref: mathlib4-p-adic-numbers

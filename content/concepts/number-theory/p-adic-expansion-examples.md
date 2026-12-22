@@ -11,17 +11,17 @@ requires: [function, prime-number, even-and-odd, finite-sums-in-a-ring, continui
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "A hint of p-adic numbers 장, Algebraic perspective 절, Constructing ℚ_p 소절의 예 [We have −½ = …1111₃ ∈ ℤ₃], tex/calculus/p-adic.tex:217–233; Base p expansion 소절의 음의 정수에 관한 문단, 182–184; Definition of ℤ_p 소절의 예 [Some 3-adic integers], 129–143"
+    loc: "Bonus: A hint of p-adic numbers 장, Algebraic perspective 절, Constructing ℚ_p 소절의 예 [We have −½ = …1111₃ ∈ ℤ₃], tex/calculus/p-adic.tex:217–233; Base p expansion 소절의 음의 정수에 관한 문단, 182–184; Definition of ℤ_p 소절의 예 [Some 3-adic integers], 129–143"
     checked: original
     note: "217–233행은 (3)의 −1/2 를 p = 3 에서 다루고, 맞물린 열에 −2 를 곱해 확인한다. 182–184행은 음의 정수의 전개도 무한하다고 하고 −4 의 3진 자릿수를 적는다. (2)의 한 경우이고, 확인 질문 '3진 정수환에서 −10 의 자릿수는?'이 같은 종류의 계산이다. 129–143행의 둘째 열은 자릿수가 모두 1 인 3진 정수이고 (3)의 c = 1 인 경우이다."
   - ref: caruso-p-adic-computations
-    loc: "1.1.1절 Down-to-earth definition (p.4)과 Figure 1.2 (p.4)"
+    loc: "1.1.1절 Down-to-earth definition (p.4)과 Figure 1.2 (p.4); Figure 1.6 (p.14)"
     checked: original
-    note: "출처는 음의 정수도 p진 정수이고 n 의 덧셈 역원은 0 에서 n 을 빼는 뺄셈의 결과라고 적으며, 자릿수의 꼴은 적지 않는다. Figure 1.2 는 받아올림으로 하는 7진 정수의 덧셈과 곱셈이다. 예시 '5진수 1/2 을 두 번 더하기'가 같은 방식의 덧셈이다."
+    note: "출처는 음의 정수도 p진 정수이고 n 의 덧셈 역원은 0 에서 n 을 빼는 뺄셈의 결과라고 적으며, 자릿수의 꼴은 적지 않는다. Figure 1.2 는 받아올림으로 하는 7진 정수의 덧셈과 곱셈이다. 예시 '5진수 1/2 을 두 번 더하기'가 같은 방식의 덧셈이다. Figure 1.6 은 909/5 의 3진 전개와 7진 전개의 끝자리를 적는다. (4)와 같은 종류의 전개이다."
   - ref: stein-algebraic-number-theory
-    loc: "15.1절 Finite Residue Field Case, Example 15.1.3 (p.158); 14.2.1절의 The 10-adic Numbers 소절 (p.150–151)"
+    loc: "15.1절 Finite Residue Field Case, Example 15.1.3 (p.158); 14.2.1절의 The 10-adic Numbers 소절 (p.150–151); 20장 Exercises 의 둘째 묶음, 연습문제 8 (p.209)"
     checked: original
-    note: "Example 15.1.3 은 3진 정수 둘을 받아올림으로 더하는 계산이다. p.151 은 1/7 의 10진(N = 10 인 N-adic) 전개가 여섯 자리를 되풀이하는 것을 보인다. (4)의 (v)는 같은 분수를 p = 3 에서 전개한 것이다."
+    note: "Example 15.1.3 은 3진 정수 둘을 받아올림으로 더하는 계산이다. p.151 은 1/7 의 10진(N = 10 인 N-adic) 전개가 여섯 자리를 되풀이하는 것을 보인다. (4)의 (v)는 같은 분수를 p = 3 에서 전개한 것이다. 연습문제 8 은 13/2, 1/389, 17/19 의 10진 전개의 처음 다섯 자리를 구하는 문제이고, (4)와 같은 종류의 계산이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

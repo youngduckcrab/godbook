@@ -12,9 +12,9 @@ sources:
   - ref: caruso-p-adic-computations
     loc: "1.1.2절 Second definition: projective limits (p.5)"
     checked: original
-    note: "출처는 1.1.1절에서 자릿수의 열로 정의한 p진 정수의 환이, 앞의 것과 법 pⁿ 으로 합동이라는 조건을 만족하는 열 전체의 부분환과 같다는 것을 보이고 뒤의 것을 둘째 정의로 삼는다. 출처의 기호는 lim Z/pⁿZ 와 Z_p 이고, 성분을 꺼내는 사상을 π_n 이라 한다. 이 항목은 자릿수의 열을 거치지 않고 이 환을 바로 정하며, 기호 𝖲_p 를 쓴다. 출처는 이 열들이 곱환의 부분환이라고 적고, 이 항목은 (3)에서 그것을 확인한다."
+    note: "출처는 1.1.1절에서 자릿수의 열로 정의한 p진 정수의 환이, 앞의 것과 법 pⁿ 으로 합동이라는 조건을 만족하는 열 전체의 부분환과 같다는 것을 보이고 뒤의 것을 둘째 정의로 삼는다. 출처의 기호는 lim Z/pⁿZ 와 Z_p 이고, 성분을 꺼내는 사상을 π_n 이라 한다. 이 항목은 자릿수의 열을 거치지 않고 이 환을 바로 정하며, 기호 𝖲_p 를 쓴다. 출처는 이 열들이 곱환의 부분환이라고 적고, 이 항목은 (3)에서 그것을 확인한다. 같은 절은 거꾸로 맞물린 열의 성분마다 0 이상 pⁿ 미만의 정수를 대표로 잡는다. (2)의 (ii)와 같은 대표이다."
   - ref: chen-napkin
-    loc: "A hint of p-adic numbers 장, Algebraic perspective 절, Definition of ℤ_p 소절의 정의 [Introducing ℤ_p], 예 [Some 3-adic integers] 와 그 뒤의 문장, tex/calculus/p-adic.tex:117–149"
+    loc: "Bonus: A hint of p-adic numbers 장, Algebraic perspective 절, Definition of ℤ_p 소절의 정의 [Introducing ℤ_p], 예 [Some 3-adic integers] 와 그 뒤의 문장, tex/calculus/p-adic.tex:117–148"
     checked: original
     note: "출처는 이런 열을 p-adic integer 라 부르고, 성분별 연산으로 환을 이룬다고 적는다. 정수를 보내는 사상이 단사이고 전사가 아니라는 것도 증명 없이 적는다. 출처의 예는 p = 3 에서 50 이 주는 열과 1, 4, 13, 40, … 의 열이다. 예시 '1, 6, 31, 156 으로 이어지는 열'은 뒤의 것과 같은 발상을 p = 5 에서 쓴 것이다."
   - ref: stein-algebraic-number-theory

@@ -10,17 +10,17 @@ summary: 맞물린 잉여류의 열의 환의 분수체를 p진수체라 한다.
 requires: [function, injective-surjective-bijective, prime-number, prime-power-divisors, congruence-modulo-n, real-power, field, ring, ring-homomorphism, integral-domain, finite-products-in-a-commutative-ring, characteristic-of-a-ring, field-of-fractions, rational-numbers-field, smallest-subfield-of-characteristic-zero, exponent-of-a-prime-in-a-rational-number, absolute-value-on-a-field, non-archimedean-absolute-value, p-adic-absolute-value, compatible-residue-sequences, units-and-powers-of-p-in-residue-sequences]
 sources:
   - ref: caruso-p-adic-computations
-    loc: "1.1.2절 Second definition: projective limits, Proposition 1.1 과 증명 (p.5–6); 1.1.3절 Valuation and norm (p.6–7)"
+    loc: "1.1.1절 Down-to-earth definition 의 마지막 부분 (p.4–5); 1.1.2절 Second definition: projective limits, Proposition 1.1 과 증명 (p.5–6); 1.1.3절 Valuation and norm (p.6–7)"
     checked: original
-    note: "출처는 p진수를 소수점 아래 유한한 자리를 허락한 p진 전개로 먼저 정의하고, Proposition 1.1 의 (b)에서 그것이 p진 정수의 환의 분수체임을 보인다. 이 항목은 분수체를 정의로 삼는다. (b)의 증명에서 0 이 아닌 p진 정수를 p 의 거듭제곱과 가역원의 곱으로 쓰는 것이 (1)의 바탕이다. 1.1.3절은 지수를 0 이 아닌 자릿수의 가장 낮은 자리로 정하고 0 의 지수를 +∞ 로 두며, |x|_p 를 p 의 거듭제곱으로 정하고 곱의 등식과 강한 삼각부등식을 적는다. 이 항목은 0 의 지수를 두지 않는다. 절댓값이 1 이하인 것이 p진 정수이고 1 인 것이 그 가역원이라는 (4)의 내용은 p.7 의 첫 문단에 있다."
+    note: "출처는 p진수를 소수점 아래 유한한 자리를 허락한 p진 전개로 먼저 정의하고, Proposition 1.1 의 (b)에서 그것이 p진 정수의 환의 분수체임을 보인다. 이 항목은 분수체를 정의로 삼는다. (b)의 증명에서 0 이 아닌 p진 정수를 p 의 거듭제곱과 가역원의 곱으로 쓰는 것이 (1)의 바탕이다. 1.1.3절은 지수를 0 이 아닌 자릿수의 가장 낮은 자리로 정하고 0 의 지수를 +∞ 로 두며, |x|_p 를 p 의 거듭제곱으로 정하고 곱의 등식과 강한 삼각부등식을 적는다. 이 항목은 0 의 지수를 두지 않는다. 절댓값이 1 이하인 것이 p진 정수이고 1 인 것이 그 가역원이라는 (4)의 내용은 1.1.3절의 마지막 문단(p.7)에 있다. p.6 은 강한 삼각부등식 (1’)에 |x| 와 |y| 가 다르면 등호가 성립한다는 것을 함께 적고, 거리의 값이 0 이거나 p 의 정수 제곱뿐이라고 적는다. 뒤의 것은 (3)의 (ii)와 겹친다."
   - ref: chen-napkin
-    loc: "A hint of p-adic numbers 장, Algebraic perspective 절, Constructing ℚ_p 소절의 정의 [Introducing ℚ_p], 명제 [ℚ_p looks like formal Laurent series], 주의 [Warning], tex/calculus/p-adic.tex:251–284; Analytic perspective 절, Definition 소절의 정의 [p-adic valuation and absolute value], 327–346; Ultrametric space 소절의 명제, 365–374"
+    loc: "Bonus: A hint of p-adic numbers 장, Algebraic perspective 절, Constructing ℚ_p 소절의 정의 [Introducing ℚ_p], 명제 [ℚ_p looks like formal Laurent series], 주의 [Warning]과 [Warning on fraction field], tex/calculus/p-adic.tex:251–297; Analytic perspective 절, Definition 소절의 정의 [p-adic valuation and absolute value], 327–346; Ultrametric space 소절의 명제, 365–374"
     checked: original
-    note: "출처의 ℚ_p 는 이 항목과 같이 맞물린 열의 환의 분수체이다. (1)의 (i)은 출처의 명제이고 증명은 앞의 명제에서 나온다고만 적혀 있다. 표수가 0 이라는 것은 주의 [Warning] 에 있다. 출처의 지수의 정의 가운데 둘째 것이 이 항목의 것과 같고, 출처는 0 의 지수를 +∞ 로 둔다. 강한 삼각부등식은 ℤ_p 의 두 원소에 대하여 증명 없이 적혀 있다."
+    note: "출처의 ℚ_p 는 이 항목과 같이 맞물린 열의 환의 분수체이다. (1)의 (i)은 출처의 명제이고 증명은 앞의 명제에서 나온다고만 적혀 있다. 표수가 0 이라는 것은 주의 [Warning] 에 있다. 출처의 지수의 정의 가운데 둘째 것이 이 항목의 것과 같고, 출처는 0 의 지수를 +∞ 로 둔다. 강한 삼각부등식은 ℤ_p 의 두 원소에 대하여 증명 없이 적혀 있다. 같은 명제는 두 절댓값이 다르면 등호가 성립하지만 그때만 성립하는 것은 아니라고 적는다. 반례 '합의 절댓값'과 견줄 대목이다. 주의 [Warning on fraction field]는 분모로 필요한 것이 p 의 거듭제곱뿐이라고 적으며, (1)의 (i)과 같은 내용이다."
   - ref: stein-algebraic-number-theory
-    loc: "14.2.1절 p-adic Numbers 의 첫 문단 (p.148); 14.2.2절 The Field of p-adic Numbers (p.151)"
+    loc: "14.2.1절 p-adic Numbers 의 첫 문단 (p.148); 14.2절 Completeness, Corollary 14.2.4 (p.148); 14.2.2절 The Field of p-adic Numbers (p.151)"
     checked: original
-    note: "출처는 ℚ_p 를 p진 거리에 관한 ℚ 의 완비화로 정하고, 다른 길로 맞물린 원소들로 p진 정수의 환을 정하면 ℚ_p 가 그 분수체라고 적는다. 이 항목은 뒤의 길을 정의로 삼는다."
+    note: "출처는 ℚ_p 를 p진 거리에 관한 ℚ 의 완비화로 정하고, 다른 길로 맞물린 원소들로 p진 정수의 환을 정하면 ℚ_p 가 그 분수체라고 적는다. 이 항목은 뒤의 길을 정의로 삼는다. Corollary 14.2.4 는 비아르키메데스 절댓값을 완비화로 넓혀도 값의 집합이 그대로라고 진술한다. ℚ 의 p진 절댓값에 쓰면 (3)의 (ii)와 같은 내용이다. p.151 은 10진 수의 환이 체가 아니라는 것을 역원이 없는 원소로 보이며, 반례 '10 으로는 체를 얻지 못한다'와 같은 대상이다."
   - ref: mathlib4-p-adic-numbers
     loc: "NumberTheory/Padics/PadicNumbers.lean:577 (CharZero), :851 (nonarchimedean), :861 (eq_padicNorm), :866 (norm_p), :877 (norm_p_zpow), :1066 (norm_eq_zpow_neg_valuation), :1253 (norm_le_pow_iff_norm_lt_pow_add_one), :1267 (norm_le_one_iff_val_nonneg)"
     checked: original

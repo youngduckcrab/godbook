@@ -12,15 +12,15 @@ sources:
   - ref: semmes-p-adic-numbers
     loc: "p.6, 식 (38)–(40)과 그 앞뒤; p.6–7, 식 (41)–(44)"
     checked: original
-    note: "출처의 식 (39)는 이 항목과 같이 p진 정수를 절댓값이 1 이하인 p진수로 정의한다. 출처는 그 집합이 ℤ 의 ℚ_p 안의 폐포라는 것을 (7)의 (i)과 같은 뜻으로 증명하는데, 유리수로 어림한 뒤 유리수를 다시 정수로 어림하는 두 단계를 거친다. 유리수를 정수로 어림하는 데에는 등비급수를 쓴다. 이 항목은 앞 항목의 정수 어림을 쓴다. 식 (40)과 (42)는 p 의 거듭제곱의 배수 전체를 절댓값으로 나타낸 것으로 (3)의 (i)의 일부이고, 식 (44)의 cell 이 (3)의 (i)의 a 가 있는 닫힌 공이다. p진 정수가 부분환이고 p 의 배수 전체가 아이디얼이라는 것은 p.6 에 있다. 출처는 법 pʲ 의 정수의 환과 ℤ_p 를 pʲℤ_p 로 나눈 몫환이 동형이라는 것으로 적고, (5)의 사상은 식 (41) 뒤에서 말한 역함수와 같은 내용이다. 출처의 ℤ_p 가 이 항목의 p진 정수환이다."
+    note: "출처의 식 (39)는 이 항목과 같이 p진 정수를 절댓값이 1 이하인 p진수로 정의한다. 출처는 그 집합이 ℤ 의 ℚ_p 안의 폐포라는 것을 (7)의 (i)과 같은 뜻으로 증명하는데, 유리수로 어림한 뒤 유리수를 다시 정수로 어림하는 두 단계를 거친다. 유리수를 정수로 어림하는 데에는 등비급수를 쓴다. 이 항목은 앞 항목의 정수 어림을 쓴다. 식 (40)과 (42)는 p 의 거듭제곱의 배수 전체를 절댓값으로 나타낸 것으로 (3)의 (i)의 일부이고, 식 (44)의 cell 이 (3)의 (i)의 a 가 있는 닫힌 공이다. p진 정수가 부분환이고 p 의 배수 전체가 아이디얼이라는 것은 p.6 에 있다. 출처는 법 pʲ 의 정수의 환과 ℤ_p 를 pʲℤ_p 로 나눈 몫환이 동형이라는 것으로 적고, (5)의 사상은 식 (41) 뒤에서 말한 역함수와 같은 내용이다. 출처의 ℤ_p 가 이 항목의 p진 정수환이다. p.6 의 둘째 문단은 b 가 p 로 나누어떨어지지 않는 정수이면 a/b 가 p진 거리로 정수의 수열의 극한이라고 적는다. (6)의 (i)과 같은 분수를 다룬다."
   - ref: caruso-p-adic-computations
-    loc: "1.1.2절 Second definition: projective limits, Proposition 1.1 과 증명, 그 뒤의 문단 (p.5–6); 1.1.3절 Valuation and norm 의 마지막 두 문단 (p.6–7); 1.1.4절 Completeness, Proposition 1.2 의 증명의 마지막 문단 (p.7)"
+    loc: "1.1.1절 Down-to-earth definition (p.4); 1.1.2절 Second definition: projective limits, Proposition 1.1 과 증명, 그 뒤의 문단 (p.5–6); 1.1.3절 Valuation and norm 의 마지막 두 문단 (p.6–7); 1.1.4절 Completeness, Proposition 1.2 의 증명의 마지막 문단 (p.7)"
     checked: original
     note: "출처는 p진 정수를 자릿수의 무한한 형식적 합으로 정의하고, 법 pⁿ 으로 줄이는 환 준동형 π_n 을 처음 n 개의 자릿수로 정한다. (5)의 사상과 같은 것이다. 가역원의 판정 (5)의 (iv)는 Proposition 1.1 의 (a)이고, 절댓값으로 말한 (2)의 (i)은 1.1.3절의 마지막 문단에 있다. 그 문단은 p진 정수 전체가 닫힌 단위 공이고 덧셈에 닫혀 있다는 것이 실수의 경우와 다르다고 적는다. 반례 '실수의 닫힌 구간 [−1, 1]'이 같은 대비이다. 정수 전체가 p진 정수환에서 조밀하다는 (7)의 (i)의 내용은 Proposition 1.2 의 증명 안에 있고, 출처는 자릿수로 만든 부분합을 쓴다."
   - ref: chen-napkin
-    loc: "A hint of p-adic numbers 장, Algebraic perspective 절, Definition of ℤ_p 소절의 정의 [Introducing ℤ_p] 와 Constructing ℚ_p 소절의 명제 [Non-multiples of p are all invertible], tex/calculus/p-adic.tex:117–127, 199–216; 주의 [½ is an integer for p > 2], 234–243"
+    loc: "Bonus: A hint of p-adic numbers 장, Algebraic perspective 절, Definition of ℤ_p 소절의 정의 [Introducing ℤ_p] 와 Constructing ℚ_p 소절의 명제 [Non-multiples of p are all invertible], tex/calculus/p-adic.tex:117–127, 199–216; 주의 [½ is an integer for p > 2], 234–243; Analytic perspective 절, Completeness 소절의 마지막 문장, 469–473"
     checked: original
-    note: "출처의 ℤ_p 는 맞물린 열의 환이고, (1)의 (ii)에 의해 이 항목의 환과 동형이다. 가역원의 판정은 첫째 성분으로 말한다. 234–243행의 주의는 1/2 이 3진 정수라는 것이고 (6)의 (i)의 한 경우이다."
+    note: "출처의 ℤ_p 는 맞물린 열의 환이고, (1)의 (ii)에 의해 이 항목의 환과 동형이다. 가역원의 판정은 첫째 성분으로 말한다. 234–243행의 주의는 1/2 이 3진 정수라는 것이고 (6)의 (i)의 한 경우이다. 469–473행은 ℚ_p 를 완비화로 먼저 정하는 경우 ℤ_p 를 절댓값이 1 이하인 원소의 집합으로 정한다고 적는다. 이 항목의 정의와 같은 식이다."
   - ref: stein-algebraic-number-theory
     loc: "14.2.1절 p-adic Numbers 의 첫 문단 (p.148)"
     checked: original

@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처의 명제는 ℚ_p 가 완비이고 ℚ 가 ℚ_p 에서 조밀하다는 것이다. 완비성의 증명은 코시 수열이 유계이므로 상수를 곱해 p진 정수의 수열로 바꾼 뒤, 자릿수마다 그 수열이 언젠가부터 일정하다는 것을 보이고 그 일정한 자릿수를 모아 극한을 만든다. 이 항목의 (1)의 증명은 같은 길이고, 자릿수 대신 맞물린 열의 성분을 쓰며 성분마다 가장 작은 번호를 써서 정한다. 조밀성의 증명은 p진 전개를 앞의 n 자리에서 자른 정수가 원래의 수로 수렴한다는 것이고, (2)의 (i)과 (ii)의 어림과 같은 정수를 쓴다."
   - ref: stein-algebraic-number-theory
-    loc: "14.2절 Completeness, Theorem 14.2.3 (p.147); 14.2.1절 p-adic Numbers 의 첫 문단 (p.148)"
+    loc: "14.2절 Completeness, Theorem 14.2.3 (p.147); 14.2.1절 p-adic Numbers 의 첫 문단 (p.148)과 The 10-adic Numbers 소절 (p.151)"
     checked: original
-    note: "출처는 ℚ_p 를 p진 거리에 관한 ℚ 의 완비화로 정의하고, 맞물린 원소들로 만든 환의 분수체와 같다는 것을 증명 없이 적는다. (3)이 이것이다. 하나뿐이라는 것은 Theorem 14.2.3 의 마지막 문장을 이 경우에 쓴 것이다."
+    note: "출처는 ℚ_p 를 p진 거리에 관한 ℚ 의 완비화로 정의하고, 맞물린 원소들로 만든 환의 분수체와 같다는 것을 증명 없이 적는다. (3)이 이것이다. 하나뿐이라는 것은 Theorem 14.2.3 의 마지막 문장을 이 경우에 쓴 것이다. p.151 은 1/7 을 10 의 거듭제곱을 법으로 줄여 가며 10진 전개를 얻는다. 예시 '1/7 의 2진 정수 어림'이 같은 분수를 2 의 거듭제곱으로 줄이는 계산이다."
   - ref: chen-napkin
-    loc: "A hint of p-adic numbers 장, Analytic perspective 절, Completeness 소절의 정리 [ℚ_p is complete], tex/calculus/p-adic.tex:464–468; Definition 소절의 급수에 관한 문단, 394–399"
+    loc: "Bonus: A hint of p-adic numbers 장, Analytic perspective 절, Completeness 소절의 정리 [ℚ_p is complete], tex/calculus/p-adic.tex:464–468; Definition 소절의 급수에 관한 문단, 394–399"
     checked: original
     note: "출처의 정리는 ℚ_p 가 ℚ 의 완비화라는 것이고 증명은 없다. 394–399행은 p진 정수와 그 전개의 앞 n 자리의 합의 차가 pⁿ 으로 나누어떨어지므로 부분합이 그 수로 수렴한다고 적는다."
   - ref: mathlib4-p-adic-numbers

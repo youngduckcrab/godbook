@@ -19,13 +19,13 @@ sources:
     checked: original
     note: "출처는 모든 cell(p진수체의 닫힌 공)이 콤팩트하다는 것을 실수의 유계인 닫힌구간과 거의 같은 방법으로 보일 수 있다고만 적는다. (1)과 (2)의 내용이다."
   - ref: caruso-p-adic-computations
-    loc: "1.1.3절 Valuation and norm 의 끝에서 둘째 문단 (p.7)"
+    loc: "1.1.3절 Valuation and norm 의 끝에서 둘째 문단 (p.7); 1.1.5절 Tree representation (p.8)"
     checked: original
     note: "출처는 p진 정수환이 p진수체에서 열려 있고 콤팩트하다고 증명 없이 적는다. 1.1.5절(p.8)은 p진 정수환 안의 공이 모두 열려 있으면서 콤팩트하다고 적는다."
   - ref: chen-napkin
-    loc: "p-adic numbers 장, Problems 절의 문제 [ℤ_p is compact], tex/calculus/p-adic.tex:674–678"
+    loc: "Bonus: A hint of p-adic numbers 장, Problems 절의 문제 [ℤ_p is compact], tex/calculus/p-adic.tex:674–678"
     checked: original
-    note: "p진수체는 콤팩트하지 않지만 p진 정수의 공간은 콤팩트함을 보이라는 문제이다. 뒤의 것이 (1)이고, 출처는 수열로 하는 증명을 권한다. 이 항목은 열린 덮개의 정의로 직접 증명한다."
+    note: "p진수체는 콤팩트하지 않지만 p진 정수의 공간은 콤팩트함을 보이라는 문제이다. 뒤의 것이 (1)이고, 출처는 'sequential continuity' 를 쓰라고 권한다. 이 항목은 열린 덮개의 정의로 직접 증명한다."
   - ref: mathlib4-p-adic-numbers
     loc: "NumberTheory/Padics/ProperSpace.lean:48 (totallyBounded_univ), :58 (compactSpace), :67 (ProperSpace)"
     checked: original

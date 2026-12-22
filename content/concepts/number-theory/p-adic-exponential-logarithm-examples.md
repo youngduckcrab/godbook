@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 p진 정수 δ 를 지수로 하는 (1 + x)^δ 를 이항급수로 정하고, δ·log(1 + x) 가 지수함수의 수렴 범위에 들 때 exp(δ·log(1 + x)) 와 같다고 적으며 증명하지 않는다. 이 항목의 (3)은 그 범위에서 지수함수와 로그로 정하고, 이항급수와의 관계는 다루지 않는다."
   - ref: chen-napkin
-    loc: "p-adic numbers 장, Analytic perspective 절의 소절 More fun with geometric series, Theorem (Generalized binomial theorem), tex/calculus/p-adic.tex:450–456"
+    loc: "Bonus: A hint of p-adic numbers 장, Analytic perspective 절의 소절 More fun with geometric series, Theorem (Generalized binomial theorem), tex/calculus/p-adic.tex:450–456"
     checked: original
     note: "출처는 유리수 지수의 이항급수가 (1 + x)^r 로 수렴한다고 진술하고 (1 + x)^r 의 정의는 하지 않았다고 적는다. 유리수를 지수로 하는 거듭제곱이라는 점에서 (3), (4)와 겹친다."
   - ref: caruso-p-adic-computations

@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처 Proposition 1.1 의 (a)는 p진 정수가 가역일 필요충분조건이 π₁(x) 가 0 이 아닌 것이라고 진술한다. 이 항목의 (2)의 (i)이다. (b)의 증명은 0 이 아닌 p진 정수를 pⁿu 꼴로 쓸 때 자릿수 전개의 끝에 있는 0 의 개수를 n 으로 잡고, 그것이 π_n(x) = 0 인 가장 큰 정수 n 과 같다고 적는다. 이 항목은 뒤의 말에서 시작해 0 이 아닌 가장 앞의 성분의 번호로 정한다. 출처는 n 과 u 가 하나뿐이라는 것을 이 증명에서 말하지 않는다."
   - ref: chen-napkin
-    loc: "A hint of p-adic numbers 장, Algebraic perspective 절, Definition of ℤ_p 소절의 연습, Constructing ℚ_p 소절의 명제 [Non-multiples of p are all invertible] 와 그 뒤의 예, 명제 [ℚ_p looks like formal Laurent series], tex/calculus/p-adic.tex:156–158, 199–233, 266–270"
+    loc: "Bonus: A hint of p-adic numbers 장, Algebraic perspective 절, Definition of ℤ_p 소절의 연습, Constructing ℚ_p 소절의 명제 [Non-multiples of p are all invertible] 와 그 뒤의 예, 명제 [ℚ_p looks like formal Laurent series], tex/calculus/p-adic.tex:156–158, 199–233, 266–270"
     checked: original
     note: "출처는 정역이라는 것을 연습으로 남긴다. 명제의 증명은 법 p^e 의 역원들이 서로 맞물린다고 적고 까닭은 적지 않는다. 이 항목은 역원이 법마다 하나뿐이라는 것으로 그 까닭을 보인다. 뒤의 명제는 ℚ_p 의 0 이 아닌 원소가 p^k u (k 는 정수, u 는 ℤ_p 의 가역원) 꼴로 하나로 쓰인다고 증명 없이 적으며, (3)은 이 환 안에서의 그 꼴이다. 출처의 예는 3진에서 −1/2 의 성분을 구한다. 예시 '3 의 역원의 성분'과 확인 질문 'S₃ 에서 2 의 역원의 처음 네 성분은?'은 같은 종류의 계산이다."
   - ref: stein-algebraic-number-theory
-    loc: "14.2.2절 The Field of p-adic Numbers 의 첫 문단 (p.151)"
+    loc: "14.2.2절 The Field of p-adic Numbers 의 첫 문단 (p.151); 20장 Exercises 의 둘째 묶음, 연습문제 12 (p.210)"
     checked: original
-    note: "출처는 10진 수의 환이 체가 아니라는 것을, 법 2ⁿ 으로 1 이고 법 5ⁿ 으로 0 인 수를 중국인의 나머지 정리로 찾아 만든 원소로 설명하고 그 끝자리 …8212890625 를 적는다. 반례 '소수 5 대신 10 을 쓰면'의 열이 이것이다."
+    note: "출처는 10진 수의 환이 체가 아니라는 것을, 법 2ⁿ 으로 1 이고 법 5ⁿ 으로 0 인 수를 중국인의 나머지 정리로 찾아 만든 원소로 설명하고 그 끝자리 …8212890625 를 적는다. 반례 '소수 5 대신 10 을 쓰면'의 열이 이것이다. 연습문제 12 의 (a)는 서로 다른 소수 p, q 에 대해 pq진 수의 환이 ℚ_p × ℚ_q 와 동형임을 보이라는 문제이고, 출처는 10진 수의 환이 ℚ₂ × ℚ₅ 와 동형이라는 근거로 이 문제를 가리킨다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

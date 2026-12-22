@@ -11,15 +11,15 @@ requires: [set, function, recursion-theorem, prime-number, prime-power-divisors,
 proof: full
 sources:
   - ref: caruso-p-adic-computations
-    loc: "1.1.1절 Down-to-earth definition (p.3–5); 1.1.2절 Second definition: projective limits 의 사상 π_n 과 ψ (p.5); Proposition 1.1 의 증명 (b) (p.6)"
+    loc: "1.1.1절 Down-to-earth definition (p.3–5); 1.1.2절 Second definition: projective limits 의 사상 π_n 과 ψ (p.5); Proposition 1.1 의 증명 (b) (p.6); 1.1.5절 Tree representation (p.8–9)"
     checked: original
-    note: "출처에서는 자릿수의 무한한 형식적 합이 p진 정수의 정의이고, 맞물린 열과의 일대일대응 ψ 는 법 pⁿ 의 동치류를 대표하는 0 이상 pⁿ 미만의 정수를 p진법으로 써서 만든다. 이 항목은 절댓값으로 정한 p진 정수에서 출발하므로 (1)과 (2)가 증명할 정리가 된다. 출처는 자릿수를 낮은 자리가 오른쪽에 오게 쓰고, 이 항목은 낮은 자리부터 왼쪽에서 오른쪽으로 적는다. 어느 자리부터 0 인 것이 음이 아닌 정수라는 (5)의 내용, 끝의 0 이 n 개 이상인 것이 pⁿ 의 배수라는 (3)의 (ii)의 내용이 p.4 에 있다. 0 이 아닌 p진 정수에서 끝의 0 을 떼어 가역원을 얻는 것이 p.6 의 (b)의 증명이다. p.4–5 는 유한 개의 음의 자리를 허락하여 p진수를 정의하고, (6)이 이에 해당한다."
+    note: "출처에서는 자릿수의 무한한 형식적 합이 p진 정수의 정의이고, 맞물린 열과의 일대일대응 ψ 는 법 pⁿ 의 동치류를 대표하는 0 이상 pⁿ 미만의 정수를 p진법으로 써서 만든다. 이 항목은 절댓값으로 정한 p진 정수에서 출발하므로 (1)과 (2)가 증명할 정리가 된다. 출처는 자릿수를 낮은 자리가 오른쪽에 오게 쓰고, 이 항목은 낮은 자리부터 왼쪽에서 오른쪽으로 적는다. 어느 자리부터 0 인 것이 음이 아닌 정수라는 (5)의 내용, 끝의 0 이 n 개 이상인 것이 pⁿ 의 배수라는 (3)의 (ii)의 내용이 p.4 에 있다. 0 이 아닌 p진 정수에서 끝의 0 을 떼어 가역원을 얻는 것이 p.6 의 (b)의 증명이다. p.4–5 는 유한 개의 음의 자리를 허락하여 p진수를 정의하고, (6)이 이에 해당한다. 1.1.5절은 법 pʰ 으로 합동인 것이 끝의 h 자리가 같은 것이고 두 p진 정수의 거리가 나무에서 두 경로가 갈라지는 높이 h 로 p^{−h} 이라고 적는다. (3)의 (i), 확인 질문 '어떤 p진 정수의 자릿수를 하나만 바꾸면 얼마나 움직이는가?'와 같은 발상이다."
   - ref: stein-algebraic-number-theory
     loc: "15.1절 Finite Residue Field Case, Lemma 15.1.2 와 증명, Example 15.1.3 (p.158); 14.2.2절 The Field of p-adic Numbers 의 마지막 식 (p.151)"
     checked: original
     note: "출처의 보조정리는 잉여체가 유한한 완비 이산 절댓값의 정수환에서 대표의 집합을 하나 정해 전개를 말하고, 자릿수를 하나씩 떼어 내는 것으로 증명한다. 전개가 수렴하고 모든 자릿수열이 나온다는 것은 진술에 들어 있지만 증명에서 따로 다루지 않는다. Example 15.1.3 이 대표로 0 부터 p − 1 까지의 정수를 잡은 경우이고, 받아올림을 하는 덧셈의 예가 이어진다. p.151 의 식이 (6)의 꼴이다."
   - ref: chen-napkin
-    loc: "A hint of p-adic numbers 장, Algebraic perspective 절, Base p expansion 소절, tex/calculus/p-adic.tex:160–195; Constructing ℚ_p 소절의 로랑 급수 꼴, 271–279; Analytic perspective 절, Definition 소절의 급수에 관한 문단, 394–399"
+    loc: "Bonus: A hint of p-adic numbers 장, Algebraic perspective 절, Base p expansion 소절, tex/calculus/p-adic.tex:160–195; Constructing ℚ_p 소절의 로랑 급수 꼴, 271–279; Analytic perspective 절, Definition 소절의 급수에 관한 문단, 394–399"
     checked: original
     note: "출처는 k 번째 성분이 정해졌을 때 다음 성분의 선택이 p 가지라는 것에서 전개를 얻고, 등식을 법 pᵉ 마다 성립하는 것으로 먼저 읽은 뒤 394–399행에서 극한으로 다시 읽는다. 뒤의 문단이 (1)의 수렴이다. 271–279행이 (6)의 꼴이다."
   - ref: mathlib4-p-adic-numbers

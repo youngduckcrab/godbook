@@ -11,21 +11,21 @@ requires: [maximum-of-finite-set, prime-number, p-adic-numbers, finite-sums-in-a
 proof: full
 sources:
   - ref: caruso-p-adic-computations
-    loc: "1.1절, Corollary 1.3, p.7"
+    loc: "1.1.4절 Completeness, Corollary 1.3 과 증명 (p.7)"
     checked: original
     note: "출처는 (2)를 진술하고 증명한다. 부분합의 차를 강한 삼각부등식으로 재어 부분합이 코시 수열임을 보이는 증명이고, 이 항목은 같은 셈을 초거리 공간의 코시 수열 항목의 (1)에 맡긴다."
   - ref: semmes-p-adic-numbers
-    loc: "p.5, 식 (34)–(37)"
+    loc: "p.5, 식 (31), 식 (34)–(37)과 그 앞뒤"
     checked: original
-    note: "출처는 급수의 수렴을 부분합의 수렴으로 정하고, 부분합이 코시 수열인 것과 항이 0 으로 수렴하는 것이 같다고 적는다. 식 (34)가 이 항목의 (4)의 (i)이고, 식 (35)–(37)이 (5)의 등비급수이다."
+    note: "출처는 급수의 수렴을 부분합의 수렴으로 정하고, 부분합이 코시 수열인 것과 항이 0 으로 수렴하는 것이 같다고 적는다. 식 (34)가 이 항목의 (4)의 (i)이고, 식 (35)–(37)이 (5)의 등비급수이다. 식 (31)은 이웃한 두 항의 차가 0 으로 가는 것과 코시 수열인 것이 같다는 것이고, (2)의 증명과 같은 발상이다."
   - ref: chen-napkin
-    loc: "p-adic numbers 장, Analytic perspective 절과 그 소절 More fun with geometric series, tex/calculus/p-adic.tex:383–440"
+    loc: "Bonus: A hint of p-adic numbers 장, Analytic perspective 절과 그 소절 More fun with geometric series, tex/calculus/p-adic.tex:382–440"
     checked: original
-    note: "383–395줄이 급수의 수렴을 정하고, 396–401줄이 자릿수로 만든 급수가 그 p진 정수로 수렴한다고 적는다. 이 항목의 (1)과 겹친다. 406–413줄이 (2)이며 바로 뒤에서 실수의 조화급수와 견준다. 반례 '실수의 조화급수'와 겹친다. 431–440줄의 등비급수는 (5)와 겹친다."
+    note: "382–393행이 급수의 수렴을 정하고, 394–399행이 자릿수로 만든 급수가 그 p진 정수로 수렴한다고 적는다. 이 항목의 (1)과 겹친다. 404–410행이 (2)이고 증명은 413–425행에 있으며 411행에서 실수의 조화급수와 견준다. 반례 '실수의 조화급수'와 겹친다. 430–440행의 등비급수는 (5)와 겹친다. 출처의 등비급수는 x 가 p진 정수이고 |x|_p < 1 일 때의 식이다."
   - ref: de-gosson-p-adic-differential-equations
-    loc: "3절, 식 (3.2), p.6"
+    loc: "3절, 식 (3.2), p.6; 5절, 식 (5.2), p.10 과 식 (5.6) 뒤의 문장, p.11"
     checked: original
-    note: "식 (3.2)에 x = 1 을 넣으면 n·n! 의 급수의 합이 −1 이라는 식이 된다. 예시 '모든 소수 p 에서 합이 −1 인 급수'와 겹친다."
+    note: "식 (3.2)에 x = 1 을 넣으면 n·n! 의 급수의 합이 −1 이라는 식이 된다. 예시 '모든 소수 p 에서 합이 −1 인 급수'와 겹친다. 식 (5.2)에 x = 1 을 넣어도 같은 식이고, p.11 은 정수를 넣어 얻는 합이 모든 ℚ_p 에서 성립한다고 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -21,7 +21,7 @@ sources:
   - ref: stein-algebraic-number-theory
     loc: "15.1절 Finite Residue Field Case 의 첫 두 문단과 Lemma 15.1.1 (p.157–158)"
     checked: original
-    note: "출처는 완비화의 정수환에서 절댓값이 1 보다 작은 원소 전체가 원소 하나로 생성되는 극대 아이디얼이고, 그것으로 나눈 몫환이 완비화하기 전의 몫환과 동형이라는 것을 증명한다. 유리수체의 p진 절댓값에 쓰면 (3)의 (ii)와 (5)의 (i)의 n = 1 인 경우이다. 출처는 유리수체의 경우를 따로 쓰지 않고, 잉여류체가 유한체인 여러 체를 한꺼번에 다룬다."
+    note: "출처는 완비화의 정수환에서 절댓값이 1 보다 작은 원소 전체가 원소 하나로 생성되는 극대 아이디얼이고, 그것으로 나눈 몫환이 완비화하기 전의 몫환과 동형이라는 것을 증명한다. 유리수체의 p진 절댓값에 쓰면 (3)의 (ii)와 (5)의 (i)의 n = 1 인 경우이다. 출처는 잉여류체가 유한체인 여러 체를 한꺼번에 다루고, 유리수체의 p진 절댓값을 그 예로 든다."
   - ref: mathlib4-p-adic-numbers
     loc: "NumberTheory/Padics/PadicIntegers.lean:526 (maximalIdeal_eq_span_p), :534 (prime_p), :539 (irreducible_p), :546 (ideal_eq_span_pow_p)"
     checked: original

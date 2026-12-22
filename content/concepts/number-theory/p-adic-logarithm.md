@@ -11,9 +11,9 @@ requires: [convergent-sequence-is-bounded, prime-number, p-adic-numbers, p-adic-
 proof: full
 sources:
   - ref: caruso-mezzarobba-p-adic-functions
-    loc: "3.1절 Logarithm, p.3 (Lemma 3.1 은 p.3–4)"
+    loc: "3.1절 Logarithm, p.3–4"
     checked: original
-    note: "출처는 ℚ_p 의 유한 확대체 위에서 p진 로그를 log(1 − t) = −Σ t^i/i 로 정하고, 1 을 중심으로 하는 열린 단위 원판에서 수렴한다고 적는다. t = −x 로 두면 이 항목의 급수이다. 곱을 합으로 바꾸는 성질은 값을 계산하는 알고리즘에서 증명 없이 쓴다(p.4)."
+    note: "출처는 ℚ_p 의 유한 확대체 위에서 p진 로그를 log(1 − t) = −Σ t^i/i 로 정하고, 1 을 중심으로 하는 열린 단위 원판에서 수렴한다고 적는다. t = −x 로 두면 이 항목의 급수이다. 곱을 합으로 바꾸는 성질은 값을 계산하는 알고리즘에서 증명 없이 쓴다(p.4). Lemma 3.3 의 증명(p.4)은 u^i/i 의 지수를 i·val(u) − log_p i 이상으로 어림한다. 거기의 log_p 는 밑이 p 인 실수의 로그이다. (1)의 수렴과 같은 어림이다."
   - ref: sarkar-p-adic-logarithm
     loc: "1절 Introduction and Motivation, p.1"
     checked: original
