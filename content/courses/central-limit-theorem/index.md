@@ -6,9 +6,8 @@ level: undergrad
 order: 35
 track: 해석
 requires: [language-of-math, number-theory-intro, number-theory-3, analytic-number-theory-intro, linear-algebra, analysis-intro, linear-algebra-2, riemann-integral, improper-integrals, series-and-power-series, lebesgue-integration, combinatorics-and-graphs, group-actions-and-sylow, polynomials-fields-and-galois, complex-numbers, discrete-probability, stirling-and-de-moivre-laplace, abstract-algebra]
-status: in-progress
-planned_units:
-  - 포아송, 순열, 기하분포의 정규 근사
+status: complete
+planned_units: []
 ---
 
 공정한 동전을 여러 번 던져 앞면의 수를 세고 표준화하면, 그 확률은 표준정규 누적함수 $\Phi(x)$의 값에 가까워집니다. 이것이 드무아브르–라플라스 정리였습니다. 동전 대신 주사위를 던지거나, 값마다 확률이 제각각인 확률변수를 더하면 어떻게 될까요? 답은 같습니다. 같은 분포를 따르는 서로 독립인 확률변수를 많이 더해 표준화하면, 더한 것이 무엇이었든 분산이 있고 $0$이 아니기만 하면 그 누적분포함수는 모든 점에서 $\Phi(x)$로 수렴합니다. 이것이 중심극한정리이고, 이 강의의 목표입니다.
