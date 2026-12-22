@@ -5,6 +5,7 @@ number-theory: { title: 정수론, title_en: Number theory, msc: "11" }
 linear-algebra: { title: 선형대수, title_en: Linear and multilinear algebra, msc: "15" }
 group-theory: { title: 군론, title_en: Group theory, msc: "20" }
 ring-theory: { title: 환론, title_en: Rings and algebras, msc: "13/16" }
+lie-groups: { title: 리 군과 리 대수, title_en: Lie groups and Lie algebras, msc: "17/22" }
 field-theory: { title: 체론, title_en: Field theory, msc: "12" }
 real-analysis: { title: 실해석, title_en: Real functions, msc: "26" }
 measure-theory: { title: 측도와 적분, title_en: Measure and integration, msc: "28" }
