@@ -33,7 +33,7 @@ added: 2026-12-22
 ---
 
 :::statement
-$n$은 자연수이고 $\mathbb{R}^n$에는 [[standard-inner-product|표준내적]] $\langle \cdot, \cdot \rangle$과 [[euclidean-metric-on-rn|ℝⁿ 의 유클리드 거리]]를 주며, $U$는 $\mathbb{R}^n$의 [[open-set-in-metric-space|열린집합]]이다. 사상 $F : U \to \mathbb{R}^n$의 $i$번째 성분을 $F_i$로 쓴다. 벡터장은 연속인 사상이고([[vector-field-and-line-integral|벡터장의 선적분]]), 연속미분가능한 벡터장은 [[curl-free-vector-field|회전이 없는 벡터장]]의 것이다. $a \in \mathbb{R}^n$의 일 형식 ${\operatorname{wk}_a}$와 유량 형식 ${\operatorname{fl}_a}$, 번호의 집합 $I_i = \{1, \dots, n\} - \{i\}$는 [[forms-on-r3-and-cross-product|ℝ³ 의 교대형식과 외적]]의 것이고, 형식과 그 연산은 [[differential-form|미분형식]], 외미분은 [[exterior-derivative|외미분]]의 것이다. 두 번 연속미분가능과 $\partial_i\partial_j g$는 [[second-partial-derivatives|이계 편도함수]]의 것이다. 함수나 사상의 합, 곱, 내적은 점마다 한다.
+$n$은 자연수이고 $\mathbb{R}^n$에는 [[standard-inner-product|표준내적]] $\langle \cdot, \cdot \rangle$과 [[euclidean-metric-on-rn|ℝⁿ 의 유클리드 거리]]를 주며, $U$는 $\mathbb{R}^n$의 [[open-set-in-metric-space|열린집합]]이다. 사상 $F : U \to \mathbb{R}^n$의 $i$번째 성분을 $F_i$로 쓴다. 벡터장은 연속인 사상이고([[vector-field-and-line-integral|벡터장의 선적분]]), 연속미분가능한 벡터장은 [[curl-free-vector-field|회전이 없는 벡터장]]의 것이다. $a \in \mathbb{R}^n$의 일 형식 ${\operatorname{wk}_a}$와 유량 형식 ${\operatorname{fl}_a}$, 번호의 집합 $I_i = \{1, \dots, n\} - \{i\}$는 [[forms-on-r3-and-cross-product|벡터 끼워 넣기와 ℝ³ 의 교대형식]]의 것이고, 형식과 그 연산은 [[differential-form|미분형식]], 외미분은 [[exterior-derivative|외미분]]의 것이다. 두 번 연속미분가능과 $\partial_i\partial_j g$는 [[second-partial-derivatives|이계 편도함수]]의 것이다. 함수나 사상의 합, 곱, 내적은 점마다 한다.
 
 **벡터장의 두 형식.** $F : U \to \mathbb{R}^n$이 사상일 때, $x$에서의 값이 $F(x)$의 일 형식 ${\operatorname{wk}_{F(x)}}$인 $U$ 위의 $1$-형식을 ${\operatorname{wk}_F}$로, $x$에서의 값이 $F(x)$의 유량 형식 ${\operatorname{fl}_{F(x)}}$인 $U$ 위의 $(n - 1)$-형식을 ${\operatorname{fl}_F}$로 쓰고, 각각 $F$의 **일 형식**, **유량 형식**이라 한다.
 
@@ -167,7 +167,7 @@ $gF$의 유량 형식은 $g\,{\operatorname{fl}_F}$이고, $F \times G$의 유�
 :::
 
 :::proof
-이 증명에서 "외적 항목"은 [[forms-on-r3-and-cross-product|ℝ³ 의 교대형식과 외적]]이고, $\nu = dx_1 \wedge \cdots \wedge dx_n$으로 쓴다.
+이 증명에서 "외적 항목"은 [[forms-on-r3-and-cross-product|벡터 끼워 넣기와 ℝ³ 의 교대형식]]이고, $\nu = dx_1 \wedge \cdots \wedge dx_n$으로 쓴다.
 
 **(1)** (i) 두 식은 점마다 외적 항목의 (5)이다. 그 (5)에 의해 $a$를 ${\operatorname{wk}_a}$나 ${\operatorname{fl}_a}$로 보내는 함수는 $\mathbb{R}^n$에서 $\operatorname{Alt}^1(\mathbb{R}^n)$, $\operatorname{Alt}^{n-1}(\mathbb{R}^n)$으로 가는 동형사상이므로, 형식의 점마다의 값에 대응하는 벡터가 하나씩 있다. (ii) 계수함수는 $F_i$이거나 $(-1)^{i-1}F_i$이고, 사상이 $r$번 연속미분가능한 것은 성분이 그런 것이다. [[rules-for-k-times-continuously-differentiable-maps|계산 규칙]]의 (2)에 의해 부호는 상관없다. (iii) 앞의 두 등식은 (i)의 동형사상이 선형이라는 것이고, 제한은 값을 바꾸지 않는다. (iv) $n = 1$이면 외적 항목의 (4)와 (5), $n = 2$이면 $I_1 = \{2\}$, $I_2 = \{1\}$을 (i)에 넣은 것, $n = 3$이면 외적 항목의 (7)의 (i)이다.
 
