@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Computability/{Reduce,Halting,RE}.lean"
+edition: "master 가지 (2026-12-22 에 받음, 커밋 번호 미확인)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0
+note: "loc 은 <파일>.lean:<줄>이다. sha256: Reduce.lean a5de176771552c796e0763777434852dd319c127b5ff49d6e90901397479ddb9, Halting.lean 1be436bfd218f62bb1b1d911ce828d944ce94e628ae601aa9f4fbbc0c43fb64f, RE.lean 58626d28a8004f802dc320d4d05b0a1d4c829d85f28a27d2db1c05702c5a3e4c. 앞 강의에서 쓴 mathlib4-computability 와 받은 날이 달라 따로 둔다."
