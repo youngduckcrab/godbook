@@ -8,8 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, abstract-algebra, topology-intro, group-actions-and-sylow, polynomials-fields-and-galois, riemann-integral, metric-spaces-and-completeness, combinatorics-and-graphs, multivariable-analysis, multivariable-analysis-2, complex-numbers, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces]
 status: in-progress
 planned_units:
-  - 스토크스 정리
-  - 면적분과 고전적 스토크스 정리
   - 조화함수와 역제곱 벡터장
 ---
 
