@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, combinatorics-and-graphs, topology-intro, topology-2, complex-numbers, complex-analysis, homotopy-and-fundamental-group, discrete-probability, mathematical-logic-intro, computability-and-incompleteness, polynomials-fields-and-galois, modules-over-euclidean-domains, category-theory-intro, matrix-groups-and-lie-algebras, simplicial-homology, simplicial-homology-2, metric-spaces-and-completeness, linear-algebra-3, multivariable-analysis, differential-geometry-of-curves, riemann-integral, linear-algebra-4, set-theory-size-order-choice, complex-linear-algebra]
 status: in-progress
 planned_units:
-  - 판 카펜 정리
   - 피복의 분류
 ---
 
