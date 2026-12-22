@@ -11,19 +11,19 @@ requires: [zeta-on-the-punctured-plane, completed-zeta-function, gamma-limit-pro
 proof: full
 sources:
   - ref: gelbart-miller-riemann-zeta
-    loc: "1절, p.3; 2.1절 Mellin Transforms of Theta Functions, (2.8), Theorem 2.1, pp.6–8"
+    loc: "1절 Introduction, p.3; 2절 Riemann's Integral Representation (1859), (2.1)–(2.7), pp.5–6; 2.1절 Mellin Transforms of Theta Functions, (2.8), Theorem 2.1, pp.6–8"
     checked: original
     note: "출처는 ξ(s) = π^(−s/2)Γ(s/2)ζ(s) = ξ(1 − s) 로 적고, (2.10)의 적분 표시가 s 와 1 − s 를 바꾸어도 그대로라는 것으로 증명한다. 이 항목의 증명과 같은 길이다. 출처는 pp.5–6 에서 이 등식을 얻는 형식적인 논법을 먼저 보인다."
   - ref: perez-marco-riemann-hypothesis
-    loc: "2.3절 First proof of the functional equation, pp.11–12; 2.4절 Second proof of the functional equation, pp.12–13"
+    loc: "2.2절 Value at negative integers, p.10; 2.3절 First proof of the functional equation, pp.11–12; 2.4절 Second proof of the functional equation, pp.12–13"
     checked: original
-    note: "출처는 증명을 둘 싣는다. 첫째는 경로 적분으로 사인과 Γ(1 − s) 가 든 꼴 (2.1)을 얻고 감마함수의 공식으로 (2)의 꼴로 고친다(p.12). 둘째가 세타 함수를 쓰는 증명이고 이 항목과 같은 길이다. 출처는 이 등식이 적어도 정수에서의 값에 대해서는 오일러의 글에 이미 있다고 적는다(p.11)."
+    note: "출처는 증명을 둘 싣는다. 첫째는 경로 적분으로 사인과 Γ(1 − s) 가 든 꼴 (2.1)을 얻고 감마함수의 공식으로 (2)의 꼴로 고친다(p.12). 둘째가 세타 함수를 쓰는 증명이고 이 항목과 같은 길이다. 출처는 이 등식이 적어도 정수에서의 값에 대해서는 오일러의 글에 이미 있다고 적는다(p.11). 2.2절은 ζ(−1) = −1/12 과 ζ(−2) = 0 을 베르누이 수로 구하고, 예시 's = 2 를 넣기' 와 's = 3 을 넣기' 는 같은 값을 함수 방정식으로 구한다. p.11 은 거꾸로 음의 정수에서의 값과 (2.1)에서 양의 짝수에서의 값을 얻는다. p.12 는 Re s > 1 에 영점이 없다는 것과 대칭으로 ξ 의 영점의 자리를 좁히는데, 확인 질문 '음의 짝수 밖에서 0 이 될 수 있나요?' 와 같은 생각이다."
   - ref: mathlib4-zeta
-    loc: "completedRiemannZeta_one_sub (RiemannZeta.lean:103–107), riemannZeta_one_sub (RiemannZeta.lean:175–179)"
+    loc: "completedRiemannZeta_one_sub (RiemannZeta.lean:103–107), riemannZeta_one_sub (RiemannZeta.lean:175–179), riemannZeta_neg_two_mul_nat_add_one (171–173)"
     checked: original
-    note: "앞의 것이 완비된 함수의 등식이다. 뒤의 것은 ζ(1 − s) 를 코사인과 Γ(s), ζ(s) 로 적는 꼴로, s 가 0 이하의 정수가 아니고 1 이 아니라는 가정을 둔다."
+    note: "앞의 것이 완비된 함수의 등식이다. 뒤의 것은 ζ(1 − s) 를 코사인과 Γ(s), ζ(s) 로 적는 꼴로, s 가 0 이하의 정수가 아니고 1 이 아니라는 가정을 둔다. 마지막 것은 음의 짝수에서 값이 0 이라는 정리이고, 예시 's = 3 을 넣기' 의 ζ(−2) = 0 이 그 한 경우이다."
   - ref: loeffler-stoll-formalizing-zeta
-    loc: "3.3절, p.51"
+    loc: "3.3절 Generalizations, p.51"
     checked: original
     note: "변환식을 만족하는 두 함수의 쌍에서 멜린 변환의 함수 방정식을 얻는 일반적인 꼴을 적고, 세타 함수를 그 보기로 든다."
 status: reviewed

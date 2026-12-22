@@ -11,19 +11,19 @@ requires: [theta-tail-integral, completed-zeta-function, gamma-limit-product, ex
 proof: full
 sources:
   - ref: mathlib4-zeta
-    loc: "riemannZeta_eq_completedRiemannZeta₀ (RiemannZeta.lean:157–160), riemannZeta_eq_mul_completedRiemannZeta₀ (162–169), riemannZeta_def_of_ne_zero (153–155), differentiableAt_riemannZeta (137–139), zeta_eq_tsum_one_div_nat_cpow (204–210), riemannZeta_residue_one (241–243)"
+    loc: "riemannZeta_eq_completedRiemannZeta₀ (RiemannZeta.lean:157–160), riemannZeta_eq_mul_completedRiemannZeta₀ (162–169), riemannZeta_def_of_ne_zero (153–155), differentiableAt_riemannZeta (137–139), riemannZeta_zero (149–151), riemannZeta_neg_two_mul_nat_add_one (171–173), zeta_eq_tsum_one_div_nat_cpow (204–210), riemannZeta_residue_one (241–243)"
     checked: original
-    note: "둘째 정리는 s = 0 을 따로 떼지 않는 식으로 제타 함수를 적는다. 분모에 Γ(s/2 + 1) 을 쓰고 분자에서 1/s 을 없앤 꼴이고, 𝖦(s/2 + 1) = 1/Γ(s/2 + 1) 로 옮기면 이 항목의 h 의 식을 정리한 것과 같다. 그 밖의 것은 차례로 s ≠ 0 에서의 정의식, 1 이 아닌 점에서의 미분가능, Re s > 1 에서의 급수, s → 1 일 때 (s − 1)ζ(s) 가 1 로 수렴한다는 것이다."
+    note: "둘째 정리는 s = 0 을 따로 떼지 않는 식으로 제타 함수를 적는다. 분모에 Γ(s/2 + 1) 을 쓰고 분자에서 1/s 을 없앤 꼴이고, 𝖦(s/2 + 1) = 1/Γ(s/2 + 1) 로 옮기면 이 항목의 h 의 식을 정리한 것과 같다. 그 밖의 것은 차례로 s ≠ 0 에서의 정의식, 1 이 아닌 점에서의 미분가능, ζ(0) = −1/2, 음의 짝수에서의 값이 0 이라는 것, Re s > 1 에서의 급수, s → 1 일 때 (s − 1)ζ(s) 가 1 로 수렴한다는 것이다. 예시 's = 0 을 넣기' 와 's = −2 를 넣기' 의 값이 이 가운데 있다."
   - ref: gelbart-miller-riemann-zeta
-    loc: "2.1절 Mellin Transforms of Theta Functions, Theorem 2.1, pp.7–8; 2.3절, p.12"
+    loc: "2.1절 Mellin Transforms of Theta Functions, Theorem 2.1, pp.7–8; 2.3절 Hamburger's Converse Theorem (1921), p.12; 2.4절 The Phragmen-Lindelöf Principle and Convexity Bounds, Lemma 2.1 의 증명, p.13"
     checked: original
-    note: "출처는 완비된 함수의 성질로 제타 함수의 연장을 얻는다. 2.3절 끝에서 1/(sΓ(s/2)) 을 곱해 (s − 1)ζ(s) 가 정함수라는 것을 말한다. (4)에 대응한다."
+    note: "출처는 완비된 함수의 성질로 제타 함수의 연장을 얻는다. 2.3절 끝에서 1/(sΓ(s/2)) 을 곱해 (s − 1)ζ(s) 가 정함수라는 것을 말한다. (4)에 대응한다. (5)의 등식은 Lemma 2.1 의 증명 끝에서 급수가 실수에서 실숫값이라는 것과 반사 원리로 얻는다."
   - ref: perez-marco-riemann-hypothesis
-    loc: "2.1절 Meromorphic extension, pp.8–10"
+    loc: "2.1절 Meromorphic extension, pp.8–10; 2.2절 Value at negative integers, p.10"
     checked: original
-    note: "출처는 다른 길로 넓힌다. 1/(exp(x) − 1) 의 적분을 복소평면의 경로 적분으로 바꾸어 전체로 넓히고, 1 이 유수가 1 인 단순극이라고 결론짓는다(p.10). (3)과 같은 결론이다."
+    note: "출처는 다른 길로 넓힌다. 1/(exp(x) − 1) 의 적분을 복소평면의 경로 적분으로 바꾸어 전체로 넓히고, 1 이 유수가 1 인 단순극이라고 결론짓는다(p.10). (3)과 같은 결론이다. 2.2절은 베르누이 수로 ζ(0) = −1/2 과 음의 짝수에서의 값 0 을 구한다. 예시 's = 0 을 넣기', 's = −2 를 넣기' 와 같은 값이다."
   - ref: loeffler-stoll-formalizing-zeta
-    loc: "1.1절, p.44; 5절, p.53"
+    loc: "1.1절 Mathematical background, p.44; 5절 Pitfalls: totalizing functions, p.53"
     checked: original
     note: "1.1절은 ℂ − {1} 위의 정칙함수로 Re s > 1 에서 급수의 합과 같은 것이 하나뿐이라는 말로 제타 함수를 정한다. (1)의 (iii)과 같은 내용이다. 5절의 셋째 단계는 π^(s/2)/Γ(s/2) 를 곱해 제타 함수를 정하고 s = 0 에서는 값을 바로잡는다고 적는다."
 status: reviewed

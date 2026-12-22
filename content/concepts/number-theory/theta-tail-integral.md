@@ -11,19 +11,19 @@ requires: [theta-function, complex-power-of-a-positive-real, exponential-functio
 proof: full
 sources:
   - ref: perez-marco-riemann-hypothesis
-    loc: "2.4절 Second proof of the functional equation, p.13"
+    loc: "2.3절 First proof of the functional equation 의 끝, p.12; 2.4절 Second proof of the functional equation, p.13"
     checked: original
-    note: "1 부터 무한대까지 ψ(x)(x^(s/2) + x^((1−s)/2)) 을 dx/x 로 적분한 것이 𝖶(s) 이다. ψ 는 이 사이트의 (𝖳 − 1)/2 이다. 출처는 이 꼴이 s 를 1 − s 로 바꾸어도 변하지 않는다고 말한다."
+    note: "1 부터 무한대까지 ψ(x)(x^(s/2) + x^((1−s)/2)) 을 dx/x 로 적분한 것이 𝖶(s) 이다. ψ 는 이 사이트의 (𝖳 − 1)/2 이다. 출처는 이 꼴이 s 를 1 − s 로 바꾸어도 변하지 않는다고 말한다. 2.3절 끝은 이 함수에서 얻는 ξ 의 대칭을 Ξ(t) = ξ(1/2 + it) 의 켤레에 관한 등식으로 적고, p.13 은 Ξ(t) 를 코사인이 든 적분으로 쓴다. 확인 질문 '실수부가 1/2 인 점에서의 값' 과 같은 생각이다."
   - ref: gelbart-miller-riemann-zeta
     loc: "2.1절 Mellin Transforms of Theta Functions, (2.10), (2.11), Theorem 2.1 의 증명, pp.7–8"
     checked: original
-    note: "(2.10)의 적분이 𝖶(s) 이고 출처의 θ(it) − 1/2 이 (𝖳(t) − 1)/2 이다. 출처는 t ≥ 1 에서 θ(it) − 1/2 가 exp(−πt) 의 상수배 이하라는 (2.11)로 적분이 모든 s 에서 수렴한다는 것을 얻는다."
+    note: "(2.10)의 적분이 𝖶(s) 이고 출처의 θ(it) − 1/2 이 (𝖳(t) − 1)/2 이다. 출처는 t ≥ 1 에서 θ(it) − 1/2 가 exp(−πt) 의 상수배 이하라는 (2.11)로 적분이 모든 s 에서 수렴한다는 것과 세로 띠에서 유계인 정함수라는 것을 얻고, 1 − s 로 바꾸는 대칭을 (2.10)의 꼴에서 읽는다(p.8)."
   - ref: mathlib4-zeta
     loc: "completedRiemannZeta₀ (RiemannZeta.lean:62–63), differentiable_completedZeta₀ (RiemannZeta.lean:88–90), completedRiemannZeta₀_one_sub (RiemannZeta.lean:97–101)"
     checked: original
     note: "completedRiemannZeta₀ 에 대해 정함수라는 것과 1 − s 에서의 값이 같다는 것을 증명한다. (2)와 (3)에 대응한다."
   - ref: loeffler-stoll-formalizing-zeta
-    loc: "5절, p.53"
+    loc: "5절 Pitfalls: totalizing functions, p.53"
     checked: original
     note: "제타 함수를 정의하는 세 단계 가운데 첫 단계의 함수로, ℂ 전체에서 정칙이라고 적는다. 그 자리의 식에는 t 의 거듭제곱이 t^(s/2) + t^((1−s)/2) 이고 dt 로 적분하는 것으로 인쇄되어 있다. 이 항목과 Gelbart–Miller 의 (2.10)에서는 지수가 각각 1 만큼 작다."
 status: reviewed

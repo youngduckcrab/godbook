@@ -11,13 +11,13 @@ requires: [theta-tail-integral, completed-zeta-function, zeta-on-the-punctured-p
 proof: full
 sources:
   - ref: perez-marco-riemann-hypothesis
-    loc: "2.3절 First proof of the functional equation, p.12; 2.4절, p.13"
+    loc: "2.3절 First proof of the functional equation, p.12; 2.4절 Second proof of the functional equation, p.13"
     checked: original
-    note: "출처는 1 에서의 극을 없애면서 대칭을 지키려고 s(s − 1) 을 곱한다고 말하고, 앞에 1/2 을 붙인 ξ(s) = s(s − 1)π^(−s/2)Γ(s/2)ζ(s)/2 를 쓴다. 1/2 은 'only there for historical reasons' 라고 적는다. 이 항목의 E 는 출처의 ξ 의 2 배이다. p.13 의 ξ 의 적분 표시가 이 항목의 정의식의 절반이다. ξ(s) = ξ(1 − s) 와 ξ 가 정함수라는 것도 p.12 에 있다. 출처는 ξ 의 위수가 1 이라는 것까지 적는데 이 항목은 다루지 않는다."
+    note: "출처는 1 에서의 극을 없애면서 대칭을 지키려고 s(s − 1) 을 곱한다고 말하고, 앞에 1/2 을 붙인 ξ(s) = s(s − 1)π^(−s/2)Γ(s/2)ζ(s)/2 를 쓴다. 1/2 은 'only there for historical reasons' 라고 적는다. 이 항목의 E 는 출처의 ξ 의 2 배이다. p.13 의 ξ 의 적분 표시가 이 항목의 정의식의 절반이다. ξ(s) = ξ(1 − s) 와 ξ 가 정함수라는 것도 p.12 에 있고, (3)의 켤레 등식은 Ξ(t) = ξ(1/2 + it) 에 관한 꼴로 적혀 있다. 출처는 ξ 의 위수가 1 이라는 것까지 적는데 이 항목은 다루지 않는다."
   - ref: gelbart-miller-riemann-zeta
-    loc: "2.3절, Proposition 2.3, pp.11–12"
+    loc: "2.3절 Hamburger's Converse Theorem (1921), Proposition 2.3, p.11 과 절의 마지막 문단, p.12"
     checked: original
-    note: "s(s − 1)π^(−s/2)Γ(s/2)ζ(s) 가 정함수이고 위수가 1 이라는 명제이다. 정함수라는 것은 Theorem 2.1 에서 온다. 출처의 함수에는 1/2 이 없어서 이 항목의 E 와 같다."
+    note: "s(s − 1)π^(−s/2)Γ(s/2)ζ(s) 가 정함수이고 위수가 1 이라는 명제이다. 정함수라는 것은 Theorem 2.1 에서 온다. 출처의 함수에는 1/2 이 없어서 이 항목의 E 와 같다. p.12 는 (s − 1)ζ(s) 가 정함수라는 것을 적고, 반례 's − 1 만 곱한 함수' 가 이 함수를 다룬다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

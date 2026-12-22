@@ -11,15 +11,15 @@ requires: [theta-tail-integral, riemann-zeta-function, complex-gamma-function, c
 proof: full
 sources:
   - ref: gelbart-miller-riemann-zeta
-    loc: "2.1절 Mellin Transforms of Theta Functions, (2.8)–(2.10), Theorem 2.1, pp.6–8"
+    loc: "1절 Introduction, p.3; 2.1절 Mellin Transforms of Theta Functions, (2.8)–(2.10), Theorem 2.1, pp.6–8"
     checked: original
     note: "출처는 π^(−s/2)Γ(s/2)ζ(s) 를 ξ(s) 로 쓰고 (2.10)에서 이 항목의 정의식과 같은 식을 얻는다. 적분을 1 에서 나누고 θ(it) = t^(−1/2) θ(i/t) 를 쓰는 것도 같다. 출처는 θ(it) 에서 1/2 을 떼어 낸 것과 떼지 않은 것을 나누어 적분하고, 이 항목은 1 을 뺀 꼴의 변환식을 써서 절대수렴하는 적분만 다룬다. Theorem 2.1 은 이 함수가 0 과 1 에서만 단순극을 갖고 ξ(s) = ξ(1 − s) 이며 세로 띠에서 유계(극의 부분을 뺀 뒤)라는 것이다. 출처의 1절(p.3)은 이 함수를 'completed ζ-function' 이라 부른다."
   - ref: perez-marco-riemann-hypothesis
-    loc: "2.4절 Second proof of the functional equation, p.13"
+    loc: "2.4절 Second proof of the functional equation, p.13; 2.3절 First proof of the functional equation 의 끝, p.12"
     checked: original
     note: "ψ = (θ − 1)/2 의 적분을 [0, 1] 과 [1, ∞) 로 나누고 변환식과 x 를 1/x 로 바꾸는 치환을 써서, −1/(s(1 − s)) 에 1 부터의 적분을 더한 식을 얻는다. (1)의 둘째 꼴이다. 출처의 ξ 는 이 함수에 s(s − 1)/2 를 곱한 것이다(2.3절, p.12)."
   - ref: loeffler-stoll-formalizing-zeta
-    loc: "5절, p.53"
+    loc: "5절 Pitfalls: totalizing functions, p.53"
     checked: original
     note: "Λ₀ 에서 1/s 과 1/(1 − s) 을 빼어 Λ 를 정하는 둘째 단계가 이 항목의 정의이다."
   - ref: mathlib4-zeta

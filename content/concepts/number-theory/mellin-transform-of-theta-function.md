@@ -11,7 +11,7 @@ requires: [theta-function, riemann-zeta-function, complex-gamma-function, comple
 proof: full
 sources:
   - ref: gelbart-miller-riemann-zeta
-    loc: "2.1절 Mellin Transforms of Theta Functions, pp.6–7"
+    loc: "2.1절 Mellin Transforms of Theta Functions, pp.6–7; 2.3절 Hamburger's Converse Theorem (1921), (2.23), p.12"
     checked: original
     note: "출처는 세타 함수를 앞에 1/2 을 붙여 정하므로 출처의 θ(it) − 1/2 이 이 항목의 (𝖳(t) − 1)/2 이다. p.7 은 Re s > 1/2 에서 π^(−s)Γ(s)ζ(2s) 를 항마다의 적분의 합으로, 다시 θ(it) − 1/2 의 적분으로 적는다. s 를 s/2 로 바꾸면 (2)의 등식이다. 합과 적분을 바꾸는 까닭은 그 자리에 적혀 있지 않고, 이 항목은 이상적분의 항별 적분 정리의 가정을 확인한다. 같은 등식이 2.3절의 (2.23)(p.12)에도 나온다."
   - ref: perez-marco-riemann-hypothesis
@@ -19,13 +19,13 @@ sources:
     checked: original
     note: "출처는 ψ = (θ − 1)/2 로 두고, 감마함수의 적분에서 변수를 바꾼 항별 적분식(p.12 끝)과 그것을 더한 식(p.13 첫머리)을 적는다. 뒤의 식이 (2)이다. 세타 함수의 지수는 −n²πx² 으로 인쇄되어 있는데, 출처가 쓰는 변환식 θ(x) = x^(−1/2) θ(1/x) 와 항별 적분식은 지수가 −n²πx 일 때의 것이다."
   - ref: loeffler-stoll-formalizing-zeta
-    loc: "3.2절, pp.49–50"
+    loc: "3.2절 Jacobi's theta function, pp.49–50"
     checked: original
-    note: "(θ(it) − 1)/2 의 멜린 변환이 π^(−s)Γ(s)ζ(2s) 라는 식을 적고, 합과 적분을 바꾸는 것을 정당화해야 한다고 말한다."
+    note: "(θ(it) − 1)/2 의 멜린 변환이 π^(−s)Γ(s)ζ(2s) 라는 식을 적고(p.49), 이 식에 필요한 합과 적분의 교환을 이 과제에 필요한 것보다 일반적으로 증명했다고 말한다(p.50)."
   - ref: mathlib4-fourier-gamma
-    loc: "hasSum_mellin (Mathlib/NumberTheory/LSeries/MellinEqDirichlet.lean:25–67), hasSum_mellin_pi_mul_sq (MellinEqDirichlet.lean:118–132)"
+    loc: "hasSum_mellin (Mathlib/NumberTheory/LSeries/MellinEqDirichlet.lean:24–67), hasSum_mellin_pi_mul_sq (MellinEqDirichlet.lean:118–132)"
     checked: original
-    note: "지수함수를 더한 함수의 멜린 변환이 디리클레 급수에 감마함수를 곱한 것이라는 정리들이다. 가정은 지수의 실수부가 양수라는 것과 절댓값의 급수가 수렴한다는 것이고, 이 항목의 증명이 확인하는 것과 같다."
+    note: "지수함수를 더한 함수의 멜린 변환이 디리클레 급수에 감마함수를 곱한 것이라는 정리들이다. 가정은 s 의 실수부가 양수라는 것과 절댓값의 급수가 수렴한다는 것이고, 이 항목의 증명이 확인하는 것과 같다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22
