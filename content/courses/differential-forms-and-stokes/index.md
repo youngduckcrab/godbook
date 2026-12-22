@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, abstract-algebra, topology-intro, group-actions-and-sylow, polynomials-fields-and-galois, riemann-integral, metric-spaces-and-completeness, combinatorics-and-graphs, multivariable-analysis, multivariable-analysis-2, complex-numbers, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces]
 status: in-progress
 planned_units:
-  - 미분형식과 외미분
   - 닫힌 형식과 푸앵카레 보조정리
   - 입방체 위의 적분
   - 스토크스 정리
