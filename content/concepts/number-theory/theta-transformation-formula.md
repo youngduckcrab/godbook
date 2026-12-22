@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 (1)을 ϑ(s) = s^(−1/2) ϑ(1/s) 로 적고 'functional equation' 이라 부른다. 증명은 가우스 핵의 주기화에 푸아송 합 공식을 쓴 (23.4)에서 x = 0 으로 두고 s 를 πs 로 바꾸는 것이다. 이 항목의 증명과 같은 길이다."
   - ref: gelbart-miller-riemann-zeta
-    loc: "2.1절 Mellin Transforms of Theta Functions, (2.9), p.6"
+    loc: "2.1절 Mellin Transforms of Theta Functions, (2.9), p.6; 3.1절 Hecke (1936), (3.1), p.15"
     checked: original
-    note: "출처는 θ(it) = (1/√t) θ(i/t) 를 'Jacobi's transformation identity' 라 부르고 가우스 함수에 푸아송 합 공식을 쓰면 된다고 한다. 출처의 θ(it) 는 𝖳(t)/2 이고, 양변에 2 를 곱하면 (1)이다."
+    note: "출처는 θ(it) = (1/√t) θ(i/t) 를 'Jacobi's transformation identity' 라 부르고 가우스 함수에 푸아송 합 공식을 쓰면 된다고 한다. 출처의 θ(it) 는 𝖳(t)/2 이고, 양변에 2 를 곱하면 (1)이다. p.15 의 (3.1)은 위 반평면의 τ 에서 θ(−1/τ) = (τ/i)^(1/2) θ(τ) 로 적은 같은 변환식이다."
   - ref: perez-marco-riemann-hypothesis
     loc: "2.4절 Second proof of the functional equation, pp.12–13"
     checked: original

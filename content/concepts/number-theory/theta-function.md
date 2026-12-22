@@ -11,9 +11,9 @@ requires: [natural-logarithm, exponential-function, definition-of-pi, real-value
 proof: full
 sources:
   - ref: gelbart-miller-riemann-zeta
-    loc: "2.1절 Mellin Transforms of Theta Functions, pp.6–7"
+    loc: "2.1절 Mellin Transforms of Theta Functions, pp.6–7; 3.1절 Hecke (1936), pp.14–15"
     checked: original
-    note: "출처의 세타 함수는 Im τ > 0 인 복소수 τ 에서 θ(τ) = (1/2)Σ exp(πin²τ) = 1/2 + Σ_{n ≥ 1} exp(πin²τ) 이다. 앞의 합은 모든 정수에 걸친다. 이 항목의 𝖳(t) 는 2θ(it) 이고 양의 실수 t 에서만 정한다. (2)의 m = 0 인 경우는 (2.11)의 θ(it) − 1/2 ≤ Σexp(−πnt) = exp(−πt)/(1 − exp(−πt)) 와 같은 어림이다. 출처는 그것을 t ≥ 1 에서 적는다."
+    note: "출처의 세타 함수는 Im τ > 0 인 복소수 τ 에서 θ(τ) = (1/2)Σ exp(πin²τ) = 1/2 + Σ_{n ≥ 1} exp(πin²τ) 이다. 앞의 합은 모든 정수에 걸친다. 이 항목의 𝖳(t) 는 2θ(it) 이고 양의 실수 t 에서만 정한다. (2)의 m = 0 인 경우는 (2.11)의 θ(it) − 1/2 ≤ Σexp(−πnt) = exp(−πt)/(1 − exp(−πt)) 와 같은 어림이다. 출처는 그것을 t ≥ 1 에서 적는다. pp.14–15 에서는 같은 θ 가 위 반평면에서 정칙이고 무게 1/2 인 모듈러 형식이라고 한다."
   - ref: laugesen-harmonic-analysis
     loc: "23장 Periodization and Poisson summation, Example 23.7 (Periodizing the Gauss kernel), p.140"
     checked: original

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 두 정리는 πz 와 1 − z²/(j + 1)² 들의 곱이 sin(πz) 로 수렴한다는 것이다. π 로 나누면 (1)과 (5)의 첫째 식이다. 출처는 cos(2zx)cos(x)^(2n) 의 적분의 점화식으로 증명하고, 이 항목은 쌍곡사인의 곱과 일치 정리로 증명한다."
   - ref: mathlib4-fourier-gamma
-    loc: "Complex.GammaSeq_mul (Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean:367–388), Complex.Gamma_mul_Gamma_one_sub (Beta.lean:391–416)"
+    loc: "Complex.GammaSeq_mul (Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean:367–388), Complex.Gamma_mul_Gamma_one_sub (Beta.lean:391–416), Real.Gamma_mul_Gamma_one_sub (Beta.lean:504–508), Complex.Gammaℝ_one_sub_mul_Gammaℝ_one_add (Mathlib/Analysis/SpecialFunctions/Gamma/Deligne.lean:174–189)"
     checked: original
-    note: "Gamma_mul_Gamma_one_sub 는 Γ(z)Γ(1 − z) = π/sin(πz) 이다. (3)과 같고, z 가 정수이면 약속한 값으로 양쪽이 0 이 된다. 출처는 GammaSeq z n 과 GammaSeq (1 − z) n 의 곱을 유한 곱으로 적은 GammaSeq_mul 과 사인의 곱에서 이것을 얻는다. 유한 단계의 곱을 계산해 극한으로 옮기는 것은 (6)을 쓰는 것과 같은 발상이고, 이 항목은 1 − s 대신 −s 를 넣는다."
+    note: "Gamma_mul_Gamma_one_sub 는 Γ(z)Γ(1 − z) = π/sin(πz) 이다. (3)과 같고, z 가 정수이면 약속한 값으로 양쪽이 0 이 된다. 출처는 GammaSeq z n 과 GammaSeq (1 − z) n 의 곱을 유한 곱으로 적은 GammaSeq_mul 과 사인의 곱에서 이것을 얻는다. 유한 단계의 곱을 계산해 극한으로 옮기는 것은 (6)을 쓰는 것과 같은 발상이고, 이 항목은 1 − s 대신 −s 를 넣는다. Real.Gamma_mul_Gamma_one_sub 는 (5)의 둘째 식이다. Gammaℝ_one_sub_mul_Gammaℝ_one_add 는 Gammaℝ(s) = π^(−s/2) Γ(s/2) 로 두고 Gammaℝ(1 − s)·Gammaℝ(1 + s) = 1/cos(πs/2) 를 적은 것으로, (4)의 s 자리에 s/2 를 넣은 것이다."
   - ref: perez-marco-riemann-hypothesis
     loc: "1절 Euler transalgebraic world, pp.2–4, 2.3절, p.12, 6절 Appendix. Euler's Γ-function, p.52"
     checked: original

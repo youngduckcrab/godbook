@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 감마함수를 모든 s ∈ ℂ 에서 극한 lim n^s n!/(s(s + 1)⋯(s + n)) 으로 정할 수 있다고 하고, 0 과 음의 정수에서 단순극을 가지며 s = −n 에서의 유수가 (−1)^n/n! 이라고 적는다. (1)의 (iii)과 (3)이 그것에 대응한다. 출처는 증명을 자세히 적지 않는다."
   - ref: mathlib4-fourier-gamma
-    loc: "Complex.Gamma 의 정의 (Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean:247–250, 286–288), Gamma_add_one (Basic.lean:310–317), Gamma_eq_integral (Basic.lean:319–320), Gamma_conj (Basic.lean:356–368), differentiableAt_Gamma (Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean:72–86), tendsto_self_mul_Gamma_nhds_zero (Deriv.lean:97–101)"
+    loc: "Complex.Gamma 의 정의 (Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean:247–250, 286–288), Gamma_add_one (Basic.lean:310–317), Gamma_eq_integral (Basic.lean:319–320), Gamma_neg_nat_eq_zero (Basic.lean:343–354), Gamma_conj (Basic.lean:356–368), differentiableAt_Gamma (Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean:72–86), tendsto_self_mul_Gamma_nhds_zero (Deriv.lean:97–101), Gamma_add_nat_div_Gamma_eq (Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean:473–483), Gammaℝ_eq_zero_iff 와 Gammaℝ_residue_zero (Mathlib/Analysis/SpecialFunctions/Gamma/Deligne.lean:80–81, 129–142)"
     checked: original
-    note: "출처는 감마함수를 Γ(s + 1)/s 를 되풀이해 왼쪽으로 넓히는 재귀로 정의하고, 0 과 음의 정수에서는 값을 0 으로 약속한다. 이 항목은 1/𝖦(s) 로 한 번에 정하고 그 점들에서는 정의하지 않는다. Gamma_eq_integral, differentiableAt_Gamma, Gamma_add_one, Gamma_conj 가 차례로 (1)의 (i)과 (ii), (2)의 (i)과 (iii)에 대응한다. tendsto_self_mul_Gamma_nhds_zero 는 s → 0 일 때 sΓ(s) → 1 이라는 것으로 (3)의 n = 0 인 경우이다."
+    note: "출처는 감마함수를 Γ(s + 1)/s 를 되풀이해 왼쪽으로 넓히는 재귀로 정의하고, 0 과 음의 정수에서는 값을 0 으로 약속한다. 이 항목은 1/𝖦(s) 로 한 번에 정하고 그 점들에서는 정의하지 않는다. Gamma_eq_integral, differentiableAt_Gamma, Gamma_add_one, Gamma_conj 가 차례로 (1)의 (i)과 (ii), (2)의 (i)과 (iii)에 대응한다. tendsto_self_mul_Gamma_nhds_zero 는 s → 0 일 때 sΓ(s) → 1 이라는 것으로 (3)의 n = 0 인 경우이고, 예시 '$0$ 둘레에서 $\\Gamma(s)$와 $1/s$'가 말하는 극한이다. Gamma_add_nat_div_Gamma_eq 는 Γ(z + n)/Γ(z) 를 z(z + 1)⋯(z + n − 1) 로 적은 것으로 (2)의 (ii)에 대응한다. 확인 질문 '$\\Gamma(s/2)$의 극과 유수'는 출처가 Gammaℝ(s) = π^(−s/2) Γ(s/2) 에 대해 적는 것과 같은 대상이다. 출처는 약속한 값이 0 이 되는 점이 −2n 들이라는 것과 s → 0 일 때 s·Gammaℝ(s) → 2 를 적는다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

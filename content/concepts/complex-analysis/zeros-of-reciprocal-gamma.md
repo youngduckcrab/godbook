@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 p.4 는 극한식으로 적은 감마함수에 영점이 없고 극이 0 이하의 정수뿐이라고 적는다. p.52 는 감마함수가 0 과 음의 정수에서 단순극을 갖고 그 밖에서 0 이 되지 않으며, 1/Γ(s) 가 정함수이고 그 영점이 0 과 음의 정수라고 적는다. (1)과 (2)가 그것에 대응한다. 출처는 증명을 자세히 적지 않는다. (2)의 미분계수 (−1)^n n! 은 출처가 적는 유수 (−1)^n/n! 의 역수이다."
   - ref: mathlib4-fourier-gamma
-    loc: "Complex.Gamma_ne_zero (Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean:418–438), Gamma_eq_zero_iff (Beta.lean:440–444)"
+    loc: "Complex.Gamma_ne_zero (Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean:418–438), Gamma_eq_zero_iff (Beta.lean:440–444), Real.Gamma_ne_zero (Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean:490–520), Complex.Gammaℝ_eq_zero_iff (Mathlib/Analysis/SpecialFunctions/Gamma/Deligne.lean:80–81)"
     checked: original
-    note: "출처는 감마함수의 값을 0 과 음의 정수에서 0 으로 약속하고, Γ(s) = 0 인 것이 정확히 s 가 그런 정수일 때임을 증명한다. (1)의 (i)과 같은 집합을 말한다. 출처의 증명은 허수부가 0 이 아닌 s 에서 보완 공식과 사인함수의 영점을 쓰고, 이 항목은 관계식으로 오른쪽 반평면에 옮긴다. 이 두 정리는 영점의 중복도를 말하지 않는다."
+    note: "출처는 감마함수의 값을 0 과 음의 정수에서 0 으로 약속하고, Γ(s) = 0 인 것이 정확히 s 가 그런 정수일 때임을 증명한다. (1)의 (i)과 같은 집합을 말한다. 출처의 증명은 허수부가 0 이 아닌 s 에서 보완 공식과 사인함수의 영점을, 실수 s 에서는 양의 실수에서의 부호와 점화식을 쓰고, 이 항목은 관계식으로 오른쪽 반평면에 옮긴다. 이 정리들은 영점의 중복도를 말하지 않는다. 확인 질문 '$\\mathsf{G}(s/2)$의 영점에서의 미분계수'의 영점 −2n 은, 출처의 Gammaℝ_eq_zero_iff 가 π^(−s/2) Γ(s/2) 에 대해 적는 점들과 같다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

@@ -11,17 +11,17 @@ requires: [complex-number, complex-field, modulus-of-complex-number, complex-con
 proof: full
 sources:
   - ref: perez-marco-riemann-hypothesis
-    loc: "6절 Appendix. Euler's Γ-function, p.52"
+    loc: "2.1절 Meromorphic extension, p.8; 2.4절 Second proof of the functional equation, p.12; 6절 Appendix. Euler's Γ-function, p.52"
     checked: original
-    note: "출처는 Re s > 0 에서 같은 적분을 e^(−x) x^s dx/x 의 꼴로 써서 감마함수를 정의하고, Γ(1) = 1, 부분적분에 의한 Γ(s + 1) = sΓ(s), Γ(n) = (n − 1)! 을 적는다. 이 항목의 정의와 (4)가 그것에 대응한다. 출처는 적분의 수렴과 정칙성을 따로 증명하지 않는다."
+    note: "출처는 Re s > 0 에서 같은 적분을 e^(−x) x^s dx/x 의 꼴로 써서 감마함수를 정의하고, Γ(1) = 1, 부분적분에 의한 Γ(s + 1) = sΓ(s), Γ(n) = (n − 1)! 을 적는다. 이 항목의 정의와 (4)가 그것에 대응한다. 출처는 적분의 수렴과 정칙성을 따로 증명하지 않는다. p.8 은 실수 s > 1 에서 Γ(s)n^(−s) 를 e^(−nx) x^s dx/x 의 적분으로, p.12 는 π^(−s/2) Γ(s/2) n^(−s) 를 e^(−n²πx) 이 들어간 같은 꼴의 적분으로 적는다(지수의 x 는 x² 으로 인쇄되어 있다). (6)에서 λ = n 인 경우와, λ = πn² 이고 s 자리에 s/2 를 넣은 경우이다."
   - ref: mathlib4-fourier-gamma
-    loc: "Complex.GammaIntegral_convergent (Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean:82–103), GammaIntegral 의 정의 (Basic.lean:105–113), GammaIntegral_conj (Basic.lean:115–120), GammaIntegral_ofReal (Basic.lean:122–131), GammaIntegral_add_one (Basic.lean:217–239), Gamma_nat_eq_factorial (Basic.lean:325–331), integral_cpow_mul_exp_neg_mul_Ioi (Basic.lean:370–393), hasDerivAt_GammaIntegral (Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean:47–61)"
+    loc: "Complex.GammaIntegral_convergent (Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean:82–103), GammaIntegral 의 정의 (Basic.lean:105–113), GammaIntegral_conj (Basic.lean:115–120), GammaIntegral_ofReal (Basic.lean:122–131), GammaIntegral_one (Basic.lean:134–136), GammaIntegral_add_one (Basic.lean:217–239), Gamma_nat_eq_factorial (Basic.lean:325–331), integral_cpow_mul_exp_neg_mul_Ioi (Basic.lean:370–393), hasDerivAt_GammaIntegral (Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean:47–61)"
     checked: original
-    note: "출처의 GammaIntegral 이 이 항목의 정의와 같은 적분이고, 나머지 정리가 차례로 (1), (5), (2), (4), (6), (3)의 도함수의 식에 대응한다. (6)은 출처에서 (1/r)^a 를 곱한 꼴로 적혀 있다. 출처의 적분은 르베그 적분이다. 정칙성은 출처에서 멜린 변환의 미분가능성에 관한 정리로 얻고, 이 항목은 매개변수에 대해 정칙인 이상적분의 정리로 얻는다."
+    note: "출처의 GammaIntegral 이 이 항목의 정의와 같은 적분이고, 나머지 정리가 차례로 (1), (5), (2), (2)의 Γ(1) = 1, (4)의 점화식, (4)의 계승, (6), (3)의 도함수의 식에 대응한다. (6)은 출처에서 (1/r)^a 를 곱한 꼴로 적혀 있다. 출처의 적분은 르베그 적분이다. 정칙성은 출처에서 멜린 변환의 미분가능성에 관한 정리로 얻고, 이 항목은 매개변수에 대해 정칙인 이상적분의 정리로 얻는다."
   - ref: gelbart-miller-riemann-zeta
-    loc: "2절 Riemann's Integral Representation (1859), (2.6), p.6; 2.1절 Mellin Transforms of Theta Functions, p.7"
+    loc: "2절 Riemann's Integral Representation (1859), (2.6), p.6; 2.1절 Mellin Transforms of Theta Functions, p.7; 2.3절 Hamburger's Converse Theorem (1921), (2.23), p.12"
     checked: original
-    note: "출처는 두 곳에서 Re s > 0 일 때의 같은 적분을 적고, p.7 에서는 이어 π n² 을 넣은 적분을 더해 π^(−s) Γ(s) ζ(2s) 의 적분 표현을 얻는다. 그 안에서 쓰는 등식이 (6)의 λ = π n² 인 경우이다."
+    note: "출처는 두 곳에서 Re s > 0 일 때의 같은 적분을 적고, p.7 에서는 이어 π n² 을 넣은 적분을 더해 π^(−s) Γ(s) ζ(2s) 의 적분 표현을 얻는다. 그 안에서 쓰는 등식이 (6)의 λ = π n² 인 경우이다. p.12 의 (2.23)도 같은 적분 표현이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

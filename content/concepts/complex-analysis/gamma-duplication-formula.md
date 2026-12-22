@@ -11,13 +11,13 @@ requires: [complex-number, complex-field, complex-power-of-a-positive-real, gamm
 proof: full
 sources:
   - ref: perez-marco-riemann-hypothesis
-    loc: "6절 Appendix. Euler's Γ-function, p.52"
+    loc: "2.3절 First proof of the functional equation, p.12; 6절 Appendix. Euler's Γ-function, p.52"
     checked: original
-    note: "출처는 Γ(s/2)Γ((s + 1)/2) = 2^(1 − s) √π Γ(s) 를 적는다. (3)의 꼴이다. 출처는 두 쪽의 극과 차수가 같고 s → 1 에서의 모양이 같다는 것을 확인하면 된다고 하고, 이 항목은 유한 단계의 등식의 극한으로 증명한다."
+    note: "출처는 Γ(s/2)Γ((s + 1)/2) = 2^(1 − s) √π Γ(s) 를 적는다. (3)의 꼴이다. 출처는 두 쪽의 극과 차수가 같고 s → 1 에서의 모양이 같다는 것을 확인하면 된다고 하고, 이 항목은 유한 단계의 등식의 극한으로 증명한다. p.12 는 Γ(1 − s) = 2^(−s) π^(−1/2) Γ(1/2 − s/2) Γ(1 − s/2) 를 함수 방정식에 쓴다. (3)의 s 자리에 1 − s 를 넣은 것이다. p.52 는 이어서 Γ(s/n), Γ((s + 1)/n), …, Γ((s + n − 1)/n) 의 곱에 대한 가우스의 공식을 적는데, n = 2 인 경우가 (3)이다."
   - ref: mathlib4-fourier-gamma
-    loc: "Complex.Gamma_mul_Gamma_add_half (Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean:571–601)"
+    loc: "Complex.Gamma_mul_Gamma_add_half (Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean:571–601), Real.Gamma_mul_Gamma_add_half (Beta.lean:609–613), Complex.Gammaℝ_mul_Gammaℝ_add_one (Mathlib/Analysis/SpecialFunctions/Gamma/Deligne.lean:160–172)"
     checked: original
-    note: "출처의 진술은 (2)의 등식이다(0 과 음의 정수에서의 값을 0 으로 약속하므로 모든 s 에서 적혀 있다). 출처는 먼저 1/Γ 의 등식으로 바꾸고, 두 쪽이 정함수이며 양의 실수에서 같다는 것과 일치 정리로 증명한다. 1/Γ 의 등식으로 먼저 쓰는 것은 (1)과 같고, 그 등식을 얻는 길은 다르다."
+    note: "출처의 진술은 (2)의 등식이다(0 과 음의 정수에서의 값을 0 으로 약속하므로 모든 s 에서 적혀 있다). 출처는 먼저 1/Γ 의 등식으로 바꾸고, 두 쪽이 정함수이며 양의 실수에서 같다는 것과 일치 정리로 증명한다. 1/Γ 의 등식으로 먼저 쓰는 것은 (1)과 같고, 그 등식을 얻는 길은 다르다. Real.Gamma_mul_Gamma_add_half 는 실수에서의 같은 식이고, Gammaℝ_mul_Gammaℝ_add_one 은 (3)을 Gammaℝ(s)·Gammaℝ(s + 1) = 2(2π)^(−s) Γ(s) 로 고쳐 쓴 것이다. 여기서 Gammaℝ(s) 는 π^(−s/2) Γ(s/2) 이다."
 status: reviewed
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-22

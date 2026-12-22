@@ -11,9 +11,9 @@ requires: [complex-number, complex-field, modulus-of-complex-number, complex-pow
 proof: full
 sources:
   - ref: mathlib4-fourier-gamma
-    loc: "Complex.betaIntegral_eval_nat_add_one_right (Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean:196–213), GammaSeq_eq_approx_Gamma_integral (Beta.lean:246–263), approx_Gamma_integral_tendsto_Gamma_integral (Beta.lean:265–326), GammaSeq_tendsto_Gamma (Beta.lean:328–355), Gamma_ne_zero_of_re_pos (Beta.lean:467–471)"
+    loc: "Complex.betaIntegral_eval_nat_add_one_right (Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean:196–213), GammaSeq_eq_approx_Gamma_integral (Beta.lean:246–263), approx_Gamma_integral_tendsto_Gamma_integral (Beta.lean:265–326), GammaSeq_tendsto_Gamma (Beta.lean:328–355), Gamma_ne_zero (Beta.lean:418–438), Gamma_ne_zero_of_re_pos (Beta.lean:467–471)"
     checked: original
-    note: "앞의 두 정리가 (1)의 두 등식이고, 넷째 정리가 (3)의 극한식을 모든 s 에서 말한 것이다. 증명은 다르다. 출처는 (1 − x/n)^n x^(s − 1) 의 적분이 감마함수로 수렴한다는 것을 르베그의 지배 수렴 정리로 보이고, 이 항목은 차를 (2)의 어림으로 직접 누른다. 감마함수가 0 이 되지 않는다는 것을 출처는 보완 공식으로 증명한다."
+    note: "앞의 두 정리가 (1)의 두 등식이고, 넷째 정리가 (3)의 극한식을 모든 s 에서 말한 것이다. 증명은 다르다. 출처는 (1 − x/n)^n x^(s − 1) 의 적분이 감마함수로 수렴한다는 것을 르베그의 지배 수렴 정리로 보이고, 이 항목은 차를 (2)의 어림으로 직접 누른다. 감마함수가 0 이 되지 않는다는 것을 출처는 허수부가 0 이 아닌 s 에서는 보완 공식으로, 실수에서는 양의 실수에서의 부호와 점화식으로 증명한다."
   - ref: perez-marco-riemann-hypothesis
     loc: "1절 Euler transalgebraic world, p.4; 6절 Appendix. Euler's Γ-function, p.52"
     checked: original
