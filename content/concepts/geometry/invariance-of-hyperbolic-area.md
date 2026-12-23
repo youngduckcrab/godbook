@@ -7,7 +7,7 @@ field: geometry
 msc: ["51M25", "51M10"]
 level: undergrad
 summary: "쌍곡 넓이를 갖는 두 집합의 합집합과 교집합도 쌍곡 넓이를 갖고, 겹치는 부분의 넓이가 0 인 조각들의 넓이는 더해진다. 일차분수변환과 허수축에 대한 대칭으로 옮겨도 쌍곡 넓이는 바뀌지 않는다. 경계의 넓이가 0 인지로 하는 판정과, 단위 원판으로 옮겨 구하는 식도 보인다."
-requires: [real-number-arithmetic, order-properties-of-reals, finite-sum-of-reals, monotone-convergence-theorem, set-operations, mathematical-induction, continuous-image-of-compact, interior-and-closure, subspace-topology, linear-map, determinant, total-derivative, continuously-differentiable-map, closed-box-in-rn, set-of-content-zero, jordan-measurable-set, jordan-measurable-set-operations, integral-over-a-jordan-measurable-set, properties-of-integral-over-jordan-sets, change-of-variables-theorem, boundary, plane-and-complex-plane, holomorphic-functions-preserve-angles, special-linear-group, injective-holomorphic-function, area-of-a-holomorphic-image, upper-half-plane, half-plane-automorphisms, cayley-transform, hyperbolic-isometry, hyperbolic-circles-and-topology, hyperbolic-line, hyperbolic-area]
+requires: [real-number-arithmetic, order-properties-of-reals, finite-sum-of-reals, monotone-convergence-theorem, set-operations, mathematical-induction, continuous-image-of-compact, interior-and-closure, subspace-topology, linear-map, determinant, total-derivative, continuously-differentiable-map, closed-box-in-rn, set-of-content-zero, jordan-measurable-set, jordan-measurable-set-operations, integral-over-a-jordan-measurable-set, properties-of-integral-over-jordan-sets, change-of-variables-theorem, boundary, plane-and-complex-plane, holomorphic-functions-preserve-angles, special-linear-group, injective-holomorphic-function, area-of-a-holomorphic-image, upper-half-plane, half-plane-automorphisms, cayley-transform, hyperbolic-isometry, hyperbolic-circles-and-topology, hyperbolic-line, isometries-of-the-half-plane, hyperbolic-area]
 proof: full
 sources:
   - ref: mathlib4-upper-half-plane
@@ -52,7 +52,7 @@ added: 2026-12-23
    $$
    \operatorname{area}_{\mathfrak{H}}(f(S)) = \operatorname{area}_{\mathfrak{H}}(S)
    $$
-   이다.
+   이다. 쌍곡 등거리사상은 모두 $h_A$이거나 $\operatorname{ref}_0 \circ h_A$이므로, 이 말은 모든 쌍곡 등거리사상 $f$에서 성립한다.
 5. (넓이가 양수인 집합) $S$가 쌍곡 넓이를 갖는다고 하자. $\operatorname{area}_{\mathfrak{H}}(S) = 0$인 것은 정확히 $\operatorname{Int} S = \emptyset$일 때이다. 곧 $\operatorname{Int} S \ne \emptyset$이면 $0 < \operatorname{area}_{\mathfrak{H}}(S)$이다.
 6. (**원판으로 옮겨 구하기**) $p \in \mathfrak{H}$이고 $K$가 $\mathfrak{H}$의 콤팩트 부분집합이며 유클리드 넓이가 있다고 하자. 그러면 $\operatorname{Cay}_p(K)$는 단위 원판 $\mathbb{D}$의 콤팩트 부분집합이고 유클리드 넓이가 있으며, $K' = \varpi^{-1}(\operatorname{Cay}_p(K))$로 두면
    $$
@@ -88,6 +88,7 @@ The following hold. Below, $S$ and $T$ are subsets of $\mathfrak{H}$ closed in $
    $$
    \operatorname{area}_{\mathfrak{H}}(f(S)) = \operatorname{area}_{\mathfrak{H}}(S).
    $$
+   Every hyperbolic isometry is $h_A$ or $\operatorname{ref}_0 \circ h_A$, so this holds for every hyperbolic isometry $f$.
 5. (Sets of positive area) Let $S$ have a hyperbolic area. $\operatorname{area}_{\mathfrak{H}}(S) = 0$ if and only if $\operatorname{Int} S = \emptyset$. That is, $0 < \operatorname{area}_{\mathfrak{H}}(S)$ if $\operatorname{Int} S \ne \emptyset$.
 6. (**Computing in the disc**) Let $p \in \mathfrak{H}$ and let $K$ be a compact subset of $\mathfrak{H}$ with a Euclidean area. Then $\operatorname{Cay}_p(K)$ is a compact subset of the unit disc $\mathbb{D}$ with a Euclidean area, and with $K' = \varpi^{-1}(\operatorname{Cay}_p(K))$ we have
    $$
@@ -178,6 +179,8 @@ $$
 이다. 그러므로 $f(S)$는 쌍곡 넓이를 갖고 $\operatorname{area}_{\mathfrak{H}}(f(S)) \le \operatorname{area}_{\mathfrak{H}}(S)$이다. $f(S)$가 쌍곡 넓이를 가지면 같은 말을 $f^{-1}$과 $f(S)$에 써서 $S = f^{-1}(f(S))$가 쌍곡 넓이를 갖고 $\operatorname{area}_{\mathfrak{H}}(S) \le \operatorname{area}_{\mathfrak{H}}(f(S))$이다. 두 결과를 합치면 진술이 나온다.
 
 $f = \operatorname{ref}_0 \circ h_A$이면 $h_A$와 $\operatorname{ref}_0$에 차례로 쓴다.
+
+끝으로 $f$가 아무 쌍곡 등거리사상이라 하자. [[isometries-of-the-half-plane|쌍곡 등거리사상 전체]]의 (1)에 의해 $f$는 $h_A$이거나, $\det M = -1$인 $M$에 대한 $\overline{h}_M$이다. 뒤의 경우 그 항목의 $J$에서 $J^2$은 단위행렬이고 $\det(JM) = 1$이며, 그 항목의 (2)와 $\overline{h}_J = \operatorname{ref}_0$에 의해 $\operatorname{ref}_0 \circ h_{JM} = \overline{h}_{J(JM)} = \overline{h}_M = f$이다.
 
 **5의 증명.** $\operatorname{Int} S = \emptyset$이면 $S$의 $\mathfrak{H}$에서의 경계가 $S$ 자신이고, $S$는 쌍곡 넓이를 가지므로 (3)의 (ii)에 의해 $\operatorname{area}_{\mathfrak{H}}(S) = 0$이다. $\operatorname{Int} S$의 점이 있으면 그 점을 중심으로 하고 $\varpi(B) \subseteq S$인 비퇴화 닫힌 상자 $B \subseteq \mathbb{R}^2$가 있다. $\varpi(B)$는 콤팩트이므로 어떤 $\operatorname{Box}_m$에 포함되고, $B$는 부피가 $0$이 아닌 $\varpi^{-1}(S \cap \operatorname{Box}_m)$의 부분집합이다. 넓이 (4)에 의해 $\operatorname{area}_{\mathfrak{H}}(S) \ne 0$이고, 넓이 (1)에 의해 이 값은 $0$ 이상이므로 양수이다.
 
