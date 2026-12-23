@@ -6,7 +6,7 @@ level: undergrad
 order: 44
 track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, series-and-power-series, multivariable-analysis, number-theory-3, combinatorics-and-graphs, discrete-probability, convexity-and-linear-programming, mathematical-logic-intro, coding-theory, abstract-algebra, polynomials-fields-and-galois, markov-chains]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
