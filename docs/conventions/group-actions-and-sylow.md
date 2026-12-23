@@ -31,6 +31,7 @@
 
 - 켤레류 cl(a) 는 원소의 것이다. 자유군과 피복 공간 `classification-of-coverings` 의 부분군의 **켤레류** 𝒞(H) = {a⁻¹Ha : a ∈ G} 는 부분군의 집합으로, `group-action-examples` (6)의 부분군 위의 켤레 작용에서 H 의 궤도이다. 위상공간 위의 작용의 궤도 전체에 몫위상을 준 **궤도공간** G\Y 도 그 강의의 것이다(`covering-from-a-group-action`).
 - 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: e 의 연분수의 세 적분 A_n, B_n, C_n(`integrals-for-continued-fraction-of-e`)의 A_n 은 교대군이 아니라 실수이고, 그 항목과 인용하는 곳에서만 쓴다. "G와 함께 움직인다"(함수의 성질)는 G-불변(부분집합의 성질)과 다르다.
+- 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)과 겹치는 것: 순환형을 수의 분할 λ(σ)로 적고 켤레류의 크기를 z_λ 로 센다(`partitions-and-cycle-types`, `conjugacy-class-size-in-symmetric-group`). 행 안정자 R_t·열 안정자 C_t 는 작용의 안정자이기도 하고, **대합**은 그 강의에서 항등치환을 넣는다.
 
 ## 증명되어 번호로 인용하는 것
 

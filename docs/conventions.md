@@ -95,6 +95,8 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 힐베르트 공간과 함수해석 입문 | [`hilbert-spaces-intro.md`](conventions/hilbert-spaces-intro.md) |
 | 편미분방정식 입문 | [`partial-differential-equations.md`](conventions/partial-differential-equations.md) |
 | 복소해석 3: 등각사상과 리만 사상 정리 | [`complex-analysis-3.md`](conventions/complex-analysis-3.md) |
+| 대칭군의 표현론 | [`representation-theory-of-symmetric-groups.md`](conventions/representation-theory-of-symmetric-groups.md) |
+| 게임이론 입문 | [`game-theory-intro.md`](conventions/game-theory-intro.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 
