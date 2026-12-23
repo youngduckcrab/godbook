@@ -11,9 +11,9 @@ requires: [norm-in-inner-product-space, euclidean-metric-on-rn, open-ball, mean-
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Fundamental Solutions 절, 첫 정리와 증명 (laplace.tex:576–754)"
+    loc: "Fundamental Solutions 절, 첫 정리와 증명 (laplace.tex:576–754), 기본해와의 합성곱에 관한 문장과 정리 (770–857)"
     checked: original
-    note: "ℝⁿ 에서 N(x) 가 라플라시안의 기본해라는 정리이고, n = 2 이면 N(x) = (1/2π)ln‖x‖ 이다. 초함수의 뜻으로 진술하고, ln(‖x‖² + ε²)의 라플라시안의 극한을 르베그 적분으로 다루어 증명한다. 이 항목은 초함수 대신 두 번 연속미분가능한 f 와의 적분으로 진술하고, 원 위의 평균을 한 변수의 부분적분으로 다룬다. 부호의 약속은 같다."
+    note: "ℝⁿ 에서 N(x) 가 라플라시안의 기본해라는 정리이고, n = 2 이면 N(x) = (1/2π)ln‖x‖ 이다. 초함수의 뜻으로 진술하고, ln(‖x‖² + ε²)의 라플라시안의 극한을 르베그 적분으로 다루어 증명한다. 이 항목은 초함수 대신 두 번 연속미분가능한 f 와의 적분으로 진술하고, 원 위의 평균을 한 변수의 부분적분으로 다룬다. 부호의 약속은 같다. 770행부터는 N 과 f 의 합성곱이 초함수의 뜻으로 푸아송 방정식의 해라고 적고, n = 2 이면 |f(y)ln‖y‖| 의 적분이 유한하다는 가정에서 그것을 증명한다. (2)가 고전적 해에서의 같은 진술이다."
   - ref: arcozzi-functional-analysis
     loc: "1.5절의 The Poisson kernel via the fundamental solution for the Laplace operator (pp.27–28)"
     checked: original

@@ -11,21 +11,25 @@ requires: [real-number-arithmetic, order-properties-of-reals, euclidean-metric-o
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "5.1절 Sturm–Liouville problems, 5.1.1 소절 Boundary value problems (p.273–274), 5.1.4 소절 Eigenfunction series, Theorem 5.1.4 (p.279)"
+    loc: "5.1절 Sturm–Liouville problems, 5.1.1 소절 Boundary value problems, Theorem 5.1.1 (pp.273–275), 5.1.4 소절 Eigenfunction series, Theorem 5.1.4 (p.279)"
     checked: original
-    note: "p.273–274 는 열방정식을 변수분리로 풀 때 처음 온도를 고유함수로 펼치고 고유함수마다 시각의 함수 T_n(t) 를 곱해 더한다는 것을 돌아보고, 더 일반적인 문제를 이 방법으로 다루려면 더 일반적인 고윳값 문제가 필요하다고 말한다. (3)은 고윳값 문제가 −y″ + qy = λy 이고 끝값이 0 인 경우에 그 일을 한 것이다. Theorem 5.1.4 는 조각마다 매끄러운 연속함수의 전개를 구간의 안쪽에서 말하고, 이 항목은 처음 온도의 전개가 수렴하는지를 묻지 않고 t > 0 의 급수가 t = 0 에서 처음 온도로 이어진다는 것을 보인다."
+    note: "p.273–274 는 열방정식을 변수분리로 풀 때 처음 온도를 고유함수로 펼치고 고유함수마다 시각의 함수 T_n(t) 를 곱해 더한다는 것을 돌아보고, 더 일반적인 문제를 이 방법으로 다루려면 더 일반적인 고윳값 문제가 필요하다고 말한다. Theorem 5.1.1 은 고윳값이 +∞ 로 가는 순증가 수열이라는 것과, q 와 경계 조건의 계수가 0 이상이면 고윳값이 0 이상이라는 것이다. 이 항목은 q 의 부호를 가정하지 않는다. (3)은 고윳값 문제가 −y″ + qy = λy 이고 끝값이 0 인 경우에 그 일을 한 것이다. Theorem 5.1.4 는 조각마다 매끄러운 연속함수의 전개를 구간의 안쪽에서 말하고, 이 항목은 처음 온도의 전개가 수렴하는지를 묻지 않고 t > 0 의 급수가 t = 0 에서 처음 온도로 이어진다는 것을 보인다."
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 1, What does the spectrum tell us about linear ODEs?, Example 1.1 (pp.9–10)과 Laplacian 에 대한 같은 예 (p.13); Chapter 13, Reaction–diffusion PDEs, 식 (13.1), Stability of the zero steady state (pp.68–71); 첫째 고유함수의 부호 (p.77)"
+    loc: "Chapter 1, What does the spectrum tell us about linear ODEs?, Example 1.1 (pp.9–10), Example 1.4 (p.11)와 Laplacian 에 대한 같은 예 (p.13); Chapter 13, Reaction–diffusion PDEs, 식 (13.1), Stability of the zero steady state (pp.68–71); 첫째 고유함수의 부호 (p.77)"
     checked: original
-    note: "Example 1.1 은 유한차원의 방정식 v′ = −Av 의 해를 고유벡터로 펼치고, 오랜 뒤에는 첫째 항이 남으며 다가가는 빠르기를 λ₂ − λ₁ 이 정한다고 적는다('spectral gap'). (6)은 같은 셈을 무한 급수에서 한 것이다. p.13 은 v_t = Δv 의 해를 같은 꼴의 급수로 적는다. 13장은 u_t = u_xx + f(u) 를 정상상태 둘레에서 선형화하고, 영함수가 불안정할 조건을 첫째 고윳값의 부호로 말한다. 반례 '첫째 고윳값이 음수인데 0 으로 가는 해'의 방정식은 f(u) = 2u 인 경우이다. p.77 은 한쪽 끝의 조건이 다른 문제에서 첫째 고유함수가 구간에서 양수이고 양수인 고유함수는 그것뿐이라는 것을 쓴다. 확인 질문 '안쪽에서 0 이 되지 않는 고유함수를 하나 찾았다면 그 고윳값은 몇째인가?' 와 같은 생각이다."
+    note: "Example 1.1 은 유한차원의 방정식 v′ = −Av 의 해를 고유벡터로 펼치고, 오랜 뒤에는 첫째 항이 남으며 다가가는 빠르기를 λ₂ − λ₁ 이 정한다고 적는다('spectral gap'). (6)은 같은 셈을 무한 급수에서 한 것이다. p.13 은 v_t = Δv 의 해를 같은 꼴의 급수로 적는다. 13장은 u_t = u_xx + f(u) 를 정상상태 둘레에서 선형화하고, 영함수가 불안정할 조건을 첫째 고윳값의 부호로 말한다. 반례 '첫째 고윳값이 음수인데 0 으로 가는 해'의 방정식은 f(u) = 2u 인 경우이다. Example 1.4 는 유한차원에서 자라는 고유벡터의 계수가 0 이 아니어야 해가 한없이 커진다고 괄호 안에 적는데, 이 반례가 그 계수가 0 인 경우이다. p.77 은 한쪽 끝의 조건이 다른 문제에서 첫째 고유함수가 구간에서 양수이고 양수인 고유함수는 그것뿐이라는 것을 쓴다. 확인 질문 '안쪽에서 0 이 되지 않는 고유함수를 하나 찾았다면 그 고윳값은 몇째인가?' 와 같은 생각이다."
   - ref: teschl-ode-dynamical-systems
     loc: "5.1 Introduction, Problem 5.4 (Heat equation) (p.145); 5.4 Regular Sturm–Liouville problems, Theorem 5.11 (p.160); 5.5 Oscillation theory, Theorem 5.17 (p.169)"
     checked: original
-    note: "Theorem 5.17 은 n번째 고유함수가 구간의 안쪽에서 정확히 n개의 영점을 갖는다는 정리이다(번호는 0 부터). (7)의 두 문장이 여기에 들어 있다. 출처의 증명은 프뤼퍼 변수의 각을 쓰고, 이 항목은 열방정식의 비교 원리와 (6)을 쓴다. Theorem 5.11 은 고유함수 전개이다. Problem 5.4 는 [0, 1] 에서 0차항이 없는 열방정식을 풀고 오랜 뒤의 극한을 묻는다."
+    note: "Theorem 5.17 은 n번째 고유함수가 구간의 안쪽에서 정확히 n개의 영점을 갖는다는 정리이다(번호는 0 부터). (7)의 두 문장이 여기에 들어 있다. 출처의 증명은 프뤼퍼 변수의 각을 쓰고, 이 항목은 열방정식의 비교 원리와 (6)을 쓴다. Theorem 5.11 은 고유함수 전개이다. Problem 5.4 는 [0, 1] 에서 0차항이 없는 열방정식을 풀고 오랜 뒤의 극한을 묻는다. 끝값은 0 이 아닌 두 상수여도 되며, 힌트는 일차식을 더해 끝값이 0 인 경우로 옮기라는 것이다."
   - ref: dionne-partial-differential-equations
     loc: "Heat Equation 장, Separation of Variables 절, heat.tex:1264–1323"
     checked: original
     note: "사인 급수로 적은 해가 고전적 해라는 것을, 항마다 편미분한 급수가 t ≥ ε 에서 고르게 수렴한다는 것으로 보인다. (2)와 (3)의 증명은 사인 대신 일반의 고유함수로 같은 일을 하며, 그때 필요한 고유함수와 그 도함수의 크기를 (2)의 (i)에서 어림한다."
+  - ref: dionne-partial-differential-equations
+    loc: "Review of some Special Functions 장, Sturm-Liouville Problems 절, special_functions.tex:858–888"
+    checked: original
+    note: "정칙 스투름–리우빌 문제의 고윳값이 +∞ 로 가는 순증가 수열이고 고유공간이 일차원이며 고유함수가 L² 의 완비 직교계를 이룬다는 것을, 그린 함수를 핵으로 하는 적분 작용소에 힐베르트–슈미트 정리를 쓰는 길로 설명한다. 이 항목이 전개 항목의 (1), (2)에서 가져오는 사실이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,9 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Green's Functions 절, laplace.tex:1178–1195 (정의), 1249–1259 (유일성), 1307–1313 (대칭); Dirichlet Problem in a Ball 소절, laplace.tex:2430–2630 (단위공의 그린 함수), 2657–2698 (푸아송 핵)"
+    loc: "Green's Functions 절, laplace.tex:1179–1196 (정의), 1251–1259 (유일성), 1307–1313 (대칭); Dirichlet Problem in a Ball 소절, laplace.tex:2430–2630 (단위공의 그린 함수), 2660–2693 (푸아송 핵)"
     checked: original
-    note: "그린 함수를 기본해에서, 첫째 점을 고정했을 때 둘째 점의 조화함수이고 경계에서 기본해와 같은 함수를 뺀 것으로 정의한다. 부호의 약속은 이 항목과 같다. n = 2 이면 x 가 0 이 아닐 때와 0 일 때를 나누어 식을 적는다. (1)의 등식은 두 경우를 하나의 식으로 묶은 것이다. 대칭은 비고에서 비슷한 항등식으로 직접 보일 수 있다고 적는다."
+    note: "그린 함수를 기본해에서, 첫째 점을 고정했을 때 둘째 점의 조화함수이고 경계에서 기본해와 같은 함수를 뺀 것으로 정의한다. 부호의 약속은 이 항목과 같다. n = 2 이면 x 가 0 이 아닐 때와 0 일 때를 나누어 식을 적는다. (1)의 등식은 두 경우를 하나의 식으로 묶은 것이다. 소절 첫머리의 보조정리(2432–2437)는 y 가 단위원 위에 있을 때 ‖x − y‖ 가 ‖x/‖x‖ − ‖x‖y‖ 와 같다는 것으로, 𝔊 가 원 위에서 0 이라는 것이 여기서 나온다. 푸아송 핵은 (4)처럼 그린 함수를 원 위에서 바깥 방향으로 미분해 얻는다. 대칭은 비고에서 비슷한 항등식으로 직접 보일 수 있다고 적는다."
   - ref: arcozzi-functional-analysis
     loc: "1.5절의 The Poisson kernel via the fundamental solution for the Laplace operator (pp.27–28)"
     checked: original

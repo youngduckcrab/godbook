@@ -11,13 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, euclidean-metric-o
 proof: full
 sources:
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 2, Two dimensions, 1. Rectangle, (a) (pp.16–17), Spectral features in 2 dim (p.18); Chapter 13, Reaction–diffusion PDEs, Stability of the zero steady state (pp.68–71)"
+    loc: "Chapter 2, Two dimensions, 1. Rectangle, (a) (pp.16–17), Spectral features in 2 dim (p.18); Chapter 13, Reaction–diffusion PDEs, Stability of the zero steady state (pp.68–71), Theorem 13.1 과 증명 (pp.71–72)"
     checked: original
-    note: "p.16–17 은 변의 길이가 L, M 인 직사각형의 고윳값 (jπ/L)² + (kπ/M)² 을 적는다. (2)의 상수는 j = k = 1 일 때의 값이고, 이 항목은 고윳값의 목록을 쓰지 않고 부등식을 직접 증명한다. 확인 질문 '변 하나를 짧게 하면 상수는 어떻게 되는가?' 는 p.18 이 M 을 0 으로 보낼 때를 말하는 것과 같다. 13장은 반응이 있는 확산방정식의 정상상태가 안정인지를 첫째 고윳값의 부호로 가르고, p.70 의 쌍선형 형식에 u′v′ − f′(U)uv 의 적분이 나온다. (4)는 f′(U) 자리에 −q 를 둔 것이다."
+    note: "p.16–17 은 변의 길이가 L, M 인 직사각형의 고윳값 (jπ/L)² + (kπ/M)² 을 적는다. (2)의 상수는 j = k = 1 일 때의 값이고, 이 항목은 고윳값의 목록을 쓰지 않고 부등식을 직접 증명한다. 확인 질문 '변 하나를 짧게 하면 상수는 어떻게 되는가?' 는 p.18 이 M 을 0 으로 보낼 때를 말하는 것과 같다. 13장은 반응이 있는 확산방정식의 정상상태가 안정인지를 첫째 고윳값의 부호로 가르고, p.70 의 쌍선형 형식에 u′v′ − f′(U)uv 의 적분이 나온다. (4)는 f′(U) 자리에 −q 를 둔 것이다. Theorem 13.1 의 증명은 레일리 몫에 시험함수 하나를 넣어 값이 음수임을 보여 첫째 고윳값이 음수라고 결론짓는다. (4)의 (ii)가 sin x 를 넣은 같은 방법이다. p.69 가 정상상태의 예로 드는 X = π, f(y) = y, U(x) = sin x 는 확인 질문 '(4)의 (i)에서 q 가 값이 −1 인 상수함수이면 어떻게 되는가?'의 경우이다."
   - ref: dionne-partial-differential-equations
     loc: "Introduction to Variational Methods 절의 Existence and uniqueness of the weak solution 부분, elliptic.tex:163–177"
     checked: original
     note: "출처는 구간에서 −u″ + u = f 의 약한 해가 에너지를 최소로 한다는 것을 디리클레 원리라 부른다. (1)은 정사각형에서 라플라시안의 경우에 가장 작은 에너지의 값을 계수로 적은 것이다."
+  - ref: laugesen-harmonic-analysis
+    loc: "Assignment 2, Problem 16 (a) (p.154)"
+    checked: original
+    note: "매끄러운 경계값 f 의 푸아송 적분 v 에 대하여 단위원판에서 |∇v|² 의 적분을 2π 로 나눈 값이 |n||f̂(n)|² 의 합이라는 것을 그린의 공식으로 보이라는 문제이다. (3)의 (i)은 경계값이 연속이기만 할 때 반지름이 r < 1 인 원판에서 실수 계수로 적은 같은 식이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

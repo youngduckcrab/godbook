@@ -11,13 +11,13 @@ requires: [real-function-space, real-number-arithmetic, order-properties-of-real
 proof: full
 sources:
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 9, Poincaré's minimax characterization of the eigenvalues, 식 (9.1), (9.3) (pp.51–53)과 그다음 장의 Laplacian, biLaplacian, and Schrödinger operators (p.57)"
+    loc: "Chapter 9, Poincaré's minimax characterization of the eigenvalues, 식 (9.1), (9.3) (pp.51–53)과 같은 장의 끝의 Aside (p.56), 그다음 장의 Laplacian, biLaplacian, and Schrödinger operators (p.57)"
     checked: original
-    note: "레일리 몫의 최솟값이 첫째 고윳값이라는 것을 'Rayleigh principle' 이라 부르고, 고유벡터의 정규직교 기저로 펼쳐 분자와 분모를 계수의 제곱으로 쓰는 식 (9.3)으로 증명한다. p.57 은 이것을 일반 영역의 디리클레 라플라시안에 적용해 ∫|∇f|² 을 ∫f² 으로 나눈 값의 소볼레프 공간에서의 최솟값이 첫째 고윳값이라고 적는다. (1)–(3)은 정사각형에서의 같은 논법이고, 기저로 펼치는 일을 이중 사인 급수의 파스발 등식으로 한다. (4)는 둘째 고윳값에 대한 minimax 식의 증명(p.53)에서 첫째 고유벡터와 직교하는 벡터에 쓰는 어림과 같은 것이다."
+    note: "레일리 몫의 최솟값이 첫째 고윳값이라는 것을 'Rayleigh principle' 이라 부르고, 고유벡터의 정규직교 기저로 펼쳐 분자와 분모를 계수의 제곱으로 쓰는 식 (9.3)으로 증명한다. p.57 은 이것을 일반 영역의 디리클레 라플라시안에 적용해 ∫|∇f|² 을 ∫f² 으로 나눈 값의 소볼레프 공간에서의 최솟값이 첫째 고윳값이라고 적는다. (1)–(3)은 정사각형에서의 같은 논법이고, 기저로 펼치는 일을 이중 사인 급수의 파스발 등식으로 한다. (4)는 둘째 고윳값에 대한 minimax 식의 증명(p.53)에서 첫째 고유벡터와 직교하는 벡터에 쓰는 어림과 같은 것이고, p.56 의 Aside 는 둘째 고윳값이 첫째 고유벡터와 직교하는 것들에서의 레일리 몫의 최솟값이라고 적는다."
   - ref: dionne-partial-differential-equations
-    loc: "소볼레프 공간 장의 Imbedding 절의 In ℝⁿ 소절, 푸앵카레 부등식의 정리와 비고, sobolev.tex:3580–3603"
+    loc: "소볼레프 공간 장의 Imbedding 절의 In ℝⁿ 소절, 푸앵카레 부등식의 정리와 비고, sobolev.tex:3580–3600, 증명의 k = 1 인 부분 (3631–3661)"
     checked: original
-    note: "평행한 두 초평면 사이에 놓인 열린집합에서 함수의 노름을 가장 높은 차수의 도함수의 노름으로 누르는 상수가 있다는 정리를 푸앵카레 부등식이라 부른다. 상수의 값은 정하지 않는다. (2)는 정사각형에서 도함수가 한 번인 경우이고, 상수와 등호가 되는 함수를 정한다."
+    note: "마지막 좌표가 a 와 b 사이인 곳에 놓인 열린집합에서 함수의 노름을 가장 높은 차수의 도함수의 노름으로 누르는 상수가 있다는 정리를 푸앵카레 부등식이라 부른다. 진술은 상수의 값을 적지 않고, 증명은 도함수가 한 번일 때 b − a 가 된다는 것을 코시–슈바르츠 부등식으로 얻는다. (2)는 정사각형에서 도함수가 한 번인 경우이고, 가장 좋은 상수와 등호가 되는 함수를 정한다. 증명은 한 방향의 편도함수만으로 어림한 뒤 나머지 변수로 적분하는데, 확인 질문 '변수 하나의 부등식 (5)에서 (2)의 부등식을 바로 얻을 수 있는가?'도 이렇게 한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

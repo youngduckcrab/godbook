@@ -14,6 +14,18 @@ sources:
     loc: "Introduction to Variational Methods 절의 Existence and uniqueness of the weak solution 부분, elliptic.tex:163–177"
     checked: original
     note: "출처는 구간 위의 문제 −u″ + u = f 의 약해가 함수 ½(적분 (v′)² + v²) − 적분 fv 를 소볼레프 공간에서 최소로 하는 하나뿐인 원소라고 적고 'This property is known as the' 로 시작하는 문장에서 디리클레 원리라 부른다. 그 존재는 랙스–밀그램 정리에서 얻는다. 이 항목은 평면의 원판과 정사각형에서 두 번 연속미분가능한 함수만으로 같은 원리를 증명하고, 최소로 하는 함수의 존재는 주장하지 않는다."
+  - ref: laugesen-harmonic-analysis
+    loc: "Assignment 2, Problem 16 (b)와 그 Aside (pp.154–155)"
+    checked: original
+    note: "단위원판 둘레까지 매끄러운 u 와, 단위원에서 u 와 같은 값을 갖는 조화함수 v 에 대하여 |∇v|² 의 적분이 |∇u|² 의 적분 이하임을 보이라는 문제이고, 이것을 디리클레 원리라 부른다. (4)의 부등식이 이것이다. 힌트는 u = v + (u − v)로 쓰고 그린의 공식을 쓰라는 것으로, (1)의 증명과 같은 길이다. Aside 는 이 결과가 다른 영역에서도 성립한다고 덧붙인다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "Chapter 9, Eigenvalues as critical values of the Rayleigh quotient (pp.54–56)"
+    checked: original
+    note: "레일리 몫을 최소로 하는 u 에 u + εv 를 넣고 ε = 0 에서의 미분계수가 0 이라는 것에서 u 가 고유벡터라는 것을 얻는다. (2)의 증명은 레일리 몫 대신 에너지에 같은 논법을 쓴다."
+  - ref: lebl-diffyqs
+    loc: "4.10절 Dirichlet problem in the circle and the Poisson kernel, Exercise 4.10.6 (p.272)"
+    checked: original
+    note: "단위원에서 값이 xy 인 디리클레 문제의 해를 급수로 구해 직교좌표로 바꾸게 한다. 확인 질문 '단위원판에서 단위원 위의 값이 x₁x₂ 인 함수의 디리클레 에너지는 얼마 이상인가?'의 u 가 그 해이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

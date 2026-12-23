@@ -11,9 +11,9 @@ requires: [norm-in-inner-product-space, euclidean-metric-on-rn, open-ball, green
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Green's Functions 절, laplace.tex:1596–1704 (경계값이 0 인 경우의 정리와 증명), 1747–1763 (경계값이 주어진 경우의 정리); Dirichlet Problem in a Ball 소절, laplace.tex:2632–2655 (단위공에서의 두 식)"
+    loc: "Green's Functions 절, laplace.tex:1596–1704 (경계값이 0 인 경우의 정리와 증명), 1747–1763 (경계값이 주어진 경우의 정리), 1769–1945 (그 식을 작은 공을 빼고 확인하는 셈); Dirichlet Problem in a Ball 소절, laplace.tex:2632–2655 (단위공에서의 두 식)"
     checked: original
-    note: "단위공에서 경계값이 0 인 푸아송 방정식의 해와 오른쪽이 0 인 디리클레 문제의 해를 따로 적는다. (4)는 n = 2 에서 두 식을 더한 꼴이다. 출처는 적분가능한 f 를 르베그 적분과 초함수로 다루고, 이 항목은 x 둘레의 작은 원판을 뺀 적분의 극한으로 다룬다."
+    note: "단위공에서 경계값이 0 인 푸아송 방정식의 해와 오른쪽이 0 인 디리클레 문제의 해를 따로 적는다. (4)는 n = 2 에서 두 식을 더한 꼴이다. 1769행부터의 셈은 폐포까지 한 번 연속미분가능한 조화함수에 대하여 x 둘레의 작은 공을 뺀 집합에서 그린의 둘째 항등식을 쓰고 반지름을 0 으로 보내는 것으로, (2)의 증명과 같은 길이다. 푸아송 방정식 쪽의 정리는 적분가능한 f 를 르베그 적분과 초함수로 다루고, 이 항목은 그쪽도 작은 원판을 뺀 적분의 극한으로 다룬다."
   - ref: arcozzi-functional-analysis
     loc: "1.5절의 The Poisson kernel via the fundamental solution for the Laplace operator (pp.27–28)"
     checked: original

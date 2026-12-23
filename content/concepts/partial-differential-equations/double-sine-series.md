@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 직사각형 위의 파동방정식을 풀면서 처음 모양 (4x − x²)(2y − y²) 을 두 변수의 사인으로 펼친다. 계수의 식(wave_equ_Rn.tex:1318–1328)은 4 를 직사각형의 넓이로 나눈 수를 이중 적분에 곱한 것이고, 변의 길이를 π 로 바꾸면 이 항목의 이중 사인 계수이다. 급수가 L² 에서 그 함수를 나타낸다는 것은 각주에서 'We leave it to the reader to generalize the concept of' 로 시작하는 문장으로 독자에게 맡긴다. 이 항목은 연속함수에 대하여 (2)와 (3)을, 변에서 0 인 매끄러운 함수에 대하여 (5)를 리만 적분으로 증명한다. 예시 '변에서 0 인 다항식'은 출처의 처음 모양과 같은 꼴의 함수이다."
   - ref: dionne-partial-differential-equations
-    loc: "Eigenvalue Problems for the Laplacian Operator (continued) 소절, elliptic.tex:3174–3190"
+    loc: "Eigenvalue Problems for the Laplacian Operator (continued) 소절, elliptic.tex:3173–3186"
     checked: original
     note: "출처의 예는 라플라시안의 고유함수로 f 를 펼치고 푸아송 방정식의 해의 계수가 고윳값으로 나눈 것이라고 말한다. (5)의 (i)이 정사각형에서 그 계수의 관계이고, 출처의 급수는 L² 노름으로 수렴한다."
 status: reviewed

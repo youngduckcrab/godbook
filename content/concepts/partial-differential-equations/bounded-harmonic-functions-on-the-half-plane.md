@@ -11,13 +11,13 @@ requires: [mean-value-property-of-harmonic-functions, poisson-kernel-of-the-half
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Dirichlet Problem on the Half Space 소절, 유일성에 관한 비고 (laplace.tex:2299–2309)"
+    loc: "Dirichlet Problem on the Half Space 소절, 유일성에 관한 비고 (laplace.tex:2299–2309)와 그다음 정리와 증명 (2311–2428)"
     checked: original
-    note: "해에 c 곱하기 xₙ 을 더한 것도 해이므로 해가 하나가 아니며, 유계인 해는 하나뿐이고 푸아송 적분이라고 증명 없이 적는다. n = 2 인 경우가 (2)이다. (3)은 유계가 아닌 해 가운데 거리의 일차식으로 눌리는 것이 비고의 u + cxₙ 꼴뿐이라는 진술이다."
+    note: "해에 c 곱하기 xₙ 을 더한 것도 해이므로 해가 하나가 아니며, 유계인 해는 하나뿐이고 푸아송 적분이라고 증명 없이 적는다. n = 2 인 경우가 (2)이다. (3)은 유계가 아닌 해 가운데 거리의 일차식으로 눌리는 것이 비고의 u + cxₙ 꼴뿐이라는 진술이다. 비고 다음의 정리는 경계값이 무한대에서 0 으로 갈 때 무한대에서 0 으로 가는 해가 푸아송 적분 하나뿐이라는 것이다."
   - ref: lebl-guide-complex-analysis
-    loc: "7.2절의 Exercise 7.2.5 (p.176), 7.3절의 Exercise 7.3.6 (p.187)"
+    loc: "7.2절의 Exercises 7.2.5, 7.2.7 a) (p.176), 7.3절의 Exercises 7.3.6, 7.3.9 (p.187)"
     checked: original
-    note: "Exercise 7.2.5 는 직선 위에서 0 인 서로 다른 두 조화함수를 찾아 해가 하나가 아님을 보이라는 것이고, 반례 '유계가 아닌 해'가 그런 함수이다. Exercise 7.3.6 은 두 해의 차가 유계이면 같다는 것으로 (2)의 유일성에 해당한다."
+    note: "Exercise 7.2.5 는 직선 위에서 0 인 서로 다른 두 조화함수를 찾아 해가 하나가 아님을 보이라는 것이고, 반례 '유계가 아닌 해'가 그런 함수이다. Exercise 7.3.6 은 두 해의 차가 유계이면 같다는 것으로 (2)의 유일성에 해당한다. Exercise 7.2.7 a)는 반평면에서 양수이고 직선 위에서 0 인 조화함수를 찾으라는 것이고, Exercise 7.3.9 는 그런 함수가 z 의 허수부분의 양수배뿐이라는 것이다. (3)은 양수라는 조건 대신 일차식으로 눌린다는 조건에서 같은 꼴을 얻는다."
   - ref: arcozzi-functional-analysis
     loc: "1.5절 The Dirichlet problem for the Laplace equation in the upper half plane, Proposition 1.4 와 증명의 끝 (pp.23, 26); 1.7절 Herglotz representation, Theorem 1.7 의 증명의 Step I (p.31)"
     checked: original

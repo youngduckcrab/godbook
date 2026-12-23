@@ -13,7 +13,7 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Eigenvalue Problems for the Laplacian Operator 절과 그 Eigenvalue Problem in a Rectangle 소절, laplace.tex:5745–5895"
     checked: original
-    note: "출처는 고윳값을 열린집합에서 두 번 연속미분가능하고 그 폐포까지 한 번 연속미분가능하며 경계에서 0 인 함수로 정한다. 이 항목은 정사각형을 품는 열린집합에서 두 번 연속미분가능한 함수로 정한다. 출처는 변의 길이가 a, b 인 직사각형에서 변수분리로 고윳값 (mπ/a)² + (nπ/b)² 과 고유함수를 찾고, a = b 이면 (1, 2)와 (2, 1)이 일차독립인 고유함수 둘을 준다는 비고를 적는다. a = b = π 이면 (1)과 (2)의 수와 함수이다. 출처는 이 절의 계산을 'a more formal presentation' 이라 부르고 엄밀한 논의는 elliptic.tex 의 소절에서 한다고 적는다. 이 항목은 이중 사인 계수로 모든 고유함수를 구한다. 이 판의 laplace.tex:5859 의 경계 조건 F(0) = F(π) = 0 의 π 는 바로 앞(5823)과 뒤(5871)의 조건 F(a) = 0 으로 보아 a 의 오식이다."
+    note: "출처는 고윳값을 열린집합에서 두 번 연속미분가능하고 그 폐포까지 한 번 연속미분가능하며 경계에서 0 인 함수로 정한다. 이 항목은 정사각형을 품는 열린집합에서 두 번 연속미분가능한 함수로 정한다. 출처는 변의 길이가 a, b 인 직사각형에서 변수분리로 고윳값 (mπ/a)² + (nπ/b)² 과 고유함수를 찾고, a = b 이면 (1, 2)와 (2, 1)이 일차독립인 고유함수 둘을 준다는 비고를 적는다. a = b = π 이면 (1)과 (2)의 수와 함수이다. 출처는 이 절의 계산을 'a more formal presentation' 이라 부르고 엄밀한 논의는 elliptic.tex 의 소절에서 한다고 적는다. 이 항목은 이중 사인 계수로 모든 고유함수를 구한다. 이 판의 laplace.tex:5859 의 경계 조건 F(0) = F(π) = 0 의 π 는 바로 앞(5827, 5829)과 뒤(5869)의 조건 F(a) = 0 으로 보아 a 의 오식이다."
   - ref: dionne-partial-differential-equations
     loc: "Eigenvalue Problems for the Laplacian Operator (continued) 소절, elliptic.tex:3094–3172"
     checked: original

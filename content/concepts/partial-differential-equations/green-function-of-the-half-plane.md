@@ -11,7 +11,7 @@ requires: [norm-in-inner-product-space, euclidean-metric-on-rn, mean-value-prope
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Dirichlet Problem on the Half Space 소절, laplace.tex:1995–2110"
+    loc: "Dirichlet Problem on the Half Space 소절, laplace.tex:1995–2112"
     checked: original
     note: "반공간의 그린 함수를 접은 점의 기본해를 뺀 것으로 정하고, 경계에서의 미분으로 푸아송 핵을 얻는다. n = 2 이면 (1)의 함수와 (3)의 식이다. 반공간의 푸아송 방정식의 해를 그린 함수의 적분으로 적고 확인은 독자에게 맡긴다. (4)는 두 번 연속미분가능하고 어떤 원판 밖과 아래쪽 반평면에서 0 인 f 에 대한 진술이다."
   - ref: arcozzi-functional-analysis

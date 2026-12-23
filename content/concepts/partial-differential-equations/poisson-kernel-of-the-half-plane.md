@@ -11,21 +11,21 @@ requires: [euclidean-metric-on-rn, mean-value-property-of-harmonic-functions, im
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "7.2절의 Exercise 7.2.6 (p.176)"
+    loc: "7.2절의 Exercise 7.2.6 (p.176); 7.3절의 Exercise 7.3.10 a) (p.187)"
     checked: original
-    note: "유계인 연속함수 f 에 대해 (4)의 적분과 y = 0 에서의 값 f(x)로 정한 함수가 위쪽 반평면에서 조화이고 닫힌 반평면에서 연속임을 보이라는 연습문제이다."
+    note: "유계인 연속함수 f 에 대해 (4)의 적분과 y = 0 에서의 값 f(x)로 정한 함수가 위쪽 반평면에서 조화이고 닫힌 반평면에서 연속임을 보이라는 연습문제이다. Exercise 7.3.10 a)는 직선의 유한 개의 점을 뺀 곳에서 경계값이 같고 차가 유계이면 두 해가 같다는 것이다. 반례 '끊어진 경계값에서 경계로 다가가기'의 f 처럼 한 점에서 끊어진 경계값이 거기에 들어 있다."
   - ref: arcozzi-functional-analysis
-    loc: "1.5절 The Dirichlet problem for the Laplace equation in the upper half plane, 식 (1.5.4), Proposition 1.4 와 증명 (pp.23–26)"
+    loc: "1.5절 The Dirichlet problem for the Laplace equation in the upper half plane, 식 (1.5.4), Proposition 1.4 와 증명 (pp.23–26); 1.7절 Herglotz representation, Remark 1.1, 식 (1.7.2) (p.31)"
     checked: original
-    note: "핵은 1/π 을 넣은 같은 식이고, 양수인 것과 적분이 1 인 것, 0 에서 떨어진 곳에서 0 으로 고르게 가는 것, 조화인 것을 성질 (i)–(iii)으로 적는다. 경계에서 연속이라는 증명은 U(x + iy)와 U(x₀ + iy)의 차, U(x₀ + iy)와 f(x₀)의 차를 나누어 어림한다. (6)은 두 차를 한 번에 어림한다. 출처는 f 가 복소수값인 경우를 다룬다."
+    note: "핵은 1/π 을 넣은 같은 식이고, 양수인 것과 적분이 1 인 것, 0 에서 떨어진 곳에서 0 으로 고르게 가는 것, 조화인 것을 성질 (i)–(iii)으로 적는다. 경계에서 연속이라는 증명은 U(x + iy)와 U(x₀ + iy)의 차, U(x₀ + iy)와 f(x₀)의 차를 나누어 어림한다. (6)은 두 차를 한 번에 어림한다. 출처는 f 가 복소수값인 경우를 다룬다. 식 (1.7.2)는 핵이 1/(πy) 이하라는 것에서 유한 측도의 푸아송 적분을 전체 측도를 πy 로 나눈 값으로 누른다. 확인 질문 'f 가 |s| > 1 인 곳에서 0 이면, 높이 y 가 커질 때 u(x, y)는 어떻게 되는가?'의 어림과 같다."
   - ref: dionne-partial-differential-equations
-    loc: "Dirichlet Problem on the Half Space 소절 (laplace.tex:1995–2297)"
+    loc: "Dirichlet Problem on the Half Space 소절 (laplace.tex:1995–2297), 무한대에서 0 인 경계값에 대한 정리의 증명의 첫 단계 (2320–2338)"
     checked: original
-    note: "ℝⁿ 의 반공간에서 그린 함수의 경계에서의 미분계수로 핵을 얻는다. n = 2 이면 (1)의 핵과 같다. 경계값이 Lᵖ 인 경우를 함께 다루며, 연속이고 유계인 경계값에서는 경계까지 연속으로 넓혀진다고 진술한다."
+    note: "ℝⁿ 의 반공간에서 그린 함수의 경계에서의 미분계수로 핵을 얻는다. n = 2 이면 (1)의 핵과 같다. 경계값이 Lᵖ 인 경우를 함께 다루며, 연속이고 유계인 경계값에서는 경계까지 연속으로 넓혀진다고 진술한다. 2320행부터의 증명은 콤팩트 집합 밖에서 0 인 경계값의 푸아송 적분이 높이가 커질 때 고르게 0 으로 간다는 것을 핵의 최댓값으로 어림한다."
   - ref: laugesen-harmonic-analysis
-    loc: "15장의 Connection to PDEs, 1 (p.93)"
+    loc: "15장의 Example 15.5 (p.90), Connection to PDEs, 1 (p.93)"
     checked: original
-    note: "ℝᵈ 위의 적분가능한 함수의 푸아송 적분이 반공간의 라플라스 방정식을 푼다고 적고, 푸리에 변환을 적분 안에서 미분해 보인다. 경계값은 르베그 적분의 뜻으로 읽는다."
+    note: "ℝᵈ 위의 적분가능한 함수의 푸아송 적분이 반공간의 라플라스 방정식을 푼다고 적고, 푸리에 변환을 적분 안에서 미분해 보인다. Example 15.5 는 핵을 한 함수의 크기를 바꾼 것으로 적고 적분이 1 이라는 것을 푸리에 변환의 0 에서의 값으로 얻는다. 경계값은 르베그 적분의 뜻으로 읽는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

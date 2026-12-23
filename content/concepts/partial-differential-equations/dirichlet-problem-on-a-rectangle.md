@@ -11,17 +11,17 @@ requires: [sine-series-solution-of-the-heat-equation, euclidean-metric-on-rn, me
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Separation of Variables 절, Cartesian Coordinates 소절, 첫째 예 (laplace.tex:4269–4436)"
+    loc: "Separation of Variables 절, Cartesian Coordinates 소절, 첫째 예 (laplace.tex:4269–4436), 둘째 예 (4449–4578), 네 변에 값이 주어진 예 (4722–4985)와 비고 (4987–5064); Perron's Method 절, 해의 존재와 유일성의 정리 (4237–4245)"
     checked: original
-    note: "첫째 예는 0 < x < a, 0 < y < b 에서 윗변의 값이 f 이고 나머지 세 변의 값이 0 인 문제를 변수분리로 풀어 (4)의 q_n 만 있는 급수를 얻는다. 이 절의 첫머리는 이 방법의 설명이 'formal' 이라고 밝힌다. 이 항목은 급수가 해라는 것과 경계까지 연속이라는 것을 페예르 정리와 최대 원리로 증명한다."
+    note: "첫째 예는 0 < x < a, 0 < y < b 에서 윗변의 값이 f 이고 나머지 세 변의 값이 0 인 문제를 변수분리로 풀어 (4)의 q_n 만 있는 급수를 얻는다. 이 절의 첫머리는 이 방법의 설명이 'formal' 이라고 밝힌다. 이 항목은 급수가 해라는 것과 경계까지 연속이라는 것을 페예르 정리와 최대 원리로 증명한다. 둘째 예의 한 변의 값 y(7 − y)는 예시 '밑변에서 x(π − x)인 문제'와 같은 꼴이다. 비고는 네 변의 값이 꼭짓점에서 서로 맞는 것이 고전적 해가 있을 필요조건이라고 적고(반례 '꼭짓점에서 맞지 않는 값'), 네 꼭짓점에서 경계값과 같은 1, x, y, xy 의 일차결합을 먼저 뺀 뒤 문제를 나눈다. (4)의 ℓ 이 그 다항식이다. 네 변의 예는 문제를 둘로 나누어 급수를 더한다. 정리 4237–4245 는 경계가 장벽 조건을 만족하는 유계 열린집합에서 연속인 경계값마다 해가 정확히 하나 있다는 것으로, (3)은 직사각형에서의 같은 결론이다."
   - ref: trench-differential-equations-bvp
-    loc: "12.3 Laplace's Equation in Rectangular Coordinates, Example 12.3.1, 식 (12.3.8), (12.3.9), book/chapters/12/12.3.tex:114–206; Exercises 12.3.1, 12.3.35, 12.3.tex:643, 737–752"
+    loc: "12.3 Laplace's Equation in Rectangular Coordinates, Example 12.3.1, 식 (12.3.8), (12.3.9), book/chapters/12/12.3.tex:114–206; Exercises 12.3.1, 12.3.17, 12.3.35, 12.3.37, 12.3.tex:643, 687, 737–744, 760–821"
     checked: original
-    note: "Example 12.3.1 은 밑변의 값이 f 이고 나머지가 0 인 문제의 급수 (12.3.8)을 'formal solution' 이라 하고, f 가 연속이고 조각마다 매끄러우며 f(0) = f(a) = 0 이면 'actual solution' 이라 한다. 이 항목의 (2)는 f 가 연속이고 f(0) = f(a) = 0 이기만 하면 해가 있다고 진술하되 급수는 y > 0 에서만 쓴다. Exercise 12.3.35 는 네 변의 값이 모두 주어진 문제의 formal solution 을 묻는다. Exercise 12.3.1 은 단위정사각형의 밑변에 x(1 − x)를 준 문제로, 예시 '밑변에서 x(π − x)인 문제'의 정사각형을 줄인 것이다."
+    note: "Example 12.3.1 은 밑변의 값이 f 이고 나머지가 0 인 문제의 급수 (12.3.8)을 'formal solution' 이라 하고, f 가 연속이고 조각마다 매끄러우며 f(0) = f(a) = 0 이면 'actual solution' 이라 한다. 이 항목의 (2)는 f 가 연속이고 f(0) = f(a) = 0 이기만 하면 해가 있다고 진술하되 급수는 y > 0 에서만 쓴다. Exercise 12.3.35 는 네 변의 값이 모두 주어진 문제의 formal solution 을 묻는다. Exercise 12.3.1 은 단위정사각형의 밑변에 x(1 − x)를 준 문제로, 예시 '밑변에서 x(π − x)인 문제'의 정사각형을 줄인 것이다. Exercise 12.3.17 은 윗변에 x(3 − x)를 준 문제이다. Exercise 12.3.37 은 y > 0 에서 급수를 항마다 두 번 편미분하여 라플라스 방정식을 확인하게 한다."
   - ref: lebl-diffyqs
-    loc: "4.9절 Steady-state temperature and the Laplacian (pp.258–263), Example 4.9.1 (p.261), Exercises 4.9.1, 4.9.3 (p.262), 4.9.10 (p.263)"
+    loc: "4.9절 Steady-state temperature and the Laplacian (pp.258–263), Example 4.9.1 (p.261), Exercises 4.9.1, 4.9.3, 4.9.4, 4.9.6 (p.262), 4.9.7, 4.9.8, 4.9.10, 4.9.102 (p.263)"
     checked: original
-    note: "네 변의 값이 모두 0 이 아니면 한 변씩 네 문제를 풀어 더한다고 설명한다. Example 4.9.1 은 한 변이 π 인 정사각형의 밑변에 상수 π 를 준 문제이고, 반례 '꼭짓점에서 맞지 않는 값'의 π 배이다. Exercise 4.9.1 은 밑변의 값이 sin x 인 문제이고, Exercise 4.9.10 은 단위정사각형의 네 변에 사인을 준 문제로 예시 '네 변에서 사인인 문제'와 크기만 다르다."
+    note: "네 변의 값이 모두 0 이 아니면 한 변씩 네 문제를 풀어 더한다고 설명한다. Example 4.9.1 은 한 변이 π 인 정사각형의 밑변에 상수 π 를 준 문제이고, 반례 '꼭짓점에서 맞지 않는 값'의 π 배이다. Exercise 4.9.1 은 밑변의 값이 sin x 인 문제이고, Exercise 4.9.10 은 단위정사각형의 네 변에 사인을 준 문제로 예시 '네 변에서 사인인 문제'와 크기만 다르다. Exercise 4.9.3 은 네 변의 값이 모두 같은 상수인 문제이고 Exercise 4.9.4 는 네 변의 값이 0, π, y, y 인 문제로, 둘 다 확인 질문 '네 변의 값이 저마다 그 변을 따라 일차함수이고 꼭짓점에서 서로 맞으면 해는 무엇인가?'의 경우이다. Exercises 4.9.6–4.9.8 은 밑변이 아닌 한 변에만 값이 주어진 세 문제의 급수를 묻는다. Exercise 4.9.102 는 너비 1, 높이 2 인 직사각형의 밑변에 0.1 sin(πx)를 준 문제로, 확인 질문 '밑변의 값이 sin(πx/a)이고 나머지가 0 인 직사각형에서, 높이를 바꾸면 가운데 점의 값은 어떻게 변하는가?'의 경계값의 0.1 배이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
