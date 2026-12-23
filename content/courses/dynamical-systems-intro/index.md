@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-linear-algebra, abstract-algebra, group-actions-and-sylow, multivariable-analysis, multivariable-analysis-2, improper-integrals, ordinary-differential-equations, number-theory-3, combinatorics-and-graphs, fourier-series, hilbert-spaces-intro, lebesgue-integration, discrete-probability, differential-forms-and-stokes, differential-geometry-of-curves, differential-geometry-of-surfaces]
 status: in-progress
 planned_units:
-  - 선형화
   - 보존계와 로트카–볼테라 방정식
   - 원의 회전과 등분포
 ---
