@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — 이차형식, 셰발레–워닝 정리, 네 제곱수의 합의 파일들 (Mathlib/LinearAlgebra/QuadraticForm 등)"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 5159a472ee098f02aac7e2a09a2849a51a57ecff (2026-12-22)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 쪽 번호가 없으므로 이 사이트의 loc 는 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 진술과 이름, 증명의 길을 가리키는 데만 쓴다. Mathlib/ 아래의 파일과 sha256: LinearAlgebra/QuadraticForm/Basic.lean ae605a8838d14836e6886479ae79fbe345bdbc8ee9d593b987718cb66c34ac0d, LinearAlgebra/QuadraticForm/IsometryEquiv.lean 922255253d80791c245fbf7bbb8f9ce1433a75ffb6caf2da458153e4c0c7a6a6, LinearAlgebra/BilinearForm/Orthogonal.lean 449e92bbc8c470a3c6550100f18c0676884fe908c4ad072c3b76fccd3d748535, FieldTheory/ChevalleyWarning.lean e4e4c6b67261139be0e73e085e0f5f1e59839b6417d238e1a90c950a24778469, NumberTheory/SumFourSquares.lean f0228b6a6d9c3d0dd0fdfabffc1d8d3142aba13a441366d6585fef9d3e290a46."

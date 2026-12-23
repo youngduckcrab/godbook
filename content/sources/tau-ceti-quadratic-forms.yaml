@@ -1,0 +1,9 @@
+type: web
+authors: [The TauCeti contributors]
+title: "TauCeti — 대각형의 사슬(비트의 사슬 동치)의 Lean 4 형식화"
+edition: "GitHub 저장소 TauCetiProject/TauCeti 의 커밋 a96504998902ed9f2055a98aa0bd48fd7efef983 (2026-12-22)"
+year: 2026
+url: https://github.com/TauCetiProject/TauCeti
+access: open
+license: Apache License 2.0 (저장소의 LICENSE)
+note: "형식 증명의 원본 파일이다. 이 사이트는 TauCeti/LinearAlgebra/QuadraticForm/Diagonal/WittChain.lean (sha256 e48a0f373bc2f860079061b3954b5127a64db67585360a1c35495703df0035cc) 하나를, 진술과 증명의 길을 가리키는 데만 쓴다. loc 는 정리 이름과 WittChain.lean:<줄>로 적는다."

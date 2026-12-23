@@ -1,0 +1,9 @@
+type: web
+authors: [Nirvana Coppola, María Inés de Frutos-Fernández, Mallory Dolorfino, Kate Finnerty, Catherine Hsu, Chi-Yun Hsu]
+title: "HassePrinciple — 힐베르트 기호와 하세–민코프스키 정리의 형식화 계획서와 Lean 원본"
+edition: "GitHub 저장소 mariainesdff/HassePrinciple 의 커밋 06dde7f68757a3ff0d403bb099bafd75c3b6aaef (2026-12-15)"
+year: 2026
+url: https://github.com/mariainesdff/HassePrinciple
+access: open
+license: Apache License 2.0 (저장소의 LICENSE)
+note: "이 사이트는 blueprint/src 의 LaTeX 파일 둘을 쓴다. 쪽 번호가 없으므로 loc 는 blueprint/src/<파일>.tex:<줄>로 적는다. sha256: hilbert_symbol.tex 3b3a706a345f92451b47c88f95eb5f249d75934b4b73e79295ca10cabebca238, quadratic_forms.tex 6d986dfba884ec146794175cad35c355ed623538347538f40b325624e3abb8bd. 저자는 blueprint/src/print.tex 의 저자 줄을 따랐다."

@@ -1,0 +1,9 @@
+type: web
+authors: [jayyswan]
+title: "hasse-minkowski — 유리수체 위의 하세–민코프스키 정리의 Lean 4 형식화"
+edition: "GitHub 저장소 jayyswan/hasse-minkowski 의 커밋 47f0e9b5cba6e6354b882bc5856a11962ba61f4a (2026-09-21)"
+year: 2026
+url: https://github.com/jayyswan/hasse-minkowski
+access: open
+license: Apache License 2.0 (저장소의 LICENSE)
+note: "형식 증명의 원본 파일이다. 저자 이름은 GitHub 계정 이름이다. loc 는 정리 이름과 HasseMinkowski/<파일>.lean:<줄>로 적는다. 이 사이트는 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다. sha256: RankFour.lean 0a1f86506e9c2291d7f7e79e3d72017096eb6e34c6d90c45fbe9836feb6c29e2, HighRank.lean a6601ecba7e2dfdd1316cc198f528597eaf32a33e54b03e6249f2c587877371f."
