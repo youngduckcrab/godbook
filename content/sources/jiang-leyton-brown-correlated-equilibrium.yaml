@@ -1,0 +1,9 @@
+type: paper
+authors: [Albert Xin Jiang, Kevin Leyton-Brown]
+title: "Polynomial-time Computation of Exact Correlated Equilibrium in Compact Games"
+edition: "arXiv:1011.0253v1"
+year: 2010
+url: https://arxiv.org/abs/1011.0253
+access: open
+license: "arXiv 의 비배타적 배포 라이선스(arXiv.org perpetual non-exclusive license 1.0)"
+note: "위치는 PDF 쪽으로 적는다. 상관 균형의 정의와 선형계획법으로 하는 존재 증명의 근거. 받은 PDF 의 sha256 adefff07196da27aeb1a9b18705447de4d0cd368ffe57819e1d1e31d2fc712f8."
