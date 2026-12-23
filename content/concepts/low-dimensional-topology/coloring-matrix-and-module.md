@@ -11,9 +11,9 @@ requires: [number-of-functions, greatest-common-divisor, torsion-subsets-of-abel
 proof: full
 sources:
   - ref: przytycki-3-coloring
-    loc: "Definition 3.1과 Lemma 3.2, p. 16"
+    loc: "Definition 3.1, Lemma 3.2와 Theorem 3.3, p. 16; Corollary 3.12와 그 뒤 문단, p. 20; 3절 끝, p. 22"
     checked: original
-    note: "출처는 다이어그램의 호가 자유롭게 생성하는 아벨군에 교차점마다 관계 하나를 준 군 H_D 를 정하고, 그것이 라이데마이스터 움직임에서 유지된다는 것과 H_D ⊗ ℤ_n 이 n-색칠의 군이라는 것을 Lemma 3.2 로 적는다. 이 항목의 CM(D)가 그 군이다. 출처는 호마다, 이 항목은 변마다 생성원을 두고, 변이 위로 지나는 곳에 관계를 하나 더 준다. 이 항목은 텐서곱 대신 CM(D)에서 나가는 준동형으로 색칠을 적는다. 출처의 Theorem 3.3 은 H_D 를 공간의 매듭에서 만든 다른 공간의 호몰로지와 잇는다. 이 사이트는 그 정리를 다루지 않는다."
+    note: "출처는 다이어그램의 호가 자유롭게 생성하는 아벨군에 교차점마다 관계 하나를 준 군 H_D 를 정하고, 그것이 라이데마이스터 움직임에서 유지된다는 것과 H_D ⊗ ℤ_n 이 n-색칠의 군이라는 것을 Lemma 3.2 로 적는다. 이 항목의 CM(D)가 그 군이다. 출처는 호마다, 이 항목은 변마다 생성원을 두고, 변이 위로 지나는 곳에 관계를 하나 더 준다. 이 항목은 텐서곱 대신 CM(D)에서 나가는 준동형으로 색칠을 적는다. 출처의 Theorem 3.3 은 H_D 를 공간의 매듭에서 만든 다른 공간의 호몰로지와 잇는다. 이 사이트는 그 정리를 다루지 않는다. 그 정리는 H_D 가 어떤 군과 ℤ 의 직합이라고 하는데, ℤ 하나가 늘 나온다는 점이 (5)의 r ≥ 1 과 맞는다. 22쪽은 행이 호이고 열이 교차점이며 성분이 0, 2, −1 인 행렬을 두는데, 그 열은 이 항목의 색칠 행렬의 열 b_c 와 부호만 다른 꼴이다."
   - ref: przytycki-trieste-look
     loc: "Definition 2.1 (ii), p. 21; Lemma 2.3 (a), p. 22"
     checked: original

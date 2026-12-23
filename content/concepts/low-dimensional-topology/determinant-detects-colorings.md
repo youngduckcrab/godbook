@@ -11,9 +11,9 @@ requires: [function, number-of-elements-is-unique, integers-modulo-n, prime-numb
 proof: full
 sources:
   - ref: przytycki-3-coloring
-    loc: "Exercise 1.3과 Lemma 1.5 (a), p. 4; Lemma 2.2 (d)와 (e), p. 11; Lemma 3.2 (b), p. 16"
+    loc: "Exercise 1.3과 Lemma 1.5 (a), p. 4; Lemma 2.2 (d)와 (e), p. 11; Lemma 3.2 (b), p. 16; Corollary 3.12, p. 20"
     checked: original
-    note: "Lemma 3.2 (b)는 색칠 가군과 ℤ_n 의 텐서곱이 n-색칠의 군이라고 적는다. (1)–(5)는 그 관계와 유한생성 아벨군의 구조에서 이 사이트가 끌어낸 것이다. 소수 n 에서 색칠의 수가 n 의 거듭제곱이라는 (2)의 부분은 Lemma 2.2 (d)에 있다. (6)의 코드가 길이 12인 다이어그램은 세잎매듭 둘의 연결합이다. 그 3-색칠의 수 27은 연결합에서 색칠의 수를 셈하는 Lemma 1.5 (a)와 Lemma 2.2 (e)의 공식으로도 나오고, 세잎매듭과 그 거울상의 연결합의 3-색칠의 수를 묻는 Exercise 1.3 과 같은 발상이다."
+    note: "Lemma 3.2 (b)는 색칠 가군과 ℤ_n 의 텐서곱이 n-색칠의 군이라고 적는다. (1)–(5)는 그 관계와 유한생성 아벨군의 구조에서 이 사이트가 끌어낸 것이다. 소수 n 에서 색칠의 수가 n 의 거듭제곱이라는 (2)의 부분은 Lemma 2.2 (d)에 있다. (6)의 코드가 길이 12인 다이어그램은 세잎매듭 둘의 연결합이다. 그 3-색칠의 수 27은 연결합에서 색칠의 수를 셈하는 Lemma 1.5 (a)와 Lemma 2.2 (e)의 공식으로도 나오고, 세잎매듭과 그 거울상의 연결합의 3-색칠의 수를 묻는 Exercise 1.3 과 같은 발상이다. Corollary 3.12 는 어떤 아벨군에서 ℤ_n 으로 가는 준동형 하나마다 n-색칠이 n 개씩 있고 자명한 준동형에는 자명한 색칠 n 개가 맞는다고 적는다. n-색칠의 수가 n 과 준동형의 수의 곱이라는 뜻이고, (4)의 n · dt(D)도 그런 곱의 꼴이다."
   - ref: przytycki-trieste-look
     loc: "Exercise 1.6, p. 10; Proposition 1.8 (ii), p. 11; Lemma 2.3 (a)와 (b), p. 22; Example 2.4, p. 23"
     checked: original

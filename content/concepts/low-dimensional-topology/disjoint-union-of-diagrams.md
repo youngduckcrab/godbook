@@ -18,6 +18,10 @@ sources:
     loc: "7절, p. 25"
     checked: original
     note: "출처는 곡면 위의 다이어그램에 관한 등식을 증명하면서, 두 변이 다이어그램의 서로소인 합에서 더해진다는 것을 써서 연결인 경우로 줄인다. (4)의 꼬임수처럼 합에서 더해지는 양을 다루는 방법이다."
+  - ref: przytycki-3-coloring
+    loc: "Theorem 3.6의 증명, p. 20"
+    checked: original
+    note: "출처는 다이어그램 D 에 자명한 성분 하나를 더한 D′ 의 군을 D 의 군과 견준다. 이 항목의 기호로 D′ 은 D ⊔ ○ 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

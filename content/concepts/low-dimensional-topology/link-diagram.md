@@ -13,7 +13,7 @@ sources:
   - ref: goussarov-polyak-viro-virtual-knots
     loc: "1.1, pp. 1–2; 1.2, pp. 2–3; 1.7, p. 7"
     checked: original
-    note: "출처는 1.1절에서 매듭 다이어그램의 가우스 다이어그램을 정의한다. 원 위에서 교차점의 두 원상을 화살로 잇고, 화살은 위 가닥에서 아래 가닥으로 향하며 교차점의 부호를 단다. 1.2절은 그런 그림이 평면의 매듭에서 나오는지를 묻지 않고 다루자고 제안하고, 1.7절은 원을 여러 개로 바꾸어 연환으로 넓힌다. 이 항목의 (C, ε, ν, k)는 그 그림을 집합과 치환으로 적은 것이다. 화살 하나가 교차점 c, 화살의 꼬리와 머리가 위 통과와 아래 통과, 원을 따라가는 순서가 ν 이다. 화살이 없는 원의 개수 k 와 (1)–(4)는 이 사이트가 자료의 말로 적었다."
+    note: "출처는 1.1절에서 매듭 다이어그램의 가우스 다이어그램을 정의한다. 원 위에서 교차점의 두 원상을 화살로 잇고, 화살은 위 가닥에서 아래 가닥으로 향하며 교차점의 부호를 단다. 1.2절은 그런 그림이 평면의 매듭에서 나오는지를 묻지 않고 다루자고 제안하고, 1.7절은 원을 여러 개로 바꾸어 연환으로 넓힌다. 이 항목의 (C, ε, ν, k)는 그 그림을 집합과 치환으로 적은 것이다. 화살 하나가 교차점 c, 화살의 꼬리와 머리가 위 통과와 아래 통과, 원을 따라가는 순서가 ν 이다. 화살이 없는 원의 개수 k 와 (1)–(4)는 이 사이트가 자료의 말로 적었다. 2쪽 첫머리는 가우스 다이어그램을 보통 원의 방향을 지키는 위상동형까지만 구별한다고 적는데, 동형인 다이어그램을 같은 것으로 보는 (3)과 견줄 말이다."
   - ref: kauffman-knot-diagrammatics
     loc: "3.3절의 Gauss diagram 문단과 Figure 30, pp. 36–37 (텍스트 1185–1235줄)"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "Definition 0.1, p. 1"
     checked: original
     note: "교차점의 부호의 관례는 출처의 Definition 0.1 의 그림에서 확인했다. 부호가 +1 인 그림은 위 가닥이 오른쪽 아래로, 아래 가닥이 오른쪽 위로 가는 것이다. '그림에서 부호 읽기' 블록의 말이 이 그림과 맞는다."
+  - ref: boden-virtual-knot-groups
+    loc: "1절, pp. 3–4 (Figure 2 바로 앞)"
+    checked: original
+    note: "출처는 가우스 다이어그램을 성분마다 하나씩 있는 원들과, 위로 지나는 곳에서 아래로 지나는 곳으로 가는 부호 있는 현으로 정한다('A Gauss diagram consists of one or several circles, one for each component of K, along with signed, directed chords from each over-crossing to the corresponding under-crossing.'). 이 항목의 자료가 처음부터 성분을 여럿 허락하는 것과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

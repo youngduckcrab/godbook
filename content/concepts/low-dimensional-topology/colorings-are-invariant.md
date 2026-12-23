@@ -11,17 +11,21 @@ requires: [set, subset, function, function-composition, injective-surjective-bij
 proof: full
 sources:
   - ref: przytycki-trieste-look
-    loc: "Proposition 1.5와 Fig. 1.8, pp. 9–10; Definition 2.1 뒤의 문단과 Fig. 2.2, p. 21; 3절의 (2)와 Fig. 2.14, p. 34"
+    loc: "Proposition 1.5와 Fig. 1.8–1.9, pp. 9–10; 각주 8, p. 16; Definition 2.1 뒤의 문단과 Fig. 2.2, p. 21; 3절의 (2)와 Fig. 2.14, p. 34"
     checked: original
-    note: "출처는 3-색칠의 수가 세 움직임에서 변하지 않는다는 것을 그림으로 보이고, k-색칠에서는 움직임 앞뒤의 색을 Figure 2.2 에 적고 확인을 독자에게 맡긴다. 3절은 세 번째 움직임이 자기 분배의 등식 하나로 귀착된다는 것을 Figure 2.14 로 보인다. 이 항목의 R3 계산이 그 그림의 등식이다. 출처의 그림에는 방향이 없고, 이 항목은 방향과 부호가 있는 자료에서 꼴 하나만 확인한다."
+    note: "출처는 3-색칠의 수가 세 움직임에서 변하지 않는다는 것을 그림으로 보이고, k-색칠에서는 움직임 앞뒤의 색을 Figure 2.2 에 적고 확인을 독자에게 맡긴다. 3절은 세 번째 움직임이 자기 분배의 등식 하나로 귀착된다는 것을 Figure 2.14 로 보인다. 이 항목의 R3 계산이 그 그림의 등식이다. 출처의 그림에는 방향이 없고, 이 항목은 방향과 부호가 있는 자료에서 꼴 하나만 확인한다. 각주 8 은 폭스 색칠이 가상 연환에서도 통하고, 금지된 두 움직임 가운데 한쪽에서도 폭스 색칠과 퀀들 색칠이 유지된다고 적는다."
   - ref: przytycki-3-coloring
-    loc: "Lemma 1.2, p. 3; Lemma 2.2 (a), p. 11"
+    loc: "Lemma 1.2와 Fig. 1.2–1.3, pp. 3–4; Lemma 2.2 (a), p. 11"
     checked: original
-    note: "출처는 3-색칠의 수와 n-색칠의 수가 움직임에서 유지된다는 것을 진술한다. (3)이 같은 내용이다."
+    note: "출처는 3-색칠의 수가 움직임에서 유지된다는 것을 그림으로 보이고, n-색칠의 수에 관한 Lemma 2.2 (a)는 3-색칠과 비슷한 방법으로 보일 수 있다고 적는다. (3)이 같은 내용이다."
   - ref: goussarov-polyak-viro-virtual-knots
     loc: "1.4, p. 5"
     checked: original
     note: "출처는 가우스 다이어그램에서 정한 군이 Figure 6 의 움직임에서 변하지 않는다는 것을 쉽게 확인할 수 있다고 하고, 퀀들도 같은 방법으로 넓혀진다고 적는다. 평면에 그릴 수 없는 자료에서도 움직임마다 확인하면 된다는 점이 이 항목과 같다. (1)의 준동형과 맞는 짝짓기라는 꼴은 이 사이트가 적은 것이다."
+  - ref: carter-quandle-ideas
+    loc: "2절, p. 10"
+    checked: original
+    note: "출처는 두 다이어그램이 라이데마이스터 움직임 하나만큼 다르고 한쪽에 퀀들 색칠이 있으면, 퀀들의 조건에 의해 다른 쪽을 한 가지로 칠할 수 있다고 적는다('the quandle axioms allow us to color the second diagram in a unique fashion'). (1)에서 움직임 앞뒤의 색칠이 하나씩 짝지어지는 것과 같은 말이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -22,6 +22,10 @@ sources:
     loc: "2절 끝의 'second generalization' 문단과 Fig. 2.13, p. 33"
     checked: original
     note: "출처는 가역원 t 가 있는 환의 원소로 색칠하는 규칙 c = (1 − t)a + tb 를 적고 Alexander-Burau-Fox 색칠이라 부른다. 출처의 a 는 위 가닥의 색이다. (7)의 식과 같은 꼴이다."
+  - ref: przytycki-3-coloring
+    loc: "Definition 3.7, p. 17; Lemma 3.10, p. 18; Corollary 3.15 (i), p. 21"
+    checked: original
+    note: "Definition 3.7 은 호마다 생성원을 두고 교차점의 부호에 따라 관계 x_i^{-1}x_jx_ix_k^{-1} 또는 x_ix_jx_i^{-1}x_k^{-1} 을 주는 군이다. x_i 는 위 가닥이고, (6)의 등식과 같은 꼴이다. Lemma 3.10 은 이런 군에서 이면체군으로 가는 준동형과 n-색칠을 잇는다. Corollary 3.15 (i)의 관계 (1 − t^ε)y_i + t^ε y_k − y_j = 0 은 (7)의 식과 같은 꼴이다. ε 은 교차점의 부호이고 y_i 는 위 가닥이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

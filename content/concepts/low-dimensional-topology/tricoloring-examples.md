@@ -11,7 +11,7 @@ requires: [function, injective-surjective-bijective, finite-set, number-of-eleme
 proof: full
 sources:
   - ref: przytycki-3-coloring
-    loc: "Lemma 1.5 바로 앞의 문단과 Exercise 1.3, p. 4; Corollary 2.3 (i)과 Fig. 2.2, p. 12"
+    loc: "Fig. 1.3 바로 뒤의 문단과 Exercise 1.3, p. 4; Corollary 2.3 (i)과 Fig. 2.2, p. 12"
     checked: original
     note: "출처는 자명한 매듭의 3-색칠은 자명한 것 셋뿐이고 세잎매듭에는 자명하지 않은 3-색칠이 있으므로 세잎매듭이 자명하지 않다고 한다(4쪽 첫 문단). Exercise 1.3 은 세잎매듭과 8자 매듭의 3-색칠의 수를 구해 둘이 다름을 보이라는 문제이고, Corollary 2.3 (i)은 8자 매듭의 5-색칠이 25개라는 것에서 자명하지 않다는 결론을 얻는다. Fig. 2.2 에는 색 0, 1, 3, 4 를 쓰는 8자 매듭의 5-색칠이 그려져 있고, 예시 '8자 매듭의 5-색칠 하나'와 같은 대상이다. (5)의 처음 세 결론이 이것들과 겹친다. 이 항목은 다섯 다이어그램에서 모든 아벨군의 색칠을 한꺼번에 구한다."
   - ref: przytycki-trieste-look

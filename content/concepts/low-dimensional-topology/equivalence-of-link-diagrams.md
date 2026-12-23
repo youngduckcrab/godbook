@@ -13,11 +13,15 @@ sources:
   - ref: goussarov-polyak-viro-virtual-knots
     loc: "1.2–1.3, pp. 2–4; Theorem 1.A, p. 4"
     checked: original
-    note: "출처는 가상 매듭을 가우스 다이어그램의 움직임으로 오갈 수 있는 것끼리 묶은 동치류로 보고(p. 3–4), Theorem 1.A 에서 가우스 다이어그램이 가상 매듭 다이어그램을 가상 움직임을 빼고 정한다고 진술한다. 이 항목의 동치는 가우스 다이어그램 쪽의 정의를 성분이 여럿인 자료에 그대로 쓴 것이다."
+    note: "출처는 3쪽에서 가상 매듭을, 라이데마이스터 움직임과 가상 움직임으로 오갈 수 있는 가상 매듭 다이어그램끼리 묶은 동치류로 정한다. 4쪽의 Theorem 1.A 는 가우스 다이어그램이 가상 매듭 다이어그램을 가상 움직임을 빼고 정한다고 진술하고, 이어서 가상 매듭을 가우스 다이어그램의 움직임으로 묶은 동치류로 보아도 된다고 적는다. 이 항목의 동치는 가우스 다이어그램 쪽의 정의를 성분이 여럿인 자료에 그대로 쓴 것이다."
   - ref: kauffman-knot-diagrammatics
     loc: "7절, p. 67 (텍스트 2393–2400줄); 2절, p. 2 (텍스트 74–80줄)"
     checked: original
     note: "출처는 7절에서 가상 동치가 'the equivalence relation generated on the collection of oriented Gauss codes modulo an abstract set of Reidemeister moves on the codes' 와 같다고 적는다. 2절은 평면의 그림에 대한 라이데마이스터 정리를 진술한다. 이 항목은 그 정리를 진술하거나 쓰지 않는다."
+  - ref: boden-virtual-knot-groups
+    loc: "1절, p. 4"
+    checked: original
+    note: "출처는 라이데마이스터 움직임의 열로 이어지는 두 가우스 다이어그램을 'virtually isotopic' 이라 하고, 가상 연환을 그 동치류로 정할 수 있다고 적는다. 성분이 여럿인 경우까지 한 번에 말하는 점이 이 항목의 동치와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

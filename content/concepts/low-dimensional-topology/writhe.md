@@ -11,21 +11,21 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: kauffman-knot-diagrammatics
-    loc: "7.3절, p. 73 (텍스트 2674–2677줄)"
+    loc: "7.3절, p. 73 (텍스트 2674–2677줄); p. 87 (텍스트 3310줄)"
     checked: original
-    note: "출처의 정의는 'The writhe is the sum of the orientation signs (±1) of the crossings of the diagram.' 이다. 출처는 이 수를 괄호 다항식을 고르는 식에 쓴다."
+    note: "출처의 정의는 'The writhe is the sum of the orientation signs (±1) of the crossings of the diagram.' 이다. 출처는 이 수를 괄호 다항식을 고르는 식에 쓴다. 87쪽은 세잎매듭 다이어그램의 꼬임수가 3이라고 적는다. 예시 '다섯 다이어그램의 꼬임수' 에도 있는 값이다."
   - ref: przytycki-graphs-and-links
-    loc: "V.3절, p. 40"
+    loc: "V.3절, p. 40; Lemma V.3.5의 증명, p. 44"
     checked: original
-    note: "출처는 줄인 교대 다이어그램에 관한 정리를 적으며 이 수를 'Tait(or writhe) number' 라 부르고 Tait(D), w(D), ñ(D)로 적는다. 별명 '테이트 수' 의 근거이다."
+    note: "출처는 줄인 교대 다이어그램에 관한 테이트의 추측들을 늘어놓는 자리에서 이 수를 'Tait(or writhe) number' 라 부르고 Tait(D), w(D), ñ(D)로 적는다. 별명 '테이트 수' 의 근거이다. 44쪽은 이 수가 두 번째, 세 번째 움직임에서 그대로이고 첫 번째 움직임에서는 1 늘거나 준다는 것을 쓴다. (2)의 (iii)과 같은 내용이다."
   - ref: polyak-reidemeister-moves
     loc: "3절의 Lemma 3.1 앞, p. 10"
     checked: original
     note: "출처는 첫 번째 움직임의 네 꼴 가운데 Ω1a, Ω1b 에서는 꼬임수가 1 늘고 Ω1c, Ω1d 에서는 1 줄며 Ω2 와 Ω3 에서는 그대로라고 적고, 이것을 움직임의 생성 집합에 관한 Lemma 3.1 에 쓴다. 진술의 (2)의 내용이 여기 있다."
   - ref: boden-karimi-sikora-adequate-links
-    loc: "1절, p. 2"
+    loc: "1절, p. 2; Corollary 10의 증명, p. 9"
     checked: original
-    note: "출처도 꼬임수를 교차점의 부호의 합으로 정의하고 w(D)로 쓴다."
+    note: "출처도 꼬임수를 교차점의 부호의 합으로 정의하고 w(D)로 쓴다. 9쪽은 이 수를 양의 교차점의 수에서 음의 교차점의 수를 뺀 것 c_+(D) − c_-(D)로 적는다. (1)의 첫 등식이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

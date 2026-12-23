@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, cartesian-product, function, injective-s
 proof: full
 sources:
   - ref: goussarov-polyak-viro-virtual-knots
-    loc: "1.7, p. 7; 2.3, p. 9"
+    loc: "1.5, p. 5; 1.7, p. 7; 2.3, p. 9"
     checked: original
-    note: "출처는 성분이 둘인 연환에는 서로 독립인 연결수가 둘 있다고 적고('there are two independent versions of the linking number'), lk_{1/2} 를 첫째 성분이 둘째 성분 위로 지나는 실제 교차점의 부호의 합으로 정한다. 이 항목의 lk_{1,2} 이다. 가우스 다이어그램에는 실제 교차점만 화살로 적으므로 이 사이트의 자료의 교차점은 모두 출처의 실제 교차점이다. 출처는 2.3절에서 이 두 수를 차수가 1인 유한형 불변량의 예로 든다. 1.7절은 두 수를 정의만 하고 불변이라는 까닭은 적지 않는다."
+    note: "출처는 성분이 둘인 연환에는 서로 독립인 연결수가 둘 있다고 적고('there are two independent versions of the linking number'), lk_{1/2} 를 첫째 성분이 둘째 성분 위로 지나는 실제 교차점의 부호의 합으로 정한다. 이 항목의 lk_{1,2} 이다. 가우스 다이어그램에는 실제 교차점만 화살로 적으므로 이 사이트의 자료의 교차점은 모두 출처의 실제 교차점이다. 출처는 2.3절에서 이 두 수를 차수가 1인 유한형 불변량의 예로 든다. 1.7절은 두 수를 정의만 하고 불변이라는 까닭은 적지 않는다. 1.5절은 연결수를 성분이 둘인 가상 연환으로 넓히는 방법이 하나가 아니라고 적는다('Even for the linking number, the extension to virtual 2-component links is not unique')."
   - ref: przytycki-3-coloring
     loc: "Definition 0.1, p. 1; Exercise 0.3, p. 2"
     checked: original
@@ -26,6 +26,10 @@ sources:
     loc: "7절, pp. 24–25"
     checked: original
     note: "출처는 두꺼운 곡면 안의 두 매듭의 연결수를 호몰로지로 정의하고, 두 순서로 잰 값의 차가 두 매듭을 곡면에 내린 것의 교차수라고 하면서 'so the linking number need not be symmetric' 이라고 적는다. 진술에서 lk_{X,Y}와 lk_{Y,X}를 따로 두는 까닭과 같은 내용이다."
+  - ref: przytycki-graphs-and-links
+    loc: "Lemma V.3.5, pp. 43–44"
+    checked: original
+    note: "출처는 자기 교차점의 부호의 합을 sw(D)로 쓰고, 꼬임수 Tait(D)와 sw(D)가 'global linking number' lk(D)의 두 배만큼 다르다는 것을 −A^3 의 지수에서 쓴다. (4)의 두 합이 이 sw(D)와 2lk(D)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

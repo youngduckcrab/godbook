@@ -11,13 +11,17 @@ requires: [set, subset, set-operations, function, function-composition, injectiv
 proof: full
 sources:
   - ref: goussarov-polyak-viro-virtual-knots
-    loc: "1.5, pp. 5–6; 2.1, p. 8"
+    loc: "1.5, pp. 5–6; 2.1–2.2, p. 8"
     checked: original
-    note: "출처는 1.5절의 끝에서 고전적인 매듭을 수평한 직선 둘레로 반 바퀴 돌리면 가우스 다이어그램의 화살이 모두 뒤집히고 부호는 그대로라고 적고, 가상 매듭에서는 이 조작의 결과가 처음과 동치가 아닐 수 있다고 적는다. 이 항목의 기호로는 거울상과 모두 바꾸기를 함께 한 것이다((1)의 (iv)). 2.1절은 교차점 바꾸기를, 실제 교차점 하나를 가상 교차점으로 바꾸는 조작과 그런 조작의 역을 이어서 한 것으로 나타낼 수 있다고 적는다. 자료의 식으로 적은 정의와 (1)–(4)는 이 사이트가 썼다."
+    note: "출처는 1.5절의 끝에서 고전적인 매듭을 수평한 직선 둘레로 반 바퀴 돌리면 가우스 다이어그램의 화살이 모두 뒤집히고 부호는 그대로라고 적고, 가상 매듭에서는 이 조작의 결과가 처음과 동치가 아닐 수 있다고 적는다. 이 항목의 기호로는 거울상과 모두 바꾸기를 함께 한 것이다((1)의 (iv)). 2.1절은 교차점 바꾸기를, 실제 교차점 하나를 가상 교차점으로 바꾸는 조작과 그런 조작의 역을 이어서 한 것으로 나타낼 수 있다고 적는다. 자료의 식으로 적은 정의와 (1)–(4)는 이 사이트가 썼다. 2.2절은 고른 교차점 여럿을 한꺼번에 바꾼 다이어그램 D_σ 를 쓴다. 고른 교차점의 집합이 S 이면 이 항목의 D^{×S} 이다."
   - ref: kauffman-knot-diagrammatics
-    loc: "3.4절, p. 38 (텍스트 1281–1285줄); p. 87 (텍스트 3315줄)"
+    loc: "3.4절, p. 38 (텍스트 1281–1285줄); 7.3절, p. 73 (텍스트 2704–2705줄); p. 87 (텍스트 3315줄)"
     checked: original
-    note: "출처는 방향을 뒤집은 매듭을 'reverse', 거울에 비친 것을 'mirror image' 라 부른다."
+    note: "출처는 방향을 뒤집은 매듭을 'reverse', 거울에 비친 것을 'mirror image' 라 부른다. 7.3절은 교차점 하나의 위아래를 바꾸는 것을 'switching' 이라 하고 그 결과를 s(i)로 쓴다."
+  - ref: boden-virtual-knot-groups
+    loc: "9절, p. 36"
+    checked: original
+    note: "출처는 실제 교차점을 모두 바꾼 매듭 K^* 을 'the vertical mirror image' 라 부르고, 가우스 다이어그램에서는 현을 모두 뒤집고 부호를 바꾼 것이라고 적는다('it is obtained by reversing all the chords and changing their signs'). 이 항목의 이름으로는 거울상 D^- 가 아니라 모두 바꾼 다이어그램 D^× 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

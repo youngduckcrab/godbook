@@ -13,15 +13,19 @@ sources:
   - ref: kauffman-knot-diagrammatics
     loc: "3.3절의 Gauss diagram 문단과 Figure 30, p. 36 (텍스트 1185–1225줄)"
     checked: original
-    note: "세잎매듭의 코드 '(o1+)(u2+)(o3+)(u1+)(o2+)(u3+)' 는 출처의 것과 같다. 출처는 이것을 'the positive trefoil diagram' 이라 부른다. Figure 30 의 아래쪽은 교차점이 넷인 매듭의 그림과 가우스 다이어그램이고, 원을 따라 읽은 이름과 위아래의 차례가 이 항목의 8자 매듭 코드와 같다."
+    note: "세잎매듭의 코드 '(o1+)(u2+)(o3+)(u1+)(o2+)(u3+)' 는 출처의 것과 같다. 출처는 이것을 'the positive trefoil diagram' 이라 부른다. Figure 30 의 아래쪽은 교차점이 넷인 매듭의 그림과 가우스 다이어그램이고, 원을 따라 읽은 이름과 위아래의 차례가 이 항목의 8자 매듭 코드와 같다. 부호는 그렇지 않다. 그림에서는 1과 2가 양, 3과 4가 음이고 이 항목에서는 그 반대이다."
   - ref: goussarov-polyak-viro-virtual-knots
     loc: "Figure 1, p. 1; Figure 2, p. 2; Figure 7, p. 6; 1.7, p. 7"
     checked: original
-    note: "Figure 1 은 8자 매듭의 그림과 가우스 다이어그램이다. '가상'은 출처가 평면의 그림에서 나오지 않아도 되는 자료를 부르는 말이다(1.2절, p. 2). Figure 7 은 부호가 모두 양인 교차점 넷의 가상 매듭으로 이 항목의 가상 세잎매듭과 다르다. 1.7절은 성분이 둘인 연환에서 위로 지나는 성분에 따라 연결수가 두 가지라고 적는데, 가상 호프 연환은 그 차이가 가장 간단히 나타나는 자료이다."
+    note: "Figure 1 은 8자 매듭의 그림과 가우스 다이어그램이다. 가상(virtual)은 출처가 평면의 그림에서 나오지 않아도 되는 자료를 부르는 말이다(1.2절, p. 2). Figure 7 은 부호가 모두 양인 교차점 넷의 가상 매듭으로 이 항목의 가상 세잎매듭과 다르다. 1.7절은 성분이 둘인 연환에서 위로 지나는 성분에 따라 연결수가 두 가지라고 적는데, 가상 호프 연환은 그 차이가 가장 간단히 나타나는 자료이다. Figure 1 에서도 부호는 1과 2가 양, 3과 4가 음이다. Figure 2 는 실제 교차점 셋과 가상 교차점 하나가 있는 가상 매듭의 그림과 가우스 다이어그램이다."
   - ref: przytycki-3-coloring
     loc: "Definition 0.1, p. 1; Example 0.4, p. 2"
     checked: original
     note: "Example 0.4 는 교차점이 둘인 호프 연환의 두 그림을 'the right-handed Hopf link' 와 'the left-handed Hopf link' 라 부른다. 이 항목의 호프 연환은 두 부호가 모두 1 인 앞의 것이다. '겹친 두 원에서 읽은 호프 연환' 블록은 그 그림을 두 원의 식으로 적고 부호를 Definition 0.1 의 관례로 읽은 것이다."
+  - ref: boden-virtual-knot-groups
+    loc: "Figure 2, p. 4"
+    checked: original
+    note: "그림의 이름은 'The virtual trefoil and its Gauss diagram.' 이다. 두 화살이 엇갈리고 머리끼리 이웃하는 것은 이 항목의 가상 세잎매듭과 같고, 부호는 출처에서는 둘 다 음, 이 항목에서는 둘 다 양이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

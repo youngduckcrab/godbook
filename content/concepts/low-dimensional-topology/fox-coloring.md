@@ -11,13 +11,13 @@ requires: [set, function, function-composition, injective-surjective-bijective, 
 proof: full
 sources:
   - ref: przytycki-trieste-look
-    loc: "Definition 1.4, p. 9; Proposition 1.7과 그 증명, p. 10; Definition 2.1과 Fig. 2.1, p. 21; Lemma 2.3 (a), p. 22"
+    loc: "Definition 1.4, p. 9; Proposition 1.7과 그 증명, p. 10; 각주 8, p. 16; 1.6절, p. 18; Definition 2.1과 Fig. 2.1, p. 21; Lemma 2.3 (a), p. 22"
     checked: original
-    note: "출처의 Definition 2.1 은 교차점마다 아래로 지나는 두 호의 색의 합이 위로 지나는 호의 색의 두 배와 법 k 로 같아야 한다고 정하고, 색칠 전체가 아벨군을 이룬다고 적는다. 출처가 색을 붙이는 곳은 아래로 지나는 곳에서만 끊은 호이고, 이 항목이 색을 붙이는 곳은 위로 지나는 곳에서도 끊은 변이다. (위 가닥)의 조건이 그 차이를 메운다. Definition 1.4 는 세 색이 모두 나오거나 한 색만 나와야 한다는 말로 3-색칠을 정하고, 한 색만 쓴 것을 'trivial Fox tricoloring' 이라 부른다. (5)는 그 말과 Definition 2.1 의 k = 3 인 경우가 같다는 것이다. (1)과 (2)의 약수 부분은 Proposition 1.7 의 증명과 Lemma 2.3 (a)에 있는 내용과 겹친다."
+    note: "출처의 Definition 2.1 은 교차점마다 아래로 지나는 두 호의 색의 합이 위로 지나는 호의 색의 두 배와 법 k 로 같아야 한다고 정하고, 색칠 전체가 아벨군을 이룬다고 적는다. 출처가 색을 붙이는 곳은 아래로 지나는 곳에서만 끊은 호이고, 이 항목이 색을 붙이는 곳은 위로 지나는 곳에서도 끊은 변이다. (위 가닥)의 조건이 그 차이를 메운다. Definition 1.4 는 세 색이 모두 나오거나 한 색만 나와야 한다는 말로 3-색칠을 정하고, 한 색만 쓴 것을 'trivial Fox tricoloring' 이라 부른다. (5)는 그 말과 Definition 2.1 의 k = 3 인 경우가 같다는 것이다. (1)과 (2)의 약수 부분은 Proposition 1.7 의 증명과 Lemma 2.3 (a)에 있는 내용과 겹친다. 각주 8 은 폭스 색칠의 이론이 가상 연환에서도 통한다고 적는다('The theory of Fox colorings works for virtual links or tangles.'). 18쪽의 tri(T_n) = 3^n 은 (3)의 n = 3 인 경우이다."
   - ref: przytycki-3-coloring
-    loc: "Definition 1.1, p. 3; Lemma 1.4와 그 증명, p. 4; Definition 2.1과 Lemma 2.2 (c), p. 11"
+    loc: "Definition 1.1, p. 3; Lemma 1.4와 그 증명, p. 4; 1절, p. 8; Definition 2.1과 Lemma 2.2 (c), p. 11"
     checked: original
-    note: "Lemma 1.4 의 증명은 3-색칠을 교차점마다 세 색의 합이 법 3 으로 0 이라는 조건으로 적고 색칠이 부분군을 이룬다고 한다. (5)의 증명에 나오는 등식과 같다. Lemma 2.2 (c)는 n-색칠이 아벨군을 이룬다는 것이다."
+    note: "Lemma 1.4 의 증명은 3-색칠을 교차점마다 세 색의 합이 법 3 으로 0 이라는 조건으로 적고 색칠이 부분군을 이룬다고 한다. (5)의 증명에 나오는 등식과 같다. Lemma 2.2 (c)는 n-색칠이 아벨군을 이룬다는 것이다. 8쪽에도 성분이 n 개인 자명한 연환에서 tri(T_n) = 3^n 이라는 말이 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

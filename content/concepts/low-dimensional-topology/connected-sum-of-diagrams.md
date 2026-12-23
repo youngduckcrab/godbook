@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 다이어그램을 두 점에서만 자르는 단순닫힌곡선으로 연결합을 정의하고, 연환의 연결합은 하나로 정해지지 않을 수 있으며 이어 붙이는 성분과 방향에 따라 달라질 수 있다고 적는다. (7)은 성분에 따라 달라지는 예를 이 항목의 자료로 증명한 것이다."
   - ref: boden-karimi-sikora-adequate-links
-    loc: "6절, p. 13; Corollary 18, p. 14"
+    loc: "6절, p. 13; Corollary 18, p. 14; 6절 끝, p. 16"
     checked: original
-    note: "출처는 곡면 위의 다이어그램에서 자르는 점 x_1, x_2 를 정해 연결합을 만들고, 일반적으로 다이어그램, 이어 붙이는 성분, 자르는 점에 따라 달라진다고 적는다. 한쪽이 구면 위의 다이어그램이면 자르는 점에 상관없다는 것이 출처의 Lemma 16 이다. 이 항목이 자리 p, q 를 기호에 붙이는 까닭이 이것이다. Corollary 18 에는 적절한(adequate) 다이어그램으로 나타나는 연환에서 꼬임수가 더해진다는 등식이 있다. (3)의 꼬임수의 등식은 다이어그램마다 성립하는 것이다."
+    note: "출처는 곡면 위의 다이어그램에서 자르는 점 x_1, x_2 를 정해 연결합을 만들고, 일반적으로 다이어그램, 이어 붙이는 성분, 자르는 점에 따라 달라진다고 적는다. 한쪽이 구면 위의 다이어그램이면 자르는 점에 상관없다는 것이 출처의 Lemma 16 이다. 이 항목이 자리 p, q 를 기호에 붙이는 까닭이 이것이다. Corollary 18 에는 적절한(adequate) 다이어그램으로 나타나는 연환에서 꼬임수가 더해진다는 등식이 있다. (3)의 꼬임수의 등식은 다이어그램마다 성립하는 것이다. 16쪽도 기시노 매듭이 자명한 가상 매듭 둘의 연결합이라고 적는다('the Kishino knot is the connected sum of two virtual unknots')."
   - ref: kauffman-knot-diagrammatics
-    loc: "7.2절, p. 71 (텍스트 2573–2595줄)"
+    loc: "7.2절, pp. 71–72 (텍스트 2573–2595줄, 2639줄); p. 88 (텍스트 3342–3343줄)"
     checked: original
-    note: "출처는 자명한 가상 다이어그램 둘의 연결합이 자명하지 않은 가상 매듭(Kishino knot)일 수 있다고 적는다('It is possible to take the connected sum of two trivial virtual diagrams and obtain a non-trivial virtual knot'). '자른 변을 쓰는 움직임' 블록이 이 말을 인용한다."
+    note: "출처는 자명한 가상 다이어그램 둘의 연결합이 자명하지 않은 가상 매듭(Kishino knot)일 수 있다고 적는다('It is possible to take the connected sum of two trivial virtual diagrams and obtain a non-trivial virtual knot'). '자명한 매듭 둘의 연결합' 블록이 이 말을 인용한다. 72쪽은 거꾸로 자명하지 않은 두 가상 매듭의 연결합이 자명할 수 있는지를 묻는다. 88쪽에는 오른손 세잎매듭과 8자 매듭의 연결합이 나오는데, 예시 '세잎매듭과 8자 매듭을 잇기' 와 같은 두 매듭이다."
   - ref: boden-virtual-knot-groups
     loc: "7절의 Theorem 7.10 앞, p. 28"
     checked: original

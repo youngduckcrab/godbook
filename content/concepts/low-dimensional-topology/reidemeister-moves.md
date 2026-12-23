@@ -22,6 +22,10 @@ sources:
     loc: "2절과 Figure 1, pp. 2–3 (텍스트 72–110줄); 7절, p. 67 (텍스트 2393–2400줄)"
     checked: original
     note: "출처는 방향이 없는 그림으로 세 움직임을 그리고, 그림의 작은 부분에서만 하는 조작이라고 설명한다. 7절에서는 가우스 코드 위의 움직임이 생성하는 동치관계를 말하지만 조건을 적지는 않는다."
+  - ref: boden-virtual-knot-groups
+    loc: "1절의 끝과 Figure 4, p. 5"
+    checked: original
+    note: "출처는 금지된 움직임 하나('forbidden overpass')가 가우스 다이어그램에서는 이웃한 두 화살의 꼬리를 맞바꾸는 것이라고 적고 그림으로 보인다('this move corresponds to exchanging two adjacent arrow feet'). 반례 '위 통과 둘의 차례만 바꾸기' 와 같은 조작이다. 출처는 이 움직임까지 허락한 동치를 'welded equivalent' 라 부른다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -13,7 +13,7 @@ sources:
   - ref: boden-virtual-knot-groups
     loc: "Definition 7.13과 Remark 7.14, p. 30"
     checked: original
-    note: "출처는 거의 고전적인 연환(almost classical link)에서 정한 알렉산더 다항식의 −1에서의 값의 절댓값을 연환의 행렬식이라 하고, 매듭이면 홀수라고 적는다. 이 항목은 알렉산더 다항식을 쓰지 않고 색칠 가군에서 행렬식을 정하며 모든 다이어그램에서 정한다. (5)가 출처의 홀수라는 말과 겹친다."
+    note: "출처는 거의 고전적인 연환(almost classical link)에서 정한 알렉산더 다항식의 −1에서의 값의 절댓값을 연환의 행렬식이라 하고, 매듭이면 홀수라고 적는다. 이 항목은 알렉산더 다항식을 쓰지 않고 색칠 가군에서 행렬식을 정하며 모든 다이어그램에서 정한다. (5)가 출처의 홀수라는 말과 겹친다. Remark 7.14 는 고전적인 연환에서 이 수가 어떤 아벨군(두 겹 분기 덮개의 1차 호몰로지)의 원소의 개수이고, 행렬식이 0 이라는 것은 그 군이 무한이라는 뜻이라고도 적는다. r ≥ 2 일 때 0 으로 두는 이 항목의 정의와 견줄 만하다."
   - ref: przytycki-3-coloring
     loc: "Definition 3.1, Lemma 3.2와 Theorem 3.3, p. 16"
     checked: original
