@@ -11,9 +11,9 @@ summary: 기약 삼차곡선의 단순점 O, O′ 를 항등원으로 하는 두
 requires: [field, total-degree-and-homogeneous-polynomials, plane-algebraic-curve, projective-plane-over-a-field, multiplicity-of-a-point-on-a-curve, inflection-point, group-law-on-a-plane-cubic, group, group-isomorphism, number-groups, power-in-a-group, laws-of-exponents, injective-surjective-bijective]
 sources:
   - ref: borisov-adventures-algebraic-geometry
-    loc: "10절 Cubic curves in CP². Group law., p.44의 첫 문단; p.45의 첫 문단"
+    loc: "10절 Cubic curves in CP². Group law., p.44의 첫 문단; p.45의 둘째 문단"
     checked: original
-    note: "출처는 특이점이 없는 복소 삼차곡선에서 점 O 를 아무렇게나 하나 잡아 덧셈을 정하고, O 를 변곡점으로 잡는 것이 흔하다고 적으며, O 가 변곡점일 때와 아닐 때의 역원을 따로 말한다. 이 항목은 두 항등원이 정하는 군을 견준다. 증명은 삼차곡선 위의 군의 (4)와 (5)에서 이 사이트가 이끌어 냈다."
+    note: "출처는 특이점이 없는 복소 삼차곡선에서 점 O 를 아무렇게나 하나 잡아 덧셈을 정하고, O 를 변곡점으로 잡는 것이 흔하다고 적으며, O 가 변곡점일 때와 아닐 때의 역원을 따로 말한다. 이 항목은 두 항등원이 정하는 군을 견준다. 출처의 O′ 은 O 에서의 접선의 셋째 교점이라 이 항목의 N 에 해당하고, 이 항목의 O′ 과는 뜻이 다르다. 증명은 삼차곡선 위의 군의 (4)와 (5)를 쓴다."
   - ref: katz-curves-in-cages
     loc: "p.4, 첫 문단"
     checked: original

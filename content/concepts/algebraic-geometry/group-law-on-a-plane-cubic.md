@@ -23,9 +23,29 @@ sources:
     checked: original
     note: "출처는 특이점이 없는 삼차곡선에서 서로 다른 세 점의 합이 항등원인 것은 정확히 세 점이 한 직선 위에 있을 때라고 적고, 각주에서 두 점이나 세 점이 같을 때의 접선 조건을 말한다. 이 항목의 (5)의 (ii)에 해당한다. 결합법칙을 여덟 점에서 아홉째 점이 나온다는 정리로 보이는 것은 출처의 연습문제이다."
   - ref: chen-napkin
-    loc: "Bézout's theorem 장, tex/alg-geom/bezout.tex:518–520"
+    loc: "Bézout's theorem 장, tex/alg-geom/bezout.tex:519–521"
     checked: original
     note: "출처는 케일리–바카라크 정리로 타원곡선의 덧셈의 결합법칙을 보일 수 있다고 말하고 증명은 적지 않는다."
+  - ref: katz-curves-in-cages
+    loc: "p.4, 첫째·둘째 문단과 Figure 3"
+    checked: original
+    note: "출처는 곡선 위의 점 e 를 하나 고르고, x, y 와 한 직선 위에 있는 셋째 점 z(x = y 이면 접선으로 정한다)에 대하여 x + y, z, e 가 한 직선 위에 있도록 x + y 를 정한다. 이 항목의 덧셈과 같은 정의이다. z 를 −(x + y) 라고 하는 것은 (5)의 (ii)처럼 e 가 변곡점일 때 맞는 말이다. 출처는 자신의 cage theorem 이 'a statement about the associativity' 가 된다고 하고 그림으로 가리킨다."
+  - ref: li-mordell-weil
+    loc: "1절 Basic Properties of Elliptic Curves, Definition 1.3, Proposition 1.1, p.2–4"
+    checked: original
+    note: "출처는 바이어슈트라스 꼴의 곡선에서 셋째 교점과 O 를 지나는 직선으로 덧셈을 정하고, 군의 성질을 Proposition 1.1 로 모은다. 결합법칙은 케일리–바카라크 정리가 아니라 리만–로흐 정리와 인자류로 증명한다."
+  - ref: halbeisen-hungerbuhler-congruent
+    loc: "1절 Introduction, 사영평면의 곡선 C_A 와 덧셈의 정의, p.2"
+    checked: original
+    note: "출처는 곡선 y²z = x³ − A²xz² 에서 셋째 교점 P#Q(P = Q 이면 접선으로 정한다)와 O = (0, 1, 0) 으로 P + Q := O#(P#Q) 를 정한다. 이 항목의 덧셈의 정의를 이 곡선에 쓴 것이다."
+  - ref: dalawat-congruent-numbers
+    loc: "6절 Elliptic curves: results and conjectures, p.13"
+    checked: original
+    note: "출처는 O 가 항등원이고 한 직선과의 세 교점(중복도를 센다)의 합이 O 라는 조건이 군을 하나로 정한다고 증명 없이 적는다. (5)의 (ii)에서 O 가 변곡점일 때의 조건과 같다."
+  - ref: stein-elementary-number-theory
+    loc: "6.2절 The Group Structure on an Elliptic Curve, p.127–128, SAGE Example 6.2.5 앞의 두 문단"
+    checked: original
+    note: "출처는 결합법칙을 보이는 길로 평면기하로 옮기는 것, 좌표의 식을 직접 계산하는 것, 곡선 위의 인자의 이론을 쓰는 것 셋을 들고 증명은 적지 않는다. 이 항목의 증명은 첫째 길에 든다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -13,11 +13,19 @@ sources:
   - ref: borisov-adventures-algebraic-geometry
     loc: "10절 Cubic curves in CP². Group law., p.42의 첫 문단; p.44의 첫 문단; Remark 10.2, p.40"
     checked: original
-    note: "출처는 y²z = (x − α₁z)(x − α₂z)(x − α₃z) 에서 (0 : 1 : 0) 이 변곡점임을 계산으로 보이고, 일반의 특이점이 없는 삼차곡선에 변곡점이 있다는 것은 증명해야 할 일이라고 하면서('one would have to prove that such point exists') 증명하지 않는다. (3)이 그 존재를 증명한다. (3)의 증명이 쓰는 '특이점이 없으면 기약이다'는 출처의 Remark 10.2 에 있다."
+    note: "출처는 y²z = (x − α₁z)(x − α₂z)(x − α₃z) 에서 (0 : 1 : 0) 이 변곡점임을 계산으로 보이고, 일반의 특이점이 없는 삼차곡선에 변곡점이 있다는 것은 증명해야 할 일이라고 하면서('one would have to prove that such point exists') 증명하지 않는다. (3)이 그 존재를 증명한다. (3)의 증명이 쓰는, 특이점이 없는 곡선은 기약이라는 사실은 출처의 Remark 10.2 에 있다."
   - ref: katz-curves-in-cages
     loc: "p.4, 첫 문단"
     checked: original
     note: "출처는 특이점이 없는 삼차곡선의 군에서 항등원으로 변곡점 하나를 고르는 것이 관례라고 적는다. (2)는 그렇게 골랐을 때 나머지 변곡점이 군의 어떤 원소인지를 말한다."
+  - ref: traves-converse-pascal
+    loc: "p.16, Theorem 11 의 증명과 각주 4"
+    checked: original
+    note: "출처는 특이점이 없는 삼차곡선에서 세 점의 합이 항등원인 것과 세 점이 한 직선 위에 있는 것이 같다고 하고, 세 점이 같은 경우는 접선이 중복도 3 으로 만나는 것이라고 각주에 적는다. (2)의 (i)은 이것을 P + P + P 에 쓴 것이다."
+  - ref: hilmar-smyth-euclid-meets-bezout
+    loc: "3.4절 Examples, Example 1 의 Figure 2, p.9"
+    checked: original
+    note: "출처는 곡선 y²z − x³ 을 y = 1 로 자르면 z = x³ 이 된다고 적고 점 (0, 1, 0) 둘레를 그린다. 반례 '특이점이 있는 $Y^2Z - X^3$'의 곡선이다. 출처는 이 곡선과 다른 삼차곡선의 교점의 중복도를 구한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

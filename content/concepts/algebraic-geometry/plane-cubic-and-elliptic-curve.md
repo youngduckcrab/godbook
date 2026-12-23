@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 사영평면의 바이어슈트라스 꼴 곡선에서 무한원점 O = [0 : 1 : 0] 과 셋째 교점 P ∗ Q 를 쓰고, −P = P ∗ O 를 좌표로 적은 식 (1)을 준다. a₁ = a₃ = 0 이면 이 항목에서 𝐨, R, −R 이 한 직선 위에 있다는 것과 같다. 출처는 P ∗ Q 의 좌표의 식을 쓰지 않는다고 적으므로, 좌표의 식으로 정한 덧셈과 맞추는 계산은 이 항목이 직접 한다."
   - ref: stein-elementary-number-theory
-    loc: "6.2절 The Group Structure on an Elliptic Curve, Theorem 6.2.2 뒤의 문단과 Proposition 6.2.4, p.126"
+    loc: "6.2절 The Group Structure on an Elliptic Curve, Theorem 6.2.2 뒤의 문단과 Proposition 6.2.4, p.126–127; 6.6절 Exercises, 6.1, p.146"
     checked: original
-    note: "출처는 식으로 정한 덧셈을, 두 점을 지나는 직선과 곡선의 셋째 교점을 x축에 대해 뒤집은 것으로 풀이하고, 두 점의 x좌표가 다를 때를 명제로 증명한다. 두 점 가운데 하나가 무한원점일 때, 서로 역원일 때, 두 점이 같을 때는 'suitable interpretation' 이 필요하다고 적는다. 이 항목은 사영평면과 중복도로 그 경우까지 한꺼번에 진술한다."
+    note: "출처는 식으로 정한 덧셈을, 두 점을 지나는 직선과 곡선의 셋째 교점을 x축에 대해 뒤집은 것으로 풀이하고, 두 점의 x좌표가 다를 때를 명제로 증명한다. 두 점 가운데 하나가 무한원점일 때, 서로 역원일 때, 두 점이 같을 때는 'suitable interpretation' 이 필요하다고 적는다. 이 항목은 사영평면과 중복도로 그 경우까지 한꺼번에 진술한다. 연습문제 6.1 은 −16(4a³ + 27b²) = 0 인 방정식의 해와 O 의 집합에 군 구조를 주려 할 때 무엇이 잘못되는지 묻는다. 반례 '특이점이 있는 $C_{0,0}$'이 그런 방정식이다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "10절 Cubic curves in CP². Group law., p.45, Exercise 2"
     checked: original
@@ -26,6 +26,18 @@ sources:
     loc: "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Point.lean, toAffineLift_add (Point.lean:556–558), toAffineAddEquiv (Point.lean:562–580)"
     checked: original
     note: "출처는 사영 좌표로 쓴 점의 군과 좌표평면의 점에 무한원점을 더한 군 사이의 덧셈을 지키는 전단사를 형식적으로 증명한다. 출처의 사영 쪽 덧셈은 좌표의 식으로 정한 것이고, 이 항목의 사영 쪽 덧셈은 셋째 교점으로 정한 것이다."
+  - ref: zwegers-group-law
+    loc: "2절의 Lemma 1.1 의 증명, p.2; 4절의 첫 문단, p.5"
+    checked: original
+    note: "출처는 두 점을 지나는 직선(두 점이 같으면 접선)의 셋째 교점이 −(P₁ + P₂) 이고, 두 점이 서로 역원이면 세로 직선의 셋째 교점이 무한원점 O 라고 풀이한다. Lemma 1.1 의 증명은 직선의 식을 넣은 삼차식의 근으로 셋째 점을 얻는다. (2)의 증명과 같은 방법이다."
+  - ref: halbeisen-hungerbuhler-congruent
+    loc: "1절 Introduction, 사영평면의 곡선 C_A 와 덧셈의 좌표식, p.2–3"
+    checked: original
+    note: "출처는 곡선 y²z = x³ − A²xz² 의 덧셈을 셋째 교점으로 정한 뒤 좌표의 식을 적는다. (2)에서 (a, b) = (−A², 0) 인 경우이다."
+  - ref: li-mordell-weil
+    loc: "1절 Basic Properties of Elliptic Curves, Definition 1.3, p.2; Remark 1, p.4"
+    checked: original
+    note: "출처는 덧셈을 셋째 교점으로 정하고, Remark 1 에서 일반 바이어슈트라스 꼴의 좌표식을 계산 없이 적는다. a₁ = a₂ = a₃ = 0 이면 (2)가 맞추는 두 덧셈이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

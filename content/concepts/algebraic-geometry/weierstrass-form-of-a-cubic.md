@@ -15,13 +15,29 @@ sources:
     checked: original
     note: "출처는 복소수 위의 곡선 y²z = (x − α₁z)(x − α₂z)(x − α₃z)(αᵢ 는 서로 다르다)를 고르고, 각주에서 특이점이 없는 모든 삼차곡선이 좌표를 바꾸면 이 꼴이 된다고 증명 없이 적는다. p.42 는 (0 : 1 : 0) 이 변곡점이고 곡선에 특이점이 없다는 것을 계산으로 보인다. (1)과 (3)의 계산이 이것과 같은 방법이고, 근이 서로 다르다는 조건 대신 4a³ + 27b² ≠ 0 을 쓴다. 이 항목은 변곡점이 있다고 가정하고 아무 체에서 꼴을 바꾸는 과정을 증명한다."
   - ref: chen-napkin
-    loc: "Affine and projective plane curves 장, Projective plane curves 절의 Example 'An elliptic curve, again', tex/alg-geom/affine-projective.tex:365–384"
+    loc: "Affine and projective plane curves 장, Projective plane curves 절의 Example 'An elliptic curve, again', tex/alg-geom/affine-projective.tex:372–388"
     checked: original
     note: "출처는 x³ − x − y² 을 동차화해 x³ − xz² − y²z 를 얻는다. (a, b) = (−1, 0) 일 때의 C_{a,b} 와 부호만 다르다."
   - ref: stein-elementary-number-theory
     loc: "6.1절 The Definition, Definition 6.1.1 (p.124), Remark 6.1.3 (p.125)"
     checked: original
     note: "출처는 타원곡선을 y² = x³ + ax + b 로 정의하고, 표수 2, 3 에서는 xy, y, x² 의 항을 더 넣은 방정식을 써야 한다고 적는다. 반례 '표수가 $2$일 때 $Y^2Z + YZ^2 + X^3$'과 '표수가 $3$일 때 $Y^2Z - X^3 - X^2Z - Z^3$'이 그런 항이 필요한 곡선이다."
+  - ref: li-mordell-weil
+    loc: "1절 Basic Properties of Elliptic Curves, Definition 1.2 와 그 뒤의 식, p.1–2"
+    checked: original
+    note: "출처는 타원곡선을 일반 바이어슈트라스 꼴의 특이점이 없는 사영 삼차곡선으로 정의하고, Z = 0 이면 점이 O 뿐이라고 적는다. 이어서 제곱을 완성하고 표수가 2 도 3 도 아닐 때 y² = x³ + Ax + B 로 옮기며, 특이점이 없는 것은 정확히 −16(4A³ + 27B²) 이 0 이 아닐 때라고 증명 없이 적는다. 각각 (4)의 끝부분, (1), (3)의 (i)에 해당한다. 일반 삼차곡선에서 바이어슈트라스 꼴을 얻는 데에는 리만–로흐 정리를 든다."
+  - ref: stein-algebraic-number-theory
+    loc: "10.1절 Groups Attached to Elliptic Curves, Definition 10.1.1 과 식 (10.1.1)의 앞뒤 문단, p.111"
+    checked: original
+    note: "출처는 유리점이 있는 종수 1 인 곡선이 일반 바이어슈트라스 꼴의 사영 삼차방정식으로 주어진다고 증명 없이 적는다. 이 항목은 변곡점이 있는 평면 삼차곡선에서 출발한다."
+  - ref: hilmar-smyth-euclid-meets-bezout
+    loc: "3.4절 Examples, Example 1, p.7–9"
+    checked: original
+    note: "출처의 둘째 곡선 y²z − x²(x + z) 가 예시 '마디점이 있는 곡선의 $a$와 $b$'의 곡선이다. 출처는 이 곡선과 y²z − x³ 의 교점의 중복도를 구한다."
+  - ref: dalawat-congruent-numbers
+    loc: "6절 Elliptic curves: results and conjectures, 식 (5), p.13"
+    checked: original
+    note: "출처는 타원곡선을 사영평면에서 y² + a₁xy + a₃y = x³ + a₂x² + a₄x + a₆ 꼴의 특이점이 없는 곡선으로 정의하고, 이 조건이 판별식이 0 이 아니라는 것이라고 적는다. (3)의 (i)은 a₁ = a₃ = a₂ = 0 일 때의 판정이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

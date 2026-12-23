@@ -10,9 +10,17 @@ summary: 단순점에서의 접선이 그 점에서 곡선과 세 번 이상 겹
 requires: [field, characteristic-of-a-ring, ring-homomorphism, polynomial-ring-in-several-variables, total-degree-and-homogeneous-polynomials, projective-plane-over-a-field, projective-transformation, homogenization, binary-forms, plane-algebraic-curve, line-and-plane-curve, formal-partial-derivatives, multiplicity-of-a-point-on-a-curve, complex-field, parametrization-of-a-conic]
 sources:
   - ref: borisov-adventures-algebraic-geometry
-    loc: "10절 Cubic curves in CP². Group law., 식 (10.2)와 그 뒤의 문단, p.41–42; p.44의 첫 문단; p.45의 첫 문단"
+    loc: "10절 Cubic curves in CP². Group law., 식 (10.2)와 그 뒤의 문단, p.41–42; p.44의 첫 문단; p.45의 둘째 문단"
     checked: original
     note: "출처는 삼차곡선 y²z = (x − α₁z)(x − α₂z)(x − α₃z) 의 식을 직선 z = 0 으로 제한하면 0 = x³ 이므로 (0 : 1 : 0) 이 'an inflection point' 라고 적고, 용어를 따로 정의하지 않는다. 정의의 조건은 접선 위의 중복도가 3 이라는 이 계산을 일반 차수로 옮긴 것이다. p.44 와 p.45 는 군의 항등원 O 를 변곡점으로 잡는 관습과, 그때 O 에서의 접선의 나머지 교점이 O 라는 것을 적는다. (4)의 (ii)가 이것이다."
+  - ref: traves-converse-pascal
+    loc: "p.16, Theorem 11 의 각주 4"
+    checked: original
+    note: "출처는 세 점이 같을 때 그 점에서의 접선이 곡선과 중복도 3 으로 만난다고 적는다. (4)의 (ii)의 (ㄴ)이 이 조건이다. 출처의 곡선은 특이점이 없는 삼차곡선이다."
+  - ref: li-mordell-weil
+    loc: "1절 Basic Properties of Elliptic Curves, Proposition 1.1 (e) 의 증명, p.4"
+    checked: original
+    note: "출처는 바이어슈트라스 꼴의 곡선 E 가 직선 Z = 0 과 O = [0, 1, 0] 에서 중복도 3 으로 만난다는 사실을 증명 없이 쓴다. (4)의 (ii)의 (ㄴ)이 이 조건이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

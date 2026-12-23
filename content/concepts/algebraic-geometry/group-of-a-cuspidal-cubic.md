@@ -18,6 +18,18 @@ sources:
     loc: "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean, Point (Point.lean:474–480), AddCommGroup W.Point (Point.lean:809–816)"
     checked: original
     note: "출처는 바이어슈트라스 꼴의 식 W 에서 특이점이 아닌 점에 무한원점을 더한 집합에 아벨군의 구조를 주는데, W 에 특이점이 없다고 가정하지 않는다. 그래서 y² = x³ 처럼 특이점이 있는 곡선의 단순점의 군도 들어 있다. 이 항목은 그 군이 어떤 군인지를 직접 구한다."
+  - ref: hilmar-smyth-euclid-meets-bezout
+    loc: "3.4절 Examples, Example 1 과 Figure 1, 2, p.7–9"
+    checked: original
+    note: "출처는 두 곡선 y²z − x³ 과 y²z − x²(x + z) 의 교점과 중복도를 구한다. 진술 (4)의 곡선과 예시 '$Y^2Z = X^3 + X^2Z$에서 곱이 $1$인 세 점'의 곡선이다."
+  - ref: stein-elementary-number-theory
+    loc: "6.6절 Exercises, 6.1, p.146"
+    checked: original
+    note: "연습문제는 −16(4a³ + 27b²) = 0 인 y² = x³ + ax + b 를 하나 적고, 그 해와 O 의 집합에 군 구조를 주려 할 때 무엇이 잘못되는지 묻는다. (4)의 y² = x³ 이 그런 방정식이고, 이 항목은 특이점을 뺀 점의 집합에 군을 준다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "1 Definitions, E Implicitly defined curves, Exercise 1.8, p.14, curves.tex:267–272; 풀이 p.185, sol-new.tex:79–81"
+    checked: original
+    note: "출처는 실평면의 집합 y² = x³ 이 단순한 곡선인지, 매끄러운 곡선인지 묻고, 풀이에서 이 곡선을 'semicubical parabola' 라 부른다. (4)의 곡선이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
