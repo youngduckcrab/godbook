@@ -10,7 +10,6 @@ status: in-progress
 planned_units:
   - 선형화
   - 보존계와 로트카–볼테라 방정식
-  - 기호 동역학과 혼돈
   - 원의 회전과 등분포
 ---
 
