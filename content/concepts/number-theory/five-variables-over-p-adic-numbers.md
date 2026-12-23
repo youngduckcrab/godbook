@@ -18,6 +18,10 @@ sources:
     loc: "5.4절 Maximal lattices, Theorem 5.31, p.71–72; 7.4절 Classifying invariants over local and global fields, Theorem 7.32 의 증명, p.94"
     checked: original
     note: "Theorem 5.31 은 비등방인 이차형식의 차원이 4 이하라는 것을 완비 이산 값매김환의 격자를 써서 증명하고, 4차원의 비등방 이차형식이 모든 값을 나타낸다(universal)는 것도 적는다. (1)과, (2)의 비등방인 경우이다. Theorem 7.32 의 증명은 (2)를 [−1] 을 덧붙여 1 을 나타낸다는 꼴로 쓴다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "isotropic_weightedSumSquares_three_units, isotropic_of_three_units, HasseMinkowski/HighRank.lean:42, 71"
+    checked: original
+    note: "p 가 홀수이면 계수 셋이 가역원인 대각형이 등방이라는 정리이다. 예시 '3진수에서 지수가 같은 세 계수 찾기' 는 3 을 떼어 낸 세 계수에 같은 일을 한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

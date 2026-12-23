@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "Theorem 7.33 은 차원이 2 이상이고 쌍곡평면이 아니면 차원과 행렬식이 같고 하세 불변량이 반대인 것이 있다는 진술이고, Corollary 7.34 는 3차원 이상에서 행렬식과 불변량을 마음대로 정할 수 있다는 진술이다. 출처의 2차원의 증명도 두 계수에 같은 수를 곱해 부호를 바꾼다. 3차원 이상에서 출처는 2차원 이차형식을 덧붙였다가 떼어 내고, 이 항목은 2차원에 계수를 하나씩 덧붙인다."
   - ref: schulze-pillot-quadratic-forms
-    loc: "5.4절 Maximal lattices, Theorem 5.31, p.71–72"
+    loc: "5.4절 Maximal lattices, Theorem 5.31, p.71–72; 7.4절, Lemma 7.30 의 증명, p.94"
     checked: original
-    note: "(3)의 (iii)이다. 출처는 완비 이산 값매김환의 격자로 증명하고, 이 항목은 등방의 판정과 분류에서 얻는다."
+    note: "(3)의 (iii)이다. 출처는 완비 이산 값매김환의 격자로 증명하고, 이 항목은 등방의 판정과 분류에서 얻는다. Lemma 7.30 의 증명은 이 하나뿐인 이차형식이 하나뿐인 사원수 나눗셈 대수의 노름이라고 적는다."
+  - ref: gnilke-et-al-quadratic-form-invariants
+    loc: "2.1 Classification of quadratic forms over Q in dimension 2, Proposition 6, Theorem 7, p.6–7"
+    checked: original
+    note: "출처는 ⟨3, 3⟩ 과 ⟨1, 1⟩ 이 유리수체에서 동치가 아니라는 것을 포함하는 명제를 보인다. 예시 '3진수의 두 변수 이차형식 일곱 종류' 의 첫 줄이 같은 두 이차형식을 ℚ₃ 에서 가린다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

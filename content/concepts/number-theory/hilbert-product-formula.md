@@ -15,13 +15,21 @@ sources:
     checked: original
     note: "(2)와 (3)의 진술과 증명의 길이다. 출처도 쌍선형성으로 a, b 가 −1 이거나 소수인 경우로 줄여 기호의 값을 하나씩 적고, 곱이 1 이라는 것은 그 값들과 이차 상호법칙에서 바로 나온다고 적는다. 출처는 소수 전체에 ∞ 를 더한 집합 V 위의 곱으로 진술하고, 이 항목은 실수에서의 값과 유한 개의 소수에서의 값의 곱으로 진술한다."
   - ref: jayyswan-hasse-minkowski-lean
-    loc: "almost_all_one, HasseMinkowski/HilbertSymbol/Reciprocity.lean:57; hilbertProd_neg_one_neg_one, 같은 파일:814; hilbertProd_neg_one_prime, 같은 파일:832; hilbertProd_prime_self, 같은 파일:884; hilbertProd_prime_prime, 같은 파일:1069; hilbertReciprocity, 같은 파일:1126"
+    loc: "almost_all_one, HasseMinkowski/HilbertSymbol/Reciprocity.lean:57; hilbertReciprocity_of_generators, 같은 파일:488; hilbertProd_neg_one_neg_one, 같은 파일:814; hilbertProd_neg_one_prime, 같은 파일:832; hilbertProd_prime_self, 같은 파일:884; hilbertProd_two_prime, 같은 파일:1035; hilbertProd_prime_prime, 같은 파일:1069; hilbertReciprocity, 같은 파일:1126"
     checked: original
-    note: "(2)와 (3)의 형식 증명이다. (2)는 a, b 의 분자와 분모를 나누지 않는 홀수인 소수에서 값이 1 이라는 것으로 보인다. (3)은 생성원의 짝 (−1, −1), (−1, p), (p, p), (p, q) 로 줄여 하나씩 확인한다. 반례 '실수를 빠뜨린 곱'의 두 기호는 hilbertProd_neg_one_neg_one 의 것이다."
+    note: "(2)와 (3)의 형식 증명이다. (2)는 a, b 의 분자와 분모를 나누지 않는 홀수인 소수에서 값이 1 이라는 것으로 보인다. (3)은 생성원의 짝 (−1, −1), (−1, p), (p, p), (p, q) 로 줄여 하나씩 확인하고, 소수 2 가 든 (2, q) 는 따로 보인다. 반례 '실수를 빠뜨린 곱'의 두 기호는 hilbertProd_neg_one_neg_one 의 것이다."
   - ref: gnilke-et-al-quadratic-form-invariants
     loc: "2.2 Legendre and Hilbert symbols, Remark 15, p.10"
     checked: original
     note: "출처는 이 정리를 'Artin’s Global Product Formula for Hilbert Symbols' 라 부르고, 하나를 뺀 모든 기호가 마지막 하나를 정한다는 꼴로 증명 없이 적는다."
+  - ref: liu-mcosker-legendre
+    loc: "2 Hasse invariant and Jacobi symbol, p.3"
+    checked: original
+    note: "(3)을 'Hilbert’s reciprocity law' 라는 이름으로 증명 없이 적는다. 출처는 실수에서의 값과 모든 소수에서의 값의 곱으로 쓴다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "not_realizable_of_single_neg, HasseMinkowski/HilbertSymbol/Existence.lean:549–564"
+    checked: original
+    note: "a > 0 이면 기호가 −1 인 소수가 하나뿐일 수 없다는 정리로, (4)의 한 경우이다. 첫째 확인 질문은 같은 사실을 a 와 b 의 부호에 대한 물음으로 바꾼 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

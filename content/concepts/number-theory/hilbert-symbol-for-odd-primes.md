@@ -18,6 +18,14 @@ sources:
     loc: "2.2 Legendre and Hilbert symbols, (a, b)_p 의 식과 성질 3–5, p.10"
     checked: original
     note: "(2)와 같은 공식을 증명 없이 적고 다른 책을 가리킨다. 성질 3, 4, 5 가 차례로 (3)의 (i), (ii)의 k = 1 인 경우, (iii)이다. 출처의 Example 14 는 이 성질들로 (21, 33)₃ 을 계산한다. 예시 '지수가 둘 다 홀수인 경우' 와 확인 질문 '$x^2 + 7y^2 = 3z^2$은 $\\mathbb{Q}_7$에서 풀리는가? $\\mathbb{Q}_3$에서는 어떤가?' 는 수가 다른 같은 종류의 계산이다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "hilbertSym_padicInt_units, HasseMinkowski/HilbertSymbol/Padic.lean:170; hilbertSym_padic_odd_case10, 같은 파일:420; hilbertSym_padic_odd_case11, 같은 파일:533; hilbertSym_padic_odd_case11_units, 같은 파일:624; hilbertSym_padic_odd_eq, 같은 파일:861; HilbertSymbol/Two.lean 의 머리말, 26–27"
+    checked: original
+    note: "(3)의 (i), (ii)의 k = 1 인 경우, (iii), 그리고 (2)의 형식 증명이다. 지수의 짝홀로 세 경우로 나누는 것은 같고, 가역원 둘의 경우는 법 p 의 해를 제곱근의 들어올림으로 옮긴다. 두 지수가 모두 1 인 경우는 (pu, −uv) 로 줄이지 않고 해를 법 p 로 줄여 따로 보인다. Two.lean 의 머리말은 두 가역원의 기호가 1 이라는 것이 p = 2 에서 거짓이라며 (3, 3)₂ = −1 을 든다. 반례 'p 가 2 일 때의 가역원 −1 과 −1' 과 같은 사실이고 수가 다르다."
+  - ref: liu-mcosker-legendre
+    loc: "2 Hasse invariant and Jacobi symbol, Lemma 2.2, p.3"
+    checked: original
+    note: "(3)의 (i)과, (ii)의 k = 1 인 경우를 정수에 대하여 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

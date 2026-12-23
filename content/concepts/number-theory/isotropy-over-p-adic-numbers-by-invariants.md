@@ -15,13 +15,21 @@ sources:
     checked: original
     note: "앞의 Lemma 가 (1)의 (iii)이고 뒤의 Lemma 가 (3)의 (ii)이다. 출처는 두 Lemma 를 ℝ 와 ℚ_p 에서 함께 진술한다. (1)의 (iii)의 증명에서 출처는 (−ca, −cb) = 1 을 전개하고, 이 항목은 두 변수가 −c 를 나타내는 조건을 전개한다."
   - ref: jayyswan-hasse-minkowski-lean
-    loc: "represents_zero_iff_of_rank_three_diag, HasseMinkowski/RankCriteria.lean:222–244"
+    loc: "represents_zero_iff_of_rank_three_diag, HasseMinkowski/RankCriteria.lean:222–239; isotropic_of_three_units, HasseMinkowski/HighRank.lean:71"
     checked: original
-    note: "계수가 a, b, c 인 대각형에 대한 (1)의 (iii)의 형식 증명이다."
+    note: "계수가 a, b, c 인 대각형에 대한 (1)의 (iii)의 형식 증명이다. isotropic_of_three_units 는 p 가 홀수이고 계수 셋이 가역원이면 등방이라는 것으로, 둘째 확인 질문의 끝에서 계수 셋만 쓰는 것과 같은 사실이다."
   - ref: schulze-pillot-quadratic-forms
     loc: "5.4절 Maximal lattices, Theorem 5.31, p.71–72; 7.4절, Theorem 7.35 의 증명, p.96"
     checked: original
     note: "Theorem 5.31 은 (1)의 (v)와, 4차원의 비등방 이차형식의 행렬식이 1 이라는 것을 담는다. (1)의 (iv)의 한 부분이다. Theorem 7.35 의 증명은 세 변수가 나타내지 못하는 값의 종류를 네 변수의 행렬식으로 정하는데, (3)의 (iii)과 같은 생각이다."
+  - ref: liu-mcosker-legendre
+    loc: "2 Hasse invariant and Jacobi symbol, p.3; 3 Proof of Theorem 1.1, p.5"
+    checked: original
+    note: "세 변수 대각형이 ℚ_p 에서 등방인 것은 출처의 Hasse invariant 가 (−1, −1)_p 일 때라고 증명 없이 적는다. 출처의 불변량은 이 항목의 값에 (−1, d)_p 를 곱한 것이므로 (1)의 (iii)과 같은 판정이다. 5쪽은 p 가 홀수이고 계수를 나누지 않으면 이 조건이 성립한다는 것을 쓴다."
+  - ref: clark-euclidean-adc-forms
+    loc: "1. Introduction, Corollary 2 앞의 설명, p.2"
+    checked: original
+    note: "세 제곱의 합이 홀수인 p 에서는 모든 값을, ℚ₂ 에서는 7 의 종류를 뺀 모든 값을 나타낸다고 적는다. (3)의 (iii)을 계수가 1, 1, 1 인 대각형에 쓴 결과와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

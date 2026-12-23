@@ -15,13 +15,25 @@ sources:
     checked: original
     note: "출처는 네 변수 이차형식을 두 변수씩 나누고, 함께 나타내는 값 x 의 조건을 두 힐베르트 기호의 조건으로 적는다. (1)의 증명의 첫 단계와 같다. 출처는 그 조건을 만족하는 유리수 x 를 찾는 데 쓰고, 이 항목은 체 하나에서 그런 x 가 언제 없는지를 쓴다."
   - ref: jayyswan-hasse-minkowski-lean
-    loc: "represents_three_of_not_isSquare, HasseMinkowski/HilbertSymbol/Local.lean:672–681"
+    loc: "represents_three_of_not_isSquare, HasseMinkowski/HilbertSymbol/Local.lean:672–768; local_splitting, HasseMinkowski/RankFour.lean:92–104"
     checked: original
-    note: "−(b₁b₂b₃)x 가 제곱이 아니면 세 변수 대각형이 x 를 나타낸다는 형식 증명으로, (2)의 (i)이다. 출처도 두 기호의 값을 함께 정하는 보조정리로 증명한다. 출처의 주석은 역이 거짓이라고 적고, (2)의 (ii)가 그 역이 성립하는 경우를 가른다."
+    note: "−(b₁b₂b₃)x 가 제곱이 아니면 세 변수 대각형이 x 를 나타낸다는 형식 증명으로, (2)의 (i)이다. 출처도 두 기호의 값을 함께 정하는 보조정리로 증명한다. 출처의 주석은 역이 거짓이라고 적고, (2)의 (ii)가 그 역이 성립하는 경우를 가른다. local_splitting 은 등방인 네 변수 대각형을 둘씩 나누면 함께 나타내는 값이 있다는 것으로, (1)에서 (나)이면 (가)라는 것의 대우이다."
   - ref: schulze-pillot-quadratic-forms
-    loc: "5.4절 Maximal lattices, Theorem 5.31, p.71–72"
+    loc: "5.4절 Maximal lattices, Theorem 5.31, p.71–72; 7.1절, Lemma 7.7, p.85; 7.4절, Lemma 7.30 의 증명, p.94; Theorem 7.35 의 증명, p.96"
     checked: original
-    note: "출처는 잉여체가 유한한 완비 이산 값매김환의 분수체에서 4차원의 비등방 이차형식이 동치를 빼고 하나 있고 행렬식이 1 이라는 것을 격자로 증명한다. (3)은 ℚ_p 에서 그런 이차형식을 계수로 적은 것이고, (1)에 의해 행렬식이 제곱이라는 것도 나온다."
+    note: "출처는 잉여체가 유한한 완비 이산 값매김환의 분수체에서 4차원의 비등방 이차형식이 동치를 빼고 하나 있고 행렬식이 1 이라는 것을 격자로 증명한다. (3)은 ℚ_p 에서 그런 이차형식을 계수로 적은 것이고, (1)에 의해 행렬식이 제곱이라는 것도 나온다. Lemma 7.30 의 증명은 그 이차형식을 [1] ⟂ [−a] ⟂ [−b] ⟂ [ab] 꼴로 적고 사원수 대수의 노름으로 본다. (3)의 (ii)는 a = ε, b = p 인 경우이다. Theorem 7.35 의 증명은 세 변수가 어떤 값을 나타내지 않으면 네 변수의 행렬식이 제곱이 된다는 것을 쓰는데, (2)의 (i)과 같은 논법이다."
+  - ref: hasse-principle-blueprint
+    loc: "Corollary prod_isotropic_iff 와 증명, blueprint/src/quadratic_forms.tex:216–231"
+    checked: original
+    note: "(1)에서 (가)와 (나)가 같다는 것을 아무 체 위의 비퇴화 이차형식 둘에 대하여 진술한 것이다. (다)는 거기에 없고, 힐베르트 기호를 쓰는 이 항목의 체에서만 뜻이 있다."
+  - ref: gnilke-et-al-quadratic-form-invariants
+    loc: "2.1 Classification of quadratic forms over Q in dimension 2, Proposition 6, Theorem 7, p.6–7"
+    checked: original
+    note: "출처는 유리수체에서 p ≡ 3 (mod 4) 이면 ⟨1, 1⟩ 과 ⟨p, p⟩ 가 동치가 아니라는 것을 법 4 로 보인다. (3)의 (iii)과 예시 '3진수에서 함께 나타내는 값이 없는 두 이차형식' 은 같은 두 이차형식을 p진수에서 견준 것이다."
+  - ref: clark-euclidean-adc-forms
+    loc: "1. Introduction, Corollary 2 앞의 설명, p.2"
+    checked: original
+    note: "세 제곱의 합이 ℚ₂ 에서 7 의 종류만 놓치고 나머지 일곱 종류를 모두 나타낸다고 적는다. 예시 '2진수의 세 제곱의 합이 놓치는 종류' 와 같은 예이다. −1 과 7 은 같은 종류이다. 출처는 4ᵃ·7 의 원시적인 2진 정수 표현이 없다는 것으로 말하고, 이 항목은 (2)로 말한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -15,17 +15,21 @@ sources:
     checked: original
     note: "정의와 (3)이다. 출처는 ε(f) 로 쓰고 Hasse–Minkowski invariant 라 부르며 ℚ_p 에서 정한다. 출처의 증명은 직교인 기저의 연쇄를 따라가며 차원에 대한 귀납으로 한다. 이 항목은 두 계수씩 바꾸는 걸음을 쓰고, 바뀌는 두 계수를 끝으로 옮겨 계산한다. 두 계수의 기호가 1 을 나타내는지로 정해진다는 것은 출처의 n = 2 인 경우와 같다."
   - ref: schulze-pillot-quadratic-forms
-    loc: "7.3절 The invariants of Clifford-Witt and Hasse, Definition 7.24, p.91; Proposition 7.28 과 증명, p.93; 7.4절, Theorem 7.35 의 증명 첫 문장, p.95"
+    loc: "7.3절 The invariants of Clifford-Witt and Hasse, Definition 7.24, p.91; Proposition 7.28 과 증명, p.93; 7.4절, Theorem 7.35 의 증명 첫 문장, p.95; Corollary 7.36 의 증명, p.96; 6.1절, Remark 6.5, p.75–76"
     checked: original
-    note: "출처는 일반 체에서 사원수 대수의 브라우어 군에서의 곱으로 정하고 s(V) 로 쓴다. 곱하는 짝은 이 항목처럼 i < j 이다. 불변이라는 것은 Clifford–Witt 불변량과 견주어 얻는다. (2)의 e 를 하나 덧붙이는 꼴은 Proposition 7.28 의 증명에 있고, (5)의 (ii), (iii)은 Theorem 7.35 의 조건 b), c)가 필요하다는 것으로, 출처는 힐베르트 기호의 상호법칙에서 바로 나온다고 적는다."
+    note: "출처는 일반 체에서 사원수 대수의 브라우어 군에서의 곱으로 정하고 s(V) 로 쓴다. 곱하는 짝은 이 항목처럼 i < j 이다. 불변이라는 것은 Clifford–Witt 불변량과 견주어 얻는다. (2)의 e 를 하나 덧붙이는 꼴은 Proposition 7.28 의 증명에 있고, (5)의 (ii), (iii)은 Theorem 7.35 의 조건 b), c)가 필요하다는 것으로, 출처는 힐베르트 기호의 상호법칙에서 바로 나온다고 적는다. Remark 6.5 도 거의 모든 하세 불변량이 1 이고 곱이 1 이라는 조건을 적는다. Corollary 7.36 의 증명은 ℤ 위의 짝 유니모듈러 격자에서 s₂ 를 음의 관성지수 n₋ 로 (−1)^{n₋(n₋−1)/2} 이라 적는데, 이 부호가 (4)의 값이다. 같은 증명이 쌍곡평면 m 개의 불변량을 (−1)^{m(m−1)/2} 으로 적고, 예시 '쌍곡평면 둘' 의 ℚ₂ 에서의 값은 m = 2 인 경우이다."
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "3절 Invariants for Quadratic forms in dimension n, Definition 19, p.12; Definition 23, Proposition 24, p.14; Remark 25, Example 26, p.15"
+    loc: "3절 Invariants for Quadratic forms in dimension n, Definition 19, p.12; Definition 23, Proposition 24, p.14; Remark 25, Example 26, p.15; 4.1 The Bruck-Ryser Theorem, Theorem 31 의 증명, p.18"
     checked: original
-    note: "Definition 23 은 소수 p 에서 같은 곱을 H(Q, p) 로 쓴다. 출처가 먼저 정하는 Pall invariant 는 대칭행렬의 왼쪽 위 소행렬식으로 만든 다른 값이고, Remark 25 는 단위행렬에서 Pall invariant 는 p = 2 와 실수에서 −1 이고 Hasse–Minkowski invariant 는 모두 1 이라고 적는다. 책마다 정의를 확인해야 한다. Example 26 은 계수가 1, 2, 7, 14 인 대각형의 p = 7 에서의 값을 쌍선형성으로 계산한다."
+    note: "Definition 23 은 소수 p 에서 같은 곱을 H(Q, p) 로 쓴다. 출처가 먼저 정하는 Pall invariant 는 대칭행렬의 왼쪽 위 소행렬식으로 만든 다른 값이고, Remark 25 는 단위행렬에서 Pall invariant 는 p = 2 와 실수에서 −1 이고 Hasse–Minkowski invariant 는 모두 1 이라고 적는다. Example 26 은 계수가 1, 2, 7, 14 인 대각형의 p = 7 에서의 값을 쌍선형성으로 계산한다. Theorem 31 의 증명은 계수 n 이 여러 번 나오는 대각형의 값을 짝의 개수를 세어 (n, n)_p 의 거듭제곱으로 적는데, 예시 '같은 계수 n 넷' 과 같은 셈이다."
   - ref: jayyswan-hasse-minkowski-lean
-    loc: "hasseMinkowskiInvAux, hasseMinkowskiInvAux_prod_rank_one, HasseMinkowski/HasseInvariant.lean:60–65, 141–162"
+    loc: "hasseMinkowskiInvAux, hasseMinkowskiInvAux_prod_rank_one, HasseMinkowski/HasseInvariant.lean:62–65, 141–160"
     checked: original
     note: "계수의 열에서 같은 곱을 정하고, 계수 하나를 앞에 붙일 때의 공식((2)에서 m = 1 인 경우)을 증명한다. 파일의 머리말은 동치인 대각형에서 값이 같다는 것을 그 파일에 싣지 않았다고 적는다."
+  - ref: liu-mcosker-legendre
+    loc: "2 Hasse invariant and Jacobi symbol, (2.1), p.3"
+    checked: original
+    note: "세 변수 대각형의 Hasse invariant 를 (a, −1)(b, −1)(c, −1)(a, b)(b, c)(c, a) 로 정한다. (a, a) = (a, −1) 이므로 i ≤ j 인 짝을 모두 곱한 것이고, 이 항목의 값에 (abc, −1) 을 곱한 것과 같다. 출처는 상호법칙에서 이 불변량의 곱 공식을 얻는다. (5)의 (iii)과 같은 논법이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

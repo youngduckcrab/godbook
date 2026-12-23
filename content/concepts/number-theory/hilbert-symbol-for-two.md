@@ -18,6 +18,14 @@ sources:
     loc: "2.2 Legendre and Hilbert symbols, Remark 15, p.10"
     checked: original
     note: "출처는 (a, b)₂ 의 계산 규칙이 홀수인 소수의 것보다 조금 더 복잡하다고만 하고 공식을 적지 않는다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "hilbertSym_padic_two_units, HasseMinkowski/HilbertSymbol/Two.lean:432; hilbertSym_padic_two_two_unit, 같은 파일:641; hilbertSym_padic_two_eq, 같은 파일:1452; hilbertSym_five_three, 같은 파일:360–365; hilbertSym_six_three, 같은 파일:839–841; hilbertSym_fourteen_three, 같은 파일:862–867"
+    checked: original
+    note: "차례로 (2), (3), (4)의 형식 증명이다. 출처는 가역원을 법 8 의 나머지 넷으로 나누어, 값이 1 인 칸은 해를 하나씩 들고 −1 인 칸은 법 4 나 8 로 줄여 보인다. 예시 '두 가역원의 기호' 의 (3, 5)₂ 는 hilbertSym_five_three 와 같은 기호이고 √17 을 쓰는 같은 해이다. 예시 '두 인수가 모두 −1 인 경우' 의 (6, 3)₂ 와 (14, 3)₂ 도 hilbertSym_six_three, hilbertSym_fourteen_three 의 것과 기호와 해가 같다."
+  - ref: liu-mcosker-legendre
+    loc: "2 Hasse invariant and Jacobi symbol, Lemma 2.3, p.4"
+    checked: original
+    note: "(2)와 (3)을 홀수인 정수 m, n 에 대하여 증명 없이 적는다. 출처도 두 값을 −1 의 거듭제곱과 법 4, 법 8 의 조건으로 함께 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

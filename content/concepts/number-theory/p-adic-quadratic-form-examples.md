@@ -22,6 +22,18 @@ sources:
     loc: "7.4절 Classifying invariants over local and global fields, Theorem 7.32, p.94"
     checked: original
     note: "(2)와 (5)에서 두 이차형식이 동치인지 가리는 판정이다."
+  - ref: clark-euclidean-adc-forms
+    loc: "1. Introduction, Corollary 2 앞의 설명, p.2"
+    checked: original
+    note: "세 제곱의 합이 홀수인 p 에서 등방이고, ℚ₂ 에서는 7 의 종류를 나타내지 않는다고 적는다. (1)의 (iii)의 n = 3 인 경우와 같은 예이다."
+  - ref: liu-mcosker-legendre
+    loc: "4 Examples, Example 4.1, Example 4.2, p.7"
+    checked: original
+    note: "계수가 3, 5, −2 인 대각형은 유리수체에서 등방이고 3, −5, 1 인 대각형은 비등방이라는 것을 르장드르의 정리로 판정한다. (3)의 두 대각형과 계수가 다른 같은 종류의 예이다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "isotropic_of_three_units, HasseMinkowski/HighRank.lean:71; isotropic_weightedSumSquares_of_five_le, HasseMinkowski/HilbertSymbol/Local.lean:860"
+    checked: original
+    note: "(1)의 (iii)에서 p 가 홀수인 경우와 (iv)는 이 두 정리를 계수가 모두 1 인 대각형에 쓴 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

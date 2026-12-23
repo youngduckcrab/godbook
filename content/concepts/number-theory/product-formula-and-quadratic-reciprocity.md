@@ -18,6 +18,14 @@ sources:
     loc: "Global properties of the Hilbert symbol, 첫째 Theorem 의 증명, blueprint/src/hilbert_symbol.tex:348–363; 둘째 Theorem 의 증명, 같은 파일:374–379; Approximation and Existence Theorem, Theorem (thm:existence) 의 증명 안의 마지막 항목, 같은 파일:482–483"
     checked: original
     note: "(4)의 세 짝에서의 값은 첫째 증명이 적는 것이고, 둘째 증명은 곱 공식이 그 값들과 이차 상호법칙에서 나온다고 적는다. (2)의 논법은 존재 정리의 증명에서 한 소수를 뺀 모든 곳에서 두 부호가 같으면 그 소수에서도 같다는 꼴로 쓰인다."
+  - ref: liu-mcosker-legendre
+    loc: "3 Proof of Theorem 1.1, p.5"
+    checked: original
+    note: "(1)과 (2)의 쓰임이다. 출처는 기호 여섯의 곱인 하세 불변량에 상호법칙을 써서, 실수와 홀수인 소수에서의 값으로부터 p = 2 에서의 값을 얻는다. 예시 '소수 2 를 빼고 판정하기' 와 같은 발상이다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "finprod_eq_one_of_eq_off, HasseMinkowski/HilbertSymbol/Existence.lean:576; hilbertProd_neg_one_prime, HilbertSymbol/Reciprocity.lean:832; hilbertProd_two_prime, 같은 파일:1035; hilbertProd_prime_prime, 같은 파일:1069"
+    checked: original
+    note: "첫째는 두 부호의 열이 소수 하나를 빼고 같으면 그 소수에서도 같다는 보조정리로, (2)와 같은 논법이다. 나머지 셋은 (4)의 세 짝에서 곱이 1 이라는 정리이고, 두 보충 법칙과 이차 상호법칙을 쓴다. (5)는 그 방향을 거꾸로도 읽는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

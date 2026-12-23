@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "출처는 (21, 33)₃ 을 소인수로 나누어 르장드르 기호로 계산한다. 이 항목의 계산도 같은 발상이고, 한 짝마다 −1 이 나오는 체를 모두 구한다."
   - ref: hasse-principle-blueprint
-    loc: "Global properties of the Hilbert symbol, 첫째 Theorem 의 증명, blueprint/src/hilbert_symbol.tex:348–349"
+    loc: "Global properties of the Hilbert symbol, 첫째 Theorem 의 증명, blueprint/src/hilbert_symbol.tex:348–363"
     checked: original
-    note: "(1)의 (−1, −1)의 값이다."
+    note: "(1)의 (−1, −1)의 값이다. 이어지는 350–363줄이 a, b 가 −1 이거나 소수인 짝의 값을 모두 적으므로 (1)의 (ii)–(v)는 그 식에 수를 넣은 것이다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "no_zmod4_sol, HasseMinkowski/HilbertSymbol/Two.lean:46–48; hilbertSym_two_five, 같은 파일:617; hilbertProd_neg_one_neg_one, HilbertSymbol/Reciprocity.lean:814"
+    checked: original
+    note: "예시 'a 와 b 가 같은 12 의 기호' 의 p = 2 에서의 값은 (3, 3)₂ 이고, no_zmod4_sol 이 같은 방정식 z² = 3x² + 3y² 을 법 4 로 줄인다. (1)의 (iii)의 (2, 5)₂ = −1 은 hilbertSym_two_five 이고, (i)의 두 값은 hilbertProd_neg_one_neg_one 의 것이다."
+  - ref: liu-mcosker-legendre
+    loc: "4 Examples, Example 4.1, Example 4.2, p.7"
+    checked: original
+    note: "출처는 3x² + 5y² − 2z² = 0 과 3x² − 5y² + z² = 0 이 풀리는지를 르장드르의 정리로 판정한다. 앞의 것은 풀리고 뒤의 것은 풀리지 않는다. (2)와 (3)도 두 변수의 계수와 z² 으로 된 같은 종류의 물음이고, 이 항목은 힐베르트 기호로 판정한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

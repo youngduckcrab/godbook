@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "(1)의 진술이다. 출처는 ℚ_p 와 ℝ 에서 함께 진술하고, 오른쪽을 Hasse–Minkowski invariant 로, −ab 를 discriminant 로 적는다. 출처는 세 변수의 판정을 먼저 증명하고 그것에서 얻는다. 이 항목은 하세 불변량을 쓰지 않고 세 계수의 판정에서 바로 전개한다. 출처의 증명(309–314줄)은 첫 계수를 1 로 놓고 시작하는데, 1 을 나타내지 않는 두 변수 이차형식은 그런 꼴과 동치가 아니다."
   - ref: jayyswan-hasse-minkowski-lean
-    loc: "represents_weightedSumSquares_two_iff, HasseMinkowski/HilbertSymbol/Local.lean:121–133"
+    loc: "represents_weightedSumSquares_two_iff, HasseMinkowski/HilbertSymbol/Local.lean:121–133; weightedSumSquares_two_represents_iff_ternary, 같은 파일:54–119; exists_not_isSquare_and_not_isSquare_mul, 같은 파일:540–557"
     checked: original
-    note: "(1)의 형식 증명이다. 기호의 쌍선형성이 성립하는 체에서 진술하고, 이 항목처럼 세 변수의 판정을 거쳐 (ea, eb) 를 전개한다."
+    note: "(1)의 형식 증명이다. 기호의 쌍선형성이 성립하는 체에서 진술하고, 이 항목처럼 세 변수의 판정을 거쳐 (ea, eb) 를 전개한다. 뒤의 정리는 제곱이 아닌 c 마다 c₂ 와 cc₂ 가 모두 제곱이 아닌 c₂ 가 ℚ_p 에 있다는 것으로, (3)의 (iii)처럼 ℚ_p 에 종류가 셋 이상이라는 것을 쓴다."
+  - ref: hasse-principle-blueprint
+    loc: "Quadratic Forms over ℚ_p 절, Lemma HM_inv_well_defined 의 증명에서 n = 2 인 경우, blueprint/src/quadratic_forms.tex:260"
+    checked: original
+    note: "두 변수 이차형식이 1 을 나타내는 것이 두 계수의 기호가 1 인 것과 같다는 것을 적는다. 둘째 확인 질문과 같은 내용이다."
+  - ref: gnilke-et-al-quadratic-form-invariants
+    loc: "2.1 Classification of quadratic forms over Q in dimension 2, Proposition 6, p.6–7; 2.2 Legendre and Hilbert symbols, Theorem 16 과 그 증명, p.10"
+    checked: original
+    note: "출처는 유리수체에서 ⟨p, p⟩ 와 ⟨1, 1⟩ 이 동치인 것이 p 가 두 제곱수의 합일 때라는 것을 보이고, (n, n)_p 가 −1 인 소수로 그것을 다시 적는다. 반례 '행렬식이 같고 나타내는 값이 하나도 겹치지 않는 두 이차형식' 은 p = 3 인 경우를 3진수에서 본 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

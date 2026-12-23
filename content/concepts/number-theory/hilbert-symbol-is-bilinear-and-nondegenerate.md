@@ -23,9 +23,21 @@ sources:
     checked: original
     note: "(2)에 해당하는 정리이다. 0 이 아니고 제곱이 아닌 c 에 대하여 기호가 −1 인 x 가 있다는 것을 실수와 p진수에서 따로 진술한다. (3)은 그런 상대를 종류마다 적은 것이다."
   - ref: jayyswan-hasse-minkowski-lean
-    loc: "exists_hilbertSym_two_prescribed, HasseMinkowski/HilbertSymbol/Local.lean:561"
+    loc: "exists_hilbertSym_two_prescribed, HasseMinkowski/HilbertSymbol/Local.lean:561–643"
     checked: original
     note: "c₁, c₂, c₁c₂ 가 모두 제곱이 아니면 두 기호의 값을 함께 정할 수 있다는 정리이다. 출처는 네 부호의 짝을 하나씩 다루고 (2)를 세 번 쓴다. (5)는 c₁ 이나 c₂ 가 제곱인 경우와 c₁c₂ 가 제곱인 경우까지 넣어 함께 풀리지 않는 때를 정하고, 증명은 (2)를 d₁d₂ 에 한 번만 쓴다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "hilbertSym_real_mul_left, HasseMinkowski/HilbertSymbol/Real.lean:61; hilbertSym_padic_odd_mul_left, HilbertSymbol/Padic.lean:914; hilbertSym_padic_two_mul_left, HilbertSymbol/Two.lean:1554"
+    checked: original
+    note: "(1)의 형식 증명이다. 실수에서는 부호로, 홀수인 소수와 2 에서는 공식의 인수가 하나씩 곱셈적이라는 것으로 보인다. 이 항목의 증명과 같은 길이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "7.1절 Quaternion algebras and Brauer group, Lemma 7.13, p.86"
+    checked: original
+    note: "(1)에 해당하는 것을 표수가 2 가 아닌 체의 사원수 대수 (a, b)_F 의 브라우어 군에서의 곱으로 증명한다. 그 값은 부호가 아니라 대수의 류이고, 국소체에서만 부호 하나가 된다(Lemma 7.30, p.93). 반례 '유리수체에서의 (−1, 3), (−1, 7), (−1, 21)' 은 유리수체에서 부호로 읽으면 깨지는 예이다."
+  - ref: liu-mcosker-legendre
+    loc: "2 Hasse invariant and Jacobi symbol, Lemma 2.1 의 (1-c), p.3"
+    checked: original
+    note: "(1)의 첫째 등식을 0 이 아닌 정수에 대하여 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

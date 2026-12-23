@@ -11,13 +11,17 @@ proof: full
 requires: [prime-number, mathematical-induction, p-adic-numbers, p-adic-integers, dimension-over-a-field, squares-in-p-adic-numbers, equivalent-quadratic-forms, nondegenerate-quadratic-form, diagonalization-of-quadratic-forms, isotropic-quadratic-form, represented-values-and-isotropy, real-quadratic-forms-up-to-equivalence, hilbert-symbol, hilbert-symbol-for-odd-primes, hilbert-symbol-for-two, hasse-invariant, isotropy-over-p-adic-numbers-by-invariants]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "7.4절 Classifying invariants over local and global fields, Theorem 7.32 와 증명, p.94"
+    loc: "7.4절 Classifying invariants over local and global fields, Theorem 7.32 와 증명, p.94; 7.1절, Lemma 7.10, Lemma 7.11, p.86"
     checked: original
-    note: "(1)과 (2)의 진술이다. 출처는 표수가 2 가 아닌 국소체에서 차원, 행렬식, Clifford–Witt 불변량(또는 하세 불변량)이 같으면 동치라고 진술하고, 차원과 행렬식을 정하면 많아야 두 종류라고 적는다. 증명은 3차원까지 앞의 보조정리로 처리하고, 4차원 이상에서 두 이차형식이 1 을 나타낸다는 것으로 계수 1 을 떼어 내며 귀납한다. 이 항목은 1차원부터 같은 방법으로 귀납하고, 떼어 내는 값으로 아무 값이나 쓴다. 출처의 국소체에는 바로 앞의 Lemma 7.30 에서처럼 실수체도 들어간다. 그런데 증명은 5차원 이상이 등방이라는 것을 쓰므로, 4차원 이상에서는 실수체를 빼고 읽어야 한다. 본문의 실수체의 반례가 그 까닭이다."
+    note: "(1)과 (2)의 진술이다. 출처는 표수가 2 가 아닌 국소체에서 차원, 행렬식, Clifford–Witt 불변량(또는 하세 불변량)이 같으면 동치라고 진술하고, 차원과 행렬식을 정하면 많아야 두 종류라고 적는다. 증명은 3차원까지 Lemma 7.10 과 Lemma 7.11 로 처리하고, 4차원 이상에서 두 이차형식이 1 을 나타낸다는 것으로 계수 1 을 떼어 내며 귀납한다. 이 항목은 1차원부터 같은 방법으로 귀납하고, 떼어 내는 값으로 아무 값이나 쓴다. 출처의 국소체에는 바로 앞의 Lemma 7.30 에서처럼 실수체도 들어간다. 그런데 증명은 5차원 이상이 등방이라는 것을 쓰고, 이것은 실수체에서 참이 아니다. 반례 '세 자료가 같고 동치가 아닌 두 실수 이차형식' 은 4차원의 실수체에서 이 진술이 성립하지 않는다는 것을 보인다."
   - ref: gnilke-et-al-quadratic-form-invariants
     loc: "3절 Invariants for Quadratic forms in dimension n, Remark 22, p.14"
     checked: original
     note: "출처는 유리수의 동치 문제가 실수체와 p진수체에서의 문제로 바뀌고 p진수체에서는 불변량의 비교로 끝난다고 증명 없이 설명한다."
+  - ref: gnilke-et-al-quadratic-form-invariants
+    loc: "2.1 Classification of quadratic forms over Q in dimension 2, Proposition 6, Theorem 7, p.6–7"
+    checked: original
+    note: "출처는 p ≡ 3 (mod 4) 이면 ⟨p, p⟩ 와 ⟨1, 1⟩ 이 유리수체에서 동치가 아니라는 것을 보인다. 반례 '행렬식만 같은 두 대각형' 의 뒤쪽 예는 p = 3 인 경우를 ℚ₃ 에서 가린 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

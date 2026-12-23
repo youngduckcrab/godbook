@@ -23,9 +23,21 @@ sources:
     checked: original
     note: "(7)의 진술과 증명이다. 출처의 증명은 둘 다 음수이면 ax² + by² ≤ 0 이라는 것을 적는다."
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "2.2 Legendre and Hilbert symbols, Definition 13 과 그 뒤의 식, p.9; 성질 2, p.10"
+    loc: "2.2 Legendre and Hilbert symbols, Definition 13 과 그 앞뒤의 식, p.9; 성질 2, Remark 15, p.10"
     checked: original
-    note: "출처는 0 이 아닌 정수 a, b 와 소수 p 에 대하여 p진수체에서의 기호 (a, b)_p 를 정하고, 대칭, (a², b)_p = 1, (a, −a)_p = 1, (a, 1 − a)_p = 1 을 해를 하나씩 들어 보인다. (5)는 10쪽의 성질 2 에 있다."
+    note: "출처는 0 이 아닌 정수 a, b 와 소수 p 에 대하여 p진수체에서의 기호 (a, b)_p 를 정하고, 대칭, (a², b)_p = 1, (a, −a)_p = 1, (a, 1 − a)_p = 1 을 해를 하나씩 들어 보인다. (5)는 10쪽의 성질 2 에 있다. 같은 쪽에서 정수해가 있으면 모든 소수에서 기호가 1 이라고 적는데, (8)의 (ii)와 같은 생각이다. (7)에 해당하는 것은 Remark 15 가 a, b 가운데 하나라도 양수이면 (a, b)_∞ = 1 이라는 꼴로 적는다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "hilbertSym, HasseMinkowski/HilbertSymbol/Defs.lean:23–26; hilbertSym_eq_one_iff_isNorm, HilbertSymbol/Norm.lean:48–76; hilbertSym_real_eq, HilbertSymbol/Real.lean:27–57; hilbertSym_mul_square_eq, HilbertSymbol/Padic.lean:59–111; hilbertSym_five_five, HilbertSymbol/Two.lean:368–370"
+    checked: original
+    note: "정의와 (1)의 제곱에 관한 등식, (7)의 형식 증명이다. 정의는 a 나 b 가 0 이면 0 으로 둔다. (3)의 (ii)에 해당하는 것은 b 가 제곱이 아닐 때 a 가 이차 대수 k(√b) 의 노름이라는 꼴로 증명한다. hilbertSym_five_five 는 ℚ₂ 에서 (5, 5) = 1 을 해로 보이는데, 예시 '같은 수 둘' 과 5·1² + 5·2² = 5² 이라는 같은 등식을 쓴다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "7.1절 Quaternion algebras and Brauer group, Lemma 7.12, p.86; Remark 7.8, p.85; 7.4절, Lemma 7.30, p.93–94"
+    checked: original
+    note: "Lemma 7.12 는 (1), (2), (6)을 표수가 2 가 아닌 체의 사원수 대수 (a, b)_F 의 동형으로 적는다. Lemma 7.30 이 국소체에서 그 대수의 류를 힐베르트 기호와 같은 것으로 본다. 예시 '원소가 p 개인 체' 는 유한체 위의 사원수 대수가 행렬환뿐이라는 Remark 7.8 과 같은 사실이다."
+  - ref: liu-mcosker-legendre
+    loc: "2 Hasse invariant and Jacobi symbol, 힐베르트 기호의 정의와 Lemma 2.1, p.3"
+    checked: original
+    note: "출처는 0 이 아닌 정수 m, n 에 대하여 mx² + ny² = 1 이 p진수해를 가지는지로 기호를 정한다. 이 항목의 방정식에서 z = 1 로 맞춘 꼴이다. 실수에서의 값 (7)도 같은 쪽에 있고, (1)과 (6)은 Lemma 2.1 에 증명 없이 적혀 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
