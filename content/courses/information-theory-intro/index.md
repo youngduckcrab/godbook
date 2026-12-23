@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro
 status: in-progress
 planned_units:
   - 정보 부등식과 세기
-  - 가변 길이 부호
   - 채널과 용량
   - 채널 부호화 정리
   - 유형의 방법
