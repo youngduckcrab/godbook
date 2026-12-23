@@ -13,7 +13,7 @@ sources:
   - ref: landsman-okinawa-lectures-on-entropy
     loc: "1절의 Exercise 1.1 (p.13)"
     checked: original
-    note: "출처는 0 ≤ S(p) ≤ log(|A|) 와 두 등호 조건, 곧 이 항목의 (1)과 (2)를 연습문제로 낸다."
+    note: "출처는 0 ≤ S(p) ≤ log(|A|) 와 두 등호 조건, 곧 이 항목의 (1)과 (2)를 연습문제로 낸다. 예시 '확률이 양수인 점만 고른 경우'처럼 0 인 확률을 빼고 보는 것은 출처의 조건 3 (p.14)과 같은 내용이다."
   - ref: galvin-entropy-and-counting
     loc: "2.3절 Property 2.6 (p.5)"
     checked: original

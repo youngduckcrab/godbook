@@ -17,19 +17,19 @@ sources:
   - ref: infotheo-rocq-formalization
     loc: "information_theory/entropy.v:607 (chain_rule), 746 (chain_rule_multivar), 764 (chain_rule_corollary), 857 (joint_entropy_RV_comp), 1006 (chain_rule_rV)"
     checked: original
-    note: "607행이 (1), 764행이 (2), 1006행이 (3)의 F = {1, …, n} 인 경우, 857행이 (4)의 (i)의 첫 등식에 해당한다."
+    note: "607행이 (1), 764행이 (2), 1006행이 (3)의 F = {1, …, n} 인 경우, 857행이 (4)의 (i)의 첫 등식에 해당한다. 746행은 길이 n + 1 인 열에서 첫째가 아닌 한 자리를 맨 뒤에 알아내는 꼴의 연쇄 법칙이다."
   - ref: pfr-lean-entropy
-    loc: "Basic.lean:548 (chain_rule'), 619 (cond_chain_rule'), 636 (cond_chain_rule), 644 (entropy_comp_le)"
+    loc: "PFR/ForMathlib/Entropy/Basic.lean:333 (entropy_prod_comp), 548 (chain_rule'), 575 (chain_rule), 613 (condEntropy_comp_self), 619 (cond_chain_rule'), 636 (cond_chain_rule), 644 (entropy_comp_le)"
     checked: original
-    note: "(1)과 (2)에 해당한다. 출처는 함수를 합성하면 엔트로피가 커지지 않는다는 것(644행)을 연쇄 법칙에서 얻는다."
+    note: "548행과 575행이 (1)의 두 식, 619행과 636행이 (2)에 해당한다. 333행은 (4)의 (i)의 첫 등식, 613행은 (4)의 (ii)의 등식이다. 출처는 함수를 합성하면 엔트로피가 커지지 않는다는 것(644행)을 연쇄 법칙에서 얻는다."
   - ref: witten-mini-introduction-to-information-theory
     loc: "2.2절 Conditional Entropy, 식 (2.14) (p.5)"
     checked: original
     note: "출처의 (2.14)는 조건부 엔트로피의 정의식을 펴서 S_{XY} − S_Y 를 얻는 것이고, (1)과 같은 등식이다."
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "12절의 Lemma 12.9, (12.47), (12.49)의 첫째 식 (p.119), Exercise 12.10 (p.119)"
+    loc: "12절의 Lemma 12.9, (12.47), (12.49)의 첫째 식 (p.119), Exercise 12.10 (p.119), (12.59) (p.120); 14절의 (14.4) 뒤의 문단 (p.139)"
     checked: original
-    note: "출처는 확률공간의 유한 분할로 적는다. (12.47)이 (1), (12.49)의 첫째 식이 (4)의 (ii)의 부등식에 해당한다. 출처는 증명을 Exercise 12.10 으로 남긴다."
+    note: "출처는 확률공간의 유한 분할로 적는다. (12.47)이 (1), (12.49)의 첫째 식이 (4)의 (ii)의 부등식에 해당한다. 출처는 증명을 Exercise 12.10 으로 남긴다. (12.59)는 한 분할을 변환으로 되풀이해 옮긴 것들에 대한, (3)의 F = {1, …, n} 인 경우와 같은 꼴의 식이고 귀납으로 증명하라고 남긴다. p.139 는 고전적인 경우에 결합분포의 엔트로피가 주변분포의 엔트로피 이상이라는 것, 곧 (5)의 첫 부등식을 까닭과 함께 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

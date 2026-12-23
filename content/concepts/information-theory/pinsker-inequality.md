@@ -13,7 +13,7 @@ sources:
   - ref: infotheo-rocq-formalization
     loc: "probability/pinsker.v:238 (pinsker_fun'_le0), 251, 268 (감소와 증가), 296 (pinsker_fun_pos), 444 (Pinsker_2_inequality), 473 (Pinsker_inequality), 525 (Pinsker_inequality_weak)"
     checked: original
-    note: "473행이 (2)의 부등식이다. 출처의 로그는 밑이 2 여서 상수가 (2 ln 2) 의 역수로 적혀 있다. 증명은 이 항목과 같은 길이다. 확률의 크기를 견주어 집합을 둘로 나누고 묶은 뒤, 두 점 위의 분포에서 도함수의 부호를 본다. 525행은 제곱근을 씌운 꼴이다."
+    note: "473행이 (2)의 부등식이다. 출처의 로그는 밑이 2 여서 상수가 (2 ln 2) 의 역수로 적혀 있다. 증명은 이 항목과 같은 길이다. 확률의 크기를 견주어 집합을 둘로 나누고 묶은 뒤, 두 점 위의 분포에서 도함수의 부호를 본다. 525행은 제곱근을 씌운 꼴이고, 상수 ln 2 를 1 로 바꾸어 473행보다 약하다."
   - ref: landsman-okinawa-lectures-on-entropy
     loc: "14절의 식 (14.31)과 각주 270 (p.142)"
     checked: original

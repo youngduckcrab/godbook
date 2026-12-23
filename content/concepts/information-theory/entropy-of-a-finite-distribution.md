@@ -10,17 +10,17 @@ summary: 유한집합 위의 확률 질량 함수 p 의 엔트로피 H(p)를 nlo
 requires: [set, function, injective-surjective-bijective, inverse-function, finite-set, number-of-elements-is-unique, countably-infinite-set, real-number-arithmetic, real-function-space, standard-inner-product, componentwise-order-on-rn, natural-logarithm, absolute-value, order-properties-of-reals, continuous-function, metric-space-examples, continuity-in-metric-spaces, continuity-of-maps-into-rn, intermediate-value-theorem, sum-over-a-finite-set, x-log-x-function, discrete-probability-space, random-variable-and-its-distribution, expectation, expectation-from-distribution, matrix-game]
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "1절의 (1.31), (1.32) (p.13), 섀넌의 공리의 조건 1, 3 (p.13–14)"
+    loc: "1절의 (1.31), (1.32) (p.13), 섀넌의 공리의 조건 1, 3 (p.13–14); 3절의 식 (3.25) (p.34)"
     checked: original
-    note: "출처의 S₂(p)(1.31)는 밑이 2 인 로그를 쓴다. 이 항목의 값을 ln 2 로 나눈 것이 출처의 값이다. 출처의 I₂(a) = log₂(1/p(a))(1.32)가 이 항목의 정보량에 해당하고, 출처도 S₂(p)를 그 기댓값이라고 적는다. (1)은 출처의 공리 가운데 조건 3, (6)은 조건 1 이 요구하는 성질이다."
+    note: "출처의 S₂(p)(1.31)는 밑이 2 인 로그를 쓴다. 이 항목의 값을 ln 2 로 나눈 것이 출처의 값이다. 출처의 I₂(a) = log₂(1/p(a))(1.32)가 이 항목의 정보량에 해당하고, 출처도 S₂(p)를 그 기댓값이라고 적는다. 출처는 이 양을 놀라움(surprise)으로 읽고 S₂(p)를 평균한 놀라움이라 하며(p.13), 직관의 첫 문단과 같은 해석이다. (3.25)는 정보 함수 log(1/p(a))의 평균이 S(p)라는 식으로 (5)에 해당한다. (1)은 출처의 공리 가운데 조건 3, (6)은 조건 1 이 요구하는 성질이다."
   - ref: galvin-entropy-and-counting
-    loc: "2.1절 Definition 2.1 (p.3)"
+    loc: "2.1절 Definition 2.1, Proposition 2.2 (p.3), Exercise 2.3 과 그 뒤의 문장 (p.4)"
     checked: original
-    note: "출처는 확률변수 X 의 엔트로피를 X 의 값의 범위 위의 합으로 정의하고 밑이 2 인 로그를 쓴다."
+    note: "출처는 확률변수 X 의 엔트로피를 X 의 값의 범위 위의 합으로 정의하고 밑이 2 인 로그를 쓴다. Proposition 2.2 는 확률이 p 인 사건의 놀라움 S(p)에 다섯 조건을 두면 S(p) = −log p 뿐이라는 것이고(증명은 Exercise 2.3), 출처는 이것으로 H(X)를 놀라움의 기댓값으로 읽는다. 직관의 첫 문단과 (5)가 같은 내용이다."
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/entropy.v:64 (entropy), 68 (entropy_ge0), 90 (entropy_Ex), 97 (xlnx_entropy)"
+    loc: "information_theory/entropy.v:64 (entropy), 68 (entropy_ge0), 90 (entropy_Ex), 97 (xlnx_entropy), 177 (entropy_fdistmap)"
     checked: original
-    note: "출처는 유한집합 위의 분포 P 에서 −Σ P(a) log P(a) 로 정의하고(64행), 이것이 −log P 의 기댓값이라는 것(90행)과 자연로그로 쓴 합을 ln 2 로 나눈 것과 같다는 것(97행)을 증명한다."
+    note: "출처는 유한집합 위의 분포 P 에서 −Σ P(a) log P(a) 로 정의하고(64행), 이것이 −log P 의 기댓값이라는 것(90행)과 자연로그로 쓴 합을 ln 2 로 나눈 것과 같다는 것(97행)을 증명한다. 177행은 단사인 함수로 분포를 옮겨도 엔트로피가 같다는 것으로 (2)와 (4)에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -13,15 +13,15 @@ sources:
   - ref: galvin-entropy-and-counting
     loc: "2.2절 Binary entropy, Definition 2.4 와 그 뒤의 그림과 설명 (p.4)"
     checked: original
-    note: "출처는 이 함수를 정의하고 두 값을 갖는 확률변수의 엔트로피라고 적은 뒤, 그래프를 보이며 1/2 에서만 최대이고 1/2 까지 늘고 그 뒤로 준다고 말한다. 증명은 적지 않는다. 출처의 로그는 밑이 2 여서 최댓값이 1 이다."
+    note: "출처는 이 함수를 정의하고 두 값을 갖는 확률변수의 엔트로피라고 적은 뒤, 그래프를 보이며 1/2 에서만 최대이고 1/2 까지 늘고 그 뒤로 준다고 말한다. 증명은 적지 않는다. 앞면과 뒷면이 정해진 동전에서는 0 이고 공정한 동전이 가장 무작위라는 출처의 설명은 직관의 첫 문단과 같다. 출처의 로그는 밑이 2 여서 최댓값이 1 이다."
   - ref: mathlib4-information-theory
-    loc: "BinaryEntropy.lean:64 (binEntropy 의 정의), 66–85 (0, 1, 1/2 에서의 값과 대칭), 87 (양수), 140–163 (log 2 와의 비교), 168 (연속), 191 (도함수), 428, 433 (순증가, 순감소), 449 (순오목)"
+    loc: "BinaryEntropy.lean:64 (binEntropy 의 정의), 66–85 (0, 1, 1/2 에서의 값과 대칭), 87 (양수), 130 (값이 0 인 곳), 140–163 (log 2 와의 비교), 168 (연속), 191 (도함수), 428, 433 (순증가, 순감소), 449 (순오목)"
     checked: original
     note: "출처는 순증가와 순감소를 도함수의 부호로 증명한다. 이 항목은 순오목과 대칭에서 바로 얻는다."
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/entropy.v:119 (entropy_H2)"
+    loc: "information_theory/entropy.v:119 (entropy_H2); information_theory/entropy_convex.v:263 (concavity_of_entropy)"
     checked: original
-    note: "원소가 둘인 집합 위의 분포의 엔트로피가 이 함수의 값이라는 것, 곧 (2)의 (i)에 해당하는 보조정리이다."
+    note: "119행은 원소가 둘인 집합 위의 분포의 엔트로피가 이 함수의 값이라는 것, 곧 (2)의 (i)에 해당하는 보조정리이다. entropy_convex.v 의 263행은 이 함수가 오목하다는 것이고, 출처는 이계도함수의 부호로 증명한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

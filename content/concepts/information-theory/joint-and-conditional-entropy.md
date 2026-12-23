@@ -18,13 +18,13 @@ sources:
     checked: original
     note: "출처도 사건 E 가 주어졌을 때의 엔트로피 H(X|E)를 먼저 정의하고, H(X|Y)를 Y 에 대한 그 평균으로 정의한다. 확률변수의 벡터를 하나의 확률변수로 보아 결합 엔트로피를 말하는 것도 같다. 출처의 p.7 에서 H(X|Y)를 이중 합으로 편 마지막 식에는 음의 부호가 빠져 있다. (1)의 (i)의 부등식은 Property 2.12 와 같은 꼴이다. 밑은 2 이다."
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/entropy.v:259 (joint_entropy), 295 (joint_entropy_RVC), 301 (joint_entropy_RVA), 339 (injective_joint_entropy), 358 (centropy1), 362 (centropy), 377 (centropyE), 395 (centropy_ge0), 494 (centropy_RV_comp0), 547 (centropy_RV_fdistA)"
+    loc: "information_theory/entropy.v:259 (joint_entropy), 295 (joint_entropy_RVC), 301 (joint_entropy_RVA), 339 (injective_joint_entropy), 358 (centropy1), 362 (centropy), 377 (centropyE), 395 (centropy_ge0), 494 (centropy_RV_comp0), 547 (centropy_RV_fdistA), 808 (cond_entropy_self)"
     checked: original
-    note: "출처의 centropy1 이 이 항목의 H(X | Y = y), centropy 가 H(X | Y)에 해당한다. (2)의 식은 centropyE(377행)를, (8)의 (i)은 295행과 301행, 547행을 옮긴 것에 해당한다. X 의 함수의 X 가 주어졌을 때의 조건부 엔트로피가 0 이라는 것(494행)은 (4)의 한 방향이다."
+    note: "출처의 centropy1 이 이 항목의 H(X | Y = y), centropy 가 H(X | Y)에 해당한다. (2)의 식은 centropyE(377행)를, (8)의 (i)은 295행과 301행, 547행을 옮긴 것에 해당한다. X 의 함수의 X 가 주어졌을 때의 조건부 엔트로피가 0 이라는 것(494행)은 (4)의 한 방향이다. 808행은 첫째 확인 질문의 H(X | X) = 0 이다."
   - ref: pfr-lean-entropy
-    loc: "Basic.lean:363 (condEntropy), 376 (condEntropy_eq_zero), 426 (condEntropy_le_log_card), 495 (condEntropy_eq_sum_prod), 507 (condEntropy_of_injective), 588 (IdentDistrib.condEntropy_eq), 601 (condEntropy_of_injective'), 764 (mutualInfo_const), 850 (IndepFun.condEntropy_eq_entropy)"
+    loc: "PFR/ForMathlib/Entropy/Basic.lean:363 (condEntropy), 376 (condEntropy_eq_zero), 426 (condEntropy_le_log_card), 495 (condEntropy_eq_sum_prod), 507 (condEntropy_of_injective), 588 (IdentDistrib.condEntropy_eq), 601 (condEntropy_of_injective'), 764 (mutualInfo_const), 850 (IndepFun.condEntropy_eq_entropy)"
     checked: original
-    note: "출처는 조건의 확률이 0 이면 그 자리의 엔트로피를 0 으로 둔다(376행). 이 항목은 그 자리의 값을 정하지 않고 합에서 뺀다. 조건부 엔트로피의 값은 같다. (3)의 위 끝은 426행, (5)의 (i)은 588행, (5)의 (ii)는 507행과 601행, (6)의 독립인 경우는 850행에 해당한다."
+    note: "출처는 조건의 확률이 0 이면 그 자리의 엔트로피를 0 으로 둔다(376행). 이 항목은 그 자리의 값을 정하지 않고 합에서 뺀다. 조건부 엔트로피의 값은 같다. (3)의 위 끝은 426행, (5)의 (i)은 588행, (5)의 (ii)는 507행과 601행, (6)의 독립인 경우는 850행, 상수인 경우는 764행에 해당한다."
   - ref: landsman-okinawa-lectures-on-entropy
     loc: "12절의 (12.41)–(12.43), Lemma 12.9 의 2 와 (12.49)의 둘째 식 (p.119)"
     checked: original

@@ -17,11 +17,11 @@ sources:
   - ref: infotheo-rocq-formalization
     loc: "information_theory/entropy.v:869 (mutual_info), 889 (mutual_infoEcentropy1), 919 (mutual_infoEcentropy2), 923 (mutual_infoEjoint_entropy), 931 (mutual_info_ge0), 934 (mutual_info0P), 970 (mutual_info_sym), 975 (mutual_info_self)"
     checked: original
-    note: "출처는 결합분포와 주변분포의 곱의 상대 엔트로피를 정의로 삼고(869행), 엔트로피로 쓴 꼴을 정리로 얻는다(923행). 이 항목은 엔트로피로 쓴 꼴을 정의로 삼는다."
+    note: "출처는 결합분포와 주변분포의 곱의 상대 엔트로피를 정의로 삼고(869행), 엔트로피로 쓴 꼴을 정리로 얻는다(923행). 이 항목은 엔트로피로 쓴 꼴을 정의로 삼는다. 975행은 (4)의 I(X; X) = H(X)이다."
   - ref: pfr-lean-entropy
-    loc: "Basic.lean:679 (mutualInfo), 693 (IdentDistrib.mutualInfo_eq), 726 (mutualInfo_nonneg), 745 (mutualInfo_eq_zero), 821 (mutualInfo_comm), 825 (mutualInfo_eq_entropy_sub_condEntropy)"
+    loc: "PFR/ForMathlib/Entropy/Basic.lean:679 (mutualInfo), 693 (IdentDistrib.mutualInfo_eq), 726 (mutualInfo_nonneg), 745 (mutualInfo_eq_zero), 764 (mutualInfo_const), 821 (mutualInfo_comm), 825 (mutualInfo_eq_entropy_sub_condEntropy), 833 (mutualInfo_eq_entropy_sub_condEntropy')"
     checked: original
-    note: "출처의 정의(679행)는 이 항목의 정의와 같은 꼴이다. (2)는 726행과 745행, (3)은 825행, (5)의 (i)은 693행에 해당한다."
+    note: "출처의 정의(679행)는 이 항목의 정의와 같은 꼴이다. (2)는 726행과 745행, (3)은 821행, 825행, 833행, (5)의 (i)은 693행에 해당한다. 764행은 첫째 확인 질문과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

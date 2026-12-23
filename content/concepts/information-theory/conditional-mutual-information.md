@@ -19,17 +19,17 @@ sources:
     checked: original
     note: "Property 2.11 의 둘째 부등식 H(X|Y, Z) ≤ H(X|Y)가 (4)의 (i)이다. 출처는 첫 부등식과 거의 같은 증명이라고 적고 증명을 쓰지 않는다. (4)의 (iii)의 둘째 부등식은 Property 2.14 이고, 출처는 증명을 Exercise 2.17 로 남긴다."
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/entropy.v:1082 (cond_mutual_info), 1136 (cond_mutual_infoE2), 1155 (cond_mutual_info_ge0), 1164 (chain_rule_mutual_info)"
+    loc: "information_theory/entropy.v:1082 (cond_mutual_info), 1136 (cond_mutual_infoE2), 1155 (cond_mutual_info_ge0), 1164 (chain_rule_mutual_info), 1690 (information_cant_hurt_cond)"
     checked: original
-    note: "출처는 조건부 상호정보량을 H(X | Z) − H(X | Y, Z)로 정의한다(1082행). 이 항목의 정의와 같은 수라는 것이 (4)의 (i)의 등식이다. 1136행이 (1)의 평균 꼴, 1155행이 (1)의 부등식, 1164행이 (5)에 해당한다."
+    note: "출처는 조건부 상호정보량을 H(X | Z) − H(X | Y, Z)로 정의한다(1082행). 이 항목의 정의와 같은 수라는 것이 (4)의 (i)의 등식이다. 1136행이 (1)의 평균 꼴, 1155행이 (1)의 부등식, 1164행이 (5)에 해당한다. 1690행은 조건에 거는 자리를 늘려도 조건부 엔트로피가 커지지 않는다는 것으로 (4)의 (iii)의 첫 부등식의 한 경우이다."
   - ref: pfr-lean-entropy
-    loc: "Basic.lean:703 (condMutualInfo), 715 (condMutualInfo_eq_integral_mutualInfo), 922 (condMutualInfo_nonneg), 1036 (condMutualInfo_eq_zero), 1081 (entropy_submodular), 1096 (condEntropy_comp_ge), 1111 (entropy_triple_add_entropy_le)"
+    loc: "PFR/ForMathlib/Entropy/Basic.lean:703 (condMutualInfo), 715 (condMutualInfo_eq_integral_mutualInfo), 922 (condMutualInfo_nonneg), 1036 (condMutualInfo_eq_zero), 1058 (ent_of_cond_indep), 1081 (entropy_submodular), 1096 (condEntropy_comp_ge), 1111 (entropy_triple_add_entropy_le)"
     checked: original
-    note: "715행이 (1)의 평균 꼴, 1036행이 (2)의 (i)과 (ii), 1081행이 (4)의 (i), 1096행이 (4)의 (ii), 1111행이 (3)에 해당한다."
+    note: "715행이 (1)의 평균 꼴, 1036행이 (2)의 (i)과 (ii), 1081행이 (4)의 (i), 1096행이 (4)의 (ii), 1111행이 (3)에 해당한다. 1058행은 (3)에서 조건부로 독립이면 등호가 성립한다는 방향이다."
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "12절의 Lemma 12.9, (12.49)의 셋째 식 (p.119), Exercise 12.10 (p.119)"
+    loc: "12절의 Lemma 12.9, (12.49)의 셋째 식 (p.119), Exercise 12.10 (p.119); 14절의 Corollary 14.10, (14.38) (p.143)"
     checked: original
-    note: "출처는 확률공간의 유한 분할로 적는다. 분할 γ 가 β 를 더 잘게 나눈 것이면 γ 가 주어졌을 때의 조건부 엔트로피가 β 가 주어졌을 때의 것 이하라는 식이고, (4)의 (ii)의 부등식에 해당한다."
+    note: "출처는 확률공간의 유한 분할로 적는다. 분할 γ 가 β 를 더 잘게 나눈 것이면 γ 가 주어졌을 때의 조건부 엔트로피가 β 가 주어졌을 때의 것 이하라는 식이고, (4)의 (ii)의 부등식에 해당한다. (14.38)은 밀도행렬의 엔트로피에 대한 강한 준가법성으로 (3)의 부등식과 같은 꼴이고, 출처는 상대 엔트로피의 단조성에서 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

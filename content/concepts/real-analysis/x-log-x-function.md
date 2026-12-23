@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, in
 proof: full
 sources:
   - ref: mathlib4-information-theory
-    loc: "NegMulLog.lean:45 (x log x 의 연속), 126 (그 이계도함수), 137 (그 순볼록), 164–222 (negMulLog 의 정의, 0 과 1 에서의 값, 부호, 곱, 연속, 도함수, 이계도함수), 224–237 (순오목, 1 − x 와의 비교)"
+    loc: "NegMulLog.lean:45 (x log x 의 연속), 126 (그 이계도함수), 137 (그 순볼록), 164–222 (negMulLog 의 정의, 0 과 1 에서의 값, 부호, 곱, 연속, 도함수, 이계도함수), 224–237 (순오목, 1 − x 와의 비교); KullbackLeibler/KLFun.lean:52 (klFun), 148 (klFun_nonneg), 150 (klFun_eq_zero_iff)"
     checked: original
-    note: "출처의 negMulLog(164행)는 모든 실수 x 에서 −x · log x 이고, 0 에서의 값이 0 인 것은 그 라이브러리의 로그가 0 에서 0 으로 정해져 있어서이다. 이 사이트의 ln 은 양수에서만 정해지므로 0 에서의 값을 따로 정했다. (1)의 연속은 출처의 continuous_negMulLog, 부호는 negMulLog_nonneg(0 ≤ x ≤ 1 에서 0 이상), (2)는 deriv_negMulLog 와 deriv2_negMulLog, (3)은 strictConcaveOn_negMulLog, (4)는 negMulLog_mul 이다. (6)에서 y = 1 로 둔 것이 negMulLog_le_one_sub_self 와 negMulLog_lt_one_sub_self 이다. 증명은 옮기지 않고 이 사이트의 항목으로 다시 썼다. 반례 '$0$에서의 미분계수'의 사실은 출처의 differentiableAt_negMulLog_iff 가 담고 있다."
+    note: "출처의 negMulLog(164행)는 모든 실수 x 에서 −x · log x 이고, 0 에서의 값이 0 인 것은 그 라이브러리의 로그가 0 에서 0 으로 정해져 있어서이다. 이 사이트의 ln 은 양수에서만 정해지므로 0 에서의 값을 따로 정했다. (1)의 연속은 출처의 continuous_negMulLog, 부호는 negMulLog_nonneg(0 ≤ x ≤ 1 에서 0 이상), (2)는 deriv_negMulLog 와 deriv2_negMulLog, (3)은 strictConcaveOn_negMulLog, (4)는 negMulLog_mul 이다. (6)에서 y = 1 로 둔 것이 negMulLog_le_one_sub_self 와 negMulLog_lt_one_sub_self 이다. KLFun.lean 의 klFun(x) = x log x + 1 − x 가 0 ≤ x 에서 0 이상이고 x = 1 에서만 0 이라는 두 보조정리도 같은 내용이다. 증명은 옮기지 않고 이 사이트의 항목으로 다시 썼다. 반례 '$0$에서의 미분계수'의 사실은 출처의 differentiableAt_negMulLog_iff 가 담고 있다."
   - ref: galvin-entropy-and-counting
     loc: "2.1절의 Definition 2.1 바로 뒤의 문장 (p.3)"
     checked: original

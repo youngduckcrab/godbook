@@ -11,17 +11,17 @@ requires: [set, cartesian-product, function, finite-set, real-number-arithmetic,
 proof: full
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "3절의 Exercise 3.4 의 2, 식 (3.19) (p.34); 14절의 Theorem 14.9, (14.32), (14.33) (p.142)"
+    loc: "3절의 Exercise 3.4 의 2, 식 (3.19) (p.34); 11절의 Proposition 11.2 (p.104); 14절의 Theorem 14.9, (14.32), (14.33) (p.142)과 그 증명 (p.143)"
     checked: original
-    note: "(3.19)가 (4)의 부등식이고(출처는 가중치 t 와 1 − t 를 반대로 붙인다) 증명은 연습문제로 남긴다. Theorem 14.9 는 밀도행렬의 상대 엔트로피에서 볼록성과 단조성이 서로 같은 말이라고 적는다. 이 항목이 (4)를 (1)과 (2)에서 얻는 것도 그 한 방향이다."
+    note: "(3.19)가 (4)의 부등식이고(출처는 가중치 t 와 1 − t 를 반대로 붙인다) 증명은 연습문제로 남긴다. Theorem 14.9 는 밀도행렬의 상대 엔트로피에서 볼록성과 단조성이 서로 같은 말이라고 적는다. 이 항목이 (4)를 (1)과 (2)에서 얻는 것도 그 한 방향이고, 출처의 증명도 번호를 붙인 두 결합 분포에 해당하는 (14.36)에 단조성을 쓴다. Proposition 11.2 는 σ-대수를 작게 하면 상대 엔트로피가 커지지 않는다는 것으로, (1)과 같은 내용의 일반 확률공간 꼴이다."
   - ref: witten-mini-introduction-to-information-theory
     loc: "2.4절 Monotonicity of Relative Entropy, 식 (2.27)–(2.33) (p.8)과 각주 4 (p.9)"
     checked: original
     note: "(2.28)이 (1)에서 φ 가 곱집합의 사영인 경우이다. 출처는 두 상대 엔트로피의 차를 행마다의 상대 엔트로피의 가중합 (2.32)로 적어 0 이상임을 보이며, 이 계산이 (2)의 등식에 해당한다. 각주 4 는 (3)처럼 확률 규칙으로 섞는 꼴이 더 일반적이라고만 적고 설명하지 않는다."
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/entropy_convex.v:193 (convex_relative_entropy); probability/partition_inequality.v:65 (partition_inequality)"
+    loc: "information_theory/entropy_convex.v:193 (convex_relative_entropy); information_theory/entropy.v:1201 (cond_relative_entropy), 1216 (chain_rule_relative_entropy); probability/partition_inequality.v:65 (partition_inequality)"
     checked: original
-    note: "앞의 것이 (4)이고 점마다 로그합 부등식을 써서 증명한다. 뒤의 것은 (1)에서 B 의 원소가 둘인 경우이고 조각마다 로그합 부등식을 쓴다. 이 항목의 (1)의 증명도 같은 방법이다. 출처의 로그는 밑이 2 이다."
+    note: "convex_relative_entropy 가 (4)이고 점마다 로그합 부등식을 써서 증명한다. entropy.v 의 1216행은 상대 엔트로피의 연쇄 법칙으로 (2)의 등식이다. partition_inequality 는 (1)에서 B 의 원소가 둘인 경우이고 조각마다 로그합 부등식을 쓴다. 이 항목의 (1)의 증명도 같은 방법이다. 출처의 로그는 밑이 2 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

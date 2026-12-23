@@ -19,17 +19,17 @@ sources:
     checked: original
     note: "출처의 (2.26)이 (2)의 부등식이고 이름도 subadditivity 이다. 출처는 상호정보량이 0 이상이라는 것에서 얻는다."
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/entropy.v:1493 (le_centropy), 1496 (centropy_indep), 1536 (inde_RV_joint_entropyE), 1555 (independence_bound_on_entropy)"
+    loc: "information_theory/entropy.v:210 (entropy_fdist_rV), 1493 (le_centropy), 1496 (centropy_indep), 1536 (inde_RV_joint_entropyE), 1555 (independence_bound_on_entropy)"
     checked: original
-    note: "1493행이 (1), 1555행이 (3)의 부등식이다. 출처는 1555행 위의 주석에서 독립인 경우의 등호를 아직 증명하지 않은 것으로 적는다."
+    note: "1493행이 (1), 1555행이 (3)의 부등식이다. 210행은 같은 분포의 n 번 곱의 엔트로피가 한 번의 n 배라는 것으로, (4)에서 서로 독립인 경우이고 예시 '동전을 열 번 던지기'가 쓰는 사실이다. 출처는 1555행 위의 주석에서 독립인 경우의 등호를 아직 증명하지 않은 것으로 적는다."
   - ref: pfr-lean-entropy
-    loc: "Basic.lean:740 (entropy_pair_le_add), 770 (entropy_pair_eq_add), 778 (iIndepFun.entropy_eq_add), 1076 (condEntropy_le_entropy)"
+    loc: "PFR/ForMathlib/Entropy/Basic.lean:740 (entropy_pair_le_add), 770 (entropy_pair_eq_add), 778 (iIndepFun.entropy_eq_add), 1076 (condEntropy_le_entropy)"
     checked: original
     note: "770행이 등호 조건을 넣은 (2)이고, 778행이 서로 독립이면 (3)의 등호가 성립한다는 방향이다."
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "12절의 Lemma 12.9, (12.46), (12.48), Exercise 12.10 (p.119); 1절의 각주 49 (p.14)"
+    loc: "12절의 Lemma 12.9, (12.46), (12.48), Exercise 12.10 (p.119); 1절의 각주 49 (p.14); 14절의 Exercise 14.11 (p.143)"
     checked: original
-    note: "출처는 확률공간의 유한 분할로 적는다. (12.46)이 (1)의 부등식, (12.48)이 (2)의 부등식이고, 증명은 옌센 부등식을 쓰라는 힌트와 함께 Exercise 12.10 으로 남긴다. 각주 49 는 (2)를 등호 조건까지 함께 엔트로피를 특징짓는 공리의 하나로 든다."
+    note: "출처는 확률공간의 유한 분할로 적는다. (12.46)이 (1)의 부등식, (12.48)이 (2)의 부등식이고, 증명은 옌센 부등식을 쓰라는 힌트와 함께 Exercise 12.10 으로 남긴다. 각주 49 는 (2)를 등호 조건까지 함께 엔트로피를 특징짓는 공리의 하나로 든다. Exercise 14.11 은 밀도행렬의 엔트로피에 대한 (2)와 같은 꼴의 부등식과 등호 조건이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

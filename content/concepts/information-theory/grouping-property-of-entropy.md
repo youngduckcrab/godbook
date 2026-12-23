@@ -11,13 +11,13 @@ requires: [set, function, function-composition, injective-surjective-bijective, 
 proof: full
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "1절의 섀넌의 조건 4, 식 (1.36), Exercise 1.2, 식 (1.38)과 (1.39) (p.14)"
+    loc: "1절의 섀넌의 조건 4, 식 (1.36), Exercise 1.2, 식 (1.38)과 (1.39) (p.14); 12절의 (12.49)의 첫째 식 (p.119)"
     checked: original
-    note: "출처는 (2)의 등식을 엔트로피를 정하는 조건 가운데 하나로 적고, 엔트로피가 그 조건을 만족한다는 것을 연습문제로 낸다. 출처에서 조각 위의 분포는 전체 집합 위의 조건부 확률이고, 이 항목에서는 조각만을 정의역으로 하는 함수이다. (5)의 곱집합 꼴은 식 (1.38)에, 모든 r_b 가 같은 경우는 식 (1.39)에 있다."
+    note: "출처는 (2)의 등식을 엔트로피를 정하는 조건 가운데 하나로 적고, 엔트로피가 그 조건을 만족한다는 것을 연습문제로 낸다. 출처에서 조각 위의 분포는 전체 집합 위의 조건부 확률이고, 이 항목에서는 조각만을 정의역으로 하는 함수이다. (5)의 곱집합 꼴은 식 (1.38)에, 모든 r_b 가 같은 경우는 식 (1.39)에 있다. 12절의 (12.49)의 첫째 식은 분할을 더 잘게 하면 엔트로피가 작아지지 않는다는 것으로 (3)의 부등식에 해당한다."
   - ref: baez-fritz-leinster-characterization-of-entropy
-    loc: "4절의 'strong additivity' 식 (p.7), Theorem 6 의 (iv) (p.8)"
+    loc: "4절 Theorem 5 의 (iii), 'strong additivity' 식 (p.7), Theorem 6 의 (iv) (p.8)"
     checked: original
-    note: "출처는 분포 p 의 점마다 다른 유한집합 위의 분포를 붙인 분포의 엔트로피를 적는다. (5)는 붙이는 집합이 모두 같은 경우이다. 출처는 이 등식을 엔트로피의 정의와 로그의 성질로 쉽게 확인할 수 있다고 하고 계산은 적지 않는다."
+    note: "출처는 분포 p 의 점마다 다른 유한집합 위의 분포를 붙인 분포의 엔트로피를 적는다. (5)는 붙이는 집합이 모두 같은 경우이다. 출처는 이 등식을 엔트로피의 정의와 로그의 성질로 쉽게 확인할 수 있다고 하고 계산은 적지 않는다. Theorem 5 의 (iii)은 한 점을 두 점으로 나누는 경우이고 출처는 grouping rule 이라는 이름도 적는다. 예시 '두 점을 묶어 계산하기'가 이 경우이다."
   - ref: pfr-lean-entropy
     loc: "PFR/ForMathlib/Entropy/Basic.lean:644 (entropy_comp_le), 660 (entropy_of_comp_eq_of_comp)"
     checked: original

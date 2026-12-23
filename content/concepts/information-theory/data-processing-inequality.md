@@ -11,13 +11,13 @@ requires: [set, cartesian-product, function, function-composition, finite-set, r
 proof: full
 sources:
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/entropy.v:1575 (markov_chain 의 정의), 1581 (markov_cond_mutual_info), 1629 (data_processing_inequality)"
+    loc: "information_theory/entropy.v:1575 (markov_chain 의 정의), 1581 (markov_cond_mutual_info), 1629 (data_processing_inequality), 1651 (markov_chain_order)"
     checked: original
-    note: "출처는 결합확률이 (3)의 (i)과 같은 곱으로 나뉜다는 것을 가정으로 두고, 거기서 조건부 상호정보량이 0 임을 1581행에서 얻은 뒤 상호정보량의 연쇄 법칙을 두 가지로 편다. 이 항목의 (1)의 증명과 같은 방법이다. 이 항목은 조건부 상호정보량이 0 이라는 것을 가정으로 두고, 등호 조건을 함께 적는다."
+    note: "출처는 결합확률이 (3)의 (i)과 같은 곱으로 나뉜다는 것을 가정으로 두고, 거기서 조건부 상호정보량이 0 임을 1581행에서 얻은 뒤 상호정보량의 연쇄 법칙을 두 가지로 편다. 이 항목의 (1)의 증명과 같은 방법이다. 1651행은 그 가정이 X 와 Z 의 자리를 맞바꾸어도 성립한다는 것이고, (1)의 둘째 부등식에 쓰는 대칭과 같은 내용이다. 이 항목은 조건부 상호정보량이 0 이라는 것을 가정으로 두고, 등호 조건을 함께 적는다."
   - ref: pfr-lean-entropy
-    loc: "Basic.lean:1145 (mutual_comp_le), 1156 (mutual_comp_comp_le)"
+    loc: "PFR/ForMathlib/Entropy/Basic.lean:1145 (mutual_comp_le), 1156 (mutual_comp_comp_le)"
     checked: original
-    note: "(2)의 두 함수를 합성한 꼴이다. 출처는 조건을 함수로 가공하면 조건부 엔트로피가 줄지 않는다는 것에서 얻는다."
+    note: "1145행은 한쪽만, 1156행은 양쪽 모두 함수를 합성한 꼴의 (2)의 부등식이다. 출처는 조건을 함수로 가공하면 조건부 엔트로피가 줄지 않는다는 것에서 얻는다."
   - ref: witten-mini-introduction-to-information-theory
     loc: "2.4절, 식 (2.42)와 그 뒤의 문장 (p.9–10)"
     checked: original

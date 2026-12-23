@@ -11,9 +11,9 @@ requires: [set, function, image-and-preimage, cartesian-product, finite-set, num
 proof: full
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "1절의 섀넌의 조건 4, 식 (1.36) (p.14)"
+    loc: "1절의 섀넌의 조건 4, 식 (1.36), 식 (1.39) (p.14)"
     checked: original
-    note: "이 항목의 계산은 모두 출처의 식 (1.36), 곧 조각으로 나눈 분포의 엔트로피의 식에서 나온다."
+    note: "이 항목의 계산은 모두 출처의 식 (1.36), 곧 조각으로 나눈 분포의 엔트로피의 식에서 나온다. (3)에서 두 나머지의 엔트로피의 합이 눈의 엔트로피가 되는 것은 독립인 두 분포의 곱에 대한 (1.39)와 같은 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

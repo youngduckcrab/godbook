@@ -11,17 +11,17 @@ requires: [set, subset, cartesian-product, function, function-composition, injec
 proof: full
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "3절의 (3.14), (3.15), Exercise 3.2, (3.17) (p.33), Proposition 3.3, Exercise 3.4 의 1 (p.34)"
+    loc: "2절의 (2.5), (2.6) (p.18); 3절의 (3.14), (3.15), Exercise 3.2, (3.17) (p.33), Proposition 3.3, Exercise 3.4 의 1 (p.34); 5절의 (5.12) (p.43)"
     checked: original
-    note: "출처는 p ≪ q 일 때의 합 (3.14)로 S(p, q)를 정하고, 그렇지 않으면 값을 ∞ 로 둔다(3.15). 이 항목은 ∞ 를 값으로 쓰지 않고, p 가 q 로 지배될 때만 정의한다. (2)는 Proposition 3.3 (Gibbs inequality)이고, 출처는 그 증명을 Exercise 3.4 의 1 에서 f(x) = −log x 에 옌센 부등식을 쓰라고 남긴다. 이 항목은 옌센 대신 nlog 의 두 수의 비교를 써서 q 의 합이 1 이하인 (1)을 먼저 보인다. (3)은 (3.17)이다. 반례 '차례를 바꾸면 값이 달라지거나 정해지지 않는 경우'의 둘째 부분은 출처의 Exercise 3.2 와 같은 발상이다(원소 둘인 집합에서 q 가 한 점에 몰린 경우)."
+    note: "출처는 p ≪ q 일 때의 합 (3.14)로 S(p, q)를 정하고, 그렇지 않으면 값을 ∞ 로 둔다(3.15). 이 항목은 ∞ 를 값으로 쓰지 않고, p 가 q 로 지배될 때만 정의한다. (2)는 Proposition 3.3 (Gibbs inequality)이고, 출처는 그 증명을 Exercise 3.4 의 1 에서 f(x) = −log x 에 옌센 부등식을 쓰라고 남긴다. 이 항목은 옌센 대신 nlog 의 두 수의 비교를 써서 q 의 합이 1 이하인 (1)을 먼저 보인다. (3)은 (3.17)이고, 정의와 이 식은 2절의 (2.5)와 (2.6)에도 있다. 반례 '차례를 바꾸면 값이 달라지거나 정해지지 않는 경우'의 둘째 부분은 출처의 Exercise 3.2 와 같은 발상이다(원소 둘인 집합에서 q 가 한 점에 몰린 경우). 첫째 부분의 D(q ‖ p)는 두 점 위의 분포를 공정한 동전과 견준 (5.12)의 x = 3/4 에서의 값이다."
   - ref: witten-mini-introduction-to-information-theory
     loc: "2.3절 Relative Entropy, 식 (2.17)–(2.21) (p.6)"
     checked: original
     note: "출처는 확률이 q 라고 믿고 관찰을 N 번 했을 때 실제 빈도가 p 로 나올 확률의 어림에서 상대 엔트로피(2.20)를 이끌어 낸다. 직관의 둘째 문단은 이 해석을 따른다. 출처도 이 양이 두 분포에 대하여 대칭이 아니라고 적는다. 밑은 2 이다."
   - ref: infotheo-rocq-formalization
-    loc: "probability/divergence.v:43 (div_diff_ub), 65 (log_id_diff), 88 (div), 103 (div_ge0), 128 (div0P)"
+    loc: "probability/divergence.v:43 (div_diff_ub), 65 (log_id_diff), 88 (div), 103 (div_ge0), 128 (div0P); information_theory/entropy_convex.v:64 (entropy_log_div)"
     checked: original
-    note: "출처의 증명은 점마다 a log(b/a) ≤ (b − a) log e 를 더하는 것으로, 이 항목의 (1)의 증명과 같은 길이다. 출처의 가정 P_dom_by_Q(101행)가 이 항목의 지배 조건이다."
+    note: "출처의 증명은 점마다 a log(b/a) ≤ (b − a) log e 를 더하는 것으로, 이 항목의 (1)의 증명과 같은 길이다. 출처의 가정 P_dom_by_Q(101행)가 이 항목의 지배 조건이다. entropy_convex.v 의 64행이 (3)이다."
   - ref: mathlib4-information-theory
     loc: "KullbackLeibler/Basic.lean:55 (klDiv), 146 (integral_llr_add_sub_measure_univ_nonneg), 371 (klDiv_eq_zero_iff)"
     checked: original

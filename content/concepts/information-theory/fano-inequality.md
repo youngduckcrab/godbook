@@ -11,9 +11,9 @@ requires: [set, set-operations, function, finite-set, number-of-elements-is-uniq
 proof: full
 sources:
   - ref: peters-fano-type-learning-bounds
-    loc: "1.1.1절 Classical and quantum hypothesis testing, 식 (1) (p.2); 2.1절 Classical learning lower bound via Fano method, Proposition 2 (p.6)"
+    loc: "1.1.1절 Classical and quantum hypothesis testing, 식 (1) (p.2); 2.1절 Classical learning lower bound via Fano method, Proposition 2 (p.6), 2.2절에서 식 (2)와 견주는 문장 (p.7)"
     checked: original
-    note: "(4)를 (1)에 쓴 부등식이 출처의 (1)이다. 출처의 (1)은 맞힐 확률로 적혀 있고, 증명 없이 Fano 의 1952년 강의록을 인용한다. Proposition 2 는 조건부 엔트로피에서 1 을 뺀 것을 원소의 개수의 로그로 나눈 수로 추정의 오차를 아래에서 누르며, (5)의 첫 부등식과 같은 꼴의 수이다."
+    note: "(4)를 (1)에 쓴 부등식이 출처의 (1)이다. 출처의 (1)은 맞힐 확률로 적혀 있고, 증명 없이 Fano 의 1952년 강의록을 인용한다. Proposition 2 는 조건부 엔트로피에서 1 을 뺀 것을 원소의 개수의 로그로 나눈 수에 정해진 허용 오차에서의 손실을 곱한 것으로 추정의 가장 나쁜 경우의 손실을 아래에서 누른다. 그 수가 (5)의 첫 부등식의 오른쪽과 같은 꼴이다. 출처는 p.7 에서 파노 부등식이 정확한(sharp) 부등식이라고 다른 문헌을 인용해 적으며, 예시 '등호가 성립하는 경우'가 그런 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

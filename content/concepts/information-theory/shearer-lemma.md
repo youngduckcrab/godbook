@@ -13,7 +13,7 @@ sources:
   - ref: galvin-entropy-and-counting
     loc: "2.5절 Shearer's lemma, Lemma 2.8 (p.5)과 그 뒤의 문단 (p.6); 2.8절의 증명 (p.8–9); 2.9절 Lemma 2.15 (p.9)"
     checked: original
-    note: "(1)이 Lemma 2.8, (2)가 Lemma 2.15 이고 (3)은 출처가 Lemma 2.8 의 특별한 경우로 든 한 부등식이다. 출처는 부등식을 t 로 나눈 꼴로 적는다. 증명은 2.8절의 것과 같은 방법, 곧 연쇄 법칙과 조건 떼기이다. 출처는 이 증명을 Radhakrishnan 과 Llewellyn 의 것으로 적는다. 조건부 꼴의 증명은 출처가 Exercise 2.17 로 남긴다."
+    note: "(1)이 Lemma 2.8, (2)가 Lemma 2.15 이고 (3)은 출처가 Lemma 2.8 의 특별한 경우로 든 한(Han)의 부등식이다. F_j 를 원소 하나씩으로 두면 준가법성이 된다는 직관의 말도 출처의 그 문단에 있다. 출처는 부등식을 t 로 나눈 꼴로 적는다. 증명은 2.8절의 것과 같은 방법, 곧 연쇄 법칙과 조건 떼기이다. 출처는 이 증명을 Radhakrishnan 과 Llewellyn 의 것으로 적는다. 조건부 꼴의 증명은 출처가 Exercise 2.17 로 남긴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
