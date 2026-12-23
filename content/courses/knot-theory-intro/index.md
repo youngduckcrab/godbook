@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro
 status: in-progress
 planned_units:
   - 매듭군
-  - 평면 다이어그램과 교차수
   - 알렉산더 다항식
   - 땋임과 토러스 매듭
 ---

@@ -7,13 +7,13 @@ field: low-dimensional-topology
 msc: ["57K10"]
 level: undergrad
 summary: 교차점마다 둘레에 모서리가 네 개 있다고 보고, 변을 따라가다 교차점에서 시계 반대 방향의 다음 끝으로 꺾는 일을 치환으로 적는다. 그 치환의 궤도가 다이어그램의 면이다. 변마다 오른쪽 면과 왼쪽 면이 정해지고, 면은 저마다 한 조각 안에 있으며, 면의 개수는 거울상과 뒤집기와 교차점 바꾸기에서 변하지 않는다.
-requires: [set, subset, set-operations, function, function-composition, inverse-function, injective-surjective-bijective, cartesian-product, mathematical-induction, finite-set, number-of-elements-is-unique, symmetric-group, orbits-of-a-permutation, transposition-changes-orbit-count, graph, walk-and-path-in-a-graph, components-of-a-graph, prime-number, well-ordering-principle, even-and-odd, link-diagram, link-diagram-examples, mirror-reverse-crossing-change]
+requires: [set, subset, set-operations, function, function-composition, inverse-function, injective-surjective-bijective, cartesian-product, mathematical-induction, finite-set, number-of-elements-is-unique, symmetric-group, orbits-of-a-permutation, transposition-changes-orbit-count, graph, walk-and-path-in-a-graph, components-of-a-graph, prime-number, well-ordering-principle, even-and-odd, link-diagram, link-diagram-examples, mirror-reverse-crossing-change, unoriented-diagram-and-smoothing]
 proof: full
 sources:
   - ref: boden-virtual-knot-groups
     loc: "1절, p. 5 (Figure 3 과 그 아래 문단); 5절, p. 16"
     checked: original
-    note: "출처는 가상 매듭의 그림마다 카터 곡면이라는 닫힌 곡면을 만든다. 교차점과 변에 띠를 붙여 경계가 있는 곡면을 만들고, 경계의 성분마다 원판을 하나씩 붙인다. 이 항목의 면은 그 원판들을 자료로 적은 것에 해당한다. 출처는 16쪽에서 원판을 그 오른쪽에 원판이 있는 변으로 가리킨다. 곡면을 만들지 않고 치환의 궤도로 적은 정의와 (1)–(6)의 증명은 이 사이트가 썼다. 치환의 궤도로 면을 정하는 방식은 그래프 이론 2 강의의 '회전계의 면'을 따랐다. 그 항목의 그래프에는 고리와 겹친 변이 없어서 다이어그램에 그대로 쓸 수 없으므로 여기서 따로 정의하고 증명한다."
+    note: "출처는 가상 매듭의 그림마다 카터 곡면이라는 닫힌 곡면을 만든다. 교차점과 변에 띠를 붙여 경계가 있는 곡면을 만들고, 경계의 성분마다 원판을 하나씩 붙인다. 이 항목의 면은 그 원판들을 자료로 적은 것에 해당한다. 출처는 16쪽에서 원판을 그 오른쪽에 원판이 있는 변으로 가리킨다. 곡면을 만들지 않고 치환의 궤도로 적은 정의와 (1)–(6)의 증명은 이 사이트가 썼다. 끝의 번호와 α_D 는 '방향을 잊은 다이어그램과 풀기' 항목의 것을 그대로 쓴다. 치환의 궤도로 면을 정하는 방식은 그래프 이론 2 강의의 '회전계의 면'을 따랐다. 그 항목의 그래프에는 고리와 겹친 변이 없어서 다이어그램에 그대로 쓸 수 없으므로 여기서 따로 정의하고 증명한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
@@ -23,7 +23,7 @@ added: 2026-12-23
 :::statement
 다이어그램 $D = (C, \varepsilon, \nu, k)$, 통과의 집합 $P_C$와 통과 $c_o$, $c_u$, 동형과 함수 $\hat h$는 [[link-diagram|연환 다이어그램]]의 것이다. 그 항목에서처럼 통과 $p$를 변으로 볼 때는 $p$에서 나와 $\nu(p)$로 들어가는 길로 읽는다. $S_X$는 [[symmetric-group|대칭군]], 궤도 $O_\sigma(x)$는 [[orbits-of-a-permutation|치환의 궤도]], $\operatorname{Orb}(\sigma)$는 [[transposition-changes-orbit-count|호환을 곱하면 궤도의 개수가 하나 바뀐다]]의 것이고, 원소의 개수 $|A|$는 [[number-of-elements-is-unique|원소의 개수]]의 뜻이다.
 
-**끝.** $K_C = C \times \{0, 1, 2, 3\}$의 원소를 $D$의 **끝**이라 한다. 통과 $q \in P_C$마다 $q$로 들어오는 끝 $\operatorname{in}(q)$와 $q$에서 나가는 끝 $\operatorname{out}(q)$를 다음 표로 정한다.
+**끝.** 끝의 집합 $K_C$, 통과 $q \in P_C$로 들어오는 끝 $\operatorname{in}(q)$와 $q$에서 나가는 끝 $\operatorname{out}(q)$, 함수 $\alpha_D$는 [[unoriented-diagram-and-smoothing|방향을 잊은 다이어그램과 풀기]]의 것이다. 다시 적으면 다음과 같다. $K_C = C \times \{0, 1, 2, 3\}$이고 그 원소를 $D$의 **끝**이라 하며, $\operatorname{in}(q)$와 $\operatorname{out}(q)$는 다음 표의 값이다.
 
 | 끝 | $\varepsilon_c = 1$ | $\varepsilon_c = -1$ |
 |---|---|---|
@@ -32,7 +32,7 @@ added: 2026-12-23
 | $\operatorname{in}(c_o)$ | $(c, 3)$ | $(c, 1)$ |
 | $\operatorname{out}(c_o)$ | $(c, 1)$ | $(c, 3)$ |
 
-끝 $(c, 0), (c, 1), (c, 2), (c, 3)$은 $c$의 둘레를 시계 반대 방향으로 돌 때 이 차례로 나온다고 읽는다. 표의 열마다 $c$의 네 끝이 꼭 한 번씩 나오므로, $K_C$의 원소는 모두 $\operatorname{in}(q)$이거나 $\operatorname{out}(q)$이고 그런 $q$와 둘 가운데 어느 쪽인지는 하나로 정해진다. 변 $p$의 두 끝 $\operatorname{out}(p)$와 $\operatorname{in}(\nu(p))$를 모든 $p \in P_C$에서 맞바꾸는 함수를 $\alpha_D : K_C \to K_C$라 하고, $\rho_D : K_C \to K_C$를 $\rho_D(c, i) = (c, i + 1)$로 정한다. 두 번째 자리의 수는 $4$로 나눈 나머지로 읽는다. 곧 $\rho_D(c, 3) = (c, 0)$이다.
+끝 $(c, 0), (c, 1), (c, 2), (c, 3)$은 $c$의 둘레를 시계 반대 방향으로 돌 때 이 차례로 나온다고 읽는다. 표의 열마다 $c$의 네 끝이 꼭 한 번씩 나오므로, $K_C$의 원소는 모두 $\operatorname{in}(q)$이거나 $\operatorname{out}(q)$이고 그런 $q$와 둘 가운데 어느 쪽인지는 하나로 정해진다. $\alpha_D : K_C \to K_C$는 변 $p$의 두 끝 $\operatorname{out}(p)$와 $\operatorname{in}(\nu(p))$를 모든 $p \in P_C$에서 맞바꾸는 함수이다. 이제 $\rho_D : K_C \to K_C$를 $\rho_D(c, i) = (c, i + 1)$로 정한다. 두 번째 자리의 수는 $4$로 나눈 나머지로 읽는다. 곧 $\rho_D(c, 3) = (c, 0)$이다.
 
 **모서리와 면.** 끝 $(c, i)$와 끝 $(c, i + 1)$ 사이를 $c$의 **모서리** $(c, i)$라 한다. 곧 같은 원소 $(c, i) \in K_C$를 끝으로도, 그 끝에서 시계 반대 방향으로 바로 옆에 있는 모서리로도 읽는다. 함수
 $$
@@ -84,7 +84,7 @@ $$
 :::
 
 :::english
-Let $D = (C, \varepsilon, \nu, k)$ be a link diagram. Its ends are the elements of $K_C = C \times \{0,1,2,3\}$; at each crossing the four ends are read counterclockwise, with $\operatorname{in}(c_u) = (c,0)$, $\operatorname{out}(c_u) = (c,2)$, and $\operatorname{in}(c_o), \operatorname{out}(c_o)$ equal to $(c,3), (c,1)$ if $\varepsilon_c = 1$ and to $(c,1), (c,3)$ if $\varepsilon_c = -1$. Let $\alpha_D$ interchange the two ends $\operatorname{out}(p)$, $\operatorname{in}(\nu(p))$ of every edge $p$, and let $\rho_D(c,i) = (c,i+1)$, the index being read modulo $4$. The element $(c,i)$ is also read as the corner between the ends $(c,i)$ and $(c,i+1)$. The faces of $D$ are the orbits of $\varphi_D = \alpha_D \circ \rho_D$; the face containing the corner $x$ is $\operatorname{fa}(x)$. The right and left faces of an edge $p$ are $\operatorname{fr}(p) = \operatorname{fa}(\operatorname{in}(\nu(p)))$ and $\operatorname{fl}(p) = \operatorname{fa}(\operatorname{out}(p))$. The pieces of $D$ are the connected components of the graph on $C$ joining distinct crossings that carry consecutive passes; their number is $\operatorname{pc}(D)$, with $\operatorname{pc}(D) = 0$ if $C = \emptyset$. Circles without crossings have no faces and are not pieces.
+Let $D = (C, \varepsilon, \nu, k)$ be a link diagram. The set $K_C$ of ends, the ends $\operatorname{in}(q)$, $\operatorname{out}(q)$ of a pass $q$ and the function $\alpha_D$ are those of the entry on unoriented diagrams and smoothings; we recall them. The ends are the elements of $K_C = C \times \{0,1,2,3\}$; at each crossing the four ends are read counterclockwise, with $\operatorname{in}(c_u) = (c,0)$, $\operatorname{out}(c_u) = (c,2)$, and $\operatorname{in}(c_o), \operatorname{out}(c_o)$ equal to $(c,3), (c,1)$ if $\varepsilon_c = 1$ and to $(c,1), (c,3)$ if $\varepsilon_c = -1$. The function $\alpha_D$ interchanges the two ends $\operatorname{out}(p)$, $\operatorname{in}(\nu(p))$ of every edge $p$. Let $\rho_D(c,i) = (c,i+1)$, the index being read modulo $4$. The element $(c,i)$ is also read as the corner between the ends $(c,i)$ and $(c,i+1)$. The faces of $D$ are the orbits of $\varphi_D = \alpha_D \circ \rho_D$; the face containing the corner $x$ is $\operatorname{fa}(x)$. The right and left faces of an edge $p$ are $\operatorname{fr}(p) = \operatorname{fa}(\operatorname{in}(\nu(p)))$ and $\operatorname{fl}(p) = \operatorname{fa}(\operatorname{out}(p))$. The pieces of $D$ are the connected components of the graph on $C$ joining distinct crossings that carry consecutive passes; their number is $\operatorname{pc}(D)$, with $\operatorname{pc}(D) = 0$ if $C = \emptyset$. Circles without crossings have no faces and are not pieces.
 
 1. $\alpha_D$, $\rho_D$, $\varphi_D$ are permutations of $K_C$, and $\alpha_D$ is an involution without fixed points. Every corner lies in exactly one face; there are at most $4|C|$ faces, and at least one if $C \ne \emptyset$.
 2. $\operatorname{fr}(p) = \operatorname{fa}(\rho_D^{-1}(\operatorname{out}(p)))$ and $\operatorname{fl}(p) = \operatorname{fa}(\rho_D^{-1}(\operatorname{in}(\nu(p))))$. Hence for an end $y$ of $p$, one of $\operatorname{fa}(y)$, $\operatorname{fa}(\rho_D^{-1}(y))$ is $\operatorname{fr}(p)$ and the other is $\operatorname{fl}(p)$.
