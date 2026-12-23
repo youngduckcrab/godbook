@@ -13,11 +13,11 @@ sources:
   - ref: landsman-okinawa-lectures-on-entropy
     loc: "4절 (4.31)–(4.34), Theorem 4.7 과 그 증명의 첫 경우, (4.37)–(4.42) (p.40–41)"
     checked: original
-    note: "출처의 부호화 E_N : A^N → 2^{ℓ_N}, 복호 D_N 과 F_N(4.31)이 이 항목의 f, g 와 되찾기 오류 확률이다. 출처는 비트열로 적고 이 항목은 아무 유한집합 E 로 적었으며, 자릿수로 적은 꼴은 (4)이다. 전형 집합에서 단사인 부호화를 쓰는 것과 어림 (4.42)는 (2), (3)의 증명과 같다. 출처의 증명은 전송률 R > S₂(p) 를 고정한 꼴이다. 출처는 ε = (R − S₂(p))/2 로 두고, 이 항목은 개수의 어림에 등호가 있어도 되므로 δ = R − H(p)로 둔다."
+    note: "출처의 부호화 E_N : A^N → 2^{ℓ_N}, 복호 D_N 과 F_N(4.31)이 이 항목의 f, g 와 되찾기 오류 확률이다. 출처는 비트열로 적고 이 항목은 아무 유한집합 E 로 적었으며, 자릿수로 적은 꼴은 (4)이다. 전형 집합에서 단사인 부호화를 쓰는 것과 어림 (4.42)는 (2), (3)의 증명과 같다. 출처가 적은 첫 경우의 증명은 전송률 R > S₂(p) 를 고정한 꼴이다. 출처는 ε = (R − S₂(p))/2 로 두고, 이 항목은 개수의 어림에 등호가 있어도 되므로 δ = R − H(p)로 둔다."
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/source_code.v:31–35 (encT, decT, scode), 57–59 (scode_fl, SrcRate), 67 (SrcErrRate); source_coding_fl_direct.v:35–48 (f, phi), 63 (f_phi), 156 (source_coding'), 227 (source_coding_direct)"
+    loc: "information_theory/source_code.v:31–35 (encT, decT, scode), 57–59 (scode_fl, SrcRate), 67 (SrcErrRate); source_coding_fl_direct.v:35–48 (f, phi), 63 (f_phi), 156 (source_coding'), 227 (source_coding_direct); source_coding_fl_converse.v:116–131 (no_failure, no_failure_sup)"
     checked: original
-    note: "출처의 부호화는 집합 S 의 원소에 차례의 번호를 이진법으로 적은 비트열을 주고, S 밖의 열은 모두 0 인 비트열로 보낸다(35–40줄). 이 항목의 (1)의 (ii)와 같은 생각이며, 출처는 S 밖의 열을 위해 비트열 하나를 따로 비워 두어 |S| < 2ⁿ 을 가정한다(61줄). 정리(227줄)는 엔트로피보다 큰 분수의 비율마다 그 비율이고 오류 확률이 ε 이하인 부호화가 어떤 길이에서 있다는 꼴이고, 이 항목의 (3)은 정해진 문턱 이상인 모든 길이에서의 꼴이다."
+    note: "출처의 부호화는 집합 S 의 원소에 차례의 번호를 이진법으로 적은 비트열을 주고, S 밖의 열은 모두 0 인 비트열로 보낸다(35–40줄). 이 항목의 (1)의 (ii)와 같은 생각이며, 출처는 S 밖의 열을 위해 비트열 하나를 따로 비워 두어 |S| < 2ⁿ 을 가정한다(61줄). 정리(227줄)는 엔트로피보다 큰 분수의 비율마다 그 비율이고 오류 확률이 ε 이하인 부호화가 어떤 길이에서 있다는 꼴이고, 이 항목의 (3)은 정해진 문턱 이상인 모든 길이에서의 꼴이다. (1)의 (i)은 no_failure_sup 의 증명이 맞게 되찾은 열의 개수를 비트열의 개수로 누르는 단계와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

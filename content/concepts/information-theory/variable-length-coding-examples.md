@@ -11,9 +11,9 @@ summary: 확률이 2/5, 1/5, 1/5, 1/10, 1/10 인 다섯 글자의 허프만 부�
 requires: [set, function, function-composition, injective-surjective-bijective, finite-set, number-of-elements-is-unique, number-of-functions, mathematical-induction, archimedean-property, limit-of-sequence, order-properties-of-reals, natural-logarithm, laws-of-logarithm, power-of-a-real-number, real-power, finite-product-of-reals, sum-over-a-finite-set, product-probability-space, string-of-symbols, x-log-x-function, entropy-of-a-finite-distribution, prefix-codes-and-unique-decodability, average-codeword-length-lower-bound, shannon-code, optimal-codes-and-sibling-codewords, huffman-coding]
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "4절 Entropy and coding theory, 식 (4.26)과 그 아래 문단, p.39; 식 (4.30) 뒤의 첫째 항목(noiseless case), p.40"
+    loc: "4절 Entropy and coding theory, 식 (4.7)–(4.12), p.37–38; 식 (4.26)과 그 아래 문단, p.39; 식 (4.30) 뒤의 첫째 항목(noiseless case), p.40"
     checked: original
-    note: "(3)의 (i)은 식 (4.26)이고, 출처는 계산 과정을 적지 않는다. (3)의 (ii)에 대해서는, 출처가 Theorem 4.4 를 길이 N 인 열의 집합에 써도 된다고 적고 부호어의 가장 좋은 평균 길이를 N 으로 나눈 값이 'approximately S2(p)' 라고 말한다. 이 항목은 차가 1/n 이하라는 부등식과 수렴으로 적었다."
+    note: "(3)의 (i)은 식 (4.26)이고, 출처는 계산 과정을 적지 않는다. (3)의 (ii)에 대해서는, 출처가 Theorem 4.4 를 길이 N 인 열의 집합에 써도 된다고 적고 부호어의 가장 좋은 평균 길이를 N 으로 나눈 값이 'approximately S2(p)' 라고 말한다. 이 항목은 차가 1/n 이하라는 부등식과 수렴으로 적었다. 출처는 그 앞에서, 전형 집합의 열에는 0 을, 나머지 열에는 1 을 앞에 붙이고 목록의 번호를 적는 부호로도 글자당 평균 길이가 S₂(p) 로 간다는 것 (4.12)를 보인다."
   - ref: infotheo-rocq-formalization
     loc: "정리 v_scode_direct, information_theory/source_coding_vl_direct.v:389–394; 정리 v_scode_converse, information_theory/source_coding_vl_converse.v:866–871"
     checked: original

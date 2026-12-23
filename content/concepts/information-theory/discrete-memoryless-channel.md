@@ -10,13 +10,13 @@ summary: 글자마다 받는 글자의 확률분포를 정해 놓은 함수를 �
 requires: [set, function, cartesian-product, finite-set, number-of-elements-is-unique, number-of-functions, injective-surjective-bijective, real-number-arithmetic, order-properties-of-reals, power-of-a-real-number, finite-product-of-reals, sum-over-a-finite-set, matrix, matrix-product, operations-on-countable-sets, discrete-probability-space, product-probability-space, random-variable-and-its-distribution, joint-distribution, conditional-probability, stochastic-matrix, integers-modulo-n, field, finite-integral-domain-is-a-field, vector-space-over-a-field, hamming-distance]
 sources:
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/channel.v:12–22, 71–73, 90, 98–137, 168–193, 199–238; information_theory/binary_symmetric_channel.v:33–42, 238–251; information_theory/erasure_channel.v:29–69"
+    loc: "information_theory/channel.v:12–22, 71–73, 90, 98–137, 168–192, 199–238, 286–289; information_theory/binary_symmetric_channel.v:33–42, 238–250, 322–338; information_theory/erasure_channel.v:29–69"
     checked: original
-    note: "channel.v 는 채널을 '입력 글자마다 출력 글자 위의 유한 분포를 주는 함수'로 정하고(90줄), n번 쓰는 채널을 행의 값의 곱으로 정하며 그 합이 1 임을 보인다(98–127줄). 이 항목은 같은 것을 A × B 위의 실숫값 함수로 적고, 행의 합이 1 이라는 것을 이산 확률의 곱 확률공간에서 얻는다. 출력 분포의 식은 171줄, 독립인 입력의 출력 분포가 출력 분포의 곱이라는 것은 fdist_rV_out(199–215줄)으로 (4)의 (ii)에 해당하고, 결합분포를 쌍의 열로 옮기는 것은 Pr_DMC_rV_prod(229–238줄)로 (4)의 (i)에 해당한다. 이진 대칭 채널의 해밍 거리 꼴은 binary_symmetric_channel.v 의 DMC_BSC_prop 이고, 출처는 같은 자리와 다른 자리의 곱으로 나누어 증명한다. 이 항목은 베르누이 시행의 질량으로 증명한다. 지움 채널의 정의는 erasure_channel.v:36–39 와 같다. 출처의 이 파일들은 지움 기호를 값이 없음(None)으로 적는다."
+    note: "channel.v 는 채널을, 입력 글자마다 출력 글자 위의 유한 분포를 주는 함수로 정하고(90줄), n번 쓰는 채널을 행의 값의 곱으로 정하며 그 합이 1 임을 보인다(98–127줄). 이 항목은 같은 것을 A × B 위의 실숫값 함수로 적고, 행의 합이 1 이라는 것을 이산 확률의 곱 확률공간에서 얻는다. 출력 분포의 식은 171줄, 독립인 입력의 출력 분포가 출력 분포의 곱이라는 것은 fdist_rV_out(199–215줄)으로 (4)의 (ii)에 해당하고, 결합분포를 쌍의 열로 옮기는 것은 Pr_DMC_rV_prod(229–238줄)로 (4)의 (i)에 해당한다. 출력 분포가 결합분포의 주변분포라는 것은 fdistX_prod_out(218–222줄)으로 (1)의 (ii)에, 보낸 글자를 알 때의 조건부 확률이 채널의 값이라는 것은 channel_jcPr(286–289줄)로 (2)에 해당한다. 이진 대칭 채널의 해밍 거리 꼴은 binary_symmetric_channel.v 의 DMC_BSC_prop 이고, 출처는 같은 자리와 다른 자리의 곱으로 나누어 증명한다. 이 항목은 베르누이 시행의 질량으로 증명한다. 같은 파일의 bsc_post(322–338줄)는 입력이 균등할 때 받은 글자로 보낸 글자의 확률을 구하는 것이고, 예시 '이진 대칭 채널의 출력 분포'는 균등하지 않은 입력에서 같은 물음을 계산한다. 지움 채널의 정의는 erasure_channel.v:36–39 와 같다. erasure_channel.v 는 지움 기호를 값이 없음(None)으로 적는다."
   - ref: judson-abstract-algebra
-    loc: "8.1절 Maximum-Likelihood Decoding 소절, Figure 8.6 과 그 뒤 문단, Theorem 8.7 과 그 증명, p.95"
+    loc: "8.1절 Maximum-Likelihood Decoding 소절, Figure 8.6 과 그 뒤 문단, Theorem 8.7 과 그 증명, Example 8.8, p.94–96; 8장 Exercises 10, p.110"
     checked: original
-    note: "출처는 이진 대칭 채널(binary symmetric channel)을 글자가 바르게 전해질 확률 p 로 적는다. 이 항목의 e 는 출처의 q = 1 − p 이다. 정해 둔 k 자리에만 오류가 날 확률이 qᵏpⁿ⁻ᵏ 이라는 Theorem 8.7 증명의 앞부분이 (6)의 식이다. 이 정리는 이어서 오류가 정확히 k 자리에서 날 확률에 이항계수를 곱한다. 예시 '이진 대칭 채널을 세 번 쓰기' 의 마지막 계산이 그 경우이다."
+    note: "출처는 이진 대칭 채널(binary symmetric channel)을 글자가 바르게 전해질 확률 p 로 적는다. 이 항목의 e 는 출처의 q = 1 − p 이다. 정해 둔 k 자리에만 오류가 날 확률이 qᵏpⁿ⁻ᵏ 이라는 Theorem 8.7 증명의 앞부분이 (6)의 식이다. 이 정리는 이어서 오류가 정확히 k 자리에서 날 확률에 이항계수를 곱한다. 예시 '이진 대칭 채널을 세 번 쓰기' 의 마지막 계산이 그 경우이다. 출처의 Example 8.8 과 연습문제 10 은 500비트와 1000비트의 글에서 오류가 정해진 개수만큼 날 확률을 묻는 같은 종류의 계산이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -25,7 +25,7 @@ sources:
   - ref: afp-source-coding-theorem
     loc: "보조정리 𝒦_power, Source_Coding_Theorem.thy:197–218; 보조정리 bound_len_concat, Source_Coding_Theorem.thy:220–222; 보조정리 𝒦_power_bound 와 정리 McMillan, Source_Coding_Theorem.thy:354–372"
     checked: original
-    note: "𝒦_power 가 이 항목의 증명에서 크래프트 합의 r 제곱을 길이 r 인 기호열에 대한 합으로 쓰는 식이며, r 에 대한 귀납법으로 보이는 것도 같다. 출처는 r 에 대한 귀납에서 글자를 맨 앞에 더하고 이 항목은 맨 끝에 더한다. 마지막 단계는 k 의 k 제곱근이 1 로 간다는 극한이다."
+    note: "𝒦_power 가 이 항목의 증명에서 크래프트 합의 r 제곱을 길이 r 인 기호열에 대한 합으로 쓰는 식이며, r 에 대한 귀납법으로 보이는 것도 같다. 출처는 r 에 대한 귀납에서 글자를 맨 앞에 더하고 이 항목은 맨 끝에 더한다. 마지막 단계는 k 의 k 제곱근과 가장 긴 길이의 k 제곱근의 곱이 1 로 간다는 극한이다."
   - ref: foldes-mcmillan-theorem
     loc: "p.1–3, 특히 p.3 의 식 (7) 뒤의 K(C)^k ≤ mk − k + 1 ≤ mk"
     checked: original

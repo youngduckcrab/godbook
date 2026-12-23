@@ -11,9 +11,9 @@ summary: 글자마다 기호열을 하나씩 주는 글자 부호 c 와 그것�
 requires: [set, function, injective-surjective-bijective, function-composition, finite-set, number-of-elements-is-unique, mathematical-induction, prime-number, well-ordering-principle, real-number-arithmetic, order-properties-of-reals, finite-sum-of-reals, string-of-symbols, block-code-and-minimum-distance]
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "4절 Entropy and coding theory, 식 (4.17), Definition 4.1 과 그 뒤의 두 문장, p.38–39; 같은 절의 noiseless 와 noisy 를 견주는 문단, p.40"
+    loc: "4절 Entropy and coding theory, 식 (4.1)과 그 아래의 2* 의 정의, 식 (4.3), p.37; 식 (4.17), Definition 4.1 과 그 뒤의 두 문장, p.38–39; 같은 절의 noiseless 와 noisy 를 견주는 문단, p.40"
     checked: original
-    note: "출처는 부호 알파벳이 {0, 1} 인 경우만 다루고, 이 항목은 아무 유한집합 B 로 넓혔다. 출처의 1 은 σ = σ′τ 인 τ 가 빈 기호열인 것도 허락하므로 σ 자신도 σ 의 prefix 이다. 그런데 출처의 2 는 'no σ′ ∈ S is a prefix of any σ ∈ S' 라고 적어 σ′ = σ 인 경우를 빼지 않는다. 이 항목은 a ≠ a′ 인 두 글자의 부호어만 견주는 꼴로 정의한다. 출처의 3 은 단사를 조건에 넣고, 이 항목에서는 단사가 (2)의 (i)로 따라 나온다. 출처는 증명 없이 'It is easy to see that prefix codes are examples of the larger class of uniquely decodable codes' 라고 적고, p.40 에서도 'a prefix code and hence was uniquely decodable' 이라고 한다. 글자가 하나이고 부호어가 빈 기호열이면 이 말은 성립하지 않으며, 이 항목은 (3)의 (iv)에서 그 경우를 따로 적었다."
+    note: "출처는 부호 알파벳이 {0, 1} 인 경우만 다루고, 이 항목은 아무 유한집합 B 로 넓혔다. 출처의 2* 는 길이가 1 이상인 이진 기호열 전체의 집합이라 빈 기호열이 들지 않는다. 그래서 출처의 1 에서 σ = σ′τ 이면 σ′ 은 σ 보다 짧고, σ 자신은 σ 의 prefix 가 아니다. 이 항목의 앞부분은 기호열 자신을 포함하므로, 접두 부호를 a ≠ a′ 인 두 글자의 부호어만 견주는 꼴로 정의한다. 식 (4.3)의 Cᴺ 이 이 항목의 c^* 를 길이가 N 인 열에서만 본 것이다. 출처의 3 은 단사를 조건에 넣고, 이 항목에서는 단사가 (2)의 (i)로 따라 나온다. 출처는 증명 없이 'It is easy to see that prefix codes are examples of the larger class of uniquely decodable codes' 라고 적고, p.40 에서도 'a prefix code and hence was uniquely decodable' 이라고 한다. 출처에는 빈 부호어가 없으므로 예외가 생기지 않는다. 이 항목은 빈 기호열도 부호어로 허락하므로, 글자가 하나이고 부호어가 빈 기호열인 경우를 (3)의 (iv)에서 따로 적었다."
   - ref: infotheo-rocq-formalization
     loc: "정의 extension 과 uniquely_decodable, 보조정리 uniq_dec_inj, information_theory/source_code.v:76–87; 정의 prefix, information_theory/kraft.v:52; 보조정리 prefix_common, information_theory/kraft.v:80–91; 정의 prefix_code 와 prefix_code_strong, 보조정리 prefix_codeP, information_theory/kraft.v:352–368"
     checked: original

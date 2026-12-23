@@ -11,7 +11,7 @@ summary: 채널 W 의 용량 Cap(W)를 입력 분포를 바꾸며 얻는 상호�
 requires: [set, function, function-composition, injective-surjective-bijective, inverse-function, finite-set, number-of-elements-is-unique, order-properties-of-reals, sum-over-a-finite-set, natural-logarithm, uniform-distribution, integers-modulo-n, convex-set, matrix-game, heine-borel-in-rn, entropy-of-a-finite-distribution, bounds-of-entropy, discrete-memoryless-channel, mutual-information-of-a-channel]
 sources:
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/channel.v:345–346; information_theory/channel_coding_converse.v:36–41"
+    loc: "information_theory/channel.v:346–347; information_theory/channel_coding_converse.v:36–41"
     checked: original
     note: "channel.v 는 용량을 상호정보량의 값 전체의 집합의 상한으로 정의한다(capacity). 이 항목은 최댓값으로 정의하고, 최댓값이 있다는 것을 (1)에서 증명한다. 상한은 최댓값이 있으면 그 최댓값이므로 두 정의는 같은 수를 준다. 출처의 로그는 밑이 2 이므로 출처의 용량은 이 항목의 것을 ln 2 로 나눈 수이다. channel_coding_converse.v 는 그 집합이 위로 유계라는 것을 정리의 가정으로 두고, 이 항목의 (2)는 그 위 끝을 준다."
 status: reviewed

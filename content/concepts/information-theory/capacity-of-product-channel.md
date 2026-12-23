@@ -11,9 +11,9 @@ summary: 채널 W 를 n번 쓸 때의 상호정보량이 자리마다의 상호�
 requires: [set, function, finite-set, number-of-elements-is-unique, number-of-functions, real-number-arithmetic, order-properties-of-reals, finite-product-of-reals, sum-over-a-finite-set, natural-logarithm, discrete-probability-space, uniform-distribution, product-probability-space, random-variable-and-its-distribution, joint-distribution, independent-random-variables, integers-modulo-n, entropy-of-a-finite-distribution, grouping-property-of-entropy, conditioning-reduces-entropy, discrete-memoryless-channel, mutual-information, mutual-information-of-a-channel, channel-capacity, capacity-of-symmetric-channels, binary-entropy-function]
 sources:
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/channel.v:90, 98–137, 199–215, 328–329, 345–346"
+    loc: "information_theory/channel.v:90, 98–137, 199–215, 328–329, 346–347; information_theory/entropy.v:210 (entropy_fdist_rV), 1551–1564 (independence_bound_on_entropy)"
     checked: original
-    note: "n번 쓰는 채널의 정의(DMC)와 상호정보량, 용량의 정의의 근거이다. 독립인 입력의 출력 분포가 출력 분포의 곱이라는 fdist_rV_out(199–215줄)은 (4)의 증명에 쓰는 사실이다. (2)와 (5)의 증명은 이 사이트가 썼다."
+    note: "n번 쓰는 채널의 정의(DMC)와 상호정보량, 용량의 정의의 근거이다. 독립인 입력의 출력 분포가 출력 분포의 곱이라는 fdist_rV_out(199–215줄)은 (4)의 증명에 쓰는 사실이다. entropy.v 의 entropy_fdist_rV 는 같은 분포를 n번 곱한 분포의 엔트로피가 n배라는 것이고, independence_bound_on_entropy 는 열의 분포의 엔트로피가 자리마다의 분포의 엔트로피의 합 이하라는 것이다. (2)의 부등식은 뒤의 사실을 출력 분포에 쓴 것이다. (2)와 (5)의 증명은 이 사이트가 썼다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,9 @@ summary: 입력 분포 p 와 채널 W 의 상호정보량 I(p; W)를 출력 분�
 requires: [set, function, function-composition, injective-surjective-bijective, inverse-function, finite-set, number-of-elements-is-unique, cartesian-product, real-number-arithmetic, order-properties-of-reals, sum-over-a-finite-set, natural-logarithm, discrete-probability-space, uniform-distribution, random-variable-and-its-distribution, joint-distribution, expectation, integers-modulo-n, matrix-game, metric-space-examples, composition-of-continuous-maps, continuity-in-metric-spaces, continuity-of-maps-into-rn, entropy-of-a-finite-distribution, bounds-of-entropy, binary-entropy-function, concavity-of-entropy, grouping-property-of-entropy, joint-and-conditional-entropy, relative-entropy, mutual-information, discrete-memoryless-channel]
 sources:
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/channel.v:20–28, 168–193, 293–342; information_theory/entropy_convex.v:287–335; information_theory/entropy.v:861–937"
+    loc: "information_theory/channel.v:20–28, 168–192, 293–342; information_theory/entropy_convex.v:286–339; information_theory/entropy.v:862–940"
     checked: original
-    note: "channel.v 는 입력 분포 P 와 채널 W 의 상호정보량을 P 의 엔트로피와 출력 분포의 엔트로피의 합에서 결합분포의 엔트로피를 뺀 수로 정하고(328–329줄), 채널의 조건부 엔트로피가 행의 엔트로피의 평균이라는 것을 cond_entropy_chanE2(311–320줄)로 증명한다. 두 식을 합치면 이 항목의 정의와 같은 수이다. 결합분포의 상호정보량과 같다는 mutual_info_chanE(338–342줄)가 (1)에 해당한다. 입력 분포에 대하여 오목하다는 (5)의 부등식은 entropy_convex.v 의 mutual_information_concave 이고, 출처도 출력의 엔트로피가 오목하고 조건부 엔트로피가 일차라는 것으로 증명한다. 출처의 로그는 밑이 2 이다."
+    note: "channel.v 는 입력 분포 P 와 채널 W 의 상호정보량을 P 의 엔트로피와 출력 분포의 엔트로피의 합에서 결합분포의 엔트로피를 뺀 수로 정하고(328–329줄), 채널의 조건부 엔트로피가 행의 엔트로피의 평균이라는 것을 cond_entropy_chanE2(311–318줄)로 증명한다. 두 식을 합치면 이 항목의 정의와 같은 수이다. 결합분포의 상호정보량과 같다는 mutual_info_chanE(338–342줄)가 (1)에 해당한다. 입력 분포에 대하여 오목하다는 (5)의 부등식은 entropy_convex.v 의 mutual_information_concave 이고, 출처도 출력의 엔트로피가 오목하고 조건부 엔트로피가 일차라는 것으로 증명한다. entropy.v 는 결합분포의 상호정보량을 상대 엔트로피로 정의한다(869줄). 쌍에 걸친 합으로 쓴 mutual_infoE0(880–886줄)이 (3)과, 0 이상이라는 mutual_info_ge0 과 0 일 조건 mutual_info0P(931–938줄)이 (4)의 (i)의 앞부분과 견줄 진술이다. 출처의 로그는 밑이 2 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

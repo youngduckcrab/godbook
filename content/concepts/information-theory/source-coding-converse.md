@@ -11,9 +11,9 @@ summary: 유한집합 E 의 원소의 개수가 exp(nR) 이하이고 R 가 엔�
 requires: [finite-set, number-of-elements-is-unique, number-of-functions, well-ordering-principle, real-number-arithmetic, order-properties-of-reals, power-of-a-real-number, natural-logarithm, laws-of-logarithm, exponential-function, laws-of-exponential-function, limit-is-unique, limit-of-sum-and-product, basic-limits, squeeze-lemma, properties-of-probability, entropy-of-a-finite-distribution, bounds-of-entropy, kraft-mcmillan-inequality, self-information-and-aep, smallest-high-probability-sets, fixed-length-source-coding-theorem]
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "4절 Theorem 4.7 의 둘째 경우와 (4.36), Exercise 4.8 (p.41)"
+    loc: "4절 Theorem 4.7 의 둘째 경우와 (4.36), (4.38), Exercise 4.8 (p.41)"
     checked: original
-    note: "출처는 비트열의 길이가 S₂(p^N)보다 작을 때 오류 확률이 1 로 간다는 (4.36)을 적고, 그 증명은 전형 집합의 개수의 아래쪽 어림 (4.38)을 쓰라는 연습문제 4.8 로 남긴다. 출처의 증명은 전송률 R > S₂(p) 를 고정한 꼴이다. 이 항목은 개수의 아래쪽 어림 대신 전형 집합의 열마다의 확률의 위쪽 어림을 쓰며, 전송률 R < H(p) 를 고정하고 진술했다."
+    note: "출처는 비트열의 길이가 S₂(p^N)보다 작을 때 오류 확률을 δ 이하로 하는 부호화가 유한 개의 N 을 빼면 없다고 진술하고(Theorem 4.7 의 둘째 경우), 오류 확률이 1 로 간다는 (4.36)도 적는다. 둘째 경우의 증명은 전형 집합의 개수의 아래쪽 어림 (4.38)을 쓰라는 연습문제 4.8 로 남긴다. 이 항목은 개수의 아래쪽 어림 대신 전형 집합의 열마다의 확률의 위쪽 어림을 쓰며, 전송률 R < H(p) 를 고정하고 진술했다."
   - ref: infotheo-rocq-formalization
     loc: "information_theory/source_coding_fl_converse.v:63–67 (lambda, delta, SrcConverseBound), 116–141 (no_failure, no_failure_sup), 145–217 (step1–step5), 261–270 (source_coding_converse)"
     checked: original

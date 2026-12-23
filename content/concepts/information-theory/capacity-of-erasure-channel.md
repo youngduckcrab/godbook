@@ -11,7 +11,7 @@ summary: 지움 확률이 e 인 지움 채널에서 상호정보량이 입력의
 requires: [set, function, finite-set, number-of-elements-is-unique, real-number-arithmetic, order-properties-of-reals, sum-over-a-finite-set, natural-logarithm, laws-of-logarithm, exponential-function, uniform-distribution, integers-modulo-n, x-log-x-function, entropy-of-a-finite-distribution, bounds-of-entropy, binary-entropy-function, relative-entropy, discrete-memoryless-channel, mutual-information-of-a-channel, channel-capacity, capacity-criterion, capacity-of-symmetric-channels]
 sources:
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/erasure_channel.v:10–17, 28–69; information_theory/channel.v:328–329, 345–346"
+    loc: "information_theory/erasure_channel.v:10–17, 28–69; information_theory/channel.v:328–329, 346–347"
     checked: original
     note: "erasure_channel.v 는 지움 채널의 정의(EC.c, 67줄)의 근거이고, 상호정보량과 용량의 정의는 channel.v 의 것이다. 두 용량의 계산은 이 사이트가 썼다."
 status: reviewed

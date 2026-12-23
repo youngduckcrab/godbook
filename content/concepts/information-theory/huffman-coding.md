@@ -11,9 +11,9 @@ summary: 확률이 가장 작은 두 글자를 한 글자로 합치는 일을 �
 requires: [set, set-operations, power-set, function, finite-set, number-of-elements-is-unique, subset-of-finite-set, number-of-functions, mathematical-induction, recursion-theorem, order-properties-of-reals, natural-logarithm, real-power, sum-over-a-finite-set, string-of-symbols, prefix-codes-and-unique-decodability, kraft-mcmillan-inequality, entropy-of-a-finite-distribution, average-codeword-length-lower-bound, shannon-code, optimal-codes-and-sibling-codewords]
 sources:
   - ref: afp-huffman-algorithm
-    loc: "Binary Codes 소절의 각주, Huffman.thy:74–79; Huffman's Algorithm 소절, Huffman.thy:103–145; 정의 cost, Huffman.thy:642–651; 정의 huffman, Huffman.thy:885–887; 정리 optimum_huffman, Huffman.thy:2130–2211"
+    loc: "Binary Codes 소절의 예, Huffman.thy:38–47; Binary Trees 소절의 각주, Huffman.thy:74–79; Huffman's Algorithm 소절, Huffman.thy:103–145; 정의 cost, Huffman.thy:642–651; 정의 huffman, Huffman.thy:885–887; 정리 optimum_huffman, Huffman.thy:2130–2211"
     checked: original
-    note: "(4)의 최적성은 출처의 정리 optimum_huffman 이다. 출처는 부호를 잎에 글자가 놓인 이진 나무로 나타내고, 무게가 작은 두 나무를 합치는 일을 되풀이한다. 정렬해 둔 나무의 목록에서 앞의 둘을 합치므로 만들어지는 나무는 목록이 정하면 하나이고, 이 항목은 최소 쌍을 어떻게 골라도 되도록 정의했다. 출처의 cost 는 안쪽 마디의 무게의 합이고, 'the cost of a tree is the sum of the weights of its inner nodes' 라고 적는다. (3)의 식을 끝까지 풀어 쓴 것이 이것이다. 출처의 각주는 글자가 하나뿐이고 부호어가 비어 있으면 원래의 글의 길이를 되찾을 수 없다고 적는다."
+    note: "(4)의 최적성은 출처의 정리 optimum_huffman 이다. 출처는 부호를 잎에 글자가 놓인 이진 나무로 나타내고, 무게가 작은 두 나무를 합치는 일을 되풀이한다. 정렬해 둔 나무의 목록에서 앞의 둘을 합치므로 만들어지는 나무는 목록이 정하면 하나이고, 이 항목은 최소 쌍을 어떻게 골라도 되도록 정의했다. 출처의 cost 는 두 부분 나무의 무게와 비용을 더하는 재귀식으로 정의되고, 그 뜻풀이로 'the cost of a tree is the sum of the weights of its inner nodes' 라고 적는다. (3)의 식을 끝까지 풀어 쓴 것이 이것이다. 출처의 각주는 글자가 하나뿐이고 부호어가 비어 있으면 원래의 글의 길이를 되찾을 수 없다고 적는다. 예시 '가장 긴 부호어가 나오는 분포: 1/2, 1/4, 1/8, 1/8'의 확률은 Binary Codes 소절의 예와 같다."
   - ref: landsman-okinawa-lectures-on-entropy
     loc: "4절 Entropy and coding theory, 식 (4.30) 아래 문단과 Exercise 4.6, p.40"
     checked: original

@@ -11,9 +11,9 @@ summary: 입력 분포 p 가 채널의 용량에 닿는 것은 정확히 모든 
 requires: [set, function, finite-set, real-number-arithmetic, order-properties-of-reals, sum-over-a-finite-set, natural-logarithm, laws-of-logarithm, uniform-distribution, integers-modulo-n, entropy-of-a-finite-distribution, concavity-of-entropy, binary-entropy-function, relative-entropy, discrete-memoryless-channel, mutual-information-of-a-channel, channel-capacity]
 sources:
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/channel.v:20–28, 328–329, 345–346; probability/divergence.v:81–103"
+    loc: "information_theory/channel.v:20–28, 328–329, 346–347; information_theory/conditional_divergence.v:79–84; probability/divergence.v:84–103"
     checked: original
-    note: "입력 분포와 채널의 상호정보량과 용량, 상대 엔트로피의 정의의 근거로 쓴다. 출처는 상대 엔트로피를 지배 조건 없이 알파벳 전체에 걸친 합으로 정의하고(div, 88줄) 성질을 증명할 때 지배된다는 가정을 둔다(101줄). 이 항목은 지배될 때만 상대 엔트로피를 정하므로 필요 방향에서 행이 출력 분포로 지배된다는 것부터 증명한다. 등식 (1)과 판정 (3)의 증명은 이 사이트가 썼다."
+    note: "입력 분포와 채널의 상호정보량과 용량, 상대 엔트로피의 정의의 근거로 쓴다. 출처는 상대 엔트로피를 지배 조건 없이 알파벳 전체에 걸친 합으로 정의하고(div, 88줄) 성질을 증명할 때 지배된다는 가정을 둔다(101줄). conditional_divergence.v 의 cdiv(81줄)는 두 채널의 행마다의 상대 엔트로피를 입력 분포로 평균한 수이고, 둘째 채널의 행이 모두 q 이면 등식 (1)의 오른쪽과 같은 꼴이다. 이 항목은 지배될 때만 상대 엔트로피를 정하므로 필요 방향에서 행이 출력 분포로 지배된다는 것부터 증명한다. 등식 (1)과 판정 (3)의 증명은 이 사이트가 썼다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

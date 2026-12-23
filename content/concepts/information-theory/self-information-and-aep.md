@@ -11,13 +11,13 @@ summary: 글자를 같은 분포에서 독립으로 n번 고른 열의 확률은
 requires: [finite-set, number-of-elements-is-unique, number-of-functions, mathematical-induction, real-number-arithmetic, order-properties-of-reals, finite-product-of-reals, finite-sum-of-reals, sum-over-a-finite-set, natural-logarithm, exponential-function, laws-of-exponential-function, limit-is-unique, squeeze-lemma, discrete-probability-space, properties-of-probability, product-probability-space, random-variable-and-its-distribution, independent-random-variables, expectation, variance, weak-law-of-large-numbers, entropy-of-a-finite-distribution, bounds-of-entropy]
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "3절 Theorem 3.5 와 그 증명, (3.25)–(3.27), Exercise 3.6 (p.34), (3.28) 앞 문장 (p.35)"
+    loc: "3절 Theorem 3.5 와 그 증명, (3.25)–(3.27), Exercise 3.6 (p.34), (3.28) 앞 문장 (p.35); 3절의 보충 Laws of large numbers for i.i.d. variables, Theorem 3.8 의 (3.42)와 (3.43), (3.44) (p.36)"
     checked: original
-    note: "증명의 길이 출처와 같다. 출처는 정보 함수 I_p(a) = log(1/p(a))(3.25)의 값 X_n(σ) = I_p(σ_n)(3.26)이 독립이고 같은 분포를 갖는다는 것에 약한 큰 수의 법칙을 써서 극한 (3.27)을 얻는다. 이 항목은 극한에 더해 자연수 n 하나에서의 어림 v/(nδ²)를 진술한다. 출처의 I_p 는 p(a) = 0 이면 값이 정해지지 않고, 이 항목의 정보량은 그때 0 이므로 (5)에 pⁿ(x) > 0 이라는 조건을 적었다. 4절의 (4.39)(p.41)는 전형 집합의 확률이 1 − σ²/(Nε²) 이상이라는 꼴이고, 출처는 거기서 σ 를 p 에만 달린 상수라고 적는다. 이 항목의 v 가 그 σ² 의 구실을 한다."
+    note: "증명의 길이 출처와 같다. 출처는 정보 함수 I_p(a) = log(1/p(a))(3.25)의 값 X_n(σ) = I_p(σ_n)(3.26)이 독립이고 같은 분포를 갖는다는 것에 약한 큰 수의 법칙을 써서 극한 (3.27)을 얻는다. 이 항목은 극한에 더해 자연수 n 하나에서의 어림 v/(nδ²)를 진술한다. 이 어림은 출처의 보충이 독립이고 같은 분포를 갖는 변수에 대해 적는 (3.42)를 정보량에 쓴 것이고, 출처는 (3.42)를 체비쇼프 부등식 (3.43)과 평균의 분산 (3.44)에서 얻는다. 출처의 I_p 는 p(a) = 0 이면 값이 정해지지 않고, 이 항목의 정보량은 그때 0 이므로 (5)에 pⁿ(x) > 0 이라는 조건을 적었다. 4절의 (4.39)(p.41)는 전형 집합의 확률이 1 − σ²/(Nε²) 이상이라는 꼴이고, 출처는 거기서 σ 를 p 에만 달린 상수라고 적는다. 이 항목의 v 가 그 σ² 의 구실을 한다."
   - ref: infotheo-rocq-formalization
     loc: "information_theory/aep.v:41 (aep_sigma2), 49 (V_mlog), 63–82 (sum_mlog_prod_sum_map_mlog), 87 (aep_bound), 107–128 (aep)"
     checked: original
-    note: "출처는 −log P 의 분산 σ² 을 정하고(41, 49줄), n ≥ σ²/ε³ 이면 '열의 확률이 양수이고 −(1/n) log Pⁿ 이 엔트로피에서 ε 이상 벗어난다'는 사건의 확률이 ε 이하임을 증명한다(107–109줄). 증명 안에서 σ²/(nε²) 꼴의 어림을 거친다(112줄). 이 항목의 (4)가 그 어림이다. 출처도 확률이 양수라는 조건을 적는다. 로그의 밑은 2 이다."
+    note: "출처는 −log P 의 분산 σ² 을 정하고(41, 49줄), n ≥ σ²/ε³ 이면 열의 확률이 양수이고 −(1/n) log Pⁿ 이 엔트로피에서 ε 이상 벗어나는 사건의 확률이 ε 이하임을 증명한다(107–109줄). 증명 안에서 σ²/(nε²) 꼴의 어림을 거친다(112줄). 이 항목의 (4)가 그 어림이다. 출처도 확률이 양수라는 조건을 적는다. 로그의 밑은 2 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
