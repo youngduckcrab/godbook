@@ -1,0 +1,10 @@
+type: book
+authors: [Sylvie Ruette]
+title: "Chaos on the interval"
+edition: "arXiv:1504.03001v5 (2018년 4월 12일)"
+year: 2018
+url: https://arxiv.org/abs/1504.03001
+arxiv: "1504.03001"
+access: open
+license: arXiv 의 비독점 배포 허락 (열린 라이선스가 아니다)
+note: "arXiv 초록 쪽의 라이선스는 nonexclusive-distrib 1.0 이고 Creative Commons 같은 열린 라이선스가 아니므로 문장을 옮기지 않는다. arXiv 초록 쪽의 제목은 'Chaos on the interval - a survey of relationship between the various kinds of chaos for continuous interval maps'이다. PDF 는 225쪽이고 본문의 인쇄 쪽 = PDF 쪽 − 10 이다. 정의, 명제, 정리, 예의 번호는 장마다 하나로 이어진다. 추이성의 정의(Definition 2.1)는 0 이상인 정수 n 을 쓴다. PDF sha256 2b39af505e4671a394f2a7a46a4ddd40f598e6e85c05339c557751ba1dce5e90."

@@ -1,0 +1,10 @@
+type: paper
+authors: [Camilo Arias Abad]
+title: "Introduction to representations of braid groups"
+edition: "arXiv:1404.0724v1"
+year: 2014
+url: https://arxiv.org/abs/1404.0724
+arxiv: "1404.0724"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "arXiv 의 PDF 는 32쪽이고 인쇄된 쪽 = PDF 쪽 이다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 땋임군의 표시, 버라우 표현, 마르코프 함수를 다루는 강의록이다. 여러 정리의 증명은 다른 책을 가리킨다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-23 에 받은 PDF 의 sha256 은 ea40edaad77c1617a4db110a109c1b5f8da4995b41029a9e7fb9f98461b540b4 이다."

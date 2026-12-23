@@ -1,0 +1,9 @@
+type: book
+authors: [William F. Trench]
+title: Elementary Differential Equations with Boundary Value Problems
+edition: "Free Edition 1.01 (December 2013). GitHub 저장소 aradzie/trench-diffeq-bv 의 커밋 6f84a1624d16e63dff394e16d342de417647b870 에 있는, 고친 LaTeX 판"
+year: 2013
+url: https://digitalcommons.trinity.edu/mono/9/
+access: open
+license: "CC BY-NC-SA 3.0 Unported (원본 표지의 허락 문구, book/frontmatter.tex)"
+note: "저자가 무료로 공개한 교재이다. 저자 쪽의 원본이 아니라, 그것을 옮겨 고친 GitHub 저장소 aradzie/trench-diffeq-bv 의 판을 기준으로 삼는다. 저장소의 README 는 위 주소를 원본으로 적고, 모양을 바꾸었으며 글과 수식의 잘못을 고쳤고 고친 것을 PROOFREADING.yaml 에 적어 두었다고 밝힌다. 따라서 원본과 글자나 줄이 다를 수 있다. PDF 를 컴파일하지 않았으므로 쪽 번호가 없고, 이 사이트의 loc 는 '절 번호와 제목, 원본의 번호, book/chapters/<장>/<절>.tex:<줄>'로 적는다. 12장이 열방정식(12.1), 파동방정식(12.2), 직사각 좌표의 라플라스 방정식(12.3), 극좌표의 라플라스 방정식(12.4)이다. 12장은 급수로 적은 해를 'formal solution' 이라 하고, 조건을 모두 만족할 때 'actual solution' 이라 한다. 등록된 출처 trench-real-analysis 와 다른 책이다."

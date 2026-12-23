@@ -1,0 +1,10 @@
+type: paper
+authors: [Jonathan Novak]
+title: "Pólya's Random Walk Theorem"
+edition: arXiv:1301.3916v2
+year: 2013
+url: https://arxiv.org/abs/1301.3916
+arxiv: "1301.3916"
+access: open
+license: arXiv.org perpetual, non-exclusive license (재배포를 허락하는 라이선스는 아니다)
+note: "모든 차원의 폴리아 정리를 진술하고(Theorem 1) 특수함수와 점근 해석으로 증명한다. 진술과 2절의 고리 분해만 근거로 쓴다. PDF 7쪽이고 인쇄 쪽 = PDF 쪽(sha256 beb910e7702ddd3ddd036862796124c794aa082f08581f44d2d9a3eed1e2b52a)."

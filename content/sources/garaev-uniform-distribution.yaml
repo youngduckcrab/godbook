@@ -1,0 +1,10 @@
+type: paper
+authors: [M. Z. Garaev]
+title: "On uniform distribution modulo one"
+edition: "arXiv:math/0510483v1 (2005년 10월 22일)"
+year: 2005
+url: https://arxiv.org/abs/math/0510483
+arxiv: "math/0510483"
+access: open
+license: arXiv 의 assumed-1991-2003 표시 (열린 라이선스가 아니다)
+note: "arXiv 초록 쪽의 라이선스 표시는 assumed-1991-2003 이고 Creative Commons 같은 열린 라이선스가 아니므로 문장을 옮기지 않는다. 인쇄 쪽 번호가 PDF 쪽 번호와 같다. 법 1 등분포의 정의와 바일 판정법의 진술은 pp.1–2, 근사 정리를 쓰지 않는 바일 판정법의 증명은 pp.8–9 에 있다. 등분포를 부분구간 전체에 대하여 고른 꼴(상한의 극한)로 정의한다. PDF sha256 946c6eea3b3847226e19321891c5c7f45157cb40ee9e096336bb0f407ecd611b."

@@ -1,0 +1,9 @@
+type: paper
+authors: [Vittorio Bilò, Angelo Fanelli, Laurent Gourvès, Christos Tsoufis, Cosimo Vinci]
+title: "Minimizing Rosenthal's Potential in Monotone Congestion Games"
+edition: "arXiv:2408.11489v1"
+year: 2024
+url: https://arxiv.org/abs/2408.11489
+access: open
+license: "arXiv 의 비배타적 배포 라이선스(arXiv.org perpetual non-exclusive license 1.0)"
+note: "위치는 PDF 쪽으로 적는다. 혼잡 게임과 로젠탈의 퍼텐셜 함수의 정의를 확인하는 데만 쓴다. 받은 PDF 의 sha256 73b64ac349d883d454cc4b485322813b96b7c363d78267b9ca9d10c512a4fbc5."

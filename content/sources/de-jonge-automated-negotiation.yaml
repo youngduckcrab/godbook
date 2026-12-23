@@ -1,0 +1,9 @@
+type: book
+authors: [Dave de Jonge]
+title: "Introduction to Automated Negotiation"
+edition: "arXiv:2511.08659v6"
+year: 2025
+url: https://arxiv.org/abs/2511.08659
+access: open
+license: "CC BY-NC-ND 4.0"
+note: "위치는 쪽 머리글의 인쇄 쪽으로 적는다(5장에서 인쇄 189 쪽 머리글이 Theorem 5.6.1 의 쪽). 내시 협상 해의 공리와 진술의 근거이고 증명은 없다. 받은 PDF 의 sha256 f4a29fb624c2c2de31bf4b4808fc38a12d1a3de5be55853b5929690269c0a44e."

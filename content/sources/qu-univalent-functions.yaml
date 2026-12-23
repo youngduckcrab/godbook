@@ -1,0 +1,9 @@
+type: "web"
+authors: ["Jiakai Qu"]
+title: "An introduction to univalent function theory and the Bieberbach conjecture"
+edition: "arXiv:2411.07761 (2026-12-23 에 PDF 를 받음)"
+year: 2024
+url: "https://arxiv.org/abs/2411.07761"
+access: "open"
+license: "CC BY 4.0 (arXiv 초록 쪽의 표시)"
+note: "단엽함수의 강의록이다. 인쇄 쪽 = PDF 쪽. loc 는 절, 정리 번호와 쪽으로 적는다. 후르비츠·몽텔·리만 사상·비탈리 정리(1.1절)는 진술만 있고, 면적 정리의 증명은 그린 정리와 단순 닫힌 곡선에 기댄다. sha256 4a8564a34737b36f3fd7c4752df3bd91dd7f4cc6ee6d015a6779e9b5b5c50995."

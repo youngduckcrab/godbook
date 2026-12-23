@@ -1,0 +1,9 @@
+type: "web"
+authors: ["John Erik Fornæss"]
+title: "Introduction to complex dynamics in one dimension"
+edition: "arXiv:1605.09562v1 (2016-05-31. 2026-12-23 에 PDF 를 받음)"
+year: 2016
+url: "https://arxiv.org/abs/1605.09562"
+access: "open"
+license: "arXiv.org perpetual, non-exclusive license (열린 라이선스가 아니다. 문장과 예를 옮기지 않는다)"
+note: "2013년 강의의 기록이다. 인쇄 쪽 = PDF 쪽. 이 사이트는 3장의 쾨베 1/4 정리와 면적 정리(p.31–34)를 증명의 길을 가리키는 데 쓴다. sha256 8021455bb348a33db4e7c27df9ba01fe8e2d08b642effef4f1cfb710348088f6."

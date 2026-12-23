@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Combinatorics/Young"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-23 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. YoungDiagram.lean 은 영 그림을 아래로 닫힌 칸의 유한집합으로 정의하고 전치, 행과 열의 길이, 약하게 감소하는 열과의 대응을 증명한다(sha256 4fa8c63e2a08b88dc9432cfff90f42201275b77505118b3c62884e78d1fdc408). SemistandardTableau.lean 은 준표준 타블로를 정의한다(sha256 b8557f0c95e039f112ccf5fc53007fcc41e6d3db9285824af3dc874dd690a160). 두 파일 머리에 적힌 저자는 Jake Levinson 이다. 행과 열의 번호가 0 에서 시작한다. 쪽 번호가 없으므로 loc 는 파일 이름, 선언 이름과 줄로 적는다. 이 사이트는 형식 증명을 옮기지 않고 정의와 진술을 인용하는 데만 쓴다."

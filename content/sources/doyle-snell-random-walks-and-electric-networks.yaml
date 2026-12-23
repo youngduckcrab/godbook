@@ -1,0 +1,10 @@
+type: book
+authors: [Peter G. Doyle, J. Laurie Snell]
+title: Random Walks and Electric Networks
+edition: "Version 3.02, dated 5 January 2000 (arXiv:math/0001057v1). 1984년에 Mathematical Association of America 에서 나온 책을 바탕으로 저자들이 만든 판"
+year: 2000
+url: https://arxiv.org/abs/math/0001057
+arxiv: "math/0001057"
+access: open
+license: "GNU General Public License (문서 앞머리에 적힌 문구. 판 번호는 적혀 있지 않다)"
+note: "앞머리에 'Copyright (C) 1999, 2000 Peter G. Doyle and J. Laurie Snell', 'Derived from work(s) Copyright (C) 1984 The Mathematical Association of America', 'This work is freely redistributable under the terms of the GNU General Public License as published by the Free Software Foundation.' 이라 적혀 있다. PDF 120쪽(sha256 1bb83ea976f49c2db0ae08e9e8909a49ec8bdf6477f42ac30dfa5091353df677)이고 인쇄 쪽 = PDF 쪽이다. 정리에는 번호가 없고 이름만 있으므로(Maximum Principle, Thomson's Principle 등) 위치는 '소절 번호, 이름, 쪽'으로 적는다. 연습문제는 소절마다 번호가 있다."

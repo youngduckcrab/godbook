@@ -1,0 +1,9 @@
+type: web
+authors: [Prathamesh]
+title: "Knot Theory (Archive of Formal Proofs)"
+edition: "GitHub 저장소 isabelle-prover/mirror-afp-devel 의 thys/Knot_Theory (2026-12-23 에 raw.githubusercontent.com 에서 받음)"
+year: 2016
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: "BSD (meta.toml 의 license)"
+note: "Isabelle/HOL 형식 증명이다. 매듭을 엉킴의 낱말(벽돌 cup, cap, vert, over, under 를 쌓은 것)로 정의하고 카우프만 괄호가 틀을 갖춘 고리의 불변량임을 증명한다. 저자는 meta.toml 에 이름 하나로만 적혀 있다. loc 은 '<파일>.thy:<줄>' 꼴로 적는다. 파일 Tangle_Relations.thy 는 받지 못했다(404). 받은 파일의 sha256 의 처음 16자: Tangles.thy 1d4b0b752a848ec7, Link_Algebra.thy 5bef8059f2400957, Tangle_Moves.thy 47d1dbabf4d1b9a4, Kauffman_Matrix.thy 03dc8ec624c18fb2, Kauffman_Invariance.thy ccbd4429a766e9ea, Knot_Theory.thy f1d76f3400370fa4."

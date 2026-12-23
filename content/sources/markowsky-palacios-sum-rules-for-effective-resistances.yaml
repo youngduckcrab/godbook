@@ -1,0 +1,10 @@
+type: paper
+authors: [Greg Markowsky, José Luis Palacios]
+title: Sum rules for effective resistances in infinite graphs
+edition: arXiv:1602.06002v4
+year: 2017
+url: https://arxiv.org/abs/1602.06002
+arxiv: "1602.06002"
+access: open
+license: arXiv.org perpetual, non-exclusive license (재배포를 허락하는 라이선스는 아니다)
+note: "2절이 유한 그래프의 포스터 정리들을 진술한다(첫째 정리는 식 (1), 일반형은 Theorem 1). PDF 16쪽이고 인쇄 쪽 = PDF 쪽(sha256 b3bdaa8390686164bd62289e738ba0028ced217aa7420b60e5a4d05568519c2b). 진술의 근거로만 쓰고 문장과 예를 옮기지 않는다."

@@ -18,7 +18,7 @@
 | 종결식 | $\mathfrak{R}_{m,n}(f, g)$ | 같은 항목. **아래첨자를 생략하지 않는다.** m = n = 0 은 뺀다. 유수 Res 와 다르다. 아래의 인용 문단에서는 𝕽 로 옮겨 적었다. 소거에 쓴 종결식은 ϱ(`elimination-by-resultants`, `resultant-and-intersection-multiplicity`. 행렬군 강의의 ϱ 와 다르다) |
 | 모닉 다항식으로 나눈 나머지 | $\operatorname{Rem}_f(g)$ | `resultant-as-determinant-of-multiplication`. f 는 모닉. 계산 가능성 강의의 rem 과 다르다 |
 | 다항식의 판별식 | $\mathfrak{D}(f)$ | `discriminant-of-a-polynomial`. **모닉이고 차수가 1 이상인 f 에만.** 그뢰브너 기저 강의의 삼차식의 판별식(`discriminant-of-a-cubic`)과 같은 값이다((1)(iii)). 이차 수체의 Δ_d, 모듈러 판별식 𝚫 와 다르다 |
-| 사영평면, 사영직선, 점 | $\mathbb{P}^2(k)$, $\mathbb{P}^1(k)$, $[a : b : c]$, $[v]$ | `projective-plane-over-a-field`. k³ − {0} 의 동치류의 집합. 확률 ℙ, 소체 ℙ_F, 부분군의 지표 [G : H] 와 다르다 |
+| 사영평면, 사영직선, 점 | $\mathbb{P}^2(k)$, $\mathbb{P}^1(k)$, $[a : b : c]$, $[v]$ | `projective-plane-over-a-field`. k³ − {0} 의 동치류의 집합. 확률 ℙ, 소체 ℙ_F, 부분군의 지표 [G : H] 와 다르다. ℙ¹(ℂ) 에 거리 d_ℙ 를 준 것이 복소해석 3 의 확장된 복소평면이고, 그 강의의 "ℙ¹(ℂ) 의 무한원점"은 [1 : 0] 이다 |
 | 직선, 직선의 식 | $\ell_u$, $L_u$, "직선 PQ" | `lines-in-the-projective-plane`. L_u 는 계수가 u 인 일차 동차다항식 |
 | 사영변환 | $MP$, $M\ell$, $F \circ M$ | `projective-transformation`, `homogenization` (7). M 은 가역행렬. (F∘M)(v) = F(Mv), (F∘M)∘N = F∘(MN), Mℓ_u = ℓ_{(M^{−1})ᵀu}. **M 은 𝐙(F∘M) 을 𝐙(F) 로 보낸다**(`plane-algebraic-curve` (6)) |
 | 직선과 점을 바꾸는 전단사 | $\delta$ | `lines-in-the-projective-plane` (6). 쌍대 |

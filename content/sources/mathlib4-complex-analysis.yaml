@@ -1,0 +1,9 @@
+type: "web"
+authors: ["The mathlib community"]
+title: "mathlib4 — Mathlib/Analysis/Complex 의 Schwarz, RiemannMapping, UnitDisc, Conformal, OpenMapping, LocallyUniformLimit, HasPrimitives, Harmonic 과 Topology/Compactification/OnePoint/ProjectiveLine"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 5159a472 에 있는 Lean 원본"
+year: 2026
+url: "https://github.com/leanprover-community/mathlib4"
+access: "open"
+license: "Apache License 2.0 (각 파일 머리의 허락 문구)"
+note: "Lean 4 의 형식 증명 원본이다. loc 는 정리 이름과 줄(Mathlib/<경로>.lean:<줄>)로 적는다. 진술과 이름을 가리키는 데만 쓴다. RiemannMapping.lean 은 머리글에서 리만 사상 정리의 일부 결과만 담았다고 적는다. 파일 (저자) sha256: Mathlib/Analysis/Complex/Schwarz.lean (Yury Kudryashov) 259883acd4510411aa6ff6dc14b177a724bbdf3fd8dfbbf0ab93dbd34e344353; Mathlib/Analysis/Complex/RiemannMapping.lean (Yury Kudryashov) c3b95947244441c48bb59889e74798e548fa52b4fa7c71621f0276e4780edcc7; Mathlib/Analysis/Complex/UnitDisc/Basic.lean (Yury Kudryashov) de9ac5dd454350e74f9342ef54db29864a3daa1a24976ac23fbf35e5bc179e59; Mathlib/Analysis/Complex/Conformal.lean (Yourong Zang, Stefan Kebekus) 1575d916c48953255418d1a8ebeed94a3a80a6104755019c1f9860298e2b4330; Mathlib/Analysis/Complex/OpenMapping.lean (Vincent Beffara) e664efc037f518c3c8a76579f2bac787c57da2bf7a27e0debbefed0e46075ffd; Mathlib/Analysis/Complex/LocallyUniformLimit.lean (Vincent Beffara) 4a66e45ea527cc4800444295ea72c8dc00c34ee0473337d6625ab4af958357ba; Mathlib/Analysis/Complex/HasPrimitives.lean (Ian Jauslin, Alex Kontorovich, Oliver Nash) c2a8ae763704170890a9ae26f00fc69e5a4e0e8489e4307649f913212467fea1; Mathlib/Analysis/Complex/Harmonic/Analytic.lean (Stefan Kebekus) f115adaad13f208a7d44d98faf89b987279c617444ce9df4339753383e7655c7; Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean (Bjørn Kjos-Hanssen, Oliver Nash) 4fbe94fdb4c8433aec18f9623a5a7d44d4e1cebee4f238a575b0496b7dd1dd9c."

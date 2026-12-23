@@ -1,0 +1,10 @@
+type: paper
+authors: [Joan S. Birman, Tara E. Brendle]
+title: "Braids: A Survey"
+edition: "arXiv:math/0409205v2"
+year: 2004
+url: https://arxiv.org/abs/math/0409205
+arxiv: "math/0409205"
+access: open
+license: "arXiv 가 1991–2003 년 제출본에 두는 가정 허락(assumed-1991-2003). 열린 라이선스가 아니다"
+note: "arXiv 의 PDF 는 91쪽이고 인쇄된 쪽 = PDF 쪽 이다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 2.2절과 2.3절에 알렉산더 정리와 마르코프 정리의 증명이 있다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-23 에 받은 PDF 의 sha256 은 a2e02e79beda1d087d12134780c99c4894a2628cc0f8f9a66940945cd9e6155c 이다."

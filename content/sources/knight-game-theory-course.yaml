@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Vincent Knight]
+title: "Year 3 Game Theory Course"
+edition: "GitHub 저장소 drvinceknight/Year_3_game_theory_course 의 Markdown 원본 (커밋 ada56f106b17e2e1e48512cbc0a43113ef755c1e, 2026-12-23 에 받음)"
+year: 2017
+url: https://github.com/drvinceknight/Year_3_game_theory_course
+access: open
+license: CC BY-SA 3.0
+note: "쪽 번호가 없으므로 위치는 '장 제목, Content/<파일>.md:<줄>' 로 적는다. 게시된 사이트(vknight.org)는 열어 보지 못했고 저장소의 원본만 보았다. sha256: Chapter_10_Infinetely_Repeated_Games.md 813aa01f6f128e083fefb2607e8342a939e03fd2a12085ec2dcb017bacc1f97d, Chapter_12_Nash_equilibrium_and_Evolutionary_stable_strategies.md 68efc7b35bdaa14812730e99bdd1c01289536fa6c8f0362319ee326272fa8953, Chapter_15_Matching_games.md f9756353a24014bbd47d009b6c272ddb213482ae760f3dd6160ae503f26e91b7, Chapter_16_Cooperative_games.md 21e49b2eda1649582cd628bcc9b8d87f552d629593fa5b22cdf871960d598bd3."

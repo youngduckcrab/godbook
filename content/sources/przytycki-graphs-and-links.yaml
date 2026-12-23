@@ -1,0 +1,10 @@
+type: paper
+authors: [Józef H. Przytycki]
+title: "Graphs and links"
+edition: "arXiv:math/0601227v1"
+year: 2006
+url: https://arxiv.org/abs/math/0601227
+arxiv: "math/0601227"
+access: open
+license: "arXiv 가 1991–2003 년 제출본에 두는 가정 허락(assumed-1991-2003). 열린 라이선스가 아니다"
+note: "arXiv 의 PDF 는 106쪽이고 인쇄된 쪽 = PDF 쪽 이다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 매듭에 관한 책의 V 장만 담은 e-print 이고 본문은 5쪽부터이다. 번호는 V.3.1 꼴이다. 본문 안의 상호 참조에는 V 를 뺀 번호(3.10)나 다른 장의 번호가 섞여 있다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-23 에 받은 PDF 의 sha256 은 14aea68ac1a40fc4112c82cb7d9c9e695046789797e8e5a7b360dc81953ea04c 이다."

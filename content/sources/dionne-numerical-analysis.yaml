@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Benoit Dionne]
+title: Numerical Analysis
+edition: "University of Ottawa 강의록 (2023). GitHub 저장소 BenoitDionne/Numerical_Analysis 의 커밋 5e1fc775f2ce415623f6bf3433244cabe6ed9594 에 있는 LaTeX 원본"
+year: 2023
+url: https://github.com/BenoitDionne/Numerical_Analysis
+access: open
+license: CC BY-NC-SA 4.0 (저장소 README 의 허락 문구)
+note: "저자가 LaTeX 원본을 공개한 강의록이다. PDF 를 컴파일하지 않았으므로 쪽 번호가 없고, 이 사이트의 loc 는 '절 제목, <파일>.tex:<줄>'로 적는다. 정리 번호는 컴파일해야 정해지므로 쓰지 않는다. sha256: interpolation_A.tex 16d3082b9ed2ddc1f4237afadb7d17373182d1c930f23b1d4468ab5ef9667bd1, interpolation_B.tex cfb0332542325391290296732c15e815512a77d4452fa4495f8ea9b31466089e, approx_funct_A.tex 6054fdaa08c6c236e6267570dfdf61ed3c855bc21faed7048bb7ee09d0161443, approx_funct_B.tex 0fddaedb268686d32caf341f2cf1f9a5a1a5d11f9e8aa0f550ebeb664f68270f, diff_int.tex 688a9b63811c459673a10464e5ff6243959027767f2d849afa0c02d35407b6c9, arithmetic.tex ea9c7cc9b17e32b6ffe3cedcf26952372f09f44394075dec40029733acb564c2, solve_equ_A.tex b9d67f847a132cabe785c928c78990f3e94744bf92a35670fbbfe4a7ee482e6b, solve_equ_B.tex eab4aef6ff56a87cdd248d5191bbb9f7c3304c5a00bf7aaaa1f185000a74808f, solve_equ_C.tex 1c30233ef10eb26ed535f2a192a414fdcb8cb68a067a53f7f9a6542368e53e98, solve_equ_D.tex c1b55817260e994e7132a4b983b3f5c781c436a4f936a22b2c28f1ff3f1e04ff, eigenvalues_A.tex 97c440feb48d1b7c3f8a99e814a1e334e4d9deb3a97be45ee3ef1015596cfa62, init_value_probl.tex 03d160cdecee5f2ce79f3b19bae487bc78d956f138ee7d537de72acfe6e4f457, finite_diff.tex 81c93f1c1f7c9a6e3dc8557b3cd388ebbb5d72c264c4bb46f941a31e067b4bcb."

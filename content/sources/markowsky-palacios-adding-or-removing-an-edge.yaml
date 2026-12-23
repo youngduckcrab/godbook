@@ -1,0 +1,10 @@
+type: paper
+authors: [Greg Markowsky, José Luis Palacios]
+title: Several consequences of adding or removing an edge from an electric network
+edition: arXiv:2104.09706v1
+year: 2021
+url: https://arxiv.org/abs/2104.09706
+arxiv: "2104.09706"
+access: open
+license: CC BY 4.0
+note: "2절이 통근 시간 등식을 다른 문헌에서 인용해 귀환 시간의 공식을 새로 증명하고, 3절이 변 하나를 지울 때의 유효저항과 도달 시간을 다룬다. 통근 시간 등식 자체의 증명은 없다. PDF 9쪽이고 인쇄 쪽 = PDF 쪽(sha256 e159da8cb8c7247aca3949a07becd325f8b7819600fca28a0ff476f7dec874fc)."

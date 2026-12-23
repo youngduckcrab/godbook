@@ -1,0 +1,10 @@
+type: paper
+authors: [J. Scott Carter]
+title: "A Survey of Quandle Ideas"
+edition: "arXiv:1002.4429v2"
+year: 2010
+url: https://arxiv.org/abs/1002.4429
+arxiv: "1002.4429"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "arXiv 의 PDF 는 31쪽이고 인쇄된 쪽 = PDF 쪽 이다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 퀀들 연산을 a ◁ b 로 쓰고, 켤레 퀀들의 켤레의 방향을 여러 가지로 쓴다(Example 2.1). 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-23 에 받은 PDF 의 sha256 은 8ef13ed045d022b4920381c7b6e648334a1673104c4119c4818dd7d3c9cc1716 이다."

@@ -1,0 +1,9 @@
+type: paper
+authors: ["Olof Rubin"]
+title: "Chebyshev polynomials in the complex plane and on the real line"
+edition: "arXiv:2411.14175v2 (2026-02-18)"
+year: 2026
+url: "https://arxiv.org/abs/2411.14175"
+access: open
+license: CC BY 4.0 (arXiv 의 표시)
+note: "체비쇼프 다항식의 극값 성질에 관한 개관이다. 인쇄 쪽 = PDF 쪽. 이 사이트는 2.2절의 교대 정리(Theorem 2.6, p.10–11)와 그 역사에 관한 말을 쓴다. sha256 31be4c572051a896cd6e3f23c2e2b6dcbcb6c5c8667725d72b9e83c37c826d1b."
