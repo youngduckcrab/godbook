@@ -11,17 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: afp-transcendental-numbers
-    loc: "Liouville_Numbers.thy:96–209, liouville_irrational_algebraic, :211–241, transcendental"
+    loc: "Liouville_Numbers.thy:96–208, liouville_irrational_algebraic, :211–240, transcendental"
     checked: original
     note: "출처는 무리수인 대수적 수 x 에 대하여 양수 c 와 자연수 n 이 있어 모든 정수 p 와 양의 정수 q 에서 거리가 c/qⁿ 보다 크다는 것을 증명한다. 증명은 근을 갖는 다항식의 차수를 n 으로 두고, 도함수의 절댓값의 상한 M 과 다른 근까지의 거리로 상수를 정한 뒤 평균값 정리를 쓴다. 이 항목은 거듭제곱의 차 yᵏ − xᵏ 의 어림으로 M 을 식으로 정하고, 다항식을 기약으로 잡아 유리수 근을 없앴다. 유리수인 경우(차수 1)도 함께 진술했다."
   - ref: metamath-set-mm
-    loc: "set.mm:384651–384662, aalioulem1, :384876–384890, aaliou, :384929–384940, aaliou2"
+    loc: "set.mm:384652–384660, aalioulem1, :384877–384884, aaliou, :384932–384936, aaliou2"
     checked: original
-    note: "aaliou 는 정수 계수 다항식의 근 A 에 대하여 양수 x 가 있어 모든 정수 p 와 자연수 q 에서 A = p/q 이거나 x/q^N < |A − p/q| 라는 꼴이고(N 은 다항식의 차수), 설명 글은 이 꼴이 유리수에도 적용된다고 적는다. (2)와 같은 꼴이다. 등호가 있는지만 다르고, 상수를 줄이면 서로 옮겨진다. aalioulem1 은 다항식의 값에 분모의 거듭제곱을 곱하면 정수라는 보조정리로 (1)의 증명의 첫 단계와 같다."
+    note: "aaliou 는 정수 계수 다항식의 근 A 에 대하여 양수 x 가 있어 모든 정수 p 와 자연수 q 에서 A = p/q 이거나 x/q^N < |A − p/q| 라는 꼴이고(N 은 다항식의 차수), 설명 글은 이 꼴이 유리수에도 적용된다고 적는다. (2)와 같은 꼴이다. 등호가 있는지만 다르고, 상수를 줄이면 서로 옮겨진다. aalioulem1 은 다항식의 값에 분모의 거듭제곱을 곱하면 정수라는 보조정리로 (1)의 증명의 첫 단계와 같다. aaliou2 는 실수인 대수적 수마다 자연수 k 와 양수 x 가 있다는 꼴이고 k 가 차수라고 적지 않는다."
   - ref: mathlib4-transcendental-numbers
     loc: "NumberTheory_Transcendental_Liouville_Basic.lean:78–124, exists_one_le_pow_mul_dist, :126–176, exists_pos_real_of_irrational_root"
     checked: original
-    note: "출처는 정수 계수 다항식의 근인 무리수에 대하여 같은 어림을 보인다. 분모를 자연수 b 에 대한 b + 1 로 쓴다. 파일의 설명 글(:13–17)이 밝힌 생각, 곧 정수 계수 다항식에 유리수를 대입하고 분모를 없애면 정수가 된다는 것이 (1)의 증명의 생각이다."
+    note: "출처는 정수 계수 다항식의 근인 무리수에 대하여 같은 어림을 보인다. 분모를 자연수 b 에 대한 b + 1 로 쓴다. 파일의 설명 글(:22–26)이 밝힌 생각, 곧 정수 계수 다항식에 유리수를 대입하고 분모를 없애면 정수가 된다는 것이 (1)의 증명의 생각이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

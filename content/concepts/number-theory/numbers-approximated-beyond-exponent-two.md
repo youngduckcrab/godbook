@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, in
 proof: full
 sources:
   - ref: mathlib4-transcendental-numbers
-    loc: "NumberTheory_Transcendental_Liouville_Measure.lean:14–29 (파일의 설명 글), :37–74, setOfPred_liouvilleWith_subset_aux, :79–112, volume_iUnion_setOfPred_liouvilleWith, :117–127, ae_not_liouvilleWith, ae_not_liouville, volume_setOfPred_liouville; NumberTheory_Transcendental_Liouville_LiouvilleWith.lean:16–27"
+    loc: "NumberTheory_Transcendental_Liouville_Measure.lean:14–29 (파일의 설명 글), :37–74, setOfPred_liouvilleWith_subset_aux, :79–112, volume_iUnion_setOfPred_liouvilleWith, :117–127, ae_not_liouvilleWith, ae_not_liouville, volume_setOfPred_liouville, :132–135, disjoint_residual_ae; NumberTheory_Transcendental_Liouville_LiouvilleWith.lean:16–27"
     checked: original
-    note: "(2)의 두 문장은 출처의 두 정리와 같은 내용이다. 출처는 르베그 측도가 0 이라고 말하고, 이 항목은 영 덮개열로 정한 영집합으로 말한다. 지수를 2 + 1/n 꼴로 낮추어 가산 개의 집합으로 나누는 것과, 분모 q 의 분수를 중심으로 하는 구간의 길이를 q 에 대해 더하는 것은 출처와 같다. 출처는 정수만큼 옮겨 0 과 1 사이의 수로 줄인 다음 정수 전체에 대해 합치고, 이 항목은 분모가 q 인 분수의 범위를 q 와 함께 넓혀 실수 전체를 한 번에 덮는다. 설명 글(LiouvilleWith)은 지수가 1 보다 크고 2 이하이면 조건이 무리수라는 것과 같다고 적는다."
+    note: "(2)의 두 문장은 출처의 두 정리와 같은 내용이다. 출처는 르베그 측도가 0 이라고 말하고, 이 항목은 영 덮개열로 정한 영집합으로 말한다. 지수를 2 + 1/n 꼴로 낮추어 가산 개의 집합으로 나누는 것과, 분모 q 의 분수를 중심으로 하는 구간의 길이를 q 에 대해 더하는 것은 출처와 같다. 출처는 정수만큼 옮겨 0 과 1 사이의 수로 줄인 다음 정수 전체에 대해 합치고, 이 항목은 분모가 q 인 분수의 범위를 q 와 함께 넓혀 실수 전체를 한 번에 덮는다. 설명 글(LiouvilleWith)은 지수가 1 보다 크고 2 이하이면 조건이 무리수라는 것과 같다고 적는다. 예시 '크기와 길이' 처럼 측도로는 작은 집합이 다른 뜻에서는 크다는 것을, 출처는 측도와 위상(residual)을 견주어 disjoint_residual_ae 와 설명 글에 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

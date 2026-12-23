@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "(4)의 진술과 증명의 얼개를 출처에서 가져왔다. 출처는 e^α = e^β 이면 α − β = 2kπi 이고 k ≠ 0 이면 π 가 대수적 수가 된다고 적는다."
   - ref: judson-abstract-algebra
-    loc: "21.5절 Exercises, 연습문제 26 (p.277); 21.3절 Geometric Constructions, Squaring the circle (p.274); 21.1절 Extension Fields (p.262)"
+    loc: "21.5절 Exercises, 연습문제 26, 27 (p.277); 21.3절 Geometric Constructions, Squaring the circle (p.274); 21.1절 Extension Fields, Example 21.7 (p.262)"
     checked: original
-    note: "연습문제 26 은 α, β 가 초월수일 때 αβ 와 α + β 가운데 하나가 초월수임을 보이라는 것이다. (3)은 π 만 초월수라는 것으로 충분하다. p.274 는 π 가 초월수여서 √π 도 초월수라는 것을 쓴다. p.262 는 초월수인지를 묻는 수의 예로 π + e 를 든다."
+    note: "연습문제 26 은 α, β 가 초월수일 때 αβ 와 α + β 가운데 하나가 초월수임을 보이라는 것이다. (3)은 π 만 초월수라는 것으로 충분하다. 연습문제 27 은 α 가 F 위에서 초월적이면 F(α) 의 원소 가운데 F 에 없는 것은 모두 F 위에서 초월적임을 보이라는 것으로, (1)과 (2)를 담는 꼴이다. p.274 는 π 가 초월수여서 √π 도 초월수라는 것을 쓴다. p.262 는 π + e 가 초월수인지 대수적 수인지 알려져 있지 않다고 적는다."
   - ref: milla-transcendence-of-pi
-    loc: "5절, Theorem 5.1 의 증명 (p.14)"
+    loc: "5장 The Squaring of the Circle, Theorem 5.1 의 증명 (p.14); 3장, Lemma 3.5 (p.11)"
     checked: original
-    note: "출처는 √π 가 대수적 수이면 π = √π·√π 도 대수적 수가 된다는 것을 원적 문제의 증명에서 쓴다. (1)의 제곱근에 관한 부분과 같은 논법이다."
+    note: "출처는 √π 가 대수적 수이면 π = √π·√π 도 대수적 수가 된다는 것을 원적 문제의 증명에서 쓴다. (1)의 제곱근에 관한 부분과 같은 논법이다. Lemma 3.5 는 대수적 수의 제곱근이 대수적 수라는 것을 담고 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

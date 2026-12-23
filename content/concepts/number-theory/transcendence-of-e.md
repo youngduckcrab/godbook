@@ -11,21 +11,29 @@ requires: [algebraic-number, hermite-sum, exponential-estimate-for-hermite-sums,
 proof: full
 sources:
   - ref: klazar-transcendence-of-e
-    loc: "1절 Hilbert's proof and how to make it countable (p.1–2)"
+    loc: "1절 Hilbert's proof and how to make it countable (p.1–2); 2절 Specializing the proof of Beukers, Bézivin and Robba in [2] (p.4–)"
     checked: original
-    note: "출처가 정리하는 힐베르트의 증명은 p_r(x) = x^r((x − 1)⋯(x − n))^{r+1} 에 e^{−x} 를 곱한 이상적분을 쓰고, r + 1 이 a_0·n! 과 서로소인 r 을 잡는다. r = p − 1 로 두면 이 항목의 다항식과 같다. 이 항목은 적분 대신 에르미트 합을 쓰고, r + 1 을 소수로 잡는다. 출처는 'The transcendence of the number e was first proven by Hermite' 라고 적는다."
+    note: "출처가 정리하는 힐베르트의 증명은 p_r(x) = x^r((x − 1)⋯(x − n))^{r+1} 에 e^{−x} 를 곱한 이상적분을 쓰고, r + 1 이 a_0·n! 과 서로소인 r 을 잡는다. r = p − 1 로 두면 이 항목의 다항식과 같다. 이 항목은 적분 대신 에르미트 합을 쓰고, r + 1 을 소수로 잡는다. 출처는 'The transcendence of the number e was first proven by Hermite' 라고 적는다. 2절과 3절에는 형식적 멱급수로 하는 다른 증명이 하나씩 있다."
   - ref: bernard-bertot-rideau-strub-transcendence
     loc: "2.2.3소절 Main lemma, Lemma 4 (p.3–4), 2.3소절 Case of e (p.4)"
     checked: original
     note: "출처는 e 와 π 에 함께 쓰는 보조정리에 점 1, …, n 과 T = (X − 1)⋯(X − n), c = 1 을 넣어 e 의 초월성을 얻는다. 상수항이 0 이 아니라고 해도 된다는 줄임도 출처에 있다. 이 항목의 다항식은 출처의 X^{p−1}T^p 이다."
   - ref: afp-transcendental-numbers
-    loc: "e_transcendental_complex, e_transcendental_real (E_Transcendental.thy:302–484)"
+    loc: "e_transcendental_complex, e_transcendental_real (E_Transcendental.thy:302–483); exp_1_complex_transcendental (Hermite_Lindemann.thy:2373–2374)"
     checked: original
-    note: "형식 증명은 같은 다항식과 같은 결합 Σc_k·I(k) 를 쓰고, 소수 p 를 n, |c_0| 와 계승의 문턱보다 크게 잡는다. 복소수로서의 e 와 실수로서의 e 를 따로 진술한다. 이 항목은 실수 e 의 초월성을 ι(e) 의 초월성으로 정의한 것을 따른다."
+    note: "형식 증명은 같은 다항식과 같은 결합 Σc_k·I(k) 를 쓰고, 소수 p 를 n, |c_0| 와 계승의 문턱보다 크게 잡는다. 복소수로서의 e 와 실수로서의 e 를 따로 진술한다. 이 항목은 실수 e 의 초월성을 ι(e) 의 초월성으로 정의한 것을 따른다. exp_1_complex_transcendental 은 같은 사실을 린데만–바이어슈트라스 정리의 따름으로 다시 얻는다."
   - ref: metamath-set-mm
     loc: "etransc (set.mm:818008–818012)"
     checked: original
     note: "e 가 대수적 수가 아닌 복소수라는 진술이다."
+  - ref: mathlib4-transcendental-numbers
+    loc: "Complex.transcendental_e (NumberTheory_Transcendental_Lindemann_Basic.lean:238–239)"
+    checked: original
+    note: "형식 증명은 0 이 아닌 대수적 수 a 에서 exp a 가 초월수라는 정리에 a = 1 을 넣는다. 이 항목의 증명과 길이 다르다."
+  - ref: judson-abstract-algebra
+    loc: "21.1절 Extension Fields, Example 21.7 (p.262)"
+    checked: original
+    note: "출처는 π 와 e 가 ℚ 위에서 초월적이라는 것을 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -21,6 +21,10 @@ sources:
     loc: "hasDerivAt_cexp_mul_sumIDeriv, P (NumberTheory_Transcendental_Lindemann_AnalyticalPart.lean:31–40, 51–63)"
     checked: original
     note: "형식 증명은 도함수를 모두 더한 다항식을 sumIDeriv 라는 이름으로 쓴다. 이 항목의 (1)의 h 와 같은 다항식이다."
+  - ref: afp-transcendental-numbers
+    loc: "I 의 정의 (E_Transcendental.thy:157–159)"
+    checked: original
+    note: "형식 증명은 도함수를 차수까지 더한 합의 0 에서의 값과 u 에서의 값으로 I u 를 정한다. 두 합은 (1)의 H(f; 0) 과 H(f; u) 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

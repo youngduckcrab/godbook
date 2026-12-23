@@ -14,13 +14,17 @@ sources:
     checked: original
     note: "출처는 정의를 두 꼴로 적는다. 둘째 꼴은 자연수 n 마다 분모가 2 이상이고 거리가 0 보다 크며 분모의 n 제곱의 역수 이하인 유리수가 있다는 것으로, 이 항목과 달리 등호를 허락한다. n + 1 에 대한 분수를 쓰면 등호 없는 꼴이 나오므로 같은 수를 정한다. (3)의 앞 문장은 출처가 'any Liouville number is transcendental' 이라고 인용하는 사실이고 출처에는 증명이 없다."
   - ref: mathlib4-transcendental-numbers
-    loc: "NumberTheory_Transcendental_Liouville_Basic.lean:31–36, Liouville, :40–76, irrational, :178–, transcendental; NumberTheory_Transcendental_Liouville_LiouvilleWith.lean:299–323, frequently_exists_num, :325–332, liouvilleWith, :335–343, forall_liouvilleWith_iff"
+    loc: "NumberTheory_Transcendental_Liouville_Basic.lean:31–36, Liouville, :40–72, irrational, :178–219, transcendental; NumberTheory_Transcendental_Liouville_LiouvilleWith.lean:299–323, frequently_exists_num, :325–331, liouvilleWith, :335–342, forall_liouvilleWith_iff; NumberTheory_Transcendental_Liouville_LiouvilleNumber.lean:15–26 (파일의 설명 글); NumberTheory_Transcendental_Liouville_Measure.lean:121–122, ae_not_liouville"
     checked: original
-    note: "정의는 출처의 Liouville x 와 같다. 출처는 n 에 0 도 넣고 분모를 1 보다 큰 정수로 둔다. (1)은 frequently_exists_num, (2)는 forall_liouvilleWith_iff 이다. 출처는 (2)에서 모든 실수 지수를 쓴다. (1)의 증명에서 출처는 분모가 N 보다 작은 분수마다 지수를 충분히 크게 잡지만, 이 항목은 N 의 계승을 공통분모로 써서 거리의 하한 하나를 식으로 정한다. 출처의 첫 증명은 무리수임을 먼저 보이고, 이 항목은 무리수임을 (3)에서 얻는다."
+    note: "정의는 출처의 Liouville x 와 같다. 출처는 n 에 0 도 넣고 분모를 1 보다 큰 정수로 둔다. (1)은 frequently_exists_num, (2)는 forall_liouvilleWith_iff 이다. 출처는 (2)에서 모든 실수 지수를 쓴다. (1)의 증명에서 출처는 N 보다 작은 분모마다 모든 분자에 한꺼번에 맞도록 지수를 충분히 크게 잡지만, 이 항목은 N 의 계승을 공통분모로 써서 거리의 하한 하나를 식으로 정한다. 출처의 첫 증명은 무리수임을 먼저 보이고, 이 항목은 무리수임을 (3)에서 얻는다. 예시 '2 의 거듭제곱의 역수로 만든 수' 는 LiouvilleNumber 의 설명 글이 m = 2 로 적는 수에서 i = 0 의 항을 뺀 것이다. ae_not_liouville 은 거의 모든 실수가 리우빌 수가 아니라는 것으로, 확인 질문 '초월수이면 리우빌 수인가?' 의 답과 이어진다."
   - ref: afp-transcendental-numbers
-    loc: "Liouville_Numbers.thy:37–53, liouville, :55–94, irrational, :211–241, transcendental"
+    loc: "Liouville_Numbers.thy:37–53, liouville, :55–93, irrational, :211–240, transcendental"
     checked: original
-    note: "출처는 분수의 열 p_n/q_n 이 주어진 꼴로 정의한다. 이 항목은 n 마다 분수가 있다고만 말하므로 분수의 열을 고르지 않는다."
+    note: "출처는 분수의 열 p_n/q_n 이 주어진 꼴로 정의한다. 이 항목은 n 마다 분수가 있다고만 말하므로 분수의 열을 고르지 않는다. 출처도 무리수임을 먼저 보이고 초월수임을 보인다."
+  - ref: metamath-set-mm
+    loc: "set.mm:385233–385235, aaliou3"
+    checked: original
+    note: "예시 '2 의 거듭제곱의 역수로 만든 수' 와 같은 합이다. 출처는 2^{-k!} 을 자연수 k 에 걸쳐 더한 수가 대수적 수가 아님을 증명한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

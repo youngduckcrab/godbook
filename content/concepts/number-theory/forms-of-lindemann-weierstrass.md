@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "Theorem 3.2 는 (1)에서, Theorem 3.1 은 (2)에서 수들이 서로 다르면 일차독립이라는 방향이다. Corollary 3.2 의 증명은 0 을 지수로 하는 항을 더하는 (3)의 증명을 항이 하나인 경우에 한 것이다."
   - ref: mathlib4-transcendental-numbers
-    loc: "theorem Complex.linearIndependent_exp (NumberTheory_Transcendental_Lindemann_Basic.lean:86)"
+    loc: "theorem Complex.linearIndependent_exp (NumberTheory_Transcendental_Lindemann_Basic.lean:86–214), Complex.transcendental_exp (228–236)"
     checked: original
-    note: "서로 다른 대수적 수에서의 값이 대수적 수의 체 위에서 일차독립이라는 진술로, 이 항목의 (1)의 한 방향이다."
+    note: "서로 다른 대수적 수에서의 값이 대수적 수의 체 위에서 일차독립이라는 진술로, 이 항목의 (1)의 한 방향이다. transcendental_exp 는 (3)에서 n = 1 이고 a_1 = 1 인 경우이다."
   - ref: afp-transcendental-numbers
-    loc: "corollary sum_of_exp_transcendentalI (Hermite_Lindemann.thy:2334)"
+    loc: "corollary sum_of_exp_transcendentalI (Hermite_Lindemann.thy:2329–2350)"
     checked: original
     note: "(3)에 해당한다. 출처는 계수가 0 인 항을 허락하고 계수 가운데 하나가 0 이 아니라고 가정한다. 0 을 지수로 하는 항을 더하는 증명도 같다."
 status: reviewed

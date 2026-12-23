@@ -14,6 +14,10 @@ sources:
     loc: "3절 Lindemann-Weierstrass Theorem, Theorem 3.1 의 증명 (p.13–14)"
     checked: original
     note: "출처의 f_{p,j}, U_j(β_j), S_j(p) 가 이 항목의 f_x 를 (p − 1)! 로 나눈 것, D_x, J_x 를 (p − 1)! 로 나눈 것의 부호를 바꾼 것에 해당한다. 출처는 계수가 정수인 경우를 다루고, 충분히 큰 소수에서 S(p) = ∏S_j(p) 가 0 이 아닌 정수라고 결론짓는다. 이 항목은 계수가 갈루아 군과 함께 움직이는 경우로 넓히고, 곱의 법 p 의 나머지로 소수의 조건을 밝혀 적는다."
+  - ref: afp-transcendental-numbers
+    loc: "Hermite_Lindemann_aux1 의 증명에서 J 를 다루는 단계 (Hermite_Lindemann.thy:298–)"
+    checked: original
+    note: "형식 증명은 근 α 마다 α 에서만 지수가 p − 1 이고 다른 근에서는 p 인 다항식으로 J α 를 만들고, J α 가 (p − 1)! 의 대수적 정수배이지만 p 의 대수적 정수배는 아님을 보인다. (1)과 같은 단계이고, 계수는 정수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

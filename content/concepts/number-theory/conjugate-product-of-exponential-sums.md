@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 두 번에 나눈다. Theorem 3.2 의 증명에서 계수만 갈루아 군으로 옮긴 합들을 곱해 계수가 유리수인 경우로 줄이고, Theorem 3.1 의 증명에서 지수만 옮긴 합들을 곱한다. 이 항목은 계수와 지수를 한꺼번에 옮긴 합들을 곱한다. 계수가 모두 0 이 되지는 않는다는 것을 사전식 순서로 가장 큰 지수에서 보이는 것은 출처와 같다. 지수를 옮기는 단계에서 출처는 σ(W) = W 와, 옮긴 지수의 계수도 0 이 아니라는 것을 적는다. 이 항목은 옮긴 지수의 계수가 계수를 옮긴 것과 같다는 것까지 번호의 전단사로 보인다."
   - ref: afp-transcendental-numbers
-    loc: "Hermite_Lindemann_aux2 (Hermite_Lindemann.thy:1066), Hermite_Lindemann_aux4 (Hermite_Lindemann.thy:1692)"
+    loc: "Hermite_Lindemann_aux2 (Hermite_Lindemann.thy:1060–1620), Hermite_Lindemann_aux3 (1623–1684), Hermite_Lindemann_aux4 (1686–2101)"
     checked: original
-    note: "형식 증명도 지수를 켤레 전체로 넓히는 단계와 계수를 정수로 줄이는 단계를 나누고, 앞의 단계에서는 갈루아 군 대신 근의 치환 전체에 걸쳐 곱한다."
+    note: "형식 증명도 지수를 켤레 전체로 넓히는 단계(aux2), 계수를 유리수에서 정수로 줄이는 단계(aux3), 대수적 수에서 유리수로 줄이는 단계(aux4)를 나누고, aux2 에서는 갈루아 군 대신 근의 치환 전체에 걸쳐 곱한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
@@ -64,7 +64,7 @@ Let $F = \iota(\mathbb{Q})$, let $E$ be a field obtained inside $\mathbb{C}$ by 
 
 ## 직관
 
-$\sum a_i \exp(\alpha_i) = 0$이라는 관계 하나만으로는 $a_i$와 $\alpha_i$의 켤레에 대해 아무것도 알 수 없습니다. 이 등식에 자기동형 $\sigma$를 씌울 수 없기 때문입니다. $\sigma$는 $E$에서만 정의되어 있고 $\exp(\alpha_i)$는 $E$의 원소라는 보장이 없습니다. 있다고 해도 $\sigma$는 극한을 지키지 않습니다.
+$\sum a_i \exp(\alpha_i) = 0$이라는 관계 하나만으로는 $a_i$와 $\alpha_i$의 켤레에 대해 아무것도 알 수 없습니다. 이 등식에 자기동형 $\sigma$를 씌울 수 없기 때문입니다. $\sigma$는 $E$에서만 정의되어 있고 $\exp(\alpha_i)$는 $E$의 원소라는 보장이 없습니다. 있다고 해도 $\sigma$가 극한을 지킨다는 보장이 없습니다.
 
 그래도 $\sigma$를 계수와 지수에 따로 씌운 새 합 $\sum \sigma(a_i) \exp(\sigma(\alpha_i))$는 언제나 만들 수 있습니다. 이 합이 $0$인지는 모릅니다. 하지만 그런 합을 모든 $\sigma$에 걸쳐 곱하면, 인수 하나($\sigma = i_E$)가 처음의 합이므로 처음의 합이 $0$일 때 곱도 $0$입니다. 그리고 곱을 풀어 쓴 식은 대칭을 갖습니다. $G$의 원소로 계수와 지수를 옮기면 항들이 서로 자리만 바꿉니다.
 

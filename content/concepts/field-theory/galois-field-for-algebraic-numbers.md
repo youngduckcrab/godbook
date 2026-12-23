@@ -17,7 +17,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "23.1절 Field Automorphisms, Theorem 23.7 (p.295); 23.2절 The Fundamental Theorem, Proposition 23.17 (p.298)"
     checked: original
-    note: "(2)의 위수와 고정체는 출처의 두 정리를 ℂ 의 부분체에 쓴 것이다."
+    note: "(2)의 위수와 고정체는 출처의 두 정리를 ℂ 의 부분체에 쓴 것이다. 출처는 앞의 것에서 다항식에 겹친 근이 없다고, 뒤의 것에서 다항식이 separable 이라고 가정한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,9 @@ requires: [definition-of-pi, complex-field, modulus-of-complex-number, square-ro
 proof: full
 sources:
   - ref: milla-transcendence-of-pi
-    loc: "5절, Theorem 5.1 (p.14); 4절 Constructible Points are Algebraic, Definition 4.1, Theorem 4.2 (p.12); Introduction and Historical Overview (p.2)"
+    loc: "5장 The Squaring of the Circle, Theorem 5.1 (p.14); 4장 Constructible Points are Algebraic, Definition 4.1, Theorem 4.2 (p.12), Lemma 4.3–4.7 (p.13–14); Introduction and Historical Overview (p.2)"
     checked: original
-    note: "출처의 Theorem 5.1 은 좌표가 대수적 수인 점들에서 시작해 자와 컴퍼스를 유한 번 써서 길이 √π 인 선분을 작도할 수 없다는 것이고, 단위원만 다룬다. 이 항목은 0 과 1 에서 시작하고, 작도할 수 있는 두 점이 정하는 모든 반지름에 대하여 적는다. 출처는 작도한 점의 좌표가 대수적 수라는 것(Theorem 4.2)을 교점의 방정식으로 직접 보인다. 역사에 적은 아낙사고라스와 린데만, 방첼의 일은 p.2 에 있다."
+    note: "출처의 Theorem 5.1 은 좌표가 대수적 수인 점들에서 시작해 자와 컴퍼스를 유한 번 써서 길이 √π 인 선분을 작도할 수 없다는 것이고, 단위원만 다룬다. 이 항목은 0 과 1 에서 시작하고, 작도할 수 있는 두 점이 정하는 모든 반지름에 대하여 적는다. 출처는 작도한 점의 좌표가 대수적 수라는 것(Theorem 4.2)을 교점의 방정식으로 직접 보인다(Lemma 4.3–4.7). 역사에 적은 아낙사고라스와 린데만, 방첼의 일은 p.2 에 있다."
   - ref: leinster-galois-theory
     loc: "5.3절 Ruler and compass constructions, 세 문제의 목록 (p.76)과 Proposition 5.3.13 (p.82)"
     checked: original

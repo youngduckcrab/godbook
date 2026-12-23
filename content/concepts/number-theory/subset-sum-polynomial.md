@@ -11,7 +11,7 @@ requires: [subset, set-operations, function, injective-surjective-bijective, ima
 proof: full
 sources:
   - ref: milla-transcendence-of-pi
-    loc: "2절 The Transcendence of π, Theorem 2.3 의 증명 (p.10); Theorem 2.2 의 증명, Step 2 (p.5)"
+    loc: "2장 The Transcendence of π, Theorem 2.3 의 증명 (p.10); Theorem 2.2 의 증명, Step 2 (p.5)"
     checked: original
     note: "출처는 정수 계수 다항식의 근 x_1, …, x_m 에서 공집합이 아닌 합 s_1, …, s_n(2^m = 1 + n)을 모두 근으로 갖는 다항식을 만들고, 그 계수가 x_i 의 대칭식이라는 것('since the s_j contain all possible sums of the x_i')에서 정수 계수임을 얻는다. 0 인 합을 떼는 일은 Theorem 2.2 의 증명 Step 2 에서 0 인 근을 a 에 더하는 것으로 한다. 이 항목은 공집합까지 넣어 부분집합을 번호로 쓰고, 계수를 유리수로 둔다."
   - ref: afp-transcendental-numbers

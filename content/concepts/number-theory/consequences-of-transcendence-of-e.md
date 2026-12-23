@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처의 따름정리는 0 이 아닌 대수적 수 α 에서 e^α 이 초월수라는 것이다. 이 항목의 (1)은 α 가 유리수인 경우이고, e 의 초월성만으로 얻는다."
   - ref: afp-transcendental-numbers
-    loc: "transcendental_sinh, transcendental_cosh (Hermite_Lindemann.thy:2391–2411)"
+    loc: "transcendental_sinh, transcendental_cosh (Hermite_Lindemann.thy:2391–2411); transcendental_tanh (2495–); transcendental_complex_logarithm, transcendental_Ln (2356–2370)"
     checked: original
-    note: "형식 증명은 0 이 아닌 대수적 수 z 에서 sinh z 와 cosh z 가 초월수임을 지수함수의 합에 관한 정리로 보인다. 이 항목의 (3)은 z 가 유리수인 경우이고, 이차방정식 하나로 (1)에서 얻는다."
+    note: "형식 증명은 0 이 아닌 대수적 수 z 에서 sinh z 와 cosh z 가 초월수임을 지수함수의 합에 관한 정리로 보인다. 이 항목의 (3)은 z 가 유리수인 경우이고, 이차방정식 하나로 (1)에서 얻는다. 첫 확인 질문의 sinh r/cosh r 는 transcendental_tanh 에서 z 가 유리수인 경우이다. transcendental_Ln 은 0 도 1 도 아닌 대수적 수의 로그가 초월수라는 것으로, (5)보다 강한 결론이다."
+  - ref: mathlib4-transcendental-numbers
+    loc: "Complex.transcendental_exp, Complex.transcendental_log (NumberTheory_Transcendental_Lindemann_Basic.lean:228–236, 241–246)"
+    checked: original
+    note: "앞의 것은 0 이 아닌 대수적 수 a 에서 exp a 가 초월수라는 것이고 (1)은 a 가 유리수인 경우이다. 뒤의 것은 대수적 수 u 의 로그가 0 이 아니면 초월수라는 것으로, (5)보다 강한 결론이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

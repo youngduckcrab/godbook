@@ -13,7 +13,7 @@ sources:
   - ref: bernard-bertot-rideau-strub-transcendence
     loc: "2.2.2소절 Main construction (p.3), 2.2.3소절 Main lemma, Lemma 4 와 증명 (p.3–4)"
     checked: original
-    note: "출처의 Lemma 4 는 0 이 아닌 복소수 α_i 들과 정수 γ_i, 0 이 아닌 정수 k 에 대하여 k + Σγ_i e^{α_i} 가 0 이 아니라는 것을, 다항식 T 와 G_p 에 관한 조건 아래 X^{p−1}T^p 으로 보인다. α 를 자연수 a 하나로, T 를 X − a 로 두면 이 항목의 (1)의 증명과 같은 다항식이다. 출처는 적분으로, 이 항목은 에르미트 합의 어림으로 크기를 잰다."
+    note: "출처의 Lemma 4 는 0 이 아닌 복소수 α_i 들과 정수 γ_i, 0 이 아닌 정수 k 에 대하여 k + Σγ_i e^{α_i} = 0 이면 큰 소수 p 에서 c^{np}Σγ_iG_p(α_i) 가 정수가 아니라는 것을 X^{p−1}T^p 으로 보인다. 그 수가 정수임을 따로 확인하면 모순이 된다. α 를 자연수 a 하나로, T 를 X − a 로 두면 이 항목의 (1)의 증명과 같은 다항식이다. 출처는 적분으로, 이 항목은 에르미트 합의 어림으로 크기를 잰다."
   - ref: popescu-lindemann-weierstrass
     loc: "3절 Lindemann-Weierstrass Theorem, Corollary 3.1 (p.14)"
     checked: original

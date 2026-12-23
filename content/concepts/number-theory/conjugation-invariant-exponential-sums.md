@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 정수 계수의 관계 (3.4)를 가정하고, 적분 I_{p,j} 로 S_j(p) 를 나타내어 큰 소수 p 에서 S(p) 가 0 으로 간다는 것과 0 이 아닌 정수라는 것을 맞세운다. 이 항목은 적분 대신 에르미트 합과 지수함수의 어림을 쓰고, 계수를 갈루아 군과 함께 움직이는 대수적 수로 넓힌다."
   - ref: afp-transcendental-numbers
-    loc: "Hermite_Lindemann_aux1 (Hermite_Lindemann.thy:60)"
+    loc: "Hermite_Lindemann_aux1 (Hermite_Lindemann.thy:40–58 (설명), 60–1057)"
     checked: original
     note: "형식 증명은 기약인 정수 계수 다항식마다 근 전체에 같은 정수 계수를 주는 합이 0 이 아님을 보인다. 그 합의 계수는 이 항목의 뜻에서 갈루아 군과 함께 움직인다."
+  - ref: mathlib4-transcendental-numbers
+    loc: "NumberTheory_Transcendental_Lindemann_Basic.lean:47–69 (파일의 설명 글)"
+    checked: original
+    note: "출처의 개요는 정수 계수 다항식의 근 전체에 걸친 exp 의 합을 정수 계수로 더한 관계에서 시작하여, 큰 소수 q 에서 그 관계가 주는 정수가 q 로 나누어떨어지지 않으면서 절댓값이 1 보다 작다는 것으로 모순을 얻는다. 근에 걸친 합이 정수라는 것은 대칭다항식의 기본정리로 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

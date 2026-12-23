@@ -22,6 +22,14 @@ sources:
     loc: "2.2.3소절 Main lemma, 식 (6) 뒤의 문단 (p.3)"
     checked: original
     note: "출처는 KL^{p−1} 꼴의 어림이 p 가 크면 (p − 1)! 보다 작다는 것을 x^n/n! 의 극한이 0 이라는 것에서 얻는다."
+  - ref: mathlib4-transcendental-numbers
+    loc: "NumberTheory_Transcendental_Lindemann_Basic.lean:129–142"
+    checked: original
+    note: "형식 증명은 x^n/(n − 1)! 이 0 으로 간다는 것과 소수가 무한히 많다는 것에서, 주어진 수보다 크면서 어림이 1 보다 작아지는 소수 q 를 얻는다. (3)과 같은 쓰임이다."
+  - ref: klazar-transcendence-of-e
+    loc: "1절 Hilbert's proof and how to make it countable (p.2)"
+    checked: original
+    note: "출처는 상수 c ≥ 1 에서 c^r/r! 이 0 으로 간다는 사실을 증명 없이 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

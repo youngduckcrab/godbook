@@ -11,7 +11,7 @@ requires: [absolute-value, order-properties-of-reals, prime-number, divisibility
 proof: full
 sources:
   - ref: milla-transcendence-of-pi
-    loc: "2절 The Transcendence of π, Theorem 2.2 와 그 증명 (p.5–9)"
+    loc: "2장 The Transcendence of π, Theorem 2.2 와 그 증명 (p.5–9)"
     checked: original
     note: "출처의 Theorem 2.2(Hilbert 1893)는 정수 계수 다항식의 근 s_1, …, s_n 과 1 이상인 정수 a 에 대하여 a + e^{s_1} + … + e^{s_n} 이 0 이 아니라는 것이고, 0 인 근은 증명의 Step 2 에서 a 에 더한다. 이 항목은 근이 모두 0 이 아니라고 두는 대신 k 를 0 이 아닌 정수로 두어 음수도 허락한다. 출처는 적분 ∫F_k(x)e^{−x}dx 와 코시의 적분 정리를 쓰고, 소수 대신 a·α_n·P(0) 의 배수인 k 를 골라 k + 1 로 나눈 나머지를 본다(Lemma 2.1, Step 7). 이 항목은 에르미트 합과 소수 p 를 쓴다."
   - ref: popescu-lindemann-weierstrass

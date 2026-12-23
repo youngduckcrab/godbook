@@ -22,6 +22,10 @@ sources:
     loc: "lindemann_weierstrass_integral, lindemann_weierstrass_integral_bound (E_Transcendental.thy:83–151, 161–197)"
     checked: original
     note: "형식 증명은 0 에서 u 까지의 선분 위에서 |f| ≤ C 이면 차가 |u|·exp(|u|)·C 이하라는 것을 선적분으로 보인다. 이 항목의 (2)는 C 대신 cs_f(|β|) 를, |u|exp(|u|) 대신 exp(|β|) − 1 을 쓴 꼴이다."
+  - ref: popescu-lindemann-weierstrass
+    loc: "2절 π is a transcendental number, 식 (2.5)–(2.7) (p.10–11); 3절 Lindemann-Weierstrass Theorem, 식 (3.12) (p.13)"
+    checked: original
+    note: "출처는 f_p(x)e^{−x} 를 0 에서 β_i 까지 적분하고 부분적분을 되풀이하여 I_p(i) = −e^{−β_i}F_p(β_i) + F_p(0) 을 얻는다(F_p 는 f_p 와 그 도함수를 모두 더한 다항식). e^{β_i} 를 곱하면 (2)의 절댓값 안의 수와 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

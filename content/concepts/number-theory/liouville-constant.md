@@ -11,17 +11,21 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, in
 proof: full
 sources:
   - ref: afp-transcendental-numbers
-    loc: "Liouville_Numbers.thy:243–383, standard_liouville, standard_liouville_is_liouville, transcendental_standard_liouville, transcendental_liouville_constant"
+    loc: "Liouville_Numbers.thy:243–386, standard_liouville, standard_liouville_is_liouville, transcendental_standard_liouville, transcendental_liouville_constant"
     checked: original
     note: "출처는 q ≥ 2 이고 0 ≤ p_k < q 이며 0 이 아닌 p_k 가 끝없이 많을 때 p_k/q^{(k+1)!} 의 합이 리우빌 수임을 증명한다. (2)의 수와 분수의 모양이 같다. 이 항목은 분자를 1 부터 b 까지로 잡아 0 이 끝없이 많은지 따지는 일을 없앴고, 대신 분자가 b 인 것을 허락했다. 두 범위는 어느 쪽도 다른 쪽을 포함하지 않는다. (4)의 L 이 초월수라는 것은 transcendental_liouville_constant 이고, 출처도 밑이 10 인 이 수를 리우빌 상수라 부른다."
   - ref: mathlib4-transcendental-numbers
-    loc: "NumberTheory_Transcendental_Liouville_LiouvilleNumber.lean:10–32 (파일의 설명 글), :42–52, liouvilleNumber, :97–121, remainder_lt', :143–149, remainder_lt, :151–, partialSum_eq_rat, :171–187, liouville_liouvilleNumber, transcendental_liouvilleNumber; NumberTheory_Transcendental_Liouville_Residual.lean:84–86, dense_liouville"
+    loc: "NumberTheory_Transcendental_Liouville_LiouvilleNumber.lean:10–32 (파일의 설명 글), :42–50, liouvilleNumber, :97–124, remainder_lt', :143–147, remainder_lt, :151–165, partialSum_eq_rat, :171–188, liouville_liouvilleNumber, transcendental_liouvilleNumber; NumberTheory_Transcendental_Liouville_Residual.lean:84–86, dense_liouville"
     checked: original
     note: "출처는 1/m^{i!} 을 i = 0 부터 더한다. 0! = 1! 이므로 m 분의 1 이 두 번 더해진 수이고, 이 항목은 k = 1 부터 더한다. 나머지를 첫 항과 등비급수로 누르는 길은 remainder_lt' 와 같다. 출처의 설명 글은 고전적으로 m = 2 인 것이 'Liouville's constant' 라고 불린다고 적는다. 이 항목은 b = 10 인 수를 그 이름으로 부른다. (4)의 둘째 문장은 dense_liouville 과 같은 내용이고, 출처는 리우빌 수 전체의 위상적 성질에서 이것을 얻는다."
   - ref: metamath-set-mm
-    loc: "set.mm:385231–385240, aaliou3"
+    loc: "set.mm:385233–385235, aaliou3"
     checked: original
     note: "출처는 2^{-k!} 을 k = 1 부터 더한 수가 대수적 수가 아님을 증명한다. (3)에서 b = 2 이고 모든 a_k 가 1 인 경우이다."
+  - ref: kumar-thangadurai-waldschmidt-liouville
+    loc: "1절 Introduction, Proposition 5 (p.4), 7절 Proof of Proposition 5 (p.14)"
+    checked: original
+    note: "출처의 Proposition 5 는 리우빌 수로 된 집합 S_{q,u} 가 공집합이 아니면 ℝ 에서 조밀하다는 것을 담고 있다. 유리수를 더해 옮긴 수들로 보이며, (4)의 둘째 문장의 증명과 같은 길이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

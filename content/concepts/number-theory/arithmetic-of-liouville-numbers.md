@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, interval, rational
 proof: full
 sources:
   - ref: mathlib4-transcendental-numbers
-    loc: "NumberTheory_Transcendental_Liouville_LiouvilleWith.lean:127–138, mul_rat_iff, rat_mul_iff, :181–186, add_rat_iff, rat_add_iff, :335–343, forall_liouvilleWith_iff"
+    loc: "NumberTheory_Transcendental_Liouville_LiouvilleWith.lean:127–138, mul_rat_iff, rat_mul_iff, :181–186, add_rat_iff, rat_add_iff, :251–252, rat_sub_iff, :335–342, forall_liouvilleWith_iff"
     checked: original
-    note: "출처는 유리수를 더하고 곱하는 것이 근사 지수를 지킨다는 것을 증명하고, 모든 지수로 근사되는 것이 리우빌 수라는 것을 증명한다. (1)은 이 둘을 합친 것이다."
+    note: "출처는 유리수를 더하고 곱하는 것이 근사 지수를 지킨다는 것을 증명하고, 모든 지수로 근사되는 것이 리우빌 수라는 것을 증명한다. (1)은 이 둘을 합친 것이다. (1)의 r − x 꼴은 rat_sub_iff 이다."
   - ref: kumar-thangadurai-waldschmidt-liouville
-    loc: "1절 Introduction, Corollary 1 과 그 앞 문단 (p.3)"
+    loc: "1절 Introduction, Corollary 1 과 그 앞 문단, 에르되시의 결과를 적은 문단 (p.3); 7절 Proof of Proposition 5 (p.14)"
     checked: original
-    note: "출처의 Corollary 1 은 유리수 계수 유리함수 R 과 리우빌 수 ξ 에 대하여 R(ξ) 가 리우빌 수라고 진술한다. (1)은 R 이 일차 다항식인 경우이다. 인쇄된 진술에는 R 이 상수가 아니라는 조건이 없지만, 바로 앞 문단에는 R 이 상수가 아닐 때라고 적혀 있다. 상수이면 값이 유리수이므로 그 조건이 필요하다. 출처는 이 따름정리를 리우빌 집합에 관한 정리에서 끌어내고, 이 항목은 근사 지수의 계산으로 바로 얻는다."
+    note: "출처의 Corollary 1 은 유리수 계수 유리함수 R 과 리우빌 수 ξ 에 대하여 R(ξ) 가 리우빌 수라고 진술한다. (1)은 R 이 일차 다항식인 경우이다. 인쇄된 진술에는 R 이 상수가 아니라는 조건이 없지만, 바로 앞 문단에는 R 이 상수가 아닐 때라고 적혀 있다. 상수이면 값이 유리수이므로 그 조건이 필요하다. 출처는 이 따름정리를 리우빌 집합에 관한 정리에서 끌어내고, 이 항목은 근사 지수의 계산으로 바로 얻는다. p.14 는 리우빌 집합의 원소 γ 에 대하여 γ + ℚ 가 그 집합에 들어가므로 집합이 조밀하다고 적으며, (2)와 같은 생각이다. p.3 은 리우빌 수가 아닌 무리수 t 도 두 리우빌 수의 합 ξ + η 로 쓸 수 있다는 에르되시의 결과를 증명 없이 적는다. (3)은 합이 유리수인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

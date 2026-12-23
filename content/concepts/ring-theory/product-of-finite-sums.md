@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "식 (2.1)은 e^{α_i} + 1 의 곱을, 식 (3.3)은 지수의 합들의 곱을 번호의 열 k = (k_1, …, k_m) 에 걸친 합으로 증명 없이 적는다. 식 (3.4)는 지수가 같은 항을 모으는 단계이고 (5)의 (iii)에 해당한다."
   - ref: milla-transcendence-of-pi
-    loc: "2절 The Transcendence of π, Theorem 2.3 의 증명, 식 (2.5) (p.10)"
+    loc: "2장 The Transcendence of π, Theorem 2.3 의 증명, 식 (2.5) (p.10)"
     checked: original
     note: "출처는 'When expanding this product, we use the functional equation of the exponential function and obtain' 이라고 하고 1 + e^{x_i} 의 곱을 전개한 식을 적는다. (4)와 (5)의 (i)을 함께 쓴 꼴이다."
+  - ref: bernard-bertot-rideau-strub-transcendence
+    loc: "2.4절 Case of π (p.4)"
+    checked: original
+    note: "출처는 1 + e^{β_i} 의 곱을 전개하면 1 과, β 의 공집합이 아닌 부분열의 합 α′_j 의 지수함수의 값들의 합이 된다고 적는다. (4)와 (5)의 (i)을 함께 쓴 꼴이고, 지수가 0 인 항을 k 로 모은다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

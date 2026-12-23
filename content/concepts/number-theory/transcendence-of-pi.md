@@ -11,7 +11,7 @@ requires: [definition-of-pi, complex-field, integral-domain, finite-products-in-
 proof: full
 sources:
   - ref: milla-transcendence-of-pi
-    loc: "2절 The Transcendence of π, Theorem 2.3 (p.10); Introduction and Historical Overview (p.2)"
+    loc: "2장 The Transcendence of π, Theorem 2.3 (p.10); Introduction and Historical Overview (p.2)"
     checked: original
     note: "진술 (2)와 증명의 얼개를 출처에서 가져왔다. 출처는 iπ 를 근으로 갖는 정수 계수 다항식 Q 의 근 x_i 로 (1 + e^{x_i}) 들의 곱이 0 임을 전개하고 Theorem 2.2 와 맞세운다. 출처의 증명은 x_1 = iπ 로 쓰고, (1)은 같은 논법을 e^z = −1 인 모든 z 에 쓴 것이다. 역사에 적은 1768년, 1882년, 1893년의 일은 p.2 의 연표와 본문에 있다."
   - ref: popescu-lindemann-weierstrass
@@ -23,13 +23,17 @@ sources:
     checked: original
     note: "Coq 형식 증명의 설명이다. 출처도 π 대신 iπ 를 쓰며, 하나가 대수적이라는 것을 보이는 일은 다른 하나에 대해 보이는 일과 같다고 적는다."
   - ref: afp-transcendental-numbers
-    loc: "transcendental_i_pi (Pi_Transcendental.thy:126–635), transcendental_pi (Pi_Transcendental.thy:685–686)"
+    loc: "transcendental_i_pi (Pi_Transcendental.thy:126–635), transcendental_pi (Pi_Transcendental.thy:685–686); pi_transcendental (Hermite_Lindemann.thy:2376–2381)"
     checked: original
-    note: "형식 증명은 iπ 가 대수적이 아니라는 것을 먼저 보이고, algebraic_times_i_iff(682)로 π 에 옮긴다."
+    note: "형식 증명은 iπ 가 대수적이 아니라는 것을 먼저 보이고, algebraic_times_i_iff(682)로 π 에 옮긴다. pi_transcendental 은 같은 사실을 린데만–바이어슈트라스 정리의 따름으로 다시 얻는다."
   - ref: mathlib4-transcendental-numbers
-    loc: "Real.transcendental_pi (Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean:250)"
+    loc: "Real.transcendental_pi (NumberTheory_Transcendental_Lindemann_Basic.lean:250–)"
     checked: original
     note: "형식 증명은 0 이 아닌 대수적 수 a 에서 exp a 가 초월수라는 정리를 먼저 보이고, π·i 에 써서 exp 의 값 −1 이 대수적이라는 것과 어긋나게 한다. 이 항목의 증명과 길이 다르다."
+  - ref: judson-abstract-algebra
+    loc: "21.1절 Extension Fields, Example 21.7 (p.262)"
+    checked: original
+    note: "출처는 π 와 e 가 ℚ 위에서 초월적이라는 것을 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

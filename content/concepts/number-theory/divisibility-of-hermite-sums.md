@@ -19,9 +19,17 @@ sources:
     checked: original
     note: "출처의 Lemma 3 은 T 의 계수가 정수이면 F_p = X^{p−1}T^p 의 p번째부터의 도함수의 합의 계수가 p! 로 나누어떨어진다는 것이고, p.4 는 α_i 에서는 p번째 앞의 도함수가 0 이고 0 에서는 (p − 1)번째 도함수의 값이 (p − 1)!T(0)^p 이라고 적는다. 이 항목의 (1)에서 m = p 와 m = p − 1 인 경우에 해당한다."
   - ref: afp-transcendental-numbers
-    loc: "poly_higher_pderiv_aux1, poly_higher_pderiv_aux2, poly_higher_pderiv_aux3 (E_Transcendental.thy:201–271); fact_alg_dvd_poly_higher_pderiv (Algebraic_Integer_Divisibility.thy:198–214); 단계의 설명 (Hermite_Lindemann.thy:298–304)"
+    loc: "poly_higher_pderiv_aux1, poly_higher_pderiv_aux2, poly_higher_pderiv_aux3 (E_Transcendental.thy:201–271); fact_alg_dvd_poly_higher_pderiv (Algebraic_Integer_Divisibility.thy:198–219); 단계의 설명 (Hermite_Lindemann.thy:298–304)"
     checked: original
     note: "형식 증명은 (X − c)^n p 의 k번째 도함수의 c 에서의 값이 k < n 이면 0, k = n 이면 n!·p(c), k ≥ n 이면 n! 의 배수임을 귀납법으로 보이고, 계수가 대수적 정수일 때의 나누어떨어짐을 따로 둔다."
+  - ref: milla-transcendence-of-pi
+    loc: "2장 The Transcendence of π, Theorem 2.2 의 증명 Step 5 (p.7), Step 6 (p.8)"
+    checked: original
+    note: "출처는 f_k(t + s_j) 를 t 의 거듭제곱으로 펼치고, s_j 가 k + 1 번 겹친 근이므로 t 의 k + 1 제곱부터만 나타난다는 것에서 (k + 1)! 로 나누어떨어짐을 얻는다. 0 에서는 x^k 부터 시작하는 계수로 k! 로 나눈 몫을 k + 1 로 나눈 나머지를 구한다. f(X + β) 의 계수로 계산하는 (1)의 증명과 같은 길이다."
+  - ref: klazar-transcendence-of-e
+    loc: "1절 Hilbert's proof and how to make it countable (p.1–2)"
+    checked: original
+    note: "출처는 p_r(x) 와 p_r(x + j) 를 펼쳐 가장 낮은 차수가 각각 r 과 r + 1 임을 적고, B_r = ±a_0(n!)^{r+1}·r! + m_r·(r + 1)! 을 얻는다. (1)에서 m = r 과 m = r + 1 인 경우를 정수 점에 쓴 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

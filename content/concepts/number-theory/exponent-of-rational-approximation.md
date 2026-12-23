@@ -10,9 +10,9 @@ summary: "실수를 분모 q 인 분수로 근사할 때 오차가 q 의 μ 제�
 requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, archimedean-property, real-power, square-root-exists, rational-and-irrational-numbers, rationals-are-dense, rational-numbers-field, floor-function, even-and-odd, prime-number, dirichlet-approximation-theorem, convergent-error-bounds, best-approximation-of-the-second-kind, convergents-are-best-approximations, irrationality-by-small-integer-combinations]
 sources:
   - ref: mathlib4-transcendental-numbers
-    loc: "NumberTheory_Transcendental_Liouville_LiouvilleWith.lean:14–35 (파일의 설명 글), :43–52, LiouvilleWith, :54–67, liouvilleWith_one, :73–85, exists_pos, :87–108, mono, frequently_lt_rpow_neg, :110–232, mul_rat, mul_rat_iff, add_rat, add_rat_iff, sub_rat_iff, :285, irrational"
+    loc: "NumberTheory_Transcendental_Liouville_LiouvilleWith.lean:14–35 (파일의 설명 글), :43–52, LiouvilleWith, :54–67, liouvilleWith_one, :73–85, exists_pos, :87–108, mono, frequently_lt_rpow_neg, :110–232, mul_rat, mul_rat_iff, add_rat, add_rat_iff, sub_rat_iff, :284–291, irrational"
     checked: original
-    note: "정의는 출처의 LiouvilleWith p x 를 옮긴 것이다. 출처는 지수 p 를 모든 실수로 두고 상수 C 가 양수라고 하지 않으며 분모 0 도 허락한다. 이 항목은 지수와 C 를 양수로, 분모를 자연수로 정했고, C 와 분모를 이렇게 바꾸어도 된다는 것은 출처의 exists_pos 이다. '분모가 무한히 많다' 는 출처의 말을 '모든 N 에 대하여 N 이상인 분모가 있다' 로 적었다. (2)는 mono 와 frequently_lt_rpow_neg, (4)의 분자는 liouvilleWith_one 의 분자와 같고, (6)은 mul_rat_iff 와 add_rat_iff 이다. (5)의 내용은 출처의 설명 글에 있다. 출처는 지수가 1 보다 크고 2 이하이면 조건이 무리수라는 것과 같다고 적고, 무리수이면 지수 2 로 근사된다는 쪽은 연분수에서 나오지만 아직 형식화하지 않았다고 적는다. 직관에서 말한 지수가 2 보다 큰 경우의 정리도 출처의 설명 글에 이름과 함께 적혀 있다."
+    note: "정의는 출처의 LiouvilleWith p x 를 옮긴 것이다. 출처는 지수 p 를 모든 실수로 두고 상수 C 가 양수라고 하지 않으며 분모 0 도 허락한다. 이 항목은 지수와 C 를 양수로, 분모를 자연수로 정했고, C 와 분모를 이렇게 바꾸어도 된다는 것은 출처의 exists_pos 이다. 출처가 분모가 무한히 많다(∃ᶠ n in atTop)고 적은 것을, 이 항목은 모든 N 에 대하여 N 이상인 분모가 있다는 말로 적었다. (2)는 mono 와 frequently_lt_rpow_neg, (4)의 분자는 liouvilleWith_one 의 분자와 같고, (6)은 mul_rat_iff 와 add_rat_iff 이다. (5)의 내용은 출처의 설명 글에 있다. 그 가운데 유리수가 1 보다 큰 지수로 근사되지 않는다는 것은 irrational(지수가 1 보다 크면 무리수이다)의 대우이다. 출처는 지수가 1 보다 크고 2 이하이면 조건이 무리수라는 것과 같다고 적고, 무리수이면 지수 2 로 근사된다는 쪽은 연분수에서 나오지만 아직 형식화하지 않았다고 적는다. 직관에서 말한 지수가 2 보다 큰 경우의 정리도 출처의 설명 글에 이름과 함께 적혀 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

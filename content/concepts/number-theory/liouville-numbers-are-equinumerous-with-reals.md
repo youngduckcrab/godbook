@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, well-ordering-prin
 proof: full
 sources:
   - ref: kumar-thangadurai-waldschmidt-liouville
-    loc: "1절 Introduction, Example (p.2)"
+    loc: "1절 Introduction, Example (p.2), Theorem 2 (p.3); 4절 Proof of Theorem 2 (p.8–10)"
     checked: original
-    note: "출처의 Example 은 실수 t > 1 마다 리우빌 수 하나를 급수로 정하고, t 가 다르면 수도 다르다는 데서 그 전체가 'the power of continuum' 을 갖는다고 적는다. 리우빌 수 전체가 실수 전체와 크기가 같다는 (2)는 여기서도 나온다. 이 항목은 실수 t 대신 자연수의 부분집합으로 수를 만들고, 앞 항목 '리우빌 상수' 의 수를 쓴다."
+    note: "출처의 Example 은 실수 t > 1 마다 리우빌 수 하나를 급수로 정하고, t 가 다르면 수도 다르다는 데서 그 전체가 'the power of continuum' 을 갖는다고 적는다. 리우빌 수 전체가 실수 전체와 크기가 같다는 (2)는 여기서도 나온다. 이 항목은 실수 t 대신 자연수의 부분집합으로 수를 만들고, 앞 항목 '리우빌 상수' 의 수를 쓴다. Theorem 2 는 리우빌 수로 된 집합 S_{q,u} 가 공집합이 아니면 연속체의 크기를 갖는다는 것이고, 그 증명은 −1 과 1 의 열마다 서로 다른 리우빌 수를 급수로 만든다. 자연수의 부분집합마다 수를 만드는 이 항목의 방법과 닮았다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

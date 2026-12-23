@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 서로 다른 대수적 수에서의 지수함수의 값이 대수적 수 전체의 체 위에서 일차독립이라고 진술한다. (2)는 이것을 유한집합의 꼴로 적은 것이고 (1)은 그 대우에 해당한다. 출처는 계수가 유리수인 Theorem 3.1 로 줄여 증명하고, 이 항목은 계수와 지수를 한꺼번에 갈루아 군으로 옮겨 증명한다."
   - ref: afp-transcendental-numbers
-    loc: "theorem Hermite_Lindemann (Hermite_Lindemann.thy:2132)"
+    loc: "lemma Hermite_Lindemann' (Hermite_Lindemann.thy:2109–2126), theorem Hermite_Lindemann (2132–2155)"
     checked: original
-    note: "유한한 번호의 집합 위에서 α 가 단사일 때, 합이 0 이면 모든 계수가 0 이라는 꼴이다. 이 항목의 (2)에 가깝다."
+    note: "Hermite_Lindemann' 은 대수적 수의 유한집합 X 와 그 위의 대수적 수인 계수에 대하여 합이 0 이면 모든 계수가 0 이라는 것으로 (2)와 같은 꼴이다. Hermite_Lindemann 은 이것을 유한한 번호의 집합과 그 위에서 단사인 α 로 옮긴 꼴이다."
   - ref: mathlib4-transcendental-numbers
-    loc: "theorem Complex.linearIndependent_exp (NumberTheory_Transcendental_Lindemann_Basic.lean:86)"
+    loc: "theorem Complex.linearIndependent_exp (NumberTheory_Transcendental_Lindemann_Basic.lean:86–214), 파일의 설명 글 (23–30)"
     checked: original
-    note: "주석은 이 꼴을 'Baker's formulation' 이라 부른다."
+    note: "서로 다른 대수적 수에서의 값이 대수적 수의 체 위에서 일차독립이라는 꼴이다. 설명 글은 이 꼴을 'Baker's formulation' 이라 부른다."
+  - ref: klazar-transcendence-of-e
+    loc: "2절 Specializing the proof of Beukers, Bézivin and Robba in [2] (p.4)"
+    checked: original
+    note: "출처는 린데만–바이어슈트라스 정리를 0 이 아닌 대수적 수 b_j 와 서로 다른 대수적 수 α_j 에서 Σb_je^{α_j} 가 0 이 아니라는 (1)의 꼴로 적고, 일반의 증명은 문헌을 가리킨다. 그 절에서 증명하는 것은 b_j 와 α_j 가 정수인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
