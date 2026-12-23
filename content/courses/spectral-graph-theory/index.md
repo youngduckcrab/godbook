@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, abstract-algebra, group-action
 status: in-progress
 planned_units:
   - 강한 정칙 그래프
-  - 확장 그래프
   - 섀넌 용량
 ---
 
