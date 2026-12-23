@@ -1,0 +1,10 @@
+type: paper
+authors: [Gabriel Katz]
+title: "Curves in cages: an algebro-geometric zoo"
+edition: arXiv:math/0508076v1
+year: 2005
+url: https://arxiv.org/abs/math/0508076
+arxiv: "math/0508076"
+access: open
+license: "arXiv 의 배포 허락 (assumed-1991-2003 이라고 표시되어 있다)"
+note: "직선 d 개와 직선 e 개가 만나는 점들을 지나는 곡선을 다루는 16쪽짜리 글이다. 인쇄 쪽 = PDF 쪽. 2–3절이 파스칼 정리와 삼차곡선의 아홉 점을 다룬다. 열린 라이선스가 아니므로 진술과 증명의 길만 가리킨다."
