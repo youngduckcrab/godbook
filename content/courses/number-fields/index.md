@@ -5,10 +5,9 @@ summary: ℚ 의 유한 확대인 수체에서 매장, 노름과 대각합, 정�
 level: undergrad
 order: 48
 track: 대수
-requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, topology-intro, riemann-integral, series-and-power-series, complex-numbers, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, field-theory-2, ring-theory-2, modules-over-euclidean-domains, quadratic-number-fields, complex-linear-algebra, representation-theory-of-finite-groups, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, convexity-and-linear-programming, coding-theory, simplicial-homology-2, combinatorics-and-graphs, groebner-bases]
+requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, topology-intro, riemann-integral, series-and-power-series, complex-numbers, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, field-theory-2, ring-theory-2, modules-over-euclidean-domains, quadratic-number-fields, complex-linear-algebra, representation-theory-of-finite-groups, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, convexity-and-linear-programming, coding-theory, simplicial-homology-2, combinatorics-and-graphs, groebner-bases, analytic-number-theory-intro]
 status: in-progress
 planned_units:
-  - 정수 기저와 판별식
   - 아이디얼의 유일 인수분해와 류군
   - 소수의 분해
   - 갈루아 확대에서의 분해

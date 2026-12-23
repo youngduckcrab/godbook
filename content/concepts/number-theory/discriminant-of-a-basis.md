@@ -90,7 +90,6 @@ of the $n \times n$ matrix whose $(j, k)$ entry is the rational number $\operato
      \begin{aligned}
      &\iota\bigl(\operatorname{disc}_K(a_1, \dots, a_n)\bigr) \\
      &\quad = (\det S)^2
-
      \end{aligned}
      $$
      In particular $(\det S)^2$ does not depend on the order in which the embeddings are listed.
