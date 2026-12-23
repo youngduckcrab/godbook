@@ -11,13 +11,13 @@ requires: [weighted-network, examples-of-networks, path-space-of-a-network, harm
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.1.4 (p.4–5), Exercise 1.1.2, Exercise 1.1.3 (p.6), 1.1.5 (p.7–8), Exercise 1.1.4 (p.8), Exercise 1.1.9 (p.10–11)"
+    loc: "1.1.4 (p.4–5), Exercise 1.1.2, Exercise 1.1.3 (p.6), 1.1.5 (p.7–8), Exercise 1.1.4 (p.8), Exercise 1.1.9 (p.10–11), Exercise 1.1.10 (p.11); 2.1.7, Exercise 2.1.5, Exercise 2.1.6 (p.72); 2.3.2, Exercise 2.3.2, Exercise 2.3.3 (p.95)"
     checked: original
-    note: "출처 1.1.5(p.7–8)는 저항이 모두 같을 때 답이 x/N 임을 유일성으로 보인다. (2)가 이것이다. Exercise 1.1.3(p.6)은 저항이 서로 다른 한 줄에서 안쪽 점의 전압이 양옆의 전압의 무게를 준 평균임을 보이라는 문제이고, 그 전압의 값이 (1)이다. 같은 문제의 끝은 저항을 어떻게 골라야 Exercise 1.1.2 의 걷기가 되는지 묻는데, (3)의 전도도가 그 답이다. Exercise 1.1.2(p.6)와 1.1.4(p.8)는 오른쪽으로 갈 확률이 p, 왼쪽으로 갈 확률이 q 인 걷기의 조화함수가 A(q/p)^x + B 꼴임을 묻고, Exercise 1.1.9(p.10–11)는 ((q/p)^x − 1)/((q/p)^N − 1) 을 준다. (3)은 이 걷기를 전도도 (p/q)^k 의 회로망으로 보고 (1)에서 얻는다."
+    note: "출처 1.1.5(p.7–8)는 저항이 모두 같을 때 답이 x/N 임을 유일성으로 보인다. (2)가 이것이다. Exercise 1.1.3(p.6)은 저항이 서로 다른 한 줄에서 안쪽 점의 전압이 양옆의 전압의 무게를 준 평균임을 보이라는 문제이고, 그 전압의 값이 (1)이다. 같은 문제의 끝은 저항을 어떻게 골라야 Exercise 1.1.2 의 걷기가 되는지 묻는데, (3)의 전도도가 그 답이다. Exercise 1.1.2(p.6)와 1.1.4(p.8)는 오른쪽으로 갈 확률이 p, 왼쪽으로 갈 확률이 q 인 걷기의 조화함수가 A(q/p)^x + B 꼴임을 묻고, Exercise 1.1.9(p.10–11)는 ((q/p)^x − 1)/((q/p)^N − 1) 을 준다. (3)은 이 걷기를 전도도 (p/q)^k 의 회로망으로 보고 (1)에서 얻는다. Exercise 1.1.10(p.11)은 같은 식에서 p < 1/2 일 때의 파산 확률을 셈하게 한다. Exercise 2.3.2(p.95)는 1.1.5 의 x/N 을 써서 한 줄 위의 공정한 걷기가 출발점으로 되돌아옴을 보이게 하고, Exercise 2.3.3(p.95)은 p > 1/2 일 때 0 에 닿을 확률이 (q/p)^x 임을 묻는다. (4)의 (iv)에서 각각 p = 1/2, p > 1/2 인 경우에 해당한다. Exercise 2.1.5(p.72)는 저항이 1/2^n 인 줄, Exercise 2.1.6(p.72)은 점마다 오른쪽으로 갈 확률 p_n 이 다른 0 이상인 정수 위의 걷기를 다루며 회로망을 찾아 되돌아오는지의 판정을 p_n 으로 적게 한다. (4)의 (iii)이 저항의 합으로 적은 판정이고, 반례 '오른쪽으로 더 자주 가지만 0 에 닿을 확률의 극한이 1 인 반직선'이 그런 걷기의 한 예이다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "12.2절 Gambler's Ruin, 소절 The Gambler's Ruin Problem 과 Infinitely Rich Adversaries (p.487–489)"
+    loc: "12.2절 Gambler's Ruin, 소절 The Gambler's Ruin Problem 과 Infinitely Rich Adversaries (p.487–489), Exercise 1 (p.490)"
     checked: original
-    note: "(3)은 출처 p.487–489 의 식이다. 소절 Infinitely Rich Adversaries(p.489)는 M 을 한없이 키워 q < p 이면 파산 확률이 (q/p)^z 로, q ≥ p 이면 1 로 간다고 한다. (4)의 (iv)가 이것이고, (4)의 (iii)은 M 을 키운 극한이 끝없는 줄 위에서 걸음 수 N 을 키운 극한과 같다는 것을 더한다."
+    note: "(3)은 출처 p.487–489 의 식이다. 소절 Infinitely Rich Adversaries(p.489)는 M 을 한없이 키워 q < p 이면 파산 확률이 (q/p)^z 로, q ≥ p 이면 1 로 간다고 한다. (4)의 (iv)가 이것이고, (4)의 (ii)는 M 을 키운 극한이 반직선 위에서 걸음 수 N 을 키운 극한과 같다는 것을 더한다. Exercise 1(p.490)은 1 에서 출발해 0 에 닿기까지의 시간 T 의 생성함수 h 를 적고 h(1) 이 q ≤ p 이면 q/p, q ≥ p 이면 1 임을 보이라는 문제이고, 걸음 수를 키운 극한 쪽에서 본 (4)의 (iv)의 k = 1 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

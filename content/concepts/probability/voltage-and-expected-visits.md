@@ -11,9 +11,9 @@ requires: [weighted-network, path-space-of-a-network, harmonic-function-on-a-net
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.2.6 (p.27); 1.3.3 Probabilistic interpretation of current (p.37–40); 1.4.2 (p.57); 1.4.2, Exercise 1.4.8 (p.61)"
+    loc: "1.2.6 (p.26–27); 1.3.3 Probabilistic interpretation of current (p.37–40); 1.4.2 (p.57), Exercise 1.4.8 (p.61); 2.3.1 Recurrence is equivalent to an infinite expected number of returns (p.93)"
     checked: original
-    note: "출처 p.37–39 는 a 에서 출발해 b 에 닿을 때까지 걷는 사람이 x 를 방문하는 횟수의 기댓값 u_x 를 놓고, C_x P_xy = C_y P_yx 로 u_x / C_x 가 a, b 밖에서 조화라는 것을 보인 뒤 (v_x − v_y)C_xy = u_x P_xy − u_y P_yx 를 건넌 횟수의 차의 기댓값으로 읽는다. a 에서 나가는 전류의 합이 1 이라는 것은, 걷는 사람이 a 에서 나간 횟수와 들어온 횟수의 차가 늘 1 이라는 것으로 말한다. (3)과 (4)는 이 길을 b 하나 대신 유한집합 D 의 바깥 전체로 적은 것이고, 단위 전류라는 것은 a 에서의 식을 직접 계산해 보였다. 1.2.6(p.27)은 흡수 연쇄의 근본 행렬 (I − Q)⁻¹ 의 성분을 흡수되기 전에 상태에 있는 횟수의 기댓값으로 읽는데, (1)은 이것을 유한집합 D 의 바깥을 한 상태로 모은 연쇄에 쓴 것이다. Exercise 1.4.8(p.61)은 두 점에서 시작한 방문 횟수의 기댓값 N_xy 로 벗어날 확률의 변화를 적게 한다."
+    note: "출처 p.37–39 는 a 에서 출발해 b 에 닿을 때까지 걷는 사람이 x 를 방문하는 횟수의 기댓값 u_x 를 놓고, C_x P_xy = C_y P_yx 로 u_x / C_x 가 a, b 밖에서 조화라는 것을 보인 뒤 (v_x − v_y)C_xy = u_x P_xy − u_y P_yx 를 건넌 횟수의 차의 기댓값으로 읽는다. a 에서 나가는 전류의 합이 1 이라는 것은, 걷는 사람이 a 에서 나간 횟수와 들어온 횟수의 차가 늘 1 이라는 것으로 말한다. (3)과 (4)는 이 길을 b 하나 대신 유한집합 D 의 바깥 전체로 적은 것이고, 단위 전류라는 것은 a 에서의 식을 직접 계산해 보였다. 1.2.6(p.26–27)은 흡수 연쇄의 근본 행렬 (I − Q)⁻¹ 의 성분을 흡수되기 전에 상태에 있는 횟수의 기댓값으로 읽는데, (1)은 이것을 유한집합 D 의 바깥을 한 상태로 모은 연쇄에 쓴 것이다. 1.4.2(p.57)는 b 에 닿거나 a 로 돌아올 때까지의 방문 횟수 u_x 로 u_x/C_x = v_x/C_a 를 얻는다. 여기서 v 는 a 에서 1, b 에서 0 인 전압이고, 이 항목은 a 로 돌아온 뒤에도 계속 세므로 비례상수가 1/C_a 대신 유효저항이다. 2.3.1(p.93)은 출발점으로 돌아올 확률이 u 일 때 출발점에 있는 횟수의 기댓값이 1/(1 − u) 임을 등비급수로 셈하는데, (3)의 끝 식의 G_D(a, a) = 1/esc 와 같은 꼴이다. Exercise 1.4.8(p.61)은 두 점에서 시작한 방문 횟수의 기댓값 N_xy 로 벗어날 확률의 변화를 적게 한다."
   - ref: kozdron-richards-stroock-wilson-algorithm
     loc: "3 A brief account of Markov chains and processes, 식 (8), (9)과 그 증명 (p.5)"
     checked: original

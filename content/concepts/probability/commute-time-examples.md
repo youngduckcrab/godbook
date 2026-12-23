@@ -18,6 +18,10 @@ sources:
     loc: "11.5 Mean First Passage Time for Ergodic Chains, Exercise 9 (p.467), Exercise 14 (p.468)"
     checked: original
     note: "Exercise 9(c)는 원 위의 걸음에서 n = 5, p = .5 일 때 평균 첫 도달 시간이 d(n − d) 임을 확인하게 한다. (2)가 모든 n ≥ 3 에서 이것이다. Exercise 14 는 가역 연쇄이면 두 방향의 평균 첫 도달 시간이 반드시 같은지를 묻고 오즈의 날씨 행렬로 해 보라고 한다. '유효저항이 같은데 도달 시간이 다른 두 방향' 이 별 모양 그래프에서 같은 물음에 답한다."
+  - ref: doyle-snell-random-walks-and-electric-networks
+    loc: "1.1.5, Exercise 1.1.7 (p.8); 2.3.2, Exercise 2.3.4 (p.95)"
+    checked: original
+    note: "한 줄 위의 공정한 걷기가 x 에서 출발해 0 이나 N 에 처음 닿기까지의 평균 걸음 수를 Exercise 1.1.7 은 이차식으로 구하게 하고, Exercise 2.3.4 는 그 값이 x(N − x) 라고 적는다. 둘러선 n 개의 점에서 j 까지 걷는 것은 j 에서 끊어 편 길이 n 인 줄에서 양 끝 가운데 하나에 닿을 때까지 걷는 것과 같으므로, (2)의 k(n − k) 와 같은 값이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

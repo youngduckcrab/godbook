@@ -11,9 +11,13 @@ requires: [weighted-network, function, injective-surjective-bijective, finite-se
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "2.1.1 Random walks on lattices (p.64–65); 2.1.5 The escape probability as a limit of escape probabilities for finite graphs, 첫 문단 (p.68); 1.1.4 An electric network problem: the same problem?, 첫 문단 (p.4); 2.2.5 Trees are easy to analyze (p.77–80)"
+    loc: "2.1.1 Random walks on lattices (p.64–65); 2.1.5 The escape probability as a limit of escape probabilities for finite graphs, 첫 문단 (p.68); 1.1.4 An electric network problem: the same problem?, 첫 문단 (p.4), Exercise 1.1.3 (p.6); 1.3.4 Effective resistance and the escape probability, 정육면체 (p.44), Exercise 1.3.7 (p.46); 2.1.7, Exercise 2.1.5 (p.72); 2.2.5 Trees are easy to analyze (p.77–80); 2.2.6 The full binary tree is too big (p.81)"
     checked: original
-    note: "(3)의 격자는 출처 2.1.1(p.64)이 'we join each vertex by an undirected line segment to each of its 2d nearest neighbors' 로 만드는 d차원 격자이다. 출처의 꼭짓점은 좌표가 모두 정수인 R^d 의 점이고, 이 항목은 같은 자료를 {1, …, d} 에서 정수로 가는 함수로 적는다. 출처 2.1.5(p.68)는 원점까지의 거리를 변을 따라 가는 가장 짧은 경로의 길이로 정하고, 거리가 r 인 점의 모임이 2차원에서는 정사각형, 3차원에서는 팔면체로 보인다고 한다. (3)의 (iii)은 그 거리가 좌표의 절댓값의 합이라는 것을 증명한 것이다. (2)에서 J 가 {0, …, M} 이고 전도도가 모두 같은 경우는 출처 1.1.4(p.4)가 'We connect equal resistors in series' 로 만드는 회로망이다. (4)의 𝖳_{2,2} 는 출처 2.2.5(p.77)의 'full binary tree', 𝖳_{3,2} 는 같은 소절(p.80)의 'the tree homogeneous of degree three' 와 같은 모양이다. 출처는 나무를 회로가 없는 그래프로 말하고 그림으로 보이며, 이 항목은 꼭짓점을 자연수의 유한 열로 적어 하나의 집합으로 정한다."
+    note: "(3)의 격자는 출처 2.1.1(p.64)이 'we join each vertex by an undirected line segment to each of its 2d nearest neighbors' 로 만드는 d차원 격자이다. 출처의 꼭짓점은 좌표가 모두 정수인 R^d 의 점이고, 이 항목은 같은 자료를 {1, …, d} 에서 정수로 가는 함수로 적는다. 출처 2.1.5(p.68)는 원점까지의 거리를 변을 따라 가는 가장 짧은 경로의 길이로 정하고, 거리가 r 인 점의 모임이 2차원에서는 정사각형, 3차원에서는 팔면체로 보인다고 한다. (3)의 (iii)은 그 거리가 좌표의 절댓값의 합이라는 것을 증명한 것이다. (2)에서 J 가 {0, …, M} 이고 전도도가 모두 같은 경우는 출처 1.1.4(p.4)가 'We connect equal resistors in series' 로 만드는 회로망이고, Exercise 1.1.3(p.6)은 같은 줄에서 저항이 서로 다른 경우이다. (4)의 𝖳_{2,2} 는 출처 2.2.5(p.77)의 'full binary tree', 𝖳_{3,2} 는 같은 소절(p.80)의 'the tree homogeneous of degree three' 와 같은 모양이다. 출처는 나무를 회로가 없는 그래프로 말하고 그림으로 보이며, 이 항목은 꼭짓점을 자연수의 유한 열로 적어 하나의 집합으로 정한다. 직관의 바둑판과 정글짐은 출처 p.65 가 2차원 격자를 'streets and avenues', 3차원 격자를 'jungle gym' 에 견주는 것과 같은 그림이다. 예시 '정육면체의 단위 전도도 회로망'은 출처 1.3.4(p.44)의 'a unit cube of unit resistors' 이고 Exercise 1.3.7(p.46)도 이 위의 걷기를 묻는다. 예시 '전도도가 두 배씩 커지는 반직선'은 n 과 n + 1 사이의 저항이 1/2^n 인 양쪽으로 끝없는 줄을 다루는 Exercise 2.1.5(p.72)에서 n 이 0 이상인 쪽만 남긴 것이다. 예시 '2차원 격자와 나무의 점의 개수'의 비교는 2.2.6(p.81)에 있는데, 출처는 반지름 r 인 공의 점의 개수가 이 나무들에서는 r 에 대해 지수적으로 늘고 격자에서는 그보다 훨씬 느리게 는다고 말한다."
+  - ref: markowsky-palacios-sum-rules-for-effective-resistances
+    loc: "3 Foster's Theorems and electric resistance on infinite graphs - a summary of the literature (p.6)"
+    checked: original
+    note: "출처 p.6 의 'infinite homogeneous binary tree' 는 회로가 없고 모든 꼭짓점의 차수가 3 인 무한 그래프이고, 𝖳_{3,2} 와 같은 모양이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

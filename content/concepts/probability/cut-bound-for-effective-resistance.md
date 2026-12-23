@@ -11,9 +11,9 @@ requires: [weighted-network, harmonic-function-on-a-network, greens-identity-on-
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "2.2.2 The Shorting Law and the Cutting Law; Rayleigh's idea (p.74–75); 2.2.3 The plane is easy (p.75–77); 2.2.5 Trees are easy to analyze (p.77–79)"
+    loc: "2.1.7 One Dimension is easy, but what about higher dimensions? (p.72); 2.1.9 (p.74); 2.2.2 The Shorting Law and the Cutting Law; Rayleigh's idea (p.74–75); 2.2.3 The plane is easy (p.75–77), Exercise 2.2.2 (p.77); 2.2.5 Trees are easy to analyze (p.77–79)"
     checked: original
-    note: "출처 2.2.3 은 평면의 격자에서 원점을 둘러싼 정사각형 위의 점들을 하나로 묶고, 이웃한 두 정사각형 사이의 저항 1 인 변 8n + 4 개를 병렬로 합쳐 저항 1/(8n + 4)의 직렬로 만든 뒤, 묶으면 저항이 줄기만 한다는 것으로 원래 회로망의 저항을 아래에서 누른다. (2)는 이 방법을 층을 나누는 함수 λ 로 일반화한 것이고, 묶은 회로망을 만드는 대신 층마다 상수인 함수의 에너지를 바로 셈한다. 출처 p.79 는 두 갈래로 뻗는 나무에서 같은 세대의 점들의 전압이 같아 묶어도 저항이 그대로라고 하는데, (3)의 등호 조건이 성립하는 경우이다."
+    note: "출처 2.2.3 은 평면의 격자에서 원점을 둘러싼 정사각형 위의 점들을 하나로 묶고, 이웃한 두 정사각형 사이의 저항 1 인 변 8n + 4 개를 병렬로 합쳐 저항 1/(8n + 4)의 직렬로 만든 뒤, 묶으면 저항이 줄기만 한다는 것으로 원래 회로망의 저항을 아래에서 누른다. (2)는 이 방법을 층을 나누는 함수 λ 로 일반화한 것이고, 묶은 회로망을 만드는 대신 층마다 상수인 함수의 에너지를 바로 셈한다. 출처 p.79 는 두 갈래로 뻗는 나무에서 같은 세대의 점들의 전압이 같아 묶어도 저항이 그대로라고 하는데, (3)의 등호 조건이 성립하는 경우이다. p.72 는 평면 격자에서 원점과 거리 3 인 점들 사이에 전압을 걸면 거리 2 인 점들의 전압이 서로 다르고, 그래서 저항이 층 사이의 저항의 합으로 적히지 않는다고 말한다. 예시 '열여섯 점 바둑판에서는 등호가 깨진다'가 같은 현상이다. Exercise 2.2.2(p.77)는 묶는 방법으로 격자의 원점에서 거리 3 인 점들로 벗어날 확률을 어림해 정확한 값과 견주게 하는데, (4)에서 r = 2 인 경우이다. p.74 는 레일리의 방법을 무작위 걷기에 처음 쓴 사람이 C. St. J. A. Nash-Williams 인 것으로 보인다고 하며, 그가 묶는 방법으로 2차원 격자의 걷기가 되돌아옴을 보였다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

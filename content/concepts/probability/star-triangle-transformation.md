@@ -11,9 +11,9 @@ requires: [weighted-network, effective-conductance, eliminating-a-vertex-of-a-ne
 proof: full
 sources:
   - ref: paal-umbleja-star-triangle
-    loc: "4 Equivalence, Theorem 4.1 (A. E. Kennelly), 식 (4.1) (p.4)"
+    loc: "4 Equivalence, Theorem 4.1 (A. E. Kennelly), 식 (4.1) (p.4), 증명 (p.4–5)"
     checked: original
-    note: "Theorem 4.1 은 세 끝점의 전위와 전류의 관계가 같은 별과 삼각형의 임피던스 Z_n, Z′_n 이 Z_n Z′_n = Z′_1 Z′_2 Z′_3/(Z′_1 + Z′_2 + Z′_3) = Z_1 Z_2 + Z_2 Z_3 + Z_3 Z_1 을 만족한다는 것이고, 삼각형의 변의 번호는 마주 보는 끝점의 번호이다. (3)의 두 식은 이것을 양의 실수인 저항으로 풀어 적은 것이다. 출처의 증명은 두 회로의 이산 푸아송 방정식에서 전위를 바꾸어 가며 계수를 견준다. 이 항목은 별과 삼각형을 품은 더 큰 회로망에서 나머지 점들 사이의 유효 전도도가 같다는 것으로 진술하고, 꼭짓점 하나 지우기로 증명한다."
+    note: "Theorem 4.1 은 세 끝점의 전위와 전류의 관계가 같은 별과 삼각형의 임피던스 Z_n, Z′_n 이 Z_n Z′_n = Z′_1 Z′_2 Z′_3/(Z′_1 + Z′_2 + Z′_3) = Z_1 Z_2 + Z_2 Z_3 + Z_3 Z_1 을 만족한다는 것이고, 삼각형의 변의 번호는 마주 보는 끝점의 번호이다. (3)의 두 식은 이것을 양의 실수인 저항으로 풀어 적은 것이다. 둘째 식의 꼴은 증명 안의 식 (4.6c)(p.5) Z_1 = Z′_2 Z′_3/(Z′_1 + Z′_2 + Z′_3) 이다. 출처의 증명은 두 회로의 이산 푸아송 방정식에서 전위를 바꾸어 가며 계수를 견준다. 이 항목은 별과 삼각형을 품은 더 큰 회로망에서 나머지 점들 사이의 유효 전도도가 같다는 것으로 진술하고, 꼭짓점 하나 지우기로 증명한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

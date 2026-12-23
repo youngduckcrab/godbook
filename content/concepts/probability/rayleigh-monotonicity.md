@@ -11,13 +11,17 @@ requires: [weighted-network, effective-conductance, escape-probability-and-effec
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.4.1 Rayleigh's Monotonicity Law (p.51–53); 1.4.2 A probabilistic explanation of the Monotonicity Law, Exercise 1.4.4, 1.4.6 (p.60); 2.2.1–2.2.2 (p.74–75)"
+    loc: "1.4.1 Rayleigh's Monotonicity Law (p.51–53), Exercise 1.4.1 (p.53), Exercise 1.4.3 (p.54); 1.4.2 A probabilistic explanation of the Monotonicity Law (p.54–60), Exercise 1.4.4, 1.4.6 (p.60); 1.4.3 A Markov chain proof of the Monotonicity Law (p.61–63); 2.2.1–2.2.2 (p.74–75); 2.2.5 (p.79)"
     checked: original
-    note: "출처 p.53 의 Rayleigh's Monotonicity Law 는 저항을 키우면 두 점 사이의 유효저항이 커지기만 한다는 것이고, 증명은 저항이 큰 회로의 단위 전류를 저항이 작은 회로의 단위 흐름으로 보고 Thomson's Principle 을 쓴다. 이 항목은 Dirichlet Principle 쪽으로 증명한다. p.74–75 는 몇 점을 묶으면 유효저항이 줄기만 하고(Shorting Law) 변을 끊으면 늘기만 한다(Cutting Law)고 적고, 둘이 단조성과 같은 말이라는 것을 Exercise 2.2.1(p.75)로 둔다. (1)의 부분회로망은 Cutting Law, (4)는 Shorting Law 에 해당한다. 출처는 끊은 변의 저항을 무한대로 보지만(p.52) 이 항목은 전도도 0 으로 적는다. Exercise 1.4.6(p.60)은 전압이 같은 두 점 사이의 전도도를 바꾸어도 벗어날 확률이 그대로라는 것이고, (2)의 등호 조건과 겹친다. Exercise 1.4.4(p.60)는 a 에 닿는 변의 전도도를 키우면 C_a p_esc 는 커지지만 p_esc 는 줄 수 있음을 예로 보이라는 문제이고, 반례 '벗어날 확률이 줄어드는 경우'가 그런 예이다."
+    note: "출처 p.53 의 Rayleigh's Monotonicity Law 는 저항을 키우면 두 점 사이의 유효저항이 커지기만 한다는 것이고, 증명은 저항이 큰 회로의 단위 전류를 저항이 작은 회로의 단위 흐름으로 보고 Thomson's Principle 을 쓴다. 이 항목은 Dirichlet Principle 쪽으로 증명한다. p.74–75 는 몇 점을 묶으면 유효저항이 줄기만 하고(Shorting Law) 변을 끊으면 늘기만 한다(Cutting Law)고 적고, 둘이 단조성과 같은 말이라는 것을 Exercise 2.2.1(p.75)로 둔다. (1)의 부분회로망은 Cutting Law, (4)는 Shorting Law 에 해당한다. 출처는 끊은 변의 저항을 무한대로 보지만(p.52) 이 항목은 전도도 0 으로 적는다. Exercise 1.4.6(p.60)은 전압이 같은 두 점 사이의 전도도를 바꾸어도 벗어날 확률이 그대로라는 것이고, (2)의 등호 조건과 겹친다. Exercise 1.4.4(p.60)는 a 에 닿는 변의 전도도를 키우면 C_a p_esc 는 커지지만 p_esc 는 줄 수 있음을 예로 보이라는 문제이고, 반례 '벗어날 확률이 줄어드는 경우'가 그런 예이다. 출처에는 단조성의 다른 증명이 둘 더 있다. 1.4.2(p.56–60)는 r 과 s 사이에 전도도 ε 인 다리를 더했을 때 벗어날 확률의 증가를 다리를 건너는 횟수로 적고, 1.4.3(p.61–63)은 흡수 연쇄의 근본 행렬로 p_esc 의 증가가 (εc/C_a)(B_sb − B_rb)² 임을 셈한다. B_xb 는 x 에서 출발해 a 보다 b 에 먼저 닿을 확률이고 c 는 양수이므로, 이 식에서도 (2)의 등호 조건이 보인다. Exercise 1.4.3(p.54)은 점을 넷만 남겨 단조성을 휘트스톤 다리의 경우로 줄이게 하고, Exercise 1.4.1(p.53)은 유효저항이 저항 하나하나의 오목함수라는 것을 묻는다. p.79 는 전위가 같은 점들을 묶어도 달라지는 것이 없다고 적는데, (4)의 등호 조건의 한 방향이다."
   - ref: cibulka-et-al-rayleigh-monotonicity
     loc: "p.1–2, Theorem 1 (p.2)"
     checked: original
-    note: "변 하나의 전도도를 키울 때 유효 전도도가 줄지 않는다는 것을 생성나무의 개수에 관한 항등식으로 증명한다. 이 항목의 증명과 다른 길이다."
+    note: "변 하나의 전도도를 키울 때 유효 전도도가 줄지 않는다는 것을 생성나무마다 변의 전도도를 곱해 모두 더한 다항식에 관한 항등식(Theorem 1)으로 증명한다. 출처의 유효 전도도는 변 e 를 뺀 나머지 그래프를 e 의 두 끝 사이에서 잰 것이다. 이 항목의 증명과 다른 길이다."
+  - ref: markowsky-palacios-adding-or-removing-an-edge
+    loc: "3 Networks which are nearly symmetric (p.5)"
+    checked: original
+    note: "출처 p.5 는 단조성에 의해 그래프에서 변 하나를 지워도 어느 두 점 사이의 유효저항이든 줄지 않는다고 적는다. (1)에서 V_1 = V 이고 전도도 하나를 0 으로 바꾼 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,9 @@ requires: [weighted-network, harmonic-function-on-a-network, greens-identity-on-
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.3.4 Effective resistance and the escape probability (p.42–43)"
+    loc: "1.3.4 Effective resistance and the escape probability (p.42–45)"
     checked: original
-    note: "두 점 사이의 유효저항의 정의(p.42)와, 직렬로 이은 두 저항을 합으로 바꾸는 규칙(p.43)의 근거이다. (3)의 등식은 직렬 규칙이 성립하는 경우를 모두 가려낸 것이다. 증명은 이 사이트가 단위 전류의 전위로 적었다."
+    note: "두 점 사이의 유효저항의 정의(p.42)와, 직렬로 이은 두 저항을 합으로 바꾸는 규칙(p.43)의 근거이다. (3)의 등식은 직렬 규칙이 성립하는 경우를 모두 가려낸 것이다. 증명은 이 사이트가 단위 전류의 전위로 적었다. 예시 '정육면체의 세 거리'의 첫 값 7/12 는 p.44–45 가 셈하는 이웃한 두 점 사이의 유효저항이다."
   - ref: markowsky-palacios-sum-rules-for-effective-resistances
     loc: "3 Foster's Theorems and electric resistance on infinite graphs - a summary of the literature (p.6)"
     checked: original

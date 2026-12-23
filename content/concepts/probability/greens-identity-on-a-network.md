@@ -13,7 +13,7 @@ sources:
   - ref: doyle-snell-random-walks-and-electric-networks
     loc: "1.3.5 Currents minimize energy dissipation, 흐름의 정의 (p.48), Conservation of Energy (p.49), Exercise 1.3.11 (p.50)"
     checked: original
-    note: "출처 p.48 은 유한한 회로에서 두 점 a, b 를 빼고 나가는 합이 0 인 반대칭 함수를 a 에서 b 로의 흐름 j 라 하고, 모든 점에서 나가는 양을 더하면 0 이라는 것으로 j_b = −j_a 를 보인다. p.49 의 Conservation of Energy 는 아무 함수 w 에 대하여 (w_a − w_b)j_a 가 (w_x − w_y)j_xy 를 모든 x, y 에 걸쳐 더한 것의 절반이라는 등식이고, 증명은 합을 둘로 갈라 한쪽의 첨자를 바꾸는 것이다. (1)의 증명은 같은 길이고, 나가는 양이 0 이라는 조건을 두지 않으며 점이 무한히 많은 회로망도 담으려고 유한집합 K 밖에서 0 인 u 로 적었다. (2)의 왼쪽에서 u = v 로 둔 것이 출처 p.48 과 Exercise 1.3.11(p.50)의 에너지이다. (4)의 둘째 식은 p.48 의 j_b = −j_a 를 얻는 계산이다."
+    note: "출처 p.48 은 유한한 회로에서 두 점 a, b 를 빼고 나가는 합이 0 이며 이웃하지 않은 두 점에서 0 인 반대칭 함수를 a 에서 b 로의 흐름 j 라 하고, 모든 점에서 나가는 양을 더하면 0 이라는 것으로 j_b = −j_a 를 보인다. p.49 의 Conservation of Energy 는 아무 함수 w 에 대하여 (w_a − w_b)j_a 가 (w_x − w_y)j_xy 를 모든 x, y 에 걸쳐 더한 것의 절반이라는 등식이고, 증명은 합을 w_x j_xy 의 합과 w_y j_xy 의 합으로 갈라 앞의 것은 y, 뒤의 것은 x 에 대해 먼저 더하는 것이다. (1)의 증명도 합을 이렇게 둘로 가르고, 나가는 양이 0 이라는 조건을 두지 않으며 점이 무한히 많은 회로망도 담으려고 유한집합 K 밖에서 0 인 u 로 적었다. (2)의 왼쪽에서 u = v 로 둔 것이 출처 p.48 과 Exercise 1.3.11(p.50)의 에너지이다. (4)의 첫 식은 p.48 이 j_b = −j_a 를 얻을 때 하는 계산이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

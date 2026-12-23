@@ -11,9 +11,9 @@ requires: [weighted-network, path-space-of-a-network, harmonic-function-on-a-net
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.3.4 Effective resistance and the escape probability (p.42), 정육면체의 계산 (p.46), Exercise 1.3.7 (p.46); 1.4.2, Exercise 1.4.4 (p.60); 2.1.5 (p.68–69)"
+    loc: "1.3.4 Effective resistance and the escape probability (p.42), 정육면체의 계산 (p.46), Exercise 1.3.7 (p.46); 1.4.2 (p.55–56), Exercise 1.4.4 (p.60); 2.1.5 (p.68–69)"
     checked: original
-    note: "출처 p.42 는 a 와 b 사이에 전압 1 을 걸었을 때 흘러드는 전류 i_a 를 C_a(1 − Σ P_ay v_y) 로 적고 괄호 안이 a 에서 출발해 a 로 돌아오기 전에 b 에 닿을 확률 p_esc 라는 것에서 C_eff = C_a p_esc 를 얻는다. (2)의 증명은 이 계산이고, 언젠가라는 말을 N 걸음 안의 확률의 극한으로 바꾸고 b 하나 대신 집합 B 로 적었다. p.46 은 정육면체의 이웃한 두 점에서 p_esc = 4/7 을 얻고, Exercise 1.3.7(p.46)은 이웃하지 않은 점까지의 같은 확률을 묻는다. 2.1.5(p.68–69)는 격자의 원점에서 거리 r 인 점들에 원점으로 돌아오기 전에 닿을 확률을 쓴다. Exercise 1.4.4(p.60)는 C_a p_esc 는 a 에 붙은 전도도가 커지면 커지지만 p_esc 자체는 줄 수도 있다는 예를 묻는데, 반례의 고리를 단 회로망이 같은 발상이다."
+    note: "출처 p.42 는 a 와 b 사이에 전압 1 을 걸었을 때 흘러드는 전류 i_a 를 C_a(1 − Σ P_ay v_y) 로 적고 괄호 안이 a 에서 출발해 a 로 돌아오기 전에 b 에 닿을 확률 p_esc 라는 것에서 C_eff = C_a p_esc 를 얻는다. (2)의 증명은 이 계산이고, 언젠가라는 말을 N 걸음 안의 확률의 극한으로 바꾸고 b 하나 대신 집합 B 로 적었다. 1.4.2(p.55–56)는 b 보다 a 에 먼저 닿을 확률 v_x 로 p_esc = 1 − Σ P_ax v_x 를 적는데, (3)과 (4)의 끝 식을 합친 것이다. p.46 은 정육면체의 이웃한 두 점에서 p_esc = 4/7 을 얻고, Exercise 1.3.7(p.46)은 한 면에서 마주 보는 점까지의 같은 확률을 묻는다. 2.1.5(p.68–69)는 격자의 원점에서 거리 r 인 점들에 원점으로 돌아오기 전에 닿을 확률을 쓴다. Exercise 1.4.4(p.60)는 C_a p_esc 는 a 에 붙은 전도도가 커지면 커지지만 p_esc 자체는 줄 수도 있다는 예를 묻는데, 반례의 고리를 단 회로망이 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

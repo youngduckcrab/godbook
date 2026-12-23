@@ -10,9 +10,9 @@ summary: 회로망의 한 점에서의 함숫값과 이웃의 값의 차를 전�
 requires: [weighted-network, examples-of-networks, path-space-of-a-network, function, set-operations, mathematical-induction, real-number-arithmetic, sum-over-a-finite-set, matrix, matrix-vector-product, graph, degree-and-handshake-lemma, laplacian-matrix-of-a-graph]
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.1.5 Harmonic functions in one dimension; the Uniqueness Principle (p.6); 1.2.2, Exercise 1.2.1 (p.14); 1.2.6 (p.28); 1.3.2 Voltages for general networks (p.34–36)"
+    loc: "1.1.5 Harmonic functions in one dimension; the Uniqueness Principle (p.6); 1.2.2 Harmonic functions in two dimensions (p.13), Exercise 1.2.1 (p.14); 1.2.4 (p.17–18); 1.2.6 (p.28); 1.3.2 Voltages for general networks (p.34–36)"
     checked: original
-    note: "출처 1.1.5(p.6)는 한 줄의 점 위에서 안쪽 점의 값이 양옆의 값의 평균인 함수를 harmonic 이라 하고, 1.2.6(p.28)은 전이행렬 P 에 대하여 'harmonic function for P' 를 Pf = f 인 f 로 정한다. (4)의 첫 문장이 이것이다. 1.3.2(p.35)는 키르히호프의 전류 법칙을 Σ_y (v_x − v_y) C_xy = 0 으로 적고 나누어 v_x = Σ_y P_xy v_y 를 얻는다. 이 항목의 L_c v(x) 는 앞 식의 왼쪽이고 (1)은 그 나눗셈이다. (2)의 끝은 Exercise 1.2.1(p.14)이 묻는 중첩 원리이다. (3)은 출처 p.28 의 P^n f = f 를 점이 무한히 많은 회로망에서도 쓸 수 있게 한 점 둘레의 유한 합으로 적은 것이다."
+    note: "출처 1.1.5(p.6)는 한 줄의 점 위에서 안쪽 점의 값이 양옆의 값의 평균인 함수를 harmonic 이라 하고, 1.2.2(p.13)는 평면 격자의 점의 모임에서 안쪽 점의 값이 네 이웃의 값의 평균인 함수를 같은 이름으로 부른다. 예시 '2차원 격자의 두 조화함수'가 이 뜻의 조화함수이다. 1.2.6(p.28)은 흡수하지 않는 상태 i 마다 f(i) 가 P_ij f(j) 를 j 에 걸쳐 더한 것과 같은 f 를 'harmonic function for P' 라 하고, 열벡터로 적으면 Pf = f 라는 것과 같다고 한다. (4)의 둘째와 셋째 문장이 이것에 해당한다. 출처는 흡수 상태의 행이 저절로 식을 만족하는 연쇄를 다루고, 이 항목은 조화인 점을 따로 밝힌다. 1.3.2(p.35)는 키르히호프의 전류 법칙을 Σ_y (v_x − v_y) C_xy = 0 으로 적고 나누어 v_x = Σ_y P_xy v_y 를 얻는다. 이 항목의 L_c v(x) 는 앞 식의 왼쪽이고 (1)은 그 나눗셈이다. (2)의 끝은 Exercise 1.2.1(p.14)이 묻는 중첩 원리이다. (3)은 출처 p.28 의 P^n f = f 를 점이 무한히 많은 회로망에서도 쓸 수 있게 한 점 둘레의 유한 합으로 적은 것이다. 출처 1.2.4(p.17–18)는 u_xx + u_yy = 0 을 만족하는 함수도 조화함수라 부르며 격자의 문제와 견주는데, 진술이 이름은 같지만 다른 정의라고 밝힌 것이 그 함수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -10,9 +10,9 @@ summary: 회로망에서 한 집합 위에서 상수인 함수의 에너지와, 
 requires: [weighted-network, harmonic-function-on-a-network, greens-identity-on-a-network, effective-conductance, set-operations, injective-surjective-bijective, real-number-arithmetic, order-properties-of-reals, well-ordering-principle, sum-over-a-finite-set]
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.3.5 Currents minimize energy dissipation (p.48–49)"
+    loc: "1.3.5 Currents minimize energy dissipation (p.48–49), Exercise 1.3.11 (p.50)"
     checked: original
-    note: "출처 p.48 은 전류 i 의 에너지 E 를 i_xy² R_xy 를 모든 x, y 에 걸쳐 더한 것의 절반으로 정하고, 두 점 a, b 를 빼고 나가는 합이 0 인 반대칭 함수 j 를 'flow' 라 한다. p.49 는 Conservation of Energy 를 증명한 뒤 전압에 써서 v_a i_a 가 에너지와 같다고 하고, j_a = 1 인 흐름을 'unit flow', 전류로 얻는 단위 흐름을 'unit current flow' 라 부르며 그 에너지가 R_eff 라고 적는다. (4)와 (5)가 그것이다. 이 항목은 두 점 대신 (F)를 만족하는 A, B 로 적고, B 가 무한집합일 수 있으므로 V − B 에 닿는 순서쌍만 더한다. 그래서 B 안의 변에 놓인 흐름은 에너지에 세지 않는다. 함수의 에너지는 출처 Exercise 1.3.11(p.50)의 식과 같다. 흐름이 b 에서 나가는 양이 −j_a 라는 것은 p.48 에 있고 (3)의 (iii)이 그것이다."
+    note: "출처 p.48 은 전류 i 의 에너지 E 를 i_xy² R_xy 를 모든 x, y 에 걸쳐 더한 것의 절반으로 정하고, 두 점 a, b 를 빼고 나가는 합이 0 이며 이웃하지 않은 두 점에서 0 인 반대칭 함수 j 를 a 에서 b 로의 'flow' 라 한다. p.49 는 Conservation of Energy 를 증명한 뒤 전압에 써서 v_a i_a 가 에너지와 같다고 하고, j_a = 1 인 흐름을 'unit flow', 전류로 얻는 단위 흐름을 'unit current flow' 라 부르며 그 에너지가 R_eff 라고 적는다. (4)와 (5)가 그것이다. 이 항목은 두 점 대신 (F)를 만족하는 A, B 로 적고, B 가 무한집합일 수 있으므로 V − B 에 닿는 순서쌍만 더한다. 그래서 B 안의 변에 놓인 흐름은 에너지에 세지 않는다. 함수의 에너지는 출처 Exercise 1.3.11(p.50)의 식과 같다. 흐름이 b 에서 나가는 양이 −j_a 라는 것은 p.48 에 있고 (3)의 (iii)이 그것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

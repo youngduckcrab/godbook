@@ -11,9 +11,9 @@ requires: [weighted-network, harmonic-function-on-a-network, effective-conductan
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.3.4 Effective resistance and the escape probability, Figure 21, Figure 22 (p.43)"
+    loc: "1.3.4 Effective resistance and the escape probability, Figure 21, Figure 22 (p.43), 정육면체의 계산 (p.44–45)"
     checked: original
-    note: "출처 p.43 은 직렬로 이은 두 저항은 저항의 합인 저항 하나로, 병렬로 이은 두 저항은 전도도의 합인 저항 하나로 바꿀 수 있다는 것을 전기 회로에 관한 중요한 사실이라 부르고 증명 없이 쓴다. (4)가 직렬, 점이 둘뿐인 회로망을 붙이는 (1)이 병렬에 해당한다. 이 항목은 저항 하나 대신 아무 유한한 연결 회로망 둘을 붙이는 꼴로 진술하고, 두 전압을 이어 붙여 증명한다."
+    note: "출처 p.43 은 직렬로 이은 두 저항은 저항의 합인 저항 하나로, 병렬로 이은 두 저항은 전도도의 합인 저항 하나로 바꿀 수 있다는 것을 전기 회로에 관한 중요한 사실이라 부르고 증명 없이 쓴다. (4)가 직렬, 점이 둘뿐인 회로망을 붙이는 (1)이 병렬에 해당한다. p.44–45 는 이 두 규칙을 되풀이해 정육면체의 이웃한 두 점 사이의 회로를 저항 하나로 줄인다. 이 항목은 저항 하나 대신 아무 유한한 연결 회로망 둘을 붙이는 꼴로 진술하고, 두 전압을 이어 붙여 증명한다."
   - ref: markowsky-palacios-adding-or-removing-an-edge
     loc: "3 Networks which are nearly symmetric, Theorem 3 과 그 증명 (p.6)"
     checked: original

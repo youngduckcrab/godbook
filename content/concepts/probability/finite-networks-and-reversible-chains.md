@@ -11,9 +11,17 @@ requires: [weighted-network, path-space-of-a-network, real-number-arithmetic, or
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.3.1 General resistor networks and reversible Markov chains (p.31–33), Exercise 1.3.2 (p.33), Exercise 1.3.4 (p.34)"
+    loc: "1.3.1 General resistor networks and reversible Markov chains (p.31–33), Exercise 1.3.2 (p.33), Exercise 1.3.3, Exercise 1.3.4 (p.34)"
     checked: original
-    note: "출처는 연결 그래프의 걷기에서 'it is possible for the walker to go between any two states' 이므로 에르고딕 연쇄라 하고(p.31), 고정 벡터가 w_j = C_j/C 임을 Exercise 1.3.2(p.33)로 남긴다. 'An ergodic chain is said to be reversible if w_x P_xy = w_y P_yx for all x, y'(p.32)로 가역을 정하고 C_x P_xy = C_xy = C_yx = C_y P_yx 로 회로망의 연쇄가 가역임을 보인다. 이것이 (2), (3)이다. (4)의 (ii)는 p.33 의 'If P is any reversible ergodic chain, then P is the transition matrix for a random walk on an electric network; we have only to define C_xy = w_x P_xy' 이고, 고리가 필요하다는 것까지 Exercise 1.3.4(p.34)에 있다. (5)는 전도도가 모두 같을 때의 simple random walk(p.33)이다. 이 사이트의 가역 연쇄는 시간을 뒤집은 전이행렬이 P 와 같다는 것으로 정의하고, 그 항목의 (1)이 출처의 정의와 같은 조건임을 보인다."
+    note: "출처는 연결 그래프의 걷기에서 'it is possible for the walker to go between any two states' 이므로 에르고딕 연쇄라 하고(p.31), 고정 벡터가 w_j = C_j/C 임을 Exercise 1.3.2(p.33)로 남긴다. 'An ergodic chain is said to be reversible if w_x P_xy = w_y P_yx for all x, y'(p.32)로 가역을 정하고 C_x P_xy = C_xy = C_yx = C_y P_yx 로 회로망의 연쇄가 가역임을 보인다. 이것이 (2), (3)이다. (4)의 (ii)는 p.33 의 'If P is any reversible ergodic chain, then P is the transition matrix for a random walk on an electric network; we have only to define C_xy = w_x P_xy' 이고, 고리가 필요하다는 것까지 Exercise 1.3.4(p.34)에 있다. (5)는 전도도가 모두 같을 때의 simple random walk(p.33)이다. 이 사이트의 가역 연쇄는 시간을 뒤집은 전이행렬이 P 와 같다는 것으로 정의하고, 그 항목의 (1)이 출처의 정의와 같은 조건임을 보인다. Exercise 1.3.3(p.34)은 가역 연쇄에서 P_ab P_bc P_ca = P_ac P_cb P_ba 임을 보이라는 문제인데, 반례 '한 방향으로 도는 세 상태의 연쇄'에서는 한쪽이 1 이고 다른 쪽이 0 이라 이 조건이 깨진다. 예시 '대각성분이 양수인 가역 연쇄와 고리'는 Exercise 1.3.4 의 뒷부분이 말하는 경우이다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "11.5 Mean First Passage Time for Ergodic Chains, 소절 Reversibility (p.463), Exercise 12, Exercise 15 (p.468)"
+    checked: original
+    note: "출처 p.463 은 시간을 뒤집은 전이행렬 P* 가 P 와 같을 때 연쇄를 가역이라 하고, 이것이 모든 상태에서 w_i p_ij = w_j p_ji 인 것과 같다고 적는다. Exercise 12 는 가역이 아닌 세 상태의 에르고딕 연쇄의 예를 찾으라는 문제이고, 반례 '한 방향으로 도는 세 상태의 연쇄'가 그런 예이다. Exercise 15 는 전이행렬이 대칭인 에르고딕 연쇄가 가역임을 보이라는 문제이고, 모든 점의 c_x 가 같은 회로망을 묻는 확인 질문과 관련된다."
+  - ref: markowsky-palacios-adding-or-removing-an-edge
+    loc: "2 Return times (p.3)"
+    checked: original
+    note: "출처 p.3 은 전도도 C_yz 로 정한 걷기를 'the random walk induced by the electric network' 라 부르고, 가역 연쇄는 모두 이렇게 얻을 수 있다고 적으며, 고정 분포가 π_z = C_z/C 라고 한다. (4)와 (3)이 유한한 경우에 이것에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

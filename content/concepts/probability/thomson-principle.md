@@ -11,9 +11,9 @@ requires: [weighted-network, greens-identity-on-a-network, effective-conductance
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.3.5 Currents minimize energy dissipation, Thomson's Principle (p.49–50); 2.4.6 Solving the type problem by flows: a variant of the cutting method (p.110)"
+    loc: "1.3.5 Currents minimize energy dissipation, Thomson's Principle (p.49–50); 2.4.6 Solving the type problem by flows: a variant of the cutting method (p.110–111)"
     checked: original
-    note: "출처 p.50 의 Thomson's Principle 은 키르히호프의 법칙이 정하는 a 에서 b 로의 단위 흐름이 모든 단위 흐름 가운데 에너지를 가장 작게 한다는 것이고, 증명은 차 d = j − i 가 세기 0 인 흐름이라 섞인 항이 Conservation of Energy 로 사라진다는 것이다. (1)의 증명은 같은 길이고, 세기가 1 이 아닌 흐름과 (F)를 만족하는 A, B 로 넓혀 적었다. p.49 는 이 값이 다른 어떤 단위 흐름의 에너지보다 작다고 말하고, p.50 의 증명은 작지 않다는 부등식까지 적는다. (2)의 등호 조건은 이것을 정확히 적은 것이다. p.49–50 은 전압을 어림으로 구한 네 점 회로에서 어림 전류의 에너지가 실제 값보다 조금 크다는 것을 수치로 보인다. p.110 은 단위 흐름의 에너지가 유효저항의 위쪽 어림이 된다는 쓰임을 적는다."
+    note: "출처 p.50 의 Thomson's Principle 은 키르히호프의 법칙이 정하는 a 에서 b 로의 단위 흐름이 모든 단위 흐름 가운데 에너지를 가장 작게 한다는 것이고, 증명은 차 d = j − i 가 세기 0 인 흐름이라 섞인 항이 Conservation of Energy 로 사라진다는 것이다. (1)의 증명은 같은 길이고, 세기가 1 이 아닌 흐름과 (F)를 만족하는 A, B 로 넓혀 적었다. p.49 는 이 값이 다른 어떤 단위 흐름의 에너지보다 작다고 말하고, p.50 의 증명은 작지 않다는 부등식까지 적는다. (2)의 등호 조건은 이것을 정확히 적은 것이다. p.49–50 은 전압을 어림으로 구한 네 점 회로에서 어림 전류의 에너지가 실제 값보다 조금 크다는 것을 수치로 보인다. p.110 은 단위 흐름의 에너지가 유효저항의 위쪽 어림이 된다는 쓰임을 적고, p.111 은 무한한 회로망에서 0 과 무한대 사이의 유효저항이 0 에서 무한대로 가는 아무 단위 흐름의 에너지보다 크지 않다는 정리를 (2)의 부등식을 유한한 부분에 써서 증명한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

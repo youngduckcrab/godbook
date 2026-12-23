@@ -18,6 +18,10 @@ sources:
     loc: "3 Networks which are nearly symmetric (p.7)"
     checked: original
     note: "출처 p.7 은 정칙이고 변이 대칭으로 옮겨지는 그래프에서 변 ab 의 유효저항이 (|V| − 1)/|E| 라고 적는다. (3)의 (iii)이다."
+  - ref: doyle-snell-random-walks-and-electric-networks
+    loc: "1.3.4 Effective resistance and the escape probability, 정육면체의 계산 (p.44–45)"
+    checked: original
+    note: "출처는 정육면체의 이웃한 두 점 사이의 유효저항 7/12 를 전압이 같은 점을 모은 뒤 직렬과 병렬로 줄여 얻는다. 예시 '정육면체의 변의 유효저항을 셈 없이'가 같은 값을 (3)의 (iii)으로 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

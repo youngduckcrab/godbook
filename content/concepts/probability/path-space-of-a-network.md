@@ -10,13 +10,17 @@ summary: 지금 있는 점에서 전도도에 비례하는 확률로 이웃을 �
 requires: [weighted-network, examples-of-networks, set-operations, function, function-composition, injective-surjective-bijective, finite-set, subset-of-finite-set, image-of-finite-set, adding-or-removing-an-element, mathematical-induction, well-ordering-principle, real-number-arithmetic, order-properties-of-reals, finite-product-of-reals, finite-sum-of-vectors, sum-over-a-finite-set, discrete-probability-space, expectation, stochastic-matrix, matrix-power-as-path-sum, power-of-linear-map, path-space-of-a-transition-matrix]
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.3.1 General resistor networks and reversible Markov chains (p.31–33), Exercise 1.3.3 (p.34); 2.1.1 Random walks on lattices (p.64)"
+    loc: "1.2.6, 전이행렬의 거듭제곱 (p.25); 1.3.1 General resistor networks and reversible Markov chains (p.31–33), Exercise 1.3.3 (p.34); 2.1.1 Random walks on lattices (p.64); 2.3.2 Simple random walk in one dimension (p.94); 2.4.1 Random walks on infinite networks (p.101)"
     checked: original
-    note: "출처는 유한한 연결 그래프 G 위의 무작위 걷기를 P_xy = C_xy/C_x 를 성분으로 하는 전이행렬 P 의 마르코프 연쇄로 정한다(p.31). 이 항목의 p(x, y) 는 그 P_xy 이다. 출처는 무한한 격자의 걷기도 꼭짓점에서 나가는 2d 개의 변을 저마다 1/(2d) 의 확률로 고르는 것으로 말하고(p.64) 확률공간을 따로 적지 않는다. 이 항목은 유한한 시각까지의 경로로 된 확률공간만 쓴다. (6)의 등식은 출처 p.32 의 C_x P_xy = C_xy = C_yx = C_y P_yx 를 경로를 따라 되풀이한 것이다. 출처는 네 점의 예에서 a c b d 와 d b c a 의 확률이 w 에서 출발할 때 1/84 로 같다는 것을 계산하고(p.32–33) 일반으로 'probabilities for sequences in the correct order of time are the same as those with time reversed' 라고 한다. Exercise 1.3.3(p.34)은 한 바퀴 도는 경로를 두 방향으로 돌 확률이 같음을 보이라는 문제이고, 이것은 (6)의 (i)에서 처음과 끝이 같은 경우이다."
+    note: "출처는 유한한 연결 그래프 G 위의 무작위 걷기를 P_xy = C_xy/C_x 를 성분으로 하는 전이행렬 P 의 마르코프 연쇄로 정한다(p.31). 이 항목의 p(x, y) 는 그 P_xy 이다. 출처는 무한한 격자의 걷기도 꼭짓점에서 나가는 2d 개의 변을 저마다 1/(2d) 의 확률로 고르는 것으로 말하고(p.64) 확률공간을 따로 적지 않는다. 2.4.1(p.101)은 차수가 유계인 무한한 연결 회로망에서도 P_xy = C_xy/C_x 로 걷기를 정하고 C_x P_xy = C_xy = C_yx = C_y P_yx 를 적는데, (1)의 (i)의 끝 식이 이것이다. 이 항목은 유한한 시각까지의 경로로 된 확률공간만 쓴다. (6)의 등식은 출처 p.32 의 C_x P_xy = C_xy = C_yx = C_y P_yx 를 경로를 따라 되풀이한 것이다. 출처는 네 점의 예에서 a c b d 와 d b c a 의 확률이 w 에서 출발할 때 1/84 로 같다는 것을 계산하고(p.32–33) 일반으로 'probabilities for sequences in the correct order of time are the same as those with time reversed' 라고 한다. Exercise 1.3.3(p.34)은 한 바퀴 도는 경로를 두 방향으로 돌 확률이 같음을 보이라는 문제이고, 이것은 (6)의 (i)에서 처음과 끝이 같은 경우이다. (7)의 끝에서 말하는 거듭제곱의 성분은 출처 p.25 에도 있다. 예시 '직선 위의 공정한 걷기'가 다루는, 짝수 걸음 뒤에 출발점에 있을 확률은 2.3.2(p.94)가 2n 개에서 n 개를 고르는 방법의 수를 2^{2n} 으로 나눈 것으로 적는다."
   - ref: grinstead-snell-introduction-to-probability
     loc: "11.1절 Introduction, Theorem 11.1 (p.407)"
     checked: original
     note: "Theorem 11.1 은 유한한 상태의 연쇄에서 n 걸음 뒤에 s_j 에 있을 확률이 P^n 의 성분이라는 정리이고, (7)의 p_n(i, j) = (P^n)_{i,j} 와 같은 말이다."
+  - ref: kozdron-richards-stroock-wilson-algorithm
+    loc: "3 A brief account of Markov chains and processes, 식 (6), (7) (p.4)"
+    checked: original
+    note: "식 (6)은 유한한 상태공간의 연쇄에서 경로의 확률에 다음 걸음의 확률을 곱해 한 걸음 긴 경로의 확률을 얻는 것이고, 식 (7)은 앞의 n₁ 걸음과 뒤의 n₂ 걸음으로 나눈 경로의 확률이 두 확률의 곱이라는 것이다. (4)의 (i)의 식이 회로망의 걷기에서 식 (7)에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
