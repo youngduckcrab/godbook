@@ -5,10 +5,9 @@ summary: 체 위의 이차형식과 대각화, 비트의 소거 정리, 힐베�
 level: undergrad
 order: 42
 track: 대수
-requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, ring-theory-2, modules-over-euclidean-domains, representation-theory-2, quadratic-number-fields, elliptic-curves-intro, dirichlet-theorem, p-adic-numbers]
+requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, ring-theory-2, modules-over-euclidean-domains, representation-theory-2, combinatorics-and-graphs, elliptic-curves-intro, dirichlet-theorem, p-adic-numbers]
 status: in-progress
-planned_units:
-  - 유한 사영평면
+planned_units: []
 ---
 
 어떤 자연수가 세 정수의 제곱의 합일까요? $x^2 + y^2 = 3z^2$을 만족하는 유리수 $x$, $y$, $z$는 모두 $0$일 때뿐일까요? 이런 물음에 나오는 식은 모든 항의 차수가 $2$인 식입니다. 이런 식으로 정한 함수를 이차형식이라 합니다. 이 강의는 계수가 유리수인 이차형식이 유리수에서 어떤 값을 갖는지, 두 이차형식이 언제 변수를 바꾸어 서로 옮겨지는지를 다룹니다.
