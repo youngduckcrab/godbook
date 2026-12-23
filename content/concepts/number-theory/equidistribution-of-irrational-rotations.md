@@ -7,13 +7,13 @@ field: number-theory
 msc: ["11K06"]
 level: undergrad
 summary: α 가 무리수이면 α, 2α, 3α, … 는 법 1로 등분포이고, 상수 β 를 더한 nα + β 도 그렇다. 등비합의 어림으로 바일의 등분포 판정법의 조건을 확인한다. α 가 유리수이면 등분포가 아니므로 등분포인 것은 정확히 α 가 무리수일 때이다.
-requires: [real-number-arithmetic, real-order-axioms, order-properties-of-reals, rational-and-irrational-numbers, floor-function, sequence, limit-of-sequence, comparison-with-null-sequence, basic-limits, complex-field, modulus-of-complex-number, complex-triangle-inequality, power-of-a-complex-number, complex-finite-sum, convergence-of-complex-sequences, complex-exponential-function, addition-law-of-complex-exponential, definition-of-pi, periodicity-of-trigonometric-functions, sqrt2-is-irrational, equidistributed-sequence, weyl-criterion]
+requires: [real-number-arithmetic, real-order-axioms, order-properties-of-reals, rational-and-irrational-numbers, floor-function, sequence, limit-of-sequence, comparison-with-null-sequence, basic-limits, complex-field, modulus-of-complex-number, complex-triangle-inequality, power-of-a-complex-number, complex-finite-sum, convergence-of-complex-sequences, complex-exponential-function, addition-law-of-complex-exponential, definition-of-pi, periodicity-of-trigonometric-functions, sqrt2-is-irrational, riemann-integral, composition-of-continuous-maps, continuity-agrees-with-analysis, circle-from-interval, circle-rotation, equidistributed-sequence, weyl-criterion]
 proof: full
 sources:
   - ref: planetmath-dynamical-systems
     loc: "Weyl's criterion, 11K06-WeylsCriterion.tex:50–57"
     checked: original
-    note: "출처는 바일 판정법의 예로 x 가 무리수이면 {nx} 가 법 1로 등분포라는 것을 들고, |Σ_{n=1}^{N} e(knx)| ≤ 2/|e(kx) − 1| 로 증명한다(여기서 e(x) = exp(2πix)). (1)의 부등식과 (2)의 β = 0 인 경우의 증명이 이것이다. 분모가 0 이 아닌 까닭으로 출처도 x 가 무리수이면 e(kx) ≠ 1 이라는 것을 든다. 이 항목은 β 를 더한 수열과 α 가 유리수인 경우를 함께 적었다."
+    note: "출처는 바일 판정법의 예로 x 가 무리수이면 {nx} 가 법 1로 등분포라는 것을 들고, |Σ_{n=1}^{N} e(knx)| ≤ 2/|e(kx) − 1| 로 증명한다(여기서 e(x) = exp(2πix)). (1)의 부등식과 (2)의 β = 0 인 경우의 증명이 이것이다. 분모가 0 이 아닌 까닭으로 출처도 x 가 무리수이면 e(kx) ≠ 1 이라는 것을 든다. 이 항목은 β 를 더한 수열과 α 가 유리수인 경우를 함께 적었다. (4)는 연속함수의 평균에 관한 '법 1로 등분포인 수열'의 (4)를 원의 회전의 말로 옮긴 것이고, 증명은 이 사이트가 썼다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
@@ -33,6 +33,14 @@ added: 2026-12-23
    이다. 오른쪽은 $N$에 기대지 않는다.
 2. ($n\alpha + \beta$의 등분포) $\alpha$가 무리수이면 $n$번째 항이 $n\alpha + \beta$인 수열은 법 $1$로 등분포이다. 특히 $n$번째 항이 $n\alpha$인 수열이 그렇다.
 3. (정확히 무리수일 때) $n$번째 항이 $n\alpha + \beta$인 수열이 법 $1$로 등분포인 것은 정확히 $\alpha$가 무리수일 때이다.
+4. (원의 회전을 따라 잡은 평균) $\alpha$가 무리수라 하자. $\mathbb{T}$, $e(x) = \exp(2\pi i x)$, $\operatorname{rot}_\alpha$와 그 반복은 [[circle-rotation|원의 회전]]의 것이고, 실함수의 적분은 [[riemann-integral]]의 것이다. 연속인 모든 함수 $g : \mathbb{T} \to \mathbb{R}$와 모든 $z \in \mathbb{T}$에 대하여
+   $$
+   \begin{aligned}
+   &\lim_{N \to \infty} \frac{1}{N} \sum_{n=1}^{N} g\bigl(\operatorname{rot}_\alpha^{n-1}(z)\bigr) \\
+   &\qquad = \int_0^1 g(e(x))\,dx
+   \end{aligned}
+   $$
+   이다. 왼쪽은 $z$와 거기에서 $1$걸음, …, $N - 1$걸음 간 점에서의 $g$의 값의 평균이고, 오른쪽은 $z$에 기대지 않는다.
 :::
 
 :::english
@@ -48,6 +56,14 @@ Equidistribution modulo $1$, rational and irrational numbers, $\exp$, $\pi$ and 
    The right-hand side does not depend on $N$.
 2. (Equidistribution of $n\alpha + \beta$) If $\alpha$ is irrational, the sequence whose $n$th term is $n\alpha + \beta$ is equidistributed modulo $1$. In particular, so is the sequence whose $n$th term is $n\alpha$.
 3. (Exactly the irrational case) The sequence whose $n$th term is $n\alpha + \beta$ is equidistributed modulo $1$ exactly when $\alpha$ is irrational.
+4. (Averages along a rotation of the circle) Let $\alpha$ be irrational. The circle $\mathbb{T}$, the function $e(x) = \exp(2\pi i x)$, the rotation $\operatorname{rot}_\alpha$ and its iterates are as in the entry on rotations of the circle, and integrals of real functions are as in the entry on the Riemann integral. For every continuous function $g : \mathbb{T} \to \mathbb{R}$ and every $z \in \mathbb{T}$,
+   $$
+   \begin{aligned}
+   &\lim_{N \to \infty} \frac{1}{N} \sum_{n=1}^{N} g\bigl(\operatorname{rot}_\alpha^{n-1}(z)\bigr) \\
+   &\qquad = \int_0^1 g(e(x))\,dx.
+   \end{aligned}
+   $$
+   The left-hand side averages the values of $g$ at $z$ and at the points reached from it after $1$, …, $N - 1$ steps, and the right-hand side does not depend on $z$.
 :::
 
 ## 직관
@@ -94,6 +110,15 @@ $$
 이다. 오른쪽은 $k$가 고정되어 있을 때 $N \to \infty$이면 $0$으로 간다. $k$는 $0$이 아닌 정수 가운데 아무것이나 잡았으므로 [[weyl-criterion|바일의 등분포 판정법]]의 (1)에 의해 $n$번째 항이 $n\alpha$인 수열은 등분포이다. 법 1로 등분포인 수열의 (5)의 (ii)에 의해 $\beta$를 더한 수열도 등분포이다.
 
 **(3)** $\alpha$가 무리수이면 (2)에 의해 등분포이다. $\alpha$가 유리수이면 [[equidistributed-sequence|법 1로 등분포인 수열]]의 (6)에 의해 등분포가 아니다.
+
+**(4)** [[circle-from-interval|닫힌구간의 두 끝을 붙인 원]]의 (1)에 의해 $e : \mathbb{R} \to \mathbb{T}$는 연속인 전사이고 모든 실수 $x$에서 $e(x + 1) = e(x)$이다. $u(x) = g(e(x))$로 두면 $u : \mathbb{R} \to \mathbb{R}$는 [[composition-of-continuous-maps|연속함수의 합성]]이므로 연속이고([[continuity-agrees-with-analysis|두 뜻의 연속은 같다]]), $1$-주기이다. $z = e(s)$인 실수 $s$를 잡고 $\beta = s - \alpha$로 두자. [[circle-rotation|원의 회전]]의 (1)에 의해 모든 자연수 $n$에서
+$$
+\begin{aligned}
+g\bigl(\operatorname{rot}_\alpha^{n-1}(z)\bigr) &= g\bigl(e(s + (n - 1)\alpha)\bigr) \\
+&= u(n\alpha + \beta)
+\end{aligned}
+$$
+이다. (2)에 의해 $n$번째 항이 $n\alpha + \beta$인 수열은 등분포이므로, 법 1로 등분포인 수열의 (4)에 의해 평균은 $\int_0^1 u$로 간다.
 :::
 
 ## 예시와 반례

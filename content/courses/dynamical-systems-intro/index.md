@@ -5,10 +5,9 @@ summary: 시간이 오래 흐른 뒤에 무슨 일이 일어나는지를 식을 
 level: undergrad
 order: 54
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-linear-algebra, abstract-algebra, group-actions-and-sylow, multivariable-analysis, multivariable-analysis-2, improper-integrals, ordinary-differential-equations, number-theory-3, combinatorics-and-graphs, fourier-series, hilbert-spaces-intro, lebesgue-integration, discrete-probability, differential-forms-and-stokes, differential-geometry-of-curves, differential-geometry-of-surfaces]
-status: in-progress
-planned_units:
-  - 원의 회전과 등분포
+requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, topology-2, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-linear-algebra, abstract-algebra, group-actions-and-sylow, multivariable-analysis, multivariable-analysis-2, improper-integrals, ordinary-differential-equations, number-theory-3, combinatorics-and-graphs, fourier-series, hilbert-spaces-intro, lebesgue-integration, differential-forms-and-stokes, differential-geometry-of-curves, differential-geometry-of-surfaces]
+status: complete
+planned_units: []
 ---
 
 상미분방정식 입문에서는 방정식을 풀어 해의 식을 얻거나, 식이 없더라도 해가 있고 하나뿐이라는 것을 보였습니다. 그런데 해의 식을 얻을 수 있는 방정식은 드뭅니다. 식이 없어도 물을 수 있는 것이 있습니다. 해가 어느 점으로 다가가는가, 처음 자리로 되돌아오는가, 처음 자리를 조금 바꾸면 먼 뒤의 모습이 얼마나 달라지는가? 이 강의는 이런 물음에 답하는 방법을 다룹니다.
