@@ -8,8 +8,6 @@ track: 대수
 requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, abstract-algebra, analysis-intro, group-actions-and-sylow, group-theory-2, linear-algebra, linear-algebra-2, series-and-power-series, complex-numbers, complex-linear-algebra, polynomials-fields-and-galois, field-theory-2, combinatorics-and-graphs, modules-over-euclidean-domains, groebner-bases, representation-theory-of-finite-groups, representation-theory-2, ramsey-and-probabilistic-method]
 status: in-progress
 planned_units:
-  - 슈페히트 표현
-  - 로빈슨–셴스테드 대응
   - 표준 기저와 영의 규칙
   - 분기 규칙과 부호
   - 슈어 다항식과 프로베니우스 공식
