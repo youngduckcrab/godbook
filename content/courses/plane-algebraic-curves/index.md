@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, linear-algebra-2, linear-algebra-4, multivariable-analysis, analysis-intro, combinatorics-and-graphs, coding-theory, complex-numbers, complex-linear-algebra, modules-over-euclidean-domains, groebner-bases, quadratic-forms-and-hasse-minkowski, elliptic-curves-intro]
 status: in-progress
 planned_units:
-  - 교점의 중복도
   - 베주 정리
   - 베주 정리의 응용
   - 삼차곡선
