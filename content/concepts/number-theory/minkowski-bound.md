@@ -11,9 +11,9 @@ requires: [small-elements-in-ideals, class-group-of-a-number-field, ideal-classe
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "7.1절 The Class Group, Theorem 7.1.2 와 M_K 의 식 p.78, Example 7.1.3 p.78, Example 7.1.4 pp.78–79, Theorem 7.1.2 의 증명 pp.81–82"
+    loc: "7.1절 The Class Group, Theorem 7.1.2 와 M_K 의 식 p.78, Example 7.1.3 p.78, Example 7.1.4 pp.78–79, Theorem 7.1.2 의 증명 pp.81–82; 6.3절 Norms of Ideals, Proposition 6.3.6 p.76; 7.2절 Class Number 1, 류수가 1 인 이차 수체의 목록 p.83; 7.3절 More About Computing Class Groups, Lemma 7.3.1 과 Example 7.3.2 p.84, Example 7.3.3 p.85"
     checked: original
-    note: "Theorem 7.1.2 가 (1)이고, 출처의 M_K 가 이 항목의 𝖡_K 이다. 출처는 분수 아이디얼 I 의 역에서 노름이 작은 원소 a 를 찾아 aI 를 대표로 삼는다. 이 항목은 분수 아이디얼을 두지 않으므로 역원인 류의 아이디얼 I 에서 α 를 찾고 α𝒪_K = IJ 인 J 를 대표로 삼는다. 출처는 이 정리와, 노름이 주어진 정수보다 작은 아이디얼이 유한 개라는 Proposition 6.3.6 으로 류군이 유한하다는 것을 얻는다. Example 7.1.3 은 ℚ(i) 에서 4/π < 2 로 류군이 자명함을 보이는 것으로 예시 '한계가 2 보다 작은 이차 수체'에 들어 있다."
+    note: "Theorem 7.1.2 가 (1)이고, 출처의 M_K 가 이 항목의 𝖡_K 이다. 출처는 분수 아이디얼 I 의 역에서 노름이 작은 원소 a 를 찾아 aI 를 대표로 삼는다. 이 항목은 분수 아이디얼을 두지 않으므로 역원인 류의 아이디얼 I 에서 α 를 찾고 α𝒪_K = IJ 인 J 를 대표로 삼는다. 출처는 이 정리와, 노름이 주어진 정수보다 작은 아이디얼이 유한 개라는 Proposition 6.3.6 으로 류군이 유한하다는 것을 얻는다. Example 7.1.3 은 ℚ(i) 에서 4/π < 2 로 류군이 자명함을 보이는 것으로 예시 '한계가 2 보다 작은 이차 수체'에 들어 있다. Lemma 7.3.1 은 한계 이하의 소수 위의 소 아이디얼들이 류군을 생성한다는 것으로 (2)에 해당하고, 증명도 대표를 소 아이디얼로 분해하는 것이다. Example 7.3.2 와 7.3.3 은 ℚ(i) 와 ℚ(√5) 에서 한계가 3 보다 작다고만 어림하고 2 를 분해해 류군이 자명함을 얻는다. 7.2절의 목록에는 그 예시의 여덟 체와 반례의 ℚ(√7) 이 판별식으로 적혀 있다."
   - ref: chen-napkin
     loc: "Minkowski bound and class groups 장, The class group is finite 절 alg-NT/classgrp.tex:580–659(노름으로 고쳐 쓴 부등식 :621–626, Corollary [Finiteness of class group] 과 증명 :628–659); Computation of class numbers 절, ℚ(√−67) 의 명제와 증명 :672–707, ℤ[i] 의 정리와 증명 :709–724, ℤ[√7] 의 명제와 증명 :728–748; 문제 :1176–1194"
     checked: original
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "Lemma 95 (iii)이 (1)이다. 증명은 역원인 류의 아이디얼에서 노름이 작은 원소를 찾아 나누는 것으로 이 항목과 같은 길이다. Example 1 은 ℚ(√2) 의 류수가 1 이라는 것이고 예시 '한계가 2 보다 작은 이차 수체'에 들어 있다. Example 2 는 ℚ(√−5) 의 류수가 2 라는 것이고 예시 '소 아이디얼 하나로 정해지는 류군'과 같은 체를 다룬다."
   - ref: mathlib4-number-fields
-    loc: "Mathlib/NumberTheory/NumberField/ClassNumber.lean:59–71, minkowskiNormBound, :96–117, exists_ideal_in_class_of_norm_le, :129–143, isPrincipalIdealRing_of_isPrincipal_of_norm_le_of_isPrime, :144–185, isPrincipalIdealRing_of_isPrincipal_of_pow_le_of_mem_primesOver_of_mem_Icc, :211–221, isPrincipalIdealRing_of_abs_discr_lt"
+    loc: "Mathlib/NumberTheory/NumberField/ClassNumber.lean:59–71, minkowskiNormBound, :92–94, classNumber_eq_one_iff, :96–117, exists_ideal_in_class_of_norm_le, :129–143, isPrincipalIdealRing_of_isPrincipal_of_norm_le_of_isPrime, :145–183, isPrincipalIdealRing_of_isPrincipal_of_pow_le_of_mem_primesOver_of_mem_Icc, :211–221, isPrincipalIdealRing_of_abs_discr_lt"
     checked: original
-    note: "minkowskiNormBound 가 𝖡_K 이고, exists_ideal_in_class_of_norm_le 가 (1), isPrincipalIdealRing_of_isPrincipal_of_norm_le_of_isPrime 이 (3)의 한 방향이다. 그다음 정리는 살펴볼 소 아이디얼을 민코프스키 한계 이하의 소수 위에서 찾는 꼴로, (2)의 (ii)와 이어진다. (3)의 𝖡_K < 2 인 경우를 판별식의 부등식으로 고쳐 쓴 것이 isPrincipalIdealRing_of_abs_discr_lt 이고, 예시 '판별식이 작은 삼차체'는 차수가 3 일 때의 그 부등식이다."
+    note: "minkowskiNormBound 가 𝖡_K 이고, exists_ideal_in_class_of_norm_le 가 (1), isPrincipalIdealRing_of_isPrincipal_of_norm_le_of_isPrime 이 (3)의 한 방향이다. classNumber_eq_one_iff 는 류수가 1 인 것과 정수환이 주 아이디얼 정역인 것이 같은 말이라는 정리로, (3)의 마지막 문장이 그 한 방향을 담는다. 그다음 정리는 살펴볼 소 아이디얼을 민코프스키 한계 이하의 소수 위에서 찾는 꼴로, (2)의 (ii)와 이어진다. (3)의 𝖡_K < 2 인 경우를 판별식의 부등식으로 고쳐 쓴 것이 isPrincipalIdealRing_of_abs_discr_lt 이고, 예시 '판별식이 작은 삼차체'는 차수가 3 일 때의 그 부등식이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

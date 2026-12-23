@@ -11,17 +11,21 @@ proof: full
 requires: [set, subset, function, mathematical-induction, real-number-arithmetic, order-properties-of-reals, absolute-value, power-of-a-real-number, nth-root, factorial, definition-of-pi, real-function-space, derivative, riemann-integral, oriented-integral, additivity-of-the-integral, linearity-of-the-integral, antiderivative-and-integral-of-power, power-function-is-continuous, continuity-of-maps-into-rn, euclidean-metric-on-rn, open-ball, rn-identifications-and-concatenation, closed-box-in-rn, set-of-content-zero, jordan-measurable-set, integral-over-a-jordan-measurable-set, riemann-integral-on-a-box, riemann-integral-on-a-box-in-low-dimensions, fubini-theorem-on-a-box, iterated-integrals-on-a-box, area-of-a-disc, polar-cylindrical-and-spherical-cubes, lattice-in-rn, minkowski-convex-body-theorem, minkowski-theorem-examples, norm-body]
 sources:
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, The trap box 절, alg-NT/classgrp.tex:522–531, Lemma [Size of the mousetrap] 과 그 뒤의 물음"
+    loc: "Minkowski bound and class groups 장, The trap box 절, alg-NT/classgrp.tex:472–500 의 그림, 520–531, Lemma [Size of the mousetrap] 과 그 뒤의 물음"
     checked: original
-    note: "Lemma 의 값이 이 항목의 (1)이다. 출처는 증명을 적지 않고 'take my word for it' 이라 하며, 바로 뒤의 물음에서 (r₁, r₂) = (2, 0) 과 (0, 1) 인 경우를 확인하게 한다. 그 두 경우가 이 항목의 예시 '마름모와 원판'이다."
+    note: "Lemma 의 값이 이 항목의 (1)이다. 출처는 증명을 적지 않고 'take my word for it' 이라 하며, 바로 뒤의 물음에서 (r₁, r₂) = (2, 0) 과 (0, 1) 인 경우를 확인하게 한다. 그 두 경우가 이 항목의 예시 '마름모와 원판'이다. 그림은 점 (a + b√2, a − b√2) 의 격자 위에 (2, 0) 인 경우의 집합을 그린 것이고, 이 항목의 마지막 예시가 같은 격자를 쓴다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "16절 Computing the ideal-class group in quadratic fields, 집합 C 의 부피 (p.97)"
+    loc: "16장 Computing the Ideal-Class Group in Quadratic Fields, 집합 C 의 부피 (p.97)"
     checked: original
     note: "출처는 t = n 인 경우의 부피의 값을 적고, 나머지 세부는 다른 책을 보라고 한다. (1)에 t = n 을 넣은 값과 같다."
   - ref: mathlib4-number-fields
-    loc: "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean, convexBodySumFactor (365–367줄) 과 convexBodySum_volume (376줄부터)"
+    loc: "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean, convexBodySumFactor (365–367줄) 과 convexBodySum_volume (374–425줄)"
     checked: original
     note: "형식 증명은 부피를 exp(−ρ) 의 적분으로 바꾸고 좌표마다의 적분의 곱으로 나눈 뒤 감마함수로 계산한다. 이 항목은 좌표를 하나씩 더하는 귀납으로 유한한 상자 위의 리만 적분만 쓴다."
+  - ref: stein-algebraic-number-theory
+    loc: "20장 Exercises, 31 의 (b), (c) (p.206)"
+    checked: original
+    note: "t = 1 인 집합의 부피를 구하는 문제이다. (b)는 평면 좌표를 극좌표로 바꾸어 적분 D_{ℓ,m}(t) 로 쓰고, (c)는 실수 좌표 하나나 평면 좌표 하나를 떼어 내는 두 점화식을 보인 뒤 귀납으로 D_{ℓ,m}(t) 의 값을 얻으라고 한다. 이 항목의 증명도 좌표를 하나씩 더하는 귀납과 원판 위의 극좌표를 쓴다. 이 항목은 극좌표로 한꺼번에 바꾸지 않고 평면 좌표를 더할 때마다 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

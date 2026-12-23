@@ -14,6 +14,10 @@ sources:
     loc: "6.1절 Viewing O_K as a Lattice in a Real Vector Space, Lemma 6.1.2 와 Lemma 6.1.3 (p.70)"
     checked: original
     note: "Lemma 6.1.2 는 L 의 부분공간 위상이 이산위상인 것과 모든 H > 0 에서 성분의 절댓값이 H 이하인 L 의 원소가 유한 개인 것이 같은 말임을 콤팩트성으로 증명한다. 이 항목은 뒤의 조건을 정의로 삼고, 0 가까이에 다른 원소가 없다는 조건과 같음을 (1)에서 좁은 칸으로 나누어 증명한다. (2)의 길이가 부분공간의 차원이라는 부분이 Lemma 6.1.3 이다. 그 진술은 L 이 자유 아벨군이라고 가정하고, 증명은 L/M 이 무한이면 M 의 fundamental domain 에 드는 L 의 원소가 무한히 많다는 것이다. 이 항목은 같은 생각을 잉여류마다 기본 칸의 원소가 있다는 꼴로 쓰고, 기저가 있다는 것까지 부분가군 정리로 얻는다."
+  - ref: chen-napkin
+    loc: "Minkowski bound and class groups 장, Optional: Proof that 𝒪_K is a free ℤ-module 절의 Third proof 소절, alg-NT/classgrp.tex:1013–1117"
+    checked: original
+    note: "정수환이 자유 ℤ-가군이라는 것의 세 번째 증명이다. 0 이 아닌 원소가 들지 않는 0 둘레의 공이 있다는 조건에서 시작하는데, 이것이 (1)의 조건이다. 출처는 격자에 들지 않는 원소를 격자의 원소만큼 옮겨 좌표의 절댓값이 1/2 이하가 되게 한 뒤 기저의 원소와 바꾸어 격자의 mesh 를 절반 이하로 줄이는 일을 되풀이한다. 이 항목은 옮긴 원소가 유한 개라는 것에서 지표가 유한함을 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,19 +11,19 @@ requires: [number-field, embeddings-of-a-number-field, signature-of-a-number-fie
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "7.1절 The Class Group, 함수 σ 의 정의와 Lemma 7.1.7 p.80, 그 증명과 Lemma 7.1.8 p.81"
+    loc: "6.1.1 소절 A Determinant, Example 6.1.5 와 그 뒤의 ℤ[√2] 의 계산 pp.70–71; 7.1절 The Class Group, 함수 σ 의 정의와 Lemma 7.1.7 p.80, 그 증명과 Lemma 7.1.8 p.81"
     checked: original
-    note: "Lemma 7.1.7 과 7.1.8 이 (4)이다. 출처는 실수부를 모두 적은 뒤 허수부를 모두 적고, 이 항목은 매장마다 실수부와 허수부를 이웃하게 적는다. Lemma 7.1.7 의 증명은 정수 기저의 상을 행으로 하는 행렬에 세 단계의 열 연산을 하고, 이 항목은 행마다의 선형성으로 행 두 개씩 바꾼다. Lemma 7.1.8 은 분수 아이디얼에 대해 진술하고, 부분격자의 지표를 써서 정수환의 경우에서 얻는다. 이 항목은 아이디얼의 ℤ-기저에 (3)을 바로 쓴다."
+    note: "Lemma 7.1.7 과 7.1.8 이 (4)이다. 출처는 실수부를 모두 적은 뒤 허수부를 모두 적고, 이 항목은 매장마다 실수부와 허수부를 이웃하게 적는다. Lemma 7.1.7 의 증명은 정수 기저의 상을 행으로 하는 행렬에 세 단계의 열 연산을 하고, 이 항목은 행마다의 선형성으로 행 두 개씩 바꾼다. Lemma 7.1.8 은 분수 아이디얼에 대해 진술하고, 부분격자의 지표를 써서 정수환의 경우에서 얻는다. 이 항목은 아이디얼의 ℤ-기저에 (3)을 바로 쓴다. 6.1.1 소절은 모든 매장의 값을 ℂⁿ 에 적는 함수로 ℤ[i] 와 ℤ[√2] 의 정수 기저의 행렬식 −2i 와 −2√2 를 계산한다. 예시 '이차 수체의 정수환 둘'이 같은 두 체를 ℝ² 에서 계산한다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, The signature of a number field 절, 정의 alg-NT/classgrp.tex:335–357, Example [Example of canonical embedding] :358–381, 정수환의 격자의 보조정리 :385–394, 아이디얼의 격자의 보조정리 :396–409; 장 끝의 문제 :1152–1160"
+    loc: "Minkowski bound and class groups 장, The discriminant of a number field 절, ℤ[√2] 의 격자 alg-NT/classgrp.tex:89–159; The signature of a number field 절, 정의 alg-NT/classgrp.tex:335–357, Example [Example of canonical embedding] :358–381, 정수환의 격자의 보조정리 :385–394, 아이디얼의 격자의 보조정리 :396–409; 장 끝의 문제 :1152–1160"
     checked: original
-    note: "출처는 실매장의 값과 복소수인 값을 늘어놓은 함수를 'canonical embedding' 이라 하고, 이어서 복소수마다 실수부와 허수부로 나누어 ℝⁿ 으로 옮긴다. 두 함수를 합성한 것이 이 항목의 𝗏_K 이고 좌표의 차례도 같다. 이름 '표준 매장'은 이것을 옮긴 것이다. 정수환의 격자의 'mesh' 에 관한 보조정리는 (4)의 (ii)이고 증명은 장 끝의 문제로 돌린다. 아이디얼의 격자에 관한 보조정리는 (4)의 (i)이고 증명의 개요만 적는다. 예는 2 의 세제곱근을 붙인 수체로, 이 항목의 예시와 같은 수체이다."
+    note: "출처는 실매장의 값과 복소수인 값을 늘어놓은 함수를 'canonical embedding' 이라 하고, 이어서 복소수마다 실수부와 허수부로 나누어 ℝⁿ 으로 옮긴다. 두 함수를 합성한 것이 이 항목의 𝗏_K 이고 좌표의 차례도 같다. 이름 '표준 매장'은 이것을 옮긴 것이다. 정수환의 격자의 'mesh' 에 관한 보조정리는 (4)의 (ii)이고 증명은 장 끝의 문제로 돌린다. 아이디얼의 격자에 관한 보조정리는 (4)의 (i)이고 증명의 개요만 적는다. 예는 2 의 세제곱근을 붙인 수체로, 이 항목의 예시와 같은 수체이다. 앞의 절은 ℤ[√2] 의 격자를 그려 mesh 가 2√2 임을 계산하고, K 의 점은 ℝ² 에서 조밀하지만 𝒪_K 의 점은 격자를 이룬다고 적는다. 예시 '이차 수체의 정수환 둘'의 앞부분과 반례 'ℚ(√2) 전체의 상'이 같은 체를 다룬다."
   - ref: wright-theory-of-algebraic-numbers
     loc: "16장 Computing the Ideal-Class Group in Quadratic Fields, 함수 ψ 의 정의 p.97, Fact 4, Fact 5 와 증명 pp.98–99"
     checked: original
     note: "ψ 는 좌표의 차례까지 𝗏_K 와 같다. Fact 4 가 (2), Fact 5 의 증명의 앞부분이 (3), Fact 5 가 (4)이다. 출처는 기저의 상을 행으로 하는 행렬에 열 연산을 해서 매장의 값의 행렬로 바꾸고, 격자의 지표가 아이디얼의 노름과 같다는 것과 정수환의 여부피를 따로 보인다."
   - ref: mathlib4-number-fields
-    loc: "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/Basic.lean:47, canonicalEmbedding, :219, mixedEmbedding_injective, :454, norm_eq_norm; Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean:190–198, covolume_idealLattice"
+    loc: "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/Basic.lean:47, canonicalEmbedding, :219, mixedEmbedding_injective, :454, norm_eq_norm; Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean:189–198, covolume_idealLattice"
     checked: original
     note: "출처의 canonicalEmbedding 은 모든 매장의 값을 늘어놓은 ℂ 값 함수이고, 이 항목의 𝗏_K 에 해당하는 것은 mixedEmbedding 이다. norm_eq_norm 은 (2), covolume_idealLattice 는 분수 아이디얼에 대한 (4)의 (i)에 해당한다."
 status: reviewed

@@ -17,7 +17,7 @@ sources:
   - ref: chen-napkin
     loc: "Minkowski bound and class groups 장, Minkowski's theorem 절, alg-NT/classgrp.tex:414–453, 정리와 그 뒤의 물음과 증명 개요"
     checked: original
-    note: "Napkin 은 부피가 2ⁿd 를 넘는 (a)와, 같고 S 가 콤팩트인 (b)로 나누어 진술한다. 이 항목의 (1), (2)와 같은 나눔이다. 바로 뒤의 물음이 0 이 S 의 원소라는 것을 가정하지 않아도 되는 까닭을 묻는다. (b)의 증명 개요는 S 를 조금 늘인 S_ε 에 (a)를 쓰라고만 하고 '(why?)' 로 끝난다."
+    note: "Napkin 은 부피가 2ⁿd 를 넘는 (a)와, 같고 S 가 콤팩트인 (b)로 나누어 진술한다. 이 항목의 (1), (2)와 같은 나눔이다. 바로 뒤의 물음이 0 이 S 의 원소라는 것을 가정하지 않아도 되는 까닭을 묻는다. (b)의 증명 개요는 (1 + ε)S 에 (a)를 써서 그 안의 0 이 아닌 격자의 점의 집합 S_ε 이 공집합이 아닌 유한집합임을 얻고, 모든 ε 에서 S_ε 에 드는 점이 있어 그 점이 S 에 든다고 한다. 그런 점이 있는 까닭은 '(why?)' 라고 적어 독자에게 묻는다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean, exists_ne_zero_mem_lattice_of_measure_mul_two_pow_lt_measure (65줄부터), exists_ne_zero_mem_lattice_of_measure_mul_two_pow_le_measure (91줄부터)"
     checked: original

@@ -17,15 +17,15 @@ sources:
   - ref: wright-theory-of-algebraic-numbers
     loc: "14장 Ramification in Cyclotomic Number Fields, Theorem 91 pp.84–85"
     checked: original
-    note: "원분체에서 소수가 어떻게 분해되는지를 위수로 적은 정리이다. 이 항목은 노름이 작은 소 아이디얼을 찾는 데 같은 내용의 항목을 인용한다."
+    note: "원분체에서 소수가 어떻게 분해되는지를 위수로 적은 정리이다. 이 항목은 노름이 작은 소 아이디얼을 찾는 데 같은 내용의 항목을 인용한다. 출처의 증명은 다른 책을 가리킨다."
   - ref: stein-algebraic-number-theory
-    loc: "7.3절 More About Computing Class Groups, Lemma 7.3.1 과 계산 순서 p.84"
+    loc: "7.3절 More About Computing Class Groups, Lemma 7.3.1 과 계산 순서, Example 7.3.2 p.84; 20장 Exercises, 23 p.204"
     checked: original
-    note: "민코프스키 한계 이하의 소수를 분해해 소 아이디얼의 류가 생성하는 군을 찾는 순서이다. 이 항목은 그 순서를 원분체에 쓴다."
+    note: "민코프스키 한계 이하의 소수를 분해해 소 아이디얼의 류가 생성하는 군을 찾는 순서이다. 이 항목은 그 순서를 원분체에 쓴다. Example 7.3.2 의 ℚ(i) 는 (1)의 n = 4 인 체이다. 연습문제 23 은 13번째 원분체에서 작은 소수들을 분해하고, 소 아이디얼의 개수와 법 13 에서의 위수 사이의 관계를 추측하게 한다."
   - ref: mathlib4-number-fields
-    loc: "Mathlib/NumberTheory/NumberField/ClassNumber.lean:185–209, isPrincipalIdealRing_of_isPrincipal_of_lt_or_isPrincipal_of_mem_primesOver_of_mem_Icc"
+    loc: "Mathlib/NumberTheory/NumberField/ClassNumber.lean:185–209, isPrincipalIdealRing_of_isPrincipal_of_lt_or_isPrincipal_of_mem_primesOver_of_mem_Icc, :231–233, Rat.classNumber_eq"
     checked: original
-    note: "갈루아 수체에서는 민코프스키 한계 이하의 소수 p 마다 p 위의 소 아이디얼 하나만 보면 된다는 정리이다. 그 하나의 노름이 한계보다 크거나 그 하나가 주 아이디얼이면 정수환이 주 아이디얼 정역이다. (4)에서 23 위의 소 아이디얼 하나의 생성원만 찾는 까닭이 이것과 같다."
+    note: "갈루아 수체에서는 민코프스키 한계 이하의 소수 p 마다 p 위의 소 아이디얼 하나만 보면 된다는 정리이다. 그 하나의 노름이 한계보다 크거나 그 하나가 주 아이디얼이면 정수환이 주 아이디얼 정역이다. (4)에서 23 위의 소 아이디얼 하나의 생성원만 찾는 까닭이 이것과 같다. Rat.classNumber_eq 는 유리수체의 류수가 1 이라는 정리로, (1)의 n = 1, 2 인 경우이다."
   - ref: best-et-al-flt-regular-primes
     loc: "1절 pp.36:1–36:2; 3절 끝 p.36:5"
     checked: original

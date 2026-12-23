@@ -11,17 +11,21 @@ proof: full
 requires: [set, subset, function, image-and-preimage, real-number-arithmetic, real-order-axioms, order-properties-of-reals, absolute-value, power-of-a-real-number, square-root-exists, finite-sum-of-vectors, finite-product-of-reals, real-function-space, vector-space, norm-in-inner-product-space, weighted-am-gm-inequality, linear-map, matrix-vector-product, matrix-of-a-linear-map, determinant, determinant-of-triangular-matrix, diagonalizable, continuity-of-sum-and-product, power-function-is-continuous, composition-of-continuous-maps, continuity-agrees-with-analysis, continuity-of-maps-into-rn, euclidean-metric-on-rn, open-ball, open-set-in-metric-space, compact-metric-closed-and-bounded, continuous-image-of-compact, heine-borel-in-rn, convex-set, rn-identifications-and-concatenation, closed-box-in-rn, set-of-content-zero, jordan-measurable-set, jordan-measurable-set-operations, region-between-two-graphs, volume-under-linear-map, minkowski-convex-body-theorem]
 sources:
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, The trap box 절, alg-NT/classgrp.tex:457–467 의 정의, 502–519 의 설명과 Lemma [Effect of the mousetrap], 522–526 의 Lemma [Size of the mousetrap]"
+    loc: "Minkowski bound and class groups 장, The trap box 절, alg-NT/classgrp.tex:457–467 의 정의, 502–519 의 설명과 Lemma [Effect of the mousetrap], 520–526 의 Lemma [Size of the mousetrap]"
     checked: original
-    note: "출처는 수체의 매장을 써서 같은 집합을 정하고, 산술–기하 평균 부등식으로 (3)에 해당하는 부등식을 얻는다. 둘째 Lemma 는 이 집합이 'a convex, compact, centrally symmetric set' 이고 그 부피가 얼마인지를 말하며, 증명 대신 'This is again some geometry I won't do' 라고 적는다. 이 항목은 수체 없이 정수의 쌍 (r, s) 만으로 집합을 정한다."
+    note: "출처는 실수 r₁ 개와 복소수 r₂ 개로 된 점에 대해 같은 집합을 정하고, 수체의 매장으로 옮긴 원소가 이 집합에 들면 노름이 작다는 것을 산술–기하 평균 부등식으로 얻는다. 그 부등식이 (3)에 해당한다. 둘째 Lemma 는 이 집합이 'a convex, compact, centrally symmetric set' 이고 그 부피가 얼마인지를 말하며, 증명 대신 'This is again some geometry I won't do' 라고 적는다. 이 항목은 수체 없이 정수의 쌍 (r, s) 만으로 집합을 정한다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "16절 Computing the ideal-class group in quadratic fields, Fact 3 뒤의 집합 C (p.97)"
+    loc: "16장 Computing the Ideal-Class Group in Quadratic Fields, Fact 3 뒤의 집합 C (p.97)"
     checked: original
     note: "출처의 C 는 이 항목의 집합에서 t = n 인 경우이다. 출처는 C 가 콤팩트이고 볼록이며 대칭임을 어렵지 않다고만 하고, 산술–기하 평균 부등식을 평면 좌표의 길이를 두 번씩 넣은 열에 쓴다. 이 항목의 (3)의 증명도 같은 열을 쓴다. 출처의 기호 ρ 는 좌표의 곱이고, 이 항목의 ρ 는 절댓값의 합이다."
   - ref: mathlib4-number-fields
-    loc: "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean, convexBodySumFun (262–263줄) 과 그 성질 (265–313줄), convexBodySum (315–317줄), convexBodySum_neg_mem, convexBodySum_convex, convexBodySum_isBounded, convexBodySum_compact (339–363줄)"
+    loc: "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean, convexBodySumFun (261–263줄) 과 그 성질 (265–313줄), convexBodySum (315–317줄), convexBodySum_neg_mem, convexBodySum_convex, convexBodySum_isBounded, convexBodySum_compact (339–363줄), exists_ne_zero_mem_ideal_of_norm_le 의 증명 끝의 산술–기하 평균 부등식 (605–612줄)"
     checked: original
-    note: "형식 증명은 합을 convexBodySumFun 이라는 함수로 두고 삼각부등식과 동차성을 보인 뒤 볼록과 콤팩트를 얻는다. 이 항목의 (1)도 같은 순서이다."
+    note: "형식 증명은 합을 convexBodySumFun 이라는 함수로 두고 삼각부등식과 동차성을 보인 뒤 볼록과 콤팩트를 얻는다. 이 항목의 (1)도 같은 순서이다. (3)의 부등식은 따로 진술하지 않고, 노름이 작은 원소를 찾는 정리의 증명 안에서 쓴다."
+  - ref: stein-algebraic-number-theory
+    loc: "20장 Exercises, 31 의 (a) (pp.205–206)"
+    checked: original
+    note: "연습문제의 S 는 이 항목의 집합에서 t = 1 인 경우이고, 실수부를 모두 적은 뒤 허수부를 모두 적는 좌표를 쓴다. (a)는 S 가 볼록이라는 것과 좌표의 곱의 최댓값이 n⁻ⁿ 이라는 것을 보이라는 문제로, (1)의 볼록과 (3)에 t = 1 을 넣은 것에 해당한다. 힌트는 볼록에 삼각부등식을, 곱에 산술–기하 평균 부등식을 쓰라고 하며, 이 항목도 그렇게 한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

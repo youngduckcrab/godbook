@@ -15,17 +15,17 @@ sources:
     checked: original
     note: "Theorem 이 (1)이다. 출처는 K 의 원소의 노름을 절댓값 없이 적고, 이 항목은 절댓값을 적는다. 출처의 M_K 가 이 항목의 𝖡_K 이다. 증명의 길은 같다. 출처는 격자의 mesh 가 상자의 부피의 2 의 n제곱분의 1 이 되도록 상자의 크기를 고르고 민코프스키 정리를 쓴다."
   - ref: stein-algebraic-number-theory
-    loc: "7.1절 The Class Group, Theorem 7.1.2 와 M_K 의 식 p.78, 그 증명 pp.81–82; 20장 Exercises, 31 pp.205–206"
+    loc: "7.1절 The Class Group, Theorem 7.1.2 와 M_K 의 식 p.78, 그 증명 pp.81–82; 8.1절 The Group of Units, 가역원을 찾는 논법의 집합 S 와 원소 a pp.90–91; 20장 Exercises, 31 pp.205–206"
     checked: original
-    note: "출처는 분수 아이디얼 I 의 역에서 노름이 작은 원소를 찾아 류의 대표를 얻는 증명 안에서 이 논법을 쓴다. 볼록집합 S 를 정하지 않고 일반적으로 진행한 뒤, 정리에 적은 상수를 주는 S 를 고르는 일은 'which we leave as an exercise' 라며 남긴다. 연습문제 31 이 그 S 를 주는데, 절댓값의 합이 정하는 볼록체에서 합의 상한이 1 인 것이다. 이 항목도 같은 모양의 볼록체를 쓴다."
+    note: "출처는 분수 아이디얼 I 의 역에서 노름이 작은 원소를 찾아 류의 대표를 얻는 증명 안에서 이 논법을 쓴다. 볼록집합 S 를 정하지 않고 일반적으로 진행한 뒤, 정리에 적은 상수를 주는 S 를 고르는 일은 'which we leave as an exercise' 라며 남긴다. 연습문제 31 이 그 S 를 주는데, 절댓값의 합이 정하는 볼록체에서 합의 상한이 1 인 것이다. 이 항목도 같은 모양의 볼록체를 쓴다. 8.1절은 곱을 정해 놓은 양수 c_1, …, c_{r+s} 마다 매장의 값의 절댓값이 차례로 c_i 이하인 0 이 아닌 정수환의 원소를 얻는 것으로, (2)와 같은 종류이다. 출처는 구간과 원판의 곱인 집합에 민코프스키 정리를 쓰고, 그때 노름의 상한은 √|d_K|·(2/π)^s 이다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "16장 Computing the Ideal-Class Group in Quadratic Fields, Lemma 95 (iii) 와 그 뒤의 상수 p.91, 식 (5) p.96, 식 (8) p.99; 17장 Structure of the Group of Units in a Number Ring, Theorem 104 p.112, 식 (12)–(14) p.113"
+    loc: "16장 Computing the Ideal-Class Group in Quadratic Fields, Lemma 95 (iii) 와 그 뒤의 상수 p.91, 식 (5) p.96 과 그 증명의 줄거리 p.97, 식 (8) p.99; 17장 Structure of the Group of Units in a Number Ring, Theorem 104 p.112, 식 (12)–(14) p.113"
     checked: original
-    note: "식 (8)이 (1)이고, 출처는 λ 로 적은 상수를 'Minkowski’s constant' 라 부른다. 민코프스키 정리에서 나오는 식 (5)의 증명은 다른 책을 가리킨다. 17장의 식 (14)는 정수환에서 매장의 값마다 따로 정한 상한을 만족하는 영이 아닌 원소를 찾는 것으로 (2)와 같은 종류이다. 출처는 이것을 일차식에 관한 민코프스키의 정리(Theorem 104)에서 얻고, 상한들의 곱을 판별식의 절댓값의 제곱근 이상으로 잡는다. 이 항목은 (1)과 같은 볼록체를 늘여서 얻는다."
+    note: "식 (8)이 (1)이고, 출처는 λ 로 적은 상수를 'Minkowski’s constant' 라 부른다. 식 (5)의 증명은 p.97 에 줄거리를 적고 나머지는 다른 책을 가리킨다. 17장의 식 (14)는 정수환에서 매장의 값마다 따로 정한 상한을 만족하는 영이 아닌 원소를 찾는 것으로 (2)와 같은 종류이다. 출처는 이것을 일차식에 관한 민코프스키의 정리(Theorem 104)에서 얻고, 상한들의 곱을 2 와 판별식의 절댓값의 제곱근 가운데 큰 수로 잡는다. 이 항목은 (1)과 같은 볼록체를 늘여서 얻는다."
   - ref: mathlib4-number-fields
-    loc: "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean:581–615, exists_ne_zero_mem_ideal_of_norm_le; Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean:200–247, exists_ne_zero_mem_ideal_of_norm_le_mul_sqrt_discr, :249–257, exists_ne_zero_mem_ringOfIntegers_of_norm_le_mul_sqrt_discr"
+    loc: "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean:474–491, exists_ne_zero_mem_ideal_lt, :576–612, exists_ne_zero_mem_ideal_of_norm_le; Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean:200–247, exists_ne_zero_mem_ideal_of_norm_le_mul_sqrt_discr, :249–257, exists_ne_zero_mem_ringOfIntegers_of_norm_le_mul_sqrt_discr"
     checked: original
-    note: "Discriminant/Basic.lean 의 두 정리가 (1)과, (1)에서 I 가 정수환인 경우이다. 앞의 것은 분수 아이디얼에 대해 진술한다. 출처도 콤팩트인 볼록집합에 대한 민코프스키 정리를 쓴다."
+    note: "Discriminant/Basic.lean 의 두 정리가 (1)과, (1)에서 I 가 정수환인 경우이다. 앞의 것은 분수 아이디얼에 대해 진술한다. 출처도 콤팩트인 볼록집합에 대한 민코프스키 정리를 쓴다. exists_ne_zero_mem_ideal_lt 는 매장의 값마다 상한을 따로 두는 정리로 (2)와 같은 종류이고, 볼록체로 구간과 원판의 곱 convexBodyLT 를 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

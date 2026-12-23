@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "이 항목의 계산 순서는 출처가 Lemma 7.3.1 뒤에 적은 순서와 같다. 출처는 민코프스키 한계 이하의 소수를 분해해 나오는 소 아이디얼을 모두 늘어놓고, 그 류가 생성하는 군을 찾는다. (4)의 두 체는 Example 7.3.4 와 Example 7.1.4 의 체이다. 출처는 √−6 의 체에서 두 소 아이디얼의 곱이 √−6 이 생성하는 아이디얼임을, √10 의 체에서 3 위의 두 소 아이디얼의 류가 같음을 보여 류수 2 를 얻는다. 연습 22 는 세제곱근 2 를 붙인 체에서 2, 3, 5 를 분해하라는 문제이고, (2)의 (ii)가 그 가운데 2 와 3 의 분해를 쓴다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, Computation of class numbers 절 alg-NT/classgrp.tex:661–834(ℚ(√−67) 의 명제와 증명 :672–707, ℚ(√−17) 의 명제와 증명 :773–819)"
+    loc: "Minkowski bound and class groups 장, Computation of class numbers 절 alg-NT/classgrp.tex:661–834(ℚ(√−67) 의 명제와 증명 :672–707, ℚ(√−17) 의 명제와 증명 :773–819); 장 끝의 문제 :1135–1140"
     checked: original
-    note: "소수의 분해로 류군을 구하는 이차 수체의 예들이다. ℚ(√−67) 에서는 한계 이하의 소수 2, 3, 5 가 모두 소 아이디얼을 생성해 류수가 1 이고, (2)의 (i)은 삼차체에서 같은 일이 생기는 예이다. ℚ(√−17) 에서는 노름이 2 와 3 인 소 아이디얼이 주 아이디얼이 아니라는 데서 시작해 류군이 위수 4 인 순환군임을 얻는다."
+    note: "소수의 분해로 류군을 구하는 이차 수체의 예들이다. ℚ(√−67) 에서는 한계 이하의 소수 2, 3, 5 가 모두 소 아이디얼을 생성해 류수가 1 이고, (2)의 (i)은 삼차체에서 같은 일이 생기는 예이다. ℚ(√−17) 에서는 노름이 2 와 3 인 소 아이디얼이 주 아이디얼이 아니라는 데서 시작해 류군이 위수 4 인 순환군임을 얻는다. 장 끝의 문제는 ℚ(√−31) 의 류군을 구하라는 것이고 힌트에 원소가 셋인 군이라고 적혀 있다. (3)의 류군도 원소가 셋이다."
   - ref: chen-napkin
     loc: "The ring of integers 장, Norms and traces 절, Example [Norm of a + b∛2 + c∛4] alg-NT/norm-trace.tex:83–94"
     checked: original

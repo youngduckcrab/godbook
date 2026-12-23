@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 (2)를 따로 진술하지 않고, Lemma 7.1.5 의 증명 안에서 ½S 에서 V/L 로 가는 함수가 단사이면 ½S 의 부피가 V/L 의 부피 이하라는 꼴로 쓴다. 출처가 그 Lemma 에 붙인 이름은 'Blichfeld' 이고, 그 내용은 이 사이트의 민코프스키 볼록체 정리이다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, Minkowski's theorem 절, alg-NT/classgrp.tex:431–453 의 증명 개요"
+    loc: "Minkowski bound and class groups 장, Minkowski's theorem 절, alg-NT/classgrp.tex:431–453 의 증명 개요; 장 끝의 문제 [China TST 1998] :1142–1149"
     checked: original
-    note: "Napkin 은 n = 2, 격자 ℤ² 인 경우에 평면을 2 × 2 정사각형으로 잘라 한곳에 겹쳐 놓으면 넓이가 4 보다 큰 집합의 두 점이 만난다고 설명한다. 이 항목의 증명과 직관은 같은 생각을 기본 칸으로 쓴 것이다."
+    note: "Napkin 은 n = 2, 격자 ℤ² 인 경우에 평면을 2 × 2 정사각형으로 잘라 한곳에 겹쳐 놓으면 넓이가 4 보다 큰 집합의 두 점이 만난다고 설명한다. 이 항목의 증명과 직관은 같은 생각을 기본 칸으로 쓴 것이다. 장 끝의 문제는 넓이가 n 보다 큰 다각형을 평행이동해 격자점을 n + 1 개 이상 품게 할 수 있음을 보이라는 것이다. n = 1 인 경우는 다각형과 격자 ℤ² 에 대한 (2)이고, 힌트는 민코프스키 정리의 (a)의 증명을 따라 하라고 한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
