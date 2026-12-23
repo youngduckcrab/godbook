@@ -1,0 +1,10 @@
+type: paper
+authors: [Mauro Di Nasso, Lorenzo Luperi Baglini]
+title: "A van der Waerden-free proof of Rado's theorem"
+edition: "arXiv v2 (2026-08-11)"
+year: 2026
+url: https://arxiv.org/abs/2511.14660
+arxiv: "2511.14660"
+access: open
+license: CC BY 4.0
+note: "인쇄 쪽 = PDF 쪽. 4.2절 The principle of compactness(p.7–8)가 유한 색칠의 콤팩트성을 색칠 전체의 곱공간과 티호노프 정리로 증명한다. sha256(PDF): b6d52a9ad59a3559d5cf8af1d7a7675675365587c256a1a9a7aab83a462a6590"
