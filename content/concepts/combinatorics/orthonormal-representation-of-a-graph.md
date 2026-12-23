@@ -12,11 +12,11 @@ sources:
   - ref: lavi-sason-shannon-capacity
     loc: "2.3 The Lovász ϑ-function of graphs, Definition 2.25와 뒤의 문단, Definition 2.26, Figure 1, p. 13; Theorem 2.16, p. 14"
     checked: original
-    note: "Definition 2.25 는 ℝ^d 의 0 이 아닌 벡터로 orthogonal representation 을, 길이가 1 인 벡터로 orthonormal representation 을 정한다. 뒤의 문단은 인접한 두 꼭짓점의 벡터에는 조건이 없다고 밝힌다. 출처는 ϑ(G) 의 최솟값을 이루는 단위벡터 c 를 handle 이라 하고, 이 항목은 모든 벡터와의 내적이 0 이 아닌 단위벡터를 모두 손잡이라 한다. 출처의 표현은 ℝ^d 안에 있고 이 항목은 아무 내적공간을 허락한 뒤 (3)에서 ℝ^d 로 옮긴다. Theorem 2.16 은 ϑ(G ⊠ H) = ϑ(G)ϑ(H) 를 진술한다. (4)는 그 가운데 ≤ 쪽에 쓰는 표현을 만드는 단계이다."
+    note: "Definition 2.25 는 ℝ^d 의 0 이 아닌 벡터로 orthogonal representation 을, 길이가 1 인 벡터로 orthonormal representation 을 정한다. 뒤의 문단은 인접한 두 꼭짓점의 벡터에는 조건이 없다고 밝힌다. 출처는 ϑ(G) 의 최솟값을 이루는 단위벡터 c 를 handle 이라 하고, 이 항목은 모든 벡터와의 내적이 0 이 아닌 단위벡터를 모두 손잡이라 한다. 출처의 표현은 ℝ^d 안에 있고 이 항목은 아무 내적공간을 허락한 뒤 (3)에서 ℝ^d 로 옮긴다. Theorem 2.16 은 ϑ(G ⊠ H) = ϑ(G)ϑ(H) 를 진술한다. (4)는 그 가운데 ≤ 쪽에 쓰는 표현을 만드는 단계이다. Figure 1 은 5-사이클의 표현을 우산으로 그리고 'Lovász umbrella' 라 부른다."
   - ref: sason-strongly-regular-friendship
     loc: "Definition 2.3, p. 3; Definition 2.4, p. 4"
     checked: original
-    note: "Definition 2.3 은 ℝ^d 의 단위벡터로 orthonormal representation 을 정한다. Definition 2.4 는 단위벡터 c 를 표현의 handle 이라 하고, ϑ(G) 를 정하는 식 안에서 꼭짓점에 걸친 최댓값 max 1/(cᵀu_i)² 을 쓴다. 이 최댓값이 이 항목의 값이다."
+    note: "Definition 2.3 은 ℝ^d 의 단위벡터로 orthonormal representation 을 정한다. Definition 2.4 는 단위벡터 c 를 표현의 handle 이라 하고, ϑ(G) 를 정하는 식 안에서 꼭짓점에 걸친 최댓값 max 1/(cᵀu_i)² 을 쓴다. 이 최댓값이 이 항목의 값이다. 이어서 코시–슈바르츠 부등식으로 ϑ(G) ≥ 1 이고 등호는 완전그래프일 때뿐이라고 적는데, 예시 '완전그래프의 표현'과 확인 질문 '값이 1인 표현이 있는 그래프는 무엇일까요?'가 이것을 값의 말로 다룬다. 최솟값을 구할 때는 d = |V| 로 두어도 된다고도 적는다. (3)의 d ≤ |V| + 1 은 손잡이의 자리까지 센 어림이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

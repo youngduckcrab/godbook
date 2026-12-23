@@ -10,13 +10,13 @@ summary: 두 그래프 G, G′ 의 강한 곱 G ⊠ G′ 은 꼭짓점의 순서
 requires: [set, subset, set-operations, cartesian-product, function, function-composition, injective-surjective-bijective, image-and-preimage, prime-number, well-ordering-principle, mathematical-induction, finite-set, number-of-elements-is-unique, image-of-finite-set, power-of-a-real-number, order-properties-of-reals, sum-over-a-finite-set, number-of-functions, graph, graph-isomorphism, subgraph, graph-coloring, graph-homogeneous-set]
 sources:
   - ref: lavi-sason-shannon-capacity
-    loc: "2.1.2 Graph operations, Definition 2.4와 식 (1), p. 5; 2.1.3 Basic graph invariants under isomorphism, Definition 2.6–2.8, Theorem 2.1, 2.2, Definition 2.11, p. 6; Appendix E, Remark E.1, p. 51"
+    loc: "2.1.2 Graph operations, Definition 2.4와 식 (1), p. 5; 2.1.3 Basic graph invariants under isomorphism, Definition 2.6–2.8, Theorem 2.1, 2.2, Definition 2.11, p. 6; 2.1.1 Terminology, Example 2.1, p. 5; 5절의 첫머리, p. 28; Appendix E, Remark E.1, p. 51"
     checked: original
-    note: "Definition 2.4 는 두 꼭짓점이 인접할 조건을 좌표마다 'either equal or adjacent' 라고 적고 세 경우로 나눈다. 식 (1)은 k 번 곱한 것을 G^k 로 쓴다. 이 항목은 길이 k 인 열을 꼭짓점으로 하는 그래프로 정하고 G^{⊠k} 로 쓰며, 곱을 되풀이한 것과 동형임을 (2)에서 증명한다. Theorem 2.1 이 (3)의 (i)이고, Theorem 2.2 는 유도 부분그래프와 생성 부분그래프에서 α 와 그 거듭제곱의 α 를 견주는 것으로 (4)의 (iii)의 두 경우에 해당한다. Definition 2.11 은 꼭짓점 집합을 덮는 clique 의 최소 개수를 정하고 그것이 여그래프의 채색수와 같다고 적는다. Remark E.1 은 서로소인 합 G + Ḡ 의 제곱에서 (a_i, b_i) 꼴의 쌍을 모아 안정집합을 얻는다. (6)과 같은 발상이다."
+    note: "Definition 2.4 는 두 꼭짓점이 인접할 조건을 좌표마다 'either equal or adjacent' 라고 적고 세 경우로 나눈다. 식 (1)은 k 번 곱한 것을 G^k 로 쓴다. 이 항목은 길이 k 인 열을 꼭짓점으로 하는 그래프로 정하고 G^{⊠k} 로 쓰며, 곱을 되풀이한 것과 동형임을 (2)에서 증명한다. Theorem 2.1 이 (3)의 (i)이고, Theorem 2.2 는 유도 부분그래프와 생성 부분그래프에서 α 와 그 거듭제곱의 α 를 견주는 것으로 (4)의 (iii)의 두 경우에 해당한다. Definition 2.11 은 꼭짓점 집합을 덮는 clique 의 최소 개수를 정하고 그것이 여그래프의 채색수와 같다고 적는다. Remark E.1 은 서로소인 합 G + Ḡ 의 제곱에서 (a_i, b_i) 꼴의 쌍을 모아 안정집합을 얻는다. (6)과 같은 발상이다. 예시 '5-사이클의 제곱에 있는 원소 5개인 안정집합'과 확인 질문 '5-사이클의 제곱의 안정집합은 원소가 5개를 넘을 수 있을까요?'의 두 값 α(C_5) = 2 와 둘째 거듭제곱의 5 는 5절의 첫머리에 있고, C_5 가 여그래프와 동형이라는 것은 Example 2.1 이다."
   - ref: lavi-sason-shannon-capacity
-    loc: "Appendix C, Definition C.1, p. 48"
+    loc: "Appendix C, Definition C.1 과 그 뒤의 증명, p. 48"
     checked: original
-    note: "f 가 꼭짓점 집합에서 그 부분집합으로 가고 인접하지 않는 두 꼭짓점을 인접하지 않는 두 꼭짓점으로 보낼 때 'adjacency-reducing' 이라 한다. 이 항목의 '비인접을 지키는 함수'는 두 그래프 사이의 함수이고, 두 값이 서로 다르다는 것도 조건에 넣는다."
+    note: "f 가 꼭짓점 집합에서 그 부분집합으로 가고 인접하지 않는 두 꼭짓점을 인접하지 않는 두 꼭짓점으로 보낼 때 'adjacency-reducing' 이라 한다. 이 항목의 '비인접을 지키는 함수'는 두 그래프 사이의 함수이고, 두 값이 서로 다르다는 것도 조건에 넣는다. 뒤의 증명은 꼭짓점 집합을 clique 로 나누고 clique 마다 정해 둔 꼭짓점 하나로 보내는 함수를 쓴다. (5)는 여그래프의 색칠로 같은 일을 하되 변이 없는 그래프로 보낸다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

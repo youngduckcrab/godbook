@@ -11,9 +11,9 @@ requires: [set, subset, function, injective-surjective-bijective, prime-number, 
 proof: full
 sources:
   - ref: lavi-sason-shannon-capacity
-    loc: "2.3 The Lovász ϑ-function of graphs, Definition 2.26, p. 13; Theorem 2.16, p. 14; Theorem 2.18, 2.19, p. 15; 2.4 Concluding preliminaries, Theorem 2.22, p. 15; 2.1.1 Terminology, Example 2.1, p. 5"
+    loc: "2.3 The Lovász ϑ-function of graphs, Definition 2.26, p. 13; Theorem 2.16, p. 14; Theorem 2.18, 2.19, p. 15; 2.4 Concluding preliminaries, Theorem 2.22, p. 15, Theorem 2.24, p. 16; 2.1.1 Terminology, Example 2.1, p. 5"
     checked: original
-    note: "Definition 2.26 은 ϑ(G) 를 모든 정규직교 표현과 단위벡터 c 에 걸친 최솟값으로 정한다. 이 항목은 하한으로 정하고 최솟값이 있는지는 말하지 않는다. Theorem 2.22 의 α(G) ≤ Θ(G) ≤ ϑ(G) ≤ α_f(G) ≤ χ(Ḡ) 에서 α_f 를 뺀 것이 (4)이다. Theorem 2.16 은 강한 곱에서 등식 ϑ(G ⊠ H) = ϑ(G)ϑ(H) 를 진술하고, 이 항목은 (3)의 부등식만 진술하고 증명한다. Theorem 2.18 은 유도 부분그래프와 생성 부분그래프의 ϑ 를 견주는 것으로 (5)의 두 경우이고, Theorem 2.19 의 부등식이 (7)이다. Example 2.1 은 P_4 와 C_5 가 여그래프와 동형이라고 적는다."
+    note: "Definition 2.26 은 ϑ(G) 를 모든 정규직교 표현과 단위벡터 c 에 걸친 최솟값으로 정한다. 이 항목은 하한으로 정하고 최솟값이 있는지는 말하지 않는다. Theorem 2.22 의 α(G) ≤ Θ(G) ≤ ϑ(G) ≤ α_f(G) ≤ χ(Ḡ) 에서 α_f 를 뺀 것이 (4)이다. Theorem 2.16 은 강한 곱에서 등식 ϑ(G ⊠ H) = ϑ(G)ϑ(H) 를 진술하고, 이 항목은 (3)의 부등식만 진술하고 증명한다. Theorem 2.18 은 유도 부분그래프와 생성 부분그래프의 ϑ 를 견주는 것으로 (5)의 두 경우이고, Theorem 2.19 의 부등식이 (7)이다. Example 2.1 은 P_4 와 C_5 가 여그래프와 동형이라고 적는다. 예시 '꼭짓점 네 개를 한 줄로 이은 그래프의 로바스 수'의 값 2 는 Theorem 2.24 의 ℓ = 4 인 경우이다."
   - ref: sason-strongly-regular-friendship
     loc: "Definition 2.4, 식 (1), 식 (4), p. 4"
     checked: original

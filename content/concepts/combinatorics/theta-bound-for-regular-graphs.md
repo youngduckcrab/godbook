@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "Theorem 2.20 이 (2)의 (i)이다. 출처는 증명 없이 로바스의 논문을 가리키고, 변에 대하여 추이적인 그래프에서 등호라고 적는다. 이 항목은 그 등호를 다루지 않는다. (4)에 쓰는 ϑ(G)ϑ(Ḡ) ≥ n 은 Theorem 2.19 이다."
   - ref: sason-strongly-regular-friendship
-    loc: "II절의 식 (6), Theorem 2.1, pp.5–6; Theorem 2.2, Corollary 2.1, p.6"
+    loc: "2절 Preliminaries 의 식 (6), Theorem 2.1, pp.5–6; Theorem 2.2, Corollary 2.1, p.6"
     checked: original
     note: "Theorem 2.1 의 (7)의 오른쪽 부등식이 (2)의 (i), 왼쪽 부등식이 (4)이고, (8)은 여그래프에 대한 같은 부등식이다. 강한 정칙 그래프에서 등호라는 것과 Theorem 2.2, Corollary 2.1 이 (5)이다. 출처는 이 정리들을 저자의 앞 논문에서 가져와 증명 없이 적는다. 이 항목은 (5)를 두 어림이 같다는 것에서 얻는다. 식 (6)을 출처는 'Hoffman-Lovász inequality' 라 부른다."
   - ref: haemers-hoffman-ratio-bound
-    loc: "2절 The bound, Theorem 1 과 그 증명, p.2; 3절 History, pp.2–3"
+    loc: "2절 The bound, Theorem 1 과 그 증명, p.2; 3절 History, pp.2–3; 4절 Interlacing eigenvalues, p.4"
     checked: original
-    note: "호프만의 한계가 섀넌 용량의 한계이기도 하다는 것과, 모든 행의 합이 k 인 무게를 준 인접행렬에서도 성립한다는 것이 p.3 에 있다. 뒤의 것이 (1)이 무게에 대한 꼴인 까닭이다. p.2 는 강한 정칙 그래프에서 (5)의 가정인 등식을 적고, 여그래프에서 얻은 안정집합의 한계가 호프만의 한계와 같아진다고 한다. '역사와 맥락'은 p.3 의 말이다."
+    note: "호프만의 한계가 섀넌 용량의 한계이기도 하다는 것과, 모든 행의 합이 k 인 무게를 준 인접행렬에서도 성립한다는 것이 p.3 에 있다. 뒤의 것이 (1)이 무게에 대한 꼴인 까닭이다. p.2 는 강한 정칙 그래프에서 (5)의 가정인 등식을 적고, 여그래프에서 얻은 안정집합의 한계가 호프만의 한계와 같아진다고 한다. p.4 는 여그래프에 호프만의 한계를 써서 얻는 clique 의 크기의 한계 n(λ₂ + 1)/(λ₂ + n − k) 를 적으며, 이것이 (4)의 첫 부등식의 오른쪽과 같은 수이다. '역사와 맥락'은 p.3 의 말이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
