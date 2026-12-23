@@ -10,6 +10,9 @@ import { remarkWikiLinks } from '../plugins/remark-wikilinks.mjs';
 import { remarkDisplayMath } from '../plugins/remark-display-math.mjs';
 import { rehypeQuotesAroundMath } from '../plugins/rehype-quotes-around-math.mjs';
 
+// Markdown reads the inside of `[[id|label]](note)` as an ordinary link to "note". The backslash keeps the bracket as text.
+const escapeNoteAfterLink = (body) => body.replace(/(\[\[[a-z0-9-]+(?:\|[^\]]+)?\]\])\(/g, '$1\\(');
+
 const titles = new Map();
 let processor;
 
@@ -24,5 +27,5 @@ export async function renderMarkdown(body, { concepts, base }) {
     remarkPlugins: [remarkMath, remarkDisplayMath, remarkDirective, remarkBlocks, [remarkWikiLinks, { base, titles }]],
     rehypePlugins: [[rehypeKatex, { strict: false }], rehypeQuotesAroundMath],
   });
-  return (await (await processor).render(body)).code;
+  return (await (await processor).render(escapeNoteAfterLink(body))).code;
 }
