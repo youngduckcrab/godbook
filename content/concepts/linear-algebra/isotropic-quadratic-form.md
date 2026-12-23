@@ -11,9 +11,9 @@ proof: full
 requires: [field, characteristic-of-a-ring, dimension-over-a-field, span-and-independence-over-a-field, quadratic-form-over-a-field, equivalent-quadratic-forms, nondegenerate-quadratic-form, diagonalization-of-quadratic-forms, quadratic-form-over-a-field-examples, sqrt2-is-irrational, square-root-exists]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "1.3절 Hyperbolic Modules, Primitivity and Regular Embeddings, Definition 1.36, p.13; Corollary 1.40, p.14"
+    loc: "1.1절 Quadratic Spaces and Modules, 1.1.1소절 Quadratic Spaces, Definition and Lemma 1.6, p.3; 1.3절 Hyperbolic Modules, Primitivity and Regular Embeddings, Definition 1.36, p.13; Corollary 1.40, p.14"
     checked: original
-    note: "Definition 1.36 은 값이 0 인 0 이 아닌 벡터를 isotropic 이라 하고, 그런 벡터가 있는 공간을 isotropic, 없는 공간을 anisotropic 이라 한다. Corollary 1.40 의 b)와 c)는 (5)의 (iv)이다. 출처의 증명은 Q(x + cy) = 0 을 c 의 이차방정식으로 보고, 이 항목은 대각형으로 옮겨 계산한다."
+    note: "Definition 1.36 은 값이 0 인 0 이 아닌 벡터를 isotropic 이라 하고, 그런 벡터가 있는 공간을 isotropic, 없는 공간을 anisotropic 이라 한다. Corollary 1.40 의 b)와 c)는 (5)의 (iv)이다. 출처의 증명은 Q(x + cy) = 0 을 c 의 이차방정식으로 보고, 이 항목은 대각형으로 옮겨 계산한다. Definition and Lemma 1.6 은 radical 에서 Q 의 값이 모두 0 이라고 적고, (4)의 첫 문장이 여기서 나온다."
   - ref: hasse-principle-blueprint
     loc: "Quadratic Forms 절, Definition isotropic, Definition represents, Lemma represents_zero, Lemma represents_iff, blueprint/src/quadratic_forms.tex:18–54"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "Anisotropic, not_anisotropic_iff_exists, separatingLeft_of_anisotropic, LinearAlgebra/QuadraticForm/Basic.lean:1070–1076, 1088–1094"
     checked: original
     note: "출처의 Anisotropic 은 값이 0 인 벡터가 0 뿐이라는 뜻으로, 이 항목의 비등방이다. separatingLeft_of_anisotropic 은 비등방이면 비퇴화라는 것((4)의 둘째 문장)이다."
+  - ref: clark-euclidean-adc-forms
+    loc: "2.1절 Euclidean quadratic forms, 첫 문단, p.8"
+    checked: original
+    note: "출처는 정역 위의 이차형식에 isotropic, anisotropic 을 같은 뜻으로 쓰고, 분수체로 넓혀도 anisotropic 인 것이 바뀌지 않는다고 적는다. 출처가 다루는 것은 분수체에서 비퇴화인 이차형식뿐이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

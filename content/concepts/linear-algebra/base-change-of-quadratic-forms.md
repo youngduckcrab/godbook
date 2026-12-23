@@ -13,7 +13,11 @@ sources:
   - ref: schulze-pillot-quadratic-forms
     loc: "1.1절 Quadratic Spaces and Modules, 1.1.1소절 Quadratic Spaces, Remark 1.4 의 b), p.2; 1.1.2소절 Quadratic Modules, Remark 1.15 의 c), p.5"
     checked: original
-    note: "출처는 F 의 확대체 E 에 대하여 텐서곱으로 넓힌 공간 위의 이차형식을 말한다. 이 항목은 Fⁿ 위에서 행렬의 성분을 옮기는 것으로 정하고, F 가 K 의 부분집합이 아니어도 되게 환 준동형으로 적는다."
+    note: "출처는 F 의 확대체 E 에 대하여 텐서곱으로 넓힌 공간 위의 이차형식을 말한다. 넓힌 이차형식의 Gram 행렬이 처음의 것과 같다고 적는 것이 이 항목의 정의에 해당한다. Remark 1.15 의 c)는 같은 것을 아무 R-대수에서 말하고, 행렬의 성분마다 옮긴다고 적는다. 이 항목은 Fⁿ 위에서 행렬의 성분을 옮기는 것으로 정하고, F 가 K 의 부분집합이 아니어도 되게 환 준동형으로 적는다."
+  - ref: clark-euclidean-adc-forms
+    loc: "2.3절 ADC-forms, Example 2.6, p.10"
+    checked: original
+    note: "출처는 체 k 위에서 등방인 이차형식을 k-대수로 넓히면 모든 원소를 값으로 갖는다고 적는다. 넓혀도 등방이라는 (1)의 마지막 문장과 가까운 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

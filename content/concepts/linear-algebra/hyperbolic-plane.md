@@ -11,13 +11,21 @@ proof: full
 requires: [field, characteristic-of-a-ring, dimension-over-a-field, span-and-independence-over-a-field, quadratic-form-over-a-field, equivalent-quadratic-forms, nondegenerate-quadratic-form, orthogonality-for-a-quadratic-form, diagonalization-of-quadratic-forms, quadratic-form-over-a-field-examples, isotropic-quadratic-form, sqrt2-is-irrational, square-root-exists]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "1.2절 Orthogonal splittings and orthogonal groups, Example 1.30, p.10; 1.3절 Hyperbolic Modules, Primitivity and Regular Embeddings, Theorem 1.38, Remark 1.39, p.13, Corollary 1.40, p.14; 2.2절 Finite Fields, Example 2.7, p.26"
+    loc: "1.2절 Orthogonal splittings and orthogonal groups, Example 1.30, p.10; 1.3절 Hyperbolic Modules, Primitivity and Regular Embeddings, Theorem 1.38, Remark 1.39, p.13, Corollary 1.40, p.14; 2.2절 Finite Fields, Example 2.7, Corollary 2.8 의 증명, p.26"
     checked: original
-    note: "출처는 x₁x₂ 를 준 2차원 공간을 hyperbolic plane 이라 한다(Example 1.30). 표수가 2 가 아니면 (1)에 의해 이 항목의 정의와 같은 것을 가리킨다. Corollary 1.40 이 (2)이다. Theorem 1.38 은 값이 모두 0 인 부분공간을 hyperbolic module 로 넓히는 일반적인 정리이고, (3)의 (i)은 그 부분공간이 1차원인 경우이다. Remark 1.39 는 v 와 짝이 되는 벡터를 기저로 직접 만드는 식을 적고, 이 항목의 w′ 도 그 식의 꼴이다(출처의 쌍선형 형식은 이 사이트의 것의 2배이다). Example 2.7 은 hyperbolic module 의 값이 환 전체라고 적는다."
+    note: "출처는 x₁x₂ 를 준 2차원 공간을 hyperbolic plane 이라 한다(Example 1.30). 표수가 2 가 아니면 (1)에 의해 이 항목의 정의와 같은 것을 가리킨다. Corollary 1.40 이 (2)이다. Theorem 1.38 은 값이 모두 0 인 부분공간을 hyperbolic module 로 넓히는 일반적인 정리이고, (3)의 (i)은 그 부분공간이 1차원인 경우이다. Remark 1.39 는 v 와 짝이 되는 벡터를 기저로 직접 만드는 식을 적고, 이 항목의 w′ 도 그 식의 꼴이다(출처의 쌍선형 형식은 이 사이트의 것의 2배이다). Example 2.7 은 hyperbolic module 의 값이 환 전체라고 적는다. Corollary 2.8 의 증명은 2차원에서 등방이면 hyperbolic 이고 따라서 값이 체 전체라고 적는다((2)와 (3)의 (iii))."
   - ref: hasse-principle-blueprint
     loc: "Quadratic Forms 절, Translations 소절, Definition hyperbolic, Lemma represents_of_hyperbolic, Proposition sum_hyperbolic, blueprint/src/quadratic_forms.tex:173–204"
     checked: original
     note: "출처는 x₁x₂ 와 동치인 이차형식을 hyperbolic 이라 한다. Proposition sum_hyperbolic 이 (3)이고, 증명에서 z − ½(z·z)x 를 만드는 것도 같다. 출처는 그 뒤에 두 벡터가 생성하는 평면에서 바로 x₁x₂ 꼴을 읽고, 이 항목은 값이 1 과 −1 인 직교인 기저를 만든다."
+  - ref: chebolu-et-al-witt-cancellation
+    loc: "5절 What is the Witt ring of quadratic forms?, p.9"
+    checked: original
+    note: "출처는 쌍곡평면을 계수가 1, −1 인 대각형과 동치인 2차원 이차형식으로 정의한다. 이 항목의 정의와 같다. 비퇴화 이차형식이 등방인 것이 쌍곡평면을 조각으로 갖는 것과 같다고 적고((3)의 (i), (ii)), 증명은 비트의 논문을 가리킨다."
+  - ref: clark-euclidean-adc-forms
+    loc: "2.3절 ADC-forms, Example 2.6, Example 2.7, p.10"
+    checked: original
+    note: "출처는 등방인 이차형식을 변수를 바꾸어 x₁x₂ + q′(x₃, …, xₙ) 꼴로 쓰고, 여기서 모든 값이 나온다고 적는다((3)의 (ii), (iii)). Example 2.7 은 x² − y² 이 유리수에서는 모든 값을 갖고 정수에서는 그렇지 않다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

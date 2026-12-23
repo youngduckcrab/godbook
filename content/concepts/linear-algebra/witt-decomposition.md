@@ -11,9 +11,13 @@ proof: full
 requires: [field, characteristic-of-a-ring, dimension-over-a-field, span-and-independence-over-a-field, strong-induction, quadratic-form-over-a-field, equivalent-quadratic-forms, nondegenerate-quadratic-form, orthogonality-for-a-quadratic-form, diagonalization-of-quadratic-forms, quadratic-form-over-a-field-examples, isotropic-quadratic-form, hyperbolic-plane, witt-cancellation-theorem]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "1.4절 Witt’s Theorems and the Witt Group, Corollary 1.46, Definition 1.47, p.17, Theorem 1.48, Definition 1.49, p.18"
+    loc: "1.4절 Witt’s Theorems and the Witt Group, Corollary 1.46, Definition 1.47, p.17, Theorem 1.48, Definition 1.49, Lemma 1.50, p.18, Definition and Theorem 1.51, p.18–19"
     checked: original
-    note: "Theorem 1.48 이 이 정리이다. 출처는 표수가 2 인 체와 퇴화하는 공간까지 다루어 값에 영향을 주지 않는 방향의 조각을 하나 더 두고, 이 항목은 비퇴화인 경우만 진술한다. 출처는 Witt index 를 값이 모두 0 인 부분공간의 가장 큰 차원으로 정의하고(Definition 1.47) 그것이 떼어 낼 수 있는 쌍곡평면의 가장 큰 개수와 같다고 적는다(Corollary 1.46). 이 항목은 쌍곡평면의 개수로 정의한다. 유일성을 소거 정리에서 얻는 것은 같다. 출처의 anisotropic kernel(Definition 1.49)이 이 항목의 비등방 부분이다."
+    note: "Theorem 1.48 이 이 정리이다. 출처는 표수가 2 인 체와 퇴화하는 공간까지 다루어 모든 벡터와 직교하는 벡터 전체(radical)인 조각을 하나 더 두고, 이 항목은 비퇴화인 경우만 진술한다. 출처는 Witt index 를 값이 모두 0 이고 regularly embedded 인 극대 부분공간의 차원으로 정의하고(Definition 1.47) 그것이 떼어 낼 수 있는 쌍곡평면의 가장 큰 개수와 같다고 적는다(Corollary 1.46). 이 항목은 쌍곡평면의 개수로 정의한다. 유일성을 소거 정리에서 얻는 것은 같다. 출처의 anisotropic kernel(Definition 1.49)이 이 항목의 비등방 부분이다. Lemma 1.50 은 비퇴화인 공간과 부호를 바꾼 것을 이어 붙이면 hyperbolic 이라는 것이고, 예시 '남는 것이 없는 분해' 의 이차형식이 그런 꼴이다. Definition and Theorem 1.51 은 체 위에서 비트 군의 류마다 비등방인 공간이 하나로 정해진다는 것으로 (4)와 겹친다."
+  - ref: chebolu-et-al-witt-cancellation
+    loc: "5절 What is the Witt ring of quadratic forms?, p.9"
+    checked: original
+    note: "출처는 쌍곡평면을 되풀이해 떼어 내어 분해를 얻고, 쌍곡평면의 개수와 비등방인 조각의 동치류가 소거 정리로 하나로 정해진다고 적는다((1), (2)). 이 항목의 증명의 길과 같다. 출처는 비등방인 조각이 동치인 두 공간을 similar 라 하며, 비트 지표까지 같아야 하는 (4)의 동치와 다른 관계이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

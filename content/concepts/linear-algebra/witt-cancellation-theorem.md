@@ -11,9 +11,9 @@ proof: full
 requires: [field, characteristic-of-a-ring, dimension-over-a-field, span-and-independence-over-a-field, matrix-over-a-ring, matrix-product-over-a-ring, invertible-matrix-over-a-field, determinant-over-a-field, mathematical-induction, quadratic-form-over-a-field, equivalent-quadratic-forms, nondegenerate-quadratic-form, orthogonality-for-a-quadratic-form, diagonalization-of-quadratic-forms, quadratic-form-over-a-field-examples, represented-values-and-isotropy, sqrt2-is-irrational]
 sources:
   - ref: chebolu-et-al-witt-cancellation
-    loc: "2절 Witt Cancellation: algebraic approach, Theorem 2.1 과 증명, Remark 2.2, p.3–5; 3절 Witt Cancellation: geometric approach, Theorem 3.1, Lemma 3.2, p.5–6"
+    loc: "2절 Witt Cancellation: algebraic approach, Theorem 2.1 과 증명, Remark 2.2, p.3–5; 3절 Witt Cancellation: geometric approach, Theorem 3.1, Lemma 3.2, p.5–6; 4절 A comparision between the algebraic and geometric approaches, p.6–8"
     checked: original
-    note: "Theorem 2.1 이 (1)이고, 이 항목의 증명은 그 증명의 길을 따른다. 출처는 z₁ 의 부호를 바꾸어 m₁₁ 이 1 이 아니게 하고 x₁ = y/(1 − m₁₁)을 대입한다. 출처는 남은 변수 바꾸기의 행렬을 성분으로 적지 않고, 이 항목은 적는다. Theorem 3.1 은 같은 정리를 한 공간의 두 직교 기저로 말하고 반사로 증명한다."
+    note: "Theorem 2.1 이 (1)이고, 이 항목의 증명은 그 증명의 길을 따른다. 출처는 z₁ 의 부호를 바꾸어 m₁₁ 이 1 이 아니게 하고 x₁ = y/(1 − m₁₁)을 대입한다. 출처의 증명은 남은 변수 바꾸기의 행렬을 N 이라고만 하고, 그 성분은 4절(p.8)에서 적는다. Theorem 3.1 은 같은 정리를 한 공간의 두 직교 기저로 말하고 반사로 증명한다. 4절은 대입으로 얻는 변수 바꾸기가 그 반사와 같은 것임을 보인다."
   - ref: schulze-pillot-quadratic-forms
     loc: "1.4절 Witt’s Theorems and the Witt Group, Theorem 1.41, Corollary 1.42, p.14–15"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "equivalent_weightedSumSquares_tail_of_head_eq, WittChain.lean:143–163"
     checked: original
     note: "첫 계수가 같은 두 대각형에서 첫 계수를 지우는 정리로 (1)과 같은 진술이다. 출처는 남는 길이가 0 이나 1 이어도 된다고 적는다."
+  - ref: gnilke-et-al-quadratic-form-invariants
+    loc: "2.1절 Classification of quadratic forms over Q in dimension 2, Proposition 6, p.6–7"
+    checked: original
+    note: "예시 '소거로 동치가 아님을 보이기' 가 소거한 뒤에 견주는 두 이차형식은 Proposition 6 에서 소수가 3 인 경우이고, 반례 '앞 계수가 동치가 아닌 경우' 의 두 이차형식은 소수가 2 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

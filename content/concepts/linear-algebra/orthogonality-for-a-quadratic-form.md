@@ -11,9 +11,9 @@ proof: full
 requires: [linear-maps-over-a-field, field, characteristic-of-a-ring, quadratic-form-over-a-field, equivalent-quadratic-forms, nondegenerate-quadratic-form, bilinear-map-over-a-field, span-and-independence-over-a-field, dimension-over-a-field, basis-extension-over-a-field, subspace-sum-over-a-field, standard-inner-product, orthogonal-complement]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "1.1절 Quadratic Spaces and Modules, 1.1.2소절 Quadratic Modules, Remark 1.22 앞의 본문, p.8; 1.2절 Orthogonal splittings and orthogonal groups, Definition 1.25, Lemma 1.27, Lemma 1.28, Theorem 1.29, Example 1.30, p.9–10"
+    loc: "1.1절 Quadratic Spaces and Modules, 1.1.2소절 Quadratic Modules, Example 1.20 앞의 본문, p.8; 1.2절 Orthogonal splittings and orthogonal groups, Definition 1.25, Lemma 1.27, Lemma 1.28, Theorem 1.29, Example 1.30, p.9–10"
     checked: original
-    note: "Definition 1.25 의 b)가 이 항목의 Orth_q(W) 이고(출처는 b 에 관한 orthogonal complement 라 하고 위첨자 ⟂ 로 쓴다), (2)는 Theorem 1.29 의 c)를 체 위의 유한차원 공간에 쓴 것이다. 증명의 길도 Theorem 1.29 의 b)와 같다. (4)는 Lemma 1.28 과 겹친다. 출처는 Lemma 1.28 의 증명을 연습으로 남긴다. (7)은 Lemma 1.27 의 사상을 두 조각에서 만드는 방법과 같다. Theorem 1.29 의 d)는 q 가 비퇴화이면 모든 W 에서 두 차원의 합이 전체의 차원이라는 것이고, 이 항목은 그것을 싣지 않는다. 반례 '쪼개지지 않는 부분공간' 은 Example 1.30 이 적는 부분공간과 같은 현상이다."
+    note: "p.8 의 본문과 Definition 1.25 의 b)가 이 항목의 Orth_q(W) 이고(출처는 b 에 관한 orthogonal complement 라 하고 위첨자 ⟂ 로 쓴다), (2)는 Theorem 1.29 의 c)를 체 위의 유한차원 공간에 쓴 것이다. 증명의 길도 Theorem 1.29 의 b)와 같다. (4)는 Lemma 1.28 과 겹친다. 출처는 Lemma 1.28 의 증명을 연습으로 남긴다. (7)은 Lemma 1.27 의 사상을 두 조각에서 만드는 방법과 같다. Theorem 1.29 의 d)는 q 가 비퇴화이면 모든 W 에서 두 차원의 합이 전체의 차원이라는 것이고, 이 항목은 그것을 싣지 않는다. 반례 '쪼개지지 않는 부분공간' 은 Example 1.30 이 적는 부분공간과 같은 현상이다."
   - ref: hasse-principle-blueprint
     loc: "Quadratic Forms 절, Orthogonality 소절, Definition ortho_compl, Proposition ortho_compl_properties 의 (iv), blueprint/src/quadratic_forms.tex:60–64, 111–127"
     checked: original

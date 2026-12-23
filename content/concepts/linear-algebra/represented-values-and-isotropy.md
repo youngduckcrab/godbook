@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "Corollary represents_iff_sub_sub 이 (2)이고 Corollary prod_isotropic_iff 의 a)와 b)가 (3)이다. 증명의 길도 같다. 앞의 따름정리의 진술에는 비퇴화라는 가정이 적혀 있지 않은데, 증명에서 마지막 좌표가 0 이면 이차형식이 0 과 r 을 나타낸다고 하는 단계는 비퇴화인 경우의 명제(Proposition sum_hyperbolic)를 쓴다. 이 항목의 반례 '퇴화한 이차형식에 계수를 덧붙일 때' 가 그 가정이 필요함을 보인다."
   - ref: schulze-pillot-quadratic-forms
-    loc: "2.2절 Finite Fields, Corollary 2.8 의 증명, p.26"
+    loc: "2.2절 Finite Fields, Corollary 2.8 의 증명, p.26; 6.1절 The local-global-principle of Minkowski and Hasse, Theorem 6.2 의 증명, p.75"
     checked: original
-    note: "출처는 유한체에서 (2)와 같은 논법을 쓴다. 값이 −a 인 1차원 공간을 덧붙인 것의 등방 벡터에서 a 를 나타내는 벡터를 만든다."
+    note: "출처는 유한체에서 (2)와 같은 논법을 쓴다. 값이 −a 인 1차원 공간을 덧붙인 것의 등방 벡터에서 a 를 나타내는 벡터를 만든다. Theorem 6.2 의 증명은 수체에서 1차원 공간을 덧붙인 것이 등방이면 처음 공간이 a 를 나타낸다고 적는다((2)의 한 방향)."
   - ref: tau-ceti-quadratic-forms
     loc: "RegularFormClass.exists_eq_mk_rankOne_add_of_mem_unitValueSet, WittChain.lean:220–231"
     checked: original
     note: "길이가 2 이상인 대각형이 a 를 나타내면 첫 계수가 a 인 대각형으로 쪼개진다는 정리로, (1)의 (i)의 한 방향이다."
+  - ref: gnilke-et-al-quadratic-form-invariants
+    loc: "2.1절 Classification of quadratic forms over Q in dimension 2, Proposition 6, p.6–7"
+    checked: original
+    note: "예시 '유리수에서 5 를 나타내는 두 제곱의 합' 의 동치와 확인 질문 '$\\mathbb{Q}$에서 $\\mathsf{q}[1, 1]$과 $\\mathsf{q}[2, 2]$는 동치인가?' 는 Proposition 6 에서 소수가 5 와 2 인 경우이다. 예시 'x² + y² = 3z² 의 유리수해' 의 방정식은 그 증명에 나오는 A² + B² = pd² 에서 p = 3 인 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

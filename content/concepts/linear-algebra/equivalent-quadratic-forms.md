@@ -11,21 +11,29 @@ proof: full
 requires: [dimension-over-a-field, field, characteristic-of-a-ring, quadratic-form-over-a-field, linear-maps-over-a-field, matrix-product-over-a-ring, matrices-and-linear-maps-over-a-field, invertible-matrix-over-a-field, determinant-over-a-commutative-ring, determinant-over-a-field, minor-ideals-are-invariant, rearranging-finite-sums-in-a-ring]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "1.1절 Quadratic Spaces and Modules, 1.1.1소절 Quadratic Spaces, Definition and Lemma 1.5, p.2; 1.1.2소절 Quadratic Modules, Lemma 1.16, Definition 1.17, Remark 1.18, p.5–7"
+    loc: "1.1절 Quadratic Spaces and Modules, 1.1.1소절 Quadratic Spaces, Definition and Lemma 1.5, p.2; 1.1.2소절 Quadratic Modules, Lemma 1.16, Definition 1.17, Remark 1.18, Proposition 1.19, p.5–7"
     checked: original
-    note: "출처는 이차형식을 준 공간 사이의 isometry 로 말하고, Definition 1.17 에서 동형사상인 것이 있을 때 두 공간을 isometric 이라 한다. 이 항목의 동치와 같은 개념이다. Definition and Lemma 1.5 는 기저를 바꿀 때의 식((5)의 (ii))과, 행렬식이 0 이 아닌 원소의 제곱을 곱하는 차이를 빼고 정해진다는 것((6))이다. 출처는 이렇게 얽힌 두 행렬을 congruent 라 한다. Lemma 1.16 의 b)는 (4)와 겹친다. Remark 1.18 의 b)는 (2), c)는 행렬과 다항식으로 말한 (3)의 (i)과 겹친다."
+    note: "출처는 이차형식을 준 공간 사이의 isometry 로 말하고, Definition 1.17 에서 동형사상인 것이 있을 때 두 공간을 isometric 이라 한다. 이 항목의 동치와 같은 개념이다. Definition and Lemma 1.5 는 기저를 바꿀 때의 식((5)의 (ii))과, 행렬식이 0 이 아닌 원소의 제곱을 곱하는 차이를 빼고 정해진다는 것((6))이다. 출처는 이렇게 얽힌 두 행렬을 congruent 라 한다. Lemma 1.16 의 b)는 (4)와 겹친다. Remark 1.18 의 b)는 (2), c)는 행렬과 다항식으로 말한 (3)의 (i)과 겹친다. Definition 1.17 의 c), d)는 다항식과 대칭행렬의 동치를 따로 정의하고, Proposition 1.19 는 공간 사이의 관계와 다항식, 행렬 사이의 관계를 서로 옮기는 것으로 (5)의 (i)과 겹친다."
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "2.1절 Classification of quadratic forms over Q in dimension 2, p.6; Proposition 6, p.6–7"
+    loc: "1절 Introduction, Definition 1 과 그 뒤의 본문, p.2; 2.1절 Classification of quadratic forms over Q in dimension 2, p.6; Proposition 6, p.6–7; Theorem 9 의 증명, p.8"
     checked: original
-    note: "출처는 유리수체 위에서 1차원인 두 이차형식이 동치인 것이 두 계수의 곱이 제곱일 때라고 적는다. 예시 '1차원의 두 이차형식' 의 판정과 같은 내용이다. Proposition 6 은 두 계수가 모두 소수 p 인 이차형식을 x₁² + x₂² 과 견준다."
+    note: "출처는 기저를 바꾸어 같아지는 두 이차형식을 similar, 그때의 두 대칭행렬을 congruent 라 한다((5)의 (i)). 유리수체 위에서 1차원인 두 이차형식이 동치인 것이 두 계수의 곱이 제곱일 때라고 적는다. 예시 '1차원의 두 이차형식' 의 판정과 같은 내용이다. Proposition 6 은 두 계수가 모두 소수 p 인 이차형식을 x₁² + x₂² 과 견준다. 반례 '닮지 않은 두 행렬이 주는 동치인 이차형식' 처럼 두 이차형식을 잇는 행렬을 직접 적는 계산이 Proposition 6 과 Theorem 9 의 증명에 있다."
   - ref: hasse-principle-blueprint
     loc: "Quadratic Forms 절, Lemma represents_iff, blueprint/src/quadratic_forms.tex:44–54"
     checked: original
     note: "동치인 두 이차형식이 0 이 아닌 벡터에서 같은 값을 갖는다는 보조정리로 (3)의 (iii)과 같다."
   - ref: mathlib4-quadratic-forms
-    loc: "IsometryEquiv 와 Equivalent, refl, symm, trans, LinearAlgebra/QuadraticForm/IsometryEquiv.lean:39–47, 73–90, 118–132"
+    loc: "IsometryEquiv 와 Equivalent, refl, symm, trans, LinearAlgebra/QuadraticForm/IsometryEquiv.lean:37–47, 76–91, 118–132; toMatrix_comp, discr_comp, LinearAlgebra/QuadraticForm/Basic.lean:1235–1238, 1277–1281"
     checked: original
-    note: "Equivalent 는 두 이차형식을 옮기는 선형 동형사상이 있다는 것으로 이 항목의 정의와 같고, refl, symm, trans 가 (1)이다."
+    note: "Equivalent 는 두 이차형식을 옮기는 선형 동형사상이 있다는 것으로 이 항목의 정의와 같고, refl, symm, trans 가 (1)이다. toMatrix_comp 는 선형사상과 합성한 이차형식의 행렬이 SᵀAS 꼴이라는 것((4)), discr_comp 는 그 행렬식의 식((6))이다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "7장 Bilinear and quadratic forms, 2절 Diagonalization of quadratic forms, 소절 2.1 Orthogonal diagonalization, p.200; 소절 2.2.1 Diagonalization by completion of squares, p.202"
+    checked: original
+    note: "출처는 x = Sy 를 넣으면 이차형식의 행렬이 S*AS 가 된다고 적고((4)), 이것이 S⁻¹AS 로 바뀌는 행렬의 대각화와 다르다고 적는다. 직관의 같은 견줌과 겹친다. 예시 '섞인 항을 없애는 변수 바꾸기' 는 p.202 의 완전제곱으로 고치는 방법이다."
+  - ref: chebolu-et-al-witt-cancellation
+    loc: "1절 Introduction, p.2 와 각주 1"
+    checked: original
+    note: "출처는 가역행렬 M 으로 qₐ(x) = q_b(Mx) 일 때 두 이차형식을 equivalent 또는 isometric 이라 하고, 동치류가 대칭행렬의 congruent 인 류에 대응한다고 적는다((5)의 (i)). 각주 1 은 실수체에서 5z₁² − 2z₁z₂ + 5z₂² 의 섞인 항을 없애는 변수 바꾸기를 든다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

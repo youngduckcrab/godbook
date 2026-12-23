@@ -11,17 +11,29 @@ proof: full
 requires: [dimension-over-a-field, function, field, characteristic-of-a-ring, vector-space-over-a-field, span-and-independence-over-a-field, basis-over-a-field, basis-extension-over-a-field, linear-maps-over-a-field, bilinear-map-over-a-field, matrix-over-a-ring, matrix-product-over-a-ring, finite-sums-in-a-ring, rearranging-finite-sums-in-a-ring, finite-products-in-a-commutative-ring, adding-or-removing-an-element, quadratic-form, self-adjoint-map]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "1.1절 Quadratic Spaces and Modules, 1.1.1소절 Quadratic Spaces, Definition 1.1, Remark 1.2, Definition 1.3, p.1–2; Remark 1.4 의 a), p.2; 1.1.2소절 Quadratic Modules, Remark 1.8 의 b), p.3; Example 1.9 의 c), Lemma 1.12, p.4; Remark 1.15, p.5; 7.1절 Quaternion Algebras and Brauer group, Lemma 7.3, Definition 7.4, p.84"
+    loc: "1.1절 Quadratic Spaces and Modules, 1.1.1소절 Quadratic Spaces, Definition 1.1, Remark 1.2, Definition 1.3, p.1–2; Remark 1.4 의 a), p.2; 1.1.2소절 Quadratic Modules, Remark 1.8 의 b), p.3; Example 1.9 의 c), Lemma 1.12, p.4; Remark 1.15, p.5; 7.1절 Quaternion Algebras and Brauer group, Lemma 7.3, Definition 7.4, Remark 7.5 의 b), p.84"
     checked: original
-    note: "출처는 이차형식을 q(ax) = a²q(x) 이고 q(x + y) − q(x) − q(y) 가 대칭 쌍선형 범함수인 함수로 정의한다(Definition 1.1). 이 항목은 어떤 쌍선형 범함수 β 로 q(x) = β(x, x) 인 함수로 정의한다. Lemma 1.12 의 b)와 Remark 1.2 에서 두 정의가 표수가 2 가 아닌 체 위에서 같은 함수들을 준다. 출처의 b(x, y) = q(x + y) − q(x) − q(y) 는 이 항목의 b_q 의 2배이고, 이 항목의 b_q 는 출처의 B 이다. (4)의 대칭행렬은 Definition 1.3 의 b)의 B 에 관한 Gram matrix 이고, (4)의 (ii)는 Remark 1.4 의 a)의 식이다. (5)의 (i)은 Remark 1.15 의 b)와 겹친다. (6)은 Lemma 1.12 의 a), b)와 겹치는 데가 있다. 반례 '원소 둘인 체에서 두 쌍선형 범함수의 차이' 와 같은 현상을 Example 1.9 의 c)가 다른 식으로 보인다. 예시 '대각합이 0 인 행렬의 공간' 의 이차형식은 Lemma 7.3 과 Definition 7.4 의 norm 을 대각합이 0 인 2 × 2 행렬에서 본 것이다."
+    note: "출처는 이차형식을 q(ax) = a²q(x) 이고 q(x + y) − q(x) − q(y) 가 대칭 쌍선형 범함수인 함수로 정의한다(Definition 1.1). 이 항목은 어떤 쌍선형 범함수 β 로 q(x) = β(x, x) 인 함수로 정의한다. Lemma 1.12 의 b)와 Remark 1.2 에서 두 정의가 표수가 2 가 아닌 체 위에서 같은 함수들을 준다. 출처의 b(x, y) = q(x + y) − q(x) − q(y) 는 이 항목의 b_q 의 2배이고, 이 항목의 b_q 는 출처의 B 이다. (4)의 대칭행렬은 Definition 1.3 의 b)의 B 에 관한 Gram matrix 이고, (4)의 (ii)는 Remark 1.4 의 a)의 식이다. (2)의 q(x + y) 의 식과, 대칭 쌍선형 형식 B 마다 B(x, x) 가 이차형식이라는 것은 Remark 1.8 의 b)에 있다. (5)의 (i)은 Remark 1.15 의 b)와 겹친다. Lemma 1.12 의 a)는 이차형식이 b 로 하나로 정해진다는 것으로 확인 질문 '$q$와 $r$이 $V$ 위의 이차형식이고 모든 $x, y$에서 $b_q(x, y) = b_r(x, y)$이면 $q = r$인가?' 와 같은 내용이고, b)는 대칭이 아닌 β 로 만든 q 의 b 가 β(x, y) + β(y, x) 라는 것으로 (5)의 (ii)의 대칭행렬과 겹친다. 반례 '원소 둘인 체에서 두 쌍선형 범함수의 차이' 와 같은 현상을 Example 1.9 의 c)가 다른 식으로 보인다. 예시 '대각합이 0 인 행렬의 공간' 의 이차형식은 Lemma 7.3 과 Definition 7.4 의 norm 을 대각합이 0 인 2 × 2 행렬에서 본 것이고, 그 norm 이 행렬식이라는 것은 Remark 7.5 의 b)에 있다."
   - ref: gnilke-et-al-quadratic-form-invariants
     loc: "2절 Background, Hilbert symbols and Dimension 2, p.4–5"
     checked: original
     note: "출처는 기저를 정하고 행렬 A 로 v 를 vᵀAv 로 보내는 함수를 이차형식이라 하고, 표수가 2 가 아니면 A 를 2⁻¹(A + Aᵀ) 로 바꾸어 대칭행렬로 잡을 수 있다고 적는다((5)의 (ii)). 이차형식에서 대칭 쌍선형 범함수를 얻는 식은 (1)의 식과 같다."
   - ref: mathlib4-quadratic-forms
-    loc: "polar, polar_add, polar_smul, LinearAlgebra/QuadraticForm/Basic.lean:95–115"
+    loc: "polar, polar_add, polar_smul, LinearAlgebra/QuadraticForm/Basic.lean:95–100, 107–109, 114–115; polar_toQuadraticMap, associated_apply, associated_eq_self_apply, exists_quadraticMap_ne_zero, 같은 파일 772–774, 875–876, 924–927, 953–958"
     checked: original
-    note: "polar 은 q(x + y) − q(x) − q(y) 이고 이 항목의 b_q 의 2배이다. polar_add 와 polar_smul 은 이차형식의 합과 스칼라배에서 이 식이 어떻게 되는지를 적은 것으로 (6)의 (ii)에 해당한다."
+    note: "polar 은 q(x + y) − q(x) − q(y) 이고 이 항목의 b_q 의 2배이다. polar_add 와 polar_smul 은 이차형식의 합과 스칼라배에서 이 식이 어떻게 되는지를 적은 것으로 (6)의 (ii)에 해당한다. associated_apply 는 (1)의 b_q 의 식이고 associated_eq_self_apply 는 b_q(x, x) = q(x) 이다. polar_toQuadraticMap 은 쌍선형 형식 B 로 만든 이차형식에서 이 식이 B(x, y) + B(y, x) 라는 것이다((5)의 (ii)). exists_quadraticMap_ne_zero 는 (3)의 둘째 문장이다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "7장 Bilinear and quadratic forms, 1절 Main definition, 소절 1.2 Quadratic forms on Rⁿ, p.198; 소절 1.3 의 Lemma 1.2, p.199"
+    checked: original
+    note: "출처는 실수에서 이차형식을 쌍선형 형식 L 의 L(x, x) 로 정의하고, 같은 이차형식을 주는 행렬은 여럿이지만 대칭행렬은 하나라고 적는다((5)의 (i)의 실수의 경우). x₁² + x₂² − 4x₁x₂ 를 주는 행렬을 셋 들어 보이는 것은 직관의 4x₁x₂ 를 나누는 이야기와 같은 발상이다. 예시 '변수가 둘인 식의 대칭행렬' 은 출처가 x₁² + 3x₂² + 5x₃² + 4x₁x₂ − 16x₁x₃ + 7x₂x₃ 에서 하는 것과 같은 계산이다. Lemma 1.2 의 2.는 b_q(x, y) 를 q(x + y) − q(x − y) 의 4분의 1로 얻는 식으로, (1)의 식과 다른 꼴이다."
+  - ref: hasse-principle-blueprint
+    loc: "Quadratic Forms 절, Definition quadratic_form 과 그 뒤의 본문, blueprint/src/quadratic_forms.tex:6–16"
+    checked: original
+    note: "출처는 f(ax) = a²f(x) 이고 f(x + y) − f(x) − f(y) 가 쌍선형인 함수로 이차형식을 정의하고, 그 절반을 이차형식에 딸린 쌍선형사상으로 쓴다. 이것이 이 항목의 b_q 이다."
+  - ref: chebolu-et-al-witt-cancellation
+    loc: "1절 Introduction, p.2; 3절 Witt Cancellation: geometric approach, p.5"
+    checked: original
+    note: "출처는 2차 동차다항식의 계수 a_ij 를 a_ij 와 a_ji 의 평균으로 바꾸어 대칭행렬로 적는다((5)의 (ii)). p.5 는 q(v) = B(v, v) 와, q 에서 B 를 되찾는 (1)의 식을 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

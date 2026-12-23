@@ -13,7 +13,7 @@ sources:
   - ref: schulze-pillot-quadratic-forms
     loc: "1.1절 Quadratic Spaces and Modules, 1.1.1소절 Quadratic Spaces, Definition and Lemma 1.5, Definition and Lemma 1.6, p.2–3; 1.1.2소절 Quadratic Modules, Proposition 1.19 뒤의 본문, p.7; Example 1.20 뒤의 본문, Definition 1.21, p.8; 1.2절 Orthogonal splittings and orthogonal groups, Example 1.30, p.10"
     checked: original
-    note: "출처는 모든 벡터와의 b 의 값이 0 인 벡터 전체를 radical 이라 하고(Definition and Lemma 1.6, Definition 1.21), v 를 b(v, ·) 로 보내는 사상이 단사이면 non degenerate, 동형사상이면 regular 라 하며, 체 위의 유한차원 공간에서 둘이 같다고 적는다(p.7). 이 항목의 비퇴화는 radical 이 {0} 인 것이고, (4)는 그 사상이 전단사라는 것이다. (1)의 (i)에 해당하는 행렬식의 판정도 p.7 의 본문에 있다. (3)은 Definition and Lemma 1.5 가 말하는 행렬식이다. (5)의 (i)에 있는 q(x) = 0 은 Definition and Lemma 1.6 에 있다. p.8 의 본문은 q(x) ≠ 0 인 1차원 공간이 regular 라고 적는다(예시 '1차원의 경우'). 반례 '비퇴화인 이차형식을 부분공간으로 제한하기' 와 같은 현상을 Example 1.30 이 x₁x₂ 에서 적는다."
+    note: "출처는 모든 벡터와의 b 의 값이 0 인 벡터 전체를 radical 이라 하고(Definition and Lemma 1.6, Definition 1.21), v 를 b(v, ·) 로 보내는 사상이 단사이면 non degenerate, 동형사상이면 regular 라 하며, 체 위의 유한차원 공간에서 둘이 같다고 적는다(p.7). 이 항목의 비퇴화는 radical 이 {0} 인 것이고, (4)는 그 사상이 전단사라는 것이다. (1)의 (i)에 해당하는 행렬식의 판정도 p.7 의 본문에 있다. (3)은 Definition and Lemma 1.5 가 말하는 행렬식이다. (5)의 (i)에 있는 q(x) = 0 은 Definition and Lemma 1.6 에 있다. 그 정리가 radical 로 나눈 몫공간에 이차형식을 정할 수 있다고 하는 것은 (5)의 (i)의 q(x + y) = q(y) 와 같은 내용이다. p.8 의 본문은 q(x) ≠ 0 인 1차원 공간이 regular 라고 적는다(예시 '1차원의 경우'). 반례 '비퇴화인 이차형식을 부분공간으로 제한하기' 와 같은 현상을 Example 1.30 이 x₁x₂ 에서 적는다."
   - ref: gnilke-et-al-quadratic-form-invariants
     loc: "2절 Background, Hilbert symbols and Dimension 2, p.4"
     checked: original
@@ -22,6 +22,14 @@ sources:
     loc: "Quadratic Forms 절, Orthogonality 소절, Lemma nondegenerate_iff_to_dual_bijective, blueprint/src/quadratic_forms.tex:85–95"
     checked: original
     note: "비퇴화인 것이 v 를 b(v, ·) 로 보내는 사상이 전단사인 것과 같다는 보조정리로, (4)와 겹친다."
+  - ref: mathlib4-quadratic-forms
+    loc: "discr_smul, LinearAlgebra/QuadraticForm/Basic.lean:1274–1275; separatingLeft_of_anisotropic, 같은 파일 1088–1094"
+    checked: original
+    note: "discr_smul 은 이차형식에 a 를 곱하면 행렬식에 a 의 (차원)제곱이 곱해진다는 것으로 (3)의 (ii)이다. separatingLeft_of_anisotropic 은 (5)의 (ii)이다."
+  - ref: chebolu-et-al-witt-cancellation
+    loc: "3절 Witt Cancellation: geometric approach, p.5; 5절 What is the Witt ring of quadratic forms?, p.8–9"
+    checked: original
+    note: "출처의 non-degenerate 는 이 항목의 비퇴화와 같은 뜻이다. 5절은 모든 이차형식의 공간이 비퇴화인 조각과, 모든 벡터와 직교하는 벡터 전체인 조각으로 쪼개진다고 적고, 뒤의 조각에서 쌍선형 형식이 0 이라고 적는다. (5)의 (i)과 겹친다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

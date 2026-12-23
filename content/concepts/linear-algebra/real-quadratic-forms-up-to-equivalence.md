@@ -13,15 +13,19 @@ sources:
   - ref: schulze-pillot-quadratic-forms
     loc: "2.1절 Real and Complex Numbers, Theorem 2.3 과 증명, p.25; 7.4절 Classifying invariants over local and global fields, Corollary 7.36 의 증명, p.96"
     checked: original
-    note: "출처는 값이 1 인 벡터 r₊ 개와 값이 −1 인 벡터 r₋ 개로 된 직교 기저가 있다고 적는다. 비퇴화인 경우의 (2)이다. 출처의 진술은 비트 군이 ℤ 와 동형이라는 것이고 이 항목은 비트 군을 다루지 않는다. Corollary 7.36 의 증명은 signature 가 (n₊, n₋)인 even unimodular 격자의 행렬식이 (−1)의 n₋ 제곱이라고 적는데, (4)의 행렬식의 부호와 같은 계산이다."
+    note: "출처는 값이 1 인 벡터 r₊ 개와 값이 −1 인 벡터 r₋ 개로 된 직교 기저가 있다고 적는다. 비퇴화인 경우의 (2)이다. 또 r₊ = r₋ 일 때만 hyperbolic 이라고 적으며, 2차원에서는 (6)과 같은 판정이다. 출처의 진술은 비트 군이 ℤ 와 동형이라는 것이고 이 항목은 비트 군을 다루지 않는다. Corollary 7.36 의 증명은 signature 가 (n₊, n₋)인 even unimodular 격자의 행렬식이 (−1)의 n₋ 제곱이라고 적는데, (4)의 행렬식의 부호와 같은 계산이다."
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "2절 Background, Hilbert symbols and Dimension 2, 진술 번호 없는 문단과 Remark 5, p.6"
+    loc: "2절 Background, Hilbert symbols and Dimension 2, 진술 번호 없는 문단과 Remark 5, p.6; 2.1절 Classification of quadratic forms over Q in dimension 2, Proposition 6, p.6–7"
     checked: original
-    note: "출처는 양, 음, 0 인 고윳값의 개수를 signature 라 부르고, Remark 5 에서 실수체의 값이 양수인 이차형식은 계수를 모두 1 로 만들 수 있다고 적는다. (2)에서 n₊(q) = n 인 경우이다."
+    note: "출처는 양, 음, 0 인 고윳값의 개수를 signature 라 부르고, Remark 5 에서 실수체의 값이 양수인 이차형식은 계수를 모두 1 로 만들 수 있다고 적는다. (2)에서 n₊(q) = n 인 경우이다. 반례 '유리수에서는 부호로 가려지지 않는 쌍' 의 두 이차형식은 Proposition 6 에서 소수가 3 인 경우이다."
   - ref: chebolu-et-al-witt-cancellation
     loc: "1절 Introduction, p.1"
     checked: original
     note: "출처는 비트의 소거 정리로 실베스터의 관성 법칙을 얻을 수 있다고 적는다. 이 항목은 관성 법칙을 선형대수의 항목에서 인용한다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "7장 Bilinear and quadratic forms, 3절 Sylvester's Law of Inertia, 도입, p.206, Theorem 3.1, p.207"
+    checked: original
+    note: "출처는 대각화한 행렬의 양수, 음수, 0 인 대각성분의 개수가 대각화하는 방법에 따라 달라지지 않는다고 적는다((1)의 마지막 문장). 대각성분에 제곱을 곱해도 부호가 바뀌지 않는다는 도입의 설명은 직관의 첫 문단과 겹친다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

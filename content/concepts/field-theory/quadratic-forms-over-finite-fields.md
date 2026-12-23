@@ -11,9 +11,17 @@ proof: full
 requires: [field, characteristic-of-a-ring, order-of-a-finite-field, squares-in-a-finite-field, disjoint-union-count, subset-of-finite-set, number-of-elements-is-unique, injective-surjective-bijective, mathematical-induction, dimension-over-a-field, finite-integral-domain-is-a-field, integers-modulo-n, ternary-form-with-unit-coefficients, quadratic-form-over-a-field, equivalent-quadratic-forms, nondegenerate-quadratic-form, diagonalization-of-quadratic-forms, quadratic-form-over-a-field-examples, isotropic-quadratic-form, represented-values-and-isotropy]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "2.2절 Finite Fields, Theorem 2.4, p.25–26, Corollary 2.5, Corollary 2.8, Lemma 2.9, p.26–27"
+    loc: "2.2절 Finite Fields, Theorem 2.4, p.25–26, Corollary 2.5, Corollary 2.8, Lemma 2.9, Theorem 2.10 의 증명, p.26–27"
     checked: original
-    note: "Corollary 2.5 가 (2)의 (ii), Corollary 2.8 이 2차원에서의 (2)의 (i), Lemma 2.9 가 (3)과 (4)이다. 출처는 셰발레–워닝 정리(Theorem 2.4)에서 3차원의 등방을 얻고 거기서 2차원의 값을 얻는다. 이 항목은 제곱인 원소를 세어 (1)을 먼저 얻고 나머지를 끌어낸다. 출처의 Lemma 2.9 는 2차원의 경우를 소거 정리로, 그 위의 차원을 쌍곡평면을 떼어 내는 귀납으로 증명하고, 이 항목은 값 1 을 첫 계수로 잡는 귀납을 쓴다. Theorem 2.4 의 진술은 차수의 조건을 d > n 으로 적지만, 증명은 f 의 차수가 n 보다 작다는 것을 쓴다."
+    note: "Corollary 2.5 가 (2)의 (ii), Corollary 2.8 이 2차원에서의 (2)의 (i), Lemma 2.9 가 (3)과 (4)이다. Theorem 2.10 의 증명은 비등방인 공간의 차원이 1 이나 2 라고 적는다((5)). 출처는 셰발레–워닝 정리(Theorem 2.4)에서 3차원의 등방을 얻고 거기서 2차원의 값을 얻는다. 이 항목은 제곱인 원소를 세어 (1)을 먼저 얻고 나머지를 끌어낸다. 출처의 Lemma 2.9 는 2차원의 경우를 소거 정리로, 그 위의 차원을 쌍곡평면을 떼어 내는 귀납으로 증명하고, 이 항목은 값 1 을 첫 계수로 잡는 귀납을 쓴다. Theorem 2.4 의 진술은 차수의 조건을 d > n 으로 적지만, 증명은 f 의 차수가 n 보다 작다는 것을 쓴다."
+  - ref: aitken-lemmermeyer-hasse
+    loc: "3. Parametrizing Conics, Lemma 3, 뒤의 두 Remark, 각주 12, p.7"
+    checked: original
+    note: "Lemma 3 은 원소가 p 개인 체에서 a, b 가 0 이 아니면 ax₀² + by₀² = 1 인 x₀, y₀ 이 있다는 것이고, 각주 12 는 아무 유한체에서도 된다고 적는다. (1)에서 e = 1 인 경우이다. 출처의 증명은 오일러의 판정법과 다항식의 근의 개수를 쓰고, 이 항목은 두 집합의 원소를 센다."
+  - ref: mathlib4-quadratic-forms
+    loc: "char_dvd_card_solutions, FieldTheory/ChevalleyWarning.lean:171–182"
+    checked: original
+    note: "셰발레–워닝 정리로, 전체 차수가 변수의 개수보다 작은 다항식의 근의 개수가 표수로 나누어떨어진다는 것이다. 변수가 셋 이상인 이차형식에 쓰면 0 이 아닌 근이 있어 (2)의 (ii)를 얻는다. 이 항목은 이 정리를 쓰지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

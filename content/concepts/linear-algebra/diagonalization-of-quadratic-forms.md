@@ -11,17 +11,25 @@ proof: full
 requires: [mathematical-induction, matrix-product-over-a-ring, invertible-matrix-over-a-field, span-and-independence-over-a-field, dimension-over-a-field, field, characteristic-of-a-ring, quadratic-form-over-a-field, equivalent-quadratic-forms, nondegenerate-quadratic-form, orthogonality-for-a-quadratic-form, basis-over-a-field, linear-maps-over-a-field, subspace-sum-over-a-field, matrix-over-a-ring, determinant-function-over-a-commutative-ring, finite-sums-in-a-ring, rearranging-finite-sums-in-a-ring, finite-products-in-a-commutative-ring]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "1.2절 Orthogonal splittings and orthogonal groups, Definition 1.25 의 e), p.9; 1.5절 Orthogonal Bases, Theorem 1.52 의 a), Remark 1.53 의 a), p.19"
+    loc: "1.1절 Quadratic Spaces and Modules, Example 1.9 의 c), p.4; 1.2절 Orthogonal splittings and orthogonal groups, Definition 1.25 의 e), p.9; 1.5절 Orthogonal Bases, Theorem 1.52 의 a), Remark 1.53 의 a), p.19"
     checked: original
-    note: "출처는 이 항목의 대각형을 대괄호로 [Q(v₁), …, Q(v_m)] 이라 쓴다(Definition 1.25 의 e)). Theorem 1.52 의 a)는 regular 인 공간에 직교 기저가 있다는 것이고, 증명은 값이 0 이 아닌 벡터 하나를 떼어 내는 귀납이다. (2)의 (i)은 퇴화하는 이차형식도 다룬다. 출처의 증명이 떼어 내는 벡터는 아무 것이나 되므로 (3)의 (i)도 그 증명에 들어 있다. Remark 1.53 의 a)는 그람–슈미트 과정을 고쳐서도 직교 기저를 얻는다고 적는다."
+    note: "출처는 이 항목의 대각형을 대괄호로 [Q(v₁), …, Q(v_m)] 이라 쓴다(Definition 1.25 의 e)). Theorem 1.52 의 a)는 regular 인 공간에 직교 기저가 있다는 것이고, 증명은 값이 0 이 아닌 벡터 하나를 떼어 내는 귀납이다. (2)의 (i)은 퇴화하는 이차형식도 다룬다. 출처의 증명이 떼어 내는 벡터는 아무 것이나 되므로 (3)의 (i)도 그 증명에 들어 있다. Remark 1.53 의 a)는 그람–슈미트 과정을 고쳐서도 직교 기저를 얻는다고 적는다. 반례 '표수가 2 인 체의 $x_1x_2$' 의 이차형식은 Example 1.9 의 c)의 것과 같고, 출처는 그것이 대칭 쌍선형 형식에서 오지 않는다는 것을 보인다."
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "2절 Background, Hilbert symbols and Dimension 2, Proposition 3, Example 4, Remark 5, p.5–6; 2.1절 Classification of quadratic forms over Q in dimension 2, p.6"
+    loc: "2절 Background, Hilbert symbols and Dimension 2, Proposition 3, Example 4, Remark 5, p.5–6; 2.1절 Classification of quadratic forms over Q in dimension 2, p.6; Proposition 6, p.6–7"
     checked: original
-    note: "출처는 대각형을 꺾쇠괄호로 쓴다(p.6). Proposition 3 은 유리수체에서 대칭행렬 S 에 대하여 MᵀSM 이 대각행렬인 M 이 있다는 것((2)의 (iii))이고, 계수를 제곱 인수가 없는 정수로 잡고 자리를 바꿀 수 있다고 적는다((4)의 (i), (ii)). 출처의 증명은 행과 열을 함께 줄이는 것이고, 이 항목은 벡터를 하나씩 떼어 낸다. Example 4 는 3 × 3 대칭행렬 하나를 두 가지 대각형으로 고친다. 2.1절 첫머리는 1차원의 판정((4)의 (iii))을 유리수체에서 적는다. Remark 5 는 실수체에서 값이 양수인 이차형식의 계수를 모두 1 로 만들 수 있다고 적고, 이것은 실수체의 계수를 묻는 확인 질문과 겹친다."
+    note: "출처는 대각형을 꺾쇠괄호로 쓴다(p.6). Proposition 3 은 유리수체에서 대칭행렬 S 에 대하여 MᵀSM 이 대각행렬인 M 이 있다는 것((2)의 (iii))이고, 계수를 제곱 인수가 없는 정수로 잡고 자리를 바꿀 수 있다고 적는다((4)의 (i), (ii)). 출처의 증명은 행과 열을 함께 줄이는 것이고, 이 항목은 벡터를 하나씩 떼어 낸다. Example 4 는 3 × 3 대칭행렬 하나를 두 가지 대각형으로 고친다. 2.1절 첫머리는 1차원의 판정((4)의 (iii))을 유리수체에서 적는다. Remark 5 는 실수체에서 값이 양수인 이차형식의 계수를 모두 1 로 만들 수 있다고 적고, 이것은 실수체의 계수를 묻는 확인 질문과 겹친다. 예시 '다른 값에서 시작하기' 는 Proposition 6 의 p = 5 인 경우이고, 섞인 제곱의 식도 그 증명의 행렬과 같은 꼴이다."
   - ref: mathlib4-quadratic-forms
-    loc: "exists_orthogonal_basis, weightedSumSquares, LinearAlgebra/QuadraticForm/Basic.lean:1329–1332, 1404–1413; equivalent_weightedSumSquares, equivalent_weightedSumSquares_units_of_nondegenerate', isometryEquivWeightedSumSquaresWeightedSumSquares, LinearAlgebra/QuadraticForm/IsometryEquiv.lean:171–182, 197–214"
+    loc: "exists_orthogonal_basis, weightedSumSquares, LinearAlgebra/QuadraticForm/Basic.lean:1329–1332, 1404–1412; equivalent_weightedSumSquares, equivalent_weightedSumSquares_units_of_nondegenerate', isometryEquivWeightedSumSquaresWeightedSumSquares, LinearAlgebra/QuadraticForm/IsometryEquiv.lean:171–182, 195–211"
     checked: original
     note: "weightedSumSquares 가 대각형이다. exists_orthogonal_basis 는 (2)의 (i), equivalent_weightedSumSquares 는 (2)의 (ii)이고, equivalent_weightedSumSquares_units_of_nondegenerate' 은 비퇴화이면 계수가 모두 0 이 아니라는 것까지 적는다. isometryEquivWeightedSumSquaresWeightedSumSquares 는 계수마다 0 이 아닌 원소의 제곱을 곱하는 것((4)의 (ii))이다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "7장 Bilinear and quadratic forms, 2절 Diagonalization of quadratic forms, 소절 2.2 Non-orthogonal diagonalization, p.201–204; 3절 Sylvester's Law of Inertia 의 도입, p.206"
+    checked: original
+    note: "출처는 실수나 복소수에서 S*AS 가 대각행렬인 가역행렬 S 를 완전제곱으로 고치기(2.2.1)와 행과 열을 함께 줄이기(2.2.2)로 구한다((2)의 (iii)). 직관의 완전제곱식 이야기가 앞의 방법이다. 제곱인 항이 없는 x₁x₂ 를 어떻게 고치는지를 p.202 와 p.204 가 다루고, 예시 '세 변수의 이차형식을 대각화하기' 도 제곱인 항이 없는 경우이다. p.206 은 대각성분마다 0 이 아닌 수의 제곱을 곱할 수 있어 대각형이 하나로 정해지지 않는다고 적는다((4)의 (ii))."
+  - ref: chebolu-et-al-witt-cancellation
+    loc: "1절 Introduction, Theorem 1.1, p.3"
+    checked: original
+    note: "Theorem 1.1 은 표수가 2 가 아닌 체 위의 이차형식이 대각형과 동치라는 것으로 (2)의 (ii)이다. 출처는 증명하지 않고 다른 책을 가리킨다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

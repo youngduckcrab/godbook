@@ -13,15 +13,23 @@ sources:
   - ref: schulze-pillot-quadratic-forms
     loc: "1.2절 Orthogonal splittings and orthogonal groups, Example 1.30, p.10; 2.2절 Finite Fields, Example 2.7, Lemma 2.9, p.26"
     checked: original
-    note: "출처는 x₁x₂ 를 준 2차원 공간을 hyperbolic plane 이라 하고, 표수가 2 가 아니면 (1, 1)과 (1, −1)이 직교 기저라고 적는다. (1)의 (i)에 c = 1 을 쓴 것과 같은 계산이다. Example 2.7 은 hyperbolic module 이 모든 원소를 값으로 갖는다고 적는다((1)의 (ii)). Lemma 2.9 는 원소의 개수가 홀수인 유한체에서 차원과 행렬식이 두 이차형식이 옮겨지는지를 정한다는 것이고, (3)은 원소가 셋인 체의 2차원에서 그 경우들을 직접 계산한 것이다."
+    note: "출처는 x₁x₂ 를 준 2차원 공간을 hyperbolic plane 이라 하고, 2 가 가역이면 (1, 1)이 생성하는 부분공간을 떼어 낼 수 있고 그 직교 여공간은 (1, −1)이 생성한다고 적는다. (1)의 (i)에 c = 1 을 쓴 것과 같은 두 벡터이다. Example 2.7 은 hyperbolic module 이 모든 원소를 값으로 갖는다고 적는다((1)의 (ii)). Lemma 2.9 는 원소의 개수가 홀수인 유한체에서 차원과 행렬식이 두 이차형식이 옮겨지는지를 정한다는 것이고, (3)은 원소가 셋인 체의 2차원에서 그 경우들을 직접 계산한 것이다."
   - ref: hasse-principle-blueprint
-    loc: "Quadratic Forms 절, Translations 소절, Definition hyperbolic, Lemma represents_of_hyperbolic, blueprint/src/quadratic_forms.tex:173–190"
+    loc: "Quadratic Forms 절, Translations 소절, Definition hyperbolic, Lemma represents_of_hyperbolic, blueprint/src/quadratic_forms.tex:173–189"
     checked: original
     note: "출처는 x₁x₂ 와 동치인 이차형식을 hyperbolic 이라 하고, 그것이 모든 원소를 0 이 아닌 벡터에서의 값으로 갖는다고 적는다((1)의 (ii)). 출처의 증명도 (r, 1)에서의 값을 본다."
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "2.1절 Classification of quadratic forms over Q in dimension 2, Proposition 6, p.6–7"
+    loc: "2.1절 Classification of quadratic forms over Q in dimension 2, Proposition 6, p.6–7, Corollary 8 과 그 뒤의 본문, p.7, Theorem 9, p.8"
     checked: original
-    note: "Proposition 6 은 소수 p 에 대하여 두 계수가 모두 p 인 이차형식과 x₁² + x₂² 이 동치인 것이 p 가 두 제곱수의 합일 때라고 진술한다. (4)의 (iii)은 p = 3 인 경우이고, 출처의 증명은 법 4 로 세고 이 항목은 원소가 셋인 체로 센다. 예시 '계수가 모두 5 인 대각형' 은 p = 5 인 경우이다."
+    note: "Proposition 6 은 소수 p 에 대하여 두 계수가 모두 p 인 이차형식과 x₁² + x₂² 이 동치인 것이 p 가 두 제곱수의 합일 때라고 진술한다. (4)의 (iii)은 p = 3 인 경우이고, 출처의 증명은 법 4 로 세고 이 항목은 원소가 셋인 체로 센다. 예시 '계수가 모두 5 인 대각형' 은 p = 5 인 경우이다. Theorem 9 는 행렬식이 제곱인 2차원 이차형식을 모두 가르는 정리로, 반례 '행렬식과 실수의 부호로 가려지지 않는 쌍' 이 그 한 경우이다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "7장 Bilinear and quadratic forms, 2절 Diagonalization of quadratic forms, 소절 2.2.1 의 식 (2.1), p.202, 소절 2.2.2, p.204"
+    checked: original
+    note: "식 (2.1)은 4x₁x₂ = (x₁ + x₂)² − (x₁ − x₂)² 이고, 출처는 이것으로 x₁x₂ 를 y₁² − y₂² 으로 고친다. (1)의 (i)에 c = 1 을 쓴 것이다. p.204 는 같은 일을 행과 열의 연산으로 한다."
+  - ref: stein-elementary-number-theory
+    loc: "5.7절 Sums of Two Squares, Theorem 5.7.1, p.117, Lemma 5.7.4, p.118; 5.8절 연습문제 5.9, p.122"
+    checked: original
+    note: "Theorem 5.7.1 은 두 정수의 제곱의 합인 자연수를 가르는 정리이고, 연습문제 5.9 는 두 유리수의 제곱의 합인 자연수가 두 정수의 제곱의 합이기도 함을 보이라고 한다. 둘을 n = 3 에 쓰면 (4)의 (iii)의 첫 문장이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
