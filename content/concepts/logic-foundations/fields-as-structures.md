@@ -6,13 +6,13 @@ kind: definition
 field: logic-foundations
 msc: ["03C60", "12L12"]
 level: undergrad
-summary: "0, 1 을 더하는 함수, 덧셈, 곱셈의 기호로 된 환의 언어를 정하고, 체가 문장 열한 개의 모형과 같은 것임을 보인다. 이 언어의 항은 계수가 0 이상인 정수 계수 다항식과 같은 값을 주고, 원자 논리식은 정수 계수 다항식의 값이 0 이라는 말과 같다. 표수가 p 라는 것은 문장 하나로, 표수가 0 이라는 것은 무한히 많은 문장으로 적을 수 있고 유한 개로는 적을 수 없다."
-requires: [first-order-language, term-and-first-order-formula, free-variables-and-sentences, structure-for-a-language, satisfaction-in-a-structure, satisfaction-depends-on-free-variables, isomorphic-structures, formulas-of-countable-language-are-countable, nonstandard-model-of-arithmetic, theory-and-elementary-equivalence, formula-with-parameters, finitely-axiomatizable-class, mathematical-induction, well-ordering-principle, countably-infinite-set, finite-set, prime-number, infinitely-many-primes, integers-modulo-n, power-in-a-group, laws-of-exponents, ring, ring-basic-properties, ring-examples, ring-homomorphism, integral-domain, field, finite-integral-domain-is-a-field, characteristic-of-a-ring, polynomial-ring, evaluation-homomorphism, exponent-vectors, polynomial-ring-in-several-variables, substitution-in-several-variables]
+summary: "0, 1 을 더하는 함수, 덧셈, 곱셈의 기호로 된 환의 언어를 정하고, 체가 문장 열한 개의 모형과 같은 것임을 보인다. 이 언어의 항은 계수가 0 이상인 정수 계수 다항식과 같은 값을 주고, 원자 논리식은 정수 계수 다항식의 값이 0 이라는 말과 같다. 표수가 p 라는 것은 문장 하나로, 표수가 0 이라는 것은 무한히 많은 문장으로 적을 수 있고 유한 개로는 적을 수 없다. 구조의 매장은 1 을 1 로 보내는 단사인 환 준동형이고, 부분구조는 0 과 1 을 품고 덧셈과 곱셈에 닫힌 부분집합이어서 부분환이 아닐 수 있다."
+requires: [first-order-language, term-and-first-order-formula, free-variables-and-sentences, structure-for-a-language, satisfaction-in-a-structure, satisfaction-depends-on-free-variables, isomorphic-structures, formulas-of-countable-language-are-countable, nonstandard-model-of-arithmetic, theory-and-elementary-equivalence, formula-with-parameters, finitely-axiomatizable-class, substructure, mathematical-induction, well-ordering-principle, countably-infinite-set, finite-set, prime-number, infinitely-many-primes, integers-modulo-n, power-in-a-group, laws-of-exponents, ring, ring-basic-properties, ring-examples, ring-homomorphism, subring, integral-domain, field, finite-integral-domain-is-a-field, characteristic-of-a-ring, polynomial-ring, evaluation-homomorphism, exponent-vectors, polynomial-ring-in-several-variables, substitution-in-several-variables]
 sources:
   - ref: zambella-creche-model-theory
     loc: "Some algebraic structures 장, Commutative rings 절, algebraic.tex:366–389, 397–425; Integral domains 절, algebraic.tex:443–466; Algebraically closed fields 절, algebraic.tex:553–567"
     checked: original
-    note: "출처의 환의 언어는 상수 0 과 1, 한 자리 기호 −, 두 자리 기호 + 와 · 로 되어 있다(369–371행). 이 항목은 1 과 − 대신 산술의 언어의 ṡ 를 쓰므로, 1 은 항 ṡ0̇ 이고 뺄셈은 항으로 적을 수 없다. 그래서 덧셈의 역원에 관한 공리가 '있다'는 문장이 되고, (3)의 다항식의 계수가 0 이상이다. 출처는 정역의 이론에 0 ≠ 1 을 따로 넣고(451–455행), 소수 p 마다 1 을 p 번 더한 것이 0 이라는 공리와, 모든 p 에서 그 부정을 넣은 이론을 둔다(459–463행). (6)의 문장들이 그것이다. 체의 이론은 정역의 이론에 역원이 있다는 공리를 더한 것이다(559–564행). 출처의 Proposition prop_formacanonicaterminiau(418–425행)는 변수가 하나일 때 매개변수가 있는 원자 논리식이 다항식의 값이 0 이라는 식과 동치라는 것이고, 항을 같은 값을 갖는 것끼리 묶은 것이 다항식환과 동형이라고 적는다. 매개변수 없이 정수 계수로, 변수 n 개에서 적은 것이 (3)과 (4)이다."
+    note: "출처의 환의 언어는 상수 0 과 1, 한 자리 기호 −, 두 자리 기호 + 와 · 로 되어 있다(369–371행). 이 항목은 1 과 − 대신 산술의 언어의 ṡ 를 쓰므로, 1 은 항 ṡ0̇ 이고 뺄셈은 항으로 적을 수 없다. 그래서 덧셈의 역원에 관한 공리가 '있다'는 문장이 되고, (3)의 다항식의 계수가 0 이상이다. 출처는 정역의 이론에 0 ≠ 1 을 따로 넣고(451–455행), 소수 p 마다 1 을 p 번 더한 것이 0 이라는 공리와, 모든 p 에서 그 부정을 넣은 이론을 둔다(459–463행). (6)의 문장들이 그것이다. 체의 이론은 정역의 이론에 역원이 있다는 공리를 더한 것이다(559–564행). 출처의 Proposition prop_formacanonicaterminiau(418–425행)는 변수가 하나일 때 매개변수가 있는 원자 논리식이 다항식의 값이 0 이라는 식과 동치라는 것이고, 항을 같은 값을 갖는 것끼리 묶은 것이 다항식환과 동형이라고 적는다. 매개변수 없이 정수 계수로, 변수 n 개에서 적은 것이 (3)과 (4)이다. 출처는 체의 부분구조가 정역일 뿐이라고 적는다(565–567행). 뺄셈 기호가 있는 언어에서의 말이고, 이 항목의 언어에서는 (7)의 (ii)처럼 부분구조가 부분환이 아닐 수도 있다."
   - ref: mathlib4-model-theory
     loc: "Mathlib/ModelTheory/Algebra 아래의 파일. Language.ring, Ring/Basic.lean:58–62; compatibleRingOfRing, Ring/Basic.lean:226–239; languageEquivEquivRingEquiv, Ring/Basic.lean:241–258; exists_term_realize_eq_freeCommRing, termOfFreeCommRing, realize_termOfFreeCommRing, Ring/FreeCommRing.lean:36–67; FieldAxiom, FieldAxiom.toSentence, Theory.field, fieldOfModelField, Field/Basic.lean:41–63, 80–81, 106–129; eqZero, Theory.fieldOfChar, charP_iff_model_fieldOfChar, Field/CharP.lean:37–52, 67–75"
     checked: original
@@ -93,6 +93,10 @@ $$
    - (i) $k \in \mathbb{Z}_{\ge 0}$이고 $R$이 단위원을 갖는 가환환이면 $\underline{k}^{R} = k \cdot 1$이고, $R \models \underline{k} \doteq \dot{0}$인 것은 정확히 $R$의 표수가 $k$를 나눌 때이다.
    - (ii) $p$가 소수이거나 $0$이면, $T_{\mathrm{field}} \cup \mathrm{Ch}_p$의 모형은 정확히 표수가 $p$인 체를 $L_{\mathrm{ring}}$-구조로 본 것이다.
    - (iii) $T_{\mathrm{field}} \cup \mathrm{Ch}_0$은 [[finitely-axiomatizable-class|유한 개의 문장으로 말할 수]] 없다.
+7. (부분구조와 매장) $R$, $R'$이 단위원을 갖는 가환환이라 하자. 부분구조와 구조의 매장은 [[substructure|부분구조와 매장]]의 것이고, 부분환은 [[subring|부분환]]의 것이다.
+   - (i) 함수 $h : R \to R'$이 $L_{\mathrm{ring}}$-구조의 매장인 것은 정확히 $h$가 $1$을 $1$로 보내는 단사인 환 준동형일 때이다.
+   - (ii) $B \subseteq R$이 $R$의 어떤 부분구조의 정의역인 것은 정확히 $0, 1 \in B$이고 $B$가 덧셈과 곱셈에 대해 닫혀 있을 때이다. $1 \in B$인 부분환 $B$는 이 조건을 만족하고, 이 조건을 만족하는 $B$가 부분환인 것은 정확히 모든 $a \in B$에서 $-a \in B$일 때이다.
+   - (iii) $\mathbb{Z}_{\ge 0}$은 환 $\mathbb{Z}$의 부분구조의 정의역이지만 부분환이 아니다.
 :::
 
 :::english
@@ -122,6 +126,10 @@ The following hold. "Ring" means commutative ring with $1 \ne 0$.
    - (i) For $k \in \mathbb{Z}_{\ge 0}$ and a ring $R$ we have $\underline{k}^{R} = k \cdot 1$, and $R \models \underline{k} \doteq \dot{0}$ if and only if the characteristic of $R$ divides $k$.
    - (ii) If $p$ is a prime or $0$, the models of $T_{\mathrm{field}} \cup \mathrm{Ch}_p$ are exactly the fields of characteristic $p$ regarded as $L_{\mathrm{ring}}$-structures.
    - (iii) $T_{\mathrm{field}} \cup \mathrm{Ch}_0$ is not finitely axiomatizable.
+7. (Substructures and embeddings) Let $R$, $R'$ be rings.
+   - (i) A function $h : R \to R'$ is an embedding of $L_{\mathrm{ring}}$-structures if and only if it is an injective ring homomorphism with $h(1) = 1$.
+   - (ii) A subset $B \subseteq R$ is the domain of a substructure of $R$ if and only if $0, 1 \in B$ and $B$ is closed under addition and multiplication. A subring $B$ with $1 \in B$ satisfies this condition, and a set $B$ satisfying it is a subring if and only if $-a \in B$ for every $a \in B$.
+   - (iii) $\mathbb{Z}_{\ge 0}$ is the domain of a substructure of the ring $\mathbb{Z}$, but it is not a subring.
 :::
 
 ## 직관
@@ -192,6 +200,14 @@ $$
 (ii) (1)에 의해 $T_{\mathrm{field}}$의 모형은 체 $F$이다. 체는 정역이므로 환의 표수의 (3)에 의해 그 표수 $c$는 $0$이거나 소수이다. $p$가 소수이면 (i)에 의해 $F \models \mathrm{Ch}_p$인 것은 정확히 $c \mid p$일 때이고, $0$은 $p$를 나누지 않고 소수 $c$가 소수 $p$를 나누면 $c = p$이므로 이것은 $c = p$라는 것이다. $F \models \mathrm{Ch}_0$인 것은 정확히 $c$가 어느 소수도 나누지 않을 때이다. $c$가 소수이면 $c$는 자신을 나누고, $c = 0$이면 $c$는 $0$이 아닌 정수를 나누지 않으므로 이것은 $c = 0$이라는 것이다.
 
 (iii) $T_0$이 $T = T_{\mathrm{field}} \cup \mathrm{Ch}_0$의 유한 부분집합이라 하자. $\neg\, \underline{q} \doteq \dot{0} \in T_0$인 소수 $q$ 전체의 집합 $S$는, 다른 $q$에서 $\underline{q}$의 길이가 달라 이 문장들이 서로 다르므로 유한집합이다. $S$의 어느 원소와도 다른 소수 $p$가 있다. $S = \emptyset$이면 $p = 2$로 두고, 아니면 [[infinitely-many-primes|소수는 무한히 많다]]에 의해 있다. [[finite-integral-domain-is-a-field|유한 정역은 체이다]]의 (3)에 의해 $\mathbb{Z}_p$는 체이고 환의 표수의 (4)에 의해 그 표수는 $p$이다. $q \in S$이면 $p$는 $q$를 나누지 않으므로 (i)에 의해 $\mathbb{Z}_p$는 $T_0$의 모형이다. $\mathbb{Z}_p \models \underline{p} \doteq \dot{0}$이므로 $T$의 모형은 아니다. [[finitely-axiomatizable-class|유한 개의 문장으로 말할 수 있는 성질]]의 (2)에 의해 $T$를 유한 개의 문장으로 말할 수 없다.
+
+**(7)** (i) $L_{\mathrm{ring}}$에는 관계 기호가 없으므로 매장은 (2)의 (i)의 오른쪽 조건을 만족하는 단사이다. (2)의 (i)에 의해 이것은 $1$을 $1$로 보내는 단사인 환 준동형이다.
+
+(ii) 정의역은 공집합이 아니므로, [[substructure|부분구조와 매장]]의 (1)의 (i)에 의해 $B$가 부분구조의 정의역인 것은 정확히 $B \ne \emptyset$이고 $B$가 네 기호의 해석에 대해 닫혀 있을 때이다. 곧 $0 \in B$이고 모든 $a, b \in B$에서 $a + 1$, $a + b$, $ab$가 $B$의 원소라는 것이다. 이때 $1 = 0 + 1 \in B$이다. 거꾸로 $0, 1 \in B$이고 $B$가 덧셈과 곱셈에 대해 닫혀 있으면 $a \in B$에서 $a + 1 \in B$이므로 네 조건이 모두 성립한다.
+
+$B$가 $1 \in B$인 부분환이면 덧셈과 곱셈에 대해 닫혀 있고, [[subring|부분환]]의 (1)에 의해 $0 \in B$이며 모든 $a \in B$에서 $-a \in B$이다. 거꾸로 $B$가 앞의 조건을 만족하고 모든 $a \in B$에서 $-a \in B$라 하자. $a, b \in B$이면 $a - b = a + (-b) \in B$이고 $ab \in B$이며 $B \ne \emptyset$이므로, 부분환의 (2)에 의해 $B$는 부분환이다.
+
+(iii) $0$과 $1$은 $\mathbb{Z}_{\ge 0}$의 원소이고 $0$ 이상인 두 정수의 합과 곱은 $0$ 이상이므로 (ii)에 의해 부분구조의 정의역이다. $1 \in \mathbb{Z}_{\ge 0}$인데 $-1 \notin \mathbb{Z}_{\ge 0}$이므로 부분환이 아니다.
 :::
 
 ## 예시와 반례
