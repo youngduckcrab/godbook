@@ -11,13 +11,17 @@ requires: [biholomorphic-function, injective-holomorphic-function, complex-deriv
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "1.2.4 소절 Mapping properties of the exponential (pp.17–18); 2.2.3 소절, Exercise 2.2.14–2.2.17 (pp.35–37); 2.3.1 소절 The function zⁿ (pp.39–40)"
+    loc: "1.2.4 소절 Mapping properties of the exponential (pp.17–18); 2.2.3 소절, Exercise 2.2.14 (p.35), 2.2.15–2.2.17 (p.37); 2.3.1 소절 The function zⁿ (pp.39–40)"
     checked: original
-    note: "(2)의 띠와 부채꼴은 출처 p.18 의 본문에 있다. 출처는 지수함수가 띠 a < y < b 를 부채꼴로 보낸다고 적고, 폭이 2π 인 띠를 ℂ − {0} 으로 일대일로 보낸다고 적는다. (1)은 Exercise 2.2.14(p.35), (3)의 z² 과 오른쪽 반평면은 Exercise 2.2.16(p.37), 제1사분면을 상반평면으로 보내는 z² 은 2.3.1 소절(p.40)에 경계를 넣은 꼴로 있다. (4)의 z + 1/z 은 Exercise 2.2.17(p.37)이 다룬다. 확인 질문 '띠를 단위 원판으로 옮기려면?'은 Exercise 2.2.15(p.37: 띠 0 < Im z < π 를 상반평면과 단위 원판으로 옮기기)와 같은 발상이고, 예시 '반평면을 띠로 펴기'의 함수는 그 연습문제 a)의 답이 되는 것의 역함수이다."
+    note: "(2)의 띠와 부채꼴은 출처 p.18 의 본문에 있다. 출처는 지수함수가 띠 a < y < b 를 부채꼴로 보낸다고 적고, 한쪽 가장자리를 넣은 띠 2kπ < Im z ≤ 2(k + 1)π 를 ℂ − {0} 으로 일대일로 보낸다고 적는다. (1)은 Exercise 2.2.14(p.35), (3)의 z² 과 오른쪽 반평면은 Exercise 2.2.16 의 b)(p.37), 제1사분면을 상반평면으로 보내는 z² 은 2.3.1 소절(p.40)에 경계를 넣은 꼴로 있다. (4)의 z + 1/z 은 Exercise 2.2.17(p.37)이 다룬다. 확인 질문 '띠를 단위 원판으로 옮기려면?'은 Exercise 2.2.15(p.37: 띠 0 < Im z < π 를 상반평면과 단위 원판으로 옮기기)와 같은 발상이고, 예시 '반평면을 띠로 펴기'의 함수는 그 연습문제 a)의 답이 되는 것의 역함수이다. 반례 '단위 원판 전체 위의 제곱'은 Exercise 2.2.16 의 a)(z² 이 ℂ − {0} 에서 2 대 1)와 같은 발상이다."
   - ref: qu-univalent-functions
-    loc: "1장, 쾨베 함수를 소개하는 문단 (PDF p.8)"
+    loc: "1.2절 Univalent functions, Definition 1.2.1 뒤의 문단과 그 다음 식 (p.8)"
     checked: original
-    note: "출처는 z/(1 − z)² = z + 2z² + 3z³ + … 을 쾨베 함수(Koebe function)라 부른다. (5)의 이름은 여기서 왔다."
+    note: "출처는 z/(1 − z)² = z + 2z² + 3z³ + … 을 쾨베 함수(Koebe function)라 부른다. (5)의 이름은 여기서 왔다. 이어서 이 함수를 (1/4)((1 + z)/(1 − z))² − 1/4 로도 쓰고, (5)의 (ii)의 식이 그것이다."
+  - ref: beck-first-course-complex-analysis
+    loc: "Exponential and Trigonometric Functions 절, source/sec_exptrigfcts.ptx:147–168(그림 설명); 연습문제 source/exercises-chap3.ptx:542–573, :989–996, :1006–1018"
+    checked: original
+    note: "그림 설명은 지수함수가 세로 직선을 원으로, 가로 직선을 반직선으로 보낸다고 적고, (2)에서 띠가 부채꼴이 되는 것과 같은 내용이다. 연습문제 :542–573 은 두 선분과 직사각형의 지수함수에 의한 상을, :989–996 은 고리 1 < |z| < e 의 주 로그에 의한 상을 묻는다. :1006–1018 은 로그의 가지가 그 상으로 가는 전단사이고 역함수가 지수함수임을 보이게 하는 문제로, (2)의 역함수에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

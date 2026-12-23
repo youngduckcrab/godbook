@@ -11,17 +11,17 @@ requires: [biholomorphic-function, schwarz-lemma, moebius-transformation, extend
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "3.5.2 소절 Automorphisms of the disc, Proposition 3.5.2, Exercise 3.5.4, Proposition 3.5.3 과 각주 (p.88), 증명 (p.89), Exercise 3.5.6 (p.89)"
+    loc: "3.5.2 소절 Automorphisms of the disc, Proposition 3.5.2, Exercise 3.5.4, Proposition 3.5.3 과 각주 (p.88), 증명 (p.89), Exercise 3.5.6 (p.89); 5.2절, Exercise 5.2.3 (p.125); 6.3.1 소절, Exercise 6.3.4 (p.159)"
     checked: original
-    note: "φ_a 의 식과 기호는 출처의 것이고, (1)의 값과 미분계수는 Proposition 3.5.2 의 (i), (iii)이다. 출처는 책에 따라 부호를 바꾼 (a − z)/(1 − āz) 를 쓴다고 각주에 적는다. 모든 자기동형이 이 꼴이라는 Proposition 3.5.3 의 증명에서 출처는 가장자리로 갈 때 절댓값이 1 로 간다는 것과 최대 절댓값 원리를 쓰고, 이 항목은 함수와 그 역함수에 슈바르츠 보조정리를 한 번씩 쓴다. Exercise 3.5.6 은 두 점을 맞바꾸는 자기동형이 하나 있음을 보이게 하는 문제로, (4)와 가까운 물음이다."
+    note: "φ_a 의 식과 기호는 출처의 것이고, (1)의 값과 미분계수는 Proposition 3.5.2 의 (i), (iii)이다. 단위원이 단위원으로 간다는 (2)의 끝 문장은 같은 명제의 (ii)이다. 출처는 책에 따라 부호를 바꾼 (a − z)/(1 − āz) 를 쓴다고 각주에 적는다. 모든 자기동형이 이 꼴이라는 Proposition 3.5.3 의 증명에서 출처는 가장자리로 갈 때 절댓값이 1 로 간다는 것과 최대 절댓값 원리를 쓰고, 이 항목은 함수와 그 역함수에 슈바르츠 보조정리를 한 번씩 쓴다. Exercise 3.5.6 은 두 점을 맞바꾸는 자기동형이 하나 있음을 보이게 하는 문제로, (4)와 가까운 물음이다. Exercise 6.3.4 는 단일연결 영역에서 아무 점을 아무 점으로 옮기는 자기동형이 있음을 보이게 하고, 원판의 경우가 (4)이다. Exercise 5.2.3 은 원판에서 0 과 1/2 을 뺀 집합의 자기동형을 정하게 하는데, 항등함수가 아닌 것이 예시 '$a = 1/2$일 때의 값'의 φ_{1/2} 의 부호를 바꾼 함수이다."
   - ref: isabelle-hol-complex-analysis
-    loc: "Riemann_Mapping.thy:13–93, 94–114"
+    loc: "Riemann_Mapping.thy:13–93, 94–112"
     checked: original
-    note: "출처의 Moebius_function 은 exp(it)(z − w)/(1 − w̄z) 이다. 절댓값이 1 보다 작다는 증명(:31–53)에 나오는 등식이 이 항목의 (2)이다."
+    note: "출처의 Moebius_function 은 exp(it)(z − w)/(1 − w̄z) 이다. 절댓값이 1 보다 작다는 증명(:31–52)에 나오는 등식이 이 항목의 (2)이다."
   - ref: beck-first-course-complex-analysis
-    loc: "연습문제 source/exercises-chap3.ptx:85–116"
+    loc: "연습문제 source/exercises-chap3.ptx:85–116, :318–325"
     checked: original
-    note: "|a| < 1 일 때 (z − a)/(1 − āz) 가 뫼비우스 변환이고, 역함수가 a 를 −a 로 바꾼 것이며, 단위 원판을 자신으로 보내는 전단사임을 보이게 하는 세 물음이다."
+    note: "|a| < 1 일 때 (z − a)/(1 − āz) 가 뫼비우스 변환이고, 역함수가 a 를 −a 로 바꾼 것이며, 단위 원판을 자신으로 보내는 전단사임을 보이게 하는 세 물음이다. :318–325 는 단위원을 자신으로 보내면서 0 을 1/2 로 보내는 뫼비우스 변환을 찾게 하고, 확인 질문 '$f \\in \\operatorname{Bih}(\\mathbb{D})$이고 $f(0) = 1/2$이면 $|f'(0)|$은 얼마입니까?'의 가정에 맞는 함수가 그 답이 된다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

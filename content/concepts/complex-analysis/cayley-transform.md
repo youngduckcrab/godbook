@@ -13,11 +13,11 @@ sources:
   - ref: lebl-guide-complex-analysis
     loc: "1.4절 Linear fractional transformations 의 Example 1.4.1, Exercise 1.4.6 (p.24); 2.2.3 소절 (p.35)"
     checked: original
-    note: "출처는 (z − i)/(z + i) 를 'Cayley map' 이라 하고, z 가 상반평면에 있을 때 |z + i| > |z − i| 라는 것으로 단위 원판에 든다고 설명한다. 거꾸로 원판의 점이 상반평면에서 온다는 것과 실수축의 상은 Exercise 1.4.6 에서 역함수를 구해 보이게 한다. p.35 는 이 함수를 쌍정칙 함수의 예로 든다. 이 항목의 (2)는 두 절댓값의 차를 식으로 적은 것이다."
+    note: "출처는 (z − i)/(z + i) 를 'Cayley map' 이라 하고, z 가 상반평면에 있을 때 |z + i| > |z − i| 라는 것으로 단위 원판에 든다고 설명한다. z 가 단위 원판으로 가는 것이 정확히 그 부등식이 성립할 때라고 적으므로 거꾸로의 방향도 함께 들어 있다. Exercise 1.4.6 은 이 함수의 역함수를 구하게 하고, 그 답이 (3)의 역함수이다. p.35 는 이 함수를 쌍정칙 함수의 예로 든다. 이 항목의 (2)는 두 절댓값의 차를 식으로 적은 것이다."
   - ref: beck-first-course-complex-analysis
-    loc: "연습문제 source/exercises-chap3.ptx:326–355"
+    loc: "연습문제 source/exercises-chap3.ptx:326–353; Möbius Transformations 절, source/sec_mobius.ptx:239–265(예)"
     checked: original
-    note: "출처의 물음 하나는 제1사분면이 (z − i)/(z + i) 로 어디로 가는지이고(:340–345), 확인 질문 '제1사분면은 어디로 갑니까?'와 같은 물음이다."
+    note: "출처의 물음 하나는 제1사분면이 (z − i)/(z + i) 로 어디로 가는지이고(:339–345), 확인 질문 '제1사분면은 어디로 갑니까?'와 같은 물음이다. 첫 물음(:332–338)은 단위 원판의 (iz − i)/(z + 1) 에 의한 상을 묻는데, 이 함수는 (5)의 (s − 1)/(s + 1) 꼴에 i 를 곱한 것이다. 예 :239–265 는 (z − 1)/(iz + i) 이 단위원을 실수축으로 보낸다는 것을 셈하고, (4)와 같은 종류의 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,15 +11,15 @@ requires: [biholomorphic-function, schwarz-lemma, disk-automorphisms, cayley-tra
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "3.5 절 Exercise 3.5.7 (p.89), Exercise 3.5.2 (p.87)"
+    loc: "3.5.2 소절 Automorphisms of the disc, Exercise 3.5.7 (p.89); 3.5.1 소절 Schwarz's lemma, Exercise 3.5.2 (p.87)"
     checked: original
     note: "Exercise 3.5.7 은 상반평면의 자기동형이 실수 a, b, c, d 와 ad − bc > 0 인 (az + b)/(cz + d) 꼴임을 보이게 하는 문제로 (2)에 해당한다. Exercise 3.5.2 는 f(i) = i 인 정칙함수 f 에 대한 (6)의 두 부등식이다. 이 항목은 점 w 를 아무 데나 두고 등호가 서는 경우를 함께 적었다."
   - ref: mathlib4-complex-analysis
-    loc: "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean:342–344, 361–363, 414, 419"
+    loc: "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean:180–182, 220–221, 231–233, 342–344, 361–363, 375–377"
     checked: original
-    note: "출처는 실행렬의 작용으로 다룬다. i 를 z 로 보내는 행렬 toSL2R(:342–344)이 (4)의 행렬 A_p 이고, 추이적이라는 것이 :361–363, 행렬 −g 가 g 와 같이 작용한다는 것이 :414, 허수부의 식이 :419 이다."
+    note: "출처는 행렬식이 0 이 아닌 실행렬의 작용으로 다루고, 행렬식이 음수이면 켤레를 함께 취한다(:180–182). i 를 z 로 보내는 행렬 toSL2R(:342–344)이 (4)의 행렬 A_p 이고, 추이적이라는 것이 :361–363, 행렬 −g 가 g 와 같이 작용한다는 것이 :231–233, 허수부의 식이 :220–221 이다. 행렬 J 가 z 를 −z̄ 로 보낸다는 것(:375–377)은 반례 '정칙이 아닌 전단사 $-\\overline{z}$'의 함수와 같다."
   - ref: fornaess-complex-dynamics
-    loc: "Lemma 3.7 앞의 문단 (p.28–29)"
+    loc: "Lemma 3.7 앞의 문단 (pp.28–29)"
     checked: original
     note: "원판의 자기동형을 상반평면으로 옮겨 실수 계수의 (az + b)/(cz + d) 로 쓰고, 원판 안에 고정점이 없는 경우를 무한원점이 고정되는 Az + B 로 바꾸어 다룬다."
 status: reviewed

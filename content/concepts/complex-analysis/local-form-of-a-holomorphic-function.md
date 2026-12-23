@@ -13,9 +13,9 @@ sources:
   - ref: lebl-guide-complex-analysis
     loc: "5.1절 Zeros of holomorphic functions, Theorem 5.1.3 과 그 증명 (p.123); 5.6절, Lemma 5.6.1 앞의 문단 (p.146), Exercise 5.6.4 (p.147); 2.3.1 소절 The function zⁿ (pp.39–40)"
     checked: original
-    note: "(1)은 출처 Theorem 5.1.3(p.123)의 꼴을 f − f(p) 에 쓴 것이다. 출처는 영점의 중복도가 k 이면 f(z) = (g(z))ᵏ, g(p) = 0, g′(p) ≠ 0 인 정칙함수 g 가 p 의 근방에 있다고 진술하고, 바로 뒤에 g 가 국소적으로 쌍정칙인 변수 바꾸기라고 적는다. 증명은 (z − p)ᵏ 을 떼어 낸 함수의 k 제곱근을 원판에서 잡는 것이고 이 항목도 같다. 출처는 제곱근의 존재를 단일연결에서 인용하고, 이 항목은 원판 위의 원시함수로 만든다. 출처 p.146 의 문단은 정칙함수가 국소적으로 z^k 와 같아서 단사이려면 k = 1 이어야 한다고 적는다. (3)이 그 내용이다. (2)의 개수는 Exercise 5.6.4(p.147: 모든 값의 원상이 서로 다른 k 개의 점이면 f′ 이 0 이 되지 않는다)와 거꾸로 짝이 된다."
+    note: "(1)은 출처 Theorem 5.1.3(p.123)의 꼴을 f − f(p) 에 쓴 것이다. 출처는 영점의 중복도가 k 이면 f(z) = (g(z))ᵏ, g(p) = 0, g′(p) ≠ 0 인 정칙함수 g 가 p 의 근방에 있다고 진술하고, 바로 뒤에 g 가 국소적으로 쌍정칙인 변수 바꾸기라고 적는다. 증명은 (z − p)ᵏ 을 떼어 낸 함수의 k 제곱근을 원판에서 잡는 것이고 이 항목도 같다. 출처는 제곱근의 존재를 단일연결에서 인용하고, 이 항목은 원판 위의 원시함수로 만든다. 출처 p.146 의 문단은 정칙함수가 국소적으로 z^k 와 같아서 단사이려면 k = 1 이어야 한다고 적는다. (3)이 그 내용이다. (2)의 개수는 Exercise 5.6.4(p.147: 모든 값의 원상이 서로 다른 k 개의 점이면 f′ 이 0 이 되지 않는다)와 거꾸로 짝이 된다. 2.3.1 소절은 zⁿ 이 0 이 아닌 값을 n 번 갖고 원점에서 각을 n 배로 한다고 설명하는데, 예시 '거듭제곱 자신'과 확인 질문 'p 에서 나가는 반직선 사이의 각은 f 에 의해 어떻게 바뀌는가?'의 내용과 겹친다."
   - ref: isabelle-hol-complex-analysis
-    loc: "Conformal_Mappings.thy: holomorphic_factor_order_of_zero_strong, 510–516행"
+    loc: "Conformal_Mappings.thy: holomorphic_factor_order_of_zero_strong, 510–517행"
     checked: original
     note: "f(w) − f(ξ) = ((w − ξ)g(w))ⁿ 이고 g 가 0 이 되지 않는다는 꼴의 형식화한 진술이다. ζ(w) = (w − ξ)g(w) 로 읽으면 (1)의 등식이다."
 status: reviewed

@@ -11,9 +11,9 @@ requires: [biholomorphic-function, disk-automorphisms, schwarz-lemma, complex-de
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "3.5.2 소절 Automorphisms of the disc, Exercise 3.5.10 과 그 뒤 문단 (p.90)"
+    loc: "3.5.2 소절 Automorphisms of the disc, Exercise 3.5.10 과 그 뒤 문단 (p.90); 6.3.1 소절, Exercise 6.3.5 (p.159)"
     checked: original
-    note: "(1), (2), (3)은 출처가 증명하라고 낸 Exercise 3.5.10 의 내용이다. 출처는 (1)의 양변을 |f(z) − f(ζ)|/|1 − \\overline{f(ζ)}f(z)| 꼴의 식으로 적고, 뒤 문단에서 f(a) = b 이면 |f′(a)| ≤ (1 − |b|²)/(1 − |a|²) 라고 다시 쓴다. 이 항목은 그 식에 기호 ρ_𝔻 를 주고 거리라는 것까지 증명한다. '유사쌍곡거리'는 pseudohyperbolic distance 를 옮긴 이름이다."
+    note: "(1), (2), (3)은 출처가 증명하라고 낸 Exercise 3.5.10 의 내용이다. 출처는 (1)의 양변을 |f(z) − f(ζ)|/|1 − \\overline{f(ζ)}f(z)| 꼴의 식으로 적고, 뒤 문단에서 f(a) = b 이면 |f′(a)| ≤ (1 − |b|²)/(1 − |a|²) 라고 다시 쓰며, 등호이면 f = φ_{−b}(e^{iθ}φ_a) 꼴이라고 적는다. 이 항목은 그 식에 기호 ρ_𝔻 를 주고 거리라는 것까지 증명한다. '유사쌍곡거리'는 pseudohyperbolic distance 를 옮긴 이름이다. Exercise 6.3.5 의 a)는 ℂ 가 아닌 단일연결 영역에서 서로 다른 두 점을 고정하는 정칙 자기사상이 항등함수임을 보이게 하는 문제로, 확인 질문 '정칙함수 $f : \\mathbb{D} \\to \\mathbb{D}$가 서로 다른 두 점 $p$, $q$를 움직이지 않으면 $f$는 무엇입니까?'를 넓힌 것이다."
   - ref: fornaess-complex-dynamics
     loc: "Lemma 3.7 과 그 앞의 푸앵카레 계량 문단 (p.29)"
     checked: original

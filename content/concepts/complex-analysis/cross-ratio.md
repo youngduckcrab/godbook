@@ -12,7 +12,7 @@ sources:
   - ref: lebl-guide-complex-analysis
     loc: "1.5절 Cross ratio (p.25), Proposition 1.5.1, Exercise 1.5.1"
     checked: original
-    note: "교차비 (z₁, z₂; z₃, z₄) 의 차례는 이 출처의 것이다. 출처는 네 수로 식을 쓰고 'The definition makes sense when no 3 of the points coincide' 라 한 뒤, ∞ 가 들면 해당하는 인수를 지워 넓힌다. 이 항목은 동차좌표로 한 번에 정하고 (3)에서 그 네 식을 얻는다. (2)는 출처의 'the cross ratio will be 0, 1, or ∞ exactly when 2 of the points coincide' 를 어느 두 점인지까지 적은 것이다. (4)는 Proposition 1.5.1 이고 증명은 Exercise 1.5.1 로 남겨져 있다. (5)의 함수는 p.25 끝의 f(z) = (z, z₂; z₃, z₄) 이다."
+    note: "교차비 (z₁, z₂; z₃, z₄) 의 차례는 이 출처의 것이다. 출처는 네 수로 식을 쓰고 'The definition makes sense when no 3 of the points coincide' 라 한 뒤, ∞ 가 들면 해당하는 인수를 지워 넓힌다. 이 항목은 동차좌표로 한 번에 정하고 (3)에서 그 네 식을 얻는다. (2)는 출처의 'the cross ratio will be 0, 1, or ∞ exactly when 2 of the points coincide' 를 어느 두 점인지까지 적은 것이다. (4)는 Proposition 1.5.1 이고 증명은 Exercise 1.5.1 로 남겨져 있다. (5)의 함수는 p.25 의 f(z) = (z, z₂; z₃, z₄) 이다."
   - ref: beck-first-course-complex-analysis
     loc: "Infinity and the Cross Ratio 절, source/sec_riemannspere.ptx:285–304(정의), :313–356(세 점을 0, 1, ∞ 로 보내는 변환)"
     checked: original

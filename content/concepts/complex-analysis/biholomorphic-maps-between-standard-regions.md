@@ -11,13 +11,13 @@ requires: [biholomorphic-function, elementary-biholomorphic-maps, cayley-transfo
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "6.3 절 Exercise 6.3.1, Exercise 6.3.2, Remark 6.3.3 (p.158), 2.2.3 소절의 Exercise 2.2.15–2.2.19 (p.37)"
+    loc: "6.3.1 소절, Exercise 6.3.1, Exercise 6.3.2, Remark 6.3.3 (p.158), 2.2.3 소절의 Exercise 2.2.15–2.2.19 (p.37)"
     checked: original
     note: "Exercise 6.3.2 가 띠, 제1사분면, 위쪽 반원판에서 주어진 점을 0 으로 보내고 그 미분계수가 양수인 쌍정칙 함수를 찾게 하는 문제이고, (1), (2), (3)의 영역과 점은 이 문제의 것이다. 반원판은 케일리 변환의 역함수에서 시작하라는 귀띔이 있다. Exercise 2.2.15 는 띠 0 < Im z < π 를 상반평면과 원판으로 보내는 문제, Exercise 2.2.19 는 제1사분면과 단위 원판의 교집합 위의 두 함수를 합성으로 보는 문제이다. Exercise 2.2.18 은 서로 접하는 두 닫힌 원판을 뺀 평면을 1/z 로 옮기는 문제로 '접하는 두 원 사이'와 가까운 발상이다. (7)은 Exercise 6.3.1 의 하나뿐이라는 말이고, 경계까지 이어지는지에 대한 이야기는 Remark 6.3.3 에 있다."
   - ref: beck-first-course-complex-analysis
-    loc: "연습문제 source/exercises-chap3.ptx:326–355"
+    loc: "연습문제 source/exercises-chap3.ptx:326–353, :354–360"
     checked: original
-    note: "원판, 제1사분면, 띠 0 < x < 1 의 뫼비우스 변환에 의한 상을 묻는 문제이다. 둘째 물음, 곧 제1사분면의 (z − i)/(z + i) 에 의한 상은 '케일리 변환 한 번으로 멈추기'와 짝이 된다."
+    note: "원판, 제1사분면, 띠 0 < x < 1 의 뫼비우스 변환에 의한 상을 묻는 문제이다. 둘째 물음, 곧 제1사분면의 (z − i)/(z + i) 에 의한 상은 '케일리 변환 한 번으로 멈추기'와 짝이 된다. :354–360 은 단위 원판을 반평면 x + y > 0 으로 보내는 뫼비우스 변환을 찾게 한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

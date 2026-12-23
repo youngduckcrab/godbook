@@ -16,7 +16,7 @@ sources:
   - ref: beck-first-course-complex-analysis
     loc: "Infinity and the Cross Ratio 절, source/sec_riemannspere.ptx:14–56(∞ 가 나오는 극한의 정의), :123–170(확장된 복소평면의 정의)"
     checked: original
-    note: "출처는 ℂ ∪ {∞} 에 ∞ + a = ∞ 같은 계산 규칙을 주어 'extended complex plane' 이라 하고, 'Riemann sphere' 와 'complex projective line' 이라고도 부른다고 적는다. 이 항목은 ∞ 를 수처럼 계산하지 않고 동차좌표로 쓴다. (5)의 조건은 :36–43 의 '모든 M > 0 에 대하여' 꼴과 같은 뜻이다."
+    note: "출처는 ℂ ∪ {∞} 에 ∞ + a = ∞ 같은 계산 규칙을 주어 'extended complex plane' 이라 하고, 'Riemann sphere' 와 'complex projective line' 이라고도 부른다고 적는다. 이 항목은 ∞ 를 수처럼 계산하지 않고 동차좌표로 쓴다. (5)의 조건은 :36–43 의 모든 M > 0 에 대하여 N 을 잡는 꼴과 같은 뜻이다."
   - ref: mathlib4-complex-analysis
     loc: "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean:60–97(equivProjectivization 과 그 값)"
     checked: original

@@ -11,9 +11,13 @@ requires: [biholomorphic-function, schwarz-lemma, disk-automorphisms, complex-de
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "3.5.1 소절 Schwarz's lemma, Lemma 3.5.1 (p.86–87); 3.5.2 소절 Automorphisms of the disc, Proposition 3.5.2 (p.88)"
+    loc: "3.5.1 소절 Schwarz's lemma, Lemma 3.5.1 (pp.86–87), Exercise 3.5.3 (p.88); 3.5.2 소절 Automorphisms of the disc, Proposition 3.5.2 (p.88)"
     checked: original
-    note: "출처에서 쓴 것은 증명의 도구인 슈바르츠 보조정리와 함수 φ_a 이다. c = 1 인 경우는 Lemma 3.5.1 의 등호 조건이다. 이 부등식과 그 증명, 등식이 되는 함수는 이 사이트가 썼다."
+    note: "출처에서 쓴 것은 증명의 도구인 슈바르츠 보조정리와 함수 φ_a 이다. c = 1 인 경우는 Lemma 3.5.1 의 등호 조건이고, Exercise 3.5.3(카르탕의 유일성 정리)은 그 경우를 유계 영역의 고정점으로 넓힌 것이다. 이 출처는 c < 1 일 때 |ψ(z) − z| 를 어림하지 않고, (1)의 부등식과 그 증명, (3)의 함수는 이 사이트가 썼다."
+  - ref: qu-univalent-functions
+    loc: "3.2절, Lemma 3.2.6 의 증명 (pp.42–44)"
+    checked: original
+    note: "출처는 뢰브너 사슬의 전이함수 φ(z, s, t) 에 대하여 |z − φ(z, s, t)| ≤ 2|z|(1 + |z|)/(1 − |z|) · (1 − e^{s−t}) 을 얻는다. e^{s−t} 는 φ 의 0 에서의 미분계수이므로, 원점을 고정하고 미분계수가 1 에 가까운 자기사상이 항등함수에 가깝다는 (2)와 같은 발상의 어림이다. 출처는 실수부가 0 이상인 함수의 어림을 쓰고, 이 항목은 φ_c 와 슈바르츠 보조정리를 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

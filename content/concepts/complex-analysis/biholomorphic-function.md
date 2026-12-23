@@ -11,9 +11,9 @@ requires: [injective-holomorphic-function, holomorphic-derivatives-and-cauchy-es
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "2.2.3 소절 Inverse function theorem and automorphisms, Definition 2.2.7 과 그 앞뒤, Exercise 2.2.13, 2.2.14 (p.35); 5.6절 Inverses of holomorphic functions, Theorem 5.6.3 (p.147)"
+    loc: "2.2.3 소절 Inverse function theorem and automorphisms, Definition 2.2.7 과 그 앞뒤, Exercise 2.2.13, 2.2.14 (p.35), Theorem 2.2.8 뒤의 문단 (p.36); 5.6절 Inverses of holomorphic functions, Theorem 5.6.3 (p.147); 6.3.1 소절, Exercise 6.3.3 (p.159)"
     checked: original
-    note: "출처 Definition 2.2.7(p.35)은 역함수도 정칙인 전단사를 biholomorphism 이라 하고, 역함수에 대한 조건은 필요 없다는 것을 뒤에 보인다고 각주에 적는다(Theorem 5.6.3). 이 항목은 정칙인 전단사라고만 정의하고 (1)에서 역함수가 정칙임을 진술한다. 출처는 정의역과 공역이 같은 것을 automorphism, 그 전체를 Aut(U) 로 쓴다. 이 사이트에서 Aut 는 군과 체의 자기동형군이라 기호를 Bih 로 바꿨다. (2)의 군은 출처 Exercise 2.2.13(p.35)이 보이게 하는 것이고, 출처는 biholomorphism 을 전통적으로 conformal mapping 이라고도 부른다고 적는다."
+    note: "출처 Definition 2.2.7(p.35)은 역함수도 정칙인 전단사를 biholomorphism 이라 하고, 역함수에 대한 조건은 필요 없다는 것을 뒤에 보인다고 각주에 적는다(Theorem 5.6.3). 이 항목은 정칙인 전단사라고만 정의하고 (1)에서 역함수가 정칙임을 진술한다. 출처는 정의역과 공역이 같은 것을 automorphism, 그 전체를 Aut(U) 로 쓴다. 이 사이트에서 Aut 는 군과 체의 자기동형군이라 기호를 Bih 로 바꿨다. (2)의 군은 출처 Exercise 2.2.13(p.35)이 보이게 하는 것이고, 출처는 biholomorphism 을 전통적으로 conformal mapping 이라고도 부른다고 적는다. 반례 '단사가 아닌 전사'의 지수함수는 p.36 의 문단에 있는 예이다. 반례 '복소평면과 단위 원판'은 Exercise 6.3.3(p.159: ℂ 에서 ℂ 가 아닌 단일연결 영역으로 가는 정칙함수는 상수이다)의 한 경우와 결론이 겹친다."
   - ref: isabelle-hol-complex-analysis
     loc: "Conformal_Mappings.thy: holomorphic_has_inverse, 1092–1133행"
     checked: original

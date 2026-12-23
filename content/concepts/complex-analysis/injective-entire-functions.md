@@ -11,11 +11,11 @@ requires: [biholomorphic-function, complex-derivative, complex-derivative-rules,
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "Exercise 5.2.18 과 Exercise 5.2.19 (p.128), 2.2.3 소절 Inverse function theorem and automorphisms 의 Exercise 2.2.14 (p.35)와 마지막 문단 (p.36)"
+    loc: "Exercise 5.2.18 과 Exercise 5.2.19 (p.128), 2.2.3 소절 Inverse function theorem and automorphisms 의 Exercise 2.2.14 (p.35)와 마지막 문단 (p.36); 5.2절, Exercise 5.2.28 (p.131); 6.3.1 소절, Exercise 6.3.3, 6.3.5, 6.3.9 (p.159)"
     checked: original
-    note: "(2)의 내용은 p.36 의 'automorphisms of ℂ are simply the affine maps' 이고, Exercise 5.2.19 가 그것을 무한대에서의 특이점으로 보이게 하는 문제이다. 이 항목은 원점을 고립 특이점으로 갖는 함수 f(1/z) 로 같은 길을 가고, 단사라는 가정만으로 시작한다. Exercise 5.2.18 은 정함수가 무한대에서 갖는 특이점의 종류로 다항함수를 가려내는 문제이다. 일차함수가 자기동형이라는 쪽은 Exercise 2.2.14 이다."
+    note: "(2)의 내용은 p.36 의 'automorphisms of ℂ are simply the affine maps' 이고, Exercise 5.2.19 가 그것을 무한대에서의 특이점으로 보이게 하는 문제이다. 이 항목은 원점을 고립 특이점으로 갖는 함수 f(1/z) 로 같은 길을 가고, 단사라는 가정만으로 시작한다. Exercise 5.2.18 은 정함수가 무한대에서 갖는 특이점의 종류로 다항함수를 가려내는 문제이다. 일차함수가 자기동형이라는 쪽은 Exercise 2.2.14 이다. Exercise 6.3.9 는 단사인 정함수가 전사임을, Exercise 6.3.3 은 ℂ 에서 ℂ 가 아닌 단일연결 영역으로 가는 정칙함수가 상수임을 보이게 하고, 차례로 (2), (5)와 내용이 겹친다. Exercise 6.3.5 의 b)는 서로 다른 두 점을 고정하지만 항등함수가 아닌 정함수를 찾게 하는데, 단사를 가정하는 (4)와 견줄 수 있다. Exercise 5.2.28 은 리만 구에서 같은 물음을 다룬다. 반례 '도함수가 $0$이 되지 않지만 단사가 아닌 정함수'의 지수함수는 p.36 에도 있다."
   - ref: lebl-guide-complex-analysis
-    loc: "3.3 절 Exercise 3.3.34 (p.81)"
+    loc: "3.3절, Exercise 3.3.34 (p.81)"
     checked: original
     note: "도함수가 0 이 되지 않는 다항함수는 일차함수라는 문제이다. (1)의 증명 넷째 단계가 이 사실이다."
 status: reviewed

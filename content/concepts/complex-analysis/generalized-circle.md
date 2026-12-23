@@ -10,9 +10,9 @@ summary: "행렬식이 음수인 2 × 2 에르미트 행렬이 정하는 이차�
 requires: [extended-complex-plane, lines-and-circles-through-points, unit-circle-parametrization, complex-self-adjoint-map, conjugate-transpose, standard-complex-inner-product, complex-field, stereographic-projection, complex-triangle-inequality]
 sources:
   - ref: beck-first-course-complex-analysis
-    loc: "Möbius Transformations 절, source/sec_mobius.ptx:192–238(원과 직선의 식); Stereographic Projection 절, source/sec_stereoproj.ptx:128–210(StereoCircle 과 증명); 연습문제 source/exercises-chap3.ptx:27–38, :475–484"
+    loc: "Möbius Transformations 절, source/sec_mobius.ptx:192–238(원과 직선의 식); Stereographic Projection 절, source/sec_stereoproj.ptx:128–200(StereoCircle 과 증명); 연습문제 source/exercises-chap3.ptx:27–38, :465–474, :475–484; Infinity and the Cross Ratio 절, source/sec_riemannspere.ptx:228–257(∞ 를 지나는 원)"
     checked: original
-    note: "출처는 α(x² + y²) + βx + γy + δ = 0 이라는 식과 조건 β² + γ² > 4αδ 로 원과 직선을 함께 다루고, 그 조건이 필요충분하다는 것을 연습문제 :27–38 로 남긴다. 이 항목은 네 실수를 에르미트 행렬로 묶었다. 조건은 행렬식이 음수라는 것이 된다. (5)는 Theorem StereoCircle 이고, 평면 위의 모든 원이 이렇게 나온다는 부분은 출처에서 연습문제 :475–484 이다."
+    note: "출처는 α(x² + y²) + βx + γy + δ = 0 이라는 식과 조건 β² + γ² > 4αδ 로 원과 직선을 함께 다루고, 그 조건이 필요충분하다는 것을 연습문제 :27–38 로 남긴다. 이 항목은 네 실수를 에르미트 행렬로 묶었다. 조건은 행렬식이 음수라는 것이 된다. (5)는 Theorem StereoCircle 이고, 평면 위의 모든 원이 이렇게 나온다는 부분은 출처에서 연습문제 :475–484 이다. 연습문제 :465–474 는 평면 x + y − z = 0 이 구면과 만나는 원의 상을 구하게 하는 것으로 (5)의 한 경우이다. sec_riemannspere.ptx:228–257 은 직선에 ∞ 를 더한 것을 ∞ 를 지나는 원으로 보기로 하고, 이 항목의 약속과 같다."
   - ref: lebl-guide-complex-analysis
     loc: "1.4절 Linear fractional transformations (p.22)"
     checked: original

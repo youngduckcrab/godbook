@@ -11,9 +11,9 @@ requires: [extended-complex-plane, moebius-transformation, generalized-circle, c
 proof: full
 sources:
   - ref: beck-first-course-complex-analysis
-    loc: "Möbius Transformations 절, source/sec_mobius.ptx:184–191(정리), :192–238(증명), :239–263(예); 연습문제 source/exercises-chap3.ptx:39–47, :66–75, :200–256, :396–443"
+    loc: "Möbius Transformations 절, source/sec_mobius.ptx:184–191(정리), :192–238(증명), :239–265(예); Infinity and the Cross Ratio 절, source/sec_riemannspere.ptx:228–257, :258–278(예); 연습문제 source/exercises-chap3.ptx:39–47, :66–75, :200–256, :398–443"
     checked: original
-    note: "(1)의 첫 문장은 :184–191 의 정리이다. 출처는 평행이동과 상수배에서는 분명하다고 하고 1/z 에서 원의 식을 변형한다. 이 항목은 행렬로 한 번에 셈한다. (5)는 연습문제 :433–443 이고, 출처의 교차비로는 [z, z₁, z₂, z₃] 이 실수이거나 ∞ 라는 말이다. 확인 질문 '𝕋 는 (z − 1)/(z + 1) 로 어디로 갑니까?'는 연습문제 :66–75((1 + z)/(1 − z) 이 단위원을 허수축으로 보낸다)와 예 :239–263 과 가깝다. (6)의 (ii)에서 원이 −d/c 를 지나는 경우는 연습문제 :39–47 이 변환 하나에서 묻는다."
+    note: "(1)의 첫 문장은 :184–191 의 정리이다. 출처는 평행이동과 상수배에서는 분명하다고 하고 1/z 에서 원의 식을 변형한다. 이 항목은 행렬로 한 번에 셈한다. (5)는 연습문제 :433–443 이고, 출처의 교차비로는 [z, z₁, z₂, z₃] 이 실수이거나 ∞ 라는 말이다. 확인 질문 '$\\mathbb{T}$는 $(z - 1)/(z + 1)$로 어디로 갑니까?'는 연습문제 :66–75((1 + z)/(1 − z) 이 단위원을 허수축으로 보낸다)와 예 :239–265 와 가깝다. (6)의 (ii)에서 원이 −d/c 를 지나는 경우는 연습문제 :39–47 이 변환 하나에서 묻는다. 확장된 평면에서 원이 원으로 가고 서로 다른 세 점이 원 하나를 정한다는 것은 sec_riemannspere.ptx:228–257 에 있고, :258–278 은 세 점의 상으로 단위원의 상을 정한다. 연습문제 :423–432 는 직선 y = a(a ≠ 0)의 1/z 에 의한 상이 중심 −i/(2a), 반지름 1/(2|a|) 인 원임을 보이게 하는 것으로 예시 '역수로 옮긴 원'과 같은 종류의 계산이다."
   - ref: lebl-guide-complex-analysis
     loc: "1.4절 Linear fractional transformations, Exercise 1.4.3, 1.4.4 (p.22); 1.5절 Cross ratio, Exercise 1.5.2, 1.5.4 (p.25)"
     checked: original

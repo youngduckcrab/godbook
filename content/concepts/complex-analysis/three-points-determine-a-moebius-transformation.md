@@ -11,9 +11,9 @@ requires: [extended-complex-plane, moebius-transformation, projective-plane-over
 proof: full
 sources:
   - ref: beck-first-course-complex-analysis
-    loc: "Infinity and the Cross Ratio 절, source/sec_riemannspere.ptx:313–356(세 점을 0, 1, ∞ 로 보내는 변환과 유일성), :365–383(따름정리); 연습문제 source/exercises-chap3.ptx:257–307, :376–395"
+    loc: "Infinity and the Cross Ratio 절, source/sec_riemannspere.ptx:313–356(세 점을 0, 1, ∞ 로 보내는 변환과 유일성), :365–383(따름정리); 연습문제 source/exercises-chap3.ptx:257–307, :368–397"
     checked: original
-    note: "(2)는 :365–383 의 따름정리이다. 출처는 교차비로 정한 두 함수의 합성으로 존재를 보이고, 0, 1, ∞ 를 고정하는 변환이 항등함수라는 계산으로 유일성을 보인다. 이 항목은 (1)에서 행렬을 직접 쓰고, 유일성은 앞 항목에서 가져온다. 연습문제 :257–307 과 :376–395 는 세 점의 값을 주고 변환을 구하게 하며, 예시 '세 값으로 변환 구하기'와 같은 종류의 계산이다."
+    note: "(2)는 :365–383 의 따름정리이다. 출처는 교차비로 정한 두 함수의 합성으로 존재를 보이고, 0, 1, ∞ 를 고정하는 변환이 항등함수라는 계산으로 유일성을 보인다. 이 항목은 (1)에서 행렬을 직접 쓰고, 유일성은 앞 항목에서 가져온다. 연습문제 :257–307 과 :368–397 의 처음 두 물음(:374–387)은 세 점의 값을 주고 변환을 구하게 하며, 예시 '세 값으로 변환 구하기'와 같은 종류의 계산이다. :368–397 의 첫 물음(0 → 1, 1 → ∞, ∞ → 0)의 답은 1/(1 − z) 이고 예시 '세 점을 자기들끼리 바꾸는 여섯 변환'에 있다."
   - ref: lebl-guide-complex-analysis
     loc: "1.5절 Cross ratio (p.25), Exercise 1.5.3"
     checked: original

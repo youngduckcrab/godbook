@@ -11,17 +11,17 @@ requires: [complex-derivative, primitive-and-path-integral, holomorphic-derivati
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "2.2.3 소절 Inverse function theorem and automorphisms, 전미분과 도함수의 관계 (pp.35–36); 2.2.4 소절 Conformality, Proposition 2.2.9 와 그 증명, Corollary 2.2.10, Exercise 2.2.22, 2.2.23 (pp.37–39); 1.1.1 소절, Exercise 1.1.7 (p.13)"
+    loc: "2.2.3 소절 Inverse function theorem and automorphisms, 전미분과 도함수의 관계 (pp.35–36); Exercise 2.2.21 (p.37); 2.2.4 소절 Conformality, Proposition 2.2.9 와 그 증명, Corollary 2.2.10, Exercise 2.2.22, 2.2.23 (pp.37–39); 2.3.1 소절 The function zⁿ (p.40); 1.1.4 소절 Matrix representation of complex numbers, Exercise 1.1.7 (p.13)"
     checked: original
-    note: "출처 Proposition 2.2.9(p.38)는 2 × 2 실행렬이 방향과 각을 보존하는 것이 정확히 0 이 아닌 복소수를 곱하는 것일 때라고 진술하고, Corollary 2.2.10(p.39)이 그것을 전미분에 쓴다. (4)가 그 내용이다. 출처의 증명은 직교하는 두 쌍 (1, 0), (0, 1) 과 (1, 1), (1, −1) 의 상을 쓴다. (5)의 증명이 쓰는 두 쌍도 그것이고, (4)의 증명은 세 방향 1, i, 1 − i 에서의 값을 견준다. (5)는 출처 Exercise 2.2.22(p.39: 각을 보존하고 방향을 뒤집는 것이 정확히 h ↦ ξh̄ 꼴일 때)와 2.2.23(켤레가 정칙인 경우)을 합친 꼴이다. (3)의 αv + βv̄ 꼴은 Exercise 1.1.7(p.13)이 보이게 하고, 출처는 p.39 에서 다시 인용한다. (6)의 야코비 행렬식 |f′(z)|² 은 p.36 에 있다. 출처는 conformal 을 방향과 각을 모두 보존하는 것으로 정의한다."
+    note: "출처 Proposition 2.2.9(p.38)는 2 × 2 실행렬이 방향과 각을 보존하는 것이 정확히 0 이 아닌 복소수를 곱하는 것일 때라고 진술하고, Corollary 2.2.10(p.39)이 그것을 전미분에 쓴다. (4)가 그 내용이다. 출처의 증명은 직교하는 두 쌍 (1, 0), (0, 1) 과 (1, 1), (1, −1) 의 상을 쓴다. (5)의 증명이 쓰는 두 쌍도 그것이고, (4)의 증명은 세 방향 1, i, 1 − i 에서의 값을 견준다. (5)는 출처 Exercise 2.2.22(p.39: 각을 보존하고 방향을 뒤집는 것이 정확히 h ↦ ξh̄ 꼴일 때)와 2.2.23(켤레가 정칙인 경우)을 합친 꼴이다. (3)의 αv + βv̄ 꼴은 Exercise 1.1.7(p.13)이 보이게 하고, 출처는 p.39 에서 다시 인용한다. (6)의 야코비 행렬식 |f′(z)|² 은 p.36 에 있다. 출처는 conformal mapping 을 방향과 각을 모두 보존하는, 실함수의 뜻으로 미분가능한 전단사로 정의한다(p.37). (1)의 방향은 출처가 p.39 에서 부호 있는 각을 z w̄/(|z||w|) 로 셈하는 것과 같은 식이고(켤레를 취하는 자리가 다르다), (2)의 곡선 사이의 각은 p.38 에 있다. Exercise 2.2.21(p.37)은 야코비 행렬식이 |∂f/∂z|² − |∂f/∂z̄|² 이고 켤레가 정칙인 함수에서는 0 이하임을 보이게 하며, 앞의 것은 (3)과, 뒤의 것은 반례 '켤레를 취하는 함수는 각만 보존한다'와 겹친다. 반례 '미분계수가 0 인 점'의 z² 은 2.3.1 소절(p.40)이 원점에서 각을 두 배로 한다고 설명하는 함수이다."
   - ref: beck-first-course-complex-analysis
-    loc: "Differentiability and Holomorphicity 절, Proposition(dernonzeroconformal)과 그 증명, source/sec_diffholom.ptx:282–327"
+    loc: "Differentiability and Holomorphicity 절, Proposition(dernonzeroconformal)과 그 증명, source/sec_diffholom.ptx:282–327; 연습문제 source/exercises-chap3.ptx:1067–1113, :1114–1139"
     checked: original
-    note: "출처는 미분계수가 0 이 아닌 점에서 정칙함수가 그 점을 지나는 두 매끄러운 경로 사이의 각을 보존한다고 진술하고, 경로를 따른 연쇄법칙으로 보인다. (2)의 증명과 같은 길이다."
+    note: "출처는 미분계수가 0 이 아닌 점에서 정칙함수가 그 점을 지나는 두 매끄러운 경로 사이의 각을 보존한다고 진술하고, 경로를 따른 연쇄법칙으로 보인다. (2)의 증명과 같은 길이다. 연습문제 :1067–1113 은 z² 이 원과 반직선을 어디로 보내는지와 원점에서 직각이 보존되는지를 묻고, 반례 '미분계수가 0 인 점'과 겹친다. :1114–1139 는 정사각형의 z² 에 의한 상을 묻고, 예시 '제곱이 옮기는 좌표 직선'과 같은 계산이다."
   - ref: mathlib4-complex-analysis
-    loc: "Conformal.lean: isConformalMap_complex_linear, 67–80행; isConformalMap_iff_is_complex_or_conj_linear, 111–129행; conformalAt_iff_differentiableAt_or_differentiableAt_comp_conj, 149–163행"
+    loc: "Conformal.lean: isConformalMap_complex_linear, 67–80행; isConformalMap_iff_is_complex_or_conj_linear, 111–129행; DifferentiableAt.conformalAt, 141–145행; conformalAt_iff_differentiableAt_or_differentiableAt_comp_conj, 149–163행"
     checked: original
-    note: "f 가 z 에서 복소 미분가능하거나, 켤레를 먼저 취한 합성 w ↦ f(w̄) 가 z̄ 에서 복소 미분가능하고 실함수의 뜻의 미분이 0 이 아닌 것이 conformal 과 같다는 형식 증명이다. (5)는 뒤의 조건을 f 의 켤레가 p 에서 복소 미분가능하다는 말로 적는다. 그 파일의 conformal 은 방향을 따지지 않으므로 (4)가 아니라 (5)에 해당한다."
+    note: "f 가 z 에서 복소 미분가능하거나, 켤레를 먼저 취한 합성 w ↦ f(w̄) 가 z̄ 에서 복소 미분가능하고 실함수의 뜻의 미분이 0 이 아닌 것이 conformal 과 같다는 형식 증명이다. (5)는 뒤의 조건을 f 의 켤레가 p 에서 복소 미분가능하다는 말로 적는다. 그 파일의 conformal 은 방향을 따지지 않으므로 (4)가 아니라 (5)에 해당한다. 미분계수가 0 이 아닌 점에서 conformal 이라는 DifferentiableAt.conformalAt 은 (2)에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

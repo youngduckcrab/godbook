@@ -11,9 +11,9 @@ requires: [biholomorphic-function, complex-derivative, holomorphic-derivatives-a
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "3.5.1 소절 Schwarz's lemma, Lemma 3.5.1 (p.86), 증명과 그 뒤 문단 (p.87), Exercise 3.5.1 (p.87)"
+    loc: "3.5.1 소절 Schwarz's lemma, Lemma 3.5.1 (p.86), 증명과 그 뒤 문단 (p.87), Exercise 3.5.1 (p.87), Exercise 3.5.3 (p.88), Exercise 3.5.9 (p.90)"
     checked: original
-    note: "출처의 진술은 값이 단위 원판 안에 드는 함수에 대한 것이고, 이 항목은 절댓값이 1 이하인 함수로 적었다. 0 이 0 으로 가면 두 가정은 같은 말이다. 출처도 f(z) 를 z 로 나눈 함수에 최대 절댓값 원리를 쓰고 반지름을 1 로 보낸다. 중심과 반지름이 아무것이나인 원판의 꼴 (4)는 출처의 Exercise 3.5.1 이 진술하고 증명하게 한다. 출처는 z^n 을 들어 0 이 아닌 점에서는 도함수의 절댓값이 커질 수 있다고 설명하고, 이것은 확인 질문 '중심이 아닌 점에서도 도함수의 절댓값이 1 이하입니까?'의 내용과 겹친다."
+    note: "출처의 진술은 값이 단위 원판 안에 드는 함수에 대한 것이고, 이 항목은 절댓값이 1 이하인 함수로 적었다. 0 이 0 으로 가면 두 가정은 같은 말이다. 출처도 f(z) 를 z 로 나눈 함수에 최대 절댓값 원리를 쓰고 반지름을 1 로 보낸다. 중심과 반지름이 아무것이나인 원판의 꼴 (4)는 출처의 Exercise 3.5.1 이 진술하고 증명하게 한다. 출처는 z^n 을 들어 0 이 아닌 점에서는 도함수의 절댓값이 커질 수 있다고 설명하고, 이것은 확인 질문 '중심이 아닌 점에서도 도함수의 절댓값이 1 이하입니까?'의 내용과 겹친다. Exercise 3.5.3 은 원점 대신 유계 영역의 고정점에서 미분계수가 1 이면 항등함수라는 카르탕의 유일성 정리로, (2)에서 f′(0) = 1 인 경우를 넓힌 것이다. Exercise 3.5.9 는 서로 다른 n 개의 영점이 있을 때 |f| 를 φ_{z_k} 의 곱으로 어림하는 문제로, (3)이 한 점의 중복도로 하는 일과 가깝다."
   - ref: isabelle-hol-complex-analysis
     loc: "Conformal_Mappings.thy:1208–1268 (Schwarz1, Schwarz2, Schwarz3), 1269–1345 (Schwarz_Lemma)"
     checked: original

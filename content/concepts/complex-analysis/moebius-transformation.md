@@ -10,15 +10,15 @@ summary: "행렬식이 0 이 아닌 2 × 2 복소 행렬이 확장된 복소평�
 requires: [extended-complex-plane, invertible-matrix-over-a-domain, determinant-over-a-commutative-ring, determinant-over-a-field, complex-derivative, biholomorphic-function, homeomorphism, complex-field, projective-transformation, group, special-linear-group, eigenvalue-over-a-field, upper-half-plane, moebius-action-on-upper-half-plane, nth-roots-of-complex-numbers, complex-derivative-rules, matrix-product-over-a-ring]
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "1.4절 Linear fractional transformations (pp.21–24), Exercise 1.4.1, 1.4.2, 1.4.7"
+    loc: "1.4절 Linear fractional transformations (pp.21–24), Exercise 1.4.1, 1.4.2, 1.4.7; 5.2절, Exercise 5.2.28 과 그 앞의 문단 (p.131)"
     checked: original
-    note: "출처는 ad ≠ bc 인 (az + b)/(cz + d) 를 'linear fractional transformations (LFT) (sometimes called the Möbius transformations)' 라 하고, 리만 구에서 −d/c 와 ∞ 의 값을 정한다. p.23 에서 이 함수가 ℂℙ¹ 에서 행렬 M 의 곱과 같다는 것을 셈하고, 행렬이 'not uniquely' 정해진다고 적는다. 이 항목은 행렬로 정의하고 (1)에서 식을 얻는다. (2)의 역함수는 Exercise 1.4.7, 전단사와 연속은 Exercise 1.4.1 과 1.4.2 이다. (8)은 pp.21–22 의 분해와 같다. 출처는 c = 1 이거나 c = 0 이 되게 나눈 뒤 쓴다. p.24 는 이 변환들이 합성으로 군을 이루고 뫼비우스 군이라 부른다고 적는다."
+    note: "출처는 ad ≠ bc 인 (az + b)/(cz + d) 를 'linear fractional transformations (LFT) (sometimes called the Möbius transformations)' 라 하고, 리만 구에서 −d/c 와 ∞ 의 값을 정한다. p.23 에서 이 함수가 ℂℙ¹ 에서 행렬 M 의 곱과 같다는 것을 셈하고, 행렬이 'not uniquely' 정해진다고 적는다. 이 항목은 행렬로 정의하고 (1)에서 식을 얻는다. (2)의 역함수는 Exercise 1.4.7, 전단사와 연속은 Exercise 1.4.1 과 1.4.2 이다. (8)은 pp.21–22 의 분해와 같다. 출처는 c = 1 이거나 c = 0 이 되게 나눈 뒤 쓴다. p.24 는 이 변환들이 합성으로 군을 이루고 뫼비우스 군이라 부른다고 적는다. p.131 은 이 변환들이 리만 구의 쌍정칙 자기사상의 전부라고 적고, Exercise 5.2.28 은 리만 구에서 자신으로 가는 단사인 정칙함수가 이 꼴임을 보이게 한다."
   - ref: beck-first-course-complex-analysis
     loc: "Möbius Transformations 절, source/sec_mobius.ptx:14–31(정의), :56–69 와 :103–127(역함수와 증명), :131–141(미분계수), :158–183(분해); Infinity and the Cross Ratio 절, source/sec_riemannspere.ptx:197–215(∞ 까지 넓힌 전단사); 연습문제 source/exercises-chap3.ptx:6–26, :48–65, :117–133"
     checked: original
-    note: "출처는 (az + b)/(cz + d) 꼴의 함수를 모두 'linear fractional transformation' 이라 하고 ad − bc ≠ 0 일 때만 뫼비우스 변환이라 한다. (6)의 미분계수의 식은 :131–141, 전단사는 Proposition inversemobius 에 있고 c = 0 인 경우는 연습문제 :15–26 이다. (5)의 '많아야 둘'은 연습문제 :48–58, 합성이 행렬의 곱이라는 것은 연습문제 :117–133 이다."
+    note: "출처는 (az + b)/(cz + d) 꼴의 함수를 모두 'linear fractional transformation' 이라 하고 ad − bc ≠ 0 일 때만 뫼비우스 변환이라 한다. (6)의 미분계수의 식은 :131–141, 전단사는 Proposition inversemobius 에 있고 c = 0 인 경우는 연습문제 :15–26 이다. (5)에서 고정점이 많아야 둘이라는 것은 연습문제 :48–58, 합성이 행렬의 곱이라는 것은 연습문제 :117–133 이다."
   - ref: mathlib4-complex-analysis
-    loc: "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean:103–137(GL(2, K) 의 작용과 식), :154–170(고정점의 다항식), :172–174(parabolicFixedPoint)"
+    loc: "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean:103–137(GL(2, K) 의 작용과 식), :154–170(고정점의 다항식), :172–193(parabolicFixedPoint 와 그 고정점이 하나뿐이라는 것)"
     checked: original
     note: "(1)의 세 경우는 smul_some_eq_ite 와 smul_infty_eq_ite 에, 부호를 바꾼 행렬이 같은 함수를 준다는 것은 neg_smul 에 해당한다. (5)의 증명에 나오는 이차식의 영점이 고정점이라는 것은 fixpointPolynomial_aeval_eq_zero_iff 에 있다."
 status: reviewed
