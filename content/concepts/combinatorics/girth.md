@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "s_ramsey_girth.ptx:9 는 안둘레를 그래프가 갖는 사이클의 꼭짓점 수의 최솟값으로 정의하고, 숲의 안둘레는 무한대로 둔다. 이 항목은 사이클이 없는 그래프의 안둘레를 정하지 않고, 그 대신 '길이 g 이하인 사이클이 없다'는 말을 쓴다. 안둘레가 3 인 것은 삼각형이 있을 때이고 그때뿐이라는 (2)도 같은 줄에 있다. 35–39 는 길이 g 이하인 사이클의 개수의 기댓값을 Σ n(n−1)⋯(n−i+1)pⁱ 으로, 이것을 다시 g(pn)^g 로 누른다. (6)이 그 어림이다. 출처의 g(pn)^g 은 pn ≥ 1 일 때 맞는 어림이고, 출처가 고르는 p 에서는 n 이 10^g 이상이면 pn ≥ 1 이다. 25 와 42 는 짧은 사이클마다 꼭짓점을 하나 지우는 것이고, (4)가 그 일이다. s_graphs_exercises.ptx:335 는 가장 짧은 사이클의 꼭짓점 수라는 같은 정의를 주고 삼각형이 없는 어떤 그래프의 안둘레를 묻는다."
   - ref: afp-ramsey-and-random-graphs
-    loc: "thys/Girth_Chromatic/Girth_Chromatic.thy:171–291, 446–518, 565–599; thys/Girth_Chromatic/Ugraphs.thy:186–187"
+    loc: "thys/Girth_Chromatic/Girth_Chromatic.thy:171–283, 446–522, 559–599; thys/Girth_Chromatic/Ugraphs.thy:186–187"
     checked: original
-    note: "Ugraphs.thy:186 은 안둘레를 사이클의 길이의 하한으로 정하고 값이 무한대일 수 있는 수로 둔다. Girth_Chromatic.thy:446 의 mean_k_cycles 가 길이 k 인 사이클의 개수의 기댓값이고, 사이클을 꼭짓점의 열로 세므로 (5)와 같은 셈이다. 565–599 는 그것을 더해 (k − 2) 배의 거듭제곱으로 누르고, 238–291 은 짧은 사이클의 꼭짓점을 하나씩 거듭 지운 그래프에서 안둘레와 안정집합과 꼭짓점의 수를 따진다. (4)는 거듭 지우지 않고 한꺼번에 지운다."
+    note: "Ugraphs.thy:186 은 안둘레를 사이클의 길이의 하한으로 정하고 값이 무한대일 수 있는 수로 둔다. Girth_Chromatic.thy:446 의 mean_k_cycles 가 길이 k 인 사이클의 개수의 기댓값이고, 사이클을 꼭짓점의 열로 세므로 (5)와 같은 셈이다. 559–599 는 그것을 더해 (k − 2) 배의 거듭제곱으로 누르고, 238–283 은 짧은 사이클의 꼭짓점을 하나씩 거듭 지운 그래프에서 안둘레(238–247), 꼭짓점의 수(250–271), 안정집합(274–283)을 차례로 따진다. (4)는 거듭 지우지 않고 한꺼번에 지운다."
   - ref: levin-discrete-mathematics
     loc: "2.3 Planar Graphs, 소절 Non-planar Graphs, source/sec_gt-planar.ptx:678–685"
     checked: original
@@ -25,6 +25,10 @@ sources:
     loc: "2.6.3. Kneser graphs, Example 2.6.4 와 그 뒤의 그림, p. 30–31"
     checked: original
     note: "원소가 k 개인 부분집합을 꼭짓점으로 하고 서로소인 둘을 잇는 그래프를 정의하고, 원소가 다섯인 집합에서 k = 2 인 것을 페테르센 그래프라 부른다. 예시 '페테르센 그래프'의 그래프이다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "5.8 Graph Coloring, p. 119"
+    checked: original
+    note: "채색수를 다루는 자리에서 괄호 안에 'the girth is the size of the smallest cycle in a graph' 라고 뜻을 적는다. 사이클이 없는 그래프의 경우는 이 문장이 따로 말하지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

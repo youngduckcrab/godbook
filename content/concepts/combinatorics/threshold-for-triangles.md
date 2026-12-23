@@ -14,6 +14,10 @@ sources:
     loc: "thys/Random_Graph_Subgraph_Threshold/Ugraph_Properties.thy:19–32; Subgraph_Threshold.thy:11–26, 27–230, 231–788"
     checked: original
     note: "출처의 정리는 정해진 그래프 H 를 품는다는 성질의 문턱이 n^(−1/ρ′(H)) 라는 일반형이고, ρ′(H) 는 부분그래프의 (변의 개수)/(꼭짓점의 개수)의 최댓값이다. H 가 삼각형이면 이 비가 1 이므로 문턱은 n^(−1) 이고, 이 항목의 (5)는 그 경우이다. 출처는 모든 n 에서 0 < p(n) < 1 이라고 가정하고 이 항목은 0 과 1 을 허락한다. 증명의 길은 같다(기댓값의 어림으로 0 쪽을, 세는 확률변수의 분산으로 1 쪽을 보인다). 출처는 분산에서 꼭짓점을 함께 갖는 쌍을 모두 어림하고, 이 항목은 삼각형에서만 되는 분산의 식 (3)을 직접 셈한다. Ugraph_Properties.thy:29 의 is_threshold 가 '문턱'의 정의이고, 이 항목은 그 정의를 싣지 않고 두 수렴을 그대로 적는다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Exercises, source/s_probability_exercises.ptx:38–49"
+    checked: original
+    note: "꼭짓점이 10개이고 변의 확률이 1/2 인 무작위 그래프에서, 원소가 셋인 집합 S 가 완전 부분그래프일 확률이 1/8 이라는 것과 |S ∩ T| ≤ 1 이면 두 사건이 독립이라는 것을 설명하라는 연습문제이다. (1)의 첫 식과 (2)의 (ii)의 특별한 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -19,13 +19,17 @@ sources:
     checked: original
     note: "출처 23–85행의 비대칭판(Lemma 'Lovász Local Lemma (Asymmetric)')은 0 < x(E) < 1 인 수와 사건족의 공집합이 아닌 모든 부분족 𝒢 에 대해 같은 아래쪽 어림을 진술한다. 이 항목의 (3)에서 S = ∅ 으로 둔 것이 그 꼴이다. 출처의 증명(38–84행)은 조건부 확률의 분수로 쓰며 분모가 0 이 아니라는 것을 따로 적지 않는다."
   - ref: edmonds-paulson-lovasz-local-lemma
-    loc: 5절 Lovász Local Lemma, Theorem 5.1 (p. 7); 5.2.1 The Helper Lemma, Lemma 5.2 (p. 8)
+    loc: 5절 Lovász Local Lemma, Theorem 5.1 (p. 7); 5.1 Dependency Graphs (p. 8); 5.2.1 The Helper Lemma, Lemma 5.2 (p. 8)
     checked: original
     note: "출처 Theorem 5.1(p. 7)은 이웃을 유향그래프의 변으로 적은 같은 진술이다. 출처는 p. 8 에서, A_j 가 A_i 의 이웃이 아니어도 A_i 는 A_j 의 이웃일 수 있어 방향이 없는 그래프로는 모자란다고 설명한다. 이 항목도 j ∈ J_i 와 i ∈ J_j 가 같다고 가정하지 않는다."
   - ref: grinstead-snell-introduction-to-probability
     loc: 4.1절 Discrete Conditional Probability, 연습문제 7 (p. 151)
     checked: original
     note: "반례 '하나씩 독립인 것만으로는 모자란 예'의 세 사건은 출처 연습문제 7 의 것과 같다. 출처의 (a)는 세 사건이 쌍마다 독립이지만 서로 독립은 아님을 보이라고 한다."
+  - ref: afp-ramsey-and-random-graphs
+    loc: "thys/Lovasz_Local/Lovasz_Local_Lemma.thy:227–419, 423–433"
+    checked: original
+    note: "368 의 lovasz_local_general 이 유향그래프의 이웃으로 적은 같은 정리의 형식 증명이다. 공집합이 아닌 유한한 사건의 모임과 0 ≤ x_i < 1 인 수에 대해 (3)의 S = ∅, T = L 인 경우의 아래쪽 어림과 그 곱이 0 보다 크다는 것을 함께 진술하고, 423 의 따름정리가 모두 피할 확률이 0 보다 크다는 것이다. 귀납은 227 의 보조정리에 있고 조건부 확률로 쓴다. 이 항목은 x_i = 1 과 사건이 하나도 없는 경우를 허락한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "출처 90–111행의 대칭판은 0 < p < 1, d ≥ 1, ep(d + 1) < 1 을 가정하고 x(E) = 1/(d + 1) 로 두어 비대칭판에서 이끌어 낸다. 이 항목은 등호와 p = 0, d = 0 을 허락한다. 출처 112–113행은 조건을 4pd < 1 로 쓰는 다른 꼴이 응용에 많이 쓰인다고 적는다. 이 항목은 그 꼴을 싣지 않는다."
   - ref: afp-ramsey-and-random-graphs
-    loc: thys/Lovasz_Local/Lovasz_Local_Lemma.thy:435–501
+    loc: thys/Lovasz_Local/Lovasz_Local_Lemma.thy:435–501, 503–585, 674–703
     checked: original
-    note: "출처의 정리 lovasz_local_symmetric_dep_graph 는 공집합이 아닌 유한한 사건의 모임에 대해 exp(1)·p·(d + 1) ≤ 1 이라는 조건으로 같은 결론을 형식 증명하고, d = 0 인 경우를 서로 독립인 사건의 경우로 따로 다룬다."
+    note: "출처의 정리 lovasz_local_symmetric_dep_graph 는 공집합이 아닌 유한한 사건의 모임에 대해 exp(1)·p·(d + 1) ≤ 1 이라는 조건으로 같은 결론을 형식 증명하고, d = 0 인 경우를 서로 독립인 사건의 경우로 따로 다룬다. 674 의 lovasz_local_symmetric 은 그래프 없이, 사건마다 나머지 가운데 많아야 d 개를 뺀 모임과 독립이라는 가정으로 쓴 꼴이고 이 항목의 가정과 같은 모양이다. 503–585 와 689–703 은 d ≥ 1 과 4pd ≤ 1 을 가정하는 꼴이다."
+  - ref: edmonds-paulson-lovasz-local-lemma
+    loc: "5.3절 Corollaries and Variations, Corollary 5.3 (p. 9); 5.3.1, 5.3.2 (p. 10)"
+    checked: original
+    note: "Corollary 5.3(p. 9)은 사건마다 나머지 가운데 많아야 d 개를 뺀 모임과 mutually independent 이고 확률이 p 이하이며 ep(d + 1) ≤ 1 이면 모두 피할 확률이 0 보다 크다는 것으로, (1)과 같은 가정과 결론이다. p. 10 은 d = 0 을 따로 나누어 증명한다고 적고, 조건을 4pd ≤ 1 로 바꾼 꼴은 d > 0 일 때만 성립한다고 적는다. 이 항목의 (1)은 아래쪽 어림을 식으로 준다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

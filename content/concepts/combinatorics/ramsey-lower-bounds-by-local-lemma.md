@@ -13,7 +13,7 @@ sources:
   - ref: conlon-fox-sudakov-graph-ramsey-theory
     loc: "2.1 Complete graphs, p. 4–5"
     checked: original
-    note: "p. 4–5 는 한 색인 부분의 개수의 기댓값으로 얻는 하한을 적고, p. 5 는 스펜서가 국소 보조정리로 그 하한을 상수 인수 2 만큼 개선했다고 적는다. 출처는 s 가 커질 때의 점근 꼴만 적고 증명은 싣지 않는다. (1)은 점근 꼴로 바꾸기 전의 부등식이다. 이 항목은 두 하한의 비가 어디로 가는지를 증명하지 않는다."
+    note: "p. 4–5 는 한 색인 부분의 개수의 기댓값으로 얻는 하한을 적고, p. 5 는 스펜서가 국소 보조정리로 그 하한을 상수 인수 2 만큼 개선했다고 적는다. 기댓값의 하한은 p. 4–5 에서 증명하고, 스펜서의 하한은 색인 부분의 크기가 커질 때의 점근 꼴만 적고 문헌을 가리킨다. p. 5 는 R(3, t) 의 (t/log t)² 의 상수배 꼴 하한도 국소 보조정리로 다시 증명되었다고 적는다. (1)은 점근 꼴로 바꾸기 전의 부등식이다. 이 항목은 두 하한의 비가 어디로 가는지를 증명하지 않는다."
   - ref: keller-trotter-applied-combinatorics
     loc: "Applying the Local Lemma, source/s_kitchensink_applying-local-lemma.ptx:3–39"
     checked: original

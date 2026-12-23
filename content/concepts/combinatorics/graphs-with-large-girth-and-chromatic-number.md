@@ -13,9 +13,9 @@ sources:
   - ref: keller-trotter-applied-combinatorics
     loc: "The Probabilistic Method, source/s_ramsey_girth.ptx:6–53; Graph Coloring, 소절 Cliques and Chromatic Number, source/s_graphs_color.ptx:200–268"
     checked: original
-    note: "12–20 의 정리가 g ≥ 3 과 t 에 대하여 채색수가 t 보다 크고 안둘레가 g 보다 큰 그래프가 있다는 것이고, (2)가 이것이다. 증명의 길(안정집합의 개수와 짧은 사이클의 개수를 어림하고, 짧은 사이클마다 꼭짓점을 하나 지운다)은 21–44 의 것이다. 출처는 p = n^{1/g−1}/10, s = 2 ln n/p 로 두고, 이 항목은 p = n^{1/(2g)−1} 과 s = 3 ln n/p 이상인 가장 작은 정수를 쓴다. 출처는 32 에서 (1−p)^{C(s,2)} 을 e^{−ps²/2} 으로 누르는데 C(s,2) = s(s−1)/2 이므로 이 어림은 그대로는 맞지 않고, s = 2 ln n/p 를 넣으면 n^s·e^{−ps²/2} 은 1/4 보다 작은 수가 아니라 1 이다. 이 항목은 s − 1 을 그대로 두고 계산한다. 출처는 필요한 n 을 n^{1/g}/(40 ln n) > t 로 적고, 이 항목의 (1)은 ln 이 없는 조건으로 적는다. 49–53 은 값을 어떻게 짐작하는지를 말한다. s_graphs_color.ptx:200 의 명제는 모든 t ≥ 3 에 대하여 채색수가 t 이고 ω 가 2 인 그래프가 있다는 것으로 (4)를 품고, 무작위 없이 그래프를 만들어 증명한다."
+    note: "12–20 의 정리가 g ≥ 3 과 t 에 대하여 채색수가 t 보다 크고 안둘레가 g 보다 큰 그래프가 있다는 것이고, (2)가 이것이다. 증명의 길(안정집합의 개수와 짧은 사이클의 개수를 어림하고, 짧은 사이클마다 꼭짓점을 하나 지운다)은 21–44 의 것이다. 출처는 p = n^{1/g−1}/10, s = 2 ln n/p 로 두고, 이 항목은 p = n^{1/(2g)−1} 과 s = 3 ln n/p 이상인 가장 작은 정수를 쓴다. 출처는 32 에서 (1−p)^{C(s,2)} 을 e^{−ps²/2} 으로 누르는데, C(s,2) = s(s−1)/2 이므로 1 − p ≤ e^{−p} 만으로는 e^{−ps(s−1)/2} 까지만 나온다. s = 2 ln n/p 를 넣으면 n^s·e^{−ps²/2} 은 1/4 보다 작은 수가 아니라 1 이다. 이 항목은 s − 1 을 그대로 두고 계산한다. 출처는 필요한 n 을 n^{1/g}/(40 ln n) > t 로 적고, 이 항목의 (1)은 ln 이 없는 조건으로 적는다. 49–53 은 값을 어떻게 짐작하는지를 말한다. s_graphs_color.ptx:200 의 명제는 모든 t ≥ 3 에 대하여 채색수가 t 이고 ω 가 2 인 그래프가 있다는 것으로 (4)를 품고, 무작위 없이 그래프를 만들어 증명한다."
   - ref: afp-ramsey-and-random-graphs
-    loc: "thys/Girth_Chromatic/Girth_Chromatic.thy:301–444, 525–735"
+    loc: "thys/Girth_Chromatic/Girth_Chromatic.thy:301–443, 525–735"
     checked: original
     note: "525 의 girth_chromatic 이 형식화된 정리이고, 하나의 수 l 에 대하여 안둘레와 채색수가 모두 l 보다 큰 그래프가 있다고 진술한다. 이 항목의 지수 1/(2g) 는 530–531 의 ε = 1/(2k) 과 p(n) = n^{ε−1} 과 같고, ln n 을 n 의 작은 거듭제곱으로 누르는 것도 같은 증명에 있다. 형식화된 증명은 충분히 큰 n 을 극한으로 얻고, 이 항목은 n 의 조건을 식으로 적는다."
   - ref: guichard-combinatorics-and-graph-theory

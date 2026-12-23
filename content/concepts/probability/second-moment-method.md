@@ -14,6 +14,14 @@ sources:
     loc: "thys/Random_Graph_Subgraph_Threshold/Prob_Lemmas.thy:118–138, 142–338"
     checked: original
     note: "120 줄의 chebyshev_prob_zero 는 기댓값이 양수일 때 (1)의 오른쪽을 𝔼(X²)/𝔼(X)² − 1 로 쓴 것이다. 증명도 체비쇼프 부등식에 기댓값을 넣는 같은 길이다. 이 항목은 기댓값이 0 이 아니기만 하면 되게 |𝔼(X)| 를 넣는다. 142 줄부터의 소절은 유한 개 사건의 지시확률변수의 합 Y 를 다룬다. Δ_d 는 i ≠ j 이고 독립이 아닌 두 사건이 함께 일어날 확률의 합이고, 소절 끝의 prob_μ_Δ_d 가 P(Y = 0) ≤ 1/μ + Δ_d/μ² 이다. 이것은 (3)에서 D 를 독립이 아닌 쌍 전체로 둔 것이다. 이 항목은 D 에 독립인 쌍이 섞여도 되게 하고, 분산의 등식 (2)의 (ii), (iii)을 따로 진술한다."
+  - ref: edmonds-paulson-lovasz-local-lemma
+    loc: "2.1 Mathematical Background, p. 2"
+    checked: original
+    note: "확률론적 방법에서 양의 확률을 얻는 기법을 늘어놓으며 'the second moment method (variance inequality)' 를 적는다. 이름의 근거이다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "4.1절 Discrete Conditional Probability, 연습문제 7 (p. 151)"
+    checked: original
+    note: "예시 '둘씩만 독립인 사건들'의 세 사건(동전을 두 번 던져 첫째가 앞면, 둘째가 앞면, 두 결과가 같음)은 출처 연습문제 7 의 것과 같다. 출처의 (a)는 세 사건이 쌍마다 독립이지만 서로 독립은 아님을 보이라고 한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

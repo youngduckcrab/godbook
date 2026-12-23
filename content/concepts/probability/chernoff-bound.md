@@ -14,6 +14,10 @@ sources:
     loc: 2절 The Basic Bound, Theorem 2.1 (p. 2); 3.1절 The Moment Method (p. 2–3); 4.2절 Multiplicative Version, Corollary 4.2 (p. 10); 4.3절 Useful Variants, Corollary 4.3 (p. 10–11), Corollary 4.4, 4.5 (p. 11); 5.1절 Hoeffding Extension, Theorem 5.1 (p. 12–13)
     checked: original
     note: "출처 Theorem 2.1(p. 2)은 값이 0 이나 1 이고 1 일 확률이 모두 같은 수 p 인 독립인 확률변수들의 합에 대한 다른 꼴의 어림이고, 3.1절(p. 2–3)은 그것을 exp(λX) 의 기댓값과 마르코프 부등식으로 증명한다. 이 항목의 증명은 이 길을 따르되, 1 일 확률이 서로 다른 것을 처음부터 허락하고 1 + x ≤ exp(x) 로 𝔼(exp(λS)) 를 먼저 어림한다. 출처의 곱셈 꼴은 Corollary 4.2(p. 10)이고, 이 항목의 (3)과 같은 식이다(거기서는 확률이 모두 p 이고 δ ≥ 0). 출처는 그것을 Theorem 2.1 에서 이끌어 낸다. (5)는 출처 Corollary 4.3(p. 10–11, 0 < δ < 1)과 같은 어림이다. 출처는 ln(1 − δ) 의 멱급수로, 이 항목은 도함수의 부호로 필요한 부등식을 보인다. 이 항목은 δ = 1 도 넣었다. 위쪽 꼬리의 간단한 꼴은 출처 Corollary 4.4(p. 11)에서 exp(−min{δ², δ}μ/4)(δ ≥ 0)이고, 이 항목의 (4)는 0 < δ ≤ 1 에서 상수 3 을 쓴다. 양쪽을 합친 꼴은 출처 Corollary 4.5(p. 11)이다. 확률변수마다 평균이 다른 경우는 출처 Theorem 5.1(p. 12)이 값이 [0, 1] 에 있는 확률변수에 대해 다룬다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Central Tendency, 소절 Variance and Standard Deviation, source/s_probability_central-tendency.ptx:137–151"
+    checked: original
+    note: "공정한 동전을 10,000번 던질 때 앞면이 7,500번 이상 나오는 일을 체비쇼프 부등식으로 어림하고, 정확한 확률이 얼마나 작은지 계산해 보라고 권한다. 예시 '공정한 동전을 100번 던져 앞면이 75번 이상 나올 확률'은 같은 비율 3/4 을 100번에서 보고 체비쇼프 부등식의 어림과 (3), (4)의 어림을 견준다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

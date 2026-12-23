@@ -14,6 +14,10 @@ sources:
     loc: 3.1절 The Moment Method (p. 2–3); 5.1절 Hoeffding Extension, Theorem 5.1 (p. 12–13)
     checked: original
     note: "출처 3.1절(p. 2–3)은 값이 0 이나 1 인 독립인 확률변수의 합에 대해, 양수 λ 를 두고 exp(λX) 에 마르코프 부등식을 쓴 뒤 기댓값을 곱으로 나누고 λ 를 고르는 길로 증명한다. 이 항목은 같은 길을 값이 1 이나 −1 인 공정한 부호의 합에 쓴다. 이 항목은 기댓값의 어림을 (1)의 부등식으로 하고 λ = a/m 으로 둔다. 출처 5.1절(p. 12–13)은 같은 방법이 값이 [0, 1] 에 있는 확률변수로 넓어진다는 것을 보인다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "8.1절 Law of Large Numbers for Discrete Random Variables, 연습문제 1, 2 (p. 312)"
+    checked: original
+    note: "연습문제 1 은 동전을 100번 던져 앞면의 수가 50 에서 15 이상 벗어날 확률을 체비쇼프 부등식으로 어림하라고 하고, 연습문제 2 는 정확한 확률과 비교하라고 한다. 앞면을 1, 뒷면을 −1 로 세면 이 사건은 합의 절댓값이 30 이상인 것이므로, 예시 '부호 100개의 합이 30 이상일 확률'의 양쪽 어림과 같은 확률을 다룬다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
