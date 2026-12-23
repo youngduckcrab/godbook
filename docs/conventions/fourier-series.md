@@ -4,7 +4,7 @@
 
 ## 강의 전체에서 지킨 것
 
-푸리에 급수 강의 전체에서 지킨 것: **받아들이는 사실을 새로 두지 않았고 선택을 쓰지 않았다.** 정의역은 ℝ, 값은 복소수(복소수 강의의 실수의 순서쌍)이고 실수는 ι 로 옮긴다. exp(inx) 로 쓰고 e^{inx} 를 쓰지 않는다. 주기는 2π 하나만 다루고(p-주기함수의 정의와 기본 성질은 일반 p), Σ_{n=−∞}^{∞} 을 쓰지 않고 대칭 부분합의 극한으로 쓴다. 적분은 리만 적분 강의의 것이고(실변수 복소수값 함수는 Re, Im 으로), 르베그 적분과 L² 의 완비성을 쓰지 않는다. 출처는 Lebl, *Basic Analysis II* 11.8절(과 11.7절)이고, Lebl I 과 *Notes on Diffy Qs* 4장을 보조로 쓴다. 공통 지시는 스크래치패드의 fs-writer-protocol.md, 출처 요약은 sources/fourier.md 와 fourier-u3-7.md.
+푸리에 급수 강의 전체에서 지킨 것: **받아들이는 사실을 새로 두지 않았고 선택을 쓰지 않았다.** 정의역은 ℝ, 값은 복소수(복소수 강의의 실수의 순서쌍)이고 실수는 ι 로 옮긴다. exp(inx) 로 쓰고 e^{inx} 를 쓰지 않는다. 주기는 2π 하나만 다루고(p-주기함수의 정의와 기본 성질은 일반 p), Σ_{n=−∞}^{∞} 을 쓰지 않고 대칭 부분합의 극한으로 쓴다. 적분은 리만 적분 강의의 것이고(실변수 복소수값 함수는 Re, Im 으로), 르베그 적분과 L² 의 완비성을 쓰지 않는다(연속함수의 공간의 완비화 𝐋²([−π, π]) 와 푸리에 기저, 푸리에 급수가 발산하는 연속함수는 뒤의 강의 '힐베르트 공간과 함수해석 입문' `fourier-basis-of-square-integral-completion`, `continuous-function-with-divergent-fourier-series` 에 있다. 거기의 내적은 ⟨f, g⟩₂ 의 2π 배이다). 출처는 Lebl, *Basic Analysis II* 11.8절(과 11.7절)이고, Lebl I 과 *Notes on Diffy Qs* 4장을 보조로 쓴다. 공통 지시는 스크래치패드의 fs-writer-protocol.md, 출처 요약은 sources/fourier.md 와 fourier-u3-7.md.
 
 ## 표기
 

@@ -6,7 +6,7 @@ level: undergrad
 order: 47
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, linear-algebra-2, linear-algebra-4, multivariable-analysis, multivariable-analysis-2, analysis-intro, combinatorics-and-graphs, coding-theory, complex-numbers, complex-linear-algebra, modules-over-euclidean-domains, groebner-bases, quadratic-forms-and-hasse-minkowski, elliptic-curves-intro, group-theory-2, series-and-power-series]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
