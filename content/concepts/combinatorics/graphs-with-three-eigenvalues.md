@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, graph, components-
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "9절 가운데 Strongly regular graphs, Theorem 9.11 과 그 증명, p.55"
+    loc: "9절 가운데 Strongly regular graphs, Theorem 9.11 과 그 증명, Example 9.12, p.55; 6절 가운데 Paley graphs, p.34; 8절 Example 8.10, p.50, Example 8.15, pp.51–52"
     checked: original
-    note: "Theorem 9.11 의 마지막 문장이 (1)에서 고윳값이 셋이면 강한 정칙이라는 방향이고, 앞의 문장들이 다른 방향이다. 매개변수를 고윳값으로 적는 (2)의 식 가운데 앞의 둘은 그 증명의 끝에 있는 두 등식을 고쳐 쓴 것이다. 출처는 같은 이차식으로 만든 행렬의 열과 대각선의 성분이 일정하다는 것에서 모든 성분이 1인 행렬의 배수임을 얻고, 이 항목은 고유벡터마다 두 사상의 값을 견준다. 출처는 지름이 2라고 두고 연결인 경우를 다루며, 연결이 아닌 정칙 그래프는 (3)에서 따로 다룬다."
+    note: "Theorem 9.11 의 마지막 문장이 (1)에서 고윳값이 셋이면 강한 정칙이라는 방향이고, 앞의 문장들이 다른 방향이다. 매개변수를 고윳값으로 적는 (2)의 식 가운데 앞의 둘은 그 증명의 끝에 있는 두 등식을 고쳐 쓴 것이다. 출처는 같은 이차식으로 만든 행렬의 열과 대각선의 성분이 일정하다는 것에서 모든 성분이 1인 행렬의 배수임을 얻고, 이 항목은 고유벡터마다 두 사상의 값을 견준다. 출처의 그래프는 연결이라는 관례 아래에 있고, 이 항목은 연결이 아닌 정칙 그래프를 (3)에서 따로 다룬다. 예시 '고윳값 $4$, $1$, $-2$에서 되찾은 매개변수'의 그래프는 p.34 가 원소 9개인 체의 페일리 그래프라고 적는 것이고, 그 고윳값이 Example 9.12 의 q = 9 인 경우이다. Example 8.15 의 한 경우가 반례 '고윳값이 셋이지만 정칙이 아닌 $K_{1,2}$'의 고윳값이고, Example 8.10 의 n = 3 인 경우가 확인 질문 '초입방체 그래프 $\\mathsf{Cu}_3$은 강한 정칙 그래프인가?'의 고윳값이다."
   - ref: sason-strongly-regular-friendship
     loc: "Theorem 5.2 의 (2), (3), (5), (6), p.21"
     checked: original

@@ -11,9 +11,9 @@ requires: [set-operations, finite-set, number-of-elements-is-unique, real-number
 proof: full
 sources:
   - ref: sinkovic-inertia-bound
-    loc: "1절 Introduction 의 첫 식, p.1; 2절 Preliminaries, 식 (1)과 (2), p.2"
+    loc: "초록과 1절 Introduction 의 첫 식, p.1, 1절의 끝과 2절 Preliminaries, 식 (1)과 (2), p.2; 3절 Paley 17, Observation 4, p.3"
     checked: original
-    note: "1절의 첫 식과 식 (1)이 이 항목의 (1)이다. 출처의 무게 행렬은 변이 아닌 자리의 성분이 0 인 실수 대칭행렬이고 변의 자리의 성분은 0 이어도 음수여도 된다. 출처는 이 한계를 다른 책의 보조정리로 인용하고 증명을 적지 않는다. 이 항목은 안정집합 밖에서 0 인 함수들의 부분공간을 쿠란트–피셔 정리에 넣어 증명한다. 이름과 'PhD thesis 1971' 이라는 귀속은 p.1 의 것이다."
+    note: "1절의 첫 식과 식 (1)이 이 항목의 (1)이다. 출처의 무게 행렬은 변이 아닌 자리의 성분이 0 인 실수 대칭행렬이고 변의 자리의 성분은 0 이어도 음수여도 된다. 출처는 이 한계를 다른 책의 보조정리로 인용하고 증명을 적지 않는다. 이 항목은 안정집합 밖에서 0 인 함수들의 부분공간을 쿠란트–피셔 정리에 넣어 증명한다. 이름과 'PhD thesis 1971' 이라는 귀속은 p.1 의 것이다. 식 (2)는 고윳값 0 의 겹침에 양수인 고윳값과 음수인 고윳값의 개수 가운데 작은 쪽을 더한 꼴이고, 0 이 고윳값이 아닌 경우가 확인 질문 '$\\mathrm{M}_{a^G}$의 고윳값에 $0$이 없으면 $\\alpha(G)$에 대해 무엇을 알 수 있는가?'의 어림을 준다. 초록과 p.2 는 꼭짓점이 10개 이하인 그래프에서는 등호가 되는 무게가 있다고 적고, 예시 '페테르센 그래프와 꼭짓점 다섯의 사이클'의 두 그래프가 이 범위에 든다. 꼭짓점이 17개인 페일리 그래프에서 안정집합의 크기가 3 이라는 것은 Observation 4 이고, 등호가 되는 무게가 없다는 것은 초록에 있다."
   - ref: vishwanathan-graham-pollak
     loc: "1절 Introduction, p.1"
     checked: original

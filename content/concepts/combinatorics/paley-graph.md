@@ -10,13 +10,25 @@ summary: 원소의 개수가 4로 나누어 1이 남는 유한체에서 차가 0
 requires: [real-number-arithmetic, order-properties-of-reals, order-of-a-finite-field, squares-in-a-finite-field, graph, graph-isomorphism, graph-homogeneous-set, cayley-graph, strongly-regular-graph, integers-modulo-n, legendre-symbol, sum-over-a-finite-set-in-an-abelian-group, eigenvalues-of-strongly-regular-graphs, square-root-exists, hoffman-ratio-bound, existence-and-uniqueness-of-finite-fields]
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "6절 가운데 페일리 그래프의 정의, Theorem 6.11 과 그 증명, Exercise 6.12, p.34, Proposition 6.13, pp.34–35, Notes, p.36; Example 12.6, p.83"
+    loc: "6절 Corollary 6.2 와 Lemma 6.4, p.29; 6절 가운데 Paley graphs, pp.33–36(정의, Theorem 6.11 과 그 증명, Exercise 6.12, p.34, Proposition 6.13, pp.34–35, Notes, p.36); 9절 Example 9.4, pp.52–53, Example 9.12, p.55; Example 12.6, p.83"
     checked: original
-    note: "정의와 이 항목의 (1), (2), (4)가 p.34 에 있다. 출처도 원소의 개수가 4로 나누어 1이 남는 일반 유한체에서 정의한다. 제곱이 아닌 원소를 곱해 여그래프와의 동형을 얻는 것도 출처의 방법이다. 공통 이웃의 수를 출처는 두 제곱의 합으로 쓰는 방법의 수로 세고, 이 항목은 (3)의 합으로 센다. 원소 5개와 9개의 경우를 예시 '원소가 $5$개, $9$개인 체'가 다룬다. Example 12.6 이 (5)의 어림이다. Proposition 6.13 은 원소의 개수가 제곱수일 때 (5)에서 등호라는 것이고, 예시는 그 가운데 원소 9개인 경우이다. 이름의 유래는 Notes 의 것이다."
+    note: "정의와 이 항목의 (1), (2), (4)의 매개변수가 p.34 에 있고, (4)의 고윳값은 Example 9.4 와 9.12 에 있다. −1 이 제곱인지에 관한 Corollary 6.2 가 (1)의 첫 문장이다. 출처도 원소의 개수가 4로 나누어 1이 남는 일반 유한체에서 정의한다. 제곱이 아닌 원소를 곱해 여그래프와의 동형을 얻는 것도 출처의 방법이다. 공통 이웃의 수를 출처는 두 제곱의 합으로 쓰는 방법의 수로 세고, 이 항목은 (3)의 합으로 센다. (3)은 Lemma 6.4 에서 c 가 0 이 아닌 경우를 고쳐 쓴 것이다. p.34 는 원소 5개의 경우가 꼭짓점 다섯의 사이클, 9개의 경우가 K₃ 두 개의 곱이라고 적고, 예시 '원소가 $5$개, $9$개인 체'가 두 경우를 다룬다. Exercise 6.12 는 램지 수 R(4) 가 18 이상임을 보이라는 문제이고, 그 앞에 원소 17개인 경우의 그림이 있다. 확인 질문 '$\\mathbb{Z}_{17}$의 페일리 그래프에서 $[0]$과 $[2]$의 공통 이웃은 몇 개인가?'의 그래프이다. Example 12.6 이 (5)의 어림이다. Proposition 6.13 은 원소의 개수가 제곱수일 때 (5)에서 등호라는 것이고, 예시는 그 가운데 원소 9개인 경우이다. 이름의 유래는 Notes 의 것이다."
   - ref: lavi-sason-shannon-capacity
     loc: "Definition 2.23 과 Theorem 2.7, p.10"
     checked: original
     note: "페일리 그래프의 정의와, 자신의 여그래프와 동형이고 강한 정칙이라는 것과 그 매개변수가 (2)와 (4)이다."
+  - ref: sinkovic-inertia-bound
+    loc: "3절 Paley 17, 정의와 Observation 4, p.3"
+    checked: original
+    note: "정의가 같고, 강한 정칙이고 자신의 여그래프와 동형이라는 것도 적는다. Observation 4 는 원소 17개인 경우에 안정집합의 크기가 3 이라는 것이다. (5)는 이 경우에 4 이하라는 것까지 준다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "5.1 The Basics, Exercises 5.1 의 1, p.95"
+    checked: original
+    note: "자신의 여그래프와 동형인 그래프의 꼭짓점의 수가 4k 나 4k + 1 임을 보이라는 문제이다. 확인 질문 '꼭짓점이 $6$개인 그래프가 자신의 여그래프와 동형일 수 있는가?'가 그 한 경우이다."
+  - ref: conlon-fox-sudakov-graph-ramsey-theory
+    loc: "3.1절 Induced Ramsey numbers, Theorem 3.2 앞의 문단, p. 21"
+    checked: original
+    note: "원소의 개수가 소수인 경우의 정의를 적고, 두 꼭짓점 집합 사이의 변의 수가 고르게 퍼진 그래프의 예로 든다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

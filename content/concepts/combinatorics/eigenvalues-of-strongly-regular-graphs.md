@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "9절 가운데 Strongly regular graphs, Theorem 9.11 과 그 증명, Example 9.12 와 9.14, p.55; Quadratic type 과 Integral type 의 두 문단, p.56"
+    loc: "9절 가운데 Strongly regular graphs, Theorem 9.11 과 그 증명, Example 9.12 와 9.14, p.55; Quadratic type 과 Integral type 의 두 문단, Theorem 9.15 와 그 증명, p.56; 4절 Example 4.2 와 4.3, p.20; 8절 Example 8.15, pp.51–52"
     checked: original
-    note: "Theorem 9.11 의 앞부분이 이 항목의 (2)와 (3)이고, 그 증명의 길도 같다. 출처의 그래프는 연결이라는 관례 아래에 있어 이 항목의 c ≥ 1 인 경우이다. 이 항목은 c = 0 도 함께 다룬다. 출처의 정리의 뒷부분, 곧 서로 다른 고윳값이 셋인 정칙 그래프에 관한 말은 이 항목에서 다루지 않는다. p.56 의 두 유형이 (4)의 (ii)와 (i)이다. 출처는 두 유형에 동시에 드는 경우가 있다고 적는다. Example 9.14 가 예시 '페테르센 그래프의 고윳값'의 값이고, Example 9.12 의 q = 5 인 경우가 예시 '꼭짓점 다섯의 사이클'의 고윳값이다."
+    note: "Theorem 9.11 의 앞부분이 이 항목의 (2)와 (3)이고, 그 증명의 길도 같다. 출처의 그래프는 연결이라는 관례 아래에 있어 이 항목의 c ≥ 1 인 경우이다. 이 항목은 c = 0 도 함께 다룬다. 출처의 정리의 뒷부분, 곧 서로 다른 고윳값이 셋인 정칙 그래프에 관한 말은 이 항목에서 다루지 않는다. p.56 의 두 유형이 (4)의 (ii)와 (i)이다. 출처는 두 유형에 동시에 드는 경우가 있다고 적는다. Example 9.14 가 예시 '페테르센 그래프의 고윳값'의 값이고, Example 9.12 의 q = 5 인 경우가 예시 '꼭짓점 다섯의 사이클'의 고윳값이다. Theorem 9.15 의 결론에 차수 4 가 없다는 것이 반례 '세기로는 막히지 않는 매개변수 둘'의 앞의 매개변수 (17, 4, 0, 1)에 해당한다. Example 4.3 의 완전 이분 그래프는 확인 질문 '$c = k$인 강한 정칙 그래프의 고윳값은 무엇인가?'의 경우이고, 그 고윳값은 Example 8.15 에 있다."
   - ref: sason-strongly-regular-friendship
     loc: "3.3절, Proposition 3.1 의 (2)와 그 증명, 식 (21), p.11; 5절 Theorem 5.2, pp.20–21"
     checked: original

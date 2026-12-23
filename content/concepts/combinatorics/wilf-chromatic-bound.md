@@ -11,9 +11,9 @@ requires: [set-operations, finite-set, number-of-elements-is-unique, well-orderi
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "12절 가운데 Chromatic number and independence number, Theorem 12.1 과 그 증명, 바로 뒤의 문단, p.81; 12절의 Notes, p.83; 2절 가운데 Chromatic number and independence number, Proposition 2.2 와 바로 뒤의 문장, Theorem 2.3, p.10"
+    loc: "12절 가운데 Chromatic number and independence number, Theorem 12.1 과 그 증명, 바로 뒤의 문단, p.81; 12절의 Notes, p.83; 2절 가운데 Chromatic number and independence number, Proposition 2.2 와 바로 뒤의 문장, Theorem 2.3 과 Exercise 2.4, p.10, 같은 소절의 표, p.9; 8절 Example 8.15, pp.51–52"
     checked: original
-    note: "Theorem 12.1 이 이 항목의 (2)이다. 출처의 증명은 차수가 가장 작은 꼭짓점을 지우는 귀납이고, 이 항목은 채색수가 같은 가장 작은 유도 부분그래프를 잡아 차수의 평균과 견준다. 두 증명 모두 차수의 평균이 가장 큰 고윳값 이하라는 것과 가장 큰 고윳값이 부분그래프로 갈 때 커지지 않는다는 것을 쓴다. p.81 의 문단은 차수의 평균에 1 을 더한 것은 상한이 되지 못한다고 하고, 완전그래프의 꼭짓점마다 변을 하나씩 매단 그래프를 든다. 반례 '차수의 평균에 1을 더하면'도 같은 것을 말하고 그래프는 다르다. Proposition 2.2 뒤의 문장은 완전그래프와 홀수 사이클에서 채색수가 최대 차수에 1 을 더한 것과 같다고 하고, Theorem 2.3 은 브룩스 정리이다. (4)의 두 경우가 이 그래프들이다."
+    note: "Theorem 12.1 이 이 항목의 (2)이다. 출처의 증명은 차수가 가장 작은 꼭짓점을 지우는 귀납이고, 이 항목은 채색수가 같은 가장 작은 유도 부분그래프를 잡아 차수의 평균과 견준다. 두 증명 모두 차수의 평균이 가장 큰 고윳값 이하라는 것과 가장 큰 고윳값이 부분그래프로 갈 때 커지지 않는다는 것을 쓴다. p.81 의 문단은 차수의 평균에 1 을 더한 것은 상한이 되지 못한다고 하고, 완전그래프의 꼭짓점마다 변을 하나씩 매단 그래프를 든다. 반례 '차수의 평균에 1을 더하면'은 같은 사실을 꼭짓점 넷의 완전그래프에 고립된 꼭짓점 하나를 더한 그래프로 보인다. Proposition 2.2 뒤의 문장은 완전그래프와 홀수 사이클에서 채색수가 최대 차수에 1 을 더한 것과 같다고 하고, Theorem 2.3 은 브룩스 정리이다. (4)의 두 경우가 이 그래프들이다. Exercise 2.4 는 정칙이 아닌 그래프에서 채색수가 최대 차수 이하임을 보이라는 문제이다. p.9 의 표는 양쪽의 크기가 같은 완전 이분 그래프의 채색수가 2 라고 적고, 확인 질문 '$\\lambda^\\downarrow_1(G) + 1$과 $\\chi(G)$의 차이는 얼마든지 커질 수 있는가?'의 그래프이다. Example 8.15 의 완전 이분 그래프의 고윳값에서 한쪽의 원소가 하나인 경우가 예시 '별 모양 그래프'의 고윳값이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

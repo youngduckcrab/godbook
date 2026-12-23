@@ -11,9 +11,9 @@ requires: [set-operations, subset, function, finite-set, number-of-elements-is-u
 proof: full
 sources:
   - ref: huang-sensitivity-conjecture
-    loc: "1절 Introduction, 감도의 정의, p.2, 차수의 정의와 Theorem 1.3, Theorem 1.4, p.3"
+    loc: "1절 Introduction, 감도의 정의와 Conjecture 1.2, p.2, 차수의 정의와 Theorem 1.3, Theorem 1.4, Theorem 1.5, p.3"
     checked: original
-    note: "감도의 정의는 같다. 출처는 불 함수의 차수를 그 함수를 나타내는 하나뿐인 다중선형 실다항식의 차수로 정하고, 이 항목은 계수의 식으로 정한 뒤 (1)과 (2)에서 그것과 같은 수임을 증명한다. Theorem 1.4 가 (3)이다. 출처는 고츠먼과 리니알의 동치(Theorem 1.3)를 인용해 황의 정리에서 끌어내고, 이 항목은 그 가운데 필요한 방향을 직접 증명한다. Theorem 1.4 뒤의 문장은 AND-of-ORs 함수에서 등호라고 하고, 예시 '등호가 되는 함수'가 변수 네 개인 경우이다."
+    note: "감도의 정의는 같다. 출처는 불 함수의 차수를 그 함수를 나타내는 하나뿐인 다중선형 실다항식의 차수로 정하고, 이 항목은 계수의 식으로 정한 뒤 (1)과 (2)에서 그것과 같은 수임을 증명한다. Theorem 1.4 가 (3)이다. 출처는 고츠먼과 리니알의 동치(Theorem 1.3)를 인용해 황의 정리에서 끌어내고, 이 항목은 그 가운데 필요한 방향을 직접 증명한다. Theorem 1.4 뒤의 문장은 AND-of-ORs 함수에서 등호라고 하고, 예시 '등호가 되는 함수'가 변수 네 개인 경우이다. 역사와 맥락의 감도 추측은 Conjecture 1.2 이고, 그것이 풀렸다는 것은 Theorem 1.5 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

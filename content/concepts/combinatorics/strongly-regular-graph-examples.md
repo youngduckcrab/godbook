@@ -11,25 +11,33 @@ requires: [real-number-arithmetic, order-properties-of-reals, graph, graph-isomo
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "1절 Notions, pp.4–6; 2절의 두 표, pp.9–10; Example 4.1–4.4, pp.20–21; Example 9.14, p.55; Example 11.15 와 그 표, pp.80–81"
+    loc: "1절 Notions, pp.4–6; 2절의 두 표, pp.9–10; Example 3.8, pp.15–16; Example 4.1–4.4, pp.20–21; 8절 Example 8.15, pp.51–52; Example 9.14, p.55; Example 11.15 와 그 표, pp.80–81"
     checked: original
-    note: "Example 4.1–4.4 가 차례로 이 항목의 (2), (1), (5), (3)의 그래프를 강한 정칙이라고 적는다. 페테르센 그래프의 정의는 p.5, 두 완전그래프의 곱을 체스의 룩의 움직임으로 읽는 말은 p.6 의 것이다. p.9 와 p.10 의 표에 페테르센 그래프의 채색수 3, 안정집합의 크기 4, 안둘레 5 가 있다. Example 9.14 가 (2)의 고윳값이다. Example 4.2 는 강한 정칙인 사이클이 꼭짓점이 넷이거나 다섯인 것뿐이라고 적고, 확인 질문 '꼭짓점이 $n \\ge 6$개인 사이클 그래프는 강한 정칙 그래프인가?'와 같은 내용이다. Example 4.4 는 두 그래프의 곱 가운데 강한 정칙인 것이 룩 그래프뿐이라고 적고, 반례 '크기가 다른 두 완전그래프의 곱'이 그 가운데 한 경우이다. Example 11.15 는 페테르센 그래프에 해밀턴 사이클이 없다는 것을, 변을 지울 때 고윳값이 움직이는 범위의 정리로 k = 6 과 k = 7 에서 어긋남을 보여 증명한다. (2)의 (iv)는 k = 7 에서 바일 부등식을 바로 쓴다."
+    note: "Example 4.1–4.4 가 차례로 이 항목의 (2), (1), (5), (3)의 그래프를 강한 정칙이라고 적는다. 페테르센 그래프의 정의는 p.5, 두 완전그래프의 곱을 체스의 룩의 움직임으로 읽는 말은 p.6 의 것이다. p.9 와 p.10 의 표에 페테르센 그래프의 채색수 3, 안정집합의 크기 4, 안둘레 5 가 있다. Example 9.14 가 (2)의 고윳값이다. Example 4.2 는 강한 정칙인 사이클이 꼭짓점이 넷이거나 다섯인 것뿐이라고 적고, 확인 질문 '꼭짓점이 $n \\ge 6$개인 사이클 그래프는 강한 정칙 그래프인가?'와 같은 내용이다. Example 4.4 는 두 그래프의 곱 가운데 강한 정칙인 것이 룩 그래프뿐이라고 적고, 반례 '크기가 다른 두 완전그래프의 곱'이 그 가운데 한 경우이다. Example 11.15 는 페테르센 그래프에 해밀턴 사이클이 없다는 것을, 변을 지울 때 고윳값이 움직이는 범위의 정리로 k = 6 과 k = 7 에서 어긋남을 보여 증명한다. (2)의 (iv)는 k = 7 에서 바일 부등식을 바로 쓴다. Example 3.8 은 정팔면체 그래프를 케일리 그래프로 나타내고, 꼭짓점 여섯의 4-정칙 그래프가 그것뿐이라고 적는다. 예시 '삼각 그래프 가운데 가장 작은 것'의 그래프이다. Example 8.15 에서 양쪽의 크기가 같은 경우가 (5)의 고윳값이다."
   - ref: sason-strongly-regular-friendship
-    loc: "Example 2.1 의 (1), p.7; Example 5.2, p.25"
+    loc: "Example 2.1 의 (1), p.7; Example 3.1, p.14; Example 3.2, p.15; Example 5.2, p.25"
     checked: original
-    note: "Example 2.1 의 (1)이 페테르센 그래프의 매개변수와 α = 4, ω = 2, χ = 3 이고, 이 매개변수를 갖는 그래프가 이것뿐이라고도 적는다. Example 5.2 가 삼각 그래프의 매개변수이고 이 항목의 (4)이다. 출처는 삼각 그래프를 완전그래프의 선 그래프로 정하고, 이 항목은 같은 그래프를 원소가 둘인 부분집합으로 적는다."
+    note: "Example 2.1 의 (1)이 페테르센 그래프의 매개변수와 α = 4, ω = 2, χ = 3 이고, 이 매개변수를 갖는 그래프가 이것뿐이라고도 적는다. Example 5.2 가 삼각 그래프의 매개변수이고 이 항목의 (4)이다. 출처는 삼각 그래프를 완전그래프의 선 그래프로 정하고, 이 항목은 같은 그래프를 원소가 둘인 부분집합으로 적는다. Example 3.1 은 K₄ 두 개의 곱의 매개변수와 α, ω, χ 가 모두 4 라는 것을 적고, (3)에서 m = 4 인 경우이다. Example 3.2 도 삼각 그래프의 매개변수이다."
   - ref: lavi-sason-shannon-capacity
     loc: "Example 2.1, p.5; Example 2.2, p.17"
     checked: original
     note: "Example 2.1 은 꼭짓점 다섯의 사이클이 자신의 여그래프와 동형이라고 적고, 이 항목의 (1)의 (iii)이다. Example 2.2 는 페테르센 그래프의 α 가 4 라고 적는다."
   - ref: grinberg-introduction-to-graph-theory
-    loc: "2.6.3. Kneser graphs, Example 2.6.4, pp. 30–31; 2.14.3절의 끝, p. 71; Example 8.6.4 와 8.6.5, p. 355"
+    loc: "2.6.3. Kneser graphs, Example 2.6.4, pp. 30–31; Example 2.14.3 의 풀이의 그래프 H, p. 66; 2.14.3절의 끝, p. 71; Example 6.1.6, p. 295; Example 8.6.4 와 8.6.5, p. 355"
     checked: original
-    note: "Example 2.6.4 가 (2)의 정의와 같은 정의이다. p.71 은 페테르센 그래프에 해밀턴 사이클이 없지만, 꼭짓점을 지운 뒤의 연결 성분의 개수로 하는 필요조건은 만족한다고 적는다. Example 8.6.5 는 (2)에서 모든 차수가 3 이라는 것의 일반형이다."
+    note: "Example 2.6.4 가 (2)의 정의와 같은 정의이다. p.71 은 페테르센 그래프에 해밀턴 사이클이 없지만, 꼭짓점을 지운 뒤의 연결 성분의 개수로 하는 필요조건은 만족한다고 적는다. Example 8.6.5 는 (2)에서 모든 차수가 3 이라는 것의 일반형이다. p.66 은 해밀턴 경로 하나를 적고 해밀턴 사이클은 없다고 하며, 그 까닭은 밖의 글에 돌린다. 예시 '페테르센 그래프의 해밀턴 경로'와 같은 사실이다. Example 6.1.6 은 색 셋으로 칠할 수 있다고 하고 색칠은 독자에게 맡긴다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "5.3 Hamilton Cycles and Paths, Exercises 5.3 의 3, p.103"
+    loc: "5.1 The Basics, Exercises 5.1 의 1, p.95; 5.3 Hamilton Cycles and Paths, Exercises 5.3 의 3, p.103"
     checked: original
-    note: "페테르센 그래프에 해밀턴 사이클이 있는지와 해밀턴 경로가 있는지를 묻는다. (2)의 (iv)와 예시 '페테르센 그래프의 해밀턴 경로'가 그 답이다."
+    note: "Exercises 5.3 의 3 은 페테르센 그래프에 해밀턴 사이클이 있는지와 해밀턴 경로가 있는지를 묻는다. (2)의 (iv)와 예시 '페테르센 그래프의 해밀턴 경로'가 그 답이다. Exercises 5.1 의 1 은 꼭짓점이 5개이고 자신의 여그래프와 동형인 그래프를 찾으라는 문제이고, (1)의 (iii)이 답의 하나이다."
+  - ref: levin-discrete-mathematics
+    loc: "2.4 Euler Trails and Circuits, 소절 Hamilton Paths 의 예 (source/sec_gt-paths.ptx:483–552); 2.5 Coloring, Additional Exercises 3번 (source/exercises/gt-coloring.ptx:40–119)"
+    checked: original
+    note: "앞의 예는 페테르센 그래프의 해밀턴 경로를 그림으로 보이고, 예시 '페테르센 그래프의 해밀턴 경로'와 같은 사실이다. 뒤의 연습문제의 다섯째 그래프가 페테르센 그래프이고 답이 채색수 3 이다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Eulerian and Hamiltonian Graphs, source/s_graphs_eulerham.ptx:248–254; 활동지 Hamiltonian or Not? 의 Proof the Petersen Graph is not hamiltonian, source/worksheets/graphs.ptx:320–343"
+    checked: original
+    note: "앞의 문단은 페테르센 그래프에 해밀턴 사이클이 없다고 증명 없이 적는다. 활동지의 증명은 해밀턴 사이클에 들지 않은 변 다섯을 사이클의 현으로 보고, 어떻게 놓여도 길이가 3 이나 4 인 사이클이 생긴다는 것을 보인다. (2)의 (iv)의 다른 증명이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

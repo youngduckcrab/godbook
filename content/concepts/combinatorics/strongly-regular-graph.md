@@ -12,15 +12,15 @@ sources:
   - ref: nica-spectral-graph-theory
     loc: "4절 가운데 Strongly regular graphs, 정의와 Example 4.1–4.3, p.20, Example 4.4–4.5, Proposition 4.6 과 4.7, p.21; 9절 Theorem 9.11 의 증명의 첫 문단, p.55"
     checked: original
-    note: "정의와 매개변수의 차례 (n, d, a, c), Proposition 4.6 이 이 항목의 정의와 (1)이다. 이 항목은 차수를 k 로 쓴다. 출처의 증명도 한 꼭짓점의 이웃과 나머지 사이의 변을 두 가지로 센다. 출처는 완전그래프를 빼는 것이 관례의 문제라고 적고 뺀다. 출처의 그래프는 연결이라는 관례 아래에 있어 c > 0 이고, 지름이 2 라는 Proposition 4.7 은 이 항목의 (4)의 (i)이다. 인접행렬의 제곱의 식은 p.55 에 있고 이 항목의 (3)의 첫 식이다. Example 4.1–4.3 의 그래프 가운데 페테르센 그래프와 꼭짓점 넷의 사이클이 이 항목의 예시에 나온다."
+    note: "정의와 매개변수의 차례 (n, d, a, c), Proposition 4.6 이 이 항목의 정의와 (1)이다. 이 항목은 차수를 k 로 쓴다. 출처의 증명도 한 꼭짓점의 이웃과 나머지 사이의 변을 두 가지로 센다. 출처는 완전그래프를 빼는 것이 관례의 문제라고 적고 뺀다. 출처의 그래프는 연결이라는 관례 아래에 있어 c > 0 이고, 지름이 2 라는 Proposition 4.7 은 이 항목의 (4)의 (i)이다. 인접행렬의 제곱의 식은 p.55 에 있고 이 항목의 (3)의 첫 식이다. Example 4.1 의 페테르센 그래프와 Example 4.2 의 꼭짓점 넷의 사이클이 이 항목의 예시에 나온다. Example 4.2 는 강한 정칙인 사이클이 꼭짓점이 넷이거나 다섯인 것뿐이라고 적고, 반례 '꼭짓점 여섯의 사이클'이 그 바깥의 한 경우이다."
   - ref: sason-strongly-regular-friendship
     loc: "2절 Preliminaries, Definition 2.5 와 Proposition 2.1, p.5; 3.3절, Proposition 3.1 의 (1)과 그 증명, p.11; 5절 Theorem 5.2 의 (6), p.21"
     checked: original
     note: "Proposition 2.1 이 이 항목의 (2)이고, Proposition 3.1 의 (1)이 이 항목의 (1)이다. Theorem 5.2 의 (6)은 연결이 아닌 강한 정칙 그래프가 같은 크기의 완전그래프들을 나란히 놓은 것이라는 진술로, 이 항목의 (4)의 (ii)이다. 출처는 공통 이웃의 수를 λ 와 μ 로 쓴다. Definition 2.5 에는 완전그래프를 빼는 말이 없고, p.10 의 증명에서 강한 정칙 그래프에 완전그래프를 넣지 않는다고 적는다."
   - ref: mathlib4-spectral-graphs
-    loc: "IsSRGWith, StronglyRegular.lean:50; bot_strongly_regular, StronglyRegular.lean:60; IsSRGWith.ediam_eq_two, StronglyRegular.lean:69; IsSRGWith.compl, StronglyRegular.lean:159; IsSRGWith.param_eq, StronglyRegular.lean:168; IsSRGWith.matrix_eq, StronglyRegular.lean:205"
+    loc: "IsSRGWith, StronglyRegular.lean:50; bot_strongly_regular, StronglyRegular.lean:60; IsSRGWith.ediam_eq_two, StronglyRegular.lean:69; IsSRGWith.top, StronglyRegular.lean:86; IsSRGWith.compl, StronglyRegular.lean:159; IsSRGWith.param_eq, StronglyRegular.lean:168; IsSRGWith.matrix_eq, StronglyRegular.lean:205"
     checked: original
-    note: "차례로 정의, 변이 없는 그래프, 지름, 여그래프((2)), 매개변수의 관계((1)), 인접행렬의 제곱((3)의 첫 식)의 형식 증명이다. 그 정의는 변이 없는 그래프와 완전그래프도 강한 정칙으로 치고, 그때 두 공통 이웃의 수 가운데 하나는 아무 값이어도 된다. 이 항목은 둘을 뺀다."
+    note: "차례로 정의, 변이 없는 그래프, 지름, 완전그래프, 여그래프((2)), 매개변수의 관계((1)), 인접행렬의 제곱((3)의 첫 식)의 형식 증명이다. 그 정의는 변이 없는 그래프와 완전그래프도 강한 정칙으로 치고, 그때 두 공통 이웃의 수 가운데 하나는 아무 값이어도 된다. 이 항목은 둘을 뺀다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

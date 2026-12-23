@@ -11,9 +11,9 @@ requires: [set-operations, function, finite-set, number-of-elements-is-unique, r
 proof: full
 sources:
   - ref: vishwanathan-graham-pollak
-    loc: "1절 Introduction, p.1; 2절 The Proof, Theorem 1 과 그 증명, pp.1–2"
+    loc: "1절 Introduction, p.1; 2절 The Proof, Theorem 1 과 그 증명, pp.1–2; 4절 On Proofs, p.4"
     checked: original
-    note: "Theorem 1 이 이 항목의 (2)이다. 출처의 증명은 꼭짓점에 자연수의 이름표를 붙이는 방법을 세어 비둘기집 원리로 같은 무늬를 갖는 두 이름표를 얻고, 그 차를 합의 제곱의 전개에 넣는다. 이 항목은 같은 전개를 쓰고, 0 이 아닌 해는 차원 정리로 얻는다. 처음 증명이 실베스터의 관성 법칙을 썼다는 것은 p.1 의 말이고, 이 항목의 (4)가 관성, 곧 양수인 고윳값과 음수인 고윳값의 개수를 쓰는 꼴이다."
+    note: "Theorem 1 이 이 항목의 (2)이다. 출처의 증명은 꼭짓점에 자연수의 이름표를 붙이는 방법을 세어 비둘기집 원리로 같은 무늬를 갖는 두 이름표를 얻고, 그 차를 합의 제곱의 전개에 넣는다. 이 항목은 같은 전개를 쓰고, 0 이 아닌 해는 차원 정리로 얻는다. 처음 증명이 실베스터의 관성 법칙을 썼다는 것은 p.1 의 말이고, 이 항목의 (4)가 관성, 곧 양수인 고윳값과 음수인 고윳값의 개수를 쓰는 꼴이다. p.4 는 원소가 둘인 체 위의 선형대수로는 조각의 수가 n/2 이상이라는 더 약한 한계를 얻는다고 적는다. 확인 질문 '증명의 해 $f$를 유리수가 아니라 원소가 둘인 체에서 찾으면 어디가 깨지는가?'와 닿는 말이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

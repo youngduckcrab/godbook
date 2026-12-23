@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, graph, graph-isomo
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "Proposition 4.6 과 Theorem 4.8, p.21; 9절 가운데 Two applications, Theorem 9.15 와 그 증명, 증명 뒤의 문단, p.56, Notes, p.57"
+    loc: "2절 가운데 Diameter and girth, Theorem 2.6 의 증명, p.11; 4절 Proposition 4.6 과 4.7, p.21; 9절 가운데 Two applications, Theorem 9.15 와 그 증명, 증명 뒤의 문단, p.56, Notes, p.57"
     checked: original
-    note: "Theorem 9.15 가 (3)이고 증명의 길도 같다. 출처는 지름이 2이고 안둘레가 5인 정칙 그래프로 진술하고, 이 항목은 꼭짓점의 수의 아래 어림과 그 등호로 진술한다. 출처의 꼭짓점 수와 차수의 네 쌍이 (3)의 네 경우이다. (4)의 두 경우에 그래프가 하나뿐이라는 것은 증명 뒤의 문단에 있다. 역사와 맥락의 꼭짓점 50개와 3250개의 경우도 이 문단의 것이다."
+    note: "Theorem 9.15 가 (3)이고 증명의 길도 같다. 출처는 지름이 2이고 안둘레가 5인 정칙 그래프로 진술하고, 이 항목은 꼭짓점의 수의 아래 어림과 그 등호로 진술한다. 출처의 꼭짓점 수와 차수의 네 쌍이 (3)의 네 경우이다. (4)의 두 경우에 그래프가 하나뿐이라는 것은 증명 뒤의 문단에 있다. 역사와 맥락의 꼭짓점 50개와 3250개의 경우도 이 문단의 것이다. 꼭짓점의 수가 차수의 제곱에 1을 더한 것이라는 것은 Proposition 4.6 에서 나오고, 지름이 2 라는 (2)의 (iii)은 Proposition 4.7 에 해당한다. (2)의 아래 어림은 Theorem 2.6 의 증명에서 한 꼭짓점 둘레의 공의 크기를 세는 식의 반지름 2 인 경우이다. 반례 '$k = 4$와 꼭짓점 $17$개'는 Theorem 9.15 가 빼는 경우의 하나이다."
   - ref: sason-strongly-regular-friendship
     loc: "Example 2.1 의 (1), p.7"
     checked: original

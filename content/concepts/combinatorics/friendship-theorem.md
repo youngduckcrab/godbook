@@ -13,11 +13,11 @@ sources:
   - ref: sason-strongly-regular-friendship
     loc: "3.1절 The friendship theorem, Theorem 3.1 과 Remark 3.1, p.8, Figure 1, p.9; 3.2절의 정칙이라는 것의 증명, pp.9–10; 3.3절, pp.11–12; 3.4절 Remark 3.2, p.12"
     checked: original
-    note: "Theorem 3.1 이 이 항목의 (1)과 (2)이다. 그래프가 정칙이라는 이 항목의 증명은 pp.9–10 의 것과 같은 길이고, 정칙인 경우의 모순은 3.3절처럼 겹침이 정수라는 조건에서 얻는다. 출처는 그 뒤의 3.2절에서 로바스의 세타 수로도 모순을 얻는다. 출처는 k = 2 이면 그래프가 꼭짓점 셋의 완전그래프라고 적고, 이 항목은 매개변수의 관계에서 n = 3 을 얻는다. 꼭짓점의 수가 홀수라는 것과 변의 수가 꼭짓점의 수에서 1 을 뺀 것의 3/2 배라는 것은 Remark 3.2 에 있고, 이 항목의 (3)이다. 무한 그래프에 관한 말은 Remark 3.1 에 있다."
+    note: "Theorem 3.1 이 이 항목의 (1)과 (2)이다. 그래프가 정칙이라는 이 항목의 증명은 pp.9–10 의 것과 같은 길이고, 정칙인 경우의 모순은 3.3절처럼 겹침이 정수라는 조건에서 얻는다. 출처는 그 뒤의 3.2절에서 로바스의 세타 수로도 모순을 얻는다. 출처는 k = 2 이면 그래프가 꼭짓점 셋의 완전그래프라고 적고, 이 항목은 매개변수의 관계에서 n = 3 을 얻는다. 꼭짓점의 수가 홀수라는 것과 변의 수가 꼭짓점의 수에서 1 을 뺀 것의 3/2 배라는 것은 Remark 3.2 에 있고, 이 항목의 (3)이다. 무한 그래프에 관한 말은 Remark 3.1 에 있다. 3.3절은 매개변수의 관계만으로는 아직 모순이 아니라고 적고, 예시 '세기만으로는 막히지 않는 차수'와 같은 말이다. Remark 3.2 는 이 그래프들을 길이 4인 사이클이 없는 그래프와 견주며, 그것이 반례 '공통 이웃이 많아야 하나라고만 하면'의 조건이다."
   - ref: nica-spectral-graph-theory
     loc: "9절 가운데 Two applications, Theorem 9.16, p.56, 그 증명과 Notes, p.57; 1절의 바람개비 그래프의 그림, p.5"
     checked: original
-    note: "Theorem 9.16 이 이 항목의 (2)의 한 방향이다. 출처는 정칙인 경우를 강한 정칙 그래프의 고윳값으로 먼저 다루고, 정칙이 아닌 경우에 차수가 다른 인접한 두 꼭짓점에서 출발해 모두와 인접한 꼭짓점을 얻는다. 인접하지 않은 두 꼭짓점의 차수가 같다는 것은 이 항목과 같은 단사로 보인다. Notes 는 이 정리를 에르되시, 레니, 쇼시의 1966년 논문에 돌린다."
+    note: "Theorem 9.16 이 이 항목의 (2)의 한 방향이다. 출처는 정칙인 경우를 강한 정칙 그래프의 고윳값으로 먼저 다루고, 정칙이 아닌 경우에 차수가 다른 인접한 두 꼭짓점에서 출발해 모두와 인접한 꼭짓점을 얻는다. 인접하지 않은 두 꼭짓점의 차수가 같다는 것은 이 항목과 같은 단사로 보인다. Notes 는 이 정리를 에르되시, 레니, 쇼시의 1966년 논문에 돌린다. 증명은 꼭짓점 셋의 완전그래프를 날개가 하나인 바람개비 그래프라 부르고, 예시 '날개가 0개, 1개, 2개인 바람개비'에 있는 경우이다. 증명은 고윳값의 조건에서 차수 2 만 남기고 그 경우를 사이클로 따로 물리친다. 확인 질문 '증명에서 차수가 모두 $2$인 경우를 따로 볼 까닭은 무엇인가?'와 같은 대목이다."
   - ref: mathlib4-spectral-graphs
     loc: "Friendship, FriendshipGraphs.lean:62; degree_eq_of_not_adj, FriendshipGraphs.lean:115; isRegularOf_not_existsPolitician, FriendshipGraphs.lean:151; card_of_regular, FriendshipGraphs.lean:187; false_of_three_le_degree, FriendshipGraphs.lean:250; friendship_theorem, FriendshipGraphs.lean:332"
     checked: original

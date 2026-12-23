@@ -10,13 +10,13 @@ summary: 크기순 고윳값이 모두 같은 두 그래프를 다룬다. 변의
 requires: [real-number-arithmetic, order-properties-of-reals, graph, graph-isomorphism, spectrum-closed-walks-and-diameter, adjacency-matrix-and-walks, mantel-theorem, bipartite-graph, components-of-a-graph, strongly-regular-graph, cayley-graph, cartesian-product-of-graphs, graph-homogeneous-set, integers-modulo-n, external-direct-product, symmetric-weight-operators, ordered-eigenvalues, spectral-characterization-of-bipartite-graphs, largest-eigenvalue-and-degrees, laplacian-eigenvalues-of-a-graph, degree-and-handshake-lemma, eigenvalues-of-strongly-regular-graphs, graphs-with-three-eigenvalues, spectra-of-complete-graphs-and-complements, strongly-regular-graph-examples, hoffman-singleton-theorem, spectra-of-cycles-and-paths]
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "Example 3.5, pp.14–15; 3절의 꼭짓점 추이적 그래프의 문단, p.19; Example 4.5, p.21; 8절의 스펙트럼이 같은 그래프의 문단, p.47; 9절 가운데 Strongly regular graphs, Example 9.13 과 Example 9.14 뒤의 문단, p.55; Exercise 10.8, p.65"
+    loc: "Example 3.5, pp.14–15; 3절의 꼭짓점 추이적 그래프의 문단, p.19; Example 4.5, p.21, Corollary 4.9, p.22; 8절의 스펙트럼이 같은 그래프의 문단, p.47, Theorem 8.1 뒤의 문단, 식 (5), Theorem 8.3, p.48, Example 8.15, pp.51–52; 9절 가운데 Strongly regular graphs, Example 9.13 과 Example 9.14 뒤의 문단, p.55; Theorem 10.6 뒤의 문단, p.64; Exercise 10.8, p.65"
     checked: original
-    note: "p.47 은 스펙트럼이 같다는 말을 정칙 그래프에만 쓰고, 이 항목은 모든 그래프에 쓴다. (2)의 (ii)와, 매개변수가 같은 두 그래프가 스펙트럼이 같으면서 동형이 아닐 수 있다는 것이 p.55 에 있다. (4)의 두 그래프는 Example 3.5 가 쌍둥이라고 부르는 것이고, 그 매개변수가 Example 4.5, 고윳값이 Example 9.13 이다. p.19 는 한 꼭짓점의 이웃들이 유도하는 그래프가 하나는 길이 3인 사이클 두 개, 다른 하나는 길이 6인 사이클이라는 것으로 둘이 동형이 아님을 보이고, 이 항목은 같은 길이 6인 사이클에서 ω 를 구한다. Exercise 10.8 은 고윳값이 −2, 1, 3 인 그래프가 페테르센 그래프임을 보이라는 것이며, 확인 질문 '페테르센 그래프와 스펙트럼이 같은 그래프는 페테르센 그래프와 동형인가?'와 닿아 있다. 확인 질문은 나오는 횟수까지 같다고 가정한다."
+    note: "p.47 은 스펙트럼이 같다는 말을 정칙 그래프에만 쓰고, 이 항목은 모든 그래프에 쓴다. (2)의 (ii)와, 매개변수가 같은 두 그래프가 스펙트럼이 같으면서 동형이 아닐 수 있다는 것이 p.55 에 있다. (4)의 두 그래프는 Example 3.5 가 쌍둥이라고 부르는 것이고, 그 매개변수가 Example 4.5, 고윳값이 Example 9.13 이다. p.19 는 한 꼭짓점의 이웃들이 유도하는 그래프가 하나는 길이 3인 사이클 두 개, 다른 하나는 길이 6인 사이클이라는 것으로 둘이 동형이 아님을 보이고, 이 항목은 같은 길이 6인 사이클에서 ω 를 구한다. Exercise 10.8 은 고윳값이 −2, 1, 3 인 그래프가 페테르센 그래프임을 보이라는 것이며, 확인 질문 '페테르센 그래프와 스펙트럼이 같은 그래프는 페테르센 그래프와 동형인가?'와 닿아 있다. 확인 질문은 나오는 횟수까지 같다고 가정한다. (1)의 (i)은 식 (5), (ii)는 Theorem 8.3, (iii)의 정칙이라는 것은 p.64 의 문단에 있다. p.48 은 인접행렬의 스펙트럼으로는 일반적으로 연결인지를 알 수 없다고 적고, (3)이 그런 그래프를 준다. (3)의 고윳값은 Example 8.15 에 있다. Corollary 4.9 는 매개변수가 같고 서로 동형이 아닌 강한 정칙 그래프를 몇 개든 만든다."
   - ref: sason-strongly-regular-friendship
-    loc: "Example 3.1, p.14; Corollary 4.1 뒤의 문단, p.18"
+    loc: "Remark 2.1, p.6; Example 2.1 의 (1), p.7; Example 3.1, p.14; Example 4.1 뒤의 문단, p.18; Example 5.2, p.25"
     checked: original
-    note: "Example 3.1 이 (4)의 두 그래프의 매개변수와 ω 의 값 3, 4 를 적는다. p.18 의 문단은 매개변수가 같은 강한 정칙 그래프가 스펙트럼이 같다고 적으며, (2)의 (ii)이다."
+    note: "Example 3.1 이 (4)의 두 그래프의 매개변수와 ω 의 값 3, 4 를 적는다. p.18 의 문단은 매개변수가 같은 강한 정칙 그래프가 스펙트럼이 같다고 적으며, (2)의 (ii)이다. 같은 말이 Remark 2.1 에도 있다. Example 2.1 의 (1)은 페테르센 그래프가 그 매개변수를 갖는 하나뿐인 그래프라고 적고, 확인 질문 '페테르센 그래프와 스펙트럼이 같은 그래프는 페테르센 그래프와 동형인가?'의 답과 같은 사실이다. Example 5.2 는 m 이 4 이상이고 8 이 아니면 m 의 삼각 그래프가 스펙트럼으로 정해진다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
