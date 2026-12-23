@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Domenico Zambella]
+title: "A Crèche Course in Model Theory"
+edition: "GitHub 저장소 domenicozambella/creche 의 커밋 43ff4b211c8ebed4637918be26e6d681fcd55f70 (2026-12-14)"
+year: 2026
+url: https://github.com/domenicozambella/creche
+access: open
+license: "GNU General Public License v3 (저장소의 LICENSE 파일)"
+note: "LaTeX 원본을 읽었고 판마다 쪽이 바뀌므로 loc 는 장 제목, 절 제목, <파일>.tex:<줄>로 적는다. 저자가 계속 고치는 강의록이며, 실폐체의 절(oalgebraic.tex)은 끝나지 않은 초고이다. 문장과 연습문제는 옮기지 않는다."
