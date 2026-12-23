@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "출처는 상태의 합이 첫 번째 움직임을 뺀 움직임에서 변하지 않는다고 평면이 아닌 다이어그램까지 포함해 적는다."
   - ref: afp-knot-theory
-    loc: "Kauffman_Invariance.thy; Knot_Theory.thy:10"
+    loc: "Kauffman_Invariance.thy:10 (kauffman_invariance)"
     checked: original
-    note: "출처는 엉킴 낱말의 행렬로 정한 괄호가 움직임에서 변하지 않는다는 것의 형식 증명이다."
+    note: "출처는 엉킴 낱말의 행렬로 정한 괄호가 틀을 준 움직임(출처의 framed link invariance)에서 변하지 않는다는 것의 형식 증명이다."
+  - ref: goussarov-polyak-viro-virtual-knots
+    loc: "1.4, p. 5"
+    checked: original
+    note: "출처는 괄호 다항식을 포함한 여러 불변량이 가상 매듭으로 그대로 넓혀진다는 것을 카우프만의 결과로 소개한다. 이 항목의 (1)–(4)는 평면이라는 가정 없이 모든 다이어그램에서 증명한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

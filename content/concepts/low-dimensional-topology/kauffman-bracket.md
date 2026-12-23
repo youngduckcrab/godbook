@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "출처는 상태의 합을 괄호의 정의로 적고 평면이 아닌 다이어그램에도 쓴다. 9절은 δ = −A² − A⁻² 와 두 풀기의 식을 적고 세잎매듭의 괄호를 계산한다. 값 −A⁵ − A⁻³ + A⁻⁷ 은 '오른손 세잎매듭의 괄호'의 값과 같다. 출처는 교차점을 바꾸는 식으로, 이 항목은 여덟 상태를 더해서 계산한다."
   - ref: afp-knot-theory
-    loc: "Kauffman_Matrix.thy; Kauffman_Invariance.thy"
+    loc: "Kauffman_Matrix.thy:151 (brickmat), :288 (blockmat), :718 (kauff_mat)"
     checked: original
     note: "출처는 다이어그램을 엉킴 조각의 낱말로 적고 괄호를 그 낱말의 행렬 곱으로 정하는 형식 증명이다. 이 항목의 상태합과 다른 길이다."
+  - ref: boden-karimi-sikora-adequate-links
+    loc: "1절, 식 (1), p. 1; 2절, 식 (3), p. 4"
+    checked: original
+    note: "출처는 곡면 위의 다이어그램에서 상태마다 원 가운데 곡면 안에서 줄어드는 것의 개수만큼 δ 를 곱하고 나머지 원은 그대로 남기는 합을 적는다. 평면에서 읽으면 δ 의 지수가 원의 개수 그대로이므로, 이 항목의 괄호에 δ 를 한 번 더 곱한 것이 된다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

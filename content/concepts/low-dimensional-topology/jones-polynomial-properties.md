@@ -11,13 +11,13 @@ requires: [set, set-operations, function, injective-surjective-bijective, cartes
 proof: full
 sources:
   - ref: kauffman-knot-diagrammatics
-    loc: "9절, p. 87"
+    loc: "9절, pp. 87–89"
     checked: original
-    note: "출처는 세잎매듭의 존스 다항식이 A 와 A⁻¹ 을 맞바꾸면 달라진다는 것에서 거울상과 같지 않다고 결론짓는다. (1)의 (iii)은 이 논법이다."
+    note: "출처는 세잎매듭의 존스 다항식이 A 와 A⁻¹ 을 맞바꾸면 달라진다는 것에서 거울상과 같지 않다고 결론짓는다. (1)의 (iii)은 이 논법이고, 예시 '두 세잎매듭은 동치가 아니다'는 같은 대상이다. 88–89쪽은 매듭 9₄₂ 의 값이 A 와 A⁻¹ 을 맞바꾸어도 그대로인데 거울상과는 다른 매듭이라고 적는다. 반례 '존스 다항식은 대칭인데 거울상과 동치가 아닌 다이어그램'은 성분이 넷인 다이어그램으로 같은 일을 보인다."
   - ref: przytycki-trieste-look
-    loc: "1.6절, Exercise 1.15 (i), (iv), p. 17"
+    loc: "1.6절, Exercise 1.15 (i), (iv), p. 17; 각주 9, p. 18; 1.5절, Exercise 1.6, p. 10"
     checked: original
-    note: "출처는 V_L − V_T(T 는 성분의 수가 같은 교차점 없는 연환)가 t³ − 1 로 나누어떨어진다는 것을 연습으로 둔다. 거기에 t 의 1/2제곱을 1 로 두면 (4)와 같은 값이 나온다. 이 항목은 (4)를 카우프만 괄호의 계수의 합에서 얻는다."
+    note: "출처는 V_L − V_T(T 는 성분의 수가 같은 교차점 없는 연환)가 t³ − 1 로 나누어떨어진다는 것을 연습으로 둔다. 거기에 t 의 1/2제곱을 1 로 두면 (4)와 같은 값이 나온다. 이 항목은 (4)를 카우프만 괄호의 계수의 합에서 얻는다. 각주 9는 성분 하나의 방향을 뒤집을 때의 인자를 적는다. Exercise 1.6 은 오른손과 왼손 세잎매듭의 연결합을 세 색 칠하기의 수로 세잎매듭, 8자 매듭과 가른다. 예시 '세잎매듭 둘을 잇기'의 첫 연결합이 그 매듭이다."
   - ref: przytycki-graphs-and-links
     loc: "V장 3절, Corollary V.3.7, p. 45"
     checked: original

@@ -11,13 +11,13 @@ requires: [set, function, finite-products-in-a-commutative-ring, laurent-polynom
 proof: full
 sources:
   - ref: przytycki-graphs-and-links
-    loc: "V장 3절, Lemma V.3.5 (2)와 그 증명, pp. 43–44; Theorem V.3.6, p. 44"
+    loc: "V장 3절, Lemma V.3.5 (2)와 그 증명, pp. 43–44; Theorem V.3.6 과 증명, pp. 44–45; Corollary V.3.11 의 증명, p. 48"
     checked: original
-    note: "출처의 f_D(A) = (−A³)^{−Tait(D)}⟨D⟩ 가 이 항목의 Jo_D 이고, 출처의 Tait(D) 가 이 사이트의 꼬임수이다. 출처는 V_L(t) = f_L(t^{−1/4}) 가 존스 다항식이라고 증명한다. 이 사이트는 t 의 분수 지수를 피하려고 A 로 적은 것을 존스 다항식이라 부르고, t 로 옮기는 법을 (2)에 적는다."
+    note: "출처의 f_D(A) = (−A³)^{−Tait(D)}⟨D⟩ 가 이 항목의 Jo_D 이고, 출처의 Tait(D) 가 이 사이트의 꼬임수이다. 출처는 V_L(t) = f_L(t^{−1/4}) 가 존스 다항식이라고 증명한다. 이 사이트는 t 의 분수 지수를 피하려고 A 로 적은 것을 존스 다항식이라 부르고, t 로 옮기는 법을 (2)에 적는다. 48쪽은 Theorem V.3.6 에서 4span V_L(t) = span⟨L⟩ 을 얻는다. (4)의 폭의 등식이 이것이다."
   - ref: kauffman-knot-diagrammatics
-    loc: "7.3절, p. 73; 9절, p. 87"
+    loc: "7.3절, pp. 73–74; 9절, pp. 85, 87; 9.1–9.2절, pp. 90–93"
     checked: original
-    note: "출처는 평면이 아닌 다이어그램까지 포함해 같은 식으로 존스 다항식을 정하고 불변임을 적는다. 87쪽의 세잎매듭의 값 A⁻⁴ + A⁻¹² − A⁻¹⁶ 은 '오른손 세잎매듭은 풀리지 않는다'의 값과 같다."
+    note: "출처는 평면이 아닌 다이어그램까지 포함해 같은 식으로 존스 다항식을 정하고 불변임을 적는다. 87쪽의 세잎매듭의 값 A⁻⁴ + A⁻¹² − A⁻¹⁶ 은 '오른손 세잎매듭은 풀리지 않는다'의 값과 같다. 73–74쪽은 자명하지 않은 고전적인 매듭마다 존스 다항식이 1 인 자명하지 않은 가상 매듭을 만들고, 85쪽은 고전적인 매듭 가운데 그런 것이 있는지는 풀리지 않은 문제라고 적는다. 90–93쪽은 존스 다항식이 떨어진 두 원과 같은 연환을 다룬다. 반례 '존스 다항식이 같은데 동치가 아닌 두 다이어그램'은 연결수로 같은 종류의 일을 보인다."
   - ref: przytycki-trieste-look
     loc: "1.6절, Definition 1.14 (J), Exercise 1.15 (i), (ii), p. 17"
     checked: original

@@ -13,7 +13,7 @@ sources:
   - ref: boden-virtual-knot-groups
     loc: "7절, p. 25; 5절, p. 16"
     checked: original
-    note: "출처는 두꺼운 곡면 안의 두 매듭 J, K 에 대하여 두 순서로 잰 연결수의 차가 J 와 K 를 곡면에 내린 것의 교차수라고 적고, 그래서 'the linking number need not be symmetric' 이라고 덧붙인다. (1)은 이 차가 평면 다이어그램에서 0 이라는 말이다. 이 항목은 곡면과 호몰로지 대신 면 번호를 한 성분을 따라 더하는 증명을 썼다. 면 번호는 출처 16쪽의 원판의 번호에 해당한다."
+    note: "출처는 두꺼운 곡면 안의 두 매듭 J, K 에 대하여 두 순서로 잰 연결수의 차가 J 와 K 를 곡면에 내린 두 곡선이 만나는 점을 부호를 붙여 센 수(intersection number)라고 적고, 그래서 'the linking number need not be symmetric' 이라고 덧붙인다. (1)은 이 차가 평면 다이어그램에서 0 이라는 말이다. 이 항목은 곡면과 호몰로지 대신 면 번호를 한 성분을 따라 더하는 증명을 썼다. 면 번호는 출처 16쪽의 원판의 번호에 해당한다."
   - ref: goussarov-polyak-viro-virtual-knots
     loc: "1.7, p. 7"
     checked: original

@@ -18,6 +18,14 @@ sources:
     loc: "9절, pp. 86–87 (Figure 60)"
     checked: original
     note: "출처는 교차점 바꾸기 식으로 세잎매듭의 값을 계산하고 거울상과 가른다. (1)의 n = 3 인 경우의 값과 같다."
+  - ref: przytycki-trieste-look
+    loc: "1.5절, Exercise 1.6 과 각주 6, p. 10"
+    checked: original
+    note: "출처는 8자 매듭이 거울상과 같다는 것을 리스팅이 1849년에 알아보았다고 적는다. 반례 '거울상과 가르지 못하는 8자 매듭'의 F 가 그 매듭의 다이어그램이다. Exercise 1.6 은 세잎매듭과 8자 매듭을 세 색 칠하기의 수로 가르게 한다. (3)은 같은 두 매듭을 존스 다항식으로 가른다."
+  - ref: przytycki-3-coloring
+    loc: "각주 6, p. 8"
+    checked: original
+    note: "출처는 보로메오 연환이 3-움직임으로 자명한 연환이 되지 않는다는 것을 다른 논문을 가리키며 적는다. (5)는 보로메오 연환이 교차점 없는 원 셋과 동치가 아니라는 것을 존스 다항식으로 보인다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

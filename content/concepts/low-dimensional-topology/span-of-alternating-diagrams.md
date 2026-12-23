@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "Lemma V.3.10 은 적합한 다이어그램에서 괄호의 최고차항과 최저차항, 폭을 준다. (1)의 (ii)와, (2)에서 적합할 때의 등호이다. 상태를 한 교차점씩 바꾸어 가며 최고차수가 커지지 않음을 보이는 것도 같은 길이다. Corollary V.3.11 (ii)는 연결되고 줄인 교대 다이어그램에서 괄호의 폭이 4n 이라는 것이다. (5)에서 떨어진 부분의 수가 1 일 때이다. 이 항목은 조각이 여럿이거나 교차점 없는 원이 있는 경우까지 한꺼번에 적는다."
   - ref: boden-karimi-sikora-adequate-links
-    loc: "3절, p. 4 (Definition 1 의 다음 문단); Proposition 3 과 Corollary 5, pp. 5–6"
+    loc: "3절, p. 4 (Definition 1 과 다음 문단); Proposition 3 과 Corollary 5, pp. 5–6; 5절, pp. 10–11 (nugatory crossing, Theorem 12, Theorem 13); 7.3절, Lemma 26, p. 21"
     checked: original
-    note: "출처는 곡면 위의 다이어그램에서, 곡면 안에서 줄어드는 원만 세는 괄호로 같은 어림을 한다. 평면에서 읽으면 Proposition 3 은 (1), Corollary 5 는 (2)의 첫째 부등식에 해당한다."
+    note: "출처는 곡면 위의 다이어그램에서, 곡면 안에서 줄어드는 원마다 δ 를 곱하고 나머지 원은 그대로 남기는 괄호로 같은 어림을 한다. 평면에서 읽으면 Proposition 3 은 (1), Corollary 5 는 (2)의 첫째 부등식에 해당한다. 출처의 괄호는 δ 의 지수가 원의 개수 그대로여서 끝 차수가 이 항목의 것보다 2 만큼 바깥에 있다. 4쪽은 고전적인 연환의 plus-adequate, minus-adequate 를 이웃한 상태의 원의 개수가 꼭 1 작다는 것으로 적는다. (A-적합, B-적합의 정의는 작다는 것만 요구한다.) Theorem 12 는 떼어 낼 수 있는 교차점이 없는 교대 다이어그램이 출처의 뜻으로 적합하다는 것이고, Theorem 13 은 span 이 4c(D) + 4|D| − 2r(D) 이하라는 것과, 그림의 여집합이 원판들로 되어 있고 줄인 'weakly alternating' 다이어그램에서 4c(D) + 4|D| − 4g(Σ) 와 같다는 것이다. 종수가 0 이면 (2)의 마지막 어림과 (5)에 해당한다. Lemma 26 의 증명은 번갈아 푼 상태와 그 쌍대 상태의 원이 각각 두 색의 면을 두르도록 색을 칠한다. (3)의 (ii)와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

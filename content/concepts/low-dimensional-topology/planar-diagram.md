@@ -11,9 +11,9 @@ requires: [set, function, function-composition, finite-set, number-of-elements-i
 proof: full
 sources:
   - ref: boden-virtual-knot-groups
-    loc: "1절, pp. 4–5 (Definition 1.1 다음 문단과 Figure 3 아래 문단)"
+    loc: "1절, pp. 4–5 (Figure 2, Definition 1.1 다음의 두 문단, p. 5 첫머리)"
     checked: original
-    note: "출처는 가우스 다이어그램이 평면이면 조르당 곡선 정리에 의해 모든 현의 지표가 0 이라고 적고, 이 조건이 필요조건이지만 충분조건은 아니라고 덧붙인다. 평면성을 판정하는 문제는 다른 논문을 가리킨다. 가상 매듭이 고전적인 매듭인 것은 정확히 가상 종수가 0 일 때라고도 적는다. 이 항목은 그림이나 곡면 대신 면의 개수로 평면을 정의한다."
+    note: "출처는 가우스 다이어그램이 평면이면 조르당 곡선 정리에 의해 모든 현의 지표가 0 이라고 적고, 이 조건이 필요조건이지만 충분조건은 아니라고 덧붙인다. 평면성을 판정하는 문제는 다른 논문을 가리킨다. 가상 매듭이 고전적인 매듭인 것은 정확히 가상 종수가 0 일 때라고도 적는다. 출처의 Figure 2 의 가상 세잎매듭은 지표가 1 인 현과 −1 인 현을 가지므로 위의 필요조건을 만족하지 않는다. 이 항목은 그림이나 곡면 대신 면의 개수로 평면을 정의하고, (4)에서 가상 세잎매듭이 평면이 아니라는 것을 면을 세어 보인다."
   - ref: goussarov-polyak-viro-virtual-knots
     loc: "1.1–1.2, p. 2"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "V장 3절, Lemma V.3.9 의 증명 (i), p. 47"
     checked: original
     note: "출처는 연결된 교대 다이어그램이 평면을 나누는 영역의 개수가 교차점의 개수에 2 를 더한 것이라는 등식을 오일러 지표의 논법이라고만 적고 쓴다. 이 항목은 조각이 하나일 때의 이 등식을 평면의 정의로 삼는다."
+  - ref: kauffman-knot-diagrammatics
+    loc: "7절, p. 67"
+    checked: original
+    note: "출처는 방향이 있는 가우스 코드가 언제나 평면에 실현되지는 않으며, 그런 코드를 평면에 그리려 할 때 가상 교차점이 생긴다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
