@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "콤팩트 거리공간 위의 연속인 전사가 추이적인 것은 정확히 조밀한 궤도가 있을 때라고 증명 없이 적는다."
   - ref: teschl-ode-dynamical-systems
-    loc: "11.3절 On the definition of chaos, 'topologically transitive' 의 정의와 그 다음 문장 (p.296)"
+    loc: "11.3절 On the definition of chaos, 'topologically transitive' 의 정의와 그 다음 문장 (p.296), Problem 11.3 (p.298)"
     checked: original
-    note: "출처는 거꾸로의 방향, 곧 앞으로 가는 조밀한 궤도가 있으면 추이적이라는 것만 말한다."
+    note: "출처는 거꾸로의 방향, 곧 앞으로 가는 조밀한 궤도가 있으면 추이적이라는 것을 말하고 증명을 Problem 11.3 으로 남긴다. (2)의 한 방향이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

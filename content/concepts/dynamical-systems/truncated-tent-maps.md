@@ -20,7 +20,11 @@ sources:
   - ref: teschl-ode-dynamical-systems
     loc: "11.3절 On the definition of chaos, (11.12)–(11.14) 와 그 아래의 문단 (pp.297–298); 11.2절 Sarkovskii's theorem, Theorem 11.2 앞의 문단들 (p.295)"
     checked: original
-    note: "텐트 사상 (µ/2)(1 − |2x − 1|) 의 꼴은 출처 (11.12)와 같다. (2)는 출처의 (11.14)이고 출처는 확인이 어렵지 않다고만 적는다. (3)의 개수는 출처가 간격 1/2ⁿ 의 토막마다 Tⁿ(x) = x 의 해가 정확히 하나라고 적는 것과 같다. '로지스틱 사상과 주기 3'의 1 + 2√2 는 출처 p.295 의 말이고, 출처는 컴퓨터 대수 계산의 결과로 적는다."
+    note: "텐트 사상 (µ/2)(1 − |2x − 1|) 의 꼴은 출처 (11.12)와 같다. (2)는 출처의 (11.14)이고 출처는 확인이 어렵지 않다고만 적는다. (3)의 개수는 출처가 간격 1/2ⁿ 의 토막마다 Tⁿ(x) = x 의 해가 정확히 하나라고 적는 것과 같다. 참고 '로지스틱 사상과 주기 3'의 1 + 2√2 는 출처 p.295 의 말이고, 출처는 컴퓨터 대수 계산의 결과로 적는다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "12절 Entropy of classical dynamical systems, (12.16) (p.116)"
+    checked: original
+    note: "출처는 [0, 1) 위의 텐트 사상을 1 − |2x − 1| 과 두 조각의 식으로 쓴다. (1) 앞의 정의에서 μ = 2 로 둔 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

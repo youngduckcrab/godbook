@@ -17,6 +17,10 @@ sources:
     loc: "1.6절, (1.84) 와 그 설명, Problem 1.33 (p.31)"
     checked: original
     note: "출처는 고정점이 둘인 순증가이고 오목한 함수 P 에서 Pⁿ(x) 가 단조수열이고 극한이 고정점이라는 것을 보인다. (3)의 증명은 같은 생각(단조인 반복, 단조수렴정리, 극한은 고정점)을 오목하다는 가정 없이 닫힌구간 위의 단조증가인 연속함수에 쓴 것이다. (2)와 (4)의 증명은 이 사이트가 썼다."
+  - ref: lebl-basic-analysis
+    loc: "3.3.3소절 Exercises, Exercise 3.3.10 (p.137)"
+    checked: original
+    note: "연속함수 f : [0, 1] → [0, 1] 에 고정점이 있음을 보이라는 연습문제이다. (1)의 a = 0, b = 1 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

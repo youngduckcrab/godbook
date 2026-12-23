@@ -18,9 +18,9 @@ sources:
     checked: original
     note: "출처는 위상공간 위의 연속함수 f, g 에 대하여 fh = hg 인 연속 전사 h : Y → X 가 있으면 'topologically semiconjugate', h 가 위상동형사상이면 'topologically conjugate' 라 한다. (4)의 가정이 앞의 것이며, h 의 방향은 이 항목과 반대로 적혀 있다. 연속인 전사 전체에서 동치관계라는 것과 gⁿ = h⁻¹fⁿh 라는 것도 적는다."
   - ref: ruette-chaos-on-the-interval
-    loc: "1.2.4소절 Semi-conjugacy, conjugacy (p.4)"
+    loc: "1.2.4소절 Semi-conjugacy, conjugacy (p.4); 1.3.3소절 Rescaling (p.5)"
     checked: original
-    note: "출처는 콤팩트 거리공간에서 ϕ ∘ f = g ∘ ϕ 인 연속 전사 ϕ 를 'semi-conjugacy' 라 하고, 위상동형사상이면 'conjugate' 라 하며 동치관계라고 적는다. 미분에 관한 성질은 지켜지지 않을 수 있다고 덧붙인다."
+    note: "출처는 콤팩트 거리공간에서 ϕ ∘ f = g ∘ ϕ 인 연속 전사 ϕ 를 'semi-conjugacy' 라 하고, 위상동형사상이면 'conjugate' 라 하며 동치관계라고 적는다. 미분에 관한 성질은 지켜지지 않을 수 있다고 덧붙인다. 1.3.3소절은 일차함수로 하는 켤레를 'rescaling' 이라 부르고, 감소하는 일차함수이면 그래프가 반 바퀴 돌아간다고 적는다. 확인 질문 '이차함수의 모양 바꾸기'의 켤레도 일차함수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

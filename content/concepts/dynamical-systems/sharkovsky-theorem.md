@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처의 정리 (1)이 이 항목의 (1)이다. 홀수 주기와 주기 2 에 관한 세 사실을 f 의 2 의 거듭제곱 번 반복에 써서 조립하는 길이 같다. 출처의 정리는 콤팩트 구간에서 진술하고, 이 항목은 궤도의 양 끝으로 값을 자르는 1단계를 더해 아무 구간에서 진술한다. 출처는 한 번에 m 에서 m + 2 로 가며 f 의 주기로 옮기고, 이 항목은 홀수를 다 올린 뒤에 한 번 옮긴다."
   - ref: ruette-chaos-on-the-interval
-    loc: "3.3절, Theorem 3.13 (p.41); 3.3.2소절 Proof of Sharkovsky's Theorem (pp.45–46); 3.3.3소절, 첫 문단과 Definition 3.19 (p.46)"
+    loc: "3.3절, Theorem 3.13 과 그 앞의 Remarks on graph maps (p.41); 3.3.2소절 Proof of Sharkovsky's Theorem (pp.45–46); 3.3.3소절, 첫 문단과 Definition 3.19 (p.46)"
     checked: original
-    note: "출처의 증명도 2 의 거듭제곱을 떼어 세 경우로 나눈다. (2)는 출처가 Definition 3.19 앞에서 순서의 모양에서 나온다고 적는 것이고, 출처는 이 모양으로 구간 사상의 'type' 을 정의한다."
+    note: "출처의 증명도 2 의 거듭제곱을 떼어 세 경우로 나눈다. (2)는 출처가 Definition 3.19 앞에서 순서의 모양에서 나온다고 적는 것이고, 출처는 이 모양으로 구간 사상의 'type' 을 정의한다. 반례 '평면의 회전'처럼 회전에서 모든 점이 같은 주기를 갖는 예를 출처는 원의 1/n 바퀴 회전으로 든다(p.41)."
   - ref: teschl-ode-dynamical-systems
     loc: "11.2절 Sarkovskii's theorem, Theorem 11.2 (p.295)"
     checked: original
@@ -25,6 +25,10 @@ sources:
     loc: "Sharkovskii's theorem, 37E05-SharkovskiisTheorem.tex:56"
     checked: original
     note: "출처는 아무 구간 I 에서 ℝ 로 가는 연속함수로 진술하고 증명은 적지 않는다. 이 항목의 함수는 I 에서 I 로 간다."
+  - ref: dionne-numerical-analysis
+    loc: "부록 Logistic Map, discrete_dyn.tex:616–628"
+    checked: original
+    note: "출처는 ℝ 에서 ℝ 로 가는 연속함수로 (1)을 진술하고 증명은 적지 않는다. 앞선 수를 큰 쪽으로 보아 3 ≫ 5 로 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -17,6 +17,10 @@ sources:
     loc: "3장, Remark 3.24 (p.50)"
     checked: original
     note: "출처는 로지스틱 사상의 매개변수를 바꾸면 주기의 집합으로 가능한 모든 꼴이 나타난다는 것을 증명 없이 소개한다. 이 항목은 그 가운데 고정점만 있는 경우와 주기 2 가 생기는 경우를 다룬다."
+  - ref: dionne-numerical-analysis
+    loc: "부록 Elementary Concepts of Discrete Dynamical Systems, discrete_dyn.tex:87–98; Qualitative Study, discrete_dyn.tex:268–279; Logistic Map, discrete_dyn.tex:549–576"
+    checked: original
+    note: "출처는 μ = 3.4 에서 주기 2 인 두 점의 수치를 주고 그 궤도가 끌어당긴다는 것을 그래프로 읽는다. 적힌 값 0.45195878… 은 (2)의 식에서 나오는 0.45196324… 와 소수 넷째 자리까지 같다. 출처는 μ 가 3 을 넘으면 끌어당기는 주기 2 인 궤도가 나타난다는 것을 주기 배가의 일반 정리로 설명한다. 이 궤도가 끌어당기기를 그치는 값을 출처는 3.236… 으로 적는데(570행), (3)에서 얻는 값은 1 + √6 = 3.449… 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

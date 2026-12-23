@@ -14,6 +14,10 @@ sources:
     loc: "uniformly distributed, 11K06-UniformlyDistributed.tex:38–51; Weyl's criterion, 11K06-WeylsCriterion.tex:50–57"
     checked: original
     note: "출처에서 쓰는 것은 법 1 등분포의 정의와, x 가 무리수이면 {nx} 가 법 1로 등분포라는 예이다. 그것을 2 의 거듭제곱의 앞자리로 옮기는 (1)–(4)의 증명은 이 사이트가 썼다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "5.1절 Important Distributions, 소절 Benford Distribution (p.195–196), 연습문제 45 (p.204)"
+    checked: original
+    note: "출처는 자료의 첫째 자리 숫자가 k 일 비율로 log₁₀(k + 1) − log₁₀ k 를 주는 분포를 'Benford distribution' 이라 부른다. (4)의 극한값과 같은 수이다. 연습문제 45 의 (a)는 2 의 거듭제곱 처음 100개의 첫째 자리 숫자를 구해 이 분포와 견주라고 한다. 예시 '처음 10000개의 거듭제곱'이 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

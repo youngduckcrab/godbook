@@ -14,13 +14,17 @@ sources:
     checked: original
     note: "출처 Lemma 4 가 (5)이고, 끝점을 '마지막 점 c 와 그 뒤의 첫 점 d' 로 잡는 증명도 같다. Lemma 5 가 (6)의 둘째 문장이다. 출처는 마지막 구간에서 거꾸로 부분구간을 잡아 가고, 이 항목은 앞에서부터 줄여 가는 귀납법을 쓴다. 출처는 닫힌 부분구간 위의 최솟값과 최댓값이 있다는 것을 따로 적지 않고 쓰며, 이 항목은 그것을 (1)–(3)으로 진술하고 증명한다."
   - ref: teschl-ode-dynamical-systems
-    loc: "11.2절 Sarkovskii's theorem, Lemma 11.1 의 증명의 (i), (ii) (p.294), Problem 11.2 (p.295)"
+    loc: "11.2절 Sarkovskii's theorem, Lemma 11.1 의 증명의 (i), (ii) (p.294), Problem 11.2 (p.295); 11.1절 Period doubling, (11.6) (p.293)"
     checked: original
-    note: "출처의 (i)이 (5), (ii)가 (4)의 앞부분이다. 출처는 두 사실의 증명을 Problem 11.2 로 남긴다."
+    note: "출처의 (i)이 (5), (ii)가 (4)의 앞부분이다. 출처는 두 사실의 증명을 Problem 11.2 로 남긴다. 예시 '로지스틱 사상의 두 반쪽'의 두 점은 출처 (11.6)의 두 점에 μ = 4 를 넣은 것이다."
   - ref: ruette-chaos-on-the-interval
     loc: "1.4절 Chains of intervals and periodic points, Lemma 1.11, Definition 1.12, Lemma 1.13 과 그 증명 (pp.7–8)"
     checked: original
     note: "출처 Lemma 1.11 이 (4), Definition 1.12 의 'cover' 가 '덮는다', Lemma 1.13 의 (i), (ii)가 (6)이다. 출처의 귀납법도 앞에서부터 줄여 간다. 출처의 구간은 한 점일 수 있고, 이 항목의 닫힌구간은 [a, b] (a < b) 뿐이다."
+  - ref: lebl-basic-analysis
+    loc: "3.3.3소절 Exercises, Exercise 3.3.10 (p.137)"
+    checked: original
+    note: "연속함수 f : [0, 1] → [0, 1] 에 고정점이 있음을 보이라는 연습문제이다. (4)에서 J = [0, 1] 이고 f(J) ⊆ J 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

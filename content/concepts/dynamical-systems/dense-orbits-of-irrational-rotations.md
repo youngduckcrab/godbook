@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "출처는 무리수 회전이 모든 반복까지 추이적(totally transitive)이고 주기점이 없다고 증명 없이('one can show') 적고, 추이적인 구간 사상에 관한 정리를 그래프 위의 사상으로 넓힐 때 무리수 회전을 빼야 한다고 말한다. (4)와 (5)의 (b)는 그 가운데 회전 자신의 추이성만 다루며, 증명은 이 사이트가 썼다."
   - ref: mathlib4-dynamics
-    loc: "denseRange_zsmul_coe_iff, Topology/Instances/AddCircle/DenseSubgroup.lean:58–66; eq_empty_or_univ_of_smul_invariant_closed 와 isMinimal_iff_isClosed_smul_invariant, Dynamics/Minimal.lean:93–106"
+    loc: "denseRange_zsmul_coe_iff, Topology/Instances/AddCircle/DenseSubgroup.lean:59–66; eq_empty_or_univ_of_smul_invariant_closed 와 isMinimal_iff_isClosed_smul_invariant, Dynamics/Minimal.lean:93–106"
     checked: original
     note: "첫 정리는 둘레가 p 인 원에서 a 의 정수배 전체가 조밀한 것과 a/p 가 무리수인 것이 같은 말이라는 것이다. 출처는 음의 정수배도 함께 모으고, 이 항목의 궤도는 0 이상인 정수 번 돌린 것만 모은다. 출처의 증명은 실수의 덧셈 부분군이 조밀하거나 한 원소로 생성된다는 것을 쓰고, 이 항목의 증명은 디리클레 근사 정리로 짧은 걸음을 얻는 길이라 다르다. 둘째 파일은 모든 궤도가 조밀한 작용을 극소(minimal)라 하고, 그것이 닫힌 불변집합이 공집합과 전체뿐이라는 것과 같은 말임을 보인다. (5)의 (d)가 이 조건이다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "부록 C Ergodic theory, (C.3) (p.227), 각주 447 (p.228)"
+    checked: original
+    note: "출처의 각주는 한 점의 궤도가 원에서 조밀한 것과 각이 무리수인 것이 같은 말이라는 것을 크로네커의 정리라 부르고 증명은 적지 않는다. (2)와 (5)의 (a), (c)가 이것이다. 출처의 각은 라디안이라 무리수라는 조건은 그것을 2π 로 나눈 수에 대한 것으로 읽어야 하고, 같은 쪽 앞의 Proposition C.4 (p.227)는 그렇게 적는다."
+  - ref: lebl-basic-analysis-2
+    loc: "11.6.1소절 Exercises, Exercise 11.6.10 의 힌트 (p.177)"
+    checked: original
+    note: "출처는 e^{in} 의 열이 원에서 조밀하다는 것을 'Kronecker density theorem' 이라 부르고 증명 없이 쓰게 한다. 이 항목의 (2)에서 α = 1/(2π), z = 1, K = 1 로 둔 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

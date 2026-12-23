@@ -11,13 +11,17 @@ requires: [set, function, function-composition, image-and-preimage, injective-su
 proof: full
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "11.3절 On the definition of chaos, (11.12)–(11.14) (pp.297–298), Problem 11.4 (p.298)"
+    loc: "11.3절 On the definition of chaos, (11.12)–(11.14) (pp.297–298), Problem 11.4 (p.298); 11.2절 Sarkovskii's theorem, (11.7) (p.295)"
     checked: original
-    note: "(1), (2)와 그 증명의 길은 출처의 것이다. 출처는 T₂ⁿ 의 식 (11.14)를 'not hard to verify' 라고만 적고, 길이 2⁻ⁿ 인 구간마다 T₂ⁿ(x) = x 의 해가 하나 있다는 것에서 주기점의 조밀을, 작은 공이 그런 구간을 포함한다는 것에서 추이성을 얻는다. 민감성을 직접 보이는 것은 출처에서 연습('exercise')이고, 이 항목은 (2)의 마지막 문장으로 싣는다. (3)은 Problem 11.4 이다. 출처는 켤레 φ(x) = sin(πx/2)² 을 주고 위상동형사상이라는 것과 등식을 증명하라고 묻는다. 이 항목은 h(x) = (1 − cos(πx))/2 로 고쳐 써서 단조와 전단사를 코사인의 것으로 얻는다. (4)의 개수 2ⁿ 은 출처가 구간마다 해가 하나라고 한 것에서 나온다."
+    note: "(1), (2)와 그 증명의 길은 출처의 것이다. 출처는 T₂ⁿ 의 식 (11.14)를 'not hard to verify' 라고만 적고, 길이 2⁻ⁿ 인 구간마다 T₂ⁿ(x) = x 의 해가 하나 있다는 것에서 주기점의 조밀을, 작은 공이 그런 구간을 포함한다는 것에서 추이성을 얻는다. 민감성을 직접 보이는 것은 출처에서 연습('exercise')이고, 이 항목은 (2)의 마지막 문장으로 싣는다. (3)은 Problem 11.4 이다. 출처는 켤레 φ(x) = sin(πx/2)² 을 주고 위상동형사상이라는 것과 등식을 증명하라고 묻는다. 이 항목은 h(x) = (1 − cos(πx))/2 로 고쳐 써서 단조와 전단사를 코사인의 것으로 얻는다. (4)의 개수 2ⁿ 은 출처가 구간마다 해가 하나라고 한 것에서 나온다. 출처 p.295 는 μ = 4 인 로지스틱 사상의 주기 3 인 궤도가 둘이라고 컴퓨터 대수 계산의 결과로 적고 하나를 cos(π/9) 로 쓴다(11.7). 그것은 (4)의 분모가 9 인 집합이다."
   - ref: ruette-chaos-on-the-interval
-    loc: "2.1.2소절, Example 2.13 (pp.15–16)"
+    loc: "2.1.2소절, Example 2.13 (pp.15–16); 2.2절, Definition 2.26 (p.21); 7.1절, Proposition 7.2 (p.175)"
     checked: original
-    note: "출처는 기울기의 절댓값이 정수 p ≥ 2 인 사상 T_p 를 정하고 p = 2 인 것을 tent map 이라 부른다. 두 점 이상인 모든 구간 J 에 대하여 어떤 번호부터 모든 k 에서 T_p^k(J) = [0, 1] 임을 보인다. (2)의 첫 문장은 이것의 p = 2 인 경우를 열린집합으로 적은 것이다. 출처는 임계점의 상을 따라가고, 이 항목은 (1)의 조각을 쓴다."
+    note: "출처는 기울기의 절댓값이 정수 p ≥ 2 인 사상 T_p 를 정하고 p = 2 인 것을 tent map 이라 부른다. 두 점 이상인 모든 구간 J 에 대하여 어떤 번호부터 모든 k 에서 T_p^k(J) = [0, 1] 임을 보인다. (2)의 첫 문장은 이것의 p = 2 인 경우를 열린집합으로 적은 것이다. 출처는 임계점의 상을 따라가고, 이 항목은 (1)의 조각을 쓴다. 이 성질을 출처는 'locally eventually onto' 라 부른다(Definition 2.26). Proposition 7.2 에 의하면 구간 사상이 혼돈인지는 추이성만으로 정해진다. 이 항목은 주기점의 조밀을 (1)에서 직접 얻는다."
+  - ref: dionne-numerical-analysis
+    loc: "부록 Chaos, discrete_dyn.tex:741–745"
+    checked: original
+    note: "출처는 μ ≥ 4 인 로지스틱 사상이 [0, 1] 에 끝까지 머무는 점의 집합 위에서 혼돈이고 조밀한 궤도를 갖는다고 증명 없이 적는다. (3)의 마지막 문장은 μ = 4 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -10,13 +10,17 @@ summary: 로지스틱 사상 μx(1 − x) 의 모양과 고정점을 정리하�
 requires: [function, image-and-preimage, adding-or-removing-an-element, mathematical-induction, well-ordering-principle, real-number-arithmetic, real-order-axioms, order-properties-of-reals, absolute-value, power-of-a-real-number, sequence, limit-of-sequence, limits-preserve-inequalities, monotone-convergence-theorem, interval, real-valued-function, continuous-function, continuity-of-sum-and-product, extreme-value-theorem, intermediate-value-theorem, derivative, derivative-rules, derivative-of-power, differentiable-implies-continuous, derivative-and-monotonicity, continuity-preserves-convergence, continuity-agrees-with-analysis, convergence-in-metric-spaces, metric-space-is-hausdorff, iterates-of-a-map, attracting-and-repelling-fixed-points]
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "10.1절 The logistic equation, (10.7), (10.8) (p.280), 그림의 설명 (p.281); 10.2절 Fixed and periodic points (p.283), Problem 10.3, 10.4, 10.5 (p.284); 11.1절 Period doubling, (11.2), (11.3) (p.292), (11.4) (p.293), Problem 11.1 (p.294)"
+    loc: "10.1절 The logistic equation, (10.7), (10.8) (p.280), 그림의 설명 (p.281); 10.2절 Fixed and periodic points (p.283), Problem 10.3, 10.4, 10.5 (p.284); 11.1절 Period doubling, (11.2), (11.3) (p.292), (11.4), (11.6) (p.293), Problem 11.1 (p.294); 11.7절 Homoclinic orbits as source for chaos, 첫 문단들 (p.311)"
     checked: original
-    note: "출처의 기호 L_μ 가 이 항목의 lgs_μ 이다. 출처는 0 < μ < 1 에서 Lμⁿ(x) ≤ μⁿx 로 모든 점이 0 으로 간다는 것을 보이고(p.283), μ = 1 은 Problem 10.3 으로 둔다. (5)는 두 경우를 단조수열로 한꺼번에 증명한다. (6)은 출처 p.292–293 이 증명하는 주장이고, 2 < μ ≤ 3 일 때 [1/μ, p] 에서 두 번 반복을 보는 것과 (11.4)의 등식은 출처와 같다. 수렴을 얻는 길은 다르다. 출처는 (11.3), (11.4)의 비가 −1 과 1 사이에 있다는 것으로 결론을 내고, 이 항목은 두 번 반복이 그 구간을 자기 안으로 보내고 값을 줄이지 않는다는 것을 완전제곱으로 보인 뒤 단조수열의 극한을 쓴다. (7)은 출처 Problem 11.1 과 같은 식이고, 고정점의 판정 (4)는 Problem 10.4 가 묻는 것이다. (4)의 0 이 밀어낸다는 것의 μ = 4 인 경우는 Problem 10.5 에 있다."
+    note: "출처의 기호 L_μ 가 이 항목의 lgs_μ 이다. 출처는 0 < μ < 1 에서 Lμⁿ(x) ≤ μⁿx 로 모든 점이 0 으로 간다는 것을 보이고(p.283), μ = 1 은 Problem 10.3 으로 둔다. (5)는 두 경우를 단조수열로 한꺼번에 증명한다. (6)은 출처 p.292–293 이 증명하는 주장이고, 2 < μ ≤ 3 일 때 [1/μ, p] 에서 두 번 반복을 보는 것과 (11.4)의 등식은 출처와 같다. 수렴을 얻는 길은 다르다. 출처는 (11.3), (11.4)의 비가 −1 과 1 사이에 있다는 것으로 결론을 내고, 이 항목은 두 번 반복이 그 구간을 자기 안으로 보내고 값을 줄이지 않는다는 것을 완전제곱으로 보인 뒤 단조수열의 극한을 쓴다. (7)은 출처 Problem 11.1 과 같은 식이고, 고정점의 판정 (4)는 Problem 10.4 가 묻는 것이다. (4)의 0 이 밀어낸다는 것의 μ = 4 인 경우는 Problem 10.5 에 있다. 반례 'μ = 4 일 때 수렴하지 않는 궤도'의 두 점은 출처 (11.6)의 두 점에 μ = 4 를 넣은 것이다. 확인 질문 '구간 밖의 점'과 같은 발상으로, 출처 p.311 은 μ > 4 일 때 [0, 1] 밖의 점의 궤도가 −∞ 로 간다고 적는다."
   - ref: ruette-chaos-on-the-interval
     loc: "Introduction 의 첫 쪽 (p.iii); 1.2.1소절, Example 1.2 (p.2); 3장, Remark 3.24 (p.50)"
     checked: original
     note: "출처는 Introduction 에서 이 함수를 생태의 개체수 모형으로 소개하고, Example 1.2 에서 3x(1 − x) 의 반복을 그림으로 보인다. Remark 3.24 는 [0, 1] 위의 λx(1 − x), 0 ≤ λ ≤ 4 를 'logistic family' 라 부른다."
+  - ref: dionne-numerical-analysis
+    loc: "부록 Elementary Concepts of Discrete Dynamical Systems, discrete_dyn.tex:76–85; Qualitative Study, discrete_dyn.tex:243–251; Logistic Map, discrete_dyn.tex:549–553"
+    checked: original
+    note: "출처는 0 ≤ μ ≤ 4 이면 [0, 1] 이 자기 안으로 간다는 것과 두 고정점(76–85행), 0 과 (μ − 1)/μ 에서의 미분계수 μ 와 2 − μ 로 하는 판정(243–251행)을 적는다. (2)의 앞부분, (3), (4)와 같은 내용이다. μ < 3 이면 모든 반복이 (μ − 1)/μ 로 수렴한다고 증명 없이 적는데(549행), (5)와 (6)은 그것을 μ ≤ 1 인 경우와 1 < μ ≤ 3 인 경우로 나누고 끝점 0, 1 을 따로 다룬다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

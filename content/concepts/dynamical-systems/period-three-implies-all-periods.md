@@ -10,9 +10,9 @@ summary: 구간에서 자기 자신으로 가는 연속함수에 주기 3인 점
 requires: [set, subset, image-and-preimage, even-and-odd, divisibility, real-number-arithmetic, order-properties-of-reals, interval, continuous-function, intermediate-value-theorem, iterates-of-a-map, periodic-point-of-a-map, logistic-map, interval-covering-lemma]
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "11.2절 Sarkovskii's theorem, Lemma 11.1 과 그 증명 (pp.294–295)"
+    loc: "11.2절 Sarkovskii's theorem, Lemma 11.1 과 그 증명 (pp.294–295), (11.7) 과 그 아래 문단 (p.295)"
     checked: original
-    note: "출처 Lemma 11.1 이 (2)이고, [a, b] 와 [b, c] 를 I₀, I₁ 로 두어 I₁ 에 머물다가 (n − 1)번째 걸음에 I₀ 을 지나는 점을 찾는 증명도 같다. 출처는 주기 3인 궤도에서 바로 시작하고, 이 항목은 부등식 f³(a) ≤ a < f(a) < f²(a) 만 가정한 (1)을 먼저 증명한다. 출처의 'prime period' 가 이 사이트의 가장 작은 주기이다."
+    note: "출처 Lemma 11.1 이 (2)이고, [a, b] 와 [b, c] 를 I₀, I₁ 로 두어 I₁ 에 머물다가 (n − 1)번째 걸음에 I₀ 을 지나는 점을 찾는 증명도 같다. 출처는 주기 3인 궤도에서 바로 시작하고, 이 항목은 부등식 f³(a) ≤ a < f(a) < f²(a) 만 가정한 (1)을 먼저 증명한다. 출처의 'prime period' 가 이 사이트의 가장 작은 주기이다. (3)과 관련해 출처 p.295 는 로지스틱 사상이 μ ≥ 1 + 2√2 ≈ 3.828 에서 모든 주기의 궤도를 갖는다고 컴퓨터 대수 계산을 근거로 적는다. (3)의 μ = 3.9 는 이 범위에 들고, 이 항목은 (1)의 부등식을 손으로 확인해 얻는다."
   - ref: du-sharkovsky-proofs
     loc: "2절 Preliminary results, Lemma 6 (p.4)"
     checked: original
@@ -21,6 +21,10 @@ sources:
     loc: "3.3절 Sharkovsky's Theorem, Sharkovsky's order and type, Theorem 3.13 아래의 문단과 3.2절 끝의 Remarks on graph maps (p.41), Example 3.21 과 Figure 4 (p.47)"
     checked: original
     note: "출처는 주기 3 이면 모든 주기가 있다는 것을 리와 요크가 샤르콥스키의 결과를 모르는 채 다시 증명했다고 적는다. 예시 '세 점을 잇는 꺾은선'의 함수는 출처 Example 3.21 의 n = 1 인 함수(0 → 2 → 1 → 0)의 좌우와 위아래를 함께 뒤집고 1 만큼 옮긴 것이다. '원을 3분의 1바퀴 돌리기'처럼 원의 1/n 바퀴 회전에서 모든 점이 주기 n 이라는 것은 출처 p.41 에도 있다."
+  - ref: dionne-numerical-analysis
+    loc: "부록 Logistic Map, discrete_dyn.tex:630–647"
+    checked: original
+    note: "출처는 μ = 3.839… 에서 로지스틱 사상의 주기 3 인 궤도의 수치를 주고, 샤르콥스키 정리에 의해 모든 주기의 궤도가 있다고 적는다. (3)과 같은 결론을 다른 μ 에서 말한 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

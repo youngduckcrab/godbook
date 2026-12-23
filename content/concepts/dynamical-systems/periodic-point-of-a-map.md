@@ -22,9 +22,9 @@ sources:
     checked: original
     note: "출처의 형식 증명에서 (1)은 isPeriodicPt_iff_minimalPeriod_dvd, (2)의 '서로 다른 n개'와 '모든 점의 가장 작은 주기가 같다'는 iterate_injOn_Iio_minimalPeriod 와 minimalPeriod_apply_iterate, (4)는 minimalPeriod_iterate_eq_div_gcd 에 있다. 출처는 주기점이 아닌 점의 가장 작은 주기를 0 으로 정하지만, 이 항목은 주기점에만 가장 작은 주기를 정한다."
   - ref: ruette-chaos-on-the-interval
-    loc: "1.2.2소절 Trajectory, orbit, periodic point (pp.2–3); 3.2절 Periodic points and transitivity, 첫 문단 (p.36)"
+    loc: "1.2.2소절 Trajectory, orbit, periodic point (pp.2–3); 3.2절 Periodic points and transitivity, 첫 문단 (p.36); 3.3절 Sharkovsky's Theorem, Lemma 3.18 과 그 증명 (p.45)"
     checked: original
-    note: "출처의 'period' 는 가장 작은 주기를 뜻하고, (1)의 둘째 문장(fⁿ(x) = x 인 것은 정확히 n 이 주기의 배수일 때), 궤도가 서로 다른 p개의 점이라는 것, 주기 궤도의 모든 점의 주기가 같다는 것을 증명 없이 적는다. 출처 p.36 도 [0, 1] 위의 1 − x 를 예로 드는데, 묻는 것(주기점의 조밀)은 다르다."
+    note: "출처의 'period' 는 가장 작은 주기를 뜻하고, (1)의 둘째 문장(fⁿ(x) = x 인 것은 정확히 n 이 주기의 배수일 때), 궤도가 서로 다른 p개의 점이라는 것, 주기 궤도의 모든 점의 주기가 같다는 것을 증명 없이 적는다. 출처 p.36 도 [0, 1] 위의 1 − x 를 예로 드는데, 묻는 것(주기점의 조밀)은 다르다. Lemma 3.18 의 i)과 ii)가 이 항목의 (4)와 (5)이고, 증명도 최대공약수로 나눈 수를 써서 약수 관계를 따지는 길이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

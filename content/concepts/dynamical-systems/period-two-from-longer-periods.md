@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처의 (a)가 (1)이고 증명의 길이 같다. 점 v, b, z, y 의 이름도 출처를 따랐다. b 를 a₁ 다음의 점으로 잡는 것은 Remarks (1)이 말하는 두 가지 가운데 첫째이다. 출처는 v 를 [a₁, b] 에서 f(v) = b 인 점 가운데 아무것으로 두고, 이 항목은 그 가운데 첫 점으로 둔다. f²(v) < v 의 등호가 빠지는 까닭과 [y, v] 에서 f(x) > z 인 까닭은 출처에 적혀 있지 않아 이 항목이 채웠다."
   - ref: ruette-chaos-on-the-interval
-    loc: "3.3.2소절 Proof of Sharkovsky's Theorem, (3.8) (p.45); 3.2절 끝의 Remarks on graph maps (p.41); Example 3.22 (pp.48–49)"
+    loc: "3.3.2소절 Proof of Sharkovsky's Theorem, (3.8) (p.45); 3.2절 첫 문단 (p.36)과 끝의 Remarks on graph maps (p.41); Example 3.22 (pp.48–49)"
     checked: original
-    note: "출처의 (3.8)이 (1)이다. 출처는 주기 궤도의 유향그래프에서 짧은 순환을 찾아 증명한다. 예시 '1 → 3 → 2 → 4 → 1 인 꺾은선'의 함수는 출처 Example 3.22 의 square root 구성을 [0, 1] 위의 1 − x 에 δ = 1 로 쓴 함수의 좌우와 위아래를 함께 뒤집은 것이다. 원의 1/n 바퀴 회전에서 모든 점이 주기 n 이라는 것은 출처 p.41 에도 있다."
+    note: "출처의 (3.8)이 (1)이다. 출처는 주기 궤도의 유향그래프에서 짧은 순환을 찾아 증명한다. 예시 '1 → 3 → 2 → 4 → 1 인 꺾은선'의 함수는 출처 Example 3.22 의 square root 구성을 [0, 1] 위의 1 − x 에 δ = 1 로 쓴 함수의 좌우와 위아래를 함께 뒤집고 1 만큼 옮긴 것이다. 원의 1/n 바퀴 회전에서 모든 점이 주기 n 이라는 것은 출처 p.41 에도 있다. 반례 '주기 2에서 거꾸로 가기'의 함수 1 − x 는 출처 p.36 에도 다른 물음의 예로 나온다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

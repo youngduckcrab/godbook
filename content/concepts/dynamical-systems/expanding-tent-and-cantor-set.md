@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 μ = 3 이면 얻는 집합이 'precisely the Cantor middle-thirds set' 이라고 증명 없이 적고, 이어서 3진 전개로 Λ_n = {x : 처음 n 자리에 1 이 없다}를 연습(Problem 11.7)으로 남긴다. 이 항목은 3진 전개를 쓰지 않고, 칸토어의 삼분 집합의 정의(왼쪽 끝점의 재귀)에서 (1)의 두 식을 증명해 (2)를 얻는다. 출처의 Λ_n 은 이 항목의 K_n 이다. (3)은 출처의 Theorem 11.5 를 μ = 3 에 쓴 것이고, 출처는 두 점 이상의 구간을 포함하지 않고 고립점이 없는 콤팩트 집합을 모두 Cantor set 이라 부른다."
   - ref: ruette-chaos-on-the-interval
-    loc: "8.6절 Cantor set, Example 8.59 와 그림 (p.198)"
+    loc: "8.6절 Cantor set, Proposition 8.57 (p.197), Example 8.59 와 그림 (p.198), Example 8.60 (pp.198–199), Theorem 8.62 (p.199)"
     checked: original
-    note: "출처는 구간을 삼등분해 가운데 열린구간을 빼는 일을 되풀이해 K_n 과 그 교집합 K 를 만들고 triadic Cantor set 이라 부른다. 이 항목의 C_n 과 같은 방법이다. K 가 Cantor set 이라는 것은 보일 수 있다고만 적는다."
+    note: "출처는 구간을 삼등분해 가운데 열린구간을 빼는 일을 되풀이해 K_n 과 그 교집합 K 를 만들고 triadic Cantor set 이라 부른다. 이 항목의 C_n 과 같은 방법이다. K 가 Cantor set 이라는 것은 보일 수 있다고만 적는다. 비가산이라는 것은 Proposition 8.57 에서, 두 글자의 무한 열의 공간과 위상동형이라는 것은 Theorem 8.62 에서 모든 Cantor set 에 대해 진술한다. 예시 '다른 기울기에서 얻는 집합'처럼 남기는 길이의 비를 1/2 보다 작은 다른 수로 바꾼 집합들을 Example 8.60 끝에서 말한다."
   - ref: lebl-basic-analysis-2
-    loc: "10.3.2 소절, Example 10.3.8 (p.113), Exercise 10.3.10 (p.115)"
+    loc: "10.3.2 소절, Example 10.3.8 (p.113), 10.3.4 소절, Exercise 10.3.10 (p.115), Exercise 10.3.11 (p.116)"
     checked: original
-    note: "출처는 칸토어 집합이 [0, 1] 과 일대일 대응하고 가산이 아니라는 것을 연습문제로 남긴다. (3)의 비가산은 이 가운데 뒤의 것이다."
+    note: "출처는 칸토어 집합이 [0, 1] 과 일대일 대응하고 가산이 아니라는 것을 연습문제로 남긴다. (3)의 비가산은 이 가운데 뒤의 것이다. 외측도가 0 이라는 것은 Exercise 10.3.10 의 c), 구간을 포함하지 않는다는 것은 Exercise 10.3.11 이 묻는다. 참고 '영집합이면서 비가산인 집합'이 모은 세 사실이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

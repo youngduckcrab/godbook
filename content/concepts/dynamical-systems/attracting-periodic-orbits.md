@@ -13,6 +13,10 @@ sources:
     loc: "10.2절 Fixed and periodic points, 'attracting' 과 'repelling' 의 정의와 그 아래 문단, Theorem 10.1 (p.283), (10.17) (p.284); 11.1절 Period doubling, (11.6) 아래 문단 (p.293)"
     checked: original
     note: "출처 Theorem 10.1 은 ℝⁿ 의 열린집합 위의 연속미분가능한 함수의 주기점을 미분의 고윳값으로 판정하고, (10.17)에서 연쇄법칙으로 fⁿ 의 미분을 궤도를 따라 곱한 것으로 적는다. (1), (3), (4)의 판정은 그 n = 1 차원 경우이고 가정은 궤도의 점에서의 미분가능뿐이다. 출처는 주기 궤도의 한 점이 끌어당기면(밀어내면) 나머지 점도 그렇다는 것을 보이라고 독자에게 맡긴다. (5)가 끌어당기는 쪽이다. 밀어낸다는 말의 정의가 출처와 달라서, 이 항목은 모든 점이 밀어낼 때를 밀어내는 주기 궤도라 한다. 출처는 'multipliers' 를 주기 선형계의 플로케 이론(p.93)에서 다른 것의 이름으로 쓴다."
+  - ref: dionne-numerical-analysis
+    loc: "부록 Elementary Concepts of Discrete Dynamical Systems, discrete_dyn.tex:165–203; Qualitative Study, discrete_dyn.tex:255–279"
+    checked: original
+    note: "출처는 연속인 역함수가 있는 연속함수에서 주기 궤도의 안정성이 궤도의 어느 점으로 보아도 같다는 것을 증명한다(173–203행). (5)와 닮은 물음이고, 이 항목은 역함수를 가정하지 않는다. 출처는 고정점의 판정을 f 의 n 번 반복에 써서 주기점을 판정하고(261–266행), μ = 3.4 인 로지스틱 사상의 주기 2 인 점을 예로 든다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

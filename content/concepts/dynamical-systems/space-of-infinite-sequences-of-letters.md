@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 N ≥ 2 인 글자 0, …, N − 1 을 쓰고 번호를 0 부터 매기며, 거리를 |xₙ − yₙ|/Nⁿ 의 합으로 준다(N = 2 인 경우가 (11.24)). 이 항목은 글자를 1, …, N, 번호를 1 부터로 하고 처음 갈라지는 자리의 역수를 거리로 준다. 출처의 Lemma 11.6 이 (2)에 대응한다. 콤팩트라는 것을 출처는 부분수열을 거듭 골라 보이고, 이 항목은 유한 개로 덮이지 않는 낱말에 가장 작은 글자를 붙여 나가 보인다. 고립점이 없다는 것은 출처의 Lemma 11.7 의 'perfect' 이고, 비가산이라는 것은 출처가 (11.27) 바로 뒤에서 까닭을 묻는 물음으로 적는다."
   - ref: ruette-chaos-on-the-interval
-    loc: "5장, Definition 5.13 (p.113); 8장 부록, Definition 8.29 (p.194)"
+    loc: "5장, Definition 5.13 (p.113); 8장 부록, Definition 8.29 (p.194), Proposition 8.57 (p.197), Example 8.58 (p.198)"
     checked: original
-    note: "출처는 글자 0, 1 의 무한 열 전체에 곱위상을 주고 콤팩트 거리공간이라고 적는다. Definition 8.29 의 기저(처음 k 개의 자리에만 조건을 둔 집합)는 글자가 유한 개이고 이산위상을 가질 때 이 항목의 집합 [w] 들의 합집합으로 되어 있다."
+    note: "출처는 글자 0, 1 의 무한 열 전체에 곱위상을 주고 콤팩트 거리공간이라고 적는다. Definition 8.29 의 기저(처음 k 개의 자리에만 조건을 둔 집합)는 글자가 유한 개이고 이산위상을 가질 때 이 항목의 집합 [w] 들의 합집합으로 되어 있다. Example 8.58 은 이 공간이 'Cantor set', 곧 콤팩트이고 고립점이 없으며 완전히 비연결인 공간이라고 적고, Proposition 8.57 은 완비 거리공간의 공집합이 아닌 닫힌 부분집합에 고립점이 없으면 비가산이라고 진술한다. (5)와 (7)의 N = 2 인 경우이다."
+  - ref: open-logic-project-text
+    loc: "Non-enumerable Sets, content/sets-functions-relations/size-of-sets/non-enumerability.tex:43–137"
+    checked: original
+    note: "출처는 0 과 1 의 무한 열 전체의 집합이 비가산이라는 것을 대각선 논법으로 증명한다. (7)의 N = 2 인 경우이고, 이 항목은 고립점이 없는 가분 완비 거리공간에 베어 범주 정리를 써서 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

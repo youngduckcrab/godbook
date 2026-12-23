@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 (1)을 e(x) = exp(2πix) 로 써서 진술하고(37–42행) 증명은 적지 않는다. 이어서 이 판정법이 등분포의 문제를 지수합을 어림하는 문제로 바꾼다고 적고, 지수함수의 곱셈 성질 때문에 문제가 쉬워지는 일이 많다고 적는다(44–48행). (2), (3)과 여기의 증명은 이 사이트가 썼다."
   - ref: garaev-uniform-distribution
-    loc: "1절 Introduction, pp.1–2; 3절 Remarks, pp.8–10"
+    loc: "1절 Introduction, pp.1–2; 3절 Remarks, pp.8–10 (3절은 p.7 끝에서 시작한다)"
     checked: original
     note: "출처는 '0 이 아닌 모든 정수 h 에서 평균이 0 으로 가면 등분포'를 바일 판정법의 'most nontrivial part' 라 부르고(p.1), 거꾸로도 성립한다고 적는다(p.2). 출처의 등분포는 구간에 대하여 고른 꼴이다. 3절(pp.8–10)은 삼각다항식의 근사를 쓰지 않고, 항을 유리수로 바꾼 뒤 합동식의 해를 유한 지수합으로 세는 초등적인 증명을 준다. 여기의 증명은 그것과 달리 삼각다항식의 조밀성을 쓴다."
 status: reviewed

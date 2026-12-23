@@ -10,13 +10,13 @@ summary: 공집합이 아닌 어느 두 열린집합 U, V 에 대해서도 U 의
 requires: [set, metric-space-is-hausdorff, continuous-image-of-compact, set-operations, function, function-composition, image-and-preimage, preimage-and-set-operations, injective-surjective-bijective, mathematical-induction, finite-set, subset-of-finite-set, well-ordering-principle, family-of-sets, sequence-of-sets, topological-space, closed-set, neighborhood, topology-examples, continuous-map, hausdorff-space, cluster-point-in-a-space, dense-subset, closure-by-neighborhoods, iterates-of-a-map, periodic-point-of-a-map, space-of-infinite-sequences-of-letters, shift-map, topological-conjugacy]
 sources:
   - ref: ruette-chaos-on-the-interval
-    loc: "2.1.1소절 Definitions, Definition 2.1, Proposition 2.3 (pp.11–12)"
+    loc: "2.1.1소절 Definitions, Definition 2.1, Proposition 2.3, Lemma 2.4 (pp.11–12); 2.2절 Accessible endpoints and mixing, Definition 2.26, Lemma 2.28 (pp.21–22); 5.3절, Proposition 5.15 의 증명 (p.116)"
     checked: original
-    note: "출처의 정의도 n ≥ 0 이고, 공간은 콤팩트 거리공간이다. (1)은 출처의 증명 첫머리에, (2)는 Proposition 2.3 의 ii), (3)은 i)의 마지막 문장(유한하거나 고립점이 없다)과 그 증명에 있다. 출처의 (3)의 증명은 궤도가 조밀한 점의 집합이 조밀하다는 것을 먼저 쓰지만, 이 항목은 그것 없이 고립점 하나에서 바로 시작한다. 이 항목은 (2)와 (3)을 T₁ 공간에서 진술한다."
+    note: "출처의 정의도 n ≥ 0 이고, 공간은 콤팩트 거리공간이다. (1)은 출처의 증명 첫머리에, (2)는 Proposition 2.3 의 ii), (3)은 i)의 마지막 문장(유한하거나 고립점이 없다)과 그 증명에 있다. 출처의 (3)의 증명은 궤도가 조밀한 점의 집합이 조밀하다는 것을 먼저 쓰지만, 이 항목은 그것 없이 고립점 하나에서 바로 시작한다. 이 항목은 (2)와 (3)을 T₁ 공간에서 진술한다. Lemma 2.4 의 ii)는 추이적인 구간 사상이 전사라는 것으로, 확인 질문 '추이적인 함수와 전사'의 닫힌구간인 경우이다. 두 글자의 이동 사상이 추이적이라는 것은 출처 p.116 에 증명 없이 있다. (7)의 둘째 문장이 말하는 성질, 곧 공집합이 아닌 모든 열린집합 U 의 어떤 상 fⁿ(U) 이 전체라는 것은 출처의 'locally eventually onto' 와 같은 말이다(Definition 2.26, Lemma 2.28)."
   - ref: teschl-ode-dynamical-systems
-    loc: "11.3절 On the definition of chaos, transitive 의 정의와 마지막 문단 (p.296), Problem 11.3 (p.298)"
+    loc: "11.3절 On the definition of chaos, 'topologically transitive' 의 정의와 데바니의 정의 다음 문장 (p.296), Problem 11.3 (p.298)"
     checked: original
-    note: "출처는 n ∈ ℕ 으로 정의한다. (4)가 하우스도르프 공간에서 이 차이가 없음을 준다. 출처의 Problem 11.3 은 앞으로 가는 조밀한 궤도가 있는 닫힌 불변집합이 추이적임을 보이라는 문제로, 고립점에 관한 조건은 적혀 있지 않다. 반례 '고립점이 있을 때의 조밀한 궤도'가 그 조건이 필요함을 보인다. 유한하고 추이적이면 주기 궤도 하나라는 것은 p.296 의 마지막 문단에 증명 없이 있다. 이동 사상에 관한 (7)을 출처는 Lemma 11.9 (p.303)의 조밀한 궤도에서 얻는다."
+    note: "출처는 n ∈ ℕ 으로 정의한다. (4)가 하우스도르프 공간에서 이 차이가 없음을 준다. 출처의 Problem 11.3 은 앞으로 가는 조밀한 궤도가 있는 닫힌 불변집합이 추이적임을 보이라는 문제로, 고립점에 관한 조건은 적혀 있지 않다. 반례 '고립점이 있을 때의 조밀한 궤도'가 그 조건이 필요함을 보인다. 유한하고 추이적이면 주기 궤도 하나라는 것은 p.296 의 데바니의 정의 바로 뒤에 증명 없이 있다. 이동 사상에 관한 (7)을 출처는 Lemma 11.9 (p.303)의 조밀한 궤도에서 얻는다."
   - ref: planetmath-dynamical-systems
     loc: "topologically transitive, 37B99-TopologicallyTransitive.tex:49–57"
     checked: original

@@ -14,6 +14,10 @@ sources:
     loc: "Weyl's criterion, 11K06-WeylsCriterion.tex:50–57"
     checked: original
     note: "출처는 바일 판정법의 예로 x 가 무리수이면 {nx} 가 법 1로 등분포라는 것을 들고, |Σ_{n=1}^{N} e(knx)| ≤ 2/|e(kx) − 1| 로 증명한다(여기서 e(x) = exp(2πix)). (1)의 부등식과 (2)의 β = 0 인 경우의 증명이 이것이다. 분모가 0 이 아닌 까닭으로 출처도 x 가 무리수이면 e(kx) ≠ 1 이라는 것을 든다. 이 항목은 β 를 더한 수열과 α 가 유리수인 경우를 함께 적었다. (4)는 연속함수의 평균에 관한 '법 1로 등분포인 수열'의 (4)를 원의 회전의 말로 옮긴 것이고, 증명은 이 사이트가 썼다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "부록 C Ergodic theory, Proposition C.4 (p.227)와 그 증명 (p.229), Theorem C.19, Corollary C.21 (p.232)"
+    checked: original
+    note: "출처는 α/(2π) 가 무리수일 때 회전이 에르고딕임을 푸리에 급수로 보이고, 에르고딕이면 적분가능한 함수를 궤도를 따라 평균한 것이 거의 모든 점에서 공간의 평균과 같다고 적는다. (4)와 같은 꼴의 등식이다. (4)는 연속함수에 대하여 모든 점에서 성립한다는 것이고 바일 판정법으로 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

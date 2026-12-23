@@ -11,13 +11,17 @@ requires: [fermats-little-theorem, set, function, number-of-functions, image-and
 proof: full
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "11.4절 Cantor sets and the tent map, (11.25) (p.300); 11.5절 Symbolic dynamics, (11.29), (11.30), Lemma 11.8, Lemma 11.9 (p.303), Problem 11.10 (p.306)"
+    loc: "11.4절 Cantor sets and the tent map, (11.25) (p.300); 11.5절 Symbolic dynamics, (11.29), (11.30), Lemma 11.8, Lemma 11.9 (p.303), Problem 11.10 (p.306); 11.5절, Lemma 11.10 (p.304)"
     checked: original
-    note: "출처의 σ 가 이 항목의 shift 이다. 출처는 거리가 달라 (11.30)의 상수가 N 이고, 이 항목의 거리로는 상수가 2 이다. Lemma 11.8 은 σⁿ(x) = x 의 해가 Nⁿ 개라는 것과 주기점의 조밀을 보인다. 조밀한 궤도를 출처의 Lemma 11.9 는 길이 1, 2, 3, … 의 낱말을 모두 차례로 이어 붙여 만들고, 이 항목은 명시한 조밀한 수열의 항에서 점점 긴 앞부분을 잘라 이어 붙인다. 출처의 열은 예시 '낱말을 사전 순서로 이어 붙인 열'에 있다. Problem 11.10 은 fⁿ 의 고정점의 개수를 모아 만든 급수를 묻는 문제이다."
+    note: "출처의 σ 가 이 항목의 shift 이다. 출처는 거리가 달라 (11.30)의 상수가 N 이고, 이 항목의 거리로는 상수가 2 이다. Lemma 11.8 은 σⁿ(x) = x 의 해가 Nⁿ 개라는 것과 주기점의 조밀을 보인다. 조밀한 궤도를 출처의 Lemma 11.9 는 길이 1, 2, 3, … 의 낱말을 모두 차례로 이어 붙여 만들고, 이 항목은 명시한 조밀한 수열의 항에서 점점 긴 앞부분을 잘라 이어 붙인다. 출처의 열은 예시 '낱말을 사전 순서로 이어 붙인 열'에 있다. (4)와 같은 셈을 출처는 이어 놓을 수 있는 글자의 짝을 행렬 A 로 제한한 열에도 하여, Lemma 11.10 에서 그 개수를 Aⁿ 의 대각합으로 적는다. Problem 11.10 은 fⁿ 의 고정점의 개수를 계수로 하는 급수의 지수함수로 제타 함수를 정하고, 그런 제한된 이동 사상에서 그것이 1/det(I − zA) 임을 보이라고 한다."
   - ref: ruette-chaos-on-the-interval
     loc: "5장, Definition 5.13 (p.113)"
     checked: original
     note: "글자가 0, 1 둘일 때의 이동 사상을 'full shift on two letters' 라 부른다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "12절 Entropy of classical dynamical systems, (12.6) (p.114)"
+    checked: original
+    note: "출처는 유한집합 A 의 원소의 무한 열에서 (Ss)ₙ = sₙ₊₁ 로 정한 S 를 'unilateral shift' 라 부른다. 번호가 0 부터인 것만 다르다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

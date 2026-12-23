@@ -18,6 +18,14 @@ sources:
     loc: "5.3절 Positive entropy maps are Li-Yorke chaotic, Definition 5.13 (p.113), Proposition 5.15 (p.114)"
     checked: original
     note: "출처는 서로소인 두 닫힌구간이 저마다 둘의 합집합을 덮는 구간 사상(strict horseshoe)에서, 늘어난다는 가정 없이 한쪽 방향의 켤레(semi-conjugacy)를 두 글자의 이동 사상으로 만든다. 그 함수는 가산집합 밖에서 단사이다. (1)의 구간 J_w 와 같은 성질을 갖는 닫힌구간의 족 (5.5)–(5.7)을 쓴다. 이 항목은 (나)를 가정해 위상 켤레를 얻는다."
+  - ref: dionne-numerical-analysis
+    loc: "부록 Logistic Map, discrete_dyn.tex:649–696; Chaos, discrete_dyn.tex:741–745, 766–769"
+    checked: original
+    note: "출처는 μ > 4 인 로지스틱 사상에서 n 번까지만 [0, 1] 에 머무는 점의 집합을 빼 나가 끝까지 머무는 점의 집합을 만들고, 그것이 칸토어 집합이고 그 위에서 함수가 혼돈이라고 증명 없이 적는다. 빠진 점의 궤도는 −∞ 로 간다고 적는다. (5)의 조건 μ > 2 + √5 는 출처 768행에 'repelling hyperbolic set' 이 되는 조건으로 나온다. 참고 '매개수가 4 와 2 + √5 사이인 로지스틱 사상'이 다루지 않는다고 한 범위도 출처의 진술에는 들어 있다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "12절 Entropy of classical dynamical systems, (12.5)–(12.7) (p.114), (12.16)–(12.21) (p.116)"
+    checked: original
+    note: "출처는 공간을 유한 개의 조각으로 나누고 점마다 걸음마다 든 조각의 이름을 적은 열을 대응시켜, 이동 사상과의 등식 (12.7)을 얻는다. 여정과 같은 구성이다. 기울기 2 인 텐트 사상에서는 그 대응이 분모가 2 의 거듭제곱인 점들을 빼면 전단사라고 적는다. 반례 '두 구간이 한 점에서 만나는 경우'와 같은 함수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

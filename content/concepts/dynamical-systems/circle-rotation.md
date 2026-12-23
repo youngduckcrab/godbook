@@ -11,13 +11,13 @@ requires: [injective-surjective-bijective, inverse-function, function-compositio
 proof: full
 sources:
   - ref: ruette-chaos-on-the-interval
-    loc: "2.1.5소절 Transitivity vs. mixing – summary theorems, Definition 2.22 (p.20); 2.3절 Sensitivity to initial conditions (p.32)"
+    loc: "2.1.5소절 Transitivity vs. mixing – summary theorems, Definition 2.22 (p.20); 2.3절 Sensitivity to initial conditions (p.32); 3.2절 끝의 Remarks on graph maps (p.41)"
     checked: original
-    note: "출처는 원을 ℝ/ℤ 로 두고 회전을 'x + α mod 1' 로 정한다. 이 항목은 원을 절댓값이 1 인 복소수의 집합 𝕋 로 두고, ℝ/ℤ 와의 관계를 (6)에 적는다. 출처는 α 가 기약분수 p/q 이면 모든 점이 주기 q 이고 q 번 반복이 항등함수라는 것을 'it is clear' 라 하고, α 가 무리수이면 주기점이 없다고 적는다. 이것이 (4)와 (5)이고, 증명은 이 사이트가 썼다. p.32 는 회전이 민감하지 않다는 것을 까닭 없이 쓴다('Since a rotation is not sensitive')."
+    note: "출처는 원을 ℝ/ℤ 로 두고 회전을 'x + α mod 1' 로 정한다. 이 항목은 원을 절댓값이 1 인 복소수의 집합 𝕋 로 두고, ℝ/ℤ 와의 관계를 (6)에 적는다. 출처는 α 가 기약분수 p/q 이면 모든 점이 주기 q 이고 q 번 반복이 항등함수라는 것을 'it is clear' 라 하고, α 가 무리수이면 주기점이 없다고 적는다. 이것이 (4)와 (5)이고, 증명은 이 사이트가 썼다. p.32 는 회전이 민감하지 않다는 것을 까닭 없이 쓴다('Since a rotation is not sensitive'). p.41 은 원의 1/n 바퀴 회전을 모든 점이 주기 n 인 예로 든다."
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "부록 C Ergodic theory, (C.1)–(C.3) (p.227)"
+    loc: "부록 C Ergodic theory, (C.1)–(C.4) (p.227)"
     checked: original
-    note: "출처는 원 {z ∈ ℂ : |z| = 1} 위의 회전을 z 에 exp(iα) 를 곱하는 함수로 정한다. 출처의 α 는 라디안으로 잰 각이라 이 항목의 2πα 에 해당한다."
+    note: "출처는 원 {z ∈ ℂ : |z| = 1} 위의 회전을 z 에 exp(iα) 를 곱하는 함수로 정한다. 출처의 α 는 라디안으로 잰 각이라 이 항목의 2πα 에 해당한다. 반례 '각을 두 배로 하는 사상'은 출처 (C.4)의 z 를 zᵖ 로 보내는 함수에서 p = 2 인 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
