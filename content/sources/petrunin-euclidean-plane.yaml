@@ -1,0 +1,10 @@
+type: book
+authors: [Anton Petrunin]
+title: "Euclidean plane and its relatives: A minimalist introduction"
+edition: arXiv:1302.1630v25
+year: 2025
+url: https://arxiv.org/abs/1302.1630
+arxiv: "1302.1630"
+access: open
+license: CC BY-SA 4.0
+note: "거리공간을 바탕으로 한 공리로 유클리드 평면과 중립 평면, 쌍곡평면을 다루는 교재이다. 판권 문단(PDF 2쪽)에 CC BY-SA 4.0 이 적혀 있다. PDF(199쪽, sha256 36200e390898610292cb7c2557fbb29f885a97465b86fb91afff89f4f47b7f90)를 기준으로 삼고, 인쇄 쪽 번호는 PDF 쪽 번호와 같다. 이 사이트의 loc 은 '<장 번호> <장 제목>, <절 문자> <절 제목>, <번호 이름>, p.<쪽>' 꼴로 적는다. 쌍곡평면은 12장에서 원판 모형으로 정의하고, 두 점의 거리는 이상점과의 교차비의 로그, 직선은 단위원에 수직인 원이나 직선의 원판 안의 부분이다."

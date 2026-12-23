@@ -1,0 +1,10 @@
+type: book
+authors: [Bruno Martelli]
+title: "An Introduction to Geometric Topology"
+edition: arXiv:1610.02592v3
+year: 2022
+url: https://arxiv.org/abs/1610.02592
+arxiv: "1610.02592"
+access: open
+license: CC BY-NC-SA 4.0
+note: "3차원 다양체와 쌍곡기하의 교재이다. 이 사이트는 2장(쌍곡공간)과 3장(쌍곡다양체)의 앞부분을 쓴다. PDF(494쪽, sha256 81020523d7d2bc1adc694fb1b57e0a88fde37b3af5779b4043d56a8ef3a2fe32)를 기준으로 삼고, 인쇄 쪽 = PDF 쪽 − 8 이다(2장 첫 절이 인쇄 45쪽, PDF 53쪽). 이 사이트의 loc 은 '<소절 번호> <소절 제목>, <번호 이름>, p.<인쇄 쪽>' 꼴로 적는다. 책의 쌍곡공간은 로렌츠 스칼라곱의 쌍곡면 모형이고 리만 계량을 쓴다."
