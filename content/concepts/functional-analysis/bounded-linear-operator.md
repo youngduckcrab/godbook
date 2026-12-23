@@ -10,17 +10,21 @@ summary: 노름공간 사이의 선형사상 가운데 벡터의 크기를 정�
 requires: [normed-space, linear-maps-over-a-field, matrices-and-linear-maps-over-a-field, vector-space-over-a-field, span-and-independence-over-a-field, bounded-maps-and-uniform-metric, compact-metric-closed-and-bounded, upper-bound-and-supremum, least-upper-bound-property, lipschitz-map, continuity-in-metric-spaces, uniformly-continuous-map, continuous-map, topology-examples, sequence-in-a-space, convergence-in-metric-spaces, closed-set, open-set-in-metric-space, operator-norm, space-of-bounded-functions-is-banach, order-properties-of-reals]
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.3 The dual of a Banach space, L(X, Y) 의 정의 (p.60)"
+    loc: "3.3 The dual of a Banach space, L(X, Y) 의 정의 (p.60); Proposition 3.2 (p.57)"
     checked: original
-    note: "출처는 바나흐 공간 X, Y 사이의 유계인 선형사상 전체를 L(X, Y) 로 쓰고 작용소 노름을 준다. 작용소 노름의 식과, 유계인 것과 연속인 것이 같다는 것은 이 자리에서 따로 적지 않고 쓴다. 노름이 상한 sup‖l(x)‖(‖x‖ = 1)이라는 것은 범함수의 경우로 Proposition 3.2 의 증명(p.57)에 나온다. 이 항목은 완비를 가정하지 않고, 영공간에서도 뜻이 있도록 ‖x‖ ≤ 1 인 벡터에서 상한을 잡는다."
+    note: "출처는 바나흐 공간 X, Y 사이의 유계인 선형사상 전체를 L(X, Y) 로 쓰고 작용소 노름을 준다. 작용소 노름의 식과, 유계인 것과 연속인 것이 같다는 것은 이 자리에서 따로 적지 않고 쓴다. 노름이 ‖x‖ = 1 인 x 에서의 |l(x)| 의 상한이라는 것은 범함수의 경우로 Proposition 3.2 의 증명(p.57)에 나온다. 이 항목은 완비를 가정하지 않고, 영공간에서도 뜻이 있도록 ‖x‖ ≤ 1 인 벡터에서 상한을 잡는다. Proposition 3.2 는 하멜 기저를 써서 무한차원 힐베르트 공간 위의 유계가 아닌 선형 범함수를 만든다."
   - ref: lebl-basic-analysis-2
     loc: "8.2 Analysis with vector spaces, Definition 8.2.3 과 그 뒤 (p.21–22), Proposition 8.2.4 (p.22–23)"
     checked: original
-    note: "출처는 작용소 노름을 ‖x‖ = 1 인 x 에서의 ‖Ax‖ 의 상한으로 정하고 값이 ∞ 인 것을 허락하며, ‖Ax‖ ≤ ‖A‖‖x‖ 와 가장 작은 상수라는 것을 적는다. (2)와 (3)이 이것이다. 작용소 노름이 유한한 것과 연속인 것이 같다는 것은 증명 없이 적고, 유한차원인 정의역에서 립시츠라는 것을 증명한다. 이 항목은 ∞ 를 쓰지 않고 유계인 경우에만 노름을 정한다. '점에서의 값을 읽는 범함수'와 발상이 같은 예로 f 를 f(0) 으로 보내는 사상의 노름이 1 이라는 것(p.22), '다항함수의 미분'과 발상이 같은 예로 sin(nt) 의 미분(p.22)과 Exercise 8.2.11(p.32, 다항식의 계수의 최댓값 노름과 미분)이 있다."
+    note: "출처는 작용소 노름을 ‖x‖ = 1 인 x 에서의 ‖Ax‖ 의 상한으로 정하고 값이 ∞ 인 것을 허락하며, ‖Ax‖ ≤ ‖A‖‖x‖ 와 가장 작은 상수라는 것을 적는다. (2)와 (3)이 이것이다. 작용소 노름이 유한한 것과 연속인 것이 같다는 것은 증명 없이 적고, 유한차원인 정의역에서 노름이 유한하고 립시츠라는 것(Proposition 8.2.4)은 정의역이 유클리드 공간일 때만 본문에서 증명하고 나머지는 Exercise 8.2.12 로 돌린다. 이 항목은 ∞ 를 쓰지 않고 유계인 경우에만 노름을 정한다. '점에서의 값을 읽는 범함수'와 발상이 같은 예로 f 를 f(0) 으로 보내는 사상의 노름이 1 이라는 것(p.22), '다항함수의 미분'과 발상이 같은 예로 sin(nt) 의 미분(p.22)과 Exercise 8.2.11(p.32, 다항식의 계수의 최댓값 노름과 미분)이 있다."
   - ref: blackadar-farah-karagila-hilbert-spaces
-    loc: "2절 Hilbert Spaces, Proposition 2.0.7 뒤 문단 (p.6)"
+    loc: "2절 Hilbert Spaces, Proposition 2.0.7 뒤 문단 (p.6); 6절 6.0.6 (p.23)"
     checked: original
-    note: "출처는 유계인 선형 작용소가 고르게 연속이라는 것을 증명 없이 쓴다. (1)의 (a)와 (b)에서 나온다."
+    note: "출처는 유계인 선형 작용소가 고르게 연속이라는 것을 증명 없이 쓴다. (1)의 (a)와 (b)에서 나온다. 6.0.6 은 유한 개를 뺀 좌표가 0 인 벡터에서 좌표의 합을 대응시키는 유계가 아닌 범함수를 들고, 핵이 조밀하다는 것을 거기서 얻는다. (5)의 역을 다룬 첫 확인 질문과 이어진다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "6장 4절, 4.2 Operator norm of a linear transformation (pp.181–182)"
+    checked: original
+    note: "유한차원 내적공간 사이의 선형변환 A 의 노름을 max{‖Ax‖ : x ∈ X, ‖x‖ ≤ 1} 로 정하고, ‖Ax‖ ≤ ‖A‖‖x‖ 와 그런 상수 가운데 가장 작다는 것을 적는다. ‖x‖ ≤ 1 에서 재는 것이 이 항목의 정의와 같고, 뒤의 둘은 (2)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

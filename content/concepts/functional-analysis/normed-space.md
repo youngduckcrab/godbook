@@ -10,17 +10,21 @@ summary: 실수체나 복소수체 위의 벡터공간의 벡터마다 크기를
 requires: [set, subset, function, cartesian-product, recursion-theorem, mathematical-induction, order-properties-of-reals, absolute-value, triangle-inequality, limit-of-sum-and-product, series-and-partial-sums, sum-of-a-series, series-indexed-from-zero, field, vector-space-over-a-field, span-and-independence-over-a-field, finite-sums-in-a-ring, inner-product-space, norm-in-inner-product-space, triangle-inequality-for-norm, complex-field, complex-conjugate, modulus-of-complex-number, complex-triangle-inequality, complex-plane-as-metric-space, complex-series, complex-inner-product-space, norm-in-complex-inner-product-space, triangle-inequality-in-complex-inner-product-space, metric-space, metric-space-examples, open-ball, open-set-in-metric-space, topology-examples, closed-set, interior-and-closure, closure-in-a-metric-space, compact-metric-closed-and-bounded, sequence-in-a-space, limit-unique-in-hausdorff, metric-space-is-hausdorff, convergence-in-metric-spaces, cauchy-sequence-in-metric-space, cauchy-subsequence-and-limit, lipschitz-map, euclidean-metric-on-rn]
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "1.1.1 Normed linear spaces, 정의와 조건 (i)–(iii), 거리의 성질 (iv), (v) (pp.1–2)"
+    loc: "1.1.1 Normed linear spaces, 정의와 조건 (i)–(iii), 거리의 성질 (iv), (v) (pp.1–2); Exercise 1.1 (p.2); 2.1.1 Definition and basic properties, Proposition 2.1 (p.40)"
     checked: original
-    note: "출처는 ℂ(또는 ℝ) 위의 벡터공간에서 [0, ∞) 로 가는 함수로 노름을 정하고, 조건을 이 항목의 (i)의 뒷부분, (ii), (iii)과 같은 꼴로 적는다. 0 이상이라는 조건은 공역에 들어 있다. 거리 d(x, y) := ∥x − y∥ 와 그 평행이동·스칼라배의 성질((iv), (v))은 이 항목의 (2)의 (i), (ii)이다."
+    note: "출처는 ℂ(또는 ℝ) 위의 벡터공간에서 [0, ∞) 로 가는 함수로 노름을 정하고, 조건을 이 항목의 (i)의 뒷부분, (ii), (iii)과 같은 꼴로 적는다. 0 이상이라는 조건은 공역에 들어 있다. 거리 d(x, y) := ∥x − y∥ 와 그 평행이동·스칼라배의 성질((iv), (v))은 이 항목의 (2)의 (i), (ii)이다. Exercise 1.1 은 벡터공간 위의 거리가 (iv), (v)를 만족하면 d(x, 0) 이 노름이고 그 노름이 d 를 정한다는 문제이다. 반례 '영공간이 아닌 벡터공간 위의 이산 거리'는 (iv)가 깨지는 거리이다. Proposition 2.1 은 내적이 정하는 ∥·∥ 가 노름이라는 것이다((4))."
   - ref: lebl-basic-analysis-2
-    loc: "8.2.1 Norms, Definition 8.2.1 과 그 뒤 문단 (p.20); 8.2.4 Exercises, Exercise 8.2.1 (p.31)"
+    loc: "8.2.1 Norms, Definition 8.2.1 과 그 뒤 문단 (p.20); 8.2.4 Exercises, Exercise 8.2.1 (p.31); Exercise 8.2.3, Exercise 8.2.4 (p.31)"
     checked: original
-    note: "실벡터공간 위의 노름을 이 항목과 같은 세 조건으로 정한다. 노름이 거리를 정한다는 것은 연습문제 8.2.1 로 돌린다. (2)의 (i)이 그 내용이다."
+    note: "실벡터공간 위의 노름을 이 항목과 같은 세 조건으로 정한다. 노름이 거리를 정한다는 것은 연습문제 8.2.1 로 돌린다. (2)의 (i)이 그 내용이다. 연습문제 8.2.3 과 8.2.4 는 ℝⁿ 의 max 노름과 1-노름이 노름임을 보이고 단위 공을 구하는 문제이고, 예시 '좌표가 둘인 공간의 두 노름'이 이 두 노름을 좌표가 둘일 때 쓴다."
   - ref: treil-linear-algebra-done-wrong
     loc: "5장 1절, 1.5 Norm. Normed spaces (pp.123–124)"
     checked: original
     note: "출처는 노름의 성질을 1–4 의 네 조건으로 나누어 적고 노름이 주어진 벡터공간을 normed space 라 부르며, 내적공간이 노름공간이라는 것((4)의 (ii), (iii))을 적는다. 예시 '좌표가 둘인 공간의 두 노름'의 두 노름은 출처의 p = ∞ 와 p = 1 인 노름과 같다."
+  - ref: trench-real-analysis
+    loc: "8.1 Introduction to Metric Spaces, Definition 8.1.3, Theorem 8.1.4 와 증명, Theorem 8.1.5 와 증명, trench_real_analysis.tex:36615–36694; 8.3 Continuous Functions on Metric Spaces, Example 8.3.1, tex:38820–38831"
+    checked: original
+    note: "실벡터공간 위의 노름, 노름이 정하는 거리, 두 노름의 차의 절댓값이 차의 노름 이하라는 부등식을 차례로 적고 증명하며, Example 8.3.1 은 그 부등식으로 노름이 연속임을 얻는다. (1), (2)와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

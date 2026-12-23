@@ -11,9 +11,9 @@ requires: [bounded-linear-operator, space-of-bounded-operators, normed-space, ba
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.8 Sesquilinear forms on Hilbert spaces, Theorem 3.19 (Lax-Milgram) 의 증명 (i), (ii) (p.84)"
+    loc: "3.8 Sesquilinear forms on Hilbert spaces, Theorem 3.19 (Lax-Milgram) 의 증명 (i), (ii) (p.84); 3.9.3 The spectrum of a bounded, self-adjoint operator, Corollary 3.8 과 증명 (p.88–89)"
     checked: original
-    note: "강압적인 형식이 정하는 작용소 A 가 단사이고 상이 닫혀 있다는 것을 c‖x‖ ≤ ‖Ax‖ 에서 얻는다. (1)의 단사와 (3)이 그 논법을 일반 노름공간의 진술로 떼어 낸 것이다. 출처는 상의 점으로 수렴하는 상의 수열에서 원상의 코시 수열을 얻는다. 이 항목의 (3)은 상이 바나흐 공간이라는 것에서 닫혀 있다는 것을 얻는다."
+    note: "강압적인 형식이 정하는 작용소 A 가 단사이고 상이 닫혀 있다는 것을 c‖x‖ ≤ ‖Ax‖ 에서 얻는다. (1)의 단사와 (3)이 그 논법을 일반 노름공간의 진술로 떼어 낸 것이다. 출처는 상의 점으로 수렴하는 상의 수열에서 원상의 코시 수열을 얻는다. 이 항목의 (3)은 상이 바나흐 공간이라는 것에서 닫혀 있다는 것을 얻는다. Corollary 3.8 의 증명은 A − µI 가 가역이면 ‖(A − µI)h‖ 가 단위벡터에서 양의 상수 이상이라는 것을 역의 노름으로 얻는다. (2)의 앞 문장이 이것이다."
   - ref: mathlib4-functional-analysis
     loc: "Mathlib/Analysis/Normed/Operator/Banach.lean:624–645 (closed_range_of_antilipschitz, bijective_iff_dense_range_and_antilipschitz)"
     checked: original

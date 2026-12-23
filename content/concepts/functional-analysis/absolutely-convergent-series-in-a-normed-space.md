@@ -14,6 +14,10 @@ sources:
     loc: "Mathlib/Analysis/Normed/Group/Completeness.lean, NormedAddCommGroup.completeSpace_of_summable_imp_tendsto :60, summable_imp_tendsto_of_complete :82, summable_imp_tendsto_iff_completeSpace :89"
     checked: original
     note: "노름을 갖는 아벨군에서 절대수렴하는 급수가 모두 수렴하는 것과 완비인 것이 같다는 형식 증명이고, (1)과 (4)에 해당한다. (4)의 증명의 틀(이웃한 차의 노름이 등비급수로 눌리는 부분수열과 망원 합)이 같다. 이 항목은 부분수열의 첨자를 조건을 만족하는 가장 작은 번호로 정한다."
+  - ref: sandoval-romero-measure-and-integration
+    loc: "7.3 The spaces Lᵖ, Lemma 7.17, Lemma 7.18 과 증명 (p.209), Theorem 7.20 의 증명 (p.210–211); 7.4 Exercises, Exercise 7.3 (b) (p.216)"
+    checked: original
+    note: "Lemma 7.18 은 이웃한 두 항의 차의 노름이 등비수열로 눌리는 부분수열을, Lemma 7.17 과 연습문제 7.3 (b)는 부분수열이 수렴하는 코시 수열이 수렴한다는 것을 말하고, 리스–피셔 정리의 증명이 둘을 망원 합과 함께 쓴다. (4)의 증명의 세 단계와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

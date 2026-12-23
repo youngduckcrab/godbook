@@ -11,13 +11,25 @@ requires: [normed-space, cantor-complete-metric-space, banach-space, space-of-bo
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "1.1.1 Normed linear spaces, C[a, b] 의 노름 (p.2); 2.1.1, Lemma 2.2, Exercise 2.4 (pp.40–41); 3장 Exercise 3.10 (i) (p.63)"
+    loc: "1.1.1 Normed linear spaces, C[a, b] 의 노름 (p.2); 2.1.1, Lemma 2.2, Exercise 2.4 (pp.40–41); 3.3 The dual of a Banach space, Exercise 3.10 (i) (p.63)"
     checked: original
     note: "출처는 p.2 에서 연속함수 f : [a, b] → ℂ 의 L^p 노름과 고른 노름을 정한다. 이 항목의 두 적분 노름은 p = 1, 2 인 경우이다. 평행사변형 법칙이 깨지는 것으로 노름이 내적에서 오지 않음을 보이는 (4)의 방법은 Exercise 2.4 와 그 힌트의 것이고, 그 문제는 원소가 둘인 집합 위의 두 노름을 다룬다. (4)의 (i)의 S 가 원소 둘인 경우가 그 가운데 하나이다. (6)의 가분이 아니라는 것은 Exercise 3.10 (i)의 앞부분이다."
   - ref: treil-linear-algebra-done-wrong
     loc: "5장 1절, 1.5 Norm. Normed spaces, Theorem 1.11 과 그 앞뒤 (pp.123–124)"
     checked: original
     note: "출처는 노름이 내적에서 오는 것이 정확히 평행사변형 법칙이 성립할 때라고 진술하고, 좌표공간의 p ≠ 2 인 노름이 내적에서 오지 않는다고 적는다. (4)는 그 가운데 내적에서 온 노름이면 법칙이 성립한다는 방향만 쓴다."
+  - ref: sandoval-romero-measure-and-integration
+    loc: "7.4 Exercises, Exercise 7.2 (p.215–216)"
+    checked: original
+    note: "C([0, 1]) 위에서 |f| 의 적분이 노름임을 보이고((1)의 (i)), 1/2 의 왼쪽에서 0 에서 1 로 가파르게 오르는 꺾은선 함수의 열로 바나흐 공간인지 묻는 문제이다. (2)의 증명과 같은 모양의 함수를 쓴다."
+  - ref: trench-real-analysis
+    loc: "8.1 Introduction to Metric Spaces, 연습문제 8.1.25, trench_real_analysis.tex:37959–37976"
+    checked: original
+    note: "C[a, b] 위에서 |f| 의 적분이 노름이라는 것, ((x − a)/(b − a))ⁿ 이 그 노름으로 코시 수열이라는 것, 그 노름으로 완비가 아니라는 것을 차례로 보이라는 문제이다. (1)의 (i)과 (2)에 해당하고, 예시 '구간 [0, 1] 위의 거듭제곱 함수의 세 크기'의 tⁿ 이 a = 0, b = 1 일 때의 그 함수이다."
+  - ref: lebl-basic-analysis-2
+    loc: "11.8.7 Exercises, Exercise 11.8.5, Exercise 11.8.6 (p.206)"
+    checked: original
+    note: "리만 적분가능한 함수에서 적분의 코시–슈바르츠 부등식과 L² 노름의 삼각부등식을 보이라는 문제이다. (1)의 (ii), (iii)에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

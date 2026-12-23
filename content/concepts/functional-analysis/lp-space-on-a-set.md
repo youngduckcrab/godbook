@@ -21,6 +21,18 @@ sources:
     loc: "5장 Inner product spaces, 1.5소절 Norm. Normed spaces, p.123–124; Exercise 1.9, p.125"
     checked: original
     note: "출처는 ℝⁿ 과 ℂⁿ 에서 1 이상인 실수 p 와 ∞ 에 대한 같은 노름을 적는다. 1 과 2 와 ∞ 가 아닌 p 의 삼각부등식에는 민코프스키 부등식이라는 이름만 적고 'we will not present it here' 라며 증명하지 않는다. p ≠ 2 이면 이 노름이 어떤 내적에서도 나오지 않고 평행사변형 법칙으로 알 수 있다고도 적는데, 반례가 되는 벡터는 적지 않는다. (3)과 (7)이 그 두 자리를 증명한다. Exercise 1.9 는 ℝ² 에서 p = 1, 2, ∞ 의 단위 공을 그리는 문제이다."
+  - ref: sandoval-romero-measure-and-integration
+    loc: "7.2 Hölder-Riesz and Minkowski inequalities, Lemma 7.5 (p.199), Theorem 7.6 (p.200–201), Theorem 7.7 (p.202–203), Definition 7.10, Example 7.11, Example 7.12 (p.205), Theorem 7.13 (p.206); 7.3 The spaces Lᵖ, Definition 7.14 (p.207), Example 7.25 (p.213); 7.4 Exercises, Exercise 7.10 (p.217)"
+    checked: original
+    note: "측도공간 위의 Lᵖ 에서 횔더 부등식과 민코프스키 부등식을 영 부등식으로 증명한다. Definition 7.10 은 셈측도의 경우를 실수열의 공간 ℓᵖ(ℝ) 로 적고, 이것이 이 항목에서 I = ℕ, 𝕂 = ℝ 인 경우이다. (2), (3)은 이 부등식들을 측도 없이 아무 집합 위의 합으로 적은 것이다. Example 7.11 의 1/k 는 예시 '조화수열이 속하는 공간'의 수열이고, Example 7.12 는 전체의 측도가 ∞ 일 때 값이 모두 1 인 함수가 L^∞ 에만 든다는 것으로 (9)의 마지막 문장과 이어진다. Exercise 7.10 은 셈측도에서 지수가 커지면 공간이 커진다는 (5)의 포함 관계를 찾게 한다. Theorem 7.13 의 유한 측도에서의 부등식을 p = 1, q = 2 로 쓰면 첫 확인 질문의 상수 √n 이 나온다. Example 7.25 는 p = 1/2 에서 삼각부등식이 깨지는 예이고, 반례 '지수 $1/2$로 쓴 같은 식'과 지수가 같다."
+  - ref: trench-real-analysis
+    loc: "8.1 Introduction to Metric Spaces, Lemma 8.1.7, Lemma 8.1.8, Theorem 8.1.9 와 증명, trench_real_analysis.tex:36756–36909; Example 8.1.3, Example 8.1.4, tex:36940–36999; 연습문제 8.1.19, 8.1.21, 8.1.30, tex:37870–38014"
+    checked: original
+    note: "실수 유한 개의 횔더 부등식과 민코프스키 부등식을 증명하고, 실수열의 공간 ℓ_p 와 ℓ_∞ 를 노름공간으로 만든다. (2), (3)에서 I 가 유한집합이거나 ℕ 이고 𝕂 = ℝ 인 경우이다. Theorem 8.1.9 와 연습문제 8.1.21 (a), (b)는 지수가 커지면 노름이 커지지 않는다는 (5)이고, 연습문제 8.1.30 은 켤레 지수의 두 수열의 곱이 ℓ_1 에 든다는 (2)의 앞부분이다. 연습문제 8.1.19 는 지수가 0 과 1 사이이면 민코프스키 부등식이 거짓임을 보이라는 것으로, 반례 '지수 $1/2$로 쓴 같은 식'이 그 한 경우이다."
+  - ref: lebl-basic-analysis
+    loc: "7.1.1 Exercises, Exercise 7.1.13 (p.263)"
+    checked: original
+    note: "제곱의 합이 유한한 실수열의 공간 ℓ² 에서 코시–슈바르츠 부등식을 보이고 거리공간으로 만드는 문제이다. (6)과 (2)에서 I = ℕ, 𝕂 = ℝ, p = 2 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

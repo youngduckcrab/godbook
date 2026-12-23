@@ -14,6 +14,22 @@ sources:
     loc: "3.3 The dual of a Banach space, Exercise 3.7, p.62–63"
     checked: original
     note: "복소수 스칼라와 번호 집합 ℕ(0 부터)에서 ℓ¹ 의 유계 범함수가 ℓ^∞ 의 벡터와 노름을 지키며 짝지어짐을 보이라는 문제이고, 한 점의 함수에서의 값을 'building blocks' 로 쓰라는 힌트가 있다. (3)에서 p = 1 인 경우이다. 출처 (i)의 식은 φ(n) 에 ψ(n) 의 켤레를 곱하는데, 켤레가 범함수의 변수 ψ 에 붙어 있으면 스칼라배에 대하여 켤레선형이다. 이 항목은 켤레 없이 곱해 두 변수 모두에 대하여 선형이다. 출처 (ii)는 φ ∈ ℓ¹ 이 있다고 적었으나 이어지는 노름과 결론은 ℓ^∞ 의 것이다. 출처 (iii), (iv)는 수렴하는 수열의 공간에서 극한을 대응시키는 범함수가 ℓ¹ 의 벡터와의 짝으로 쓰이지 않는다는 것이고, 반례 '수렴하는 수열의 극한'이 같은 범함수이다."
+  - ref: karagila-zornian-functional-analysis
+    loc: "1.2 Some basic results related to the axiom of choice, 목록의 8 (p.7); 3.2 Every set of reals has the Baire property (p.15); 3.3 Strange consequences, Theorem 36 과 증명 (p.17)"
+    checked: original
+    note: "Theorem 36 은 ℓ^∞ 의 쌍대가 ℓ¹ 보다 큰 것이, ℕ 의 모든 부분집합에서 정해지고 유한집합에서 0 인 유한 가법 확률측도가 있는 것과 같다는 정리이다. 그런 측도가 주는 범함수가 한 점의 함수마다 0 이어서 ℓ¹ 에서 오지 않는다는 논법은 (6)에서 y 를 한 점의 함수에서의 값으로 정하는 것과 이어진다. p.7 은 선택 공리가 없을 때 일어날 수 있는 일의 목록에 '(ℓ^∞)* = ℓ¹' 을 넣고, p.15 는 의존 선택과 모든 실수 집합의 베르 성질을 함께 놓으면 그렇게 된다고 적는다."
+  - ref: lebl-basic-analysis-2
+    loc: "8.2.4 Exercises, Exercise 8.2.6 b) (p.32)"
+    checked: original
+    note: "ℝⁿ 에서 벡터 b 와의 내적을 대응시키는 범함수의 작용소 노름이 b 의 유클리드 노름임을 보이라는 문제이다. (1)에서 I 가 유한집합이고 p = 2, 𝕂 = ℝ 인 경우이다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "8장 1절, 1.1 Linear functionals and the dual space (pp.217–218)"
+    checked: original
+    note: "유한차원 벡터공간의 쌍대를 정하고 ℝⁿ 의 쌍대가 1 × n 행렬을 거쳐 ℝⁿ 자신과 동형임을 적는다. 노름을 보지 않은 채 I 가 유한집합인 경우의 (3)이다. 각주는 무한차원이면 쌍대를 유계인 범함수로만 만든다고 적는다."
+  - ref: sandoval-romero-measure-and-integration
+    loc: "7.4 Exercises, Exercise 7.13 (p.217)"
+    checked: original
+    note: "Lᵖ 의 함수에 켤레 지수의 공간의 함수 g 를 곱해 적분하는 사상이 선형이고 연속임을 보이라는 문제이다. (1)의 앞부분을 측도공간에서 적은 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

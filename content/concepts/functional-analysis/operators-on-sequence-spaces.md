@@ -11,13 +11,21 @@ requires: [set, subset, function, lp-space-on-a-set, completeness-of-lp-spaces, 
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.3 The dual of a Banach space, Exercise 3.8 (i), p.63; 4.1.2 Compact operators: generalities, Exercise 4.1, p.94"
+    loc: "3.3 The dual of a Banach space, Exercise 3.8 (i), p.63; 4.1.2 Compact operators: generalities, Exercise 4.1, p.94; Exercise 3.11 (i) (p.64); 6.1.3 Example: the spectrum of a multiplication operator on L²(ν), Lemma 6.1 (ii), (iii)과 증명 (p.139–140), Theorem 6.5 와 증명 (p.140)"
     checked: original
-    note: "Exercise 3.8 (i)은 유한집합 밖에서 0 인 수열에 수열 m 을 곱하는 작용소의 ℓ² 에서의 노름이 m 의 ℓ^∞ 노름임을 보이라는 문제이다. 식은 'T_m(h)(n) = m(n)h(m)' 으로 인쇄되어 있고, 마지막 m 은 n 이어야 뜻이 통한다. (1)이 이것을 아무 번호 집합과 1 이상인 모든 p, ∞ 로 넓힌 것이다. Exercise 4.1 의 앞부분은 유계인 m 에 대하여 ℓ² 에서 m 을 곱하는 작용소의 상이 유한차원인 것이 m 이 유한 개의 번호 밖에서 0 일 때라는 것이고, (4)의 (iii)이다. 뒷부분은 콤팩트 작용소에 관한 것이다."
+    note: "Exercise 3.8 (i)은 유한집합 밖에서 0 인 수열에 수열 m 을 곱하는 작용소의 ℓ² 에서의 노름이 m 의 ℓ^∞ 노름임을 보이라는 문제이다. 식은 'T_m(h)(n) = m(n)h(m)' 으로 인쇄되어 있고, 마지막 m 은 n 이어야 뜻이 통한다. (1)이 이것을 아무 번호 집합과 1 이상인 모든 p, ∞ 로 넓힌 것이다. Exercise 4.1 의 앞부분은 유계인 m 에 대하여 ℓ² 에서 m 을 곱하는 작용소의 상이 유한차원인 것이 m 이 유한 개의 번호 밖에서 0 일 때라는 것이고, (4)의 (iii)이다. 뒷부분은 콤팩트 작용소에 관한 것이다. Lemma 6.1 은 측도공간의 L² 에서 함수를 곱하는 작용소의 노름이 그 함수의 L^∞ 노름이고, 함수를 작용소로 보내는 사상이 곱을 지키며, 켤레를 곱하는 작용소가 수반이라는 것이다. (1)의 (i), (ii)와 (5)의 첫 문장이 이에 해당한다. Exercise 3.11 (i)은 노름에 관한 부분을 Lᵖ 에서 묻는다. Theorem 6.5 의 증명은 |φ − w| 가 양의 상수 이상이면 역수를 곱하는 작용소가 역이라는 것이고 (2)와 같은 논법이다."
   - ref: arcozzi-functional-analysis
     loc: "3.9.2 Spectrum and adjoint, p.86–89; 6.1.1 Definition and basic properties, p.136; 6.1.4 Example: the spectrum of a multiplier on H²(D), p.141"
     checked: original
     note: "출처는 번호를 0 부터 붙인 ℓ²(ℕ) 에서 오른쪽 밀기를 τ₁, 왼쪽 밀기를 τ₁* 로 쓰고 back-shift 라 부른다. p.136 은 τ₁*τ₁ = I 이고 τ₁τ₁* = I − δ₀ 이라 τ₁ 에 오른쪽 역이 없다는 것, p.86 은 τ₁ 에 고윳값이 없다는 것, p.89 는 τ₁* 의 핵이 영공간이 아닌데 상이 ℓ² 전체라는 것을 적는다. p.141 은 고유벡터가 λⁿ 의 상수배이고 고윳값 전체가 열린 단위원판임을 보인다. (6)과 (7)에서 p = 2 이고 스칼라가 복소수인 경우이다. p.136 에 인쇄된 τ₁*f(n) = f(n − 1) 은 f(n + 1) 이어야 그 뒤의 등식과 맞는다."
+  - ref: blackadar-farah-karagila-hilbert-spaces
+    loc: "8절 B(ℓ²(X)) For DF Sets, Example 8.0.3 (p.34)"
+    checked: original
+    note: "ℓ²(ℕ) 의 한쪽 밀기를 유니터리가 아닌 등거리 작용소의 예로 쓴다. (6)의 오른쪽 밀기에서 p = 2 인 경우이다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "1장 6절 Invertible transformations and matrices. Isomorphisms (pp.24–26); 2장 Proposition 3.8 (p.50); 6장 4절, 4.2 Operator norm of a linear transformation (p.181)"
+    checked: original
+    note: "1장은 왼쪽 역과 오른쪽 역을 나누어 정하고, 2장 Proposition 3.8 은 정사각행렬이면 한쪽 역만 있어도 가역이라고 한다. (6)의 (ii)는 무한차원에서 그것이 깨지는 예이다. 6장 4.2 는 대각성분이 0 이상인 대각행렬의 작용소 노름이 가장 큰 대각성분임을 보인다. (1)의 (i)에서 I 가 유한집합이고 p = 2 인 경우와 같은 계산이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

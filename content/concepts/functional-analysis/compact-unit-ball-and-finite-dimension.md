@@ -22,6 +22,10 @@ sources:
     loc: "4절 Finite-Dimensional and Separable Hilbert Spaces, 4.0.2 (p.9)"
     checked: original
     note: "무한차원 내적공간의 닫힌 단위 공이 완전유계가 아니라는 것을 정규직교인 벡터 n + 1 개로 증명한다. 내적공간의 경우의 (3)이다."
+  - ref: trench-real-analysis
+    loc: "8.2 Compact Sets in a Metric Space, 연습문제 8.2.4 (b), trench_real_analysis.tex:38650–38664"
+    checked: original
+    note: "ℓ_∞ 에서 한 번호의 값만 1 이고 나머지가 0 인 수열 전체의 집합이 유계이지만 완전유계가 아님을 보이라는 문제이다. 서로의 거리가 1 인 단위벡터의 열이고, 예시 '서로 거리가 $1$인 단위벡터의 열'이 연속함수의 공간에서 같은 생각을 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "조밀한 부분공간에서 정한 연속사상이 완비인 공간으로의 연속사상으로 하나뿐인 방법으로 연장되고, 선형이면 연장도 선형이며 작용소 노름이 같다는 연습문제이다. 뒤의 선형인 경우가 (4)이다. 앞의 거리공간의 문장에는 고르게 연속이라는 가정이 없다. '고르게 연속이 아니면 연장되지 않을 수 있다'의 1/t 는 연속이고 [0, 1] 의 조밀한 부분집합에서 정해졌지만 연장되지 않으므로, (2)는 고르게 연속인 사상에 대하여 진술한다."
   - ref: arcozzi-functional-analysis
-    loc: "3.2 The Hahn-Banach Theorem and some of its consequences, Exercise 3.1 (p.57)"
+    loc: "3.2 The Hahn-Banach Theorem and some of its consequences, Exercise 3.1 (p.57), Exercise 3.2 (i) (p.59)"
     checked: original
-    note: "힐베르트 공간의 닫힌 부분공간에서 정한 유계인 범함수를 노름을 지키며 전체로 연장하는 연습문제이다. (5)는 아무 부분공간에서 그 폐포까지만 연장하는 단계이다."
+    note: "힐베르트 공간의 닫힌 부분공간에서 정한 유계인 범함수를 노름을 지키며 전체로 연장하는 연습문제이다. (5)는 아무 부분공간에서 그 폐포까지만 연장하는 단계이다. Exercise 3.2 (i)은 실벡터공간의 부분공간에서 정한 유계인 범함수를 같은 상수로 그 폐포까지 하나뿐인 방법으로 연장하는 문제이고, (5)에서 도착하는 공간이 실수인 경우이다."
   - ref: lebl-basic-analysis
     loc: "3.4 Uniform continuity, Lemma 3.4.5 (p.139), Proposition 3.4.6 (p.140)"
     checked: original

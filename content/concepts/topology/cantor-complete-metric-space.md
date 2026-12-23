@@ -10,9 +10,17 @@ summary: 지름이 0 으로 수렴하는 유계 닫힌집합의 감소열이 늘
 requires: [closed-subset-of-compact, set, subset, set-operations, function, image-and-preimage, injective-surjective-bijective, inverse-function, family-of-sets, recursion-theorem, well-ordering-principle, archimedean-property, order-properties-of-reals, limit-of-sum-and-product, limit-of-sequence, metric-space, metric-space-examples, open-ball, open-set-in-metric-space, topology-examples, open-ball-is-open, closed-set, interior-and-closure, closure-in-a-metric-space, dense-subset, subspace-topology, metric-subspace-topology, compact-space, compact-metric-closed-and-bounded, compact-metric-space-sequences, sequence-in-a-space, convergence-in-metric-spaces, closed-set-and-limits, continuity-criteria, cauchy-sequence-in-metric-space, cauchy-subsequence-and-limit, complete-metric-space, diameter, distance-to-a-set, cantor-intersection-theorem, uniformly-continuous-map, lipschitz-map, heine-borel-in-rn, euclidean-metric-on-rn, complex-plane-as-metric-space, compact-subsets-of-complex-plane, choice-function]
 sources:
   - ref: blackadar-farah-karagila-hilbert-spaces
-    loc: "1절 Completeness and its Consequences, Definition 1.0.1 의 (i), (ii), Theorem 1.0.2 와 그 뒤 두 문단 (p.4); 6절 6.0.6 (p.23)"
+    loc: "1절 Completeness and its Consequences, Definition 1.0.1 의 (i), (ii), Theorem 1.0.2 와 그 뒤 두 문단 (p.4); 4절 4.0.2 (p.9); 6절 6.0.6 (p.23)"
     checked: original
-    note: "출처는 이 항목의 성질을 'σ-complete' 라 부르고, 다른 논문이 'Cantor complete' 라 부른다고 적는다(1.0.1 (ii)). 이 항목은 뒤의 이름을 따른다. 출처의 정의는 닫힌집합이 유계라는 말을 따로 적지 않고 diam(Aₙ) → 0 이라고만 적으며, 교집합이 한 점이라는 것((1))을 괄호 안에 적는다. Theorem 1.0.2 는 이 성질이 다른 세 성질과 같고 'Cauchy complete' 를 함의한다고 진술하며((2)), 증명은 다른 책으로 돌린다. 그 가운데 (i) 'absolutely closed' 가 (ii)에서 나온다는 것이 (5)의 (ii)와 같은 내용이다. 닫힌 부분집합((5)의 (i))과 콤팩트 거리공간((6))에 관한 말은 정리 뒤 문단이 증명 없이 적는다. (3), (4)의 증명은 이 항목이 쓴 것이다."
+    note: "출처는 이 항목의 성질을 'σ-complete' 라 부르고, 다른 논문이 'Cantor complete' 라 부른다고 적는다(1.0.1 (ii)). 이 항목은 뒤의 이름을 따른다. 출처의 정의는 닫힌집합이 유계라는 말을 따로 적지 않고 diam(Aₙ) → 0 이라고만 적으며, 교집합이 한 점이라는 것((1))을 괄호 안에 적는다. Theorem 1.0.2 는 이 성질이 다른 세 성질과 같고 'Cauchy complete' 를 함의한다고 진술하며((2)), 증명은 다른 책으로 돌린다. 그 가운데 (i) 'absolutely closed' 가 (ii)에서 나온다는 것이 (5)의 (ii)와 같은 내용이다. 닫힌 부분집합((5)의 (i))과 콤팩트 거리공간((6))에 관한 말은 정리 뒤 문단이 증명 없이 적는다. 정리 앞의 문장은 가산 선택 공리를 받아들이면 코시 완비까지 모두 같다고 적는다. 4절 4.0.2 의 괄호 안의 문장도 콤팩트 거리공간이 이 성질을 갖는다는 것을 선택 없이 얻는다고 적는다((6)). 6.0.6 은 코시 완비이지만 이 성질을 갖지 않는 내적공간의 예이고, '역사와 맥락'이 그것을 말한다."
+  - ref: trench-real-analysis
+    loc: "8.1 Introduction to Metric Spaces, Theorem 8.1.19 (The Principle of Nested Sets) 와 증명, trench_real_analysis.tex:37400–37437; 8.2 Compact Sets in a Metric Space, 연습문제 8.2.9 (b), tex:38691–38700"
+    checked: original
+    note: "코시 수열의 뜻으로 완비인 것이, 지름이 0 으로 수렴하는 공집합이 아닌 닫힌집합의 감소열마다 교집합이 공집합이 아닌 것과 같다는 정리이다. 한쪽 증명은 자연수 n 마다 n 번째 집합의 점 하나를 골라 코시 수열을 얻는다. (4)의 증명이 이 길이고 고르는 일을 주어진 선택함수가 맡으며, (3)은 조밀한 수열의 가장 작은 번호로 그 일을 대신한다. 거꾸로 가는 쪽은 (2)와 같은 내용이고, 출처는 코시 수열의 항을 중심으로 한 닫힌 공의 감소열을, 이 항목은 수열의 꼬리의 폐포를 쓴다. 연습문제 8.2.9 (b)는 유계인 닫힌집합이 모두 콤팩트이면 완비라는 것이고 (6)의 둘째 문장과 가정이 같다."
+  - ref: arcozzi-functional-analysis
+    loc: "1.1.2 Complete metric spaces and Banach spaces (p.3)"
+    checked: original
+    note: "유리수 안에서 √2 로 다가가는 코시 수열로 ℚ 가 완비가 아님을 말한다. 반례 '유리수에서 좁혀 간 구간'이 같은 수를 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

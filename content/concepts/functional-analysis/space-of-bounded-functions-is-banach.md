@@ -11,13 +11,21 @@ requires: [normed-space, cantor-complete-metric-space, banach-space, metric-spac
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.2.1 Continuity, 고른 노름의 정의와 그 뒤 문단 (p.145), Corollary 11.2.9 와 그 앞 문단 (p.148); 11.2.4 Exercises, Exercise 11.2.3 (p.151)"
+    loc: "11.2.1 Continuity, 고른 노름의 정의와 그 뒤 문단 (p.145), Corollary 11.2.9 와 그 앞 문단 (p.148); 11.2.4 Exercises, Exercise 11.2.3 (p.151); 11.2.1 의 Proposition 11.2.3 (p.145); 11.7.1 Weierstrass approximation, Theorem 11.7.1 (p.179)"
     checked: original
-    note: "출처는 함수 f : X → ℂ 의 ∥f∥_X = sup |f(x)| 를 'supremum norm or uniform norm' 이라 부르고, X 가 콤팩트 거리공간일 때 C(X, ℂ) 의 노름이라는 것(연습문제 11.2.3)과 코시 수열의 뜻으로 완비라는 것(Corollary 11.2.9)을 적는다. 이 항목의 (1), (4)의 X 가 콤팩트이고 Y = ℂ 인 경우이며, 완비는 칸토어 완비로 바꾸었다."
+    note: "출처는 함수 f : X → ℂ 의 ∥f∥_X = sup |f(x)| 를 'supremum norm or uniform norm' 이라 부르고, X 가 콤팩트 거리공간일 때 C(X, ℂ) 의 노름이라는 것(연습문제 11.2.3)과 코시 수열의 뜻으로 완비라는 것(Corollary 11.2.9)을 적는다. 이 항목의 (1), (4)의 X 가 콤팩트이고 Y = ℂ 인 경우이며, 완비는 칸토어 완비로 바꾸었다. 반례 '점마다 다가가지만 고른 노름으로는 다가가지 않는 열'과 같은 식 xⁿ 을 출처는 열린구간 (0, 1) 에서 영함수로 고르게 수렴하지 않는 예로 든다(p.148). Theorem 11.7.1 의 바이어슈트라스 근사 정리가 (5)의 (ii)이다."
   - ref: arcozzi-functional-analysis
-    loc: "1.1.1 Normed linear spaces, 'uniform norm' (p.2)"
+    loc: "1.1.1 Normed linear spaces, 'uniform norm' (p.2); 1.2.1 Borel measures on the real line, C₀(X) (p.6); 6.1.1 Definition and basic properties, 보기 (5) (p.136)"
     checked: original
-    note: "닫힌구간 위의 연속함수 f : [a, b] → ℂ 의 고른 노름을 max |f(x)| = sup |f(x)| 로 정한다. (5)의 (i)이다."
+    note: "닫힌구간 위의 연속함수 f : [a, b] → ℂ 의 고른 노름을 max |f(x)| = sup |f(x)| 로 정한다. (5)의 (i)이다. p.136 의 보기 (5)는 국소 콤팩트 공간 위의 유계인 연속함수 전체 C_b(Ω) 가 바나흐 대수라고 적는다. (4)의 C_b(Z, 𝕂) 의 경우이다."
+  - ref: lebl-basic-analysis
+    loc: "6.1.2 Uniform convergence, Example 6.1.8 (p.230); 6.1.3 Convergence in uniform norm, Definition 6.1.9 (p.230), Proposition 6.1.10, Proposition 6.1.13 (p.231–232); 6.1.4 Exercises, Exercise 6.1.1 (p.232); 7.1 Metric spaces, Example 7.1.8 (p.259–260); 7.4.1 Cauchy sequences and completeness, Proposition 7.4.5 (p.280)"
+    checked: original
+    note: "유계인 실함수의 고른 노름을 정하고, 유계 함수의 열이 그 노름으로 코시인 것과 고르게 수렴하는 것이 같음을 보인다. Exercise 6.1.1 은 고른 노름의 삼각부등식, Proposition 7.4.5 는 C([a, b], ℝ) 이 코시 수열의 뜻으로 완비라는 것이다. (3)과 (5)의 (i)에서 𝕂 = ℝ 인 경우이고, 완비는 칸토어 완비로 바꾸었다. Example 6.1.8 의 x²ⁿ 은 반례 '점마다 다가가지만 고른 노름으로는 다가가지 않는 열'의 tⁿ 과 같은 종류의 예이다."
+  - ref: trench-real-analysis
+    loc: "8.1 Introduction to Metric Spaces, Example 8.1.7, trench_real_analysis.tex:37364–37386"
+    checked: original
+    note: "C[a, b] 의 노름을 절댓값의 최댓값으로 정하고 코시 수열의 뜻으로 완비임을 적는다. (5)의 (i)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

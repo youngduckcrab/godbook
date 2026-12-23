@@ -13,15 +13,19 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "8.2 Analysis with vector spaces, Proposition 8.2.4 (p.22–23), Exercise 8.2.12 (p.32), Exercise 8.2.13 (p.33)"
     checked: original
-    note: "Proposition 8.2.4 는 유한차원 노름공간에서 나가는 선형사상의 작용소 노름이 유한하다는 것이고 (4)의 첫 부분이다. Exercise 8.2.12 와 8.2.13 은 실수 스칼라에서 (1)의 두 부등식(유클리드 노름과 견준 꼴)과 (2)를 말한다. 출처는 단위구의 콤팩트성으로 아래쪽 상수를 얻는다. 이 항목은 기저의 길이에 대한 귀납과 '바나흐 부분공간은 닫혀 있다'로 얻어 실수와 복소수를 함께 다루고, 콤팩트성은 그 뒤 (5)에서 증명한다."
+    note: "Proposition 8.2.4 는 유한차원 노름공간에서 나가는 선형사상의 작용소 노름이 유한하다는 것이고 (4)의 첫 부분이다. 본문의 증명은 정의역이 유클리드 공간인 경우이고 나머지는 Exercise 8.2.12 d)로 돌린다. Exercise 8.2.12 와 8.2.13 은 실수 스칼라에서 (1)의 두 부등식(유클리드 노름과 견준 꼴)과 (2)를 말한다. Exercise 8.2.12 는 계수를 일차결합의 노름으로 보내는 함수가 연속임을 먼저 묻고, 유클리드 단위구 위에서 두 상수를 찾게 한다. 이 항목은 기저의 길이에 대한 귀납과 '바나흐 부분공간은 닫혀 있다'로 얻어 실수와 복소수를 함께 다루고, 콤팩트성은 그 뒤 (5)에서 증명한다."
   - ref: mathlib4-functional-analysis
     loc: "Mathlib/Analysis/Normed/Module/FiniteDimension.lean:19–47 (주요 결과의 목록), 214–229 (exists_antilipschitzWith, injective_iff_antilipschitz), 531–534 (proper)"
     checked: original
     note: "완비인 체 위의 유한차원 노름공간에서 노름이 모두 동치이고 선형사상이 모두 연속이며 유한차원 부분공간이 완비이고 닫혀 있다는 것을 적는다. (2), (3), (4)이다. 214–229 줄은 유한차원 공간에서 나가는 선형사상이 단사인 것과 아래에서 어림되는 것이 같다는 것이고, proper 는 닫힌 공이 콤팩트라는 뜻으로 (5)에 해당한다."
   - ref: blackadar-farah-karagila-hilbert-spaces
-    loc: "2절 Hilbert Spaces, 2.0.1 (p.5)"
+    loc: "2절 Hilbert Spaces, 2.0.1 (p.5); 4절 4.0.1 (iv), (v) (p.8)"
     checked: original
-    note: "유한차원 노름공간의 유계인 닫힌집합이 콤팩트라는 것을 선택 없이 증명할 수 있다고 적고 증명은 생략한다. (5)이다."
+    note: "유한차원 노름공간의 유계인 닫힌집합이 콤팩트라는 것을 선택 없이 증명할 수 있다고 적고 증명은 생략한다. (5)이다. 4.0.1 (iv), (v)는 유한차원 내적공간이 σ-complete 이고 닫힌 단위 공이 콤팩트라고 적는다. (3)과 (5)의 내적공간의 경우이다."
+  - ref: trench-real-analysis
+    loc: "8.1 Introduction to Metric Spaces, Definition 8.1.20, Theorem 8.1.21, trench_real_analysis.tex:37450–37482; Theorem 8.1.22 와 증명, tex:37483–37547"
+    checked: original
+    note: "ℝⁿ 위의 두 노름이 정하는 거리가 늘 동치라는 것((2)의 𝕂 = ℝ 인 경우)을, 유클리드 노름의 단위구 위에서 다른 노름이 양의 최솟값과 최댓값을 갖는다는 것으로 증명한다. 두 상수를 콤팩트성으로 얻는 길이며 (1)의 증명과 다르다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

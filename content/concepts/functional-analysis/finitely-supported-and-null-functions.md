@@ -21,6 +21,10 @@ sources:
     loc: "3절 Orthonormal Bases and ℓ²-Spaces, 3.0.5, p.8"
     checked: original
     note: "ℓ²(X) 의 벡터 η 를 ξ_x 의 η(x) 배의 합으로 쓰고, 그 합을 유한 부분집합 위의 합이 노름으로 수렴한다는 뜻으로 읽는다. (3)에서 p = 2 인 경우이고 출처의 ξ_x 가 이 항목의 e_s 이다."
+  - ref: trench-real-analysis
+    loc: "8.1 Introduction to Metric Spaces, 연습문제 8.1.27, 8.1.28, trench_real_analysis.tex:37987–37999"
+    checked: original
+    note: "수렴하는 실수열의 공간과 0 으로 수렴하는 실수열의 공간이 고른 노름으로 완비임을 보이라는 두 문제이다. 뒤의 것이 (4)에서 I = ℕ, 𝕂 = ℝ 이고 완비를 코시 수열로 읽은 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

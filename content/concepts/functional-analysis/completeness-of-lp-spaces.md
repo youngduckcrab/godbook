@@ -14,6 +14,14 @@ sources:
     loc: "3절 Orthonormal Bases and ℓ²-Spaces, 3.0.4 Proposition, p.7–8"
     checked: original
     note: "아무 집합 X 에 대하여 복소수 스칼라의 ℓ²(X) 가 σ-complete, 곧 이 사이트의 칸토어 완비라는 명제이고 증명이 있다. 출처도 좌표마다 폐포의 감소열을 한 점 c_x 로 좁힌 뒤 유한 부분집합 F 로 자른다. 출처는 F 에 대응하는 유한차원 부분공간으로의 직교사영과 그 부분공간의 완비를 쓰고, 이 항목은 직교사영 대신 작은 집합의 원소 하나와 유한 합의 민코프스키 부등식을 써서 1 이상인 모든 p 를 함께 다룬다."
+  - ref: sandoval-romero-measure-and-integration
+    loc: "7.3 The spaces Lᵖ, Theorem 7.20 (Riesz–Fischer) 와 증명 (p.209–211), Corollary 7.22 (p.212)"
+    checked: original
+    note: "측도공간 위의 Lᵖ 가 코시 수열의 뜻으로 바나흐 공간이라는 리스–피셔 정리이고, Corollary 7.22 가 실수열의 공간의 경우이다. (1)에서 I = ℕ, 𝕂 = ℝ 이고 완비를 코시 수열로 읽은 것이다. 출처는 빠르게 다가가는 부분수열과 그 차의 급수로 극한을 만들고, 이 항목은 닫힌집합의 감소열을 좌표마다 좁힌다."
+  - ref: trench-real-analysis
+    loc: "8.1 Introduction to Metric Spaces, 연습문제 8.1.26 (b), 8.1.29 (b), trench_real_analysis.tex:37979–38008; 8.2 Compact Sets in a Metric Space, 연습문제 8.2.4 (b), tex:38650–38664"
+    checked: original
+    note: "실수열의 공간 ℓ_∞ 와 ℓ_p 가 코시 수열의 뜻으로 완비임을 보이라는 문제이다((1)). 연습문제 8.2.4 (b)는 ℓ_∞ 에서 한 번호의 값만 1 인 수열 전체가 유계이지만 완전유계가 아님을 보이라는 것이고, (4)의 (iv)의 e_n 과 같은 수열을 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

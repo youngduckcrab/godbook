@@ -10,17 +10,21 @@ summary: 값 전체가 조밀한 점의 수열이 있는 거리공간을 가분�
 requires: [normed-space, cantor-complete-metric-space, banach-space, space-of-bounded-functions-is-banach, metric-space, metric-space-examples, open-ball, open-set-in-metric-space, open-ball-is-open, topology-examples, closed-set, interior-and-closure, closure-in-a-metric-space, dense-subset, complete-metric-space, diameter, continuous-map, continuity-in-metric-spaces, lipschitz-map, sequence-in-a-space, recursion-theorem, well-ordering-principle, archimedean-property, pairing-of-natural-numbers, rationals-are-countable, rationals-are-dense, countably-infinite-set, reals-are-not-countably-infinite, cartesian-product, image-and-preimage, vector-space-over-a-field, span-and-independence-over-a-field, basis-over-a-field, dimension-over-a-field, finite-sums-in-a-ring, complex-number, complex-field, modulus-of-complex-number, complex-triangle-inequality, mathematical-induction, order-properties-of-reals]
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "2.2.3 Orthonormal basis in separable Hilbert spaces, 2.2.3.1 Gram-Schmidt algorithm (p.47); 3장 Exercise 3.10 (iii) (p.64)"
+    loc: "2.2.3 Orthonormal basis in separable Hilbert spaces, 2.2.3.1 Gram-Schmidt algorithm (p.47); 3.3 The dual of a Banach space, Exercise 3.10 (iii), (v) (p.64)"
     checked: original
-    note: "출처는 가분을 'if it has a countable, dense set' 이라는 말로 정한다. 이 항목은 조밀한 수열로 정하고 두 말의 관계를 (1)에 적는다. Exercise 3.10 (iii)은 C[0, 1] 이 고른 노름으로 가분임을 보이라는 문제이고 (8)의 (ii)에 해당한다."
+    note: "출처는 가분을 'if it has a countable, dense set' 이라는 말로 정한다. 이 항목은 조밀한 수열로 정하고 두 말의 관계를 (1)에 적는다. Exercise 3.10 (iii)은 C[0, 1] 이 고른 노름으로 가분임을 보이라는 문제이고 (8)의 (ii)에 해당한다. Exercise 3.10 (v)는 가분인 공간 Y 에 유계인 포함사상으로 들어가는 가분이 아닌 X 를 찾으라는 문제이다. 둘째 확인 질문의 끝에 적은, 약한 쪽 노름으로 가분이라는 것에서 거꾸로 가는 물음에 답하는 예가 된다."
   - ref: blackadar-farah-karagila-hilbert-spaces
     loc: "4절 4.1.1, Theorem 4.1.2 와 증명 (p.9)"
     checked: original
     note: "Theorem 4.1.2 (ii)는 가분 힐베르트 공간의 닫힌 부분공간이 가분이라는 것을 직교사영과, 가분 공간의 연속 상이 가분이라는 것((3)의 (i))으로 증명한다. (5)는 사영이 없는 거리공간에서의 꼴이고 증명이 다르다. 같은 정리의 마지막 부분의 증명은 기저 벡터의 유리수 계수(ℚ + ℚi) 일차결합이 선택 없이 열거된다고 적으며, (7)의 증명과 발상이 같다. 4.1.1 은 유한차원 힐베르트 공간이 가분이라고 적는다((8)의 (i))."
   - ref: lebl-basic-analysis-2
-    loc: "11.7.1 Weierstrass approximation, Corollary 11.7.2 (p.182)"
+    loc: "11.7.1 Weierstrass approximation, Corollary 11.7.2 (p.182); 11.6 Equicontinuity and the Arzelà–Ascoli theorem, Proposition 11.6.8 (p.174)"
     checked: original
-    note: "C([a, b], ℝ)과 C([a, b], ℂ)이 가산 조밀 부분집합을 갖는다는 것((8)의 (ii))을 유리수 계수 다항식으로 증명한다."
+    note: "C([a, b], ℝ)과 C([a, b], ℂ)이 가산 조밀 부분집합을 갖는다는 것((8)의 (ii))을 유리수 계수 다항식으로 증명한다. Proposition 11.6.8 은 콤팩트 거리공간이 가산 조밀 부분집합을 갖는다는 것이고, 증명은 자연수 n 마다 반지름 1/n 인 유한 개의 공을 잡는다. 이 항목은 콤팩트 공간의 경우를 진술하지 않는다."
+  - ref: lebl-basic-analysis
+    loc: "7.3.4 Exercises, Exercise 7.3.7 (p.277)"
+    checked: original
+    note: "조밀한 부분집합을 정하고 ℝⁿ 이 가산 조밀 부분집합을 가짐을 보이라는 문제이다. (8)의 (i)의 좌표공간이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

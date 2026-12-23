@@ -10,13 +10,25 @@ summary: 노름이 정하는 거리가 칸토어 완비인 노름공간을 바�
 requires: [normed-space, cantor-complete-metric-space, metric-space, open-ball, topology-examples, complete-metric-space, cauchy-sequence-in-metric-space, sequence-in-a-space, convergence-in-metric-spaces, closed-set, closure-in-a-metric-space, interior-and-closure, dense-subset, diameter, choice-function, injective-surjective-bijective, inverse-function, lipschitz-map, metric-space-examples, vector-space-over-a-field, span-and-independence-over-a-field, basis-over-a-field, finite-sums-in-a-ring, linear-maps-over-a-field, standard-inner-product, standard-complex-inner-product, norm-in-inner-product-space, norm-in-complex-inner-product-space, cauchy-schwarz-inequality, complex-cauchy-schwarz-inequality, archimedean-property, order-properties-of-reals, recursion-theorem]
 sources:
   - ref: blackadar-farah-karagila-hilbert-spaces
-    loc: "2절 Hilbert Spaces, Definition 2.0.1 과 그 뒤 문단 (p.5)"
+    loc: "2절 Hilbert Spaces, Definition 2.0.1 과 그 뒤 문단 (p.5); 1절 Completeness and its Consequences, Theorem 1.0.2 의 (i), (ii)와 그 뒤 문단 (p.4); 4절 4.0.1 (iv) (p.8)"
     checked: original
-    note: "바나흐 공간을 노름의 거리가 'σ-complete' 인 노름공간으로 정하는 출처의 정의이고, 이 항목의 정의와 같다('칸토어 완비'라는 이름은 cantor-complete-metric-space 의 메모를 볼 것). 출처는 가산 선택 공리가 있으면 보통의 정의와 같다고 적고, 유한차원 내적공간은 유계 닫힌집합이 콤팩트이므로 힐베르트 공간이라고 적는다. (4)의 𝕂ⁿ 이 그 경우이고, 이 항목의 증명은 콤팩트성 대신 좌표마다 한 점으로 좁혀 간다."
+    note: "바나흐 공간을 노름의 거리가 'σ-complete' 인 노름공간으로 정하는 출처의 정의이고, 이 항목의 정의와 같다('칸토어 완비'라는 이름은 cantor-complete-metric-space 의 메모를 볼 것). 출처는 가산 선택 공리가 있으면 보통의 정의와 같다고 적고, 유한차원 내적공간은 유계 닫힌집합이 콤팩트이므로 힐베르트 공간이라고 적는다. (4)의 𝕂ⁿ 이 그 경우이고, 이 항목의 증명은 콤팩트성 대신 좌표마다 한 점으로 좁혀 간다. 4.0.1 (iv)는 유한차원 내적공간이 선택 없이 σ-complete 라고 다시 적는다. Theorem 1.0.2 의 (ii)에서 (i)이 나온다는 것과 닫힌 부분집합에 관한 뒤 문단이 (3)의 두 문장을 거리공간에서 적은 것이다."
   - ref: arcozzi-functional-analysis
     loc: "1.1.2 Complete metric spaces and Banach spaces, 바나흐 공간의 정의 (p.5)"
     checked: original
     note: "출처는 노름이 정하는 거리로 완비인 노름공간을 바나흐 공간이라 하고, 완비를 모든 코시 수열이 수렴한다는 뜻으로 쓴다(p.3). 이 항목의 정의와 다르며, 두 정의의 관계가 (1)과 (2)이다."
+  - ref: lebl-basic-analysis
+    loc: "7.4.1 Cauchy sequences and completeness, Proposition 7.4.4 (p.279), Proposition 7.4.6 (p.280)"
+    checked: original
+    note: "ℝⁿ 이 코시 수열의 뜻으로 완비라는 것과, 그런 완비인 거리공간의 닫힌 부분집합이 완비라는 것이다. (4)와 (3)의 (i)을 코시 수열의 뜻으로 적은 것이다."
+  - ref: sandoval-romero-measure-and-integration
+    loc: "7.3 The spaces Lᵖ, 바나흐 공간의 정의 (p.208)"
+    checked: original
+    note: "모든 코시 수열이 수렴하는 노름공간을 바나흐 공간이라 한다. 이 항목의 정의와의 관계는 (1)과 (2)이다."
+  - ref: trench-real-analysis
+    loc: "8.1 Introduction to Metric Spaces, 연습문제 8.1.29 (a), trench_real_analysis.tex:38002–38005"
+    checked: original
+    note: "1 이상인 p 에 대하여 p-노름을 준 ℝⁿ 이 코시 수열의 뜻으로 완비임을 보이라는 문제이다. p = 2 이면 (4)의 좌표공간이고, 예시 '좌표가 둘인 공간의 다른 노름'은 p = 1 이고 좌표가 둘인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

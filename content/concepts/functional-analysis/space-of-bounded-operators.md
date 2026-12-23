@@ -11,17 +11,21 @@ requires: [bounded-linear-operator, normed-space, banach-space, cantor-complete-
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.3 The dual of a Banach space, Exercise 3.3, Theorem 3.6, Exercise 3.4 (p.60), 세 위상의 정의 (p.61)"
+    loc: "3.3 The dual of a Banach space, Exercise 3.3, Theorem 3.6, Exercise 3.4 와 그 뒤 문단 (p.60), 세 위상의 정의 (p.61); 6.1.1 Definition and basic properties, 보기 (1) (p.136)"
     checked: original
-    note: "Exercise 3.3 은 작용소 노름이 L(X, Y) 의 노름임을, Theorem 3.6 은 X, Y 가 바나흐 공간이면 L(X, Y) 가 완비임을, Exercise 3.4 는 합성의 노름이 노름의 곱 이하임을 말한다. (1), (5), (2)의 (i)이 이것이다. 출처의 완비는 코시 수열의 뜻이고 증명은 코시 수열의 점별 극한을 잡는다. (5)의 증명은 단위 공으로 제한해 유계 함수의 공간에 넣는다. 출처는 X 도 바나흐 공간이라 가정하지만 그 증명은 X 의 완비를 쓰지 않는다. p.61 은 작용소 노름의 위상과, 벡터마다의 수렴으로 정한 강한 작용소 위상을 나눈다. (3)은 앞의 수렴에서 뒤의 수렴이 나온다는 것이다."
+    note: "Exercise 3.3 은 작용소 노름이 L(X, Y) 의 노름임을, Theorem 3.6 은 X, Y 가 바나흐 공간이면 L(X, Y) 가 완비임을, Exercise 3.4 는 합성의 노름이 노름의 곱 이하임을 말한다. (1), (5), (2)의 (i)이 이것이다. 출처의 완비는 코시 수열의 뜻이고 증명은 코시 수열의 점별 극한을 잡는다. (5)의 증명은 단위 공으로 제한해 유계 함수의 공간에 넣는다. 출처는 X 도 바나흐 공간이라 가정하지만 그 증명은 X 의 완비를 쓰지 않는다. p.61 은 작용소 노름의 위상과, 벡터마다의 수렴으로 정한 강한 작용소 위상을 나눈다. (3)은 앞의 수렴에서 뒤의 수렴이 나온다는 것이다. p.60 과 p.136 은 L(X) 가 합성을 곱으로 하는 바나흐 대수이고 항등작용소의 노름이 1 이라고 적는다. (2)를 한 공간에서 적은 것이다."
   - ref: blackadar-farah-karagila-hilbert-spaces
     loc: "7절 Bounded Operators, Proposition 7.0.1 과 그 뒤 문단 (p.30)"
     checked: original
     note: "힐베르트 공간 H 위의 유계 작용소의 공간이 이 사이트의 칸토어 완비에 해당하는 뜻으로 완비라는 명제이고, 뒤 문단은 노름공간 X 와 완비인 노름공간 Y 사이로 넓혀도 성립한다고 적는다. (5)와 같은 결론이다. 출처의 증명은 작용소의 감소열에서 벡터마다 값의 집합의 감소열을 얻어 한 점으로 좁힌다. 이 항목에서는 그 논법이 유계 함수의 공간의 증명 안에 들어 있다."
   - ref: lebl-basic-analysis-2
-    loc: "8.2 Analysis with vector spaces, Proposition 8.2.5 (p.23)"
+    loc: "8.2 Analysis with vector spaces, Proposition 8.2.5 (p.23); 8.2.4 Exercises, Exercise 8.2.5 d), Exercise 8.2.6 a) (p.32)"
     checked: original
-    note: "유한차원 노름공간에서 작용소 노름의 삼각부등식, 동차성, 합성의 부등식을 진술하고 증명한다. (1)과 (2)의 (i)의 증명이 같다."
+    note: "유한차원 노름공간에서 작용소 노름의 삼각부등식, 동차성, 합성의 부등식을 진술하고 증명한다. (1)과 (2)의 (i)의 증명이 같다. Exercise 8.2.6 a)는 x 를 xa 로 보내는 ℝ 에서 ℝⁿ 으로의 사상의 노름이 a 의 노름임을 보이라는 문제이고, 예시 '스칼라에서 나가는 작용소'와 같은 사상이다. Exercise 8.2.5 d)의 행렬이 주는 작용소는 첫 확인 질문의 T 와 같다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "6장 4절, 4.2 Operator norm of a linear transformation (p.182)"
+    checked: original
+    note: "작용소 노름이 노름의 네 성질을 가져 선형변환의 공간 위의 노름이 된다고 적는다. 유한차원 내적공간의 경우의 (1)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

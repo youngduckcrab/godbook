@@ -13,7 +13,7 @@ sources:
   - ref: blackadar-farah-karagila-hilbert-spaces
     loc: "3절 Orthonormal Bases and ℓ²-Spaces, 3.0.1, 3.0.3, p.7"
     checked: original
-    note: "3.0.1 은 0 이상인 실숫값 함수의 집합 위의 합을 유한 부분집합 위의 합의 상한으로 정한다. 3.0.3 은 두 제곱합가능 함수의 곱에 대해, 유한 부분집합 위의 합이 만드는 'net' 이 포함 관계를 따라 복소수 하나로 수렴한다고 적는다. (4)와 (6)은 그 수렴을 net 이라는 말 없이 ε 과 유한 부분집합으로 적은 것이다. 출처는 'The usual proofs show' 라고만 하고 증명을 적지 않는다."
+    note: "3.0.1 은 0 이상인 실숫값 함수의 집합 위의 합을 유한 부분집합 위의 합의 상한으로 정한다. 3.0.3 은 두 제곱합가능 함수의 곱에 대해, 유한 부분집합 위의 합이 만드는 'net' 이 포함 관계를 따라 복소수 하나로 수렴한다고 적는다. (4)와 (6)은 그 수렴을 net 이라는 말 없이 ε 과 유한 부분집합으로 적은 것이다. 출처는 그 수렴을 'the CBS inequality shows that' 이라는 말로 적고 증명을 덧붙이지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
