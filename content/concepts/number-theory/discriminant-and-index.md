@@ -11,21 +11,21 @@ requires: [number-field, ring-of-integers-of-a-number-field, discriminant-of-a-b
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "6.2절 Discriminants, Proposition 6.2.6 과 증명 p.73, Example 6.2.7 뒤의 문단(Proposition 6.2.6 gives an algorithm …) p.73, Example 6.2.8 p.74"
+    loc: "2.3.2절 Number fields, rings of integers, and orders, Example 2.3.18 pp.31–32; 6.2절 Discriminants, Proposition 6.2.6 과 증명 p.73, Example 6.2.7 과 그 뒤의 문단(Proposition 6.2.6 gives an algorithm …) p.73, Example 6.2.8 p.74"
     checked: original
-    note: "Proposition 6.2.6 은 정수환 안의 order 의 판별식이 지표의 제곱에 수체의 판별식을 곱한 것이라는 진술로, (2)의 (i)을 부분환인 것에 대해 적은 것이다. 증명은 바꿈 행렬의 행렬식의 절댓값이 지표라는 것을 쓴다. 이 항목은 그것을 (1)에서 증명하고, 부분환이 아닌 덧셈 부분군에도 쓴다. Example 6.2.7 뒤의 문단은 지표가 판별식을 나누는 가장 큰 제곱의 제곱근을 나눈다는 것으로 정수환을 찾는 방법을 적는다. (3), (4)의 쓰임과 같다. Example 6.2.8 은 1, √5 의 지표 2 로, '지표 2 를 찾아내기'와 같은 예이다."
+    note: "Proposition 6.2.6 은 정수환 안의 order 의 판별식이 지표의 제곱에 수체의 판별식을 곱한 것이라는 진술로, (2)의 (i)을 부분환인 것에 대해 적은 것이다. 증명은 바꿈 행렬의 행렬식의 절댓값이 지표라는 것을 쓴다. 이 항목은 그것을 (1)에서 증명하고, 부분환이 아닌 덧셈 부분군에도 쓴다. Example 6.2.7 뒤의 문단은 지표가 판별식을 나누는 가장 큰 제곱의 제곱근을 나눈다는 것으로 정수환을 찾는 방법을 적는다. (3), (4)의 쓰임과 같다. Example 6.2.8 은 1, √5 의 지표 2 로, '지표 2 를 찾아내기'와 같은 예이다. Example 6.2.7 은 판별식이 −503 인 삼차 수체에서 ℤ[α] 꼴의 부분환의 지표가 모두 짝수라는 것을 든다. '판별식 −23 과 503'의 뒤의 수와 같다. Example 2.3.18 은 원소 하나가 만드는 부분환의 지표가 2197 인 삼차 수체이다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, Optional: Proof that 𝒪_K is a free ℤ-module 절의 First proof 소절, alg-NT/classgrp.tex:862–950, 그 가운데 exercise :892–914"
+    loc: "Minkowski bound and class groups 장, Optional: Proof that 𝒪_K is a free ℤ-module 절의 First proof 소절, alg-NT/classgrp.tex:862–950, 그 가운데 exercise :890–895 와 :905–912, 끝의 증명 :920–944"
     checked: original
-    note: "exercise 들은 부분군 A 가 정수환에서 지표가 유한하다는 것과 지표를 곱하면 A 에 든다는 것, 판별식의 비의 절댓값이 지표의 제곱이라는 것, 판별식을 곱해도 A 에 든다는 것을 묻는다. (2)의 (i)–(iii)이다."
+    note: "exercise 들은 부분군 A 가 정수환에서 지표가 유한하다는 것과 지표를 곱하면 A 에 든다는 것, 판별식의 비의 절댓값이 지표의 제곱이라는 것, 판별식을 곱해도 A 에 든다는 것을 묻는다. (2)의 (i)–(iii)이다. 920–944행은 대각합의 행렬과 크라메르 공식으로 판별식을 곱하면 A 에 든다는 것을 보인다. (2)의 (iii)의 뒷부분을 다른 길로 얻는 것이다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/RingTheory/Discriminant.lean:247–251, discr_mul_isIntegral_mem_adjoin 과 그 설명 주석과 증명 (247–288줄)"
     checked: original
     note: "출처는 원시원 하나의 거듭제곱으로 된 기저의 판별식을 정수적인 원소에 곱하면 그 원소가 생성한 부분환에 든다는 것을 크라메르 공식으로 증명한다. (2)의 (iii)의 경우이다. 이 항목은 지표를 써서 얻는다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "7장 Integral Bases, N.B. p.39"
+    loc: "7장 Integral Bases, N.B. p.39, Lemma 34 의 증명 pp.40–42"
     checked: original
-    note: "출처는 정수 기저가 정확히 판별식의 절댓값이 가장 작은 기저라고 적는다. 지표가 1 인 것과 같은 조건이며, (2)의 (ii)에 해당한다."
+    note: "출처는 정수 기저가 정확히 판별식의 절댓값이 가장 작은 기저라고 적는다. 지표가 1 인 것과 같은 조건이며, (2)의 (ii)에 해당한다. Lemma 34 의 증명은 정수환의 원소를 기저의 정수 계수 일차결합을 p 로 나눈 꼴로 쓰고 계수가 모두 p 의 배수임을 보인다. (4)와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

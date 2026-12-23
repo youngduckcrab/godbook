@@ -15,15 +15,15 @@ sources:
     checked: original
     note: "출처는 정수 기저의 판별식이 모두 같다는 것을 보이고 그 공통의 값을 수체의 판별식이라 한다. 이 항목의 정의와 (1)의 (i)이다. N.B. 는 정수 기저가 정확히 판별식의 절댓값이 가장 작은 기저라는 것으로 (1)의 (ii)에 해당한다. Examples 의 (1)은 이차 수체의 판별식을 매장의 값의 행렬식으로 셈한다. (6)과 같은 값이다."
   - ref: stein-algebraic-number-theory
-    loc: "6.2절 Discriminants, 첫머리의 계산 p.71, Definition 6.2.2 p.72, Example 6.2.8 p.74"
+    loc: "6.2절 Discriminants, 첫머리의 계산 p.71, Definition 6.2.2 와 Example 6.2.5 p.72, Example 6.2.8 p.74"
     checked: original
-    note: "출처는 수체의 판별식을 정수환의 ℤ-기저의 판별식으로 정의하고 d_K 와 Disc(K) 로 쓴다. 첫머리는 기저를 바꾸면 행렬식이 ±1 배가 되므로 제곱이 기저에 따라 달라지지 않는다고 적는다. Example 6.2.8 은 이차 수체 하나의 판별식 5 를 셈하고, '이차 수체의 판별식'에 같은 수가 있다."
+    note: "출처는 수체의 판별식을 정수환의 ℤ-기저의 판별식으로 정의하고 d_K 와 Disc(K) 로 쓴다. 첫머리는 기저를 바꾸면 행렬식이 ±1 배가 되므로 제곱이 기저에 따라 달라지지 않는다고 적는다. Example 6.2.5 와 6.2.8 은 같은 이차 수체의 판별식 5 를 셈하고, '이차 수체의 판별식'에 같은 수가 있다."
   - ref: chen-napkin
     loc: "Minkowski bound and class groups 장, The discriminant of a number field 절, definition alg-NT/classgrp.tex:185–196, 뒤의 문장 :197–198, 예 [Discriminant of K = ℚ(√2)] :199–206, [Discriminant of ℚ(i)] :207–228, [Discriminant of ℚ(√5)] :229–247, exercise :248–258; Problem [Trace representation of Δ_K] alg-NT/discriminant.tex:28–48"
     checked: original
     note: "출처는 정수환의 ℤ-기저의 매장의 값으로 만든 행렬의 행렬식의 제곱을 Δ_K 로 쓴다. (4)의 식이다. 기저에 따라 달라지지 않는다는 것은 증명하지 않는다고 적는다('we will not prove this here'). 예들의 값은 '이차 수체의 판별식'의 값과 겹치고, exercise 는 (6)이다. discriminant.tex 의 Problem 은 대각합의 행렬의 행렬식과 같다는 것이다."
   - ref: mathlib4-number-fields
-    loc: "Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean:36–37, discr; :42–44, discr_ne_zero; :46–49, discr_eq_discr; :64–66, discr_eq_discr_of_ringEquiv; :76–, numberField_discr"
+    loc: "Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean:36–37, discr; :42–44, discr_ne_zero; :46–49, discr_eq_discr; :64–66, discr_eq_discr_of_ringEquiv; :76–88, numberField_discr"
     checked: original
     note: "discr_ne_zero 는 (2)의 앞부분, discr_eq_discr 는 (1)의 (i)이다. discr_eq_discr_of_ringEquiv 는 환으로 동형인 두 수체의 판별식이 같다는 것으로 (5)를 품는다. numberField_discr 는 유리수체의 판별식이 1 이라는 것으로 (2)의 끝 문장이다."
 status: reviewed

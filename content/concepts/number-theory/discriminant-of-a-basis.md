@@ -11,17 +11,17 @@ requires: [number-field, embeddings-of-a-number-field, norm-and-trace-in-a-numbe
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "5장 Trace, Norm, and Discriminant, Δ 의 정의 (ii)와 N.B. (2) pp.24–25, Proposition 16 p.25, Proposition 17 p.25, Corollary 18 pp.25–26, Proposition 19 (ii) p.26; 6장 Algebraic Integers and Number Rings, Proposition 26 (ii) p.34"
+    loc: "5장 Trace, Norm, and Discriminant, Δ 의 정의 (ii)와 N.B. (2) pp.24–25, Proposition 16 p.25, Proposition 17 p.25, Corollary 18 pp.25–26, Proposition 19 (ii) p.26, Examples (1) p.27; 6장 Algebraic Integers and Number Rings, Proposition 26 (ii) p.34"
     checked: original
-    note: "출처는 원소의 열의 판별식을 매장의 값으로 만든 행렬의 행렬식의 제곱으로 정의하고, 대각합의 행렬의 행렬식과 같다는 것을 Proposition 16 에서 보인다. 이 항목은 거꾸로 대각합의 행렬로 정의한다. N.B. (2)는 원시원을 다르게 잡거나 원소의 차례를 바꾸어도 값이 같다는 것으로 (1)의 (i)과 (2)의 (ii)에 해당한다. Corollary 18 은 판별식이 0 이 아닌 것과 기저인 것이 같다는 것이고, 출처의 증명은 T(αα_j) = 0 인 α ≠ 0 에서 β = 1/α 를 넣어 n = 0 을 얻는다. (3)과 (5)의 증명이 이 길을 따른다. Proposition 19 의 (ii)는 (2)의 (i), Proposition 26 의 (ii)는 (4)이다."
+    note: "출처는 원소의 열의 판별식을 매장의 값으로 만든 행렬의 행렬식의 제곱으로 정의하고, 대각합의 행렬의 행렬식과 같다는 것을 Proposition 16 에서 보인다. 이 항목은 거꾸로 대각합의 행렬로 정의한다. N.B. (2)는 원시원을 다르게 잡거나 원소의 차례를 바꾸어도 값이 같다는 것으로 (1)의 (i)과 (2)의 (ii)에 해당한다. Corollary 18 은 판별식이 0 이 아닌 것과 기저인 것이 같다는 것이고, 출처의 증명은 T(αα_j) = 0 인 α ≠ 0 에서 β = 1/α 를 넣어 n = 0 을 얻는다. (3)과 (5)의 증명이 이 길을 따른다. Proposition 19 의 (ii)는 (2)의 (i), Proposition 26 의 (ii)는 (4)이다. p.27 의 Examples (1)은 이차 수체에서 m 의 제곱근의 거듭제곱의 열의 판별식 4m 을 셈한다. (7)과 이어진다."
   - ref: stein-algebraic-number-theory
     loc: "6.2절 Discriminants, 첫머리의 계산 p.71, Lemma 6.2.1 과 증명 pp.71–72, Definition 6.2.2 p.72; Example 6.2.8, Example 6.2.9 p.74"
     checked: original
     note: "Definition 6.2.2 는 K 의 ℚ-기저의 판별식을 대각합의 행렬의 행렬식으로 정의한다. 이 항목의 정의와 같은 꼴이고, 이 항목은 기저가 아닌 열에도 정의한다. 첫머리의 계산은 매장의 값의 행렬 A 에 대하여 det(A)² 이 대각합의 행렬의 행렬식이라는 것이다. Lemma 6.2.1 은 대각합이 주는 쌍선형 형식이 퇴화하지 않는다는 것으로 (5)의 (i)이고, 증명은 b = a⁻¹ 을 넣는다. Example 6.2.8 은 기저 1, √5 의 판별식 20 을 셈한다. '판별식이 정수라고 열이 대수적 정수로 이루어진 것은 아니다'의 첫 계산과 같다. Example 6.2.9 는 2 의 세제곱근의 거듭제곱의 열에서 대각합의 행렬을 적는다. '삼차 수체의 거듭제곱 기저'와 같은 발상이다. 출처는 그 행렬식을 108 로 적는데, 적혀 있는 행렬의 행렬식은 −108 이다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, The discriminant of a number field 절, definition alg-NT/classgrp.tex:185–196, 예 [Discriminant of ℚ(i)] :207–228, exercise :248–258"
+    loc: "Minkowski bound and class groups 장, The discriminant of a number field 절, definition alg-NT/classgrp.tex:185–196, 예 [Discriminant of ℚ(i)] :207–228, exercise :248–258; More properties of the discriminant 장, Problem [Trace representation of Δ_K] alg-NT/discriminant.tex:28–48"
     checked: original
-    note: "출처는 정수환의 ℤ-기저의 매장의 값으로 만든 행렬의 행렬식의 제곱을 수체의 판별식으로 정의한다. (1)의 (i)의 오른쪽을 정수환의 ℤ-기저에 쓴 것이다. ℚ(i) 의 예는 판별식이 음수일 수 있다는 것을 보인다. exercise 는 이차 수체의 판별식을 d 를 4 로 나눈 나머지에 따라 셈하는 것으로 (7)에 해당한다."
+    note: "출처는 정수환의 ℤ-기저의 매장의 값으로 만든 행렬의 행렬식의 제곱을 수체의 판별식으로 정의한다. (1)의 (i)의 오른쪽을 정수환의 ℤ-기저에 쓴 것이다. ℚ(i) 의 예는 판별식이 음수일 수 있다는 것을 보인다. exercise 는 이차 수체의 판별식을 d 를 4 로 나눈 나머지에 따라 셈하는 것으로 (7)에 해당한다. discriminant.tex 의 Problem 은 매장의 값으로 정한 판별식이 대각합의 행렬의 행렬식과 같다는 것을 묻고, 행렬 M 과 그 전치의 곱을 보라는 힌트를 붙인다. (1)의 (i)과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

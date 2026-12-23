@@ -13,11 +13,15 @@ sources:
   - ref: wright-theory-of-algebraic-numbers
     loc: "9장 Ideals in a Number Ring, J⁻¹ 의 정의와 Lemma 52 p.53, Lemma 53 과 증명 p.54; 10장 Some Structure Theory for Ideals in a Number Ring, Proposition 57 pp.57–58, 'I divides J' 의 정의 p.58; 12장 Ideal-Class Group and the Class Number, Proposition 68 과 증명 p.66"
     checked: original
-    note: "Proposition 68 은 (4)와 같은 결론이다. 출처는 소 아이디얼 P 의 역 P⁻¹ 을 K 안에서 정하고 PP⁻¹ 이 정수환이라는 것(Lemma 53)을 써서 그것과 유일 인수분해를 차례로 얻고, Proposition 57 은 유일 인수분해에서 (6)을 얻는다. 이 항목은 류가 유한 개라는 것에서 (3)과 (4)를 얻고, (5)와 (6)은 유일 인수분해보다 먼저 온다. Lemma 53 의 증명에서 원소가 정수 행렬의 고윳값이라 대수적 정수라는 논법은 (2)의 증명에서 수체의 정수환의 (7)의 (i)을 쓰는 것과 같은 논법이다."
+    note: "Proposition 68 은 (4)와 같은 결론이다. 출처는 α 를 I 의 영이 아닌 원소라 하고 (β)I 가 (α) 에 포함되는 β 전체를 J 로 둔다. IJ 가 (α) 가 아니면 소 아이디얼 P 의 역 P⁻¹ 의 원소로 정수환에 들지 않는 것(Lemma 52)이 J 를 J 안으로 보내게 되어 모순이라는 것이다. PP⁻¹ 이 정수환이라는 Lemma 53 은 유일 인수분해에 쓰이고, Proposition 57 은 유일 인수분해에서 (6)을 얻는다. 이 항목은 류가 유한 개라는 것에서 (3)과 (4)를 얻고, (5)와 (6)은 유일 인수분해보다 먼저 온다. Lemma 53 과 Proposition 68 의 증명에서 원소가 정수 행렬의 고윳값이라 대수적 정수라는 논법은 (2)의 증명에서 수체의 정수환의 (7)의 (i)을 쓰는 것과 같은 논법이다. p.58 은 (6)의 L 을 몫 J/I 라 부른다. '품는 아이디얼에서 몫 찾기'의 L 이 그것이다."
   - ref: stein-algebraic-number-theory
     loc: "3.1절 Dedekind Domains, Theorem 3.1.8 과 Definition 3.1.9 p.44, Theorem 3.1.8 의 증명 pp.45–46"
     checked: original
     note: "Theorem 3.1.8 은 분수 아이디얼 전체가 군을 이룬다는 것이고, 소거는 그 군의 성질로 나온다. Definition 3.1.9 는 I ⊇ J 를 I 가 J 를 나눈다는 말의 정의로 삼는다. 이 항목은 J = IL 인 L 이 있다는 것을 정의로 삼고 (6)에서 두 조건이 같음을 보인다."
+  - ref: chen-napkin
+    loc: "Unique factorization (finally!) 장, Unique factorization works 절, example [What went wrong if 𝒜 is not integrally closed?] alg-NT/dedekind.tex:304–316; Fractional ideals 절, Theorem [Fractional ideals form a group] :596–602"
+    checked: original
+    note: "304–316행의 예는 √−3 의 정수 계수 일차결합으로 된 환에서 2 와 1 + √−3 이 생성한 소 아이디얼 𝔭 가 𝔭² = (2)𝔭 를 만족하지만 𝔭 ≠ (2) 라는 것이다. '정수환보다 작은 부분환에서는 소거가 안 될 수 있다'와 같은 환, 같은 아이디얼이다. 출처는 분해가 하나가 아니라는 말로, 이 항목은 소거가 안 된다는 말로 적는다. 596–602행의 정리는 분수 아이디얼이 곱에 관하여 군을 이룬다는 것으로, 소거는 거기에서 나온다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/RingTheory/DedekindDomain/Ideal/Basic.lean:393–407, Ideal.dvd_iff_le"
     checked: original

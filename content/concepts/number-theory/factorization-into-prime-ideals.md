@@ -11,17 +11,17 @@ requires: [number-field, ring-of-integers-of-a-number-field, norm-of-an-ideal, c
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "9장 Ideals in a Number Ring, Theorem 50 p.52, Proposition 55 와 증명 pp.54–55, Proposition 56 과 증명·multiplicity 의 정의 p.55, N.B. pp.55–56; 10장 Some Structure Theory for Ideals in a Number Ring, Corollary 58 과 Proposition 59 p.58, Corollary 60 p.59"
+    loc: "9장 Ideals in a Number Ring, Theorem 50 p.52, Proposition 55 와 증명 pp.54–55, Proposition 56 과 증명·multiplicity 의 정의 p.55, N.B. pp.55–56; 10장 Some Structure Theory for Ideals in a Number Ring, Corollary 58 과 Proposition 59 p.58, Corollary 60 p.59; 13장 Ramification and Degree, Lemma 82 와 증명 p.76; 8장 The Problem of Unique Factorization in a Number Ring, Proposition 40 과 그 뒤의 문장 p.45"
     checked: original
-    note: "Theorem 50 이 이 정리이고 출처는 'Fundamental Theorem of Ideal Theory' 라 부른다. Proposition 55 는 존재를 아이디얼에 포함되는 소 아이디얼의 곱의 길이에 대한 귀납으로, Proposition 56 은 유일성을 소 아이디얼의 역을 곱해 하나씩 지우는 것으로 보인다. 이 항목은 존재를 노름에 대한 귀납으로, 유일성을 (2)의 횟수의 특징으로 보인다. multiplicity 는 (2)의 '나오는 횟수'이다. Proposition 59 의 (ii)는 두 아이디얼의 최대공약수를 지수의 작은 쪽으로 쓴 것으로, (4)의 합에 해당한다. Corollary 60 은 (5)와 같은 종류의 진술이다. 출처는 영이 아닌 진아이디얼만 분해하고, 이 항목은 𝒪_K 를 빈 곱으로 넣는다."
+    note: "Theorem 50 이 이 정리이고 출처는 'Fundamental Theorem of Ideal Theory' 라 부른다. Proposition 55 는 존재를 아이디얼에 포함되는 소 아이디얼의 곱의 길이에 대한 귀납으로, Proposition 56 은 유일성을 소 아이디얼의 역을 곱해 하나씩 지우는 것으로 보인다. 이 항목은 존재를 노름에 대한 귀납으로, 유일성을 (2)의 횟수의 특징으로 보인다. multiplicity 는 (2)의 '나오는 횟수'이다. Proposition 59 의 (ii)는 두 아이디얼의 최대공약수를 지수의 작은 쪽으로 쓴 것으로, (4)의 합에 해당한다. Corollary 60 은 (5)와 같은 종류의 진술이다. 출처는 영이 아닌 진아이디얼만 분해하고, 이 항목은 𝒪_K 를 빈 곱으로 넣는다. N.B. 는 I 를 포함하는 소 아이디얼이 정확히 I 의 분해에 나오는 것들이라는 내용으로 (3)의 (iii), (iv)이다. Lemma 82 는 곱에서의 multiplicity 가 합이라는 것으로 (3)의 (i)이다. p.45 는 같은 환에서 21 이 두 가지로 분해된다는 것을 보인다. '√−5 를 붙인 체에서 6 의 분해'와 같은 발상이다."
   - ref: stein-algebraic-number-theory
-    loc: "3.1절 Dedekind Domains, Theorem 3.1.11 과 증명 pp.46–47, Example 3.1.13 p.47"
+    loc: "3.1절 Dedekind Domains, Theorem 3.1.11 과 증명 pp.46–47, Example 3.1.13 p.47; 20장 Exercises, 16 p.203"
     checked: original
-    note: "출처는 소 아이디얼의 곱으로 쓸 수 없는 아이디얼 가운데 극대인 것을 잡고 분수 아이디얼의 역을 써서 존재를 보인다. Example 3.1.13 은 √−6 을 붙인 체에서 6 이 생성한 아이디얼을 분해한다. '√−5 를 붙인 체에서 6 의 분해'와 같은 종류의 예이다."
+    note: "출처는 소 아이디얼의 곱으로 쓸 수 없는 아이디얼 가운데 극대인 것을 잡고 분수 아이디얼의 역을 써서 존재를 보인다. Example 3.1.13 은 √−6 을 붙인 체에서 6 이 생성한 아이디얼을 분해한다. '√−5 를 붙인 체에서 6 의 분해'와 같은 종류의 예이다. 연습문제 16 은 √−6 을 붙인 체의 정수환에서 원소의 분해는 둘이고 아이디얼의 분해는 하나인 예를 찾으라고 한다. 같은 발상이다."
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, Theorem [Prime factorization works] alg-NT/dedekind.tex:318–326, 그 뒤의 설명 :330–355"
+    loc: "Unique factorization (finally!) 장, Theorem [Prime factorization works] alg-NT/dedekind.tex:318–326, 그 뒤의 설명 :330–355; Motivation 절 :31–43; The factoring algorithm 절, example [Factoring 6 in the integers of ℚ(√−5)] :404–417"
     checked: original
-    note: "정리는 분해의 존재와 유일성, 그리고 나누는 것을 지수로 비교하는 (3)의 (ii)를 함께 적는다. 완전한 증명은 적지 않고 방법을 설명한다."
+    note: "정리는 분해의 존재와 유일성, 그리고 나누는 것을 지수로 비교하는 (3)의 (ii)를 함께 적는다. 완전한 증명은 적지 않고 방법을 설명한다. 31–43행과 404–417행은 √−5 를 붙인 체에서 6 이 생성한 아이디얼을 소 아이디얼 셋으로 분해하고, 2, 3, 1 + √−5, 1 − √−5 가 생성한 아이디얼의 분해도 적는다. '√−5 를 붙인 체에서 6 의 분해'와 같은 예이다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/RingTheory/DedekindDomain/Ideal/Lemmas.lean: sup_mul_inf :307, isCoprime_iff_gcd :347, sup_eq_prod_inf_factors :396"
     checked: original

@@ -11,15 +11,15 @@ requires: [number-field, ring-of-integers-of-a-number-field, norm-of-an-ideal, i
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "12장 Ideal-Class Group and the Class Number, Definitions 와 Proposition 67 p.65, Proposition 68 과 그 뒤의 문단·Definitions·Theorem 69 p.66"
+    loc: "12장 Ideal-Class Group and the Class Number, Definitions 와 Proposition 67 p.65, Proposition 68 과 그 뒤의 문단·Definitions·Theorem 69 p.66, 류수와 유일 인수분해에 관한 문장 p.69; 16장 Computing the Ideal-Class Group in Quadratic Fields, Example 2 의 결론 p.92"
     checked: original
-    note: "출처는 {0} 을 포함한 모든 아이디얼의 류에서 {0} 의 류를 뺀 것을 C(R) 로 쓰고, Proposition 67 과 68 로 아벨군임을 얻어 ideal-class group 이라 하고 그 위수를 class number 라 한다. 이 항목의 정의와 같은 군이다."
+    note: "출처는 {0} 을 포함한 모든 아이디얼의 류에서 {0} 의 류를 뺀 것을 C(R) 로 쓰고, Proposition 67 과 68 로 아벨군임을 얻어 ideal-class group 이라 하고 그 위수를 class number 라 한다. 이 항목의 정의와 같은 군이다. p.69 는 정수환이 유일 인수분해 정역인 것과 류수가 1 인 것이 같다고 적는다. (5)와 이어진다. p.92 는 √−5 를 붙인 체의 류수가 2 이고 주 아이디얼이 아닌 류가 2 와 1 + √−5 가 생성한 아이디얼의 류라는 것을 보인다. '류수가 1 인 체와 2 인 체'와 같은 예이다."
   - ref: stein-algebraic-number-theory
-    loc: "7.1절 The Class Group, Definition 7.1.1 p.77; 7.2절 p.83"
+    loc: "7.1절 The Class Group, Definition 7.1.1 p.77; Example 7.1.4 pp.78–79; 7.2절 p.83; 7.3절 More About Computing Class Groups, Example 7.3.4 p.85"
     checked: original
-    note: "Definition 7.1.1 은 분수 아이디얼의 군을 주 분수 아이디얼의 부분군으로 나눈 몫군을 류군 C_K 라 한다. 이 항목은 분수 아이디얼 없이 정수환의 아이디얼의 류만 쓴다. 7.2절은 류수가 1 인 수체를 이야기한다."
+    note: "Definition 7.1.1 은 분수 아이디얼의 군을 주 분수 아이디얼의 부분군으로 나눈 몫군을 류군 C_K 라 한다. 이 항목은 분수 아이디얼 없이 정수환의 아이디얼의 류만 쓴다. 7.2절은 류수가 1 인 수체를 이야기한다. Example 7.1.4 와 7.3.4 는 √10 과 √−6 을 붙인 체의 류군을 셈하고, 류수는 둘 다 2 이다. '류수가 1 인 체와 2 인 체'와 같은 발상이다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, The class group 절 alg-NT/classgrp.tex:16–37, Computation of class numbers 절 alg-NT/classgrp.tex:661–665"
+    loc: "Minkowski bound and class groups 장, The class group 절 alg-NT/classgrp.tex:15–37, 예 [Ideal classes in ℚ(√−5)] :39–78, 류수에 관한 문단 :80–84, Computation of class numbers 절 alg-NT/classgrp.tex:661–664"
     checked: original
     note: "출처도 류군을 Cl_K 로 쓰고 분수 아이디얼의 몫군으로 정의한다. Computation of class numbers 절의 첫 정의가 류수를 Cl_K 의 위수로 정한다."
   - ref: mathlib4-number-fields

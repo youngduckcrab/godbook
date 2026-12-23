@@ -11,17 +11,17 @@ requires: [number-field, ring-of-integers-of-a-number-field, embeddings-of-a-num
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "7장 Integral Bases, 정의와 Proposition 29, Corollary 30, Theorem 31 과 증명 pp.37–38, Proposition 32 와 증명 pp.38–39, 그 뒤의 N.B. p.39"
+    loc: "7장 Integral Bases, 정의와 Proposition 29, Corollary 30, Theorem 31 과 증명 pp.37–38, Proposition 32 와 증명 pp.38–39, 그 뒤의 N.B. p.39, Examples (1) Quadratic Number Fields p.39; 9장 Ideals in a Number Ring, N.B. 와 Proposition 46 p.49"
     checked: original
-    note: "출처는 정수환의 모든 원소를 정수 계수로 꼭 한 가지로 쓰게 하는 열을 정수 기저라 한다. Theorem 31 의 증명은 정수로 이루어진 기저 가운데 판별식의 절댓값이 가장 작은 것을 잡고, 정수가 아닌 좌표가 있으면 그 정수 부분을 빼어 판별식이 더 작은 기저를 만든다. (1)의 증명이 이 길이며, 이 항목은 정수환 대신 정수환의 덧셈 부분군에 대해 쓴다. Proposition 29 와 Corollary 30 은 (2)의 (i), (ii)에, N.B. 는 (3)의 (ii)에 해당한다. Proposition 32 의 증명은 두 판별식이 서로 나누고 비가 제곱이라는 것을 쓴다. (3)의 (i)의 증명은 바꿈 행렬이 서로 역이라는 것을 쓴다."
+    note: "출처는 정수환의 모든 원소를 정수 계수로 꼭 한 가지로 쓰게 하는 열을 정수 기저라 한다. Theorem 31 의 증명은 정수로 이루어진 기저 가운데 판별식의 절댓값이 가장 작은 것을 잡고, 정수가 아닌 좌표가 있으면 그 정수 부분을 빼어 판별식이 더 작은 기저를 만든다. (1)의 증명이 이 길이며, 이 항목은 정수환 대신 정수환의 덧셈 부분군에 대해 쓴다. Proposition 29 는 (2)의 (ii), Corollary 30 은 (2)의 (i), N.B. 는 (3)의 (ii)에 해당한다. Proposition 32 의 증명은 두 판별식이 서로 나누고 비가 제곱이라는 것을 쓴다. (3)의 (i)의 증명은 바꿈 행렬이 서로 역이라는 것을 쓴다. Examples 의 (1)은 이차 수체의 정수 기저로 (7)이다. Proposition 46 은 영이 아닌 아이디얼마다 원소가 n 개인 기저가 있다는 것으로 (5)이고, 출처도 Theorem 31 의 증명을 되풀이하면 된다고 적는다. p.49 의 N.B. 는 가우스 정수에서 2 가 생성한 아이디얼의 기저 2, 2i 를 적는다. '아이디얼 ι(2)𝒪_K 의 ℤ-기저를 하나 적을 수 있을까요?'와 겹친다."
   - ref: chen-napkin
-    loc: "Properties of the ring of integers 장, Theorem [𝒪_K is a free ℤ-module of rank n] alg-NT/norm-trace.tex:399–410; Minkowski bound and class groups 장, Optional: Proof that 𝒪_K is a free ℤ-module 절, alg-NT/classgrp.tex:836–1118"
+    loc: "Properties of the ring of integers 장, Theorem [𝒪_K is a free ℤ-module of rank n] alg-NT/norm-trace.tex:399–408; Minkowski bound and class groups 장, Optional: Proof that 𝒪_K is a free ℤ-module 절, alg-NT/classgrp.tex:836–1118"
     checked: original
     note: "Theorem 은 (4)의 (i)이다. classgrp.tex 의 절은 증명을 세 가지 싣는다. 첫 증명은 정수환이 기저를 판별식으로 나눈 열이 만드는 자유 가군 안에 든다는 것을 보인다. 이 항목의 증명과 다른 길이다. 절의 첫머리는 정수환이 유리수 전체처럼 빽빽할 가능성을 먼저 물리쳐야 한다고 적는다. '정수성이 없으면 ℤ-기저가 없을 수 있다'와 이어진다."
   - ref: stein-algebraic-number-theory
-    loc: "6.2절 Discriminants, Example 6.2.8 p.74"
+    loc: "2.4절 Norms and Traces, Proposition 2.4.5 와 증명 p.35; 6.2절 Discriminants, Example 6.2.8 p.74"
     checked: original
-    note: "출처는 기저 1, √5 와 정수환 ℤ[(1+√5)/2] 의 판별식 20 과 5 를 견주어 지표 2 를 얻는다. '판별식을 줄여 가기'의 수와 같다. 이 항목은 지표를 쓰지 않고 (1)의 증명의 한 걸음으로 셈한다."
+    note: "Proposition 2.4.5 는 정수환이 계수가 [K : ℚ] 인 아벨군이라는 것으로 (4)의 (i)에 해당한다. 좌표의 분모가 한없이 커진다면 좌표가 아주 작은 정수환의 원소가 있게 되어 노름이 정수라는 것과 어긋난다는 길로 증명하고, 이 항목은 판별식을 쓴다. Example 6.2.8 에서 출처는 기저 1, √5 와 정수환 ℤ[(1+√5)/2] 의 판별식 20 과 5 를 견주어 지표 2 를 얻는다. '판별식을 줄여 가기'의 수와 같다. 이 항목은 지표를 쓰지 않고 (1)의 증명의 한 걸음으로 셈한다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/NumberField/Basic.lean:435–437, integralBasis; :450–452, mem_span_integralBasis; :454–455, RingOfIntegers.rank"
     checked: original

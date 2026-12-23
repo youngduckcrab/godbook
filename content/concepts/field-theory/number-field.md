@@ -11,17 +11,17 @@ requires: [complex-field, subfield, splitting-fields-in-complex-numbers, extensi
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "3장 Extensions of Complex Number Fields, p.15; 4장 The Primitive Element Theorem, Lemma 13 p.19, Exercise p.20; 6장 Algebraic Integers and Number Rings, Lemma 28 과 그 뒤 문단 p.36"
+    loc: "3장 Extensions of Complex Number Fields, 수체의 정의와 예 pp.15–16; 4장 The Primitive Element Theorem, 원시원의 정의 p.18, Lemma 13 p.19, Exercise p.20; 6장 Algebraic Integers and Number Rings, Lemma 28 과 그 뒤 문단 p.36"
     checked: original
-    note: "출처는 수체를 복소수체의 부분체 가운데 ℚ 의 유한 확대인 것으로 정의한다. 이 항목의 정의와 같은 꼴이고, 이 항목은 ℚ 대신 ι 로 옮긴 ι(ℚ) 를 쓴다. Lemma 13 은 F 위에서 대수적인 원소를 유한 개 붙인 체가 단순 확대라는 것이다. 이 항목의 (4)의 (i)은 이것을 앞 강의의 원시원 정리로 얻는다. Lemma 28 은 ℚ 위에서 대수적인 수에 0 이 아닌 정수를 곱해 대수적 정수로 만들 수 있다는 것이고, 출처는 증명을 연습으로 남긴다. 그 뒤 문단은 원시원을 대수적 정수로 잡을 수 있다고 적는다. (3)과 (4)의 (ii)에 해당한다. p.20 의 연습은 √2 와 3 의 세제곱근을 함께 붙인 체의 차수를 묻는다. '세제곱근과 제곱근을 함께 붙인 체'와 같은 발상이다."
+    note: "출처는 수체를 복소수체의 부분체 가운데 ℚ 의 유한 확대인 것으로 정의한다. 이 항목의 정의와 같은 꼴이고, 이 항목은 ℚ 대신 ι 로 옮긴 ι(ℚ) 를 쓴다. Lemma 13 은 F 위에서 대수적인 원소를 유한 개 붙인 체가 단순 확대라는 것이다. 이 항목의 (4)의 (i)은 이것을 앞 강의의 원시원 정리로 얻는다. Lemma 28 은 ℚ 위에서 대수적인 수에 0 이 아닌 정수를 곱해 대수적 정수로 만들 수 있다는 것이고, 출처는 증명을 연습으로 남긴다. 그 뒤 문단은 원시원을 대수적 정수로 잡을 수 있다고 적는다. (3)과 (4)의 (ii)에 해당한다. p.20 의 연습은 √2 와 3 의 세제곱근을 함께 붙인 체의 차수를 묻는다. '세제곱근과 제곱근을 함께 붙인 체'와 같은 발상이다. pp.15–16 은 수체의 예로 이차 수체와 원분체를 든다. (6)의 (i)과 겹친다."
   - ref: stein-algebraic-number-theory
     loc: "2.3.2절 Number fields, rings of integers, and orders, Definition 2.3.12 p.30; Lemma 2.3.19 p.32"
     checked: original
     note: "Definition 2.3.12 는 수체를 ℚ 를 포함하고 ℚ 위의 벡터공간으로서 차원이 유한한 체로 정의한다. ℂ 의 부분체일 것을 요구하지 않으므로 이 항목의 정의보다 넓다. Lemma 2.3.19 는 정수환 O_K 에 대하여 ℚO_K = K 를 진술한다. 이 항목의 (3)과 같은 내용을 담고 있다."
   - ref: chen-napkin
-    loc: "Algebraic integers 장, Number fields 절, definition alg-NT/numfield.tex:187–191, example [Adjoining an algebraic number] :212–217, example [Non-examples of number fields] :218–221; Primitive element theorem, and monogenic extensions 절, Theorem [Artin's primitive element theorem] :231–236; The ring of integers 장, The ring of integers 절, Theorem alg-NT/norm-trace.tex:319–324"
+    loc: "Algebraic integers 장, Number fields 절, definition alg-NT/numfield.tex:187–191, example [Adjoining an algebraic number] :212–217, example [Non-examples of number fields] :218–221; Primitive element theorem, and monogenic extensions 절, Theorem [Artin's primitive element theorem] :231–236; The ring of integers 장, The ring of integers 절, Theorem alg-NT/norm-trace.tex:319–324; Algebraic integers 장, 끝의 문제 절, Problem alg-NT/numfield.tex:251–254"
     checked: original
-    note: "출처의 정의도 ℚ 를 부분체로 포함하고 ℚ 위에서 유한차원인 체이다. 출처는 ℝ 과 ℂ 가 'there is no finite ℚ-basis' 이므로 수체가 아니라고 까닭 없이 적는다. 이 항목의 반례 '복소수체와 실수를 옮긴 체'는 이것을 기약 다항식의 차수로 증명한다. norm-trace.tex 의 정리는 수체의 원소마다 어떤 정수 n 에서 nx 가 정수환에 든다는 것이고, 증명은 연습으로 남긴다. (3)과 같은 내용이다."
+    note: "출처의 정의도 ℚ 를 부분체로 포함하고 ℚ 위에서 유한차원인 체이다. 출처는 ℝ 과 ℂ 가 'there is no finite ℚ-basis' 이므로 수체가 아니라고 적고, 유한한 기저가 없다는 것은 증명하지 않는다. 이 항목의 반례 '복소수체와 실수를 옮긴 체'는 이것을 기약 다항식의 차수로 증명한다. norm-trace.tex 의 정리는 수체의 원소마다 어떤 정수 n 에서 nx 가 정수환에 든다는 것이고, 증명은 연습으로 남긴다. (3)과 같은 내용이다. 251–254행의 문제는 √2 와 3 의 세제곱근의 합을 근으로 갖는 정수 계수 다항식을 찾는 것이다. 제곱근과 세제곱근을 함께 다룬다는 점에서 '세제곱근과 제곱근을 함께 붙인 체'와 이어진다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,17 +11,17 @@ requires: [number-field, splitting-fields-in-complex-numbers, ring-homomorphism,
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "5장 Trace, Norm, and Discriminant, 매장의 정의와 Proposition 14 pp.21–22; 6장 Algebraic Integers and Number Rings, Proposition 26 의 증명의 Claim 1–3 pp.34–36; 13장 Ramification and Degree, Example p.77"
+    loc: "5장 Trace, Norm, and Discriminant, 매장의 정의와 Proposition 14 pp.21–22; 6장 Algebraic Integers and Number Rings, Proposition 26 의 증명의 Claim 1–3 pp.34–36; 13장 Ramification and Degree, 갈루아 군에 관한 문단·Proposition 83·Example p.77; 16장 Computing the Ideal-Class Group in Quadratic Fields, c 가 짝수라는 논증 p.90"
     checked: original
-    note: "출처는 F 의 유한 확대 K 에 대하여, F 의 원소를 고정하는 단사인 환 준동형 K → ℂ 를 F 위의 매장이라 한다. 이 항목은 F = ι(ℚ) 인 경우이고, 1 을 1 로 보낸다는 것만 정의에 두고 나머지를 (1)에서 증명한다. Proposition 14 는 매장이 정확히 n 개이고 원시원을 그 최소다항식의 근으로 보내는 함수들이라는 것이다. (2)와 같은 내용이다. 출처는 원소를 원시원의 다항식으로 써서 직접 확인하고, 이 항목은 단순 확대로의 동형 연장의 정리를 쓴다. Claim 1 은 매장의 값의 목록이 최소다항식의 근을 n/m 번씩 되풀이한 것이라는 내용으로 (5)의 (i)에 해당한다. 출처는 대칭다항식으로 증명하고, 이 항목은 부분체의 매장의 연장 개수로 증명한다. p.77 의 예는 3 의 세제곱근을 붙인 체가 실수로만 이루어져 있어 켤레 하나가 그 체에 들지 않는다는 것이다. '세제곱근을 붙인 체의 세 매장'의 끝부분과 같은 발상이다."
+    note: "출처는 F 의 유한 확대 K 에 대하여, F 의 원소를 고정하는 단사인 환 준동형 K → ℂ 를 F 위의 매장이라 한다. 이 항목은 F = ι(ℚ) 인 경우이고, 1 을 1 로 보낸다는 것만 정의에 두고 나머지를 (1)에서 증명한다. Proposition 14 는 매장이 정확히 n 개이고 원시원을 그 최소다항식의 근으로 보내는 함수들이라는 것이다. (2)와 같은 내용이다. 출처는 원소를 원시원의 다항식으로 써서 직접 확인하고, 이 항목은 단순 확대로의 동형 연장의 정리를 쓴다. Claim 1 은 매장의 값의 목록이 최소다항식의 근을 n/m 번씩 되풀이한 것이라는 내용으로 (5)의 (i)에 해당한다. 출처는 대칭다항식으로 증명하고, 이 항목은 부분체의 매장의 연장 개수로 증명한다. p.77 의 예는 3 의 세제곱근을 붙인 체가 실수로만 이루어져 있어 켤레 하나가 그 체에 들지 않는다는 것이다. '세제곱근을 붙인 체의 세 매장'의 끝부분과 같은 발상이다. p.77 의 문단은 σ(F) 가 F 에 포함되면 유한차원이므로 σ(F) = F 라고 적는다. (6)의 (iii)의 앞부분과 같은 논법이다. p.90 은 실수가 아닌 켤레가 켤레복소수끼리 짝을 이룬다는 것으로, (7)과 이어진다."
   - ref: chen-napkin
-    loc: "Things Galois 장, Embeddings into algebraic closures for number fields 절, Theorem [The n embeddings of a number field] alg-NT/galois.tex:162–167, remark :168–173, Theorem [Embeddings are evenly distributed over conjugates] :218–227; Minkowski bound and class groups 장, The signature of a number field 절, 예 alg-NT/classgrp.tex:299–316"
+    loc: "Things Galois 장, Embeddings into algebraic closures for number fields 절, Theorem [The n embeddings of a number field] alg-NT/galois.tex:162–167, remark :168–173, Theorem [Embeddings are evenly distributed over conjugates] :218–227; Minkowski bound and class groups 장, The signature of a number field 절, 예 alg-NT/classgrp.tex:299–316, 매장을 켤레끼리 짝짓는 문단 :281–288"
     checked: original
-    note: "첫 정리는 차수가 n 인 수체에서 ℂ 로 가고 ℚ 를 고정하는 체의 준동형이 정확히 n 개라는 것이다. 출처는 원소를 하나씩 붙이며 연장의 개수를 곱해 센다. 이 항목의 (4)는 그 한 단계를 부분체 M 에 대하여 진술한 것이다. 뒤의 정리는 매장의 값이 켤레마다 n/m 번씩 나온다는 것으로 (5)의 (i)과 같다. classgrp.tex 의 예는 2 의 세제곱근을 붙인 체의 세 매장을 세제곱근의 상으로 적는다. '세제곱근을 붙인 체의 세 매장'과 같은 발상이다."
+    note: "첫 정리는 차수가 n 인 수체에서 ℂ 로 가고 ℚ 를 고정하는 체의 준동형이 정확히 n 개라는 것이다. 출처는 원소를 하나씩 붙이며 연장의 개수를 곱해 센다. 이 항목의 (4)는 그 한 단계를 부분체 M 에 대하여 진술한 것이다. 뒤의 정리는 매장의 값이 켤레마다 n/m 번씩 나온다는 것으로 (5)의 (i)과 같다. classgrp.tex 의 예는 2 의 세제곱근을 붙인 체의 세 매장을 세제곱근의 상으로 적는다. '세제곱근을 붙인 체의 세 매장'과 같은 발상이다. 281–288행은 매장에 켤레를 취하면 다시 매장이 된다는 것으로 실매장이 아닌 매장을 둘씩 짝짓는다. (7)과 같은 내용이다."
   - ref: stein-algebraic-number-theory
-    loc: "2.3.2절 Number fields, rings of integers, and orders, Definition 2.3.12 뒤 문단 p.30; 2.4절 Norms and Traces, Proposition 2.4.3 의 증명과 Corollary 2.4.4 의 증명 p.34"
+    loc: "2.3.2절 Number fields, rings of integers, and orders, Definition 2.3.12 뒤 문단 p.30; 2.4절 Norms and Traces, Example 2.4.1 p.33, Proposition 2.4.3 의 증명과 Corollary 2.4.4 의 증명 p.34"
     checked: original
-    note: "Definition 2.3.12 뒤 문단은 원시원의 최소다항식 f 의 근으로 매장 deg(f) 개를 얻는다고 적는다. Corollary 2.4.4 의 증명은 L 의 매장마다 M 으로의 연장이 정확히 [M : L] 개라는 것을 쓴다. (4)와 같은 내용이다."
+    note: "Definition 2.3.12 뒤 문단은 원시원의 최소다항식 f 의 근으로 매장 deg(f) 개를 얻는다고 적는다. Corollary 2.4.4 의 증명은 L 의 매장마다 M 으로의 연장이 정확히 [M : L] 개라는 것을 쓴다. (4)와 같은 내용이다. Example 2.4.1 은 2 의 세제곱근의 켤레 셋을 적는다. '세제곱근을 붙인 체의 세 매장'과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

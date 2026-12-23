@@ -11,21 +11,21 @@ requires: [number-field, ring-of-integers-of-a-number-field, units-of-a-number-f
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "6.3절 Norms of Ideals, Proposition 6.3.4 와 증명 p.75"
+    loc: "6.3절 Norms of Ideals, Proposition 6.3.4 와 증명 p.75; 20장 Exercises, 22 p.204"
     checked: original
-    note: "출처는 분수 아이디얼에서 곱셈성을 진술하고, 서로소인 경우를 중국인의 나머지 정리로, 소 아이디얼의 거듭제곱을 이웃한 거듭제곱의 몫이 𝒪_K/𝔭 와 동형이라는 것으로 보인다. (1)은 그 뒤의 것과 같은 논법을 아무 아이디얼 I 와 IP 에 쓴 것이고, 중국인의 나머지 정리를 쓰지 않는다."
+    note: "출처는 분수 아이디얼에서 곱셈성을 진술하고, 서로소인 경우를 중국인의 나머지 정리로, 소 아이디얼의 거듭제곱을 이웃한 거듭제곱의 몫이 𝒪_K/𝔭 와 동형이라는 것으로 보인다. (1)은 그 뒤의 것과 같은 논법을 아무 아이디얼 I 와 IP 에 쓴 것이고, 중국인의 나머지 정리를 쓰지 않는다. 연습문제 22 는 2 의 세제곱근을 붙인 체에서 2, 3, 5 가 생성한 아이디얼을 분해하라고 한다. '세제곱근 2 를 붙인 체에서 6 의 노름'이 앞의 두 수의 분해를 쓴다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "10장 Some Structure Theory for Ideals in a Number Ring, Proof of Theorem 45 p.57; 12장 Ideal-Class Group and the Class Number, p.69; 13장 Ramification and Degree, Lemma 81 p.74 와 증명 pp.75–76; 16장 Computing the Ideal-Class Group in Quadratic Fields, Lemma 95 (i) p.91"
+    loc: "9장 Ideals in a Number Ring, Theorem 45 p.48; 10장 Some Structure Theory for Ideals in a Number Ring, Proof of Theorem 45 p.57; 12장 Ideal-Class Group and the Class Number, p.69; 13장 Ramification and Degree, Lemma 81 p.74 와 증명 pp.75–76; 16장 Computing the Ideal-Class Group in Quadratic Fields, Lemma 95 (i) p.91"
     checked: original
-    note: "Lemma 95 의 (i)이 곱셈성이다. Lemma 81 의 증명은 P 의 이웃한 두 거듭제곱의 차에서 원소 α 를 잡고 α 를 곱하는 사상의 핵이 P 임을 보인다. (1)의 증명과 같은 논법이다. Theorem 45 는 수체의 정수환이 유일 인수분해 정역이면 주 아이디얼 정역이라는 것이고, (5)의 증명에서 소 아이디얼이 소원으로 생성됨을 보이는 부분은 이 증명과 같은 길이다. p.69 는 유일 인수분해 정역인 것과 류수가 1 인 것이 같다고 적는다."
+    note: "Lemma 95 의 (i)이 곱셈성이다. Lemma 81 의 증명은 P 의 이웃한 두 거듭제곱의 차에서 원소 α 를 잡고 α 를 곱하는 사상의 핵이 P 임을 보인다. (1)의 증명과 같은 논법이다. Theorem 45 는 수체의 정수환이 유일 인수분해 정역인 것과 주 아이디얼 정역인 것이 같다는 것이고, (5)의 증명에서 소 아이디얼이 소원으로 생성됨을 보이는 부분은 이 증명과 같은 길이다. p.69 는 유일 인수분해 정역인 것과 류수가 1 인 것이 같다고 적는다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean: cardQuot_pow_of_prime :161–191, cardQuot_mul :195–207"
     checked: original
     note: "cardQuot_pow_of_prime 은 소 아이디얼의 거듭제곱의 노름이고 cardQuot_mul 이 (2)에 해당한다. 출처는 서로소인 경우와 소 아이디얼의 거듭제곱의 경우를 합쳐서 곱셈성을 얻는다."
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, The ideal norm 절, Lemma [Properties of the absolute norm] (b) alg-NT/dedekind.tex:664–674; Minkowski bound and class groups 장, remark alg-NT/classgrp.tex:665–667"
+    loc: "Unique factorization (finally!) 장, The ideal norm 절, Lemma [Properties of the absolute norm] (b) alg-NT/dedekind.tex:664–674, Unique factorization works 절의 끝 문단 :378–386; Minkowski bound and class groups 장, remark alg-NT/classgrp.tex:665–667"
     checked: original
-    note: "Lemma 의 (b)가 곱셈성이고 증명하지 않는다. remark 는 류군이 자명하면 정수환이 주 아이디얼 정역이고 따라서 유일 인수분해 정역이라는 것으로, (5)의 한 방향이다."
+    note: "Lemma 의 (b)가 곱셈성이고 증명하지 않는다. remark 는 류군이 자명하면 정수환이 주 아이디얼 정역이고 따라서 유일 인수분해 정역이라는 것으로, (5)의 한 방향이다. 378–386행은 데데킨트 정역이 주 아이디얼 정역이면 유일 인수분해 정역임을 보이고 역도 참이라고 적는다. 역시 (5)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

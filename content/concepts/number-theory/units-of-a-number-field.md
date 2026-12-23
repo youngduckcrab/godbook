@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 정수환의 원소가 가역원인 것이 노름이 1 이거나 −1 인 것과 같다는 것을 문제로 낸다. (1)과 같은 진술이다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "8장 The Problem of Unique Factorization in a Number Ring, Proposition 38 p.44"
+    loc: "8장 The Problem of Unique Factorization in a Number Ring, Proposition 38 p.44; 17장 Structure of the Group of Units in a Number Ring, Examples (1) Quadratic number fields p.101"
     checked: original
-    note: "Proposition 38 은 정수환의 원소가 가역원인 것과 노름이 1 이거나 −1 인 것이 같다는 것으로 (1)과 같다. 출처는 α 의 켤레가 모두 대수적 정수라는 것으로 거꾸로 방향을 증명한다."
+    note: "Proposition 38 은 정수환의 원소가 가역원인 것과 노름이 1 이거나 −1 인 것이 같다는 것으로 (1)과 같다. 출처는 α 의 켤레가 모두 대수적 정수라는 것으로 거꾸로 방향을 증명한다. p.101 은 이 판정으로 이차 수체의 가역원을 방정식 x² − my² = ±1, ±4 의 해로 바꾼다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/NumberField/Units/Basic.lean:59 (isUnit_iff_norm); Mathlib/NumberTheory/NumberField/Norm.lean:76 (dvd_norm), :100 (isUnit_norm)"
     checked: original

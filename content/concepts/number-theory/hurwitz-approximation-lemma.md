@@ -11,9 +11,9 @@ requires: [number-field, embeddings-of-a-number-field, norm-and-trace-in-a-numbe
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "12장 Ideal-Class Group and the Class Number, Lemma 70 p.66, 증명 pp.67–69, Lemma 71 p.68"
+    loc: "12장 Ideal-Class Group and the Class Number, Lemma 70 p.66, 증명 pp.67–69, 그 가운데 노름의 어림과 Lemma 71 p.68"
     checked: original
-    note: "Lemma 70 은 (3)이고, 증명 안에서 (2)를 보인 뒤 노름의 곱셈성으로 (3)을 얻는다. 출처는 이 논법을 1895년의 후르비츠에게 돌린다('an ingenious geometric argument due to A. Hurwitz in 1895'). 상수 C 와 M = mⁿ 은 출처의 것과 같다. 출처는 γ 의 1 배부터 mⁿ + 1 배까지를 단위 상자를 나눈 작은 상자에 담고, 이 항목은 0 배부터 mⁿ 배까지를 바닥 함수로 정한 번호의 열에 대응시킨다."
+    note: "Lemma 70 은 (3)이고, 증명 안에서 (2)를 보인 뒤 노름의 곱셈성으로 (3)을 얻는다. 출처는 이 논법을 1895년의 후르비츠에게 돌린다('an ingenious geometric argument due to A. Hurwitz in 1895'). 상수 C 와 M = mⁿ 의 꼴은 출처의 것과 같다. 출처의 m 은 C 의 n제곱근보다 큰 정수이면 되고, 이 항목은 가장 작은 것을 쓴다. p.68 의 노름의 어림이 (1)이다. 출처는 γ 의 1 배부터 mⁿ + 1 배까지를 단위 상자를 나눈 작은 상자에 담고, 이 항목은 0 배부터 mⁿ 배까지를 바닥 함수로 정한 번호의 열에 대응시킨다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/ClassNumber/Finite.lean: normBound :46–57, norm_le :74–86, norm_lt :88–114, cardM :140–149, exists_mem_finsetApprox :190–239, exists_mem_finset_approx' :241–258"
     checked: original

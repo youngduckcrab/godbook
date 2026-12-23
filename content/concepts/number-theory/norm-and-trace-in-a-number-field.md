@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "Definition 2.4.2 는 노름과 대각합을 a 를 왼쪽에서 곱하는 사상의 행렬식과 대각합으로 정의한다. 이 항목의 정의와 같은 방식이고, 출처는 수체 K ⊂ L 사이의 노름을 정의하는데 이 항목은 K 에서 유리수로 가는 것만 둔다. Proposition 2.4.3 은 매장의 값의 곱과 합이라는 것으로 (1)과 같다. 그 증명은 특성다항식이 최소다항식의 [L : K(a)] 제곱이라는 것을 쓴다. (5)의 (i)과 같은 내용이다. 그 뒤 문단은 곱과 합을 서로 다른 값이 아니라 모든 매장에 걸쳐 해야 한다고 적고 a = 1 을 예로 든다. Corollary 2.4.4 는 수체의 탑에서의 노름과 대각합이고, 이 항목의 (4)의 (i)은 그 가운데 원소가 작은 체에 있는 경우이다. 그 뒤 문단은 대수적 정수의 노름과 대각합이 대수적 정수라고 적는다. 연습문제 19 (e)는 삼차 수체의 원소를 곱하는 행렬의 예를 하나 들라고 한다. '행렬로 셈한 노름과 대각합'과 같은 발상이다."
   - ref: chen-napkin
-    loc: "The ring of integers 장, Norms and traces 절, definition alg-NT/norm-trace.tex:60–66, example [Norm of a+b√2] :74–82, example [Norm of a+b∛2+c∛4] :83–94, Proposition [Norms and traces are rational integers] :96–99, remark :108–118, Theorem [Morally correct definition of norm and trace] :120–129"
+    loc: "The ring of integers 장, Norms and traces 절, 노름이 체에 따라 달라야 한다는 문단 alg-NT/norm-trace.tex:45–59, definition :60–66, example [Norm of a+b√2] :74–82, example [Norm of a+b∛2+c∛4] :83–94, Proposition [Norms and traces are rational integers] :96–99, remark :108–118, Theorem [Morally correct definition of norm and trace] :120–129, example [Explicit computation of matrices for a+b√2] :141–169, 곱셈성과 덧셈성 :237–242"
     checked: original
-    note: "출처는 차수가 n 인 α 의 노름을 켤레의 곱의 k 제곱(k 는 K 의 차수를 n 으로 나눈 값)으로, 대각합을 켤레의 합의 k 배로 정의한 뒤, 곱셈 사상의 행렬식과 대각합과 같다는 것을 정리로 보인다. 이 항목은 거꾸로 곱셈 사상으로 정의한다. remark 는 매장의 곱과 합으로 써도 된다고 적는다. 96–99행의 명제는 대수적 정수의 노름과 대각합이 정수라는 것이고, 증명은 비에타의 공식을 힌트로 남긴다. (6)의 (i)과 같은 내용이다."
+    note: "출처는 차수가 n 인 α 의 노름을 켤레의 곱의 k 제곱(k 는 K 의 차수를 n 으로 나눈 값)으로, 대각합을 켤레의 합의 k 배로 정의한 뒤, 곱셈 사상의 행렬식과 대각합과 같다는 것을 정리로 보인다. 이 항목은 거꾸로 곱셈 사상으로 정의한다. remark 는 매장의 곱과 합으로 써도 된다고 적는다. 96–99행의 명제는 대수적 정수의 노름과 대각합이 정수라는 것이고, 증명은 비에타의 공식을 힌트로 남긴다. (6)의 (i)과 같은 내용이다. 45–59행은 5 의 노름이 ℚ 에서는 5, ℚ(i) 에서는 25 여야 한다고 적는다. '체를 키우면 노름이 바뀐다'와 같은 발상이다. 141–169행은 이차 수체에서 곱셈 사상의 행렬을 적어 노름과 대각합을 셈한다. '행렬로 셈한 노름과 대각합'과 같은 방법이다. 237–242행은 곱셈 사상의 합성에서 노름의 곱셈성을 얻는 것으로 (2)에 해당한다."
   - ref: wright-theory-of-algebraic-numbers
     loc: "5장 Trace, Norm, and Discriminant, trace 와 norm 의 정의와 그 뒤의 성질, Proposition 15 pp.22–23, p.24 의 N.B. 둘; 6장 Algebraic Integers and Number Rings, Proposition 26 의 (i)과 증명 pp.34–36"
     checked: original
-    note: "출처는 노름과 대각합을 매장의 값의 곱과 합으로 정의하고, 그 값이 밑체에 속한다는 것을 Proposition 15 에서 증명한다. 정의에서 곧바로 나오는 성질로 (2)와 (3)의 덧셈적, 곱셈적 성질과 밑체의 원소에서의 값을 적는다. p.24 의 첫 N.B. 는 최소다항식의 상수항과 끝에서 둘째 계수로 노름과 대각합을 적는 식이고, 둘째 N.B. 는 곱셈의 행렬로 계산하는 식이다. Proposition 26 의 (i)은 (6)의 (i)이다. 그 증명은 매장의 값을 근으로 갖는 다항식이 유리수 계수이고 최소다항식의 거듭제곱이라는 것을 대칭다항식으로 보인다."
+    note: "출처는 노름과 대각합을 매장의 값의 곱과 합으로 정의하고, 그 값이 밑체에 속한다는 것을 Proposition 15 에서 증명한다. 정의에서 곧바로 나오는 성질로 덧셈적, 곱셈적 성질과 밑체의 원소에서의 값을 적는다. (2)의 (i), (ii)에 해당한다. p.24 의 첫 N.B. 는 최소다항식의 상수항과 끝에서 둘째 계수로 노름과 대각합을 적는 식이고, 둘째 N.B. 는 곱셈의 행렬로 계산하는 식이다. Proposition 26 의 (i)은 (6)의 (i)이다. 그 증명은 매장의 값을 근으로 갖는 다항식이 유리수 계수이고 최소다항식의 거듭제곱이라는 것을 대칭다항식으로 보인다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

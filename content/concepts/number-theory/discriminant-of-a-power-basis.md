@@ -11,13 +11,13 @@ requires: [number-field, embeddings-of-a-number-field, norm-and-trace-in-a-numbe
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "5장 Trace, Norm, and Discriminant, Proposition 19 (i)과 증명 pp.26–27, Examples (1) Quadratic number fields p.27"
+    loc: "5장 Trace, Norm, and Discriminant, Proposition 19 (i)과 증명 pp.26–27, Examples (1) Quadratic number fields p.27, Proposition 20 과 증명 pp.28–29"
     checked: original
-    note: "Proposition 19 의 (i)은 원시원의 거듭제곱의 열의 판별식이 켤레의 차의 제곱의 곱이라는 것으로 (2)이다. 증명은 매장의 값의 행렬을 방데르몽드 행렬식으로 셈하고, 그 행렬식의 값은 증명 없이 쓴다. 이 항목은 (1)에서 증명한다. Examples 의 (1)은 이차 수체에서 1, √m 의 판별식 4m 을 셈한다."
+    note: "Proposition 19 의 (i)은 원시원의 거듭제곱의 열의 판별식이 켤레의 차의 제곱의 곱이라는 것으로 (2)이다. 증명은 매장의 값의 행렬을 방데르몽드 행렬식으로 셈하고, 그 행렬식의 값은 증명 없이 쓴다. 이 항목은 (1)에서 증명한다. Examples 의 (1)은 이차 수체에서 1, √m 의 판별식 4m 을 셈한다. '이차 수체에서 1, √d 의 판별식을 세 가지로 셈하면 무엇이 나올까요?'와 겹친다. Proposition 20 은 p 가 홀수인 소수일 때 p번째 원분체의 거듭제곱의 열의 판별식이다. 최소다항식에서 얻은 식으로 근의 차의 곱을 셈하고 부호 (−1)^{(p−1)(p−2)/2} 를 따로 센다. (3)과 이어진다."
   - ref: chen-napkin
-    loc: "The discriminant of a number field 절, 이차 다항식의 판별식에 관한 문단 alg-NT/classgrp.tex:260–271; More properties of the discriminant 장, Problem [Root representation of Δ_K] alg-NT/discriminant.tex:51–66"
+    loc: "Minkowski bound and class groups 장, The discriminant of a number field 절, 이차 다항식의 판별식에 관한 문단 alg-NT/classgrp.tex:260–271; More properties of the discriminant 장, Problem [Root representation of Δ_K] alg-NT/discriminant.tex:51–64"
     checked: original
-    note: "Problem 은 정수 계수 다항식의 판별식을 근의 차의 제곱의 곱으로 정의하고, 정수환이 원소 하나의 거듭제곱으로 만들어지면 수체의 판별식이 최소다항식의 판별식과 같다는 것을 묻는다. (2)와 (5)의 경우이고, 힌트는 방데르몽드 행렬이다. classgrp.tex 의 문단은 이차 수체의 판별식이 이차식의 판별식 B² − 4AC 와 맞는다고 적는다. (5)의 (ii)이다."
+    note: "Problem 은 정수 계수 다항식의 판별식을 근의 차의 제곱의 곱에 최고차계수의 2n − 2 제곱을 곱한 것으로 정의하고(모닉이면 차의 제곱의 곱이다), 정수환이 원소 하나의 거듭제곱으로 만들어지면 수체의 판별식이 최소다항식의 판별식과 같다는 것을 묻는다. (2)와 (5)의 경우이고, 힌트는 방데르몽드 행렬이다. classgrp.tex 의 문단은 이차 수체의 판별식이 이차식의 판별식 B² − 4AC 와 맞는다고 적는다. (5)의 (ii)이다."
   - ref: stein-algebraic-number-theory
     loc: "6.2절 Discriminants, Remark 6.2.3 p.72, Example 6.2.9 p.74"
     checked: original

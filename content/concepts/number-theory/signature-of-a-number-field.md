@@ -11,13 +11,17 @@ requires: [number-field, embeddings-of-a-number-field, norm-and-trace-in-a-numbe
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, The signature of a number field 절, 실매장과 복소 매장의 정의 alg-NT/classgrp.tex:281–288, definition :290–298, 예 [Basic examples of signatures] :299–316, [Even more signatures] :317–320, 매장의 번호 매기기 :325–; More properties of the discriminant 장, Problem [Brill's theorem] alg-NT/discriminant.tex:74–78"
+    loc: "Minkowski bound and class groups 장, The signature of a number field 절, 실매장과 복소 매장의 정의 alg-NT/classgrp.tex:281–288, definition :290–298, 예 [Basic examples of signatures] :299–316, [Even more signatures] :317–320, ques :321–323, 매장의 번호 매기기 :325–334; More properties of the discriminant 장, Problem [Brill's theorem] alg-NT/discriminant.tex:74–78"
     checked: original
-    note: "출처는 실매장의 수 r₁ 과 복소 매장의 쌍의 수 r₂ 의 순서쌍을 signature 라 하고 r₁ + 2r₂ = n 을 적는다. 이 항목의 정의와 (1)의 (i)이다. Problem 은 판별식이 양수인 것이 정확히 r₂ 가 짝수일 때라는 것으로 (3)이며, 힌트와 풀이가 붙어 있지 않다. 예의 이차 수체와 2 의 세제곱근은 (5)와 '2 의 세제곱근과 네제곱근'과 겹친다. [Even more signatures] 는 2 의 99제곱근과 100제곱근을 붙인 수체의 유형으로, 2 의 네제곱근과 같은 발상이다."
+    note: "출처는 실매장의 수 r₁ 과 복소 매장의 쌍의 수 r₂ 의 순서쌍을 signature 라 하고 r₁ + 2r₂ = n 을 적는다. 이 항목의 정의와 (1)의 (i)이다. Problem 은 판별식이 양수인 것이 정확히 r₂ 가 짝수일 때라는 것으로 (3)이며, 힌트와 풀이가 붙어 있지 않다. 예의 이차 수체와 2 의 세제곱근은 (5)와 '2 의 세제곱근과 네제곱근'과 겹친다. [Even more signatures] 는 2 의 99제곱근과 100제곱근을 붙인 수체의 유형으로, 2 의 네제곱근과 같은 발상이다. 번호 매기기는 실매장을 앞에, 켤레인 매장의 짝을 뒤에 놓는 것으로 (1)의 (ii)의 유형에 맞춘 매장의 열과 같은 약속이다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "17장 Structure of the Group of Units in a Number Ring, 실매장과 복소 매장의 수 r₁, c, r₂ 의 정의 p.105"
+    loc: "16장 Computing the Ideal-Class Group in Quadratic Fields, 실매장과 복소 매장의 정의와 그 뒤의 논증 p.90; 17장 Structure of the Group of Units in a Number Ring, 실매장과 복소 매장의 수 r₁, c, r₂ 의 정의 p.105"
     checked: original
-    note: "출처는 실매장의 수 r₁ 과 복소 매장의 수 c, 그 반인 r₂ 를 두고 n = r₁ + 2r₂ 라 적는다. (1)의 (i)이다. c 가 짝수라는 것은 16장 p.90 을 가리킨다."
+    note: "출처는 실매장의 수 r₁ 과 복소 매장의 수 c, 그 반인 r₂ 를 두고 n = r₁ + 2r₂ 라 적는다. (1)의 (i)이다. c 가 짝수라는 것은 16장 p.90 을 가리킨다. p.90 은 매장이 실매장인 것이 원시원의 켤레가 실수인 것과 같으므로 두 수가 최소다항식의 실근과 허근의 개수라는 것을 보이고, 허근이 켤레끼리 짝을 이룬다는 것에서 c 가 짝수임을 얻는다. (2)와 (1)의 (i)이다."
+  - ref: stein-algebraic-number-theory
+    loc: "7.1절 The Class Group, Lemma 7.1.6 뒤 문단 p.80; 20장 Exercises, 35 (a) p.206"
+    checked: original
+    note: "p.80 의 문단은 실매장을 σ₁, …, σ_r 로, 복소 매장의 절반을 σ_{r+1}, …, σ_{r+s} 로, 켤레의 짝마다 하나씩 잡아 적는다. 이 항목의 r, s 와 유형에 맞춘 매장의 열이 그것이다. 연습문제 35 (a)는 5번째 원분체에서 r = 0, s = 2 임을 보이라고 한다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean:75–92, sign_discr"
     checked: original

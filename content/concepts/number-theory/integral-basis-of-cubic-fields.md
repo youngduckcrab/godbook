@@ -11,15 +11,15 @@ requires: [number-field, ring-of-integers-of-a-number-field, integral-basis, dis
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "6.2절 Discriminants, Example 6.2.9 p.74"
+    loc: "6.2절 Discriminants, Example 6.2.9 p.74; 2.3.2절 Number fields, rings of integers, and orders, Example 2.3.16 p.30; 20장 Exercises, 19 (c) p.203, 27 p.205"
     checked: original
-    note: "출처는 2 의 세제곱근의 거듭제곱의 열에서 판별식을 셈하고, 지표가 6 의 약수이므로 2 와 3 을 살피면 정수환이 ℤ[2 의 세제곱근] 임을 알 수 있다고 적는다. (3)과 같은 수체이다. 출처가 2 와 3 을 살피는 방법으로 가리키는 것은 4.3.3절이고, 이 항목은 (1)을 쓴다. 출처는 판별식을 108 로 적으나 적혀 있는 대각합의 행렬의 행렬식은 −108 이다."
+    note: "출처는 2 의 세제곱근의 거듭제곱의 열에서 판별식을 셈하고, 지표가 6 의 약수이므로 2 와 3 을 살피면 정수환이 ℤ[2 의 세제곱근] 임을 알 수 있다고 적는다. (3)과 같은 수체이다. 출처가 2 와 3 을 살피는 방법으로 가리키는 것은 4.3.3절이고, 이 항목은 (1)을 쓴다. 출처는 판별식을 108 로 적으나 적혀 있는 대각합의 행렬의 행렬식은 −108 이다. Example 2.3.16 은 9 의 세제곱근을 붙인 체의 정수환이 3 의 세제곱근으로 만들어진다고 적는다. 상수항이 소수의 제곱인 세제곱근을 다룬다는 점에서 '상수항이 소수의 제곱으로 나누어떨어지면 지표가 그 소수의 배수일 수 있다'와 같은 발상이다. 연습문제 19 (c)는 삼차 수체의 정수환의 예를 증명과 함께 들라고 하고, 27 은 정수환이 원소 하나로 만들어지지 않는 차수 4 이상의 수체를 찾으라고 한다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "7장 Integral Bases, Lemma 34 와 증명 pp.39–42"
+    loc: "7장 Integral Bases, Lemma 34 와 증명 pp.39–42, Proposition 37 뒤의 N.B. p.43"
     checked: original
-    note: "출처는 p 번째 원분체에서 λ = 1 − ω 의 거듭제곱이 정수 기저라는 것을 보인다. 정수환의 원소를 λ 의 거듭제곱의 정수 계수 일차결합을 p 로 나눈 꼴로 쓰고, p 로 나누어떨어지지 않는 첫 계수 b 만 남겨 b/λ 가 대수적 정수라는 모순을 얻는다. 가장 낮은 차수의 계수 하나만 남긴다는 점에서 (1)의 증명과 같은 발상이다. 출처는 b/λ 의 최소다항식을 구해 정수가 아님을 보이고, 이 항목은 노름을 쓴다."
+    note: "출처는 p 번째 원분체에서 λ = 1 − ω 의 거듭제곱이 정수 기저라는 것을 보인다. 정수환의 원소를 λ 의 거듭제곱의 정수 계수 일차결합을 p 로 나눈 꼴로 쓰고, p 로 나누어떨어지지 않는 첫 계수 b 만 남겨 b/λ 가 대수적 정수라는 모순을 얻는다. 가장 낮은 차수의 계수 하나만 남긴다는 점에서 (1)의 증명과 같은 발상이다. 출처는 b/λ 의 최소다항식을 구해 정수가 아님을 보이고, 이 항목은 노름을 쓴다. p.43 의 N.B. 는 원시원 하나의 거듭제곱으로 된 정수 기저가 늘 있지는 않다고 적는다."
   - ref: chen-napkin
-    loc: "Properties of the ring of integers 장, On monogenic extensions 절 alg-NT/norm-trace.tex:421–465; Minkowski bound and class groups 장, 예 [Basic examples of signatures] (d) alg-NT/classgrp.tex:305–315"
+    loc: "Properties of the ring of integers 장, On monogenic extensions 절 alg-NT/norm-trace.tex:421–464; Minkowski bound and class groups 장, 예 [Basic examples of signatures] (d) alg-NT/classgrp.tex:305–315"
     checked: original
     note: "On monogenic extensions 절은 정수환이 원소 하나의 거듭제곱으로 된 ℤ-기저를 갖는 수체를 monogenic 이라 하고, 그렇지 않은 삼차 수체의 다항식을 하나 든다. (2)–(5)의 수체는 모두 그런 기저를 갖는다. classgrp.tex 의 예는 2 의 세제곱근을 붙인 수체의 유형이 (1, 1) 이라는 것으로 (3)에 있다."
 status: reviewed

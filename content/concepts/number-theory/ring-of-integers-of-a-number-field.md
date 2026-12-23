@@ -11,17 +11,17 @@ requires: [number-field, embeddings-of-a-number-field, norm-and-trace-in-a-numbe
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "2.3.2절 Number fields, rings of integers, and orders, Definition 2.3.13 과 그 뒤 문장, Example 2.3.14 p.30; Lemma 2.3.19 p.32; 20장 Exercises, 4 (d) p.201"
+    loc: "2.3.2절 Number fields, rings of integers, and orders, Definition 2.3.13 과 그 뒤 문장, Example 2.3.14, Example 2.3.15, Example 2.3.16 p.30; Lemma 2.3.19 p.32; 20장 Exercises, 4 (d) p.201; 3.1절 Dedekind Domains, Proposition 3.1.3 p.42"
     checked: original
-    note: "Definition 2.3.13 은 정수환을 정수 계수 모닉 다항식을 만족하는 K 의 원소 전체로 정의하고 환이라고 적는다. 이 항목의 정의, (1)과 같다. Example 2.3.14 는 ℚ 의 정수환이 ℤ 라고 적는다. (2)에 해당한다. Lemma 2.3.19 는 O_K ∩ ℚ = ℤ 와 ℚO_K = K 이고, (2)와 (3)의 (i)에 해당한다. 연습문제 4 (d)는 x⁴ + 54x + 243 의 근 α 에 대하여 α/3 이 대수적 정수인지 묻는다. 분모가 있어 보이는 대수적 정수라는 점에서 '세제곱근을 붙인 체의 뜻밖의 원소'와 같은 발상이다."
+    note: "Definition 2.3.13 은 정수환을 정수 계수 모닉 다항식을 만족하는 K 의 원소 전체로 정의하고 환이라고 적는다. 이 항목의 정의, (1)과 같다. Example 2.3.14 는 ℚ 의 정수환이 ℤ 라고 적는다. (2)에 해당한다. Lemma 2.3.19 는 O_K ∩ ℚ = ℤ 와 ℚO_K = K 이고, (2)와 (3)의 (i)에 해당한다. 연습문제 4 (d)는 x⁴ + 54x + 243 의 근 α 에 대하여 α/3 이 대수적 정수인지 묻는다. 분모가 있어 보이는 대수적 정수라는 점에서 '세제곱근을 붙인 체의 뜻밖의 원소'와 같은 발상이다. Example 2.3.16 은 9 의 세제곱근을 붙인 체의 정수환에 그 제곱을 3 으로 나눈 3 의 세제곱근이 든다고 적는다. 역시 '세제곱근을 붙인 체의 뜻밖의 원소'와 같은 발상이다. Example 2.3.15 는 ℚ(√5) 의 정수환으로 (9)의 한 경우이다. Proposition 3.1.3 은 정수환이 정수적으로 닫혀 있다는 것으로 (7)의 (ii)와 같은 내용이다."
   - ref: chen-napkin
-    loc: "The ring of integers 장, The ring of integers 절, definition alg-NT/norm-trace.tex:252–257, Theorem :319–324, exercise :325–330; On monogenic extensions 절, remark :442–464"
+    loc: "The ring of integers 장, The ring of integers 절, definition alg-NT/norm-trace.tex:252–257, 이차 수체의 정수환 :274–305, Theorem :319–324, exercise :325–330, Lemma :335–359, Theorem [Algebraic integers are closed under + and ×] :376–380; On monogenic extensions 절, remark :442–464; Algebraic integers 장, Proposition [Rational algebraic integers are rational integers] alg-NT/numfield.tex:143–157; Unique factorization (finally!) 장, Proposition [𝒪_K integrally closed and Noetherian] alg-NT/dedekind.tex:212–231"
     checked: original
-    note: "출처는 정수환을 K 의 원소 가운데 대수적 정수 전체로 정의한다. 319–324행의 정리는 K 의 원소 x 마다 nx 가 정수환에 드는 정수 n 이 있다는 것으로 (3)의 (i)과 같고, 증명은 연습으로 남긴다. 442–464행의 remark 는 X³ − X² − 2X − 8 의 근 α 에 대하여 (α + α²)/2 가 정수환에 들지만 1, α, α² 의 정수 계수 일차결합이 아니라고 적는다. '세제곱근을 붙인 체의 뜻밖의 원소'와 같은 발상이다."
+    note: "출처는 정수환을 K 의 원소 가운데 대수적 정수 전체로 정의한다. 319–324행의 정리는 K 의 원소 x 마다 nx 가 정수환에 드는 정수 n 이 있다는 것으로 (3)의 (i)과 같고, 증명은 연습으로 남긴다. 442–464행의 remark 는 X³ − X² − 2X − 8 의 근 α 에 대하여 (α + α²)/2 가 정수환에 들지만 1, α, α² 의 정수 계수 일차결합이 아니라고 적는다. '세제곱근을 붙인 체의 뜻밖의 원소'와 같은 발상이다. 274–305행은 이차 수체의 정수환으로 (9)이고, 376–380행은 정수환이 환이라는 (1)이다. 335–359행의 보조정리는 α 가 대수적 정수인 것과 ℤ[α] 가 유한생성인 것이 같다는 것으로 (7)의 (i)과 이어진다. numfield.tex 의 명제는 유리수인 대수적 정수가 정수뿐이라는 것으로 (2)에, dedekind.tex 의 명제의 앞부분은 (7)의 (ii)에 해당한다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "6장 Algebraic Integers and Number Rings, Theorem 21 p.30, Proposition 26 (i) p.34, Lemma 28 과 그 뒤 문단 p.36"
+    loc: "6장 Algebraic Integers and Number Rings, Theorem 21 과 Lemma 22 p.30, number ring 의 정의 p.31, Proposition 23 pp.32–33, Proposition 26 (i) p.34, Lemma 28 과 그 뒤 문단 p.36; 7장 Integral Bases, Theorem 31 의 증명 p.37; 11장 An Abstract Characterization of Ideal Theory in a Number Ring, Proposition 63 과 증명 pp.62–63"
     checked: original
-    note: "출처는 수체의 대수적 정수 전체를 number ring 이라 부른다. Proposition 26 의 (i)은 정수환의 원소의 노름과 대각합이 정수라는 것으로 (8)의 (i)과 같다. Lemma 28 은 분모를 없애는 진술이고, 그 뒤 문단은 정수환의 원소로 K 의 기저를 잡는다. (3)에 해당한다."
+    note: "출처는 수체의 대수적 정수 전체를 number ring 이라 부른다. Proposition 26 의 (i)은 정수환의 원소의 노름과 대각합이 정수라는 것으로 (8)의 (i)과 같다. Lemma 28 은 분모를 없애는 진술이고, 그 뒤 문단은 원시원을 대수적 정수로 잡을 수 있다고 적고, p.37 은 그런 원시원의 거듭제곱이 정수로 된 K 의 기저라고 적는다. (3)에 해당한다. 최소다항식이 정수 계수인 것으로 대수적 정수를 정의하고 모닉 정수 계수 다항식의 근이면 된다는 것을 Lemma 22 로 보인다. (4)와 같은 내용이다. Proposition 23 은 이차 수체의 정수환으로 (9)이다. Proposition 63 의 증명은 정수환이 정수적으로 닫혀 있다는 것을 유한생성과 행렬의 특성다항식으로 보인다. (7)의 (i), (ii)와 같은 길이다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/NumberField/Basic.lean:108 (RingOfIntegers), :205 (mapRingEquiv), :322 (not_isField)"
     checked: original

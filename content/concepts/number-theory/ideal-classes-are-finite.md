@@ -11,21 +11,21 @@ requires: [number-field, norm-and-trace-in-a-number-field, ring-of-integers-of-a
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "12장 Ideal-Class Group and the Class Number, 동치의 정의·Proposition 65·Lemma 66·Proposition 67 p.65, Theorem 69 p.66, 그 증명 p.67"
+    loc: "12장 Ideal-Class Group and the Class Number, 동치의 정의·Proposition 65·Lemma 66·Proposition 67 p.65, 영 아이디얼의 류에 관한 문장과 Theorem 69 p.66, 그 증명 p.67"
     checked: original
-    note: "출처의 관계는 {0} 을 포함한 모든 아이디얼 위에 있고, 류군을 만들 때 {0} 의 류를 뺀다. 이 항목은 처음부터 {0} 을 뺀다. Proposition 65 는 (1), Lemma 66 은 (2), Proposition 67 의 (i)은 (3)이다. Proposition 65 와 67 의 증명은 연습문제로 남겨져 있다. Theorem 69 의 증명은 노름의 절댓값이 가장 작은 원소 β 를 잡고 M! 을 품는 아이디얼과 동치임을 보이는 것으로, (5)와 (6)의 증명은 그 길을 따른다."
+    note: "출처의 관계는 {0} 을 포함한 모든 아이디얼 위에 있고, 류군을 만들 때 {0} 의 류를 뺀다. 이 항목은 처음부터 {0} 을 뺀다. Proposition 65 는 (1), Lemma 66 은 (2), Proposition 67 의 (i)은 (3)이다. Proposition 65 와 67 의 증명은 연습문제로 남겨져 있다. Theorem 69 의 증명은 노름의 절댓값이 가장 작은 원소 β 를 잡고 M! 을 품는 아이디얼과 동치임을 보이는 것으로, (5)와 (6)의 증명은 그 길을 따른다. p.66 은 영 아이디얼의 류가 영 아이디얼 하나로 이루어진다고 적는다. '{0} 까지 넣고 같은 정의를 쓰면 {0} 과 동치인 아이디얼은 무엇일까요?'와 겹친다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/ClassNumber/Finite.lean: exists_min :116–117, exists_mk0_eq_mk0 :272–306, mkMMem_surjective :317–323, fintypeOfAdmissibleOfAlgebraic :325–344"
     checked: original
     note: "exists_min 은 영이 아닌 아이디얼에 노름이 가장 작은 원소가 있다는 것이고, exists_mk0_eq_mk0 이 (5), 류군의 유한성이 (6)에 해당한다. 출처는 후르비츠의 어림에 나오는 배수를 모두 곱한 원소를 q 자리에 쓰고, 아이디얼의 소거와 나눔을 이미 아는 환에서 진술한다."
   - ref: stein-algebraic-number-theory
-    loc: "7.1절 The Class Group, Definition 7.1.1 p.77, Theorem 7.1.2 p.78"
+    loc: "7.1절 The Class Group, Definition 7.1.1 p.77, Theorem 7.1.2 p.78; 7.3절 More About Computing Class Groups, Example 7.3.4 p.85"
     checked: original
-    note: "출처는 분수 아이디얼의 군을 주 분수 아이디얼의 부분군으로 나눈 몫군으로 류군을 정의하고, 그 유한성을 격자와 부피의 어림으로 보인다. (6)과 같은 결론을 다른 길로 얻는 것이다."
+    note: "출처는 분수 아이디얼의 군을 주 분수 아이디얼의 부분군으로 나눈 몫군으로 류군을 정의하고, 그 유한성을 격자와 부피의 어림으로 보인다. (6)과 같은 결론을 다른 길로 얻는 것이다. Example 7.3.4 는 √−6 을 붙인 체에서 노름이 2 와 3 인 두 아이디얼이 주 아이디얼은 아니지만 같은 류에 든다는 것을 보인다. '√−5 를 붙인 체에서 동치인 두 아이디얼'과 같은 발상이다."
   - ref: chen-napkin
-    loc: "Minkowski bound and class groups 장, The class group 절 alg-NT/classgrp.tex:16–37, The class group is finite 절, Corollary [Finiteness of class group] alg-NT/classgrp.tex:628–659"
+    loc: "Minkowski bound and class groups 장, The class group 절 alg-NT/classgrp.tex:15–37, 예 [Ideal classes in ℚ(√−5)] :39–78, The class group is finite 절, Corollary [Finiteness of class group] alg-NT/classgrp.tex:628–659"
     checked: original
-    note: "출처도 분수 아이디얼로 류군을 정의하고, 류마다 노름이 정해진 한계 이하인 아이디얼이 있다는 것에서 유한성을 얻는다. 이 항목은 노름의 한계 대신 정해진 자연수 q 를 품는다는 조건을 쓴다."
+    note: "출처도 분수 아이디얼로 류군을 정의하고, 류마다 노름이 정해진 한계 이하인 아이디얼이 있다는 것에서 유한성을 얻는다. 이 항목은 노름의 한계 대신 정해진 자연수 q 를 품는다는 조건을 쓴다. 39–78행의 예는 √−5 를 붙인 체의 주 아이디얼이 아닌 아이디얼을 격자의 모양으로 견준다. '√−5 를 붙인 체에서 동치인 두 아이디얼'의 P 와 같은 아이디얼이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
