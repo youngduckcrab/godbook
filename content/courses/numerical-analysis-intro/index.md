@@ -5,10 +5,9 @@ summary: 함수를 다항식으로 어림하고, 적분을 유한 합으로, 방
 level: undergrad
 order: 57
 track: 해석
-requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, riemann-integral, series-and-power-series, improper-integrals, complex-numbers, polynomials-fields-and-galois, complex-linear-algebra, coding-theory, differential-geometry-of-surfaces, number-theory-intro, multivariable-analysis, modules-over-euclidean-domains, hilbert-spaces-intro, topology-intro, markov-chains, number-theory-3, fourier-series, multivariable-analysis-2, differential-geometry-of-curves, ordinary-differential-equations, metric-spaces-and-completeness, combinatorics-and-graphs, convexity-and-linear-programming, fourier-transform-and-zeta, prime-number-theorem, vector-calculus]
-status: in-progress
-planned_units:
-  - 미분방정식의 수치해법
+requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, riemann-integral, series-and-power-series, improper-integrals, complex-numbers, polynomials-fields-and-galois, complex-linear-algebra, coding-theory, differential-geometry-of-surfaces, number-theory-intro, multivariable-analysis, modules-over-euclidean-domains, hilbert-spaces-intro, topology-intro, markov-chains, number-theory-3, fourier-series, multivariable-analysis-2, differential-geometry-of-curves, ordinary-differential-equations, metric-spaces-and-completeness, combinatorics-and-graphs, convexity-and-linear-programming, fourier-transform-and-zeta, prime-number-theorem, vector-calculus, partial-differential-equations]
+status: complete
+planned_units: []
 ---
 
 적분의 값, 방정식의 근, 미분방정식의 해는 존재한다는 것이 증명되어도 식으로 적을 수 없을 때가 많습니다. 수치해석은 그런 수를 유한 번의 셈으로 어림하고, 어림과 참값의 차가 얼마를 넘지 않는지를 증명하는 분야입니다. 이 강의에서 정리로 적는 것은 셈하는 절차만이 아니라 그 **오차의 어림**입니다.
