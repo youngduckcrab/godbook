@@ -11,9 +11,9 @@ requires: [social-welfare-function, social-choice-function, gibbard-satterthwait
 proof: full
 sources:
   - ref: elkind-preference-restrictions
-    loc: "3.1 Condorcet Winners, p.10–11; 3.2 Single-Peaked Preferences, Definition 4, p.12, Proposition 3.3, p.13, Proposition 3.4, p.14, Corollary 3.5, p.14–15, Proposition 3.6, p.15–16, Example 7, p.16, Theorem 3.7 과 그 앞뒤, p.17, Counting, p.18"
+    loc: "3.1 Condorcet Winners, p.10–11; 3.2 Single-Peaked Preferences, Definition 4, p.12, Proposition 3.3, p.13, Proposition 3.4, Example 4, p.14, Corollary 3.5, p.14–15, Example 5, Example 6, p.15, Proposition 3.6, p.15–16, Example 7, p.16, Theorem 3.7 과 그 앞뒤, p.17, Counting, p.18"
     checked: original
-    note: "Definition 4 가 봉우리가 하나인 선호의 정의이다. 출처는 대안을 늘어놓는 순서(axis)를 따로 두고, 이 항목은 대안을 정수로 두어 정수의 순서를 쓴다. (1)의 (i)은 Proposition 3.3 의 일부로, 출처는 'valley' 가 없다고 말한다. (1)의 (iii)의 개수와 귀납은 p.18 에 있다. (3)은 Proposition 3.4 와 그 뒤의 말이고, 출처는 투표자를 봉우리의 차례로 늘어놓아 증명한다. 이 항목은 늘어놓지 않고 봉우리가 x 이하인 투표자를 센다. (4)는 Corollary 3.5, p.15 의 짝수일 때의 말, Proposition 3.6 에 해당한다. 출처는 홀수일 때를 두 가지로 증명하고, 짝수일 때는 둘째 증명을 고치면 된다고 적는다. (5)는 Example 7 과 p.17 의 'order statistic' 에 관한 말이고, 출처는 홀수일 때의 중위를 예로 설명한다. 정의역을 좁혀 신고도 그 안에서만 한다는 것도 p.10 과 p.17 에 있다."
+    note: "Definition 4 가 봉우리가 하나인 선호의 정의이다. 출처는 대안을 늘어놓는 순서(axis)를 따로 두고, 이 항목은 대안을 정수로 두어 정수의 순서를 쓴다. (1)의 (i)은 Proposition 3.3 의 일부로, 출처는 'valley' 가 없다고 말한다. (1)의 (iii)의 개수와 귀납은 p.18 에 있다. (3)은 Proposition 3.4 와 그 뒤의 말이고, 출처는 투표자를 봉우리의 차례로 늘어놓아 증명한다. 이 항목은 늘어놓지 않고 봉우리가 x 이하인 투표자를 센다. (4)는 Corollary 3.5, p.15 의 짝수일 때의 말, Proposition 3.6 에 해당한다. 출처는 홀수일 때를 두 가지로 증명하고, 짝수일 때는 둘째 증명을 고치면 된다고 적는다. (5)는 Example 7 과 p.17 의 'order statistic' 에 관한 말이고, 출처는 홀수일 때의 중위를 예로 설명한다. 정의역을 좁혀 신고도 그 안에서만 한다는 것도 p.10 과 p.17 에 있다. 예시 '다수결 관계가 아무의 선호도 아닐 때' 는 네 대안과 세 투표자의 프로필인 Example 6 과 같은 발상이고, 반례 '투표자가 두 명일 때의 동점' 은 짝수일 때 동점을 넣은 다수결 관계가 추이적이 아닌 Example 5, 이기는 대안이 여럿인 Example 4 와 이어진다. p.18 은 축을 뒤집어도 봉우리가 하나라는 성질이 그대로라고 적고, 확인 질문 '대안을 큰 것부터 거꾸로 늘어놓으면 봉우리가 하나인 선호는 달라집니까?' 가 같은 물음이다. 대안을 지워도 그 성질이 남는다는 것도 p.18 끝에 있다."
   - ref: afp-games-and-social-choice
     loc: "thys/ArrowImpossibilityGS/Thys/GS.thy:13"
     checked: original

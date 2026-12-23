@@ -10,13 +10,13 @@ summary: 투표자들의 선호에서 대안 하나를 뽑는 함수를 사회 �
 requires: [social-welfare-function, strategic-form-game, dominated-strategy, finite-set, number-of-elements-is-unique, subset-of-finite-set, injective-surjective-bijective, mathematical-induction, partial-order]
 sources:
   - ref: ninjbat-gibbard-satterthwaite
-    loc: "2 The preliminaries, PDF 쪽 p.1"
+    loc: "2 The preliminaries, PDF 쪽 p.1; 3 The proof, Lemma 3.1 (Tops only), PDF 쪽 p.2–3"
     checked: original
-    note: "'social choice function', 'manipulable', 'strategy proof', 'dictatorial' 의 정의가 있다. 출처는 대안이 셋 이상이라고 둔다. 'dictatorial' 은 한 사람으로 된 결정 집합이 있다는 말로 적혀 있고, 풀어 쓰면 이 항목의 독재자와 같은 조건이다. 출처의 만장일치 조건은 모두의 첫째 대안이 같으면 그것을 뽑는다는 것이고, 이 항목에는 쓰지 않는다."
+    note: "'social choice function', 'manipulable', 'strategy proof', 'dictatorial' 의 정의가 있다. 출처는 대안이 셋 이상이라고 둔다. 'dictatorial' 은 한 사람으로 된 결정 집합이 있다는 말로 적혀 있고, 풀어 쓰면 이 항목의 독재자와 같은 조건이다. 출처의 만장일치 조건은 모두의 첫째 대안이 같으면 그것을 뽑는다는 것이고, 이 항목에는 쓰지 않는다. Lemma 3.1 은 모두의 첫째 대안이 a 나 b 이면 값도 a 나 b 라는 것이고, 원소가 둘 이하인 S 에서 (4)와 닮았으나 둘째 이하의 대안은 묻지 않는다."
   - ref: afp-games-and-social-choice
     loc: "thys/ArrowImpossibilityGS/Thys/GS.thy:13–20, 31–33, 66–69, 71–102, 104–138"
     checked: original
-    note: "manipulable, dict, Top 이 이 항목의 조작할 수 있다는 말, 독재자, 위로 옮긴 선호에 대응한다. (3)이 보조정리 mono 이고 (4)가 una_Top 이며, 한 사람씩 바꾸어 가는 증명도 같다. 출처는 함수가 전사라고 두고 una_Top 을 보이고, 이 항목은 S 의 원소 하나가 값이라는 것만 가정한다. 출처에서는 순서쌍의 뒤에 오는 쪽이 더 좋은 대안이다."
+    note: "manipulable, dict, Top 이 이 항목의 조작할 수 있다는 말, 독재자, 위로 옮긴 선호에 대응한다. (2)가 not_manipulable(31–33)과 nonmanip(66–69), (3)이 보조정리 mono 이고 (4)가 una_Top 이며, 한 사람씩 바꾸어 가는 증명도 같다. 출처는 함수가 전사라고 두고 una_Top 을 보이고, 이 항목은 S 의 원소 하나가 값이라는 것만 가정한다. 출처에서는 순서쌍의 뒤에 오는 쪽이 더 좋은 대안이다."
   - ref: knight-game-theory-class-site
     loc: "Social Choice, src/topics/social-choice.md:82–105; src/solutions/social-choice.md:162–219"
     checked: original

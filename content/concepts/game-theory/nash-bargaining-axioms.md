@@ -11,9 +11,9 @@ summary: 협상 문제마다 점을 하나씩 정하는 규칙에 네 조건을 
 requires: [nash-bargaining-solution, shapley-value-axioms, componentwise-order-on-rn, real-function-space, euclidean-metric-on-rn, convex-set, polyhedron, compact-space, closed-subset-of-compact, heine-borel-in-rn, continuity-of-maps-into-rn, order-properties-of-reals, absolute-value]
 sources:
   - ref: de-jonge-automated-negotiation
-    loc: "5.6.1절, Definitions 5.6.5–5.6.7, 공리 A1–A4, p.187–188, Theorem 5.6.1, p.189; 5.6.2절, p.190–193"
+    loc: "5.6.1절, Definitions 5.6.5–5.6.7, 공리 A1–A4, p.187–188, Theorem 5.6.1, p.189; 5.6.2절, p.190–193, Theorem 5.6.2, p.193; 5.6.3절 The Max-Sum Solution, p.194–195; 식 (2.3), p.35; Definition 2.3.3, p.51"
     checked: original
-    note: "공리 A1 Pareto-optimality, A2 Symmetry, A3 Invariance under linear transformations, A4 Independence of irrelevant alternatives 가 차례로 이 항목의 (Par), (Sym), (Aff), (IIA) 이다. 출처의 공리는 제안에 대해 적혀 있고 이 항목은 이득의 쌍에 대해 적는다. A1 은 Definition 2.3.3 의 dominated 되지 않는다는 조건이라 (Par) 보다 강하다. Theorem 5.6.1 은 네 공리를 만족하는 제안이 Nash product 를 가장 크게 하고 이득의 쌍이 하나라는 것이며 증명은 적지 않는다. p.190 은 대칭인 문제로 옮긴다는 생각을 말로 적는다. (3)의 (iv)의 규칙은 Theorem 5.6.2(p.193) 의 해와 같은 생각이다. 출처는 두 사람의 가장 큰 이득을 제안 전체에서 잡고(식 (2.3), p.35), 이 항목은 F⁺ 에서 잡는다. p.190–191 은 내시 협상 해와 이 해를 견주는 다른 예를 든다."
+    note: "공리 A1 Pareto-optimality, A2 Symmetry, A3 Invariance under linear transformations, A4 Independence of irrelevant alternatives 가 차례로 이 항목의 (Par), (Sym), (Aff), (IIA) 이다. 출처의 공리는 제안에 대해 적혀 있고 이 항목은 이득의 쌍에 대해 적는다. A1 은 Definition 2.3.3 의 dominated 되지 않는다는 조건이라 (Par) 보다 강하다. Theorem 5.6.1 은 네 공리를 만족하는 제안이 Nash product 를 가장 크게 하고 이득의 쌍이 하나라는 것이며 증명은 적지 않는다. p.190 은 대칭인 문제로 옮긴다는 생각을 말로 적는다. (3)의 (iv)의 규칙은 Theorem 5.6.2(p.193) 의 해와 같은 생각이다. 출처는 두 사람의 가장 큰 이득을 제안 전체에서 잡고(식 (2.3), p.35), 이 항목은 F⁺ 에서 잡는다. (3)의 (iii)의 규칙은 5.6.3절의 Max-Sum solution 과 같은 생각이다. 출처는 두 이득의 합이 가장 큰 제안을 고르고 그 가운데 |u₁ − u₂| 가 가장 작은 것을 고르며(p.194), 두 이득 함수에 서로 다른 일차변환을 하는 A3 은 이 해에 그대로 요구하기에 너무 강하다고 적는다(p.195). p.190–191 은 내시 협상 해와 이 해를 견주는 다른 예를 든다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

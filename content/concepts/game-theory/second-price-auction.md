@@ -11,17 +11,21 @@ requires: [strategic-form-game, pure-nash-equilibrium, dominated-strategy, maxim
 proof: full
 sources:
   - ref: bonanno-game-theory
-    loc: "1.3 Second-price auction, p.21–24, Theorem 1.1, p.24; Appendix 1.A, p.40"
+    loc: "1.3 Second-price auction, p.21–24, Theorem 1.1, p.24; Appendix 1.A, p.40; Exercise 1.7, p.45, 답, p.55"
     checked: original
-    note: "동점이면 번호가 가장 작은 사람이 이긴다는 규칙과 이득 함수가 (2)의 게임과 같다. 출처는 사람이 둘 이상이라고 두고, 이 항목은 한 사람인 경우를 0 과의 최댓값으로 함께 다룬다. (2)가 Theorem 1.1 이고, 부록의 증명은 두 사람인 경우를 상대의 입찰이 값 이하인지 초과인지로 나눈다. p.21–22 의 표는 입찰이 다섯 가지뿐인 다른 게임이고, 거기서는 값과 다른 입찰도 우월 전략이 된다고 적는다. (3)은 입찰이 0 이상의 모든 실수인 경우이다."
+    note: "동점이면 번호가 가장 작은 사람이 이긴다는 규칙과 이득 함수가 (2)의 게임과 같다. 출처는 사람이 둘 이상이라고 두고, 이 항목은 한 사람인 경우를 0 과의 최댓값으로 함께 다룬다. (2)가 Theorem 1.1 이고, 부록의 증명은 두 사람인 경우를 상대의 입찰이 값 이하인지 초과인지로 나눈다. p.21–22 의 표는 입찰이 다섯 가지뿐인 다른 게임이고, 거기서는 값과 다른 입찰도 우월 전략이 된다고 적는다. 반례 '적을 수 있는 수가 몇 개뿐일 때의 약한 지배' 가 같은 발상이고, Exercise 1.7 은 그 표에 둘째 사람의 이득을 채우는 문제이다. (3)은 입찰이 0 이상의 모든 실수인 경우이다."
   - ref: apt-strategic-games
     loc: "7 Mechanism Design, Example 7.1, p.22, Note 7.4 와 그 뒤, p.25"
     checked: original
-    note: "같은 동점 규칙의 경매를 결정 문제로 적고, Note 7.4 에서 이긴 사람이 다른 사람의 가장 큰 입찰을 치르는 것이 중심축 메커니즘에서 나온다고 한다. (2)는 거기서 Theorem 7.3 의 따름이다. p.25 는 1차가격 경매에서 값을 그대로 적지 않는 쪽이 나은 수의 예를 든다. (6)의 (i)은 그것을 양수인 모든 값에 대해 적은 것이다."
+    note: "같은 동점 규칙의 경매를 결정 문제로 적고, Note 7.4 에서 이긴 사람이 다른 사람의 가장 큰 입찰을 치르는 것이 중심축 메커니즘에서 나온다고 한다. (2)는 거기서 Theorem 7.3 의 따름이다. p.25 는 1차가격 경매에서 값을 그대로 적지 않는 쪽이 나은 수의 예를 든다. (6)의 (i)은 그것을 양수인 모든 값에 대해 적은 것이다. 예시 '세 사람의 2차가격 경매' 는 값이 18, 21, 24 인 Table 1(p.25)과 같은 꼴이다."
   - ref: knight-game-theory-class-site
     loc: "Auctions, src/topics/auctions.md:21–55; src/solutions/auctions.md:14–55, 64–84"
     checked: original
-    note: "(2)와 (6)의 (i)을 묻는 문제와 풀이가 있다. 풀이는 다른 사람의 가장 큰 입찰을 하나의 수로 두고 나누며, 이 항목의 증명도 그렇게 한다."
+    note: "(2)와 (6)의 (i)을 묻는 문제와 풀이가 있다. 풀이는 다른 사람의 가장 큰 입찰을 하나의 수로 두고 나누며, 이 항목의 증명도 그렇게 한다. 예시 '세 사람의 2차가격 경매' 는 값이 10, 7, 4 인 Question 1 과 같은 꼴이다."
+  - ref: roughgarden-barbados-lectures
+    loc: "1.3.1소절, p.67; 4.1.1소절 The Basics of Single-Item Auctions, p.89–90"
+    checked: original
+    note: "'Vickrey or second-price auction' 에서 값을 그대로 적는 것이 우월 전략이라는 (2)를 증명 없이 적는다(p.67, p.90). 1차가격 경매에서 값을 그대로 적으면 이득이 0 이라 낮추어 적게 된다는 말(p.90)이 (6)의 (i)과 이어진다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

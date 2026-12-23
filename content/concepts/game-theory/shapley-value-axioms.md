@@ -14,6 +14,14 @@ sources:
     loc: "Chapter 16 - Cooperative games, Definition of efficiency – Definition of additivity, Content/Chapter_16_Cooperative_games.md:138–178"
     checked: original
     note: "네 성질 efficiency(138–146), null player(148–156), symmetry(158–166), additivity(168–176)가 차례로 이 항목의 (E), (Z), (S), (A)이다. 출처는 네 성질을 게임마다 정한 payoff vector 의 성질로 적고, 네 성질을 만족하는 벡터가 하나뿐이라는 것을 'We will not prove in this course' 라며 증명하지 않는다(178). 이 항목은 게임에 벡터를 대응시키는 함수의 조건으로 적고 증명한다."
+  - ref: knight-game-theory-course
+    loc: "Homework 5, 문제 4, Homework/Homework_5.md:89–96; Homework/Solution_5.md:153–210"
+    checked: original
+    note: "섀플리 값이 네 성질을 만족한다는 것, 곧 (1)의 증명이 있다. 대칭은 두 사람의 자리를 맞바꾼 치환을 짝지어 보인다. 네 성질을 만족하는 벡터가 섀플리 값뿐이라는 것은 사실이지만 이 풀이가 증명하는 것은 아니라고 끝에 적는다(210)."
+  - ref: knight-game-theory-class-site
+    loc: "Cooperative Games, Question 3, Question 4, src/topics/cooperative-games.md:65–108; src/solutions/cooperative-games.md:133–236; Marking exercise 2, src/topics/cooperative-games.md:148–161; src/solutions/cooperative-games.md:261–276"
+    checked: original
+    note: "'unanimity game' u_T 의 정의가 이 항목의 만장일치 게임과 같고, 그 섀플리 값을 null player, symmetry, efficiency 로 구하는 것(188–200)이 (3)의 증명에서 만장일치 게임을 다루는 방법이다. 모든 게임이 만장일치 게임의 결합이라는 (2)의 (i)은 증명 없이 적혀 있다(233–236). 2u_{1,2} + 3u_{1,2,3} 의 섀플리 값을 (2, 2, 1) 로 구하는 문제는 예시 '세 사람 게임을 만장일치 게임으로 펼치기' 와 같은 방법을 쓴다. 예시 '세 사람 다수결을 만장일치 게임으로 펼치기' 의 게임과 그 섀플리 값은 Question 3(b)에 있고, 출처는 대칭과 효율성으로 구한다. Marking exercise 2 는 혼자일 때의 값이 0 이라는 것만으로는 null player 가 아니라고 짚고, 반례 '혼자일 때의 값만 같은 두 사람' 이 대칭에 대해 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

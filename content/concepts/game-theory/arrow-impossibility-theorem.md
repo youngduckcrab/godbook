@@ -13,7 +13,7 @@ sources:
   - ref: bonifacio-arrow-theorem
     loc: "1 Introduction, p.1–2; 2 Preliminaries, p.2–3; 3 Dictatorial profiles and Arrow’s theorem, Lemma 1, p.3–4, Theorem 1, p.5–6; 4 Final Remarks, p.6–7"
     checked: original
-    note: "진술은 (4)와 같다. 출처는 사람이 둘 이상이라고 두고, 이 항목은 N = 1 도 허락한다. 증명은 다르다. 출처는 사회 선호가 어떤 사람의 선호와 같고 다른 사람들이 혼자서는 그것을 바꾸지 못하는 프로필을 'dictatorial profile' 이라 하고, 모든 프로필이 그러면 독재자가 있다는 Lemma 1 을 거쳐 증명한다. 이 항목은 결정 집합을 쓴다. 독재자가 있으면 두 조건을 만족한다는 방향은 p.5 의 Theorem 1 앞에 있다. p.7 은 Lemma 1 에 사람이 유한 명이라는 것이 쓰인다고 적는다."
+    note: "진술은 (4)와 같다. 출처는 사람이 둘 이상이라고 두고, 이 항목은 N = 1 도 허락한다. 증명은 다르다. 출처는 사회 선호가 어떤 사람의 선호와 같고 다른 사람들이 혼자서는 그것을 바꾸지 못하는 프로필을 'dictatorial profile' 이라 하고, 모든 프로필이 그러면 독재자가 있다는 Lemma 1 을 거쳐 증명한다. 이 항목은 결정 집합을 쓴다. 독재자가 있으면 두 조건을 만족한다는 방향은 p.5 의 Theorem 1 앞에 있다. p.7 은 Lemma 1 에 사람이 유한 명이라는 것이 쓰인다고 적고, 확인 질문 '증명에서 투표자가 유한 명이라는 것은 어디에 쓰입니까?' 와 같은 물음이다."
   - ref: afp-games-and-social-choice
     loc: "thys/SenSocialChoice/Arrow.thy:15–25, 101–112, 210–216, 341–391, 393–416, 420–468, 470–538, 620–642; thys/ArrowImpossibilityGS/Thys/Arrow_Order.thy:8–15, 119–128, 152–153"
     checked: original
@@ -27,7 +27,7 @@ sources:
     checked: original
     note: "동순위를 허락한 꼴로 진술한다. 다수결이 추이성 말고 나머지 조건을 만족한다는 말이 2.2절 끝에 있고, 반례 '대안이 셋일 때의 다수결' 이 그것이다."
   - ref: knight-game-theory-class-site
-    loc: "Social Choice, src/class-notes/social-choice.md:80–88; src/solutions/social-choice.md:221–232"
+    loc: "Social Choice, src/class-notes/social-choice.md:80–88; src/solutions/social-choice.md:178–232"
     checked: original
     note: "정리의 진술이 강의 메모에 증명 없이 있다. 보르다 점수가 독립 조건을 만족하지 않는 다른 프로필(열두 사람)이 풀이에 있다."
 status: reviewed

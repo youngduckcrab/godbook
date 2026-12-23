@@ -13,7 +13,7 @@ sources:
   - ref: afp-games-and-social-choice
     loc: "thys/ArrowImpossibilityGS/Thys/GS.thy:10–11, 58, 140–178, 180–201, 203–219, 221–230, 233–242"
     checked: original
-    note: "이 항목의 증명은 출처의 길을 따른다. 출처는 니산의 글을 따라 애로 정리의 따름정리로 증명한다고 줄 10–11 에 적는다. swf 가 이 항목의 Φ_f 이고, SWF_swf 가 (1)의 (i), una_swf 와 IIA_swf 가 (ii), dict_swf 가 (iii)의 독재자에 관한 문장, Gibbard_Satterthwaite 가 (2)이다. 출처는 f 가 전사라고 처음부터 가정하고 대안의 집합이 무한이어도 된다. 출처에서는 순서쌍의 뒤에 오는 쪽이 더 좋은 대안이라 (a, b)와 (b, a)가 바뀌어 있다."
+    note: "이 항목의 증명은 출처의 길을 따른다. 출처는 니산의 글을 따라 애로 정리의 따름정리로 증명한다고 줄 10–11 에 적는다. swf 가 이 항목의 Φ_f 이고, SWF_swf 가 (1)의 (i), una_swf 와 IIA_swf 가 (ii), dict_swf 가 (iii)의 독재자에 관한 문장, Gibbard_Satterthwaite 가 (2)이다. 예시 '모두의 첫째 대안이 같을 때' 처럼 모두의 첫째 대안을 위로 옮긴 프로필에 una_Top 을 쓰는 것은 una_swf 의 증명(180–201)과 같은 방법이다. 출처는 f 가 전사라고 처음부터 가정하고 대안의 집합이 무한이어도 된다. 출처에서는 순서쌍의 뒤에 오는 쪽이 더 좋은 대안이라 (a, b)와 (b, a)가 바뀌어 있다."
   - ref: ninjbat-gibbard-satterthwaite
     loc: "1 Introduction, 2 The preliminaries, Theorem 2.1, 3 The proof, PDF 쪽 p.1–4"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "Social Choice, src/solutions/social-choice.md:221–232"
     checked: original
     note: "정리의 진술이 증명 없이 있고, 보르다 점수로 뽑는 규칙이 조작되는 것과 이어 말한다. (4)가 그 관계이다."
+  - ref: elkind-preference-restrictions
+    loc: "3.1 Condorcet Winners, p.10–11"
+    checked: original
+    note: "전사인 투표 규칙이 모든 프로필 위에서 조작할 수 없으면 독재라는 말로 정리를 증명 없이 적고(p.11), 정의역을 좁히면 독재가 아니어도 조작할 수 없는 규칙이 있다고 잇는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

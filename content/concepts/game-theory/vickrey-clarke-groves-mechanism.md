@@ -13,11 +13,11 @@ sources:
   - ref: apt-strategic-games
     loc: "7 Mechanism Design, p.21–26, Groves mechanism 의 정의, p.23–24, Theorem 7.3, p.24, Note 7.4, p.25"
     checked: original
-    note: "(2)가 Theorem 7.3 이고 증명도 같다. 출처는 결정에 대한 초기 이득을 유형의 함수로 적고, 이 항목은 결정의 집합 위의 함수를 바로 신고하게 한다. (3)이 'pivotal mechanism' 이고, 받는 돈이 0 이하라는 말이 p.24 에 있다. (4)는 Note 7.4 의 내용이고, 출처는 그 증명을 연습문제로 둔다. 신고한 평가의 합을 가장 크게 하는 결정을 고르는 규칙을 출처는 'efficient' 라 부른다."
+    note: "(2)가 Theorem 7.3 이고 증명도 같다. 출처는 결정에 대한 초기 이득을 유형의 함수로 적고, 이 항목은 결정의 집합 위의 함수를 바로 신고하게 한다. (3)이 'pivotal mechanism' 이고, 받는 돈이 0 이하라는 말이 p.24 에 있다. (4)는 Note 7.4 의 내용이고, 출처는 그 증명을 연습문제로 둔다. 신고한 평가의 합을 가장 크게 하는 결정을 고르는 규칙을 출처는 'efficient' 라 부른다(p.23). (5)는 돈이 없는 공공사업 결정에서 신고를 바꾸어 결정을 움직인다는 p.23 의 말과 같은 발상이다. 예시 '받는 돈의 합' 은 사업을 하지 않는데도 두 사람이 세금을 내는 p.26 의 Table 3 과 같은 발상이고, 반례 '음수인 평가가 있을 때의 이득' 처럼 세금이 0 인데 이득이 음수인 사람은 Table 2(p.26)에 있다."
   - ref: bonanno-game-theory
-    loc: "1.4 The pivotal mechanism, p.24–28, Theorem 1.2, p.28; Appendix 1.A, p.40–42"
+    loc: "1.4 The pivotal mechanism, p.24–28, Theorem 1.2, p.28; Appendix 1.A, p.40–42; Exercise 1.9, p.46–47, 답, p.56"
     checked: original
-    note: "공공사업을 할지 말지의 두 가지 결정에 대한 클라크의 꼴을 다룬다. Theorem 1.2 가 그 경우의 (2)이고, 증명은 경우를 나누어 표로 한다."
+    note: "공공사업을 할지 말지의 두 가지 결정에 대한 클라크의 꼴을 다룬다. Theorem 1.2 가 그 경우의 (2)이고, 증명은 경우를 나누어 표로 한다. 이득을 보는 쪽은 부풀려 말하고 손해를 보는 쪽은 손해를 부풀려 말하게 된다는 p.25 의 말이 (5)와 이어진다. 결정과 사람마다 치르는 돈을 구하고 거짓 신고의 이득을 견주는 예시 '두 사람과 두 결정의 클라크 메커니즘' 은 다섯 사람의 Exercise 1.9 와 같은 계산이다."
   - ref: afp-games-and-social-choice
     loc: "thys/Vickrey_Clarke_Groves/CombinatorialAuction.thy:519, 535–550"
     checked: original

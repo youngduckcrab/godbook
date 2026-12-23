@@ -11,13 +11,17 @@ summary: 협조 게임 네 가지에서 섀플리 값과 코어를 구한다. �
 requires: [coalitional-game-core, convex-coalitional-game, shapley-value, shapley-value-axioms, sum-over-a-finite-set, maximum-of-finite-set, order-properties-of-reals, mathematical-induction, set-operations]
 sources:
   - ref: knight-game-theory-course
-    loc: "Chapter 16 - Cooperative games, Definition of a characteristic function game, Content/Chapter_16_Cooperative_games.md:29–66, Definition of the Shapley value, 같은 파일:206–275"
+    loc: "Chapter 16 - Cooperative games, Definition of a characteristic function game, Content/Chapter_16_Cooperative_games.md:29–66, Definition of the Shapley value 와 계산 예, 같은 파일:204–268"
     checked: original
-    note: "세 사람이 택시를 함께 타는 게임(37–66)은 모임의 값이 그 안의 가장 큰 요금이고 요금은 6, 12, 42 이다. (1)에서 N = 3 인 경우와 같은 꼴이다. 출처는 여섯 치환의 한계 기여를 모두 적어 섀플리 값 (2, 5, 35) 를 얻는다(219–273). (1)의 (i)에 c₁ = 6, c₂ = 12, c₃ = 42 를 넣은 값과 같다. 예시 '요금이 3, 9, 24인 세 사람' 은 같은 꼴에서 수를 바꾼 것이다."
+    note: "세 사람이 택시를 함께 타는 게임(37–66)은 모임의 값이 그 안의 가장 큰 요금이고 요금은 6, 12, 42 이다. (1)에서 N = 3 인 경우와 같은 꼴이다. 출처는 여섯 치환의 한계 기여를 모두 적어 섀플리 값 (2, 5, 35) 를 얻는다(214–268). (1)의 (i)에 c₁ = 6, c₂ = 12, c₃ = 42 를 넣은 값과 같다. 예시 '요금이 3, 9, 24인 세 사람' 은 같은 꼴에서 수를 바꾼 것이다."
   - ref: mermoud-set-functions
     loc: "1.1절, Definition 1.1.3 뒤의 세 사람 게임, p.10–11"
     checked: original
     note: "두 사람인 모임의 값이 모두 8 이고 전체의 값이 10 인 세 사람 게임의 코어가 비어 있다는 것을 보인다. (3)의 게임과 같은 꼴이고 값이 다르다."
+  - ref: knight-game-theory-class-site
+    loc: "Cooperative Games, Question 3, src/topics/cooperative-games.md:70–75; src/solutions/cooperative-games.md:133–145"
+    checked: original
+    note: "(3)의 게임과 그 섀플리 값 (1/3, 1/3, 1/3) 이 있다. 출처는 세 사람이 서로 바꾸어도 같다는 것과 성분의 합이 전체의 값이라는 것으로 구한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

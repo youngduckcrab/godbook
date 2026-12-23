@@ -10,13 +10,21 @@ summary: 사람을 한 줄로 세우는 모든 방법에 걸쳐 한계 기여 �
 requires: [coalitional-game-core, convex-coalitional-game, symmetric-group, order-of-symmetric-group, number-of-injections, factorial-from-zero, sum-over-a-finite-set, function, injective-surjective-bijective, set-operations, number-of-elements-is-unique, disjoint-union-count, order-properties-of-reals, real-function-space]
 sources:
   - ref: knight-game-theory-course
-    loc: "Chapter 16 - Cooperative games, Shapley Value, Content/Chapter_16_Cooperative_games.md:117–142, Definition of the Shapley value, 같은 파일:204–212, 계산 예 214–266"
+    loc: "Chapter 16 - Cooperative games, Shapley Value, Content/Chapter_16_Cooperative_games.md:121–146, Definition of the Shapley value, 같은 파일:204–212, 계산 예 214–268"
     checked: original
-    note: "모든 치환에 걸친 marginal contribution 의 합을 N! 으로 나눈 것을 Shapley value 라 하고 φ_i(G) 로 쓴다(204–212). 이 항목의 정의와 같다. 성분의 합이 전체의 값이라는 성질을 efficiency 라 부른다(138–146). 214–266 은 세 사람 게임에서 여섯 치환의 한계 기여를 표로 적어 평균하고, 예시 '세 사람 볼록한 협조 게임의 섀플리 값' 이 같은 방법을 다른 게임에 쓴다."
+    note: "모든 치환에 걸친 marginal contribution 의 합을 N! 으로 나눈 것을 Shapley value 라 하고 φ_i(G) 로 쓴다(204–212). 이 항목의 정의와 같다. 성분의 합이 전체의 값이라는 성질을 efficiency 라 부른다(138–146). 214–268 은 세 사람 게임에서 여섯 치환의 한계 기여를 표로 적어 평균하고, 예시 '세 사람 볼록한 협조 게임의 섀플리 값' 이 같은 방법을 다른 게임에 쓴다."
   - ref: mermoud-set-functions
     loc: "1.3.3소절 Cores of convex games, p.23"
     checked: original
     note: "(4)의 가정인 볼록한 게임의 정의를 여기서 가져왔다. 출처는 볼록한 게임의 코어가 비어 있지 않다고 적는다. (4)는 그 원소 하나를 섀플리 값으로 준다."
+  - ref: knight-game-theory-course
+    loc: "Homework 5, 문제 3, 4, Homework/Homework_5.md:31–96; Homework/Solution_5.md:74–210"
+    checked: original
+    note: "성분의 합이 전체의 값이라는 증명(Solution_5.md:155–163)은 치환마다 한계 기여를 더해 앞의 항들을 지우고 평균하는 것이고, (2)의 까닭이 그것이다. 두 사람의 값이 6, 0 이고 전체의 값이 5 인 초가법이 아닌 게임 v₂ 의 섀플리 값이 (11/2, −1/2) 라는 것(98–111)은 (6)의 식의 값과 같고, 반례 '초가법이 아니어서 혼자일 때의 값보다 작아지는 경우' 와 같은 꼴이다. 출처는 섀플리 값을 혼자일 때의 값과 견주지는 않는다."
+  - ref: knight-game-theory-class-site
+    loc: "Cooperative Games, Question 1, Question 2, src/topics/cooperative-games.md:17–59; src/solutions/cooperative-games.md:12–117"
+    checked: original
+    note: "세 사람 게임 둘에서 여섯 차례의 한계 기여 벡터를 평균해 섀플리 값을 구한다. 예시 '세 사람 볼록한 협조 게임의 섀플리 값' 의 앞부분이 같은 방법이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

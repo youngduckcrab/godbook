@@ -22,9 +22,9 @@ sources:
     checked: original
     note: "(4)의 (iii)의 세 사람의 프로필이 출처의 Table 1 과 같다. 출처는 동순위를 허락하는 순서를 쓰고, 추이성을 함수의 조건으로 따로 두어 다수결도 'social welfare function' 이라 부른다. 이 항목에서는 값이 늘 엄격한 전순서인 함수만 사회 선호 함수라 하므로, 대안이 셋 이상일 때의 다수결은 사회 선호 함수가 아닐 수 있다."
   - ref: knight-game-theory-class-site
-    loc: "Social Choice, src/solutions/social-choice.md:63–74, 111–160; src/topics/social-choice.md:61–80"
+    loc: "Social Choice, src/solutions/social-choice.md:63–74, 111–165, 178–232; src/topics/social-choice.md:61–105"
     checked: original
-    note: "'Borda’s method' 는 대안마다 자기보다 뒤에 놓인 대안의 수를 점수로 주어 더하는 것이고 (5)의 점수와 같다. 출처는 점수가 가장 큰 대안을 뽑는 데 쓴다. 출처의 'Simple majority rule' 이 (4)의 다수결 관계이다. 출처의 Question 3 은 다섯 사람의 다른 프로필로 다수결이 돌고 도는 것을 보인다."
+    note: "'Borda’s method' 는 대안마다 자기보다 뒤에 놓인 대안의 수를 점수로 주어 더하는 것이고 (5)의 점수와 같다. 출처는 점수가 가장 큰 대안을 뽑는 데 쓰고, 점수로 대안을 줄 세우면 돌고 도는 일이 생기지 않는다고도 적는다(144–165). 출처의 'Simple majority rule' 이 (4)의 다수결 관계이다. 출처의 Question 3 은 다섯 사람의 다른 프로필로 다수결이 돌고 도는 것을 보인다. Question 4 에서는 열두 사람 가운데 한 사람이 대안 C 의 자리만 옮겨 A 와 B 의 동점이 깨지고, (5)의 (iii)과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

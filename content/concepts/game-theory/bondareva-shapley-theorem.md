@@ -11,9 +11,9 @@ summary: 협조 게임의 코어가 비어 있지 않은 것은 정확히, 사�
 requires: [coalitional-game-core, sum-over-a-finite-set, farkas-lemma, matrix, transpose, standard-inner-product, componentwise-order-on-rn, partition, set-operations, number-of-functions, order-properties-of-reals, finite-set, pure-nash-equilibrium]
 sources:
   - ref: mermoud-set-functions
-    loc: "Definition 1.1.2, p.11; 1.3.2소절 The minimal balanced collections, Theorem 1.3.1 (Bondareva-Shapley Theorem, first version), p.21, Theorem 1.3.3, p.22"
+    loc: "p.4; 1.1절, p.10–11, Definition 1.1.2, p.11; 1.3.2소절 The minimal balanced collections, p.20–22, Theorem 1.3.1 (Bondareva-Shapley Theorem, first version), p.21, Theorem 1.3.3, p.22"
     checked: original
-    note: "출처는 모임의 모음 B 와 B 의 원소마다 양수인 가중치를 두고 B 를 balanced collection 이라 한다. 이 항목은 가중치가 0 인 모임도 허락해 공집합이 아닌 모임 전체 위의 함수 하나로 적는다. 가중치가 양수인 모임을 모으면 출처의 B 가 된다. (2)가 Theorem 1.3.1 이다. 출처는 x(N) 을 가장 작게 하는 선형계획과 그 쌍대 문제를 적고 선형계획법의 쌍대 정리로 설명한다(p.21–22). 이 항목은 파르카스 보조정리를 코어의 부등식계에 바로 쓴다. 정리의 이름은 1963년의 Bondareva 와 1967년의 Shapley 에서 왔고(p.4), 출처는 두 사람이 따로 판정을 얻었다고 적는다(p.11). (3)의 (i)과 관련해 p.10 은 분할의 값의 합이 전체의 값보다 클 수 없다고 적고, p.11 은 세 사람 게임에서 두 사람인 모임 셋에 가중치 1/2 을 준 예를 든다. (4)는 그 가중치가 주는 부등식이다. Theorem 1.3.3 은 더 줄일 수 없는 balanced collection 만 보아도 된다는 정리이고 이 항목은 다루지 않는다."
+    note: "출처는 모임의 모음 B 와 B 의 원소마다 양수인 가중치를 두고 B 를 balanced collection 이라 한다. 이 항목은 가중치가 0 인 모임도 허락해 공집합이 아닌 모임 전체 위의 함수 하나로 적는다. 가중치가 양수인 모임을 모으면 출처의 B 가 된다. (2)가 Theorem 1.3.1 이다. 출처는 x(N) 을 가장 작게 하는 선형계획과 그 쌍대 문제를 적고 선형계획법의 쌍대 정리로 설명한다(p.21–22). 이 항목은 파르카스 보조정리를 코어의 부등식계에 바로 쓴다. 정리의 이름은 1963년의 Bondareva 와 1967년의 Shapley 에서 왔고(p.4), 출처는 두 사람이 따로 판정을 얻었다고 적는다(p.11). (3)의 (i)과 관련해 p.10 은 분할의 값의 합이 전체의 값보다 클 수 없다고 적고, p.11 은 세 사람 게임에서 두 사람인 모임 셋에 가중치 1/2 을 준 예를 든다. (4)는 그 가중치가 주는 부등식이다. 반례 '분할만으로는 알 수 없는 빈 코어' 는 p.11 의 그 게임(두 사람인 모임의 값이 8, 전체의 값이 10, 한 사람의 값이 0)과 같은 꼴이고, 반례 '초가법이 아니어서 세 사람 판정이 깨지는 게임' 이 한 사람과 나머지 두 사람으로 나눈 분할을 쓰는 것은 p.10–11 의 첫째 게임과 같은 발상이다. Theorem 1.3.3 은 더 줄일 수 없는 balanced collection 만 보아도 된다는 정리이고 이 항목은 다루지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

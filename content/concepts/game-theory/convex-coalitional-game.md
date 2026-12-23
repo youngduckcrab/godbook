@@ -11,13 +11,17 @@ summary: 두 모임의 값의 합이 합집합과 교집합의 값의 합을 넘
 requires: [coalitional-game-core, set-operations, function, sum-over-a-finite-set, symmetric-group, finite-set, injective-surjective-bijective, number-of-elements-is-unique, disjoint-union-count, mathematical-induction, order-properties-of-reals, real-function-space, convex-set, convex-function]
 sources:
   - ref: mermoud-set-functions
-    loc: "1.3.3소절 Cores of convex games, p.23–24, Definition 1.3.4, p.23; Example 1.3.10, p.25"
+    loc: "1.3.3소절 Cores of convex games, p.23–27, Definition 1.3.4, p.23, Definition 1.3.9, p.24, Example 1.3.10, p.25"
     checked: original
-    note: "모든 두 모임에서 값의 합이 합집합과 교집합의 값의 합 이하인 집합 함수를 supermodular 라 하고, 특성함수가 그런 게임을 convex 라 부른다(p.23). 이 항목의 정의와 같은 조건이다. 볼록한 게임의 코어가 비어 있지 않다는 것을 Shapley 의 결과로 적고 부분모듈러 집합 함수의 이론에서 나온다고 설명한다. (4)의 (i)은 이것을 한계 기여 벡터로 직접 보인다. Example 1.3.10 은 값이 원소의 개수 s 의 식 s(s + 1)/2 인 게임이고, 예시 '두 사람의 쌍의 개수가 값인 게임' 은 s(s − 1)/2 를 쓴다. 두 게임의 차는 모임의 원소의 개수이다."
+    note: "모든 두 모임에서 값의 합이 합집합과 교집합의 값의 합 이하인 집합 함수를 supermodular 라 하고, 특성함수가 그런 게임을 convex 라 부른다(p.23). 이 항목의 정의와 같은 조건이다. 볼록한 게임의 코어가 비어 있지 않다는 것을 Shapley 의 결과로 적고 부분모듈러 집합 함수의 이론에서 나온다고 설명한다. (4)의 (i)은 이것을 한계 기여 벡터로 직접 보인다. Example 1.3.10 은 값이 원소의 개수 s 의 식 s(s + 1)/2 인 게임이고, 예시 '두 사람의 쌍의 개수가 값인 게임' 은 s(s − 1)/2 를 쓴다. 두 게임의 차는 모임의 원소의 개수이다. 출처는 그 게임의 코어가 (n, n − 1, …, 1) 의 좌표를 바꾸어 놓은 벡터들의 볼록 껍질인 permutohedron 이라고 적고, 이 예시의 한계 기여 벡터는 그 벡터들에서 성분마다 1 을 뺀 것이다."
   - ref: knight-game-theory-course
     loc: "Chapter 16 - Cooperative games, Definition of predecessors, Content/Chapter_16_Cooperative_games.md:180–190, Definition of marginal contribution, 같은 파일:192–200"
     checked: original
     note: "치환 π 에서 i 보다 앞선 사람의 집합에 i 를 더할 때의 값의 차를 marginal contribution 이라 한다. 출처의 식은 앞선 사람을 π(j) < π(i) 인 j 로 정하고, 바로 아래의 예는 π 를 사람을 앞에서부터 늘어놓은 열로 읽는다. 이 항목의 약속은 예의 읽기와 같다: π(k) 는 k 번째 자리의 사람이다."
+  - ref: knight-game-theory-class-site
+    loc: "Cooperative Games, Question 1, Question 2, src/topics/cooperative-games.md:17–59; src/solutions/cooperative-games.md:12–117"
+    checked: original
+    note: "세 사람 게임에서 여섯 차례의 한계 기여 벡터를 모두 적는 문제와 풀이가 있다. 예시 '세 사람 볼록한 협조 게임의 한계 기여 벡터' 와 같은 계산을 다른 게임에 한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

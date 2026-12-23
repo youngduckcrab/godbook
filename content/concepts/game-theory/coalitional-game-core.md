@@ -12,11 +12,15 @@ sources:
   - ref: mermoud-set-functions
     loc: "1.1절, p.9–11, Definition 1.1.1, p.10, Definition 1.1.3, p.12; 1.3절, p.18"
     checked: original
-    note: "게임을 유한집합 N 과 공집합에서 0 인 함수 v 의 순서쌍으로 정의하고, 공집합이 아닌 부분집합을 coalition 이라 한다(p.9). 이 항목은 공집합도 모임이라 부른다. 합이 v(N) 인 벡터를 preimputation, 모든 모임에서 합이 값 이상인 벡터를 upper vector 라 하고 core 를 두 집합의 교집합으로 정의한다(p.10). 이 항목의 코어와 같은 집합이다. 코어가 'a bounded convex polyhedral set, i.e. a polytope' 라고 적는다(p.10). p.10–11 의 세 사람 게임 둘은 두 사람인 모임의 값이 모두 8 이고 전체의 값이 10 이며 코어가 비어 있다. (4)와 예시 '두 사람씩의 값이 5, 4, 3인 게임' 은 세 부등식을 더하는 같은 방법을 쓴다. (6)의 뒤 조건은 p.12 의 domination 의 두 조건과 닮았으나, 출처의 y 는 합이 v(N) 이고 y(S) 가 v(S) 이하이면 된다."
+    note: "게임을 유한집합 N 과 공집합에서 0 인 함수 v 의 순서쌍으로 정의하고, 공집합이 아닌 부분집합을 coalition 이라 한다(p.9). 이 항목은 공집합도 모임이라 부른다. 합이 v(N) 인 벡터를 preimputation, 모든 모임에서 합이 값 이상인 벡터를 upper vector 라 하고 core 를 두 집합의 교집합으로 정의한다(p.10). 이 항목의 코어와 같은 집합이다. 코어가 'a bounded convex polyhedral set, i.e. a polytope' 라고 적는다(p.10). p.10–11 의 세 사람 게임 둘은 두 사람인 모임의 값이 모두 8 이고 전체의 값이 10 이며 코어가 비어 있다. 한 사람의 값이 0 인 둘째 게임은 두 사람인 모임의 세 부등식을 더해 코어가 비었음을 보이고(p.11), (4)와 예시 '두 사람씩의 값이 5, 4, 3인 게임' 도 세 부등식을 함께 본다. 한 사람의 값이 5 인 첫째 게임은 그 사람과 나머지 두 사람의 부등식으로 보인다. (6)의 뒤 조건은 p.12 의 domination 의 두 조건과 닮았으나, 출처의 y 는 합이 v(N) 이고 y(S) 가 v(S) 이하이면 된다."
   - ref: knight-game-theory-course
     loc: "Chapter 16 - Cooperative games, Definition of a characteristic function game, Content/Chapter_16_Cooperative_games.md:29–35, Definition of a superadditive game, 같은 파일:95–101"
     checked: original
     note: "'characteristic function game' 을 사람의 수 N 과 모임에 이득을 대응시키는 함수의 순서쌍으로 정의한다. 공집합에서 값이 0 이라는 조건은 적지 않는다. 서로소인 두 모임에 대한 superadditive 의 정의가 (3)의 앞의 정의와 같다."
+  - ref: knight-game-theory-class-site
+    loc: "Cooperative Games, Question 3, src/topics/cooperative-games.md:70–75; src/solutions/cooperative-games.md:133–145"
+    checked: original
+    note: "원소가 2개 이상인 모임의 값이 1, 나머지가 0 인 세 사람 게임이 (4)의 게임이다. 출처는 코어를 말하지 않고 섀플리 값을 묻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

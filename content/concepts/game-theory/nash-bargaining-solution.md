@@ -10,9 +10,9 @@ summary: 두 사람이 함께 고를 수 있는 이득의 쌍 전체인 콤팩�
 requires: [real-function-space, componentwise-order-on-rn, euclidean-metric-on-rn, convex-set, compact-space, polyhedron, closed-subset-of-compact, continuity-of-maps-into-rn, heine-borel-in-rn, continuous-image-of-compact, linear-map, order-properties-of-reals, absolute-value, coalitional-game-core]
 sources:
   - ref: de-jonge-automated-negotiation
-    loc: "5.6.1절, 조건 C1–C5, p.187, Theorem 5.6.1, Definition 5.6.8, p.189; Definition 2.3.1, p.48"
+    loc: "5.6.1절 The Nash Bargaining Solution, p.184–190, 조건 C1–C5, p.187, Theorem 5.6.1, Definition 5.6.8, p.189; Definition 2.3.1, p.48"
     checked: original
-    note: "출처는 제안의 집합 Ω 와 두 이득 함수로 적고, Definition 5.6.8 에서 (u₁(ω) − rv₁)·(u₂(ω) − rv₂) 를 Nash product, 이것을 가장 크게 하는 제안을 Nash Bargaining Solution 이라 한다. 이 항목의 F 는 출처의 utility space ϒ_D(p.187), d 는 두 reservation value 의 쌍에 해당한다. 조건 C2 는 제안의 집합이 콤팩트 볼록이라는 것, C3 은 두 사람의 이득이 모두 reservation value 보다 큰 제안이 있다는 것이다(Definition 2.3.1 의 부등호는 엄격하다). 출처는 최댓값을 Ω 전체 위에서 잡고, 이 항목은 F⁺ 위에서 잡는다. 예시 '두 좌표가 모두 d보다 작은 점' 은 두 말이 갈리는 경우이다. 가장 크게 하는 제안의 이득의 쌍이 모두 같다는 것은 Theorem 5.6.1 의 끝 문장에 있고 증명은 적지 않는다. p.190 은 reservation value 를 빼지 않은 곱으로 정의하면 안 된다고 적는다."
+    note: "출처는 제안의 집합 Ω 와 두 이득 함수로 적고, Definition 5.6.8 에서 (u₁(ω) − rv₁)·(u₂(ω) − rv₂) 를 Nash product, 이것을 가장 크게 하는 제안을 Nash Bargaining Solution 이라 한다. 이 항목의 F 는 출처의 utility space ϒ_D(p.187), d 는 두 reservation value 의 쌍에 해당한다. 조건 C2 는 제안의 집합이 콤팩트 볼록이라는 것, C3 은 두 사람의 이득이 모두 reservation value 보다 큰 제안이 있다는 것이다(Definition 2.3.1 의 부등호는 엄격하다). 출처는 최댓값을 Ω 전체 위에서 잡고, 이 항목은 F⁺ 위에서 잡는다. 반례 '두 좌표가 모두 d보다 작은 점' 은 두 말이 갈리는 경우이다. 가장 크게 하는 제안의 이득의 쌍이 모두 같다는 것은 Theorem 5.6.1 의 끝 문장에 있고 증명은 적지 않는다. p.190 은 reservation value 를 빼지 않은 곱으로 정의하면 안 된다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
