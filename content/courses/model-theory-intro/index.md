@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, number-theory-intro, abstract-algebra, analysis-intro, linear-algebra-2, set-theory-size-order-choice, mathematical-logic-intro, computability-and-incompleteness, topology-intro, lebesgue-integration, combinatorics-and-graphs, discrete-probability, ramsey-and-probabilistic-method, polynomials-fields-and-galois, ring-theory-2, linear-algebra-4, groebner-bases, transcendental-numbers, complex-numbers]
 status: in-progress
 planned_units:
-  - 왔다 갔다 하기와 조밀 순서
   - 에렌포이히트–프라이세 게임
   - 라도 그래프와 0–1 법칙
   - 양화사 제거와 정의가능 집합
