@@ -17,7 +17,7 @@
 |---|---|---|
 | 대수적 수 전체 | $\mathbb{A}$ | `field-of-algebraic-numbers`. ℂ 의 부분체. 대수적 정수 전체의 환(유한군의 표현론 `algebraic-integers-form-a-ring`)과 다르고, 그 환에는 기호를 두지 않는다 |
 | 실수·유리수·정수를 복소수로 | $\iota(x)$, $\iota(\mathbb{Q})$, $\iota(\mathbb{Z})$ | 복소수 `complex-field` 의 것. 7단원에서는 $F = \iota(\mathbb{Q})$. $f \in \mathbb{Q}[X]$ 의 계수를 옮긴 것은 $f^{\iota}$ |
-| 복소수의 사전식 순서 | $\prec_{\mathrm{lex}}$, $\preceq_{\mathrm{lex}}$ | `lexicographic-order-on-complex-numbers`. 실수부를 먼저, 같으면 허수부를 견준다. **그뢰브너 기저의 지수 벡터의 사전식 순서(`standard-monomial-orders`)와 같은 기호, 다른 집합 위의 순서이다.** 덧셈과는 맞고 곱셈과는 맞지 않는다((2), (5)) |
+| 복소수의 사전식 순서 | $\prec_{\mathrm{lex}}$, $\preceq_{\mathrm{lex}}$ | `lexicographic-order-on-complex-numbers`. 실수부를 먼저, 같으면 허수부를 견준다. **그뢰브너 기저의 지수 벡터의 사전식 순서(`standard-monomial-orders`)와 같은 기호, 다른 집합 위의 순서이다.** 덧셈과는 맞고 곱셈과는 맞지 않는다((2), (5)). 복소해석 3 의 **크기순** ≺_abs(절댓값이 먼저, 같으면 ≺_lex)는 이것으로 정한 다른 순서이다 |
 | 다항식의 되풀이한 형식적 도함수 | $f^{(j)}$ | `hermite-sum`. f^{(0)} = f, f^{(j+1)} = (f^{(j)})′. **함수의 고계 도함수(급수와 멱급수 `higher-derivative`, 복소해석 `higher-complex-derivatives`)와 같은 기호이지만 다항식에 쓰면 이것이다** |
 | 에르미트 합 | $\mathsf{H}(f; \beta)$ | `hermite-sum`. Σ k!·coef_k(f(X + β)) = Σ f^{(j)}(β). 이 사이트가 붙인 이름과 기호이다. 메르텐스 상수 H, 행렬군의 사원수 𝐇 와 다르다 |
 | 계수의 절댓값으로 만든 합 | $\operatorname{cs}_f(r)$ | `exponential-estimate-for-hermite-sums`. Σ\|coef_k(f)\|r^k, r ≥ 0. f 는 다항식 |

@@ -39,7 +39,7 @@
 | 힐베르트–슈미트 | $\operatorname{HS}(H_1, H_2)$, $\lVert T \rVert_{\mathrm{HS}}$, $\langle S, T \rangle_{\mathrm{HS}}$ | `hilbert-schmidt-operator`. **H₁ 에 정규직교 기저가 있을 때만** 정의한다. 행렬에서는 프로베니우스 노름((8)) |
 | 적분 작용소 | $\mathsf{Op}^{C}_k$, $\mathsf{Op}_k = J\,\mathsf{Op}^{C}_k$, $k_x$, $k^*$ | `integral-operator-with-continuous-kernel`. 값이 C([a, b], 𝕂) 에 드는 것과 𝐋² 에 드는 것을 나눈다. k_x(t) = \overline{k(x, t)}, k*(x, t) = \overline{k(t, x)}. k 는 "적분핵"이라 하고 핵 Ker 와 구별한다 |
 | 볼테라 작용소 | $\mathsf{V}^{C}$, $\mathsf{V}$ | `integral-operator-examples`. a 에서 x 까지의 적분. 연속인 적분핵으로는 나오지 않는다((1)(ii)) |
-| 디리클레 문제 | $C_{\mathrm{Dir}}([a, b], \mathbb{K})$, $\mathsf{A}_q f = -f'' + qf$, $h_a$, $h_b$, $G_q$ | `green-function-of-a-dirichlet-problem`. q 는 실숫값 연속함수. **"𝖠_q 가 디리클레 조건에서 단사"일 때만 G_q 가 있다** |
+| 디리클레 문제 | $C_{\mathrm{Dir}}([a, b], \mathbb{K})$, $\mathsf{A}_q f = -f'' + qf$, $h_a$, $h_b$, $G_q$ | `green-function-of-a-dirichlet-problem`. q 는 실숫값 연속함수. **"𝖠_q 가 디리클레 조건에서 단사"일 때만 G_q 가 있다**. 편미분방정식 입문의 "디리클레 문제"(라플라스 방정식, 열방정식)와 다른 것이고, 그 강의의 그린 함수 𝔊(`green-function-of-a-disc`)는 lap 의 것이라 **부호 관례가 반대**이다(안에서 음수) |
 | 스투름–리우빌 | $E_\lambda$, $\lambda_n$, $e_n$, $v_\mu$ | `sturm-liouville-eigenfunction-expansion`. λ_n 은 순증가, e_n 은 ‖e_n‖ = 1, e_n′(a) > 0. 스펙트럼 정리의 λ_k(크기순으로 0 에 간다), 수열공간의 e_n 과 다르다 |
 | 그래프 | $\operatorname{Gr}(T)$ | `closed-graph-theorem`. 그래프 이론의 그래프와 다른 말이다 |
 
@@ -55,7 +55,7 @@
 - **정규직교 집합·정규직교 기저**는 부분집합이다. 선형대수의 정규직교 열·정규직교 기저(열)와는 `orthonormal-family` (2)(i), `orthonormal-basis-of-a-hilbert-space` (4)에서 잇는다. 정규직교 기저 E 는 대수적 기저가 아니다(생성의 **폐포**가 전체이다).
 - **약하게 수렴한다**와 **노름으로 수렴한다**(`weak-convergence-in-a-hilbert-space`)를 나눠 쓴다. 약한 수렴은 힐베르트 공간의 수열에만 정의했고 약위상은 없다.
 - **콤팩트 작용소**(`compact-operator`)는 유계집합의 상이 **완전유계**인 것이다(폐포가 콤팩트인 것이 아니다. 그 관계는 (2)). **유한 계수 작용소**는 유계인 것만이다.
-- **스투름–리우빌 문제의 고윳값·고유함수**는 𝖠_q 가 C_Dir 를 자기 자신으로 보내지 않아 `eigenvalue-over-a-field` 의 정의와 따로 정했다. **레일리 몫**은 대칭행렬의 것(선형대수 3 `rayleigh-quotient`)과 이 문제의 것((6)) 두 쓰임이 있다.
+- **스투름–리우빌 문제의 고윳값·고유함수**는 𝖠_q 가 C_Dir 를 자기 자신으로 보내지 않아 `eigenvalue-over-a-field` 의 정의와 따로 정했다. **레일리 몫**은 대칭행렬의 것(선형대수 3 `rayleigh-quotient`)과 이 문제의 것((6)) 두 쓰임이 있다. 편미분방정식 입문의 정사각형 위의 함수의 것(`poincare-inequality-on-a-square` (3))이 세 번째 쓰임이다.
 - **두 번 연속미분가능한 f : [a, b] → 𝕂** 는 `green-function-of-a-dirichlet-problem` 이 정한다(𝕂 = ℂ 이면 실수부와 허수부가 그렇다).
 - **반쌍선형 형식**(둘째 자리 켤레선형)과 **강압적**(|a(x, x)| ≥ c‖x‖²)은 `lax-milgram-theorem` 의 것이다.
 - **같은 이름의 다른 정리.** 리스: 거의 수직인 단위벡터의 **리스 보조정리**(`compact-unit-ball-and-finite-dimension` (1)), **힐베르트 공간의 리스 표현 정리**, 유한차원의 리스 표현 정리(선형대수 3, 복소 선형대수. (5)에서 일치), **리스–피셔 정리**(르베그 강의, L¹ 반노름). 열린 사상 정리: 유계 작용소의 것(이 강의), 정칙함수의 것(복소해석 2 `open-mapping-theorem`), 다변수 해석학의 열린 사상 따름정리. 베셀·파스발: 정규직교 집합과 정규직교 기저의 것(이 강의), 유한 열의 것(선형대수 3, 복소 선형대수), 푸리에 계수의 것(푸리에 급수. 관계는 `fourier-basis-of-square-integral-completion` (2)). 노이만 급수: 작용소의 것과 행렬의 것(마르코프 연쇄 `neumann-series-of-a-matrix`. 관계는 (6)). 스펙트럼 정리: 콤팩트 자기수반작용소의 것, 실스펙트럼 정리, 복소 스펙트럼 정리(관계는 (9)). 횔더 부등식: `lp-space-on-a-set` (2)와 볼록집합 강의 `weighted-am-gm-inequality` (4)(유한 합). **민코프스키 부등식**(`lp-space-on-a-set` (3))은 하세–민코프스키 정리, 바일–민코프스키 정리, 격자점에 관한 민코프스키의 정리와 다른 것이다.

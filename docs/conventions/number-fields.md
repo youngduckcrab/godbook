@@ -26,7 +26,7 @@
 | 방데르몽드 행렬 | $V(r_1, \dots, r_n)$ | `discriminant-of-a-power-basis` (1). **부호 이론의 Vand(…)(`invertibility-of-vandermonde-matrix`)의 전치**이다 |
 | 매장의 유형 | $(r, s)$ | `signature-of-a-number-field`. 실매장 r 개, 나머지 2s 개. **유형에 맞춘 매장의 열** σ_1, …, σ_{r+s} 는 실매장이 앞이고 켤레 쌍에서 하나씩. 정보이론의 "유형", 대칭행렬의 관성지수와 다르다 |
 | 아이디얼 전체, 동치, 류 | $\mathcal{I}_K$, $\sim$, $[I]$, $\operatorname{Cl}_K$, $\lvert \operatorname{Cl}_K \rvert$ | `ideal-classes-are-finite`, `class-group-of-a-number-field`. {0} 이 아닌 아이디얼에만. 이차 수체의 𝓘_d, Cl_d 와 같다. [I] 의 괄호 안에는 아이디얼 하나만 넣는다 |
-| 후르비츠의 상수 | $C$, $m$, $M = m^n$ | `hurwitz-approximation-lemma`. 정수 기저에 따라 정해지고, `ideal-classes-are-finite` 가 M 을 쓴다 |
+| 후르비츠의 상수 | $C$, $m$, $M = m^n$ | `hurwitz-approximation-lemma`. 정수 기저에 따라 정해지고, `ideal-classes-are-finite` 가 M 을 쓴다. 복소해석 3 의 정칙함수열의 후르비츠 정리(`hurwitz-theorem`)와 다르다 |
 | 잔류체, 잔류 차수, 분기 지수 | $k_P$, $f_P$, $e_P$ | `primes-above-a-rational-prime`. k_P 는 `decomposition-group-maps-onto-residue-galois-group` 에서 쓴다. 표준기저 e_k 와 섞지 않게 **소 아이디얼을 늘 아래첨자로** 단다. 갈루아 수체에서만 공통값 e, f 를 쓴다 |
 | 소 아이디얼 (p, γ − r) | $P_{p,r}$ | `factorization-of-primes-examples`. 삼차체의 예에서만 |
 | 분해군, 관성군 | $\mathsf{D}_P$, $\mathsf{I}_P$ | `decomposition-group`. 상미분방정식 입문의 미분 사상 𝖣(아래첨자 없음)와 다르다. "관성군"은 이차 수체의 "관성이다", 선형대수 3 의 관성 법칙과 다른 말이다 |
