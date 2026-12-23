@@ -11,17 +11,21 @@ proof: full
 requires: [finite-projective-plane, congruence-modulo-n, prime-number, primes-of-form-4x-minus-1, rational-numbers-field, sum-of-two-squares-for-primes, sum-of-two-squares-theorem, linear-maps-over-a-field, dimension-over-a-field, matrix-over-a-ring, invertible-matrix-over-a-field, equivalent-quadratic-forms, diagonalization-of-quadratic-forms, hyperbolic-plane, witt-cancellation-theorem, four-square-theorem, sums-of-rational-squares]
 sources:
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "4.1절, Theorem 31과 그 증명, p.18. 준비는 Proposition 28–Theorem 30, p.16–18"
+    loc: "4.1절, Theorem 31과 그 증명, p.18. 준비는 Proposition 28–Theorem 30, p.16–18. 4절 첫 문단, p.15"
     checked: original
-    note: "(1)의 진술은 출처의 것이다. 출처는 nI + J 를 대각형 [(n + 1)², n, …, n] 으로 바꾸고 소수마다 하세–민코프스키 불변량을 계산해 단위행렬의 것과 견준다. 이 항목은 이 불변량을 쓰지 않고 네 제곱수 정리와 소거 정리로 증명한다."
+    note: "(1)의 진술은 출처의 것이다. 출처는 nI + J 를 대각형 [(n + 1)², n, …, n] 으로 바꾸고 소수마다 하세–민코프스키 불변량을 계산해 단위행렬의 것과 견준다. 이 항목은 이 불변량을 쓰지 않고 네 제곱수 정리와 소거 정리로 증명한다. 출처의 증명도 끝에서 nx² = y² + z² 의 해가 있다는 것을 n 이 두 제곱수의 합이라는 것과 잇는다. p.15 는 이런 조건이 필요조건일 뿐 충분조건이 아니라고 적고, '(1)의 역으로 읽기'가 같은 점을 다룬다."
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "1절, p.2와 p.4. 막히는 위수는 4.1절 끝, p.18"
+    loc: "1절, p.2(Theorem 2 포함)와 p.4. 막히는 위수는 4.1절 끝, p.18. 4.2절, p.18–19"
     checked: original
-    note: "p.4 는 많은 저자가 비트의 소거 보조정리와 라그랑주의 네 제곱수 정리를 쓰는 홀(Hall)의 길을 따른다고 적는다. 이 항목의 증명도 이 두 정리를 쓴다. (2)의 조건과 6, 14, 21, 22, 30 은 p.18 의 정리 뒤 문단에 있다. (3)은 p.2 가 브루크와 라이저의 동기로 적은 것, 곧 사영평면이 있을 수 없는 경우가 끝없이 많다는 것에 해당한다."
+    note: "p.4 는 많은 저자가 비트의 소거 보조정리와 라그랑주의 네 제곱수 정리를 쓰는 홀(Hall)의 길을 따른다고 적는다. 이 항목의 증명도 이 두 정리를 쓴다. (2)의 조건과 6, 14, 21, 22, 30 은 p.18 의 정리 뒤 문단에 있다. (3)은 p.2 가 브루크와 라이저의 동기로 적은 것, 곧 사영평면이 있을 수 없는 경우가 끝없이 많다는 것에 해당한다. 촐라와의 공동 연구로 대칭 설계까지 넓혔다는 것은 p.2 와 4.2절 첫 문장에 있고, p.4 의 문장과 함께 역사와 맥락의 근거이다. Theorem 2 에서 k − λ = n, λ = 1 로 두면 n 을 4 로 나눈 나머지가 1 이나 2 일 때 x² + z² = ny² 의 자명하지 않은 정수해가 있다는 조건이 되고, 이것이 (1)에 해당한다."
   - ref: bright-et-al-lam-problem
-    loc: "2.2절, p.2. 참고 문헌의 Bruck and Ryser"
+    loc: "2.2절, p.2. 참고 문헌의 Bruck and Ryser, p.8"
     checked: original
     note: "위수 6 을 비롯한 몇 위수가 브루크와 라이저의 1949년 논문으로 배제되었다고 적는다. 역사와 맥락의 근거이다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.1절의 Remark 1.1, p.8–9. 1.4절 Directions for further research 의 Problem 1.6, p.24"
+    checked: original
+    note: "n 을 4 로 나눈 나머지가 1 이나 2 이고 두 제곱수의 합이 아니면 위수 n 인 유한 사영평면이 없다는 꼴로, 증명 없이 적는다. (1)의 대우이다. 이 정리로 막히지 않으면서 소수의 거듭제곱도 아닌 가장 작은 수가 10 이고 다음으로 살필 수가 12 라고도 적는데, '(1)의 역으로 읽기'와 위수 12 에 관한 확인 질문이 다루는 수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

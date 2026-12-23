@@ -11,17 +11,21 @@ proof: full
 requires: [set, subset, set-operations, cartesian-product, finite-set, number-of-elements-is-unique, disjoint-union-count, subset-of-finite-set, image-of-finite-set, injective-surjective-bijective, double-counting, counting-by-fibres, integers-modulo-n, prime-number, well-ordering-principle, rational-numbers-field, matrix-over-a-ring, matrix-product-over-a-ring, invertible-matrix-over-a-field, quadratic-form-over-a-field, equivalent-quadratic-forms]
 sources:
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "4.1절, p.16. 결합 구조와 행렬은 1절, p.1"
+    loc: "4.1절, p.16. 결합 구조와 행렬은 1절, p.1–2"
     checked: original
-    note: "출처는 직선마다 점이 n + 1개 있고 두 직선이 한 점에서 만난다는 말로 위수 n 인 사영평면을 정하고, 크기가 n² + n + 1 이고 MᵀM = nI + J 인 0, 1 행렬과 같은 것이라고 적는다. 증명은 적지 않는다. 이 항목은 점의 개수와, 두 점을 지나는 직선이 하나라는 조건으로 정의하고 두 직선이 한 점에서 만난다는 것을 (4)로 증명한다. 출처의 M 은 행이 직선이고 열이 점이므로 이 항목의 N 의 전치이다."
+    note: "출처는 직선마다 점이 n + 1개 있고 두 직선이 한 점에서 만난다는 말로 위수 n 인 사영평면을 정하고, 크기가 n² + n + 1 이고 MᵀM = nI + J 인 0, 1 행렬과 같은 것이라고 적는다. 증명은 적지 않는다. 이 항목은 점의 개수와, 두 점을 지나는 직선이 하나라는 조건으로 정의하고 두 직선이 한 점에서 만난다는 것을 (4)로 증명한다. 출처의 M 은 행이 직선이고 열이 점이므로 이 항목의 N 의 전치이다. p.1 은 직선마다 점이 k개이고 두 점을 함께 지나는 직선이 λ개인 구조를 2-design 이라 하고 MᵀM = (k − λ)I + λJ 라고 적는다. k = n + 1, λ = 1 로 두면 (나), (다)와 (7)의 (i)의 식이다. p.2 는 이런 등식을 두 이차형식이 기저를 바꾸어 서로 옮겨진다는 말로 읽는다. (7)의 (ii)에 해당한다."
   - ref: mathlib4-projective-planes
-    loc: "ProjectivePlane, Configuration.lean:331–337. 쌍대는 343–347, 위수는 349–352, 직선과 점의 개수는 401–411과 438–467, 위수가 1보다 크다는 것은 415–424"
+    loc: "ProjectivePlane, Configuration.lean:331–337. 쌍대는 343–347, 위수는 349–352와 401–411, 점과 직선의 개수는 438–467, 위수가 1보다 크다는 것은 415–424. 두 직선의 교점은 HasLines.hasPoints, 284–317"
     checked: original
-    note: "출처는 점의 개수를 정하지 않고, 두 점을 지나는 직선과 두 직선의 교점이 있고 퇴화하지 않았다는 공리로 사영평면을 정한 뒤 위수를 정의하고 점과 직선이 n² + n + 1개라는 것을 증명한다. 이 항목의 정의와 출발점이 다르다."
+    note: "출처는 점의 개수를 정하지 않고, 두 점을 지나는 직선과 두 직선의 교점이 있고 퇴화하지 않았다는 공리로 사영평면을 정한 뒤 위수를 정의하고 점과 직선이 n² + n + 1개라는 것을 증명한다. 이 항목의 정의와 출발점이 다르다. 점의 개수를 셀 때 한 점이 아닌 점을 그 점을 지나는 직선마다 나누는 것은 (2)의 증명의 셈과 같다. HasLines.hasPoints 는 점과 직선의 개수가 같고 두 점을 지나는 직선이 있으면 두 직선의 교점이 있다는 것을, 한 직선의 점마다 직선 밖의 점과 잇는 직선을 대응시키는 단사 함수가 전사라는 것으로 보인다. (4)의 증명과 같은 길이다."
   - ref: bright-et-al-lam-problem
     loc: "2.2절, p.2"
     checked: original
-    note: "공리에서 시작해 직선마다 점이 n + 1개이면 위수가 n 이고 점과 직선이 n² + n + 1개씩이라고 적고, 결합행렬 A 에 대해 AAᵀ 와 AᵀA 의 대각성분이 아닌 성분이 모두 1 이라고 적는다. (3), (4)와 (7)의 (i)에 해당한다. 증명은 적지 않는다."
+    note: "공리에서 시작해 직선마다 점이 n + 1개이면 위수가 n 이고 점과 직선이 n² + n + 1개씩이라고 적고, 결합행렬 A 에 대해 AAᵀ 와 AᵀA 의 대각성분이 아닌 성분이 모두 1 이라고 적는다. (3), (4)와 (7)의 (i)에 해당한다. 증명은 적지 않는다. 출처의 A 는 행이 직선이고 열이 점이다. 모든 점이나 하나를 뺀 모든 점이 한 직선에 있는 경우를 공리로 제외하는데, 뒤의 경우가 '크기가 다른 직선이 있는 결합 구조'이다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.1절 Introduction to finite projective planes and combinatorial designs, Definition 1.1, 1.2, p.5; 결합행렬, p.6; Example 1.1, 1.2, p.7; Example 1.4, p.8. 1.3.2절의 Example 1.8, p.12. 1.7절 Exercises 의 (8)의 풀이, p.26"
+    checked: original
+    note: "Definition 1.1 은 두 점을 지나는 직선, 두 직선의 교점, 어느 세 점도 한 직선에 있지 않은 네 점, 그리고 개수 n + 1 과 n² + n + 1 을 모두 조건으로 적고, 앞의 세 조건에서 직선 위의 점의 개수가 일정하다는 것과 개수의 조건이 쉽게 따라 나온다고 덧붙인다. 이 항목은 (가), (나), (다)만 조건으로 두고 나머지를 (2), (3), (4), (6)으로 증명한다. '점이 일곱 개인 평면'의 직선 일곱 개는 Example 1.1 의 것에서 점의 번호를 1씩 줄인 것이고, 그 행렬은 Example 1.8 에 적힌 결합행렬의 전치이다. '(가)를 뺀 조건'의 평면은 Example 1.2 의 위수 3인 아핀 평면이고, Example 1.4 가 그 일반적인 꼴이다. (8)의 풀이는 2-design 의 결합행렬에서 (r − λ)I + λJ 를 얻고 행렬식이 0 이 아님을 보인다. (7)의 (i), (iii)과 같은 내용이고, 이 항목은 가역이라는 것을 행렬식 대신 (ii)에서 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

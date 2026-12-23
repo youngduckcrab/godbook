@@ -11,7 +11,7 @@ proof: full
 requires: [finite-set, number-of-elements-is-unique, disjoint-union-count, subset-of-finite-set, image-of-finite-set, integers-modulo-n, double-counting, counting-by-fibres, prime-number, prime-power-divisors, congruence-modulo-n, field, vector-space-over-a-field, span-and-independence-over-a-field, dimension-over-a-field, basis-extension-over-a-field, subspace-sum-over-a-field, number-of-elements-of-finite-vector-space, existence-and-uniqueness-of-finite-fields, sum-of-two-squares-for-primes, finite-projective-plane, bruck-ryser-theorem]
 sources:
   - ref: mathlib4-projective-planes
-    loc: "ofField 의 ProjectivePlane 인스턴스, Configuration.lean:474–527"
+    loc: "이름공간 ofField, Configuration.lean:471–529 (결합 479–480, ProjectivePlane 인스턴스 516–527)"
     checked: original
     note: "출처는 체 K 의 3차원 공간의 1차원 부분공간을 점으로, 같은 집합을 직선으로도 쓰고 두 벡터의 성분끼리의 곱의 합이 0 이라는 것으로 결합을 정하며, 외적으로 교점과 직선을 만든다. (3)은 직선을 2차원 부분공간으로 두고 원소의 개수를 세어 증명한다."
   - ref: bright-et-al-lam-problem
@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "소수의 거듭제곱인 위수마다 사영평면이 있다는 (3)의 결론을 증명 없이 적는다. 소수의 거듭제곱이 아닌 위수와 위수 10 에 관한 문장은 '소수의 거듭제곱이 아닌 위수에 관하여 출처가 적는 것'의 근거이다."
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "4.1절, Theorem 31 뒤의 문단, p.18"
+    loc: "4.1절 The Bruck-Ryser Theorem, Theorem 31 뒤의 문단, p.18"
     checked: original
     note: "브루크–라이저 정리가 막는 위수의 목록이 6, 14, 21, 22, 30 으로 시작한다. (4)의 (ii)에 해당한다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.1절의 Example 1.1, p.7; Example 1.3, p.8; Remark 1.1, p.8–9. 1.4절의 Problem 1.6, p.24"
+    checked: original
+    note: "Example 1.3 은 유한체 위의 벡터공간의 1차원 부분공간을 점으로, 2차원 부분공간을 블록으로 하고, 점의 개수와 블록의 크기 q + 1 을 적은 뒤 서로 다른 두 1차원 부분공간이 2차원 부분공간 하나를 만든다는 것으로 두 점의 조건을 얻는다. 3차원일 때가 (3)이고 증명의 길도 같다. Example 1.1 의 블록 일곱 개는 점의 번호를 1씩 줄이면 (2)의 (i)의 D 를 한 칸씩 옮긴 것이다. Remark 1.1 은 소수의 거듭제곱인 위수마다 평면이 있다는 것, 다른 위수에는 없으리라는 추측이 풀리지 않았다는 것, 위수 10 의 컴퓨터 탐색, 12 는 어느 쪽으로도 증명되지 않았다는 것을 적는다. (4)의 (iii)에 놓인 수에 관한 말이고, Problem 1.6 이 같은 것을 물음으로 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
