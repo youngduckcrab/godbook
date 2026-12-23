@@ -1,0 +1,9 @@
+type: web
+authors: [Fox Thomson, Julia Himmel, Violeta Hernández Palacios]
+title: "combinatorial-games — Impartial/Grundy.lean, Specific/Nim.lean"
+edition: "GitHub 저장소 vihdzp/combinatorial-games 의 Lean 원본 (커밋 442959f66ff4765c43ed6ba2ddc66acf2e2e4042, 2026-12-23 에 받음)"
+year: 2026
+url: https://github.com/vihdzp/combinatorial-games
+access: open
+license: Apache 2.0
+note: "쪽 번호가 없으므로 위치는 'CombinatorialGames/Game/<파일>.lean:<줄>' 로 적는다. 저자는 두 파일 머리의 표시를 따랐다. sha256: Impartial/Grundy.lean 8d1099c0d9e9951471d7e91d1690277370ef0aaeb56f3af21cb12dde40ae0669, Specific/Nim.lean 3bff6f81c13747c30a6c8c9c2f72b0f011fb25a481e7e2747c36eedb4092fedc."

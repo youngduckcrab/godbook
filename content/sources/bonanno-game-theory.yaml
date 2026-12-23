@@ -1,0 +1,9 @@
+type: book
+authors: [Giacomo Bonanno]
+title: "Game Theory: An open access textbook with 165 solved exercises"
+edition: "arXiv:1512.06808"
+year: 2015
+url: https://arxiv.org/abs/1512.06808
+access: open
+license: "CC BY-NC-ND 4.0 (책 속표지의 표시. arXiv 쪽은 CC BY 4.0 으로 표시한다)"
+note: "인쇄 쪽 = PDF 쪽 - 7 (본문). 속표지에 라이선스가 허락하는 것 말고는 저자의 허락 없이 복제·전송하지 못한다는 문장이 함께 있다. 진술과 용어의 근거로만 쓰고 문장·연습문제를 옮기지 않는다. 받은 PDF 의 sha256 43b5d8859336d9775c5eee6bf5288622d82cce2e756d97c3e3b1224c7c2e5042."
