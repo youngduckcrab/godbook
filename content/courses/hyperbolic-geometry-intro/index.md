@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, metric-spaces-and-completeness, abstract-algebra, group-actions-and-sylow, group-theory-2, free-groups-and-covering-spaces, complex-numbers, complex-analysis, complex-analysis-3, complex-linear-algebra, matrix-groups-and-lie-algebras, p-adic-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-geometry-of-curves, differential-geometry-of-surfaces, convexity-and-linear-programming, modular-forms-intro]
 status: in-progress
 planned_units:
-  - 쌍곡 등거리사상
   - 각과 삼각형
   - 반평면과 볼록 다각형
   - 직선과 원과 호로사이클
