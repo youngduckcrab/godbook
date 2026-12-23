@@ -1,0 +1,10 @@
+type: "paper"
+authors: ["Sever Angel Popescu"]
+title: "A simple and self-contained proof for the Lindemann-Weierstrass theorem"
+edition: "arXiv:2306.14352v2"
+year: 2023
+url: "https://arxiv.org/abs/2306.14352"
+arxiv: "2306.14352"
+access: "open"
+license: "CC BY 4.0"
+note: "arXiv 에 공개된 글이다(PDF 17쪽, 인쇄 쪽 = PDF 쪽). 라이선스는 arXiv 초록 쪽의 표시를 따랐다. 이 사이트가 쓰는 것은 1절의 대수적 정수와 켤레의 준비(4–9쪽), 2절의 π 의 초월성(9–11쪽), 3절의 린데만–바이어슈트라스 정리(11–16쪽)와 그 따름정리이다. 2026-12-23 에 받음, PDF 의 sha256 0c158636ef68a2ac4586f0fff09b7429780f815d513799f1e794e9c554bae0f1."

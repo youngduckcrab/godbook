@@ -1,0 +1,10 @@
+type: "paper"
+authors: ["Martin Klazar"]
+title: "The transcendence of e via formal power series"
+edition: "arXiv:2601.01019v8"
+year: 2026
+url: "https://arxiv.org/abs/2601.01019"
+arxiv: "2601.01019"
+access: "open"
+license: "CC BY 4.0"
+note: "arXiv 에 공개된 글이다(PDF 15쪽, 인쇄 쪽 = PDF 쪽). 라이선스는 arXiv 초록 쪽의 표시를 따랐다. 1절에 힐베르트의 증명(1–2쪽), 2절에 형식적 멱급수로 하는 증명(4–7쪽)과 린데만–바이어슈트라스 정리의 진술(4쪽)이 있다. 2026-12-23 에 받음, PDF 의 sha256 92db7112c1ee282fb996333ca09f66998b8b1063067f090971daff928c1edb09."

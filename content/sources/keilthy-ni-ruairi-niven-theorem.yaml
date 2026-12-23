@@ -1,0 +1,10 @@
+type: "paper"
+authors: ["Adam Keilthy", "Ailbhe Ní Ruairí"]
+title: "A Generalisation of Niven's Theorem for Trigonometric Functions"
+edition: "arXiv:2508.06415v1"
+year: 2025
+url: "https://arxiv.org/abs/2508.06415"
+arxiv: "2508.06415"
+access: "open"
+license: "arXiv.org perpetual, non-exclusive license 1.0 (Creative Commons 아님)"
+note: "arXiv 에 공개된 글이다(PDF 15쪽, 인쇄 쪽 = PDF 쪽). 라이선스는 arXiv 초록 쪽의 표시를 따랐다. 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 유리수 배의 π 에서 코사인·사인·탄젠트가 유리수 값을 갖는 경우(4쪽)를 쓴다. 2026-12-23 에 받음, PDF 의 sha256 bc84e044d6bbf9418f44946abcb3e499a5b689af2bb10e2b8539c59ff425c1a3."

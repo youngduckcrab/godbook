@@ -1,0 +1,10 @@
+type: "paper"
+authors: ["Sophie Bernard", "Yves Bertot", "Laurence Rideau", "Pierre-Yves Strub"]
+title: "Formal Proofs of Transcendence for e and π as an Application of Multivariate and Symmetric Polynomials"
+edition: "arXiv:1512.02791v1"
+year: 2015
+url: "https://arxiv.org/abs/1512.02791"
+arxiv: "1512.02791"
+access: "open"
+license: "arXiv.org perpetual, non-exclusive license 1.0 (Creative Commons 아님)"
+note: "arXiv 에 공개된 글이다(PDF 13쪽, 인쇄 쪽 = PDF 쪽). 라이선스는 arXiv 초록 쪽의 표시를 따랐다. 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. e 와 π 의 초월성을 Coq 로 형식화한 일의 해설이다. 이 사이트가 쓰는 것은 종이 위의 증명을 적은 부분(2–4쪽): 다항식의 도함수의 합과 지수함수의 적분을 잇는 보조정리와, e 와 π 에 함께 쓰는 주 보조정리이다. 2026-12-23 에 받음, PDF 의 sha256 94e4fee8e8912dea2f4deb9d5cb5b08b006d551e2f596c97ac8e13606fe9196a."

@@ -1,0 +1,10 @@
+type: "paper"
+authors: ["Jonathan Sondow"]
+title: "A geometric proof that e is irrational and a new measure of its irrationality"
+edition: "arXiv:0704.1282v2"
+year: 2007
+url: "https://arxiv.org/abs/0704.1282"
+arxiv: "0704.1282"
+access: "open"
+license: "arXiv.org perpetual, non-exclusive license 1.0 (Creative Commons 아님)"
+note: "arXiv 에 공개된 글이다(PDF 7쪽, 인쇄 쪽 = PDF 쪽). 라이선스는 arXiv 초록 쪽의 표시를 따랐다. 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 닫힌구간의 줄어드는 열로 하는 e 의 무리성(1–2쪽), e 와 유리수의 거리의 어림(2–5쪽), 칸토어 급수의 무리성에 관한 정리(5쪽)를 쓴다. 2026-12-23 에 받음, PDF 의 sha256 75c466c9499d1f09fcaa84ed7534fd925715b948fe79c5d54c699c25ef3e8f95."

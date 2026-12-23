@@ -1,0 +1,10 @@
+type: "paper"
+authors: ["Henry Cohn"]
+title: "A short proof of the simple continued fraction expansion of e"
+edition: "arXiv:math/0601660v3"
+year: 2006
+url: "https://arxiv.org/abs/math/0601660"
+arxiv: "math/0601660"
+access: "open"
+license: "arXiv 의 표시: Assumed arXiv.org perpetual, non-exclusive license to distribute this article for submissions made before January 2004 (Creative Commons 아님)"
+note: "arXiv 에 공개된 글이다(PDF 6쪽, 인쇄 쪽 = PDF 쪽). 라이선스는 arXiv 초록 쪽의 표시를 따랐다. 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 인쇄된 쪽 번호는 학술지의 것이라 PDF 쪽과 다르므로 이 사이트의 loc 는 PDF 쪽으로 적는다. e 의 연분수의 수렴분수를 세 가지 적분으로 나타내는 증명(PDF 2–3쪽)을 쓴다. 2026-12-23 에 받음, PDF 의 sha256 0e73acb119d8e686ced1c3e30ab6f61da1559cbe573fd56cb4738c8a41d732c9."
