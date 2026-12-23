@@ -6,7 +6,7 @@ level: undergrad
 order: 52
 track: 대수
 requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, abstract-algebra, analysis-intro, riemann-integral, group-actions-and-sylow, group-theory-2, linear-algebra, series-and-power-series, complex-numbers, complex-linear-algebra, polynomials-fields-and-galois, field-theory-2, combinatorics-and-graphs, modules-over-euclidean-domains, groebner-bases, representation-theory-of-finite-groups, representation-theory-2, ramsey-and-probabilistic-method]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
