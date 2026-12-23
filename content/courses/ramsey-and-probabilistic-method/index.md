@@ -7,8 +7,7 @@ order: 45
 track: 대수
 requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, abstract-algebra, group-actions-and-sylow, number-theory-2, polynomials-fields-and-galois, riemann-integral, series-and-power-series, improper-integrals, topology-intro, set-theory-size-order-choice, combinatorics-and-graphs, analytic-number-theory-intro, discrete-probability, lebesgue-integration, central-limit-theorem, representation-theory-of-finite-groups, convexity-and-linear-programming]
 status: in-progress
-planned_units:
-  - 꼬리 어림과 국소 보조정리
+planned_units: []
 ---
 
 여섯 사람이 모이면 서로 아는 세 사람이나 서로 모르는 세 사람이 반드시 있습니다(두 사람이 아는 사이라는 것은 서로에게 같다고 봅니다). 이 말은 여섯 사람이 어떻게 아는 사이이든 참입니다. 이 강의의 앞부분은 이런 정리를 다룹니다. 충분히 큰 대상을 유한 개의 색으로 어떻게 칠해도 한 색으로 된 정해진 무늬가 나타난다는 정리들이고, 무늬는 서로 인접한 꼭짓점의 집합, $x + y = z$인 세 수, 등차수열처럼 정리마다 다릅니다.
