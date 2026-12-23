@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, complex-linear-algebra, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, ring-theory-2, modules-over-euclidean-domains, representation-theory-2, quadratic-number-fields, elliptic-curves-intro, dirichlet-theorem, p-adic-numbers]
 status: in-progress
 planned_units:
-  - ℚ_p 위의 이차형식
   - 하세–민코프스키 정리
   - ℚ 위의 동치
   - 제곱수의 합
