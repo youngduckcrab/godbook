@@ -5,10 +5,9 @@ summary: 함수를 다항식으로 어림하고, 적분을 유한 합으로, 방
 level: undergrad
 order: 57
 track: 해석
-requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, riemann-integral, series-and-power-series, improper-integrals, complex-numbers, polynomials-fields-and-galois, complex-linear-algebra, coding-theory, differential-geometry-of-surfaces, number-theory-intro, multivariable-analysis, modules-over-euclidean-domains, hilbert-spaces-intro, topology-intro, markov-chains, number-theory-3, fourier-series, multivariable-analysis-2, differential-geometry-of-curves, ordinary-differential-equations, metric-spaces-and-completeness, combinatorics-and-graphs]
+requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, riemann-integral, series-and-power-series, improper-integrals, complex-numbers, polynomials-fields-and-galois, complex-linear-algebra, coding-theory, differential-geometry-of-surfaces, number-theory-intro, multivariable-analysis, modules-over-euclidean-domains, hilbert-spaces-intro, topology-intro, markov-chains, number-theory-3, fourier-series, multivariable-analysis-2, differential-geometry-of-curves, ordinary-differential-equations, metric-spaces-and-completeness, combinatorics-and-graphs, convexity-and-linear-programming, fourier-transform-and-zeta, prime-number-theorem, vector-calculus]
 status: in-progress
 planned_units:
-  - 수치적분
   - 반복법
   - 미분방정식의 수치해법
 ---
