@@ -1,0 +1,10 @@
+type: paper
+authors: [Will Traves]
+title: "Generalizing the Converse to Pascal's Theorem via Hyperplane Arrangements and the Cayley–Bacharach Theorem"
+edition: arXiv:1108.3368v1
+year: 2011
+url: https://arxiv.org/abs/1108.3368
+arxiv: "1108.3368"
+access: open
+license: "퍼블릭 도메인 (arXiv 의 쪽이 creativecommons.org/licenses/publicdomain 을 가리킨다)"
+note: "파스칼 정리의 역을 일반화하는 26쪽짜리 논문이다. 인쇄 쪽 = PDF 쪽. 1–3절이 파포스 정리, 파스칼 정리, 브라이켄리지–매클로린 정리, 사영평면, 베주 정리, 삼차곡선의 여덟 점과 아홉째 점을 진술한다. 베주 정리는 증명하지 않는다."

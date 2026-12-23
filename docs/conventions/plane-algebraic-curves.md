@@ -1,0 +1,75 @@
+# 대수곡선 입문: 종결식과 베주 정리 (`plane-algebraic-curves`)
+
+이 강의의 항목을 쓰거나 인용할 때 읽는다. 모든 강의에 통하는 약속은 `docs/conventions.md`, 이 사이트에 없는 도구는 `missing-tools.md`.
+
+## 강의 전체에서 지킨 것
+
+대수곡선 입문 강의 전체에서 지킨 것: **받아들이는 사실을 새로 두지 않았고 선택(가산·의존 선택 포함)과 대수적 폐포를 쓰지 않았다.** 바탕체는 늘 **k** 이고(그래서 k 를 정수나 첨자로 쓰지 않는다) F, G, H 는 다항식이다. **곡선은 0 이 아닌 동차다항식이지 점의 집합이 아니다**(0 이 아닌 상수배는 같은 곡선). 부등식(교점의 중복도의 합 ≤ mn)과 삼차곡선의 군은 유한체를 포함한 아무 체에서, **등식인 베주 정리는 ℂ 에서만** 진술한다. 막스 뇌터의 정리와 케일리–바카라크 정리는 "교점의 중복도의 합이 mn 이면"을 가정으로 두어 아무 체에서 쓴다. 좌표를 "일반 위치로" 잡는 논법을 쓰지 않는다. 체를 넓힐 때 동일시하지 않고 ι 로 옮긴다(ι(P), F^ι, ι(M)). "특이점이 없다", "점이 없다"는 그 체 안의 점에 관한 말이다. 교점의 중복도는 국소환 없이 잘라 낸 다항식의 유한차원 공간으로 정의한다.
+
+대수곡선 입문이 쓰지 않는 말과 기호: "매끄러운 곡선", "원뿔곡선"(이차곡선), "극점"("극선이 ℓ 인 점"), "형식"(동차다항식), "기약 성분"(기약인수), "일반 위치", "유리사상"·"유리곡선", ∞, \operatorname{Res}(유수와 겹친다), 아이디얼의 ⟨ ⟩ 와 ( )(fA + gA, FS + GS 로 쓴다).
+
+대수곡선 입문이 다루지 않은 것: 추상 대수다양체와 유리사상, 곡선의 종수, 리만 곡면, 특이점의 해소, 자리스키 위상, 국소환과 국소화, 모닉이 아닌 다항식의 판별식, 일반 차원의 사영공간, 표수 2 의 이차곡선의 대칭행렬 분류·극선·브리앙숑의 정리, 표수 2·3 의 바이어슈트라스 꼴. Fulton, Gathmann, McKay 의 책은 받지 못해 대조하지 않았으므로 "출처에 없다"고 쓰지 않는다. 실수 전용이라 아무 체에서 인용할 수 없는 항목: `block-triangular-determinant`, `cross-product`, `determinant-of-transpose`.
+
+## 표기
+
+| 뜻 | 표기 | 비고 |
+|---|---|---|
+| 계수 행, 실베스터 행렬 | $\mathsf{c}_N(h)$, $\operatorname{Sylv}_{m,n}(f, g)$ | `sylvester-matrix-and-resultant`. 계수는 높은 차수부터. 위의 n행이 X^{n−1}f, …, f, 아래 m행이 X^{m−1}g, …, g. **m, n 은 형식적 차수**(함께 주는 수. 실제 차수보다 커도 된다) |
+| 종결식 | $\mathfrak{R}_{m,n}(f, g)$ | 같은 항목. **아래첨자를 생략하지 않는다.** m = n = 0 은 뺀다. 유수 Res 와 다르다. 아래의 인용 문단에서는 𝕽 로 옮겨 적었다. 소거에 쓴 종결식은 ϱ(`elimination-by-resultants`, `resultant-and-intersection-multiplicity`. 행렬군 강의의 ϱ 와 다르다) |
+| 모닉 다항식으로 나눈 나머지 | $\operatorname{Rem}_f(g)$ | `resultant-as-determinant-of-multiplication`. f 는 모닉. 계산 가능성 강의의 rem 과 다르다 |
+| 다항식의 판별식 | $\mathfrak{D}(f)$ | `discriminant-of-a-polynomial`. **모닉이고 차수가 1 이상인 f 에만.** 그뢰브너 기저 강의의 삼차식의 판별식(`discriminant-of-a-cubic`)과 같은 값이다((1)(iii)). 이차 수체의 Δ_d, 모듈러 판별식 𝚫 와 다르다 |
+| 사영평면, 사영직선, 점 | $\mathbb{P}^2(k)$, $\mathbb{P}^1(k)$, $[a : b : c]$, $[v]$ | `projective-plane-over-a-field`. k³ − {0} 의 동치류의 집합. 확률 ℙ, 소체 ℙ_F, 부분군의 지표 [G : H] 와 다르다 |
+| 직선, 직선의 식 | $\ell_u$, $L_u$, "직선 PQ" | `lines-in-the-projective-plane`. L_u 는 계수가 u 인 일차 동차다항식 |
+| 사영변환 | $MP$, $M\ell$, $F \circ M$ | `projective-transformation`, `homogenization` (7). M 은 가역행렬. (F∘M)(v) = F(Mv), (F∘M)∘N = F∘(MN), Mℓ_u = ℓ_{(M^{−1})ᵀu}. **M 은 𝐙(F∘M) 을 𝐙(F) 로 보낸다**(`plane-algebraic-curve` (6)) |
+| 직선과 점을 바꾸는 전단사 | $\delta$ | `lines-in-the-projective-plane` (6). 쌍대 |
+| 동차다항식의 공간 | $S = k[X, Y, Z]$, $S_d$ | `quotient-by-two-coprime-forms`. d차 동차다항식 전체에 0 을 넣은 것이고 d < 0 이면 {0}. **대칭군 S_n 과 겹친다** — S_d 라고 쓰면 그 자리에서 뜻을 밝힌다. V_d = (FS + GS) ∩ S_d |
+| 동차화 | $f^{\mathrm{h}}$, $F(X, Y, 1)$ | `homogenization` |
+| 일차식 λ_p | $\lambda_p = v_0U - u_0V$ | `binary-forms`. p = [u₀ : v₀] 에서 0 이 되는 식 |
+| 곡선의 점 | $\mathbf{Z}_{\mathbb{P}}(F)$ | `plane-algebraic-curve`. 그뢰브너 기저 강의의 𝐙(S) 는 kⁿ 의 부분집합이다 |
+| 직선으로 제한한 식 | $F_{p,q}(s, t)$ | `line-and-plane-curve`. F(sp + tq) |
+| 형식적 편도함수 | $\partial_X F$, $\partial_j f$ | `formal-partial-derivatives`. 다변수 해석학의 ∂_j 와 같은 기호이고, 다항식에 쓰면 이것이다. 실수 다항함수에서 일치한다((7)(iii)) |
+| 점에서 곡선의 중복도 | $\mathsf{m}_P(F)$ | `multiplicity-of-a-point-on-a-curve` |
+| 이차곡선 | $C_0 = XZ - Y^2$, $C_A$, $\varphi_M$, $\theta_M$ | `parametrization-of-a-conic`(C₀, φ_M, θ_M), `classification-of-conics`(대칭행렬 A 의 이차곡선 C_A) |
+| 극선 | $\delta_C(P)$ | `polar-line`. 쌍대의 δ 와 첨자로 구별한다 |
+| 잘라 낸 다항식 | $\mathfrak{m}^N$, $\mathsf{U}_N$, $\lambda_{M,N}$ | `truncated-polynomials-at-points`. 𝔪^N 은 항의 전체 차수가 모두 N 이상인 k[X, Y] 의 원소 전체, 𝖴_N = k[X, Y]/𝔪^N. p진수 입문의 극대 아이디얼 𝔪 와 다르다 |
+| 교점의 중복도 | $\mathsf{i}_P(F, G)$, $\mathsf{h}_N$, $I_M(F, G)$ | `intersection-multiplicity`. 공통인수가 P 를 지나지 않을 때만 정해진다. 𝗁_N(I) = dim k[X, Y]/(I + 𝔪^N) 이고 𝗂_P 는 𝗁_N(I_M(F, G)) 가 멈춘 값 |
+| 단순점을 지나는 기약인수 | $F_P$ (또는 $F_1$) | `order-along-a-curve-at-a-simple-point`. F 의 기약인수 가운데 P 를 지나는 하나뿐인 것 |
+| 헤세 행렬식 | $\mathscr{H}_F$ | `hessian-curve`. 형식적 이계 편도함수의 행렬식이라 다항식이다. 실수에서 다변수 해석학 2 의 헤세 행렬의 행렬식과 같다((1)(iv)) |
+| 바이어슈트라스 꼴의 삼차곡선 | $C_{a,b} = Y^2Z - X^3 - aXZ^2 - bZ^3$ | `weierstrass-form-of-a-cubic` |
+| 단순점의 군 | $\mathsf{Sm}(F)$, $\mathsf{t}(P, Q)$, $+_O$ | `group-law-on-a-plane-cubic`. 𝗍 는 셋째 교점, N = 𝗍(O, O). 항등원 O 는 변곡점이 아니어도 된다 |
+| 타원곡선과의 대응 | $\Psi : E_{a,b}(k) \to \mathsf{Sm}(C_{a,b})$ | `plane-cubic-and-elliptic-curve`. **𝐨 와 [0 : 1 : 0] 은 다른 대상**이고 Ψ 가 옮긴다. 상미분방정식의 Ψ(t, s) 와 다르다 |
+| 변곡점의 집합 | $\mathsf{Fl}(F)$ | `nine-inflection-points` |
+
+대수곡선 입문의 항목 안에서만 쓰는 이름: σ 는 항목마다 다르다(`bezout-inequality`·`max-noether-theorem` 에서는 모든 공통점의 교점의 중복도의 합, `bound-on-singular-points` 에서는 Σm_i(m_i − 1)). R_d = S_d/V_d, u 와 s(차수의 이름), 육각형의 변 ℓ_i 와 점 Q_j·V_i(번호는 법 6), `linear-systems-of-plane-curves` 의 W, `parametrization-of-singular-cubics` 의 ψ 와 접선의 개수 τ, `group-of-a-cuspidal-cubic` 의 좌표 Θ(모듈러 형식의 𝚯, 불완전성 강의의 Θ_Γ 와 다르다), `change-of-origin-on-a-cubic` 의 +′ 와 θ, `cayley-bacharach-theorem` 의 T(점), 표준 네 점 E₁, E₂, E₃, E₀(`four-points-in-general-position`).
+
+## 용어
+
+- 대수곡선 입문의 용어: **형식적 차수**·**종결식**·**실베스터 행렬**(`sylvester-matrix-and-resultant`), **판별식**(`discriminant-of-a-polynomial`), **사영평면**·**사영직선**·**대표**·**동차좌표**·**무한원점**(`projective-plane-over-a-field`), **직선의 식**·**무한원직선**(`lines-in-the-projective-plane`), **사영변환**(`projective-transformation`), **동차화**(`homogenization`), **대수곡선**·**차수**·**기약인 곡선**·**기약인수**·**겹친 인수**·**공통인수**(`plane-algebraic-curve`), **단순점**·**특이점**·**접선**(`multiplicity-of-a-point-on-a-curve`), **이차곡선**·"M 이 C 를 **매개화한다**"(`parametrization-of-a-conic`), 이차곡선의 **대칭행렬**(`classification-of-conics`), **극선**(`polar-line`), **교점의 중복도**(`intersection-multiplicity`), **점 P 에서 F 와 G 의 결합이다**(`local-membership-at-a-point`), **공통점**(`bezout-inequality`), **베주 정리**(`bezout-theorem`), **변곡점**(`inflection-point`), **헤세 행렬식**·**헤세 곡선**(`hessian-curve`), **셋째 교점**(`group-law-on-a-plane-cubic`).
+- **사영평면**은 체 위의 것이다. 위수 n 인 **유한 사영평면**(`finite-projective-plane`)과는 k 가 유한체일 때 `lines-in-the-projective-plane` (9)로 이어진다. 위상공간인 사영평면 𝕊²/∼(`circle-with-a-disk-attached`)·실사영공간 ℝPⁿ, 사영평면 모양 복합체 P 와는 다른 대상이고 잇는 진술은 없다.
+- **무한원점**의 두 뜻: 이 강의에서는 셋째 좌표가 0 인 점 모두, 타원곡선 입문에서는 대상 하나 𝐨. 𝐨 는 [0 : 1 : 0] 에 대응할 뿐 같은 것이 아니다.
+- **곡선**은 곡선의 미분기하(구간 위의 함수), 타원곡선 입문(순서쌍 (a, b))과 다른 말이다. 이차곡선과 삼차곡선에는 기약이라는 가정이 없다(군을 만들 때만 기약을 가정한다). "모든 점에서 같다"와 "같은 곡선"은 다르다.
+- **중복도**의 네 쓰임: 두 부정원 동차다항식의 영점의 중복도, "직선 ℓ 위에서 R 에서의 F 의 중복도", 점에서 곡선의 중복도 𝗆_P, 교점의 중복도 𝗂_P. 어느 것인지 늘 밝힌다.
+- **공통인수**: `resultant-and-common-factors` 에서는 상수도 공통인수라 "차수가 1 이상인"을 붙이고, `plane-algebraic-curve` 부터는 "공통인수를 갖는다"가 전체 차수가 1 이상인 공통인수를 갖는다는 뜻이다. "서로소"는 `quotient-by-two-coprime-forms` 의 제목에만 있고 공통인수가 없다는 뜻이다(FS + GS = S 라는 뜻이 아니다).
+- **특이점**은 복소해석 2 의 고립 특이점과, **마디점**·**곡선의 첨점**은 모듈러 형식의 첨점 형식과 다른 말이다. 특이점의 접선은 여럿이거나 k 안에 하나도 없을 수 있다. 겹친 인수가 있으면 그 인수의 점은 모두 특이점이다.
+- **타원·포물선·쌍곡선**은 `classification-of-conics` (9)의 뜻(ℝ 위에서 무한원점의 개수)으로만 쓴다. "비퇴화"는 이차형식에만 쓰고 이차곡선에는 "기약"이나 \operatorname{rank} A 로 말한다(말로 "계수"라고만 쓰면 다항식의 계수이다).
+- "점 P 에서 결합이다"는 FS + GS 에 든다는 것보다 약하다. 모든 공통점에서 결합이면 FS + GS 에 드는 것은 합이 mn 일 때뿐이다(`max-noether-theorem` (1), (4)).
+- **베주 정리**(곡선)는 정수·다항식의 **베주 항등식**과, **막스 뇌터의 정리**는 뇌터 환과, **케일리–바카라크 정리**는 케일리–해밀턴 정리·케일리 정리·케일리 공식과 이름만 같다.
+- **변곡점**은 단순점이고, 그 접선의 식이 F 를 나누지 않으며, 접선과의 교점의 중복도가 3 이상인 점이다. 직선이나 직선 인수의 점은 변곡점이 아니다.
+
+## 증명되어 번호로 인용하는 것
+
+대수곡선 입문 1단원(종결식)에서 증명되어 번호로 인용하는 것: `sylvester-matrix-and-resultant`의 (1)–(7) ((1) (i) 계수 행 (ii) 성분, (2) 𝕽_{m,0} = b₀^m, 𝕽_{0,n} = a₀^n, 𝕽_{1,1} = a₁b₀ − a₀b₁, (3) 바꾸면 (−1)^{mn}, (4) 상수배, (5) 계수 옮기기, (6) 형식적 차수가 실제보다 클 때 (i) a_m = 0 (ii) b_n = 0 (iii) 둘 다 0 이면 0, (7) 배수 더하기), `resultant-as-determinant-of-multiplication`의 (1)–(5) (f 모닉. (1) 곱하기의 행렬식, n 과 무관, (2) (i) 나머지 (ii) 행의 일차결합, (3) Rem 의 성질, (4) 옮기기, (5) det μ_g), `resultant-and-roots`의 (1)–(4) (정역. (1) 일차 인수 떼기, (2) a^n ∏ g(r_i), (3) 근의 차의 곱, (4) 곱셈 공식), `resultant-and-common-factors`의 (1)–(5) ((1) uf + vg = 𝕽, (2) **0 이 될 조건** (ㄱ)–(ㄷ), (3) 유일 인수분해 정역이면 D[X] 의 공통인수, (4) 분해되면 공통근, (5) pf + qg = 1), `discriminant-of-a-polynomial`의 (1)–(6) ((1) (i) 1차는 1 (ii) b² − 4c (iii) 삼차식의 판별식과 일치 (iv) X⁴ + pX² + qX + d, (2) 옮기기, (3) ∏(r_i − r_j)², (4) 중근 판정, (5) 𝔇(fg) = 𝔇(f)𝔇(g)𝕽², (6) 표수 p 의 X^p − c), `elimination-by-resultants`의 (1)–(5) ((1) 값 넣기, (2) uf + vg 꼴, 공통 영점의 앞 좌표, (3) (i)(ii) 거꾸로 잇기 (iii) 최고차계수가 모두 0 이면 잇지 못할 수 있다, (4) 0 이 될 조건, (5) 동차이면 mn 차), `resultant-examples`의 (1)–(4) ((1) 두 원, (2) 쌍곡선과 원, (3) 근의 합, (4) 매개곡선).
+
+대수곡선 입문 2단원(사영평면)에서 증명되어 번호로 인용하는 것: `projective-plane-over-a-field`의 (1)–(5) ((1) (i) 같은 점의 조건 (ii) v_iw_j = v_jw_i (iii) 일차독립, (2) 1차원 부분공간, (3) (i) k² 와의 대응 (ii) 무한원점 (iii) 사영직선, (4) q + 1, q² + q + 1, (5) 체 옮기기), `lines-in-the-projective-plane`의 (1)–(9) ((1) (i) 같은 직선 (ii) 2차원 부분공간 (iii) 체, (2) **두 점의 직선과 두 직선의 교점은 하나**, (3) 식, (4) (i) [sp + tq] (ii) 매개 바꾸기 (iii) 점이 셋 이상, (5) 한 직선 위 ⇔ det = 0, (6) 쌍대, (7) 한 점을 지나는 직선, (8) 좌표평면의 직선, (9) 유한 사영평면), `projective-transformation`의 (1)–(7) ((1) 전단사와 합성, (2) 같은 변환 ⇔ 상수배, (3) 직선, (4) (i) 세 점 (ii) 점과 그를 지나는 직선 (iii) 나머지, (5) [0 : 0 : 1] 을 고정하는 행렬, (6) 체, (7) 사영직선), `four-points-in-general-position`의 (1)–(5) ((1) 표준 네 점, (2) 하나뿐, (3) 대표 p₁ + p₂ + p₃, (4) **네 점을 네 점으로**, (5) 네 직선), `desargues-theorem`의 (1)–(3) ((1) 정리 (2) 대표 (3) 역), `pappus-theorem`의 (1)–(3) ((1) 정리 (2) 좌표 (3) 쌍대).
+
+대수곡선 입문 3단원(동차다항식과 대수곡선)에서 증명되어 번호로 인용하는 것: `homogenization`의 (1)–(7) ((1) 성질, (2) F = Z^jφ^h, (3) 곱, (4) **동차다항식의 인수는 동차**, (5) 공통인수, (6) 기약, (7) F∘M (i) 값 (ii) 준동형 (iii) 차수 (iv) 나누어떨어짐 (v) 체), `binary-forms`의 (1)–(7) ((1) 영점과 λ_p, (2) 중복도, (3) 곱·변환·체, (4) (i) 합 ≤ d (ii) = d 일 조건 (iii) ℂ, (5) 합이 d − 1 이상이면 d, (6) 영점이 식을 정한다, (7) 한 부정원으로), `plane-algebraic-curve`의 (1)–(7) ((1) 좌표평면, (2) 직선, (3) 기약 분해, (4) 겹친 인수, (5) 공통인수, (6) 사영변환, (7) 체), `line-and-plane-curve`의 (1)–(7) ((1) 제한, (2) L | F 의 판정, (3) 점이 d개보다 많으면 L | F, (4) (i) 1 이상 (ii) 합 ≤ d (iii) ℂ 이면 = d (iv) 계산, (5) d − 1 이면 d, (6) L | G − cF, (7) 곱·변환·체), `points-of-a-plane-curve`의 (1)–(7) ((1)–(3) ℂ: 점이 무한히 많다, 점의 포함과 나누어떨어짐, 기약인수, (4) ℝ 에서 거짓, (5) 유한체에서 모든 점을 지나는 곡선, (6) 무한체이면 곡선 밖의 점, (7) 유한체에서의 차수), `formal-partial-derivatives`의 (1)–(7) ((2) 곱, (3) 순서, (4) 연쇄법칙, (5) **오일러의 등식**, (6) 모두 0 일 때와 표수, (7) 옮기기와 일치), `multiplicity-of-a-point-on-a-curve`의 (1)–(8) ((1) M 과 무관, 계수 조건, (2) 범위·곱·합·좌표, (3) 변환·체, (4) 직선 위 중복도와의 관계, (5) 접선은 많아야 𝗆_P 개, (6) **편도함수 판정과 접선의 식**, (7) (i) 겹친 인수 (ii) 두 인수의 공통점은 특이점 (iii) 편도함수, (8) (i)(ii) 중복도가 d 인 점 (iii) 두 점의 합 ≤ d), `singular-point-examples`의 (1)–(6) ((1) 마디점 (2) 첨점 (3) 특이점이 셋인 사차곡선 (4) 페르마 곡선 (5) X² + Y² (6) 겹친 인수가 있어도 실수 특이점이 없는 곡선).
+
+대수곡선 입문 4단원(이차곡선)에서 증명되어 번호로 인용하는 것: `parametrization-of-a-conic`의 (1)–(5) ((1) C₀, (2) **매개화 ⇔ 기약이고 단순점이 있다**, (3) (i) 점이 |k| + 1 개 (ii) 세 점은 한 직선 위에 없다 (iii) 접선, (4) 기약이 아닌 경우의 갈래, (5) θ_M: C | G 의 판정과 만나는 횟수), `classification-of-conics`의 (1)–(9) (표수 ≠ 2. (1) 대칭행렬, 변환, 특이점, (2) 대각꼴, (3)–(5) rank A 가 3, 2, 1, (6) ℂ, (7) ℝ, (8) 유한체, (9) 타원·포물선·쌍곡선), `five-points-determine-a-conic`의 (1)–(5) ((1) 있다, (2) **하나뿐 ⇔ 네 점이 한 직선 위에 없다**, (3) 기약인 경우와 두 직선, (4) 하나뿐이 아닐 때, (5) |k| ≥ 4), `pascal-theorem`의 (1)–(3) ((1) 정리 (2) 점이 여섯이려면 |k| ≥ 5 (3) 역), `polar-line`의 (1)–(6) (표수 ≠ 2, rank A = 3. (1) 전단사, (2) 대칭, (3) 곡선과의 관계, (4) 곡선 위의 점은 접선, (5) 밖의 점의 두 접선, (6) 옮기기), `brianchon-theorem`의 (1)–(3) (표수 ≠ 2. (1) 정리 (2) 접선의 조건 uᵀA⁻¹u = 0 (3) 역).
+
+대수곡선 입문 5단원(교점의 중복도)에서 증명되어 번호로 인용하는 것: `quotient-by-two-coprime-forms`의 (1)–(5) ((1) f | bg 이면 f | b, (2) 2 dim S_d = (d + 1)(d + 2) (d ≥ −2), (3) V_d, (4) 동차인 관계, (5) (i) dim V_d (ii) **d ≥ m + n − 2 이면 dim S_d − dim V_d = mn** (iii) d = m + n − 3 이면 mn − 1), `truncated-polynomials-at-points`의 (1)–(4) ((1) 𝔪^N, (2) 𝖴_N 의 차원과 가역원, (3) 한 점, (4) 여러 점에서 한꺼번에 전사, d ≥ Nr − 1), `intersection-multiplicity`의 (1)–(7) ((1) (i) 한 번 멈추면 끝 (iii) 가역인 인수 (iv) 체, (2) (i) 공통인수가 지나면 멈추지 않는다 (ii) 아니면 mn 이하에서 멈춘다, (3) M 과 무관, (4) 계산, (5) **𝗂_P(F∘Q, G∘Q) = 𝗂_{QP}(F, G)**, (6) 체, (7) 여러 점), `local-membership-at-a-point`의 (1)–(6) ((1) M 과 무관, (2) 다항식 판정, (3) W(P) ≠ 0 인 W 로 WH ∈ FS + GS 와 동치, (4) 셈, (5) 조건의 개수, (6) 옮기기), `properties-of-intersection-multiplicity`의 (1)–(6) ((1) 만나지 않으면 0, (2) 대칭·상수배, (3) 배수 더하기, (4) **덧셈 공식**, (5) P 를 지나지 않는 인수, (6) 직선), `order-along-a-curve-at-a-simple-point`의 (1)–(6) (P 는 F 의 단순점. (2) 값이 j 일 조건, (3) F₁, (4) 부분공간의 차원, (5) 합, (6) 결합의 판정), `intersection-multiplicity-lower-bound`의 (1)–(4) ((1) 𝗂_P ≥ 𝗆_P(F)𝗆_P(G), (2) 등호, (3) 1 일 조건, (4) 공통 접선), `intersection-multiplicity-examples`의 (1)–(6) ((1) 모든 자연수 (2) 특이점을 지나는 직선 (3) 두 삼차곡선 4 + 5 (4) 원과 포물선 (5) 중심이 같은 두 원 (6) 잎 곡선 14).
+
+대수곡선 입문 6단원(베주 정리)에서 증명되어 번호로 인용하는 것: `bezout-inequality`의 (1)–(5) (아무 체. (1) 공통점은 많아야 mn 개, (2) **Σ𝗂 ≤ mn**, (3) 모자라는 만큼, (4) 공통인수 판정, (5) Σ𝗆_P(F)𝗆_P(G) > mn 이면 공통인수), `saturation-of-two-coprime-forms`의 (1)–(3) ((1) Xu, Yu, Zu, (2) 부분공간, (3) X^N, Y^N, Z^N), `bezout-theorem`의 (1)–(4) (ℂ. (1) **Σ𝗂 = mn**, (2) 1 ≤ r ≤ mn 과 등호, (3) 늘 만난다, (4) 좌표평면), `max-noether-theorem`의 (1)–(4) ((1)–(3)은 합이 mn 일 때. (1) H = AF + BG, (2) (가)–(라) 충분조건, (3) 낮은 차수, (4) 가정이 필요하다), `consequences-of-bezout-theorem`의 (1)–(4) ((1) ℂ 에서 특이점이 없으면 기약, (2) 합이 다 찰 때, (3) 서로 다른 mn 개의 점, (4) 체를 넓힐 때), `resultant-and-intersection-multiplicity`의 (1)–(3) (모닉인 자리에서. (1) ϱ 의 근, (2) 세로줄의 합 ≤ 근의 중복도, 등호 조건, (3) ℂ), `bezout-theorem-examples`의 (1)–(5) ((1) mn 개의 점 (2) 두 원 (3) 직선과 원 (4) 아무 체에서 합이 차는 두 쌍 (5) 원소가 둘인 체).
+
+대수곡선 입문 7단원(베주 정리의 응용)에서 증명되어 번호로 인용하는 것: `cayley-bacharach-theorem`의 (1)–(5) (합이 mn, 차수 e ≤ m + n − 3. (1) 일반형, (2) 단순점, (3) 서로 다른 mn 개의 점, (4) H = AF + cG, (5) **삼차곡선의 아홉 점**, 겹친 점을 허락한다), `pascal-and-pappus-by-nine-points`의 (1)–(4) ((1) 공통점 아홉 (2) 여섯 점과 세 점 (3) 파스칼 (4) 파포스), `linear-systems-of-plane-curves`의 (1)–(5) ((1) 부분공간, (2) 2 dim W ≥ (d + 1)(d + 2) − Σe_i(e_i + 1), (3) 등호 d ≥ Σe_i − 1, (5) 2r ≤ d(d + 3) 이면 r개의 점을 지나는 d차 곡선), `bound-on-singular-points`의 (1)–(6) (σ = Σm_i(m_i − 1). (1) 기약이고 0 이 아닌 편도함수가 있으면 σ ≤ d(d − 1), (2) 기약이고 단순점이 있으면 **σ ≤ (d − 1)(d − 2)**, (3) ℂ, (4) 겹친 인수가 없을 때, (5) 등호, (6) 겹친 인수), `parametrized-plane-curves`의 (1)–(6) ((1) 매개식 (2) 첨점 (3) 마디점 (4) 원 (5) 데카르트의 엽선 (6) 무한원점), `parametrization-of-singular-cubics`의 (1)–(6) ((1) 특이점은 하나, (2) 기약 조건, (3) 중복도 3, (4) 매개화 ψ, (5) 접선의 개수 τ, (6) 유한체에서 q + 2 − τ 개).
+
+대수곡선 입문 8단원(삼차곡선)에서 증명되어 번호로 인용하는 것: `inflection-point`의 (1)–(5) ((1) 판정, (2) 옮기기, (3) 좌표, (4) 차수가 2 이하이면 없다, 삼차곡선, (5) 곱), `hessian-curve`의 (1)–(7) ((1) 차수·상수배·체·헤세 행렬, (2) (det M)² 배, (3) 0 이 되는 표수, (4) 특이점, (5) **변곡점 판정**, (6) 직선 인수, (7) 특이점이 없는 곡선), `weierstrass-form-of-a-cubic`의 (1)–(7) (표수 ≠ 2, 3. (1) [0 : 1 : 0], (2) 기약, (3) 특이점 ⇔ 4a³ + 27b² = 0, (4) 꼴로 바꾸기, (5) **변곡점이 있는 곡선의 정리**, (6) 체, (7) (u⁴a, u⁶b)), `group-law-on-a-plane-cubic`의 (1)–(7) (F 는 기약, 아무 체. (1) 셋째 교점, (2) **아벨군**, (3) 역원, (4) 세 교점 ⇔ P + Q + R = N, (5) 변곡점 ⇔ 3·P = N, (6) 변환·체, (7) 단순점이 없을 때), `change-of-origin-on-a-cubic`의 (1)–(5) ((1) P +′ Q = P + Q − O′, (2) 동형, (3) 같을 조건, (4) N′, (5) 변곡점을 항등원으로), `plane-cubic-and-elliptic-curve`의 (1)–(5) ((1) 전단사 (2) **군 동형** (3) 세 점 (4) 체 (5) 변곡점이 있는 삼차곡선), `nine-inflection-points`의 (1)–(6) ((1) 두 변곡점의 셋째 교점도 변곡점, (2) 개수는 0 이거나 1, 3, 9, (3) ℂ 에서 특이점이 없고 d ≥ 3 이면 있고, 유한 개이면 많아야 3d(d − 2)개, (4) 아홉 개, ℤ₃ × ℤ₃, (5) 직선 열두 개, (6) 실수 변곡점 셋), `group-of-a-cuspidal-cubic`의 (1)–(6) (아무 체, 기약이고 특이점의 중복도가 2. (1) 접선의 개수와 좌표, (2) 첨점: (k, +), (3) 마디점: k^×, (4) Y²Z − X³, (5) 변곡점의 수, (6) (k, +) 와 k^× 는 동형이 아니다).

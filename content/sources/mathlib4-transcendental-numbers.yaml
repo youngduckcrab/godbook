@@ -1,0 +1,9 @@
+type: "web"
+authors: ["The mathlib community"]
+title: "mathlib4 — Mathlib/NumberTheory/Transcendental (Lindemann, Liouville), NumberTheory/Niven.lean, NumberTheory/Real/Irrational.lean, Analysis/Real/Pi/Irrational.lean, Algebra/AlgebraicCard.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 8f577d94ec3a7a6759392dbb2d8b1a6b1f2d002d"
+year: 2026
+url: "https://github.com/leanprover-community/mathlib4"
+access: "open"
+license: "Apache License 2.0 (각 파일 머리의 허락 문구)"
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 쪽 번호가 없으므로 이 사이트의 loc 는 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 형식 증명을 옮기지 않고 진술과 이름, 주석이 적는 증명의 길을 가리키는 데만 쓴다. sha256(밑줄은 폴더의 구분): NumberTheory_Transcendental_Lindemann_AnalyticalPart.lean 3768045cc33947df43525f84a705e981993c2796341e9db801a7812f04fbb0a0, NumberTheory_Transcendental_Lindemann_Basic.lean d3e7c75d3622b9564838821c86423c5cb0771b26584ea76bc0ca933bd72ff3da, NumberTheory_Transcendental_Liouville_Basic.lean de192250e9befb5c4ce54cb14428b81b48990036bfeb7a1891b1e5cb9b37987b, NumberTheory_Transcendental_Liouville_LiouvilleNumber.lean 4b8d18168e0dcc5ea374c84330e4ae76aa66cc6ab45c1dcba3f72592bf64ed66, NumberTheory_Transcendental_Liouville_LiouvilleWith.lean 6ea7bd4e7c056921aca7c75f94ae560f0f9998adf7217076ac4c65cce5f68e90, NumberTheory_Transcendental_Liouville_Measure.lean 273de5ab87ef4972b4a677e6d1afbaa572f42b89b4b274357b78a34005fc8712, NumberTheory_Transcendental_Liouville_Residual.lean bb3953bb79d65749c132132a46d49cd2da351bcba2da3b0a8f089fc95e0bed97, NumberTheory_Niven.lean 4814d77c67aa95956c3536403ca294b61492083ef8dbcac69b4a9cbb07d15fc7, NumberTheory_Real_Irrational.lean df2f02f42fc99b51265aaa8e5c88631a53bb4f638538d9b0706eb1c0ac35ca15, Analysis_Real_Pi_Irrational.lean 598dd2a5f1c06ee4ee5f090d6cac6d4bc594307feed6c401983456d008de6c83, Algebra_AlgebraicCard.lean 639342dcc11c43e10799e63816bebaff73f4e36aaea6ad246f163d533ad48093."

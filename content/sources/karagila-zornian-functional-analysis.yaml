@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Asaf Karagila]
+title: "Zornian Functional Analysis or: How I Learned to Stop Worrying and Love the Axiom of Choice"
+edition: "arXiv:2010.15632v1 (2020-10-29)"
+year: 2020
+url: https://arxiv.org/abs/2010.15632
+arxiv: "2010.15632"
+access: open
+license: CC BY-NC-SA 4.0
+note: "PDF 33쪽. 본문의 인쇄 쪽 = PDF 쪽 − 3. 이 사이트는 2장(베어 범주 정리와 선택, 가분 완비 거리공간의 경우)과 4.1절(한–바나흐 정리와 선택, 가분인 경우)을 근거로 쓴다."

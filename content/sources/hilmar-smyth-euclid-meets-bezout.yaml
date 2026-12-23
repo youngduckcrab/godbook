@@ -1,0 +1,10 @@
+type: paper
+authors: [Jan Hilmar, Chris Smyth]
+title: "Euclid meets Bézout: Intersecting algebraic plane curves with the Euclidean algorithm"
+edition: arXiv:0907.0361v1
+year: 2009
+url: https://arxiv.org/abs/0907.0361
+arxiv: "0907.0361"
+access: open
+license: "arXiv 의 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
+note: "사영평면의 두 곡선의 교점과 그 중복도를 유클리드 알고리즘으로 구하고 그것으로 베주 정리를 증명하는 14쪽짜리 글이다. 인쇄 쪽 = PDF 쪽. 곡선의 계수는 대수적으로 닫힌 체에서 다룬다. 마지막 절(5 Appendix)이 교점의 중복도를 국소환의 몫의 차원으로 정의하고 성질을 증명한다. 열린 라이선스가 아니므로 문장과 그림을 옮기지 않고 진술과 증명의 길만 가리킨다."

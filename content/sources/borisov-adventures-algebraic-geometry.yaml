@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Lev Borisov]
+title: "Adventures in algebraic geometry"
+edition: arXiv:2407.10041v2
+year: 2025
+url: https://arxiv.org/abs/2407.10041
+arxiv: "2407.10041"
+access: open
+license: CC BY 4.0
+note: "대수기하를 예를 따라 소개하는 141쪽짜리 강의록이다. 인쇄 쪽 = PDF 쪽. 이 사이트가 쓰는 곳은 사영공간(3절), 베주 정리(4–5절), 원뿔곡선과 매끄러운 삼차곡선(10절 앞뒤)이다. 바탕 체는 복소수체이다."

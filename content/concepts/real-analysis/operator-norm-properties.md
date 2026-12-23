@@ -13,7 +13,7 @@ sources:
   - ref: lebl-basic-analysis-2
     loc: "8.2절 8.2.1소절 Norms, Proposition 8.2.5 와 그 각주, 그 뒤 문단 'A norm defines a metric' (p.23); 8.2.4소절 연습문제 8.2.5 (p.32)"
     checked: original
-    note: "출처 Proposition 8.2.5(p.23)는 유한차원 노름 공간 사이의 선형사상에 대해 (i) ‖A + B‖ ≤ ‖A‖ + ‖B‖, ‖cA‖ = |c|‖A‖ 와 '그래서 연산자 노름은 L(X, Y) 위의 노름이다', (ii) ‖BA‖ ≤ ‖B‖‖A‖ 를 진술하고 단위벡터에서의 한 줄 계산으로 증명한다. 그 뒤 'A norm defines a metric, giving a metric space topology on L(X, Y)' 라고 거리를 한 문장으로 둔다. 이 항목은 ℝⁿ 에서 ℝᵐ 으로의 선형사상에만 진술하고 L(ℝⁿ, ℝᵐ) 을 노름 공간이라 부르지 않는다(이 사이트에서 노름은 내적이 정하는 것만 쓴다). 출처 Proposition 8.2.5 가 진술하는 것은 이 항목의 (2)의 앞 두 식과 (3)의 (i)이다. 증명은 출처와 같은 단위벡터의 계산이다. 동차성의 반대 방향은 출처가 |c|‖Ax‖ = ‖cAx‖ ≤ ‖cA‖‖x‖ 에서 상한으로 넘어가는 데 비해, 이 항목은 최댓값을 주는 단위벡터 하나를 넣는다. 반례 '합성이 영사상인 두 사상'의 T 의 행렬은 출처 연습문제 8.2.5 d)(p.32)의 행렬의 전치이고, 그 연산자 노름을 구하는 것은 그 연습문제와 같은 계산이다."
+    note: "출처 Proposition 8.2.5(p.23)는 유한차원 노름 공간 사이의 선형사상에 대해 (i) ‖A + B‖ ≤ ‖A‖ + ‖B‖, ‖cA‖ = |c|‖A‖ 와 '그래서 연산자 노름은 L(X, Y) 위의 노름이다', (ii) ‖BA‖ ≤ ‖B‖‖A‖ 를 진술하고 단위벡터에서의 한 줄 계산으로 증명한다. 그 뒤 'A norm defines a metric, giving a metric space topology on L(X, Y)' 라고 거리를 한 문장으로 둔다. 이 항목은 ℝⁿ 에서 ℝᵐ 으로의 선형사상에만 진술하고 L(ℝⁿ, ℝᵐ) 을 노름 공간이라 부르지 않는다(이 항목에서는 일반 노름 공간을 정의하지 않고, 벡터의 노름은 내적이 정하는 것만 쓴다). 출처 Proposition 8.2.5 가 진술하는 것은 이 항목의 (2)의 앞 두 식과 (3)의 (i)이다. 증명은 출처와 같은 단위벡터의 계산이다. 동차성의 반대 방향은 출처가 |c|‖Ax‖ = ‖cAx‖ ≤ ‖cA‖‖x‖ 에서 상한으로 넘어가는 데 비해, 이 항목은 최댓값을 주는 단위벡터 하나를 넣는다. 반례 '합성이 영사상인 두 사상'의 T 의 행렬은 출처 연습문제 8.2.5 d)(p.32)의 행렬의 전치이고, 그 연산자 노름을 구하는 것은 그 연습문제와 같은 계산이다."
   - ref: trench-real-analysis
     loc: "6.1 Linear Transformations and Matrices, 연습문제 6.1.18, 6.1.19, trench_real_analysis.tex:26935–26942"
     checked: original

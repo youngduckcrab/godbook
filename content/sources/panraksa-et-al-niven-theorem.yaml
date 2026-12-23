@@ -1,0 +1,10 @@
+type: "paper"
+authors: ["Chatchawan Panraksa", "Detchat Samart", "Songpon Sriwongsa"]
+title: "A dynamical system proof of Niven's theorem and its extensions"
+edition: "arXiv:2304.07823v1"
+year: 2023
+url: "https://arxiv.org/abs/2304.07823"
+arxiv: "2304.07823"
+access: "open"
+license: "CC BY 4.0"
+note: "arXiv 에 공개된 글이다(PDF 13쪽, 인쇄 쪽 = PDF 쪽). 라이선스는 arXiv 초록 쪽의 표시를 따랐다. 배각 공식을 되풀이하는 함수의 유리수 주기점으로 니븐 정리를 증명한다(2쪽부터). 2026-12-23 에 받음, PDF 의 sha256 e2a642250fdb541ce24785f1389c9dc45d3d3d026df9b0f45ec8cd1176561f38."

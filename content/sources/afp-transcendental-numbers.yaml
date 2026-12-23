@@ -1,0 +1,9 @@
+type: "web"
+authors: ["Manuel Eberl"]
+title: "Archive of Formal Proofs — The Hermite–Lindemann–Weierstraß Transcendence Theorem, The Transcendence of e, The Transcendence of π, Liouville numbers"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-afp-devel 의 커밋 3ef660024a0d0e7b88304166a401e81b25c5ffca 에 있는 Isabelle 원본"
+year: 2021
+url: "https://github.com/isabelle-prover/mirror-afp-devel"
+access: "open"
+license: "BSD (거울 저장소의 metadata/entries 에 있는 네 항목 toml 의 license 표시)"
+note: "Isabelle/HOL 로 쓴 네 항목의 원본이다(항목의 날짜는 2015, 2017, 2018, 2021년이고 연도에는 마지막 것을 적었다). 증명의 설명이 원본 안의 글로 들어 있다. 쪽 번호가 없으므로 이 사이트의 loc 는 정리 이름과 '<파일>.thy:<줄>'로 적는다. 형식 증명을 옮기지 않고 진술과 이름, 증명의 길을 가리키는 데만 쓴다. sha256: Hermite_Lindemann.thy cdc998f29f0d394e830720e4c5b75b682a0b5a30352a196678df4b0417093aa7, Complex_Lexorder.thy 59e291149df787b61a5579c857d34799c56e81b264750fdc671987a900aff863, Algebraic_Integer_Divisibility.thy 056c9bcb094ac6de415eb74cf2431df21af30efffe0859dfeb2326cf5aed9d33, E_Transcendental.thy 8a7b62c41bbf5041a55fb84c07a718a4f138e3640f86771d540fa2a41476ef0b, Pi_Transcendental.thy 3c9f22dea5bbea081ff25ee2ed8e8c6cd0770ec384de55fed15fbe4862d0eb49, Liouville_Numbers.thy 3a965568a23e5051db4244c33cdd6bb17e32b1b60860e9fdd55f50131503f1e1."

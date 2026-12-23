@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/LinearAlgebra/Projectivization/{Basic,Constructions,Independence,Cardinality,Action}.lean, Mathlib/RingTheory/MvPolynomial/{EulerIdentity,Homogeneous}.lean, Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Point.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 5159a472ee098f02aac7e2a09a2849a51a57ecff (2026-12-22)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 사영공간, 동차다항식과 오일러의 등식, 사영 좌표로 쓴 타원곡선의 점에 관한 파일들이다. 쪽 번호가 없으므로 이 사이트의 loc 는 원본 파일 경로, 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고 정의와 정리의 진술을 가리키는 데만 쓴다. sha256: Projectivization/Basic.lean 28b6ae51a75d1f9e9b96304903bcfb1e6d8de772151b98757a12cbae63c65986, Constructions.lean 8ff415c087c425380974e68fd9065b0469fae3ed89b4e3e095fae2f6455bde98, Independence.lean 084260ca187469f31942d35962a483f9a7793e05902b2b16a74109ecba2ec2c6, Cardinality.lean aa457921b71c5b4120c1a7fd64179d5a16a659222aeefdbfdf17a15d8291d18b, Action.lean c3eb92f85fb7f76b85b44796b93fb177960f1e7aaeaa6c17ec8ef95fc4073c43, EulerIdentity.lean 4ac5663c805b72917ca8bb1b778101a8e82cd9be3d8c74ac5fb7f614d5eed037, Homogeneous.lean 247e997a4e0133c6607a9fceca2f53562765d781b16cea16b4c4c642c0480fae, EllipticCurve/Projective/Point.lean 0fcc82c3dfe1451544e91f8c9188c591688277e2c5f03048ae472f592b368430."

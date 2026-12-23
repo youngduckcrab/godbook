@@ -1,0 +1,10 @@
+type: paper
+authors: [Ciro Ciliberto, Rick Miranda]
+title: "Variations on Pascal's Theorem"
+edition: arXiv:2411.07638v1
+year: 2024
+url: https://arxiv.org/abs/2411.07638
+arxiv: "2411.07638"
+access: open
+license: "arXiv 의 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
+note: "9쪽. 인쇄 쪽 = PDF 쪽. 1.1절이 파스칼 정리와 그 역을 여섯 점의 좌표로 만든 두 행렬식이 같은 다항식이라는 계산으로 설명한다. 열린 라이선스가 아니므로 진술과 증명의 길만 가리킨다."

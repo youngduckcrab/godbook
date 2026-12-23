@@ -1,0 +1,10 @@
+type: paper
+authors: [Koji Nuida]
+title: "An Elementary Linear-Algebraic Proof without Computer-Aided Arguments for the Group Law on Elliptic Curves"
+edition: arXiv:2008.05705v2
+year: 2021
+url: https://arxiv.org/abs/2008.05705
+arxiv: "2008.05705"
+access: open
+license: "arXiv 의 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
+note: "타원곡선의 덧셈의 결합법칙을, 여덟 점을 지나는 삼차곡선이 아홉째 점을 지난다는 논법을 선형대수로 고쳐 아무 체에서나 증명하는 14쪽짜리 논문이다. 인쇄 쪽 = PDF 쪽. 열린 라이선스가 아니므로 진술과 증명의 길만 가리킨다."

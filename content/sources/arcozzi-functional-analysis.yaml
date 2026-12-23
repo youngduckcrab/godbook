@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Nicola Arcozzi]
+title: "Functional Analysis and Operator Theory"
+edition: "arXiv:2505.05526v3 (2025-05-19)"
+year: 2025
+url: https://arxiv.org/abs/2505.05526
+arxiv: "2505.05526"
+access: open
+license: CC BY-NC-SA 4.0
+note: "PDF 250쪽. 인쇄 쪽 = PDF 쪽 − 12. 이 사이트는 1.1절(노름공간과 완비화), 2장(힐베르트 공간), 3장(바나흐 공간과 작용소)의 일부, 4장(콤팩트 작용소, 적분 작용소, 스투름–리우빌 문제)을 진술과 증명의 길의 근거로 쓴다. 내적은 둘째 자리에 대하여 선형이다. 완비는 코시 수열로 정하고, 증명에서 선택을 자유롭게 쓴다."
