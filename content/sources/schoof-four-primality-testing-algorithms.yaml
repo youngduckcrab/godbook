@@ -1,0 +1,10 @@
+type: paper
+authors: [René Schoof]
+title: "Four primality testing algorithms"
+edition: "arXiv:0801.3840v1"
+year: 2008
+url: https://arxiv.org/abs/0801.3840
+arxiv: "0801.3840"
+access: open
+license: "arXiv 의 assumed-1991-2003 표시(초록 쪽). 열린 라이선스가 아니다"
+note: "밀러–라빈 판정(1절), AKS 판정(2절), 원분 판정(3절), 타원곡선 판정(4절)을 설명하는 21쪽의 해설이다. 인쇄된 쪽 = PDF 쪽 이고 loc 은 '<절 번호 제목>, <번호>, p.<쪽>' 으로 적는다. 1절 Theorem 1.1 은 9 보다 큰 홀수인 합성수에서 밀러–라빈 판정을 통과하는 단원의 비율이 1/4 이하임을 증명하고, Theorem 1.2 는 일반화된 리만 가설을 가정한다. 2절 Theorem 2.1 은 소수 r 과 원분다항식 Φ_r 로 AKS 판정의 옳음을 증명하고(r 이 소수인 꼴), Algorithm 2.2 뒤의 r 의 크기 어림은 '소수 정리의 약한 꼴'을 인용한다. 이 사이트는 문장과 예를 옮기지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-23 에 받은 PDF 의 sha256 은 8eb76903b4d3637926cc0e0fcfd6fcfe31d2f8cd2104de1d3354ea65ec54139a 이다."

@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Alexandros V. Gerbessiotis]
+title: "Lectures notes on number theory for computer science"
+edition: "arXiv:2606.20783v1"
+year: 2026
+url: https://arxiv.org/abs/2606.20783
+arxiv: "2606.20783"
+access: open
+license: CC BY-SA 4.0
+note: "191쪽의 강의록이다. 본문 앞에 로마 숫자 쪽이 8쪽 있어 인쇄된 쪽 = PDF 쪽 − 8 이다(PDF 134쪽 머리에 '126 CHAPTER 4' 가 찍혀 있다). loc 은 '<절 번호 제목>, <번호>, p.<인쇄 쪽>' 으로 적는다. 1.6절에 유클리드 호제법의 걸음 수와 피보나치 수, 4장(Primality testing)에 카마이클 수와 코르셀트 정리(4.1절), 루카스 정리(4.2절), 페르마 판정(4.4절), 솔로베이–슈트라센 판정(4.5절), 밀러–라빈 판정과 그 1/4 어림(4.7절, Theorem 4.11 과 Proposition 4.10–4.13)이 있다. 출처는 알고리즘의 실행 시간을 O 기호와 계산 복잡도 류 BPP 로 말하지만 이 사이트는 그런 진술을 싣지 않는다. 2026-12-23 에 받은 PDF 의 sha256 은 cc0bbbf5ed13509bf0072ffe3464b44fc2a59856f0047303eb6f9c42cbb0fcef 이다."
