@@ -1,0 +1,10 @@
+type: paper
+authors: [Bau-Sen Du]
+title: "A collection of simple proofs of Sharkovsky's theorem"
+edition: "arXiv:math/0703592v3 (2007년 9월 9일)"
+year: 2007
+url: https://arxiv.org/abs/math/0703592
+arxiv: "math/0703592"
+access: open
+license: arXiv 의 assumed-1991-2003 표시 (열린 라이선스가 아니다)
+note: "arXiv 초록 쪽의 라이선스 표시는 assumed-1991-2003 이고 Creative Commons 같은 열린 라이선스가 아니므로 문장을 옮기지 않는다. PDF 는 20쪽이고 인쇄 쪽 번호가 PDF 쪽 번호와 같다. 콤팩트 구간에서 자기 자신으로 가는 연속함수의 샤르콥스키 정리의 여러 증명을 모은 글이다. Lemma 1–6 은 pp.3–4, 유향그래프를 쓰지 않는 (a), (b), (c) 의 증명은 3절(pp.4–5), 정리의 조립과 텐트 사상으로 만드는 예는 13절(p.18)에 있다. PDF sha256 5e0b517b9a8e528da7fbf88c605148c8ea7f9a9b89e3116fd502bc48b3d4ac47."

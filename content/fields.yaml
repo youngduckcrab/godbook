@@ -24,3 +24,6 @@ convex-geometry: { title: 볼록기하, title_en: Convex and discrete geometry, 
 optimization: { title: 최적화, title_en: "Operations research, mathematical programming", msc: "90" }
 partial-differential-equations: { title: 편미분방정식, title_en: Partial differential equations, msc: "35" }
 game-theory: { title: 게임이론, title_en: "Game theory, economics, finance, and other social and behavioral sciences", msc: "91" }
+dynamical-systems: { title: 동역학계, title_en: Dynamical systems and ergodic theory, msc: "37" }
+numerical-analysis: { title: 수치해석, title_en: Numerical analysis, msc: "65" }
+low-dimensional-topology: { title: 저차원 위상, title_en: Manifolds and cell complexes, msc: "57" }

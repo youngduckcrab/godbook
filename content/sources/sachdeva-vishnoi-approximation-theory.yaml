@@ -1,0 +1,9 @@
+type: paper
+authors: ["Sushant Sachdeva", "Nisheeth K. Vishnoi"]
+title: "Approximation Theory and the Design of Fast Algorithms"
+edition: "arXiv:1309.4882v1 (2013-09-19)"
+year: 2013
+url: "https://arxiv.org/abs/1309.4882"
+access: open
+license: "arXiv.org perpetual, non-exclusive license (열린 라이선스가 아니다. 문장과 예를 옮기지 않는다)"
+note: "고른 근사와 그 응용의 개관이다. 인쇄 쪽 = PDF 쪽. 이 사이트는 2절의 드라발레푸생 정리(Theorem 2.2, p.6)를 쓴다. sha256 3c185669afee951402d5d263a87abe19dcdbb6670e58db59a3c11248966eb848."

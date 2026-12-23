@@ -1,0 +1,9 @@
+type: paper
+authors: ["O. P. Ferreira", "B. F. Svaiter"]
+title: "Kantorovich's Theorem on Newton's Method"
+edition: "arXiv:1209.5704v1 (2012-09-25)"
+year: 2012
+url: "https://arxiv.org/abs/1209.5704"
+access: open
+license: "arXiv.org perpetual, non-exclusive license (열린 라이선스가 아니다. 문장과 예를 옮기지 않는다)"
+note: "인쇄 쪽 = PDF 쪽. 바나흐 공간 위의 뉴턴 방법을 이차함수의 뉴턴 방법과 견주는 증명이다. 이 사이트는 유클리드 공간의 경우만 쓴다. 정리는 Theorem 1, p.2, 이차함수의 분석은 2절 p.3–5, 수렴은 3절 p.5–8, 유일성과 수렴 속도는 4절 p.9–11. sha256 606b5e8f9dbed37e0948093ad00e2dab10fd626665d77533ef2aeed75e1b663e."

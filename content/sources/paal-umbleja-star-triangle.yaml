@@ -1,0 +1,10 @@
+type: paper
+authors: [E. Paal, M. Umbleja]
+title: Note on star-triangle equivalence in conducting networks
+edition: arXiv:1504.01269v1
+year: 2015
+url: https://arxiv.org/abs/1504.01269
+arxiv: "1504.01269"
+access: open
+license: arXiv.org perpetual, non-exclusive license (재배포를 허락하는 라이선스는 아니다)
+note: "이산 푸아송 방정식으로 별–삼각형 변환의 공식을 적은 짧은 글이다. PDF 5쪽이고 인쇄 쪽 = PDF 쪽(sha256 a366b0786addf82bf62559d8d04eb442d3ab82faae2dc1d2817ba9dae463f42c). 공식의 근거로만 쓴다."

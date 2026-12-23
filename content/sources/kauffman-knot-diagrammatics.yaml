@@ -1,0 +1,10 @@
+type: paper
+authors: [Louis H. Kauffman]
+title: "Knot Diagrammatics"
+edition: "arXiv:math/0410329v5"
+year: 2004
+url: https://arxiv.org/abs/math/0410329
+arxiv: "math/0410329"
+access: open
+license: "arXiv 가 1991–2003 년 제출본에 두는 가정 허락(assumed-1991-2003). 열린 라이선스가 아니다"
+note: "arXiv 의 PDF 는 107쪽이고 인쇄된 쪽 = PDF 쪽 이다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 다이어그램으로 하는 매듭 이론의 해설이다. 번호 없는 정리가 많아 loc 에 텍스트의 줄 번호를 함께 적는다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-23 에 받은 PDF 의 sha256 은 8829298c636c1fdc488b5a6d378ebb0b6bfb5d4fdf558d7fb854f42cc1e27667 이다."

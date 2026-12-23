@@ -1,0 +1,10 @@
+type: paper
+authors: [Józef H. Przytycki]
+title: "The Trieste look at Knot Theory"
+edition: "arXiv:1105.2238v1"
+year: 2011
+url: https://arxiv.org/abs/1105.2238
+arxiv: "1105.2238"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "arXiv 의 PDF 는 41쪽이고 인쇄된 쪽 = PDF 쪽 이다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 강연 셋을 옮긴 글이다. 폭스 3-색칠과 k-색칠의 정의와 라이데마이스터 정리의 진술이 있다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-23 에 받은 PDF 의 sha256 은 82ff7f2bd8a767bf8b2e865789c0a0e724f85c55bb633346283e1eaf9c548c66 이다."

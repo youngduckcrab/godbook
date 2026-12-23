@@ -1,0 +1,9 @@
+type: paper
+authors: ["Laurent Demanet", "Alex Townsend"]
+title: "Stable extrapolation of analytic functions"
+edition: "arXiv:1605.09601v1 (2016-05-31)"
+year: 2016
+url: "https://arxiv.org/abs/1605.09601"
+access: open
+license: "arXiv.org perpetual, non-exclusive license (열린 라이선스가 아니다. 문장과 예를 옮기지 않는다)"
+note: "인쇄 쪽 = PDF 쪽. 이 사이트는 2절의 르베그 상수의 정의(Definition 2.1, p.7), 최량 근사와의 부등식(p.7), 체비쇼프 마디와 같은 간격 마디에서의 크기에 관한 말(p.9)만 쓴다. 출처는 두 크기의 증명을 다른 문헌으로 돌린다. sha256 3b8459e7d6e52684f4fc3cdc6eb10edea0806bf5505947c41057ec5470b2980a."

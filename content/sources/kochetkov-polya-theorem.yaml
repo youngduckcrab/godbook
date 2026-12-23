@@ -1,0 +1,10 @@
+type: paper
+authors: [Yury Kochetkov]
+title: "An easy proof of Polya's theorem on random walks"
+edition: arXiv:1803.00811v1
+year: 2018
+url: https://arxiv.org/abs/1803.00811
+arxiv: "1803.00811"
+access: open
+license: arXiv.org perpetual, non-exclusive license (재배포를 허락하는 라이선스는 아니다)
+note: "1차원과 2차원에서 출발점으로 돌아올 확률이 1 이라는 것만 다룬다. 2차원 고리의 개수를 ±1 의 열 두 개의 짝으로 세는 Proposition 1 을 쓴다. PDF 3쪽이고 인쇄 쪽 = PDF 쪽(sha256 53ed680546292ae18d422e22096ccbb99596e08c5201c01bc3945c8e4816b8f2)."

@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Urbain Vaes]
+title: Lecture notes in Numerical Analysis
+edition: "GitHub 저장소 urbainvaes/numerical_analysis 의 커밋 1255d502ac4f13adb3c9dbe963894a4600054719 에 있는 Typst 원본"
+year: 2026
+url: https://github.com/urbainvaes/numerical_analysis
+access: open
+license: CC BY-SA 4.0 (notes/frontmatter/license.typ 의 허락 문구)
+note: "저자가 Typst 원본을 공개한 강의록이다. PDF 를 컴파일하지 않았으므로 쪽 번호가 없고, 이 사이트의 loc 는 '절 제목, notes/mainmatter/<파일>.typ:<줄>'로 적는다. 정리 번호는 컴파일해야 정해지므로 쓰지 않는다. sha256(notes/mainmatter/ 아래): interpolation_approximation.typ 86f7457ca60ca69e9ca1f26500a10a6540577f6ec606a7087e76d3986e65f862, chebyshev.typ d3963785d1fc8480163c5dfaad09c3ddd431ec14a7080b26fe6378cf2315e971, numerical_integration.typ ee200e270e423868e01bb163f890d2981d0ba2eced82c9b23e4a53fef4d0829c, roundoff.typ 94f9abebdd471ee3107d5084600fa74887a6cf5c1942848b8440954e0df30e93, matrices.typ 60b576f05013a31fee82fc0ee3e8c1a3e1f09d4f8238c1632f51dc2688f02c16, nonlinear_equations.typ 063de337da4206be37d815b578623d7d4c0d9561f22e7845cc5172c6aafeb1ee, eigenproblems.typ 17e71230b3d7c0f786220b84baa5b860282a8ac8790a321b5cd39a15f05ea845, odes.typ a71faa81c8d5d76dde2f89a0786ea5273458f0a907280fddb80e066cbc12b485, linear_equations/linear_conditioning.typ 092c291ad6f72f5b8d79b02508cfe0e66acb10466d384bcea52d65193b23933f, linear_equations/linear_direct.typ 14a55837b10d838cb416a154c113c65c3bddc6ed92e3bf79c6cafe938110f51e, linear_equations/linear_iterative.typ ed771eb8acc8e38d85c57af4e0c0cdff39b120a7652b61bf0bea776dfc6788fd."

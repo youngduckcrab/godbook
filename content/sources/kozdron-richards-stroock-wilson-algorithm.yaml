@@ -1,0 +1,10 @@
+type: paper
+authors: [Michael J. Kozdron, Larissa M. Richards, Daniel W. Stroock]
+title: "Determinants, their applications to Markov processes, and a random walk proof of Kirchhoff's matrix tree theorem"
+edition: arXiv:1306.2059v1
+year: 2013
+url: https://arxiv.org/abs/1306.2059
+arxiv: "1306.2059"
+access: open
+license: arXiv.org perpetual, non-exclusive license (재배포를 허락하는 라이선스는 아니다)
+note: "2절의 행렬식 곱 공식(Theorem 2.1)과 5절의 윌슨 알고리즘과 행렬-나무 정리의 증명을 쓴다. PDF 14쪽이고 인쇄 쪽 = PDF 쪽(sha256 6481413a1358ea37062ed99c4f8157ccc7dcbdfe870e7fd8ab839aec1f328424). 진술과 증명의 길을 가리키는 데만 쓰고 문장과 예를 옮기지 않는다."

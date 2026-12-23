@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — 흐름, ω-극한집합, 주기점과 추이성의 파일들 (Mathlib/Dynamics 등)"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 8027a4c3338490b63e85d066af0667815806cae0 (2026-12-23 에 받음)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 쪽 번호가 없으므로 이 사이트의 loc 는 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 진술과 이름, 증명의 길을 가리키는 데만 쓴다. Mathlib/ 아래의 파일과 sha256: Dynamics/FixedPoints/Topology.lean e29f3e9e329e89db658f964099d6d324191682aabc74d9215cc591c7608b78a2, Dynamics/Flow.lean fbd5ac5b1194b71c3fd228f00106d433fb7852ddbe87472e5a0307d3cff06757, Dynamics/Minimal.lean 78a996d28b95b876e5a485a875112edd51b90d6fe1edd9bd22a388f12d365dc7, Dynamics/OmegaLimit.lean 88676302e973ad1e37524cf5f086cf9f5fb64374679fda21ab72bfa143713777, Dynamics/PeriodicPts/Defs.lean 8a12f36bd57317c4b5b2bc8562b010c19977e8204cab808184c2cdfd3a6f43bd, Dynamics/Transitive.lean 5151700737e5695f9701b14a8748f7db017e71bdf7d66741007fe91fc94a373f, NumberTheory/WellApproximable.lean 4e643a78e8d755dfb016fd6b1c3fc594f9619af7526696e7c1078d65fd48c344, Topology/Instances/AddCircle/DenseSubgroup.lean fdc01ca5110d482abbd7fe14d042664bde22b4cfb28266b7da5179b982001ad1."

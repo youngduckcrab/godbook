@@ -1,0 +1,10 @@
+type: paper
+authors: [Mikhail Goussarov, Michael Polyak, Oleg Viro]
+title: "Finite Type Invariants of Classical and Virtual Knots"
+edition: "arXiv:math/9810073v2"
+year: 1998
+url: https://arxiv.org/abs/math/9810073
+arxiv: "math/9810073"
+access: open
+license: "arXiv 가 1991–2003 년 제출본에 두는 가정 허락(assumed-1991-2003). 열린 라이선스가 아니다"
+note: "arXiv 의 PDF 는 23쪽이고 인쇄된 쪽 = PDF 쪽 이다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 가우스 다이어그램으로 매듭을 정의하고(1절) 가상 매듭을 도입한다. 번호는 1.A, 1.B 꼴이다. Theorem 1.B 의 증명은 군계가 완전 불변량이라는 다른 문헌의 정리에 기댄다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-23 에 받은 PDF 의 sha256 은 11768fd112501a8c56c655584549b5cae96092167f339b7e7e0434e28ede1fb7 이다."

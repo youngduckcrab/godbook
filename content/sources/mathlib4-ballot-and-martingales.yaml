@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Archive/Wiedijk100Theorems/BallotProblem.lean, Mathlib/Probability/Martingale/Basic.lean, Mathlib/Probability/Martingale/OptionalStopping.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-23 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 같은 저장소의 다른 파일들은 다른 출처 항목으로 따로 등록되어 있다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. BallotProblem.lean 의 저자는 Bhavik Mehta, Kexing Ying, OptionalStopping.lean 의 저자는 Kexing Ying 이다. sha256: BallotProblem.lean 6b15898c80e9857bf03cff8c75c8766d7d3ba4fcb96bea73107880ebd8d65a24, Basic.lean 09f97ab88f3c198e71c7b99fdd06429216324029c12df9bfeece8d37668bc1dc, OptionalStopping.lean 2c71923b59ea4ff9ef25963071eee0839f432b18e2d8dd36cd3aac1139949a11."
