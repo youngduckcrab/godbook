@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "(1)의 진술과 증명의 근거이다. 상수항이 0 이면 𝚫 로 나누고 무게에 대한 강한 귀납법을 쓰는 것이 같다. 출처는 이것을 Sturm bound 라 부른다. 무게가 음수이면 k 대신 0 을 넣은 꼴로 적는데, 그때는 영함수뿐이므로 이 항목은 k ≥ 0 에서만 적는다."
   - ref: stein-modular-forms
-    loc: "9.4.1.2 Sturm’s Theorem, Theorem 9.18, p.171–172; 2.3절 The Miller Basis, Lemma 2.20, Remark 2.21 뒤의 문단, Example 2.22, p.20–21"
+    loc: "9.4.1.2 Sturm’s Theorem, Theorem 9.18, p.171–172; 2.3절 The Miller Basis, Lemma 2.20, Remark 2.21 뒤의 문단, Example 2.22, p.20–21, Example 2.23, Example 2.24, p.22; 2.5절 Computing Hecke Operators, Example 2.38, p.26–27; 2.8절 Exercises, 연습문제 2.5, p.33"
     checked: original
-    note: "Theorem 9.18 은 계수가 수체의 정수환에 드는 형식이 소 아이디얼 m 을 법으로 0 인지를 처음 몇 계수로 판정하는 정리이고, SL₂(ℤ) 이면 그 경계가 k/12 이다. (1)은 합동 대신 등호로 적은 꼴이다. Lemma 2.20 은 계수의 처음 부분이 단위행렬처럼 되는 첨점 형식의 기저를 만들고, (5)는 그런 기저가 있다는 말을 계수를 늘어놓는 함수가 동형사상이라는 꼴로 적은 것이다. 예 '무게 $24$에서 $q$와 $q^2$의 계수가 $0$인 형식'은 출처가 Sk 의 기저에 더하는 f₀(상수항이 1 이고 q, …, q^d 의 계수가 0 인 형식, p.21)의 k = 24 인 경우이다. Example 2.22 는 k = 24 의 f₁, f₂ 를 셈한다."
+    note: "Theorem 9.18 은 계수가 수체의 정수환에 드는 형식이 소 아이디얼 m 을 법으로 0 인지를 처음 몇 계수로 판정하는 정리이고, SL₂(ℤ) 이면 그 경계가 k/12 이다. (1)은 합동 대신 등호로 적은 꼴이다. Lemma 2.20 은 계수의 처음 부분이 단위행렬처럼 되는 첨점 형식의 기저를 만들고, (5)는 그런 기저가 있다는 말을 계수를 늘어놓는 함수가 동형사상이라는 꼴로 적은 것이다. 예 '무게 $24$에서 $q$와 $q^2$의 계수가 $0$인 형식'은 출처가 Sk 의 기저에 더하는 f₀(상수항이 1 이고 q, …, q^d 의 계수가 0 인 형식, p.21)의 k = 24 인 경우이다. Example 2.22 는 k = 24 의 f₁, f₂ 를 셈한다. Example 2.23 은 k = 36, Example 2.24 와 연습문제 2.5 는 k = 28 에서 f₀ 까지 넣은 기저를 셈한다. Example 2.38 은 k = 12 에서 E₄³(상수항이 1 이 되게 맞춘 것)에서 720∆ 를 빼 q 의 계수를 지운다. 예의 형식을 만드는 방법과 같다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.4절 Fourier Expansions, Exercise 3.14 뒤의 문단, p.17"
+    loc: "3.4절 Fourier Expansions, Exercise 3.14 뒤의 문단, p.17; 3.10절 Derivatives of Modular Forms, Theorem 3.41, p.30"
     checked: original
-    note: "공간이 유한차원이므로 형식을 기저로 나타내어 계수 사이의 관계를 얻는다는 설명이 있다. 견주어야 하는 계수의 개수를 적은 진술은 아니다."
+    note: "공간이 유한차원이므로 형식을 기저로 나타내어 계수 사이의 관계를 얻는다는 설명이 있다. 견주어야 하는 계수의 개수를 적은 진술은 아니다. Theorem 3.41 은 r = dim M_k 일 때 상수항이 q, …, q^r 의 계수의 유리수 계수 일차결합이라는 것이다. 계수 몇 개가 다른 계수를 정한다는 점이 닮았다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

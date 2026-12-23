@@ -11,9 +11,9 @@ summary: "모듈러 형식의 도함수는 모듈러 형식이 아니지만, 어
 requires: [definition-of-pi, complex-field, power-of-a-complex-number, complex-finite-sum, complex-derivative, complex-derivative-rules, upper-half-plane, divisor-power-sums, q-expansion, operations-on-q-expansions, modular-form, products-of-modular-forms, q-expansion-of-eisenstein-series, eisenstein-series-examples, weight-two-eisenstein-series, transformation-of-weight-two-eisenstein-series, modular-discriminant, modular-forms-of-small-weight, discriminant-from-e4-and-e6]
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "3.10절 Derivatives of Modular Forms, Exercise 3.38, Exercise 3.39 의 1, p.29; 3.6절 The Ramanujan Delta Function, Exercise 3.20, p.20"
+    loc: "3.10절 Derivatives of Modular Forms, 첫머리와 Exercise 3.38, Exercise 3.39 의 1, p.29; 3.6절 The Ramanujan Delta Function, Exercise 3.20, p.20, Exercise 3.25, p.22"
     checked: original
-    note: "(1)의 근거이다. 출처는 이 함수를 the Serre derivative 라 부르고, 무게 k + 2 의 모듈러 형식이라는 것을 연습문제로 둔다. 예 '$2\\mathbf{E}_4\\,\\mathbf{D}\\mathbf{E}_6 - 3\\mathbf{E}_6\\,\\mathbf{D}\\mathbf{E}_4$'는 Exercise 3.20 의 1 의 함수의 절반이다. 출처의 문제는 무게와 상수항으로 상수를 정하게 하고, 여기서는 (3)에서 바로 셈한다. Exercise 3.39 의 1 은 아무 두 모듈러 형식으로 같은 꼴의 함수를 만든다."
+    note: "(1)의 근거이다. 출처는 이 함수를 the Serre derivative 라 부르고, 무게 k + 2 의 모듈러 형식이라는 것을 연습문제로 둔다. 예 '$2\\mathbf{E}_4\\,\\mathbf{D}\\mathbf{E}_6 - 3\\mathbf{E}_6\\,\\mathbf{D}\\mathbf{E}_4$'는 Exercise 3.20 의 1 의 함수의 절반이다. 출처의 문제는 무게와 상수항으로 상수를 정하게 하고, 여기서는 (3)에서 바로 셈한다. Exercise 3.39 의 1 은 아무 두 모듈러 형식으로 같은 꼴의 함수를 만든다. 3.10절의 첫머리에는 모듈러 형식을 미분한 식이 있다. Exercise 3.25 의 D(∆) = E₂∆ 는 첫째 확인 질문이 (3)에서 다시 얻는 등식이다."
   - ref: rose-introduction-modular-forms
     loc: "1.3절 Quasi-modular forms, Proposition 7 과 그 증명, p.11–12"
     checked: original

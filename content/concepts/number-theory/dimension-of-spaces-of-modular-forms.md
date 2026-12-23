@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(1)과 (3)의 진술의 근거이고, 무게가 12 늘면 차원이 1 는다는 증명도 같다. 출처의 식은 홀수이거나 음수인 무게까지 세 갈래로 적는다. Corollary 2.15 의 목록 k = 0, 4, 6, 8, 10, 14 는 (5)의 (i)에서 공간이 영공간이 아니면서 첨점 형식이 영함수뿐인 무게이다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.2절 Basic Results, Corollary 3.6, p.12"
+    loc: "3.2절 Basic Results, Corollary 3.6, p.12; 5.1절 Euler Products, p.34"
     checked: original
-    note: "두 공간의 차원의 식의 근거이다. 출처는 영점의 개수 공식(Theorem 3.5)에서 얻는다고 적고 셈은 적지 않는다."
+    note: "두 공간의 차원의 식의 근거이다. 출처는 영점의 개수 공식(Theorem 3.5)에서 얻는다고 적고 셈은 적지 않는다. 5.1절은 첨점 형식의 공간이 1차원인 무게가 12, 16, 18, 20, 22, 26 뿐이고, 무게 14 에는 영함수가 아닌 첨점 형식이 없으며, 무게 24 에서는 2차원이라고 적는다. (5)의 (ii)와 같은 목록이고, 생성원으로 ∆E_{k−12} 를 쓰는 것도 같다."
   - ref: mathlib4-modular-forms
     loc: "Mathlib/NumberTheory/ModularForms/LevelOne/DimensionFormula.lean:150–154 (levelOne_odd_weight_eq_zero, levelOne_odd_weight_rank_zero), 175 (rank_eq_one_add_rank_cuspForm), 254 (dimension_level_one), 278 (FiniteDimensional)"
     checked: original

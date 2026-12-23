@@ -19,13 +19,13 @@ sources:
     checked: original
     note: "출처는 데데킨트 에타 함수의 24제곱으로 정의하고, (1), (2), (3)에 해당하는 성질을 무한곱에서 이끌어 낸다. 이 항목의 정의와 곱이 같은 함수를 준다는 것은 항목 Δ 의 곱 공식의 (2)이다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.6절 The Ramanujan Delta Function, p.19–20; Exercise 3.25, p.22"
+    loc: "3.6절 The Ramanujan Delta Function, p.19–20; Exercise 3.25, p.22; 3.7절 Product Expansions and the Dedekind Eta Function, p.23"
     checked: original
-    note: "출처는 무게 12 인 첨점 형식의 1차원 공간에서 q 의 계수가 1 인 것으로 정의한다. (3)의 등식 D(Δ) = E₂Δ 는 Exercise 3.25 에 적혀 있다."
+    note: "출처는 무게 12 인 첨점 형식의 1차원 공간에서 q 의 계수가 1 인 것으로 정의한다. (3)의 등식 D(Δ) = E₂Δ 는 Exercise 3.25 에 적혀 있다. 3.7절에는 η(τ + 1) = e^{2πi/24}η(τ) 가 있다. 확인 질문의 지수를 반으로 줄인 함수 f 는 η 의 12제곱이고, 그 부호 −1 은 이 식의 12제곱에서도 나온다."
   - ref: rose-introduction-modular-forms
-    loc: "1.1절, Definition 3, p.6"
+    loc: "1.2절 Basic definitions, Definition 3, p.6; 1.6절 Exercises, 연습문제 5, p.21"
     checked: original
-    note: "이름 modular discriminant 의 근거이다. 출처는 (E₄³ − E₆²)/1728 로 정의한다."
+    note: "이름 modular discriminant 의 근거이다. 출처는 (E₄³ − E₆²)/1728 로 정의한다. 연습문제 5 는 E₂ 가 Δ 의 로그 도함수라는 것을 보이라는 문제로, (3)에 해당한다. 출처의 식에는 1/(2πi) 가 없다."
   - ref: stein-modular-forms
     loc: "2.1.1절 The Cusp Form ∆, p.14–15"
     checked: original

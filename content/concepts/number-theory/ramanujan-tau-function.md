@@ -11,21 +11,21 @@ summary: "𝚫 의 q-전개에서 qⁿ 의 계수를 𝛕(n) 으로 쓴다. 𝛕
 requires: [strong-induction, real-number-arithmetic, rational-and-irrational-numbers, complex-field, complex-finite-sum, complex-series, divisor-functions, upper-half-plane, q-expansion, operations-on-q-expansions, weight-two-eisenstein-series, modular-discriminant]
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "3.6절 The Ramanujan Delta Function, p.19–20; Exercise 3.25, p.22"
+    loc: "3.6절 The Ramanujan Delta Function, p.19–20; Exercise 3.20, p.20, Exercise 3.25, p.22; 3.7절, Exercise 3.29, p.24; 4절 Hecke Operators: Ramanujan’s discoveries, p.31"
     checked: original
-    note: "정의와 이름의 근거이다. (2)의 점화식이 Exercise 3.25 이고, D(Δ) = E₂Δ 의 양변의 푸리에 전개를 견주라는 것이 출처의 안내이다. 출처는 q − 24q² + 252q³ − 1472q⁴ 까지의 계수를 적는다."
+    note: "정의와 이름의 근거이다. (2)의 점화식이 Exercise 3.25 이고, D(Δ) = E₂Δ 의 양변의 푸리에 전개를 견주라는 것이 출처의 안내이다. 출처는 q − 24q² + 252q³ − 1472q⁴ 까지의 계수를 적는다. Exercise 3.20 의 2 는 τ(n) 을 σ₃ 과 σ₅ 의 합으로 나타내는 공식이고, Exercise 3.29 는 에타 함수의 전개로 얻는 다른 점화식 둘이다. p.31 은 τ(6) = −6048 = τ(2)τ(3) 과 τ(4) = −1472 = τ(2)² − 2¹¹ 을 적는다. 예시 '$\\boldsymbol{\\tau}(6)$의 셈' 의 값과 반례 '$\\boldsymbol{\\tau}(2)^2$과 $\\boldsymbol{\\tau}(4)$' 의 차 2¹¹ 이 거기에 있다."
   - ref: eastwood-moore-four-squares
     loc: "10절 The Ramanujan ODE, Lemma 3 의 증명 뒤의 글, (27), p.18"
     checked: original
     note: "출처의 (27)은 ψ(q) = exp(2Σ(σ(n)/n)qⁿ) 의 계수 b_n 의 점화식이고, (2)와 같은 방법(로그 도함수의 계수 비교)으로 얻는다. 𝚫 = qψ⁻¹² 이다."
   - ref: rose-introduction-modular-forms
-    loc: "1.1절, Definition 3 뒤의 글, p.6"
+    loc: "1.2절 Basic definitions, Definition 3 뒤의 글, p.6"
     checked: original
     note: "q⁷ 의 계수 −16744 까지의 전개를 적는다. (3)의 처음 일곱 값과 같다."
   - ref: stein-modular-forms
-    loc: "2.1.1절 The Cusp Form ∆, Remark 2.5, p.15; 2.4절 Hecke Operators, Example 2.35, p.25"
+    loc: "2.1.1절 The Cusp Form ∆, Remark 2.5, p.15; 2.4절 Hecke Operators, Example 2.35, p.25; 2.6절 Fast Computation of Fourier Coefficients, p.29"
     checked: original
-    note: "Remark 2.5 는 프로그램으로 셈한 q⁵ 의 계수까지를 적는다. Example 2.35 는 𝚫 의 n번째 계수를 주는 함수를 라마누잔 함수 τ(n) 이라 부른다."
+    note: "Remark 2.5 는 프로그램으로 셈한 q⁵ 의 계수까지를 적는다. Example 2.35 는 𝚫 의 n번째 계수를 주는 함수를 라마누잔 함수 τ(n) 이라 부른다. 같은 예는 m, n 이 서로소이면 τ(nm) = τ(n)τ(m) 이라는 것도 적는다. 2.6절은 q⁶ 의 계수 −6048 까지를 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

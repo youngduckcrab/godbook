@@ -11,13 +11,13 @@ requires: [theta-function-on-upper-half-plane, theta-transformation-formula, the
 proof: full
 sources:
   - ref: eastwood-moore-four-squares
-    loc: "8절 Theorem 4 와 그 증명, p.14"
+    loc: "7절 The normal distribution, (14), p.14; 8절 Theorem 4 와 그 증명, p.14"
     checked: original
-    note: "(1)과 증명의 근거이다. 출처의 θ(τ) 는 이 사이트의 𝚯(2τ) 이고, 진술은 θ(−1/(4τ))⁴ = −4τ²θ(τ)⁴ 이다. z = 2τ 로 두면 (1)이다. 출처도 허수축에서 푸아송 합 공식으로 얻은 등식을 네제곱한 뒤 'analytic continuation' 으로 상반평면 전체에 넓힌다. 이 항목은 그 단계를 일치 정리로 적는다."
+    note: "(1)과 증명의 근거이다. 출처의 θ(τ) 는 이 사이트의 𝚯(2τ) 이고, 진술은 θ(−1/(4τ))⁴ = −4τ²θ(τ)⁴ 이다. z = 2τ 로 두면 (1)이다. 출처도 허수축에서 푸아송 합 공식으로 얻은 등식을 네제곱한 뒤 'analytic continuation' 으로 상반평면 전체에 넓힌다. 이 항목은 그 단계를 일치 정리로 적는다. 그 허수축의 등식이 7절의 (14)이다."
   - ref: cohen-introduction-modular-forms
-    loc: "6.3절, p.45"
+    loc: "1.1절 Fourier Series, Corollary 1.3, p.2–3; 6.3절, p.45; 6.5절 Modular Forms with Characters, p.48–49"
     checked: original
-    note: "출처는 네제곱하기 전의 식 θ(−1/(4τ)) = (2τ/i)^(1/2) θ(τ) 를 적고, 제곱근은 'principal determination' 을 쓰며 그것이 불편하면 모두 제곱하면 된다고 한다. 이어서 θ⁴ 과 θ^(4m) 이 무게 2 와 2m 의 형식이라고 적는다. (2)의 지수 4m 은 이것에 대응한다."
+    note: "출처는 네제곱하기 전의 식 θ(−1/(4τ)) = (2τ/i)^(1/2) θ(τ) 를 적고, 제곱근은 'principal determination' 을 쓰며 그것이 불편하면 모두 제곱하면 된다고 한다. 이어서 θ⁴ 과 θ^(4m) 이 무게 2 와 2m 의 형식이라고 적는다. (2)의 지수 4m 은 이것에 대응한다. Corollary 1.3 은 허수축의 등식이다. 6.5절은 θ² 의 변환식을 군 Γ₀(4) 에서 따로 적으며, 부호 (−1)^((d−1)/2) 가 붙는다."
   - ref: mathlib4-fourier-gamma
     loc: "jacobiTheta_S_smul (Mathlib/NumberTheory/ModularForms/JacobiTheta/OneVariable.lean:43–53)"
     checked: original

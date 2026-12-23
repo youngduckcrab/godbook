@@ -11,17 +11,21 @@ summary: "𝚫(−1/z) = z¹²𝚫(z) 이고 𝚫 는 무게 12 인 첨점 형�
 requires: [definition-of-pi, complex-field, power-of-a-complex-number, complex-derivative, complex-derivative-rules, zero-derivative-on-a-region, upper-half-plane, modular-group-is-a-free-product, two-generators-of-sl2z, moebius-action-on-upper-half-plane, q-expansion, operations-on-q-expansions, modular-form, products-of-modular-forms, weight-two-eisenstein-series, transformation-of-weight-two-eisenstein-series, modular-discriminant]
 sources:
   - ref: mathlib4-modular-forms
-    loc: "Mathlib/NumberTheory/ModularForms/Discriminant.lean:72–107 (logDeriv_eta_comp_eq_logDeriv_csqrt_eta, eta_comp_eqOn_const_mul_csqrt_eta), 130–148 (eta_comp_eq_csqrt_I_inv, discriminant_S_invariant), 248 (CuspForm.discriminant)"
+    loc: "Mathlib/NumberTheory/ModularForms/Discriminant.lean:72–105 (logDeriv_eta_comp_eq_logDeriv_csqrt_eta, eta_comp_eqOn_const_mul_csqrt_eta), 130–148 (eta_comp_eq_csqrt_I_inv, discriminant_S_invariant), 248 (CuspForm.discriminant)"
     checked: original
     note: "증명의 길을 여기에서 가져왔다. 출처는 에타 함수 η(−1/z) 와 √z·η(z) 의 로그 도함수가 𝐄₂ 의 변환식 때문에 같다는 것을 보이고, 상수를 z = i 에서 정한 뒤 24제곱한다. 이 항목은 𝚫 의 로그 도함수에 바로 같은 논법을 써서 제곱근을 거치지 않는다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.6절, Theorem 3.21 의 증명의 뒷부분, p.21–22"
+    loc: "3.6절, Theorem 3.21 의 증명의 뒷부분, p.21–22; 3.7절 Product Expansions and the Dedekind Eta Function, p.23"
     checked: original
-    note: "출처도 곱 R(τ) 의 로그 도함수와 𝐄₂ 의 변환식을 견주어 적분한다. 아무 γ 에서 한꺼번에 견주고, 적분 상수가 1 인 까닭은 따로 적지 않는다. 이 항목은 S 에서만 견주고 z = i 를 넣어 상수를 정한다."
+    note: "출처도 곱 R(τ) 의 로그 도함수와 𝐄₂ 의 변환식을 견주어 적분한다. 아무 γ 에서 한꺼번에 견주고, 적분 상수가 1 인 까닭은 따로 적지 않는다. 이 항목은 S 에서만 견주고 z = i 를 넣어 상수를 정한다. 3.7절은 η 의 변환식에 남는 상수를 η(i) ≠ 0 이라는 것과 τ = i 를 넣는 것으로 정한다. 이 항목이 상수를 정하는 방법과 같다."
   - ref: stein-modular-forms
     loc: "2.1.1절 The Cusp Form ∆, p.14–15"
     checked: original
     note: "출처는 (60G₄)³ − 27(140G₆)² 이 무게가 12 이고 상수항이 0 이라는 것으로 첨점 형식임을 보인다."
+  - ref: rose-introduction-modular-forms
+    loc: "1.2절 Basic definitions, Definition 3 과 그 앞의 글, p.6"
+    checked: original
+    note: "출처는 E₄³ 과 E₆² 이 모두 무게 12 이고 상수항이 같다는 것으로 (E₄³ − E₆²)/1728 이 첨점 형식이라 하고, 이 함수를 판별식으로 정의한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,9 @@ summary: "무게 k 인 첨점 형식은 모두 모듈러 판별식 𝚫 에 무�
 requires: [complex-finite-sum, dimension-over-a-field, basis-over-a-field, span-and-independence-over-a-field, linear-maps-over-a-field, upper-half-plane, q-expansion, operations-on-q-expansions, modular-form, products-of-modular-forms, weight-zero-modular-forms-are-constant, modular-discriminant, discriminant-is-a-cusp-form, ramanujan-tau-function, eisenstein-series-examples, q-expansion-of-eisenstein-series]
 sources:
   - ref: stein-modular-forms
-    loc: "2.2절 Structure Theorem for Level 1 Modular Forms, Theorem 2.14, p.18"
+    loc: "2.2절 Structure Theorem for Level 1 Modular Forms, Theorem 2.14, p.18; 2.3절 The Miller Basis, Example 2.22, p.21"
     checked: original
-    note: "(1)의 근거이다. 출처의 진술은 'Multiplication by ∆ defines an isomorphism' 이고, 전사라는 것을 f/∆ 로 보이는 것도 같다. ∆ 에 영점이 없고 ∞ 에서의 영점이 단순하다는 것을 출처는 영점의 개수 공식(Theorem 2.11)에서 얻는다. 이 항목은 𝚫 를 지수함수로 정의했으므로 그 공식을 쓰지 않는다."
+    note: "(1)의 근거이다. 출처의 진술은 'Multiplication by ∆ defines an isomorphism' 이고, 전사라는 것을 f/∆ 로 보이는 것도 같다. ∆ 에 영점이 없고 ∞ 에서의 영점이 단순하다는 것을 출처는 영점의 개수 공식(Theorem 2.11)에서 얻는다. 이 항목은 𝚫 를 지수함수로 정의했으므로 그 공식을 쓰지 않는다. Example 2.22 의 k = 24 의 둘째 기저 원소는 ∆² 이다. 확인 질문 '$g \\in \\mathbf{S}_{24}$이고 $q$의 계수가 $0$이면 $g$는 어떤 함수인가?' 의 답에 나오는 형식이다."
   - ref: mathlib4-modular-forms
     loc: "Mathlib/NumberTheory/ModularForms/LevelOne/DimensionFormula.lean:50–111 (ofMulDiscriminant, divByDiscriminant_slash_eq, discriminantEquiv, cuspForm_eq_discriminant_mul), 133 (qExpansion_eq_qExpansion_discriminant_mul), 164–168 (CuspForm.rank_eq_one_of_weight_eq_twelve, CuspForm.exists_smul_discriminant_of_weight_eq_twelve)"
     checked: original
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "(1)과 같은 진술이다. 무게를 k 에서 k + 12 로 적는다. 본문은 증명을 연습문제로 남기고, 연습문제 3 이 그것이다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.2절 Basic Results, Corollary 3.7, p.12"
+    loc: "3.2절 Basic Results, Corollary 3.7, p.12; 5.1절 Euler Products, p.34 와 Exercise 5.1, p.34"
     checked: original
-    note: "출처는 첨점 형식 전체가 ∆ 의 배수라는 것을 S∗(Γ) = ∆M∗(Γ) 로 적고, ∆ 를 1차원 공간 S₁₂(Γ) 의 원소 가운데 푸리에 전개가 q 로 시작하는 것으로 정한다. 곧 (4)가 출처에서는 ∆ 의 정의에 쓰인다."
+    note: "출처는 첨점 형식 전체가 ∆ 의 배수라는 것을 S∗(Γ) = ∆M∗(Γ) 로 적고, ∆ 를 1차원 공간 S₁₂(Γ) 의 원소 가운데 푸리에 전개가 q 로 시작하는 것으로 정한다. 곧 (4)가 출처에서는 ∆ 의 정의에 쓰인다. 5.1절은 k = 12, 16, 18, 20, 22, 26 에서 S_k 가 ∆E_{k−12} 로 생성된다고 적는다(E₀ = 1). k = 16 이면 예시 '무게 $16$인 첨점 형식 $\\mathbf{\\Delta}\\mathbf{E}_4$' 의 형식이다. Exercise 5.1 은 S₂₄ 가 ∆² 과 ∆E₄³ 으로 생성된다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

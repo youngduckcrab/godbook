@@ -15,17 +15,17 @@ sources:
     checked: original
     note: "(1)의 증명의 길을 여기에서 가져왔다. 𝚫 를 곱으로 먼저 정의해 두고, E₄³ − E₆² 이 첨점 형식이라는 것과 q 의 계수가 1728 이라는 것으로 등식을 얻는다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.4절 Fourier Expansions, p.17; 3.6절 The Ramanujan Delta Function, p.20 과 Exercise 3.20, p.20"
+    loc: "3.2절 Basic Results, p.12–13; 3.4절 Fourier Expansions, p.17; 3.6절 The Ramanujan Delta Function, p.20 과 Exercise 3.20, p.20; 3.9절 Modular Functions and Complex Multiplication, p.26, p.28"
     checked: original
-    note: "(1)의 등식의 근거이다. 3.6절은 이 등식으로 τ(n) 을 σ₃ 과 σ₅ 의 식으로 나타낼 수 있지만 계산하는 데 좋은 방법은 아니라고 적는다. Exercise 3.20 의 2 의 공식에 나오는 5σ₃(n) + 7σ₅(n) 은 (2)의 증명에 나오는 수와 같다."
+    note: "(1)의 등식의 근거이다. 3.6절은 이 등식으로 τ(n) 을 σ₃ 과 σ₅ 의 식으로 나타낼 수 있지만 계산하는 데 좋은 방법은 아니라고 적는다. Exercise 3.20 의 2 의 공식에 나오는 5σ₃(n) + 7σ₅(n) 은 (2)의 증명에 나오는 수와 같다. 3.2절은 ∆ 가 G₄³ 과 G₆² 의 일차결합이라는 것을 공간의 차원에서 먼저 말한다. Exercise 3.20 의 3 은 τ(n) 의 5 와 7 을 법으로 한 합동식이다. 3.9절은 j = E₄³/∆ 로 두고 j(i) = 1728, j((1 + i√3)/2) = 0 을 적는다. 앞의 것은 (3)의 첫째 식과 같은 사실이다."
   - ref: rose-introduction-modular-forms
     loc: "1.2절 Basic definitions, Definition 3, p.6"
     checked: original
     note: "출처는 (1)의 등식을 판별식의 정의로 삼고, 곱의 꼴과 같다는 것을 증명 없이 적는다. 이 사이트에서는 거꾸로 (1)이 정리이다."
   - ref: stein-modular-forms
-    loc: "2.1.1절 The Cusp Form ∆, p.14–15; 2.3절 The Miller Basis, Lemma 2.20 의 증명, p.20–21"
+    loc: "2.1.1절 The Cusp Form ∆, p.14–15; 2.3절 The Miller Basis, Lemma 2.20 의 증명, p.20–21; 2.5절 Computing Hecke Operators, Example 2.38, p.26–27"
     checked: original
-    note: "출처는 ∆ 를 G₄ 와 G₆ 의 식으로 정의한다. Lemma 2.20 의 증명은 ∆ 의 계수가 정수라는 것을 쓴다."
+    note: "출처는 ∆ 를 G₄ 와 G₆ 의 식으로 정의한다. Lemma 2.20 의 증명은 ∆ 의 계수가 정수라는 것을 쓴다. Example 2.38 은 상수항을 1 로 맞춘 E₄ 와 E₆ 으로 1 + 720q + 179280q² + ⋯ 과 q − 24q² + ⋯ 을 셈한다. 예시 '$q^2$과 $q^3$의 계수로 셈한 $\\boldsymbol{\\tau}(2)$와 $\\boldsymbol{\\tau}(3)$' 의 앞부분과 같은 셈이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,21 +11,25 @@ requires: [upper-half-plane, absolutely-summable-complex-function, sum-of-nonneg
 proof: full
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "6.3절, p.45; 6.3절 Exercise 6.6, pp.45–46; 6.5절, p.50; 6.7절, p.51"
+    loc: "1.1절 Fourier Series, Corollary 1.3, p.2–3; 6.3절, p.45; 6.3절 Exercise 6.6, pp.45–46; 6.5절, p.50; 6.7절, p.51"
     checked: original
-    note: "정의와 (2), (3), (6)의 근거이다. 출처는 상반평면의 τ 에서 θ(τ) = Σ_{n∈ℤ} q^(n²), q = exp(2πiτ) 로 정한다. 이 항목의 𝚯 로 쓰면 θ(τ) = 𝚯(2τ) 이다. 출처의 T(a) = θ(ia/2) 는 (2)이고, θ(τ + 1) = θ(τ) 는 (3)이다. Exercise 6.6 은 r₄(n) 을 'the number of representations of n as a sum of 4 squares (in Z, all permutations counted)' 라 하고 θ⁴ 의 푸리에 전개에서 그 식을 구하게 하며, r₈(n) 을 θ⁸ 의 n번째 푸리에 계수로 쓴다. p.50 은 r₂(n) 을 n 을 두 제곱수의 합으로 쓰는 방법의 개수라 하고, p.51 은 정수의 쌍 (x, y) 에 대한 q^(x² + y²) 의 합이 θ² 이라고 적는다. 뒤의 것이 (6)의 s = 2 인 경우이다."
+    note: "정의와 (2), (3), (6)의 근거이다. 출처는 상반평면의 τ 에서 θ(τ) = Σ_{n∈ℤ} q^(n²), q = exp(2πiτ) 로 정한다. 이 항목의 𝚯 로 쓰면 θ(τ) = 𝚯(2τ) 이다. 출처의 T(a) = θ(ia/2) 는 (2)이고, θ(τ + 1) = θ(τ) 는 (3)이다. Exercise 6.6 은 r₄(n) 을 'the number of representations of n as a sum of 4 squares (in Z, all permutations counted)' 라 하고 θ⁴ 의 푸리에 전개에서 그 식을 구하게 하며, r₈(n) 을 θ⁸ 의 n번째 푸리에 계수로 쓴다. p.50 은 r₂(n) 을 n 을 두 제곱수의 합으로 쓰는 방법의 개수라 하고, p.51 은 정수의 쌍 (x, y) 에 대한 q^(x² + y²) 의 합이 θ² 이라고 적는다. 뒤의 것이 (6)의 s = 2 인 경우이다. T(a) 는 Corollary 1.3 에서 정한 함수이고, 그 등식 T(1/a) = a^(1/2)T(a) 를 출처는 'historically the first example of modularity' 라 적는다."
   - ref: eastwood-moore-four-squares
     loc: "1절 (1)과 (2), p.2; 8절, p.14; 8절 Corollary 2 의 증명, p.15"
     checked: original
     note: "출처는 p.2 에서 θ(q) = Σ_{n∈ℤ} q^(n²) 을 형식적 멱급수로 두고 네제곱의 계수를 네 제곱수의 합으로 쓰는 방법의 개수와 잇는다. p.14 에서 q = exp(2πiτ) 를 넣어 τ 의 정칙함수로 본다. (6)의 둘째 등식의 s = 4 인 경우에 해당하는 전개 1 − 8q + 24q² − 32q³ + ⋯ 이 Corollary 2 의 증명(p.15)에 있다."
   - ref: rose-introduction-modular-forms
-    loc: "Remark 7, p.8"
+    loc: "1.2절 Basic definitions, Remark 7, p.8"
     checked: original
     note: "출처는 격자 Λ 의 세타 함수를 q^(λ·λ/2) 의 합으로 정하고, q = exp(2πiτ) 로 둔다. Λ = ℤ 이면 이 항목의 𝚯(τ) 이다. 출처는 이 경우의 전개를 1 + 2q^(1/2) + 2q + 2q^(3/2) + ⋯ 로 인쇄했는데, 정의대로 쓰면 지수는 n²/2 이므로 1 + 2q^(1/2) + 2q² + 2q^(9/2) + ⋯ 이다."
   - ref: mathlib4-fourier-gamma
     loc: "jacobiTheta, jacobiTheta_two_add, norm_exp_mul_sq_le, jacobiTheta_eq_tsum_nat, norm_jacobiTheta_sub_one_le, differentiableAt_jacobiTheta (Mathlib/NumberTheory/ModularForms/JacobiTheta/OneVariable.lean:29, 34–35, 55–69, 84–87, 90–109, 121–124)"
     checked: original
     note: "출처의 jacobiTheta 는 이 항목의 𝚯 와 같은 식으로 정한 함수이다. (1)의 크기, 1 부터의 급수, 정칙이라는 것과 (3)이 이 줄들에 있다. 출처는 1 을 뺀 값의 크기를 2/(1 − exp(−π Im τ))·exp(−π Im τ) 로 어림한다. (7)의 상수는 𝖳(c) 로 적은 다른 꼴이다."
+  - ref: stein-modular-forms
+    loc: "1.5절 Applications of Modular Forms, (10) Lattices, p.11"
+    checked: original
+    note: "짝수 유니모듈러 격자 L 의 세타 급수를 q^(λ·λ) 의 합으로 정하고, q^m 의 계수가 길이의 제곱이 m 인 격자점의 개수라고 적는다. (6)의 r_s(n) 은 격자 ℤˢ 에서 같은 것을 센다. ℤˢ 에는 길이의 제곱이 1 인 점이 있으므로 출처가 말하는 짝수 격자는 아니다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

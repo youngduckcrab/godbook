@@ -11,9 +11,9 @@ summary: "약수의 세제곱의 합, 다섯제곱의 합, 일곱제곱의 합, 
 requires: [divisibility, even-and-odd, complex-finite-sum, divisor-power-sums, q-expansion, operations-on-q-expansions, modular-form, q-expansion-of-eisenstein-series, eisenstein-series-examples, modular-discriminant, cusp-forms-are-multiples-of-discriminant, modular-forms-of-small-weight]
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "3.4절 Fourier Expansions, p.17, Exercise 3.14, p.17"
+    loc: "2절 Elliptic Functions, Proposition 2.4 와 그 뒤의 글, p.8; 3.4절 Fourier Expansions, p.17, Exercise 3.14, p.17"
     checked: original
-    note: "(1)의 진술과 증명의 근거이다. 출처는 σ₃(0) = 1/240 이라는 약속을 두고 곱의 계수를 한 줄로 적으며, 모듈러 형식을 쓰지 않고 직접 증명하는 것은 어렵지만 불가능하지는 않다고 적는다. Exercise 3.14 는 E₁₀ = E₄E₆ 으로 σ₉ 의 비슷한 식을 찾으라는 문제이고, 답이 (2)이다."
+    note: "(1)의 진술과 증명의 근거이다. 출처는 σ₃(0) = 1/240 이라는 약속을 두고 곱의 계수를 한 줄로 적으며, 모듈러 형식을 쓰지 않고 직접 증명하는 것은 어렵지만 불가능하지는 않다고 적는다. Exercise 3.14 는 E₁₀ = E₄E₆ 으로 σ₉ 의 비슷한 식을 찾으라는 문제이고, 답이 (2)이다. p.8 의 G₈ = 3G₄²/7 과 G₁₀ = 5G₄G₆/11 은 ℘ 함수의 미분방정식에서 얻은 것이고, 상수항을 1 로 맞추면 (1)과 (2)의 증명에 쓰는 두 등식이다."
   - ref: rose-introduction-modular-forms
     loc: "1.2절 Basic definitions, Proposition 5, p.8"
     checked: original

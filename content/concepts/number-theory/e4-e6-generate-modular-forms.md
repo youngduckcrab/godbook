@@ -11,17 +11,17 @@ summary: "0 이상인 짝수 k 에서 4a + 6b = k 인 0 이상인 정수의 쌍 
 requires: [strong-induction, even-and-odd, divisibility, finite-set, number-of-elements-is-unique, disjoint-union-count, complex-finite-sum, power-of-a-complex-number, complex-polynomial-function, growth-of-complex-polynomial, vector-space-over-a-field, span-and-independence-over-a-field, basis-over-a-field, dimension-over-a-field, upper-half-plane, q-expansion, operations-on-q-expansions, modular-form, products-of-modular-forms, q-expansion-of-eisenstein-series, eisenstein-series-examples, modular-discriminant, discriminant-is-a-cusp-form, cusp-forms-are-multiples-of-discriminant, modular-forms-of-small-weight, dimension-of-spaces-of-modular-forms, discriminant-from-e4-and-e6]
 sources:
   - ref: stein-modular-forms
-    loc: "2.2절 Structure Theorem for Level 1 Modular Forms, Theorem 2.17, Example 2.19, p.19–20; 2.3절 The Miller Basis, Lemma 2.20 의 증명, Remark 2.21, p.20–21"
+    loc: "2.2절 Structure Theorem for Level 1 Modular Forms, Theorem 2.17, Example 2.19, p.19–20; 2.3절 The Miller Basis, Lemma 2.20 의 증명, Remark 2.21, p.20–21, Remark 2.25, p.22; 2.8절 Exercises, 연습문제 2.6, p.33"
     checked: original
-    note: "(2)의 진술의 근거이고, 상수항을 맞춘 단항식을 빼고 ∆ 로 나누는 귀납도 같다. 일차독립은 길이 다르다. 출처는 관계식을 G₆ 의 거듭제곱으로 나누어 G₄³/G₆² 이 상수가 된다는 모순을 얻고, 이 항목은 쌍의 개수가 차원과 같다는 것으로 끝낸다. Example 2.19 는 M₂₄ 의 기저 E₄⁶, E₄³E₆², E₆⁴ 의 처음 계수를 적는다. Lemma 2.20 의 증명도 𝚫 의 거듭제곱에 𝐄₄ 와 𝐄₆ 의 거듭제곱을 곱해 시작하는 차수가 서로 다른 기저를 만드는데, 𝐄₆² 을 쓰고 첨점 형식의 공간에서 한다. (4)는 𝐄₄³ 을 쓴다. Remark 2.21 은 계수가 모두 정수인 형식이 그 기저의 정수 계수 일차결합이라는 말이고, 둘째 확인 질문의 뒷부분과 닮았다."
+    note: "(2)의 진술의 근거이고, 상수항을 맞춘 단항식을 빼고 ∆ 로 나누는 귀납도 같다. 일차독립은 길이 다르다. 출처는 관계식을 G₆ 의 거듭제곱으로 나누어 G₄³/G₆² 이 상수가 된다는 모순을 얻고, 이 항목은 쌍의 개수가 차원과 같다는 것으로 끝낸다. Example 2.19 는 M₂₄ 의 기저 E₄⁶, E₄³E₆², E₆⁴ 의 처음 계수를 적는다. Lemma 2.20 의 증명도 𝚫 의 거듭제곱에 𝐄₄ 와 𝐄₆ 의 거듭제곱을 곱해 시작하는 차수가 서로 다른 기저를 만드는데, 𝐄₆² 을 쓰고 첨점 형식의 공간에서 한다. (4)는 𝐄₄³ 을 쓴다. Remark 2.21 은 계수가 모두 정수인 형식이 그 기저의 정수 계수 일차결합이라는 말이고, 둘째 확인 질문의 뒷부분과 닮았다. Remark 2.25 는 형식을 E₄ 와 E₆ 의 다항식으로 쓸 때 Lemma 2.20 의 증명에 나오는 기저로 계수를 q⁰ 부터 차례로 맞추라고 한다. 시작하는 차수가 서로 다른 기저를 쓴다는 점이 (4)와 같다. 연습문제 2.6 이 무게 28 의 예이다."
   - ref: mathlib4-modular-forms
     loc: "Mathlib/NumberTheory/ModularForms/LevelOne/GradedRing.lean:161 (exists_mem_range_coeff_zero_eq_one), 179 (directSum_of_mem_range), 200 (evalE₄E₆_surjective), 282–347 (나머지를 쓰는 보조정리들), 349 (evalE₄E₆_injective), 360 (algebraicIndependent_E₄_E₆)"
     checked: original
     note: "생성한다는 것의 증명이 같다. (3)의 뒷문장은 출처의 algebraicIndependent_E₄_E₆ 과 같은 내용이다. 출처는 두 변수의 다항식을 (X₀³ − X₁²)/1728 로 나눈 나머지를 써서 직접 증명하고, 이 항목은 (2)와 무게가 다른 형식의 합에 관한 문장에서 얻는다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.2절 Basic Results, Corollary 3.7, p.12; 3.4절 Fourier Expansions, p.17"
+    loc: "2절 Elliptic Functions, Proposition 2.4 뒤의 글, p.8; 3.2절 Basic Results, Corollary 3.7, p.12; 3.4절 Fourier Expansions, p.17"
     checked: original
-    note: "출처는 (2)를 M∗(Γ) = C[G₄, G₆] 으로 적는다. 예 '$\\mathbf{E}_{12}$를 $\\mathbf{E}_4^3$과 $\\mathbf{E}_6^2$으로'의 등식은 p.17 에 있다."
+    note: "출처는 (2)를 M∗(Γ) = C[G₄, G₆] 으로 적는다. 예 '$\\mathbf{E}_{12}$를 $\\mathbf{E}_4^3$과 $\\mathbf{E}_6^2$으로'의 등식은 p.17 에 있다. p.8 은 ℘ 함수의 미분방정식에서 얻은 점화식으로 G₁₂ = (18G₄³ + 25G₆²)/143 을 적고, G_{2k} 가 G₄ 와 G₆ 의 유리수 계수 다항식이라고 말한다. 같은 예를 다른 길로 얻은 것이다."
   - ref: rose-introduction-modular-forms
     loc: "1.2절 Basic definitions, Theorem 2, p.7–8; 1.6절 Exercises, 연습문제 4, p.21"
     checked: original

@@ -11,21 +11,21 @@ summary: "𝐄₂ 를 1 − 24Σσ₁(n)qⁿ 으로 정하고 𝐆₂ = (π²/3)
 requires: [harmonic-series-diverges, definition-of-pi, complex-field, complex-conjugate, modulus-of-complex-number, power-of-a-complex-number, complex-exponential-function, complex-series, absolute-convergence-of-complex-series, absolutely-summable-complex-function, lipschitz-formula, zeta-at-even-integers, divisor-functions, divisor-power-sums, upper-half-plane, lattice-lower-bound, q-expansion]
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "3.6절 The Ramanujan Delta Function, Definition 3.22 와 그 앞, p.20–21; Exercise 3.24, p.21"
+    loc: "3.4절 Fourier Expansions, Exercise 3.15 의 1, p.17; 3.6절 The Ramanujan Delta Function, Definition 3.22 와 그 앞, p.20–21; Exercise 3.24, p.21"
     checked: original
-    note: "𝐄₂ 의 정의가 Definition 3.22 이고, 상수 2ζ(2) = π²/3 도 출처에 있다. 출처는 합의 차례를 다루는 대신 헤케의 수렴 인자 |mτ + n|^{−2s} 를 곱한 합의 s → 0 극한으로 G₂* 를 만든다. 이 항목은 수렴 인자를 쓰지 않고 합의 차례를 정해 더한다. Exercise 3.24 의 E₂(τ) = −24(−1/24 + Σ m/(q^{−m} − 1)) 은 (1)의 둘째 식을 다시 적은 것이다."
+    note: "𝐄₂ 의 정의가 Definition 3.22 이고, 상수 2ζ(2) = π²/3 도 출처에 있다. 출처는 합의 차례를 다루는 대신 헤케의 수렴 인자 |mτ + n|^{−2s} 를 곱한 합의 s → 0 극한으로 G₂* 를 만든다. 이 항목은 수렴 인자를 쓰지 않고 합의 차례를 정해 더한다. Exercise 3.24 의 E₂(τ) = −24(−1/24 + Σ m/(q^{−m} − 1)) 은 (1)의 둘째 식을 다시 적은 것이다. Exercise 3.15 의 1 은 Σσ_k(n)qⁿ = Σ nᵏqⁿ/(1 − qⁿ) 을 보이라는 문제이고, k = 1 이면 이 항목의 급수이다. 출처는 오른쪽을 'a Lambert series' 라 부른다."
   - ref: mathlib4-modular-forms
-    loc: "Mathlib/NumberTheory/ModularForms/EisensteinSeries/E2/Defs.lean:31–58 (e2Summand, G2, E2); E2/Summable.lean:54–103 (G2_partial_sum_eq, G2_eq_tsum_cexp, E2_eq_tsum_cexp), 170–193 (aux_sum_Ico_S_identity, tendsto_double_sum_S_act, tsum_symmetricIco_tsum_eq_S_act)"
+    loc: "Mathlib/NumberTheory/ModularForms/EisensteinSeries/E2/Defs.lean:31–58 (e2Summand, G2, E2); E2/Summable.lean:54–103 (G2_partial_sum_eq, G2_eq_tsum_cexp, E2_eq_tsum_cexp), 170–195 (aux_sum_Ico_S_identity, tendsto_double_sum_S_act, tsum_symmetricIco_tsum_eq_S_act)"
     checked: original
     note: "출처는 G2 를 n 에 대해 먼저 더한 합을 m 에 대해 [−N, N] 에서 더한 극한으로 정의하고 q 의 급수를 정리로 얻는다. 이 항목은 거꾸로 q 의 급수로 정의한다. (2)가 두 정의가 같다는 것이고, m = 0 인 항의 합 2ζ(2) 와 m, −m 의 짝을 쓰는 것이 같다. (3)은 tsum_symmetricIco_tsum_eq_S_act 에 해당한다. 출처는 m = 0 인 항도 안쪽 합에 넣고, 이 항목은 그 항들의 합 π²/3 을 따로 적는다."
   - ref: eastwood-moore-four-squares
-    loc: "10절 The Ramanujan ODE, (21), p.17; 2절 Theorem 1, p.3–4"
+    loc: "10절 The Ramanujan ODE, (21), p.17, Lemma 5 뒤의 글, p.23; 2절 Theorem 1, p.3–4"
     checked: original
-    note: "출처의 L(q) 가 𝐄₂ 이다. Theorem 1 은 증명에서 쓰는 1/(z + n)² 의 합의 공식이다."
+    note: "출처의 L(q) 가 𝐄₂ 이다. Theorem 1 은 증명에서 쓰는 1/(z + n)² 의 합의 공식이다. p.23 의 L(τ) − L(τ + 1/2) = −48(q + 4q³ + 6q⁵ + ⋯) 은 확인 질문 '$\\mathbf{E}_2(z + \\tfrac12)$의 $q$-전개는 무엇인가?' 의 함수를 쓴 식이다."
   - ref: rose-introduction-modular-forms
-    loc: "Remark 5, p.5; Remark 8, p.10"
+    loc: "1.2절 Basic definitions, Remark 4, p.3–4, Proposition 1 과 그 앞의 글, p.4–5, Remark 5, p.5; 1.3절 Quasi-modular forms, Remark 8, p.10"
     checked: original
-    note: "Remark 5 가 E₂ 의 q-전개를 적는다. Remark 8 은 절대수렴하지 않는 이중 급수의 차례를 바꾸는 데서 변환식의 남는 항이 나온다고 말한다."
+    note: "Remark 5 가 E₂ 의 q-전개를 적는다. Remark 8 은 절대수렴하지 않는 이중 급수의 차례를 바꾸는 데서 변환식의 남는 항이 나온다고 말한다. Proposition 1 의 푸리에 전개는 k ≥ 1 에서, 곧 무게 2 에서도 성립한다고 p.4 에 적혀 있다. Remark 4 는 합의 차례를 바꾸려면 절대수렴해야 하고 그것은 k > 1 일 때뿐이라고 말한다. 반례 '모든 쌍에서 한꺼번에 더하기' 와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

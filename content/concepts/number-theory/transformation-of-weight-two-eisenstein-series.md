@@ -15,17 +15,21 @@ sources:
     checked: original
     note: "증명의 길을 여기에서 가져왔다. 망원 꼴의 항을 빼서 절대합가능한 이중합으로 바꾸고, 빼 놓은 항의 두 차례의 합 0 과 −2πi/z 를 코탄젠트의 급수로 구하는 것이 같다. 출처는 망원 꼴의 항을 1/(mz + n) − 1/(mz + n + 1) 로 잡고 m = 0 인 항도 함께 다루어 두 점에서 보정하는 항 δ 를 둔다. 이 항목은 1/(mz + n − 1) − 1/(mz + n) 을 쓰고 m = 0 인 항을 미리 떼어 보정하지 않는다. (3)의 증명에 쓰는 c/(cz + d) 의 곱셈 규칙은 출처의 D2_mul 이다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.6절, Proposition 3.23, p.21; Exercise 3.26 의 2 와 5, p.22"
+    loc: "3.4절, Exercise 3.15 의 4, p.18; 3.6절, Proposition 3.23, p.21; Exercise 3.26 의 2 와 5, p.22; 6.3절 Examples of Modular Forms on Subgroups, p.45"
     checked: original
-    note: "(3)의 식이 이 명제의 둘째 식이다. 출처는 E₂*(τ) = E₂(τ) − 3/(π Im τ) 가 무게 2 의 등식을 정확히 만족한다는 것을 헤케의 수렴 인자로 얻고, 거기서 (3)을 이끌어 낸다. Exercise 3.26 의 5 는 Σ m/(e^{2πm} − 1) = 1/24 − 1/(8π) 이고, 이것은 (4)의 𝐄₂(i) = 3/π 와 같은 사실이다. 확인 질문의 h 는 Exercise 3.26 의 2 가 다루는 함수에서 F = E₂, N = 2 로 둔 것의 −1 배이고, 남는 항이 지워진다는 결론도 같다."
+    note: "(3)의 식이 이 명제의 둘째 식이다. 출처는 E₂*(τ) = E₂(τ) − 3/(π Im τ) 가 무게 2 의 등식을 정확히 만족한다는 것을 헤케의 수렴 인자로 얻고, 거기서 (3)을 이끌어 낸다. Exercise 3.26 의 5 는 Σ m/(e^{2πm} − 1) = 1/24 − 1/(8π) 이고, 이것은 (4)의 𝐄₂(i) = 3/π 와 같은 사실이다. 확인 질문의 h 는 Exercise 3.26 의 2 가 다루는 함수에서 F = E₂, N = 2 로 둔 것의 −1 배이고, 남는 항이 지워진다는 결론도 같다. Exercise 3.15 의 4 는 같은 합 Σ n/(e^{2πn} − 1) 을 Proposition 3.23 으로 구하라는 문제이다. 6.3절은 N·E₂(Nτ) − E₂(τ) 가 군 Γ₀(N) 의 무게 2 인 형식이라고 적고, N = 2 이면 확인 질문의 h 이다."
   - ref: eastwood-moore-four-squares
-    loc: "10절, Theorem 9 와 그 증명, (30), p.20–22"
+    loc: "10절, Theorem 9 와 그 증명, (30), p.20–22; Corollary 3, p.22"
     checked: original
-    note: "(3)과 같은 식이다(6/(πi) = 12/(2πi)). 출처는 이계 미분방정식의 해공간에 SL₂(ℤ) 가 작용하는 꼴을 써서 증명한다."
+    note: "(3)과 같은 식이다(6/(πi) = 12/(2πi)). 출처는 이계 미분방정식의 해공간에 SL₂(ℤ) 가 작용하는 꼴을 써서 증명한다. Corollary 3 의 증명은 L(τ) 와 L(τ + 1/2) 의 변환식을 빼서 남는 항을 지운다. 두 함수를 빼서 남는 항을 없앤다는 점이 확인 질문의 h 와 같다."
   - ref: rose-introduction-modular-forms
-    loc: "1.3절 Quasi-modular forms, Proposition 6, p.9; Remark 8, p.10"
+    loc: "1.3절 Quasi-modular forms, Proposition 6, p.9; Remark 8, p.10; 1.4절 Applications of Modular forms, Example 1, p.13; 1.6절 Exercises, 연습문제 6, p.21"
     checked: original
-    note: "출처는 𝚫 가 무게 12 의 등식을 만족한다는 것을 미분해 𝐄₂ 의 변환식을 얻는다. 출처의 식에는 남는 항이 12c/(cτ + d) 로 적혀 있고 1/(2πi) 가 없다. 증명이 쓰는 E₂ = (d/dτ) log Δ 에도 1/(2πi) 가 없다. Remark 8 은 절대수렴하지 않는 이중 급수의 차례를 바꾸어서도 이 식을 얻을 수 있다고 말하고, 이 항목이 그 길로 증명한다."
+    note: "출처는 𝚫 가 무게 12 의 등식을 만족한다는 것을 미분해 𝐄₂ 의 변환식을 얻는다. 출처의 식에는 남는 항이 12c/(cτ + d) 로 적혀 있고 1/(2πi) 가 없다. 증명이 쓰는 E₂ = (d/dτ) log Δ 에도 1/(2πi) 가 없다. Remark 8 은 절대수렴하지 않는 이중 급수의 차례를 바꾸어서도 이 식을 얻을 수 있다고 말하고, 이 항목이 그 길로 증명한다. Example 1 과 연습문제 6 은 E₂(τ) − 6i/Im τ 가 무게 2 의 등식을 만족한다고 적는다. 6i 를 2πi 로 나누면 3/π 이므로, 여기에서도 1/(2πi) 가 빠져 있다."
+  - ref: stein-modular-forms
+    loc: "5.3절 Explicit Basis for the Eisenstein Subspace, Theorem 5.8, p.88"
+    checked: original
+    note: "t > 1 이면 E₂(q) − tE₂(qᵗ) 가 M₂(Γ₀(t)) 의 모듈러 형식이라고 적는다. 출처의 E₂ 는 q 의 계수가 1 이 되게 맞춘 것이어서 𝐄₂ 의 −1/24 배이다. t = 2 이면 확인 질문의 h 의 1/24 배이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -13,7 +13,7 @@ sources:
   - ref: cohen-introduction-modular-forms
     loc: "3.6절, Theorem 3.21, p.20; 증명, p.20–22"
     checked: original
-    note: "(2)의 진술의 근거이다. 출처는 곱 R(τ) 에서 출발해 D(R)/R 이 E₂ 라는 것을 보이고, R 이 무게 12 의 첨점 형식이라는 것과 그 공간이 1차원이라는 것으로 Δ = R 을 얻는다. 이 항목의 Δ 는 처음부터 급수의 지수함수로 정했으므로, 로그를 더하는 셈만으로 같은 곱을 얻는다."
+    note: "(2)의 진술의 근거이다. 출처는 곱 R(τ) 에서 출발해 D(R)/R 이 E₂ 라는 것을 보이고, R 이 무게 12 의 첨점 형식이라는 것과 그 공간이 1차원이라는 것으로 Δ = R 을 얻는다. 이 항목의 Δ 는 처음부터 급수의 지수함수로 정했으므로, 로그를 더하는 셈만으로 같은 곱을 얻는다. D(R)/R 을 셈할 때 1/(1 − qⁿ) 을 기하급수로 펼쳐 Σ nqⁿ/(1 − qⁿ) 을 Σσ₁(n)qⁿ 으로 고치는 것은 (1)의 등식을 미분한 꼴에 해당한다."
   - ref: eastwood-moore-four-squares
     loc: "10절 The Ramanujan ODE, Lemma 3 뒤의 글, p.18"
     checked: original
@@ -27,9 +27,9 @@ sources:
     checked: original
     note: "(2)와 같은 진술이다. 증명은 다른 책을 가리킨다."
   - ref: rose-introduction-modular-forms
-    loc: "1.1절, Definition 3 뒤의 글, p.6"
+    loc: "1.2절 Basic definitions, Definition 3 뒤의 글, p.6; 1.6절 Exercises, 연습문제 5, p.21"
     checked: original
-    note: "곱 공식을 증명 없이 적고 에타 함수의 24제곱과 같다고 말한다."
+    note: "곱 공식을 증명 없이 적고 에타 함수의 24제곱과 같다고 말한다. 연습문제 5 의 힌트는 이 곱을 써서 E₂ 가 Δ 의 로그 도함수임을 보이라는 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

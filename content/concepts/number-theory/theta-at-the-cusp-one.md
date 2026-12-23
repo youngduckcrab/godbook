@@ -11,9 +11,9 @@ requires: [theta-function-on-upper-half-plane, theta-transformation-formula, the
 proof: full
 sources:
   - ref: eastwood-moore-four-squares
-    loc: "8절 Theorem 4 와 그 증명, p.14; 8절 Corollary 2 의 증명, p.15; 1절 (2), p.2"
+    loc: "6절 Automorphisms of the thrice-punctured sphere, (12), p.13; 8절 Theorem 4 와 그 증명, p.14; 8절 Corollary 2 의 증명, p.15; 10절의 끝, p.24; 1절 (2), p.2"
     checked: original
-    note: "허수축의 등식을 네제곱해 상반평면으로 넓히는 방법은 Theorem 4 의 증명과 같다. 출처의 θ(τ) 는 𝚯(2τ) 이므로 이 항목의 1 은 출처의 τ = 1/2 에 해당한다. 출처는 Corollary 2 의 증명에서 1/2 가까이의 θ⁴ 을 허수축 위의 값과 견주어 다룬다. 이 항목은 견주는 대신 (1)과 (3)의 식을 쓴다. 출처 (2)의 θ(q)⁴ − θ(−q)⁴ = 16(q + 4q³ + 6q⁵ + 8q⁷ + 13q⁹ + ⋯) 에 나오는 계수는 예시 '네제곱의 처음 몇 항' 의 계수와 같다."
+    note: "허수축의 등식을 네제곱해 상반평면으로 넓히는 방법은 Theorem 4 의 증명과 같다. 출처의 θ(τ) 는 𝚯(2τ) 이므로 이 항목의 1 은 출처의 τ = 1/2 에 해당한다. 출처는 Corollary 2 의 증명에서 1/2 가까이의 θ⁴ 을 허수축 위의 값과 견주어 다룬다. 이 항목은 견주는 대신 (1)과 (3)의 식을 쓴다. 출처 (2)의 θ(q)⁴ − θ(−q)⁴ = 16(q + 4q³ + 6q⁵ + 8q⁷ + 13q⁹ + ⋯) 에 나오는 계수는 예시 '네제곱의 처음 몇 항' 의 계수와 같다. 6절의 (12)는 τ 에 1/2 을 더하는 변환이 z 좌표의 1 과 ∞ 를 맞바꾼다고 적는다. 이 항목에서 1 을 더해 0 가까이의 식을 1 가까이로 옮기는 것과 같은 이동이다. p.24 는 θ(τ)⁴ − θ(τ + 1/2)⁴ 을 L(τ) − L(τ + 1/2) 의 상수배로 얻어 (2)를 마친다."
   - ref: cohen-introduction-modular-forms
     loc: "6.3절, p.45"
     checked: original

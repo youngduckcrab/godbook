@@ -15,17 +15,17 @@ sources:
     checked: original
     note: "(2)와 (4)의 증명의 길을 여기에서 가져왔다. 무게 2 에서 출처는 f² = c₄E₄, f³ = c₆E₆ 인 두 수를 두고 q 의 계수까지 견주어 f 의 전개가 0 임을 보인다. 이 항목은 상수항을 1 로 맞추어 𝐄₄³ = 𝐄₆² 이 된다는 모순으로 적는다. (1)은 길이 다르다. 출처는 무게가 0 이하인 형식의 절댓값이 최댓값을 갖는다는 것에서 상수함수임을 얻고, 이 항목은 f¹² 에 𝚫 의 거듭제곱을 곱해 무게 0 인 경우로 옮긴다."
   - ref: stein-modular-forms
-    loc: "2.2절 Structure Theorem for Level 1 Modular Forms, Proposition 2.13, Corollary 2.15, p.18"
+    loc: "2.2절 Structure Theorem for Level 1 Modular Forms, Proposition 2.13, Corollary 2.15, p.18; 9.4.1.2 Sturm’s Theorem, Theorem 9.18 의 증명, p.171"
     checked: original
-    note: "(1)–(5)의 진술의 근거이다. 출처는 무게가 음수이거나 2 인 경우를 영점의 개수 공식(Theorem 2.11)으로 보이고, 나머지는 이 항목처럼 ∆ 로 나누어 얻는다."
+    note: "(1)–(5)의 진술의 근거이다. 출처는 무게가 음수이거나 2 인 경우를 영점의 개수 공식(Theorem 2.11)으로 보이고, 나머지는 이 항목처럼 ∆ 로 나누어 얻는다. (1)의 증명에서 f¹² 에 ∆ 의 거듭제곱을 곱해 무게 0 으로 옮기는 것은 Theorem 9.18 의 증명에 나오는 f¹²·∆^{−k} 와 같은 장치이다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.2절 Basic Results, Corollary 3.7 뒤의 문단, p.12–13; 3.4절 Fourier Expansions, p.17"
+    loc: "3.2절 Basic Results, Theorem 3.5 뒤의 글, p.12, Corollary 3.7 뒤의 문단, p.12–13; 3.4절 Fourier Expansions, p.17; 3.9절 Modular Functions and Complex Multiplication, Exercise 3.32 의 3, p.27"
     checked: original
-    note: "무게 0, 2, 4, 6, 8, 10 의 공간의 목록과, 𝐄₈ = 𝐄₄², 𝐄₁₀ = 𝐄₄𝐄₆ 의 근거이다. 출처는 두 등식을 차원 공식의 따름으로 적는다."
+    note: "무게 0, 2, 4, 6, 8, 10 의 공간의 목록과, 𝐄₈ = 𝐄₄², 𝐄₁₀ = 𝐄₄𝐄₆ 의 근거이다. 출처는 두 등식을 차원 공식의 따름으로 적는다. 음의 무게의 모듈러 형식이 없다는 것은 영점의 개수 공식(Theorem 3.5)의 따름으로 적는다. E₁₄ = E₄²E₆ 은 Exercise 3.32 의 3 에 나온다."
   - ref: rose-introduction-modular-forms
     loc: "1.2절 Basic definitions, Proposition 4, p.7, Theorem 2 뒤의 문단과 Proposition 5, p.8, 그 절의 끝 문단, p.9"
     checked: original
-    note: "출처는 0 ≤ k < 12 의 차원의 표를 리만–로흐 정리로 설명하고, 상수항을 견주어 𝐄₈ = 𝐄₄², 𝐄₁₀ = 𝐄₄𝐄₆ 을 얻는다. 뒤의 논법은 (6)과 같다."
+    note: "출처는 0 ≤ k < 12 의 차원의 표를 리만–로흐 정리로 설명하고, 상수항을 견주어 𝐄₈ = 𝐄₄², 𝐄₁₀ = 𝐄₄𝐄₆ 을 얻는다. 뒤의 논법은 (6)과 같다. p.9 의 문단은 무게 12 를 이런 상황이 아닌 첫 경우로 든다. 반례 '상수항이 같은 무게 $12$의 두 형식' 의 두 형식은 p.6 에서 상수항이 같다고 적은 E₄³ 과 E₆² 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
