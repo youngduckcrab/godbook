@@ -5,10 +5,9 @@ summary: 자연수가 소수인지 알아내는 절차와 합성수의 인수를
 level: undergrad
 order: 60
 track: 대수
-requires: [language-of-math, number-theory-intro, number-theory-2, abstract-algebra, analysis-intro, riemann-integral, group-actions-and-sylow, polynomials-fields-and-galois, field-theory-2, combinatorics-and-graphs, ring-theory-2, analytic-number-theory-intro, elliptic-curves-intro, linear-algebra-2, linear-algebra-4, discrete-probability]
-status: in-progress
-planned_units:
-  - 정수의 인수분해
+requires: [language-of-math, number-theory-intro, number-theory-2, abstract-algebra, analysis-intro, riemann-integral, group-actions-and-sylow, polynomials-fields-and-galois, field-theory-2, combinatorics-and-graphs, ring-theory-2, analytic-number-theory-intro, elliptic-curves-intro, number-theory-3, linear-algebra, linear-algebra-2, linear-algebra-4, discrete-probability]
+status: complete
+planned_units: []
 ---
 
 $561$이 소수인지 알려면 작은 수로 하나씩 나누어 보면 됩니다. $3$으로 나누어지므로 금방 끝납니다. 그런데 수백 자리의 수라면 나누어 볼 수가 너무 많습니다. 이 강의는 인수를 하나도 찾지 않고도 합성수라는 것을 알아내는 방법, 소수라는 것을 증명하는 방법, 그리고 합성수의 인수를 실제로 찾는 방법을 다룹니다. 각 방법을 절차로 적고, 그 절차가 내놓는 답이 왜 맞는지를 정리로 증명합니다.

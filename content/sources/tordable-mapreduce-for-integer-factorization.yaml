@@ -1,0 +1,10 @@
+type: paper
+authors: [Javier Tordable]
+title: "MapReduce for Integer Factorization"
+edition: "arXiv:1001.0421v1"
+year: 2010
+url: https://arxiv.org/abs/1001.0421
+arxiv: "1001.0421"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "이차 체 인수분해를 분산 계산으로 구현하는 6쪽의 글이다. 이 사이트는 3절 Quadratic Sieve 와 3.1절 Finding Squares(pp.2–3: 제곱의 합동에서 인수를 얻는 것, 매끄러운 수의 지수를 법 2 로 줄인 벡터와 일차 종속으로 곱이 제곱수인 부분집합을 찾는 것)만 쓴다. 인쇄된 쪽 = PDF 쪽 이고(PDF 3쪽 머리에 '3' 이 찍혀 있다) loc 은 '<절 번호 제목>, p.<쪽>' 으로 적는다. 3.1절의 예는 'B = 4' 라고 적지만 실제로는 처음 네 소수 2, 3, 5, 7 의 지수 벡터를 쓴다. 이 사이트는 문장과 예를 옮기지 않고 방법의 길을 인용하는 데만 쓰며, 분산 계산과 실행 시간에 관한 내용은 쓰지 않는다. 2026-12-23 에 받은 PDF 의 sha256 은 5f38f3969bf6dd43ae1bebb78a103e6fc64a3a8d00a7d89d113c8ac80dd485e5 이다."

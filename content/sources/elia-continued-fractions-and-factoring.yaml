@@ -1,0 +1,10 @@
+type: paper
+authors: [Michele Elia]
+title: "Continued Fractions, Quadratic Fields, and Factoring: Some Computational Aspects"
+edition: "arXiv:2103.14861v1"
+year: 2021
+url: https://arxiv.org/abs/2103.14861
+arxiv: "2103.14861"
+access: open
+license: CC BY-SA 4.0
+note: "8쪽의 글로, √N 의 연분수 전개와 이차체의 가역원으로 N 의 인수를 찾는 계산을 다룬다. 인쇄된 쪽 번호와 PDF 쪽의 대응은 확인하지 못해 쪽은 PDF 쪽으로 적고, loc 은 '<절 번호 제목>, <번호>, p.<쪽>' 으로 적는다. 2026-12-23 에 받은 PDF 의 sha256 은 a2979a58830ab195e8ec7a1d9afb2e9297bacde8021ae73d5b0f0f2aa2ac56a3 이다."
