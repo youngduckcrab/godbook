@@ -11,13 +11,17 @@ requires: [field, complex-field, total-degree-and-homogeneous-polynomials, homog
 proof: full
 sources:
   - ref: borisov-adventures-algebraic-geometry
-    loc: "10절, p.40, Remark 10.2"
+    loc: "10절 Cubic curves in CP². Group law., Remark 10.2, p.40"
     checked: original
     note: "출처는 특이점이 없는 복소 곡선이 베주 정리에 의해 기약이라고 하고, 두 곡선의 합집합이면 교점이 있고 거기서 특이하다는 것을 까닭으로 든다. (1)이 이 결과이고 증명도 같은 길이다."
   - ref: traves-converse-pascal
     loc: "2.1절 The Power of Projective Space, p.9"
     checked: original
     note: "출처는 두 곡선이 한 점에서 가로질러 만나면 그 점을 한 번으로 센다고 말한다. (3)의 (i)은 서로 다른 mn 개의 점에서 만날 때 모든 점이 그런 점이라는 말이다."
+  - ref: katz-curves-in-cages
+    loc: "1절 Introduction, p.1"
+    checked: original
+    note: "출처는 d차, e차 곡선의 교점이 꼭 d · e 개일 때를 'complete intersection' 이라 하고, 교점에서 모두 0 인 k차 이하의 다항식을 어떻게 적을 수 있는지를 일반적인 물음으로 내놓는다. (3)의 가정과 (3)의 (ii)가 그 경우와 그 물음에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

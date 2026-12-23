@@ -11,9 +11,9 @@ requires: [field, integral-domain, polynomial-ring-in-several-variables, substit
 proof: full
 sources:
   - ref: borisov-adventures-algebraic-geometry
-    loc: "5절 Proof of Bezout's Theorem on intersection of plane curves, p.19의 셋째·다섯째 문단과 Exercise 2, p.22"
+    loc: "5절 Proof of Bezout's Theorem on intersection of plane curves, p.19의 'Returning to the Bezout’s theorem' 으로 시작하는 문단과 그 뒤 'Let us now compute' 로 시작하는 문단, 각주 5.2; Exercise 2, p.22"
     checked: original
-    note: "출처는 두 식 f₁, f₂ 로 나눈 몫 가군을 A/p 꼴의 조각으로 나누고, 나올 수 있는 소 아이디얼 p 로 교점의 아이디얼과 'the irrelevant ideal' (x₀, x₁, x₂)를 든다. 뒤의 것이 주는 조각은 힐베르트 다항식이 0 이라 셈에 들어오지 않는다고 처리한다. 진술 (1)은 X, Y, Z 를 곱해 모두 0 이 되는 몫의 원소가 0 뿐이라는 말이다. 증명은 이 사이트가 적었고, 앞 항목의 (1)의 (ii)를 세 번 쓴다. 그 바탕인, f₂ 를 곱하는 사상이 f₁ 로 나눈 환에서 단사라는 것이 출처의 Exercise 2 이다."
+    note: "출처는 두 식 f₁, f₂ 로 나눈 몫 가군을 A/p 꼴의 조각으로 나누고, 나올 수 있는 소 아이디얼 p 로 교점의 아이디얼과 'the irrelevant ideal' (x₀, x₁, x₂)를 든다. 뒤의 것이 주는 조각은 힐베르트 다항식이 0 이라 셈에 들어오지 않는다고 처리한다. 진술 (1)은 X, Y, Z 를 곱해 모두 0 이 되는 몫의 원소가 0 뿐이라는 말이다. (1)의 증명은 앞 항목의 (1)의 (ii)를 세 번 쓴다. 그 바탕인, f₂ 를 곱하는 사상이 f₁ 로 나눈 환에서 단사라는 것이 출처의 Exercise 2 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

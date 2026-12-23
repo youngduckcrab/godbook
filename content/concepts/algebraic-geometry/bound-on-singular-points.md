@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 (d² + 3d)/2 개의 점이 주어지면 그 점을 모두 지나는 d차 곡선이 있다는 것을 계수의 개수로 설명한다. d 를 d − 1 로 바꾸면 (d − 1)(d + 2)/2 이고, (2)의 증명에서 특이점과 단순점에 나누어 주는 조건의 개수가 이 수이다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "10절 Cubic curves in CP². Group law., Remark 10.2, p.40"
+    loc: "10절 Cubic curves in CP². Group law., Remark 10.2, p.40; 20절 Rational surfaces. Del Pezzo surfaces., k = 7, 8 인 경우, p.93"
     checked: original
-    note: "출처는 두 복소 곡선의 합집합이 교점에서 특이하다고 적는다. (4)와 (5)의 (ii)는 이런 특이점을 중복도까지 넣어 센 것이다."
+    note: "출처는 두 복소 곡선의 합집합이 교점에서 특이하다고 적는다. (4)와 (5)의 (ii)는 이런 특이점을 중복도까지 넣어 센 것이다. p.93 은 점 여덟 개를 정할 때 나오는 곡선으로, 한 점에서 특이한 삼차곡선, 세 점에서 특이한 사차곡선, 여섯 점에서 특이한 오차곡선을 증명 없이 든다. 1, 3, 6 은 d = 3, 4, 5 일 때 (2)의 한계 (d − 1)(d − 2)/2 와 같은 수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

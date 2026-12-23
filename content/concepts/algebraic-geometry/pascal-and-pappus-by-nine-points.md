@@ -23,7 +23,7 @@ sources:
     checked: original
     note: "출처는 육각형의 변을 두 색으로 번갈아 칠해 얻은 아홉 점을 (3 × 3)-cage 의 점이라 하고, Theorem 2.2 에서 이차곡선에 내접하는 육각형이면 아홉 점이 모두 이차곡선과 직선을 합친 삼차곡선 위에 있다고 진술한다. 그 삼차식이 (2)의 (ii)의 CL 이다."
   - ref: chen-napkin
-    loc: "Bonus: Bézout's theorem 장의 Applications 절, tex/alg-geom/bezout.tex:452–520"
+    loc: "Bonus: Bézout's theorem 장의 Applications 절, tex/alg-geom/bezout.tex:452–521"
     checked: original
     note: "출처는 파스칼 정리를 베주 정리로 증명한 뒤 그것이 케일리–바카라크 정리의 특별한 경우라고 적는다. 세 교점이 이차곡선 위에 있지 않다는 것도 증명의 마지막에 쓴다. (2)의 (ii)가 그것을 증명한다."
   - ref: ciliberto-miranda-pascal

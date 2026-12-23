@@ -11,9 +11,9 @@ requires: [field, polynomial-ring-in-several-variables, total-degree-and-homogen
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Bonus: Bézout's theorem, Applications, tex/alg-geom/bezout.tex:443–449, Corollary [Bézout's theorem for curves]"
+    loc: "Bonus: Bézout's theorem 장, Non-radical ideals 절, tex/alg-geom/bezout.tex:16–57; Applications 절, :443–449, Corollary [Bézout's theorem for curves]; 장 끝의 문제 [USA TST 2016/6], :549–578"
     checked: original
-    note: "출처는 복소수 위의 사영평면에서 공통인 기약 성분이 없는 두 곡선의 교점의 개수가 차수의 곱 이하라고 진술한다. 힐베르트 함수로 증명한 일반 차원의 베주 정리의 따름이다. (1)은 같은 개수의 상한을 아무 체에서 말하고, (2)는 교점마다 중복도를 넣어 센다."
+    note: "출처는 복소수 위의 사영평면에서 공통인 기약 성분이 없는 두 곡선의 교점의 개수가 차수의 곱 이하라고 진술한다. 힐베르트 함수로 증명한 일반 차원의 베주 정리의 따름이다. (1)은 같은 개수의 상한을 아무 체에서 말하고, (2)는 교점마다 중복도를 넣어 센다. :16–57 은 포물선 zy = x² 이 y = z 와 두 점에서, y = 0 과 겹친 점 하나에서 만나는 것을 보인다. 예시 '실수 위에서 포물선과 수평선'의 c = 1 과 c = 0 인 경우이다. 장 끝의 문제의 풀이는 두 삼차곡선의 공통점이 많아야 아홉이라는 것으로 답을 정한다."
   - ref: hilmar-smyth-euclid-meets-bezout
     loc: "1절 Introduction, p.2, Theorem 1 다음 문단"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "3절 A Generalization of the Braikenridge–Maclaurin Theorem, Theorem 7 의 증명, p.11"
     checked: original
     note: "출처는 삼차곡선이 직선과 '4 > (3)(1)' 개의 점에서 만나면 직선이 그 곡선의 성분이라고 하고, 다섯 점을 함께 지나는 두 이차곡선이 성분을 함께 갖는다고도 한다(확인 질문 '두 이차곡선이 서로 다른 다섯 점에서 만나면 두 곡선은 같습니까?'). (4)가 이 논법을 일반으로 적은 것이다. p.9 는 포물선 yz = x² 과 직선 y = t²z 가 두 점에서 만나고 t 가 0 으로 가면 두 점이 하나로 모이는 것으로 중복도 2 를 설명한다. 예시 '실수 위에서 포물선과 수평선'의 두 곡선이다."
+  - ref: katz-curves-in-cages
+    loc: "1절 Introduction, p.1"
+    checked: original
+    note: "출처는 공통인 성분이 없는 d차, e차 평면곡선의 교점이 많아야 d · e 개라고 증명 없이 적는다. (1)이 이것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

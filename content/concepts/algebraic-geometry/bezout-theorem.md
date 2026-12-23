@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 복소 사영평면에서 공통인 성분이 없는 두 곡선의 교점의 개수가 중복도까지 세어 차수의 곱과 같다고 진술한다. (1)이 이 진술이다. 출처의 증명은 두 식으로 나눈 몫을 등급이 있는 가군으로 보고 힐베르트 다항식을 두 가지로 센다. 이 항목은 차수 d 를 하나 크게 잡아 유한차원 공간의 차원만 견주고, 남는 일을 영점정리와 앞 항목 'X, Y, Z를 곱하면 아이디얼에 드는 다항식'으로 끝낸다."
   - ref: hilmar-smyth-euclid-meets-bezout
-    loc: "1절 Introduction, p.2, Theorem 1 (Bézout's Theorem); 4절 Proof of Bézout's Theorem, p.11"
+    loc: "1절 Introduction, p.2, Theorem 1 (Bézout's Theorem); 4절 Proof of Bézout's Theorem, p.11–12"
     checked: original
-    note: "출처는 체의 대수적 폐포 위의 사영평면에서 같은 등식을 진술하고, 유클리드 호제법으로 한 부정원에 대한 차수를 줄여 가며 증명한다. 좌표평면의 교점이 많아야 mn 개라는 말도 p.2 에 있다. (4)는 그 개수에 중복도를 넣고, 언제 mn 과 같은지를 덧붙인 것이다."
+    note: "출처는 체의 대수적 폐포 위의 사영평면에서 같은 등식을 진술하고, 유클리드 호제법으로 한 부정원에 대한 차수를 줄여 가며 증명한다. 좌표평면의 교점이 많아야 mn 개라는 말도 p.2 에 있다. (4)는 그 개수에 중복도를 넣고, 언제 mn 과 같은지를 덧붙인 것이다. 출처는 이 정리가 y = f(x) 와 y = 0 의 자리에 아무 곡선 둘을 놓아 대수학의 기본정리를 넓힌 것이라고도 말한다(p.2)."
   - ref: traves-converse-pascal
     loc: "2.1절 The Power of Projective Space, p.9, Theorem 6 (Bézout's Theorem)"
     checked: original

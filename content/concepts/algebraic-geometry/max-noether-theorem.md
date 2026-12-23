@@ -17,7 +17,15 @@ sources:
   - ref: borisov-adventures-algebraic-geometry
     loc: "5절 Proof of Bezout's Theorem on intersection of plane curves, p.19"
     checked: original
-    note: "출처는 두 식으로 나눈 몫 가군을 조각으로 나눌 때 나올 수 있는 소 아이디얼이 교점의 아이디얼과 'the irrelevant ideal (x0 , x1 , x2 )' 이라고 적는다. (1)의 증명에서 앞 항목으로 WH 의 W 를 지우는 단계가, 뒤의 소 아이디얼이 실제로는 나오지 않는다는 데에 해당한다."
+    note: "출처는 두 식으로 나눈 몫 가군을 조각으로 나눌 때 나올 수 있는 소 아이디얼이 교점의 아이디얼과 'the irrelevant ideal' (x₀, x₁, x₂) 라고 적는다. (1)의 증명에서 앞 항목으로 WH 의 W 를 지우는 단계가, 뒤의 소 아이디얼이 실제로는 나오지 않는다는 데에 해당한다."
+  - ref: stevens-early-proofs-nullstellensatz
+    loc: "2.1. Noether’s fundamental theorem, p.4–5"
+    checked: original
+    note: "출처는 막스 뇌터의 기본정리를 역사와 함께 설명한다. 두 곡선의 교점을 지나는 곡선의 식은 교점이 단순하면 Aφ + Bψ 꼴이고((2)의 (가)), 그렇지 않으면 교점마다의 조건이 필요하다((1)). 두 점에서 접하는 두 이차곡선에서는 두 점을 지나는 직선의 식이 아니라 그 제곱이 두 식의 일차결합이라는 예를 든다. 반례 '공통점을 지나는 것만으로는 모자란 직선'에서도 X 는 안 되고 X² 은 된다. p.5 는 네토의 결과로, 교점을 모두 지나는 식의 거듭제곱이 그런 꼴이 되고 필요한 지수가 교점의 중복도의 최댓값 이하라고 전한다."
+  - ref: katz-curves-in-cages
+    loc: "3절 high degree curves in cages, Theorem 3.1 의 증명, p.7–8"
+    checked: original
+    note: "출처는 저마다 직선의 합집합인 d차, e차 곡선(d ≥ e)의 교점 가운데 정해진 일부에서 0 인 d차 이하의 다항식이 λR + B · Q 꼴임을, 직선을 하나씩 나누어 내며 보인다. R 과 B 가 두 곡선의 식이다. (1)에서 두 곡선이 직선들의 곱이고 m ≥ n 이며 H 의 차수가 m 인 경우의 결론과 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

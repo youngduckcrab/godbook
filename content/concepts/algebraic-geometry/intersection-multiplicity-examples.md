@@ -11,17 +11,21 @@ requires: [field, intersection-multiplicity, properties-of-intersection-multipli
 proof: full
 sources:
   - ref: hilmar-smyth-euclid-meets-bezout
-    loc: "3.4절 Examples, p.7–8, Example 1"
+    loc: "1절 Introduction, p.1; 3.4절 Examples, p.7–8, Example 1"
     checked: original
-    note: "출처는 (3)의 두 삼차곡선 y²z = x³ 과 y²z = x²(x + z) 의 교점을 유클리드 호제법으로 구해 [0 : 0 : 1] 에서 4, [0 : 1 : 0] 에서 5 를 얻고 합이 3 × 3 임을 확인한다. (3)은 이 두 값을 교점의 중복도의 성질로 다시 구한다."
+    note: "출처는 (3)의 두 삼차곡선 y²z = x³ 과 y²z = x²(x + z) 의 교점을 유클리드 호제법으로 구해 [0 : 0 : 1] 에서 4, [0 : 1 : 0] 에서 5 를 얻고 합이 3 × 3 임을 확인한다. (3)은 이 두 값을 교점의 중복도의 성질로 다시 구한다. p.1 은 포물선 y = x² 이 x축과 중복도 2 로 만난다고 적는다. (1)의 e = 2 인 경우이다."
   - ref: traves-converse-pascal
-    loc: "3절 앞의 문단, Theorem 6 (Bézout's Theorem) 다음, p.9"
+    loc: "2.1절 The Power of Projective Space, Theorem 6 (Bézout's Theorem) 다음의 문단, p.9"
     checked: original
     note: "출처는 포물선 yz = x² 과 직선 y = 0 이 [0 : 0 : 1] 에서 두 번 만난다고 하고, 중심이 같은 두 원 x² + y² − z² = 0 과 x² + y² − 4z² 이 두 점에서 중복도 2 로 만나는 것을 독자에게 확인하게 한다. (1)의 e = 2 인 경우와 (5)의 a = 1, b = 4 인 경우이다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "4절 Hilbert polynomial. Statement of Bezout's Theorem on intersections of plane curves, p.17, 직선 x₂ = 0 과 곡선 x₀x₂ − x₁² = 0 의 예"
     checked: original
     note: "출처는 이 예의 중복도 2 를 분수의 환의 몫의 기저 1, y₁ 을 찾아 구한다. (1)의 e = 2 인 경우와 같은 두 곡선이다."
+  - ref: zhang-multiloop-integral-reduction
+    loc: "4.5 Exercise, Exercise 4.4, p.83, Figure 4.2, p.84"
+    checked: original
+    note: "출처는 곡선 (x² + y²)² + 3x²y − y³ = 0 을 그림과 함께 들고 특이점을 구하게 한다. (6)의 F 에 Z = 1 을 넣은 것과 같은 곡선이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

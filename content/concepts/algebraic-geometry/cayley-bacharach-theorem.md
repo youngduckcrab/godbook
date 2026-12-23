@@ -11,9 +11,9 @@ requires: [field, polynomial-ring-in-several-variables, total-degree-and-homogen
 proof: full
 sources:
   - ref: traves-converse-pascal
-    loc: "3절 A Generalization of the Braikenridge–Maclaurin Theorem, p.10–12, Theorem 7 (8 ⇒ 9 Theorem)과 그 증명, p.12, Theorem 8 (Cayley-Bacharach)"
+    loc: "3절 A Generalization of the Braikenridge–Maclaurin Theorem, p.10–12, Theorem 7 (8 ⇒ 9 Theorem)과 그 증명, p.12, Theorem 8 (Cayley-Bacharach); 5절 Further Reading and Exercises, Exercise 16의 9, p.24"
     checked: original
-    note: "출처의 Theorem 7 은 복소사영평면의 두 삼차곡선이 서로 다른 아홉 점에서 만날 때, 그 가운데 여덟 점을 지나는 삼차곡선이 아홉째 점도 지난다는 것이다. (3)에서 m = n = 3 이고 차수가 3 인 경우이다. 출처의 증명은 여덟 점 가운데 몇 개가 직선이나 이차곡선 위에 있을 수 있는지를 따지는 귀류법이고, 이 항목의 증명은 막스 뇌터의 정리를 쓰는 다른 길이다. p.12 는 그 증명이 식이 두 식의 일차결합이라는 것까지 보였다고 덧붙인다. Theorem 8 은 증명 없이 적은 더 일반적인 진술로, 공통점의 집합을 둘로 나누고 차수가 d₁ + d₂ − 3 이하인 식의 공간의 차원을 견준다. (1)–(3)의 차수 조건 m + n − 3 이하가 이 수이고, 나눈 조각 하나가 한 점인 경우가 (3)이다."
+    note: "출처의 Theorem 7 은 복소사영평면의 두 삼차곡선이 서로 다른 아홉 점에서 만날 때, 그 가운데 여덟 점을 지나는 삼차곡선이 아홉째 점도 지난다는 것이다. (3)에서 m = n = 3 이고 차수가 3 인 경우이다. 출처의 증명은 여덟 점 가운데 몇 개가 직선이나 이차곡선 위에 있을 수 있는지를 따지는 귀류법이고, 이 항목의 증명은 막스 뇌터의 정리를 쓰는 다른 길이다. p.12 는 그 증명이 식이 두 식의 일차결합이라는 것까지 보였다고 덧붙인다. Theorem 8 은 증명 없이 적은 더 일반적인 진술로, 공통점의 집합을 둘로 나누고 차수가 d₁ + d₂ − 3 이하인 식의 공간의 차원을 견준다. (1)–(3)의 차수 조건 m + n − 3 이하가 이 수이고, 나눈 조각 하나가 한 점인 경우가 (3)이다. Exercise 16의 9 는 '8 ⇒ 9 Theorem' 으로 타원곡선의 덧셈의 결합법칙을 보이게 한다."
   - ref: katz-curves-in-cages
     loc: "2절 Pascal's Mystic Hexagram, p.3, Theorem 2.3 (Cage Theorem for Cubics)과 그 아래 문단; 4절, p.14–15, Theorem 4.1 (Bacharach)과 그 아래 문단"
     checked: original
@@ -27,11 +27,11 @@ sources:
     checked: original
     note: "출처는 타원곡선 위의 아홉 점의 열 둘이 앞의 여덟 항을 함께 가질 때 아홉째 항도 같다는 논법을 설명하고, 점이 겹치면 교점의 중복도로 진술해야 한다고 적는다. (5)가 이 꼴이다. 출처 자신은 점이 겹치는 경우를 교점의 중복도 대신 접선의 조건으로 다룬다."
   - ref: chen-napkin
-    loc: "Bonus: Bézout's theorem 장의 Applications 절, tex/alg-geom/bezout.tex:518–520"
+    loc: "Bonus: Bézout's theorem 장의 Applications 절, tex/alg-geom/bezout.tex:519–521"
     checked: original
     note: "출처는 파스칼 정리가 이 정리의 특별한 경우이고, 이 정리로 타원곡선의 덧셈의 결합법칙을 증명할 수 있다고 적는다. 진술과 증명은 적지 않고 독자에게 권한다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "10절, p.44–45"
+    loc: "10절 Cubic curves in CP². Group law., p.44–45"
     checked: original
     note: "출처는 삼차곡선의 덧셈의 결합법칙을 다루며 여덟 점에서 0 이 되는 삼차식의 공간이 2 차원이라는 것을 쓰고, 그것을 보이지 않았으므로 'almost' 증명이라고 말한다. (4)는 차원을 세지 않고 H = cF + c′G 를 얻는다."
 status: reviewed

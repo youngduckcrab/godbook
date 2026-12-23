@@ -15,13 +15,21 @@ sources:
     checked: original
     note: "출처는 복소수 위에서 S_d 의 차원이 d + 2 개에서 2 개를 고르는 이항계수 D 이고, 점 하나를 지난다는 조건이 계수에 대한 일차방정식 하나라는 것을 적는다. 이어 'general position' 에 있는 D − 1 개의 점을 지나는 d차 곡선은 하나이고 D 개의 점을 지나는 곡선은 없을 것으로 기대한다('we expect')고 한다. 진술 (5)의 (i)은 기대가 아니라 언제나 성립하는 쪽, 곧 점이 D − 1 개 이하이면 곡선이 적어도 하나 있다는 것이다. 이 항목은 바탕을 아무 체로 하고 점마다 중복도를 정한다."
   - ref: traves-converse-pascal
-    loc: "3절 A Generalization of the Braikenridge–Maclaurin Theorem, Theorem 8 앞의 문단, p.12"
+    loc: "3절 A Generalization of the Braikenridge–Maclaurin Theorem, Theorem 8 앞의 문단, p.12; 5절 Further Reading and Exercises, Exercise 16의 4, p.23"
     checked: original
-    note: "출처는 점의 집합이 주는 조건 가운데 독립인 것이 모자랄 때 'fails to impose' 라는 말을 쓰고, 한 직선 위의 아홉 점이 3차 동차다항식에 주는 조건은 다섯이 모자란다는 예를 든다. 진술 (3)의 (i)의 조건이 성립하지 않는 경우이다."
+    note: "출처는 점의 집합이 주는 조건 가운데 독립인 것이 모자랄 때 'fails to impose' 라는 말을 쓰고, 한 직선 위의 아홉 점이 3차 동차다항식에 주는 조건은 다섯이 모자란다는 예를 든다. 진술 (3)의 (i)의 조건이 성립하지 않는 경우이다. 한 직선 위의 k 개의 점은 d ≤ k − 1 일 때 k − (d + 1) 만큼 모자란다는 말도 있고, Exercise 16의 4 가 그 증명을 문제로 낸다. 확인 질문 '한 직선 위의 서로 다른 세 점을 지나는 $1$차 곡선의 공간은 몇 차원입니까?'은 k = 3, d = 1 인 경우이다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "10절 Cubic curves in CP². Group law., Proposition 10.1 의 증명, p.40; 식 (10.3) 뒤의 문단, p.44"
+    loc: "10절 Cubic curves in CP². Group law., Proposition 10.1 의 증명, p.40; 식 (10.3) 뒤의 문단, p.44; 20절 Rational surfaces. Del Pezzo surfaces., k = 5, 7, 8 인 경우, p.92–93"
     checked: original
-    note: "출처는 삼차식의 열 계수 가운데 셋이 0 인 것이 (1 : 0 : 0) 에서 특이할 조건이고 그 부분공간의 'complex codimension' 이 3 이라고 적는다. 진술 (2)에서 점 하나와 중복도 2 를 쓴 것이다. p.44 는 여덟 점에서 0 이라는 조건이 삼차식의 10 차원 공간에 주는 여덟 일차 조건이 독립일 것으로 기대하고, 독립임을 보이는 일은 생략한다."
+    note: "출처는 삼차식의 열 계수 가운데 셋이 0 인 것이 (1 : 0 : 0) 에서 특이할 조건이고 그 부분공간의 'complex codimension' 이 3 이라고 적는다. 진술 (2)에서 점 하나와 중복도 2 를 쓴 것이다. p.44 는 여덟 점에서 0 이라는 조건이 삼차식의 10 차원 공간에 주는 여덟 일차 조건이 독립일 것으로 기대하고, 독립임을 보이는 일은 생략한다. p.92–93 은 다섯 점에서 0 인 삼차식의 공간이 5 차원이라는 것과, 일곱 점 가운데 하나에서 특이하고 나머지 여섯을 지나는 삼차곡선처럼 특이점의 자리를 정한 곡선을 증명 없이 쓴다. 뒤의 것은 조건이 3 + 6 = 9 개라 (2)에 의해 그런 삼차곡선이 있다."
+  - ref: katz-curves-in-cages
+    loc: "3절 high degree curves in cages, p.5(계수의 개수), p.8"
+    checked: original
+    note: "출처는 d차 이하의 두 변수 다항식의 계수가 (d + 1)(d + 2)/2 개라는 것을 세고, (d² + 3d)/2 개의 점이 주어지면 그 점을 모두 지나는 d차 곡선이 있다고 한다. 점 하나가 계수에 동차인 일차방정식 하나를 주기 때문이다. (5)의 (i)과 증명이 이것이다."
+  - ref: ren-et-al-cayley-bacharach-formulas
+    loc: "1절 Introduction, p.2"
+    checked: original
+    note: "출처는 여덟 점을 지나는 삼차곡선의 식의 공간이 10 − 8 = 2 차원 이상이라는 셈을 쓴다. (2)에서 d = 3, r = 8 이고 e_i 가 모두 1 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

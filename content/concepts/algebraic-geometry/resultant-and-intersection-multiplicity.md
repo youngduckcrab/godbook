@@ -11,9 +11,9 @@ requires: [field, complex-field, polynomial-ring, degree-of-a-polynomial, divisi
 proof: full
 sources:
   - ref: hilmar-smyth-euclid-meets-bezout
-    loc: "3절 The Algorithm, p.4–7; 4절 Proof of Bézout's Theorem, p.11"
+    loc: "3절 The Algorithm, p.4–7; 4절 Proof of Bézout's Theorem, p.11–12"
     checked: original
-    note: "출처는 두 식을 한 부정원의 다항식으로 보고 유클리드 호제법으로 그 부정원의 차수를 줄여, 교점의 모임을 부정원이 둘뿐인 식과의 교점으로 바꾸어 간다. 부정원 하나를 없애 교점을 세는 것은 이 항목도 같다. 출처의 도구는 종결식이 아니라 호제법이고, 이 항목은 종결식에서 근의 중복도를 직접 견준다. 진술과 증명은 이 사이트가 정리한 것이다."
+    note: "출처는 두 식을 한 부정원의 다항식으로 보고 유클리드 호제법으로 그 부정원의 차수를 줄여, 교점의 모임을 부정원이 둘뿐인 식과의 교점으로 바꾸어 간다. 부정원 하나를 없애 교점을 세는 것은 이 항목도 같다. 출처의 도구는 종결식이 아니라 호제법이고, 이 항목은 종결식에서 근의 중복도를 직접 견준다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

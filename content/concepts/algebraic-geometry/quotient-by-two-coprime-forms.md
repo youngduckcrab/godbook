@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 복소수 계수로 쓴다. p.14 가 (2)의 단항식의 개수를 변수 n + 1 개에서 센다. p.15 는 f 하나로 나눈 몫의 d차 부분의 차원을 d ≥ k 와 0 ≤ d < k 로 나누어 적는다. p.19 는 f₁ 로 나눈 환에서 f₂ 를 곱하는 사상의 짧은 완전열로 두 식의 몫의 힐베르트 다항식이 두 차수의 곱임을 얻는다. 이것이 (5)의 (ii)에서 d 가 충분히 큰 경우이다. f₂ 를 곱하는 사상이 단사라는 것은 Exercise 2(p.22)이고, (1)의 (i)이 그 답이다. 이 항목은 d 의 범위를 식으로 적고, 완전열 대신 차원 정리를 쓴다."
   - ref: chen-napkin
-    loc: "장 'Bonus: Bézout's theorem', 절 'Hilbert functions of finitely many points', tex/alg-geom/bezout.tex:71–78(정의), :85–121(예); 절 'Hilbert polynomials', :256–263; 절 'Bézout's theorem', :396–428; 장 끝의 문제, :524–547"
+    loc: "장 'Bonus: Bézout's theorem', 절 'Hilbert functions of finitely many points', tex/alg-geom/bezout.tex:71–78(정의), :85–121(예); 절 'Hilbert polynomials', :256–263; 절 'Bézout's theorem', :396–428; 장 끝의 문제, :524–547(풀이는 :527–546)"
     checked: original
-    note: "출처의 힐베르트 함수 h_I(d) 는 동차 아이디얼 I 로 나눈 환의 d차 부분의 차원이고, I = FS + GS 이면 (5)의 dim(S_d/V_d) 이다. :256–263 이 (2)의 차원을 'balls and urns' 로 센다. 정리(:396–404)는 동차식 하나를 더하면 아이디얼의 차수가 그 식의 차수만큼 곱해진다는 것이고, 풀이(:524–547)는 힐베르트 다항식의 차로 셈한다. 예 (b)(:94–109)의 아이디얼은 x² 과 y 로 생성한 것이고 값이 d = 0 에서 1, d ≥ 1 에서 2 이다. 예시 '두 거듭제곱 $X^m$과 $Y^n$'에서 m = 2, n = 1 로 둔 것과 같다."
+    note: "출처의 힐베르트 함수 h_I(d) 는 동차 아이디얼 I 로 나눈 환의 d차 부분의 차원이고, I = FS + GS 이면 (5)의 dim(S_d/V_d) 이다. :256–263 이 (2)의 차원을 'balls and urns' 로 센다. 정리(:396–404)는 동차식 하나를 더하면 아이디얼의 차수가 그 식의 차수만큼 곱해진다는 것이고, 장 끝의 문제의 풀이(:527–546)는 힐베르트 다항식의 차로 셈한다. 예 (b)(:96–111)의 아이디얼은 x² 과 y 로 생성한 것이고 값이 d = 0 에서 1, d ≥ 1 에서 2 이다. 예시 '두 거듭제곱 $X^m$과 $Y^n$'에서 m = 2, n = 1 로 둔 것과 같다. 예 (a)(:89–95)의 아이디얼 (x, y) 는 값이 늘 1 이고, 확인 질문 '서로 다른 두 직선의 식 $F$, $G$에서 $S_d/V_d$의 차원은 얼마입니까?'의 한 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

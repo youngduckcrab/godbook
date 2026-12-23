@@ -10,17 +10,21 @@ summary: 두 곡선이 한 점에서 얼마나 깊이 만나는지를 나타내�
 requires: [field, truncated-polynomials-at-points, homogenization, total-degree-and-homogeneous-polynomials, plane-algebraic-curve, projective-transformation, dimension-over-a-field, ideal, quotient-ring, ring-homomorphism, quotient-module, rank-nullity-over-a-field, linear-maps-over-a-field, homomorphism-through-a-quotient-ring, product-of-ideals, basis-over-a-field, basis-extension-over-a-field, invertible-matrix-over-a-field, quotient-by-two-coprime-forms, substitution-in-several-variables, ideal-generated-by-finitely-many-elements, finite-preimages-lemma, finite-sums-in-a-ring]
 sources:
   - ref: hilmar-smyth-euclid-meets-bezout
-    loc: "5절 Appendix: Intersection multiplicity of algebraic curves, p.12"
+    loc: "1절 Introduction, p.1; 5절 Appendix: Intersection multiplicity of algebraic curves, p.12"
     checked: original
-    note: "출처는 공통인수가 없는 두 동차다항식 A, B 와 점 P 에 대하여, 분모와 분자의 차수가 같고 분모가 P 에서 0 이 아닌 분수 전체의 환 R_P 를 A 와 B 가 생성하는 아이디얼로 나눈 몫의 차원을 교점의 중복도로 정의한다. 이 항목은 분모를 들이지 않고, 차수가 N 이상인 항을 버린 환 𝖴_N 의 몫의 차원이 멈춘 값으로 정의한다. 두 식이 공통인수를 갖더라도 그것이 P 를 지나지 않으면 정한다는 점도 다르다."
+    note: "출처는 공통인수가 없는 두 동차다항식 A, B 와 점 P 에 대하여, 분모와 분자의 차수가 같고 분모가 P 에서 0 이 아닌 분수 전체의 환 R_P 를 A 와 B 가 생성하는 아이디얼로 나눈 몫의 차원을 교점의 중복도로 정의한다. 이 항목은 분모를 들이지 않고, 차수가 N 이상인 항을 버린 환 𝖴_N 의 몫의 차원이 멈춘 값으로 정의한다. 두 식이 공통인수를 갖더라도 그것이 P 를 지나지 않으면 정한다는 점도 다르다. p.1 은 포물선 y = x² 이 접하는 x축과는 중복도 2 로, y축과는 중복도 1 로 만난다는 예를 든다. 앞의 것이 예시 '포물선과 꼭짓점에서의 접선'의 두 곡선이다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "4절 Hilbert polynomial. Statement of Bezout's Theorem on intersections of plane curves, p.17, 식 (4.2), (4.3)"
     checked: original
     note: "출처는 복소수 위에서 점 (1 : 0 : 0) 둘레의 좌표로 쓴 두 식 f, g 에 대하여, 원점에서 분모가 0 이 아닌 유리식의 환 R 의 몫 R/(f, g)R 의 차원을 교점의 중복도로 정의하고, 이 차원이 유한한 것은 다음 절의 증명에서 드러난다고 적는다. 직선 x₂ = 0 과 곡선 x₀x₂ − x₁² = 0 이 이 점에서 중복도 2 로 만난다는 예가 있다. 예시 '포물선과 꼭짓점에서의 접선'은 이것과 같은 두 곡선이다."
   - ref: traves-converse-pascal
-    loc: "3절 앞의 문단, Theorem 6 (Bézout's Theorem) 다음, p.9"
+    loc: "2.1절 The Power of Projective Space, Theorem 6 (Bézout's Theorem) 다음의 문단, p.9"
     checked: original
     note: "출처는 교점을 알맞게 세는 방법을 가군의 길이로 정의할 수 있다고만 말하고, 곡선을 조금 움직였을 때 그 점으로 모여드는 교점의 개수라는 직관을 든다. 직선 y = 0 을 y = t²z 로 움직이면 포물선 yz = x² 과 두 점에서 만나고 두 점이 한 점으로 모인다는 예가 있다. 직관의 첫 문단은 같은 예를 쓴다."
+  - ref: chen-napkin
+    loc: "Bonus: Bézout's theorem 장의 Non-radical ideals 절, tex/alg-geom/bezout.tex:40–57"
+    checked: original
+    note: "출처는 포물선 zy = x² 과 직선 y = 0 이 겹친 점 하나에서 만나고, 그 아이디얼 (zy − x², y) = (x², y) 가 근기 아이디얼(radical)이 아니라는 것을 예로 들어, 중복도를 세려면 점집합이 아니라 아이디얼을 보아야 한다고 말한다. 예시 '포물선과 꼭짓점에서의 접선'에서 아이디얼 YA + X²A 를 얻는 것과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,9 @@ requires: [field, characteristic-of-a-ring, ring-homomorphism, matrix-product-ov
 proof: full
 sources:
   - ref: borisov-adventures-algebraic-geometry
-    loc: "7절 Line bundle O(1) on CPⁿ. Maps to projective spaces., 식 (7.2) 뒤의 괄호, p.28"
+    loc: "7절 Line bundle O(1) on CPⁿ. Maps to projective spaces., 식 (7.2) 뒤의 괄호, p.28; 10절 Cubic curves in CP². Group law., 첫 문단, p.40"
     checked: original
-    note: "출처는 복소수 위에서 세 변수의 이차형식이 계수(rank)로 정해지고, 계수가 2 인 이차곡선은 두 직선의 합집합이며 계수가 3 인 이차곡선은 모두 x₀x₂ − x₁² = 0 과 같은 꼴이라고 한 문장으로 적는다. 진술 (6)이 이것에 해당한다. 계수가 1 인 경우는 적지 않는다."
+    note: "출처는 복소수 위에서 세 변수의 이차형식이 계수(rank)로 정해지고, 계수가 2 인 이차곡선은 두 직선의 합집합이며 계수가 3 인 이차곡선은 모두 x₀x₂ − x₁² = 0 과 같은 꼴이라고 한 문장으로 적는다. p.40 은 계수가 1 이나 2 이면 식이 x₀² 이나 x₀² + x₁² 이어서 기약이 아니고, 계수가 3 이면 기저를 바꾸어 x₀x₂ − x₁² = 0 이 된다고 적는다. 진술 (6)이 이것에 해당한다."
   - ref: traves-converse-pascal
     loc: "2절 Projective Geometry, Exercise 5의 4, p.7"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "1.5절의 Exercise 1.5.8, p.17–18"
     checked: original
     note: "출처는 이차곡선을 ℝ² 에서 ax² + bxy + cy² + dx + ey + f = 0((a, b, c) ≠ (0, 0, 0))을 만족하는 점의 집합으로 정하고, 두 직선의 합집합이 아닌 것을 'nondegenerate' 라 부른다. 이 항목의 이차곡선은 점의 집합이 아니라 동차다항식이고, '비퇴화'는 이차형식에만 쓴다."
+  - ref: chen-napkin
+    loc: "Projective varieties 장, The ambient space 절, A conic in CP², or a cone in CC³ 예, tex/alg-geom/proj-var.tex:162–182"
+    checked: original
+    note: "출처는 x² + y² = z² 을 x = 1 과 y = 1 에서 보면 쌍곡선이고 z = 1 에서 보면 원이라는 것을 보인다. 확인 질문 '사영변환으로 원을 쌍곡선으로 옮길 수 있다면, 둘의 모양이 다른 까닭은 무엇입니까?'와 같은 생각이다. (9)는 자르는 직선을 무한원직선 하나로 고정하고 곡선을 나눈다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

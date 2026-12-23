@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 한 점에서 볼 때 그 점에서 값이 0 이 아닌 다항식을 분모로 허락한 환 R 을 쓴다(4.2). 이 항목은 분모를 들이지 않고 차수가 높은 항을 버린 환 𝖴_N 을 쓰며, 상수항이 0 이 아닌 원소가 가역이라는 (2)의 (iii)이 그 자리를 맡는다. p.21 은 다른 점의 몫이 사라지는 까닭으로 그 점에서는 0 이고 이 점에서는 0 이 아닌 동차다항식을 든다. (4)의 증명의 W_i 가 하는 일이 이것이다."
   - ref: traves-converse-pascal
-    loc: "3절 A Generalization of the Braikenridge–Maclaurin Theorem, p.12, Theorem 8 앞의 문단"
+    loc: "3절 A Generalization of the Braikenridge–Maclaurin Theorem, p.12, Theorem 8 앞의 문단; 5절 Further Reading and Exercises, Exercise 16의 4, p.23"
     checked: original
-    note: "출처는 점들이 d차 동차다항식의 계수에 주는 일차 조건이 서로 독립이 아닐 수 있다고 적고, 한 직선 위의 k 개의 점은 d ≤ k − 1 일 때 k − (d + 1) 만큼 모자란다고 한다. 반례 '한 직선 위의 세 점에서는 $d = 1$로 모자란다'는 그 k = 3, d = 1 인 경우이다."
+    note: "출처는 점들이 d차 동차다항식의 계수에 주는 일차 조건이 서로 독립이 아닐 수 있다고 적고, 한 직선 위의 k 개의 점은 d ≤ k − 1 일 때 k − (d + 1) 만큼 모자란다고 한다. 반례 '한 직선 위의 세 점에서는 $d = 1$로 모자란다'는 그 k = 3, d = 1 인 경우이다. Exercise 16의 4 는 이 주장을 증명하라는 문제이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

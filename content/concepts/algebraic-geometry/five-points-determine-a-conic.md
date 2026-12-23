@@ -19,13 +19,13 @@ sources:
     checked: original
     note: "출처는 복소수 위에서 네 점이 한 직선 위에 있지 않은 다섯 점을 지나는 이차곡선이 하나뿐이라는 것을, 두 곡선이 베주 정리에 의해 공통 성분을 갖고 그것이 직선이면 나머지 두 점이 남은 직선을 정한다는 말로 보인다. 진술 (2)의 한 방향이다. 이 항목은 베주 정리 대신 기약 이차곡선의 매개식을 쓰고 바탕을 아무 체로 한다."
   - ref: ciliberto-miranda-pascal
-    loc: "1.1절의 Theorem 1 뒤, p.2–3"
+    loc: "1절 Points on rational normal curves, 첫 문단, p.2; 1.1절의 Theorem 1 뒤, p.2–3"
     checked: original
-    note: "출처는 어느 셋도 한 직선 위에 있지 않은 점들이 이차곡선 위에 있으면 그 곡선이 기약이라는 것과, 여섯 점이 이차곡선 위에 있을 조건이 여섯 단항식의 값으로 만든 6 × 6 행렬식이 0 이라는 것임을 적는다. 진술 (3)의 (i)이 앞의 것에 해당한다."
+    note: "출처는 어느 셋도 한 직선 위에 있지 않은 점들이 이차곡선 위에 있으면 그 곡선이 기약이라는 것과, 여섯 점이 이차곡선 위에 있을 조건이 여섯 단항식의 값으로 만든 6 × 6 행렬식이 0 이라는 것임을 적는다. 진술 (3)의 (i)이 앞의 것에 해당한다. 1절의 첫 문단은 d 차원 사영공간에서 일반 위치에 있는 d + 3 개의 점을 지나는 d차 유리 정규 곡선이 하나라는 사실을 적는다. d = 2 인 경우가 다섯 점과 이차곡선이다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "19절의 Exercise 3, p.88"
+    loc: "19절의 Exercise 3, p.88; 20절 Rational surfaces. Del Pezzo surfaces., k = 5 인 경우, p.92"
     checked: original
-    note: "출처는 일반 위치에 있는 다섯 점을 모두 지나는 이차곡선이 하나라는 것을 문제의 설정으로 쓴다."
+    note: "출처는 일반 위치에 있는 다섯 점을 모두 지나는 이차곡선이 하나라는 것을 문제의 설정으로 쓴다. p.92 도 다섯 점을 지나는 그 이차곡선을 증명 없이 쓴다."
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "1.5절의 Exercise 1.5.8 (b), p.18"
     checked: original

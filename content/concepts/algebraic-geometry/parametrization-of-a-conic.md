@@ -11,13 +11,17 @@ requires: [field, ring-homomorphism, characteristic-of-a-ring, polynomial-ring-i
 proof: full
 sources:
   - ref: borisov-adventures-algebraic-geometry
-    loc: "7절 Line bundle O(1) on CPⁿ. Maps to projective spaces., 식 (7.2)와 그 뒤의 문단, 각주 7.2, p.28"
+    loc: "7절 Line bundle O(1) on CPⁿ. Maps to projective spaces., 식 (7.2)와 그 뒤의 문단, 각주 7.2, p.28; 10절 Cubic curves in CP². Group law., 첫 문단, p.40"
     checked: original
-    note: "출처는 복소수 위에서 (y₀ : y₁) 을 (y₀² : y₀y₁ : y₁²) 으로 보내는 사상의 상이 x₀x₂ − x₁² = 0 이고, CP² 의 다른 'smooth conic' 도 이 곡선과 동형이라고 적으며, 까닭으로 세 복소 변수의 이차형식이 계수(rank)로 정해진다는 것을 든다. 진술 (1)의 전단사와 (2)가 이것에 해당한다. 이 항목은 바탕을 아무 체로 하고, 이차형식의 분류 대신 단순점과 접선을 정해진 자리로 옮겨 증명한다. 출처는 같은 문단에서 원 x² + y² = 1 의 매개식 x = 2t/(t² + 1), y = (t² − 1)/(t² + 1) 을 예로 들고 피타고라스 세 수의 분류에 쓰인다고 적는다. 예시 'x² + xy + y² = z² 의 정수해 만들기'는 같은 생각을 다른 이차곡선에 쓴 것이다."
+    note: "출처는 복소수 위에서 (y₀ : y₁) 을 (y₀² : y₀y₁ : y₁²) 으로 보내는 사상의 상이 x₀x₂ − x₁² = 0 이고, CP² 의 다른 'smooth conic' 도 이 곡선과 동형이라고 적으며, 까닭으로 세 복소 변수의 이차형식이 계수(rank)로 정해진다는 것을 든다. 진술 (1)의 전단사와 (2)가 이것에 해당한다. 이 항목은 바탕을 아무 체로 하고, 이차형식의 분류 대신 단순점과 접선을 정해진 자리로 옮겨 증명한다. 출처는 같은 문단에서 원 x² + y² = 1 의 매개식 x = 2t/(t² + 1), y = (t² − 1)/(t² + 1) 을 예로 들고 피타고라스 세 수의 분류에 쓰인다고 적는다. 예시 'x² + xy + y² = z² 의 정수해 만들기'는 같은 생각을 다른 이차곡선에 쓴 것이다. p.40 은 계수가 3 인 이차곡선이 기저를 바꾸면 x₀x₂ − x₁² = 0 이 되어 CP¹ 과 동형이라고 다시 적는다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "7절의 Exercise 3, p.30"
     checked: original
     note: "출처는 식 (7.2)의 사상이 매장(embedding)이라는 것을 연습문제로 둔다. 진술 (1)의 단사가 그 일부이다."
+  - ref: dalawat-congruent-numbers
+    loc: "1절, 식 (1)의 증명 다음의 문단, p.3"
+    checked: original
+    note: "출처는 유리수점 O 를 갖는 사영 이차곡선 C 에 대하여, 점 P 를 직선 OP 로, O 는 O 에서의 접선으로 보내는 함수가 C 에서 O 를 지나는 직선 전체가 이루는 사영직선으로의 동형이라고 증명 없이 적고, a² + b² = c² 과 (1 : 0 : 1) 을 예로 든다. 진술 (2)와 (3)의 (i), (iii)이 이것에 해당한다. 이 항목은 바탕을 아무 체로 하고, 단순점을 [0 : 1] 의 자리에 놓는 매개식으로 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

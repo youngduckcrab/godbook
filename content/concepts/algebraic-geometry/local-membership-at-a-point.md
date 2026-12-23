@@ -18,6 +18,10 @@ sources:
     loc: "5절 Proof of Bezout's Theorem on intersection of plane curves, Detour: Localization of commutative rings and modules, p.20–21"
     checked: original
     note: "출처는 곱셈에 닫힌 집합의 원소를 분모로 하는 분수의 환을 설명하고, 점 (1 : 0 : 0) 에서 0 이 아닌 동차다항식 전체를 분모로 쓴다. (2)와 (3)의 s 와 W 가 그 분모의 자리에 있다."
+  - ref: stevens-early-proofs-nullstellensatz
+    loc: "2.1. Noether’s fundamental theorem, p.4"
+    checked: original
+    note: "출처는 뇌터의 기본정리에서 f 가 아이디얼 (φ, ψ) 에 들기 위한 조건을, 교점마다 f 가 거듭제곱급수 a, b 로 aφ + bψ 꼴이라는 것으로 적고, 이 등식은 아이디얼에만 달린 어떤 차수 ρ 까지만 확인하면 된다는 것을 베르티니가 처음 보았다고 전한다. 이 항목은 거듭제곱급수 대신 높은 차수의 항을 버린 식을 쓴다. 확인할 차수를 교점의 중복도 e 로 잡으면 충분하다는 것이 (3)에서 (다)와 (가)가 동치라는 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

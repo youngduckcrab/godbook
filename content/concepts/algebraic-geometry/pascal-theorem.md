@@ -11,9 +11,9 @@ requires: [field, total-degree-and-homogeneous-polynomials, projective-plane-ove
 proof: full
 sources:
   - ref: traves-converse-pascal
-    loc: "1절 Introduction, Theorem 2, p.2, Theorem 3 과 그 앞뒤의 문단, p.4"
+    loc: "1절 Introduction, Theorem 2, p.2, Theorem 3 과 그 앞뒤의 문단, p.4; 5절 Further Reading and Exercises, Exercise 16의 1, p.22"
     checked: original
-    note: "출처는 파스칼 정리와, 세 직선이 다른 세 직선과 아홉 점에서 만나고 그 가운데 셋이 한 직선 위에 있으면 나머지 여섯이 이차곡선 위에 있다는 브라이켄리지–매클로린 정리를 진술한다. 진술 (1)과 (3)에 해당한다. (3)은 점이 아홉 개라는 가정 대신 여섯 점 가운데 어느 셋도 한 직선 위에 있지 않다고 가정하고, 곡선이 기약이라는 것까지 말한다. '역사와 맥락'은 이 두 자리에서 온 것이다. 원에 내접하는 정육각형에서 마주 보는 변이 평행하다는 예도 p.4 에 있고, '직관'이 이것을 쓴다."
+    note: "출처는 파스칼 정리와, 세 직선이 다른 세 직선과 아홉 점에서 만나고 그 가운데 셋이 한 직선 위에 있으면 나머지 여섯이 이차곡선 위에 있다는 브라이켄리지–매클로린 정리를 진술한다. 진술 (1)과 (3)에 해당한다. (3)은 점이 아홉 개라는 가정 대신 여섯 점 가운데 어느 셋도 한 직선 위에 있지 않다고 가정하고, 곡선이 기약이라는 것까지 말한다. '역사와 맥락'은 이 두 자리에서 온 것이다. 원에 내접하는 정육각형에서 마주 보는 변이 평행하다는 예도 p.4 에 있고, '직관'이 이것을 쓴다. Exercise 16의 1 은 이때 세 교점이 놓이는 직선이 무엇인지 묻는다. 그 답도 '직관'에 있다."
   - ref: traves-converse-pascal
     loc: "3절 A Generalization of the Braikenridge–Maclaurin Theorem, Theorem 8 앞의 두 문단, p.12"
     checked: original
@@ -23,13 +23,13 @@ sources:
     checked: original
     note: "출처는 어느 셋도 한 직선 위에 있지 않은 여섯 점에 대하여 기약 이차곡선 위에 있다는 것과 세 교점이 한 직선 위에 있다는 것이 동치라고 진술한다. 진술 (1)과 (3)을 합친 것이고, 변과 교점의 번호 붙이기도 같다. 증명은 두 행렬식이 같은 다항식이라는 기호 계산이며, 이 항목의 증명과 다르다. 점이 두 직선 위에 셋씩 있는 경우가 파포스 정리라는 말도 증명 뒤에 있고, '직관'이 이것을 자세히 적는다."
   - ref: chen-napkin
-    loc: "Bonus: Bézout's theorem 장의 Applications 절, Pascal's theorem, tex/alg-geom/bezout.tex:452–516"
+    loc: "Bonus: Bézout's theorem 장의 Applications 절, Pascal's theorem, tex/alg-geom/bezout.tex:452–517"
     checked: original
     note: "출처는 복소수 위에서 두 삼차식의 일차결합이 이차곡선의 일곱째 점을 지나게 잡고, 베주 정리로 그 일차결합이 이차곡선과 직선의 식의 곱이라는 것을 얻는다. 두 삼차식의 일차결합에서 이차곡선의 식을 떼어 낸다는 생각이 (1)의 증명과 같다. 이 항목은 매개식의 여섯 영점이 같다는 것으로 일차결합을 정하므로 일곱째 점이 필요 없고, 원소가 다섯 개인 체에서도 된다."
   - ref: katz-curves-in-cages
     loc: "2절 Pascal's Mystic Hexagram, Theorem 2.1, p.2"
     checked: original
-    note: "출처는 육각형의 변을 번갈아 두 색으로 칠하고, 세 교점이 육각형의 꼭짓점과 다르면 한 직선 위에 있다고 진술한다. 진술 (1)은 이차곡선이 기약일 때 세 교점이 곡선 위에 있지 않다는 것까지 증명한다."
+    note: "출처는 육각형의 변을 번갈아 두 색으로 칠하고, 세 교점이 'Generically' 여섯 꼭짓점과 다르며 한 직선 위에 있다고 진술한다. 진술 (1)은 이차곡선이 기약일 때 세 교점이 곡선 위에 있지 않다는 것까지 증명한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

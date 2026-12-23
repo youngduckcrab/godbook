@@ -13,15 +13,19 @@ sources:
   - ref: shifrin-differential-geometry
     loc: "1.1 Examples, Arclength Parametrization, Example 1의 (d), p.2; Exercises 1.1의 연습문제 1, p.8"
     checked: original
-    note: "출처는 실평면의 두 삼차곡선 y² = x³('cuspidal cubic')과 y² = x³ + x²('nodal cubic')의 매개식으로 (t², t³)과 (t² − 1, t(t² − 1))을 들고, 뒤의 것은 직선 y = tx 가 곡선과 만나는 점을 구해 얻는다. 진술 (2), (3)의 매개식과 식이 이것과 같다. 이 항목은 아무 체에서 식을 종결식으로 구하고, 점이 모두 나타나는지를 확인한다. 연습문제 1 은 원에서 점 (−1, 0)을 뺀 것을 그림의 길이 t 로 매개화하게 하며, (4)에서도 빠지는 점이 (−1, 0)이다."
+    note: "출처는 실평면의 두 삼차곡선 y² = x³('cuspidal cubic')과 y² = x³ + x²('nodal cubic')의 매개식으로 (t², t³)과 (t² − 1, t(t² − 1))을 들고, 뒤의 것은 직선 y = tx 가 곡선과 만나는 점을 구해 얻는다. 진술 (2), (3)의 매개식과 식이 이것과 같다. 이 항목은 아무 체에서 식을 종결식으로 구하고, 점이 모두 나타나는지를 확인한다. 연습문제 1 은 원에서 점 (−1, 0)을 뺀 것을 Figure 1.11 의 부호 있는 길이 t 로 매개화하게 한다. 그림의 t 는 점 (−1, 0)과 원 위의 점 (x, y)를 잇는 직선이 y축과 만나는 점의 높이이고, 이것은 그 직선의 기울기 y/(x + 1)과 같다. 그래서 (4)의 매개식과 역함수가 그 답이다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "7절 Line bundle O(1) on CPⁿ. Maps to projective spaces., 식 (7.2) 뒤의 문단, p.28"
     checked: original
     note: "출처는 원 x² + y² = 1 의 매개식으로 (2t/(t² + 1), (t² − 1)/(t² + 1))을 적고, 이차곡선을 직선으로 매개화하는 예로 든다. (4)의 매개식에서 두 좌표를 맞바꾸고 하나의 부호를 바꾼 것이다."
   - ref: macdonald-modern-algebra
-    loc: "Qualifying Exams 부록, June 2014 절의 Problem 6 (*), source/main.ptx:30674–30681; January 2012 절의 Section II: Rings and Fields, Problem 6 (*), source/main.ptx:31864–31871"
+    loc: "Qualifying Exams 부록, June 2014 절의 Problem 6 (*), source/main.ptx:30675–30681; January 2012 절의 Section II: Rings and Fields, Problem 6 (*), source/main.ptx:31864–31870"
     checked: original
     note: "출처는 아무 체 F 에서 F[x, y]/(y² − x³) 과 F[t², t³] 이 동형인 환임을 보이게 한다. (2)의 곡선과 매개식을 환의 말로 쓴 것이다."
+  - ref: zhang-multiloop-integral-reduction
+    loc: "4.3 Polynomial tangent vector field, Example 4.10, p.77"
+    checked: original
+    note: "출처는 y² − x³ = 0 의 편도함수로 특이점이 (0, 0) 하나임을 구하고 'cusp point' 라 부른다. (2)의 곡선이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

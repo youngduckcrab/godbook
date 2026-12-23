@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처의 (a)는 교점의 중복도가 1 이상인 것이 정확히 P 가 두 곡선 위에 모두 있을 때라는 것이고, (e)는 서로 다른 두 직선이 중복도 1 로 만난다는 것이다. (a)는 (1)에서 두 점의 중복도가 모두 1 이상일 때를 말하고, (e)는 (3)의 두 곡선이 직선인 경우이다."
   - ref: traves-converse-pascal
-    loc: "3절 앞의 문단, Theorem 6 (Bézout's Theorem) 다음, p.9"
+    loc: "2.1절 The Power of Projective Space, Theorem 6 (Bézout's Theorem) 다음의 문단, p.9"
     checked: original
     note: "출처는 두 곡선이 점 P 에서 가로질러 만나면, 곧 접공간 사이에 포함 관계가 없으면 P 를 한 번으로 세고, 접하거나 한 곡선의 가지가 여럿 지나면 여러 번으로 센다고 말한다. 증명은 적지 않는다. (3)이 앞의 말에 해당하고, (1)과 (2)가 뒤의 말에 해당한다."
 status: reviewed
