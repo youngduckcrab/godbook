@@ -9,7 +9,6 @@ requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3,
 status: in-progress
 planned_units:
   - 체비쇼프 다항식과 최량 근사
-  - 직교다항식과 가우스 구적
   - 수치적분
   - 비선형 방정식
   - 반복법
