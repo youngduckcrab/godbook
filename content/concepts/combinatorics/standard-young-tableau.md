@@ -10,9 +10,9 @@ summary: 영 그림의 칸에 1 부터 n 까지를 한 번씩 적은 것이 타�
 requires: [natural-numbers-are-infinite, integer-partition, young-diagram, function, function-composition, injective-surjective-bijective, inverse-function, adding-or-removing-an-element, finite-set, number-of-elements-is-unique, symmetric-group, order-of-symmetric-group, group-action, factorial, finite-sums-in-a-ring, sum-over-a-finite-set-in-an-abelian-group, mathematical-induction, prime-number, well-ordering-principle]
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.2.1. Definitions, Definitions 5.2.1–5.2.2, Example 5.2.3 (pp.264–266); 5.2.2. Basic properties, Propositions 5.2.5–5.2.7 (pp.268–269), Exercises 5.2.1, 5.2.3 (pp.269–271); 5.3.4. The symmetric group acts on tableaux and tabloids, Definition 5.3.9 (p.277); 5.9.6. The rank of S^λ, Lemma 5.9.17 (p.376)"
+    loc: "5.2.1. Definitions and examples, Definition 5.2.1 (pp.264–265), Remark 5.2.2, Example 5.2.3 (p.266); 5.2.2. First properties, Propositions 5.2.5–5.2.7 (pp.267–269); 5.2.3. The hook length formula, Exercises 5.2.1, 5.2.3 (pp.269–271); 5.3.4. The symmetric group acts on tableaux and tabloids, Definition 5.3.9 (p.277), Proposition 5.3.13 (b), (d) (pp.281–283); 5.9.6. The rank of S^λ, Lemma 5.9.17 (p.376)"
     checked: original
-    note: "출처의 타블로는 아무 도형(diagram)의 칸에 양의 정수를 적은 것이고, 1 부터 n 까지를 한 번씩 적은 것을 'n-tableau' 라 한다. 이 항목의 λ-타블로는 영 그림의 n-tableau 이다. (1)의 개수 n! 은 p.265 의 말과 Exercise 5.2.1 (a)이고, 글자에 치환을 쓰는 작용 w∘T 는 Definition 5.3.9 이다. 이웃한 칸만 견주어도 된다는 것은 출처에서도 따로 증명한다(p.269). 표준 타블로의 개수 f^λ 의 기호는 Lemma 5.9.17 의 것이다."
+    note: "출처의 타블로는 아무 도형(diagram)의 칸에 양의 정수를 적은 것이고, 1 부터 n 까지를 한 번씩 적은 것을 'n-tableau' 라 한다. 이 항목의 λ-타블로는 영 그림의 n-tableau 이다. (1)의 개수 n! 은 p.265 의 말과 Exercise 5.2.1 (a)이고, 글자에 치환을 쓰는 작용 w∘T 는 Definition 5.3.9 이다. (1)의 끝의 σ 가 있고 하나뿐이라는 것은 Proposition 5.3.13 (b), (d)에 해당한다. 떨어진 칸의 부등식 (7)의 (i)은 Proposition 5.2.5 (p.267)와 이어지고, 행과 열마다 이웃한 칸만 견주어도 된다는 것은 Proposition 5.2.7 (p.269)이며 증명은 출처의 부록 A.1 에 있다. Example 5.2.3 은 모양 (2, 2) 와 (3, 2) 의 표준 타블로 둘과 다섯을 모두 늘어놓는다. (6)의 값과 같다. 표준 타블로의 개수 f^λ 의 기호는 Lemma 5.9.17 의 것이다."
   - ref: prasad-introduction-to-schur-polynomials
     loc: "7. Schur to Complete and Elementary via Tableaux, Definition 7.8, Exercises 7.9, 7.10 (p.10)"
     checked: original

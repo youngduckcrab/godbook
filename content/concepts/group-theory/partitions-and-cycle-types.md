@@ -13,15 +13,19 @@ sources:
   - ref: grinberg-symmetric-group-algebra
     loc: "3.9.2. Symmetric groups, Definition 3.9.6 (p.92), Examples 3.9.7–3.9.8 (pp.92–93), Theorem 3.9.9 (pp.93–94), Corollary 3.9.10 (pp.94–95)"
     checked: original
-    note: "출처는 순환형(cycle type)을 처음부터 궤도의 크기를 큰 것부터 적은 분할로 정의한다(Definition 3.9.6). 이 사이트에서 순환형은 궤도의 크기마다 그 개수를 적은 함수이므로, 여기서는 그 함수가 정하는 분할에 따로 이름을 붙였다. (2)는 Theorem 3.9.9 이고 이 사이트에서는 치환의 순환형에 관한 앞의 정리에서 바로 나온다. (3)은 Corollary 3.9.10 의 (a)–(c)이다."
+    note: "출처는 순환형(cycle type)을 처음부터 궤도의 크기를 큰 것부터 적은 분할로 정의한다(Definition 3.9.6). 이 사이트에서 순환형은 궤도의 크기마다 그 개수를 적은 함수이므로, 여기서는 그 함수가 정하는 분할에 따로 이름을 붙였다. (2)는 Theorem 3.9.9 이고 이 사이트에서는 치환의 순환형에 관한 앞의 정리에서 바로 나온다. (3)은 Corollary 3.9.10 의 (a)–(c)이다. 예시 '분할 $(3, 3, 2, 1)$에서 치환 만들기'는 Corollary 3.9.10 (a)의 증명(p.95)이 X 를 크기 λ₁, λ₂, … 인 토막으로 나누어 토막마다 순환치환을 잡는 것과 같은 발상이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.13 Proof of Theorem 4.36 (p.60)"
     checked: original
     note: "출처는 'the number of partitions equals the number of conjugacy classes in Sn' 을 증명 없이 쓴다. (3)의 개수에 관한 문장이다."
   - ref: judson-abstract-algebra
-    loc: "14.2절 The Class Equation, Example 14.14 (p.171)"
+    loc: "14.2절 The Class Equation, Example 14.14 (p.171); 6.5절 Exercises, 연습문제 15 (p.79)"
     checked: original
-    note: "출처는 S_n 의 켤레류의 개수가 n 을 양의 정수의 합으로 나누는 방법의 수라고 설명하고 S₃ 의 경우를 적는다. (3)의 개수에 관한 문장이다."
+    note: "출처는 S_n 의 켤레류의 개수가 n 을 양의 정수의 합으로 나누는 방법의 수라고 설명하고 S₃ 의 경우를 적는다. (3)의 개수에 관한 문장이다. 6.5절 연습문제 15 는 순환 분해에 나오는 순환의 길이를 순서 없이 늘어놓은 것을 'cycle structure' 라 하고, 그것이 같은 것과 켤레인 것이 같은 조건임을 보이라고 한다. (2)에 해당한다."
+  - ref: grinberg-reiner-hopf-algebras-in-combinatorics
+    loc: "2.5. Cauchy product, Hall inner product, self-duality, 각주 129 (p.64)"
+    checked: original
+    note: "각주는 순환형을 궤도의 길이를 큰 것부터 적은 목록, 곧 |X| 의 분할로 정의한다. 이 항목의 λ(σ) 와 같다. S_n 의 두 치환의 순환형이 같은 것과 켤레인 것이 같은 조건이라는 (2)도 알려진 사실로 적는다. 다른 저자들은 작은 것부터 적거나 multiset 으로 다룬다는 말도 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

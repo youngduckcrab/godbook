@@ -11,9 +11,9 @@ requires: [finite-set, number-of-elements-is-unique, injective-surjective-biject
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.10.1. A bit of combinatorics: the Young alternative, Theorem 5.10.1 (p.377)와 그 증명 (pp.379–384), Remark 5.10.3 (pp.384–385), Exercise 5.10.2 (p.385); 5.10.2. Algebraic consequences: the sandwich lemmas, Lemma 5.10.5 (p.385), Theorem 5.10.6 (p.386), Corollary 5.10.7 (p.388)"
+    loc: "5.10.1. A bit of combinatorics: the Young alternative, Theorem 5.10.1 (p.377), Example 5.10.2 (pp.378–379), Theorem 5.10.1 의 증명 (pp.379–384), Remark 5.10.3 (pp.384–385), Exercise 5.10.2 (p.385); 5.10.2. Algebraic consequences: the sandwich lemmas, Lemma 5.10.5 (p.385), Theorem 5.10.6 (p.386), Corollary 5.10.7 (p.388)"
     checked: original
-    note: "출처는 모양이 λ 인 타블로 S 와 모양이 μ 인 타블로 T 에서 S 의 같은 행에 있는 서로 다른 두 수가 T 의 같은 열에 있는 일이 없으면 λ₁ + ⋯ + λ_i ≤ μ₁ + ⋯ + μ_i 이고((b)), λ = μ 이면 rS = cT 인 r ∈ R(S), c ∈ C(T) 가 있다고((c)) 진술하며 이것을 'Young alternative' 라 부른다. S 의 행 번호를 단어 f 로 적으면 (b), (c)가 이 항목의 (2), (3)에 해당한다. 출처는 열의 글자를 S 의 행 번호 순으로 다시 놓아 증명하고, 이 항목은 열마다 글자를 센다. (3)의 π 가 하나뿐이라는 것은 Exercise 5.10.2 (a)에 해당한다. Lemma 5.10.5, Theorem 5.10.6, Corollary 5.10.7 은 (1)의 0 이 되는 쪽, (3), (4)의 첫 등식에 해당하는 말을 행 부분군의 합과 열 부분군의 부호 합을 군환에서 곱한 꼴로 적는다."
+    note: "출처는 모양이 λ 인 타블로 S 와 모양이 μ 인 타블로 T 에서 S 의 같은 행에 있는 서로 다른 두 수가 T 의 같은 열에 있는 일이 없으면 λ₁ + ⋯ + λ_i ≤ μ₁ + ⋯ + μ_i 이고((b)), λ = μ 이면 rS = cT 인 r ∈ R(S), c ∈ C(T) 가 있다고((c)) 진술하며 이것을 'Young alternative' 라 부른다. S 의 행 번호를 단어 f 로 적으면 (b), (c)가 이 항목의 (2), (3)에 해당한다. 출처는 열의 글자를 S 의 행 번호 순으로 다시 놓아 증명하고, 이 항목은 열마다 글자를 센다. (3)의 π 가 하나뿐이라는 것은 Exercise 5.10.2 (a)에 해당한다. Lemma 5.10.5, Theorem 5.10.6, Corollary 5.10.7 은 (1)의 0 이 되는 쪽, (3), (4)의 첫 등식에 해당하는 말을 행 부분군의 합과 열 부분군의 부호 합을 군환에서 곱한 꼴로 적는다. 예시 '지배하지 않는 $\\lambda = (2, 2)$와 $\\alpha = (3, 1)$'은 Example 5.10.2 (b)와, 예시 '$\\lambda = (3, 2)$에서 $\\pi$를 찾기'는 Example 5.10.2 (c)와 같은 발상이다. 출처의 모양은 (3, 2, 1) 과 (2, 2, 2), 그리고 (3, 2, 1) 둘이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.13 Proof of Theorem 4.36, Lemma 4.40 과 그 증명, Lemma 4.41 과 그 증명 (p.59)"
     checked: original

@@ -14,6 +14,10 @@ sources:
     loc: "3.2. Shadow sets, Definition 3.2, Definition 3.3, Theorem 3.4 (pp.6–8)"
     checked: original
     note: "출처는 치환의 점 (i, w(i))에서 그림자 선을 그어 두 타블로의 행을 차례로 읽는 Viennot 의 서술을 증명 없이 적는다. 가로 반직선의 높이가 P 의 행이고 세로 반직선의 가로 좌표가 Q 의 행이다. 이 항목의 점집합 Γ_j 는 그림자 선 하나에 놓인 점들에 해당하고 Γ′ 은 출처의 'shadow set' 에 해당한다. 출처도 이 절차를 치환이 아닌 점집합('rook placement')에 쓴다. 이 항목은 선을 그리지 않고 사슬의 길이로 Γ_j 를 정하며 모든 단계를 증명한다."
+  - ref: prasad-introduction-to-schur-polynomials
+    loc: "18. The Robinson-Schensted-Knuth Correspondences, Definition 18.1, Lemma 18.2 (p.27)"
+    checked: original
+    note: "출처는 행렬 A 에서 열 번호를 읽은 단어와 행 번호를 읽은 단어의 P 를 짝지어 대응을 정의한다. 이 정의에서는 A 를 전치하면 두 타블로가 서로 바뀐다. 두 타블로의 모양이 같다는 Lemma 18.2 의 증명은 그린의 정리로 모양이 행과 열을 맞바꾸어도 변하지 않음을 본다. A 가 치환 하나를 나타내는 0, 1 행렬이면 (3)에서 두 모양이 같다는 말에 해당한다. 이 항목은 둘째 타블로를 새 칸이 생긴 차례로 정하므로 (2), (3)을 따로 증명한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

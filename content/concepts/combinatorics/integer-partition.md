@@ -10,17 +10,17 @@ summary: 0 이상인 정수의 열로서 합이 n 인 것을 n 의 합성열이�
 requires: [function, partition, injective-surjective-bijective, inverse-function, finite-set, number-of-elements-is-unique, subset-of-finite-set, image-of-finite-set, disjoint-union-count, mathematical-induction, prime-number, well-ordering-principle, even-and-odd, natural-numbers-are-infinite, number-groups, finite-product-in-a-group, finite-sums-in-a-ring, sum-over-a-finite-set-in-an-abelian-group, number-of-functions]
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.1.1. Definitions and examples, Definition 5.1.1 (pp.252–253), p.254 의 예; 5.1.3. Some notations regarding partitions, Definition 5.1.8 (p.261); 3.9.2. Symmetric groups (p.92)"
+    loc: "5.1.1. Definitions and examples, Definition 5.1.1 (pp.252–253), p.254 의 예, p.257 의 표; 5.1.3. Some notations regarding partitions, Definition 5.1.8 (p.261); 3.9.2. Symmetric groups (p.92); 6.7.1. Partitions, Example 6.7.4 (a) (p.716)"
     checked: original
-    note: "출처는 양의 정수의 유한 열을 composition, 그 가운데 항이 커지지 않는 것을 partition 이라 하고, 크기 |a| 와 길이 ℓ(a), n 의 분할을 이 항목과 같이 정한다(pp.252–253). i 가 길이보다 크면 i번째 항을 0 으로 읽는 약속도 출처의 것이다(p.253). 빈 분할을 ∅ 로 쓰는 것도 출처의 것이다(p.253). 같은 항을 지수로 줄여 쓰는 표기는 Definition 5.1.8 의 것이다. 출처의 composition 은 0 을 항으로 허락하지 않는다. 이 항목의 합성열은 0 을 허락한다."
+    note: "출처는 양의 정수의 유한 열을 composition, 그 가운데 항이 커지지 않는 것을 partition 이라 하고, 크기 |a| 와 길이 ℓ(a), n 의 분할을 이 항목과 같이 정한다(pp.252–253). i 가 길이보다 크면 i번째 항을 0 으로 읽는 약속도 출처의 것이다(p.253). 빈 분할을 ∅ 로 쓰는 것도 출처의 것이다(p.253). 같은 항을 지수로 줄여 쓰는 표기는 Definition 5.1.8 의 것이다. 출처의 composition 은 0 을 항으로 허락하지 않는다. 이 항목의 합성열은 0 을 허락한다. 3.9.2 소절은 (5, 1, 2) 와 (5, 2, 0) 이 분할이 아니라고 적는다(p.92). 반례 '$(3, 0, 2)$와 $(3, 2, 0)$은 $5$의 합성열이지만 분할이 아니다'와 같은 발상이다. (6)의 작은 경우 가운데 4 의 분할은 p.257 의 표에, 5 의 분할 일곱 개는 Example 6.7.4 (a)에도 늘어놓여 있다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
-    loc: "2.1. Definition of Λ, Definition 2.1.3 과 그 다음 문단 (p.41); 2.2. Other Bases, Definition 2.2.1 (p.43); 4.3. Bialgebra and double cosets, Definition 4.3.1 (p.117)"
+    loc: "2.1. Definition of Λ, Definition 2.1.3 과 그 다음 문단 (p.41); 2.2. Other Bases, Definition 2.2.1 (pp.43–44); 4.3. Bialgebra and double cosets, Definition 4.3.1 (pp.117–118)"
     checked: original
     note: "출처는 분할을 끝이 모두 0 인 무한한 열 (λ₁, λ₂, …) 로 정의한다(p.41). (2)는 유한 열로 정한 분할과 그런 무한한 열이 같은 자료라는 진술이다. 0 을 허락하는 유한 열은 출처 Definition 4.3.1(p.117)의 'almost-composition' 과 같다. (5)의 정렬은 출처 p.41 이 'Every weak composition α lies in the S(∞)-orbit of a unique partition' 이라고 증명 없이 적는 것의 유한 열 꼴이다. (4)의 개수 (m₁, …, mₙ) 로 분할을 적는 것은 출처 Definition 2.2.1(p.43)의 'multiplicative notation' 이다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "3.3 Partitions of Integers, Definition 3.3.1, Example 3.3.2 (p.59), Example 3.3.3 (p.60), p.61 의 점화식과 표; Exercises 3.3 (p.62)"
+    loc: "3.3 Partitions of Integers, Definition 3.3.1, Example 3.3.2 (p.59), Example 3.3.3 (p.60), p.61 의 점화식과 표, p.62 의 켤레에 관한 문단; Exercises 3.3, 연습문제 5, 6 (p.62)"
     checked: original
-    note: "출처는 분할을 합이 n 인 양의 정수의 'multiset' 으로 정의하고 그 개수를 p_n 으로 쓴다. 분할이 1 의 개수, 2 의 개수, …로 정해진다는 말(p.59)이 (4)이다. p₀ = 1 이고, n = 5 의 분할 7개의 목록(Example 3.3.2)과 p.61 의 표에 적힌 1, 2, 3, 5, 7, 11, 15 가 (6)의 값과 같다. 출처는 항의 개수가 k 인 분할의 개수 p_k(n) 의 점화식 p_k(n) = p_k(n − k) + p_{k−1}(n − 1) 로 표를 만들고, (6)은 첫 항이 k 이하인 분할을 센다."
+    note: "출처는 분할을 합이 n 인 양의 정수의 'multiset' 으로 정의하고 그 개수를 p_n 으로 쓴다. 분할이 1 의 개수, 2 의 개수, …로 정해진다는 말(p.59)이 (4)이다. p₀ = 1 이고, n = 5 의 분할 7개의 목록(Example 3.3.2)과 p.61 의 표에 적힌 1, 2, 3, 5, 7, 11, 15 가 (6)의 값과 같다. 출처는 항의 개수가 k 인 분할의 개수 p_k(n) 의 점화식 p_k(n) = p_k(n − k) + p_{k−1}(n − 1) 로 표를 만들고, (6)은 첫 항이 k 이하인 분할을 센다. 가장 큰 항이 k 인 분할의 개수도 p_k(n) 이라는 말(p.62)과 표의 p₄(7) = 3 을 함께 읽으면 확인 질문 '$7$의 분할 가운데 첫 항이 $4$인 것은 몇 개인가?'의 답이 된다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.12 Representations of Sn, Definition 4.35 (p.58)"
     checked: original

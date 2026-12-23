@@ -11,9 +11,9 @@ requires: [finite-set, number-of-elements-is-unique, injective-surjective-biject
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.3.3. Tabloids, Definition 5.3.6 (p.275), Proposition 5.3.8 (pp.276–277); 5.3.4. The symmetric group acts on tableaux and tabloids, Definition 5.3.10 (p.277), Proposition 5.3.13 (pp.281–283), Exercise 5.3.2 (p.284); 5.3.5. Young modules, Definition 5.3.15, Example 5.3.16 (p.285), Example 5.3.17 (pp.285–286); 5.4.1. Definition and examples, Example 5.4.3 (p.288); 5.2.3. The hook length formula, Exercise 5.2.1 (p.269)"
+    loc: "5.3.3. Tabloids, Definition 5.3.6 (p.275), Proposition 5.3.8 (pp.276–277); 5.3.4. The symmetric group acts on tableaux and tabloids, Definition 5.3.10 (p.277), Proposition 5.3.13 (pp.281–283), Exercise 5.3.2 (p.284); 5.3.5. Young modules, Definition 5.3.15, Example 5.3.16 (p.285), Example 5.3.17 (pp.285–286); 5.4.1. Definition and examples, Example 5.4.3 (p.288), Example 5.4.4 (p.289); 5.5.1. Row symmetrizers and column antisymmetrizers, Proposition 5.5.7 (a) (p.299); 5.2.3. The hook length formula, Exercise 5.2.1 (p.269)"
     checked: original
-    note: "출처의 Young module 은 타블로이드 전체의 집합 위의 순열 표현이고, 타블로이드는 같은 행에 같은 글자가 든 타블로의 동치류이다. 이 항목은 동치류 대신 글자마다 그 행 번호를 적은 단어를 쓰고, 분할이 아닌 합성열에도 같은 정의를 쓴다. (1)의 추이성은 Proposition 5.3.13 (c)에 해당한다. Exercise 5.3.2 는 R(T) 의 왼쪽 잉여류의 집합과 타블로이드의 집합이 S_n 의 작용까지 같다는 것으로, (4)의 증명의 첫 단계이다. (7)의 세 경우는 Example 5.3.16, Example 5.3.17 과 Example 5.4.3 에 있다. Exercise 5.2.1 (b)는 행마다 커지는 타블로가 n!/(λ₁!λ₂!⋯λ_k!)개라는 것이고, Proposition 5.3.8 의 전단사를 거치면 (2)의 단어의 개수이다."
+    note: "출처의 Young module 은 타블로이드 전체의 집합 위의 순열 표현이고, 타블로이드는 같은 행에 같은 글자가 든 타블로의 동치류이다. 이 항목은 동치류 대신 글자마다 그 행 번호를 적은 단어를 쓰고, 분할이 아닌 합성열에도 같은 정의를 쓴다. (1)의 추이성은 Proposition 5.3.13 (c)에 해당한다. Exercise 5.3.2 는 R(T) 의 왼쪽 잉여류의 집합과 타블로이드의 집합이 S_n 의 작용까지 같다는 것으로, (4)의 증명의 첫 단계이다. (7)의 세 경우는 Example 5.3.16, Example 5.3.17 과 Example 5.4.3 에 있고, (ii)는 Example 5.4.4 에도 있다. Proposition 5.5.7 (a)는 행 부분군의 원소의 개수를 행의 칸 수의 계승의 곱으로 준다. (2)의 |S_α| 에 해당한다. Exercise 5.2.1 (b)는 행마다 커지는 타블로가 n!/(λ₁!λ₂!⋯λ_k!)개라는 것이고, Proposition 5.3.8 의 전단사를 거치면 (2)의 단어의 개수이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.14 Induced representations for Sn (p.60), Theorem 4.46 과 그 증명 (pp.60–61)"
     checked: original

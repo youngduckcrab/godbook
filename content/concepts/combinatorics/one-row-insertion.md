@@ -11,9 +11,9 @@ requires: [natural-numbers-are-infinite, finite-product-in-a-group, finite-set, 
 proof: full
 sources:
   - ref: prasad-introduction-to-schur-polynomials
-    loc: "9. Schensted’s insertion algorithm, 함수 ι 의 정의와 Example 9.1 (p.13), 함수 ∂ 의 정의 (p.13)"
+    loc: "9. Schensted’s insertion algorithm, 함수 ι 의 정의와 Example 9.1 (p.13), 함수 ∂ 의 정의 (p.13); 12. The plactic Pieri rules, Lemma 12.1 과 그 증명 (p.16)"
     checked: original
-    note: "행 넣기의 정의는 출처의 ι 와 같다. 출처는 행의 글자와 밀려난 글자를 짝으로 적고, 넣는 자리는 따로 이름 붙이지 않는다. 되돌리기의 조건은 출처와 다르다. 출처의 ∂ 는 되돌려 넣을 글자 a 이하인 마지막 글자를 고르는데, 그러면 a 와 같은 글자가 행에 있을 때 처음 행으로 돌아가지 않는다. 이 항목은 y 보다 작은 마지막 글자를 고른다. 그 차이를 보이는 것이 반례 '같은 글자까지 고르면 되돌아가지 않는 행'이다."
+    note: "행 넣기의 정의는 출처의 ι 와 같다. 출처는 행의 글자와 밀려난 글자를 짝으로 적고, 넣는 자리는 따로 이름 붙이지 않는다. 되돌리기의 조건은 출처와 다르다. 출처의 ∂ 는 되돌려 넣을 글자 a 이하인 마지막 글자를 고르는데, 그러면 a 와 같은 글자가 행에 있을 때 처음 행으로 돌아가지 않는다. 이 항목은 y 보다 작은 마지막 글자를 고른다. 그 차이를 보이는 것이 반례 '같은 글자까지 고르면 되돌아가지 않는 행'이다. Lemma 12.1 은 두 글자를 이어서 넣을 때 새 칸의 자리를 견주는 것이고, 그 증명은 첫째 행에서 밀려나는 두 글자를 비교하고 귀납한다. (6)은 행 하나에서 넣는 자리를 비교한 것이다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
     loc: "2.5. Cauchy product, Hall inner product, self-duality, RS-insertion 의 정의 (p.57), row bumping lemma 와 각주 118 (p.58), 각주 121 (p.60)"
     checked: original

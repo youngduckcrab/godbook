@@ -11,9 +11,9 @@ requires: [integer-partition, standard-young-tableau, robinson-schensted-corresp
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.21.3. A combinatorial consequence: the sum of all f^λ, Corollary 5.21.11 (p.616), Example 5.21.12 (p.617), 증명 뒤의 언급과 Exercise 5.21.2 (p.623)"
+    loc: "5.21.3. A combinatorial consequence: the sum of all f^λ, Corollary 5.21.11 (p.616), Example 5.21.12 (p.617), 증명 뒤의 언급과 Exercise 5.21.2 (p.623); 3.15.3. About the general case, Theorem 3.15.1 (c), Remark 3.15.2 의 표 (p.146)"
     checked: original
-    note: "대합의 뜻은 출처와 같고 항등치환을 넣는다. (2)가 Corollary 5.21.11 이다. 출처는 군환의 기저와 대각합으로 증명하고, 조합론의 증명이 있는 문헌을 든다. (3)의 점화식은 Exercise 5.21.2 (b)이다. n = 4 에서 열 개라는 셈은 Example 5.21.12 에 있다."
+    note: "대합의 뜻은 출처와 같고 항등치환을 넣는다. (2)가 Corollary 5.21.11 이다. 출처는 군환의 기저와 대각합으로 증명하고, 조합론의 증명이 있는 문헌을 든다. (3)의 점화식은 Exercise 5.21.2 (b)이다. n = 4 에서 열 개라는 셈은 Example 5.21.12 에 있다. Exercise 5.21.2 (a)는 맞바꾸는 쌍의 개수로 나누어 대합을 세는 공식이고, 예시 '$n = 5$에서 두 가지로 세기'의 둘째 셈과 같은 발상이다. (3)의 값 1, 2, 4, 10, 26, 76, 232 는 Remark 3.15.2 의 표에도 있다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.1 Frobenius-Schur indicator, Theorem 4.4 (p.47); 4.12, Problem 4.39 (p.59)"
     checked: original

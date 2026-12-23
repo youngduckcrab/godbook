@@ -13,7 +13,7 @@ sources:
   - ref: grinberg-symmetric-group-algebra
     loc: "5.4.1. Definition and examples, Example 5.4.2 (pp.287–288), Example 5.4.3 (p.288), Example 5.4.4 (pp.289–290); 5.4.3. More examples, Example 5.4.7 (pp.293–294), Exercise 5.4.1 (p.294)"
     checked: original
-    note: "(1)은 Example 5.4.3, (2)는 Example 5.4.4, (3)의 동형은 Example 5.4.2 의 끝에 있다. Example 5.4.7 은 S^{(2,2)} 가 2 차원이고 e_{12\\34} 와 e_{13\\24} 가 기저라고 적는다. '$S^{(2, 2)}$의 기저와 행렬'의 기저는 그것과 같다. Exercise 5.4.1 은 그 표현이 기약일 체의 표수를 묻는다."
+    note: "(1)은 Example 5.4.3, (2)는 Example 5.4.4, (3)의 동형은 Example 5.4.2 의 끝에 있다. Example 5.4.7 은 S^{(2,2)} 가 2 차원이고 e_{12\\\\34} 와 e_{13\\\\24} 가 기저라고 적는다. '$S^{(2, 2)}$의 기저와 행렬'의 기저는 그것과 같다. Exercise 5.4.1 은 그 표현이 기약일 체의 표수를 묻는다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.12 Representations of Sn, Example 4.37 (pp.58–59); 3.8 Character tables, examples, Example 3.15 (p.41)"
     checked: original

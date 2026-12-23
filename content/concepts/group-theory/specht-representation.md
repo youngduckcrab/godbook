@@ -12,7 +12,7 @@ sources:
   - ref: grinberg-symmetric-group-algebra
     loc: "5.4.1. Definition and examples, Definition 5.4.1 (pp.286–287), Example 5.4.2 (pp.287–288), Example 5.4.3 (p.288), Example 5.4.4 (pp.289–290); 5.4.2. Properties, Lemma 5.4.6 (pp.291–293); 5.4.3. More examples, Example 5.4.7 (pp.293–294); 5.3.3. Tabloids, Definition 5.3.6 (p.275); 5.3.4. The symmetric group acts on tableaux and tabloids, Definition 5.3.10 (pp.277–278), Proposition 5.3.13 (pp.281–283), Proposition 5.3.14 (p.284); 5.5.1. Row symmetrizers and column antisymmetrizers, Proposition 5.5.12 (p.303)"
     checked: original
-    note: "출처는 폴리타블로이드를 열 안정자의 원소에 부호를 붙여 타블로이드에 작용시킨 합으로 정의하고, 이 항목의 정의와 같은 식은 Proposition 5.5.12 이다. (2)와 (3)은 Lemma 5.4.6 (a)–(c), (5)는 Definition 5.3.6 의 타블로이드와 Proposition 5.3.14 (a)에 해당한다. '$\\lambda = (2, 2)$에서 폴리타블로이드 사이의 관계'의 폴리타블로이드는 Example 5.4.7 의 것이고, 출처는 이들이 일차종속이며 차원이 2 라고 적는다. '행 번호가 같은 두 타블로의 폴리타블로이드'와 같은 현상은 Example 5.4.2 의 e_{12\\\\3} 과 e_{21\\\\3} 의 계산에 있다."
+    note: "출처는 폴리타블로이드를 열 안정자의 원소에 부호를 붙여 타블로이드에 작용시킨 합으로 정의하고, 이 항목의 정의와 같은 식은 Proposition 5.5.12 이다. (2)와 (3)은 Lemma 5.4.6 (a)–(c), (5)는 Definition 5.3.6 의 타블로이드와 Proposition 5.3.14 (a)에 해당한다. '$\\lambda = (2, 2)$에서 폴리타블로이드 사이의 관계'의 폴리타블로이드는 Example 5.4.7 의 것이고, 출처는 이들이 일차종속이며 차원이 2 라고 적는다. '행 번호가 같은 두 타블로의 폴리타블로이드'와 같은 현상은 Example 5.4.2 의 e_{12\\\\3} 과 e_{21\\\\3} 의 계산에 있다. 예시 '$\\lambda = (n)$과 $\\lambda = (1^n)$'은 Example 5.4.3, Example 5.4.4 와 같은 대상이다."
   - ref: kochhar-wildon-murnaghan-nakayama
     loc: "2.1. Skew tableaux and skew Specht modules (pp.3–4), 2.2. Garnir relations and the Standard Basis Theorem, 식 (2.1), (2.2) (p.4)"
     checked: original

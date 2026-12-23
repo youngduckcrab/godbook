@@ -13,11 +13,15 @@ sources:
   - ref: grinberg-symmetric-group-algebra
     loc: "5.3.1. Horizontal and vertical permutations, Definition 5.3.1 (pp.272–273); 5.3.2. Row-equivalence and column-equivalence, Proposition 5.3.5 (p.274); 5.3.4. The symmetric group acts on tableaux and tabloids, Proposition 5.3.12 (p.279); 5.5.1. Row symmetrizers and column antisymmetrizers, Definition 5.5.1 (p.296), Proposition 5.5.5, Corollary 5.5.6, Proposition 5.5.7 (p.299), Proposition 5.5.9 (p.301), Proposition 5.5.10 (p.302), Proposition 5.5.11 (pp.302–303)"
     checked: original
-    note: "출처는 행 부분군과 열 부분군을 R(T), C(T) 로 쓰고, 열 안정자의 부호 합을 군환의 원소로 정의하여 'column antisymmetrizer' 라 부른다. 이 항목의 ϰ_t 는 그 원소가 표현공간 V 위에 주는 선형사상이다. (1)의 R_t ∩ C_t = {e} 는 Proposition 5.3.5 (a), 원소의 개수는 Proposition 5.5.7, (2)는 Proposition 5.3.12 (c)와 Proposition 5.5.11, (3)은 Proposition 5.5.5 (b)와 Corollary 5.5.6 (b)에 해당한다. (5)의 호환에 관한 말은 Proposition 5.5.9 (a)이다. Proposition 5.5.10 은 원소마다 역원으로 바꾸는 사상이 이 합을 고정한다는 것으로, (6)의 증명의 계산과 같다."
+    note: "출처는 행 부분군과 열 부분군을 R(T), C(T) 로 쓰고, 열 안정자의 부호 합을 군환의 원소로 정의하여 'column antisymmetrizer' 라 부른다. 이 항목의 ϰ_t 는 그 원소가 표현공간 V 위에 주는 선형사상이다. (1)의 R_t ∩ C_t = {e} 는 Proposition 5.3.5 (a), 원소의 개수는 Proposition 5.5.7, (2)는 Proposition 5.3.12 (c)와 Proposition 5.5.11, (3)은 Proposition 5.5.5 (b)와 Corollary 5.5.6 (b)에 해당한다. (5)의 호환에 관한 말은 Proposition 5.5.9 (a)이다. Proposition 5.5.10 은 원소마다 역원으로 바꾸는 사상이 이 합을 고정한다는 것으로, (6)의 증명의 계산과 같다. Definition 5.3.1 다음의 예(p.273)는 모양이 (3, 2) 인 타블로의 행 부분군과 열 부분군이 원소를 12 개, 4 개 갖는다고 적는다. 예시 '$\\lambda = (3, 2)$인 타블로 하나'와 모양과 계산이 같고 글자를 놓은 자리가 다르다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.12 Representations of Sn (p.58)"
     checked: original
     note: "출처는 1, …, n 을 행마다 왼쪽부터 차례로 채운 타블로에서 'row subgroup' P_λ 와 'column subgroup' Q_λ 를 정하고 P_λ ∩ Q_λ = {1} 이라고 적는다. 열 부분군의 부호 합은 |Q_λ| 로 나눈 꼴 b_λ 로 쓴다."
+  - ref: kochhar-wildon-murnaghan-nakayama
+    loc: "2.1. Skew tableaux and skew Specht modules (p.3)"
+    checked: original
+    note: "출처는 기운 영 그림의 타블로 t 에서 행마다, 열마다 글자의 집합을 그대로 두는 치환의 부분군을 R(t), C(t) 로 쓴다. μ = ∅ 이면 이 항목의 R_t, C_t 와 같은 집합이다. 출처의 대칭군은 오른쪽에서 작용한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

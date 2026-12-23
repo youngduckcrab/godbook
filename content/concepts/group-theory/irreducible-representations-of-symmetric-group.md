@@ -11,9 +11,9 @@ requires: [finite-set, injective-surjective-bijective, integer-partition, partit
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.13. Irreducibility, non-isomorphism and completeness, Theorem 5.13.1 (p.440); 5.13.1. Irreducibility, Corollary 5.13.3 (p.443), Proposition 5.13.4 (p.444); 5.13.2. Non-isomorphism, Lemma 5.13.5 (p.445), Corollary 5.13.6 과 두 증명 (pp.446–448); 5.13.3. Completeness, Corollary 5.13.8 (p.450), Corollary 5.13.9 (p.451)"
+    loc: "5.13. Irreducibility, non-isomorphism and completeness, Theorem 5.13.1 (p.440), 각주 105 (p.441); 5.13.1. Irreducibility, Corollary 5.13.3 (p.443), Proposition 5.13.4 (p.444); 5.13.2. Non-isomorphism, Lemma 5.13.5 (p.445), Corollary 5.13.6 과 두 증명 (pp.446–448); 5.13.3. Completeness, Corollary 5.13.8 (p.450), Corollary 5.13.9 (p.451)"
     checked: original
-    note: "Theorem 5.13.1 (a), (b), (c)가 (1), (4), (5)의 표현에 관한 말이다. 출처는 표수가 0 인 체 위에서 군환의 영 대칭자로 증명한다. Corollary 5.13.6 의 둘째 증명은 폴리타블로이드의 상의 계수를 같은 열의 호환으로 비교하고 Theorem 5.10.1 (b)를 쓴다. (2)의 증명과 같은 생각이고, 거기서는 동형사상에만 쓴다. Corollary 5.13.9 는 유한차원 표현이 슈페히트 표현의 직합과 동형이라는 것으로 (6)에 해당한다. Proposition 5.13.4 는 표수가 2 이면 기약이 아닌 슈페히트 표현이 있다는 예이다."
+    note: "Theorem 5.13.1 (a), (b), (c)가 (1), (4), (5)의 표현에 관한 말이다. 출처는 표수가 0 인 체 위에서 군환의 영 대칭자로 증명한다. Corollary 5.13.6 의 둘째 증명은 폴리타블로이드의 상의 계수를 같은 열의 호환으로 비교하고 Theorem 5.10.1 (b)를 쓴다. (2)의 증명과 같은 생각이고, 거기서는 동형사상에만 쓴다. Corollary 5.13.9 는 유한차원 표현이 슈페히트 표현의 직합과 동형이라는 것으로 (6)에 해당한다. Proposition 5.13.4 는 표수가 2 이면 기약이 아닌 슈페히트 표현이 있다는 예이다. 모든 기약 표현이 나온다는 것을 켤레류의 개수가 분할의 개수라는 사실에서 얻는 길은 각주 105 가 적는다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.12 Representations of Sn, Theorem 4.36 (p.58); 4.13 Proof of Theorem 4.36 (pp.59–60); 4.14 Induced representations for Sn, Proposition 4.44, Definition 4.45 (p.60); 4.15 The Frobenius character formula, Remark (p.63)"
     checked: original

@@ -10,17 +10,17 @@ summary: 분할의 항을 행의 칸 수로 삼아 왼쪽 위로 모은 칸들�
 requires: [natural-numbers-are-infinite, integer-partition, finite-set, number-of-elements-is-unique, subset-of-finite-set, subset, cartesian-product, set-operations, injective-surjective-bijective, disjoint-union-count, finite-sums-in-a-ring, sum-over-a-finite-set-in-an-abelian-group, prime-number, well-ordering-principle, even-and-odd]
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.1.1. Definitions and examples, Definition 5.1.2 (pp.254–256); 5.1.2. Basic properties, Propositions 5.1.3–5.1.5 (pp.257–258), Proposition 5.1.7 (pp.259–261); 5.1.4. Conjugate partitions, Theorem 5.1.10, Example 5.1.11 (p.262)"
+    loc: "5.1.1. Definitions and examples, Definition 5.1.2 (pp.254–256); 5.1.2. Basic properties, Propositions 5.1.3–5.1.5 (pp.257–258), Proposition 5.1.7 (pp.259–261); 5.1.4. Conjugate partitions, Theorem 5.1.10, Example 5.1.11 (p.262), Remark 5.1.12 (p.264)"
     checked: original
-    note: "출처는 영 그림을 Y(λ) = {(i, j) : 1 ≤ i ≤ k, 1 ≤ j ≤ λ_i} 로 쓰고, 행을 위에서 아래로 세는 'English notation' 으로 그린다. 이 항목의 [λ] 와 같은 집합이고 그리는 방법도 같다. (2)는 출처 Proposition 5.1.7 의 (a), (c), (3)은 Theorem 5.1.10, (7)은 Proposition 5.1.3 과 Proposition 5.1.4 이다. 켤레 분할의 기호는 출처에서 λ^t 이다."
+    note: "출처는 영 그림을 Y(λ) = {(i, j) : 1 ≤ i ≤ k, 1 ≤ j ≤ λ_i} 로 쓰고, 행을 위에서 아래로 세는 'English notation' 으로 그린다. 이 항목의 [λ] 와 같은 집합이고 그리는 방법도 같다. (2)는 출처 Proposition 5.1.7 의 (a), (c), (1)의 칸의 총개수는 Proposition 5.1.4, (3)은 Theorem 5.1.10, (7)의 첫 문장은 Proposition 5.1.3 이다. 기운 영 그림을 뒤집은 것에 관한 Remark 5.1.12 는 (7)의 [ν′] ⊆ [λ′] 과 이어진다. 켤레 분할의 기호는 출처에서 λ^t 이다."
   - ref: ciocan-fontanine-weighted-hook-length
     loc: "1. Definitions and notations (p.3)"
     checked: original
     note: "떼어 낼 수 있는 칸을 출처는 'corner' 라 하고, (i, j) ∈ [λ] 이면서 (i + 1, j) 와 (i, j + 1) 이 [λ] 에 없는 것으로 정의한다. (4)의 조건 (ii)이다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
-    loc: "2.2. Other Bases, Definition 2.2.8 (p.46); 2.5. Cauchy product, Hall inner product, self-duality, 각주 112 (p.57)"
+    loc: "2.2. Other Bases, 각주 74 (p.44), Definition 2.2.8 (p.46); 2.5. Cauchy product, Hall inner product, self-duality, 각주 112 (p.57)"
     checked: original
-    note: "출처 식 (2.2.7)은 켤레 분할의 i번째 항을 λ_j ≥ i 인 j 의 개수로 정한다. (3)의 정의와 같다. 떼어 낼 수 있는 칸은 각주 112 의 'corner cell' 이다."
+    note: "출처 식 (2.2.7)은 켤레 분할의 i번째 항을 λ_j ≥ i 인 j 의 개수로 정한다. (3)의 정의와 같다. 떼어 낼 수 있는 칸은 각주 112 의 'corner cell' 이다. 영 그림을 가리키는 말은 'Ferrers diagram' 이고 각주 74 가 'Young diagrams' 라고도 부른다고 적는다. (2)의 판정도 각주 74 에 증명 없이 있다."
   - ref: mathlib4-young-tableaux
     loc: "YoungDiagram.lean:67 (YoungDiagram), 95 (up_left_mem), 187 (transpose), 200 (transpose_transpose), 240 (card_transpose), 281 (mem_iff_lt_rowLen), 297 (rowLen_anti), 333 (rowLen_transpose), 473 (equivListRowLens)"
     checked: original
@@ -28,7 +28,11 @@ sources:
   - ref: guichard-combinatorics-and-graph-theory
     loc: "3.3 Partitions of Integers, pp.61–62; Exercises 3.3, 연습문제 7 (p.62)"
     checked: original
-    note: "출처는 칸 대신 점으로 그린 'Ferrers diagram' 을 대각선으로 뒤집어 켤레 분할을 정의한다. 가장 큰 항이 k 인 분할과 항이 k 개인 분할이 켤레로 짝지어진다는 설명은 (3)의 ℓ(λ′) = λ₁ 이다. 연습문제 7 은 자기켤레 분할을 다룬다."
+    note: "출처는 칸 대신 점으로 그린 'Ferrers diagram' 을 대각선으로 뒤집어 켤레 분할을 정의한다. 가장 큰 항이 k 인 분할과 항이 k 개인 분할이 켤레로 짝지어진다는 설명은 (3)의 ℓ(λ′) = λ₁ 이다. 연습문제 7 은 자기켤레 분할을 다룬다. 그 연습문제는 자기켤레 분할의 개수가 서로 다른 홀수 항으로 된 분할의 개수와 같음을 보이라는 것이고, 확인 질문 '$5$의 분할 가운데 자기켤레인 것은 무엇인가?'의 답이 하나인 것과 맞는다."
+  - ref: prasad-introduction-to-schur-polynomials
+    loc: "7. Schur to Complete and Elementary via Tableaux, Definition 7.11 (p.10)"
+    checked: original
+    note: "출처는 켤레 분할을 영 그림의 칸 (i, j) 를 (j, i) 로 바꾼 그림으로 정의하고, 두 번 하면 처음으로 돌아온다고 적는다. (3)의 (i)과 (ii)이다. 출처의 예는 (2, 2, 1) 의 켤레가 (3, 2) 라는 것으로, 확인 질문 '$5$의 분할 가운데 자기켤레인 것은 무엇인가?'에 나오는 짝이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

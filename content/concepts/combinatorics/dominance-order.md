@@ -14,13 +14,21 @@ sources:
     checked: original
     note: "출처는 같은 n 의 두 분할에 대하여 'dominance or majorization order' 를 부분합의 부등식으로 정의한다. 부분합을 견주는 자리를 1 ≤ k ≤ n 으로 잡든 모든 자연수 k 로 잡든 같다는 것도 출처의 말이다. 이 항목은 오른쪽에 합성열을 허락한다. (3)은 Exercise 2.2.9 의 진술이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.13 Proof of Theorem 4.36 (p.59)"
+    loc: "4.13 Proof of Theorem 4.36 (p.59); 4.15 The Frobenius character formula, Remark (p.63)"
     checked: original
-    note: "출처는 0 이 아닌 첫 차 λ_i − μ_i 가 양수이면 λ > μ 라고 정하는 사전식 순서를 쓴다. (5)의 첫 문장은 지배하면 이 순서로도 크다는 말이다."
+    note: "출처는 0 이 아닌 첫 차 λ_i − μ_i 가 양수이면 λ > μ 라고 정하는 사전식 순서를 쓴다. (5)의 첫 문장은 지배하면 이 순서로도 크다는 말이다. 4.15 의 끝의 Remark 도 분할 위의 다른 부분순서를 정하고, 그 순서로 크거나 같으면 사전식 순서로도 크거나 같다고 적는다."
   - ref: grinberg-symmetric-group-algebra
-    loc: "6.7.1. Partitions, Definitions 6.7.1–6.7.3 (pp.715–716), p.717"
+    loc: "6.7.1. Partitions, Definition 6.7.1 (pp.715–716), Proposition 6.7.2, Definition 6.7.3 (p.716), p.717"
     checked: original
     note: "출처는 사전식 순서를 쓰고, 지배 순서는 다른 순서의 보기로 이름만 든다(p.717)."
+  - ref: prasad-introduction-to-schur-polynomials
+    loc: "8. Triangularity of Kostka Numbers, Definition 8.1, Exercise 8.2 (p.11)"
+    checked: original
+    note: "출처는 크기가 같은 두 분할에 대하여 지배를 같은 부분합의 부등식으로 정의하고 부분순서라고 적는다. (2)는 Exercise 8.2 의 앞부분에 해당한다. 그 뒷부분은 지배 순서가 전순서가 아닌 가장 작은 n 을 묻고, (4)가 그 답이다. 예시 '$6$의 분할에서 비교할 수 없는 두 쌍'은 그 n 에서의 예이다."
+  - ref: kochhar-wildon-murnaghan-nakayama
+    loc: "2.3 소절의 지배 순서의 정의 (p.5)"
+    checked: original
+    note: "출처는 크기가 같은 두 합성열 사이에 부분합의 부등식으로 지배 순서를 정하고 길이의 부등식 ℓ(δ) ≤ ℓ(γ) 를 조건에 넣는다. 이 항목에서 왼쪽은 늘 분할이고, 두 분할에서는 길이의 부등식이 (5)로 따라 나온다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

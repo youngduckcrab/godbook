@@ -13,7 +13,7 @@ sources:
   - ref: etingof-introduction-to-representation-theory
     loc: "4.14 Induced representations for Sn, Theorem 4.46 의 증명 (p.61); 4.15 The Frobenius character formula, Theorem 4.47 의 증명 (p.62)"
     checked: original
-    note: "출처는 길이 m 인 순환이 i_m 개인 치환 g 의 중심화 부분군의 위수가 ∏ m^{i_m} i_m! 이라는 것을 'it is easy to see' 라 하고 그 군을 S_{i_m} 과 (ℤ/mℤ)^{i_m} 의 반직곱들의 곱으로 적는다(p.61). (1)의 등식이다. p.62 는 켤레류의 크기를 n!/∏ m^{i_m} i_m! 로 쓴다. (2)의 등식이다. 이 항목의 증명은 반직곱을 쓰지 않고 치환 h 를 '궤도를 옮기는 방법' 과 '궤도마다 고른 점의 상' 의 짝으로 센다."
+    note: "출처는 길이 m 인 순환이 i_m 개인 치환 g 의 중심화 부분군의 위수가 ∏ m^{i_m} i_m! 이라는 것을 'it is easy to see' 라 하고 그 군을 S_{i_m} 과 (ℤ/mℤ)^{i_m} 의 반직곱들의 곱으로 적는다(p.61). (1)의 등식이다. p.62 는 켤레류의 크기를 n!/∏ m^{i_m} i_m! 로 쓴다. (2)의 등식이다. 이 항목의 증명은 반직곱을 쓰지 않고 치환 h 를 궤도를 옮기는 방법과 궤도마다 고른 점의 상의 짝으로 센다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
     loc: "2.5. Cauchy product, Hall inner product, self-duality, Proposition 2.5.15 (pp.63–64), Remark 2.5.16 (p.64)"
     checked: original

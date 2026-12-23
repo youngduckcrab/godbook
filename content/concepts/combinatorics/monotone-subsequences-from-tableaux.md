@@ -18,6 +18,10 @@ sources:
     loc: "17. Greene’s Theorem, Theorem 17.4 (p.26)"
     checked: original
     note: "(1)에 쓰는 첫째 행의 길이와 행의 개수는 Theorem 17.4 의 k = 1 인 경우이다."
+  - ref: moshkovitz-shapira-erdos-szekeres
+    loc: "1.1절 (p.2)"
+    checked: original
+    note: "출처는 이런 부분열이 반드시 있게 되는 열의 최소 길이 f(a, b) 를 정하고, 항마다 두 길이를 짝짓는 비둘기집 논법으로 f(a, b) ≤ (a − 1)(b − 1) + 1 을 얻는다. (2)의 (iii)에 해당하고, 출처의 a, b 는 이 항목의 a + 1, b + 1 이다. 출처는 이 한계가 꼭 맞는다는 것이 쉽다고 적는다. (3)은 a, b ≥ 1 일 때 길이가 ab 인 열 가운데 그런 부분열이 없는 치환의 수를 센다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

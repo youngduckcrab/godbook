@@ -14,13 +14,13 @@ sources:
     checked: original
     note: "출처는 이 타블로를 'column-strict tableau' 라 하고 'semistandard tableaux' 라고도 부른다고 적는다(p.44). 내용(content)은 글자마다 쓰인 횟수의 무한한 열이다. (3)과 (4)는 Proposition 2.2.10 의 증명 안에 있다. (5)의 (i)에서 가로 띠를 부등식으로 알아보는 것은 Exercise 2.7.5 (a)이다."
   - ref: prasad-introduction-to-schur-polynomials
-    loc: "6. Pieri’s rule (p.6); 7. Schur to Complete and Elementary via Tableaux, Definition 7.3 (p.9), Exercise 7.4, Definition 7.6, Exercise 7.7 (p.10); 8. Triangularity of Kostka Numbers (p.11)"
+    loc: "6. Pieri’s rule (p.6); 7. Schur to Complete and Elementary via Tableaux, Definition 7.3 (p.9), Exercise 7.4, Example 7.5, Definition 7.6, Exercise 7.7, Definition 7.8 (p.10); 8. Triangularity of Kostka Numbers, 식 (5) (p.11), Theorem 8.3 (pp.11–12)"
     checked: original
-    note: "출처는 내용을 'type' 이라 하고 코스트카 수를 두 분할에 대하여 정의한다. 이 항목은 둘째 자리에 0 이 들어 있는 합성열도 허락한다. (3)의 증명은 출처 p.11 의 식 (5)까지의 논증과 같은 길이다. (5)의 (ii)를 되풀이한 것이 Exercise 7.4 의 가로 띠의 사슬이고, (4)의 등식은 Exercise 7.7 이다."
+    note: "출처는 내용을 'type' 이라 하고 코스트카 수를 두 분할에 대하여 정의한다. 이 항목은 둘째 자리에 0 이 들어 있는 합성열도 허락한다. (3)의 증명은 출처 p.11 의 식 (5)까지의 논증과 같은 길이다. (5)의 (ii)를 되풀이한 것이 Exercise 7.4 의 가로 띠의 사슬이고, (4)의 등식은 Exercise 7.7 이다. (1)의 K_{λ,(1ⁿ)} = f^λ 은 출처가 f^λ 을 정의하는 식이다(Definition 7.8). Theorem 8.3 은 두 분할 사이에서는 (3)의 역도 성립한다는 것이다. 반례 '합성열 $(1, 3)$을 지배하지만 코스트카 수가 $0$인 $(2, 2)$'의 둘째 자리는 분할이 아닌 합성열이므로 어긋나지 않는다. Example 7.5 는 모양이 (3, 2) 이고 내용이 (2, 2, 1) 인 타블로 둘을 분할의 사슬과 함께 적는다. 예시 '모양이 $(4, 2)$이고 내용이 $(2, 2, 2)$인 준표준 타블로 셋'과 같은 발상이다."
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.2.1. Definitions, Definition 5.2.1 (pp.264–265); 5.2.2. Basic properties, Propositions 5.2.5–5.2.7 (pp.268–269)"
+    loc: "5.2.1. Definitions and examples, Definition 5.2.1 (pp.264–265); 5.2.2. First properties, Propositions 5.2.5 (p.267), 5.2.7 (p.269)"
     checked: original
-    note: "출처의 준표준 타블로의 정의는 이 항목과 같다. 단사인 준표준 타블로가 표준 타블로라는 것과 떨어진 칸의 부등식도 이 소절에 있다."
+    note: "출처의 준표준 타블로의 정의는 이 항목과 같다. 떨어진 칸의 부등식 (2)의 (i)은 Proposition 5.2.5 이다. Proposition 5.2.7 은 행과 열이 순증가인지를 이웃한 칸만 견주어 알아보는 것이다. 출처의 표준 타블로는 글자가 1, …, n 인 것에만 쓰는 말이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.14 Induced representations for Sn, Proposition 4.44, Definition 4.45 (p.60)"
     checked: original
