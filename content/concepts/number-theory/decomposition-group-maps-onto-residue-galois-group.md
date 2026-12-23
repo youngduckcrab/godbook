@@ -11,13 +11,13 @@ requires: [galois-number-field, galois-group-permutes-primes, decomposition-grou
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "9.3.1소절 Galois groups of finite fields 와 9.3.2소절 The Exact Sequence, Theorem 9.3.5 와 Corollary 9.3.7 p.106, Proposition 9.3.8 p.107"
+    loc: "9.3.1소절 Galois groups of finite fields, pp.105–106; 9.3.2소절 The Exact Sequence, Theorem 9.3.5 와 Corollary 9.3.7 p.106, Proposition 9.3.8 p.107"
     checked: original
-    note: "Theorem 9.3.5 가 (3)의 전사, Corollary 9.3.7 이 (4)의 관성군의 위수, Proposition 9.3.8 이 (1)의 핵이다. 출처는 전사를 보일 때 분해군의 고정체 위의 상대 확대로 옮겨 최소다항식을 줄인다. 이 항목은 다른 소 아이디얼에 모두 속하는 원소를 잡아 유리수체 위에서 바로 한다."
+    note: "9.3.1소절이 (2)이고, Theorem 9.3.5 가 (3)의 전사, Corollary 9.3.7 이 (4)의 관성군의 위수, Proposition 9.3.8 이 (1)의 핵이다. 출처는 전사를 보일 때 분해군의 고정체 위의 상대 확대로 옮겨 최소다항식을 줄인다. 이 항목은 다른 소 아이디얼에 모두 속하는 원소를 잡아 유리수체 위에서 바로 한다."
   - ref: chen-napkin
-    loc: "Ramification theory 장, (Optional) Decomposition and inertia groups 절, alg-NT/ramification.tex:320–346; 같은 장의 문제 479–488행"
+    loc: "Ramification theory 장, (Optional) Decomposition and inertia groups 절, alg-NT/ramification.tex:320–361; 같은 장의 문제 479–488행"
     checked: original
-    note: "328–338행의 정리가 (3)과 (4)이다. 증명은 'The proof is not hard, but a bit lengthy' 라며 적지 않는다. 479–488행의 문제는 2의 세제곱근을 포함하는 차수 6인 갈루아 확대에서 관성으로 남는 소수가 없음을 묻고, 힌트가 (7)의 논법이다. 확인 질문 '2의 세제곱근을 모두 붙인 체에서, 소수가 생성하는 아이디얼이 소 아이디얼일 수 있는가?' 가 이 문제이다."
+    note: "328–338행의 정리가 (3)과 (4)이고, 348–357행이 (2)와 (5)의 순환군이다. 증명은 'The proof is not hard, but a bit lengthy' 라며 적지 않는다. 479–488행의 문제는 2의 세제곱근을 포함하는 차수 6인 갈루아 확대에서 관성으로 남는 소수가 없음을 묻고, 힌트가 (7)의 논법이다. 확인 질문 '2의 세제곱근을 모두 붙인 체에서, 소수가 생성하는 아이디얼이 소 아이디얼일 수 있는가?' 가 이 문제이다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/RamificationInertia/Galois.lean: card_inertia_eq_ramificationIdxIn :357, isUnramifiedAt_iff_inertia_eq_bot :368, card_stabilizer_eq :376"
     checked: original

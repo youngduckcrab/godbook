@@ -11,17 +11,17 @@ requires: [splitting-of-primes-in-cyclotomic-fields, quadratic-subfield-of-cyclo
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "The Frobenius element 장, Application: Quadratic reciprocity 절, alg-NT/frobenius.tex:379–496; 같은 장의 문제 절, (2/p) 문제와 풀이 769–782"
+    loc: "The Frobenius element 장, Application: Quadratic reciprocity 절, alg-NT/frobenius.tex:379–495; 같은 장의 문제 절, (2/p) 문제와 풀이 769–782"
     checked: original
     note: "증명의 줄기가 이 출처의 것이다. 출처는 상호법칙을 (p/q) = (q*/p) 꼴로 바꾸고(428–434행), 두 꼴이 같다는 것은 연습문제로 둔다. 그 꼴은 프로베니우스 원소를 이차 부분체로 제한해 얻는다(460–474행). 출처의 p, q 와 이 항목의 q, p 가 서로 바뀌어 있다. (2)에 해당하는 단계는 p 가 정수환에서 갈라지는 것과 (q*/p) = 1 이 같다는 연습문제이다. (4)는 문제 절의 문제이고, 풀이가 2 에서도 앞의 논법이 그대로 성립한다고 하면서 법 2 의 인수분해로 끝낸다. 이 항목은 그 인수분해 대신 이차 수체에서 2 의 분해를 인용한다."
   - ref: stein-elementary-number-theory
-    loc: "4.1절 Statement of the Quadratic Reciprocity Law, Theorem 4.1.7 과 그 둘째 문단 (p.72)"
+    loc: "4.1절 Statement of the Quadratic Reciprocity Law, Theorem 4.1.7 과 그 둘째 문단 (p.72), 그 뒤의 (5/p) 의 식 (p.73); 4.2절 Example 4.2.4 (pp.74–75); 4.6절 Exercises, 연습문제 4.4 (p.90)"
     checked: original
-    note: "(3)과 (4)의 진술이다. 출처의 두 증명은 4.3절의 격자점 세기와 4.4절의 가우스 합이다."
+    note: "(3)과 (4)의 진술이다. 출처의 두 증명은 4.3절의 격자점 세기와 4.4절의 가우스 합이다. p.73 은 (5/p) 를 p 를 5 로 나눈 나머지로 정하고, 확인 질문 '$q$가 $\\iota(\\mathbb{Q})(\\sqrt{5})$에서 갈라지는지는 $q$의 어떤 나머지로 정해지는가?'가 같은 계산을 쓴다. 예시 '$p = 7$과 $q = 11$'의 (7/11) = −1 은 Example 4.2.4 의 법 11 의 표에서도 읽힌다. 연습문제 4.4 는 p ≡ 1 (mod 3) 이면 (−3/p) = 1 임을 묻고, 반례 '(2)에서 $p^*$를 $p$로 바꾼 등식'의 (−3/7) = 1 이 그 한 경우이다."
   - ref: stein-algebraic-number-theory
-    loc: "20장 Exercises, 연습문제 23 (c), p.204"
+    loc: "20장 Exercises, 연습문제 23 (c), p.204; 9.2.1소절 Quadratic Extensions, p.103"
     checked: original
-    note: "13번째 원분체에서 소수의 분해와 법 13 에서의 위수의 관계를 짐작하게 한 뒤, 그 짐작이 이차 상호법칙을 떠올리게 하는지 묻는다."
+    note: "13번째 원분체에서 소수의 분해와 법 13 에서의 위수의 관계를 짐작하게 한 뒤, 그 짐작이 이차 상호법칙을 떠올리게 하는지 묻는다. 9.2.1소절은 √5 를 붙인 이차 수체에서 소수가 갈라지는지를 이차 상호법칙으로 p 를 5 로 나눈 나머지에서 읽는다. 확인 질문 '$q$가 $\\iota(\\mathbb{Q})(\\sqrt{5})$에서 갈라지는지는 $q$의 어떤 나머지로 정해지는가?'와 같은 대상이고, 이 항목은 상호법칙을 쓰지 않고 (1)에서 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

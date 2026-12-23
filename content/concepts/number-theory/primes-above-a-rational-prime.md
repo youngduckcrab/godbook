@@ -11,17 +11,17 @@ requires: [number-field, embeddings-of-a-number-field, ring-of-integers-of-a-num
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "13장 Ramification and Degree, Proposition 75 와 증명, 그 뒤의 정의 p.71, Lemma 77, Lemma 78 과 degree 의 정의 p.73, Theorem 79 p.74 와 증명 pp.74–75"
+    loc: "13장 Ramification and Degree, Proposition 75 와 증명, 그 뒤의 정의 p.71, Lemma 77, Lemma 78 과 degree 의 정의 p.73, Theorem 79 p.74 와 증명 pp.74–75; Lemma 81 p.74, 그 증명 pp.75–76; 갈루아 체에서 소수의 분기와 갈라짐의 정의 p.79; 15장 Ramification in Quadratic Number Fields 의 첫머리 p.86"
     checked: original
-    note: "Theorem 79 가 (4)의 등식이고 출처는 'the ramification equation' 이라 부른다. 출처의 증명은 몫환 R/(p) 의 원소의 개수를 중국인의 나머지 정리와 소 아이디얼의 거듭제곱의 몫의 개수로 센다. 이 항목은 앞 단원의 아이디얼의 노름의 곱셈성을 쓴다. p.73 의 degree 가 이 항목의 잔류 차수이다. 출처의 'ramified' 는 소 아이디얼 P 에 대한 말이고(분기 지수가 1 보다 클 때), 이 항목의 '분기한다'는 소수 p 에 대한 말이다."
+    note: "Theorem 79 가 (4)의 등식이고 출처는 'the ramification equation' 이라 부른다. 출처의 증명은 몫환 R/(p) 의 원소의 개수를 중국인의 나머지 정리와 소 아이디얼의 거듭제곱의 몫의 개수로 센다. 이 항목은 앞 단원의 아이디얼의 노름의 곱셈성을 쓴다. p.73 의 degree 가 이 항목의 잔류 차수이다. p.71 의 'ramified' 는 소 아이디얼 P 에 대한 말이고(분기 지수가 1 보다 클 때), 소수에 대한 'ramified', 'split', 'inertial' 은 p.79 에서 갈루아 체에 대해서만 정한다. 이 항목의 '분기한다'와 '완전히 갈라진다'는 아무 수체에서 소수 p 에 대한 말이다. 15장의 첫머리는 이차 수체의 세 경우를 e, f, g 의 값으로 적으며, (7)과 같은 표이다."
   - ref: stein-algebraic-number-theory
-    loc: "9.2절 Decomposition of Primes: efg = n, Definition 9.2.1, Theorem 9.2.2 p.101 과 증명 pp.101–102; 9.2.1소절 Quadratic Extensions, pp.102–103; 9.2.2소절 The Cube Root of Two, p.103"
+    loc: "9.2절 Decomposition of Primes: efg = n, Definition 9.2.1, Theorem 9.2.2 p.101 과 증명 pp.101–102; 9.2.1소절 Quadratic Extensions, pp.102–103; 9.2.2소절 The Cube Root of Two, p.103; 20장 Exercises, 연습문제 18 p.203, 연습문제 22 p.204"
     checked: original
-    note: "출처는 갈루아 확대에서 efg = n 을 진술하고, 그 증명의 끝에서 Σ eᵢfᵢ = n 을 중국인의 나머지 정리로 얻는다. 9.2.1소절은 이차 수체의 세 경우를 e, f, g 의 값으로 적는다. 이 항목의 (7)의 표가 그것이다. 9.2.2소절은 갈루아가 아닌 체에서도 Σ eᵢfᵢ = n 이 성립한다고 적고 2 와 5 의 분해를 든다. 예시 '세제곱근 2를 붙인 체에서 2의 분해'가 그 가운데 2 의 분해이고, 반례 '아래의 소수가 같아도 노름이 다른 두 소 아이디얼'이 5 의 분해이다."
+    note: "출처는 갈루아 확대에서 efg = n 을 진술하고, 그 증명의 끝에서 Σ eᵢfᵢ = n 을 중국인의 나머지 정리로 얻는다. 9.2.1소절은 이차 수체의 세 경우를 e, f, g 의 값으로 적는다. 이 항목의 (7)의 표가 그것이다. 9.2.2소절은 갈루아가 아닌 체에서도 Σ eᵢfᵢ = n 이 성립한다고 적고 2 와 5 의 분해를 든다. 예시 '세제곱근 2를 붙인 체에서 2의 분해'가 그 가운데 2 의 분해이고, 반례 '아래의 소수가 같아도 노름이 다른 두 소 아이디얼'이 5 의 분해이다. 연습문제 18 은 𝒪_K/(p) 의 원소의 개수를 묻고, 그 값은 (4)의 증명이 쓰는 노름이다. 연습문제 22 는 같은 체에서 2, 3, 5 를 분해하라는 문제이다."
   - ref: chen-napkin
-    loc: "Ramification theory 장, Ramified / inert / split primes 절 alg-NT/ramification.tex:29–36, Inertial degrees 절 :91–101, Example [Examples of inertial degrees] :102–119; Unique factorization (finally!) 장의 문제 절 alg-NT/dedekind.tex:718–722"
+    loc: "Ramification theory 장, Ramified / inert / split primes 절 alg-NT/ramification.tex:29–36, Inertial degrees 절 :91–101, Example [Examples of inertial degrees] :102–119, Example [Factoring 5 in a Galois/non-Galois extension] 의 (a) :257–267; Unique factorization (finally!) 장의 문제 절 alg-NT/dedekind.tex:718–722"
     checked: original
-    note: "91–101행이 (4)의 등식을 아이디얼의 노름으로 얻는 것으로, 이 항목의 증명과 같은 길이다. 'inertial degree' 가 잔류 차수이다. 29–36행은 g > 1 인 소수를 'split', g = 1 이고 e = 1 인 소수를 'inert' 라 부른다. 이 항목은 이차 수체가 아닌 수체에서 그 두 말을 쓰지 않고, g = n 일 때의 '완전히 갈라진다'만 정의한다. 102–119행의 예는 가우스 정수에서 7 과 5 위의 소 아이디얼의 잔류 차수를 구한다. dedekind.tex 의 문제는 세제곱근 2 를 붙인 체에서 5 의 분해를 묻고, 반례 '아래의 소수가 같아도 노름이 다른 두 소 아이디얼'이 같은 분해를 다룬다."
+    note: "91–101행이 (4)의 등식을 아이디얼의 노름으로 얻는 것으로, 이 항목의 증명과 같은 길이다. 'inertial degree' 가 잔류 차수이다. 29–36행은 g > 1 인 소수를 'split', g = 1 이고 e = 1 인 소수를 'inert' 라 부른다. 이 항목은 이차 수체가 아닌 수체에서 그 두 말을 쓰지 않고, g = n 일 때의 '완전히 갈라진다'만 정의한다. 102–119행의 예는 가우스 정수에서 7 과 5 위의 소 아이디얼의 잔류 차수를 구한다. 257–267행과 dedekind.tex 의 문제는 세제곱근 2 를 붙인 체에서 5 를 분해하며(앞의 것은 잔류 차수 1 과 2 를 적는다), 반례 '아래의 소수가 같아도 노름이 다른 두 소 아이디얼'이 같은 분해를 다룬다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/RamificationInertia/Basic.lean: sum_ramification_inertia :618, inertiaDeg_le_finrank :640, card_primesOverFinset_le_finrank :662"
     checked: original

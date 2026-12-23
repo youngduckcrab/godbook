@@ -11,13 +11,13 @@ requires: [galois-number-field, galois-group-permutes-primes, number-field, prim
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "9.3절 The Decomposition Group, Definition 9.3.1 과 Lemma 9.3.2 p.104; 9.3.2소절 The Exact Sequence, Definition 9.3.6 p.106, Proposition 9.3.8 p.107"
+    loc: "9.3절 The Decomposition Group, Definition 9.3.1, 그 뒤의 본문, Lemma 9.3.2 p.104; 9.3.2소절 The Exact Sequence, Definition 9.3.6 과 Corollary 9.3.7 p.106, Proposition 9.3.8 p.107; 20장 Exercises, 연습문제 38 p.207"
     checked: original
-    note: "분해군의 정의가 Definition 9.3.1 이고, Lemma 9.3.2 는 한 소수 위의 소 아이디얼의 분해군이 서로 G 안에서 켤레라는 것((3))과 안정자로 본 개수를 적는다. 출처는 관성군을 분해군에서 잔류체의 갈루아 군으로 가는 준동형의 핵으로 정의하고(Definition 9.3.6), Proposition 9.3.8 에서 이 항목의 정의와 같은 조건을 얻는다. 이 항목은 그 조건을 정의로 삼는다."
+    note: "분해군의 정의가 Definition 9.3.1 이고, Lemma 9.3.2 는 한 소수 위의 소 아이디얼의 분해군이 서로 G 안에서 켤레라는 것((3))을 적는다. 분해군이 안정자라는 것과 [G : D] = g 는 그 앞의 본문에, 위수가 ef 라는 것은 Corollary 9.3.7 의 증명에 있고, (1)과 (2)에 해당한다. 출처는 관성군을 분해군에서 잔류체의 갈루아 군으로 가는 준동형의 핵으로 정의하고(Definition 9.3.6), Proposition 9.3.8 에서 이 항목의 정의와 같은 조건을 얻는다. 이 항목은 그 조건을 정의로 삼는다. 연습문제 38 은 분해군이 갈루아 군 전체인 예, 위수가 1 인 예, 정규부분군이 아닌 예를 묻는다. 앞의 둘은 예시 '$2$와 $3$에서 본 $\\iota(\\mathbb{Q})(i)$'에 나온다."
   - ref: chen-napkin
-    loc: "Ramification theory 장, (Optional) Decomposition and inertia groups 절, alg-NT/ramification.tex:282–318"
+    loc: "Ramification theory 장, (Optional) Decomposition and inertia groups 절, alg-NT/ramification.tex:282–318, 360–361, Example [Different primes have different K^D] :439–459"
     checked: original
-    note: "312–316행의 정의가 분해군이다. 317–318행은 σ(P) 가 P 에 포함되기만 해도 같다는 것을 노름으로 설명하며, 이것이 (1)의 첫 문장이다."
+    note: "312–316행의 정의가 분해군이다. 317–318행은 σ(P) 가 P 에 포함되기만 해도 같다는 것을 노름으로 설명하며, 이것이 (1)의 첫 문장이다. 360–361행은 관성군을 준동형의 핵으로 정의한다. 439–459행의 예는 X³ − 2 의 근을 모두 붙인 체에서 5 위의 세 소 아이디얼의 분해군이 서로 다른 켤레부분군이라는 것으로, (3)에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,13 +11,13 @@ requires: [number-field, ring-of-integers-of-a-number-field, discriminant-of-a-p
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "4.2절 A Method for Factoring Primes that Often Works, Lemma 4.2.1 과 증명 p.53, Theorem 4.2.3 pp.53–54; 4.3.1소절 Inessential Discriminant Divisors, p.55; 6.2절, Example 6.2.8 p.74; 9.2.1소절 Quadratic Extensions, p.103"
+    loc: "4.2절 A Method for Factoring Primes that Often Works, Lemma 4.2.1 과 증명 p.53, Theorem 4.2.3 pp.53–54, 그 뒤의 예 pp.54–55; 4.3.1소절 Inessential Discriminant Divisors, p.55; 6.2절, Example 6.2.8 p.74; 9.2.1소절 Quadratic Extensions, p.103; 20장 Exercises, 연습문제 25 p.204"
     checked: original
-    note: "Theorem 4.2.3 이 이 정리이다. 출처는 그 앞에서 법 p 의 체의 대수적 폐포로 가는 준동형으로 소 아이디얼이 (p, fᵢ(a)) 꼴임을 설명하고, 지수가 eᵢ 라는 것은 'we will not prove that the powers are eᵢ here' 라고 적는다. 이 항목은 (3)에서 지수까지 증명하고 대수적 폐포를 쓰지 않는다. Lemma 4.2.1 은 p 가 지표를 나누지 않으면 ℤ[a]/pℤ[a] 와 O_K/pO_K 가 동형이라는 것으로, (1)의 앞 단계에 해당한다. p.103 은 ℤ[√5] 의 지표가 2 이므로 2 가 아닌 소수에서 x² − 5 를 인수분해해 분해를 정할 수 있다고 적는다. 반례 '지표를 나누는 소수에 정리를 쓰면'은 남은 소수 2 를 다룬다. Example 6.2.8 도 같은 부분환의 지표를 판별식으로 셈한다."
+    note: "Theorem 4.2.3 이 이 정리이다. 출처는 그 앞에서 법 p 의 체의 대수적 폐포로 가는 준동형으로 소 아이디얼이 (p, fᵢ(a)) 꼴임을 설명하고, 지수가 eᵢ 라는 것은 'we will not prove that the powers are eᵢ here' 라고 적는다. 연습문제 25 가 그 지수가 eᵢ 임을 증명하라는 문제이다. 이 항목은 (3)에서 지수까지 증명하고 대수적 폐포를 쓰지 않는다. Lemma 4.2.1 은 p 가 지표를 나누지 않으면 ℤ[a]/pℤ[a] 와 O_K/pO_K 가 동형이라는 것으로, (1)의 앞 단계에 해당한다. p.103 은 ℤ[√5] 의 지표가 2 이므로 2 가 아닌 소수에서 x² − 5 를 인수분해해 분해를 정할 수 있다고 적는다. 반례 '지표를 나누는 소수에 정리를 쓰면'은 남은 소수 2 를 다룬다. Example 6.2.8 도 같은 부분환의 지표를 판별식으로 셈한다. pp.54–55 의 예는 차수가 5 인 체에서 생성원 a 를 7a 로 바꾸면 5 를 여전히 분해할 수 있고 5a 로 바꾸면 지표가 5 로 나누어떨어져 방법이 실패한다는 것을 보인다. 반례 '지표가 $p$로 나누어떨어져도 다른 원소로는 되는 경우'와 같은 발상이다. 4.3절의 첫머리는 어떤 원소로도 2 를 분해할 수 없는 데데킨트의 체를 알리며, (6)의 둘째 문장의 결론이 그 체에서 성립한다."
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장, The factoring algorithm 절, Theorem [Factoring algorithm / Dedekind-Kummer theorem] alg-NT/dedekind.tex:499–515, ques :519–524; 같은 장 끝의 문제 절, 문제 prob:prove_factoring_algorithm :765–817"
+    loc: "Unique factorization (finally!) 장, The factoring algorithm 절, Theorem [Factoring algorithm / Dedekind-Kummer theorem] alg-NT/dedekind.tex:499–515, ques :519–523, 아이디얼을 구하는 순서 :530–549, 주석 :551–560; 같은 장 끝의 문제 절, 문제 prob:prove_factoring_algorithm :765–817; Ramification theory 장 alg-NT/ramification.tex:4–9, 37–45, 53–63"
     checked: original
-    note: "499–515행의 정리가 이 정리이다. 765–817행의 문제는 증명을 세 단계(소 아이디얼이다, 곱을 나눈다, 노름이 같다)로 나누고 풀이를 준다. 이 항목의 (2), (3)도 그 순서로 간다. 519–524행의 질문은 fᵢ 를 다르게 골라도 아이디얼이 같은 까닭을 묻고, (2)의 끝 문장이 그 답이다."
+    note: "499–515행의 정리는 정수환이 원소 하나로 생성되는 경우의 이 정리이다. 원본 파일의 주석(551–560행)은 지표를 나누지 않는 소수에도 같은 방법을 쓸 수 있다고 적는다. 765–817행의 문제는 증명을 세 단계(소 아이디얼이다, 곱을 나눈다, 노름이 같다)로 나누고 풀이를 준다. 이 항목의 (2), (3)도 그 순서로 간다. 519–523행의 질문은 fᵢ 를 다르게 골라도 아이디얼이 같은 까닭을 묻고, (2)의 끝 문장이 그 답이다. ramification.tex:53–63 은 최소다항식이 법 p 로 중근을 가질 때 분기한다는 것으로 (4)의 (i)에 해당하고, 4–9행과 37–45행의 가우스 정수에서의 3 과 5 는 예시 '가우스 정수에서 5와 3'과 같은 분해이다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/KummerDedekind.lean: normalizedFactorsMapEquivNormalizedFactorsMinPolyMk :103–117, emultiplicity_factors_map_eq_emultiplicity :119–131, Ideal.irreducible_map_of_irreducible_minpoly :176"
     checked: original

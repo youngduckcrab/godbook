@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "차례로 (3)의 (i), λ 가 소원이라는 것, 1 − ω^j 의 노름, 판별식, 정수가 λ 로 나누어떨어지는 것과 p 로 나누어떨어지는 것이 같다는 것, 잔류 차수가 1 이라는 것, p 의 분해, p 위의 소 아이디얼이 하나뿐이라는 것, k = 1 일 때의 (5)의 (i)이다. 정수환의 증명은 ζ − 1 의 최소다항식이 아이젠슈타인 다항식임을 쓴다. 이 항목은 소 아이디얼 λ𝒪_E 로 증명한다."
   - ref: chen-napkin
-    loc: "Rings of integers 장, Problem [Cyclotomic Field] alg-NT/norm-trace.tex:504–519; Example: Frobenius elements of cyclotomic fields 절의 첫머리 alg-NT/frobenius.tex:283–299"
+    loc: "The ring of integers 장, Problem [Cyclotomic Field] alg-NT/norm-trace.tex:504–517, On monogenic extensions 절 :430–434; Example: Frobenius elements of cyclotomic fields 절의 첫머리 alg-NT/frobenius.tex:283–299"
     checked: original
-    note: "홀수인 소수 p 에서 정수환이 ℤ[ζ_p] 임을 증명하라는 문제이고, p 가 소수가 아니어도 성립한다고 괄호 안에 적는다. 힌트는 α(1 − ζ_p) 의 대각합이 p 로 나누어떨어진다는 것을 쓰는 다른 길이다. frobenius.tex 의 문단은 판별식, 정수환, 자기동형을 함께 되짚는다."
+    note: "홀수인 소수 p 에서 정수환이 ℤ[ζ_p] 임을 증명하라는 문제이고, p 가 소수가 아니어도 성립한다고 괄호 안에 적는다. 힌트는 α(1 − ζ_p) 의 대각합이 p 로 나누어떨어진다는 것을 쓰는 다른 길이다. frobenius.tex 의 문단은 판별식, 정수환, 자기동형을 함께 되짚는다. norm-trace.tex:430–434 는 원분체를 정수환이 원소 하나로 생성되는 예로 든다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

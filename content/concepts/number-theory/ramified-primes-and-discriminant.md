@@ -11,13 +11,13 @@ requires: [number-field, norm-and-trace-in-a-number-field, ring-of-integers-of-a
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Ramification theory 장, Primes ramify if and only if they divide Δ_K 절, alg-NT/ramification.tex:47–79"
+    loc: "Ramification theory 장, Primes ramify if and only if they divide Δ_K 절, alg-NT/ramification.tex:47–79; The Frobenius element 장, Application: Quadratic reciprocity 절의 연습문제 alg-NT/frobenius.tex:418–424"
     checked: original
-    note: "69–73행의 정리가 (4)이다. 출처는 정수환이 원소 하나로 생성되는 경우에만 최소다항식이 법 p 로 중근을 갖는 것으로 까닭을 설명하고(53–63행), 일반의 경우는 증명하지 않는다. 79행은 분기하는 소수가 유한 개라는 것이다. 74–78행의 예는 가우스 정수에서 분기하는 소수가 2 뿐이라는 것이다."
+    note: "69–73행의 정리가 (4)이다. 출처는 정수환이 원소 하나로 생성되는 경우에만 최소다항식이 법 p 로 중근을 갖는 것으로 까닭을 설명하고(53–63행), 일반의 경우는 증명하지 않는다. 79행은 분기하는 소수가 유한 개라는 것이다. 74–78행의 예는 가우스 정수에서 분기하는 소수가 2 뿐이라는 것이고, 예시 '대각합의 표로 보는 분기'가 같은 체이다. frobenius.tex 의 연습문제는 부분체에서 분기하는 소수가 큰 체에서도 분기한다는 것을 원분체와 그 이차 부분체에 쓰게 하며, 그 사실이 (5)의 (iii)이다."
   - ref: stein-algebraic-number-theory
-    loc: "4.3.3소절 Finding a p-Maximal Order, Theorem 4.3.5 (Pohst-Zassenhaus) p.57; 9.2.1소절 Quadratic Extensions, pp.102–103; 7.1절 끝, Corollary 7.1.9 뒤의 문단 p.83; 20장 Exercises, 연습문제 36, p.206"
+    loc: "4.3.3소절 Finding a p-Maximal Order, Theorem 4.3.5 (Pohst-Zassenhaus) p.57; 4.3.4소절, Algorithm 4.3.9 의 2단계 p.59; 6.2절, Example 6.2.8 과 Example 6.2.9 p.74; 9.2.1소절 Quadratic Extensions, pp.102–103; 7.1절 끝, Corollary 7.1.9 뒤의 문단 p.83; 20장 Exercises, 연습문제 36, p.206"
     checked: original
-    note: "9.2.1소절은 최소다항식이 법 p 로 중근을 갖는 것과 분기를 견준 뒤 괄호 안에 'In fact, the ramified primes are exactly the ones that divide the discriminant.' 라고 적는다. p.83 의 문단도 이 정리를 적고, 유리수체가 아닌 수체에는 분기하는 소수가 있다는 결론을 끌어낸다(인쇄된 조건은 'd | dK' 이고 d 는 p 로 읽어야 한다). 증명은 두 곳 모두 적지 않고, 연습문제 36 이 이 정리의 증명을 묻는다. Theorem 4.3.5 의 진술에 나오는 I_p, 곧 어떤 거듭제곱이 p 가 생성하는 아이디얼에 드는 원소 전체는 (3)의 (i)의 x 전체와 같은 것이다. 같은 9.2.1소절은 분기하는 소수가 유한 개임을 최소다항식의 중근으로 설명한다."
+    note: "9.2.1소절은 최소다항식이 법 p 로 중근을 갖는 것과 분기를 견준 뒤 괄호 안에 'In fact, the ramified primes are exactly the ones that divide the discriminant.' 라고 적는다. p.83 의 문단도 이 정리를 적고, 유리수체가 아닌 수체에는 분기하는 소수가 있다는 결론을 끌어낸다(인쇄된 조건은 'd | dK' 이고 d 는 p 로 읽어야 한다). 증명은 두 곳 모두 적지 않고, 연습문제 36 이 이 정리의 증명을 묻는다. Theorem 4.3.5 의 진술에 나오는 I_p, 곧 어떤 거듭제곱이 p 가 생성하는 아이디얼에 드는 원소 전체는 (3)의 (i)의 x 전체와 같은 것이다. Algorithm 4.3.9 의 2단계는 그런 원소 전체가 p 를 나누는 소 아이디얼을 중복 없이 곱한 것이라고 적는다. 같은 9.2.1소절은 분기하는 소수가 유한 개임을 최소다항식의 중근으로 설명한다. Example 6.2.8 은 √5 의 판별식 20 과 지표 2 를 셈한 것으로 반례 '원시원의 판별식을 나누지만 분기하지 않는 소수'와 같은 셈이고, Example 6.2.9 는 세제곱근 2 를 붙인 체의 판별식을 다루어 예시 '세 삼차체에서 분기하는 소수'의 둘째 체와 같다(출처는 대각합의 행렬의 행렬식을 108 로 적는데, 적힌 행렬의 행렬식은 −108 이다)."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

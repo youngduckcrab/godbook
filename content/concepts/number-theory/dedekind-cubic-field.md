@@ -11,9 +11,13 @@ requires: [number-field, ring-of-integers-of-a-number-field, integral-basis, dis
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "4.3.1소절 Inessential Discriminant Divisors, Definition 4.3.1 과 Example 4.3.2 (Dedekind) p.55; 4.3.2소절 Remarks on Ideal Factorization in General, Remark 4.3.8 p.58; 6.2절, Example 6.2.7 p.73"
+    loc: "4.3.1소절 Inessential Discriminant Divisors, Definition 4.3.1 과 Example 4.3.2 (Dedekind) p.55; 4.3.4소절 General Factorization Algorithm of Buchman-Lenstra, Remark 4.3.8 p.58; 6.2절, Example 6.2.7 p.73; 20장 Exercises, 연습문제 27 p.205"
     checked: original
-    note: "Example 4.3.2 가 이 체이고, 2 의 분해를 컴퓨터 프로그램 Sage 의 출력으로 적는다. 이 항목은 정수 기저의 곱셈을 셈해 ℤ₂ 로 가는 환 준동형 셋을 만들어 같은 것을 보인다. 출처는 2 가 서로 다른 세 소 아이디얼의 곱이므로 최소다항식이 법 2 로 서로 다른 일차 인수 셋의 곱이어야 하는데 일차식은 x 와 x + 1 뿐이라는 논법으로 𝒪_K 가 ℤ[a] 꼴이 아님을 보인다. (3)이 같은 논법이고, 지표가 홀수라는 가정만 쓴다. Example 6.2.7 은 이 체의 판별식이 −503 이라는 것과 503 이 소수라는 것을 적고, 그래서 원소의 판별식이 모두 4 의 배수라고 한다. 예시 '판별식은 모두 4의 배수'가 이것이다. Definition 4.3.1 의 'inessential discriminant divisor' 가 (3)의 2 와 같은 소수를 부르는 말이고, 이 항목은 그 이름을 정의하지 않는다. Remark 4.3.8 은 𝔽₂ 를 세 번 곱한 환이 원소 하나로 생성되지 않는다는 것이다."
+    note: "Example 4.3.2 가 이 체이고, 2 의 분해를 컴퓨터 프로그램 Sage 의 출력으로 적는다. 이 항목은 정수 기저의 곱셈을 셈해 ℤ₂ 로 가는 환 준동형 셋을 만들어 같은 것을 보인다. 출처는 2 가 서로 다른 세 소 아이디얼의 곱이므로 최소다항식이 법 2 로 서로 다른 일차 인수 셋의 곱이어야 하는데 일차식은 x 와 x + 1 뿐이라는 논법으로 𝒪_K 가 ℤ[a] 꼴이 아님을 보인다. (3)이 같은 논법이고, 지표가 홀수라는 가정만 쓴다. Example 6.2.7 은 이 체의 판별식이 −503 이라는 것과 503 이 소수라는 것을 적고, 그래서 원소의 판별식이 모두 4 의 배수라고 한다. 예시 '판별식은 모두 4의 배수'가 이것이다. Definition 4.3.1 의 'inessential discriminant divisor' 가 (3)의 2 와 같은 소수를 부르는 말이고, 이 항목은 그 이름을 정의하지 않는다. Remark 4.3.8 은 𝔽₂ 를 세 번 곱한 환이 원소 하나로 생성되지 않는다는 것이다. 20장의 연습문제 27 은 차수가 4 이상이고 정수환이 원소 하나로 생성되지 않는 체를 찾으라는 문제이다."
+  - ref: chen-napkin
+    loc: "The ring of integers 장, On monogenic extensions 절, alg-NT/norm-trace.tex:435–436, Remark [What went wrong with O_K?] :442–464"
+    checked: original
+    note: "X³ − X² − 2X − 8 의 근을 붙인 체를 정수환이 원소 하나로 생성되지 않는 첫 예로 든다. 근의 부호를 바꾸면 이 항목의 f 의 근이 되므로 같은 체이다. Remark 는 정수 기저 1, α, β (β = (α + α²)/2)와 지표 2 를 적고, β 의 거듭제곱으로 바꾸어도 지표가 2 라고 적는다. (1)과, 예시 '지표를 식으로 쓰기'의 θ = β 인 경우에 해당한다. 생성되지 않는다는 것의 증명은 아니라고 출처가 밝힌다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

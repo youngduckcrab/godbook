@@ -11,9 +11,9 @@ requires: [galois-number-field, embeddings-of-a-number-field, norm-and-trace-in-
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "13장 Ramification and Degree, Proposition 85 pp.77–78, Theorem 86 p.78, Lemma 87 p.78 과 그 증명 pp.78–79, 증명 뒤의 정의 p.79"
+    loc: "13장 Ramification and Degree, Proposition 85 pp.77–78, Theorem 86 p.78, Lemma 87 p.78 과 그 증명 pp.78–79, 증명 뒤의 정의 p.79; 15장 Ramification in Quadratic Number Fields 의 첫머리 p.86"
     checked: original
-    note: "(1)의 앞부분이 Proposition 85, (4)가 Theorem 86, (3)이 Lemma 87 이다. (3)의 증명의 길, 곧 옮길 수 없다고 가정하고 중국인의 나머지 정리로 원소를 잡아 노름을 보는 것은 출처의 것이다. 증명 뒤의 정의는 갈루아 체에서만 분기와 갈라짐을 정하는데, 출처의 split 은 g = n, 곧 이 사이트의 완전히 갈라진다와 같다."
+    note: "(1)의 앞부분이 Proposition 85, (4)가 Theorem 86, (3)이 Lemma 87 이다. (3)의 증명의 길, 곧 옮길 수 없다고 가정하고 중국인의 나머지 정리로 원소를 잡아 노름을 보는 것은 출처의 것이다. 증명 뒤의 정의는 갈루아 체에서만 소수의 분기와 갈라짐을 정하는데(소 아이디얼의 분기는 p.71 에서 아무 수체에 대해 정한다), 출처의 split 은 g = n, 곧 이 사이트의 완전히 갈라진다와 같다. 15장의 첫머리는 Theorem 86 으로 (6)의 세 경우를 얻는다."
   - ref: stein-algebraic-number-theory
     loc: "9.2절 Decomposition of Primes: efg = n, Theorem 9.2.2 p.101 과 그 증명 pp.101–102; 9.2.1소절 Quadratic Extensions pp.102–103; 9.2.2소절 The Cube Root of Two p.103"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: chen-napkin
     loc: "Ramification theory 장, The magic of Galois extensions 절, alg-NT/ramification.tex:121–280"
     checked: original
-    note: "173–182행의 정리가 (3)이고, 211–232행의 증명도 중국인의 나머지 정리와 노름을 쓴다. 234–254행이 (4)이다. 257–280행의 예는 5 를 2의 세제곱근을 붙인 체와 그것을 포함하는 갈루아 확대에서 분해한 것이고, 앞부분이 반례 '갈루아 수체가 아니면 잔류 차수가 다를 수 있다'의 분해이다."
+    note: "128–133행이 (2)의 앞부분이고, 173–182행의 정리가 (3)이고, 211–232행의 증명도 중국인의 나머지 정리와 노름을 쓴다. 234–254행이 (4)이다. 257–280행의 예는 5 를 2의 세제곱근을 붙인 체와 그것을 포함하는 갈루아 확대에서 분해한 것이고, 앞부분이 반례 '갈루아 수체가 아니면 잔류 차수가 다를 수 있다'의 분해이다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/RamificationInertia/Galois.lean: exists_smul_eq_of_isGaloisGroup :129, ramificationIdx_eq_of_isGaloisGroup :142, inertiaDeg_eq_of_isGaloisGroup :149, ncard_primesOver_mul_ramificationIdxIn_mul_inertiaDegIn :264"
     checked: original

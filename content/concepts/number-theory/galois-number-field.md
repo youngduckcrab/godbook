@@ -11,17 +11,25 @@ requires: [number-field, embeddings-of-a-number-field, norm-and-trace-in-a-numbe
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "13장 Ramification and Degree, 갈루아 체와 갈루아 군의 정의 p.77, Proposition 83 p.77, Corollary 84 p.77"
+    loc: "13장 Ramification and Degree, 갈루아 체와 갈루아 군의 정의 p.77, Proposition 83 p.77, Corollary 84 p.77, 그 뒤의 Example p.77"
     checked: original
-    note: "정의는 출처의 Galois field 의 것이다. 출처의 갈루아 군은 유리수를 고정하는 자기동형 전체로, 갈루아 체가 아닌 수체에도 쓰는 이름이다. Proposition 83 은 (2)의 (가), (라), (마)의 동치를 진술하고 증명은 연습문제로 남긴다. (2)의 (나)에서 (가)를 얻는 논법과 |G| = n 은 정의 바로 뒤의 문단에 있다. Corollary 84 는 이차 수체와 원분체가 갈루아 체라는 것이고 (7)의 (i)의 앞부분에 해당한다."
+    note: "정의는 출처의 Galois field 의 것이다. 출처의 갈루아 군은 유리수를 고정하는 자기동형 전체로, 갈루아 체가 아닌 수체에도 쓰는 이름이다. Proposition 83 은 (2)의 (가), (라), (마)의 동치를 진술하고 증명은 연습문제로 남긴다. 출처의 넷째 조건은 켤레를 'over F' 로 적은 것인데, F 의 원소의 F 위의 켤레는 자기 자신뿐이므로 적힌 그대로는 아무 수체에서나 성립한다. (2)의 (나)에서 (가)를 얻는 논법과 |G| = n 은 정의 바로 뒤의 문단에 있다. Corollary 84 는 이차 수체와 원분체가 갈루아 체라는 것이고 (7)의 (i)의 앞부분에 해당한다. 그 뒤의 Example 은 세제곱근 3 을 붙인 체가 갈루아 체가 아니라는 것이고, (7)의 (ii)와 같은 논법이다."
   - ref: stein-algebraic-number-theory
     loc: "9.1절 Galois Extensions, Definition 9.1.1 p.99, 같은 절의 나머지 pp.99–100"
     checked: original
-    note: "출처는 자기동형의 개수가 차수와 같다는 것((2)의 (다))을 정의로 삼고, ℂ 안의 수체에서는 'every field homomorphism K → C has image K' 와 같은 말이라고 적는다. (5)의 체는 그곳의 Galois closure 이다. 삼차식의 판별식이 제곱수인지로 갈루아인지 가리는 말도 pp.99–100 에 있고, 예시 '유형이 (3, 0) 이지만 갈루아 수체가 아닌 삼차체'가 그 한 경우이다. 출처는 이 절의 사실을 증명 없이 모아 적는다고 밝힌다."
+    note: "출처는 자기동형의 개수가 차수와 같다는 것((2)의 (다))을 정의로 삼고, ℂ 안의 수체에서는 'every field homomorphism K → C has image K' 이면 갈루아라고 적는다. (5)의 체는 그곳의 Galois closure 이다. 삼차식의 판별식이 제곱수인지로 갈루아인지 가리는 말도 pp.99–100 에 있고, 예시 '유형이 (3, 0) 이지만 갈루아 수체가 아닌 삼차체'가 그 한 경우이다. 이차 확대와 원분체가 갈루아라는 것((7)의 (i))도 이 절에 있다. 출처는 이 절의 사실을 증명 없이 모아 적는다고 밝힌다."
   - ref: chen-napkin
-    loc: "Things Galois 장, Automorphism groups and Galois extensions 절, alg-NT/galois.tex:330–520"
+    loc: "Things Galois 장, Automorphism groups and Galois extensions 절, alg-NT/galois.tex:330–521; 같은 장의 Motivation 절 :64–81; 같은 장의 문제 절 :599–615"
     checked: original
-    note: "그 절은 자기동형군, 갈루아 확대, 분해체를 차례로 정의하고, 갈루아 확대가 분해체와 같은 것이라는 정리(455행부터)를 진술한다. 절의 첫머리는 2의 세제곱근을 붙인 체에 자기동형이 모자란다는 것을 동기로 든다. (7)의 (ii)가 그 체이다."
+    note: "그 절은 자기동형군과 분해체를 정의하고, 자기동형의 개수가 확대의 차수를 나누며 같을 때는 분리 다항식의 분해체일 때라는 정리(455–461행)를 진술한 뒤 두 수가 같은 확대를 갈루아 확대라 부른다(463–466행). (2)의 (다)와 (바)에 해당한다. 64–81행과 396–402행은 2의 세제곱근을 붙인 체에 자기동형과 켤레가 모자란다는 것을 적으며, (7)의 (ii)가 그 체이다. 492–521행은 X³ − 2 의 근을 모두 붙인 체의 갈루아 군과 갈루아 폐포를 다루고, (5)와 예시 '$X^3 - 2$의 근을 모두 붙인 체'에 해당한다. 문제 절은 p번째 원분체의 갈루아 군과, 유리수체 위에서 차수가 3 인 갈루아 확대의 예를 묻는다. 뒤의 것의 답이 예시 '근 하나로 나머지 근을 적을 수 있는 삼차체'이다."
+  - ref: leinster-galois-theory
+    loc: "7.1절 Normality, Definition 7.1.1 p.98, Examples 7.1.3 p.99, Theorem 7.1.5 p.99 와 증명 pp.100–101, Example 7.1.14 p.103, Theorem 7.1.15 p.103 과 증명 pp.104–105, Example 7.1.16 p.105"
+    checked: original
+    note: "Definition 7.1.1 의 normal 이 (2)의 (라)이고, Theorem 7.1.5 가 (라)와 (바)의 동치이다. Theorem 7.1.15 는 부분체가 정규인 것과 모든 자기동형이 그 부분체를 자신으로 옮기는 것이 같다는 것, 그때 제한이 정규부분군을 핵으로 하는 전사 준동형이라는 것으로 (4)에 해당한다. Examples 7.1.3 의 첫째는 2 의 세제곱근을 붙인 체이고 (7)의 (ii)와 같다. Example 7.1.14 와 7.1.16 은 X³ − 2 의 근을 모두 붙인 체를 다루며, 예시 '$X^3 - 2$의 근을 모두 붙인 체'와 같은 체이다."
+  - ref: judson-abstract-algebra
+    loc: "23.2절 The Fundamental Theorem, Proposition 23.17 p.298; 23장 Exercises 23.5, 연습문제 20 과 22 p.309"
+    checked: original
+    note: "Proposition 23.17 이 (3)의 (ii)의 첫 문장이다. 연습문제 20 은 소수 p 에서 p번째 원분체의 갈루아 군이 위수 p − 1 인 아벨군이고 고정체가 유리수체라는 것을 묻는다. 연습문제 22 는 근의 차의 곱의 제곱이 X³ + pX + q 에서 −4p³ − 27q² 임을 보이게 하고, 반례 '유형이 (3, 0) 이지만 갈루아 수체가 아닌 삼차체'가 이 식을 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

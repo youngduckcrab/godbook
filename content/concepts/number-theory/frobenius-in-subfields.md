@@ -11,9 +11,9 @@ requires: [galois-number-field, galois-group-permutes-primes, decomposition-grou
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "The Frobenius element 장, Frobenius elements behave well with restriction 절, alg-NT/frobenius.tex:331–377; 같은 장의 이차 상호법칙의 증명 가운데 460–473행"
+    loc: "The Frobenius element 장, Frobenius elements behave well with restriction 절, alg-NT/frobenius.tex:331–377; 같은 장의 이차 상호법칙의 증명 가운데 460–473행; Frobenius elements control factorization 절 :498–601"
     checked: original
-    note: "355–362행의 정리와 363–373행의 증명이 (3)이다. 460–473행은 (4)를 원분체와 그 이차 부분체에 쓴 것이다. (1)의 (ii)의 잔류체 사이의 준동형은 367–372행의 증명에 나온다."
+    note: "355–362행의 정리와 363–373행의 증명이 (3)이다. 460–473행은 (4)를 원분체와 그 이차 부분체에 쓴 것이다. (1)의 (ii)의 잔류체 사이의 준동형은 367–372행의 증명에 나온다. 498–601행은 갈루아가 아닌 부분체까지 포함하는 더 강한 정리로, 부분체에서 소수의 분해의 꼴이 왼쪽 잉여류 위에서 프로베니우스 원소가 갖는 순환 구조와 같다는 것이다. (4)는 이 가운데 갈루아 수체인 부분체에서 완전히 갈라지는 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,13 +11,13 @@ requires: [galois-number-field, galois-group-permutes-primes, decomposition-grou
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "9.4절 Frobenius Elements, Proposition 9.4.1 과 그 앞뒤의 본문 p.107"
+    loc: "9.4절 Frobenius Elements, Proposition 9.4.1 과 그 앞뒤의 본문 p.107; 20장 Exercises, 연습문제 39 의 (c), (d) p.207"
     checked: original
-    note: "출처는 분기하지 않을 때 분해군과 잔류체의 갈루아 군의 동형으로 Frob_p 를 정하고, 그것이 (1)의 합동식을 모든 x 에서 만족하는 하나뿐인 원소라고 적는다. Proposition 9.4.1 과 그 증명이 (4)의 등식이고, 그 뒤의 문단이 (4)의 켤레류와 (5)의 앞부분이다. 출처는 아벨군일 때의 공통의 원소를 Artin symbol 이라 부른다."
+    note: "출처는 분기하지 않을 때 분해군과 잔류체의 갈루아 군의 동형으로 Frob_p 를 정하고, 그것이 (1)의 합동식을 모든 x 에서 만족하는 하나뿐인 원소라고 적는다. Proposition 9.4.1 과 그 증명이 (4)의 등식이고, 그 뒤의 문단이 (4)의 켤레류와 (5)의 앞부분이다. 출처는 아벨군일 때의 공통의 원소를 Artin symbol 이라 부른다. 연습문제 39 는 2 의 세제곱근과 1 의 세제곱근을 붙인 체의 갈루아 군이 S₃ 과 동형임을 보이고 p = 5, 7, 11, 13 의 프로베니우스 원소를 행렬로 구하라는 문제이다. 예시 '2의 세제곱근을 모두 붙인 체의 프로베니우스 원소'가 같은 체에서 5 와 7 을 다룬다."
   - ref: chen-napkin
-    loc: "The Frobenius element 장, Frobenius elements 절과 Conjugacy classes 절, alg-NT/frobenius.tex:26–216"
+    loc: "The Frobenius element 장, 첫머리 alg-NT/frobenius.tex:17–24, Frobenius elements 절과 Conjugacy classes 절, alg-NT/frobenius.tex:26–216; Bonus: A Bit on Artin Reciprocity 장, Frobenius element and Artin symbol 절 alg-NT/artin.tex:291–416"
     checked: original
-    note: "30–37행의 정리가 정의와 (2)의 위수이고, 72–79행의 보조정리가 (2)와 (3)의 첫 문장이다. 92–142행은 존재를 분해군에서 잔류체로 가는 동형으로 증명한다. 161–176행이 (4)의 켤레류이다. 44–63행의 가우스 정수의 예는 예시 '가우스 정수에서 본 프로베니우스 원소'와 같은 체이고, 64–69행은 생성원에서만 합동식을 보면 된다는 것을 적는다. 189–216행의 예는 X³ − 2 의 근을 모두 붙인 체에서 5 위의 프로베니우스 원소 셋이 근 하나를 고정하고 둘을 맞바꾸는 원소라는 것이고, 예시 '2의 세제곱근을 모두 붙인 체의 프로베니우스 원소'의 p = 5 와 같다. 18행은 p 제곱이 체의 자기동형이 아니라고 적는다."
+    note: "30–37행의 정리가 정의와 (2)의 위수이고, 72–79행의 보조정리가 (2)와 (3)의 첫 문장이다. 92–142행은 존재를 분해군에서 잔류체로 가는 동형으로 증명한다. 161–176행이 (4)의 켤레류이다. 44–63행의 가우스 정수의 예는 예시 '가우스 정수에서 본 프로베니우스 원소'와 같은 체이고, 64–69행은 생성원에서만 합동식을 보면 된다는 것을 적는다. 189–216행의 예는 X³ − 2 의 근을 모두 붙인 체에서 5 위의 프로베니우스 원소 셋이 근 하나를 고정하고 둘을 맞바꾸는 원소라는 것이고, 예시 '2의 세제곱근을 모두 붙인 체의 프로베니우스 원소'의 p = 5 와 같다. 18행은 p 제곱이 체의 자기동형이 아니라고 적는다. artin.tex 의 절은 같은 내용을 상대 확대로 되풀이한다. 303–320행이 가우스 정수의 예이고, 384–394행이 (5)의 공통의 원소이며, 398–416행의 예는 √2 를 붙인 이차 수체에서 (7)의 (ii)를 얻는 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

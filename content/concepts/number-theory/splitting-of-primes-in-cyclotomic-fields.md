@@ -11,17 +11,17 @@ requires: [cyclotomic-field, galois-group-of-cyclotomic-field, cyclotomic-polyno
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "14장 Ramification in Cyclotomic Number Fields, Theorem 88 (i) p.81, Corollary 89 p.82, 증명과 Lemma 90 pp.82–83; Theorem 91 p.84, Corollary 92 p.85"
+    loc: "14장 Ramification in Cyclotomic Number Fields, Theorem 88 (i) p.81, Corollary 89 p.82, 증명과 Lemma 90 pp.82–83; Theorem 91 p.84, 그 증명과 Corollary 92 p.85"
     checked: original
     note: "Theorem 88 의 (i)과 Corollary 89 는 n 이 홀수인 소수일 때의 (3)과 (4)이다. 그 증명은 프로베니우스 원소를 쓰지 않고, 정수환의 모든 원소가 qᶠ제곱과 법 q 로 합동이라는 Lemma 90 과 1 의 거듭제곱근이 잔류체에서 서로 다르다는 것으로 잔류 차수를 두 방향에서 어림한다. 뒤의 사실을 1 − ω^j 의 곱이 p 라는 등식에서 얻는 대목은 (1)의 증명과 같은 논법이다. Theorem 91 은 q 가 n 을 나누는 경우까지 e, f, g 를 모두 적고 증명은 Marcus 의 책을 가리킨다. (3)과 (7)을 합친 것이 이 정리이다. Corollary 92 는 그 따름이고, 첫 줄은 q 가 m 을 나누면 분기한다고 적는데 q = 2 이고 m 이 홀수의 두 배이면 Theorem 91 의 e 는 1 이다."
   - ref: chen-napkin
-    loc: "The Frobenius element 장, Example: Frobenius elements of cyclotomic fields 절, Lemma [Cyclotomic Frobenius elements] alg-NT/frobenius.tex:303–324, 이어지는 물음 326–329; 같은 장의 문제 절, 디리클레 정리의 풀이 798–807"
+    loc: "The Frobenius element 장, Example: Frobenius elements of cyclotomic fields 절, Lemma [Cyclotomic Frobenius elements] alg-NT/frobenius.tex:303–324, 이어지는 물음 326–329; 같은 장의 문제 절, 디리클레 정리의 풀이 798–808; Bonus: A Bit on Artin Reciprocity 장 alg-NT/artin.tex:321–335, 743–789"
     checked: original
-    note: "소수 번째 원분체에서 (2)와 (4)의 첫 문장이다. 증명은 생성원에서 확인하고 유일성을 쓴다는 두 줄이고, 원본 파일의 주석(313–323행)에 1 의 거듭제곱근이 법 𝔭 로 서로 다르다는 것을 도함수로 보이는 논법이 있다. 804–807행은 아무 m 에서 같은 것을 말한다. 이 항목은 1 − ζ 의 곱이 n 이라는 등식을 쓴다."
+    note: "소수 번째 원분체에서 (2)와 (4)의 첫 문장이다. 증명은 생성원에서 확인하고 유일성을 쓴다는 두 줄이고, 원본 파일의 주석(313–323행)에 1 의 거듭제곱근이 법 𝔭 로 서로 다르다는 것을 도함수로 보이는 논법이 있다. 804–807행과 artin.tex:321–335 는 아무 m 에서 같은 것을 말한다. artin.tex:743–789 는 15번째와 5번째 원분체의 부분체에 법 15 와 법 5 의 부분군을 맞대어 그린 그림이고, (6)의 S 에 해당한다. 이 항목은 1 − ζ 의 곱이 n 이라는 등식을 쓴다."
   - ref: stein-algebraic-number-theory
     loc: "20장 Exercises, 연습문제 23, p.204; 9.4절 끝의 문단 pp.107–108"
     checked: original
-    note: "연습문제 23 은 13번째 원분체에서 작은 소수를 분해해 보고 소 아이디얼의 개수와 법 13 에서의 위수 사이의 관계, 최소다항식의 법 p 인수분해의 차수와 위수 사이의 관계를 짐작하라는 문제이다. (3)과 (5)가 그 답이다. 9.4절의 문단은 원분체의 부분체가 법 n 의 단원군의 부분군 H 로 정해지고 p 에 H 를 법으로 한 류를 대응시키는 사상이 있다고 적는다. (6)이 이것을 잔류 차수로 읽은 것이다."
+    note: "연습문제 23 은 13번째 원분체에서 작은 소수를 분해해 보고 소 아이디얼의 개수와 법 13 에서의 위수 사이의 관계, 최소다항식의 법 p 인수분해의 차수와 위수 사이의 관계를 짐작하라는 문제이다. (3)과 (5)가 그 답이다. 9.4절의 문단은 원분체의 부분체가 (ℤ/nℤ)* 의 부분군 H 로 정해지고 p 에 H 를 법으로 한 류를 대응시키는 사상이 있다고 적는다. (6)이 이것을 잔류 차수로 읽은 것이다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean:308–318, inertiaDeg_eq_of_not_dvd; :320–330, ramificationIdx_eq_of_not_dvd; :351–400, inertiaDegIn_ramificationIdxIn_aux; :402–416, inertiaDegIn_eq, ramificationIdxIn_eq"
     checked: original

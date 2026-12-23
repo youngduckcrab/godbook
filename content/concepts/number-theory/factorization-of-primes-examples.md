@@ -11,13 +11,13 @@ requires: [number-field, ring-of-integers-of-a-number-field, norm-of-an-ideal, n
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "9.2.2소절 The Cube Root of Two, p.103"
+    loc: "9.2.2소절 The Cube Root of Two, p.103; 20장 Exercises, 연습문제 22 p.204"
     checked: original
-    note: "출처는 세제곱근 2 를 붙인 체에서 2 와 5 의 분해를 적고, 갈루아가 아닌 체에서는 fᵢ 가 모두 같지 않을 수 있다는 예로 든다. (2)의 (i)과 (iii)이 같은 분해이고, 5 를 법으로 한 인수분해의 표기만 다르다(출처는 일차 인수를 x + 2 로 쓴다)."
+    note: "출처는 세제곱근 2 를 붙인 체에서 2 와 5 의 분해를 적고, 갈루아가 아닌 체에서는 fᵢ 가 모두 같지 않을 수 있다는 예로 든다. (2)의 (i)과 (iii)이 같은 분해이고, 5 를 법으로 한 인수분해의 표기만 다르다(출처는 일차 인수를 x + 2 로 쓴다). 연습문제 22 는 같은 체에서 2, 3, 5 를 분해하라는 문제이고, (2)의 (i), (ii), (iii)이 그 답이다."
   - ref: chen-napkin
-    loc: "Unique factorization (finally!) 장의 문제 절, alg-NT/dedekind.tex:718–722"
+    loc: "Unique factorization (finally!) 장의 문제 절, alg-NT/dedekind.tex:718–722; Ramification theory 장, Example [Factoring 5 in a Galois/non-Galois extension] alg-NT/ramification.tex:257–267; The Frobenius element 장, Frobenius elements control factorization 절 alg-NT/frobenius.tex:641–677"
     checked: original
-    note: "세제곱근 2 를 붙인 체에서 5 의 분해를 구하라는 문제이다. (2)의 (iii)이 그 답이다."
+    note: "세제곱근 2 를 붙인 체에서 5 의 분해를 구하라는 문제이다. (2)의 (iii)이 그 답이다. ramification.tex 와 frobenius.tex 의 예도 같은 분해를 적는다. frobenius.tex:641–654 의 정리는 분기하지 않는 소수의 분해의 꼴과 최소다항식의 법 p 인수분해의 꼴이 같다고 진술하고, 예시 '근의 개수로 꼴 읽기'가 삼차식에서 이것을 읽는 법이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

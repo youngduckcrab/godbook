@@ -11,9 +11,9 @@ requires: [cyclotomic-field, galois-group-of-cyclotomic-field, subfields-of-cycl
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "The Frobenius element 장, Application: Quadratic reciprocity 절, Step 1: Setup 소절 alg-NT/frobenius.tex:391–426"
+    loc: "The Frobenius element 장, Application: Quadratic reciprocity 절, Step 1: Setup 소절 alg-NT/frobenius.tex:391–426; Ramification theory 장, Example [Primes split before remaining inert] alg-NT/ramification.tex:409–437; Bonus: A Bit on Artin Reciprocity 장 alg-NT/artin.tex:780–789"
     checked: original
-    note: "지수가 2 인 부분군이 하나뿐이라는 것은 물음으로(396–398행), 그 부분군이 이차잉여인 n 의 σ_n 으로 이루어진다는 것은 설명 없이(399–400행), q* 의 값은 연습문제로(418–424행) 둔다. 연습문제는 부분체에서 분기하는 소수가 큰 체에서도 분기한다는 것을 쓰라고 한다. (1)–(3)이 이 셋이고, (2)의 증명은 그 연습문제의 길이다. 출처의 q 와 q* 가 이 항목의 p 와 p* 이다."
+    note: "지수가 2 인 부분군이 하나뿐이라는 것은 물음으로(396–398행), 그 부분군이 이차잉여인 n 의 σ_n 으로 이루어진다는 것은 설명 없이(399–400행), q* 의 값은 연습문제로(418–424행) 둔다. 연습문제는 부분체에서 분기하는 소수가 큰 체에서도 분기한다는 것을 쓰라고 한다. (1)–(3)이 이 셋이고, (2)의 증명은 그 연습문제의 길이다. 출처의 q 와 q* 가 이 항목의 p 와 p* 이다. ramification.tex 의 예와 artin.tex 의 그림은 5번째 원분체의 이차 부분체가 √5 를 붙인 체임을 쓰고, 예시 '$p = 3$, $5$, $7$의 이차 부분체'의 p = 5 가 그 경우이다."
   - ref: leinster-galois-theory
     loc: "7.1절, Example 7.1.13 (pp.102–103)"
     checked: original

@@ -11,7 +11,7 @@ requires: [cyclotomic-field, cyclotomic-polynomial, cyclotomic-polynomial-is-irr
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "3장 Extensions of Complex Number Fields, Lemma 11 p.16; 5장 Trace, Norm, and Discriminant, Proposition 20 과 증명 pp.28–29; 14장 Ramification in Cyclotomic Number Fields, Theorem 88 (i) p.81 과 증명 pp.82–83, Theorem 91 p.84"
+    loc: "3장 Extensions of Complex Number Fields, Lemma 11 p.16; 5장 Trace, Norm, and Discriminant, Proposition 20 과 증명 pp.28–29; 14장 Ramification in Cyclotomic Number Fields, Theorem 88 (i) p.81 과 증명 pp.82–83, Theorem 91 p.84, 그 증명 p.85"
     checked: original
     note: "Proposition 20 은 홀수인 소수 p 에서 판별식이 (−1)^{(p−1)/2} p^{p−2} 이라는 것으로, (4)의 (iii)의 앞 문장이다. 증명은 (x^p − 1)/(x − 1) 을 일차식의 곱으로 쓴 식을 미분하고 x = 1 을 넣어 1 − ω^i 의 곱이 p 임을 쓴다. 이 항목도 같은 셈을 하되 X^n − 1 을 미분하고, 부호는 매장의 유형으로 정한다. Theorem 88 의 (i)은 p 와 다른 소수가 p 번째 원분체에서 분기하지 않는다는 것을 프로베니우스 꼴의 합동으로 보이고, 이 항목은 (3)에서 판별식으로 보인다. 일반 m 에 관한 Theorem 91 의 증명은 Marcus 의 책을 가리킨다."
   - ref: mathlib4-number-fields
@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "discr_prime_pow_ne_two' 은 ζ − 1 의 거듭제곱의 열의 판별식으로 (4)의 (ii)와 (iii)이다. 출처의 p^{k+1} 과 지수 p^k((p − 1)(k + 1) − 1) 을 이 항목은 p^k 와 p^{k−1}(kp − k − 1) 로 적는다. ζ 와 ζ − 1 의 두 열은 판별식이 같다. discr 은 일반 n 에서 수체의 판별식의 값을 준다. 이 항목은 일반 n 에서는 나누어떨어짐 (2)만 보인다. norm_toInteger_sub_one_eq_one 은 n 이 2 보다 크고 소수의 거듭제곱이 아니면 ζ − 1 의 노름이 1 이라는 것이고, 'n = 12 에서 1 − ω 의 노름'이 그 한 경우이다."
   - ref: chen-napkin
-    loc: "More properties of the discriminant 장, Problem [Discriminant of cyclotomic field] alg-NT/discriminant.tex:18–27"
+    loc: "More properties of the discriminant 장, Problem [Discriminant of cyclotomic field] alg-NT/discriminant.tex:18–26; The Frobenius element 장, Example: Frobenius elements of cyclotomic fields 절 alg-NT/frobenius.tex:288"
     checked: original
-    note: "홀수인 소수 p 에서 p 번째 원분체의 판별식이 (−1)^{(p−1)/2} p^{p−2} 임을 묻는 문제이다. 힌트는 'Direct linear algebra computation.' 이다."
+    note: "홀수인 소수 p 에서 p 번째 원분체의 판별식이 (−1)^{(p−1)/2} p^{p−2} 임을 묻는 문제이다. 힌트는 'Direct linear algebra computation.' 이다. frobenius.tex:288 은 같은 판별식을 부호를 정하지 않고 적는다."
+  - ref: stein-algebraic-number-theory
+    loc: "8.2.2소절 Examples with Various Signatures, p.96"
+    checked: original
+    note: "n 이 2 보다 크면 n번째 원분체에 실매장이 없고 s = φ(n)/2 라고 적는다. (1)의 유형이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
