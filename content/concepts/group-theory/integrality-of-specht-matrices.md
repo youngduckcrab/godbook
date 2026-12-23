@@ -15,13 +15,21 @@ sources:
     checked: original
     note: "Theorem 2.1 이 (2)와 (3)에 해당한다. (i)은 모든 폴리타블로이드가 표준 폴리타블로이드의 정수 계수 일차결합이라는 것이고, (ii)는 정수 계수로 정의한 skew Specht module 에서 표준 폴리타블로이드가 정수 위의 기저라는 것이다. 출처는 가넷 관계로 표준이 아닌 것을 고쳐 쓰는 다른 문헌의 증명을 가리킨다. 이 항목은 앞항 보조정리로 좌표를 하나씩 읽는다."
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.7.1. Introduction and main result, Theorem 5.7.4 (p.335); 5.9.1. The theorem, Theorem 5.9.1 (p.361)"
+    loc: "5.7.1. Introduction and main result, Theorem 5.7.4 (p.335); 5.9.1. The theorem, Theorem 5.9.1 (p.361); 5.9.4. Proof of the standard basis theorem, Proposition 5.9.14 (p.370); 5.17.2. Examples, Example 5.17.11 (pp.510–511); 5.17.7. Characters and centralized Young symmetrizers, Lemma 5.17.32 와 그 증명 (pp.532–534); 6.8.1. Introductory example: n = 3 (p.725)"
     checked: original
-    note: "Theorem 5.9.1 은 임의의 가환환 위에서 표준 폴리타블로이드가 기저라는 정리이다. 가환환을 정수의 환으로 두면 (2)와 (3)이 나온다."
+    note: "Theorem 5.9.1 은 임의의 가환환 위에서 표준 폴리타블로이드가 기저라는 정리이다. 가환환을 정수의 환으로 두면 (2)와 (3)이 나온다. Proposition 5.9.14 는 정수 계수라는 말까지 넣은 (2)이고, 가넷 관계로 증명한다. Lemma 5.17.32 의 증명은 표준 폴리타블로이드 기저에 관한 행렬의 성분이 정수라는 것과 지표가 그 대각합이라는 것을 적는데, 이것이 (3)과 (4)이다. 6.8.1 은 n = 3 에서 군환의 다른 기저에 관한 행렬이 모두 정수 행렬인 까닭을 같은 말로 설명한다. Example 5.17.11 은 n = 3 에서 좌표의 합이 0 인 벡터의 표현의 행렬로 지표를 구하며, '$S^{(2, 1)}$의 행렬'과 같은 셈이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.12 Representations of Sn, Corollary 4.38 (p.59)"
     checked: original
     note: "Corollary 4.38 은 S_n 의 기약 표현을 모두 유리수 행렬로 적을 수 있다는 것이다. (3)은 정수 행렬로 적을 수 있다는 더 강한 진술이다."
+  - ref: grinberg-reiner-hopf-algebras-in-combinatorics
+    loc: "4.4. Symmetric groups, Exercise 4.4.6, Remark 4.4.7 (p.127)"
+    checked: original
+    note: "Exercise 4.4.6 의 (a)가 (5)이고, (b)는 모든 표현을 유리수 위에서 적을 수 있다는 것이다. Remark 4.4.7 은 정수 위의 자유 가군으로도 적을 수 있다고 하며, 영 타블로와 타블로이드로 기약 표현을 만드는 다른 문헌을 가리킨다. (3)은 기약 표현에서 이것을 기저를 정해 적은 것이다."
+  - ref: singh-representation-theory-of-finite-groups
+    loc: "14장 Restriction of a Representation, 14.1절 Character Table of A5, Exercise 14.6 뒤의 Remark (p.68)"
+    checked: original
+    note: "대칭군의 지표의 값이 늘 정수라고 적는다. 까닭으로는 치환이, 같은 부분군을 생성하는 자신의 거듭제곱과 모두 켤레라는 것을 든다. (5)와 같은 결론이고, 이 항목은 행렬의 성분에서 얻는다. 출처는 교대군에서는 성립하지 않는다고 덧붙인다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

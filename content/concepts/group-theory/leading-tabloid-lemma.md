@@ -11,13 +11,13 @@ requires: [finite-set, injective-surjective-bijective, function-composition, int
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.7.1. Introduction and main result, Theorem 5.7.4 (p.335); 5.7.2. The Young last letter order, Definition 5.7.5 (p.335), Proposition 5.7.7 (p.336), Lemma 5.7.9 (p.339); 5.7.3. Proof of the linear independence (pp.342–344)"
+    loc: "5.7.1. Introduction and main result, Theorem 5.7.4 (p.335); 5.7.2. The Young last letter order, Definition 5.7.5 (pp.335–336), Proposition 5.7.7 (p.336), Lemma 5.7.9 (p.339); 5.7.3. Proof of the linear independence (pp.341–344)"
     checked: original
     note: "Theorem 5.7.4 는 표준 폴리타블로이드의 일차독립으로, (6)에서 α = (1ⁿ)인 경우이다. 출처는 임의의 칸 모양과 임의의 가환환 위에서 진술한다. Lemma 5.7.9 는 열이 표준인 타블로의 폴리타블로이드에서 자기 타블로이드가 가장 크다는 것으로 (5)의 (i)에 해당한다. 출처는 타블로이드를 전순서인 'Young last letter order'로 견주고, 이 항목은 앞자리에 있는 작은 글자의 개수로 견준다. 가장 큰 항의 계수를 보아 일차독립을 얻는 논법은 5.7.3 의 증명과 같다."
   - ref: kochhar-wildon-murnaghan-nakayama
-    loc: "4. The dominance lemma for skew tableaux, Definition 4.1 (p.11), Lemma 4.5 (p.12)"
+    loc: "4. The dominance lemma for skew tableaux, Definition 4.1, Example 4.2 (p.11), Lemma 4.5 (p.12)"
     checked: original
-    note: "행이 표준인 타블로를, y 마다 글자 y 이하가 각 행에 몇 개 있는지 적은 합성열의 지배 순서로 견준다. 이 항목의 𝗇_{k,i} 는 그 합성열의 첫 i 개의 항을 더한 것이고, y 가 내용 α 의 덩어리의 끝 자리일 때만 센다. Lemma 4.5 는 α = (1ⁿ)인 경우의 (5)의 (i)로, 열이 표준인 타블로의 폴리타블로이드에서 나머지 항이 자기 타블로이드보다 이 순서로 작다는 것이다. 다른 문헌의 증명을 따른다고 적는다."
+    note: "행이 표준인 타블로를, y 마다 글자 y 이하가 각 행에 몇 개 있는지 적은 합성열의 지배 순서로 견준다. 이 항목의 𝗇_{k,i} 는 그 합성열의 첫 i 개의 항을 더한 것이고, y 가 내용 α 의 덩어리의 끝 자리일 때만 센다. Lemma 4.5 는 α = (1ⁿ)인 경우의 (5)의 (i)로, 열이 표준인 타블로의 폴리타블로이드에서 나머지 항이 자기 타블로이드보다 이 순서로 작다는 것이다. 다른 문헌의 증명을 따른다고 적는다. Example 4.2 는 기운 모양 (3, 2)/(1)의 행이 표준인 타블로를 이 순서로 늘어놓은 그림이고, 거기에도 서로 견줄 수 없는 두 타블로가 있다. '$\\mathsf{n}^\\alpha$로 견줄 수 없는 두 표준 타블로'는 모양 (3, 2)에서 같은 일을 본 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

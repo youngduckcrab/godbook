@@ -13,11 +13,15 @@ sources:
   - ref: grinberg-symmetric-group-algebra
     loc: "5.4.1. Definition and examples, Example 5.4.2 (pp.287–288); 5.4.3. More examples, Example 5.4.7 (pp.293–294); 5.7.1. Introduction and main result, Definition 5.7.2, Example 5.7.3, Theorem 5.7.4 (p.335); 5.9.1. The theorem, Theorem 5.9.1 (p.361); 5.9.4. Proof of the standard basis theorem (pp.369–373); 5.9.6. The rank of S λ, Lemma 5.9.17 (pp.376–377); 5.12.5. A combinatorial consequence, Corollary 5.12.18, Example 5.12.19 (p.426)"
     checked: original
-    note: "Theorem 5.9.1 이 (1), Lemma 5.9.17 이 (2)의 첫 등식이다. 출처는 기운 영 그림과 임의의 가환환 위에서 증명하고, 모든 폴리타블로이드가 표준인 것의 일차결합임을 가넷 관계로 보인다. 이 항목은 그 대신 개수를 센다. f^λ 의 제곱의 합이 n! 이라는 것은 Corollary 5.12.18 이고 출처는 군환의 영 대칭자로 얻는다. Example 5.12.19 가 n = 4 인 경우를 셈하고, Example 5.7.3 은 모양 (2, 2)의 두 표준 폴리타블로이드를 적는다. '표준이 아닌 타블로의 폴리타블로이드'의 끝에 있는 모양 (2, 2)의 두 타블로가 이것과 같고, Example 5.4.7 이 그 둘을 기저로 적는다. 같은 예시의 모양 (2, 1)인 타블로 u 의 폴리타블로이드는 Example 5.4.2 가 셈한 것이고, 그 예의 끝은 모양 (n − 1, 1)의 폴리타블로이드를 두 기저벡터의 차로 적는다. '$S^{(3, 1)}$의 세 벡터'는 그것의 n = 4 인 경우에서 기저를 골라낸 것이다."
+    note: "Theorem 5.9.1 이 (1), Lemma 5.9.17 이 (2)의 첫 등식이다. 출처는 기운 영 그림과 임의의 가환환 위에서 증명하고, 모든 폴리타블로이드가 표준인 것의 일차결합임을 가넷 관계로 보인다(5.9.4 의 Proposition 5.9.14). 이 항목은 그 대신 개수를 센다. f^λ 의 제곱의 합이 n! 이라는 것은 Corollary 5.12.18 이고 출처는 군환의 영 대칭자로 얻는다. Example 5.12.19 가 n = 4 인 경우를 셈하고, Example 5.7.3 은 모양 (2, 2)의 두 표준 폴리타블로이드를 적는다. '표준이 아닌 타블로의 폴리타블로이드'의 끝에 있는 모양 (2, 2)의 두 타블로가 이것과 같고, Example 5.4.7 이 그 둘을 기저로 적는다. 같은 예시의 모양 (2, 1)인 타블로 u 의 폴리타블로이드는 Example 5.4.2 가 셈한 것이고, 그 예의 끝은 모양 (n − 1, 1)의 폴리타블로이드를 두 기저벡터의 차로 적는다. '$S^{(3, 1)}$의 세 벡터'는 그것의 n = 4 인 경우에서 기저를 골라낸 것이다."
   - ref: kochhar-wildon-murnaghan-nakayama
     loc: "2.2. Garnir relations and the Standard Basis Theorem, Theorem 2.1 (p.4)"
     checked: original
     note: "Theorem 2.1 의 (ii)가 정수 계수로 한 (1)이다. 기운 모양에서 진술하고, 가넷 관계를 쓰는 다른 문헌의 증명을 가리킨다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "4.12 Representations of Sn, Theorem 4.36 (p.58), Example 4.37 (pp.58–59)"
+    checked: original
+    note: "Example 4.37 은 분할 (n), (1ⁿ)과 (2, 1), (2, 2), (3, 1), (2, 1, 1)의 기약 표현이 무엇인지 적는다. 거기서 읽히는 차원이 (3)의 n = 3, 4 인 경우이다. 출처는 슈페히트 표현을 군환의 왼쪽 아이디얼로 정의한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

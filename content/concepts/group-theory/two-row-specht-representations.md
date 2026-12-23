@@ -11,9 +11,17 @@ requires: [integer-partition, dominance-order, semistandard-young-tableau, young
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "4.3. Modules over rings, and a different way of thinking, Example 4.3.10 (pp.200–201); 5.2.3. The hook length formula, Exercise 5.2.3 (c) (p.271); 5.3. Young modules, Exercise 5.3.1 (b) (p.276); 5.4. Specht modules, Example 5.4.7 (pp.293–294), Exercise 5.4.2 (pp.294–295); 5.17.2. Examples, Exercise 5.17.2 (p.511)"
+    loc: "4.1.3. Examples, Example 4.1.14 (p.154); 4.3. Modules over rings, and a different way of thinking, Example 4.3.10 (pp.200–201); 5.2.3. The hook length formula, Exercise 5.2.3 (c) (p.271); 5.3. Young modules, Exercise 5.3.1 (b) (p.276); 5.4. Specht modules, Example 5.4.7 (pp.293–294), Exercise 5.4.2 (pp.294–295); 5.17.2. Examples, Exercise 5.17.2 (p.511); 5.17.5. Quotients and direct sums, Example 5.17.21 (p.522)"
     checked: original
-    note: "부분집합 위의 순열 표현은 Example 4.3.10 에, 두 행 모양의 타블로이드가 둘째 행의 글자로 정해진다는 대응은 Example 5.4.7 과 Exercise 5.4.2 에 있고 Exercise 5.3.1 의 (b)가 그 개수를 묻는다. (5)의 차원은 Exercise 5.2.3 의 (c)가 묻는 두 행 모양의 표준 타블로의 개수이다. Exercise 5.4.2 의 (c)는 k = 2 일 때 이 슈페히트 표현을 두 사상의 핵의 교집합으로 나타낸다. 순열 표현의 지표가 고정점의 개수라는 것은 Exercise 5.17.2 이다."
+    note: "부분집합 위의 순열 표현은 Example 4.3.10 에, 두 행 모양의 타블로이드가 둘째 행의 글자로 정해진다는 대응은 Example 5.4.7 과 Exercise 5.4.2 에 있고 Exercise 5.3.1 의 (b)가 그 개수를 묻는다. (5)의 차원은 Exercise 5.2.3 의 (c)가 묻는 두 행 모양의 표준 타블로의 개수이다. Exercise 5.4.2 의 (c)는 k = 2 일 때 이 슈페히트 표현을 두 사상의 핵의 교집합으로 나타낸다. 순열 표현의 지표가 고정점의 개수라는 것은 Exercise 5.17.2 이다. (2)의 작용은 Example 4.1.14 에 있다. Example 5.17.21 은 좌표의 합이 0 인 벡터의 표현의 지표가 고정점의 개수에서 1 을 뺀 것임을 보이는데, '점 하나를 고를 때'의 k = 1 인 경우와 같다."
+  - ref: grinberg-reiner-hopf-algebras-in-combinatorics
+    loc: "2.7. The Pieri and Assaf-McNamara skew Pieri rule, Exercise 2.7.9 (p.75); 4.4. Symmetric groups, Theorem 4.4.1 (a) (p.125)"
+    checked: original
+    note: "Exercise 2.7.9 는 두 행 모양의 슈어 함수가 s_{(a,b)} = h_a h_b − h_{a+1} h_{b−1} 이라는 것이다. Theorem 4.4.1 (a)의 대응에서 h_a h_b 는 영 부분군의 자명한 지표를 유도한 것, 곧 부분집합 위의 순열 표현의 지표로 옮겨지므로 (4)와 같은 등식이다."
+  - ref: singh-representation-theory-of-finite-groups
+    loc: "13장 Character Table of S5 (p.64)"
+    checked: original
+    note: "S₅ 의 4차원 지표의 대칭 제곱에서 그 지표와 자명한 지표를 빼서 얻은 5차원 지표 ψ 의 값을 적는다. '$n = 5$, $k = 2$'의 마지막 열과 같은 값이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,17 +11,21 @@ requires: [integer-partition, young-diagram, standard-young-tableau, semistandar
 proof: full
 sources:
   - ref: kochhar-wildon-murnaghan-nakayama
-    loc: "3. Pieri's rule and Young's rule, Theorem 3.1 과 그 증명 (p.9–10), Lemma 3.2 와 다음 문단, Remark 3.3 (p.10)"
+    loc: "3. Pieri's rule and Young's rule, Theorem 3.1 과 그 증명 (pp.9–10), Lemma 3.2 와 다음 문단, Remark 3.3 (p.10)"
     checked: original
     note: "Theorem 3.1 은 S_m × S_n 으로 제한한 χ^λ 와 χ^μ × sgn 의 내적을 세로 띠로 적은 것이고, Lemma 3.2 다음 문단이 부호 지표를 곱해 가로 띠 꼴의 유도 공식을 얻는다. 그 공식이 (3)이다. 출처는 가로 띠 꼴을 Young's rule, 세로 띠 꼴을 Pieri's rule 이라 부른다. 이 사이트에서 영의 규칙은 순열 표현 M^α 의 분해를 가리키므로 (3)을 피에리 규칙이라 한다. 출처의 증명은 기운 모양(skew)의 슈페히트 표현을 쓰고, 이 항목은 영 부분군의 불변 벡터의 차원을 쓴다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
-    loc: "2.7. The Pieri and Assaf-McNamara skew Pieri rule, Theorem 2.7.1 의 (2.7.1) (p.72), Exercise 2.7.5 (a), Exercise 2.7.6 (p.74–75); 4.4. Symmetric groups, Theorem 4.4.1 (a) (p.125)"
+    loc: "2.7. The Pieri and Assaf-McNamara skew Pieri rule, Theorem 2.7.1 의 (2.7.1) (p.72), Exercise 2.7.5 (a) (p.74), Exercise 2.7.6 (pp.74–75); 4.4. Symmetric groups, Theorem 4.4.1 (a) (p.125)"
     checked: original
-    note: "(2.7.1)은 슈어 함수에 완전 동차 대칭함수 h_n 을 곱한 것을 가로 띠로 전개한다. Theorem 4.4.1 (a)의 대응에서 χ^λ 는 슈어 함수로, S_n 의 자명한 지표는 h_n 으로 간다. Exercise 2.7.5 (a)는 가로 띠의 조건을 항의 부등식으로 적는다."
+    note: "(2.7.1)은 슈어 함수에 완전 동차 대칭함수 h_n 을 곱한 것을 가로 띠로 전개한다. Theorem 4.4.1 (a)의 대응에서 χ^λ 는 슈어 함수로, S_n 의 자명한 지표는 h_n 으로 간다. Exercise 2.7.5 (a)는 가로 띠의 조건을 항의 부등식으로 적는다. Exercise 2.7.6 은 h_n 과 기운 슈어 함수의 내적이 가로 띠이면 1, 아니면 0 임을 보이고 거기서 (2.7.1)을 다시 얻으라는 것이다."
   - ref: prasad-introduction-to-schur-polynomials
     loc: "6. Pieri's rule, Theorem 6.1 (p.6); 7. Schur to Complete and Elementary via Tableaux, Exercise 7.4 (p.10)"
     checked: original
     note: "Theorem 6.1 은 부정원이 유한 개인 슈어 다항식에 대한 같은 규칙이다. Exercise 7.4 는 준표준 타블로를 가로 띠로 이어지는 분할의 사슬과 짝짓는다. (2)의 증명에서 쓰는 코스트카 수의 점화식은 이 사슬의 마지막 단계를 떼는 것이다."
+  - ref: rhoades-increasing-subsequences-viennot-shadows
+    loc: "4. Module structure, Theorem 4.2 의 증명, 식 (4.18), (4.19)와 다음 문장 (p.18)"
+    checked: original
+    note: "S^λ 를 S_{n-k} 로 제한한 것에 자명한 성분이 있는 것은 정확히 λ_1 ≥ n − k 일 때라고 한다. 출처의 n − k 를 이 항목의 k 로 읽으면 '$S^\\lambda$에 $B$가 고정하는 $0$이 아닌 벡터가 있는 것은 언제인가?'의 답이다. 출처에서는 앞의 글자들이, 이 항목에서는 뒤의 글자들이 섞이지만 두 부분군은 켤레이다. 출처는 분기 규칙에서, 이 항목은 (2)에서 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

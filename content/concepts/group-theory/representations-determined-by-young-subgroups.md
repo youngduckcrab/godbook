@@ -11,13 +11,21 @@ requires: [integer-partition, dominance-order, semistandard-young-tableau, sum-o
 proof: full
 sources:
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
-    loc: "2.2. Generating Λ, Proposition 2.2.10 의 증명, 식 (2.2.9) (p.47)"
+    loc: "2.2. Generating Λ, Proposition 2.2.10 의 증명, 식 (2.2.8)–(2.2.10) (pp.47–48)"
     checked: original
     note: "슈어 함수를 단항 대칭함수로 전개한 계수 K_{λ,μ} 가 λ 가 μ 를 지배할 때만 0 이 아니고 K_{λ,λ} = 1 이라는 것에서 슈어 함수가 기저임을 얻는다. (2)와 (3)은 같은 삼각꼴을 표현의 기약 성분의 개수에 쓴 것이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.14 Induced representations for Sn, Proposition 4.44 (p.60); 4.15 The Frobenius character formula, Remark (p.63)"
     checked: original
-    note: "Proposition 4.44 는 증명에 쓰는 삼각꼴을 사전식 순서로 적고, Remark 가 그것을 지배 순서로 고친다."
+    note: "Proposition 4.44 는 증명에 쓰는 삼각꼴을 사전식 순서로 적고, Remark 가 그것을 지배 순서와 같은 부분순서로 고친다. Remark 의 식은 삼각꼴을 뒤집어 기약 지표를 유도한 자명한 지표들의 일차결합으로 적은 것이고, (3)은 같은 뒤집기를 불변 벡터의 차원에 쓴 것이다."
+  - ref: prasad-introduction-to-schur-polynomials
+    loc: "7. Schur to Complete and Elementary via Tableaux, Exercise 7.7 (p.10); 8. Triangularity of Kostka Numbers, Theorem 8.3 (p.11), Theorem 8.5 (p.12)"
+    checked: original
+    note: "Exercise 7.7 과 Theorem 8.3 은 K_{λ,λ} = 1 이고 K_{λ,μ} 가 0 이 아닌 것이 정확히 λ 가 μ 를 지배할 때라는 것이다. Theorem 8.5 는 이 삼각꼴에서 완전 동차 대칭다항식 h_μ 가 기저임을 얻는다. (2)의 증명이 기대는 것과 같은 삼각꼴이다."
+  - ref: singh-representation-theory-of-finite-groups
+    loc: "12장 Examples, 12.2절 Character Table of Some Groups, Example 12.10 (S4) (p.60)"
+    checked: original
+    note: "S₄ 가 네 원소를 두 쌍으로 나누는 세 방법의 집합 위에 추이적으로 작용한다고 적고, 2차원 기약 표현을 S₃ 과의 관계로 설명한다. '네 사람을 두 쌍으로 나누는 방법'의 V 는 이 작용의 순열 표현이고, 거기서 얻는 2차원 성분이 그 기약 표현이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

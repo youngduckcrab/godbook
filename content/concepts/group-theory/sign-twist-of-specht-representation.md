@@ -11,25 +11,29 @@ requires: [integer-partition, young-diagram, semistandard-young-tableau, standar
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.18. The sign-twist of an Sn-representation, Definition 5.18.2 (p.549), Theorem 5.18.13 (p.557), Lemma 5.18.15 (p.559–560)"
+    loc: "5.18. The sign-twist of an Sn-representation, Definition 5.18.2 (p.549), Example 5.18.4 (p.550); 5.18.2. The sign-twist of a Specht module, Theorem 5.18.13 과 그 뒤의 예 (p.557), Lemma 5.18.15 (pp.559–560)"
     checked: original
-    note: "Theorem 5.18.13 은 n!/f^λ 가 가역인 가환환 위에서 S^λ 의 sign-twist 가 켤레 분할의 슈페히트 표현과 동형이라는 것이다. ℂ 위에서는 (1)이다. 출처의 증명은 행 쪽의 합과 열 쪽의 부호 붙은 합을 곱한 원소가 만드는 왼쪽 아이디얼을 쓰고, 이 항목은 행과 열의 두 조건으로 알아보는 판정을 쓴다."
+    note: "Theorem 5.18.13 은 n!/f^λ 가 가역인 가환환 위에서 S^λ 의 sign-twist 가 켤레 분할의 슈페히트 표현과 동형이라는 것이다. ℂ 위에서는 (1)이다. 출처의 증명은 행 쪽의 합과 열 쪽의 부호 붙은 합을 곱한 원소가 만드는 왼쪽 아이디얼을 쓰고, 이 항목은 행과 열의 두 조건으로 알아보는 판정을 쓴다. 정리 바로 뒤에 드는 (3, 1)과 (2, 1, 1)의 짝은 '$S_4$의 지표표에서 짝 찾기'의 것과 같다. Example 5.18.4 는 자명한 표현에 부호를 곱하면 부호 표현이라는 것으로, '순열 표현 $M^{(3)}$에 부호를 곱하기'의 첫 문장과 겹친다."
   - ref: kochhar-wildon-murnaghan-nakayama
     loc: "3. Pieri's rule and Young's rule, Theorem 3.1 (p.9), Lemma 3.2 와 다음 문단 (p.10)"
     checked: original
     note: "Theorem 3.1 은 부분군으로 제한한 χ^λ 와 χ^μ × sgn 의 내적이 λ/μ 가 세로 띠이면 1, 아니면 0 이라는 것이고 (6)에 해당한다. Lemma 3.2 다음 문단의 유도 공식이 (5)이다. 출처는 세로 띠 꼴을 먼저 증명하고 부호 지표를 곱해 가로 띠 꼴을 얻는데, 이 항목은 거꾸로 간다. 같은 문단이 (1)의 지표 등식을 'the basic result' 라 부르며 다른 책에서 인용한다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
-    loc: "2.4. The antipode, the involution ω, and algebra generators 의 Remark 2.4.5, (2.4.15) (p.56); 2.7. The Pieri and Assaf-McNamara skew Pieri rule, Theorem 2.7.1 의 (2.7.2) (p.72); 4.4. Symmetric groups, Theorem 4.4.1 (b) (p.125), Exercise 4.4.4 (p.127)"
+    loc: "2.4. The antipode, the involution ω, and algebra generators 의 Remark 2.4.5, (2.4.15) (p.56); 2.7. The Pieri and Assaf-McNamara skew Pieri rule, Theorem 2.7.1 의 (2.7.2) (p.72), Exercise 2.7.5 (b) (p.74), Exercise 2.7.11 (p.75); 4.4. Symmetric groups, Theorem 4.4.1 (b) (p.125), Exercise 4.4.4 (p.127)"
     checked: original
-    note: "Theorem 4.4.1 (b)는 부호 지표를 곱하는 것이 대칭함수의 대합 ω 에 대응한다는 것이고, (2.4.15)는 ω 가 슈어 함수의 분할을 켤레로 바꾼다는 것이다. 둘을 합치면 (1)의 지표 등식이다. Exercise 4.4.4 는 그 대합이 표현의 지표를 부호 표현과의 텐서곱의 지표로 보낸다는 것을 묻는다. (2.7.2)는 (5)를 슈어 함수로 적은 것이다."
+    note: "Theorem 4.4.1 (b)는 부호 지표를 곱하는 것이 대칭함수의 대합 ω 에 대응한다는 것이고, (2.4.15)는 ω 가 슈어 함수의 분할을 켤레로 바꾼다는 것이다. 둘을 합치면 (1)의 지표 등식이다. Exercise 4.4.4 는 그 대합이 표현의 지표를 부호 표현과의 텐서곱의 지표로 보낸다는 것을 묻는다. (2.7.2)는 (5)를 슈어 함수로 적은 것이다. Exercise 2.7.5 (b)는 (4)의 (i)에 있는 항의 부등식으로 세로 띠를 알아보는 것이고, Exercise 2.7.11 은 피에리 규칙에서 (2.4.15)를 얻으라는 것이다."
   - ref: prasad-introduction-to-schur-polynomials
     loc: "6. Pieri's rule, Theorem 6.1 의 둘째 등식 (p.6)"
     checked: original
     note: "슈어 다항식에 기본 대칭다항식 e_k 를 곱한 것을 세로 띠로 전개한다. (5)에 대응하는 등식이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.3. Examples 의 S₄ (p.36); 4.12. Representations of Sn, Example 4.37 (p.58–59)"
+    loc: "3.3. Examples 의 S₄ (p.36); 3.8. Character tables, examples, Example 3.15 (pp.41–42); 4.12. Representations of Sn, Example 4.37 (pp.58–59)"
     checked: original
-    note: "3.3절은 S₄ 의 마지막 3차원 기약 표현 C³₋ 를 C³₊ 와 부호 표현의 곱으로 적고, Example 4.37 은 C³₋ 가 λ = (3, 1), C³₊ 가 λ = (2, 1, 1), 2차원 표현이 λ = (2, 2) 라고 적는다. '$S_4$의 지표표에서 짝 찾기'의 짝과 같다."
+    note: "3.3절은 S₄ 의 마지막 3차원 기약 표현 C³₋ 를 C³₊ 와 부호 표현의 곱으로 적고, Example 4.37 은 C³₋ 가 λ = (3, 1), C³₊ 가 λ = (2, 1, 1), 2차원 표현이 λ = (2, 2) 라고 적는다. '$S_4$의 지표표에서 짝 찾기'의 짝과 같다. 그 예시의 지표값은 Example 3.15 의 S₄ 의 표에 있고, 출처도 한 줄을 다른 줄에 부호 지표를 곱해 얻는다."
+  - ref: singh-representation-theory-of-finite-groups
+    loc: "12장 Examples, 12.2절 Character Table of Some Groups, Example 12.10 (S4) (pp.59–60); 13장 Character Table of S5 (pp.63–64)"
+    checked: original
+    note: "S₄ 의 지표표에서 3차원 지표 하나를 다른 3차원 지표에 부호 지표를 곱해 얻는다. '$S_4$의 지표표에서 짝 찾기'의 짝이다. S₅ 에서도 4차원 지표와 5차원 지표의 짝을 같은 방법으로 얻는다. 4차원 지표의 값은 '$(1\\ 2\\ 3\\ 4)$에서 $0$인 $\\chi^{(4, 1)}$'에 쓰인 값과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

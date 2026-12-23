@@ -11,9 +11,9 @@ requires: [integer-partition, young-diagram, standard-young-tableau, young-permu
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.8.1. Notations and some harmless lemmas, Lemma 5.8.4 (p.346), Lemma 5.8.7 (p.349); 5.8.3. The Garnir relations, Theorem 5.8.17 (p.356), Example 5.8.18 (p.357), Remark 5.8.19 (p.358), Exercise 5.8.2 (p.361); 5.9.1. The theorem, Example 5.9.2 (pp.361–362)"
+    loc: "5.8.1. Notations and some harmless lemmas, Lemma 5.8.4 (p.346), Lemma 5.8.7 (p.349); 5.8.3. The Garnir relations, Theorem 5.8.17 (p.356), Example 5.8.18 (p.357), Remark 5.8.19 (p.358), Exercise 5.8.2 (p.361); 5.9.1. The theorem, Example 5.9.2 (pp.361–362); 5.9.4. Proof of the standard basis theorem, Lemma 5.9.13 (p.369), 각주 81 (p.370)"
     checked: original
-    note: "Theorem 5.8.17 이 아무 그림 모양에서 이 정리를 진술한다. 거기의 left transversal 을 Remark 5.8.19 의 첫째 방법, 곧 두 부분에서 저마다 커지는 치환으로 잡은 것이 (2)의 (ii)이다. (2)의 (i)은 Exercise 5.8.2 이다. (3)에서 고르는 두 집합은 Example 5.9.2 와 Lemma 5.8.7 의 것이다. 증명은 Lemma 5.8.4 처럼 한 행에 놓이는 두 글자의 호환을 쓰지만, 군환의 원소 대신 치환 위의 합으로 적고 잉여류의 대표계를 쓰지 않는다."
+    note: "Theorem 5.8.17 이 아무 그림 모양에서 이 정리를 진술한다. 거기의 left transversal 을 Remark 5.8.19 의 첫째 방법, 곧 두 부분에서 저마다 커지는 치환으로 잡은 것이 (2)의 (ii)이다. (2)의 (i)은 Exercise 5.8.2 이다. (3)에서 고르는 두 집합은 Example 5.9.2, Lemma 5.8.7, Lemma 5.9.13 의 증명의 것이다. 각주 81 은 (3)의 등식에 해당하는, 고른 글자의 개수가 두 열이 차지하는 행의 개수보다 꼭 하나 많다는 것을 까닭을 묻는 말과 함께 적는다. 증명은 Lemma 5.8.4 처럼 한 행에 놓이는 두 글자의 호환을 쓰지만, 군환의 원소 대신 치환 위의 합으로 적고 잉여류의 대표계를 쓰지 않는다."
   - ref: kochhar-wildon-murnaghan-nakayama
     loc: "2.2. Garnir relations and the Standard Basis Theorem, 식 (2.3), (2.4) (p.4); 2.3. A filtration for Specht modules, Example 2.8 (pp.7–8)"
     checked: original

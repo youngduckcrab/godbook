@@ -11,13 +11,21 @@ requires: [integer-partition, young-diagram, standard-young-tableau, semistandar
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.16 Problems, Problem 4.50 (a) (p.63)"
+    loc: "4.16 Problems, Problem 4.50 (a), Problem 4.52 (b) (p.63)"
     checked: original
-    note: "Problem 4.50 (a) 가 (3)의 분해를 증명하라는 문제이다. 출처는 S_{n-1} 을 S_n 의 부분군으로 보고 ResV_μ 를, μ 에서 칸 하나를 뗀 그림 전체 R(μ) 에 걸친 직합으로 적는다. 이 항목은 n 을 고정하는 치환의 부분군과 S_{n-1} 을 동형으로 잇고, 증명은 영 부분군의 불변 벡터의 차원으로 한다."
+    note: "Problem 4.50 (a) 가 (3)의 분해를 증명하라는 문제이다. 출처는 S_{n-1} 을 S_n 의 부분군으로 보고 ResV_μ 를, μ 에서 칸 하나를 뗀 그림 전체 R(μ) 에 걸친 직합으로 적는다. 이 항목은 n 을 고정하는 치환의 부분군과 S_{n-1} 을 동형으로 잇고, 증명은 영 부분군의 불변 벡터의 차원으로 한다. Problem 4.52 (b)는 1 을 옮기는 호환의 합이 슈페히트 표현 위에서 스칼라로 작용하는 것이 정확히 그림이 직사각형일 때라는 것을 묻는다. (5)와 같은 직사각형의 조건이다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
     loc: "4.5. Wreath products, Corollary 4.5.3, Example 4.5.4 와 그 증명 (p.129)"
     checked: original
     note: "Corollary 4.5.3 은 대칭군과 유한군 Γ 의 화환곱의 기약 지표에 대한 분기 규칙이고, 출처가 'branching rule' 이라 부른다. Γ 가 자명한 군이면 (4)의 등식이다. 출처의 증명은 대칭함수의 여곱셈을 쓴다."
+  - ref: kochhar-wildon-murnaghan-nakayama
+    loc: "2.3. A filtration for Specht modules, Theorem 2.2 (p.5), Corollary 2.9 의 증명의 식 (2.5) (p.9)"
+    checked: original
+    note: "Theorem 2.2 는 S^λ 를 S_m × S_n 으로 제한한 것에, 크기 m 인 부분분할 μ 마다 한 번씩 나오는 몫을 갖는 부분가군의 열이 있다는 정리이다. n = 1 이고 복소수 위에서 보면 (3)이고, 지표로 적은 (2.5)는 (4)가 된다. 출처는 정수 위의 가군에서 기운 모양의 폴리타블로이드로 증명한다."
+  - ref: rhoades-increasing-subsequences-viennot-shadows
+    loc: "4. Module structure, Theorem 4.2 의 증명, 식 (4.18), (4.19)와 다음 문장 (p.18)"
+    checked: original
+    note: "S^λ 를 S_{n-k} 로 제한한 것에 자명한 성분이 있는 것은 정확히 λ_1 ≥ n − k 일 때라는 것을 분기 규칙에서 얻는다. (6)에서 m = n − k, μ = (m)인 경우에 N(λ, μ)가 0 이 아닐 조건이다. 출처는 분기 규칙을 다른 책에서 인용한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

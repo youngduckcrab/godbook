@@ -11,11 +11,11 @@ requires: [integer-partition, dominance-order, standard-young-tableau, semistand
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.12. Representations of Sn (p.58–59); 4.13. Proof of Theorem 4.36, Lemma 4.41 (p.59), 정리의 증명 (p.60); 4.14. Induced representations for Sn, Proposition 4.44 (p.60)"
+    loc: "4.12. Representations of Sn, Example 4.37 (pp.58–59); 4.13. Proof of Theorem 4.36, Lemma 4.41 (p.59), 정리의 증명 (p.60); 4.14. Induced representations for Sn, Proposition 4.44 (p.60)"
     checked: original
-    note: "Lemma 4.41 은 λ > μ 이면 a_λ ℂ[S_n] b_μ = 0 이라는 것이다. 여기서 a_λ 는 행 부분군 위의 평균, b_μ 는 열 부분군 위의 부호 붙은 평균이고 순서는 사전식 순서이다. Proposition 4.44 는 Hom(U_λ, V_μ) = 0 (μ < λ), dim Hom(U_λ, V_λ) = 1 을 준다. (1)의 부등식과 (4)의 행 쪽 차원이 이것에 해당한다. 이 항목은 사전식 순서 대신 지배 순서를 쓰고, 행의 조건과 열의 조건을 한 기약 표현의 판정으로 묶는다."
+    note: "Lemma 4.41 은 λ > μ 이면 a_λ ℂ[S_n] b_μ = 0 이라는 것이다. 여기서 a_λ 는 행 부분군 위의 평균, b_μ 는 열 부분군 위의 부호 붙은 평균이고 순서는 사전식 순서이다. Proposition 4.44 는 Hom(U_λ, V_μ) = 0 (μ < λ), dim Hom(U_λ, V_λ) = 1 을 준다. (1)의 부등식과 (4)의 행 쪽 차원이 이것에 해당한다. 이 항목은 사전식 순서 대신 지배 순서를 쓰고, 행의 조건과 열의 조건을 한 기약 표현의 판정으로 묶는다. Example 4.37 은 S₄ 의 2차원 기약 표현의 분할이 (2, 2)라고 적으며, '$S_4$의 $2$차원 기약 표현의 분할 찾기'의 결론과 같다."
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.10. The Young alternative, Theorem 5.10.1 (p.377), Theorem 5.10.8 (p.389)"
+    loc: "5.10.1. A bit of combinatorics: the Young alternative, Theorem 5.10.1 (p.377); 5.10.2. Algebraic consequences: the sandwich lemmas, Theorem 5.10.8 (p.389)"
     checked: original
     note: "Theorem 5.10.8 은 모양이 λ 인 타블로의 행 쪽 합과 모양이 μ 인 타블로의 열 쪽 부호 붙은 합 사이에 치환을 끼운 곱이, λ_1 + ⋯ + λ_i > μ_1 + ⋯ + μ_i 인 i 가 있으면 0 이라고 한다. (1)과 (2)의 부등식은 이 사실을 기약 표현 위에서 본 것에 해당한다."
 status: reviewed

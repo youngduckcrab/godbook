@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Exercise 2.7.10 의 (a)는 완전 동차 대칭함수 h_μ 를 슈어 함수로 전개한 계수가 코스트카 수라는 것이고, Theorem 4.4.1 의 (a)의 대응은 영 부분군의 자명한 지표를 유도한 것을 h_λ 로, 기약 지표 χ^λ 를 s_λ 로 보낸다. 둘을 합하면 α 가 분할일 때의 (2)이다. 이 항목은 대칭함수를 쓰지 않고 개수를 센다."
   - ref: prasad-introduction-to-schur-polynomials
-    loc: "7. Schur to Complete and Elementary via Tableaux, Theorem 7.13 (p.11)"
+    loc: "7. Schur to Complete and Elementary via Tableaux, Example 7.2 (p.9), Theorem 7.13 (p.11)"
     checked: original
-    note: "Theorem 7.13 의 앞 식은 완전 동차 대칭다항식 h_μ 를 슈어 다항식으로 전개한 계수가 코스트카 수라는 것으로, (2)의 식을 다항식에서 적은 꼴이다. 피에리 규칙을 되풀이해 얻는다."
+    note: "Theorem 7.13 의 앞 식은 완전 동차 대칭다항식 h_μ 를 슈어 다항식으로 전개한 계수가 코스트카 수라는 것으로, (2)의 식을 다항식에서 적은 꼴이다. 피에리 규칙을 되풀이해 얻는다. Example 7.2 가 μ = (2, 2, 1)인 경우를 펼쳐 계수 1, 2, 2, 1, 1 을 얻는데, '$M^{(3, 1, 1)}$의 성분'은 n = 5 인 다른 내용에서 같은 셈을 한 것이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.14 Induced representations for Sn, Proposition 4.44, Definition 4.45 (p.60)"
     checked: original
@@ -26,6 +26,10 @@ sources:
     loc: "3. Pieri’s rule and Young’s rule, Lemma 3.2 뒤의 문단, Remark 3.3 (p.10)"
     checked: original
     note: "이 출처가 'Young’s rule'이라 부르는 것은 기약 지표와 대칭군 하나의 자명한 지표의 곱을 유도하면 가로 띠를 붙인 모양들이 한 번씩 나온다는 진술이다. α 의 항을 하나씩 더하며 이것을 되풀이하면 (2)가 된다. 준표준 타블로를 글자 하나씩의 가로 띠로 쌓는 것이 그 셈이다."
+  - ref: rhoades-increasing-subsequences-viennot-shadows
+    loc: "4. Module structure, Theorem 4.2 의 증명, 식 (4.19)와 다음 문장 (p.18)"
+    checked: original
+    note: "S_{n-k} 로 제한한 기약 표현에 자명한 성분이 있는 것은 정확히 λ_1 ≥ n − k 일 때라고 한다. '$n \\ge 2$이고 $S^\\lambda$에 $S_{(n-1, 1)}$의 $0$이 아닌 불변 벡터가 있으면 $\\lambda$는 무엇인가?'는 k = 1 인 경우이다. 출처는 분기 규칙에서 얻고, 이 항목은 코스트카 수를 센다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

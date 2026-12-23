@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "Problem 4.50 (b) 가 칸 하나를 붙인 그림 전체 A(μ) 에 걸친 직합으로 유도 표현을 적으라는 문제이고, (1)의 분해에 해당한다. 인쇄된 (b)의 식은 S_{n-1} 에서 S_n 으로의 유도라고 적으므로 거기서 μ 는 n − 1 의 분할로 읽는다. 이 항목은 n 의 분할에서 S_{n+1} 로 유도한다. 4.11 의 예 1 은 S₂ 에서 S₃ 으로, 예 3 은 S₃ 에서 S₄ 로 기약 표현을 유도한 것이고, 예시 '$S^{(2, 1)}$을 유도하기' 와 '$1$차원 표현과 직사각형' 의 n = 2, 3 인 경우와 겹친다."
   - ref: singh-representation-theory-of-finite-groups
-    loc: "18장, Exercise 18.11 (p.86); 19장, Exercise 19.7 (p.89–90)"
+    loc: "18장 Character of the Induced Representation, Exercise 18.11 (p.86); 19장 Fröbenius Reciprocity, Exercise 19.7 (pp.89–90)"
     checked: original
     note: "Exercise 18.11 은 S_n 을 S_{n+1} 의 부분군으로 보고 순열 표현을 유도하라는 연습이고, Exercise 19.7 은 S₃ 의 2차원 기약 지표를 S₄ 로 유도해 분해하라는 연습이다. 뒤의 것은 예시 '$S^{(2, 1)}$을 유도하기' 와 같은 계산이다."
 status: reviewed
