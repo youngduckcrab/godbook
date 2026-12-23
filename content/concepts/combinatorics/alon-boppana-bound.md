@@ -11,13 +11,13 @@ requires: [set-operations, number-of-elements-is-unique, order-properties-of-rea
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "11절 More eigenvalues 의 A bound for the laplacian eigenvalues 의 Theorem 11.3 과 증명, pp.75–76; Corollary 11.4, p.76; Corollary 11.5 와 Notes, p.77; 12절 Spectral bounds 의 Isoperimetric constant 의 Notes, p.88; Eigenvalues of symmetric matrices: Courant - Fischer 의 Exercise 11.2, p.75"
+    loc: "11절 More eigenvalues 의 A bound for the laplacian eigenvalues 의 Theorem 11.3 과 증명, pp.75–76; Corollary 11.4, p.76; Corollary 11.5 와 Notes, p.77; 12절 Spectral bounds 의 Isoperimetric constant 의 Notes, p.88; Eigenvalues of symmetric matrices: Courant - Fischer 의 Exercise 11.2, p.75; 8절 Eigenvalues of graphs 의 First examples 의 Example 8.7, Example 8.8, Example 8.10, p.50, Example 8.15, pp.51–52"
     checked: original
-    note: "Corollary 11.5 의 앞 문장이 이 항목의 (3)이다. 출처는 2√(d−1) 보다 작은 t 마다 유한 개의 d-정칙 그래프를 빼면 α₂ > t 라고 적는다. 출처의 길은 점을 중심으로 한 공 위에 유한 나무의 양의 고유함수를 옮겨 쓰는 것이고, Corollary 11.4 의 어림은 지름 δ 로 2√(d−1)cos(2πk/δ) 이다. 이 항목은 변에서 시작해 거리가 1 늘 때마다 √(d−1) 로 나누는 함수를 쓰며, 어림은 2√(d−1) − (2√(d−1) − 1)/(R + 1) 이다. 두 함수가 만드는 2차원 부분공간에 쿠란트–피셔 정리를 쓰는 것은 출처의 Step 3 과 같다. 출처의 관례는 연결 그래프이고 이 항목은 (1)과 (3)에서 연결이 아닌 그래프도 다룬다. '역사와 맥락'은 p.77 과 p.88 의 Notes 의 말이다. 완전그래프가 아닌 그래프에서 α₂ ≥ 0 이라는 것이 Exercise 11.2 이다."
+    note: "Corollary 11.5 의 앞 문장이 이 항목의 (3)이다. 출처는 2√(d−1) 보다 작은 t 마다 유한 개의 d-정칙 그래프를 빼면 α₂ > t 라고 적는다. 출처의 길은 점을 중심으로 한 공 위에 유한 나무의 양의 고유함수를 옮겨 쓰는 것이고, Corollary 11.4 의 어림은 지름 δ 로 2√(d−1)cos(2πk/δ) 이다. 이 항목은 변에서 시작해 거리가 1 늘 때마다 √(d−1) 로 나누는 함수를 쓰며, 어림은 2√(d−1) − (2√(d−1) − 1)/(R + 1) 이다. 두 함수가 만드는 2차원 부분공간에 쿠란트–피셔 정리를 쓰는 것은 출처의 Step 3 과 같다. 출처의 관례는 연결 그래프이고 이 항목은 (1)과 (3)에서 연결이 아닌 그래프도 다룬다. '역사와 맥락'은 p.77 과 p.88 의 Notes 의 말이다. 완전그래프가 아닌 그래프에서 α₂ ≥ 0 이라는 것이 Exercise 11.2 이다. 예시 '꼭짓점 여섯을 한 바퀴 이은 그래프'의 고윳값은 Example 8.8 의 n = 6 인 경우이고, 정육면체의 고윳값 3, 1, −1, −3 은 Example 8.10, 완전그래프와 K_{d,d} 의 고윳값은 Example 8.7 과 Example 8.15 에 있다."
   - ref: richey-shutty-stover-alon-boppana
-    loc: "1절 Introduction 의 Theorem 1.2, p.2; Theorem 1.5, p.4"
+    loc: "1절 Introduction 의 Theorem 1.2, p.2; Theorem 1.3 뒤의 문단과 Theorem 1.5, p.4"
     checked: original
-    note: "Theorem 1.2 는 k ≥ 3 이고 z < 2√(k−1) 이면 둘째로 큰 고윳값이 z 인 k-정칙 그래프가 유한 개라는 것이다. 바로 뒤의 문단이 둘째로 큰 고윳값이 z 이하인 그래프의 꼭짓점의 개수의 최댓값 v(k, z) 가 유한하다고 적으며, 이것이 (3)의 내용이다. Theorem 1.5 는 둘째로 큰 고윳값이 1 이하인 연결 3-정칙 그래프의 목록이고, 예시 '정육면체의 꼭짓점과 모서리'의 그래프와 반례 '먼 두 변이 없는 그래프'의 완전 이분 그래프, 꼭짓점 넷의 완전그래프가 그 목록에 있다."
+    note: "Theorem 1.2 는 k ≥ 3 이고 z < 2√(k−1) 이면 둘째로 큰 고윳값이 z 인 k-정칙 그래프가 유한 개라는 것이다. 바로 뒤의 문단이 둘째로 큰 고윳값이 z 이하인 그래프의 꼭짓점의 개수의 최댓값 v(k, z) 가 유한하다고 적으며, 이것이 (3)의 내용이다. Theorem 1.5 는 둘째로 큰 고윳값이 1 이하인 연결 3-정칙 그래프의 목록이고, 예시 '정육면체의 꼭짓점과 모서리'의 그래프와 반례 '먼 두 변이 없는 그래프'의 완전 이분 그래프, 꼭짓점 넷의 완전그래프가 그 목록에 있다. p.4 의 첫 문단은 완전그래프의 둘째로 큰 고윳값이 −1, K_{k,k} 의 것이 0 이라고 적으며, 이것이 그 반례의 두 값이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

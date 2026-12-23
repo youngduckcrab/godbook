@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "Theorem 12.15 의 증명은 둘째로 작은 고윳값의 고유함수의 양수 부분을 값의 크기로 자른다. 이 항목의 (2)는 그 증명이 내놓는 집합을 고유함수 하나의 문턱에서 나눈 것으로 적은 것이다. Theorem 12.8 과 Corollary 12.9 는 값이 1 과 −1 뿐인 고유함수가 있을 때 그 함수가 1 인 점의 집합으로 변 확장 상수를 정하고, 페테르센 그래프, 초입방체, K_4 × K_4 와 슈리칸데 그래프를 예로 든다. 그런 함수는 값이 둘뿐이라 이 항목의 말로는 나누는 방법이 하나이다. p.87 의 논평은 사이클에서 두 수의 크기를 견주어 위쪽 어림이 사이클에서는 좋다고 말한다. 이 항목의 (4)는 경로 그래프에서 같은 크기를 부등식으로 적는다."
   - ref: afp-expander-graphs
-    loc: "cheeger_aux_1, Expander_Graphs_Cheeger_Inequality.thy:292–293; cheeger_inequality, Expander_Graphs_Cheeger_Inequality.thy:690–692"
+    loc: "cheeger_aux_1, Expander_Graphs_Cheeger_Inequality.thy:292–294; cheeger_inequality, Expander_Graphs_Cheeger_Inequality.thy:690–692"
     checked: original
     note: "정칙인 다중그래프에서 꼭짓점을 함수의 값이 줄어드는 차례로 늘어놓고 처음 몇 개의 집합을 보는 형식 증명이다. 이 항목은 값이 같은 점을 가르지 않는 집합만 본다."
+  - ref: sachdeva-vishnoi-approximation-theory
+    loc: "6.2 Simulating Random Walks and Finding Sparse Cuts, p.21"
+    checked: original
+    note: "정칙 그래프에서 라플라스 사상의 둘째 고유벡터로부터 전도율(conductance)이 O(√(λ₂/d)) 인 절단을 얻을 수 있다고 적는다. 출처의 전도율은 끊는 변의 수를 차수의 합으로 나눈 것이라, d-정칙 그래프에서는 이 항목의 몫을 d 로 나눈 수이다. (2)의 s ≤ √(2Dλ₂) 가 같은 내용을 상수를 밝혀 적은 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

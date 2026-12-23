@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 8-정칙 다중그래프에서 고윳값의 어림을 증명한다. 이 항목은 그 어림에서 고리와 겹친 변을 지운 그래프의 확장을 끌어낸다. 회로망의 전도도가 서로 다른 두 점 사이에서 2 이하라는 것을 써서 변의 개수의 상수를 (8 − 5√2)/4 로 얻는다."
   - ref: nica-spectral-graph-theory
-    loc: "2절 Invariants 의 Isoperimetric number 의 Exercise 2.11 뒤의 문단, p.13; 12절 Spectral bounds 의 Isoperimetric constant, p.87 의 마지막 문단들과 Notes, p.88; Exercise 12.23, p.91"
+    loc: "2절 Invariants 의 Isoperimetric number 의 Example 2.8, p.12, Exercise 2.9 와 Exercise 2.11 뒤의 문단, p.13; 12절 Spectral bounds 의 Isoperimetric constant, p.87 의 마지막 문단들과 Notes, p.88; Exercise 12.23, p.91"
     checked: original
-    note: "p.13 과 p.87 이 확장 그래프족의 정의이고, p.88 의 Notes 는 확장 그래프족을 얻기가 쉽지 않다고 적으며 식으로 준 초기의 구성 둘을 든다. 출처의 정의는 d-정칙 그래프의 열에 대한 것이고, 이 항목의 그래프는 차수가 8 이하일 뿐 정칙이 아닐 수 있다. (5)의 지름의 어림은 Exercise 12.23 의 비이분 그래프 쪽과 같은 방법이다."
+    note: "p.13 과 p.87 이 확장 그래프족의 정의이고, p.88 의 Notes 는 확장 그래프족을 얻기가 쉽지 않다고 적으며 식으로 준 초기의 구성 둘을 든다. 출처의 정의는 d-정칙 그래프의 열에 대한 것이고, 이 항목의 그래프는 차수가 8 이하일 뿐 정칙이 아닐 수 있다. (5)의 지름의 어림은 Exercise 12.23 의 비이분 그래프 쪽과 같은 방법이다. 반례 '미는 거리를 1로 고정한 이웃'의 그래프는 사이클 둘의 곱 C_n × C_n 이고, 그 어림 2/m 은 Example 2.8 의 β(X × Y) ≤ min{β(X), β(Y)} 에 Exercise 2.9 의 β(C_n) = 2/⌊n/2⌋ 를 넣은 것과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

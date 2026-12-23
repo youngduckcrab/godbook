@@ -11,11 +11,11 @@ requires: [set-operations, finite-set, number-of-elements-is-unique, disjoint-un
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "12절 Spectral bounds 의 식 (16), p.82; Isoperimetric constant: Theorem 12.7 과 증명, pp.83–84; Theorem 12.8, Corollary 12.9, p.84"
+    loc: "12절 Spectral bounds 의 식 (16), p.82; Isoperimetric constant: Theorem 12.7 과 증명, pp.83–84; Theorem 12.8, Corollary 12.9, p.84; Example 12.10–12.14, pp.84–85; 8절 Eigenvalues of graphs 의 First examples 의 Example 8.7, Example 8.8, p.50, Example 8.15, pp.51–52"
     checked: original
-    note: "Theorem 12.7 이 이 항목의 (1)의 둘째 부등식의 그래프 경우이고, 출처는 이것을 알론과 밀먼의 정리로 적는다. 증명은 S 에서 |S^c|, 그 여집합에서 −|S| 인 함수에 식 (16)을 쓴다. 이 항목은 그 계산을 되풀이하지 않고 라플라스 고윳값과 연결 성분의 (4)의 (iii)에서 출발한다. (3)은 Theorem 12.8, 그 끝 문장은 Corollary 12.9 이다. 출처의 β 는 변 확장 상수이다. 출처의 그래프는 연결이고 꼭짓점이 3개 이상이며, 이 항목은 점이 2개 이상인 아무 무게에서 진술한다. 예시 '꼭짓점 넷의 사이클'과 같은 방법의 예로 출처에는 Example 12.10(페테르센 그래프), Example 12.11(초입방체), Example 12.13(K_4 × K_4 와 슈리칸데 그래프)이 있다(pp.84–85). 예시 '완전그래프'의 값은 Exercise 2.9(p.13)의 β(K_n) = ⌈n/2⌉ 이다."
+    note: "Theorem 12.7 이 이 항목의 (1)의 둘째 부등식의 그래프 경우이고, 출처는 이것을 알론과 밀먼의 정리로 적는다. 증명은 S 에서 |S^c|, 그 여집합에서 −|S| 인 함수에 식 (16)을 쓴다. 이 항목은 그 계산을 되풀이하지 않고 라플라스 고윳값과 연결 성분의 (4)의 (iii)에서 출발한다. (3)은 Theorem 12.8, 그 끝 문장은 Corollary 12.9 이다. 출처의 β 는 변 확장 상수이다. 출처의 그래프는 연결이고 꼭짓점이 3개 이상이며, 이 항목은 점이 2개 이상인 아무 무게에서 진술한다. 예시 '꼭짓점 넷의 사이클'과 같은 방법의 예로 출처에는 Example 12.10(페테르센 그래프), Example 12.11(초입방체), Example 12.13(K_4 × K_4 와 슈리칸데 그래프), Example 12.14(결합 그래프)가 있다(pp.84–85). 꼭짓점 넷의 사이클은 Example 12.11 의 초입방체 Q_2 와 동형이고, 그 고윳값은 Example 8.8 의 n = 4 인 경우이기도 하다. 예시 '완전그래프'의 값은 Exercise 2.9(p.13)의 β(K_n) = ⌈n/2⌉ 이고, 고윳값은 Example 8.7 에 있다. 반례 '차수가 고르지 않은 그래프에서 인접 쪽의 어림'의 그래프는 완전 이분 그래프 K_{1,3} 이고, 그 인접 고윳값 √3, −√3, 0 은 Example 8.15 의 ±√(mn), 0 이다."
   - ref: afp-expander-graphs
-    loc: "cheeger_aux_2, Expander_Graphs_Cheeger_Inequality.thy:70; cheeger_inequality 의 아래쪽 부등식, Expander_Graphs_Cheeger_Inequality.thy:690–692"
+    loc: "cheeger_aux_2, Expander_Graphs_Cheeger_Inequality.thy:70–72; cheeger_inequality 의 아래쪽 부등식, Expander_Graphs_Cheeger_Inequality.thy:690–692"
     checked: original
     note: "정칙인 다중그래프에서의 형식 증명이다. 고윳값을 차수 d 로 나눈 Λ_2 로 d(1 − Λ_2)/2 ≤ Λ_e 를 진술하며, 이 항목의 (2)에서 σ 를 d Λ_2 로 둔 것에 해당한다. 증명은 같은 함수를 인접 쪽의 이차식에 넣는다."
 status: reviewed

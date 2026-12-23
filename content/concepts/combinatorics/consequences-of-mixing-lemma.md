@@ -11,9 +11,9 @@ requires: [set-operations, number-of-elements-is-unique, order-properties-of-rea
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "12절 Spectral bounds 의 Edge-counting 의 Corollary 12.17, p.90; Theorem 12.21, Corollary 12.22, Exercise 12.23, p.91; Chromatic number and independence number 의 식 (16), p.82, Corollary 12.5, p.83; Isoperimetric constant 의 Theorem 12.7, p.83; 2절 Invariants 의 두 표, pp.9–10"
+    loc: "12절 Spectral bounds 의 Edge-counting 의 Corollary 12.17, p.90; Theorem 12.21, Corollary 12.22, Exercise 12.23, p.91; Chromatic number and independence number 의 식 (16), p.82, Corollary 12.5, p.83; Isoperimetric constant 의 Theorem 12.7, pp.83–84, Example 12.10, p.84; 2절 Invariants 의 두 표, pp.9–10"
     checked: original
-    note: "(3)은 Exercise 12.23 의 비이분 그래프 쪽이다. 출처는 지름이 log(n−1)/log(d/α) + 1 이하라는 꼴로 적고, 이 항목은 로그 없이 d^k > (n−1)σ^k 이면 두 점이 k걸음 경로로 이어진다고 적는다. 길이가 정해진 걸음의 개수를 어림하는 Corollary 12.22 에 두 집합을 점 하나씩으로 둔 것이 (3)의 증명의 부등식이다. (4)는 식 (16) ⟨Lf, f⟩/⟨f, f⟩ = n|∂S|/(|S||S^c|) 에서 나오며, 이것을 쓰는 Theorem 12.7 의 결론은 등주 상수 β 가 λ₂/2 이상이라는 것이다. Corollary 12.5 는 정칙 그래프의 안정집합의 크기와 채색수를 가장 작은 고윳값 α_min 으로 어림하며, 그 식에서 −α_min 을 σ 로 바꾼 것이 (1)의 (ii)이다. σ ≥ −α_min 이므로 출처의 어림이 같거나 더 낫다. 페테르센 그래프의 안정집합의 크기 4, 채색수 3, 지름 2 는 2절의 두 표에 있다."
+    note: "(3)은 Exercise 12.23 의 비이분 그래프 쪽이다. 출처는 지름이 log(n−1)/log(d/α) + 1 이하라는 꼴로 적고, 이 항목은 로그 없이 d^k > (n−1)σ^k 이면 두 점이 k걸음 경로로 이어진다고 적는다. 길이가 정해진 걸음의 개수를 어림하는 Corollary 12.22 에 두 집합을 점 하나씩으로 둔 것이 (3)의 증명의 부등식이다. (4)는 식 (16) ⟨Lf, f⟩/⟨f, f⟩ = n|∂S|/(|S||S^c|) 에서 나오며, 이것을 쓰는 Theorem 12.7 의 결론은 등주 상수 β 가 λ₂/2 이상이라는 것이다. Corollary 12.5 는 정칙 그래프의 안정집합의 크기와 채색수를 가장 작은 고윳값 α_min 으로 어림하며, 그 식에서 −α_min 을 σ 로 바꾼 것이 (1)의 (ii)이다. σ ≥ −α_min 이므로 출처의 어림이 같거나 더 낫다. 페테르센 그래프의 안정집합의 크기 4, 채색수 3, 지름 2 와 완전그래프의 안정집합의 크기 1, 채색수 n 은 2절의 두 표에 있다. 페테르센 그래프의 λ₂ = 2 와 β = 1 은 Example 12.10 이며, 예시 '페테르센 그래프'에서 (4)로 얻는 어림은 β ≥ 1 이라는 말이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

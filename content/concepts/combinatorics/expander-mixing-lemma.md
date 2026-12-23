@@ -11,9 +11,9 @@ requires: [subset, set-operations, bipartite-graph, function, number-of-elements
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "12절 Spectral bounds 의 Edge-counting 의 첫 문단과 Theorem 12.16, p.88, 그 증명, pp.88–89; Corollary 12.17, p.90; 9절 Eigenvalue computations 의 Strongly regular graphs 의 Example 9.14, p.55; 8절 Eigenvalues of graphs 의 First properties 의 Corollary 8.2, p.48, Theorem 8.5, p.49"
+    loc: "12절 Spectral bounds 의 Edge-counting 의 첫 문단과 Theorem 12.16, pp.88–89, 그 증명, p.89; Corollary 12.17, p.90; 9절 Eigenvalue computations 의 Strongly regular graphs 의 Example 9.14, p.55; 8절 Eigenvalues of graphs 의 First properties 의 Corollary 8.2, p.48, Theorem 8.5, p.49; First examples 의 Example 8.7, p.50, Example 8.15, pp.51–52"
     checked: original
-    note: "Corollary 12.17 이 그래프에서의 (3)의 첫 부등식이고, 출처의 α 가 이 항목의 σ 이다. 출처는 이분 그래프의 두 쪽에 놓인 집합에 대한 Theorem 12.16 을 먼저 증명하고 이분 이중 덮개를 거쳐 Corollary 12.17 을 얻는다. 이 항목은 평균을 뺀 두 지시함수에 코시–슈바르츠 부등식을 바로 쓴다. 출처의 8장부터의 관례는 그래프가 연결이고 꼭짓점이 3개 이상이라는 것이고 Corollary 12.17 은 이분 그래프가 아니라고도 가정한다. 이 항목은 고리와 변마다 다른 전도도를 허락하고 연결도 가정하지 않는다. S ∩ T 안의 변을 두 번 센다는 (4)의 셈은 Edge-counting 의 첫 문단에 있다. 예시 '페테르센 그래프'의 고윳값과 중복된 개수가 Example 9.14 에 적혀 있다. (1)의 (i) 가운데 고윳값이 −d 이상 d 이하라는 것은 Theorem 8.5 이고, 출처는 고유함수의 절댓값이 가장 큰 꼭짓점을 본다."
+    note: "Corollary 12.17 이 그래프에서의 (3)의 첫 부등식이고, 출처의 α 가 이 항목의 σ 이다. 출처는 이분 그래프의 두 쪽에 놓인 집합에 대한 Theorem 12.16 을 먼저 증명하고 이분 이중 덮개를 거쳐 Corollary 12.17 을 얻는다. 이 항목은 평균을 뺀 두 지시함수에 코시–슈바르츠 부등식을 바로 쓴다. 출처가 1절에서 정한 관례는 그래프가 연결이고 꼭짓점이 3개 이상이라는 것이고(p.4) Corollary 12.17 은 이분 그래프가 아니라고도 가정한다. 이 항목은 고리와 변마다 다른 전도도를 허락하고 연결도 가정하지 않는다. S ∩ T 안의 변을 두 번 센다는 (4)의 셈은 Edge-counting 의 첫 문단에 있다. 예시 '페테르센 그래프'의 고윳값과 중복된 개수가 Example 9.14 에 적혀 있고, 공통 이웃의 개수로 인접행렬의 제곱을 적어 이차방정식을 얻는 것은 같은 쪽의 Theorem 9.11 의 증명과 같다. 예시 '완전그래프에서의 등호'의 고윳값은 Example 8.7, 반례 '$\\sigma$ 대신 $\\lambda^\\downarrow_2$만 쓴 부등식'의 K_{3,3} 의 고윳값은 Example 8.15 에 있다. (1)의 (i) 가운데 고윳값이 −d 이상 d 이하라는 것은 Theorem 8.5 이고, 출처는 고유함수의 절댓값이 가장 큰 꼭짓점을 본다."
   - ref: afp-expander-graphs
     loc: "g_inner 와 g_step 에 관한 Λ_test, Λ₂, Λ_a 의 정의, Expander_Graphs_Definition.thy:340–341, 410–414"
     checked: original

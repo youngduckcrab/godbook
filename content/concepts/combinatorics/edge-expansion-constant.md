@@ -10,11 +10,11 @@ summary: 점의 절반 이하를 떼어 낼 때 끊어야 하는 무게가 떼�
 requires: [set-operations, set, finite-set, number-of-elements-is-unique, subset-of-finite-set, image-of-finite-set, disjoint-union-count, number-of-functions, injective-surjective-bijective, image-and-preimage, real-number-arithmetic, order-properties-of-reals, absolute-value, floor-function, maximum-of-finite-set, upper-bound-and-supremum, sum-over-a-finite-set, mathematical-induction, graph, degree-and-handshake-lemma, components-of-a-graph, weighted-network, symmetric-weight-operators]
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "2절 Invariants 의 Isoperimetric number, pp.12–14: 정의와 Example 2.8, p.12; Exercise 2.9, Theorem 2.10 앞의 문단, Exercise 2.11, p.13; Notes, p.14"
+    loc: "2절 Invariants 의 Isoperimetric number, pp.12–14: 정의, p.12; Example 2.8, pp.12–13; Exercise 2.9, Theorem 2.10 과 그 앞의 문단, Exercise 2.11, p.13; 그 뒤의 문단, pp.13–14; Notes, p.14"
     checked: original
-    note: "출처는 꼭짓점 집합 S 와 그 여집합을 잇는 변의 집합을 ∂S 로 쓰고, 꼭짓점의 절반을 넘지 않는 S 에서 |∂S|/|S| 의 최솟값을 'isoperimetric constant' β 라 한다. 이 항목의 (5)에 의해 그래프에서 같은 수이다. 이 사이트에서 ∂S 는 회로망의 바깥 이웃의 집합이므로 변의 집합에는 쓰지 않았다. 출처의 Notes 는 이 수를 h 나 i 로 쓰는 곳도 있고 'Cheeger constant' 라고도 부른다고 적는다. S 와 여집합의 경계가 같다는 것은 정의 바로 뒤에 있고 (2)에 해당한다. (3)의 그래프의 경우는 Exercise 2.9 뒤의 0 < β ≤ d 이고(출처의 그래프는 연결이다), (9)의 두 값은 Exercise 2.9 의 β(K_n) = ⌈n/2⌉ 와 β(C_n) = 2/⌊n/2⌋ 이다. n − ⌊n/2⌋ = ⌈n/2⌉ 이다. (7)은 공의 크기가 자란다는 Exercise 2.11 과 같은 방향의 어림이다. 이 항목은 그래프 대신 값이 0 이상인 대칭 무게에서 정의하고, 연결이 아닌 경우를 함께 다룬다. 예시 '다리 하나로 이은 두 삼각형'은 p.13 끝에서 가지 하나를 S 로 잡아 |∂S| = 1 을 얻는 것과 같은 발상이다."
+    note: "출처는 꼭짓점 집합 S 와 그 여집합을 잇는 변의 집합을 ∂S 로 쓰고, 꼭짓점의 절반을 넘지 않는 S 에서 |∂S|/|S| 의 최솟값을 'isoperimetric constant' β 라 한다. 이 항목의 (5)에 의해 그래프에서 같은 수이다. 이 사이트에서 ∂S 는 회로망의 바깥 이웃의 집합이므로 변의 집합에는 쓰지 않았다. 출처의 Notes 는 이 수를 h 나 i 로 쓰는 곳도 있고 'Cheeger constant' 라고도 부른다고 적는다. S 와 여집합의 경계가 같다는 것은 정의 바로 뒤에 있고 (2)에 해당한다. (3)의 그래프의 경우는 Exercise 2.9 뒤의 0 < β ≤ d 이고(출처의 그래프는 연결이다. 출처는 이어서 위쪽 어림을 d − 1 과 Theorem 2.10 의 (d/2)·(n + 1)/(n − 1) 로 줄인다), (9)의 두 값은 Exercise 2.9 의 β(K_n) = ⌈n/2⌉ 와 β(C_n) = 2/⌊n/2⌋ 이다. n − ⌊n/2⌋ = ⌈n/2⌉ 이다. (7)은 공의 크기가 자란다는 Exercise 2.11 과 같은 방향의 어림이다. 이 항목은 그래프 대신 값이 0 이상인 대칭 무게에서 정의하고, 연결이 아닌 경우를 함께 다룬다. 예시 '점이 둘인 경우'의 K_2 의 값 1 은 Example 2.8 이 쓰는 β(K_2) = 1 이다. 예시 '다리 하나로 이은 두 삼각형'은 Exercise 2.11 뒤의 문단(pp.13–14)에서 가지 하나를 S 로 잡아 |∂S| = 1 을 얻는 것과 같은 발상이다."
   - ref: afp-expander-graphs
-    loc: "Λ_e 의 정의, Expander_Graphs_Definition.thy:707–708; edge_expansionD, Expander_Graphs_Definition.thy:710–711; edge_expansionD2, Expander_Graphs_Cheeger_Inequality.thy:16–18"
+    loc: "Λ_e 의 정의, Expander_Graphs_Definition.thy:707–708; edge_expansionD, Expander_Graphs_Definition.thy:710–712; edge_expansionD2, Expander_Graphs_Cheeger_Inequality.thy:16–18"
     checked: original
     note: "정칙인 다중그래프에서 같은 최솟값을 정의하고 Λ_e 로 쓴다. 703–705행의 글은 이 수를 'edge expansion' 이라 부르고 책에서는 보통 h 나 h(G) 로 쓴다고 적는다. 꼭짓점이 하나 이하이면 값을 0 으로 약속하는데, 이 항목은 점이 2개 이상일 때만 정의한다. 두 보조정리는 이 항목의 (1)의 어림이다."
 status: reviewed

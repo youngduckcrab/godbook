@@ -11,11 +11,11 @@ requires: [set-operations, function, number-of-elements-is-unique, order-propert
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "12절 Spectral bounds 의 Edge-counting 의 Corollary 12.22, p.91; 8절 Eigenvalues of graphs 의 First properties 의 Theorem 8.1, Corollary 8.2, Theorem 8.3 과 그 뒤의 문단, p.48"
+    loc: "12절 Spectral bounds 의 Edge-counting 의 Corollary 12.22, p.91; 8절 Eigenvalues of graphs 의 First properties 의 Theorem 8.1, Corollary 8.2, Theorem 8.3 과 그 뒤의 문단, p.48; First examples 의 Example 8.7, p.50"
     checked: original
-    note: "Corollary 12.22 는 이분 그래프가 아닌 d-정칙 그래프에서 S 의 점과 T 의 점을 잇는 길이 ℓ 인 걸음의 개수(출처의 p_ℓ(S, T))와 d^ℓ|S||T|/n 의 차이를 (α^ℓ/n)√(|S||T||S^c||T^c|) 로 어림한다. S = {x}, T = {y} 로 두고 d^ℓ 으로 나누면 이 항목의 (2)이다. 출처는 확률로 적지 않는다. (4)의 (i)과 (ii)에 해당하는 그래프의 사실이 8절에 있다. 라플라스 고윳값 0 의 중복된 개수가 연결 성분의 개수이고, 그래프가 이분 그래프인 것은 고윳값의 목록이 0 에 대하여 대칭일 때이다. 이 항목의 (ii)는 가장 작은 고윳값 하나만 보고 고리가 있는 회로망도 다룬다."
+    note: "Corollary 12.22 는 이분 그래프가 아닌 d-정칙 그래프에서 S 의 점과 T 의 점을 잇는 길이 ℓ 인 걸음의 개수(출처의 p_ℓ(S, T))와 d^ℓ|S||T|/n 의 차이를 (α^ℓ/n)√(|S||T||S^c||T^c|) 로 어림한다. S = {x}, T = {y} 로 두고 d^ℓ 으로 나누면 이 항목의 (2)이다. 출처는 확률로 적지 않는다. (4)의 (i)과 (ii)에 해당하는 그래프의 사실이 8절에 있다. 라플라스 고윳값 0 의 중복된 개수가 연결 성분의 개수이고, 그래프가 이분 그래프인 것은 고윳값의 목록이 0 에 대하여 대칭일 때이다. 이 항목의 (ii)는 가장 작은 고윳값 하나만 보고 고리가 있는 회로망도 다룬다. 예시 '완전그래프 위의 걷기'가 쓰는 고윳값 n − 1 과 −1 은 Example 8.7 에 있다."
   - ref: afp-expander-graphs
-    loc: "g_step_remains_orth, Expander_Graphs_Walks.thy:207; spec_bound, Expander_Graphs_Walks.thy:221–229; uniform_property, Expander_Graphs_Walks.thy:503–504"
+    loc: "g_step_remains_orth, Expander_Graphs_Walks.thy:207; spec_bound, Expander_Graphs_Walks.thy:221–229; uniform_property, Expander_Graphs_Walks.thy:503–505"
     checked: original
     note: "spec_bound 는 차수로 나눈 사상이 합이 0 인 벡터의 노름을 많아야 Λ_a 배로 한다는 부등식이고, 이 항목의 증명이 k번 되풀이해 쓰는 것이다. uniform_property 는 시작점을 고르게 고르면 모든 시각에 고르게 놓인다는 것으로, 확인 질문 '시작점을 고르게 고르면 $k$걸음 뒤에 $y$에 있을 확률은 얼마인가?'의 내용이다."
 status: reviewed

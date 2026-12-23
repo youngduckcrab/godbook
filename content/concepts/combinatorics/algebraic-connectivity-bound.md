@@ -11,9 +11,9 @@ requires: [set-operations, finite-set, number-of-elements-is-unique, disjoint-un
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "11절 More eigenvalues, Theorem 11.12 의 식 (12)와 그 증명, p.79; Exercise 11.16, p.81; 12절 Spectral bounds 의 Isoperimetric constant, 첫 문단, p.83, Notes, p.87"
+    loc: "11절 More eigenvalues, Exercise 11.2, p.75; Theorem 11.12 의 식 (12)와 그 증명, p.79; Exercise 11.16, p.81; 12절 Spectral bounds 의 Isoperimetric constant, 첫 문단, p.83, Notes, p.87"
     checked: original
-    note: "12절의 문단은 둘째로 작은 라플라스 고윳값이 그래프가 얼마나 잘 연결되어 있는지를 알려 주는 수라고 말하고, Notes 는 피들러가 이 고윳값을 'algebraic connectivity' 라 불렀다고 적는다. 꼭짓점 하나를 지우면 k 번째로 작은 라플라스 고윳값이 1 넘게 줄지 않는다는 식 (12)를 절단 집합의 꼭짓점마다 한 번씩 쓰면 이 항목의 (1)의 부등식이 된다. 이 항목은 지운 그래프의 고윳값을 거치지 않고 함수 하나를 이차식에 넣으며, 그 계산에서 등호의 필요조건도 읽는다. 확인 질문 '꼭짓점이 셋 이상인 나무에서 $\\lambda$는 얼마 이하인가?'의 답은 Exercise 11.16 의 λ_2 ≤ 1 과 같다. 출처는 더 강한 어림에서 이것을 끌어내고 등호인 나무가 별 그래프뿐이라는 것도 보이게 한다."
+    note: "12절의 문단은 둘째로 작은 라플라스 고윳값이 그래프가 얼마나 잘 연결되어 있는지를 알려 주는 수라고 말하고, Notes 는 피들러가 이 고윳값을 'algebraic connectivity' 라 불렀다고 적는다. 꼭짓점 하나를 지우면 k 번째로 작은 라플라스 고윳값이 1 넘게 줄지 않는다는 식 (12)를 절단 집합의 꼭짓점마다 한 번씩 쓰면 이 항목의 (1)의 부등식이 된다. 이 항목은 지운 그래프의 고윳값을 거치지 않고 함수 하나를 이차식에 넣으며, 그 계산에서 등호의 필요조건도 읽는다. Exercise 11.2 는 완전그래프가 아닌 그래프에서 λ_2 가 가장 큰 차수 d 이하라는 것이고, (2)는 d 자리에 최소 차수를 둔 어림을 준다. 예시 '꼭짓점 넷의 사이클'의 고윳값은 Example 8.8(p.50)의 n = 4 인 경우이다. 확인 질문 '꼭짓점이 셋 이상인 나무에서 $\\lambda$는 얼마 이하인가?'의 답은 Exercise 11.16 의 λ_2 ≤ 1 과 같다. 출처는 더 강한 어림에서 이것을 끌어내고 등호인 나무가 별 그래프뿐이라는 것도 보이게 한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,11 +11,11 @@ requires: [function, injective-surjective-bijective, inverse-function, cartesian
 proof: full
 sources:
   - ref: afp-expander-graphs
-    loc: "ω_F 의 정의와 ω\\<^sub>F_simps, ω\\<^sub>F_cong, Expander_Graphs_MGG.thy:211–236; FT 의 정의, Expander_Graphs_MGG.thy:276–280; parseval, Expander_Graphs_MGG.thy:301–375; plancharel, Expander_Graphs_MGG.thy:377–389; FT_sheer_aux, FT_sheer, Expander_Graphs_MGG.thy:435–503"
+    loc: "ω_F 의 정의와 ω\\<^sub>F_simps, ω\\<^sub>F_cong, Expander_Graphs_MGG.thy:211–236; FT 의 정의와 FT_altdef, Expander_Graphs_MGG.thy:276–280; parseval, Expander_Graphs_MGG.thy:301–375; plancharel, Expander_Graphs_MGG.thy:377–389; FT_sheer_aux, FT_sheer, Expander_Graphs_MGG.thy:435–503"
     checked: original
-    note: "출처의 ω_F(x) 는 cis(2πx/m) 이고 FT f v 는 f 와 ω_F 의 내적이어서 (3) 앞의 변환과 같은 식이다. parseval 이 (3)의 앞의 식, plancharel 이 뒤의 식이며 출처는 m² 을 오른쪽의 분모에 둔다. (2)는 parseval 의 증명 안에서 '1' 로 이름 붙인 등식이고, 출처는 1 − ω_F(z) 를 곱해 이웃한 항을 지우고 이 항목은 더하는 자리를 하나 옮긴다. FT_sheer 의 네 식은 2 자리에 임의의 정수 c 를 둔 꼴이고, c = 2 로 둔 것이 (5)이다. 출처는 정수의 순서쌍 위의 주기함수로 다루고 이 항목은 법 n 의 정수의 순서쌍 위의 함수로 다룬다. (7)의 인수 1 + e_n(A) 는 출처 hoory_8_7(같은 파일 :1086–1092)의 1 + ω_F 이다."
+    note: "출처의 ω_F(x) 는 cis(2πx/m) 이고 FT f v 는 f 와 ω_F 의 내적이어서 (3) 앞의 변환과 같은 식이다. parseval 이 (3)의 앞의 식, plancharel 이 뒤의 식이며 출처는 m² 을 오른쪽의 분모에 둔다. (2)는 parseval 의 증명 안에서 '1' 로 이름 붙인 등식이고, 출처는 1 − ω_F(z) 를 곱해 이웃한 항을 지우고 이 항목은 더하는 자리를 하나 옮긴다. FT_sheer 의 네 식은 2 자리에 임의의 정수 c 를 둔 꼴이고, c = 2 로 둔 것이 (5)이다. 출처는 정수의 순서쌍 위의 주기함수로 다루고 이 항목은 법 n 의 정수의 순서쌍 위의 함수로 다룬다. (7)의 인수 1 + ex_n(A) 는 출처 hoory_8_7(같은 파일 :1086–1092)의 1 + ω_F 이다."
   - ref: nica-spectral-graph-theory
-    loc: "Example 7.2, p. 38; Theorem 7.5 와 Corollary 7.6, p. 39"
+    loc: "7절 Characters 의 Characters of finite abelian groups 의 Example 7.2, p.38; Theorem 7.5 와 Corollary 7.6, p.39"
     checked: original
     note: "Example 7.2 는 덧셈군 ℤ_n 의 지표 n 개를 e^{2πika/n} 으로 적는다. (2)는 Theorem 7.5(자명하지 않은 지표의 값의 합은 0)의 ℤ_n 의 경우이고, 옮겨 더해도 합이 같다는 증명도 같다. Corollary 7.6 은 지표들이 직교기저를 이룬다는 진술이며 (3)의 바탕이 되는 사실이다."
 status: reviewed
