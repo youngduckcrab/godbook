@@ -11,9 +11,9 @@ requires: [normed-space, hilbert-space, closest-point-in-a-hilbert-space, orthog
 proof: full
 sources:
   - ref: blackadar-farah-karagila-hilbert-spaces
-    loc: "2절 Hilbert Spaces, 2.0.4 Theorem, 2.0.5 Corollary, 2.0.6 Theorem (pp.5–6)"
+    loc: "2절 Hilbert Spaces, 2.0.4 Theorem, 2.0.5 Corollary, 2.0.6 Theorem (pp.5–6); 6절, 6.0.6 Example (p.23); 7절 Bounded Operators, 7.0.4 (p.31)"
     checked: original
-    note: "이 항목이 가정을 하나씩 빼어 보는 세 정리, 곧 가장 가까운 벡터의 정리, 직교분해, 리스 표현 정리의 진술이다."
+    note: "이 항목이 가정을 하나씩 빼어 보는 세 정리, 곧 가장 가까운 벡터의 정리, 직교분해, 리스 표현 정리의 진술이다. 6.0.6 은 코시 완비이지만 출처의 뜻의 힐베르트 공간이 아닌 내적공간 H₀ 를 만들고, 7.0.4 는 거기에서 이 세 정리의 결론이 모두 성립하지 않는다고 적는다. 이 항목의 예와 공간은 다르고, 가정이 빠지면 무엇이 깨지는지를 보는 것은 같다."
   - ref: arcozzi-functional-analysis
     loc: "2.1.1 Definition and basic properties, Exercise 2.4 (p.41); 2.1.3 Projections onto subspaces, Proposition 2.2 (iii) (p.42)"
     checked: original

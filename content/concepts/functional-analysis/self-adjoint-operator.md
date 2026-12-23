@@ -10,17 +10,21 @@ summary: 힐베르트 공간 위의 유계 작용소가 자기 자신의 수반�
 requires: [normed-space, hilbert-space, hilbert-space-adjoint, bounded-linear-operator, space-of-bounded-operators, orthogonal-decomposition-of-a-hilbert-space, eigenvalue-over-a-field, invariant-subspace-over-a-field, matrices-and-linear-maps-over-a-field, linear-maps-over-a-field, jordan-von-neumann-theorem, complex-polarization-identity, upper-bound-and-supremum, inner-product-space, complex-inner-product-space, self-adjoint-map, complex-self-adjoint-map, operators-on-sequence-spaces]
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.9.1 Basic properties of the adjoint, 정의 (p.85), Corollary 3.7 과 증명 (p.86); 3.9.3 The spectrum of a bounded, self-adjoint operator, Corollary 3.10 의 증명 (p.89); 3.9.4 The Hausdorff distance between spectra, Exercise 3.22 (p.91); 6.1.3 의 Exercise 6.3 (p.141)"
+    loc: "2.1.3 Projections onto subspaces, Exercise 2.6 (p.43), Proposition 2.3 (pp.43–44); 3.9.1 Basic properties of the adjoint, 정의 (p.85), Corollary 3.7 과 증명 (p.86); 3.9.3 The spectrum of a bounded, self-adjoint operator, Corollary 3.10 의 증명 (p.89); 3.9.4 The Hausdorff distance between spectra, Exercise 3.22 (p.91); 6.1.3 의 Exercise 6.3 (p.141)"
     checked: original
-    note: "Corollary 3.7 의 (i)이 (3)의 합성에 관한 말의 한 방향이고, (ii)가 (5)의 k = 2 인 경우와 스펙트럼 반지름이 노름과 같다는 말이다. 출처는 그 증명에서 지수가 2 의 거듭제곱인 경우를 적는다. Exercise 3.22 의 (i), (ii)가 (9)이고 (iii)이 (1)의 둘째 문장이다. Corollary 3.10 의 증명은 핵의 벡터가 상에 직교한다는 것을 보인다. Exercise 6.3 은 곱셈 작용소가 자기수반일 조건을 묻고, 예시 '곱셈 작용소'가 같은 내용이다."
+    note: "Exercise 2.6 과 Proposition 2.3 은 직교사영이 멱등이고 자기수반이라는 것과 그 거꾸로로, (8)이다. Corollary 3.7 의 (i)이 (3)의 합성에 관한 말의 한 방향이고, (ii)가 (5)의 k = 2 인 경우와 스펙트럼 반지름이 노름과 같다는 말이다. 출처는 그 증명에서 지수가 2 의 거듭제곱인 경우를 적는다. Exercise 3.22 의 (i), (ii)가 (9)이고 (iii)이 (1)의 둘째 문장이다. Corollary 3.10 의 증명은 핵의 벡터가 상에 직교한다는 것을 보인다. Exercise 6.3 은 곱셈 작용소가 자기수반일 조건을 묻고, 예시 '곱셈 작용소'가 같은 내용이다."
   - ref: mathlib4-functional-analysis
-    loc: "Mathlib/Analysis/InnerProductSpace/Adjoint.lean, isSelfAdjoint_iff_isSymmetric :378, isStarProjection_iff_eq_starProjection_range :493; Mathlib/Analysis/InnerProductSpace/Spectrum.lean, invariant_orthogonalComplement_eigenspace :89, conj_eigenvalue_eq_self :96, orthogonalFamily_eigenspaces :103"
+    loc: "Mathlib/Analysis/InnerProductSpace/Adjoint.lean, isSelfAdjoint_iff_isSymmetric :378, isStarProjection_iff_eq_starProjection_range :493; Mathlib/Analysis/InnerProductSpace/Spectrum.lean, invariant_orthogonalComplement_eigenspace :89, conj_eigenvalue_eq_self :96, orthogonalFamily_eigenspaces :103; Mathlib/Analysis/InnerProductSpace/Rayleigh.lean, ContinuousLinearMap.norm_eq_iSup_rayleighQuotient :120"
     checked: original
-    note: "isSelfAdjoint_iff_isSymmetric 가 (1), Spectrum.lean 의 셋이 (7)의 고윳값과 고유공간에 관한 말이다. isStarProjection_iff_eq_starProjection_range 는 (8)에 해당한다."
+    note: "isSelfAdjoint_iff_isSymmetric 가 (1), Spectrum.lean 의 셋이 (7)의 고윳값과 고유공간에 관한 말이다. isStarProjection_iff_eq_starProjection_range 는 (8)에 해당한다. norm_eq_iSup_rayleighQuotient 는 대칭인 유계 작용소의 노름이 레일리 몫의 절댓값의 상한이라는 것으로 (4)이고, 극화 항등식과 평행사변형 법칙을 쓴다."
   - ref: blackadar-farah-karagila-hilbert-spaces
     loc: "7절 Bounded Operators, 7.0.5 (p.31)"
     checked: original
     note: "출처는 T = T* 이고 모든 벡터에서 ⟨Tξ, ξ⟩ ≥ 0 인 작용소를 positive operator 라 부르고 T*T 가 그렇다고 적는다. (3)의 R*R 와 (6)의 T 가 그런 작용소이다. 이 항목은 이름을 따로 붙이지 않는다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "Chapter 6, §2. Spectral theorem for self-adjoint and normal operators., 고윳값이 실수라는 문단과 Proposition 2.3 (pp.166–167), Exercise 2.7, 2.8 (p.170); Chapter 6, §3. Polar and singular value decompositions., 3.1소절의 정의 (p.171), 3.2소절의 첫머리 (p.172); Chapter 5, §3. Orthogonal projection and Gram-Schmidt orthogonalization, Exercise 3.11 (p.134); Chapter 5, §5. Adjoint of a linear transformation. Fundamental subspaces revisited., Exercise 5.6 (p.146)"
+    checked: original
+    note: "출처의 공간은 유한차원이고 내적은 이 항목처럼 첫째 자리에 대하여 선형이다. 고윳값이 실수라는 것과 Proposition 2.3 의 고유벡터의 직교가 (7)의 (i), (ii)이다. Exercise 2.7 은 자기수반인 행렬의 곱과 거듭제곱이 자기수반인지를, Exercise 2.8 의 a)는 A*A 가 자기수반이라는 것을 묻고 (3)에 답이 있다. 3.1소절은 (6)의 조건을 만족하는 작용소를 positive semidefinite 라 부르고, 3.2소절은 A*A 가 그렇다고 적는다. Chapter 5 의 두 연습문제는 (8)의 두 방향이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

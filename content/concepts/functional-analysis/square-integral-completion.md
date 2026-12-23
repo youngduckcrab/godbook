@@ -11,9 +11,9 @@ requires: [normed-space, hilbert-space, operators-on-sequence-spaces, normed-spa
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "1.3.2 Fourier series (p.14); 2.2.3.1, Exercise 2.11 (p.48); 3.3 The dual of a Banach space, Exercise 3.11 (p.64); 4.5.2.1, Theorem 4.12 의 증명 (p.115)"
+    loc: "1.3.2 Fourier series (p.14); 2.1.2 L² as a Hilbert space (p.41); 2.2.3.1, Exercise 2.11 (p.48); 3.3 The dual of a Banach space, Exercise 3.8 (p.63), Exercise 3.10, 3.11 (p.64); 4.5.2.1, Theorem 4.12 의 증명 (p.115); 5장 Intermezzo의 마지막 문단 (p.117)"
     checked: original
-    note: "출처의 L² 은 르베그 측도로 제곱적분가능한 함수의 공간이고, 내적은 둘째 자리에 대하여 선형인 적분이다. 이 항목은 측도를 쓰지 않고 연속함수의 공간의 완비화로 정한다. 두 공간이 같다는 것은 진술하지 않는다. Exercise 3.11 의 (i)은 Lᵖ 에서 가측함수를 곱하는 작용소의 노름을 구하는 문제이고 (5)가 같은 종류이다. Theorem 4.12 의 증명은 경계조건을 만족하는 매끄러운 함수의 공간이 L²[a, b] 에서 조밀하다는 것을 쓰면서 그 확인을 연습문제로 미룬다. 양 끝에서 0 이라는 조건일 때는 (2)의 (ii)에서 따라온다."
+    note: "출처의 L² 은 르베그 측도로 제곱적분가능한 함수의 공간이고, 내적은 둘째 자리에 대하여 선형인 적분이다. 이 항목은 측도를 쓰지 않고 연속함수의 공간의 완비화로 정한다. 두 공간이 같다는 것은 진술하지 않는다. Exercise 3.11 의 (i)은 Lᵖ 에서 가측함수를 곱하는 작용소의 노름을 구하는 문제이고 (5)가 같은 종류이다. Exercise 3.8 의 (ii)는 L²[0, 1] 에서 같은 것을 묻는다. Exercise 3.10 의 (ii)와 (iii)은 Lᵖ[0, 1] 과 C[0, 1] 이 가분이라는 것으로 (3)의 앞부분에 해당한다. Theorem 4.12 의 증명은 경계조건을 만족하는 두 번 연속미분가능한 함수의 공간이 L²[a, b] 에서 조밀하다는 것을 쓰면서 그 확인을 연습문제로 미룬다. 양 끝에서 0 이라는 조건일 때는 (2)의 (ii)에서 따라온다. p.117 은 C[0, 1] 에서 f 를 f(1) 로 보내는 범함수가 fₙ(x) = xⁿ 에서 늘 1 이지만 fₙ 의 L² 노름은 0 으로 간다는 것을 적는다. 반례 '한 점에서의 값을 재는 사상'과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

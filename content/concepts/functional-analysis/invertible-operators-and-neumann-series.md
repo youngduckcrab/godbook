@@ -18,6 +18,10 @@ sources:
     loc: "Mathlib/Analysis/Normed/Algebra/Spectrum.lean, isOpen_resolventSet :299, mem_resolventSet_of_norm_lt :305"
     checked: original
     note: "앞의 것은 (5)의 열린집합에 관한 말에서, 뒤의 것은 (4)에서 나오는 사실이다. 파일은 완비인 노름 대수의 원소에 대하여 적는다."
+  - ref: lebl-basic-analysis-2
+    loc: "8.2절 Analysis with vector spaces, 8.2.1소절 Norms, Proposition 8.2.6 과 증명 (pp.23–24); 8.2.4소절 Exercises, Exercise 8.2.16 (p.33)"
+    checked: original
+    note: "유한차원 노름공간 위의 가역인 작용소 A 에서 ‖A − B‖ < 1/‖A⁻¹‖ 이면 B 도 가역이고, 가역인 작용소 전체가 열린집합이며 역을 취하는 사상이 연속이라는 명제로 (5)의 유한차원인 경우이다. 출처는 급수를 쓰지 않고 B 가 단사임을 어림으로 보인다. Exercise 8.2.16 의 a)는 ℝⁿ 에서 그 부등식을 등호로 바꾸면 가역이 아닌 B 가 있다는 것을 보이라는 문제로, 등호인 경우를 묻는 확인 질문과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

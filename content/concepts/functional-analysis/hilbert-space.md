@@ -10,7 +10,7 @@ summary: 내적이 정하는 노름으로 바나흐 공간인 내적공간을 �
 requires: [normed-space, banach-space, cantor-complete-metric-space, complete-metric-space, choice-function, separable-normed-space, normed-space-examples, inner-product-space, complex-inner-product-space, norm-in-inner-product-space, norm-in-complex-inner-product-space, cauchy-schwarz-inequality, complex-cauchy-schwarz-inequality, norms-on-finite-dimensional-spaces, dimension-over-a-field, bounded-linear-operator, linear-maps-over-a-field, orthogonal-map, unitary-map, injective-surjective-bijective, lipschitz-map, sequence-in-a-space, lp-space-on-a-set, completeness-of-lp-spaces, absolutely-summable-scalar-function, geometric-series, closed-set, dense-subset, interior-and-closure]
 sources:
   - ref: blackadar-farah-karagila-hilbert-spaces
-    loc: "2절 Hilbert Spaces, 2.0.1 Definition 과 그 뒤 문단 (p.5); 3.0.4 Proposition (p.7)"
+    loc: "2절 Hilbert Spaces, 2.0.1 Definition 과 그 뒤 문단 (p.5); 3.0.4 Proposition 과 증명 (pp.7–8)"
     checked: original
     note: "출처의 힐베르트 공간은 유도된 노름으로 σ-complete 인 복소 내적공간이고, 이것이 이 항목의 정의에서 스칼라가 복소수인 경우이다. 출처는 실수일 때에도 거의 모든 것이 똑같이 된다고 괄호 안에 적는다. 뒤 문단은 가산 선택이 있으면 보통의 정의와 같다는 것, 이 뜻의 힐베르트 공간은 코시 완비라는 것, 유한차원 내적공간이 힐베르트 공간이라는 것을 적는다. (1)과 (3)이 이에 해당한다. (1)의 거꾸로 방향은 가산 선택 대신 조밀한 수열이나 선택함수를 가정으로 둔다. 3.0.4 가 (4)이다."
   - ref: arcozzi-functional-analysis

@@ -11,13 +11,13 @@ requires: [normed-space, inner-product-space, complex-inner-product-space, norm-
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "2.1.1 Definition and basic properties, Exercise 2.3, Exercise 2.4 (p.41)"
+    loc: "2.1.1 Definition and basic properties, Exercise 2.2, Lemma 2.2 (p.40), Exercise 2.3, Exercise 2.4 (p.41)"
     checked: original
-    note: "Exercise 2.3 은 평행사변형 법칙을 만족하는 노름이 극화 항등식으로 정한 내적에서 온다는 것을 보이라는 문제이고 풀이는 없다. (1)과 (2)가 이에 해당한다. 출처의 내적은 둘째 자리에 대하여 선형이라 극화 항등식의 허수부의 부호가 이 항목과 다르다. Exercise 2.4 는 두 점 위의 ℓ^∞ 와 ℓ¹ 이 내적에서 오지 않는다는 것을 평행사변형 법칙으로 보이라는 문제이고, 반례 '평면의 최댓값 노름'이 앞의 것과 같다."
+    note: "Exercise 2.2 는 내적공간의 극화 항등식, Lemma 2.2 는 내적의 노름이 평행사변형 법칙을 만족한다는 것이다. Exercise 2.3 은 평행사변형 법칙을 만족하는 노름이 극화 항등식으로 정한 내적에서 온다는 것을 보이라는 문제이고 풀이는 없다. (1)과 (2)가 이에 해당한다. 출처의 내적은 둘째 자리에 대하여 선형이라 극화 항등식의 허수부의 부호가 이 항목과 다르다. Exercise 2.4 는 두 점 위의 ℓ^∞ 와 ℓ¹ 이 내적에서 오지 않는다는 것을 평행사변형 법칙으로 보이라는 문제이고, 반례 '평면의 최댓값 노름'이 앞의 것과 같다."
   - ref: treil-linear-algebra-done-wrong
-    loc: "Chapter 5, §1. Inner product in Rⁿ and Cⁿ. Inner product spaces., Lemma 1.9, Lemma 1.10, Theorem 1.11 (pp.122–124)"
+    loc: "Chapter 5, §1. Inner product in Rⁿ and Cⁿ. Inner product spaces., Lemma 1.9, Lemma 1.10, 1.5소절 Norm. Normed spaces., Theorem 1.11 (pp.122–124), Exercise 1.7 (p.125)"
     checked: original
-    note: "Theorem 1.11 이 (1)의 진술이다. 출처는 내적이 극화 항등식으로 정해질 수밖에 없다고 적고(이 항목의 (2)), 역방향의 증명은 'a bit too involved' 라며 싣지 않는다."
+    note: "Theorem 1.11 이 (1)의 진술이다. 출처는 내적이 극화 항등식으로 정해질 수밖에 없다고 적고(이 항목의 (2)), 역방향의 증명은 'a bit too involved' 라며 싣지 않는다. 1.5소절은 p ≠ 2 일 때 Rⁿ, Cⁿ 의 노름 ‖·‖_p 가 어떤 내적에서도 오지 않는다고 적고 평행사변형 법칙이 깨지는 벡터를 찾는 것을 독자에게 맡긴다. 반례 '평면의 최댓값 노름'이 p = ∞ 이고 n = 2 인 경우이다."
   - ref: mathlib4-functional-analysis
     loc: "Mathlib/Analysis/InnerProductSpace/OfNorm.lean:89–231 (add_left :145, rat_prop :160, real_prop :167, innerProp :190, InnerProductSpace.ofNorm :205, nonempty_innerProductSpace :222)"
     checked: original

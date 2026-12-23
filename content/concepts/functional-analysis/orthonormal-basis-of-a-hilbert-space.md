@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "4.0.1 은 유한차원 내적공간의 정규직교 집합을 정규직교 기저로 늘릴 수 있고 직교 차원이 선형대수의 차원과 같다는 것을 선택 없이 얻는 사실로 적는다. (4)의 (ii)가 이에 해당한다. 6.0.3 의 (vi)은 ℓ²(X) 의 표준 정규직교 기저가 선형대수의 기저라는 조건을 X 가 Cohen-finite 라는 조건과 같은 것으로 증명한다. (4)의 (iii)을 E 가 무한집합일 때가 아니라 자연수의 집합에서 E 로 가는 단사가 있을 때로 적은 것은 이 때문이다."
   - ref: mathlib4-functional-analysis
-    loc: "Mathlib/Analysis/InnerProductSpace/l2Space.lean, HilbertBasis.hasSum_repr :441, dense_span :446, tsum_inner_mul_inner :467, tsum_norm_inner_sq :483, HilbertBasis.mk :584, mkOfOrthogonalEqBot :600"
+    loc: "Mathlib/Analysis/InnerProductSpace/l2Space.lean, HilbertBasis.hasSum_repr :441, dense_span :445, tsum_inner_mul_inner :467, tsum_norm_inner_sq :483, HilbertBasis.mk :584, mkOfOrthogonalEqBot :600"
     checked: original
     note: "정규직교 기저에 관한 전개, 생성의 조밀성, 내적 꼴과 노름 꼴의 파스발 항등식, 생성이 조밀하거나 직교 여공간이 영공간인 정규직교 모임에서 힐베르트 기저를 만드는 정의이다. 각각 (1)과 (2)에 해당한다. 이 라이브러리의 힐베르트 기저는 ℓ² 로 가는 전단사 사상으로 정의되어 있다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "Chapter 5, §2. Orthogonality. Orthogonal and orthonormal bases., 2.1소절 의 정의와 식 (2.2) (pp.127–128), Exercise 2.3 (pp.128–129)"
+    checked: original
+    note: "출처의 공간은 유한차원이고 내적은 이 항목처럼 첫째 자리에 대하여 선형이다. 출처의 정규직교 기저는 벡터의 열로, (4)의 (i)이 말하는 정규직교 기저인 열이다. 식 (2.2)는 계수가 내적이라는 것으로 (1)의 (d), Exercise 2.3 은 내적과 노름을 계수로 쓰는 식으로 (2)와 (1)의 (e)의 유한차원인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,9 @@ requires: [normed-space, hilbert-space, orthonormal-family, orthogonal-decomposi
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.4.1.1 The weak topology, 약한 수렴의 정의와 Proposition 3.4 (pp.65–66), 식 (3.4.2) (p.66)"
+    loc: "3.4.1.1 The weak topology, 약한 수렴의 정의와 Proposition 3.4 (pp.65–66), 식 (3.4.2) (p.66); 2.2.4.2, Theorem 2.9 의 증명 (p.50); 4.1.2 Compact operators: generalities, Theorem 4.1 의 증명 (pp.94–95)"
     checked: original
-    note: "출처는 바나흐 공간에서 모든 유계 범함수의 값이 수렴한다는 것으로 정의한다. (1)의 (iii)이 힐베르트 공간에서 두 정의가 같다는 것이다. Proposition 3.4 의 (1)이 (2)의 앞부분이고 (2)가 (3)의 (ii)이다. 식 (3.4.2)가 정규직교 수열의 예이고 (7)이다. 출처는 (3)에 해당하는 것을 노름이 1 인 범함수로 증명하고, 이 항목은 노름이 내적으로 정해진다는 것으로 증명한다."
+    note: "출처는 바나흐 공간에서 모든 유계 범함수의 값이 수렴한다는 것으로 정의한다. (1)의 (iii)이 힐베르트 공간에서 두 정의가 같다는 것이다. Proposition 3.4 의 (1)이 (2)의 앞부분이고 (2)가 (3)의 (ii)이다. 식 (3.4.2)가 정규직교 수열의 예이고 (7)이다. 출처는 (3)에 해당하는 것을 노름이 1 인 범함수로 증명하고, 이 항목은 노름이 내적으로 정해진다는 것으로 증명한다. Theorem 2.9 의 증명은 정규직교 집합의 무한 수열과 한 벡터의 내적이 0 으로 간다는 것을 제곱의 합이 유한하다는 데에서 얻고, (7)과 같다. Theorem 4.1 의 증명은 약하게 수렴하는 수열의 상이 약하게 수렴한다는 것을 먼저 보이는데, 그 부분이 (5)이다."
   - ref: blackadar-farah-karagila-hilbert-spaces
     loc: "6.0.3 Proposition 의 증명 (p.22)"
     checked: original

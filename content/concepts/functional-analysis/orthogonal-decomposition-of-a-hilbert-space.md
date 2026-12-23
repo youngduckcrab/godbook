@@ -22,6 +22,10 @@ sources:
     loc: "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean, HasOrthogonalProjection.ofCompleteSpace :57, isCompl_orthogonal :100, starProjection_norm_le :376, norm_starProjection :415, LinearMap.isSymmetricProjection_iff_eq_coe_starProjection_range :624"
     checked: original
     note: "완비인 부분공간에는 전체 공간이 완비가 아니어도 직교사영이 있다는 것, 부분공간과 직교 여공간이 서로 여공간이라는 것, 영공간이 아닌 부분공간으로의 직교사영의 노름이 1 이라는 것, 대칭이고 멱등인 선형사상이 자신의 상으로의 직교사영이라는 것이다. 각각 (2), (3), (6)에 해당한다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "Chapter 5, §2. Orthogonality. Orthogonal and orthonormal bases., Lemma 2.3 (p.126); Chapter 5, §3. Orthogonal projection and Gram-Schmidt orthogonalization, Definition 3.1, Theorem 3.2 (pp.129–130), 3.3소절 (p.133), Exercise 3.11, 3.12 (p.134), 3.13 (pp.134–135); Chapter 5, §5. Adjoint of a linear transformation. Fundamental subspaces revisited., Exercise 5.6 (p.146)"
+    checked: original
+    note: "출처의 공간은 유한차원이고 내적은 이 항목처럼 첫째 자리에 대하여 선형이다. Definition 3.1 은 직교사영을 E 에 들고 v 와의 차가 E 에 직교하는 벡터로 정의하고, Theorem 3.2 는 그것이 가장 가까운 점이라는 것이다. 3.3소절의 V = E ⊕ E^⊥ 가 (2)의 분해, Exercise 3.12 가 (E^⊥)^⊥ = E 이다. Exercise 3.11 은 직교사영의 행렬이 자기수반이고 멱등이라는 것으로 (3)의 (ii), Exercise 5.6 은 그 거꾸로로 (6)에 해당한다. Exercise 3.13 의 앞부분은 E 와 E^⊥ 로의 두 사영의 합과 곱을 묻는다. 이것은 (3)의 (iii)과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

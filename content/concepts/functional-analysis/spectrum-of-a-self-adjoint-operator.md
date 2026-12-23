@@ -14,6 +14,10 @@ sources:
     loc: "3.9.3 The spectrum of a bounded, self-adjoint operator, Theorem 3.21 (p.88), Corollary 3.8 (pp.88–89), Corollary 3.9 (p.89), Theorem 3.22 (pp.89–90); 3.9.1 의 Corollary 3.7 (p.86)"
     checked: original
     note: "Theorem 3.21 이 스펙트럼이 실수뿐이라는 말이고 출처는 랙스–밀그램 정리를 쓴다. 이 항목은 아래에서의 어림을 쓴다. Corollary 3.8 이 (1)이다. 출처는 노름이 1 인 벡터의 수열이 있다는 꼴로 적고 증명에 자기수반을 쓰며, 이 항목은 양의 실수마다 벡터가 있다는 꼴로 정규작용소에 대하여 진술한다. Theorem 3.22 가 (2)와 (3)이고, Corollary 3.7 의 (ii)는 스펙트럼 반지름이 노름과 같다는 말로 (4)에 해당한다."
+  - ref: mathlib4-functional-analysis
+    loc: "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean, ContinuousLinearMap.rayleighQuotient_le_of_norm_mem_resolventSet :160, spectralRadius_eq_eNorm :182, IsSelfAdjoint.hasEigenvector_of_isMaxOn :278, hasEigenvector_of_isMinOn :297, LinearMap.IsSymmetric.hasEigenvalue_iSup_of_finiteDimensional :327, hasEigenvalue_iInf_of_finiteDimensional :346"
+    checked: original
+    note: "첫째는 노름이 스펙트럼에 들지 않으면 레일리 몫이 노름보다 일정한 만큼 작다는 것이고, 둘째는 그것으로 노름과 그 반대 부호의 수 가운데 하나가 스펙트럼에 든다는 것을 얻어 스펙트럼 반지름이 노름과 같음을 보인다. (4)에 해당한다. 다음 둘은 구면에서 이차식이 최대나 최소가 되는 벡터가 고유벡터라는 것으로 (3)의 마지막 문장이고, 출처는 미분으로 증명한다. 마지막 둘은 유한차원에서 상한과 하한이 고윳값이라는 것으로 (6)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

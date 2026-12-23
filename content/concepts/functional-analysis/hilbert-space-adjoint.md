@@ -10,17 +10,21 @@ summary: 힐베르트 공간 사이의 유계 작용소를 내적의 다른 자�
 requires: [normed-space, hilbert-space, bounded-linear-operator, space-of-bounded-operators, riesz-representation-in-hilbert-space, orthogonal-decomposition-of-a-hilbert-space, linear-maps-over-a-field, matrices-and-linear-maps-over-a-field, invariant-subspace-over-a-field, dense-subset, interior-and-closure, adjoint-map, complex-adjoint-map, conjugate-transpose, transpose, adjugate-matrix, operators-on-sequence-spaces, lp-space-on-a-set, finitely-supported-and-null-functions]
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.9.1 Basic properties of the adjoint, 식 (3.9.1) (p.84), Theorem 3.20 과 증명 (pp.85–86); 3.9.2 Spectrum and adjoint, Proposition 3.10 의 증명 (p.87); 6.1.1 의 밀기 작용소의 예 (p.136); 6.1.3 의 Lemma 6.1 (p.139)"
+    loc: "2.1.4 F. Riesz representation in Hilbert spaces, Exercise 2.8 (p.45); 3.9.1 Basic properties of the adjoint, 식 (3.9.1) (p.84), Theorem 3.20 과 증명 (pp.85–86); 3.9.2 Spectrum and adjoint, Proposition 3.10 의 증명 (p.87); 6.1.1 의 밀기 작용소의 예 (p.136); 6.1.3 의 Lemma 6.1 (p.139)"
     checked: original
-    note: "출처는 한 힐베르트 공간 위의 작용소 T ∈ L(H) 의 수반을 식 (3.9.1)로 정한다. Theorem 3.20 의 (i)이 (2)의 (iii), (iii)이 (2)의 (ii), (ii)와 (vi)이 (3), (iv)가 (6)이다. (v)의 약한 작용소 위상에 관한 말은 이 항목이 다루지 않는다. 출처의 내적은 둘째 자리에 대하여 선형이다. (4)의 핵과 상의 관계는 Proposition 3.10 의 증명이 λI − T 와 그 수반에 대하여 쓴다. Lemma 6.1 의 (iii)은 L²(ν) 위의 곱셈 작용소의 수반을 적고, p.136 은 ℓ²(ℕ) 위의 밀기 작용소의 수반을 적는다. 둘은 (8)과 같은 종류의 작용소이다."
+    note: "3.9.1 은 한 힐베르트 공간 위의 작용소 T ∈ L(H) 의 수반을 식 (3.9.1)로 정하고, Exercise 2.8 은 두 힐베르트 공간 사이의 작용소의 수반을 같은 식으로 정한다. Theorem 3.20 의 (i)이 (2)의 (iii), (iii)이 (2)의 (ii), (ii)와 (vi)이 (3), (iv)가 (6)이다. (v)의 약한 작용소 위상에 관한 말은 이 항목이 다루지 않는다. 출처의 내적은 둘째 자리에 대하여 선형이다. (4)의 핵과 상의 관계는 Proposition 3.10 의 증명이 λI − T 와 그 수반에 대하여 쓴다. Lemma 6.1 의 (iii)은 L²(ν) 위의 곱셈 작용소의 수반을 적고, p.136 은 ℓ²(ℕ) 위의 밀기 작용소의 수반을 적는다. 둘은 (8)과 같은 종류의 작용소이다."
   - ref: blackadar-farah-karagila-hilbert-spaces
-    loc: "7절 Bounded Operators, 7.0.2 Corollary, 7.0.3 (p.30), 7.0.4 (p.31)"
+    loc: "7절 Bounded Operators, 7.0.2 Corollary, 7.0.3 (p.30), 7.0.4 (p.31), 7.1.8 (p.33)"
     checked: original
-    note: "7.0.2 가 (1)이고, 출처는 리스 표현 정리의 따름정리로 적는다. 7.0.4 는 코시 완비이지만 출처의 뜻의 힐베르트 공간이 아닌 공간 H₀ 위에서 수반이 없는 계수 1 의 작용소를 든다. 반례 '수반작용소가 없는 완비 아닌 정의역의 작용소'은 유한 개의 점 밖에서 0 인 함수의 공간에서 같은 꼴의 작용소를 쓴다. 예시 '계수가 1 인 작용소'의 T 도 같은 꼴이다."
+    note: "7.0.2 가 (1)이고, 출처는 리스 표현 정리의 따름정리로 적는다. 7.1.8 은 두 힐베르트 공간 사이의 작용소에도 수반을 같은 방법으로 정할 수 있다고 적는다. 7.0.4 는 코시 완비이지만 출처의 뜻의 힐베르트 공간이 아닌 공간 H₀ 위에서 수반이 없는 계수 1 의 작용소를 든다. 반례 '수반작용소가 없는 완비 아닌 정의역의 작용소'은 유한 개의 점 밖에서 0 인 함수의 공간에서 같은 꼴의 작용소를 쓴다. 예시 '계수가 1 인 작용소'의 T 도 같은 꼴이다."
   - ref: mathlib4-functional-analysis
-    loc: "Mathlib/Analysis/InnerProductSpace/Adjoint.lean, adjoint_inner_left :118, adjoint_adjoint :127, adjoint_comp :133, eq_adjoint_iff :158, orthogonal_ker :184, orthogonal_range :194, ker_adjoint_comp_self :224, norm_adjoint_comp_self :276, orthogonal_mem_invtSubmodule :470, mem_invtSubmodule_adjoint_iff :477, toEuclideanLin_conjTranspose_eq_adjoint :1040"
+    loc: "Mathlib/Analysis/InnerProductSpace/Adjoint.lean, adjoint_inner_left :118, adjoint_adjoint :127, adjoint_comp :133, eq_adjoint_iff :158, orthogonal_ker :184, orthogonal_range :194, ker_adjoint_comp_self :224, norm_adjoint_comp_self :276, InnerProductSpace.adjoint_rankOne :326, orthogonal_mem_invtSubmodule :470, mem_invtSubmodule_adjoint_iff :477, toEuclideanLin_conjTranspose_eq_adjoint :1040"
     checked: original
-    note: "파일의 작용소는 힐베르트 공간 사이의 연속 선형사상이다. orthogonal_ker 와 orthogonal_range 가 (4), orthogonal_mem_invtSubmodule 과 mem_invtSubmodule_adjoint_iff 가 (5)이다. (3)의 T*T 의 노름은 norm_adjoint_comp_self 이다."
+    note: "파일의 작용소는 힐베르트 공간 사이의 연속 선형사상이다. orthogonal_ker 와 orthogonal_range 가 (4), orthogonal_mem_invtSubmodule 과 mem_invtSubmodule_adjoint_iff 가 (5)이다. (3)의 T*T 의 노름은 norm_adjoint_comp_self 이다. adjoint_rankOne 은 두 벡터로 정한 계수 1 인 작용소의 수반이 두 벡터를 바꾼 것이라는 식이고, 예시 '계수가 1 인 작용소'와 같다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "Chapter 5, §5. Adjoint of a linear transformation. Fundamental subspaces revisited., 5.1.1 Uniqueness of the adjoint. (p.142), 5.1.2 Adjoint transformation in abstract setting., 5.1.3 Useful formulas. (p.143), Theorem 5.1 (pp.143–144), Exercise 5.3 (p.145); Chapter 5, §4. Least square solution. Formula for the orthogonal projection, Theorem 4.1 (p.138)"
+    checked: original
+    note: "출처의 공간은 유한차원이고 내적은 이 항목처럼 첫째 자리에 대하여 선형이다. 5.1.2 는 이 항목과 같은 등식으로 수반을 정하고, 존재는 정규직교 기저에 관한 행렬의 켤레전치로 보인다. 5.1.1 이 (1)의 유일성, 5.1.3 의 식들이 (2)에 해당한다. Theorem 5.1 은 핵과 상의 네 관계로 (4)의 (i)과 (ii)에서 폐포를 뺀 꼴이다. Theorem 4.1 과 Exercise 5.3 은 Ker A = Ker(A*A) 로 (4)의 (iii)이고, 출처의 힌트의 식 ‖Ax‖² = (A*Ax, x) 도 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

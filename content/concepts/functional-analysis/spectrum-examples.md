@@ -11,9 +11,9 @@ requires: [normed-space, bounded-linear-operator, space-of-bounded-operators, in
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.9.2 Spectrum and adjoint 의 z 를 곱하는 작용소의 예 (pp.87–88); 6.1.3 Example: the spectrum of a multiplication operator on L²(ν), Theorem 6.5 (p.140); 6.1.4 의 Proposition 6.1 (p.141); 7.2.1 The spectrum of a unitary operator, Proposition 7.1 (p.175); 7.2.6 The spectral theory of a multiplication operator, (b) (p.187)"
+    loc: "3.9.2 Spectrum and adjoint, Lemma 3.2 뒤의 문단 (p.86)과 z 를 곱하는 작용소의 예 (pp.87–88); 6.1.3 Example: the spectrum of a multiplication operator on L²(ν), Theorem 6.5 (p.140), Exercise 6.2 (p.141); 6.1.4 의 Proposition 6.1 (p.141); 6.3 Intermezzo: holomorphic calculus and Laurent series 의 예 (p.150); 7.2.1 The spectrum of a unitary operator, Proposition 7.1 (p.175); 7.2.6 The spectral theory of a multiplication operator, (b) (p.187)"
     checked: original
-    note: "Theorem 6.5 는 L²(ν) 위의 곱셈 작용소의 스펙트럼이 본질적 치역이라는 것이고, (1)은 집합 위의 ℓᵖ 공간에서의 꼴이다. Proposition 6.1 은 ℓ²(ℕ) 의 뒤로 밀기의 스펙트럼이 닫힌 단위원판이라는 것이다. 이 항목은 두 밀기를 함께 다루고, 고윳값을 쓰지 않는 등식 하나로 원판의 안쪽을 얻는다. 3.9.2 의 예는 다른 공간에서 |λ| = 1 인 경우와 |λ| < 1 인 경우를 나누어 상이 조밀한지 따지고, (3)이 같은 내용이다. Proposition 7.1 이 (5)이고, |λ| < 1 일 때 수반작용소의 노름을 쓰는 증명도 같다. 7.2.6 의 (b)는 절댓값이 1 인 함수의 곱셈 작용소의 스펙트럼이다."
+    note: "Theorem 6.5 는 L²(ν) 위의 곱셈 작용소의 스펙트럼이 본질적 치역이라는 것이고, (1)은 집합 위의 ℓᵖ 공간에서의 꼴이다. Exercise 6.2 는 곱셈 작용소의 고윳값이 되는 조건으로 (1)의 (i)의 둘째 문장에 해당한다. p.86 은 밀기 작용소에 고윳값이 없고 뒤로 밀기에서는 열린 단위원판의 점이 모두 고윳값이라고 적는다. p.150 은 2 × 2 행렬인 첫 좌표로의 사영의 스펙트럼이 {0, 1} 이라고 적고, (4)의 한 경우이다. Proposition 6.1 은 ℓ²(ℕ) 의 뒤로 밀기의 스펙트럼이 닫힌 단위원판이라는 것이다. 이 항목은 두 밀기를 함께 다루고, 고윳값을 쓰지 않는 등식 하나로 원판의 안쪽을 얻는다. 3.9.2 의 예는 다른 공간에서 |λ| = 1 인 경우와 |λ| < 1 인 경우를 나누어 상이 조밀한지 따지고, (3)이 같은 내용이다. Proposition 7.1 이 (5)이고, |λ| < 1 일 때 수반작용소의 노름을 쓰는 증명도 같다. 7.2.6 의 (b)는 절댓값이 1 인 함수의 곱셈 작용소의 스펙트럼이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

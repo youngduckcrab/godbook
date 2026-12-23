@@ -13,7 +13,7 @@ sources:
   - ref: arcozzi-functional-analysis
     loc: "2.2.1 Orthogonal vectors, Theorem 2.3 (p.45), Corollary 2.2, Exercise 2.10 (p.46); 2.2.2 Fourier analysis and synthesis of a vector, Theorem 2.4 (pp.46–47)"
     checked: original
-    note: "출처는 번호 집합 I 를 붙인 벡터의 모임 {f_a} 로 orthonormal system 을 정의한다. 이 항목은 벡터의 집합으로 정의한다. Theorem 2.3 은 유한 개일 때의 베셀 부등식이고, Theorem 2.4 의 증명 첫 줄이 임의의 유한 부분집합 위의 부등식에서 전체 합의 부등식을 얻는다. Corollary 2.2 는 유한 개의 생성으로의 직교사영이고 (5)의 유한한 경우이다. Theorem 2.4 의 (iii)이 정규직교 기저일 때의 (4)의 (i)이다. 출처는 0 이 아닌 계수를 수열로 늘어놓아 부분합이 코시 수열임을 보인다. 이 항목은 늘어놓지 않고 유한 개의 점 밖에서 0 인 함수의 공간에서 연장한다. 출처의 내적은 둘째 자리에 대하여 선형이므로 계수가 ⟨e_a, x⟩ 로 적혀 있다."
+    note: "출처는 번호 집합 I 를 붙인 벡터의 모임 {f_a} 로 orthonormal system 을 정의한다. 이 항목은 벡터의 집합으로 정의한다. Theorem 2.3 은 유한 개일 때의 베셀 부등식이고, Theorem 2.4 의 증명 첫 줄이 임의의 유한 부분집합 위의 부등식에서 전체 합의 부등식을 얻는다. Corollary 2.2 는 유한 개의 생성으로의 직교사영이고 (5)의 유한한 경우이다. Theorem 2.4 의 (iii)이 정규직교 기저일 때의 (4)의 (i)이다. 출처는 (i)의 증명에서 0 이 아닌 계수를 수열로 늘어놓아 부분합이 코시 수열임을 보인다. (4)를 증명할 때 이 항목은 늘어놓지 않고 유한 개의 점 밖에서 0 인 함수의 공간에서 연장한다. 출처의 내적은 둘째 자리에 대하여 선형이므로 계수가 ⟨e_a, x⟩ 로 적혀 있다. Exercise 2.10 은 0 이상인 수의 합이 유한하면 0 이 아닌 항이 가산 개라는 것을 보이라는 문제이고, 절대수렴하는 복소수의 합은 늘어놓는 차례와 무관하다고 적는다."
   - ref: blackadar-farah-karagila-hilbert-spaces
     loc: "3절 Orthonormal Bases and ℓ²-Spaces, 3.0.5 (p.8)"
     checked: original
@@ -22,6 +22,14 @@ sources:
     loc: "Mathlib/Analysis/InnerProductSpace/l2Space.lean, OrthogonalFamily.summable_of_lp :176, Orthonormal.isHilbertSum :341"
     checked: original
     note: "서로 직교하는 내적공간들의 모임에서 제곱합가능한 원소의 합이 있다는 것과, 생성이 조밀한 정규직교 모임이 힐베르트 합을 준다는 것이다. 각각 (4)의 (i)과, (5)에서 M 이 전체인 경우를 일반화한다. 이 라이브러리의 Summable 은 유한 부분집합으로 재는 합이고 (1)의 순서 없는 합과 같은 생각이다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "Chapter 5, §2. Orthogonality. Orthogonal and orthonormal bases., Definition 2.4, Lemma 2.5, Corollary 2.6 (p.126); Chapter 5, §3. Orthogonal projection and Gram-Schmidt orthogonalization, Proposition 3.3 (pp.130–131)"
+    checked: original
+    note: "출처의 공간은 유한차원이고 내적은 이 항목처럼 첫째 자리에 대하여 선형이다. Lemma 2.5 는 서로 직교하는 유한 개의 벡터의 일차결합의 노름을 구하는 식, Corollary 2.6 은 0 이 아니고 서로 직교하는 벡터의 일차독립으로 (2)의 (iii)에 해당한다. Proposition 3.3 은 직교기저로 쓴 직교사영의 식이고, (5)에서 E 가 유한집합인 경우와 같다."
+  - ref: lebl-basic-analysis-2
+    loc: "11.8절 Fourier series, 11.8.3소절 Orthonormal systems, Definition 11.8.7 (p.197), Theorem 11.8.8 과 증명 (pp.198–199), Theorem 11.8.9 (p.199)"
+    checked: original
+    note: "출처는 [a, b] 위의 리만 적분가능한 복소함수의 수열로 정규직교계를 정의한다. Theorem 11.8.8 은 처음 k 개의 함수의 일차결합 가운데 계수가 내적인 것이 f 에 가장 가깝다는 것이고, 그 뒤의 식이 (3)의 (i)의 노름 등식과 같은 꼴이다. Theorem 11.8.9 는 베셀 부등식이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

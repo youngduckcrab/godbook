@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "완비화(Completion) 위에 내적을 연속으로 연장해 준다. 이 항목은 노름에 평행사변형 법칙이 남는다는 것에서 내적을 얻는다."
   - ref: arcozzi-functional-analysis
-    loc: "1.1 The definition of Banach space, Theorem 1.1 과 증명 (pp.3–5), Proposition 1.1 (p.5)"
+    loc: "1.1 The definition of Banach space, Theorem 1.1 과 증명 (pp.3–5), Proposition 1.1 (p.5); 5장 Intermezzo의 첫 문단 (p.117)"
     checked: original
-    note: "출처는 코시 수열의 동치류로 거리공간의 완비화를 만들고 노름공간의 완비화에 벡터공간의 연산과 노름을 준다. 출처의 완비는 모든 코시 수열이 수렴한다는 뜻이다. 유일성의 꼴이 (2)와 같다."
+    note: "출처는 코시 수열의 동치류로 거리공간의 완비화를 만들고 노름공간의 완비화에 벡터공간의 연산과 노름을 준다. 출처의 완비는 모든 코시 수열이 수렴한다는 뜻이다. 유일성의 꼴이 (2)와 같다. 5장 첫머리 (p.117)는 완비가 아닌 내적공간의 완비화가 힐베르트 공간이라고 괄호 안에 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

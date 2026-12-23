@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "첫째는 실내적공간의 공집합이 아니고 완비인 볼록집합에서 거리의 하한을 주는 점이 있다는 정리로, 공간 전체의 완비를 가정하지 않는다. (2)의 가정이 이것과 같은 꼴이다. 형식 증명은 하한으로 가는 수열을 선택함수로 잡는다. 둘째가 (3)의 판정이고, 볼록집합의 두 점을 잇는 선분 위의 점과 비교하는 것이 이 항목의 증명과 같다."
   - ref: habring-convex-optimization
-    loc: "4 projected subgradient descent, Lemma 4.2 와 증명 pp.39–40, Proposition 4.3 과 증명 p.40"
+    loc: "4 projected subgradient descent, Theorem 4.1 과 증명 pp.38–39, Lemma 4.2 와 증명 pp.39–40, Proposition 4.3 과 증명 p.40"
     checked: original
-    note: "(3)의 판정의 한 방향과 (4)의 립시츠 부등식을 실내적의 경우에 진술한다."
+    note: "Theorem 4.1 은 내적공간의 공집합이 아닌 닫힌 볼록집합에서 가장 가까운 점이 하나 있다는 진술이다. 증명은 거리가 하한으로 가는 수열이 유계라는 데에서 수렴하는 부분수열을 얻는다. (2)는 완비성만 쓰고 부분수열을 쓰지 않는다. 출처의 그다음 두 진술은 (3)의 판정의 한 방향과 (4)의 립시츠 부등식을 실내적의 경우에 진술한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "4.1.2 의 (i)이 (2), (ii)가 (6), (iii)이 (7), (iv)가 (4)이고, 마지막 문장이 (3)의 거꾸로 방향이다. (4)에서 거리가 1/2 보다 작은 가장 작은 번호를 대응시키는 논법은 출처의 것이다. 4.1.3 은 정렬된 조밀 부분집합이 있을 때이고 (8)에 해당한다. 출처는 초한 재귀로 기저를 만들고, 이 항목은 앞 원소들의 생성의 폐포로 바로 정사영해 재귀를 쓰지 않는다. 6.2.3 은 정규직교 기저가 없는 힐베르트 공간의 예를, 선택 공리가 없는 집합론의 어떤 무모순한 가정 아래에서 만든다."
   - ref: arcozzi-functional-analysis
-    loc: "2.2.3.1 Gram-Schmidt algorithm, Theorem 2.5 (pp.47–48), Exercise 2.11 (p.48); 2.2.3.2 The classification of separable Hilbert spaces, Theorem 2.6 (pp.48–49); 2.2.4.1 Existence of o.n.b., Theorem 2.8 (p.49); 2.2.4.2, Corollary 2.3 (p.49)"
+    loc: "2.2.3.1 Gram-Schmidt algorithm, Theorem 2.5 (pp.47–48), Exercise 2.11 (p.48); 2.2.3.2 The classification of separable Hilbert spaces, Theorem 2.6 (pp.48–49); 2.2.4.1 Existence of o.n.b., Theorem 2.8 (p.49); 2.2.4.2, Corollary 2.3 (p.49); 3.3 The dual of a Banach space, Exercise 3.10 의 (iv) (p.64); 4.5.2.2, Lemma 4.5 의 증명 (p.116)"
     checked: original
-    note: "Theorem 2.5 는 조밀한 가산집합에서 앞의 것에 일차종속인 벡터를 먼저 빼고 그람–슈미트 과정을 쓴다. Theorem 2.6 과 Corollary 2.3 이 (3), (4), (5)에 해당한다. Theorem 2.8 은 초른 보조정리로 모든 힐베르트 공간의 정규직교 기저를 얻는다. 이 항목은 (8)에서 H 에 선택함수가 있다는 것을 가정으로 적는다. Exercise 2.11 은 구간 [0, 1] 의 1, x, x² 에 그람–슈미트 과정을 쓰는 문제로, '다항함수의 수열에서 얻는 정규직교 집합'과 구간만 다르고 발상이 같다."
+    note: "Theorem 2.5 는 조밀한 가산집합에서 앞의 것에 일차종속인 벡터를 먼저 빼고 그람–슈미트 과정을 쓴다. Theorem 2.6 과 Corollary 2.3 이 (3), (4), (5)에 해당한다. Theorem 2.6 의 증명은 정규직교 집합의 원소마다 거리가 √2/2 보다 작은 번호를 대응시키는데, 확인 질문이 묻는 것도 이 거리를 얼마까지 늘릴 수 있는가이다. Exercise 3.10 의 (iv)가 (3)이다. Lemma 4.5 의 증명은 L²[a, b] 가 가분이어서 비가산 정규직교계가 없다는 것을 쓰고, (4)와 같다. Theorem 2.8 은 초른 보조정리로 모든 힐베르트 공간의 정규직교 기저를 얻는다. 이 항목은 (8)에서 H 에 선택함수가 있다는 것을 가정으로 적는다. Exercise 2.11 은 구간 [0, 1] 의 1, x, x² 에 그람–슈미트 과정을 쓰는 문제로, '다항함수의 수열에서 얻는 정규직교 집합'과 구간만 다르고 발상이 같다."
   - ref: mathlib4-functional-analysis
     loc: "Mathlib/Analysis/InnerProductSpace/l2Space.lean, Orthonormal.exists_hilbertBasis_extension :626, exists_hilbertBasis :638"
     checked: original
     note: "정규직교 집합을 힐베르트 기저로 늘리는 정리와 힐베르트 기저의 존재이다. 극대 정규직교 집합의 존재에서 얻는다. (8)의 (ii)에서 선택함수의 가정을 뺀 꼴이다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "Chapter 5, §3. Orthogonal projection and Gram-Schmidt orthogonalization, 3.1소절 Gram-Schmidt orthogonalization algorithm (pp.131–133), Exercise 3.10 (p.134); Chapter 5, §1. Inner product in Rⁿ and Cⁿ. Inner product spaces., Example 1.2 (p.119)"
+    checked: original
+    note: "출처의 공간은 유한차원이고 내적은 이 항목처럼 첫째 자리에 대하여 선형이다. 3.1소절의 알고리즘이 (1)에서 처음 몇 항이 일차독립인 경우이고, 출처는 벡터를 단위벡터로 나누는 것을 나중에 한다. Exercise 3.10 은 −1 부터 1 까지의 적분 내적에서 1, t, t², t³ 을 직교화하는 문제이다. 예시 '다항함수의 수열에서 얻는 정규직교 집합'과 발상이 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

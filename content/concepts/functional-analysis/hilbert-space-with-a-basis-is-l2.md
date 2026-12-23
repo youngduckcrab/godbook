@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "3.0.5 는 ℓ²(X) 의 표준 정규직교 기저이고 (2)의 둘째 문장이다. 3.0.6 은 정규직교 기저가 있는 힐베르트 공간이 ℓ²(X) 와 같다는 것으로 (1)과 (2)의 첫 문장이다. 출처는 기저의 일차결합 전체에서 정한 등거리 사상을 연장해 증명하고, 이 항목은 계수함수로 증명한다. 6.3.1 과 Brief Summary 는 선택 공리를 쓰지 않으면 한 힐베르트 공간에 크기가 다른 정규직교 기저가 있을 수 있다는 것을 다룬다. 그래서 이 항목은 두 정규직교 기저의 크기가 같다고 진술하지 않는다."
   - ref: arcozzi-functional-analysis
-    loc: "2.2.3.2 The classification of separable Hilbert spaces, Theorem 2.6 (p.48); 2.2.4.2 The dimension of a Hilbert space (p.49)"
+    loc: "2.2.3.2 The classification of separable Hilbert spaces, Theorem 2.6 (p.48); 2.2.4.2 The dimension of a Hilbert space 와 Theorem 2.9 (pp.49–50); 5장 Intermezzo의 첫 문단 (p.117)"
     checked: original
-    note: "2.2.4.2 첫머리의 사상 L_B 가 (1)의 계수 사상이다. 출처는 이어서 Theorem 2.9 로 두 정규직교 기저의 크기가 언제나 같다고 하고, 그 증명은 기저마다 가산집합을 붙여 합집합의 크기를 비교한다."
+    note: "2.2.4.2 첫머리의 사상 L_B 가 (1)의 계수 사상이다. 출처는 이어서 Theorem 2.9 로 두 정규직교 기저의 크기가 언제나 같다고 하고, 그 증명은 기저마다 가산집합을 붙여 합집합의 크기를 비교한다. p.117 은 두 힐베르트 공간 사이에 유계 선형인 전단사가 있는 것은 차원이 같을 때뿐이고 그때 전단사를 유니터리로 잡을 수 있다고 적는다. (4)는 기저 사이의 전단사가 주어졌을 때 뒤의 말에 해당한다."
   - ref: mathlib4-functional-analysis
     loc: "Mathlib/Analysis/InnerProductSpace/l2Space.lean, HilbertBasis :369, repr_symm_single :400, repr_apply_apply :409, HilbertBasis.reindex :653"
     checked: original
     note: "출처는 힐베르트 기저를 ℓ²(ι) 로 가는 선형 등거리 전단사로 정의하고, 그 역사상이 한 점의 함수를 기저의 벡터로 보낸다는 것과 값이 내적이라는 것을 보인다. (1)과 (2)가 이 정의와 정규직교 집합으로 한 정의가 같은 것임을 말한다. reindex 는 번호 집합을 전단사로 바꾸는 것이다. 출처의 내적은 둘째 자리에 대하여 선형이다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "Chapter 5, §6. Isometries and unitary operators. Unitary and orthogonal matrices., 6.2소절 Examples (p.148)"
+    checked: original
+    note: "출처의 공간은 유한차원이고 내적은 이 항목처럼 첫째 자리에 대하여 선형이다. 두 공간의 정규직교 기저를 차례대로 대응시키는 작용소가 유니터리라는 예가 (4)의 유한차원인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

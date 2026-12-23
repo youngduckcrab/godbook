@@ -12,11 +12,15 @@ sources:
   - ref: arcozzi-functional-analysis
     loc: "3.9.1 Basic properties of the adjoint, 정의 (p.85); 3.9.4 The Hausdorff distance between spectra, Exercise 3.22 (p.91); 6.1.3 Example: the spectrum of a multiplication operator on L²(ν), Lemma 6.1 (p.139), 유니터리의 정의와 Exercise 6.3 (p.141); 6.1.1 의 밀기 작용소의 예 (p.136); 7.2 The spectral theorem for unitary operators 의 첫머리 (p.175)"
     checked: original
-    note: "정규작용소의 정의는 p.85 의 것이다. 출처의 유니터리 작용소는 UU* = U*U = I 인 것이어서 이 항목의 전사인 유니터리 사상에 해당한다. Exercise 3.22 의 (v)가 (9)이고, (vi)의 앞 등식은 모든 유계 작용소에서 성립하는 T*T 의 노름의 등식이다. Lemma 6.1 의 (iii)은 곱셈 작용소가 정규라고 적고, Exercise 6.3 은 곱셈 작용소가 유니터리일 조건을 묻고, 예시 '유니터리인 곱셈 작용소'가 같은 내용이다. p.136 의 예는 밀기 작용소에서 한 순서의 곱은 항등이고 다른 순서의 곱은 항등이 아니라는 것이다. p.175 는 양쪽 곱이 항등이라는 것이 내적을 지키는 것과 같은 말이라고 적는다. 이 항목의 (1)과 (3)에 의하면 전사일 때 두 말이 같다."
+    note: "정규작용소의 정의는 p.85 의 것이다. 출처의 유니터리 작용소는 UU* = U*U = I 인 것이어서 이 항목의 전사인 유니터리 사상에 해당한다. Exercise 3.22 의 (v)가 (9)이고, (vi)의 앞 등식은 모든 유계 작용소에서 성립하는 T*T 의 노름의 등식이다. Lemma 6.1 의 (iii)은 곱셈 작용소가 정규라고 적고, Exercise 6.3 은 곱셈 작용소가 유니터리일 조건을 묻고, 예시 '유니터리인 곱셈 작용소'가 같은 내용이다. p.136 의 예는 밀기 작용소에서 한 순서의 곱은 항등이고 다른 순서의 곱은 항등이 아니라는 것이다. p.175 는 양쪽 곱이 항등이라는 것이 내적을 지키는 것과 같은 말이라고 적는다. 이 항목의 (1)과 (3)에 의하면 전사일 때 두 말이 같다. p.175 는 이어서 유니터리 작용소의 예로 절댓값이 1 인 함수의 곱셈 작용소를 든다."
   - ref: mathlib4-functional-analysis
     loc: "Mathlib/Analysis/InnerProductSpace/Adjoint.lean, isStarNormal_iff_norm_eq_adjoint :407, IsStarNormal.adjoint_apply_eq_zero_iff :420, IsStarNormal.ker_adjoint_eq_ker :426, inner_map_map_iff_adjoint_comp_self :827, norm_map_iff_adjoint_comp_self :834, LinearIsometryEquiv.adjoint_eq_symm :843"
     checked: original
     note: "처음 셋이 (5), 다음 둘이 (1), 마지막이 (3)의 (d)에 해당한다. 파일의 unitary 는 양쪽 곱이 모두 항등인 작용소의 모임이다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "Chapter 5, §6. Isometries and unitary operators. Unitary and orthogonal matrices., 6.1소절의 정의와 Theorem 6.1 (p.146), Lemma 6.2, Proposition 6.3 (p.147); Chapter 6, §2. Spectral theorem for self-adjoint and normal operators., normal 의 정의와 그 뒤 문장 (p.167), Proposition 2.5 와 증명 (pp.168–169), Exercise 2.1 의 a) (p.169)"
+    checked: original
+    note: "출처의 공간은 유한차원이고 내적은 이 항목처럼 첫째 자리에 대하여 선형이다. 출처의 isometry 가 이 항목의 유니터리 사상이고, 출처의 unitary operator 는 가역인 isometry 로 (3)의 전사인 유니터리 사상이다. Theorem 6.1 은 노름을 지키는 것과 내적을 지키는 것이 같다는 것, Lemma 6.2 는 U*U = I 로 하는 판정으로 (1)이다. p.167 의 문장과 Exercise 2.1 의 a)는 자기수반인 것과 유니터리인 것이 정규라는 말로 (4)에 해당한다. Proposition 2.5 가 (5)이다. 출처는 거꾸로 방향을 극화 항등식으로 보인다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

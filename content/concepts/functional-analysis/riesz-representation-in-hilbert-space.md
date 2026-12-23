@@ -17,7 +17,7 @@ sources:
   - ref: arcozzi-functional-analysis
     loc: "2.1.4 F. Riesz representation in Hilbert spaces, Exercise 2.7, Theorem 2.2 와 증명 (p.44), Exercise 2.8 (p.45); 3장 Exercise 3.1 (p.57)"
     checked: original
-    note: "Theorem 2.2 는 'F. Riesz Lemma' 라는 이름으로 (2)의 존재와 유일성을 진술한다. 이 사이트의 리스 보조정리는 다른 정리이다. 출처의 증명도 핵의 직교 여공간에서 단위벡터를 하나 잡아 나타내는 벡터를 식으로 준다. Exercise 2.7 이 (1)의 노름의 등식이다. 출처의 내적은 둘째 자리에 대하여 선형이라 나타내는 벡터가 첫째 자리에 온다. Exercise 3.1 은 닫힌 부분공간 위의 유계 범함수에 노름이 같은 연장이 있고 하나뿐이라는 것을 보이라는 문제이다. (4)는 닫혀 있지 않은 부분공간에서도 진술한다."
+    note: "Theorem 2.2 는 'F. Riesz Lemma' 라는 이름으로 (2)의 존재와 유일성을 진술한다. 이 사이트의 리스 보조정리는 다른 정리이다. 출처의 증명도 핵의 직교 여공간에서 단위벡터를 하나 잡아 나타내는 벡터를 식으로 준다. Exercise 2.7 이 (1)의 노름의 등식이다. 출처의 내적은 둘째 자리에 대하여 선형이라 나타내는 벡터가 첫째 자리에 온다. Exercise 2.8 은 범함수를 나타내는 벡터로 보내는 사상이 켤레선형인 등거리라는 것을 보이라는 문제로 (3)과 같다. Exercise 3.1 은 닫힌 부분공간 위의 유계 범함수에 노름이 같은 연장이 있고 하나뿐이라는 것을 보이라는 문제이다. (4)는 닫혀 있지 않은 부분공간에서도 진술한다."
   - ref: mathlib4-functional-analysis
     loc: "Mathlib/Analysis/InnerProductSpace/Dual.lean, toDualMap :66, toDual :135"
     checked: original

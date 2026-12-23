@@ -12,11 +12,15 @@ sources:
   - ref: arcozzi-functional-analysis
     loc: "3.9.2 Spectrum and adjoint 의 스펙트럼을 나누는 정의와 Proposition 3.10 (p.87), Lemma 3.2 (p.86); 6.1.2 Invertibility, resolvent, and spectrum, 식 (6.1.4)와 Theorem 6.3, Corollary 6.1 (p.138); 6.1.5 The spectral radius, Theorem 6.7 (p.143); 6.2.2 Holomorphic calculus, Theorem 6.9 (p.148)"
     checked: original
-    note: "스펙트럼의 정의는 식 (6.1.4)이고 바나흐 대수의 원소에 대한 것이다. (3)이 Theorem 6.3 의 (1)이고, (ii)의 어림은 Corollary 6.1 과 같은 말이다. Theorem 6.9 의 (iii)은 정칙함수에 대한 스펙트럼 사상 정리이고 (6)은 거듭제곱에서의 한쪽 포함이다. Theorem 6.7 은 거듭제곱의 노름의 k제곱근의 극한이 스펙트럼 반지름이라는 것이다. Lemma 3.2 가 (7)의 첫 문장이다. Proposition 3.10 은 수반작용소의 점 스펙트럼과 잉여 스펙트럼의 관계이고 (7)의 둘째 문장이 그 바탕이 되는 사실이다. 이 항목은 스펙트럼을 점, 연속, 잉여의 세 부분으로 나누지 않는다."
+    note: "스펙트럼의 정의는 식 (6.1.4)이고 바나흐 대수의 원소에 대한 것이다. (3)이 Theorem 6.3 의 (1)이고, (ii)의 어림은 Corollary 6.1 과 같은 말이다. Theorem 6.9 의 (iii)은 정칙함수에 대한 스펙트럼 사상 정리이고 (6)은 거듭제곱에서의 한쪽 포함이다. Theorem 6.7 은 거듭제곱의 노름의 k제곱근의 극한이 스펙트럼 반지름이라는 것이다. Lemma 3.2 가 (7)의 첫 문장이다. Proposition 3.10 은 수반작용소의 점 스펙트럼과 잉여 스펙트럼의 관계이고 (7)의 둘째 문장이 그 바탕이 되는 사실이다. Lemma 3.2 뒤의 문단은 ℓ²(ℕ) 의 밀기 작용소에 고윳값이 없다고 적는데, 스펙트럼에는 들지만 고윳값은 아닌 수가 있다는 예이다. 이 항목은 스펙트럼을 점, 연속, 잉여의 세 부분으로 나누지 않는다."
   - ref: mathlib4-functional-analysis
     loc: "Mathlib/Analysis/Normed/Algebra/Spectrum.lean, spectrum.isClosed :315, spectrum.norm_le_norm_of_mem :325, spectrum.isCompact :351"
     checked: original
     note: "셋이 (3)에 해당한다. 파일은 완비인 노름 대수의 원소에 대하여 적는다."
+  - ref: treil-linear-algebra-done-wrong
+    loc: "Chapter 4, §1. Main definitions, 1.1소절 Eigenvalues, eigenvectors, spectrum. (p.100), 1.4소절 Complex vs real spaces. (p.102)"
+    checked: original
+    note: "출처는 유한차원 공간의 작용소만 다루고 고윳값 전체의 집합을 스펙트럼이라 한다. (1)의 둘째 문장에 의하면 유한차원에서 이 항목의 스펙트럼과 같다. 1.4소절은 실벡터공간 ℝ² 의 회전에 실고윳값이 없어 스펙트럼이 공집합이라고 적고, 예시 '같은 행렬, 다른 스칼라'와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
