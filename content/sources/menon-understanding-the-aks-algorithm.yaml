@@ -1,0 +1,10 @@
+type: thesis
+authors: [Vijay Menon]
+title: "Deterministic Primality Testing - understanding the AKS algorithm"
+edition: "arXiv:1311.3785v1"
+year: 2013
+url: https://arxiv.org/abs/1311.3785
+arxiv: "1311.3785"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "AKS 판정의 원래 논문의 길(X^r − 1, introspective 수, 이항계수의 아래 어림)을 따라 설명하는 30쪽의 과제 보고서(초록이 'This project' 라고 부른다)이다. 본문 앞에 로마 숫자 쪽이 4쪽 있어 인쇄된 쪽 = PDF 쪽 − 4 이고(PDF 5쪽에 '1' 이 찍혀 있다), loc 은 '<절 번호 제목>, <번호>, p.<쪽>' 으로 적는다. 이 사이트는 r 이 소수인 Schoof 의 길(schoof-four-primality-testing-algorithms)을 주로 쓰고, 이 글은 '다항식 판정' 보조정리(Lemma 3.1)와 다른 길의 대조에만 쓴다. 2026-12-23 에 받은 PDF 의 sha256 은 daa65a83544b6541836b5effb315d40078d9d852446a70e678d72a8fd1a7dfb5 이다."
