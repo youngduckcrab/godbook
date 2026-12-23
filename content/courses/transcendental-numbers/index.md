@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, number-theory-3, analysis-intr
 status: in-progress
 planned_units:
   - 유리수 근사와 리우빌 수
-  - 에르미트 합과 e
   - e 의 연분수
   - π 의 초월성과 원적 문제
   - 린데만–바이어슈트라스 정리
