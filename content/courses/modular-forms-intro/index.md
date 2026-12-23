@@ -7,9 +7,7 @@ order: 43
 track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, abstract-algebra, group-actions-and-sylow, group-theory-2, riemann-integral, lebesgue-integration, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, complex-analysis-2, polynomials-fields-and-galois, complex-linear-algebra, combinatorics-and-graphs, discrete-probability, analytic-number-theory-intro, number-theory-3, fourier-series, prime-number-theorem, matrix-groups-and-lie-algebras, fourier-transform-and-zeta, free-groups-and-covering-spaces]
 status: in-progress
-planned_units:
-  - 헤케 작용소의 첫걸음
-  - 네 제곱수의 합
+planned_units: []
 ---
 
 자연수 $n$을 정수 네 개의 제곱의 합으로 쓰는 방법은 몇 가지일까요? $n = 1$이면 $\pm 1$ 하나를 네 자리 가운데 하나에 놓는 여덟 가지입니다. 답은 $n$의 약수로 적을 수 있는데, 그 까닭은 뜻밖의 곳에 있습니다. 개수를 계수로 하는 급수를 만들면 복소평면의 위쪽 반에서 정의된 함수가 되고, 이 함수는 정수를 성분으로 하는 행렬이 주는 변환에 대해 아주 엄격한 규칙을 지킵니다. 그 규칙을 지키는 함수가 몇 개 없으므로, 계수 몇 개만 맞춰 보면 두 급수가 같다는 것을 알 수 있습니다.
