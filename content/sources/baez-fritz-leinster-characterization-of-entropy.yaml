@@ -1,0 +1,10 @@
+type: paper
+authors: [John C. Baez, Tobias Fritz, Tom Leinster]
+title: "A Characterization of Entropy in Terms of Information Loss"
+edition: arXiv:1106.1791
+year: 2011
+url: https://arxiv.org/abs/1106.1791
+arxiv: "1106.1791"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "4절에 파데예프의 정리(Theorem 5)와 그 다른 꼴(Theorem 6), 증명의 얼개가 있다. 완전한 증명은 문헌으로 미룬다. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 인용만 한다. PDF 12쪽이고 인쇄 쪽 = PDF 쪽. PDF sha256 6eea48110c766059c8bef8bb83afddb66b49c8aa49a1804798b46553a92f13f6."

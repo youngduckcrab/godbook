@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [David Galvin]
+title: "Three tutorial lectures on entropy and counting"
+edition: arXiv:1406.7872v1
+year: 2014
+url: https://arxiv.org/abs/1406.7872
+arxiv: "1406.7872"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "엔트로피의 기본 성질과 시어러 보조정리, 그것으로 하는 세기(이항계수의 합, 루미스–휘트니 정리, 교차하는 그래프족 등)를 다룬 강의록이다. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 인용만 한다. PDF 36쪽이고, 본문의 인쇄 쪽 번호는 PDF 쪽보다 2 작다(PDF 7쪽의 인쇄 쪽은 5). PDF sha256 e4bb6110ed418b92eb4bf6fb99b3021677d83219dace3cfd847534d7b5404919."

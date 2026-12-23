@@ -1,0 +1,9 @@
+type: web
+authors: [Quentin Hibon, Lawrence Paulson]
+title: "Source Coding Theorem (Archive of Formal Proofs) — Source_Coding_Theorem.thy"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-afp-devel 의 master 가지에 있는 Isabelle 원본 (2026-12-23 에 받음)"
+year: 2014
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: BSD (거울 저장소의 metadata/entries/Source_Coding_Theorem.toml 의 license 표시)
+note: "맥밀런의 부등식과, 엔트로피가 평균 길이의 아래 한계라는 것의 형식 증명이다. 쪽 번호가 없으므로 위치는 'Source_Coding_Theorem.thy:줄'로 적는다. sha256 bfc045e641a7450bf2a76fe5cde510dcdc949740282b218e2f06291075c406e5."

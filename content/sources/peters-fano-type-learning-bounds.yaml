@@ -1,0 +1,10 @@
+type: paper
+authors: [Evan Peters]
+title: "On the coherent extension of some Fano-type learning bounds"
+edition: arXiv:2404.07277
+year: 2024
+url: https://arxiv.org/abs/2404.07277
+arxiv: "2404.07277"
+access: open
+license: CC BY 4.0 (arXiv 초록 쪽의 라이선스 표시)
+note: "양자 정보에 관한 논문이다. 1.1.1절의 식 (1)이 고전적인 파노 부등식의 진술이고, 증명은 없다. 그 진술의 근거로만 쓴다. PDF 27쪽이고 인쇄 쪽 = PDF 쪽. PDF sha256 a083fb959371adab19d7673373cb65f3cea4849b4472645613692871b81f28b5."
