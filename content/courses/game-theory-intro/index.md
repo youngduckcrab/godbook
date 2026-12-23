@@ -5,10 +5,9 @@ summary: 번갈아 두는 유한한 게임과 님에서 시작해 전략형 게�
 level: undergrad
 order: 53
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, topology-intro, riemann-integral, series-and-power-series, combinatorics-and-graphs, multivariable-analysis, homotopy-and-fundamental-group, simplicial-homology-2, convexity-and-linear-programming, discrete-probability, information-theory-intro, set-theory-size-order-choice, mathematical-logic-intro]
+requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, combinatorics-and-graphs, multivariable-analysis, homotopy-and-fundamental-group, simplicial-homology-2, convexity-and-linear-programming, discrete-probability, information-theory-intro, set-theory-size-order-choice, mathematical-logic-intro]
 status: in-progress
-planned_units:
-  - 투표와 메커니즘
+planned_units: []
 ---
 
 여러 사람이 저마다 무언가를 고르고, 얻는 것이 자기가 고른 것뿐 아니라 남이 고른 것에도 달려 있는 상황을 생각해 봅시다. 이것을 수학의 대상으로 옮긴 것이 게임입니다. 사람의 집합, 저마다 고를 수 있는 것의 집합, 고른 결과마다 정해지는 실수(이득)를 자료로 주면, 그 뒤의 물음은 모두 집합과 함수와 부등식에 관한 물음이 됩니다. 아무도 혼자 바꾸어서는 이득을 늘릴 수 없는 선택의 짝이 있을까요? 모든 사람의 순위를 하나로 묶는 규칙으로 정해진 조건을 모두 만족하는 것이 있을까요?
