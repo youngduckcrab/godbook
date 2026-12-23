@@ -6,4 +6,4 @@ year: 2026
 url: https://github.com/jayyswan/hasse-minkowski
 access: open
 license: Apache License 2.0 (저장소의 LICENSE)
-note: "형식 증명의 원본 파일이다. 저자 이름은 GitHub 계정 이름이다. loc 는 정리 이름과 HasseMinkowski/<파일>.lean:<줄>로 적는다. 이 사이트는 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다. sha256: RankFour.lean 0a1f86506e9c2291d7f7e79e3d72017096eb6e34c6d90c45fbe9836feb6c29e2, HighRank.lean a6601ecba7e2dfdd1316cc198f528597eaf32a33e54b03e6249f2c587877371f."
+note: "형식 증명의 원본 파일이다. 저자 이름은 GitHub 계정 이름이다. loc 는 정리 이름과 HasseMinkowski/<파일>.lean:<줄>로 적는다. 이 사이트는 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다. sha256: RankFour.lean 0a1f86506e9c2291d7f7e79e3d72017096eb6e34c6d90c45fbe9836feb6c29e2, HighRank.lean a6601ecba7e2dfdd1316cc198f528597eaf32a33e54b03e6249f2c587877371f, HasseInvariant.lean 7bfd42b0b92d452cdf028ed3de864397e770ce812f1fc34759256efc6658d333, HilbertSymbol/Local.lean 40cceea500bf3c2fdaab9a98ca9963cce9faf342f6e59494a66150c643a08a32, RankCriteria.lean fd1af0b787e693747363ff2f97ebc07a76ab4f6a75b4934cd4d217586f77ab7b."

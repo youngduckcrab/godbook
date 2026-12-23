@@ -22,6 +22,10 @@ sources:
     loc: "3.2절, Theorem 3.5, p.11; Exercise 3.9 의 3, p.13; 3.6절 Exercise 3.20, p.20; 3.10절 Derivatives of Modular Forms 첫 문단, p.29"
     checked: original
     note: "차수의 정의와 (2)의 (ii)의 근거이다. 출처는 F(τ) = G(e^{2πiτ}) 일 때 G 의 0 에서의 차수를 v_{i∞}(F) 로 쓰고 'the number of first vanishing Fourier coefficients of F' 라 풀이한다. 이 항목은 ord_∞(f) 로 쓰고 0 이 아닌 계수의 첫 번호로 정의한다. 작용소 D 도 출처의 것과 같다. Exercise 3.9 의 3 과 Exercise 3.20 은 D = (1/(2πi))d/dτ = q d/dq 로 적고, 3.10절은 D(qⁿ) = nqⁿ 을 적는다."
+  - ref: stein-modular-forms
+    loc: "2.2절 Structure Theorem for Level 1 Modular Forms 첫 문단, p.17"
+    checked: original
+    note: "출처는 f = Σ_{n≥m} a_n qⁿ 이고 a_m ≠ 0 일 때 ord_∞(f) = m 으로 정한다. 기호와 정의가 이 항목의 ∞ 에서의 차수와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

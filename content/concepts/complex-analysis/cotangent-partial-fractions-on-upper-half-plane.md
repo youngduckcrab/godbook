@@ -22,6 +22,10 @@ sources:
     loc: "Mathlib/Analysis/SpecialFunctions/Trigonometric/Cotangent.lean:58–67 (pi_mul_cot_pi_q_exp), 197 (tendsto_logDeriv_euler_cot_sub), 229 (cot_series_rep)"
     checked: original
     note: "출처는 상반평면에서 π cot(πz) = πi − 2πi Σ_{n≥0} exp(2πiz)ⁿ 을 증명하고, 정수가 아닌 복소수에서 π cot(πz) 의 부분분수 급수를 증명한다. 둘을 이으면 (1)이다. 부분분수 급수를 출처는 사인의 무한곱의 로그 도함수로 얻고, 이 항목은 실수의 쌍곡코탄젠트와 일치 정리로 얻는다."
+  - ref: cohen-introduction-modular-forms
+    loc: "1.1절 Fourier Series, p.4"
+    checked: original
+    note: "출처는 예로 1/(e^{2πiz} − 1) 이 Im z > 0 이면 −Σ_{n≥0} e^{2πinz}, Im z < 0 이면 Σ_{n≤−1} e^{2πinz} 으로 서로 다르게 전개된다고 적는다. (1)과 (2)의 오른쪽이 두 반평면에서 다른 것과 같은 현상이다. 부분분수의 급수는 이 자리에서 다루지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

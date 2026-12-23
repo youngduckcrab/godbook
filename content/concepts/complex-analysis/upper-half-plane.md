@@ -21,6 +21,10 @@ sources:
     loc: "Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean:168 (im_inv_neg_coe_pos), 184 (posRealAction), 212 (AddAction), 253 (isOpen_upperHalfPlaneSet); Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean:377 (coe_J_smul)"
     checked: original
     note: "(1)의 열린집합이라는 것과 (3)의 네 함수가 상반평면을 지킨다는 것이 이 줄들에 있다. (3)의 −z̄ 는 출처에서 행렬식이 −1 인 행렬 J 의 작용으로 나온다."
+  - ref: rose-introduction-modular-forms
+    loc: "1.2절 Basic definitions 첫 문단, p.1"
+    checked: original
+    note: "출처는 같은 집합을 'upper-half plane' 이라 부르고 {τ ∈ ℂ : Im τ > 0} 으로 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

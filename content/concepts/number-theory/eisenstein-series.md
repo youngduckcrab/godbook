@@ -22,6 +22,10 @@ sources:
     loc: "Mathlib/NumberTheory/ModularForms/EisensteinSeries/Summable.lean:88 (r), 130 (r_mul_max_le), 142 (summand_bound); Mathlib/NumberTheory/ModularForms/EisensteinSeries/UniformConvergence.lean:42 (eisensteinSeries_tendstoLocallyUniformly); Mathlib/NumberTheory/ModularForms/EisensteinSeries/QExpansion.lean:210–217 (summable_eisSummand, summable_prod_eisSummand)"
     checked: original
     note: "출처도 |mz + n| 을 z 에 따라 정해지는 양수와 max{|m|, |n|} 의 곱으로 아래에서 눌러 k ≥ 3 에서 절대수렴과 국소적으로 고른 수렴을 얻는다. 누르는 양수는 이 항목의 것과 다르다."
+  - ref: cohen-introduction-modular-forms
+    loc: "2절 Elliptic Functions, p.7, 9 와 Proposition 2.5, p.9; 3.1절, Remarks 3.2 의 1, p.10; 3.6절 The Ramanujan Delta Function, p.20–21"
+    checked: original
+    note: "출처는 격자 Λ 의 0 이 아닌 원소의 k제곱의 역수의 합 G_k(Λ) 를 먼저 정하고, k 가 홀수이면 0 이라고 적는다((4)). Λ 의 기저를 τ, 1 로 잡은 것이 이 항목의 급수이고, Proposition 2.5 는 (3)의 마지막 등식을 격자의 기저 바꾸기와 동차성으로 얻는다. 3.6절은 무게 2 의 경우를 수렴 때문에 뺐다고 밝히고 |mτ + n|^{−2s} 을 곱한 합으로 다룬다. 반례 '지수가 $2$인 경우'가 그 자리이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -22,6 +22,10 @@ sources:
     loc: "Mathlib/NumberTheory/Modular.lean:88 (bottom_row_coprime), 94 (bottom_row_surj), 315 (exists_eq_T_zpow_of_c_eq_zero), 330 (g_eq_of_c_eq_one)"
     checked: original
     note: "(3)과 (5)의 근거이다. 아랫줄에서 시작해 베주 항등식의 두 수로 윗줄을 채우는 길이 bottom_row_surj 의 증명과 같다. g_eq_of_c_eq_one 은 c = 1 인 행렬을 TᵃSTᵈ 로 적으며, 예시 '아랫줄이 $(1, d)$인 행렬'이 같은 식이다."
+  - ref: rose-introduction-modular-forms
+    loc: "1.2절 Basic definitions, Theorem 1 의 증명, p.3"
+    checked: original
+    note: "출처는 PSL₂(ℤ) 가 이 두 행렬 T, S 로 생성된다는 것을 증명 없이 쓴다. (2)를 {I₂, −I₂} 로 나눈 군에서 말한 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

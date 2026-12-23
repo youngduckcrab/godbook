@@ -26,6 +26,10 @@ sources:
     loc: "数论基础 (basic.md), 积性函数 소절의 例子 basic.md:419; 狄利克雷卷积 (dirichlet.md) dirichlet.md:297–301"
     checked: original
     note: "출처는 σ_k(n) = Σ_{d|n} dᵏ 를 곱셈적 함수의 예로 든다. dirichlet.md 의 이 줄들은 소수 p 의 인자를 1 + (1 + pᵏ)/pˢ + (1 + pᵏ + p²ᵏ)/p²ˢ + ⋯ 로 적으며, 그 계수가 (3)의 소수의 거듭제곱에서의 값이다."
+  - ref: rose-introduction-modular-forms
+    loc: "1.2절 Basic definitions, Remark 5 의 끝, p.5"
+    checked: original
+    note: "출처는 σ_r(d) 를 d 의 약수 k 의 r제곱의 합으로 정한다. 기호와 정의가 이 항목과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

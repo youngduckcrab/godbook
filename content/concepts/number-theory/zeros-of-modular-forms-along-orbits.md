@@ -14,6 +14,10 @@ sources:
     loc: "3.2절, Theorem 3.5 와 그 앞 문단, p.11"
     checked: original
     note: "점에서의 차수와 (4)의 합의 근거이다. 출처의 Theorem 3.5 는 이 합에 v_{i∞}(F) 를 더한 수가 k/12 라는 등식이다. 출처는 기본 영역의 점마다 더하고, 이 항목은 궤도마다 더한다. 이 항목은 합이 정해진다는 데까지만 보인다."
+  - ref: stein-modular-forms
+    loc: "2.2절 Structure Theorem for Level 1 Modular Forms 첫 문단과 Theorem 2.11 (Valence Formula), p.17–18"
+    checked: original
+    note: "출처는 0 이 아닌 유리형 함수 f 의 w 에서의 차수 ord_w(f) 를 f(z)/(w − z)ⁿ 이 w 에서 정칙인 가장 큰 정수 n 으로 정한다. f 가 정칙이면 이 항목의 점에서의 차수와 같다. Theorem 2.11 은 i 에서 1/2, ρ 에서 1/3 을 곱해 더한 합에 ord_∞(f) 를 더하면 k/12 라는 등식이고, 증명은 다른 책(Serre)에 미룬다. 이 항목은 합이 정해진다는 데까지만 보인다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

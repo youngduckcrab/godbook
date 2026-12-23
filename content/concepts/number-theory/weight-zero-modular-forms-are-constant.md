@@ -18,6 +18,14 @@ sources:
     loc: "3.2절, Corollary 3.6 과 Corollary 3.7 의 뒤 문단, p.12"
     checked: original
     note: "출처는 (2)를 영점의 개수 공식(Theorem 3.5)에서 이끌어 낸다. Corollary 3.6 의 차원 공식에서 k = 0 인 경우이고, Corollary 3.7 의 뒤 문단이 M₀(Γ) = ℂ 라고 적는다. 이 항목은 그 공식을 쓰지 않는다."
+  - ref: stein-modular-forms
+    loc: "2.2절 Structure Theorem for Level 1 Modular Forms, Corollary 2.15, p.18; Theorem 2.17 의 증명, p.19"
+    checked: original
+    note: "Corollary 2.15 에서 k = 0 인 경우가 M₀ 의 기저가 1 이고 S₀ = 0 이라는 것, 곧 (1)과 (2)이다. 출처는 이것을 영점의 개수 공식에서 이끌어 낸다. Theorem 2.17 의 증명은 무게 0 인 몫 G₄³/G₆² 이 상수가 아니라는 것을 쓴다. G₆ 은 i 에서 0 이므로 이 몫은 (4)의 가정을 만족하지 않는다."
+  - ref: rose-introduction-modular-forms
+    loc: "1.2절 Basic definitions, Proposition 4, p.7"
+    checked: original
+    note: "차원의 표에서 k = 0 일 때 1 이라는 것이 (2)이다. 출처는 리만–로흐 정리를 쓰는 증명의 개요만 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

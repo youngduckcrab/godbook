@@ -22,6 +22,10 @@ sources:
     loc: "Mathlib/NumberTheory/ModularForms/Basic.lean:308, 316 (mul); Mathlib/NumberTheory/ModularForms/CuspFormSubmodule.lean:142 (isCuspForm_iff_coeffZero_eq_zero), 152 (sub_smul_isCuspForm); Mathlib/NumberTheory/ModularForms/QExpansion.lean:654 (mul_ne_zero)"
     checked: original
     note: "(1)은 308 과 142, (2)는 316 과 654 의 줄에 있다. 152 는 상수항이 0 이 아닌 형식의 알맞은 상수배를 빼면 첨점 형식이 된다는 것으로, (3)의 증명의 핵심이다."
+  - ref: rose-introduction-modular-forms
+    loc: "1.2절 Basic definitions, Definition 5 와 Proposition 2, p.6; Theorem 2 의 증명, p.7–8"
+    checked: original
+    note: "출처는 무게 k 인 모듈러 형식 전체와 첨점 형식 전체를 공간으로 정하고((1)), 모든 무게를 모은 직합이 등급 있는 ℂ-대수라고 진술한다. 그 곱이 (2)의 곱이다. Theorem 2 의 증명은 상수항이 a₀ 인 f 에서 상수항이 1 인 형식의 a₀ 배를 빼어 첨점 형식을 얻으며, (3)의 증명과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
