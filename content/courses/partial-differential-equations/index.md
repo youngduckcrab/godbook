@@ -7,8 +7,7 @@ order: 50
 track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, metric-spaces-and-completeness, series-and-power-series, improper-integrals, complex-numbers, complex-analysis, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, ordinary-differential-equations, fourier-series, fourier-transform-and-zeta, combinatorics-and-graphs, stirling-and-de-moivre-laplace, information-theory-intro, differential-geometry-of-surfaces, discrete-probability, hilbert-spaces-intro]
 status: in-progress
-planned_units:
-  - 실수 전체 위의 열방정식
+planned_units: []
 ---
 
 상미분방정식의 해는 변수 하나의 함수였습니다. 막대의 온도나 줄의 모양은 자리와 시각에 함께 달려 있으므로 변수가 둘인 함수이고, 그것이 따르는 법칙은 자리에 대한 편도함수와 시각에 대한 편도함수를 잇는 방정식입니다. 이런 방정식이 편미분방정식입니다. 이 강의는 그 가운데 가장 기본이 되는 열방정식, 파동방정식, 라플라스 방정식을 풀고, 푼 것이 정말로 해인지와 해가 그것뿐인지를 증명합니다.
