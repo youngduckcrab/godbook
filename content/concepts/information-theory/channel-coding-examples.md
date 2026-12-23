@@ -11,13 +11,13 @@ summary: 이진 대칭 채널에서 길이가 홀수인 반복 부호와 길이 
 requires: [function, injective-surjective-bijective, finite-set, number-of-elements-is-unique, real-number-arithmetic, order-properties-of-reals, power-of-a-real-number, sum-over-a-finite-set, natural-logarithm, laws-of-logarithm, exponential-function, integers-modulo-n, binomial-coefficient, discrete-probability-space, properties-of-probability, random-variable-and-its-distribution, binomial-distribution, expectations-of-standard-distributions, variances-of-standard-distributions, chebyshev-inequality, hamming-distance, hamming-weight, hamming-ball-size, block-code-and-minimum-distance, block-code-examples, nearest-codeword-decoding, hamming-code, hamming-code-decoding, binary-hamming-code-examples, binary-entropy-function, discrete-memoryless-channel, capacity-of-symmetric-channels, channel-code-and-error-probability, maximum-likelihood-decoding, discarding-bad-messages, channel-coding-converse]
 sources:
   - ref: infotheo-rocq-formalization
-    loc: "ecc_classic/hamming_code.v:954–957, 1019–1021; ecc_classic/repcode.v:225–229, 249–250"
+    loc: "ecc_classic/hamming_code.v:43–52, 929–935, 954–957, 1019–1021; ecc_classic/repcode.v:225–229, 234–238, 249–250; information_theory/binary_symmetric_channel.v:183"
     checked: original
-    note: "이진 대칭 채널에서 해밍 부호의 평균 오류 확률이 1 − (1 − p)ⁿ − np(1 − p)ⁿ⁻¹ 이라는 것(1019줄)이 (2)의 (i)의 근거이다. 출처는 아무 길이의 이진 해밍 부호에서 p < 1/2 로 진술하고, 이 항목은 길이 7 하나를 0 이상 1 이하인 모든 오류에서 적는다. 메시지마다의 오류 확률을 오류가 두 자리 이상인 자리에 걸친 합으로 쓰는 것(954줄)도 증명의 첫 단계와 같다. 반복 부호의 다수결 복호(repcode.v:225줄)가 가장 가까운 부호어로 복호하는 것(249줄)이라는 진술의 근거이기도 하다. 출처의 다수결 복호는 1 의 개수가 꼭 절반이면 값을 내지 않으며, 이 항목은 길이가 홀수여서 그런 경우가 없다."
+    note: "이진 대칭 채널에서 해밍 부호의 평균 오류 확률이 1 − (1 − p)ⁿ − np(1 − p)ⁿ⁻¹ 이라는 것(1019줄)이 (2)의 (i)의 근거이다. 출처는 아무 길이의 이진 해밍 부호에서 p < 1/2 로 진술하고, 이 항목은 길이 7 하나를 0 이상 1 이하인 모든 오류에서 적는다. 메시지마다의 오류 확률을 오류가 두 자리 이상인 자리에 걸친 합으로 쓰는 것(954줄)도 증명의 첫 단계와 같다. 그 바탕이 되는, 복호가 틀리는 것은 정확히 오류가 두 자리 이상일 때라는 보조정리는 repair_failure(929줄)이다. 출처의 해밍 부호는 j번째 열이 j 의 이진 표기인 행렬로 정한다(43–52줄). 반복 부호의 다수결 복호(repcode.v:225줄)가 가장 가까운 부호어로 복호하는 것(249줄)이라는 진술의 근거이기도 하다. 출처의 다수결 복호는 1 의 개수가 꼭 절반이면 값을 내지 않으며, 이 항목은 길이가 홀수여서 그런 경우가 없다. 길이가 홀수이면 늘 값을 낸다는 것은 출처의 repair_odd(repcode.v:234줄)이다. (3)에서 쓰는 이진 대칭 채널의 용량은 출처의 BSC_capacity(binary_symmetric_channel.v:183줄)이고 밑이 2 인 로그로 적혀 있다."
   - ref: judson-abstract-algebra
     loc: "8.1절, Example 8.2, p.92–93; Example 8.4, p.94; Theorem 8.7, Example 8.8, p.95–96; 8.6절 연습문제 26, p.112–113"
     checked: original
-    note: "세 번 되풀이하기는 Example 8.2 와 Example 8.4 에 있다. n 자리 가운데 정확히 k 자리가 틀릴 확률은 Theorem 8.7 이고, Example 8.8 은 500 자리를 보낼 때 틀린 자리가 0, 1, 2 개일 확률과 셋 이상일 확률을 어림한다. (1)과 (2)의 셈은 이것과 같은 발상이다. 연습문제 26 은 i번째 열이 i 의 이진 표기인 행렬로 해밍 부호를 정하며, (2)의 C₇ 이 그 꼴에서 행이 셋이고 열이 일곱인 경우이다."
+    note: "세 번 되풀이하기는 Example 8.2 와 Example 8.4 에 있다. Example 8.2 는 네 비트 0110 을 세 번 되풀이해 보내는 것을 들고, 예시 '네 비트를 보내는 세 가지 방법'의 둘째 방법이 이와 같은 부호화이다. n 자리 가운데 정확히 k 자리가 틀릴 확률은 Theorem 8.7 이고, Example 8.8 은 500 자리를 보낼 때 틀린 자리가 0, 1, 2 개일 확률과 셋 이상일 확률을 어림한다. (1)과 (2)의 셈은 이것과 같은 발상이다. 연습문제 26 은 i번째 열이 i 의 이진 표기인 행렬로 해밍 부호를 정하며, (2)의 C₇ 이 그 꼴에서 행이 셋이고 열이 일곱인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,13 +11,13 @@ requires: [set, finite-set, number-of-elements-is-unique, mathematical-induction
 proof: full
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "3절 (3.9) (p.32), (3.12) (p.33), 5절 Theorem 5.1 의 증명의 (5.18), (5.19) (p.44), (5.24), (5.26), (5.29)–(5.34) (p.45), Exercise 5.7 (p.46)"
+    loc: "2절 (2.3) (p.17), 3절 (3.9) (p.32), (3.12) (p.33), 5절 Theorem 5.1 의 증명의 (5.18), (5.19) (p.44), (5.24), (5.26), (5.29)–(5.34) (p.45), Exercise 5.7 (p.46)"
     checked: original
-    note: "(1)은 (3.9), (2)는 (5.29), (3)은 (5.26)이다. 증명의 길도 출처와 같다. 위의 어림은 (5.19), 아래의 어림은 (5.31)이다. (5.34)는 두 확률의 비를 적고 m!/n! ≥ n^{m−n} 을 쓰는데, 이 부등식의 증명과 마무리는 Exercise 5.7 로 남긴다. 비를 쓰면 p(a) = 0 이고 q(a) > 0 인 글자에서 분모가 0 이 되므로, 이 항목은 나누지 않는 꼴 m!·k^k ≥ k!·k^m 으로 고쳐 증명한다. 출처의 (3.12)는 유형의 열이 p 로 갈 때 유형류의 크기의 로그를 N 으로 나눈 것이 S(p)로 간다는 극한이고, 이 항목의 (4)는 자연수 n 하나에서의 어림이다."
+    note: "(1)은 (3.9), (2)는 (5.29), (3)은 (5.26)이다. 증명의 길도 출처와 같다. 위의 어림은 (5.19), 아래의 어림은 (5.31)이다. (5.34)는 두 확률의 비를 적고 m!/n! ≥ n^{m−n} 을 쓰는데, 이 부등식의 증명과 마무리는 Exercise 5.7 로 남긴다. 비를 쓰면 p(a) = 0 이고 q(a) > 0 인 글자에서 분모가 0 이 되므로, 이 항목은 나누지 않는 꼴 m!·k^k ≥ k!·k^m 으로 고쳐 증명한다. 출처의 (3.12)는 유형의 열이 p 로 갈 때 유형류의 크기의 로그를 N 으로 나눈 것이 S(p)로 간다는 극한이고(2절의 (2.3)도 같은 극한이다), 이 항목의 (4)는 자연수 n 하나에서의 어림이다."
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/types.v:433 (tuple_dist_type_entropy), 478 (card_typed_tuples)"
+    loc: "information_theory/types.v:433 (tuple_dist_type_entropy), 478 (card_typed_tuples), 509 (card_typed_tuples_alt)"
     checked: original
-    note: "출처의 433행이 (1), 478행이 (3)의 위의 어림이다. 로그와 지수의 밑은 2 이다."
+    note: "출처의 433행이 (1), 478행이 (3)의 위의 어림이다. 509행은 같은 어림을 유형류가 전형 집합의 부분집합이라는 것으로 다시 증명한 것이다. 로그와 지수의 밑은 2 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

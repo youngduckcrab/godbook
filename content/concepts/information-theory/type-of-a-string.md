@@ -10,13 +10,13 @@ summary: 길이 n 인 기호열에서 글자마다 나오는 횟수를 n 으로 
 requires: [set, function, image-and-preimage, injective-surjective-bijective, inverse-function, function-composition, finite-set, number-of-elements-is-unique, image-of-finite-set, mathematical-induction, real-number-arithmetic, order-properties-of-reals, power-of-a-real-number, finite-product-of-reals, sum-over-a-finite-set, factorial-from-zero, binomial-coefficient, multiset, words-with-prescribed-letter-counts, natural-logarithm, exponential-function, laws-of-exponential-function, discrete-probability-space, entropy-of-a-finite-distribution, self-information-and-aep, relative-entropy, binomial-distribution]
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "2절 (2.1), (2.2) (p.17), 3절 (3.2)–(3.7) (p.32), (3.10), (3.11), Exercise 3.1 (p.33), (3.31) (p.35), 5절 (5.32), (5.33) (p.45)"
+    loc: "2절 (2.1), (2.2) (p.17), 3절 (3.2)–(3.7) (p.32), (3.10), (3.11), Exercise 3.1 (p.33), (3.31) (p.35), 5절 (5.11) (p.43), (5.21) (p.44), (5.30), (5.32), (5.33) (p.45)"
     checked: original
-    note: "출처의 L_N(σ)(3.2)가 이 항목의 유형이고, 출처는 이것을 'empirical measure' 라 부른다. 출처의 Prob_N(A)(3.4)가 PM_n(A), T_N(p)(3.6)가 Tc_n(p)이다. 출처도 p 가 Prob_N(A)의 원소가 아니면 T_N(p)가 공집합이라고 적는다. (3)의 계승 꼴은 (3.10)이고, 출처는 자리를 바꾸는 치환의 군에서 σ 를 바꾸지 않는 치환의 군으로 세는 길을 (3.11)로 보인 뒤 독자 나름의 증명을 Exercise 3.1 로 묻는다. 이 항목은 글자의 개수가 정해진 단어의 개수를 옮겨 온다. (6)의 셋째 식은 (5.32)의 가운데 식에 쓰인 곱이다."
+    note: "출처의 L_N(σ)(3.2)가 이 항목의 유형이고, 출처는 이것을 'empirical measure' 라 부른다. 출처의 Prob_N(A)(3.4)가 PM_n(A), T_N(p)(3.6)가 Tc_n(p)이다. 출처도 p 가 Prob_N(A)의 원소가 아니면 T_N(p)가 공집합이라고 적는다. (3)의 계승 꼴은 (3.10)이고, 출처는 자리를 바꾸는 치환의 군에서 σ 를 바꾸지 않는 치환의 군으로 세는 길을 (3.11)로 보인 뒤 독자 나름의 증명을 Exercise 3.1 로 묻는다. 이 항목은 글자의 개수가 정해진 단어의 개수를 옮겨 온다. (6)의 셋째 식은 (5.32)의 가운데 식에 쓰인 곱이다. (4)의 (i)의 분할은 (5.30)이고, (4)의 (ii)는 (5.21)의 첫 등식에 쓰인다. 예시 '글자가 둘인 경우'에서 유형을 1 의 비율로 적는 것은 (5.11)과 같다."
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/types.v:55–58 (type), 98–111 (type_of_tuple), 324 (typed_tuples), 336 (type_numocc), 395 (typed_tuples_not_empty_alt), 402 (tuple_dist_type)"
+    loc: "information_theory/types.v:56–59 (type), 98–111 (type_of_tuple), 248–271 (type_enum_f, type_enumP), 324 (typed_tuples), 336 (type_numocc), 395 (typed_tuples_not_empty_alt), 402 (tuple_dist_type), 520 (perm_tuple_in_Ttuples)"
     checked: original
-    note: "출처는 n 으로 나눈 꼴의 값을 갖는 분포를 'type' 이라 정의하고(55–58행), 기호열에서 글자의 횟수를 세어 유형을 만들며(98–111행), n 이 0 이 아니면 유형류가 비지 않음을 증명한다(395행). 402행은 (6)의 셋째 식에서 분포가 유형 자신인 경우이다."
+    note: "출처는 n 으로 나눈 꼴의 값을 갖는 분포를 'type' 이라 정의하고(56–59행), 기호열에서 글자의 횟수를 세어 유형을 만들며(98–111행), n 이 0 이 아니면 유형류가 비지 않음을 증명한다(395행). 402행은 (6)의 셋째 식에서 분포가 유형 자신인 경우이다. 합이 n 인 횟수의 함수를 모두 늘어놓아 유형을 빠짐없이 한 번씩 얻는다는 것(248–271행)은 (2)와 같은 대응이다. 자리를 바꾸어도 유형류에 드는지가 달라지지 않는다는 것(520행)은 직관의 첫 문단에 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

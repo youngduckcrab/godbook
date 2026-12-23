@@ -10,9 +10,9 @@ summary: M개의 메시지를 채널의 입력으로 옮기는 함수와 받은 
 requires: [set, function, cartesian-product, finite-set, number-of-elements-is-unique, number-of-functions, image-and-preimage, image-of-finite-set, injective-surjective-bijective, real-number-arithmetic, order-properties-of-reals, power-of-a-real-number, maximum-of-finite-set, sum-over-a-finite-set, natural-logarithm, laws-of-logarithm, discrete-probability-space, random-variable-and-its-distribution, order-of-a-finite-field, block-code-and-minimum-distance, discrete-memoryless-channel]
 sources:
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/channel_code.v:46–109"
+    loc: "information_theory/channel_code.v:48–109"
     checked: original
-    note: "출처는 메시지의 집합을 아무 유한집합으로 두고, 부호화 함수(53줄)와 복호 함수(54줄)의 쌍을 부호라 한다. 출처의 복호 함수는 값이 없음(None)을 낼 수 있고 그때는 오류로 센다. 이 항목의 복호는 늘 메시지 하나를 낸다. 값이 없음을 내는 자리에서 아무 메시지나 내게 고치면 오류 확률은 커지지 않으므로, 오류 확률의 위쪽 어림에는 차이가 없다. 메시지마다의 오류 확률은 62줄, 평균은 67줄이고, 0 이상 1 이하라는 것은 72–84줄로 (1)의 일부이다. 전송률(58줄)은 밑이 2 인 로그로 적혀 있어 이 항목의 값을 ln 2 로 나눈 것이다. 메시지와 받은 글자를 묶어 맞게 되찾을 확률로 적은 것은 86–109줄이고 (2)와 같은 발상이다. 출처도 부호화 함수가 단사라고 가정하지 않는다."
+    note: "출처는 메시지의 집합을 아무 유한집합으로 두고, 부호화 함수(53줄)와 복호 함수(54줄)의 쌍을 부호라 한다. 출처의 복호 함수는 값이 없음(None)을 낼 수 있고 그때는 오류로 센다. 이 항목의 복호는 늘 메시지 하나를 낸다. 값이 없음을 내는 자리에서 아무 메시지나 내게 고치면 오류 확률은 커지지 않으므로, 오류 확률의 위쪽 어림에는 차이가 없다. 메시지마다의 오류 확률은 62줄, 평균은 67줄이고, 0 이상 1 이하라는 것은 72–84줄로 (1)의 일부이다. 전송률(58줄)은 밑이 2 인 로그로 적혀 있어 이 항목의 값을 ln 2 로 나눈 것이다. 맞게 되찾을 확률을 1 에서 평균 오류 확률을 뺀 것으로 정하고(86줄), 그것이 메시지마다 바르게 되찾는 출력에 걸친 채널의 값의 합을 평균한 것임을 보이는 부분(95–109줄)은 (1)의 (i)의 둘째 식을 메시지에 걸쳐 평균한 것이다. 출처도 부호화 함수가 단사라고 가정하지 않는다."
   - ref: judson-abstract-algebra
     loc: "8.1절, Example 8.4, p.94; Block Codes 소절 첫 문단, p.96"
     checked: original

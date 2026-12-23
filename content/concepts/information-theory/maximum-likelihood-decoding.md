@@ -11,13 +11,13 @@ summary: 받은 글자 y마다 그것을 받을 확률이 가장 큰 메시지�
 requires: [set, function, finite-set, number-of-elements-is-unique, well-ordering-principle, image-of-finite-set, real-number-arithmetic, order-properties-of-reals, power-of-a-real-number, maximum-of-finite-set, sum-over-a-finite-set, integers-modulo-n, finite-integral-domain-is-a-field, hamming-distance, block-code-and-minimum-distance, nearest-codeword-decoding, discrete-memoryless-channel, channel-code-and-error-probability]
 sources:
   - ref: infotheo-rocq-formalization
-    loc: "ecc_classic/decoding.v:144–181, 201–214, 225–295, 299–355; information_theory/binary_symmetric_channel.v:260–295"
+    loc: "ecc_classic/decoding.v:144–181, 201–214, 225–295, 299–355, 359–419; information_theory/binary_symmetric_channel.v:260–295"
     checked: original
-    note: "출처는 유한체 위의 선형 부호 C 에서 W(y | x) 가 C 의 원소 가운데 가장 큰 x 를 내는 복호를 ML_decoding 이라 부르고(209–212줄), 주어진 입력 분포에서 받을 확률이 0 이 아닌 y 에만 조건을 둔다. 이 항목은 아무 채널과 아무 부호화에서 메시지를 내는 복호로 정하고 모든 y 에 조건을 둔다. 입력 분포가 C 위의 균등 분포이면, 받을 확률이 0 인 y 에서는 비교할 값이 모두 0 이므로 이 차이로 조건이 달라지지 않는다. (2)의 첫 부등식은 ML_smallest_err_rate(250–295줄)에 해당한다. 등호가 성립하는 경우는 이 보조정리의 진술에 들어 있지 않다. (4)의 (i)의 '가장 가까운 부호어이면 최대 우도 복호이다' 는 MD_implies_ML(315–355줄)이고, 거리가 커지면 확률이 커지지 않는다는 것은 bsc_prob_prop(281–293줄)이다. 이 항목은 e > 0 일 때의 순부등식으로 거꾸로 가는 방향도 증명한다."
+    note: "출처는 유한체 위의 선형 부호 C 에서 W(y | x) 가 C 의 원소 가운데 가장 큰 x 를 내는 복호를 ML_decoding 이라 부르고(209–212줄), 주어진 입력 분포에서 받을 확률이 0 이 아닌 y 에만 조건을 둔다. 이 항목은 아무 채널과 아무 부호화에서 메시지를 내는 복호로 정하고 모든 y 에 조건을 둔다. 입력 분포가 C 위의 균등 분포이면, 받을 확률이 0 인 y 에서는 비교할 값이 모두 0 이므로 이 차이로 조건이 달라지지 않는다. (2)의 첫 부등식은 ML_smallest_err_rate(250–295줄)에 해당한다. 등호가 성립하는 경우는 이 보조정리의 진술에 들어 있지 않다. (4)의 (i)에서 가장 가까운 부호어로 복호하면 최대 우도 복호가 된다는 방향은 MD_implies_ML(315–355줄)이고, 거리가 커지면 확률이 커지지 않는다는 것은 bsc_prob_prop(281–294줄)이다. 이 항목은 e > 0 일 때의 순부등식으로 거꾸로 가는 방향도 증명한다. 출처는 받은 글자를 알 때 보낸 부호어의 확률이 가장 큰 것을 내는 복호(MAP_decoding, 359–369줄)를 따로 정의하고, 입력 분포가 C 위의 균등 분포이면 그것이 최대 우도 복호라는 것(MAP_implies_ML, 379–419줄)을 증명한다. 두 확률의 구별은 직관의 셋째 문단에 있고, 입력 분포가 균등하지 않은 경우가 반례 '메시지가 똑같은 확률로 나오지 않는 경우'이다."
   - ref: judson-abstract-algebra
-    loc: "8.1절 Maximum-Likelihood Decoding 소절 첫 문단, p.94"
+    loc: "8.1절 Example 8.4 와 Table 8.5, Maximum-Likelihood Decoding 소절 첫 문단, p.94"
     checked: original
-    note: "출처는 받은 n-튜플을 가장 가까운 부호어로 복호하는 것을 'maximum-likelihood decoding' 이라 부른다. 이 사이트는 그것을 '가장 가까운 부호어로 복호하기' 라는 이름으로 정의했고, 이 항목의 최대 우도 복호는 채널의 확률로 정한 것이다. 두 말이 같아지는 조건이 (4)의 (i)이다. 출처의 문단은 오류가 드물고 자리마다 독립으로 일어난다고 가정한다."
+    note: "출처는 받은 n-튜플을 가장 가까운 부호어로 복호하는 것을 'maximum-likelihood decoding' 이라 부른다. 이 사이트는 그것을 '가장 가까운 부호어로 복호하기' 라는 이름으로 정의했고, 이 항목의 최대 우도 복호는 채널의 확률로 정한 것이다. 두 말이 같아지는 조건이 (4)의 (i)이다. 출처의 문단은 오류가 드물고 자리마다 독립으로 일어난다고 가정한다. 첫째 확인 질문의 두 부호어 000, 111 은 Example 8.4 의 것이고, Table 8.5 는 받은 세 자리마다 두 부호어와 다른 자리의 개수를 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

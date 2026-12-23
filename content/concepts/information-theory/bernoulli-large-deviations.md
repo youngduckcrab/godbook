@@ -11,9 +11,9 @@ requires: [set, injective-surjective-bijective, real-number-arithmetic, order-pr
 proof: full
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "5절 (5.10)–(5.13)과 (5.13) 다음 문장 (p.43), 7절 Exercise 7.1 (p.64), Theorem 7.2 (7.6), (7.7), Exercise 7.3, Proposition 7.4 (p.65)"
+    loc: "3절 (3.17) (p.33), 5절 (5.10)–(5.13)과 (5.13) 다음 문장 (p.43), 7절 Exercise 7.1 (p.64), Theorem 7.2 (7.6), (7.7), Exercise 7.3, Proposition 7.4 (p.65)"
     checked: original
-    note: "출처는 공평한 동전에서 LN ≥ x(x > 1/2)인 확률의 로그를 N 으로 나눈 것의 극한이 −I(x)임을 Corollary 5.3 의 예로 적는다. I(x)(5.12)는 이 항목의 (1)의 (ii)의 식이다. (5.13)은 끝에 '> 0' 을 붙이는데, I(x)가 양수이므로 −I(x)는 음수이다. 이 항목의 (4)는 7절의 크라메르 정리 (7.6), (7.7)에서 A = {0, 1} 이고 E(a) = a 인 경우이다. Exercise 7.3 은 공평한 동전에서 이 극한을 이항계수의 합과 스털링 공식으로 증명하는 길을 적는다. (1)의 (iii)의 끝 문장은 Proposition 7.4 의 넷째 문장에 해당한다."
+    note: "출처는 공평한 동전에서 LN ≥ x(x > 1/2)인 확률의 로그를 N 으로 나눈 것의 극한이 −I(x)임을 Corollary 5.3 의 예로 적는다. I(x)(5.12)는 이 항목의 (1)의 (ii)의 식이다. 7절의 Exercise 7.1 (7.3)도 같은 식이고, (3.17)은 아무 알파벳의 균등 분포에서 적은 것이다. (5.13)은 끝에 '> 0' 을 붙이는데, I(x)가 양수이므로 −I(x)는 음수이다. 이 항목의 (4)는 7절의 크라메르 정리 (7.6), (7.7)에서 A = {0, 1} 이고 E(a) = a 인 경우이다. Exercise 7.3 은 공평한 동전에서 이 극한을 이항계수의 합과 스털링 공식으로 증명하는 길을 적는다. (1)의 (iii)의 끝 문장은 Proposition 7.4 의 넷째 문장에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

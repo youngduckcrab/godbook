@@ -11,9 +11,9 @@ summary: 용량보다 작은 전송률 R 를 정하면, 채널을 충분히 많�
 requires: [function, finite-set, real-number-arithmetic, order-properties-of-reals, archimedean-property, floor-function, finite-sum-of-reals, natural-logarithm, laws-of-logarithm, exponential-function, laws-of-exponential-function, discrete-probability-space, properties-of-probability, product-probability-space, random-variable-and-its-distribution, independent-random-variables, expectation, variance, weak-law-of-large-numbers, discrete-memoryless-channel, channel-code-and-error-probability, random-coding-bound, mutual-information-of-a-channel, channel-capacity, capacity-of-symmetric-channels]
 sources:
   - ref: infotheo-rocq-formalization
-    loc: "information_theory/channel_coding_direct.v:673–679, 810–815"
+    loc: "information_theory/channel_coding_direct.v:673–679, 810–815; information_theory/channel_code.v:117–119"
     checked: original
-    note: "출처의 정리(810줄)는 용량보다 작은 전송률과 양수 epsilon 마다 그 전송률이고 평균 오류 확률이 epsilon 보다 작은 채널 부호가 어떤 n, M 에서 있다는 꼴이다. 이 항목의 (2)는 문턱 이상인 모든 n 과 exp(nR) 이하인 모든 M 에서 말한다. 출처의 전송률은 자연수의 로그(밑 2)를 자연수로 나눈 꼴의 수로 한정되어 있고(channel_code.v:117–119), 이 항목은 아무 실수 R ≥ 0 을 놓고 M 을 부등식으로 둔다. 증명의 얼개는 같다. 출처도 상호정보량이 전송률보다 큰 입력 분포를 잡고 부호책에 걸친 평균을 어림한다. 출처는 결합 전형 집합으로 복호하고, 이 항목은 무작위 부호책의 오류 어림의 문턱 복호에 약한 큰 수의 법칙을 쓴다."
+    note: "출처의 정리(810줄)는 용량보다 작은 전송률과 양수 epsilon 마다 그 전송률이고 평균 오류 확률이 epsilon 보다 작은 채널 부호가 어떤 n, M 에서 있다는 꼴이다. 이 항목의 (2)는 문턱 이상인 모든 n 과 exp(nR) 이하인 모든 M 에서 말한다. 출처의 전송률은 자연수의 로그(밑 2)를 자연수로 나눈 꼴의 수로 한정되어 있고(channel_code.v:117–119), 이 항목은 아무 실수 R ≥ 0 을 놓고 M 을 부등식으로 둔다. 출처의 증명에서 메시지의 개수는 2 의 rn 제곱을 넘지 않는 가장 큰 정수이다(channel_coding_direct.v:677). 증명의 얼개는 같다. 출처도 상호정보량이 전송률보다 큰 입력 분포를 잡고 부호책에 걸친 평균을 어림한다. 출처는 결합 전형 집합으로 복호하고, 이 항목은 무작위 부호책의 오류 어림의 문턱 복호에 약한 큰 수의 법칙을 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
