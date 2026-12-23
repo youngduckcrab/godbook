@@ -55,6 +55,7 @@
 - **네 제곱수의 정리가 둘이다**: `four-square-theorem`(라그랑주. **존재**)과 모듈러 형식 입문의 `jacobi-four-square-theorem`(**방법의 개수** r₄(n), 그 (4)가 존재도 준다). 증명이 서로 독립이고 **서로 쓰지 않는다**. "라그랑주 정리"(군의 위수), 연분수의 라그랑주 정리와도 다르다.
 - **유한 사영평면의 위수** n(≥ 2)은 직선 하나의 점의 개수에서 1 을 뺀 수이고 **군이나 원소의 위수가 아니다**. **위상수학의 사영평면** 𝕊²/∼(`circle-with-a-disk-attached`), 단체 호몰로지의 사영평면 모양 복합체 P, 타원곡선 입문이 두지 않은 체 위의 사영평면(점을 유한 개로 한정하지 않는다)과 다른 말이므로 "유한"을 떼지 않는다. "점"과 "직선"은 집합의 원소의 이름이다. "파노 평면"이라는 이름은 출처를 확인하지 못해 쓰지 않는다.
 - **ℝ 에서 거짓인 것**: 4단원의 앞 항목은 K 를 ℝ 와 ℚ_p 에 걸쳐 두지만 다음은 **ℚ_p 에서만** 성립한다 — `values-of-binary-forms-over-p-adic-numbers` (3)(iii)(두 종류 이상을 나타낸다), `five-variables-over-p-adic-numbers` 전체, `isotropy-over-p-adic-numbers-by-invariants` (1)(v), (2), (3)(iv), (4), `classification-over-p-adic-numbers` (1), (2), `which-invariants-occur-over-p-adic-numbers` (2). ℝ 에서는 하세 불변량과 행렬식이 이차형식을 정하지 않는다(𝗊[1, 1, 1, 1] 과 𝗊[−1, −1, −1, −1]): 관성지수로 나눈다. ℝ 와 ℚ_p 를 함께 다루는 증명에서는 이 번호들을 ℚ_p 쪽에만 인용한다.
+- 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: "힐베르트의 보조정리"(`hilbert-lemma-on-exponential-sums`)는 지수함수의 값의 합이 0 이 아니라는 것이고 힐베르트 기호와 상관없다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -62,6 +62,7 @@ p진수 입문 강의 전체에서 지킨 것: **받아들이는 사실을 새�
 - **네 종류/여덟 종류**는 이차형식 강의의 **"ℚ_p 에서 같은 종류"**와 대표의 집합 R 이 같은 분류이다. 그 강의의 "모든 곳"도 여기의 "모든 곳에서"와 같은 뜻이다.
 - **절댓값의 곱 공식**(`product-formula-for-absolute-values`)은 "값이 1 이 아닌 소수를 모두 품는 유한 열"의 곱으로 진술하고 무한 곱을 쓰지 않는다. 부분군의 곱 공식(`product-formula-for-subgroups`), 리 곱 공식, 힐베르트 기호의 곱 공식(`hilbert-product-formula`)과 다르다. **ℚ 의 동시 근사 정리**(`simultaneous-approximation-in-the-rationals`)는 정수론 3 의 디리클레 근사 정리와 다르다.
 - **이차 어림**은 `taylor-lemma-for-p-adic-polynomials` (1)의 등식이고 급수와 멱급수의 테일러 정리가 아니다.
+- 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: x_S 는 거기서 S ⊆ ℕ 가 정하는 리우빌 수(실수)이고(`liouville-numbers-are-equinumerous-with-reals`), 이 강의의 x_S(`p-adic-integers-are-uncountable`)는 p진 정수이다. "지수 μ 로 근사된다"의 지수는 p 의 지수가 아니다.
 
 ## 증명되어 번호로 인용하는 것
 
