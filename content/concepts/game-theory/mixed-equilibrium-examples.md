@@ -15,17 +15,21 @@ sources:
     checked: original
     note: "출처는 성 대결의 혼합 균형을 이득의 같음으로 구하고, 동전 맞추기에서 두 사람이 반씩 섞는 것이 균형임을 적는다. (1)과 (2)는 이 두 게임을 부등식으로 정한 꼴로 넓혀 혼합 내시 균형을 모두 구한다."
   - ref: knight-game-theory-course
-    loc: "Chapter 6 - Nash equilibria in mixed strategies, Example, Content/Chapter_06-Nash_Equilibria_in_mixed_strategies.md:144–170"
+    loc: "Chapter 6 - Nash equilibria in mixed strategies, Example, Content/Chapter_06-Nash_Equilibria_in_mixed_strategies.md:144–170; Homework 2, Homework/Homework_2.md:51–78"
     checked: original
-    note: "동전 맞추기의 균형을 이득의 같음으로 구한다. (2)에서 두 사람의 확률이 모두 반인 경우이다."
+    note: "동전 맞추기의 균형을 이득의 같음으로 구한다. (2)에서 두 사람의 확률이 모두 반인 경우이다. Homework 2 의 문제 5 는 페널티 킥 게임의 균형을 묻고, 행렬이 (2)의 꼴이다."
   - ref: bonanno-game-theory
-    loc: "5.E.5. Exercise 5.15, p.212; Exercise 5.10, p.209"
+    loc: "Appendix 5.E 의 Exercise 5.4, p.207, Exercise 5.5, p.207, Exercise 5.7, p.208, Exercise 5.10, p.209, Exercise 5.15, p.212"
     checked: original
-    note: "Exercise 5.15 는 n 명 가운데 한 사람이 물에 뛰어들면 되는 게임에서 순수 내시 균형, 모두 같은 혼합 전략을 쓰는 균형, 사람 수에 따라 구조될 확률이 어떻게 변하는지를 묻는다. (4)는 출처의 v 를 1 로 둔 같은 게임이다. Exercise 5.10 은 2 × 2 게임의 성분을 매개변수로 두고 균형을 묻는다."
+    note: "Exercise 5.15 는 n 명 가운데 한 사람이 물에 뛰어들면 되는 게임에서 순수 내시 균형, 모두 같은 혼합 전략을 쓰는 균형, 사람 수에 따라 구조될 확률이 어떻게 변하는지를 묻는다. (4)는 출처의 v 를 1 로 둔 같은 게임이다. Exercise 5.10 은 2 × 2 게임의 성분을 매개변수로 두고 균형을 묻는다. Exercise 5.4 와 5.7 은 순수 내시 균형 둘과 섞는 균형 하나를 갖는 2 × 2 게임을, Exercise 5.5 는 다른 2 × 2 게임의 혼합 내시 균형을 다룬다."
   - ref: de-jonge-automated-negotiation
-    loc: "5.3.4 Symmetric Games and Symmetric Equilibria, Table 5.2, p.148"
+    loc: "5.2.1 의 Table 5.1, p.131; 5.3.4 Symmetric Games and Symmetric Equilibria, Table 5.2, p.148"
     checked: original
     note: "가위바위보를 이기면 2, 비기면 1, 지면 0 으로 적은 표가 있다. (3)의 행렬은 그 표에서 1 을 뺀 것을 바위, 보, 가위의 차례로 적은 것이다."
+  - ref: roughgarden-barbados-lectures
+    loc: "1.1.2 Rock-Paper-Scissors, p.8; 1.1.3 Formalism, p.9; 1.1.4 The Minimax Theorem, p.11; 1.3 General Bimatrix Games, Example 1.13, p.19–20"
+    checked: original
+    note: "p.9 의 가위바위보 행렬은 (3)의 A 와 같고, p.11 은 고른 확률분포의 짝이 하나뿐인 최소최대 짝이라고 적는다. Example 1.13 은 (1)의 꼴의 게임에서 순수 균형 둘과 저마다 확률 2/3 으로 섞는 균형 하나를 든다. 섞는 균형의 이득이 작은 것은 예시 '조정 게임의 세 균형의 이득' 과 같은 현상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

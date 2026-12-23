@@ -11,21 +11,25 @@ summary: 두 사람의 자리를 바꾸어도 같은 게임에는 두 사람이 
 requires: [strategic-form-game, pure-nash-equilibrium, mixed-extension-of-a-game, mixed-nash-equilibrium-criterion, matrix-game, brouwer-for-compact-convex-sets, optimal-strategies-and-saddle-points, matrix, transpose, matrix-vector-product, standard-basis, componentwise-order-on-rn, sum-over-a-finite-set, finite-set, absolute-value, order-properties-of-reals, continuous-map, continuity-of-maps-into-rn, continuity-of-sum-and-product, continuity-agrees-with-analysis, composition-of-continuous-maps, subspace-and-continuity, subspace-topology, euclidean-metric-on-rn]
 sources:
   - ref: de-jonge-automated-negotiation
-    loc: "5.3.4 Symmetric Games and Symmetric Equilibria, Definition 5.3.5, p.147, Definition 5.3.6 과 Theorem 5.3.1, p.148"
+    loc: "5.3.4 Symmetric Games and Symmetric Equilibria, Definition 5.3.5, p.147, Definition 5.3.6 과 Theorem 5.3.1 과 그 뒤, p.148"
     checked: original
-    note: "출처는 두 사람 대칭 게임과 대칭인 내시 균형을 정의하고, 'Any finite symmetric game has a symmetric Nash equilibrium' 을 다른 문헌을 가리키며 진술만 한다. (3)이 그 진술이고, 증명은 이 항목이 내시의 존재 정리와 같은 방법으로 썼다. 첫째 확인 질문의 발상도 p.147 에 있다(출처는 가위바위보에서 한 사람의 전략 이름만 바꾸면 정의가 깨진다고 적는다). p.148 은 대칭인 균형에서 두 사람의 이득이 같다는 것도 적는다((1))."
+    note: "출처는 두 사람 대칭 게임과 대칭인 내시 균형을 정의하고, 'Any finite symmetric game has a symmetric Nash equilibrium' 을 다른 문헌을 가리키며 진술만 한다. (3)이 그 진술이고, 증명은 이 항목이 내시의 존재 정리와 같은 방법으로 썼다. 첫째 확인 질문의 발상도 p.147 에 있다(출처는 가위바위보에서 한 사람의 전략 이름만 바꾸면 정의가 깨진다고 적는다). p.148 은 대칭인 균형에서 두 사람의 이득이 같다는 것도 적는다((1)). 같은 쪽에서 대칭인 균형이 여럿일 수 있다고 하는데, 예시 '대칭인 균형이 여럿인 게임' 이 그런 게임이다."
   - ref: von-stengel-two-player-equilibria
-    loc: "Proposition 9 와 그 증명 뒤의 문단, p.18"
+    loc: "5 Lemke-Howson paths on polytopes, Proposition 9 와 그 증명 뒤의 문단, p.18"
     checked: original
     note: "출처는 행렬 C 와 그 전치행렬로 적은 게임을 대칭 게임이라 하고, 두 사람 게임의 균형을 대칭 게임의 대칭인 균형으로 옮기는 방법을 다룬다."
   - ref: knight-game-theory-course
-    loc: "Chapter 12 - Nash equilibrium and Evolutionary stable strategies, Example, Content/Chapter_12_Nash_equilibrium_and_Evolutionary_stable_strategies.md:150–169"
+    loc: "Chapter 12 - Nash equilibrium and Evolutionary stable strategies, Example, Content/Chapter_12_Nash_equilibrium_and_Evolutionary_stable_strategies.md:150–169; Homework 4, Homework/Homework_4.md:9–21, Homework/Solution_4.md:10–22"
     checked: original
-    note: "예시 '매와 비둘기' 의 행렬과 균형 v/c 가 이 예이다. 출처는 이득의 같음으로 균형을 구한다."
+    note: "예시 '매와 비둘기' 의 행렬과 균형 v/c 가 이 예이다. 출처는 이득의 같음으로 균형을 구한다. Homework 4 의 문제 1 의 첫 게임은 (4)의 꼴의 대칭 게임이고, 풀이가 두 사람의 전략이 다른 순수 균형 둘과 반씩 섞는 균형 하나를 적는다. 반례 '두 사람의 전략이 다른 균형' 과 같은 현상이다."
   - ref: conitzer-evolutionarily-stable
     loc: "1 Introduction, Example (Hawk-Dove game), p.2"
     checked: original
     note: "출처는 수로 적은 매와 비둘기 게임의 하나뿐인 대칭인 내시 균형을 든다. (4)는 이런 게임을 부등식으로 정한 꼴로 적은 것이다."
+  - ref: bonanno-game-theory
+    loc: "Appendix 5.E 의 Exercise 5.15 (b), p.212"
+    checked: original
+    note: "사람이 n 명인 게임에서 모든 사람이 같은 혼합 전략을 쓰는 내시 균형을 'symmetric mixed-strategy Nash equilibrium' 이라 하고 구하게 한다. (3)이 있다고 말하는 균형의 한 예이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

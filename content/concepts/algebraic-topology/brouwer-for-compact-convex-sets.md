@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "이 항목의 증명이 쓰는 공의 경우의 브라우어 고정점 정리이다. (1)은 공을 볼록집합으로 옮기는 사상과 합성해 이 정리에서 얻는다."
   - ref: bjorner-brouwer
-    loc: "1.2절, Theorem 1.4 뒤의 문단, p.8"
+    loc: "1.2 The Brouwer fixed point theorem, Theorem 1.4 의 증명 뒤의 마지막 문단, p.8"
     checked: original
     note: "출처는 브라우어 고정점 정리가 공과 위상동형인 정의역의 자기 사상에도 적용된다고 적는다. 이 항목의 (1)은 볼록집합이 공과 위상동형이라는 것을 쓰지 않고, 가장 가까운 점으로 보내는 사상을 써서 증명한다. 확인 질문 '볼록이 아닌 집합에는 고정점이 없는 연속함수가 늘 있을까요?' 의 답은 출처가 말하는 위상동형인 정의역의 경우이다."
   - ref: ivanov-alexander-sperner
@@ -29,7 +29,7 @@ sources:
   - ref: roughgarden-barbados-lectures
     loc: "2.3.1 Brouwer's Fixed-Point Theorem, Theorem 2.2 와 각주 6, p.25"
     checked: original
-    note: "Theorem 2.2 가 (1)의 꼴의 진술이다(공집합이 아니라는 말은 적혀 있지 않다). 각주 6 은 볼록, 유계, 닫힘, 연속을 하나씩 뺄 때의 예를 든다. 유계를 뺀 예 x + 1 은 (3)의 (i)에서 n = 1 인 경우와 같고, 볼록을 뺀 예는 원환의 회전, 닫힘을 뺀 예는 (0, 1] 위의 x/2 이다."
+    note: "Theorem 2.2 가 (1)의 꼴의 진술이다(공집합이 아니라는 말은 적혀 있지 않다). 각주 6 은 볼록, 유계, 닫힘, 연속을 하나씩 뺄 때의 예를 든다. 유계를 뺀 예 x + 1 은 (3)의 (i)에서 n = 1 인 경우와 같고, 볼록을 뺀 예는 원환의 회전, 닫힘을 뺀 예는 (0, 1] 위의 x/2 이다. 연속을 뺀 예는 [0, 1] 위의 (x + 1/2) mod 1 이고, 반례 '연속이 아닌 함수' 가 같은 구간의 다른 함수로 같은 현상을 보인다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

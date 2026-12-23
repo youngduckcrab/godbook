@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "제거 한 번은 p.5 의 restriction 사이의 관계이고, 끝 목록은 p.6 의 'outcome of IESDS' 이다. 출처의 관계는 빈 전략 집합도 허락한다. (4)와 (6)의 (i)이 Theorem 3.2 이고 출처는 증명을 Exercise 1 로 남긴다. (5)가 Theorem 3.4 이고 출처는 증명 대신 Gilboa 등과 Stegeman 의 1990년 문헌을 든다. (7)의 (i)은 Theorem 3.6 의 (i)이고 증명은 Exercise 2 로 남아 있다. 이 항목의 증명은 이 사이트가 썼다. 약한 지배로 지울 때 내시 균형을 잃는 예가 p.8 에, 차례에 따라 끝이 달라지는 예가 p.9 에 있다. (7)의 (ii)의 게임은 두 사람 모두 전략 1 이 전략 2 를 약하게 지배하는 2 × 2 게임이라는 점에서 p.4 의 표와 같은 꼴이고 수가 다르다. 반례 '한 구간을 전략의 집합으로 할 때' 는 Example 3.5 와 같은 현상을 한 사람 게임으로 보인다. 예시 '전략을 하나씩 네 번 지우는 과정' 은 p.5 의 3 × 3 게임의 제거와 같은 종류이다. 반례 '지울 전략이 없는데 순수 내시 균형이 하나인 게임' 의 행렬은 p.8 의 게임처럼 순수 내시 균형이 없는 2 × 2 게임에 전략을 하나씩 더한 꼴이다."
   - ref: bonanno-game-theory
-    loc: "1.5절, 1.5.1 IDSDS, p.28–29, Remark 1.5, p.29; 1.5.1 IDWDS, p.30–31, Definition 1.8, p.31; Exercise 1.10, p.47, Exercise 1.11, p.48"
+    loc: "1.5절, 1.5.1 IDSDS, p.28–29, Remark 1.5, p.29; 1.5.1 IDWDS, p.30–31, Definition 1.8, p.31; 1.6절, p.34; Exercise 1.10, p.47, Exercise 1.11, 1.13, p.48"
     checked: original
-    note: "출처는 단계마다 강하게 지배되는 전략을 모두 지우는 과정을 IDSDS 라 부르고, 유한 게임이므로 유한 번 만에 끝난다고 적는다. 차례와 무관하다는 (5)가 Remark 1.5 에 진술되어 있다. 약하게 지배되는 전략도 지울 때 차례에 따라 끝이 달라지는 4 × 2 게임이 p.30–31 에 있고, 그 때문에 Definition 1.8 은 단계마다 모두 지우게 정한다. Exercise 1.11 은 3 × 3 게임에서 되풀이 제거를 하는 문제이고 예시 '전략을 하나씩 네 번 지우는 과정' 과 같은 종류이다. 소절 번호 1.5.1 은 출처에 두 번 나온다."
+    note: "출처는 단계마다 강하게 지배되는 전략을 모두 지우는 과정을 IDSDS 라 부르고, 유한 게임이므로 유한 번 만에 끝난다고 적는다. 차례와 무관하다는 (5)가 Remark 1.5 에 진술되어 있다. 약하게 지배되는 전략도 지울 때 차례에 따라 끝이 달라지는 4 × 2 게임이 p.30–31 에 있고, 그 때문에 Definition 1.8 은 단계마다 모두 지우게 정한다. Exercise 1.10, 1.11, 1.13 은 주어진 게임에서 되풀이 제거를 하는 문제이다. 그 가운데 Exercise 1.11 은 3 × 3 게임이고 예시 '전략을 하나씩 네 번 지우는 과정' 과 같은 종류이다. 되풀이 제거로 프로필 하나가 남으면 그것이 내시 균형이라는 말이 p.34 에 있다((6)의 (i)). 소절 번호 1.5.1 은 출처에 두 번 나온다."
   - ref: knight-game-theory-course
-    loc: "Chapter 3 - Dominance, Content/Chapter_03-Dominance.md:99–128"
+    loc: "Chapter 3 - Dominance, Content/Chapter_03-Dominance.md:99–128; Homework 1, Homework/Homework_1.md:24–50"
     checked: original
-    note: "2 × 3 게임에서 지배되는 전략을 차례로 지우는 예가 둘 있다. 첫 예는 강한 지배만으로 세 번 만에 프로필 하나가 남고, 예시 '전략을 하나씩 네 번 지우는 과정' 이 같은 종류이다. 둘째 예는 약한 지배도 쓴다."
+    note: "2 × 3 게임에서 지배되는 전략을 차례로 지우는 예가 둘 있다. 첫 예는 강한 지배만으로 세 번 만에 프로필 하나가 남고, 예시 '전략을 하나씩 네 번 지우는 과정' 이 같은 종류이다. 둘째 예는 약한 지배도 쓴다. Homework 1 의 문제 3 은 네 게임에서 지배되는 전략을 차례로 지우게 하고, 이 방법으로 다룰 수 없는 게임이 언제 나오는지를 묻는다."
+  - ref: apt-simon-extensive-games
+    loc: "2 Preliminaries on strategic games, p.6"
+    checked: original
+    note: "약하게 지배되는 전략을 되풀이해 지우는 IEWDS 를 정의하고, 유한 게임이 그것으로 풀리면 남은 프로필이 모두 처음 게임의 내시 균형이라는 것을 'that we shall not prove' 라며 진술한다. (7)의 (i)과 같은 종류의 사실이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

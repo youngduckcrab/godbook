@@ -18,6 +18,10 @@ sources:
     loc: "Chapter 17 - Routing Games, Content/Chapter_17_Routing_games.md:26–41, 101–113; Chapter 18 - Connection between Optimal and Nash Flows, Content/Chapter_18_Connection_between_optimal_and_nash_flows.md:27–35, 102–114"
     checked: original
     note: "출처의 'routing game' 은 나눌 수 있는 양이 그래프의 변을 따라 흐르는 모형이고, 사람의 수가 유한한 이 항목의 게임과 다르다. (3)의 합의 자리에 적분이 있는 'potential function' 이 있고, (5)의 식과 같은 꼴로 비용의 합을 변마다 모은 식이 17장 113행에 있다. 내시 흐름에서의 비용의 합이 가장 작은 값보다 큰 현상을 출처는 Braess 의 예로 보인다."
+  - ref: apt-simon-extensive-games
+    loc: "2 Preliminaries on strategic games, 각주 2, p.5"
+    checked: original
+    note: "이득이 늘게 바꾸는 열이 늘 유한하게 끝나는 성질(FIP)을 갖는 게임의 예로 'congestion games' 를 다른 문헌을 가리키며 든다. (4)에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

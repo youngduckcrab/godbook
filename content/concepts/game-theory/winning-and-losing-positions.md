@@ -13,11 +13,11 @@ sources:
   - ref: fenner-rogers-poset-games
     loc: "1.1절 Poset games, p.2 의 마지막 문단과 p.3 의 첫 문단"
     checked: original
-    note: "출처는 부분순서집합의 게임에서 첫 사람이 이기는 방법을 가진 것을 ∃-game 이나 winning position, 둘째 사람이 가진 것을 ∀-game 이나 losing position 이라 하고, 'P is an ∃-game iff there exists x ∈ P such that Px is a ∀-game.' 와 '(iff, for all x ∈ P , Px is an ∃-game)' 를 귀납적 정의로 적는다. (1)과 (2)이다. 조합 게임의 문헌에서 각각 N-game, P-game 이라 부르는 일이 많다는 말도 거기 있다. 'one of the two players (but clearly not both!) must have a winning strategy' 가 (4)의 내용이고, 유한 번 만에 끝난다는 것을 까닭으로 든다."
+    note: "출처는 부분순서집합의 게임에서 첫 사람이 이기는 방법을 가진 것을 ∃-game 이나 winning position, 둘째 사람이 가진 것을 ∀-game 이나 losing position 이라 하고, 'P is an ∃-game iff there exists x ∈ P such that Px is a ∀-game.' 와 '(iff, for all x ∈ P , Px is an ∃-game)' 를 귀납적 정의로 적는다. (1)과 (2)이다. 조합 게임의 문헌에서 각각 N-game, P-game 이라 부르는 일이 많다는 말도 거기 있다. 'one of the two players (but clearly not both!) must have a winning strategy' 가 (4)의 내용이고, 유한 번 만에 끝난다는 것을 까닭으로 든다. 둘째 확인 질문이 그 괄호 안의 말을 묻는다."
   - ref: bonanno-game-theory
-    loc: "2.5절 Perfect-information games with two players, Example 2.2 p.81–82; 부록 2.E.5 Exercise 2.11 p.88, Exercise 2.12 p.88–89; 부록 2.S 의 해답 p.103"
+    loc: "2.5절 Perfect-information games with two players, Example 2.2 p.81–82; 부록 2.E.5 Exercise 2.11 p.88, Exercise 2.12 p.88–89; 부록 2.S 의 해답 p.103–104; 부록 3.E 의 Exercise 3.14, Scenario 4 (f) p.138"
     checked: original
-    note: "Example 2.2 는 1 부터 10 까지의 수를 번갈아 불러 합을 100 이상으로 만든 사람이 이기는 게임이다. 출처의 losing position 은 89, 78, …, 1 이고, 남은 수로 보면 (5)에서 k = 10 인 경우와 같은 셈이다. Exercise 2.11 은 1 부터 7 까지와 48 로, k = 7 인 경우이다. Exercise 2.12 는 격자 위의 동전을 옮기는 게임이고 해답이 칸마다 W 와 L 을 적는다. '격자 위의 말'과 같은 발상이다."
+    note: "Example 2.2 는 1 부터 10 까지의 수를 번갈아 불러 합을 100 이상으로 만든 사람이 이기는 게임이다. 출처의 losing position 은 89, 78, …, 1 이고, 남은 수로 보면 (5)에서 k = 10 인 경우와 같은 셈이다. Exercise 2.11 은 1 부터 7 까지와 48 로, k = 7 인 경우이다. Exercise 2.12 는 격자 위의 동전을 옮기는 게임이고 해답이 칸마다 W 와 L 을 적는다. '격자 위의 말'과 같은 발상이다. Exercise 3.14 의 Scenario 4 는 1, 2, 3 가운데 하나를 번갈아 골라 합을 40 으로 만든 사람이 이기는 게임이다. 남은 수로 보면 k = 3 인 경우이고, '성냥개비 21개'와 같은 규칙이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -13,11 +13,15 @@ sources:
   - ref: bilo-rosenthal-potential
     loc: "2 Preliminaries 의 'Improving moves, potential function and pure Nash equilibria', p.5"
     checked: original
-    note: "출처는 혼잡 게임에서만, 비용을 작게 하는 부호로 'exact potential function' 과 'improving move' 를 정의한다. 이 항목은 같은 식을 아무 전략형 게임의 이득에 대하여 쓴다. (2)와 (4)에 해당하는 것, 곧 개선이 정확히 퍼텐셜이 변하는 때이고 상태의 개수가 유한이므로 가장 긴 개선의 열이 퍼텐셜의 국소 최소에서 끝난다는 것이 같은 쪽에 짧게 적혀 있다. 증명은 이 사이트가 썼다."
+    note: "출처는 혼잡 게임에서만, 비용을 작게 하는 부호로 'exact potential function' 과 'improving move' 를 정의한다. 이 항목은 같은 식을 아무 전략형 게임의 이득에 대하여 쓴다. (2)와 (4)에 해당하는 것, 곧 개선이 정확히 퍼텐셜이 변하는 때이고 상태의 개수가 유한이므로 더 늘릴 수 없는(maximal) 개선의 열이 퍼텐셜의 국소 최소에서 끝난다는 것이 같은 쪽에 짧게 적혀 있다. 증명은 이 사이트가 썼다."
   - ref: knight-game-theory-course
     loc: "Chapter 18 - Connection between Optimal and Nash Flows, Content/Chapter_18_Connection_between_optimal_and_nash_flows.md:25–56"
     checked: original
     note: "출처의 'potential function' 은 연속인 흐름의 모형에서 적분으로 정한 함수이고 이 항목의 퍼텐셜과 정의가 다르다. 함수 하나의 최소를 찾아 내시 흐름을 얻는다는 점이 (1)과 닮았다."
+  - ref: apt-simon-extensive-games
+    loc: "2 Preliminaries on strategic games, p.5"
+    checked: original
+    note: "한 사람씩 이득이 늘게 바꾸어 가는 프로필의 열을 'improvement sequence', 더 늘릴 수 없는 것을 'improvement path' 라 하고, 모든 improvement path 가 유한한 성질을 'finite improvement property' 라 한다. 유한한 improvement path 의 마지막이 내시 균형이라는 말도 거기 있다. 반례 '개선 열이 늘 끝나지만 퍼텐셜이 없는 게임' 은 이 성질을 갖는 게임이다. 출처의 'weak potential' 은 내시 균형이 아닌 프로필마다, 바꾸는 사람의 이득과 함수의 값이 함께 커지는 바꾸기가 있다는 조건이고, 이 항목의 퍼텐셜과 다르다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

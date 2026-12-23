@@ -13,11 +13,11 @@ sources:
   - ref: bonanno-game-theory
     loc: "2.5절 Perfect-information games with two players, Theorem 2.2 p.82, Theorem 2.3 p.83"
     checked: original
-    note: "Theorem 2.2 는 결과가 둘뿐인 게임에서 한 사람이 이기는 전략을 갖는다는 것으로 (5)이고, Theorem 2.3 은 비김이 있는 게임이 세 갈래 가운데 하나에 든다는 것으로 (4)이다. 증명은 뒤에서부터 이득을 매기는 알고리즘으로 개요를 적으며, Theorem 2.2 앞에 'Although we will not give a detailed proof' 라는 말이 있다. (1)의 V 를 정하는 식이 그 알고리즘이다."
+    note: "Theorem 2.2 는 결과가 둘뿐인 게임에서 한 사람이 이기는 전략을 갖는다는 것으로 (5)이고, Theorem 2.3 은 비김이 있는 게임이 세 갈래 가운데 하나에 든다는 것으로 (4)이다. 증명은 뒤에서부터 이득을 매기는 알고리즘으로 개요를 적으며, Theorem 2.2 뒤에 'Although we will not give a detailed proof' 라는 말이 있다. (1)의 V 를 정하는 식이 그 알고리즘이다."
   - ref: apt-simon-extensive-games
-    loc: "10절 Win or lose and chess-like games, Theorem 21 p.36–37, Theorem 22 와 그 뒤 문단 p.37"
+    loc: "10절 Win or lose and chess-like games, Theorem 21 p.36–37, Theorem 22 와 그 뒤 문단 p.37; 4절의 Figure 2 p.10"
     checked: original
-    note: "Theorem 21 은 (5)에, Theorem 22 는 (4)에 해당한다. 출처는 나무의 꼭짓점 수에 대한 귀납으로 Theorem 21 을 증명하고 'Note that we did not assume that the players alternate their moves.' 라고 덧붙인다. Theorem 22 는 비김을 한 번은 이김으로, 한 번은 짐으로 바꾼 두 게임에 Theorem 21 을 써서 얻는다. '비김을 짐으로 바꾸기'가 같은 발상이다. 역사에 관한 말은 p.37 의 Theorem 22 뒤 문단이다."
+    note: "Theorem 21 은 (5)에, Theorem 22 는 (4)에 해당한다. 출처는 나무의 꼭짓점 수에 대한 귀납으로 Theorem 21 을 증명하고 'Note that we did not assume that the players alternate their moves.' 라고 덧붙인다. Theorem 22 는 비김을 한 번은 이김으로, 한 번은 짐으로 바꾼 두 게임에 Theorem 21 을 써서 얻는다. '비김을 짐으로 바꾸기'가 같은 발상이다. 역사에 관한 말은 p.37 의 Theorem 22 뒤 문단이다. p.36 은 'The Matching Pennies game shows that in strategic win or lose games winning strategies may not exist.' 라고 적는다. 반례 '수를 동시에 내는 게임'과 같은 현상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

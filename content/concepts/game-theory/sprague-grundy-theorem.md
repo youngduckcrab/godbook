@@ -11,13 +11,13 @@ requires: [finite-position-game, winning-and-losing-positions, nim-addition, gru
 proof: full
 sources:
   - ref: fenner-rogers-poset-games
-    loc: "2.5절 Impartial games and Sprague-Grundy theory, 첫 부분 p.16, 동치의 정의 p.17, Theorem 2.28 과 증명 p.18–19, Corollary 2.29 와 그 뒤 문단 p.19"
+    loc: "1.1절, Definition 1.2 p.3; 2.3절의 Definition 2.6 p.9; 2.5절 Impartial games and Sprague-Grundy theory, 첫 부분 p.16, 동치의 정의 p.17, Theorem 2.28 과 증명 p.18–19, Corollary 2.29 와 그 뒤 문단 p.19"
     checked: original
-    note: "Theorem 2.28 은 두 게임의 합에 대한 (2)이고, 증명은 합의 그런디 수보다 작은 수로 가는 수를 이진 자리로 찾는다. 이 항목은 여러 게임을 한꺼번에 다루고 그 자리의 셈을 님 합의 (4)에 맡긴다. 출처는 두 게임의 합이 지는 위치인 것을 두 게임이 equivalent 라고 정의하고, Corollary 2.29 에서 그런디 수가 같은 것과 같다고 한다. (4)의 (i)이다. 이 항목은 동치라는 말을 정의하지 않는다. 출처는 이론을 R. P. Sprague 와 P. M. Grundy 가 세웠다고 적는다."
+    note: "Theorem 2.28 은 두 게임의 합에 대한 (2)이고, 증명은 합의 그런디 수보다 작은 수로 가는 수를 이진 자리로 찾는다. 이 항목은 여러 게임을 한꺼번에 다루고 그 자리의 셈을 님 합의 (4)에 맡긴다. 출처는 두 게임의 합이 지는 위치인 것을 두 게임이 equivalent 라고 정의하고, Corollary 2.29 에서 그런디 수가 같은 것과 같다고 한다. (4)의 (i)이다. 그 뒤의 'every game is equivalent to a single NIM stack' 은 (4)의 (ii)에 해당한다. 두 게임의 합은 Definition 1.2 와 2.6 에서 정의한다. 이 항목은 동치라는 말을 정의하지 않는다. 출처는 이론을 R. P. Sprague 와 P. M. Grundy 가 세웠다고 적는다."
   - ref: combinatorial-games-lean
-    loc: "CombinatorialGames/Game/Impartial/Grundy.lean:80–100 (grundyFor_add), 137–150 (nim_grundy_equiv), 185–187 (grundy_add)"
+    loc: "CombinatorialGames/Game/Impartial/Grundy.lean:80–100 (grundyFor_add), 137–150 (nim_grundy_equiv), 152–164 (grundy_eq_iff_equiv_nim, grundy_eq_iff_equiv), 185–187 (grundy_add)"
     checked: original
-    note: "grundyFor_add 와 grundy_add 는 두 게임의 합에 대한 (2)이고, nim_grundy_equiv 는 위치가 그 그런디 수만큼의 님 더미와 동치라는 것으로 (4)의 (ii)에 해당한다. 출처의 게임은 유한하지 않을 수 있고 값이 서수이다."
+    note: "grundyFor_add 와 grundy_add 는 두 게임의 합에 대한 (2)이고, nim_grundy_equiv 는 위치가 그 그런디 수만큼의 님 더미와 동치라는 것으로 (4)의 (ii)에 해당한다. grundy_eq_iff_equiv 는 그런디 수가 같은 것과 동치인 것이 같은 말이라는 것으로 (4)의 (i)이다. 출처의 게임은 유한하지 않을 수 있고 값이 서수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

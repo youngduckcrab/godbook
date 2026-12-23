@@ -10,21 +10,25 @@ summary: 남의 전략을 고정했을 때 자기 이득을 가장 크게 하는
 requires: [real-order-axioms, order-properties-of-reals, finite-set, image-of-finite-set, maximum-of-finite-set, matrix, standard-basis, matrix-game, optimal-strategies-and-saddle-points, strategic-form-game]
 sources:
   - ref: apt-strategic-games
-    loc: "2 Basic concepts, p.2–3"
+    loc: "2 Basic concepts, p.2–3; 5.3 Rationalizability, Example 5.8, p.17–18"
     checked: original
-    note: "최적 대응(best response)과 내시 균형의 정의가 p.3 에 있다. 출처는 순수 전략만 다루는 동안 'Nash equilibrium' 이라 부르고, 이 항목은 순수 내시 균형이라 한다. (7)과 같은 현상의 예로 출처는 p.2 의 'Matching Pennies' 와 'Battle of the Sexes' 를 든다(p.3). (7)의 (i)의 행렬은 출처의 'Matching Pennies' 와 같고 (ii)의 행렬은 다르다."
+    note: "최적 대응(best response)과 내시 균형의 정의가 p.3 에 있다. 출처는 순수 전략만 다루는 동안 'Nash equilibrium' 이라 부르고, 이 항목은 순수 내시 균형이라 한다. (7)과 같은 현상의 예로 출처는 p.2 의 'Matching Pennies' 와 'Battle of the Sexes' 를 든다(p.3). (7)의 (i)의 행렬은 출처의 'Matching Pennies' 와 같고 (ii)의 행렬은 다르다. Example 5.8 은 상대의 전략에 따라 최적 대응이 없는 무한 게임이고, 반례 '가장 큰 이득이 없는 전략의 집합' 이 같은 현상을 한 사람 게임으로 보인다."
   - ref: bonanno-game-theory
-    loc: "1.6절, Definition 1.9, p.32, Definition 1.10, Definition 1.11, Remark 1.6, p.34; p.36; 1.7절, Example 1.2, p.37"
+    loc: "1.6절, Definition 1.9, p.32, Definition 1.10, Definition 1.11, Remark 1.6, p.34; p.33–34, p.36; 1.7절, Example 1.2, p.37, p.38–39"
     checked: original
-    note: "Definition 1.10 이 내시 균형, Definition 1.11 이 최적 대응(best reply, best response)이고, 둘의 관계인 (1)의 (i)이 Remark 1.6 이다. 열마다 사람 1 의 가장 큰 이득에, 행마다 사람 2 의 가장 큰 이득에 밑줄을 그어 균형을 찾는 방법이 p.34 에 있다. p.36 은 'Matching Penny game' 을 내시 균형이 없는 게임의 예로 든다. 전략의 집합이 무한한 게임의 내시 균형을 1.7절이 다룬다. 두 전략의 집합이 0 이상인 실수 전체이고 이득이 이차식인 게임의 균형을 구하는 예가 p.38–39 에 있고, 예시 '전략의 집합이 구간인 게임의 순수 내시 균형' 이 같은 종류의 게임을 다룬다. 출처는 미분으로, 예시는 완전제곱으로 최적 대응을 구한다. 3 × 3 표에서 균형을 찾는 예가 p.33–34 에 있고 예시 '행이 셋이고 열이 셋인 게임' 이 같은 종류이다."
+    note: "Definition 1.10 이 내시 균형, Definition 1.11 이 최적 대응(best reply, best response)이고, 둘의 관계인 (1)의 (i)이 Remark 1.6 이다. 열마다 사람 1 의 가장 큰 이득에, 행마다 사람 2 의 가장 큰 이득에 밑줄을 그어 균형을 찾는 방법이 p.34 에 있다. p.36 은 'Matching Penny game' 을 내시 균형이 없는 게임의 예로 든다. 전략의 집합이 무한한 게임의 내시 균형을 1.7절이 다룬다. Example 1.2 는 두 사람이 1 이상인 실수를 적는 게임이고 균형이 (1, 1) 하나이다. 두 전략의 집합이 0 이상인 실수 전체이고 이득이 이차식인 게임의 균형을 구하는 예가 p.38–39 에 있고, 예시 '전략의 집합이 구간인 게임의 순수 내시 균형' 이 같은 종류의 게임을 다룬다. 출처는 미분으로, 예시는 완전제곱으로 최적 대응을 구한다. 3 × 3 표에서 균형을 찾는 예가 p.33–34 에 있고 예시 '행이 셋이고 열이 셋인 게임' 이 같은 종류이다."
   - ref: knight-game-theory-course
-    loc: "Chapter 4 - Best Responses, Definition of a best response, Content/Chapter_04-Best_Responses.md:25–31; Chapter 5 - Nash equilibria in pure strategies, Definition of Nash equilibria, Content/Chapter_05-Nash_Equilibria_in_pure_strategies.md:27–41"
+    loc: "Chapter 4 - Best Responses, Definition of a best response, Content/Chapter_04-Best_Responses.md:26–32; Chapter 5 - Nash equilibria in pure strategies, Definition of Nash equilibria, Content/Chapter_05-Nash_Equilibria_in_pure_strategies.md:27–41; Homework 2, Homework/Homework_2.md:9–25"
     checked: original
-    note: "최적 대응과 내시 균형의 정의가 있다. 두 사람 게임에서 이득에 밑줄을 그어 균형을 찾는 예가 뒤의 줄 43–67 에 있다. 확인 질문 '표에서 순수 내시 균형을 빠짐없이 찾는 방법은?' 이 같은 방법을 쓴다. 이득이 이차식인 두 사람 게임(Duopoly game)이 줄 69–131 에 있다."
+    note: "최적 대응과 내시 균형의 정의가 있다. 두 사람 게임에서 이득에 밑줄을 그어 균형을 찾는 예가 뒤의 줄 43–67 에 있다. 확인 질문 '표에서 순수 내시 균형을 빠짐없이 찾는 방법은?' 이 같은 방법을 쓴다. 이득이 이차식인 두 사람 게임(Duopoly game)이 줄 69–131 에 있다. Homework 2 의 문제 1 은 2 × 3, 3 × 3, 2 × 2 게임의 순수 내시 균형을 찾는 문제이고, 예시 '행이 셋이고 열이 셋인 게임' 과 같은 종류이다."
   - ref: apt-simon-extensive-games
-    loc: "3 Preliminaries on strictly competitive games, Lemma 3, p.7–8, Theorem 4, p.8"
+    loc: "2 Preliminaries on strategic games, p.4–5; 3 Preliminaries on strictly competitive games, Lemma 3, p.7–8, Theorem 4, p.8"
     checked: original
-    note: "Theorem 4 는 영합 게임을 품는 더 넓은 두 사람 게임(strictly competitive)에서, 내시 균형의 이득이 두 사람 저마다의 'maxmin' 값과 같다는 정리이다. (6)의 (i)에서 이득이 하나로 정해진다는 부분이 두 사람 영합 게임에서 이 정리로도 나온다. 이 항목은 부등식을 이어 직접 보인다."
+    note: "p.4 는 최적 대응과 '(pure) Nash equilibrium' 을 정의하고, p.5 는 동전 맞추기에 균형이 없다고 적는다. Theorem 4 는 영합 게임을 품는 더 넓은 두 사람 게임(strictly competitive)에서, 내시 균형의 이득이 두 사람 저마다의 'maxmin' 값과 같다는 정리이다. (6)의 (i)에서 이득이 하나로 정해진다는 부분이 두 사람 영합 게임에서 이 정리로도 나온다. 이 항목은 부등식을 이어 직접 보인다."
+  - ref: de-jonge-automated-negotiation
+    loc: "5.2.3 Pure Nash Equilibria, Definition 5.2.2, p.133, Definition 5.2.3, p.134; 5.2.4 The Prisoner’s Dilemma, p.137–138; 5.2.5 Multiple Pure Nash Equilibria, p.138"
+    checked: original
+    note: "두 사람 게임에서 최적 대응의 집합 BR 과 순수 내시 균형을 정의한다. p.137–138 은 죄수의 딜레마의 균형에서 두 사람이 함께 바꾸면(bilateral deviation) 둘 다 이득이 늘지만 내시 균형의 정의는 그런 바꾸기를 따지지 않는다고 적는다. 둘째 확인 질문이 같은 것을 묻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

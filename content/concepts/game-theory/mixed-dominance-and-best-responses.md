@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "p.14 의 'strictly dominated by a mixed strategy' 가 이 항목의 혼합 지배이고, 순수 전략으로는 강하게 지배되지 않지만 반씩 섞은 것으로 지배되는 3 × 2 게임의 예가 있다((1)의 (iii)과 같은 발상). Theorem 5.9 (i)가 (6)의 뜻이고, 출처는 분리 초평면 정리로 증명한다. 이 항목은 행렬 게임의 최소최대 정리로 증명한다. p.17 은 상대들의 전략의 짝 전체 위의 확률분포를 'correlated beliefs' 라 부른다. (5)의 q 가 그것이다."
   - ref: bonanno-game-theory
-    loc: "5.4절, Table 5.8 과 Theorem 5.3, p.201, Definition 5.6 앞의 문단, p.202, Remark 5.5, p.204; Exercise 5.13, 5.14, p.210–211"
+    loc: "5.3절, p.199; 5.4절, Table 5.8 과 Theorem 5.3, p.201, Definition 5.6 과 그 앞의 문단, p.202, Remark 5.5, p.204; Exercise 5.13, 5.14, p.210–211"
     checked: original
     note: "Theorem 5.3 은 두 사람 게임에서 (6)을 진술한다(증명은 없다). 출처는 'When the number of players is 3 or more' 일 때 미묘한 점이 있다며 Exercise 5.14 를 가리킨다. (7)은 그 연습문제와 같은 발상이다. 게임은 다르고, 출처는 넓이의 그림을 그려 답하게 하고 이 항목은 식으로 계산한다. 예시 '혼합 지배의 경계에 있는 행' 은 p.199 에서 세 순수 전략의 이득을 상대의 확률의 함수로 견주는 것과 같은 방법이다. 첫째 확인 질문은 Exercise 5.13 과 같은 발상이다. 출처는 지배되는 전략을 되풀이해 지우고 남은 두 전략에 대하여 묻는다."
   - ref: knight-game-theory-course
-    loc: "Chapter 4 - Best Responses, Theorem of equality in 2 player games 와 Theorem of inclusion in N player games, Content/Chapter_04-Best_Responses.md:168–187"
+    loc: "Chapter 3 - Dominance, Content/Chapter_03-Dominance.md:40–47; Chapter 4 - Best Responses, Content/Chapter_04-Best_Responses.md:102–166, Theorem of equality in 2 player games 와 Theorem of inclusion in N player games, Content/Chapter_04-Best_Responses.md:168–187; Homework 1, Homework/Homework_1.md:56–74"
     checked: original
-    note: "출처는 두 정리를 증명 없이 적는다. 앞의 것이 (6), 뒤의 것이 (3)의 (i)에 해당한다."
+    note: "출처는 두 정리를 증명 없이 적는다. 앞의 것이 (6), 뒤의 것이 (3)의 (i)에 해당한다. 3장은 혼합 전략으로 강하게 지배된다는 것을 정의하고, 4장의 줄 102–166 은 최적 대응이 되는 전략의 집합과 지배되지 않는 전략의 집합을 정의한다. Homework 1 의 문제 6 은 2 × 2 게임에서 (6)을 증명하는 문제이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

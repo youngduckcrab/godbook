@@ -11,9 +11,9 @@ requires: [finite-position-game, winning-and-losing-positions, partial-order, bo
 proof: full
 sources:
   - ref: fenner-rogers-poset-games
-    loc: "1.1절 Poset games, Definition 1.1 p.2; 1.1.1절 More examples, Chomp 와 Divisors p.4–5; 1.3절 Strategy stealing, 관절점의 정의 p.5, Fact 1.6 과 그 뒤 문단 p.6"
+    loc: "1.1절 Poset games, Definition 1.1 p.2; 1.1.1절 More examples, Chomp 와 Divisors p.4–5, A_n p.3; 1.2절의 Fact 1.5 p.5; 1.3절 Strategy stealing, 관절점의 정의 p.5, Fact 1.6 과 그 뒤 문단 p.6"
     checked: original
-    note: "Definition 1.1 의 규칙은 이 항목의 게임과 같다. 출처는 다른 모든 점과 비교되는 점을 articulation point 라 부르고 Fact 1.6 에서 그런 점이 있으면 ∃-game, 곧 이기는 위치라고 한다. (2)이다. 증명도 같은 논법이고, 'We call this “strategy stealing” because Alice steals Bob’s winning strategy.' 라고 이름을 붙인 까닭을 적는다. 같은 문단은 이 증명이 이기는 첫 수가 그 점 이하라는 것 말고는 알려 주지 않으며 촘프에서 이기는 첫 수를 찾는 것이 어려워 보인다고 적는다. p.4 의 Chomp 설명은 맨 아랫줄의 왼쪽 끝 칸을 뺀 직사각형 배열로, (3)의 게임이다. p.5 의 Divisors 는 양의 정수의 1 이 아닌 약수를 나누어떨어짐으로 비교하는 게임이다. '약수를 지우는 게임'이 그것이다."
+    note: "Definition 1.1 의 규칙은 이 항목의 게임과 같다. 출처는 다른 모든 점과 비교되는 점을 articulation point 라 부르고 Fact 1.6 에서 그런 점이 있으면 ∃-game, 곧 이기는 위치라고 한다. (2)이다. 증명도 같은 논법이고, 'We call this “strategy stealing” because Alice steals Bob’s winning strategy.' 라고 이름을 붙인 까닭을 적는다. 같은 문단은 이 증명이 이기는 첫 수가 그 점 이하라는 것 말고는 알려 주지 않으며 촘프에서 이기는 첫 수를 찾는 것이 어려워 보인다고 적는다. p.4 의 Chomp 설명은 맨 아랫줄의 왼쪽 끝 칸을 뺀 직사각형 배열로, (3)의 게임이다. p.5 의 Divisors 는 양의 정수의 1 이 아닌 약수를 나누어떨어짐으로 비교하는 게임이다. '약수를 지우는 게임'이 그것이다. 그 정수가 서로 다른 두 소수의 거듭제곱의 곱이면 촘프가 된다는 말도 거기 있는데, 그 예시의 12 가 이런 꼴이다. Fact 1.5 의 둘째 항은 대칭 사상이 움직이지 않는 점 가운데 최소인 것을 먼저 고르면 이긴다는 것이고, '정사각형 촘프'의 방법은 두 좌표를 맞바꾸는 대칭의 경우이다. p.3 의 A_n 은 서로 비교할 수 없는 원소 n 개의 게임이고, '어느 둘도 비교할 수 없는 두 원소'는 그 n = 2 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

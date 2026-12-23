@@ -14,17 +14,17 @@ sources:
     checked: original
     note: "전략형 게임의 정의와 joint strategy(strategy profile), i 를 뺀 열 s 와 그 전체의 집합 S 의 아래첨자 −i 표기가 p.2–3 에 있다. 출처는 n > 1 이고 이득 함수를 p_i 로 쓰며, 전략의 집합은 'non-empty (possibly infinite) set' 이다. 이 항목은 한 사람인 경우도 허락한다. 두 사람 게임을 두 수가 적힌 표(bimatrix)로 적는 것은 p.2 에 있고, (5)의 전략을 줄인 게임은 p.5 의 restriction 이다. 출처의 restriction 은 빈 전략 집합도 허락하고 이 항목은 허락하지 않는다."
   - ref: bonanno-game-theory
-    loc: "1.1절, Definition 1.1, p.9, Definition 1.3, p.12; 1.2절, p.15–16; Exercise 1.3, p.44"
+    loc: "1.1절, Definition 1.1, p.9, Definition 1.3, p.12; 1.2절, p.15–16; p.35, Figure 1.14; 1.7절, p.37–38; Exercise 1.3, p.44"
     checked: original
-    note: "출처는 결과의 집합과 결과로 가는 함수를 먼저 두고, 결과마다의 효용을 합성해 이득 함수를 얻은 것을 'reduced-form ordinal game in strategic form' 이라 한다. 이 항목의 전략형 게임이 그것에 해당한다. 출처는 n ≥ 2 이다. s 의 아래첨자 −i 와 한 사람의 전략만 바꾼 프로필의 표기가 p.15–16 에 있다. 세 사람 게임을 셋째 사람의 전략마다 표 하나로 적는 것은 Exercise 1.3 (a)에 있고 이 항목의 예시 '세 사람이 0이나 1을 고르는 게임'이 같은 방법으로 적는다."
+    note: "출처는 결과의 집합과 결과로 가는 함수를 먼저 두고, 결과마다의 효용을 합성해 이득 함수를 얻은 것을 'reduced-form ordinal game in strategic form' 이라 한다. 이 항목의 전략형 게임이 그것에 해당한다. 출처는 n ≥ 2 이다. s 의 아래첨자 −i 와 한 사람의 전략만 바꾼 프로필의 표기가 p.15–16 에 있다. 세 사람 게임을 셋째 사람의 전략마다 표 하나로 적는 것은 Exercise 1.3 (a)와 Figure 1.14 에 있고 이 항목의 예시 '세 사람이 0이나 1을 고르는 게임'이 같은 방법으로 적는다. 1.7절은 전략의 집합이 무한하면 표로 적을 수 없다고 하고 이득이 식으로 주어진 게임을 다룬다. 예시 '전략의 집합이 구간인 게임'이 같은 종류이다."
   - ref: knight-game-theory-course
     loc: "Chapter 2 - Normal Form Games, Definition of a normal form game, Content/Chapter_02-Normal_Form_Games.md:33–52; Chapter 3 - Dominance, Definition of an incomplete strategy profile, Content/Chapter_03-Dominance.md:28–36"
     checked: original
     note: "출처는 N 사람의 'normal form game' 이라 부르고 사람의 집합, 전략의 집합, 이득 함수로 정의한다. 두 사람이 유한 개의 전략을 가질 때 bi-matrix 로 적는 것도 같은 곳에 있다."
   - ref: apt-simon-extensive-games
-    loc: "3 Preliminaries on strictly competitive games, p.7"
+    loc: "2 Preliminaries on strategic games, p.3–4; 3 Preliminaries on strictly competitive games, p.7"
     checked: original
-    note: "두 사람의 이득의 합이 모든 프로필에서 0 인 게임을 'zero-sum' 이라 한다. 이 항목의 두 사람 영합 게임과 같은 조건이다."
+    note: "p.3 의 정의는 사람이 한 명인 경우를 허락하고(n ≥ 1) 전략의 집합이 무한해도 된다. 두 사람의 유한 게임을 bimatrix 로 적는 것과 s 의 아래첨자 −i 표기가 p.4 에 있다. 두 사람의 이득의 합이 모든 프로필에서 0 인 게임을 'zero-sum' 이라 한다. 이 항목의 두 사람 영합 게임과 같은 조건이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

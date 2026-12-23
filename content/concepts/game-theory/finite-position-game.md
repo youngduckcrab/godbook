@@ -10,13 +10,13 @@ summary: "위치의 집합과 위치마다 한 번 두어 갈 수 있는 위치�
 requires: [set, subset, power-set, function, cartesian-product, set-operations, finite-set, number-of-elements-is-unique, subset-of-finite-set, disjoint-union-count, family-of-sets, adding-or-removing-an-element, mathematical-induction, strong-induction, well-ordering-principle, even-and-odd, open-sentence]
 sources:
   - ref: fenner-rogers-poset-games
-    loc: "1.1절 Poset games, Definition 1.1 과 그 뒤 문단 p.2, 이어지는 p.3 첫 문단"
+    loc: "1.1절 Poset games, Definition 1.1 과 그 뒤 문단 p.2, 이어지는 p.3 첫 문단; 1.4절 Black-white poset games p.6–7; 2.2절, Definition 2.1, 2.2 p.7–8"
     checked: original
-    note: "출처는 유한 부분순서집합의 게임만 놓고 두 사람 Alice 와 Bob 이 번갈아 두며 'The first player unable to move (because the poset is empty) loses.' 라고 규칙을 정한다. 이 항목의 '둘 수 없는 사람이 지는 규칙'이다. 이 항목은 위치의 집합과 갈 수 있는 위치를 정하는 함수로 일반의 틀을 잡았다. 출처는 부분순서집합의 게임이 한 판마다 유한 번 만에 끝난다고 적고, 각주 1 에서 모든 수순이 유한한 무한 부분순서집합의 게임도 말한다."
+    note: "출처는 유한 부분순서집합의 게임만 놓고 두 사람 Alice 와 Bob 이 번갈아 두며 'The first player unable to move (because the poset is empty) loses.' 라고 규칙을 정한다. 이 항목의 '둘 수 없는 사람이 지는 규칙'이다. 이 항목은 위치의 집합과 갈 수 있는 위치를 정하는 함수로 일반의 틀을 잡았다. 출처는 부분순서집합의 게임이 한 판마다 유한 번 만에 끝난다고 적고, 각주 1 에서 모든 수순이 유한한 무한 부분순서집합의 게임도 말한다. Definition 2.1 과 2.2 는 게임을 두 사람의 선택지의 집합으로 정하고, 거기서 갈 수 있는 위치를 정한다. 두 사람이 둘 수 있는 수가 서로 다른 게임(partisan game)이 p.6–7 에 있고, 첫째 확인 질문이 그런 게임을 묻는다."
   - ref: apt-simon-extensive-games
     loc: "4절 Extensive games, 나무와 전개형 게임의 정의 p.9–10"
     checked: original
-    note: "출처는 유한한 나무의 꼭짓점을 위치로, 자식을 한 번 두어 갈 수 있는 위치로 쓴다. 이 항목의 틀에서는 서로 다른 수순이 같은 위치에 이를 수 있다."
+    note: "출처는 유한한 나무의 꼭짓점을 위치로, 자식을 한 번 두어 갈 수 있는 위치로 쓴다. 이 항목의 틀에서는 서로 다른 수순이 같은 위치에 이를 수 있다. 둘 차례인 사람은 출처에서 꼭짓점마다 사람을 정하는 turn 함수로 주어진다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

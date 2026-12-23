@@ -11,17 +11,21 @@ requires: [function, matrix, even-and-odd, mathematical-induction, finite-set, s
 proof: full
 sources:
   - ref: apt-strategic-games
-    loc: "2 Basic concepts, p.2–4; 3.1 Elimination of strictly dominated strategies, Example 3.3, p.6–7"
+    loc: "2 Basic concepts, p.2–4; 3.1 Elimination of strictly dominated strategies, Example 3.3, p.6–7, Example 3.11, p.11"
     checked: original
-    note: "p.2 의 'Prisoner’s Dilemma', 'Battle of the Sexes', 'Matching Pennies' 는 수를 정한 표이고 이 항목의 (1), (4), (3)이 정하는 꼴에 든다. (2)는 p.4 의 n 사람의 죄수의 딜레마에서 모든 사람의 k 를 c, l 을 1 − c 로 두고 이득에서 1 − c 를 뺀 게임이다. (5)의 게임과 이득의 식은 Example 3.3 의 것이다. 출처는 n = 2k + 1 일 때 k 번 만에 끝난다고 증명 없이 적으면서 남는 가운데 전략을 k 라 하는데, 자리가 1부터 n 까지이므로 남는 자리는 k + 1 이다. n 이 짝수인 경우를 포함해 증명은 이 사이트가 썼다. 예시 '자리가 다섯 개일 때의 이득' 의 표는 이 식에 n = 5 를 넣은 것이다."
+    note: "p.2 의 'Prisoner’s Dilemma', 'Battle of the Sexes', 'Matching Pennies' 는 수를 정한 표이고 이 항목의 (1), (4), (3)이 정하는 꼴에 든다. (2)는 p.4 의 n 사람의 죄수의 딜레마에서 모든 사람의 k 를 c, l 을 1 − c 로 두고 이득에서 1 − c 를 뺀 게임이다. (5)의 게임과 이득의 식은 Example 3.3 의 것이다. 출처는 n = 2k + 1 일 때 k 번 만에 끝난다고 증명 없이 적으면서 남는 가운데 전략을 k 라 하는데, 자리가 1부터 n 까지이므로 남는 자리는 k + 1 이다. n 이 짝수인 경우를 포함해 증명은 이 사이트가 썼다. 예시 '자리가 다섯 개일 때의 이득' 의 표는 이 식에 n = 5 를 넣은 것이다. Example 3.11 은 구간 (0, 100) 에서 자리를 고르는 게임이고 균형이 (50, 50) 이다."
   - ref: knight-game-theory-course
     loc: "Chapter 2 - Normal Form Games, Content/Chapter_02-Normal_Form_Games.md:56–76, 101–110; Homework 2, Homework/Homework_2.md:35–49"
     checked: original
     note: "'Battle of the sexes', 'Prisoners’ Dilemma', 'Matching pennies' 가 수를 정한 표로 있다. Homework 2 의 문제 3 은 선분 [0, 1] 위에서 자리를 고르는 두 가게의 게임에서 최적 대응으로 내시 균형을 찾는 문제이고, (5)와 같은 종류이다."
   - ref: bonanno-game-theory
-    loc: "1.2절, p.18–20; 1.6절, p.36; Exercise 1.6, p.45"
+    loc: "1.2절, p.18–20; 1.6절, p.36; Exercise 1.4, p.44, Exercise 1.6, p.45"
     checked: original
-    note: "죄수의 딜레마가 p.18–20 에, 동전 맞추기가 p.36 에 있다. Exercise 1.6 은 세 사람이 0, 3, 6 가운데 낸 돈을 두 배로 늘려 똑같이 나누는 게임이고, 저마다 내지 않는 것이 다른 전략을 강하게 지배한다. (2)와 같은 종류이다."
+    note: "죄수의 딜레마가 p.18–20 에, 동전 맞추기가 p.36 에 있다. Exercise 1.6 은 세 사람이 0, 3, 6 가운데 낸 돈을 두 배로 늘려 똑같이 나누는 게임이고, 저마다 내지 않는 것이 다른 전략을 강하게 지배한다. (2)와 같은 종류이다. Exercise 1.4 도 두 사람이 돈을 내는 같은 종류의 게임이다."
+  - ref: de-jonge-automated-negotiation
+    loc: "5.2.4 The Prisoner’s Dilemma, p.135–138; 5.2.5 Multiple Pure Nash Equilibria, p.138"
+    checked: original
+    note: "p.135 부터 죄수의 딜레마를 다루고, p.138 의 'Battle of the Sexes' 는 순수 내시 균형이 둘인 게임이다. 뒤의 표는 (4)가 정하는 꼴에 든다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

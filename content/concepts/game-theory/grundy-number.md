@@ -13,11 +13,11 @@ sources:
   - ref: fenner-rogers-poset-games
     loc: "2.5절 Impartial games and Sprague-Grundy theory, Definition 2.22, 2.23 p.17, Exercise 2.24, Proposition 2.26 p.18"
     checked: original
-    note: "출처는 그런디 수를 g-number 라 하고, 각주 13 에서 Grundy number 나 NIM number 라고도 부른다고 적는다. mex 는 여집합이 무한집합인 자연수의 집합에 대하여 정의한다. Proposition 2.26 이 (3)이고 증명은 개요이다. Exercise 2.24 의 1 은 (4)의 첫 부등식, 2 는 (6), 3 은 서로 비교할 수 없는 원소들의 게임에서 그런디 수가 원소의 개수의 홀짝이라는 것으로 '정해진 횟수만큼 두는 게임'과 같다."
+    note: "출처는 그런디 수를 g-number 라 하고, 각주 13 에서 Grundy number 나 NIM number 라고도 부른다고 적는다. mex 는 여집합이 무한집합인 자연수의 집합에 대하여 정의한다. Proposition 2.26 이 (3)이고 증명은 개요이다. Exercise 2.24 의 1 은 그런디 수가 원소의 개수를 넘지 않는다는 것이다. (4)의 둘째 부등식에서 원소의 개수를 높이 함수로 쓴 경우이고, 괄호 안에는 선택지의 개수를 넘지 않는다는 (4)의 첫 부등식이 있다. 같은 연습문제의 2 는 (6), 3 은 서로 비교할 수 없는 원소들의 게임에서 그런디 수가 원소의 개수의 홀짝이라는 것으로 '정해진 횟수만큼 두는 게임'과 같다."
   - ref: combinatorial-games-lean
-    loc: "CombinatorialGames/Game/Impartial/Grundy.lean:43–49 (grundyFor), 51–77 (le_grundyFor_iff, lt_grundyFor_iff, grundyFor_ne), 166–167 (grundy_nim)"
+    loc: "CombinatorialGames/Game/Impartial/Grundy.lean:43–49 (grundyFor), 51–77 (le_grundyFor_iff, lt_grundyFor_iff, grundyFor_ne), 158–159 (grundy_eq_zero_iff), 166–167 (grundy_nim)"
     checked: original
-    note: "출처는 갈 수 있는 위치의 값의 여집합의 하한으로 같은 수를 정하고, 그보다 작은 값이 모두 나온다는 것과 갈 수 있는 위치의 값과 다르다는 것을 보인다. (2)의 두 조건이다. 출처의 값은 서수까지 허락한다. grundy_nim 은 (6)이다."
+    note: "출처는 갈 수 있는 위치의 값의 여집합의 하한으로 같은 수를 정하고, 그보다 작은 값이 모두 나온다는 것과 갈 수 있는 위치의 값과 다르다는 것을 보인다. (2)의 두 조건이다. 출처의 값은 서수까지 허락한다. grundy_eq_zero_iff 는 (3), grundy_nim 은 (6)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

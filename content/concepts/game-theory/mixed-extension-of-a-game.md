@@ -14,17 +14,21 @@ sources:
     checked: original
     note: "혼합 전략을 S_i 위의 probability distribution 으로, 혼합 확장을 전략의 집합이 그런 분포 전체이고 이득이 m(s) · p_i(s) 의 합인 전략형 게임으로 정한다. supp 에 해당하는 support 도 p.11 에 있다. 출처는 순수 전략 s_i 를 그 점에 무게를 모두 둔 혼합 전략과 같은 것으로 보아 S_i 를 혼합 전략의 집합의 부분집합으로 본다. 이 항목은 둘을 나누어 δ_a 로 쓰고, 이득이 같다는 것을 (2)의 (iii)에 진술한다. (3)–(6)과 (8)의 증명은 이 항목이 썼다."
   - ref: bonanno-game-theory
-    loc: "5.2절, Definition 5.3, p.190, Definition 5.4, p.192; Exercise 5.3 (a), p.207; Exercise 5.14, p.210–211"
+    loc: "5.2절, Definition 5.3, Remark 5.1, p.190, Definition 5.4, p.192; Exercise 5.3 (a), p.207; Exercise 5.14, p.210–211"
     checked: original
-    note: "p.190–192 의 예는 두 사람이 독립인 장치를 쓴다고 보아 프로필마다 확률을 곱해 적고 기댓값으로 이득을 구한다. Definition 5.4 의 mixed-strategy extension 이 이 항목의 혼합 확장이다. 예시 '행이 둘이고 열이 셋인 게임의 혼합 이득' 의 계산은 p.191 의 계산이나 Exercise 5.3 (a)와 같은 종류이다. Exercise 5.14 는 두 사람의 고르기가 (E, G) 와 (F, H) 에 확률 1/2 씩으로 묶인 경우에만 최적 대응이 되고 혼합 전략 프로필에 대해서는 되지 않는 전략을 다룬다. 반례 '어느 혼합 전략 프로필에서도 나오지 않는 확률' 의 확률이 그 묶인 확률과 같은 꼴이다."
+    note: "p.190–192 의 예는 두 사람이 독립인 장치를 쓴다고 보아 프로필마다 확률을 곱해 적고 기댓값으로 이득을 구한다. Definition 5.4 의 mixed-strategy extension 이 이 항목의 혼합 확장이다. Remark 5.1 은 순수 전략을 한 전략에 확률을 모두 둔 혼합 전략으로 본다. 예시 '행이 둘이고 열이 셋인 게임의 혼합 이득' 의 계산은 p.191 의 계산이나 Exercise 5.3 (a)와 같은 종류이다. Exercise 5.14 는 두 사람의 고르기가 (E, G) 와 (F, H) 에 확률 1/2 씩으로 묶인 경우에만 최적 대응이 되고 혼합 전략 프로필에 대해서는 되지 않는 전략을 다룬다. 반례 '어느 혼합 전략 프로필에서도 나오지 않는 확률' 의 확률이 그 묶인 확률과 같은 꼴이다."
   - ref: knight-game-theory-course
-    loc: "Chapter 2 - Normal Form Games, Definition of a mixed strategy, Content/Chapter_02-Normal_Form_Games.md:116–136"
+    loc: "Chapter 2 - Normal Form Games, Definition of a mixed strategy, Content/Chapter_02-Normal_Form_Games.md:116–140"
     checked: original
-    note: "혼합 전략과 두 사람 게임에서 기대 이득의 이중 합이 있다. (7)의 식을 성분으로 풀어 쓴 것과 같다."
+    note: "혼합 전략과 두 사람 게임에서 기대 이득의 이중 합이 있다. (7)의 식을 성분으로 풀어 쓴 것과 같다. 줄 136–140 은 그 식으로 동전 맞추기의 기대 이득을 셈하고, 예시 '행이 둘이고 열이 셋인 게임의 혼합 이득' 과 같은 종류의 계산이다."
   - ref: von-stengel-two-player-equilibria
-    loc: "2 Bimatrix games and the best response condition, p.2–3, (1)"
+    loc: "2 Bimatrix games and the best response condition, p.2–4, (1)"
     checked: original
     note: "두 사람 게임을 행렬 A, B 로 적고 혼합 전략을 성분이 0 이상이고 합이 1 인 벡터로 적는다. 출처는 행 쪽의 전략을 x, 열 쪽의 전략을 y 로 쓴다. (7)은 행렬 게임 항목을 따라 행 쪽을 y, 열 쪽을 x 로 쓴다. p.4 는 사람이 셋 이상이면 이득이 다른 사람들의 확률의 곱을 품어 일차가 아니라고 적는다. (3)의 (ii)의 식이 그 곱을 보여 준다."
+  - ref: de-jonge-automated-negotiation
+    loc: "5.2.6 Mixed Nash Equilibria, Definition 5.2.4, p.139; p.140"
+    checked: original
+    note: "혼합 전략을 함수 m 으로 정의하고, 두 사람 게임에서 이득을 이중 합으로 넓힌다. 순수 전략을 확률 1 인 혼합 전략의 특별한 경우로 본다. p.140 은 가위바위보에서 기대 이득을 수로 셈한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

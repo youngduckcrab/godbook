@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "혼합 확장의 내시 균형을 처음 유한 게임의 'Nash equilibrium in mixed strategies' 라 한다. Lemma 4.1 은 (2)의 (a), (b)와, supp 의 원소에서는 이득이 같고 그 밖에서는 넘지 않는다는 (3)의 조건이 같은 말이라는 것이고, 증명은 Exercise 5 로 남아 있다. 보조정리 뒤의 문장은 순수 내시 균형이 혼합 확장의 내시 균형이라고 적는다((4)). p.13 은 이 보조정리로 두 사람 게임의 균형을 구한다."
   - ref: von-stengel-two-player-equilibria
-    loc: "2 Bimatrix games and the best response condition, Proposition 1 과 그 증명, p.3–4"
+    loc: "2 Bimatrix games and the best response condition, Proposition 1 과 그 증명, p.3–5"
     checked: original
-    note: "두 사람 게임에서 (1)의 동치를 진술하고, 이득이 순수 전략의 이득의 가중평균이라는 것으로 증명한다. p.4 는 사람이 여럿이어도 같은 증명이 된다고 적는다. 이 항목의 증명도 같은 생각이다. 예시 '행이 셋이고 열이 둘인 게임의 혼합 내시 균형' 은 p.3–4 의 3 × 2 게임 (3)과 같은 방법(확률이 양수인 자리의 이득을 같게 놓기)을 쓴다."
+    note: "두 사람 게임에서 (1)의 동치를 진술하고, 이득이 순수 전략의 이득의 가중평균이라는 것으로 증명한다. p.4 는 사람이 여럿이어도 같은 증명이 된다고 적는다. 이 항목의 증명도 같은 생각이다. 예시 '행이 셋이고 열이 둘인 게임의 혼합 내시 균형' 은 p.3–4 의 3 × 2 게임 (3)과 같은 방법(확률이 양수인 자리의 이득을 같게 놓기)을 쓴다. p.5 는 같은 게임에서 행 1 과 행 3 의 이득을 같게 놓으면 행 2 의 이득이 더 커서 균형이 되지 않는다고 적는다. 반례 '확률이 양수인 자리의 이득은 같지만 균형이 아닌 프로필' 과 같은 현상이다."
   - ref: bonanno-game-theory
-    loc: "5.2절, Definition 5.5, p.192, Remark 5.2, p.194; 5.3절, 첫 문단, p.195, Theorem 5.2 와 그 뒤, p.196–198"
+    loc: "5.2절, Definition 5.5, p.192, Remark 5.2, p.194; 5.3절, 첫 문단과 Remark 5.3, p.195, Theorem 5.2 와 그 뒤, p.196–198, Remark 5.4, p.198; Exercise 5.8, p.208"
     checked: original
-    note: "Definition 5.5 가 혼합 내시 균형의 정의이다. Remark 5.2 는 순수 내시 균형이 혼합 내시 균형이기도 하다고 적는다. 5.3절 첫 문단은 다른 순수 전략으로 강하게 지배되는 순수 전략이 내시 균형에서 양의 확률을 갖지 않는다고 적는다((5)). Theorem 5.2 는 supp 의 순수 전략들이 균형에서 같은 이득을 준다는 것이다. 반례 '확률이 양수인 자리의 이득은 같지만 균형이 아닌 프로필' 은 p.198 의 Table 5.6 의 예와 같은 발상이다."
+    note: "Definition 5.5 가 혼합 내시 균형의 정의이다. Remark 5.2 는 순수 내시 균형이 혼합 내시 균형이기도 하다고 적는다. 5.3절 첫 문단은 다른 순수 전략으로 강하게 지배되는 순수 전략이 내시 균형에서 양의 확률을 갖지 않는다고 적는다((5)). Remark 5.3 은 강하게 지배되는 전략을 되풀이해 지운 게임에서 균형을 찾아도 된다고 적는다. Theorem 5.2 는 supp 의 순수 전략들이 균형에서 같은 이득을 준다는 것이다. 반례 '확률이 양수인 자리의 이득은 같지만 균형이 아닌 프로필' 은 p.198 의 Table 5.6 의 예와 같은 발상이다. 둘째 확인 질문은 Remark 5.4 와 같은 물음을 다룬다. Exercise 5.8 은 3 × 2 게임의 혼합 내시 균형을 찾는 문제로, 예시 '행이 셋이고 열이 둘인 게임의 혼합 내시 균형' 과 같은 종류이다."
   - ref: knight-game-theory-course
     loc: "Chapter 6 - Nash equilibria in mixed strategies, Theorem of equality of payoffs 와 그 증명, Content/Chapter_06-Nash_Equilibria_in_mixed_strategies.md:103–142"
     checked: original

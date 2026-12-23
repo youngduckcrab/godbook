@@ -10,21 +10,21 @@ summary: 남이 무엇을 고르든 이득이 더 큰 전략이 있을 때 강�
 requires: [partial-order, real-order-axioms, order-properties-of-reals, finite-set, subset-of-finite-set, image-of-finite-set, maximum-of-finite-set, matrix, componentwise-order-on-rn, optimal-strategies-and-saddle-points, strategic-form-game, pure-nash-equilibrium]
 sources:
   - ref: apt-strategic-games
-    loc: "2 Basic concepts, p.2–4, Note 2.1, p.4; 3.1 Elimination of strictly dominated strategies, Theorem 3.2, p.6, Example 3.5, p.7"
+    loc: "2 Basic concepts, p.2–4, Note 2.1, p.4; 3.1 Elimination of strictly dominated strategies, Theorem 3.2, p.6, Example 3.5, p.7; 5.4 A comparison between the introduced notions, p.18"
     checked: original
-    note: "강하게·약하게 지배한다는 정의가 p.3 에 있다. 출처는 모든 경우에 이득이 작지 않다는 조건만 있는 'dominates' 도 따로 두고, 다른 모든 전략을 그 뜻으로 지배하는 전략을 'dominant strategy' 라 한다. 이 항목의 우월 전략이 그것과 같은 조건이다. (4)의 (iii)은 Note 2.1 이고, (4)의 (iv)의 유일성은 같은 쪽에서 유한 게임일 때 Theorem 3.2 로 얻는다고 적혀 있다. 이 항목의 (4)의 (iv)는 유한 게임이라는 가정을 쓰지 않는다. (5)와 같은 현상을 출처는 'Prisoner’s Dilemma' 로 보이고(p.2–3) n 사람의 꼴을 p.4 에 적는다. 약하게 지배되는 전략이 균형에 드는 2 × 2 게임이 p.4 에 있고 (6)의 행렬과는 다르다. 우월 전략이 없으면서 내시 균형이 있는 게임으로 출처는 'Battle of the Sexes' 를 들고(p.4), 반례 '우월 전략이 없는 순수 내시 균형' 이 같은 꼴의 다른 수를 쓴다. 모든 전략이 강하게 지배되는 무한 게임이 Example 3.5(p.7)에 있고, 반례 '모든 전략이 강하게 지배되는 무한한 전략 집합' 이 같은 현상을 다른 게임으로 보인다."
+    note: "강하게·약하게 지배한다는 정의가 p.3 에 있다. 출처는 모든 경우에 이득이 작지 않다는 조건만 있는 'dominates' 도 따로 두고, 다른 모든 전략을 그 뜻으로 지배하는 전략을 'dominant strategy' 라 한다. 이 항목의 우월 전략이 그것과 같은 조건이다. (4)의 (iii)은 Note 2.1 이고, (4)의 (iv)의 유일성은 같은 쪽에서 유한 게임일 때 Theorem 3.2 로 얻는다고 적혀 있다. 이 항목의 (4)의 (iv)는 유한 게임이라는 가정을 쓰지 않는다. (5)와 같은 현상을 출처는 'Prisoner’s Dilemma' 로 보이고(p.2–3) n 사람의 꼴을 p.4 에 적는다. 약하게 지배되는 전략이 균형에 드는 2 × 2 게임이 p.4 에 있고 (6)의 행렬과는 다르다. 우월 전략이 없으면서 내시 균형이 있는 게임으로 출처는 'Battle of the Sexes' 를 들고(p.4), 반례 '우월 전략이 없는 순수 내시 균형' 이 같은 꼴의 다른 수를 쓴다. 모든 전략이 강하게 지배되는 무한 게임이 Example 3.5(p.7)에 있고, 반례 '모든 전략이 강하게 지배되는 무한한 전략 집합' 이 같은 현상을 다른 게임으로 보인다. 강하게 지배되는 전략은 어느 것에 대해서도 최적 대응이 아니라는 (2)를 출처는 p.18 에 적는다."
   - ref: bonanno-game-theory
-    loc: "1.2절, Definition 1.4, p.16, Remark 1.3, Definition 1.5, Remark 1.4, p.17, Table 1.6, p.14, Definition 1.6, p.18, Table 1.8, p.19, Definition 1.7, p.20; 1.7절, Example 1.2, p.37"
+    loc: "1.2절, Definition 1.4, p.16, Remark 1.3, Definition 1.5, Remark 1.4, p.17, Table 1.6, p.14, Definition 1.6, p.18, Table 1.8, p.19, Definition 1.7, p.20; 1.6절, p.34; 1.7절, Example 1.2, p.37"
     checked: original
-    note: "Definition 1.4 가 강한 지배, 약한 지배와 이득이 늘 같다는 'equivalent' 를, Definition 1.5 가 강하게·약하게 우월한 전략을 정의한다. (4)의 (ii)는 Definition 1.5 의 조건과 이 항목의 우월 전략이 같다는 말이고 Remark 1.4 에 있다. (1)의 (i)이 Remark 1.3 이다. 우월 전략이 둘 이상이면 서로 'equivalent' 라는 (4)의 (v)도 p.17 에 있다. 죄수의 딜레마가 p.18–20 에 있다. 한 사람의 이득만 적은 4 × 3 표에서 행을 둘씩 견주는 예(Table 1.6, p.14–17)와 예시 '행이 넷인 게임에서 사람 1의 전략 견주기', '이득이 늘 같은 두 전략' 이 같은 종류이다. p.37 은 하나뿐인 내시 균형이 약하게 지배되는 전략으로 되어 있는 무한 게임을 든다."
+    note: "Definition 1.4 가 강한 지배, 약한 지배와 이득이 늘 같다는 'equivalent' 를, Definition 1.5 가 강하게·약하게 우월한 전략을 정의한다. (4)의 (ii)는 Definition 1.5 의 조건과 이 항목의 우월 전략이 같다는 말이고 Remark 1.4 에 있다. (1)의 (i)이 Remark 1.3 이다. 우월 전략이 둘 이상이면 서로 'equivalent' 라는 (4)의 (v)도 p.17 에 있다. 죄수의 딜레마가 p.18–20 에 있다. 한 사람의 이득만 적은 4 × 3 표에서 행을 둘씩 견주는 예(Table 1.6, p.14–17)와 예시 '행이 넷인 게임에서 사람 1의 전략 견주기', '이득이 늘 같은 두 전략' 이 같은 종류이다. p.37 은 하나뿐인 내시 균형이 약하게 지배되는 전략으로 되어 있는 무한 게임을 든다. 우월 전략으로 된 프로필이 내시 균형이라는 (4)의 (iii)이 p.34 에, 강하게 우월한 전략이 많아야 하나라는 것이 p.17 에 있다."
   - ref: knight-game-theory-course
     loc: "Chapter 3 - Dominance, Content/Chapter_03-Dominance.md:40–47, 71–77"
     checked: original
     note: "출처는 지배하는 쪽에 혼합 전략도 허락한다. 이 항목은 지배하는 쪽도 S_i 의 전략일 때만 말한다."
   - ref: apt-simon-extensive-games
-    loc: "3 Preliminaries on strictly competitive games, Corollary 5 의 증명, p.8"
+    loc: "2 Preliminaries on strategic games, Lemma 2 의 증명, p.6; 3 Preliminaries on strictly competitive games, Lemma 3, p.7–8, Corollary 5 의 증명, p.8"
     checked: original
-    note: "출처는 관계 'weakly dominates' 가 추이적이라는 것과, 유한 게임에서 약하게 지배되는 전략은 스스로는 약하게 지배되지 않는 전략으로 약하게 지배된다는 것을 증명 안에서 쓴다. (1)의 (ii)가 앞의 사실이고, (3)의 (ii)는 뒤의 사실의 강한 지배판이다."
+    note: "출처는 관계 'weakly dominates' 가 추이적이라는 것과, 유한 게임에서 약하게 지배되는 전략은 스스로는 약하게 지배되지 않는 전략으로 약하게 지배된다는 것을 증명 안에서 쓴다. (1)의 (ii)가 앞의 사실이고, (3)의 (ii)는 뒤의 사실의 강한 지배판이다. 추이성은 p.6 의 증명에서도 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

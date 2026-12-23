@@ -11,11 +11,11 @@ requires: [finite-position-game, winning-and-losing-positions, nim-addition, gru
 proof: full
 sources:
   - ref: fenner-rogers-poset-games
-    loc: "1절 첫 문단 p.2; 1.1.1절 More examples, Nim 의 설명 p.4; 2.5절 Impartial games and Sprague-Grundy theory, Corollary 2.29 뒤의 둘째 문단 p.19"
+    loc: "1절 Introduction, p.2 의 첫 문단; 1.1.1절 More examples, Nim 의 설명 p.4; 1.2절의 Fact 1.5 p.5; 2.5절 Impartial games and Sprague-Grundy theory, Corollary 2.29 뒤의 둘째 문단 p.19"
     checked: original
-    note: "p.4 는 님을 사슬을 나란히 둔 부분순서집합의 게임으로 적는다. 사슬에서 점을 하나 골라 그 위를 모두 지우는 것이 더미에서 돌을 가져가는 것이다. p.19 는 그런디 수로 님을 풀고, 님 합의 가장 높은 자리가 1 인 더미를 줄이는 이기는 수를 적는다. (1)과 (2)이다. 이기는 수의 식이 출처에는 nj ⊕ (g(P))i 로 적혀 있는데 (g(P))i 는 한 자리의 값이므로, 더미의 크기는 nj ⊕ g(P) 로 읽어야 님 합이 0 이 된다. 출처는 Bouton 이 님에 이름을 붙이고 푼 해를 p.2 에서는 1901년, p.4 에서는 1902년으로 적는다."
+    note: "p.4 는 님을 사슬을 나란히 둔 부분순서집합의 게임으로 적는다. 사슬에서 점을 하나 골라 그 위를 모두 지우는 것이 더미에서 돌을 가져가는 것이다. p.19 는 그런디 수로 님을 풀고, 님 합의 가장 높은 자리가 1 인 더미를 줄이는 이기는 수를 적는다. (1)과 (2)이다. 이기는 수의 식이 출처에는 nj ⊕ (g(P))i 로 적혀 있는데 (g(P))i 는 한 자리의 값이므로, 더미의 크기는 nj ⊕ g(P) 로 읽어야 님 합이 0 이 된다. 출처는 Bouton 이 님에 이름을 붙이고 푼 해를 p.2 에서는 1901년, p.4 에서는 1902년으로 적는다. Fact 1.5 의 첫째 항은 움직이지 않는 점이 없는 대칭 사상이 있으면 둘째 사람이 상대의 수를 대칭으로 따라 두어 이긴다는 것이고, (3)에서 두 더미의 크기가 같은 경우가 그 예이다."
   - ref: combinatorial-games-lean
-    loc: "CombinatorialGames/Game/Specific/Nim.lean:46–55 (nim, nim_def, moves_nim)"
+    loc: "CombinatorialGames/Game/Specific/Nim.lean:46–58 (nim, nim_def, moves_nim)"
     checked: original
     note: "출처는 더미 하나인 님을, 크기 o 에서 o 보다 작은 모든 크기로 갈 수 있는 게임으로 정의한다. 이 항목은 유한한 더미 여러 개를 나란히 둔 것을 님이라 한다."
 status: reviewed

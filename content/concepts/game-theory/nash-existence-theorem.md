@@ -19,13 +19,13 @@ sources:
     checked: original
     note: "유한 게임에 혼합 내시 균형이 있다는 것을 진술하고, 고정점 정리가 필요하다며 증명을 주지 않는다."
   - ref: knight-game-theory-course
-    loc: "Chapter 6 - Nash equilibria in mixed strategies, Nash's Theorem, Content/Chapter_06-Nash_Equilibria_in_mixed_strategies.md:172–176"
+    loc: "Chapter 6 - Nash equilibria in mixed strategies, Nash's Theorem, Content/Chapter_06-Nash_Equilibria_in_mixed_strategies.md:28–84, 172–176; Homework 2, Homework/Homework_2.md:80–88"
     checked: original
-    note: "같은 정리를 진술만 한다. 같은 장 28–84 는 동전 맞추기 게임의 균형을 최적 대응으로 구한다. 예시 '한 걸음 옮겨 보기' 의 게임이 그 게임이다."
+    note: "같은 정리를 진술만 한다. 같은 장 28–84 는 동전 맞추기 게임의 균형을 최적 대응으로 구한다. 예시 '한 걸음 옮겨 보기' 의 게임이 그 게임이다. Homework 2 의 문제 6 은 두 사람의 전략이 둘씩인 경우에 이 정리를 증명하는 문제이다."
   - ref: roughgarden-barbados-lectures
     loc: "1.3 General Bimatrix Games, Theorem 1.14, p.20; 2.3.2 From Brouwer to Nash, p.26"
     checked: original
-    note: "p.26 은 두 사람 게임에서 브라우어 고정점 정리로 내시의 정리를 얻는 증명의 줄거리를 적는다. 출처의 사상은 이득에서 바꾼 거리의 제곱을 뺀 것의 최댓점을 대응시키는 것이고, 이 항목의 사상과 다르다. 출처는 같은 논법이 사람이 유한 명인 게임에도 통한다고 적는다."
+    note: "Theorem 1.14 는 두 사람 게임에서 혼합 내시 균형이 있다는 것이고, 사람과 전략이 유한 개이면 일반으로 성립한다는 말이 뒤에 있다. p.26 은 두 사람 게임에서 브라우어 고정점 정리로 내시의 정리를 얻는 증명의 줄거리를 적는다. 출처의 사상은 이득에서 바꾼 거리의 제곱을 뺀 것의 최댓점을 대응시키는 것이고, 이 항목의 사상과 다르다. 출처는 같은 논법이 사람이 유한 명인 게임에도 통한다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
