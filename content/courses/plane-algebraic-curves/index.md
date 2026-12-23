@@ -5,10 +5,9 @@ summary: 두 다항식이 공통인수를 갖는지 알아보는 종결식에서
 level: undergrad
 order: 47
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, linear-algebra-2, linear-algebra-4, multivariable-analysis, multivariable-analysis-2, analysis-intro, combinatorics-and-graphs, coding-theory, complex-numbers, complex-linear-algebra, modules-over-euclidean-domains, groebner-bases, quadratic-forms-and-hasse-minkowski, elliptic-curves-intro]
+requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, linear-algebra-2, linear-algebra-4, multivariable-analysis, multivariable-analysis-2, analysis-intro, combinatorics-and-graphs, coding-theory, complex-numbers, complex-linear-algebra, modules-over-euclidean-domains, groebner-bases, quadratic-forms-and-hasse-minkowski, elliptic-curves-intro, group-theory-2, series-and-power-series]
 status: in-progress
-planned_units:
-  - 삼차곡선
+planned_units: []
 ---
 
 평면에서 두 직선은 평행하지 않으면 한 점에서 만나고, 직선과 원은 많아야 두 점에서 만납니다. 차수가 $m$인 방정식이 정하는 곡선과 차수가 $n$인 방정식이 정하는 곡선은 몇 점에서 만날까요? 답은 $mn$입니다. 다만 이 답이 언제나 맞으려면 평행한 직선도 만나게 해 주는 사영평면에서, 복소수 좌표까지 허락하고, 접하는 점은 여러 번 세고, 두 곡선이 같은 조각을 품는 경우는 빼야 합니다. 이 강의는 이 네 조건을 하나씩 정확한 정의로 바꾸고, 그렇게 얻은 베주 정리를 증명하고 씁니다.
