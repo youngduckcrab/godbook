@@ -14,6 +14,10 @@ sources:
     loc: "6.5절 Stability of fixed points, 식 (6.30)의 예 (p.199); 6.6절 Stability via Liapunov's method, 식 ẋ = y, ẏ = −x 의 예와 Problem 6.18 (pp.202–203); 6.7절 Newton's equation in one dimension, Problem 6.27 (p.207)"
     checked: original
     note: "출처 p.202 의 예는 (4)이고 같은 함수 L(x, y) = x² + y² 을 쓴다. Problem 6.18 은 ẋ = y, ẏ = −ηy − x, η ≥ 0 에서 같은 함수가 Liapunov function 임을 보이고 원점의 안정성을 조사하라고 한다. (1)과 (4)이다. Problem 6.27 은 ẍ = −η(x)ẋ − U′(x), η(x) > 0 에서 U 의 극소가 점근 안정임을 보이라고 하고, U(x) = x²/2 이고 η 가 상수이면 (1)의 방정식이다. 출처 p.199 는 한 변수 방정식 ẋ = μx³ 이 μ < 0 일 때 점근 안정이고 선형화한 방정식으로는 이것을 알 수 없다고 적는다. (2)는 이 방정식을 좌표마다 놓은 것이다. 출처의 Theorem 6.14 는 근방에 통째로 든 궤도의 수렴을 말하고, (5)는 전체 공간에서 강한 랴푸노프 함수가 있을 때 모든 해가 수렴하는지를 따로 묻는다."
+  - ref: lebl-diffyqs
+    loc: "3.5.1소절 Exercises, Exercise 3.5.1 (p.151)"
+    checked: original
+    note: "출처는 mx″ + cx′ + kx = 0(m, k > 0, c ≥ 0)을 일계 연립 방정식으로 고치고 c 의 값에 따라 원점이 어떤 종류인지 정하라고 한다. m = k = 1 이면 c > 0 인 경우가 (1)의 방정식이고 c = 0 인 경우가 (4)이다. 예시 '감쇠 진동자의 두 판정'의 방정식은 m = 1, c = 2, k = 5 인 경우이다. 출처는 고윳값으로 답하게 하고, 이 항목은 랴푸노프 함수로 답한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

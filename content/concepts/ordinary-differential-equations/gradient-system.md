@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처 Problem 6.19 는 f(x) = −grad V(x) 꼴의 방정식을 'a gradient system' 이라 하고, V 의 리 도함수를 계산해 고정점의 안정성을 조사하라고 한다. (1)과 (5)이다. 풀이는 적혀 있지 않다."
   - ref: planetmath-dynamical-systems
-    loc: "gradient system, 34A34-GradientSystem.tex:54–66"
+    loc: "gradient system, 34A34-GradientSystem.tex:55–66"
     checked: original
     note: "출처는 무한 번 미분가능한 V : ℝⁿ → ℝ 의 gradient system 에 대하여 네 성질을 증명 없이 적는다: 평형점에서 선형화한 것의 고윳값이 실수이다((6)), x₀ 이 'an isolated minimum of V' 이면 점근 안정이다, 평형점이 아닌 해를 따라 V 는 순감소이고 준위 곡선에 수직이다((2)와 직관), 주기해가 없다((2)). 이 항목은 V 가 열린집합 위에서 두 번 연속미분가능하다고만 가정한다. 'isolated minimum' 은 엄격한 극소만을 뜻하는지 근방에 다른 평형점이 없다는 것까지 뜻하는지 적혀 있지 않으므로 (5)는 두 조건을 나누어 적는다. 반례 '엄격한 극소이지만 점근 안정이 아닌 평형점'의 평형점은 앞의 뜻으로만 고립되어 있다."
 status: reviewed

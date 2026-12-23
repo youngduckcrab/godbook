@@ -11,11 +11,11 @@ summary: "두 좌표의 함수를 하나씩 더한 꼴의 함수가 원점에서
 requires: [set, subset, real-number-arithmetic, real-order-axioms, order-properties-of-reals, interval, square-root-exists, derivative, higher-derivative, derivative-and-monotonicity, intermediate-value-theorem, oriented-integral, fundamental-theorem-of-calculus-second-form, exponential-function, complex-number, cosine-and-sine, derivatives-of-cosine-and-sine, definition-of-pi, periodicity-of-trigonometric-functions, unit-circle-parametrization, real-function-space, norm-in-inner-product-space, open-set-in-metric-space, continuous-map, continuity-of-maps-into-rn, compact-space, heine-borel-in-rn, curves-and-mean-value-inequality, k-times-continuously-differentiable, rules-for-k-times-continuously-differentiable-maps, continuously-differentiable-maps-are-locally-lipschitz, equilibrium-and-stability, orbit-of-an-autonomous-system, invariant-set-of-an-autonomous-system, derivative-along-solutions]
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "6.7절 Newton's equation in one dimension (p.205); 7.1절 Examples from ecology, Theorem 7.1과 그 앞 문단 (p.210); 8.4절 Completely integrable Hamiltonian systems (p.244)"
+    loc: "6.7절 Newton's equation in one dimension (p.205), Problem 6.23 (p.206); 7.1절 Examples from ecology, Theorem 7.1과 그 앞 문단 (p.210); 8.4절 Completely integrable Hamiltonian systems (p.244)"
     checked: original
-    note: "출처는 이 보조정리가 쓰이는 두 방정식에서 준위집합의 모양으로 말한다. p.205 는 진자에서 0 < E < 2 인 준위집합이 원과 위상동형이고 평형점을 품지 않으므로 'it is a regular periodic orbit' 라고 하고, p.210 은 f(x) = x − 1 − log(x) 가 볼록하고 양쪽에서 ∞ 로 가므로 'the level sets are compact and each orbit is periodic surrounding the fixed point (1, 1)' 이라고 한다. p.244 는 U 의 극소점이 에너지로 정해지는 주기 궤도로 둘러싸인다고 적고 (8.71)에서 주기를 적분으로 쓴다. 두 함수의 합으로 쓴 이 항목의 진술과, 도는 각을 적분으로 정해 한 바퀴를 찾는 증명은 이 사이트가 썼다."
+    note: "출처는 이 보조정리가 쓰이는 두 방정식에서 준위집합의 모양으로 말한다. p.205 는 진자에서 0 < E < 2 인 준위집합이 원과 위상동형이고 평형점을 품지 않으므로 'it is a regular periodic orbit' 라고 하고, p.210 은 f(x) = x − 1 − log(x) 가 볼록하고 양쪽에서 ∞ 로 가므로 'the level sets are compact and each orbit is periodic surrounding the fixed point (1, 1)' 이라고 한다. p.244 는 U 의 극소점이 에너지로 정해지는 주기 궤도로 둘러싸인다고 적고 (8.71)에서 주기를 적분으로 쓴다. Problem 6.23 의 퍼텐셜 x²/2 − x³/3 은 둘째 확인 질문의 F 와 같다. 두 함수의 합으로 쓴 이 항목의 진술과, 도는 각을 적분으로 정해 한 바퀴를 찾는 증명은 이 사이트가 썼다."
   - ref: lebl-diffyqs
-    loc: "8.2.4 Conservative equations, Example 8.2.4 (p.362), Exercise 8.2.103 (p.363)"
+    loc: "8.2.4 소절 Conservative equations, Example 8.2.4 (p.362); 8.2.5 소절 Exercises, Exercise 8.2.103 (p.363)"
     checked: original
     note: "Example 8.2.4 의 x″ + x − x² = 0 은 에너지가 y²/2 + x²/2 − x³/3 이고, 둘째 확인 질문의 두 함수와 같다. 출처는 원점 가까이의 궤적이 닫힌 곡선이라는 것을 식을 그려서 본다. Exercise 8.2.103 의 x″ + x³ = 0 은 선형화로 다룰 수 없는 평형점의 예이고, 두 함수를 모두 s⁴/4 로 둔 '크게 돌수록 짧은 주기'와 묻는 것이 비슷하다."
 status: reviewed

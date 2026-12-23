@@ -13,7 +13,7 @@ sources:
   - ref: teschl-ode-dynamical-systems
     loc: "6.6절 Stability via Liapunov's method, 식 (6.35), (6.36)과 정의 (pp.200–201), Lemma 6.11, Lemma 6.12, Theorem 6.13 (p.201), Theorem 6.14 와 식 (6.40) (p.202)"
     checked: original
-    note: "출처의 Liapunov function 은 x₀ 의 열린 근방 위의 연속함수로, x₀ 에서 0 이고 다른 점에서 양수이며 해를 따라 커지지 않는 것이다(식 (6.36)). 같음이 일어나지 않으면 'a strict Liapunov function' 이라 한다. 미분가능을 가정하지 않으며, 미분가능한 경우에 식 (6.40)을 적는다. 이 항목은 연속미분가능한 함수만 다루고 해를 따른 도함수의 부호로 정의한다. (1)은 출처 Theorem 6.13, (2)는 Theorem 6.14 의 'This is for example the case if L is a strict Liapunov function' 이다. 출처는 L 의 준위 집합 가운데 x₀ 을 품는 연결 성분 S_δ 를 쓰고(Lemma 6.11, 6.12), Lemma 6.12 의 증명에서 자연수마다 점을 골라 수렴하는 부분수열을 뽑는다. 이 항목은 그 대신 구 위의 최솟값 m 을 쓴다((3))."
+    note: "출처의 Liapunov function 은 x₀ 의 열린 근방 위의 연속함수로, x₀ 에서 0 이고 다른 점에서 양수이며 해를 따라 커지지 않는 것이다(식 (6.36)). 같음이 일어나지 않으면 'a strict Liapunov function' 이라 한다. 미분가능을 가정하지 않으며, 미분가능한 경우에 식 (6.40)을 적는다. 이 항목은 연속미분가능한 함수만 다루고 해를 따른 도함수의 부호로 정의한다. (1)은 출처 Theorem 6.13, (2)는 Theorem 6.14 의 'This is for example the case if L is a strict Liapunov function' 이다. 출처는 L 의 값이 δ 이하인 점의 집합에서 x₀ 을 품는 연결 성분 S_δ 를 쓰고(Lemma 6.11, 6.12), Lemma 6.12 의 증명에서 자연수마다 점을 골라 수렴하는 부분수열을 뽑는다. 이 항목은 그 대신 구 위의 최솟값 m 을 쓴다((3))."
   - ref: planetmath-dynamical-systems
     loc: "Lyapunov function, 34-00-LyapunovFunction.tex:51–62"
     checked: original

@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "출처는 ω₊(x) 를 Φ(t_n, x) → y 인 수열 t_n → ∞ 이 있는 점 y 전체로 정의한다. 이 항목은 수열 없이 정의하고, 두 정의가 같다는 것을 (2)에서 증명한다. 출처의 ω₋ 는 t_n → −∞ 로 바꾼 것이다. 출처는 x 가 앞쪽으로 끝없이 있지 않으면 ω₊(x) 가 공집합이라고 적고, 이 항목은 그런 x 에서 정의하지 않는다. 같은 궤도의 점은 ω±(x) 가 같다는 것이 정의 뒤 문단에, 닫힌 불변집합이라는 것이 Lemma 6.5 에 있다((1), (3), (4)). 그 증명은 폐포의 점에 가까운 점 y_n 과 시각 t_n 을 차례로 고르지만 이 항목은 고르지 않는다. 출처 p.194 의 예는 ẋ = −x 에서 ω₊(x) = {0} 이고 ω₋(x) 는 x ≠ 0 이면 공집합이라는 것이다. 예시 '직선 위의 두 방정식'의 두 방정식이 이것에 해당한다. 출처 Problem 6.8 은 해가 M 의 점 x 로 수렴하면 x 가 평형점임을 보이라고 한다((5)). 출처 Problem 6.7 은 f(0) = f(1) = 0 이고 그 사이에서 f > 0 인 한 변수 방정식의 ω±(x) 를 묻는다."
   - ref: mathlib4-dynamics
-    loc: "omegaLimit, Dynamics/OmegaLimit.lean:48–50; mem_omegaLimit_singleton_iff_mapClusterPt, Dynamics/OmegaLimit.lean:136–141; isInvariant_omegaLimit, Dynamics/OmegaLimit.lean:307–311"
+    loc: "omegaLimit, Dynamics/OmegaLimit.lean:48–50; isClosed_omegaLimit, Dynamics/OmegaLimit.lean:83–84; mem_omegaLimit_singleton_iff_mapClusterPt, Dynamics/OmegaLimit.lean:136–141; isInvariant_omegaLimit, Dynamics/OmegaLimit.lean:307–311"
     checked: original
-    note: "이 원본은 집합 s 의 ω-limit 를 필터 f 의 원소 u 마다 u 의 시각에서의 상의 폐포를 만들어 모두 교집합한 것으로 정의한다. s 가 한 점이고 f 가 ∞ 로 가는 필터인 경우가 (1)의 (i)의 식이다."
+    note: "이 원본은 집합 s 의 ω-limit 를 필터 f 의 원소 u 마다 u 의 시각에서의 상의 폐포를 만들어 모두 교집합한 것으로 정의한다. s 가 한 점이고 f 가 ∞ 로 가는 필터인 경우가 (1)의 (i)의 식이다. isClosed_omegaLimit 는 그 집합이 닫혀 있다는 정리이고, 닫힌집합들의 교집합이라는 것으로 증명한다."
+  - ref: planetmath-dynamical-systems
+    loc: "omega limit set, 37B99-OmegaLimitSet1.tex:45–50"
+    checked: original
+    note: "출처는 C^k(k ≥ 1)인 f 의 흐름 Φ 에 대하여 ω(x) 를 Φ(t_n, x) = y 이고 t_n → ∞ 인 수열이 있는 점 y 의 집합으로 적고, t_n → −∞ 로 바꾸어 alpha limit set 을 정의한다. 식이 수렴이 아니라 등호로 적혀 있어서 그대로 읽으면 이 항목의 정의와 다르다. 예를 들어 x′ = −x 에서 0 이 아닌 x 의 해는 0 과 같아지지 않는다. (2)는 등호 자리에 수렴을 둔 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

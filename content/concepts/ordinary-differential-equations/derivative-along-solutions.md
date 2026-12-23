@@ -10,13 +10,13 @@ summary: "함수의 그래디언트와 방정식의 오른쪽 변을 내적한 �
 requires: [set, subset, function, real-number-arithmetic, real-order-axioms, order-properties-of-reals, interval, derivative-and-monotonicity, limit-at-infinity, real-function-space, standard-inner-product, norm-in-inner-product-space, open-set-in-metric-space, open-ball, continuous-map, continuity-of-maps-into-rn, continuity-in-metric-spaces, curves-and-mean-value-inequality, partial-derivative, total-derivative, continuous-partials-imply-differentiable, continuously-differentiable, continuously-differentiable-map, chain-rule-along-a-curve, rules-for-k-times-continuously-differentiable-maps, vector-fields-and-forms, system-of-first-order-equations, equilibrium-and-stability, flow-of-an-autonomous-system, flow-examples, invariant-set-of-an-autonomous-system]
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "6.6절 Stability via Liapunov's method, 식 (6.40), (6.41)과 그 뒤 문단, 식 ẋ = y, ẏ = −x 의 예 (p.202), Problem 6.21 (p.203); 6.7절 Newton's equation in one dimension, Theorem 6.16 뒤 문장 (p.204)"
+    loc: "6.6절 Stability via Liapunov's method, 식 (6.40), (6.41)과 그 뒤 문단, 식 ẋ = y, ẏ = −x 의 예 (p.202), Problem 6.21 (p.203); 6.7절 Newton's equation in one dimension, Theorem 6.16 뒤 문장 (p.204); 8.3절 Hamiltonian mechanics, 식 (8.50)과 그 앞의 문장 (p.240)"
     checked: original
-    note: "출처는 grad(L)(x)·f(x) 를 'the Lie derivative of L along the vector field f' 라 하고, 이것이 0 인 함수를 'a constant of motion' 이라 한다. 이 항목의 g_f 와 제일적분이다. 출처는 L 이 해를 따라 감소하는 것과 이 도함수가 0 이하인 것이 같다고 적는다((3)). 예 '원 위를 도는 해'의 함수는 출처 p.202 의 예와 같은 함수이고, 방정식은 도는 방향이 반대이다. 출처 Problem 6.21 은 준위집합 L(x) = c 가 불변인 것과 그 준위집합 위에서 리 도함수가 0 인 것이 같음을 보이라고 한다. 반례 '도함수가 준위집합 위에서만 0 인 함수'에서는 뒤의 조건이 성립하지만 준위집합이 불변이 아니다. (4)의 (ii)는 집합 A 전체에서 도함수가 0 이라고 가정한다. 출처 p.204 는 에너지가 변하지 않는 방정식에서 고정점이 점근 안정일 수 없다고 하고 까닭을 독자에게 묻는다('why?'). (5)는 그 까닭을 일반적으로 적은 것이다."
+    note: "출처는 grad(L)(x)·f(x) 를 'the Lie derivative of L along the vector field f' 라 하고, 이것이 0 인 함수를 'a constant of motion' 이라 한다. 이 항목의 g_f 와 제일적분이다. 출처는 L 이 해를 따라 감소하는 것과 이 도함수가 0 이하인 것이 같다고 적는다((3)). 예 '원 위를 도는 해'의 함수는 출처 p.202 의 예와 같은 함수이고, 방정식은 도는 방향이 반대이다. 출처 Problem 6.21 은 준위집합 L(x) = c 가 불변인 것과 그 준위집합 위에서 리 도함수가 0 인 것이 같음을 보이라고 한다. 반례 '도함수가 준위집합 위에서만 0 인 함수'에서는 뒤의 조건이 성립하지만 준위집합이 불변이 아니다. (4)의 (ii)는 집합 A 전체에서 도함수가 0 이라고 가정한다. 출처 p.204 는 에너지가 변하지 않는 방정식에서 고정점이 점근 안정일 수 없다고 하고 까닭을 독자에게 묻는다('why?'). (5)는 그 까닭을 일반적으로 적은 것이다. 출처 p.240 은 해밀턴 방정식의 궤적을 따라 상수인 함수를 first integral 이라 부른다. 이 항목의 제일적분과 같은 낱말이다."
   - ref: lebl-diffyqs
-    loc: "8.2.4소절 Conservative equations (p.361), 8.3.2소절 Predator-prey or Lotka–Volterra systems (p.370)"
+    loc: "8.2.4소절 Conservative equations (p.361), 8.3.1소절 Pendulum (p.365), 8.3.2소절 Predator-prey or Lotka–Volterra systems (p.370)"
     checked: original
-    note: "출처 p.370 은 해를 따라 변하지 않는 양을 'the constant of motion' 이라 부르고, 시각에 대하여 미분한 식에 방정식을 넣어 0 이 되는 것을 확인한다. (1)과 (2)의 방법이다. p.361 은 방정식 x″ + f(x) = 0 의 해를 따라 변하지 않는 식을 'the Hamiltonian or the energy of the system' 이라 부른다."
+    note: "출처 p.370 은 해를 따라 변하지 않는 양을 'the constant of motion' 이라 부르고, 시각에 대하여 미분한 식에 방정식을 넣어 0 이 되는 것을 확인한다. (1)과 (2)의 방법이다. p.361 은 방정식 x″ + f(x) = 0 의 해를 따라 변하지 않는 식을 'the Hamiltonian or the energy of the system' 이라 부르고, p.365 는 진자의 방정식에서 그런 식을 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

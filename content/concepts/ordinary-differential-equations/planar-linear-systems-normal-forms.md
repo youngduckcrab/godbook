@@ -11,11 +11,11 @@ summary: "2 × 2 실행렬 A 는 판별식 (tr A)² − 4 det A 의 부호에 �
 requires: [real-number-arithmetic, real-order-axioms, order-properties-of-reals, square-root-exists, exponential-function, cosine-and-sine, matrix, matrix-vector-product, matrix-product, matrix-over-a-ring, linear-independence, extension-to-a-basis, dimension, invertible-matrix, trace, determinant, change-of-basis-and-similarity, eigenvalue-and-eigenvector, characteristic-polynomial-2x2, real-eigenvalues-2x2, jordan-block, complex-field, complex-roots-of-characteristic-polynomial, matrix-exponential, matrix-exponential-and-jordan-form, eigenvalue-method, real-solutions-for-complex-eigenvalues, constant-coefficient-linear-system, equilibrium-and-stability, flow-examples]
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "3.1절 The matrix exponential, 식 (3.20)–(3.22) (p.63), (3.24)–(3.29) (p.65); 3.2절 Linear autonomous first-order systems, 식 (3.31), (3.39), (3.40) (p.67), (3.41) (p.68), p.66–69"
+    loc: "3.1절 The matrix exponential, 식 (3.20)–(3.22) (p.63), (3.24)–(3.29) (p.65); 3.2절 Linear autonomous first-order systems, 식 (3.31), (3.39), (3.40) (p.67), (3.41) (p.68), 평면의 경우를 나누는 문단들 (pp.66–69)"
     checked: original
     note: "출처 3.2절은 평면의 방정식을 고윳값이 둘인 경우(실수, 켤레 복소수)와 대각화되지 않는 경우로 나눠 해의 식을 적는다. (3.31)은 좌표를 바꾸어 대각행렬로 만드는 식이고, (3.39)는 켤레 복소수인 고윳값에서 cos, sin 으로 쓴 해, (3.40)과 (3.41)은 대각화되지 않는 경우이다. (3.20)–(3.22)는 2 × 2 행렬의 지수를 쌍곡함수로 한 식에 적은 것이고, 그 증명은 대각합의 절반 δ 를 뺀 행렬 B 의 짝수 번 거듭제곱이 단위행렬의 스칼라배라는 것을 쓴다. 진술 (1)과 같은 사실이다. (3.24)–(3.29)는 복소수인 고윳값의 실수 꼴 블록이다. 이 항목은 (1)에서 겹친 고윳값과 복소수인 근의 경우의 좌표를 얻는다."
   - ref: lebl-diffyqs
-    loc: "3.4.2 소절 Complex eigenvalues, Theorem 3.4.2 (p.145); 3.5절 Two-dimensional systems and their vector fields (pp.147–151), Case 1–6, Table 3.1 (p.150), Exercise 3.5.2, 3.5.3, 3.5.5, 3.5.103 (p.151)"
+    loc: "3.4.3 소절 Complex eigenvalues, Theorem 3.4.2 (p.145); 3.5절 Two-dimensional systems and their vector fields (pp.147–151), Case 1–6, Table 3.1 (p.150), Exercise 3.5.2, 3.5.3, 3.5.5, 3.5.103 (p.151)"
     checked: original
     note: "출처 3.5절은 고윳값이 서로 다르고 0 이 아닌 2 × 2 행렬을 여섯 경우로 나누어 해의 그림을 그린다. 0 인 고윳값과 겹친 고윳값은 p.150 에서 짧게 말하고 연습문제에서 묻는다(Exercise 3.5.2 는 겹친 고윳값, 3.5.3, 3.5.5, 3.5.103 은 0 인 고윳값이 있는 경우). 이 항목은 그 경우를 모두 진술에 넣는다. 예시 '행렬식이 0 인 행렬', '겹친 고윳값을 갖고 대각화되지 않는 행렬'은 그 연습문제들과 같은 종류의 방정식을 다룬다. 반례 '복소수 근이 같지만 표준 꼴이 다른 두 행렬'의 둘째 행렬은 Exercise 3.5.103 의 행렬과 같다. Theorem 3.4.2 는 복소수인 고윳값의 고유벡터의 실수부와 허수부로 두 실수 해를 적는다."
 status: reviewed

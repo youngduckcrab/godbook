@@ -11,13 +11,13 @@ summary: "실수 하나가 매개변수로 든 한 변수 방정식 셋에서, �
 requires: [real-number-arithmetic, real-order-axioms, order-properties-of-reals, absolute-value, square-root-exists, interval, upper-bound-and-supremum, derivative, derivative-rules, derivative-and-monotonicity, continuously-differentiable, function-diverges-to-infinity, equilibrium-and-stability, autonomous-scalar-equation, stability-examples, asymptotic-stability-by-linearization, instability-by-linearization]
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "6.5절 Stability of fixed points, 식 (6.31)–(6.33)과 그 뒤의 문장, Problem 6.17 (p.200); 1.5절 Qualitative analysis of first-order equations, 식 (1.62)의 예 (pp.20–21), Lemma 1.1 (p.21)"
+    loc: "6.5절 Stability of fixed points, 식 (6.31)–(6.33)과 그 뒤의 문장, Problem 6.17 (p.200); 1.3절 First order autonomous equations, Problem 1.9 의 (iii) (p.11); 1.5절 Qualitative analysis of first-order equations, 식 (1.62)의 예 (pp.20–21), Lemma 1.1 (p.21)"
     checked: original
-    note: "(1), (2), (3)의 방정식은 차례로 식 (6.33) ẋ = μ + x², (6.32) ẋ = μx − x², (6.31) ẋ = μx − x³ 이다. 출처는 평형점의 개수와 안정성을 말하고 saddle-node bifurcation, transcritical bifurcation, pitchfork bifurcation 이라는 이름을 적으며, 증명은 Problem 6.17 로 넘긴다. 출처는 (6.32)에 대해 'has two stable fixed points for μ ≠ 0 which collide and exchange stability at μ = 0' 라고 적는다. (2)의 (i)에서 보듯 μ ≠ 0 일 때 두 평형점 가운데 하나는 점근 안정이고 하나는 불안정이다. 출처는 음함수 정리에 의해 평형점의 개수는 오른쪽 변의 x 에 대한 편도함수가 0 인 평형점에서만 바뀔 수 있다고 적는다. (4)는 세 방정식에서 그 도함수의 값을 적은 것이다. 예시 '일정하게 덜어 내는 로지스틱 방정식'은 식 (1.62) ẋ = (1 − x)x − h 와 같은 종류이다. 출처는 h 가 1/4 보다 작을 때, 같을 때, 클 때로 나누어 해가 어디로 가는지 말한다."
+    note: "(1), (2), (3)의 방정식은 차례로 식 (6.33) ẋ = μ + x², (6.32) ẋ = μx − x², (6.31) ẋ = μx − x³ 이다. 출처는 평형점의 개수와 안정성을 말하고 saddle-node bifurcation, transcritical bifurcation, pitchfork bifurcation 이라는 이름을 적으며, 증명은 Problem 6.17 로 넘긴다. 출처는 (6.32)에 대해 'has two stable fixed points for μ ≠ 0 which collide and exchange stability at μ = 0' 라고 적는다. (2)의 (i)에서 보듯 μ ≠ 0 일 때 두 평형점 가운데 하나는 점근 안정이고 하나는 불안정이다. 출처는 음함수 정리에 의해 평형점의 개수는 오른쪽 변의 x 에 대한 편도함수가 0 인 평형점에서만 바뀔 수 있다고 적는다. (4)는 세 방정식에서 그 도함수의 값을 적은 것이다. 예시 '일정하게 덜어 내는 로지스틱 방정식'은 식 (1.62) ẋ = (1 − x)x − h 와 같은 종류이다. 출처는 h 가 1/4 보다 작을 때, 같을 때, 클 때로 나누어 해가 어디로 가는지 말한다. Problem 1.9 의 (iii)도 ẋ = x(1 − x) − c 를 풀라고 한다."
   - ref: lebl-diffyqs
-    loc: "1.6절 Autonomous equations, 수확이 있는 로지스틱 방정식과 Exercise 1.6.2 (pp.53–54); 1.6.1 소절 Exercises, Exercise 1.6.6 (p.55), 1.6.103, 1.6.104 (p.56)"
+    loc: "1.6절 Autonomous equations, 수확이 있는 로지스틱 방정식과 Exercise 1.6.2 (pp.53–54); 1.6.1 소절 Exercises, Exercise 1.6.6 (p.55), 1.6.103, 1.6.104 (p.56); 8.2.5 소절 Exercises, Exercise 8.2.104 (p.363)"
     checked: original
-    note: "출처는 x′ = kx(M − x) − h 에서 h 를 키우면 평형점이 둘에서 하나로, 다시 없는 것으로 바뀌는 것을 k = 0.1, M = 8 에서 h = 1, 1.6, 2 로 보인다. 예시 '일정하게 덜어 내는 로지스틱 방정식'과 같은 종류이다. Exercise 1.6.6 은 수에 비례해 수확하는 방정식을 묻고, 이것은 (2)의 방정식에 양수를 곱한 꼴이다. Exercise 1.6.104 는 x′ = (x − α)(x − β), α < β 의 평형점을 분류하라고 한다. (1)의 (i)은 α = −β 인 경우이다."
+    note: "출처는 x′ = kx(M − x) − h 에서 h 를 키우면 평형점이 둘에서 하나로, 다시 없는 것으로 바뀌는 것을 k = 0.1, M = 8 에서 h = 1, 1.6, 2 로 보인다. 예시 '일정하게 덜어 내는 로지스틱 방정식'과 같은 종류이다. Exercise 1.6.6 은 수에 비례해 수확하는 방정식을 묻고, 이것은 (2)의 방정식에 양수를 곱한 꼴이다. Exercise 1.6.103 은 수확 대신 일정하게 더해 주는 x′ = kx(M − x) + A 를 묻는다. Exercise 1.6.104 는 x′ = (x − α)(x − β), α < β 의 평형점을 분류하라고 한다. (1)의 (i)은 α = −β 인 경우이다. Exercise 8.2.104 는 한 변수 방정식의 평형점의 안정성을 도함수의 부호로 읽는 문제이고 (4)가 쓰는 판정과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

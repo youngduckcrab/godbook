@@ -11,11 +11,11 @@ summary: "로트카–볼테라 방정식의 두 식에 자기 수의 제곱에 
 requires: [set, subset, real-number-arithmetic, real-order-axioms, order-properties-of-reals, interval, derivative, oriented-integral, fundamental-theorem-of-calculus-second-form, natural-logarithm, exponential-function, real-function-space, open-set-in-metric-space, open-ball, continuous-map, continuity-of-maps-into-rn, compact-space, heine-borel-in-rn, partial-derivative, rules-for-k-times-continuously-differentiable-maps, continuously-differentiable-maps-are-locally-lipschitz, equilibrium-and-stability, orbit-of-an-autonomous-system, invariant-set-of-an-autonomous-system, omega-limit-set, limit-set-in-a-compact-set, derivative-along-solutions, lyapunov-stability-theorem, lasalle-invariance-principle, lotka-volterra-system]
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "7.1절 Examples from ecology, 식 (7.7)–(7.12), Theorem 7.3 (pp.210–213), Problem 7.3, 7.4 (p.214)"
+    loc: "7.1절 Examples from ecology, 식 (7.7)–(7.12), Theorem 7.3 (pp.210–213), Problem 7.1, 7.3, 7.4 (p.214)"
     checked: original
-    note: "방정식 (7.7)과 두 결론이 Theorem 7.3 의 것이다. 출처는 α, λ, µ > 0 을 가정하고, 이 항목은 λ 와 μ 가운데 하나가 0 인 경우까지 넣었다. 0 < λ < 1 인 경우의 함수는 (7.10)에서 γ₁ = y₀, γ₂ = x₀ 으로 고른 것과 같고 (7.12)가 그 해를 따른 도함수이다. λ ≥ 1 인 경우에 출처는 제1사분면을 두 직선 L₁, L₂ 로 나누어 좌표의 단조성(Lemma 7.2)으로 증명한다. 이 항목은 그 대신 랴푸노프 함수와 라살의 불변 원리를 쓰며, 이 증명은 이 사이트가 썼다. Problem 7.3 은 로그 좌표와 Bendixson 의 판정으로, Problem 7.4 는 µλ ≥ 1 일 때 다른 방법으로 주기 궤도가 없음을 보이라고 한다. (4)와 결론이 겹친다."
+    note: "방정식 (7.7)과 두 결론이 Theorem 7.3 의 것이다. 출처는 α, λ, µ > 0 을 가정하고, 이 항목은 λ 와 μ 가운데 하나가 0 인 경우까지 넣었다. 0 < λ < 1 인 경우의 함수는 (7.10)에서 γ₁ = y₀, γ₂ = x₀ 으로 고른 것과 같고 (7.12)가 그 해를 따른 도함수이다. λ ≥ 1 인 경우에 출처는 제1사분면을 두 직선 L₁, L₂ 로 나누어 좌표의 단조성(Lemma 7.2, 그 증명은 Problem 7.1)으로 증명한다. 이 항목은 그 대신 랴푸노프 함수와 라살의 불변 원리를 쓰며, 이 증명은 이 사이트가 썼다. Problem 7.3 은 로그 좌표와 Bendixson 의 판정으로, Problem 7.4 는 λ < 1 이고 µλ ≥ 1 일 때 다른 방법으로 주기 궤도가 없음을 보이라고 한다. (4)와 결론이 겹친다."
   - ref: lebl-diffyqs
-    loc: "8.3.3 Exercises, Exercise 8.3.2 (p.371)"
+    loc: "8.3.3 소절 Exercises, Exercise 8.3.2 (p.371)"
     checked: original
     note: "먹이의 식에만 −γx² 을 더한 방정식에서 γ = 0.001 과 γ = 0.01 일 때 평형점을 찾아 분류하고 먼 뒤의 모습을 말하라는 문제이다. 축척을 바꾸면 이 항목의 μ = 0 인 경우이고, 두 값은 각각 λ = 0.25 와 λ = 2.5 에 해당해 (2)와 (3)의 경우이다."
 status: reviewed

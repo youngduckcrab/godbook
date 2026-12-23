@@ -11,13 +11,13 @@ summary: "방정식 y″ = −sin y 의 모든 해를 에너지로 나누어 읽
 requires: [set, subset, even-and-odd, real-number-arithmetic, real-order-axioms, order-properties-of-reals, square-root-exists, interval, derivative, derivative-and-monotonicity, intermediate-value-theorem, second-derivative-test, limit-at-infinity, limits-of-monotone-functions, cosine-and-sine, derivatives-of-cosine-and-sine, definition-of-pi, periodicity-of-trigonometric-functions, trigonometric-addition-formulas, real-function-space, norm-in-inner-product-space, equilibrium-and-stability, flow-of-an-autonomous-system, orbit-of-an-autonomous-system, omega-limit-set, planar-equilibrium-types, newtonian-equation-and-energy]
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "6.7절 Newton's equation in one dimension, 식 (6.48) (pp.204–205), Problem 6.22 (p.206), Problem 6.26 (p.207); 9장 Problem 9.7 (p.261)"
+    loc: "6.7절 Newton's equation in one dimension, 식 (6.48) (pp.204–205), Problem 6.22 (p.206), Problem 6.26 (p.207); 9.2절 Stable and unstable manifolds, Problem 9.4, 9.7 (p.261)"
     checked: original
-    note: "퍼텐셜 1 − cos(x) 를 쓰고 에너지 E 가 0 < E < 2, E = 2, E > 2 인 세 경우로 나누는 것이 같다. 출처는 x 를 2π 를 법으로 보고 준위집합의 모양으로 말한다. E < 2 이면 준위집합이 원과 위상동형이고, E = 2 이면 평형점과 닫히지 않은 두 궤도이고 separatrix 라 하며, E > 2 이면 x 를 2π 를 법으로 볼 때 닫힌 궤도라고 한다. 이 항목은 x 를 실수 그대로 두므로 마지막 경우를 (3)처럼 적는다. Problem 6.22 는 E = 2 일 때 x = 0 에서 x = π 까지 걸리는 시간을 묻고, 확인 질문 '에너지가 $2$이고 $(0, 2)$에서 출발한 해는 유한한 시각에 $(\\pi, 0)$에 이르는가?'와 겹친다. Problem 6.26 은 마찰이 있을 때 에너지로 (0, 0)이 점근 안정임을 보이라고 하고, (5)와 겹친다. Problem 9.7 은 선형화로 평형점의 안정성을 정하고 두 평형점을 잇는 궤도를 찾으라고 한다. (2)와 (4)이다."
+    note: "퍼텐셜 1 − cos(x) 를 쓰고 에너지 E 가 0 < E < 2, E = 2, E > 2 인 세 경우로 나누는 것이 같다. 출처는 x 를 2π 를 법으로 보고 준위집합의 모양으로 말한다. E < 2 이면 준위집합이 원과 위상동형이고, E = 2 이면 평형점과 닫히지 않은 두 궤도이고 separatrix 라 하며, E > 2 이면 x 를 2π 를 법으로 볼 때 닫힌 궤도라고 한다. 이 항목은 x 를 실수 그대로 두므로 마지막 경우를 (3)처럼 적는다. Problem 6.22 는 E = 2 일 때 x = 0 에서 x = π 까지 걸리는 시간을 묻고, 확인 질문 '에너지가 $2$이고 $(0, 2)$에서 출발한 해는 유한한 시각에 $(\\pi, 0)$에 이르는가?'와 겹친다. Problem 6.26 은 마찰이 있을 때 에너지로 (0, 0)이 점근 안정임을 보이라고 하고, (5)와 겹친다. Problem 9.4 는 같은 방정식의 원점에서의 선형화와 안정성을 묻고, Problem 9.7 은 선형화로 평형점의 안정성을 정하고 두 평형점을 잇는 궤도를 찾으라고 한다. (2)와 (4)이다."
   - ref: lebl-diffyqs
-    loc: "8.3.1 Pendulum (pp.364–367), Exercise 8.3.1, 8.3.4 (p.371), Exercise 8.3.5 (p.372)"
+    loc: "8.2.5 소절 Exercises, Exercise 8.2.2 (p.363); 8.3.1 소절 Pendulum (pp.364–367); 8.3.3 소절 Exercises, Exercise 8.3.1, 8.3.4 (p.371), Exercise 8.3.5, 8.3.101 (p.372)"
     checked: original
-    note: "길이와 중력 상수가 든 꼴 θ″ + (g/L)sin θ = 0 을 다룬다. g/L = 1 이면 이 항목의 방정식이다. 야코비 행렬로 짝수 배의 평형점은 안정한 중심점, 홀수 배의 평형점은 불안정한 안장점이라고 하고, 주기를 이상적분으로 쓴 뒤 처음 각이 π 에 가까워지면 주기가 끝없이 커진다고 적는다. '흔들리는 폭과 주기'는 이 말을 수로 본 것이다. Exercise 8.3.5 는 맨 아래에서 준 속도가 얼마보다 크면 계속 도는지, 정확히 그 속도이면 어떻게 되는지를 묻고, (3)과 (4)의 경우이다. Exercise 8.3.4 는 한 바퀴 도는 시간을 적분으로 쓰라고 하고, (3)의 T 에 해당한다. Exercise 8.3.1 은 마찰이 있을 때 평형점을 분류하라고 한다."
+    note: "길이와 중력 상수가 든 꼴 θ″ + (g/L)sin θ = 0 을 다룬다. g/L = 1 이면 이 항목의 방정식이다. 해를 따라 변하지 않는 양으로 ω²/2 − (g/L)cos θ 를 든다(p.365). g/L = 1 이면 이 항목의 에너지에서 1 을 뺀 것이다. 야코비 행렬로 짝수 배의 평형점은 안정한 중심점, 홀수 배의 평형점은 불안정한 안장점이라고 하고, 주기를 이상적분으로 쓴 뒤 처음 각이 π 에 가까워지면 주기가 끝없이 커진다고 적는다. '흔들리는 폭과 주기'는 이 말을 수로 본 것이다. Exercise 8.3.5 는 맨 아래에서 준 속도가 얼마보다 크면 계속 도는지, 정확히 그 속도이면 어떻게 되는지를 묻고, (3)과 (4)의 경우이다. Exercise 8.3.4 는 한 바퀴 도는 시간을 적분으로 쓰라고 하고, (3)의 T 에 해당한다. Exercise 8.3.1 과 8.3.101 은 마찰이 작을 때와 클 때 평형점을 분류하라고 한다. Exercise 8.2.2 의 b)는 θ″ + sin θ = 0 의 평형점을 찾아 분류하는 문제이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 H(p, q) 에 대하여 q̇ = ∂H/∂p, ṗ = −∂H/∂q 로 쓴다. 이 항목의 x₁, x₂ 는 출처의 q, p 이다. 8.3절은 여러 자유도에서 H 가 constant of motion 임을 계산하고(p.240), 해밀턴 벡터장의 발산이 0 이라는 것에서 부피가 보존된다고 적는다(p.241). 발산이 0 이라는 것이 (4)의 대각합이 0 이라는 것과 같은 계산이다. 6.7절의 Newton's equation 에 대한 물음 'a fixed point cannot be asymptotically stable (why?)'(p.204)가 (3)의 특별한 경우이다."
   - ref: lebl-diffyqs
-    loc: "8.2.4 Conservative equations (pp.361–362)"
+    loc: "8.2.4 소절 Conservative equations (pp.361–362)"
     checked: original
     note: "출처는 x″ + f(x) = 0 꼴에서만 y²/2 + ∫f(x)dx 를 Hamiltonian 이라 부르고, 고윳값이 부호가 다른 두 실수이거나 순허수라서 평형점이 안장점이거나 안정한 중심점이고 sink 나 source 는 없다고 한다. (3)과 (4)의 특별한 경우이다. 출처는 f′(x) = 0 인 평형점을 이 분류에서 뺀다."
 status: reviewed
