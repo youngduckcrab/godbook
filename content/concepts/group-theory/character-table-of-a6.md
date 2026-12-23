@@ -11,13 +11,13 @@ requires: [symmetric-group, alternating-group, character-table-of-s6, conjugacy-
 proof: full
 sources:
   - ref: singh-representation-theory-of-finite-groups
-    loc: "14.1. Character Table of A5, Proposition 14.5 (pp.66–68)"
+    loc: "14.1. Character Table of A5, Proposition 14.5, Exercise 14.6 뒤의 Remark (pp.66–68)"
     checked: original
-    note: "출처는 A₅ 의 표를 S₅ 의 표에서 얻는다. 갈라지는 지표의 두 조각에 대하여 길이 5 인 순환치환의 두 켤레류에서의 값 a₃, a₄ 를, 합이 1 이라는 것, 실수라는 것(Proposition 14.5), 노름에서 나오는 a₃² + a₄² = 3 으로 구한다. 이 항목은 같은 방법을 S₆ 과 A₆ 에 쓰고, 두 값이 A₅ 에서와 같은 두 수가 된다."
+    note: "출처는 A₅ 의 표를 S₅ 의 표에서 얻는다. 갈라지는 지표의 두 조각에 대하여 길이 5 인 순환치환의 두 켤레류에서의 값 a₃, a₄ 를, 합이 1 이라는 것, 실수라는 것(Proposition 14.5), 노름에서 나오는 a₃² + a₄² = 3 으로 구한다. 이 항목은 같은 방법을 S₆ 과 A₆ 에 쓰고, 두 값이 A₅ 에서와 같은 두 수가 된다. Remark 는 대칭군의 지표의 값은 늘 정수이지만 교대군에서는 그렇지 않다고 적고 A₄ 와 A₅ 를 든다. '정수가 아닌 지표의 값'은 같은 일을 A₆ 에서 본 것이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "3.8 Character tables, examples, Example 3.15 (pp.41–42)"
     checked: original
-    note: "출처의 A₅ 의 표에서 두 3차원 표현의 (12345), (13245) 에서의 값이 (1 ± √5)/2 이다. 예 'ζ₁ 을 A₅ 로 제한하기' 가 이 항목의 값과 A₅ 의 표를 잇는다."
+    note: "출처의 A₅ 의 표에서 두 3차원 표현의 (12345), (13245) 에서의 값이 (1 ± √5)/2 이다. 예 '$\\zeta_1$을 $A_5$로 제한하기'가 이 항목의 값과 A₅ 의 표를 잇는다. 출처는 그 두 표현이 S₅ 의 (12)로 켤레를 취해 서로 바뀐다고 적으며, (4)에 해당하는 A₅ 의 사실이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

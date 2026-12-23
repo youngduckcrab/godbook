@@ -11,13 +11,13 @@ requires: [symmetric-group, cycle-permutation, conjugacy-class, sign-of-a-permut
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.17.8. Characters of small symmetric groups (pp.537–538); 5.17.10. An outlook on the Murnaghan–Nakayama rule, Theorem 5.17.40 (p. 546)"
+    loc: "5.17.8. Characters of small symmetric groups (pp.537–538); 5.17.9. An explicit formula for the character of S^λ, Corollary 5.17.35 (p. 542); 5.17.10. An outlook on the Murnaghan–Nakayama rule, Theorem 5.17.40 (p. 546)"
     checked: original
-    note: "출처는 n ≤ 4 의 표를 싣고 'Character tables of S₅, S₆, …, S₁₀ can be found in [JamKer81, §I.A]' 라고 적는다. 그 책은 보지 않았다. 이 항목의 값은 증명에서 계산한 것이고, 행의 직교 관계로도 확인했다. 행을 슈페히트 표현의 분할로, 열을 순환형의 분할로 적는 방식은 출처의 표와 같고, 열의 차례는 짝치환을 앞에, 홀치환을 뒤에 두어 출처와 다르다."
+    note: "출처는 n ≤ 4 의 표를 싣고 'Character tables of S₅, S₆, …, S₁₀ can be found in [JamKer81, §I.A]' 라고 적는다. 그 책은 보지 않았다. 이 항목의 값은 증명에서 계산한 것이고, 행의 직교 관계로도 확인했다. 행을 슈페히트 표현의 분할로, 열을 순환형의 분할로 적는 방식은 출처의 표와 같고, 열의 차례는 짝치환을 앞에, 홀치환을 뒤에 두어 출처와 다르다. 호환에서의 값인 ℰ₇ 열은 Corollary 5.17.35 의 식으로도 얻을 수 있다. Theorem 5.17.40 은 (4,1²) 과 (3,2,1) 의 행에 쓰는 규칙을 증명 없이 진술한 것이다."
   - ref: kochhar-wildon-murnaghan-nakayama
     loc: "1. Introduction, Theorem 1.1 (p. 1)"
     checked: original
-    note: "(4,1²) 과 (3,2,1) 의 행을 구할 때 쓰는 규칙이 이 정리이다. 이 항목은 그것을 murnaghan-nakayama-rule 의 번호 집합 꼴로 쓴다."
+    note: "(4,1²) 과 (3,2,1) 의 행을 구할 때 쓰는 규칙이 이 정리이다. 이 항목은 그것을 무르나간–나카야마 규칙 항목의 번호 집합 꼴로 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

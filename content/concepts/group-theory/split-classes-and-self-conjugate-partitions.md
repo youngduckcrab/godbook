@@ -13,15 +13,19 @@ sources:
   - ref: prasad-introduction-to-schur-polynomials
     loc: "16. Giambelli's Identity, Definition 16.1, Example 16.2 와 그 뒤의 두 문장 (p.24)"
     checked: original
-    note: "출처는 대각선의 칸 (i, i) 의 오른쪽과 아래쪽에 있는 칸의 개수 α_i, β_i 로 분할을 적는 'Frobenius coordinates' 를 정하고, 'the Young diagram of λ can be recovered from the data' 라고 한다. 켤레 분할의 좌표는 (β|α) 라고도 적는다. 이 항목의 대각선 훅 길이는 α_i + β_i + 1 이고, 자기켤레이면 α_i = β_i 이므로 2α_i + 1 이다. 출처의 'Durfee rank' 가 이 항목의 d 이다."
+    note: "출처는 대각선의 칸 (i, i) 의 오른쪽과 아래쪽에 있는 칸의 개수 α_i, β_i 로 분할을 적는 'Frobenius coordinates' 를 정하고, 'the Young diagram of λ can be recovered from the data' 라고 한다. 켤레 분할의 좌표는 (β|α) 라고도 적는다. 이 항목의 대각선 훅 길이는 α_i + β_i + 1 이고, 자기켤레이면 α_i = β_i 이므로 2α_i + 1 이다. Example 16.2 는 분할의 크기가 d + |α| + |β| 라고 적으며, 이것은 대각선 훅 길이의 합이 n 이라는 (2)의 등식이다. 출처의 'Durfee rank' 가 이 항목의 d 이다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
     loc: "2.8. Skewing and Lam's proof of the skew Pieri rule, Exercise 2.8.6 (a) (p.79)"
     checked: original
     note: "출처의 연습문제는 길이가 k 인 n 의 분할의 개수 p(n, k) 와 자기켤레 분할의 개수 c(n) 에 대하여 (−1)ⁿc(n) = Σ(−1)ᵏp(n, k) 를 보이게 한다. 순환형의 분할이 λ 인 치환의 부호가 (−1)^{n−ℓ(λ)} 이므로 이 등식은 (5)와 같은 말이다. 이 항목은 (5)를 Aₙ 의 기약 지표와 켤레류의 개수를 견주어 얻는다."
   - ref: singh-representation-theory-of-finite-groups
-    loc: "14.1. Character Table of A5 (pp.66–68)"
+    loc: "12.2. Character Table of Some Groups, Example 12.9 (pp.58–59); 14.1. Character Table of A5 (pp.66–68)"
     checked: original
-    note: "n = 5 의 경우가 출처에 나온다. S₅ 에서 켤레인 (12345) 와 (13452) 가 A₅ 에서 원소가 12 개씩인 두 켤레류로 나뉘고, 제한이 기약이 아닌 S₅ 의 기약 지표는 χ₅ 하나이다."
+    note: "n = 5 의 경우가 출처에 나온다. S₅ 에서 켤레인 (12345) 와 (13452) 가 A₅ 에서 원소가 12 개씩인 두 켤레류로 나뉘고, 제한이 기약이 아닌 S₅ 의 기약 지표는 χ₅ 하나이다. Example 12.9 의 A₄ 의 표는 (123)과 (132)를 다른 열에 두며, n = 4 에서 순환형이 (3, 1)인 켤레류가 갈라진 것이다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "3.3 Partitions of Integers, Exercises 3.3, 연습문제 7 (p.62)"
+    checked: original
+    note: "이 연습문제가 (3)에서 나오는, 자기켤레인 n 의 분할의 개수와 서로 다른 홀수로의 n 의 분할의 개수가 같다는 것이다. 출처는 자기켤레를 그림이 대각선에 대하여 대칭이라는 것으로 정의한다. (3)은 전단사와 그 역을 함께 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

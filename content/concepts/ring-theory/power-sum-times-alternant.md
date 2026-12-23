@@ -13,13 +13,13 @@ sources:
   - ref: etingof-introduction-to-representation-theory
     loc: "4.14절의 Theorem 4.46 앞의 멱합의 정의, p. 60; 4.15 The Frobenius character formula, Theorem 4.47, p. 61"
     checked: original
-    note: "출처는 멱합 H_m(x) = Σ x_i^m 을 정하고, 대칭군의 기약 지표의 값이 차의 곱 ∏_{i<j}(x_i − x_j) 에 멱합들을 곱한 다항식의 계수라고 적는다. 이 항목은 그런 곱에서 멱합 하나를 곱하는 걸음을 교대다항식으로 적은 것이다. 출처의 Theorem 4.47 은 계수를 하나씩 뽑는 꼴이다. (1)의 진술과 증명은 이 항목이 썼다."
+    note: "출처는 멱합 H_m(x) = Σ x_i^m 을 정하고, 대칭군의 기약 지표의 값이 차의 곱 ∏_{i<j}(x_i − x_j) 에 멱합들을 곱한 다항식의 계수라고 적는다. 이 항목은 그런 곱에서 멱합 하나를 곱하는 걸음을 교대다항식으로 적은 것이다. 출처의 Theorem 4.47 은 계수를 하나씩 뽑는 꼴이다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
-    loc: "2.6. Bialternants, Littlewood-Richardson: Stembridge's concise proof, Definition 2.6.2, p. 67, Example 2.6.3, p. 68"
+    loc: "2.6. Bialternants, Littlewood-Richardson: Stembridge's concise proof, Definition 2.6.2, p. 67, Example 2.6.3, p. 68; 5.4. The Hopf algebra NSym dual to QSym, Exercise 5.4.12 (g), p. 161"
     checked: original
-    note: "증명이 쓰는 행렬식 D(l_1, …, l_N) 은 출처가 0 이상인 정수의 아무 열 α 에서 정한 a_α 와 견줄 수 있다. 출처는 부정원을 행에 놓는다. 같은 지수가 있으면 0 이고 지수의 자리를 바꾸면 부호가 붙는다는 것을 Example 2.6.3 이 보인다. 증명의 둘째 걸음이 쓰는 것과 같다."
+    note: "증명이 쓰는 행렬식 D(l_1, …, l_N) 은 출처가 0 이상인 정수의 아무 열 α 에서 정한 a_α 와 견줄 수 있다. 출처는 부정원을 행에 놓는다. 같은 지수가 있으면 0 이고 지수의 자리를 바꾸면 부호가 붙는다는 것을 Example 2.6.3 이 보인다. 증명의 둘째 걸음이 쓰는 것과 같다. Exercise 5.4.12 (g)는 멱합 p_n 이 훅 모양 (n − i, 1^i)의 슈어 함수에 (−1)^i 를 붙여 더한 것이라는 문제이다. 부정원을 n개 이상으로 두고 차의 곱을 곱하면 (1)에서 M 이 0 부터 이어진 수들인 경우이고, '구슬 셋을 세 칸씩 옮기기'가 그 n = 3 이다."
   - ref: prasad-introduction-to-schur-polynomials
-    loc: "4. Interpretation of Alternants with Labeled Abaci, p. 4–5; 6. Pieri's rule, Theorem 6.1 의 증명, p. 6–7"
+    loc: "4. Interpretation of Alternants with Labeled Abaci, pp. 4–5; 6. Pieri's rule, Theorem 6.1 의 증명, pp. 6–7"
     checked: original
     note: "출처는 행렬식 a_{λ+δ} 의 항을 번호가 붙은 구슬이 놓인 주판으로 읽고, 완전대칭다항식을 곱하는 것을 구슬을 옮기는 것으로 읽어 부딪히는 경우를 서로 지운다. 이 항목의 직관이 구슬을 옮기는 것으로 말하는 것과 같은 발상이다. 출처는 구슬 여러 개를 옮기고, 이 항목의 멱합은 구슬 하나만 옮긴다."
 status: reviewed

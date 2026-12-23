@@ -11,13 +11,13 @@ requires: [injective-surjective-bijective, subset-of-finite-set, prime-number, w
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.17.10. An outlook on the Murnaghan–Nakayama rule, Definition 5.17.36 (p. 543), Exercise 5.17.6, Exercise 5.17.7, Exercise 5.17.8, Exercise 5.17.9, Exercise 5.17.10 (p. 544), Definition 5.17.37 (p. 545)"
+    loc: "5.17.10. An outlook on the Murnaghan–Nakayama rule, Definition 5.17.36 과 그 뒤의 그림 (pp. 543–544), Exercise 5.17.5, Exercise 5.17.6, Exercise 5.17.7, Exercise 5.17.8, Exercise 5.17.9, Exercise 5.17.10 (p. 544), Definition 5.17.37 (p. 545)"
     checked: original
-    note: "Definition 5.17.36 의 'rim hook' 은 칸을 한 줄로 늘어놓아 다음 칸이 언제나 바로 앞 칸의 위쪽이나 오른쪽 이웃이 되게 할 수 있는, 공집합이 아닌 그림이다. 이 항목은 띠를 칸 하나에서 정하는 식으로 정의하고, 출처의 조건을 만족한다는 것을 (3)의 (iii)에서, 거꾸로 그 조건을 만족하는 기운 그림이 이 항목의 띠라는 것을 (4)에서 보인다. Exercise 5.17.8 은 (i, j) 에 j − i 를 대응시키는 함수로 띠를 판정하는 문제로 (3)의 (iii)과 이어지고, Exercise 5.17.9 는 이어져 있고 2 × 2 정사각형을 품지 않는다는 판정, Exercise 5.17.10 은 두 분할의 항 사이의 등식으로 하는 판정으로 (2)의 식에 해당한다. Exercise 5.17.6 은 영 그림 전체가 띠가 되는 경우이고, Exercise 5.17.7 의 사상을 쓰면 (7)과 닮은 대칭을 얻는다. 다리 길이는 Definition 5.17.37 의 'leg length' 이다."
+    note: "Definition 5.17.36 의 'rim hook' 은 칸을 한 줄로 늘어놓아 다음 칸이 언제나 바로 앞 칸의 위쪽이나 오른쪽 이웃이 되게 할 수 있는, 공집합이 아닌 그림이다. 어느 영 그림에서 떼어 내는지는 정의에 들어 있지 않다. 이 항목은 영 그림 하나를 정하고 그 안의 띠를 칸 하나에서 정하는 식으로 정의하고, 출처의 조건을 만족한다는 것을 (3)의 (iii)에서, 거꾸로 그 조건을 만족하는 기운 그림이 이 항목의 띠라는 것을 (4)에서 보인다. Exercise 5.17.5 는 두 좌표가 1 이상인 칸으로 된 띠가 기운 그림이라는 것이다. Exercise 5.17.8 은 (i, j) 에 j − i 를 대응시키는 함수로 띠를 판정하는 문제로 (3)의 (iii)과 이어지고, Exercise 5.17.9 는 이어져 있고 2 × 2 정사각형을 품지 않는다는 판정, Exercise 5.17.10 은 두 분할의 항 사이의 등식으로 하는 판정으로 (2)의 식에 해당한다. Exercise 5.17.6 은 영 그림 전체가 띠가 되는 경우로 '칸이 $n$개인 영 그림 전체가 테두리 띠가 되는 것은 언제인가요?'와 같다. Exercise 5.17.7 은 행과 열을 맞바꾸어도 'rim hook' 이라는 것으로 (7)의 첫 등식에 해당한다. p. 543 의 'rim hook' 이 아닌 그림에는 2 × 2 정사각형을 품은 것과 대각선으로만 닿은 칸이 있는 것이 있어 '두 영 그림의 차이가 띠가 아닌 경우'의 두 예와 같은 까닭을 보인다. Definition 5.17.37 의 'leg length' 는 칸이 있는 행의 개수에서 1 을 뺀 수로 정의되고, 이 항목의 다리 길이는 (1)에 의해 그것과 같다."
   - ref: kochhar-wildon-murnaghan-nakayama
-    loc: "1. Introduction, Theorem 1.1 과 그 앞의 정의 (p. 1)"
+    loc: "1. Introduction, Theorem 1.1 과 그 앞의 정의 (p. 1), Example 1.2 (p. 2)"
     checked: original
-    note: "출처는 이어져 있고 분할 (2, 2) 를 이루는 네 칸을 품지 않는 기운 그림을 'border strip' 이라 하고, 띠가 놓인 행의 개수에서 1 을 뺀 수를 ht 로 쓴다. 이 항목의 다리 길이가 그 수이다. Theorem 1.1 은 띠를 떼어 얻는 분할 전체에 걸친 합이고 (6)은 같은 합을 훅 길이가 r 인 칸 전체에 걸친 합으로 적은 것이다."
+    note: "출처는 이어져 있고 분할 (2, 2) 를 이루는 네 칸을 품지 않는 기운 그림을 'border strip' 이라 하고, 띠가 놓인 행의 개수에서 1 을 뺀 수를 ht 로 쓴다. 이 항목의 다리 길이는 (1)에 의해 그 수이다. 이어져 있다는 것과 네 칸을 품지 않는다는 것은 이 항목에서 (3)의 (iii)과 (ii)로 나온다. Theorem 1.1 은 띠를 떼어 얻는 분할 전체에 걸친 합이고 (6)은 같은 합을 훅 길이가 r 인 칸 전체에 걸친 합으로 적은 것이다. Example 1.2 는 (4, 4, 4)에서 길이 5 인 띠 둘을 그림으로 떼며, 'λ = (4, 3, 1) 에서 길이가 4인 띠'와 같은 종류의 계산이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

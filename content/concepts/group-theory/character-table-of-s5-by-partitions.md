@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 분할을 쓰지 않고 S₅ 의 지표표를 χ₁, …, χ₇ 로 적는다(p.64). 이 항목의 이름으로는 차례로 χ^{(5)}, χ^{(1⁵)}, χ^{(4,1)}, χ^{(2,1³)}, χ^{(3,1²)}, χ^{(3,2)}, χ^{(2²,1)} 이고 값이 같다. 출처의 열은 1, (12), (123), (12)(34), (1234), (12)(345), (12345) 의 차례여서 이 항목의 열과는 셋째와 넷째가 바뀌어 있다. (3)의 A₅ 로의 제한은 출처 14.1절의 'Resχ₁ = Resχ₂, Resχ₃ = Resχ₄ and Resχ₆ = Resχ₇' 과 Resχ₅ = ψ₄ + ψ₅ 이다."
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.17.8. Characters of small symmetric groups (pp.537–538)"
+    loc: "5.17.8. Characters of small symmetric groups (pp.537–538); 5.17.9. An explicit formula for the character of S^λ, Corollary 5.17.35 (p.542)"
     checked: original
-    note: "출처는 행을 슈페히트 표현의 분할로, 열을 순환형의 분할로 적은 지표표를 n ≤ 4 에서 싣고, 이 항목은 같은 방식의 표를 n = 5 에서 적는다. 출처는 S₅ 부터의 표는 다른 책에 있다고만 적는다."
+    note: "출처는 행을 슈페히트 표현의 분할로, 열을 순환형의 분할로 적은 지표표를 n ≤ 4 에서 싣고, 이 항목은 같은 방식의 표를 n = 5 에서 적는다. 출처는 S₅ 부터의 표는 다른 책에 있고 컴퓨터로도 계산할 수 있다고 적는다. Corollary 5.17.35 는 호환에서의 값을 표준 타블로의 개수와 분할로 적은 식이고, 표의 (2, 1³) 열이 그 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

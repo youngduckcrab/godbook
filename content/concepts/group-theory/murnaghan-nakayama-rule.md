@@ -11,13 +11,13 @@ requires: [finite-set, disjoint-union-count, prime-number, well-ordering-princip
 proof: full
 sources:
   - ref: kochhar-wildon-murnaghan-nakayama
-    loc: "1. Introduction, Theorem 1.1, Example 1.2 과 그 뒤의 역사 설명 (pp. 1–2)"
+    loc: "1. Introduction, Theorem 1.1, Example 1.2 과 그 뒤의 역사 설명 (pp. 1–2), References [7], [10], [11] (p. 21)"
     checked: original
     note: "Theorem 1.1 이 같은 규칙이다. 출처는 순환치환 하나와 나머지 수의 치환 π 의 곱에서의 값을, λ 에서 'border strip' 을 떼어 낸 분할 전체에 걸친 합으로 적고 부호의 지수를 띠가 놓인 행의 개수에서 1 을 뺀 수로 준다. 이 항목의 (1)은 같은 합을 번호 집합으로 적은 것이다. 출처의 증명은 표준 기저에 관한 순환치환의 행렬의 대각합을 세는 것이고, 이 항목은 프로베니우스 지표 공식에서 계수를 비교한다. 출처는 2쪽에서 프로베니우스 공식의 따름으로 얻는 증명이 가장 처음의 것이었다고 적는다. Example 1.2 는 S₁₂ 의 치환 하나에서 이 규칙을 되풀이해 쓴다."
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.17.10. An outlook on the Murnaghan–Nakayama rule, Theorem 5.17.40 (p. 546)"
+    loc: "5.17.10. An outlook on the Murnaghan–Nakayama rule, Definition 5.17.38 (p. 545), Theorem 5.17.40 과 그 뒤의 문단 (p. 546); 5.17.5. Quotients and direct sums, Example 5.17.21 (p. 522)"
     checked: original
-    note: "출처는 기운 모양의 슈페히트 표현까지 다루며, 궤도를 하나씩 떼는 대신 모든 궤도의 크기를 내용으로 갖는 'rim hook tableau' 전체에 걸친 합으로 진술한다. (1)과 (5)를 궤도가 없어질 때까지 되풀이하면 곧은 모양에서의 그 합을 얻는다. 출처는 증명을 싣지 않고 다른 책을 가리킨다."
+    note: "출처는 기운 모양의 슈페히트 표현까지 다루며, 궤도를 하나씩 떼는 대신 모든 궤도의 크기를 내용으로 갖는 'rim hook tableau' 전체에 걸친 합으로 진술한다. (1)과 (5)를 궤도가 없어질 때까지 되풀이하면 곧은 모양에서의 그 합을 얻는다. 출처는 증명을 싣지 않고 다른 책을 가리키며, 여러 책의 되풀이하는 꼴의 규칙이 이 정리와 동치라고 적는다. Example 5.17.21 의 고정점의 개수에서 1 을 뺀 지표는 '$n \\ge 2$일 때 $\\lambda = (n - 1, 1)$에 이 규칙을 쓰면 고정점의 개수에서 1을 뺀 수가 나오나요?'에서 규칙으로 다시 얻는 값이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

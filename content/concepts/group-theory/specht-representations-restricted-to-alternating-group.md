@@ -13,11 +13,15 @@ sources:
   - ref: singh-representation-theory-of-finite-groups
     loc: "Chapter 14. Restriction of a Representation, Proposition 14.2 (p.65), Theorem 14.3 (pp.65–66), Corollary 14.4 (p.66); 14.1. Character Table of A5 (pp.66–68)"
     checked: original
-    note: "출처 Corollary 14.4 는 지표가 2 인 부분군으로 제한한 기약 지표가, 그 부분군 밖에 0 이 아닌 값이 있으면 기약이고 없으면 두 기약 지표의 합이라는 것이다. 출처는 이것을 S₅ 와 A₅ 에 쓰고, 이 항목은 S_n 과 A_n 에 쓰면서 어느 경우인지를 분할로 읽는다. H 의 모든 기약 지표가 G 의 기약 지표의 제한에 나타난다는 것은 Proposition 14.2 이다."
+    note: "출처 Corollary 14.4 는 왼쪽 잉여류가 둘인 부분군('index 2')으로 제한한 기약 지표가, 그 부분군 밖에 0 이 아닌 값이 있으면 기약이고 없으면 두 기약 지표의 합이라는 것이다. 출처는 이것을 S₅ 와 A₅ 에 쓰고, 이 항목은 S_n 과 A_n 에 쓰면서 어느 경우인지를 분할로 읽는다. H 의 모든 기약 지표가 G 의 기약 지표의 제한에 나타난다는 것은 Proposition 14.2 이다."
   - ref: grinberg-symmetric-group-algebra
     loc: "5.18. The sign-twist of an Sn-representation, Theorem 5.18.13 (p.557)"
     checked: original
-    note: "이 항목이 쓰는 'χ^{λ′} = sgn·χ^λ' 의 근거이다. 증명은 sign-twist-of-specht-representation 에 있다."
+    note: "이 항목이 쓰는 'χ^{λ′} = sgn·χ^λ' 의 근거이다. 증명은 '부호를 곱한 슈페히트 표현과 켤레 분할' 항목에 있다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "3.8 Character tables, examples, A₄ 의 지표표 (pp.40–41), Example 3.15 와 A₅ 에 관한 설명 (pp.41–42)"
+    checked: original
+    note: "출처는 A₅ 의 두 3차원 표현 가운데 하나가 다른 하나를 S₅ 의 (12)로 켤레를 취하는 자기동형으로 비튼 것이고, 두 지표는 길이 5 인 순환치환의 두 켤레류의 값이 서로 바뀐 것이라고 적는다. (2)의 (ii)에서 n = 5, λ = (3, 1²)인 경우이다. '$n = 3$과 $n = 4$'에 나오는 A₄ 의 네 지표는 p.41 의 표에 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

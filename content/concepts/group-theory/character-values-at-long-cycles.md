@@ -11,13 +11,17 @@ requires: [prime-power-divisors, symmetric-group, orbits-of-a-permutation, cycle
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.17.10. An outlook on the Murnaghan–Nakayama rule, Corollary 5.17.41, Exercise 5.17.11 (p. 546), Exercise 5.17.6 (p. 544)"
+    loc: "5.17.8. Characters of small symmetric groups, n = 4 의 표 (p. 538); 5.17.10. An outlook on the Murnaghan–Nakayama rule, Corollary 5.17.41, Exercise 5.17.11 (p. 546), Exercise 5.17.6 (p. 544)"
     checked: original
-    note: "Corollary 5.17.41 은 기운 모양의 슈페히트 표현의 지표가 길이 n 인 순환치환에서 갖는 값을, 그 모양이 'rim hook' 이면 다리 길이로 정한 부호, 아니면 0 이라고 진술한다. 곧은 모양이 'rim hook' 인 것은 훅 모양일 때이므로(Exercise 5.17.6) 곧은 모양에서는 (1)이 된다. Exercise 5.17.11 은 이 따름정리를 무르나간–나카야마 규칙에서 끌어내는 문제와, 규칙을 쓰지 않고 증명하는 문제이다."
+    note: "Corollary 5.17.41 은 기운 모양의 슈페히트 표현의 지표가 길이 n 인 순환치환에서 갖는 값을, 그 모양이 'rim hook' 이면 다리 길이로 정한 부호, 아니면 0 이라고 진술한다. 곧은 모양이 'rim hook' 인 것은 훅 모양일 때이므로(Exercise 5.17.6) 곧은 모양에서는 (1)이 된다. Exercise 5.17.11 은 이 따름정리를 무르나간–나카야마 규칙에서 끌어내는 문제와, 규칙을 쓰지 않고 증명하는 문제이다. p. 538 의 표에서 순환형이 (4)인 열이 'S₄ 와 S₅ 에서의 값'의 첫째 표와 같다."
   - ref: kochhar-wildon-murnaghan-nakayama
-    loc: "6. Proof of Theorem 1.1, Lemma 6.2, Proposition 6.3 (p. 20)"
+    loc: "1. Introduction, 식 (1.1) (p. 2); 6. Proof of Theorem 1.1, Lemma 6.2, Proposition 6.3 (p. 20)"
     checked: original
     note: "Lemma 6.2 는 길이 n 인 순환치환에서 값이 0 이 아닌 것이 정확히 훅 모양일 때라는 진술이다. 출처는 훅 모양에서의 값을 먼저 구한 뒤, 값의 제곱의 합이 순환치환의 중심화군의 원소의 개수 n 이라는 열 직교 관계로 나머지가 0 임을 얻는다. 이 항목은 훅 길이가 n 인 칸을 찾는다. Lemma 6.2 의 증명은 훅 모양 (n − ℓ, 1^ℓ) 에서의 값을 (−1)^{ℓ−1} 로 적는데, ℓ = 0 이면 자명한 표현의 지표의 값이 −1 이 되므로 지수는 ℓ 이어야 한다. 같은 증명이 인용하는 (1.1)의 지수로도 ℓ 이 나온다."
+  - ref: grinberg-reiner-hopf-algebras-in-combinatorics
+    loc: "5.4. The Hopf algebra NSym dual to QSym, Exercise 5.4.12 (g) (p.161); 4.4. Symmetric groups, Theorem 4.4.1 의 증명 (p.126)"
+    checked: original
+    note: "Exercise 5.4.12 (g)는 멱합 p_n 이 훅 모양의 슈어 함수 s_{(n−i, 1^i)} 에 (−1)^i 를 붙여 더한 것이라는 문제이다. Theorem 4.4.1 의 대응은 기약 지표를 슈어 함수로, 길이 n 인 순환치환 전체에서만 1 인 류함수를 p_n/n 으로 보내므로, 이 등식의 계수가 (1)의 값이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
