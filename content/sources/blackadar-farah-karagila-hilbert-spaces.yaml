@@ -1,0 +1,10 @@
+type: paper
+authors: [Bruce Blackadar, Ilijas Farah, Asaf Karagila]
+title: "Hilbert Spaces Without the Countable Axiom of Choice"
+edition: "arXiv:2304.09602v3 (2023-10-26)"
+year: 2023
+url: https://arxiv.org/abs/2304.09602
+arxiv: "2304.09602"
+access: open
+license: CC BY 4.0
+note: "52쪽. 인쇄 쪽과 PDF 쪽이 같다. arXiv 목록의 제목은 'Hilbert Spaces Without Countable AC' 이다. 이 사이트는 1–4절(완비성의 여러 정의, 힐베르트 공간, ℓ²(X), 가분 힐베르트 공간)과 7.0–7.1절(작용소의 공간, 수반, 콤팩트 작용소)을 근거로 쓰고, 6.0.6절(코시 완비이지만 σ-완비가 아닌 내적공간의 예)은 출처의 말로만 가리킨다. 내적은 첫째 자리에 대하여 선형이다."

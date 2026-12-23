@@ -1,0 +1,10 @@
+type: paper
+authors: [Alex J. Best, Christopher Birkbeck, Riccardo Brasca, Eric Rodriguez Boidi]
+title: "Fermat's Last Theorem for regular primes (short paper)"
+edition: "arXiv v2 (2023-05-21)"
+year: 2023
+url: https://arxiv.org/abs/2305.08955
+arxiv: "2305.08955"
+access: open
+license: CC BY 4.0
+note: "PDF 는 8쪽이고 논문의 쪽 번호는 36:1–36:8 이다(36:k 는 PDF k쪽). 정칙 소수에 대한 페르마의 마지막 정리의 첫째 경우를 Lean 으로 형식화한 일을 설명하는 짧은 논문이다. 증명 전체는 싣지 않고 별도의 저장소와 계획서를 가리킨다. 이 사이트는 정칙 소수의 정의, 첫째 경우의 진술(Theorem 2), 가역원에 관한 Lemma 3 의 진술의 근거로 쓰고, 증명은 이 논문에 없다. 이 사이트가 받은 PDF 의 sha256 은 aa4bf5424ba2d651e177391181be38ad799ecfef345dcbbad07147a808b14eec 이다(2026-12-23 에 받음)."
