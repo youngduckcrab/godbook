@@ -11,9 +11,9 @@ requires: [infinite-product, infinite-product-of-holomorphic-functions, weierstr
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "8.2.2 소절, pp.203–204; Exercise 8.2.6, Proposition 8.2.6, p.204"
+    loc: "8.2.2 소절, pp.203–204; Exercise 8.2.6, Proposition 8.2.6, p.204; Exercise 8.2.8, p.205; 9.4절, Example 9.4.2, pp.218–219; Exercise 9.4.1, p.219"
     checked: original
-    note: "(1)의 (i)과 (2)의 (i)의 근거이다. 출처는 sin(πz) 를 e^{g(z)} 가 붙은 곱으로 쓴 뒤 로그 도함수를 비교하고, 코탄젠트의 부분분수 식을 유수 정리로 보이는 것(Exercise 8.2.6)에서 g′ = 0 을 얻는다. 이 항목의 순서는 거꾸로이다. 이미 증명된 곱의 극한에서 시작해 로그 도함수로 부분분수 식을 얻는다. 이 사이트는 사인을 실수에서만 정의하므로 복소수에서는 지수함수로 쓴다."
+    note: "(1)의 (i)과 (2)의 (i)의 근거이다. 출처는 sin(πz) 를 e^{g(z)} 가 붙은 곱으로 쓴 뒤 로그 도함수를 비교하고, 코탄젠트의 부분분수 식을 유수 정리로 보이는 것(Exercise 8.2.6)에서 g′ = 0 을 얻는다. 이 항목의 순서는 거꾸로이다. 이미 증명된 곱의 극한에서 시작해 로그 도함수로 부분분수 식을 얻는다. 이 사이트는 사인을 실수에서만 정의하므로 복소수에서는 지수함수로 쓴다. (1)의 (ii)처럼 E_1 의 곱에서 n 과 −n 의 인수를 묶어 1 − z²/n² 을 얻는 계산은 p.203 에 있다. (2)의 (i)의 오른쪽 급수는 Example 9.4.2 에도 나오며, 콤팩트 집합에서 고르게 수렴한다는 것이 Exercise 9.4.1 이다. Exercise 8.2.8 은 sinh(z) 의 인수분해를 구하라고 하고, 예 '$\\exp(z) - 1$의 인수분해'는 2·exp(z/2)·sinh(z/2) 를 인수분해한 것과 같다."
   - ref: mathlib4-fourier-gamma
     loc: "Mathlib/Analysis/SpecialFunctions/Trigonometric/Cotangent.lean:94–103 (multipliable_sineTerm, euler_sineTerm_tprod), 118–137 (multipliableUniformlyOn_euler_sin_prod_on_compact, HasProdLocallyUniformlyOn_euler_sin_prod), 197 (tendsto_logDeriv_euler_cot_sub), 222–235 (cot_series_rep', cot_series_rep)"
     checked: original
@@ -25,7 +25,11 @@ sources:
   - ref: lebl-guide-complex-analysis
     loc: "8.2.1 소절, Exercise 8.2.2, p.202"
     checked: original
-    note: "'가우스 정수에서만 0 이 되는 정함수' 예가 이 연습문제의 답이다."
+    note: "'가우스 정수에서만 0이 되는 정함수' 예가 이 연습문제의 답이다."
+  - ref: stein-modular-forms
+    loc: "2.1.1 소절, Proposition 2.4, p.15; 2.1.2 소절, Proposition 2.7 의 증명, p.16"
+    checked: original
+    note: "Proposition 2.4 는 Δ = q∏(1 − qⁿ)²⁴ 을 적고 증명은 다른 책에 넘긴다. (5)의 (ii)의 식이다. p.16 은 아이젠슈타인 급수의 푸리에 전개를 얻는 출발점으로 π cot(πz) = 1/z + ∑(1/(z + m) + 1/(z − m)) 을 증명 없이 적는다. (2)의 (i)과 같은 식이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

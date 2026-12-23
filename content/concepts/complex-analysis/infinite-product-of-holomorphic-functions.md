@@ -11,11 +11,11 @@ requires: [infinite-product, series-of-holomorphic-functions, weierstrass-conver
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "8.1절, Definition 8.1.6, Proposition 8.1.7, Proposition 8.1.8, p.198; Corollary 8.1.9, Exercise 8.1.5, p.199"
+    loc: "8.1절, Definition 8.1.6, Proposition 8.1.7, Proposition 8.1.8, p.198; Corollary 8.1.9, Exercise 8.1.5, p.199; 8.2.2 소절, Exercise 8.2.9, p.205"
     checked: original
-    note: "(1)과 (2)의 첫 문장이 출처 Corollary 8.1.9 이다. 출처의 가정은 콤팩트 부분집합마다 고르게 절대수렴한다는 것이고, 이 항목의 가정은 점마다 원판 하나 위에서 |f_n - 1| 이 수렴하는 급수의 항으로 눌린다는 것이다. 출처 Proposition 8.1.8(고르게 절대수렴하면 고르게 수렴)의 증명은 Exercise 8.1.2 로 남겨져 있고, 이 항목은 '절대수렴하는 무한곱'의 (2)의 어림으로 보인다. (4)와 견줄 것으로 출처 Exercise 8.1.5 는 F' 을 n 번째 인수만 미분한 곱들의 합으로 쓴다. F(z) ≠ 0 인 점에서는 그 등식을 F(z) 로 나눈 것이 (4)이다."
+    note: "(1)과 (2)의 첫 문장이 출처 Corollary 8.1.9 이다. 출처의 가정은 콤팩트 부분집합마다 고르게 절대수렴한다는 것이고, 이 항목의 가정은 점마다 원판 하나 위에서 |f_n - 1| 이 수렴하는 급수의 항으로 눌린다는 것이다. 출처 Proposition 8.1.8(고르게 절대수렴하면 고르게 수렴)의 증명은 Exercise 8.1.2 로 남겨져 있고, 이 항목은 '절대수렴하는 무한곱'의 (2)의 어림으로 보인다. (4)는 출처 Exercise 8.2.9 의 진술이다. 그 연습문제는 f_n 에 영점이 없다고 하고, F'/F 이 f_n'/f_n 의 급수와 같으며 콤팩트 부분집합마다 고르게 수렴함을 보이라고 한다. Exercise 8.1.5 는 F' 을 n 번째 인수만 미분한 곱들의 합으로 쓰며, F(z) ≠ 0 인 점에서 그 등식을 F(z) 로 나누면 (4)의 등식이 된다."
   - ref: isabelle-hol-complex-analysis
-    loc: "Weierstrass_Factorization.thy: lemma zero, 360–366행; theorem has_zorder, 385–452행; theorem logderiv_eq, 523–533행"
+    loc: "Weierstrass_Factorization.thy: lemma zero, 360–366행; theorem has_zorder, 385–452행; theorem logderiv_eq, 523–526행"
     checked: original
     note: "기본 인수의 무한곱에 대해 (2), (3), (4)에 해당하는 정리를 형식 증명한 곳이다. 이 항목은 기본 인수가 아닌 일반 인수에 대해 진술한다."
 status: reviewed

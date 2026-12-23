@@ -11,9 +11,13 @@ requires: [bieberbach-second-coefficient, biholomorphic-function, complex-number
 proof: full
 sources:
   - ref: qu-univalent-functions
-    loc: "Theorem 1.4.1 과 증명 (p.19–20), Theorem 1.4.2 (the Distortion Theorem) (p.20–21), Theorem 1.4.3 (the Growth Theorem), Theorem 1.4.4 (p.21)"
+    loc: "Theorem 1.4.1 과 증명 (p.19–20), Theorem 1.4.2 (the Distortion Theorem) (p.20–21), Theorem 1.4.3 (the Growth Theorem), Theorem 1.4.4 (p.21), Theorem 3.1.4 의 증명 (p.35)"
     checked: original
-    note: "(1)의 증명, 곧 원판의 자기동형을 합성해 정규화한 뒤 둘째 계수의 어림을 쓰는 길은 Theorem 1.4.1 의 것이다. (2)는 출처처럼 log|f′| 의 반지름 방향의 도함수를 누르는데, 출처는 양쪽을 적분하고 이 항목은 도함수의 부호로 단조를 본다. 출처 p.20 의 적분한 식의 오른쪽 끝에는 분모가 (1 + R)³ 으로 인쇄되어 있다. 진술의 (1 − r)³ 이 맞다. 성장 정리의 증명과 등호의 경우는 출처가 다른 책에 넘긴다. (5)는 Theorem 1.4.4 가 몽텔 정리를 쓰기 전에 말하는 사실이다."
+    note: "(1)의 증명, 곧 원판의 자기동형을 합성해 정규화한 뒤 둘째 계수의 어림을 쓰는 길은 Theorem 1.4.1 의 것이다. (2)는 출처처럼 log|f′| 의 반지름 방향의 도함수를 누르는데, 출처는 양쪽을 적분하고 이 항목은 도함수의 부호로 단조를 본다. 출처 p.20 의 적분한 식의 오른쪽 끝에는 분모가 (1 + R)³ 으로 인쇄되어 있어 같은 쪽의 진술의 (1 − r)³ 과 다르다. 성장 정리의 증명은 출처가 다른 책에 넘기고, 두 정리의 진술은 부등식만 적는다. (5)는 Theorem 1.4.4 가 몽텔 정리를 쓰기 전에 말하는 사실이다. p.35 는 정규화하지 않은 함수에 성장 정리를 써서 |f(z)| ≤ |f′(0)||z|/(1 − |z|)² 을 얻으며, (6)의 마지막 부등식에서 단위 원판이고 F(0) = 0 인 경우이다."
+  - ref: fornaess-complex-dynamics
+    loc: "Theorem 2.2 (Koebe distortion theorem) 와 증명 (p.10), Exercise 2.10, Theorem 2.11 (p.14)"
+    checked: original
+    note: "같은 이름의 다른 진술이다. 출처의 두 정리는 0 < s < 1 을 정하면 상수 C 가 있어, 단사인 정칙함수가 |z| ≤ s 를 보낸 상의 크기가 단위 원판의 상의 넓이의 제곱근에 C 를 곱한 것 이하라는 것이다. Theorem 2.2 의 증명은 둘째 계수의 어림이 아니라 f′ 의 코시 적분 공식과 코시–슈바르츠 부등식을 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

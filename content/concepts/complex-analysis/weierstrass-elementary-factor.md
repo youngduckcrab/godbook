@@ -10,11 +10,11 @@ summary: "1 에서 빼기 z 에 지수함수를 곱해, 영점은 1 하나로 �
 requires: [complex-number, complex-field, power-of-a-complex-number, modulus-of-complex-number, complex-finite-sum, complex-derivative, complex-derivative-rules, complex-exponential-function, derivative-of-complex-exponential, addition-law-of-complex-exponential, zeros-of-holomorphic-functions, derivative-of-complex-valued-function, primitive-and-path-integral, integral-of-complex-valued-function, properties-of-integral-of-complex-valued-function, fundamental-theorem-for-complex-valued-functions, monotonicity-of-the-integral, exponential-function, logarithm-near-one]
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "8.2.1 소절, Definition 8.2.1, Lemma 8.2.2, Lemma 8.2.3, p.200"
+    loc: "8.2.1 소절, Definition 8.2.1, Lemma 8.2.2, Lemma 8.2.3, p.200; 8.2.2 소절, p.203"
     checked: original
-    note: "정의는 출처 Definition 8.2.1, (3)의 부등식은 Lemma 8.2.3, (2)의 도함수는 그 증명 안의 계산이다. 출처는 Lemma 8.2.2(도함수가 0 에서 모두 0 이상이면 닫힌 단위원판에서 절댓값이 1 에서의 값 이하이다)를 (1 - E_m(z))/z^{m+1} 에 써서 어림을 얻고, 이 항목은 도함수를 0 부터 z 까지의 선분에서 적분해 얻는다. 출처는 1 과 E_m(z) 의 차이를 1 - E_m(z) 로 쓴다."
+    note: "정의는 출처 Definition 8.2.1, (3)의 부등식은 Lemma 8.2.3, (2)의 도함수는 그 증명 안의 계산이다. 출처는 Lemma 8.2.2(도함수가 0 에서 모두 0 이상이면 닫힌 단위원판에서 절댓값이 1 에서의 값 이하이다)를 (1 - E_m(z))/z^{m+1} 에 써서 어림을 얻고, 이 항목은 도함수를 0 부터 z 까지의 선분에서 적분해 얻는다. 출처는 1 과 E_m(z) 의 차이를 1 - E_m(z) 로 쓴다. 출처는 정의 뒤에 E_m(z/a) 가 a 에서 위수 1 인 영점을 갖는다고 적고, p.203 에서 사인의 곱을 묶을 때 E_1(z/n) 과 E_1(-z/n) 을 곱해 1 - z^2/n^2 을 얻는다. 뒤의 것이 확인 질문 '$\\mathsf{E}_1(z/n)$과 $\\mathsf{E}_1(-z/n)$을 곱하면 무엇이 되는가?'의 계산이다."
   - ref: isabelle-hol-complex-analysis
-    loc: "Weierstrass_Factorization.thy: definition weierstrass_factor, 16–17행; lemma zorder_weierstrass_factor, 40–44행; lemma weierstrass_factor_bound, 75–147행"
+    loc: "Weierstrass_Factorization.thy: definition weierstrass_factor, 16–17행; lemma zorder_weierstrass_factor, 40–44행; lemma weierstrass_factor_bound, 75–146행"
     checked: original
     note: "같은 정의와 영점 1 의 중복도가 있다. 어림은 |z| ≤ 1/2 에서 3|z|^{n+1} 이하라는 꼴이어서 이 항목의 (3)보다 약하고, 로그의 급수로 증명한다."
 status: reviewed

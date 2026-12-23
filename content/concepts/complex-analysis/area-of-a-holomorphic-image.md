@@ -18,6 +18,10 @@ sources:
     loc: "2.2.3 소절 Inverse function theorem and automorphisms (p.36)"
     checked: original
     note: "출처는 코시–리만 방정식으로 실함수로 본 전미분의 행렬식이 |f′(z)|² 임을 계산한다. 이 항목은 그 사실을 '정칙함수와 각' 항목의 (6)으로 인용해 넓이를 셈한다."
+  - ref: fornaess-complex-dynamics
+    loc: "Theorem 2.2 (Koebe distortion theorem) 의 증명 (p.10)"
+    checked: original
+    note: "출처는 단사인 정칙함수 f 의 실함수로서의 야코비안이 |f′(z)|² 이라는 것을 들어, 단위 원판에서 |f′|² 의 적분을 상 f(Δ) 의 넓이로 바꾸어 쓴다. (2)가 콤팩트 집합에서 하는 말과 같은 쓰임이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

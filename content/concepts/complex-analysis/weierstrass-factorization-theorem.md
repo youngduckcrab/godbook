@@ -17,7 +17,11 @@ sources:
   - ref: lebl-guide-complex-analysis
     loc: "8.2.3 소절, Exercise 8.2.14, p.207"
     checked: original
-    note: "(5)의 근거이다. 출처의 연습문제는 단일연결 영역 위의 상수가 아닌 정칙함수 f 에 대해, g² = f 인 정칙함수 g 가 있는 것과 f 의 모든 영점의 위수가 짝수인 것이 같음을 보이라고 한다. 이 항목은 정의역을 ℂ 로 두고 제곱 대신 k제곱을 다룬다."
+    note: "(5)의 (i)의 근거이다. 출처의 연습문제는 단일연결 영역 위의 상수가 아닌 정칙함수 f 에 대해, g² = f 인 정칙함수 g 가 있는 것과 f 의 모든 영점의 위수가 짝수인 것이 같음을 보이라고 한다. 이 항목은 정의역을 ℂ 로 두고 제곱 대신 k제곱을 다룬다."
+  - ref: lebl-guide-complex-analysis
+    loc: "4.3절, Corollary 4.3.4 와 그 증명, pp.100–101; Corollary 4.3.5, Proposition 4.3.6, p.101; 2.2.3 소절, Exercise 2.2.20, p.37"
+    checked: original
+    note: "Corollary 4.3.4 가 (1)의 (i)을 단일연결 영역에서 진술한 것이고, f'/f 의 원시함수 g 를 잡아 e^g/f 의 도함수가 0 임을 보이는 증명이 이 항목의 증명과 같은 길이다. Corollary 4.3.5 는 영점이 없는 함수의 k제곱근을 같은 지수함수로 만든다. Proposition 4.3.6 은 영점이 없는 정칙함수가 모두 e^g 꼴인 것과 영역이 단일연결인 것이 같다고 하며, 반례 '0을 뺀 평면 위의 함수 z'가 그것이 깨지는 경우이다. Exercise 2.2.20 의 b)는 ℂ∖{0} 에서 제곱하면 z 가 되는 연속함수가 없음을 보이라고 하고, 반례 '중복도가 1인 영점과 제곱근'과 견줄 수 있다."
   - ref: isabelle-hol-complex-analysis
     loc: "Weierstrass_Factorization.thy: theorem weierstrass_factorization, 1023–1296행; theorem weierstrass_factorization_UNIV, 1301–1309행"
     checked: original

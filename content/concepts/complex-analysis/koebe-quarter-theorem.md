@@ -13,11 +13,11 @@ sources:
   - ref: fornaess-complex-dynamics
     loc: "Theorem 3.10 (p.31), Theorem 3.12 (p.32) 와 그 증명 (p.33–34)"
     checked: original
-    note: "빠진 값 c 로 cf/(c − f) 를 만들어 둘째 계수의 어림을 두 번 쓰는 증명은 출처의 것이다. 출처는 정규화한 함수로 진술한다. 이 항목의 (2)–(5)는 아무 원판, 1/4 이 가장 크다는 것, 등호의 경우, 위쪽의 한도를 더한다."
+    note: "빠진 값 c 로 cf/(c − f) 를 만들어 둘째 계수의 어림을 두 번 쓰는 증명은 출처의 것이다. 출처의 진술은 정규화한 함수에 대한 (1)이다."
   - ref: qu-univalent-functions
-    loc: "Theorem 1.3.7 (Koebe One-Quarter Theorem) (p.18)"
+    loc: "Theorem 1.3.7 (Koebe One-Quarter Theorem) (p.18), Theorem 3.1.4 의 증명 (p.34–35)"
     checked: original
-    note: "진술만 있고 증명은 다른 책에 넘긴다. 변환 (vi) Omitted-value transformation 은 p.10 에 이름만 나온다."
+    note: "진술만 있고 증명은 다른 책에 넘긴다. 변환 (vi) Omitted-value transformation 은 p.10 에 이름만 나온다. p.34 는 상이 반지름 ρ 의 원판을 품으면 0 에서의 미분계수가 ρ 이상이라는 것을 역함수에 슈바르츠 보조정리를 써서 얻는데, (5)와 같은 논법이다. p.35 는 정규화하지 않은 함수에 1/4 정리를 써서 상이 반지름 |f′(0)|/4 의 원판을 품는다고 하며, (2)에서 단위 원판인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

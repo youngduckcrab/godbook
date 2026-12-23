@@ -10,17 +10,17 @@ summary: "열린집합에서 집적점을 갖지 않는 점들을 빼고 정칙�
 requires: [isolated-singularity, pole-and-its-order, zeros-of-holomorphic-functions, identity-theorem, zero-derivative-on-a-region, connected-space, weierstrass-product-theorem, weierstrass-factorization-theorem, complex-derivative, complex-derivative-rules, limit-of-complex-function, complex-plane-as-metric-space, open-set-in-metric-space, complex-number, complex-field, complex-exponential-function, derivative-of-complex-exponential, addition-law-of-complex-exponential, complex-exponential-is-onto, singularity-examples, extended-gamma-function, gamma-limit-product, zeros-of-reciprocal-gamma, zeta-continuation]
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.2.4 소절, Definition 5.2.8, p.130"
+    loc: "5.2.4 소절, Definition 5.2.8, p.130; 5.2.2 소절, p.128; 2.4.4 소절, p.50"
     checked: original
-    note: "정의의 근거이다. 출처는 U 의 부분집합 S 가 U 에서 닫혀 있고 이산이라 하고, 각주에서 S 가 U 의 경계로 모이는 것은 허락한다고 적는다. 이 항목은 같은 조건을 'G 안에 집적점을 갖지 않는다'로 쓴다. 출처는 그 뒤로 극에서의 값을 ∞ 로 정하고 유리형 함수를 리만 구면 ℂ∞ 로 가는 함수로 쓴다. 이 항목은 극에서 값을 주지 않는다."
+    note: "정의의 근거이다. 출처는 U 의 부분집합 S 가 U 에서 닫혀 있고 이산이라 하고, 각주에서 S 가 U 의 경계로 모이는 것은 허락한다고 적는다. 이 항목은 같은 조건을 'G 안에 집적점을 갖지 않는다'로 쓴다. 출처는 그 뒤로 극에서의 값을 ∞ 로 정하고 유리형 함수를 리만 구면 ℂ∞ 로 가는 함수로 쓴다. 이 항목은 극에서 값을 주지 않는다. p.128 은 e^{1/z} 을 진성 특이점의 예로 들고(반례 '진성 특이점이 있는 함수 exp(1/z)'), p.50 은 sin(π/z) 의 영점 1/n 이 정의역 밖의 0 에 모이는 것을 적는다. 반례 '극이 0으로 모이는 함수'는 같은 일이 1/(exp(1/z) - 1) 의 극에서 일어나는 경우이다."
   - ref: lebl-guide-complex-analysis
     loc: "8.2.3 소절, Corollary 8.2.8 과 그 증명, Remark 8.2.9, p.207; 8.2.1 소절, Exercise 8.2.4, p.202"
     checked: original
     note: "(6)은 출처 Corollary 8.2.8 을 U = ℂ 인 경우로 좁힌 것이고 증명의 길도 같다. 출처는 아무 열린집합에서의 곱 정리(Theorem 8.2.7)로 일반 열린집합에서 진술한다. (7)의 앞 문장은 출처 Exercise 8.2.4 이다. 출처는 p.207 에서 영역 위의 유리형 함수 전체가 정칙함수의 환의 분수체라고 적고, Remark 8.2.9 에서 연결이 아니면 정칙함수의 환이 정역이 아니라고 적는다. 이 항목은 환이나 체의 말로 진술하지 않는다."
   - ref: isabelle-hol-complex-analysis
-    loc: "Meromorphic.thy: definition meromorphic_on, 384–386행과 그 앞의 설명 367–383행; lemma meromorphic_on_add, 906행; meromorphic_on_mult, 925행; meromorphic_on_inverse, 953행. Weierstrass_Factorization.thy: theorem weierstrass_factorization_meromorphic_UNIV, 1670–1689행"
+    loc: "Meromorphic.thy: definition meromorphic_on, 384–386행과 그 앞의 설명 367–383행; lemma meromorphic_on_add, 906행; meromorphic_on_mult, 925행; meromorphic_on_inverse, 953행. Weierstrass_Factorization.thy: theorem weierstrass_factorization_meromorphic, 1324–1665행; weierstrass_factorization_meromorphic_UNIV, 1670–1689행"
     checked: original
-    note: "점마다 로랑 전개가 있다는 것으로 유리형을 정의하고, 열린집합에서는 집적점이 없는 비본질적 특이점들을 빼고 정칙이라는 보통의 정의와 같다고 설명한다. 1670행의 정리는 평면 위의 유리형 함수를 영점이 없는 정함수와 두 정함수의 몫의 곱으로 쓰고, 두 정함수의 영점이 각각 g 의 영점과 극이며 위수가 맞는다고 진술한다. (6), (7)과 견줄 수 있다."
+    note: "점마다 로랑 전개가 있다는 것으로 유리형을 정의하고, 열린집합에서는 집적점이 없는 비본질적 특이점들을 빼고 정칙이라는 보통의 정의와 같다고 설명한다. 1670행의 정리는 평면 위의 유리형 함수를 영점이 없는 정함수와 두 정함수의 몫의 곱으로 쓰고, 두 정함수의 영점이 각각 g 의 영점과 극이며 위수가 맞는다고 진술한다. (6), (7)과 견줄 수 있다. 1324행의 정리는 연결인 열린집합 A 위의 꼴이고, 영점과 극이 A 의 경계에 집적점을 갖지 않는다고 가정한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

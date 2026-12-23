@@ -11,9 +11,9 @@ requires: [biholomorphic-function, elementary-biholomorphic-maps, complex-number
 proof: full
 sources:
   - ref: qu-univalent-functions
-    loc: "Definition 1.1.1 (p.6), Definition 1.2.1 과 쾨베 함수 (p.8), Elementary transformations (i)–(vii) (p.9–10), Theorem 1.3.6 (Bieberbach's Theorem) (p.18), Theorem 2.1.1 (p.22)"
+    loc: "Definition 1.1.1 (p.6), Definition 1.2.1 과 쾨베 함수 (p.8), Elementary transformations (i)–(vii) (p.9–10), 클래스 S 에서 클래스 Σ 로 옮기는 변환 (p.11), Theorem 1.3.6 (Bieberbach's Theorem) (p.18), Theorem 2.1.1 (p.22)"
     checked: original
-    note: "단엽함수의 정의와 정규화는 출처의 것이다(출처의 클래스 S). Theorem 1.3.6 은 진술만 있고 증명은 다른 책에 넘기며, 부등식의 a₂ 자리에 a_n 이 인쇄되어 있다. (2)의 (i), (ii), (iii)은 차례로 출처의 변환 (ii), (iii), (i)이고, (vii) 제곱근 변환은 이름만 나온다."
+    note: "단엽함수의 정의와 정규화는 출처의 것이다(출처의 클래스 S). Theorem 1.3.6 은 진술만 있고 증명은 다른 책에 넘기며, 부등식의 a₂ 자리에 a_n 이 인쇄되어 있다. (2)의 (i), (ii), (iii)은 차례로 출처의 변환 (ii), (iii), (i)이고, (vii) 제곱근 변환은 이름만 나온다. Theorem 2.1.1 이 비고 '다른 계수'에서 말하는 모든 계수의 어림이다. p.11 은 1/f(1/z) = z − a₂ + (a₂² − a₃)z⁻¹ + … 으로 클래스 S 의 함수를 클래스 Σ 의 함수로 옮기며, 확인 질문 '$1/f$에 면적 정리를 바로 쓰면 무엇을 얻습니까?'가 이 함수에서 시작한다."
   - ref: fornaess-complex-dynamics
     loc: "Corollary 3.14 와 증명 (p.33)"
     checked: original

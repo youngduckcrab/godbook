@@ -11,13 +11,13 @@ requires: [weierstrass-elementary-factor, infinite-product, infinite-product-of-
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "8.2.1 소절, Theorem 8.2.4 와 그 증명, pp.200–201; Exercise 8.2.1, p.202"
+    loc: "8.2.1 소절, Theorem 8.2.4 와 그 증명, pp.200–201; Exercise 8.2.1, 8.2.3, p.202; 8.2.2 소절, p.203; 2.4.4 소절, p.50"
     checked: original
-    note: "(3), (4)의 (i), (5)가 출처 Theorem 8.2.4 와 그 증명이다. 출처는 영점의 열 {a_n} 이 이미 늘어놓여 있다고 하고 유한한 경우는 'the results hold trivially for finite sequences if we replace infinite products with finite products' 라고만 적는다(p.200). 이 항목은 집합 S 와 중복도에서 시작해 열거를 (2)로 만든다. 출처는 어떤 지수의 열이든 급수의 조건 (8.1)을 만족하면 쓸 수 있다고 하고, 그것이 (3)의 조건이다. 출처 Exercise 8.2.1(p.202)은 |a_n| ≥ n^{1+ε} 이면 1 - z/a_n 의 무한곱이 콤팩트 부분집합마다 고르게 절대수렴함을 보이라고 하며, (4)의 (ii)에서 m = 0 인 경우에 든다."
+    note: "(3), (4)의 (i), (5)가 출처 Theorem 8.2.4 와 그 증명이다. 출처는 영점의 열 {a_n} 이 이미 늘어놓여 있다고 하고 유한한 경우는 'the results hold trivially for finite sequences if we replace infinite products with finite products' 라고만 적는다(p.200). 이 항목은 집합 S 와 중복도에서 시작해 열거를 (2)로 만든다. 출처는 어떤 지수의 열이든 급수의 조건 (8.1)을 만족하면 쓸 수 있다고 하고, 그것이 (3)의 조건이다. 출처 Exercise 8.2.1(p.202)은 |a_n| ≥ n^{1+ε} 이면 1 - z/a_n 의 무한곱이 콤팩트 부분집합마다 고르게 절대수렴함을 보이라고 하며, (4)의 (ii)에서 m = 0 인 경우에 든다. p.203 은 양의 정수의 (r/n)^2 의 급수가 수렴하므로 지수를 모두 1 로 둘 수 있다고 적으며, 예 '자연수에서만 $0$이 되는 정함수'가 같은 계산이다. 확인 질문 '영점이 정확히 $1, 1/2, 1/3, \\dots$인 정함수가 있는가?'와 견줄 것으로 Exercise 8.2.3 은 0 으로 수렴하는 0 이 아닌 수의 열을 영점으로 갖는 ℂ∖{0} 위의 정칙함수를 다루고, p.50 은 sin(π/z) 의 영점 1/n 이 정의역 밖의 0 에 모이는 것을 예로 든다."
   - ref: isabelle-hol-complex-analysis
-    loc: "Weierstrass_Factorization.thy: locale weierstrass_product, 157–533행; lemma sequence_of_sparse_set_exists, 717–852행; lemma sequence_of_sparse_set_exists', 905–1010행"
+    loc: "Weierstrass_Factorization.thy: locale weierstrass_product, 157–528행; lemma sequence_of_sparse_set_exists, 717–854행; lemma sequence_of_sparse_set_exists', 905–1010행"
     checked: original
-    note: "(3)의 로그 도함수의 식은 theorem logderiv_eq(523–533행), 중복도는 theorem has_zorder(385–452행)에 있다. 절댓값이 줄지 않는 열거와 점마다 정해진 횟수만큼 되풀이한 열거의 존재도 두 보조정리로 증명되어 있다. 앞의 것의 증명은 dependent_wf_choice 로 절댓값이 가장 작은 점을 차례로 고른다. 이 항목은 절댓값이 같은 점 사이의 차례를 사전식 순서로 정해 열거가 하나로 정해지게 하고, m 번째 항을 식으로 준다."
+    note: "(3)의 로그 도함수의 식은 theorem logderiv_eq(523–526행), 중복도는 theorem has_zorder(385–452행)에 있다. 절댓값이 줄지 않는 열거와 점마다 정해진 횟수만큼 되풀이한 열거의 존재도 두 보조정리로 증명되어 있다. 앞의 것의 증명은 dependent_wf_choice 로 절댓값이 가장 작은 점을 차례로 고른다. 이 항목은 절댓값이 같은 점 사이의 차례를 사전식 순서로 정해 열거가 하나로 정해지게 하고, m 번째 항을 식으로 준다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
