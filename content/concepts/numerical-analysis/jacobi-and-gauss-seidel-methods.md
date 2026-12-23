@@ -11,13 +11,13 @@ requires: [mathematical-induction, absolute-value, order-properties-of-reals, ma
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Jacobi's method; Gauss–Seidel's method, notes/mainmatter/linear_equations/linear_iterative.typ:202–285; Exercises, notes/mainmatter/linear_equations/linear_exercises.typ:210–214"
+    loc: "Jacobi's method; Gauss–Seidel's method, notes/mainmatter/linear_equations/linear_iterative.typ:202–285; Exercises, notes/mainmatter/linear_equations/linear_exercises.typ:103–106, 210–214, 530–551"
     checked: original
-    note: "행렬 꼴과 성분 꼴을 함께 적는다. 230–253 줄의 명제가 야코비 방법에서 행이나 열에 대하여 강한 대각우세이면 스펙트럼 반지름이 1 보다 작다는 것이고, 증명은 고윳값 λ 의 절댓값이 1 보다 큰 경우를 배제한 뒤 1 보다 작다고 맺는다. 절댓값이 1 인 경우도 같은 논법으로 배제되며, 이 항목의 (3)은 1 이상인 경우를 한꺼번에 다룬다. 가우스–자이델 방법의 같은 사실은 연습문제이다."
+    note: "행렬 꼴과 성분 꼴을 함께 적는다. 230–253 줄의 명제가 야코비 방법에서 행이나 열에 대하여 강한 대각우세이면 스펙트럼 반지름이 1 보다 작다는 것이고, 증명은 고윳값 λ 의 절댓값이 1 보다 큰 경우를 배제한 뒤 1 보다 작다고 맺는다. 절댓값이 1 인 경우도 같은 논법으로 배제되며, 이 항목의 (3)은 1 이상인 경우를 한꺼번에 다룬다. 가우스–자이델 방법의 같은 사실은 연습문제(210–214 줄)이다. 530–551 줄은 행에 대하여 강한 대각우세이면 야코비 방법의 반복 행렬의 최대 행 합이 1 보다 작다는 것((2))과, 위삼각인 2 × 2 행렬에서 야코비 방법을 몇 걸음 셈하는 것((4))이다."
   - ref: dionne-numerical-analysis
-    loc: "Jacobi Iterative Method; Gauss-Seidel Iterative Method; Convergence of Iterative Methods, solve_equ_B.tex:385–606, 886–966"
+    loc: "Jacobi Iterative Method; Gauss-Seidel Iterative Method; Convergence of Iterative Methods, solve_equ_B.tex:385–606, 886–966; Exercises, solve_equ_B.tex:2558–2660"
     checked: original
-    note: "출처는 A = D − L − U 로 써서 L, U 의 부호가 반대이다. 898–966 줄의 정리가 행에 대하여 강한 대각우세일 때 두 방법이 수렴한다는 것이고, 가우스–자이델 방법에서는 고윳값의 절댓값을 직접 어림한다. (2)의 가우스–자이델 부분은 행 번호에 대한 귀납으로 노름을 어림한다."
+    note: "출처는 A = D − L − U 로 써서 L, U 의 부호가 반대이다. 898–966 줄의 정리가 행에 대하여 강한 대각우세일 때 두 방법이 수렴한다는 것이고, 가우스–자이델 방법에서는 고윳값의 절댓값을 직접 어림한다. (2)의 가우스–자이델 부분은 행 번호에 대한 귀납으로 노름을 어림한다. 연습문제 2558–2629 줄과 2631–2660 줄은 위삼각행렬에서 두 방법이 유한 번에 끝난다는 것이다. (4)와 마지막 확인 질문의 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

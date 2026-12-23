@@ -11,13 +11,13 @@ requires: [mathematical-induction, recursion-theorem, square-root-exists, order-
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Conjugate directions method; The conjugate gradient method, notes/mainmatter/linear_equations/linear_iterative.typ:840–1101, 1151–1159; Exercises, notes/mainmatter/linear_equations/linear_exercises.typ:272–278"
+    loc: "Conjugate directions method; The conjugate gradient method, notes/mainmatter/linear_equations/linear_iterative.typ:840–1101, 1151–1159; Exercises, notes/mainmatter/linear_equations/linear_exercises.typ:216–220, 272–279"
     checked: original
-    note: "방향을 먼저 주고 해를 전개한 뒤 그람–슈미트로 방향을 만드는 차례로 설명한다. 이 항목은 짧은 점화식에서 바로 시작하고 (1)의 (i), (ii)를 한꺼번에 귀납으로 증명한다. (2)는 943–969 줄, (1)의 (iii)은 1033–1069 줄, (3)의 (iii)은 1151–1159 줄에 있고 거기서는 오차 정리의 따름으로 얻는다. 1077 줄은 d_iᵀAr 을 (Ad_i)ᵀAr 로 고쳐 적는데, 뜻으로 보아 A 가 하나 더 붙은 것이다. 출처의 잔차는 Ax − b 여서 부호가 반대이다. 연습문제 272–278 줄은 가역행렬이면 해가 b 의 크릴로프 공간에 든다는 것으로, 마지막 확인 질문의 답을 아무 가역행렬에서 말한 것이다."
+    note: "방향을 먼저 주고 해를 전개한 뒤 그람–슈미트로 방향을 만드는 차례로 설명한다. 이 항목은 짧은 점화식에서 바로 시작하고 (1)의 (i), (ii)를 한꺼번에 귀납으로 증명한다. (2)는 943–969 줄, (1)의 (iii)은 1033–1069 줄, (3)의 (iii)은 1151–1159 줄에 있고 거기서는 오차 정리의 따름으로 얻는다. 1077 줄은 d_iᵀAr 을 (Ad_i)ᵀAr 로 고쳐 적는데, 뜻으로 보아 A 가 하나 더 붙은 것이다. 출처의 잔차는 Ax − b 여서 부호가 반대이다. 연습문제 216–220 줄은 서로 A-직교하는 방향이 일차독립이라는 것이고, 272–279 줄은 가역행렬이면 해가 b 의 크릴로프 공간에 든다는 것으로, 마지막 확인 질문의 답을 아무 가역행렬에서 말한 것이다."
   - ref: dionne-numerical-analysis
-    loc: "Conjugate Gradient, solve_equ_B.tex:1582–1807"
+    loc: "Steepest Descent, solve_equ_B.tex:1405–1580; Conjugate Gradient, solve_equ_B.tex:1582–1807"
     checked: original
-    note: "알고리즘의 식은 이 항목과 같고, 1626 줄의 정리와 그 증명이 잔차의 직교, 방향의 A-직교, 잔차의 식을 여섯 조건의 귀납으로 보인다. 이 항목의 귀납은 조건 넷으로 줄인 것이다."
+    note: "알고리즘의 식은 이 항목과 같고, 1626 줄의 정리와 그 증명이 잔차의 직교, 방향의 A-직교, 잔차의 식을 여섯 조건의 귀납으로 보인다. 이 항목의 귀납은 조건 넷으로 줄인 것이다. 1520–1580 줄은 A-직교하는 방향을 차례로 쓰면 n 걸음 안에 해에 닿는다는 것이다. (3)의 (i)과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

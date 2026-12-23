@@ -17,7 +17,11 @@ sources:
   - ref: dionne-numerical-analysis
     loc: "Absolute Stability and A-Stability, init_value_probl.tex:5935-5956, 6192-6203; Multistep Methods, init_value_probl.tex:6851-6930; Stiff Systems and Stability, init_value_probl.tex:7196-7410"
     checked: original
-    note: "'No explicit Runge-Kutta method is A-stable' 의 증명은 차수가 1 이상인 다항식이 왼쪽 반평면에서 유계가 아니라는 것과 상수이면 r(0) = 1 이라는 것으로 하고, (2)의 증명이 같은 길을 음의 실수축에서 간다. 7228-7309 행의 예는 고윳값이 −λ 와 −0.1 인 2 × 2 행렬에서, 해가 천천히 변하는 고유벡터에서 시작해도 오일러 방법의 걸음이 큰 λ 에 묶인다는 것을 보인다. 예시 '천천히 변하는 해와 빨리 사라지는 성분'은 같은 현상을 다른 대칭행렬로 셈한 것이다. 출처는 A-안정한 사다리꼴 방법도 계수가 시각에 따라 변하는 방정식에서는 모든 걸음을 쓸 수 있는 것이 아니라고 적는다(6906-6930 행)."
+    note: "'No explicit Runge-Kutta method is A-stable' 의 증명은 차수가 1 이상인 다항식이 왼쪽 반평면에서 유계가 아니라는 것과 상수이면 r(0) = 1 이라는 것으로 하고, (2)의 증명이 같은 길을 음의 실수축에서 간다. 7228-7309 행의 예는 고윳값이 −λ 와 −0.1 인 2 × 2 행렬에서, 해가 천천히 변하는 고유벡터에서 시작해도 오일러 방법의 걸음이 큰 λ 에 묶인다는 것을 보인다. 예시 '천천히 변하는 해와 빨리 사라지는 성분'은 같은 현상을 다른 대칭행렬로 셈한 것이다. 7330-7410 행은 같은 연립 방정식에 사다리꼴 방법을 쓰면 h 에 제한이 없다는 것을 보이고, (3)과 관계가 있다. 출처는 A-안정한 사다리꼴 방법도 계수가 시각에 따라 변하는 방정식에서는 모든 걸음을 쓸 수 있는 것이 아니라고 적는다(6906-6930 행)."
+  - ref: lebl-diffyqs
+    loc: "1.7절 Numerical methods: Euler's method (p.60)"
+    checked: original
+    note: "걸음을 아주 작게 해야만 값이 안정되는 문제를 stiff 라 부르기도 한다고 적는다. 직관의 경직에 관한 문단과 관계가 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

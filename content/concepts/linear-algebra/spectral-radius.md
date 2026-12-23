@@ -11,13 +11,13 @@ requires: [mathematical-induction, order-properties-of-reals, power-of-a-real-nu
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Norms, solve_equ_B.tex:196–224"
+    loc: "Norm and Convergence of Matrices, solve_equ_B.tex:194–222"
     checked: original
-    note: "정의는 204–212 줄이고 A 의 성분이 실수인지 복소수인지는 그 자리에서 밝히지 않는다. (2)의 첫 부등식은 219–223 줄의 비고에 있다. 196–202 줄은 (4)의 (iii)에 해당하는 등식을 복소 행렬과 켤레전치로 적고 응용선형대수에서 증명한다고만 한다."
+    note: "정의는 203–210 줄이고 A 의 성분이 실수인지 복소수인지는 그 자리에서 밝히지 않는다. (2)의 첫 부등식은 218–222 줄의 비고에 있다. 194–201 줄은 (4)의 (iii)에 해당하는 등식을 복소 행렬과 켤레전치로 적고 응용선형대수에서 증명한다고만 한다."
   - ref: vaes-numerical-analysis
-    loc: "Matrix norms, notes/mainmatter/matrices.typ:530–555 (정의와 유클리드 노름); Exercises, notes/mainmatter/linear_equations/linear_exercises.typ:153–170"
+    loc: "Diagonalization and spectral theorem, notes/mainmatter/matrices.typ:530–555 (정의와 유클리드 노름); Exercises, notes/mainmatter/linear_equations/linear_exercises.typ:158–170; Exercises, notes/mainmatter/eigenproblems.typ:923–924"
     checked: original
-    note: "530–531 줄에서 절댓값이 가장 큰 고윳값으로 정의한다. 534–555 줄의 명제가 (4)의 (iii)을 복소 행렬과 켤레전치로 진술하고 스펙트럼 정리로 증명한다. 연습문제 158–160 줄은 스펙트럼 반지름이 노름인지 묻는 것으로 반례 '스펙트럼 반지름만으로는 영행렬을 알아보지 못한다'와 같은 물음이고, 162–165 줄은 대각행렬에서 세 유도 노름이 스펙트럼 반지름과 같다는 것, 167–170 줄은 (2)의 부등식이다."
+    note: "530–531 줄에서 절댓값이 가장 큰 고윳값으로 정의한다. 534–555 줄의 명제가 (4)의 (iii)을 복소 행렬과 켤레전치로 진술하고 스펙트럼 정리로 증명한다. 연습문제 158–160 줄은 스펙트럼 반지름이 노름인지 묻는 것으로 반례 '스펙트럼 반지름만으로는 영행렬을 알아보지 못한다'와 같은 물음이고, 162–165 줄은 대각행렬에서 세 유도 노름이 스펙트럼 반지름과 같다는 것, 167–170 줄은 (2)의 부등식이다. eigenproblems.typ 923–924 줄은 행렬과 그 전치행렬의 고윳값이 같다는 것으로, (1)의 (i)의 뒷부분에 쓰는 사실이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

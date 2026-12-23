@@ -13,15 +13,19 @@ sources:
   - ref: vaes-numerical-analysis
     loc: "Forward Euler method, notes/mainmatter/odes.typ:386-431; Stability, notes/mainmatter/odes.typ:559-619; Convergence, notes/mainmatter/odes.typ:621-657"
     checked: original
-    note: "출처는 안정(stable)을 섞인 오차 δ_n 에 대한 어림 max|x_n − y_n| ≤ S(T)Δ∑|δ_n| 이 Δ 와 무관한 상수 S(T) 로 성립하는 것으로 정하고, Φ_Δ 가 상태에 대하여 L_Φ-립시츠이면 S(T) = e^{L_ΦT} 로 안정하다는 것, 적합하고 안정하면 수렴한다는 것, 차수 p 이면 오차가 CS(T)Δ^p 이하라는 것을 차례로 적는다. 안정의 식의 합 Δ∑|δ_n| 을 최댓값으로 누르면 구간의 길이 T 가 곱해지는데, 끝의 식에는 T 가 적혀 있지 않다. 이 항목은 안정이라는 말을 정의하지 않고 립시츠 조건에서 바로 (3)의 어림을 얻으며, 상수를 𝗀(b − a) 로 적는다. (1)에 의해 이것은 (b − a)exp(L_Φ(b − a)) 이하이다. 이 상수의 꼴은 출처가 오일러 방법의 정리(notes/mainmatter/odes.typ:365-385)에서 쓴다. 출처의 δ_n 은 걸음 Δ 를 곱해 더하는 양이고, 이 항목의 δ_k 는 곱하지 않고 더하는 양이다."
+    note: "출처는 안정(stable)을 섞인 오차 δ_n 에 대한 어림 max|x_n − y_n| ≤ S(T)Δ∑|δ_n| 이 Δ 와 무관한 상수 S(T) 로 성립하는 것으로 정하고, Φ_Δ 가 상태에 대하여 L_Φ-립시츠이면 S(T) = e^{L_ΦT} 로 안정하다는 것, 적합하고 안정하면 수렴한다는 것, 차수 p 이면 오차가 CS(T)Δ^p 이하라는 것을 차례로 적고, 적합하고 안정하면 수렴한다는 것을 Lax equivalence theorem 의 한 경우라고 말한다. 안정의 식의 합 Δ∑|δ_n| 을 최댓값으로 누르면 구간의 길이 T 가 곱해지는데, 끝의 식에는 T 가 적혀 있지 않다. 이 항목은 안정이라는 말을 정의하지 않고 립시츠 조건에서 바로 (3)의 어림을 얻으며, 상수를 𝗀(b − a) 로 적는다. (1)에 의해 이것은 (b − a)exp(L_Φ(b − a)) 이하이다. 이 상수의 꼴은 출처가 오일러 방법의 정리(notes/mainmatter/odes.typ:365-385)에서 쓴다. 출처의 δ_n 은 걸음 Δ 를 곱해 더하는 양이고, 이 항목의 δ_k 는 곱하지 않고 더하는 양이다."
   - ref: dionne-numerical-analysis
-    loc: "Euler's Method, init_value_probl.tex:348-460; Exercises, init_value_probl.tex:7460-7471"
+    loc: "Euler's Method, init_value_probl.tex:348-461; Exercises, init_value_probl.tex:7460-7585"
     checked: original
-    note: "출처는 스칼라 방정식의 오일러 방법에서 반올림 오차 δ_i 가 섞인 점화식의 오차 어림을 증명하고, 이어지는 문단에서 Mh/2 + δ/h 가 h = √(2δ/M) 에서 가장 작다는 것을 말한다. (3)은 그 어림을 아무 증분함수와 연립 방정식으로 넓힌 것이고 (6)은 그 최솟값이다. 출처는 도함수로 최솟값을 찾고, 이 항목은 제곱의 꼴로 적는다. 예시 '걸음의 크기를 고르는 셈'은 이 어림을 가장 작게 하는 걸음을 구한다는 점에서 출처의 연습문제와 같은 발상이고 수가 다르다."
+    note: "출처는 스칼라 방정식의 오일러 방법에서 반올림 오차 δ_i 가 섞인 점화식의 오차 어림을 증명하고, 이어지는 주의(439-461 행)에서 인수 Mh/2 + δ/h 가 h → 0 일 때 한없이 커진다고 말한다. 이 인수를 가장 작게 하는 h 는 연습문제 둘(7460-7471, 7473-7488 행)이 묻고, 둘째 문제의 풀이는 M = 1, δ = 10⁻⁸ 에서 h = √2/10⁴ 을 얻는다. (3)은 그 어림을 아무 증분함수와 연립 방정식으로 넓힌 것이고 (6)은 그 최솟값이다. 출처의 풀이는 도함수의 부호로 최솟값을 찾고, 이 항목은 제곱의 꼴로 적는다. 예시 '걸음의 크기를 고르는 셈'은 이 어림을 가장 작게 하는 걸음을 구한다는 점에서 출처의 연습문제와 같은 발상이고 수가 다르다."
   - ref: mathlib4-numerical-analysis
     loc: "discrete_gronwall, Mathlib/Analysis/ODE/DiscreteGronwall.lean:80"
     checked: original
     note: "걸음마다 계수 c_n, b_n 이 다른 이산 그론월 부등식 u(n) ≤ (u(n₀) + ∑b_k)exp(∑c_i) 의 형식 증명이다. (2)는 계수가 걸음마다 같은 경우이고, 둘째 항의 상수가 kh·exp(Lkh) 보다 작거나 같은 𝗀_L(kh) 이다."
+  - ref: lebl-diffyqs
+    loc: "1.7절 Numerical methods: Euler's method (p.60)"
+    checked: original
+    note: "걸음을 너무 줄이면 반올림 오차 때문에 오차가 다시 커지고, 그 사이에 가장 좋은 걸음이 있다고 말로 설명한다. (6)이 이것을 어림의 식에서 셈한 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,13 +11,13 @@ requires: [mathematical-induction, recursion-theorem, order-properties-of-reals,
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Basic iterative methods; Convergence of the splitting method; Richardson's method, notes/mainmatter/linear_equations/linear_iterative.typ:24–187; Monitoring the convergence; Stopping criterion, 같은 파일:529–579"
+    loc: "Basic iterative methods; Convergence of the splitting method; Richardson's method, notes/mainmatter/linear_equations/linear_iterative.typ:24–187; Monitoring the convergence; Stopping criterion, 같은 파일:529–579; Exercises, notes/mainmatter/linear_equations/linear_exercises.typ:148–151, 507–552"
     checked: original
-    note: "나누는 방식 A = M − N 과 되풀이는 24–37 줄, (3)의 (가)와 수렴의 동치는 51–104 줄의 명제이다. 명제의 진술과 증명은 해 x_* 가 있다고 두고 시작하며, 이 항목은 A 의 가역까지 조건에 넣어 동치로 적는다. (4)의 (iii)은 그 명제의 둘째 부분에 해당하고, 출처는 어느 번호부터 상수 없이 성립하는 꼴로 적는다. (5)는 126–187 줄이고, 최적의 α 가 하나뿐이라는 것은 부등식 하나로 증명을 새로 썼다. 출처는 잔차를 Ax − b 로 정해 부호가 반대이다."
+    note: "나누는 방식 A = M − N 과 되풀이는 24–37 줄, (3)의 (가)와 수렴의 동치는 51–106 줄의 명제와 증명이다. 명제의 진술과 증명은 해 x_* 가 있다고 두고 시작하며, 이 항목은 A 의 가역까지 조건에 넣어 동치로 적는다. (4)의 (iii)은 그 명제의 둘째 부분에 해당하고, 출처는 어느 번호부터 상수 없이 성립하는 꼴로 적는다. (5)는 126–187 줄이고, 이 항목은 최적의 α 와 그것이 하나뿐이라는 것을 부등식 하나로 증명한다. 출처는 잔차를 Ax − b 로 정해 부호가 반대이다. 연습문제 507–552 줄은 (2)의 한 걸음과 (4)의 (i)을 최댓값 노름에서 묻고, 노름이 1 보다 작다는 것이 수렴에 필요한지도 묻는다. 뒤의 물음은 확인 질문 '$\\operatorname{spr}(G) < 1$이면 오차의 최댓값 노름은 걸음마다 줄어드는가?'와 관계된다."
   - ref: dionne-numerical-analysis
-    loc: "Convergence of Iterative Methods, solve_equ_B.tex:560–884"
+    loc: "Convergence of Iterative Methods, solve_equ_B.tex:560–884; Extrapolation, solve_equ_B.tex:1298–1397"
     checked: original
-    note: "x = Tx + c 꼴에서 (3)에 해당하는 정리는 745–809 줄, (4)의 (ii)의 첫 부등식은 811–863 줄의 따름정리, 둘째 부등식은 865–884 줄의 비고이다. 비고는 조건을 노름이 1 이 아니라고만 적는데, 두 쪽을 나누는 단계에 노름이 1 보다 작다는 것이 쓰인다."
+    note: "x = Tx + c 꼴에서 (3)에 해당하는 정리는 745–809 줄, (4)의 (ii)의 첫 부등식은 811–863 줄의 따름정리, 둘째 부등식은 865–884 줄의 비고이다. 비고는 조건을 노름이 1 이 아니라고만 적는데, 두 쪽을 나누는 단계에 노름이 1 보다 작다는 것이 쓰인다. 1298–1397 줄은 x = Tx + c 를 s 배와 1 − s 배로 섞은 반복에서 고윳값의 범위로 가장 좋은 s 를 정한다. (5)의 (iii)과 같은 셈이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

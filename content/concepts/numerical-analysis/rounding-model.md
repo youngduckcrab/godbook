@@ -11,13 +11,13 @@ requires: [mathematical-induction, recursion-theorem, well-ordering-principle, r
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "notes/mainmatter/roundoff.typ:226–262 (상대 오차의 어림), 321–427 (반올림한 셈과 결합법칙); Exercises, roundoff.typ:779–795"
+    loc: "Relative error and machine epsilon, notes/mainmatter/roundoff.typ:223–262 (상대 오차의 어림); Arithmetic operations between floating point formats, roundoff.typ:321–427 (반올림한 셈과 결합법칙); Exercises, roundoff.typ:703–708, 771–795"
     checked: original
-    note: "출처는 이진 부동소수점 수의 유한집합 위에서 말하고, 셈의 결과를 가장 가까운 수로 보낸다. 상대 오차의 상한은 234–262 줄에 있다. 이 항목은 수의 집합을 정하지 않고 상대 오차의 부등식만으로 정의한다. (6)은 387–427 줄이 이진수로 보인 것(1 에 작은 수를 두 번 더하는 셈)과 같은 발상을 십진법으로 쓴 것이다. 연습문제 779–795 줄은 더할 두 수를 먼저 반올림한 뒤 더한 값의 상대 오차를 묻는다."
+    note: "출처는 이진 부동소수점 수의 유한집합 위에서 말하고, 셈의 결과를 가장 가까운 수로 보낸다. 상대 오차의 상한은 234–262 줄에 있다. 이 항목은 수의 집합을 정하지 않고 상대 오차의 부등식만으로 정의한다. (6)은 387–427 줄이 이진수로 보인 것(1 에 작은 수를 두 번 더하는 셈)과 같은 발상을 십진법으로 쓴 것이다. 연습문제 779–795 줄은 더할 두 수를 먼저 반올림한 뒤 더한 값의 상대 오차를 묻는다. 703–708 줄은 1 에 작은 수를 더했다가 1 을 빼는 셈이고, 반례 '작은 수를 더했다가 큰 수를 빼는 셈'과 같은 발상이다."
   - ref: dionne-numerical-analysis
-    loc: "arithmetic.tex:383–471 (유효숫자로 반올림한 수의 상대 오차), 494–526 (자릿수 상실)"
+    loc: "Computer Numbers, arithmetic.tex:383–471 (유효숫자로 반올림한 수의 상대 오차); Controlling Errors, arithmetic.tex:494–526 (자릿수 상실), 629–656; Exercises, arithmetic.tex:909–914, 984–990"
     checked: original
-    note: "383–446 줄은 이진수로 반올림한 수의 상대 오차를 어림한다. 448–471 줄은 어떤 수가 다른 수를 'to r significant digits' 로 어림한다는 말을 오차의 부등식으로 정의하고 상대 오차가 5·10⁻ʳ 이하임을 보이며, (5)의 (ii)와 같은 셈이다. 495–514 줄은 가까운 두 수를 뺄 때 상대 오차가 커지는 것이다. 519–526 줄은 크기가 많이 다른 두 수를 더할 때 작은 수가 사라지는 것이고, 반례 '작은 수를 더했다가 큰 수를 빼는 셈'이 같은 발상이다."
+    note: "383–446 줄은 이진수로 반올림한 수의 상대 오차를 어림한다. 448–471 줄은 어떤 수가 다른 수를 'to r significant digits' 로 어림한다는 말을 오차의 부등식으로 정의하고 상대 오차가 5·10⁻ʳ 이하임을 보이며, (5)의 (ii)와 같은 셈이다. 495–514 줄은 가까운 두 수를 뺄 때 상대 오차가 커지는 것이다. 519–526 줄은 크기가 많이 다른 두 수를 더할 때 작은 수가 사라지는 것이고, 반례 '작은 수를 더했다가 큰 수를 빼는 셈'이 같은 발상이다. 629–656 줄과 연습문제 909–914, 984–990 줄은 더하는 차례에 따라 결과가 달라지는 것을 다룬다. (6)과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

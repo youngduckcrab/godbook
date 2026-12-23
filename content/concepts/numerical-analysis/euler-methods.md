@@ -13,11 +13,11 @@ sources:
   - ref: vaes-numerical-analysis
     loc: "Forward Euler method, notes/mainmatter/odes.typ:349-431; Backward Euler method, notes/mainmatter/odes.typ:433-508"
     checked: original
-    note: "출처는 F 가 ℝ × ℝⁿ 에서 상태에 대하여 L-립시츠이고 해가 두 번 연속미분가능할 때 오일러 방법의 오차가 (ΔM/2)·(e^{Lt_n} − 1)/L 이하라는 것을 증명한다. (2)는 이것에 첫 값의 오차를 더한 꼴이다. 후진 오일러 방법에 대해서는 Δ < 1/L 이면 고정점 정리로 잘 정의된다고 하고 오차 어림을 진술한 뒤 'The proof is left as an exercise.' 라고 적는다. (5)의 상수는 출처의 것과 다르고, 증명은 이 항목이 쓴 것이다. 출처의 고정점 함수의 식(notes/mainmatter/odes.typ:448-451)에는 시각이 t_n 으로 적혀 있는데, 앞의 점화식(440-443)의 시각은 t_{n+1} 이고 이 항목은 점화식을 따른다."
+    note: "출처는 F 가 ℝ × ℝⁿ 에서 상태에 대하여 L-립시츠이고 해가 두 번 연속미분가능할 때 오일러 방법의 오차가 (ΔM/2)·(e^{Lt_n} − 1)/L 이하라는 것을 증명한다. (2)는 이것에 첫 값의 오차를 더한 꼴이다. 후진 오일러 방법에 대해서는 Δ < 1/L 이면 고정점 정리로 잘 정의된다고 하고 오차 어림을 진술한 뒤 'The proof is left as an exercise.' 라고 적는다. (5)의 상수는 출처의 것과 다르고, 이 항목은 그 어림을 증명한다. 이어지는 주의(484-501 행)는 Δ < 1/(2L) 일 때 상수를 지수함수로 바꾸어 적는다. 출처의 고정점 함수의 식(notes/mainmatter/odes.typ:448-451)에는 시각이 t_n 으로 적혀 있는데, 앞의 점화식(440-443)의 시각은 t_{n+1} 이고 이 항목은 점화식을 따른다."
   - ref: dionne-numerical-analysis
-    loc: "Euler's Method, init_value_probl.tex:185-197, 348-437"
+    loc: "Euler's Method, init_value_probl.tex:185-197, 348-461; Stiff Systems and Stability, init_value_probl.tex:7259-7283"
     checked: original
-    note: "스칼라 방정식의 오일러 방법의 정의와, 이계 도함수의 절댓값이 M 보다 작고 f 가 립시츠일 때의 오차 어림이다. 반올림 오차를 함께 다룬 그 어림은 (2)와 한 단계 방법의 수렴의 (3)을 합친 것이다."
+    note: "스칼라 방정식의 오일러 방법의 정의와, 이계 도함수의 절댓값이 M 보다 작고 f 가 립시츠일 때의 오차 어림이다. 반올림 오차를 함께 다룬 그 어림은 (2)와 한 단계 방법의 수렴의 (3)을 합친 것이다. 439-450 행의 주의는 반올림 오차가 없으면 h → 0 일 때 격자점에서의 오차의 최댓값이 0 으로 간다고 적는다. 7259-7283 행은 행렬이 A 인 연립 방정식에서 수치해를 I + hA 의 거듭제곱으로 적고, 이것은 (6)의 오일러 방법의 경우와 같은 식이다."
   - ref: teschl-ode-dynamical-systems
     loc: "2.7절 Euler's method and the Peano theorem, 식 (2.78) (p.57), Problem 2.24 (p.58)"
     checked: original
@@ -26,6 +26,10 @@ sources:
     loc: "1.7절 Numerical methods: Euler's method, Exercise 1.7.5 (p.61), Exercise 1.7.102 (p.62)"
     checked: original
     note: "예시 '방정식 u′ = u 의 네 걸음'은 Exercise 1.7.5 와 방정식과 첫 값이 같고 걸음이 다르다. 예시 '어림이 등호가 되는 방정식'은 Exercise 1.7.102 와 같은 종류의 방정식(오른쪽이 시각의 일차식)을 쓴다."
+  - ref: trench-differential-equations-bvp
+    loc: "3.1 Euler's Method, 소제목 Truncation Error in Euler's Method, book/chapters/03/3.1.tex:277-433"
+    checked: original
+    note: "스칼라 방정식에서 f, f_x, f_y 가 연속이고 유계일 때 오일러 방법의 오차가 Kh, K = M(e^{R(b − x₀)} − 1)/(2R) 이하임을 증명한다. (2)와 같은 꼴이고, M 은 해의 이계 도함수의, R 은 f_y 의 절댓값의 상한이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

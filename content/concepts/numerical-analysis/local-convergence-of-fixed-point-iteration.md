@@ -11,17 +11,21 @@ requires: [real-number-arithmetic, order-properties-of-reals, interval, open-set
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Fixed point methods 절과 Convergence of fixed point methods 절, notes/mainmatter/nonlinear_equations.typ:169–441"
+    loc: "Fixed point methods 절과 Convergence of fixed point methods 절, notes/mainmatter/nonlinear_equations.typ:169–440, A numerical experiment 절 831–927"
     checked: original
-    note: "여러 변수의 반복에서 고정점에서의 야코비 행렬의 노름이 1보다 작으면 가까이에서 수렴한다는 것(371–404)을 전미분의 정의로 증명한다. (2)의 (i)은 그 증명을 한 변수에서 쓴 것이다. 오차가 q제곱으로 눌리면 차수가 적어도 q라는 것은 427–440에 있다."
+    note: "여러 변수의 반복에서 고정점에서의 야코비 행렬의 노름이 1보다 작으면 가까이에서 수렴한다는 것(371–400)을 전미분의 정의로 증명한다. (2)의 (i)은 그 증명을 한 변수에서 쓴 것이다. 오차가 q제곱으로 눌리면 차수가 적어도 q라는 것은 428–440에 있다. 408–426은 고정점에서의 야코비 행렬이 0이면 일차보다 빠르게 수렴한다는 것으로, (2)의 (iii)에서 미분계수가 0인 경우에 해당한다. 831–927은 2의 제곱근을 고정점으로 갖는 여러 반복의 속도를 셈으로 견준다. 예시 '같은 방정식의 세 가지 반복'과 같은 발상이다."
   - ref: dionne-numerical-analysis
     loc: "Order of Convergence 절, 정리 solve_equ_A.tex:775–794와 증명 796–824, Fixed Point Method 절 330–438"
     checked: original
     note: "고정점에서 처음으로 0이 아닌 도함수의 계수가 수렴의 차수라는 정리를 테일러 전개로 증명한다. (2), (3)과 같은 길이다. 출처의 차수는 비의 극한으로 정한 것이라 항이 고정점과 다르다는 것이 필요하다. (3)은 그 조건 없이 '적어도 m차'를 말하고 비의 극한은 항이 고정점과 다를 때만 말한다. 닫힌구간을 자기 안으로 보내는 축소 사상의 정리는 이 사이트의 구간 위의 축소 사상 항목에 있다."
   - ref: dionne-numerical-analysis
-    loc: "5장 연습문제, solve_equ_A.tex:2397–2405, 2430–2436"
+    loc: "Exercises 절, solve_equ_A.tex:2397–2405, 2430–2480, 2592–2635; Fixed Point Method 절 506–541; Appendix 절 Qualitative Study 소절, discrete_dyn.tex:222–230"
     checked: original
-    note: "둘째 연습문제가 미분계수의 절댓값이 1보다 클 때 고정점으로 수렴하는 수열을 모두 적으라고 묻는다. (4)와 같은 물음이다. 첫째는 닫힌구간에서 미분계수의 절댓값이 1보다 작고 고정점이 가운데 점일 때 어디서 시작하든 수렴하는지 묻는다. (2)와 가깝다."
+    note: "둘째 연습문제(2430–2437, 풀이 2439–2480)가 미분계수의 절댓값이 1보다 클 때 고정점으로 수렴하는 수열을 모두 적으라고 묻는다. (4)와 같은 물음이고 풀이도 같은 길이다. discrete_dyn.tex 의 명제는 미분계수의 절댓값이 1보다 크면 고정점이 아닌 점에서 시작한 반복이 고정점 둘레의 구간을 벗어난다고 적는다. 첫째는 닫힌구간에서 미분계수의 절댓값이 1보다 작고 고정점이 가운데 점일 때 어디서 시작하든 수렴하는지 묻는다. (2)와 가깝다. 2592–2626은 뉴턴 반복을 고친 함수가 정확히 삼차로 수렴할 조건을, 2628–2635는 f에 함수를 곱해 더한 반복의 차수를 묻는다. 확인 질문 '차수가 3인 반복'처럼 (3)을 쓰는 물음이다. 506–541의 예는 한 삼차방정식을 네 가지 고정점 반복으로 바꾸어 견준다. 예시 '같은 방정식의 세 가지 반복'과 같은 발상이고 방정식이 다르다."
+  - ref: lebl-basic-analysis
+    loc: "7.6절 Fixed point theorem and Picard's theorem again, 연습문제 7.6.8 (p.300)"
+    checked: original
+    note: "(a)는 거리공간의 축소 사상에서 처음 두 항의 거리로 오차를 어림하게 한다. (2)의 (ii)의 둘째 부등식은 이웃한 두 항의 차로 오차를 어림하는 가까운 꼴이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

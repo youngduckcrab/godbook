@@ -11,11 +11,11 @@ requires: [set, function, real-number-arithmetic, order-properties-of-reals, abs
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "An Implicit Scheme, Crank-Nicolson Scheme, finite_diff.tex:403-476; Crank-Nicolson Scheme, finite_diff.tex:3721-4094; Exercises, finite_diff.tex:5402-5479"
+    loc: "An Implicit Scheme, Crank-Nicolson Scheme, finite_diff.tex:403-476; Stability Analysis with Fourier Transforms (von Neumann's Method), finite_diff.tex:2456-2475; Preliminaries of Linear Algebra, finite_diff.tex:3067-3095; Crank-Nicolson Scheme, finite_diff.tex:3721-4094; Exercises, finite_diff.tex:5402-5479"
     checked: original
-    note: "음함수 차분식은 크랭크–니컬슨 차분식을 얻는 중간 단계로 나온다(434-439 행의 식 (fdm_sch1M)). 출처는 양함수 식과 음함수 식을 반씩 더해 크랭크–니컬슨 차분식을 만들고, (6)의 식이 계수가 1 이고 오른쪽 변이 0 인 경우이다. 출처의 α 는 이 항목의 r/2 이다. 3881-3942 행은 두 행렬의 고윳값으로 크랭크–니컬슨 차분법이 격자비의 제한 없이 ℓ²-안정함을 보이고, 3954-4090 행은 √Δx 를 곱한 노름으로 잰 오차가 0 으로 감을 보인다. (6)은 노름이 커지지 않는다는 것까지만 a-stability 의 (4)로 얻고, 크랭크–니컬슨 차분법의 오차는 다루지 않는다. 5402-5479 행의 연습문제는 α ≤ 1, 곧 r ≤ 2 라는 가정 아래 최댓값으로 재는 안정성을 묻는다. 3737-3863 행의 국소 절단오차의 상수는 5/12 이다."
+    note: "음함수 차분식은 크랭크–니컬슨 차분식을 얻는 중간 단계로 나온다(430-435 행). 출처는 양함수 식과 음함수 식을 반씩 더해 크랭크–니컬슨 차분식을 만들고, (6)의 식이 계수가 1 이고 오른쪽 변이 0 인 경우이다. 출처의 α 는 이 항목의 r/2 이다. 3067-3095 행의 명제는 삼중대각행렬의 고윳값과 고유벡터를 구하고, (5)의 (ii)의 고윳값은 그 특별한 경우이다. 2456-2475 행은 푸리에 변환으로, 3881-3942 행은 두 행렬의 고윳값으로 크랭크–니컬슨 차분법이 격자비의 제한 없이 ℓ²-안정함을 보이고, 3954-4090 행은 √Δx 를 곱한 노름으로 잰 오차가 0 으로 감을 보인다. (6)은 노름이 커지지 않는다는 것까지만 A-안정한 방법과 경직된 방정식의 (4)로 얻고, 크랭크–니컬슨 차분법의 오차는 다루지 않는다. 5402-5479 행의 연습문제는 α ≤ 1, 곧 r ≤ 2 라는 가정 아래 최댓값으로 재는 안정성을 묻는다. 풀이는 α 를 다시 이 항목의 r 로 정하고 r ≤ 1 에서 증명한다. 3737-3863 행의 국소 절단오차의 상수는 5/12 이다."
   - ref: vaes-numerical-analysis
-    loc: "Absolute stability, notes/mainmatter/odes.typ:1106-1132"
+    loc: "Absolute stability, notes/mainmatter/odes.typ:1106-1123"
     checked: original
     note: "포물형 방정식의 자리를 격자로 바꾸면 고윳값의 실수부가 음수인 행렬 A 의 방정식 x′ = Ax 가 되고, 격자를 잘게 할수록 A-안정이 쓸모 있다고 설명한다. (5)가 그 행렬과 고윳값을 열방정식에서 적은 것이다."
 status: reviewed

@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, ma
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Conditioning, notes/mainmatter/linear_equations/linear_conditioning.typ:76–103 (오른쪽 변의 변화), 200–250 (조건수의 정의와 성질, 예); Exercises, linear_equations/linear_exercises.typ:15–18"
+    loc: "Conditioning, notes/mainmatter/linear_equations/linear_conditioning.typ:76–103 (오른쪽 변의 변화), 200–250 (조건수의 정의와 성질, 예); Exercises, linear_equations/linear_exercises.typ:15–18; Monitoring the convergence, linear_equations/linear_iterative.typ:529–555"
     checked: original
-    note: "정의와 (1)의 (i)은 200–212 줄, (4)의 오른쪽 부등식은 76–98 줄이다. 등호가 되는 x 와 Δb 가 있다는 것은 연습문제 15–18 줄이 묻고, 이 항목은 (4)에서 증명했다. 214–217 줄의 식은 (2)의 (i)과 같은 말인데, 글은 2-노름이 ρ(AᵀA) 와 같다고 적어 제곱근이 빠져 있다(뒤의 식에는 제곱근이 있다). 예 '늘이는 방향과 줄이는 방향'은 218–250 줄처럼 대각행렬을 쓰지만, 거기서는 행렬을 바꾸고 여기서는 오른쪽 변을 바꾼다."
+    note: "정의와 (1)의 (i)은 200–212 줄, (4)의 오른쪽 부등식은 76–98 줄이다. 등호가 되는 x 와 Δb 가 있다는 것은 연습문제 15–18 줄이 대칭행렬에서 묻고, 이 항목은 (4)에서 아무 가역행렬에 대하여 증명했다. 214–217 줄의 식은 (2)의 (i)과 같은 말인데, 글은 2-노름이 ρ(AᵀA) 와 같다고 적어 제곱근이 빠져 있다(뒤의 식에는 제곱근이 있다). 예 '늘이는 방향과 줄이는 방향'은 218–250 줄처럼 대각행렬을 쓰지만, 거기서는 행렬을 바꾸고 여기서는 오른쪽 변을 바꾼다. linear_iterative.typ 529–555 줄은 상대 잔차로 상대 오차를 어림하는 (5)의 오른쪽 부등식을 반복을 멈추는 기준에 쓴다."
   - ref: dionne-numerical-analysis
-    loc: "Error estimates, solve_equ_C.tex:797–925 (잔차와 조건수의 정의, 잔차로 하는 어림); Exercises, solve_equ_C.tex:1098–1123"
+    loc: "Error estimates, solve_equ_C.tex:797–925 (잔차와 조건수의 정의, 잔차로 하는 어림); Exercises, solve_equ_C.tex:1098–1123, 1176–1272"
     checked: original
-    note: "850–887 줄의 정리가 (5)의 오른쪽 부등식과 절대 오차의 어림이다. 연습문제 1115–1118 줄은 조건수가 1 이상이라는 것이다. 896–904 줄은 조건수가 1 에 가까우면 잔차가 작을 때 절대 오차도 작다고 적는다. 확인 질문 '조건수가 1 이면 잔차가 작을 때 오차도 작은가?'의 행렬처럼 A 자체가 작으면 절대 오차는 작지 않을 수 있고, 조건수가 어림하는 것은 상대 오차이다."
+    note: "850–887 줄의 정리가 (5)의 오른쪽 부등식과 절대 오차의 어림이다. 연습문제 1115–1118 줄은 조건수가 1 이상이라는 것이다. 1228–1272 줄은 조건수를 잔차와 오차로 아래에서 어림하는 것을 묻고, 1176–1226 줄은 행렬식이 1 인 아래삼각행렬의 조건수를 구한다. 반례 '행렬식은 0 에 가깝지만 조건수가 1 인 행렬'의 행렬 B 처럼 행렬식이 1 이면서 조건수가 큰 예이다. 889–894 줄은 조건수의 크기로 well-conditioned 와 ill-conditioned 를 나누어 부른다. 896–904 줄은 조건수가 1 에 가까우면 잔차가 작을 때 절대 오차도 작다고 적는다. 확인 질문 '조건수가 1 이면 잔차가 작을 때 오차도 작은가?'의 행렬처럼 A 자체가 작으면 절대 오차는 작지 않을 수 있고, 조건수가 어림하는 것은 상대 오차이다."
   - ref: treil-linear-algebra-done-wrong
     loc: "6장 4절 소절 4.3 Condition number of a matrix, pp.183–184; 연습문제 4.1–4.3, pp.186–187"
     checked: original

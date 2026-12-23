@@ -11,13 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, interval, open-set
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Newton's Method 절, solve_equ_A.tex:543–658, Order of Convergence 절의 뉴턴 방법 정리 830–854와 중근에 관한 언급 856–905"
+    loc: "Newton's Method 절, solve_equ_A.tex:543–658, Order of Convergence 절의 뉴턴 방법 정리 830–854와 중근에 관한 언급 856–905, Exercises 절 1525–1576, 1723–1827, 2536–2543"
     checked: original
-    note: "이차 수렴을 반복 함수의 도함수가 근에서 0이라는 것과 고정점 반복의 차수 정리에서 얻는다. 이 항목의 (2)는 테일러 정리로 오차의 식을 바로 써서 어느 구간이면 되는지와 상수를 함께 준다. (4)의 고친 반복 함수는 856–905의 것과 같고, 출처는 그 함수를 미분해 적어도 이차임을 보인다."
+    note: "이차 수렴을 반복 함수의 도함수가 근에서 0이라는 것과 고정점 반복의 차수 정리에서 얻는다. 이 항목의 (2)는 테일러 정리로 오차의 식을 바로 써서 어느 구간이면 되는지와 상수를 함께 준다. (4)의 고친 반복 함수는 856–905의 것과 같고, 출처는 그 함수를 미분해 적어도 이차임을 보인다. 연습문제 1723–1743(풀이 1745–1817)은 (2)의 (ii)와 같은 오차의 식을 테일러 정리로 얻고 그것으로 오차를 어림하게 한다. 1525–1569는 아크탄젠트의 뉴턴 반복열이 어떤 시작점에서 두 값을 오가고 더 먼 곳에서 시작하면 발산하는 것을 다룬다. 반례 '먼 곳에서 시작한 뉴턴 반복열'과 같은 발상이다. 2536–2543은 중복근에서의 차수를 묻는다. (4)와 같은 물음이다."
   - ref: vaes-numerical-analysis
-    loc: "The Newton–Raphson method 절, notes/mainmatter/nonlinear_equations.typ:497–592"
+    loc: "The Newton–Raphson method 절, notes/mainmatter/nonlinear_equations.typ:497–587, Exercises 절 1020–1023"
     checked: original
-    note: "도함수의 절댓값이 실수 전체에서 양수 m 이상이고 이계도함수의 절댓값이 M 이하일 때 (2)와 같은 오차의 부등식을 테일러 정리로 증명한다. 증명의 길은 이 항목의 (2)의 (ii)와 같고, 이 항목은 가정을 근을 가운데 둔 닫힌구간에만 둔다. 장 끝의 연습문제에 e^x − 2 = 0을 뉴턴 방법으로 푸는 것이 있다. 확인 질문 '지수함수의 방정식'의 함수와 상수만 다르다."
+    note: "도함수의 절댓값이 실수 전체에서 양수 m 이상이고 이계도함수의 절댓값이 M 이하일 때 (2)와 같은 오차의 부등식을 테일러 정리로 증명한다. 증명의 길은 이 항목의 (2)의 (ii)와 같고, 이 항목은 가정을 근을 가운데 둔 닫힌구간에만 둔다. 장 끝의 연습문제(1020–1023)에 e^x − 2 = 0을 뉴턴 방법으로 푸는 것이 있다. 확인 질문 '지수함수의 방정식'의 함수와 상수만 다르다."
+  - ref: lebl-basic-analysis
+    loc: "2.2절 Facts about limits of sequences, 2.2.3 소절 Recursively defined sequences 의 예 (p.66–67); 7.6절 연습문제 7.6.9 (p.300)"
+    checked: original
+    note: "2의 제곱근에 대한 뉴턴 반복열이 근 이상이고 단조감소한다는 것으로 수렴을 보인다. (3)의 특별한 경우이고 같은 길이다. 연습문제 7.6.9는 같은 반복이 1 이상인 실수 전체에서 축소 사상임을 묻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

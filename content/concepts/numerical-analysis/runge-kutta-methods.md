@@ -11,21 +11,25 @@ requires: [set, subset, function, real-number-arithmetic, order-properties-of-re
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Runge--Kutta methods, notes/mainmatter/odes.typ:711-783"
+    loc: "Runge--Kutta methods, notes/mainmatter/odes.typ:711-783; Absolute stability, notes/mainmatter/odes.typ:1219-1228"
     checked: original
-    note: "s단 양함수 룽게–쿠타 방법의 꼴, 호인 방법, 가장 널리 알려진 4단 방법, 중점 방법(explicit midpoint method)의 정의가 있다. 출처는 호인 방법의 국소 절단오차가 'also scales as Δ²', 4단 방법의 것이 'scales as Δ⁴' 라고 적고 증명하지 않는다. (4)와 (5)의 증명은 이 항목이 쓴 것이다. F 가 시각만의 함수일 때 4단 방법이 심프슨 공식이 된다는 말은 출처의 766-767 행에 있고 (5)의 (i)이 그 경우이다."
+    note: "s단 양함수 룽게–쿠타 방법의 꼴, 호인 방법, 가장 널리 알려진 4단 방법, 중점 방법(explicit midpoint method)의 정의가 있다. 출처는 호인 방법의 국소 절단오차가 'also scales as Δ²', 4단 방법의 것이 'scales as Δ⁴' 라고 적고 증명하지 않는다. 이 항목은 (4)와 (5)를 증명한다. F 가 시각만의 함수일 때 4단 방법이 심프슨 공식이 된다는 말은 출처의 766-767 행에 있고 (5)의 (i)이 그 경우이다. 1219-1228 행은 테일러 방법이 x′ = λx 에서 한 걸음마다 곱하는 다항식을 적는데, p = 2, 4 일 때 (3)의 다항식과 같다."
   - ref: dionne-numerical-analysis
-    loc: "Runge-Kutta Methods, init_value_probl.tex:597-633, 701-788, 833-925; Convergence, Consistency and Stability, init_value_probl.tex:4365-4445"
+    loc: "Runge-Kutta Methods, init_value_probl.tex:597-633, 701-796, 833-925; Convergence, Consistency and Stability, init_value_probl.tex:4365-4445; Absolute Stability and A-Stability, init_value_probl.tex:5883-5932, 6044-6094"
     checked: original
-    note: "스칼라 방정식에서 계수가 α_j = ∑β_{j,m}, ∑γ_j = 1 을 만족하는 것으로 룽게–쿠타 방법을 정의한다. 이 항목은 이 두 조건을 정의에 넣지 않는다. 출처는 α₂ = 1 인 2단 방법을 'Modified Euler's method' 라 부르고, 'Heun's method' 라는 이름을 α₂ = 2/3 인 다른 방법에 붙인다. 이 항목의 이름은 vaes-numerical-analysis 의 것이다. 출처는 2변수 테일러 전개로 2단 방법의 계수를 맞추고, f 의 2계(4계)까지의 혼합 편도함수가 연속이면 국소 절단오차가 O(h²)(O(h⁴))이라고 적는다. 4단의 계산은 'long computation' 이라 하고 다른 문헌에 맡긴다. 룽게–쿠타의 증분함수가 립시츠라는 것은 h 가 작을 때 상수 2Ls 로 보인다(4365–4445). (1)은 양함수 방법에서 h 의 제한 없이 상수를 차례로 셈한다. (4)는 f 의 편도함수 대신 해가 세 번 연속미분가능하다는 것만 쓴다."
+    note: "스칼라 방정식에서 계수가 α_j = ∑β_{j,m}, ∑γ_j = 1 을 만족하는 것으로 룽게–쿠타 방법을 정의한다. 이 항목은 이 두 조건을 정의에 넣지 않는다. 출처는 α₂ = 1 인 2단 방법을 'Modified Euler's method' 라 부르고, 'Heun's method' 라는 이름을 α₂ = 2/3 인 다른 방법에 붙인다. 이 항목의 이름은 Vaes 의 강의록의 것이다. 출처는 2변수 테일러 전개로 2단 방법의 계수를 맞추고, f 의 2계(4계)까지의 혼합 편도함수가 연속이면 국소 절단오차가 O(h²)(O(h⁴))이라고 적는다. 4단의 계산은 'long computation' 이라 하고 다른 문헌에 맡긴다. 룽게–쿠타의 증분함수가 립시츠라는 것은 h 가 작을 때 상수 2Ls 로 보인다(4365–4445). (1)은 양함수 방법에서 h 의 제한 없이 상수를 차례로 셈한다. (4)는 f 의 편도함수 대신 해가 세 번 연속미분가능하다는 것만 쓴다. 방정식 y′ = μy 에서 한 걸음이 함수 r(hμ) 를 곱하는 것이고 양함수 방법이면 r 이 다항식이라는 것은 5883-5932, 6044-6094 행에 있고 (3)과 관계가 있다."
   - ref: teschl-ode-dynamical-systems
     loc: "2.7절 Euler's method and the Peano theorem, Problem 2.23 (pp.57–58), Problem 2.24 (p.58)"
     checked: original
     note: "Problem 2.23 은 호인 방법을 'Heun's method (or improved Euler)' 라는 이름으로 적고 f 가 두 번 연속미분가능할 때 한 걸음의 오차가 O(h³) 임을 보이라고 한다. 그 오차는 국소 절단오차에 h 를 곱한 것이어서 (4)와 같은 크기이다. 예시 '방정식 u′ = u 에서 두 방법의 값'의 방정식과 첫 값은 Problem 2.24 의 것과 같고 걸음이 다르다."
   - ref: trench-differential-equations-bvp
-    loc: "3.2 The Improved Euler Method and Related Methods, book/chapters/03/3.2.tex:306-412; 3.3 The Runge-Kutta Method, book/chapters/03/3.3.tex:1-13"
+    loc: "3.2 The Improved Euler Method and Related Methods, book/chapters/03/3.2.tex:306-446, Exercise 3.2.32 (3.2.tex:639-664행); 3.3 The Runge-Kutta Method, book/chapters/03/3.3.tex:1-13, Exercise 3.3.28 (3.3.tex:536-560행)"
     checked: original
-    note: "호인 방법과 중점 방법을 품는 2단 방법의 족에서 한 걸음의 오차가 O(h³) 임을 테일러 정리로 보이고, 룽게–쿠타 방법의 국소 절단오차가 O(h⁵) 이라고 적는다. 출처의 국소 절단오차는 h 로 나누지 않은 양이다."
+    note: "호인 방법과 중점 방법을 품는 2단 방법의 족에서 한 걸음의 오차가 O(h³) 임을 테일러 정리로 보이고, 룽게–쿠타 방법의 국소 절단오차가 O(h⁵) 이라고 적는다. 출처의 국소 절단오차는 h 로 나누지 않은 양이다. 출처는 이 항목의 호인 방법을 improved Euler method 라 부르고, Heun's method 라는 이름을 둘째 단의 시각이 x_i + 2h/3 인 방법에 붙인다. Exercise 3.2.32 와 3.3.28 은 y′ = f(x) 에 두 방법을 써서 사다리꼴 공식과 심프슨 공식을 얻게 한다. 뒤의 것은 (5)의 (i)과, 앞의 것은 확인 질문 '$F$가 시각만의 함수 $v(t)$일 때 중점 방법과 호인 방법의 한 걸음은 무엇을 셈하는가?'의 호인 방법의 경우와 같은 셈이다."
+  - ref: lebl-diffyqs
+    loc: "1.7.1 Exercises, Exercise 1.7.7 과 그 앞의 글 (p.61–62), Exercise 1.7.104 와 그 앞의 글 (p.62)"
+    checked: original
+    note: "고전적 4단 방법의 식과, 이 항목의 호인 방법의 식(improved Euler's method)이 있다. 뒤의 방법은 걸음을 반으로 줄이면 오차가 1/4 배가 된다고 적는다. (4)와 관계가 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

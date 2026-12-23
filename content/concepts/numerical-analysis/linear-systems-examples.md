@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Gaussian Elimination with Backward Substitution, solve_equ_C.tex:207–284 (유효숫자 다섯 개로 셈하는 예); Error estimates, solve_equ_C.tex:797–835; Exercises, solve_equ_C.tex:1125–1174; 힐베르트 행렬, approx_funct_A.tex:824, approx_funct_C.tex:121"
+    loc: "Gaussian Elimination with Backward Substitution, solve_equ_C.tex:207–284 (유효숫자 다섯 개로 셈하는 예); Error estimates, solve_equ_C.tex:797–835; Exercises, solve_equ_C.tex:1125–1174; Orthogonal Polynomials and Least Square Approximation, approx_funct_A.tex:816–828; Nonlinear Modelling, approx_funct_C.tex:113–122"
     checked: original
-    note: "(1)은 207–284 줄처럼 피벗을 고르는 차례에 따라 답이 달라지는 것을 보이는 예이다. 출처는 정해진 수로 한 번 셈하고, 이 항목은 유효숫자의 개수 t 와 피벗 10⁻ᵐ 이 m ≥ t + 1 인 모든 경우를 증명한다. (3)은 797–835 줄의 두 행이 거의 비례하는 2 × 2 행렬과 같은 발상이고 행렬은 다르다. 힐베르트 행렬이라는 이름은 approx_funct_A.tex:824 와 approx_funct_C.tex:121 에 있다."
+    note: "(1)은 207–284 줄처럼 피벗을 고르는 방법에 따라 답이 달라지는 것을 보이는 예이다. 출처의 행렬에서는 첫 열에서 절댓값이 가장 큰 성분을 골라도 답이 그대로 틀리고, 행의 크기로 나누어 고르면 고쳐진다. 출처는 정해진 수로 한 번 셈하고, 이 항목은 유효숫자의 개수 t 와 피벗 10⁻ᵐ 이 m ≥ t + 1 인 모든 경우를 증명한다. (3)은 797–835 줄의 두 행이 거의 비례하는 2 × 2 행렬과 같은 발상이고 행렬은 다르다. 연습문제 1125–1174 줄도 두 행이 거의 같은 2 × 2 행렬에서 해의 오차를 셈하게 한다. approx_funct_A.tex 는 구간 [a, b] 위의 단항식의 적분이 성분인 행렬을 힐베르트 행렬이라 부르고 ill-conditioned 라고 적는다. 구간이 [0, 1] 이면 (2)와 같은 꼴이다. approx_funct_C.tex:121 은 같은 이름을 자료점의 거듭제곱의 합이 성분인 다른 행렬에 쓴다."
   - ref: vaes-numerical-analysis
-    loc: "Gaussian elimination with pivoting, notes/mainmatter/linear_equations/linear_direct.typ:407–500; Conditioning, linear_equations/linear_conditioning.typ:11–49"
+    loc: "Gaussian elimination with pivoting, notes/mainmatter/linear_equations/linear_direct.typ:407–425; Conditioning, linear_equations/linear_conditioning.typ:11–49; Exercises, linear_equations/linear_exercises.typ:40–50"
     checked: original
-    note: "407 줄부터는 피벗이 작을 때 행을 바꾸는 까닭을 설명한다. 11–49 줄의 예는 성분이 거의 같은 2 × 2 행렬에서 해의 오차가 커지는 것이고, (2), (3)과 같은 발상이다."
+    note: "416–418 줄은 행을 바꾸는 것이 L 과 U 의 조건수를 줄여 준다고 적고((1)의 (iv)와 관계된다), 422 줄은 그 엄밀한 설명이 강의의 범위 밖이라고 한다. 연습문제 40–50 줄은 행을 바꿀 때와 바꾸지 않을 때의 L, U 의 조건수를 셈으로 견주게 한다. 11–49 줄의 예는 성분이 거의 같은 2 × 2 행렬에서 해의 오차가 커지는 것이고, (2), (3)과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

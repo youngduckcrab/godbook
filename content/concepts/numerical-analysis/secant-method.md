@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, interval, open-set
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Secant Method 절, solve_equ_A.tex:660–751, Order of Convergence 절의 할선법 정리 907–915와 그 뒤 917–932"
+    loc: "Secant Method 절, solve_equ_A.tex:660–751, Order of Convergence 절의 할선법 정리 907–915와 그 뒤 917–932; Newton Interpolation 절 General Interpolation 소절, interpolation_A.tex:785–863"
     checked: original
-    note: "할선법의 식과, 걸음마다 f의 값 하나만 새로 셈한다는 비교를 적는다. 두 점에서 시작한 반복열이 황금비를 차수로 수렴한다는 정리를 진술하고 'This proof will not be given here'라고 적은 뒤, 차수가 있다고 할 때 그 값을 셈한다. 이 항목은 황금비 대신 피보나치 수를 지수로 하는 어림을 증명한다. 출처의 진술에는 시작하는 두 점이 다르다는 조건과 항이 근에 닿는 경우가 적혀 있지 않다."
+    note: "할선법의 식과, 걸음마다 f의 값 하나만 새로 셈한다는 비교를 적는다. 두 점에서 시작한 반복열이 황금비를 차수로 수렴한다는 정리를 진술하고 'This proof will not be given here'라고 적는다. 차수가 있다고 할 때 그 값은 interpolation_A.tex 의 비고(785–863)가 셈한다. 거기서 나눈 차로 얻는 오차의 식(824–826)이 (2)의 (ii)의 증명과 같은 길이다. 이 항목은 황금비 대신 피보나치 수를 지수로 하는 어림을 증명한다. 시작하는 두 점이 다르다는 조건은 알고리즘(672)에는 있고 정리의 진술에는 없으며, 항이 근에 닿는 경우는 정리에 적혀 있지 않다."
   - ref: vaes-numerical-analysis
     loc: "The secant method 절, notes/mainmatter/nonlinear_equations.typ:721–829"
     checked: original
-    note: "f가 볼록한 이차다항식이고 반복열이 수렴한다고 가정하고 차수가 황금비라는 것을 증명한다. 그 증명에 나오는 오차의 식, 곧 다음 오차가 지난 두 오차의 곱에 비례한다는 것이 (2)의 (ii)이다. 이 항목은 두 번 연속미분가능한 함수에서 나눈 차로 이 부등식을 얻고, 수렴도 함께 증명한다."
+    note: "f가 볼록한 이차다항식이고 반복열이 수렴한다고 가정하고 차수가 황금비라는 것을 증명한다. 그 증명에 나오는 오차의 식, 곧 다음 오차를 지난 두 오차의 곱에 어떤 수를 곱한 것으로 적은 등식(764–768)에서 얻는 부등식이 (2)의 (ii)이다. 곱하는 수는 지난 두 오차에 따라 달라진다. 이 항목은 두 번 연속미분가능한 함수에서 나눈 차로 이 부등식을 얻고, 수렴도 함께 증명한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,13 +11,13 @@ requires: [order-properties-of-reals, real-number-arithmetic, maximum-of-finite-
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Norms, solve_equ_B.tex:212–381"
+    loc: "Norm and Convergence of Matrices, solve_equ_B.tex:212–381; Exercises, solve_equ_B.tex:2500–2507"
     checked: original
-    note: "(3)의 하한의 식이 212–216 줄의 정리이고, (1)은 보조정리(226–266 줄)와 그 정리의 증명(268–332 줄)에 있다. 334–381 줄의 정리와 증명은 (2)의 (가), (나), (다)의 동치이고, (라)와 (마)는 그 정리의 진술에 따로 적혀 있지 않지만 증명 속에서 쓰인다. 보조정리의 증명은 QAQ⁻¹ = T 인 위삼각행렬 T 에서 DTD⁻¹ 을 만들고 그 (i, j) 성분을 ε^(i−j)t_ij 로 적는데, j > i 이고 t_ij 가 0 이 아니면 이 수의 절댓값은 ε 이 0 으로 갈 때 한없이 커진다. 켤레의 방향을 바꾸어 D⁻¹TD 로 하면 ε^(j−i)t_ij 가 되어 결론이 나온다. 이 항목은 그 방향으로 쓴다. 출처는 노름과 벡터를 ℝⁿ 에서 말하는데 삼각화에 쓰는 Q 와 고유벡터는 복소일 수 있다. 이 항목은 ℂⁿ 의 노름을 만든 뒤 ℝⁿ 으로 제한하고, 고유벡터를 실수부와 허수부로 나눈다."
+    note: "(3)의 하한의 식이 212–216 줄의 정리이고, (1)은 보조정리(226–266 줄)와 그 정리의 증명(268–332 줄)에 있다. 334–381 줄의 정리와 증명은 (2)의 (가), (나), (다)의 동치이고, (라)와 (마)는 그 정리의 진술에 따로 적혀 있지 않지만 증명 속에서 쓰인다. 보조정리의 증명은 QAQ⁻¹ = T 인 위삼각행렬 T 에서 DTD⁻¹ 을 만들고 그 (i, j) 성분을 ε^(i−j)t_ij 로 적는데, j > i 이고 t_ij 가 0 이 아니면 이 수의 절댓값은 ε 이 0 으로 갈 때 한없이 커진다. 켤레의 방향을 바꾸어 D⁻¹TD 로 하면 ε^(j−i)t_ij 가 되어 결론이 나온다. 이 항목은 그 방향으로 쓴다. 출처는 노름과 벡터를 ℝⁿ 에서 말하는데 삼각화에 쓰는 Q 와 고유벡터는 복소일 수 있다. 이 항목은 ℂⁿ 의 노름을 만든 뒤 ℝⁿ 으로 제한하고, 고유벡터를 실수부와 허수부로 나눈다. 연습문제 2500–2507 줄은 스펙트럼 반지름이 1 이상이면 반복이 해로 수렴하지 않는 출발점을 찾으라고 묻는다. (6)과 관계된다."
   - ref: vaes-numerical-analysis
-    loc: "Oldenburger's theorem and Gelfand's formula, notes/mainmatter/matrices.typ:690–767"
+    loc: "Oldenburger's theorem and Gelfand's formula, notes/mainmatter/matrices.typ:690–750"
     checked: original
-    note: "첫 명제(694–717 줄)가 (2)의 (가)와 (나)의 동치이고 조르당 표준형으로 증명한다. 같은 명제의 둘째 줄은 거듭제곱의 노름이 한없이 커지는 것이 정확히 스펙트럼 반지름이 1 보다 클 때라고 적는데, 예시 '대각성분이 모두 1인 두 행렬'의 둘째 행렬은 스펙트럼 반지름이 1 이면서 노름이 한없이 커진다. 둘째 명제가 (4)이고 증명은 0 < ε < ρ(A) 인 ε 을 잡으므로 ρ(A) = 0 인 경우는 따로 보아야 한다. 이 항목은 아래 어림을 (3)에서 바로 얻는다."
+    note: "첫 명제(693–710 줄)가 (2)의 (가)와 (나)의 동치이고 조르당 표준형으로 증명한다. 같은 명제의 둘째 항목은 거듭제곱의 노름이 한없이 커지는 것이 정확히 스펙트럼 반지름이 1 보다 클 때라고 적는데, 예시 '대각성분이 모두 1인 두 행렬'의 둘째 행렬은 스펙트럼 반지름이 1 이면서 노름이 한없이 커진다. 둘째 명제가 (4)이고 증명은 0 < ε < ρ(A) 인 ε 을 잡으므로 ρ(A) = 0 인 경우는 따로 보아야 한다. 이 항목은 아래 어림을 (3)에서 바로 얻는다."
   - ref: mathlib4-numerical-analysis
     loc: "pow_eNorm_pow_one_div_tendsto_nhds_spectralRadius, Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean:139; pow_norm_pow_one_div_tendsto_nhds_spectralRadius, 같은 파일:164"
     checked: original

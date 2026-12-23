@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: ferreira-svaiter-kantorovich
-    loc: "Theorem 1 (p.2), 2절 (p.3–5), 3절 (p.5–8), 4절 Corollary 10, 11 (p.10)"
+    loc: "Theorem 1 (p.2), 2절 (p.3–5), 3절 (p.5–8), 4절 Corollary 10 (p.9), Corollary 11 (p.10)"
     checked: original
     note: "바나흐 공간 사이의 함수에 대한 정리와 증명이다. 이차함수의 뉴턴 반복열을 먼저 분석하고 그것으로 본래의 반복열을 누르는 길, 시작점의 전미분의 역을 합성해 전미분이 항등함수인 경우로 옮기는 것이 이 항목과 같다. 출처는 일차 근사의 오차를 연속선형범함수로 어림하고, 이 항목은 여러 변수의 뉴턴 방법 항목의 (2)를 쓴다. 출처의 정리는 2bL < 1일 때 반지름이 t** 보다 작은 더 큰 닫힌 공에서도 근이 하나라는 것과, 이차 수렴의 상수를 걸음마다 더 작게 잡은 어림도 진술한다. 이 항목은 그 둘을 싣지 않는다."
 status: reviewed

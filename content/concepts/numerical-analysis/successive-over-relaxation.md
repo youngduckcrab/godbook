@@ -11,13 +11,13 @@ requires: [absolute-value, order-properties-of-reals, square-root-exists, power-
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Relaxation method, notes/mainmatter/linear_equations/linear_iterative.typ:287–420; Exercises, notes/mainmatter/linear_equations/linear_exercises.typ:115–146"
+    loc: "Relaxation method, notes/mainmatter/linear_equations/linear_iterative.typ:287–420; Exercises, notes/mainmatter/linear_equations/linear_exercises.typ:115–146, 360–456"
     checked: original
-    note: "(1)은 319–358 줄의 명제를 실행렬에서 적은 것이다. 출처는 M 이 가역이라고 두고, 이 항목은 양의 정부호 조건에서 이끌어 낸다. 유도 노름이 1 보다 작다는 결론은 단위벡터마다의 부등식에서 나오는데, 상한이 1 보다 작으려면 최댓값이 있다는 것이 더 쓰이므로 그 근거를 적었다. (2)와 (4)는 287–318, 360–389 줄, (3)은 391–420 줄의 명제이고 조르당 표준형 대신 슈어 삼각화로 행렬식을 어림한다."
+    note: "(1)은 319–355 줄의 명제를 실행렬에서 적은 것이다. 출처는 M 이 가역이라고 두고, 이 항목은 양의 정부호 조건에서 이끌어 낸다. 유도 노름이 1 보다 작다는 결론은 단위벡터마다의 부등식에서 나오는데, 상한이 1 보다 작으려면 최댓값이 있다는 것이 더 쓰이므로 그 근거를 적었다. (2)와 (4)는 287–318, 360–389 줄, (3)은 391–420 줄의 명제이고 조르당 표준형 대신 슈어 삼각화로 행렬식을 어림한다. 연습문제 115–146 줄은 ‖x‖_A 가 노름이라는 것이다. 360–456 줄은 이산 라플라스 행렬에서 가장 좋은 매개변수를 구하며, 예시 '매개변수를 바꾸어 본 $2 \\times 2$ 행렬'의 행렬은 n = 2 일 때이다."
   - ref: dionne-numerical-analysis
-    loc: "Relaxation Methods, solve_equ_B.tex:968–1296"
+    loc: "Relaxation Methods, solve_equ_B.tex:968–1296; Exercises, solve_equ_B.tex:2662–2717"
     checked: original
-    note: "(4)의 충분조건은 1178–1277 줄의 정리이고 고윳값마다 등식을 세워 증명한다. 그 정리 앞의 본문에는 (3)이 이름과 함께 증명 없이 적혀 있고, 부등호가 엄격한 꼴이다. 대각행렬에서는 등호가 성립하므로 이 항목의 진술처럼 등호를 넣어야 한다. 1281–1289 줄은 삼중대각이고 양의 정부호인 행렬에서 가장 좋은 매개변수의 식을 증명 없이 적으며, 이 항목의 예시는 그 식의 값을 넣은 2 × 2 행렬이다."
+    note: "(4)의 충분조건은 1178–1277 줄의 정리이고 고윳값마다 등식을 세워 증명한다. 그 정리 앞의 본문에는 (3)이 이름과 함께 증명 없이 적혀 있고, 부등호가 엄격한 꼴이다. 대각행렬에서는 등호가 성립하므로 이 항목의 진술처럼 등호를 넣어야 한다. 1281–1289 줄은 삼중대각이고 양의 정부호인 행렬에서 가장 좋은 매개변수의 식을 증명 없이 적으며, 이 항목의 예시는 그 식의 값을 넣은 2 × 2 행렬이다. 연습문제 2662–2717 줄은 아래삼각인 2 × 2 행렬에서 이완 방법이 정확히 0 < ω < 2 일 때 수렴한다는 것과 가장 좋은 ω 를 묻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

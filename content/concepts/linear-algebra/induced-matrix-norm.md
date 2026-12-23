@@ -11,13 +11,13 @@ requires: [mathematical-induction, real-number-arithmetic, order-properties-of-r
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Matrix norms, notes/mainmatter/matrices.typ:310–377 (유도 노름, p-노름, 부분곱셈적); 스펙트럼 반지름과 유클리드 노름, matrices.typ:531–555; Exercises, linear_equations/linear_exercises.typ:108–113, 162–170"
+    loc: "Matrix norms, notes/mainmatter/matrices.typ:318–377 (유도 노름, p-노름, 부분곱셈적); Diagonalization and spectral theorem, matrices.typ:530–555 (스펙트럼 반지름과 유클리드 노름); Conditioning, linear_equations/linear_conditioning.typ:108–158; Exercises, linear_equations/linear_exercises.typ:108–113, 162–207"
     checked: original
-    note: "유도 노름을 정의역과 공역의 노름이 다를 수 있는 꼴로 정의한다. (1)의 (iii)과 부분곱셈적 부등식은 연습문제이고(339–341 줄, 375–377 줄), (2)의 첫 문장은 531–555 줄의 명제, (3)의 대각행렬과 (1)의 (v)는 linear_exercises.typ 의 162–170 줄의 연습문제이다. 352–362 줄은 프로베니우스 노름이 벡터의 노름이 유도한 것이 아니라고 적으며, 반례 '유도 노름이 아닌 행렬의 노름'이 그 까닭을 보인다. 연습문제 108–113 줄은 노름 ‖T⁻¹x‖₂ 가 ‖T⁻¹AT‖₂ 를 유도한다는 것이고, (5)에서 S = T⁻¹ 이고 N 이 유클리드 노름인 경우이다."
+    note: "유도 노름을 정의역과 공역의 노름이 다를 수 있는 꼴로 정의한다. (1)의 (iii)과 부분곱셈적 부등식은 연습문제이고(339–341 줄, 375–377 줄), (2)의 첫 문장은 531–555 줄의 명제, (3)의 대각행렬과 (1)의 (v)는 linear_exercises.typ 의 162–170 줄의 연습문제이다. 352–362 줄은 프로베니우스 노름이 벡터의 노름이 유도한 것이 아니라고 적으며, 반례 '유도 노름이 아닌 행렬의 노름'이 그 까닭을 보인다. 연습문제 108–113 줄은 노름 ‖T⁻¹x‖₂ 가 ‖T⁻¹AT‖₂ 를 유도한다는 것이고, (5)에서 S = T⁻¹ 이고 N 이 유클리드 노름인 경우이다. 172–207 줄은 대칭행렬의 유클리드 유도 노름을 이차형식의 값으로 적는 것이다. (7)은 linear_conditioning.typ 108–158 줄의 보조정리이다."
   - ref: dionne-numerical-analysis
-    loc: "Norms, solve_equ_B.tex:37–201; Exercises, solve_equ_B.tex:2027–2190"
+    loc: "Norm and Convergence of Matrices, solve_equ_B.tex:37–201, 308–320; Error estimates, solve_equ_C.tex:625–697; Exercises, solve_equ_B.tex:2027–2208"
     checked: original
-    note: "유도 노름을 단위벡터에서의 상한으로 정의하고(109–118 줄), 상한이 최댓값이라는 것(131–134 줄), 부분곱셈적이라는 것(135–136 줄), 최대 행 합의 식과 그 증명(140–192 줄), 유클리드 노름이 AᵀA 의 가장 큰 고윳값의 제곱근을 유도한다는 것(194–201 줄)을 다룬다. 최대 열 합은 연습문제 2064–2120 줄이다. (1)의 (iii)–(iv), (6)의 증명은 이 사이트의 유계 작용소의 항목을 인용하는 꼴로 썼다."
+    note: "유도 노름을 단위벡터에서의 상한으로 정의하고(109–118 줄), 상한이 최댓값이라는 것(131–134 줄), 부분곱셈적이라는 것(135–136 줄), 최대 행 합의 식과 그 증명(140–192 줄), 유클리드 노름이 AᵀA 의 가장 큰 고윳값의 제곱근을 유도한다는 것(194–201 줄)을 다룬다. 최대 열 합은 연습문제 2064–2120 줄, (1)의 (i)처럼 유도 노름이 부등식의 가장 작은 상수라는 것은 2179–2208 줄이다. 85–107 줄은 노름의 비교로 (6)에 쓰는 사실이고, 308–320 줄은 가역행렬을 먼저 곱해 잰 노름으로 (5)와 같은 구성이다. (7)은 solve_equ_C.tex:625–665 의 명제이고, 667–697 줄의 따름정리는 역의 노름의 아래쪽 어림도 준다. (1)의 (iii)–(iv), (6)의 증명은 이 사이트의 유계 작용소의 항목을 인용하는 꼴로 썼다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

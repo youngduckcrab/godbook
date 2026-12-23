@@ -11,11 +11,11 @@ requires: [order-properties-of-reals, absolute-value, square-root-exists, maximu
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Comparison between Jacobi and Gauss–Seidel for tridiagonal matrices, notes/mainmatter/linear_equations/linear_iterative.typ:422–528"
+    loc: "Comparison between Jacobi and Gauss–Seidel for tridiagonal matrices, notes/mainmatter/linear_equations/linear_iterative.typ:422–527; Exercises, notes/mainmatter/linear_equations/linear_exercises.typ:330–456"
     checked: original
-    note: "(3)은 461–509 줄의 명제와 증명이다. 출처는 특성방정식의 행렬식을 견주고, 이 항목은 같은 대각행렬을 고유벡터에 곱한다. (1)의 고윳값은 518–527 줄에 더 일반적인 삼중대각행렬의 식으로 증명 없이 적혀 있다."
+    note: "(3)은 461–509 줄의 명제와 증명이다. 출처는 특성방정식의 행렬식을 견주고, 이 항목은 같은 대각행렬을 고유벡터에 곱한다. (1)의 고윳값은 518–527 줄에 더 일반적인 삼중대각행렬의 식으로 증명 없이 적혀 있다. 연습문제 330–358 줄은 K_n 에 1/h² 을 곱한 행렬의 방정식을 분리에서 얻는 반복법으로 풀게 하고, 360–456 줄은 그 행렬에서 야코비 방법의 고윳값이 cos(jπ/(n + 1)) 임을 써서 이완 방법의 가장 좋은 ω 를 구한다. 앞의 식은 (4)의 (i)의 야코비 부분이다."
   - ref: dionne-numerical-analysis
-    loc: "solve_equ_B.tex:1279–1289"
+    loc: "Relaxation Methods, solve_equ_B.tex:1279–1289"
     checked: original
     note: "삼중대각이고 양의 정부호인 행렬에서 (3)의 등식과 이완 방법의 가장 좋은 ω 의 식을 증명 없이 진술한다. 이 항목은 가장 좋은 ω 를 다루지 않는다."
 status: reviewed

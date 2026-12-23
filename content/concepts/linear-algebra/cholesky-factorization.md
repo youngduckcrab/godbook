@@ -11,9 +11,9 @@ requires: [mathematical-induction, real-number-arithmetic, order-properties-of-r
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Cholesky factorization, notes/mainmatter/linear_equations/linear_direct.typ:606–645 (정리와 증명, 인자를 구하는 식); Exercises, linear_equations/linear_exercises.typ:28–33, 55–101"
+    loc: "Direct method for Hermitian positive definite matrices, notes/mainmatter/linear_equations/linear_direct.typ:606–638 (정리와 증명); Calculation of the Choleski factor, linear_direct.typ:640–645 (인자를 구하는 식); Exercises, linear_equations/linear_exercises.typ:28–33, 55–101"
     checked: original
-    note: "(1)은 606–638 줄의 정리이고, LU 분해의 유일성으로 U = DLᵀ 를 얻어 D 의 제곱근을 나누어 갖는 증명의 길도 같다. 634 줄은 마지막 인수를 'sqrt(mat(D)) mat(L)' 로 적는데 차례가 바뀐 것이다. D 의 대각성분이 서로 다르면 둘은 다른 행렬일 수 있고, 이 항목의 (3)의 C 는 L 의 k 번째 열에 √d_k 를 곱한 것이다. (2)의 식은 640–645 줄과 연습문제 55–84 줄처럼 성분을 비교해 얻는다. 연습문제 28–33 줄은 양의 정부호 행렬의 앞 주 소행렬이 가역이라는 것이다."
+    note: "(1)은 606–638 줄의 정리이고, LU 분해의 유일성으로 U = DLᵀ 를 얻어 D 의 제곱근을 나누어 갖는 증명의 길도 같다. 634 줄은 마지막 인수를 'sqrt(mat(D)) mat(L)' 로 적는데 차례가 바뀐 것이다. D 의 대각성분이 서로 다르면 둘은 다른 행렬일 수 있고, 이 항목의 (3)의 C 는 L 의 k 번째 열에 √d_k 를 곱한 것이다. (2)의 식은 640–645 줄과 연습문제 55–84 줄처럼 성분을 비교해 얻는다. 연습문제 28–33 줄은 양의 정부호 행렬의 앞 주 소행렬이 가역이라는 것이다. 86–101 줄은 양의 정부호인 제곱근을 다루며, (6)이 견주는 다른 제곱근이다."
   - ref: dionne-numerical-analysis
     loc: "Cholesky Factorization, solve_equ_C.tex:679–748; Exercises, solve_equ_C.tex:1075–1078"
     checked: original

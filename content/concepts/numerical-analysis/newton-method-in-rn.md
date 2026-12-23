@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, interval, open-set
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Convergence in the multi-dimensional setting 소절, notes/mainmatter/nonlinear_equations.typ:590–719"
+    loc: "Convergence in the multi-dimensional setting 소절, notes/mainmatter/nonlinear_equations.typ:589–719"
     checked: original
     note: "근 둘레에서 야코비 행렬이 근에서의 값과 립시츠 부등식으로 눌리면 적어도 이차로 수렴한다는 것을 증명한다. 적분으로 일차 근사의 오차를 어림하고, 가역인 행렬에 가까운 행렬의 역의 노름을 두 배 이하로 누르는 것이 (3)의 증명과 같다. 출처는 근과 다른 점 사이의 립시츠 부등식만 가정하고 반지름을 식으로 적지 않는다. 이 항목은 공 안의 모든 두 점에서 립시츠 부등식을 가정하고 반지름과 상수를 밝히며, 적분 대신 한 변수 함수의 단조성으로 (2)를 보인다."
   - ref: dionne-numerical-analysis
-    loc: "Newton's Method 절, solve_equ_D.tex:195–310"
+    loc: "Newton's Method 절, solve_equ_D.tex:195–310, Exercises 절 805–816"
     checked: original
-    note: "반복 함수의 이계 편도함수가 있고 연속일 때 적어도 이차로 수렴한다고 진술하고, 증명은 한 변수의 것과 'similar'하다고만 적는다. (4)는 f의 성분이 두 번 연속미분가능하면 (3)의 가정이 성립한다는 것이다."
+    note: "반복 함수의 이계 편도함수가 있고 연속일 때 적어도 이차로 수렴한다고 진술하고, 증명은 한 변수의 것과 'similar'하다고만 적는다. (4)는 f의 성분이 두 번 연속미분가능하면 (3)의 가정이 성립한다는 것이다. 256–310의 예와 연습문제 805–816은 변수가 둘과 셋인 구체적인 방정식에 이 방법을 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

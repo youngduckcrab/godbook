@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, matrix, matrix-pro
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Error estimates, solve_equ_C.tex:927–1005 (행렬과 오른쪽 변이 함께 바뀔 때의 정리와 증명)"
+    loc: "Error estimates, solve_equ_C.tex:927–1005 (행렬과 오른쪽 변이 함께 바뀔 때의 정리와 증명), 699–743"
     checked: original
-    note: "(2)의 둘째 부등식이 그 정리이다. 출처는 I + A⁻¹E 의 역을 어림하고, 이 항목은 (1)에서 A + E 의 역을 어림한 뒤 y − x 에 쓴다. 절대 오차의 꼴은 증명의 도중에 나온다."
+    note: "(2)의 둘째 부등식이 그 정리이다. 출처는 I + A⁻¹E 의 역을 어림하고, 이 항목은 (1)에서 A + E 의 역을 어림한 뒤 y − x 에 쓴다. 절대 오차의 꼴은 증명의 도중에 나온다. 704–743 줄의 따름정리가 (1)의 첫 부등식이고, 699 줄은 그 앞의 명제를 Banach Lemma 라고 부른다."
   - ref: vaes-numerical-analysis
-    loc: "Conditioning, notes/mainmatter/linear_equations/linear_conditioning.typ:108–190 (노이만 보조정리와 행렬의 변화), 218–250 (예)"
+    loc: "Conditioning, notes/mainmatter/linear_equations/linear_conditioning.typ:108–190 (노이만 보조정리와 행렬의 변화), 218–250 (예); Exercises, notes/mainmatter/eigenproblems.typ:1086–1118"
     checked: original
-    note: "160–190 줄은 b 를 그대로 두고 행렬만 바꾼 경우이다((2)에서 g = 0). 153 줄은 유한 합 Σ_{k≤n} ‖B‖^k 를 1/(1 − ‖B‖) 과 같다고 적는데 이하라고 해야 맞다."
+    note: "160–190 줄은 b 를 그대로 두고 행렬만 바꾼 경우이다((2)에서 g = 0). 153 줄은 유한 합 Σ_{k≤n} ‖B‖^k 를 1/(1 − ‖B‖) 과 같다고 적는데 이하라고 해야 맞다. eigenproblems.typ 의 연습문제는 어림한 고유벡터를 정확한 것으로 만드는 가장 작은 행렬의 변화를 계수가 1 인 행렬로 찾고 backward error 라 부른다. (4)의 (ii)를 고유벡터에 대하여 말한 것이다."
   - ref: lebl-basic-analysis-2
     loc: "8.2절 8.2.1소절 Norms, Proposition 8.2.6, pp.23–24"
     checked: original

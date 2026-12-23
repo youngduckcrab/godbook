@@ -11,13 +11,13 @@ requires: [mathematical-induction, recursion-theorem, order-properties-of-reals,
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Simple vector iterations, notes/mainmatter/eigenproblems.typ:89–265; Exercises, notes/mainmatter/eigenproblems.typ:1057–1068"
+    loc: "Simple vector iterations, notes/mainmatter/eigenproblems.typ:83–254; Exercises, notes/mainmatter/eigenproblems.typ:1041–1084"
     checked: original
-    note: "대각화할 수 있는 복소 행렬에서 벡터와 고유벡터 사이의 각이 0 으로 간다고 진술하고, 고윳값의 오차는 에르미트 행렬에서 큰 O 로 적는다. 이 항목은 실대칭행렬에서 상수를 밝힌 부등식으로 진술하며, 가장 큰 고윳값의 고유공간이 여러 차원인 경우도 포함한다. (4)는 역반복에 관한 명제이고 (5)는 연습문제 1057–1068 줄의 부등식이다."
+    note: "대각화할 수 있는 복소 행렬에서 벡터와 고유벡터 사이의 각이 0 으로 간다고 진술하고, 고윳값의 오차는 에르미트 행렬에서 큰 O 로 적는다. 이 항목은 실대칭행렬에서 상수를 밝힌 부등식으로 진술하며, 가장 큰 고윳값의 고유공간이 여러 차원인 경우도 포함한다. (4)는 239–249 줄의 역반복에 관한 명제이고, (5)는 연습문제 1057–1068 줄이 레일리 몫을 어림값으로 하여 묻는 부등식이다. 1070–1084 줄은 대각화할 수 있는 행렬과 아무 어림값에서 같은 물음을 하고, 이때는 고유벡터 행렬의 조건수가 곱해진다. 1041–1055 줄은 4 × 4 행렬에 거듭제곱 방법과 역반복을 쓰게 한다."
   - ref: dionne-numerical-analysis
     loc: "Power Method; Rayleigh Quotient for Symmetric Matrices; Inverse Power Method, eigenvalues_A.tex:526–763"
     checked: original
-    note: "서로 다른 고윳값마다 하나씩의 고유벡터로 출발 벡터를 나누는 방식이 이 항목의 y, z 와 같은 생각이다. 선형범함수의 값의 비로 고윳값을 어림하는 방법을 먼저 다루고, 대칭행렬에서 레일리 몫으로 바꾼다. 음의 고윳값에서는 짝수 번째 항만 본다(724 줄 부근). 739 줄에 역행렬의 고윳값을 1/(λ_i + q) 로 적은 곳이 있는데, 그 아래의 셈에서처럼 1/(λ_i − q) 가 맞다."
+    note: "서로 다른 고윳값마다 하나씩의 고유벡터로 출발 벡터를 나누는 방식이 이 항목의 y, z 와 같은 생각이다. 선형범함수의 값의 비로 고윳값을 어림하는 방법을 먼저 다루고, 대칭행렬에서 레일리 몫으로 바꾼다. 음의 고윳값에서는 짝수 번째 항만 본다(723–726 줄). 739 줄에 역행렬의 고윳값을 1/(λ_i + q) 로 적은 곳이 있는데, 그 아래의 셈에서처럼 1/(λ_i − q) 가 맞다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

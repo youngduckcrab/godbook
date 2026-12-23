@@ -11,11 +11,11 @@ requires: [set, function, real-number-arithmetic, order-properties-of-reals, abs
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Second Order Derivatives, finite_diff.tex:198-249; An Explicit Scheme, finite_diff.tex:271-338; Heat Equation, finite_diff.tex:3281-3719; Exercises, finite_diff.tex:5541-5609"
+    loc: "Second Order Derivatives, finite_diff.tex:198-249; An Explicit Scheme, finite_diff.tex:271-338; Stability Analysis with Fourier Transforms (von Neumann's Method), finite_diff.tex:2320-2338; Heat Equation, finite_diff.tex:3281-3719; Exercises, finite_diff.tex:5541-5609"
     checked: original
-    note: "오른쪽 변이 f(x, t) 이고 계수가 c² 인 열방정식에서 같은 차분식을 만들고(329-338 행), 계수가 c² = 1 이고 오른쪽 변이 0 이면 출처의 α 가 이 항목의 r 이다. α ≤ 1/2 에서 값이 처음과 경계의 값, 오른쪽 변의 크기로 눌린다는 것(3354-3418 행)은 (2)의 (i)과, 오차가 ((H/2)Δt + (c²H/12)(Δx)²)t_j 이하라는 것(3445-3507 행)은 (3)과 같은 논법이다. 출처는 4계까지의 편도함수가 닫힌 직사각형에서 연속이라고 가정하고, 이 항목은 (3)에 적은 유계만 가정한다. 출처의 마지막 줄은 t_j 를 T 가 아니라 막대의 길이 L 로 누르는데, T 의 오식으로 보인다. α > 1/2 에서 오차가 0 으로 가지 않는 예(3512-3719 행)는 직선 전체에서 주기함수인 급수를 초깃값으로 쓴다. (5)는 막대 위에서 사인함수 하나를 쓴다. 5541-5609 행의 연습문제는 α ≤ 1/2 에서 이 차분법의 ℓ²-안정을 행렬의 고윳값으로 보이게 한다."
+    note: "오른쪽 변이 f(x, t) 이고 계수가 c² 인 열방정식에서 같은 차분식을 만들고(329-338 행), 계수가 c² = 1 이고 오른쪽 변이 0 이면 출처의 α 가 이 항목의 r 이다. α ≤ 1/2 에서 값이 처음과 경계의 값, 오른쪽 변의 크기로 눌린다는 것(3354-3418 행)은 (2)의 (i)과, 오차가 ((H/2)Δt + (c²H/12)(Δx)²)t_j 이하라는 것(3445-3507 행)은 (3)과 같은 논법이다. 출처는 4계까지의 편도함수가 닫힌 직사각형에서 연속이라고 가정하고, 이 항목은 (3)에 적은 유계만 가정한다. 출처의 마지막 줄은 t_j 를 T 가 아니라 막대의 길이 L 로 누르는데, T 의 오식으로 보인다. α > 1/2 에서 오차가 0 으로 가지 않는 예(3512-3719 행)는 직선 전체에서 주기함수인 급수를 초깃값으로 쓴다. (5)는 막대 위에서 사인함수 하나를 쓴다. 2320-2338 행은 푸리에 변환으로 한 걸음의 인수 1 − 2α(1 − cos x) 를 얻는데, x 에 νh 를 넣으면 (4)에서 한 걸음마다 곱하는 수와 같다. 5541-5609 행의 연습문제는 α ≤ 1/2 에서 이 차분법의 ℓ²-안정을 행렬의 고윳값으로 보이게 한다."
   - ref: vaes-numerical-analysis
-    loc: "Absolute stability, notes/mainmatter/odes.typ:1106-1132"
+    loc: "Absolute stability, notes/mainmatter/odes.typ:1106-1123"
     checked: original
     note: "자리만 격자로 바꾼 포물형 방정식이 연립 상미분방정식 x′ = Ax 가 되고, 격자를 잘게 하면 A 의 스펙트럼 반지름이 대개 한없이 커진다고 설명한다. 직관의 둘째 문단에 적은 걸음 수의 제한이 여기서 나온다."
 status: reviewed

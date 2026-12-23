@@ -12,11 +12,11 @@ sources:
   - ref: vaes-numerical-analysis
     loc: "One-step methods, notes/mainmatter/odes.typ:331-347; Analysis of general one-step methods, notes/mainmatter/odes.typ:510-536; Local truncation error and consistency, notes/mainmatter/odes.typ:538-557"
     checked: original
-    note: "출처는 간격 Δ 를 고정하고 점화식 x_{n+1} = x_n + ΔΦ_Δ(t_n, x_n) 으로 한 단계 방법을 정한다. 이 항목의 h, Φ, X_k 가 출처의 Δ, Φ_Δ, x_n 이다. 출처의 Φ_Δ 는 ℝ × ℝⁿ 전체에서 정해지고, 이 항목은 한 걸음 뒤의 시각이 구간에 드는 시각에서만 정한다. 출처의 국소 절단오차 η_{n+1} 은 (2) 앞에서 정한 τ(t_n) 이고, 번호가 하나 어긋난다. 출처도 이 양이 걸음으로 나눈 것이어서 'per time unit' 의 오차라고 말한다. 출처는 Δ → 0 인 극한과 N = ⌊T/Δ⌋ 로 적합(consistent)과 차수를 정한다. 이 항목은 구간의 N 등분 h = (b − a)/N 만 쓰므로 N 이 커질 때의 말로 적는다. 출처는 'consistent with order p' 라고 하고, 이 항목은 '차수가 적어도 p' 라고 한다. 성질 (1), (4), (5)는 출처가 이 자리에서 다루지 않아 이 항목이 증명한다."
+    note: "출처는 간격 Δ 를 고정하고 점화식 x_{n+1} = x_n + ΔΦ_Δ(t_n, x_n) 으로 한 단계 방법을 정한다. 이 항목의 h, Φ, X_k 가 출처의 Δ, Φ_Δ, x_n 이다. 출처의 Φ_Δ 는 ℝ × ℝⁿ 전체에서 정해지고, 이 항목은 한 걸음 뒤의 시각이 구간에 드는 시각에서만 정한다. 출처의 국소 절단오차 η_{n+1} 은 (2) 앞에서 정한 τ(t_n) 이고, 번호가 하나 어긋난다. 출처도 이 양이 걸음으로 나눈 것이어서 'per time unit' 의 오차라고 말한다. 출처는 Δ → 0 인 극한과 N = ⌊T/Δ⌋ 로 적합(consistent)과 차수를 정한다. 이 항목은 구간의 N 등분 h = (b − a)/N 만 쓰므로 N 이 커질 때의 말로 적는다. 출처는 'consistent with order p' 라고 하고, 이 항목은 '차수가 적어도 p' 라고 한다. 성질 (1), (4), (5)는 이 항목이 증명한다. 방정식을 미분해 해의 고계 도함수를 얻는 셈은 출처의 Taylor methods 절(notes/mainmatter/odes.typ:664-698)에 있고 (5)와 관계가 있다."
   - ref: dionne-numerical-analysis
-    loc: "Euler's Method, init_value_probl.tex:185-201"
+    loc: "Euler's Method, init_value_probl.tex:185-201, 229-231"
     checked: original
-    note: "출처는 f : [t₀, t_f] × ℝ → ℝ 인 스칼라 방정식에서 h = (t_f − t₀)/N, t_i = t₀ + ih 로 두고 오일러 방법을 정한다. 이 항목의 구간의 등분은 그 꼴이고, 연립 방정식으로 적었다. 스칼라 방정식과의 관계는 (4)에 있다."
+    note: "출처는 f : [t₀, t_f] × ℝ → ℝ 인 스칼라 방정식에서 h = (t_f − t₀)/N, t_i = t₀ + ih 로 두고 오일러 방법을 정한다. 이 항목의 구간의 등분은 그 꼴이고, 연립 방정식으로 적었다. 스칼라 방정식과의 관계는 (4)에 있다. 229-231 행은 걸음으로 나누지 않은 한 걸음의 오차 y''(ξ_i)h²/2 를 local discretization error 라 부른다."
   - ref: trench-differential-equations-bvp
     loc: "3.1 Euler's Method, 소제목 Truncation Error in Euler's Method, book/chapters/03/3.1.tex:277-433"
     checked: original

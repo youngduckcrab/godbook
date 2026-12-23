@@ -11,7 +11,7 @@ requires: [order-properties-of-reals, absolute-value, square-root-exists, power-
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "The conjugate gradient method, notes/mainmatter/linear_equations/linear_iterative.typ:1103–1149, 1161–1209; Exercises, notes/mainmatter/chebyshev.typ:227–251"
+    loc: "The conjugate gradient method, notes/mainmatter/linear_equations/linear_iterative.typ:1103–1149, 1161–1209; Chebyshev polynomials, notes/mainmatter/chebyshev.typ:227–251"
     checked: original
     note: "(1)의 (iii)은 1103–1149 줄의 정리와 증명, (2)는 1164–1209 줄의 정리와 증명이다. 출처는 오차의 제곱 E_k 로 적으므로 부등식의 두 쪽이 제곱되어 있고, 다항식을 1 + λq(λ) 꼴로 두어 q 의 차수가 하나 낮다. 증명은 두 고윳값의 차로 나누는 단계가 있어 가장 큰 고윳값과 가장 작은 고윳값이 다를 때의 것이고, 이 항목은 같은 경우를 따로 말한다. chebyshev.typ 의 연습문제는 (2)에 쓰는 다항함수의 극값 성질이다."
 status: reviewed

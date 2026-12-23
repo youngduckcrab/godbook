@@ -11,13 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, interval, open-set
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "A numerical experiment 절, notes/mainmatter/nonlinear_equations.typ:831–927, 장 끝의 연습문제 931–934"
+    loc: "A numerical experiment 절, notes/mainmatter/nonlinear_equations.typ:831–927, 장 끝의 연습문제 931–934, 1029–1040"
     checked: original
-    note: "2의 제곱근에서 (1)의 반복이 뉴턴 방법과 같다는 것과 'ancient Babylonian method'라는 이름을 적는다. 연습문제 931–934는 (4)의 방정식 x = cos x를 이분법으로 풀게 한다."
+    note: "2의 제곱근에서 (1)의 반복이 뉴턴 방법과 같다는 것과 'ancient Babylonian method'라는 이름을 적는다. 연습문제 931–934는 (4)의 방정식 x = cos x를 이분법으로 풀게 한다. 연습문제 1029–1040은 포물선과 원의 교점을 고정점 방법으로 구하게 한다. (3)과 종류가 같고 방정식이 다르다."
   - ref: dionne-numerical-analysis
-    loc: "5장 연습문제, solve_equ_A.tex:2257–2334"
+    loc: "Exercises 절, solve_equ_A.tex:1525–1569, 1829–1835, 2257–2334; Newton's Method 절의 예 597–627"
     checked: original
-    note: "(1)의 반복이 모든 양수에서 시작해 수렴한다는 것을 묻는 연습문제이다. 이 항목은 오차의 비가 제곱된다는 식으로 증명한다."
+    note: "(1)의 반복이 모든 양수에서 시작해 수렴한다는 것을 묻는 연습문제이다. 풀이(2273–2334)는 근보다 큰 닫힌구간에서 축소 사상의 정리를 쓴다. 597–627의 예는 2의 제곱근에 뉴턴 방법을 쓴다. 연습문제 1525–1569에는 아크탄젠트의 뉴턴 반복열이 두 값을 오가는 시작점이 나온다. (2)와 같은 발상이다. 1829–1835는 반복 함수의 도함수가 음수일 때 수열이 고정점에 어떻게 다가가는지 묻는다. (4)의 코사인이 그런 경우이다. 이 항목은 오차의 비가 제곱된다는 식으로 증명한다."
+  - ref: lebl-basic-analysis
+    loc: "2.2절 Facts about limits of sequences, 2.2.3 소절 Recursively defined sequences 의 예 (p.66–67); 7.6절 연습문제 7.6.9 (p.300)"
+    checked: original
+    note: "(1)의 반복을 2의 제곱근에서 다룬다. 2에서 시작한 수열이 유계이고 단조감소한다는 것으로 수렴을 보이고, 2를 다른 양수로 바꾸는 것은 연습으로 남긴다. 연습문제 7.6.9는 같은 반복이 축소 사상임을 묻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
