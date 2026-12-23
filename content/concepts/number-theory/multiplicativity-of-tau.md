@@ -11,13 +11,13 @@ summary: "모듈러 판별식 𝚫 는 헤케 고유형식이고 소수 p 의 �
 requires: [modular-discriminant, ramanujan-tau-function, hecke-operator, hecke-eigenform, arithmetic-function, greatest-common-divisor, discriminant-from-e4-and-e6, strong-induction, prime-number]
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "4절 Hecke Operators: Ramanujan's discoveries, p.31–33"
+    loc: "4절 Hecke Operators: Ramanujan's discoveries, p.31–33; 3.8절 Computational Aspects of the Ramanujan τ Function, p.25"
     checked: original
-    note: "출처는 라마누잔이 𝚫 의 계수를 셈하여 이 성질들을 추측했고 모델이 증명했다고 적는다(p.31–32). (2)와 (3)은 출처의 곱셈성과 소수의 거듭제곱의 점화식이다. 출처는 τ(6) = τ(2)τ(3) 과 τ(4) = τ(2)² − 2¹¹ 을 예로 든다. 무게 12 인 첨점 형식의 공간이 1차원이라는 것에서 𝚫 가 모든 T(n) 의 고유함수라는 것을 얻는 것도 (1)의 길과 같다."
+    note: "출처는 라마누잔이 𝚫 의 계수를 셈하여 이 성질들을 추측했고 한 해 뒤에 모델이 증명했다고 적는다(p.31). 모델의 생각이 이 작용소들을 쓰는 것이었다는 말은 p.32 에 있다. (2)와 (3)은 출처의 곱셈성과 소수의 거듭제곱의 점화식이다. 출처는 τ(6) = τ(2)τ(3) 과 τ(4) = τ(2)² − 2¹¹ 을 예로 든다. 무게 12 인 첨점 형식의 공간이 1차원이라는 것에서 𝚫 가 모든 T(n) 의 고유함수라는 것을 얻는 것도 (1)의 길과 같다. (4)에 해당하는 말로, p.31 은 소수의 거듭제곱에서의 값이 τ(p) 로 정해진다고, p.25 는 소수에서의 값만 셈하면 된다고 적는다. p.25 는 τ(n) ≠ 0 이라는 레머의 추측도 소개한다. 확인 질문 '$\\boldsymbol{\\tau}(p) = 0$인 소수 $p$가 있다면 $\\boldsymbol{\\tau}(p^2)$은 얼마인가?'와 이어진다."
   - ref: stein-modular-forms
     loc: "2.4절 Hecke Operators, Example 2.35, p.25"
     checked: original
-    note: "𝐒₁₂ 가 𝚫 로 생성되는 1차원 공간이므로 𝚫 가 모든 T_n 의 고유벡터라는 것이 이 예의 내용이다."
+    note: "𝐒₁₂ 가 𝚫 로 생성되는 1차원 공간이므로 𝚫 가 모든 T_n 의 고유벡터라는 것이 이 예의 내용이다. 이 예는 T_n 의 고윳값이 𝚫 의 n 번째 계수라는 것과 T_{nm} = T_nT_m 에서 (2)도 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

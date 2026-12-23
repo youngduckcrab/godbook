@@ -11,9 +11,9 @@ requires: [upper-half-plane, theta-function-on-upper-half-plane, theta-fourth-po
 proof: full
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "6.3절, Exercise 6.6 의 1, 2, pp.45–46"
+    loc: "6.3절, Exercise 6.6 의 1, 2, pp.45–46; Remark 6.7, p.46"
     checked: original
-    note: "출처는 r₄(n) = 8(σ₁(n) − 4σ₁(n/4)) 를 연습문제로 두고 M₂(Γ₀(4)) 의 차원 공식과 E₂ 의 푸리에 전개로 풀게 한다. 이어서 모든 정수가 네 제곱수의 합이라는 정리가 이 식에서 나온다는 것을 보이라고 한다. 이 항목은 차원 공식 대신 세 변환의 곱을 쓴다. 출처의 θ(τ) 는 𝚯(2τ) 이고 q 의 지수가 이 항목의 𝗋 의 지수에 해당한다."
+    note: "출처는 r₄(n) = 8(σ₁(n) − 4σ₁(n/4)) 를 연습문제로 두고 M₂(Γ₀(4)) 의 차원 공식과 E₂ 의 푸리에 전개로 풀게 한다. 이어서 모든 정수가 네 제곱수의 합이라는 정리가 이 식에서 나온다는 것을 보이라고 한다. 이 항목은 차원 공식 대신 세 변환의 곱을 쓴다. 출처의 θ(τ) 는 𝚯(2τ) 이고 q 의 지수가 이 항목의 𝗋 의 지수에 해당한다. Remark 6.7 은 제곱수 k 개의 합으로 쓰는 방법의 수의 공식이 k = 1, 2, …, 8 과 10 에서 있다고 적는다."
   - ref: eastwood-moore-four-squares
     loc: "1절 (1), (2) 와 그 사이의 글, p.2; 10절의 끝과 각주, p.24"
     checked: original

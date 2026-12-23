@@ -13,7 +13,7 @@ sources:
   - ref: cohen-introduction-modular-forms
     loc: "3.2절 Basic Results, Theorem 3.5 와 Corollary 3.7 의 뒤 문단, p.11–13; 3.9절, Exercise 3.32 의 1, p.27"
     checked: original
-    note: "(1)–(3)은 Theorem 3.5 의 공식을 작은 무게에 쓴 것이다. Corollary 3.7 의 뒤 문단에 𝐄₈, 𝐄₁₀ 에 해당하는 공간의 곱의 등식이 있다. Exercise 3.32 의 1 은 𝗃 와 𝗃 − 1728 의 차수를 ρ, i, 그 밖의 점에서 구하게 하는데, 𝗃 = 𝐄₄³/𝚫 와 𝗃 − 1728 = 𝐄₆²/𝚫 에서 (1)과 같은 내용이다. Exercise 3.32 의 3 에 𝐄₁₄ = 𝐄₄²𝐄₆ 이 있다."
+    note: "(1)–(3)은 Theorem 3.5 의 공식을 작은 무게에 쓴 것이다. Corollary 3.7 의 뒤 문단에 𝐄₈, 𝐄₁₀ 에 해당하는 공간의 곱의 등식이 있다. Exercise 3.32 의 1 은 𝗃 와 𝗃 − 1728 의 차수를 ρ, i, 그 밖의 점에서 구하게 하는데, 𝗃 = 𝐄₄³/𝚫 와 𝗃 − 1728 = 𝐄₆²/𝚫 에서 (1)과 같은 내용이다. Exercise 3.32 의 3 에 𝐄₁₄ = 𝐄₄²𝐄₆ 이 있다. Corollary 3.7 의 뒤 문단은 무게 12 의 공간을 E₄³ 과 E₆² 으로도 적으며, (3)이 다루는 공간이다."
   - ref: stein-modular-forms
     loc: "2.2절 Structure Theorem for Level 1 Modular Forms, Theorem 2.11 과 Corollary 2.15, p.17–18"
     checked: original

@@ -11,9 +11,9 @@ summary: "𝐓_p f 의 n번째 계수는 f 의 pn번째 계수에, n 이 p 의 �
 requires: [modular-form, hecke-operator, upper-half-plane, q-expansion, complex-finite-sum, operations-on-q-expansions, complex-derivative-rules, addition-law-of-complex-exponential, complex-series, roots-of-unity, ramanujan-tau-function, eisenstein-series-examples, first-coefficients-determine-modular-form, cusp-forms-are-multiples-of-discriminant, prime-number]
 sources:
   - ref: stein-modular-forms
-    loc: "2.4절 Hecke Operators, Proposition 2.31, p.24–25, Example 2.34, p.25; 2.5절 Computing Hecke Operators, Example 2.38, p.26–27"
+    loc: "2.4절 Hecke Operators, Proposition 2.31, p.24–25, Example 2.34, p.25; 2.5절 Computing Hecke Operators, Algorithm 2.37 의 증명, p.26, Example 2.38, p.26–27; 3.6절, Lemma 3.22, p.54"
     checked: original
-    note: "(2)는 Proposition 2.31 의 'if n = p is prime' 부분이다. 출처는 증명을 다른 책으로 미루고, 1 의 거듭제곱근의 합이 d 나 0 이라는 것을 쓴다고만 적는다. (1)의 증명도 이 합을 쓴다. Example 2.34 는 𝐄₄ 의 상수배에 T₂ 를, Example 2.38 은 𝐌₁₂ 의 다른 기저에 T₂ 를 적용한다. '$p = 2$와 $\\mathbf{E}_4^3$'은 같은 공간에서 하는 같은 종류의 셈이다."
+    note: "(2)는 Proposition 2.31 의 'if n = p is prime' 부분이다. 출처는 증명을 다른 책으로 미루고, 1 의 거듭제곱근의 합이 d 나 0 이라는 것을 쓴다고만 적는다. (1)의 증명도 이 합을 쓴다. Example 2.34 는 𝐄₄ 의 상수배에 T₂ 를, Example 2.38 은 𝐌₁₂ 의 다른 기저에 T₂ 를 적용한다. '$p = 2$와 $\\mathbf{E}_4^3$'은 같은 공간에서 하는 같은 종류의 셈이다. Algorithm 2.37 의 증명은 T_n(f) 의 d 번째 계수에 f 의 dn 번째까지의 계수만 든다고 적으며, 확인 질문 '$\\mathbf{T}_p f$의 $q$, $q^2$, $q^3$의 계수를 알려면 $f$의 계수를 몇 번째까지 알아야 하는가?'의 답과 같은 내용이다. Lemma 3.22 는 T_n(f) 의 q 의 계수가 f 의 n 번째 계수라는 진술이고, n = p 이면 (3)의 둘째 식이다."
   - ref: cohen-introduction-modular-forms
     loc: "4절 Hecke Operators: Ramanujan's discoveries, p.32"
     checked: original

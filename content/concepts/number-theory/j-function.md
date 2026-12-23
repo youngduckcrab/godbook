@@ -11,13 +11,13 @@ summary: "𝐄₄ 의 세제곱을 𝚫 로 나눈 함수 𝗃 를 정한다. �
 requires: [laws-of-exponential-function, complex-field, modulus-of-complex-number, complex-triangle-inequality, complex-conjugate, complex-derivative-rules, moebius-action-on-upper-half-plane, modular-group-is-a-free-product, upper-half-plane, equivalent-points-in-fundamental-domain, q-expansion, operations-on-q-expansions, modular-form, products-of-modular-forms, q-expansion-of-eisenstein-series, eisenstein-series-examples, weight-zero-modular-forms-are-constant, fundamental-domain-of-sl2z, modular-discriminant, discriminant-is-a-cusp-form, ramanujan-tau-function, discriminant-from-e4-and-e6]
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "3.9절 Modular Functions and Complex Multiplication, p.26–27; Examples, p.28"
+    loc: "3.9절 Modular Functions and Complex Multiplication, p.26–27; Examples 와 Exercise 3.37 의 1, p.28"
     checked: original
-    note: "정의와 (2)의 처음 계수의 근거이다. p.28 의 표에 j((1 + i√3)/2) = 0 과 j(i) = 1728 이 있다. 출처는 증명을 적지 않는다. (4)의 실수인 값에 해당하는 예도 그 표에 여럿 있고, 예 'z = 2i 에서의 어림'의 값 j(2i) = 287496 도 그 표에 있다."
+    note: "정의와 (2)의 처음 계수의 근거이다. p.28 의 표에 j((1 + i√3)/2) = 0 과 j(i) = 1728 이 있다. 출처는 증명을 적지 않는다. (4)의 실수인 값에 해당하는 예도 그 표에 여럿 있고, 예 'z = 2i 에서의 어림'의 값 j(2i) = 287496 도 그 표에 있다. 표는 값마다 1728 과의 차를 수의 제곱에 작은 정수를 곱한 꼴로도 적는다. Exercise 3.37 의 1 은 j((−1 + i√163)/2) 의 값에서 1/q 을 빼며 처음 계수들을 짐작하게 한다. 같은 예시의 어림과 방향이 거꾸로인 셈이다."
   - ref: stein-modular-forms
     loc: "9.4.1.1소절 The j-invariant, p.170"
     checked: original
-    note: "'has integer Fourier coefficients' 라고 적고 증명은 다른 책(Serre)을 가리킨다."
+    note: "'has integer Fourier coefficients' 라고 적고 증명은 다른 책(Serre)을 가리킨다. 같은 곳에 j 가 무게 0 이고 상반평면에서 정칙이며 ∞ 에서 단순극을 갖는다는 말도 있다. (1)과 (2)의 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -13,11 +13,11 @@ sources:
   - ref: cohen-introduction-modular-forms
     loc: "3.4절 Fourier Expansions, p.17; 3.6절 The Ramanujan Delta Function, Exercise 3.20, p.20"
     checked: original
-    note: "출처는 이 절에서 E₁₂ = (441E₄³ + 250E₆²)/691 을 적는다. (1)의 등식은 이 식의 E₆² 을 1728Δ = E₄³ − E₆² 으로 바꾼 것과 같다. Exercise 3.20 의 3 은 τ(n) 과 약수의 거듭제곱의 합 사이의, 법이 다른 합동식 둘을 다른 등식에서 얻게 한다."
+    note: "출처는 이 절에서 E₁₂ = (441E₄³ + 250E₆²)/691 을 적는다. (1)의 등식은 이 식의 E₆² 을 1728Δ = E₄³ − E₆² 으로 바꾼 것과 같다. Exercise 3.20 의 3 은 τ(n) 과 약수의 거듭제곱의 합 사이의, 법이 다른 합동식 둘을 다른 등식에서 얻게 한다. 같은 식의 E₄³ 을 E₆² + 1728Δ 로 바꾸면 확인 질문 '증명에서 $\\mathbf{E}_4^3$ 대신 $\\mathbf{E}_6^2$을 써도 되는가?'의 등식이 된다."
   - ref: stein-modular-forms
-    loc: "2.8절 Exercise 2.7, p.33 과 그 풀이, p.194"
+    loc: "2.1.2소절 Fourier Expansions of Eisenstein Series, p.16; 2.8절 Exercise 2.7, p.33 과 그 풀이, p.194"
     checked: original
-    note: "상수항을 1 로 맞춘 아이젠슈타인 급수의 계수가 늘 정수인지를 묻는다. 풀이는 k = 12 에서 q 의 계수가 65520/691 이라 정수가 아니라고 답한다. 이 수의 분모가 (2)의 법이다."
+    note: "상수항을 1 로 맞춘 아이젠슈타인 급수의 계수가 늘 정수인지를 묻는다. 풀이는 k = 12 에서 q 의 계수가 65520/691 이라 정수가 아니라고 답한다. 이 수의 분모가 (2)의 법이다. p.16 의 표에 B₁₂ = −691/2730 이 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

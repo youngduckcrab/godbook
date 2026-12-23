@@ -11,9 +11,9 @@ requires: [upper-half-plane, theta-function-on-upper-half-plane, theta-fourth-po
 proof: full
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "6.3절, Exercise 6.6 의 3, p.46"
+    loc: "6.3절, Exercise 6.6 의 3 과 Remark 6.7, p.46"
     checked: original
-    note: "출처는 r₈(n) = 16(σ₃(n) − 2σ₃(n/2) + 16σ₃(n/4)) 를 네 제곱수의 경우처럼 보이라는 연습문제로 둔다. 이 항목의 증명은 이 사이트가 썼다. 차원 공식 대신 세 변환의 곱을 쓴다."
+    note: "출처는 r₈(n) = 16(σ₃(n) − 2σ₃(n/2) + 16σ₃(n/4)) 를 네 제곱수의 경우처럼 보이라는 연습문제로 둔다. 이 항목의 증명은 이 사이트가 썼다. 차원 공식 대신 세 변환의 곱을 쓴다. Remark 6.7 은 제곱수 k 개의 경우의 공식이 있는 k 로 1, 2, …, 8 과 10 을 든다. 확인 질문의 𝚯¹² 은 그 밖의 경우이다."
   - ref: eastwood-moore-four-squares
     loc: "9절 Theorem 6 과 (20), p.16"
     checked: original

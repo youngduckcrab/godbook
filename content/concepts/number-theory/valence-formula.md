@@ -13,11 +13,11 @@ sources:
   - ref: stein-modular-forms
     loc: "2.2절 Structure Theorem for Level 1 Modular Forms, Theorem 2.11 (Valence Formula)과 Proposition 2.13·Theorem 2.14 의 증명, p.17–18"
     checked: original
-    note: "(2)의 진술과 이름의 근거이다. 출처는 증명을 싣지 않고 유수 정리를 쓰는 증명이 다른 책(Serre)에 있다고 적는다. 출처의 합은 기본 영역의 i 와 ρ 가 아닌 원소에 걸친다고 적혀 있어, 경계에서 서로 동치인 두 점과 ρ + 1 을 하나로 세어야 한다는 것이 드러나 있지 않다. 이 항목은 궤도에 걸쳐 더한다. 예 '𝚫 와 상수함수'의 𝚫 부분은 Theorem 2.14 의 증명과, 확인 질문 '𝐌₂ = {0} 을 (3)에서 읽어 내면?'은 Proposition 2.13 의 증명과 겹친다."
+    note: "(2)의 진술과 이름의 근거이다. 출처는 증명을 싣지 않고 유수 정리를 쓰는 증명이 다른 책(Serre)에 있다고 적는다. 출처의 합은 기본 영역의 i 와 ρ 가 아닌 원소에 걸친다고 적혀 있어, 경계에서 서로 동치인 두 점과 ρ + 1 을 하나로 세어야 한다는 것이 드러나 있지 않다. 이 항목은 궤도에 걸쳐 더한다. 예 '𝚫 와 상수함수'의 𝚫 부분은 Theorem 2.14 의 증명과, 확인 질문 '𝐌₂ = {0} 을 (3)에서 읽어 내면?'은 Proposition 2.13 의 증명과 겹친다. Proposition 2.13 은 무게가 음수인 경우도 이 공식에서 얻는다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.2절 Basic Results, Theorem 3.5 와 Corollary 3.6 의 앞 문단, p.11–12"
+    loc: "3.2절 Basic Results, Theorem 3.5 와 Corollary 3.6 의 앞 문단, p.11–12; 6.2절, p.44"
     checked: original
-    note: "(1)의 진술의 근거이다. e 를 분모로 쓰는 꼴이 같다. 출처는 기본 영역의 경계를 따라 F′/F 를 적분한다고 길만 적는다. 이 항목의 증명은 적분을 쓰지 않는다. 확인 질문의 무게가 음수인 경우는 출처도 Corollary 3.6 의 앞 문단에서 이 공식의 결과로 적는다."
+    note: "(1)의 진술의 근거이다. e 를 분모로 쓰는 꼴이 같다. 출처는 기본 영역의 경계를 따라 F′/F 를 적분한다고 길만 적는다. 이 항목의 증명은 적분을 쓰지 않는다. 확인 질문의 무게가 음수인 경우는 출처도 Corollary 3.6 의 앞 문단에서 이 공식의 결과로 적는다. 6.2절은 군 Γ₀(N) 에서 같은 공식을 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

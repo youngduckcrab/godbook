@@ -11,13 +11,13 @@ summary: "상반평면에서 정칙이고 SL₂(ℤ) 의 작용으로 값이 바
 requires: [complex-polynomial-function, growth-of-complex-polynomial, complex-derivative-rules, moebius-action-on-upper-half-plane, modular-group-is-a-free-product, upper-half-plane, q-expansion, operations-on-q-expansions, modular-form, q-expansion-of-eisenstein-series, modular-discriminant, discriminant-is-a-cusp-form, discriminant-from-e4-and-e6, e4-e6-generate-modular-forms, j-function, weight-zero-modular-forms-are-constant, exponential-power-series]
 sources:
   - ref: stein-modular-forms
-    loc: "9.4.1.1소절 The j-invariant, Lemma 9.17, p.171"
+    loc: "9.4.1.1소절 The j-invariant, Lemma 9.17, p.171; Theorem 9.18 (Sturm) 의 증명, p.171–172"
     checked: original
-    note: "(1)과 (3)의 진술의 근거이다. 출처는 다항식의 계수가 g 의 0 이하인 번호의 계수들이 만드는 아이디얼에 든다고 적고, (3)은 그 특별한 경우이다. 증명은 길이 다르다. 출처는 가장 높은 극의 차수에 대한 귀납으로 α𝗃ⁿ 을 빼 나가고, 이 항목은 𝚫ᵐ 을 곱해 무게 12m 의 기저로 한꺼번에 읽는다."
+    note: "(1)과 (3)의 진술의 근거이다. 출처는 다항식의 계수가 g 의 0 이하인 번호의 계수들이 만드는 아이디얼에 든다고 적고, (3)은 그 특별한 경우이다. 증명은 길이 다르다. 출처는 가장 높은 극의 차수에 대한 귀납으로 α𝗃ⁿ 을 빼 나가고, 이 항목은 𝚫ᵐ 을 곱해 무게 12m 의 기저로 한꺼번에 읽는다. 출처의 귀납은 𝐌₀ = ℂ 에서 시작하고, 확인 질문 '$m = 0$이면 정리는 무엇을 말하는가?'가 그 경우이다. Theorem 9.18 의 증명은 f¹²·𝚫^{−k} 을 이 보조정리로 𝗃 의 다항식으로 쓴다."
   - ref: cohen-introduction-modular-forms
     loc: "3.9절, Theorem 3.31, p.27; 4절 Hecke Operators: Ramanujan’s discoveries, Exercise 4.2, p.33"
     checked: original
-    note: "Theorem 3.31 은 극을 허락한 함수가 j 의 유리식이라는 더 넓은 진술이고, 증명은 적지 않는다. 예 'q⁻² 으로 시작하는 함수'의 다항식의 절반은 Exercise 4.2 의 2 에 나오는 J²/2 − 196884(J = j − 744)와 같다."
+    note: "Theorem 3.31 은 극을 허락한 함수가 j 의 유리식이라는 더 넓은 진술이고, 증명은 적지 않는다. 예 'q⁻² 으로 시작하는 함수'의 다항식의 절반은 Exercise 4.2 의 2 에 나오는 J²/2 − 196884(J = j − 744)와 같다. Exercise 4.2 의 1 은 j 에 T(2) 를 적용한 함수가 j²/2 − 744j + 81000 임을, 3 은 T(n) 을 적용한 함수가 j 의 다항식임을 보이게 한다. 불변인 함수를 다항식으로 쓰는 문제라는 점이 이 항목의 예시와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

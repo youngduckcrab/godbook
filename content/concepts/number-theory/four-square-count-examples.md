@@ -18,6 +18,10 @@ sources:
     loc: "6.3절, Exercise 6.6 의 2, pp.45–46"
     checked: original
     note: "공식 r₄(n) = 8(σ₁(n) − 4σ₁(n/4)) 의 근거이다."
+  - ref: mathlib4-modular-forms
+    loc: "Nat.sum_four_squares_of_two_mul_sum_four_squares, Mathlib/NumberTheory/SumFourSquares.lean:86–109"
+    checked: original
+    note: "2m 이 네 제곱수의 합이면 m 도 그렇다는 보조정리이다. 홀짝이 같은 것끼리 둘씩 짝지어 (a − b)/2, (a + b)/2 를 만든다. 예시 '홀수의 두 배'의 항등식을 거꾸로 쓴 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

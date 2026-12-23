@@ -11,9 +11,9 @@ summary: "함수 𝗃 − 𝗃(z₀) 의 영점 z₀ 의 중복도는 e, 곧 z�
 requires: [number-of-elements-is-unique, orbit-of-an-action, stabilizer-and-fixed-points, orbit-stabilizer-theorem, complex-derivative, zeros-of-holomorphic-functions, identity-theorem, number-of-zeros-in-a-disk, open-mapping-theorem, open-set-in-metric-space, upper-half-plane, modular-group-is-a-free-product, moebius-action-on-upper-half-plane, equivalent-points-in-fundamental-domain, finitely-many-moebius-returns, products-of-modular-forms, zeros-of-modular-forms-along-orbits, q-expansion-of-eisenstein-series, modular-discriminant, discriminant-is-a-cusp-form, j-function, non-real-values-of-j, j-function-is-bijective-on-orbits, ramanujan-differential-identities]
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "3.9절, Exercise 3.32 의 1과 3, p.27; Examples 의 뒤 문단, p.28"
+    loc: "3.9절, Exercise 3.32 의 1과 3, p.27; Examples 의 뒤 문단, p.28; 3.10절 Derivatives of Modular Forms, p.29–30"
     checked: original
-    note: "Exercise 3.32 의 1 은 𝗃, 𝗃 − 1728, D(𝗃) 의 차수를 ρ, i, 그 밖의 점에서 구하게 한다. 그 가운데 i 와 ρ 에서의 𝗃 − 1728 과 𝗃 의 차수가 (1)의 특별한 경우이고, D(𝗃) 의 영점이 (2)이다. 그 3 에 D(j) = −E₄²E₆/∆ 가 있고 예 '도함수의 식'의 등식이다. 출처의 길은 개수 공식을 무게 0 인 함수로 넓혀 쓰는 것이고, 이 항목은 안정자의 원소의 개수를 직접 센다. 확인 질문 '𝗃 − 1728 은 상반평면 위의 어떤 정칙함수의 제곱인가?'의 제곱근 함수는 p.28 이 (j − 1728)^(1/2) 로 언급한다."
+    note: "Exercise 3.32 의 1 은 𝗃, 𝗃 − 1728, D(𝗃) 의 차수를 ρ, i, 그 밖의 점에서 구하게 한다. 그 가운데 i 와 ρ 에서의 𝗃 − 1728 과 𝗃 의 차수가 (1)의 특별한 경우이고, D(𝗃) 의 영점이 (2)이다. 그 3 에 D(j) = −E₄²E₆/∆ 가 있고 예 '도함수의 식'의 등식이다. p.27 은 가운데에 −E₁₄ 를 적으면서 분모 ∆ 를 쓰지 않았고, p.29 와 p.30 은 −E₁₄/∆ 로 적는다. 출처의 길은 개수 공식을 무게 0 인 함수로 넓혀 쓰는 것이고, 이 항목은 안정자의 원소의 개수를 직접 센다. 확인 질문 '𝗃 − 1728 은 상반평면 위의 어떤 정칙함수의 제곱인가?'의 제곱근 함수는 p.28 이 (j − 1728)^(1/2) 로 언급한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

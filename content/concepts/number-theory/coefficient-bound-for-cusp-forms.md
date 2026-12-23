@@ -11,13 +11,13 @@ summary: "무게 2h 인 첨점 형식 f 에서 (Im z)^h|f(z)| 는 SL₂(ℤ) 의
 requires: [modular-form, upper-half-plane, moebius-action-on-upper-half-plane, q-expansion, ramanujan-tau-function, exponential-function, definition-of-pi, dimension-of-spaces-of-modular-forms, exponential-power-series, fundamental-domain-of-sl2z, taylor-coefficients-of-complex-power-series, complex-power-series-is-holomorphic, holomorphic-derivatives-and-cauchy-estimates, discriminant-is-a-cusp-form, q-expansion-of-eisenstein-series, divisor-power-sums, square-root-exists, modulus-of-complex-number, factorial-from-zero, archimedean-property]
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "5.2절 Analytic Properties of L-Functions, Proposition 5.4 와 그 증명, p.36"
+    loc: "5.2절 Analytic Properties of L-Functions, Proposition 5.4 와 그 증명, Remark 5.6, p.36"
     checked: original
-    note: "(1)–(3)의 길이 출처의 증명과 같다. 출처는 기본 영역에서 유계라는 것을 𝔉 의 콤팩트성과 ∞ 에서의 감소로 얻고 계수를 적분으로 어림한다. 이 항목은 기본 영역의 허수부가 √3/2 이상이라는 것과 q-전개의 어림으로 한 번에 얻고, 계수에는 코시 부등식을 쓴다. y = 1/n 으로 잡는 것과 상수 e^{2π} 은 출처와 같다. 출처는 더 강한 어림도 소개하지만 이 항목은 다루지 않는다."
+    note: "(1)–(3)의 길이 출처의 증명과 같다. 출처는 허수부가 커질 때 g 가 0 으로 간다는 것에서 기본 영역 위에서 유계라는 것이 바로 나온다고 적고 계수를 적분으로 어림한다. 이 항목은 기본 영역의 허수부가 √3/2 이상이라는 것과 q-전개의 어림으로 한 번에 얻고, 계수에는 코시 부등식을 쓴다. y = 1/n 으로 잡는 것과 상수 e^{2π} 은 출처와 같다. Remark 5.6 은 들리뉴의 결과에서 나오는 더 강한 어림을 소개하지만 이 항목은 다루지 않는다."
   - ref: mathlib4-modular-forms
-    loc: "Mathlib/NumberTheory/ModularForms/Bounds.lean:219, 476, 494"
+    loc: "CuspFormClass.petersson_bounded_left, Mathlib/NumberTheory/ModularForms/Bounds.lean:195–209; CuspFormClass.exists_bound, Mathlib/NumberTheory/ModularForms/Bounds.lean:219–224; qExpansion_coeff_isBigO_of_norm_isBigO, Mathlib/NumberTheory/ModularForms/Bounds.lean:433–465; ModularFormClass.qExpansion_isBigO, Mathlib/NumberTheory/ModularForms/Bounds.lean:476–487; CuspFormClass.qExpansion_isBigO, Mathlib/NumberTheory/ModularForms/Bounds.lean:494–502"
     checked: original
-    note: "494 의 정리 qExpansion_isBigO 가 첨점 형식의 계수를 n^{k/2} 으로 누르는 (3)의 내용이고, 219 의 exists_bound 는 (2)에 해당한다. 476 은 첨점 형식이라는 가정이 없는 모듈러 형식의 계수를 nᵏ 으로 누른다. 출처의 진술은 다른 산술적 부분군까지 다룬다."
+    note: "494 줄의 정리가 첨점 형식의 계수를 n^{k/2} 의 상수배로 누르는 (3)의 내용이고, 219 줄의 exists_bound 는 (2)에 해당한다. 195 줄은 (2)의 함수의 제곱을 포함하는 곱이 유계라는 것이고, 433 줄의 증명은 허수부를 1/n 으로 잡는다. 476 줄은 첨점 형식이라는 가정이 없는 모듈러 형식의 계수를 nᵏ 의 상수배로 누른다. 출처의 진술은 다른 산술적 부분군까지 다룬다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

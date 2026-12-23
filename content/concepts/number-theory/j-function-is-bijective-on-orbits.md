@@ -11,9 +11,9 @@ summary: "두 점에서 𝗃 의 값이 같은 것은 정확히 두 점이 SL₂
 requires: [injective-surjective-bijective, orbit-of-an-action, square-root-exists, intermediate-value-theorem, continuous-function, complex-plane-as-metric-space, open-set-in-metric-space, open-sets-of-a-metric-space, open-mapping-theorem, upper-half-plane, modular-group-is-a-free-product, moebius-action-on-upper-half-plane, fundamental-domain-of-sl2z, equivalent-points-in-fundamental-domain, finitely-many-moebius-returns, q-expansion, operations-on-q-expansions, products-of-modular-forms, weight-zero-modular-forms-are-constant, q-expansion-of-eisenstein-series, modular-discriminant, discriminant-is-a-cusp-form, j-function, non-real-values-of-j, power-function-is-continuous, invariant-functions-are-polynomials-in-j]
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "3.2절 Basic Results, Theorem 3.5, p.11; 3.9절 첫 문단과 Exercise 3.32 의 1, p.26–27"
+    loc: "3.2절 Basic Results, Theorem 3.5, p.11; 3.9절 첫 문단과 Exercise 3.32 의 1, p.26–27; Examples, p.28"
     checked: original
-    note: "3.9절은 SL₂(ℤ) 로 불변인 함수가 궤도의 집합 'Γ \\ H' 에서 ℂ 로 가는 함수를 정한다고 적는다. (1)과 (2)는 Theorem 3.5 를 무게 0 인 함수로 넓힌 것(Exercise 3.32)에서도 얻을 수 있다. 이 항목은 그 정리를 쓰지 않고, 실수가 아닌 값에서의 결과를 열린 사상 정리로 실수인 값까지 넓힌다."
+    note: "3.9절은 SL₂(ℤ) 로 불변인 함수가 궤도의 집합 'Γ \\ H' 에서 ℂ 로 가는 함수를 정한다고 적는다. (1)과 (2)는 Theorem 3.5 를 무게 0 인 함수로 넓힌 것(Exercise 3.32)에서도 얻을 수 있다. 이 항목은 그 정리를 쓰지 않고, 실수가 아닌 값에서의 결과를 열린 사상 정리로 실수인 값까지 넓힌다. p.28 의 표에는 (5)에 맞는 값이 있다. j(i√2) = 8000, j(i√3) = 54000, j(2i) = 287496 은 C₁ 의 점에서 1728 이상이고, j((1 + i√7)/2) = −3375 와 j((1 + i√11)/2) = −32768 은 C₃ 을 1 만큼 옮긴 직선에서 0 이하이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

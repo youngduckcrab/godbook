@@ -13,11 +13,11 @@ sources:
   - ref: cohen-introduction-modular-forms
     loc: "4절 Hecke Operators: Ramanujan's discoveries, p.33; 5.1절 Euler Products, p.34, Theorem 5.2 와 Exercise 5.3, p.35"
     checked: original
-    note: "p.33 은 𝚫 에서, p.34 는 모든 T(n) 의 동시 고유함수에서 고윳값이 계수라는 것과 계수의 곱셈성을 얻는다. 둘째는 (3)의 내용이고, 'normalized eigenfunction' 이 a(1) = 1 인 것이다. (6)의 여섯 무게와 𝚫𝐄_{k−12} 도 p.34 에 있다. 출처는 합성수까지 포함한 T(n) 의 합성 공식을 쓰고, 이 항목은 소수의 헤케 작용소만으로 귀납한다. Theorem 5.2 는 같은 내용을 L-함수의 곱으로 적는다."
+    note: "p.33 은 𝚫 에서, p.34 는 모든 T(n) 의 동시 고유함수에서 고윳값이 계수라는 것과 계수의 곱셈성을 얻는다. 둘째는 (3)의 내용이고, 출처의 'normalized eigenfunction' 이 q 의 계수가 1 인 것이다. p.34 의 인쇄본은 이 대목에서 q 의 계수를 a_i(0) 으로 적는다. 합이 n ≥ 1 에서 시작하므로 q 의 계수인 a_i(1) 로 읽어야 맞는다. (6)의 여섯 무게와 𝚫𝐄_{k−12} 도 p.34 에 있다. 출처는 합성수까지 포함한 T(n) 의 합성 공식을 쓰고, 이 항목은 소수의 헤케 작용소만으로 귀납한다. Theorem 5.2 는 같은 내용을 L-함수의 곱으로 적는다. p.34 는 무게 14 인 첨점 형식이 영함수뿐이라는 것도 적는다. 확인 질문 '무게 $14$인 헤케 고유형식에는 어떤 것이 있는가?'의 배경이다. p.35 는 상수배한 아이젠슈타인 급수도 고유함수라고 적고, Exercise 5.3 의 2 는 σ_a(m)σ_a(n) 의 식을 보이게 한다. 이것이 '$\\mathbf{E}_4$와 $\\mathbf{E}_6$의 고윳값'에서 말하는 σ₃ 의 곱셈성을 품는다."
   - ref: stein-modular-forms
-    loc: "2.4절 Hecke Operators, Example 2.34 와 Remark 2.36, p.25"
+    loc: "2.4절 Hecke Operators, Example 2.34 와 Remark 2.36, p.25; 5.3절, Theorem 5.10, p.88; 9.2절, Proposition 9.10, p.164"
     checked: original
-    note: "Example 2.34 가 (5)이다. 출처의 진술은 모든 T_n 에 대한 T_n(E_k) = σ_{k−1}(n)E_k 이다. 출처는 𝐄₄ 의 상수배에서 T₂ 가 9 를, 소수 p 의 T_p 가 1 + p³ 을 곱한다는 것을 공간이 1차원이라는 것과 상수항에서 얻으며, '$\\mathbf{E}_4$와 $\\mathbf{E}_6$의 고윳값'의 앞쪽이 이것과 같은 예이다. Remark 2.36 은 모든 k 에서 E_k 가 모든 T_n 의 고유벡터라고 적는다."
+    note: "Example 2.34 가 (5)이다. 출처의 진술은 모든 T_n 에 대한 T_n(E_k) = σ_{k−1}(n)E_k 이다. 출처는 𝐄₄ 의 상수배에서 T₂ 가 9 를, 소수 p 의 T_p 가 1 + p³ 을 곱한다는 것을 공간이 1차원이라는 것과 상수항에서 얻으며, '$\\mathbf{E}_4$와 $\\mathbf{E}_6$의 고윳값'의 앞쪽이 이것과 같은 예이다. Remark 2.36 은 모든 k 에서 E_k 가 모든 T_n 의 고유벡터라고 적는다. Proposition 9.10 과 그 증명은 q 의 계수가 0 이면 모든 계수가 0 이 된다는 것으로 q 의 계수를 1 로 맞출 수 있음을 보이고, 그때 고윳값이 계수라는 것을 얻는다. (2)와 (3)의 (i)의 길과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,13 +11,13 @@ summary: "두 소수 p 와 l 의 헤케 작용소는 어느 것을 먼저 적용
 requires: [modular-form, products-of-modular-forms, hecke-operator, q-expansion, eigenvalue-over-a-field, dimension-over-a-field, hecke-operators-on-q-expansions, euclids-lemma, ramanujan-tau-function, prime-number]
 sources:
   - ref: stein-modular-forms
-    loc: "2.4절 Hecke Operators, Remark 2.27 과 Proposition 2.29, p.23–24, Corollary 2.30, p.24"
+    loc: "2.4절 Hecke Operators, Remark 2.27 과 Proposition 2.29, p.23–24, Corollary 2.30, p.24; 3.4절, Example 3.20 의 뒤, p.50"
     checked: original
-    note: "출처는 서로소인 m, n 에서 T_{mn} = T_mT_n 이라는 것을 ℤ² 의 부분군을 세어 증명하고, 거기서 모든 T_n, T_m 이 교환한다는 것을 얻는다. 이 항목은 소수의 헤케 작용소만 정했으므로 계수의 식으로 바로 견준다."
+    note: "출처는 서로소인 m, n 에서 T_{mn} = T_mT_n 이라는 것을 ℤ² 의 부분군을 세어 증명하고, 이것과 소수의 거듭제곱의 점화식 T_{pⁿ} = T_{pⁿ⁻¹}T_p − p^{k−1}T_{pⁿ⁻²} 에서 모든 T_n, T_m 이 교환한다는 것을 얻는다. 이 항목은 소수의 헤케 작용소만 정했으므로 계수의 식으로 바로 견준다. p.50 은 헤케 작용소들이 교환하므로 그 고유공간들이 서로 관련된다고 적는다. (3)이 그런 사실이다."
   - ref: cohen-introduction-modular-forms
     loc: "4절 Hecke Operators: Ramanujan's discoveries, p.32; 5.1절 Euler Products, p.34"
     checked: original
-    note: "출처는 T(n)T(m) = Σ d^{k−1}T(nm/d²) 를 계수의 셈으로 보일 수 있다고 하고 셈은 적지 않는다. 오른쪽이 n 과 m 에 대해 대칭이므로 (1)이 여기서 나온다. '$\\mathbf{T}_p$를 두 번 적용하면 $n$번째 계수는 무엇인가?'의 답은 이 식에서 n = m = p 인 경우와 같다."
+    note: "출처는 T(n)T(m) = Σ d^{k−1}T(nm/d²) 를 계수의 셈으로 보일 수 있다고 하고 셈은 적지 않는다. 오른쪽이 n 과 m 에 대해 대칭이므로 (1)이 여기서 나온다. '$\\mathbf{T}_p$를 두 번 적용하면 $n$번째 계수는 무엇인가?'의 답은 이 식에서 n = m = p 인 경우와 같다. p.34 는 T(n) 들이 교환하는 작용소의 대수를 이룬다고 적고, 스칼라곱을 써서 𝐒_k 에 공통의 고유벡터로 된 기저가 있다는 것을 끌어낸다. (3)은 고유공간이 1차원인 경우만 다루고 스칼라곱을 쓰지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
