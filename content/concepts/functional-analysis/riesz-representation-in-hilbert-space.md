@@ -7,7 +7,7 @@ field: functional-analysis
 msc: ["46C05", "46A22"]
 level: undergrad
 summary: 힐베르트 공간 위의 유계 범함수는 모두 어떤 벡터 하나와의 내적이고 그 벡터의 노름이 범함수의 노름과 같다. 이 대응이 노름을 지키는 켤레선형 전단사임을 보이고, 부분공간 위의 유계 범함수가 노름을 지키는 연장을 정확히 하나 갖는다는 것을 증명한다.
-requires: [normed-space, hilbert-space, orthogonal-decomposition-of-a-hilbert-space, extension-from-a-dense-subspace, bounded-linear-operator, space-of-bounded-operators, norms-on-finite-dimensional-spaces, dimension-over-a-field, riesz-representation-theorem, complex-riesz-representation, compact-unit-ball-and-finite-dimension, riesz-fischer-theorem, inner-product-space, complex-inner-product-space, orthogonal-complement, complex-orthogonal-complement, orthogonal-vectors, orthogonality-in-complex-inner-product-space, cauchy-schwarz-inequality, complex-cauchy-schwarz-inequality, linear-maps-over-a-field, matrices-and-linear-maps-over-a-field, injective-surjective-bijective, banach-space, normed-space-examples, properties-of-integral-of-complex-valued-function, additivity-of-the-integral, lp-space-on-a-set, geometric-series, absolutely-summable-scalar-function, interior-and-closure]
+requires: [normed-space, hilbert-space, orthogonal-decomposition-of-a-hilbert-space, extension-from-a-dense-subspace, bounded-linear-operator, space-of-bounded-operators, norms-on-finite-dimensional-spaces, dimension-over-a-field, riesz-representation-theorem, complex-riesz-representation, compact-unit-ball-and-finite-dimension, riesz-fischer-theorem, inner-product-space, complex-inner-product-space, orthogonal-complement, complex-orthogonal-complement, orthogonal-vectors, orthogonality-in-complex-inner-product-space, cauchy-schwarz-inequality, complex-cauchy-schwarz-inequality, linear-maps-over-a-field, matrices-and-linear-maps-over-a-field, injective-surjective-bijective, banach-space, normed-space-examples, properties-of-integral-of-complex-valued-function, additivity-of-the-integral, lp-space-on-a-set, geometric-series, absolutely-summable-scalar-function, interior-and-closure, duals-of-lp-spaces]
 proof: full
 sources:
   - ref: blackadar-farah-karagila-hilbert-spaces
@@ -29,7 +29,7 @@ added: 2026-12-23
 ---
 
 :::statement
-스칼라의 약속 $\mathbb{K}$와 $\mathbb{K}$ 위의 내적공간은 [[normed-space|노름공간]]의 것이고, 힐베르트 공간은 [[hilbert-space|힐베르트 공간]]의 것이다. 노름공간 $X$에 대하여 $\mathscr{L}(X, \mathbb{K})$는 [[space-of-bounded-operators|유계 작용소의 공간]]의 것이고, 그 원소를 $X$ 위의 **유계 범함수**(bounded functional)라 한다. $\lVert \cdot \rVert_{\mathrm{op}}$는 [[bounded-linear-operator|유계 작용소와 작용소 노름]]의 것이다. 켤레 $\overline{\alpha}$는 $\mathbb{K} = \mathbb{R}$이면 $\alpha$ 자신이다.
+스칼라의 약속 $\mathbb{K}$와 $\mathbb{K}$ 위의 내적공간은 [[normed-space|노름공간]]의 것이고, 힐베르트 공간은 [[hilbert-space|힐베르트 공간]]의 것이다. 노름공간 $X$에 대하여 $\mathscr{L}(X, \mathbb{K})$는 [[space-of-bounded-operators|유계 작용소의 공간]]의 것이고, 그 원소는 [[duals-of-lp-spaces|수열공간의 유계 범함수]]에서 이름 붙인 $X$ 위의 유계 범함수이다. $\lVert \cdot \rVert_{\mathrm{op}}$는 [[bounded-linear-operator|유계 작용소와 작용소 노름]]의 것이다. 켤레 $\overline{\alpha}$는 $\mathbb{K} = \mathbb{R}$이면 $\alpha$ 자신이다.
 
 $V$는 $\mathbb{K}$ 위의 내적공간, $H$는 $\mathbb{K}$ 위의 힐베르트 공간이다. $u \in V$에 대하여 $x \in V$에서의 값이 $\langle x, u \rangle$인 함수를 $f_u : V \to \mathbb{K}$라 하자.
 
@@ -49,7 +49,7 @@ $V$는 $\mathbb{K}$ 위의 내적공간, $H$는 $\mathbb{K}$ 위의 힐베르트
 :::
 
 :::english
-The convention on scalars $\mathbb{K}$ and inner product spaces over $\mathbb{K}$ are as in the entry on normed spaces, and Hilbert spaces are as in the entry on Hilbert spaces. For a normed space $X$, $\mathscr{L}(X, \mathbb{K})$ is as in the entry on the space of bounded operators, and its elements are called **bounded functionals** on $X$. $\lVert \cdot \rVert_{\mathrm{op}}$ is as in the entry on bounded operators and the operator norm. The conjugate $\overline{\alpha}$ is $\alpha$ itself if $\mathbb{K} = \mathbb{R}$.
+The convention on scalars $\mathbb{K}$ and inner product spaces over $\mathbb{K}$ are as in the entry on normed spaces, and Hilbert spaces are as in the entry on Hilbert spaces. For a normed space $X$, $\mathscr{L}(X, \mathbb{K})$ is as in the entry on the space of bounded operators, and its elements are the bounded functionals on $X$ named in the entry on bounded functionals on sequence spaces. $\lVert \cdot \rVert_{\mathrm{op}}$ is as in the entry on bounded operators and the operator norm. The conjugate $\overline{\alpha}$ is $\alpha$ itself if $\mathbb{K} = \mathbb{R}$.
 
 $V$ is an inner product space over $\mathbb{K}$ and $H$ is a Hilbert space over $\mathbb{K}$. For $u \in V$ let $f_u : V \to \mathbb{K}$ be the function whose value at $x \in V$ is $\langle x, u \rangle$.
 
