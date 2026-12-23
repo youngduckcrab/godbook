@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, abstract-algebra, group-action
 status: in-progress
 planned_units:
   - 가장 큰 고윳값과 라플라스 고윳값
-  - 안정집합, 색칠, 분해
   - 강한 정칙 그래프
   - 치거 부등식
   - 확장 그래프
