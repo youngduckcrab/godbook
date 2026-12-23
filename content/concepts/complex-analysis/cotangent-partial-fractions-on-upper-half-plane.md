@@ -19,7 +19,7 @@ sources:
     checked: original
     note: "출처는 π cot(πz) = 1/z + Σ(1/(z + m) + 1/(z − m)) 에서 시작하는 증명을 다른 책에 미루며 이 등식만 적는다. 이 항목은 복소 변수의 코탄젠트를 정의하지 않고 오른쪽을 q 의 급수로 적는다."
   - ref: mathlib4-fourier-gamma
-    loc: "Mathlib/Analysis/SpecialFunctions/Trigonometric/Cotangent.lean:58–68 (pi_mul_cot_pi_q_exp), 229 (cot_series_rep)"
+    loc: "Mathlib/Analysis/SpecialFunctions/Trigonometric/Cotangent.lean:58–67 (pi_mul_cot_pi_q_exp), 197 (tendsto_logDeriv_euler_cot_sub), 229 (cot_series_rep)"
     checked: original
     note: "출처는 상반평면에서 π cot(πz) = πi − 2πi Σ_{n≥0} exp(2πiz)ⁿ 을 증명하고, 정수가 아닌 복소수에서 π cot(πz) 의 부분분수 급수를 증명한다. 둘을 이으면 (1)이다. 부분분수 급수를 출처는 사인의 무한곱의 로그 도함수로 얻고, 이 항목은 실수의 쌍곡코탄젠트와 일치 정리로 얻는다."
 status: reviewed

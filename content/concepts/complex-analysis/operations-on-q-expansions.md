@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "작용소 D 의 정의와 (2)의 (i)의 근거이다. 기호 D 도 출처의 것이다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.2절, Theorem 3.5, p.11"
+    loc: "3.2절, Theorem 3.5, p.11; Exercise 3.9 의 3, p.13; 3.6절 Exercise 3.20, p.20; 3.10절 Derivatives of Modular Forms 첫 문단, p.29"
     checked: original
-    note: "차수의 정의의 근거이다. 출처는 F(τ) = G(e^{2πiτ}) 일 때 G 의 0 에서의 차수를 v_{i∞}(F) 로 쓰고 'the number of first vanishing Fourier coefficients of F' 라 풀이한다. 이 항목은 ord_∞(f) 로 쓰고 0 이 아닌 계수의 첫 번호로 정의한다."
+    note: "차수의 정의와 (2)의 (ii)의 근거이다. 출처는 F(τ) = G(e^{2πiτ}) 일 때 G 의 0 에서의 차수를 v_{i∞}(F) 로 쓰고 'the number of first vanishing Fourier coefficients of F' 라 풀이한다. 이 항목은 ord_∞(f) 로 쓰고 0 이 아닌 계수의 첫 번호로 정의한다. 작용소 D 도 출처의 것과 같다. Exercise 3.9 의 3 과 Exercise 3.20 은 D = (1/(2πi))d/dτ = q d/dq 로 적고, 3.10절은 D(qⁿ) = nqⁿ 을 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

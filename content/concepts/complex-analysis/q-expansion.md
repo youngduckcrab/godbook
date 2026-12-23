@@ -11,13 +11,13 @@ requires: [upper-half-plane, complex-number, complex-field, modulus-of-complex-n
 proof: full
 sources:
   - ref: stein-modular-forms
-    loc: "1.2절, (1.2.3) 의 앞뒤 문단, p.3–4; Proposition 1.7, p.4"
+    loc: "1.2절, (1.2.3) 의 앞뒤 문단, p.3–4; 식 (1.2.4), Proposition 1.7 과 그 뒤의 문장, p.4"
     checked: original
-    note: "진술과 용어의 근거이다. 출처는 F(q(z)) = f(z) 인 함수 F 가 있다고 적고, F 를 0 의 근방에서 q 의 거듭제곱의 급수로 쓸 수 있을 때 그 식을 'q-expansion of f about ∞' 라 부른다. 음의 지수도 허락하는 말이고, 음의 지수가 없을 때를 'holomorphic at ∞' 라 한다. 이 항목은 음의 지수가 없는 것만 q-전개라 한다. 출처의 Proposition 1.7 은 이 급수가 모든 z 에서 수렴한다는 것이고, 열린 원판에서 정칙인 함수의 테일러 급수로 보인다. (3)의 (ii)에서 (iii)으로 가는 길이 이것이다. 출처는 F 가 정칙이라는 것을 따로 보이지 않는다."
+    note: "진술과 용어의 근거이다. 출처는 F(q(z)) = f(z) 인 함수 F 가 있다고 적고, F 를 0 의 근방에서 q 의 거듭제곱의 급수로 쓸 수 있을 때 그 식을 'q-expansion of f about ∞' 라 부른다. 음의 지수도 허락하는 말이고, 음의 지수가 없을 때를 'holomorphic at ∞' 라 한다. 이 항목은 음의 지수가 없는 것만 q-전개라 한다. 출처의 Proposition 1.7 은 이 급수가 모든 z 에서 수렴한다는 것이고, 열린 원판에서 정칙인 함수의 테일러 급수로 보인다. (3)의 (ii)에서 (iii)으로 가는 길이 이것이다. 출처는 F 가 정칙이라는 것을 따로 보이지 않는다. 상수항을 f(∞) 로 쓰는 것도 출처의 것이고, 출처는 z 가 i∞ 로 갈 때 e^{2πiz} 가 0 으로 간다는 것을 까닭으로 든다. (6)의 (iii)이 그 말이다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.1절, Definition 3.1 과 Remarks 3.2 의 3, p.10"
+    loc: "1.1절 Fourier Series, p.3–4; 3.1절, Definition 3.1 과 Remarks 3.2 의 3, p.10"
     checked: original
-    note: "출처는 허수부가 커질 때 유계라는 조건에서 음의 번호의 계수가 0 이라는 것을 계수의 적분 공식으로 보인다. 이 항목은 적분 대신 리만 제거가능 특이점 정리를 쓴다."
+    note: "출처는 허수부가 커질 때 유계라는 조건에서 음의 번호의 계수가 0 이라는 것을 계수의 적분 공식으로 보인다. 이 항목은 적분 대신 리만 제거가능 특이점 정리를 쓴다. 1.1절은 주기가 1 인 정칙함수를 정수 n 전체에 걸친 c(n)e^{2πinz} 의 합으로 쓰고, 예로 y > 0 에서 1/(e^{2πiz} − 1) = −Σ_{n≥0} e^{2πinz} 을 든다. 예시 '계수가 모두 $1$인 급수'의 함수는 이것의 부호를 바꾼 것이다."
   - ref: mathlib4-modular-forms
     loc: "Mathlib/NumberTheory/ModularForms/QExpansion.lean:90 (eq_cuspFunction), 94 (differentiableAt_cuspFunction), 188 (hasSum_qExpansion), 262 (tendsto_atImInfty_of_hasSum_qExpansion), 279 (isBoundedAtImInfty_of_hasSum_qExpansion), 347 (exp_decay_sub_atImInfty), 766 (qExpansion_coeff_unique)"
     checked: original

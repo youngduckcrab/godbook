@@ -11,9 +11,9 @@ requires: [upper-half-plane, complex-field, modulus-of-complex-number, complex-t
 proof: full
 sources:
   - ref: mathlib4-modular-forms
-    loc: "Mathlib/NumberTheory/ModularForms/EisensteinSeries/Summable.lean:88 (r), 93 (r_lower_bound_on_verticalStrip), 130 (r_mul_max_le), 142 (summand_bound), 200–215"
+    loc: "Mathlib/NumberTheory/ModularForms/EisensteinSeries/Summable.lean:88 (r), 93 (r_lower_bound_on_verticalStrip), 130 (r_mul_max_le), 142 (summand_bound), 200–217 (summable_one_div_norm_rpow)"
     checked: original
-    note: "출처는 상수를 Im z 와 √(Im z²/|z|²) 가운데 작은 것으로 두고, 세로 띠 위에서 이 상수가 z 에 무관한 양수 이상임을 보인다. 이 항목은 상수를 y₀/(2R) 로 바꾸고 |n| 이 2R|m| 이상인지에 따라 나누는 다른 증명을 쓴다. 200–215 줄은 (3)의 껍질의 원소의 개수로 급수의 수렴을 보이는 자리이다."
+    note: "출처는 상수를 Im z 와 √(Im z²/|z|²) 가운데 작은 것으로 두고, 세로 띠 위에서 이 상수가 z 에 무관한 양수 이상임을 보인다. 이 항목은 상수를 y₀/(2R) 로 바꾸고 |n| 이 2R|m| 이상인지에 따라 나누는 다른 증명을 쓴다. 200–217 줄은 (3)의 껍질의 원소의 개수로 급수의 수렴을 보이는 자리이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

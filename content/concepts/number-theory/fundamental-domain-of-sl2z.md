@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 이 항목의 𝐅 와 같은 집합을 'The standard fundamental domain' 이라 부른다. 이 항목의 정리들은 그 자리에 진술되어 있지 않다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.2절 첫 문단, p.11; Fig. 2, p.12"
+    loc: "3.2절 첫 문단, p.11; Fig. 2, p.12; Proposition 3.8 의 뒤 문단, p.13"
     checked: original
-    note: "출처의 기본 영역은 {−1/2 ≤ Re τ < 1/2, |τ| ≥ 1} 로, 이 항목의 𝐅 에서 세로 변 하나를 뺀 것이다. 출처는 증명을 생략한다고 밝히고, 모든 점의 상이 이 집합 안에 하나뿐이라고 적는다. 이 유일성은 원호 |τ| = 1 위에서는 성립하지 않는다. 예컨대 (5 + 12i)/13 와 (−5 + 12i)/13 는 둘 다 출처의 집합에 들고, −1/τ 로 서로 옮겨진다."
+    note: "출처의 기본 영역은 {−1/2 ≤ Re τ < 1/2, |τ| ≥ 1} 로, 이 항목의 𝐅 에서 세로 변 하나를 뺀 것이다. 출처는 증명을 생략한다고 밝히고, 모든 점의 상이 이 집합 안에 하나뿐이라고 적는다. 이 유일성은 원호 |τ| = 1 위에서는 성립하지 않는다. 예컨대 (5 + 12i)/13 와 (−5 + 12i)/13 는 둘 다 출처의 집합에 들고, −1/τ 로 서로 옮겨진다. Proposition 3.8 의 뒤 문단은 S, T 가 군을 생성한다는 것이 이 집합이 기본 영역이라는 것과 본질적으로 동치라고 적는다. 이 항목은 (2)의 증명에서 생성한다는 정리를 쓰지 않는다."
   - ref: mathlib4-modular-forms
     loc: "Mathlib/NumberTheory/Modular.lean:264 (exists_max_im), 343 (im_lt_im_S_smul), 352 (fd), 385 (three_le_four_mul_im_sq_of_mem_fd), 411 (exists_smul_mem_fd), 818 (isClosed_coe_fd), 924 (coe_truncatedFundamentalDomain), 940 (isCompact_truncatedFundamentalDomain)"
     checked: original

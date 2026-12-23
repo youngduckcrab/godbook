@@ -11,13 +11,13 @@ requires: [modular-form, upper-half-plane, weight-k-transformation, q-expansion,
 proof: full
 sources:
   - ref: stein-modular-forms
-    loc: "1.2절, Definition 1.4 의 뒤 문단, p.3; 1.6절 Exercise 1.3, p.11–12"
+    loc: "1.2절, Definition 1.4 의 뒤 문단, p.3; 1.6절 Exercise 1.3, p.11–12 와 그 풀이, p.191–192; 2.2절, Lemma 2.12 와 그 앞 문단, p.18, Theorem 2.17 의 증명, p.19"
     checked: original
-    note: "(2)의 근거이다. 무게가 k₁, k₂ 인 두 함수의 곱의 무게가 k₁ + k₂ 라는 문장이 p.3 에 있고, Exercise 1.3 의 (d)는 두 모듈러 형식의 곱이 모듈러 형식임을 보이라는 문제이다. (b)는 역수를 묻는데 'weakly modular function' 에 대한 것이다. 이 항목의 (4)는 몫이 정칙이고 ∞ 에서 유계일 조건을 함께 적는다."
+    note: "(1)–(3)의 근거이다. 무게가 k₁, k₂ 인 두 함수의 곱의 무게가 k₁ + k₂ 라는 문장이 p.3 에 있고, Exercise 1.3 의 (d)는 두 모듈러 형식의 곱이 모듈러 형식임을 보이라는 문제이다. (b)는 역수를 묻는데 'weakly modular function' 에 대한 것이다. 확인 질문 '$g \\in \\mathbf{S}_l$이 $\\mathfrak{H}$에서 영점을 갖지 않으면 $1/g$는 무게 $-l$인 모듈러 형식인가?'가 같은 역수를 다룬다. 이 항목의 (4)는 몫이 정칙이고 ∞ 에서 유계일 조건을 함께 적는다. p.18 은 f 를 f(∞) 로 보내는 사상의 핵이 S_k 라는 것을 완전열로 적고((1)), Lemma 2.12 는 k ≥ 4 가 짝수일 때 M_k 가 S_k 와 G_k 의 상수배 전체의 직합이라고 진술한다. (3)은 G_k 대신 첨점 형식이 아닌 아무 형식 f₀ 을 쓴 것이고, Theorem 2.17 의 증명도 첨점 형식이 아닌 g 에서 f − αg 가 첨점 형식인 α 를 잡는다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.1절, Definition 3.3, p.10; 3.2절, Corollary 3.6 의 뒤 문단, p.12"
+    loc: "3.1절, Definition 3.3, p.10; 3.2절, Corollary 3.6 의 뒤 문단, p.12; 3.9절 Modular Functions and Complex Multiplication, p.26–27"
     checked: original
-    note: "두 공간의 이름과 기호, 곱의 무게가 두 무게의 합이라는 문장의 근거이다."
+    note: "두 공간의 이름과 기호, 곱의 무게가 두 무게의 합이라는 문장의 근거이다. 3.9절은 무게가 같은 두 형식의 몫으로 무게 0 의 유리형 함수를 얻는다. (4)는 몫이 다시 모듈러 형식이 되는 조건이고, 무게가 같을 것을 요구하지 않는다."
   - ref: mathlib4-modular-forms
     loc: "Mathlib/NumberTheory/ModularForms/Basic.lean:308, 316 (mul); Mathlib/NumberTheory/ModularForms/CuspFormSubmodule.lean:142 (isCuspForm_iff_coeffZero_eq_zero), 152 (sub_smul_isCuspForm); Mathlib/NumberTheory/ModularForms/QExpansion.lean:654 (mul_ne_zero)"
     checked: original

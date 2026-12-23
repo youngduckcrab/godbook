@@ -13,7 +13,7 @@ sources:
   - ref: stein-modular-forms
     loc: "2.1.2절 Fourier Expansions of Eisenstein Series, Proposition 2.7, Proposition 2.8, Definition 2.9, 식 (2.1.3), Warning 2.10, p.15–17; 2.1절 Proposition 2.2, p.14; 2.3절 Lemma 2.20 의 증명, p.20–21; 2.8절 Exercise 2.7, p.33 과 그 풀이, p.194"
     checked: original
-    note: "(1)의 등식이 Proposition 2.7 이고, 출처는 증명을 Serre 의 책으로 돌리며 코탄젠트의 부분분수 등식에서 시작한다고만 적는다. 출처의 E_k 는 q 의 계수가 1 이 되게 나눈 것이어서 상수항이 −B_k/(2k) 이다(Definition 2.9). 이 항목의 𝐄ₖ 는 상수항이 1 이므로 출처의 E_k 와 상수배만큼 다르다. Lemma 2.20 의 증명에 나오는 F₄, F₆ 이 이 항목의 𝐄₄, 𝐄₆ 이다. Exercise 2.7 은 상수항을 1 로 맞춘 급수의 계수가 늘 정수인지 묻고, 그 풀이가 (5)의 𝐄₁₂ 의 상수 65520/691 을 든다. Proposition 2.2 는 상수항 2ζ(k) 를 허수축을 따라 z 를 보내는 극한으로 얻는다. 출처는 상수를 베르누이 수 B_k 로 −2k/B_k 라 적고, 이 항목은 짝수에서의 제타 함수의 값 항목의 유리수로 적는다."
+    note: "(1)의 등식이 Proposition 2.7 이고, 출처는 증명을 Serre 의 책으로 돌리며 코탄젠트의 부분분수 등식에서 시작한다고만 적는다. 출처의 E_k 는 q 의 계수가 1 이 되게 나눈 것이어서 상수항이 −B_k/(2k) 이다(Definition 2.9, 식 (2.1.3)). 확인 질문 '$\\mathbf{G}_k$를 $0$이 아닌 다른 상수로 나누어 $q$의 계수를 $1$로 맞추면 상수항은 얼마인가?'의 함수가 출처의 E_k 이다. 이 항목의 𝐄ₖ 는 상수항이 1 이므로 출처의 E_k 와 상수배만큼 다르다. Lemma 2.20 의 증명에 나오는 F₄, F₆ 이 이 항목의 𝐄₄, 𝐄₆ 이다. Exercise 2.7 은 상수항을 1 로 맞춘 급수의 계수가 늘 정수인지 묻고, 그 풀이가 (5)의 𝐄₁₂ 의 상수 65520/691 을 든다. Proposition 2.2 는 상수항 2ζ(k) 를 허수축을 따라 z 를 보내는 극한으로 얻는다. 출처는 (4)의 상수를 −8/B₄, −12/B₆, −2·12/B₁₂ 처럼 베르누이 수로 적고, 이 항목은 짝수에서의 제타 함수의 값 항목의 유리수로 적는다."
   - ref: cohen-introduction-modular-forms
     loc: "3.4절 Fourier Expansions, Proposition 3.13 과 그 뒤의 식, p.16–17"
     checked: original

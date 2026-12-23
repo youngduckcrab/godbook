@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(2)는 107 과 113 의 줄에 있다. 두 증명 모두 최대 절댓값 원리를 쓴다. 출처는 q 의 함수로 옮겨 |q| 가 exp(−π) 이하인 원판에서 최댓값을 찾고, 이 항목은 기본 영역에서 허수부가 Y 이하인 콤팩트한 부분에서 최댓값을 찾아 상반평면에서 원리를 쓴다. 출처는 무게가 음수인 경우도 함께 다룬다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.2절, Corollary 3.7, p.12"
+    loc: "3.2절, Corollary 3.6 과 Corollary 3.7 의 뒤 문단, p.12"
     checked: original
-    note: "출처는 (2)를 영점의 개수 공식에서 이끌어 낸다. 이 항목은 그 공식을 쓰지 않는다."
+    note: "출처는 (2)를 영점의 개수 공식(Theorem 3.5)에서 이끌어 낸다. Corollary 3.6 의 차원 공식에서 k = 0 인 경우이고, Corollary 3.7 의 뒤 문단이 M₀(Γ) = ℂ 라고 적는다. 이 항목은 그 공식을 쓰지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

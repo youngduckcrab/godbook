@@ -17,7 +17,7 @@ sources:
   - ref: rose-introduction-modular-forms
     loc: "1.2절 Basic definitions, Definition 2, Theorem 1 과 그 증명, Remark 4, p.3–4"
     checked: original
-    note: "출처는 무게를 2k 로 적고 k > 1 에서 두 등식을 보인다. Remark 4 가 합의 순서를 바꾸는 데 절대수렴이 쓰인다고 적는다. 반례 '지수가 $2$인 경우'의 배경이 되는 말이다."
+    note: "출처는 무게를 2k 로 적고 k > 1 에서 두 등식을 보인다. Remark 4 는 G_{2k} 를 m 을 바깥, n 을 안쪽에 둔 이중 급수로 적고, 합의 순서를 바꾸는 데 절대수렴이 쓰인다고 적는다. 확인 질문 '$m$을 정해 두고 $n$에 대해 먼저 더한 뒤 $m$에 대해 더해도 $\\mathbf{G}_k(z)$가 나오는가?'가 그 이중 급수를 다루고, 반례 '지수가 $2$인 경우'는 출처가 k > 1 이라는 조건이 필요하다고 한 자리의 것이다."
   - ref: mathlib4-modular-forms
     loc: "Mathlib/NumberTheory/ModularForms/EisensteinSeries/Summable.lean:88 (r), 130 (r_mul_max_le), 142 (summand_bound); Mathlib/NumberTheory/ModularForms/EisensteinSeries/UniformConvergence.lean:42 (eisensteinSeries_tendstoLocallyUniformly); Mathlib/NumberTheory/ModularForms/EisensteinSeries/QExpansion.lean:210–217 (summable_eisSummand, summable_prod_eisSummand)"
     checked: original

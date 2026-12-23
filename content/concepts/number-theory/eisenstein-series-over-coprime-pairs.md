@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 Proposition 3.12 의 증명 첫머리에서 쌍을 최대공약수로 나누어 G_k = 2ζ(k)E_k 를 얻고, E_k 를 서로소인 쌍 위의 합의 절반으로 적는다. 이 항목의 (1)과 (2)가 그 계산이다. 이어서 출처는 (c, d) 를 아랫줄로 갖는 행렬들로 합을 다시 쓴다. 직관의 마지막 문단처럼 아랫줄마다 행렬 하나를 골라 함수를 평균하는 것이 3.5절의 이야기이고, Exercise 3.18 은 상수함수 1 을 평균해 얻은 서로소인 쌍 위의 합이 2E_k 임을 보이게 한다."
   - ref: mathlib4-modular-forms
-    loc: "Mathlib/NumberTheory/ModularForms/EisensteinSeries/Defs.lean:45 (gammaSet), 123–136 (gammaSetDivGcdEquiv, gammaSetDivGcdSigmaEquiv), 203 (eisensteinSeries); Mathlib/NumberTheory/ModularForms/EisensteinSeries/Basic.lean:45–48 (E); Mathlib/NumberTheory/ModularForms/EisensteinSeries/QExpansion.lean:243–272 (eisSummand_of_gammaSet_eq_divIntMap, tsum_eisSummand_eq_riemannZeta_mul_eisensteinSeries)"
+    loc: "Mathlib/NumberTheory/ModularForms/EisensteinSeries/Defs.lean:45 (gammaSet), 123–135 (gammaSetDivGcdEquiv, gammaSetDivGcdSigmaEquiv), 203 (eisensteinSeries); Mathlib/NumberTheory/ModularForms/EisensteinSeries/Basic.lean:45–48 (E); Mathlib/NumberTheory/ModularForms/EisensteinSeries/QExpansion.lean:243–272 (eisSummand_of_gammaSet_eq_divIntMap, tsum_eisSummand_eq_riemannZeta_mul_eisensteinSeries)"
     checked: original
     note: "출처는 서로소인 쌍 위의 합의 절반을 정규화한 아이젠슈타인 급수의 정의로 삼는다. 정수의 쌍 전체 위의 합이 ζ(k) 와 서로소인 쌍 위의 합의 곱이라는 것을 출처도 최대공약수로 나누는 전단사로 증명한다. 출처의 정리도 k ≥ 3 이면 짝수가 아니어도 된다."
 status: reviewed

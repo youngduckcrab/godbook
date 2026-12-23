@@ -10,21 +10,21 @@ summary: "상반평면에서 정칙이고, z 를 z + 1 로 바꾸면 값이 그�
 requires: [upper-half-plane, two-generators-of-sl2z, moebius-action-on-upper-half-plane, modular-group-is-a-free-product, q-expansion, weight-k-transformation, complex-derivative, complex-number, modulus-of-complex-number, power-of-a-complex-number, even-and-odd]
 sources:
   - ref: stein-modular-forms
-    loc: "1.2절, Definition 1.4, 1.5, 1.6, 1.8 과 (1.2.2), p.3–4; 1.6절 Exercise 1.4, p.12"
+    loc: "1.2절, Definition 1.4, 1.5, 1.6, 1.8 과 (1.2.2), p.3–4; 1.6절 Exercise 1.4, p.12 와 그 풀이, p.192"
     checked: original
-    note: "출처는 모든 γ 에서의 변환식을 만족하는 'meromorphic function' 을 'weakly modular function' 으로 먼저 정하고, 정칙이고 ∞ 에서도 정칙인 것을 모듈러 형식이라 한다. 이 항목은 그 함수를 거치지 않고 S 와 T 의 두 등식과 ∞ 에서 유계라는 조건으로 정의하며, 모든 γ 에서의 등식은 (1)이다. 두 등식이면 충분하다는 것은 출처의 (1.2.2) 앞 문장에 있다. (2)는 Exercise 1.4 의 특별한 경우이고, p.3 의 본문에도 진술되어 있다."
+    note: "출처는 모든 γ 에서의 변환식을 만족하는 'meromorphic function' 을 'weakly modular function' 으로 먼저 정하고, 정칙이고 ∞ 에서도 정칙인 것을 모듈러 형식이라 한다. 이 항목은 그 함수를 거치지 않고 S 와 T 의 두 등식과 ∞ 에서 유계라는 조건으로 정의하며, 모든 γ 에서의 등식은 (1)이다. 두 등식이면 충분하다는 것은 출처의 (1.2.2) 앞 문장에 있다. (2)는 Exercise 1.4 의 특별한 경우이고, p.3 의 본문에도 진술되어 있다. 풀이는 −I₂ 에서의 변환식을 쓴다. p.3 은 상수함수의 무게가 0 이라고도 적으며, 이것은 (5)의 첫 문장이다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.1절, Definition 3.1 과 Remarks 3.2 의 2, 3, p.10"
+    loc: "3.1절, Definition 3.1 과 Remarks 3.2 의 2, 3, p.10; 3.2절, Proposition 3.8 의 뒤 문단, p.13"
     checked: original
-    note: "정칙이고 허수부가 커질 때 유계라는 조건은 출처의 정의와 같다. 출처의 첨점 형식은 허수부가 커질 때 0 으로 가는 것이고, 그것이 상수항이 0 인 것과 같다는 것이 Remarks 3.2 의 3 이다. (2)는 Remarks 3.2 의 2 에 있다."
+    note: "정칙이고 허수부가 커질 때 유계라는 조건은 출처의 정의와 같다. 출처의 첨점 형식은 허수부가 커질 때 0 으로 가는 것이고, 그것이 상수항이 0 인 것과 같다는 것이 Remarks 3.2 의 3 이다. (2)는 Remarks 3.2 의 2 에 있다. S 와 T 의 두 등식만 확인하면 된다는 것은 p.13 에 있다."
   - ref: rose-introduction-modular-forms
-    loc: "Definition 1 과 Remark 2, p.2"
+    loc: "1.2절 Basic definitions, Definition 1, Remark 2 와 Remark 3 의 뒤 문장, p.2"
     checked: original
-    note: "유계라는 조건 대신 허수부가 커질 때 극한이 유한하다고 적는다. (2)는 Remark 2 에 있다."
+    note: "유계라는 조건 대신 허수부가 커질 때 극한이 유한하다고 적는다. (2)는 Remark 2 에 있다. Remark 3 의 뒤 문장은 그때까지 나온 모듈러 형식의 예가 상수함수뿐이라고 적는다((5))."
   - ref: mathlib4-modular-forms
     loc: "Mathlib/NumberTheory/ModularForms/Basic.lean:77 (ModularForm), 85 (CuspForm); Mathlib/NumberTheory/ModularForms/LevelOne/Basic.lean:50 (wt_eq_zero_of_eq_const); Mathlib/NumberTheory/ModularForms/LevelOne/DimensionFormula.lean:150 (levelOne_odd_weight_eq_zero)"
     checked: original
-    note: "(2)는 DimensionFormula 의 150 의 줄에 있다. Basic 의 50 은 상수함수가 무게 k 이면 k = 0 이거나 그 상수가 0 이라는 것으로, (4)를 상수함수에 쓴 것이다."
+    note: "(2)는 DimensionFormula 의 150 의 줄에 있다. LevelOne/Basic 의 50 은 상수함수가 무게 k 이면 k = 0 이거나 그 상수가 0 이라는 것으로, (5)의 둘째 문장이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

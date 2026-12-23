@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "두 행렬 S, T 의 정의와 (2)의 근거이다. 출처의 증명은 다른 책(Serre)을 가리키는 한 줄이다. 이 항목은 앞 강의에서 증명한 모듈러 군의 정리에서 (2)를 끌어낸다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.2절, Proposition 3.8, p.13"
+    loc: "3.2절, Proposition 3.8, p.13; 3.5절 Obtaining Modular Forms by Averaging, p.18–19"
     checked: original
-    note: "출처는 S, T 가 생성한다는 것과 함께 관계가 S² = −I 와 (ST)³ = −I 로 생성된다고 적고, 증명은 주지 않는다. 이 항목의 (1)은 두 등식이 성립한다는 것까지이다."
+    note: "출처는 S, T 가 생성한다는 것과 함께 관계가 S² = −I 와 (ST)³ = −I 로 생성된다고 적고, 증명은 주지 않는다. 이 항목의 (1)은 두 등식이 성립한다는 것까지이다. 3.5절은 둘째 줄이 (c, d) 인 행렬이 무한히 많고, 그 하나에 왼쪽에서 Tⁿ 을 곱한 것이 그런 행렬의 일반꼴이라고 적는다. (4)가 이것이다."
   - ref: mathlib4-modular-forms
     loc: "Mathlib/NumberTheory/Modular.lean:88 (bottom_row_coprime), 94 (bottom_row_surj), 315 (exists_eq_T_zpow_of_c_eq_zero), 330 (g_eq_of_c_eq_one)"
     checked: original

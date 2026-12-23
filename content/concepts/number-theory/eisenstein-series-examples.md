@@ -11,17 +11,17 @@ summary: "정규화한 아이젠슈타인 급수 𝐄₄, 𝐄₆, 𝐄₈, 𝐄
 requires: [set, function, divisibility, even-and-odd, order-properties-of-reals, power-of-a-real-number, sum-of-a-series, exponential-function, definition-of-pi, complex-number, complex-field, modulus-of-complex-number, power-of-a-complex-number, complex-exponential-function, division-theorem, upper-half-plane, two-generators-of-sl2z, moebius-action-on-upper-half-plane, equivalent-points-in-fundamental-domain, q-expansion, operations-on-q-expansions, modular-form, products-of-modular-forms, divisor-power-sums, eisenstein-series, q-expansion-of-eisenstein-series]
 sources:
   - ref: stein-modular-forms
-    loc: "2.3절 Lemma 2.20 의 증명, p.20–21; 2.4절 Example 2.38, p.26–27; 2.8절 Exercise 2.3, p.33 과 그 풀이, p.193"
+    loc: "2.3절 Lemma 2.20 의 증명, p.20–21; 2.5절 Computing Hecke Operators, Example 2.38, p.26–27; 2.8절 Exercise 2.3, p.33 과 그 풀이, p.193"
     checked: original
     note: "출처의 F₄, F₆ 이 이 항목의 𝐄₄, 𝐄₆ 이고, 그 q³ 까지의 계수가 (1)의 처음 두 식과 같다. Example 2.38 은 F₄³ 의 q² 까지의 계수 1, 720, 179280 을 적는다. Exercise 2.3 은 무게 8 의 처음 계수를 구하게 하고, 풀이의 값에 480 을 곱하면 (1)의 𝐄₈ 의 계수가 된다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.4절 Fourier Expansions, p.16–17; 3.2절 Theorem 3.5, p.11"
+    loc: "3.4절 Fourier Expansions, p.16–17; 3.2절 Theorem 3.5, p.11; 3.9절 Modular Functions and Complex Multiplication, p.26, 28"
     checked: original
-    note: "출처는 E₈ = E₄², E₁₀ = E₄E₆ 을 차원 공식에서 얻고 처음 항을 비교해 상수를 정한다. 예시 '계수를 견주기: $\\mathbf{E}_4^2$과 $\\mathbf{E}_8$'은 그 가운데 처음 네 계수만 계산한 것이다. Theorem 3.5 의 개수 공식은 i 와 ρ 에서의 차수를 2 와 3 으로 나누어 센다. (3)은 그 공식을 쓰지 않고 변환 등식에서 바로 얻는다."
+    note: "출처는 E₈ = E₄², E₁₀ = E₄E₆ 을 차원 공식에서 얻고 처음 항을 비교해 상수를 정한다. 예시 '계수를 견주기: $\\mathbf{E}_4^2$과 $\\mathbf{E}_8$'은 그 가운데 앞의 것을 q³ 까지, 뒤의 것을 q² 까지 계산해 견준 것이다. 출처는 E₁₂ = (441E₄³ + 250E₆²)/691 도 적으며, (2)의 두 식의 q 의 계수를 넣으면 65520/691 이 나온다. Theorem 3.5 의 개수 공식은 i 와 ρ 에서의 차수를 2 와 3 으로 나누어 센다. (3)은 그 공식을 쓰지 않고 변환 등식에서 바로 얻는다. 3.9절은 j = E₄³/Δ 를 정하고 p.28 의 표에 j((1 + i√3)/2) = 0, j(i) = 1728 을 적는다. 앞의 것은 확인 질문 '$\\mathbf{E}_4\\bigl(\\frac{1 + \\sqrt{3}\\,i}{2}\\bigr)$의 값은 얼마인가?'의 점에서 E₄ 가 0 이라는 것이고, 뒤의 것은 1728Δ = E₄³ − E₆² 이므로 E₆(i) = 0 이라는 것이다."
   - ref: rose-introduction-modular-forms
-    loc: "1.2절 Basic definitions, Remark 5 와 그 뒤의 글, p.5–6"
+    loc: "1.2절 Basic definitions, Remark 5 와 그 뒤의 글, p.5–6; Proposition 5 와 그 앞의 글, p.8; Remark 7 의 뒤 문장, p.9"
     checked: original
-    note: "출처는 E₄³ 과 E₆² 이 무게 12 이고 상수항이 같다는 것을 적는다. (2)는 두 함수의 처음 네 계수를 견준다."
+    note: "출처는 E₄³ 과 E₆² 이 무게 12 이고 상수항이 같다는 것을 적는다. (2)는 두 함수의 처음 네 계수를 견준다. 출처가 p.6 에 적은 Δ = (E₄³ − E₆²)/1728 의 처음 계수 1, −24, 252 는 (2)의 두 식의 차를 1728 로 나눈 것과 같다. p.8–9 는 E₈ = E₄² 과 E₄E₆ = E₁₀ 을 차원이 1 이라는 것에서 얻는다."
   - ref: mathlib4-modular-forms
     loc: "Mathlib/NumberTheory/ModularForms/LevelOne/DimensionFormula.lean:208 (E₄_qExpansion_coeff_one), 211 (E₆_qExpansion_coeff_one)"
     checked: original

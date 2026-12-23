@@ -10,13 +10,13 @@ summary: "상반평면 위의 복소함수 f 와 SL₂(ℤ) 의 원소 γ 에, z
 requires: [upper-half-plane, two-generators-of-sl2z, moebius-action-on-upper-half-plane, modular-group-is-a-free-product, power-of-a-complex-number, complex-derivative, complex-derivative-rules, continuity-of-complex-operations, subgroup-criteria, subgroup-generated-by-a-subset]
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "3.1절, Definition 3.3 뒤 'Notation' 문단, p.10–11"
+    loc: "3.1절, Definition 3.3 뒤 'Notation' 문단, p.10–11; 3.2절, Proposition 3.8 의 뒤 문단, p.13"
     checked: original
-    note: "기호와 이름의 근거이다. 출처는 행렬식이 양수인 실행렬 γ 에서 (ad − bc)^{k/2} 을 곱한 것을 'weight k slash operator' 라 하고 F|_k γ 로 쓴다. 행렬식이 1 이면 이 항목의 것과 같다. 출처는 모든 γ 에서 F|_k γ = F 인 것이 무게 k 로 변환하는 것과 같다고 적는다."
+    note: "기호와 이름의 근거이다. 출처는 행렬식이 양수인 실행렬 γ 에서 (ad − bc)^{k/2} 을 곱한 것을 'weight k slash operator' 라 하고 F|_k γ 로 쓴다. 행렬식이 1 이면 이 항목의 것과 같다. 출처는 모든 γ 에서 F|_k γ = F 인 것이 무게 k 로 변환하는 것과 같다고 적는다. p.13 은 S, T 가 생성하므로 F(τ + 1) = F(τ) 와 F(−1/τ) = τᵏF(τ) 만 확인하면 된다고 적으며, 이것은 (5)의 마지막 문장과 (6)이다."
   - ref: stein-modular-forms
-    loc: "1.2절, (1.2.2) 의 앞 문단, p.3; 1.6절 Exercise 1.7, p.12"
+    loc: "1.2절, (1.2.2) 의 앞 문단, p.3; 1.3절, 식 (1.3.1) 과 Proposition 1.10, p.5; 1.6절 Exercise 1.7, p.12"
     checked: original
-    note: "Exercise 1.7 은 행렬식의 거듭제곱까지 곱한 변환 f^{[γ]_k} 에서 (1)의 등식을 보이라는 문제이다. S 와 T 에서만 확인하면 된다는 것은 p.3 에 있고, 두 행렬이 군을 생성한다는 것을 까닭으로 든다. (5)와 (6)이 그것이다."
+    note: "출처는 식 (1.3.1)에서 행렬식의 k − 1 제곱까지 곱한 변환 f^{[γ]_k} 를 정하고, Proposition 1.10 에서 (1)의 첫 등식을 진술한 뒤 그 증명을 Exercise 1.7 로 둔다. S 와 T 에서만 확인하면 된다는 것은 p.3 에 있고, 두 행렬이 군을 생성한다는 것을 까닭으로 든다. (5)와 (6)이 그것이다."
   - ref: mathlib4-modular-forms
     loc: "Mathlib/NumberTheory/ModularForms/SlashActions.lean:99 (slash_mul), 153 (slash_neg), 195 (slash_action_eq'_iff), 233 (mul_slash_SL2), 249 (div_slash_SL2); Mathlib/NumberTheory/ModularForms/LevelOne/Basic.lean:60 (slash_action_generators_SL2Z)"
     checked: original

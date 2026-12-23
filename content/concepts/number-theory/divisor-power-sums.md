@@ -11,15 +11,15 @@ summary: "자연수 r 에 대하여 n 의 양의 약수의 r제곱의 합 σ_r(n
 requires: [set, function, cartesian-product, mathematical-induction, finite-set, number-of-elements-is-unique, prime-number, divisibility, greatest-common-divisor, prime-power-divisors, squarefree-number, real-number-arithmetic, order-properties-of-reals, power-of-a-real-number, basic-limits, limit-of-sum-and-product, finite-sum-of-reals, sum-over-a-finite-set, sum-of-nonnegative-terms-over-a-set, arithmetic-function, divisor-pairs, dirichlet-convolution, multiplicative-functions-closed-under-convolution, divisor-functions, complex-field, modulus-of-complex-number, power-of-a-complex-number, complex-series, absolute-convergence-of-complex-series, absolutely-summable-complex-function]
 sources:
   - ref: stein-modular-forms
-    loc: "2.1.2절 Fourier Expansions of Eisenstein Series, Definition 2.6 (Sigma), p.15"
+    loc: "2.1.2절 Fourier Expansions of Eisenstein Series, Definition 2.6 (Sigma), p.15; 2.5절 Computing Hecke Operators, Example 2.38 의 끝, p.27"
     checked: original
-    note: "정의와 기호의 근거이다. 출처는 정수 t ≥ 0 에 대하여 σ_t(n) 을 양의 약수의 t제곱의 합으로 정하고, 예로 소수 p 에서 σ_t(p) = 1 + p^t 를 든다. 출처는 σ_0(n) 을 d(n), σ_1(n) 을 σ(n) 으로 줄인다. 이 항목은 r ≥ 1 만 다룬다."
+    note: "정의와 기호의 근거이다. 출처는 정수 t ≥ 0 에 대하여 σ_t(n) 을 양의 약수의 t제곱의 합으로 정하고, 예로 소수 p 에서 σ_t(p) = 1 + p^t 를 든다. 출처는 σ_0(n) 을 d(n), σ_1(n) 을 σ(n) 으로 줄인다. 이 항목은 r ≥ 1 만 다룬다. Example 2.38 의 끝은 2049 = 1 + 2¹¹ 이 2 의 약수의 11제곱의 합이라고 적으며, 이것은 (3)의 σ_r(p) 에서 p = 2, r = 11 인 값이다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.4절 Exercise 3.15 의 1, p.17"
+    loc: "3.4절 Exercise 3.15 의 1, p.17; 3.6절 The Ramanujan Delta Function, Theorem 3.21 의 증명, p.20"
     checked: original
-    note: "연습문제는 복소수 k 에 대한 Σ σ_k(n)qⁿ = Σ nᵏqⁿ/(1 − qⁿ) 을 보이게 하고 오른쪽을 'Lambert series' 라 부른다. (5)의 마지막 등식이 k 가 자연수인 경우이다."
+    note: "연습문제는 복소수 k 에 대한 Σ σ_k(n)qⁿ = Σ nᵏqⁿ/(1 − qⁿ) 을 보이게 하고 오른쪽을 'Lambert series' 라 부른다. (5)의 마지막 등식이 k 가 자연수인 경우이다. Theorem 3.21 의 증명은 k = 1 인 경우를 1/(1 − qⁿ) 을 등비급수로 펴서 얻는다."
   - ref: mathlib4-modular-forms
-    loc: "Mathlib/NumberTheory/ArithmeticFunction/Misc.lean:145 (sigma), 167 (sigma_apply_prime_pow), 197 (zeta_mul_pow_eq_sigma), 204 (isMultiplicative_sigma), 215 (sigma_le_pow_succ); Mathlib/NumberTheory/TsumDivisorsAntidiagonal.lean:101–126"
+    loc: "Mathlib/NumberTheory/ArithmeticFunction/Misc.lean:145 (sigma), 167 (sigma_apply_prime_pow), 197 (zeta_mul_pow_eq_sigma), 204 (isMultiplicative_sigma), 215 (sigma_le_pow_succ); Mathlib/NumberTheory/TsumDivisorsAntidiagonal.lean:79–130"
     checked: original
     note: "(3)의 곱셈성을 출처도 상수함수 1 과 r제곱 함수의 디리클레 곱이라는 것에서 얻고, (2)의 위쪽 부등식도 출처에 있다. TsumDivisorsAntidiagonal.lean 의 세 정리 summable_prod_mul_pow, tsum_prod_pow_eq_tsum_sigma, tsum_pow_div_one_sub_eq_tsum_sigma 가 (5)이고, 출처도 σ_k(n) ≤ n·nᵏ 으로 눌러 자연수의 쌍을 곱으로 나눈다."
   - ref: oi-wiki-arithmetic-functions

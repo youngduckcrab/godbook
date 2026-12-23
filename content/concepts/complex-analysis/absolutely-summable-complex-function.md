@@ -13,7 +13,7 @@ sources:
   - ref: mathlib4-modular-forms
     loc: "tsum_eisSummand_eq_tsum_sigma_mul_cexp_pow, Mathlib/NumberTheory/ModularForms/EisensteinSeries/QExpansion.lean:219–241; summable_prod_mul_pow 와 tsum_prod_pow_eq_tsum_sigma, Mathlib/NumberTheory/TsumDivisorsAntidiagonal.lean:101–119"
     checked: original
-    note: "출처는 ℤ × ℤ, ℕ+ × ℕ+ 같은 집합 위의 복소수의 합을 합의 차례 없이 다루고, 합의 순서를 바꾸거나 조각으로 나눌 때마다 합할 수 있다는 것(Summable)을 근거로 든다. 이 항목의 (4)–(6)과 (8)이 그런 자리에서 쓰는 사실이다. 정의와 증명은 출처에서 옮기지 않았고, 실숫값 함수에 대한 absolutely-summable-function 의 것을 실수부와 허수부에 써서 얻었다."
+    note: "출처는 ℤ × ℤ, ℕ+ × ℕ+ 같은 집합 위의 복소수의 합을 합의 차례 없이 다루고, 합의 순서를 바꾸거나 조각으로 나눌 때마다 합할 수 있다는 것(Summable)을 근거로 든다. 이 항목의 (4)–(6)과 (8)이 그런 자리에서 쓰는 사실이다. 정의와 증명은 출처에서 옮기지 않았고, 실숫값 함수에 대한 '절대합가능한 함수와 그 합' 항목의 것을 실수부와 허수부에 써서 얻었다."
   - ref: rose-introduction-modular-forms
     loc: "Remark 4, p.3–4"
     checked: original

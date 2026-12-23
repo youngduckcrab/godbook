@@ -13,11 +13,11 @@ sources:
   - ref: stein-modular-forms
     loc: "1.1절, 식 (1.1.1), p.1; 식 (1.1.2)의 앞뒤, p.2; 1.6절 Exercise 1.1, p.11; Solutions to Selected Exercises (1), p.191"
     checked: original
-    note: "출처는 SL₂(ℝ) 의 작용으로 적고, 도함수가 (cz + d)⁻² 이라는 것과 S, T 가 주는 두 함수를 증명 없이 적는다. (2)의 식은 출처의 이 자리에 없고, Exercise 1.1 의 풀이는 z = i 에서의 값만 계산한 뒤 위아래 반평면이 옮겨지거나 바뀐다는 논법을 쓴다."
+    note: "출처는 SL₂(ℝ) 의 작용으로 적고, 도함수가 (cz + d)⁻² 이라는 것과 S, T 가 주는 두 함수를 증명 없이 적는다. (2)의 식은 출처의 이 자리에 없고, Exercise 1.1 의 풀이는 변환이 실수축을 지키므로 위아래 반평면을 각각 지키거나 서로 맞바꾼다고 한 다음, i 에서의 값의 허수부가 양수라는 것을 계산해 앞의 경우라고 한다."
   - ref: cohen-introduction-modular-forms
-    loc: "3.1절, p.9–10"
+    loc: "3.1절, p.9–10; 3.2절, Proposition 3.8, p.13; 3.5절 Obtaining Modular Forms by Averaging, p.18"
     checked: original
-    note: "(2)의 식 Im(γz) = Im z/|cz + d|² 이 증명 없이 있다. 출처는 SL₂(ℤ) 를 'the modular group' 이라 부르면서, 제대로 말하면 이 이름은 변환들의 군의 것이어야 한다고 밝힌다. Remarks 3.2 의 2 는 (−γ)(τ) = γ(τ) 를 쓴다."
+    note: "(2)의 식 Im(γz) = Im z/|cz + d|² 이 증명 없이 있다. 출처는 SL₂(ℤ) 를 'the modular group' 이라 부르면서, 제대로 말하면 이 이름은 변환들의 군의 것이어야 한다고 밝힌다. Remarks 3.2 의 2 는 (−γ)(τ) = γ(τ) 를 쓴다. Proposition 3.8 은 T 와 S 가 주는 두 함수 τ + 1 과 −1/τ 를 적고((8)), 3.5절은 도함수가 (cτ + d)⁻² 이라는 것을 적는다((6))."
   - ref: rose-introduction-modular-forms
     loc: "1.2절과 Remark 1, p.1–2"
     checked: original
