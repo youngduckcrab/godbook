@@ -11,21 +11,25 @@ requires: [set, function, function-composition, inverse-function, injective-surj
 proof: full
 sources:
   - ref: abad-braid-group-representations
-    loc: "3.1절 The Burau representation, Proposition 3.1, p. 7, Remark 3.2, p. 8, Remark 3.5, p. 9"
+    loc: "3.1절 The Burau representation, Proposition 3.1, pp. 7–8, Remark 3.2 와 그다음 문단, p. 8, Remark 3.5, p. 9"
     checked: original
-    note: "출처의 행렬 U_i 는 (4)의 B_i 와 같다. Proposition 3.1 은 로랑 다항식환 위에서 U_i 를 직접 곱해 땋임 관계를 확인한다. 이 항목은 퀀들의 자기 분배에서 관계를 얻는다. Remark 3.2 는 t = 1 이면 치환행렬이 된다고 적는다. Remark 3.5 는 버라우 표현이 n ≤ 3 에서 단사이고 n ≥ 5 에서 단사가 아니라고 적는다. 이 항목은 단사인지에 관하여 진술하지 않는다."
+    note: "출처의 행렬 U_i 는 (4)의 B_i 와 같다. Proposition 3.1 은 로랑 다항식환 위에서 땋임 관계를 n = 3 인 경우의 행렬 곱셈으로 확인한다. 이 항목은 퀀들의 자기 분배에서 관계를 얻는다. Remark 3.2 는 t = 1 이면 치환행렬이 된다고 적고, 그다음 문단은 1차원 불변 부분공간이 있다고 적는다. (4)의 (iii)의 첫 등식은 그런 부분공간을 1 이 생성하는 것으로 보여 준다. Remark 3.5 는 버라우 표현이 n ≤ 3 에서 단사이고 n ≥ 5 에서 단사가 아니라고 적는다. 이 항목은 단사인지에 관하여 진술하지 않는다."
   - ref: birman-brendle-braids-survey
     loc: "4.2절 The Burau representation and polynomial invariants of knots, p. 46"
     checked: original
-    note: "출처도 σ_i 를 같은 2 × 2 토막을 갖는 행렬로 보낸다."
+    note: "출처도 σ_i 를 같은 2 × 2 토막을 갖는 행렬로 보낸다. t = 1 로 두면 대칭군을 거치는 표현이 되고, 버라우 표현이 1차원 표현과 n − 1 차원 표현으로 나뉜다고 적는다."
   - ref: boden-virtual-knot-groups
     loc: "3절 The reduced virtual knot group, 식 (3)–(5), pp. 11–12"
     checked: original
-    note: "출처는 가상 땋임군이 자유군에 작용하게 하고, 가상 땋임의 닫힘의 군이 생성원 x̄_i 마다 관계 x̄_i = x̄_i^β 를 갖는 표시를 갖는다고 적는다. (3)은 가상 교차점이 없는 땋임에서 같은 꼴의 표시이다."
+    note: "출처는 가상 땋임군이 자유군에 작용하게 하고, 가상 땋임의 닫힘의 가상 매듭군 VG_K 가 생성원 x̄_1, …, x̄_k, v, s 와 관계 x̄_i = x̄_i^β, [v, s] = 1 로 된 표시를 갖는다고 적는다. s = 1 이나 v = 1 로 두어 다른 두 군의 표시도 얻는다. (3)은 가상 교차점이 없는 땋임에서 같은 꼴의 표시이다."
   - ref: przytycki-trieste-look
-    loc: "1.5절 Fox 3-colorings of link diagrams, Fig. 1.14 뒤의 문단, p. 15"
+    loc: "1.5절 Fox 3-colorings of link diagrams, Remark 1.11 과 Fig. 1.14, pp. 14–15; 2절의 ABF-coloring 에 관한 문단과 Fig. 2.13, p. 33"
     checked: original
-    note: "출처는 꼭대기의 세 색을 정하면 다이어그램을 내려가며 호의 색이 하나로 정해진다는 것을 땋임에 빗대어 적는다. (2)의 증명도 같은 생각이고, 폭스 3-색칠 대신 아무 퀀들에서 한다."
+    note: "출처는 최대점들의 색을 정하면 다이어그램을 내려가며 호의 색이 하나로 정해진다는 것을 땋임에 빗대어 적는다. (2)의 증명도 같은 생각이고, 폭스 3-색칠 대신 아무 퀀들에서 한다. p.33 은 교차점의 관계가 c = (1 − t)a + tb 인 색칠을 'Alexander-Burau-Fox colorings'라 한다. (4)는 이 관계를 갖는 퀀들의 색칠을 버라우 행렬로 적는다."
+  - ref: przytycki-3-coloring
+    loc: "Corollary 3.15 (i)과 각주 12, p. 21"
+    checked: original
+    note: "출처는 교차점마다 관계 (1 − t^ε)y_i + t^ε y_k − y_j = 0 을 두는 가군을 적고, 각주 12에서 이것을 버라우 표현의 비르팅거 꼴 서술로 볼 수 있다고 적는다. (4)의 (ii)는 닫힌 땋임에서 이 관계들과 버라우 행렬을 잇는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

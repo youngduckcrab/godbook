@@ -14,6 +14,10 @@ sources:
     loc: "4.7절 Additional representations of Bn, 식 (20), p. 58; 5.7절 Other solutions to the word problem 의 넷째 방법, p. 76"
     checked: original
     note: "출처는 식 (20)에서 σ_i 가 x_i 를 x_{i+1} 로, x_{i+1} 을 x_{i+1}^{-1}x_i x_{i+1} 로 보내는 식을 적는다. 이 식은 x_1 x_2 ⋯ x_n 을 보존한다. 이 항목의 σ_i 는 x_i 를 x_i^{-1}x_{i+1}x_i 로, x_{i+1} 을 x_i 로 보내고 x_n ⋯ x_1 을 보존한다. 두 식은 관례가 다르다. 출처는 이 작용이 단사라고 적고(p.58, p.76) 증명은 다른 문헌에 맡긴다. 이 항목은 단사라는 것을 진술하지 않는다."
+  - ref: boden-virtual-knot-groups
+    loc: "3절 The reduced virtual knot group, 식 (3)–(5), pp. 11–12"
+    checked: original
+    note: "출처는 가상 땋임군이 생성원이 k + 2 개인 자유군에 자기동형으로 작용하게 한다. 식 (4)에서 v = 1 로 두면 σ_i 는 x̄_i 를 x̄_{i+1} 로, x̄_{i+1} 을 x̄_{i+1}^{-1}x̄_i x̄_{i+1} 로 보내므로 Birman–Brendle 의 식 (20)과 같다. 식 (5)의 관계 x̄_i = x̄_i^β 는 (7)의 P_β 의 관계와 같은 꼴이다. 출처의 표시에는 생성원 v, s 와 관계 [v, s] = 1 이 더 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

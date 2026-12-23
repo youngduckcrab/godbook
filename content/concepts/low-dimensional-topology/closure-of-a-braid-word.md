@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처는 땋임의 가닥을 이어 연환을 만드는 조작을 'closure of a braid'라 하고 그림으로 보인다. 방향은 가닥이 아래로 흐른다고 정한다. 이 항목은 그림 대신 자리와 차례로 다음 통과를 정한다. (1)–(5)의 진술은 이 쪽에 없다."
   - ref: birman-brendle-braids-survey
-    loc: "2.1절 Closed braids, Figure 3, pp. 12–13"
+    loc: "2.1절 Closed braids, Figure 3, pp. 12–13; 4.3절의 Example 4.1, p. 49"
     checked: original
-    note: "출처는 땋임의 평면 그림에서 끝을 이어 붙이고 모든 가닥이 축을 시계 반대 방향으로 돌도록 방향을 준다. 결과를 'closure of X'라 하고 b(X) 로 쓴다. 이 항목의 기호는 clos 이다."
+    note: "출처는 땋임의 평면 그림에서 끝을 이어 붙이고 모든 가닥이 축을 시계 반대 방향으로 돌도록 방향을 준다. 결과를 'closure of X'라 하고 b(X) 로 쓴다. 이 항목의 기호는 clos 이다. Example 4.1 은 σ_1^3 의 닫힘이 오른손 세잎매듭이고 3가닥 땋임 σ_1σ_2^{-1}σ_1σ_2^{-1} 의 닫힘이 8자매듭이라고 적는다. 앞의 것은 (6)의 (i)의 예이고, (6)의 (ii)의 낱말은 뒤의 것의 부호를 모두 바꾼 것이다."
   - ref: przytycki-graphs-and-links
-    loc: "V장 6절, Corollary V.6.8, p. 82; 각주 27, p. 96"
+    loc: "V장 6절 Coefficients of Jones-Conway polynomial, Corollary V.6.8, p. 82; 각주 27, p. 96"
     checked: original
     note: "출처는 가닥이 k 개인 닫힌 땋임의 다이어그램에 사이페르트 원이 정확히 k 개라는 것을 써서 땋임 지표의 아래 한계를 적는다. 각주 27은 양의 땋임의 교차점을 옛 문헌은 음으로, 이 책은 양으로 정한다고 적는다. 이 항목도 σ_i 의 교차점을 양으로 정한다."
 status: reviewed

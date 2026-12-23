@@ -11,13 +11,21 @@ requires: [set, function, injective-surjective-bijective, prime-number, well-ord
 proof: full
 sources:
   - ref: mustapha-torus-knot-group
-    loc: "Definition 3.0.3, p. 16; Theorem 3.1.9, p. 24; Proposition 3.2.1, p. 24; Theorem 3.2.4, p. 26; Example 3.3.4, p. 30"
+    loc: "Proposition 3.0.2, Definition 3.0.3, p. 16; Theorem 3.1.9, p. 24; Proposition 3.2.1, p. 24; Theorem 3.2.4, p. 26; Example 3.3.4, p. 30"
     checked: original
-    note: "출처는 토러스 매듭을 원환면 위에 놓인 공간의 매듭으로 정의하고(Def 3.0.3), 여공간을 두 속찬 원환면으로 나누어 판 카펜 정리로 군 ⟨a, b | a^m = b^n⟩ 을 얻는다(Thm 3.1.9). 이 항목은 땋임의 닫힘이라는 다이어그램으로 정의하고 다이어그램의 군을 셈한다. 두 정의가 같은 매듭을 준다는 것은 증명하지 않는다. (4)의 표시는 출처의 것과 같은 꼴이다. Prop 3.2.1 은 두 수 가운데 하나가 1 이면 군이 무한 순환군이라는 것, Thm 3.2.4 는 두 수가 1 보다 클 때 군이 두 수를 정한다는 것이다. 출처도 Ex 3.3.4 에서 세잎매듭의 군을 교차점의 관계로 셈해 ⟨a, b | a^2 = b^3⟩ 과 견준다."
+    note: "출처는 토러스 매듭을 원환면 위에 놓인 공간의 매듭으로 정의하고(Def 3.0.3), 3차원 구면에서 매듭의 여집합을 2차원 복합체로 변형 수축한 뒤 판 카펜 정리로 군 ⟨a, b | a^m = b^n⟩ 을 얻는다(Thm 3.1.9). 이 항목은 땋임의 닫힘이라는 다이어그램으로 정의하고 다이어그램의 군을 셈한다. 두 정의가 같은 매듭을 준다는 것은 증명하지 않는다. (4)의 표시는 출처의 것과 같은 꼴이다. Prop 3.0.2 는 z 를 (z^m, z^n) 으로 보내는 함수가 매장인 것은 정확히 gcd(m, n) = 1 일 때라는 것이고, (1)의 매듭 다이어그램일 조건과 같은 조건이다. Prop 3.2.1 은 두 수 가운데 하나가 1 이면 군이 무한 순환군이라는 것, Thm 3.2.4 는 두 수가 1 보다 클 때 군이 두 수를 정한다는 것이다. 출처도 Ex 3.3.4 에서 세잎매듭의 군을 교차점의 관계로 셈해 ⟨a, b | a^2 = b^3⟩ 과 견준다."
   - ref: przytycki-graphs-and-links
     loc: "V장 3절, Theorem V.3.18 (b), p. 50; V장의 각주 28, p. 96"
     checked: original
     note: "출처는 양의 (2, k) 토러스 연환을 T_{2,k} 로 적고 그 존스 다항식의 식을 적는다. (3)에서 이것은 이 강의의 T_k 이다. 각주 28은 (p, q) 토러스 매듭을 푸는 데 필요한 교차점 바꾸기의 최소 횟수가 (p − 1)(q − 1)/2 이라고 적는다. 이 항목은 그 사실을 다루지 않는다."
+  - ref: birman-brendle-braids-survey
+    loc: "3.3절 Braids and contact structures 의 Theorem 11 의 증명, p. 43; 4.3절의 Example 4.1, p. 49"
+    checked: original
+    note: "출처는 2가닥이나 1가닥 땋임으로 나타낼 수 있는 매듭은 (2, n) 꼴의 토러스 매듭이거나 자명한 매듭이라고 적고, σ_1^3 의 닫힘을 오른손 세잎매듭이라 한다. 뒤의 것은 (3)의 m = 3 인 경우이다."
+  - ref: moller-fundamental-group-covering-spaces
+    loc: "4.1절 Fundamental groups of knot and link complements 의 G_{mn} 에 관한 문단, p. 14"
+    checked: original
+    note: "출처는 3차원 구면을 두 속찬 원환면으로 나누어 (m, n) 토러스 매듭의 군 ⟨a, b | a^m = b^n⟩ 을 얻고, 중심으로 나눈 군에서 집합 {m, n} 을 되찾아 매듭이 무한히 많다고 적는다(Corollary 4.13). (4)와 (5)의 (ii)에 해당하고, 이 항목은 다이어그램의 군에서 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
