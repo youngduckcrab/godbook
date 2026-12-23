@@ -25,6 +25,7 @@
 ## 용어
 
 - 스털링 공식과 드무아브르–라플라스 정리의 용어: **월리스 적분**(`wallis-integrals`), **월리스 곱**(`wallis-product`), **스털링 수열**(`stirling-sequence`), **스털링 공식**·**로빈스의 어림**(`stirling-formula`), **가우스 적분**(`gaussian-integral`, 기호 없음), **표준정규 밀도함수**(`standard-normal-density`), **표준정규 누적함수**(`standard-normal-cumulative-function`), **최빈값**(`mode-of-binomial-distribution`), **드무아브르–라플라스 국소 극한 정리**(`local-de-moivre-laplace-theorem`), **드무아브르–라플라스 정리**(`de-moivre-laplace-theorem`), **반 칸 보정한 정규 근사값**(`normal-approximation-examples`, 그 항목 안의 이름). "∼"(점근적으로 같다), 큰 O, **"정규분포"·"중심극한정리"·연속 확률변수라는 이름은 두지 않는다**(중심극한정리는 다음 강의 '중심극한정리'의 것이다) — 극한은 lim a_n/b_n = 1 꼴과 상수를 밝힌 부등식으로 진술하고, 확률은 늘 이산 확률공간 위의 이항분포 b_{n,p} 의 합이다. 같은 낱말의 여러 뜻: "드무아브르–라플라스 정리"는 복소수 강의의 **드무아브르 공식**과 다른 정리이다. "최빈값"은 이 강의에만 있다. "밀도함수"는 연속 확률변수의 밀도가 아니라 φ 라는 함수 하나의 이름이다. "누적함수"는 이산 확률의 분포 m_X 의 누적과 이어 주지 않는다(Φ 는 적분으로 정의한다. 확률변수의 **누적분포함수** F_X 는 중심극한정리의 것이고 Φ 는 어느 이산 확률변수의 F_X 도 아니다). "월리스 곱"은 극한의 이름이고 w_n 은 유한 곱이다.
+- **글자 W 의 다른 뜻**: 월리스 적분 W_n, 정보이론의 채널 W 와 W^n, 램지 강의의 판데르바르던 수 \operatorname{W}(r, k) 는 서로 다르다(`information-theory-intro.md`, `ramsey-and-probabilistic-method.md`).
 
 ## 증명되어 번호로 인용하는 것
 

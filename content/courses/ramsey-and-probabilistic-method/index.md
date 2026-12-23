@@ -5,7 +5,7 @@ summary: 두 색과 여러 색의 램지 수, ℕ 의 무한 램지 정리와 �
 level: undergrad
 order: 45
 track: 대수
-requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, abstract-algebra, group-actions-and-sylow, number-theory-2, polynomials-fields-and-galois, riemann-integral, series-and-power-series, improper-integrals, topology-intro, set-theory-size-order-choice, combinatorics-and-graphs, analytic-number-theory-intro, discrete-probability, lebesgue-integration, central-limit-theorem, representation-theory-of-finite-groups, convexity-and-linear-programming]
+requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, abstract-algebra, group-actions-and-sylow, number-theory-2, polynomials-fields-and-galois, riemann-integral, series-and-power-series, improper-integrals, topology-intro, set-theory-size-order-choice, combinatorics-and-graphs, analytic-number-theory-intro, discrete-probability, lebesgue-integration, central-limit-theorem, representation-theory-of-finite-groups, convexity-and-linear-programming]
 status: in-progress
 planned_units: []
 ---
