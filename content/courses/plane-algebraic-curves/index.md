@@ -5,10 +5,9 @@ summary: 두 다항식이 공통인수를 갖는지 알아보는 종결식에서
 level: undergrad
 order: 47
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, linear-algebra-4, combinatorics-and-graphs, coding-theory, complex-numbers, complex-linear-algebra, modules-over-euclidean-domains, groebner-bases, quadratic-forms-and-hasse-minkowski, elliptic-curves-intro]
+requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, linear-algebra-2, linear-algebra-4, multivariable-analysis, combinatorics-and-graphs, coding-theory, complex-numbers, complex-linear-algebra, modules-over-euclidean-domains, groebner-bases, quadratic-forms-and-hasse-minkowski, elliptic-curves-intro]
 status: in-progress
 planned_units:
-  - 동차다항식과 대수곡선
   - 이차곡선
   - 교점의 중복도
   - 베주 정리
