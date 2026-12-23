@@ -15,6 +15,22 @@ const sources = new Set(loadSources().map((s) => s.id));
 const courses = loadCourses();
 const ids = new Map();
 
+// 출처 yaml 은 스키마(src/content.config.ts)가 빌드에서야 걸러 내므로 여기서 미리 본다.
+const SRC_KEYS = new Set(['type', 'authors', 'title', 'edition', 'year', 'publisher', 'journal', 'url', 'doi', 'arxiv', 'isbn', 'access', 'license', 'note']);
+for (const { file, data } of loadSources()) {
+  const d = data ?? {};
+  if (!['book', 'paper', 'lecture-notes', 'web', 'thesis'].includes(d.type)) err(file, `type '${d.type}' 은 book, paper, lecture-notes, web, thesis 가운데 하나여야 한다`);
+  if (!Array.isArray(d.authors) || !d.authors.length || d.authors.some((a) => typeof a !== 'string')) err(file, 'authors 는 문자열의 목록이어야 한다');
+  if (typeof d.title !== 'string') err(file, 'title 이 문자열이 아니다');
+  if (!Number.isInteger(d.year)) err(file, 'year 가 정수가 아니다');
+  if (!/^https?:\/\//.test(d.url ?? '')) err(file, 'url 이 없다');
+  if (!['open', 'closed'].includes(d.access)) err(file, 'access 는 open 이나 closed 여야 한다');
+  for (const [k, v] of Object.entries(d)) {
+    if (!SRC_KEYS.has(k)) err(file, `모르는 필드 '${k}'`);
+    else if (!['authors', 'year'].includes(k) && typeof v !== 'string') err(file, `${k} 가 문자열이 아니다(따옴표로 감싼다)`);
+  }
+}
+
 for (const c of concepts) {
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(c.id)) err(c.file, 'ID(파일 이름)는 영문 소문자, 숫자, 하이픈만 쓴다');
   if (ids.has(c.id)) err(c.file, `ID가 ${ids.get(c.id).file} 와 겹친다`);
