@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: grinberg-introduction-to-graph-theory
-    loc: "7.1. Definition and the Caro–Wei theorem, Theorem 7.1.4, p. 320; Example 7.1.5, p. 321; 첫 증명 p. 321–324; Remark 7.1.6, p. 324; 둘째 증명 p. 325–326; Remark 7.1.7 과 Exercise 7.1, p. 326; 7.2. A weaker (but simpler) lower bound, Corollary 7.2.1, p. 326; Lemma 7.2.2, p. 327; 7.3. A proof of Turan's theorem, p. 329–330"
+    loc: "7.1. Definition and the Caro–Wei theorem, Theorem 7.1.4, p. 320; Example 7.1.5, p. 321; 첫 증명 p. 321–324; Remark 7.1.6, p. 324; 둘째 증명 p. 325–326; Remark 7.1.7 과 Exercise 7.1, p. 326; 7.2. A weaker (but simpler) lower bound, Corollary 7.2.1, p. 326, 증명 p. 328; Lemma 7.2.2, p. 327, 증명 p. 327–328; 7.3. A proof of Turan's theorem, p. 329–330"
     checked: original
-    note: "Theorem 7.1.4 가 (1)이고 Corollary 7.2.1 이 (2)의 나눗셈 꼴이다. 첫 증명은 꼭짓점을 늘어놓은 열마다 이웃보다 먼저 나오는 꼭짓점을 모으고 그 크기의 평균을 구하며, Remark 7.1.6 은 그것을 확률의 말로 바꾸는 법을 적는다. 이 항목은 그 확률의 꼴이다. v 가 이웃보다 먼저 나올 확률을 출처는 v 를 첫 이웃과 맞바꾸는 함수로 세고, 이 항목은 가장 먼저 나오는 원소에 따라 순서 전체를 나누어 조각들의 크기가 같음을 보인다. (2)는 출처처럼 (1)에서 이끌어 낸다. 그때 쓰는 역수의 합의 어림(Lemma 7.2.2)을 출처는 옌센, 코시–슈바르츠 등 여러 길로 보이고, 이 항목은 항마다의 일차식 어림으로 보인다. 7.3절은 (2)를 여그래프에 써서 투란 정리를 얻는데, (3)이 그 계산이다."
+    note: "Theorem 7.1.4 가 (1)이고 Corollary 7.2.1 이 (2)의 나눗셈 꼴이다. 첫 증명은 꼭짓점을 늘어놓은 열마다 이웃보다 먼저 나오는 꼭짓점을 모으고 그 크기를 모든 열에 걸쳐 더하며, Remark 7.1.6 은 그것을 확률의 말로 바꾸는 법을 적는다. 이 항목은 그 확률의 꼴이다. v 가 이웃보다 먼저 나올 확률을 출처는 v 를 첫 이웃과 맞바꾸는 함수로 세고, 이 항목은 가장 먼저 나오는 원소에 따라 순서 전체를 나누어 조각들의 크기가 같음을 보인다. (2)는 출처처럼 (1)에서 이끌어 낸다. 그때 쓰는 역수의 합의 어림(Lemma 7.2.2)을 출처는 옌센, 코시–슈바르츠 등 여러 길로 보이고, 이 항목은 항마다의 일차식 어림으로 보인다. 7.3절은 (2)를 여그래프에 써서 투란 정리를 얻는데, (3)이 그 계산이다. 둘째 증명은 차수가 가장 작은 꼭짓점을 고르고 그것과 이웃을 지우는 귀납이다. Example 7.1.5 는 정리가 주는 크기가 2 인데 실제로는 크기 3 인 안정집합이 있는 그래프이고, 반례 '어림이 참값보다 작은 그래프'가 같은 현상이다. Exercise 7.1 은 차수가 모두 1 이상일 때 분자를 2 로 바꾼 합 이상의 크기로 유도 부분그래프가 숲인 집합을 묻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

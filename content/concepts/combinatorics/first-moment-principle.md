@@ -17,7 +17,7 @@ sources:
   - ref: edmonds-paulson-lovasz-local-lemma
     loc: "4.3절, Theorem 4.1 (Union Bound), p. 7; 6절, Definition 6.1, p. 10; 6.2절 Property B: Uniform Hypergraphs, Theorem 6.2, p. 11"
     checked: original
-    note: "Theorem 4.1 의 앞 문장은 합집합의 확률이 확률의 합 이하라는 것이다. 뒤의 보조정리 Union-bound-avoid-fun 은 합이 1 보다 작으면 어느 사건도 일어나지 않을 확률이 0 보다 크다는 것이고, Union-bound-obtain-fun 은 어느 사건에도 들지 않는 원소를 얻는 꼴이다. (3)이 그 진술이다. Theorem 6.2 의 (i)은 (5)와 같은 정리를 모든 변의 크기가 n 인 초그래프로 진술한다. 이 항목은 유한집합의 부분집합의 모임으로 적는다. 출처는 이 정리를 에르되시가 1963년에 제안했다고 적고, 자명한 초그래프를 빼는 가정이 원래의 진술에서 빠져 있었다고 말한다. (5)는 ℰ 가 공집합인 경우와 k = 1 인 경우를 포함해 증명한다."
+    note: "Theorem 4.1 의 앞 문장은 합집합의 확률이 확률의 합 이하라는 것이다. 뒤의 보조정리 Union-bound-avoid-fun 은 합이 1 보다 작으면 어느 사건도 일어나지 않을 확률이 0 보다 크다는 것이고, Union-bound-obtain-fun 은 어느 사건에도 들지 않는 원소를 얻는 꼴이다. (3)이 그 진술이다. Theorem 6.2 의 (i)은 (5)와 같은 정리를 모든 변의 크기가 n 인 초그래프로 진술하고, 꼭짓점을 두 색으로 무작위로 칠해 변마다 한 색일 확률을 더한 합이 1 보다 작다는 것에서 얻는다. 이 항목은 유한집합의 부분집합의 모임으로 적는다. 출처는 이 정리를 에르되시가 1963년에 제안했다고 적고, 자명한 초그래프를 빼는 가정이 원래의 진술에서 빠져 있었다고 말한다. (5)는 ℰ 가 공집합인 경우와 k = 1 인 경우를 포함해 증명한다."
   - ref: grinberg-introduction-to-graph-theory
     loc: "7.1. Definition and the Caro–Wei theorem, Remark 7.1.6, p. 324"
     checked: original

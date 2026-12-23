@@ -13,7 +13,7 @@ sources:
   - ref: mathlib4-ramsey-and-extremal
     loc: "HalesJewett.lean:34–37 (머리말), 461–489 (exists_mono_homothetic_copy)"
     checked: original
-    note: "출처는 가환 모노이드 M 의 유한 부분집합 S 에 대하여 a > 0 인 자연수 a 와 M 의 원소 b 가 있어 모든 s ∈ S 에서 a·s + b 의 색이 같다고 진술한다. (2)는 이것을 ℤ^d 에 쓴 것이고 증명의 길도 같다. 출처의 a, b 가 이 사이트의 λ, p 이다. 출처는 S 가 공집합인 경우도 허락한다. (1)의 유한한 꼴은 같은 증명에서 좌표의 합으로 나오는 점만 모은 것이고 이 사이트가 진술로 적었다. 출처는 이 정리를 판데르바르던 정리의 일반화라고 부르고 갈라이라는 이름은 쓰지 않는다."
+    note: "출처는 가환 모노이드 M 의 유한 부분집합 S 에 대하여 a > 0 인 자연수 a 와 M 의 원소 b 가 있어 모든 s ∈ S 에서 a·s + b 의 색이 같다고 진술한다. (2)는 이것을 ℤ^d 에 쓴 것이고 증명의 길도 같다. 출처의 a, b 가 이 사이트의 λ, p 이다. 출처는 S 가 공집합인 경우도 허락한다. (1)의 유한한 꼴은 같은 증명에서 좌표의 합으로 나오는 점만 모은 것이고 이 사이트가 진술로 적었다. 출처 머리말 54–55행은 유한한 꼴을 앞으로 할 일로 적는다. 출처는 이 정리를 판데르바르던 정리의 일반화라고 부르고 갈라이라는 이름은 쓰지 않는다."
   - ref: conlon-fox-sudakov-graph-ramsey-theory
     loc: "3.6.2 Cliques of fixed order type, p.38"
     checked: original

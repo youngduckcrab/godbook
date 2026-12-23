@@ -10,9 +10,9 @@ summary: 유한집합 A 의 원소를 n 개 늘어놓은 열 가운데, 정해�
 requires: [set, subset, set-operations, function, image-and-preimage, injective-surjective-bijective, recursion-theorem, finite-set, adding-or-removing-an-element, number-of-elements-is-unique, image-of-finite-set, well-ordering-principle, even-and-odd, prime-power-divisors, sum-over-a-finite-set, number-of-functions]
 sources:
   - ref: mathlib4-ramsey-and-extremal
-    loc: "HalesJewett.lean:18–28 (머리말의 설명), 166–187 (Line), 190–195 (직선을 함수로 보기), 199–206 (Line.coe_injective), 208–210 (Line.IsMono), 241–244 (Line.diagonal), 286–305 (Line.map, vertical, horizontal, prod), 307–338 (그 값)"
+    loc: "HalesJewett.lean:18–28 (머리말의 설명), 166–185 (Line), 190–196 (직선을 함수로 보기), 199–206 (Line.coe_injective), 208–210 (Line.IsMono), 241–244 (Line.diagonal), 286–305 (Line.map, vertical, horizontal, prod), 307–338 (그 값)"
     checked: original
-    note: "출처는 직선을 자리마다 A 의 원소이거나 none 인 낱말 idxFun 으로 나타내고, none 인 자리가 적어도 하나 있을 것을 요구한다. 이 사이트는 none 인 자리의 집합 I 와 나머지 자리의 값 v 의 쌍으로 적었고, 직선을 그 쌍이 아니라 쌍이 정하는 함수로 정의했다. 출처의 직선은 낱말 자체이므로, 출처가 176행에 적는 대로 원소가 하나인 알파벳에서는 서로 다른 직선이 같은 함수를 준다. 이 사이트의 정의에서는 그때 직선이 하나뿐이다((2)). (1)의 유일성은 출처의 coe_injective 이고, (3)은 diagonal, (4)는 map 을 포함함수에 쓴 것, (5)의 셋은 horizontal, vertical, prod 이다. 출처는 두 자리 집합의 서로소인 합 위에서 이어 붙이고, 이 사이트는 자리의 번호를 n 만큼 옮긴다. 출처는 알파벳이 공집합인 경우도 허락한다. 확인 질문 '표에서 뽑은 직선의 자리'의 꼴 (a, ∗, ∗, b, ∗) 는 출처 머리말 23행의 예 { (a, x, x, b, x) | x : α } 와 같다."
+    note: "출처는 직선을 자리마다 A 의 원소이거나 none 인 낱말 idxFun 으로 나타내고, none 인 자리가 적어도 하나 있을 것을 요구한다. 이 사이트는 none 인 자리의 집합 I 와 나머지 자리의 값 v 의 쌍으로 적었고, 직선을 그 쌍이 아니라 쌍이 정하는 함수로 정의했다. 출처의 직선은 낱말 자체이므로, 출처가 176행에 적는 대로 원소가 하나인 알파벳에서는 서로 다른 직선이 같은 함수를 줄 수 있다. 이 사이트의 정의에서는 그때 직선이 하나뿐이다((2)). (1)의 유일성은 출처의 coe_injective 이고, (3)은 diagonal, (4)는 map 을 포함함수에 쓴 것, (5)의 셋은 horizontal, vertical, prod 이다. 출처는 두 자리 집합의 서로소인 합 위에서 이어 붙이고, 이 사이트는 자리의 번호를 n 만큼 옮긴다. 출처는 알파벳이 공집합인 경우도 허락한다. 확인 질문 '표에서 뽑은 직선의 자리'의 꼴 (a, ∗, ∗, b, ∗) 는 출처 머리말 23행의 예 { (a, x, x, b, x) | x : α } 와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

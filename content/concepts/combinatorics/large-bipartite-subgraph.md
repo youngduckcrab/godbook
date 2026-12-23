@@ -11,7 +11,7 @@ requires: [set, subset, set-operations, power-set, function, injective-surjectiv
 proof: full
 sources:
   - ref: grinberg-introduction-to-graph-theory
-    loc: "6장, Exercise 6.11, p. 318"
+    loc: "6.7. Further exercises, Exercise 6.11, p. 318"
     checked: original
     note: "출처의 연습문제는 꼭짓점마다 이웃의 절반 이하만 자기와 같은 색인 두 색칠이 있다는 것이다. 그런 색칠에서 꼭짓점마다 이웃의 절반 이상이 다른 색이므로, 차수를 모두 더하면 두 색을 잇는 변이 변의 절반 이상이라는 (1)의 앞부분이 나온다. 힌트는 아무 색칠에서 시작해 조금씩 고치라는 것이고, 확인 질문 '꼭짓점을 하나씩 옮기기'가 그 생각이다. 이 항목의 증명은 기댓값을 쓰는 다른 길이며 이 사이트가 썼다."
 status: reviewed

@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, even-and-odd, prime-number, well-orderin
 proof: full
 sources:
   - ref: grinberg-introduction-to-graph-theory
-    loc: "2.4.2 Mantel's theorem, Theorem 2.4.6 과 Example 2.4.7, p. 22, 증명 pp. 22–23, 증명 뒤의 문단 pp. 23–24; Theorem 2.4.8 과 Exercise 2.3, p. 24; Remark 2.4.9 와 Exercise 2.4, p. 25"
+    loc: "2.3 A first fact: The Ramsey number R(3, 3) = 6, Definition 2.3.2, p. 15, Example 2.3.3 (c), p. 16; 2.4.2 Mantel's theorem, Theorem 2.4.6 과 Example 2.4.7, p. 22, 증명 pp. 22–23, 증명 뒤의 문단 pp. 23–24; Theorem 2.4.8 과 Exercise 2.3, p. 24; Remark 2.4.9, Exercise 2.4, Remark 2.4.10, p. 25"
     checked: original
-    note: "Theorem 2.4.6 은 변이 n²/4 개보다 많으면 삼각형이 있다는 대우 꼴이다. 출처의 증명도 꼭짓점의 개수에 대한 강한 귀납이고, 변 vw 를 잡아 변을 세 색으로 나눈다: vw 하나, v 와 w 가운데 하나만 품는 변 많아야 n − 2 개, 나머지 변. 이 항목은 같은 셈을 두 끝의 차수의 합이 n 이하라는 (1)과 꼭짓점을 지운 그래프의 변의 개수로 적는다. 출처의 귀납 단계는 꼭짓점이 n − 2 개인 그래프를 쓰는데 n = 2 인 경우를 따로 말하지 않는다. 이 항목은 n = 1 과 n = 2 를 기초 단계로 둔다. pp. 23–24 는 n 이 짝수이면 홀짝이 다른 두 수를 이은 그래프가 등호를 만족하고, 홀수이면 변이 (n² − 1)/4 개라고 적는다((3)). Example 2.4.7 은 꼭짓점 여섯, 변 아홉인 그래프이다. Exercise 2.4 의 힌트는 변 vw 를 품는 삼각형이 deg v + deg w − n 개 이상이라는 것이고, 삼각형이 없으면 (1)의 부등식이 된다. Exercise 2.3 은 모든 변을 변이나 삼각형 n²/4 개 이하로 덮을 수 있다는 것이고, Remark 2.4.9 는 그것이 만텔 정리를 품는다고 적는다."
+    note: "Definition 2.3.2 (a)는 삼각형을 서로 인접한 세 꼭짓점의 집합으로 정의하고, 이 항목의 정의도 같다. Example 2.3.3 (c)는 예시 '꼭짓점 다섯을 차례로 이은 그래프'와 같은 그래프이고, 출처는 삼각형도 서로 인접하지 않은 세 꼭짓점도 없다는 것을 말하려고 든다. Theorem 2.4.6 은 변이 n²/4 개보다 많으면 삼각형이 있다는 대우 꼴이다. 출처의 증명도 꼭짓점의 개수에 대한 강한 귀납이고, 변 vw 를 잡아 변을 세 색으로 나눈다: vw 하나, v 와 w 가운데 하나만 품는 변 많아야 n − 2 개, 나머지 변. 이 항목은 같은 셈을 두 끝의 차수의 합이 n 이하라는 (1)과 꼭짓점을 지운 그래프의 변의 개수로 적는다. 출처의 귀납 단계는 꼭짓점이 n − 2 개인 그래프를 쓰는데 n = 2 인 경우를 따로 말하지 않는다. 이 항목은 n = 1 과 n = 2 를 기초 단계로 둔다. pp. 23–24 는 n 이 짝수이면 홀짝이 다른 두 수를 이은 그래프가 등호를 만족하고, 홀수이면 변이 (n² − 1)/4 개라고 적는다((3)). Example 2.4.7 은 꼭짓점 여섯, 변 아홉인 그래프이고, 홀짝이 다른 두 수를 이은 것이라 (3)에서 m = 3 인 경우이다. Exercise 2.4 의 힌트는 변 vw 를 품는 삼각형이 deg v + deg w − n 개 이상이라는 것이고, 삼각형이 없으면 (1)의 부등식이 된다. Exercise 2.3 은 모든 변을 변이나 삼각형 n²/4 개 이하로 덮을 수 있다는 것이고, Remark 2.4.9 는 그것이 만텔 정리를 품는다고 적는다. Remark 2.4.10 은 Exercise 2.4 를 문–모저 부등식(Moon–Moser inequality)이라 부르고 그것에서도 만텔 정리가 나온다고 적는다."
   - ref: mathlib4-ramsey-and-extremal
     loc: "turanNumber_two, Turan.lean:406–410"
     checked: original

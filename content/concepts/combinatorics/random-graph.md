@@ -10,13 +10,13 @@ summary: "꼭짓점 집합 {1, …, n} 의 쌍마다 확률 p 로 변을 넣는 
 requires: [set, subset, set-operations, power-set, function, injective-surjective-bijective, mathematical-induction, number-of-elements-is-unique, disjoint-union-count, real-number-arithmetic, order-properties-of-reals, power-of-a-real-number, finite-product-of-reals, sum-over-a-finite-set, binomial-coefficient, number-of-functions, number-of-subsets-of-given-size, graph, degree-and-handshake-lemma, graph-homogeneous-set, discrete-probability-space, uniform-distribution, properties-of-probability, mutually-independent-events, random-variable-and-its-distribution, joint-distribution, independent-random-variables, binomial-distribution]
 sources:
   - ref: keller-trotter-applied-combinatorics
-    loc: "Applying Probability to Ramsey Theory, source/s_ramsey_probability.ptx:37–48; The Probabilistic Method, source/s_ramsey_girth.ptx:22–33; Exercises, source/s_ramsey_exercises.ptx:2–12"
+    loc: "Applying Probability to Ramsey Theory, source/s_ramsey_probability.ptx:37–48; The Probabilistic Method, source/s_ramsey_girth.ptx:22–33; Exercises, source/s_ramsey_exercises.ptx:2–12, 23–27"
     checked: original
-    note: "s_ramsey_probability.ptx:37 은 결과가 꼭짓점 집합 {1, …, t} 위의 그래프인 확률공간에서 쌍마다 변이 확률 1/2 로 있고 서로 다른 쌍의 사건이 독립이라고 말로 적는다. s_ramsey_girth.ptx:22 는 확률이 n 에 따라 정해지는 p 인 경우이다. 이 항목은 표본공간을 변 집합 전체의 집합으로 두고 그 식을 정의로 삼아, 출처가 말로 적은 독립을 (2)와 (4)로 증명한다. s_ramsey_girth.ptx:30 의 (1−p)^{C(s,2)} 은 (3)의 마지막 문장이 주는 확률이다."
+    note: "s_ramsey_probability.ptx:37 은 결과가 꼭짓점 집합 {1, …, t} 위의 그래프인 확률공간에서 쌍마다 변이 확률 1/2 로 있고 서로 다른 쌍의 사건이 독립이라고 말로 적는다. s_ramsey_girth.ptx:22 는 확률이 n 에 따라 정해지는 p 인 경우이다. 이 항목은 표본공간을 변 집합 전체의 집합으로 두고 그 식을 정의로 삼아, 출처가 말로 적은 독립을 (2)와 (4)로 증명한다. s_ramsey_girth.ptx:30 의 (1−p)^{C(s,2)} 은 (3)의 마지막 문장이 주는 확률이다. 연습문제 2–12 는 변의 확률이 1/2 인 무작위 그래프에서 같은 크기의 서로 인접한 집합과 안정집합의 개수를 묻고, 23–27 은 변의 확률이 10 log n/n 일 때와 log n/(10n) 일 때 이웃이 없는 꼭짓점이 있는지를 묻는다. 확인 질문 '이웃이 없는 꼭짓점'이 꼭짓점 하나에 대한 그 확률이다."
   - ref: afp-ramsey-and-random-graphs
-    loc: "thys/Girth_Chromatic/Girth_Chromatic.thy:39–102"
+    loc: "thys/Girth_Chromatic/Girth_Chromatic.thy:33–48 (edge_space, P), 81–85 (prob_space_P), 103–130 (cylinder_prob)"
     checked: original
-    note: "같은 정의이다. 48 줄은 변 집합 전체의 집합 위에서 s 의 무게를 p^card s · (1−p)^card(S_edges − s) 로 둔다. 102 줄의 보조정리 cylinder_prob 은 (3)과 같은 진술이다. 출처의 증명은 두 집합을 뺀 나머지 쌍 위의 합이 1 이라는 것을 쓰고, 이 항목은 그 계산을 (나)와 (다)로 나누어 (4)에도 쓴다."
+    note: "같은 정의이다. 48행은 변 집합 전체의 집합 위에서 s 의 무게를 p^card s · (1−p)^card(S_edges − s) 로 둔다. 104행의 보조정리 cylinder_prob 은 (3)과 같은 진술이다. 출처의 증명은 두 집합을 뺀 나머지 쌍 위의 합이 1 이라는 것을 쓰고, 이 항목은 그 계산을 (나)와 (다)로 나누어 (4)에도 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

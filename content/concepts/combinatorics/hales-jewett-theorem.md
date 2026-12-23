@@ -13,7 +13,7 @@ sources:
   - ref: mathlib4-ramsey-and-extremal
     loc: "HalesJewett.lean:15–32 (머리말), 249–284 (AlmostMono, ColorFocused), 340–447 (Line.exists_mono_in_high_dimension′), 449–457 (Line.exists_mono_in_high_dimension)"
     checked: original
-    note: "(1)의 진술은 exists_mono_in_high_dimension 이고 증명의 길은 340–447행을 따른다. 출처와 다른 점은 다음과 같다. 출처는 공집합인 알파벳에서 귀납을 시작하고, 이 사이트는 원소가 하나인 알파벳에서 시작한다. 출처는 색의 개수보다 하나 많은 직선까지 초점 묶음을 늘려 모순을 얻고, 이 사이트는 색의 개수 r 과 같은 개수에서 멈춰 초점의 색이 그 r 개 가운데 하나라는 것을 쓴다. 출처의 묶음은 직선의 중복집합이고 이 사이트의 묶음은 번호를 붙인 열이다. 출처는 직선이 0 개인 묶음을 길이 0 에서 얻고, 이 사이트는 길이가 자연수일 때만 다루므로 길이 1 에서 시작한다. (2)는 이 사이트가 진술에 더했고, Line.horizontal(297–300행)로 직선 뒤에 점을 붙이는 것과 같은 방법으로 보인다. 예시 '글자가 둘일 때의 길이 r'은 이 사이트가 증명과 함께 적었다."
+    note: "(1)의 진술은 exists_mono_in_high_dimension 이고 증명의 길은 340–447행을 따른다. 출처와 다른 점은 다음과 같다. 출처는 공집합인 알파벳에서 귀납을 시작하고, 이 사이트는 원소가 하나인 알파벳에서 시작한다. 출처는 색의 개수보다 하나 많은 직선까지 초점 묶음을 늘려 모순을 얻고, 이 사이트는 색의 개수 r 과 같은 개수에서 멈춰 초점의 색이 그 r 개 가운데 하나라는 것을 쓴다. 출처의 묶음은 직선의 중복집합이고 이 사이트의 묶음은 번호를 붙인 열이다. 출처는 직선이 0 개인 묶음을 길이 0 에서 얻고, 이 사이트는 길이가 자연수일 때만 다루므로 길이 1 에서 시작한다. (2)는 이 사이트가 진술에 더했고, Line.horizontal(297–300행)로 직선 뒤에 점을 붙이는 것과 같은 방법으로 보인다."
   - ref: conlon-fox-sudakov-graph-ramsey-theory
     loc: "3.5.1 The Erdős–Gyárfás function, p.31 (Shelah 의 원시 재귀 상한을 말하는 문장)"
     checked: original

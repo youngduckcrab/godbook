@@ -11,17 +11,17 @@ requires: [set, subset, number-of-elements-is-unique, well-ordering-principle, m
 proof: full
 sources:
   - ref: keller-trotter-applied-combinatorics
-    loc: "Applying Probability to Ramsey Theory, source/s_ramsey_probability.ptx:7–53; Exercises, source/s_ramsey_exercises.ptx:2–12"
+    loc: "Applying Probability to Ramsey Theory, source/s_ramsey_probability.ptx:4–51; Exercises, source/s_ramsey_exercises.ptx:2–12"
     checked: original
-    note: "7–36 은 에르되시의 처음 증명을 따라 그래프의 개수를 세고, 37–48 은 같은 것을 확률 1/2 인 무작위 그래프와 기댓값으로 다시 적는다. (1)과 (2)의 증명이 뒤의 길이다. 출처의 정리는 R(n, n) 이 (n/(e√2))·2^{n/2} 이상이라는 것이고, 증명은 스털링 어림과 계산을 생략하고 끝낸다(증명 마지막 줄의 식은 분모가 e√n 으로 되어 있어 정리의 식과 다르다). 이 항목의 (3)은 인수 n/(e√2) 가 없는 어림이고 계산을 모두 적는다. 51–53 은 이 하한과 이항계수 상한 사이의 간격이 크게 줄지 않았다고 적는다. 연습문제 s_ramsey_exercises.ptx:4–8 은 크기 2 log n 의 두 종류의 집합의 개수의 기댓값이 1 보다 작다는 것을 묻는다."
+    note: "4 는 이 정리를 에르되시가 처음 발표한 방식에 충실하게 싣는다고 적는다. 7–36 은 그 증명으로 그래프의 개수를 세고, 37–48 은 같은 것을 확률 1/2 인 무작위 그래프와 기댓값으로 다시 적는다. (1)과 (2)의 증명이 뒤의 길이다. 출처의 정리는 R(n, n) 이 (n/(e√2))·2^{n/2} 이상이라는 것이고, 증명은 스털링 어림과 계산을 생략하고 끝낸다(증명 마지막 줄의 식은 분모가 e√n 으로 되어 있어 정리의 식과 다르다). 이 항목의 (3)은 인수 n/(e√2) 가 없는 어림이고 계산을 모두 적는다. 50 은 이 하한과 이항계수 상한 사이의 간격이 크게 줄지 않았다고 적는다. 연습문제 s_ramsey_exercises.ptx:4–8 은 크기 2 log n 의 두 종류의 집합의 개수의 기댓값이 1 보다 작다는 것을 묻는다."
   - ref: afp-ramsey-and-random-graphs
-    loc: "thys/Ramsey_Bounds/Ramsey_Bounds.thy:570–575, 834–901"
+    loc: "thys/Ramsey_Bounds/Ramsey_Bounds.thy:566–575 (Ramsey_number_lower_gen), 801–831 (Ramsey_number_lower_off_diag, RN_lower_off_diag), 833–900 (Ramsey_number_lower, RN_lower)"
     checked: original
-    note: "570 의 Ramsey_number_lower_gen 이 (1)의 가정과 결론이고(출처는 0 < p < 1 로 둔다), 897 의 RN_lower 가 (3)이다. (3)의 증명의 길, 곧 C(n, s) 를 n^s/s! 로 누르고 2^{1+s/2} < s! 을 s = 3 부터 귀납으로 보이는 것은 834–895 의 것이다. 이 항목은 양변을 제곱해 2^{s+2} < (s!)² 으로 적어 실수 지수를 쓰지 않는다. p = 0 과 p = 1 도 허락한다."
+    note: "570 의 Ramsey_number_lower_gen 이 (1)의 가정과 결론이고(출처는 0 < p < 1 로 둔다), 897 의 RN_lower 가 (3)이다. (3)의 증명의 길, 곧 C(n, s) 를 n^s/s! 로 누르고 2^{1+s/2} < s! 을 s = 3 부터 귀납으로 보이는 것은 834–895행의 것이다. 이 항목은 양변을 제곱해 2^{s+2} < (s!)² 으로 적어 실수 지수를 쓰지 않는다. p = 0 과 p = 1 도 허락한다. 801–831행은 두 수가 k, l 일 때 p = k/(k + l) 로 두어 하한을 얻는다. 예시 '두 수가 다를 때의 확률 고르기'가 같은 발상으로, 1/2 이 아닌 p 를 쓴다."
   - ref: conlon-fox-sudakov-graph-ramsey-theory
-    loc: "2.1 Complete graphs, p.4"
+    loc: "2.1 Complete graphs, pp. 4–5"
     checked: original
-    note: "완전그래프의 변을 확률 1/2 로 두 색으로 칠하고 한 색인 부분의 개수의 기댓값이 1 보다 작음을 보이는 같은 논법을 적는다. 에르되시가 1947년에 얻은 하한이라고 말하고, 그 뒤의 개선은 스펜서가 국소 보조정리로 상수 인수 2 를 얻은 것 하나뿐이었다고 적는다."
+    note: "완전그래프의 변을 확률 1/2 로 두 색으로 칠하고 한 색인 부분의 개수의 기댓값이 1 보다 작음을 보이는 같은 논법을 적는다. 에르되시가 1947년에 얻은 하한이라고 말하고, 그 뒤로 눈에 띄는 개선은 스펜서가 국소 보조정리로 상수 인수 2 를 얻은 것 하나였다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

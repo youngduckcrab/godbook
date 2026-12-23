@@ -13,7 +13,7 @@ sources:
   - ref: keller-trotter-applied-combinatorics
     loc: "Extremal Set Theory, source/s_kitchensink_extremal-set-theory.ptx:8–17, 27–28"
     checked: original
-    note: "8–17 의 예가 (2)와 (3)의 (i)이다. 위쪽 어림의 증명은 부분집합을 여집합과 짝짓고 짝마다 많아야 하나만 들 수 있다는 것이고, 이 항목은 같은 짝짓기를 두 집합족이 서로소라는 말로 적는다. 27 은 짝마다 어느 쪽이든 고를 수 있으므로 가장 큰 집합족이 많다고 적는다. 짝마다 하나씩 골랐다고 해서 늘 만나는 집합족이 되는 것은 아니다. 반례 '짝마다 하나씩 고른 집합족'이 그런 경우이고, (4)는 만나는 집합족에서 출발해 넓히는 꼴로 진술한다."
+    note: "8–17 의 예가 (2)와 (3)의 (i)이다. 위쪽 어림의 증명은 부분집합을 여집합과 짝짓고 짝마다 많아야 하나만 들 수 있다는 것이고, 이 항목은 같은 짝짓기를 두 집합족이 서로소라는 말로 적는다. 27 은 짝마다 어느 쪽이든 고를 수 있으므로 가장 큰 집합족이 많다고 적는다. 짝마다 하나씩 골라도 만나는 집합족이 아닌 것이 있고(반례 '짝마다 하나씩 고른 집합족'), (4)는 만나는 집합족에서 출발해 넓히는 꼴로 진술한다."
   - ref: frankl-katona-circle
     loc: "1 Introduction, 둘째 문단, p. 1; 3 Intersecting families 의 첫 문장, p. 6"
     checked: original

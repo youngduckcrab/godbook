@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Definition 1.3 은 서로 다른 두 원소가 R ⊂ R′ 이 되는 일이 없는 집합족을 antichain 이라 한다. Theorem 1.4 가 (4)의 부등식이고, 등호이면 크기가 같은 부분집합 전체라는 것도 진술한다. 이 항목은 등호 경우의 분류를 싣지 않는다. 출처의 증명은 원소를 원 위에 늘어놓고 원의 호가 되는 집합을 세는 것(Lemma 1.5)이고, 이 항목은 한 줄로 늘어놓고 앞부분이 되는 집합을 센다. 출처는 증명에 앞서 ∅ 이나 전체집합이 들면 다른 원소가 없다고 적는다((1)의 (iii))."
   - ref: keller-trotter-applied-combinatorics
-    loc: "The Subset Lattice, 소절 Sperner's Theorem, Sperner's Theorem 의 증명, source/s_posets_subset-lattice.ptx:40–71; antichain 의 정의, source/s_posets_intro.ptx:204–210"
+    loc: "The Subset Lattice, 소절 Sperner's Theorem, Sperner's Theorem 의 증명, source/s_posets_subset-lattice.ptx:40–71; antichain 의 정의, source/s_posets_intro.ptx:204–209"
     checked: original
-    note: "스퍼너 정리의 증명 안에서 (4)와 같은 부등식을 얻는다(57–62). 출처는 부분집합들의 가장 긴 사슬을 세는데, 크기가 k 인 집합을 지나는 것이 k!(t − k)! 개이고 전체가 t! 개라고 적는다(47, 53). 원소를 한 줄로 늘어놓는 전단사와 가장 긴 사슬은 서로 짝이 되므로 (3)과 (4)의 셈은 이것과 같은 셈이다. 이 항목은 0! 을 쓰지 않으려고 순열의 수 P(k, k) 로 적는다. s_posets_intro.ptx:208–210 은 원소가 하나인 부분집합과 공집합이 사슬이면서 antichain 이라고 적는다((1)의 (ii))."
+    note: "스퍼너 정리의 증명 안에서 (4)와 같은 부등식을 얻는다(57–62). 출처는 부분집합들의 가장 긴 사슬을 세는데, 크기가 k 인 집합을 지나는 것이 k!(t − k)! 개이고 전체가 t! 개라고 적는다(47, 53). 원소를 한 줄로 늘어놓는 전단사와 가장 긴 사슬은 서로 짝이 되므로 (3)과 (4)의 셈은 이것과 같은 셈이다. 이 항목은 0! 을 쓰지 않으려고 순열의 수 P(k, k) 로 적는다. s_posets_intro.ptx:208–209 는 원소가 하나인 부분집합과 공집합이 사슬이면서 antichain 이라고 적는다((1)의 (ii))."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "1.7 Sperner's Theorem, Definition 1.7.3 과 Example 1.7.4, p. 36"
     checked: original

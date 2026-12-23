@@ -21,7 +21,7 @@ sources:
   - ref: afp-ramsey-and-random-graphs
     loc: "thys/Van_der_Waerden/Van_der_Waerden.thy:14–27 (arith_prog), 134–159 (vdw), 173–185 (vdw_imp_pos), 916–941 (van_der_Waerden)"
     checked: original
-    note: "다른 증명이다. 출처는 헤일스–주잇 정리를 거치지 않고 여러 방향의 등차수열에 대한 보조정리로 길이에 대한 귀납을 한다. 출처의 vdw k l n 은 색이 k 개, 길이가 l 이고, 정수가 n 개 이상 이어지는 모든 구간의 색칠에 대한 성질이다. 이 사이트의 (3)이 그 꼴에 해당한다. 색과 길이의 글자 순서가 이 사이트의 W(r, k) 와 같다(출처의 k 가 이 사이트의 r)."
+    note: "다른 증명이다. 출처는 헤일스–주잇 정리를 거치지 않고 여러 방향의 등차수열에 대한 보조정리로 길이에 대한 귀납을 한다. 출처의 vdw k l n 은 색이 k 개, 길이가 l 이고, 정수가 n 개 이상 이어지는 모든 구간의 색칠에 대한 성질이다. 이 사이트의 (3)이 그 꼴에 해당한다. 색과 길이의 글자 순서가 이 사이트의 W(r, k) 와 같다(출처의 k 가 이 사이트의 r). 확인 질문 '증명이 주는 N과 W(r, k)'에서 쓰는 길이 2 의 경우는 출처의 vdw_2_right(240–286행)가 색 k 개, 수 k + 1 개로 증명하는 것이다."
   - ref: conlon-fox-sudakov-graph-ramsey-theory
     loc: "1 Introduction, p.1"
     checked: original

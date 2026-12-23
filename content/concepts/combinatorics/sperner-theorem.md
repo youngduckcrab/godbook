@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "Theorem 1.6 이 (2)의 부등식과 그 등호 경우이고, LYM 부등식(Theorem 1.4)과 가운데 이항계수가 가장 크다는 것에서 얻는다. 이 항목의 (2)도 같은 길이다. 이 항목은 등호 경우의 분류를 싣지 않는다. 가운데 이항계수가 가장 크다는 것은 출처가 증명 없이 말하고, 이 항목은 (1)에서 증명한다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "The Subset Lattice, source/s_posets_subset-lattice.ptx:18; 소절 Sperner's Theorem, Sperner's Theorem, source/s_posets_subset-lattice.ptx:30–72; Extremal Set Theory, source/s_kitchensink_extremal-set-theory.ptx:18–25; Posets 장의 연습문제, source/s_posets_exercises.ptx:184–198"
+    loc: "The Subset Lattice, source/s_posets_subset-lattice.ptx:18; 소절 Sperner's Theorem, Sperner's Theorem, source/s_posets_subset-lattice.ptx:30–72; Extremal Set Theory, source/s_kitchensink_extremal-set-theory.ptx:18–25; Partially Ordered Sets 장의 연습문제, source/s_posets_exercises.ptx:184–197"
     checked: original
-    note: "s_posets_subset-lattice.ptx:30–38 은 부분집합들의 순서에서 가장 큰 antichain 의 크기가 가운데 이항계수라는 꼴로 진술하고, 증명은 가장 긴 사슬을 세어 LYM 부등식과 같은 부등식을 얻는 것이다. 18 은 가운데 이항계수가 가장 크다는 것을 순서의 성질로 적는다. s_kitchensink_extremal-set-theory.ptx:24 는 가장 큰 집합족이 하나나 둘뿐이라고 적는다. 연습문제는 요리 10 가지에서 고른 차림표들로 이 정리를 쓴다."
+    note: "s_posets_subset-lattice.ptx:30–38 은 부분집합들의 순서에서 가장 큰 antichain 의 크기가 가운데 이항계수라는 꼴로 진술하고, 증명은 가장 긴 사슬을 세어 LYM 부등식과 같은 부등식을 얻는 것이다. 18 은 가운데 이항계수가 가장 크다는 것을 순서의 성질로 적는다. s_kitchensink_extremal-set-theory.ptx:24 는 가장 큰 집합족이 하나나 둘뿐이라고 적는다. 연습문제는 요리 10 가지에서 고른 차림표들로 이 정리를 쓰고 답은 C(10, 5) = 252 이다. 확인 질문 '원소가 여섯인 집합의 부분집합 21 개를 고르면 그 가운데 하나가 다른 하나에 들어가는 두 집합이 있는가?'도 집합의 크기를 정해 이 정리를 쓰는 것이다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "1.7 Sperner's Theorem, Theorem 1.7.6 과 증명, pp. 36–38; Exercises 1.7 의 1번, pp. 38–39"
+    loc: "1.3 Binomial coefficients, Theorem 1.3.4, p. 19; 1.7 Sperner's Theorem, Example 1.7.4, p. 36; Theorem 1.7.6 과 증명, pp. 36–38; Exercises 1.7 의 1번, pp. 38–39"
     checked: original
-    note: "Theorem 1.7.6 은 가장 큰 anti-chain 이 가운데 크기의 부분집합 전체뿐이라는 꼴이다. 증명은 부분집합 전체를 가운데 크기를 지나는 사슬들로 나누는 것으로, 이 항목의 증명과 다르다. Exercises 1.7 의 1번은 n = 6 에서 더 키울 수 없지만 가장 크지는 않은 anti-chain 을 묻는다. 예시 '더 넓힐 수 없지만 가장 크지 않은 반사슬'이 n = 3 에서 같은 현상이다."
+    note: "Theorem 1.3.4 는 이항계수가 가운데까지 커진다는 것이고, 출처는 줄의 대칭과 함께 가운데 것이 가장 크다는 근거로 쓴다((1)). Theorem 1.7.6 은 가장 큰 anti-chain 이 가운데 크기의 부분집합 전체뿐이라는 꼴이다. 증명은 부분집합 전체를 가운데 크기를 지나는 사슬들로 나누는 것으로, 이 항목의 증명과 다르다. Exercises 1.7 의 1번은 n = 6 에서 더 키울 수 없지만 가장 크지는 않은 anti-chain 을 묻는다. 예시 '더 넓힐 수 없지만 가장 크지 않은 반사슬'이 n = 3 에서 같은 현상이고, 그 반사슬 {{1}, {2, 3}} 은 Example 1.7.4 가 anti-chain 의 예로 드는 것이다. 이 연습문제는 n = 6 에서 가장 큰 크기가 20 이라고 적으며, 확인 질문 '원소가 여섯인 집합의 부분집합 21 개를 고르면 그 가운데 하나가 다른 하나에 들어가는 두 집합이 있는가?'가 같은 수를 쓴다."
   - ref: mathlib4-ramsey-and-extremal
     loc: "IsAntichain.sperner, LYM.lean:235–248"
     checked: original

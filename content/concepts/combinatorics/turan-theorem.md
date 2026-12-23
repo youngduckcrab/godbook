@@ -17,7 +17,7 @@ sources:
   - ref: afp-ramsey-and-random-graphs
     loc: "turan, thys/Turans_Graph_Theorem/Turan.thy:671–738; clique_add_edges_max, thys/Turans_Graph_Theorem/Turan.thy:611–648; turan', thys/Turans_Graph_Theorem/Turan.thy:740–821"
     checked: original
-    note: "서로 인접한 꼭짓점이 p 개 미만일 때의 (2)의 부등식(r = p − 1)이다. 671 은 Aigner 와 Ziegler 의 책에 실린 투란의 증명을 옮긴 것이라고 적는다. 증명은 서로 인접한 꼭짓점의 집합이 꼭 p − 1 개짜리까지 생기도록 변을 더하고, 그 집합 안의 변, 밖의 변, 둘을 잇는 변으로 나누는 강한 귀납이다. 이 항목의 (1)도 같은 나누기이고, 변을 하나씩 더하는 대신 변이 가장 많은 그래프를 잡으며, 어림의 끝을 t_r(n) 으로 둔다."
+    note: "서로 인접한 꼭짓점이 p 개 미만일 때의 (2)의 부등식(r = p − 1)이다. 671 은 Aigner 와 Ziegler 의 책에 실린 투란의 증명을 옮긴 것이라고 적는다. 증명은 서로 인접한 꼭짓점의 집합이 꼭 p − 1 개짜리까지 생기도록 변을 더하고, 그 집합 안의 변, 밖의 변, 둘을 잇는 변으로 나누는 강한 귀납이다. 이 항목의 (1)도 같은 나누기이고, 변을 하나씩 더하는 대신 변이 가장 많은 그래프를 잡으며, 어림의 끝을 t_r(n) 으로 둔다. turan' 은 같은 부등식의 줄인 증명으로, 변을 더하지 않고 그래프에 이미 있는 가장 큰 서로 인접한 꼭짓점의 집합으로 나눈 뒤 어림이 그 크기에 대하여 커진다는 것을 쓴다."
   - ref: mathlib4-ramsey-and-extremal
     loc: "not_cliqueFree_of_isTuranMaximal, Turan.lean:93–103; isTuranMaximal_iff_nonempty_iso_turanGraph, Turan.lean:290–294; CliqueFree.card_edgeFinset_le, Turan.lean:432–439"
     checked: original

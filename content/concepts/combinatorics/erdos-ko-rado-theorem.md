@@ -13,13 +13,13 @@ sources:
   - ref: keller-trotter-applied-combinatorics
     loc: "Extremal Set Theory, Erdős, Ko, Rado 의 정리와 증명, source/s_kitchensink_extremal-set-theory.ptx:33–65"
     checked: original
-    note: "진술은 (2)와 (3)을 합친 것이다. 증명의 틀(1, …, n 을 원 위에 늘어놓는 방법마다 이웃한 자리를 채우는 집합을 세고 두 가지로 센다)은 이 항목과 같다. 51 은 늘어놓기 하나에서 그런 집합이 k 개 이하라는 것을, 집합들의 합집합이 원 전체가 아니라 한 줄로 이어진 구간이라는 말로 얻는다. 그 말은 늘 맞지는 않는다. n = 6, k = 3 에서 호 A_0, A_2, A_4 는 둘씩 만나고 합집합이 원 전체이다(예시 '여섯 자리의 원에서 만나는 호 셋'). 이 항목은 그 단계를 (1)로 따로 증명한다."
+    note: "진술은 (2)와 (3)을 합친 것이다. 증명의 틀(1, …, n 을 원 위에 늘어놓는 방법마다 이웃한 자리를 채우는 집합을 세고 두 가지로 센다)은 이 항목과 같다. 51 은 늘어놓기 하나에서 그런 집합이 k 개 이하라는 것을, 집합들의 합집합이 원 전체가 아니라 한 줄로 이어진 구간이라는 말로 얻는다. n = 6, k = 3 에서 호 A_0, A_2, A_4 는 둘씩 만나지만 합집합이 원 전체여서 그 말이 성립하지 않는다(예시 '여섯 자리의 원에서 만나는 호 셋'). 이 항목은 그 단계를 (1)로 따로 증명한다."
   - ref: frankl-katona-circle
-    loc: "1 Introduction, Lemma 1.1 과 Definition 1.2, p. 2; 3 Intersecting families, Theorem 3.1, p. 6; Theorem 3.2 와 증명, p. 7; (3.1)의 증명, p. 8"
+    loc: "1 Introduction, Lemma 1.1 과 Definition 1.2, p. 2; 3 Intersecting families, Theorem 3.1, p. 6; Theorem 3.2 와 증명, p. 7; 등호 경우의 문단과 (3.1)의 증명, p. 8; 4 Multiply intersecting families, Theorem 4.2 뒤의 문단, p. 9"
     checked: original
-    note: "Theorem 3.2 가 (1)이고, 증명은 정해진 호와 만나는 다른 호를 서로소인 것끼리 k − 1 쌍으로 묶는 것이다. 이 항목의 (1)도 같은 길이며, 자리를 법 n 의 나머지로 적어 모든 단계를 보인다. 정리는 치환에 대한 평균(Lemma 1.1)으로 얻고, 이 항목은 쌍의 개수를 두 가지로 세어 같은 셈을 한다."
+    note: "Theorem 3.2 가 (1)이고, 증명은 정해진 호와 만나는 다른 호를 서로소인 것끼리 k − 1 쌍으로 묶는 것이다. 이 항목의 (1)도 같은 길이며, 자리를 법 n 의 나머지로 적어 모든 단계를 보인다. 정리는 치환에 대한 평균(Lemma 1.1)으로 얻고, 이 항목은 쌍의 개수를 두 가지로 세어 같은 셈을 한다. p. 8 은 (3.2)의 등호이면 한 원소를 품는 이웃한 호 k 개라고 적는데, 그 근거인 Theorem 3.4 의 등호 문장은 2k < n 일 때의 것이다. 예시 '여섯 자리의 원에서 만나는 호 셋'은 2k = n 인 경우로, 호가 3 개이지만 모두에 드는 자리가 없다. p. 9 는 n = 2k 인 때를 빼면 (3.1)의 등호가 한 원소를 품는 부분집합 전체에서만 성립한다고 적고, 예시 '원소 넷인 집합의 원소 둘인 부분집합'이 그 빠진 경우의 예이다."
   - ref: mathlib4-ramsey-and-extremal
-    loc: "erdos_ko_rado, KruskalKatona.lean:346–391"
+    loc: "erdos_ko_rado, KruskalKatona.lean:346–392"
     checked: original
     note: "(2)의 부등식을 r ≤ n/2 에서 진술한다. 증명은 원을 쓰지 않고 크루스칼–카토나 정리의 로바스 꼴을 쓴다. r = 0 인 경우도 진술에 들고 따로 처리한다."
 status: reviewed

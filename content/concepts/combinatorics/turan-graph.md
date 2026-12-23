@@ -10,7 +10,7 @@ summary: 꼭짓점 1, …, n 을 r 로 나눈 나머지에 따라 r 편으로 �
 requires: [set, subset, set-operations, function, injective-surjective-bijective, even-and-odd, divisibility, prime-number, well-ordering-principle, mathematical-induction, finite-set, number-of-elements-is-unique, division-theorem, congruence-modulo-n, congruence-is-an-equivalence-relation, congruence-arithmetic, residues-modulo-n, binomial-coefficient, sum-over-a-finite-set, double-counting, number-of-subsets-of-given-size, graph, graph-coloring, bipartite-graph, graph-homogeneous-set]
 sources:
   - ref: mathlib4-ramsey-and-extremal
-    loc: "turanGraph, Turan.lean:61–65; turanGraph_one, turanGraph_eq_top, turanGraph_cliqueFree, Turan.lean:71–91; turanNumber, Turan.lean:330–331; turanNumber_add, turanNumber_eq, turanNumber_two, Turan.lean:352–410; mul_turanNumber_le, Turan.lean:419–430"
+    loc: "turanGraph, Turan.lean:62–66; turanGraph_one, turanGraph_eq_top, turanGraph_cliqueFree, Turan.lean:71–91; turanNumber, Turan.lean:330–331; turanNumber_add, turanNumber_eq, turanNumber_two, Turan.lean:352–410; mul_turanNumber_le, Turan.lean:419–430"
     checked: original
     note: "turanGraph n r 은 꼭짓점이 0, …, n − 1 이고 r 로 나눈 나머지가 다른 두 꼭짓점을 잇는 그래프이다. 이 항목은 꼭짓점을 1, …, n 으로 둔다. 출처는 r = 0 도 허락하고 그때 완전그래프가 된다. turanNumber_add 가 (4)의 (ii)이고, 증명은 차수를 더하는 셈이다. 이 항목은 변을 세 종류로 나누어 센다. turanNumber_eq 는 변의 개수를 나눗셈이 든 식으로 적고, (5)의 등식은 같은 값을 나눗셈 없이 적은 것이다. mul_turanNumber_le 는 (5)의 부등식이다. turanNumber_two 는 (6)의 두 경우를 n² 을 4 로 나눈 몫으로 적는다."
   - ref: grinberg-introduction-to-graph-theory
