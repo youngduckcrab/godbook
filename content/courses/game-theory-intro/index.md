@@ -5,11 +5,10 @@ summary: 번갈아 두는 유한한 게임과 님에서 시작해 전략형 게�
 level: undergrad
 order: 53
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, linear-algebra, linear-algebra-2, linear-algebra-4, analysis-intro, topology-intro, riemann-integral, series-and-power-series, combinatorics-and-graphs, multivariable-analysis, homotopy-and-fundamental-group, simplicial-homology-2, convexity-and-linear-programming, discrete-probability, information-theory-intro, set-theory-size-order-choice, mathematical-logic-intro]
+requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, topology-intro, riemann-integral, series-and-power-series, combinatorics-and-graphs, multivariable-analysis, homotopy-and-fundamental-group, simplicial-homology-2, convexity-and-linear-programming, discrete-probability, information-theory-intro, set-theory-size-order-choice, mathematical-logic-intro]
 status: in-progress
 planned_units:
   - 두 사람 게임과 상관 균형
-  - 협조 게임과 협상
   - 투표와 메커니즘
 ---
 
