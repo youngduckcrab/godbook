@@ -8,9 +8,7 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, riemann-integral, series-and-power-series, complex-numbers, number-theory-2, number-theory-3, combinatorics-and-graphs, graph-theory-2, polynomials-fields-and-galois, representation-theory-of-finite-groups, dirichlet-theorem, markov-chains, information-theory-intro, ramsey-and-probabilistic-method, random-walks-and-electric-networks, group-theory-2, complex-linear-algebra, differential-geometry-of-surfaces]
 status: in-progress
 planned_units:
-  - 가장 큰 고윳값과 라플라스 고윳값
   - 강한 정칙 그래프
-  - 치거 부등식
   - 확장 그래프
   - 섀넌 용량
 ---
