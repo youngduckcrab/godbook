@@ -6,9 +6,8 @@ level: undergrad
 order: 61
 track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, riemann-integral, series-and-power-series, complex-numbers, number-theory-2, number-theory-3, combinatorics-and-graphs, graph-theory-2, polynomials-fields-and-galois, representation-theory-of-finite-groups, dirichlet-theorem, markov-chains, information-theory-intro, ramsey-and-probabilistic-method, random-walks-and-electric-networks, group-theory-2, complex-linear-algebra, differential-geometry-of-surfaces, elliptic-curves-intro]
-status: in-progress
-planned_units:
-  - 섀넌 용량
+status: complete
+planned_units: []
 ---
 
 모임에 온 사람들 가운데 어느 두 사람을 골라도 둘을 모두 아는 사람이 꼭 한 명씩 있다고 합시다. 아는 사이는 서로 아는 사이입니다. 그러면 모두를 아는 사람이 반드시 있을까요? 그래프로 옮긴 이 물음에는 수도 행렬도 나오지 않지만, 이 강의에서 읽을 증명은 고윳값을 지납니다. 꼭짓점마다 행과 열을 하나씩 두고 이어진 두 점의 자리에 $1$을 적은 대칭행렬을 만들면, 그 고윳값이 그래프의 여러 성질을 말해 주기 때문입니다.
