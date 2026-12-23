@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, riemann-integral, series-and-power-series, improper-integrals, complex-numbers, polynomials-fields-and-galois, complex-linear-algebra, coding-theory, differential-geometry-of-surfaces, number-theory-intro, multivariable-analysis, modules-over-euclidean-domains, hilbert-spaces-intro, topology-intro, markov-chains, number-theory-3, fourier-series, multivariable-analysis-2, differential-geometry-of-curves, ordinary-differential-equations, metric-spaces-and-completeness]
 status: in-progress
 planned_units:
-  - 체비쇼프 다항식과 최량 근사
   - 수치적분
   - 비선형 방정식
   - 반복법
