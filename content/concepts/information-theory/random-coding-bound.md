@@ -8,7 +8,7 @@ field: information-theory
 msc: ["94A24", "94A40"]
 level: undergrad
 summary: 메시지마다 부호어를 입력 분포에 따라 독립으로 고르고, 채널의 값이 문턱을 넘는 부호어가 하나뿐일 때 그것으로 되찾는다. 이때 부호책에 걸친 오류 확률의 평균이 문턱을 넘지 못할 확률과 (M − 1)exp(−t)의 합 이하임을 증명하고, 그 어림을 만족하는 채널 부호가 있다는 것을 얻는다. 채널을 n번 쓰는 꼴과 로그로 적은 꼴을 함께 진술한다.
-requires: [set, function, cartesian-product, finite-set, number-of-elements-is-unique, number-of-functions, mathematical-induction, real-number-arithmetic, order-properties-of-reals, finite-product-of-reals, sum-over-a-finite-set, finite-sum-of-reals, natural-logarithm, laws-of-logarithm, exponential-function, laws-of-exponential-function, discrete-probability-space, product-probability-space, random-variable-and-its-distribution, joint-distribution, independent-random-variables, expectation, expectation-from-distribution, discrete-memoryless-channel, channel-code-and-error-probability, maximum-likelihood-decoding]
+requires: [set, function, cartesian-product, finite-set, number-of-elements-is-unique, number-of-functions, mathematical-induction, real-number-arithmetic, order-properties-of-reals, finite-product-of-reals, sum-over-a-finite-set, finite-sum-of-reals, natural-logarithm, laws-of-logarithm, exponential-function, laws-of-exponential-function, discrete-probability-space, product-probability-space, random-variable-and-its-distribution, joint-distribution, independent-random-variables, expectation, expectation-from-distribution, discrete-memoryless-channel, channel-code-and-error-probability, maximum-likelihood-decoding, mutual-information-of-a-channel]
 sources:
   - ref: infotheo-rocq-formalization
     loc: "information_theory/channel_coding_direct.v:46–114, 131–224, 323–432, 476–671, 673–801"
@@ -78,17 +78,7 @@ $$
    \end{aligned}
    $$
    인, 채널 $W$를 $n$번 쓰는 메시지가 $M$개인 채널 부호 $(f, g)$가 있다.
-4. (로그로 적은 꼴) $r(a, b) > 0$이면 $W(a, b) > 0$이고 $q(b) > 0$이다. 함수 $\iota_{p,W} : A \times B \to \mathbb{R}$를
-   $$
-   \begin{aligned}
-   &\iota_{p,W}(a, b) \\
-   &\quad = \begin{cases}
-   \ln \dfrac{W(a, b)}{q(b)} & r(a, b) > 0 \\
-   0 & r(a, b) = 0
-   \end{cases}
-   \end{aligned}
-   $$
-   으로 정하고, (3)의 확률공간 위에서 $L_k(z) = \iota_{p,W}(z_k)$ ($1 \le k \le n$)로 두자. 확률변수 $L_1, \dots, L_n$은 서로 독립이고, 모두 $(A \times B, r)$ 위의 확률변수 $\iota_{p,W}$과 같은 분포를 가지며
+4. (로그로 적은 꼴) $\iota_{p,W} : A \times B \to \mathbb{R}$를 [[mutual-information-of-a-channel|입력 분포와 채널의 상호정보량]]의 함수라 하자. 곧 $r(a, b) > 0$이면 값이 $\ln \dfrac{W(a, b)}{q(b)}$이고 $r(a, b) = 0$이면 $0$이다. (3)의 확률공간 위에서 $L_k(z) = \iota_{p,W}(z_k)$ ($1 \le k \le n$)로 두자. 확률변수 $L_1, \dots, L_n$은 서로 독립이고, 모두 $(A \times B, r)$ 위의 확률변수 $\iota_{p,W}$과 같은 분포를 가지며
    $$
    R(E_t) = R\Bigl(\sum_{k=1}^{n} L_k \le t\Bigr)
    $$
@@ -157,17 +147,7 @@ The following hold.
    &\quad \le R(E_t) + (M - 1)\exp(-t).
    \end{aligned}
    $$
-4. (Logarithmic form) If $r(a, b) > 0$, then $W(a, b) > 0$ and $q(b) > 0$. Define $\iota_{p,W} : A \times B \to \mathbb{R}$ by
-   $$
-   \begin{aligned}
-   &\iota_{p,W}(a, b) \\
-   &\quad = \begin{cases}
-   \ln \dfrac{W(a, b)}{q(b)} & r(a, b) > 0 \\
-   0 & r(a, b) = 0
-   \end{cases}
-   \end{aligned}
-   $$
-   and put $L_k(z) = \iota_{p,W}(z_k)$ ($1 \le k \le n$) on the probability space of (3). The random variables $L_1, \dots, L_n$ are mutually independent, all have the same distribution as the random variable $\iota_{p,W}$ on $(A \times B, r)$, and
+4. (Logarithmic form) Let $\iota_{p,W} : A \times B \to \mathbb{R}$ be the function in the entry on the mutual information of an input distribution and a channel. That is, its value is $\ln \dfrac{W(a, b)}{q(b)}$ if $r(a, b) > 0$, and $0$ if $r(a, b) = 0$. Put $L_k(z) = \iota_{p,W}(z_k)$ ($1 \le k \le n$) on the probability space of (3). The random variables $L_1, \dots, L_n$ are mutually independent, all have the same distribution as the random variable $\iota_{p,W}$ on $(A \times B, r)$, and
    $$
    R(E_t) = R\Bigl(\sum_{k=1}^{n} L_k \le t\Bigr).
    $$
@@ -274,9 +254,9 @@ $$
 
 **3의 증명.** 채널의 (3)의 (i)에 의해 $W^n$은 $A^n$에서 $B^n$으로의 채널이고 $p^n$은 그 입력 분포이다. (2)를 $A^n$, $B^n$, $W^n$, $p^n$에 쓰자. 채널의 (4)의 (ii)에 의해 출력 분포는 $q^n$이므로, 이때의 문턱 집합은 $W^n(x, y) > \exp(t)\,q^n(y)$인 쌍 $(x, y)$ 전체이다. 채널의 (4)의 전단사 $\Psi$에서 $(x, y)$가 문턱 집합에 들지 않는 것은 정확히 $\Psi(x, y) \in E_t$일 때이므로, 채널의 (4)의 (i)에 의해 $\beta_t$ 자리에 오는 수는 $R(E_t)$이다. (2)의 채널 부호 $(f, g)$에서 $p^n(f(m)) = p(f(m)_1) \cdots p(f(m)_n) > 0$이므로 실수의 유한 곱의 (5)에 의해 각 $p(f(m)_i)$는 양수이다.
 
-**4의 증명.** $r(a, b) = p(a)\,W(a, b) > 0$이면 $W(a, b) \ne 0$이므로 $W(a, b) > 0$이고, 채널의 (1)의 (iii)에 의해 $q(b) \ge r(a, b) > 0$이다. 그래서 $\iota_{p,W}$이 정해진다. $z$에 $z_k$를 대응시키는 좌표 함수들은 독립인 확률변수의 (6)의 (i)에 의해 서로 독립이고 모두 $(A \times B, r)$를 따른다. 같은 항목의 (4)의 (ii)에 의해 $L_1, \dots, L_n$은 서로 독립이고, [[random-variable-and-its-distribution|확률변수와 그 분포]]의 (5)의 (ii), (6)에 의해 모두 $\iota_{p,W}$과 같은 분포를 갖는다.
+**4의 증명.** $z$에 $z_k$를 대응시키는 좌표 함수들은 독립인 확률변수의 (6)의 (i)에 의해 서로 독립이고 모두 $(A \times B, r)$를 따른다. 같은 항목의 (4)의 (ii)에 의해 $L_1, \dots, L_n$은 서로 독립이고, [[random-variable-and-its-distribution|확률변수와 그 분포]]의 (5)의 (ii), (6)에 의해 모두 $\iota_{p,W}$과 같은 분포를 갖는다.
 
-$r^n(z) > 0$인 $z$를 잡자. 실수의 유한 곱의 (5)에 의해 모든 $k$에서 $r(a_k, b_k) > 0$이므로 $u_k = W(a_k, b_k)/q(b_k)$는 양수이고 $\ln u_k = L_k(z)$이다. 양수의 열의 곱은 양수이고, [[laws-of-logarithm|로그의 성질]]의 (1)과 끝항 떼기로 $n$에 대한 귀납법([[mathematical-induction]])을 쓰면
+$r^n(z) > 0$인 $z$를 잡자. 실수의 유한 곱의 (5)에 의해 모든 $k$에서 $r(a_k, b_k) > 0$이고, 그러면 $W(a_k, b_k) > 0$, $q(b_k) > 0$이므로([[mutual-information-of-a-channel|입력 분포와 채널의 상호정보량]]) $u_k = W(a_k, b_k)/q(b_k)$는 양수이고 $\ln u_k = L_k(z)$이다. 양수의 열의 곱은 양수이고, [[laws-of-logarithm|로그의 성질]]의 (1)과 끝항 떼기로 $n$에 대한 귀납법([[mathematical-induction]])을 쓰면
 $$
 \ln(u_1 \cdots u_n) = \sum_{k=1}^{n} L_k(z)
 $$

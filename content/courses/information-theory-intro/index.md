@@ -7,8 +7,7 @@ order: 44
 track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, series-and-power-series, improper-integrals, multivariable-analysis, number-theory-3, combinatorics-and-graphs, discrete-probability, convexity-and-linear-programming, mathematical-logic-intro, coding-theory, abstract-algebra, polynomials-fields-and-galois, markov-chains]
 status: in-progress
-planned_units:
-  - 채널 부호화 정리
+planned_units: []
 ---
 
 글자가 네 개인 글을 $0$과 $1$로 옮겨 적는다고 합시다. 네 글자가 똑같이 자주 나오면 글자마다 두 자리를 쓰는 것이 자연스럽습니다. 그런데 한 글자가 대부분을 차지하면, 그 글자에 짧은 이름을 주어 전체 길이를 줄일 수 있습니다. 얼마나 줄일 수 있을까요? 답은 글자들의 확률만으로 정해지는 수 하나, 곧 확률분포의 **엔트로피**(entropy)가 말해 줍니다. 이 강의는 이 수를 정의하고, 그것이 압축과 통신의 한계로 나타나는 까닭을 증명합니다.
