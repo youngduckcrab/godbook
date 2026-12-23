@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra
 status: in-progress
 planned_units:
   - 무한 램지 정리와 콤팩트성
-  - 단조 부분열과 볼록 다각형
   - 확률론적 방법의 기초
   - 고쳐 쓰기와 이차 적률, 문턱
   - 꼬리 어림과 국소 보조정리
