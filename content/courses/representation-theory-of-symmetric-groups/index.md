@@ -5,10 +5,9 @@ summary: 대칭군의 복소 기약 표현을 수의 분할과 영 타블로로 
 level: undergrad
 order: 52
 track: 대수
-requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, abstract-algebra, analysis-intro, riemann-integral, group-actions-and-sylow, group-theory-2, linear-algebra, linear-algebra-2, series-and-power-series, complex-numbers, complex-linear-algebra, polynomials-fields-and-galois, field-theory-2, combinatorics-and-graphs, modules-over-euclidean-domains, groebner-bases, representation-theory-of-finite-groups, representation-theory-2, ramsey-and-probabilistic-method]
+requires: [language-of-math, set-theory-size-order-choice, number-theory-intro, abstract-algebra, analysis-intro, riemann-integral, group-actions-and-sylow, group-theory-2, linear-algebra, series-and-power-series, complex-numbers, complex-linear-algebra, polynomials-fields-and-galois, field-theory-2, combinatorics-and-graphs, modules-over-euclidean-domains, groebner-bases, representation-theory-of-finite-groups, representation-theory-2, ramsey-and-probabilistic-method]
 status: in-progress
-planned_units:
-  - 무르나간–나카야마 규칙과 지표표
+planned_units: []
 ---
 
 유한군의 기약 표현은 켤레류와 개수가 같습니다. 그러나 둘을 하나씩 짝짓는 규칙은 보통 없습니다. 대칭군 $S_n$은 다릅니다. 켤레류도 기약 표현도 $n$을 자연수의 합으로 쓰는 방법, 곧 $n$의 분할로 이름을 붙일 수 있고, 분할 하나를 칸으로 그린 그림에서 표현 하나를 바로 만들 수 있습니다. 표현의 차원과 지표의 값도 그 그림의 칸을 세어 얻습니다. 이 강의는 그 만드는 법과 세는 법을 다룹니다.
