@@ -14,13 +14,21 @@ sources:
     checked: original
     note: "7.1.2 가 이 항목의 정의이고, 출처는 한 힐베르트 공간에서 자신으로 가는 작용소에 적으며 7.1.8 에서 두 힐베르트 공간 사이로 넓힐 수 있다고 적는다. 이 항목은 노름공간 사이에서 정의한다. 7.1.1 은 콤팩트 작용소를 특징짓는 여러 조건이 'These conditions may not be equivalent in the absence of CC' 라고 적고(CC 는 가산 선택이다), 이 정의가 'the best and most useful one' 으로 보인다고 적는다. 7.1.3 이 (2)의 첫 문장과 (6)의 첫 문장이고, 7.1.4 의 증명의 앞의 두 부분이 (3)과 (5)이다."
   - ref: arcozzi-functional-analysis
-    loc: "4.1.1 Compact subsets of Banach spaces, Corollary 4.1 (p.93); 4.1.2 Compact operators: generalities, 정의와 Exercise 4.1 (p.94), Proposition 4.1 (p.95); 4.2.2 의 Theorem 4.5 (p.99); 7.9.2 Compact self-adjoint operators and their inverses 의 첫 문장 (p.230)"
+    loc: "4.1.1 Compact subsets of Banach spaces, Corollary 4.1 (pp.93–94); 4.1.2 Compact operators: generalities, 정의, 유한 계수 작용소, Exercise 4.1 (p.94), Proposition 4.1 (p.95); 4.2.2 의 Theorem 4.5 (p.99); 7.9.2 Compact self-adjoint operators and their inverses 의 첫 문장 (p.230)"
     checked: original
-    note: "출처의 4.1.2 소절은 바나흐 공간 사이의 작용소가 닫힌 단위 공을 콤팩트 집합으로 보낼 때 콤팩트라 하고, 7.9.2 소절은 단위 공의 상의 폐포가 콤팩트일 때라고 한다. (2)의 둘째 문장은 뒤의 조건에서 이 항목의 뜻이 나온다는 것이다. 앞의 조건과의 차이는 반례 '상이 닫혀 있지 않은 유한 계수 작용소'에 있다. Exercise 4.1 은 ℓ² 위의 곱셈 작용소의 상이 유한차원일 조건과 콤팩트일 조건을 묻고, 뒤의 것이 (9)에서 번호 집합이 자연수이고 p = 2 인 경우이다. Proposition 4.1 은 무한차원 바나흐 공간 위의 콤팩트 작용소가 전사가 아니라는 더 강한 진술이고, 출처는 열린 사상 정리를 쓴다. (7)은 가역이 아니라는 것만 말한다. Theorem 4.5 의 둘째 문장이 가분 힐베르트 공간에서의 (8)이고, 출처는 고유공간의 정규직교 기저의 상으로 증명한다."
+    note: "출처의 4.1.2 소절은 바나흐 공간 사이의 작용소가 닫힌 단위 공을 콤팩트 집합으로 보낼 때 콤팩트라 하고, 7.9.2 소절은 단위 공의 상의 폐포가 콤팩트일 때라고 한다. (2)의 둘째 문장은 뒤의 조건에서 이 항목의 뜻이 나온다는 것이다. 앞의 조건과의 차이는 반례 '상이 닫혀 있지 않은 유한 계수 작용소'에 있다. 출처는 p.94 에서 상이 유한차원인 유계 작용소가 콤팩트라고 하며 그 까닭으로 단위 공의 상이 'both bounded and closed in Y' 라고 적는데, 이 반례에서는 상이 유계이지만 닫혀 있지 않다. 폐포로 말하면 (6)의 첫 문장이 된다. Corollary 4.1 은 바나흐 공간의 단위 공이 콤팩트인 것이 유한차원인 것과 같다는 것으로, (7)의 첫 문장과 이어진다. Exercise 4.1 은 ℓ² 위의 곱셈 작용소의 상이 유한차원일 조건과 콤팩트일 조건을 묻고, 뒤의 것이 (9)에서 번호 집합이 자연수이고 p = 2 인 경우이다. Proposition 4.1 은 무한차원 바나흐 공간 위의 콤팩트 작용소가 전사가 아니라는 더 강한 진술이고, 출처는 열린 사상 정리를 쓴다. (7)은 가역이 아니라는 것만 말한다. Theorem 4.5 의 둘째 문장이 가분 힐베르트 공간에서의 (8)이고, 출처는 고유공간의 정규직교 기저의 상으로 증명한다."
   - ref: mathlib4-functional-analysis
     loc: "Mathlib/Analysis/Normed/Operator/Compact/Basic.lean, IsCompactOperator :70, isCompactOperator_iff_isCompact_closure_image_closedBall :192, IsCompactOperator.add :238, IsCompactOperator.comp_clm :272, IsCompactOperator.clm_comp :286, IsCompactOperator.codRestrict :309, IsCompactOperator.restrict :334, isClosed_setOfPred_isCompactOperator :418"
     checked: original
     note: "IsCompactOperator 는 어떤 콤팩트 집합의 역상이 0 의 근방이라는 조건으로 정의하고, :192 가 닫힌 공의 상의 폐포로 하는 판정이다. add 와 두 합성이 (3), codRestrict 와 restrict 가 (4), :418 이 (5)에 해당한다."
+  - ref: lebl-basic-analysis-2
+    loc: "11.6 Equicontinuity and the Arzelà–Ascoli theorem, 콤팩트 작용소를 말하는 문단 (p.176), Exercise 11.6.4 의 b) (p.177)"
+    checked: original
+    note: "출처는 C([0, 1], ℂ) 위의 적분 작용소에서 단위 공의 상의 폐포가 콤팩트이면 콤팩트 작용소라 부른다. (2)의 둘째 문장의 조건이다. 연습문제의 b)는 0 부터 x 까지의 적분을 취하는 작용소에서 닫힌 단위 공의 상이 닫혀 있지 않음을 보이라는 것이고, 반례 '상이 닫혀 있지 않은 유한 계수 작용소'와 같은 현상을 유한 계수가 아닌 작용소에서 본다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "5.2 Compact symmetric operators, 콤팩트 작용소의 정의 (p.150), Problem 5.9 (p.152)"
+    checked: original
+    note: "출처는 내적공간에서 유계인 수열의 상에 언제나 수렴하는 부분수열이 있을 때 콤팩트라 한다. 이 항목은 수열 대신 완전유계로 정의한다. Problem 5.9 는 콤팩트 작용소가 유계라는 것과 유계 작용소와 콤팩트 작용소의 곱이 콤팩트라는 것을 보이라는 문제로, (2)의 첫 문장과 (3)의 둘째 문장에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

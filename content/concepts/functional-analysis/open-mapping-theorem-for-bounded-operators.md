@@ -22,6 +22,10 @@ sources:
     loc: "2.4 On consequences of the Baire Category Theorem (p.11)"
     checked: original
     note: "출처는 이 정리가 가산 선택 공리만으로 증명된다는 것을 Adrian Fellhauer 의 결과로 적고, 가산 선택 공리가 의존 선택 공리보다 엄밀히 약하다고 적는다."
+  - ref: blackadar-farah-karagila-hilbert-spaces
+    loc: "8.5.4 와 각주 7 (p.41)"
+    checked: original
+    note: "출처는 선택 공리 없는 집합론에서, 어떤 조건을 만족하는 집합 X 가 있으면 ℓ²(X) 위의 유계이고 전단사인 작용소 가운데 역이 유계가 아닌 것이 있어 열린 사상 정리와 역에 관한 정리가 성립하지 않는다고 적는다. 각주 7 은 열린 사상 정리가 'roughly equivalent to the countable Axiom of Choice' 라고 적는다. (2)와 (3)은 가분인 공간에서만 진술한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

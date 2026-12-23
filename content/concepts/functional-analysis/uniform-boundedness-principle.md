@@ -11,7 +11,7 @@ requires: [normed-space, banach-space, bounded-linear-operator, space-of-bounded
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.5 Baire's Theorem and the uniform boundedness principle, Theorem 3.13, Corollary 3.4 (p.71–72)"
+    loc: "3.5 Baire's Theorem and the uniform boundedness principle, Theorem 3.13, Corollary 3.4 (pp.71–72)"
     checked: original
     note: "Theorem 3.13 은 바나흐 공간에서 노름공간으로 가는 유계 작용소의 모임이 점마다 유계이면 노름이 유계라는 정리이다. (2)와 같은 진술이고 출처는 가분을 가정하지 않는다. 증명은 모든 작용소의 값이 m 이하인 벡터의 집합 A_m 에 베어 정리를 쓰는 것이고, (3)의 증명이 같은 길을 따른다. 출처는 A_m 에 드는 공의 중심을 원점으로 옮기며 상수 2m/r 을 얻고, (1)의 증명은 두 점의 차를 반으로 나누어 m/r 을 얻는다. Corollary 3.4 는 두 바나흐 공간 사이의 유계 작용소의 수열이 점마다 수렴하면 극한이 유계라는 것이다((4)). 출처는 이 정리가 Banach 와 Steinhaus 의 것이라고 적는다."
   - ref: fellhauer-three-theorems-and-choice
@@ -26,6 +26,10 @@ sources:
     loc: "banach_steinhaus, Analysis/Normed/Operator/BanachSteinhaus.lean:37–41"
     checked: original
     note: "완비인 공간에서 나가는 연속 선형사상의 모임에 대한 (2)의 형식 증명이다."
+  - ref: blackadar-farah-karagila-hilbert-spaces
+    loc: "8.5.4 (p.41)"
+    checked: original
+    note: "출처는 선택 공리 없는 집합론에서, 어떤 조건을 만족하는 집합 X 가 있으면 ℓ²(X) 위에 점마다 유계이지만 고르게 유계가 아닌 작용소의 수열이 있어 고른 유계 원리가 성립하지 않는다고 적는다. (2)는 가분인 공간에서만 진술한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

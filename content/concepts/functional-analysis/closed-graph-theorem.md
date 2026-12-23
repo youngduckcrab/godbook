@@ -11,7 +11,7 @@ requires: [normed-space, banach-space, bounded-linear-operator, space-of-bounded
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.6 The Open Mapping Theorem and the Closed Graph Theorem, 그래프의 정의와 Exercise 3.19, Theorem 3.17 (p.78–79)"
+    loc: "3.6 The Open Mapping Theorem and the Closed Graph Theorem, 그래프의 정의와 Exercise 3.19, Theorem 3.17 (pp.78–79)"
     checked: original
     note: "Theorem 3.17 은 두 바나흐 공간 사이의 선형사상의 그래프가 닫혀 있으면 유계라는 정리이고, 증명은 그래프에서 두 공간으로 가는 사영 가운데 첫째의 역이 유계라는 것이다. (4)의 증명이 같다. 출처는 가분을 가정하지 않는다. 출처는 곱공간에 두 노름의 합을 노름으로 주고, 이 항목은 두 노름 가운데 큰 것을 준다. 두 노름은 동치이다. Exercise 3.19 는 유계 작용소의 그래프가 닫혀 있다는 것이다((3))."
   - ref: arcozzi-functional-analysis
@@ -30,6 +30,14 @@ sources:
     loc: "Set #3 소절, 그래프에 관한 연습문제, content/exercises.tex:114–122"
     checked: original
     note: "(b)는 콤팩트 하우스도르프 공간으로 가는 함수가 연속인 것과 그래프가 닫혀 있는 것이 같다는 문제이다. 이 항목의 정리는 콤팩트성 대신 선형이라는 것과 두 공간이 가분 바나흐 공간이라는 것을 쓴다. 실직선으로 가는 반례 '선형이 아닌 함수'에서는 도착하는 공간이 콤팩트가 아니다."
+  - ref: arcozzi-functional-analysis
+    loc: "7.3 Closed operators and their adjoints, 그래프와 닫힌 작용소의 정의, Remark 7.1, Example 7.1 (pp.191–192)"
+    checked: original
+    note: "출처는 힐베르트 공간의 부분공간에서 정의된 작용소의 그래프가 닫혀 있을 때 닫힌 작용소라 하고, 그것을 수열로 풀어 쓴다. (3)의 (ii)가 그 가운데 한 방향이다. Example 7.1 은 L²(ℝ) 의 부분공간에서 정의된, x 를 곱하는 작용소가 닫힌 작용소라는 것이다. 반례 '도함수를 취하는 작용소와 완비성'도 정의역이 완비가 아니고 그래프가 닫혀 있는 작용소이다."
+  - ref: blackadar-farah-karagila-hilbert-spaces
+    loc: "8.5.4 (p.41)"
+    checked: original
+    note: "출처는 선택 공리 없는 집합론에서, 어떤 조건을 만족하는 집합 X 가 있으면 ℓ²(X) 에서 닫힌 그래프 정리가 성립하지 않는다고 적는다. (4)는 가분인 공간에서만 진술한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

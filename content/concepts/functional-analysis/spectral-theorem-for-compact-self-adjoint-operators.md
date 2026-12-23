@@ -18,6 +18,10 @@ sources:
     loc: "Mathlib/Analysis/InnerProductSpace/Spectrum.lean, orthogonalFamily_eigenspaces :103, eq_zero_of_forall_hasEigenvalue_eq_zero :430, orthogonalComplement_iSup_eigenspaces_eq_bot :440, finite_dimensional_eigenspace :460"
     checked: original
     note: ":103 은 고유공간이 서로 직교한다는 것이고, :460 은 0 이 아닌 스칼라의 고유공간이 유한차원이라는 것으로 (1)에 해당한다. :440 은 모든 고유공간의 생성의 직교 여공간이 영공간이라는 것으로 (4)의 첫 문장에 해당하고, 가분을 가정하지 않는다. 고유공간의 직교 여공간으로 제한하면 고윳값이 0 뿐이라는 증명의 길도 (4)와 같다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "5.2 Compact symmetric operators, Theorem 5.4 와 증명 (pp.149–150), Theorem 5.6 과 증명 (pp.151–152)"
+    checked: original
+    note: "Theorem 5.4 는 대칭 작용소의 고윳값이 실수이고 서로 다른 고윳값의 고유벡터가 직교한다는 정리로, 직교하는 것이 (1)에 든다. Theorem 5.6 은 콤팩트 대칭 작용소에 0 으로 수렴하는 고윳값의 수열과 정규직교인 고유벡터가 있고, 상의 벡터가 그 고유벡터로 전개되며, 상이 조밀하면 고유벡터가 정규직교 기저라는 정리이다. (4)의 Tx 의 전개, (5)의 (iii), (6)의 (v)와 겹친다. 출처는 완비를 가정하지 않은 내적공간에서 앞서 얻은 고유벡터들의 직교 여공간으로 작용소를 거듭 제한하며 고유벡터를 하나씩 얻는다. 이 항목은 고유공간 전체를 한꺼번에 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,9 @@ requires: [normed-space, normed-space-examples, space-of-bounded-functions-is-ba
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "4.5 Intermezzo: Sturm-Liouville theory, 4.5.2.1, Theorem 4.12 (p.115); 4.5.2.2 The solution of the Sturm-Liouville problem in general, Lemma 4.5, Theorem 4.13 (pp.115–116)"
+    loc: "4.5 Intermezzo: Sturm-Liouville theory, 4.5.2.1, Theorem 4.12 (p.115); 4.5.2.2 The solution of the Sturm-Liouville problem in general, Lemma 4.5, Theorem 4.13 (pp.115–116); 7.9.2 Compact self-adjoint operators and their inverses, (iv), (v) (p.231)"
     checked: original
-    note: "Theorem 4.12 와 4.13 이 (1)과 (2)에 해당한다. 출처는 α₀y(a) + α₁y′(a) = 0 = β₀y(b) + β₁y′(b) 꼴의 경계조건을 다루고, 이 항목은 α₁ = β₁ = 0 인 경우이다. Theorem 4.12 는 D 가 F 에서 단사라고 가정하고 그린 함수의 적분 작용소에 스펙트럼 정리를 쓴다. 적분 작용소의 핵이 {0} 이라는 것은 F 가 조밀하다는 데서 얻으며, 조밀하다는 것에 대해서는 'see exercise below' 라고 한다. 일반의 경우는 고윳값이 아닌 μ 를 빼서 앞의 경우로 옮기고, 그런 μ 가 있다는 것을 Lemma 4.5 가 가분성으로 보인다. 이 항목은 μ ≤ min q 이면 단사라는 것으로 μ 를 정한다. Theorem 4.13 의 (i)은 'each eigenvalue is real and nonzero' 라고 적는다. 단사를 가정한 Theorem 4.12 에서는 맞지만 가정이 없는 Theorem 4.13 에서는 성립하지 않는 경우가 있다. q = −1 이고 구간이 [0, π] 이면 sin x 가 고윳값 0 에 속하는 고유함수이다(예시 '고윳값이 0이거나 음수인 경우')."
+    note: "Theorem 4.12 와 4.13 이 (1)과 (2)에 해당한다. 출처는 α₀y(a) + α₁y′(a) = 0 = β₀y(b) + β₁y′(b) 꼴의 경계조건을 다루고, 이 항목은 α₁ = β₁ = 0 인 경우이다. Theorem 4.12 는 D 가 F 에서 단사라고 가정하고 그린 함수의 적분 작용소에 스펙트럼 정리를 쓴다. 적분 작용소의 핵이 {0} 이라는 것은 F 가 조밀하다는 데서 얻으며, 조밀하다는 것에 대해서는 'see exercise below' 라고 한다. 일반의 경우는 고윳값이 아닌 μ 를 빼서 앞의 경우로 옮기고, 그런 μ 가 있다는 것을 Lemma 4.5 가 가분성으로 보인다. 이 항목은 μ ≤ min q 이면 단사라는 것으로 μ 를 정한다. Theorem 4.13 의 (i)은 'each eigenvalue is real and nonzero' 라고 적는다. 단사를 가정한 Theorem 4.12 에서는 맞지만 가정이 없는 Theorem 4.13 에서는 성립하지 않는 경우가 있다. q = −1 이고 구간이 [0, π] 이면 sin x 가 고윳값 0 에 속하는 고유함수이다(예시 '고윳값이 0이거나 음수인 경우'). 7.9.2 의 (iv)는 자기수반작용소의 역이 콤팩트일 조건을 고윳값의 절댓값이 한없이 커진다는 것과 고유공간이 유한차원이라는 것으로 적고, (v)는 양의 작용소일 때 고윳값을 레일리 몫의 최솟값으로 차례로 구한다. 뒤의 것이 (6)과 같은 꼴이다."
   - ref: teschl-ode-dynamical-systems
     loc: "5.4 Regular Sturm–Liouville problems, Theorem 5.11 (pp.160–161), Lemma 5.12, 식 (5.75)–(5.77) (p.162), Lemma 5.13 (pp.162–163), Example (pp.163–164), Problem 5.22 (pp.165–166); 5.5 Oscillation theory, Theorem 5.17 (p.169)"
     checked: original

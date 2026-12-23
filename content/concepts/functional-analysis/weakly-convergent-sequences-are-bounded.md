@@ -11,13 +11,13 @@ requires: [normed-space, hilbert-space, separable-normed-space, orthogonal-decom
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "4.1 Preliminaries on compactness, 약한 수렴의 정의와 Theorem 4.1 의 증명 (pp.94–95); 3.5 Baire's Theorem and the uniform boundedness principle, Theorem 3.13 (p.71)"
+    loc: "4.1.2 Compact operators: generalities, 약한 수렴의 정의와 Theorem 4.1 의 증명 (pp.94–95); 3.5 Baire's Theorem and the uniform boundedness principle, Theorem 3.13 (p.71)"
     checked: original
     note: "Theorem 4.1 은 콤팩트 작용소가 약하게 수렴하는 수열을 노름으로 수렴하는 수열로 보낸다는 정리이고, 그 증명의 첫 문장이 바나흐 공간에서 약하게 수렴하는 수열의 노름이 유계라는 것을 'By Banach-Steinhaus'라는 말로 쓴다. (3)의 앞부분이다. 출처는 가분을 가정하지 않은 Theorem 3.13 을 쓴다. 이 항목은 힐베르트 공간에서 수열의 생성의 폐포로 옮겨, 가분 바나흐 공간의 고른 유계 원리만 쓴다."
   - ref: arcozzi-functional-analysis
     loc: "3.4.1.1 The weak topology, Proposition 3.4 의 (2) (pp.65–66); 3.8 Sesquilinear forms on Hilbert spaces, Proposition 3.9 와 그 증명 (pp.82–83); 3.5절, Exercise 3.12 (p.72)"
     checked: original
-    note: "Proposition 3.4 의 (2)는 노름이 유계라는 가정 없이 약한 극한의 노름을 하극한으로 어림한 것이다((3)의 뒷부분). Proposition 3.9 는 자리마다 유계인 반쌍선형 형식이 유계라는 것이고, 한 벡터를 나타내는 벡터들의 노름을 고른 유계 원리로 어림한다. (1)의 증명도 벡터를 내적이 주는 범함수로 바꾸어 같은 원리를 쓴다. Exercise 3.12 는 바나흐 공간에 값을 갖고 범함수마다 립시츠인 함수가 립시츠라는 것을 보이라는 문제로, 범함수마다의 어림에서 노름의 어림을 얻는 다른 예이다."
+    note: "Proposition 3.4 의 (2)는 노름이 유계라는 가정 없이 약한 극한의 노름을 하극한으로 어림한 것이다((3)의 뒷부분). Proposition 3.9 는 자리마다 유계인 반쌍선형 형식이 유계라는 것이고, 둘째 자리의 벡터 y 마다 첫째 자리에 관한 범함수를 나타내는 벡터를 잡고, y 가 단위 공을 움직일 때 그 벡터들의 노름을 고른 유계 원리로 어림한다. (1)의 증명도 벡터를 내적이 주는 범함수로 바꾸어 같은 원리를 쓴다. Exercise 3.12 는 바나흐 공간에 값을 갖고 범함수마다 립시츠인 함수가 립시츠라는 것을 보이라는 문제로, 범함수마다의 어림에서 노름의 어림을 얻는 다른 예이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "Theorem 4.8 은 연속인 k 에 대하여 T_k 가 C[a, b] 에서 C[a, b] 로, L^p[a, b] 에서 C[a, b] 로, 1 ≤ p < ∞ 이면 L^p[a, b] 에서 L^p[a, b] 로 콤팩트라고 진술하고 아스콜리–아르첼라 정리로 증명한다. (4)가 p = 2 의 경우에 해당한다. 이 항목은 L² 대신 연속함수의 공간의 완비화를 쓰고, k 가 고르게 연속이라는 같은 사실에서 유한 계수 작용소로 직접 어림한다. (2)의 두 번째 부등식은 Theorem 4.9 의 증명 첫 부분의 어림과 같다. Theorem 4.9 는 이 작용소가 힐베르트–슈미트 작용소라고 진술하고 k 를 두 변수의 정규직교 기저로 전개해 증명한다. (8)은 노름의 값까지 진술하고, k 를 전개하는 대신 k 의 단면을 유한차원 부분공간으로 사영해 증명한다. 출처는 p.106 에서 함수 k 를 'the kernel of the integral operator' 라 부른다."
   - ref: lebl-basic-analysis-2
-    loc: "11.6 Equicontinuity and the Arzelà–Ascoli theorem, 연습문제 Exercise 11.6.5 (p.177)"
+    loc: "11.6 Equicontinuity and the Arzelà–Ascoli theorem, 적분 작용소를 말하는 문단 (p.176), Exercise 11.6.5 (p.177)"
     checked: original
-    note: "연속인 k 가 주는 작용소가 고른 노름을 준 C([0, 1], ℂ) 에서 자신으로 가는 콤팩트 작용소임을 보이라는 문제이다. (4)는 정의역이 완비화인 꼴이다."
+    note: "연속인 k 가 주는 작용소가 고른 노름을 준 C([0, 1], ℂ) 에서 자신으로 가는 콤팩트 작용소임을 보이라는 문제이다. p.176 의 본문은 같은 꼴의 작용소에서 단위 공의 상의 폐포가 콤팩트라는 것을 아르첼라–아스콜리 정리로 얻는다고 적고 증명은 연습문제로 넘긴다. (4)는 정의역이 완비화인 꼴이다."
   - ref: trench-real-analysis
-    loc: "8.3 Continuous Functions on Metric Spaces, Example 8.3.2, trench_real_analysis.tex:39038–39073"
+    loc: "8.3 Continuous Functions on Metric Spaces, Example 8.3.2, trench_real_analysis.tex:39038–39071"
     checked: original
     note: "연속인 h 와 K 에 대하여 |λ| 가 작을 때 u(x) = h(x) + λ∫K(x, y)u(y)dy 의 해가 C[a, b] 에 하나뿐임을 축소 사상으로 보인다. (6)의 (i)의 방정식과 같은 꼴이고, 출처는 이것을 프레드홀름의 적분방정식이라 부른다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "5.4 Regular Sturm–Liouville problems, Lemma 5.10 과 증명 (pp.159–160), Theorem 5.11 의 증명 (pp.160–161), 식 (5.79) (p.164)"
+    checked: original
+    note: "Lemma 5.10 은 연속인 그린 함수가 주는 적분 작용소가 콤팩트이고 매개변수가 실수이면 대칭이라는 것이다. (4)와 (5)의 (i)을 특별한 핵에서 말한 것이며, 콤팩트는 핵의 고른 연속과 아르첼라–아스콜리 정리로 보인다. Theorem 5.11 의 증명은 고윳값과 고유함수의 값의 곱의 제곱을 더한 것을 베셀 부등식으로 핵의 제곱의 적분 이하로 어림한다. (7)의 (i)이 같은 어림이다. p.164 는 핵의 제곱의 이중적분이 유한한 적분 작용소를 Hilbert–Schmidt operators 라 부르며, (8)이 연속인 핵에서 그 관계를 말한다. 출처의 적분에는 무게함수 r 가 곱해져 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,21 +11,25 @@ requires: [normed-space, banach-space, bounded-linear-operator, space-of-bounded
 proof: full
 sources:
   - ref: karagila-zornian-functional-analysis
-    loc: "4.1 Extending linear functionals, Theorem 47 (Finite Extension Theorem, p.21–22), Theorem 49 (p.22), Theorem 52 와 앞뒤 문단 (p.24)"
+    loc: "4.1 Extending linear functionals, Theorem 47 (Finite Extension Theorem, pp.21–22), Theorem 49 (p.22), Theorem 52 와 앞뒤 문단 (p.24)"
     checked: original
     note: "Theorem 52 는 가분 바나흐 공간의 부분공간에서 정한 유계 범함수가 연속으로 연장된다는 것이고, 조밀한 수열의 벡터를 하나씩 더하며 값을 닫힌구간의 가장 큰 값으로 정한다. 이 항목의 (1)은 그 닫힌구간의 가장 작은 값을 쓴다. 출처는 실수 스칼라에서 진술하고, 연장의 노름이 같다는 것은 진술에 적지 않으며, 바나흐 공간을 가정한다. 이 항목은 노름공간에서 진술한다. Theorem 47 은 아열형 함수(sublinear function)로 눌리는 범함수를 벡터 하나만큼 넓히는 정리이다. 출처의 Theorem 49 는 가분을 가정하지 않은 꼴이 선택 공리 없는 집합론 ZF 에서 증명되지 않는다고 적는다."
   - ref: arcozzi-functional-analysis
-    loc: "3.2 The Hahn-Banach Theorem and some of its consequences, Theorem 3.4 (p.58–59), Exercise 3.2 (p.59), Theorem 3.5 (p.59–60)"
+    loc: "3.2 The Hahn-Banach Theorem and some of its consequences, Exercise 3.1 (p.57), Theorem 3.4 (pp.58–59), Exercise 3.2 (p.59), Theorem 3.5 (pp.59–60)"
     checked: original
-    note: "Theorem 3.4 는 볼록 범함수로 눌리는 실수 범함수의 연장 정리이고 초른 보조정리를 쓴다. Exercise 3.2 는 가분 바나흐 공간에서 초른 보조정리 없이 증명하는 순서로, 폐포까지 먼저 넓히고 아직 들지 않은 첫 항을 하나씩 더한 다음 합집합의 폐포로 넓힌다. (2)의 증명과 길이 같다. 이 항목은 이미 든 항에서도 같은 식을 쓰므로 경우를 나누지 않고, 폐포로 넓히는 일은 마지막에 한 번만 한다. Theorem 3.5 는 복소수 스칼라의 경우를 실수부로 옮긴다. (2)의 뒷부분이 같은 방법이다."
+    note: "Theorem 3.4 는 볼록 범함수로 눌리는 실수 범함수의 연장 정리이고 초른 보조정리를 쓴다. Exercise 3.2 는 가분 바나흐 공간에서 초른 보조정리 없이 증명하는 순서로, 폐포까지 먼저 넓히고 아직 들지 않은 첫 항을 하나씩 더한 다음 합집합의 폐포로 넓힌다. (2)의 증명과 길이 같다. 이 항목은 이미 든 항에서도 같은 식을 쓰므로 경우를 나누지 않고, 폐포로 넓히는 일은 마지막에 한 번만 한다. Theorem 3.5 는 복소수 스칼라의 경우를 실수부로 옮긴다. (2)의 뒷부분이 같은 방법이다. Exercise 3.1 은 힐베르트 공간의 닫힌 부분공간에서 정한 유계 범함수의 노름이 같은 연장이 있고 하나뿐임을 보이라는 문제이다. 예 '연장이 여럿인 경우'의 노름은 내적에서 오는 것이 아니다."
   - ref: arcozzi-functional-analysis
-    loc: "3.3 The dual of a Banach space, Corollaries 3.1–3.3 (p.61–62), Theorem 3.7 (p.62), Exercise 3.9 (p.63)"
+    loc: "3.3 The dual of a Banach space, Corollaries 3.1–3.3 (pp.61–62), Theorem 3.7 (p.62), Exercise 3.9 (p.63)"
     checked: original
     note: "Corollary 3.1 은 노름이 같은 연장((2)), Corollary 3.2 는 벡터의 노름을 재는 범함수((3)의 (i)), Corollary 3.3 은 부분공간에서 0 이고 y 에서 부분공간까지의 거리를 값으로 하는 노름 1인 범함수((4)의 (i))이다. Corollary 3.3 의 진술은 거리가 0 인 경우를 빼지 않는데, 부분공간이 조밀하면 그 부분공간에서 0 인 유계 범함수는 영사상뿐이므로 그런 범함수가 없다. 이 항목은 거리가 양수라고 가정한다. Theorem 3.7 은 두 번 쌍대를 취한 공간으로 가는 사상이 노름을 지킨다는 것이다((5)). Exercise 3.9 는 ℕ 위의 ℓ¹ 에서 첫 좌표를 재는 범함수의 노름 1인 연장을 모두 구하라는 문제이고, 예 '연장이 여럿인 경우'는 번호가 둘인 경우이다."
   - ref: mathlib4-functional-analysis
     loc: "exists_extension_norm_eq, exists_dual_vector, exists_dual_vector'', Analysis/Normed/Module/HahnBanach.lean:40–50, 64–83, 85–93"
     checked: original
     note: "차례로 (2), (3)의 (i), 그리고 영벡터까지 넣어 노름이 1 이하인 범함수로 쓴 꼴의 형식 증명이다. 가분을 가정하지 않는다."
+  - ref: arcozzi-functional-analysis
+    loc: "3.1 Zorn’s lemma and some of its consequences, Proposition 3.2 와 증명 (p.57); 5장의 머리글 (pp.117–118)"
+    checked: original
+    note: "Proposition 3.2 는 무한차원 힐베르트 공간 전체에서 정의된 유계가 아닌 범함수를 하멜 기저로 얻는다. 5장의 머리글은 연속함수에 1 에서의 값을 주는 범함수가 L² 의 노름으로 유계가 아니라는 것을 xⁿ 으로 보이고, 유계인 연장이 없다고 적는다. 반례 '유계가 아닌 범함수'도 같은 함수들을 쓰며, 고른 노름과 1 에서의 미분계수에 대한 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -14,6 +14,10 @@ sources:
     loc: "4.2.2 Fredholm Theorem and its consequences, Theorem 4.4 와 증명 (pp.96–98), Corollary 4.2 (p.98), Theorem 4.5 와 증명 (p.99); 4.1.2 Compact operators: generalities, Proposition 4.1 (p.95)"
     checked: original
     note: "출처는 가분 힐베르트 공간 위의 콤팩트 작용소에 대하여 진술한다. Corollary 4.2 는 I − T 가 가역이 아니면 x = Tx 인 0 이 아닌 x 가 있다는 것으로, (1)에서 λ = 1 이고 단사이면 가역이라는 방향이다. Theorem 4.4 는 어떤 이산집합 밖의 모든 z 에서 I − zT 가 가역이고, z 가 그 집합에 드는 것은 x = zTx 에 0 이 아닌 해가 있을 때라는 것으로 (6)과 같은 꼴이다. 그 증명은 유한 계수 작용소 F 를 써서 I − zT 를 'I−[finite rank operator]' 꼴의 작용소와 가역인 작용소의 곱으로 나누고, 앞의 것이 가역일 조건을 행렬식으로 쓴다. 이 항목의 증명은 곱으로 나누는 데까지 같고(두 인수의 순서는 반대이다), 행렬식 대신 유한차원 부분공간 위의 선형사상에서 단사와 전사가 같다는 것을 쓴다. Theorem 4.5 는 σ(T) 가 0 에서만 집적할 수 있다는 것과 0 이 아닌 고윳값의 고유공간이 유한차원이라는 것을 진술한다. 앞의 것은 이 항목에 없고 뒤의 것이 (4)의 앞부분이다. Proposition 4.1 은 무한차원 공간에서 0 이 스펙트럼에 든다는 것이고 (3)의 둘째 문장에 쓰인다."
+  - ref: lebl-diffyqs
+    loc: "4.1.4 Fredholm alternative, Theorem 4.1.2 와 그 뒤의 문단 (p.194); 5.1.3 Fredholm alternative, Theorem 5.1.3 (p.278)"
+    checked: original
+    note: "version 6.12 의 PDF 로 확인한 쪽수이다. 두 정리는 경곗값 문제에서 동차방정식에 0 이 아닌 해가 있거나 모든 연속함수에 대하여 해가 하나뿐이거나 가운데 하나가 성립한다는 것으로, (2)와 같은 꼴의 양자택일을 미분작용소에서 말한다. p.194 는 정사각행렬 A 와 (A − λI)x = b 에 대한 양자택일도 적는다. 이것은 유한차원에서 (2)가 말하는 것이다. 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

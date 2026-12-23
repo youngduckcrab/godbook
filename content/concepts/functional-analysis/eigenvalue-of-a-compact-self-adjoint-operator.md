@@ -11,9 +11,17 @@ requires: [compact-operator, fredholm-alternative, self-adjoint-operator, spectr
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "4.2.3 Self-adjoint compact operators, Theorem 4.6 과 증명 (pp.99–100); 4.2.2 의 Corollary 4.2 (p.98); 3.9.3 The spectrum of a bounded, self-adjoint operator, Theorem 3.22 (pp.89–90)"
+    loc: "4.2.3 Self-adjoint compact operators, Theorem 4.6 과 증명 (pp.99–100); 4.2.2 의 Corollary 4.2 (p.98); 3.9.3 The spectrum of a bounded, self-adjoint operator, Theorem 3.22 (pp.89–90); 4.4.3 The Volterra operator, Theorem 4.10 의 (ii) (p.109); 7.9.2 Compact self-adjoint operators and their inverses, (v) (p.231)"
     checked: original
-    note: "Theorem 4.6 은 가분 무한차원 힐베르트 공간의 스펙트럼 정리이고, 증명의 끝에서 핵이 {0} 인 콤팩트 자기수반작용소에 0 이 아닌 고윳값이 있다는 것을 쓴다. 그 자리에 근거를 따로 적지 않는다. Theorem 3.22(스펙트럼이 이차식의 하한과 상한을 품는다)와 Corollary 4.2 를 이으면 얻을 수 있고, 이 항목의 (4)가 그 길이다. (1)도 그 길로 얻을 수 있다. (1)과 (2)의 증명, 곧 S = ‖T‖⁻²T² 의 거듭제곱이 점마다 수렴한다는 것과 단위 공의 상이 완전유계라는 것으로 작용소 노름의 수렴을 얻는 논법은 출처의 증명이 아니라 이 사이트가 쓴 것이다. (1)과 (2)는 가분을 가정하지 않는다."
+    note: "Theorem 4.6 은 가분 무한차원 힐베르트 공간의 스펙트럼 정리이고, 증명의 끝에서 핵이 {0} 인 콤팩트 자기수반작용소에 0 이 아닌 고윳값이 있다는 것을 쓴다. 그 자리에 근거를 따로 적지 않는다. Theorem 3.22(스펙트럼이 이차식의 하한과 상한을 품는다)와 Corollary 4.2 를 이으면 얻을 수 있고, 이 항목의 (4)가 그 길이다. (1)도 그 길로 얻을 수 있다. (1)과 (2)의 증명, 곧 S = ‖T‖⁻²T² 의 거듭제곱이 점마다 수렴한다는 것과 단위 공의 상이 완전유계라는 것으로 작용소 노름의 수렴을 얻는 논법은 출처의 길과 다르다. (1)과 (2)는 가분을 가정하지 않는다. Theorem 4.10 의 (ii)는 0 부터 x 까지의 적분을 취하는 콤팩트 작용소에 고윳값이 없다는 것이고, 반례 '고윳값이 없는 콤팩트 작용소'는 같은 성질을 갖는 수열공간의 작용소이다. 7.9.2 의 (v)는 역이 콤팩트인 양의 작용소의 고윳값을 레일리 몫의 최솟값으로 차례로 구한다. 이차식의 끝값이 고윳값이라는 점이 (4)와 같다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "5.2 Compact symmetric operators, Theorem 5.5 와 증명 (p.150), Problem 5.10 (p.152)"
+    checked: original
+    note: "Theorem 5.5 는 콤팩트 대칭 작용소 A 에 |α₀| = ‖A‖ 인 고윳값 α₀ 이 있다는 정리로, (1)의 첫 문장과 같다. 출처는 완비를 가정하지 않은 내적공간에서 진술한다. 증명은 ⟨u_n, A²u_n⟩ 이 ‖A‖² 으로 가는 단위벡터의 수열을 잡고 부분수열로 넘어가 A² 의 고유벡터를 얻은 다음 A² − ‖A‖² 을 두 일차 인수로 나눈다. 이 항목은 수열을 잡지 않고 T² 의 거듭제곱의 극한으로 T² 의 고유벡터를 얻는다. 두 인수로 나누는 끝 단계는 (2)에서 x 를 두 성분으로 쓰는 것과 같은 계산이다. Problem 5.10 은 고윳값의 절댓값이 작용소 노름 이하라는 것을 보이라는 문제이다."
+  - ref: mathlib4-functional-analysis
+    loc: "IsSelfAdjoint.hasEigenvector_of_isMaxOn, hasEigenvector_of_isMinOn, LinearMap.IsSymmetric.hasEigenvalue_iSup_of_finiteDimensional, Analysis/InnerProductSpace/Rayleigh.lean:278–292, 297–311, 327–342"
+    checked: original
+    note: "앞의 두 정리는 콤팩트를 가정하지 않는다. 자기수반작용소의 이차식이 구면 위의 한 점에서 최대(최소)이면 그 점이 고유벡터이고 고윳값이 레일리 몫의 상한(하한)이라는 것이다. 셋째 정리는 영공간이 아닌 유한차원 공간에서 레일리 몫의 상한이 고윳값이라는 것으로, 구면이 콤팩트이므로 최대가 이루어진다는 데서 앞의 정리로 얻는다. (4)는 콤팩트 작용소에서 상한이 양수이면 고윳값이라는 꼴이고, 최대가 이루어지는 점을 먼저 찾지 않고 스펙트럼을 거친다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

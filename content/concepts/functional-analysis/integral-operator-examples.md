@@ -11,9 +11,9 @@ requires: [integral-operator-with-continuous-kernel, square-integral-completion,
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "4.4.3 The Volterra operator, 식 (4.4.3) (p.108), Theorem 4.10 과 증명 (p.109)"
+    loc: "4.4.3 The Volterra operator, 식 (4.4.3) (p.108), Theorem 4.10 과 증명, 식 (4.4.4), (4.4.5) (p.109)"
     checked: original
-    note: "Theorem 4.10 은 구간 [0, 1] 에서 V 가 콤팩트라는 것과 그 상, 고윳값이 없고 스펙트럼이 {0} 이라는 것, V* 의 식과 V*V 의 적분핵 1 − max(x, y) 를 진술한다. (1)의 (i), (2), (3)이 이에 해당한다. 출처는 V 를 사각적분가능한 불연속 핵이 주는 힐베르트–슈미트 작용소로 보아 콤팩트를 얻고, 핵끼리의 적분으로 V*V 를 구한다. 이 항목은 연속함수에서 정하고 완비화로 넓히며, V*V 의 식은 부분적분으로 구하고 콤팩트는 V*V 에서 얻는다. 고윳값이 없다는 것은 출처처럼 F = λF′, F(0) = 0 으로 본다. 출처가 적은 상의 모양은 싣지 않았다."
+    note: "Theorem 4.10 은 구간 [0, 1] 에서 V 가 콤팩트라는 것과 그 상, 고윳값이 없고 스펙트럼이 {0} 이라는 것, V* 의 식과 V*V 의 적분핵 1 − max(x, y) 를 진술한다. (1)의 (i), (2), (3)이 이에 해당한다. 출처는 V 를 제곱이 적분가능한 불연속 핵이 주는 힐베르트–슈미트 작용소로 보아 콤팩트를 얻고, 핵끼리의 적분으로 V*V 를 구한다. 이 항목은 연속함수에서 정하고 완비화로 넓히며, V*V 의 식은 부분적분으로 구하고 콤팩트는 V*V 에서 얻는다. 고윳값이 없다는 것은 출처처럼 F = λF′, F(0) = 0 으로 본다. 출처가 적은 상의 모양은 싣지 않았다."
   - ref: arcozzi-functional-analysis
     loc: "4.2.2 Fredholm Theorem and its consequences, Theorem 4.4 의 증명, 식 (4.2.2) (pp.96–98)"
     checked: original

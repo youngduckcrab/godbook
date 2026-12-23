@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "Theorem 17 은 가분인 완비 거리공간에서 조밀한 열린집합의 가산 교집합이 조밀하다는 것((1))을 선택 공리 없이 증명한다. 출처는 중심을 조밀한 부분집합의 번호가 가장 작은 원소로 정하고 그 다음에 반지름을 정하며, 중심들이 이루는 코시 수열의 극한을 쓴다. 이 항목은 중심과 반지름의 번호를 하나로 묶어 가장 작은 것을 쓰고, 닫힌 공들의 교집합을 쓴다. 출처의 증명은 조밀한 부분집합을 e_n 으로 놓고 그 다음 줄에서 d_k 라 적는데, 같은 점을 가리킨다. Theorem 12 는 공간이 내부가 공집합인 닫힌집합의 가산 합집합이 아니라는 것이고 (3)에 해당한다. 일반 완비 거리공간의 꼴인 Theorem 13 에는 선택 공리(AC)를 쓴다는 표시가 있고, Theorem 18(Blair)은 일반 꼴이 의존 선택 공리(DC)와 동치라고 적는다."
   - ref: arcozzi-functional-analysis
-    loc: "3.5 Baire's Theorem and the uniform boundedness principle, Theorem 3.12 (p.71)"
+    loc: "3.5 Baire's Theorem and the uniform boundedness principle, 정의 (p.70), Theorem 3.12 (p.71)"
     checked: original
     note: "완비 거리공간이 폐포의 내부가 공집합인 집합(출처의 말로 nowhere dense)의 가산 합집합이 아니라는 정리이다. (3)의 뒤 문장이 이것이다. 출처의 증명은 공을 차례로 잡으며, 가분을 가정하지 않는다. 증명에서 n번째 닫힌 공과 n − 1번째 닫힌 공의 포함 기호는 방향이 바뀌어 적혔다(공은 점점 작아진다). 출처의 진술은 X 가 공집합인 경우를 빼지 않는데, 그때는 모든 A_n 이 공집합이고 합집합이 X 와 같다. 이 항목의 가분인 공간은 공집합이 아니다."
   - ref: fuglede-basic-topology
     loc: "Set #3 소절, 베어 범주 정리 연습문제와 그 다음 연습문제, content/exercises.tex:124–138"
     checked: original
     note: "출처는 국소 콤팩트 하우스도르프 공간에서 조밀한 열린집합의 수열의 교집합이 조밀함을 보이라고 하고 이것을 Baire category theorem 이라 부른다. 힌트는 폐포가 앞의 집합에 드는 열린집합을 차례로 잡고 콤팩트 집합의 칸토어 교집합 정리를 쓰라는 것이다. (1)은 공간의 가정이 다르고, 콤팩트성 자리에 칸토어 완비를 쓴다. 다음 연습문제는 내부가 공집합인 닫힌집합의 가산 합집합의 내부가 공집합이라는 것이다. (2)와 (3)에 해당한다."
+  - ref: mathlib4-functional-analysis
+    loc: "BaireSpace.of_completelyPseudoMetrizable, Topology/Baire/CompleteMetrizable.lean:27"
+    checked: original
+    note: "완비인 유사거리로 위상이 정해지는 공간에서 조밀한 열린집합의 수열의 교집합이 조밀하다는 형식 증명이다. 가분을 가정하지 않고, 중심과 반지름을 주는 두 함수를 선택으로 얻는다. (1)의 증명은 가분이라는 가정으로 그 선택을 없앤다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
