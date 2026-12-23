@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Analysis/Complex/Poisson.lean, Mathlib/Analysis/Complex/Harmonic/MeanValue.lean, Poisson.lean, Liouville.lean, Analytic.lean, Mathlib/Analysis/InnerProductSpace/Harmonic/HarmonicContOnCl.lean, Mathlib/Analysis/Calculus/SmoothSeries.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 f43517a343d102a28b0695d05a6c71296dfd992f (2026-12-23 에 받음)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 각 파일 머리에 저자 이름이 있다(Complex/Poisson.lean, Harmonic/Poisson.lean: Mihai Iancu, Stefan Kebekus, Sebastian Schleissinger; MeanValue.lean: Stefan Kebekus, Yi Yuan; Liouville.lean, Analytic.lean, HarmonicContOnCl.lean: Stefan Kebekus; SmoothSeries.lean: Sébastien Gouëzel). 쪽 번호가 없으므로 이 사이트의 loc 는 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이름이 Poisson.lean 인 파일이 둘이므로 Complex/ 나 Harmonic/ 을 붙여 구별한다. 이 사이트는 형식 증명을 옮기지 않고, 진술과 이름을 가리키는 데만 쓴다. sha256: Complex/Poisson.lean a85a854dccbd3e0bf16e30434650f147246f374cdc96fa3c69988387c0c1669f, Harmonic/MeanValue.lean 868b8242ea61b5d1b87b3447528a8cb7b7515ac5ec2b9e54c5798a39c106f900, Harmonic/Poisson.lean 0bd6b3ba8a410dd01a9f5e376d419302e33fedb7d5da889215c7698f159d611a, Harmonic/Liouville.lean ac8c228f120fa242fd8b2f87ce681de106671bfb1dfcc32cbc7836a6f8b8b808, Harmonic/Analytic.lean f115adaad13f208a7d44d98faf89b987279c617444ce9df4339753383e7655c7, HarmonicContOnCl.lean 6972133ecf5f57b8b7e77228f00dd124a8d3194e0fde023b8f58cabb84335b4f, SmoothSeries.lean c28ed0dd27b8856f56b2497d337e71b37f38ea42926ad12ca7bf1309c3aa252d."
