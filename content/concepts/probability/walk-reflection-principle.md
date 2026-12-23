@@ -13,7 +13,15 @@ sources:
   - ref: grinstead-snell-introduction-to-probability
     loc: "12.1 Random Walks in Euclidean Space, Example 12.3 의 끝 p.481 (24300–24311줄), Exercises 의 9 p.483–484 (24399–24515줄)"
     checked: original
-    note: "(3)은 연습문제 9 의 첫머리가 펠러의 책의 정리로 옮겨 적은 것과 같은 진술이다. 출처는 최댓값의 확률을 r 과 n 의 짝홀에 따라 두 경우로 적고, 1 ≤ k ≤ n 의 위치의 최댓값이라고 쓴다. 이 항목의 최댓값은 시각 0 의 위치 0 도 넣은 것이다. 출처의 식이 r = 0 에서 맞으려면 시각 0 을 넣어야 한다(n = 1 이면 시각 1 만의 최댓값은 확률 1/2 로 −1 이다). 출처는 이 정리를 증명하지 않고 최댓값의 기댓값을 구하는 데 쓰며, Example 12.3 의 끝에 그 기댓값의 어림을 적는다."
+    note: "(3)은 연습문제 9 의 첫머리가 펠러의 책의 정리로 옮겨 적은 것과 같은 진술이다. 출처는 최댓값의 확률을 r 과 n 의 짝홀에 따라 두 경우로 적고, 1 ≤ k ≤ n 의 위치의 최댓값이라고 쓴다. Example 12.3 의 끝(p.481)은 0 ≤ k ≤ n 의 최댓값이라고 적는다. 이 항목의 최댓값은 시각 0 의 위치 0 도 넣은 것이다. 출처의 식이 r = 0 에서 맞으려면 시각 0 을 넣어야 한다(n = 1 이면 시각 1 만의 최댓값은 확률 1/2 로 −1 이다). 출처는 이 정리를 증명하지 않고 최댓값의 기댓값을 구하는 데 쓰며, Example 12.3 의 끝에 그 기댓값의 어림을 적는다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "The Ubiquitous Nature of Binomial Coefficients, 대각선을 넘지 않는 격자경로의 예, source/s_strings_bin-coeff.ptx:111–173"
+    checked: original
+    note: "대각선을 처음 넘은 곳 뒤의 글자를 모두 바꾸는 전단사로 대각선을 넘는 격자경로를 센다. 위로 가는 걸음을 1, 오른쪽으로 가는 걸음을 −1 로 읽으면 (1)에서 걸음 수가 2n 이고 a = 0, b = 1 인 경우이다."
+  - ref: doyle-snell-random-walks-and-electric-networks
+    loc: "1.1.6 The solution as a fair game (martingale) (p.9); 2.3.2, Exercise 2.3.5 (p.95)"
+    checked: original
+    note: "p.9 는 0 에서 시작한 걷기가 오래 기다리면 1 에 닿는다고 말하고, 그래서 한 푼 앞설 때 그만두는 방법을 이야기한다. (5)의 극한에서 b = 1 인 경우가 이 말을 유한한 걸음 수로 적은 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

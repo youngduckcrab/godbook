@@ -11,9 +11,13 @@ requires: [simple-walk-on-integers, finite-sums-in-a-ring, expectation, walk-ref
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "12.1 Random Walks in Euclidean Space, 소절 Returns and First Returns 와 Theorem 12.2 p.473 (23829–23855줄), Theorem 12.3 p.474–475 (23865줄부터), Example 12.3 p.479–481 (24179–24299줄), Exercises 의 2, 3, 7, 8 p.481–483 (24320–24342, 24383–24397줄)"
+    loc: "12.1 Random Walks in Euclidean Space, 소절 Returns and First Returns 와 Theorem 12.2 p.473 (23829–23855줄), Theorem 12.3 p.474–475 (23865–23951줄), Example 12.1 p.475–476 (23959–24009줄), Example 12.3 p.479–481 (24179–24299줄), Exercises 의 2, 3, 7, 8 p.481–483 (24320–24342, 24383–24397줄)"
     checked: original
-    note: "(1)의 u_{2m}/(2m − 1) 꼴이 Theorem 12.3 이고, 차의 꼴은 연습문제 2 의 (a)이다. 출처는 (3)의 등식(Theorem 12.2)을 먼저 보이고 생성함수로 (1)을 얻는다. 이 항목은 (1)을 걷기의 반사 원리의 처음 닿는 시각으로 바로 얻는다. 출처의 Theorem 12.2 는 f_0 = 0 으로 두고 f_0 u_{2n} 도 합에 넣어 적는다. (2)의 (i)은 연습문제 7 (연습문제 2 의 (d)에도 있다), (ii)는 연습문제 8 이고, 출처의 힌트도 첫 걸음을 떼어 높이 1 위에 머무는 경로로 옮긴다. (4)는 연습문제 2 의 (b), (c)이다. 출처는 (c)를 무한급수의 합이 1 이라는 말로 적는다. (5)는 Example 12.3 이 생성함수로 구하는 g_{2m} 에 시각 0 의 한 번을 더한 것이다. 출처의 식에서 g_{2m}/2^{2m} = 2(m + 1)u_{2m+2} − 1 이고, 2(m + 1)u_{2m+2} = (2m + 1)u_{2m} 이므로 같은 값이다."
+    note: "(1)의 u_{2m}/(2m − 1) 꼴이 Theorem 12.3 이고, 차의 꼴은 연습문제 2 의 (a)이다. 출처는 (3)의 등식(Theorem 12.2)을 먼저 보이고 생성함수로 (1)을 얻는다. 이 항목은 (1)을 걷기의 반사 원리의 처음 닿는 시각으로 바로 얻는다. 출처의 Theorem 12.2 는 f_0 = 0 으로 두고 f_0 u_{2n} 도 합에 넣어 적는다. (2)의 (i)은 연습문제 7 (연습문제 2 의 (d)에도 있다), (ii)는 연습문제 8 이고, 출처의 힌트도 첫 걸음을 떼어 높이 1 위에 머무는 경로로 옮긴다. (4)는 연습문제 2 의 (b), (c)이다. 출처는 (c)를 무한급수의 합이 1 이라는 말로 적는다. Example 12.1 은 n 걸음 안에 돌아올 확률의 극한으로 언젠가 돌아올 확률을 정하고 그 값이 1 임을 생성함수로 보인다. 길이 n 인 경로의 유한한 표본공간만 쓰는 것이 (4)와 같다. (5)는 Example 12.3 이 생성함수로 구하는 g_{2m} 에 시각 0 의 한 번을 더한 것이다. 출처의 식에서 g_{2m}/2^{2m} = 2(m + 1)u_{2m+2} − 1 이고, 2(m + 1)u_{2m+2} = (2m + 1)u_{2m} 이므로 같은 값이다."
+  - ref: doyle-snell-random-walks-and-electric-networks
+    loc: "2.3.1 Recurrence is equivalent to an infinite expected number of returns (p.93–94), 2.3.2 Simple random walk in one dimension 과 Exercise 2.3.3, 2.3.4 (p.94–95)"
+    checked: original
+    note: "2.3.1절은 원점에 있는 횟수의 기댓값이 u_n 의 합임을 보이고, (5)의 왼쪽이 이것을 2m 걸음까지 자른 것이다. 2.3.2절은 그 합이 발산하므로 한 차원의 걷기가 확률 1 로 돌아온다고 맺는다. Exercise 2.3.4 는 0 으로 돌아오는 시각의 기댓값이 무한함을 보이게 하고, (6)이 그것을 유한한 걸음 수로 적은 것이다. Exercise 2.3.3 은 오른쪽 걸음의 확률이 1/2 보다 큰 걷기가 돌아오지 않을 수 있음을 0 에 닿을 확률의 식으로 보이게 하고, 반례 '오른쪽 걸음의 확률이 3/4 인 걷기의 돌아올 확률'은 같은 걷기를 경로의 개수로 다룬다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

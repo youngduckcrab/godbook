@@ -22,6 +22,10 @@ sources:
     loc: "The Ubiquitous Nature of Binomial Coefficients, 대각선을 넘지 않는 격자경로의 예, source/s_strings_bin-coeff.ptx:111–173"
     checked: original
     note: "(4)의 개수를 세는 예이다. 출처는 대각선을 넘지 않는 격자경로를 두 글자의 열로 적고, 처음 대각선을 넘은 곳 뒤의 글자를 바꾸는 전단사로 나쁜 열을 세어 뺀다. 두 글자를 1 과 −1 로 읽으면 (4)의 열이다. 이 항목은 맨 앞에 1 을 붙여 (2)로 옮긴다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "1.2절 연습문제 7 (p.16); 3.5 Catalan Numbers (p.66–68), Exercises 3.5 의 1, 3 (p.69)"
+    checked: original
+    note: "연습문제 7 은 앞에서부터 읽을 때 왼쪽 괄호가 오른쪽 괄호보다 적은 때가 없는 길이 2n 인 괄호열의 개수를 두 이항계수의 차로 구하게 한다. 왼쪽 괄호를 1, 오른쪽 괄호를 −1 로 읽으면 (4)의 열이고, 3.5절의 연습문제 1 이 그 차를 (4)의 꼴로 바꾼다. 연습문제 3 의 힌트는 첫 괄호와 그 짝을 떼어 나누는 것이고, 마지막 확인 질문이 처음과 끝을 떼는 것과 닮았다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

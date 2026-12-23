@@ -11,9 +11,13 @@ requires: [simple-walk-on-integers, finite-sums-in-a-ring, first-return-of-simpl
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "12.1 Random Walks in Euclidean Space, Exercises 의 6 p.482 (24364–24381줄); 12.3 Arc Sine Laws p.493 (24972–24976, 25015–25018줄)"
+    loc: "12.1 Random Walks in Euclidean Space, Exercises 의 6 p.482 (24364–24381줄); 12.3 Arc Sine Laws p.493 (24972–24976, 25015–25018줄), Theorem 12.5 p.495 (25117–25124줄)"
     checked: original
-    note: "(1)은 연습문제 6 의 (a)이고, 출처의 힌트도 경로를 마지막으로 0 에 있던 시각에서 잘라 두 토막을 따로 센다. (4)의 m 이 홀수인 경우가 (b)이고 힌트는 (3)의 (i)의 대칭이다. 12.3절은 이 확률을 α_{2k,2m} 으로 쓰고, 어림한 함수의 그래프가 x = 1/2 에서 가장 작고 그 점에 대하여 대칭이라고 적은 뒤 'half of the walks of length 2m have no equalizations after time m' 이라고 한다. m 이 짝수일 때 정확한 값은 (4)의 둘째 식이다. (3)의 (ii)는 어림이 아니라 확률 자체를 견준 것이다."
+    note: "(1)은 연습문제 6 의 (a)이고, 출처의 힌트도 경로를 마지막으로 0 에 있던 시각에서 잘라 두 토막을 따로 센다. (4)의 m 이 홀수인 경우가 (b)이고 힌트는 (3)의 (i)의 대칭이다. 12.3절은 이 확률을 α_{2k,2m} 으로 쓰고, 어림한 함수의 그래프가 x = 1/2 에서 가장 작고 그 점에 대하여 대칭이라고 적은 뒤 'half of the walks of length 2m have no equalizations after time m' 이라고 한다. m 이 짝수일 때 정확한 값은 (4)의 둘째 식이다. (3)의 (ii)는 어림이 아니라 확률 자체를 견준 것이다. Theorem 12.5 는 길이 2m 인 걷기가 마지막 위치 S_{2m} 에 처음 있던 시각도 (1)과 같은 분포를 갖는다고 증명 없이 적는다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "An Application of the Binomial Theorem, 절 끝의 따름정리, source/s_genfunction_binom-app.ptx:73–81"
+    checked: original
+    note: "확인 질문 '(2)를 이항계수의 등식으로 쓰면 무엇이 되는가?'의 등식이다. 출처는 중심 이항계수의 생성함수 (1 − 4x)^{−1/2} 을 제곱해 얻고, 이 항목은 마지막으로 0 에 있던 시각의 확률을 모두 더해 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

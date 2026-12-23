@@ -10,9 +10,13 @@ summary: 1 과 −1 로 된 길이 n 인 열 전체에 균등 확률을 주고 �
 requires: [finite-set, number-of-elements-is-unique, number-of-functions, uniform-distribution, binomial-coefficient, finite-sum-of-reals, even-and-odd, sums-of-random-signs, prime-number, well-ordering-principle, real-number-arithmetic, order-properties-of-reals, sum-over-a-finite-set, mathematical-induction, number-of-subsets-of-given-size, central-binomial-coefficient-bounds, central-binomial-coefficient-and-wallis, product-probability-space]
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "12.1 Random Walks in Euclidean Space, Definition 12.1 p.471 (23732–23737줄), 소절 Random Walks on the Real Line p.472 (23776–23793줄), 소절 Returns and First Returns, Theorem 12.1 p.472–473 (23795–23827줄), Exercises 의 4 p.482 (24344–24348줄); 12.3 Arc Sine Laws, Exercises 의 2 p.496–497 (25167–25185줄)"
+    loc: "12.1 Random Walks in Euclidean Space, Definition 12.1 p.471 (23732–23737줄), 소절 Random Walks on the Real Line p.472 (23776–23793줄), 소절 Returns and First Returns, Theorem 12.1 p.472–473 (23795–23827줄), Exercises 의 4 p.482 (24344–24348줄), Exercises 의 13 p.486; 12.3 Arc Sine Laws, Exercises 의 2 p.496–497 (25167–25185줄)"
     checked: original
-    note: "출처는 독립이고 분포가 같은 확률변수의 무한한 열 X_k 의 부분합의 열을 random walk 라 정의하고, 값이 ±1 이고 확률이 1/2 씩인 경우에는 길이 n 인 경로의 확률이 모두 2^{−n} 이라고 적는다. 이 항목은 n 마다 길이 n 인 열의 집합 위의 균등 확률공간을 따로 두어 정의하며, (7)이 두 말을 잇는다. (6)의 (i)이 Theorem 12.1 이고 출처는 0 에서 0 으로 가는 경로의 개수가 이항계수임을 그대로 적는다. 연습문제 4 는 스털링 공식으로 u_{2m} 의 어림을 보이게 하고, (6)의 (iii)은 월리스 적분으로 얻은 부등식이다. 12.3절의 연습문제 2 가 (5)의 차례를 뒤집은 걷기이다. 그 (a)의 등식은 'S*_k = S_m − S_{n−k}' 로 인쇄되어 있는데, 길이가 m 인 걷기이므로 (5)의 (ii)와 같이 S_m − S_{m−k} 여야 맞다."
+    note: "출처는 독립이고 분포가 같은 확률변수의 무한한 열 X_k 의 부분합의 열을 random walk 라 정의하고, 값이 ±1 이고 확률이 1/2 씩인 경우에는 길이 n 인 경로의 확률이 모두 2^{−n} 이라고 적는다. 이 항목은 n 마다 길이 n 인 열의 집합 위의 균등 확률공간을 따로 두어 정의하며, (7)이 두 말을 잇는다. (6)의 (i)이 Theorem 12.1 이고 출처는 0 에서 0 으로 가는 경로의 개수가 이항계수임을 그대로 적는다. 연습문제 4 는 스털링 공식으로 u_{2m} 의 어림을 보이게 하고, (6)의 (iii)은 월리스 적분으로 얻은 부등식이다. 연습문제 13 은 같은 어림을 이항계수로 적은 것이다. 12.3절의 연습문제 2 가 (5)의 차례를 뒤집은 걷기이다. 그 (a)의 등식은 'S*_k = S_m − S_{n−k}' 로 인쇄되어 있는데, 길이가 m 인 걷기이므로 (5)의 (ii)와 같이 S_m − S_{m−k} 여야 맞다."
+  - ref: doyle-snell-random-walks-and-electric-networks
+    loc: "2.3.2 Simple random walk in one dimension (p.94–95)"
+    checked: original
+    note: "출처는 0 으로 돌아오려면 오른쪽 걸음과 왼쪽 걸음의 수가 같아야 해서 짝수 시각만 가능하다는 것과 u_{2n} 의 식을 적고, 스털링 공식으로 1/√(πn) 과 견준다. (6)의 (i)과 (iii)에 해당한다. 출처는 이 어림을 u_{2n} 의 급수가 발산한다는 데 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

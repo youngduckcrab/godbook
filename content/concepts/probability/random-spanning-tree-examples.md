@@ -13,11 +13,19 @@ sources:
   - ref: kozdron-richards-stroock-wilson-algorithm
     loc: "6. Cayley's theorem, 식 (17) (p.13–14)"
     checked: original
-    note: "출처는 꼭짓점이 N + 1 개인 완전그래프에서 한 점에서 멈추는 걷기의 방문 횟수의 기댓값을 식 (17)로 구해 곱하고 케일리의 정리를 얻는다. (4)의 (i)은 같은 회로망에서 점을 여럿 지운 행렬식이고, 여기서는 행 연산으로 구한다. (ii)와 (iii)은 고리를 지운 경로의 확률에서 얻는다."
+    note: "출처는 꼭짓점이 N + 1 개인 완전그래프에서 한 점에서 멈추는 걷기의 방문 횟수의 기댓값을 식 (17)로 구해 곱하고 케일리의 정리를 얻는다. (4)의 (i)은 같은 회로망에서 점을 여럿 지운 행렬식이고, 여기서는 행 연산으로 구한다. 출처도 라플라스 행렬의 행렬식을 열 연산으로 구해 케일리의 정리를 얻을 수 있다고 적는다(p.13). (ii)와 (iii)은 고리를 지운 경로의 확률에서 얻는다."
   - ref: grinberg-introduction-to-graph-theory
-    loc: "5.14.4 의 Theorem 5.14.8 (p.234)"
+    loc: "5.14.5절의 완전그래프의 행렬식 계산과 Theorem 5.14.8 (p.232–234); 5.4절의 Example 5.4.4 (p.167–168)"
     checked: original
-    note: "출처의 Theorem 5.14.8 은 꼭짓점이 정해진 n 개인 나무가 nⁿ⁻² 개라는 케일리 공식이다. 모두가 이웃인 회로망의 무작위 생성나무는 이 나무들 가운데 하나를 균등하게 고른 것이다."
+    note: "출처의 Theorem 5.14.8 은 꼭짓점이 정해진 n 개인 나무가 nⁿ⁻² 개라는 케일리 공식이다. 모두가 이웃인 회로망의 무작위 생성나무는 이 나무들 가운데 하나를 균등하게 고른 것이다. p.233 은 한 점을 지운 라플라스 행렬식을 행 연산으로 구하고, 이것이 (4)의 (i)에서 t = n − 1 인 경우이다. Example 5.4.4 는 꼭짓점 n개인 사이클 그래프의 생성나무가 n개라는 것이고, (2)에서 전도도가 모두 같은 경우의 (n − 1)/n 은 그 가운데 정해진 변을 갖는 것이 n − 1 개라는 말이다."
+  - ref: markowsky-palacios-adding-or-removing-an-edge
+    loc: "3절, Corollary 2 의 증명 (p.6), Theorem 4 뒤의 예 (p.7)"
+    checked: original
+    note: "출처는 저항이 모두 1 일 때 이웃한 두 점의 유효저항이 완전그래프에서 2/n, 사이클 그래프에서 (n − 1)/n 이라고 적는다. (1)과, (2)에서 전도도가 모두 같은 경우의 확률과 같은 수이다. p.7 의 예에는 정육면체도 있다."
+  - ref: doyle-snell-random-walks-and-electric-networks
+    loc: "1.3.4 Effective resistance and the escape probability (p.44–46)"
+    checked: original
+    note: "정육면체의 이웃한 두 점 사이의 유효저항 7/12 를 대칭과 직렬, 병렬로 구한다. (3)의 확률과 같은 수이다. 출처는 생성나무로 적지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

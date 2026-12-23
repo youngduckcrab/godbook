@@ -10,13 +10,13 @@ summary: 유한한 연결 회로망의 생성나무마다 변의 전도도를 �
 requires: [weighted-network, graph, graph-isomorphism, subgraph, walk-and-path-in-a-graph, components-of-a-graph, tree, unique-paths-in-a-tree, spanning-tree, edges-of-a-tree, finite-set, subset-of-finite-set, number-of-elements-is-unique, number-of-functions, injective-surjective-bijective, mathematical-induction, real-number-arithmetic, order-properties-of-reals, power-of-a-real-number, sum-over-a-finite-set, ring-examples, product-over-a-finite-set-in-a-commutative-ring, discrete-probability-space, uniform-distribution, expectation]
 sources:
   - ref: cibulka-et-al-rayleigh-monotonicity
-    loc: "첫 문단 (p.1)"
+    loc: "첫 문단 (p.1), Theorem 1 앞의 X(G; e, f) 의 정의 (p.2)"
     checked: original
     note: "출처 p.1 은 양수 전도도가 붙은 연결 그래프에서 생성나무의 변의 전도도를 곱해 모든 생성나무에 대해 더한 것을 'tree-generating polynomial' 이라 하고 T(G; y) 로 쓴다. 이 항목의 W_c 이다. 출처의 그래프는 고리와 겹친 변을 허락하고, 이 항목의 고리는 G_c 의 변이 아니어서 생성나무에 들지 않는다. p.2 는 서로 다른 두 변 e, f 를 하나씩 더하면 모두 생성나무가 되는 숲 F 의 집합을 X(G; e, f) 로 쓴다. 이런 F 는 e 의 두 끝을 가르는 두 조각 숲이면서 f 의 두 끝도 가르는 것이다."
   - ref: grinberg-introduction-to-graph-theory
-    loc: "5.19.1 Definitions, Definition 5.19.1 (c), p.279"
+    loc: "5.19.1 Definitions, 첫 문단 (p.278), Definition 5.19.1 (c) (p.279); 5.4절의 Example 5.4.4 (p.167–168)"
     checked: original
-    note: "출처는 방향 다중그래프의 화살마다 가환환의 원소를 무게로 주고, 부분 방향 그래프의 무게를 그 화살의 무게의 곱으로 정한다. 이 항목의 w(H) 는 방향이 없는 그래프에서 같은 것을 한 것이다. 무게가 모두 1 이면 무게의 합이 개수가 된다는 말은 같은 절의 첫 문단(p.278)에 있다."
+    note: "출처는 방향 다중그래프의 화살마다 가환환의 원소를 무게로 주고, 부분 방향 그래프의 무게를 그 화살의 무게의 곱으로 정한다. 이 항목의 w(H) 는 방향이 없는 그래프에서 같은 것을 한 것이다. 무게가 모두 1 이면 무게의 합이 개수가 된다는 말은 같은 절의 첫 문단(p.278)에 있다. Example 5.4.4 는 꼭짓점 n개인 사이클 그래프에서 변을 하나 지운 것들이 생성나무 전체라는 것이고, 예시 '둘러선 네 점의 두 조각 숲'의 생성나무 네 개가 n = 4 인 경우이다."
   - ref: kozdron-richards-stroock-wilson-algorithm
     loc: "1. Introduction (p.1–2)"
     checked: original
