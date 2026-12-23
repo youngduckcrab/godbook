@@ -59,6 +59,7 @@
 | 치환 쌍 | $(\sigma, \tau)$, $\lambda$, $\pi_g$, $i_k$ | `coverings-of-wedge-of-two-circles`. λ : {1, …, k} → 섬유에 대하여 λ(i)·a = λ(σ(i)), λ(i)·b = λ(τ(i)). i_k 는 항등치환. **⟨{σ, τ}⟩ 가 추이적으로 작용하면 추이적인 쌍.** 증명 속의 π_g(λ(i)·g = λ(π_g(i)))는 **π_{gh} = π_h π_g** 이므로 준동형이 아니고, g ↦ π_g⁻¹ 가 준동형이다 |
 | 겹치는 글자 σ, τ, α, β, K, N | $\sigma$, $\tau$, $\alpha$, $\beta$, $K$, $N$ | 항목마다 그 자리에서 밝힌다. **σ**: D_∞ 의 x ↦ −x, 지수의 합 σ_x, `attaching-a-disk` (5)의 연속 경로, 치환 쌍의 첫째, 덮개 변환 σ_ζ. **τ**: D_∞ 의 x ↦ x + 1, 생성나무의 경로 τ_u, 치환 쌍의 둘째, 덮개 변환 τ_k. **α, β**: 융합곱의 준동형, 클라인 병의 경로, 평면의 변환, 자명한 쌍의 전단사 β. **K**: 교환자 부분군, 복합체, 부분군. **N**: 융합곱의 정규부분군, 행렬, 복합체, 정규화 부분군 N_G(P). 5단원 (4)(i)에서 [α] ↦ σ, [β] ↦ τ 이다 |
 
+- 매듭 이론 입문에서는 ε 이 교차점의 부호라서 자유군의 항등원(빈 낱말)을 e 로 쓴다. 그 강의의 땋임의 지수 합 es(β)(`braid-group` (3))와 여기의 지수 합 α_S(g) 는 다른 함수이다.
 - 자유군과 피복 공간의 항목 안의 이름: `ping-pong-lemma` 의 X_a, X_b, `free-group-of-integer-matrices` 의 P_λ, Q_λ(위삼각·아래삼각)와 정수 행렬 A, B, U, V, `free-product-examples` 의 x, y, s, t, `ping-pong-for-free-products` 의 X_A, X_B, `subgroups-of-free-group-examples` 의 H₁, H₂, H₃, B, C, D(D 는 원판이 아니다), `first-homology-as-abelianization` 의 h.
 
 ## 용어
@@ -77,6 +78,7 @@
 - **보편 피복**은 단일연결인 피복이라는 뜻으로만 정의한다. "다른 피복을 모두 덮는다"는 X 가 국소 경로연결일 때의 정리((3))이다.
 - **잔류유한군**은 `free-groups-are-residually-finite` 에서만 쓴다. 정규닫힘·정규형·정규 피복·정규부분군의 "정규"는 서로 다른 말이다.
 - **D_∞ 와 D**: 정보이론의 상대 엔트로피 \operatorname{D}(p‖q) 는 무한 이면체군 \operatorname{D}_∞ 와 같은 곧은 글자이지만 늘 두 분포를 붙여 쓴다(`information-theory-intro.md`).
+- 동역학계 입문(`dynamical-systems-intro.md`)의 **낱말**은 글자 1, …, N 의 유한한 열이고 줄이기와 역글자가 없다. 추이적도 거기서는 사상의 성질이다.
 
 ## 증명되어 번호로 인용하는 것
 

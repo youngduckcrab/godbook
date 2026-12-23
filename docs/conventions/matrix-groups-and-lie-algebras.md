@@ -51,6 +51,7 @@
 ## 용어
 
 - 행렬군과 리 대수 입문의 용어: **노름**·**거리**(행렬의)·**ℝ 위의 부분공간**(`matrix-space-metric`), **닫힌 행렬군**(`closed-matrix-group`), **특수선형군**(`special-linear-group`), **직교군**·**회전군**(특수직교군)·**회전행렬**(`rotation-group`), **유니터리 군**·**특수 유니터리 군**(`special-unitary-group`), **하이젠베르크 군**·**아핀 군**·**유클리드 군**(`matrix-group-examples`), **사원수**·**순허수 사원수**·사원수의 **스칼라부**·**벡터부**·**켤레**·**절댓값**(`quaternion`), **단위 사원수**(`unit-quaternions`), **외적의 행렬**·**축**·**각**·**회전**(`rotation-about-an-axis`), **회전축 정리**(`euler-rotation-theorem`), **국소 로그**(`local-matrix-logarithm`), **리 곱 공식**(`lie-product-formula`), **한 매개변수 부분군**(`one-parameter-subgroup` — 함수이다), **리 대수**·**리 괄호**·**부분 리 대수**·**아이디얼**(리 대수의 — 환의 아이디얼과 다르다)·**리 대수 준동형**·**가환** 리 대수·**ℝ 위로 본**(`lie-algebra`), **G 의 리 대수**(`lie-algebra-of-a-matrix-group`), **닫힌 부분군 정리**(`closed-subgroup-theorem`), 행렬군의 **차원**·**이산**(`dimension-of-a-matrix-group`), **연속 준동형**·**행렬군의 동형사상**·**행렬군으로서 동형**(`continuous-homomorphism-of-matrix-groups`), **딸림 표현**(`adjoint-representation`), **리 대수의 딸림 표현**(`lie-algebra` (9)), 리 대수의 **표현**·**σ-불변**·**기약 표현**·**자명한 표현**·**표준 표현**·**부분표현**·**얽힘 사상**·**표현으로서 동형**(`representation-of-a-lie-algebra`), **표준 모형**(`irreducible-representations-of-sl2`), **연속 표현**·**Σ-불변**·**기약 연속 표현**·**얽힘 행렬**·**연속 표현으로서 동형**(`continuous-representation-and-lie-algebra`), **m차 동차 다항함수**(`irreducible-representations-of-su2`). 행렬의 급수가 **수렴한다**는 말은 `exponential-estimates` 에서 성분마다의 수렴으로 정한다.
+- 동역학계 입문(`dynamical-systems-intro.md`)의 rot_α 는 원 위의 회전이고 **α = 1 이 한 바퀴**이다. 여기의 Rot(u, θ)(라디안)와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

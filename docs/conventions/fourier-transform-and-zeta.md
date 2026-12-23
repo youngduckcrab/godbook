@@ -31,6 +31,8 @@
 | 임계띠, 임계선 | $0 < \operatorname{Re} s < 1$, $\operatorname{Re} s = \frac{1}{2}$ | `nontrivial-zeros-of-zeta`. **임계띠는 열린 띠**이고 두 경계 직선을 품지 않는다. 기호를 두지 않는다. 임계선 위의 실함수 v(y) = Υ(½ + iy) 는 `completed-zeta-on-the-critical-line` 안의 이름이다 |
 | 항목 안의 이름 | $N$, $V$, $W$, $h$, $s_{2k}$, $P$, $q_n$, $A_R$, $M_R$, $R_n$, $\zeta_1$, $E$, $v$ | 차례로 `heisenberg-uncertainty-principle`(N, V, W), `power-series-of-x-coth-x`(h, s_{2k}), `extended-gamma-function`(P), `gamma-limit-product`(q_n, A_R, M_R), `euler-sine-product-and-reflection-formula`(R_n), `zeta-on-the-punctured-plane`(h, ζ_1), `entire-form-of-completed-zeta`(E), `completed-zeta-on-the-critical-line`(v). 다른 항목에서 쓰려면 뜻을 다시 적는다 |
 
+- 랜덤워크와 전기회로망의 𝖥(a, b)(두 조각 숲의 집합), 𝖳_{a,b}(나무 회로망), 𝖶_n(걸음의 열의 집합)은 푸리에 변환 𝖥, 세타 함수 𝖳, 𝖶(s) 와 글자가 같고 다른 대상이다.
+
 ## 용어
 
 - 푸리에 변환과 제타 함수의 함수 방정식의 용어: **이상적분의 구간**·**국소 적분가능**(복소수값)·**끝값**·**소진 구간열**·**표준 소진 구간열**(`improper-integral-of-complex-valued-function`), **상수 A 로 알맞게 감소한다**(`function-of-moderate-decrease`), **급감소함수**(슈바르츠 함수, `rapidly-decreasing-function`), **푸리에 변환**(`fourier-transform`), **합성곱**(`convolution-on-the-line`), **가우스 핵**(`gaussian-kernel`), **양쪽으로 절대수렴한다**·**주기화**(`periodization`), **쌍곡코탄젠트**(`partial-fractions-of-hyperbolic-cotangent`), **세타 함수**(`theta-function`), **복소 감마함수**(`complex-gamma-function`), **완비 제타 함수**(`completed-zeta-function`), **자명한 영점**(`trivial-zeros-of-zeta`), **자명하지 않은 영점**·**임계띠**·**임계선**·**리만 가설**(`nontrivial-zeros-of-zeta`). 이름 붙은 정리: **푸리에 변환의 곱셈 공식**, **푸리에 반전 공식**, **플랑셰렐 공식**, **하이젠베르크 불확정성 부등식**, **푸아송 합 공식**, **세타 함수의 변환식**, **사인의 곱**과 **반사 공식**, **감마함수의 배가 공식**, **제타 함수의 함수 방정식**(대칭꼴)과 **비대칭꼴 함수 방정식**.
@@ -43,6 +45,7 @@
 - **세타 함수의 멜린 적분**은 한 식의 이름이다. 멜린 변환을 따로 정의하지 않는다.
 - **함수 방정식**이라고만 하면 대칭꼴(`functional-equation-of-zeta`)이다. Γ 로 쓴 (2)는 s 가 −2, −4, … 와 3, 5, 7, … 일 때 식 자체가 정해지지 않으므로, 모든 s ≠ 0, 1 에서 쓰려면 𝖦 로 쓴 (1)이나 Υ(1 − s) = Υ(s)(`completed-zeta-function` (2))를 인용한다. 이상적분의 `gamma-functional-equation`(Γ(x + 1) = xΓ(x))은 다른 식이다.
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 ζ_1, ζ_2 는 A_6 의 기약 지표이고 제타 함수와 다르다.
+- 베르누이 다항함수 Ber_n 은 수치해석 입문(`numerical-analysis-intro.md`)의 `bernoulli-polynomials` 에 있고, `zeta-at-even-integers` 의 b_k 와의 관계는 그 (5)이다. 베르누이 수의 기호는 없다.
 
 ## 증명되어 번호로 인용하는 것
 

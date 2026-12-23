@@ -1,0 +1,10 @@
+type: paper
+authors: [Helmut H. Pitters]
+title: "Lévy's second arcsine law via the ballot theorem"
+edition: "arXiv:2505.12374 v1 (2025-05-18)"
+year: 2025
+url: https://arxiv.org/abs/2505.12374
+arxiv: "2505.12374"
+access: open
+license: CC BY 4.0
+note: "브라운 운동이 0 위에 머문 시간의 아크사인 법칙을 투표 정리로 증명하는 논문이다. 투표 정리의 강한 꼴(Theorem 2)과 약한 꼴은 2쪽에 증명 없이 적혀 있다. 쪽은 PDF 쪽이다. PDF sha256 d0c2816e4a4d7e66660035146de9737ace547b6abddd25255d69a9dbc88c1f06."

@@ -13,7 +13,7 @@ sources:
   - ref: stein-elementary-number-theory
     loc: 2.1.1절 Linear Equations Modulo n, Proposition 2.1.15 (Solvability), p.25. 앞의 예(2x ≡ 1 (mod 4)는 해가 없고 2x ≡ 2 (mod 4)는 x = 1, 3), p.24
     checked: original
-    note: "진술은 같다(출처는 ax ≡ b (mod n)이 해를 가질 필요충분조건이 gcd(a, n) | b라고 적는다). 이 항목은 a, b가 정수이고 n이 자연수임을 밝히고, gcd(a, n)이 정의되는 까닭(n ≥ 1이어서 a와 n이 둘 다 0은 아니다)을 적었다. (⇒)의 증명은 출처와 같은 발상이다(g | n이고 g | a이면 g | b). (⇐)는 출처와 다르다. 출처는 ax ≡ b (mod n)을 (a/g)x ≡ b/g (mod n/g)로 바꾸고 'gcd(a/g, n/g) = 1이므로 Proposition 2.1.13이 풀이를 준다'고 한다. gcd(a/g, n/g) = 1은 출처에서 증명되지 않고, Proposition 2.1.13은 완전잉여계의 원소 개수(Lemma 2.1.12의 #aR = n)에 기댄다. 이 사이트에는 유한집합의 세기가 없으므로 따르지 않았고, 베주 항등식 g = ax₀ + ny₀에서 x = x₀(b/g)가 해임을 직접 보인다. 출처는 이 절에서 해의 개수를 진술하지 않고('more than one'이라고만 적는다), 이 항목도 해의 개수는 주장하지 않는다. 예시와 반례의 수는 새로 만들었다."
+    note: "진술은 같다(출처는 ax ≡ b (mod n)이 해를 가질 필요충분조건이 gcd(a, n) | b라고 적는다). 이 항목은 a, b가 정수이고 n이 자연수임을 밝히고, gcd(a, n)이 정의되는 까닭(n ≥ 1이어서 a와 n이 둘 다 0은 아니다)을 적었다. (⇒)의 증명은 출처와 같은 발상이다(g | n이고 g | a이면 g | b). (⇐)는 출처와 다르다. 출처는 ax ≡ b (mod n)을 (a/g)x ≡ b/g (mod n/g)로 바꾸고 'gcd(a/g, n/g) = 1이므로 Proposition 2.1.13이 풀이를 준다'고 한다. gcd(a/g, n/g) = 1은 출처에서 증명되지 않고, Proposition 2.1.13은 완전잉여계의 원소 개수(Lemma 2.1.12의 #aR = n)에 기댄다. 이 단원까지는 유한집합의 세기를 쓰지 않으므로 따르지 않았고, 베주 항등식 g = ax₀ + ny₀에서 x = x₀(b/g)가 해임을 직접 보인다. 출처는 이 절에서 해의 개수를 진술하지 않고('more than one'이라고만 적는다), 이 항목도 해의 개수는 주장하지 않는다. 예시와 반례의 수는 새로 만들었다."
 status: reviewed
 review_note: "2026-11-16 독립 검토 2회 통과. 진술 틀과 인용 근거((Z1)–(Z5)), 출처 표기, 틀리게 읽히는 설명 문장을 보완했다."
 added: 2026-11-16

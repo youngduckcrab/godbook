@@ -1,0 +1,147 @@
+---
+title: 이면체군으로 가는 준동형과 색칠
+title_en: Homomorphisms to Dihedral Groups and Colorings
+aliases: [이면체 표현, 폭스 색칠과 이면체군, 반사로 보내는 준동형, dihedral representations of a knot group, Fox colorings and dihedral groups, homomorphisms to dihedral groups]
+kind: theorem
+field: low-dimensional-topology
+msc: ["57K10", "20F05"]
+level: undergrad
+summary: 다이어그램을 n가지 색으로 칠하는 폭스 색칠은, 다이어그램의 군에서 이면체군으로 가며 변의 생성원을 모두 반사로 보내는 준동형과 하나씩 대응한다. 색들의 차가 준동형의 상을 정한다. 매듭 다이어그램에서는 이면체군으로 가는 준동형의 수가 색칠의 수에 n을 더한 것이다.
+requires: [set, function, function-composition, injective-surjective-bijective, group, subgroup, subgroup-generated-by-a-subset, group-homomorphism, group-isomorphism, homomorphism-kernel-and-image, conjugacy-class, order-of-an-element, integers-modulo-n, number-groups, dihedral-group, disjoint-union-count, link-diagram, link-diagram-examples, quandle, quandle-coloring, fox-coloring, tricoloring-examples, determinant-of-a-link-diagram, determinant-detects-colorings, group-of-a-link-diagram, abelianization-of-link-group]
+proof: full
+sources:
+  - ref: przytycki-3-coloring
+    loc: "Lemma 3.10, p. 18"
+    checked: original
+    note: "출처는 다이어그램의 n-색칠과, 군 Π_D 에서 이면체군 D_n 으로 가며 호의 생성원을 반사로 보내는 준동형 사이의 전단사를 증명 없이 진술한다. (2)가 같은 내용이다. (3)과 (4)는 그 준동형의 상과, 생성원을 반사로 보내지 않는 준동형까지 센 것이다."
+  - ref: carter-quandle-ideas
+    loc: "Example 2.1, p. 4"
+    checked: original
+    note: "출처는 이면체 퀀들이 정n각형의 반사의 집합에 켤레 연산을 준 것이라고 말한다. (1)이 이 내용을 이 사이트의 이면체군에서 확인한 것이다."
+status: reviewed
+review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
+updated: 2026-12-23
+added: 2026-12-23
+---
+
+:::statement
+$n \ge 3$인 자연수 $n$에 대하여 이면체군 $D_n$과 그 원소 $r$, $s$, 회전과 반사는 [[dihedral-group|이면체군]]의 것이다. 그 항목은 $D_n$을 $n \ge 3$에서만 정하므로 이 항목에서도 $n \ge 3$이다. $D$가 [[link-diagram|연환 다이어그램]]이라 하고, $\operatorname{KG}(D)$와 $\xi_D : E_D \to \operatorname{KG}(D)$는 [[group-of-a-link-diagram|다이어그램의 군]]의 것, $\operatorname{Fox}_n(D)$와 자명한 색칠은 [[fox-coloring|폭스 n-색칠]]의 것, $\operatorname{Conj}(G)$와 $\operatorname{Di}(A)$는 [[quandle|퀀들]]의 것이라 하자. 함수 $\theta_n : \mathbb{Z}_n \to D_n$을 $\theta_n([k]) = r^k s$로 정한다.
+
+1. (반사의 퀀들) $D_n$의 반사 전체의 집합은 $\operatorname{Conj}(D_n)$의 연산으로 퀀들이고, $\theta_n$은 $\operatorname{Di}(\mathbb{Z}_n)$에서 이 퀀들로의 전단사인 퀀들 준동형이다. 곧 모든 정수 $k$, $l$에서 $(r^l s)^{-1}(r^k s)(r^l s) = r^{2l-k}s$이다.
+2. (색칠과 준동형) $\lambda \in \operatorname{Fox}_n(D)$이면 $f_\lambda \circ \xi_D = \theta_n \circ \lambda$인 준동형 $f_\lambda : \operatorname{KG}(D) \to D_n$이 꼭 하나 있다. $\lambda$에 $f_\lambda$를 대응시키는 함수는, $\operatorname{Fox}_n(D)$에서 "모든 변 $p$에서 $f(\xi_D(p))$가 반사"인 준동형 $f : \operatorname{KG}(D) \to D_n$ 전체의 집합으로의 [[injective-surjective-bijective|전단사]]이다.
+3. (상) $\lambda \in \operatorname{Fox}_n(D)$라 하고, $H_\lambda$를 $\{\lambda(p) - \lambda(q) : p, q \in E_D\}$가 생성하는 $(\mathbb{Z}_n, +)$의 부분군이라 하자.
+   - (i) $f_\lambda$의 상의 원소는 $2|H_\lambda|$개이다. 상에 있는 회전은 정확히 $[k] \in H_\lambda$인 $r^k$이다.
+   - (ii) $f_\lambda$의 상의 원소가 $2$개인 것은 정확히 $\lambda$가 자명한 색칠일 때이고, $f_\lambda$가 전사인 것은 정확히 $H_\lambda = \mathbb{Z}_n$일 때이다.
+   - (iii) $f_\lambda$의 상이 아벨군인 것은 정확히 모든 $p, q \in E_D$에서 $2\lambda(p) = 2\lambda(q)$일 때이다.
+4. (매듭 다이어그램) $D$가 매듭 다이어그램이라 하자.
+   - (i) 준동형 $f : \operatorname{KG}(D) \to D_n$은 변의 생성원을 모두 반사로 보내거나 모두 같은 회전으로 보낸다. 따라서 준동형 $\operatorname{KG}(D) \to D_n$은 정확히 $|\operatorname{Fox}_n(D)| + n$개이다.
+   - (ii) $\lambda \in \operatorname{Fox}_n(D)$에 대하여 $f_\lambda$의 상이 아벨군인 것은 정확히 $\lambda$가 자명한 색칠일 때이다.
+   - (iii) $\operatorname{dt}(D) \ne 1$이면 $\operatorname{KG}(D)$는 아벨군이 아니다. $\operatorname{dt}$는 [[determinant-of-a-link-diagram|다이어그램의 행렬식]]이다.
+:::
+
+:::english
+For a natural number $n \ge 3$, the dihedral group $D_n$, its elements $r$, $s$, rotations and reflections are as in the entry on dihedral groups. That entry defines $D_n$ only for $n \ge 3$, so $n \ge 3$ in this entry too. Let $D$ be a link diagram, and let $\operatorname{KG}(D)$ and $\xi_D : E_D \to \operatorname{KG}(D)$ be as in the entry on the group of a link diagram, $\operatorname{Fox}_n(D)$ and trivial colorings as in the entry on Fox $n$-colorings, and $\operatorname{Conj}(G)$ and $\operatorname{Di}(A)$ as in the entry on quandles. Define $\theta_n : \mathbb{Z}_n \to D_n$ by $\theta_n([k]) = r^k s$.
+
+1. (The quandle of reflections) The set of all reflections of $D_n$ is a quandle under the operation of $\operatorname{Conj}(D_n)$, and $\theta_n$ is a bijective quandle homomorphism from $\operatorname{Di}(\mathbb{Z}_n)$ to it. That is, $(r^l s)^{-1}(r^k s)(r^l s) = r^{2l-k}s$ for all integers $k$, $l$.
+2. (Colorings and homomorphisms) If $\lambda \in \operatorname{Fox}_n(D)$, there is exactly one homomorphism $f_\lambda : \operatorname{KG}(D) \to D_n$ with $f_\lambda \circ \xi_D = \theta_n \circ \lambda$. Assigning $f_\lambda$ to $\lambda$ is a bijection from $\operatorname{Fox}_n(D)$ to the set of all homomorphisms $f : \operatorname{KG}(D) \to D_n$ such that $f(\xi_D(p))$ is a reflection for every edge $p$.
+3. (Image) Let $\lambda \in \operatorname{Fox}_n(D)$ and let $H_\lambda$ be the subgroup of $(\mathbb{Z}_n, +)$ generated by $\{\lambda(p) - \lambda(q) : p, q \in E_D\}$.
+   - (i) The image of $f_\lambda$ has $2|H_\lambda|$ elements. The rotations in the image are exactly the $r^k$ with $[k] \in H_\lambda$.
+   - (ii) The image of $f_\lambda$ has $2$ elements if and only if $\lambda$ is a trivial coloring, and $f_\lambda$ is surjective if and only if $H_\lambda = \mathbb{Z}_n$.
+   - (iii) The image of $f_\lambda$ is abelian if and only if $2\lambda(p) = 2\lambda(q)$ for all $p, q \in E_D$.
+4. (Knot diagrams) Let $D$ be a knot diagram.
+   - (i) A homomorphism $f : \operatorname{KG}(D) \to D_n$ sends the generators of the edges either all to reflections or all to one and the same rotation. Hence there are exactly $|\operatorname{Fox}_n(D)| + n$ homomorphisms $\operatorname{KG}(D) \to D_n$.
+   - (ii) For $\lambda \in \operatorname{Fox}_n(D)$, the image of $f_\lambda$ is abelian if and only if $\lambda$ is a trivial coloring.
+   - (iii) If $\operatorname{dt}(D) \ne 1$, then $\operatorname{KG}(D)$ is not abelian. Here $\operatorname{dt}$ is the determinant of a diagram.
+:::
+
+## 직관
+
+폭스 색칠의 규칙은 아래로 지나기 전후의 두 색의 합이 위 가닥의 색의 두 배라는 것이었습니다. 정$n$각형의 꼭짓점을 $\mathbb{Z}_n$으로 놓으면 색 $k$를 색 $2l - k$로 바꾸는 것은 $l$을 가운데 두고 뒤집는 것입니다. 그러니 색 $k$마다 반사를 하나 정해 두고, 색을 바꾸는 일을 반사로 켤레를 취하는 일로 읽을 수 있습니다. (1)의 등식이 그 말입니다.
+
+앞 단원의 색칠은 숫자를 붙이는 규칙이었고 왜 그런 규칙이 불변량을 주는지 규칙만 보아서는 알기 어려웠습니다. (2)는 그 까닭을 보여 줍니다. $n$-색칠은 매듭군이 정$n$각형의 대칭으로 움직이는 방법입니다. 매듭군이 불변량이므로 그 방법의 수도 불변량입니다.
+
+색이 모두 같으면 생성원이 모두 한 반사로 가고, 상은 그 반사와 항등원뿐입니다. 서로 다른 색이 나오면 두 반사의 곱인 회전이 상에 들어옵니다. (3)은 어떤 회전이 들어오는지를 색들의 차로 말합니다. 매듭 다이어그램에서는 한 걸음 더 나아가, 자명하지 않은 색칠이 하나만 있어도 매듭군이 아벨군이 아니라고 결론지을 수 있습니다. 아벨화로는 보이지 않던 엉킴을 이면체군이 봅니다.
+
+## 증명
+
+:::idea
+색 $[k]$를 반사 $r^k s$로 바꾸면 이면체 퀀들이 켤레 퀀들 안으로 들어간다. 그러면 $n$-색칠은 반사만 쓰는 $\operatorname{Conj}(D_n)$-색칠이고, 다이어그램의 군의 보편 성질이 이것을 준동형으로 바꾼다.
+:::
+
+:::hint
+(3)에서는 $[k_0]$이 색 하나일 때 $\{r^m : [m] \in H_\lambda\} \cup \{r^{m+k_0}s : [m] \in H_\lambda\}$가 부분군인지 보세요.
+:::
+
+:::hint
+(4)의 (i)에서는 매듭 다이어그램의 모든 변의 생성원이 서로 켤레라는 것을 쓰세요. 회전의 켤레는 회전입니다.
+:::
+
+:::proof
+**(1)** 이면체군의 4에 의해 $(r^l s)^{-1} = r^l s$이므로, 이면체군의 3에 의해
+$$
+\begin{aligned}
+&(r^l s)(r^k s)(r^l s) \\
+&\quad = r^{l-k}(r^l s) = r^{2l-k}s
+\end{aligned}
+$$
+이다. 따라서 반사 둘의 켤레 연산의 값은 반사이고, 반사 전체는 유한집합이므로 퀀들의 6에 의해 퀀들이다. 이면체군의 3과 4에 의해 $\theta_n$은 잘 정해지고 $\mathbb{Z}_n$에서 반사 전체로의 전단사이다. $\operatorname{Di}(\mathbb{Z}_n)$에서 $[k] \triangleleft [l] = [2l - k]$이므로 위의 등식은 $\theta_n$이 퀀들 준동형이라는 말이다.
+
+**(2)** 반사 전체의 퀀들을 $W$라 하자. 퀀들 색칠의 4에 의해 $\operatorname{Fox}_n(D) = \operatorname{QC}_{\operatorname{Di}(\mathbb{Z}_n)}(D)$이다. $\theta_n$과 그 역함수는 퀀들 준동형이므로([[quandle-coloring|퀀들 색칠]]의 2) $\lambda$에 $\theta_n \circ \lambda$를 대응시키는 함수는 $\operatorname{Fox}_n(D)$에서 $\operatorname{QC}_W(D)$로의 전단사이다. $W$의 연산은 $\operatorname{Conj}(D_n)$의 연산을 제한한 것이므로, $\operatorname{QC}_W(D)$는 값이 모두 반사인 $\operatorname{Conj}(D_n)$-색칠 전체와 같다. 다이어그램의 군의 1에 의해 이런 색칠은 $f \circ \xi_D$의 값이 모두 반사인 준동형 $f$와 하나씩 대응한다.
+
+**(3)** (i) 변 하나의 색을 $[k_0]$이라 하고
+$$
+\begin{aligned}
+B = {}&\{r^m : [m] \in H_\lambda\} \\
+&\cup \{r^{m+k_0}s : [m] \in H_\lambda\}
+\end{aligned}
+$$
+라 하자. $H_\lambda$가 부분군이므로 이면체군의 3에 의해 $B$의 두 원소의 곱은 $B$에 속하고, 이면체군의 4에 의해 $B$의 원소의 역원도 $B$에 속한다. 곧 $B$는 부분군이다. 모든 색 $[k]$에서 $[k - k_0] \in H_\lambda$이므로 $\theta_n(\lambda(p))$는 모두 $B$에 속한다. $\xi_D$의 값들이 $\operatorname{KG}(D)$를 생성하므로 $f_\lambda$의 상은 $\theta_n(\lambda(p))$들이 생성하는 부분군이고, $B$에 들어 있다. 거꾸로 색 $[k]$, $[l]$에 대하여 $(r^k s)(r^l s) = r^{k-l}$이 상에 있으므로 $[m] \in H_\lambda$인 $r^m$은 모두 상에 있고, $r^{k_0}s$도 상에 있으므로 $B$는 상에 들어 있다. 따라서 상은 $B$이다. 이면체군의 3에 의해 $B$의 회전은 $|H_\lambda|$개, 반사도 $|H_\lambda|$개이다.
+
+(ii) $|H_\lambda| = 1$인 것은 색의 차가 모두 $[0]$인 것과 같다. 상이 $D_n$인 것은 $2|H_\lambda| = 2n$인 것과 같다.
+
+(iii) 상은 $\theta_n(\lambda(p))$들이 생성하므로 아벨군인 것은 이 반사들이 서로 교환되는 것과 같다. 색이 $[k]$, $[l]$인 두 반사가 교환되는 것은 $r^{k-l} = r^{l-k}$, 곧 $2[k] = 2[l]$인 것과 같다.
+
+**(4)** (i) $D$의 성분이 하나이므로 다이어그램의 군의 4에 의해 모든 $\xi_D(p)$는 서로 켤레이고, $f(\xi_D(p))$들도 $D_n$에서 서로 켤레이다. 이면체군의 3과 4에 의해 $r^l r^k r^{-l} = r^k$이고 $(r^l s)r^k(r^l s)^{-1} = r^{l-k}s \cdot r^l s = r^{-k}$이므로 회전의 켤레는 회전이다. 따라서 하나가 회전이면 모두 회전이고, 하나가 반사이면 모두 반사이다. 모두 회전이면 $f$의 상은 회전들의 아벨군에 들어 있고, 상에서 켤레인 원소는 서로 같으므로 $f(\xi_D(p))$는 모두 한 회전이다. 거꾸로 회전 $r^k$마다 모든 변의 값이 $r^k$인 상수 색칠에 대응하는 준동형이 하나 있다. 회전은 $n$개이므로 이런 준동형은 $n$개이다. 반사로 보내는 준동형은 (2)에 의해 $|\operatorname{Fox}_n(D)|$개이고, 두 경우는 겹치지 않는다.
+
+(ii) 상이 아벨군이면 상에서 켤레인 원소는 서로 같고, 모든 $\xi_D(p)$는 서로 켤레이므로 $f_\lambda(\xi_D(p))$는 모두 같다. $\theta_n$이 단사이므로 $\lambda$는 자명한 색칠이다. $\lambda$가 자명한 색칠이면 (3)의 (ii)에 의해 상의 원소가 $2$개이고, (3)의 (iii)에 의해 상은 아벨군이다.
+
+(iii) $D$가 매듭 다이어그램이므로 다이어그램의 행렬식의 5에 의해 $\operatorname{dt}(D)$는 홀수이다. $\operatorname{dt}(D) \ne 1$이면 $n = \operatorname{dt}(D) \ge 3$으로 둘 수 있고, $\gcd(n, \operatorname{dt}(D)) > 1$이므로 [[determinant-detects-colorings|행렬식과 자명하지 않은 색칠]]의 1에 의해 자명하지 않은 $n$-색칠 $\lambda$가 있다. (ii)에 의해 $f_\lambda$의 상은 아벨군이 아니다. 아벨군의 준동형에 의한 상은 아벨군이므로 $\operatorname{KG}(D)$는 아벨군이 아니다.
+:::
+
+## 예시와 반례
+
+:::example[세잎매듭과 정삼각형]
+[[link-diagram-examples|오른손 세잎매듭]]에는 $3$-색칠이 $9$개 있습니다([[tricoloring-examples|세잎매듭은 자명하지 않다]]의 (2)). (4)의 (i)에 의해 $D_3$으로 가는 준동형은 $9 + 3 = 12$개입니다. 자명하지 않은 색칠 $6$개에서는 $H_\lambda = \mathbb{Z}_3$이므로 준동형이 전사입니다. 자명한 색칠 $3$개에서는 상의 원소가 $2$개이고, 회전으로 가는 준동형 $3$개의 상은 원소가 $1$개이거나 $3$개입니다.
+:::
+
+:::example[8자 매듭과 정오각형]
+8자 매듭의 다이어그램에는 $5$-색칠이 $25$개 있으므로 $D_5$로 가는 준동형은 $25 + 5 = 30$개입니다. $D_3$으로 가는 준동형은 $3 + 3 = 6$개뿐이고, 이들의 상은 모두 아벨군입니다. 8자 매듭의 군이 아벨군이 아니라는 것은 정오각형에서 보이고 정삼각형에서는 보이지 않습니다.
+:::
+
+:::counterexample[성분이 둘이면 자명하지 않은 색칠의 상이 아벨군일 수 있다]
+호프 연환의 다이어그램을 $4$가지 색으로 칠하면서 한 성분을 $[0]$, 다른 성분을 $[2]$로 칠합시다. $2[0] = 2[2]$이므로 $4$-색칠이고 자명한 색칠이 아닙니다. 두 생성원은 $D_4$의 반사 $s$와 $r^2s$로 가고 이 둘은 교환됩니다. 상은 $\{e, r^2, s, r^2s\}$이고 아벨군입니다. (4)의 (ii)에서 매듭 다이어그램이라는 가정을 빼면 결론이 깨지는 예입니다.
+:::
+
+:::counterexample[개수의 공식도 매듭에서만]
+$\bigcirc\bigcirc$의 군은 랭크가 $2$인 자유군이므로 $D_3$으로 가는 준동형은 $6^2 = 36$개입니다. 그런데 $|\operatorname{Fox}_3(\bigcirc\bigcirc)| + 3 = 9 + 3 = 12$입니다. 한 성분은 회전으로, 다른 성분은 반사로 보내는 준동형과 두 성분을 다른 회전으로 보내는 준동형이 빠졌습니다.
+:::
+
+## 확인 질문
+
+:::check[$n$이 $1$이나 $2$일 때]
+$n = 2$일 때의 $2$-색칠은 왜 이 정리에서 빠졌나요?
+
+**답.** 이 사이트의 이면체군은 $n \ge 3$에서만 정합니다. $2$-색칠은 성분마다 한 색인 함수이므로, 매듭 다이어그램에서는 자명한 색칠뿐이고 군에 관하여 새로 알려 주는 것이 없습니다. $1$-색칠은 다이어그램마다 하나뿐입니다.
+:::
+
+:::check[짝수 $n$에서 위수가 $2$인 원소]
+$n = 4$일 때 "모든 변의 생성원을 위수가 $2$인 원소로 보낸다"는 조건은 "모든 변의 생성원을 반사로 보낸다"와 같은 말인가요?
+
+**답.** 아닙니다. $D_4$에서는 회전 $r^2$의 위수도 $2$입니다. 모든 변의 생성원을 $r^2$으로 보내는 준동형은 앞의 조건만 만족합니다. $n$이 홀수이면 위수가 $2$인 원소가 정확히 반사이므로 두 조건이 같은 말입니다.
+:::
+
+:::check[행렬식이 $1$인 매듭]
+$\operatorname{dt}(D) = 1$인 매듭 다이어그램의 군은 아벨군인가요?
+
+**답.** 이 정리로는 알 수 없습니다. (4)의 (iii)은 한 방향만 말합니다. $\operatorname{dt}(D) = 1$이면 이면체군으로 가는 준동형의 상이 모두 아벨군이라는 것까지 알 수 있고, 다른 군으로 가는 준동형이 어떤지는 말해 주지 않습니다.
+:::

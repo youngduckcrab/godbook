@@ -42,6 +42,7 @@
 | 1의 거듭제곱근 전체 | $\mu(K)$ | `roots-of-unity-in-a-number-field`. μ(K) = μ_w. μ_m 은 다항식환과 체의 것. 뫼비우스 함수 μ(n), 측도 μ 와 인수로 구별한다. p진수 입문의 𝖶_p 는 ℚ_p 의 것 |
 | 로그 매장 | $\operatorname{Lg}_K$, $\mathsf{W}_K$, $\rho$ | `logarithmic-embedding`. **단사가 아니다**(핵이 μ(K)). 𝖶_K 는 좌표의 합이 0 인 부분공간이고 푸리에 변환 강의의 함수 𝖶(s) 와 다르다. ρ = r + s − 1 은 ρ_P, ρ_{r,s} 와 다르다 |
 
+- 랜덤워크와 전기회로망의 𝖶_n(걸음의 열의 집합)과 𝖡_{p,q}(투표의 열)는 𝖶_K, 민코프스키 한계 𝖡_K 와 다르다.
 - 항목 안에서만 쓰는 이름: `dedekind-factorization-theorem` 의 Θ, h_i, G_i, g^ρ(계수를 법 p 로 줄인 다항식), `discriminant-lower-bound` 의 a_m, `canonical-embedding` (5)의 전단사 ρ, τ(위의 ρ 들과 다르다), `minkowski-bound` (2)의 𝒮, `kummer-first-case` 의 x, y, z.
 
 ## 용어
