@@ -5,10 +5,9 @@ summary: 정칙인 전단사, 곧 쌍정칙 함수를 중심에 두고 등각성
 level: undergrad
 order: 51
 track: 해석
-requires: [language-of-math, number-theory-intro, linear-algebra, linear-algebra-2, linear-algebra-3, analysis-intro, topology-intro, topology-2, riemann-integral, metric-spaces-and-completeness, series-and-power-series, abstract-algebra, polynomials-fields-and-galois, ring-theory-2, complex-numbers, complex-analysis, complex-analysis-2, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, fourier-series, lebesgue-integration, homotopy-and-fundamental-group, free-groups-and-covering-spaces, prime-number-theorem, stirling-and-de-moivre-laplace, simplicial-homology-2, plane-algebraic-curves, transcendental-numbers, hilbert-spaces-intro, fourier-transform-and-zeta, modular-forms-intro, differential-geometry-of-curves, differential-geometry-of-surfaces, set-theory-size-order-choice, combinatorics-and-graphs, improper-integrals, field-theory-2, analytic-number-theory-intro, ramsey-and-probabilistic-method]
+requires: [language-of-math, number-theory-intro, linear-algebra, linear-algebra-2, linear-algebra-3, analysis-intro, topology-intro, topology-2, riemann-integral, metric-spaces-and-completeness, series-and-power-series, abstract-algebra, polynomials-fields-and-galois, ring-theory-2, complex-numbers, complex-analysis, complex-analysis-2, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, fourier-series, lebesgue-integration, homotopy-and-fundamental-group, free-groups-and-covering-spaces, prime-number-theorem, stirling-and-de-moivre-laplace, simplicial-homology-2, plane-algebraic-curves, transcendental-numbers, hilbert-spaces-intro, fourier-transform-and-zeta, modular-forms-intro, differential-geometry-of-curves, differential-geometry-of-surfaces, set-theory-size-order-choice, combinatorics-and-graphs, improper-integrals, field-theory-2, analytic-number-theory-intro, ramsey-and-probabilistic-method, complex-linear-algebra, modules-over-euclidean-domains, matrix-groups-and-lie-algebras]
 status: in-progress
 planned_units:
-  - 확장된 복소평면과 뫼비우스 변환
   - 슈바르츠 보조정리와 자기동형
   - 리만 사상 정리
   - 단엽함수와 쾨베의 1/4 정리
