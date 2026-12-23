@@ -11,13 +11,21 @@ requires: [set, finite-set, number-of-elements-is-unique, integer-partition, par
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.15 The Frobenius character formula, Theorem 4.47 (p. 61)과 그 증명 (pp. 62–63), Lemma 4.48, Corollary 4.49 (p. 62); 4.17 The hook length formula, 식 (5) (p. 63)"
+    loc: "4.15 The Frobenius character formula, Theorem 4.47 과 그 뒤의 Remark (p. 61), 증명 (pp. 62–63), Lemma 4.48, Corollary 4.49 (p. 62); 4.17 The hook length formula, 식 (5) (p. 63); 4.20 Schur polynomials, Proposition 4.61 (p. 66)"
     checked: original
-    note: "Theorem 4.47 이 (2)이다. 출처는 부정원의 개수가 λ 의 항의 개수 이상이라고 가정하고, 차의 곱을 Δ(x) 로 쓴다. 출처의 증명은 이 계수로 정한 류함수가 정수 계수로 쓰인 지표의 합이라는 것을 보이고, 코시 항등식으로 자신과의 내적이 1 임을 얻는다. 이 항목은 슈어 다항식의 행렬식 공식과 계수 뽑기를 써서 내적을 계산하지 않는다. 63쪽의 식 (5)는 항등원에서의 계수를 행렬식으로 펼쳐 차원의 곱 공식을 얻는 것으로 (4)와 같은 등식이고, 이 항목은 먼저 증명된 두 식이 같은 수라는 것으로 적는다."
+    note: "Theorem 4.47 이 (2)이다. 출처는 부정원의 개수가 λ 의 항의 개수 이상이라고 가정하고, 차의 곱을 Δ(x) 로 쓴다. 출처의 증명은 이 계수로 정한 류함수가 정수 계수로 쓰인 지표의 합이라는 것을 보이고, 코시 항등식으로 자신과의 내적이 1 임을 얻는다. 이 항목은 슈어 다항식의 행렬식 공식과 계수 뽑기를 써서 내적을 계산하지 않는다. 63쪽의 식 (5)는 항등원에서의 계수를 행렬식으로 펼쳐 차원의 곱 공식을 얻는 것으로 (4)와 같은 등식이고, 이 항목은 먼저 증명된 두 식이 같은 수라는 것으로 적는다. Theorem 4.47 뒤의 Remark 는 차의 곱 대신 1 − x_j/x_i 의 곱을 써서 x^λ 의 계수로 읽는 꼴을 적는다. Proposition 4.61 은 두 쪽에 차의 곱을 곱하면 (1)이 된다. 출처는 지표 공식에서 이 명제를 얻고, 이 항목은 거꾸로 슈어 다항식의 전개에서 지표 공식을 얻는다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
     loc: "4.4. Symmetric groups, Theorem 4.4.1 의 (a) (p. 125)"
     checked: original
     note: "출처의 'Frobenius characteristic map' 은 대칭군의 류함수를 대칭함수로 보내는 사상이고, 기약 지표를 슈어 함수로, 순환형이 λ 인 켤레류의 지시함수를 멱합의 곱의 상수배로 보낸다. 그 역을 읽으면 멱합의 곱을 슈어 함수로 펼친 계수가 기약 지표의 값이다. 이 항목은 이 사상을 정의하지 않고 부정원이 유한 개인 다항식의 계수로만 말한다."
+  - ref: grinberg-symmetric-group-algebra
+    loc: "5.2.3. The hook length formula, Theorem 5.2.10 (Frobenius–Young formula) (p. 271)"
+    checked: original
+    note: "(4)의 마지막 식을 N 이 λ 의 길이일 때 표준 타블로의 개수로 진술한 것이다. 출처는 이것을 1902년의 프로베니우스와 영의 공식이라고 적는다."
+  - ref: kochhar-wildon-murnaghan-nakayama
+    loc: "1. Introduction, Example 1.2 뒤의 두 문단 (p. 2)"
+    checked: original
+    note: "출처는 머너핸–나카야마 규칙의 처음 증명들이 프로베니우스의 지표 공식에서 나왔다고 적는다. (3)은 그런 길의 첫 걸음이다. 출처 자신은 슈페히트 표현의 행렬의 대각합으로 증명하며, 궤도 하나를 떼어 작은 대칭군의 지표로 적는 등식(Corollary 2.9)에서 시작한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

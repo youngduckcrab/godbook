@@ -11,17 +11,17 @@ requires: [finite-set, number-of-elements-is-unique, mathematical-induction, inc
 proof: full
 sources:
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
-    loc: "2.2. Other Bases, 식 (2.2.4) (p. 44), Example 2.2.2, Example 2.2.3, Proposition 2.2.4 (p. 45)와 그 증명 (pp. 45–46), Proposition 2.2.10 (p. 47)과 그 증명의 식 (2.2.8), (2.2.9) (p. 47); Exercise 2.2.13 의 (a), (c)–(e) (pp. 49–50)"
+    loc: "2.2. Other Bases, 식 (2.2.4) (p. 44), Example 2.2.2, Example 2.2.3, Proposition 2.2.4 (p. 45)와 그 증명 (pp. 45–46), Proposition 2.2.10 (p. 47)과 그 증명의 식 (2.2.8), (2.2.9) (p. 47); Exercise 2.2.13 의 (a), (c)–(e) (pp. 49–50); 2.3. Comultiplications, Proposition 2.3.6 의 (iv) (p. 52); Exercise 2.7.5 의 (a) (p. 74)"
     checked: original
-    note: "(2.2.4)는 부정원이 무한히 많은 슈어 함수를 준표준 타블로에 걸친 단항식의 합으로 정한다. 출처는 준표준 타블로를 'column-strict tableaux' 라 부른다. 이 항목은 글자를 1, …, N 으로 제한해 다항식으로 만든 것이다. Example 2.2.2 의 s_(n) = h_n, s_(1^n) = e_n 이 (5)이고, Example 2.2.3 은 s_(2,1) 의 단항식을 타블로와 함께 적는다. Proposition 2.2.4 는 이웃한 두 글자의 개수를 맞바꾸는 벤더와 크누스의 대합으로 대칭성을 보인다. 이 항목은 코스트카 수가 합성열의 항의 순서와 무관하다는 영의 규칙의 따름을 쓴다. Proposition 2.2.10 은 아무 가환환 위에서 슈어 함수들이 기저라는 것이고, 코스트카 수가 지배 순서에 대해 삼각꼴이라는 (2.2.9)를 쓰는 것이 (3)의 증명과 같다. 각주 80은 대칭함수가 분할을 지수로 갖는 계수로 정해진다고 적으며 (3)의 (i)과 같은 말이다."
+    note: "(2.2.4)는 부정원이 무한히 많은 슈어 함수를 준표준 타블로에 걸친 단항식의 합으로 정한다. 출처는 준표준 타블로를 'column-strict tableaux' 라 부른다. 이 항목은 글자를 1, …, N 으로 제한해 다항식으로 만든 것이다. Example 2.2.2 의 s_(n) = h_n, s_(1^n) = e_n 이 (5)이고, Example 2.2.3 은 s_(2,1) 의 단항식을 타블로와 함께 적는다. Proposition 2.2.4 는 이웃한 두 글자의 개수를 맞바꾸는 벤더와 크누스의 대합으로 대칭성을 보인다. 이 항목은 코스트카 수가 합성열의 항의 순서와 무관하다는 영의 규칙의 따름을 쓴다. Proposition 2.2.10 은 아무 가환환 위에서 슈어 함수들이 기저라는 것이고, 코스트카 수가 지배 순서에 대해 삼각꼴이라는 (2.2.9)를 쓰는 것이 (3)의 증명과 같다. 각주 80은 대칭함수가 분할을 지수로 갖는 계수로 정해진다고 적으며 (3)의 (i)과 같은 말이다. Proposition 2.3.6 의 (iv)는 부정원을 두 무리로 나누면 슈어 함수가 작은 모양의 슈어 함수와 나머지 모양의 슈어 함수의 곱의 합이 된다는 것이고, 둘째 무리를 부정원 하나로 하고 1 을 넣으면 (6)이 된다. Exercise 2.7.5 의 (a)는 (6)에 나오는 부등식이 가로 띠의 조건임을 보이는 문제이다."
   - ref: prasad-introduction-to-schur-polynomials
-    loc: "5. Cauchy's Bialternant Form of a Schur Polynomial, 식 (4)와 그 뒤의 문장, Theorem 5.3, Exercise 5.4 (p. 5); 7. Schur to Complete and Elementary via Tableaux, Definition 7.3 (p. 9), Exercise 7.4, Definition 7.6 (p. 10); 12절의 Corollary 12.5 (p. 17)"
+    loc: "5. Cauchy's Bialternant Form of a Schur Polynomial, 식 (4)와 그 뒤의 문장, Theorem 5.3, Exercise 5.4 (p. 5); 6. Pieri’s rule, Corollary 6.4 (p. 8); 7. Schur to Complete and Elementary via Tableaux, Definition 7.3 (p. 9), Exercise 7.4, Definition 7.6, Exercise 7.7 (p. 10); 8. Triangularity of Kostka Numbers, Theorem 8.3 (p. 11); 12절의 Corollary 12.5 (p. 17)"
     checked: original
-    note: "출처는 슈어 다항식을 두 행렬식의 몫으로 정의하고(식 (4)), 항의 개수가 부정원의 개수보다 많은 분할에서는 0 으로 둔다. 이 항목의 정의는 출처에서 정리인 Corollary 12.5 이고, 출처는 거기에 'Kostka's definition of Schur polynomials' 라는 이름을 붙인다. Theorem 5.3 은 항이 n개 이하인 분할의 슈어 다항식들이 동차 대칭다항식 공간의 기저라는 것으로 (3)과 같은 내용이고, 교대다항식과의 대응에서 얻는다. Exercise 5.4 는 마지막 부정원에 0 을 넣는 문제이다. (6)은 1 을 넣는 것이어서 가로 띠를 뗀 모양이 모두 나온다. 글자 하나씩의 가로 띠로 타블로를 쌓는 것은 Exercise 7.4 에 있다."
+    note: "출처는 슈어 다항식을 두 행렬식의 몫으로 정의하고(식 (4)), 항의 개수가 부정원의 개수보다 많은 분할에서는 0 으로 둔다. 이 항목의 정의는 출처에서 정리인 Corollary 12.5 이고, 출처는 거기에 'Kostka's definition of Schur polynomials' 라는 이름을 붙인다. Theorem 5.3 은 항이 n개 이하인 분할의 슈어 다항식들이 동차 대칭다항식 공간의 기저라는 것으로 (3)과 같은 내용이고, 교대다항식과의 대응에서 얻는다. Exercise 5.4 는 마지막 부정원에 0 을 넣는 문제이다. (6)은 1 을 넣는 것이어서 가로 띠를 뗀 모양이 모두 나온다. 글자 하나씩의 가로 띠로 타블로를 쌓는 것은 Exercise 7.4 에 있다. Corollary 6.4 가 (5)이고, Exercise 7.7 과 Theorem 8.3 은 (3)의 증명이 쓰는 코스트카 수의 두 성질이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.14 Induced representations for Sn, Proposition 4.44, Theorem 4.46 (p. 60); 4.15 The Frobenius character formula, Theorem 4.47 (p. 61)"
+    loc: "4.14 Induced representations for Sn, Proposition 4.44, Theorem 4.46 (p. 60); 4.15 The Frobenius character formula, Theorem 4.47 (p. 61); 4.20 Schur polynomials, Proposition 4.61, Proposition 4.62 (p. 66)"
     checked: original
-    note: "Proposition 4.44 는 영 부분군의 자명한 표현을 유도한 표현을 기약 표현으로 나누는 것이고, Theorem 4.46 은 그 지표를 멱합의 곱의 계수로 적는다. 둘을 합하면 멱합의 곱의 단항식의 계수가 기약 지표의 값에 코스트카 수를 곱해 더한 것이 되고, 이것을 타블로에 걸친 합으로 묶은 것이 (4)이다. 출처의 Theorem 4.47 은 슈어 다항식을 쓰지 않고 차의 곱을 곱해 기약 지표의 값을 뽑는다."
+    note: "Proposition 4.44 는 영 부분군의 자명한 표현을 유도한 표현을 기약 표현으로 나누는 것이고, Theorem 4.46 은 그 지표를 멱합의 곱의 계수로 적는다. 둘을 합하면 멱합의 곱의 단항식의 계수가 기약 지표의 값에 코스트카 수를 곱해 더한 것이 되고, 이것을 타블로에 걸친 합으로 묶은 것이 (4)이다. 출처에서는 Proposition 4.61 이 (4)이다. 출처는 슈어 다항식을 두 행렬식의 몫으로 정의하고, 프로베니우스 지표 공식인 Theorem 4.47 에서 이 명제를 얻는다. 이 항목은 영의 규칙에서 바로 얻는다. Proposition 4.62 는 모든 부정원에 1 을 넣은 값을 곱으로 적으며, 확인 질문 's_λ 의 계수를 모두 더하면 무엇을 센 것인가요?'의 수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

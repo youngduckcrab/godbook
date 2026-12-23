@@ -11,9 +11,9 @@ requires: [set, function, finite-set, number-of-elements-is-unique, mathematical
 proof: full
 sources:
   - ref: ciocan-fontanine-weighted-hook-length
-    loc: "1. Introduction, 식 (BRHL), p. 1, 식 (WHL)과 그 뒤의 문단, p. 2"
+    loc: "번호 없는 절 Introduction 의 식 (BRHL), p. 1, 식 (WHL)과 그 뒤의 문단, p. 2; 3.1. Main theorem, Theorem 2 의 (a), p. 6; 3.2. The q-version, Corollary 3 과 그 증명, pp. 7–8"
     checked: original
-    note: "출처는 훅 길이 공식이 훅 길이의 비의 곱을 더하면 1 이 된다는 등식 (BRHL)과 같은 말이라 하고, 그것에 무게를 붙인 (WHL)의 특수한 경우(계단 모양 그림)를 키릴로프가 라그랑주 보간으로 증명했다고 적는다. 이 항목은 등식의 꼴을 출처에서 옮긴 것이 아니라, 라그랑주 보간으로 그런 합을 구하는 길을 근거로 삼았다. 진술과 증명은 이 항목이 썼다."
+    note: "출처는 훅 길이 공식이 훅 길이의 비의 곱을 더하면 1 이 된다는 등식 (BRHL)과 같은 말이라 하고, 그것에 무게를 붙인 (WHL)의 특수한 경우(계단 모양 그림)를 키릴로프가 라그랑주 보간으로 증명했다고 적는다. Theorem 2 의 (a)는 (WHL)을 변수에 대한 유리식의 등식으로 적은 것이고, Corollary 3 의 증명은 그것을 계단 모양 그림에서 쓰면서 무게를 두 수열 X_i, Y_i 의 차로 둔다. 같은 대입에서 q의 거듭제곱 대신 수를 그대로 쓰고 X_i = l_i, Y_0 = 0, Y_i = l_i + 1 로 두면 (1)이 된다. 출처는 전단사와 확률 논법으로 증명하고, 이 항목은 라그랑주 보간으로 증명한다."
   - ref: treil-linear-algebra-done-wrong
     loc: "8장 Dual spaces and tensors, 1절 Dual spaces, 1.4.2 Lagrange interpolation, pp. 223–224"
     checked: original

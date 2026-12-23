@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처의 정리는 m 이 분할의 길이 k 일 때의 (1)이다. 출처는 이 공식이 1902년의 것이고('an older (1902) formula due to Frobenius and Young') 훅 길이 공식은 Frame, Robinson, Thrall 이 1954년에 이 공식에서 끌어냈다고 적는다. 이 항목은 m 을 길이보다 크게 잡는 것을 허락하고, 증명은 이 사이트가 점화식과 옮긴 보간 등식으로 썼다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.17 The hook length formula, 식 (5) (p.63)"
+    loc: "4.17 The hook length formula, 식 (5) (p.63)과 그 뒤의 조건 (p.64 첫 줄)"
     checked: original
     note: "출처는 같은 식을 대칭군의 기약 표현 V_λ 의 차원으로 진술하고 프로베니우스 지표 공식에서 얻는다. l_j = λ_j + N − j 이고 N 은 분할의 항의 개수 이상인 아무 수이다. 이 항목은 표현을 쓰지 않고 표준 타블로의 개수로 진술한다."
   - ref: ciocan-fontanine-weighted-hook-length
-    loc: "Introduction, 식 (BR)과 (BRHL) (p.1)"
+    loc: "Introduction, 식 (BR)과 (BRHL) (p.1); 2.1. The algebraic setup, 식 (1), (2) (pp.3–4)"
     checked: original
-    note: "출처는 칸을 떼는 점화식이 있으므로 비의 합이 1 이라는 등식 (BRHL)을 보이면 훅 길이 공식이 귀납으로 나온다고 적는다. (1)의 증명이 같은 얼개를 l_i 로 쓴 식에 쓴다."
+    note: "출처는 칸을 떼는 점화식이 있으므로 비의 합이 1 이라는 등식 (BRHL)을 보이면 훅 길이 공식이 귀납으로 나온다고 적는다. 귀납의 한 걸음은 2.1절에 식으로 적혀 있다. (1)의 증명이 같은 얼개를 l_i 로 쓴 식에 쓴다."
   - ref: prasad-introduction-to-schur-polynomials
     loc: "7. Schur to Complete and Elementary via Tableaux, Exercise 7.9 (p.10)"
     checked: original

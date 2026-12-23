@@ -11,9 +11,17 @@ requires: [integer-partition, partitions-and-cycle-types, symmetric-group, cycle
 proof: full
 sources:
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
-    loc: "2.2. Other Bases, Example 2.2.3 (p. 45); 2.5. Cauchy product, Hall inner product, self-duality 의 Exercise 2.5.26 의 식 (2.5.17), (2.5.18) (p. 67); 4.4. Symmetric groups, Theorem 4.4.1 의 (a) (p. 125)"
+    loc: "2.2. Other Bases, Example 2.2.3 (p. 45), Remark 2.2.12 (p. 49); 2.5. Cauchy product, Hall inner product, self-duality 의 Exercise 2.5.26 의 식 (2.5.17), (2.5.18) (p. 67); 4.4. Symmetric groups, Theorem 4.4.1 의 (a) (p. 125)"
     checked: original
-    note: "Example 2.2.3 은 s_(2,1) 의 단항식과, 차수가 3 인 멱합의 곱과 슈어 함수를 단항식 대칭함수로 적은 행렬을 준다. (4)의 식과 (2)의 식은 그 두 행렬을 맞추어 보아도 얻을 수 있다. (2.5.17)과 (2.5.18)은 h_n 과 e_n 을 멱합의 곱의 유리수 계수 합으로 적는 일반 공식이고, n = 2, 3 이면 (5)의 식 가운데 s_(n) 과 s_(1^n) 에 관한 것이 된다. Theorem 4.4.1 은 기약 지표가 슈어 함수로 가는 사상을 준다. (1)–(3)이 지표표의 열이라는 것은 이 사상을 켤레류의 지시함수에서 읽은 것과 같다."
+    note: "Example 2.2.3 은 s_(2,1) 의 단항식과, 차수가 3 인 멱합의 곱과 슈어 함수를 단항식 대칭함수로 적은 행렬을 준다. (4)의 식과 (2)의 식은 그 두 행렬을 맞추어 보아도 얻을 수 있다. Remark 2.2.12 는 e_2 가 멱합의 곱의 정수 계수 합이 아니라는 예를 든다. 반례 '멱합의 곱의 정수 계수 합으로 적을 수 없는 대칭다항식'은 s_(2) 로 같은 것을 한다. (2.5.17)과 (2.5.18)은 h_n 과 e_n 을 멱합의 곱의 유리수 계수 합으로 적는 일반 공식이고, n = 2, 3 이면 (5)의 식 가운데 s_(n) 과 s_(1^n) 에 관한 것이 된다. Theorem 4.4.1 은 기약 지표가 슈어 함수로 가는 사상을 준다. (1)–(3)이 지표표의 열이라는 것은 이 사상을 켤레류의 지시함수에서 읽은 것과 같다."
+  - ref: grinberg-symmetric-group-algebra
+    loc: "5.17.8. Characters of small symmetric groups, n = 2, 3, 4 의 표 (pp. 537–538); 5.12.5. A combinatorial consequence, Example 5.12.19 (p. 426)"
+    checked: original
+    note: "출처의 표는 슈페히트 가군의 지표를 행에, 순환형을 열에 놓은 지표표이다. (1), (2), (3)의 줄마다 나오는 계수가 이 표의 열이다. Example 5.12.19 는 n = 4 에서 차원의 제곱의 합이 4! 임을 확인하며, 확인 질문 '(3)에서 첫 줄의 계수를 제곱해 더하면 얼마인가요?'와 같은 셈이다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "4.20 Schur polynomials, Proposition 4.61 (p. 66)"
+    checked: original
+    note: "멱합의 곱을 슈어 다항식으로 펼친 계수가 기약 지표의 값이라는 일반 등식이다. (1), (2), (3)은 n = 2, 3, 4 에서 이 등식을 적은 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

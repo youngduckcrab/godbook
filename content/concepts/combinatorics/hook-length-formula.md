@@ -11,17 +11,17 @@ requires: [integer-partition, young-diagram, standard-young-tableau, hook-length
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.2.3. The hook length formula, Theorem 5.2.8 (pp.269–270), Example 5.2.9 (p.270), Exercise 5.2.4 (p.271); 5.12.3. A stronger quasi-idempotence, Remark 5.12.13 (p.419); 5.24. Appendix: Young’s proof of the hook length formula (pp.665–697)"
+    loc: "5.2.3. The hook length formula, Theorem 5.2.8 (pp.269–270), Example 5.2.9 (p.270), Exercise 5.2.4 (p.271); 5.12.3. A stronger quasi-idempotence, Remark 5.12.13 (p.419); 5.24. Appendix: Young’s proof of the hook length formula (pp.665–698)"
     checked: original
-    note: "(1)은 Theorem 5.2.8 이다. 출처는 영의 증명을 5.24 절에 싣고, 다른 증명이 있는 책의 목록을 p.270 에 적는다. 이 항목은 Exercise 5.2.4 가 묻는 길, 곧 곱 공식(Theorem 5.2.10)과 이 공식이 동치라는 길로 간다. 공식의 오른쪽이 정수라는 것이 바로 보이지 않는다는 말도 출처에 있다('in general, it is far from obvious'). (2)는 그것을 진술로 적은 것이다."
+    note: "(1)은 Theorem 5.2.8 이다. 출처는 영의 증명을 5.24 절에 싣고, 다른 증명이 있는 책의 목록을 p.270 에 적는다. 이 항목은 Exercise 5.2.4 가 묻는 길, 곧 곱 공식(Theorem 5.2.10)과 이 공식이 동치라는 길로 간다. 공식의 오른쪽이 정수라는 것이 바로 보이지 않는다는 말도 출처에 있다('in general, it is far from obvious'). (2)는 그것을 진술로 적은 것이다. Remark 5.12.13 은 n! 을 표준 타블로의 개수로 나눈 수가 훅 길이의 곱과 같다고 적으며, (2)와 같은 말이다. Example 5.2.9 는 분할 (3, 2) 에서 훅 길이를 모두 적어 5 를 얻는 예이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.17 The hook length formula, Theorem 4.53 (p.64)"
     checked: original
     note: "출처는 같은 식을 대칭군의 기약 표현 V_λ 의 차원으로 진술한다. 증명은 l_j 로 쓴 식 (5)에서 첫 행의 인수를 훅 길이로 읽고 첫 행을 지우는 귀납이다. 이 항목은 표준 타블로의 개수로 진술하고 모든 행을 한꺼번에 곱한다."
   - ref: ciocan-fontanine-weighted-hook-length
-    loc: "Introduction, 식 (HLF), (BR), (BRHL) (p.1)"
+    loc: "Introduction, 식 (HLF), (BR), (BRHL) (p.1); 1. Definitions and notations 의 분할 (3, 2, 2) 의 계산 (p.3); 2.1. The algebraic setup, 식 (1), (2) (pp.3–4)"
     checked: original
-    note: "(1)이 출처의 (HLF)이고 (3)은 출처의 (BRHL)을 두 쪽에 n 을 곱해 다시 쓴 것이다. 출처는 (BRHL)을 먼저 증명하면 (HLF)가 귀납으로 나온다는 순서로 적는다. 이 항목은 (1)을 먼저 얻고 (3)을 따름으로 읽는다."
+    note: "(1)이 출처의 (HLF)이고 (3)은 출처의 (BRHL)을 두 쪽에 n 을 곱해 다시 쓴 것이다. 2.1절의 식 (1)은 같은 등식을 n! 을 훅 길이의 곱으로 나눈 꼴로 적은 것이고, (2)는 그것을 비의 합이 1 이라는 꼴로 고친 것이다. 출처는 (BRHL)을 먼저 증명하면 (HLF)가 귀납으로 나온다는 순서로 적는다. 이 항목은 (1)을 먼저 얻고 (3)을 따름으로 읽는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

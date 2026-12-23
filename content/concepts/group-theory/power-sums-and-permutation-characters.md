@@ -11,13 +11,13 @@ requires: [set, function, injective-surjective-bijective, partition, finite-set,
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.14 Induced representations for Sn, 멱합의 정의와 Theorem 4.46 (p. 60), 그 증명 (p. 61)"
+    loc: "4.14 Induced representations for Sn, 멱합의 정의와 Theorem 4.46 (p. 60), 그 증명 (p. 61); 4.21 The characters of L_λ 의 첫 문단 (p. 66)"
     checked: original
-    note: "출처는 멱합을 H_m(x) 로 쓰고 'power sum polynomials' 라 부른다. Theorem 4.46 은 부정원의 개수 N 이 분할 λ 의 항의 개수 이상일 때, 영 부분군의 자명한 표현을 유도한 표현 U_λ 의 지표의 값이 멱합의 곱 ∏ H_m(x)^{i_m} 의 x^λ 의 계수라는 것이다. i_m 은 길이가 m 인 순환의 개수이다. (3)과 같은 내용이고, 이 항목은 분할 λ 대신 항이 0 이어도 되는 합성열 α 로 적어 N 에 조건이 없다. 출처의 증명은 유도 지표를 켤레류와 영 부분군의 교집합의 크기로 세고, 이 항목은 궤도마다 한 글자만 적힌 단어를 센다."
+    note: "출처는 멱합을 H_m(x) 로 쓰고 'power sum polynomials' 라 부른다. Theorem 4.46 은 부정원의 개수 N 이 분할 λ 의 항의 개수 이상일 때, 영 부분군의 자명한 표현을 유도한 표현 U_λ 의 지표의 값이 멱합의 곱 ∏ H_m(x)^{i_m} 의 x^λ 의 계수라는 것이다. i_m 은 길이가 m 인 순환의 개수이다. (3)과 같은 내용이고, 이 항목은 분할 λ 대신 항이 0 이어도 되는 합성열 α 로 적어 N 에 조건이 없다. 출처의 증명은 유도 지표를 켤레류와 영 부분군의 교집합의 크기로 세고, 이 항목은 궤도마다 한 글자만 적힌 단어를 센다. 66쪽은 V 의 텐서 거듭제곱 위에서 고윳값이 x_1, …, x_N 인 사상과 치환을 함께 작용시킨 대각합이 같은 곱이라고 적는다. 고윳값을 모두 1 로 둔 것이 확인 질문 '계수를 모두 더하면 얼마인가요?'의 수이다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
-    loc: "2.2. Other Bases, Definition 2.2.1 의 식 (2.2.1) (p. 43)과 그에 이어지는 p_λ 의 정의 (p. 44); Proposition 2.2.10 의 증명의 식 (2.2.15) (p. 48)과 b_{λ,μ} 의 설명 (p. 49); Exercise 2.2.13 의 (k) (p. 50)"
+    loc: "2.2. Other Bases, Definition 2.2.1 의 식 (2.2.1) (p. 43)과 그에 이어지는 p_λ 의 정의 (p. 44); Example 2.2.3 (p. 45); Proposition 2.2.10 의 증명의 식 (2.2.15) (p. 48)과 b_{λ,μ} 의 설명 (p. 49); Exercise 2.2.13 의 (k) (p. 50)"
     checked: original
-    note: "출처는 부정원이 무한히 많은 멱합 p_n 을 'power sum symmetric functions' 라 하고, 분할 λ 의 항마다 멱합을 곱한 것을 p_λ 로 쓴다. (2)의 식의 오른쪽이 이것이다. (2.2.15)는 p_λ 를 단항식의 합으로 펼친 계수 b_{λ,μ} 가, λ 의 항의 번호마다 양의 정수를 하나씩 정하되 j 로 정한 항들의 합이 μ_j 가 되게 하는 함수의 개수라고 적는다. (3)의 증명에서 궤도마다 글자 하나를 정하는 함수를 세는 것과 같은 셈이다. 출처는 이 자리에서 표현을 말하지 않는다."
+    note: "출처는 부정원이 무한히 많은 멱합 p_n 을 'power sum symmetric functions' 라 하고, 분할 λ 의 항마다 멱합을 곱한 것을 p_λ 로 쓴다. (2)의 식의 오른쪽이 이것이다. (2.2.15)는 p_λ 를 단항식의 합으로 펼친 계수 b_{λ,μ} 가, λ 의 항의 번호마다 양의 정수를 하나씩 정하되 j 로 정한 항들의 합이 μ_j 가 되게 하는 함수의 개수라고 적는다. (3)의 증명에서 궤도마다 글자 하나를 정하는 함수를 세는 것과 같은 셈이다. Example 2.2.3 은 차수가 3 인 세 멱합의 곱을 단항식 대칭함수로 적은 계수의 행렬을 준다. 예시 'S₃ 에서 부정원이 둘일 때'의 계수 3, 1, 0 이 그 행렬의 한 행에 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

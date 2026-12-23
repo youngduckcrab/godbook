@@ -11,17 +11,17 @@ requires: [set, function, injective-surjective-bijective, finite-set, mathematic
 proof: full
 sources:
   - ref: prasad-introduction-to-schur-polynomials
-    loc: "3. Alternating Polynomials, Exercise 3.2, Example 3.3 (p. 4); 5. Cauchy's Bialternant Form of a Schur Polynomial, 식 (4), Exercise 5.1, Exercise 5.2 (p. 5); 12절의 Corollary 12.5 (p. 17)"
+    loc: "3. Alternating Polynomials, Exercise 3.2, Example 3.3, Exercise 3.4 (p. 4); 5. Cauchy's Bialternant Form of a Schur Polynomial, 식 (4), Exercise 5.1, Exercise 5.2 (p. 5); 12절의 Corollary 12.5 (p. 17)"
     checked: original
-    note: "출처는 이 등식을 슈어 다항식의 정의로 삼아 a_{λ+δ} 를 a_δ 로 나눈 것이라고 적고(식 (4)), 타블로에 걸친 합과 같다는 것을 Corollary 12.5 에서 얻는다. 이 항목은 타블로 쪽을 정의로 두고 등식을 증명하므로 방향이 반대이다. Exercise 3.2 는 분할에 δ 를 더해 항이 순감소하는 분할을 얻는 대응이 전단사라는 것이고, 항을 원소로 모아 적으면 (1)이다. Exercise 5.1 은 a_{λ+δ} 가 a_δ 로 나누어떨어진다는 것을 보이는 문제이고, (2)는 그 몫을 타블로로 적은 것이다."
+    note: "출처는 이 등식을 슈어 다항식의 정의로 삼아 a_{λ+δ} 를 a_δ 로 나눈 것이라고 적고(식 (4)), 타블로에 걸친 합과 같다는 것을 Corollary 12.5 에서 얻는다. 이 항목은 타블로 쪽을 정의로 두고 등식을 증명하므로 방향이 반대이다. Exercise 3.2 는 분할에 δ 를 더해 항이 순감소하는 분할을 얻는 대응이 전단사라는 것이고, 항을 원소로 모아 적으면 (1)이다. Exercise 5.1 은 a_{λ+δ} 가 a_δ 로 나누어떨어진다는 것을 보이는 문제이고, (2)는 그 몫을 타블로로 적은 것이다. Exercise 3.4 와 정의 (4)를 함께 쓰면 (3)이 된다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
     loc: "2.6. Bialternants, Littlewood-Richardson: Stembridge's concise proof, 첫머리, Definition 2.6.2 (p. 67), Example 2.6.3 뒤의 설명, Proposition 2.6.4 (p. 68), Theorem 2.6.6, Corollary 2.6.7 (p. 69), Example 2.6.8 과 그 뒤의 설명 (p. 70)"
     checked: original
     note: "Corollary 2.6.7 이 (2)를 두 행렬식의 비로 적은 것이다. 출처는 더 일반인 Theorem 2.6.6 을 부호를 뒤집는 대합으로 증명하고 거기에서 끌어낸다. 이 항목은 마지막 부정원에 1 을 넣고 부정원의 개수에 대한 귀납으로 증명한다. 68쪽은 순감소하는 열을 분할에 (n − 1, …, 1, 0) 을 더한 것으로 하나로 쓴다고 적고((1)과 같은 대응), Proposition 2.6.4 의 증명은 두 부정원을 같게 놓으면 교대다항식이 0 이 된다는 것으로 나누어떨어짐을 보인다. 출처는 이 등식을 부정원이 유한 개인 슈어 다항식의 정의로 쓰는 저자가 있다는 것도 적는다. Example 2.6.8 은 부정원이 둘일 때 교대다항식의 비를 타블로의 단항식과 맞추어 보는 예이고, '부정원 둘, λ = (2, 1)'도 다른 분할로 같은 것을 한다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "4.15 The Frobenius character formula, Theorem 4.47 (p. 61)"
+    loc: "4.15 The Frobenius character formula, Theorem 4.47 (p. 61); 4.20 Schur polynomials, 슈어 다항식의 정의와 Proposition 4.61 (p. 66)"
     checked: original
-    note: "출처의 식은 l_j = λ_j + N − j 를 지수로 갖는 단항식의 계수를 뽑는다. (1)의 수와 같고, (3)은 그 계수를 슈어 다항식으로 펼친 계수로 읽는 것이다. 출처의 이 절은 슈어 다항식을 쓰지 않는다."
+    note: "출처의 식은 l_j = λ_j + N − j 를 지수로 갖는 단항식의 계수를 뽑는다. (1)의 수와 같고, (3)은 그 계수를 슈어 다항식으로 펼친 계수로 읽는 것이다. 66쪽은 슈어 다항식을 (2)의 두 행렬식의 몫으로 정의하고, 차의 곱으로 나누어떨어지는 까닭을 부정원을 바꾸면 부호가 바뀌기 때문이라고 적는다. Proposition 4.61 의 증명은 차의 곱을 곱한 다항식의 계수를 견주는 것이고 (3)과 같은 길이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

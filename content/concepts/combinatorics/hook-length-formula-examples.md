@@ -11,17 +11,21 @@ requires: [integer-partition, young-diagram, standard-young-tableau, hook-length
 proof: full
 sources:
   - ref: grinberg-symmetric-group-algebra
-    loc: "5.2.3. The hook length formula, Exercises 5.2.2, 5.2.3 (p.271)"
+    loc: "5.2.3. The hook length formula, Exercises 5.2.2, 5.2.3 (p.271); 5.12.3. A stronger quasi-idempotence, Example 5.12.12 (p.419); 5.12.5. A combinatorial consequence, Corollary 5.12.18, Example 5.12.19 (p.426)"
     checked: original
-    note: "(3)은 Exercise 5.2.3 (a)이고 출처도 이 수를 'the m-th Catalan number' 라 한다. (2)는 (c)가 구하라고 하는 수이다. 훅 모양 분할에서 훅 길이 공식을 손으로 증명하라는 것이 Exercise 5.2.2 이다. 예시 '괄호 세 쌍을 바르게 짝짓는 방법'은 (b)가 묻는 격자경로와의 전단사에서 오른쪽과 위쪽 걸음을 두 괄호로 바꾸어 적은 것과 같다."
+    note: "(3)은 Exercise 5.2.3 (a)이고 출처도 이 수를 'the m-th Catalan number' 라 한다. (2)는 (c)가 구하라고 하는 수이다. 훅 모양 분할에서 훅 길이 공식을 손으로 증명하라는 것이 Exercise 5.2.2 이다. 예시 '괄호 세 쌍을 바르게 짝짓는 방법'은 (b)가 묻는 전단사와 겹친다. (b)는 (0, 0) 에서 (m, m) 까지의 'Catalan lattice paths' 와의 전단사를 만들라는 문제이고, 격자경로의 두 가지 걸음을 두 괄호로 읽으면 그 예시가 된다. Example 5.12.12 는 n 이 5 이하인 모든 분할의 개수를 표로 적으며, (4)는 n = 6 에서 같은 표를 만든 것이다. (4)의 제곱의 합은 Corollary 5.12.18 의 등식이고, Example 5.12.19 가 n = 4 에서 같은 확인을 한다."
   - ref: prasad-introduction-to-schur-polynomials
     loc: "7. Schur to Complete and Elementary via Tableaux, Exercise 7.10 (p.10)"
     checked: original
-    note: "(1)은 이 연습문제의 개수이다. 출처는 훅을 (a + 1, 1ᵇ) 꼴로 적고 답은 b 를 고르는 이항계수이다. 이 항목은 훅 길이 공식으로 구한다."
+    note: "(1)은 이 연습문제의 개수이다. 출처는 훅을 (a + 1, 1ᵇ) 꼴로 적고, 개수가 a + b 개에서 a 개를 고르는 이항계수임을 보이게 한다. 이 항목은 훅 길이 공식으로 구한다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "3.5 Catalan Numbers (pp.66–68), Exercises 3.5 의 1 (p.69)"
+    loc: "1.2절 연습문제 7 (p.16); 3.5 Catalan Numbers (pp.66–68), Exercises 3.5 의 1 (p.69)"
     checked: original
-    note: "출처는 카탈란 수를 꼭짓점이 n개인 뿌리 있는 이진 나무의 개수로 정의하고 생성함수로 (3)의 식을 얻는다. 바르게 짝지은 괄호의 개수라는 것도 p.68 에 적는다. (3)의 두 식이 같다는 것은 Exercises 3.5 의 1 이다. 이 항목은 (3)의 식의 값을 카탈란 수라 부르고 이진 나무는 다루지 않는다."
+    note: "출처는 카탈란 수를 꼭짓점이 n개인 뿌리 있는 이진 나무의 개수로 정의하고 생성함수로 (3)의 식을 얻는다. 1.2절 연습문제 7 은 바르게 짝지은 괄호의 열의 개수가 C(2n, n) − C(2n, n + 1) 임을 보이게 하면서 그 수를 카탈란 수라 부르고, p.68 이 이 문제를 다시 가리킨다. C(2n, n + 1) = C(2n, n − 1) 이므로 (3)의 둘째 식이다. 예시 '괄호 세 쌍을 바르게 짝짓는 방법'이 세는 것과 같은 것이다. (3)의 두 식이 같다는 것은 Exercises 3.5 의 1 이다. 이 항목은 (3)의 식의 값을 카탈란 수라 부르고 이진 나무는 다루지 않는다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "The Ubiquitous Nature of Binomial Coefficients, 대각선을 넘지 않는 격자경로의 예, source/s_strings_bin-coeff.ptx:111–173"
+    checked: original
+    note: "출처는 (0, 0) 에서 (n, n) 까지 가며 대각선 위로 올라가지 않는 격자경로의 개수를 카탈란 수라 하고, 나쁜 경로를 처음 대각선을 넘은 곳에서 뒤집어 (3)의 둘째 식과 첫째 식을 차례로 얻는다. 격자경로를 두 글자의 열로 적고 앞에서부터 센 개수를 견주는 것은 예시 '괄호 세 쌍을 바르게 짝짓는 방법'과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

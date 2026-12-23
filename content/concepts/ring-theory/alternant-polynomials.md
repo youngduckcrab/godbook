@@ -13,11 +13,11 @@ sources:
   - ref: prasad-introduction-to-schur-polynomials
     loc: "3. Alternating Polynomials, 식 (3), Exercise 3.1, Example 3.3, Exercise 3.4, p. 4; 5. Cauchy's Bialternant Form of a Schur Polynomial 의 첫 문단과 Exercise 5.2, p. 5"
     checked: original
-    note: "출처는 부정원 두 개를 바꾸면 부호가 바뀌는 다항식을 'alternating polynomial', 분할 λ 로 만든 행렬식 a_{λ+δ} = det(x_i^{λ_j+n−j}) 를 'alternant' 라 부른다. 이 항목의 𝐚_M 은 뒤의 것이고, 지수를 순감소하는 열 대신 집합 M 으로 적었다. 출처의 행렬은 부정원을 행에, 지수를 큰 것부터 열에 놓고, 이 항목은 지수를 작은 것부터 행에, 부정원을 X_N 부터 열에 놓는다. Example 3.3 은 이 행렬식의 순감소하는 단항식이 x^{λ+δ} 하나라고 적으며 (2)의 (ii)와 같은 내용이다. Exercise 3.1 은 지수 가운데 같은 것이 있으면 계수가 0 이라는 것으로 (2)의 (i)에서 나오는 것과 같다. 5절의 첫 문단은 λ = 0 일 때 방데르몽드 행렬식이고 차의 곱과 같다고 증명 없이 적는다. (4)이다. Exercise 5.2 에 나오는 차수의 차 n(n − 1)/2 는 (4)의 차수 N(N − 1)/2 이다. (1), (3), (4), (5)의 증명은 이 항목이 썼다."
+    note: "출처는 부정원 두 개를 바꾸면 부호가 바뀌는 다항식을 'alternating polynomial', 분할 λ 로 만든 행렬식 a_{λ+δ} = det(x_i^{λ_j+n−j}) 를 'alternant' 라 부른다. 이 항목의 𝐚_M 은 뒤의 것이고, 지수를 순감소하는 열 대신 집합 M 으로 적었다. 출처의 행렬은 부정원을 행에, 지수를 큰 것부터 열에 놓고, 이 항목은 지수를 작은 것부터 행에, 부정원을 X_N 부터 열에 놓는다. Example 3.3 은 이 행렬식의 순감소하는 단항식이 x^{λ+δ} 하나라고 적으며 (2)의 (ii)와 같은 내용이다. Exercise 3.4 는 교대다항식을 이 행렬식들의 합으로 쓸 때의 계수가 순감소하는 단항식의 계수라는 것이고, (2)의 (iii)이 말하는 계수 뽑기이다. Exercise 3.1 은 지수 가운데 같은 것이 있으면 계수가 0 이라는 것으로 (2)의 (i)에서 나오는 것과 같다. 5절의 첫 문단은 λ = 0 일 때 방데르몽드 행렬식이고 차의 곱과 같다고 증명 없이 적는다. (4)이다. Exercise 5.2 에 나오는 차수의 차 n(n − 1)/2 는 (4)의 차수 N(N − 1)/2 이다. (1), (3), (4), (5)의 증명은 이 항목이 썼다."
   - ref: grinberg-reiner-hopf-algebras-in-combinatorics
     loc: "2.6. Bialternants, Littlewood-Richardson: Stembridge's concise proof, Definition 2.6.1, Definition 2.6.2, p. 67; Example 2.6.3, Proposition 2.6.4 와 그 증명, p. 68"
     checked: original
-    note: "Definition 2.6.2 는 0 이상인 정수의 열 α 마다 (i, j) 성분이 x_i^{α_j} 인 행렬식 a_α 를 정하고, 같은 식을 치환에 걸친 부호 붙은 합으로도 적는다. α 의 성분이 같거나 순서가 달라도 된다. 이 항목은 서로 다른 지수의 집합에서만 정한다. Example 2.6.3 은 α 의 성분에 같은 것이 있으면 a_α = 0 이고 성분의 자리를 바꾸면 부호가 붙는다는 것을 예로 보인다. 확인 질문 '지수 가운데 같은 것이 있는 행렬식은 무엇인가요?'와 겹친다. Proposition 2.6.4 의 증명은 이 행렬식들이 일차독립인 까닭을 나타나는 단항식의 집합이 서로 만나지 않기 때문이라고 적는다. (2)의 (iii)과 같은 내용이고, 이 항목은 단항식 하나의 계수로 읽는다. 같은 명제는 지수가 0, …, n − 1 인 행렬식이 차의 곱이라는 (4)도 적고, 방데르몽드 행렬식이라 부른다."
+    note: "Definition 2.6.2 는 0 이상인 정수의 열 α 마다 (i, j) 성분이 x_i^{α_j} 인 행렬식 a_α 를 정하고, 같은 식을 치환에 걸친 부호 붙은 합으로도 적는다. α 의 성분이 같거나 순서가 달라도 된다. 이 항목은 서로 다른 지수의 집합에서만 정한다. Example 2.6.3 은 α 의 성분에 같은 것이 있으면 a_α = 0 이고 성분의 자리를 바꾸면 부호가 붙는다는 것을 예로 보인다. 확인 질문 '지수 가운데 같은 것이 있는 행렬식은 무엇인가요?'와 겹친다. Proposition 2.6.4 의 증명은 이 행렬식들이 일차독립인 까닭을 나타나는 단항식의 집합이 서로 만나지 않기 때문이라고 적는다. (2)의 (iii)과 같은 내용이고, 이 항목은 단항식 하나의 계수로 읽는다. 같은 증명은 지수가 0, …, n − 1 인 행렬식이 차의 곱이라는 (4)도 적고, 방데르몽드 행렬식이라 부른다."
   - ref: judson-abstract-algebra
     loc: "22.2절 Polynomial Codes, 방데르몽드 행렬의 정의, p. 285, Lemma 22.20 과 그 증명, p. 286"
     checked: original
@@ -30,6 +30,14 @@ sources:
     loc: "4.10.4. Application of tournaments to the Vandermonde determinant, Theorem 4.10.11, p. 147"
     checked: original
     note: "가환환의 원소 x_1, …, x_n 에 대하여 (i, j) 성분이 x_j^{i−1} 인 행렬의 행렬식 공식이다. (4)와 같은 등식이고 지수를 행에 놓은 것도 같다. 출처는 토너먼트를 세는 증명의 줄거리를 적는다."
+  - ref: grinberg-symmetric-group-algebra
+    loc: "5.6.1. The Specht–Vandermonde avatar, Theorem 5.6.1 의 (c)의 증명, 식 (184), p. 328"
+    checked: original
+    note: "아무 가환환의 원소 k개에 대한 방데르몽드 행렬식의 공식이고, 지수를 열에 놓는다. (4)와 같은 등식이다. 출처는 폴리타블로이드를 부정원의 차의 곱으로 보내는 준동형을 계산하는 데 쓰고, 공식의 증명은 다른 문헌을 가리킨다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "4.15 The Frobenius character formula 의 첫머리, p. 61; 4.20 Schur polynomials, p. 66"
+    checked: original
+    note: "66쪽의 D_λ(x) 는 (i, j) 성분이 x_i 의 λ_j + N − j 제곱인 행렬식이고, 치환에 걸친 부호 붙은 합으로도 적혀 있다. 분할의 번호 집합을 M 으로 둔 이 항목의 𝐚_M 이다. λ = 0 일 때가 차의 곱 Δ(x) 라고 적는 것이 (4)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
