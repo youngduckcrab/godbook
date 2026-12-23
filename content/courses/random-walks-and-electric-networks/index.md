@@ -6,10 +6,8 @@ level: undergrad
 order: 56
 track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-4, riemann-integral, combinatorics-and-graphs, discrete-probability, markov-chains, graph-theory-2, lebesgue-integration, polynomials-fields-and-galois, central-limit-theorem, analytic-number-theory-intro, stirling-and-de-moivre-laplace, topology-intro, representation-theory-of-symmetric-groups, complex-numbers, differential-geometry-of-surfaces, series-and-power-series, abstract-algebra, field-theory-2]
-status: in-progress
-planned_units:
-  - 무한 회로망과 폴리아 정리
-  - 유한 시각의 마팅게일
+status: complete
+planned_units: []
 ---
 
 바둑판 같은 길의 네거리마다 동전을 던져 네 방향 가운데 하나로 걷는다고 합시다. 오래 걸으면 출발한 네거리로 돌아올까요? 길이 평면이 아니라 공간의 격자라면 어떨까요? 이 물음은 걷기를 하나하나 따라가서는 답하기 어렵지만, 길을 전기가 흐르는 도선으로 바꾸어 놓으면 "출발점에서 먼 곳까지의 저항이 얼마인가"라는 물음이 됩니다. 저항은 도선을 더하거나 끊을 때 어느 쪽으로 변하는지 알 수 있어서, 복잡한 격자를 셈하기 쉬운 회로망과 견줄 수 있습니다.
