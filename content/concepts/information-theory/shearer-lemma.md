@@ -1,12 +1,12 @@
 ---
 title: 시어러 보조정리
 title_en: Shearer's Lemma
-aliases: [시어러의 보조정리, 시어러 부등식, 한 부등식, Shearer's lemma, Shearer's inequality, Han's inequality]
+aliases: [시어러의 보조정리, 시어러 부등식, 한의 부등식, Shearer's lemma, Shearer's inequality, Han's inequality]
 kind: theorem
 field: information-theory
 msc: ["94A17", "05A20"]
 level: undergrad
-summary: 번호 1, …, n 의 부분집합 여럿이 번호마다 적어도 k 번씩 덮으면, 그 부분집합으로 묶은 함수들의 엔트로피의 합은 전체 결합 엔트로피의 k 배 이상이다. 준가법성을 넓힌 부등식이고, 조건부 꼴과 번호를 하나씩 뺀 경우인 한 부등식을 함께 적는다.
+summary: 번호 1, …, n 의 부분집합 여럿이 번호마다 적어도 k 번씩 덮으면, 그 부분집합으로 묶은 함수들의 엔트로피의 합은 전체 결합 엔트로피의 k 배 이상이다. 준가법성을 넓힌 부등식이고, 조건부 꼴과 번호를 하나씩 뺀 경우인 한(Han)의 부등식을 함께 적는다.
 requires: [set, subset, function, finite-set, number-of-elements-is-unique, number-of-functions, adding-or-removing-an-element, real-number-arithmetic, order-properties-of-reals, finite-sum-of-reals, sum-over-a-finite-set, discrete-probability-space, joint-and-conditional-entropy, chain-rule-for-entropy, conditional-mutual-information]
 proof: full
 sources:
@@ -39,7 +39,7 @@ $$
    k \operatorname{H}(X_I \mid Z) \le \sum_{j=1}^{r} \operatorname{H}(X_{F_j} \mid Z)
    $$
    이다.
-3. (한 부등식) $i \in I$마다 $I_i = I - \{i\}$로 두면
+3. (한(Han)의 부등식) $i \in I$마다 $I_i = I - \{i\}$로 두면
    $$
    \begin{aligned}
    &(n - 1) \operatorname{H}(X_1, \dots, X_n) \\
