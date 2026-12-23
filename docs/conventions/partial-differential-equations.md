@@ -54,6 +54,7 @@
   - "노이만 문제의 해"(구간, 반직선), "비동차 문제의 해"(구간, 실수 전체)도 항목마다 조건이 다르다.
 - **특성곡선**·**특성직선**(`transport-equation`, `first-order-linear-pde`, `burgers-equation`)과 **특성좌표**·**특성삼각형**(파동방정식)은 특성다항식, 특성함수와 무관하다.
 - **감쇠**는 `energy-of-the-wave-equation` 의 **감쇠 파동방정식**(∂₂∂₂u = c²∂₁∂₁u − 2κ∂₂u, κ > 0)에서만 쓴다. 열방정식의 크기가 e^{−t} 로 작아지는 것은 "감소"라 한다. 상미분방정식 입문의 지수적 감소의 상수 κ 와 글자가 같다.
+- 동역학계 입문의 E_T(`omega-limit-set`, 뒤쪽 해의 자취)는 여기의 띠 E_T 와 다르다. 수치해석 입문의 **격자비** r, 간격 h(자리)와 k(시각), **이산 최대 원리**(`explicit-scheme-for-the-heat-equation` (2))는 차분법의 말이다.
 - **공명**·**정상 진동**·**진폭**(`forced-string-and-resonance`), **정상상태**·**열원**(`inhomogeneous-heat-equation-on-an-interval`), **영향**·**의존 구간**(`domain-of-dependence`), **줄의 해**(`vibrating-string` — 두 번 연속미분가능한 해만).
 - **같은 이름의 다른 정리**:
   - **티호노프의 유일성 정리**(`tychonoff-uniqueness-theorem`, \|u\| ≤ Ae^{ax²} 인 열방정식의 해)는 곱공간의 티호노프 정리(이 사이트에 없다)와 다르다. 늘 "유일성 정리"까지 적는다.

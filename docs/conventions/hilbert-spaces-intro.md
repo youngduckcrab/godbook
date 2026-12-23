@@ -59,6 +59,7 @@
 - **두 번 연속미분가능한 f : [a, b] → 𝕂** 는 `green-function-of-a-dirichlet-problem` 이 정한다(𝕂 = ℂ 이면 실수부와 허수부가 그렇다).
 - **반쌍선형 형식**(둘째 자리 켤레선형)과 **강압적**(|a(x, x)| ≥ c‖x‖²)은 `lax-milgram-theorem` 의 것이다.
 - **같은 이름의 다른 정리.** 리스: 거의 수직인 단위벡터의 **리스 보조정리**(`compact-unit-ball-and-finite-dimension` (1)), **힐베르트 공간의 리스 표현 정리**, 유한차원의 리스 표현 정리(선형대수 3, 복소 선형대수. (5)에서 일치), **리스–피셔 정리**(르베그 강의, L¹ 반노름). 열린 사상 정리: 유계 작용소의 것(이 강의), 정칙함수의 것(복소해석 2 `open-mapping-theorem`), 다변수 해석학의 열린 사상 따름정리. 베셀·파스발: 정규직교 집합과 정규직교 기저의 것(이 강의), 유한 열의 것(선형대수 3, 복소 선형대수), 푸리에 계수의 것(푸리에 급수. 관계는 `fourier-basis-of-square-integral-completion` (2)). 노이만 급수: 작용소의 것과 행렬의 것(마르코프 연쇄 `neumann-series-of-a-matrix`. 관계는 (6)). 스펙트럼 정리: 콤팩트 자기수반작용소의 것, 실스펙트럼 정리, 복소 스펙트럼 정리(관계는 (9)). 횔더 부등식: `lp-space-on-a-set` (2)와 볼록집합 강의 `weighted-am-gm-inequality` (4)(유한 합). **민코프스키 부등식**(`lp-space-on-a-set` (3))은 하세–민코프스키 정리, 바일–민코프스키 정리, 격자점에 관한 민코프스키의 정리와 다른 것이다.
+- 동역학계 입문(`dynamical-systems-intro.md`)의 밀기 사상 shift 는 글자의 무한한 열 위의 것이고 여기의 밀기 작용소와 다르다. 행렬의 스펙트럼 반지름 spr(A) 는 수치해석 입문(`numerical-analysis-intro.md`)에 있고 `spectral-radius` (6)이 Sp 와 잇는다.
 
 ## 증명되어 번호로 인용하는 것
 
