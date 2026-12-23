@@ -18,6 +18,10 @@ sources:
     loc: "정의 nat_of_ary, 보조정리 nat_of_ary_cat, nat_of_ary_ub, prefix_modn, information_theory/kraft.v:197–267; 정의 w 와 sigma, information_theory/kraft.v:390–391, 437–439; 보조정리 w_ub 와 w_sub, information_theory/kraft.v:603–631; 보조정리 kraft_implies_prefix, information_theory/kraft.v:672–738"
     checked: original
     note: "이 항목의 증명의 뼈대이다. 출처의 nat_of_ary 가 이 항목의 자릿값 dval 이고, nat_of_ary_cat, nat_of_ary_ub, prefix_modn 이 (1)의 (i), (ii)의 부등식, (iii)의 한 방향에 해당한다. w 가 (2)의 s_i 이다. 출처는 알파벳의 크기가 2 이상이고 길이가 모두 0 이 아니며 처음부터 커지는 순서로 놓여 있다고 가정한다. 이 항목은 크기 1 과 길이 0 도 허락하고, 순서대로 늘어놓을 수 있다는 것도 증명한다. kraft_implies_prefix 의 결론은 접두 부호가 있다는 것까지이고, 길이는 보조정리 size_sigma(kraft.v:449–452)에 따로 있다."
+  - ref: afp-huffman-algorithm
+    loc: "Binary Codes 소절, Huffman.thy:38–47"
+    checked: original
+    note: "출처의 부호 C₁ 의 부호어 0, 10, 110, 111 과 길이 1, 2, 3, 3 은 예시 '이진 부호 알파벳에서 길이 1, 2, 3, 3'의 것과 같다. 출처는 네 글자의 확률 1/2, 1/4, 1/8, 1/8 에서 길이를 정하고 이 부호를 바로 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

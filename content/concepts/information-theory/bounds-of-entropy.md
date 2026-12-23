@@ -22,6 +22,14 @@ sources:
     loc: "information_theory/entropy.v:68 (entropy_ge0), 108 (entropy_uniform), 128 (entropy_max)"
     checked: original
     note: "출처의 entropy_max 는 균등 분포에 대한 상대 엔트로피가 0 이상이라는 것으로 위 어림을 증명한다."
+  - ref: witten-mini-introduction-to-information-theory
+    loc: "2.1절 Shannon Entropy, 식 (2.9), (2.10)과 그 앞뒤의 문장 (p.3–4)"
+    checked: original
+    note: "출처는 엔트로피가 0 이상이고, 0 이 되려면 한 글자의 확률이 1 이고 나머지가 0 이어야 하며, 글자가 k 개이면 확률이 모두 1/k 일 때 가장 큰 값 log k 가 된다고 적는다. (1)과 (2)에 해당한다. 출처는 아래 끝을 메시지의 개수로 설명하고, 위 끝은 라그랑주 승수법으로 증명해 보라고 독자에게 남긴다."
+  - ref: pfr-lean-entropy
+    loc: "PFR/ForMathlib/Entropy/Basic.lean:74 (entropy_nonneg), 82 (entropy_le_log_card), 88 (entropy_le_log_card_of_mem)"
+    checked: original
+    note: "74행은 (5)의 (i)의 부등식이다. 82행은 값이 유한집합 S 에 들 때 엔트로피가 log |S| 이하라는 것이고, 88행은 X 가 확률 1 로 S 의 유한 부분집합 A 에 들면 log |A| 이하라는 것으로 (5)의 (ii)의 부등식에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

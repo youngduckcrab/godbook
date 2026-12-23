@@ -18,6 +18,14 @@ sources:
     loc: "2.1절의 Definition 2.1 바로 뒤의 문장 (p.3)"
     checked: original
     note: "출처는 0 log 0 = 0 이라는 약속(convention)을 두고 밑이 2 인 로그를 쓴다. 이 항목은 같은 값을 함수의 정의에 넣었다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "14절 (14.2) 다음의 문장 (p.139), 22절 각주 400 (p.203)"
+    checked: original
+    note: "각주 400 의 함수 η 는 양수에서 −x log x 이고 0 에서 0 인 함수로, 이 항목의 정의와 같다. p.139 에서는 x log x 가 0 에서 0 이라고 두며 연속으로 보아도 되고 정의로 보아도 된다고 적는다. (1)의 연속이 앞의 말에 해당한다."
+  - ref: infotheo-rocq-formalization
+    loc: "lib/realType_ln.v:463 (xlnx), 465 (xlnx_0), 468 (xlnx_1), 471 (xlnx_neg), 474 (continuous_at_xlnx), 590 (xlnx_sdecreasing_0_Rinv_e); probability/divergence.v:43 (div_diff_ub), 65 (log_id_diff)"
+    checked: original
+    note: "출처의 xlnx 는 양수에서 x ln x 이고 그 밖에서는 0 인 함수로, 0 이상인 실수에서 이 항목의 함수에 −1 을 곱한 것이다. 0 과 1 에서의 값, 0 과 1 사이에서의 부호, 연속이 (1)에 해당한다. 590행은 0 부터 exp(−1) 까지 xlnx 가 순감소한다는 것이다. divergence.v 의 43행과 65행은 (6)의 부등식과 등호 조건이며 밑이 2 인 로그로 적혀 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

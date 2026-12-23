@@ -26,6 +26,10 @@ sources:
     loc: "p.1, 첫 문단"
     checked: original
     note: "출처는 A 위의 기호열의 유한집합 C 에 대하여, 이어 붙이는 함수가 C 의 원소의 기호열 전체에서 단사이면 C 를 'uniquely decipherable code' 라 부른다. (3)의 정의와 같은 조건을 부호어의 집합으로 말한 것이다."
+  - ref: afp-huffman-algorithm
+    loc: "Binary Trees 소절, Huffman.thy:71–85"
+    checked: original
+    note: "출처는 한 부호어가 다른 부호어의 앞부분이 아닌 부호를 prefix code 라 부른다. 각주에서 글자가 하나뿐이고 그 부호어가 비어 있으면 글자의 개수를 되찾을 수 없다고 적는다. 반례 '접두 부호인데 일의 복호 가능하지 않은 글자 부호: 글자 하나와 빈 부호어'와 같은 경우이다. 출처는 이어서 접두 부호가 아니어서 서로 다른 세 글이 모두 111 이 되는 부호를 든다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

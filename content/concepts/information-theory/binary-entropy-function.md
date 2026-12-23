@@ -22,6 +22,14 @@ sources:
     loc: "information_theory/entropy.v:119 (entropy_H2); information_theory/entropy_convex.v:263 (concavity_of_entropy)"
     checked: original
     note: "119행은 원소가 둘인 집합 위의 분포의 엔트로피가 이 함수의 값이라는 것, 곧 (2)의 (i)에 해당하는 보조정리이다. entropy_convex.v 의 263행은 이 함수가 오목하다는 것이고, 출처는 이계도함수의 부호로 증명한다."
+  - ref: witten-mini-introduction-to-information-theory
+    loc: "2.1절 Shannon Entropy, 식 (2.2), (2.3) (p.2–3)"
+    checked: original
+    note: "출처는 두 글자가 확률 p 와 1 − p 로 나오는 긴 메시지의 개수를 스털링 공식의 첫 항으로 어림해 식 (2.3)을 얻고, 이것을 글자 하나의 섀넌 엔트로피라 부른다. 이 식이 이 항목의 함수이다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "5절 식 (5.12)와 그 그림 (p.43), 7절 Exercise 7.1 (7.3) (p.64)"
+    checked: original
+    note: "출처의 I(x) = (1 − x) log(1 − x) + x log x + log 2 는 ln 2 에서 이 항목의 함수를 뺀 것이다. 출처는 이것을 공평한 동전에 대한 상대 엔트로피로 얻고 그래프를 보인다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

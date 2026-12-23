@@ -17,6 +17,10 @@ sources:
     loc: "8.1절 Maximum-Likelihood Decoding 소절, Figure 8.6 과 그 뒤 문단, Theorem 8.7 과 그 증명, Example 8.8, p.94–96; 8장 Exercises 10, p.110"
     checked: original
     note: "출처는 이진 대칭 채널(binary symmetric channel)을 글자가 바르게 전해질 확률 p 로 적는다. 이 항목의 e 는 출처의 q = 1 − p 이다. 정해 둔 k 자리에만 오류가 날 확률이 qᵏpⁿ⁻ᵏ 이라는 Theorem 8.7 증명의 앞부분이 (6)의 식이다. 이 정리는 이어서 오류가 정확히 k 자리에서 날 확률에 이항계수를 곱한다. 예시 '이진 대칭 채널을 세 번 쓰기' 의 마지막 계산이 그 경우이다. 출처의 Example 8.8 과 연습문제 10 은 500비트와 1000비트의 글에서 오류가 정해진 개수만큼 날 확률을 묻는 같은 종류의 계산이다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "14절의 보충 Classical and quantum channels, 식 (14.44)–(14.48), Definition 14.12 (p.144)"
+    checked: original
+    note: "출처는 잡음이 있는 채널을 보낸 글자 a 마다 받는 글자 b 의 확률 p(b|a)를 주는 것으로 적고, 값이 0 이상이며 a 마다 합이 1 이라는 조건 (14.45)를 둔다. 채널의 정의와 같다. 출력이 입력과 늘 같은 이상적인 경우도 든다. 이것은 잡음 없는 채널이다. 식 (14.47)은 A 위의 함수를 B 위의 함수로 옮기는 식으로, 확률 질량 함수에 쓰면 출력 분포의 식이다. 출처의 Definition 14.12 는 채널을 양의 값을 지키고 합을 지키는 선형사상으로 정의한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -21,6 +21,14 @@ sources:
     loc: "information_theory/entropy.v:64 (entropy), 68 (entropy_ge0), 90 (entropy_Ex), 97 (xlnx_entropy), 177 (entropy_fdistmap)"
     checked: original
     note: "출처는 유한집합 위의 분포 P 에서 −Σ P(a) log P(a) 로 정의하고(64행), 이것이 −log P 의 기댓값이라는 것(90행)과 자연로그로 쓴 합을 ln 2 로 나눈 것과 같다는 것(97행)을 증명한다. 177행은 단사인 함수로 분포를 옮겨도 엔트로피가 같다는 것으로 (2)와 (4)에 해당한다."
+  - ref: witten-mini-introduction-to-information-theory
+    loc: "2.1절 Shannon Entropy, 식 (2.3)–(2.7) (p.3)"
+    checked: original
+    note: "출처는 확률이 p₁, …, p_k 인 k 개의 글자로 된 긴 메시지의 개수를 어림해 글자 하나의 엔트로피 (2.7)을 얻고, 이것을 섀넌 엔트로피의 일반적인 정의라고 적는다. 분포의 엔트로피의 정의와 같은 식이다. 출처는 밑이 2 인 로그를 보통 쓴다고 적는다."
+  - ref: pfr-lean-entropy
+    loc: "PFR/ForMathlib/Entropy/Basic.lean:50 (entropy), 77 (IdentDistrib.entropy_congr), 104 (entropy_eq_sum), 130 (entropy_eq_sum_finiteRange)"
+    checked: original
+    note: "출처는 확률변수의 엔트로피를 그 분포의 엔트로피로 정의하고(50행), 확률에 −x log x 를 씌운 것의 합임을 보인다(104행, 130행). 자연로그를 쓴다. 77행은 분포가 같은 두 확률변수의 엔트로피가 같다는 것으로 (3)의 (ii)에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
