@@ -15,17 +15,17 @@ sources:
     checked: original
     note: "출처는 ℝⁿ 의 열린집합에서 한 점을 뺀 곳에서 조화인 함수의 절댓값이, n > 2 이면 ‖x − p‖^{2−n} 보다, n = 2 이면 ln(‖x − p‖^{−1}) 보다 작은 차수이면 그 점까지 조화함수로 넓혀진다는 것을 증명한다. n = 2 인 경우가 (1)이다. 증명도 같은 길이다. 공의 디리클레 문제의 해를 빼고, ε 을 곱한 ln 항을 더 빼어 공에서 작은 공을 뺀 집합에서 최대 원리를 쓴다. 작은 공 위에서 디리클레 문제의 해 w 를 누를 때 출처는 |w| 의 최솟값 m 을 써서 −m 을 더하지만, 필요한 것은 |w| 의 최댓값이다. 이 항목은 |h| ≤ B 인 B 를 쓴다."
   - ref: lebl-guide-complex-analysis
-    loc: "7.2.1소절 The Dirichlet problem in a disc and the Poisson kernel, Exercise 7.2.8 (p.176); 7.2.2소절 Mean-value property, Exercise 7.2.13 (p.178)"
+    loc: "7.2.1소절 The Dirichlet problem in a disc and the Poisson kernel, Exercise 7.2.8 (p.176); 7.2.2소절 Mean-value property, Exercise 7.2.13 (p.178); 7.3.1소절 Isolated singularities, Theorem 7.3.1 (pp.183–184), Theorem 7.3.2 (Bôcher) (pp.184–185), Exercise 7.3.2 (p.185)"
     checked: original
-    note: "Exercise 7.2.8 은 원환의 두 원 위에서 값이 상수 a 와 b 인 디리클레 문제를 풀게 하며 (4)가 그 답이다. Exercise 7.2.13 은 열린집합에서 연속이고 한 점을 뺀 곳에서 조화인 함수가 그 점에서도 조화임을 보이게 하며 (2)와 같다."
+    note: "Exercise 7.2.8 은 원환의 두 원 위에서 값이 상수 a 와 b 인 디리클레 문제를 풀게 하며 (4)가 그 답이다. Exercise 7.2.13 은 열린집합에서 연속이고 한 점을 뺀 곳에서 조화인 함수가 그 점에서도 조화임을 보이게 하며 (2)와 같다. Theorem 7.3.1 은 f(z)/log|z − p| 의 극한이 0 이면 p 까지 조화함수로 넓혀진다는 것이고 (1)과 같은 진술이다. 증명도 디리클레 문제의 해를 빼고 최대 원리로 로그의 배수와 견주는 같은 길이다. 그 앞의 글은 log|z| 를 넓혀지지 않는 함수의 예로 들며, 반례 '로그는 한 점으로 넓혀지지 않는다'의 함수이다. Theorem 7.3.2 는 0 이상인 조화함수가 조화함수에서 log|z − p| 의 0 이상인 상수배를 뺀 것이라는 정리로, 확인 질문 '(1)의 가정을 \"p 가까이에서 0 이상\"으로 바꾸면 결론이 성립하는가?'와 닿아 있다. Exercise 7.3.2 는 중심을 뺀 원판에서 디리클레 문제가 풀리지 않을 수 있음을 보이게 하고, 반례 '원판의 중심에서 다른 값을 요구하는 문제'가 그 예이다."
   - ref: trench-differential-equations-bvp
-    loc: "Laplace's Equation in Polar Coordinates 절, 식 (12.4.5), Exercise 12.4.1, book/chapters/12/12.4.tex:66–80, 312–319"
+    loc: "Laplace's Equation in Polar Coordinates 절, 식 (12.4.5), Example 12.4.2, Exercise 12.4.1, book/chapters/12/12.4.tex:66–80, 173–228, 312–319"
     checked: original
-    note: "극좌표에서 변수를 나누어 푼 해 가운데 각에 따르지 않는 것이 c₂ + c₁ ln r 이고, (4)의 해가 이 꼴이다. Exercise 12.4.1 은 두 동심원 사이에서 안쪽 원의 값이 각의 함수이고 바깥 원의 값이 0 인 문제의 급수 해를 묻는다."
+    note: "극좌표에서 변수를 나누어 푼 해 가운데 각에 따르지 않는 것이 c₂ + c₁ ln r 이고, (4)의 해가 이 꼴이다. Example 12.4.2 는 안쪽 원의 값이 0 인 문제의 형식해를 구하고, 그 상수항의 함수 ln(r/ρ₀)/ln(ρ/ρ₀) 는 (4)의 식에서 a = 0, b = 1 인 것이다. Exercise 12.4.1 은 두 동심원 사이에서 안쪽 원의 값이 각의 함수이고 바깥 원의 값이 0 인 문제의 급수 해를 묻는다."
   - ref: beck-first-course-complex-analysis
     loc: "Harmonic Functions 장의 연습문제, source/exercises-chap6.ptx:52–80, 110–152"
     checked: original
-    note: "ln(x² + y²) 이 원점을 뺀 평면에서 조화라는 것과, 원점까지의 거리에만 따르는 함수가 언제 조화인지를 묻는 연습문제이다. 예시 '로그는 한 점으로 넓혀지지 않는다'의 함수와 (4)의 해가 이런 함수이다."
+    note: "ln(x² + y²) 이 원점을 뺀 평면에서 조화라는 것과, 원점까지의 거리에만 따르는 함수가 언제 조화인지를 묻는 연습문제이다. 반례 '로그는 한 점으로 넓혀지지 않는다'의 함수와 (4)의 해가 이런 함수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

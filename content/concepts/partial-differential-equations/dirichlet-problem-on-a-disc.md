@@ -11,13 +11,13 @@ requires: [real-function-space, real-number-arithmetic, order-properties-of-real
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "7.2.1소절 The Dirichlet problem in a disc and the Poisson kernel, Theorem 7.2.3 (pp.172–174), Exercise 7.2.1, Corollary 7.2.4 (p.174), Exercise 7.2.2, 식 (7.1), Exercise 7.2.3, Exercise 7.2.4 (p.175), Exercise 7.2.7 (p.176)"
+    loc: "7.2.1소절 The Dirichlet problem in a disc and the Poisson kernel, Theorem 7.2.3 (pp.172–174), Exercise 7.2.1, Corollary 7.2.4 (p.174), Exercise 7.2.2, 식 (7.1), Exercise 7.2.3, Exercise 7.2.4 (p.175), Exercise 7.2.7 (p.176); 7.3.2소절 Schwarz reflection principle, Exercise 7.3.10 (p.187)"
     checked: original
-    note: "Theorem 7.2.3 은 단위원 위의 연속함수에 대한 해의 존재와 유일성이다. 출처의 핵은 1/(2π) 를 품고 있으므로 출처의 적분 앞에는 상수가 없다. 출처는 핵이 정칙함수의 실수부라는 것과 적분 기호 아래의 미분으로 조화임을 얻고, 이 항목은 핵의 두 번째 식을 직접 미분한다. 경계에서의 연속을 가까운 각과 먼 각으로 나누어 보이는 것은 출처와 같다. (3)은 그 어림을 부등식으로 따로 적은 것이다. Corollary 7.2.4 가 중심과 반지름이 아무것이나 되는 원판의 경우이고, 식 (7.1)이 (6)의 첫 식이다. Exercise 7.2.7 은 원의 한 점을 뺀 곳에서 경계값이 0 인 조화함수를 다루며, 반례 '원의 한 점을 빼고 경계값이 0 인 핵'이 그 종류의 함수이다."
+    note: "Theorem 7.2.3 은 단위원 위의 연속함수에 대한 해의 존재이고, 유일성은 그 앞의 Proposition 7.2.1 (p.171)이다. 출처의 핵은 1/(2π) 를 품고 있으므로 출처의 적분 앞에는 상수가 없다. 출처는 핵이 정칙함수의 실수부라는 것과 적분 기호 아래의 미분으로 조화임을 얻고, 이 항목은 핵의 두 번째 식을 직접 미분한다. 경계에서의 연속을 가까운 각과 먼 각으로 나누어 보이는 것은 출처와 같다. (3)은 그 어림을 부등식으로 따로 적은 것이다. Corollary 7.2.4 가 중심과 반지름이 아무것이나 되는 원판의 경우이고, 식 (7.1)이 (6)의 첫 식이다. Exercise 7.2.7 은 열린집합에서 양수인 조화함수로서 폐포에서 연속이고 경계에서 0 인 것을 다루고, 그 c)는 유계인 열린집합에는 그런 함수가 없음을 보이게 한다. 반례 '원의 한 점을 빼고 경계값이 0 인 핵'의 함수는 원의 한 점을 빼고서만 0 이다. Exercise 7.2.4 는 경계값이 유계이고 유한 개의 점을 뺀 곳에서 연속일 때 그 점들을 뺀 원 위에서 경계값을 갖는 조화함수가 있음을 보이게 하고, Exercise 7.3.10 의 b)는 유계인 것으로는 하나뿐임을 보이게 한다. 확인 질문 'φ̃ 가 유한 개의 점에서 불연속이고 유계일 때, 푸아송 적분의 식은 쓸 수 있는가?'와 겹친다."
   - ref: lebl-diffyqs
-    loc: "4.10.3소절 Poisson kernel (pp.269–271), 4.10.4소절 Exercises, Exercise 4.10.8, Exercise 4.10.104 (p.272)"
+    loc: "4.10.3소절 Poisson kernel (pp.269–271), 4.10.4소절 Exercises, Exercise 4.10.4 (p.271), Exercise 4.10.8, Exercise 4.10.104 (p.272)"
     checked: original
-    note: "출처는 급수해에서 u(r, θ) = (1/2π)∫P(r, θ, α)g(α)dα 를 얻고, 중심에서의 값이 경계값의 평균이라는 것을 말한다. 1/(2π) 를 적분 앞에 두는 것이 이 항목과 같다. 출처의 이 절은 식을 계산으로 얻으며, 경계에서 연속이라는 증명은 적지 않는다. Exercise 4.10.8 은 반지름이 ρ 인 원판의 급수해, Exercise 4.10.104 는 그 핵을 묻고, (2)의 식이 뒤의 것의 답에 해당한다."
+    note: "출처는 급수해에서 u(r, θ) = (1/2π)∫P(r, θ, α)g(α)dα 를 얻고, 중심에서의 값이 경계값의 평균이라는 것을 말한다. 1/(2π) 를 적분 앞에 두는 것이 이 항목과 같다. 출처는 이 식을 급수의 계산으로 얻는다. Exercise 4.10.4 는 경계값이 끊어진 계단 모양인 문제의 해를 푸아송 적분으로 쓰게 한다. Exercise 4.10.8 은 반지름이 ρ 인 원판의 급수해, Exercise 4.10.104 는 그 핵을 묻고, (2)의 식이 뒤의 것의 답에 해당한다."
   - ref: dionne-partial-differential-equations
     loc: "Dirichlet Problem in a Ball 소절, laplace.tex:2700–2772 (공의 디리클레 문제와 반지름이 ρ 인 공), laplace.tex:2864–3031 (증명)"
     checked: original

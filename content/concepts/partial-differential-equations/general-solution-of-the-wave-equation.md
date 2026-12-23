@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 η = x − ct, ξ = x + ct 로 바꾸어 얻은 방정식을 ξ 로 적분하고 다시 η 로 적분해 u(x, t) = F(x − ct) + G(x + ct) 를 얻는다. 이 항목의 F 는 출처의 G 이고 H 는 출처의 F 이다. 출처는 이 소절에서 x 가 실수 전체이고 t > 0 인 곳을 다룬다. 이 항목은 볼록인 열린집합에서 진술하고, F 와 H 가 두 번 연속미분가능하다는 것과 상수를 빼고 하나뿐이라는 것을 함께 증명한다. (5)의 평행사변형 등식은 둘째 자리의 u(a) + u(c) = u(d) + u(b) 이다. 111행의 셋째 항은 ∂²u/∂η∂ξ 로 적혀 있는데 83–91행의 ∂²u/∂x² 의 식대로라면 ∂²u/∂ξ² 이다. 그다음 줄의 결론은 맞다."
   - ref: lebl-diffyqs
-    loc: "4.8절 D'Alembert solution of the wave equation, 4.8.1 소절 Change of variables (p.252–253), 4.8.3 소절 (p.255)"
+    loc: "4.8절 D'Alembert solution of the wave equation, 4.8.1 소절 Change of variables (p.252–253), 4.8.3 소절 (p.255), Exercise 4.8.5 (p.257)"
     checked: original
-    note: "출처는 𝜕²y/𝜕ξ𝜕η = 0 을 η 로 적분하고 다시 ξ 로 적분해 y = A(x − at) + B(x + at) 를 얻고, 해가 속도 a 로 서로 반대로 가는 두 파동의 겹침이라고 적는다."
+    note: "출처는 𝜕²y/𝜕ξ𝜕η = 0 을 η 로 적분하고 다시 ξ 로 적분해 y = A(x − at) + B(x + at) 를 얻고, 해가 속도 a 로 서로 반대로 가는 두 파동의 겹침이라고 적는다. Exercise 4.8.5 는 사인 급수의 항마다 삼각함수의 항등식을 써서 달랑베르 식을 얻게 한다. 예시 '서 있는 파동을 두 진행파로 나누기'가 한 항에서 하는 계산이다."
   - ref: trench-differential-equations-bvp
-    loc: "The Wave Equation 절, Theorem 12.2.2 의 증명, 식 (12.2.10), 이 판의 book/chapters/12/12.2.tex:239–256"
+    loc: "The Wave Equation 절, Theorem 12.2.2 의 증명, 식 (12.2.10), 이 판의 book/chapters/12/12.2.tex:239–258; The Plucked String 소절, 12.2.tex:553–557"
     checked: original
-    note: "예시 '서 있는 파동을 두 진행파로 나누기'의 등식은 식 (12.2.10)에서 n = 1, L = π 인 경우이다."
+    note: "예시 '서 있는 파동을 두 진행파로 나누기'의 등식은 식 (12.2.10)에서 n = 1, L = π 인 경우이다. The Plucked String 소절은 x + at 와 x − at 의 함수인 두 항을 'traveling waves' 라 부른다."
+  - ref: lebl-guide-complex-analysis
+    loc: "7.1절 Harmonic Functions, Remark 7.1.9 (p.169)"
+    checked: original
+    note: "속도가 1 인 파동방정식의 연산자를 두 일계 연산자의 곱으로 나누어 해를 A(x + t) + B(x − t) 꼴로 적고, 라플라시안을 같은 방법으로 나누는 것과 견준다. (1)의 분해와 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

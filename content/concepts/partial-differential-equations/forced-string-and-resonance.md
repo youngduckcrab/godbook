@@ -11,9 +11,13 @@ requires: [undetermined-coefficients, interval, absolute-value, square-root-exis
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "2.6절 Forced oscillations and resonance (p.111–116), 4.7절 Exercise 4.7.7 (p.250), 5.3절 Steady periodic solutions, 5.3.1 소절 (p.286–288)"
+    loc: "2.6절 Forced oscillations and resonance (p.111–117), 4.7절 Exercise 4.7.7 (p.250), 5.3절 Steady periodic solutions, 5.3.1 소절 (p.286–289)"
     checked: original
-    note: "2.6절은 용수철에 달린 물체의 방정식 mx'' + cx' + kx = F₀cos(ωt) 를 푼다. 감쇠가 없을 때 cos(ωt) 와 cos(ω₀t) 의 차를 두 사인의 곱으로 쓰는 것, 진동수가 같을 때 t sin(ωt) 꼴의 해, 감쇠가 있을 때의 진폭의 식과 그것이 가장 커지는 진동수 √(ω₀² − 2p²) 가 모두 있고, 출처는 뒤의 것을 'practical resonance frequency' 라 부른다. (3)과 (4)의 상미분방정식 계산이 이것이다. 출처의 p 가 이 항목의 κ 이다. 5.3.1 소절은 줄에 자리와 상관없이 같은 외력 F₀cos(ωt) 를 주고, 공명이 진동수가 nπa/L (n 은 홀수) 일 때 일어난다고 적는다. 이 항목은 외력의 모양을 sin(mx) 로 두어 진동 하나씩 다룬다. Exercise 4.7.7 은 감쇠가 있는 줄의 급수해를 0 < k < 2πa 일 때 구하게 한다. k = 2κ 로 두면 (2)의 (i)이 모든 n 에서 쓰이는 경우이다."
+    note: "2.6절은 용수철에 달린 물체의 방정식 mx'' + cx' + kx = F₀cos(ωt) 를 푼다. 감쇠가 없을 때 cos(ωt) 와 cos(ω₀t) 의 차를 두 사인의 곱으로 쓰는 것, 진동수가 같을 때 t sin(ωt) 꼴의 해, 감쇠가 있을 때의 진폭의 식과 그것이 가장 커지는 진동수 √(ω₀² − 2p²) 가 모두 있고, 출처는 뒤의 것을 'practical resonance frequency' 라 부른다. (3)과 (4)의 상미분방정식 계산이 이것이다. 출처의 p 가 이 항목의 κ 이다. Example 2.6.1 (p.112)은 정지 상태에서 출발한 감쇠 없는 해를 두 사인의 곱으로 적고 'beating' 을 설명하며, 예시 '거의 맞는 박자'가 같은 현상이다. p.117 의 Exercise 2.6.5 의 b)는 감쇠가 없을 때 진폭의 위쪽 어림을, Exercise 2.6.101 은 감쇠가 있을 때 진폭이 가장 큰 진동수와 그 진폭을 묻는다. 뒤의 것은 확인 질문 'c = 1, m = 1, κ = 1/2, A = 1 일 때 진폭이 가장 큰 ω 와 그 진폭은 얼마인가?'와 같은 종류이다. Exercise 2.6.103 은 감쇠 없는 공명에서 시각 t = 100 의 진폭을 묻는다. 5.3.1 소절은 줄에 자리와 상관없이 같은 외력 F₀cos(ωt) 를 주고, 공명이 진동수가 nπa/L (n 은 홀수) 일 때 일어난다고 적는다. 이 항목은 외력의 모양을 sin(mx) 로 두어 진동 하나씩 다룬다. Exercise 4.7.7 은 감쇠가 있는 줄의 급수해를 0 < k < 2πa 일 때 구하게 한다. k = 2κ 로 두면 (2)의 (i)이 모든 n 에서 쓰이는 경우이다."
+  - ref: dionne-partial-differential-equations
+    loc: "Wave Equation in One-Dimension 장, Separation of variables 절, wave_equ.tex:1718–1883"
+    checked: original
+    note: "시각에 따르지 않는 힘 2Lx − x² 이 있고 양 끝의 기울기가 0 인 줄을 코사인 급수로 놓고, 계수마다 상미분방정식을 풀어 해를 얻는 예이다. 진동 하나마다 상미분방정식으로 옮기는 것이 (1)과 같은 방법이다. 이 항목은 양 끝의 값이 0 인 줄이라 사인을 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

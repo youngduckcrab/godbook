@@ -11,9 +11,9 @@ requires: [interval, limit-of-a-function, continuous-function, derivative, deriv
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in One-Dimension 장, Non-Homogeneous Wave Equation 절, wave_equ.tex:390–527; Wave Equation in Rⁿ 장, Nonhomogeneous Wave Equations 절, Duhamel's Principle, wave_equ_Rn.tex:1127–1224"
+    loc: "Wave Equation in One-Dimension 장, Non-Homogeneous Wave Equation 절, wave_equ.tex:390–599; Wave Equation in Rⁿ 장, Nonhomogeneous Wave Equations 절, Duhamel's Principle, wave_equ_Rn.tex:1127–1224"
     checked: original
-    note: "첫째 자리는 특성삼각형에서 그린의 공식을 써서 해의 식을 짐작한 뒤 그 식을 직접 미분해 해라는 것을 확인한다. F, f, g 가 충분히 미분가능하다고 가정하고 t > 0 에서 적는다. ∂²u₂/∂t² 의 식(507행)의 첫 항이 F(x, s) 로 적혀 있는데, s 는 적분 변수이므로 F(x, t) 여야 한다. 둘째 자리는 시작 시각이 s 인 동차 문제의 해 v(x, t, s) 로 u(x, t) = ∫₀ᵗ v(x, t − s, s) ds 를 만든다. 이 항목의 증명은 둘째 길을 n = 1 에서 따르고, 적분을 미분하는 데에 뒤아멜 적분의 미분을 쓴다. 출처의 가정은 n = 1 일 때 외력이 ℝ × ℝ 에서 C¹ 이라는 것이고, 이 항목은 x 에 대한 미분계수의 연속만 가정한다."
+    note: "첫째 자리는 특성삼각형에서 그린의 공식을 써서 해의 식을 짐작한 뒤 그 식을 직접 미분해 해라는 것을 확인한다. F, f, g 가 충분히 미분가능하다고 가정하고 t > 0 에서 적는다. ∂²u₂/∂t² 의 식(507행)의 첫 항이 F(x, s) 로 적혀 있는데, s 는 적분 변수이므로 F(x, t) 여야 한다. 이어지는 예(529–559행)는 c = 2 이고 힘이 eˣ + sin t 인 문제를 식으로 풀고, 그다음 비고(561–599행)는 시간에 따라 변하지 않는 특수해 −eˣ/4 등을 뺀 나머지를 동차 문제로 푼다. 확인 질문 'h(x, t) = −c²φ″(x) 이고 φ 가 세 번 미분가능하며 φ‴ 이 연속이면 정지 상태에서 출발한 해는 무엇인가?'의 풀이가 이 방법이다. 둘째 자리는 시작 시각이 s 인 동차 문제의 해 v(x, t, s) 로 u(x, t) = ∫₀ᵗ v(x, t − s, s) ds 를 만든다. 이 항목의 증명은 둘째 길을 n = 1 에서 따르고, 적분을 미분하는 데에 뒤아멜 적분의 미분을 쓴다. 출처의 가정은 n = 1 일 때 외력이 ℝ × ℝ 에서 C¹ 이라는 것이고, 이 항목은 x 에 대한 미분계수의 연속만 가정한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

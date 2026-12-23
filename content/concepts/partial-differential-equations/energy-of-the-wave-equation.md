@@ -18,6 +18,10 @@ sources:
     loc: "4.7절 One-dimensional wave equation, Exercise 4.7.7 (p.250)"
     checked: original
     note: "출처의 연습문제는 공기의 저항이 있는 줄 y_tt = a²y_xx − k y_t 의 급수해를 구하게 한다. 이 항목의 감쇠 방정식에서 k = 2κ, a = c 인 것이다."
+  - ref: trench-differential-equations-bvp
+    loc: "The Wave Equation 절, Exercise 12.2.17, 12.2.34, 12.2.49, 이 판의 book/chapters/12/12.2.tex:731–754, 802–823, 867–891"
+    checked: original
+    note: "세 연습문제는 두 끝 가운데 하나나 둘에서 값 대신 기울기가 0 이라고 한 줄의 형식해를 다룬다. (3)과 (4)가 끝마다 값과 기울기 가운데 하나를 허락하므로 이 조건들에도 쓸 수 있다. Exercise 12.2.49 는 두 끝의 기울기가 0 인 경우이고 그 형식해에는 상수항 α₀ 이 있다. 확인 질문 '에너지가 0 인 해는 영함수인가?'의 u = 1 이 그런 해이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

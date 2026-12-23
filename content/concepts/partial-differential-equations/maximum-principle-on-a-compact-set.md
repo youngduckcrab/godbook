@@ -11,7 +11,7 @@ requires: [real-function-space, real-number-arithmetic, order-properties-of-real
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Maximum Principle 절, laplace.tex:482–534 (연결 열린집합의 최대 원리, 유계 열린집합의 따름정리), laplace.tex:549–555 (Uniqueness Theorem); 열방정식 장의 Maximum Principle 절, heat.tex:967–1038"
+    loc: "라플라스방정식 장의 Maximum Principle 절, laplace.tex:482–534 (연결 열린집합의 최대 원리, 유계 열린집합의 따름정리), laplace.tex:549–555 (Uniqueness Theorem); 열방정식 장의 Maximum Principle 절, heat.tex:967–1038"
     checked: original
     note: "laplace.tex 의 따름정리는 유계 열린집합의 폐포에서 연속이고 안에서 조화인 함수가 경계에서 최댓값과 최솟값을 가진다는 것이고, Uniqueness Theorem 은 경계에서 같은 두 함수가 같다는 것이다. (3)과 (4)의 η = 0 인 경우가 이 두 진술에 해당한다. 출처는 열린집합 Ω 와 그 폐포로 말하고 이 항목은 콤팩트 집합 K 와 그 내부로 말한다. 출처의 조화함수는 평균값 성질로 정의한 연속함수이고, 증명은 연결 성분마다 평균값 성질을 쓰는 앞의 최대 원리로 한다. 이 항목의 (2)는 이계도함수 판정법으로 증명한다. ε‖x‖² 을 더해 부등식을 엄격하게 만드는 방법은 출처가 열방정식의 약한 최대 원리(heat.tex)에서 쓰는 것과 같다."
   - ref: lebl-guide-complex-analysis
@@ -22,6 +22,14 @@ sources:
     loc: "Harmonic Functions 장의 Mean-Value and Maximum/Minimum Principle 절, 식 eq_minmaxhar, Corollary harmoniczeroboundary, Corollary harmonicboundary 와 그 다음 문단, source/sec_harmonicmeanvalue.ptx:183–260"
     checked: original
     note: "평면의 유계인 연결 열린집합에서 조화이고 폐포에서 연속인 함수의 상한과 하한이 경계에서 나온다는 것과, 경계값이 0 이면 0 이라는 것, 경계값이 같으면 같다는 것을 차례로 적는다. (3)과 (4)의 η = 0 인 경우에 해당한다. 디리클레 문제라는 이름도 이어지는 문단에서 정한다. 출처의 증명은 평균값 성질에서 온다."
+  - ref: trench-differential-equations-bvp
+    loc: "Laplace's Equation in Polar Coordinates 절, Example 12.4.2, book/chapters/12/12.4.tex:173–228"
+    checked: original
+    note: "두 동심원 사이에서 안쪽 원의 값이 0 이고 바깥 원의 값이 각의 함수 f(θ) 인 문제의 형식해를 구한다. f = 1 이면 해가 ln(r/ρ₀)/ln(ρ/ρ₀) 이고, 예시 '두 원 사이의 영역에서 경계값이 0 과 1 인 해'가 이 경우이다."
+  - ref: lebl-diffyqs
+    loc: "4.10.4소절 Exercises, Exercise 4.10.103 (p.272)"
+    checked: original
+    note: "a)는 단위원 위에서 0 이고 라플라시안이 −1 인 함수를 반지름에만 따르는 꼴로 찾게 한다. 예시 '(5)의 어림이 등식이 되는 함수'가 이런 함수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

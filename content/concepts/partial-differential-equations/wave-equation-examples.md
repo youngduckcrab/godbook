@@ -11,13 +11,13 @@ requires: [derivative, derivative-rules, higher-derivative, continuously-differe
 proof: full
 sources:
   - ref: trench-differential-equations-bvp
-    loc: "The Wave Equation 절, Example 12.2.1 과 그 풀이, The Plucked String 소절, Exercise 12.2.2, 12.2.7, 12.2.10, 이 판의 book/chapters/12/12.2.tex:434–499, 663, 673, 679"
+    loc: "The Wave Equation 절, Example 12.2.1 과 그 풀이, The Plucked String 소절, Exercise 12.2.2, 12.2.4, 12.2.7, 12.2.10, 이 판의 book/chapters/12/12.2.tex:434–562, 663, 667, 673, 679"
     checked: original
-    note: "Example 12.2.1 은 처음 모양이 x(x³ − 2Lx² + L³), 처음 속도가 x(L − x) 인 문제이다. L = π 로 두면 처음 모양이 (2)의 것이고, 출처의 급수도 (2)와 같은 계수를 갖는다. 출처는 이계까지 항별로 편미분할 수 있다고 적는다. 처음 속도 x(L − x) 는 이계도함수가 끝에서 0 이 아니라는 점이 (4)의 g 와 같다. Exercise 12.2.7 은 L = 1 인 같은 다항식을 처음 모양으로 준다. Exercise 12.2.2 는 L = 1 일 때 처음 모양이 x(1 − x), 처음 속도가 0 인 문제이고, (3)의 포물선과 같은 종류이다. Exercise 12.2.10 의 처음 모양 x sin x 도 이계도함수가 x = 0 에서 0 이 아니다. The Plucked String 소절은 이런 조건이 깨지면 실제 해가 없다는 것을 'it can be shown that' 으로 적고, 그래도 급수가 정하는 함수를 살펴볼 만하다고 한다. (3)은 포물선에서 그 두 가지를 증명한다."
+    note: "Example 12.2.1 은 처음 모양이 x(x³ − 2Lx² + L³), 처음 속도가 x(L − x) 인 문제이다. L = π 로 두면 처음 모양이 (2)의 것이고, 출처의 급수도 (2)와 같은 계수를 갖는다. 출처는 이계까지 항별로 편미분할 수 있다고 적는다. 처음 속도 x(L − x) 는 이계도함수가 끝에서 0 이 아니라는 점이 (4)의 g 와 같다. Exercise 12.2.7 은 L = 1 인 같은 다항식을 처음 모양으로 준다. Exercise 12.2.2 는 L = 1 일 때 처음 모양이 x(1 − x), 처음 속도가 0 인 문제이고, (3)의 포물선과 같은 종류이다. Exercise 12.2.4 는 처음 모양이 0, 처음 속도가 x(1 − x) 인 문제이다. Exercise 12.2.10 의 처음 모양 x sin x 도 이계도함수가 x = 0 에서 0 이 아니다. The Plucked String 소절은 이런 조건이 깨지면 실제 해가 없다는 것을 'it can be shown that' 으로 적고, 그래도 급수가 정하는 함수를 살펴볼 만하다고 한다. (3)은 포물선에서 그 두 가지를 증명한다. 같은 소절의 끝은 가운데를 당겼다 놓은 줄에서 x + at 와 x − at 가 둘 다 L/2 의 홀수배가 아닌 점이면 방정식이 성립한다고 적으며, (3)의 (ii)와 같은 꼴이다."
   - ref: lebl-diffyqs
-    loc: "4.7절 One-dimensional wave equation, Example 4.7.1 (p.246–247), Exercise 4.7.3, 4.7.4 (p.250)"
+    loc: "4.7절 One-dimensional wave equation, Example 4.7.1 (p.246–247), Exercise 4.7.3, 4.7.4 (p.250), 4.7.101 (p.251); 4.8절 D'Alembert solution of the wave equation, Exercise 4.8.3, 4.8.4, 4.8.102 (p.257)"
     checked: original
-    note: "출처의 예는 가운데를 당겼다 놓은 줄, 곧 처음 모양이 꺾인선인 경우의 급수를 구한다. 처음 모양이 두 번 미분가능하지 않다는 점이 (3)과 닮았다. Exercise 4.7.3 과 4.7.4 는 처음 값이 사인 몇 개의 합인 줄을 풀게 한다. (1)과 같은 종류이다."
+    note: "출처의 예는 가운데를 당겼다 놓은 줄, 곧 처음 모양이 꺾인선인 경우의 급수를 구한다. 처음 모양이 두 번 미분가능하지 않다는 점이 (3)과 닮았다. Exercise 4.7.3, 4.7.4, 4.7.101 은 처음 값이 사인 몇 개의 합인 줄을 풀게 한다. (1)과 같은 종류이다. Exercise 4.8.3 은 처음 값이 사인의 다섯제곱과 세제곱인 줄이다. Exercise 4.8.4 는 a = 2 이고 길이가 π, 처음 모양이 x(π − x), 처음 속도가 0 인 줄이어서 (3)과 처음 값이 같고, 달랑베르 식으로 풀게 한다. Exercise 4.8.102 는 길이가 1 인 줄의 같은 포물선이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

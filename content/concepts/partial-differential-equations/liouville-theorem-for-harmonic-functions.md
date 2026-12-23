@@ -11,9 +11,9 @@ requires: [real-function-space, real-number-arithmetic, order-properties-of-real
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "7.1절, Exercise 7.1.7, Exercise 7.1.9, Remark 7.1.8 (pp.168–169); 7.2.2소절 Mean-value property, Exercise 7.2.14 (p.178)"
+    loc: "7.1절 Harmonic Functions, Exercise 7.1.7, Exercise 7.1.9, Remark 7.1.8 (pp.168–169); 7.2.2소절 Mean-value property, Exercise 7.2.14 (p.178); 7.2.4소절 Harnack's principle, Exercise 7.2.24 (p.182); 7.3.2소절 Schwarz reflection principle, Exercise 7.3.9 (p.187)"
     checked: original
-    note: "Exercise 7.1.9 는 평면 전체에서 조화이고 0 이상인 함수가 상수임을 보이게 한다. 상수를 더하거나 부호를 바꾸면 (1)이 된다. Remark 7.1.8 은 정칙함수에서의 유계에 해당하는 것이 조화함수에서는 0 이상이라는 것이라고 설명한다. Exercise 7.1.7 은 평면 전체의 조화함수가 어떤 조건에서 다항식의 실수부가 되는지를 다루며 (2)의 결론과 닿아 있다. Exercise 7.2.14 는 중심에서 0 인 조화함수의 절댓값의 적분이 양수 부분의 적분의 두 배라는 것이고, (2)의 증명에서 위쪽 어림만으로 절댓값의 적분을 누르는 것과 같은 생각이다."
+    note: "Exercise 7.1.9 는 평면 전체에서 조화이고 0 이상인 함수가 상수임을 보이게 한다. 상수를 더하거나 부호를 바꾸면 (1)이 된다. Remark 7.1.8 은 정칙함수에서의 유계에 해당하는 것이 조화함수에서는 0 이상이라는 것이라고 설명한다. Exercise 7.1.7 은 평면 전체의 조화함수가 어떤 조건에서 다항식의 실수부가 되는지를 다루며 (2)의 결론과 닿아 있다. Exercise 7.2.14 는 중심에서 0 인 조화함수의 절댓값의 적분이 양수 부분의 적분의 두 배라는 것이고, (2)의 증명에서 위쪽 어림만으로 절댓값의 적분을 누르는 것과 같은 생각이다. Exercise 7.2.24 는 하르나크 부등식으로 (1)을 증명하게 하고, 이 항목의 (1)의 증명이 그 길이다. Exercise 7.3.9 는 위쪽 반평면에서 양수이고 실수축에서 0 인 조화함수가 허수부의 양수배뿐임을 보이게 한다. 반례 '반평면에서는 아래로 유계라도 상수가 아닐 수 있다'와 닿아 있다."
   - ref: dionne-partial-differential-equations
     loc: "Harmonic Functions 절, laplace.tex:345–409 (Liouville's Theorem)"
     checked: original

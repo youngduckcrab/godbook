@@ -11,13 +11,13 @@ requires: [interval, limit-of-a-function, one-sided-limit, continuous-function, 
 proof: full
 sources:
   - ref: trench-differential-equations-bvp
-    loc: "The Wave Equation 절, Theorem 12.2.3, Theorem 12.2.4, 이 판의 book/chapters/12/12.2.tex:283–430, 475–499"
+    loc: "The Wave Equation 절, Theorem 12.2.3, Theorem 12.2.4, 이 판의 book/chapters/12/12.2.tex:283–426, 475–496; 620–626; Exercise 12.2.16, 12.2.tex:691–717; Exercise 12.2.61, 12.2.tex:922–927"
     checked: original
-    note: "Theorem 12.2.3 은 [0, L] 에서 미분가능한 h 의 홀인 주기적 연장이 미분가능한 것은 정확히 h(0) = h(L) = 0 일 때이고, 짝인 주기적 연장이 미분가능한 것은 정확히 양 끝의 한쪽 미분계수가 0 일 때라는 것이다. Theorem 12.2.4 는 g(0) = g(L) = 0, f(0) = f(L) = 0, 양 끝에서 f'' = 0 이면 급수로 쓴 형식해가 실제 해라는 것이고, 홀인 주기적 연장의 달랑베르 식을 두 번 미분해 확인한다. (3)의 충분 쪽 증명이 이 길이다. 이 조건이 깨지면 실제 해가 없다는 것은 뒤의 The Plucked String 소절이 'it can be shown that' 으로 적는다. 출처의 정리는 f'' 과 g' 의 연속을 가정하지 않는다. 이 항목의 해는 두 번 연속미분가능한 함수이므로 그 연속이 필요하다."
+    note: "Theorem 12.2.3 은 [0, L] 에서 미분가능한 h 의 홀인 주기적 연장이 미분가능한 것은 정확히 h(0) = h(L) = 0 일 때이고, 짝인 주기적 연장이 미분가능한 것은 정확히 양 끝의 한쪽 미분계수가 0 일 때라는 것이다. Theorem 12.2.4 는 g(0) = g(L) = 0, f(0) = f(L) = 0, 양 끝에서 f'' = 0 이면 급수로 쓴 형식해가 실제 해라는 것이고, 홀인 주기적 연장의 달랑베르 식을 두 번 미분해 확인한다. (3)의 충분 쪽 증명이 이 길이다. 이 조건이 깨지면 실제 해가 없다는 것은 뒤의 The Plucked String 소절이 'it can be shown that' 으로 적는다. 출처의 정리는 f'' 과 g' 의 연속을 가정하지 않는다. 이 항목의 해는 두 번 연속미분가능한 함수이므로 그 연속이 필요하다. 620–626행은 형식해가 t 에 대하여 2L/a 를 주기로 갖는다는 것을 적으며 (4)의 첫 식이다. Exercise 12.2.16 의 (b)는 가운데를 당겼다 놓은 줄에서 시각이 L/a 만큼 지날 때마다 모양의 부호가 바뀐다는 것을 보이게 하고, 확인 질문 'g = 0 이고 f(ℓ − x) = f(x) 이면 시각 ℓ/c 와 ℓ/(2c) 에 줄은 어떤 모양인가?'가 같은 사실을 묻는다. Exercise 12.2.61 은 두 끝의 기울기가 0 인 줄에서 형식해가 실제 해이기 위한 조건으로 f 와 g 의 양 끝의 미분계수가 0 이라는 것을 든다. 확인 질문 '반직선의 끝에서 값 대신 기울기가 0 이라고 하면 처음 값의 조건은 어떻게 바뀌는가?'의 조건과 같은 꼴이다."
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in One-Dimension 장, D'Alembert Method 절, Over the Half-Line 소절과 Over a Finite Interval 소절, wave_equ.tex:222–388"
+    loc: "Wave Equation in One-Dimension 장, D'Alembert Method 절, Over a Semi-Finite Interval 소절과 Over a Finite Interval 소절, wave_equ.tex:223–388"
     checked: original
-    note: "Over the Half-Line 은 u(0, t) = 0 에서 F(w) = −G(−w) (w < 0) 를 얻어 x < ct 에서의 식을 쓴다. 이 항목의 (6)의 식과 같고, (1)의 증명은 같은 관계를 두 끝에서 얻어 잇는다. Over a Finite Interval 은 끝의 값이 A(t), B(t) 인 문제에서 해가 C² 이 되도록 A''(0) = c² f''(0), A'(0) = g(0) 과 다른 끝의 같은 조건을 두고 'consistency conditions' 라 부른다. A = B = 0 으로 두면 (3)의 조건이 된다."
+    note: "Over a Semi-Finite Interval 은 u(0, t) = 0 에서 F(w) = −G(−w) (w < 0) 를 얻어 x < ct 에서의 식을 쓴다. 이 항목의 (6)의 식과 같고, (1)의 증명은 같은 관계를 두 끝에서 얻어 잇는다. 284–301행의 예는 반직선에서 계단 모양의 처음 모양이 끝에서 뒤집혀 돌아오는 것을 다루며, 예시 '반직선에서 뒤집혀 돌아오는 파동'과 같은 현상이다. Over a Finite Interval 은 끝의 값이 A(t), B(t) 인 문제에서 해가 C² 이 되도록 A''(0) = c² f''(0), A'(0) = g(0) 과 다른 끝의 같은 조건을 두고 'consistency conditions' 라 부른다. A = B = 0 으로 두면 (3)의 조건이 된다."
   - ref: lebl-diffyqs
     loc: "4.7절 Exercise 4.7.6 (p.250), 4.8절 D'Alembert solution of the wave equation, 4.8.2 소절 (p.253–254)"
     checked: original

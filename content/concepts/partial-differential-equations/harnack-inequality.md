@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, real-function-space, real-number-arithme
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "7.2.3소절 Harnack's inequality, Theorem 7.2.7 (pp.179–180), Corollary 7.2.8 (pp.180–181)"
+    loc: "7.2.3소절 Harnack's inequality, Theorem 7.2.7 (pp.179–180), Corollary 7.2.8 (pp.180–181), Exercise 7.2.19 (p.181), Exercise 7.2.20, Exercise 7.2.23 (p.182)"
     checked: original
-    note: "Theorem 7.2.7 이 (1)이고 증명도 같다. 반지름을 조금 줄인 원에서 푸아송 적분을 쓰고 핵의 가장 큰 값과 가장 작은 값으로 누른 뒤 반지름을 되돌린다. 증명 뒤의 글이 (1 + z)/(1 − z) 의 실수부로 상수가 최선임을 말하고, 그것이 (3)이다. Corollary 7.2.8 은 (4)에 해당한다. 출처는 콤팩트 집합을 유한 개의 원판과 그것을 잇는 경로로 키워 증명하고, 이 항목은 한 점과 비교되는 점 전체가 열린집합이면서 닫힌집합임을 보인다."
+    note: "Theorem 7.2.7 이 (1)이고 증명도 같다. 반지름을 조금 줄인 원에서 푸아송 적분을 쓰고 핵의 가장 큰 값과 가장 작은 값으로 누른 뒤 반지름을 되돌린다. 증명 뒤의 글이 (1 + z)/(1 − z) 의 실수부로 상수가 최선임을 말하고, 그것이 (3)이다. Corollary 7.2.8 은 (4)에 해당한다. 출처는 콤팩트 집합을 유한 개의 원판과 그것을 잇는 경로로 키워 증명하고, 이 항목은 한 점과 비교되는 점 전체가 열린집합이면서 닫힌집합임을 보인다. Exercise 7.2.19 는 연결이 아니면 Corollary 7.2.8 이 성립하지 않음을, Exercise 7.2.20 은 음수인 값을 허락하면 성립하지 않음을 보이게 하며, 반례 '연결이 아닌 열린집합'과 '값에 음수가 있는 조화함수'가 이 두 물음에 해당한다. Exercise 7.2.23 은 콤팩트 집합을 단위 원판 안에서 키우면 상수가 한없이 커짐을 보이게 하고, 확인 질문 'K 를 G 로 바꾸어도 (4)가 성립하는가?'와 겹친다."
   - ref: dionne-partial-differential-equations
     loc: "Dirichlet Problem in a Ball 소절, laplace.tex:3033–3113 (Harnack's Inequality)"
     checked: original

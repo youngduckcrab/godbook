@@ -11,9 +11,9 @@ requires: [real-function-space, real-number-arithmetic, order-properties-of-real
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "7.2.2소절 Mean-value property, Theorem 7.2.5 (pp.177–178), Exercise 7.2.12 (p.178), Exercise 7.2.17, Exercise 7.2.18 (p.179)"
+    loc: "7.2.2소절 Mean-value property, Theorem 7.2.5 (p.177), Exercise 7.2.12 (p.178), Exercise 7.2.17, Exercise 7.2.18 (p.179); 7.3.2소절 Schwarz reflection principle, Theorem 7.3.3 (p.186)"
     checked: original
-    note: "Theorem 7.2.5 는 점마다 R_p 가 있어 R_p 보다 작은 모든 반지름에서 평균값 성질이 성립한다는 것과 조화가 같은 말이라는 정리이다. 이 항목의 (2)의 (다)는 얼마든지 작은 반지름이 있다는 것만 가정한다. 증명은 출처와 같은 길이다. 디리클레 문제의 해와의 차를 잡고, 최댓값을 가지는 점 가운데 원에 가장 가까운 것에서 모순을 얻는다. 출처는 이 논법을 정리의 증명 안에서 하고, 이 항목은 (1)로 떼어 놓았다. Exercise 7.2.12 는 평균값 성질에서 최대 원리를 바로 얻게 하고, Exercise 7.2.17 은 원 대신 원판 위의 평균을 쓴 판정이다. Exercise 7.2.18 은 열린 단위 원판에서 연속인 함수에 대해 점마다 반지름 하나만 가정한다. 이 항목의 (3)은 반지름을 하나만 가정하는 대신 닫힌 원판에서 연속이라고 가정한다."
+    note: "Theorem 7.2.5 는 점마다 R_p 가 있어 R_p 보다 작은 모든 반지름에서 평균값 성질이 성립한다는 것과 조화가 같은 말이라는 정리이다. 이 항목의 (2)의 (다)는 얼마든지 작은 반지름이 있다는 것만 가정한다. 증명은 출처와 같은 길이다. 디리클레 문제의 해와의 차를 잡고, 최댓값을 가지는 점 가운데 원에 가장 가까운 것에서 모순을 얻는다. 출처는 이 논법을 정리의 증명 안에서 하고, 이 항목은 (1)로 떼어 놓았다. Exercise 7.2.12 는 평균값 성질에서 최대 원리를 바로 얻게 하고, Exercise 7.2.17 은 원 대신 원판 위의 평균을 쓴 판정이다. Exercise 7.2.18 은 열린 단위 원판에서 연속인 함수에 대해 점마다 반지름 하나만 가정한다. 이 항목의 (3)은 반지름을 하나만 가정하는 대신 닫힌 원판에서 연속이라고 가정한다. Theorem 7.3.3 은 실수축에 대칭인 연결 열린집합에서의 반사 원리이고, 실수축 위의 점에서 평균이 0 임을 바로 셈하고 Theorem 7.2.5 를 쓰는 증명이 (5)와 같다."
   - ref: dionne-partial-differential-equations
     loc: "Harmonic Functions 절, laplace.tex:121–135 (정의), laplace.tex:181–307 (평균값 정리의 역); Reflection Principle 절, laplace.tex:3580–3674"
     checked: original

@@ -11,17 +11,17 @@ requires: [interval, derivative, higher-derivative, continuously-differentiable,
 proof: full
 sources:
   - ref: trench-differential-equations-bvp
-    loc: "The Wave Equation 절, Definition 12.2.1, Theorem 12.2.2, Theorem 12.2.4, 이 판의 book/chapters/12/12.2.tex:208–282, 368–428"
+    loc: "The Wave Equation 절, Definition 12.2.1, Theorem 12.2.2, Theorem 12.2.4, 이 판의 book/chapters/12/12.2.tex:208–276, 368–426; The Plucked String 소절, 12.2.tex:511–532; Exercise 12.2.62, 12.2.tex:929–971"
     checked: original
-    note: "Definition 12.2.1 은 처음 모양과 처음 속도의 사인 계수로 만든 급수를 'formal solution' 이라 부르고, Theorem 12.2.2 는 f 와 g 가 'piecewise smooth' 이면 급수가 모든 (x, t) 에서 수렴하고 달랑베르 식과 같다는 것을 곱을 합으로 바꾸는 항등식으로 보인다. (1)의 증명의 뼈대가 이것이다. 출처는 사인 급수를 항별로 적분할 수 있다는 것을 증명 없이 쓰고, 여기서는 g 의 원시함수의 코사인 급수로 그 단계를 증명한다. Theorem 12.2.4 는 항별 편미분을 하지 않고 달랑베르 식으로 해임을 보인다."
+    note: "Definition 12.2.1 은 처음 모양과 처음 속도의 사인 계수로 만든 급수를 'formal solution' 이라 부르고, Theorem 12.2.2 는 f 와 g 가 'piecewise smooth' 이면 급수가 모든 (x, t) 에서 수렴하고 달랑베르 식과 같다는 것을 곱을 합으로 바꾸는 항등식으로 보인다. (1)의 증명의 뼈대가 이것이다. 출처는 사인 급수를 항별로 적분할 수 있다는 것을 증명 없이 쓰고, 여기서는 g 의 원시함수의 코사인 급수로 그 단계를 증명한다. Theorem 12.2.4 는 항별 편미분을 하지 않고 달랑베르 식으로 해임을 보인다. Exercise 12.2.62 는 n²|α_n| 의 급수와 n|β_n| 의 급수가 수렴하면 형식해를 두 번 항별로 편미분할 수 있음을 보이게 하며, (3)과 (4)가 쓰는 조건이다. The Plucked String 소절의 급수는 계수의 크기가 1/(2n − 1)² 의 상수배이고, 두 번 항별로 미분하면 모든 점에서 발산한다고 적는다. 반례 '계수가 1/n² 인 급수'와 같은 종류이다."
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in One-Dimension 장, Separation of variables 절, Theorem(wave_spv_conditions)과 그 증명, wave_equ.tex:773–929"
+    loc: "Wave Equation in One-Dimension 장, Separation of variables 절, Theorem(wave_spv_conditions)과 그 증명, wave_equ.tex:773–990"
     checked: original
-    note: "출처는 c = 1 일 때 f 가 C³, g 가 C² 이고 양 끝에서 f, f'', g 가 0 이면 급수가 고전적 해라는 것을, 이계까지의 항별 편미분으로 보인다. 부분적분으로 n⁶ 과 계수의 제곱의 곱의 급수가 수렴한다는 것을 얻고, 1/n² 과의 산술 평균으로 n² 과 계수의 절댓값의 곱의 급수가 수렴한다는 것을 얻는다. (3)이 같은 가정과 같은 어림이다."
+    note: "출처는 c = 1 일 때 f 가 C³, g 가 C² 이고 양 끝에서 f, f'', g 가 0 이면 급수가 고전적 해라는 것을, 이계까지의 항별 편미분으로 보인다. 부분적분으로 n⁶ 과 계수의 제곱의 곱의 급수가 수렴한다는 것을 얻고, 1/n² 과의 산술 평균으로 n² 과 계수의 절댓값의 곱의 급수가 수렴한다는 것을 얻는다. (3)이 같은 가정과 같은 어림이다. 936–949행은 가장 느린 진동을 'fundamental harmonic' 이라 부르고 다른 진동수가 그 정수배라는 것을 적는다. 951–990행의 예는 길이가 π 이고 c = 1 인 줄에서 처음 값이 sin x 의 상수배인 문제이고, 예시 '두 진동을 더한 해'도 계수를 눈으로 읽는 같은 방법이다."
   - ref: lebl-diffyqs
-    loc: "4.7절 One-dimensional wave equation, Theorem 4.7.1 (p.246)"
+    loc: "4.7절 One-dimensional wave equation, 급수를 얻는 과정과 Theorem 4.7.1 (pp.244–246), 악기의 진동수에 관한 글 (p.248), Exercise 4.7.4 (p.250), Exercise 4.7.101 (p.251)"
     checked: original
-    note: "출처는 길이가 L 인 줄에서 f 와 g 의 사인 계수로 같은 급수를 쓰는 것을 증명 없이 정리로 적는다. (6)의 식이 그것이다."
+    note: "출처는 길이가 L 인 줄에서 f 와 g 의 사인 계수로 만든 급수를 변수분리와 겹침으로 얻고, 그 결과를 Theorem 4.7.1 로 적는다. (6)의 식이 그것이다. p.248 은 가장 낮은 진동수 πa/L 이 줄의 길이를 줄이면 높아진다고 설명하며, 예시 '길이가 다른 줄의 가장 느린 진동'이 다루는 사실이다. Exercise 4.7.4 와 Exercise 4.7.101 은 처음 값이 사인 몇 개의 합인 줄이고 예시 '두 진동을 더한 해'와 같은 종류이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

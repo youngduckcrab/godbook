@@ -11,11 +11,11 @@ requires: [real-function-space, real-number-arithmetic, order-properties-of-real
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "4.10.2소절 Series solution (pp.265–268), Example 4.10.1 (pp.266–267); 4.10.3소절 Poisson kernel (pp.269–271); 4.10.4소절 Exercises, Exercise 4.10.3, Exercise 4.10.6, Exercise 4.10.8, Exercise 4.10.9 (pp.271–272)"
+    loc: "4.10.2소절 Series solution (pp.265–268), Example 4.10.1 (pp.266–267), Example 4.10.2 (pp.267–268); 4.10.3소절 Poisson kernel (pp.269–271); 4.10.4소절 Exercises, Exercise 4.10.3, Exercise 4.10.6, Exercise 4.10.8, Exercise 4.10.9 (pp.271–272)"
     checked: original
-    note: "출처는 변수분리로 rⁿ cos nθ, rⁿ sin nθ 를 얻고 급수해 a_0/2 + Σ(a_n rⁿ cos nθ + b_n rⁿ sin nθ) 를 적은 다음 핵을 끌어낸다. 이 항목은 거꾸로 푸아송 적분에서 급수를 얻으므로 급수가 해라는 것과 나머지의 어림이 함께 나온다. 상수항을 a_0/2 로 쓰는 것이 (1)과 같다. Exercise 4.10.6 은 경계값 xy 의 해가 xy 임을, Exercise 4.10.9 는 경계값이 다항식일 때 해도 다항식임을 다루고, 예시 '경계값이 y₁² 과 y₂³ 인 해'가 뒤의 것과 같은 종류이다. Exercise 4.10.3 의 d)는 경계값이 sin²θ 인 경우이다. Exercise 4.10.8 은 반지름이 ρ 인 원판의 급수를 묻는다."
+    note: "출처는 변수분리로 rⁿ cos nθ, rⁿ sin nθ 를 얻고 급수해 a_0/2 + Σ(a_n rⁿ cos nθ + b_n rⁿ sin nθ) 를 적은 다음 핵을 끌어낸다. 이 항목은 거꾸로 푸아송 적분에서 급수를 얻으므로 급수가 해라는 것과 나머지의 어림이 함께 나온다. 상수항을 a_0/2 로 쓰는 것이 (1)과 같다. Example 4.10.1 은 경계값이 cos 10θ 인 해 r¹⁰ cos 10θ 를 구하고 원점 가까이에서 값이 0 에 가깝다고 적는다. 확인 질문 '경계값의 진동수가 10 인 해는 반지름이 절반인 원 위에서 얼마나 작아지는가?'가 같은 해를 다룬다. Example 4.10.2 의 경계값은 위쪽 반원에서만 0 이 아니고, 그 급수에는 예시 '경계값이 |y₁| 인 해'의 급수처럼 분모 4n² − 1 이 나온다. Exercise 4.10.6 은 경계값 xy 의 해가 xy 임을(확인 질문 '단위원에서 경계값이 y₁y₂ 인 해는 무엇인가?'와 같은 물음이다), Exercise 4.10.9 는 경계값이 다항식일 때 해도 다항식임을 다루고, 예시 '경계값이 y₁² 과 y₂³ 인 해'가 뒤의 것과 같은 종류이다. Exercise 4.10.3 의 d)는 경계값이 sin²θ 인 경우이다. Exercise 4.10.8 은 반지름이 ρ 인 원판의 급수를 묻는다."
   - ref: trench-differential-equations-bvp
-    loc: "Laplace's Equation in Polar Coordinates 절, Definition 12.4.1 과 그 다음 문단, book/chapters/12/12.4.tex:125–155; Example 12.4.1, book/chapters/12/12.4.tex:157–171"
+    loc: "Laplace's Equation in Polar Coordinates 절, 유한 합의 해, book/chapters/12/12.4.tex:114–122; Definition 12.4.1 과 그 다음 문단, book/chapters/12/12.4.tex:125–155; Example 12.4.1, book/chapters/12/12.4.tex:157–171"
     checked: original
     note: "출처는 이 급수를 'bounded formal solution' 이라 하고, 경계값이 연속이고 조각마다 매끄러우며 양 끝에서 값이 같으면 실제 해라고 적는다. 출처의 α_0 은 1/(2π) 를 곱한 적분이므로 (1)의 α_0/2 와 같은 수이다. Example 12.4.1 의 경계값 θ(π² − θ²) 의 전개식은 이 판에 12Σ((−1)ⁿ/n³) sin nθ 로 적혀 있는데, 예시 'θ(π² − θ²) 의 급수'에서 계산하듯이 부호는 (−1)ⁿ⁺¹ 이다."
   - ref: lebl-guide-complex-analysis
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "증명의 끝에서 반지름 r 인 원 위의 해가 r → 1 일 때 경계값으로 θ 에 대하여 고르게 다가간다는 것을 보인다. (4)는 그 진술을 급수로 적은 것이다."
   - ref: dionne-partial-differential-equations
-    loc: "Harmonic Polynomials 절, laplace.tex:3115–3173 (정의, 다항식의 분해와 단위 구면 위의 따름정리)"
+    loc: "Harmonic Polynomials 절, laplace.tex:3115–3173 (정의, 다항식의 분해와 단위 구면 위의 따름정리); Cylindrical and Spherical Coordinates 소절, laplace.tex:5726–5743"
     checked: original
-    note: "출처의 H_k 는 ℝⁿ 의 k 차 동차다항식 가운데 라플라시안이 0 인 것의 공간이다. n = 2 이면 hc_k 와 hs_k 는 H_k 에 든다. 출처의 따름정리는 동차다항식의 단위 구면으로의 제한이 조화다항식들의 제한의 합이라는 것이고, 예시 '경계값이 y₁² 과 y₂³ 인 해'가 그 분해를 평면에서 셈한 것이다."
+    note: "출처의 H_k 는 ℝⁿ 의 k 차 동차다항식 가운데 라플라시안이 0 인 것의 공간이다. n = 2 이면 hc_k 와 hs_k 는 H_k 에 든다. 출처의 따름정리는 동차다항식의 단위 구면으로의 제한이 조화다항식들의 제한의 합이라는 것이고, 예시 '경계값이 y₁² 과 y₂³ 인 해'가 그 분해를 평면에서 셈한 것이다. 5726–5743행은 변수분리로 얻는 해를 (A_n rⁿ + B_n r⁻ⁿ)cos nθ 와 (C_n rⁿ + D_n r⁻ⁿ)sin nθ 의 꼴로 적는다."
   - ref: arcozzi-functional-analysis
     loc: "1.4절 Basic theory of harmonic functions, (i) (p.17), (ix) (p.22)"
     checked: original

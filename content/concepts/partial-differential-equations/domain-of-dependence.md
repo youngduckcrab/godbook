@@ -11,7 +11,7 @@ requires: [interval, one-sided-limit, continuous-function, absolute-value, highe
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in One-Dimension 장, D'Alembert Method 절, Over the Real Line 소절, wave_equ.tex:182–196; Wave Equation in Rⁿ 장, Uniqueness of the Solution 절, wave_equ_Rn.tex:91–221"
+    loc: "Wave Equation in One-Dimension 장, D'Alembert Method 절, Over the Real Line 소절, wave_equ.tex:183–196; Wave Equation in Rⁿ 장, Uniqueness of the Solution 절, wave_equ_Rn.tex:91–221"
     checked: original
     note: "첫째 자리는 구간 [x − ct, x + ct] 를 (x, t) 에서의 'domain of determinacy' 라 하고, [a, b] 의 처음 값이 영향을 주는 곳 a − ct ≤ x ≤ b + ct 를 'range of influence' 라 부른다. (2)와 (3), (4)가 그 말을 진술로 적은 것이다. 둘째 자리는 공간의 차원이 n 일 때 뿔의 밑면에서 u 와 ∂u/∂t 가 0 이면 뿔에서 u = 0 이라는 정리를 에너지로 증명한다. (2)는 n = 1 인 경우에 해당하고, 이 항목은 에너지 대신 일반해로 증명한다. 출처의 증명은 t = s/√c 로 바꾸면 c = 1 이 된다고 적는데(116행), 그 장의 방정식 ∂²u/∂t² − c²Δu = 0 에서 계수가 1 이 되는 것은 t = s/c 일 때이다."
   - ref: lebl-diffyqs

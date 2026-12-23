@@ -11,9 +11,9 @@ requires: [set, set-operations, real-function-space, real-number-arithmetic, ord
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "7.2.2소절 Mean-value property, Theorem 7.2.6 (Harnack's first) (p.178)"
+    loc: "7.2.2소절 Mean-value property, Theorem 7.2.6 (Harnack's first) (p.178); 7.2.4소절 Harnack's principle, Theorem 7.2.9 (pp.182–183), Exercise 7.2.25 (p.183)"
     checked: original
-    note: "Theorem 7.2.6 은 콤팩트 부분집합마다 고르게 수렴하는 조화함수의 열의 극한이 조화라는 것이고 (1)과 같다. 증명도 평균값 성질의 적분에 극한을 넣고 그 역을 쓰는 같은 길이다. 출처는 두 번 연속미분가능한 함수가 고르게 수렴해도 라플라시안의 극한이 극한의 라플라시안인 것은 아니라고 말한다."
+    note: "Theorem 7.2.6 은 콤팩트 부분집합마다 고르게 수렴하는 조화함수의 열의 극한이 조화라는 것이고 (1)과 같다. 증명도 평균값 성질의 적분에 극한을 넣고 그 역을 쓰는 같은 길이다. 출처는 두 번 연속미분가능한 함수가 고르게 수렴해도 라플라시안의 극한이 극한의 라플라시안인 것은 아니라고 말한다. Theorem 7.2.9 는 연결 열린집합에서 증가하는 조화함수의 열에 관한 하르나크의 원리이고 (4)와 같은 진술이다. Exercise 7.2.25 의 a)는 0 이상인 조화함수의 열이 한 점에서 한없이 커지면 콤팩트 부분집합마다 고르게 한없이 커짐을 보이게 한다. 열이 증가한다고 가정하지 않고 0 이상이라고 가정한다는 점이 (4)의 (ii)와 다르다."
   - ref: dionne-partial-differential-equations
     loc: "Harmonic Functions 절, laplace.tex:309–343"
     checked: original
