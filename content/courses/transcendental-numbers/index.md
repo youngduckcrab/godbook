@@ -8,9 +8,7 @@ track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-3, analysis-intro, linear-algebra, riemann-integral, series-and-power-series, abstract-algebra, complex-numbers, polynomials-fields-and-galois, groebner-bases, representation-theory-of-finite-groups, analytic-number-theory-intro, field-theory-2, set-theory-size-order-choice, lebesgue-integration, discrete-probability, mathematical-logic-intro, combinatorics-and-graphs, differential-geometry-of-surfaces, vector-calculus]
 status: in-progress
 planned_units:
-  - 유리수 근사와 리우빌 수
   - e 의 연분수
-  - π 의 초월성과 원적 문제
   - 린데만–바이어슈트라스 정리
   - 따름과 대수적 독립
 ---
