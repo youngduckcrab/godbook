@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, ring-theory-2, complex-linear-algebra, modules-over-euclidean-domains, combinatorics-and-graphs, graph-theory-2, free-groups-and-covering-spaces, representation-theory-of-finite-groups]
 status: in-progress
 planned_units:
-  - 알렉산더 다항식
   - 땋임과 토러스 매듭
 ---
 
