@@ -5,10 +5,9 @@ summary: 노름공간과 바나흐 공간, 유계 작용소와 그 노름, 수�
 level: undergrad
 order: 49
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, linear-algebra, linear-algebra-2, linear-algebra-3, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, polynomials-fields-and-galois, complex-linear-algebra, multivariable-analysis, convexity-and-linear-programming, discrete-probability, lebesgue-integration, ordinary-differential-equations, fourier-series, set-theory-size-order-choice, p-adic-numbers, modular-forms-intro, combinatorics-and-graphs, representation-theory-of-finite-groups, markov-chains, linear-algebra-4]
+requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, linear-algebra, linear-algebra-2, linear-algebra-3, topology-intro, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, polynomials-fields-and-galois, complex-linear-algebra, multivariable-analysis, convexity-and-linear-programming, discrete-probability, lebesgue-integration, ordinary-differential-equations, fourier-series, differential-geometry-of-curves, differential-geometry-of-surfaces, set-theory-size-order-choice, p-adic-numbers, modular-forms-intro, combinatorics-and-graphs, representation-theory-of-finite-groups, markov-chains, linear-algebra-4]
 status: in-progress
-planned_units:
-  - 콤팩트 작용소와 스투름–리우빌 문제
+planned_units: []
 ---
 
 선형대수에서는 대칭행렬을 직교하는 고유벡터들로 대각화할 수 있었습니다. 그런데 벡터가 함수이고 행렬이 있던 자리에 적분이나 미분방정식의 풀이가 있으면 어떻게 될까요? 함수들의 공간은 차원이 유한하지 않아서, 단위벡터의 수열에 수렴하는 부분수열이 없을 수도 있고 선형사상이 연속이 아닐 수도 있습니다. 이 강의는 선형대수의 생각 가운데 무엇이 무한차원에서도 살아남고, 살아남으려면 어떤 조건이 필요한지를 다룹니다.
