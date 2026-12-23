@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, complex-linear-algebra, abstract-algebra, polynomials-fields-and-galois, ring-theory-2, modules-over-euclidean-domains, representation-theory-2, quadratic-number-fields, elliptic-curves-intro, dirichlet-theorem, p-adic-numbers]
 status: in-progress
 planned_units:
-  - 체 위의 이차형식
   - 나타내는 값과 소거
   - 힐베르트 기호
   - ℚ_p 위의 이차형식
