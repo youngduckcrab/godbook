@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, ring-theory-2, complex-linear-algebra, modules-over-euclidean-domains, combinatorics-and-graphs, graph-theory-2, free-groups-and-covering-spaces]
 status: in-progress
 planned_units:
-  - 꼬임수와 연결수, 연결합
   - 색칠과 행렬식, 퀀들
   - 매듭군
   - 카우프만 괄호와 존스 다항식
