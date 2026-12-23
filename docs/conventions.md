@@ -99,6 +99,8 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 게임이론 입문 | [`game-theory-intro.md`](conventions/game-theory-intro.md) |
 | 동역학계 입문 | [`dynamical-systems-intro.md`](conventions/dynamical-systems-intro.md) |
 | 수치해석 입문 | [`numerical-analysis-intro.md`](conventions/numerical-analysis-intro.md) |
+| 매듭 이론 입문 | [`knot-theory-intro.md`](conventions/knot-theory-intro.md) |
+| 랜덤워크와 전기회로망 | [`random-walks-and-electric-networks.md`](conventions/random-walks-and-electric-networks.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 

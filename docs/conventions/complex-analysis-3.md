@@ -42,6 +42,7 @@
 | 넓이 | $\mathsf{a}(A)$, $K_{s,r}(p)$ | `area-of-a-holomorphic-image`. ϖ^{−1}(A) 가 조르당 가측일 때만 있고 그 부피이다. K_{s,r}(p) 는 닫힌 원환 s ≤ \|z − p\| ≤ r(s = 0 이면 닫힌 원판) |
 | 바깥까지의 거리 | $\operatorname{dist}(p, \mathbb{C} - U)$ | `riemann-map-and-boundary-distance`. 경계라는 말 대신 여집합까지의 거리 |
 
+- 랜덤워크와 전기회로망의 𝗄_c(D)(`weighted-matrix-tree-theorem`, 행렬식)는 쾨베 함수 𝗄 와 다르다.
 - **항목 안에서만 쓰는 이름**: `harmonic-conjugate` 의 g_u, `riemann-map-examples` 의 m_U(리만 사상의 미분계수. "등각 반지름"이라 부르지 않는다), `area-theorem` 의 θ_s, Δ, Γ, `elementary-biholomorphic-maps` 의 q, J₀, `biholomorphic-maps-between-standard-regions` 의 √w, `simply-connected-regions-examples` 의 U, V.
 
 ## 용어

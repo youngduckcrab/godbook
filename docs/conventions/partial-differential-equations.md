@@ -41,6 +41,7 @@
 | 라플라시안의 고윳값 | $\mathsf{V}_\lambda$, $N_\lambda$ | `laplacian-eigenvalues-on-a-square`. −lap u = λu 이고 **변에서 0 인 것까지** 조건에 든다. N_λ = {(m, n) : m² + n² = λ}, dim 𝖵_λ = \|N_λ\|. 볼테라 작용소 𝖵 와 다르다 |
 | 디리클레 에너지 | $\mathfrak{J}_g(v) = \int\bigl(\tfrac12\lVert\operatorname{grad} v\rVert^2 + gv\bigr)$, $\mathcal{C}_w$ | `dirichlet-principle`. 𝔍₀ 이 디리클레 에너지. 𝒞_w 는 경계값이 w 와 같은 함수 전체. 파동방정식의 𝔈 와 다르다 |
 
+- 랜덤워크와 전기회로망의 조화함수, 최대 원리, 디리클레 문제, 디리클레 원리, 에너지는 회로망 위의 것으로 다른 정의와 정리이다. 그 강의의 L_c 는 lap 과 부호가 반대이고, G_D(x, y) 는 그린 함수라 부르지 않는다. 걷기의 반사 원리(`walk-reflection-principle`)도 조화함수의 반사와 다르다.
 - **항목 안에서만 쓰는 이름**: E, G, S, Q, K, D 는 항목마다 다시 정한 정의역이고 항목을 넘어 쓰지 않는다. `maximum-principle-for-the-heat-equation` 의 L, `inhomogeneous-heat-equation-on-an-interval` 의 T_n, `converse-of-mean-value-property` 의 m(w; a, r), `dirichlet-problem-on-a-rectangle` 의 η_n, `green-representation-formula` 의 A_ε, κ(r), `wave-equation-examples` 의 W.
 
 ## 용어

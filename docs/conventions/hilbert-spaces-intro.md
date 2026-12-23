@@ -43,6 +43,7 @@
 | 스투름–리우빌 | $E_\lambda$, $\lambda_n$, $e_n$, $v_\mu$ | `sturm-liouville-eigenfunction-expansion`. λ_n 은 순증가, e_n 은 ‖e_n‖ = 1, e_n′(a) > 0. 스펙트럼 정리의 λ_k(크기순으로 0 에 간다), 수열공간의 e_n 과 다르다 |
 | 그래프 | $\operatorname{Gr}(T)$ | `closed-graph-theorem`. 그래프 이론의 그래프와 다른 말이다 |
 
+- 랜덤워크와 전기회로망의 𝖬_n, 𝖠(x), 𝖴_{2m} 과 매듭 이론 입문의 𝖬_D 는 여기의 𝖬_a, 𝖠_q, 𝖴_E 와 글자가 같고 다른 대상이다.
 - 항목 안에서만 쓰는 이름: 𝗉[α](`weakly-convergent-subsequence`), C_{2π}, L_N, Λ_N(`continuous-function-with-divergent-fourier-series`), m, M(`spectrum-of-a-self-adjoint-operator`. ⟨Tx, x⟩ 의 단위벡터에서의 하한과 상한), D = λi_H − K(`fredholm-alternative`), c = ‖T‖_op(`eigenvalue-of-a-compact-self-adjoint-operator`), h_a, h_b.
 
 ## 용어
