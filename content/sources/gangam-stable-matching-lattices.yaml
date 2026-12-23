@@ -1,0 +1,9 @@
+type: paper
+authors: [Rohith Reddy Gangam, Tung Mai, Nitya Raju, Vijay V. Vazirani]
+title: "A Structural and Algorithmic Study of Stable Matching Lattices of 'Nearby' Instances, with Applications"
+edition: "arXiv:1804.05537v6"
+year: 2022
+url: https://arxiv.org/abs/1804.05537
+access: open
+license: "arXiv 의 비배타적 배포 라이선스(arXiv.org perpetual non-exclusive license 1.0)"
+note: "위치는 PDF 쪽으로 적는다. 안정 매칭의 격자의 진술을 확인하는 데만 쓴다(그 부분에 증명이 없다). 받은 PDF 의 sha256 69519fc57854c984aab628b4c77589314d0f99e26e1ff0d7b81aab1b488c996f."

@@ -1,0 +1,9 @@
+type: web
+authors: [Tobias Nipkow, Peter Gammie, Marco B. Caminati, Manfred Kerber, Christoph Lange, Colin Rowat]
+title: "Archive of Formal Proofs — ArrowImpossibilityGS, SenSocialChoice, Stable_Matching, Gale_Shapley, Vickrey_Clarke_Groves"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-afp-devel 의 Isabelle 원본 (커밋 3ef660024a0d0e7b88304166a401e81b25c5ffca, 2026-12-23 에 받음)"
+year: 2026
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: BSD (거울 저장소의 metadata/entries/<항목>.toml 의 license 표시)
+note: "형식 증명 항목 다섯이다. 항목과 저자, 처음 실린 해: ArrowImpossibilityGS(Nipkow, 2008), SenSocialChoice(Gammie, 2008), Stable_Matching(Gammie, 2016), Gale_Shapley(Nipkow, 2021), Vickrey_Clarke_Groves(Caminati, Kerber, Lange, Rowat, 2015). 쪽 번호가 없으므로 위치는 'thys/<항목>/<파일>.thy:<줄>' 로 적는다. 진술과 증명의 길을 가리키는 데만 쓴다. sha256: Arrow_Order.thy 662b8e4e18c05b3ad4ac0528f3fac1a0bc24dd9672b1d82467bd05ebf7d8aa18, GS.thy 55e008a0a48b239a1136858b42e96be930da6100ad91dcd75caeb89bf15591e8, May.thy 9ef4e4f73391d7135a1cffbca727b067e6cc0e91f8245e78e3e3dc0bc47735f3, Sotomayor.thy 3dc3fe908f0cb9bba611bd8ce484aadc4ce429729716f674e2980bc3272bf98d, Contracts.thy 905f9c87aed39595267f9eb0eaefc5de89d1a97738d4d61b2670d0f9937f3e91, Strategic.thy e06edb299e9c2a91620da1f0a09ca9f062e9bef85407e3f1cb43d87aa28f072f, Gale_Shapley1.thy 682180c99e9150432269f1245c5a30a982f0081bff8b54ce5f7e8c85d4214841, CombinatorialAuction.thy 22af7b307393041c4be63d1b64d791276e8e3fa079bb4f27e14c37c5cee3d22c."

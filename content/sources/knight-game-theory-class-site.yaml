@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Vincent Knight]
+title: "Game Theory (class site)"
+edition: "GitHub 저장소 drvinceknight/gt 의 Markdown 원본 (커밋 c4ab8b2d436aa1bd638f7e0705d7fcf742baadce, 2026-12-23 에 받음)"
+year: 2026
+url: https://github.com/drvinceknight/gt
+access: open
+license: MIT
+note: "쪽 번호가 없으므로 위치는 '글의 제목, src/<폴더>/<파일>.md:<줄>' 로 적는다. 같은 저자의 앞선 강의 자료 knight-game-theory-course 와는 다른 저장소이다. sha256: src/topics/matching-games.md b9e483a1a03dd6ed4d9f2ac30e2cd97cfcd928b238d73fb3548aef19577c8f81, src/solutions/matching-games.md a8ac4ccebef4aee0d69d4d973d73af8e24733201225f39a172828fbf010eaf65."

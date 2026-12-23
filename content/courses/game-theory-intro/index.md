@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, abstract-algebra, group-action
 status: in-progress
 planned_units:
   - 두 사람 게임과 상관 균형
-  - 안정 매칭
   - 협조 게임과 협상
   - 투표와 메커니즘
 ---
