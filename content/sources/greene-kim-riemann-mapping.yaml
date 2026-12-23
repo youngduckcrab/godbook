@@ -1,0 +1,9 @@
+type: "paper"
+authors: ["Robert E. Greene", "Kang-Tae Kim"]
+title: "The Riemann mapping theorem from Riemann's viewpoint"
+edition: "arXiv:1604.04071 (2026-12-23 에 PDF 를 받음)"
+year: 2016
+url: "https://arxiv.org/abs/1604.04071"
+access: "open"
+license: "arXiv.org perpetual, non-exclusive license (열린 라이선스가 아니다. 문장과 예를 옮기지 않는다)"
+note: "디리클레 문제를 푸는 길의 증명과 역사를 적은 글이다. 인쇄 쪽 = PDF 쪽. loc 는 절과 정리 번호로 적는다. sha256 2aaf894a81d2f61ac0b6510a161032e22f4b8405f886c032db47a14597ab5e05."
