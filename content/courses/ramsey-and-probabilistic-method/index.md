@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, abstract-algebra, group-actions-and-sylow, number-theory-2, polynomials-fields-and-galois, riemann-integral, series-and-power-series, improper-integrals, topology-intro, set-theory-size-order-choice, combinatorics-and-graphs, analytic-number-theory-intro, discrete-probability, lebesgue-integration, central-limit-theorem, representation-theory-of-finite-groups, convexity-and-linear-programming]
 status: in-progress
 planned_units:
-  - 고쳐 쓰기와 이차 적률, 문턱
   - 꼬리 어림과 국소 보조정리
 ---
 
