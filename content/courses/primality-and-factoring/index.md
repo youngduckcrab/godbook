@@ -5,13 +5,11 @@ summary: 자연수가 소수인지 알아내는 절차와 합성수의 인수를
 level: undergrad
 order: 60
 track: 대수
-requires: [language-of-math, number-theory-intro, number-theory-2, abstract-algebra, analysis-intro, riemann-integral, group-actions-and-sylow, polynomials-fields-and-galois, combinatorics-and-graphs, ring-theory-2, analytic-number-theory-intro, elliptic-curves-intro]
+requires: [language-of-math, number-theory-intro, number-theory-2, abstract-algebra, analysis-intro, riemann-integral, group-actions-and-sylow, polynomials-fields-and-galois, field-theory-2, combinatorics-and-graphs, ring-theory-2, analytic-number-theory-intro, elliptic-curves-intro, linear-algebra-2, discrete-probability]
 status: in-progress
 planned_units:
   - 페르마 판정과 카마이클 수
   - 솔로베이–슈트라센 판정과 밀러–라빈 판정
-  - n − 1의 인수로 하는 판정
-  - 루카스–레머 판정
   - AKS 판정
   - 정수의 인수분해
   - 유한체 위의 인수분해와 제곱근

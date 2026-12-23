@@ -1,0 +1,10 @@
+type: paper
+authors: [Laurent Théry]
+title: "Primality Tests and Prime Certificate"
+edition: "arXiv:2203.16341v1"
+year: 2022
+url: https://arxiv.org/abs/2203.16341
+arxiv: "2203.16341"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "Coq 로 형식화한 루카스–레머 판정(5절)과 포클링턴 증명서(6절, Theorem 6.1–6.4: 포클링턴, 그 따름, 페팽 판정, 프로스 판정)를 사람의 말로 적은 11쪽의 글이다. 인쇄된 쪽 = PDF 쪽 이고 loc 은 '<절 번호 제목>, <번호>, p.<쪽>' 으로 적는다. 이 사이트는 문장을 옮기지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-23 에 받은 PDF 의 sha256 은 f2cae5e07052046fddc01a9f94437e9df3bcbfcbba6fbea4d2a8578bf11bd0b7 이다."

@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/NumberTheory/LucasLehmer.lean, LucasPrimality.lean, FermatPsp.lean, CarmichaelNumber.lean, Fermat.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-23 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 각 파일 머리에 저작권자와 저자 이름이 있다(LucasLehmer.lean: Mario Carneiro, Alastair Irving, Kim Morrison, Ainsley Pahljina; LucasPrimality.lean: Bolton Bailey; FermatPsp.lean: Niels Voss; CarmichaelNumber.lean: Felix Pernegger; Fermat.lean: Moritz Firsching, Ralf Stephan). 이 사이트는 raw.githubusercontent.com 의 master 가지에서 2026-12-23 에 받은 파일을 기준으로 삼는다(sha256: LucasLehmer.lean 2549baff98c489e69eaa9df6b9658812c97d878a6c624f7b719abf7ddac97888, LucasPrimality.lean 06fe05b12cbcfe87361a4c54d310e7b9a7908ec5188675ef97880bf040282472, FermatPsp.lean 2ec50a0a47ac0dc196f1405ea3d24cc3e550252eeab62b859e53ed9221c1e135, CarmichaelNumber.lean 8187abd87114176bcf6a72c6db67d7b8d077280e081230b1d1fdfdca1780881b, Fermat.lean c3840308a23f30eab2fdf0ea7be5985ead9b99895481053ecd6118d455d2d33b). github.com 의 API 가 막혀 있어 커밋 번호는 확인하지 못했다. 쪽 번호가 없으므로 이 사이트의 loc 는 원본 파일 경로, 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 진술(루카스–레머 판정의 두 방향, 루카스의 소수 판정, 밑마다 페르마 유사소수가 무한히 많다는 것과 그 구성, 코르셀트 판정, 페팽 판정의 한 방향)과 파일 머리의 설명을 인용하는 데만 쓴다."
