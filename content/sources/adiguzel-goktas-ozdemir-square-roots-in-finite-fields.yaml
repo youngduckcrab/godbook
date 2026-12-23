@@ -1,0 +1,10 @@
+type: paper
+authors: [Ebru Adiguzel-Goktas, Enver Ozdemir]
+title: "Square Root Computation In Finite Fields"
+edition: "arXiv:2206.07145v3"
+year: 2022
+url: https://arxiv.org/abs/2206.07145
+arxiv: "2206.07145"
+access: open
+license: CC BY-NC-SA 4.0
+note: "13쪽의 글로, 1절이 토넬리–섕크스 알고리즘(Algorithm 1)과 치폴라 알고리즘(Theorem 1.1, Algorithm 2)을 적는다. 이 사이트는 1절만 쓴다. 인쇄된 쪽 번호와 PDF 쪽의 대응은 확인하지 못해 쪽은 PDF 쪽으로 적고, loc 은 '<절 번호 제목>, <번호>, p.<쪽>' 으로 적는다. 2026-12-23 에 받은 PDF 의 sha256 은 f133564b0a123eafb7360aedbef9df1c64c1ecd7649292c95282a8783209f21f 이다."

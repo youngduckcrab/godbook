@@ -1,0 +1,10 @@
+type: paper
+authors: [C. S. Bhargav, Prateek Dwivedi, Nitin Saxena]
+title: "A primer on the closure of algebraic complexity classes under factoring"
+edition: "arXiv:2506.19604v2"
+year: 2025
+url: https://arxiv.org/abs/2506.19604
+arxiv: "2506.19604"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "75쪽의 해설로, 이 사이트는 1.1절(유한체 위의 한 변수 다항식의 인수분해: 제곱 인수 없애기, 차수가 다른 인수 나누기, 버를캠프 알고리즘(1.1.1절), 칸토어–차센하우스 알고리즘(1.1.2절), pp.4–8)만 쓴다. 인쇄된 쪽 번호와 PDF 쪽의 대응은 확인하지 못해 쪽은 PDF 쪽으로 적고, loc 은 '<절 번호 제목>, p.<쪽>' 으로 적는다. 이 사이트는 문장을 옮기지 않고 진술과 방법의 길을 인용하는 데만 쓰며, 출처의 계산 복잡도 진술(poly(d, log q) 등)은 싣지 않는다. 2026-12-23 에 받은 PDF 의 sha256 은 bb120cc772c9480e59ae76f8b2e1e05a6aeb20f4817b86db5aad273262e2de0e 이다."
