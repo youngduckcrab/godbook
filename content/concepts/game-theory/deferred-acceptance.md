@@ -21,7 +21,11 @@ sources:
   - ref: keller-trotter-applied-combinatorics
     loc: "The Stable Matching Theorem, source/s_kitchensink_stable-match.ptx:19–23"
     checked: original
-    note: "크기가 같고 모두가 서로 받아들이는 경우에 모든 사람이 동시에 움직이는 거절 과정을 말로 적고, 끝이 안정 매칭이라는 것을 증명한다. 증명의 뼈대는 (3)과 같다. 매칭을 막는 쌍이 있으면 그 쌍은 거절된 적이 있고, 거절한 쪽의 처지는 그 뒤로 나아지기만 한다. 뒤의 사실을 이 항목은 (2)의 (i)과 (iii)으로 진술해 증명한다."
+    note: "크기가 같고 모두가 서로 받아들이는 경우에 모든 사람이 동시에 움직이는 거절 과정을 말로 적고, 끝이 안정 매칭이라는 것을 증명한다. 증명의 뼈대는 (3)과 같다. 매칭을 막는 쌍이 있으면 그 쌍은 거절된 적이 있고, 거절한 쪽의 처지는 그 뒤로 나아지기만 한다. 뒤의 사실을 이 항목은 (2)의 (i)과 (iii)으로 진술해 증명한다. 한 번 사려는 사람이 생긴 판매자의 처지는 나아지기만 한다는 말(22줄)이 첫째 확인 질문의 답과 같은 내용이다."
+  - ref: knight-game-theory-class-site
+    loc: "Matching Games: worked solutions, Question 1 (b), Question 2 (a), (b), Question 3 (b), src/solutions/matching-games.md:32–45, 84–119, 174–195"
+    checked: original
+    note: "짝이 없는 지원자를 한 사람씩 고르는 알고리즘을 적고 세 명씩의 시장에서 돌린다. Question 2 (b)의 시장은 목록의 첫째가 서로 달라 거절이 한 번도 없고, 둘째 확인 질문의 경우이다. Question 3 (b)는 한 병원이 두 사람씩 받는 시장에서 돌린다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

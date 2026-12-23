@@ -21,6 +21,14 @@ sources:
     loc: "4 Mixed extension, p.13"
     checked: original
     note: "예시 '두 순수 내시 균형을 반씩 섞은 상관 균형' 의 게임은 출처의 Battle of the Sexes 이고, 섞는 혼합 내시 균형과 그 이득 2/3 도 출처의 계산과 같다."
+  - ref: roughgarden-barbados-lectures
+    loc: "5.3.1 Correlated Equilibria, Definition 5.1, p.103; Definition 5.2, pp.103–104"
+    checked: original
+    note: "출처는 비용을 줄이는 게임에서, 자기 전략 하나를 정해 놓은 조건부 기댓값의 부등식으로 정의한다. 제삼자가 분포에서 프로필을 뽑아 저마다 자기 전략만 알려 준다는 읽기도 있다. 'The Nash equilibria of a game correspond to the correlated equilibria that are product distributions' 라는 문장이 (2)의 (ii)에 해당한다. 두 순수 내시 균형을 반씩 섞은 분포를 신호등으로 설명하는 예가 있고, 예시 '두 순수 내시 균형을 반씩 섞은 상관 균형' 이 같은 발상이다. Definition 5.2 의 coarse correlated equilibrium 은 뽑힌 전략을 보지 않고 전략 하나로 바꾸는 것만 막는 조건이고, 상수함수만 두는 첫째 확인 질문의 조건이 이것이다."
+  - ref: knight-game-theory-class-site
+    loc: "Nash Equilibrium: worked solutions, Question 3 (c), src/solutions/nash-equilibrium.md:203–239"
+    checked: original
+    note: "예시 '두 순수 내시 균형을 반씩 섞은 상관 균형' 의 게임과 이득이 같은 표에서 순수 내시 균형 둘과 섞는 균형 하나를 구하고, 섞는 균형의 이득이 두 사람 모두 2/3 임을 셈한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

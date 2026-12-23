@@ -25,6 +25,10 @@ sources:
     loc: "The Stable Matching Theorem, source/s_kitchensink_stable-match.ptx:3–17"
     checked: original
     note: "집을 사려는 사람과 팔려는 사람을 같은 수로 두고 저마다 상대편 전체에 순위를 매기게 한 뒤, 이 항목의 막는 쌍에 해당하는 두 쌍이 없는 일대일 매칭을 'stable' 이라 한다. 짝이 없는 경우는 나오지 않는다."
+  - ref: knight-game-theory-class-site
+    loc: "Matching Games: worked solutions, Question 2 (a), Question 3 (a), src/solutions/matching-games.md:74–96, 161–172"
+    checked: original
+    note: "Question 2 (a)의 정의는 크기가 같고 모두가 상대편 전체에 순위를 매긴 경우이다. Question 3 (a)는 한 병원이 여러 사람을 받는 경우로 넓히며, 짝이 없는 지원자와 빈자리가 있는 병원은 상대를 지금보다 좋아하는 것으로 친다. 짝이 없는 사람에 대한 이 항목의 약속과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

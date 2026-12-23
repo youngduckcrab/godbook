@@ -11,9 +11,17 @@ requires: [string-of-symbols, strategic-form-game, pure-nash-equilibrium, strate
 proof: full
 sources:
   - ref: knight-game-theory-course
-    loc: "Chapter 9 - Finitely Repeated Games, Content/Chapter_09_Finitely_Repeated_Games.md:25–97, 100–148; Homework 3, Homework/Homework_3.md:35–54"
+    loc: "Chapter 9 - Finitely Repeated Games, Content/Chapter_09_Finitely_Repeated_Games.md:25–97, 100–148; Homework 3, Homework/Homework_3.md:35–54, Homework/Solution_3.md:146–197"
     checked: original
-    note: "정의는 줄 29–41 과 58–64 에 있다. 출처의 정리(줄 74–80)는 'any sequence of stage Nash profiles gives the outcome of a subgame perfect Nash equilibrium' 이고 (3)이 이것이다. 출처의 증명(줄 85–97)은 역진 귀납의 윤곽이고, 이 항목은 (2)를 먼저 증명해 거기에서 얻는다. 단계 게임의 순수 내시 균형이 둘인 2 × 3 표를 두 번 되풀이하며 첫 단계에 단계 게임의 내시 균형이 아닌 프로필을 고르는 예가 줄 125–148 에 있고, (5)는 다른 표로 만든 같은 종류의 예이다. 마지막 단계에서는 늘 단계 게임의 내시 균형을 고른다는 말이 줄 127 에 있고 (4)의 (i)이 이것이다. 두 번 되풀이하는 죄수의 딜레마는 줄 43–70 에 있다. Homework 3 의 4번은 세 단계 게임을 두 번 되풀이할 때, 단계 게임의 내시 균형을 늘어놓은 것이 아닌 부분게임 완전 균형을 찾는 문제이고 (5)와 같은 종류이다."
+    note: "정의는 줄 29–41 과 58–64 에 있다. 출처의 정리(줄 74–80)는 'any sequence of stage Nash profiles gives the outcome of a subgame perfect Nash equilibrium' 이고 (3)이 이것이다. 출처의 증명(줄 85–97)은 역진 귀납의 윤곽이고, 이 항목은 (2)를 먼저 증명해 거기에서 얻는다. 단계 게임의 순수 내시 균형이 둘인 2 × 3 표를 두 번 되풀이하며 첫 단계에 단계 게임의 내시 균형이 아닌 프로필을 고르는 예가 줄 125–148 에 있고, (5)는 다른 표로 만든 같은 종류의 예이다. 마지막 단계에서는 늘 단계 게임의 내시 균형을 고른다는 말이 줄 127 에 있고 (4)의 (i)이 이것이다. 두 번 되풀이하는 죄수의 딜레마는 줄 43–70 에 있다. Homework 3 의 4번은 세 단계 게임을 두 번 되풀이할 때, 단계 게임의 내시 균형을 늘어놓은 것이 아닌 부분게임 완전 균형을 찾는 문제이고 (5)와 같은 종류이다. 그 풀이는 첫째 표의 단계 게임에 순수 내시 균형이 하나뿐이므로 'No other strategy is subgame perfect' 라고 적으며, (4)의 (ii)가 이것이다."
+  - ref: knight-game-theory-class-site
+    loc: "Repeated games: worked solutions, Question 3 (a), (b), src/solutions/repeated-games.md:170–200"
+    checked: original
+    note: "죄수의 딜레마를 정해진 횟수만큼 되풀이할 때 매 단계에 배신하는 것이 하나뿐인 부분게임 완전 균형이라는 것을 마지막 단계부터 거슬러 보인다. (4)의 (iii)에 해당하고 증명의 방향도 같다."
+  - ref: bonanno-game-theory
+    loc: "2.4절 Relationship between backward induction and other solutions, pp.77–80"
+    checked: original
+    note: "들어올지 말지를 고르는 게임을 도시마다 차례로 되풀이하는 Selten 의 'Chain-Store' 게임을 뒤에서부터 풀어, 어느 도시에서나 한 번뿐인 게임의 답이 되풀이된다는 것을 얻는다. (4)의 (ii)와 같은 현상이다. 이력마다 한 사람씩 고르고 도시마다 상대가 바뀐다는 점이 이 항목의 되풀이와 다르다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

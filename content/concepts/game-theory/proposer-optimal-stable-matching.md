@@ -22,6 +22,10 @@ sources:
     loc: "2.1 The stable matching problem and the lattice of stable matchings, PDF 쪽 p.6"
     checked: original
     note: "이 매칭을 'worker-optimal matching' 이라 하고 'firm-pessimal matching' 이기도 하다고 적는다."
+  - ref: knight-game-theory-class-site
+    loc: "Matching Games, Question 4, src/topics/matching-games.md:114–144; Matching Games: worked solutions, Question 1 (e), Question 4, src/solutions/matching-games.md:58–68, 231–314"
+    checked: original
+    note: "Question 4 (c)는 모든 reviewer 의 목록이 같으면 안정 매칭이 하나뿐임을 보이는 문제이고, 확인 질문 '모든 자리가 지원자를 하나의 같은 순서로 좋아하면 안정 매칭은 몇 개입니까?' 와 같다. 출처의 풀이는 사람 수에 대한 귀납으로 순위가 첫째인 suitor 와 그가 가장 좋아하는 reviewer 를 떼어 내고, 확인 질문의 답은 두 안정 매칭을 직접 견준다. Question 1 (e)는 안정 매칭의 짝이 처음으로 거절되는 때를 보아 제안하는 쪽에 가장 좋다는 것을 짧게 설명하며, (1)의 증명과 같은 생각이다. Question 4 (d)는 두 쪽에서 돌린 결과가 다른 것이 정확히 안정 매칭이 둘 이상일 때라고 적고, (4)의 (ii)가 이것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

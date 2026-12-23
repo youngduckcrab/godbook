@@ -11,9 +11,13 @@ requires: [string-of-symbols, strategic-form-game, pure-nash-equilibrium, strate
 proof: full
 sources:
   - ref: knight-game-theory-course
-    loc: "Chapter 10 - Infinitely Repeated Games, Conditions for cooperation in Prisoner's Dilemmas, Content/Chapter_10_Infinetely_Repeated_Games.md:62–99; Folk theorem, 101–184"
+    loc: "Chapter 10 - Infinitely Repeated Games, Conditions for cooperation in Prisoner's Dilemmas, Content/Chapter_10_Infinetely_Repeated_Games.md:62–99; Folk theorem, :101–184"
     checked: original
     note: "방아쇠 전략은 출처의 'Folk Theorem for infinitely repeated games' 의 증명에 나오는 전략(줄 153–155)이고, 문턱의 식은 줄 177 의 것과 같은 꼴이다. 출처의 정리(줄 143)는 내시 균형의 이득보다 두 사람 모두 큰 모든 이득의 짝에 대한 것이지만, 증명(줄 151–182)은 매 단계에 같은 전략의 짝을 써서 그 이득이 나온다고 가정한 경우만 다룬다. 이 항목은 그 가운데 순수 전략 프로필 a 와 e 의 경우이고, 사람은 N명이다. 줄 72–82 는 문턱을 구할 때 상대가 처음부터 늘 배신하는 전략으로 바꾸는 경우만 견준다. 죄수의 딜레마의 이득이 3, 2, 1, 0 일 때 문턱이 1/2 이라는 것이 줄 80 에 있고, 예시 '문턱이 1/2인 죄수의 딜레마 꼴' 의 이득은 다른 수이지만 문턱이 같다. 반례 '상대가 벗어났을 때만 벌하는 전략' 은 줄 64–68 의 'Grudger' 이고, 그것이 부분게임 완전 균형이 아니라는 말과 셈이 줄 84–94 에 있다."
+  - ref: knight-game-theory-class-site
+    loc: "Repeated games: worked solutions, Question 1 (b)–(d), Question 2 (b), Question 3 (d)–(f), src/solutions/repeated-games.md:22–57, 111–142, 214–259"
+    checked: original
+    note: "Question 1 과 2 는 이득이 5, 3, 1, 0 인 죄수의 딜레마에서 상대가 'Grudger' 를 쓸 때 문턱이 1/2 임을 셈하고, 예시 '문턱이 1/2인 죄수의 딜레마 꼴' 과 이득의 수가 같다. Question 3 (d)–(f)는 배신의 이득 T 만 바꾸어 문턱 (T − 3)/(T − 1)을 얻는다. Question 2 (a)는 'Grudger' 를 상대가 배신할 때까지 협력하는 전략으로 적고, (b)(iii)은 벌하는 단계에서 두 사람이 모두 끝까지 배신한다고 보아 부분게임 완전 균형이라고 결론짓는다. 두 사람이 모두 벌로 옮겨 가는 것은 이 항목의 방아쇠 전략이고, 자기의 배신에는 벌하지 않는 전략은 반례 '상대가 벗어났을 때만 벌하는 전략' 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

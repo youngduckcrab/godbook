@@ -11,17 +11,21 @@ requires: [matrix, strategic-form-game, pure-nash-equilibrium, dominated-strateg
 proof: full
 sources:
   - ref: apt-simon-extensive-games
-    loc: "4 Preliminaries on extensive games 의 Example 3, p.11, Example 6, p.12–13, Example 7, p.14; 5.1 Definition and examples, Example 9, p.16; 5.3 Special classes of extensive games, p.21"
+    loc: "4 Extensive games, Example 3, p.11, Example 6, p.12–13, Example 7, p.14; 5.1 Definition and examples, Example 9, p.16; 5.3 Special classes of extensive games, p.21"
     checked: original
-    note: "(2)는 Example 3, 6, 9 의 'Ultimatum game' 이다. 출처에서는 첫 사람이 0부터 100까지의 수 가운데 자기 몫을 고르고, 이 항목에서는 0부터 n까지의 정수 가운데 상대에게 줄 몫을 고른다. 부분게임 완전 균형이 둘이라는 것은 Example 9 에 있다. Example 6 은 첫 사람이 100 을 고르고 둘째 사람이 모두 거절하는 것 말고는, 순수 내시 균형이 모두 첫 사람이 고른 x 를 둘째 사람이 받는 꼴이라고 적는다. 둘째 사람이 0 만 받고 나머지를 거절하며 첫 사람이 100 을 고르는 프로필도 순수 내시 균형이므로 이 목록에는 빠진 것이 있다. (2)의 (i)의 둘째 경우가 이것을 품는다. (3)은 Example 7 의 'centipede game' 과 같은 종류이고, 출처의 것은 이득이 정해진 여섯 단계의 게임이다. 모든 순수 내시 균형의 결과가 처음에 멈추는 것이라는 말은 p.14 에, 부분게임 완전 균형이 모든 이력에서 멈추는 것 하나라는 말은 p.21 에 있다. 확인 질문 '지네 게임의 부분게임 완전 균형이 하나뿐이라는 것을 역진 귀납의 (3)으로 바로 얻을 수 있습니까?' 의 물음도 p.21 과 겹친다."
+    note: "(2)는 Example 3, 6, 9 의 'Ultimatum game' 이다. 출처에서는 첫 사람이 0부터 100까지의 수 가운데 자기 몫을 고르고, 이 항목에서는 0부터 n까지의 정수 가운데 상대에게 줄 몫을 고른다. 부분게임 완전 균형이 둘이라는 것은 Example 9 에 있다. Example 6 은 첫 사람이 100 을 고르고 둘째 사람이 모두 거절하는 것 말고는, 순수 내시 균형이 모두 첫 사람이 고른 x 를 둘째 사람이 받는 꼴이라고 적는다. 첫 사람의 몫이 0 인 제안만 둘째 사람이 받고 나머지를 거절하며 첫 사람이 100 을 고르는 프로필도 순수 내시 균형인데, 출처가 적은 두 꼴의 어느 쪽에도 들지 않는다. (2)의 (i)의 둘째 경우가 이것을 품는다. (3)은 Example 7 의 'centipede game' 과 같은 종류이고, 출처의 것은 이득이 정해진 여섯 단계의 게임이다. 모든 순수 내시 균형의 결과가 처음에 멈추는 것이라는 말은 p.14 에, 부분게임 완전 균형이 모든 이력에서 멈추는 것 하나라는 말은 p.21 에 있다. 확인 질문 '지네 게임의 부분게임 완전 균형이 하나뿐이라는 것을 역진 귀납의 (3)으로 바로 얻을 수 있습니까?' 의 물음도 p.21 과 겹친다."
   - ref: bonanno-game-theory
-    loc: "2.4절 Relationship between backward induction and other solutions, Figure 2.9, p.76–77; 2.E.4 의 Exercise 2.9, p.87"
+    loc: "2.4절 Relationship between backward induction and other solutions, Figure 2.9, p.76–77; Appendix 2.E, Exercise 2.9, p.87"
     checked: original
     note: "(1)은 Figure 2.9 의 'entry game' 과 나무가 같다. 출처의 이득은 정해진 수이고, 이 항목은 쓰이는 부등식만 가정한다. Exercise 2.9 는 두 회사가 생산량을 두 값씩 가운데에서 차례로 고르는 게임이고, (4)의 (iii)의 표도 생산량을 두 값씩 가운데에서 고르게 한 것이다."
   - ref: knight-game-theory-course
-    loc: "Chapter 7 - Extensive form games and backwards induction, Stackelberg game, Content/Chapter_07-Extensive_form_games_and_backwards_induction.md:131–165"
+    loc: "Chapter 7 - Extensive form games and backwards induction, Content/Chapter_07-Extensive_form_games_and_backwards_induction.md:61–67; Stackelberg game, :131–165"
     checked: original
-    note: "실수인 생산량을 차례로 고르는 게임을 뒤에서부터 푼다. (4)의 (iii)의 표는 같은 꼴의 이득 x(12 − x − y), y(12 − x − y)를 정수 몇 개에서 셈한 것이다."
+    note: "실수인 생산량을 차례로 고르는 게임을 뒤에서부터 푼다. (4)의 (iii)의 표는 같은 꼴의 이득 x(12 − x − y), y(12 − x − y)를 정수 몇 개에서 셈한 것이다. 줄 61–67 의 'ultimatum bargaining' 은 파는 사람이 값을 부르고 사는 사람이 받거나 거절하는 게임이고, 거절하면 둘 다 0 을 얻는다. (2)와 같은 종류이다."
+  - ref: knight-game-theory-class-site
+    loc: "Subgame Perfection, src/topics/subgame-perfection.md:61–74, 100–128; Subgame Perfection: worked solutions, src/solutions/subgame-perfection.md:98–136, 203–288"
+    checked: original
+    note: "Question 2 (b)는 들어올지 말지를 먼저 고르는 게임에서 순수 내시 균형 둘 가운데 하나만 부분게임 완전 균형임을 보이는 문제이고 (1)과 나무가 같다. Question 3 (c)의 지네 게임은 예시 '$m = 3$인 지네 게임' 과 끝마다의 이득이 모두 같고, 뒤에서부터 풀어 처음에 멈춘다는 것을 얻는다. Question 4 는 실수인 생산량을 차례로 고르는 게임에서 먼저 고르는 쪽의 이득을 동시에 고를 때와 견주며 (4)의 (ii)와 같은 물음이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,13 @@ requires: [string-of-symbols, strategic-form-game, pure-nash-equilibrium, finite
 proof: full
 sources:
   - ref: knight-game-theory-course
-    loc: "Chapter 10 - Infinitely Repeated Games, Content/Chapter_10_Infinetely_Repeated_Games.md:25–60, 101–119; Homework 3, Homework/Homework_3.md:56–63"
+    loc: "Chapter 10 - Infinitely Repeated Games, Content/Chapter_10_Infinetely_Repeated_Games.md:25–60, 101–119; Homework 3, Homework/Homework_3.md:56–63, Homework/Solution_3.md:200–235"
     checked: original
-    note: "출처는 줄 46 에서 'discounting factor' 를 δ 로 도입하고 줄 52 에서 이득을 급수로 적는다. 이 항목의 θ 가 그 δ 이다(죄수의 딜레마 꼴의 δ 와 겹치지 않게 글자를 바꿨다). 급수에 1 − δ 를 곱한 것을 출처는 줄 107–117 에서 'average payoffs' 라 부르고, 이 항목은 처음부터 곱한 것을 이득으로 삼는다. 줄 48 에는 되풀이가 이어질 확률로 읽는 해석이 있다. (4)의 한 번 벗어나기 원리의 증명은 이 항목이 썼다. Homework 3 의 5번 i 은 할인 인자가 1/3 일 때 늘 같은 전략을 쓰는 되풀이 전략들의 이득을 셈하는 문제이고, (2)의 둘째 문장이 이것을 다룬다."
+    note: "출처는 줄 46 에서 'discounting factor' 를 δ 로 도입하고 줄 52 에서 이득을 급수로 적는다. 이 항목의 θ 가 그 δ 이다(죄수의 딜레마 꼴의 δ 와 겹치지 않게 글자를 바꿨다). 급수에 1 − δ 를 곱한 것을 출처는 줄 107–117 에서 'average payoffs' 라 부르고, 이 항목은 처음부터 곱한 것을 이득으로 삼는다. 줄 48 은 δ 를 나중의 이득을 받을 확률이 시간이 갈수록 줄어드는 것으로 읽고, 줄 109 는 되풀이가 끝나지 않을 확률로 읽는다. (4)의 한 번 벗어나기 원리의 증명은 이 항목이 썼다. Homework 3 의 5번 i 은 할인 인자가 1/3 일 때 늘 같은 전략을 쓰는 되풀이 전략들의 이득을 셈하는 문제이고, (2)의 둘째 문장이 이것을 다룬다."
+  - ref: knight-game-theory-class-site
+    loc: "Repeated games: worked solutions, Question 1 (a), Question 2 (a), Question 3 (c), src/solutions/repeated-games.md:16–20, 98–109, 202–212"
+    checked: original
+    note: "Question 2 (a)는 할인한 이득의 급수와, 거기에 1 − δ 를 곱한 'average utility' 를 정의한다. 뒤의 것이 이 항목의 이득이다. Question 1 (a)는 δ 를 되풀이가 이어질 확률로 읽어 단계의 수의 기댓값을 셈한다. Question 3 (c)는 끝없이 되풀이하는 게임에는 마지막 단계가 없어 뒤에서부터 푸는 논법을 시작할 수 없다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,13 +11,17 @@ requires: [stable-matching, deferred-acceptance, proposer-optimal-stable-matchin
 proof: full
 sources:
   - ref: knight-game-theory-class-site
-    loc: "Matching Games, src/topics/matching-games.md:45–77, 114–150; Matching Games: worked solutions, src/solutions/matching-games.md:98–155, 280–303"
+    loc: "Matching Games, src/topics/matching-games.md:45–77, 114–150; Matching Games: worked solutions, src/solutions/matching-games.md:98–155, 280–314"
     checked: original
-    note: "Question 2 의 시장은 이름을 바꾸면 (2)의 시장과 같다. 출처는 두 쪽에서 돌린 알고리즘의 결과와 그 사이의 매칭이 안정 매칭임을 보여 적어도 셋이라 하고, 지원자와 자리의 짝이 세 매칭에서 목록의 첫째, 둘째, 셋째가 된다는 것과 가운데 것은 알고리즘이 주지 않는다는 것을 적는다. (1)은 이 시장을 n 명으로 넓힌 것이고, (2)는 다른 안정 매칭이 없다는 것까지 보인다. Question 4 의 (c)는 모든 reviewer 의 목록이 같으면 안정 매칭이 하나뿐임을 보이라는 문제이다. (3)의 유일성은 두 쪽을 바꾼 같은 문장이다."
+    note: "Question 2 의 시장은 이름을 바꾸면 (2)의 시장과 같다. 출처는 두 쪽에서 돌린 알고리즘의 결과와 그 사이의 매칭이 안정 매칭임을 보여 적어도 셋이라 하고, 지원자와 자리의 짝이 세 매칭에서 목록의 첫째, 둘째, 셋째가 된다는 것과 가운데 것은 알고리즘이 주지 않는다는 것을 적는다. (1)은 이 시장을 n 명으로 넓힌 것이고, (2)는 다른 안정 매칭이 없다는 것까지 보인다. Question 4 의 (c)는 모든 reviewer 의 목록이 같으면 안정 매칭이 하나뿐임을 보이라는 문제이다. (3)의 유일성은 두 쪽을 바꾼 같은 문장이다. Question 4 의 (d)는 이때 두 쪽에서 돌린 결과가 같다는 것을 묻고, 확인 질문 '(3)의 시장에서 $M_P$와 $M_Q$는 어떤 관계입니까?' 와 같은 물음이다."
   - ref: gangam-stable-matching-lattices
     loc: "8 Discussion, PDF 쪽 p.27"
     checked: original
     note: "'the stable roommate problem' 이라는 이름이 넓힐 방향의 하나로 나온다. (4)의 이름은 이것을 옮긴 것이다."
+  - ref: knight-game-theory-course
+    loc: "Homework 5, Homework/Homework_5.md:9–29, Homework/Solution_5.md:59–72"
+    checked: original
+    note: "2번은 모든 reviewer 의 목록이 같으면 안정 매칭이 하나뿐임을 보이는 문제이고, (3)의 유일성은 두 쪽을 바꾼 같은 문장이다. 풀이는 suitor 최적인 매칭과 다른 안정 매칭을 견준다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

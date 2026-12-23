@@ -22,13 +22,17 @@ sources:
     checked: original
     note: "(1)이 이 정리의 내용이고, 부등식의 두 쪽을 ε 의 일차식으로 전개하는 방법도 같다. 출처의 증명은 작은 ε 을 식으로 적지 않고, (1)의 증명은 ε_y 를 식으로 적었다."
   - ref: knight-game-theory-course
-    loc: "Chapter 11 - Population Games and Evolutionary stable strategies, Definition of an evolutionary stable strategy, Content/Chapter_11_Population_Games_and_Evolutionary_stable_strategies.md:112–137"
+    loc: "Chapter 11 - Population Games and Evolutionary stable strategies, Definition of an evolutionary stable strategy, Content/Chapter_11_Population_Games_and_Evolutionary_stable_strategies.md:112–139"
     checked: original
     note: "출처의 정의는 모든 다른 전략에 통하는 하나의 한계를 요구한다. 12장의 정리의 증명은 전략을 하나 정해 두고 작은 ε 을 잡는다. 하나의 한계를 잡을 수 있다는 것이 (4)이고, 그 증명은 이 항목이 썼다."
   - ref: knight-game-theory-class-site
     loc: "Replicator Dynamics: worked solutions, Question 2 (b)(iv), src/solutions/replicator-dynamics.md:132–150"
     checked: original
     note: "예시 '진화적으로 안정한 전략이 둘인 게임' 과 같은 발상이다. 출처는 대각성분이 같은 2 × 2 행렬에서 두 순수 전략은 진화적으로 안정하고 반씩 섞은 것은 아님을 계산한다."
+  - ref: knight-game-theory-course
+    loc: "Homework 4, Homework/Homework_4.md:9–21, Homework/Solution_4.md:9–60"
+    checked: original
+    note: "1번은 2 × 2 표 둘에서 진화적으로 안정한 전략을 찾는 문제이다. 둘째 표는 대각성분이 모두 1 이고 나머지가 0 이며, 풀이는 두 순수 전략이 진화적으로 안정하고 반씩 섞은 것은 아님을 보인다. 예시 '진화적으로 안정한 전략이 둘인 게임' 이 대각성분을 다르게 한 같은 종류의 표이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

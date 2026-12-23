@@ -11,13 +11,21 @@ summary: 두 행렬로 적은 게임의 모든 혼합 내시 균형은, 확률�
 requires: [strategic-form-game, strategic-form-examples, dominated-strategy, mixed-extension-of-a-game, mixed-nash-equilibrium-criterion, mixed-equilibrium-examples, bimatrix-game, zero-sum-game-equilibria, entropy-of-a-finite-distribution, matrix-game, matrix-game-examples, matrix, transpose, finite-set, number-of-elements-is-unique, number-of-functions, order-properties-of-reals]
 sources:
   - ref: von-stengel-two-player-equilibria
-    loc: "2 Bimatrix games and the best response condition, (3) 뒤의 계산, pp.3–5, Definition 2, Proposition 3, p.5, Proposition 3 의 증명, Algorithm 4 (Equilibria by support enumeration), p.6"
+    loc: "2 Bimatrix games and the best response condition, (3) 뒤의 계산, pp.3–5, Definition 2, Proposition 3, p.5, Proposition 3 의 증명, Algorithm 4 (Equilibria by support enumeration), p.6; Figure 1, p.7"
     checked: original
-    note: "Algorithm 4 가 (1)의 방법이다. 출처는 퇴화하지 않은(nondegenerate) 게임에서 원소의 개수가 같은 두 집합만 살피고, (1)은 그 조건 없이 모든 공집합이 아닌 집합의 짝을 살핀다. Definition 2 가 (2)의 가정이고 Proposition 3 이 (2)의 결론이다. (2)의 증명은 출처의 증명과 같다. 출처는 3 × 2 게임에서 균형 셋을 구하고, 연립방정식을 풀 수 있지만 균형이 되지 않는 집합의 짝도 하나 보인다. 예시 '행이 둘이고 열이 셋인 게임의 균형 모두 구하기' 가 같은 차례의 계산이다."
+    note: "Algorithm 4 가 (1)의 방법이다. 출처는 퇴화하지 않은(nondegenerate) 게임에서 원소의 개수가 같은 두 집합만 살피고, (1)은 그 조건 없이 모든 공집합이 아닌 집합의 짝을 살핀다. Definition 2 가 (2)의 가정이고 Proposition 3 이 (2)의 결론이다. (2)의 증명은 출처의 증명과 같다. 출처는 3 × 2 게임에서 균형 셋을 구하고, 연립방정식을 풀 수 있지만 균형이 되지 않는 집합의 짝도 하나 보인다. 예시 '행이 둘이고 열이 셋인 게임의 균형 모두 구하기' 가 같은 차례의 계산이다. p.7 의 Figure 1 은 상대의 확률에 따른 이득의 직선 가운데 가장 위의 것을 이은 그림(upper envelope)으로 최적 대응을 읽는다."
   - ref: bonanno-game-theory
     loc: "5.3절, Theorem 5.2, p.196–197, Table 5.6 과 그 뒤, pp.198–200; Exercise 5.8, p.208, Exercise 5.10, p.209"
     checked: original
     note: "출처는 상대의 확률에 따른 순수 전략마다의 이득을 직선으로 그려 가장 큰 것을 찾고, 두 직선이 만나는 곳에서만 섞는 균형을 찾는다. 예시 '행이 둘이고 열이 셋인 게임의 균형 모두 구하기' 에서 구간을 나누는 방법이 이것이다. 반례 '방정식은 풀리지만 부등식이 깨지는 짝' 은 p.198 의 예와 같은 발상이다. Exercise 5.8 은 3 × 2 게임의 균형을, Exercise 5.10 은 두 성분을 매개변수로 둔 2 × 2 게임의 균형을 묻는다."
+  - ref: knight-game-theory-course
+    loc: "Chapter 6 - Nash equilibria in mixed strategies, Equality of payoffs theorem, Content/Chapter_06-Nash_Equilibria_in_mixed_strategies.md:88–170; Homework 2, Homework/Homework_2.md:51–88, Homework/Solution_2.md:154–222"
+    checked: original
+    note: "지지집합의 정의(줄 90–97)와, 균형에서 지지집합에 드는 전략의 이득이 모두 같다는 정리(줄 103–111)가 있고, 동전 맞추기의 균형을 그 정리로 구한다(줄 144–170). Homework 2 의 4번과 5번은 2 × 2 게임과 3 × 2 게임의 균형을 구하는 문제이고, 6번은 순수 내시 균형이 없는 2 × 2 게임의 섞는 균형을 네 성분의 식으로 나타내는 문제이다. 6번의 식이 (3)의 (iv)와 같은 꼴이다."
+  - ref: knight-game-theory-class-site
+    loc: "Nash Equilibrium: worked solutions, Question 2 (b), src/solutions/nash-equilibrium.md:107–167"
+    checked: original
+    note: "순수 내시 균형이 둘인 2 × 2 게임에서 이득의 직선 둘이 만나는 확률로 섞는 균형 하나를 더 구한다. (3)의 (iii)과 같은 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Theorem 4 는 영합 게임을 포함하는 strictly competitive 게임에서 내시 균형의 전략마다 security strategy 이고 이득이 maxmin 이라는 것을 전략 그대로의 게임에 대해 진술하며, 증명은 다른 문헌을 가리킨다. (1)과 (2)는 영합 게임의 혼합 확장에서 같은 일을 진술하고 거꾸로의 방향도 증명한다."
   - ref: von-stengel-zero-sum-lp-duality
-    loc: "2 LP duality and the minimax theorem, (6)–(9), Theorem 2 (The minimax theorem), p.6"
+    loc: "2 LP duality and the minimax theorem, (6)–(9), Theorem 2 (The minimax theorem), (10), p.6"
     checked: original
-    note: "게임의 값과 두 사람의 최적 전략(출처의 min-max strategy 와 max-min strategy)이 여기 있다. (1)의 (b)와 (c)는 이 전략들로 적은 것이다."
+    note: "게임의 값과 두 사람의 최적 전략(출처의 min-max strategy 와 max-min strategy)이 여기 있다. (1)의 (b)와 (c)는 이 전략들로 적은 것이다. (10)의 앞뒤에는 모든 성분에 같은 상수를 더하면 최적 전략은 그대로이고 값만 그 상수만큼 바뀐다는 말이 있다. (5)와 예시 '이득의 합이 언제나 10인 게임' 이 상수를 더하는 같은 발상을 쓴다."
   - ref: de-jonge-automated-negotiation
     loc: "5.2.1 Zero-sum Games, pp.131–132"
     checked: original

@@ -11,17 +11,21 @@ requires: [injective-surjective-bijective, image-of-finite-set, maximum-of-finit
 proof: full
 sources:
   - ref: apt-simon-extensive-games
-    loc: "5.2 Backward induction, Algorithm 1, p.17, Theorem 7, p.18–20, Corollary 10, p.20; 5.3 Special classes of extensive games, Corollary 11, p.20–21"
+    loc: "5.2 Backward induction, Algorithm 1, p.17, Theorem 7, p.18–20, Corollary 10, p.20; 5.3 Special classes of extensive games, Corollary 11, p.20–21, Theorem 12, p.21–22"
     checked: original
     note: "Algorithm 1 은 바로 다음이 모두 끝인 꼭짓점을 골라 이득이 가장 큰 자식을 고르고 그 이득을 옮겨 적은 뒤 자식들을 지우는 일을 되풀이한다. 가장 큰 자식이 여럿이면 어느 것을 골라도 된다. Theorem 7 은 이 알고리즘의 모든 실행이 정확히 모든 부분게임 완전 균형을 준다는 정리이고 (2)가 이것에 해당한다. 이 항목은 '고른다' 대신 동점을 가르는 순서 ν 를 미리 주어 결과가 하나로 정해지게 적는다. 출처의 증명은 나무의 높이에 대한 귀납이다. (1)은 Corollary 10 이고 출처는 이것을 Kuhn 의 1950년 논문에 돌린다(p.20). (3)은 Corollary 11 이고 그 조건의 이름은 'without relevant ties' 이다. 출처는 p.20 에서 이 성질이 다른 문헌에서 도입되었다고 적는다. p.21 의 Theorem 12 는 'TDI condition' 을 만족하는 게임에서 모든 부분게임 완전 균형의 이득이 같다는 정리이고, 두 사람 영합 게임은 그 조건을 만족하므로 (4)의 (i)에서 처음 이력의 이득이 하나로 정해진다는 부분이 이 정리로도 나온다."
   - ref: bonanno-game-theory
-    loc: "2.2절 Backward induction, Definition 2.3, p.69; 2.4절 Relationship between backward induction and other solutions, Theorem 2.1, p.76"
+    loc: "2.2절 Backward induction, Definition 2.3, p.69; 2.4절 Relationship between backward induction and other solutions, Theorem 2.1, p.76; 2.5절, Theorem 2.2, p.82, Theorem 2.3, p.83"
     checked: original
-    note: "Definition 2.3 이 뒤에서부터 이득을 옮겨 적는 알고리즘이고, 가장 큰 것이 여럿이면 하나를 고르므로 답이 여럿일 수 있다는 말이 p.69 에 있다. 세 사람 게임에서 동점 때문에 답이 둘인 예가 p.70–72 에 있고, 반례 '동점 때문에 이득이 다른 부분게임 완전 균형이 둘인 게임' 이 같은 종류이다. Theorem 2.1 은 알고리즘으로 얻은 프로필이 전략형으로 옮긴 게임의 내시 균형이라는 것이다."
+    note: "Definition 2.3 이 뒤에서부터 이득을 옮겨 적는 알고리즘이고, 가장 큰 것이 여럿이면 하나를 고르므로 답이 여럿일 수 있다는 말이 p.69 에 있다. 세 사람 게임에서 동점 때문에 답이 둘인 예가 p.70–72 에 있고, 반례 '동점 때문에 이득이 다른 부분게임 완전 균형이 둘인 게임' 이 같은 종류이다. Theorem 2.1 은 알고리즘으로 얻은 프로필이 전략형으로 옮긴 게임의 내시 균형이라는 것이다. Theorem 2.2 와 2.3 은 이기고 지거나 비기는 두 사람 게임에서 누가 이기도록 할 수 있는지, 또는 둘 다 비기도록 할 수 있는지가 정해진다는 것이고, (4)가 그런 게임을 품는다."
   - ref: knight-game-theory-course
-    loc: "Chapter 7 - Extensive form games and backwards induction, Backwards induction, Content/Chapter_07-Extensive_form_games_and_backwards_induction.md:71–129"
+    loc: "Chapter 7 - Extensive form games and backwards induction, Backwards induction, Content/Chapter_07-Extensive_form_games_and_backwards_induction.md:71–129; Homework 3, Homework/Homework_3.md:9–17, Homework/Solution_3.md:9–35"
     checked: original
-    note: "유한하고 앞의 선택을 모두 아는 게임에는 순수 전략의 내시 균형이 있다는 정리가 줄 115–119 에 있고 (1)의 둘째 문장에 해당한다. 줄 93–111 에 두 사람 게임을 뒤에서부터 푸는 예가 있다."
+    note: "유한하고 앞의 선택을 모두 아는 게임에는 순수 전략의 내시 균형이 있다는 정리가 줄 115–119 에 있고 (1)의 둘째 문장에 해당한다. 줄 93–111 에 두 사람 게임을 뒤에서부터 푸는 예가 있다. Homework 3 의 1번도 뒤에서부터 푸는 문제이다."
+  - ref: knight-game-theory-class-site
+    loc: "Subgame Perfection: worked solutions, Question 2 (d), src/solutions/subgame-perfection.md:145–150"
+    checked: original
+    note: "앞의 선택을 모두 아는 유한한 게임에는 순수 전략의 내시 균형이 있고 뒤에서부터 풀면 그 하나를 얻으며 그것이 부분게임 완전 균형이라는 정리를 증명 없이 적는다. (1)에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

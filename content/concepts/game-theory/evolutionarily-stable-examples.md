@@ -19,13 +19,21 @@ sources:
     checked: original
     note: "출처는 값이 2 이고 비용이 4 인 매와 비둘기 게임에서 반씩 섞은 전략이 진화적으로 안정함을 같은 제곱의 식으로 보인다."
   - ref: conitzer-evolutionarily-stable
-    loc: "Modified Lemma 2, p.11, Modified Theorem 1 의 증명, p.12"
+    loc: "Modified Lemma 2, p.11, Modified Theorem 1 의 증명, pp.11–12"
     checked: original
     note: "출처는 가위바위보에 진화적으로 안정한 전략이 없다는 사실과, 가위바위보에서는 어떤 전략이든 자기 자신을 상대로 0 을 얻는다는 것을 쓴다. (3)과 (4)의 g = h 인 경우에 해당한다."
   - ref: knight-game-theory-class-site
     loc: "Replicator Dynamics: worked solutions, Question 1 (e), src/solutions/replicator-dynamics.md:43–88; Question 3 (e), :240–248; Question 4 (d), :298–310"
     checked: original
     note: "Question 1 (e)는 (1)의 α 와 β 가 모두 음수인 2 × 2 행렬 하나에서 섞은 전략이 진화적으로 안정함을 계산한다. Question 3 (e)와 4 (d)는 가위바위보에서 고르게 섞은 전략이 진화적으로 안정하지 않다는 것을 미분방정식과 행렬의 반대칭으로 설명한다. 반례 '가위바위보에서 고르게 섞은 전략' 이 뒤의 것과 같은 발상이다."
+  - ref: knight-game-theory-course
+    loc: "Homework 4, Homework/Homework_4.md:9–21, Homework/Solution_4.md:9–60"
+    checked: original
+    note: "1번의 첫째 표에서는 반씩 섞은 전략이 진화적으로 안정하고, 둘째 표에서는 두 순수 전략이 진화적으로 안정하고 반씩 섞은 것은 아니다. (1)의 (ii)와 (iii)의 수치 예이다. 풀이는 두 이득의 차를 2ω − 1 의 제곱에 수를 곱한 꼴로 적어 판정한다."
+  - ref: knight-game-theory-class-site
+    loc: "Nash Equilibrium: worked solutions, Question 4 (a), src/solutions/nash-equilibrium.md:243–254"
+    checked: original
+    note: "행렬이 반대칭이면 어떤 전략이든 자기 자신을 상대로 이득이 0 이라는 것을, 수를 그 전치와 견주어 보인다. (3)의 증명이 같은 사실을 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

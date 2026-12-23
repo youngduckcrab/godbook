@@ -21,6 +21,10 @@ sources:
     loc: "Chapter 7 - Extensive form games and backwards induction, Extensive form games, Content/Chapter_07-Extensive_form_games_and_backwards_induction.md:25–59"
     checked: original
     note: "나무가 갖추어야 할 성질을 번호로 적는다. 처음 꼭짓점이 하나이고 다른 꼭짓점의 바로 앞 꼭짓점이 하나라는 것과, 한 꼭짓점에서 나가는 변의 이름이 서로 다르다는 것이 1–3번이다. 출처는 앞의 선택을 다 알지 못하는 게임과 행동이 무한히 많은 게임도 다룬다."
+  - ref: knight-game-theory-course
+    loc: "Chapter 8 - Subgame Perfection, Definition of a subgame, Content/Chapter_08-Subgame_Perfection.md:59–79"
+    checked: original
+    note: "어느 꼭짓점이 'initiate a subgame' 인지를 정보집합으로 정의하고 그림 셋으로 보인다. 앞의 선택을 모두 아는 게임에서는 모든 꼭짓점이 그런 꼭짓점이고, 이력마다 부분게임을 두는 이 항목의 정의가 이 경우에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

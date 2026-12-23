@@ -16,7 +16,7 @@ sources:
   - ref: bonanno-game-theory
     loc: "2.3절 Strategies in perfect-information games, Definition 2.4, p.73; p.74–75"
     checked: original
-    note: "Definition 2.4 가 전략을 그 사람의 꼭짓점마다의 선택의 목록으로 정의하고, 이어서 고를 수 있는 것의 개수를 곱해 전략의 개수를 센다((1)). 프로필이 끝 꼭짓점 하나를 정한다는 것과 전략형 게임으로 옮기는 것은 p.74 에 있다. p.74–75 의 Figure 2.6 과 2.7 은 전략형으로 옮긴 표의 두 행이 같은 예이고, 반례 '이르지 않는 이력에서만 다른 두 전략' 이 같은 현상을 보인다. 두 사람이 차례로 둘 가운데 하나씩 고르는 게임을 전략형으로 옮기고 내시 균형을 찾는 문제가 Exercise 2.9, 2.10 (p.87–88)에 있다."
+    note: "Definition 2.4 가 전략을 그 사람의 꼭짓점마다의 선택의 목록으로 정의하고, 이어서 고를 수 있는 것의 개수를 곱해 전략의 개수를 센다((1)). 프로필이 끝 꼭짓점 하나를 정한다는 것과 전략형 게임으로 옮기는 것은 p.74 에 있다. 자기 전략대로 하면 이르지 않는 꼭짓점에서도 행동을 정하는 까닭도 p.74 의 첫 문단에 있고, 첫째 확인 질문이 같은 물음이다. p.74–75 의 Figure 2.6 과 2.7 은 전략형으로 옮긴 표의 두 행이 같은 예이고, 반례 '이르지 않는 이력에서만 다른 두 전략' 이 같은 현상을 보인다. 두 사람이 차례로 둘 가운데 하나씩 고르는 게임을 전략형으로 옮기고 내시 균형을 찾는 문제가 Exercise 2.9, 2.10 (p.87–88)에 있다."
   - ref: knight-game-theory-course
     loc: "Chapter 8 - Subgame Perfection, Connection between extensive and normal form games, Content/Chapter_08-Subgame_Perfection.md:24–57"
     checked: original

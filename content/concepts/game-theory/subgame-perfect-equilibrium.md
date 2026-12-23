@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "Definition 3.5 는 전체 게임과 모든 'proper subgame' 에서 내시 균형인 프로필로 정의하며, 앞의 선택을 다 알지 못하는 게임까지 다룬다. p.76–77 의 Figure 2.9 는 들어올지 말지를 먼저 고르는 게임에서 순수 내시 균형이 둘이고 그 가운데 하나만 뒤에서부터 정해 얻은 것인 예이고, (4)의 게임과 나무의 모양이 같고 이득의 수가 다르다. 출처는 그런 다른 하나를 'incredible threat' 이라는 말로 설명한다."
   - ref: knight-game-theory-course
-    loc: "Chapter 8 - Subgame Perfection, Subgame perfect equilibria, Content/Chapter_08-Subgame_Perfection.md:81–134"
+    loc: "Chapter 8 - Subgame Perfection, Subgame perfect equilibria, Content/Chapter_08-Subgame_Perfection.md:81–134; Homework 3, Homework/Homework_3.md:23–33, Homework/Solution_3.md:81–143"
     checked: original
-    note: "정의가 줄 85–91 에 있고, 이르지 않는 부분게임도 포함한다는 말이 줄 93 에 있다. 전략형으로 옮긴 표에서 내시 균형 셋을 찾고 그 가운데 하나만 부분게임 완전 균형임을 보이는 예가 줄 95–129 에 있다."
+    note: "정의가 줄 85–91 에 있고, 이르지 않는 부분게임도 포함한다는 말이 줄 93 에 있다. 전략형으로 옮긴 표에서 내시 균형 셋을 찾고 그 가운데 하나만 부분게임 완전 균형임을 보이는 예가 줄 95–129 에 있다. Homework 3 의 3번도 순수 내시 균형 가운데 부분게임 완전 균형을 가리는 문제이다."
+  - ref: knight-game-theory-class-site
+    loc: "Subgame Perfection: worked solutions, Question 2 (b), Question 3 (b), src/solutions/subgame-perfection.md:98–136, 162–201"
+    checked: original
+    note: "Question 2 (b)의 게임은 (4)의 게임과 나무가 같고, 순수 내시 균형 둘 가운데 하나가 부분게임 완전 균형이 아님을 보인다. Question 3 (b)는 두 사람이 차례로 둘 가운데 하나씩 고르는 게임을 전략형으로 옮겨 순수 내시 균형을 모두 찾고 부분게임 완전 균형을 가리는 문제이고, 예시 '표를 차례로 고르는 게임의 균형' 과 같은 종류의 계산이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
