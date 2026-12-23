@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-2, abstract-algebra, analysis-intro, riemann-integral, group-actions-and-sylow, polynomials-fields-and-galois, field-theory-2, combinatorics-and-graphs, ring-theory-2, analytic-number-theory-intro, elliptic-curves-intro, linear-algebra-2, discrete-probability]
 status: in-progress
 planned_units:
-  - 페르마 판정과 카마이클 수
   - 솔로베이–슈트라센 판정과 밀러–라빈 판정
   - AKS 판정
   - 정수의 인수분해
