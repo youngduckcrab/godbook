@@ -5,12 +5,11 @@ summary: 매듭과 연환을 그림 대신 걸으면서 적은 기호의 자료�
 level: undergrad
 order: 55
 track: 대수
-requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, ring-theory-2, complex-linear-algebra, modules-over-euclidean-domains, combinatorics-and-graphs, graph-theory-2, free-groups-and-covering-spaces]
+requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, ring-theory-2, complex-linear-algebra, modules-over-euclidean-domains, combinatorics-and-graphs, graph-theory-2, free-groups-and-covering-spaces, representation-theory-of-finite-groups]
 status: in-progress
 planned_units:
   - 색칠과 행렬식, 퀀들
   - 매듭군
-  - 카우프만 괄호와 존스 다항식
   - 평면 다이어그램과 교차수
   - 알렉산더 다항식
   - 땋임과 토러스 매듭
