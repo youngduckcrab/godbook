@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, group-actions-and-sylow, linear-algebra, linear-algebra-2, linear-algebra-4, analysis-intro, topology-intro, riemann-integral, combinatorics-and-graphs, multivariable-analysis, homotopy-and-fundamental-group, simplicial-homology-2, convexity-and-linear-programming, discrete-probability, information-theory-intro, set-theory-size-order-choice, mathematical-logic-intro]
 status: in-progress
 planned_units:
-  - 혼합 전략과 내시의 정리
   - 두 사람 게임과 상관 균형
   - 전개형 게임과 되풀이 게임
   - 안정 매칭

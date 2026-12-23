@@ -1,0 +1,9 @@
+type: paper
+authors: [Vincent Conitzer]
+title: "The Exact Computational Complexity of Evolutionarily Stable Strategies"
+edition: "arXiv:1805.02226v1"
+year: 2018
+url: https://arxiv.org/abs/1805.02226
+access: open
+license: "arXiv 의 비배타적 배포 라이선스(arXiv.org perpetual non-exclusive license 1.0)"
+note: "위치는 PDF 쪽으로 적는다. 진화적으로 안정한 전략의 정의를 확인하는 데만 쓴다. 받은 PDF 의 sha256 1c7a70712945b5280dc458945ad42f9c557c43c872ce2f58153503e7b1e3850f."
