@@ -11,9 +11,9 @@ requires: [rational-and-irrational-numbers, rational-numbers-field, real-number-
 proof: full
 sources:
   - ref: panraksa-et-al-niven-theorem
-    loc: "1절 Introduction, Theorem 2, 식 (1.1), (1.2)와 그 뒤 문장 (p.2); 코사인 값의 목록 (p.1)"
+    loc: "1절 Introduction, Theorem 2, 식 (1.1), (1.2)와 그 뒤 문장 (p.2); 코사인 값의 목록 (p.1); Theorem 5, 6 (p.3)"
     checked: original
-    note: "(2)가 출처의 Theorem 2 이다. 출처는 F(x) = 2 cos x 가 F(2x) = F(x)² − 2 를 만족하고 F(2^k rπ) 의 값이 유한 개라는 것, 그리고 F 의 값이 [−2, 2] 에 든다는 것으로 쉽게 증명된다고 설명한다. 이 항목은 같은 길을 따르되 [−2, 2] 에 든다는 것을 정수의 경우에만 쓰고, 정수가 아닌 경우는 분모가 커진다는 (1)로 다룬다. 확인 질문의 cos(π/5) 의 값은 출처 p.1 의 목록에 있다."
+    note: "(2)가 출처의 Theorem 2 이다. 출처는 F(x) = 2 cos x 가 F(2x) = F(x)² − 2 를 만족하고 F(2^k rπ) 의 값이 유한 개라는 것, 그리고 F 의 값이 [−2, 2] 에 든다는 것으로 쉽게 증명된다고 설명한다. 이 항목은 같은 길을 따르되 [−2, 2] 에 든다는 것을 정수의 경우에만 쓰고, 정수가 아닌 경우는 분모가 커진다는 (1)로 다룬다. 확인 질문의 cos(π/5) 의 값과, 예시 '유리수가 아닌 값에서는 되풀이가 멈춘다' 에서 두 배 하여 쓰는 cos(π/4) = √2/2 는 출처 p.1 의 목록에 있다. 출처 p.3 은 되풀이를 f(x) = x² − 2 의 반복으로 보고, 수체 K 에 드는 2 cos(rπ) 의 값 전체가 f 의 되풀이가 유한 개의 값만 갖는 K 의 원소 전체와 같다는 정리(Theorem 5)로 넓힌다."
   - ref: keilthy-ni-ruairi-niven-theorem
     loc: "2.1절 Niven's Theorem and Existing Generalisations, Theorem 2.1 과 증명 (p.4)"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: mathlib4-transcendental-numbers
     loc: "niven (NumberTheory_Niven.lean:106), niven_angle_div_pi_eq (145), irrational_cos_rat_mul_pi (163)"
     checked: original
-    note: "niven 이 (2)이고 niven_angle_div_pi_eq 가 (3)이다. irrational_cos_rat_mul_pi 는 유리수 r 의 분모가 3 보다 크면 cos(rπ) 가 무리수라는 정리이다. 형식 증명은 2 cos(rπ) 가 대수적 정수라는 것을 쓴다."
+    note: "niven 이 (2)이고 niven_angle_div_pi_eq 는 (3)의 한 방향, 곧 0 ≤ r ≤ 1 인 유리수 r 에서 cos(rπ) 가 유리수이면 r 이 다섯 수 가운데 하나라는 것이다. irrational_cos_rat_mul_pi 는 유리수 r 의 분모가 3 보다 크면 cos(rπ) 가 무리수라는 정리이다. 형식 증명은 2 cos(rπ) 가 대수적 정수라는 것을 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -14,6 +14,14 @@ sources:
     loc: "1절, Remark 1.4 (p.7)"
     checked: original
     note: "출처는 'For any algebraic number α there is a positive integer d such that dα is an algebraic integer.' 라고 적고, 최소다항식의 계수의 공분모를 곱해 보인다. (1)은 정수 계수 다항식의 최고차계수를 곱하는 꼴이고, (2)는 출처의 문장을 유한 개로 넓힌 것이다."
+  - ref: stein-algebraic-number-theory
+    loc: "2.3절 Rings of Algebraic Integers, Lemma 2.3.19 와 증명 (p.32)"
+    checked: original
+    note: "출처는 수체의 정수환 O_K 에 대하여 QO_K = K 임을 보이면서, 최소다항식의 계수의 분모들의 최소공배수 d 를 곱하면 dα 가 대수적 정수라는 것을 적는다. (3)이 이것을 대수적 수 하나하나에 대하여 말한 것이다."
+  - ref: wright-theory-of-algebraic-numbers
+    loc: "6장 Algebraic Integers and Number Rings, Lemma 28 (p.36)"
+    checked: original
+    note: "출처는 대수적 수 α 에 0 이 아닌 정수 n 을 곱해 대수적 정수로 만들 수 있다는 것을 보조정리로 적고 증명을 연습으로 남긴다. (1)에서 따라 나온다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,9 @@ requires: [complex-field, polynomial-ring, evaluation-homomorphism, algebraic-nu
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "21.5절 Exercises, 연습문제 26, 27 (p.277); 21.1절 Extension Fields, Example 21.7 다음 문단 (p.262)"
+    loc: "21.5절 Exercises, 연습문제 10 (p.276), 26, 27 (p.277); 21.1절 Extension Fields, Example 21.7 다음 문단 (p.262)"
     checked: original
-    note: "(3)은 출처 연습문제 26 'Let α, β be transcendental over Q. Prove that either αβ or α + β is also transcendental.' 을 둘 가운데 하나만 초월수이어도 되게 넓힌 것이다. (2)는 초월적인 원소를 붙인 체에서 밑체 밖의 원소가 모두 초월적이라는 출처 연습문제 27 과 닮았는데, 이 항목은 값이 다항식의 값인 경우만 다루고 계수를 대수적 수까지 넓혔다."
+    note: "(3)은 출처 연습문제 26 'Let α, β be transcendental over Q. Prove that either αβ or α + β is also transcendental.' 을 둘 가운데 하나만 초월수이어도 되게 넓힌 것이다. (2)는 초월적인 원소를 붙인 체에서 밑체 밖의 원소가 모두 초월적이라는 출처 연습문제 27 과 닮았는데, 이 항목은 값이 다항식의 값인 경우만 다루고 계수를 대수적 수까지 넓혔다. 연습문제 10 은 π 가 Q(π³) 위에서 대수적인지를 묻는데, 거듭제곱의 근을 붙이는 것이 대수적이라는 점에서 (1)의 (iv)와 이어진다. p.262 는 대수적 수와 초월수의 정의이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

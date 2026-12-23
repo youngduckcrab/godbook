@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 대수적 수의 개수로 초월수가 있다는 것을 보일 수 있다고 적고, 더 직접적인 증명으로 Liouville.transcendental 을 가리킨다. (1)이 앞의 길을 따른 것이다."
   - ref: judson-abstract-algebra
-    loc: "21.1절 Extension Fields, Example 21.7 다음 문단과 각주 10 (p.262)"
+    loc: "21.1절 Extension Fields, Example 21.7 과 그 각주 (p.262)"
     checked: original
-    note: "출처는 'Numbers in R that are algebraic over Q are in fact quite rare. Almost all real numbers are transcendental over Q.' 라고 적고 각주 10 에서 이를 확률로 말한다. (1)과 (3)은 이 말을 비가산과 영집합이라는 두 뜻으로 각각 진술한 것이다."
+    note: "출처는 'Numbers in R that are algebraic over Q are in fact quite rare. Almost all real numbers are transcendental over Q.' 라고 적고, 각주(본문의 표시는 10, 쪽 아래의 번호는 11)에서 [0, 1] 에서 아무렇게나 고른 실수가 초월수일 확률이 1 이라고 말한다. (1)과 (3)은 이 말을 비가산과 영집합이라는 두 뜻으로 각각 진술한 것이다."
+  - ref: hammack-book-of-proof
+    loc: "14.2절 Countable and Uncountable Sets, 연습문제 4 (p.280)"
+    checked: original
+    note: "무리수 전체가 비가산임을 보이라는 문제이고, 가산집합 둘의 합집합이 가산이라는 것을 써서 귀류로 하라는 도움말이 있다. 예시 '유리수와 무리수에 쓴 같은 논법' 과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

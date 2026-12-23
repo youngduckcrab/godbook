@@ -21,7 +21,7 @@ sources:
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/NumberField/Units/Basic.lean:152–160, mem_torsion; :162–169, 꼬임 부분군이 유한하다는 instance"
     checked: original
-    note: "mem_torsion 은 정수환의 가역원이 1 의 거듭제곱근인 것이 정확히 모든 절댓값에서 값이 1 일 때라는 것으로 (2)의 (가)와 (다)의 동치이다. 두 증명은 다른 파일의 정리 Embeddings.pow_eq_one_of_norm_eq_one 과 Embeddings.finite_of_norm_le 를 쓴다. 이름으로 보아 (2)와 (1)에 해당하며, 그 파일은 받아 보지 않았다."
+    note: "mem_torsion 은 정수환의 가역원이 1 의 거듭제곱근인 것이 정확히 모든 절댓값에서 값이 1 일 때라는 것으로 (2)의 (가)와 (다)의 동치이다. 두 증명은 다른 파일의 정리 Embeddings.pow_eq_one_of_norm_eq_one 과 Embeddings.finite_of_norm_le 를 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

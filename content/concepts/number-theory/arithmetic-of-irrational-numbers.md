@@ -18,6 +18,10 @@ sources:
     loc: "1.2.4 소절 Exercises, Exercise 1.2.8 (p.34)"
     checked: original
     note: "두 실수 사이에 무리수가 있음을 보이라는 문제이고, 힌트가 x/√2 와 y/√2 사이의 0 이 아닌 유리수를 쓰라고 한다. 0 이 아닌 유리수와 √2 의 곱이 무리수라는 (1)의 (ii)를 쓰는 문제이다."
+  - ref: hammack-book-of-proof
+    loc: "6.3절 Combining Techniques, Proposition 과 그 증명 (p.142–143); 6장 연습문제 9, 24 (p.144); 7.4절 Constructive Versus Non-Constructive Proofs, 둘째 Proposition 과 그 증명 (p.154–155); 9장 연습문제 19 (p.179)"
+    checked: original
+    note: "6.3절은 0 이 아닌 유리수 r 이 무리수 √2 와 r/√2 의 곱이라는 것을 보이며, r/√2 가 무리수라는 단계가 (1)의 (ii)와 (iii)에 해당한다. 6장 연습문제 9 는 a 가 유리수이고 ab 가 무리수이면 b 가 무리수라는 것이다. 연습문제 24 의 log₂ 3 은 예시 'ln 3 과 ln 2 의 비' 의 수와 같고, 7.4절의 log₂ 9 도 같은 종류의 수이다. 9장 연습문제 19 는 서로 다른 두 유리수 사이에 무리수가 있는지를 묻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

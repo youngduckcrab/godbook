@@ -12,15 +12,23 @@ sources:
   - ref: judson-abstract-algebra
     loc: "21.1절 Extension Fields, Algebraic Elements 소절의 정의, Example 21.7 (p.262), Theorem 21.10, Example 21.11 (p.263)"
     checked: original
-    note: "출처는 'A complex number that is algebraic over Q is an algebraic number. A transcendental number is an element of C that is transcendental over Q.'(p.262)로 정의한다. 이 사이트에서는 유리수를 ι 로 옮긴 부분체 ι(Q) 를 쓰므로 'ι(Q) 위에서 대수적' 으로 적었다. 예시 '√2 와 i' 의 두 수는 출처 Example 21.7 의 수이다. (4)의 차수와 최소다항식은 출처 Theorem 21.10 의 것을 옮긴 이 사이트의 항목을 쓴다."
+    note: "출처는 'A complex number that is algebraic over Q is an algebraic number. A transcendental number is an element of C that is transcendental over Q.'(p.262)로 정의한다. 이 사이트에서는 유리수를 ι 로 옮긴 부분체 ι(Q) 를 쓰므로 'ι(Q) 위에서 대수적' 으로 적었다. 예시 '√2 와 i' 의 두 수는 출처 Example 21.7 의 수이다. 같은 예는 π 와 e 가 실수체 위에서는 대수적이라고도 적으며, 반례 '실수 계수를 허락한 조건' 이 이것을 모든 실수와 복소수에 대하여 다룬다. (4)의 차수와 최소다항식은 출처 Theorem 21.10 의 것을 옮긴 이 사이트의 항목을 쓴다."
   - ref: chen-napkin
-    loc: "Algebraic integers 장, Algebraic numbers and algebraic integers 절, alg-NT/numfield.tex:98–107, :128–137"
+    loc: "Algebraic integers 장, Algebraic numbers and algebraic integers 절, alg-NT/numfield.tex:98–107, :127–137; Motivation from high school algebra 절, :46–54, :70–73"
     checked: original
-    note: "출처는 대수적 수를 유리수 계수의 어떤 다항식의 근으로 정의하고(:98–102), 이어지는 Remark(:103–107)에서 유리수 계수 다항식에 수를 곱해 정수 계수로 만들 수 있으므로 정수 계수로 정해도 같다고 적는다. (1)이 그것을 진술로 만든 것이다. 출처의 정의에는 다항식이 0 이 아니어야 한다는 조건이 글로 적혀 있지 않다. 1/2 이 대수적 수이지만 대수적 정수는 아니라는 반례는 출처 :134–137 에 있다."
+    note: "출처는 대수적 수를 유리수 계수의 어떤 다항식의 근으로 정의하고(:98–102), 이어지는 Remark(:103–107)에서 유리수 계수 다항식에 수를 곱해 정수 계수로 만들 수 있으므로 정수 계수로 정해도 같다고 적는다. (1)이 그것을 진술로 만든 것이다. 출처의 정의에는 다항식이 0 이 아니어야 한다는 조건이 글로 적혀 있지 않다. 1/2 이 대수적 수이지만 대수적 정수는 아니라는 반례는 출처 :133–137 에 있다. 예시 '√2 와 i' 의 두 수의 최소다항식은 출처의 예(:46–54)에도 있고, 최소다항식이 없는 복소수를 찾으라는 연습(:70–73)은 초월수를 찾으라는 것과 같다."
   - ref: leinster-galois-theory
-    loc: "4.2절 Algebraic and transcendental elements, Examples 4.2.3 (p.54)"
+    loc: "4.2절 Algebraic and transcendental elements, 첫 문단, Examples 4.2.3 (p.54)"
     checked: original
-    note: "출처 Examples 4.2.3 (ii)는 유리수체 위에서 초월적인 복소수가 무리수라는 것을 적고((3)의 (iii)과 같다), (iii)은 '대수적' 이라고 할 때 어느 체 위에서인지 밝혀야 한다고 주의한다. 반례 '실수 계수를 허락한 조건' 은 이 주의와 같은 내용이다."
+    note: "4.2절 첫 문단은 유리수 계수로 정하든 정수 계수로 정하든 같다고 적는다((1)). 출처 Examples 4.2.3 (ii)는 유리수체 위에서 초월적인 복소수가 무리수라는 것을 적고((3)의 (iii)과 같다), (iii)은 '대수적' 이라고 할 때 어느 체 위에서인지 밝혀야 한다고 주의한다. 반례 '실수 계수를 허락한 조건' 은 이 주의와 같은 내용이다."
+  - ref: stein-elementary-number-theory
+    loc: "5.5.2 소절 Continued Fractions of Algebraic Numbers of Higher Degree, Definition 5.5.6 (p.114)"
+    checked: original
+    note: "출처는 대수적 수를 유리수 계수 다항식의 근으로 정의한다. 다항식이 0 이 아니어야 한다는 조건은 정의의 글에 적혀 있지 않다."
+  - ref: wright-theory-of-algebraic-numbers
+    loc: "2장 Complex Number Fields, 부분체 위에서 대수적이라는 말의 정의와 Proposition 1 (p.8–9), 대수적 수와 초월수의 정의 (p.12)"
+    checked: original
+    note: "출처는 C 의 부분체 F 위에서 대수적이라는 것을 0 이 아닌 다항식으로 정의하고, 유리수체 위에서 대수적인 복소수를 대수적 수, 그렇지 않은 복소수를 초월수라 한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

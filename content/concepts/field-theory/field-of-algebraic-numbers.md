@@ -11,17 +11,17 @@ requires: [real-number-arithmetic, complex-number, complex-field, complex-conjug
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "21.1절 Extension Fields, Theorem 21.23, Corollary 21.24 (p.267); 21.5절 Exercises, 연습문제 14 (p.276)"
+    loc: "21.1절 Extension Fields, Example 21.8 (p.263), Theorem 21.23, Corollary 21.24 (p.267); 21.5절 Exercises, 연습문제 14 (p.276)"
     checked: original
-    note: "(1)은 출처 Corollary 21.24 이고, Theorem 21.23 의 증명처럼 두 원소를 붙인 유한 확대에서 나온다(이 사이트에서는 finite-extension-is-algebraic 의 (6)이 그 정리이다). (2)의 (i)는 대수적 확대의 대수적 확대가 대수적이라는 출처 연습문제 14 와 같은 발상으로, 계수를 붙인 유한 확대와 차수의 곱셈 공식을 쓴다."
+    note: "(1)은 출처 Corollary 21.24 이고, Theorem 21.23 의 증명처럼 두 원소를 붙인 유한 확대에서 나온다(이 사이트에서는 finite-extension-is-algebraic 의 (6)이 그 정리이다). (2)의 (i)는 대수적 확대의 대수적 확대가 대수적이라는 출처 연습문제 14 와 같은 발상으로, 계수를 붙인 유한 확대와 차수의 곱셈 공식을 쓴다. 예시 '근호를 겹친 수' 는 √(2 + √3) 이 x⁴ − 4x² + 1 의 근임을 두 번 제곱해 보이는 출처 Example 21.8 과 같은 발상이다."
   - ref: milla-transcendence-of-pi
     loc: "3절, Definition 3.1, Proposition 3.2 (p.10), Lemma 3.3–3.5 (p.11)"
     checked: original
-    note: "출처 Proposition 3.2 는 대수적 수가 덧셈, 뺄셈, 곱셈, 나눗셈과 제곱근에 대하여 닫혀 있다는 것을 거듭제곱들의 일차종속으로 보인다. (1)과 (2)의 (ii)가 그 내용을 품고, 증명의 길은 다르다."
+    note: "출처 Proposition 3.2 는 대수적 수가 덧셈, 뺄셈, 곱셈, 나눗셈과 제곱근에 대하여 닫혀 있다고 말한다. 합과 곱은 거듭제곱들의 일차종속으로(Lemma 3.3, 3.4), −a, √a, 1/a 는 a 를 근으로 갖는 다항식에 −x, x², 1/x 를 넣어(Lemma 3.5) 보인다. (1)과 (2)의 (ii)가 그 내용을 품고, 증명의 길은 다르다."
   - ref: popescu-lindemann-weierstrass
-    loc: "1절, Lemma 1.3 (p.4), Remark 1.2 (p.4–5)"
+    loc: "1절 Some elementary prerequisites in algebraic number theory, Remark 1.1 (p.2), Lemma 1.3 (p.4), Remark 1.2 (p.4–5)"
     checked: original
-    note: "출처 Lemma 1.3 은 대수적 수 전체가 C 의 부분체라는 것을 확대의 탑으로 보인다. (4)의 켤레는 출처 p.5 가 같은 최소다항식의 근으로 정하는 것과 같다."
+    note: "출처 Lemma 1.3 은 대수적 수 전체가 C 의 부분체라는 것을 확대의 탑으로 보인다. 켤레는 출처 Remark 1.1 이 정의한다. 출처는 최소다항식의 다른 근만을 α 의 켤레라 하고, 이 항목은 z 자신도 켤레로 친다. (4)의 (i)에서 켤레의 최소다항식이 같다는 것과 (ii)에서 쓰는 근이 모두 단순하다는 것도 Remark 1.1 에 있다."
   - ref: stein-algebraic-number-theory
     loc: "2.3절 Rings of Algebraic Integers, Proposition 2.3.1, 2.3.2 (p.25)"
     checked: original
@@ -29,11 +29,19 @@ sources:
   - ref: etingof-introduction-to-representation-theory
     loc: "4.3절, Proposition 4.12 (ii) (p.50)"
     checked: original
-    note: "출처는 (1)을 행렬의 고윳값과 텐서곱으로 보인다. 확대체의 차수를 쓰는 이 항목과 다른 길이다."
+    note: "출처는 (1)을 행렬의 고윳값과 텐서곱으로 보인다. 확대체의 차수를 쓰는 이 항목과 다른 길이다. 같은 쪽은 최소다항식의 근을 algebraic conjugates 라 부르고, 이들이 α 를 근으로 갖는 유리수 계수 다항식 모두의 근이라고 적는다. (4)의 (iii)에 해당한다."
   - ref: metamath-set-mm
     loc: "aareccl, set.mm:384450; aacjcl, set.mm:384496"
     checked: original
     note: "0 이 아닌 대수적 수의 역수와 대수적 수의 켤레복소수가 대수적 수라는 두 정리이다. (1)과 (3)의 (i)의 한 방향에 해당한다."
+  - ref: chen-napkin
+    loc: "Algebraic integers 장, Motivation from high school algebra 절, alg-NT/numfield.tex:56–58, :75–81; Algebraic numbers and algebraic integers 절, :159–166"
+    checked: original
+    note: "출처는 대수적 수 전체가 체라는 것을 명제로 적고 증명을 다음 장으로 미룬다(:159–166). 최소다항식의 다른 근이 α 를 근으로 갖는 다항식의 근이기도 하다는 것((4)의 (iii))을 설명하고(:56–58), 2 + √2 와 2 − √2, ∛2 와 그 두 켤레를 예로 든다(:75–81)."
+  - ref: wright-theory-of-algebraic-numbers
+    loc: "2장 Complex Number Fields, Proposition 4 (p.9–10), 켤레의 정의와 그 뒤의 주의, Theorem 5 (p.10), Theorem 5 의 증명 (p.11–12)"
+    checked: original
+    note: "출처의 켤레는 이 항목처럼 최소다항식의 서로 다른 n 개의 근 전체이고, 켤레 전체가 같은 최소다항식을 갖는 수 전체라는 주의가 (4)의 (i)에 해당한다. Theorem 5 는 C 의 부분체 위에서 대수적인 복소수 전체가 체라는 것이고, 켤레들의 합이나 곱을 근으로 갖는 다항식의 계수를 대칭다항식으로 다루어 증명한다. 이 항목은 확대의 차수를 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -18,6 +18,14 @@ sources:
     loc: "irrational_iff_ne_rational (NumberTheory_Real_Irrational.lean:37)"
     checked: original
     note: "무리수의 정의를 '정수 a 와 0 이 아닌 정수 b 로 만든 a / b 와 언제나 다르다'로 푼 정리이다. 이 항목의 증명이 유리수를 정수의 분수로 적고 시작하는 것과 같은 꼴이다."
+  - ref: hammack-book-of-proof
+    loc: "6.1절 Proving Statements with Contradiction, Definition 6.1 과 √2 에 대한 Proposition 및 그 증명 (p.139)"
+    checked: original
+    note: "출처는 √2 가 무리수라는 것을 분자와 분모의 짝홀로 증명한다. 예시 '√2 에 이 판정법 쓰기' 는 같은 결론을 (2)로 얻는다. Definition 6.1 은 무리수를 정수 a, b 의 분수 a/b 로 적을 수 없는 실수로 정한다."
+  - ref: oi-wiki-continued-fraction-pell
+    loc: "连分数, 用渐近分数逼近实数 소절, 정리(Dirichlet)와 증명, continued-fraction.md:601–617"
+    checked: original
+    note: "출처는 무리수 x 마다 |x − p/q| < 1/q² 인 기약분수 p/q 가 무한히 많다는 것을 수렴분수의 오차 어림으로 보인다. 양변에 q 를 곱하면 0 < |qx − p| < 1/q 이고 q 를 얼마든지 크게 잡을 수 있으므로 (3)에 해당한다. 이 항목은 (3)을 디리클레 근사 정리로 보인다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

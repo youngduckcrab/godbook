@@ -11,9 +11,9 @@ requires: [irrationality-by-small-integer-combinations, rational-and-irrational-
 proof: full
 sources:
   - ref: sondow-e-is-irrational
-    loc: "2절 PROOF, 식 (1)–(3) (p.1–2); 3절 A NEW IRRATIONALITY MEASURE FOR e, Theorem 1 과 식 (6), (8) (p.2–3); 5절 (p.4)"
+    loc: "2절 PROOF, 식 (1)–(3) (p.1–2); 3절 A NEW IRRATIONALITY MEASURE FOR e, Theorem 1 과 식 (6), (8) (p.2–3); 5. A KNOWN IRRATIONALITY MEASURE FOR e, 식 (13) (p.4); 6. PARTIAL SUMS VS. CONVERGENTS, 첫 문단 (p.4)"
     checked: original
-    note: "(3)은 출처의 식 (8)이다. 출처는 (q + 1)! 대신 q 의 배수인 가장 작은 계승 S(q)! 로 만든 (S(q) + 1)! 을 쓰는 더 센 Theorem 1 을 증명하고, S(q) ≤ q 에서 (8)을 얻는다. 출처의 증명은 e 만을 공통으로 갖는 닫힌구간들을 차례로 잡는 꼴이고, 이 항목은 급수의 나머지를 등비급수와 비교한다. 출처의 5절은 q 가 충분히 클 때 |e − p/q| 가 q 의 (2 + ε)제곱의 역수보다 크다는 알려진 어림도 적는다. 예시의 65/24 는 출처 p.1 의 넷째 구간의 왼쪽 끝이고 p.4 의 수치 예이다."
+    note: "(3)은 출처의 식 (8)이다. 출처는 (q + 1)! 대신 q 의 배수인 가장 작은 계승 S(q)! 로 만든 (S(q) + 1)! 을 쓰는 더 센 Theorem 1 을 증명하고, S(q) ≤ q 에서 (8)을 얻는다. 출처의 증명은 e 만을 공통으로 갖는 닫힌구간들을 차례로 잡는 꼴이고, 이 항목은 급수의 나머지를 등비급수와 비교한다. 출처의 5절은 q 가 충분히 클 때 |e − p/q| 가 q 의 (2 + ε)제곱의 역수보다 크다는 알려진 어림도 적는다. 예시의 65/24 는 출처 p.1 의 넷째 구간의 왼쪽 끝이고 p.4 의 수치 예이다. 6절 첫 문단은 리우빌이 1840년에 e² 과 e⁻² 의 급수의 부분합으로 보인 것을 적으며, 역사와 맥락 절의 둘째 문장의 근거이다."
   - ref: metamath-set-mm
     loc: "set.mm:190630, eirrlem; set.mm:190682, eirr"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: stein-elementary-number-theory
     loc: "5.4절 The Continued Fraction of e, 첫 문단 (p.107)"
     checked: original
-    note: "e 의 연분수가 끝나지 않는다는 것에서 e 가 무리수임을 얻는 오일러의 증명을 언급한다. 역사와 맥락 절의 근거이다."
+    note: "e 의 연분수가 끝나지 않는다는 것에서 e 가 무리수임을 얻는 오일러의 증명을 언급한다. 역사와 맥락 절의 첫 문장의 근거이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

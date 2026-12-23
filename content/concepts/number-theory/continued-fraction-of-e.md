@@ -11,13 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, di
 proof: full
 sources:
   - ref: cohn-continued-fraction-of-e
-    loc: "1절 INTRODUCTION, 식 (1)과 수렴분수의 점화식 (PDF p.1), 2절 PROOF OF THE EXPANSION, p_i, q_i 의 표와 Proposition 1 (PDF p.2), Theorem 1 (PDF p.3)"
+    loc: "1절 INTRODUCTION, 오일러와 에르미트에 관한 문장, 식 (1)과 수렴분수의 점화식 (PDF p.1), 2절 PROOF OF THE EXPANSION, p_i, q_i 의 표와 Proposition 1 (PDF p.2), Theorem 1 (PDF p.3)"
     checked: original
-    note: "진술과 증명의 길은 출처의 것이다. 번호가 다르다. 출처는 첫 항 2 를 1, 0, 1 로 바꾼 열 [1, 0, 1, 1, 2, 1, 1, 4, …] 를 쓰고 a_{3i+1} = 2i, a_{3i} = a_{3i+2} = 1 로 적는다. 이 열은 1번째 항이 0 이어서 이 사이트의 무한 단순 연분수가 아니다. 이 항목은 2 에서 시작하는 열을 쓴다. 출처의 p_i, q_i 는 i ≥ 1 에서 이 항목의 p_{i−2}, q_{i−2} 와 같고(출처의 q_1 = 0 이 이 항목의 q_{−1} = 0 이다), 출처의 p_0 = q_0 = 1 에 맞는 번호는 없다. 그래서 출처의 Proposition 1 은 n ≥ 0 에서 A_n = q_{3n}e − p_{3n} 이고, 이 항목의 (1)은 A_n 의 식을 n ≥ 1 에서만 적고 번호를 3n − 2 로 쓴다. (3)의 위 끝은 출처에 식으로 적혀 있지 않다. 출처의 문장은 A_n, B_n, C_n 이 0 으로 간다는 것이다."
+    note: "진술과 증명의 길은 출처의 것이다. 번호가 다르다. 출처는 첫 항 2 를 1, 0, 1 로 바꾼 열 [1, 0, 1, 1, 2, 1, 1, 4, …] 를 쓰고 a_{3i+1} = 2i, a_{3i} = a_{3i+2} = 1 로 적는다. 이 열은 1번째 항이 0 이어서 이 사이트의 무한 단순 연분수가 아니다. 이 항목은 2 에서 시작하는 열을 쓴다. 출처의 p_i, q_i 는 i ≥ 1 에서 이 항목의 p_{i−2}, q_{i−2} 와 같고(출처의 q_1 = 0 이 이 항목의 q_{−1} = 0 이다), 출처의 p_0 = q_0 = 1 에 맞는 번호는 없다. 그래서 출처의 Proposition 1 은 n ≥ 0 에서 A_n = q_{3n}e − p_{3n} 이고, 이 항목의 (1)은 A_n 의 식을 n ≥ 1 에서만 적고 번호를 3n − 2 로 쓴다. (3)의 위 끝은 출처에 식으로 적혀 있지 않다. 출처의 문장은 A_n, B_n, C_n 이 0 으로 간다는 것이다. 역사와 맥락 절에서 리카티 방정식과 에르미트를 말하는 문장의 근거도 1절이다."
   - ref: stein-elementary-number-theory
-    loc: "5.4절 The Continued Fraction of e (pp.107–110), Table 5.1 (p.109); 5.3절, 5.3.1 소절, Example 5.3.4 (p.103)"
+    loc: "5.4절 The Continued Fraction of e (pp.107–110), Table 5.1 (p.109); 5.3절, 5.3.1 소절, Example 5.3.4 (p.103); 5.5절 Quadratic Irrationals, Example 5.5.2 (p.111)"
     checked: original
-    note: "출처의 5.4절은 증명이 Cohn 의 글에 크게 기댄다고 밝히고, 세 적분 가운데 하나만 써서 p_{3n−2}/q_{3n−2} 에 해당하는 열만 다룬다. Table 5.1 의 분수 3/1, 19/7, 193/71, 2721/1001 은 이 항목의 c_1, c_4, c_7, c_10 이다. 첫머리는 오일러가 1737년에 이 규칙을 증명했다고 적고, 연분수가 끝나지 않는다는 것에서 e 가 무리수라는 증명을 얻었다고 적는다. Example 5.3.4 는 e 의 소수 값에 연분수 절차를 써서 처음 항들을 구하고 87/32 = 2.71875 를 든다. 예시 '처음 아홉 개의 수렴분수' 에 이 분수들이 나온다."
+    note: "출처의 5.4절은 증명이 Cohn 의 글에 크게 기댄다고 밝히고, 세 적분 가운데 하나만 써서 p_{3n−2}/q_{3n−2} 에 해당하는 열만 다룬다. Table 5.1 의 분수 3/1, 19/7, 193/71, 2721/1001 은 이 항목의 c_1, c_4, c_7, c_10 이다. 첫머리는 오일러가 1737년에 이 규칙을 증명했다고 적고, 연분수가 끝나지 않는다는 것에서 e 가 무리수라는 증명을 얻었다고 적는다. Example 5.3.4 는 e 의 소수 값에 연분수 절차를 써서 처음 항들을 구하고 87/32 = 2.71875 를 든다. 예시 '처음 아홉 개의 수렴분수' 의 표에 3/1, 19/7, 193/71 과 87/32 가 나온다. Example 5.5.2 에서 √389 의 연분수를 50비트로 계산한 결과의 마지막 항은 100비트로 계산한 것의 그 자리 항과 다르며, 반례 '소수로 자른 값의 연분수' 와 같은 현상이다."
+  - ref: oi-wiki-continued-fraction-pell
+    loc: "连分数, 例题 절의 문제 'June Challenge 2017 - Euler Sum', continued-fraction.md:1783–1786, 1912"
+    checked: original
+    note: "출처는 ⌊ex⌋ 의 합을 구하는 문제의 도움말로 e 의 연분수 전개를 [2, 1, 2, 1, 1, 4, 1, 1, 6, 1, …, 1, 2n, 1, …] 로 적고, 증명은 각주에서 다른 웹 문서로 미룬다. (2)의 전개와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

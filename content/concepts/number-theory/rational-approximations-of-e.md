@@ -11,17 +11,21 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, pr
 proof: full
 sources:
   - ref: sondow-e-is-irrational
-    loc: "5. A KNOWN IRRATIONALITY MEASURE FOR e, 식 (13) (p.4)"
+    loc: "5. A KNOWN IRRATIONALITY MEASURE FOR e, 식 (13)과 그 뒤 문단 (p.4); 6. PARTIAL SUMS VS. CONVERGENTS (p.4)"
     checked: original
-    note: "출처는 모든 ε > 0 에 대하여 양의 상수 q(ε) 가 있어 q ≥ q(ε) 인 모든 p, q 에서 |e − p/q| > 1/q^{2+ε} 이라는 것이 잘 알려져 있다고 적고, 'This follows easily from the continued fraction expansion of e.' 라고 덧붙인 뒤 다른 문헌을 든다. (3)에서 2 보다 큰 지수로 근사되지 않는다는 것이 이 내용이다. 출처는 증명을 적지 않으며, (2)의 식과 상수, 그 증명은 이 항목이 쓴 것이다. 출처는 식 (13)이 자기 글의 식 (4)보다 보통은 더 셀 것이라고 하면서도 어떤 q 에서는 (4)가 더 세다고 적는다. 반례 'q = 2 와 q = 3 에서 두 어림의 크기' 는 (4)와 다른 어림을 가지고 같은 물음을 다룬다."
+    note: "출처는 모든 ε > 0 에 대하여 양의 상수 q(ε) 가 있어 q ≥ q(ε) 인 모든 p, q 에서 |e − p/q| > 1/q^{2+ε} 이라는 것이 잘 알려져 있다고 적고, 'This follows easily from the continued fraction expansion of e.' 라고 덧붙인 뒤 다른 문헌을 든다. (3)에서 2 보다 큰 지수로 근사되지 않는다는 것이 이 내용이다. 출처는 증명을 적지 않으며, (2)의 식과 상수, 그 증명은 이 항목이 쓴 것이다. 출처는 식 (13)이 자기 글의 식 (4)보다 보통은 더 셀 것이라고 하면서도 어떤 q 에서는 (4)가 더 세다고 적는다. 6절은 거의 모든 n 에서 급수의 n번째 부분합이 e 의 수렴분수가 아니라는 것을 다룬다. 반례 'q = 2 와 q = 3 에서 두 어림의 크기' 는 (4)와 다른 어림을 가지고 같은 물음을 다룬다."
   - ref: cohn-continued-fraction-of-e
-    loc: "2절 PROOF OF THE EXPANSION, Theorem 1 (PDF p.3)"
+    loc: "2절 PROOF OF THE EXPANSION, Theorem 1 (PDF p.3); 3절 MOTIVATION (PDF p.3–6)"
     checked: original
-    note: "이 항목이 쓰는 e 의 연분수 전개의 출처이다. 출처는 전개만 다루고 e 의 근사는 다루지 않는다."
+    note: "이 항목이 쓰는 e 의 연분수 전개의 출처이다. 3절은 e 의 급수의 파데 근사에 z = 1 을 넣으면 e 의 수렴분수가 나오는 것을 다룬다. (2)와 같은 오차의 아래 어림은 이 글이 다루는 것이 아니다."
   - ref: stein-elementary-number-theory
-    loc: "5.4절 The Continued Fraction of e 의 첫 문단 (p.107); 5.5절 Quadratic Irrationals 첫머리 (pp.110–111)"
+    loc: "5.3절, Example 5.3.4 (p.103); 5.4절 The Continued Fraction of e 의 첫 문단 (p.107), Table 5.1 (p.109); 5.5절 Quadratic Irrationals 첫머리 (pp.110–111), Theorem 5.5.5 (p.112)"
     checked: original
-    note: "5.4절 첫 문단은 오일러가 e 의 연분수가 무한하다는 것에서 e 가 무리수라는 증명을 얻었다고 적으며 (1)의 (ii)의 앞 절반이다. 5.5절 첫머리는 수의 연분수 전개가 어느 항부터 되풀이되는 것은 정확히 그 수가 이차 무리수일 때라고 적고, (1)의 (ii)의 뒤 절반은 이 정리를 e 에 쓴 것이다."
+    note: "5.4절 첫 문단은 오일러가 e 의 연분수가 무한하다는 것에서 e 가 무리수라는 증명을 얻었다고 적으며 (1)의 (ii)의 앞 절반이다. 5.5절 첫머리는 수의 연분수 전개가 어느 항부터 되풀이되는 것은 정확히 그 수가 이차 무리수일 때라고 적고, (1)의 (ii)의 뒤 절반은 이 정리(Theorem 5.5.5)를 e 에 쓴 것이다. 예시 'q = 1, 7, 71 에서의 거리' 와 반례 '로그를 뺀 아래 어림 c/q²' 의 분수 3/1, 19/7, 193/71, 2721/1001 은 Table 5.1 의 것이다. Example 5.3.4 는 87/32 와 e 의 거리 0.000468… 이 1/32² 보다 작다는 것을 확인한다."
+  - ref: oi-wiki-continued-fraction-pell
+    loc: "连分数, 用渐近分数逼近实数 소절, 정리(Dirichlet)와 증명 및 그 뒤 문단, continued-fraction.md:601–619"
+    checked: original
+    note: "출처는 무리수마다 |x − p/q| < 1/q² 인 기약분수가 무한히 많다는 것을 보이고, 지수 2 를 더 키울 수 없다고 적는다. (3)에서 μ ≤ 2 이면 e 가 지수 μ 로 근사된다는 쪽이 앞의 사실이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

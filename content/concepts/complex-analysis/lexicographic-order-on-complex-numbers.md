@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처의 정의 less_complex_lex 가 이 항목의 정의이고, less_eq_complex_lex 가 이 항목의 '같거나 앞선다' 이다. 출처는 설명 글에서 이 순서가 'of course not compatible with multiplication, but it is compatible with addition' 이라고 적는다. (1)과 (2)의 (i), (ii)는 출처가 전순서가 붙은 아벨군임을 밝히는 해석(:22–24)에, (2)의 (iii)은 두 합 보조정리(:30–55)에 해당한다. (2)의 (iii)에서 한 항을 떼어 내는 방법은 출처 :34–55 의 것과 같다."
   - ref: popescu-lindemann-weierstrass
-    loc: "3절, formula (3.4) 아래의 문단 (p.12), formula (3.17) 이 쓰이는 문단 (p.15–16)"
+    loc: "3절, formula (3.4) 아래의 문단 (p.12), formula (3.18) 뒤의 문단 (p.15–16)"
     checked: original
-    note: "출처는 (C, +) 의 사전식 순서에서 가장 큰 원소를 고르는 일을 두 곳에서 쓰고, 그 원소가 하나뿐이라는 것을 근거로 든다. (3)이 그 근거이다."
+    note: "출처는 (C, +) 의 사전식 순서에서 가장 큰 원소를 고르는 일을 두 곳에서 쓴다. 둘째 곳(p.15–16)은 그 원소가 하나뿐이라는 것을 수들이 서로 다르다는 데에서 얻는다고 적고, 첫째 곳(p.12)은 가장 큰 원소를 고른다고만 적는다. (3)이 그런 원소가 있고 하나뿐이라는 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

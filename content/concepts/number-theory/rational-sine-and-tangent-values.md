@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 다른 삼각함수의 결과를 sin θ = cos(π/2 − θ) 와 tan² θ = (1 − cos 2θ)/(1 + cos 2θ) 로 끌어낼 수 있다고 적는다. (1)과 (2)의 증명이 이 두 등식을 쓴다."
   - ref: keilthy-ni-ruairi-niven-theorem
-    loc: "2.1절, Remark 2.2, Theorem 2.4 (p.4)"
+    loc: "2.1절 Niven's Theorem and Existing Generalisations, Remark 2.2, Theorem 2.4 (p.4); 1절의 사인과 코사인의 값 (p.2), Figure 1 (p.3)"
     checked: original
-    note: "Remark 2.2 가 (1)을, Theorem 2.4 가 (2)를 말한다. Theorem 2.4 는 다른 문헌을 가리키고 증명을 적지 않는다."
+    note: "Remark 2.2 가 (1)을, Theorem 2.4 가 (2)를 말한다. Theorem 2.4 는 다른 문헌을 가리키고 증명을 적지 않는다. 예시 '(1)과 (2)의 값은 모두 나온다' 에 나오는 사인의 값 0, 1/2, 1 은 p.2 에 있다."
   - ref: mathlib4-transcendental-numbers
     loc: "niven_sin (NumberTheory_Niven.lean:123)"
     checked: original

@@ -11,7 +11,7 @@ requires: [rational-and-irrational-numbers, rational-numbers-field, arithmetic-o
 proof: full
 sources:
   - ref: milla-transcendence-of-pi
-    loc: "1절 첫머리의 연표 (p.2)"
+    loc: "번호 없는 절 Introduction and Historical Overview 의 연표 (p.2)"
     checked: original
     note: "역사와 맥락 절의 근거이다. 출처는 π 의 초월성을 증명하는 글이고 무리성은 연표에서 다룬다."
   - ref: mathlib4-transcendental-numbers

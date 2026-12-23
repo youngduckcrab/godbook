@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "21.1절 Extension Fields, Example 21.1 (p.260), Example 21.20 (p.266); 21.5절 Exercises, 연습문제 2 (e), 7 (p.276), 22 (p.277)"
+    loc: "21.1절 Extension Fields, Example 21.1 (p.260), Example 21.20 (p.266); 21.5절 Exercises, 연습문제 1 (b), (d) (p.275), 2 (e), 7 (p.276), 22 (p.277)"
     checked: original
-    note: "(1)의 √2 + √3 은 출처 Example 21.1 이 Q(√2 + √3) 안에 √2 와 √3 이 있음을 역수로 보이는 수이고, 두 제곱근의 합의 최소다항식을 구하는 것은 출처 Example 21.20 의 √3 + √5 와 같은 종류의 계산이다. (2)의 두 근호 √2, ∛2 를 붙인 체의 기저를 출처 연습문제 2 (e)가 묻는다. (3)은 출처 연습문제 7 의 cos 1° 가 대수적이라는 것(r = 1/180 의 경우)을 품는다."
+    note: "(1)의 √2 + √3 은 출처 Example 21.1 이 Q(√2 + √3) 안에 √2 와 √3 이 있음을 역수로 보이는 수이고, 두 제곱근의 합의 최소다항식을 구하는 것은 출처 Example 21.20 의 √3 + √5 와 같은 종류의 계산이다. (2)의 두 근호 √2, ∛2 를 붙인 체의 기저를 출처 연습문제 2 (e)가 묻는다. (3)은 출처 연습문제 7 의 cos 1° 가 대수적이라는 것(r = 1/180 의 경우)을 품는다. 연습문제 1 은 최소다항식을 구하라는 문제로, (b)의 ∛3 + √5 는 (2)와, (d)의 cos θ + i sin θ (θ = 2π/n)는 (3)의 증명에 쓰는 수와 같은 종류이다. 연습문제 22 는 Q(√3, √7) = Q(√3 + √7) 을 보이고 서로 다른 두 제곱근으로 넓히는 문제이다."
   - ref: chen-napkin
     loc: "Algebraic integers 장, Algebraic numbers and algebraic integers 절, alg-NT/numfield.tex:117–131"
     checked: original
@@ -26,6 +26,14 @@ sources:
     loc: "4.2절 Algebraic and transcendental elements, Examples 4.2.3 (i) (p.54); 4.3절, Examples 4.3.14 (i), Exercise 4.3.15 (p.63)"
     checked: original
     note: "1 의 n제곱근 e^{2πi/n} 이 대수적이라는 출처의 예가 (3)의 출발점이다. 출처 Examples 4.3.14 와 Exercise 4.3.15 는 Q(√2, √3) = Q(√2 + √3) 을 다룬다."
+  - ref: panraksa-et-al-niven-theorem
+    loc: "1절 Introduction, 코사인 값의 목록과 그 뒤 문장 (p.1), Theorem 4 (p.2)"
+    checked: original
+    note: "출처는 드무아브르의 공식으로 모든 유리수 r 에서 cos(rπ) 가 대수적 수임을 알 수 있다고 적는다((3)). 예시 'cos(π/4) 와 cos(π/3) 의 다항식' 의 두 값은 p.1 의 목록에 있다. Theorem 4 는 n > 2 이고 m, n 이 서로소일 때 cos(2πm/n) 의 차수가 φ(n)/2 라는 레머의 정리이다."
+  - ref: mathlib4-transcendental-numbers
+    loc: "isIntegral_two_mul_cos_rat_mul_pi (NumberTheory_Niven.lean:83), isAlgebraic_sin_rat_mul_pi (88), isAlgebraic_cos_rat_mul_pi (92), isAlgebraic_tan_rat_mul_pi (96)"
+    checked: original
+    note: "뒤의 세 정리가 (3)이다. 출처는 탄젠트를 조건 없이 진술한다. isIntegral_two_mul_cos_rat_mul_pi 는 유리수 r 에서 2 cos(rπ) 가 대수적 정수라는 정리로, 확인 질문 '2cos(rπ) 는 유리수 r 에서 대수적 정수인가?' 의 답이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
