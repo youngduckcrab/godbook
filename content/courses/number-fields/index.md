@@ -7,8 +7,7 @@ order: 48
 track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-2, number-theory-3, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, topology-intro, riemann-integral, series-and-power-series, complex-numbers, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, field-theory-2, ring-theory-2, modules-over-euclidean-domains, quadratic-number-fields, complex-linear-algebra, representation-theory-of-finite-groups, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, convexity-and-linear-programming, coding-theory, simplicial-homology-2, combinatorics-and-graphs, groebner-bases, analytic-number-theory-intro]
 status: in-progress
-planned_units:
-  - 가역원과 페르마 방정식
+planned_units: []
 ---
 
 이차 수체의 강의는 $\mathbb{Q}$에 $\sqrt{d}$ 하나를 붙인 체에서 정수환과 아이디얼, 류군, 가역원을 다루었습니다. 그러면 $\sqrt[3]{2}$를 붙인 체나 $1$의 $5$제곱근을 붙인 체에서는 어떻게 될까요? 이차 수체에서는 원소를 $a + b\sqrt{d}$로 적고 켤레를 한 번 취하면 많은 계산이 끝났지만, 차수가 커지면 그런 식을 쓸 수 없습니다. 이 강의는 식 대신 체를 $\mathbb{C}$에 넣는 여러 방법, 곧 매장을 써서 같은 이야기를 모든 수체에서 다시 세웁니다.
@@ -19,4 +18,4 @@ planned_units:
 
 내용은 David Wright 의 *Notes on the Theory of Algebraic Numbers*(출처 항목 `wright-theory-of-algebraic-numbers`), William Stein 의 *Algebraic Number Theory, a Computational Approach*(출처 항목 `stein-algebraic-number-theory`), Evan Chen 의 *An Infinitely Large Napkin*(출처 항목 `chen-napkin`)과 공개된 형식 증명을 함께 봅니다. 출처와 진술이나 증명이 다른 곳은 각 항목의 출처 메모에 적습니다.
 
-이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)를 쓰지 않습니다. 일반 데데킨트 정역과 분수 아이디얼, 수체 둘 사이의 상대 확대의 이론, 일반 원분체의 정수환, 류수 공식은 다루지 않습니다.
+이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)를 쓰지 않습니다. 일반 데데킨트 정역과 분수 아이디얼, 수체 둘 사이의 상대 확대의 이론, 일반 원분체의 정수환, 류수 공식, 페르마 방정식의 둘째 경우는 다루지 않습니다.
