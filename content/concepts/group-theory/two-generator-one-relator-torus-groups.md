@@ -11,9 +11,9 @@ summary: 생성원 a, b 와 관계 a^p = b^q 하나로 정한 군에서 두 거�
 requires: [prime-number, well-ordering-principle, greatest-common-divisor, bezout-identity, integers-modulo-n, group, group-basic-properties, power-in-a-group, laws-of-exponents, order-of-an-element, number-groups, subgroup, subgroup-examples, cyclic-subgroup, subgroup-generated-by-a-subset, group-homomorphism, group-isomorphism, normal-subgroup, quotient-group, first-isomorphism-theorem, external-direct-product, commutator-subgroup, symmetric-group, cycle-permutation, free-group, universal-property-of-free-groups, normal-closure, group-presentation, changing-a-presentation, presentations-of-abelian-group-examples, abelianization-of-a-presentation, free-product-of-groups, normal-form-in-free-products, matrix-over-a-ring, determinant-over-a-commutative-ring]
 sources:
   - ref: mustapha-torus-knot-group
-    loc: "3.2절의 첫 문단과 Proposition 3.2.1, p. 24; Proposition 3.2.2, p. 25; Proposition 3.2.3, pp. 25–26; Theorem 3.2.4, pp. 26–27"
+    loc: "3.2절의 첫 문단과 Proposition 3.2.1, p. 24; Proposition 3.2.2, p. 25; Proposition 3.2.3, pp. 25–26; Theorem 3.2.4, pp. 26–27; Example 3.3.4, p. 30"
     checked: original
-    note: "출처는 ⟨a, b | a^m = b^n⟩ 을 G_{m,n} 으로 쓰고, m 이나 n 이 1 이면 무한 순환군이라는 것(Prop 3.2.1), a^m 이 생성하는 부분군으로 나눈 몫군이 두 유한 순환군의 자유곱이라는 것(Prop 3.2.2), m, n > 1 이면 그 부분군이 중심이라는 것(Prop 3.2.3), 몫군의 아벨화의 크기 mn 과 위수가 유한한 원소의 최대 위수로 m, n 이 정해진다는 것(Thm 3.2.4)을 증명한다. (1)–(5)는 이 길을 따르고 자유곱의 사실을 이 사이트의 정규형 항목에서 가져왔다."
+    note: "출처는 ⟨a, b | a^m = b^n⟩ 을 G_{m,n} 으로 쓰고, m 이나 n 이 1 이면 무한 순환군이라는 것(Prop 3.2.1), a^m 이 생성하는 부분군으로 나눈 몫군이 두 유한 순환군의 자유곱이라는 것(Prop 3.2.2), m, n > 1 이면 그 부분군이 중심이라는 것(Prop 3.2.3), 몫군의 아벨화의 크기 mn 과 위수가 유한한 원소의 최대 위수로 m, n 이 정해진다는 것(Thm 3.2.4)을 증명한다. (1)–(5)는 이 길을 따르고 자유곱의 사실을 이 사이트의 정규형 항목에서 가져왔다. Example 3.3.4 는 세잎매듭의 군을 셈하며 ⟨a_1, a_2 | a_2a_1a_2 = a_1a_2a_1⟩ 에서 b = a_2a_1, a = a_1b 로 바꾸어 ⟨a, b | b^3 = a^2⟩ 을 얻는다. (7)의 동형과 같은 바꾸기이다."
   - ref: moller-fundamental-group-covering-spaces
     loc: "4.1절 Fundamental groups of knot and link complements 의 G_{mn} 에 관한 문단, p. 14"
     checked: original

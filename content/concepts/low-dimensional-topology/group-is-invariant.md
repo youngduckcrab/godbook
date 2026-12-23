@@ -11,9 +11,9 @@ requires: [set, function, function-composition, injective-surjective-bijective, 
 proof: full
 sources:
   - ref: goussarov-polyak-viro-virtual-knots
-    loc: "1.4, p. 5"
+    loc: "1.4, p. 5; 1.5, pp. 5–6"
     checked: original
-    note: "출처는 가우스 다이어그램의 군이 Figure 6 의 움직임에서 변하지 않는다는 것을 쉽게 확인할 수 있다고만 하고 확인을 적지 않는다. (1)의 셋째 문장이 이 주장이다. 이 항목은 움직임마다 표시를 고치지 않고, 모든 퀀들에서 정해지는 색칠의 맞대응을 켤레 퀀들에 써서 증명한다."
+    note: "출처는 가우스 다이어그램의 군이 Figure 6 의 움직임에서 변하지 않는다는 것을 쉽게 확인할 수 있다고만 하고 확인을 적지 않는다. (1)의 셋째 문장이 이 주장이다. 이 항목은 움직임마다 표시를 고치지 않고, 모든 퀀들에서 정해지는 색칠의 맞대응을 켤레 퀀들에 써서 증명한다. 1.5절은 가우스 다이어그램의 화살을 모두 뒤집고 부호는 그대로 두는 조작과 불변량을 이어서 하면 다른 불변량이 될 수 있다고 하고, 이 방법으로 얻는 군을 아래 군이라 부른다. (4)와 같은 생각이다. 이 항목의 D^× 는 부호도 바꾸므로 출처의 조작을 한 다이어그램의 거울상이고, (3)의 (i)에 의해 두 군은 동형이다."
   - ref: przytycki-3-coloring
     loc: "Lemma 3.8 (a), (c), p. 17"
     checked: original

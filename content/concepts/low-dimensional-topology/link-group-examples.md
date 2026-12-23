@@ -19,9 +19,17 @@ sources:
     checked: original
     note: "출처는 군이 ℤ 인 자명하지 않은 가상 매듭이 있다는 것과, 자명한 두 가상 다이어그램의 연결합이 자명하지 않을 수 있다는 것을 말한다. (3)은 가상 세잎매듭의 군이 ℤ 라는 것까지만 말하고 자명한지는 말하지 않는다. (5)는 군이 ℤ 인 두 다이어그램의 연결합의 군이 ℤ 가 아닐 수 있다는 것이다."
   - ref: mustapha-torus-knot-group
-    loc: "Example 3.3.4, p. 30"
+    loc: "Example 3.3.4, p. 30; Example 3.3.5, p. 31"
     checked: original
-    note: "출처는 세잎매듭의 군이 생성원 둘과 관계 a_2a_1a_2 = a_1a_2a_1 로 정한 군임을 비르팅거 표시에서 셈한다. (5)의 (i)에서 이 군이 다시 나온다."
+    note: "출처는 세잎매듭의 군이 생성원 둘과 관계 a_2a_1a_2 = a_1a_2a_1 로 정한 군임을 비르팅거 표시에서 셈한다. (5)의 (i)에서 이 군이 다시 나온다. Example 3.3.5 는 교차점이 다섯인 다른 매듭의 군을 생성원 둘과 관계 하나로 줄인다. (1)이 8자 매듭에서 하는 일과 같은 종류이다."
+  - ref: moller-fundamental-group-covering-spaces
+    loc: "4.1절 Fundamental groups of knot and link complements 의 첫 문단, p. 14"
+    checked: original
+    note: "출처는 공간에서 엮이지 않은 두 원의 여공간의 기본군이 ℤ ∗ ℤ 이고 엮인 두 원의 것이 ℤ × ℤ 이므로 두 여공간이 위상동형이 아니라고 적는다. (4)에서 교차점 없는 두 원과 호프 연환의 군을 견주는 것과 같은 예이다. 이 항목은 여공간을 쓰지 않는다."
+  - ref: boden-virtual-knot-groups
+    loc: "Example 5.3, p. 17"
+    checked: original
+    note: "출처는 두 군이 동형이 아니라는 것을 S₃ 으로 가는 표현이 하나는 18개, 다른 하나는 24개라는 것으로 보인다. (2)에서 유한군으로 가는 준동형의 개수로 군을 가르는 것과 같은 방법이다. 같은 예의 가상 매듭 4.41 은 군이 생성원 하나로 된 ⟨a⟩ 이다. (3)과 같은 현상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
