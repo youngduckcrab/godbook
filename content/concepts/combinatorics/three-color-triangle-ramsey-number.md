@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "p.2 의 기호로는 r(3; 3) 이다. p.6 은 색의 개수 q 에 대하여 상수 c, c′ 로 2^{c′q} ≤ r(3; q) ≤ c·q! 이라는 어림을 적는다. 이 항목은 q = 3 인 값 하나를 정한다. 상한은 '여러 색의 램지 정리'의 (2)에서 나오고, 하한의 세 조각은 (2)의 표로 직접 확인한다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "1.6 The Pigeonhole Principle, Example 1.6.8 뒤 문단, p.34"
+    loc: "1.6 The Pigeonhole Principle, Example 1.6.8 뒤 문단들, p.34"
     checked: original
-    note: "출처의 정의로는 R(3, 3, 3) 이다. 같은 문단은 하한을 보이는 방법을 설명한다. 원하는 색의 완전그래프가 없는 K_m 의 색칠을 하나 보이면 램지 수가 m 보다 크다. 이 항목의 (1)이 m = 16 인 그런 색칠이다."
+    note: "출처의 정의로는 R(3, 3, 3) 이다. 같은 쪽의 마지막 문단은 두 색의 R(i, j) 에 대하여, 원하는 색의 K_i 나 K_j 가 없는 K_m 의 색칠을 보이면 R(i, j) > m 이라고 설명한다. 이 항목의 (1)은 세 색에서 m = 16 인 그런 색칠이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

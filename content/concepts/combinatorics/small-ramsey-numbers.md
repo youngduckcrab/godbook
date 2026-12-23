@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "p.18 의 표가 R(3, 4) = 9, R(3, 5) = 14, R(4, 4) = 18 을 증명 없이 적는다. 출처는 이 값들을 컴퓨터의 도움으로 찾은 값이라고 적는다. 이 항목은 손으로 따라갈 수 있는 증명을 싣는다. R(3, 3) = 6 은 Proposition 2.3.1 과, 꼭짓점 다섯인 오각형 모양 그래프에 triangle 도 anti-triangle 도 없다는 Example 2.3.3 (c)에서 나온다. (2)의 n = 5 인 그래프는 그 오각형과 동형이다. R(4, 5) = 25 와 43 ≤ R(5, 5) ≤ 46 도 같은 쪽에 있다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "A First Taste of Ramsey Theory, source/ch_probmeth.ptx:22–38; Small Ramsey Numbers, source/s_ramsey_small.ptx:3"
+    loc: "A First Taste of Ramsey Theory, source/ch_probmeth.ptx:22–38; Small Ramsey Numbers, source/s_ramsey_small.ptx:3, 8–114 (표)"
     checked: original
-    note: "ch_probmeth.ptx 의 Lemma 와 37–38 이 R(3, 3) = 6 의 두 쪽을 보인다. s_ramsey_small.ptx:3 은 R(3, 3) = 6, R(4, 4) = 18 을 적고, 램지 수의 값을 정하는 것이 아주 어려운 문제로 보인다고 말한다."
+    note: "ch_probmeth.ptx 의 Lemma 와 37–38 이 R(3, 3) = 6 의 두 쪽을 보인다. s_ramsey_small.ptx:3 은 R(3, 3) = 6, R(4, 4) = 18 을 적고, 램지 수의 값을 정하는 것이 아주 어려운 문제로 보인다고 말한다. 같은 문단은 43 ≤ R(5, 5) ≤ 49 라고 적는다. 37–57 의 표의 행에 R(3, 4) = 9, R(3, 5) = 14, R(4, 5) = 25 가 증명 없이 있다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "1.6 The Pigeonhole Principle, Example 1.6.8 과 Figure 1.6.1, p.33–34; Exercises 1.6 의 9번, 10번, p.35"
+    loc: "1.6 The Pigeonhole Principle, Example 1.6.8 과 Figure 1.6.1, p.33–34; Exercises 1.6 의 8–10번, p.35"
     checked: original
-    note: "Example 1.6.8 과 Figure 1.6.1 이 R(3, 3) = 6 의 두 쪽이다. 9번과 10번은 8 < R(3, 4) ≤ 10 과 R(3, 4) = 9 를 보이라고 한다. (2)의 n = 8 인 그래프가 8 < R(3, 4) 를 보이는 그래프이다. 출처에는 풀이가 없다."
+    note: "Example 1.6.8 과 Figure 1.6.1 이 R(3, 3) = 6 의 두 쪽이다. 8번은 단색 삼각형이 없게 두 색으로 칠한 K_5 에서 두 색의 변이 저마다 변 다섯인 사이클을 이룬다는 것을 보이라고 한다. (2)의 n = 5 인 그래프와 그 여그래프가 그런 두 사이클이다. 9번과 10번은 8 < R(3, 4) ≤ 10 과 R(3, 4) = 9 를 보이라고 한다. (2)의 n = 8 인 그래프가 8 < R(3, 4) 를 보이는 그래프이다. 출처에는 풀이가 없다."
   - ref: conlon-fox-sudakov-graph-ramsey-theory
     loc: "3.1 Induced Ramsey numbers, Paley graph 를 정의하는 문단, p.21"
     checked: original

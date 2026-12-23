@@ -17,15 +17,15 @@ sources:
   - ref: conlon-fox-sudakov-graph-ramsey-theory
     loc: "1 Introduction, p.2; 2.1 Complete graphs, p.3–4"
     checked: original
-    note: "p.2 는 r(s, t) 를 K_N 의 변의 모든 빨강·파랑 색칠에 빨간 K_s 나 파란 K_t 가 있는 가장 작은 N 으로 정의한다. (5)의 꼴이다. p.3 은 r(s, t) ≤ r(s, t − 1) + r(s − 1, t) 를 'simple inequality' 라 부르며 증명한다. 색칠을 r(s, t) − 1 개의 꼭짓점 위에 잡고 빨간 차수가 많아야 r(s − 1, t) − 1, 파란 차수가 많아야 r(s, t − 1) − 1 임을 보인다. (4)의 (i)이 이 어림이고 (ii)가 이 부등식이다. p.2 는 이항계수 상한을 처음 얻은 것이 Erdős 와 Szekeres 라고 적는다."
+    note: "p.2 는 r(s, t) 를 K_N 의 변의 모든 빨강·파랑 색칠에 빨간 K_s 나 파란 K_t 가 있는 가장 작은 N 으로 정의한다. (5)의 꼴이다. p.3 은 r(s, t) ≤ r(s, t − 1) + r(s − 1, t) 를 'simple inequality' 라 부르며 증명한다. 색칠을 r(s, t) − 1 개의 꼭짓점 위에 잡고 빨간 차수가 많아야 r(s − 1, t) − 1, 파란 차수가 많아야 r(s, t − 1) − 1 임을 보인다. (4)의 (i)이 이 어림이고 (ii)가 이 부등식이다. p.2 는 Erdős 와 Szekeres 가 램지 수의 'reasonable estimate' 를 처음 주었다고 말하고, 두 사람이 증명한 것으로 이항계수 상한을 적는다."
   - ref: grinberg-introduction-to-graph-theory
     loc: "2.3 A first fact: The Ramsey number R(3, 3) = 6, Proposition 2.3.1 과 증명, p.14–17; Proposition 2.3.5 와 뒤 문단, p.18–19"
     checked: original
-    note: "Proposition 2.3.1 은 꼭짓점이 6개 이상인 경우이고 증명은 한 꼭짓점의 이웃이 셋 이상인 경우와 그렇지 않은 경우로 나눈다. p.18 은 R(r, s) = R(s, r) 이 'easy to see' 라 하고, 정의에 앞서 이항계수의 자리에 올 수 있는 가장 작은 수를 R(r, s) 라 한다. p.18 의 괄호 안 문장은 s ≥ 2 에서 R(2, s) = s + 1 이라고 적는데, 같은 쪽의 Proposition 2.3.5 에 r = 2 를 넣으면 C(s, 1) = s 이므로 R(2, s) ≤ s 이다. 이 항목 (3)의 R(2, t) = t 가 맞는 값이다. 뒤 문단은 그래프를 두 색으로 칠한 완전그래프로 바꾸어 읽는 것을 설명한다((5))."
+    note: "Proposition 2.3.1 은 꼭짓점이 6개 이상인 경우이고 증명은 한 꼭짓점의 이웃이 셋 이상인 경우와 그렇지 않은 경우로 나눈다. p.18 은 Proposition 2.3.5 의 이항계수 자리에 올 수 있는 가장 작은 수를 R(r, s) 라 정의하고, 모든 r 과 s 에서 R(r, s) = R(s, r) 이 'easy to see' 라 한다((3)의 (i)). 같은 자리의 괄호 안 문장은 R(1, s) = 1 과, s ≥ 2 에서 R(2, s) = s + 1 을 적는데, Proposition 2.3.5 에 r = 2 를 넣으면 C(s, 1) = s 이므로 R(2, s) ≤ s 이다. 이 항목은 (3)의 (ii)에서 R(1, t) = 1 과 R(2, t) = t 를 증명한다. 뒤 문단은 그래프를 두 색으로 칠한 완전그래프로 바꾸어 읽는 것을 설명한다((5))."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "1.6 The Pigeonhole Principle, Example 1.6.8 뒤 문단, p.34"
+    loc: "1.6 The Pigeonhole Principle, Example 1.6.8, p.33–34 와 뒤 문단, p.34"
     checked: original
-    note: "출처는 R(i, j) 를 K_n 의 변을 두 색 C_1, C_2 로 칠할 때 색 C_1 의 K_i 나 색 C_2 의 K_j 가 있는 가장 작은 n 으로 정의하고, 그런 n 이 있다는 것은 Ramsey 가 증명했다고만 적는다."
+    note: "출처는 R(i, j) 를 K_n 의 변을 두 색 C_1, C_2 로 칠할 때 색 C_1 의 K_i 나 색 C_2 의 K_j 가 있는 가장 작은 n 으로 정의하고, 그런 n 이 있다는 것은 Ramsey 가 증명했다고만 적는다. Example 1.6.8 은 꼭짓점 여섯인 경우를 한 꼭짓점에서 나가는 다섯 변에 비둘기집 원리를 써서 보이고, 꼭짓점 다섯인 색칠을 그림으로 준다. 예시 '점화식으로 얻는 R(3, 3) 의 상한'과 같은 값이다."
   - ref: afp-ramsey-and-random-graphs
     loc: "thys/Ramsey_Bounds/Ramsey_Bounds.thy:263–266, 305–309, 325–345, 364–396, 502–507"
     checked: original

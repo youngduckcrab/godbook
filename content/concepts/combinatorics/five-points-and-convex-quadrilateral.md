@@ -17,7 +17,7 @@ sources:
   - ref: moshkovitz-shapira-erdos-szekeres
     loc: "1.1 Some historical background, p.2"
     checked: original
-    note: "볼록 위치에 있는 n 점을 보장하는 유한한 개수가 있다는 사실이 'Happy Ending Theorem' 이라는 이름을 얻었다고 적는다. 별칭 '해피 엔딩 문제' 는 이것을 옮긴 것이다."
+    note: "볼록 위치에 있는 n 점을 보장하는 유한한 개수가 있다는 사실이 'Happy Ending Theorem' 이라는 이름을 얻었다고 적는다. 별칭 '해피 엔딩 문제' 는 이 이름에서 온 것이다. 이 항목은 n = 4 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

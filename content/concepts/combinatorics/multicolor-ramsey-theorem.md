@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "p.2 는 q ≥ 2 와 아무 k-uniform hypergraph H_1, …, H_q 에 대하여 q 가지 색의 모든 색칠에 어떤 i 의 i 번째 색으로 칠해진 H_i 가 있게 되는 가장 작은 자연수를 램지 수로 정의한다. k = 2 이고 H_i 가 꼭짓점 s_i 개의 완전그래프인 경우가 (1)이다. p.6 은 r(t; q) ≤ q^{qt} 를 Erdős–Szekeres 의 논법을 넓혀 얻는다고 적고, t = 3 에서 상수 c, c′ 에 대하여 2^{c′q} ≤ r(3; q) ≤ c·q! 이며 c ≤ e 라고 적는다. (3)의 상한은 c 자리에 e 보다 큰 3 을 둔 것이다."
   - ref: gasarch-termination-and-ramsey
-    loc: "부록 C, Notation C.7, p.37; Theorem C.11, p.40"
+    loc: "부록 C, Notation C.7, p.36–37; Theorem C.11, p.40; Theorem C.13, p.42; Theorem C.17, p.44"
     checked: original
-    note: "Theorem C.11 은 모든 c 와 m 에 대하여 R_c(m) 이 있다는 것이고, 증명은 'an easy exercise' 로 남긴다. 출처는 두 색의 경우(Theorem C.10)를 무한 램지 정리에서 이끌어 낸다. 이 항목은 두 색의 램지 수에서 색을 합치는 귀납법으로 증명한다."
+    note: "Theorem C.11 은 모든 c 와 m 에 대하여 R_c(m) 이 있다는 것이고, 증명은 'an easy exercise' 로 남긴다. 출처는 두 색의 경우(Theorem C.10)를 무한 램지 정리에서 이끌어 낸다. 이 항목은 두 색의 램지 수에서 색을 합치는 귀납법으로 증명한다. Theorem C.13 은 상한 R_c(m) ≤ c^{cm−c+1} 을, Theorem C.17 은 색마다 크기가 다른 R_c(a_1, …, a_c) 의 상한을 진술하고 역시 증명을 'an easy exercise' 로 남긴다. (1)의 (iii)은 상한을 식으로 풀지 않고 램지 수 사이의 부등식으로 둔다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "1.6 The Pigeonhole Principle, Example 1.6.8 뒤 문단, p.34"
     checked: original

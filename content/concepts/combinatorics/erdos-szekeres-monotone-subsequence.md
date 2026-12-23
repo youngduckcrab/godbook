@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Theorem 은 (1)과 같은 진술이고 길이가 정확히 mn + 1 이며 m, n 이 0 이어도 된다. 출처의 증명은 한 항에서 시작하는 증가 부분열의 최대 길이와 그 항에서 끝나는 감소 부분열의 최대 길이를 짝지어 비둘기집 원리를 쓴다(출처의 말로는 'the first term' 과 'the last term'). 이 항목은 둘 다 그 항에서 끝나는 부분열로 잰다. s_basics_exact.ptx:6–7 은 이 정리를 'exact' 한 결과의 예로 들며, 길이 mn 인 열을 연속한 정수 n 개씩의 토막 m 개로 만든다. 토막 안에서는 감소하고 토막끼리는 증가하는 열이어서 (3)의 열과 방향이 반대이다. 출처가 적은 토막의 식 {j + (m − 1)i : 1 ≤ j ≤ n} 은 m = 2, n = 3 이면 두 토막이 겹친다."
   - ref: gasarch-termination-and-ramsey
-    loc: "D.1 A Common Math Competition Problem, p.46–47"
+    loc: "부록 D.1 A Common Math Competition Problem, p.46–47; D.2 View in terms of Colorings, p.47; D.3 The Transitive Ramsey Theorem, Theorem D.4, p.47–48"
     checked: original
-    note: "서로 다른 실수 2014 개의 열에 길이 45 인 단조 부분열이 있다는 문제의 풀이로, 항에서 끝나는 가장 긴 증가 부분열과 감소 부분열의 길이를 짝짓는다. (1)의 m = n = 44 인 경우이고 증명의 길이 같다. 이어서 길이가 45 인 토막 45 개로 만든 열을 들고, p.46–47 은 길이가 (k − 1)² + 1 일 때와 (k − 1)² 일 때의 두 결과를 증명 없이 적는다. p.47 의 D.2 는 쌍 {i, j} 를 두 색으로 칠해 보는 관점을 적는다. 직관의 마지막 문단이 그것이다."
+    note: "서로 다른 실수 2014 개의 열에 길이 45 인 단조 부분열이 있다는 문제의 풀이로, 항에서 끝나는 가장 긴 증가 부분열과 감소 부분열의 길이를 짝짓는다. (1)의 m = n = 44 인 경우이고 증명의 길이 같다. 이어서 길이가 45 인 토막 45 개로 만든 열을 들고, p.46–47 은 길이가 (k − 1)² + 1 일 때와 (k − 1)² 일 때의 두 결과를 증명 없이 적는다. p.47 의 D.2 는 쌍 {i, j} 를 두 색으로 칠해 보는 관점을 적는다. 직관의 마지막 문단이 그것이다. Theorem D.4 는 {i, j} 와 {j, k} 의 색이 같으면 {i, k} 도 그 색인 c 가지 색의 색칠로 이 정리를 넓히고, 색마다 그 점에서 끝나는 가장 긴 길이를 이름표로 쓰는 같은 방법으로 증명한다."
   - ref: mathlib4-ramsey-and-extremal
     loc: "AscendingDescendingSequences.lean:15–23(머리말), 39–73(끝나는 부분열의 길이), 84, 110, 118–125, 142(erdos_szekeres)"
     checked: original
@@ -25,7 +25,7 @@ sources:
   - ref: moshkovitz-shapira-erdos-szekeres
     loc: "1.1 Some historical background, p.1–2"
     checked: original
-    note: "p.2 가 길이 a 인 증가 부분열이나 길이 b 인 감소 부분열을 갖게 하는 가장 작은 길이 f(a, b) 를 정하고, 항에서 끝나는 두 길이를 붙이는 증명을 Seidenberg 의 것이라고 적으며, f(a, b) ≤ (a − 1)(b − 1) + 1 과 이 상한이 정확하다는 것을 적는다. a = m + 1, b = n + 1 이면 (1)과 (3)이다. 역사 절의 말은 모두 이 두 쪽에서 왔다."
+    note: "p.2 가 서로 다른 실수의 열에서 길이 a 인 증가 부분열이나 길이 b 인 감소 부분열을 갖게 하는 가장 작은 길이 f(a, b) 를 정하고, 항에서 끝나는 두 길이를 붙이는 증명을 Seidenberg 의 것이라고 적으며, f(a, b) ≤ (a − 1)(b − 1) + 1 과 이 상한이 정확하다는 것을 적는다. a = m + 1, b = n + 1 이면 (1)과 (3)이다. 역사 절의 말은 모두 이 두 쪽에서 왔다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

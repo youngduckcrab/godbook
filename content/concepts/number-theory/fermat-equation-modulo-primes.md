@@ -13,7 +13,7 @@ sources:
   - ref: gasarch-schur-and-primes
     loc: "2. Preliminaries, Lemma 2.1, p. 3; 3. General Theorem, Theorem 3.1 의 증명, p. 4–5"
     checked: original
-    note: "슈어 정리의 진술이 Lemma 2.1 이다. Theorem 3.1 의 증명은 정수를 소인수의 지수를 n 으로 나눈 나머지로 칠하고 슈어 정리를 써서 공통 인수를 지운다. 이 항목의 증명은 소인수의 지수 대신 원시근의 지수를 쓰는 같은 발상이고, 다루는 정리는 다르다. 출처는 그 길로 소수가 무한히 많다는 것을 얻는다."
+    note: "슈어 정리의 진술이 Lemma 2.1 이다. Theorem 3.1 의 증명은 정수를 소인수의 지수를 n 으로 나눈 나머지로 칠하고 슈어 정리로 x + y = z 를 얻은 뒤, 세 수에 같은 수를 곱해 저마다 가역원과 n제곱의 곱으로 만든다. 이 항목은 곱하는 대신 공통 인수 g^i 를 지운다. 이 항목의 증명은 소인수의 지수 대신 원시근의 지수를 쓰는 같은 발상이고, 다루는 정리는 다르다. 출처는 그 길로 소수가 무한히 많다는 것을 얻는다."
   - ref: dinasso-luperi-baglini-rado-theorem
     loc: "1절 Theorem 1.3 앞 문단, p. 2; References [12], p. 11"
     checked: original

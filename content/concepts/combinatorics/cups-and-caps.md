@@ -11,9 +11,9 @@ requires: [disjoint-union-count, prime-number, well-ordering-principle, mathemat
 proof: full
 sources:
   - ref: suk-erdos-szekeres-convex-polygon
-    loc: "2 Notation and tools, Theorem 2.2 와 그 앞 문단, p.2"
+    loc: "2 Notation and tools, Theorem 2.2 와 그 앞 문단, Theorem 2.3, p.2"
     checked: original
-    note: "Theorem 2.2 는 일반 위치의 점이 k-컵이나 ℓ-캡을 갖게 하는 가장 작은 개수 f(k, ℓ) 이 C(k + ℓ − 4, k − 2) + 1 과 같다는 진술이고, 출처는 증명을 싣지 않고 1935년 논문을 가리킨다. (5)는 그 가운데 상한이다. 출처는 컵과 캡을 볼록 위치에 있고 볼록 껍질이 한쪽에서 한 변으로 막힌 집합으로 정하며, 점마다 나머지 점이 모두 위(아래)에 놓이는 직선이 있다는 말로 바꾸어 적는다. 이 항목은 이웃한 기울기로 정하고, 출처의 직선 조건과 같은 말임을 (3)에서 증명한다."
+    note: "Theorem 2.2 는 일반 위치의 점이 k-컵이나 ℓ-캡을 갖게 하는 가장 작은 개수 f(k, ℓ) 이 C(k + ℓ − 4, k − 2) + 1 과 같다는 진술이고, 출처는 증명을 싣지 않고 1935년 논문을 가리킨다. (5)는 그 가운데 상한이다. 출처는 컵과 캡을 볼록 위치에 있고 볼록 껍질이 한쪽에서 한 변으로 막힌 집합으로 정하며, 점마다 나머지 점이 모두 위(아래)에 놓이는 직선이 있다는 말로 바꾸어 적는다. 이 항목은 이웃한 기울기로 정하고, 출처의 직선 조건과 같은 말임을 (3)에서 증명한다. Theorem 2.3 은 Theorem 2.2 를 {1, …, N} 의 세 원소 부분집합의 추이적인 두 색 색칠로 바꾸어 적은 것이다."
   - ref: moshkovitz-shapira-erdos-szekeres
     loc: "1.1 Some historical background, p.2; 1.3 Erdős-Szekeres generalized, (5)와 그 뒤 문단, p.4–5; 2.1 A new proof of the Erdős-Szekeres Theorem, p.8"
     checked: original

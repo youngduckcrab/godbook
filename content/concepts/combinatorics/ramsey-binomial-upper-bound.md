@@ -17,11 +17,11 @@ sources:
   - ref: conlon-fox-sudakov-graph-ramsey-theory
     loc: "1 Introduction, p.2; 2.1 Complete graphs, p.3–4"
     checked: original
-    note: "p.2 와 p.3 이 r(s, t) ≤ C(s + t − 2, s − 1) 을 Erdős–Szekeres bound 라 부른다. p.3 은 이 상한의 증명이 r(s, t) ≤ r(s, t − 1) + r(s − 1, t) 에 기댄다고 적고 그 부등식을 증명한다. p.2 는 s 를 고정하면 r(s, t) ≤ t^{s−1} 이라고도 적는다. (3)은 s = 3 에서 이항계수를 그대로 계산한 것이다."
+    note: "p.2 는 r(s, t) ≤ C(s + t − 2, s − 1) 을 Erdős 와 Szekeres 가 증명한 상한으로 적고, p.3 은 이것을 Erdős–Szekeres bound 라 부른다. 두 쪽 모두 s = t 이면 r(t) = O(4^t/√t) 가 나온다고 적는다. (2)는 같은 대입에서 √t 를 버리고 상수를 밝힌 꼴이다. p.3 은 이 상한의 증명이 r(s, t) ≤ r(s, t − 1) + r(s − 1, t) 에 기댄다고 적고 그 부등식을 증명한다. p.2 는 s 를 고정하면 r(s, t) ≤ t^{s−1} 이라고도 적는다. (3)은 s = 3 에서 이항계수를 그대로 계산한 것이다."
   - ref: grinberg-introduction-to-graph-theory
-    loc: "2.3 A first fact: The Ramsey number R(3, 3) = 6, Proposition 2.3.5 와 뒤 문단, p.18"
+    loc: "2.3 A first fact: The Ramsey number R(3, 3) = 6, Proposition 2.3.5 와 그 앞뒤 문단, p.17–18"
     checked: original
-    note: "Proposition 2.3.5 는 꼭짓점이 C(r + s − 2, r − 1) 개 이상이면 서로 인접한 r 개나 서로 인접하지 않은 s 개가 있다는 것이고, 증명은 다른 책에 맡긴다. 뒤 문단은 r = s = 3 에서는 이 수를 줄일 수 없지만 r = s = 4 에서는 20 대신 18 이 가장 좋은 값이라고 적는다. 반례 '상한이 참값과 다른 경우'의 R(4, 4) 가 그것이다."
+    note: "Proposition 2.3.5 는 꼭짓점이 C(r + s − 2, r − 1) 개 이상이면 서로 인접한 r 개나 서로 인접하지 않은 s 개가 있다는 것이고, 증명은 p.17 끝에서 다른 책에 맡긴다. 뒤 문단은 r = s = 3 에서는 이 수를 줄일 수 없지만 r = s = 4 에서는 20 대신 18 이 가장 좋은 값이라고 적고, 그 아래 표에 R(3, 4) = 9 를 적는다. 반례 '상한이 참값과 다른 경우'의 두 값이 그것이다."
   - ref: afp-ramsey-and-random-graphs
     loc: "thys/Ramsey_Bounds/Ramsey_Bounds.thy:510–537, 542–549"
     checked: original

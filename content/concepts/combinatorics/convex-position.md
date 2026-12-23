@@ -10,13 +10,13 @@ summary: "평면의 유한집합이 일반 위치라는 것은 서로 다른 세
 requires: [finite-set, number-of-elements-is-unique, image-of-finite-set, subset-of-finite-set, real-number-arithmetic, order-properties-of-reals, real-function-space, linear-map, half-space, convex-hull-of-a-set, extreme-point, sum-over-a-finite-set, sum-over-a-finite-set-in-an-abelian-group, number-of-subsets-of-given-size, binomial-coefficient]
 sources:
   - ref: suk-erdos-szekeres-convex-polygon
-    loc: "1 Introduction 과 각주 1, p.1"
+    loc: "1 Introduction 과 각주 1, p.1; 2 Notation and tools, Lemma 2.1, p.2"
     checked: original
-    note: "각주 1 이 일반 위치를 'No three of the points are on a line' 로, 본문이 볼록 위치를 볼록 n각형의 꼭짓점이라는 말로 설명한다. 이 항목은 볼록 위치를 볼록 껍질의 극점으로 정한다. (1)–(7)은 출처에 진술로 나오지 않는 바탕 사실이고 증명은 이 사이트가 썼다."
+    note: "각주 1 이 일반 위치를 'No three of the points are on a line' 로, 본문이 볼록 위치를 볼록 n각형의 꼭짓점이라는 말로 설명한다. 이 항목은 볼록 위치를 볼록 껍질의 극점으로 정한다. (1)–(7)은 출처에 진술로 나오지 않는 바탕 사실이고 증명은 이 사이트가 썼다. Lemma 2.1 은 일반 위치에 있는 유한집합에서 원소가 넷인 부분집합이 모두 볼록 위치에 있으면 전체도 볼록 위치에 있다는 것이다. (3)의 볼록 위치에 관한 말과 방향이 거꾸로인 사실이고, 이 항목은 싣지 않는다."
   - ref: moshkovitz-shapira-erdos-szekeres
     loc: "1.1 Some historical background, p.2"
     checked: original
-    note: "'points in the plane in general position' 과 'points in convex position' 이라는 말을 정의 없이 쓴다."
+    note: "'points in the plane in general position' 과 'points in convex position' 이라는 말을 정의 없이 쓴다. 첫째 좌표가 모두 다른 점에 관한 정리에서 일반 위치의 점에 관한 진술이 나온다고 적고 그 사이의 단계는 적지 않는다. (6)과 (7)이 그 단계에 쓰이는 사실이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -22,9 +22,9 @@ sources:
     checked: original
     note: "Definition 7.1.1 은 다중그래프에서 어느 두 원소도 인접하지 않은 집합을 independent set 이라 하고, 뒤 문장은 'two elements' 가 서로 다른 두 원소만을 뜻하지 않는다고 적는다(출처의 그래프에는 고리가 있을 수 있다). 이 사이트의 그래프에서는 한 꼭짓점이 자신과 인접하지 않으므로 두 읽기가 같다. Definition 2.3.2 는 크기 3 인 두 집합을 triangle 과 anti-triangle 이라 부른다. Exercise 2.13 은 여그래프를 (V, P_2(V) ∖ E) 로 정의한다. Remark 7.1.3 은 올바른 색칠이라는 것이 색마다의 꼭짓점 집합이 independent set 이라는 것과 같다고 적는다. (5)의 증명이 쓰는 사실이다."
   - ref: gasarch-termination-and-ramsey
-    loc: "부록 C, Definition C.2, p.36; Notation C.7, p.37"
+    loc: "부록 C.1, p.35; C.2 Notation, Definition C.2, p.36; Notation C.7, p.36–37"
     checked: original
-    note: "출처는 변을 색칠한 완전그래프에서 안의 모든 변의 색이 같은 꼭짓점 집합을 homogeneous 라 부른다. 이름 '동질'은 이 말을 옮긴 것이다. Notation C.7 은 색칠을 원소 2개인 부분집합 전체의 집합 위의 함수로 적는데, 이 항목의 '쌍의 색칠'과 같다."
+    note: "출처는 변을 색칠한 완전그래프에서 안의 모든 변의 색이 같은 꼭짓점 집합을 homogeneous 라 부른다. 이름 '동질'은 이 말을 옮긴 것이다. Notation C.7 은 색칠을 원소 2개인 부분집합 전체의 집합 위의 함수로 적는데, 이 항목의 '쌍의 색칠'과 같다. C.1 은 다섯 사람 A, B, C, D, E 가운데 (A, B), (B, C), (C, D), (D, E), (E, A) 만 서로 아는 경우에 세 사람짜리 homogenous set 이 없다는 확인을 독자에게 맡긴다. 예시 '꼭짓점 다섯인 사이클 모양 그래프'와 같은 그래프이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

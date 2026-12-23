@@ -13,15 +13,15 @@ sources:
   - ref: keller-trotter-applied-combinatorics
     loc: "Ramsey's Theorem, source/s_ramsey_theorem.ptx:11–17 (thm_genramsey), 19 (증명에 관한 문단)"
     checked: original
-    note: "출처의 정리는 색마다 크기 h_1, …, h_r 을 따로 정한 꼴이고, 이 항목의 (2)에 해당한다. 출처의 s 가 이 항목의 k 이고 출처의 h_i 가 이 항목의 s_i 이다. 출처는 R(s : h_1, …, h_r) 이 있다고 진술하면서 조건을 'n ≥ n_0' 로 적고 n_0 이 무엇인지는 적지 않으며, h_i ≥ s 라는 조건의 첨자 범위를 i = 1, 2, …, s 로 적었다. 색이 r 개이므로 이 범위는 1, …, r 로 읽어야 뜻이 맞는다. 19행은 증명을 싣지 않는다고 밝히고, s = 1 이면 비둘기집 원리이고 r 과 s 에 대한 이중 귀납이 필요하다고 적는다. 이 항목은 그 귀납 대신 무한 램지 정리와 콤팩트성으로 증명한다."
+    note: "출처의 정리는 색마다 크기 h_1, …, h_r 을 따로 정한 꼴이고, 이 항목의 (2)에 해당한다. 출처의 s 가 이 항목의 k 이고 출처의 h_i 가 이 항목의 s_i 이다. 출처는 R(s : h_1, …, h_r) 이 있다고 진술하면서 조건을 'n ≥ n_0' 로 적고 n_0 이 무엇인지는 적지 않으며, h_i ≥ s 라는 조건의 첨자 범위를 i = 1, 2, …, s 로 적었다. 색이 r 개이므로 이 범위는 1, …, r 로 읽어야 뜻이 맞는다. 19행은 증명을 싣지 않는다고 밝히고, s = 1 이면 비둘기집 원리이고 s = r = 2 이면 그래프의 램지 정리이며, 일반의 경우에는 r 과 s 에 대한 이중 귀납이 필요하다고 적는다. 이 항목은 그 귀납 대신 무한 램지 정리와 콤팩트성으로 증명한다."
   - ref: gasarch-termination-and-ramsey
     loc: "부록 C.4 Proof of the Finite Ramsey Theorem from the Infinite Ramsey Theorem, Theorem C.10, p.38–40; Theorem C.11, p.40"
     checked: original
     note: "증명의 길이다. 출처는 k = 2 이고 두 색인 경우를, 한 색인 s 개의 원소가 없는 유한한 색칠들에서 자연수의 쌍 전체의 색칠을 만들어 무한 램지 정리와 어긋남을 보이는 방법으로 증명한다. 이 항목은 색칠을 만드는 부분을 유한 색칠의 콤팩트성으로 옮겨 인용한다. 여러 색의 Theorem C.11 은 출처가 'an easy exercise' 로 남긴다."
   - ref: conlon-fox-sudakov-graph-ramsey-theory
-    loc: "1 Introduction, p.2; 2.2 Complete hypergraphs, Theorem 2.5, p.7"
+    loc: "1 Introduction, p.2; 2.2 Complete hypergraphs, Theorem 2.5, p.7; 3.6 Monochromatic cliques with additional structure, p.36"
     checked: original
-    note: "p.2 는 색이 둘 이상이고 색마다 찾을 모양을 따로 정한 일반 꼴로 램지 정리를 진술한다. 그 모양이 원소 s_i 개의 집합의 k 원소 부분집합 전체인 경우가 이 항목의 (2)이다. p.7 의 Theorem 2.5 는 두 색일 때 k 의 램지 수를 k − 1 의 램지 수로 어림하는 부등식이다. 이 항목은 N 의 크기를 어림하지 않는다."
+    note: "p.2 는 색이 둘 이상이고 색마다 찾을 모양을 따로 정한 일반 꼴로 램지 정리를 진술한다. 그 모양이 원소 s_i 개의 집합의 k 원소 부분집합 전체인 경우가 이 항목의 (2)이다. p.7 의 Theorem 2.5 는 두 색일 때 k 의 램지 수를 k − 1 의 램지 수로 어림하는 부등식이다. 이 항목은 N 의 크기를 어림하지 않는다. p.36 은 찾은 집합의 크기가 그 가장 작은 원소 이상이기를 더 요구하는 Paris–Harrington 정리를 적고, 콤팩트성 논법에서 쉽게 나온다고 말한다. 이 항목은 그 정리를 다루지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

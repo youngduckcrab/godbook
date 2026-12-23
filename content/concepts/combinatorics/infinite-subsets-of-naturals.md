@@ -11,7 +11,7 @@ requires: [set, subset, set-operations, power-set, function, function-compositio
 proof: full
 sources:
   - ref: gasarch-termination-and-ramsey
-    loc: "6절, Definition 6.2, p.9; 부록 C, Notation C.7, p.37; Theorem C.8 의 증명, p.37–38"
+    loc: "6절, Definition 6.2, p.9; 부록 C, Notation C.7, p.36–37; Theorem C.8 의 증명, p.37–38"
     checked: original
     note: "Definition 6.2 는 꼭짓점이 유한 개이거나 ℕ 인 완전그래프의 변을 유한 개의 색으로 칠할 때, 안의 변이 모두 한 색인 꼭짓점의 집합을 homogeneous 라 한다. 이 항목의 '색 j 로 동질'은 이것을 원소가 k 개인 부분집합의 색칠로 넓히고 색 j 를 밝혀 적은 것이다. Notation C.7 은 집합 A 의 서로 다른 두 원소로 된 쌍 전체의 집합에 기호를 준다. Theorem C.8 의 증명은 무한집합의 가장 작은 수를 차례로 잡고, 두 색 가운데 무한히 자주 나오는 색을 쓴다. (4)와 (6)이 그 두 단계에 해당한다."
 status: reviewed

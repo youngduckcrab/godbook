@@ -21,7 +21,7 @@ sources:
   - ref: grinberg-introduction-to-graph-theory
     loc: "2.3 A first fact: The Ramsey number R(3, 3) = 6, Proposition 2.3.5 뒤의 표, p.18; Proposition 2.4.3, p.20"
     checked: original
-    note: "p.18 의 표에 R(3, 4) = 9 와 R(4, 5) = 25 가 있고, 컴퓨터의 도움으로 찾은 값들이라고 적는다. 확인 질문의 R(4, 5) ≤ 31 은 이 값보다 큰 상한이다. Proposition 2.4.3 은 이 증명이 쓰는 악수 보조정리이다."
+    note: "p.18 의 표에 R(3, 4) = 9, R(3, 5) = 14, R(4, 4) = 18, R(4, 5) = 25 가 있고, 컴퓨터의 도움으로 찾은 값들이라고 적는다. 확인 질문의 R(4, 5) ≤ 31 은 이 값보다 큰 상한이다. Proposition 2.4.3 은 이 증명이 쓰는 악수 보조정리이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
