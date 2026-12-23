@@ -1,7 +1,7 @@
 ---
 title: 체 위의 이차형식의 예
 title_en: Examples of Quadratic Forms over a Field
-aliases: [쌍곡평면, 두 변수 이차형식의 예, hyperbolic plane, binary quadratic forms]
+aliases: [두 변수 이차형식의 예, binary quadratic forms]
 kind: proposition
 field: linear-algebra
 msc: ["11E04", "11E16"]
