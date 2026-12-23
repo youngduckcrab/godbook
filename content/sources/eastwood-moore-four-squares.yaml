@@ -1,0 +1,10 @@
+type: paper
+authors: [Michael Eastwood, Ben Moore]
+title: "Modular forms, projective structures, and the four squares theorem"
+edition: "arXiv v1 (2021-08-14)"
+year: 2021
+url: https://arxiv.org/abs/2108.06433v1
+arxiv: "2108.06433"
+access: open
+license: "arXiv 비독점 배포 라이선스 (arXiv 쪽의 표시. 열린 라이선스가 아니다)"
+note: "PDF 24쪽. 인쇄 쪽 = PDF 쪽. 문장과 예를 옮기지 않고 진술과 용어의 근거로만 쓴다. 네 제곱수의 정리를 세 점을 뺀 구면과 사영 구조로 증명한다. sha256 (PDF): 966b0521c0fa4d3989a8550e950900103e431331627411afa39e69affc3a06a6"
