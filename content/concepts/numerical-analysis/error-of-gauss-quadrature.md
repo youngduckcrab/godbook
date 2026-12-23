@@ -11,9 +11,9 @@ requires: [gauss-quadrature, legendre-polynomials, orthogonal-polynomials, weigh
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Convergence and accuracy, diff_int.tex:1902–2011; Gaussian Quadrature, diff_int.tex:1660–1681"
+    loc: "Convergence and accuracy, diff_int.tex:1902–2011; Gaussian Quadrature, diff_int.tex:1660–1681; Exercises, diff_int.tex:4156–4224, 4496–4564"
     checked: original
-    note: "1904–1940행의 정리와 증명이 (3)이다. 다항식 p 를 하나 잡고 정확도와 무게의 합으로 누르는 길이 (2)와 같다. 1942–2011행의 정리가 (1)(ii)이다. 출처는 겹친 마디의 나눗셈 차에 적분의 평균값 정리를 쓰고, 이 항목은 에르미트 보간의 오차를 적분한 뒤 사잇값 정리를 쓴다. 1950–1956행의 진술에는 g 의 도함수가 f 의 도함수로 적혀 있다. 1660–1681행은 가중치 1, n = 1 인 경우이다. 거기의 1678행은 x² 의 오차를 음수로 적었는데, [0, 1] 에서 셈하면 1/3 − 1/4 로 양수이다."
+    note: "1904–1940행의 정리와 증명이 (3)이다. 다항식 p 를 하나 잡고 정확도와 무게의 합으로 누르는 길이 (2)와 같다. 1942–2011행의 정리가 (1)(ii)이다. 출처는 겹친 마디의 나눗셈 차에 적분의 평균값 정리를 쓰고, 이 항목은 에르미트 보간의 오차를 적분한 뒤 사잇값 정리를 쓴다. 1950–1956행의 진술에는 g 의 도함수가 f 의 도함수로 적혀 있다. 1660–1681행은 가중치 1, n = 1 인 경우이다. 거기의 1678행은 x² 의 오차를 음수로 적었는데, [0, 1] 에서 셈하면 1/3 − 1/4 로 양수이다. 4156–4224행의 연습문제는 정해진 차수까지 정확한 공식의 오차를 그다음 계 도함수의 상계와 구간의 길이의 거듭제곱으로 누르고, 4496–4564행은 체비쇼프 다항식의 근을 마디로 한 공식의 오차를 누른다."
   - ref: vaes-numerical-analysis
     loc: "Methods with non-equidistant nodes, notes/mainmatter/numerical_integration.typ:878–916"
     checked: original

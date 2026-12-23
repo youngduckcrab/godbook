@@ -14,10 +14,18 @@ sources:
     loc: "Bernoulli Polynomials 절, diff_int.tex:2184–2340"
     checked: original
     note: "N = 1 인 경우를 어떤 점에서의 도함수의 값이 든 나머지항으로 진술하고, 0 부터 1 까지의 구간으로 옮겨 부분적분을 되풀이하는 귀납으로 증명한다. 이 항목의 증명도 같은 길이고, 나머지항에서는 적분의 평균값 정리 대신 도함수의 최솟값과 최댓값으로 부등식을 만든다. 출처의 식 BePo4 와 BePo11 은 합을 j = 0 에서 시작해 정의되지 않는 도함수 f^{(−1)} 이 나오는데, 증명의 식 BePo12induct 처럼 j = 1 에서 시작해야 한다. 증명의 끝에서 B_n(0) 으로 적은 것은 B_{2n}(0) 이다."
+  - ref: vaes-numerical-analysis
+    loc: "Richardson extrapolation and Romberg's method 절, notes/mainmatter/numerical_integration.typ:666–712"
+    checked: original
+    note: "합성 사다리꼴 공식의 값이 h 의 짝수 거듭제곱으로 전개된다는 것을 칸마다의 테일러 전개로 보인다. 계수를 베르누이 수와 끝점에서의 도함수로 적지는 않는다."
   - ref: villarino-mertens-proof
     loc: "3.2 Euler-Maclurin and Stirling, Theorem 7 (Euler-Maclaurin), (3.2.1), p.8"
     checked: original
     note: "한 번 연속미분가능한 함수의 값의 합을 적분과 (t − [t])f ′(t) 의 적분으로 적는 식을 증명 없이 인용한다. 상한이 정수일 때 (가)의 r = 1 을 얻는 첫 부분적분과 같은 계산이고, 출처의 식은 t − [t] 에서 1/2 을 빼지 않은 꼴이다."
+  - ref: demanet-townsend-extrapolation
+    loc: "3. How good is equally spaced least squares polynomial fitting?, Theorem 3.1 의 증명 (p.11)"
+    checked: original
+    note: "사다리꼴 공식의 오차를 끝점에서의 홀수 계 도함수의 차와 베르누이 수로 적는 식을 다른 문헌에서 인용해 다항식의 곱에 쓴다. 다항식이라 합이 유한하고 나머지항이 없다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

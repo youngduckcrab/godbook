@@ -11,13 +11,17 @@ requires: [lebesgue-constant, polynomial-interpolation, best-uniform-approximati
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Interpolation error, notes/mainmatter/interpolation_approximation.typ:443–471; Interpolation at Chebyshev nodes, 같은 파일:601–623"
+    loc: "Interpolation error, notes/mainmatter/interpolation_approximation.typ:443–471; Interpolation at Chebyshev nodes, 같은 파일:601–623; The closed Newton--Cotes method, notes/mainmatter/numerical_integration.typ:142–150"
     checked: original
-    note: "출처는 이 함수를 'Runge function' 이라 부르고 같은 간격의 마디에서 오차가 커진다는 것을 증명 없이 적으며 마디 6, 10, 14, 20 개의 그림을 보인다. 체비쇼프 마디 10, 15, 20, 30 개의 그림은 (4)에 해당한다. (1)–(3)의 식과 어림은 출처에 증명이 없어 직접 썼다."
+    note: "출처는 이 함수를 'Runge function' 이라 부르고 같은 간격의 마디에서 오차가 커진다는 것을 증명 없이 적으며 마디 6, 10, 14, 20 개의 그림을 보인다. 체비쇼프 마디 10, 15, 20, 30 개의 그림은 (4)에 해당한다. (1)–(3)의 식과 어림은 출처에 증명이 없어 직접 썼다. numerical_integration.typ:142–150 은 보간다항식이 수렴하지 않는 함수에서는 같은 간격의 마디로 만든 구적도 수렴하지 않을 수 있다고 적는다."
   - ref: demanet-townsend-extrapolation
     loc: "1. Introduction, p.2; 2. How bad is equally spaced polynomial interpolation?, p.10"
     checked: original
     note: "p.2 는 해석함수의 같은 간격 보간다항식이 ±1 가까이에서 크게 흔들릴 수 있다는 것을 'Runge’s phenomenon' 이라 부른다. p.10 은 같은 이름을 다시 쓴다."
+  - ref: dionne-numerical-analysis
+    loc: "Newton Interpolation 절의 General Interpolation 소절의 비고, interpolation_A.tex:651–775"
+    checked: original
+    note: "702–721행은 1/(1 + x²) 을 [−5, 5] 의 같은 간격의 마디에서 보간할 때의 오차를 수로 보인다. x 를 5x 로 바꾸면 이 항목의 함수이다. 668–700행은 [−1, 1] 에서 |x| 로 같은 일을 하고, 723–773행은 체비쇼프 마디로 바꾸어 견준다. 모두 계산 결과이고 증명은 없다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

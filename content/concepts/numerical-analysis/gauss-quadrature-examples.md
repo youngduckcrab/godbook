@@ -13,7 +13,7 @@ sources:
   - ref: dionne-numerical-analysis
     loc: "Gauss-Legendre quadrature, diff_int.tex:1802–1865; Gauss-Chebyshev quadrature, diff_int.tex:1867–1900; Gaussian Quadrature, diff_int.tex:1683–1713; Exercises, diff_int.tex:4226–4379"
     checked: original
-    note: "1802–1838행이 가우스–르장드르 구적의 정의와 점이 둘에서 다섯일 때의 마디와 무게의 소수 표이고, 1858–1865행의 비고가 (1)의 치환이다. 1683–1713행은 점이 둘일 때의 공식을 연립방정식으로 구한다. 1867–1881행이 (3)이고, 무게가 모두 π/n 이라는 것은 보일 수 있다고만 한다. 4226–4379행의 연습문제는 두 공식으로 적분을 어림하거나 정확히 구하는 문제들이다. 비상업 조건의 저작물이라 예의 수를 옮기지 않았다."
+    note: "1802–1838행이 가우스–르장드르 구적의 정의와 점이 둘에서 다섯일 때의 마디와 무게의 소수 표이고, 1858–1865행의 비고가 (1)의 치환이다. 1683–1713행은 점이 둘일 때의 공식을 연립방정식으로 구한다. 1867–1881행이 (3)이고, 무게가 모두 π/n 이라는 것은 보일 수 있다고만 한다. 4226–4379행의 연습문제는 두 공식으로 적분을 어림하거나 정확히 구하는 문제들이다. 1882–1900행의 예와 4350–4370행의 풀이는 다항식을 가우스–체비쇼프 구적으로 정확히 적분하고, 확인 질문 '코사인으로 적은 삼차식의 적분'과 같은 방식이다. 그 풀이는 cos(π/6) 을 √2/3 으로 적어 128π/243 을 얻는데, √3/2 로 셈하면 6π 이다."
   - ref: vaes-numerical-analysis
     loc: "Methods with non-equidistant nodes, notes/mainmatter/numerical_integration.typ:725–876"
     checked: original

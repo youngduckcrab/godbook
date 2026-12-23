@@ -11,11 +11,11 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Composite Numerical Integration 절, diff_int.tex:904–931, 998–1026; Adaptive Quadrature Methods 절, diff_int.tex:1444–1607; Exercises 절, diff_int.tex:2840–2935"
+    loc: "Composite Numerical Integration 절, diff_int.tex:904–930, 998–1030, 1120–1148; Adaptive Quadrature Methods 절, diff_int.tex:1444–1609; Exercises 절, diff_int.tex:2840–2935, 3128–3204"
     checked: original
-    note: "두 예는 exp(x²) 의 [0, 1] 에서의 적분에 합성 사다리꼴 공식과 합성 심프슨 공식을 쓰고, 도함수의 상계로 오차가 10⁻⁴ 보다 작아지는 칸의 수를 정한다. 2840행의 연습문제는 x² ln x 의 적분에서 같은 일을 하고 참값과 견준다. (4)는 지수의 부호가 반대인 함수에 같은 셈을 한다. 1444행의 예는 (3)의 적분을 칸의 길이를 자리마다 달리하는 적응 구적으로 셈한다."
+    note: "904행과 998행의 두 예는 exp(x²) 의 [0, 1] 에서의 적분에 합성 사다리꼴 공식과 합성 심프슨 공식을 쓰고, 도함수의 상계로 오차가 10⁻⁴ 보다 작아지는 칸의 수를 정한다. 2840행의 연습문제는 x² ln x 의 적분에서 같은 일을 하고 참값과 견준다. (4)는 지수의 부호가 반대인 함수에 같은 셈을 한다. 1444행의 예는 (3)의 적분을 칸의 길이를 자리마다 달리하는 적응 구적으로 셈한다. 1120행의 예는 합성 중점 공식으로 같은 일을 하고, 3128행의 연습문제는 롬베르크 방법으로 적분을 어림한다."
   - ref: vaes-numerical-analysis
-    loc: "Composite methods with equidistant nodes 절, notes/mainmatter/numerical_integration.typ:200–262"
+    loc: "Composite methods with equidistant nodes 절, notes/mainmatter/numerical_integration.typ:198–260"
     checked: original
     note: "합성 사다리꼴 공식의 오차의 상계를 보이고 [0, 1] 에서 x² 의 적분에 써서 오차가 정확히 h²/6 이 되는 것을 셈한다."
 status: reviewed

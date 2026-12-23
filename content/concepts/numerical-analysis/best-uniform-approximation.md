@@ -18,6 +18,10 @@ sources:
     loc: "2. How bad is equally spaced polynomial interpolation?, p.8–9"
     checked: original
     note: "출처는 Definition 2.1 다음의 부등식에서 inf ‖f − q‖_∞ 를 쓰고 이것을 'best minimax polynomial approximation' 과 견주는 데 쓴다."
+  - ref: dionne-numerical-analysis
+    loc: "Stone-Weierstrass Theorem, approx_funct_B.tex:39–58; How to reduce the Degree of an Interpolating Polynomial, approx_funct_B.tex:297–318"
+    checked: original
+    note: "39–58행은 닫힌구간 위의 연속함수를 다항식으로 고르게 어림할 수 있다는 정리를 증명 없이 적고, (2)의 (iv)가 이것에서 나온다. 297–318행은 다항식의 차수를 하나 낮추어 어림할 때의 오차를 체비쇼프 다항식으로 누른다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

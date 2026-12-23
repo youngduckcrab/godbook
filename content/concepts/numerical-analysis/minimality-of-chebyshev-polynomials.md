@@ -11,17 +11,21 @@ requires: [chebyshev-polynomials, polynomial-function, product-of-polynomial-fun
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Interpolation at Chebyshev nodes, notes/mainmatter/interpolation_approximation.typ:500–606; Chebyshev polynomials, notes/mainmatter/chebyshev.typ:176–200, 227–251"
+    loc: "Interpolation at Chebyshev nodes, notes/mainmatter/interpolation_approximation.typ:500–606; Chebyshev polynomials, notes/mainmatter/chebyshev.typ:176–200, 227–251; The conjugate gradient method, notes/mainmatter/linear_equations/linear_iterative.typ:1178–1207"
     checked: original
-    note: "(1)은 500–533행의 정리와 증명, (2)와 (3)은 570–606행의 따름정리와 그 증명의 일차 변환이다. 출처의 따름정리는 구간 안의 서로 다른 마디에서 진술하고, 이 항목은 겹치거나 구간 밖에 있는 수도 허락한다. chebyshev.typ:176–200 의 연습문제와 풀이가 M = 1 인 (4)(i)이고, 227–251행의 연습문제와 풀이가 (5)의 (i), (ii)이다. 출처의 기호는 T_n 이다."
+    note: "(1)은 500–533행의 정리와 증명, (2)와 (3)은 570–606행의 따름정리와 그 증명의 일차 변환이다. 출처의 따름정리는 구간 안의 서로 다른 마디에서 진술하고, 이 항목은 겹치거나 구간 밖에 있는 수도 허락한다. chebyshev.typ:176–200 의 연습문제와 풀이가 M = 1 인 (4)(i)이고, 227–251행의 연습문제와 풀이가 (5)의 (i), (ii)이다. 출처의 기호는 T_n 이다. linear_iterative.typ:1178–1207 은 (5)를 켤레기울기법의 오차에 쓰고, (5)(iii)과 같은 어림을 증명 안에서 얻는다."
   - ref: dionne-numerical-analysis
-    loc: "Chebyshev Polynomials, approx_funct_B.tex:176–263"
+    loc: "Chebyshev Polynomials, approx_funct_B.tex:176–295; How to reduce the Degree of an Interpolating Polynomial, approx_funct_B.tex:297–318; Newton Interpolation, interpolation_A.tex:723–773; Exercises, diff_int.tex:4496–4564"
     checked: original
-    note: "200–232행의 명제가 (1)이다. 출처는 약한 부등식을 가정하고 차가 영함수라고 결론지으며, 이 항목은 귀류로 부등식만 보인다. 239–263행은 [−1, 1] 에서 (3)을 말하고 마디를 Chebyshev points 라 부른다."
+    note: "200–232행의 명제가 (1)이다. 출처는 약한 부등식을 가정하고 차가 영함수라고 결론지으며, 이 항목은 귀류로 부등식만 보인다. 239–263행은 [−1, 1] 에서 (3)을 말하고 마디를 Chebyshev points 라 부른다. 265–295행의 명제는 이 마디에서 보간한 오차의 상계이고, 297–318행은 최고차항을 체비쇼프 다항식으로 지워 차수를 하나 낮출 때의 오차를 적는다. interpolation_A.tex:723–773 은 [a, b] 로 옮긴 마디를 적고, diff_int.tex:4496–4564 의 연습문제는 (1)의 다항식의 근을 구적의 마디로 쓴다."
   - ref: sachdeva-vishnoi-approximation-theory
     loc: "2.2 Chebyshev Polynomials, Theorem 2.6 (p.7), Proposition 2.7 (p.8)"
     checked: original
     note: "Theorem 2.6 은 t^d 를 d − 1 차 이하의 다항식으로 근사하는 오차의 하한이 2 의 d − 1 제곱의 역수라는 것이고, (1)과 같은 내용이다. 출처는 부호가 번갈아 나는 점의 정리(Theorem 2.2)로 보인다. Proposition 2.7 은 |y| > 1 에서의 (4)(i)이고 증명의 길이 같다."
+  - ref: rubin-chebyshev-polynomials
+    loc: "2.2 Orthogonality and alternation, Theorem 2.6 과 그 뒤의 글 (p.10–11)"
+    checked: original
+    note: "p.11 은 [−1, 1] 에서 최고차계수가 1 인 n 차 다항식 가운데 최댓값이 가장 작은 것이 2 의 1 − n 제곱과 cos nθ 의 곱이라는 것을 교대점의 정리(Theorem 2.6)에서 얻는다. (1)과 같은 내용이다."
   - ref: mathlib4-numerical-analysis
     loc: "leadingCoeff_le_of_forall_abs_le_one, Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Extremal.lean:202; leadingCoeff_eq_iff_of_forall_abs_le_one, 같은 파일:221"
     checked: original

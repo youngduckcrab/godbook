@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, real-valued-functi
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Interpolation error 절, 정리 notes/mainmatter/interpolation_approximation.typ:361–395, 따름정리 396–425, Piecewise interpolation 절 677–726"
+    loc: "Interpolation error 절, 정리 notes/mainmatter/interpolation_approximation.typ:361–393, 따름정리 396–422, Piecewise interpolation 절 677–726, Interpolation at Chebyshev nodes 절 494–497"
     checked: original
-    note: "오차의 식을 n + 1 번 연속미분가능한 함수에서 롤의 정리로 증명한다. 이 항목은 n + 1 계 도함수의 연속을 가정하지 않는다. 따름정리는 이웃한 마디의 최대 간격 h 로 (5)와 같은 상계를 적는다."
+    note: "오차의 식을 n + 1 번 연속미분가능한 함수에서 롤의 정리로 증명한다. 이 항목은 n + 1 계 도함수의 연속을 가정하지 않는다. 따름정리는 이웃한 마디의 최대 간격 h 로 (5)와 같은 상계를 적는다. 494–497행은 u 가 n + 1 차 다항식이면 오차의 식에 든 도함수의 값이 상수라는 것을 적고, 확인 질문 'f 가 차수 n + 1 인 다항함수이면 오차를 정확히 쓸 수 있는가?'와 같은 까닭이다."
   - ref: dionne-numerical-analysis
-    loc: "Newton Interpolation 절, 정리 interpolation_A.tex:270–287과 그 증명 1110–1186, Linear Interpolation 절 322–391"
+    loc: "Newton Interpolation 절, 정리 interpolation_A.tex:270–287과 그 증명 1107–1174, 겹친 마디까지 넓힌 증명 1176–1320, Linear Interpolation 절 322–391"
     checked: original
-    note: "나눈 차를 도함수의 값으로 적는 정리를 마디마다 평균값 정리를 되풀이해 증명한다. 이 항목의 (3)은 롤의 정리에서 얻는다. 일차 보간의 절은 이웃한 두 마디 사이의 오차와 조각 일차 보간을 다룬다."
+    note: "나눈 차를 도함수의 값으로 적는 정리를 마디마다 평균값 정리를 되풀이해 증명한다. 이 항목의 (3)은 롤의 정리에서 얻는다. 일차 보간의 절은 코사인의 값 하나를 어림하는 예에서 실제 오차를 재고, 자료를 직선으로 이은 그림을 계산 도구가 그린다고만 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

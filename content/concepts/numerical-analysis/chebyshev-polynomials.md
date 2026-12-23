@@ -12,7 +12,7 @@ sources:
   - ref: dionne-numerical-analysis
     loc: "Chebyshev Polynomials, approx_funct_B.tex:60–198; Bases of Polynomial, approx_funct_A.tex:716–741"
     checked: original
-    note: "출처는 앞의 예(approx_funct_A.tex:716–741)에서 얻은 점화식으로 정의하고, [−1, 1] 에서 cos(n arccos x) 와 같다는 것을 코사인의 덧셈 공식으로 보인다(75–100행). (3)의 근은 135–150행, (4)의 값이 1 과 −1 인 점은 152–174행의 명제이다. 출처는 (4)를 도함수로 보이고, 이 항목은 코사인의 값으로 보인다. 176–198행은 최고차계수를 1 로 만든 다항식이다. 출처의 기호는 T_n 이다. 출처는 비상업 조건의 저작물이라 예를 옮기지 않았다."
+    note: "출처는 앞의 예(approx_funct_A.tex:716–741)에서 얻은 점화식으로 정의하고, [−1, 1] 에서 cos(n arccos x) 와 같다는 것을 코사인의 덧셈 공식으로 보인다(75–100행). (3)의 근은 135–150행, (4)의 값이 1 과 −1 인 점은 152–174행의 명제이다. 출처는 (4)를 도함수로 보이고, 이 항목은 코사인의 값으로 보인다. 176–198행은 최고차계수를 1 로 만든 다항식이다. 출처의 기호는 T_n 이다."
   - ref: vaes-numerical-analysis
     loc: "Chebyshev polynomials, notes/mainmatter/chebyshev.typ:7–26, 67–174; Exercises, notes/mainmatter/interpolation_approximation.typ:1211–1214"
     checked: original
@@ -25,6 +25,10 @@ sources:
     loc: "2.2 Chebyshev Polynomials, Proposition 2.3–2.5 (p.7), Proposition 2.8 (p.8)"
     checked: original
     note: "점화식으로 정의하고 (1), [−1, 1] 에서의 크기, (5)(ii)의 식을 명제로 적는다. 출처는 음의 정수 번호에도 정의를 넓힌다."
+  - ref: rubin-chebyshev-polynomials
+    loc: "2.2 Orthogonality and alternation, p.11"
+    checked: original
+    note: "x = cos θ 일 때 cos nθ 를 오일러 공식으로 전개해 cos θ 의 다항식으로 적고 최고차계수가 2 의 n − 1 제곱이라는 것을 얻는다. (1), (2)와 같은 내용이고, 이 항목은 점화식으로 보인다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

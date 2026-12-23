@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "471–498행의 정리의 첫째와 둘째 결론이 (3)과 (2)(i)이고, 증명은 501–538행이다. 841–872행의 연습문제와 풀이는 차수가 더 낮은 다항식 모두와 직교하는 최고차계수 1 인 열이 하나뿐이라는 것으로, (1)의 유일성과 같은 논증이다. 출처의 열은 최고차계수를 1 로 두지 않고, 이 항목은 1 로 두어 열을 하나로 정했다. 774–838행은 계수에 대한 도함수를 0 으로 두어 (5)의 계수를 얻는다. (8)은 approx_funct_B.tex:102–133 에 같은 치환으로 있다."
   - ref: vaes-numerical-analysis
-    loc: "Mean square approximation of functions, notes/mainmatter/interpolation_approximation.typ:894–908; Orthogonal polynomials, notes/mainmatter/interpolation_approximation.typ:909–946"
+    loc: "Mean square approximation of functions, notes/mainmatter/interpolation_approximation.typ:894–908; Orthogonal polynomials, notes/mainmatter/interpolation_approximation.typ:909–940"
     checked: original
     note: "출처는 1, x, x², … 에 그람–슈미트 과정을 써서 노름이 1 인 직교다항식을 얻는다(930행). 이 항목은 노름이 아니라 최고차계수를 1 로 맞춘다. 912–915행이 (5)의 근사식이고, 894–908행은 그것이 직교사영이라는 것이다."
 status: reviewed

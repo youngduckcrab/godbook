@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, real-valued-functi
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Cubic Spline Interpolation 절, 정의 interpolation_B.tex:38–57, 구간 위의 식 85–131, Natural Spline 소절 141–225, Existence of Interpolants 소절의 정리 683–698과 700–734"
+    loc: "Cubic Spline Interpolation 절, 정의 interpolation_B.tex:38–57, 구간 위의 식 85–139, Natural Spline 소절 141–225, Existence of Interpolants 소절의 정리 683–698과 700–734, 739–754, 자연 스플라인의 예 255–346, Exercises 절 1833–1847, 1939–1951"
     checked: original
-    note: "작은 구간 위의 식과 연립방정식을 이계도함수의 값으로 적고, 계수행렬이 강한 대각우세라는 것으로 존재와 유일을 얻으며, 이계도함수의 제곱의 적분이 가장 작다는 것을 부등식으로 증명한다. 이 항목은 연속인 꺾은선 함수를 두 번 적분해 스플라인을 만들고, (4)를 등식으로 적어 등호의 경우를 함께 얻는다. 출처의 연습문제(1833 줄부터)는 자료 하나로 고정 스플라인과 자연 스플라인을 구한다."
+    note: "작은 구간 위의 식과 연립방정식을 이계도함수의 값으로 적고, 계수행렬이 강한 대각우세라는 것으로 존재와 유일을 얻으며, 이계도함수의 제곱의 적분이 가장 작다는 것을 부등식으로 증명한다. 이 항목은 연속인 꺾은선 함수를 두 번 적분해 스플라인을 만들고, (4)를 등식으로 적어 등호의 경우를 함께 얻는다. 출처의 연습문제는 1833 줄부터 고정 스플라인을, 1939 줄부터 자연 스플라인을 구한다. 255–346행의 예는 다섯 점의 자연 스플라인을 연립방정식으로 구하고, 예시 '네 점의 자연 삼차 스플라인'과 같은 종류이다. 136–139행은 미지수가 n + 1 개이고 식이 n − 1 개라고 적고, 반례 '양 끝의 조건을 뺀 삼차 스플라인'과 같은 내용이다. 739–754행은 (5)와 견줄 오차의 정리를 고정 스플라인에서 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

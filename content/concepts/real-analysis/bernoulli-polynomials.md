@@ -13,7 +13,7 @@ sources:
   - ref: dionne-numerical-analysis
     loc: "Bernoulli Polynomials 절, diff_int.tex:2013–2182"
     checked: original
-    note: "2020–2027행의 정의는 이항계수가 든 합의 식 Σ C(n + 1, j)B_j(x) = (n + 1)xⁿ 으로 차례로 정하는 것이다. 이 항목은 도함수와 적분의 조건으로 정하고, 출처의 정의와 같은 다항함수라는 것은 출처의 2036–2047행의 명제에서 나온다. 그 명제에 도함수의 식, 한 칸 옮긴 차, 대칭이 있고, 이항계수로 적은 전개식도 있다. 2121–2182행의 보조정리가 (4)의 첫 문장이다. 출처는 근이 있다고 가정하고 번호를 내려가며 B₃ 의 근이 넷이 된다는 모순을 얻고, 이 항목은 홀수 번째 함수의 근을 번호를 올려 가며 다룬다."
+    note: "2019–2026행의 정의는 이항계수가 든 합의 식 Σ C(n + 1, j)B_j(x) = (n + 1)xⁿ 으로 차례로 정하는 것이다. 이 항목은 도함수와 적분의 조건으로 정하고, 출처의 정의와 같은 다항함수라는 것은 출처의 2035–2045행의 명제에서 나온다. 그 명제에 도함수의 식, 한 칸 옮긴 차, 대칭이 있고, 이항계수로 적은 전개식도 있다. 2132–2182행의 보조정리가 (4)의 첫 문장이다. 출처는 근이 있다고 가정하고 번호를 내려가며 B₃ 의 근이 넷이 된다는 모순을 얻고, 이 항목은 홀수 번째 함수의 근을 번호를 올려 가며 다룬다."
   - ref: mathlib4-numerical-analysis
     loc: "bernoulli, Mathlib/NumberTheory/BernoulliPolynomials.lean:46; derivative_bernoulli, 같은 파일:115; sum_range_pow_eq_bernoulli_sub, 같은 파일:151; bernoulli_eval_one_add, 같은 파일:201; bernoulli_eval_one_sub, 같은 파일:239; integral_bernoulliFun, Mathlib/NumberTheory/ZetaValues.lean:114; bernoulliFourierCoeff_eq, 같은 파일:248; hasSum_zeta_nat, 같은 파일:429"
     checked: original

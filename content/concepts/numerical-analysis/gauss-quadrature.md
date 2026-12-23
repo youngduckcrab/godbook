@@ -11,13 +11,13 @@ requires: [weight-function, orthogonal-polynomials, roots-of-orthogonal-polynomi
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Gaussian Quadrature, diff_int.tex:1611–1800; Exercises, diff_int.tex:4567–4610"
+    loc: "Gaussian Quadrature, diff_int.tex:1611–1800; Exercises, diff_int.tex:3369–3410, 4050–4224, 4381–4493, 4567–4610"
     checked: original
-    note: "1721–1789행의 정리와 증명이 (1)이다. 다항식을 직교다항식으로 나누는 길이고, 이 항목은 보간다항식과의 차를 쓴다. 1719–1723행의 비고와 4588–4610행의 연습문제가 (3)이고, 풀이도 마디에서 0 이 되는 제곱을 쓴다. 4567–4586행의 연습문제는 (4)의 증명의 앞부분, 곧 정확한 공식의 마디로 만든 곱이 차수가 낮은 다항식과 직교한다는 것이다. 1791–1800행의 비고가 (2)(ii)의 첫 식이다. 1623–1635행의 정의는 차수가 정해진 수보다 작은 다항식에서 정확한 공식을 모두 가우스 구적이라 부르고, 이 항목은 차수 2n − 1 까지 정확한 하나만 그렇게 부른다. 1660–1681행은 가중치 1 에서 n = 1 인 경우이다."
+    note: "1726–1789행의 정리와 증명이 (1)이다. 다항식을 직교다항식으로 나누는 길이고, 이 항목은 보간다항식과의 차를 쓴다. 1719–1724행의 비고와 4588–4610행의 연습문제가 (3)이고, 풀이도 마디에서 0 이 되는 제곱을 쓴다. 4567–4586행의 연습문제는 (4)의 증명의 앞부분, 곧 정확한 공식의 마디로 만든 곱이 차수가 낮은 다항식과 직교한다는 것이다. 1791–1800행의 비고가 (2)(ii)의 첫 식이다. 1623–1635행의 정의는 차수가 정해진 수보다 작은 다항식에서 정확한 공식을 모두 가우스 구적이라 부르고, 이 항목은 차수 2n − 1 까지 정확한 하나만 그렇게 부른다. 1660–1681행은 가중치 1 에서 n = 1 인 경우이다. 4089–4154행의 연습문제는 k 개의 마디로 만든 곱이 직교하는 차수만큼 정확한 차수가 늘어난다는 것이고, 4050–4087행은 무게가 있다는 것을 방데르몽드 행렬로 보인다. 3369–3410행은 구간 [0, 1] 의 두 점 공식이고 예시 '구간 [0, 1]과 가중치 1의 두 점 공식'과 같은 공식이다. 4381–4493행은 가중치가 x 와 x² 일 때의 공식이고, 예시 '한 끝에서 커지는 가중치의 두 점 공식'과 같은 종류이며 가중치는 다르다."
   - ref: vaes-numerical-analysis
-    loc: "Orthogonal polynomials and numerical integration: an introduction, notes/mainmatter/interpolation_approximation.typ:1060–1200; Methods with non-equidistant nodes, notes/mainmatter/numerical_integration.typ:725–879"
+    loc: "Orthogonal polynomials and numerical integration: an introduction, notes/mainmatter/interpolation_approximation.typ:1060–1200; Methods with non-equidistant nodes, notes/mainmatter/numerical_integration.typ:725–879; Exercises, notes/mainmatter/numerical_integration.typ:1088–1095, 1178–1273"
     checked: original
-    note: "interpolation_approximation.typ:1135–1147, 1168–1193 의 두 정리가 (5)의 무게와 (1)이다. 출처는 직교다항식의 값으로 만든 벡터가 대칭행렬의 고유벡터라는 것에서 무게를 얻고, 이 항목은 직교 전개와 (1)로 얻는다. 1096–1098행의 직교식은 합의 첨자와 근의 번호에 같은 글자 i 를 쓴다. numerical_integration.typ:777–876 의 정리는 가중치 1 에서 (1), (2)(i)의 양수, (4)를 함께 진술하고 증명한다. 출처의 마디는 n + 1 개이다."
+    note: "interpolation_approximation.typ:1135–1147, 1168–1193 의 두 정리가 (5)의 무게와 (1)이다. 출처는 직교다항식의 값으로 만든 벡터가 대칭행렬의 고유벡터라는 것에서 무게를 얻고, 이 항목은 직교 전개와 (1)로 얻는다. 1096–1098행의 직교식은 합의 첨자와 근의 번호에 같은 글자 i 를 쓴다. numerical_integration.typ:777–876 의 정리는 가중치 1 에서 (1), (2)(i)의 양수, (4)를 함께 진술하고 증명한다. 출처의 마디는 n + 1 개이다. numerical_integration.typ:1088–1095 와 1178–1273 의 연습문제는 유계가 아닌 구간의 가중치에서 직교다항식의 근으로 두 점 공식을 만든다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

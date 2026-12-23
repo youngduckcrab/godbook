@@ -11,13 +11,13 @@ requires: [three-term-recurrence, orthogonal-polynomials, weight-function, polyn
 proof: full
 sources:
   - ref: vaes-numerical-analysis
-    loc: "Orthogonal polynomials, notes/mainmatter/interpolation_approximation.typ:945–967; Orthogonal polynomials and numerical integration: an introduction, notes/mainmatter/interpolation_approximation.typ:1055–1058"
+    loc: "Orthogonal polynomials, notes/mainmatter/interpolation_approximation.typ:945–967; Orthogonal polynomials and numerical integration: an introduction, notes/mainmatter/interpolation_approximation.typ:1055–1090"
     checked: original
-    note: "947–967행의 명제와 증명이 (1)의 근의 개수이다. 부호가 바뀌는 점을 근으로 갖는 다항식을 곱해 적분하는 길이 같다. 출처의 958행의 곱에는 앞에서 정하지 않은 인수 (x − x₀) 이 하나 더 있고, 961행의 적분에는 없다. 1055–1058행은 점화식의 행렬과 근을 잇는다."
+    note: "947–967행의 명제와 증명이 (1)의 근의 개수이다. 부호가 바뀌는 점을 근으로 갖는 다항식을 곱해 적분하는 길이 같다. 출처의 958행의 곱에는 앞에서 정하지 않은 인수 (x − x₀) 이 하나 더 있고, 961행의 적분에는 없다. 1055–1090행은 점화식의 행렬과 근을 잇고, 근이 그 행렬의 고윳값이라는 것을 얻는다."
   - ref: dionne-numerical-analysis
-    loc: "Bases of Polynomial, approx_funct_A.tex:481–482, 540–555"
+    loc: "Bases of Polynomial, approx_funct_A.tex:481–482, 540–555; Exercises, diff_int.tex:4381–4439"
     checked: original
-    note: "정리의 셋째 결론과 그 증명이 (1)의 근의 개수이다. 출처도 부호가 바뀌는 점이 k 개보다 적다고 하고 모순을 얻는다."
+    note: "정리의 셋째 결론과 그 증명이 (1)의 근의 개수이다. 출처도 부호가 바뀌는 점이 k 개보다 적다고 하고 모순을 얻는다. diff_int.tex:4381–4439 의 연습문제는 [0, 1] 에서 가중치가 x 인 이차 직교다항식의 두 근을 구한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

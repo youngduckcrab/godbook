@@ -11,15 +11,15 @@ requires: [best-uniform-approximation, minimality-of-chebyshev-polynomials, cheb
 proof: full
 sources:
   - ref: rubin-chebyshev-polynomials
-    loc: "2.2 Orthogonality and alternation, Theorem 2.6 과 그 앞의 글 (p.10–11)"
+    loc: "2.2 Orthogonality and alternation, Theorem 2.6 과 그 앞의 글 (p.10–11); Theorem 2.2 (p.5)"
     checked: original
-    note: "Theorem 2.6 은 콤팩트 집합 E ⊂ ℝ 과 무게 w 에서 최고차계수가 1 인 n 차 다항식 T 가 가장 작은 것과 같을 필요충분조건으로 n + 1 개의 교대점을 말한다. 무게가 1 이고 E 가 닫힌구간이면 (1)을 f = tⁿ, 𝒫_{n−1} 에 쓴 것이다. 출처의 ⇒ 의 증명은 앞의 제곱평균 극값 정리(Theorem 2.4)에서 나오고, 이 항목은 구간을 잘게 나누는 논법으로 아무 연속함수에서 보인다. ⇐ 는 차의 근을 세는 같은 길이다. p.10 은 이 성질을 제대로 다룬 첫 사람으로 1902 년의 키르히베르거를, 완전한 증명을 처음 낸 사람으로 보렐을 든다."
+    note: "Theorem 2.6 은 콤팩트 집합 E ⊂ ℝ 과 무게 w 에서 최고차계수가 1 인 n 차 다항식 T 가 가장 작은 것과 같을 필요충분조건으로 n + 1 개의 교대점을 말한다. 무게가 1 이고 E 가 닫힌구간이면 (1)을 f = tⁿ, 𝒫_{n−1} 에 쓴 것이다. 출처의 ⇒ 의 증명은 앞의 제곱평균 극값 정리(Theorem 2.4)에서 나오고, 이 항목은 구간을 잘게 나누는 논법으로 아무 연속함수에서 보인다. ⇐ 는 차의 근을 세는 같은 길이다. p.10 은 이 성질을 제대로 다룬 첫 사람으로 1902 년의 키르히베르거를, 완전한 증명을 처음 낸 사람으로 보렐을 든다. p.11 은 이 정리로 [−1, 1] 에서 (4)의 다항식을 얻고, 유일성은 Theorem 2.2 이다. 출처는 무게가 E 의 서로 다른 점 n + 1 개 이상에서 양수일 것을 가정하는데, 반례 '구간이 아닌 집합에서 점이 모자랄 때'가 이 종류의 가정이 빠진 경우이다."
   - ref: sachdeva-vishnoi-approximation-theory
     loc: "2.1 Uniform Approximations, p.6; 2.2 Chebyshev Polynomials, Theorem 2.6 (p.7)"
     checked: original
     note: "p.6 이 [−1, 1] 에서 (1)을 말로 적고 ⇐ 쪽만 드라발레푸생의 정리로 보인다. 출처의 문장은 'exactly at d + 2 points' 이지만 교대점이 아닌 곳에서도 오차가 최대일 수 있다. (2)의 유일성은 p.6 에 보렐의 것이라고만 적혀 있다. p.7 의 Theorem 2.6 은 (4)의 [−1, 1] 에서의 오차의 값이고, 가장 가까운 다항식이 하나뿐이라는 말은 없다."
   - ref: vaes-numerical-analysis
-    loc: "Interpolation at Chebyshev nodes, notes/mainmatter/interpolation_approximation.typ:534–568; Discussion and bibliography, 같은 파일:1499–1510"
+    loc: "Interpolation at Chebyshev nodes, notes/mainmatter/interpolation_approximation.typ:534–566; Discussion and bibliography, 같은 파일:1499–1504"
     checked: original
     note: "출처는 이 정리를 'equioscillation theorem' 이라 부르고 증명 없이 체비쇼프 다항식을 이끌어 내는 데 쓴다."
   - ref: mathlib4-numerical-analysis

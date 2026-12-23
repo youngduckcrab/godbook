@@ -10,9 +10,9 @@ summary: 열린구간 위의 양의 연속함수로서 이상적분이 수렴하
 requires: [interval, continuous-function, continuity-of-sum-and-product, composition-of-continuous-functions, real-valued-function, absolute-value, square-root-exists, power-of-a-real-number, extreme-value-theorem, intermediate-value-theorem, riemann-integral, continuous-implies-integrable, mean-value-theorem-for-integrals, change-of-variables, improper-integral, improper-integral-on-open-interval, properties-of-improper-integrals, absolute-convergence-of-improper-integrals, improper-and-riemann-integral, change-of-variables-in-improper-integrals, p-integrals, finite-sums-of-functions, polynomial-function, roots-of-polynomial-function, inner-product-space, norm-in-inner-product-space, space-of-bounded-functions-is-banach, normed-space-examples, cosine-and-sine, definition-of-pi, inverse-cosine, derivatives-of-cosine-and-sine, trigonometric-addition-formulas, periodicity-of-trigonometric-functions]
 sources:
   - ref: dionne-numerical-analysis
-    loc: "L² spaces, approx_funct_A.tex:222–240; Chebyshev Polynomials, approx_funct_B.tex:102–133"
+    loc: "L² spaces, approx_funct_A.tex:222–240; Bases of Polynomial, approx_funct_A.tex:645–649; Chebyshev Polynomials, approx_funct_B.tex:102–133; Gauss-Chebyshev quadrature, diff_int.tex:1882–1900"
     checked: original
-    note: "출처의 가중치 함수는 닫힌구간 위에서 조각마다 연속이고 거의 모든 점에서 양수인 함수이고, 열린구간과 유계가 아닌 구간도 허락한다. 내적은 제곱적분가능한 가측함수의 공간 위의 것이다. 이 항목은 유계인 열린구간 위의 양의 연속함수와 닫힌구간 위의 연속함수로 좁혔다. approx_funct_B.tex:102–133 은 θ = arccos x 로 치환해 (6)의 식을 체비쇼프 다항식의 곱에 쓰고, 130–133행이 π 라는 값이다."
+    note: "출처의 가중치 함수는 닫힌구간 위에서 조각마다 연속이고 거의 모든 점에서 양수인 함수이고, 열린구간과 유계가 아닌 구간도 허락한다. 내적은 제곱적분가능한 가측함수의 공간 위의 것이다. 이 항목은 유계인 열린구간 위의 양의 연속함수와 닫힌구간 위의 연속함수로 좁혔다. approx_funct_B.tex:102–133 은 θ = arccos x 로 치환해 (6)의 식을 체비쇼프 다항식의 곱에 쓰고, 130–133행이 π 라는 값이다. approx_funct_A.tex:645–649 는 (1 − x²) 의 제곱근의 적분을 반지름이 1 인 원판의 넓이의 반으로 구하고, 확인 질문 '반원의 넓이'와 같은 값이다. diff_int.tex:1882–1900 의 예는 체비쇼프 가중치로 x² 을 적분하고, 예시 '체비쇼프 가중치로 구한 적분'과 견줄 수 있다."
   - ref: vaes-numerical-analysis
     loc: "Orthogonal polynomials, notes/mainmatter/interpolation_approximation.typ:923–940"
     checked: original

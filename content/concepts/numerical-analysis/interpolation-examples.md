@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, sq
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Newton Interpolation 절의 Linear Interpolation, Quadratic Interpolation 소절, interpolation_A.tex:322–432, 연습문제 1814–1819, 2071–2075, 2120–2143"
+    loc: "Newton Interpolation 절의 Linear Interpolation, Quadratic Interpolation 소절, interpolation_A.tex:322–432, 연습문제 1814–1822, 2071–2075, 2120–2143"
     checked: original
     note: "두 점이나 세 점의 값으로 일차 보간과 이차 보간을 만들어 표에 없는 값을 어림하는 예가 있다. 그 가운데 하나는 코사인의 값을 일차 보간으로 어림하고 실제 오차를 잰다((2), (4)와 같은 생각). 연습문제 1814 줄과 2120 줄은 겹친 마디의 보간다항식을 구해 값을 어림하고 오차의 상계를 묻고, 2071 줄은 이중 마디 세 개의 보간으로 값을 어림한다((5)와 같은 생각). 2120 줄의 함수는 (2)의 사인과 같은 함수이다."
   - ref: vaes-numerical-analysis

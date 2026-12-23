@@ -11,21 +11,21 @@ requires: [real-number-arithmetic, real-valued-function, recursion-theorem, deri
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Lagrange Interpolation 절, interpolation_A.tex:20–54, 존재와 유일의 정리 80–87, 그 증명 936–1078"
+    loc: "Lagrange Interpolation 절, interpolation_A.tex:20–54, 존재와 유일의 정리 80–87, 그 증명 936–1078, Quadratic Interpolation 소절의 예 411–432, Exercises 절 1473–1669"
     checked: original
-    note: "라그랑주 다항식과 보간다항식의 식을 정하고, 유일하다는 것을 두 다항식의 차의 근의 개수로 보인다. 출처는 마디를 크기순으로 놓고, 이 항목은 순서를 요구하지 않는다. 출처는 라그랑주 다항식의 합이 1 이라는 것과 f − p 를 라그랑주 다항식으로 쓴 식을 연습문제(1473 줄부터)로 두고, x^n 의 계수에 관한 문제(1582 줄부터, 1615 줄부터)도 둔다. 확인 질문 '라그랑주 다항함수를 모두 더하면 무엇인가?'의 답은 이 가운데 첫 문제의 풀이에 있는 등식이다."
+    note: "라그랑주 다항식과 보간다항식의 식을 정하고, 유일하다는 것을 두 다항식의 차의 근의 개수로 보인다. 출처는 마디를 크기순으로 놓고, 이 항목은 순서를 요구하지 않는다. 출처는 라그랑주 다항식의 합이 1 이라는 것과 f − p 를 라그랑주 다항식으로 쓴 식을 연습문제(1473 줄부터)로 두고, x^n 의 계수에 관한 문제(1582 줄부터, 1615 줄부터)도 둔다. 확인 질문 '라그랑주 다항함수를 모두 더하면 무엇인가?'의 답은 이 가운데 첫 문제의 풀이에 있는 등식이다. 예시 '세 점을 지나는 다항함수'처럼 세 점의 자료에서 차수 2 이하의 보간다항식을 구하는 예가 411–432행에 있다. 자료는 다르고 뉴턴 꼴로 적는다."
   - ref: vaes-numerical-analysis
-    loc: "Vandermonde matrix 절과 Lagrange interpolation formula 절, notes/mainmatter/interpolation_approximation.typ:63–130"
+    loc: "Vandermonde matrix 절과 Lagrange interpolation formula 절, notes/mainmatter/interpolation_approximation.typ:63–130, Exercises 절 1207–1209"
     checked: original
-    note: "앞의 절은 방데르몽드 행렬이 가역이라는 것에서 존재와 유일을 얻고, 뒤의 절은 라그랑주 다항식으로 보간다항식을 적는다. (6)은 이 두 길의 답이 같다는 것을 이 사이트의 두 항목 사이에서 적은 것이다."
+    note: "앞의 절은 방데르몽드 행렬이 가역이라는 것에서 존재와 유일을 얻고, 뒤의 절은 라그랑주 다항식으로 보간다항식을 적는다. (6)은 이 두 길의 답이 같다는 것을 이 사이트의 두 항목 사이에서 적은 것이다. 115행은 마디를 더하면 라그랑주 다항식이 모두 바뀐다는 것('all the basis functions change when adding new interpolation nodes')을 이 꼴의 단점으로 들고, 확인 질문 '마디를 하나 더하면 앞에서 구한 라그랑주 다항함수를 그대로 쓸 수 있는가?'와 같은 물음이다. 1207–1209행의 연습문제는 세 점을 지나는 포물선을 구하는 것으로, 예시 '세 점을 지나는 다항함수'와 같은 종류이고 자료는 다르다."
   - ref: mathlib4-numerical-analysis
     loc: "basis, sum_basis, interpolate, eq_interpolate_of_eval_eq, nodal, Mathlib/LinearAlgebra/Lagrange.lean:198, 255, 298, 366, 538"
     checked: original
     note: "체 위의 형식적 다항식으로 같은 사실을 증명한다. 마디 다항식을 nodal 이라 부른다. 라그랑주 다항식의 합이 1 이라는 것이 sum_basis 이다."
   - ref: treil-linear-algebra-done-wrong
-    loc: "Chapter 8, 1.4.2. Lagrange interpolation, p. 223–224"
+    loc: "Chapter 8, 1.4.2. Lagrange interpolation, p. 223–224, 연습문제 1.2, p. 224"
     checked: original
-    note: "점에서의 값을 재는 범함수의 쌍대로 라그랑주 다항식을 만들어 이것이 기저라는 것과 라그랑주 보간의 식을 얻는다. (4)의 일차독립도 같은 방식으로 마디에서의 값을 읽는다."
+    note: "점에서의 값을 재는 범함수의 쌍대로 라그랑주 다항식을 만들어 이것이 기저라는 것과 라그랑주 보간의 식을 얻는다. (4)의 일차독립도 같은 방식으로 마디에서의 값을 읽는다. 연습문제 1.2 는 유일하다는 것을 다항식의 성질이 아니라 선형대수로 증명하게 한다."
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "4.3.7. Lagrange interpolation, Corollary 4.3.26, Theorem 4.3.27, p. 360–362"
     checked: original

@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Exercises 절, diff_int.tex:3452–3514"
+    loc: "Exercises 절, diff_int.tex:3452–3514; Trigonometric Polynomial Approximation (Complex Case) 절, approx_funct_C.tex:440–481, 551–596, 741–776"
     checked: original
-    note: "[0, 2π] 의 적분을 0 과 π 에서의 값으로 적는 공식 πf(0) + πf(π) 를 구하고, 홀수 배의 코사인과 모든 정수 배의 사인에서 정확하며 짝수 배의 코사인에서는 정확하지 않다는 것을 보인다. (2)의 (i)에서 N = 2 인 경우이다."
+    note: "[0, 2π] 의 적분을 0 과 π 에서의 값으로 적는 공식 πf(0) + πf(π) 를 구하고, 홀수 배의 코사인과 모든 정수 배의 사인에서 정확하며 0 이 아닌 짝수 배의 코사인에서는 정확하지 않다는 것을 보인다. (2)의 (i)에서 N = 2 인 경우이다. approx_funct_C.tex:448–481 의 명제와 증명은 등분점에서 복소 지수함수의 값을 더하는 (2)의 (i)이고, 571–593행의 명제는 이산 푸리에 계수가 번호가 N 의 배수만큼 다른 푸리에 계수의 합이라는 것으로, 그 0 번째 계수가 (3)과 같은 식이다. 출처는 이것을 'aliasing' 이라 부르고, 741–776행에서 사다리꼴 공식과 잇는다."
   - ref: lebl-diffyqs
     loc: "4.10.3소절 Poisson kernel (pp.269–271)"
     checked: original

@@ -10,9 +10,9 @@ summary: "마디 k + 1 개에서의 보간다항식의 k 차 계수를 나눈 �
 requires: [real-number-arithmetic, real-valued-function, polynomial-function, product-of-polynomial-functions, roots-of-polynomial-function, coefficients-of-polynomial-function, telescoping-sum, series-indexed-from-zero, polynomial-interpolation]
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Newton Interpolation 절, 정의 interpolation_A.tex:101–110, 정리 111–146, 비고 235–268, 증명 1322–1384"
+    loc: "Newton Interpolation 절, 정의 interpolation_A.tex:101–110, 정리 111–146, 비고 235–268, 증명 1322–1384, 표의 예 528–558, Exercises 절 1582–1811, 2077–2117"
     checked: original
-    note: "나눈 차를 보간다항식의 x^k 의 계수로 정하고 뉴턴 꼴, 점화식, 오차의 식을 정리로 둔다. 출처는 겹친 마디까지 함께 다루고, 이 항목은 서로 다른 마디만 다룬다. 계수를 값의 합으로 쓴 식은 연습문제(1582 줄부터)에 있다. 반례 '값이 부호를 바꾸는 자료의 나눈 차'와 같은 생각이 연습문제(1615 줄부터)에 있다."
+    note: "나눈 차를 보간다항식의 x^k 의 계수로 정하고 뉴턴 꼴, 점화식, 오차의 식을 정리로 둔다. 출처는 겹친 마디까지 함께 다루고, 이 항목은 서로 다른 마디만 다룬다. 계수를 값의 합으로 쓴 식은 연습문제(1582 줄부터)에 있다. 반례 '값이 부호를 바꾸는 자료의 나눈 차'와 같은 생각이 연습문제(1615 줄부터)에 있다. 528–558행의 예는 네 점의 자료로 나눈 차의 표를 만들어 뉴턴 꼴을 적고, 예시 '네 점의 나눈 차 표'와 같은 종류이며 자료는 다르다. 1739행부터의 연습문제는 여섯 점의 표이다. 1589–1612행과 1629–1655행은 차수가 낮은 다항식에서 나눈 차가 0 이고 x^n 에서 1 이라는 것으로 (6)의 뒷부분과 같다. 1671–1737행은 마디가 0, 1, …, m 일 때의 나눈 차를 이항계수로 적고, 2077–2117행은 삼차 나눈 차가 모두 1 이고 세 점의 값이 주어진 다항식을 구한다."
   - ref: vaes-numerical-analysis
     loc: "Gregory–Newton interpolation 절의 Non-equidistant nodes 소절, notes/mainmatter/interpolation_approximation.typ:226–354"
     checked: original

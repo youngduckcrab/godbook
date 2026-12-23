@@ -10,17 +10,17 @@ summary: "행마다 대각성분의 절댓값이 나머지 성분의 절댓값�
 requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, triangle-inequality, maximum-of-finite-set, finite-sum-of-reals, linearity-and-order-of-finite-sums, modulus-of-complex-number, complex-triangle-inequality, complex-finite-sum, complex-field, matrix-over-a-ring, matrix-product-over-a-ring, invertible-matrix-over-a-field, eigenvalue-over-a-field, self-adjoint-map, positive-definite-matrix]
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Cubic Spline Interpolation 절의 Existence of Interpolants 소절, interpolation_B.tex:656–681, Gerschgorin's Theorem 소절, eigenvalues_A.tex:434–520, 정의 solve_equ_B.tex:886–897"
+    loc: "Cubic Spline Interpolation 절의 Existence of Interpolants 소절, interpolation_B.tex:656–681, Gerschgorin's Theorem 소절, eigenvalues_A.tex:434–520, 정의 solve_equ_B.tex:886–897, 정리 898–903"
     checked: original
-    note: "강한 대각우세 행렬이 가역이라는 것과, 고윳값이 원판들의 합집합에 든다는 정리를 증명한다. 출처의 정리는 서로 떨어진 원판의 묶음마다 고윳값의 개수를 세는 문장도 담는데, 그 증명은 고윳값이 행렬에 연속으로 따른다는 것을 쓴다. 이 항목은 앞의 문장만 싣는다."
+    note: "강한 대각우세 행렬이 가역이라는 것과, 고윳값이 원판들의 합집합에 든다는 정리를 증명한다. 출처의 정리는 서로 떨어진 원판의 묶음마다 고윳값의 개수를 세는 문장도 담는데, 그 증명은 고윳값이 행렬에 연속으로 따른다는 것을 쓴다. 이 항목은 앞의 문장만 싣는다. solve_equ_B.tex:898–903 의 정리는 강한 대각우세이면 야코비 방법과 가우스–자이델 방법이 수렴한다는 것이다."
   - ref: mathlib4-numerical-analysis
     loc: "eigenvalue_mem_ball, det_ne_zero_of_sum_row_lt_diag, det_ne_zero_of_sum_col_lt_diag, Mathlib/LinearAlgebra/Matrix/Gershgorin.lean:30, 63, 73"
     checked: original
     note: "게르슈고린의 정리를 먼저 증명하고 거기서 행과 열의 대각우세 행렬의 행렬식이 0 이 아니라는 것을 얻는다. 이 항목은 (1)의 어림에서 가역을 얻고 게르슈고린의 정리를 그 뒤에 둔다."
   - ref: vaes-numerical-analysis
-    loc: "선형계의 연습문제, notes/mainmatter/linear_equations/linear_exercises.typ:103–106, 대각우세의 정의 notes/mainmatter/linear_equations/linear_iterative.typ:118–124"
+    loc: "선형계의 연습문제, notes/mainmatter/linear_equations/linear_exercises.typ:103–106, 대각우세의 정의 notes/mainmatter/linear_equations/linear_iterative.typ:118–124, Jacobi's method 절 같은 파일:245–250"
     checked: original
-    note: "대각우세 행렬이 가역임을 보이라는 연습문제가 있다. 출처의 정의는 등호를 허락하는 부등식이고, 그 정의로는 반례 '등호가 되는 행렬'이 있다. 이 항목은 등호를 뺀 부등식으로 정한다."
+    note: "대각우세 행렬이 가역임을 보이라는 연습문제가 있다. 출처의 정의는 등호를 허락하는 부등식이고, 그 정의로는 반례 '등호가 되는 행렬'이 있다. 이 항목은 등호를 뺀 부등식으로 정한다. linear_iterative.typ:245–250 은 야코비 방법의 수렴을 보이면서 어떤 행렬이 대각우세라 가역이라는 것을 이 연습문제를 가리켜 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -13,7 +13,7 @@ sources:
   - ref: dionne-numerical-analysis
     loc: "Bases of Polynomial, approx_funct_A.tex:686–714; Exercises, approx_funct_A.tex:933–938"
     checked: original
-    note: "686–714행의 예가 (4)의 점화식과 P₀, …, P₃, P_k(1) = 1 을 적는다. 점화식은 미분방정식의 유계인 해가 하나뿐이라는 것에서 얻는 길을 말하고, 로드리그 공식은 보일 수 있다고만 한다. 706행의 미분방정식에는 n(n − 1) 이라고 적혀 있는데, n = 1 과 y = x 를 넣으면 맞지 않는다. n(n + 1) 이어야 한다. 933–938행의 연습문제가 (2)의 노름이다. 출처의 기호는 P_n 이다. 비상업 조건의 저작물이라 예의 수를 옮기지 않았다."
+    note: "686–714행의 예가 (4)의 점화식과 P₀, …, P₃, P_k(1) = 1 을 적는다. 점화식은 미분방정식의 유계인 해가 하나뿐이라는 것에서 얻는 길을 말하고, 로드리그 공식은 보일 수 있다고만 한다. 706행의 미분방정식에는 n(n − 1) 이라고 적혀 있는데, n = 1 과 y = x 를 넣으면 맞지 않는다. n(n + 1) 이어야 한다. 933–938행의 연습문제가 (2)의 노름이다. 출처의 기호는 P_n 이다."
   - ref: dionne-partial-differential-equations
     loc: "Legendre Polynomials P_n(x) on [−1, 1], special_functions.tex:1063–1251"
     checked: original
@@ -30,6 +30,10 @@ sources:
     loc: "4.5절 연습문제 Exercise 4.5.26, trench_real_analysis.tex:19809–19838"
     checked: original
     note: "생성함수로 르장드르 다항식을 정의하고 (4)의 점화식을 보이는 문제이다."
+  - ref: demanet-townsend-extrapolation
+    loc: "3. How good is equally spaced least squares polynomial fitting?, (3.2) (p.11)"
+    checked: original
+    note: "(2)의 직교와 노름을 다른 문헌을 가리켜 인용하고 최소제곱 근사의 행렬을 어림하는 데 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

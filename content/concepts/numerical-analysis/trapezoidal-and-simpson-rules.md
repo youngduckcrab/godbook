@@ -11,17 +11,21 @@ requires: [real-number-arithmetic, order-properties-of-reals, real-valued-functi
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Closed and Open Newton-Cotes Formulae 절, diff_int.tex:564–797; Composite Numerical Integration 절, diff_int.tex:799–1195; Exercises 절, diff_int.tex:2795–2839, 2938–2990"
+    loc: "Closed and Open Newton-Cotes Formulae 절, diff_int.tex:564–797; Composite Numerical Integration 절, diff_int.tex:799–1195; Exercises 절, diff_int.tex:2735–3004"
     checked: original
-    note: "세 공식의 한 구간의 오차와 합성 공식의 오차를 (1), (2)와 같은 꼴로 진술한다. 한 구간의 증명은 564–572행의 적분의 평균값 정리에 점마다 달라지는 도함수의 값을 넣어 쓰고, 이 항목은 도함수의 최솟값과 최댓값으로 양쪽을 누른 부등식을 적분한다. 합성 공식의 증명은 칸마다의 도함수의 값의 평균에 사잇값 정리를 쓴다. 사다리꼴 공식 뒤의 비고는 오차의 분모를 2 로, 심프슨 공식 뒤의 비고는 어림값을 (f(a) + f(m) + f(b))(b − a)/2 로 적는데, 정리의 식과 맞지 않는다. 절 끝의 비고(1149–1195행)는 합성 심프슨 공식에서 값의 반올림 오차가 모두 r 보다 작으면 그것이 결과에 주는 오차가 (b − a)r 이하라고 하고, (6)의 심프슨 공식의 경우이다."
+    note: "세 공식의 한 구간의 오차와 합성 공식의 오차를 (1), (2)와 같은 꼴로 진술한다. 한 구간의 증명은 564–572행의 적분의 평균값 정리에 점마다 달라지는 도함수의 값을 넣어 쓰고, 이 항목은 도함수의 최솟값과 최댓값으로 양쪽을 누른 부등식을 적분한다. 합성 공식의 증명은 칸마다의 도함수의 값의 평균에 사잇값 정리를 쓴다. 사다리꼴 공식 뒤의 비고는 오차의 분모를 2 로, 심프슨 공식 뒤의 비고는 어림값을 (f(a) + f(m) + f(b))(b − a)/2 로 적는데, 정리의 식과 맞지 않는다. 절 끝의 비고(1150–1195행)는 합성 심프슨 공식에서 값의 반올림 오차가 모두 r 보다 작으면 그것이 결과에 주는 오차가 (b − a)r 이하라고 하고, (6)의 심프슨 공식의 경우이다. 2938–3004행의 연습문제는 심프슨 공식이 차수 3 이하의 다항식에서 정확하고 차수 4 에서는 그렇지 않다는 것이고, 예시 '사차함수에서 심프슨 공식의 오차'와 같은 물음이다. 2735–2935행의 연습문제는 합성 공식으로 적분을 어림하고 오차의 상계로 칸의 수를 정한다."
   - ref: vaes-numerical-analysis
-    loc: "Composite methods with equidistant nodes 절, notes/mainmatter/numerical_integration.typ:158–360; Exercises 절, 1102–1149"
+    loc: "Composite methods with equidistant nodes 절, notes/mainmatter/numerical_integration.typ:158–531; Exercises 절, 1061–1063, 1102–1148"
     checked: original
-    note: "합성 사다리꼴 공식과 합성 심프슨 공식을 조각마다의 보간으로 정하고, 도함수의 상한으로 오차의 상계를 적는다. 연습문제(1102행)가 사다리꼴 공식의 오차를 어떤 점에서의 이계도함수의 값으로 적게 하고, (2)의 둘째 식과 같다."
+    note: "합성 사다리꼴 공식과 합성 심프슨 공식을 조각마다의 보간으로 정하고, 도함수의 상한으로 오차의 상계를 적는다. 연습문제(1102행)가 사다리꼴 공식의 오차를 어떤 점에서의 이계도함수의 값으로 적게 하고, (2)의 둘째 식과 같다. 237–260행의 예는 x² 에서 합성 사다리꼴 공식의 오차가 정확히 h²/6 이라는 것이고, 예시 '이차함수에서의 세 합'과 같은 종류이다. 362–420행은 칸마다의 공식의 정확도에서 합성 공식의 오차의 차수를 얻고, 441–531행은 칸의 수가 다른 두 값으로 오차를 어림한다."
   - ref: mathlib4-numerical-analysis
     loc: "trapezoidalError_le, Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean:264; trapezoidalError_le_of_c2, 같은 파일:287"
     checked: original
     note: "합성 사다리꼴 공식의 오차의 절댓값의 상계를 이계도함수의 절댓값의 상계로 진술한다. 상수는 (2)의 둘째 식에서 나오는 1/12 과 같다. 앞의 정리는 이계도함수의 연속을 가정하지 않는다."
+  - ref: trench-differential-equations-bvp
+    loc: "3.2 The Improved Euler Method and Related Methods, Exercise 3.2.32, book/chapters/03/3.2.tex:639–664; 3.3 The Runge-Kutta Method, Exercise 3.3.28, book/chapters/03/3.3.tex:536–560"
+    checked: original
+    note: "미분방정식의 수치해법을 y′ = f(x), y(a) = 0 에 써서 합성 사다리꼴 공식과 합성 심프슨 공식을 얻는 연습문제이다. 차수가 낮은 다항식에 두 공식을 써서 참값과 견주게 한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

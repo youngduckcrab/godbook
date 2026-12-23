@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, tr
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Romberg Integration 절, diff_int.tex:1197–1286; Exercises 절, diff_int.tex:3206–3237"
+    loc: "Romberg Integration 절, diff_int.tex:1197–1286; Richardson Extrapolation 절, diff_int.tex:172–540; Exercises 절, diff_int.tex:2465–2683, 3006–3237"
     checked: original
-    note: "사다리꼴 공식에 리처드슨 외삽을 쓴 것으로 정하고, 칸의 수를 배로 늘릴 때 앞의 값을 다시 쓰는 식을 적는다. 연속함수에서 섞는 횟수를 정해 두고 칸을 늘리면 적분으로 수렴한다는 정리를 귀납으로 증명하고, 이 항목의 (4)는 적분가능한 함수에서 같은 귀납을 쓴다. 연습문제(3206행)가 표의 둘째 열이 심프슨 공식이라는 (2)이다. 외삽의 오차는 앞의 절의 일반론을 가리키고, 사다리꼴 공식이 그 가정을 만족한다는 것은 베르누이 다항식의 절에서 보인다."
+    note: "사다리꼴 공식에 리처드슨 외삽을 쓴 것으로 정하고, 칸의 수를 배로 늘릴 때 앞의 값을 다시 쓰는 식을 적는다. 연속함수에서 섞는 횟수를 정해 두고 칸을 늘리면 적분으로 수렴한다는 정리를 귀납으로 증명하고, 이 항목의 (4)는 적분가능한 함수에서 같은 귀납을 쓴다. 연습문제(3206행)가 표의 둘째 열이 심프슨 공식이라는 (2)이다. 외삽의 오차는 앞의 절의 일반론을 가리키고, 사다리꼴 공식이 그 가정을 만족한다는 것은 베르누이 다항식의 절에서 보인다. 1214–1236행이 확인 질문 '칸의 수를 배로 늘릴 때 사다리꼴 공식의 값을 처음부터 다시 셈해야 하는가?'의 답에 있는 식이다. 1240행부터는 연속이기만 한 함수에도 쓸 수 있다고 적는다. 3006–3204행의 연습문제는 롬베르크 표를 셈한다."
   - ref: vaes-numerical-analysis
     loc: "Richardson extrapolation and Romberg's method 절, notes/mainmatter/numerical_integration.typ:535–724; Exercises 절, 1097–1100"
     checked: original
