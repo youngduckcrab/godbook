@@ -11,21 +11,21 @@ requires: [number-field, units-of-a-number-field, signature-of-a-number-field, r
 proof: full
 sources:
   - ref: stein-algebraic-number-theory
-    loc: "8.1절 The Group of Units, Theorem 8.1.2 p.87, 증명 pp.90–93, r + s = 1 인 경우 p.92; 8.2.1절 Pell's Equation pp.93–94; 20장 Exercises, 33과 34 p.206"
+    loc: "8.1절 The Group of Units, Theorem 8.1.2 p.87, 증명 pp.90–93, r + s = 1 인 경우 p.92; 8.2.1절 Pell's Equation pp.93–94; 8.2.2절 Examples with Various Signatures, pp.94–96; 20장 Exercises, 33–35 p.206"
     checked: original
-    note: "Theorem 8.1.2 는 가역원군이 1의 거듭제곱근으로 된 유한 순환군과 계수 r + s − 1 인 자유 아벨군의 곱이라고 진술한다. 상이 초평면을 생성한다는 것을 출처는 직교 여공간의 벡터가 정하는 일차형식마다 값이 0 이 아닌 가역원을 찾아 보이고, 이 항목은 가역원 ρ개를 찾아 행렬식으로 보인다. 연습문제 33 은 어떤 계수가 나오는지, 34 는 가역원군이 유한할 때 어떤 군이 나오는지 묻는다. 34 는 (5)와 이어진다. 93–94쪽은 실이차체에서 이 정리를 펠 방정식의 해에 쓴다."
+    note: "Theorem 8.1.2 는 가역원군이 1의 거듭제곱근으로 된 유한 순환군과 계수 r + s − 1 인 자유 아벨군의 곱이라고 진술한다. 상이 초평면을 생성한다는 것을 출처는 초평면의 직교 여공간에 들지 않는 벡터가 정하는 일차형식마다 값이 0 이 아닌 가역원을 찾아 보이고, 이 항목은 가역원 ρ개를 찾아 행렬식으로 보인다. 연습문제 33 은 어떤 계수가 나오는지, 34 는 가역원군이 유한할 때 어떤 군이 나오는지 묻는다. 34 는 (5)와 이어진다. 35 의 (a)는 Q(ζ₅) 의 유형이 (0, 2)임을 보이라고 하는데, '차수가 4 인 수체의 ρ'에 나오는 체이다. 93–94쪽은 실이차체에서 이 정리를 펠 방정식의 해에 쓴다. 95쪽은 유형이 (0, 3)인 수체에서 두 가역원의 로그가 서로의 실수배가 아님을 좌표의 부호로 보인다. '로그 매장의 상이 일차독립인 두 가역원'과 같은 생각이고 수체는 다르다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "17장 Structure of the Group of Units in a Number Ring, Theorem 102 와 기본 가역원의 정의, N.B. p.106, 증명 pp.106–112, r = 0 인 경우 pp.105–106"
+    loc: "17장 Structure of the Group of Units in a Number Ring, Theorem 102 와 기본 가역원의 정의, N.B. p.106, 증명 pp.106–115, r = 0 인 경우 pp.105–106; Proposition 97 과 Lemma 98 pp.102–103; Theorem 105 p.118"
     checked: original
-    note: "Theorem 102 가 (3)과 같은 내용이다. 출처는 정리가 말하는 가역원의 집합을 fundamental units 라 부른다. 자리 하나만 큰 가역원을 자리마다 찾아 r + s − 1 개의 로그 벡터가 일차독립임을 행렬식으로 보이는 것은 (2)의 증명과 같은 줄기이다. 출처는 행렬식이 0 이 아니도록 가역원을 하나씩 더해 가고, 이 항목은 한꺼번에 얻은 가역원의 행렬이 가역임을 가장 큰 성분을 보아 증명한다. 105–106쪽은 (5)의 ρ = 0 인 수체를 찾는다."
+    note: "Theorem 102 가 ρ ≥ 1 일 때의 (3)과 같은 내용이다. 출처는 정리가 말하는 가역원의 집합을 fundamental units 라 부른다. 가역원 r + s − 1 개를 찾아 그 로그 벡터가 일차독립임을 행렬식으로 보이는 것은 (2)의 증명과 같은 줄기이다. 출처는 일차형식의 값이 0 이 아닌 가역원이 있다는 Lemma 103 을 써서 행렬식이 0 이 아니도록 가역원을 하나씩 더해 가고, 이 항목은 한꺼번에 얻은 가역원의 행렬이 가역임을 가장 큰 성분을 보아 증명한다. 105–106쪽은 (5)의 ρ = 0 인 수체를 찾는다. 106쪽의 N.B. 는 실이차체의 경우로 (7)과 이어진다. Proposition 97 은 Q(√2) 의 가역원이 1 + √2 의 거듭제곱에 부호를 붙인 것 전체라는 것이고, 'W_K 의 기저를 주지만 기본 가역원계가 아닌 열'에 나오는 체이다. Theorem 105 는 기본 가역원의 로그 벡터가 logarithm space 의 기저라는 것으로 (1)과 이어진다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean:315–344, unitLattice_span_eq_top; :356–357, rank; :382–386, unitLattice_rank; :457–461, fundSystem; :487–503, exist_unique_eq_mul_prod"
     checked: original
     note: "unitLattice_span_eq_top 은 대각성분의 절댓값이 같은 열의 나머지 성분의 절댓값의 합보다 큰 행렬의 행렬식이 0 이 아니라는 보조정리를 쓴다. (2)의 증명에서 0 이 아닌 해 c 로 하는 논법이 그 보조정리의 증명에 해당한다. exist_unique_eq_mul_prod 가 (3)의 유일한 표현이다."
   - ref: chen-napkin
-    loc: "Bonus: Let's solve Pell's equation! 장, Dirichlet's unit theorem 절, 정리 [Dirichlet's unit theorem] alg-NT/pell.tex:87–96, 기본 가역원의 정의 :101, 예 [Some unit groups] :104–127"
+    loc: "Bonus: Let's solve Pell's equation! 장, Dirichlet's unit theorem 절, 정리 [Dirichlet's unit theorem] alg-NT/pell.tex:87–96, 기본 가역원의 정의 :101, 예 [Some unit groups] :104–127; Finding fundamental units 절, 표와 정리 [Fundamental units of Pell's equations] :132–179"
     checked: original
-    note: "출처는 정리를 'without proof' 로 인용한다. 진술은 (3)의 꼴이고, 가역원들을 고른 것을 fundamental units 라 부른다. 예의 K = Q(√3) 은 첫째 예시와 같은 수체이다."
+    note: "출처는 정리를 'without proof' 로 인용한다. 진술은 (3)의 꼴이고, 가역원들을 고른 것을 fundamental units 라 부른다. 예의 K = Q(√3) 은 'ℚ(√3) 의 기본 가역원 넷'과 같은 수체이고, 출처도 2 + √3 과 그 역원 2 − √3 을 든다. 예의 K = Q(i) 는 (5)에 드는 수체이다. Finding fundamental units 절은 실이차체 몇 개의 기본 가역원의 표를 싣고, 펠 방정식의 가장 작은 해로 기본 가역원을 찾는다. (7)과 이어진다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

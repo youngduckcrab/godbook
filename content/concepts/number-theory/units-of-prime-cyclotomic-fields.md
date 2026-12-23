@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "Lemma 3 이 (3)의 (i)과 같은 내용이다. 출처는 'every unit u ∈ Z[ζ_p]^× can be written as u = xζ_p^n for some n ∈ Z and x ∈ Z[ζ_p]^× such that x ∈ R' 라고 적고, 증명은 형식화한 저장소에 맡긴다. 출처의 형식 진술은 x 가 실수라는 것을 켤레로 고정된다는 조건으로 적는데, 이 항목도 그 조건으로 쓴다. 이 항목은 k 와 x 가 어디까지 정해지는지를 (3)의 (ii)에 더했다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "17장 Structure of the Group of Units in a Number Ring, (2) Cyclotomic number fields p.103, Proposition 99 와 그 뒤의 문단 p.104"
+    loc: "17장 Structure of the Group of Units in a Number Ring, (2) Cyclotomic number fields p.103, Proposition 99 와 그 뒤의 N.B. 와 문단 p.104"
     checked: original
-    note: "Proposition 99 는 홀수인 소수 p 에서 원분체의 모든 가역원이 1의 거듭제곱근 하나와 실수인 양의 가역원 (p − 3)/2 개의 정수 거듭제곱의 곱으로 꼭 한 가지로 써진다고 진술하고, 증명은 다른 책을 가리킨다. (5)의 (ii), (iii)과 이어진다. (5)의 (ii)의 m − 1 이 (p − 3)/2 이다. 뒤의 문단은 (1)의 1의 거듭제곱근 2p 개를 역시 다른 책을 가리켜 적는다. 출처가 e^{πi/p} = ω^{(p+1)/2} 라고 적은 곳은 오른쪽에 −1 을 곱해야 맞다. p = 3 이면 왼쪽은 원시 6제곱근이고 ω² 은 원시 3제곱근이다."
+    note: "Proposition 99 의 (i)은 p = 3 일 때 가역원이 1 의 6제곱근 여섯 개라는 것이고 (6)의 p = 3 인 경우와 같다. (ii)는 5 이상인 소수 p 에서 원분체의 모든 가역원이 1의 거듭제곱근 하나와 실수인 양의 가역원 (p − 3)/2 개의 정수 거듭제곱의 곱으로 꼭 한 가지로 써진다고 진술하고, 증명은 다른 책을 가리킨다. (5)의 (ii), (iii)과 이어진다. (5)의 (ii)의 m − 1 이 (p − 3)/2 이다. 뒤의 문단은 (1)의 1의 거듭제곱근 2p 개를 역시 다른 책을 가리켜 적는다. 출처는 e^{πi/p} = ω^{(p+1)/2} 라고 적는데, ω^{(p+1)/2} 은 e^{πi/p} 에 −1 을 곱한 수이다. p = 3 이면 왼쪽은 원시 6제곱근이고 ω² 은 원시 3제곱근이다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean:900–937, IsCyclotomicExtension.Rat.torsionOrder_eq"
     checked: original
     note: "모든 자연수 n 에서 n번째 원분체 안의 1의 거듭제곱근의 개수가 n 이 짝수이면 n, 홀수이면 2n 이라는 정리이다. (1)은 n 이 홀수인 소수인 경우이다. 출처는 1의 거듭제곱근을 더 붙여도 원분체의 차수가 같다는 것에서 오일러 피 함수의 값을 비교한다."
+  - ref: stein-algebraic-number-theory
+    loc: "8.2.2절 Examples with Various Signatures, pp.96–97; 20장 Exercises, 35 p.206"
+    checked: original
+    note: "96쪽은 Q(ζ₁₁) 의 유형이 (0, 5)이고 가역원군이 원소 22개인 순환군과 ℤ 네 개의 곱이라는 것을 Sage 로 계산한다. (1), (5)의 (ii)의 p = 11 인 경우이고, 'p 가 11 일 때 E 의 기본 가역원계의 길이는 얼마일까요?'와 같은 체이다. 97쪽은 Q(ζ₂₉) 의 가역원군의 생성원을 늘어놓고, 가역원군의 유한 생성 부분군을 주는 cyclotomic units 를 다른 책에 맡긴다. 연습문제 35 는 Q(ζ₅) 의 가역원군의 생성원을 구하라고 한다. (6)의 p = 5 인 경우이고, 'p 가 5 일 때 1 + ω 를 돌려 실수로 만들기'와 같은 체이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

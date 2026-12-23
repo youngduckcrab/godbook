@@ -11,13 +11,13 @@ requires: [roots-of-unity, cyclotomic-field, ring-of-integers-of-a-number-field,
 proof: full
 sources:
   - ref: best-et-al-flt-regular-primes
-    loc: "1절 Introduction 의 Theorem 1 바로 뒤 문단 pp.36:1–36:2; 3절 About the proof of case I, is_regular_number 와 is_regular_prime p.36:5"
+    loc: "1절 Introduction 의 Theorem 1 바로 뒤 문단 pp.36:1–36:2; 3절 About the proof of case I, is_regular_number 와 is_regular_prime pp.36:5–36:6; 5절 Future work p.36:7"
     checked: original
-    note: "p.36:1 이 'regular means that p does not divide the class number of the cyclotomic field Q(ζ_p)' 라고 정한다. 이 항목의 정의와 같다. 출처는 소수 2 에도 이 말을 쓰고(p.36:5), 이 항목은 홀수인 소수에만 쓴다. 직관에 적은 100 보다 작은 정칙이 아닌 소수, 정칙 소수의 비율에 대한 예상은 p.36:2 의 말이다."
+    note: "p.36:1 이 'regular means that p does not divide the class number of the cyclotomic field Q(ζ_p)' 라고 정한다. 이 항목의 정의와 같다. 출처는 소수 2 에도 이 말을 쓰고(p.36:5), 이 항목은 홀수인 소수에만 쓴다. 직관에 적은 100 보다 작은 정칙이 아닌 소수, 정칙 소수의 비율에 대한 예상, 정칙 소수가 무한히 많다는 증명이 없다는 것은 p.36:2 의 말이다. p.36:7 은 베르누이 수의 분자로 하는 다른 정의를 말하고, 두 정의가 동치라는 것의 증명은 앞으로 할 일로 남긴다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "1장 Motivation for Algebraic Number Theory: Fermat's Last Theorem p.6; 12장 Ideal-Class Group and the Class Number, Definitions p.66"
+    loc: "1장 Motivation for Algebraic Number Theory: Fermat's Last Theorem p.6; 12장 Ideal-Class Group and the Class Number, Definitions p.66, 류수 1 과 유일 인수분해의 동치 p.69, Corollary 73 p.70"
     checked: original
-    note: "p.6 은 소수 p 번째 원분체의 정수환이 유일 인수분해 정역인 p 를 묻고, 답이 19 이하인 모든 p 이며 다른 것은 없다고 증명 없이 적는다. 직관의 23 이야기는 이 말과 Best 외의 p.36:2 를 함께 읽은 것이다. p.66 이 류수의 정의이다. (3)은 류수가 1 이면 정칙이라는 것이다."
+    note: "p.6 은 소수 p 번째 원분체의 정수환이 유일 인수분해 정역인 p 를 묻고, 답이 19 이하인 모든 p 이며 다른 것은 없다고 증명 없이 적는다. p = 23 에서 유일 인수분해 정역이 아니라는 것은 쿰머가 증명했다고 적는다. 직관의 23 이야기는 이 말과 Best 외의 p.36:2 를 함께 읽은 것이다. p.66 이 류수의 정의이다. Corollary 73 은 홀수인 소수 p 에서 p 번째 원분체의 류수가 1 인 것이 정확히 p 가 19 이하일 때라는 것을 증명 없이 적는다. (3)이 드는 3, 5, 7, 11 이 이 범위에 든다. (3)의 첫 문장은 류수가 1 이면 정칙이라는 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

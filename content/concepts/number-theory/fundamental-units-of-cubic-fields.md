@@ -13,7 +13,7 @@ sources:
   - ref: stein-algebraic-number-theory
     loc: "8.2.2절 Examples with Various Signatures, pp.94–95"
     checked: original
-    note: "출처는 K = Q(∛2) 의 유형이 (1, 1)이라는 것과, 1의 거듭제곱근이 아닌 생성원으로 a − 1 을 Sage 로 계산해 보인다. a − 1 은 (4)의 η 의 역원이다. 기본 가역원이라는 것의 증명은 이 대목에 없고, 이 항목의 (2)–(4)는 이 사이트가 적은 증명이다."
+    note: "출처는 K = Q(∛2) 의 유형이 (1, 1)이라는 것과, 가역원군의 생성원 −1 과 a − 1 을 Sage 로 계산해 보인다. a − 1 은 (4)의 η 의 역원이다. 기본 가역원이라는 것의 증명은 이 대목에 없고, 이 항목의 (2)–(4)는 이 사이트가 적은 증명이다."
   - ref: chen-napkin
     loc: "Bonus: Let's solve Pell's equation! 장, Dirichlet's unit theorem 절, 예 [Some unit groups] 의 (c) alg-NT/pell.tex:121–125, 그 뒤의 문장 :129–130"
     checked: original

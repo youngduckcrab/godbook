@@ -13,15 +13,15 @@ sources:
   - ref: stein-algebraic-number-theory
     loc: "8.1절 The Group of Units, 로그 사상의 정의와 Lemma 8.1.6, Lemma 8.1.7, Lemma 8.1.8 p.89, Lemma 8.1.9 p.90; 8.2.2절 Examples with Various Signatures, pp.94–97"
     checked: original
-    note: "출처의 로그 사상은 좌표마다 log |σ_i(a)| 이고 실매장이 아닌 매장에도 2 를 곱하지 않는다. 그래서 상이 놓이는 초평면이 x₁ + ⋯ + x_r + 2x_{r+1} + ⋯ + 2x_{r+s} = 0 이다(Lemma 8.1.6). 이 항목은 r 보다 큰 번호의 좌표에 2 를 곱해 좌표의 합이 0 이 되게 한다. (2)가 Lemma 8.1.6, (3)이 Lemma 8.1.7 과 Lemma 8.1.8, (4)가 Lemma 8.1.9 에 해당한다. 95쪽은 삼차체 Q(∛2) 의 가역원의 상이 직선 x₁ + 2x₂ = 0 위에 놓이는 것을 수치로 보인다. '유형이 (1, 1)인 수체'와 같은 체이다."
+    note: "출처의 로그 사상은 좌표마다 log |σ_i(a)| 이고 실매장이 아닌 매장에도 2 를 곱하지 않는다. 그래서 상이 놓이는 초평면이 x₁ + ⋯ + x_r + 2x_{r+1} + ⋯ + 2x_{r+s} = 0 이다(Lemma 8.1.6). 이 항목은 r 보다 큰 번호의 좌표에 2 를 곱해 좌표의 합이 0 이 되게 한다. (2)가 Lemma 8.1.6, (3)이 Lemma 8.1.7 과 Lemma 8.1.8, (4)가 Lemma 8.1.9 에 해당한다. 95쪽은 삼차체 Q(∛2) 의 가역원의 상이 직선 x₁ + 2x₂ = 0 위에 놓이는 것을 수치로 보인다. '유형이 (1, 1)인 수체'와 같은 체이고, 가역원도 같은 a − 1 이다. 2 를 곱하지 않은 좌표이므로 '2 를 곱하지 않으면 합이 0 이 아니다'와 같은 수가 나온다. 이어서 −1 의 상이 0 임을 계산하고, 유형이 (0, 3), (3, 0), (0, 5)인 수체에서도 가역원의 상을 계산한다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "17장 Structure of the Group of Units in a Number Ring, Theorem 102 의 증명 pp.106–110, 특히 logarithm space p.109"
+    loc: "17장 Structure of the Group of Units in a Number Ring, Theorem 102 의 증명 pp.106–110, 특히 Claim 1 과 Claim 2 pp.107–108, logarithm space p.109; Scholium on the Logarithm Space 와 Theorem 105 p.118; Proposition 97 p.102"
     checked: original
-    note: "출처는 켤레의 절댓값의 로그를 좌표로 하는 공간을 logarithm space 라 부르고, 좌표 하나를 뺀 r + s − 1 개의 수로 일차독립을 따진다."
+    note: "출처는 켤레 n개 모두의 절댓값의 로그를 좌표로 하는 벡터 전체의 집합을 logarithm space 라 부른다. 실수가 아닌 켤레는 짝이 되는 두 좌표로 들어가므로 이 항목처럼 2 를 곱하지 않는다. Claim 2 의 증명(p.108)은 노름의 절댓값이 1 이라는 등식에 로그를 취해 실수가 아닌 켤레의 짝에 2 가 곱해진 합이 0 임을 얻는데, (2)와 같은 등식이다. 이것으로 처음 r + s − 1 개의 좌표만으로 일차독립을 따진다. 118쪽은 이 대응이 준동형이고 핵이 1의 거듭제곱근 전체라는 것을 적는다. (1), (3)과 같은 내용이다. Proposition 97 의 체와 가역원 1 + √2 는 'ℚ(√2) 의 가역원'에도 나온다."
   - ref: mathlib4-number-fields
-    loc: "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean:80–86, logEmbedding; :92–98, sum_logEmbedding_component; :111–123, logEmbedding_eq_zero_iff; :125–128, logEmbedding_ker; :176–195, unitLattice_inter_ball_finite"
+    loc: "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean:80–86, logEmbedding; :92–98, sum_logEmbedding_component; :111–123, logEmbedding_eq_zero_iff; :125–128, logEmbedding_ker; :176–195, unitLattice_inter_ball_finite; Mathlib/NumberTheory/NumberField/Units/Basic.lean:137–141, sum_mult_mul_log"
     checked: original
-    note: "출처는 실매장이 아닌 자리에 mult = 2 를 곱하고, 자리 하나를 빼서 r + s − 1 개의 좌표만 쓴다. 뺀 좌표는 합이 0 이라는 등식으로 정해진다. 이 항목은 빼지 않고 합이 0 인 부분공간 안에서 말한다. 이산이라는 것의 증명은 매장의 값이 유계인 정수환의 원소가 유한 개라는 것을 쓰는 점에서 (4)의 증명과 같다."
+    note: "출처는 실매장이 아닌 자리에 mult = 2 를 곱하고, 자리 하나를 빼서 r + s − 1 개의 좌표만 쓴다. 뺀 좌표는 합이 0 이라는 등식으로 정해진다. sum_mult_mul_log 는 자리 하나를 빼기 전의 이 등식이고 (2)와 같다. 이 항목은 빼지 않고 합이 0 인 부분공간 안에서 말한다. 이산이라는 것의 증명은 매장의 값이 유계인 정수환의 원소가 유한 개라는 것을 쓰는 점에서 (4)의 증명과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,9 @@ requires: [roots-of-unity, cyclotomic-field, ring-of-integers-of-a-number-field,
 proof: full
 sources:
   - ref: best-et-al-flt-regular-primes
-    loc: "1절 Introduction, Theorem 1 p.36:1, Theorem 2 와 그 앞뒤의 문단 p.36:2; 3절 About the proof of case I, Lemma 3 과 정리 caseI p.36:5"
+    loc: "1절 Introduction, Theorem 1 p.36:1, Theorem 2 와 그 앞뒤의 문단 p.36:2; 2절 Cyclotomic fields 의 첫 문단 p.36:2; 3절 About the proof of case I, Lemma 3 과 정리 caseI p.36:5; 5절 Future work, Theorem 4 p.36:7"
     checked: original
-    note: "Theorem 2 (Case I) 가 (4)의 (i)과 같은 내용이다. 출처는 이 경우의 증명을 형식화한 일을 이야기하고 증명은 저장소와 계획서에 맡긴다. 논문에는 p.36:5 의 Lemma 3(가역원의 꼴)만 진술되어 있다. (1)–(4)의 증명은 아래 Wright 의 줄거리를 따라 이 사이트가 썼다. Theorem 1 은 xyz ≠ 0 인 해가 없다는 더 강한 정리이고, 출처는 xyz 가 p 로 나누어떨어지는 나머지 경우를 Case II 라 하며 Kummer's lemma 가 필요하다고 적는다. 이 항목은 그 경우를 다루지 않는다. p.36:5 는 p = 3 인 경우가 이런 도구 없이 된다고 적는다."
+    note: "Theorem 2 (Case I) 가 (4)의 (i)과 같은 내용이다. 출처는 이 경우의 증명을 형식화한 일을 이야기하고 증명은 저장소와 계획서에 맡긴다. 2절은 xᵖ + yᵖ 을 ζ_p 를 쓴 일차식의 곱으로 적는데 (1)의 (i)과 같은 식이다. 3절에서 번호를 붙여 진술한 보조정리는 가역원의 꼴에 관한 Lemma 3 이다. (1)–(4)의 증명은 아래 Wright 의 줄거리를 따라 이 사이트가 썼다. Theorem 1 은 xyz ≠ 0 인 해가 없다는 더 강한 정리이고, 출처는 xyz 가 p 로 나누어떨어지는 나머지 경우를 Case II 라 하며 Kummer's lemma 가 필요하다고 적는다(진술은 Theorem 4). p.36:1 은 지수가 홀수인 소수인 경우로 줄일 수 있다고 적는데, (5)와 같은 생각이다. 이 항목은 그 경우를 다루지 않는다. p.36:5 는 p = 3 인 경우가 이런 도구 없이 된다고 적는다."
   - ref: wright-theory-of-algebraic-numbers
     loc: "1장 Motivation for Algebraic Number Theory: Fermat's Last Theorem pp.5–6"
     checked: original

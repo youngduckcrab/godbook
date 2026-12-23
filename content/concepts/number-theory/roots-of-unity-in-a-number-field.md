@@ -11,21 +11,21 @@ requires: [number-field, embeddings-of-a-number-field, ring-of-integers-of-a-num
 proof: full
 sources:
   - ref: wright-theory-of-algebraic-numbers
-    loc: "17장 Structure of the Group of Units in a Number Ring, Proposition 100 과 증명 pp.104–105, Lemma 101 과 증명, 그 뒤의 N.B. p.105, Theorem 102 뒤의 N.B. p.106, Proposition 99 뒤의 문단 p.104"
+    loc: "17장 Structure of the Group of Units in a Number Ring, Proposition 100 과 증명 pp.104–105, Lemma 101 과 증명, 그 뒤의 N.B. p.105, Theorem 102 뒤의 N.B. p.106, Proposition 99 뒤의 문단 p.104, Quadratic number fields 의 예와 Proposition 96 pp.101–102"
     checked: original
-    note: "Proposition 100 이 (1)의 첫 문장이다. 출처는 켤레의 절댓값이 정한 수를 넘지 않는 원소가 유한 개라는 Lemma 101 로 유한성을 보이고, 체의 곱셈군의 유한 부분군이 순환군이라는 것은 'proof: exercise' 라며 남긴다. 105쪽의 N.B. 는 1 과 −1 이 늘 들어 있다는 것과 그 둘뿐일 수 있다는 것을 적는다. 106쪽의 N.B. 는 실이차체의 경우를, 1 과 −1 만이 실수인 1의 거듭제곱근이라는 것으로 설명한다. (5)의 증명과 같은 생각이다. 104쪽은 p 번째 원분체에 든 1의 거듭제곱근이 2p 개라는 것을 다른 책의 결과로 적는다."
+    note: "Proposition 100 이 (1)의 첫 문장이다. 출처는 켤레의 절댓값이 정한 수를 넘지 않는 원소가 유한 개라는 Lemma 101 로 유한성을 보이고, 체의 곱셈군의 유한 부분군이 순환군이라는 것은 'proof: exercise' 라며 남긴다. 105쪽의 N.B. 는 1 과 −1 이 늘 들어 있다는 것과 그 둘뿐일 수 있다는 것을 적는다. 106쪽의 N.B. 는 실이차체의 경우를, 1 과 −1 만이 실수인 1의 거듭제곱근이라는 것으로 설명한다. (5)의 증명과 같은 생각이다. 104쪽은 p 번째 원분체에 든 1의 거듭제곱근이 2p 개라는 것을 다른 책의 결과로 적는다. Proposition 96 은 허이차체의 가역원 전체를 적는데, 그 가역원이 모두 1의 거듭제곱근이고 (6)의 허이차체의 경우와 같은 집합이다. 101–102쪽은 m = −2 일 때 가역원이 1 과 −1 뿐임을 계산하며, '실매장이 없는데 μ(K) 가 1 과 −1 뿐인 수체'와 같은 체이다."
   - ref: stein-algebraic-number-theory
-    loc: "8.1절 The Group of Units, Lemma 8.1.7 과 Lemma 8.1.8 p.89; 20장 Exercises, 32 p.206"
+    loc: "8.1절 The Group of Units, Theorem 8.1.2 p.87, Lemma 8.1.7 과 Lemma 8.1.8 p.89; 8.2.2절 Examples with Various Signatures, pp.94, 96; 20장 Exercises, 32 p.206"
     checked: original
-    note: "Lemma 8.1.8 은 로그 사상의 핵이 유한 순환군이라고 진술한다. 핵이 1의 거듭제곱근 전체라는 것은 Theorem 8.1.2 의 진술에서 'a finite cyclic group of roots of unity' 로 나타난다. 연습문제 32 는 수체를 바꾸어 갈 때 어떤 유한군이 나오는지 묻는다. (1), (2), (4)와 이어지는 물음이다."
+    note: "Lemma 8.1.8 은 로그 사상의 핵이 유한 순환군이라고 진술한다. 핵이 1의 거듭제곱근 전체라는 것은 Theorem 8.1.2 의 진술에서 'a finite cyclic group of roots of unity' 로 나타난다. 연습문제 32 는 수체를 바꾸어 갈 때 어떤 유한군이 나오는지 묻는다. (1), (2), (4)와 이어지는 물음이다. 94쪽과 96쪽은 Q(i) 와 Q(ζ₁₁) 의 가역원군을 Sage 로 계산하고, 1의 거듭제곱근의 부분은 원소가 4개, 22개인 순환군으로 나온다."
   - ref: chen-napkin
-    loc: "Bonus: Let's solve Pell's equation! 장, Dirichlet's unit theorem 절, 정의 alg-NT/pell.tex:56–59, 예 [Examples of μ(O_K)] :60–76, 연습문제 :77–81"
+    loc: "Bonus: Let's solve Pell's equation! 장, Dirichlet's unit theorem 절, 정의 alg-NT/pell.tex:56–59, 예 [Examples of μ(O_K)] :60–76, 연습문제 :77–81; Units 절, 예 [Examples of units in a number field] :24–26; Algebraic integers 장, 문제 [Kronecker's theorem] alg-NT/numfield.tex:319–329 와 그 다음 문제 :331–335"
     checked: original
-    note: "정의가 이 항목의 μ(K) 와 같은 집합이다. 예의 세 이차체는 (6)에 든다. 연습문제는 이 집합이 어떤 정수 n 에 대한 xⁿ − 1 의 근 전체라는 것을 보이라고 한다. (1)의 μ(K) = μ_w 이다."
+    note: "정의가 이 항목의 μ(K) 와 같은 집합이다. 예의 세 이차체는 (6)에 든다. 연습문제는 이 집합이 어떤 정수 n 에 대한 xⁿ − 1 의 근 전체라는 것을 보이라고 한다. (1)의 μ(K) = μ_w 이다. pell.tex 의 24–26줄은 정수환에 든 1의 거듭제곱근이 가역원이라는 것과 1, −1 이 그 특별한 경우라는 것을 적는다. 문제 [Kronecker's theorem] 은 켤레의 절댓값이 모두 1 인 대수적 정수가 1의 거듭제곱근임을 보이라는 것이고 (3)의 (i)과 같은 내용이다. 그 다음 문제는 절댓값이 1 이면서 1의 거듭제곱근이 아닌 대수적 정수가 있는지 묻는다. '자신의 절댓값은 1 이지만 1의 거듭제곱근이 아닌 가역원'이 그런 수이다."
   - ref: mathlib4-number-fields
-    loc: "Mathlib/NumberTheory/NumberField/Units/Basic.lean:152–159, mem_torsion; :171–172, IsCyclic 의 instance; :205–214, rootsOfUnity_eq_torsion; :216–227, map_complexEmbedding_torsion; :229–234, even_torsionOrder; :240–271, torsion_eq_one_or_neg_one_of_nrRealPlaces_pos 부터 torsionOrder_eq_two_of_odd_finrank 까지"
+    loc: "Mathlib/NumberTheory/NumberField/Units/Basic.lean:152–159, mem_torsion; :161–169, Finite 의 instance; :171–172, IsCyclic 의 instance; :205–214, rootsOfUnity_eq_torsion; :216–227, map_complexEmbedding_torsion; :229–234, even_torsionOrder; :240–271, torsion_eq_one_or_neg_one_of_nrRealPlaces_pos 부터 torsionOrder_eq_two_of_odd_finrank 까지"
     checked: original
-    note: "차례로 (3), (1)의 순환군, (1)의 μ(K) = μ_w, (7), (2)의 짝수, (5)에 해당한다. 출처는 매장 대신 무한 자리마다의 절댓값으로 진술한다."
+    note: "차례로 (3)의 (i), (1)의 유한집합, (1)의 순환군, (1)의 μ(K) = μ_w, (7), (2)의 짝수, (5)에 해당한다. 출처는 매장 대신 무한 자리마다의 절댓값으로 진술한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
