@@ -1,0 +1,9 @@
+type: web
+authors: [The PFR project contributors]
+title: "Formalization of the Polynomial Freiman-Ruzsa Conjecture of Marton — PFR/ForMathlib/Entropy/Basic.lean"
+edition: "GitHub 저장소 teorth/pfr 의 Lean 원본, 커밋 f494b1178185ae80757f60a08276e1b2fbdbc66f (2026-12-15)"
+year: 2026
+url: https://github.com/teorth/pfr
+access: open
+license: Apache License 2.0 (저장소의 LICENSE 파일)
+note: "마턴의 추측의 형식 증명 저장소 가운데 확률변수의 엔트로피, 조건부 엔트로피, 연쇄 법칙, 상호정보량, 조건부 상호정보량을 다룬 파일을 쓴다. 저자 전체의 이름은 저장소의 CITATION.cff 에 있다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다."

@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Edward Witten]
+title: "A Mini-Introduction To Information Theory"
+edition: arXiv:1805.11965
+year: 2018
+url: https://arxiv.org/abs/1805.11965
+arxiv: "1805.11965"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "고전 정보이론(2절)과 양자 정보이론(3절)의 짧은 입문이다. 2절의 엔트로피, 조건부 엔트로피, 상호정보량, 상대 엔트로피와 그 단조성, 강한 준가법성을 쓴다. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 인용만 한다. arXiv 쪽의 마지막 갱신일은 2019-10-04. PDF 40쪽이고 첫 쪽(표지)에는 쪽 번호가 없으며, 인쇄 쪽 = PDF 쪽 − 1. PDF sha256 7d34a02113d106be0d04ec8fcf0f6fcd8d648374a7f0eb1cc3ad821d579255a4."

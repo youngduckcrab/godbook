@@ -16,6 +16,10 @@ function fix(children) {
     if (node.type === 'text') {
       const prev = children[i - 1];
       const next = children[i + 1];
+      // 닫는 괄호 바로 뒤이고 한글이나 문장부호 앞인 것("분류의 (4)"는)은 닫는 따옴표이다.
+      node.value = node.value
+        .replace(/([)\]])“(?=[가-힣.,)])/g, '$1”')
+        .replace(/([)\]])‘(?=[가-힣.,)])/g, '$1’');
       if (isInlineMath(prev)) {
         // 수식 바로 뒤: 닫는 따옴표. 사이에 닫는 괄호만 있는 것("섬유의 ($n$)"은)도 같다.
         node.value = node.value

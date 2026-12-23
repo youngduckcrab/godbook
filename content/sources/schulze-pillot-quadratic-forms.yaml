@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Rainer Schulze-Pillot]
+title: "Lecture Notes on Quadratic Forms and their Arithmetic"
+edition: "arXiv:2008.12847v2"
+year: 2021
+url: https://arxiv.org/abs/2008.12847
+arxiv: "2008.12847"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)"
+note: "PDF 143쪽. 인쇄 쪽 = PDF 쪽 − 7. year 는 v2 의 날짜(2021-03-21)이다. 열린 라이선스가 아니므로 진술과 증명의 길을 가리키는 데만 쓴다. 6장의 하세–민코프스키 정리는 수체 위에서 진술하고, 전역 제곱 정리와 이차 확대의 노름 정리, 약한 근사 정리를 인용하여 증명한다."

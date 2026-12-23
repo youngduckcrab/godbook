@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Irfan Alam]
+title: "An introduction to the probabilistic method through the Lovász Local Lemma"
+edition: "arXiv v1 (2019-09-24)"
+year: 2019
+url: https://arxiv.org/abs/1909.11078
+arxiv: "1909.11078"
+access: open
+license: arXiv 비독점 배포 라이선스
+note: "PDF 11쪽, 인쇄 쪽 = PDF 쪽. 국소 보조정리를 'negative dependency graph' 를 쓰는 꼴(Lemma 2.1, p. 3)로 진술하고 p. 3–5 에서 증명한다. 열린 라이선스가 아니므로 문장과 예를 옮기지 않는다."

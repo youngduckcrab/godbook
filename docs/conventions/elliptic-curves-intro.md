@@ -42,7 +42,7 @@
 ## 용어
 
 - 타원곡선 입문의 용어: **타원곡선**(`elliptic-curve`), **무한원점**·**좌표를 갖는 점**(`points-of-an-elliptic-curve`), **제곱 판정값**(`squares-in-a-finite-field`), **x좌표의 비**(`x-coordinates-of-sum-and-difference`), **d로 비튼 곡선**(`quadratic-twist-point-count`), **줄인 비**·**줄인 비의 차수**(`twisted-curve-over-rational-functions`), **이진 자리**·**두 배 단계**·**더하기 단계**(`double-and-add`), **이산로그 문제**와 그 **해**(`discrete-logarithm-problem`), **공통값**(`diffie-hellman-key-exchange`), **비밀 열쇠**·**공개 열쇠**·**원문**·**암호문**(`elgamal-encryption`), **법 N 점**·**접선 계산**·**현 계산**·**분모**·**멈춘다**·**멈춤 값**(`elliptic-curve-arithmetic-modulo-n`), **유리수에서 p의 지수**(`exponent-of-a-prime-in-a-rational-number`), **꼬임점**(`torsion-points-are-integral`), **합동수**(`congruent-number`), **유리수의 높이**·**점의 높이**(`height-of-a-rational-number`, `height-of-a-rational-point`), **타원곡선의 계수**(`rank-and-congruent-numbers`). **"계수"는 셋이다**: 방정식의 계수 a, b(coefficient), 타원곡선의 계수(rank), 가군의 "자유 계수"(`modules-over-euclidean-domains.md`) — rank 의 뜻이면 "타원곡선의 계수"라고 다 쓴다. **"유리점"과 "유리수점"**은 모두 E_{a,b}(ℚ) 의 원소를 가리키는 말로 섞여 쓰인다(뜻은 같다). **"공개 열쇠"**라 하고 "공개 키"라 하지 않는다("키 교환"은 디피–헬먼의 이름에만). "모델 정리"의 모델은 사람 이름이고 수리논리의 모형과 관계없다.
-- 이 강의가 두지 않는 **사영평면**은 체 F 위의 사영평면이다. 자유군과 피복 공간의 **사영평면** 𝕊²/∼(`circle-with-a-disk-attached`)과 실사영공간 ℝPⁿ(`orbit-space-examples`)은 구면의 몫공간인 위상공간이고, 둘을 잇는 진술은 없다.
+- 이 강의가 두지 않는 **사영평면**은 체 F 위의 사영평면이다. 자유군과 피복 공간의 **사영평면** 𝕊²/∼(`circle-with-a-disk-attached`)과 실사영공간 ℝPⁿ(`orbit-space-examples`)은 구면의 몫공간인 위상공간이고, 둘을 잇는 진술은 없다. 이차형식 강의의 **유한 사영평면**(`finite-projective-plane`)은 유한집합과 그 부분집합의 모임이라 또 다른 말이다. **하세 정리**(`hasse-theorem`)는 이차형식 강의의 하세 불변량, 하세–민코프스키 정리와 이름만 같다.
 
 ## 증명되어 번호로 인용하는 것
 

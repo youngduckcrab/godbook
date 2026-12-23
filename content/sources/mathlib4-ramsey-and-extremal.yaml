@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Combinatorics/HalesJewett.lean, SetFamily/LYM.lean, SetFamily/KruskalKatona.lean, SimpleGraph/Extremal/Turan.lean, Archive/Wiedijk100Theorems/AscendingDescendingSequences.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-23 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 파일 머리의 저자는 HalesJewett.lean: David Wärn; LYM.lean: Bhavik Mehta, Alena Gusakov, Yaël Dillies; KruskalKatona.lean: Bhavik Mehta, Yaël Dillies; Turan.lean: Jeremy Tan; AscendingDescendingSequences.lean: Bhavik Mehta. 쪽 번호가 없으므로 위치는 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 진술과 증명의 길을 가리키는 데만 쓴다. sha256: HalesJewett.lean 0aaabc7cc13d10875d8066a90414f24621756ef41bd550456ecb36424b1bf872, LYM.lean 151aae0eb0de1791f461fb9d61df6d5359c982c9e3850f389f713cd7c7dda135, KruskalKatona.lean 316a1e436a570b987e6c1e6b7a35b7c1ad8f64d6e805f15df6facb6a72b63eb7, Turan.lean 74034e00a3676a2ac5c762f8c18a351168897992c24e62a776b5df326bde94ac, AscendingDescendingSequences.lean bfecaaee67eb6bd78590841a69115ea0ea26c30960637203c58a589194e1447e."

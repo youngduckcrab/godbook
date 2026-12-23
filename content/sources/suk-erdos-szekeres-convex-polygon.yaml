@@ -1,0 +1,10 @@
+type: paper
+authors: [Andrew Suk]
+title: "On the Erdős–Szekeres convex polygon problem"
+edition: "arXiv v2 (2016-08-27)"
+year: 2016
+url: https://arxiv.org/abs/1604.08657
+arxiv: "1604.08657"
+access: open
+license: arXiv 비독점 배포 라이선스
+note: "PDF 7쪽, 인쇄 쪽 = PDF 쪽. 1–2절이 볼록 다각형 문제의 정의와 역사, 컵–캡 정리의 진술(Theorem 2.2, p. 2)을 담는다. 컵–캡 정리의 증명은 없다. 열린 라이선스가 아니므로 문장과 예를 옮기지 않는다."

@@ -1,0 +1,11 @@
+type: paper
+authors: [Sean Eberhard, Ben Green, Freddie Manners]
+title: "Sets of integers with no large sum-free subset"
+edition: "arXiv v3 (2026-07-29)"
+year: 2014
+url: https://arxiv.org/abs/1301.4579
+arxiv: "1301.4579"
+doi: 10.4007/annals.2014.180.2.5
+access: open
+license: arXiv 비독점 배포 라이선스
+note: "PDF 31쪽, 인쇄 쪽 = PDF 쪽. 1절(p. 1)에 합이 없는 부분집합에 대한 에르되시의 논법과 (n + 1)/3 으로 고친 꼴이 있다. 열린 라이선스가 아니므로 문장과 예를 옮기지 않는다."

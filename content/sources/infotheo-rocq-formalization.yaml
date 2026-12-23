@@ -1,0 +1,9 @@
+type: web
+authors: [Reynald Affeldt, Manabu Hagiwara, Jonas Senizergues, Jacques Garrigue, Kazuhiko Sakaguchi, Taku Asai, Takafumi Saikawa, Naruomi Obata, Alessandro Bruni]
+title: "infotheo — A Rocq formalization of information theory and linear error correcting codes"
+edition: "GitHub 저장소 affeldt-aist/infotheo 의 Rocq 원본, 커밋 ce9e1770ad9f74c91bd6348425b5a67cfad6f701 (2026-12-04)"
+year: 2026
+url: https://github.com/affeldt-aist/infotheo
+access: open
+license: LGPL-2.1-or-later (저장소의 README 와 각 파일 머리의 표시)
+note: "정보이론의 형식 증명 원본이다. 엔트로피와 연쇄 법칙, 로그합 부등식, 핀스커 부등식, 점근 등분배, 원천 부호화 정리(고정 길이와 가변 길이), 크래프트 부등식, 유형, 결합 전형 열, 채널 부호화 정리와 역, 이진 대칭 채널의 용량이 있다. 저자 이름은 README 의 Meta 절에 있는 차례이다. 쪽 번호가 없으므로 위치는 '폴더/파일.v:줄'로 적는다(폴더는 information_theory 와 probability)."

@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Henri Cohen]
+title: An Introduction to Modular Forms
+edition: "arXiv v1 (2018-09-28)"
+year: 2018
+url: https://arxiv.org/abs/1809.10907v1
+arxiv: "1809.10907"
+access: open
+license: "arXiv 비독점 배포 라이선스 (arXiv 쪽의 표시. 열린 라이선스가 아니다)"
+note: "PDF 58쪽. 인쇄 쪽 = PDF 쪽. 문장과 예를 옮기지 않고 진술과 용어의 근거로만 쓴다. 영점의 개수 공식의 증명은 윤곽 적분의 개요만 적는다. sha256 (PDF): 04f0eb2e675351c4a19e3bac369ac24833a7f89715796edf1dd42dc35d9e3377"

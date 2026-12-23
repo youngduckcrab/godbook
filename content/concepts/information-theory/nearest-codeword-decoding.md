@@ -1,7 +1,7 @@
 ---
 title: 가장 가까운 부호어로 복호하기
 title_en: Nearest-Codeword Decoding
-aliases: [가장 가까운 부호어, 최근접 부호어 복호, 최대 가능도 복호, nearest codeword, nearest-codeword decoding, minimum distance decoding, maximum-likelihood decoding]
+aliases: [가장 가까운 부호어, 최근접 부호어 복호, nearest codeword, nearest-codeword decoding, minimum distance decoding]
 kind: proposition
 proof: full
 field: information-theory

@@ -1,0 +1,10 @@
+type: paper
+authors: [Pete L. Clark]
+title: "Euclidean Quadratic Forms and ADC-Forms I"
+edition: "arXiv:1208.0974v1"
+year: 2012
+url: https://arxiv.org/abs/1208.0974
+arxiv: "1208.0974"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)"
+note: "26쪽. 인쇄 쪽과 PDF 쪽이 같다. 1–2쪽에서 오브리와 다벤포트–캐슬스의 정리와, 하세–민코프스키 정리로 세 제곱수의 합 정리를 얻는 길을 설명한다."

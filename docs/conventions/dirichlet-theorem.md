@@ -23,6 +23,7 @@
 ## 용어
 
 - 디리클레 정리: 등차수열 속의 소수의 용어: **지표군**·**실수값 지표**(`dual-group-of-finite-abelian-group`, `real-valued-characters-of-abelian-groups`), **법 q 의 디리클레 지표**·**주 지표**(`dirichlet-character`), **실수값 디리클레 지표**·**실수값이 아닌 디리클레 지표**(`real-dirichlet-characters`), **L(1, χ)**(`dirichlet-l-value-at-one`, 한 덩어리 기호), **약수 합** r(n)(`divisor-sum-of-real-character`), **등차수열의 메르텐스 제1 정리**(`mertens-first-theorem-in-arithmetic-progressions`), **디리클레 정리**(`dirichlet-theorem-on-primes-in-arithmetic-progressions`), **등차수열의 메르텐스 제2 정리**(`mertens-second-theorem-in-arithmetic-progressions`). 같은 낱말의 여러 뜻: **"지표"는 이 강의에서 늘 "1차원 지표"(유한 아벨군 위)나 "디리클레 지표"(ℤ 위)로 쓴다** — 유한군의 표현론의 표현의 지표 χ_V, 부분군의 지표 [G : H] 와 구별한다(1차원 지표는 표현론의 1차원 지표와 같은 것이다). "지표군" Ĝ 의 모자는 푸리에 계수의 모자와 다르다. "주 지표"는 이 강의에만 있다. "약수 합" r(n) 은 해석적 정수론 입문의 약수의 합 σ₁(n)(약수 자체의 합)과 다른 산술함수다. "메르텐스 제1·제2 정리"는 해석적 정수론 입문의 같은 이름의 정리(q = 1 인 경우)를 넓힌 것이고, 급수와 멱급수의 "메르텐스 정리"(코시 곱)와 다르다. "디리클레 정리"는 해석적 정수론 입문이 미룬 정리이고, 푸리에 급수의 **디리클레 수렴 정리**, 급수의 **디리클레 판정법**과 다르다.
+- **등차수열의 다른 뜻**: 램지 강의의 등차수열(`van-der-waerden-theorem`)은 길이가 k 인 유한한 것이고 공차가 1 이상이다(`ramsey-and-probabilistic-method.md`).
 
 ## 증명되어 번호로 인용하는 것
 

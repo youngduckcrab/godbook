@@ -1,0 +1,9 @@
+type: web
+authors: [Jasmin Christian Blanchette]
+title: "The Textbook Proof of Huffman's Algorithm (Archive of Formal Proofs) — Huffman.thy"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-afp-devel 의 master 가지에 있는 Isabelle 원본 (2026-12-23 에 받음)"
+year: 2008
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: BSD (거울 저장소의 metadata/entries/Huffman.toml 의 license 표시)
+note: "허프만 알고리즘의 최적성을 Isabelle/HOL 로 증명한 글이다. 증명의 설명이 원본 안의 글로 들어 있다. 접두 부호를 이진 나무로 다룬다. 쪽 번호가 없으므로 위치는 'Huffman.thy:줄'로 적는다. sha256 7bdc838bbdf7347fb78440a5b3c8dadaf6b7c228e6e3cae6f2d1fb49582837bf."

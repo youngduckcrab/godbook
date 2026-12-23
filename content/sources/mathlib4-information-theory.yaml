@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — KraftMcMillan.lean, UniquelyDecodable.lean, KullbackLeibler/Basic.lean, KullbackLeibler/KLFun.lean, BinaryEntropy.lean, NegMulLog.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-23 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 정보이론에 관한 파일을 묶어 등록했고, 같은 저장소의 다른 파일들은 다른 출처 항목으로 따로 등록되어 있다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. 각 파일 머리의 저자는 다음과 같다. KraftMcMillan.lean, UniquelyDecodable.lean: Elazar Gershuni; KullbackLeibler/Basic.lean, KullbackLeibler/KLFun.lean: Rémy Degenne, Lorenzo Luccioli; BinaryEntropy.lean: Adomas Baliuka; NegMulLog.lean: Rémy Degenne. 받은 파일의 sha256: KraftMcMillan.lean 63fc4cd886169d71c7a0ad7560296f24324ee5bc93ca22bae47b7c3b0c84d0a3, UniquelyDecodable.lean f5d9ad5389cef704e8d9f275b0779cd856d1e6e3acfb30b518104c89297f8659, KullbackLeibler/Basic.lean 919650b5f04599eb6ad295ccc356e321e874015fecddeb5ccb89010e1058cf48, KullbackLeibler/KLFun.lean c90cbdca0c527c1a4483939e7eacde4cb961e967f6cc3219722f81b9ebda30ba, BinaryEntropy.lean 3b89f1e0183a7978fc1ba5d7a0c6b6c463486730d26036fcbd47340c0548a311, NegMulLog.lean f3dc04fbf1a7e61e64f9859b6f22b7fe4bda0244eb89de4cea0ad40b6fd0ca52."

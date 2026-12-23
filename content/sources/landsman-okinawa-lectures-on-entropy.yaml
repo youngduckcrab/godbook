@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Klaas Landsman]
+title: "The Okinawa Lectures on Entropy"
+edition: arXiv:2608.14523v1
+year: 2026
+url: https://arxiv.org/abs/2608.14523
+arxiv: "2608.14523"
+access: open
+license: CC BY 4.0 (arXiv 초록 쪽의 라이선스 표시)
+note: "엔트로피의 여러 뜻을 다룬 강의록이다. 유한집합 위의 확률분포의 엔트로피와 섀넌의 공리(1절), 상대 엔트로피와 전형 집합(3절), 접두 부호와 크래프트 부등식, 원천 부호화(4절), 유형의 방법과 사노프 정리(5절)를 쓴다. PDF 259쪽이고 인쇄 쪽 = PDF 쪽. PDF sha256 9318c57317939b76ecdaa014c3562c4b68b65064e40ed118cdd9024c250610c0."

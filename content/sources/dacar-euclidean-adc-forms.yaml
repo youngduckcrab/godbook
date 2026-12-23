@@ -1,0 +1,10 @@
+type: paper
+authors: [France Dacar]
+title: "Euclidean quadratic forms are ADC forms: A short proof"
+edition: "arXiv:1310.2093v2"
+year: 2016
+url: https://arxiv.org/abs/1310.2093
+arxiv: "1310.2093"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)"
+note: "3쪽. 인쇄 쪽과 PDF 쪽이 같다. year 는 v2 의 날짜(2016-09-22)이고, 문서에 적힌 날짜는 2012년 8월 23일이다. 오브리와 다벤포트–캐슬스의 정리에 분모를 줄이는 짧은 증명을 준다."

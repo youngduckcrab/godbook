@@ -1,0 +1,10 @@
+type: paper
+authors: [Wolfgang Mulzer]
+title: "Five Proofs of Chernoff's Bound with Applications"
+edition: "arXiv v3 (2019-05-02)"
+year: 2019
+url: https://arxiv.org/abs/1801.03365
+arxiv: "1801.03365"
+access: open
+license: arXiv 비독점 배포 라이선스
+note: "PDF 16쪽, 인쇄 쪽 = PDF 쪽. Theorem 2.1(p. 2)의 어림을 다섯 가지로 증명한다. 열린 라이선스가 아니므로 문장과 예를 옮기지 않는다."
