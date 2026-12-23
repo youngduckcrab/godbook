@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Darij Grinberg]
+title: "An introduction to the symmetric group algebra"
+edition: "arXiv:2507.20706v2 (쪽 머리에 적힌 판 2026-06-12)"
+year: 2026
+url: https://arxiv.org/abs/2507.20706
+arxiv: "2507.20706"
+access: open
+license: CC0 1.0
+note: "대학원 강의 Math 701 (Spring 2024) 의 강의록이다. 836쪽이고, 쪽 머리에 적힌 번호가 PDF 쪽과 같으므로 이 사이트의 쪽수는 그 번호로 적는다. 이 사이트는 2026-12-23 에 받은 PDF 를 기준으로 삼는다(sha256 19b513fdfcd6007cb4ef7582eb008c5437361efe5b5fc80b3836964948febe1b). 이 책은 가환환 k 위의 군환 k[S_n] 의 왼쪽 가군으로 대칭군의 표현을 다루고, 영 그림 대신 칸의 유한집합(diagram)과 기운 영 그림(skew Young diagram)까지 넓혀 진술한다. 열 안정자의 부호 합은 군환의 원소로 쓴다. 무르나간–나카야마 규칙(Theorem 5.17.40)은 증명하지 않고 진술한다."

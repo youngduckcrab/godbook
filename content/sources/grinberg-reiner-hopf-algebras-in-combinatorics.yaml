@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Darij Grinberg, Victor Reiner]
+title: "Hopf Algebras in Combinatorics"
+edition: "arXiv:1409.8356v7 (2020-07-28)"
+year: 2020
+url: https://arxiv.org/abs/1409.8356
+arxiv: "1409.8356"
+access: open
+license: CC BY 4.0
+note: "282쪽이고 쪽 머리의 번호가 PDF 쪽과 같으므로 그 번호로 적는다. 이 사이트는 2026-12-23 에 받은 PDF 를 기준으로 삼는다(sha256 4b0fa40d2ef2623edb7282b3c58d40a2ef157bb90192b7b88ea0f0d4c318c717). 이 책의 대칭함수는 무한 개의 부정원을 갖는 멱급수이고, 이 사이트의 슈어 다항식은 부정원이 유한 개인 다항식이다. 영 타블로는 '열마다 순증가(column-strict)'라 부르고 이것이 이 사이트의 준표준 타블로에 해당한다."

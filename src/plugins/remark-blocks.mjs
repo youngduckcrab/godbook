@@ -23,13 +23,13 @@ function takeLabel(node) {
 const span = (cls, children) => ({ type: 'paragraph', data: { hProperties: { class: cls } }, children });
 const text = (value) => ({ type: 'text', value });
 
-// 본문이 $\blacksquare$ 로 끝나면 아래에 붙이는 ∎ 와 겹치므로 지운다.
+// 본문이 $\blacksquare$ 나 $\square$ 로 끝나면 아래에 붙이는 ∎ 와 겹치므로 지운다.
 function dropBlacksquare(node) {
   const last = node.children.at(-1);
   if (last?.type !== 'paragraph') return;
   const kids = last.children;
   while (kids.at(-1)?.type === 'text' && !kids.at(-1).value.trim()) kids.pop();
-  if (kids.at(-1)?.type !== 'inlineMath' || kids.at(-1).value.trim() !== '\\blacksquare') return;
+  if (kids.at(-1)?.type !== 'inlineMath' || !/^\\(black)?square$/.test(kids.at(-1).value.trim())) return;
   kids.pop();
   if (!kids.length) node.children.pop();
 }
