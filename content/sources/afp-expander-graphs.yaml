@@ -1,0 +1,9 @@
+type: web
+authors: [Emin Karayel]
+title: "Expander Graphs (Archive of Formal Proofs)"
+edition: "GitHub 저장소 isabelle-prover/mirror-afp-devel 의 커밋 3ef660024a0d0e7b88304166a401e81b25c5ffca 의 thys/Expander_Graphs (2026-12-23 에 raw.githubusercontent.com 에서 받음)"
+year: 2023
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: "BSD (meta.toml 의 license)"
+note: "Isabelle/HOL 형식 증명이다. 정칙인 다중그래프(고리와 겹친 변을 허락한다)에서 치거 부등식, 걷기가 한 집합에 머무를 확률의 어림, 마굴리스–가버–갈릴 구성의 고윳값 어림을 증명한다. 고윳값은 차수로 나눈 것이다. loc 은 '<정리 이름>, <파일>.thy:<줄>' 꼴로 적는다. 받은 파일의 sha256 의 처음 16자: Expander_Graphs_Cheeger_Inequality.thy 0a9b1a252ced06eb, Expander_Graphs_Definition.thy 4b62255e3198a90e, Expander_Graphs_Eigenvalues.thy 5f9bd770de8a94a2, Expander_Graphs_MGG.thy c1ffd2637417927a, Expander_Graphs_Walks.thy ff875ca030817b36."

@@ -1,0 +1,10 @@
+type: paper
+authors: [Nitay Lavi, Igal Sason]
+title: "Advances in the Shannon Capacity of Graphs"
+edition: "arXiv:2509.24600v3"
+year: 2026
+url: https://arxiv.org/abs/2509.24600
+arxiv: "2509.24600"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "2절이 그래프의 강한 곱, 섀넌 용량, 정규직교 표현과 로바스 ϑ 함수의 정의와 알려진 사실을 모아 적는다(여러 정리의 증명은 다른 문헌을 가리킨다). PDF 는 54쪽이고 인쇄 쪽과 PDF 쪽이 같다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용한다. 2026-12-23 에 받은 PDF 의 sha256 은 2ad1ecbe89f2cb2cef4c331f41b083f95fefcaeedf22cf6ab3a45a88085199a9 이다."

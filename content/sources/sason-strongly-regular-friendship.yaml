@@ -1,0 +1,10 @@
+type: paper
+authors: [Igal Sason]
+title: "On Strongly Regular Graphs and the Friendship Theorem"
+edition: "arXiv:2502.13596v3"
+year: 2025
+url: https://arxiv.org/abs/2502.13596
+arxiv: "2502.13596"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "우정 정리의 증명과 강한 정칙 그래프, 로바스 ϑ 함수를 다룬다. PDF 는 27쪽이고 인쇄 쪽과 PDF 쪽이 같다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용한다. 2026-12-23 에 받은 PDF 의 sha256 은 156c74726b1ab94093a9f60dedafff9f3c263b89035b0b07e20378713ba0ba7e 이다."
