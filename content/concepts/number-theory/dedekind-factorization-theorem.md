@@ -1,7 +1,7 @@
 ---
 title: 최소다항식으로 소수를 분해하기 (데데킨트)
 title_en: Dedekind's Theorem on Factoring Primes
-aliases: [데데킨트의 분해 정리, 데데킨트–쿰머 정리, Dedekind–Kummer theorem, Kummer–Dedekind theorem, factoring algorithm]
+aliases: [데데킨트의 분해 정리, 데데킨트–쿠머 정리, Dedekind–Kummer theorem, Kummer–Dedekind theorem, factoring algorithm]
 kind: theorem
 field: number-theory
 msc: ["11R04", "11R09"]

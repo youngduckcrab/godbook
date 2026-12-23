@@ -1,7 +1,7 @@
 ---
 title: 정칙 소수에 대한 페르마 방정식의 첫째 경우
 title_en: The First Case of Fermat's Equation for Regular Primes
-aliases: [쿰머의 정리의 첫째 경우, 페르마의 마지막 정리의 첫째 경우, 정칙 소수와 페르마 방정식, first case of Fermat's last theorem, Kummer first case, Fermat equation for regular primes]
+aliases: [쿠머의 정리의 첫째 경우, 페르마의 마지막 정리의 첫째 경우, 정칙 소수와 페르마 방정식, first case of Fermat's last theorem, Kummer first case, Fermat equation for regular primes]
 kind: theorem
 field: number-theory
 msc: ["11D41", "11R18"]
@@ -17,7 +17,7 @@ sources:
   - ref: wright-theory-of-algebraic-numbers
     loc: "1장 Motivation for Algebraic Number Theory: Fermat's Last Theorem pp.5–6"
     checked: original
-    note: "출처는 원분체의 정수환이 유일 인수분해 정역이라는 더 강한 가정 아래 첫째 경우의 증명의 줄거리를 적는다. x + yω 가 가역원과 p제곱의 곱이라는 것과 거기서 x ≡ y 를 얻는 것은 쿰머가 보였다고만 적고, x^p + (−z)^p = (−y)^p 에 같은 논법을 써서 x ≡ −z 를 얻어 3x^p ≡ 0 으로 끝낸다. (4)의 (i)의 증명은 이 줄거리를 따르고, 유일 인수분해 정역이라는 가정을 정칙 소수로 바꾸었다. p.5 에는 (4)의 (ii)의 법 9 의 계산이 있다. p.6 은 유일 인수분해 정역이 아닌 경우의 논의를 다른 책에 맡긴다."
+    note: "출처는 원분체의 정수환이 유일 인수분해 정역이라는 더 강한 가정 아래 첫째 경우의 증명의 줄거리를 적는다. x + yω 가 가역원과 p제곱의 곱이라는 것과 거기서 x ≡ y 를 얻는 것은 쿠머가 보였다고만 적고, x^p + (−z)^p = (−y)^p 에 같은 논법을 써서 x ≡ −z 를 얻어 3x^p ≡ 0 으로 끝낸다. (4)의 (i)의 증명은 이 줄거리를 따르고, 유일 인수분해 정역이라는 가정을 정칙 소수로 바꾸었다. p.5 에는 (4)의 (ii)의 법 9 의 계산이 있다. p.6 은 유일 인수분해 정역이 아닌 경우의 논의를 다른 책에 맡긴다."
   - ref: mathlib4-number-fields
     loc: "Mathlib/NumberTheory/FLT/Three.lean:57–81, cube_of_castHom_ne_zero, cube_of_not_dvd, fermatLastTheoremThree_case_1"
     checked: original

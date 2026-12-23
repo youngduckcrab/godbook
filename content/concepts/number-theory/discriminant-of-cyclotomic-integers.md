@@ -113,7 +113,7 @@ $\omega^{p^{k-1}} = \omega_p$이다. $\iota(\mathbb{Q})(\omega_p)$에서의 노�
 :::
 
 :::proof
-$E$의 차수가 $\varphi(n)$인 것은 원분체의 (2)이고, 최소다항식은 [[cyclotomic-polynomial-is-irreducible|원분다항식의 기약성]]의 (1)이다. $\omega^n = 1$이므로 [[units-of-a-number-field|정수환의 가역원과 노름]]의 (2)의 (i)에 의해 $\omega \in \mathcal{O}_E^{\times}$이고, 그 항목의 (1)에 의해 $|\operatorname{Nm}_E(\omega)| = 1$이다. $1, \omega, \dots, \omega^{\varphi(n)-1}$은 $E$의 기저이고 모두 $\mathcal{O}_E$에 속하므로 수체의 원소의 열의 판별식의 (3), (4)에 의해 $D$는 $0$이 아닌 정수이다.
+$E$의 차수가 $\varphi(n)$인 것은 원분체의 (2)이고, 최소다항식은 [[cyclotomic-polynomial-is-irreducible|원분다항식의 기약성]]의 (1)이다. $\omega^n = 1$이므로 [[units-of-a-number-field|수체의 정수환의 가역원]]의 (2)의 (i)에 의해 $\omega \in \mathcal{O}_E^{\times}$이고, 그 항목의 (1)에 의해 $|\operatorname{Nm}_E(\omega)| = 1$이다. $1, \omega, \dots, \omega^{\varphi(n)-1}$은 $E$의 기저이고 모두 $\mathcal{O}_E$에 속하므로 수체의 원소의 열의 판별식의 (3), (4)에 의해 $D$는 $0$이 아닌 정수이다.
 
 **(1)** 원분체의 갈루아 군의 (2)의 (iii)에 의해 여기 적은 $\sigma_a$는 $E$의 서로 다른 자기동형 $\varphi(n)$개이고, 수체의 매장의 (6)의 (iii)에 의해 공역을 $\mathbb{C}$로 두면 매장이다. $|\operatorname{Emb}(E)| = \varphi(n)$이므로 이것이 전부이고, $\sigma_a(E) = E$이다. $n \le 2$이면 원분체의 (3)의 (ii)에 의해 $E = \iota(\mathbb{Q})$이고, 유형은 매장의 유형과 판별식의 부호의 (5)에 의해 $(1, 0)$이다. $n \ge 3$이면 원분체의 (3)의 (iii)에 의해 $\omega$는 실수인 복소수가 아니므로 $i_E$는 실매장이 아니다. 모든 매장의 상이 $E$이므로 매장의 유형과 판별식의 부호의 (6)의 (ii)에 의해 실매장이 없고, 따라서 그 항목의 (1)의 (i)에 의해 $\varphi(n) = 2s$, 유형은 $(0, s)$이다.
 

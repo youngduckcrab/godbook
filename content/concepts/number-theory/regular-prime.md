@@ -1,7 +1,7 @@
 ---
 title: 정칙 소수
 title_en: Regular Primes
-aliases: [정규 소수, 쿰머의 정칙 소수, 비정칙 소수, regular prime, irregular prime, Kummer regular prime]
+aliases: [정규 소수, 쿠머의 정칙 소수, 비정칙 소수, regular prime, irregular prime, Kummer regular prime]
 kind: definition
 field: number-theory
 msc: ["11R18", "11R29"]
@@ -17,7 +17,7 @@ sources:
   - ref: wright-theory-of-algebraic-numbers
     loc: "1장 Motivation for Algebraic Number Theory: Fermat's Last Theorem p.6; 12장 Ideal-Class Group and the Class Number, Definitions p.66, 류수 1 과 유일 인수분해의 동치 p.69, Corollary 73 p.70"
     checked: original
-    note: "p.6 은 소수 p 번째 원분체의 정수환이 유일 인수분해 정역인 p 를 묻고, 답이 19 이하인 모든 p 이며 다른 것은 없다고 증명 없이 적는다. p = 23 에서 유일 인수분해 정역이 아니라는 것은 쿰머가 증명했다고 적는다. 직관의 23 이야기는 이 말과 Best 외의 p.36:2 를 함께 읽은 것이다. p.66 이 류수의 정의이다. Corollary 73 은 홀수인 소수 p 에서 p 번째 원분체의 류수가 1 인 것이 정확히 p 가 19 이하일 때라는 것을 증명 없이 적는다. (3)이 드는 3, 5, 7, 11 이 이 범위에 든다. (3)의 첫 문장은 류수가 1 이면 정칙이라는 것이다."
+    note: "p.6 은 소수 p 번째 원분체의 정수환이 유일 인수분해 정역인 p 를 묻고, 답이 19 이하인 모든 p 이며 다른 것은 없다고 증명 없이 적는다. p = 23 에서 유일 인수분해 정역이 아니라는 것은 쿠머가 증명했다고 적는다. 직관의 23 이야기는 이 말과 Best 외의 p.36:2 를 함께 읽은 것이다. p.66 이 류수의 정의이다. Corollary 73 은 홀수인 소수 p 에서 p 번째 원분체의 류수가 1 인 것이 정확히 p 가 19 이하일 때라는 것을 증명 없이 적는다. (3)이 드는 3, 5, 7, 11 이 이 범위에 든다. (3)의 첫 문장은 류수가 1 이면 정칙이라는 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -1,7 +1,7 @@
 ---
 title: p 번째 원분체의 가역원
 title_en: Units of Prime Cyclotomic Fields
-aliases: [원분체의 가역원, 원분체의 단수, 쿰머의 가역원 보조정리, 원분체 안의 1의 거듭제곱근, units of cyclotomic fields, real units of a cyclotomic field]
+aliases: [원분체의 가역원, 원분체의 단수, 쿠머의 가역원 보조정리, 원분체 안의 1의 거듭제곱근, units of cyclotomic fields, real units of a cyclotomic field]
 kind: theorem
 field: number-theory
 msc: ["11R18", "11R27"]

@@ -22,7 +22,7 @@ added: 2026-12-08
 :::statement
 $R$가 단위원을 갖는 가환환이고 $M$, $N$이 [[module|가군]]의 뜻에서 $R$-가군이라 하자. 일차결합 사상, 일차독립, 기저, 좌표 동형사상 $C_{\mathcal{B}}$, 좌표벡터 $[x]_{\mathcal{B}}$, 표준기저는 [[independence-and-basis-of-modules|가군의 일차독립과 기저]]의 것이다. $R^n$($n \ge 0$)과 직합 $\bigoplus$, 포함 $\iota_k$는 [[direct-sum-of-modules|가군의 유한 직합]]의 것이고, 내부 직합은 [[internal-direct-sum-of-submodules|부분가군의 내부 직합]]의 것이다. $R$-준동형, 동형사상, $\cong$은 [[module-homomorphism|가군 준동형]]의 것, 생성과 유한생성은 [[generated-submodule|생성한 부분가군과 유한생성 가군]]의 것, $\operatorname{Ann}_R$은 [[cyclic-module-and-annihilator|순환 가군과 소멸 아이디얼]]의 것이다. 아래에서 $n$은 $0$ 이상인 정수이다.
 
-**정의.** $R$-가군 $M$이 **자유 가군**(free module)인 것은 정확히 $0$ 이상인 정수 $n$과 길이 $n$인 $M$의 기저가 있을 때이다. 이 사이트는 유한한 길이의 기저만 다룬다.
+**정의.** $R$-가군 $M$이 **자유 가군**(free module)인 것은 정확히 $0$ 이상인 정수 $n$과 길이 $n$인 $M$의 기저가 있을 때이다. 이 항목은 유한한 길이의 기저만 다룬다.
 
 1. (자유 가군과 $R^n$) $M$에 길이 $n$인 기저가 있는 것은 정확히 $R^n \cong M$일 때이다. 따라서 $M$이 자유 가군인 것은 정확히 어떤 $n \ge 0$에서 $R^n \cong M$일 때이다. $R^n$, [[module|가군]]의 (3)의 (i)로 본 $R$, 영가군은 자유 가군이다. 자유 가군과 동형인 가군은 자유 가군이고, 길이가 같은 기저를 갖는 두 자유 가군은 동형이다.
 2. (기저의 보편 성질) $\mathcal{B} = b_1, \dots, b_n$이 $M$의 기저이고 $y_1, \dots, y_n$이 $N$의 원소의 열이라 하자. 모든 $k$에서 $f(b_k) = y_k$인 $R$-준동형 $f : M \to N$이 정확히 하나 있고, 그것은 모든 $x \in M$에서
@@ -39,7 +39,7 @@ $R$가 단위원을 갖는 가환환이고 $M$, $N$이 [[module|가군]]의 뜻�
 :::english
 Let $R$ be a commutative ring with identity and $M$, $N$ $R$-modules in the sense of the entry on modules. Linear combination maps, linear independence, bases, the coordinate isomorphism $C_{\mathcal{B}}$, coordinate vectors $[x]_{\mathcal{B}}$ and standard bases are those of the entry on linear independence and bases in modules. $R^n$ ($n \ge 0$), direct sums $\bigoplus$ and inclusions $\iota_k$ are those of the entry on finite direct sums of modules, and internal direct sums are those of the entry on internal direct sums of submodules. $R$-homomorphisms, isomorphisms and $\cong$ are those of the entry on module homomorphisms; generating and finite generation are those of the entry on generated submodules; $\operatorname{Ann}_R$ is that of the entry on cyclic modules and annihilators. Below, $n$ is an integer $\ge 0$.
 
-**Definition.** An $R$-module $M$ is **free** exactly when there are an integer $n \ge 0$ and a basis of $M$ of length $n$. This site deals only with bases of finite length.
+**Definition.** An $R$-module $M$ is **free** exactly when there are an integer $n \ge 0$ and a basis of $M$ of length $n$. This entry deals only with bases of finite length.
 
 1. (Free modules and $R^n$) $M$ has a basis of length $n$ exactly when $R^n \cong M$. Hence $M$ is free exactly when $R^n \cong M$ for some $n \ge 0$. $R^n$, $R$ (by (3)(i) of the entry on modules) and zero modules are free. A module isomorphic to a free module is free, and two free modules having bases of the same length are isomorphic.
 2. (Universal property of a basis) Let $\mathcal{B} = b_1, \dots, b_n$ be a basis of $M$ and $y_1, \dots, y_n$ a sequence of elements of $N$. There is exactly one $R$-homomorphism $f : M \to N$ with $f(b_k) = y_k$ for all $k$, namely $f(x) = \sum_{k=1}^{n} r_k y_k$ with $r = [x]_{\mathcal{B}}$. This $f$ is surjective exactly when $y_1, \dots, y_n$ generates $N$, injective exactly when $y_1, \dots, y_n$ is linearly independent, and an isomorphism exactly when $y_1, \dots, y_n$ is a basis of $N$.
@@ -115,7 +115,7 @@ $\mathbb{Z}$-가군 $\mathbb{Z}_6$은 $[1]$로 생성되지만, $[1]$을 $1 \in 
 
 ## 역사와 맥락
 
-출처는 기저의 크기를 제한하지 않고 무한한 기저를 갖는 자유 가군(예컨대 다항식환 $R[x]$)도 다룹니다. 이 사이트는 유한한 길이의 기저만 다루므로 여기서 "자유 가군"은 출처의 "유한한 기저를 갖는 자유 가군"입니다. 기저의 길이가 가군으로 정해지는지는 이 항목에서 다루지 않습니다. 체 위에서는 (6)이 그렇다고 말해 줍니다.
+출처는 기저의 크기를 제한하지 않고 무한한 기저를 갖는 자유 가군(예컨대 다항식환 $R[x]$)도 다룹니다. 이 항목은 유한한 길이의 기저만 다루므로 여기서 "자유 가군"은 출처의 "유한한 기저를 갖는 자유 가군"입니다. 기저의 길이가 가군으로 정해지는지는 이 항목에서 다루지 않습니다. 체 위에서는 (6)이 그렇다고 말해 줍니다.
 
 ## 확인 질문
 

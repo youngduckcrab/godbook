@@ -29,7 +29,7 @@ added: 2026-12-23
 ---
 
 :::statement
-$\omega_n$과 $\mu_n$은 [[roots-of-unity|1 의 n제곱근]], $n$번째 원분체는 [[cyclotomic-field|원분체]], $\varphi$는 [[euler-phi-function|오일러 피 함수]]의 것이다. $\iota(\mathbb{Q})$는 [[splitting-fields-in-complex-numbers|ℂ 안의 분해체]], $\iota(\mathbb{Z})$는 [[algebraic-integer|대수적 정수]], $\operatorname{Aut}(E)$는 [[automorphism-group-of-extension|확대의 자기동형군]]의 것이다. $\operatorname{Nm}_E$는 [[norm-and-trace-in-a-number-field|수체의 노름과 대각합]], 정수환 $\mathcal{O}_E$는 [[ring-of-integers-of-a-number-field|수체의 정수환]], 정수 기저는 [[integral-basis|정수 기저의 존재]], $\Delta_E$는 [[discriminant-of-a-number-field|수체의 판별식]], $\iota(\mathbb{Z})[\gamma]$는 [[discriminant-of-a-power-basis|거듭제곱 기저의 판별식]]의 (6)의 것이다. 가역원군 $\mathcal{O}_E^{\times}$은 [[units-of-a-number-field|정수환의 가역원과 노름]], 연관원은 [[divisibility-in-integral-domains|정역의 나누어떨어짐과 기약원]]의 것이다. 주 아이디얼은 [[ideal|아이디얼]], 아이디얼의 거듭제곱은 [[product-of-finitely-many-ideals|아이디얼의 유한 곱과 거듭제곱]], 아이디얼의 노름은 [[norm-of-an-ideal|정수환의 아이디얼과 노름]]의 것이다. 아래의 소수, $e_P$, $f_P$, "분기한다"는 [[primes-above-a-rational-prime|수체의 정수환에서 소수의 분해]]의 것이다.
+$\omega_n$과 $\mu_n$은 [[roots-of-unity|1 의 n제곱근]], $n$번째 원분체는 [[cyclotomic-field|원분체]], $\varphi$는 [[euler-phi-function|오일러 피 함수]]의 것이다. $\iota(\mathbb{Q})$는 [[splitting-fields-in-complex-numbers|ℂ 안의 분해체]], $\iota(\mathbb{Z})$는 [[algebraic-integer|대수적 정수]], $\operatorname{Aut}(E)$는 [[automorphism-group-of-extension|확대의 자기동형군]]의 것이다. $\operatorname{Nm}_E$는 [[norm-and-trace-in-a-number-field|수체의 노름과 대각합]], 정수환 $\mathcal{O}_E$는 [[ring-of-integers-of-a-number-field|수체의 정수환]], 정수 기저는 [[integral-basis|정수 기저의 존재]], $\Delta_E$는 [[discriminant-of-a-number-field|수체의 판별식]], $\iota(\mathbb{Z})[\gamma]$는 [[discriminant-of-a-power-basis|거듭제곱 기저의 판별식]]의 (6)의 것이다. 가역원군 $\mathcal{O}_E^{\times}$은 [[units-of-a-number-field|수체의 정수환의 가역원]], 연관원은 [[divisibility-in-integral-domains|정역의 나누어떨어짐과 기약원]]의 것이다. 주 아이디얼은 [[ideal|아이디얼]], 아이디얼의 거듭제곱은 [[product-of-finitely-many-ideals|아이디얼의 유한 곱과 거듭제곱]], 아이디얼의 노름은 [[norm-of-an-ideal|정수환의 아이디얼과 노름]]의 것이다. 아래의 소수, $e_P$, $f_P$, "분기한다"는 [[primes-above-a-rational-prime|수체의 정수환에서 소수의 분해]]의 것이다.
 
 $p$는 [[prime-number|소수]]이고 $k$는 자연수이며 $n = p^k$이다. $\omega = \omega_n$, $E = \iota(\mathbb{Q})(\omega)$라 하고
 $$
@@ -147,7 +147,7 @@ $p \nmid j$라 하자. $j$를 $n$으로 나눈 나머지로 바꾸어도 $\omega
 $$
 1 - \omega^j = \lambda \sum_{t=0}^{j-1} \omega^t
 $$
-이므로 $\mathcal{O}_E$에서 $\lambda \mid 1 - \omega^j$이다. 또 $\gcd(j, n) = 1$이고 $1 - \omega^j = \sigma_j(\lambda)$이므로 수체의 노름과 대각합의 (4)의 (ii)에 의해 노름이 $\lambda$와 같다. 정수환의 가역원과 노름의 (3)의 (iv)에 의해 둘은 연관원이다.
+이므로 $\mathcal{O}_E$에서 $\lambda \mid 1 - \omega^j$이다. 또 $\gcd(j, n) = 1$이고 $1 - \omega^j = \sigma_j(\lambda)$이므로 수체의 노름과 대각합의 (4)의 (ii)에 의해 노름이 $\lambda$와 같다. 수체의 정수환의 가역원의 (3)의 (iv)에 의해 둘은 연관원이다.
 
 **(2)와 (1)의 나머지** $\iota(p) = \iota(\operatorname{Nm}_E(\lambda))$는 $\varphi(n)$개의 매장에 걸친 $\sigma(\lambda)$의 곱이고, (5)의 (i)에 의해 각 $\sigma(\lambda)$는 $\lambda$에 가역원을 곱한 것이다. 따라서 $\iota(p) = v\lambda^{\varphi(n)}$인 $v \in \mathcal{O}_E^{\times}$가 있다. 아이디얼의 유한 곱과 거듭제곱의 (8)의 (iv)에 의해 $\iota(p)\mathcal{O}_E = \lambda^{\varphi(n)}\mathcal{O}_E = (\lambda\mathcal{O}_E)^{\varphi(n)}$이다. [[factorization-into-prime-ideals|수체의 정수환에서 아이디얼의 유일 인수분해]]의 (3)의 (iv)에 의해 $\iota(p)\mathcal{O}_E$의 분해에 나오는 소 아이디얼은 $\lambda\mathcal{O}_E$ 하나이고 $\varphi(n)$번 나온다. 수체의 정수환에서 소수의 분해의 (3)에 의해 $p$ 위의 소 아이디얼은 이것뿐이고 $e_{\lambda\mathcal{O}_E} = \varphi(n)$이다. 노름이 $p$이므로 그 항목의 (2)에 의해 $f_{\lambda\mathcal{O}_E} = 1$이다.
 
