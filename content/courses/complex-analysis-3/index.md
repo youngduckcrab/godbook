@@ -5,10 +5,9 @@ summary: 정칙인 전단사, 곧 쌍정칙 함수를 중심에 두고 등각성
 level: undergrad
 order: 51
 track: 해석
-requires: [language-of-math, number-theory-intro, linear-algebra, linear-algebra-2, linear-algebra-3, analysis-intro, topology-intro, topology-2, riemann-integral, metric-spaces-and-completeness, series-and-power-series, abstract-algebra, polynomials-fields-and-galois, ring-theory-2, complex-numbers, complex-analysis, complex-analysis-2, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, fourier-series, lebesgue-integration, homotopy-and-fundamental-group, free-groups-and-covering-spaces, prime-number-theorem, stirling-and-de-moivre-laplace, simplicial-homology-2, plane-algebraic-curves, transcendental-numbers, hilbert-spaces-intro, fourier-transform-and-zeta, modular-forms-intro, differential-geometry-of-curves, differential-geometry-of-surfaces, set-theory-size-order-choice, combinatorics-and-graphs, improper-integrals, field-theory-2, analytic-number-theory-intro, ramsey-and-probabilistic-method, complex-linear-algebra, modules-over-euclidean-domains, matrix-groups-and-lie-algebras]
+requires: [language-of-math, number-theory-intro, linear-algebra, linear-algebra-2, linear-algebra-3, analysis-intro, topology-intro, topology-2, riemann-integral, metric-spaces-and-completeness, series-and-power-series, abstract-algebra, polynomials-fields-and-galois, complex-numbers, complex-analysis, complex-analysis-2, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, fourier-series, lebesgue-integration, homotopy-and-fundamental-group, free-groups-and-covering-spaces, prime-number-theorem, stirling-and-de-moivre-laplace, simplicial-homology-2, plane-algebraic-curves, transcendental-numbers, hilbert-spaces-intro, fourier-transform-and-zeta, modular-forms-intro, differential-geometry-of-curves, differential-geometry-of-surfaces, set-theory-size-order-choice, combinatorics-and-graphs, improper-integrals, field-theory-2, analytic-number-theory-intro, ramsey-and-probabilistic-method, complex-linear-algebra, modules-over-euclidean-domains, matrix-groups-and-lie-algebras]
 status: in-progress
-planned_units:
-  - 단엽함수와 쾨베의 1/4 정리
+planned_units: []
 ---
 
 상반평면과 원판은 모양이 다릅니다. 하나는 끝없이 뻗어 있고 하나는 유계입니다. 그런데 정칙함수로 옮기면 둘은 같은 것이 됩니다. 정칙인 전단사가 있어 한쪽의 정칙함수를 다른 쪽의 정칙함수로 빠짐없이 바꾸어 주기 때문입니다. 그러면 평면의 열린집합 가운데 원판과 이런 뜻에서 같은 것은 어느 것일까요? 이 강의는 이 물음에 답하는 리만 사상 정리를 향해 갑니다. 답은 "공집합도 평면 전체도 아닌 단일연결 열린집합 전부"입니다.
