@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, abstract-algebra, group-actions-and-sylow, group-theory-2, riemann-integral, lebesgue-integration, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, complex-analysis-2, polynomials-fields-and-galois, complex-linear-algebra, combinatorics-and-graphs, discrete-probability, analytic-number-theory-intro, number-theory-3, fourier-series, prime-number-theorem, matrix-groups-and-lie-algebras, fourier-transform-and-zeta, free-groups-and-covering-spaces]
 status: in-progress
 planned_units:
-  - 무게 2 의 급수와 판별식
   - 모듈러 형식의 공간
   - j-함수와 영점의 개수
   - 헤케 작용소의 첫걸음
