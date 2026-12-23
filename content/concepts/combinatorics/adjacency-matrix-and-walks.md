@@ -1,12 +1,12 @@
 ---
 title: 인접행렬과 걸음의 개수
 title_en: Adjacency Matrix and the Number of Walks
-aliases: [인접행렬, 닫힌 걸음, 걸음의 개수, 인접행렬의 거듭제곱, adjacency matrix, closed walk, number of walks]
+aliases: [인접행렬, 닫힌 걸음, 걸음의 개수, 인접행렬의 거듭제곱, 정칙 그래프, d-정칙 그래프, adjacency matrix, closed walk, number of walks, regular graph]
 kind: theorem
 field: combinatorics
 msc: ["05C50", "05C38", "05A15"]
 level: undergrad
-summary: 그래프의 인접행렬을 정의하고 그 거듭제곱의 성분이 두 꼭짓점 사이의 정해진 길이의 걸음의 개수라는 것을 증명한다. 길이 2인 걸음은 공통 이웃을 세고, 닫힌 걸음의 개수는 거듭제곱의 대각합이며, 길이 3인 닫힌 걸음은 삼각형을 여섯 번씩 센다. 대칭 무게에서는 무게의 곱의 합이 된다.
+summary: 그래프의 인접행렬과 정칙 그래프를 정의하고, 인접행렬의 거듭제곱의 성분이 두 꼭짓점 사이의 정해진 길이의 걸음의 개수라는 것을 증명한다. 길이 2인 걸음은 공통 이웃을 세고, 닫힌 걸음의 개수는 거듭제곱의 대각합이며, 길이 3인 닫힌 걸음은 삼각형을 여섯 번씩 센다. 대칭 무게에서는 무게의 곱의 합이 된다.
 requires: [set-operations, function, injective-surjective-bijective, adding-or-removing-an-element, finite-set, number-of-elements-is-unique, mathematical-induction, real-number-arithmetic, power-of-a-real-number, finite-product-of-reals, sum-over-a-finite-set, number-of-functions, counting-by-fibres, function-space-on-a-finite-set, matrix, transpose, matrix-vector-product, trace, determinant-and-trace-of-linear-map, power-of-linear-map, orthonormal-basis, self-adjoint-map, graph, degree-and-handshake-lemma, walk-and-path-in-a-graph, mantel-theorem, weighted-network, matrix-power-as-path-sum, symmetric-weight-operators]
 proof: full
 sources:
@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Theorem 4.5.10 은 꼭짓점 집합이 {1, …, n} 인 방향 다중그래프에서 행렬 C 의 k제곱의 (i, j) 성분이 i 에서 j 로 가는 길이 k 인 걸음의 개수라고 진술하고, Remark 4.5.11 이 C 를 'adjacency matrix' 라 부른다. 증명은 k 에 대한 귀납이고 귀납 단계에서 마지막 변을 떼어 낸다. 이 항목은 방향과 겹친 변이 없는 그래프에서 아무 유한집합을 꼭짓점 집합으로 두고, 첫걸음을 떼는 귀납으로 무게가 있는 꼴 (4)를 먼저 증명한 뒤 그래프의 경우를 얻는다."
   - ref: nica-spectral-graph-theory
-    loc: "8절 Eigenvalues of graphs 의 First properties, 식 (5)와 그 아래 문단, p.48; 인접행렬의 정의 p.46"
+    loc: "8절 Eigenvalues of graphs 의 First properties, 식 (5)와 그 아래 문단, p.48; 인접행렬의 정의 p.46; 1절 Graphs 의 정칙 그래프의 정의, p.4"
     checked: original
-    note: "출처는 A^r 의 (u, v) 성분이 두 꼭짓점을 잇는 길이 r 인 경로의 개수라고 적고, 대각합이 닫힌 경로의 개수를 센다는 것과 r = 1, r = 2 의 값 0, 2|E| 를 적는다. 출처의 'path' 는 되돌아가는 것을 허락하므로(p.5) 이 사이트의 걸음이다. 같은 자리의 식 (5)는 이 대각합을 고윳값의 거듭제곱의 합으로 쓰는데, 그 부분은 이 단원의 마지막 항목에 있다."
+    note: "출처는 A^r 의 (u, v) 성분이 두 꼭짓점을 잇는 길이 r 인 경로의 개수라고 적고, 대각합이 닫힌 경로의 개수를 센다는 것과 r = 1, r = 2 의 값 0, 2|E| 를 적는다. 출처의 'path' 는 되돌아가는 것을 허락하므로(p.5) 이 사이트의 걸음이다. 같은 자리의 식 (5)는 이 대각합을 고윳값의 거듭제곱의 합으로 쓰는데, 그 부분은 이 단원의 마지막 항목에 있다. p.4 는 모든 꼭짓점의 차수가 같은 그래프를 'regular' 라 한다."
   - ref: mathlib4-spectral-graphs
     loc: "adjMatrix_pow_apply_eq_card_walk, AdjMatrix.lean:396; adjMatrix_mul_self_apply_self, AdjMatrix.lean:377; trace_adjMatrix, AdjMatrix.lean:374"
     checked: original
@@ -32,6 +32,8 @@ added: 2026-12-23
 대칭 무게 $a$와 인접 사상 $\mathrm{M}_a$, 함수 $e_x$와 $e_V$, 무게 $a^G$는 [[symmetric-weight-operators|대칭 무게가 정하는 두 사상]]의 것이고, 선형사상의 거듭제곱 $\mathrm{M}_a^k$($k$는 $0$ 이상인 정수, $\mathrm{M}_a^0 = i$)는 [[power-of-linear-map|선형사상과 행렬의 거듭제곱]]의 것이다. 그래프와 $\Gamma_G(x)$는 [[graph|그래프]], 차수는 [[degree-and-handshake-lemma|차수와 악수 보조정리]], 걸음은 [[walk-and-path-in-a-graph|그래프의 걸음과 경로]], 삼각형은 [[mantel-theorem|만텔 정리]], 실수의 열의 곱은 [[finite-product-of-reals|실수의 유한 곱]]의 것이다.
 
 **인접행렬.** $n$이 자연수이고 $G$가 꼭짓점 집합이 $\{1, \dots, n\}$인 그래프일 때, $(x, y)$ 성분이 $a^G(x, y)$인 $n \times n$ 행렬을 $G$의 **인접행렬**(adjacency matrix)이라 하고 $A_G$로 쓴다. 곧 $x$와 $y$가 인접하면 $1$, 인접하지 않으면 $0$이다. $A_G$는 [[self-adjoint-map|대칭행렬]]이고 대각성분이 모두 $0$이며, $T_{A_G} = \mathrm{M}_{a^G}$이다. 꼭짓점 집합이 이런 꼴이 아닌 그래프에서는 행렬 대신 사상 $\mathrm{M}_{a^G}$를 쓴다.
+
+**정칙 그래프.** $d$가 $0$ 이상인 정수이고 그래프 $G = (V, E)$의 모든 꼭짓점의 차수가 $d$이면 $G$를 **$d$-정칙 그래프**($d$-regular graph)라 한다. 연결 그래프가 아니어도 된다. $a^G_x = \deg_G(x)$이므로 이때 모든 $x \in V$에서 $a^G_x = d$이고, 대칭 무게가 정하는 두 사상의 (2)의 (ii)에 의해 $\mathrm{M}_{a^G} e_V = d\, e_V$이다.
 
 **닫힌 걸음.** 시작점과 끝점이 같은 걸음을 **닫힌 걸음**(closed walk)이라 한다. 걸음은 함수이므로, 같은 꼭짓점들을 같은 차례로 돌아도 시작점이 다르면 다른 닫힌 걸음이 될 수 있다. 길이 $0$인 걸음은 닫힌 걸음이다.
 
@@ -55,6 +57,8 @@ $G = (V, E)$가 그래프이고 $\mathrm{M} = \mathrm{M}_{a^G}$이며 $k$가 $0$
 Symmetric weights $a$, the adjacency operator $\mathrm{M}_a$, the functions $e_x$ and $e_V$, and the weight $a^G$ are those of the entry on the two operators defined by a symmetric weight, and powers $\mathrm{M}_a^k$ of a linear map ($k$ a nonnegative integer, $\mathrm{M}_a^0 = i$) are as in the entry on powers of linear maps and matrices. Graphs and $\Gamma_G(x)$, degrees, walks, triangles, and products of finite sequences of real numbers are as in the entries on those notions.
 
 **Adjacency matrix.** Let $n$ be a natural number and $G$ a graph with vertex set $\{1, \dots, n\}$. The $n \times n$ matrix whose $(x, y)$ entry is $a^G(x, y)$ is called the **adjacency matrix** of $G$ and is written $A_G$. The entry is $1$ if $x$ and $y$ are adjacent and $0$ if they are not. $A_G$ is a symmetric matrix, its diagonal entries are all $0$, and $T_{A_G} = \mathrm{M}_{a^G}$. For a graph whose vertex set is not of this form we use the operator $\mathrm{M}_{a^G}$ in place of a matrix.
+
+**Regular graphs.** Let $d$ be a nonnegative integer. If every vertex of a graph $G = (V, E)$ has degree $d$, then $G$ is called a **$d$-regular graph**. It need not be connected. Since $a^G_x = \deg_G(x)$, we then have $a^G_x = d$ for all $x \in V$, and $\mathrm{M}_{a^G} e_V = d\, e_V$ by (2)(ii) of the entry on the two operators defined by a symmetric weight.
 
 **Closed walks.** A walk whose starting point and end point coincide is called a **closed walk**. Since a walk is a function, going around the same vertices in the same order from a different starting point may give a different closed walk. A walk of length $0$ is a closed walk.
 
