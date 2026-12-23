@@ -11,9 +11,9 @@ requires: [field, ring-homomorphism, polynomial-ring, polynomial-ring-in-several
 proof: full
 sources:
   - ref: hilmar-smyth-euclid-meets-bezout
-    loc: "3.2절 Intersecting a curve with a product of lines, p.5"
+    loc: "1절 Introduction, p.1; 3.2절 Intersecting a curve with a product of lines, p.5"
     checked: original
-    note: "출처는 직선 z = 0 이나 y = βz 와 곡선의 교점을, 직선의 식으로 문자 하나를 없앤 부정원 둘의 동차다항식을 일차식으로 분해하여 구한다. 바탕은 대수적으로 닫힌 체이다. (1)과 (4), 특히 (4)의 (iii)이 이것에 해당하고, 이 항목은 문자를 없애는 대신 직선의 두 점으로 매개식을 넣는다."
+    note: "출처는 직선 z = 0 이나 y = βz 와 곡선의 교점을, 직선의 식으로 문자 하나를 없앤 부정원 둘의 동차다항식을 일차식으로 분해하여 구한다. 바탕은 대수적으로 닫힌 체이다. (1)과 (4), 특히 (4)의 (iii)이 이것에 해당하고, 이 항목은 문자를 없애는 대신 직선의 두 점으로 매개식을 넣는다. 1절은 포물선 y = x² 이 y축과 중복도 1, x축과 중복도 2 로 만난다는 예를 든다. 예시 '포물선과 두 직선'이 원점에서 다루는 두 직선과 같다."
   - ref: katz-curves-in-cages
     loc: "Theorem 3.1(Cage Theorem for Plane Curves)의 증명, p.7–8"
     checked: original

@@ -22,6 +22,10 @@ sources:
     loc: "2.8 Hilbert’s Nullstellensatz (HNS 1′: Classical Version) 의 증명 (p.9)"
     checked: original
     note: "출처는 종결식을 행렬식으로 적은 뒤, 첫째 열에 다른 열의 X_n 의 거듭제곱 배를 더해 종결식이 두 다항식의 배수의 합임을 보인다. (1)과 같은 결론이고 방법은 다르다. 이 항목은 열 대신 행을 바꾼 행렬식을 쓴다."
+  - ref: stacks-project-algebra
+    loc: "Étale ring maps 절, Example 00UA, algebra.tex:39650–39709 (2026-12-22 에 받은 파일의 줄)"
+    checked: original
+    note: "출처는 두 모닉 다항식 g, h 를 잉여체로 옮긴 것이 서로소인 것과 종결식이 그 소 아이디얼에 들지 않는 것이 같다고 적고, 실베스터 행렬의 핵이 0 이 아닌 것이 공통인수가 있는 것과 같다는 말로 까닭을 댄다. (2)에서 D 가 체이고 두 다항식이 모닉인 경우와 (5)에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

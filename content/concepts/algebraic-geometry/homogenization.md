@@ -10,9 +10,9 @@ summary: 부정원이 둘인 다항식의 각 항에 Z 의 거듭제곱을 곱�
 requires: [ring, field, integral-domain, ring-homomorphism, polynomial-ring, finite-products-in-a-commutative-ring, divisibility-in-integral-domains, exponent-vectors, polynomial-ring-in-several-variables, substitution-in-several-variables, separating-one-indeterminate, total-degree-and-homogeneous-polynomials, properties-of-polynomial-rings-in-several-variables, matrix-over-a-ring, matrix-product-over-a-ring, invertible-matrix-over-a-domain]
 sources:
   - ref: chen-napkin
-    loc: "Affine and projective plane curves 장, Projective plane curves 절, tex/alg-geom/affine-projective.tex:368–388(예와 이어지는 연습), :390–405"
+    loc: "Affine and projective plane curves 장, Projective plane curves 절, tex/alg-geom/affine-projective.tex:372–388(예), :394–397(연습), :399–405(차수가 홀수인 예)"
     checked: original
-    note: "출처는 다항식 하나를 예로 들어, Z 의 거듭제곱을 가장 적게 곱해 동차다항식으로 만들고 z = 1 을 넣으면 처음 것으로 돌아온다고 적는다. 일반적인 정의는 적지 않는다. 이 항목의 정의와 (1)이 이것을 일반으로 적은 것이다. 이어지는 연습(:385–388)은 Z 를 하나 더 곱하면 어떻게 되는지 묻고, (2)의 F = Z^j f^h 꼴이 그 답에 해당한다. 출처의 바탕은 복소수이고 이 항목은 아무 체이다."
+    note: "출처는 다항식 하나를 예로 들어, Z 의 거듭제곱을 가장 적게 곱해 동차다항식으로 만들고 z = 1 을 넣으면 처음 것으로 돌아온다고 적는다. 이 항목의 정의와 (1)이 이것을 일반으로 적은 것이다. 이어지는 연습(:394–397)은 z 의 더 큰 거듭제곱을 곱하면 어떻게 되는지 묻고, (2)의 F = Z^j φ^h 꼴이 그 답에 해당한다. 연습에 적힌 식은 첫 항에만 z 를 하나 더 곱한 것이라 동차다항식이 아니다. 출처의 바탕은 복소수이고 이 항목은 아무 체이다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "10절 Cubic curves in CP². Group law., Proposition 10.1 의 증명, p.40"
     checked: original
@@ -20,7 +20,11 @@ sources:
   - ref: mathlib4-projective-space
     loc: "RingTheory/MvPolynomial/Homogeneous.lean:226(곱)"
     checked: original
-    note: "동차다항식의 곱이 동차라는 정리의 근거로만 쓴다. (4)는 그 거꾸로에 해당하는 말이고, 증명은 이 사이트가 가장 낮은 차수와 가장 높은 차수를 견주어 썼다."
+    note: "동차다항식의 곱이 동차라는 정리의 근거로만 쓴다. (4)는 그 거꾸로에 해당하는 말이고, 이 항목은 가장 낮은 차수와 가장 높은 차수를 견주어 증명한다."
+  - ref: traves-converse-pascal
+    loc: "2절 Projective Geometry, Exercise 5 의 4, p.7"
+    checked: original
+    note: "출처는 쌍곡선 xy = 1 의 사영화를 묻고, 그것이 무한원직선과 어디에서 만나는지 묻는다. xy − 1 을 동차화한 xy − z² 에 (1)을 쓰면 답이 나온다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

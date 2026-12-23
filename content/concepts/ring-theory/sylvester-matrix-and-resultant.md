@@ -11,9 +11,9 @@ summary: 두 다항식의 계수를 한 칸씩 밀어 가며 적은 정사각행
 requires: [function, mathematical-induction, ring, ring-homomorphism, finite-sums-in-a-ring, finite-products-in-a-commutative-ring, polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, matrix-over-a-ring, determinant-over-a-commutative-ring, determinant-function-over-a-commutative-ring, integers-modulo-n, ring-examples]
 sources:
   - ref: mathlib4-polynomial-discriminant
-    loc: "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean:42–55 (sylvester), 71 (sylvester_map_map), 128–133 (resultant), 138 (resultant_map_map), 142–146 (resultant_zero_left_deg, resultant_C_zero_left), 150 (resultant_comm), 164–178 (resultant_zero_right_deg, resultant_C_zero_right, resultant_zero_right, resultant_zero_left), 234 (resultant_add_mul_right), 251 (resultant_add_mul_left), 258 (resultant_C_mul_right), 287 (resultant_C_mul_left), 292 (resultant_succ_left_deg), 334–348 (resultant_add_left_deg, resultant_add_right_deg, resultant_eq_zero_of_lt_lt)"
+    loc: "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean:43–55 (sylvester), 71 (sylvester_map_map), 128–133 (resultant), 138 (resultant_map_map), 142–146 (resultant_zero_left_deg, resultant_C_zero_left), 150 (resultant_comm), 164–178 (resultant_zero_right_deg, resultant_C_zero_right, resultant_zero_right, resultant_zero_left), 234 (resultant_add_mul_right), 251 (resultant_add_mul_left), 258 (resultant_C_mul_right), 287 (resultant_C_mul_left), 292 (resultant_succ_left_deg), 334–348 (resultant_add_left_deg, resultant_add_right_deg, resultant_eq_zero_of_lt_lt), 585–602 (resultant_self, resultant_self_eq_zero)"
     checked: original
-    note: "출처는 실베스터 행렬을 두 다항식과 'free variables, not necessarily equal to the actual degrees' 인 두 수 m, n 에 대하여 정하고 그 행렬식을 종결식이라 한다. 이 항목의 형식적 차수가 이 m, n 이다. 행렬을 적는 방식은 다르다. 출처의 행렬은 다항식의 계수를 낮은 차수부터 열에 적고 g 의 계수가 든 m 개의 열이 f 의 계수가 든 n 개의 열보다 앞이다. 이 항목은 높은 차수부터 행에 적고 f 의 행을 앞에 둔다. 두 다항식을 바꿀 때의 부호, 상수배, 한쪽의 배수 더하기, 형식적 차수를 하나 낮출 때의 부호는 출처의 정리와 같은 꼴이다. 출처는 m = n = 0 도 허락하여 그 종결식이 1 이고, 이 항목은 m + n 이 1 이상일 때만 정의한다. 증명은 행렬식의 행에 관한 성질만으로 이 사이트가 썼다."
+    note: "출처는 실베스터 행렬을 두 다항식과 'free variables, not necessarily equal to the actual degrees' 인 두 수 m, n 에 대하여 정하고 그 행렬식을 종결식이라 한다. 이 항목의 형식적 차수가 이 m, n 이다. 행렬을 적는 방식은 다르다. 출처의 행렬은 다항식의 계수를 낮은 차수부터 열에 적고 g 의 계수가 든 m 개의 열이 f 의 계수가 든 n 개의 열보다 앞이다. 이 항목은 높은 차수부터 행에 적고 f 의 행을 앞에 둔다. 두 다항식을 바꿀 때의 부호, 상수배, 한쪽의 배수 더하기, 형식적 차수를 하나 낮출 때의 부호는 출처의 정리와 같은 꼴이다. 출처는 m = n = 0 도 허락하여 그 종결식이 1 이고, 이 항목은 m + n 이 1 이상일 때만 정의한다. 확인 질문 '$\\mathfrak{R}_{m,m}(f, f)$는 얼마인가?'는 resultant_self_eq_zero 와 같은 내용이고, 출처는 형식적 차수를 f 의 실제 차수로 둔다. 증명은 행렬식의 행에 관한 성질만으로 이 사이트가 썼다."
   - ref: goel-patil-verma-nullstellensaetze
     loc: "2.8 Hilbert’s Nullstellensatz (HNS 1′: Classical Version) 의 증명 (p.9)"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "Appendix A. The resultant, 실베스터 행렬 S_{F,G} 와 R(F, G) 의 정의 (p.29–30), formal degree 를 정하는 문단 (p.30)"
     checked: original
     note: "출처는 유일 인수분해 정역 위의 두 동차식 F, G 의 계수를 높은 차수부터 적어 F 의 행 n 개 아래에 G 의 행 m 개를 놓은 행렬의 행렬식을 종결식이라 한다. 행의 순서와 계수를 적는 순서가 이 항목과 같다. 출처는 Y = 1 로 두어 한 변수 다항식으로 옮기면서 m 을 'the formal degree of the polynomial f' 라 부르고, 이 항목의 이름은 이것이다."
+  - ref: stacks-project-algebra
+    loc: "Étale ring maps 절, Example 00UA, algebra.tex:39650–39709 (2026-12-22 에 받은 파일의 줄)"
+    checked: original
+    note: "출처는 두 모닉 다항식 g, h 의 실베스터 행렬과 종결식을 예의 안에서 적는다. 계수를 높은 차수부터 행에 적는 것은 이 항목과 같고, h 의 행을 g 의 행보다 앞에 둔다. 두 다항식의 배수의 합을 만드는 선형사상의 행렬을 전치한 것이 이 행렬이라는 말도 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

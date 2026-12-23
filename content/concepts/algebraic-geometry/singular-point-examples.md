@@ -11,9 +11,13 @@ requires: [field, frobenius-map, characteristic-of-a-ring, polynomial-ring-in-se
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Affine and projective plane curves 장, Affine plane curves 절, tex/alg-geom/affine-projective.tex:50–62; Nodes of a plane curve 절, :419–421"
+    loc: "Affine and projective plane curves 장, Affine plane curves 절, tex/alg-geom/affine-projective.tex:50–62; Nodes of a plane curve 절, :420–421"
     checked: original
     note: "출처는 x² − y² = 0 의 원점을 두 직선이 엇갈려 곡선이 아닌 곳의 예로 들고, 같은 식을 마디(simple node)의 예로 적는다. (1)의 삼차곡선에서 원점의 가장 낮은 부분이 이 식의 상수배이다."
+  - ref: hilmar-smyth-euclid-meets-bezout
+    loc: "3.4절 Examples, Example 1 과 Figure 1, 2, p.7–9"
+    checked: original
+    note: "출처는 두 곡선 y²z = x³ 과 y²z = x²(x + z) 의 교점과 중복도를 구하고 그림을 그린다. 앞의 것이 (2), 뒤의 것이 (1)의 곡선이다. 출처는 두 곡선이 (0, 0, 1) 과 (0, 1, 0) 에서 만난다는 것과 그 교점의 중복도를 다루고, 이 항목은 곡선 하나의 점의 중복도와 접선을 다룬다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

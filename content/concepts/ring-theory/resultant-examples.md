@@ -13,11 +13,19 @@ sources:
   - ref: mathlib4-polynomial-discriminant
     loc: "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean:138 (resultant_map_map), 475–477 (resultant_eq_prod_eval), 879 (exists_mul_add_mul_eq_C_resultant)"
     checked: original
-    note: "계산에 쓰는 세 성질의 근거이다. 계수를 준동형으로 옮긴 종결식, 근을 넣은 값의 곱으로 쓴 종결식, 두 다항식의 배수의 합으로 쓴 종결식이다. 네 문제의 다항식은 이 사이트가 골랐다."
+    note: "계산에 쓰는 세 성질의 근거이다. 계수를 준동형으로 옮긴 종결식, 근을 넣은 값의 곱으로 쓴 종결식, 두 다항식의 배수의 합으로 쓴 종결식이다."
   - ref: judson-abstract-algebra
-    loc: "21.5 Exercises, 연습문제 1 (b), (c) (p.275)"
+    loc: "21.1절 Example 21.1 (p.260); 21.5 Exercises, 연습문제 1 (b), (c) (p.275)"
     checked: original
-    note: "출처는 √3 + ∛5 와 √3 + √2 i 의 유리수체 위의 최소다항식을 구하게 한다. (3)으로 이런 합을 근으로 갖는 다항식을 얻는다. (3)이 주는 것은 합을 근으로 갖는 모닉 다항식이고, 그것이 최소다항식인지는 따로 보아야 한다."
+    note: "연습문제는 √3 + ∛5 와 √3 + √2 i 의 유리수체 위의 최소다항식을 구하게 한다. (3)으로 이런 합을 근으로 갖는 다항식을 얻는다. (3)이 주는 것은 합을 근으로 갖는 모닉 다항식이고, 그것이 최소다항식인지는 따로 보아야 한다. Example 21.1 은 예시 '두 제곱근의 합'의 수 √2 + √3 을 유리수체에 붙인 체를 다룬다."
+  - ref: chen-napkin
+    loc: "Algebraic integers 장, Algebraic numbers and algebraic integers 절, alg-NT/numfield.tex:117–124(Remark), :127–137(Example); 장 끝의 문제, :251–254"
+    checked: original
+    note: "출처는 √2 + √3 이 (x² − 5)² − 24 의 근이라고 적는다. 이것을 펼치면 x⁴ − 10x² + 1 로, 예시 '두 제곱근의 합'에서 얻는 다항식이다. 장 끝의 문제는 √2 + ∛3 을 근으로 갖는 정수 계수 다항식을 찾게 하고, (3)이 이런 물음에 답하는 방법이다."
+  - ref: stein-algebraic-number-theory
+    loc: "2.3절, Example 2.3.11, p.29"
+    checked: original
+    note: "출처는 ∛5 와 √2 의 합과 곱의 최소다항식을 Sage 로 구하고, 합의 것으로 x⁶ − 6x⁴ − 10x³ + 12x² − 60x + 17 을 적는다. (3)과 같은 종류의 물음이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

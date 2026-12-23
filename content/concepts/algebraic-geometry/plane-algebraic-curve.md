@@ -10,17 +10,17 @@ summary: 사영평면의 대수곡선은 차수가 1 이상인 동차다항식�
 requires: [set, ring-homomorphism, field, polynomial-ring, finite-products-in-a-commutative-ring, integral-domain, divisibility-in-integral-domains, factorization-into-irreducibles, unique-factorization-domain, uniqueness-when-irreducibles-are-prime, polynomial-ring-in-several-variables, substitution-in-several-variables, total-degree-and-homogeneous-polynomials, properties-of-polynomial-rings-in-several-variables, image-and-preimage, invertible-matrix-over-a-domain, projective-plane-over-a-field, lines-in-the-projective-plane, projective-transformation, homogenization]
 sources:
   - ref: traves-converse-pascal
-    loc: "2.1절 The Power of Projective Space, p.8–9"
+    loc: "2절 Projective Geometry, Exercise 5 의 4, p.7; 2.1절 The Power of Projective Space, p.8–9"
     checked: original
-    note: "출처는 사영평면의 곡선을 동차다항식 F 의 영점의 집합으로 적고, F 의 차수로 곡선의 차수를, F 가 기약인지로 곡선이 기약인지를 정하며, F 가 인수분해되면 점의 집합이 기약인수마다의 곡선의 합집합이라고 적는다. (3)이 뒤의 문장에 해당한다. 이 항목은 점의 집합이 아니라 다항식을 곡선이라 한다."
+    note: "출처는 사영평면의 곡선을 동차다항식 F 의 영점의 집합으로 적고, F 의 차수로 곡선의 차수를, F 가 기약인지로 곡선이 기약인지를 정하며, F 가 인수분해되면 점의 집합이 기약인수마다의 곡선의 합집합이라고 적는다. (3)이 뒤의 문장에 해당한다. 이 항목은 점의 집합이 아니라 다항식을 곡선이라 한다. 예시 '쌍곡선과 그 무한원점'은 Exercise 5 의 4 가 묻는 곡선 xy − z² = 0 과 그 무한원점이다."
   - ref: hilmar-smyth-euclid-meets-bezout
     loc: "2절 Intersection Cycles of Algebraic Curves, p.3"
     checked: original
     note: "출처는 동차다항식을 곡선과 같은 것으로 적고, 0 이 아닌 상수배가 같은 곡선을 정한다고 하며, 상수가 아닌 공통인수가 없다는 것을 최대공약수의 기호로 적는다. 이 항목도 그렇게 정하되 기호 대신 말로 쓴다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "10절 Cubic curves in CP². Group law., p.40"
+    loc: "10절 Cubic curves in CP². Group law., p.40; 3절 Irreducible components. Dimension theory. Projective spaces., p.12"
     checked: original
-    note: "출처는 기약 곡선을 기약인 동차다항식의 영점의 집합으로 적고, 차수가 1 이면 직선이라고 한다. (2)에 해당한다."
+    note: "출처는 기약 곡선을 기약인 동차다항식의 영점의 집합으로 적고, 차수가 1 이면 직선이라고 한다. (2)에 해당한다. p.12 는 동차 아이디얼의 영점의 집합 Z(J) 를 정하고, 이 항목의 점의 집합은 J 가 다항식 하나로 생성된 경우이다."
   - ref: chen-napkin
     loc: "Affine and projective plane curves 장, Projective plane curves 절, tex/alg-geom/affine-projective.tex:342–361"
     checked: original

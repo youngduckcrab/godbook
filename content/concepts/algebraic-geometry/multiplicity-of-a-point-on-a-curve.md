@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "출처는 복소수 위의 삼차곡선이 (1 : 0 : 0) 에서 특이한 것을, 그 점 둘레의 좌표로 쓴 식에 상수항과 일차항이 없다는 것으로 설명한다. 중복도가 2 이상이라는 이 항목의 정의와 같은 조건이다. 곡선 둘의 합집합은 만나는 점에서 특이하다는 말도 있고, (7)의 (ii)가 이에 해당한다."
   - ref: chen-napkin
-    loc: "Affine and projective plane curves 장, Affine plane curves 절, tex/alg-geom/affine-projective.tex:64–75, :91"
+    loc: "Affine and projective plane curves 장, Affine plane curves 절, tex/alg-geom/affine-projective.tex:64–74, :89"
     checked: original
     note: "출처는 좌표평면의 곡선의 점에서 두 편도함수가 모두 0 은 아닐 때 nonsingular 라 부르고 복소수에서도 그렇게 한다. (6)의 (iii)의 판정과 같다."
   - ref: nuida-group-law-elliptic-curves

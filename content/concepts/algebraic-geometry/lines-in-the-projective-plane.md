@@ -17,7 +17,7 @@ sources:
   - ref: traves-converse-pascal
     loc: "2절 Projective Geometry, p.7과 Exercise 5 의 1–3, p.7; 2.1절 The Power of Projective Space, p.8"
     checked: original
-    note: "Exercise 5 의 1 이 두 직선의 교점을 외적으로 구하는 (3), 2 가 직선의 점을 [x : y : 1] 꼴의 점과 무한원점 [b : −a : 0] 하나로 나누는 (8), 3 이 평행한 두 직선이 무한원점에서 만난다는 (8)의 (ii)이다. 출처는 실수 위에서 묻는다. p.7 은 직선이 2차원 부분공간에 해당한다고 적는다."
+    note: "Exercise 5 의 1 이 두 직선의 교점을 외적으로 구하는 (3), 2 가 직선의 점을 [x : y : 1] 꼴의 점과 무한원점 [b : −a : 0] 하나로 나누는 (8), 3 이 평행한 두 직선이 무한원점에서 만난다는 (8)의 (ii)이다. 예시 '두 직선의 교점 구하기'와 '평행한 두 직선의 교점'은 1 과 3 의 물음을 정해진 직선에서 답한 것과 같다. 출처는 실수 위에서 묻는다. p.7 은 직선이 2차원 부분공간에 해당한다고 적는다."
   - ref: mathlib4-projective-space
     loc: "Projectivization/Constructions.lean:37(결합), :46(대칭), :50·:56, :64(외적이 0일 조건), :72·:103(외적), :116–135(외적의 결합)"
     checked: original

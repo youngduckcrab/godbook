@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 벡터공간의 가역인 선형사상의 군이 사영공간에 작용하는 것으로 적는다. (1)은 작용의 정의(:40–48)와 smul_mk, (4)의 (iii)의 서로 다른 두 점에 관한 부분은 linearEquiv_is_two_pretransitive 에 해당한다. SL_mulAction_ker 는 행렬식이 1 인 행렬 가운데 항등함수를 주는 것이 스칼라행렬이라는 것으로, (2)에서 한 행렬이 단위행렬인 경우와 같은 내용이다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "7절 Line bundle O(1) on CPⁿ. Maps to projective spaces., Proposition 7.3, p.30; 20절 Rational surfaces. Del Pezzo surfaces., 목록의 k = 4, p.92"
+    loc: "7절 Line bundle O(1) on CPⁿ. Maps to projective spaces., Proposition 7.3, p.30; 20절 Rational surfaces. Del Pezzo surfaces., 목록의 k = 3 과 k = 4, p.92"
     checked: original
-    note: "Proposition 7.3 은 복소 사영공간의 자기동형군이 PGL(n + 1, ℂ) 라는 것이고, 그 증명은 가역행렬이 자기동형을 정하며 항등함수를 주는 행렬이 스칼라행렬이라는 말로 시작한다. (1)과 (2)가 이 부분에 해당한다. 모든 자기동형이 행렬에서 온다는 나머지 부분은 이 항목이 다루지 않는다. p.92 는 복소수 위에서 네 점을 정해진 네 점으로 옮길 수 있다고 적는다. 이 항목은 세 점까지만 다룬다."
+    note: "Proposition 7.3 은 복소 사영공간의 자기동형군이 PGL(n + 1, ℂ) 라는 것이고, 그 증명은 가역행렬이 자기동형을 정하며 항등함수를 주는 행렬이 스칼라행렬이라는 말로 시작한다. (1)과 (2)가 이 부분에 해당한다. 모든 자기동형이 행렬에서 온다는 나머지 부분은 이 항목이 다루지 않는다. p.92 의 k = 3 은 복소수 위에서 한 직선 위에 있지 않은 세 점을 (1 : 0 : 0), (0 : 1 : 0), (0 : 0 : 1) 로 잡을 수 있다고 적고 이것이 (4)의 (i)에 해당한다. k = 4 는 네 점을 정해진 네 점으로 옮길 수 있다고 적는다. 이 항목은 세 점까지만 다룬다."
   - ref: hefferon-linear-algebra
     loc: "4장의 Topic: Projective Geometry, src/det/projplane.tex:408–436"
     checked: original

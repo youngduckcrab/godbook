@@ -13,11 +13,15 @@ sources:
   - ref: hilmar-smyth-euclid-meets-bezout
     loc: "3.2절 Intersecting a curve with a product of lines, p.5"
     checked: original
-    note: "출처는 부정원이 둘인 기약 동차다항식이 대수적으로 닫힌 체에서 일차식의 곱이 된다는 것과, 한 부정원에 1 을 넣은 다항식의 근으로 그 일차식을 적는 것을 증명 없이 쓴다. (4)의 복소수 부분과 (7)이 이것에 해당한다. 중복도의 정의와 (1)–(3), (5), (6), 그리고 모든 증명은 이 사이트가 썼다."
+    note: "출처는 부정원이 둘인 기약 동차다항식이 대수적으로 닫힌 체에서 일차식의 곱이 된다는 것과, 한 부정원에 1 을 넣은 다항식의 근으로 그 일차식을 적는 것을 증명 없이 쓴다. (4)의 복소수 부분과 (7)이 이것에 해당한다."
   - ref: katz-curves-in-cages
     loc: "Theorem 3.1(Cage Theorem for Plane Curves)의 증명, p.7–8"
     checked: original
     note: "출처의 증명은 한 직선 위에서 차수가 많아야 d 인 두 다항식이 같은 근 d 개를 가지면 비례한다는 것을 쓴다. (6)에서 모든 e_i 가 1 인 경우에 해당한다."
+  - ref: stevens-early-proofs-nullstellensatz
+    loc: "Appendix A. The resultant, Proposition A.3 뒤의 문단, p.30"
+    checked: original
+    note: "출처는 두 동차식 F(X, Y), G(X, Y) 의 Y 에 1 을 넣어 한 변수 다항식으로 옮기고, 두 동차식의 공통인수가 Y 의 거듭제곱이면 두 최고차계수가 모두 0 이어서 한 변수 다항식의 차수가 형식적 차수보다 낮아진다고 적는다. (7)의 (i)에서 [1 : 0] 의 중복도가 d − deg b 라는 것이 이 현상을 세는 말이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -10,21 +10,21 @@ summary: 체의 원소 세 개의 열 가운데 모두 0은 아닌 것을 0이 �
 requires: [set-operations, injective-surjective-bijective, image-and-preimage, equivalence-relation, equivalence-class, equivalence-classes-equal-iff-related, operation-on-equivalence-classes, finite-set, number-of-elements-is-unique, disjoint-union-count, subset-of-finite-set, image-of-finite-set, field, ring-homomorphism, matrix-over-a-ring, vector-space-over-a-field, span-and-independence-over-a-field, dimension-over-a-field, basis-over-a-field, number-of-elements-of-finite-vector-space]
 sources:
   - ref: hefferon-linear-algebra
-    loc: "4장의 Topic: Projective Geometry, src/det/projplane.tex:154–174(점과 동차좌표), :312–339(유클리드 평면과 무한원점), 연습문제 :718–734"
+    loc: "4장의 Topic: Projective Geometry, src/det/projplane.tex:154–174(점과 동차좌표. 한 점의 세 대표를 적은 예 :160–174), :312–339(유클리드 평면과 무한원점), 연습문제 :718–734"
     checked: original
-    note: "출처는 실수 위에서만 다루고, 0 이 아닌 벡터 v 의 0 이 아닌 실수배 전체의 집합을 사영평면의 점이라 하며 v 를 'homogeneous coordinate vector' 라 부른다. 이 항목은 같은 정의를 아무 체에서 하고 점을 동치관계의 동치류로 적는다. (3)은 출처가 평면 z = 1 로 설명하는 것이고, 연습문제 :718–734 의 답이 셋째 좌표로 나누는 식이다."
+    note: "출처는 실수 위에서만 다루고, 0 이 아닌 벡터 v 의 0 이 아닌 실수배 전체의 집합을 사영평면의 점이라 하며 v 를 'homogeneous coordinate vector' 라 부른다. 이 항목은 같은 정의를 아무 체에서 하고 점을 동치관계의 동치류로 적는다. (3)은 출처가 평면 z = 1 로 설명하는 것이고, 연습문제 :718–734 의 답이 셋째 좌표로 나누는 식이다. 예시 '같은 점의 여러 이름'과 같은 종류의 예가 :160–174 에 있다."
   - ref: traves-converse-pascal
     loc: "2절 Projective Geometry, p.6–7; Exercise 5 의 5 (a), p.7"
     checked: original
     note: "출처는 실수 위에서 상수배의 동치관계로 점을 정하고 [x : y : z] 로 쓴다. 셋째 좌표가 0 이 아닌 점은 보통의 평면의 점, 0 인 점은 무한원점이라는 (3)의 설명도 같다. 복소수 위의 사영공간은 1차원 부분공간의 집합으로 적는다. 예시 '실수 위에서 단위구면의 점으로 보기'는 Exercise 5 의 5 (a)의 물음과 같은 내용이다."
   - ref: mathlib4-projective-space
-    loc: "Projectivization/Basic.lean:41–48(정의), :112·:118(같은 점), :180(1차원 부분공간), :209–229(사상이 정하는 함수); Projectivization/Cardinality.lean:64, :88, :99, :104, :125(원소의 개수)"
+    loc: "Projectivization/Basic.lean:41–48(정의), :112·:118(같은 점), :180(1차원 부분공간), :209–229(사상이 정하는 함수); Projectivization/Constructions.lean:64–67, Projectivization/Independence.lean:111–118(같은 점의 판정); Projectivization/Cardinality.lean:64, :88, :99, :104, :125(원소의 개수)"
     checked: original
-    note: "출처는 나눗셈환 위의 아무 벡터공간에서 정의한다. (1)의 (i)은 mk_eq_mk_iff, (2)는 equivSubmodule, (4)는 card_of_finrank 와 card_of_finrank_two 에 해당한다. 출처는 0 이 아닌 벡터의 개수를 가역원의 개수로 나누어 세고, 이 항목은 (3)의 두 조각을 센다."
+    note: "출처는 나눗셈환 위의 아무 벡터공간에서 정의한다. (1)의 (i)은 mk_eq_mk_iff, (1)의 (ii)에서 n = 3 인 경우는 mk_eq_mk_iff_crossProduct_eq_zero, 두 점이 다른 것이 대표의 일차독립과 같다는 것은 independent_pair_iff_ne 와 independent_mk_iff_LinearIndependent, (2)는 equivSubmodule, (4)는 card_of_finrank 와 card_of_finrank_two 에 해당한다. 출처는 0 이 아닌 벡터의 개수를 가역원의 개수로 나누어 세고, 이 항목은 (3)의 두 조각을 센다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "3절 Irreducible components. Dimension theory. Projective spaces., Definition 3.7, p.10"
+    loc: "3절 Irreducible components. Dimension theory. Projective spaces., Definition 3.7, p.10; ℂP² 을 나누는 문단, p.12"
     checked: original
-    note: "출처는 복소수 위에서 (n + 1)개의 좌표로 정의하고 점을 (x₀ : … : xₙ) 로 쓴다. 좌표 하나가 0 이 아닌 점을 그 좌표가 1 이 되게 하나로 고르는 것이 (3)에 해당한다."
+    note: "출처는 복소수 위에서 (n + 1)개의 좌표로 정의하고 점을 (x₀ : … : xₙ) 로 쓴다. 좌표 하나가 0 이 아닌 점을 그 좌표가 1 이 되게 하나로 고르는 것이 (3)에 해당한다. p.12 는 ℂP² 에서 첫 좌표가 0 인 점 전체가 ℂP¹ 의 사본인 무한원직선이고, 일반으로 ℂPⁿ 이 ℂⁿ 과 ℂPⁿ⁻¹ 의 서로소인 합집합이라고 적는다. (3)과 같은 나누기이고, 이 항목은 셋째 좌표로 나눈다."
   - ref: chen-napkin
     loc: "Affine and projective plane curves 장, The projective line 절, tex/alg-geom/affine-projective.tex:265–271; Projective plane curves 절, :325–327"
     checked: original

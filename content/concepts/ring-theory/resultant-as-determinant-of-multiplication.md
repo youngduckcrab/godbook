@@ -11,9 +11,9 @@ summary: f 가 차수 m 의 모닉 다항식이면, 실베스터 행렬의 행�
 requires: [function, mathematical-induction, ring, ring-homomorphism, field, ideal, ideal-generated-by-finitely-many-elements, quotient-ring, finite-sums-in-a-ring, polynomial-ring, degree-of-a-polynomial, division-algorithm-for-polynomials, evaluation-homomorphism, span-and-independence-over-a-field, basis-over-a-field, dimension-over-a-field, basis-of-quotient-of-polynomial-ring, matrix-over-a-ring, matrix-product-over-a-ring, matrix-in-bases-over-a-field, determinant-over-a-commutative-ring, determinant-function-over-a-commutative-ring, determinant-over-a-field, minor-ideals-are-invariant, sylvester-matrix-and-resultant]
 sources:
   - ref: mathlib4-polynomial-discriminant
-    loc: "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean:234 (resultant_add_mul_right), 340 (resultant_add_right_deg), 372 (resultant_X_sub_C_left), 803–823 (sylvesterMap, toMatrix_sylvesterMap)"
+    loc: "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean:234 (resultant_add_mul_right), 340 (resultant_add_right_deg), 368–369 (resultant_one_right), 372 (resultant_X_sub_C_left), 681–683 (resultant_X_pow_right), 803–823 (sylvesterMap, toMatrix_sylvesterMap)"
     checked: original
-    note: "출처는 f 에 p 를 곱해 g 에 더해도 종결식이 같다는 것(resultant_add_mul_right)과, g 의 형식적 차수를 k 만큼 크게 잡으면 종결식에 f 의 m차 계수의 k제곱이 곱해진다는 것(resultant_add_right_deg)을 증명한다. f 가 모닉이면 뒤의 것은 (1)에서 값이 n 에 상관없다는 것과 같은 말이다. X − r 과 g 의 종결식이 g(r) 이라는 정리(resultant_X_sub_C_left)는 g 를 X − r 로 나눈 나머지로 바꾸어 증명하며, (1)에서 m = 1 인 경우이다. 출처의 sylvesterMap 은 두 다항식 p, q 에 fq + gp 를 대응시키는 선형사상이고 실베스터 행렬이 그 행렬임을 보인다. 이 항목은 실베스터 행렬의 크기 m + n 대신 크기 m 의 행렬을 쓰고, 증명은 이 사이트가 썼다."
+    note: "출처는 f 에 p 를 곱해 g 에 더해도 종결식이 같다는 것(resultant_add_mul_right)과, g 의 형식적 차수를 k 만큼 크게 잡으면 종결식에 f 의 m차 계수의 k제곱이 곱해진다는 것(resultant_add_right_deg)을 증명한다. f 가 모닉이면 뒤의 것은 (1)에서 값이 n 에 상관없다는 것과 같은 말이다. X − r 과 g 의 종결식이 g(r) 이라는 정리(resultant_X_sub_C_left)는 g 를 X − r 로 나눈 나머지로 바꾸어 증명하며, (1)에서 m = 1 인 경우이다. 출처의 sylvesterMap 은 두 다항식 p, q 에 fq + gp 를 대응시키는 선형사상이고 실베스터 행렬이 그 행렬임을 보인다. 예시 'X 를 곱하는 사상'의 종결식은 resultant_X_pow_right 에서, 반례 'f 가 모닉이 아니면 형식적 차수가 값을 바꾸는 예'의 두 값은 1 과의 종결식이 f 의 m차 계수의 n제곱이라는 resultant_one_right 에서도 나온다. 이 항목은 실베스터 행렬의 크기 m + n 대신 크기 m 의 행렬을 쓰고, 증명은 이 사이트가 썼다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

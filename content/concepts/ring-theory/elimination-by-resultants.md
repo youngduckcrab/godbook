@@ -11,13 +11,13 @@ summary: 여러 변수의 두 다항식을 마지막 변수의 다항식으로 �
 requires: [function, mathematical-induction, ring, ring-homomorphism, field, unique-factorization-domain, finite-sums-in-a-ring, finite-products-in-a-commutative-ring, polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, splitting-field, polynomials-and-polynomial-functions, exponent-vectors, polynomial-ring-in-several-variables, substitution-in-several-variables, separating-one-indeterminate, properties-of-polynomial-rings-in-several-variables, total-degree-and-homogeneous-polynomials, matrix-over-a-ring, determinant-over-a-commutative-ring, sylvester-matrix-and-resultant, resultant-and-common-factors]
 sources:
   - ref: stevens-early-proofs-nullstellensatz
-    loc: "Appendix A. The resultant, Proposition A.4 와 그 앞뒤 문단 (p.30)"
+    loc: "Appendix A. The resultant, Proposition A.4 와 그 앞뒤 문단 (p.30); 4. Kronecker’s elimination theory (p.14–15)"
     checked: original
-    note: "출처는 계수가 변수이어서 특정한 값을 넣을 수 있을 때 두 최고차계수가 함께 0 이 되는 일이 생긴다고 적고, 종결식이 0 인 것은 공통인수가 있거나 두 다항식 모두에서 최고차계수가 0 인 것이라고 한다. (3)이 이 두 경우를 앞 좌표의 점마다 나누어 말한 것이다."
+    note: "출처는 계수가 변수이어서 특정한 값을 넣을 수 있을 때 두 최고차계수가 함께 0 이 되는 일이 생긴다고 적고, 종결식이 0 인 것은 공통인수가 있거나 두 다항식 모두에서 최고차계수가 0 인 것이라고 한다. (3)이 이 두 경우를 앞 좌표의 점마다 나누어 말한 것이다. 4절은 여러 다항식에서 부정원 하나를 종결식으로 없애는 크로네커의 방법을 적는다. 종결식의 계수가 처음 다항식들의 아이디얼에 든다는 것이 (2)의 등식을 쓴 것이고, 줄어든 연립방정식의 해가 처음 연립방정식의 해로 이어진다는 것이 (3)의 (ii)에 해당한다. 출처는 좌표를 일반적으로 바꾸어 다항식이 없앨 부정원에 관하여 정칙(regular)이 되게 한다."
   - ref: goel-patil-verma-nullstellensaetze
     loc: "2.8 Hilbert’s Nullstellensatz (HNS 1′: Classical Version) 의 증명 (p.9)"
     checked: original
-    note: "출처는 대수적으로 닫힌 체 위의 다항식환에서 f 가 X_n 에 대하여 모닉일 때 X_n 에 관한 종결식이 f, g 로 생성한 아이디얼에 들고 X_n 을 품지 않는다는 것을 쓰고, 앞 좌표를 넣은 종결식이 0 이면 두 한 변수 다항식에 공통근이 있다는 것으로 공통 영점을 얻는다. 앞의 것이 (2), 뒤의 것이 (3)의 (ii)에 해당한다. 출처의 f 는 모닉이므로 (3)의 최고차계수 조건이 늘 채워진다."
+    note: "출처는 대수적으로 닫힌 체 위의 아이디얼 𝔞 에 든, X_n 에 대하여 모닉인 g 와 다른 원소 f 의 X_n 에 관한 종결식이 𝔞 에 들고 X_n 을 품지 않는다는 것을 쓴다. 이것이 (2)의 등식에 해당한다. 앞 좌표의 점 a′ 를 넣었을 때 f 가 상수 1 이 된다면 a′ 에서 종결식의 값이 1 이 되는데, a′ 가 𝔞 에 든 X_n 없는 다항식의 영점이라는 것과 어긋난다는 논법이다. 종결식에 앞 좌표를 넣는 단계가 (1)에 해당한다. 공통 영점은 (3)처럼 종결식이 0 이라는 것에서 얻지 않고, 한 변수 다항식환의 아이디얼이 원소 하나로 생성된다는 것에서 얻는다."
   - ref: mathlib4-polynomial-discriminant
     loc: "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean:138 (resultant_map_map), 879 (exists_mul_add_mul_eq_C_resultant)"
     checked: original

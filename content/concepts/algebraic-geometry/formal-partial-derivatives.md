@@ -18,6 +18,10 @@ sources:
     loc: "Affine and projective plane curves 장, Affine plane curves 절, tex/alg-geom/affine-projective.tex:64–75"
     checked: original
     note: "출처는 실계수 다항식의 편도함수를 해석학의 것으로 쓴다. (7)의 (iii)이 그것과 이 항목의 형식적 편도함수가 같다는 진술이다."
+  - ref: judson-abstract-algebra
+    loc: "17.5 Exercises, 연습문제 25, p.221–222"
+    checked: original
+    note: "연습문제는 부정원이 하나인 다항식의 도함수를 계수로 정하고 합과 곱의 법칙, 표수가 0 일 때와 소수일 때 도함수가 0 인 다항식을 묻는다. (1), (2)와 (6)의 (i), (ii)에서 부정원이 하나인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

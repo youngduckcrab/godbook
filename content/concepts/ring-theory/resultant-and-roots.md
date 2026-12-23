@@ -11,9 +11,9 @@ summary: 일차인수 X − r 을 하나 떼어 내면 종결식에서 g(r) 이 
 requires: [function, mathematical-induction, ring, ring-homomorphism, integral-domain, field, field-of-fractions, finite-sums-in-a-ring, finite-products-in-a-commutative-ring, product-over-a-finite-set-in-a-commutative-ring, finite-set, cartesian-product, polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, factor-theorem-for-polynomials, splitting-field, matrix-over-a-ring, matrix-product-over-a-ring, determinant-over-a-commutative-ring, determinant-function-over-a-commutative-ring, invertible-matrix-over-a-domain, sylvester-matrix-and-resultant]
 sources:
   - ref: mathlib4-polynomial-discriminant
-    loc: "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean:372 (resultant_X_sub_C_left), 390 (resultant_X_sub_C_right), 400–404 (resultant_eq_prod_roots_sub), 475–477 (resultant_eq_prod_eval), 552–574 (resultant_mul_right), 578 (resultant_mul_left)"
+    loc: "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean:372 (resultant_X_sub_C_left), 390 (resultant_X_sub_C_right), 400–404 (resultant_eq_prod_roots_sub), 475–477 (resultant_eq_prod_eval), 552–574 (resultant_mul_right), 578 (resultant_mul_left), 663–666 (resultant_pow_right)"
     checked: original
-    note: "출처의 resultant_eq_prod_eval 은 정역 위에서 일차식의 곱으로 분해되는 f 와 g 의 종결식이 f 의 최고차계수의 n제곱과 g 에 f 의 근을 넣은 값의 곱이라는 것으로, (2)에 해당한다. resultant_eq_prod_roots_sub 는 체 위의 분해되는 두 모닉 다항식에서 근의 차의 곱이라는 것으로, (3)의 둘째 식에서 a = b = 1 인 경우이다. 곱셈 공식 resultant_mul_right 는 아무 가환환에서 g 의 형식적 차수를 실제 차수로 두고 진술하며, 분해체로 옮겨 근으로 쓴 식을 비교하는 증명을 쓴다. 이 항목의 (4)도 이 길을 따르되 정역 위에서, 형식적 차수가 실제 차수보다 큰 경우와 f = 0, m = 0 인 경우까지 진술한다. (1)과 그 증명은 이 사이트가 썼다."
+    note: "출처의 resultant_eq_prod_eval 은 정역 위에서 일차식의 곱으로 분해되는 f 와 g 의 종결식이 f 의 최고차계수의 n제곱과 g 에 f 의 근을 넣은 값의 곱이라는 것으로, (2)에 해당한다. resultant_eq_prod_roots_sub 는 체 위의 분해되는 두 모닉 다항식에서 근의 차의 곱이라는 것으로, (3)의 둘째 식에서 a = b = 1 인 경우이다. 곱셈 공식 resultant_mul_right 는 아무 가환환에서 g 의 형식적 차수를 실제 차수로 두고 진술하며, 분해체로 옮겨 근으로 쓴 식을 비교하는 증명을 쓴다. 이 항목의 (4)도 이 길을 따르되 정역 위에서, 형식적 차수가 실제 차수보다 큰 경우와 f = 0, m = 0 인 경우까지 진술한다. (1)은 X − r 과의 종결식(resultant_X_sub_C_left)과 resultant_mul_left 를 거듭 쓴 것과 같은 내용이다. 확인 질문 '$\\mathfrak{R}_{m,2n}(f, g^2)$은 $\\mathfrak{R}_{m,n}(f, g)$로 어떻게 쓰는가?'는 resultant_pow_right 에서 거듭제곱이 2 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
