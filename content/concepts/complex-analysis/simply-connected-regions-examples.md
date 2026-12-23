@@ -11,13 +11,13 @@ requires: [complex-number, complex-field, complex-conjugate, complex-plane-as-me
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "4.3절 Simply connected domains, Definition 4.3.1 뒤의 글, Exercise 4.3.1, Exercise 4.3.2 (p.99), Exercise 4.3.4, Exercise 4.3.6, Exercise 4.3.7, Exercise 4.3.8 (p.103); 4.5.2절 The real definition of simply connected, Example 4.5.11, Exercise 4.5.5, Exercise 4.5.6 (p.113); 6.3.2절, Exercise 6.3.10 (p.160); 1.2절, 그림 1.4 를 설명하는 글 (p.18); 3.2절, Exercise 3.2.19 (p.68)"
+    loc: "4.3절 Simply connected domains, Definition 4.3.1 뒤의 글, Exercise 4.3.1, Exercise 4.3.2 (p.99), Exercise 4.3.4, Exercise 4.3.6, Exercise 4.3.7, Exercise 4.3.8 (p.103); 4.5.2절 The real definition of simply connected, Example 4.5.11, Exercise 4.5.5, Exercise 4.5.6 (p.113); 6.3.2절, Exercise 6.3.10 (p.160); 1.2절, 그림 1.4 를 설명하는 글 (p.18); 3.2절, Exercise 3.2.19 (p.68); 2.2.3절, Exercise 2.2.17 (p.37); 10.2절, Exercise 10.2.14 (p.230)"
     checked: original
-    note: "출처 4.3절의 단일연결은 감는 수로 정한 것이고 이 항목의 정의와 다르다. 호모토피로 정한 것은 4.5.2절에 있다. 출처는 ℂ, 단위 원판, 상반평면을 단일연결인 예로, 원점을 뺀 평면을 아닌 예로 든다(p.99). (1)의 별 모양은 Exercise 4.3.1 의 a)와 Exercise 4.5.5, (2)와 닿는 것은 Exercise 4.3.2 와 Exercise 4.5.6, (4)는 Exercise 4.3.4 이다. (5)의 (i)은 Exercise 4.3.6 이고, (5)의 (ii)와 (iii)은 합집합도 교집합도 단일연결 영역이 아닌 두 단일연결 영역을 찾으라는 Exercise 4.3.8 의 답이 된다. Exercise 4.3.7 은 평면에서 두 단일연결 영역의 교집합이 공집합이 아니고 연결이면 단일연결 영역이라는 것이고 이 항목에는 싣지 않았다. Exercise 6.3.10 은 0 이하인 실수를 뺀 평면이 단일연결임을 호모토피를 적어 보이는 문제이다. 1.2절의 글은 지수함수가 세로 띠를 고리로, 가로 띠를 부채꼴로 보낸다고 설명하고, 예시 '지수함수의 상' 과 겹친다. Exercise 3.2.19 는 (5)의 (i)의 두 집합이 별 모양일 때 합집합에서 코시 정리를 보이는 문제이다."
+    note: "출처 4.3절의 단일연결은 감는 수로 정한 것이고 이 항목의 정의와 다르다. 호모토피로 정한 것은 4.5.2절에 있다. 출처는 ℂ, 단위 원판, 상반평면을 단일연결인 예로, 원점을 뺀 평면을 아닌 예로 든다(p.99). (1)의 별 모양은 Exercise 4.3.1 의 a)와 Exercise 4.5.5, (2)와 닿는 것은 Exercise 4.3.2 와 Exercise 4.5.6, (4)는 Exercise 4.3.4 이다. (5)의 (i)은 Exercise 4.3.6 이고, (5)의 (ii)와 (iii)은 합집합도 교집합도 단일연결 영역이 아닌 두 단일연결 영역을 찾으라는 Exercise 4.3.8 의 답이 된다. Exercise 4.3.7 은 평면에서 두 단일연결 영역의 교집합이 공집합이 아니고 연결이면 단일연결 영역이라는 것이고 이 항목에는 싣지 않았다. Exercise 6.3.10 은 0 이하인 실수를 뺀 평면이 단일연결임을 호모토피를 적어 보이는 문제이다. 1.2절의 글은 지수함수가 세로 띠를 고리로, 가로 띠를 부채꼴로 보낸다고 설명하고, 예시 '지수함수의 상' 과 겹친다. Exercise 3.2.19 는 (5)의 (i)의 두 집합이 별 모양일 때 합집합에서 코시 정리를 보이는 문제이다. (4)의 (iii)의 집합은 Exercise 2.2.17 과 Exercise 10.2.14 에 나온다. 앞의 것은 z + 1/z 이 이 집합과 원점을 뺀 단위 원판이 쌍정칙임을 보인다는 것이고, 뒤의 것은 이 집합의 보편 피복을 구하라는 것이다."
   - ref: beck-first-course-complex-analysis
-    loc: "Antiderivatives Again 절의 단일연결의 정의와 Example ex_simplyconn, source/sec_antiderivagain.ptx:56–83"
+    loc: "Antiderivatives Again 절의 단일연결의 정의와 Example ex_simplyconn, source/sec_antiderivagain.ptx:56–83; Corollary cor_simplyconnectedprimitive 뒤의 글, 같은 파일:107–122"
     checked: original
-    note: "출처의 예는 원판과 ℂ 에서 0 이하인 실수를 뺀 영역을 단일연결인 것으로, ℂ 에서 0 을 뺀 영역을 아닌 것으로 든다. 0 이하인 실수를 뺀 영역에는 닫힌 경로를 몇 개 그려 확인해 보라고 하고, 아닌 쪽은 단위원이 한 점으로 줄어들지 않는다고 적는다. 이 항목은 원 위의 적분으로 보인다."
+    note: "출처의 예는 원판과 ℂ 에서 0 이하인 실수를 뺀 영역을 단일연결인 것으로, ℂ 에서 0 을 뺀 영역을 아닌 것으로 든다. 0 이하인 실수를 뺀 영역에는 닫힌 경로를 몇 개 그려 확인해 보라고 하고, 아닌 쪽은 단위원이 한 점으로 줄어들지 않는다고 적는다. 107–122행의 글은 1/z 에 원시함수가 없다는 것에서 ℂ 에서 0 을 뺀 영역이 단일연결이 아니라는 것을 얻는다. 이 항목은 원 위의 적분으로 (4)를 보이고, 0 을 뺀 영역은 그 특별한 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

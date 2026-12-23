@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "증명의 길은 출처와 같다. 출처는 z − q 의 정칙 제곱근 g 를 잡고, g(U) 와 −g(U) 가 만나지 않으므로 g(U) 의 여집합이 열린 원판 Δ_r(ξ) 를 품는다고 한 뒤 r/(g(z) − ξ) 를 쓰고, 원판의 자기동형을 합성해 p 를 0 으로 보낸다. 이 항목은 그 원판의 중심을 −g(p) 로 정하고 절댓값이 1/2 이하가 되게 s/2 를 곱했으며, 끝에 절댓값이 1 인 수를 곱해 p 에서의 미분계수를 양의 실수로 만든다. 출처 Remark 6.3.4 는 증명이 단일연결을 0 이 되지 않는 함수의 제곱근을 얻는 데에만 쓴다고 적는다. 그 성질을 '제곱근 성질'이라 부르는 것은 이 사이트이다. 출처는 U = ℂ 이면 리우빌 정리에 의해 이런 함수가 없다는 것도 적는다(p.157). 반례 '한 점을 뺀 평면'은 Exercise 6.3.8(p.159: 가산인 닫힌집합 S 를 뺀 ℂ − S 는 원판의 어느 부분집합과도 쌍정칙이 아님을 보이라)에서 S 가 한 점인 경우와 같은 대상이다."
   - ref: isabelle-hol-complex-analysis
-    loc: "biholomorphic_to_disc, Riemann_Mapping.thy:609"
+    loc: "biholomorphic_to_disc, Riemann_Mapping.thy:609–675"
     checked: original
     note: "형식 증명의 앞부분이 같은 구성이다. 가정은 연결인 열린집합 S 가 ∅ 도 전체도 아니고 0 이 되지 않는 정칙함수마다 정칙 제곱근이 있다는 것이다. 원판의 중심을 −g(a) 로 잡고 (r/3)/(g(z) + g(a)) 에서 z = a 에서의 값을 뺀 함수를 쓴다. 값을 빼서 a 를 0 으로 보내므로 자기동형을 합성하지 않는다."
   - ref: mathlib4-complex-analysis
-    loc: "Complex.exists_injective_not_dense_image_deriv_ne_zero, Mathlib/Analysis/Complex/RiemannMapping.lean:44; Complex.exists_mapsTo_unitBall_injOn_deriv_ne_zero, RiemannMapping.lean:113"
+    loc: "Complex.exists_injective_not_dense_image_deriv_ne_zero, Mathlib/Analysis/Complex/RiemannMapping.lean:44–99; Complex.exists_mapsTo_unitBall_injOn_deriv_ne_zero, RiemannMapping.lean:113–138"
     checked: original
     note: "ℂ 전체가 아닌 단일연결 열린집합에서 단위 원판으로 가는 단사 정칙함수를 같은 두 걸음(제곱근의 상이 조밀하지 않다는 것, 그 바깥의 원판으로 뒤집는 것)으로 만든다. 여기서는 제곱근을 연속함수로 먼저 얻고 미분가능성을 따로 보인다."
+  - ref: greene-kim-riemann-mapping
+    loc: "1절 The Theorem's exact statement and the first steps in the proof, Theorem 1.1 뒤의 글 (p.3–4)"
+    checked: original
+    note: "출처는 U 를 옮겨 0 ∉ U 로 두고, 1/z 의 원시함수로 얻은 로그 L 로 단사인 함수 exp(L(z)/2) 를 만든다. 그 상에 드는 원판의 음은 상과 만나지 않으므로 일차분수변환으로 U 를 유계인 열린집합과 쌍정칙이 되게 한다. 증명의 길이 같고, 가정은 제곱근이 아니라 모든 정칙함수에 원시함수가 있다는 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -19,7 +19,7 @@ sources:
     checked: original
     note: "정의와 (1)의 진술의 근거이다. 출처는 영역 위의 해석함수들의 집합으로 정의하고, 정리의 증명은 다른 책에 맡기며, 정리 뒤에 'The converse is also true: every normal family is locally bounded.' 라고 적는다. (3)과 같이 서로 다른 극한으로 가는 부분수열이 없다는 것에서 전체 열의 수렴을 얻는 논법을 출처는 p.36 의 증명에서 쓴다."
   - ref: isabelle-hol-complex-analysis
-    loc: "theorem Montel, Great_Picard.thy:784"
+    loc: "theorem Montel, Great_Picard.thy:784–997"
     checked: original
     note: "출처의 형식 진술은 콤팩트 집합마다 공통의 상계를 갖는 정칙함수족의 원소로 된 열에 대해, 국소적으로 고르게 수렴하는 부분수열과 그 정칙인 극한이 있다는 것이다. (1)의 (i)과 (ii)를 합친 내용이다."
 status: reviewed

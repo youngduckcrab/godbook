@@ -11,17 +11,17 @@ requires: [complex-number, complex-field, complex-exponential-function, definiti
 proof: full
 sources:
   - ref: isabelle-hol-complex-analysis
-    loc: "보조정리 contour_integral_nearby 앞의 설명글, Cauchy_Integral_Theorem.thy:1142–1149; 보조정리 Cauchy_theorem_homotopic, Cauchy_Integral_Theorem.thy:1448–1607; 명제 Cauchy_theorem_homotopic_paths, Cauchy_Integral_Theorem.thy:1609–1614; 명제 Cauchy_theorem_homotopic_loops, Cauchy_Integral_Theorem.thy:1616–1621; 보조정리 Cauchy_theorem_null_homotopic, Cauchy_Integral_Theorem.thy:1628–1632"
+    loc: "보조정리 contour_integral_nearby 앞의 설명글, Cauchy_Integral_Theorem.thy:1142–1148; 보조정리 Cauchy_theorem_homotopic, Cauchy_Integral_Theorem.thy:1448–1607; 명제 Cauchy_theorem_homotopic_paths, Cauchy_Integral_Theorem.thy:1609–1614; 명제 Cauchy_theorem_homotopic_loops, Cauchy_Integral_Theorem.thy:1616–1621; 보조정리 Cauchy_theorem_null_homotopic, Cauchy_Integral_Theorem.thy:1628–1632"
     checked: original
     note: "출처의 명제 Cauchy_theorem_homotopic_paths 는 S 가 열린집합이고 f 가 S 에서 정칙이며 조각마다 매끄러운 두 경로 g, h 가 끝점을 고정한 채 S 에서 호모토픽이면 두 적분이 같다는 것으로, 이 항목의 (3)과 같은 내용이다. 출처는 가까운 두 경로의 적분이 같다는 보조정리를 먼저 증명하고 그것으로 호모토피를 따라 가고, 이 항목은 피복 공간의 들어올림을 쓴다. 명제 Cauchy_theorem_homotopic_loops 는 끝점을 고정하지 않고 중간 단계마다 닫혀 있기만 한 호모토피에 대한 것이고, 이 항목은 그 꼴을 싣지 않는다."
   - ref: lebl-guide-complex-analysis
-    loc: "4.5절 Homotopy version of Cauchy, 절 첫머리의 글과 Definition 4.5.1, Example 4.5.2 (p.109), Lemma 4.5.3 앞의 글과 Lemma 4.5.3 (p.110), Corollary 4.5.7, Theorem 4.5.8 (p.112), Definition 4.5.9, Proposition 4.5.10, Theorem 4.5.12 (p.113); 10.2.3절 Monodromy theorem, Definition 10.2.12, Proposition 10.2.13 과 증명 (p.228)"
+    loc: "4.5절 Homotopy version of Cauchy, 절 첫머리의 글과 Definition 4.5.1, Example 4.5.2 (p.109), Lemma 4.5.3 앞의 글과 Lemma 4.5.3 (p.110), Corollary 4.5.7, Theorem 4.5.8, Exercise 4.5.2, Exercise 4.5.3 (p.112), Definition 4.5.9, Proposition 4.5.10, Theorem 4.5.12 (p.113); 10.2.3절 Monodromy theorem, Definition 10.2.12, Proposition 10.2.13 과 증명 (p.228)"
     checked: original
-    note: "출처 Definition 4.5.1 의 호모토피는 닫힌 경로 사이의 것으로, 중간 단계의 경로가 닫혀 있기만 하면 되고 끝점이 움직여도 된다. 이 항목의 경로 호모토피는 두 끝점을 고정하는 것으로, 출처에서는 Definition 10.2.12(p.228)의 'fixed-endpoint homotopic' 이 이것에 맞는다. 출처 Corollary 4.5.7 은 U 에서 호모토픽인 두 닫힌 경로를 따른 정칙함수의 적분이 같다는 것이고, Theorem 4.5.8 은 상수와 호모토픽인 닫힌 경로에서 적분이 0 이라는 것이다. 출처는 감는 수가 호모토피로 바뀌지 않는다는 것과 앞 절의 호몰로지에 관한 따름정리로 이것을 얻는다. Proposition 10.2.13 은 해석적으로 이어 간 값이 끝점을 고정한 호모토피로 바뀌지 않는다는 것이고, 그 증명은 호모토피의 단계 s 에 대한 끝값이 국소적으로 상수임을 보인다."
+    note: "출처 Definition 4.5.1 의 호모토피는 닫힌 경로 사이의 것으로, 중간 단계의 경로가 닫혀 있기만 하면 되고 끝점이 움직여도 된다. 이 항목의 경로 호모토피는 두 끝점을 고정하는 것으로, 출처에서는 Definition 10.2.12(p.228)의 'fixed-endpoint homotopic' 이 이것에 맞는다. 출처 Corollary 4.5.7 은 U 에서 호모토픽인 두 닫힌 경로를 따른 정칙함수의 적분이 같다는 것이고, Theorem 4.5.8 은 상수와 호모토픽인 닫힌 경로에서 적분이 0 이라는 것이다. 출처는 감는 수가 호모토피로 바뀌지 않는다는 것과 앞 절의 호몰로지에 관한 따름정리로 이것을 얻는다. Proposition 10.2.13 은 해석적으로 이어 간 값이 끝점을 고정한 호모토피로 바뀌지 않는다는 것이고, 그 증명은 호모토피의 단계 s 에 대한 끝값이 국소적으로 상수임을 보인다. 확인 질문 '중간 단계의 경로도 C¹ 경로여야 하나요?'의 문제를 출처는 Lemma 4.5.3 앞의 글에서 꺼내고, 연속 경로의 감는 수를 따로 정해서 푼다. Exercise 4.5.2 와 Exercise 4.5.3 은 중간 단계의 경로가 모두 조각마다 C¹ 인 호모토피로 바꿀 수 있음을 보이는 다른 길이다."
   - ref: beck-first-course-complex-analysis
     loc: "Cauchy's Theorem 절의 첫 정의(닫힌 경로의 G-homotopic), source/sec_cauchythm.ptx:10–32; Theorem cauchythm 과 증명, source/sec_cauchythm.ptx:89–104, 149–254; Corollary cauchycor, source/sec_cauchythm.ptx:283–295; 4장 연습문제 C-contractible, source/exercises-chap4.ptx:612–627"
     checked: original
-    note: "출처 Theorem cauchythm 은 닫힌 경로의 호모토피(중간 단계가 닫혀 있는 것)에 대한 것이다. 출처는 완전한 증명이 책의 범위를 넘는다고 적고, f′ 이 연속이고 호모토피가 조각마다 연속인 이계 도함수를 갖는다는 가정을 더해 적분 기호 안의 미분으로 증명한다. 이 항목은 그런 가정을 두지 않는다."
+    note: "출처 Theorem cauchythm 은 닫힌 경로의 호모토피(중간 단계가 닫혀 있는 것)에 대한 것이다. 출처는 완전한 증명이 책의 범위를 넘는다고 적고, f′ 이 연속이고 호모토피가 조각마다 연속인 이계 도함수를 갖는다는 가정을 더해 적분 기호 안의 미분으로 증명한다. 이 항목은 그런 가정을 두지 않는다. Corollary cauchycor 는 한 점으로 줄어드는 닫힌 경로에서 적분이 0 이라는 것으로 (4)에 해당한다. 4장 연습문제는 ℂ 의 모든 닫힌 경로가 ℂ-contractible 이고 아무 두 닫힌 경로가 ℂ-homotopic 임을 보이라는 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

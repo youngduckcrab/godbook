@@ -11,9 +11,9 @@ requires: [riemann-mapping-theorem, extremal-property-of-the-riemann-map, disk-a
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "6.3절 Riemann mapping theorem, 6.3.1 소절 The theorem, Remark 6.3.2, Exercise 6.3.2 (p.158), Exercise 6.3.6 (p.159)"
+    loc: "6.3절 Riemann mapping theorem, 6.3.1 소절 The theorem, Figure 6.1 (p.156), Remark 6.3.2, Exercise 6.3.2 (p.158), Exercise 6.3.6 (p.159); 2.2.3절, Exercise 2.2.15, Exercise 2.2.17 (p.37)"
     checked: original
-    note: "Exercise 6.3.2 는 띠, 제1사분면, 위쪽 반원판에서 점 하나씩을 정해 'the unique biholomorphic map (the Riemann map)' 을 식으로 구하라고 한다. 이 항목의 (3)은 띠와 부채꼴에서 점을 정하지 않고 미분계수를 셈한다. 예시 '정사각형의 대칭'에서 말하는 다각형의 식은 Remark 6.3.2 가 the Schwarz–Christoffel mapping 이라는 이름으로 언급하고 다루지 않는 것이다. 반례 '원환 영역'의 ann(0; 1, 2) 는 Exercise 6.3.6 에서 한 점을 뺀 원판과 견주는 영역이다."
+    note: "Exercise 6.3.2 는 띠, 제1사분면, 위쪽 반원판에서 점 하나씩을 정해 'the unique biholomorphic map (the Riemann map)' 을 식으로 구하라고 한다. 이 항목의 (3)은 띠와 부채꼴에서 점을 정하지 않고 미분계수를 셈한다. 예시 '정사각형의 대칭'에서 말하는 다각형의 식은 Remark 6.3.2 가 the Schwarz–Christoffel mapping 이라는 이름으로 언급하고 다루지 않는 것이다. 반례 '원환 영역'의 ann(0; 1, 2) 는 Exercise 6.3.6 에서 한 점을 뺀 원판과 견주는 영역이다. Exercise 2.2.15 는 띠 0 < Im z < π 에서 상반평면과 원판으로 가는 쌍정칙 함수를 찾는 문제이다. Exercise 2.2.17 은 z + 1/z 이 원점을 뺀 원판을 ℂ − [−2, 2] 로 쌍정칙으로 보낸다는 것이고, (5)의 함수 2z/(1 + z²) 은 z ≠ 0 에서 2/(z + 1/z) 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

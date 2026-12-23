@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "(1)은 Theorem 6.3.1 이다. 출처는 U 가 공집합이 아니라는 것을 p ∈ U 로 적는다. 증명의 길은 다르다. 출처는 |f′(p)| 가 가장 큰 단사 정칙함수를 몽텔 정리의 부분수열로 얻고, 그 함수가 전사가 아니면 제곱근으로 |f′(p)| 를 더 키울 수 있다는 것으로 전사임을 보인다. 이 항목은 제곱근 반복의 열의 극한을 쓰고, 전사는 항등함수에 가까운 자기사상의 어림과 루셰 정리로 보인다. 극한이 단사라는 데에 후르비츠 정리의 따름을 쓰는 것은 출처와 같다. 유일성은 출처에서 Exercise 6.3.1 이다. (2)는 Remark 6.3.4 가 말하는 'the existence of square roots on a domain U ≠ ℂ implies that U is biholomorphic to 𝔻' 이다. (3)에서 V = U 로 둔 경우는 Exercise 6.3.4(아무 두 점 z, w 에 대해 z 를 w 로 보내는 U 의 자기동형, 출처에서는 U = ℂ 도 된다)를 담는다. (5)의 첫 문장은 증명의 첫 문단(p.157)의 'by Liouville' 과 같은 근거이고, Exercise 6.3.3(ℂ 에서 ℂ 가 아닌 단일연결 영역으로 가는 정칙함수는 상수)이 이것을 넓힌 것이다. 확인 질문 '$F \\in \\operatorname{Bih}(U)$가 $F(p) = p$이고 $F'(p) > 0$이면 $F$는 무엇입니까?'는 Exercise 6.3.5 a)(서로 다른 두 점을 움직이지 않는 정칙함수 f : U → U 는 항등함수)와 닮은 물음이다. 반례 '한 점을 뺀 원판'의 집합은 Exercise 6.3.6(이 집합과 원환 영역이 쌍정칙이 아님을 보이라)에 나오는 것과 같다."
   - ref: isabelle-hol-complex-analysis
-    loc: "biholomorphic_to_disc, Riemann_Mapping.thy:609; Riemann_mapping_theorem, Riemann_Mapping.thy:1370"
+    loc: "biholomorphic_to_disc, Riemann_Mapping.thy:609–710; Riemann_mapping_theorem, Riemann_Mapping.thy:1370–1393"
     checked: original
     note: "형식 증명도 (2)처럼 정칙 제곱근이 있다는 것만 가정해 단위 원판으로의 쌍정칙 함수를 얻는다. 증명은 출처 Lebl 과 같이 미분계수가 가장 큰 함수를 부분수열의 극한으로 얻는 길이다."
   - ref: greene-kim-riemann-mapping
     loc: "1절 The Theorem's exact statement and the first steps in the proof, Theorem 1.1 (p.3)"
     checked: original
     note: "Theorem 1.1 은 모든 정칙함수가 원시함수를 갖는 연결 열린집합 U ≠ ℂ 가 단위 원판과 쌍정칙이라고 진술한다. 증명은 디리클레 문제를 푸는 길이고, 이 항목의 증명과 다르다. 출처는 첫머리(p.1)에서 몽텔의 정규족을 쓰는 증명이 교과서의 표준이 되었다고 적는다."
+  - ref: qu-univalent-functions
+    loc: "1.1절, Theorem 1.1.6 과 그 뒤 문단, p.7"
+    checked: original
+    note: "(1)과 같은 진술이다. 출처는 증명을 다른 책에 맡긴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

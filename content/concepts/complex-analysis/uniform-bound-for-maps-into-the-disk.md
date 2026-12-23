@@ -11,13 +11,13 @@ requires: [schwarz-pick-theorem, schwarz-lemma, biholomorphic-function, complex-
 proof: full
 sources:
   - ref: isabelle-hol-complex-analysis
-    loc: "biholomorphic_to_disc_aux 의 bdd 를 보이는 부분, Riemann_Mapping.thy:117"
+    loc: "biholomorphic_to_disc_aux 의 bdd 를 보이는 부분, Riemann_Mapping.thy:138–168"
     checked: original
     note: "(3)의 미분계수 어림은 이 증명이 ball 0 r ⊆ S 에서 미분계수의 절댓값이 1/r 이하임을 보이는 것과 같다. 둘 다 f(rz) 에 슈바르츠 보조정리를 쓴다."
   - ref: lebl-guide-complex-analysis
-    loc: "3.5.2 소절 Automorphisms of the disc, Exercise 3.5.10 (p.90)"
+    loc: "3.5.1 소절 Schwarz's lemma, Exercise 3.5.1 (p.87); 3.5.2 소절 Automorphisms of the disc, Exercise 3.5.10 (p.90); 7.2.3 소절 Harnack's inequality, Corollary 7.2.8 과 증명 (p.180–181)"
     checked: original
-    note: "출처에서 쓴 것은 증명의 도구인 슈바르츠–픽 보조정리이고, 출처에서는 연습문제이다. (1)과 (2)의 진술과 증명은 이 사이트가 썼다."
+    note: "출처에서 쓴 것은 증명의 도구인 슈바르츠–픽 보조정리이고, 출처에서는 연습문제이다. (3)은 원판에서 원판으로 가는 함수에 대한 슈바르츠 보조정리를 적고 증명하라는 Exercise 3.5.1 의 답 가운데, 반지름 R 인 원판에서 단위 원판으로 가는 경우이다. Corollary 7.2.8 은 영역 위의 음이 아닌 조화함수 전체에 대해 콤팩트 집합마다 상수 하나가 통한다는 것으로, 영역이 연결이라는 것을 써서 원판의 어림을 콤팩트 집합으로 넓힌다. (1)과 (2)는 원판으로 가는 정칙함수에서 이것과 닮은 진술이고, 증명은 이 사이트가 썼다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

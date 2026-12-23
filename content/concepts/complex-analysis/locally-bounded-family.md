@@ -18,7 +18,7 @@ sources:
     checked: original
     note: "용어의 근거이다. 출처는 'locally bounded' 를 따로 정의하지 않고 쓰며, 정리 뒤의 문단에서 모든 f 에 대해 |f| ≤ M 이라는 조건으로 풀어 적는다."
   - ref: isabelle-hol-complex-analysis
-    loc: "Montel 의 가정 bounded, Great_Picard.thy:784"
+    loc: "theorem Montel 의 진술의 가정 bounded, Great_Picard.thy:788"
     checked: original
     note: "출처의 형식 진술은 S 에 드는 콤팩트 집합 K 마다 모든 h 와 K 의 모든 점에서 통하는 상계 B 가 있다는 조건을 가정으로 쓴다. 이 항목의 (1)의 오른쪽 조건이다."
 status: reviewed

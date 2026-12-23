@@ -11,9 +11,13 @@ requires: [riemann-mapping-theorem, schwarz-pick-theorem, schwarz-lemma, disk-au
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "6.2절 Montel’s theorem, Exercise 6.2.7 (p.155); 6.3절 Riemann mapping theorem, 6.3.1 소절 The theorem, Theorem 6.3.1 의 증명 (p.157–158)"
+    loc: "6.2절 Montel's theorem, Exercise 6.2.7 (p.155); 6.3절 Riemann mapping theorem, 6.3.1 소절 The theorem, Theorem 6.3.1 뒤의 글 (p.156)과 증명 (p.157–158); 3.5.2 소절 Automorphisms of the disc, Exercise 3.5.10 과 그 뒤의 글 (p.90)"
     checked: original
-    note: "Theorem 6.3.1 의 증명은 p 를 0 으로 보내는 단사 정칙함수 가운데 |f′(p)| 가 상한과 같은 것을 몽텔 정리로 얻고, 그 함수가 원판을 채운다는 것을 보인다. 이 항목은 방향이 거꾸로이다. 리만 사상이 이미 있을 때 그것이 가장 큰 값을 이룬다는 것을 슈바르츠–픽 정리로 보인다. (1)에서 단사와 h(p) = 0 을 가정하지 않고 견주는 것은 Exercise 6.2.7 a) 와 같다. 그 문제는 상수함수가 아닌 유계 정칙함수가 있는 영역에서 |f′(p)| 가 가장 크고 0 이 아닌 정칙함수 F : U → 𝔻 가 있음을, b) 는 'necessarily F(p) = 0' 임을 보이라는 것이다. (1)의 (ii)에서 h(p) = 0 이 나오는 것이 단일연결 영역에서의 b) 이다. 반례 '한 점을 뺀 원판'은 이 문제의 영역 가운데 하나에서 F 를 구한 것이다."
+    note: "출처는 정리 뒤의 글(p.156)에서 'The f in the theorem maximizes |f′(p)| among injective holomorphic to 𝔻 maps taking p to 0.' 라고 적는다. (4)의 (iii)과 닿는 문장이다. 증명은 p 를 0 으로 보내는 단사 정칙함수 가운데 |f′(p)| 가 상한과 같은 것을 몽텔 정리로 얻고, 그 함수가 원판을 채운다는 것을 보인다. 이 항목은 방향이 거꾸로이다. 리만 사상이 이미 있을 때 그것이 가장 큰 값을 이룬다는 것을 슈바르츠–픽 정리로 보인다. Exercise 3.5.10 뒤의 글은 f(a) = b 이면 |f′(a)| ≤ (1 − |b|²)/(1 − |a|²) 라는 것과 등호의 경우를 적고, U = 𝔻 일 때의 (1)의 (i)에 해당한다. (1)에서 단사와 h(p) = 0 을 가정하지 않고 견주는 것은 Exercise 6.2.7 a) 와 같다. 그 문제는 상수함수가 아닌 유계 정칙함수가 있는 영역에서 |f′(p)| 가 가장 크고 0 이 아닌 정칙함수 F : U → 𝔻 가 있음을, b) 는 'necessarily F(p) = 0' 임을 보이라는 것이다. (1)의 (ii)에서 h(p) = 0 이 나오는 것이 단일연결 영역에서의 b) 이다. 반례 '한 점을 뺀 원판'은 이 문제의 영역 가운데 하나에서 F 를 구한 것이다."
+  - ref: qu-univalent-functions
+    loc: "3.2절 Loewner's theory and Further Lemmas, Theorem 3.2.2 (Subordination Principle) 와 증명 (p.37)"
+    checked: original
+    note: "출처의 정리는 f 가 단위 원판에서 단사이고 g(0) = f(0), g(D) ⊂ f(D) 이면 |g′(0)| ≤ |f′(0)| 라는 것이고, f⁻¹ ∘ g 에 슈바르츠 보조정리를 쓴다. V 와 U 의 점 p 에서의 리만 사상의 역함수를 각각 f 와 g 로 두면 (5)의 부등식이 된다. 등호의 경우는 출처의 정리에 없다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

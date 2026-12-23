@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 Definition 4.3.1 은 모든 순환의 감는 수로 단일연결을 정하고, 호모토피의 뜻과 같다는 것을 Corollary 6.3.5 에서 리만 사상 정리로 보인다. 이 항목의 단일연결은 처음부터 호모토피의 뜻이다. Proposition 4.3.6 의 (i), (ii), (iii), (v) 가 이 항목의 (가), (나), (라), (다)에 해당한다. 그 명제의 (iv), (vi) 은 U 에 들지 않는 점마다 1/(z − p) 를 보는 조건이고 이 항목은 싣지 않는다. 제곱근에 대해서는 'The existence of roots, in particular the square root, can also be put on the list, but the proof is a little trickier' 라 하고 리만 사상 정리의 증명으로 미룬다. (바)에서 (아)로 가는 길이 그것이다. (사)는 Exercise 6.3.16 b) 이다. 힌트는 Exercise 5.4.7 을 보라는 것이고, 그 문제는 z − p 의 정칙 제곱근이 있으면 p 를 한 번 도는 닫힌 경로가 없음을 보이라는 것이다. 이 항목은 n 의 거듭제곱마다 근을 얻어 적분이 0 임을 보인다. Exercise 4.3.2 는 𝔻 와 쌍정칙인 집합이 단일연결임을 보이라는 것이다. 예시 '평면에서 다른 단일연결 영역으로 가는 정칙함수'는 Exercise 6.3.3 이다. 출처는 연결이 아닌 집합에는 단일연결이라는 말을 정하지 않는다고 각주(p.99)에 적는다. ℂ∞ − U 가 연결이라는 조건과의 동치(Proposition 4.3.7, Theorem 6.3.8)는 이 항목이 싣지 않는다."
   - ref: isabelle-hol-complex-analysis
-    loc: "simply_connected_eq_winding_number_zero 부터 simply_connected_eq_homeomorphic_to_disc 까지, Riemann_Mapping.thy:727–763; contractible_eq_simply_connected_2d, Riemann_Mapping.thy:790"
+    loc: "simply_connected_eq_winding_number_zero 부터 simply_connected_eq_homeomorphic_to_disc 까지, Riemann_Mapping.thy:728–764; contractible_eq_simply_connected_2d, Riemann_Mapping.thy:790–800; simply_connected_eq_continuous_log, simply_connected_eq_continuous_sqrt, Riemann_Mapping.thy:1300–1319"
     checked: original
-    note: "열린집합 S 에 대해 단일연결과 같은 조건 일곱을 진술한다. 그 가운데 경로 적분이 0, 원시함수, 로그, 제곱근의 조건에는 S 가 연결이라는 것이 함께 적혀 있고, 원판과 쌍정칙이거나 위상동형이라는 조건에는 S 가 공집합인 경우가 따로 적혀 있다. 이 항목의 (2)가 그 까닭을 설명한다. contractible_eq_simply_connected_2d 는 (차)와 (가)가 같다는 것을 열린집합에 대해 진술한다."
+    note: "열린집합 S 에 대해 단일연결과 같은 조건 일곱을 진술한다. 그 가운데 경로 적분이 0, 원시함수, 로그, 제곱근의 조건에는 S 가 연결이라는 것이 함께 적혀 있고, 원판과 쌍정칙이거나 위상동형이라는 조건에는 S 가 공집합인 경우가 따로 적혀 있다. 이 항목의 (2)가 그 까닭을 설명한다. contractible_eq_simply_connected_2d 는 (차)와 (가)가 같다는 것을 열린집합에 대해 진술한다. simply_connected_eq_continuous_log 와 simply_connected_eq_continuous_sqrt 는 (라)와 (바)의 정칙함수를 연속함수로 바꾼 조건도 단일연결과 같다는 것이고, 이 항목은 싣지 않는다."
   - ref: greene-kim-riemann-mapping
     loc: "1절 The Theorem's exact statement and the first steps in the proof, Theorem 1.1 (p.3)"
     checked: original

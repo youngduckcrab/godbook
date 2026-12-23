@@ -11,9 +11,13 @@ requires: [montel-theorem, vitali-convergence-theorem, hurwitz-theorem, locally-
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "6.2절 Montel's theorem, Exercise 6.2.9 (p.156); 2.3.1 소절 Exercise 2.3.1 (p.40); 7.1절 Remark 7.1.8 (pp.168–169); 7.2절 Poisson 핵의 성질의 증명 (p.172)"
+    loc: "6.2절 Montel's theorem, Theorem 6.2.2 뒤의 문단 (p.154), Exercise 6.2.8 (p.155), Exercise 6.2.9 (p.156); 6.1.1 소절의 첫 문단 (p.148); 2.3.1 소절 Exercise 2.3.1 (p.40); 7.1절 Remark 7.1.8 (pp.168–169); 7.2절 Poisson 핵의 성질의 증명 (p.172)"
     checked: original
-    note: "(4)는 출처 Exercise 6.2.9 와 같은 함수족이다. 출처는 이 함수족이 정규족이 되는 가장 큰 영역을 묻고, 이 항목은 정규족이 되는 열린집합을 모두 적는다. (1)에서 |z| < 1 일 때와 |z| > 1 일 때의 zⁿ 의 움직임은 출처 Exercise 2.3.1 의 a), b)와 같은 내용이다. (3)의 증명에서 실수부가 양수인 f 를 (f − 1)/(f + 1) 로 바꾸어 유계로 만드는 것은 출처 Remark 7.1.8 이 Re f ≥ 0 인 함수에 대해 적은 것과 같은 식이다. 첫 예시의 함수 (1 + z)/(1 − z) 의 실수부는 출처 p.172 의 푸아송 핵의 적분 계산에도 나온다. 첫째 확인 질문이 말하는 볼차노–바이어슈트라스 정리와의 관계는, 출처가 Theorem 6.2.2 뒤의 문단(p.154)에서 두 정리를 견주는 것과 이어진다."
+    note: "(4)는 출처 Exercise 6.2.9 와 같은 함수족이다. 출처는 이 함수족이 정규족이 되는 가장 큰 영역을 묻고, 이 항목은 정규족이 되는 열린집합을 모두 적는다. (1)에서 |z| < 1 일 때와 |z| > 1 일 때의 zⁿ 의 움직임은 출처 Exercise 2.3.1 의 a), b)와 같은 내용이다. (3)의 증명에서 실수부가 양수인 f 를 (f − 1)/(f + 1) 로 바꾸어 유계로 만드는 것은 출처 Remark 7.1.8 이 Re f ≥ 0 인 함수에 대해 적은 것과 같은 식이다. 첫 예시의 함수 (1 + z)/(1 − z) 의 실수부는 출처 p.172 의 푸아송 핵의 적분 계산에도 나온다. 첫째 확인 질문이 말하는 볼차노–바이어슈트라스 정리와의 관계는, 출처가 6.1.1 소절의 첫 문단(p.148)과 Theorem 6.2.2 뒤의 문단(p.154)에서 두 정리를 견주는 것과 이어진다. Exercise 6.2.8 은 |f|² 의 적분이 1 보다 작은 정칙함수 전체가 정규족임을 보이는 문제로, (2)와 같이 유계의 조건으로 정한 함수족이다."
+  - ref: qu-univalent-functions
+    loc: "3.2절 Loewner's theory and Further Lemmas, Caratheodory class 와 Schwarz functions 의 정의, Definition 3.2.1 뒤의 글 (p.36), Theorem 3.2.2 뒤의 글 (p.37)"
+    checked: original
+    note: "출처는 단위 원판 위의 정칙함수로서 0 을 1 로 보내고 실수부가 양수인 것 전체를 Caratheodory class 라 한다. (3)의 𝒫 에서 G 가 단위 원판이고 p = 0 인 경우이다. 출처는 이 함수들이 0 을 0 으로 보내고 절댓값이 1 보다 작은 φ 에 대한 (1 + φ)/(1 − φ) 꼴과 같다는 것을 (1 + z)/(1 − z) 가 원판을 오른쪽 반평면으로 옮긴다는 것에서 얻는다. (3)의 증명의 g_n 이 그 φ 에 해당하고, 첫 예시의 함수가 φ(z) = z 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

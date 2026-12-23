@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 f 가 전사가 아니면 빠진 점 q 를 아무것이나 잡고 φ_q ∘ f 의 정칙 제곱근 g 로 h = φ_{g(p)} ∘ g 를 만들어 |f′(p)| = (2√|q|/(1 + |q|))|h′(p)| 를 얻는다. (2), (3)의 셈은 이것과 같다. 출처는 |f′(p)| 가 가장 큰 함수가 전사임을 보이려고 이 걸음을 한 번만 쓴다. 이 항목은 걸음을 되풀이하려고 빠진 점을 절댓값이 가장 작은 것 가운데 사전식 순서로 맨 앞의 것으로 정하고(1), 결과가 제곱근의 부호에 따르지 않도록 g(p)/√ρ 를 곱하며(2), 새 함수도 원판을 채우지 못한다는 것(4)과 비의 어림(6)을 더했다."
   - ref: isabelle-hol-complex-analysis
-    loc: "biholomorphic_to_disc_aux, Riemann_Mapping.thy:117"
+    loc: "biholomorphic_to_disc_aux 의 증명에서 f 의 상이 원판 전체임을 보이는 부분, Riemann_Mapping.thy:279–413"
     checked: original
     note: "형식 증명은 원판을 자신 안으로 보내는 함수 k ∘ power2 ∘ q 로 f 를 새 함수로 되돌리고, 여기에 슈바르츠 보조정리를 써서 미분계수가 커진다는 것을 얻는다. 비를 셈하지는 않는다. (5)의 s 가 그 함수에 해당한다."
 status: reviewed

@@ -11,9 +11,9 @@ requires: [complex-number, complex-field, modulus-of-complex-number, power-of-a-
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "4.1절 The logarithm (p.91–93); 4.3절, Corollary 4.3.4 와 증명 (p.100–101), Corollary 4.3.5 와 증명 (p.101), Proposition 4.3.6 과 그 뒤의 글 (p.101–102); 2.2.3절 Exercise 2.2.20 (p.37); 5.4.1절 Exercise 5.4.7 (p.139); 10.2.2절 Exercise 10.2.9 (p.227)"
+    loc: "4.1절 The logarithm (p.91–93), Exercise 4.1.1 (p.94); 4.3절, Corollary 4.3.4 와 증명 (p.100–101), Corollary 4.3.5 와 증명 (p.101), Proposition 4.3.6 과 그 뒤의 글 (p.101–102), Exercise 4.3.9 (p.103); 2.2.3절 Exercise 2.2.20 (p.37); 5.4.1절 Exercise 5.4.7 (p.139); 10.2.2절 Example 10.2.6 (p.226), Exercise 10.2.9 (p.227)"
     checked: original
-    note: "출처 Corollary 4.3.4 는 단일연결 영역 U 위의 0 이 되지 않는 정칙함수 f 에 e^φ = f 인 정칙함수 φ 가 있다는 것이고, Corollary 4.3.5 는 같은 가정에서 자연수 k 마다 g^k = f 인 정칙함수 g 가 있다는 것이며 증명은 로그를 k 로 나눈 것의 지수를 쓴다. 이 항목의 (5)와 (4)의 (i)이 이것이고, 출처의 단일연결은 호몰로지로 정한 것(Definition 4.3.1)이라 정의가 다르다. Proposition 4.3.6 은 0 이 되지 않는 모든 정칙함수가 로그를 갖는 것이 단일연결과 같은 말임을 적고, 그 뒤의 글은 제곱근의 존재도 목록에 넣을 수 있다고 말한다. 4.1절은 L 이 정칙이고 L′(z) = 1/z 이며 L(z) 가 z 의 로그 값 가운데 하나인 것을 로그의 가지라 한다(p.93). Exercise 2.2.20(p.37)은 0 을 품지 않는 원판에서 제곱이 z 인 정칙함수가 둘 있고, 원점을 뺀 평면에는 제곱이 z 인 연속함수가 없다는 것으로, 이 항목의 (4)의 (ii)와 (7)의 (ii)의 특별한 경우이다. Exercise 5.4.7(p.139)은 z − p 의 정칙 제곱근이 있으면 p 를 한 번 도는 닫힌 경로가 없다는 것이고, (7)의 (ii)의 n = 2 인 경우에 닿아 있다. Exercise 10.2.9(p.227)는 정칙함수 f 의 영점을 뺀 곳에서 log f 의 국소적인 가지를 모든 경로를 따라 이어 갈 수 있음을 보이는 문제이다."
+    note: "출처 Corollary 4.3.4 는 단일연결 영역 U 위의 0 이 되지 않는 정칙함수 f 에 e^φ = f 인 정칙함수 φ 가 있다는 것이고, Corollary 4.3.5 는 같은 가정에서 자연수 k 마다 g^k = f 인 정칙함수 g 가 있다는 것이며 증명은 로그를 k 로 나눈 것의 지수를 쓴다. 이 항목의 (5)와 (4)의 (i)이 이것이고, 출처의 단일연결은 호몰로지로 정한 것(Definition 4.3.1)이라 정의가 다르다. Proposition 4.3.6 은 0 이 되지 않는 모든 정칙함수가 로그를 갖는 것이 단일연결과 같은 말임을 적고, 그 뒤의 글은 제곱근의 존재도 목록에 넣을 수 있다고 말한다. 4.1절은 L 이 정칙이고 L′(z) = 1/z 이며 L(z) 가 z 의 로그 값 가운데 하나인 것을 로그의 가지라 한다(p.93). Exercise 4.1.1(p.94)은 원점에서 뻗은 반직선을 뺀 평면에 로그의 가지가 있음을 보이는 문제이고, Exercise 4.3.9(p.103)는 0 을 품지 않는 단일연결 영역에서 양의 실수 x 의 값이 x^r 인 정칙함수를 만드는 문제이다. Exercise 2.2.20(p.37)은 0 을 품지 않는 원판에서 제곱이 z 인 정칙함수가 둘 있고, 원점을 뺀 평면에는 제곱이 z 인 연속함수가 없다는 것으로, 이 항목의 (4)의 (ii)와 (7)의 (ii)의 특별한 경우이다. Exercise 5.4.7(p.139)은 z − p 의 정칙 제곱근이 있으면 p 를 한 번 도는 닫힌 경로가 없다는 것이고, (7)의 (ii)의 n = 2 인 경우에 닿아 있다. Exercise 10.2.9(p.227)는 정칙함수 f 의 영점을 뺀 곳에서 log f 의 국소적인 가지를 모든 경로를 따라 이어 갈 수 있음을 보이는 문제이다. Example 10.2.6(p.226)은 제곱근의 가지를 원점 둘레로 한 바퀴 이어 가면 부호가 바뀐다는 것으로, (7)의 (ii)의 n = 2 인 경우와 닿아 있다."
   - ref: isabelle-hol-complex-analysis
     loc: "보조정리 holomorphic_log, Riemann_Mapping.thy:556–591; 보조정리 holomorphic_sqrt, Riemann_Mapping.thy:593–607"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "Logarithms and Complex Exponentials 절의 로그의 가지의 정의, source/sec_logexp.ptx:30–41; 로그의 가지의 도함수에 대한 명제와 증명, source/sec_logexp.ptx:201–231"
     checked: original
     note: "출처는 영역 G 위의 연속함수로서 exp 와의 합성이 z 인 것을 로그의 가지라 하고, 모든 가지가 미분가능하며 도함수가 1/z 임을 역함수의 미분에 관한 명제로 증명한다. 이 항목의 (2)의 (i)에서 f(z) = z 인 경우이다."
+  - ref: greene-kim-riemann-mapping
+    loc: "1절 The Theorem's exact statement and the first steps in the proof, Theorem 1.1 뒤의 글 (p.3–4)"
+    checked: original
+    note: "출처는 0 을 품지 않는 영역에서 1/z 의 원시함수 L 에 상수를 더해 exp(L(z)) = z 로 맞추고, 0 이 되지 않는 h 에서는 h′/h 의 원시함수 L 로 h·exp(−L) 의 도함수가 0 임을 보여 같은 일을 한다. (1)의 (ii)와 같은 논법이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
