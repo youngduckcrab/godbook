@@ -11,9 +11,9 @@ requires: [set-operations, finite-set, number-of-elements-is-unique, real-number
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "11절 More eigenvalues 의 Eigenvalues of symmetric matrices: Cauchy and Weyl, Theorem 11.7, Corollary 11.8, p.78; Subgraphs, Theorem 11.13, p.80"
+    loc: "11절 More eigenvalues 의 Eigenvalues of symmetric matrices: Cauchy and Weyl, Theorem 11.7, Corollary 11.8, Proposition 11.9, p.78; Subgraphs, Theorem 11.13, p.80"
     checked: original
-    note: "출처는 고윳값을 작은 것부터 세므로 Theorem 11.7 은 아래쪽 어림이고, 이 항목의 (1)의 둘째 부등식이다. Corollary 11.8 의 식 (10)이 (2)의 (i)이다. 출처는 세 부분공간의 차원의 합이 2n 보다 크면 영벡터가 아닌 공통의 벡터가 있다는 것으로 증명하고, 이 항목은 두 부분공간의 교집합의 차원을 센 뒤 쿠란트–피셔 정리를 쓴다. Theorem 11.13 은 식 (10)을 그래프에서 변 하나를 지울 때에 쓴다. 블록 '그래프에 변을 하나 더하기'도 변 하나를 다루지만 (3)까지 쓴다."
+    note: "출처는 고윳값을 작은 것부터 세므로 Theorem 11.7 은 아래쪽 어림이고, 이 항목의 (1)의 둘째 부등식이다. Corollary 11.8 의 식 (10)이 (2)의 (i)이다. 출처는 세 부분공간의 차원의 합이 2n 보다 크면 영벡터가 아닌 공통의 벡터가 있다는 것으로 증명하고, 이 항목은 두 부분공간의 교집합의 차원을 센 뒤 쿠란트–피셔 정리를 쓴다. Proposition 11.9 는 식 (10)을 인접행렬에 −1 을 곱한 것과 차수의 대각행렬에 쓰고, Theorem 11.13 은 그래프에서 변 하나를 지울 때에 쓴다. 블록 '그래프에 변을 하나 더하기'도 변 하나를 다루지만 (3)까지 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

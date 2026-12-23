@@ -21,11 +21,15 @@ sources:
   - ref: huang-sensitivity-conjecture
     loc: "2절, Lemma 2.1, p.3"
     checked: original
-    note: "n × n 대칭행렬 A 와 m × m 주소행렬 B 에 대한 λ_i ≥ μ_i ≥ λ_{i+n−m} 을 'Cauchy’s Interlace Theorem' 이라는 이름으로 진술한다. 이 항목의 (1)의 (i)을 행렬로 적은 것이다."
+    note: "n × n 대칭행렬 A 와 m × m 주소행렬 B 에 대한 λ_i ≥ μ_i ≥ λ_{i+n−m} 을 'Cauchy’s Interlace Theorem' 이라는 이름으로 진술한다. 출처는 m < n 으로 두고, 이 항목의 (1)의 (i)에서 U 가 좌표 몇 개로 정해지는 부분공간인 경우이다. 증명은 쿠란트–피셔 정리의 바로 따름이라고만 적는다."
   - ref: haemers-hoffman-ratio-bound
     loc: "4절 Interlacing eigenvalues, Theorem 2, p.3"
     checked: original
-    note: "대칭행렬을 두 조각으로 나눈 2 × 2 몫행렬의 고윳값이 끼인다는 진술이다. 출처의 몫행렬은 블록의 평균 행합을 성분으로 하는 행렬이고, 이 항목의 (3)은 그것과 고윳값이 같은 대칭행렬로 적었다."
+    note: "대칭행렬의 행과 열을 두 조각으로 나눈 2 × 2 몫행렬의 고윳값이 끼인다는 진술이고, (3)에서 m = 2 이고 두 조각의 합집합이 전체인 경우이다. 출처의 몫행렬은 블록의 평균 행합을 성분으로 하는 행렬이고, 이 항목의 (3)은 그것과 고윳값이 같은 대칭행렬로 적었다."
+  - ref: sason-strongly-regular-friendship
+    loc: "5절, Theorem 5.1, pp.19–20; Lemma 5.1 의 (46)과 그 증명, p.20"
+    checked: original
+    note: "Theorem 5.1 이 주소행렬에서의 (1)의 (i)이고, 증명 없이 문헌을 든다. Lemma 5.1 의 증명은 유도 부분그래프의 인접행렬이 지운 꼭짓점의 행과 열을 지운 것이라는 (2)의 관점으로 인접 고윳값의 절댓값의 합을 견준다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

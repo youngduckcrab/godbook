@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 그래프마다 꼭짓점으로 번호를 매긴 인접행렬 A 와 라플라스 행렬 L 을 두고, 꼭짓점 집합 위의 복소수값 함수 전체에 켤레를 쓴 내적을 주어 두 행렬을 사상으로도 본다. 사상의 식은 이 항목의 (4)의 (i)에서 이웃의 합으로 쓴 두 식과 같고, 식 (3)과 (4)가 이 항목의 (3)의 그래프의 경우이다. L 의 상수함수에서의 값이 0 이라는 것은 Theorem 8.1 의 증명의 첫 줄이다. 이 항목은 스칼라를 실수로만 두고, 그래프의 0 과 1 대신 두 자리마다 아무 실수를 대칭으로 준 무게에서 시작한다. 출처는 1절에서 이 글의 그래프가 연결이고 꼭짓점이 3개 이상이라고 정해 두지만 이 항목은 그런 가정을 두지 않는다. 출처의 첨자 u ∼ v 인 합은 순서쌍마다 더하는 합이고 {u, v} ∈ E 인 합은 변마다 더하는 합이다."
   - ref: mathlib4-spectral-graphs
-    loc: "adjMatrix_mulVec_apply, AdjMatrix.lean:351; Iso.reindex_adjMatrix, AdjMatrix.lean:289; lapMatrix_toLinearMap₂', LapMatrix.lean:174; posSemidef_lapMatrix, LapMatrix.lean:189; lapMatrix_toLinearMap₂'_apply'_eq_zero_iff_forall_adj, LapMatrix.lean:196"
+    loc: "adjMatrix_mulVec_apply, AdjMatrix.lean:351; lapMatrix_mulVec_apply', LapMatrix.lean:123; lapMatrix_mulVec_one_eq_zero, LapMatrix.lean:128; dotProduct_mulVec_adjMatrix, AdjMatrix.lean:416; Iso.reindex_adjMatrix, AdjMatrix.lean:289; lapMatrix_toLinearMap₂', LapMatrix.lean:174; posSemidef_lapMatrix, LapMatrix.lean:189; lapMatrix_toLinearMap₂'_apply'_eq_zero_iff_forall_adj, LapMatrix.lean:196"
     checked: original
-    note: "차례로 이 항목의 (4)의 (i)의 첫째 식, (6)의 그래프의 경우, (3)의 (ii)의 그래프의 경우, 그 값이 0 이상이라는 것, 그 값이 0 인 함수의 판정에 해당하는 형식 증명이다. 그래프마다 행렬로 진술한다."
+    note: "차례로 이 항목의 (4)의 (i)의 두 식, (2)의 (i)의 둘째 등식의 그래프의 경우, (3)의 (i)의 그래프의 경우, (6)의 그래프의 경우, (3)의 (ii)의 그래프의 경우, 그 값이 0 이상이라는 것, 그 값이 0 인 함수의 판정에 해당하는 형식 증명이다. 그래프마다 행렬로 진술한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

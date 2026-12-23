@@ -11,9 +11,9 @@ requires: [set-operations, function, finite-set, real-number-arithmetic, order-p
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "10절 Largest eigenvalues 의 Largest adjacency eigenvalue, Theorem 10.3 과 그 증명, p.62, Corollary 10.4, pp.62–63, Corollary 10.5 와 두 증명, Notes, p.63; Subgraphs, Theorem 10.14 와 그 증명, p.68; 8절의 Exercise 8.13 (iii), p.51, Example 8.15, pp.51–52"
+    loc: "10절 Largest eigenvalues 의 Largest adjacency eigenvalue, Theorem 10.3 과 그 증명, p.62, Corollary 10.4, pp.62–63, Corollary 10.5 와 두 증명, Notes, p.63; Subgraphs, Theorem 10.14 와 그 증명, p.68; 8절의 Corollary 8.2, p.48, Theorem 8.5, p.49, Exercise 8.13 (iii), p.51, Example 8.15, pp.51–52"
     checked: original
-    note: "Theorem 10.3 이 그래프에서의 (2)의 (ii)와 (iii)이고, Corollary 10.4 가 (3)의 (i)이다. Corollary 10.5 의 부등식이 (1)의 (ii)에서 가장 작은 고윳값의 경우이고, 등호의 경우가 (5)이다. 출처의 그래프는 연결이고 꼭짓점이 3개 이상이며, 63쪽의 Notes 는 0 이상이고 기약인 대칭행렬로 넓힌 꼴을 (i)과 (ii)로 진술한다. 그 Notes 가 말하는 바탕 그래프가 이 항목의 무게의 그래프이고, 기약이라는 조건은 그 그래프가 연결 그래프라는 것에 해당한다. (1)의 절댓값을 씌우는 부등식과, 값이 0 인 점의 이웃에서도 값이 0 이라는 논법은 Theorem 10.3 의 증명의 것이다. 단순하다는 것은 출처에서 이웃한 두 값의 위상을 견주어 얻고, 이 항목은 |f| − f 도 고유공간의 원소라는 것에서 얻는다. Theorem 10.14 의 앞부분이 (4)의 그래프의 경우이고, 0 으로 늘린 함수를 쓰는 증명도 같다. 예시 '별 모양 그래프'의 고윳값은 Example 8.15 의 완전 이분 그래프의 고윳값에서 한쪽의 꼭짓점이 하나인 경우이고, Exercise 8.13 (iii)도 별 그래프의 스펙트럼을 묻는다."
+    note: "Theorem 10.3 이 그래프에서의 (2)의 (ii)와 (iii)이고, Corollary 10.4 가 (3)의 (i)이다. Corollary 8.2 는 정칙 그래프에서 차수가 상수함수를 고유함수로 갖는 단순한 고윳값이라는 것이고, (3)의 (i)의 둘째 문장과 (2)의 (ii)에서 모든 a_x 가 같은 그래프의 경우이다. Theorem 8.5 의 인접 고윳값의 어림은 (3)의 (ii)에서 φ 를 상수함수, c 를 최대 차수로 둔 것과 (1)의 (ii)를 합친 것이다. Corollary 10.5 의 부등식이 (1)의 (ii)에서 가장 작은 고윳값의 경우이고, 등호의 경우가 (5)이다. 출처의 그래프는 연결이고 꼭짓점이 3개 이상이며, 63쪽의 Notes 는 0 이상이고 기약인 대칭행렬로 넓힌 꼴을 (i)과 (ii)로 진술한다. 그 Notes 가 말하는 바탕 그래프가 이 항목의 무게의 그래프이고, 기약이라는 조건은 그 그래프가 연결 그래프라는 것에 해당한다. (1)의 절댓값을 씌우는 부등식과, 값이 0 인 점의 이웃에서도 값이 0 이라는 논법은 Theorem 10.3 의 증명의 것이다. 단순하다는 것은 출처에서 이웃한 두 값의 위상을 견주어 얻고, 이 항목은 |f| − f 도 고유공간의 원소라는 것에서 얻는다. Theorem 10.14 의 앞부분이 (4)의 그래프의 경우이고, 0 으로 늘린 함수를 쓰는 증명도 같다. 예시 '별 모양 그래프'의 고윳값은 Example 8.15 의 완전 이분 그래프의 고윳값에서 한쪽의 꼭짓점이 하나인 경우이고, Exercise 8.13 (iii)도 별 그래프의 스펙트럼을 묻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

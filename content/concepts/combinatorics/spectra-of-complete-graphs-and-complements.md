@@ -11,9 +11,21 @@ requires: [set-operations, function, injective-surjective-bijective, finite-set,
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "8절 Eigenvalues of graphs 의 First examples: Example 8.7, p.50; Rule 8.11, Exercise 8.12, p.51; Exercise 8.13, p.51; Example 8.15, pp.51–52"
+    loc: "8절 Eigenvalues of graphs 의 First examples: Example 8.7, p.50; Rule 8.11, Exercise 8.12, p.51; Exercise 8.13, p.51; Example 8.15, pp.51–52; 3절 Regular graphs I 의 Example 3.8, p.15"
     checked: original
-    note: "Example 8.7 이 (2)이고 Example 8.15 가 (3)의 인접 사상 쪽이다. 출처는 8.15 에서 인접행렬을 제곱해 고윳값을 읽고, 이 항목은 고유함수를 하나씩 적는다. Rule 8.11 이 (4)이다. Exercise 8.12 의 (i)은 (5)의 (ii)를 구하라는 문제이고 풀이는 적혀 있지 않다. 그 (ii)는 조각이 여럿인 완전 다분 그래프의 라플라스 스펙트럼을 묻고, 확인 질문 '꼭짓점 여섯 개를 둘씩 세 조각으로 나누고 다른 조각의 점끼리만 이은 그래프의 $\\mathrm{L}$의 고윳값은?'이 그 특수한 경우이다. 예시 '별 그래프'의 고윳값은 Exercise 8.13 의 (iii)이 묻는 것 가운데 하나이다. 출처는 고윳값을 집합으로 적고 겹친 정도를 말로 덧붙이는데, 이 항목은 겹친 것을 되풀이한 열로 진술한다."
+    note: "Example 8.7 이 (2)이고 Example 8.15 가 (3)의 인접 사상 쪽이다. 출처는 8.15 에서 인접행렬을 제곱해 고윳값을 읽고, 이 항목은 고유함수를 하나씩 적는다. Rule 8.11 이 (4)이다. Exercise 8.12 의 (i)은 (5)의 (ii)를 구하라는 문제이고 풀이는 적혀 있지 않다. 그 (ii)는 조각이 여럿인 완전 다분 그래프의 라플라스 스펙트럼을 묻고, 확인 질문 '꼭짓점 여섯 개를 둘씩 세 조각으로 나누고 다른 조각의 점끼리만 이은 그래프의 $\\mathrm{L}$의 고윳값은?'이 그 특수한 경우이다. 그 확인 질문의 그래프는 Example 3.8(p.15)의 정팔면체의 그래프이다. 예시 '별 그래프'의 고윳값은 Exercise 8.13 의 (iii)이 묻는 것 가운데 하나이다. 출처는 고윳값을 집합으로 적고 겹친 정도를 말로 덧붙이는데, 이 항목은 겹친 것을 되풀이한 열로 진술한다."
+  - ref: haemers-hoffman-ratio-bound
+    loc: "3절 History, p.2"
+    checked: original
+    note: "강한 정칙 그래프의 여그래프의 차수가 n − k − 1 이고 가장 작은 고윳값이 −λ_2 − 1 이라고 적는다. (5)의 (iii)에서 j = 2 인 고윳값이다."
+  - ref: sason-strongly-regular-friendship
+    loc: "5절, Theorem 5.2 의 (6), p.21"
+    checked: original
+    note: "꼭짓점이 r개인 완전그래프 m개를 나란히 놓은 그래프의 인접 고윳값이 r − 1 이 m번, −1 이 m(r − 1)번이라고 적는다. (2)와 (4)를 합친 것이다."
+  - ref: mathlib4-spectral-graphs
+    loc: "adjMatrix_add_compl_adjMatrix_eq_adjMatrix_completeGraph, AdjMatrix.lean:300; lapMatrix_top, LapMatrix.lean:158"
+    checked: original
+    note: "첫째 것은 인접행렬과 그 여행렬(여그래프의 인접행렬)의 합이 완전그래프의 인접행렬이라는 것으로, (5)의 (i)의 바탕이 되는 등식의 인접행렬 쪽이다. 둘째 것은 완전그래프의 라플라스 행렬을 n 배의 단위행렬에서 모든 성분이 1 인 행렬을 뺀 것으로 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

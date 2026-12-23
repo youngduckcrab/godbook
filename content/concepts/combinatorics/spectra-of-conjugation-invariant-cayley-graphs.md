@@ -11,9 +11,9 @@ requires: [set, function, injective-surjective-bijective, finite-set, number-of-
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "9절 More eigenvalues of graphs 의 Notes, p.53; 3절 Exercise 3.11, p.17"
+    loc: "9절 Eigenvalue computations 의 Cayley graphs of abelian groups, Notes, p.53; 3절 Regular graphs I 의 Vertex-transitive graphs, Exercise 3.11, p.17; 8절 Example 8.7, 8.8, p.50, Rule 8.11, p.51, Example 8.15, pp.51–52"
     checked: original
-    note: "Notes 는 일반의 군에서도 고윳값이 지표의 합으로 주어진다고 적고, 거기에 필요한 일반의 지표 이론은 다루지 않으며 문헌 둘을 든다. 켤레에 닫힌 S 는 Exercise 3.11 에 나온다. 이 항목의 증명은 유한군의 표현론 강의의 슈어 보조정리와 행렬 성분의 직교 관계로 이 사이트가 쓴 것이다."
+    note: "Notes 는 일반의 군에서도 고윳값이 지표의 합으로 주어진다고 적고, 거기에 필요한 일반의 지표 이론은 다루지 않으며 문헌 둘을 든다. 켤레에 닫힌 S 는 Exercise 3.11 에 나온다. 이 항목은 유한군의 표현론 강의의 슈어 보조정리와 행렬 성분의 직교 관계로 증명한다. 예시와 반례, 확인 질문에서 견주는 완전 이분 그래프, 사이클 그래프, 완전그래프 여섯 개의 고윳값은 8절의 네 자리에 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

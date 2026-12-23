@@ -11,17 +11,25 @@ requires: [set-operations, function, injective-surjective-bijective, adding-or-r
 proof: full
 sources:
   - ref: grinberg-introduction-to-graph-theory
-    loc: "4.5.5 The adjacency matrix, Theorem 4.5.10 과 Remark 4.5.11, pp.120–121; 증명 pp.121–123"
+    loc: "4.5.5 The adjacency matrix, Theorem 4.5.10 과 Remark 4.5.11, pp.120–121; 증명 pp.121–124, Exercise 4.7, p.124; 2.10. Closed walks and cycles, Definition 2.10.1 (a), p.47; 8.6. Regular bipartite graphs, Definition 8.6.1, p.354"
     checked: original
-    note: "Theorem 4.5.10 은 꼭짓점 집합이 {1, …, n} 인 방향 다중그래프에서 행렬 C 의 k제곱의 (i, j) 성분이 i 에서 j 로 가는 길이 k 인 걸음의 개수라고 진술하고, Remark 4.5.11 이 C 를 'adjacency matrix' 라 부른다. 증명은 k 에 대한 귀납이고 귀납 단계에서 마지막 변을 떼어 낸다. 이 항목은 방향과 겹친 변이 없는 그래프에서 아무 유한집합을 꼭짓점 집합으로 두고, 첫걸음을 떼는 귀납으로 무게가 있는 꼴 (4)를 먼저 증명한 뒤 그래프의 경우를 얻는다."
+    note: "Theorem 4.5.10 은 꼭짓점 집합이 {1, …, n} 인 방향 다중그래프에서 행렬 C 의 k제곱의 (i, j) 성분이 i 에서 j 로 가는 길이 k 인 걸음의 개수라고 진술하고, Remark 4.5.11 이 C 를 'adjacency matrix' 라 부른다. 증명은 k 에 대한 귀납이고 귀납 단계에서 마지막 변을 떼어 낸다. 이 항목은 방향과 겹친 변이 없는 그래프에서 아무 유한집합을 꼭짓점 집합으로 두고, 첫걸음을 떼는 귀납으로 무게가 있는 꼴 (4)를 먼저 증명한 뒤 그래프의 경우를 얻는다. Exercise 4.7 은 꼭짓점이 셋인 방향 다중그래프에서 한 꼭짓점에서 자신으로 가는 길이 k 인 걸음의 개수를 묻는다. Definition 2.10.1 (a)는 첫 꼭짓점과 마지막 꼭짓점이 같은 걸음을 'closed walk' 라 하고, Definition 8.6.1 은 모든 차수가 k 인 다중그래프를 'k-regular' 라 한다."
   - ref: nica-spectral-graph-theory
     loc: "8절 Eigenvalues of graphs 의 First properties, 식 (5)와 그 아래 문단, p.48; 인접행렬의 정의 p.46; 1절 Graphs 의 정칙 그래프의 정의, p.4"
     checked: original
     note: "출처는 A^r 의 (u, v) 성분이 두 꼭짓점을 잇는 길이 r 인 경로의 개수라고 적고, 대각합이 닫힌 경로의 개수를 센다는 것과 r = 1, r = 2 의 값 0, 2|E| 를 적는다. 출처의 'path' 는 되돌아가는 것을 허락하므로(p.5) 이 사이트의 걸음이다. 같은 자리의 식 (5)는 이 대각합을 고윳값의 거듭제곱의 합으로 쓰는데, 그 부분은 이 단원의 마지막 항목에 있다. p.4 는 모든 꼭짓점의 차수가 같은 그래프를 'regular' 라 한다."
   - ref: mathlib4-spectral-graphs
-    loc: "adjMatrix_pow_apply_eq_card_walk, AdjMatrix.lean:396; adjMatrix_mul_self_apply_self, AdjMatrix.lean:377; trace_adjMatrix, AdjMatrix.lean:374"
+    loc: "adjMatrix_pow_apply_eq_card_walk, AdjMatrix.lean:396; adjMatrix_mul_self_apply_self, AdjMatrix.lean:377; trace_adjMatrix, AdjMatrix.lean:374; adjMatrix_mulVec_const_apply_of_regular, AdjMatrix.lean:392"
     checked: original
-    note: "차례로 (1), (2)의 대각성분의 경우, (3)의 길이 1 의 경우의 형식 증명이다. 첫째 것은 이 항목처럼 인접행렬을 왼쪽에서 곱해 첫걸음을 떼는 귀납이다."
+    note: "차례로 (1), (2)의 대각성분의 경우, (3)의 길이 1 의 경우, 정칙 그래프의 정의에 이어 적은 등식의 형식 증명이다. 첫째 것은 이 항목처럼 인접행렬을 왼쪽에서 곱해 첫걸음을 떼는 귀납이다."
+  - ref: sason-strongly-regular-friendship
+    loc: "3.3절, Proposition 3.1 의 (3)과 그 증명, p.11"
+    checked: original
+    note: "강한 정칙 그래프의 삼각형의 개수를 셀 때 삼각형 하나가 꼭짓점 셋의 순서에 따라 여섯 번 세어진다고 적는다. (3)에서 k = 3 일 때의 6 과 같은 까닭이다."
+  - ref: levin-discrete-mathematics
+    loc: "2.1 Problems and Definitions, Preview Activity, source/sec_gt-intro.ptx:265"
+    checked: original
+    note: "행과 열이 꼭짓점에 대응하고 인접하면 1, 아니면 0 을 적은 표를 'adjacency matrix' 라 부르며 그래프 하나를 이 꼴로 준다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

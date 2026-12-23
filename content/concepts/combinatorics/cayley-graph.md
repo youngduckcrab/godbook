@@ -10,9 +10,9 @@ summary: 유한군의 원소를 꼭짓점으로 하고 정해진 부분집합의
 requires: [lagrange-theorem, order-of-an-element, roots-of-unity, set-operations, subset, function, injective-surjective-bijective, finite-set, number-of-elements-is-unique, real-number-arithmetic, sum-over-a-finite-set, sum-over-a-finite-set-in-an-abelian-group, group, group-basic-properties, finite-product-in-a-group, subgroup, left-coset, subgroup-generated-by-a-subset, integers-modulo-n, number-groups, symmetric-group, cycle-permutation, finite-direct-product, complex-field, function-space-on-a-finite-set, span-and-independence-over-a-field, basis-over-a-field, dimension-over-a-field, linear-maps-over-a-field, eigenvalue-over-a-field, inner-product-space, orthonormal-basis, linear-independence, graph, degree-and-handshake-lemma, graph-isomorphism, walk-and-path-in-a-graph, components-of-a-graph, spanning-tree-count-examples, symmetric-weight-operators, ordered-eigenvalues, spectra-of-complete-graphs-and-complements, hypercube-graph]
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "3절 More graphs, regular graphs 의 Cayley graphs: 정의와 Example 3.1–3.3, p.14; Proposition 3.10, Exercise 3.11, p.17"
+    loc: "3절 Regular graphs I 의 Cayley graphs: 정의와 Example 3.1–3.3, p.14; Vertex-transitive graphs, Proposition 3.10, Exercise 3.11, p.17; 9절 Eigenvalue computations 의 Theorem 9.1, p.52"
     checked: original
-    note: "정의는 p.14 이다. 출처는 S 가 G 를 생성한다는 것을 정의에 넣어 연결 그래프만 다루고, 이 항목은 그 조건을 빼고 (3)에서 연결 성분을 구한다. Example 3.1, 3.2, 3.3 이 (6)의 (i), (ii), (iii)이고, Proposition 3.10 이 (2)이다. Exercise 3.11 은 모든 오른쪽 곱이 자기동형사상인 것과 S 가 켤레에 닫힌 것이 같음을 보이라는 문제이고, 반례 '오른쪽 곱은 변을 지키지 않을 수 있다'가 그 한 경우이다. 군의 이름은 그래프의 이름과 겹치지 않게 G 대신 H 로 바꿨다. (5)의 등식 꼴의 진술과 그 증명은 이 항목이 쓴 것이고, 출처는 아벨군의 고윳값을 구하는 Theorem 9.1(p.52)에서 복소숫값 함수를 바로 쓴다."
+    note: "정의는 p.14 이다. 출처는 S 가 G 를 생성한다는 것을 정의에 넣어 연결 그래프만 다루고, 이 항목은 그 조건을 빼고 (3)에서 연결 성분을 구한다. Example 3.1, 3.2, 3.3 이 (6)의 (i), (ii), (iii)이고, Proposition 3.10 이 (2)이다. Exercise 3.11 은 모든 오른쪽 곱이 자기동형사상인 것과 S 가 켤레에 닫힌 것이 같음을 보이라는 문제이고, 반례 '오른쪽 곱은 변을 지키지 않을 수 있다'가 그 한 경우이다. 군의 이름은 그래프의 이름과 겹치지 않게 G 대신 H 로 바꿨다. 출처는 인접 사상을 처음부터 복소숫값 함수 위의 사상으로 보므로(p.46) Theorem 9.1 에서 복소숫값 고유함수를 바로 쓴다. 이 항목은 실숫값 함수 위의 인접 사상에서 시작하므로 (5)로 둘을 잇는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

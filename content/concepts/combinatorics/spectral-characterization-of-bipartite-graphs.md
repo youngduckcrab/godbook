@@ -11,9 +11,17 @@ requires: [set-operations, function, even-and-odd, real-number-arithmetic, power
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "8절 Eigenvalues of graphs 의 First properties, Theorem 8.3 과 그 증명, 뒤 문단, p.48; 10절 Largest eigenvalues 의 Largest adjacency eigenvalue, Corollary 10.5 와 그 앞뒤 문단, 두 증명, p.63"
+    loc: "8절 Eigenvalues of graphs 의 First properties, Theorem 8.3 과 그 증명, 뒤 문단, p.48; 10절 Largest eigenvalues 의 Largest adjacency eigenvalue, Corollary 10.5 와 그 앞뒤 문단, 두 증명, p.63, Largest laplacian eigenvalue of bipartite graphs 의 첫 문단, p.67"
     checked: original
-    note: "Theorem 8.3 이 (2)의 (i)과 (ii)가 동치라는 것이고, 그 증명은 한쪽에서 부호를 바꾼 함수와 홀수 길이의 닫힌 걸음의 개수를 쓴다. 이것이 (1)과 (2)의 증명의 길이다. 출처는 대칭을 말할 때 중복도를 따로 적지 않고, 이 항목은 되풀이를 센 열로 진술한다. Corollary 10.5 의 등호의 경우가 (3)이고, 출처는 증명을 둘 적는다. 첫째는 고유함수와 그 절댓값을 견주는 것으로 이 항목이 인용하는 페론 정리의 (5)의 길이고, 둘째는 홀수 거듭제곱의 대각합과 이분 겹덮개를 쓴다. 출처의 그래프는 연결이고 꼭짓점이 3개 이상이다."
+    note: "Theorem 8.3 이 (2)의 (i)과 (ii)가 동치라는 것이고, 그 증명은 한쪽에서 부호를 바꾼 함수와 홀수 길이의 닫힌 걸음의 개수를 쓴다. 이것이 (1)과 (2)의 증명의 길이다. 출처는 대칭을 말할 때 중복도를 따로 적지 않고, 이 항목은 되풀이를 센 열로 진술한다. Corollary 10.5 의 등호의 경우가 (3)이고, 출처는 증명을 둘 적는다. 첫째는 고유함수와 그 절댓값을 견주는 것으로 이 항목이 인용하는 페론 정리의 (5)의 길이고, 둘째는 홀수 거듭제곱의 대각합과 이분 겹덮개를 쓴다. Theorem 8.3 뒤의 문단은 d-정칙인 이분 그래프에서 d 와 −d 가 단순한 고윳값이라고 적고, p.67 은 연결 이분 그래프의 가장 작은 고윳값이 한쪽에서 양수이고 다른 쪽에서 음수인 고유함수를 갖는다고 적는다. (1)을 가장 큰 고윳값의 고유벡터에 쓴 것이다. 출처의 그래프는 연결이고 꼭짓점이 3개 이상이다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "5.4 Bipartite Graphs, Theorem 5.4.2 와 그 증명, p.103"
+    checked: original
+    note: "이분 그래프인 것이 모든 닫힌 걸음의 길이가 짝수인 것과 같다는 정리이다. (2)의 (iii)은 이 조건을 고윳값의 거듭제곱의 합으로 적은 것이다."
+  - ref: sason-strongly-regular-friendship
+    loc: "5절, Remark 5.1, p.20"
+    checked: original
+    note: "꼭짓점이 넷인 경로 그래프의 고윳값을 적는다. 예시 '꼭짓점 넷을 한 줄로 이은 그래프'의 네 고윳값이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

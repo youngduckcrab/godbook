@@ -12,11 +12,23 @@ sources:
   - ref: nica-spectral-graph-theory
     loc: "1절 Graphs, pp.4, 6, 7(정의, 곱으로 보기, 이분할); 2절의 Diameter and girth 의 표, p.10; 8절 Example 8.10, p.50; 9절 Example 9.3, p.52"
     checked: original
-    note: "p.4 가 정의와 꼭짓점의 개수, 차수이고, p.6 은 n개의 K₂ 의 곱이 초입방체라고 적으며, p.7 은 1 의 개수의 짝홀로 이분 그래프임을 보인다. p.10 의 표에 지름 n 이 있다. Example 8.10 은 곱의 고윳값으로, Example 9.3 은 아벨군의 케일리 그래프로 고윳값을 구한다. (5)의 함수는 9.3 의 χ_I 이고, 이 항목은 그것이 고유함수라는 것을 직접 셈한다. 출처의 기호는 Q_n 이고 이 항목은 다른 뜻의 Q 들과 겹치지 않게 바꿨다."
+    note: "p.4 가 정의와 꼭짓점의 개수, 차수이고, p.6 은 n개의 K₂ 의 곱이 초입방체라고 적으며, p.7 은 1 의 개수의 짝홀로 이분 그래프임을 보이면서 1 의 개수가 모든 항이 0 인 열까지의 거리라고 적는다. 이것은 (2)의 특수한 경우이고 확인 질문 '모든 항이 $0$인 열에서 거리가 $j$인 꼭짓점은 몇 개인가? 고윳값 $n - 2j$가 나오는 횟수와 견주어 보라.'에서 쓴다. p.10 의 표에 지름 n 이 있다. Example 8.10 은 곱의 고윳값으로, Example 9.3 은 아벨군의 케일리 그래프로 고윳값을 구한다. (5)의 함수는 9.3 의 χ_I 이고, 이 항목은 그것이 고유함수라는 것을 직접 셈한다. 출처의 기호는 Q_n 이고 이 항목은 다른 뜻의 Q 들과 겹치지 않게 바꿨다."
   - ref: grinberg-introduction-to-graph-theory
-    loc: "2.14.4 Hypercubes, Definition 2.14.7, p.71; 5장의 Exercise 5.29, pp.260–261"
+    loc: "2.14.4 Hypercubes, Definition 2.14.7, p.71, Example 2.14.8, p.72; 2.14.5 Cartesian products, Proposition 2.14.12, p.75; 5장의 Exercise 5.29, pp.260–261"
     checked: original
-    note: "같은 정의이고 n = 0 도 허락한다. Exercise 5.29 는 라플라스 행렬을 (−1)^⟨a,b⟩ 의 행렬로 대각화하는 문제이고, 그 (a)가 (5)의 직교이며 (d)가 (6)의 라플라스 쪽이다."
+    note: "같은 정의이고 n = 0 도 허락한다. Exercise 5.29 는 라플라스 행렬을 (−1)^⟨a,b⟩ 의 행렬로 대각화하는 문제이고, 그 (a)와 (b)가 (5)의 직교이고 (d)가 (6)의 라플라스 쪽이다. Proposition 2.14.12 가 (4)이며, 증명은 다른 강의의 과제로 미룬다. Example 2.14.8 은 n = 1, 2, 3 인 그림이다."
+  - ref: mathlib4-spectral-graphs
+    loc: "card, Sensitivity.lean:80; adjacent, Sensitivity.lean:99; adj_iff_proj_eq, Sensitivity.lean:106; adj_iff_proj_adj, Sensitivity.lean:121"
+    checked: original
+    note: "차례로 꼭짓점의 개수 2ⁿ, 자리가 꼭 하나 다르다는 인접의 정의, 첫 자리가 다른 두 꼭짓점과 같은 두 꼭짓점의 인접을 한 차원 낮은 초입방체로 판정하는 형식 증명이다. 뒤의 둘은 (4)와 같은 내용이고, 이 항목은 마지막 자리를 떼며 출처는 첫 자리를 뗀다."
+  - ref: huang-sensitivity-conjecture
+    loc: "2절, Theorem 1.1 의 증명의 첫 문단, p.4"
+    checked: original
+    note: "초입방체를 한 차원 낮은 초입방체 둘과 그 둘을 잇는 변들로 나누어 인접행렬을 블록으로 적는다. (4)를 행렬로 본 것이다."
+  - ref: richey-shutty-stover-alon-boppana
+    loc: "부록의 목록, p.21"
+    checked: original
+    note: "예시 '정육면체의 스펙트럼'의 인접 고윳값이 있다. 출처는 마지막 고윳값을 3 으로 인쇄했는데, 고윳값의 합이 0 이어야 하므로 −3 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

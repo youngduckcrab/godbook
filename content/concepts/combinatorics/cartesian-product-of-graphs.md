@@ -11,17 +11,21 @@ requires: [set-operations, cartesian-product, function, function-composition, in
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "1절 Graphs 의 곱 그래프의 정의와 K_n × K_n, p.6; 8절 Eigenvalues of graphs 의 First examples, Rule 8.9, p.50"
+    loc: "1절 Graphs 의 곱 그래프의 정의와 K_n × K_n, p.6; 8절 Eigenvalues of graphs 의 First examples, Rule 8.9, Example 8.10, p.50; 3절 Regular graphs I 의 Example 3.5, pp.14–15"
     checked: original
-    note: "p.6 이 정의이고 Rule 8.9 가 (3)이다. 출처는 곱을 × 로 쓰고, 두 등식의 확인을 독자에게 맡긴다('The verification is left to the reader'). 고유함수의 곱들이 서로 직교하므로 다른 고윳값이 없다는 논법은 출처의 것이다. 출처의 p.6 은 n × n 판 위의 룩의 움직임으로 K_n × K_n 을 설명하며, 예시 '같은 줄에 있으면 이은 격자점'이 같은 그래프이다."
+    note: "p.6 이 정의이고 Rule 8.9 가 (3)이다. 출처는 곱을 × 로 쓰고, 두 등식의 확인을 독자에게 맡긴다('The verification is left to the reader'). 고유함수의 곱들이 서로 직교하므로 다른 고윳값이 없다는 논법은 출처의 것이다. 출처의 p.6 은 n × n 판 위의 룩의 움직임으로 K_n × K_n 을 설명하며, 예시 '같은 줄에 있으면 이은 격자점'이 같은 그래프이다. 그 쪽의 Figure 5 가 K₃ × K₃ 이고, Example 3.5 는 K₄ × K₄ 를 다룬다. 예시 '변 두 개로 만든 정사각형'은 Example 8.10 에서 n = 2 인 경우이다."
   - ref: sason-strongly-regular-friendship
-    loc: "3절, Definition 3.1, p.14"
+    loc: "3절, Definition 3.1, Example 3.1, p.14"
     checked: original
-    note: "기호 □ 와 Cartesian product 라는 이름을 쓰는 정의이다."
+    note: "기호 □ 와 Cartesian product 라는 이름을 쓰는 정의이다. Example 3.1 은 K₄ □ K₄ 를 강한 정칙 그래프의 예로 든다."
   - ref: grinberg-introduction-to-graph-theory
     loc: "2.14.5 Cartesian products, Definition 2.14.11, p.74; 6.1절, Example 6.1.5, p.294"
     checked: original
     note: "같은 정의이고 기호는 × 이다. Example 6.1.5 의 (n, m)-grid graph 는 두 경로 그래프의 데카르트 곱이다."
+  - ref: richey-shutty-stover-alon-boppana
+    loc: "부록의 목록, p.21"
+    checked: original
+    note: "삼각기둥의 그래프 Y₂ 의 인접 고윳값을 3, 1, 0, 0, −2, −2 로 적는다. 확인 질문 '$K_2 \\mathbin{\\square} K_3$의 라플라스 고윳값과 지름은?'의 그래프이고, 답의 라플라스 고윳값은 3 에서 이 수들을 뺀 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

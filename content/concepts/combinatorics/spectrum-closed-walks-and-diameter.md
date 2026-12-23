@@ -11,13 +11,17 @@ requires: [set-operations, function, injective-surjective-bijective, finite-set,
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "1절 Graphs 의 거리의 정의, p.5; 8절 Eigenvalues of graphs 의 First properties, 식 (5)와 그 아래 문단, p.48, Theorem 8.6 과 그 증명, p.49; Example 8.7, p.50"
+    loc: "1절 Graphs 의 거리의 정의, p.5; 2절 Invariants 의 Diameter and girth, p.10; 8절 Eigenvalues of graphs 의 First properties, 식 (5)와 그 아래 문단, p.48, Theorem 8.6 과 그 증명과 뒤 문단, p.49; Example 8.7, p.50; Exercise 8.13 (iii), p.51"
     checked: original
-    note: "식 (5)와 그 아래 문단이 이 항목의 (2)의 첫 등식과 고윳값의 합, 제곱의 합이고, Theorem 8.6 이 (3)과 (4)의 (ii)이다. 출처는 서로 다른 고윳값이 s 개인 대칭행렬이 차수 s 인 다항식 관계를 만족한다는 것을 쓰고, 이 항목은 그 다항식을 고유벡터 전개로 바로 대입한다. 라플라스 행렬의 거듭제곱이 0 이 아니라는 것은 출처에서 'Note that the same is true for L' 이라는 한 문장이고, 이 항목은 부호까지 귀납으로 적었다. 출처의 그래프는 연결이고 꼭짓점이 3개 이상이다. Example 8.7 은 완전그래프의 두 고윳값을 적으며 (5)의 한 방향에 쓰인다."
+    note: "식 (5)와 그 아래 문단이 이 항목의 (2)의 첫 등식과 고윳값의 합, 제곱의 합이고, Theorem 8.6 이 (3)과 (4)의 (ii)이다. 출처는 서로 다른 고윳값이 s 개인 대칭행렬이 차수 s 인 다항식 관계를 만족한다는 것을 쓰고, 이 항목은 그 다항식을 고유벡터 전개로 바로 대입한다. 라플라스 행렬의 거듭제곱이 0 이 아니라는 것은 출처에서 'Note that the same is true for L' 이라는 한 문장이고, 이 항목은 부호까지 귀납으로 적었다. 출처의 그래프는 연결이고 꼭짓점이 3개 이상이다. Example 8.7 은 완전그래프의 두 고윳값을 적으며 (5)의 한 방향에 쓰인다. p.10 은 지름이 1 이상 n − 1 이하이고, 지름이 1 인 것은 완전그래프뿐이며 n − 1 인 것은 경로 그래프뿐이라고 적는다. (1)의 (iv)와 확인 질문 '꼭짓점이 $n$개인 연결 그래프의 지름이 $n - 1$이면 $\\mathrm{M}$의 고윳값에 겹친 것이 있을 수 있는가?'가 이것과 닿아 있다. Theorem 8.6 뒤의 문단은 지름이 2 이면서 서로 다른 고윳값이 얼마든지 많은 두 그래프의 무리를 말하고, Exercise 8.13 (iii)이 그 하나인 바퀴 그래프를 묻는다. 반례 '지름이 2 인데 서로 다른 고윳값이 넷인 그래프'는 같은 사실을 작은 그래프로 보인다."
   - ref: grinberg-introduction-to-graph-theory
     loc: "5.5.1 Distances, Definition 5.5.1 과 Remark 5.5.3, pp.182–183"
     checked: original
     note: "출처는 다중그래프에서 가장 짧은 경로의 길이로 거리를 정하고, 이어져 있지 않은 두 꼭짓점의 거리는 ∞ 로 둔다. 이 항목은 이어져 있는 두 꼭짓점에만 거리를 정한다. Remark 5.5.3 의 (a)–(c)가 (1)의 (i)과 (ii), (e)가 (1)의 (iv)의 부등식이고, (d)는 경로 대신 걸음을 써도 거리가 같다는 것이다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "5.4 Bipartite Graphs, Definition 5.4.1, p.103"
+    checked: original
+    note: "두 꼭짓점의 거리를 가장 짧은 걸음의 길이로 정하고, 걸음이 없으면 거리를 정하지 않는다. 이 항목의 정의와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

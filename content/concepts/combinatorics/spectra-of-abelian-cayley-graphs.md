@@ -11,9 +11,13 @@ requires: [set, function, injective-surjective-bijective, finite-set, number-of-
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "9절 More eigenvalues of graphs 의 Cayley graphs of abelian groups: Theorem 9.1, Example 9.2, 9.3, p.52"
+    loc: "9절 Eigenvalue computations 의 Cayley graphs of abelian groups: Theorem 9.1, Example 9.2, 9.3, p.52"
     checked: original
     note: "Theorem 9.1 이 (3)의 (ii)이고, 증명의 길(지표가 고유함수이고 지표들이 서로 직교하며 개수가 |G| 이다)도 출처의 것이다. 출처는 S 가 군을 생성한다고 가정하고, 이 항목은 그 가정을 쓰지 않으며 군 위의 무게로 넓혀 진술한다. Example 9.2 는 (4)에서 S = {[1], [−1]} 로 둔 것이고, Example 9.3 의 초입방체는 확인 질문 '$H = \\mathbb{Z}_2 \\times \\mathbb{Z}_2$이고 $S = \\{([1], [0]), ([0], [1])\\}$일 때 네 고윳값은?'이 가장 작은 경우를 다룬다."
+  - ref: richey-shutty-stover-alon-boppana
+    loc: "1 Introduction, Theorem 1.5 와 그 뒤 문단, p.4; 부록의 목록, pp.21–22"
+    checked: original
+    note: "바그너 그래프가 ℤ₈ 과 {±1, 4} 의 케일리 그래프라고 적는다. 예시 '마주 보는 점도 이은 팔각형'이 이 그래프이다. p.22 는 그 고윳값의 하나인 −1 − √2 를 한 번만 적고 다른 자리에 −1 + √2 를 세 번째로 인쇄했는데, 이 항목의 계산으로는 둘이 두 번씩이고 그래야 합이 0 이다. p.21 의 삼각기둥의 고윳값 3, 1, 0, 0, −2, −2 는 반례 '아벨군이 아닌 군에서 1차원 지표만 쓰면'의 그래프의 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

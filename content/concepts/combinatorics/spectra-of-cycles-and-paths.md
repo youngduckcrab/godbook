@@ -11,13 +11,21 @@ requires: [set, function, injective-surjective-bijective, finite-set, number-of-
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "8절 Eigenvalues of graphs 의 First examples, Example 8.8, p.50; 9절 Example 9.2, p.52; 10절의 Lemma 10.18 뒤의 문단, p.73"
+    loc: "8절 Eigenvalues of graphs 의 First examples, Example 8.8, p.50; 9절 Example 9.2, p.52; 10절 Largest eigenvalues 의 Largest eigenvalues of trees, Lemma 10.18 의 증명 뒤의 문단, p.73; 11절 Example 11.15 의 표, p.81"
     checked: original
-    note: "Example 8.8 은 사이클 그래프의 고윳값을 값의 재귀식을 풀어서, Example 9.2 는 지표로 구한다. 경로 그래프의 두 스펙트럼은 p.73 에 식으로 적혀 있고, 나무의 고윳값을 다루는 자리의 한 경우로 얻는다. 이 항목은 고유함수를 사인과 코사인으로 적고 합 공식으로 확인한다. 겹친 정도까지 센 크기순의 식 (1)의 (ii)와 (6)의 표는 이 항목이 적은 것이다."
+    note: "Example 8.8 은 사이클 그래프의 고윳값을 값의 재귀식을 풀어서, Example 9.2 는 지표로 구한다. 경로 그래프의 두 스펙트럼은 p.73 에 식으로 적혀 있고, 나무의 고윳값을 다루는 자리의 한 경우로 얻는다. 이 항목은 고유함수를 사인과 코사인으로 적고 합 공식으로 확인한다. Example 8.8 과 9.2 는 사이클 그래프의 고윳값을 번호 k 의 순서로 적고 크기순으로 다시 적지는 않는다. Example 11.15 의 표는 꼭짓점이 10개인 경우의 고윳값을 겹친 것까지 크기순으로 적으며, (1)의 (ii)에서 n = 10 으로 둔 것이다."
   - ref: grinberg-introduction-to-graph-theory
     loc: "2.6.2 Path and cycle graphs, Definition 2.6.2, 2.6.3, p.29"
     checked: original
     note: "경로 그래프와 사이클 그래프의 정의이다. 출처의 기호 P_n, C_n 은 쓰지 않는다."
+  - ref: sason-strongly-regular-friendship
+    loc: "5절, Remark 5.1, p.20"
+    checked: original
+    note: "꼭짓점이 넷인 사이클 그래프와 경로 그래프의 인접 고윳값을 적는다. (6)의 표의 둘째 줄과, (3)에서 n = 4 인 경우이다."
+  - ref: vaes-numerical-analysis
+    loc: "Comparison between Jacobi and Gauss–Seidel for tridiagonal matrices, notes/mainmatter/linear_equations/linear_iterative.typ:511–527"
+    checked: original
+    note: "대각성분이 a, 바로 위와 아래의 성분이 b, c 로 일정한 삼중대각행렬의 고윳값 a + 2√(bc) cos(kπ/(n + 1)) 을 증명 없이 적는다. a = 0, b = c = 1 이면 (3)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

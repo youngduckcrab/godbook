@@ -10,13 +10,17 @@ summary: 유한차원 내적공간의 자기수반사상에서 고윳값을 고�
 requires: [set-operations, finite-set, number-of-elements-is-unique, subset-of-finite-set, mathematical-induction, real-number-arithmetic, order-properties-of-reals, real-order-axioms, absolute-value, power-of-a-real-number, sum-over-a-finite-set, maximum-of-finite-set, finite-sum-of-vectors, basis, dimension, dimension-of-subspace, isomorphism-and-bases, linear-combination-and-span, linear-independence, linear-map, kernel-and-range, linear-maps-form-a-vector-space, matrix, matrix-vector-product, trace, determinant-and-trace-of-linear-map, power-of-linear-map, eigenvalue-and-eigenvector, inner-product-space, norm-in-inner-product-space, cauchy-schwarz-inequality, orthogonal-vectors, orthonormal-list, orthonormal-basis, orthogonal-complement, standard-inner-product, self-adjoint-map, invariant-subspaces-of-self-adjoint-map, symmetric-matrix-has-eigenvalue, spectral-theorem, symmetric-weight-operators]
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "8절 Eigenvalues of graphs 의 크기순 표기, p.47; 10절 Largest eigenvalues 의 Extremal eigenvalues of symmetric matrices, Theorem 10.1 과 그 증명, p.61"
+    loc: "8절 Eigenvalues of graphs 의 크기순 표기, p.47; 10절 Largest eigenvalues 의 Extremal eigenvalues of symmetric matrices, Theorem 10.1 과 그 증명, p.61; 11절 More eigenvalues 의 Eigenvalues of symmetric matrices: Cauchy and Weyl, Proposition 11.9, p.78"
     checked: original
-    note: "출처 p.47 은 스펙트럼 정리를 떠올린 뒤 인접행렬의 고윳값은 큰 것부터, 라플라스 행렬의 고윳값은 작은 것부터 번호를 붙인다. 이 항목의 두 기호 λ^↓, λ^↑ 는 이 두 차례를 나누어 적은 것이다. Theorem 10.1 은 대칭행렬의 가장 작은 고윳값과 가장 큰 고윳값이 0 이 아닌 벡터의 레일리 몫의 최솟값과 최댓값이고 그 값은 대응하는 고유벡터에서만 나온다는 것으로, 이 항목의 (3)에 해당한다. 증명은 이 항목처럼 고유벡터의 정규직교 기저로 전개한다. 차수가 모두 d 인 그래프에서 두 고윳값의 합이 d 라는 p.47 의 식 α_k + λ_k = d 가 이 항목의 (4)의 (iii)에서 그래프의 무게를 둔 경우이다."
+    note: "출처 p.47 은 스펙트럼 정리를 떠올린 뒤 인접행렬의 고윳값은 큰 것부터, 라플라스 행렬의 고윳값은 작은 것부터 번호를 붙인다. 이 항목의 두 기호 λ^↓, λ^↑ 는 이 두 차례를 나누어 적은 것이다. Theorem 10.1 은 대칭행렬의 가장 작은 고윳값과 가장 큰 고윳값이 0 이 아닌 벡터의 레일리 몫의 최솟값과 최댓값이고 그 값은 대응하는 고유벡터에서만 나온다는 것으로, 이 항목의 (3)에 해당한다. 증명은 이 항목처럼 고유벡터의 정규직교 기저로 전개한다. 차수가 모두 d 인 그래프에서 두 고윳값의 합이 d 라는 p.47 의 식 α_k + λ_k = d 가 이 항목의 (4)의 (iii)에서 그래프의 무게를 둔 경우이다. Proposition 11.9 는 차수가 고르지 않아도 α_k + λ_k 가 최소 차수와 최대 차수 사이에 있다고 말하고, 예시 '꼭짓점 셋을 한 줄로 이은 그래프'의 세 합 √2, 1, 3 − √2 가 그 범위 안에 있다."
   - ref: treil-linear-algebra-done-wrong
     loc: "6장 2절 Spectral theorem for self-adjoint and normal operators, Theorem 2.1, p.166; 7장 4절 Positive definite forms. Minimax characterization of eigenvalues and the Sylvester’s criterion of positivity, Theorem 4.3 의 첫 문장, p.211"
     checked: original
     note: "Theorem 4.3 은 자기수반인 행렬의 고윳값을 큰 것부터 늘어놓은 λ_1 ≥ … ≥ λ_n 으로 시작한다. 고유벡터로 된 정규직교 기저의 존재는 Theorem 2.1 이다. 이 항목의 (1)은 그 기저를 고윳값이 큰 차례로 얻는다."
+  - ref: richey-shutty-stover-alon-boppana
+    loc: "1 Introduction, pp.1–2"
+    checked: original
+    note: "k-정칙 그래프의 인접 고윳값을 큰 것부터 번호 0 에서 시작해 적고, 라플라스 스펙트럼을 k − μ_j 로 적는다. (4)의 (iii)의 그래프의 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

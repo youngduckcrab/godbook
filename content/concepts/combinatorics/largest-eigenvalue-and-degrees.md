@@ -11,13 +11,13 @@ requires: [set-operations, finite-set, real-number-arithmetic, order-properties-
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "8절 Eigenvalues of graphs 의 First properties, Theorem 8.5, p.49; 10절 Largest eigenvalues 의 The average degree, Theorem 10.6 과 그 증명과 뒤 문단, p.64; Subgraphs, Theorem 10.14 와 그 증명, Exercise 10.15, p.68; 8절의 Example 8.7, p.50, Example 8.15, pp.51–52"
+    loc: "8절 Eigenvalues of graphs 의 First properties, Theorem 8.5, p.49; 10절 Largest eigenvalues 의 The average degree, Theorem 10.6 과 그 증명과 뒤 문단, p.64; Subgraphs, Theorem 10.14 와 그 증명, Exercise 10.15, p.68; 8절의 Example 8.7, p.50, Example 8.15, pp.51–52; 12절 Spectral bounds, Theorem 12.1 뒤의 문단, p.81"
     checked: original
-    note: "Theorem 10.6 이 (1)의 두 부등식과 (2)이다. 출처의 그래프는 연결이고 꼭짓점이 3개 이상이라 두 등호 조건을 나란히 진술하며, 이 항목은 왼쪽의 등호 조건에는 연결이라는 가정이 필요 없음을 나누어 적었다. 증명은 왼쪽은 상수함수의 레일리 몫, 오른쪽은 모든 값이 양수인 고유함수의 등식을 모두 더하는 것으로, 이 항목의 증명과 같은 발상이다. Theorem 10.6 뒤의 문단은 고윳값의 제곱의 합이 n 과 가장 큰 고윳값의 곱과 같은지로 차수가 모두 같은지를 알 수 있다고 적으며, 확인 질문 '고윳값의 열만 보고 모든 차수가 같은지 알 수 있는가?'가 그것이다. Theorem 10.14 의 앞부분이 (4)이다. (3)의 부등식은 Exercise 10.15 (i)에 있다. 그 연습문제는 등호가 성립하는 그래프도 묻는다. 예시 '완전그래프와 별 모양 그래프'의 두 고윳값은 Example 8.7 과 Example 8.15 에 있다."
+    note: "Theorem 10.6 이 (1)의 두 부등식과 (2)이다. 출처의 그래프는 연결이고 꼭짓점이 3개 이상이라 두 등호 조건을 나란히 진술하며, 이 항목은 왼쪽의 등호 조건에는 연결이라는 가정이 필요 없음을 나누어 적었다. 증명은 왼쪽은 상수함수의 레일리 몫, 오른쪽은 모든 값이 양수인 고유함수의 등식을 모두 더하는 것으로, 이 항목의 증명과 같은 발상이다. Theorem 10.6 뒤의 문단은 고윳값의 제곱의 합이 n 과 가장 큰 고윳값의 곱과 같은지로 차수가 모두 같은지를 알 수 있다고 적으며, 확인 질문 '고윳값의 열만 보고 모든 차수가 같은지 알 수 있는가?'가 그것이다. Theorem 10.14 의 앞부분이 (4)이다. (3)의 부등식은 Exercise 10.15 (i)에 있다. 그 연습문제는 등호가 성립하는 그래프도 묻는다. 예시 '완전그래프와 별 모양 그래프'의 두 고윳값은 Example 8.7 과 Example 8.15 에 있다. Theorem 12.1 뒤의 문단은 차수의 평균이 최대 차수나 가장 큰 고윳값과 달리 부분그래프로 갈 때 커질 수 있다고 적는다. 반례 '부분그래프에서 커지는 차수의 평균'이 그런 그래프이다."
   - ref: huang-sensitivity-conjecture
-    loc: "2절, Lemma 2.3 과 그 증명, p.3"
+    loc: "2절, Lemma 2.3 과 그 증명, p.4; Remark, p.5"
     checked: original
-    note: "Lemma 2.3 은 성분이 −1, 0, 1 이고 인접하지 않은 자리의 성분이 0 인 대칭행렬의 가장 큰 고윳값이 최대 차수 이하라는 것이다. (1)의 오른쪽 부등식은 성분이 모두 0 이거나 1 인 경우이다. 출처의 증명은 고유벡터에서 절댓값이 가장 큰 좌표를 본다."
+    note: "Lemma 2.3 은 성분이 −1, 0, 1 이고 인접하지 않은 자리의 성분이 0 인 대칭행렬의 가장 큰 고윳값이 최대 차수 이하라는 것이다. (1)의 오른쪽 부등식은 성분이 모두 0 이거나 1 인 경우이다. 출처의 증명은 고유벡터에서 절댓값이 가장 큰 좌표를 본다. Remark 는 꼭짓점 하나를 n개와 이은 별과 고립된 꼭짓점들로 된 그래프의 가장 큰 고윳값이 √n 이라고 적는다. (3)이 등호인 예이고, 예시 '완전그래프와 별 모양 그래프'의 별과 같은 값이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

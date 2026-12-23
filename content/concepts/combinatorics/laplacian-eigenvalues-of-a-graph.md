@@ -11,13 +11,13 @@ requires: [set-operations, function, finite-set, number-of-elements-is-unique, p
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "8절 Eigenvalues of graphs 의 First properties, Theorem 8.1 과 그 증명, 뒤 문단, p.48, Theorem 8.5 와 그 증명, p.49; Example 8.7, p.50, Exercise 8.13 (iii), p.51; 10절 Largest eigenvalues, Proposition 10.2 와 그 증명, p.61; 11절 More eigenvalues, 식 (9)와 그 앞 문단, p.75"
+    loc: "8절 Eigenvalues of graphs 의 First properties, Theorem 8.1 과 그 증명, 뒤 문단, p.48, Theorem 8.5 와 그 증명, p.49; Example 8.7, p.50, Exercise 8.13 (iii), p.51; 10절 Largest eigenvalues, Proposition 10.2 와 그 증명, p.61, Exercise 10.15 (i), p.68; 11절 More eigenvalues, 식 (9)와 그 앞 문단, Exercise 11.2, p.75, Exercise 11.16, p.81"
     checked: original
-    note: "Theorem 8.1 은 연결 그래프에서 0 이 단순한 고윳값이라는 것이고, 그 뒤의 문단이 일반 그래프에서 0 의 중복도가 연결 성분의 개수라고 적는다. 이것이 (1)의 그래프의 경우이다. Theorem 8.5 와 Proposition 10.2 가 (2)의 (i)의 그래프의 경우이고, 이 항목의 증명은 Proposition 10.2 의 이차식의 어림이다. 그 명제는 연결 그래프에서 등호가 성립하는 것이 정확히 차수가 모두 같은 이분 그래프일 때라는 것도 보인다. 식 (9)가 (4)의 (i)의 최솟값의 식이다. Example 8.7 의 완전그래프의 라플라스 고윳값이 예시 '완전그래프'의 것이고, Exercise 8.13 (iii)이 별 그래프의 라플라스 스펙트럼을 묻는다. 인접 스펙트럼에서는 일반적으로 연결인지를 알 수 없다는 것도 Theorem 8.1 뒤의 문단에 있으며, 반례 '인접 사상의 고윳값으로는 알 수 없는 연결성'이 그런 두 그래프이다."
+    note: "Theorem 8.1 은 연결 그래프에서 0 이 단순한 고윳값이라는 것이고, 그 뒤의 문단이 일반 그래프에서 0 의 중복도가 연결 성분의 개수라고 적는다. 이것이 (1)의 그래프의 경우이다. Theorem 8.5 와 Proposition 10.2 가 (2)의 (i)의 그래프의 경우이고, 이 항목의 증명은 Proposition 10.2 의 이차식의 어림이다. 그 명제는 연결 그래프에서 등호가 성립하는 것이 정확히 차수가 모두 같은 이분 그래프일 때라는 것도 보인다. 식 (9)가 (4)의 (i)의 최솟값의 식이다. Example 8.7 의 완전그래프의 라플라스 고윳값이 예시 '완전그래프'의 것이고, Exercise 8.13 (iii)이 별 그래프의 라플라스 스펙트럼을 묻는다. Exercise 10.15 (i)은 가장 큰 라플라스 고윳값이 최대 차수에 1 을 더한 수 이상임을 보이고 등호인 그래프를 찾게 하며, 예시 '별 모양 그래프'의 m + 1 이 등호인 경우이다. Exercise 11.2 는 완전그래프가 아니면 둘째로 작은 라플라스 고윳값이 최대 차수 이하임을, Exercise 11.16 은 나무에서 그 고윳값이 1 이하이고 등호인 것이 별 그래프뿐임을 묻는다. 앞의 것은 (5)와 같은 종류의 어림이고, 뒤의 것의 등호는 예시 '별 모양 그래프'의 고윳값 1 이다. 인접 스펙트럼에서는 일반적으로 연결인지를 알 수 없다는 것도 Theorem 8.1 뒤의 문단에 있으며, 반례 '인접 사상의 고윳값으로는 알 수 없는 연결성'이 그런 두 그래프이다."
   - ref: mathlib4-spectral-graphs
-    loc: "posSemidef_lapMatrix, LapMatrix.lean:189; lapMatrix_mulVec_eq_zero_iff_forall_reachable, LapMatrix.lean:217; lapMatrix_ker_basis, LapMatrix.lean:282; card_connectedComponent_eq_finrank_ker_mulVecLin_lapMatrix, LapMatrix.lean:288"
+    loc: "zero_mem_spectrum_lapMatrix, LapMatrix.lean:147; posSemidef_lapMatrix, LapMatrix.lean:189; lapMatrix_mulVec_eq_zero_iff_forall_reachable, LapMatrix.lean:217; lapMatrix_ker_basis, LapMatrix.lean:282; card_connectedComponent_eq_finrank_ker_mulVecLin_lapMatrix, LapMatrix.lean:288"
     checked: original
-    note: "(1)의 그래프의 경우가 형식 증명으로 있다. 차례로 라플라스 행렬의 이차식이 0 이상이라는 것, 핵의 원소는 이어져 있는 두 꼭짓점에서 값이 같은 벡터라는 것, 연결 성분의 지시함수가 핵의 기저라는 것, 핵의 차원이 연결 성분의 개수라는 것이다. 이 항목의 증명도 이 차례를 따른다."
+    note: "(1)의 그래프의 경우가 형식 증명으로 있다. 차례로 0 이 라플라스 행렬의 고윳값이라는 것, 라플라스 행렬의 이차식이 0 이상이라는 것, 핵의 원소는 이어져 있는 두 꼭짓점에서 값이 같은 벡터라는 것, 연결 성분의 지시함수가 핵의 기저라는 것, 핵의 차원이 연결 성분의 개수라는 것이다. 이 항목의 증명도 이 차례를 따른다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
