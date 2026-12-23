@@ -7,8 +7,7 @@ order: 46
 track: 대수
 requires: [language-of-math, number-theory-intro, number-theory-3, analysis-intro, linear-algebra, riemann-integral, series-and-power-series, abstract-algebra, complex-numbers, polynomials-fields-and-galois, groebner-bases, representation-theory-of-finite-groups, analytic-number-theory-intro, field-theory-2, set-theory-size-order-choice, lebesgue-integration, discrete-probability, mathematical-logic-intro, combinatorics-and-graphs, differential-geometry-of-surfaces, vector-calculus]
 status: in-progress
-planned_units:
-  - 따름과 대수적 독립
+planned_units: []
 ---
 
 정수를 정수로 나누어 얻을 수 없는 실수가 무리수입니다. 한 걸음 더 나아가, 정수를 계수로 갖고 0 이 아닌 다항식의 근으로도 나타나지 않는 수를 초월수라고 합니다. $\sqrt{2}$는 무리수이지만 $X^2 - 2$의 근이므로 초월수가 아닙니다. 이 강의는 $e$와 $\pi$를 중심으로, 주어진 수가 무리수인지 또는 초월수인지를 어떻게 증명하는지 배웁니다.
