@@ -5,10 +5,9 @@ summary: 변마다 전도도가 붙은 회로망 위를 옮겨 다니는 무작�
 level: undergrad
 order: 56
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-4, riemann-integral, combinatorics-and-graphs, discrete-probability, markov-chains, graph-theory-2, lebesgue-integration, polynomials-fields-and-galois, central-limit-theorem, analytic-number-theory-intro, stirling-and-de-moivre-laplace, representation-theory-of-symmetric-groups, complex-numbers, differential-geometry-of-surfaces]
+requires: [language-of-math, number-theory-intro, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-4, riemann-integral, combinatorics-and-graphs, discrete-probability, markov-chains, graph-theory-2, lebesgue-integration, polynomials-fields-and-galois, central-limit-theorem, analytic-number-theory-intro, stirling-and-de-moivre-laplace, representation-theory-of-symmetric-groups, complex-numbers, differential-geometry-of-surfaces, series-and-power-series]
 status: in-progress
 planned_units:
-  - 전압, 전류, 유효저항
   - 에너지와 단조성
   - 통근 시간과 포스터 정리
   - 무작위 생성나무와 전류
