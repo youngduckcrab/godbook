@@ -1,0 +1,9 @@
+type: "web"
+authors: ["Lawrence C. Paulson", "John Harrison", "Wenda Li", "Manuel Eberl"]
+title: "Isabelle/HOL — HOL-Complex_Analysis (Riemann_Mapping, Great_Picard, Conformal_Mappings, Weierstrass_Factorization 외)"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-isabelle 의 master 가지, src/HOL/Complex_Analysis (2026-12-23 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: "https://github.com/isabelle-prover/mirror-isabelle"
+access: "open"
+license: "BSD 꼴의 허락 문구 (저장소의 COPYRIGHT 파일)"
+note: "Isabelle/HOL 로 쓴 형식 증명의 원본이다. 쪽 번호가 없으므로 loc 는 정리 이름과 '<파일>.thy:<줄>'로 적는다. 형식 증명을 옮기지 않고 진술과 이름, 증명의 길을 가리키는 데만 쓴다. 저자는 파일 머리의 표시(HOL Light 에서 옮긴 것이라는 말 포함)를 따랐고 파일마다 다르다. sha256: Riemann_Mapping.thy a17c4c48312bcf2cb4c1c47062d9392b23965107f03f97dd45e5ea54556a805d, Great_Picard.thy 5e6d1f64eed1d56e145668689387e8412092eb2b9e83e340b0bbaed679dfd0ee, Conformal_Mappings.thy 00a3648201e1484f4520a8eb15db784071b48bf09e7f7248f9942bdc323e7f21, Weierstrass_Factorization.thy 8c59bb42de63b30e6b8ee2c469808960ddd7249563f3c5aa278c5a8c0f7bf328, Complex_Singularities.thy c311acbb8989985c51d5a4e2946daee5be87e876866b7fd3329f271632790e2c, Meromorphic.thy de2099a59e2d3f7b6eda1b555390ffa27c010c7460a936326aba9d2f16148628, Cauchy_Integral_Theorem.thy 472b9978e72cf1efd14079113fa22109cabc8d493c44a60ed457371d19bacf12."
