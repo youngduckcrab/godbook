@@ -5,10 +5,9 @@ summary: 1계 방정식의 특성곡선에서 시작해 구간과 실수 전체 
 level: undergrad
 order: 50
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-3, riemann-integral, metric-spaces-and-completeness, series-and-power-series, improper-integrals, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, ordinary-differential-equations, fourier-series, fourier-transform-and-zeta, combinatorics-and-graphs]
+requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, metric-spaces-and-completeness, series-and-power-series, improper-integrals, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, ordinary-differential-equations, fourier-series, fourier-transform-and-zeta, combinatorics-and-graphs]
 status: in-progress
 planned_units:
-  - 방정식과 해, 1계 방정식
   - 구간 위의 열방정식
   - 실수 전체 위의 열방정식
   - 파동방정식
