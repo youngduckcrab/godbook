@@ -11,13 +11,17 @@ requires: [algebraic-number, complex-field, complex-exponential-function, expone
 proof: full
 sources:
   - ref: afp-transcendental-numbers
-    loc: "corollary transcendental_complex_logarithm (Hermite_Lindemann.thy:2356), corollary transcendental_Ln (Hermite_Lindemann.thy:2364)"
+    loc: "corollary transcendental_complex_logarithm (Hermite_Lindemann.thy:2352–2359), corollary transcendental_Ln (:2361–2367), corollary pi_transcendental (:2376–2381)"
     checked: original
-    note: "앞의 따름정리가 (1)에서 w 가 1 이 아닌 경우이다. 바로 위의 주석은 어느 가지를 잡아도 된다고 적는다('no matter which branch cut'). 뒤의 따름정리는 복소수의 로그의 한 가지에 대한 것이고, (2)는 양의 실수의 자연로그만 말한다."
+    note: "앞의 따름정리가 (1)에서 w 가 1 이 아닌 경우이다. 바로 위의 글은 어느 가지를 잡아도 된다고 적는다('no matter which branch cut'). 뒤의 따름정리는 복소수의 로그의 한 가지에 대한 것이고, (2)는 양의 실수의 자연로그만 말한다. pi_transcendental 은 앞의 따름정리를 값 −1 에 써서 π 의 초월성을 얻으며, 예시 'exp(z) = 1 의 0 이 아닌 해' 가 값 1 에서 같은 일을 한다."
   - ref: mathlib4-transcendental-numbers
-    loc: "theorem Complex.transcendental_log (NumberTheory_Transcendental_Lindemann_Basic.lean:241)"
+    loc: "theorem Complex.transcendental_log (NumberTheory_Transcendental_Lindemann_Basic.lean:241–246)"
     checked: original
     note: "출처도 로그의 값이 0 이 아니라는 가정으로 진술한다. (1)이 z 가 0 이 아니라는 가정을 두는 것과 같은 꼴이다."
+  - ref: wright-theory-of-algebraic-numbers
+    loc: "2장 Complex Number Fields, Theorem 9 (p.12)"
+    checked: original
+    note: "반례 '(2)로 답할 수 없는 로그의 비' 에서 말하는 겔폰트–슈나이더 정리의 진술이 있는 자리이다(출처의 표기는 Gelfand-Schneider). 출처는 0 도 1 도 아닌 대수적 수 α 와 유리수가 아닌 대수적 수 β 에 대하여 α^β 이 초월수라고 진술하고, 증명은 베이커의 책 Theorem 2.1 에 맡긴다. α = 2, β = ln 3/ln 2 로 두면 α^β = 3 은 대수적 수이므로, 이 정리에서 유리수가 아닌 β 는 초월수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

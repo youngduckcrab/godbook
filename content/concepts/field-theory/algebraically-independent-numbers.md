@@ -10,13 +10,17 @@ summary: "복소수의 열 z₁, …, zₙ 을 근으로 갖는 부정원이 n�
 requires: [algebraic-number, field-of-algebraic-numbers, complex-field, subfield, injective-surjective-bijective, splitting-fields-in-complex-numbers, polynomial-ring, evaluation-homomorphism, exponent-vectors, polynomial-ring-in-several-variables, substitution-in-several-variables, properties-of-polynomial-rings-in-several-variables, integral-domain, automorphism-group-of-extension, fixed-field, galois-field-for-algebraic-numbers, product-over-a-finite-set-in-a-commutative-ring, transcendence-of-e, arithmetic-of-transcendental-numbers, consequences-of-transcendence-of-pi]
 sources:
   - ref: afp-transcendental-numbers
-    loc: "definition algebraically_independent_over_rat (Hermite_Lindemann.thy:2228)과 그 앞의 글 (:2219–2227)"
+    loc: "definition algebraically_independent_over_rat (Hermite_Lindemann.thy:2228–2230)과 그 앞의 글 (:2219–2227)"
     checked: original
-    note: "출처는 유리수 계수의 여러 변수 다항식으로 정의한다. 앞의 글은 유리수 계수를 대수적 수의 계수로 바꾸어도 뒤에 오는 지수의 대수적 독립의 증명이 그대로 된다고 적는다. (1)은 아무 복소수의 열에서 두 조건이 같다는 진술이고 증명은 이 사이트가 썼다."
+    note: "출처는 유리수 계수의 여러 변수 다항식으로 정의한다. 앞의 글은 유리수 계수를 대수적 수의 계수로 바꾸어도 증명이 그대로 된다고 적는다('the proof would still go through without any modifications'). 그 증명은 바로 뒤에 오는, 지수함수의 값이 대수적으로 독립이라는 따름정리의 것이다. (1)은 아무 복소수의 열에서 두 조건이 같다는 진술이고 증명은 이 사이트가 썼다."
   - ref: mathlib4-transcendental-numbers
-    loc: "모듈 머리의 글 (NumberTheory_Transcendental_Lindemann_Basic.lean:23–38), theorem Complex.algebraicIndependent_exp (:216)"
+    loc: "모듈 머리의 글 (NumberTheory_Transcendental_Lindemann_Basic.lean:23–40), theorem Complex.algebraicIndependent_exp (:216–226)"
     checked: original
     note: "머리의 글은 유리수체 위에서의 대수적 독립이 대수적 수의 체 위에서의 대수적 독립과 같다는 것을 괄호 안에 적고('equivalently, over the field of algebraic numbers'), 정리는 뒤의 것으로 진술한다. (1)이 그 말에 해당한다."
+  - ref: stacks-project-fields
+    loc: "Transcendence 절, Definition 030E (fields.tex:3368–3388), Example 09I8 (fields.tex:3390–3395), Example 09I9 (fields.tex:3499–3508)"
+    checked: original
+    note: "Definition 030E 는 아무 확대 K/k 에서 원소들의 모임이 대수적으로 독립이라는 것을, 부정원을 그 원소로 보내는 다항식환에서 K 로의 사상이 단사라는 것으로 정한다. 이 항목의 정의는 k = ι(ℚ), K = ℂ 이고 원소가 유한 개인 경우이다. Example 09I8 은 π 가 0 이 아닌 유리수 계수 다항식의 근이 아니라는 것을 들며, (2)의 길이가 1 인 열과 같은 내용이다. Example 09I9 는 e 와 π 가 대수적으로 독립인지 알려져 있지 않다고 적으며, 첫째 확인 질문과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -13,7 +13,11 @@ sources:
   - ref: popescu-lindemann-weierstrass
     loc: "3절 Lindemann-Weierstrass Theorem, Corollary 3.2 (p.16)"
     checked: original
-    note: "초월성의 근거가 되는 정리의 출처이다. 방정식의 해에 관한 진술과 증명은 이 사이트가 썼다."
+    note: "(1)과, (1)에서 얻는 (3)의 초월성의 근거가 되는 정리의 출처이다. 방정식의 해에 관한 진술과 증명은 이 사이트가 썼다."
+  - ref: afp-transcendental-numbers
+    loc: "lemma transcendental_sin (Hermite_Lindemann.thy:2413–2416), lemma transcendental_cos (:2418–2421)"
+    checked: original
+    note: "(2)의 초월성의 근거가 되는 코사인의 초월성과, 둘째 확인 질문이 쓰는 사인의 초월성이 있는 자리이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

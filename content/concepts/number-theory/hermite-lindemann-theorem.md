@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처의 진술은 'For any nonzero algebraic number α, e^α is a transcendental number.' 이고, 0 을 지수로 하는 항을 더해 앞의 정리와 어긋나게 하는 증명도 출처에 있다. 이 항목은 그 증명을 항이 여럿인 꼴로 미리 해 둔 '린데만–바이어슈트라스 정리의 다른 꼴' 의 (3)을 쓴다."
   - ref: mathlib4-transcendental-numbers
-    loc: "theorem Complex.transcendental_exp (NumberTheory_Transcendental_Lindemann_Basic.lean:228), theorem Complex.transcendental_e (:238), theorem Real.transcendental_pi (:250)"
+    loc: "theorem Complex.transcendental_exp (NumberTheory_Transcendental_Lindemann_Basic.lean:228–236), theorem Complex.transcendental_e (:238–239), theorem Real.transcendental_pi (:250–256)"
     checked: original
     note: "(1)의 한 방향이다. 출처는 이 정리에서 e 의 초월성(값 1)과 π 의 초월성(iπ)을 끌어내고, 예시 'e 와 π 의 초월성' 이 그것이다."
   - ref: afp-transcendental-numbers
-    loc: "corollary algebraic_exp_complex_iff (Hermite_Lindemann.thy:2324)"
+    loc: "corollary algebraic_exp_complex_iff (Hermite_Lindemann.thy:2324–2327), corollary exp_1_complex_transcendental (:2373–2374), corollary pi_transcendental (:2376–2381)"
     checked: original
-    note: "대수적 수 x 에서 exp(x) 가 대수적 수인 것이 x = 0 과 동치라는 (1)의 꼴 그대로이다."
+    note: "대수적 수 x 에서 exp(x) 가 대수적 수인 것이 x = 0 과 동치라는 (1)의 꼴 그대로이다. 뒤의 두 따름정리는 예시 'e 와 π 의 초월성' 과 같은 대상이고, π 는 exp(iπ) = −1 에 로그의 초월성을 써서 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

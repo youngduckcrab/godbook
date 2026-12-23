@@ -11,13 +11,17 @@ requires: [algebraic-number, field-of-algebraic-numbers, complex-field, complex-
 proof: full
 sources:
   - ref: afp-transcendental-numbers
-    loc: "Transcendence of the trigonometric and hyperbolic functions 소절, lemma transcendental_sinh (Hermite_Lindemann.thy:2391), transcendental_cosh (:2402), transcendental_sin (:2413), transcendental_cos (:2418), transcendental_tan (:2435), transcendental_tanh (:2495), transcendental_Arccos (:2523)"
+    loc: "Transcendence of the trigonometric and hyperbolic functions 소절, lemma transcendental_sinh (Hermite_Lindemann.thy:2391–2400), transcendental_cosh (:2402–2411), transcendental_sin (:2413–2416), transcendental_cos (:2418–2421), transcendental_tan (:2435–2480), transcendental_tanh (:2495–2498), transcendental_Arccos (:2523–2544)"
     checked: original
-    note: "출처는 복소수에서의 쌍곡사인과 쌍곡코사인을 지수함수의 값 둘의 합으로 적어 먼저 증명하고, 사인과 코사인을 거기서 얻는다. 이 항목은 코사인과 사인을 실수 위에서만 정의하므로 실수에서만 진술하고, 네 함수를 모두 두 항의 합으로 적어 같은 방법으로 증명한다. 탄젠트는 출처가 사인의 제곱을 탄젠트의 제곱으로 나타내어 증명하는 것과 달리 두 항의 관계를 바로 쓴다. 아크코사인은 출처가 로그의 초월성에서, 이 항목은 코사인의 초월성에서 얻는다."
+    note: "출처는 복소수에서의 쌍곡사인과 쌍곡코사인을 지수함수의 값 둘의 합으로 적어 먼저 증명하고, 사인과 코사인을 거기서 얻는다. 이 항목은 코사인과 사인을 실수 위에서만 정의하므로 실수에서만 진술하고, 네 함수를 모두 두 항의 합으로 적어 같은 방법으로 증명한다. 탄젠트는 출처가 사인의 제곱을 탄젠트의 제곱으로 나타내어 증명하는 것과 달리 두 항의 관계를 바로 쓴다. (2)의 비는 출처에서는 탄젠트의 초월성에서 나온다. 아크코사인은 출처가 로그의 초월성에서, 이 항목은 코사인의 초월성에서 얻는다. 출처도 아크코사인에서 1 을 빼며, 반례 'y = 1 을 넣으면 깨지는 (4)의 결론' 이 그 경우이다."
   - ref: panraksa-et-al-niven-theorem
     loc: "1절 Introduction (p.1)"
     checked: original
-    note: "출처는 유리수 r 에서 cos(rπ) 가 대수적 수라는 것과, r 이 무리수인 대수적 수이면 겔폰트–슈나이더 정리에 의해 cos(rπ) 가 초월수라는 것을 적는다. 반례 '각이 π 의 배수로 주어진 경우' 가 이 문장을 가리킨다."
+    note: "출처는 유리수 r 에서 cos(rπ) 가 대수적 수라는 것과, r 이 무리수인 대수적 수이면 겔폰트–슈나이더 정리에 의해 cos(rπ) 가 초월수라는 것을 적는다. 반례 '각이 π 의 배수로 주어진 경우' 가 뒤의 것을 가리키고, 예시 '1 과 1° 의 코사인' 의 cos(π/180) 은 앞의 것의 한 경우이다."
+  - ref: wright-theory-of-algebraic-numbers
+    loc: "2장 Complex Number Fields, Theorem 9 (p.12)"
+    checked: original
+    note: "반례 '각이 π 의 배수로 주어진 경우' 에서 말하는 겔폰트–슈나이더 정리의 진술이 있는 자리이다(출처의 표기는 Gelfand-Schneider). 증명은 베이커의 책에 맡긴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

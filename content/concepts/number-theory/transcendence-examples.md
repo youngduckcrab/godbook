@@ -11,9 +11,21 @@ requires: [algebraic-number, field-of-algebraic-numbers, complex-field, complex-
 proof: full
 sources:
   - ref: afp-transcendental-numbers
-    loc: "corollary Hermite_Lindemann_original (Hermite_Lindemann.thy:2232), corollary sum_of_exp_transcendentalI (:2334)"
+    loc: "corollary Hermite_Lindemann_original (Hermite_Lindemann.thy:2232–2314), corollary sum_of_exp_transcendentalI (:2329–2350)"
     checked: original
-    note: "이 항목이 쓰는 두 정리의 형식 증명이 있는 자리이다. 여기 모은 예와 진술은 이 사이트가 만들었다."
+    note: "이 항목이 쓰는 두 정리의 형식 증명이 있는 자리이다. 앞의 것은 (1)–(3)에, 뒤의 것은 (4)의 e 가 든 네 수에 쓰인다."
+  - ref: wright-theory-of-algebraic-numbers
+    loc: "2장 Complex Number Fields, Theorem 9 (p.12)와 그 뒤의 문단 (p.13), 3장 Extensions of Complex Number Fields, Proposition 10 과 증명 (p.14)"
+    checked: original
+    note: "Theorem 9 는 겔폰트–슈나이더 정리의 진술이다(출처의 표기는 Gelfand-Schneider): α 가 0 도 1 도 아닌 대수적 수이고 β 가 유리수가 아닌 대수적 수이면 α^β 은 초월수이다. 증명은 베이커의 책 Theorem 2.1 에 맡긴다. 13쪽은 이 정리가 2^√2 이 초월수인지를 묻는 힐베르트의 일곱째 문제에 답한다고 적으며, 반례 '이 강의의 정리로 판정되지 않는 수' 의 둘째 수가 그것이다. 첫째 수 e^π 은 α = −1, β = −i 로 두고 α^β 의 값으로 exp(β·iπ) 를 잡은 경우이다. Proposition 10 의 증명 첫머리는 (1)의 증명에서 1, θ, …, θ^(d−1) 의 일차독립을 보이는 논법과 같다."
+  - ref: judson-abstract-algebra
+    loc: "21.1절 Extension Fields, Example 21.7 (p.262)"
+    checked: original
+    note: "출처는 π + e 가 초월수인지 대수적 수인지 알려져 있지 않다고 적는다. 반례 '이 강의의 정리로 판정되지 않는 수' 의 셋째 수이다."
+  - ref: leinster-galois-theory
+    loc: "4.2절 Algebraic and transcendental elements, Examples 4.2.11 ii (p.57), 3.3절 Irreducible polynomials, Exercise 3.3.15 (p.47)"
+    checked: original
+    note: "앞의 것은 ∛2 의 최소다항식이 t^3 − 2 라는 것을 이 다항식이 기약이라는 것에서 얻고, 기약임을 보이는 방법의 하나로 아이젠슈타인 판정법을 든다. 예시 'e, exp(∛2), exp(∛4) 로 만든 수' 의 ∛2 와 같은 수이다. 뒤의 것은 같은 판정법으로 모든 n 에 대하여 차수가 n 인 기약다항식이 있음을 보이라는 문제이고, (2)의 증명이 쓰는 X^n − 2 와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,13 +11,21 @@ requires: [algebraic-number, field-of-algebraic-numbers, complex-field, complex-
 proof: full
 sources:
   - ref: afp-transcendental-numbers
-    loc: "corollary Hermite_Lindemann_original (Hermite_Lindemann.thy:2232)"
+    loc: "The traditional formulation of the theorem 소절의 글 (Hermite_Lindemann.thy:2203–2210), corollary Hermite_Lindemann_original (:2232–2314)"
     checked: original
-    note: "(1)에서 일차독립이면 대수적으로 독립이라는 방향이다. 출처는 정수 위의 일차독립을 가정하고, 지수 벡터가 다르면 지수의 합이 다르다는 것에 그 가정을 쓴 뒤 린데만–바이어슈트라스 정리를 적용한다. 증명의 길이 같다."
+    note: "(1)에서 일차독립이면 대수적으로 독립이라는 방향이다. 출처는 수들이 서로 다르고 정수 위에서 일차독립이라고 가정하고, 지수 벡터가 다르면 지수의 합이 다르다는 것에 그 가정을 쓴 뒤 린데만–바이어슈트라스 정리를 적용한다. 이 항목의 증명도 같은 차례로 한다."
   - ref: mathlib4-transcendental-numbers
-    loc: "모듈 머리의 글 (NumberTheory_Transcendental_Lindemann_Basic.lean:23–35), theorem Complex.algebraicIndependent_exp (:216)"
+    loc: "모듈 머리의 글 (NumberTheory_Transcendental_Lindemann_Basic.lean:23–40), theorem Complex.algebraicIndependent_exp (:216–226)"
     checked: original
-    note: "출처는 린데만–바이어슈트라스 정리의 고전적인 두 꼴로 이 정리와 '서로 다른 대수적 수의 지수의 일차독립' 을 들고, 뒤의 것을 증명한 다음 앞의 것을 끌어낸다. 정리의 진술은 계수가 0 이상인 정수인 일차결합이 서로 다르다는 가정으로 되어 있다."
+    note: "출처는 린데만–바이어슈트라스 정리의 고전적인 두 꼴로 이 정리와, 서로 다른 대수적 수에서의 지수함수의 값이 대수적 수의 체 위에서 일차독립이라는 것을 들고, 뒤의 것을 증명한 다음 앞의 것을 끌어낸다. 정리의 진술은 계수가 0 이상인 정수인 일차결합이 서로 다르다는 가정으로 되어 있고, 결론은 대수적 수의 체 위에서의 대수적 독립이다. (3)은 이 결론에서 나온다."
+  - ref: leinster-galois-theory
+    loc: "5.1절 The degree of an extension, Example 5.1.18 (p.72)"
+    checked: original
+    note: "예시 'e, exp(√2), exp(√3)' 에서 쓰는 1, √2, √3 의 일차독립은 이 예에 들어 있다. 출처는 차수의 연쇄법칙으로 1, √2, √3, √6 이 ℚ(√2, √3) 의 기저라는 것을 얻고, 이 항목은 제곱하여 직접 보인다."
+  - ref: judson-abstract-algebra
+    loc: "20.5절 Exercises, 연습문제 3 (p.256–257)"
+    checked: original
+    note: "1, √2, √3, √6 의 유리수 계수 일차결합 전체가 4차원이라는 것을 보이는 문제이고, 같은 예시에서 쓰는 1, √2, √3 의 일차독립이 여기에서 나온다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
