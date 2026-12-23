@@ -22,6 +22,10 @@ sources:
     loc: "6.2절 Lattices over ℤ, Remark 6.7 b), p.76"
     checked: original
     note: "유리수 위에서 동치이지만 정수 위에서는 동치가 아닌 두 변수의 대각형 한 쌍을 든다. 반례 '정수로 변수를 바꾸면 달라지는 [1, 14]와 [2, 7]' 은 계수가 다른 같은 종류의 예이다. 출처의 쌍은 모든 p진 정수환 위에서도 동치인 예이고, 이 항목은 그것을 따지지 않는다."
+  - ref: gnilke-et-al-quadratic-form-invariants
+    loc: "4.1절 The Bruck-Ryser Theorem, Proposition 28 과 증명, p.16"
+    checked: original
+    note: "예시 '$\\mathsf{q}[1, 2, 3, 6]$으로 바꾸는 벡터 네 개' 의 벡터에서 (0, 0, 0, 1) 을 뺀 셋은 출처의 직교기저에서 차원이 3 인 경우와 앞의 세 좌표가 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

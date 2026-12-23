@@ -26,6 +26,14 @@ sources:
     loc: "4.3절의 끝, Proposition 26 과 증명, p.19–20"
     checked: original
     note: "출처는 네 변수 이상의 비퇴화 이차형식이 유리수체 위에서 실수의 조건만으로 정해지는 값을 모두 나타낸다고 적고 이것을 sign-universal 이라 부른다. (3)의 (iii)은 계수의 부호가 모두 같은 세 변수에서는 그렇지 않다는 것이고, 반례 '네 변수에서는 비등방인 소수가 있어도 막히지 않는 [1, 1, 1, 1]' 이 두 경우를 견준다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "represents_two_of_local_symbol, HasseMinkowski/RankFour.lean:194–232; represents_zero_iff_of_rank_three_diag, HasseMinkowski/RankCriteria.lean:222–239"
+    checked: original
+    note: "앞의 것은 모든 곳에서 힐베르트 기호의 등식이 성립하면 두 변수의 대각형이 유리수에서 그 수를 나타낸다는 것으로, (2)의 (i)의 한 방향이다. 뒤의 것은 (3)의 (ii)의 판정에 쓰는 등방의 조건이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "9.2절 Spinor norm, spinor genus, and strong approximation, Lemma 9.22 의 증명의 dim(V) = 3 인 부분, p.128"
+    checked: original
+    note: "세 차원의 이차공간이 비등방인 유한 개의 곳에서 −b 가 (행렬식을 1 로 맞춘 뒤) 제곱이 아니게 유리수 b 를 잡으면 b 를 전역에서 나타낸다는 논법을 쓴다. (3)의 (i)의 조건과 같은 생각이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

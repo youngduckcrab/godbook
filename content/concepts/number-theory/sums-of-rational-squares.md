@@ -11,13 +11,17 @@ proof: full
 requires: [even-and-odd, congruence-modulo-n, prime-number, rational-numbers-field, sum-of-two-squares-theorem, exponent-of-a-prime-in-a-rational-number, davenport-cassels-lemma, three-square-theorem, four-square-theorem]
 sources:
   - ref: clark-euclidean-adc-forms
-    loc: "Introduction, Theorem 1 뒤의 문단과 Corollary 2 뒤의 문단, p.1–2"
+    loc: "Introduction, Theorem 1 뒤의 문단과 Corollary 2 뒤의 문단, p.1–2; 2.3절 Example 2.3, 2.4, p.9"
     checked: original
-    note: "출처는 세 유리수의 제곱의 합인 정수가 세 정수의 제곱의 합이라는 것을 적고, 두 정수의 제곱의 합에 관한 정리도 비슷하게 얻을 수 있다고 한다. (1)의 정수에 관한 문장의 r = 2, 3 인 경우이다."
+    note: "출처는 세 유리수의 제곱의 합인 정수가 세 정수의 제곱의 합이라는 것을 적고, 두 정수의 제곱의 합에 관한 정리도 비슷하게 얻을 수 있다고 한다. (1)의 정수에 관한 문장의 r = 2, 3 인 경우이다. r = 1 인 경우는 Example 2.4 가 정역에서 적고, r = 4 인 경우는 Example 2.3 이 말하는, 양의 정수를 모두 나타내는 이차형식의 경우이다."
   - ref: schulze-pillot-quadratic-forms
-    loc: "6.3절, Corollary 6.16 의 a), b), c), p.79–80"
+    loc: "6.3절 Representations, Corollary 6.16 의 a), b), c), p.79–80"
     checked: original
     note: "정수가 두 개, 세 개, 네 개의 정수의 제곱의 합인 조건이다. 유리수 a/b 에 관한 (2)–(4)는 이 조건을 ab 에 쓴 것이다."
+  - ref: stein-elementary-number-theory
+    loc: "5.7절 Sums of Two Squares, Theorem 5.7.1, p.117; 5.8절 Exercises 5.9, p.122; Answers and Hints, Chapter 5 의 9, p.153"
+    checked: original
+    note: "연습문제 5.9 는 (1)의 정수에 관한 문장의 r = 2 인 경우이다. 풀이는 공통분모의 제곱을 곱해도 소수의 지수의 짝홀이 바뀌지 않는다는 것과 Theorem 5.7.1 을 쓴다. (1)과 (4)를 합친 것과 같은 생각이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

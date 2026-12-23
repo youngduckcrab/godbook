@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처도 퇴화하는 이차형식을 포함해 진술하고, 퇴화하는 경우를 먼저 떼어 낸 다음 차원에 따라 나눈다."
   - ref: jayyswan-hasse-minkowski-lean
-    loc: "hasseMinkowski_of, HasseMinkowski/Main.lean:101–141; hasseMinkowski, 193–196"
+    loc: "hasseMinkowski_of, HasseMinkowski/Main.lean:101–141; hasseMinkowski, 193–196; isotropic_of_radical_ne_bot, 46–52"
     checked: original
-    note: "차원에 따라 나눈 결과를 대각형으로 고쳐 합치는 짜임이 (1)의 증명과 같다."
+    note: "차원에 따라 나눈 결과를 대각형으로 고쳐 합치는 짜임이 (1)의 증명과 같다. 퇴화하는 경우는 isotropic_of_radical_ne_bot 으로 먼저 떼어 낸다."
   - ref: stein-algebraic-number-theory
     loc: "14.2.4절 The Local-to-Global Principle of Hasse and Minkowski, Theorem 14.2.14, p.153"
     checked: original
@@ -30,6 +30,18 @@ sources:
     loc: "1.3.2절 Local-global principle, Theorem 1.10, p.15"
     checked: original
     note: "전체 차수가 2 인 다항식의 방정식에 대한 진술이고 증명은 다른 책을 가리킨다. 상수항이 있는 방정식 q(x) = e 도 포함하므로 (2)의 꼴이 들어 있다."
+  - ref: aitken-lemmermeyer-hasse
+    loc: "2. Background, Theorem 1, 2, p.2; Theorem 3, p.3"
+    checked: original
+    note: "정수 계수의 이차 동차다항식에 대하여 (1)을 세 가지 꼴로 적고 증명은 적지 않는다. Theorem 1 과 2 는 p진수 대신 법 N 과 법 p 의 거듭제곱의 원시해로, Theorem 3 은 p진수체의 해로 적는다. 뒤따르는 문단들(p.4)은 이차방정식이 아니면 이 원리가 깨지는 예로 3X³ + 4Y³ + 5Z³ = 0 과 X⁴ − 17Y⁴ = 2Z² 을 든다. 직관의 마지막 문단에 뒤의 방정식이 나온다."
+  - ref: liu-mcosker-legendre
+    loc: "3 Proof of Theorem 1.1, p.5"
+    checked: original
+    note: "세 변수의 경우에 홀수인 소수와 실수의 조건에서 2 의 조건이 힐베르트 상호법칙으로 나온다고 적는다. (4)의 (i)에서 K₀ 이 ℚ₂ 인 경우와 같은 논법이다."
+  - ref: clark-euclidean-adc-forms
+    loc: "Introduction, Theorem 1 뒤의 문단, p.2"
+    checked: original
+    note: "0 이 아닌 유리수 d 를 유리수에서 나타내는 것이 실수와 모든 ℚ_p 에서 나타내는 것과 같다는 (2)의 꼴을 세 제곱의 합에 쓴다. 7 을 ℚ₂ 에서 나타내지 못하고 다른 일곱 종류는 나타낸다는 것도 적는데, 예시 '세 제곱의 합으로 6 과 7' 의 판정과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

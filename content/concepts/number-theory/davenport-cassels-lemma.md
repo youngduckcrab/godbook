@@ -11,13 +11,17 @@ requires: [real-number-arithmetic, power-of-a-real-number, absolute-value, order
 proof: full
 sources:
   - ref: clark-euclidean-adc-forms
-    loc: "1장, Theorem 1 (Aubry, Davenport-Cassels), p.1; 2.3절의 Theorem 8 과 증명, p.10"
+    loc: "Introduction, Theorem 1 (Aubry, Davenport-Cassels) 과 그 뒤의 문단, p.1–2; 2.2절 Example 2.2, 2.3절 Example 2.4, 2.5, p.9; Example 2.7, Theorem 8 과 증명, p.10; Example 2.8, p.10–11; References [1], p.25"
     checked: original
-    note: "Theorem 1 은 정수 성분의 대칭행렬이 정하는 양의 정부호 이차형식에 대한 진술이고 가정은 q(x − y) < 1 이다. Theorem 8 은 노름이 있는 정역 위의 진술이다. (2)의 a, B, t′, X′ 과 두 등식은 Theorem 8 의 증명의 a, b, T, X 와 'Claim' 둘을 정수의 경우로 쓴 것이다. (3)은 대칭행렬의 성분을 정수로 한정하지 않고 정수점에서의 값이 정수라고만 하며, 양의 정부호 대신 0 < |q(x − y)| 를 가정에 넣는다. (4)에서 n = 3 인 경우는 출처 p.1–2 가 가장 가까운 정수를 잡아 3/4 으로 어림하는 것과 같다. 반례 '차에서의 값이 0 이 되는 x² − y²' 의 형식은 출처 Example 2.7(p.10)의 것이고, 반례 '유리수 네 개의 제곱의 합' 의 점은 출처 p.2 가 모든 좌표가 1/2 인 점에서 값 n/4 를 계산하는 것의 n = 4 인 경우이다. 확인 질문 'x² + xy + y² 에도 (3)을 쓸 수 있습니까?' 의 형식은 출처 p.11 에도 나온다."
+    note: "Theorem 1 은 정수 성분의 대칭행렬이 정하는 양의 정부호 이차형식에 대한 진술이고 가정은 q(x − y) < 1 이다. Theorem 8 은 노름이 있는 정역 위의 진술이다. (2)의 a, B, t′, X′ 과 두 등식은 Theorem 8 의 증명의 a, b, T, X 와 'Claim' 둘을 정수의 경우로 쓴 것이다. (3)은 대칭행렬의 성분을 정수로 한정하지 않고 정수점에서의 값이 정수라고만 하며, 양의 정부호 대신 0 < |q(x − y)| 를 가정에 넣는다. (4)에서 n = 3 인 경우는 출처 p.1–2 가 가장 가까운 정수를 잡아 3/4 으로 어림하는 것과 같다. 반례 '차에서의 값이 0 이 되는 x² − y²' 의 형식은 출처 Example 2.7(p.10)의 것이고, 반례 '유리수 네 개의 제곱의 합' 의 점은 출처 p.2 가 모든 좌표가 1/2 인 점에서 값 n/4 를 계산하는 것의 n = 4 인 경우이다. 확인 질문 'x² + xy + y² 에도 (3)을 쓸 수 있습니까?' 의 형식은 출처 p.11 에도 나온다. Example 2.2 는 양의 정수를 계수로 하는 대각형에서 가장 가까운 정수점과의 차에서의 값의 상한이 계수의 합의 1/4 이라고 적는다. Example 2.5 는 ax² 에 (3)의 결론이 성립하는 것이 a 가 제곱 인수를 갖지 않을 때라고 하는데, 반례 '1 보다 작다를 1 이하로 바꾼 (나)' 의 4x² 은 그렇지 않은 경우이다. Example 2.4 는 확인 질문 '(4)에서 $n = 1$인 경우는 어떤 사실입니까?' 의 답을 정역에서 적은 것이다. 역사와 맥락은 p.2 와 참고문헌 [1](Aubry, 1912)에 따른다."
   - ref: dacar-euclidean-adc-forms
     loc: "3절 The theorem, Theorem 1 과 증명, p.2–3; Corollary 2, p.3"
     checked: original
     note: "출처는 일차항과 상수항이 있는 이차다항식까지 다루고, 가정에 차에서의 값의 노름이 0 보다 크다는 것을 넣는다. (3)의 가정이 이 꼴이다. 증명은 x 와 y 를 지나는 직선 위에서 다른 근 τ′ 을 구해 분모가 줄어드는 점을 얻는다. 직관의 설명이 이 길이고, 증명 본문은 Clark 의 계산을 따른다."
+  - ref: stein-elementary-number-theory
+    loc: "5.8절 Exercises 5.9, p.122; Answers and Hints, Chapter 5 의 9, p.153"
+    checked: original
+    note: "두 유리수의 제곱의 합인 자연수가 두 정수의 제곱의 합이라는, (4)의 n = 2 인 경우이다. 출처의 풀이는 두 제곱수의 합 정리에서 소수의 지수의 짝홀을 견준다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

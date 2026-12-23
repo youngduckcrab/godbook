@@ -11,9 +11,9 @@ proof: full
 requires: [prime-number, rational-numbers-field, exponent-of-a-prime-in-a-rational-number, p-adic-numbers, local-solvability, matrix-over-a-ring, matrix-product-over-a-ring, determinant-over-a-commutative-ring, determinant-over-a-field, quadratic-form-over-a-field, equivalent-quadratic-forms, nondegenerate-quadratic-form, diagonalization-of-quadratic-forms, base-change-of-quadratic-forms, real-quadratic-forms-up-to-equivalence, hilbert-symbol, hilbert-symbol-is-bilinear-and-nondegenerate, product-formula-and-quadratic-reciprocity, hasse-invariant, classification-over-p-adic-numbers, p-adic-quadratic-form-examples, equivalence-over-rational-numbers]
 sources:
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "3절 Invariants for Quadratic forms in dimension n, Proposition 18, p.11; Theorem 21, p.13; Remark 22, p.14"
+    loc: "3절 Invariants for Quadratic forms in dimension n, Proposition 18, p.11; Definition 19, p.12; Theorem 21, p.13; Remark 22, Definition 23, Proposition 24, p.14"
     checked: original
-    note: "(1)의 진술이다. 출처는 계수(rank), 행렬식의 제곱 인수를 뺀 부분, 관성지수가 같고 모든 소수와 실수에서 Pall 불변량이 같으면 두 이차형식이 유리수 위에서 닮았다고 적고, 증명은 다른 책을 가리킨다. Pall 불변량과 이 사이트의 하세 불변량의 차이는 행렬식과 −1 의 힐베르트 기호로 정해진다. Theorem 21 은 양의 정부호인 경우에 불변임을 보인다."
+    note: "(1)의 진술이다. 출처는 계수(rank), 행렬식의 제곱 인수를 뺀 부분, 관성지수가 같고 모든 소수와 실수에서 Pall 불변량이 같으면 두 이차형식이 유리수 위에서 닮았다고 적고, 증명은 다른 책을 가리킨다. Definition 23 의 Hasse-Minkowski invariant 가 이 사이트의 하세 불변량이다. Proposition 24 의 증명의 계산에 따르면 소수 p 의 Pall 불변량은 이것에 (−1, −d)_p 를 곱한 것이다. Theorem 21 은 양의 정부호인 경우에 불변임을 보인다."
   - ref: gnilke-et-al-quadratic-form-invariants
     loc: "3절 Invariants for Quadratic forms in dimension n, Theorem 27, p.15"
     checked: original

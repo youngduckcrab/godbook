@@ -11,13 +11,17 @@ proof: full
 requires: [prime-number, congruence-modulo-n, rational-numbers-field, irrationality-of-square-root-of-nonsquare, exponent-of-a-prime-in-a-rational-number, sum-of-two-squares-for-primes, sum-of-two-squares-theorem, p-adic-numbers, quadratic-form-over-a-field, equivalent-quadratic-forms, nondegenerate-quadratic-form, diagonalization-of-quadratic-forms, base-change-of-quadratic-forms, real-quadratic-forms-up-to-equivalence, hilbert-symbol, hilbert-symbol-for-odd-primes, hasse-invariant, invariants-of-rational-quadratic-forms]
 sources:
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "2.1 Classification of quadratic forms over Q in dimension 2, Proposition 6 과 증명, p.6–7; Theorem 7, Corollary 8, p.7"
+    loc: "2.1 Classification of quadratic forms over Q in dimension 2, Proposition 6 과 증명, p.6–7; Theorem 7, Corollary 8 과 그 뒤의 문단, p.7"
     checked: original
-    note: "k = 2 인 경우이다. Proposition 6 은 소수 p 에 대하여 계수가 p, p 인 대각형이 계수가 1, 1 인 대각형과 닮은 것이 p 가 두 제곱수의 합일 때와 같다고 증명한다. Corollary 8 은 두 변수의 이차형식이 계수가 1, 1 인 대각형과 닮은 것이, a 가 0 이 아닌 두 제곱수의 합이고 x 가 0 이 아닌 정수일 때의 계수 a, x²a 인 대각형으로 적힐 때라고 진술한다. 출처는 성분의 식과 법 4 의 계산으로 증명하고, 이 항목은 하세 불변량으로 증명한다. 예시 '두 제곱수의 합으로 만드는 변수 바꾸기' 의 행렬은 Proposition 6 의 증명의 행렬과 같은 꼴이다."
+    note: "k = 2 인 경우이다. Proposition 6 은 소수 p 에 대하여 계수가 p, p 인 대각형이 계수가 1, 1 인 대각형과 닮은 것이 p 가 두 제곱수의 합일 때와 같다고 증명한다. Corollary 8 은 두 변수의 이차형식이 계수가 1, 1 인 대각형과 닮은 것이, a 가 0 이 아닌 두 제곱수의 합이고 x 가 0 이 아닌 정수일 때의 계수 a, x²a 인 대각형으로 적힐 때라고 진술한다. 출처는 성분의 식과 법 4 의 계산으로 증명하고, 이 항목은 하세 불변량으로 증명한다. 예시 '두 제곱수의 합으로 만드는 변수 바꾸기' 의 행렬은 Proposition 6 의 증명의 행렬과 같은 꼴이다. Corollary 8 뒤의 문단은 4 로 나누어 3 이 남는 서로 다른 소수 p, q 에 대하여 계수가 p, p 인 것과 q, q 인 것이 닮지 않았다고 증명한다."
   - ref: gnilke-et-al-quadratic-form-invariants
     loc: "2.1 Classification of quadratic forms over Q in dimension 2, Theorem 9 와 증명, p.8; 2.2 Legendre and Hilbert symbols, Theorem 16 과 증명, p.10"
     checked: original
-    note: "두 변수에서 두 배율 n 과 m 을 견준다. 출처의 조건은 제곱 인수를 뺀 부분을 나누고 4 로 나누어 3 이 남는 소수들이 같다는 것이고, Theorem 16 은 이것을 홀수인 소수의 힐베르트 기호로 적는다. 확인 질문 '배율이 둘일 때, c 배 한 것과 c′ 배 한 것은 언제 동치입니까?' 의 k = 2 인 경우이다."
+    note: "두 변수에서 두 배율 n 과 m 을 견준다. 출처의 조건은 제곱 인수를 뺀 부분을 나누고 4 로 나누어 3 이 남는 소수들이 같다는 것이고, Theorem 16 은 이것을 홀수인 소수의 힐베르트 기호로 적는다. 확인 질문 '배율이 둘일 때, $c$배 한 것과 $c'$배 한 것은 언제 동치입니까?' 의 k = 2 인 경우이다."
+  - ref: gnilke-et-al-quadratic-form-invariants
+    loc: "4.1절 The Bruck-Ryser Theorem, Theorem 31 의 증명, p.18"
+    checked: original
+    note: "같은 계수 n 이 n² + n 개인 부분의 하세 불변량을 (n, n)_p 의 거듭제곱으로 적고 지수의 짝홀을 n 을 4 로 나눈 나머지로 정한다. (1)의 계산과 같다. 이어서 n 이 두 제곱수의 합이라는 조건을 얻는데, (4)의 (i)의 조건과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

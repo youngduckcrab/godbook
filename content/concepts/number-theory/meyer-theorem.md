@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "(1)이다. 이름 'Theorem of Meyer' 도 여기서 왔다. 인쇄된 진술에는 차원이 5 이상이라는 조건이 적혀 있지 않고, 증명은 ℚ_p 위의 비퇴화인 이차공간이 모두 등방이라고 적는다. 네 변수에서는 (4)와 같은 반례가 있으므로 이 항목은 조건 n ≥ 5 를 적는다."
   - ref: jayyswan-hasse-minkowski-lean
-    loc: "meyer_of, HasseMinkowski/Main.lean:145–186; meyer, 198–202"
+    loc: "meyer_of, HasseMinkowski/Main.lean:151–186; meyer, 198–202"
     checked: original
     note: "차원이 5 이상이고 실수로 옮긴 이차형식이 양수와 음수를 모두 값으로 가지면 유리수에서 등방이라는 진술이다. 증명은 (1)과 같이 하세–민코프스키 정리와 다섯 변수의 p진수에서의 등방을 합친다."
+  - ref: clark-euclidean-adc-forms
+    loc: "4.3절의 끝, Proposition 26 과 증명, p.19–20"
+    checked: original
+    note: "(3)과 같은 내용이다. 출처는 정역의 분수체 위에서 변수가 넷 이상인 비퇴화 이차형식이 실수의 조건만 맞으면 그 값을 나타낸다는 것(sign-universal)을 하세–민코프스키 정리에서 얻는다고 적는다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "9.2절 Spinor norm, spinor genus, and strong approximation, Lemma 9.22 의 증명, p.128"
+    checked: original
+    note: "차원이 4 이상이면 아르키메데스가 아닌 모든 곳에서 0 이 아닌 값을 모두 나타내므로, 실수의 조건을 만족하는 값을 전역에서 나타낸다는 논법을 쓴다. (3)의 증명과 같은 논법이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

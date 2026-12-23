@@ -11,11 +11,11 @@ requires: [even-and-odd, division-theorem, congruence-modulo-n, congruence-arith
 proof: full
 sources:
   - ref: clark-euclidean-adc-forms
-    loc: "1장, Corollary 2 앞의 문단, p.2"
+    loc: "Introduction, Corollary 2 앞의 문단, p.2"
     checked: original
     note: "출처는 4ᵃ·7 꼴의 수가 2진 정수환에서 'primitive' 표현을 갖지 않아 세 제곱의 합이 7 을 나타내지 않고, 다른 일곱 종류는 나타낸다고 증명 없이 적는다. (2)가 이 내용이다. 이 항목은 네 제곱의 합이 0 이 되는 것은 네 수가 모두 0 일 때뿐이라는 (1)에서 이것을 끌어내고, 일곱 종류마다 식을 적는다."
   - ref: schulze-pillot-quadratic-forms
-    loc: "6.3절, Corollary 6.16 의 b) (Theorem of Gauß-Legendre), p.79, 증명 p.80"
+    loc: "6.3절 Representations, Corollary 6.16 의 b) (Theorem of Gauß-Legendre), p.79, 증명 p.80"
     checked: original
     note: "출처는 정수 a 가 세 정수의 제곱의 합인 조건으로 4 의 거듭제곱과 8k + 7 의 곱이 아니라는 것을 적고, 증명은 헨젤 보조정리로 법 8 의 계산에 옮겨진다고만 적는다. 음수를 빼는 조건은 적혀 있지 않다. (3)은 2진수체에서의 조건이고 (4)는 출처의 정리에서 필요하다는 쪽을 유리수까지 넓힌 것이다."
   - ref: moreno-three-squares

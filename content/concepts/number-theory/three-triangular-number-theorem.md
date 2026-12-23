@@ -11,9 +11,17 @@ proof: full
 requires: [even-and-odd, congruence-modulo-n, sum-of-two-squares-theorem, three-square-theorem]
 sources:
   - ref: moreno-three-squares
-    loc: "1. Introduction, p.1; 1절 On sums of squares and triangular numbers 의 첫 문단, p.2"
+    loc: "1. Introduction, p.1; 1절 On sums of squares and triangular numbers 의 첫 문단, Theorem 1, 2, p.2; Theorem 4 앞의 문장, p.3"
     checked: original
-    note: "p.1 은 모든 자연수가 세 개 이하의 삼각수의 합이라는 가우스의 정리를 1796년 7월 10일의 일기와 함께 소개하고, 이것이 8m + 3 꼴의 수가 모두 세 홀수의 제곱의 합이라는 진술과 동치라고 증명 없이 적는다. (1)의 (ii)가 그 까닭이다. p.2 는 t_k = k(k+1)/2 를 k 번째 삼각수라 부른다. 같은 절의 Theorem 2(p.2)는 두 삼각수의 합으로 쓰는 방법의 개수를 4n + 1 의 약수로 세는 정리이고, 확인 질문 '두 삼각수의 합인 $n$에 대하여 $4n + 1$은 두 제곱수의 합임을 보이고, $5$가 두 삼각수의 합이 아님을 설명해 보세요.' 에도 4n + 1 이 나온다."
+    note: "p.1 은 모든 자연수가 세 개 이하의 삼각수의 합이라는 가우스의 정리를 1796년 7월 10일의 일기와 함께 소개하고, 이것이 8m + 3 꼴의 수가 모두 세 홀수의 제곱의 합이라는 진술과 동치라고 증명 없이 적는다. (1)의 (ii)가 그 까닭이다. p.2 는 t_k = k(k+1)/2 를 k 번째 삼각수라 부른다. 같은 절의 Theorem 2(p.2)는 두 삼각수의 합으로 쓰는 방법의 개수를 4n + 1 의 약수로 세는 정리이고, 확인 질문 '두 삼각수의 합인 $n$에 대하여 $4n + 1$은 두 제곱수의 합임을 보이고, $5$가 두 삼각수의 합이 아님을 설명해 보세요.' 에도 4n + 1 이 나온다. Theorem 1(p.2)은 양의 정수가 두 제곱수와 삼각수 하나의 합이고 두 삼각수와 제곱수 하나의 합이기도 하다는 정리이다. p.3 은 가우스의 정리를 Eureka theorem 이라 부른다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "3.2절 Combinations, 표 3.11 과 그 아래의 문단, p.108; 그림 3.8, p.109"
+    checked: original
+    note: "삼각형으로 늘어놓은 점의 개수 1, 3, 6, 10, … 을 삼각수라 부르고 n 번째 삼각수가 처음 n 개의 자연수의 합이라고 적는다. 직관의 첫 문장과 같은 설명이다. 0 은 넣지 않는다."
+  - ref: open-logic-project-text
+    loc: "Pairing Functions and Codes 절, content/sets-functions-relations/size-of-sets/pairing.tex:31–35"
+    checked: original
+    note: "0 부터 시작하는 삼각수의 열과 식 k(k+1)/2 를 적는다. 이 항목처럼 0 도 삼각수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

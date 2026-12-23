@@ -13,11 +13,15 @@ sources:
   - ref: schulze-pillot-quadratic-forms
     loc: "6.1절 The local-global-principle of Minkowski and Hasse, Theorem 6.1, p.73; Corollary 6.3, p.75"
     checked: original
-    note: "판정에 쓰는 두 정리이다. 계산은 이 항목의 것이다."
+    note: "판정에 쓰는 두 정리이다. Corollary 6.3 은 (1)의 (ii)에 쓴다."
   - ref: stein-algebraic-number-theory
     loc: "14.2.4절 The Local-to-Global Principle of Hasse and Minkowski, Theorem 14.2.14 와 그 뒤의 두 문단, p.153"
     checked: original
     note: "역사와 맥락의 3x³ + 4y³ + 5z³ = 0 이 여기에 있다. 출처는 증명을 다른 책([Cas91, §18])에 맡긴다. 이 이차방정식의 정리가 쓸모 있는 까닭으로 p진수의 조건이 'easy to check' 라는 것을 든다."
+  - ref: aitken-lemmermeyer-hasse
+    loc: "2. Background, 식 (3)과 각주 5, p.4"
+    checked: original
+    note: "3X³ + 4Y³ + 5Z³ = 0 을 셀머의 예로 든다. 국소에서 풀린다는 것은 보일 수 있다고만 적고, 전역해가 없다는 것의 증명은 삼차 수체의 산술을 쓴다고 각주에서 설명한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

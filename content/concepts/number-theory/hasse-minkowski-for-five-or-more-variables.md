@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처도 처음 두 변수의 h 와 나머지의 g 로 나누고, 유한 개의 곳에서 함께 나타내는 값에 맞춘 유리수 c 를 h 의 값으로 얻어, 변수가 하나 적은 cZ² − g 에 귀납 가정을 쓴다. 이 항목의 길과 같다. 출처의 유한집합은 ∞, 2 와, i ≥ 3 인 계수 a_i 어느 것에서든 지수가 0 이 아닌 소수로 이루어진다. 이 항목은 g 의 처음 세 계수만 본다. 그 밖의 소수에서 출처는 g 의 행렬식이 가역원이고 불변량이 1 이라는 것을 쓰고, 이 항목은 세 변수의 가역원 계수의 정리를 쓴다."
   - ref: jayyswan-hasse-minkowski-lean
-    loc: "diagonal_hm_ge_four, diagonal_hm_five_le, HasseMinkowski/HighRank.lean:773–927; exists_local_common_value, 299–327"
+    loc: "diagonal_hm_ge_four, diagonal_hm_five_le, HasseMinkowski/HighRank.lean:773–927; exists_local_common_value, 299–327; smallPrimes, 403–409"
     checked: original
-    note: "네 변수의 정리를 가정으로 두고 변수가 넷 이상인 경우를 귀납으로 증명하는 형식 증명이다. 귀납의 짜임이 이 항목과 같다. 출처의 유한집합은 어느 계수든 분자나 분모를 나누는 소수로 이루어진다. 마지막에 줄인 이차형식의 값이 0 인 벡터에서 첫 좌표가 0 인 경우와 아닌 경우를 나누어, 원래의 이차형식의 값이 0 인 벡터를 적는다. 이 항목의 증명 끝의 식과 같다."
+    note: "네 변수의 정리를 가정으로 두고 변수가 넷 이상인 경우를 귀납으로 증명하는 형식 증명이다. 귀납의 짜임이 이 항목과 같다. 출처의 유한집합은 2 와, 나머지 변수의 계수 어느 것이든 분자나 분모를 나누는 소수로 이루어진다. 마지막에 줄인 이차형식의 값이 0 인 벡터에서 첫 좌표가 0 인 경우와 아닌 경우를 나누어, 원래의 이차형식의 값이 0 인 벡터를 적는다. 이 항목의 증명 끝의 식과 같다."
   - ref: schulze-pillot-quadratic-forms
     loc: "6.1절 The local-global-principle of Minkowski and Hasse, Theorem 6.1 의 증명의 n > 4 인 부분, p.74–75"
     checked: original

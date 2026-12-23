@@ -18,6 +18,10 @@ sources:
     loc: "6.1절 The local-global-principle of Minkowski and Hasse, Theorem 6.1 의 증명 가운데 약한 근사 정리의 진술(p.74)과 n > 4 인 단계(p.74–75)"
     checked: original
     note: "출처의 증명은 유한 개의 소수마다 정한 p진수 c_v 에 가까운 유리수 c 를 'weak approximation theorem' 으로 찾고, 충분히 가까우면 c 가 c_v 에 제곱을 곱한 수라는 것을 쓴다. 유한 개의 곳에서 종류를 맞춘 유리수를 찾는다는 점이 (4)와 같다. 출처의 방법은 다른 소수에서 c 의 지수가 어떻게 되는지를 말하지 않고, (3)은 소수 하나만 남는다는 것까지 말한다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "exists_rat_local_squares, HasseMinkowski/HilbertSymbol/Existence.lean:718–821; exists_rat_hilbertSym, 884–1089"
+    checked: original
+    note: "exists_rat_local_squares 는 유한 개의 소수에서 정한 p진수와의 비가 제곱이고 부호도 정한 대로인 유리수가 있다는 진술이다. (4)와 같은 결론이고, 근사 정리로 얻으며 다른 소수에서의 지수는 진술에 없다. exists_rat_hilbertSym 은 힐베르트 기호의 값을 미리 정한 유리수의 존재이고, 증명 끝에서 디리클레 정리로 법 M 의 합동식을 만족하는 큰 소수 하나를 잡는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

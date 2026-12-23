@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "Corollary 2 의 진술은 (1)의 (가)와 (다)가 같다는 것이다. 유리수에서 나타내는 조건을 하세–민코프스키 정리로 실수와 모든 p 진수체에 옮기고, 실수, 홀수인 소수, 2 를 차례로 살핀 다음 오브리와 다벤포트–캐슬스의 정리로 정수에 옮기는 길을 문단 하나로 설명한다. 이 항목의 증명도 같은 길이고, 각 곳의 조건은 앞 항목의 번호로 확인한다. 출처는 이 증명이 본질적으로 L. Aubry 의 것이라고 적는다."
   - ref: schulze-pillot-quadratic-forms
-    loc: "6.3절, Corollary 6.16 의 b) (Theorem of Gauß-Legendre), p.79, 증명 p.80"
+    loc: "6.3절 Representations, Corollary 6.16 의 b) (Theorem of Gauß-Legendre), p.79, 증명 p.80"
     checked: original
     note: "출처는 격자의 동치류가 하나뿐인 종(genus)에 관한 정리의 따름정리로 얻는다. 4 로 나누어떨어지지 않으면 공약수가 없는 세 정수로 쓸 수 있다는 것도 함께 진술한다. 음수를 빼는 조건은 적혀 있지 않고, 이 항목은 0 이상인 정수로 한정해 진술한다."
   - ref: moreno-three-squares

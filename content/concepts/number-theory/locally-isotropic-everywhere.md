@@ -20,7 +20,15 @@ sources:
   - ref: schulze-pillot-quadratic-forms
     loc: "6.1절 The local-global-principle of Minkowski and Hasse, Theorem 6.1 의 가정과 증명의 n = 2, 3 인 부분, p.73–74"
     checked: original
-    note: "출처는 유리수체 대신 수체와 함수체에서 '모든 비자명한 값매김의 완비화에서 등방'이라는 가정을 쓴다. 유리수체에서는 이 항목의 정의가 된다. n = 2 에서 '모든 완비화에서 제곱이면 제곱이다'를 쓰는 것이 (6)의 (ii)와 같다. n = 3 에서는 이차 확대의 노름에 관한 정리를 인용한다."
+    note: "출처는 유리수체 대신 수체와 함수체에서 모든 비자명한 값매김의 완비화에서 등방이라는 가정을 쓴다. 유리수체에서는 이 항목의 정의가 된다. n = 2 에서 모든 완비화에서 제곱이면 제곱이라는 것을 쓰는 것이 (6)의 (ii)와 같다. n = 3 에서는 이차 확대의 노름에 관한 정리를 인용한다."
+  - ref: jayyswan-hasse-minkowski-lean
+    loc: "EverywhereLocallyIsotropic, isotropic_everywhereLocallyIsotropic, HasseMinkowski/Locally.lean:96–105; isotropic_of_rank_one, HasseMinkowski/RankTwo.lean:71–86; isotropic_of_rank_two, 146–205; isotropic_of_rank_three', HasseMinkowski/Legendre.lean:659–665; isotropic_of_radical_ne_bot, HasseMinkowski/Main.lean:46–52"
+    checked: original
+    note: "정의와 (1)의 (i), (6), (4)의 첫 결론의 형식 증명이다. 출처의 정의도 실수와 소수를 나누어 적는다. 두 변수에서는 모든 소수의 지수가 짝수인 0 이상의 유리수가 제곱이라는 것을 쓴다."
+  - ref: aitken-lemmermeyer-hasse
+    loc: "2. Background, Theorem 1–3, Example 1, 2, p.2–3; Exercise 1–4, p.5"
+    checked: original
+    note: "출처는 이차의 동차다항식이 모든 소수 거듭제곱을 법으로 하는 원시해와 0 이 아닌 실수해를 가질 때 locally solvable 이라 부르고, Theorem 3 에서 이것을 p진수의 말로 고친다. Example 2 는 두 변수의 경우를 홀수인 소수마다 제곱인 정수가 제곱이라는 가우스의 정리에서 얻고, Exercise 4 는 세 변수의 경우를 르장드르 정리에서 얻게 한다. (6)의 (ii)와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

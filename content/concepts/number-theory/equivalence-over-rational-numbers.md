@@ -11,17 +11,21 @@ proof: full
 requires: [characteristic-of-a-ring, field, mathematical-induction, prime-number, rational-numbers-field, p-adic-numbers, local-solvability, linear-maps-over-a-field, dimension-over-a-field, quadratic-form-over-a-field, equivalent-quadratic-forms, nondegenerate-quadratic-form, diagonalization-of-quadratic-forms, base-change-of-quadratic-forms, isotropic-quadratic-form, represented-values-and-isotropy, witt-cancellation-theorem, real-quadratic-forms-up-to-equivalence, classification-over-p-adic-numbers, locally-isotropic-everywhere, hasse-minkowski-theorem]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "6.1절 The local-global-principle of Minkowski and Hasse, Theorem 6.2 와 증명, p.75"
+    loc: "6.1절 The local-global-principle of Minkowski and Hasse, Theorem 6.2 와 증명, Corollary 6.4, p.75"
     checked: original
-    note: "출처의 이름은 Weak Minkowski Hasse theorem 이다. 출처는 수체 F 위의 두 비퇴화 이차공간에 대하여, 모든 곳에서 하나가 다른 하나에 등거리로 들어가면 F 위에서도 그렇다는 것을 진술하고, 등거리 동형에 관한 문장을 특별한 경우로 덧붙인다. 이 항목의 (1)은 그 특별한 경우를 유리수체에서 적은 것이다. 공통으로 나타내는 값 하나를 떼어 내고 비트의 정리로 남은 부분을 옮기는 귀납의 길이 같다. 출처는 비트의 연장 정리를 쓰고 이 항목은 소거 정리를 쓴다. 출처의 진술은 비퇴화인 경우이다. 이 항목의 (1)은 퇴화하는 이차형식도 다루고, 그 경우를 (2)로 비퇴화인 경우에 옮긴다."
+    note: "출처의 이름은 Weak Minkowski Hasse theorem 이다. 출처는 수체 F 위의 두 비퇴화 이차공간에 대하여, 모든 곳에서 하나가 다른 하나에 등거리로 들어가면 F 위에서도 그렇다는 것을 진술하고, 등거리 동형에 관한 문장을 특별한 경우로 덧붙인다. 이 항목의 (1)은 그 특별한 경우를 유리수체에서 적은 것이다. 공통으로 나타내는 값 하나를 떼어 내고 비트의 정리로 남은 부분을 옮기는 귀납의 길이 같다. 출처는 비트의 연장 정리를 쓰고 이 항목은 소거 정리를 쓴다. 출처의 진술은 비퇴화인 경우이다. 이 항목의 (1)은 퇴화하는 이차형식도 다루고, 그 경우를 (2)로 비퇴화인 경우에 옮긴다. Corollary 6.4 는 같은 정리를 비트 군에서 모든 곳의 비트 군으로 가는 준동형이 단사라는 말로 적는다."
   - ref: gnilke-et-al-quadratic-form-invariants
     loc: "3절 Invariants for Quadratic forms in dimension n, Remark 22, p.14"
     checked: original
-    note: "출처는 유리수 위의 동치 문제가 실수체와 p진수체의 문제로 바뀐다고 설명하고 이것을 local-global principle 이라 부른다. 증명은 다른 책을 가리킨다."
+    note: "출처는 유리수 위의 동치 문제가 실수체와 p진수체의 문제로 바뀐다고 설명하고, 하세–민코프스키 정리를 흔히 local-global principle 이라 부른다고 적는다. 증명은 다른 책을 가리킨다."
   - ref: gnilke-et-al-quadratic-form-invariants
     loc: "2.1 Classification of quadratic forms over Q in dimension 2, 첫 문단, p.6"
     checked: original
     note: "(1)에서 변수가 하나인 경우의 유리수 쪽 판정이다. 출처는 계수가 a 와 b 인 두 이차형식이 ab 가 제곱일 때에만 닮았다고 적는다. 출처의 낱말 similar 는 이 항목의 동치이다."
+  - ref: gnilke-et-al-quadratic-form-invariants
+    loc: "4.1절 The Bruck-Ryser Theorem, Proposition 28 과 증명, p.16"
+    checked: original
+    note: "첫 벡터의 성분이 모두 1 이고 i 번째 벡터가 1 이 i − 1 개, 그다음 성분이 −i + 1 인 직교기저를 쓴다. 차원이 3 이면 (1, 1, 1), (1, −1, 0), (1, 1, −2) 이고, 예시 '계수 하나를 지우는 걸음: [2, 3, 6]과 [1, 1, 1]' 의 세 벡터와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

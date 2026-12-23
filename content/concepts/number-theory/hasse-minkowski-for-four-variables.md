@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처도 두 변수씩 나누고, 곳마다 양쪽이 함께 나타내는 수 x_v 를 잡고, 그 조건을 힐베르트 기호의 두 등식으로 적은 다음 세 변수의 정리를 두 번 쓴다. 출처는 모든 곳에서 두 등식을 만족하는 유리수 x 를 'Theorem thm:existence'(힐베르트 기호의 값을 미리 정한 유리수의 존재)에서 얻는다. 이 항목은 그 정리 대신 유한 개의 소수에서 종류를 맞춘 정수를 쓰고, 새로운 소수 하나에서의 등식을 곱 공식으로 얻는다. (1)은 그 단계를 따로 적은 것이다."
   - ref: jayyswan-hasse-minkowski-lean
-    loc: "local_splitting, HasseMinkowski/RankFour.lean:89–104; represents_two_of_local_symbol, 194–232; rankFourDiagonalHM, 234–367"
+    loc: "local_splitting, HasseMinkowski/RankFour.lean:89–104; represents_two_of_local_symbol, 194–232; rankFourDiagonalHM, 234–367; exists_rat_hilbertSym, HasseMinkowski/HilbertSymbol/Existence.lean:884–1089"
     checked: original
-    note: "네 변수의 정리의 형식 증명이다. 길은 위 계획서와 같다. local_splitting 은 곳마다 함께 나타내는 값이 있다는 단계이고, represents_two_of_local_symbol 은 두 기호의 등식이 모든 곳에서 성립하면 두 변수의 대각형이 그 유리수를 유리수에서 나타낸다는 단계이다. 뒤의 것이 (1)의 증명의 마지막 문단과 같다."
+    note: "네 변수의 정리의 형식 증명이다. 길은 위 계획서와 같다. local_splitting 은 곳마다 함께 나타내는 값이 있다는 단계이고, represents_two_of_local_symbol 은 두 기호의 등식이 모든 곳에서 성립하면 두 변수의 대각형이 그 유리수를 유리수에서 나타낸다는 단계이다. 뒤의 것이 (1)의 증명의 마지막 문단과 같다. 두 등식을 모든 곳에서 만족하는 유리수는 exists_rat_hilbertSym 에서 얻는다."
   - ref: schulze-pillot-quadratic-forms
     loc: "6.1절 The local-global-principle of Minkowski and Hasse, Theorem 6.1 의 증명의 n = 4 인 부분, p.74"
     checked: original

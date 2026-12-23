@@ -11,7 +11,7 @@ proof: full
 requires: [prime-number, rational-numbers-field, exponent-of-a-prime-in-a-rational-number, archimedean-property, bernoulli-inequality, finite-preimages-lemma, non-archimedean-absolute-value, p-adic-numbers, completeness-of-p-adic-numbers, simultaneous-approximation-in-the-rationals, squares-in-p-adic-numbers, squares-in-2-adic-numbers, diagonalization-of-quadratic-forms, isotropic-quadratic-form, real-quadratic-forms-up-to-equivalence, locally-isotropic-everywhere, prime-with-prescribed-local-classes]
 sources:
   - ref: jayyswan-hasse-minkowski-lean
-    loc: "isSquare_div_of_close_real, isSquare_div_of_close_padic, isSquare_div_of_close_padic_two, HasseMinkowski/HighRank.lean:134–170; wss_pair_close, 363–397; exists_rat_value_close, 574–745"
+    loc: "isSquare_div_of_close_real, isSquare_div_of_close_padic, isSquare_div_of_close_padic_two, HasseMinkowski/HighRank.lean:134–170; exists_rat_close_vec', 329–350; wss_pair_close, 363–395; exists_rat_value_close, 574–745; approximation', HasseMinkowski/RatApproximation.lean:179–324"
     checked: original
     note: "exists_rat_value_close 가 (2)와 같은 진술이다. 출처는 비가 제곱이라는 결론을 소수마다, 그리고 실수에서 적는다. 출처는 좌표가 가까우면 값이 가깝다는 어림(wss_pair_close)을 노름의 삼각부등식으로 하고, 이 항목은 p진 절댓값에서 강한 삼각부등식으로 한다. 출처는 근사 정리를 p진수인 목표에 바로 쓰고, 이 항목은 p진수를 먼저 유리수로 어림한 다음 유리수를 목표로 하는 동시 근사 정리를 쓴다."
   - ref: hasse-principle-blueprint

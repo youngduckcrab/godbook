@@ -11,13 +11,13 @@ proof: full
 requires: [prime-number, congruence-modulo-n, rational-numbers-field, p-adic-numbers, p-adic-integers, squares-in-2-adic-numbers, diagonalization-of-quadratic-forms, hasse-minkowski-theorem, sums-of-three-squares-in-2-adic-numbers, three-square-theorem]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "6.2절, Remark 6.7 의 b), p.76"
+    loc: "6.2절 Lattices over ℤ, Remark 6.7 의 b), p.76"
     checked: original
     note: "출처는 정수 위에서는 국소–대역 원리가 참이 아니라고 하고, 모든 p 진 정수환 위에서 동치이면서 정수 위에서는 동치가 아닌 두 이차형식의 그람 행렬을 예로 든다. 이 항목은 이차형식 둘의 동치가 아니라 방정식 하나의 정수해로 같은 현상을 보이고, 다른 이차형식을 쓴다."
   - ref: clark-euclidean-adc-forms
     loc: "Introduction, p.2–3; 2.3절, Example 2.8, p.10–11"
     checked: original
-    note: "p.3 은 유리수에서 나타내는 정수를 언제나 정수에서도 나타내는 이차형식을 ADC form 이라 부른다. p.11 은 두 좌표가 1/2 인 점에서 값이 1 이지만 정수에서는 1 을 나타내지 않는 이차형식을 든다. (3)의 배경인 세 제곱수의 합 정리는 p.2 의 Corollary 2 이다."
+    note: "p.3 은 유리수에서 나타내는 정수를 언제나 정수에서도 나타내는 이차형식을 ADC form 이라 부른다. p.11 은 두 좌표가 1/2 인 점에서 값이 1 이지만 정수에서는 1 을 나타내지 않는 이차형식 2x² + 2y² 을 든다. 계수가 모두 짝수라 2진 정수에서도 1 을 나타내지 않으므로, 반례 'p진 정수에서 이미 막히는 식과 견주기' 의 식과 같은 종류이다. (3)의 배경인 세 제곱수의 합 정리는 p.2 의 Corollary 2 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

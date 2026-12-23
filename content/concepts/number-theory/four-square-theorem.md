@@ -11,11 +11,11 @@ proof: full
 requires: [prime-power-divisors, rational-numbers-field, matrix-over-a-ring, matrix-product-over-a-ring, invertible-matrix-over-a-field, three-square-theorem]
 sources:
   - ref: clark-euclidean-adc-forms
-    loc: "Introduction, 각주 1, p.2"
+    loc: "Introduction, 각주 1, p.2; 2.3절 Example 2.3, p.9; Example 2.8, p.10–11"
     checked: original
-    note: "출처는 네 제곱수의 정리를 세 제곱수의 정리와 오일러의 네 제곱수 등식에서 쉽게 끌어낼 수 있다고만 적는다. 이 항목의 (1)과 (2)는 세 제곱수의 합 정리만 쓰고, 등식 (3)은 쓰지 않는다. 출처 2.3절의 Example 2.8(p.10–11)은 x₁² + x₂² + x₃² + x₄² 에도 오브리의 논법을 고친 Weil 의 증명이 통한다고 적는데, 확인 질문 '네 유리수의 제곱의 합인 정수는 네 정수의 제곱의 합입니까?'의 답과 같은 내용이다."
+    note: "출처는 네 제곱수의 정리를 세 제곱수의 정리와 오일러의 네 제곱수 등식에서 쉽게 끌어낼 수 있다고만 적는다. 이 항목의 (1)과 (2)는 세 제곱수의 합 정리만 쓰고, 등식 (3)은 쓰지 않는다. 출처 2.3절의 Example 2.8(p.10–11)은 x₁² + x₂² + x₃² + x₄² 에도 오브리의 논법을 고친 Weil 의 증명이 통한다고 적는데, 확인 질문 '네 유리수의 제곱의 합인 정수는 네 정수의 제곱의 합입니까?'의 답과 같은 내용이다. Example 2.3(p.9)은 양의 정수를 모두 나타내는 양의 정부호 이차형식이면 유리수에서 나타내는 정수를 정수에서도 나타낸다고 하는데, 그 답이 쓰는 논법이다."
   - ref: schulze-pillot-quadratic-forms
-    loc: "6.3절, Corollary 6.16 의 c) (Theorem of Lagrange), p.80"
+    loc: "6.3절 Representations, Corollary 6.16 의 c) (Theorem of Lagrange), p.80"
     checked: original
     note: "출처는 양의 정수로 진술하고, 공약수가 없는 네 정수로 쓸 수 있는 것은 정확히 8 로 나누어떨어지지 않을 때라는 것도 함께 진술한다. 증명은 격자의 동치류가 하나뿐인 종(genus)에 관한 정리를 쓴다."
   - ref: mathlib4-quadratic-forms
@@ -26,6 +26,14 @@ sources:
     loc: "1. Introduction, p.1"
     checked: original
     note: "라그랑주의 정리의 연도 1772 의 근거이다. 출처는 모든 자연수가 세 개 이하의 삼각수의 합이라는 가우스의 정리에서 라그랑주의 정리가 나온다고 적는다."
+  - ref: krishnaswami-sachdev-quaternions
+    loc: "1절 Introduction, 식 (8)과 그 앞뒤의 문단, p.4"
+    checked: original
+    note: "(3)의 (ii)의 등식을 두 사원수의 곱의 노름이 노름의 곱이라는 식으로 적는다. 오일러가 1749년에 이 등식을 찾았다는 것도 거기에 있다."
+  - ref: eastwood-moore-four-squares
+    loc: "1. Introduction, p.2"
+    checked: original
+    note: "(1)의 진술이다. 출처는 라그랑주가 증명한 해를 1770년으로 적는다. 출처의 증명은 홀수인 경우로 줄인 다음 네 제곱수로 쓰는 방법의 수를 세는 야코비의 공식을 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

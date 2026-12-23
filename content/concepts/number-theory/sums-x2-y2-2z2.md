@@ -11,13 +11,17 @@ proof: full
 requires: [even-and-odd, prime-power-divisors, rational-numbers-field, davenport-cassels-lemma, three-square-theorem]
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "6.3절, Remark 6.17, p.80"
+    loc: "6.3절 Representations, Remark 6.17, p.80"
     checked: original
-    note: "출처는 세 제곱수의 합 정리와 비슷한 결과를 x² + 2y² 과 x² + y² + 2z² 꼴에서도 얻을 수 있다고만 적고, 조건도 증명도 적지 않는다. (2)의 조건과 이 항목의 증명은 이 사이트가 세 제곱수의 합 정리에서 끌어낸 것이다."
+    note: "출처는 세 제곱수의 합 정리와 비슷한 결과를 x² + 2y² 과 x² + y² + 2z² 꼴에서도 얻을 수 있다고만 적고, 조건도 증명도 적지 않는다. 이 항목은 (2)의 조건을 적고 세 제곱수의 합 정리에서 끌어낸다."
   - ref: clark-euclidean-adc-forms
-    loc: "2.3절, Theorem 8 뒤의 Example 2.8, p.10–11"
+    loc: "2.2절 Example 2.2, p.9; 2.3절, Theorem 8 뒤의 Example 2.8, p.10–11"
     checked: original
-    note: "출처는 다벤포트–캐슬스의 논법의 가정이 경계에서 깨지는 이차형식을 다루며, 그 논법을 고친 Weil 의 증명이 x₁² + x₂² + 2x₃² 에도 통한다고 적는다. (1)의 (가)와 (나)가 같다는 내용이다. 반례 '다벤포트–캐슬스 보조정리를 바로 쓰기' 가 가정이 깨지는 점을 보인다."
+    note: "출처는 다벤포트–캐슬스의 논법의 가정이 경계에서 깨지는 이차형식을 다루며, 그 논법을 고친 Weil 의 증명이 x₁² + x₂² + 2x₃² 에도 통한다고 적는다. (1)의 (가)와 (나)가 같다는 내용이다. 반례 '다벤포트–캐슬스 보조정리를 바로 쓰기' 가 가정이 깨지는 점을 보인다. Example 2.2 의 식에 계수 1, 1, 2 를 넣으면 그 반례의 값 1 이 나온다."
+  - ref: mathlib4-quadratic-forms
+    loc: "Int.sq_add_sq_of_two_mul_sq_add_sq, Mathlib/NumberTheory/SumFourSquares.lean:44–53"
+    checked: original
+    note: "2m = x² + y² 이면 m 이 (x − y)/2 와 (x + y)/2 의 제곱의 합이라는 보조정리이다. (1)에서 2n 의 표현을 n 의 표현으로 되돌리는 걸음과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
