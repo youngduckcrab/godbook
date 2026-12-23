@@ -5,7 +5,7 @@ summary: 허수부가 양수인 복소수 전체의 집합 위에서, 정수 행
 level: undergrad
 order: 43
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, abstract-algebra, group-actions-and-sylow, group-theory-2, riemann-integral, lebesgue-integration, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, complex-analysis-2, polynomials-fields-and-galois, complex-linear-algebra, combinatorics-and-graphs, discrete-probability, analytic-number-theory-intro, number-theory-3, fourier-series, prime-number-theorem, matrix-groups-and-lie-algebras, fourier-transform-and-zeta, free-groups-and-covering-spaces]
+requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, abstract-algebra, group-actions-and-sylow, group-theory-2, riemann-integral, lebesgue-integration, series-and-power-series, complex-numbers, complex-analysis, complex-analysis-2, polynomials-fields-and-galois, complex-linear-algebra, combinatorics-and-graphs, discrete-probability, analytic-number-theory-intro, number-theory-3, fourier-series, prime-number-theorem, matrix-groups-and-lie-algebras, fourier-transform-and-zeta, free-groups-and-covering-spaces]
 status: in-progress
 planned_units: []
 ---
