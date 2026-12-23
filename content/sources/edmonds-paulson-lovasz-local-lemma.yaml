@@ -1,0 +1,11 @@
+type: paper
+authors: [Chelsea Edmonds, Lawrence C. Paulson]
+title: "Formal Probabilistic Methods for Combinatorial Structures using the Lovász Local Lemma"
+edition: "arXiv v2 (2024-01-08)"
+year: 2024
+url: https://arxiv.org/abs/2310.00513
+arxiv: "2310.00513"
+doi: 10.1145/3636501.3636946
+access: open
+license: CC BY 4.0
+note: "PDF 15쪽, 두 단 조판. 쪽은 PDF 쪽으로 적는다. 합집합 한계(Theorem 4.1, p. 7), 서로 독립인 사건의 한계(Theorem 4.2, p. 7), 국소 보조정리(Theorem 5.1, p. 7), 초그래프의 두 색칠(Property B, Definition 6.1, p. 10)을 다룬다."

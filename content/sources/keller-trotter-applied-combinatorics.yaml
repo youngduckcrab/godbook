@@ -1,0 +1,9 @@
+type: book
+authors: [Mitchel T. Keller, William T. Trotter]
+title: Applied Combinatorics
+edition: "2017.3 Edition — 저자의 공개 저장소의 PreTeXt 원본(커밋 f3db6a1f4d03220372a121b2f432eb624b7e2479, 2026-12-23 에 받음)"
+year: 2025
+url: https://github.com/mitchkeller/applied-combinatorics
+access: open
+license: CC BY-SA 4.0
+note: "원본에는 쪽 번호가 없으므로 위치는 '절 제목, source/<파일>.ptx:<줄>' 로 적는다(예: Small Ramsey Numbers, source/s_ramsey_small.ptx:1–117). 이 저장소 판에는 'Kitchen Sink' 장의 새 절들(s_kitchensink_*.ptx)이 있다. 로바스 국소 보조정리의 증명은 이 절에 있고, 초그래프 램지 정리와 판데르바르던 정리는 진술만 있다."

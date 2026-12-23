@@ -1,0 +1,9 @@
+type: web
+authors: [Lars Noschinski, Lars Hupel, Nils Lauermann, Lawrence C. Paulson, Katharina Kreuzer, Manuel Eberl, Chelsea Edmonds]
+title: "Archive of Formal Proofs — Girth_Chromatic, Random_Graph_Subgraph_Threshold, Turans_Graph_Theorem, Ramsey_Bounds, Van_der_Waerden, Lovasz_Local"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-afp-devel 의 Isabelle 원본 (커밋 3ef660024a0d0e7b88304166a401e81b25c5ffca, 2026-12-23 에 받음)"
+year: 2026
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: BSD (거울 저장소의 metadata/entries/<항목>.toml 의 license 표시)
+note: "형식 증명 항목 여섯이다. 항목과 저자, 처음 실린 해: Girth_Chromatic(Noschinski, 2012), Random_Graph_Subgraph_Threshold(Hupel, 2014), Turans_Graph_Theorem(Lauermann, 2022), Ramsey_Bounds(Paulson, 2024), Van_der_Waerden(Kreuzer, Eberl, 2021), Lovasz_Local(Edmonds, 2023). 쪽 번호가 없으므로 위치는 'thys/<항목>/<파일>.thy:<줄>' 로 적는다. 진술과 증명의 길을 가리키는 데만 쓴다. sha256: Girth_Chromatic.thy e1a37966b681d9c3d7ea78fb652c77eed5c2ea708767ca603231240a8ac0b335, Subgraph_Threshold.thy 694e4f25ef30914c896e67eec0f9deffa5fa74f6b85fd23a28614b5fc287f387, Turan.thy eea16389479f117a94d798c29629b0f6130b7756d880879ff4098aac0b7433b2, Ramsey_Bounds.thy 223e5d7850f9a171dd71ce781df861fab107cd69c4cdb233444f706c9ed7c88b, Van_der_Waerden.thy 0afad6fde9e5e83b0ab93d0c65f4b3e2f311fd18453251bc801697f9d6907542, Lovasz_Local_Lemma.thy 226d30930cf11a13c0ab13dcb0c83775bc2ae46a190bcadb879b3b93fb9544e2."
