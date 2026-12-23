@@ -9,7 +9,6 @@ requires: [language-of-math, number-theory-intro, number-theory-2, number-theory
 status: in-progress
 planned_units:
   - 나타내는 값과 소거
-  - 힐베르트 기호
   - ℚ_p 위의 이차형식
   - 하세–민코프스키 정리
   - ℚ 위의 동치
