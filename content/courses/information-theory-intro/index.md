@@ -5,10 +5,9 @@ summary: 유한집합 위의 확률분포가 얼마나 흩어져 있는지를 �
 level: undergrad
 order: 44
 track: 해석
-requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, riemann-integral, series-and-power-series, improper-integrals, multivariable-analysis, number-theory-3, combinatorics-and-graphs, discrete-probability, convexity-and-linear-programming, mathematical-logic-intro, coding-theory, abstract-algebra, polynomials-fields-and-galois, markov-chains]
+requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, series-and-power-series, improper-integrals, multivariable-analysis, number-theory-3, combinatorics-and-graphs, discrete-probability, convexity-and-linear-programming, mathematical-logic-intro, coding-theory, abstract-algebra, polynomials-fields-and-galois, markov-chains]
 status: in-progress
 planned_units:
-  - 채널과 용량
   - 채널 부호화 정리
   - 유형의 방법
 ---
