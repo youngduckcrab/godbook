@@ -6,7 +6,7 @@ level: undergrad
 order: 51
 track: 해석
 requires: [language-of-math, number-theory-intro, linear-algebra, linear-algebra-2, linear-algebra-3, analysis-intro, topology-intro, topology-2, riemann-integral, metric-spaces-and-completeness, series-and-power-series, abstract-algebra, polynomials-fields-and-galois, complex-numbers, complex-analysis, complex-analysis-2, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, fourier-series, lebesgue-integration, homotopy-and-fundamental-group, free-groups-and-covering-spaces, prime-number-theorem, stirling-and-de-moivre-laplace, simplicial-homology-2, plane-algebraic-curves, transcendental-numbers, hilbert-spaces-intro, fourier-transform-and-zeta, modular-forms-intro, differential-geometry-of-curves, differential-geometry-of-surfaces, set-theory-size-order-choice, combinatorics-and-graphs, improper-integrals, field-theory-2, analytic-number-theory-intro, ramsey-and-probabilistic-method, complex-linear-algebra, modules-over-euclidean-domains, matrix-groups-and-lie-algebras]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
