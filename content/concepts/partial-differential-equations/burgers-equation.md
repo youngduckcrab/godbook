@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, in
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Conservation Laws and Shock Waves 장, Discontinuous Solutions 절, shock_waves.tex:66–158"
+    loc: "Shock Waves 장, Discontinuous Solutions 절, shock_waves.tex:66–158; Existence, Uniqueness and Asymptotic Behaviour of Solutions 절, shock_waves.tex:539–540, 1413–1426"
     checked: original
-    note: "출처는 g : ℝ → ℝ 가 연속인 방정식 ∂u/∂y + g(u)∂u/∂x = 0 을 다루고 g(u) = u 일 때를 Burgers' equation 이라 부른다(71–77행). 특성방정식을 풀어 음함수 꼴 u = h(x − g(u)y) 를 얻고(79–102행), u 가 직선 x = g(h(s))y + s 위에서 값 h(s) 로 일정하다고 적는다(104–112행). g(h(s₁)) > g(h(s₂)), s₁ < s₂ 이면 두 직선이 만나는 점의 좌표를 적고 거기서 u 가 불연속이 된다고 한다(127–141행). g(u) = u 이면 그 시각은 이 항목의 (5)의 t* 이다. 이 항목은 y 를 t, h 를 f, s 를 ξ 로 쓴다. 출처의 이 대목은 음함수 꼴에서 멈추고, 시각 T 까지 고전적 해가 있을 조건은 적지 않는다. 이 항목의 (4)가 그 조건이다."
+    note: "출처는 g : ℝ → ℝ 가 연속인 방정식 ∂u/∂y + g(u)∂u/∂x = 0 을 다루고 g(u) = u 일 때를 Burgers' equation 이라 부른다(71–77행). 특성방정식을 풀어 음함수 꼴 u = h(x − g(u)y) 를 얻고(79–102행), u 가 직선 x = g(h(s))y + s 위에서 값 h(s) 로 일정하다고 적는다(104–112행). g(h(s₁)) > g(h(s₂)), s₁ < s₂ 이면 두 직선이 만나는 점의 좌표를 적고 거기서 u 가 불연속이 된다고 한다(127–141행). g(u) = u 이면 그 시각은 이 항목의 (5)의 t* 이다. 이 항목은 y 를 t, h 를 f, s 를 ξ 로 쓴다. 이어서 g∘h 가 감소함수이면 해가 곡선을 따라 불연속이어서 고전적 해가 없고, h 가 해석적이어도 그렇다고 적는다. 539–540행은 g∘h 가 증가하면 고전적 해가 있다고 적는다. 이 항목의 (4)는 해가 어느 시각까지 있는지를 f' 의 하한으로 적은 것이다. 1413–1426행은 음함수 꼴을 x 로 미분해 ∂u/∂x = h'(x − g(u)y)/(1 + y g'(u)h'(x − g(u)y)) 를 얻는다. g(u) = u 이면 (3)의 (ii)의 식이다."
   - ref: lebl-diffyqs
     loc: "0.3절 Classification of differential equations (p.18); 1.9절 First-order linear PDEs 의 맺음말 (p.77)"
     checked: original

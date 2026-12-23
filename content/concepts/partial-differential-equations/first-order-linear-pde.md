@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 a(x, t)u_x + b(x, t)u_t + c(x, t)u = g(x, t) 를 다루고, dx/ds = a, dt/ds = b 인 곡선 위에서 du/ds + cu = g 가 된다고 계산한 뒤 이것을 적분인자로 푼다(p.74). 이 항목은 u_t 의 계수를 1 로 하고 곡선의 매개변수를 t 로 쓴다. 출처는 u_t 의 계수가 0 이 되면 곤란해진다며 해가 없는 예 u_x + u = 0, u(x, 0) = sin(x) 를 들고(p.76), a 와 b 가 상수나 일차함수가 아니면 특성좌표의 식을 구하지 못할 수도 있다고 적는다(p.77). 이 항목의 (3)은 a 가 x 에 대하여 일차인 경우이다. Example 1.9.3 은 xu_x + u_t + 2u = 0 이고, 이 항목의 (3)에서 p = 1, q = 0, b 가 값이 −2 인 상수함수인 경우이다. Exercise 1.9.102 의 u_x + u_t + tu = 0 은 p = 0, q = 1, b(t) = −t 인 경우이다."
   - ref: dionne-partial-differential-equations
-    loc: "Method of Characteristics 장, Quasi-Linear First Order Partial Differential Equations 절, characteristics.tex:5–37 (방정식과 초기값 문제), 122–211 (정리와 증명), 383–437 (예)"
+    loc: "Method of Characteristics 장, Quasi-Linear First Order Partial Differential Equations 절, characteristics.tex:5–37 (방정식과 초기값 문제), 122–261 (정리와 증명), 383–425 (예)"
     checked: original
-    note: "출처는 더 일반적인 준선형 방정식 a(x, y, u)u_x + b(x, y, u)u_y = c(x, y, u) 를 다루고, a 와 b 가 u 와 무관하고 c 가 u 의 일차식이면 linear 라 부른다. 특성방정식의 해들로 만든 곡면이 적분곡면이라는 정리의 증명은 Inverse Mapping Theorem 으로 (t, s) 를 점 가까이에서 (x, y) 의 함수로 적는다. 특성곡선의 족 전체에서 (t, s) 를 (x, y) 가 하나로 정하는지는 그 증명이 따로 말하지 않는다. 이 항목의 (3)은 이 정리를 쓰지 않고 h 의 식으로 직접 증명한다. 383–437행의 예 xu_x + u_y = u, u(x, 0) = ln(x) 와 u_x + u_y = u, u(x, 0) = cos(x) 는 b 가 상수함수인 경우이다."
+    note: "출처는 더 일반적인 준선형 방정식 a(x, y, u)u_x + b(x, y, u)u_y = c(x, y, u) 를 다루고, a 와 b 가 u 와 무관하고 c 가 u 의 일차식이면 linear 라 부른다. 특성방정식의 해들로 만든 곡면이 적분곡면이라는 정리의 증명은 Inverse Mapping Theorem 으로 (t, s) 를 점 가까이에서 (x, y) 의 함수로 적는다. 특성곡선의 족 전체에서 (t, s) 를 (x, y) 가 하나로 정하는지는 그 증명이 따로 말하지 않는다. 이 항목의 (3)은 이 정리를 쓰지 않고 h 의 식으로 직접 증명한다. 383–425행의 두 예 xu_x + u_y = u, u(x, 0) = ln(x) 와 u_x + u_y = u, u(x, 0) = cos(x) 는 b 가 상수함수인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

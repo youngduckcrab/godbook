@@ -13,11 +13,11 @@ sources:
   - ref: lebl-diffyqs
     loc: "4.6절 PDEs, separation of variables, and the heat equation, 4.6.2 소절 Separation of variables (p.233–235), 4.6.3 소절 Insulated ends (p.238–239)"
     checked: original
-    note: "길이 L 과 계수 k 에서 X(x)T(t) 를 넣고 변수를 나누어 X″ + λX = 0, T′ + λkT = 0 을 얻으며, 끝값이 0 이면 n ≥ 1 의 사인, 끝에서 u_x = 0 이면 n ≥ 0 의 코사인을 고른다. 이 항목의 (1)–(3)이 같은 계산이다. 출처는 T(t)와 X(x)로 나눈 등식에서 상수 −λ 를 얻고, 이 항목은 0 이 되는 점이 있어도 되게 X 와 Θ 가 0 이 아닌 점을 하나씩 잡아 λ 를 정한다. 고윳값과 고유함수는 출처의 앞 절에서 구한 것을 쓴다."
+    note: "길이 L 과 계수 k 에서 X(x)T(t) 를 넣고 변수를 나누어 X″ + λX = 0, T′ + λkT = 0 을 얻으며, 끝값이 0 이면 n ≥ 1 의 사인, 끝에서 u_x = 0 이면 n ≥ 0 의 코사인을 고른다. 이 항목의 (1)–(3)이 같은 계산이다. 출처는 T(t)와 X(x)로 나눈 등식에서 상수 −λ 를 얻고, 이 항목은 0 이 되는 점이 있어도 되게 X 와 Θ 가 0 이 아닌 점을 하나씩 잡아 λ 를 정한다. 고윳값과 고유함수는 출처의 앞 절에서 구한 것을 쓴다. p.235 의 building-block solutions 는 확인 질문 '계수가 k 인 방정식과 길이가 ℓ 인 구간에서는 어떤 함수가 되는가?'의 함수이다. p.239 는 n = 0 일 때 T₀ 이 상수여서 u₀ = 1 을 얻는다. 확인 질문 '끝값이 0 인 해에는 n = 0 이 없고 기울기가 0 인 해에는 있는 까닭은 무엇인가?'의 상수함수가 이것이다."
   - ref: trench-differential-equations-bvp
-    loc: "12.1절 The Heat Equation, book/chapters/12/12.1.tex:51–107"
+    loc: "12.1절 The Heat Equation, book/chapters/12/12.1.tex:52–109, 496 (Exercise 12.1.1)"
     checked: original
-    note: "길이 L, 계수 a² 에서 v = X(x)T(t) 를 넣어 X″ + λX = 0, T′ = −a²λT 를 얻고 λ 를 separation constant 라 부른다. 끝값 0 의 경계값 문제의 고윳값 n²π²/L² 은 앞 장의 정리에서 가져온다. 노이만 조건에 대한 같은 계산은 연습문제 12.1.1 로 남긴다."
+    note: "길이 L, 계수 a² 에서 v = X(x)T(t) 를 넣어 X″ + λX = 0, T′ = −a²λT 를 얻고 λ 를 separation constant 라 부른다. 끝값 0 의 경계값 문제의 고윳값 n²π²/L² 은 앞 장의 정리에서 가져온다. 노이만 조건에 대한 같은 계산은 연습문제 12.1.1 로 남긴다. 106–109행의 v_n 은 확인 질문 '계수가 k 인 방정식과 길이가 ℓ 인 구간에서는 어떤 함수가 되는가?'의 함수에서 k = a², ℓ = L 인 것이다."
   - ref: dionne-partial-differential-equations
     loc: "Heat Equation 장, Separation of Variables 절, Cartesian Coordinates 소절, heat.tex:1080–1186, heat.tex:1509–1524 (Remark)"
     checked: original

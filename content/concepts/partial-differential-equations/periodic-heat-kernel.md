@@ -11,9 +11,9 @@ requires: [euclidean-metric-on-rn, heat-kernel, initial-value-problem-for-the-he
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "2장 Fourier series: summability in norm 의 Example 2.5 와 식 (2.10), (2.11) (p.18), Connection to PDEs, 2 (p.23); 23장 Poisson summation 의 Example 23.7 과 식 (23.4) (pp.139–140)"
+    loc: "2장 Fourier series: summability in norm 의 Example 2.5 와 식 (2.10), (2.11) (p.18), 그 뒤의 설명 (p.20), Connection to PDEs, 2 (p.23); 23장 Poisson summation 의 Example 23.7 과 식 (23.4) (pp.139–140)"
     checked: original
-    note: "Example 2.5 는 원 위의 가우스 핵을 G_s(t) = Σe^{−j²s}e^{ijt} 와 가우스 함수를 2π 씩 옮긴 합의 두 꼴로 적는다. 합성곱에 1/(2π)를 붙이는 약속을 쓰므로 G_s 는 이 항목의 주기적 열핵의 2π 배이다. 두 꼴이 같다는 것은 Example 23.7 이 푸아송 합 공식으로 보인다. p.23 은 원 위의 f 와 G_s 의 합성곱이 열방정식을 푼다고 적는다. (3)의 적분의 식이 그것이고, 이 항목은 그것이 실수 전체에서 만든 해와 같다는 것을 함께 적는다. pp.139–140 은 식 (23.4)에서 세타 함수의 함수 방정식을 얻는다. (1)에서 x = 0 으로 두면 그 식이다."
+    note: "Example 2.5 는 원 위의 가우스 핵을 G_s(t) = Σe^{−j²s}e^{ijt} 와 가우스 함수를 2π 씩 옮긴 합의 두 꼴로 적는다. 합성곱에 1/(2π)를 붙이는 약속을 쓰므로 G_s 는 이 항목의 주기적 열핵의 2π 배이다. p.20 은 G_s ≥ 0 을 둘째 꼴에서 읽고, 원점에서 떨어진 곳에서 G_s 가 s → 0 일 때 0 으로 간다는 것도 둘째 꼴로 어림한다. (2)의 (i)의 양수라는 것과 확인 질문 '(2)의 h_t > 0 을 코사인 급수만 보고 알 수 있는가?'의 답이 같은 이야기이다. 두 꼴이 같다는 것은 Example 23.7 이 푸아송 합 공식으로 보인다. p.23 은 원 위의 f 와 G_s 의 합성곱이 열방정식을 푼다고 적는다. (3)의 적분의 식이 그것이고, 이 항목은 그것이 실수 전체에서 만든 해와 같다는 것을 함께 적는다. pp.139–140 은 식 (23.4)에서 세타 함수의 함수 방정식을 얻는다. (1)에서 x = 0 으로 두면 그 식이다."
   - ref: lebl-diffyqs
     loc: "4.6절 PDEs, separation of variables, and the heat equation 의 Exercise 4.6.10 (p.242)"
     checked: original

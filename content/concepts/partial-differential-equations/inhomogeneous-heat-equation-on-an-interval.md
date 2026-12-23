@@ -13,11 +13,15 @@ sources:
   - ref: trench-differential-equations-bvp
     loc: "12.1절 The Heat Equation, Nonhomogeneous Problems 문단, book/chapters/12/12.1.tex:348–434 (Example 12.1.5 포함), 627–641 (Exercise 12.1.47), 645–659 (Exercises 12.1.48–12.1.53)"
     checked: original
-    note: "열원 h(x) 가 시간에 따라 변하지 않고 두 끝의 온도가 정해진 문제에서, a²q″ + h = 0 이고 끝값이 같은 q 를 빼 동차 문제로 바꾼다. h 를 두 번 적분하고 적분 상수를 골라 q 를 구한다. (2)가 a = 1 이고 두 끝의 온도가 0 인 경우이고, q 를 적분 식으로 적는다. Exercise 12.1.47 의 (a)는 그런 q 가 언제나 있음을 보이라고 한다. 예시 '고르게 데우는 막대'의 열원은 상수이고, Example 12.1.5 와 Exercise 12.1.49 의 열원도 상수 −2 이다."
+    note: "열원 h(x) 가 시간에 따라 변하지 않고 두 끝의 온도가 정해진 문제에서, a²q″ + h = 0 이고 끝값이 같은 q 를 빼 동차 문제로 바꾼다. h 를 두 번 적분하고 적분 상수를 골라 q 를 구한다. (2)가 a = 1 이고 두 끝의 온도가 0 인 경우이고, q 를 적분 식으로 적는다. Exercise 12.1.47 의 (a)는 그런 q 가 언제나 있음을 보이라고 한다. 예시 '고르게 데우는 막대'의 열원은 상수이고, Example 12.1.5 와 Exercise 12.1.49 의 열원도 상수 −2 이다. 두 끝의 온도 u₀, u_L 까지 q 에 맡기는 것은 확인 질문 '두 끝의 온도가 0 이 아닌 수로 정해져 있으면 어떻게 하는가?'의 방법을 함께 쓴 것이다."
   - ref: dionne-partial-differential-equations
     loc: "Heat Equation 장, Separation of Variables 절, Cartesian Coordinates 소절, heat.tex:1629–1756"
     checked: original
     note: "끝의 온도가 시간에 따라 변하는 예 하나를 비동차 문제로 바꾸고, 해를 Σ T_n(t) sin(nπx/L) 꼴로 두어 T_n 의 1계 선형 방정식을 푼다. (3)의 방법이 이것과 같다. 그 예의 오른쪽 변 2(x − L)t/L 은 t > 0 이면 x = 0 에서 0 이 아니므로 (3)의 가정을 만족하지 않는다. 예에서는 급수를 항마다 미분해 방정식에 넣는다. 이 항목은 (3)의 가정 아래에서 항별 편미분을 증명한다."
+  - ref: lebl-diffyqs
+    loc: "4.6절 PDEs, separation of variables, and the heat equation, 4.6.4 소절 Exercises, Exercises 4.6.6, 4.6.7 (p.241); 4.9절 Steady-state temperature and the Laplacian (p.258)"
+    checked: original
+    note: "Exercise 4.6.6 은 두 끝의 온도가 0 과 100 인 막대의 문제에서 해 100x 를 빼고 중첩의 원리를 쓰라고 한다. 확인 질문 '두 끝의 온도가 0 이 아닌 수로 정해져 있으면 어떻게 하는가?'의 방법이다. Exercise 4.6.7 과 p.258 은 시간에 따라 변하지 않는 해를 steady-state 온도라 부르고, 열원이 없으면 두 끝값을 잇는 일차함수라고 적는다. (2)의 정상상태는 열원이 있고 두 끝이 0 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

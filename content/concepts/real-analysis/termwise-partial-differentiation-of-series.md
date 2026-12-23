@@ -11,9 +11,9 @@ requires: [mathematical-induction, absolute-value, order-properties-of-reals, fa
 proof: full
 sources:
   - ref: trench-differential-equations-bvp
-    loc: "The Heat Equation 절, Theorem 12.1.2 와 그 앞뒤 문단, book/chapters/12/12.1.tex:154–186; Exercise 12.1.54, book/chapters/12/12.1.tex:661–719; Laplace's Equation in Rectangular Coordinates 절, Example 12.3.9 와 풀이, book/chapters/12/12.3.tex:599–632"
+    loc: "The Heat Equation 절, Theorem 12.1.2 와 그 앞뒤 문단, book/chapters/12/12.1.tex:155–186; Exercise 12.1.54, book/chapters/12/12.1.tex:661–708; Laplace's Equation in Rectangular Coordinates 절, Example 12.3.9 와 풀이, book/chapters/12/12.3.tex:599–632"
     checked: original
-    note: "출처의 정리는 한 변수 함수의 급수에 대한 것이다. 수렴하는 급수의 각 항의 도함수가 닫힌구간에서 연속이고 수렴하는 급수의 항 Mₙ 으로 눌리면 항마다 미분할 수 있다고 진술하고, 증명은 적지 않는다('We omit the proof'). 출처는 이 정리를 열방정식의 급수해에 x 로 두 번, t 로 한 번 쓴다. Exercise 12.1.54 는 t₀ > 0 을 정하고 t > t₀ 에서 미분한 뒤 t₀ 이 아무 양수여도 된다는 것으로 모든 t > 0 을 얻게 한다. 이 항목의 '국소적으로 지배된다'는 그 논법을 정의로 옮긴 것이고, (1)이 그 꼴의 판정이다. Example 12.3.9 는 폭이 a 인 반무한 띠에서 급수 Σbₙe^{−nπy/a}sin(nπx/a) 를 유계인 formal solution 으로 정한다. 예시 '위 반평면의 조화함수로 된 급수'는 a = π 이고 모든 bₙ 이 1 인 이 꼴의 급수이다."
+    note: "출처의 정리는 한 변수 함수의 급수에 대한 것이다. 수렴하는 급수의 각 항의 도함수가 닫힌구간에서 연속이고 수렴하는 급수의 항 Mₙ 으로 눌리면 항마다 미분할 수 있다고 진술하고, 증명은 적지 않는다('We omit the proof'). 출처는 이 정리를 열방정식의 급수해에 x 로 두 번, t 로 한 번 쓴다. Exercise 12.1.54 는 t₀ > 0 을 정하고 t > t₀ 에서 미분한 뒤 t₀ 이 아무 양수여도 된다는 것으로 모든 t > 0 을 얻게 한다. 같은 연습문제는 끝에서 이 논법을 되풀이하면 t > 0 에서 x 와 t 로 몇 번이든 항마다 미분할 수 있다고 적는다. (5)가 말하는 여러 번의 미분과 같은 이야기이다. 이 항목의 '국소적으로 지배된다'는 그 논법을 정의로 옮긴 것이고, (1)이 그 꼴의 판정이다. Example 12.3.9 는 폭이 a 인 반무한 띠에서 급수 Σbₙe^{−nπy/a}sin(nπx/a) 를 유계인 formal solution 으로 정한다. 예시 '위 반평면의 조화함수로 된 급수'는 a = π 이고 모든 bₙ 이 1 인 이 꼴의 급수이다."
   - ref: mathlib4-harmonic-functions
     loc: "hasFDerivAt_tsum, SmoothSeries.lean:122; contDiff_tsum, SmoothSeries.lean:225; contDiff_tsum_of_eventually, SmoothSeries.lean:251"
     checked: original

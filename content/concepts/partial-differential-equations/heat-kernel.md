@@ -13,7 +13,7 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Heat Equation 장, One Dimensional Heat (Diffusion) Equation 소절 (heat.tex:46–243); Higher Dimensional Heat Equation 소절의 열핵 (heat.tex:361–398), 첫 Theorem 의 증명의 (iii) 첫머리 (heat.tex:465–474)"
     checked: original
-    note: "출처는 처음 온도가 x > 0 에서 1, x < 0 에서 0 인 문제를 닮음꼴의 해 q(x/(2c√t))로 먼저 풀고, 그것을 x 로 미분해 핵 K(x, t) = (2c√(πt))^{−1}exp(−x²/(4c²t))를 얻는다. c = 1 이면 이 항목의 열핵이다. 이 항목은 이미 있는 가우스 핵에서 출발해 해라는 것을 미분으로 확인한다. 이름 'heat kernel', 'Gaussian kernel', 'Gauss-Weierstrass kernel' 은 394–398행에 있고, 거기서는 t ≤ 0 에서 값을 0 으로 둔다. 적분이 1 이라는 것과 K_t(x) = t^{−n/2}K_1(t^{−1/2}x)는 466–474행에 있다. 뒤의 식은 (5)에서 λ = t^{−1/2} 로 둔 것이다. 74–77행은 해를 (√a x, at)에서 읽은 것도 해라고 적는다."
+    note: "출처는 처음 온도가 x > 0 에서 1, x < 0 에서 0 인 문제를 닮음꼴의 해 q(x/(2c√t))로 먼저 풀고, 그것을 x 로 미분해 핵 K(x, t) = (2c√(πt))^{−1}exp(−x²/(4c²t))를 얻는다. c = 1 이면 이 항목의 열핵이다. 이 항목은 이미 있는 가우스 핵에서 출발해 해라는 것을 미분으로 확인한다. 이름 'heat kernel', 'Gaussian kernel', 'Gauss-Weierstrass kernel' 은 394–398행에 있고, 거기서는 t ≤ 0 에서 값을 0 으로 둔다. 적분이 1 이라는 것과 K_t(x) = t^{−n/2}K_1(t^{−1/2}x)는 466–474행에 있다. 뒤의 식은 (5)에서 λ = t^{−1/2} 로 둔 것이다. 74–77행은 해를 (√a x, at)에서 읽은 것도 해라고 적는다. 64–65행은 해의 편도함수도 해라고 적는다. 예시 '자리로 미분한 열핵'이 이것을 열핵에 쓴 것이다. 169–176행은 |x| > δ 에서의 핵의 적분이 t 가 0 으로 갈 때 작아진다는 것을 변수를 바꾸어 보인다. (3)의 꼬리의 어림이 하는 일이다. 계수 c² 이 있는 K 는 확인 질문 '계수 k 가 있는 열방정식의 핵은 무엇인가?'의 핵에서 k = c² 인 것이다."
   - ref: laugesen-harmonic-analysis
     loc: "15장 Fourier integrals: summability in norm 의 Connection to PDEs, 2 (p.94)"
     checked: original

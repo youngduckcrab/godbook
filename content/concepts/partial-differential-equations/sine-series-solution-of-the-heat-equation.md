@@ -13,15 +13,15 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Heat Equation 장, Separation of Variables 절, Cartesian Coordinates 소절, heat.tex:1241–1323 (급수해, 수렴의 확인, Remark)"
     checked: original
-    note: "계수 4, 텐트 모양 초기 온도의 사인 급수해에서, Σ 4/(π(2m − 1)²) 로 눌러 t = 0 까지 연속임을 보이고, t ≥ ε 에서 (2m − 1)^k e^{−4(2m−1)²ε} 의 급수가 비 판정법으로 수렴한다는 것으로 항별 편미분을 정당화한다. 이어지는 Remark 는 같은 논법으로 몇 번이든 미분가능하다고 적는다. 이 항목의 (1)과 (3)이 같은 논법을 유계인 계수 전체에 쓴 것이다."
+    note: "계수 4, 텐트 모양 초기 온도의 사인 급수해에서, Σ 4/(π(2m − 1)²) 로 눌러 t = 0 까지 연속임을 보이고, t ≥ ε 에서 (2m − 1)^k e^{−4(2m−1)²ε} 의 급수가 비 판정법으로 수렴한다는 것으로 항별 편미분을 정당화한다. 이어지는 Remark 는 같은 논법으로 몇 번이든 미분가능하다고 적는다. 이 항목의 (1)은 같은 논법을 유계인 계수 전체에, (3)은 절댓값의 급수가 수렴하는 계수에 쓴 것이다. 확인 질문 '편미분을 여러 번 하면 항이 커지는데도 급수가 수렴하는 까닭은 무엇인가?'의 답도 비 판정법을 쓰는 이 논법이다."
   - ref: trench-differential-equations-bvp
     loc: "12.1절 The Heat Equation, book/chapters/12/12.1.tex:125–148 (Definition 12.1.1), 155–189 (Theorem 12.1.2 와 그 앞뒤), 12.1.tex:661–708 (Exercise 12.1.54)"
     checked: original
-    note: "급수를 'formal solution' 으로 정하고 실제 해가 되는 조건을 따로 말한다. 한 변수씩 항별로 미분하는 정리를 증명 없이 적고, t > 0 에서 u_x, u_xx, u_t 를 항별로 얻는 것과 몇 번이든 미분할 수 있다는 것을 연습문제 12.1.54 에서 단계별로 확인하게 한다."
+    note: "급수를 'formal solution' 으로 정하고 실제 해가 되는 조건을 따로 말한다. 한 변수씩 항별로 미분하는 정리를 증명 없이 적고, t > 0 에서 u_x, u_xx, u_t 를 항별로 얻는 것을 연습문제 12.1.54 에서 단계별로 확인하게 한다. 그 연습문제는 같은 논법을 되풀이하면 몇 번이든 항별로 미분할 수 있다고 덧붙인다."
   - ref: lebl-diffyqs
-    loc: "4.6절 PDEs, separation of variables, and the heat equation, 4.6.2 소절 Separation of variables (p.238)"
+    loc: "4.6절 PDEs, separation of variables, and the heat equation, 4.6.2 소절 Separation of variables (p.238); 4.4절 Sine and cosine series, Theorem 4.4.1 (p.220)"
     checked: original
-    note: "초기 온도에 뛰는 곳이나 꺾인 곳이 있어도 t > 0 에서는 계수가 1/n^p 보다 빨리 0 으로 가므로 원하는 만큼 매끄럽다고 설명한다. (1)의 매끄러움이다."
+    note: "초기 온도에 뛰는 곳이나 꺾인 곳이 있어도 t > 0 에서는 계수가 1/n^p 보다 빨리 0 으로 가므로 원하는 만큼 매끄럽다고 설명한다. (1)의 매끄러움이다. Theorem 4.4.1 은 [0, L] 위의 함수를 홀함수와 짝함수로 넓힌 주기함수의 푸리에 계수를 [0, L] 위의 적분으로 적고, 그 급수를 sine series, cosine series 라 부른다. L = π 이면 이 항목의 b_n(φ), a_m(φ) 의 식이고, 넓힌 함수의 계수와의 관계가 (5)의 (ii)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,9 @@ requires: [heat-equation-on-an-interval, sine-series-solution-of-the-heat-equati
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "4.6절 PDEs, separation of variables, and the heat equation, 4.6.2 소절 Separation of variables, Example 4.6.1 (p.235–238)"
+    loc: "4.6절 PDEs, separation of variables, and the heat equation, 4.6.2 소절 Separation of variables, Example 4.6.1 (p.235–238), Example 4.6.2 (p.238), 4.6.4 소절 Exercises, Exercise 4.6.101 (p.242)"
     checked: original
-    note: "길이 1, 계수 0.003, 처음 온도 50x(1 − x) 인 막대의 급수해를 구하고, 가운데의 온도를 첫 항으로 어림해 최고 온도가 절반이 되는 시각을 구한다. (1)은 길이 π, 계수 1, 처음 온도 x(π − x) 인 같은 종류의 문제이고, 첫 항의 오차를 부등식으로 적는다."
+    note: "길이 1, 계수 0.003, 처음 온도 50x(1 − x) 인 막대의 급수해를 구하고, 가운데의 온도를 첫 항으로 어림해 최고 온도가 절반이 되는 시각을 구한다. (1)은 길이 π, 계수 1, 처음 온도 x(π − x) 인 같은 종류의 문제이고, 첫 항의 오차를 부등식으로 적는다. Example 4.6.2 와 Exercise 4.6.101 은 처음 온도가 사인 둘의 합이어서 계수를 바로 읽는 문제이다. (2)는 sin³x 를 그런 합으로 고쳐 쓴 뒤 같은 방법을 쓴다."
   - ref: trench-differential-equations-bvp
     loc: "12.1절 The Heat Equation, Exercises, book/chapters/12/12.1.tex:524 (Exercise 12.1.8)"
     checked: original

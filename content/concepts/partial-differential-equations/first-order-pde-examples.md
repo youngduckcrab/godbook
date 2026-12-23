@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(1)은 Example 1.9.3 의 xu_x + u_t + 2u = 0, u(x, 0) = cos(x) 와 계수의 부호와 초깃값만 다르다. 출처의 해는 e^{−2t}cos(xe^{−t}) 이다. (2)는 출처가 p.76 에서 드는 u_x + u = 0, u(x, 0) = sin(x) 처럼 u_t 의 계수가 0 인 경우이다. 출처는 그 문제에 해가 없는 까닭을 특성곡선이 직선 t = 0 이고 그 위에 해가 이미 주어져 있기 때문이라고 설명한다. (3)의 x² 은 Exercise 1.9.6 의 x²u_x + (1 + x²)u_t + eˣu = 0, u(x, 0) = 0 에서도 u_x 의 계수로 나온다. 그 연습문제는 해 하나를 찾게 한다."
   - ref: dionne-partial-differential-equations
-    loc: "Method of Characteristics 장, Quasi-Linear First Order Partial Differential Equations 절, characteristics.tex:383–408 (예), 439–458 (예); Conservation Laws and Shock Waves 장, Discontinuous Solutions 절, shock_waves.tex:78–102"
+    loc: "Method of Characteristics 장, Quasi-Linear First Order Partial Differential Equations 절, characteristics.tex:383–405 (예), 427–458 (예); Shock Waves 장, Discontinuous Solutions 절, shock_waves.tex:79–102, Rankine-Hugoniot Formula 절의 예, shock_waves.tex:413–455"
     checked: original
-    note: "383–408행의 예 xu_x + u_y = u, u(x, 0) = ln(x) (x > 0) 는 (1)과 같은 특성곡선을 갖는다. 439–458행의 예 x²u_x + y²u_y = u², u(x, 2x) = 1 은 특성방정식 x′ = x² 을 풀어 x = s/(1 − st) 를 얻는데, (3)의 특성곡선도 이 식을 갖는다. (4)는 shock_waves.tex 의 음함수 꼴 u = h(x − g(u)y) 에서 g(u) = u, h(x) = κx 로 두고 u 에 대하여 푼 것이다."
+    note: "383–405행의 예 xu_x + u_y = u, u(x, 0) = ln(x) (x > 0) 는 (1)과 같은 특성곡선을 갖는다. 427–458행의 예 x²u_x + y²u_y = u², u(x, 2x) = 1 은 특성방정식 x′ = x² 을 풀어 x = s/(1 − st) 를 얻는데, (3)의 특성곡선도 이 식을 갖는다. (4)는 shock_waves.tex 의 음함수 꼴 u = h(x − g(u)y) 에서 g(u) = u, h(x) = κx 로 두고 u 에 대하여 푼 것이다. shock_waves.tex:413–455 의 버거스 방정식의 예는 0 < x ≤ 1 에서 초깃값이 1 − x 이고, 그 구간에서 나온 특성직선 위에서 u = (x − 1)/(y − 1) 을 얻는다. x 를 1 만큼 옮기면 예시 '(4) 에서 κ = 1 과 κ = −1'의 κ = −1 인 식이고, 특성직선이 시각 1 에 한 점에 모이는 것도 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

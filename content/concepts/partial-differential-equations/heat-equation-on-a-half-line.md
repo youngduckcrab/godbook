@@ -11,13 +11,13 @@ requires: [euclidean-metric-on-rn, continuous-map, partial-differential-equation
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 첫 Theorem (heat.tex:404–419); Wave Equation in One-Dimension 장, Over a Semi-Finite Interval 소절 (wave_equ.tex:223–301)"
+    loc: "Heat Equation 장, One Dimensional Heat (Diffusion) Equation 소절 (heat.tex:80–130), Higher Dimensional Heat Equation 소절의 첫 Theorem (heat.tex:404–419); Wave Equation in One-Dimension 장, Over a Semi-Finite Interval 소절 (wave_equ.tex:223–301)"
     checked: original
-    note: "heat.tex 의 정리는 처음 온도가 유계이고 연속일 때 열핵과의 합성곱이 실수 전체에서 해가 되고 t = 0 까지 연속으로 이어진다는 것이다. (2)와 (3)은 이 식을 넓힌 함수에 쓴다. wave_equ.tex 의 소절은 x > 0, u(0, t) = 0 인 파동방정식을 풀면서, 끝의 조건에서 F(w) = −G(−w)(w < 0)를 얻어 해를 이어 간다. 끝의 조건이 부호를 바꾼 뒤집기로 나타난다는 점이 (2)의 홀 연장과 같다."
+    note: "heat.tex 의 정리는 처음 온도가 유계이고 연속일 때 열핵과의 합성곱이 실수 전체에서 해가 되고 t = 0 까지 연속으로 이어진다는 것이다. (2)와 (3)은 이 식을 넓힌 함수에 쓴다. wave_equ.tex 의 소절은 x > 0, u(0, t) = 0 인 파동방정식을 풀면서, 끝의 조건에서 F(w) = −G(−w)(w < 0)를 얻어 해를 이어 간다. 끝의 조건이 부호를 바꾼 뒤집기로 나타난다는 점이 (2)의 홀 연장과 같다. heat.tex:80–130 은 처음 값이 x > 0 에서 1, x < 0 에서 0 인 해 Q 를 구한다. c = 1 이면 2Q − 1 이 반례 '끝의 온도와 어긋나는 처음 온도'의 함수이다."
   - ref: lebl-diffyqs
-    loc: "6.5절 Solving PDEs with the Laplace transform, Example 6.5.3 (p.324)"
+    loc: "6.5절 Solving PDEs with the Laplace transform, Example 6.5.3 (p.324), Exercise 6.5.105 (p.326)"
     checked: original
-    note: "처음 온도가 0 이고 끝의 기울기가 주어진 함수 f(t) 인 반직선 위의 문제 y_t = y_xx 를 라플라스 변환으로 푼다. 해가 유계라는 조건이 먼 끝의 경계조건을 대신한다고 적는다. (3)과 (4)의 (iv)에서 자람의 어림과 유계라는 가정이 하는 일이 이것이다. 이 항목의 노이만 문제는 끝의 기울기가 0 이고 처음 온도가 주어진 경우이다."
+    note: "처음 온도가 0 이고 끝의 기울기가 주어진 함수 f(t) 인 반직선 위의 문제 y_t = y_xx 를 라플라스 변환으로 푼다. 해가 유계라는 조건이 먼 끝의 경계조건을 대신한다고 적는다. (3)과 (4)의 (iv)에서 자람의 어림과 유계라는 가정이 하는 일이 이것이다. 이 항목의 노이만 문제는 끝의 기울기가 0 이고 처음 온도가 주어진 경우이다. Exercise 6.5.105 는 처음 온도가 0 이고 끝의 온도가 f(t) 로 주어진 유계인 해를 묻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

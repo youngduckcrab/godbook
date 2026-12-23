@@ -13,15 +13,15 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Heat Equation 장, Maximum Principle 절, heat.tex:1040–1060 (유일성 따름정리); Separation of Variables 절, Cartesian Coordinates 소절, heat.tex:1066–1323"
     checked: original
-    note: "끝값 0 인 막대에서 텐트 모양의 초기 온도 하나를 골라 사인 급수해가 t = 0 까지 연속인 해임을 보이고, 유일성은 최대 원리의 따름정리로 얻는다. 연속이라는 것은 계수의 절댓값의 급수가 수렴한다는 데에서 나온다. 이 항목은 끝값이 맞는 연속함수 전체에서 진술하고, t = 0 까지의 연속을 주기적 연장과 원 위의 열방정식으로 얻는다."
+    note: "끝값 0 인 막대에서 텐트 모양의 초기 온도 하나를 골라 사인 급수해가 t = 0 까지 연속인 해임을 보인다. 유일성은 Maximum Principle 절의 따름정리가 일반적인 영역에서 진술한다. 연속이라는 것은 계수의 절댓값의 급수가 수렴한다는 데에서 나온다. 이 항목은 끝값이 맞는 연속함수 전체에서 진술하고, t = 0 까지의 연속을 주기적 연장과 원 위의 열방정식으로 얻는다."
   - ref: trench-differential-equations-bvp
     loc: "12.1절 The Heat Equation, book/chapters/12/12.1.tex:125–189 (Definition 12.1.1 과 Theorem 12.1.2 의 앞뒤), 206–251 (Definition 12.1.3, Example 12.1.2), 526 (Exercise 12.1.9)"
     checked: original
     note: "길이 L, 계수 a² 의 디리클레 문제와 두 끝이 단열된 문제의 'formal solution' 을 사인 급수와 코사인 급수로 정하고, 사인 급수의 해는 f 가 연속이고 조각마다 매끄러우며 끝값이 0 이면 실제 해라고 말한다. (5)의 급수가 이 꼴이다. 확인 질문 '막힌 막대의 온도는 오래 지나면 어떻게 되는가?'의 f(x) = x 는 Example 12.1.2 의 초깃값과 같다. 연습문제 12.1.9 는 길이 4, 계수 9 에서 처음 온도가 1 이고 끝값이 0 인 문제의 급수해를 묻는다. 반례 '처음 온도가 1 이고 두 끝이 0 인 막대'와 같은 자료이다."
   - ref: lebl-diffyqs
-    loc: "4.6절 PDEs, separation of variables, and the heat equation, 4.6.1 소절 Heat on an insulated wire (p.232–233), 4.6.3 소절 Insulated ends (p.238–240), 4.6.4 소절 Exercises (p.241)"
+    loc: "4.6절 PDEs, separation of variables, and the heat equation, 4.6.1 소절 Heat on an insulated wire (p.232–233), 4.6.3 소절 Insulated ends (p.238–240), 4.6.4 소절 Exercises (p.241–242); 4.9절 Steady-state temperature and the Laplacian (p.258)"
     checked: original
-    note: "두 끝의 온도가 0 인 조건과 두 끝이 단열된 조건을 소개하고 각각의 급수해를 적는다. 연습문제 4.6.6 은 끝값이 0 과 100 인 문제를 일차함수 해를 빼서 풀라고 한다. (2)가 같은 방법이다. 연습문제 4.6.3 은 처음 온도가 100 이고 끝의 온도가 0 인 막대의 급수해를 묻는다. 반례 '처음 온도가 1 이고 두 끝이 0 인 막대'가 같은 종류의 자료이다. 확인 질문 '막힌 막대의 온도는 오래 지나면 어떻게 되는가?'의 결론, 곧 상수항이 처음 온도의 평균이고 온도가 그 값으로 간다는 것은 4.6.3 소절 끝(p.240)에 있다."
+    note: "두 끝의 온도가 0 인 조건과 두 끝이 단열된 조건을 소개하고 각각의 급수해를 적는다. 연습문제 4.6.6 은 끝값이 0 과 100 인 문제를 일차함수 해를 빼서 풀라고 한다. (2)가 같은 방법이다. 연습문제 4.6.3 은 처음 온도가 100 이고 끝의 온도가 0 인 막대의 급수해를 묻는다. 반례 '처음 온도가 1 이고 두 끝이 0 인 막대'가 같은 종류의 자료이다. 확인 질문 '막힌 막대의 온도는 오래 지나면 어떻게 되는가?'의 결론, 곧 상수항이 처음 온도의 평균이고 온도가 그 값으로 간다는 것은 4.6.3 소절 끝(p.240)에 있고, 거기서 드는 f(x) = x 는 연습문제 4.6.5 의 처음 온도 10x/π 와 상수배만 다르다. 예시 '처음 온도가 같고 끝의 조건이 다른 두 막대'의 앞의 막대는 연습문제 4.6.4(처음 온도 3 cos x + cos 3x), 4.6.102(처음 온도 1 + 2 cos x)와 같은 종류이다. 두 끝의 온도가 T₁, T₂ 일 때 시간에 따라 변하지 않는 해가 두 값을 잇는 일차함수라는 것은 p.258 에 있다. (2)의 h 가 이것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

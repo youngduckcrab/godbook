@@ -11,13 +11,17 @@ requires: [mathematical-induction, real-number-arithmetic, image-and-preimage, t
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "4.8절 D'Alembert solution of the wave equation, 4.8.1 소절 Change of variables (p.252–253)"
+    loc: "4.8절 D'Alembert solution of the wave equation, 4.8.1 소절 Change of variables (p.252–253); 4.6절 PDEs, separation of variables, and the heat equation, 4.6.2 소절 Separation of variables (p.235)"
     checked: original
-    note: "출처는 파동방정식 y_tt = a²y_xx 에 ξ = x − at, η = x + at 를 넣어 0 = 4a²y_ξη 를 얻고, ξ 와 η 를 characteristic coordinates 라 부른다(p.253). 이 항목의 (5)는 순서가 반대로, 첫째 좌표가 x + ct 이고 둘째가 x − ct 이다. 출처는 이 계산에서 섞인 이계 편도함수의 순서를 바꿀 수 있다는 미적분의 사실을 쓴다고 밝힌다. 이 항목은 그 근거로 u 가 두 번 연속미분가능하다는 가정을 두고, 비동차 방정식에도 쓸 수 있게 오른쪽이 0 이 아닌 등식으로 진술한다."
+    note: "출처는 파동방정식 y_tt = a²y_xx 에 ξ = x − at, η = x + at 를 넣어 0 = 4a²y_ξη 를 얻고, ξ 와 η 를 characteristic coordinates 라 부른다(p.253). 이 항목의 (5)는 순서가 반대로, 첫째 좌표가 x + ct 이고 둘째가 x − ct 이다. 출처는 이 계산에서 섞인 이계 편도함수의 순서를 바꿀 수 있다는 미적분의 사실을 쓴다고 밝힌다. 이 항목은 그 근거로 u 가 두 번 연속미분가능하다는 가정을 두고, 비동차 방정식에도 쓸 수 있게 오른쪽이 0 이 아닌 등식으로 진술한다. p.235 의 building-block solutions u_n = sin(nπx/L)e^{−n²π²kt/L²} 에서 n = 1 로 두면 예시 '길이가 ℓ 인 구간과 계수 k 로 옮긴 열방정식의 해'의 w 이다."
   - ref: dionne-partial-differential-equations
     loc: "Wave Equation in One-Dimension 장, D'Alembert Method 절, Over the Real Line 소절, wave_equ.tex:70–113; Heat Equation 장, Cauchy Problem 절, One Dimensional Heat (Diffusion) Equation 소절, heat.tex:61–77; 같은 장 Addendum 절, heat.tex:1793–1800"
     checked: original
     note: "첫째 자리는 η = x − ct, ξ = x + ct 로 바꾸어 0 = −4c²∂²u/∂η∂ξ 를 얻는다. 둘째 자리는 열방정식의 해 u 에 대하여 u(x − y, t) 와, a > 0 일 때 u(√a x, at) 도 같은 방정식의 해라고 적는다. 이것은 이 항목의 (3)에서 k = 1, λ = √a, x₀ = 0, t₀ = 0 인 경우이다. 셋째 자리는 포물형 방정식이 t 를 −t 로 바꾸는 것에 대하여 불변이 아니라고('is not invariant under the substitution t → −t') 적는다. 확인 질문 '시간을 거꾸로 돌린 u(x, −t) 는 같은 방정식의 해인가?'가 같은 이야기를 한다."
+  - ref: trench-differential-equations-bvp
+    loc: "12.1절 The Heat Equation, book/chapters/12/12.1.tex:106–109, 473–481"
+    checked: original
+    note: "길이 L, 계수 a² 의 해 v_n = e^{−n²π²a²t/L²}sin(nπx/L) 를 적고(106–109행), 그래프를 그릴 때 시각을 τ = π²a²t/L² 로 바꾸어 a² 과 L² 에 따르지 않는 꼴로 쓰라고 한다(473–481행). (3)에서 λ = π/L 로 둔 시간의 배율과 같고, n = 1 이면 예시 '길이가 ℓ 인 구간과 계수 k 로 옮긴 열방정식의 해'의 함수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

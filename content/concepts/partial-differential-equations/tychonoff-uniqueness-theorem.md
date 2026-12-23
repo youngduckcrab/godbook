@@ -11,9 +11,9 @@ requires: [euclidean-metric-on-rn, continuous-map, partial-differential-equation
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 비고 3 (heat.tex:522–549), Proposition 과 증명 (heat.tex:551–752)"
+    loc: "Heat Equation 장, One Dimensional Heat (Diffusion) Equation 소절의 비고 (heat.tex:191–197); Higher Dimensional Heat Equation 소절의 비고 3 (heat.tex:525–547), Proposition 과 증명 (heat.tex:551–752)"
     checked: original
-    note: "비고 3 은 해가 무한대에서 얼마나 자라는지 제한하지 않으면 초깃값 문제의 해가 하나가 아니라고 적고, g(t) = exp(−1/t²)(g(0) = 0)의 도함수로 만든 급수 Σ g^(k)(t)x^(2k)/(2k)! 를 초깃값이 0 이고 영함수가 아닌 해로 든다. 이어지는 Proposition 의 가정은 이 항목과 다르다. 모든 ε > 0 에 대하여 상수 C 가 있어 |u| 와 x 에 대한 그래디언트의 크기가 모두 C exp(ε|x|²) 이하라고 두고, 발산 정리와 우세 수렴 정리로 u = 0 을 보인다. 이 항목은 그래디언트에 대한 가정 없이 어떤 a 하나에서의 상한만 두고, 직사각형 위의 최대 원리와 비교함수로 증명한다."
+    note: "비고 3 은 해가 무한대에서 얼마나 자라는지 제한하지 않으면 초깃값 문제의 해가 하나가 아니라고 적고, g(t) = exp(−1/t²)(g(0) = 0)의 도함수로 만든 급수 Σ g^(k)(t)x^(2k)/(2k)! 를 초깃값이 0 이고 영함수가 아닌 해로 든다. 이어지는 Proposition 의 가정은 이 항목과 다르다. 모든 ε > 0 에 대하여 상수 C 가 있어 |u| 와 x 에 대한 그래디언트의 크기가 모두 C exp(ε|x|²) 이하라고 두고, 발산 정리와 우세 수렴 정리로 u = 0 을 보인다. 이 항목은 그래디언트에 대한 가정 없이 어떤 a 하나에서의 상한만 두고, 직사각형 위의 최대 원리와 비교함수로 증명한다. 191–197행은 x 를 고정한 극한은 (x, 0)에 한 방향으로만 다가가는 것이라 연속을 보이기에 모자란다고 적는다. 반례 '점마다의 극한만 0 인 해'가 그 차이를 보여 주는 함수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

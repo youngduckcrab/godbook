@@ -11,9 +11,9 @@ requires: [euclidean-metric-on-rn, continuous-map, heat-kernel, partial-differen
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, One Dimensional Heat (Diffusion) Equation 소절 (heat.tex:46–243); Higher Dimensional Heat Equation 소절의 첫 Theorem 과 증명 (heat.tex:404–488), Proposition 과 증명 (heat.tex:490–506), 이어지는 비고의 1, 2 (heat.tex:508–521)"
+    loc: "Heat Equation 장, One Dimensional Heat (Diffusion) Equation 소절 (heat.tex:46–243); Higher Dimensional Heat Equation 소절의 첫 Theorem 과 증명 (heat.tex:404–488), Proposition 과 증명 (heat.tex:490–506), 이어지는 비고의 1, 2 (heat.tex:508–524)"
     checked: original
-    note: "출처는 f 가 Lᵖ 에 들 때 f 와 열핵의 합성곱이 t > 0 에서 해이고 C^∞ 라는 것, f 가 유계이고 연속이면 t = 0 까지 연속으로 넓혀지고 그 값이 f 라는 것을 진술한다. 비고 2 는 |f(x)| ≤ C exp(|x|²/(4T))이면 0 < t < T 에서 해이고, f 가 연속이면 콤팩트 집합 위에서 고르게 f 로 간다고 증명 없이 적는다. a = 1/(4T)로 두면 (1)과 (2)의 가정 4at < 1 이 t < T 이다. 이 항목은 그 경우를 증명한다. 1차원 소절은 f 가 연속이고 적분가능하면 무한대에서 0 으로 가고(54–55행) 유계라고(165–166행) 쓰지만, 이것은 일반적으로 참이 아니다. 자연수마다 그 둘레의 폭이 좁고 높이가 커지는 봉우리를 하나씩 둔 연속함수는 적분가능하면서 유계가 아닐 수 있다. 이 항목은 자람에 대한 가정을 따로 둔다."
+    note: "출처는 f 가 Lᵖ 에 들 때 f 와 열핵의 합성곱이 t > 0 에서 해이고 C^∞ 라는 것, f 가 유계이고 연속이면 t = 0 까지 연속으로 넓혀지고 그 값이 f 라는 것을 진술한다. 비고 2 는 |f(x)| ≤ C exp(|x|²/(4T))이면 0 < t < T 에서 해이고, f 가 연속이면 콤팩트 집합 위에서 고르게 f 로 간다고 증명 없이 적는다. a = 1/(4T)로 두면 (1)과 (2)의 가정 4at < 1 이 t < T 이다. 이 항목은 그 경우를 증명한다. 1차원 소절은 f 가 연속이고 적분가능하면 무한대에서 0 으로 가고(54–55행) 유계라고(165–166행) 쓰지만, 이것은 일반적으로 참이 아니다. 자연수마다 그 둘레의 폭이 좁고 높이가 커지는 봉우리를 하나씩 둔 연속함수는 적분가능하면서 유계가 아닐 수 있다. 이 항목은 자람에 대한 가정을 따로 둔다. 191–221행의 비고는 x 를 고정하고 t 를 0 으로 보낸 극한이 f(x) 라는 것만으로는 (x, 0)에서의 연속을 얻지 못한다고 적는다. (2)는 두 변수의 함수로서의 연속이다."
   - ref: laugesen-harmonic-analysis
     loc: "15장 Fourier integrals: summability in norm 의 Connection to PDEs, 2 (p.94)"
     checked: original

@@ -13,7 +13,11 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Heat Equation 장, One Dimensional Heat (Diffusion) Equation 소절 (heat.tex:46–243); Higher Dimensional Heat Equation 소절의 첫 Theorem (heat.tex:404–419)"
     checked: original
-    note: "출처는 처음 온도가 f 인 해를 f 와 열핵의 합성곱으로 적는다. 이 항목은 그 식의 f 에 네 가지 처음 온도를 넣어 계산한다. 출처의 식은 계수 c² 이 있고, c = 1 이면 이 항목의 것이다."
+    note: "출처는 처음 온도가 f 인 해를 f 와 열핵의 합성곱으로 적는다. 이 항목은 그 식의 f 에 네 가지 처음 온도를 넣어 계산한다. 출처의 식은 계수 c² 이 있고, c = 1 이면 이 항목의 것이다. 64–65행은 해의 편도함수도 해라고 적는다. (1)의 (i)과 확인 질문 '(1)의 (ii)를 x 로 한 번 미분하면 무엇을 얻는가?'가 이것을 다항식인 해에서 보여 준다."
+  - ref: lebl-diffyqs
+    loc: "5.3절 Steady periodic solutions, 5.3.2 소절 Underground temperature oscillations (p.289–291)"
+    checked: original
+    note: "땅속의 온도를 깊이 x > 0 의 함수로 보고 u_t = ku_xx, u(0, t) = A₀cos(ωt) 의 유계인 해 A₀e^{−√(ω/(2k))x}cos(ωt − √(ω/(2k))x) 를 구한다. k = 1, ω = 2, A₀ = 1 로 두고 x 를 −x 로 바꾸면 예시 '커지지도 작아지지도 않고 옮겨 가는 물결'의 u(x, t) = exp(x)cos(x + 2t) 이다. 출처는 깊이마다 위상이 늦어진다고 설명하고, 이 예시는 온도가 0 인 점이 옮겨 가는 속도로 말한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

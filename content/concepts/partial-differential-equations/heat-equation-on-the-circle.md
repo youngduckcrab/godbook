@@ -11,9 +11,13 @@ requires: [euclidean-metric-on-rn, partial-differential-equation, periodic-funct
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "4.6절 PDEs, separation of variables, and the heat equation, 4.6.4 소절 Exercises, Exercise 4.6.10 (p.242)"
+    loc: "4.6절 PDEs, separation of variables, and the heat equation, 4.6.2 소절의 Example 4.6.2 (p.238), 4.6.4 소절 Exercises, Exercise 4.6.4 (p.241), Exercise 4.6.10 (p.242)"
     checked: original
-    note: "둥근 철사에서 양 끝의 값과 기울기가 맞는다는 조건 u(0, t) = u(L, t), u_x(0, t) = u_x(L, t) 를 두고 급수해를 찾으라는 연습문제이다. 이 항목은 이 문제를 ℝ 위의 2π-주기함수의 말로 진술한다. 출처의 문제는 급수를 구하는 데까지이고, 해의 유일성과 초깃값까지의 연속은 묻지 않는다."
+    note: "둥근 철사에서 양 끝의 값과 기울기가 맞는다는 조건 u(0, t) = u(L, t), u_x(0, t) = u_x(L, t) 를 두고 급수해를 찾으라는 연습문제이다. 이 항목은 이 문제를 ℝ 위의 2π-주기함수의 말로 진술한다. 출처의 문제는 급수를 구하는 데까지이고, 해의 유일성과 초깃값까지의 연속은 묻지 않는다. 길이 L 과 계수 k 를 그대로 둔 문제이므로 확인 질문 '둘레가 L 이고 계수가 k 인 고리에서는 해를 어떻게 얻는가?'의 상황이다. Example 4.6.2 와 Exercise 4.6.4 는 막대에서 초깃값이 사인이나 코사인 둘의 합인 경우이고, 예시 '유한 합인 초깃값'처럼 항마다 지수함수를 곱해 푼다."
+  - ref: laugesen-harmonic-analysis
+    loc: "2장 Fourier series: summability in norm, Theorem 2.6 (p.21), Connection to PDEs, 2 (p.23)"
+    checked: original
+    note: "원 위의 적분가능한 f 와 가우스 핵 G_s 의 합성곱 w(s, t) 가 w_s = w_tt 를 풀고 처음 값이 f 라고 적는다. s 가 시각이고 t 가 원 위의 자리이다. 증명은 w 를 e^{−j²s} 이 곱해진 푸리에 급수로 적고 항마다 미분하는 것이고, 이 급수가 (2)의 급수의 복소 꼴이다. 처음 값은 Theorem 2.6 의 뜻이다. f 가 연속이면 s 가 0 으로 갈 때 고르게 f 로 가까워진다. (1)의 존재 부분에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

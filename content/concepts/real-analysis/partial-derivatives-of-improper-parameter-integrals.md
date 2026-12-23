@@ -11,13 +11,17 @@ requires: [mathematical-induction, absolute-value, order-properties-of-reals, fa
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "9.1절 Differentiation under the integral, Theorem 9.1.1 과 증명 (p.65–66), Exercise 9.1.2, 9.1.5 (p.68), 9.1.8 (p.70)"
+    loc: "9.1절 Differentiation under the integral, Theorem 9.1.1 과 증명 (p.65–66), Exercise 9.1.2, 9.1.5 (p.68), 9.1.6, 9.1.7 (p.69), 9.1.8 (p.70)"
     checked: original
-    note: "출처의 정리는 닫힌 직사각형 위의 함수와 닫힌구간 위의 적분에 대한 라이프니츠 규칙이고, 증명은 고른 연속과 평균값 정리로 차분몫이 고르게 수렴함을 보인다. 이 항목은 적분 구간을 이상적분의 구간으로 바꾸고, 고른 연속 대신 국소적인 지배를 가정한다. 증명도 달라서, 도함수의 이상적분을 매개변수에 대하여 적분하고 순서를 바꾼 뒤 미적분의 기본정리를 쓴다. Exercise 9.1.5 는 [0, 1] 위의 적분에서 매개변수가 ℝⁿ 의 열린집합을 움직이는 꼴이고, Exercise 9.1.8 은 유계인 열린구간 위에서 f 와 편도함수가 유계이고 연속이면 되는 꼴이다. 뒤의 것은 누르는 함수 v 가 상수인 경우에 해당한다. Exercise 9.1.2 는 어떤 구간 밖에서 0 인 g 에 대하여 ∫h(y)g(x − y)dy 가 미분가능함을 보이게 한다."
+    note: "출처의 정리는 닫힌 직사각형 위의 함수와 닫힌구간 위의 적분에 대한 라이프니츠 규칙이고, 증명은 고른 연속과 평균값 정리로 차분몫이 고르게 수렴함을 보인다. 이 항목은 적분 구간을 이상적분의 구간으로 바꾸고, 고른 연속 대신 국소적인 지배를 가정한다. 증명도 달라서, 도함수의 이상적분을 매개변수에 대하여 적분하고 순서를 바꾼 뒤 미적분의 기본정리를 쓴다. Exercise 9.1.5 는 [0, 1] 위의 적분에서 매개변수가 ℝⁿ 의 열린집합을 움직이는 꼴이고, Exercise 9.1.8 은 유계인 열린구간 위에서 f 와 편도함수가 유계이고 연속이면 되는 꼴이다. 뒤의 것은 누르는 함수 v 가 상수인 경우에 해당한다. Exercise 9.1.2 는 어떤 구간 밖에서 0 인 g 에 대하여 ∫h(y)g(x − y)dy 가 미분가능함을 보이게 한다. Exercise 9.1.6 과 9.1.7 은 편도함수가 모든 점에 있지만 연속이 아닌 함수에서 y = 0 일 때 적분과 미분을 바꾼 식이 깨지는 반례를 계산하게 한다."
   - ref: dionne-partial-differential-equations
     loc: "Heat Equation 장, Cauchy Problem 절, One Dimensional Heat (Diffusion) Equation 소절, heat.tex:69–73, 145–157; Non-homogeneous Heat Equation, Diffusion with a Source 소절, heat.tex:251–262"
     checked: original
     note: "첫째 자리(69–73)는 열방정식의 해 K 로 만든 이상적분 ∫K(x−y, t)f(y)dy 도 해라고 적고 'if proper convergence conditions are assumed' 라고 단서를 단다. 145–157 은 t ≥ T > 0 에서 핵과 그 편도함수에 f(y) 를 곱한 것의 절댓값이 C|f(y)| 로 눌리고 f 가 L¹ 의 함수이므로 적분과 미분을 바꿀 수 있다고 하면서 다른 책을 인용한다. 이 항목의 (6)은 그 논법에서 필요한 조건을 국소적인 지배로 정해 진술한 것이고, T 를 정한 것이 (1)의 열린 덮개에 해당한다. 셋째 자리(251–262)는 같은 교환을 르베그 적분의 지배 수렴 정리로 한다. 이 항목은 연속함수의 이상적분만으로 진술하고 증명한다."
+  - ref: laugesen-harmonic-analysis
+    loc: "15장 Fourier integrals: summability in norm, Example 15.5 (p.90), Connection to PDEs, 1 (p.93)"
+    checked: original
+    note: "출처는 e^{−|ξ|/ω}e^{iξx} 의 적분으로 푸아송 핵 P_ω 를 정하고, 1/ω 를 새 좌표로 읽으면 P_ω 와 f 의 합성곱이 반공간에서 라플라스 방정식을 푼다는 것을 적분 안에서 미분해 보인다. 예시 '지수함수와 코사인의 곱을 적분해 얻는 조화함수'의 F 는 d = 1 일 때 ω = 1/x₂ 로 둔 푸아송 핵의 x₁ 에서의 값의 π 배이고, 적분 안에서 두 번 미분해 조화함수임을 보이는 방법도 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
