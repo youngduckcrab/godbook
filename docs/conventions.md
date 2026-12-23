@@ -88,6 +88,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 정보이론 입문 | [`information-theory-intro.md`](conventions/information-theory-intro.md) |
 | 램지 이론과 확률론적 방법 | [`ramsey-and-probabilistic-method.md`](conventions/ramsey-and-probabilistic-method.md) |
 | 모듈러 형식 입문 | [`modular-forms-intro.md`](conventions/modular-forms-intro.md) |
+| 이차형식과 하세–민코프스키 정리 | [`quadratic-forms-and-hasse-minkowski.md`](conventions/quadratic-forms-and-hasse-minkowski.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 

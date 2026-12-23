@@ -7,4 +7,4 @@ url: https://arxiv.org/abs/1606.03315
 arxiv: "1606.03315"
 access: open
 license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0)"
-note: "사원수의 대수와 공간의 회전을 소개하는 해설 글이다. 이 사이트는 arXiv 에서 받은 v1 PDF(11쪽)를 기준으로 삼고, 인용하는 쪽은 PDF 쪽이며 인쇄된 쪽과 같다. 3절 Quaternions and rotations 를 쓴다."
+note: "사원수의 대수와 공간의 회전을 소개하는 해설 글이다. 이 사이트는 arXiv 에서 받은 v1 PDF(11쪽)를 기준으로 삼고, 인용하는 쪽은 PDF 쪽이며 인쇄된 쪽과 같다. 주로 3절 Quaternions and rotations 를 쓰고, 네 제곱수 등식에 1절의 식 (8)(4쪽)도 쓴다."
