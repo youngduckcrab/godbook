@@ -11,17 +11,21 @@ requires: [weighted-network, examples-of-networks, path-space-of-a-network, recu
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "2.1.1 Random walks on lattices (p.64–65); 2.1.2 The question of recurrence (p.65); 2.1.3 Polya's original question (p.67), Exercise 2.1.1 (p.67); 2.1.4 Polya's Theorem: recurrence in the plane, transience in space, Exercise 2.1.2 (p.67); 2.1.9 Rayleigh: shorting shows recurrence in the plane, cutting shows transience in space (p.73–74); 2.2.9 But does NT3 fit in the three-dimensional lattice?, Exercise 2.2.6 (p.92); 2.4.3 Comparing two networks (p.102–103), Exercise 2.4.2, 2.4.3 (p.103)"
+    loc: "2.1.1 Random walks on lattices (p.64–65); 2.1.2 The question of recurrence (p.65); 2.1.3 Polya's original question (p.67), Exercise 2.1.1 (p.67); 2.1.4 Polya's Theorem: recurrence in the plane, transience in space, Exercise 2.1.2 (p.67); 2.1.9 Rayleigh: shorting shows recurrence in the plane, cutting shows transience in space (p.73–74); 2.2.9 But does NT3 fit in the three-dimensional lattice?, Exercise 2.2.6 (p.92); 2.4.3 Comparing two networks (p.102–103), Exercise 2.4.2, 2.4.3 (p.103); 2.1.7, Exercise 2.1.5 (p.72); 2.2.5 Trees are easy to analyze (p.80); 2.4.5 Comparing general graphs with lattice graphs (p.105–107), Exercise 2.4.6 (p.110); 2.4.7 (p.112–115)"
     checked: original
-    note: "(1)은 p.67 의 Polya's Theorem 이다. 출처는 p.65 에서 출발점으로 돌아올 것이 확실하면 recurrent, 돌아오지 않을 확률이 양수이면 transient 라고 정의한다. p.67 은 폴리아의 원래 정의가 격자의 모든 점을 확률 1 로 지난다는 것이었다고 적고 두 정의가 같다고 설명하며, 엄밀한 논증은 Exercise 2.1.1 로 둔다. (2)의 (i)의 첫 부분이 이것에 해당한다. 확인 질문의 두 사람의 문제는 Exercise 2.1.2(p.67)의 것이다. 4차원 이상은 Exercise 2.2.6(p.92)이 묻는다. (3)은 p.102–103 의 정리와 따름정리를 격자에 쓴 것이다. Exercise 2.4.2(p.103)는 2차원 격자의 변마다 동전을 던져 1옴이나 2옴의 저항을 놓은 회로망이 recurrent 임을 보이라 하고, Exercise 2.4.3 은 3차원에서 같은 것을 묻는다."
+    note: "(1)은 p.67 의 Polya's Theorem 이다. 출처는 p.65 에서 출발점으로 돌아올 것이 확실하면 recurrent, 돌아오지 않을 확률이 양수이면 transient 라고 정의한다. p.67 은 폴리아의 원래 정의가 격자의 모든 점을 확률 1 로 지난다는 것이었다고 적고 두 정의가 같다고 설명하며, 엄밀한 논증은 Exercise 2.1.1 로 둔다. (2)의 (i)의 첫 부분이 이것에 해당한다. 확인 질문의 두 사람의 문제는 Exercise 2.1.2(p.67)의 것이다. 4차원 이상은 Exercise 2.2.6(p.92)이 묻는다. (3)은 p.102–103 의 정리와 따름정리를 격자에 쓴 것이다. Exercise 2.4.2(p.103)는 2차원 격자의 변마다 동전을 던져 1옴이나 2옴의 저항을 놓은 회로망이 recurrent 임을 보이라 하고, Exercise 2.4.3 은 3차원에서 같은 것을 묻는다. 반례 '이웃의 수로 하는 판정'의 나무는 p.80 의, 점마다 이웃이 셋이고 무한까지의 저항이 2/3 인 나무이다. p.107 은 점마다 이웃이 셋인 육각형 그래프가 recurrent 라고 적는다. 예 '두께가 있는 판'은 p.106 의 Corollary(평면에 알맞게 그릴 수 있는 그래프는 recurrent)와 같은 쪽의 결론이고, Exercise 2.4.6(p.110)은 3차원에는 그렇게 그릴 수 있지만 2차원에는 그릴 수 없으면서 recurrent 인 그래프를 찾게 한다. 예 '팔분공간의 격자'는 p.112–115 의 흐름이 첫 팔분공간 안에서만 흐른다는 것을 쓴다. 반례 '상수로 눌리지 않는 전도도'와 닮은 회로망이 Exercise 2.1.5(p.72)에 있다. 그것은 저항이 모든 정수 n 에서 1/2^n 이라 왼쪽으로는 전도도가 줄어든다."
   - ref: novak-polya-random-walk-theorem
-    loc: "1 Introduction, Theorem 1 (p.1)"
+    loc: "1 Introduction, Theorem 1 (p.1); 3–5절 (p.3–7)"
     checked: original
     note: "Theorem 1 이 (1)과 같은 진술이다. 출처는 같은 경로의 개수를 지수 생성함수와 베셀 함수로 어림해 증명하고, 이 항목은 그 증명을 쓰지 않는다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "12.1절 Random Walks in Euclidean Space, Example 12.1 (Eventual Return in R^1) (p.475–476), Example 12.2 (Eventual Return in R^m) (p.476–478)"
+    loc: "12.1절 Random Walks in Euclidean Space, Example 12.1 (Eventual Return in R^1) (p.475–476), Example 12.2 (Eventual Return in R^m) (p.476–478), Exercise 15 (p.486)"
     checked: original
-    note: "1, 2, 3 차원의 결과를 원점에 있을 확률의 급수로 다룬다. p.475 의 각주 표시가 붙은 문장은 이 두 예의 결과가 폴리아의 것이라고 적고 1921년 논문을 든다."
+    note: "1, 2, 3 차원의 결과를 원점에 있을 확률의 급수로 다룬다. p.475 의 각주 표시가 붙은 문장은 이 두 예의 결과가 폴리아의 것이라고 적고 1921년 논문을 든다. 연습문제 15 는 3차원의 결과에서 4차원 이상을 얻는 문제로, 힌트는 처음 세 좌표만 보라는 것이다. 이 항목은 4차원 이상에서 처음 세 좌표의 격자를 부분회로망으로 쓴다."
+  - ref: kochetkov-polya-theorem
+    loc: "1. Introduction, Polya's theorem on random walk (p.1); 3. The two-dimensional case (p.2–3)"
+    checked: original
+    note: "출처는 2차원에서 돌아올 확률이 1 이라는 것을 닫힌 걷기의 개수 C(2n, n)² 과 생성함수로 증명한다. (1)의 d = 2 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

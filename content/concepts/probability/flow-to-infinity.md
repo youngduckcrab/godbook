@@ -11,9 +11,9 @@ requires: [weighted-network, path-space-of-a-network, harmonic-function-on-a-net
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "2.4.6 Solving the type problem by flows: a variant of the cutting method (p.110–111), Exercise 2.4.8 (p.111)"
+    loc: "2.4.6 Solving the type problem by flows: a variant of the cutting method (p.110–111), Exercise 2.4.8 (p.111); 2.4.7 (p.114); 1.3.5 Currents minimize energy dissipation (p.48)"
     checked: original
-    note: "출처 p.111 은 0 에서 무한으로 가는 흐름을 (a) j_xy = j_yx, (b) x ≠ 0 이면 Σ_y j_xy = 0 으로 정의한다. (a)는 인쇄본에 이렇게 적혀 있는데 부호가 빠진 것이다. 유한한 경우의 흐름(1.3.5)처럼 j_xy = −j_yx 여야 한다. 에너지는 (1/2) Σ_{x,y} j_xy² R_xy 이다. 같은 쪽의 Theorem 은 0 에서 무한까지의 유효저항이 무한으로 가는 아무 단위 흐름의 에너지 이하라는 것이고, 흐름을 유한한 그래프 G^(r) 로 제한해 단위 전류의 에너지와 견준다. (2)가 이 정리이고 증명도 같은 길이다. p.110 은 유한한 에너지의 단위 흐름을 만들면 transient 임을 보이기에 충분하다고 적는다. 거꾸로 되돌아오지 않는 회로망에 그런 흐름이 있다는 (3)은 유한집합 바깥과의 전압이 단조증가한다는 것과 그 극한이 닿을 확률이라는 (1)로 보였다."
+    note: "출처 p.111 은 0 에서 무한으로 가는 흐름을 (a) j_xy = j_yx, (b) x ≠ 0 이면 Σ_y j_xy = 0 으로 정의한다. (a)는 인쇄본에 이렇게 적혀 있는데 부호가 빠진 것이다. 유한한 경우의 흐름(1.3.5, p.48)처럼 j_xy = −j_yx 여야 한다. 에너지는 (1/2) Σ_{x,y} j_xy² R_xy 이다. 같은 쪽의 Theorem 은 0 에서 무한까지의 유효저항이 무한으로 가는 아무 단위 흐름의 에너지 이하라는 것이고, 흐름을 유한한 그래프 G^(r) 로 제한해 단위 전류의 에너지와 견준다. (2)가 이 정리이고 증명도 같은 길이다. p.110 은 유한한 에너지의 단위 흐름을 만들면 transient 임을 보이기에 충분하다고 적는다. 거꾸로 되돌아오지 않는 회로망에 그런 흐름이 있다는 (3)은 유한집합 바깥과의 전압이 단조증가한다는 것과 그 극한이 닿을 확률이라는 (1)로 보였다. p.114 는 2차원 격자에서 만든 단위 흐름의 에너지가 무한대이고 그럴 수밖에 없다고 적는다. 반례 '단위 흐름은 있지만 에너지가 유한하지 않은 회로망'과 같은 현상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

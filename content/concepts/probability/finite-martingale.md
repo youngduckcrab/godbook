@@ -11,17 +11,17 @@ requires: [set, subset, set-operations, function, function-composition, mathemat
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: 6.1절 Expected Value of Discrete Random Variables, 소절 Martingales, Example 6.15 (p.241), Example 6.16 (p.241–242), 6.1절 연습문제 13 (p.248), 1.1절 연습문제 10 (p.14)
+    loc: 6.1절 Expected Value of Discrete Random Variables, 소절 Martingales, Example 6.15 (p.241), Example 6.16 (p.241–242), 6.1절 연습문제 13 (p.248), 1.1절 (p.11)과 연습문제 10 (p.14), 11.2절 연습문제 17 (p.425)과 31, 32 (p.431)
     checked: original
-    note: "출처 Example 6.15 는 동전 던지기의 누적 금액 S_n 에 대해 E(S_n | S_{n−1} = a, …, S_1 = r) = a 를 계산하고, 다음 판 뒤의 기대 금액이 지금의 금액과 같을 때 게임이 공정하다고 하며 'A fair game is also called a martingale.' 이라 적는다. 이 항목의 (2)가 그 말을 역사의 값마다의 등식으로 쓴 것이고, (7)이 그 계산을 서로 독립인 확률변수의 합으로 넓힌 것이다. 출처 p.241 은 게임 체계가 공정한 게임을 유리한 게임으로 바꾸지 못한다고 증명 없이 말하고 Example 6.16 에서 주식을 사고파는 규칙 하나로 보인다. 이 항목의 (4)가 유한 시각과 유계인 판돈에서의 그 진술이다. 예시 '한 번 지면 두 배로 걸기'는 1.1절 연습문제 10 이 설명하는 두 배 걸기를 두 판만 한 것이다. 예시 '되돌려 넣지 않고 꺼내기'는 6.1절 연습문제 13 과 같이 흰 공과 검은 공을 되돌려 넣지 않고 꺼내지만 묻는 것이 다르다."
+    note: "출처 Example 6.15 는 동전 던지기의 누적 금액 S_n 에 대해 E(S_n | S_{n−1} = a, …, S_1 = r) = a 를 계산하고, 다음 판 뒤의 기대 금액이 지금의 금액과 같을 때 게임이 공정하다고 하며 'A fair game is also called a martingale.' 이라 적는다. 이 항목의 (2)가 그 말을 역사의 값마다의 등식으로 쓴 것이고, (7)이 그 계산을 서로 독립인 확률변수의 합으로 넓힌 것이다. 출처 p.241 은 게임 체계가 공정한 게임을 유리한 게임으로 바꾸지 못한다고 증명 없이 말하고 Example 6.16 에서 주식을 사고파는 규칙 하나로 보인다. 이 항목의 (4)가 유한 시각과 유계인 판돈에서의 그 진술이다. 예시 '한 번 지면 두 배로 걸기'는 1.1절 연습문제 10 이 설명하는 두 배 걸기를 두 판만 한 것이다. 예시 '되돌려 넣지 않고 꺼내기'는 6.1절 연습문제 13 과 같이 흰 공과 검은 공을 되돌려 넣지 않고 꺼내지만 묻는 것이 다르다. p.11 도 두 배 걸기를 두고 'the martingale system, or any other system for that matter, cannot make the game into a favorable game' 이라 적는다. Example 6.15 는 앞면의 확률이 p 인 동전에서 p < q 이면 불리하고 p > q 이면 유리한 게임이라 하는데, 유리한 쪽이 하방 마팅게일에 해당한다. 11.2절 연습문제 17, 31, 32 는 유전자나 색칠한 칸의 비율을 재산으로 읽으면 공정한 게임이 된다는 것을 묻는다. 비율이 마팅게일이 되는 것은 예시 '되돌려 넣지 않고 꺼내기'와 같다."
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: 1.1.6 The solution as a fair game (martingale) (p.9–10)
+    loc: 1.1.6 The solution as a fair game (martingale) (p.9–10), 2.3.2절 연습문제 2.3.5 (p.95)
     checked: original
-    note: "출처는 이길 확률이 1/2 인 동전 맞추기에서 다음 판 뒤의 기대 금액이 지금의 금액과 같다는 것을 계산하고, 공정한 게임을 하는 사람의 금액으로 읽을 수 있는 확률 과정을 마팅게일이라 부른다. 역사와 조건부 기댓값으로 된 정의는 적지 않는다."
+    note: "출처는 이길 확률이 1/2 인 동전 맞추기에서 다음 판 뒤의 기대 금액이 지금의 금액과 같다는 것을 계산하고, 공정한 게임을 하는 사람의 금액으로 읽을 수 있는 확률 과정을 마팅게일이라 부른다. 역사와 조건부 기댓값으로 된 정의는 적지 않는다. 연습문제 2.3.5 는 1차원의 단순한 걷기를 신용에 한도가 없는 동전 맞추기의 재산으로 보고 마팅게일임을 보이라고 한다. (7)의 한 경우이다."
   - ref: mathlib4-ballot-and-martingales
-    loc: "Basic.lean:49–52 (Martingale), 63–69 (Submartingale), 398–405 (submartingale_of_setIntegral_le_succ), 506–515 (martingale_of_setIntegral_eq_succ), 606–613 (Submartingale.sum_smul_sub')"
+    loc: "Basic.lean:49–53 (Martingale), 63–69 (Submartingale), 113–117 (Martingale.add), 126–130 (Martingale.smul), 223–229 (Submartingale.add), 376–379 (Submartingale.smul_nonneg), 398–405 (submartingale_of_setIntegral_le_succ), 506–515 (martingale_of_setIntegral_eq_succ), 606–613 (Submartingale.sum_smul_sub')"
     checked: original
-    note: "출처는 일반 측도공간 위에서 여과(filtration)와 조건부 기댓값 함수로 마팅게일을 정의하고, 두 시각 i ≤ j 마다의 조건으로 적는다. 이 항목은 여과 대신 역사의 자료 Z_0, …, Z_N 을, 조건부 기댓값 함수 대신 역사의 값마다의 등식을 쓴다. 한 시각씩의 조건만으로 충분하다는 것은 출처의 submartingale_of_setIntegral_le_succ 와 martingale_of_setIntegral_eq_succ 이고, 이 항목에서는 (3)이다. (4)는 sum_smul_sub' 과 같은 진술이며, 출처는 판돈이 0 이상이고 위로 유계일 때 하방 마팅게일에 대해 적는다."
+    note: "출처는 일반 측도공간 위에서 여과(filtration)와 조건부 기댓값 함수로 마팅게일을 정의하고, 두 시각 i ≤ j 마다의 조건으로 적는다. 이 항목은 여과 대신 역사의 자료 Z_0, …, Z_N 을, 조건부 기댓값 함수 대신 역사의 값마다의 등식을 쓴다. 한 시각씩의 조건만으로 충분하다는 것은 출처의 submartingale_of_setIntegral_le_succ 와 martingale_of_setIntegral_eq_succ 이고, 이 항목에서는 (3)이다. (4)는 sum_smul_sub' 과 같은 진술이며, 출처는 판돈이 0 이상이고 위로 유계일 때 하방 마팅게일에 대해 적는다. (6)의 합과 상수배는 출처의 add, smul, smul_nonneg 에 대응한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

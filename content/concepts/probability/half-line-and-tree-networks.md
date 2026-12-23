@@ -11,9 +11,13 @@ requires: [weighted-network, examples-of-networks, path-space-of-a-network, harm
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "2.1.7 One Dimension is easy, but what about higher dimensions? (p.70–72), Exercise 2.1.5, 2.1.6 (p.72); 2.2.5 Trees are easy to analyze (p.77–80), Exercise 2.2.3 (p.80); 2.3.2 Simple random walk in one dimension (p.94–95), Exercise 2.3.3 (p.95)"
+    loc: "1.1.4, Exercise 1.1.3 (p.6); 2.1.7 One Dimension is easy, but what about higher dimensions? (p.70–72), Exercise 2.1.5, 2.1.6 (p.72); 2.2.5 Trees are easy to analyze (p.77–80), Exercise 2.2.3 (p.80); 2.2.7–2.2.8 (p.81–87), Exercise 2.2.4 (p.85); 2.3.2 Simple random walk in one dimension (p.94–95), Exercise 2.3.3 (p.95)"
     checked: original
-    note: "(1)은 Exercise 2.1.6(p.72)이 묻는 것이다. 그 문제는 0 이상인 정수 위에서 n 에서 n + 1 로 갈 확률이 p_n 인 걷기를 주는 회로망과, p_n 으로 쓴 되돌아옴의 판정을 묻고 답은 적지 않는다. 이 항목은 판정을 전도도로 적었다. (2)는 p.77–80 이 두 갈래로 갈라지는 나무(이 사이트의 이진 나무)에서 한 계산이다. 출처는 같은 세대의 점들의 전위가 대칭에 의해 같다고 하고 그 점들을 묶어 R_n = 1/2 + 1/4 + … + 1/2^n = 1 − 1/2^n 과 R_∞ = 1 을 얻으며, 점마다 이웃이 셋인 나무의 무한까지의 저항이 2/3 이라고 적는다. 이 항목은 대칭 대신 절단의 어림의 등호 조건을 썼다. Exercise 2.2.3(p.80)은 이진 나무의 저항을 나무 안에 같은 나무가 들어 있다는 것으로 구하게 한다. (4)의 걷기는 Exercise 2.3.3(p.95)의 것이다. 그 문제는 p > 1/2 일 때 x 에서 0 에 닿을 확률이 x ≥ 0 이면 (q/p)^x, x < 0 이면 1 임을 보이고 transient 임을 보이라고 한다. p = 2/3 인 경우는 Exercise 2.1.5(p.72)의 회로망, 곧 n 과 n + 1 사이의 저항이 1/2^n 인 직선이다."
+    note: "(1)은 Exercise 2.1.6(p.72)이 묻는 것이다. 그 문제는 0 이상인 정수 위에서 n 에서 n + 1 로 갈 확률이 p_n 인 걷기를 주는 회로망과, p_n 으로 쓴 되돌아옴의 판정을 묻고 답은 적지 않는다. 이 항목은 판정을 전도도로 적었다. (2)는 p.77–80 이 두 갈래로 갈라지는 나무(이 사이트의 이진 나무)에서 한 계산이다. 출처는 같은 세대의 점들의 전위가 대칭에 의해 같다고 하고 그 점들을 묶어 R_n = 1/2 + 1/4 + … + 1/2^n = 1 − 1/2^n 과 R_∞ = 1 을 얻으며, 점마다 이웃이 셋인 나무의 무한까지의 저항이 2/3 이라고 적는다. 이 항목은 대칭 대신 절단의 어림의 등호 조건을 썼다. Exercise 2.2.3(p.80)은 이진 나무의 저항을 나무 안에 같은 나무가 들어 있다는 것으로 구하게 한다. (4)의 걷기는 Exercise 2.3.3(p.95)의 것이다. 그 문제는 p > 1/2 일 때 x 에서 0 에 닿을 확률이 x ≥ 0 이면 (q/p)^x, x < 0 이면 1 임을 보이고 transient 임을 보이라고 한다. p = 2/3 인 경우는 Exercise 2.1.5(p.72)의 회로망, 곧 n 과 n + 1 사이의 저항이 1/2^n 인 직선이다. 예 '오른쪽으로 두 배 자주 가는 걷기'의 h 는 Exercise 2.3.3 의 식에서 x = 1 로 둔 q/p 이다. Exercise 1.1.3(p.6)은 유한한 구간에서 치우친 걷기에 맞는 저항을 묻는다. p.81 부터는 가지가 드문드문 갈라지는 나무 NT2, NT3 을 만들고, p.85 는 무한까지의 저항이 NT2 에서는 무한대이고 NT3 에서는 아니라고 적는다. Exercise 2.2.4(p.85)는 두 저항을 구하게 한다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "12.2절 Gambler's Ruin, 소절 Infinitely Rich Adversaries (p.489), 연습문제 6 (p.491)"
+    checked: original
+    note: "p.489 는 재산 z 에서 시작해 언젠가 0 이 될 확률이 q < p 이면 (q/p)^z, q ≥ p 이면 1 임을 벽이 둘인 경우의 극한으로 얻는다. (4)의 걷기에서 오른쪽의 점 z 에서 0 에 닿을 확률이고, 예 '오른쪽으로 두 배 자주 가는 걷기'의 h 가 z = 1 인 경우이다. 연습문제 6 의 첫 문장은 q < p 이면 0 에서 시작해 원점으로 돌아오지 않을 확률이 양수라고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

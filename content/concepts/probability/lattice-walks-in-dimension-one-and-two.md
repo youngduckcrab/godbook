@@ -11,17 +11,17 @@ requires: [weighted-network, examples-of-networks, path-space-of-a-network, effe
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "2.1.7 One Dimension is easy, but what about higher dimensions? (p.70–72); 2.2.3 The plane is easy (p.75–77), Exercise 2.2.2 (p.77); 2.3.2 Simple random walk in one dimension (p.94–95); 2.3.3 Simple random walk in two dimensions (p.95–96); 2.3.6 Simple random walk in two dimensions is the same as two independent one-dimensional random walks (p.99–100); 2.3.7 (p.100)"
+    loc: "2.1.7 One Dimension is easy, but what about higher dimensions? (p.70–72); 2.2.3 The plane is easy (p.75–77), Exercise 2.2.2 (p.77); 2.3.2 Simple random walk in one dimension (p.94–95), Exercise 2.3.2 (p.95); 2.3.3 Simple random walk in two dimensions (p.95–96), Exercise 2.3.6 (p.96); 2.3.6 Simple random walk in two dimensions is the same as two independent one-dimensional random walks (p.99–100); 2.3.7 Simple random walk in three dimensions is not the same as three independent random walks (p.100–101)"
     checked: original
-    note: "출처의 두 증명을 모두 따른다. (1)의 (i)은 p.70 이 무한한 한 줄의 저항이 무한대라고 한 것이다. (2)는 p.75–77 의 것이다. 출처는 원점 둘레의 정사각형 위의 점들을 묶어 저항 1/(8n + 4) 를 차례로 이은 회로망을 얻고, 그 합이 발산하며 원래 회로망의 저항은 더 클 수밖에 없다고 한다. 이 항목은 점을 묶는 대신 절단의 어림을 썼고 합이 같다. (4)는 p.94–96 의 것이다. 출처는 1차원에서 u_2n = C(2n, n)/2^(2n), 2차원에서 이항계수의 제곱의 합으로 그 제곱을 얻고, 스털링 공식으로 1/√(πn), 1/(πn) 에 가깝다는 것에서 급수의 발산을 말한다. p.99–100 은 축을 45도 돌리면 2차원의 걷기가 서로 독립인 두 1차원 걷기와 같다고 설명한다. (4)의 둘째 등식의 증명이 이 대응이다. 이 항목은 어림 대신 부등식 C(2m, m) ≥ 4^m/√(π(m + 1/2)) 를 쓴다. p.72 는 원점과의 거리가 3 인 점들을 0 으로 둔 2차원 격자의 전압을 적는데, 예 '한 변에 점이 셋인 정사각형'은 다른 모양의 유한집합에서 한 같은 종류의 계산이다."
+    note: "출처의 두 증명을 모두 따른다. (1)의 (i)은 p.70 이 무한한 한 줄의 저항이 무한대라고 한 것이다. (2)는 p.75–77 의 것이다. 출처는 원점 둘레의 정사각형 위의 점들을 묶어 저항 1/(8n + 4) 를 차례로 이은 회로망을 얻고, 그 합이 발산하며 원래 회로망의 저항은 더 클 수밖에 없다고 한다. 이 항목은 점을 묶는 대신 절단의 어림을 썼고 합이 같다. (4)는 p.94–96 의 것이다. 출처는 1차원에서 u_2n = C(2n, n)/2^(2n), 2차원에서 이항계수의 제곱의 합으로 그 제곱을 얻고, 스털링 공식으로 1/√(πn), 1/(πn) 에 가깝다는 것에서 급수의 발산을 말한다. p.99–100 은 축을 45도 돌리면 2차원의 걷기가 서로 독립인 두 1차원 걷기와 같다고 설명한다. (4)의 둘째 등식의 증명이 이 대응이다. 이 항목은 어림 대신 부등식 C(2m, m) ≥ 4^m/√(π(m + 1/2)) 를 쓴다. p.72 는 원점과의 거리가 3 인 점들을 0 으로 둔 2차원 격자의 전압을 적는데, 예 '한 변에 점이 셋인 정사각형'은 다른 모양의 유한집합에서 한 같은 종류의 계산이다. Exercise 2.2.2(p.77)는 그 격자에서 점을 묶어 얻은 어림을 정확한 값과 견주게 하는데, 이 예가 3/8 과 1/3 을 견주는 것과 같다. 예 '두 좌표가 함께 움직이는 걷기'는 p.99–100 의 서로 독립인 두 걷기를 격자의 점에 놓은 것이다. 반례 '세 좌표로 옮긴 등식'은 2.3.7 의 내용이다. 출처는 독립인 세 걷기가 원점에 있을 확률이 1차원의 세제곱이라 3차원 격자의 걷기와 맞지 않고, 다음 자리가 여덟 가지라고 적는다. Exercise 2.3.2(p.95)는 1차원이 recurrent 라는 것을 x 에서 0 보다 N 에 먼저 닿을 확률 x/N 으로 보이게 하고, Exercise 2.3.6(p.96)은 이항계수의 제곱의 합의 등식을 묻는다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "12.1절 Random Walks in Euclidean Space, Returns and First Returns, Theorem 12.1 (p.472–473); Example 12.1 (p.475–476), Example 12.2 (p.476–478); Exercise 4 (p.482)"
+    loc: "12.1절 Random Walks in Euclidean Space, Returns and First Returns, Theorem 12.1 (p.472–473); Example 12.1 (p.475–476), Example 12.2 (p.476–478); Exercise 4 (p.482), Exercise 11, 12, 13 (p.485–486)"
     checked: original
-    note: "Theorem 12.1 이 (4)의 첫 등식이다. p.472 는 길이 n 인 경로의 확률이 모두 2^(−n) 이라고 적고 원점에서 시작해 원점에서 끝나는 경로를 센다. Example 12.2 는 2차원에서 u_2n = (1/4^(2n)) C(2n, n)² 과 스털링 공식으로 급수의 발산을 말한다. 출처는 무한히 긴 경로의 표본공간 대신 n 걸음 안에 처음 돌아올 확률의 극한으로 '언젠가 돌아온다'를 정의한다(p.475)."
+    note: "Theorem 12.1 이 (4)의 첫 등식이다. p.472 는 길이 n 인 경로의 확률이 모두 2^(−n) 이라고 적고 원점에서 시작해 원점에서 끝나는 경로를 센다. Example 12.2 는 2차원에서 u_2n = (1/4^(2n)) C(2n, n)² 과 스털링 공식으로 급수의 발산을 말한다. 출처는 무한히 긴 경로의 표본공간 대신 n 걸음 안에 처음 돌아올 확률의 극한을 언젠가 돌아올 확률로 정한다(p.475). 연습문제 11 과 12 는 2차원에서 u_2n 을 다항계수의 합으로 적고 이항계수의 제곱의 합으로 C(2n, n)² 꼴을 얻게 하며, 연습문제 13 은 C(2n, n) 의 어림을 스털링 공식으로 증명하게 한다."
   - ref: kochetkov-polya-theorem
-    loc: "3. The two-dimensional case, Proposition 1 (p.2), Remark 3.1 (p.3)"
+    loc: "2. The one-dimensional case (p.1–2); 3. The two-dimensional case, Proposition 1 (p.2), Remark 3.1 (p.3)"
     checked: original
-    note: "Proposition 1 은 2차원 격자에서 길이 2n 인 닫힌 걷기의 개수가 C(2n, n)² 임을 +1 과 −1 로 된 열 두 개와의 대응으로 보인다. (4)의 둘째 등식의 증명과 같은 대응이다. 순서쌍과 네 방향을 짝짓는 방법만 다르다. Remark 3.1 은 3차원에서는 부호 셋의 조합이 여덟이고 방향이 여섯이라 같은 대응이 없다고 적는다."
+    note: "Proposition 1 은 2차원 격자에서 길이 2n 인 닫힌 걷기의 개수가 C(2n, n)² 임을 +1 과 −1 로 된 열 두 개와의 대응으로 보인다. (4)의 둘째 등식의 증명과 같은 대응이다. 순서쌍과 네 방향을 짝짓는 방법만 다르다. Remark 3.1 은 3차원에서는 부호 셋의 조합이 여덟이고 방향이 여섯이라 같은 대응이 없다고 적는다. 2절은 1차원에서 길이 2n 인 닫힌 걷기의 개수 C(2n, n) 과 생성함수로 돌아올 확률이 1 임을 보인다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

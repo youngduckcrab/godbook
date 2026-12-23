@@ -11,9 +11,9 @@ requires: [weighted-network, effective-conductance, greens-identity-on-a-network
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "2.4.3 Comparing two networks (p.102–103), Exercise 2.4.2, 2.4.3 (p.103); 2.1.9 Rayleigh: shorting shows recurrence in the plane, cutting shows transience in space (p.73–74)"
+    loc: "2.4.1 Random walks on infinite networks (p.101); 2.4.3 Comparing two networks (p.102–103), Exercise 2.4.2, 2.4.3 (p.103); 2.4.4 The k-fuzz of a graph (p.103–105); 2.1.9 Rayleigh: shorting shows recurrence in the plane, cutting shows transience in space (p.73–74); 2.2.9 But does NT3 fit in the three-dimensional lattice? (p.92)"
     checked: original
-    note: "출처 p.102 는 같은 그래프 위의 두 전도도에서 한쪽이 다른 쪽보다 작으면 단조성 법칙에 의해 작은 쪽이 transient 일 때 큰 쪽도 transient 이고 큰 쪽이 recurrent 일 때 작은 쪽도 recurrent 라 하고, 같은 쪽의 Theorem 은 u C_xy ≤ C̄_xy ≤ v C_xy (0 < u ≤ v < ∞)이면 두 걷기가 같은 유형이라 한다. 증명은 상수배한 회로망의 걷기가 같다는 것을 쓴다. p.103 의 Corollary 는 전도도가 두 양수 사이에 있으면 모든 전도도가 같은 걷기와 같은 유형이라는 것이다. (3)이 이 두 진술이다. 출처는 변의 개수가 한 수로 눌리는 그래프를 가정하지만(2.4.1, p.101) 이 항목은 그 가정을 쓰지 않는다. Exercise 2.4.2 와 2.4.3(p.103)은 격자의 변마다 1 옴이나 2 옴의 저항을 놓은 회로망을 묻는데, (3)을 쓰는 꼴이다. p.74 는 변을 잘라 낸 회로망의 저항이 유한하면 원래 회로망도 transient 라는 계획을 적는다."
+    note: "출처 p.102 는 같은 그래프 위의 두 전도도에서 한쪽이 다른 쪽보다 작으면 단조성 법칙에 의해 작은 쪽이 transient 일 때 큰 쪽도 transient 이고 큰 쪽이 recurrent 일 때 작은 쪽도 recurrent 라 하고, 같은 쪽의 Theorem 은 u C_xy ≤ C̄_xy ≤ v C_xy (0 < u ≤ v < ∞)이면 두 걷기가 같은 유형이라 한다. 증명은 상수배한 회로망의 걷기가 같다는 것을 쓴다. p.103 의 Corollary 는 전도도가 두 양수 사이에 있으면 모든 전도도가 같은 걷기와 같은 유형이라는 것이다. (3)이 이 두 진술이다. 출처는 변의 개수가 한 수로 눌리는 그래프를 가정하지만(2.4.1, p.101) 이 항목은 그 가정을 쓰지 않는다. Exercise 2.4.2 와 2.4.3(p.103)은 격자의 변마다 1 옴이나 2 옴의 저항을 놓은 회로망을 묻는데, (3)을 쓰는 꼴이다. 예 '저항이 1 과 2 사이인 반직선'은 같은 발상을 반직선에서 쓴 것이다. p.74 는 변을 잘라 낸 회로망의 저항이 유한하면 원래 회로망도 transient 라는 계획을 적는다. p.92 는 3차원 격자에서 무한까지의 저항이 유한한 무한 부분그래프를 찾은 것으로 증명을 끝내는데, (2)를 쓰는 꼴이다. p.104–105 의 Theorem 은 한 그래프가 다른 그래프의 k-fuzz(k 걸음 안에 갈 수 있는 두 점을 변으로 이은 그래프)에 들어가면 transient 가 옮겨 간다는 것으로, 단사 함수로 견주는 (2)와 같은 종류의 비교를 더 넓힌 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

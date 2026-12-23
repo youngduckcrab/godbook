@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처의 Martingale Stopping Theorem(p.9–10)은 세상에 있는 돈이 유한하고 그 돈을 모두 따거나 그만큼 빚지면 멈춰야 한다는 조건 아래, 공정한 게임은 무작위 시각에 멈추어도 공정하다고 진술하며 증명은 적지 않는다. 유계인 것이 출처에서는 돈이고 이 항목에서는 멈춤 시각이므로 가정이 다르다. 출처는 정리 앞(p.9)에서 앞일을 아는 사람이 멈출 때를 고르면 공정함이 깨지고, 빚을 얼마든지 질 수 있는 사람이 재산이 1 이 될 때까지 하면 1 을 딴다고 적는다. 반례 '앞일을 보고 멈추기'가 앞의 것에 대응하고, 반례 '유계가 아닌 멈춤 시각'은 뒤의 것과 발상이 같은 예를 두 배 걸기로 든 것이다. 연습문제 2.3.5 는 신용에 한도가 없는 동전 맞추기가 마팅게일임을 보이고 반드시 돈을 따는 멈춤 방법을 적으라고 한다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: 12.2절 Gambler's Ruin, 소절 Historical Remarks (p.489–490), 6.1절 연습문제 12 (p.248), 11.2절 연습문제 27 의 (c) (p.428)
+    loc: 12.2절 Gambler's Ruin, 소절 Historical Remarks (p.489–490), 6.1절 연습문제 8, 10, 12 (p.248), 11.2절 연습문제 27 의 (c) (p.428)와 28 (p.428–429)
     checked: original
-    note: "출처 p.490 은 드무아브르의 논법을 설명하면서, 공정한 게임을 이어 하다 멈추어도 기댓값이 유지된다는 사실에는 증명이 필요하고 그것이 마팅게일 이론의 중심 정리의 하나라고 적는다. 6.1절 연습문제 12 는 두 배 걸기를 이기거나 여섯 번 잇달아 지면 그만둘 때의 기대 수익을 묻는데, 예시 '두 배로 걸다가 이기거나 N 판을 지면 멈추기'에서 N = 6 으로 둔 것이다. 11.2절 연습문제 27 의 (c)의 괄호 안 글은 판 수에 한도가 없으면 상태가 무한한 공정한 게임이 끝까지 공정하지 않을 수 있다고 하고, 1 을 가지고 시작해 2 가 될 때까지 하는 동전 던지기를 예로 든다."
+    note: "출처 p.490 은 드무아브르의 논법을 설명하면서, 공정한 게임을 이어 하다 멈추어도 기댓값이 유지된다는 사실에는 증명이 필요하고 그것이 마팅게일 이론의 중심 정리의 하나라고 적는다. 6.1절 연습문제 12 는 두 배 걸기를 이기거나 여섯 번 잇달아 지면 그만둘 때의 기대 수익을 묻는데, 예시 '두 배로 걸다가 이기거나 N 판을 지면 멈추기'에서 N = 6 으로 둔 것이다. 11.2절 연습문제 27 의 (c)의 괄호 안 글은 판 수에 한도가 없으면 상태가 무한한 공정한 게임이 끝까지 공정하지 않을 수 있다고 하고, 1 을 가지고 시작해 2 가 될 때까지 하는 동전 던지기를 예로 든다. 6.1절 연습문제 10 은 값이 1 달러 오르면 팔고 그만두는 규칙을 스무 날 동안 쓸 때의 이익을 묻는다. 예시 '$1$을 따면 멈추는 세 판의 동전 던지기'와 같은 규칙이고 시각의 끝만 다르다. 연습문제 8 은 아들을 낳거나 아이가 셋이 되면 멈추는 가족의 아들과 딸의 수의 기댓값을 묻는다. 11.2절 연습문제 28 은 정해진 무늬가 처음 나올 때까지 동전을 던지는 횟수의 기댓값을 공정한 내기의 들어온 돈과 나간 돈을 같게 놓아 구하고, 이 논법을 정당화하는 데 마팅게일 이론의 정리가 쓰였다고 적는다."
   - ref: mathlib4-ballot-and-martingales
-    loc: "OptionalStopping.lean:38–60 (Submartingale.expected_stoppedValue_mono), 63–80 (submartingale_of_expected_stoppedValue_mono), 82–90 (submartingale_iff_expected_stoppedValue_mono), 92–110 (Submartingale.stoppedProcess)"
+    loc: "OptionalStopping.lean:38–61 (Submartingale.expected_stoppedValue_mono), 63–80 (submartingale_of_expected_stoppedValue_mono), 82–90 (submartingale_iff_expected_stoppedValue_mono), 92–107 (Submartingale.stoppedProcess)"
     checked: original
     note: "출처는 유계인 두 멈춤 시각 τ ≤ π 에서 하방 마팅게일을 τ 에서 멈춘 값의 기댓값이 π 에서 멈춘 값의 기댓값 이하라는 것, 곧 이 항목의 (3)의 (iii)을 먼저 증명하고, 그것으로 멈춘 과정이 하방 마팅게일임을 얻는다. 이 항목은 순서를 바꾸어 판돈을 거는 꼴(finite-martingale 의 (4))로 멈춘 과정을 먼저 얻고 거기서 (3)을 얻는다. (4)에서 한 사건 위에서는 t 에, 밖에서는 t + 1 에 멈추는 시각을 쓰는 것은 출처의 submartingale_of_expected_stoppedValue_mono 의 증명과 같은 발상이다."
 status: reviewed

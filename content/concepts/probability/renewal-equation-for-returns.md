@@ -11,9 +11,9 @@ requires: [weighted-network, path-space-of-a-network, recurrent-network, hitting
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "12.1 Random Walks in Euclidean Space, Theorem 12.2 (p.473), Example 12.1 (p.475–476)"
+    loc: "12.1 Random Walks in Euclidean Space, Theorem 12.2 (p.473), Theorem 12.3 (p.474–475), Example 12.1 (p.475–476), Example 12.2 (p.476–477)"
     checked: original
-    note: "출처의 Theorem 12.2(p.473)는 정수 위의 대칭인 걷기에서 u_{2n} = f_0 u_{2n} + f_2 u_{2n−2} + … + f_{2n} u_0 를 경로를 처음 돌아온 시각으로 나누어 세어 증명한다. (1)은 같은 논법을 회로망의 경로 공간에서 한 것이다. 출처는 이 등식을 생성함수의 등식으로 바꾸어 f_{2m} 을 구한다."
+    note: "출처의 Theorem 12.2(p.473)는 정수 위의 대칭인 걷기에서 u_{2n} = f_0 u_{2n} + f_2 u_{2n−2} + … + f_{2n} u_0 를 경로를 처음 돌아온 시각으로 나누어 세어 증명한다. (1)은 같은 논법을 회로망의 경로 공간에서 한 것이다. 출처는 이 등식을 생성함수의 등식으로 바꾸어 f_{2m} 을 구한다(Theorem 12.3). Example 12.2(p.476–477)는 같은 등식을 m 차원으로 넓히고(식 12.2), 원점에 있을 확률의 합 u 가 유한하면 언젠가 돌아올 확률이 (u − 1)/u, 무한대이면 1 이라는 것을 생성함수의 x → 1 극한으로 얻는다. (3)과 같은 결론이다."
   - ref: novak-polya-random-walk-theorem
     loc: "2 Loop decomposition (p.1–3)"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "2.3.1 Recurrence is equivalent to an infinite expected number of returns (p.93–94), Exercise 2.3.1 (p.94); 2.4.2 The type problem, Exercise 2.4.1 (p.102)"
     checked: original
     note: "출처 p.93 은 돌아올 확률을 u 라 하고, 출발할 때를 세어 원점에 정확히 k 번 있을 확률을 u^k(1 − u) 로 적지만 바로 아래의 기댓값의 급수에서는 k u^{k−1}(1 − u) 를 더한다. 출발할 때를 세면 뒤의 지수가 맞다. 출처 p.93–94 는 이렇게 원점에 있는 횟수의 기댓값 m = 1/(1 − u) 를 얻고, m = Σ u_n 이므로 Σ u_n 이 발산하면 recurrent, 수렴하면 transient 라 한다. (3)과 (4)가 이 내용이다. Exercise 2.3.1(p.94)은 x 에서 출발해 y 를 찾는 횟수의 기댓값 N_xy 가 유한한 것이 정확히 transient 일 때라는 것을 묻고, Exercise 2.4.1(p.102)은 recurrent 인지가 기준점에 따라 달라지지 않는다는 것을 묻는다. (5)가 두 연습문제의 내용이다."
+  - ref: kochetkov-polya-theorem
+    loc: "2. The one-dimensional case (p.1–2); 3. The two-dimensional case (p.2)"
+    checked: original
+    note: "출처는 고리(loop, 원점에서 시작해 원점에서 끝나는 걷기)를 처음 돌아올 때까지의 고리와 나머지로 끊어 생성함수의 등식 B(t) = P(t)B(t) + 1 을 얻는다. (1)과 같은 발상이다. 거기서 돌아올 확률이 1 − 1/lim b(x) (x → 1)라 하고, 2차원에서도 같은 길을 쓴다. (3)의 등식에 대응한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

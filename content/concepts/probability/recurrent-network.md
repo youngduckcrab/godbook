@@ -10,13 +10,13 @@ summary: 회로망의 점 o 에서 출발한 걷기가 N 걸음 안에 o 로 돌
 requires: [weighted-network, path-space-of-a-network, hitting-probability-in-a-network, finite-networks-and-reversible-chains, first-hitting-path-space, mean-first-passage-and-recurrence-times, sum-over-a-finite-set, tail-of-a-sequence, limit-of-sum-and-product, limits-preserve-inequalities, monotone-convergence-theorem, well-ordering-principle, mathematical-induction, walk-on-an-interval, examples-of-networks]
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "2.1.2 The question of recurrence (p.65, p.67); 2.1.3 Polya's original question (p.67), Exercise 2.1.1 (p.67); 2.1.7, Exercise 2.1.5, 2.1.6 (p.72); 2.4.2 The type problem (p.102)"
+    loc: "2.1.2 The question of recurrence (p.65, p.67); 2.1.3 Polya's original question (p.67), Exercise 2.1.1 (p.67); 2.1.7, Exercise 2.1.5, 2.1.6 (p.72); 2.3.2, Exercise 2.3.3 (p.95); 2.4.2 The type problem (p.102)"
     checked: original
-    note: "출처 p.65 는 출발점으로 돌아오는 것이 확실하면 걷기를 recurrent, 돌아오지 않을 확률이 양수이면 transient 라 하고, 돌아오지 않을 확률을 p_esc 로 쓴다. p.102 는 무한 회로망의 걷기에 같은 말을 쓴다. 출처는 확률을 재는 공간을 따로 적지 않는다. 이 항목은 N 걸음 안에 돌아올 확률의 극한으로 정의했다. 출처 p.67 은 모든 점을 지난다는 폴리아의 정의와 출발점으로 돌아온다는 정의가 같다고 하면서 돌아올 때마다 목표 점에 닿을 기회가 있다는 논법을 말로 적고, Exercise 2.1.1(p.67)은 그 논법을 엄밀하게 쓰라고 한다. (3)이 이 연습문제와 이어지고, 증명은 이웃의 확률을 평균하는 다른 길이다. 예 '전도도가 두 배씩 커지는 반직선'은 Exercise 2.1.5(p.72)의 저항이 1/2^n 인 직선에서 오른쪽 절반만 남긴 것이고, Exercise 2.1.6(p.72)은 0 이상인 정수 위의 걷기가 언제 recurrent 인지를 묻는다."
+    note: "출처 p.65 는 출발점으로 돌아오는 것이 확실하면 걷기를 recurrent, 돌아오지 않을 확률이 양수이면 transient 라 하고, 돌아오지 않을 확률을 p_esc 로 쓴다. p.102 는 무한 회로망의 걷기에 같은 말을 쓴다. 출처는 확률을 재는 공간을 따로 적지 않는다. 이 항목은 N 걸음 안에 돌아올 확률의 극한으로 정의했다. 출처 p.67 은 모든 점을 지난다는 폴리아의 정의와 출발점으로 돌아온다는 정의가 같다고 하면서 돌아올 때마다 목표 점에 닿을 기회가 있다는 논법을 말로 적고, Exercise 2.1.1(p.67)은 그 논법을 엄밀하게 쓰라고 한다. (3)이 이 연습문제와 이어지고, 증명은 이웃의 확률을 평균하는 다른 길이다. 예 '전도도가 두 배씩 커지는 반직선'은 Exercise 2.1.5(p.72)의 저항이 1/2^n 인 직선에서 오른쪽 절반만 남긴 것이고, Exercise 2.1.6(p.72)은 0 이상인 정수 위의 걷기가 언제 recurrent 인지를 묻는다. Exercise 2.3.3(p.95)은 오른쪽으로 갈 확률 p 가 1/2 보다 큰 직선 위의 걷기에서 0 에 닿을 확률이 x < 0 이면 1, x ≥ 0 이면 (q/p)^x 임을 보이고 transient 임을 보이라고 한다. 한쪽 이웃에서만 닿을 확률이 1 이라는 것이 반례 '이웃 하나에서만 닿을 확률이 1 인 점'과 같은 현상이다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "12.1 Random Walks in Euclidean Space, Example 12.1 (p.475)"
+    loc: "12.1 Random Walks in Euclidean Space, Example 12.1 (p.475–476)"
     checked: original
-    note: "출처 p.475 는 언젠가 돌아온다는 말을 조심해야 한다면서 무한히 긴 걷기의 집합 대신 길이 n 의 걷기만 쓰고, 시각 n 까지 처음 돌아왔을 확률 w_n 의 극한 w_* 를 언젠가 돌아올 확률로 정한다. F_N(o)의 극한으로 F(o)를 정한 것은 이 방법을 회로망에 옮긴 것이다."
+    note: "출처 p.475 는 언젠가 돌아온다는 말을 조심해야 한다면서 무한히 긴 걷기의 집합 대신 길이 n 의 걷기만 쓰고, 시각 n 까지 처음 돌아왔을 확률 w_n 의 극한 w_* 를 언젠가 돌아올 확률로 정한다. F_N(o)의 극한으로 F(o)를 정한 것은 이 방법을 회로망에 옮긴 것이다. p.476 의 w_2n = f_2 + f_4 + … + f_2n 은 (1)의 (i)의 등식과 같은 것이다."
   - ref: novak-polya-random-walk-theorem
     loc: "1 Introduction (p.1)"
     checked: original

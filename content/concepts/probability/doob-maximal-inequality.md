@@ -11,9 +11,9 @@ requires: [set, set-operations, function, prime-number, well-ordering-principle,
 proof: full
 sources:
   - ref: mathlib4-ballot-and-martingales
-    loc: "OptionalStopping.lean:113–135 (smul_le_stoppedValue_hittingBtwn), 137–222 (maximal_ineq)"
+    loc: "OptionalStopping.lean:113–135 (smul_le_stoppedValue_hittingBtwn), 137–219 (maximal_ineq)"
     checked: original
-    note: "출처의 maximal_ineq 는 0 이상인 하방 마팅게일에 대해 (1)의 (i)의 첫 부등식과 같은 진술이다. 출처의 증명은 최댓값이 ε 이상이 되는 첫 시각에 멈춘 값과 마지막 값을 선택적 멈춤 정리로 견준다. 이 항목은 그 첫 시각의 값에 따라 사건을 유한 개로 나누어 직접 더하고, 첫 부등식에는 0 이상이라는 가정을 두지 않았다. 출처는 문헌에 따라 '두브의 최대 부등식'이 이 부등식에서 따라 나오는 Lᵖ 부등식을 가리키기도 한다고 적는다."
+    note: "출처의 maximal_ineq 는 0 이상인 하방 마팅게일에 대해 (1)의 (i)의 첫 부등식과 같은 진술이다. 출처의 증명은 최댓값이 ε 이상이 되는 첫 시각에 멈춘 값과 마지막 값을 선택적 멈춤 정리로 견준다. 이 항목은 그 첫 시각의 값에 따라 사건을 유한 개로 나누어 직접 더하고, 첫 부등식에는 0 이상이라는 가정을 두지 않았다. 출처는 문헌에 따라 Doob's maximal inequality 라는 이름이 이 부등식에서 따라 나오는 Lᵖ 부등식을 가리키기도 한다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

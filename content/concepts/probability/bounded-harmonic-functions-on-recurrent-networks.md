@@ -11,9 +11,9 @@ requires: [weighted-network, examples-of-networks, path-space-of-a-network, harm
 proof: full
 sources:
   - ref: doyle-snell-random-walks-and-electric-networks
-    loc: "1.1.6 The solution as a fair game (martingale) (p.9–10); 1.2.2 Harmonic functions in two dimensions (p.13–14); 2.1.3 Polya's original question (p.67); 2.4.2 The type problem (p.102)"
+    loc: "1.1.6 The solution as a fair game (martingale) (p.9–10); 1.2.2 Harmonic functions in two dimensions (p.13–14); 2.1.3 Polya's original question (p.67); 2.1.7, Exercise 2.1.5 (p.72); 2.2.5 Trees are easy to analyze (p.77–80); 2.3.2, Exercise 2.3.3 (p.95); 2.4.2 The type problem (p.102)"
     checked: original
-    note: "출처의 1.1.6 은 조화함수의 값을 공정한 내기의 돈으로 읽고, 가장자리에 닿을 때 멈춘 값의 기댓값으로 디리클레 문제의 해와 그 유일성을 설명한다. 1.2.2 는 평면의 유한한 점의 집합에서도 같은 논법이 통한다고 적는다(p.14). (1)의 증명은 이 방법을 무한한 회로망에서 한 점에 닿을 때 멈추는 것으로 바꾼 것이다. 반례 '정수 위의 유계가 아닌 함수'의 첫 함수와 같은 꼴이 1.1.6 의 f(x) = x 이다. 1.1.6 은 빚을 얼마든지 질 수 있으면 0 에서 시작해 1 이 될 때 멈추는 내기가 공정하지 않게 된다는 예를 드는데, 유계라는 가정이 필요한 까닭과 같은 종류의 것이다. 되돌아오는 회로망에서는 어느 점에서 출발해도 정해진 점에 닿는다는 것은 p.67 이 격자에서 설명한다."
+    note: "출처의 1.1.6 은 조화함수의 값을 공정한 내기의 돈으로 읽고, 가장자리에 닿을 때 멈춘 값의 기댓값으로 디리클레 문제의 해와 그 유일성을 설명한다. 1.2.2 는 평면의 유한한 점의 집합에서도 같은 논법이 통한다고 적는다(p.14). (1)의 증명은 이 방법을 무한한 회로망에서 한 점에 닿을 때 멈추는 것으로 바꾼 것이다. 반례 '정수 위의 유계가 아닌 함수'의 첫 함수와 같은 꼴이 1.1.6 의 f(x) = x 이다. 1.1.6 은 빚을 얼마든지 질 수 있으면 0 에서 시작해 1 이 될 때 멈추는 내기가 공정하지 않게 된다는 예를 드는데, 유계라는 가정이 필요한 까닭과 같은 종류의 것이다. 되돌아오는 회로망에서는 어느 점에서 출발해도 정해진 점에 닿는다는 것은 p.67 이 격자에서 설명한다. Exercise 2.3.3(p.95)이 구하게 하는, 0 에 닿을 확률 h_x 는 되돌아오지 않는 회로망에서 0 밖에서 조화이고 유계이며 상수가 아닌 함수로 (3)의 뒤 문장의 예이다. p = 2/3 이면 x ≥ 0 에서 2^(−x) 이고, 이것이 반례 '두 배씩 커지는 반직선의 조화함수'의 끝에 나오는 함수의 값이다. 저항이 1/2^n 인 직선은 Exercise 2.1.5(p.72)에 있고, (5)의 나무는 p.77–80 에서 무한까지의 저항이 1 임을 계산한 나무이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
