@@ -6,9 +6,8 @@ level: undergrad
 order: 59
 track: 기초
 requires: [language-of-math, number-theory-intro, abstract-algebra, analysis-intro, riemann-integral, group-actions-and-sylow, linear-algebra-2, set-theory-size-order-choice, mathematical-logic-intro, computability-and-incompleteness, topology-intro, lebesgue-integration, combinatorics-and-graphs, discrete-probability, ramsey-and-probabilistic-method, polynomials-fields-and-galois, ring-theory-2, linear-algebra-4, groebner-bases, transcendental-numbers, complex-numbers]
-status: in-progress
-planned_units:
-  - 타입과 생략 정리
+status: complete
+planned_units: []
 ---
 
 유리수의 순서와 실수의 순서는 다릅니다. 실수에서는 공집합이 아니고 위로 유계인 집합마다 상한이 있고 유리수에서는 그렇지 않습니다. 그런데 순서 기호와 "모든", "어떤"만으로 적은 문장 하나로 이 차이를 말할 수 있을까요? 말할 수 없습니다. 두 순서에서는 그런 문장이 모두 똑같이 참이거나 똑같이 거짓입니다. 모형론은 이런 일을 다룹니다. 정해진 언어의 문장이 구조를 얼마나 구별하는지, 어떤 문장들을 참으로 만드는 구조에는 무엇이 있는지를 묻습니다.
