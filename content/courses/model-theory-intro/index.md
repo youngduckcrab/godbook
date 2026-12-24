@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, number-theory-intro, abstract-algebra, analysis-intro, riemann-integral, group-actions-and-sylow, linear-algebra-2, set-theory-size-order-choice, mathematical-logic-intro, computability-and-incompleteness, topology-intro, lebesgue-integration, combinatorics-and-graphs, discrete-probability, ramsey-and-probabilistic-method, polynomials-fields-and-galois, ring-theory-2, linear-algebra-4, groebner-bases, transcendental-numbers, complex-numbers]
 status: in-progress
 planned_units:
-  - 대수적으로 닫힌 체
   - 실폐체와 타르스키의 정리
   - 타입과 생략 정리
 ---
