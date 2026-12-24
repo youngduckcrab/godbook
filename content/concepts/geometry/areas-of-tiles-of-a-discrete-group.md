@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "출처는 삼각형군의 부분군의 fundamental domain 을 오른쪽 잉여류의 대표로 옮긴 것의 합집합으로 만들고, 두 영역의 넓이의 비로 지표를 구한다. (3)의 (i)의 증명이 같은 구성을 쓴다. 이 항목은 넓이가 영역을 고르는 것과 무관하다는 것을 (2)에서 먼저 증명하고, 지표가 유한하다는 것을 두 넓이가 있다는 가정에서 얻는다."
   - ref: martelli-geometric-topology
-    loc: "3.1.4 Coverings, p.76; 3.4.2 Fundamental domain of manifolds, Proposition 3.4.4, p.91"
+    loc: "3.1.4 Coverings, p.76; 3.2.3 Polygons, Proposition 3.2.9, p.80; 3.4.2 Fundamental domain of manifolds, Proposition 3.4.4, p.91"
     checked: original
-    note: "3.1.4 는 고정점 없이 작용하는 이산군과 그 부분군에서 몫다양체의 부피의 비가 지표라고 적고, Proposition 3.4.4 는 fundamental domain 의 부피가 몫다양체의 부피와 같다는 것을 증명한다. 둘을 합치면 고정점이 없는 경우의 (2)와 (3)이 된다. 이 항목은 몫공간을 쓰지 않고 한 조각을 다른 조각으로 잘라 옮겨 비교하며, 고정점이 있는 군도 허락한다."
+    note: "3.1.4 는 고정점 없이 작용하는 이산군과 그 부분군에서 몫다양체의 부피의 비가 지표라고 적고, Proposition 3.4.4 는 fundamental domain 의 부피가 몫다양체의 부피와 같다는 것을 증명한다. 둘을 합치면 고정점이 없는 경우의 (2)와 (3)이 된다. 이 항목은 몫공간을 쓰지 않고 한 조각을 다른 조각으로 잘라 옮겨 비교하며, 고정점이 있는 군도 허락한다. Proposition 3.2.9 는 이상 꼭짓점의 각을 0 으로 세어 다각형의 넓이를 각으로 적고, 예시 '기본 영역의 넓이'의 π/3 이 각이 π/3, π/3, 0 인 경우이다."
+  - ref: cohen-introduction-modular-forms
+    loc: "6.1 Types of Subgroups, Exercise 6.1 과 그 앞뒤 문단, p.42; 6.2 Modular Forms on Subgroups, p.43–44"
+    checked: original
+    note: "Exercise 6.1 은 정수 행렬의 군의 covolume 이 π/3 임을 보이라는 연습문제이고, 예시 '기본 영역의 넓이'가 이 값이다. 출처는 가로로 미는 군의 너비 1 인 세로 띠는 부피가 무한하다고 적고, 반례 '쌍곡 넓이를 갖지 않는 조각'이 같은 띠이다. p.43–44 는 오른쪽 잉여류의 대표로 기본 영역을 옮겨 합친 것을 부분군의 기본 영역으로 삼는다. (3)의 (i)의 구성이다."
+  - ref: stein-modular-forms
+    loc: "3.3.1 Manin’s Trick, Proposition 3.10, p.41–42; 3.8 Exercises, Exercise 3.3, p.60"
+    checked: original
+    note: "왼쪽 아래 성분이 N 의 배수인 행렬의 군 Γ₀(N) 의 오른쪽 잉여류를 아랫줄 (c : d) 로 분류한다. Exercise 3.3 은 N 이 소수인 경우의 잉여류의 개수를 묻고, 예시 '지표가 3인 부분군'이 N = 2 인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

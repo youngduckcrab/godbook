@@ -11,13 +11,17 @@ requires: [set, set-operations, function, finite-set, order-properties-of-reals,
 proof: full
 sources:
   - ref: mathlib4-upper-half-plane
-    loc: "CoxeterSystem.length, length_eq_zero_iff, length_inv, length_mul_le, Mathlib/GroupTheory/Coxeter/Length.lean:71–121; length_simple_mul, 185–187; IsLeftDescent, exists_leftDescent_of_ne_one, isLeftDescent_iff, not_isLeftDescent_iff, 246–297"
+    loc: "CoxeterSystem.length, length_eq_zero_iff, length_inv, length_mul_le, Mathlib/GroupTheory/Coxeter/Length.lean:71–118; length_simple_mul, 185–187; IsLeftDescent, exists_leftDescent_of_ne_one, isLeftDescent_iff, not_isLeftDescent_iff, 246–295"
     checked: original
     note: "출처는 콕세터 체계의 군에서 생성원을 곱해 원소를 쓰는 데 드는 최소 개수를 길이로 정하고, 길이가 0 인 원소가 항등원뿐이라는 것, 역원의 길이, 곱의 길이의 부등식을 보인다. (1)이 이 사실들이다. 생성원 하나를 왼쪽에 곱하면 길이가 정확히 1 바뀐다는 것(length_simple_mul)을 출처는 길이의 홀짝을 주는 준동형으로 얻고, 이 항목의 (2)는 반쪽에 관한 가정에서 얻는다. 길이가 1 줄어드는 생성원을 left descent 라 부르는 것이 (2)의 (나)의 경우이다."
   - ref: martelli-coxeter-polyhedra
-    loc: "4.2 Coxeter polyhedron, Theorem 27, p.19"
+    loc: "4.2 Coxeter polyhedron, p.18, Theorem 27, p.19"
     checked: original
-    note: "출처는 콕세터 다면체의 면의 반사로 생성된 군이 다면체를 옮긴 조각들로 공간을 겹침 없이 채운다는 것과 그 군의 표시를, 조각을 이어 붙인 공간이 원래 공간의 피복이라는 것으로 보이는 증명의 줄거리를 적는다. 이 항목은 피복을 쓰지 않고, 조각이 겹치지 않는다는 부분을 낱말의 길이에 대한 귀납으로 얻기 위한 군론의 진술이다."
+    note: "출처는 콕세터 다면체의 면의 반사로 생성된 군이 다면체를 옮긴 조각들로 공간을 겹침 없이 채운다는 것과 그 군의 표시를, 조각을 이어 붙인 공간이 원래 공간의 피복이라는 것으로 보이는 증명의 줄거리를 적는다. 이 항목은 피복을 쓰지 않고, 조각이 겹치지 않는다는 부분을 낱말의 길이에 대한 귀납으로 얻기 위한 군론의 진술이다. 출처는 실수 직선의 선분도 콕세터 다면체로 치며, 그 양 끝점의 반사가 생성하는 군이 예시 '직선 위의 두 거울'의 군이다."
+  - ref: kahle-stump-inversions-descents
+    loc: "2 Probability distributions from Coxeter group statistics, Inv 와 Des 의 정의 p.3–4, 식 (2.2) p.4"
+    checked: original
+    note: "출처는 순열의 역전과 내림을 유한 콕세터 군의 양의 근으로 다시 정의하고, 역전의 수의 생성함수가 [d₁]_z ⋯ [d_n]_z 라고 적는다. 예시 '좌표 네 개의 순서'에서 길이마다 센 원소의 개수 1, 3, 5, 6, 5, 3, 1 은 대칭군 S₄ 에서의 이 곱 [2]_z[3]_z[4]_z 의 계수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

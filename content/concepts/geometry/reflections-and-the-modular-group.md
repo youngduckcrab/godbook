@@ -11,9 +11,21 @@ requires: [complex-conjugate, special-linear-group, moebius-action-on-upper-half
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "3.1.3 Discrete groups, Example 3.1.12, p.76; 3.3.1 Triangles, p.84; 3.4.1 Fundamental and Dirichlet domains, Figure 3.15, Exercise 3.4.3, p.90"
+    loc: "3.1.3 Discrete groups, Example 3.1.12, p.76; 3.3.1 Triangles, p.84; 3.4.1 Fundamental and Dirichlet domains, Figure 3.15, Exercise 3.4.3, p.90; 3.4.6 Coxeter polyhedra, p.93; 3.6.4 Hyperbolic, flat, and elliptic orbifolds, Example 3.6.16, p.105, Figure 3.22, p.106"
     checked: original
-    note: "출처는 이상점 하나를 꼭짓점으로 갖는 삼각형이 정수 행렬의 군의 'fundamental domain' 임을 보이는 일을 연습문제로 둔다. 이 항목의 (5)에서 𝐅 가 Γ⁺-조각이라는 것이 이에 해당한다. 출처의 Example 3.1.12 는 이 군을 'modular group' 이라 부르고 −1/z 가 i 를 고정하는 것을 적는다. 3.3.1절은 ∞ 를 허락한 세 수 (a, b, c) 마다 각이 π/a, π/b, π/c 인 삼각형을 되풀이해 비추는 타일 깔기를 말하고, (2, 3, ∞) 라는 이름은 이 표기에서 왔다. 반사군으로 보는 것은 출처의 'Coxeter polyhedra' 절(3.4.6)의 일반론을 이상점이 있는 삼각형에 쓴 것이다."
+    note: "출처는 이상점 하나를 꼭짓점으로 갖는 삼각형이 정수 행렬의 군의 'fundamental domain' 임을 보이는 일을 연습문제로 둔다. 이 항목의 (5)에서 𝐅 가 Γ⁺-조각이라는 것이 이에 해당한다. 출처의 Example 3.1.12 는 이 군을 'modular group' 이라 부르고 −1/z 가 i 를 고정하는 것을 적는다. 3.3.1절은 ∞ 를 허락한 세 수 (a, b, c) 마다 각이 π/a, π/b, π/c 인 삼각형을 되풀이해 비추는 타일 깔기를 말하고, 본문의 (2, 3, ∞) 는 이 표기를 따른 것이다. 반사군으로 보는 것은 출처의 'Coxeter polyhedra' 절(3.4.6)의 일반론을 이상점이 있는 삼각형에 쓴 것이다. Figure 3.22 는 정수 행렬의 군으로 나눈 몫을 각이 π/3, π/2, 0 인 삼각형의 변을 따라 거울상을 붙여 얻는다. 이 삼각형이 𝐅⁺ 이고, 위수 2 와 3 의 점 둘이 (6)의 i 와 ρ + 1 에 해당한다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.2 Basic Results, Proposition 3.8, p.13; 6.1 Types of Subgroups, Exercise 6.1, p.42"
+    checked: original
+    note: "Proposition 3.8 은 정수 행렬의 군이 S, T 로 생성되고 관계가 S² = −I, (ST)³ = −I 로 생성된다고 증명 없이 적는다. (4)의 표시는 이것을 {I₂, −I₂} 로 나눈 꼴이다. Exercise 6.1 의 π/3 이 (5)의 𝐅 의 넓이이다."
+  - ref: mathlib4-modular-forms
+    loc: "Mathlib/NumberTheory/Modular.lean:679 (cases_of_mem_fd_smul_mem_fd), 706 (stabilizer_of_ne), 722 (stabilizer_I), 732 (stabilizer_ρ)"
+    checked: original
+    note: "𝐅 의 점을 𝐅 로 옮기는 정수 행렬과 𝐅 의 점의 안정자를 행렬 계산으로 분류한다. (6)과 (7)에서 방향을 보존하는 원소에 대한 부분과 겹친다. 이 항목은 반사군의 타일 깔기에서 얻는다."
+  - ref: moller-fundamental-group-covering-spaces
+    loc: "4절 The van Kampen theorem, Example 4.2, p. 10"
+    checked: original
+    note: "위수가 2 와 3 인 두 순환군의 자유곱이 PSL(2, Z) 라고 증명 없이 적는다. (4)의 표시 ⟨a, b | a² = 1, b³ = 1⟩ 가 이 자유곱의 것이다."
 status: reviewed
 review_note: "2026-12-24 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-24

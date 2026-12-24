@@ -14,6 +14,10 @@ sources:
     loc: "3.4.2 Fundamental domain of manifolds, Proposition 3.4.4, p.91; 3.4.3 Asteroids, p.91"
     checked: original
     note: "Proposition 3.4.4 는 고정점 없이 작용하는 이산군에서 디리클레 영역이 콤팩트인 것과 몫다양체가 콤팩트인 것이 같다고 하고, 모든 점이 p 의 궤도의 점에서 거리 δ 안에 있으면 디리클레 영역이 반지름 δ 인 공의 폐포에 든다는 것으로 증명한다. (2)의 증명이 같은 생각을 쓴다. 이 항목은 몫공간 대신 콤팩트 집합 하나를 옮긴 것이 𝔥 를 덮는다는 조건으로 적고, 고정점이 있는 군도 허락한다. 3.4.3 은 영역의 facet 하나가 다른 조각 하나와 맞닿고 그 조각을 옮기는 원소가 facet 을 짝짓는다고 설명한다. (3)은 면을 정의하지 않고 경계의 점에 대해 말한 것이다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.2 Basic Results, Proposition 3.8 과 그 뒤 문단, p.13"
+    checked: original
+    note: "출처는 정수 행렬의 군이 단위 이동과 −1/τ 를 주는 두 행렬로 생성된다는 것이 기본 영역이라는 것과 본질적으로 동치라고 적는다. 영역의 이웃으로 생성 집합을 얻는 (1)과 같은 생각이고, 출처는 증명을 주지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,9 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "3.4.1 Fundamental and Dirichlet domains, Figure 3.15 과 Exercise 3.4.3, p.90"
+    loc: "3.4.1 Fundamental and Dirichlet domains, Figure 3.15 과 Exercise 3.4.3, p.90; 4.1.2 Tubes, Exercise 4.1.4, p.110; 3.4.8 Flat tori, Exercise 3.4.10, p.95"
     checked: original
-    note: "출처는 이상 꼭짓점이 하나 있는 삼각형 하나를 그림에 칠하고, 그것이 모듈러 군의 fundamental domain 임을 보이라는 연습문제로 둔다. (1)은 그 영역이 허수축 위의 it(t > 1) 에서의 디리클레 영역이라는 진술이고, 모든 점을 𝐅 로 옮길 수 있다는 것과 𝐅 안의 동치인 점의 분류를 써서 증명한다. 출처는 중심 p 를 바꾸면 디리클레 영역이 바뀐다고 적는다. 중심을 허수축 밖에 잡은 반례가 그 예이다."
+    note: "출처는 이상 꼭짓점이 하나 있는 삼각형 하나를 그림에 칠하고, 그것이 모듈러 군의 fundamental domain 임을 보이라는 연습문제로 둔다. (1)은 그 영역이 허수축 위의 it(t > 1) 에서의 디리클레 영역이라는 진술이고, 모든 점을 𝐅 로 옮길 수 있다는 것과 𝐅 안의 동치인 점의 분류를 써서 증명한다. 출처는 중심 p 를 바꾸면 디리클레 영역이 바뀐다고 적는다. 반례 '중심을 허수축 밖에 잡으면 다른 영역이 나온다'가 그 예이다. Exercise 4.1.4 는 축이 l 이고 거리 d 만큼 미는 쌍곡형 등거리사상 하나가 생성하는 군에서, 축 위의 점 q 의 디리클레 영역이 q 에서 양쪽으로 d/2 떨어진 점을 지나며 l 에 수직인 두 초평면 사이라는 연습문제이다. (3)에서 p 가 허수축 위에 있는 경우이고, 예시 '허수축 위의 점에서 곱하는 군'이 μ = 4 인 경우이다. (3)은 축 밖의 점에서도 말한다. Exercise 3.4.10 은 정수 벡터만큼 미는 군에서 모든 점의 디리클레 영역이 그 점을 중심으로 한 단위 정육면체라는 것이고, (2)와 같은 발상이다."
+  - ref: mathlib4-modular-forms
+    loc: "Mathlib/NumberTheory/Modular.lean:352 (fd), 411 (exists_smul_mem_fd), 762 (eq_one_or_neg_one_of_mem_fdo_mem_fd), 897 (fdo_eq_interior_fd)"
+    checked: original
+    note: "(1)의 집합 𝐅 를 'fundamental domain' 으로 정의하고, 모든 점을 𝐅 로 옮길 수 있다는 것과 𝐅 의 내부의 점을 𝐅 로 옮기는 행렬이 ±1 뿐이라는 것을 보인다. (1)은 같은 집합을 한 점에서 거리가 가장 가깝다는 조건으로 얻는다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.2 Basic Results, 첫 문단, p.11; 6.1 Types of Subgroups, p.42"
+    checked: original
+    note: "p.42 는 정수만큼 가로로 미는 행렬의 군에서 너비가 1 인 세로 띠가 기본 영역이고 그 부피가 무한하다고 적는다. (2)에서 u = 1 인 경우이다. p.11 의 기본 영역은 𝐅 에서 세로 변 하나를 뺀 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

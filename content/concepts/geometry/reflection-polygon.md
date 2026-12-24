@@ -11,13 +11,13 @@ requires: [set-operations, order-properties-of-reals, finite-set, cosine-and-sin
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "3.4.6 Coxeter polyhedra, p.93"
+    loc: "3.4.6 Coxeter polyhedra, p.93; 3.3.1 Triangles, Exercise 3.3.2, p.83, Exercise 3.3.3, p.84; 3.2.3 Polygons, Proposition 3.2.9, p.80"
     checked: original
-    note: "출처는 여차원 2 인 면의 이면각이 모두 π 를 나누는 다면체를 'Coxeter polyhedron' 이라 부르고 이상 꼭짓점이 있는 것도 넣는다. 2차원에서 꼭짓점이 모두 상반평면의 점인 것이 이 항목의 반사 다각형이다. 이상 꼭짓점이 있거나 콤팩트가 아닌 것은 이 항목에서 거울 반평면 열로 다룬다. 이웃하지 않은 두 변의 직선에서 바깥이 서로소라는 것은 (4)가 증명한다."
+    note: "출처는 여차원 2 인 면의 이면각이 모두 π 를 나누는 다면체를 'Coxeter polyhedron' 이라 부르고 이상 꼭짓점이 있는 것도 넣는다. 2차원에서 꼭짓점이 모두 상반평면의 점인 것이 이 항목의 반사 다각형이다. 이상 꼭짓점이 있거나 콤팩트가 아닌 것은 이 항목에서 거울 반평면 열로 다룬다. 이웃하지 않은 두 변의 직선에서 바깥이 서로소라는 것은 (4)가 증명한다. Exercise 3.3.2 는 π/2 이하의 세 각의 합이 π 보다 작으면 그 각을 갖는 쌍곡 삼각형이 있다는 연습문제이고 (6)의 존재가 이에 해당한다. Exercise 3.3.3 은 각이 0 인 이상 꼭짓점을 허락한 것이며, 예시 '콤팩트가 아닌 닫힌 방'이 각 π/2, π/3, 0 의 삼각형이다. (5)의 넓이는 Proposition 3.2.9 를 각이 π/kᵢ 인 다각형에 쓴 것이다."
   - ref: martelli-coxeter-polyhedra
-    loc: "4.2 Coxeter polyhedron, p.18"
+    loc: "4.2 Coxeter polyhedron, p.18; 3.1 Polygons, Proposition 22, Exercise 23, p.15"
     checked: original
-    note: "출처도 이면각이 π 를 나누는 다면체로 콕세터 다면체를 정의한다. 만나는 두 면마다 정수 하나를 두고 만나지 않는 두 면에는 두지 않는 것이 이 항목의 '만나는 쌍'과 '떨어진 쌍'에 해당한다."
+    note: "출처도 이면각이 π 를 나누는 다면체로 콕세터 다면체를 정의한다. 만나는 두 면마다 정수 하나를 두고 만나지 않는 두 면에는 두지 않는 것이 이 항목의 '만나는 쌍'과 '떨어진 쌍'에 해당한다. Proposition 22 는 0 이상 π/2 이하의 세 각마다 삼각형이 등거리사상을 빼고 하나라는 것을 그람 행렬의 부호로 증명한다. (6)은 세 각이 양수이고 삼각형이 쌍곡인 경우이다. Exercise 23 은 각의 합의 부등식을 만족하는 π/2 이하의 각들을 차례로 갖는 쌍곡 다각형이 있다는 연습문제이고, 예시 '각이 모두 직각인 오각형'이 그 경우이다."
   - ref: girondo-munoz-triangle-groups
     loc: "2 Preliminaries, p.3"
     checked: original

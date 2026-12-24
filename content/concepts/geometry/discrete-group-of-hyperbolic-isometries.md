@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, mathematical-induc
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "3.1.3 Discrete groups, Proposition 3.1.8, Proposition 3.1.9, Proposition 3.1.10, p.75–76"
+    loc: "3.1.3 Discrete groups, Proposition 3.1.8, Proposition 3.1.9, Proposition 3.1.10, Example 3.1.12, p.75–76; 4.1.3 Cusps, p.111"
     checked: original
-    note: "출처는 n차원 쌍곡공간의 등거리사상의 군이 이산이라고 가정하고, 안정자가 유한하고 궤도가 이산이라는 것(3.1.8), 안정자가 자명한 점이 조밀한 열린집합을 이룬다는 것(3.1.9), 고정점 없이 작용하는 것과 위수가 유한한 원소가 항등원뿐인 것이 같다는 것(3.1.10)을 증명한다. (4)의 (i), (7), (6)이 각각 2차원에서 이에 해당한다. 3.1.9 의 증명은 고정점 집합들이 국소적으로 유한한 부분공간이라는 것에 기대고, 이 항목은 원판 하나와 만나는 고정점 집합이 유한 개임을 센 뒤 그 원판의 중심을 지나는 쌍곡 직선 하나 위에서 점을 찾는다."
+    note: "출처는 n차원 쌍곡공간의 등거리사상의 군이 이산이라고 가정하고, 안정자가 유한하고 궤도가 이산이라는 것(3.1.8), 안정자가 자명한 점이 조밀한 열린집합을 이룬다는 것(3.1.9), 고정점 없이 작용하는 것과 위수가 유한한 원소가 항등원뿐인 것이 같다는 것(3.1.10)을 증명한다. (4)의 (i), (7), (6)이 각각 2차원에서 이에 해당한다. 3.1.9 의 증명은 고정점 집합들이 국소적으로 유한한 부분공간이라는 것에 기대고, 이 항목은 원판 하나와 만나는 고정점 집합이 유한 개임을 센 뒤 그 원판의 중심을 지나는 쌍곡 직선 하나 위에서 점을 찾는다. Example 3.1.12 는 성분이 정수인 행렬이 주는 군이 이산이고 −1/z 가 i 를 고정하여 자유롭게 작용하지 않는다고 적는다. 예시 '성분이 정수인 행렬이 주는 군'과 겹친다. 4.1.3 은 무한원점 하나를 고정하는 포물형 등거리사상들의 이산군을 유클리드 등거리사상의 이산군에서 만들고, 예시 '가로로 밀기'의 군은 그 가장 간단한 경우이다."
   - ref: martelli-geometric-topology
     loc: "1.5.1 Definitions, Exercise 1.5.3, p.33; 1.5.3 Discrete groups, Proposition 1.5.8, p.34"
     checked: original

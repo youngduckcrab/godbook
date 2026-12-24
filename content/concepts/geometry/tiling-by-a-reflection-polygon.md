@@ -11,9 +11,9 @@ requires: [set-operations, mathematical-induction, finite-set, group, subgroup-g
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "3.4.1 Fundamental and Dirichlet domains, Definition 3.4.1, p.90; 3.4.5 Triangle groups, Proposition 3.4.6, p.92; 3.4.6 Coxeter polyhedra, Theorem 3.4.7, p.93–94"
+    loc: "3.3.1 Triangles, p.83, Figure 3.7, p.84; 3.4.1 Fundamental and Dirichlet domains, Definition 3.4.1, p.90; 3.4.5 Triangle groups, Proposition 3.4.6, p.92; 3.4.6 Coxeter polyhedra, Theorem 3.4.7, p.93–94"
     checked: original
-    note: "출처는 옮긴 것들이 서로 다르고 공간의 tessellation 을 이루는 다면체를 'fundamental domain' 이라 부르고, 유한한 콕세터 다면체를 면마다 되풀이해 비추면 그런 tessellation 이 생기며 반사로 생성된 군이 이산이라는 것을 보인다. (1), (2), (6)이 2차원에서의 그 내용이다. 출처의 증명은 다면체의 사본을 붙인 공간이 완비인 쌍곡다양체이고 쌍곡공간의 피복이라는 것을 쓴다. 이 항목은 겹치지 않는다는 것을 먼저 얻고, 열린 방의 점에서의 디리클레 영역이 닫힌 방과 같다는 것으로 덮는다는 것을 얻는다. 'fundamental domain' 에 해당하는 이름은 두지 않는다."
+    note: "출처는 옮긴 것들이 서로 다르고 공간의 tessellation 을 이루는 다면체를 'fundamental domain' 이라 부르고, 유한한 콕세터 다면체를 면마다 되풀이해 비추면 그런 tessellation 이 생기며 반사로 생성된 군이 이산이라는 것을 보인다. (1), (2), (6)이 2차원에서의 그 내용이다. 출처의 증명은 다면체의 사본을 붙인 공간이 완비인 쌍곡다양체이고 쌍곡공간의 피복이라는 것을 쓴다. 이 항목은 겹치지 않는다는 것을 먼저 얻고, 열린 방의 점에서의 디리클레 영역이 닫힌 방과 같다는 것으로 덮는다는 것을 얻는다. 'fundamental domain' 에 해당하는 이름은 두지 않는다. Figure 3.7 의 첫 그림 (2, 3, 7)이 예시 '각이 π/2, π/3, π/7 인 삼각형'의 타일 깔기이다."
   - ref: martelli-coxeter-polyhedra
     loc: "4.1 Tessellations, p.18; 4.2 Coxeter polyhedron, Theorem 27, p.18–19"
     checked: original

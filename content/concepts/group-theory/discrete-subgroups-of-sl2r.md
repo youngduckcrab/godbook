@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "3.1.2 Complete hyperbolic manifolds, Remark 3.1.4 다음 문단, p.75; 1.5.3 Discrete groups, Proposition 1.5.8, p.34; 3.1.3 Discrete groups, Example 3.1.12, p.76"
+    loc: "3.1.2 Complete hyperbolic manifolds, Remark 3.1.4 다음 문단, p.75; 1.5.3 Discrete groups, Proposition 1.5.8, p.34; 3.1.3 Discrete groups, Example 3.1.12, p.76; 3.1.5 Congruence subgroups, p.77; 11.4.5 Torus bundles, Exercise 11.4.13, p.363"
     checked: original
-    note: "출처는 리만 다양체의 등거리사상의 군이 이산인 것과 properly discontinuously 작용하는 것이 같다는 Proposition 1.5.8 을 쌍곡공간에 쓴다. 그 증명은 Isom(M) 이 리 군이고 작용이 proper 라는 정리(Theorem 1.5.4, Myers–Steenrod)에 기댄다. (3)은 상반평면과 h_A 꼴의 등거리사상에서 같은 내용이고, 그 정리 대신 행렬의 노름과 거리 사이의 등식 (1)과 행렬 공간의 콤팩트성으로 증명한다. Example 3.1.12 는 성분이 정수인 행렬이 주는 군이 이산 부분군이라는 예이고 (4)의 (i)과 같다. 출처는 PSL₂(ℝ) 에서 말한다."
+    note: "출처는 리만 다양체의 등거리사상의 군이 이산인 것과 properly discontinuously 작용하는 것이 같다는 Proposition 1.5.8 을 쌍곡공간에 쓴다. 그 증명은 Isom(M) 이 리 군이고 작용이 proper 라는 정리(Theorem 1.5.4, Myers–Steenrod)에 기댄다. (3)은 상반평면과 h_A 꼴의 등거리사상에서 같은 내용이고, 그 정리 대신 행렬의 노름과 거리 사이의 등식 (1)과 행렬 공간의 콤팩트성으로 증명한다. Example 3.1.12 는 성분이 정수인 행렬이 주는 군이 이산 부분군이라는 예이고 (4)의 (i)과 같다. 출처는 PSL₂(ℝ) 에서 말한다. 3.1.5 는 법 m 으로 읽어 단위행렬이 되는 행렬의 부분군이 이산인 까닭을 PSL₂(ℤ) 가 이산이라는 데서 찾는다. (4)의 (i)에서 부분군으로 넘어가는 것이 이것이다. Exercise 11.4.13 은 SL₂(ℤ) 의 원소의 위수가 유한한 것이 A = ±I 이거나 |tr A| < 2 인 것과 같다는 연습문제이다. (4)의 (iii)은 아무 이산 부분군에서 한 방향을 말한 것이다."
   - ref: mathlib4-upper-half-plane
-    loc: "isProperMap_smul_I, Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean:97–117; instProperSMul, 같은 파일:119–120"
+    loc: "isProperMap_smul_I, Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean:97–117; instProperSMul, 같은 파일:119–120; instProperlyDiscontinuousSL2RSubgroup, 같은 파일:124–129"
     checked: original
-    note: "g 에 g • I 를 대응시키는 함수 SL(2, ℝ) → ℍ 가 고유사상(콤팩트 집합의 원상이 콤팩트)이라는 보조정리와, 그것에서 얻는 작용의 고유성이다. 출처는 콤팩트 집합으로 가는 g 의 아랫줄과 윗줄의 제곱의 합을 따로 위에서 어림한다. (1)은 네 성분의 제곱의 합을 거리로 정확히 적은 것이고, (3)의 첫째와 둘째 조건을 잇는 데 같은 구실을 한다."
+    note: "g 에 g • I 를 대응시키는 함수 SL(2, ℝ) → ℍ 가 고유사상(콤팩트 집합의 원상이 콤팩트)이라는 보조정리와, 그것에서 얻는 작용의 고유성이다. 출처는 콤팩트 집합으로 가는 g 의 아랫줄과 윗줄의 제곱의 합을 따로 위에서 어림한다. (1)은 네 성분의 제곱의 합을 거리로 정확히 적은 것이고, (3)의 첫째와 둘째 조건을 잇는 데 같은 구실을 한다. 124–129줄은 SL(2, ℝ) 의 이산 부분군이 상반평면에 고유 불연속으로 작용한다는 것을 작용의 고유성에서 얻는다. (3)의 (iii)에서 (i)로 가는 방향이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

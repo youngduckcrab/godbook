@@ -13,19 +13,19 @@ sources:
   - ref: martelli-geometric-topology
     loc: "3.3.3 Regular tessellations, p.85–88; 3.4.7 Coxeter graphs, Exercise 3.4.9, p.94–95"
     checked: original
-    note: "출처는 {p, q} 로 꼭짓점마다 q개가 모이는 p각형의 'regular tessellation' 을 나타내고, 구면과 유클리드 평면의 여덟 쌍을 뺀 모든 쌍이 각 2π/q 인 정p각형으로 된 쌍곡평면의 것을 준다고 적는다. 모든 등거리사상으로 나누면 'characteristic simplex' 를 얻는다는 연습문제는 (3)의 쌍곡 삼각형이 거기서 말하는 단체이다. 'dual regular tessellation' 도 출처에 있고 (6)이 그것이다. 이 항목은 'flag' 로 하는 정의를 쓰지 않는다."
+    note: "출처는 {p, q} 로 꼭짓점마다 q개가 모이는 p각형의 'regular tessellation' 을 나타내고, 구면과 유클리드 평면의 여덟 쌍을 뺀 모든 쌍이 각 2π/q 인 정p각형으로 된 쌍곡평면의 것을 준다고 적는다. Exercise 3.4.9 는 정규 타일 깔기를 그 등거리사상 전체로 나누면 'characteristic simplex' 라는 콕세터 단체가 된다는 연습문제이고, (3)의 쌍곡 삼각형이 이 단체이다. 반례 '부등식의 경계'의 세 쌍은 p.87 에서 유클리드 평면의 것이다. 'dual regular tessellation' 도 출처에 있고 (6)이 그것이다. 이 항목은 'flag' 로 하는 정의를 쓰지 않는다."
   - ref: martelli-coxeter-polyhedra
-    loc: "5.6 Regular polyhedra and tessellations, Theorem 39, p.28; Corollary 40, p.28–29"
+    loc: "5.2 The Wythoff construction, p.25; 5.6 Regular polyhedra and tessellations, Theorem 39, p.28; Corollary 40, p.28–29; 5.6.2 Regular tessellations, p.30–31, Figure 17, p.31; 5.13 Right-angled hyperbolic polyhedra, Theorem 58, p.46"
     checked: original
-    note: "출처는 반사군 하나에서 점 하나의 궤도로 다면체를 만드는 구성으로 정규 타일 깔기를 얻고, 콤팩트한 다각형으로 된 쌍곡평면의 것이 (p − 2)(q − 2) > 4 인 {p, q} 임을 표로 적는다. 뒤집은 기호가 같은 단체에서 나온 쌍대인 타일 깔기를 준다는 것도 적는다. (4)는 꼭짓점의 안정자로 옮긴 삼각형들의 합집합이라는 구체적인 꼴로 같은 것을 증명한다."
+    note: "출처는 콕세터 단체 안에 점 하나를 정하고 거기서 면마다 수직으로 그은 반직선으로 만든 도형을 되풀이해 비추어 타일의 경계로 삼는 'Wythoff construction' 으로 정규 타일 깔기를 얻고, 콤팩트한 다각형으로 된 쌍곡평면의 것이 (p − 2)(q − 2) > 4 인 {p, q} 임을 표로 적는다. 뒤집은 기호가 같은 단체에서 나온 쌍대인 타일 깔기를 준다는 것도 적는다. (4)는 꼭짓점의 안정자로 옮긴 삼각형들의 합집합이라는 구체적인 꼴로 같은 것을 증명한다. Figure 17 은 {7, 3} 과 {5, 4} 를 그리고, 예시 '{7, 3} 타일 깔기'와 '직각 오각형'이 이 둘이다. Theorem 58 의 목록은 각이 모두 직각인 정k각형을 k ≥ 5 에서 든다."
   - ref: shifrin-differential-geometry
     loc: "3.2 An Introduction to Hyperbolic Geometry, p.96–97"
     checked: original
     note: "출처는 꼭지각이 2π/n 인 이등변삼각형 n개를 한 점의 둘레에 놓아 정n각형을 만들고, 밑각이 반지름의 연속함수로 변한다는 것으로 원하는 각을 얻는다. (1)과 (3)의 존재가 같은 구성이다. 출처의 예는 n이 5 이상이고 각의 합이 2π 인 것, 곧 이 항목의 k = n 인 경우이고, 그림은 n = 8 이다."
   - ref: girondo-munoz-triangle-groups
-    loc: "1.1 A short history, p.2; 6.2 The rigid cases, p.12과 p.14"
+    loc: "1.1 A short history, p.2; Remark 5.3, 식 (7), p.10–11; 6.2 The rigid cases, p.12, 식 (12), p.14"
     checked: original
-    note: "출처는 각이 2π/3 인 정칠각형으로 된 타일 깔기를 {7, 3} 으로 쓰고, 그 칠각형의 외접원과 내접원의 반지름과 변의 길이를 쓴다. 예시 '{7, 3} 타일 깔기'가 같은 타일 깔기를 다룬다. p.14 는 {5, 4} 의 오각형에 같은 세 길이를 쓰고, 예시 '직각 오각형'이 그 타일 깔기이다."
+    note: "Remark 5.3 은 각이 π/2, π/q, π/m 인 삼각형의 타일 깔기가 각 2π/q 인 정m각형으로 된 {m, q} 의 무게중심 세분이라고 적고, 식 (7)로 그 정m각형의 외접원의 반지름, 내접원의 반지름, 변의 길이를 준다. (5)의 세 식이 식 (7)과 같고(출처의 m, q 가 이 항목의 n, k 이다), (3)의 삼각형 나누기가 그 세분이다. 출처는 각이 2π/3 인 정칠각형으로 된 타일 깔기를 {7, 3} 으로 쓰고, 그 칠각형의 외접원과 내접원의 반지름과 변의 길이를 쓴다. 예시 '{7, 3} 타일 깔기'가 같은 타일 깔기를 다룬다. p.14 의 식 (12)는 {5, 4} 의 오각형의 세 길이이고, 예시 '직각 오각형'이 그 타일 깔기이다."
 status: reviewed
 review_note: "2026-12-24 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-24

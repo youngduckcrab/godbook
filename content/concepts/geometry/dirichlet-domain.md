@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, maximum-of-finite-
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "3.3.4 Voronoi tessellations, Proposition 3.3.4, p.88–89; 3.4.1 Fundamental and Dirichlet domains, Definition 3.4.1, Proposition 3.4.2, p.89–90"
+    loc: "3.3.4 Voronoi tessellations, Proposition 3.3.4, p.88–89; 3.4.1 Fundamental and Dirichlet domains, Definition 3.4.1, Proposition 3.4.2, p.89–90; 3.4.8 Flat tori, Exercise 3.4.10, p.95; 3.4.9 Real projective spaces, Exercise 3.4.14, p.96"
     checked: original
-    note: "출처는 이산인 점의 집합 S 의 점 p 마다 S 의 점 가운데 p 가 가장 가까운 점의 집합 D(p) 를 정하고, 이것이 다면체이며 n차원 쌍곡공간의 tessellation 을 이룬다는 것을 증명한다. 그리고 안정자가 자명한 점 p 의 궤도에 이것을 써서 D(p) 를 'the Dirichlet domain' 이라 부른다. 이 항목의 정의가 이것이고, 증명의 뼈대(두 점에서 같은 거리에 있는 점의 집합이 직선이라는 것, 궤도의 점이 원판마다 유한 개라는 것, 가장 가까운 점의 존재)도 같다. 출처는 D(gp) = g(D(p)) 를 구성에서 바로 나오는 것으로 적고, (4)가 그것이다. 이 항목은 다면체와 tessellation 이라는 말을 쓰지 않고, 원판 안에서 유한 개의 닫힌 쌍곡 반평면의 교집합과 같다는 것, 내부의 특징, 겹치는 부분이 쌍곡 직선에 든다는 것을 번호로 적는다. 출처의 'fundamental domain' 에 해당하는 이름은 두지 않는다."
+    note: "출처는 이산인 점의 집합 S 의 점 p 마다 S 의 점 가운데 p 가 가장 가까운 점의 집합 D(p) 를 정하고, 이것이 다면체이며 n차원 쌍곡공간의 tessellation 을 이룬다는 것을 증명한다. 그리고 안정자가 자명한 점 p 의 궤도에 이것을 써서 D(p) 를 'the Dirichlet domain' 이라 부른다. 이 항목의 정의가 이것이고, 증명의 뼈대(두 점에서 같은 거리에 있는 점의 집합이 직선이라는 것, 궤도의 점이 원판마다 유한 개라는 것, 가장 가까운 점의 존재)도 같다. 출처는 D(gp) = g(D(p)) 를 구성에서 바로 나오는 것으로 적고, (4)가 그것이다. 이 항목은 다면체와 tessellation 이라는 말을 쓰지 않고, 원판 안에서 유한 개의 닫힌 쌍곡 반평면의 교집합과 같다는 것, 내부의 특징을 번호로 적는다. (6)의 첫 등식은 출처의 증명에 D(p) ∩ D(p′) = D(p) ∩ ∂H_{p′} 꼴로 나온다. Exercise 3.4.10 은 정수 벡터만큼 미는 군의 디리클레 영역이 단위 정육면체라는 것, Exercise 3.4.14 는 구면에서 원소가 둘인 군의 디리클레 영역이 반구라는 것이다. 앞의 것은 예시 '가로로 미는 군에서 계산하기'와, 뒤의 것은 예시 '쌍곡 반사 하나가 만드는 군'과 같은 발상이다. 출처의 'fundamental domain' 에 해당하는 이름은 두지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

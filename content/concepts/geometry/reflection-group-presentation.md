@@ -11,9 +11,9 @@ requires: [set-operations, mathematical-induction, group, normal-subgroup, group
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "3.4.5 Triangle groups, Proposition 3.4.6, p.92; 3.4.6 Coxeter polyhedra, Theorem 3.4.7, p.93–94"
+    loc: "3.4.5 Triangle groups, Proposition 3.4.6, p.92; 3.4.6 Coxeter polyhedra, Theorem 3.4.7, p.93–94; 3.3.1 Triangles, p.84"
     checked: original
-    note: "출처는 쌍곡 삼각형과 유한한 콕세터 다면체의 면에 대한 반사로 생성된 군이 여기의 (3)과 같은 표시를 갖는다는 것을 보인다. 증명은 군의 원소마다 다면체의 사본을 하나씩 두고 면을 따라 붙인 공간이 쌍곡공간의 피복이 된다는 것이고, 표시로 정한 군에도 같은 구성을 되풀이하여 두 군이 같음을 얻는다. 이 항목은 공간을 붙이지 않고, 표시로 정한 군이 상반평면에 작용하게 한 다음 낱말의 길이와 반쪽들의 (3)으로 그 작용이 단사임을 보인다. (2)의 겹치지 않는다는 결론도 같은 데서 나온다."
+    note: "출처는 쌍곡 삼각형과 유한한 콕세터 다면체의 면에 대한 반사로 생성된 군이 여기의 (3)과 같은 표시를 갖는다는 것을 보인다. 증명은 군의 원소마다 다면체의 사본을 하나씩 두고 면을 따라 붙인 공간이 쌍곡공간의 피복이 된다는 것이고, 표시로 정한 군에도 같은 구성을 되풀이하여 두 군이 같음을 얻는다. 이 항목은 공간을 붙이지 않고, 표시로 정한 군이 상반평면에 작용하게 한 다음 낱말의 길이와 반쪽들의 (3)으로 그 작용이 단사임을 보인다. (2)의 겹치지 않는다는 결론도 같은 데서 나온다. 3.3.1 은 이상 꼭짓점이 있는 삼각형도 되풀이해 비추면 타일 깔기가 된다고 적고, 예시 '콤팩트가 아닌 방의 반사군'의 닫힌 방이 그런 삼각형이다."
   - ref: martelli-coxeter-polyhedra
     loc: "4.2 Coxeter polyhedron, Theorem 27, p.18–19"
     checked: original

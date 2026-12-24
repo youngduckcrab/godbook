@@ -11,9 +11,9 @@ requires: [set-operations, order-properties-of-reals, mathematical-induction, fi
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "3.4.5 Triangle groups, Proposition 3.4.6, p.92"
+    loc: "3.4.5 Triangle groups, Proposition 3.4.6, p.92; 3.4.6 Coxeter polyhedra, Theorem 3.4.7, p.93; 3.6.4 Hyperbolic, flat, and elliptic orbifolds, Example 3.6.12, p.105"
     checked: original
-    note: "출처는 쌍곡 삼각형의 세 변에 대한 반사로 생성된 군을 다루며, 각이 π/a 인 꼭짓점의 둘레에 삼각형 2a 개가 한 바퀴 놓이는 까닭을 두 반사의 곱의 a 제곱이 항등원이라는 관계에서 찾는다. (3)은 그 자리에서 일어나는 일을 두 직선만 가지고 따로 증명한 것이다. (4)의 경우, 곧 두 직선이 만나지 않는 경우는 콕세터 다면체를 다루는 Theorem 3.4.7(p.93)의 표시에서 만나지 않는 두 면에는 관계를 두지 않는 것에 해당한다."
+    note: "출처는 쌍곡 삼각형의 세 변에 대한 반사로 생성된 군을 다루며, 각이 π/a 인 꼭짓점의 둘레에 삼각형 2a 개가 한 바퀴 놓이는 까닭을 두 반사의 곱의 a 제곱이 항등원이라는 관계에서 찾는다. (3)은 그 자리에서 일어나는 일을 두 직선만 가지고 따로 증명한 것이다. (4)의 경우, 곧 두 직선이 만나지 않는 경우는 콕세터 다면체를 다루는 Theorem 3.4.7 의 표시에서 만나지 않는 두 면에는 관계를 두지 않는 것에 해당한다. Example 3.6.12 는 각이 π/a 인 꼭짓점의 isotropy group 이 원소가 2a 개인 이면체군이라고 적는다. (3)의 (ii)의 군이다."
   - ref: girondo-munoz-triangle-groups
     loc: "2 Preliminaries, p.3–4; Proposition 2.1, p.4"
     checked: original
