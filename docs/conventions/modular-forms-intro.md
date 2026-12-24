@@ -14,7 +14,7 @@
 | 두 행렬 | $S$, $T$ | `two-generators-of-sl2z`. S = (0 −1; 1 0), T = (1 1; 0 1). **S 는 자유군과 피복 공간 `modular-group-is-a-free-product` 의 M 과 같은 행렬**이고 T 는 그 항목의 N = (1 −1; 1 0) 이 아니다(TS = N, T = NM⁻¹). 선형사상 T, 원환면 T, 생성 집합 S 와 다르다. |
 | 아랫줄 | $(c, d)$ | 같은 항목. γ = (a b; c d) 의 순서쌍 (c, d). −γ 는 성분의 부호를 모두 바꾼 것 |
 | 상반평면 위의 작용 | $\gamma \cdot z$, $\gamma z$, $\gamma A$ | `moebius-action-on-upper-half-plane`. (az + b)/(cz + d), γA = {γ·z : z ∈ A}. 이 강의의 "궤도"는 모두 이 작용의 궤도이다 |
-| 기본 영역, 그 안쪽 | $\mathbf{F}$, $\mathbf{F}^{\circ}$ | `fundamental-domain-of-sl2z`: 𝐅 = {z ∈ ℌ : \|Re z\| ≤ 1/2, \|z\| ≥ 1}. **"기본 영역"은 한 덩어리 이름이고 "영역"(연결 열린집합)이 아니다** — 𝐅 는 닫힌집합이다. `non-real-values-of-j`: 𝐅° = {\|Re z\| < 1/2, \|z\| > 1} 이 **안쪽**. 체 F, 푸리에 변환 𝖥 와 다르다 |
+| 기본 영역, 그 안쪽 | $\mathbf{F}$, $\mathbf{F}^{\circ}$ | `fundamental-domain-of-sl2z`: 𝐅 = {z ∈ ℌ : \|Re z\| ≤ 1/2, \|z\| ≥ 1}. **"기본 영역"은 한 덩어리 이름이고 "영역"(연결 열린집합)이 아니다** — 𝐅 는 닫힌집합이다. `non-real-values-of-j`: 𝐅° = {\|Re z\| < 1/2, \|z\| > 1} 이 **안쪽**. 체 F, 푸리에 변환 𝖥 와 다르다. 쌍곡기하 입문이 𝐅 의 쌍곡 넓이 π/3(`area-of-the-fundamental-domain-of-sl2z` (2)), 𝐅 가 디리클레 영역이라는 것(`dirichlet-domain-examples` (1)), 오른쪽 반 𝐅⁺ 과 세 반사(`reflections-and-the-modular-group`)를 진술한다 |
 | 1의 세제곱근 | $\rho$ | `equivalent-points-in-fundamental-domain`. ρ = exp(2πi/3) = (−1 + √3 i)/2, ρ + 1 = −ρ̄. 표현 (V, ρ), 수렴 반지름 ρ, 제타 함수의 영점, 회전계 ρ, 마르코프 연쇄의 ρ_j 와 다르다. 복소수 강의의 ω_3 과 같은 수이다 |
 | 안정자의 위수의 절반 | $e_z$, $e_{\mathcal{O}}$ | 같은 항목 (5): \|G_z\| = 2e_z. i 와 동치이면 2, ρ 와 동치이면 3, 그 밖은 1. e_𝒪 는 `zeros-of-modular-forms-along-orbits`. **표준기저 e_k, 항등원 e, `q-expansion` 계열의 계수 e_n(주기 N)과 다르다** |
 | 안정자 | $G_z$ | G = SL₂(ℤ) 는 1단원 항목 안의 이름. **아이젠슈타인 급수 𝐆_k 와 다른 글자**이다 |

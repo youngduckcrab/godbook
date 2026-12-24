@@ -1,7 +1,7 @@
 ---
 title: 𝔑 에서 정의가능한 관계
 title_en: Relations Definable in the Standard Model
-aliases: [정의가능한 관계, 정의가능한 집합, 산술적으로 정의가능, 표준 모형에서 정의가능, definable relation, definable in N, arithmetically definable]
+aliases: [정의가능한 관계, 산술에서 정의가능한 집합, 산술적으로 정의가능, 표준 모형에서 정의가능, definable relation, definable in N, arithmetically definable]
 kind: definition
 field: logic-foundations
 msc: ["03F40", "03D25"]

@@ -103,6 +103,8 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 랜덤워크와 전기회로망 | [`random-walks-and-electric-networks.md`](conventions/random-walks-and-electric-networks.md) |
 | 소수 판정과 소인수분해 알고리즘 | [`primality-and-factoring.md`](conventions/primality-and-factoring.md) |
 | 스펙트럼 그래프 이론 | [`spectral-graph-theory.md`](conventions/spectral-graph-theory.md) |
+| 쌍곡기하 입문 | [`hyperbolic-geometry-intro.md`](conventions/hyperbolic-geometry-intro.md) |
+| 모형론 입문 | [`model-theory-intro.md`](conventions/model-theory-intro.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 
@@ -134,7 +136,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 |---|---|---|
 | 부정, 그리고, 또는 | $\lnot$, $\land$, $\lor$ | 출처(Hammack)는 부정을 ∼ 로 쓴다. 수리논리 입문의 형식 기호 ¬, ∧, ∨, →, ∀, ∃ 는 같은 글자지만 뜻이 없는 기호(정수의 순서쌍)이다 — `conventions/mathematical-logic-intro.md` 의 "명제 논리의 기호와 논리식" 줄 |
 | 조건문 | $\Rightarrow$ | |
-| 논리적 동치 | $\equiv$ | 출처는 = 로 쓴다. 합동 $a \equiv b \pmod n$ 과 기호가 같으므로 문맥을 밝힌다. 명제에만 쓴다 — 수리논리 입문의 논리식의 "논리적으로 동치"(`equivalent-formulas`)에는 기호를 두지 않는다 |
+| 논리적 동치 | $\equiv$ | 출처는 = 로 쓴다. 합동 $a \equiv b \pmod n$ 과 기호가 같으므로 문맥을 밝힌다. 명제에만 쓴다 — 수리논리 입문의 논리식의 "논리적으로 동치"(`equivalent-formulas`)에는 기호를 두지 않는다. 양쪽이 구조이면 모형론 입문의 초등 동치(`theory-and-elementary-equivalence`)이다 |
 | 한정 기호 | $\forall x \in X,\ P(x)$ | 여러 변수는 처음 쓸 때 줄임임을 풀어 준다 |
 | 여집합, 멱집합, 차집합 | $A^c$, $\mathscr{P}(A)$, $A - B$ | |
 | 자연수 | $\mathbb{N} = \{1, 2, 3, \dots\}$ | 0을 포함하지 않는다 |

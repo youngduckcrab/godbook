@@ -1,7 +1,7 @@
 ---
 title: 실수의 순서
 title_en: Order Axioms for the Real Numbers
-aliases: [순서 공리, 순서체의 공리, order axioms, ordered field, 삼분법, trichotomy]
+aliases: [순서 공리, 순서체의 공리, order axioms, 삼분법, trichotomy]
 kind: axiom
 field: real-analysis
 msc: ["12J15"]

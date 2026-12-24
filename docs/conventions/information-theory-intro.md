@@ -23,7 +23,7 @@
 | 채널의 상호정보량 | $\operatorname{I}(p; W)$, $\iota_{p,W}$ | `mutual-information-of-a-channel` 이 둘 다 정한다. **세미콜론 왼쪽이 입력 분포, 오른쪽이 채널이면 I(p; W), 양쪽이 함수이면 I(X; Y)**. I(p; W) = H(pW) − Σ p(a)H(W(a, ·)). ι_{p,W} 는 (A × B, r) 위의 함수이고 기댓값이 I(p; W)((3)). 아래첨자가 하나인 정보량 ι_p 와 구별한다 |
 | 자리의 모임으로 제한한 집합 | $S\vert_F$ | `projection-inequality-from-entropy`. S ⊆ A^n 에서 S\|_F = {h\|_F : h ∈ S}. 함수의 제한 h\|_F 를 원소마다 한 것 |
 | 글자 부호, 이어 붙인 부호화 | $c : A \to B^*$, $c^*$ | `prefix-codes-and-unique-decodability`. B^* 는 수리논리 입문의 기호열 전체. c^* : A^* → B^* 는 글자마다 부호어를 이어 붙인 것. 켤레전치 A^*, 수반사상 T^* 의 별표와 다르다 |
-| 크래프트 합, 앞부분이 u 인 열 | $\operatorname{Kr}(c)$, $\operatorname{Ext}_n(u)$ | `kraft-mcmillan-inequality`. d = \|B\| 에서 Kr(c) = Σ_{a∈A} d^{−len(c(a))}. **d 는 부호 알파벳의 크기**이다(거리도 차원도 아니다). Ext_n(u) 는 앞부분이 u 인 길이 n 의 기호열 전체 |
+| 크래프트 합, 앞부분이 u 인 열 | $\operatorname{Kr}(c)$, $\operatorname{Ext}_n(u)$ | `kraft-mcmillan-inequality`. d = \|B\| 에서 Kr(c) = Σ_{a∈A} d^{−len(c(a))}. **d 는 부호 알파벳의 크기**이다(거리도 차원도 아니다). Ext_n(u) 는 앞부분이 u 인 길이 n 의 기호열 전체 (모형론 입문의 확장 공리 Ext_{m,n} 과 다르다) |
 | 자릿값 | $\beta$, $\operatorname{dval}_\beta$ | `kraft-converse`. β : B → {0, …, d − 1} 전단사 |
 | 평균 부호어 길이, 가장 짧은 평균 | $\operatorname{Len}_p(c)$, $\operatorname{minLen}_d(p)$ | `average-codeword-length-lower-bound`, `optimal-codes-and-sibling-codewords`. 기호열의 길이 len 과 다른 이름 |
 | 섀넌 길이 | $\operatorname{shl}_d(t)$ | `shannon-code`. shl_d(t) = −⌊ln t / ln d⌋(t > 0, d ≥ 2) |

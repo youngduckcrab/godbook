@@ -31,7 +31,7 @@
 | ℙ¹(ℂ) 의 원 | $\operatorname{Zer}(H)$ | `generalized-circle`. det H < 0 인 2 × 2 에르미트 행렬. ℂ 의 원이나 직선(에 무한원점을 더한 것). 늘 "ℙ¹(ℂ) 의"를 붙인다. **두 쪽**은 (4) |
 | 케일리 변환 | $\operatorname{Cay}_p$, $\operatorname{Cay} = \operatorname{Cay}_i$ | `cayley-transform`. 𝔥 → 𝔻, (z − p)/(z − p̄). 스펙트럼 그래프 이론의 케일리 그래프 Cay(H, S)(`cayley-graph`)와 다르다 |
 | 원판의 자기동형 | $\varphi_a(z) = \dfrac{z - a}{1 - \overline{a}z}$ | `disk-automorphisms`. **a 를 0 으로 보낸다.** φ_a^{−1} = φ_{−a}. 부호를 바꾼 (a − z)/(1 − āz) 를 쓰는 책이 있다. 오일러 φ, 표준정규 밀도 φ 와 다르다 |
-| 유사쌍곡거리 | $\rho_{\mathbb{D}}(z, w)$ | `schwarz-pick-theorem`. \|φ_w(z)\| < 1. 쌍곡거리(그 적분)는 정의하지 않았다. 아래의 ρ(f) 와 다르다 |
+| 유사쌍곡거리 | $\rho_{\mathbb{D}}(z, w)$ | `schwarz-pick-theorem`. \|φ_w(z)\| < 1. 이 강의는 쌍곡 거리를 정의하지 않았다 — 쌍곡 거리 d_𝔻 = 2 artanh ρ_𝔻 는 쌍곡기하 입문 `disc-model-of-hyperbolic-distance` 에 있다. 아래의 ρ(f) 와 다르다 |
 | 상반평면의 자기동형 | $h_A$, $A_p$ | `half-plane-automorphisms`. 성분이 실수이고 det A > 0. A 의 성분이 정수이고 행렬식이 1 이면 모듈러 형식 입문의 작용 A·z |
 | 국소 원시함수의 피복 | $Y_f$, $p_f$, $V(D, F)$, $\mathcal{T}_f$ | `covering-of-local-primitives`. 집합 G × ℂ 에 곱위상보다 섬세한 위상을 준 것 |
 | 1 의 n제곱근 | $\mu_n$ | `holomorphic-logarithm-and-roots` 가 복소수 강의의 기호를 쓴다. 측도 μ, 뫼비우스 함수 μ, 중복도의 함수 μ(s)(7단원)와 다르다 |
