@@ -18,6 +18,14 @@ sources:
     loc: "2절, Algorithm 2.2 의 (i)과 'Proof of correctness', 'Running time analysis', p.8"
     checked: original
     note: "출처 Algorithm 2.2 의 첫 단계는 n 이 정수의 거듭제곱이 아닌지 보는 것이고('First check that n is not a proper power of an integer.'), 지수는 2 와 log n/log 2 사이만 본다고 적는다. 이것이 (4)의 범위이다. 'Proof of correctness' 는 n 이 소수의 거듭제곱이고 첫 단계를 통과했으므로 소수라고 맺는데, 그 추론이 (5)이다."
+  - ref: menon-understanding-the-aks-algorithm
+    loc: "4.1절 Testing for perfect-power, p.19; 5.1절 Perfect Power Checking, p.22"
+    checked: original
+    note: "출처는 n = a^b 이면 b 가 log n(밑 2) 이하라는 것에서 b 를 2 부터 log n 까지 보며, b 마다 2^{log_b n} 으로 적은 식으로 a 를 구해 a^b = n 인지 견준다. 지수의 범위와 마지막에 견주는 짜임이 (4)와 같다. a 를 찾는 방법은 이 항목의 (3)과 다르다."
+  - ref: planetmath-dynamical-systems
+    loc: "perfect power, 11D61-PerfectPower.tex:54–59; Achilles number, 11A51-AchillesNumber.tex:41–45"
+    checked: original
+    note: "첫 문서는 m 과 n 이 모두 1 보다 큰 정수일 때 m^n 을 perfect power 라 한다. 밑을 2 이상으로 두는 이 항목의 정의와 같고, 2^6 = 4^3 = 8^2 처럼 한 수를 여러 꼴로 적은 것은 확인 질문 '(4)에서 지수 $k$를 소수만 보아도 됩니까?'의 끝과 겹친다. 둘째 문서는 소인수마다 지수가 2 이상이지만 거듭제곱이 아닌 수를 Achilles number 라 하고 1323 = 3^3·7^2 을 2제곱근, 3제곱근, … 의 어림으로 살핀다. 반례 '소인수마다 지수가 $2$ 이상이지만 완전 거듭제곱이 아닌 $72$'와 같은 종류의 수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

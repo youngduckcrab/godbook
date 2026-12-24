@@ -13,11 +13,11 @@ sources:
   - ref: gerbessiotis-number-theory-for-computer-science
     loc: "4.1.1소절 Korselt's theorem, Lemma 4.1 p.126, Theorem 4.1 (Korselt) p.126 과 그 증명 pp.127–128, Corollary 4.1 pp.128–129"
     checked: original
-    note: "Theorem 4.1 이 (3)의 (가)와 (나)의 동치이고, 두 정의가 같다는 Corollary 4.1 이 (가)와 (다)의 동치이다. (가)에서 (나)로 가는 증명은 출처의 첫 증명과 같이 소수의 거듭제곱 법의 원시근과 중국인의 나머지 정리로 밑을 만든다. 출처 p.128 은 a^n ≡ a 에 a = p 를 넣어 제곱 인수가 없다는 것을 보이는 다른 증명도 싣는다. n 이 홀수라는 것은 출처의 Lemma 4.1 의 둘째 증명처럼 밑 −1 로 본다. 이 항목은 원시근을 쓰는 단계를 지수가 n − 1 이 아니어도 쓸 수 있게 (1)로 떼어 놓았다. (나)에서 (다)로 가는 단계는 출처의 Corollary 4.1 의 증명과 같다."
+    note: "Theorem 4.1 이 (3)의 (가)와 (나)의 동치이고, 두 정의가 같다는 Corollary 4.1 이 (가)와 (다)의 동치이다. (가)에서 (나)로 가는 증명은 출처의 첫 증명과 같이 소수의 거듭제곱 법의 원시근과 중국인의 나머지 정리로 밑을 만든다. 출처 p.128 은 a^n ≡ a 에 a = p 를 넣어 제곱 인수가 없다는 것을 보이는 다른 증명도 싣는다. n 이 홀수라는 것은 출처의 Lemma 4.1 의 둘째 증명처럼 밑 −1 로 본다. 이 항목은 원시근을 쓰는 단계를 지수가 n − 1 이 아니어도 쓸 수 있게 (1)로 떼어 놓았다. (나)에서 (다)로 가는 단계는 출처의 Corollary 4.1 의 증명과 같다. 확인 질문 'p가 홀수인 소수일 때 2p가 카마이클 수일 수 있는가?'는 Lemma 4.1 의 첫 증명과 같이 소인수의 p − 1 이 n − 1 을 나눈다는 것에서 모순을 얻는다."
   - ref: mathlib4-primality
     loc: "Mathlib/NumberTheory/CarmichaelNumber.lean 의 squarefree CarmichaelNumber.lean:97, prime_sub_one_dvd CarmichaelNumber.lean:118, isCarmichael_iff_korselt CarmichaelNumber.lean:127"
     checked: original
-    note: "isCarmichael_iff_korselt 가 (3)의 (가)와 (나)의 동치를 형식 증명한다. 출처의 정의는 n > 2 를 조건으로 갖고, 이 항목은 합성수에서 진술한다."
+    note: "isCarmichael_iff_korselt 가 (3)의 (가)와 (나)의 동치를 형식 증명한다. 출처의 정의는 n > 2 를 조건으로 갖고, 이 항목은 합성수에서 진술한다. squarefree 의 증명은 p^2 | n 이라 하고 법 p^2 의 단원군의 생성원을 법 n 으로 들어 올려 φ(p^2) | n − 1 을 얻는다. (1)과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

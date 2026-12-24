@@ -11,9 +11,9 @@ summary: 원소가 q 개인 유한체 F 와 제곱 인수가 없는 모닉 다�
 requires: [squarefree-polynomial-test, product-of-irreducibles-over-finite-field, distinct-degree-factorization, prime-number, field, ring, subring, ring-homomorphism, finite-sums-in-a-ring, finite-products-in-a-commutative-ring, product-over-a-finite-set-in-a-commutative-ring, characteristic-of-a-ring, polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, division-algorithm-for-polynomials, irreducible-polynomial, principal-ideal-domain, coprime-polynomials-and-bezout, separable-polynomial, ideal, quotient-ring, comaximal-ideals, chinese-remainder-theorem-for-rings, order-of-a-finite-field, frobenius-map, vector-space-over-a-field, span-and-independence-over-a-field, basis-over-a-field, dimension-over-a-field, linear-maps-over-a-field, number-of-elements-of-finite-vector-space]
 sources:
   - ref: bhargav-dwivedi-saxena-factoring-primer
-    loc: "1.1.1절 Berlekamp's Algorithm (p.6)"
+    loc: "1.1.1절 Berlekamp's algorithm (p.6)"
     checked: original
-    note: "출처는 원소가 q = p^a 개인 체에서 h^p ≡ h (mod f) 인 h 전체의 공간 V 를 원소가 p 개인 체 위의 벡터공간으로 보고, 차원이 기약 인수의 개수이며 연립방정식으로 구한다고 적는다. 인쇄본의 식 h^p − h = ∏(h − α) 에서 α 는 원소가 q 개인 체를 지난다. 왼쪽의 차수에 맞으려면 원소가 p 개인 체를 지나야 하고, 두 체가 같을 때, 곧 q = p 일 때는 그대로 맞다. 이 항목은 q제곱을 쓰고 F 위의 공간으로 보므로 (3)에서 c 가 F 전체를 지난다. 출처는 h 를 1 ≤ deg(h) < deg(f) 인 것으로 잡고, 차수별로 묶는 단계 없이도 쓸 수 있다고 적는다."
+    note: "출처는 원소가 q = p^a 개인 체에서 h^p ≡ h (mod f) 인 h 전체의 공간 V 를 원소가 p 개인 체 위의 벡터공간으로 보고, 차원이 deg(f)·a 이하이며 기저를 선형대수로 구할 수 있다고 적는다. 중국인의 나머지 정리로 (α_1, …, α_r)(α_i 는 원소가 p 개인 체의 원소, r 은 기약 인수의 개수)에 대응하는 h 가 이 합동식을 만족한다는 것도 적는다. (2)는 이 대응으로 차원이 정확히 기약 인수의 개수임을 진술한다. 인쇄본의 식 h^p − h = ∏(h − α) 에서 α 는 원소가 q 개인 체를 지난다. 왼쪽의 차수에 맞으려면 원소가 p 개인 체를 지나야 하고, 두 체가 같을 때, 곧 q = p 일 때는 그대로 맞다. 이 항목은 q제곱을 쓰고 F 위의 공간으로 보므로 (3)에서 c 가 F 전체를 지난다. 출처는 h 를 1 ≤ deg(h) < deg(f) 인 것으로 잡고, 차수별로 묶는 단계 없이도 쓸 수 있다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

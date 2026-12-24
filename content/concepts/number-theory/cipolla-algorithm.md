@@ -10,9 +10,9 @@ summary: 홀수인 소수 p = 2m + 1 과 법 p 의 이차잉여 a 에서, t^2 �
 requires: [quadratic-extension-ring-modulo-n, prime-number, congruence-modulo-n, congruence-arithmetic, residues-modulo-n, inverse-modulo-n, finite-set, disjoint-union-count, quadratic-residue, euler-criterion, square-roots-modulo-p, finite-products-in-a-commutative-ring, power-by-repeated-squaring-in-a-ring, uniform-distribution]
 sources:
   - ref: oi-wiki-primality-and-factoring
-    loc: "二次剩余, Cipolla 算法 소절 quad-residue.md:345–423"
+    loc: "二次剩余, Cipolla 算法 소절 quad-residue.md:345–423; Bostan–Mori 算法 소절 quad-residue.md:430–434; Legendre 算法 소절 quad-residue.md:450–479"
     checked: original
-    note: "출처는 (r − x)^{(p+1)/2} 을 x^2 − (r^2 − a) 를 법으로 구하고(370–423행), r^2 − a 가 이차잉여인 경우를 순서쌍으로 세어 r 하나가 맞지 않을 비율을 셈한다(367–368행). 이 항목의 (나)는 같은 순서쌍 (t, y) 를 세어 맞는 t 의 개수를 정확히 적는다. 출처는 답이 x 를 품지 않는다는 것을 귀류법으로 보이고(413–423행), 이 항목은 체에서 a 의 제곱근이 둘뿐이라는 것으로 보인다."
+    note: "출처는 (r − x)^{(p+1)/2} 을 x^2 − (r^2 − a) 를 법으로 구하고(370–423행), r^2 − a 가 이차잉여인 경우를 순서쌍으로 세어 그런 r 이 (p + 1)/2 개이고 r 하나를 골라 이차비잉여를 얻을 확률이 (p − 1)/(2p), 기대 횟수가 2p/(p − 1) 이라고 적는다(367–368행). 이 확률은 (나)의 m/p 와 같은 수이고, (나)도 같은 순서쌍 (t, y) 를 센다. 출처는 답이 x 를 품지 않는다는 것을 귀류법으로 보이고(413–423행), 이 항목은 체에서 a 의 제곱근이 둘뿐이라는 것으로 보인다. Bostan–Mori 소절은 같은 알고리즘을 기약다항식 x^2 − tx + a 를 법으로 x^{(p+1)/2} 을 구하는 꼴로 적는다. Legendre 소절은 r^2 − a 가 이차비잉여인 r 을 쓰지만 x^2 − a 를 법으로 (r − x)^{(p−1)/2} 을 구하므로 다른 절차이다."
   - ref: adiguzel-goktas-ozdemir-square-roots-in-finite-fields
     loc: "1.2절 Cipolla's Algorithm, Theorem 1.1, Algorithm 2 (p.4)"
     checked: original

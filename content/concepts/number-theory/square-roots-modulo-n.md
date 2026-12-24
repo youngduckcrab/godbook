@@ -11,9 +11,9 @@ requires: [prime-number, even-and-odd, divisibility, divisibility-is-transitive,
 proof: full
 sources:
   - ref: gerbessiotis-number-theory-for-computer-science
-    loc: "4.7.7절 Proving the Rabin bound, Proposition 4.11 의 (4.61)–(4.63), p.166; 3.9절 Quadratic residues, Lemma 3.26, p.113, Proposition 3.14 다음 문장, p.114; 2.7.1절 Fermat's (little) theorem, Example 2.7.1, Theorem 2.12, p.70"
+    loc: "4.7.7절 Proving the Rabin bound, Proposition 4.11 의 (4.61)–(4.63), p.166; 3.9절 Quadratic residues, Lemma 3.26, p.113, Proposition 3.14 와 그 뒤 문장, 그 증명의 k = 3, p.114; 3.4.2절 Primitive roots mod 2 and 4, Corollary 3.6, p.86; 2.7.1절 Fermat's (little) theorem, Example 2.7.1, Theorem 2.12, p.70"
     checked: original
-    note: "출처 Proposition 4.11 은 gcd(y, n) = 1 일 때 소수의 거듭제곱 법에서 x^v ≡ y 의 해가 있으면 gcd(v, φ(p_i^{a_i})) 개이고, 중국인의 나머지 정리로 법 n 의 해의 개수가 그 곱이라고 진술한다. 이것이 (2)와 (3)을 함께 쓴 꼴이다. 이 명제의 진술은 n 이 홀수라는 조건을 적지 않는데, 그 (a)의 증명은 법 p_i^{a_i} 의 원시근을 쓴다. 법 8 에는 원시근이 없고 x^2 ≡ 1 의 해가 φ(8) = 4 와 2 의 최대공약수인 2 개가 아니라 4 개이다(반례 '짝수인 법 $8$'). 출처 Lemma 3.26 은 n = pq(서로 다른 소수)에서 이차잉여의 제곱근이 네 개라고 진술하고 (4)의 s = 2 인 경우에 맞는다. 출처 Theorem 2.12 는 홀수인 소수 법에서 제곱근이 없거나 둘이라는 것이고 (4)의 n = p 인 경우이다. 출처 Example 2.7.1 은 법 8 에서 3^2 과 5^2 이 1 과 합동이라는 것을 들고, 1 과 7 도 제곱근임을 묻는다. 반례 '짝수인 법 $8$'이 같은 사실이다. Proposition 3.14 다음 문장은 법 2^k(k ≥ 3)에서 제곱근이 네 개라고 적는다."
+    note: "출처 Proposition 4.11 은 gcd(y, n) = 1 일 때 소수의 거듭제곱 법에서 x^v ≡ y 의 해가 있으면 gcd(v, φ(p_i^{a_i})) 개이고, 중국인의 나머지 정리로 법 n 의 해의 개수가 그 곱이라고 진술한다. 이것이 (2)와 (3)을 함께 쓴 꼴이다. 이 명제의 진술은 n 이 홀수라는 조건을 적지 않는데, 그 (a)의 증명은 법 p_i^{a_i} 의 원시근을 쓴다. 법 8 에는 원시근이 없고 x^2 ≡ 1 의 해가 φ(8) = 4 와 2 의 최대공약수인 2 개가 아니라 4 개이다(반례 '짝수인 법 $8$'). 출처 Lemma 3.26 은 n = pq(서로 다른 소수)에서 이차잉여의 제곱근이 네 개라고 진술하고 (4)의 s = 2 인 경우에 맞는다. 출처 Theorem 2.12 는 홀수인 소수 법에서 제곱근이 없거나 둘이라는 것이고 (4)의 n = p 인 경우이다. 출처 Example 2.7.1 은 법 8 에서 3^2 과 5^2 이 1 과 합동이라는 것을 들고, 1 과 7 도 제곱근임을 묻는다. 반례 '짝수인 법 $8$'이 같은 사실이다. Proposition 3.14 에 이어지는 문장은 a ≡ 1 (mod 8) 이면 법 2^k(k ≥ 3)에서 a 의 제곱근이 네 개라고 적고, 그 증명은 k = 3 에서 1, 3, 5, 7 을 든다. Corollary 3.6 의 증명도 1, 3, 5, 7 의 제곱이 모두 법 8 로 1 과 합동이라고 적는다. 둘 다 같은 반례와 겹친다."
   - ref: schoof-four-primality-testing-algorithms
     loc: "1절, Theorem 1.1 의 증명, pp.2–3"
     checked: original
@@ -21,9 +21,9 @@ sources:
   - ref: stein-elementary-number-theory
     loc: "3.4.3절 Factoring n Given d, Algorithm 3.4.5 와 그 설명, pp.64–65; 2.5.1절, Proposition 2.5.3, p.40"
     checked: original
-    note: "출처는 n = pq 에서 x^2 ≡ 1 (mod n) 이고 x 가 1 과 합동이 아닌 x = a^{m/2} 를 찾아 gcd(x − 1, n) 이 p 나 q 가 되는 두 경우를 적는다(p.65). 그 두 경우가 (6)의 s = 2 인 경우이다. 법 p 에서 x^2 ≡ 1 이면 x ≡ ±1 이라는 것은 Proposition 2.5.3 에서 얻는다(p.64)."
+    note: "출처는 n = pq 에서 x^2 ≡ 1 (mod n) 이고 x 가 1 과 합동이 아닌 x = a^{m/2} 를 찾아 gcd(x − 1, n) 이 p 나 q 가 되는 두 경우를 적는다(pp.64–65). 그 두 경우가 (6)의 s = 2 인 경우이다. 법 p 에서 x^2 ≡ 1 이면 x ≡ ±1 이라는 것은 Proposition 2.5.3 에서 얻는다(p.64). 2.5.1절의 첫 문장은 ℤ/8ℤ 에서 x^2 − 1 의 근이 1, 3, 5, 7 로 네 개라고 적는다. 반례 '짝수인 법 $8$'과 같은 사실이다."
   - ref: oi-wiki-primality-and-factoring
-    loc: "素数, Miller–Rabin 素性测试, '二次探测定理', prime.md:80–81; 같은 절의 '证明' 의 '第二步', prime.md:137–167"
+    loc: "素数, Miller–Rabin 素性测试, '二次探测定理', prime.md:81–85; 같은 절의 '证明' 의 '第二步', prime.md:137–167"
     checked: original
     note: "출처의 '二次探测定理' 은 홀수인 소수 p 에서 x^2 ≡ 1 의 해가 1 과 p − 1 뿐이라는 것이고 (5)의 (i)에서 n = p 인 경우이다. '第二步' 은 거듭제곱 합동식의 해의 개수를 중국인의 나머지 정리로 소수의 거듭제곱 법에서의 개수의 곱으로 센다."
 status: reviewed

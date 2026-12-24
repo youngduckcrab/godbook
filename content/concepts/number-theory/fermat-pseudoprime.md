@@ -25,11 +25,15 @@ sources:
   - ref: judson-abstract-algebra
     loc: "7장 Introduction to Cryptography, 추가 연습문제 Primality Testing 의 2–4 p.89"
     checked: original
-    note: "3번이 341 이 밑 2 의 유사소수이고 밑 3 의 유사소수가 아님을 보이라고 한다. (5)와 같은 물음이다. 2번은 2^{14} ≡ 4 (mod 15) 로 15 가 소수가 아님을 보인다. 예시 '법 15의 두 밑 4와 7'은 같은 법에서 다른 밑을 쓴다. 출처는 홀수인 합성수에만 유사소수라는 말을 쓴다."
+    note: "3번이 341 이 밑 2 의 유사소수이고 밑 3 의 유사소수가 아님을 보이라고 한다. (5)와 같은 물음이다. 2번은 2^{14} ≡ 4 (mod 15) 로 15 가 소수가 아님을 보인다. 예시 '법 15의 두 밑 4와 7'은 같은 법에서 다른 밑을 쓴다. 출처는 홀수인 합성수에만 유사소수라는 말을 쓴다. 2번의 (d)는 561 이 밑 2 의 유사소수인지 묻는다."
   - ref: oi-wiki-primality-and-factoring
-    loc: "素数 (prime.md), Fermat 素性测试 절 prime.md:54–71"
+    loc: "素数 (prime.md), Fermat 素性测试 절 prime.md:50–71"
     checked: original
-    note: "prime.md:69 가 밑 a 의 페르마 유사소수를 a^{n−1} ≡ 1 (mod n) 인 소수가 아닌 n 으로 정하고 341 = 11·31 과 밑 2 를 예로 든다. (5)의 앞부분과 같다."
+    note: "prime.md:69 가 밑 a 의 페르마 유사소수를 a^{n−1} ≡ 1 (mod n) 인 소수가 아닌 n 으로 정하고 341 = 11·31 과 밑 2 를 예로 든다. (5)의 앞부분과 같다. prime.md:71 은 밑을 하나 정해서는 소수라고 할 수 없으므로 다른 밑도 본다고 이어 간다."
+  - ref: planetmath-dynamical-systems
+    loc: "table of pseudoprimes below 2000 in bases 2 to 16, 11A51-TableOfPseudoprimesBelow2000InBases2To16.tex:41–62; pseudoprime, 11A51-Pseudoprime.tex:41–43; Fermat compositeness test, 11A51-FermatCompositenessTest.tex:37–39"
+    checked: original
+    note: "표는 밑 2 부터 16 까지 2000 아래의 유사소수를 늘어놓는다. 밑 2 의 첫 수가 341 이고 밑 3 의 줄에는 341 이 없으며((5)), 밑 3 의 첫 수가 91 이고 밑 2 의 줄에는 91 이 없다(확인 질문 '91은 밑 3의 페르마 유사소수인가? 밑 2에서는 어떤가?'). 밑 4 의 줄에는 15 가 있고 밑 7 의 줄에는 없다(예시 '법 15의 두 밑 4와 7'). 표는 값만 적는다. 둘째 문서는 밑 b 의 유사소수를 b^{p−1} ≡ 1 (mod p) 인 합성수로 소개하고, 셋째 문서는 합동식이 깨지는 b 를 witness 라 부르며 pseudoprime 을 합동식이 성립하는 n 에 쓴다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

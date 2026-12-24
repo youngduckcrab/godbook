@@ -19,7 +19,7 @@ sources:
     checked: original
     note: "같은 집합을 C(n) 이라 하고 Proposition 4.12 에서 원소의 개수를, Proposition 4.13 에서 φ(n)/4 이하라는 것을 보인다. 식 (4.60)의 지수는 2^m·l 로 적혀 있고, 원소를 세는 Proposition 4.12 의 증명은 지수 2^{b(n)−1}·l 로 한다. Proposition 4.13 의 경우 3b 는 q − 1 이 n − 1 을 나누지 않으므로 n − 1 을 나누지 않는 q − 1 의 소인수가 있다고 적는다. n = 7·19 에서 q − 1 = 18 은 n − 1 = 132 를 나누지 않지만 18 의 소인수 2 와 3 은 모두 132 를 나눈다. 이 항목의 (5)는 소인수를 찾지 않고 q − 1 = 2^l N 이 될 수 없다는 것만 쓴다. Example 4.7.1 은 n = 9 의 표이고 (6)의 앞부분과 겹친다. Example 4.7.2 는 n = 13 의 표이고 반례 '소수 13'과 같은 수를 다룬다."
   - ref: oi-wiki-primality-and-factoring
-    loc: "Miller–Rabin 素性测试, prime.md:112–192"
+    loc: "Miller–Rabin 素性测试, prime.md:112–191"
     checked: original
     note: "같은 정리와 증명이다(포함 129–135줄, 개수 137–167줄, 1/4 어림 169–189줄). 출처는 φ(n)/|S′| 가 정수라는 것에서 그 값이 1, 2, 3 인 경우를 없앤다."
   - ref: planetmath-dynamical-systems

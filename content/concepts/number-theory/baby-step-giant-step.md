@@ -10,13 +10,13 @@ summary: 유한 아벨군에서 k·B = P 인 정수 k 를 구할 때, 제곱이 
 requires: [prime-number, division-theorem, well-ordering-principle, finite-set, group, number-groups, power-in-a-group, order-of-an-element, cyclic-subgroup, discrete-logarithm-problem, group-of-units-modulo-n, order-modulo-n, double-and-add]
 sources:
   - ref: oi-wiki-primality-and-factoring
-    loc: "离散对数, 大步小步算法 절 discrete-logarithm.md:43–68"
+    loc: "离散对数, 大步小步算法 절 discrete-logarithm.md:43–64"
     checked: original
     note: "출처는 법 m 과 서로소인 a 에서 a^x 이 b 와 합동인 x 를 x = A⌈√m⌉ − B 의 꼴로 쓰고, b·a^B 의 값을 모두 적어 둔 뒤 a^{A⌈√m⌉} 과 견준다. 이 항목은 k = is + j 의 꼴로 쓰고 유한 아벨군에서 진술한다. 그래서 역원의 배수를 한 번 구한다. 출처는 이 방법에 드는 시간도 어림하며, 이 항목은 군의 덧셈의 횟수만 센다."
   - ref: stein-elementary-number-theory
-    loc: "3.2.1절 The Discrete Log Problem, pp.52–53, Problem 3.2.2 (p.53)"
+    loc: "3.2.1절 The Discrete Log Problem, pp.52–53, Problem 3.2.2 (p.53); 3.5절, Exercise 3.5, p.68"
     checked: original
-    note: "출처는 이산로그 문제를 적고 하나씩 견주는 방법을 'inefficient algorithm' 이라 부른다. 예시 '법 $101$에서 밑이 $2$인 $3$의 이산로그'가 견주는 상대가 그 방법이다."
+    note: "출처는 이산로그 문제를 적고 하나씩 견주는 방법을 'inefficient algorithm' 이라 부른다. 예시 '법 $101$에서 밑이 $2$인 $3$의 이산로그'가 견주는 상대가 그 방법이다. 출처는 p = 23, b = 5, a = 18 에서 거듭제곱을 차례로 적어 n = 12 를 찾고, Exercise 3.5 는 p = 97, g = 5 에서 하나씩 견주어 지수를 찾게 한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

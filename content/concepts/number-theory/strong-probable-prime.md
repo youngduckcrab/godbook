@@ -11,25 +11,25 @@ requires: [prime-number, well-ordering-principle, congruence-modulo-n, congruenc
 proof: full
 sources:
   - ref: gerbessiotis-number-theory-for-computer-science
-    loc: "4.7.1소절 The Miller-Rabin primality test, Lemma 4.8 과 그 증명, pp.148–149, Proposition 4.4 와 그 증명, pp.149–150; 4.7.6소절의 식 (4.56)과 그 증명, pp.164–165; Example 4.7.1, Example 4.7.2, pp.160–161"
+    loc: "4.7.1소절 The Miller-Rabin primality test, Lemma 4.8 과 그 증명, pp.148–149, Proposition 4.4 와 그 증명, pp.149–150; 4.7.6소절의 식 (4.56)과 그 증명, pp.164–165; Example 4.7.1, Example 4.7.2, pp.160–161; 4.6.2절, Algorithm 10, p.146; 4.7.3소절 Equivalence of Miller1 and Miller2 conditions, Proposition 4.6, p.156"
     checked: original
-    note: "Lemma 4.8 은 소수 n 과 1 ≤ x < n 인 모든 x 에서 x^l ≡ 1 이거나 어떤 0 ≤ m < k 에서 x^{2^m l} ≡ −1 이라고 진술한다(출처의 l 이 이 항목의 m 이다). 증명은 x^{n−1} − 1 을 인수로 쪼갠다. 이 항목의 (4)는 1 이 되기 바로 앞의 값을 보아 (3)에서 얻는다. (1)의 '통과하면 페르마 판정도 통과한다'는 Proposition 4.4 의 증명의 뒷부분과 같다. (5)는 식 (4.56)의 증명에 나오는 위수의 논법이다. 출처는 a 의 위수를, 이 항목은 a 의 거듭제곱의 위수를 본다. 확인 질문 '법 9에서 강한 판정을 통과하는 밑을 모두 구하여라.'는 Example 4.7.1 의 표와 겹치고, 예시 '소수 13과 밑 2'는 Example 4.7.2 의 표의 한 줄과 겹친다."
+    note: "Lemma 4.8 은 소수 n 과 1 ≤ x < n 인 모든 x 에서 x^l ≡ 1 이거나 어떤 0 ≤ m < k 에서 x^{2^m l} ≡ −1 이라고 진술한다(출처의 l 이 이 항목의 m 이다). 증명은 x^{n−1} − 1 을 인수로 쪼갠다. 이 항목의 (4)는 1 이 되기 바로 앞의 값을 보아 (3)에서 얻는다. (1)의 '통과하면 페르마 판정도 통과한다'는 Proposition 4.4 의 증명의 뒷부분과 같다. (5)는 식 (4.56)의 증명에 나오는 위수의 논법이다. 출처는 a 의 위수를, 이 항목은 a 의 거듭제곱의 위수를 본다. 확인 질문 '법 9에서 강한 판정을 통과하는 밑을 모두 구하여라.'는 Example 4.7.1 의 표와 겹치고, 예시 '소수 13과 밑 2'는 Example 4.7.2 의 표의 한 줄과 겹친다. Algorithm 10 의 12줄은 a^{2^m l} 에서 1 을 뺀 수와 n 의 최대공약수가 1 도 n 도 아닌 m 이 있으면 합성수라고 답하고, Proposition 4.6 은 이 조건과 강한 판정의 조건을 잇는다. (3)이 최대공약수에서 약수를 얻는 것과 같은 발상이다."
   - ref: schoof-four-primality-testing-algorithms
     loc: "1절 A probabilistic test, Theorem 1.1 의 집합 B, p.2"
     checked: original
     note: "출처는 (Z/nZ)^* 의 원소 x 로서 x^m = 1 이거나 어떤 0 ≤ i < k 에서 x^{m2^i} = −1 인 것 전체를 B 로 쓴다. 이 항목의 B(n) 이다."
   - ref: stein-elementary-number-theory
-    loc: "2.4절, Algorithm 2.4.4 (Miller-Rabin Primality Test)와 그 증명, p.38"
+    loc: "2.4절, Algorithm 2.4.4 (Miller-Rabin Primality Test)와 그 증명, p.38; 3.4.3절 Factoring n Given d, Algorithm 3.4.5 와 그 설명, pp.64–65"
     checked: original
-    note: "출처의 증명은 소수 n 이 합성수라는 답을 받지 않는다는 것을 k − 1, k − 2, … 로 내려가며 보인다. (4)와 같은 내용이다."
+    note: "출처의 증명은 소수 n 이 합성수라는 답을 받지 않는다는 것을 k − 1, k − 2, … 로 내려가며 보인다. (4)와 같은 내용이다. Algorithm 3.4.5 는 서로소인 모든 a 에서 a^m ≡ 1 (mod n) 인 m 을 알 때 m 을 2 로 나누어 가며 gcd(a^{m/2} − 1, n) 으로 n = pq 의 인수를 찾는다. (3)을 지수가 n − 1 이 아닌 경우에 쓰는 보기이다."
   - ref: planetmath-dynamical-systems
     loc: "Miller-Rabin prime test, 11Y11-MillerRabinPrimeTest.tex:46–58, 71"
     checked: original
     note: "합성수 N 이 이 조건을 만족하면 밑 a 의 strong pseudoprime 이라 한다(58줄). 71줄은 어떤 밑에서 밀러–라빈 판정을 통과하면 그 밑의 솔로베이–슈트라센 판정도 통과한다고 증명 없이 적는다. (6)이 그 진술이고, 증명은 이 항목이 썼다."
   - ref: oi-wiki-primality-and-factoring
-    loc: "Miller–Rabin 素性测试, prime.md:80–98"
+    loc: "Miller–Rabin 素性测试, prime.md:81–97, 115–119, 135"
     checked: original
-    note: "출처는 소수에서 제곱이 1 인 수가 ±1 뿐이라는 것(二次探测定理)과 페르마의 소정리를 합쳐 판정을 만든다. 되풀이해 제곱하다가 1 의 자명하지 않은 제곱근을 만나면 소수가 아니라고 판단한다. (3)은 그 제곱근에서 약수까지 얻는다."
+    note: "출처는 소수에서 제곱이 1 인 수가 ±1 뿐이라는 것(二次探测定理)과 페르마의 소정리를 합쳐 판정을 만든다. 되풀이해 제곱하다가 1 의 자명하지 않은 제곱근을 만나면 소수가 아니라고 판단한다. (3)은 그 제곱근에서 약수까지 얻는다. 115–119줄은 이 항목의 정의와 같은 조건을 적고, 135줄은 a^{u2^i} ≡ −1 (mod p) 에서 a 의 위수를 보아 2^{i+1} | p − 1 을 얻는다. (5)와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -18,6 +18,10 @@ sources:
     loc: "2.1절 Euler's totient function, Definition 2.1, p.51; 4.7.7절 Proving the Rabin bound, Proposition 4.11, p.166"
     checked: original
     note: "출처는 (4)의 꼴 n = p_1^{a_1}⋯p_k^{a_k}(p_i 는 서로 다른 소수, a_i ≥ 1)을 써서 오일러 피 함수를 정의하고, 합동식의 해의 개수를 셀 때도 이 꼴에서 시작한다."
+  - ref: planetmath-dynamical-systems
+    loc: "number of distinct prime factors function, 11A25-NumberOfDistinctPrimeFactorsFunction.tex:43–45"
+    checked: original
+    note: "출처는 n = ∏p_i^{a_i}(p_i 는 서로 다른 소수, a_i 는 자연수)로 적을 때 소수의 개수 k 를 ω(n) 이라 한다. (1)의 s 가 이 수이고, 적은 꼴이 (4)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 p − 1 = m·2^n 으로 쓰고, r 이 이차비잉여일 때 g = r^m 의 위수가 2^n 임을 보인 뒤 a^m = g^e 인 짝수 e 를 이진 자리마다 하나씩 정한다(증명 489–514행, 자리를 정하는 방법 516–526행). 이 항목은 지수 e 를 쓰지 않고 x^2 과 ab 가 합동이라는 식을 지키며 b 의 위수를 줄이는 꼴로 적었다. 두 꼴은 같은 곱을 한다. 이 항목의 e 는 출처의 n 이다."
   - ref: adiguzel-goktas-ozdemir-square-roots-in-finite-fields
-    loc: "1절 Square Roots Algorithms (p.2), 1.1절 Tonelli-Shanks Algorithm, Algorithm 1 (pp.3–4)"
+    loc: "1절 Square Roots Algorithms (p.2), 1.1절 Tonelli-Shanks Algorithm, Algorithm 1 (p.3)"
     checked: original
-    note: "출처는 p 가 법 8로 1과 합동인 소수, 곧 e ≥ 3 인 경우에 절차를 적는다. 이 항목은 홀수인 모든 소수에서 적고, e = 1 이면 되풀이가 비어 있다. 이차비잉여를 무작위로 고를 때의 성공 확률을 출처는 'around 1/2', 'almost 1/2' 라고 적는데, (바)에 의해 1부터 p − 1 까지에서 균등하게 고르면 정확히 1/2 이다."
+    note: "출처는 p 가 법 8로 1과 합동인 소수, 곧 e ≥ 3 인 경우에 절차를 적는다. 이 항목은 홀수인 모든 소수에서 적고, e = 1 이면 되풀이가 비어 있다. 1절의 첫머리(p.2)는 p ≡ 3 (mod 4) 일 때의 제곱근 a^{(p+1)/4} 을 적고, 이것이 (라)의 a^{l+1} 이다. 같은 쪽에 p 가 법 8로 5와 합동일 때의 식도 있다. 출처의 Algorithm 1 은 b ≡ z^r 인 r 을 찾아 a^{(m+1)/2} z^{−r/2} 을 내는 꼴이다. 이차비잉여를 무작위로 고를 때의 성공 확률을 출처는 'around 1/2', 'almost 1/2' 라고 적는데, (바)에 의해 1부터 p − 1 까지에서 균등하게 고르면 정확히 1/2 이다."
   - ref: stein-elementary-number-theory
     loc: "4.5절 Finding Square Roots, pp.86–88"
     checked: original

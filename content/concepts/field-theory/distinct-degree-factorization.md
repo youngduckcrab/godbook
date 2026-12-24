@@ -10,13 +10,13 @@ summary: 원소가 q 개인 유한체 위의 제곱 인수가 없는 모닉 다�
 requires: [squarefree-polynomial-test, product-of-irreducibles-over-finite-field, prime-power-divisors, well-ordering-principle, mathematical-induction, field, ring, finite-products-in-a-commutative-ring, product-over-a-finite-set-in-a-commutative-ring, polynomial-ring, degree-of-a-polynomial, division-algorithm-for-polynomials, irreducible-polynomial, factorization-into-irreducible-polynomials, separable-polynomial, ideal, quotient-ring, power-by-repeated-squaring-in-a-ring, order-of-a-finite-field]
 sources:
   - ref: bhargav-dwivedi-saxena-factoring-primer
-    loc: "1.1절, 세 단계 가운데 2. Distinct Degree Factorisation (DDF) (pp.4–5), Fig. 1 (p.5)"
+    loc: "1.1절, 세 단계 가운데 2. Distinct Degree Factorisation (pp.4–5), Fig. 1 (p.5)"
     checked: original
-    note: "출처는 f 의 차수가 i 인 기약 인수 전체의 곱을 구하는 식으로 gcd(x^{q^i} − x, f) 를 적고, x^{q^i} − x 의 차수가 크므로 먼저 f 를 법으로 줄인다고 한다. 앞 차수의 인수를 먼저 나누라는 말은 이 대목에 없다. (마)에 의해 그 식은 차수가 i 의 약수인 인수를 모두 품으며, 예시 '법 $3$의 정수 위의 $X^5 + X^4 + X^2 + 2X$'의 d = 2 가 그런 경우이다. 이 항목은 3단계에서 앞의 인수를 나눈다."
+    note: "출처는 f 의 차수가 i 인 기약 인수 전체의 곱을 구하는 식으로 gcd(x^{q^i} − x, f) 를 적고, 이 최대공약원이 gcd(f, (x^{q^i} − x) mod f) 와 같다는 것과 x^{q^i} 을 f 로 나눈 나머지를 x^{q^i} ≡ (x^{q^{i−1}})^q (mod f) 로 차례로 구할 수 있다는 것을 적는다. 뒤의 것이 (가)의 되풀이이다. 앞 차수의 인수를 먼저 나누라는 말은 이 대목에 없다. (마)에 의해 그 식은 차수가 i 의 약수인 인수를 모두 품으며, 예시 '법 $3$의 정수 위의 $X^5 + X^4 + X^2 + 2X$'의 d = 2 가 그런 경우이다. 이 항목은 3단계에서 앞의 인수를 나눈다."
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "5.5절, Exercise 5.5.5, Exercise 5.5.6 (p.424)"
     checked: original
-    note: "Exercise 5.5.5 는 기약 다항식 f 가 x^{p^m} − x 를 나누는 것이 deg f | m 과 같다는 것이고, (마)와 (라)가 이것을 최대공약원으로 쓴 꼴이다. 출처는 체 Z/p 에서 진술한다."
+    note: "Exercise 5.5.5 는 기약 다항식 f 가 x^{p^m} − x 를 나누는 것이 deg f | m 과 같다는 것이고, (마)와 (라)가 이것을 최대공약원으로 쓴 꼴이다. 출처는 체 Z/p 에서 진술한다. Exercise 5.5.6 의 p = 2, m = 3 인 예에는 예시 '법 $2$의 정수 위의 $X^3 + X + 1$의 기약 판정'의 다항식이 기약 인수로 나온다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

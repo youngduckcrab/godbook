@@ -13,15 +13,15 @@ sources:
   - ref: grinberg-algebra-of-rings-and-fields
     loc: "5.5절, Theorem 5.5.9 와 그 증명 (p.422), Exercise 5.5.5, Exercise 5.5.6 (p.424)"
     checked: original
-    note: "출처는 F = Z/p 에서만 다룬다. Theorem 5.5.9 는 차수가 m 인 기약 다항식이 x^{p^m} − x 를 나눈다는 것이고 증명은 몫환 S[x]/f 가 원소 p^m 개인 체라는 것을 쓴다. 이 항목의 (1)의 한 방향이 같은 증명이다. Exercise 5.5.5 가 두 방향의 진술이고 Exercise 5.5.6 이 'the product of all monic irreducible polynomials' 의 꼴이다. 이 항목은 원소가 q 개인 유한체로 넓혔다. 출처의 예는 p = 2, m = 3 과 p = 2, m = 4 이고, 예시 '법 $3$의 정수 위의 $X^9 - X$'와 같은 종류의 계산이다."
+    note: "출처는 F = Z/p 에서만 다룬다. Theorem 5.5.9 는 차수가 m 인 기약 다항식이 x^{p^m} − x 를 나눈다는 것이고 증명은 몫환 S[x]/f 가 원소 p^m 개인 체라는 것을 쓴다. 이 항목의 (1)의 한 방향이 같은 증명이다. Exercise 5.5.5 가 두 방향의 진술이고 Exercise 5.5.6 이 'the product of all monic irreducible polynomials' 의 꼴이다. 이 항목은 원소가 q 개인 유한체로 넓혔다. 출처의 예는 p = 2, m = 3 과 p = 2, m = 4 이고, 예시 '법 $3$의 정수 위의 $X^9 - X$'와 같은 종류의 계산이다. m = 3 의 예는 x^8 − x 를 x, x + 1 과 삼차식 둘로 나눈다. 반례 '$X^8 - X$를 나누지 않는 $X^2 + X + 1$'이 다루는 다항식과 같다."
   - ref: bhargav-dwivedi-saxena-factoring-primer
     loc: "1.1절, 세 단계 가운데 2. Distinct Degree Factorisation (pp.4–5)"
     checked: original
     note: "출처는 이 사실을 'A classical result from field theory' 라고 하고 증명 없이 인수분해의 둘째 단계에 쓴다. 그 자리의 식은 gcd(x^{q^i} − x, f) 이고, (1)에 의해 이것은 차수가 i 의 약수인 인수의 곱이다."
   - ref: judson-abstract-algebra
-    loc: "17.5절 Exercises, 연습문제 24 (p.221); 22.1절 Structure of a Finite Field, Theorem 22.7 의 증명 (p.280); 22.4절 Exercises, 연습문제 7 (p.289), 18 (p.290)"
+    loc: "17.5절 Exercises, 연습문제 9, 24 (p.221); 22.1절 Structure of a Finite Field, Theorem 22.7 의 증명 (p.280); 22.2절 Polynomial Codes, Example 22.23 (p.288); 22.4절 Exercises, 연습문제 7 (p.289), 18 (p.290)"
     checked: original
-    note: "연습문제 24 는 (2)에서 q = p, d = 1 인 경우이다. Theorem 22.7 의 증명은 m | n 이면 x^{p^m} − x 가 x^{p^n} − x 를 나눈다는 것을 쓰고, 이것은 (2)에서 바로 나온다. 연습문제 18 은 원소가 q 개인 체 위에서 차수가 n 인 원소를 붙인 체의 원소가 q^n 개라는 것으로 (4)와 (1)의 증명이 쓰는 셈이다. 연습문제 7 은 Z_2 위의 x^5 − 1, x^9 − 1 따위의 인수분해이다."
+    note: "17.5절 연습문제 9 는 Z_2 위의 차수가 2 와 3 인 기약다항식을 모두 찾게 한다. (3)에서 q = 2, d = 2 와 d = 3 인 경우의 개수를 직접 세는 문제이다. 연습문제 24 는 (2)에서 q = p, d = 1 인 경우이다. Theorem 22.7 의 증명은 m | n 이면 x^{p^m} − x 가 x^{p^n} − x 를 나눈다는 것을 쓰고, 이것은 (2)에서 바로 나온다. 22.4절 연습문제 18 은 원소가 q 개인 체 위에서 차수가 n 인 원소를 붙인 체의 원소가 q^n 개라는 것으로 (4)와 (1)의 증명이 쓰는 셈이다. Example 22.23 은 Z_2 위의 x^15 − 1 을 기약다항식 다섯의 곱으로 적는다. x 를 곱하면 (2)에서 q = 2, d = 4 인 경우이다. 22.4절 연습문제 7 은 Z_2 위의 x^5 − 1, x^9 − 1 따위의 인수분해이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

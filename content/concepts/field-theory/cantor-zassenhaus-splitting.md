@@ -11,9 +11,9 @@ summary: 원소가 홀수 개인 유한체 위에서 차수가 같은 서로 다
 requires: [squarefree-polynomial-test, distinct-degree-factorization, berlekamp-subalgebra, prime-power-divisors, field, ring, finite-set, finite-products-in-a-commutative-ring, product-over-a-finite-set-in-a-commutative-ring, polynomial-ring, degree-of-a-polynomial, division-algorithm-for-polynomials, irreducible-polynomial, irreducible-polynomial-and-maximal-ideal, coprime-polynomials-and-bezout, separable-polynomial, ideal, quotient-ring, comaximal-ideals, chinese-remainder-theorem-for-rings, order-of-a-finite-field, squares-in-a-finite-field, kronecker-theorem, number-of-functions, discrete-probability-space, uniform-distribution, product-probability-space, power-of-a-real-number]
 sources:
   - ref: bhargav-dwivedi-saxena-factoring-primer
-    loc: "1.1절, 세 단계 가운데 3. Equal Degree Factorisation (EDF) (p.5); 1.1.2절 Cantor–Zassenhaus Algorithm (p.7)"
+    loc: "1.1절, 세 단계 가운데 3. Equal Degree Factorisation (p.5); 1.1.2절 Cantor–Zassenhaus Algorithm (pp.7–8)"
     checked: original
-    note: "출처는 q 가 홀수일 때 지수 (q^d − 1)/2 로 gcd(f, h^{(q^d − 1)/2} − 1) 을 구하고, h 가 f 와 서로소일 때 진짜 인수가 나오는 확률을 1 − (1/2)^{r−1} ≥ 1/2 로 적는다. (4)가 이 셈이다. (2)와 (3)은 서로소라는 조건 없이 h 를 고를 때의 셈이고, 그때의 확률은 r = 2 이면 1/2 보다 작다. 출처에서 글자 d 는 f 의 차수와 기약 인수의 차수의 두 뜻으로 쓰인다. 출처는 q 가 짝수일 때의 다른 꼴도 적으며, 이 항목은 그것을 다루지 않는다."
+    note: "출처는 q 가 홀수일 때 지수 (q^d − 1)/2 로 gcd(f, h^{(q^d − 1)/2} − 1) 을 구하고, h 가 f 와 서로소일 때 진짜 인수가 나오는 확률을 1 − (1/2)^{r−1} ≥ 1/2 로 적는다. (4)가 이 셈이다. h 가 f 와 서로소가 아닌 경우는 'which would already yield a factor of f' 라고 하고, (5)와 예시 '$\\gcd(f, h)$에서 먼저 나오는 인수'가 그 경우를 센다. 되풀이의 기대 횟수는 많아야 두 번이라고 적으며(p.8), (6)은 기대 횟수 대신 k 번 모두 실패할 확률을 적는다. (2)와 (3)은 서로소라는 조건 없이 h 를 고를 때의 셈이고, 그때의 확률은 r = 2 이면 1/2 보다 작다. 출처에서 글자 d 는 f 의 차수와 기약 인수의 차수의 두 뜻으로 쓰인다. 출처는 q 가 짝수일 때의 다른 꼴도 적으며, 이 항목은 그것을 다루지 않는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

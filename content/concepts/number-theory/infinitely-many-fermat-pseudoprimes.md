@@ -11,9 +11,9 @@ requires: [fermat-pseudoprime, prime-number, well-ordering-principle, mathematic
 proof: full
 sources:
   - ref: mathlib4-primality
-    loc: "Mathlib/NumberTheory/FermatPsp.lean 의 a_id_helper FermatPsp.lean:137, b_id_helper FermatPsp.lean:145, AB_id_helper FermatPsp.lean:153, bp_helper FermatPsp.lean:162, psp_from_prime 과 psp_from_prime_psp FermatPsp.lean:185–201, psp_from_prime_gt_p FermatPsp.lean:297, exists_infinite_pseudoprimes FermatPsp.lean:312"
+    loc: "Mathlib/NumberTheory/FermatPsp.lean 의 a_id_helper FermatPsp.lean:137, b_id_helper FermatPsp.lean:145, AB_id_helper FermatPsp.lean:153, bp_helper FermatPsp.lean:162, psp_from_prime FermatPsp.lean:192, psp_from_prime_psp 와 그 증명 FermatPsp.lean:201–291, psp_from_prime_gt_p FermatPsp.lean:297, exists_infinite_pseudoprimes FermatPsp.lean:312"
     checked: original
-    note: "출처는 b ≥ 1 인 밑마다 어떤 수보다도 크거나 같은 유사소수가 있음을 형식 증명한다(b = 1 은 따로 다룬다). b ≥ 2 일 때의 구성은 이 항목과 같이 b(b² − 1) 을 나누지 않는 소수 p 에서 (b^p − 1)/(b − 1) 과 (b^p + 1)/(b + 1) 의 곱이다. 유사소수라는 증명도 n − 1 이 2p 의 배수이고 b^{2p} ≡ 1 (mod n) 이라는 같은 뼈대이다. 이 항목은 p 로 나누어떨어진다는 것을 b^{2p} − b² 에 페르마의 소정리를 써서 얻고, n 이 홀수라는 것을 두 인수의 점화식으로 보인다."
+    note: "출처는 b ≥ 1 인 밑마다 어떤 수보다도 크거나 같은 유사소수가 있음을 형식 증명한다(b = 1 은 따로 다룬다). b ≥ 2 일 때의 구성은 이 항목과 같이 b(b² − 1) 을 나누지 않는 소수 p 에서 (b^p − 1)/(b − 1) 과 (b^p + 1)/(b + 1) 의 곱이다. 유사소수라는 증명도 n − 1 이 2p 의 배수이고 b^{2p} ≡ 1 (mod n) 이라는 같은 뼈대이다. 출처는 (b² − 1)(n − 1) = b(b^{p−1} − 1)(b^p + b) 로 쪼갠 뒤 가운데 인수가 p(b² − 1) 로, 마지막 인수가 2 로 나누어떨어진다는 것에서 2p | n − 1 을 얻는다. 이 항목도 b^{2p} − b² 에 페르마의 소정리를 쓰지만, n 이 홀수라는 것은 두 인수의 점화식으로 따로 보인다."
   - ref: oi-wiki-primality-and-factoring
     loc: "素数 (prime.md), Fermat 素性测试 절 prime.md:69, 각주 inf-fermat-pp prime.md:296"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "4.1절 Carmichael numbers, Example 4.1.1 p.125; 4.5절 Solovay-Strassen primality testing, Example 4.5.1 p.138"
     checked: original
     note: "두 예가 2^{560} ≡ 1 (mod 561) 을 값으로 적는다. 확인 질문 '밑 2의 페르마 유사소수는 모두 이 식으로 나오는가?'에서 쓰는 사실이다."
+  - ref: planetmath-dynamical-systems
+    loc: "super-Poulet number, 11A51-SuperPouletNumber.tex:41–45; table of pseudoprimes below 2000 in bases 2 to 16, 11A51-TableOfPseudoprimesBelow2000InBases2To16.tex:45"
+    checked: original
+    note: "첫 문서는 밑 2 의 유사소수로서 1 보다 큰 약수 d 마다 2^d ≡ 2 (mod d) 인 수의 목록에 341 과 5461 을 적는다. 예시 '밑 2에서 p = 5와 p = 7'의 두 수이다. 표의 밑 2 의 줄에는 341 다음에 561 이 있어, 확인 질문 '밑 2의 페르마 유사소수는 모두 이 식으로 나오는가?'가 드는 수와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

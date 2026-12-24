@@ -13,19 +13,23 @@ sources:
   - ref: tordable-mapreduce-for-integer-factorization
     loc: "3 Quadratic Sieve, p.2"
     checked: original
-    note: "출처는 x^2 ≡ y^2 (mod n) 에서 n 이 (x + y)(x − y) 를 나누므로 gcd(x − y, n) 이 n 의 약수가 된다는 것과, 그것이 1 이나 n 이 아닐 확률이 1/2 쯤이라는 것을 적는다. 이 항목은 (1)에 x ≢ ±y 라는 조건을 밝히고, (3)에 확률공간(해 전체 위의 균등 확률공간)과 정확한 값을 적는다."
+    note: "출처는 N | a^2 − b^2 이면 N | (a + b)(a − b) 이고, a + b, a − b 와 N 의 최대공약수 둘의 집합이 {1, N} 이 아니면 N 이 인수분해된다고 적는다. 이 항목은 (1)에서 그 조건을 x ≢ ±y 로 적고, (3)에 해 전체 위의 균등 확률공간에서 그 조건이 성립할 확률을 적는다."
   - ref: stein-elementary-number-theory
     loc: "3.4.3절 Factoring n Given d, Algorithm 3.4.5 다음의 설명, pp.64–65"
     checked: original
     note: "출처는 n = pq 에서 a^{m/2} 가 법 p 와 법 q 에서 ±1 이고 법 n 에서 1 이 아니면 세 가지 부호의 경우가 있고, 그 가운데 두 경우에 gcd(a^{m/2} − 1, n) 이 p 나 q 가 된다고 적는다. (1)의 y = 1 인 경우이다."
   - ref: elia-continued-fractions-and-factoring
-    loc: "3 Factorization, 셋째와 넷째 항목, p.5"
+    loc: "3 Factorization, 둘째·셋째·넷째 항목, p.5"
     checked: original
-    note: "셋째 항목은 A_m^2 − N B_m^2 = d^2 에서 (A_m − d) 나 (A_m + d) 가 N 의 인수를 품을 수 있다고 하고, 제곱수의 약 절반이 N 을 인수분해한다고 적는다. 넷째 항목은 A_m^2 ≡ A_n^2 (mod N) 에서 gcd{A_m − A_n, N} 과 gcd{A_m + A_n, N} 을 구한다. 둘 다 (1)을 쓰는 곳이다."
+    note: "둘째 항목은 N = pq 를 법으로 이차잉여의 제곱근이 서로 다른 네 개라고 하고, −1 의 두 제곱근 s_1, s_2 에서 s_2 가 −s_1 과 다르면 s_1 − s_2 가 N 의 인수를 품는다고 적는다. (2)의 s = 2 인 경우와 같은 셈이다. 셋째 항목은 A_m^2 − N B_m^2 = d^2 에서 (A_m − d) 나 (A_m + d) 가 N 의 인수를 품을 수 있다고 하고, 제곱수의 약 절반이 N 을 인수분해한다고 적는다. 넷째 항목은 A_m^2 ≡ A_n^2 (mod N) 에서 gcd{A_m − A_n, N} 과 gcd{A_m + A_n, N} 을 구한다. 셋째와 넷째 항목은 (1)을 쓰는 곳이다."
   - ref: oi-wiki-primality-and-factoring
     loc: "Pollard Rho 算法, 引入, pollard-rho.md:44"
     checked: original
     note: "출처는 x_i ≡ x_j (mod p) 이면 p 가 gcd(|x_i − x_j|, N) 을 나눈다는 데서 인수를 얻는다. 제곱의 합동이 아니라 법 p 의 합동에서 출발하는 다른 길이다."
+  - ref: gerbessiotis-number-theory-for-computer-science
+    loc: "3.9절 Quadratic Residues, Lemma 3.26, p.113; Proposition 3.14 의 증명, p.114"
+    checked: original
+    note: "Lemma 3.26 은 서로 다른 두 소수의 곱 n = pq 를 법으로 이차잉여의 제곱근이 네 개라는 것이고, 증명은 법 p 와 법 q 의 제곱근을 중국인의 나머지 정리로 모은다. n 이 홀수이면 (2)의 s = 2 인 경우이다. Proposition 3.14 의 증명은 법 8 에서 1 의 제곱근 네 개 1, 3, 5, 7 을 적는다. 확인 질문 '(2)에서 $n$이 홀수라는 가정은 어디에 쓰입니까?'가 드는 수와 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

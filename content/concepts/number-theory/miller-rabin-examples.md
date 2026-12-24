@@ -11,13 +11,17 @@ requires: [prime-number, congruence-modulo-n, congruence-arithmetic, greatest-co
 proof: full
 sources:
   - ref: gerbessiotis-number-theory-for-computer-science
-    loc: "4.5절 Example 4.5.1, p.138; 4.7.5소절 Examples on witnesses, Example 4.7.1, Example 4.7.2, pp.160–161"
+    loc: "4.5절 Example 4.5.1, p.138; 4.7.5소절 Examples on witnesses, Example 4.7.1, Example 4.7.2, pp.160–161; 1.9.5절 Mersenne numbers, Example 1.9.3, Example 1.9.4, pp.30–31"
     checked: original
-    note: "Example 4.5.1 (b)는 561 과 밑 2 에서 2^560 ≡ 1 과 2^280 ≡ 1 (mod 561) 을 적는다. (3)의 (ii)의 열의 끝부분과 겹친다. Example 4.7.1 과 4.7.2 는 n = 9 와 n = 13 에서 모든 밑의 표를 만들어 통과하는 밑을 센다. 이 항목은 다른 수를 다룬다."
+    note: "Example 4.5.1 (b)는 561 과 밑 2 에서 2^560 ≡ 1 과 2^280 ≡ 1 (mod 561) 을 적는다. (3)의 (ii)의 열의 끝부분과 겹친다. Example 4.7.1 과 4.7.2 는 n = 9 와 n = 13 에서 모든 밑의 표를 만들어 통과하는 밑을 센다. 이 항목은 다른 수를 다룬다. 1.9.5절의 두 예는 2047 = 2^11 − 1 이 23·89 여서 메르센 소수가 아니라고 적는다. (2)의 2047 과 같은 수이다."
   - ref: schoof-four-primality-testing-algorithms
     loc: "1절, Theorem 1.1, p.2"
     checked: original
-    note: "출처는 비율 #B/φ(n) 이 1/4 이하라는 것을 진술한다. (1)은 그 비율이 1/4 인 합성수의 꼴이다."
+    note: "출처는 홀수인 합성수 n > 9 에서 비율 #B/φ(n) 이 1/4 이하라는 것을 진술한다. (1)은 그 비율이 1/4 인 합성수의 꼴이다."
+  - ref: planetmath-dynamical-systems
+    loc: "Euler pseudoprime, 11A51-EulerPseudoprime.tex:48; super-Poulet number, 11A51-SuperPouletNumber.tex:45; table of pseudoprimes below 2000 in bases 2 to 16, 11A51-TableOfPseudoprimesBelow2000InBases2To16.tex:45, 53"
+    checked: original
+    note: "첫 문서는 밑 2 의 오일러 유사소수의 목록에 2047 을 적는다. (2)는 2047 이 밑 2 의 강한 판정까지 통과한다고 말한다. 둘째 문서의 목록에는 2047 과 2701 이 있고, 2701 은 반례 'p ≡ 1 (mod 4)인 소수 37'의 수이다. 표의 밑 10 의 줄에는 91 이 있고 밑 2 의 줄에는 없다. 예시 '91에서 두 밑의 비교'의 두 밑이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

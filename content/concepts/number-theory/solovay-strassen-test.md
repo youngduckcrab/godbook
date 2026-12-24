@@ -10,9 +10,9 @@ summary: 밑 a 를 하나 골라 야코비 기호와 a 의 거듭제곱(지수�
 requires: [prime-number, congruence-modulo-n, greatest-common-divisor, prime-power-divisors, division-theorem, residues-modulo-n, congruence-arithmetic, group-of-units-modulo-n, euler-phi-function, coprime-to-modulus, jacobi-symbol, jacobi-reciprocity, korselt-criterion, power-by-repeated-squaring-in-a-ring, double-and-add, uniform-distribution, product-probability-space, fermat-liars-subgroup, euler-liars-subgroup]
 sources:
   - ref: gerbessiotis-number-theory-for-computer-science
-    loc: "4.5.1소절 The Solovay-Strassen primality test, Theorem 4.6, p.139; Algorithm 7, Algorithm 8, Proposition 4.2, p.140; Lemma 4.6, p.144"
+    loc: "4.5.1소절 The Solovay-Strassen primality test, Theorem 4.6, p.139; Algorithm 7, Algorithm 8, Proposition 4.2, p.140; Lemma 4.6, p.144; 4.2절 Lucas theorem, Theorem 4.3, pp.131–132; 4.7.6소절, Proposition 4.9, pp.162–164"
     checked: original
-    note: "Algorithm 7 은 밑 하나로, Algorithm 8 은 밑 t 개로 판정한다. 출처는 밑을 {2, 3, …, n − 2} 에서 고르고 최대공약수를 먼저 보며, 이 항목은 밑을 {1, …, n − 1} 에서 고르고 야코비 기호가 0 인지를 본다. (나)는 Proposition 4.2 의 어림이다. 출처는 Algorithm 8 이 합성수라고 답할 확률이 1 − 2^{−t} 이상이라고 적고, 이 항목은 확률공간을 밝혀 모두 통과할 확률로 적는다. Lemma 4.6 은 실행 시간을 O 기호로 말한다. 이 항목은 그 대신 곱셈과 나머지 구하기의 횟수를 (다)와 (라)에서 센다."
+    note: "Algorithm 7 은 밑 하나로, Algorithm 8 은 밑 t 개로 판정한다. 출처는 밑을 {2, 3, …, n − 2} 에서 고르고 최대공약수를 먼저 보며, 이 항목은 밑을 {1, …, n − 1} 에서 고르고 야코비 기호가 0 인지를 본다. (나)는 Proposition 4.2 의 어림이다. 출처는 Algorithm 8 이 합성수라고 답할 확률이 1 − 2^{−t} 이상이라고 적고, 이 항목은 확률공간을 밝혀 모두 통과할 확률로 적는다. Lemma 4.6 은 실행 시간을 O 기호로 말한다. 이 항목은 그 대신 곱셈과 나머지 구하기의 횟수를 (다)와 (라)에서 센다. Theorem 4.3 은 n > 5 인 홀수 합성수에서, 서로소인 모든 a 에서 a^{(n−1)/2} ≡ ±1 인 것이 n 이 제곱 인수가 없고 소인수 p 마다 p − 1 | (n − 1)/2 인 것과 같다고 진술한다. 반례 'a의 거듭제곱만 보는 판정'의 1729 가 이 조건을 만족하는 수이다. Proposition 4.9 는 n 이 소수일 확률을 1/ln n 으로 두고 t 번 통과했을 때 합성수일 확률을 (ln n − 1)/2^t 이하로 어림한다. (나)는 n 을 정해 둔 확률이고 이 어림과 다른 확률이다."
   - ref: planetmath-dynamical-systems
     loc: "Solovay-Strassen test, 11Y11-SolovayStrassenTest.tex:62–67; calculating the Jacobi symbol, 11A07-CalculatingTheJacobiSymbol.tex:42–58"
     checked: original

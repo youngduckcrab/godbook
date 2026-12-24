@@ -14,6 +14,10 @@ sources:
     loc: "Pollard Rho 算法, 利用最大公约数求出一个约数, pollard-rho.md:92–100; 实现, Floyd 判环, pollard-rho.md:119–125"
     checked: original
     note: "출처는 f(x) = (x^2 + c) mod N 을 x_1 에서 되풀이한 수열이 'ρ' 모양이 된다는 것을 N = 50, c = 6, x_1 = 1 의 수열 1, 7, 5, 31, 17, 45, 31, … 로 보인다. Floyd 판정은 빠른 쪽이 b = f(f(b)), 느린 쪽이 a = f(a) 로 움직여 만날 때 '相遇时 A 跑过的总距离减去 B 跑过的总距离一定是圈长的倍数' 라는 경주의 비유로 설명한다. 출처는 x_1 부터 번호를 매기고, 이 항목은 x_0 부터 매긴다. 이 항목의 (1)–(3)은 만나는 번호를 꼬리의 길이와 주기로 진술한다."
+  - ref: ruette-chaos-on-the-interval
+    loc: "1.2.2소절 Trajectory, orbit, periodic point, p.3"
+    checked: original
+    note: "출처는 f 를 n 번 되풀이한 점이 주기점인 0 이상의 정수 n 이 있을 때 x 를 'eventually periodic' 이라 한다. 출처의 f 는 위상 동역학계의 사상이다. 유한집합에서는 모든 점이 이 뜻으로 eventually periodic 이고, (1)의 μ 가 그런 n 가운데 가장 작은 것, λ 가 그 주기점의 주기이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

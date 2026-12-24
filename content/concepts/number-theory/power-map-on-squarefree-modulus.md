@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 n 이 서로 다른 소수의 곱이고 e, d 가 n 의 모든 소인수 p 에서 p − 1 | ed − 1 을 만족하면 모든 정수 a 에서 a^{ed} ≡ a (mod n) 이라고 진술하고, 소인수마다 페르마의 소정리를 쓰고 소수들이 서로 다르다는 것으로 모은다. (1)이 같은 진술을 e = ed 로 적은 것이고, n = 1 도 포함한다. (2), (3)은 그 따름이다."
   - ref: gerbessiotis-number-theory-for-computer-science
-    loc: "3.12.2절 RSA, p.123"
+    loc: "3.12.2절 RSA, p.123; 4.1절 Carmichael numbers, Corollary 4.1 의 증명, pp.128–129"
     checked: original
-    note: "출처는 RSA 의 복호가 맞는 까닭을 e_B d_B − 1 = kφ(n_B) 와 'where we used Euler's theorem for M^{φ(n_B)} ≡ 1 (mod n_B)' 로 설명한다. 이 항목의 (2)는 M 이 n_B 와 서로소가 아닐 때까지 같은 결론을 준다."
+    note: "출처는 RSA 의 복호가 맞는 까닭을 e_B d_B − 1 = kφ(n_B) 와 'where we used Euler's theorem for M^{φ(n_B)} ≡ 1 (mod n_B)' 로 설명한다. 이 항목의 (2)는 M 이 n_B 와 서로소가 아닐 때까지 같은 결론을 준다. Corollary 4.1 의 증명은 카마이클 수 n 에서 모든 정수 a 에 a^n ≡ a (mod n) 을, 소인수 p 마다 p 가 a 를 나누는 경우와 나누지 않는 경우로 나눠 보인다. (1)에서 e = n 인 경우이다."
+  - ref: judson-abstract-algebra
+    loc: "7.2절 Public Key Cryptography, 소절 The RSA Cryptosystem, pp.84–85"
+    checked: original
+    note: "출처는 서로 다른 두 소수의 곱 n = pq 와 DE ≡ 1 (mod ϕ(n)) 에서 x^{DE} ≡ x (mod n) 을 보인다. gcd(x, n) = 1 이면 오일러 정리를 쓰고, x 가 p 의 배수이면 법 q 에서 셈해 모은다. (2)에서 n 이 두 소수의 곱인 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

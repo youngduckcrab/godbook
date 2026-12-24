@@ -30,6 +30,14 @@ sources:
     loc: "2.6.3절 Application: Fermat's Little Theorem, 끝의 문단과 Exercise 2.6.1 p.61"
     checked: original
     note: "출처는 모든 정수 a 에서 a^p ≡ a (mod p) 인 소수가 아닌 p > 1 을 카마이클 수라 부른다. 코르셀트의 판정법 항목의 (3)의 (다)를 정의로 삼은 것이고, 이 항목의 정의와 같은 수를 가리킨다."
+  - ref: oi-wiki-primality-and-factoring
+    loc: "素数 (prime.md), Fermat 素性测试 절 prime.md:71"
+    checked: original
+    note: "출처는 서로소인 밑을 모두 보아도 소수라고 할 수 없다고 하고, n 과 서로소인 모든 a 에서 a^{n−1} ≡ 1 (mod n) 인 소수가 아닌 n 을 카마이클 수라 부른다. 정의가 이 항목과 같고, 무한히 많다는 것은 증명 없이 적는다."
+  - ref: planetmath-dynamical-systems
+    loc: "Fermat compositeness test, 11A51-FermatCompositenessTest.tex:41; table of pseudoprimes below 2000 in bases 2 to 16, 11A51-TableOfPseudoprimesBelow2000InBases2To16.tex:45–62"
+    checked: original
+    note: "첫 문서는 카마이클 수를 'pseudoprime in every base' 인 합성수라 적고 서로소라는 조건을 밝히지 않는다. 표는 1729 가 밑 7, 13, 14 를 뺀 모든 줄에 있다고 적는데, 그 밑이 1729 와 공약수를 갖기 때문이라고 한다. (1)의 (다)와 확인 질문 '카마이클 수 n이 통과하지 못하는 밑이 1부터 n − 1까지에 있는가?'가 말하는 것과 같은 현상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

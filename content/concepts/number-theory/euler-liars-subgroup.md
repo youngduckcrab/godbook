@@ -11,13 +11,13 @@ requires: [prime-number, congruence-modulo-n, congruence-arithmetic, greatest-co
 proof: full
 sources:
   - ref: gerbessiotis-number-theory-for-computer-science
-    loc: "4.5절 Solovay-Strassen primality testing 과 Example 4.5.1, p.138; 4.5.1소절 The Solovay-Strassen primality test, Proposition 4.2 와 그 증명, pp.140–143"
+    loc: "4.5절 Solovay-Strassen primality testing 과 Example 4.5.1, p.138; 4.5.1소절 The Solovay-Strassen primality test, Proposition 4.2 와 그 증명, pp.140–143, Proposition 4.3 과 그 증명, pp.143–144; 4.2절 Lucas theorem, Theorem 4.3, pp.131–132"
     checked: original
-    note: "Proposition 4.2 의 증명은 a^{(n−1)/2} 가 야코비 기호와 합동인 단원의 집합 C_n 이 U_n 의 부분군이고((a)), U_n 과 같지 않으며((b)), 그래서 |C_n| ≤ |U_n|/2 라는 것이다((c)). (2)와 (4)가 이 길을 따른다. 출처의 (b)는 첫째 소인수의 지수가 1 인 경우와 2 이상인 경우를 나눈다. 1 인 경우는 원시근 g 를 골라 a ≡ g (mod p_1), a ≡ 1 (mod Q) 로 두고, 이 항목의 (4)는 같은 a 를 이차비잉여로 만든다. 2 이상인 경우는 φ(p_1^{a_1}) 이 n − 1 을 나누게 되어 어긋난다는 것인데, 이 항목은 그것을 코르셀트의 판정법을 인용해 줄인다. Example 4.5.1 은 밑 2 에서 n = 1387, 561, 63 을 살피며, 예시 '법 561에서 밑 2와 5'의 밑 2 부분이 그 (b)와 겹친다."
+    note: "Proposition 4.2 의 증명은 a^{(n−1)/2} 가 야코비 기호와 합동인 단원의 집합 C_n 이 U_n 의 부분군이고((a)), U_n 과 같지 않으며((b)), 그래서 |C_n| ≤ |U_n|/2 라는 것이다((c)). (2)와 (4)가 이 길을 따른다. 출처의 (b)는 첫째 소인수의 지수가 1 인 경우와 2 이상인 경우를 나눈다. 1 인 경우는 원시근 g 를 골라 a ≡ g (mod p_1), a ≡ 1 (mod Q) 로 두고, 이 항목의 (4)는 같은 a 를 이차비잉여로 만든다. 2 이상인 경우는 φ(p_1^{a_1}) 이 n − 1 을 나누게 되어 어긋난다는 것인데, 이 항목은 그것을 코르셀트의 판정법을 인용해 줄인다. Example 4.5.1 은 밑 2 에서 n = 1387, 561, 63 을 살피며, 예시 '법 561에서 밑 2와 5'의 밑 2 부분이 그 (b)와 겹친다. Proposition 4.3 은 통과하지 못하는 단원 b 를 하나 잡아 C_n b 가 통과하지 못하는 쪽에 든다는 것으로 같은 어림을 라그랑주 정리 없이 얻는다. Theorem 4.3 의 증명도 a ≡ g (mod p), a ≡ 1 (mod n/p) 인 원소를 쓴다."
   - ref: planetmath-dynamical-systems
     loc: "Solovay-Strassen test, 11Y11-SolovayStrassenTest.tex:57–61, 69–117; Euler pseudoprime, 11A51-EulerPseudoprime.tex:46–50"
     checked: original
-    note: "첫 문서는 홀수 n 이 소수인 것과 1 < a < n, (a, n) = 1 인 모든 a 에서 합동식이 성립하는 것이 같다고 적고(57–61줄), 합성수이면 단원의 적어도 절반이 합동식을 만족하지 않는다는 정리를 증명한다(69–117줄). 제곱 인수가 없는 경우의 증명은 (4)의 증명과 같은 원소를 쓴다. 제곱 인수가 있으면 a = 1 + n/p 를 쓴다. 둘째 문서는 오일러 유사소수를 합성수로서 합동식을 만족하는 수로 정의하고 561 이 밑 2 의 오일러 유사소수임을 계산한다. 서로소라는 조건은 적지 않는다. 이 항목은 그것을 정의에 넣는다. 반례 '법 9에서 밑 3'이 그 까닭이다."
+    note: "첫 문서는 홀수 n 이 소수인 것과 1 < a < n, (a, n) = 1 인 모든 a 에서 합동식이 성립하는 것이 같다고 적고(57–61줄), 합성수이면 단원의 적어도 절반이 합동식을 만족하지 않는다는 정리를 증명한다(69–117줄). 제곱 인수가 없는 경우의 증명은 (4)의 증명과 같은 원소를 쓴다. 제곱 인수가 있으면 a = 1 + n/p 를 쓴다. 둘째 문서는 오일러 유사소수를 합성수로서 합동식을 만족하는 수로 정의하고 561 이 밑 2 의 오일러 유사소수임을 계산한다. 서로소라는 조건은 적지 않는다. 이 항목은 그것을 정의에 넣는다. 반례 '법 9에서 밑 3'이 그 까닭이다. 같은 문서의 48줄은 야코비 기호를 보지 않고 1 이나 −1 과 합동인지만 보는 느슨한 정의에서는 341 도 Euler pseudoprime 이 된다고 적는다. 확인 질문 '오일러 판정에서 야코비 기호를 구하지 않고 a^m 이 1 이나 −1 과 합동인지만 보면, 341 은 밑 2 에서 어떻게 됩니까?'와 같은 내용이다. 50줄은 오일러 유사소수가 페르마 유사소수라고 증명 없이 적는다. (2)의 E(n) ⊆ F(n) 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

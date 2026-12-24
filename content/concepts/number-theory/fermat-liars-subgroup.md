@@ -11,9 +11,9 @@ requires: [fermat-pseudoprime, prime-number, well-ordering-principle, integers-m
 proof: full
 sources:
   - ref: gerbessiotis-number-theory-for-computer-science
-    loc: "4.4.2소절 A Fermat little theorem-based primality test, Algorithm 6 p.136, Proposition 4.1 (Probabibility of successful reporting)과 그 증명 p.137"
+    loc: "4.4.2소절 A Fermat little theorem-based primality test, Algorithm 6 p.136, Proposition 4.1 (Probabibility of successful reporting)과 그 증명 p.137; 4.7.6소절 Solovay-Strassen and Miller-Rabin failure probability bounds, Proposition 4.9 pp.162–164"
     checked: original
-    note: "Proposition 4.1 은 카마이클 수가 아닌 합성수 n 에서 Algorithm 6 이 합성수라고 답할 확률이 1 − 2^{−t} 이상이라고 진술한다. 증명은 통과하는 단원의 집합 C_n 이 U_n 의 부분군이고, 전체가 아니면 라그랑주 정리로 |C_n| ≤ |U_n|/2 라는 것이다. (1), (2), (3)과 (5)의 (ii)가 이 길을 따른다. 출처는 밑을 {2, 3, …, n − 2} 에서 고르고 최대공약수도 함께 보지만, 이 항목은 밑을 {1, …, n − 1} 에서 고르고 합동식 하나만 본다. 그래서 확률을 세는 표본공간이 다르다. 출처는 t 번의 실행이 서로 독립이라고 하고, 이 항목은 그것을 곱 확률공간으로 적는다. 출처는 부분군이라는 것을 역원까지 확인해 보이고, 이 항목은 유한군의 판정법으로 줄인다."
+    note: "Proposition 4.1 은 카마이클 수가 아닌 합성수 n 에서 Algorithm 6 이 합성수라고 답할 확률이 1 − 2^{−t} 이상이라고 진술한다. 증명은 통과하는 단원의 집합 C_n 이 U_n 의 부분군이고, 전체가 아니면 라그랑주 정리로 |C_n| ≤ |U_n|/2 라는 것이다. (1), (2), (3)과 (5)의 (ii)가 이 길을 따른다. 출처는 밑을 {2, 3, …, n − 2} 에서 고르고 최대공약수도 함께 보지만, 이 항목은 밑을 {1, …, n − 1} 에서 고르고 합동식 하나만 본다. 그래서 확률을 세는 표본공간이 다르다. 출처는 t 번의 실행이 서로 독립이라고 하고, 이 항목은 그것을 곱 확률공간으로 적는다. 출처는 부분군이라는 것을 역원까지 확인해 보이고, 이 항목은 유한군의 판정법으로 줄인다. Proposition 4.9 는 다른 두 판정에서 t 번 통과했을 때 n 이 합성수일 확률을 베이즈 정리로 어림한다. 그 계산은 n 이 소수일 확률을 1/ln n 으로 두는 가정을 더한 것이다. 확인 질문 '어떤 n이 고르게 고른 밑 열 개의 판정을 모두 통과했다. (5)에서 n이 합성수일 확률이 1/1024 이하라고 말할 수 있는가?'가 묻는 구별과 관련된다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

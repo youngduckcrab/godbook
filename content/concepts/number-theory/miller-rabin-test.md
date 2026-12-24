@@ -10,9 +10,9 @@ summary: 밑 a 를 하나 골라 a 의 거듭제곱(지수는 n − 1 의 홀수
 requires: [prime-number, congruence-modulo-n, greatest-common-divisor, prime-power-divisors, residues-modulo-n, coprime-to-modulus, group-of-units-modulo-n, euler-phi-function, double-and-add, power-by-repeated-squaring-in-a-ring, uniform-distribution, product-probability-space, fermat-pseudoprime, fermat-liars-subgroup, euler-liars-subgroup, solovay-strassen-test, strong-probable-prime, miller-rabin-bound, power-of-a-real-number, finite-product-of-reals]
 sources:
   - ref: gerbessiotis-number-theory-for-computer-science
-    loc: "4.7.1소절 The Miller-Rabin primality test, Theorem 4.9 와 그 증명, pp.150–151, Algorithm 12, p.152, Algorithm 13, p.153, Proposition 4.5, Lemma 4.9, p.154"
+    loc: "4.7.1소절 The Miller-Rabin primality test, Theorem 4.9 와 그 증명, pp.150–151, Algorithm 12, p.152, Algorithm 13, p.153, Proposition 4.5, Lemma 4.9, p.154; 4.7.6소절, Proposition 4.9, pp.162–164"
     checked: original
-    note: "Algorithm 12 는 밑 하나로, Algorithm 13 은 밑 t 개로 판정한다. 출처는 밑을 {2, 3, …, n − 2} 에서 고르고 최대공약수를 먼저 본다. 이 항목은 밑을 {1, …, n − 1} 에서 고르고 최대공약수를 보지 않는다. 서로소가 아닌 밑은 (가)에 의해 저절로 걸린다. (나)는 Proposition 4.5 의 어림이다. 출처는 합성수라고 답할 확률이 1 − 4^{−t} 이상이라고 적고, 이 항목은 확률공간을 밝혀 모두 통과할 확률로 적는다. Lemma 4.9 는 실행 시간을 O 기호로 말한다. 이 항목은 곱셈의 횟수를 (다)에서 센다."
+    note: "Algorithm 12 는 밑 하나로, Algorithm 13 은 밑 t 개로 판정한다. 출처는 밑을 {2, 3, …, n − 2} 에서 고르고 최대공약수를 먼저 본다. 이 항목은 밑을 {1, …, n − 1} 에서 고르고 최대공약수를 보지 않는다. 서로소가 아닌 밑은 (가)에 의해 저절로 걸린다. (나)는 Proposition 4.5 의 어림이다. 출처는 합성수라고 답할 확률이 1 − 4^{−t} 이상이라고 적고, 이 항목은 확률공간을 밝혀 모두 통과할 확률로 적는다. Lemma 4.9 는 실행 시간을 O 기호로 말한다. 이 항목은 곱셈의 횟수를 (다)에서 센다. Proposition 4.9 는 n 이 소수일 확률을 1/ln n 으로 두고 t 번 통과했을 때 합성수일 확률을 (ln n − 1)/4^t 이하로 어림한다. 확인 질문 '(나)에서 t = 10 이면 확률은 얼마 이하입니까? 이것으로 열 번 통과한 수가 소수일 확률을 말할 수 있습니까?'가 구별하는 두 확률 가운데 뒤의 것이다."
   - ref: stein-elementary-number-theory
     loc: "2.4절, Algorithm 2.4.4 (Miller-Rabin Primality Test)와 그 증명, p.38"
     checked: original
@@ -20,11 +20,15 @@ sources:
   - ref: schoof-four-primality-testing-algorithms
     loc: "1절 A probabilistic test, p.2 의 첫 문단과 Theorem 1.1 뒤의 문단, pp.3–4"
     checked: original
-    note: "출처는 고르게 고른 x 가 집합 B 에 드는지 보는 것을 'n passes a Miller-Rabin test' 라 하고, 한 번의 거듭제곱에 드는 곱셈의 횟수를 O(log n) 으로 적는다."
+    note: "출처는 고르게 고른 x 가 집합 B 에 드는지 보는 것을 'n passes a Miller-Rabin test' 라 하고, 한 번의 거듭제곱에 드는 곱셈의 횟수를 O(log n) 으로 적는다. p.4 는 합성수 n 이 한 번의 판정을 통과할 확률이 25% 이하라고 하고, log n 번 통과할 확률을 1/n 보다 작다고 어림한다. (나)와 같은 추론이다."
   - ref: oi-wiki-primality-and-factoring
-    loc: "Miller–Rabin 素性测试, prime.md:88–98, 112"
+    loc: "Miller–Rabin 素性测试, prime.md:87–97, 112"
     checked: original
     note: "출처는 밑마다 a^u 를 구한 뒤 제곱을 많아야 t 번 한다고 적고(n − 1 = u·2^t), k 개의 밑에서 합성수를 소수로 잘못 볼 확률이 1/4^k 를 넘지 않는다고 적는다."
+  - ref: planetmath-dynamical-systems
+    loc: "Miller-Rabin prime test, 11Y11-MillerRabinPrimeTest.tex:59–73"
+    checked: original
+    note: "출처는 2 ≤ a ≤ N − 1 에서 밑을 고르고, 최대공약수를 보고, 조건을 확인하는 세 단계로 절차를 적는다. 63줄은 통과했을 때 N 이 소수가 아닐 확률이 1/4 보다 작다고 적는다. (나)는 합성수 n 을 정해 두고 밑을 고르는 확률이다. 71줄은 어떤 밑에서 이 판정을 통과하면 솔로베이–슈트라센 판정도 통과한다고 증명 없이 적는데, 그것이 (마)의 대우이다. 73줄은 합성수라는 답은 언제나 맞다고 적는다((가))."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

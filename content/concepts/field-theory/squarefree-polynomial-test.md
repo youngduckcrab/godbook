@@ -18,6 +18,10 @@ sources:
     loc: "17.5절 Exercises, 연습문제 25 (e) (p.222); 22.1절 Structure of a Finite Field, Lemma 22.5 (p.279); 23.5절 Exercises, 연습문제 2 (c), (d), 13 (p.308)"
     checked: original
     note: "연습문제 25 (e)는 일차식들의 곱인 f 에서 'Prove that f(x) has no repeated factors if and only if f(x) and f′(x) are relatively prime' 이고, Lemma 22.5 는 f 가 분해체에서 서로 다른 일차식의 곱이라는 것과 f, f′ 이 서로소라는 것이 같다는 진술이다. 둘 다 일차식으로 나눈 꼴이고, 이 항목은 주어진 체 위의 기약 인수로 말한다. 유한체가 아닌 체에서 둘이 갈라지는 예가 반례 '유리함수를 계수로 하는 $X^2 - T$'이고, 23.5절 연습문제 13 이 같은 종류의 다항식 x^p − t 가 Z_p(t) 위에서 기약이고 separable 이 아님을 묻는다. 연습문제 2 의 (c), (d)는 Z_3, Z_2 위의 다항식 x^4 + x^2 + 1, x^3 + x^2 + 1 의 separability 를 묻는 계산이다."
+  - ref: grinberg-algebra-of-rings-and-fields
+    loc: "5.3절, Corollary 5.3.13 과 그 증명 (pp.404–405), Exercise 5.3.6 (p.405)"
+    checked: original
+    note: "출처는 가환환 R 에서 (x − r)^2 | f 이면 x − r | f′ 이라는 것을 보이고, 그 역(r 이 f 와 f′ 의 공통근이면 (x − r)^2 | f)을 연습문제로 둔다. (4)가 기약 인수에 대해 말하는 것을 일차식 x − r 에 대해 말한 꼴이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

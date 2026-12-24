@@ -11,15 +11,15 @@ proof: full
 requires: [prime-number, even-and-odd, divisibility, greatest-common-divisor, congruence-modulo-n, congruence-arithmetic, residues-modulo-n, coprime-to-modulus, prime-power-divisors, integers-modulo-n, group-of-units-modulo-n, euler-phi-function, euler-phi-is-multiplicative, euler-phi-of-prime-power, euler-theorem, power-by-repeated-squaring-in-a-ring, distinct-prime-factors-bound, square-roots-modulo-n, uniform-distribution, product-probability-space, fermat-liars-subgroup, strong-probable-prime, miller-rabin-bound, perfect-power-test]
 sources:
   - ref: stein-elementary-number-theory
-    loc: "3.4.1절 Factoring n Given ϕ(n), p.61; Example 3.4.1, pp.61–62; 3.4.3절 Factoring n Given d, pp.63–65; Algorithm 3.4.5, p.64; Example 3.4.8, p.65; 3.5절, Exercise 3.7 (a), p.68"
+    loc: "3.4.1절 Factoring n Given ϕ(n), p.61; Example 3.4.1, pp.61–62; 3.4.3절 Factoring n Given d, pp.63–65; Algorithm 3.4.5, p.64; Example 3.4.8, p.65; 3.5절, Exercise 3.3, p.67, Exercise 3.7 (a), p.68"
     checked: original
-    note: "3.4.1절은 n = pq 에서 p + q = n + 1 − ϕ(n) 이므로 x^2 − (p + q)x + pq = (x − p)(x − q) 의 근을 근의 공식으로 구한다. (1)이 그것을 정수의 셈으로 적은 것이다. 3.4.3절은 n = pq(서로 다른 홀수인 소수)이고 서로소인 모든 a 에서 a^m ≡ 1 인 m 이 주어질 때, 무작위로 고른 몇 개의 밑에서 a^{m/2} ≡ 1 이면 m 을 2 로 나누고, 그렇지 않으면 무작위 밑으로 gcd(a^{m/2} − 1, n) 을 구하는 확률적 알고리즘을 주고(p.64), 'we will not analyze the probability here' 라고 적는다. 같은 쪽에서 a^{m/2} ≢ 1 인 밑이 하나라도 있으면 그런 밑이 절반이라는 것을 준동형의 핵으로 설명한다. 3.4.3절 첫 문장은 이 절에서 'finding the decryption key d for an RSA cryptosystem is, in practice, at least as difficult as factoring n' 을 보인다고 적는다(p.63). 출처는 여러 밑으로 m 을 줄여 가지만, 이 항목의 (2)는 밑 하나마다 M 의 홀수 부분 u 에서 시작해 제곱을 되풀이한다. (3)은 서로 다른 소인수가 둘 이상인 홀수 n 에서 실패할 확률이 1/2 이하라는 것을 증명하고, (4)는 소수의 거듭제곱에서 그것이 거짓이라는 것을 보인다. 3.4.3절 첫 문단은 a^{ed} ≡ a 인 d 에서 m = ed − 1 을 쓴다. (5)가 그 지수이다. Exercise 3.7 (a)는 이 알고리즘으로 주어진 수를 인수분해하게 한다."
+    note: "3.4.1절은 n = pq 에서 p + q = n + 1 − ϕ(n) 이므로 x^2 − (p + q)x + pq = (x − p)(x − q) 의 근을 근의 공식으로 구한다. (1)이 그것을 정수의 셈으로 적은 것이다. 3.4.3절은 n = pq(서로 다른 홀수인 소수)이고 서로소인 모든 a 에서 a^m ≡ 1 인 m 이 주어질 때, 무작위로 고른 몇 개의 밑에서 a^{m/2} ≡ 1 이면 m 을 2 로 나누고, 그렇지 않으면 무작위 밑으로 gcd(a^{m/2} − 1, n) 을 구하는 확률적 알고리즘을 주고(p.64), 'we will not analyze the probability here' 라고 적는다. 같은 쪽에서 a^{m/2} ≢ 1 인 밑이 하나라도 있으면 그런 밑이 절반이라는 것을 준동형의 핵으로 설명한다. 3.4.3절 첫 문장은 이 절에서 'finding the decryption key d for an RSA cryptosystem is, in practice, at least as difficult as factoring n' 을 보인다고 적는다(p.63). 출처는 여러 밑으로 m 을 줄여 가지만, 이 항목의 (2)는 밑 하나마다 M 의 홀수 부분 u 에서 시작해 제곱을 되풀이한다. (3)은 서로 다른 소인수가 둘 이상인 홀수 n 에서 실패할 확률이 1/2 이하라는 것을 증명하고, (4)는 소수의 거듭제곱에서 그것이 거짓이라는 것을 보인다. 3.4.3절 둘째 문단은 a^{ed} ≡ a 인 d 에서 m = ed − 1 을 쓴다. (5)가 그 지수이다. Exercise 3.3 은 서로 다른 세 소수의 곱 n = pqr 를 n, ϕ(n) 과 양의 약수의 합 σ(n) 에서 인수분해하게 한다. (1)과 같은 발상을 소인수가 셋일 때 쓰는 문제이다. Exercise 3.7 (a)는 이 알고리즘으로 주어진 수를 인수분해하게 한다."
   - ref: gerbessiotis-number-theory-for-computer-science
     loc: "3.12.2절 RSA, p.123"
     checked: original
     note: "출처는 RSA 의 복호가 맞는 까닭을 e_B d_B − 1 = kφ(n_B) 와 오일러 정리로 설명한다. (5)가 같은 계산이다."
   - ref: oi-wiki-primality-and-factoring
-    loc: "Miller–Rabin 素性测试, prime.md:88–98"
+    loc: "Miller–Rabin 素性测试, prime.md:87–97"
     checked: original
     note: "출처의 밀러–라빈 판정은 n − 1 = u·2^t 에서 a^u 를 구한 뒤 제곱을 되풀이한다. (2)의 절차는 n − 1 대신 M 을 쓴 같은 계산이다."
 status: reviewed

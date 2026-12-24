@@ -30,6 +30,10 @@ sources:
     loc: "2.6.3절 Application: Fermat's Little Theorem, 끝의 문단과 Exercise 2.6.1 p.61"
     checked: original
     note: "출처는 가장 작은 카마이클 수가 561 이라고 증명 없이 적고, Exercise 2.6.1 에서 모든 정수 a 가 a^{561} ≡ a (mod 561) 임을 561 = 3·11·17 로 보이라고 한다. (1)의 561 과 (2)의 (ii)에 해당한다."
+  - ref: planetmath-dynamical-systems
+    loc: "Zeisel number, 11A25-ZeiselNumber.tex:44; table of pseudoprimes below 2000 in bases 2 to 16, 11A51-TableOfPseudoprimesBelow2000InBases2To16.tex:45–62"
+    checked: original
+    note: "첫 문서는 (6n + 1)(12n + 1)(18n + 1) 꼴의 카마이클 수를 증명 없이 언급하고, 1729 를 Zeisel number 의 예에 든다. (3)의 식과 (1)의 1729 이다. 표의 밑 3 의 줄에는 1105 와 1729 가 있고 561 이 없다. 뒤의 것이 (4)의 마지막 문장이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
