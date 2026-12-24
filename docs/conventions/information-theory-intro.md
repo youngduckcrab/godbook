@@ -14,7 +14,7 @@
 | 확률 질량 함수 전체 | $\operatorname{PM}(A)$, $\operatorname{supp} p$ | `entropy-of-a-finite-distribution`. A 는 공집합이 아닌 유한집합. A = {1, …, n} 이면 PM(A) 는 볼록집합과 선형계획법 `matrix-game` 의 Mix_n 과 같은 집합이다. supp p = {a : p(a) > 0}. **supp 의 다른 뜻**: 치환의 받침 supp σ, 여러 변수의 다항식의 supp f(지수의 집합), 자유 가군의 원소의 받침 |
 | 엔트로피 | $\operatorname{H}(p)$, $\operatorname{H}(X)$ | 같은 항목. H(p) = Σ_{a∈A} nlog(p(a)). H(X) = H(m_X) 는 X(Ω) 가 유한한 함수 X 에서 정하고 **값이 실수가 아니어도 된다**. 늘 곧은 글자 \operatorname{H}. 이탤릭 H 는 부분군, 초평면 H(a, β)(볼록집합과 선형계획법), 호몰로지 H_p(K), 조화수 H_n, 평균 곡률 H_𝐱 등에 쓰였으므로 엔트로피에 쓰지 않는다. 계산 가능성의 정지 관계 $\mathrm{H}$ 는 같은 곧은 글자이다(인자가 수이다) |
 | 정보량 | $\iota_p$ | 같은 항목. p(a) > 0 이면 ι_p(a) = −ln p(a), p(a) = 0 이면 0. (A, p) 위의 확률변수이고 기댓값이 H(p)((5)). **아래첨자 없는 ι : ℝ → ℂ(복소수), ι_D(분수체), ι_k(직합의 포함), 포함사상 ι 와 다른 함수이다** |
-| 이진 엔트로피 함수 | $\operatorname{h}(t)$ | `binary-entropy-function`. h : [0, 1] → ℝ, h(t) = nlog(t) + nlog(1 − t). 곧은 글자이고 늘 실수 인자와 함께 쓴다. 이탤릭 h, 확률 생성함수 h_X, 초기하 분포 h_{N,K,n} 과 다르다 |
+| 이진 엔트로피 함수 | $\operatorname{h}(t)$ | `binary-entropy-function`. h : [0, 1] → ℝ, h(t) = nlog(t) + nlog(1 − t). 곧은 글자이고 늘 실수 인자와 함께 쓴다. 이탤릭 h, 확률 생성함수 h_X, 초기하 분포 h_{N,K,n} 과 다르다. 스펙트럼 그래프 이론의 변 확장 상수 h(V, a)(`edge-expansion-constant`)와 글자가 같고 인자로 구별한다 |
 | 균등 분포, 분포를 이어 붙이기 | $\mathbf{u}_n$, $\Phi_n$, $p[q_1, \dots, q_n]$ | `khinchin-characterization-of-entropy` 안의 이름. Φ_n 은 조건 (가)–(마)를 견주는 함수들. 정규 근사의 누적함수 Φ(x) 와 다르다 |
 | 여러 함수의 엔트로피 | $\operatorname{H}(X, Y)$, $X_F$, $\operatorname{H}(X_F)$, $F_{<i}$ | `joint-and-conditional-entropy`, `chain-rule-for-entropy`. H(X, Y) = H((X, Y)). F ⊆ {1, …, n} 에서 X_F : Ω → W^F 는 i ∈ F 의 값만 적은 함수, X_∅ 은 상수함수. F_{<i} = {j ∈ F : j < i} |
 | 조건부 엔트로피 | $\operatorname{H}(X \mid E)$, $\operatorname{H}(X \mid Y = y)$, $\operatorname{H}(X \mid Y)$ | `joint-and-conditional-entropy`. 앞의 둘은 **P(E) > 0, P(Y = y) > 0 일 때만**. H(X \| Y) 는 supp m_Y 위에서 평균한 수(함수가 아니다). 이산 확률의 𝔼(X \| F) 처럼 사건 하나에 관한 것과 구별한다 |
@@ -23,7 +23,7 @@
 | 채널의 상호정보량 | $\operatorname{I}(p; W)$, $\iota_{p,W}$ | `mutual-information-of-a-channel` 이 둘 다 정한다. **세미콜론 왼쪽이 입력 분포, 오른쪽이 채널이면 I(p; W), 양쪽이 함수이면 I(X; Y)**. I(p; W) = H(pW) − Σ p(a)H(W(a, ·)). ι_{p,W} 는 (A × B, r) 위의 함수이고 기댓값이 I(p; W)((3)). 아래첨자가 하나인 정보량 ι_p 와 구별한다 |
 | 자리의 모임으로 제한한 집합 | $S\vert_F$ | `projection-inequality-from-entropy`. S ⊆ A^n 에서 S\|_F = {h\|_F : h ∈ S}. 함수의 제한 h\|_F 를 원소마다 한 것 |
 | 글자 부호, 이어 붙인 부호화 | $c : A \to B^*$, $c^*$ | `prefix-codes-and-unique-decodability`. B^* 는 수리논리 입문의 기호열 전체. c^* : A^* → B^* 는 글자마다 부호어를 이어 붙인 것. 켤레전치 A^*, 수반사상 T^* 의 별표와 다르다 |
-| 크래프트 합, 앞부분이 u 인 열 | $\operatorname{Kr}(c)$, $\operatorname{Ext}_n(u)$ | `kraft-mcmillan-inequality`. d = \|B\| 에서 Kr(c) = Σ_{a∈A} d^{−len(c(a))}. **d 는 부호 알파벳의 크기**이다(거리도 차원도 아니다). Ext_n(u) 는 앞부분이 u 인 길이 n 의 기호열 전체 |
+| 크래프트 합, 앞부분이 u 인 열 | $\operatorname{Kr}(c)$, $\operatorname{Ext}_n(u)$ | `kraft-mcmillan-inequality`. d = \|B\| 에서 Kr(c) = Σ_{a∈A} d^{−len(c(a))}. **d 는 부호 알파벳의 크기**이다(거리도 차원도 아니다). Ext_n(u) 는 앞부분이 u 인 길이 n 의 기호열 전체 (모형론 입문의 확장 공리 Ext_{m,n} 과 다르다) |
 | 자릿값 | $\beta$, $\operatorname{dval}_\beta$ | `kraft-converse`. β : B → {0, …, d − 1} 전단사 |
 | 평균 부호어 길이, 가장 짧은 평균 | $\operatorname{Len}_p(c)$, $\operatorname{minLen}_d(p)$ | `average-codeword-length-lower-bound`, `optimal-codes-and-sibling-codewords`. 기호열의 길이 len 과 다른 이름 |
 | 섀넌 길이 | $\operatorname{shl}_d(t)$ | `shannon-code`. shl_d(t) = −⌊ln t / ln d⌋(t > 0, d ≥ 2) |
@@ -36,7 +36,7 @@
 | 고정 길이 부호화 | $(f, g)$, $\operatorname{Ok}(f, g)$, $\operatorname{Fail}_p(f, g)$ | `fixed-length-source-coding-theorem`. Ok 는 맞게 되찾는 열, Fail_p 는 **되찾기 오류 확률**. 채널 부호의 err_m, Err 와 다른 수이다 |
 | 채널, 결합분포, 출력 분포 | $W(a, b)$, $W(a, \cdot)$, $r$, $pW$, $W^n$, $\Psi$ | `discrete-memoryless-channel`. W : A × B → ℝ, 행 W(a, ·) 가 B 위의 확률 질량 함수. r(a, b) = p(a)W(a, b), pW(b) = Σ_a r(a, b). 늘 "채널 W" 로 쓴다. **감는 수 W(γ, a), 월리스 적분 W_n, 극한 행렬 W(마르코프 연쇄), 표준화한 합 W_n(중심극한정리), 판데르바르던 수 \operatorname{W}(r, k)(램지 강의, 곧은 글자)와 다르다** |
 | 이진 대칭 채널 | $\operatorname{BSC}_e$ | 같은 항목. ℤ_2 → ℤ_2, 0 ≤ e ≤ 1 은 글자가 바뀔 확률이고 **자연로그의 밑 e 가 아니다**. 이름 붙은 채널: 잡음 없는 채널, 지움 채널(지워짐을 뜻하는 글자 ∗), Z 채널 |
-| 채널 용량 | $\operatorname{Cap}(W)$ | `channel-capacity`. max_{p ∈ PM(A)} I(p; W). 최댓값을 주는 p 가 **용량에 닿는 입력 분포**(하나가 아닐 수 있다. 출력 분포는 하나이다 — `capacity-criterion` (4)) |
+| 채널 용량 | $\operatorname{Cap}(W)$ | `channel-capacity`. max_{p ∈ PM(A)} I(p; W). 최댓값을 주는 p 가 **용량에 닿는 입력 분포**(하나가 아닐 수 있다. 출력 분포는 하나이다 — `capacity-criterion` (4)). 그래프의 섀넌 용량 Θ(G)(스펙트럼 그래프 이론 `shannon-capacity-of-a-graph`)는 오류 확률이 정확히 0 인 채널 부호에 대한 다른 수이다 |
 | 행의 엔트로피, Z 채널의 상수, 한 자리의 분포 | $\eta$, $\kappa$, $s_i$ | 차례로 `capacity-of-symmetric-channels`, `capacity-of-erasure-channel` (3), `capacity-of-product-channel`. s ∈ PM(A^n) 의 i번째 자리의 분포가 s_i. η 는 `fano-inequality` 에서는 틀릴 확률이다 |
 | 메시지, 채널 부호, 오류 확률 | $M$, $(f, g)$, $\operatorname{err}_m$, $\operatorname{Err}$, $\operatorname{Err}_{\max}$ | `channel-code-and-error-probability`. f : {1, …, M} → A 는 단사가 아니어도 된다. Err 는 err_m 의 산술평균, Err_max 는 최댓값 |
 | 전송률 | $(\ln M)/n$, $R$ | 같은 항목. **R 은 전송률(자연로그 단위)** 이고 램지 수 \operatorname{R}(s, t), 계수환 R 과 다르다. 비트로는 ln 2 로 나눈다 |

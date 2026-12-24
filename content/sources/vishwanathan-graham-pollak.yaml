@@ -1,0 +1,10 @@
+type: paper
+authors: [Sundar Vishwanathan]
+title: "A Counting Proof of the Graham Pollak Theorem"
+edition: "arXiv:1007.1553v2"
+year: 2011
+url: https://arxiv.org/abs/1007.1553
+arxiv: "1007.1553"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "완전그래프의 변을 완전 이분 그래프로 나누는 데 필요한 개수의 아래 어림을 비둘기집 원리로 증명한다. PDF 는 5쪽이고 인쇄 쪽과 PDF 쪽이 같다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용한다. 2026-12-23 에 받은 PDF 의 sha256 은 73262922a43452887511a5b3702a0e4323ee1777e4e85b8691c6b1262e949143 이다."

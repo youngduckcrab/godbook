@@ -1,7 +1,7 @@
 ---
 title: 행렬군의 차원과 이산 부분군
 title_en: Dimension of a Matrix Group and Discrete Groups
-aliases: [행렬군의 차원, 이산 행렬군, 이산 부분군, dimension of a Lie group, discrete subgroup, discrete matrix group]
+aliases: [행렬군의 차원, 이산 행렬군, 행렬군의 이산 부분군, dimension of a Lie group, discrete subgroup, discrete matrix group]
 kind: definition
 field: lie-groups
 msc: ["22E15", "22E40"]

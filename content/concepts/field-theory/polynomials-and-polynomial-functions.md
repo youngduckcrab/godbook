@@ -1,7 +1,7 @@
 ---
 title: 다항식과 다항함수
 title_en: Polynomials and Polynomial Functions
-aliases: [다항식이 정하는 함수, 복소수체는 대수적으로 닫혀 있다, 대수적으로 닫힌 체, 켤레근, 실수 계수 다항식의 도함수, polynomial function, algebraically closed, complex numbers are algebraically closed, conjugate roots]
+aliases: [다항식이 정하는 함수, 복소수체는 대수적으로 닫혀 있다, 켤레근, 실수 계수 다항식의 도함수, polynomial function, complex numbers are algebraically closed, conjugate roots]
 kind: theorem
 field: field-theory
 msc: ["12D05"]

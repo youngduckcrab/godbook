@@ -1,0 +1,10 @@
+type: paper
+authors: [Hao Huang]
+title: "Induced subgraphs of hypercubes and a proof of the Sensitivity Conjecture"
+edition: "arXiv:1907.00847v2"
+year: 2019
+url: https://arxiv.org/abs/1907.00847
+arxiv: "1907.00847"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "초입방체의 꼭짓점의 절반보다 많은 부분집합이 유도하는 부분그래프의 최대 차수의 아래 어림을 부호를 붙인 인접행렬과 코시의 끼임 정리로 증명한다. PDF 는 6쪽이고 인쇄 쪽과 PDF 쪽이 같다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용한다. 2026-12-23 에 받은 PDF 의 sha256 은 9193d2dac7b3f6b6a84270884c6143913ae5a0ba9bf3db19273f9703db0ed6a2 이다."

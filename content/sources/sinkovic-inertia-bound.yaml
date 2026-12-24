@@ -1,0 +1,10 @@
+type: paper
+authors: [John Sinkovic]
+title: "A graph for which the inertia bound is not tight"
+edition: "arXiv:1609.02826v1"
+year: 2016
+url: https://arxiv.org/abs/1609.02826
+arxiv: "1609.02826"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "그래프에 맞는 무게를 준 대칭행렬의 양수인 고윳값과 음수인 고윳값의 개수로 안정집합의 크기를 어림하는 관성 한계가, 꼭짓점이 17개인 페일리 그래프에서는 어떤 무게로도 등호가 되지 않는다는 것을 증명하는 논문이다. 인쇄 쪽과 PDF 쪽이 같다. loc 은 '절, 번호, p. <쪽>' 꼴로 적는다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 이름을 인용한다. 2026-12-23 에 받은 PDF 의 sha256 은 148d79029a0c29d32658b68f3cdf9710cc8df4a0edaf45131173ac48392f5a55 이다."

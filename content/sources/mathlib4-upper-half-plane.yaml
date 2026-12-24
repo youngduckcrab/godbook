@@ -1,0 +1,9 @@
+type: web
+authors: ["The mathlib community"]
+title: "mathlib4 의 상반평면의 거리와 측도, 콕세터군의 길이 파일"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 8027a4c3338490b63e85d066af0667815806cae0"
+year: 2026
+url: "https://github.com/leanprover-community/mathlib4"
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 형식 증명의 원본이다. 이 사이트의 loc 는 '정리 이름, Mathlib/<파일>:<줄>'로 적는다. sha256(Mathlib/ 아래): Analysis/Complex/UpperHalfPlane/Metric.lean b8e4dcbe05889f0cceb19e0bc95f6eebbe7634e36fb4a71844f7d041d7d680cd, Analysis/Complex/UpperHalfPlane/Measure.lean c61eb62b7af6fc219927f731780e4b618addbca92cb81588f8b25a62d2e92312, Analysis/Complex/UpperHalfPlane/MoebiusAction.lean 4c2c1d94104da7f9c415ea598d1abc753b86354d41a8b0a2f338f9f5ef3a1b76, Analysis/Complex/UpperHalfPlane/ProperAction.lean a7655afc8ef615bbf9da48f44f08f84b6cbb8a672bee575c5c791d1c0a38d172, GroupTheory/Coxeter/Basic.lean ab25e0f64c5593116c1e3be3b37b43f8fa927f50b67dcf653fb0eef2c2ccac8b, GroupTheory/Coxeter/Length.lean 726b45348f90977501a43d67d9409326dfce182d9048c59554938cb670d48b1f."

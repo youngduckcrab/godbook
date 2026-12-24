@@ -1,0 +1,10 @@
+type: paper
+authors: [Bruno Martelli]
+title: "An introduction to Coxeter polyhedra"
+edition: arXiv:2601.07552v3
+year: 2026
+url: https://arxiv.org/abs/2601.07552
+arxiv: "2601.07552"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "구면·유클리드·쌍곡공간의 콕세터 다면체와 그 타일 깔기를 소개하는 해설이다. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. PDF 48쪽(sha256 102240a0372f82f4950262c0d14ea5474c1af85444c0a18b1dcf82f90a263fb8), 인쇄 쪽 = PDF 쪽. 이 사이트의 loc 은 '<소절 번호> <소절 제목>, <번호 이름>, p.<쪽>' 꼴로 적는다."

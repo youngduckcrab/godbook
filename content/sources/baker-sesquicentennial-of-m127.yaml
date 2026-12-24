@@ -1,0 +1,10 @@
+type: paper
+authors: [Matthew Baker]
+title: "The sesquicentennial of the prime number 2^127 − 1"
+edition: "arXiv:2608.05319v1"
+year: 2026
+url: https://arxiv.org/abs/2608.05319
+arxiv: "2608.05319"
+access: open
+license: CC BY 4.0
+note: "6쪽의 해설로, 루카스가 2^127 − 1 이 소수임을 보인 논법(Proposition 1, 증명은 sketch)과 루카스–레머 판정(Theorem 1)의 증명을 유한체의 이차 확대와 프로베니우스 사상으로 적는다. 인쇄된 쪽 = PDF 쪽 이고 loc 은 '<번호>, p.<쪽>' 으로 적는다. 2026-12-23 에 받은 PDF 의 sha256 은 b3f91da2020e7e2f5fbee4886dadde33c9a59316d0981719f6978ab80fd622ef 이다."

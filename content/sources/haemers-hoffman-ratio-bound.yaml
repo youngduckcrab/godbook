@@ -1,0 +1,10 @@
+type: paper
+authors: [Willem H. Haemers]
+title: "Hoffman's ratio bound"
+edition: "arXiv:2102.05529v2"
+year: 2021
+url: https://arxiv.org/abs/2102.05529
+arxiv: "2102.05529"
+access: open
+license: "CC0 1.0 (arXiv 초록 쪽의 표시)"
+note: "정칙 그래프의 안정집합(출처는 coclique)의 크기에 관한 호프만의 한계의 증명과 역사를 적은 글이다. PDF 는 5쪽이고 인쇄 쪽과 PDF 쪽이 같다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용한다. 2026-12-23 에 받은 PDF 의 sha256 은 e2a90698b4d6efa293cf0b486db422b94a6cecc2f9d8101e803b4a9cf0ec22bc 이다."

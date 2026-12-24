@@ -1,0 +1,10 @@
+type: paper
+authors: [Joseph Richey, Noah Shutty, Matthew Stover]
+title: "Explicit bounds from the Alon–Boppana theorem"
+edition: "arXiv:1306.6548v2"
+year: 2017
+url: https://arxiv.org/abs/1306.6548
+arxiv: "1306.6548"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "d-정칙 그래프의 둘째로 큰 고윳값의 아래 어림을 유한한 크기에서 밝힌다. PDF 는 23쪽이고 인쇄 쪽과 PDF 쪽이 같다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용한다. 2026-12-23 에 받은 PDF 의 sha256 은 b75ee435ad406fc2a50a4dc30b9b4efa704499e86611367fc57b27504e9d20ed 이다."

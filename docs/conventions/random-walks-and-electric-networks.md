@@ -25,7 +25,7 @@
 | 전이확률 | $p(x, y) = c(x, y)/c_x$, $p_n(x, y)$ | `path-space-of-a-network`. n 걸음 뒤의 확률은 p_n |
 | 경로 공간 | $\operatorname{Pa}_n(x)$, $m^x_n$, $\mathrm{P}^x_n$, $\mathbb{E}^x_n$ | 같은 항목. x 에서 출발하는 n걸음 경로 전체. **로만체 P 가 확률**이고 전이행렬 P 와 구별한다. 마르코프 연쇄 강의의 Ω_n 은 모든 열 위의 확률이다 |
 | 경로 고쳐 읽기 | $\operatorname{sh}_a$, $\operatorname{rev}$, $\operatorname{pre}_x$ | 같은 항목. 마르코프 연쇄 강의의 sh_a, rev_n, pre_i 와 같은 방식이다. 땋임의 rev 와 다르다 |
-| 회로망의 라플라스 연산 | $\mathrm{L}_c v(x) = \sum_y c(x, y)(v(x) - v(y))$ | `harmonic-function-on-a-network`. **부호가 편미분방정식 입문의 lap 과 반대이다.** V 가 유한이고 c = c^G 이면 L_G v((4)) |
+| 회로망의 라플라스 연산 | $\mathrm{L}_c v(x) = \sum_y c(x, y)(v(x) - v(y))$ | `harmonic-function-on-a-network`. **부호가 편미분방정식 입문의 lap 과 반대이다.** V 가 유한이고 c = c^G 이면 L_G v((4)). V 가 유한이면 스펙트럼 그래프 이론의 대칭 무게의 라플라스 사상 L_a 에서 a = c 로 둔 것이다(`symmetric-weight-operators` (4)(iii)) |
 | 닿을 확률 | $h^D_{E,N}(x)$, $h^D_E(x)$ | `hitting-probability-in-a-network`. D 를 벗어나는 순간 E 에 드는 확률. E ⊆ V − D. **여기서 0부터 번호 붙은 실수열의 극한 lim_{N→∞} a_N 의 약속을 정한다** |
 | 구간 위의 걷기 | $D_M$, $R_k$, $a_N(k)$, $\rho = q/p$ | `walk-on-an-interval`. R_k 는 0 에서 k 까지의 저항의 합. ρ 는 `martingales-of-the-simple-walk` 에서도 이 뜻이다 |
 | 부분합 공식 | $\mathbf{E}(K)$, $\operatorname{net}_\theta(x)$ | `greens-identity-on-a-network`. 𝐄(K) 는 K 의 점에 닿는 이웃의 순서쌍 전체(아이젠슈타인 급수 𝐄_k 와 다르다). net_θ(x) 는 반대칭 함수 θ 의 x 에서 **나가는 양** |
