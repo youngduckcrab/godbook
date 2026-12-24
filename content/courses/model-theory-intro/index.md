@@ -9,8 +9,6 @@ requires: [language-of-math, number-theory-intro, abstract-algebra, analysis-int
 status: in-progress
 planned_units:
   - 에렌포이히트–프라이세 게임
-  - 라도 그래프와 0–1 법칙
-  - 양화사 제거와 정의가능 집합
   - 대수적으로 닫힌 체
   - 실폐체와 타르스키의 정리
   - 타입과 생략 정리
