@@ -13,7 +13,7 @@ sources:
   - ref: zambella-creche-model-theory
     loc: "Preservation theorems 장, Quantifier elimination by back-and-forth 절, Corollary corol_QE 와 corol_QE_back_and_forth, elimination.tex:238–266; 같은 절의 연습문제, elimination.tex:270–274"
     checked: original
-    note: "출처의 Corollary corol_QE_back_and_forth 는 양화사 제거를, 포화된 두 모형 사이에서 정해진 논리식들을 지키는 유한한 함수가 원소 하나씩 넓어지는 것과 동치라고 한다. 이 항목의 (4)는 함수 기호가 없는 유한한 언어에서 포화된 모형 대신 정의역이 가산인 모형 전체를 놓고 말한 같은 모양의 조건이다. 그 바로 앞의 Corollary corol_QE 의 증명은 논리식에 대한 귀납으로 연결사와 양화사를 하나씩 지나며, 이 항목의 (3)은 그 단계를 앞 항목 quantifier-elimination 의 (3)으로 대신한다. (2)의 유한 선언은 진릿값 열을 조건으로 모아 만들고, 콤팩트성 정리를 쓰지 않는다. 예시 '한 자리 관계 기호 하나와 두 무한집합'과 반례 '공집합 이론'은 연습문제(270–274행)가 묻는 것, 곧 한 자리 관계 기호만 있는 언어에서 유한한 모형이 없고 complete 인 이론이 양화사를 제거하는지와 complete 라는 가정을 뺐을 때의 물음과 닿아 있다."
+    note: "출처의 Corollary corol_QE_back_and_forth 는 양화사 제거를, 포화된 두 모형 사이에서 정해진 논리식들을 지키는 유한한 함수가 원소 하나씩 넓어지는 것과 동치라고 한다. 이 항목의 (4)는 자리수가 1 이상인 함수 기호가 없는 유한한 언어에서 포화된 모형 대신 정의역이 가산인 모형 전체를 놓고 말한 같은 모양의 조건이다. 그 바로 앞의 Corollary corol_QE 의 증명은 논리식에 대한 귀납으로 연결사와 양화사를 하나씩 지나며, 이 항목의 (3)은 그 단계를 양화사 제거 항목의 (3)으로 대신한다. (2)의 유한 선언은 진릿값 열을 조건으로 모아 만들고, 콤팩트성 정리를 쓰지 않는다. 예시 '한 자리 관계 기호 하나와 두 무한집합'과 반례 '공집합 이론'은 연습문제(270–274행)가 묻는 것, 곧 한 자리 관계 기호만 있는 언어에서 유한한 모형이 없고 complete 인 이론이 양화사를 제거하는지와 complete 라는 가정을 뺐을 때의 물음과 닿아 있다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

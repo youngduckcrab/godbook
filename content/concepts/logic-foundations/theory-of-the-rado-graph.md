@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Proposition 11 이 (1)의 가산 범주적이라는 부분이다. 출처의 정의는 구조에 대한 것(M 과 같은 문장을 만족시키는 가산 구조가 모두 M 과 동형이다)이고 이 항목은 이론에 대한 것이다. Theorem 6 의 (b) ⇔ (c)가 (2)의 (가) ⇔ (나)이며, 출처는 괴델–헨킨의 완전성 정리와 문장 σ_{m,n} 이 R 을 공리화한다는 것에서 바로 나온다고 적는다. (2)의 (나)에서 (다)로 가는 단계는 같은 정리의 (c) ⇒ (a)의 증명에 'the deduction of θ involves only a finite set Σ of sentences σm,n' 으로 나온다. p.8 은 라도 그래프가 유한 그래프 전체의 프라이세 극한이라고 적는데 이 강의는 그 개념을 다루지 않는다."
   - ref: zambella-creche-model-theory
-    loc: "Some relational structures 장, Random graphs 절, 공리, relational.tex:222–234, Corollary corol_RG_omegacat, relational.tex:283–285, 연습문제 unionedisgiunta, relational.tex:312–320; Dense linear orders 절, Proposition thm_categorical->complete 와 그 증명, relational.tex:149–157"
+    loc: "Some relational structures 장, Random graphs 절, 공리, relational.tex:222–234, Corollary corol_RG_omegacat, relational.tex:283–285, 연습문제 unionedisgiunta, relational.tex:312–319, 그 뒤의 연습문제, 347–352; Dense linear orders 절, Proposition thm_categorical->complete 와 그 증명, relational.tex:149–157"
     checked: original
-    note: "Corollary corol_RG_omegacat 가 (1)이다('ω-categorical (and therefore complete)'). 출처는 유한한 모형이 없고 어떤 크기에서 범주적인 이론이 완전하다는 일반 명제에서 이것을 얻고, 이 항목은 가산 범주적 이론과 보트의 판정을 인용한다. 연습문제 unionedisgiunta 는 확장 공리의 모형 둘을 변 없이 합친 그래프가 확장 공리의 모형이 아님을 보이라고 한다. 반례 '라도 그래프 두 개를 나란히 놓기'가 그 경우이다."
+    note: "Corollary corol_RG_omegacat 가 (1)이다('ω-categorical (and therefore complete)'). 출처는 유한한 모형이 없고 어떤 크기에서 범주적인 이론이 완전하다는 일반 명제에서 이것을 얻고, 이 항목은 가산 범주적 이론과 보트의 판정을 인용한다. 연습문제 unionedisgiunta 는 확장 공리의 모형 둘을 변 없이 합친 그래프가 확장 공리의 모형이 아님을 보이라고 한다. 반례 '라도 그래프 두 개를 나란히 놓기'가 그 경우이다. 347–352행의 연습문제는 T_rg 가 비가산인 어느 크기에서도 범주적이 아님을 보이라고 한다. 확인 질문 '정의역이 비가산인 $T_{\\mathrm{rg}}$의 모형에서 참인 $L_{\\mathrm{gr}}$-문장은 라도 그래프에서도 참인가?'는 그런 모형에서도 참인 문장은 같다는 것이다."
 status: reviewed
 review_note: "2026-12-24 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-24

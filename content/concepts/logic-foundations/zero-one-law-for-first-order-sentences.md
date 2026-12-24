@@ -11,13 +11,13 @@ requires: [first-order-language, free-variables-and-sentences, structure-for-a-l
 proof: full
 sources:
   - ref: cameron-random-graph
-    loc: "1.6 First-order theory of random graphs 절, Theorem 6 과 증명, Corollary 1 과 그 다음 문단, p.10"
+    loc: "1.6 First-order theory of random graphs 절, Theorem 6 과 증명, Corollary 1 과 그 다음 문단, p.10; 1.1 Introduction 절, Remark 1, p.3"
     checked: original
-    note: "출처는 성질이 거의 모든 유한 무작위 그래프에서 성립한다는 것을 꼭짓점 N 개인 그래프 가운데 그 성질을 갖는 것의 비율이 N → ∞ 일 때 1 로 간다는 뜻으로 정한다. Theorem 6 의 (a) ⇔ (b)가 (2)의 (ii)와 (3)이고 Corollary 1 이 (3)의 끝 문장이다. 증명의 길(확장 공리 유한 개로 줄이고 확률의 어림을 쓰며, 참이 아니면 부정에 같은 말을 한다)도 출처의 것이다. 출처는 비율, 곧 변의 확률이 1/2 인 경우를 진술하고, 이 항목은 0 < p < 1 인 아무 p 에서 진술한다. Corollary 1 다음 문단은 연결성이나 해밀턴 사이클을 갖는다는 것이 1차 문장이 아니며, 흥미로운 결과의 대부분은 변의 확률을 N 과 함께 0 으로 보내어 얻는다고 적는다. 반례 '변의 확률이 꼭짓점의 개수에 따라 달라지면'이 그런 경우이다."
+    note: "출처는 성질이 거의 모든 유한 무작위 그래프에서 성립한다는 것을 꼭짓점 N 개인 그래프 가운데 그 성질을 갖는 것의 비율이 N → ∞ 일 때 1 로 간다는 뜻으로 정한다. Theorem 6 의 (a) ⇔ (b)가 (2)의 (ii)와 (3)이고 Corollary 1 이 (3)의 끝 문장이다. 증명의 길(확장 공리 유한 개로 줄이고 확률의 어림을 쓰며, 참이 아니면 부정에 같은 말을 한다)도 출처의 것이다. 출처는 비율, 곧 변의 확률이 1/2 인 경우를 진술하고, 이 항목은 0 < p < 1 인 아무 p 에서 진술한다. Corollary 1 다음 문단은 연결성이나 해밀턴 사이클을 갖는다는 것이 1차 문장이 아니며, 흥미로운 결과의 대부분은 변의 확률을 N 과 함께 0 으로 보내어 얻는다고 적는다. 반례 '변의 확률이 꼭짓점의 개수에 따라 달라지면'이 그런 경우이다. Remark 1 은 변의 확률이 0 으로 가는 유한 무작위 그래프의 1차 이론에 관한 연구를 가리킨다. 출처는 이 절의 이론을 Glebskii 등, Fagin, Blass 와 Harary 에게 돌린다."
   - ref: pikhurko-verbitsky-logical-complexity
     loc: "6.2절, 첫 문단, p.34"
     checked: original
-    note: "출처는 변의 확률이 1/2 일 때 문장 Φ 가 참일 확률 p_n(Φ)가 0 이나 1 로 간다는 것을 'The 0-1 law established by Glebskii et al. [32] and, independently, by Fagin [29]' 로 소개한다. 이 항목의 (2)의 (ii)이다. 출처의 6.2절은 이어서 수렴의 빠르기를 양화사 깊이의 함수로 다루는데, 이 항목은 다루지 않는다. (1)의 어림은 문장마다 정해지는 S 에 대한 것이다."
+    note: "출처는 변의 확률이 1/2 일 때 문장 Φ 가 참일 확률 p_n(Φ)가 0 이나 1 로 간다는 것을 'The 0-1 law established by Glebskii et al. [32] and, independently, by Fagin [29]' 로 소개한다. 이 항목의 (2)의 (ii)이다. 출처의 6.2절은 이어서 수렴의 빠르기를 양화사 깊이의 함수로 다루는데, 이 항목은 다루지 않는다. 같은 쪽은 변의 확률을 1/2 로 가는 p(n)으로 바꾸면 양화사 깊이가 log n 쯤으로 커지는 문장에서 확률이 0 이나 1 에 가까워지지 않는 경우가 있다고 적는데, 반례 '변의 확률이 꼭짓점의 개수에 따라 달라지면'은 문장을 하나로 정해 두고 변의 확률을 0 으로 보낸다. (1)의 어림은 문장마다 정해지는 S 에 대한 것이다."
   - ref: zambella-creche-model-theory
     loc: "Some relational structures 장, Random graphs 절, 연습문제 ex_RGnonfiniteaxiom, relational.tex:336–341"
     checked: original

@@ -11,13 +11,17 @@ requires: [first-order-language, term-and-first-order-formula, structure-for-a-l
 proof: full
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Rich models 장, The theory of rich models, and quantifier elimination 절, 양화사 제거의 정의와 Theorem thm_tutteleimmersionisonoelementari_QE 와 그 다음 문단, rich.tex:249–270; Some relational structures 장, Corollary corol_DLO_QE, relational.tex:161–170, Corollary corol_RG_QE, relational.tex:287–291; Preservation theorems 장, Quantifier elimination by back-and-forth 절, Corollary corol_QE_back_and_forth, elimination.tex:256–266, 연습문제 ex_discrete_lo, elimination.tex:281–297"
+    loc: "Rich models 장, The theory of rich models, and quantifier elimination 절, 양화사 제거의 정의와 Theorem thm_tutteleimmersionisonoelementari_QE 와 그 다음 문단, rich.tex:249–270; Some relational structures 장, Corollary corol_DLO_QE, relational.tex:161–170, Corollary corol_RG_QE, relational.tex:287–291; Preservation theorems 장, Quantifier elimination by back-and-forth 절, Corollary corol_QE_back_and_forth, elimination.tex:256–266, 연습문제 ex_discrete_lo, elimination.tex:281–294, Model-completeness 절, elimination.tex:349"
     checked: original
-    note: "rich.tex:270 이 T_dlo 와 T_rg 가 양화사를 제거한다고 적으며, (1)의 (i), (ii)이다. 출처는 가산인 모형 사이의 부분 동형사상이 모든 논리식의 참을 지킨다는 두 따름정리를 양화사 제거의 판정으로 바꾸어 읽는다. (3)은 rich.tex:259–265 의 정리의 (2)를 두 이론과 무한집합의 이론에 쓴 것의 일부이다. 이 항목은 양화사 제거의 판정의 (4)의 (ii)에서 원소 하나를 더 보내는 것만 확인한다. Corollary corol_QE_back_and_forth 의 (2)가 원소를 하나씩 더 보내는 조건인데 출처는 포화된 모형에서 말하고, 이 강의는 그 개념을 쓰지 않는다. 연습문제 ex_discrete_lo 는 바로 앞과 바로 다음 원소가 언제나 있는 전순서의 이론이, 두 원소 사이에 원소가 n 개 이상 있다는 논리식들과 그 부정을 원자 논리식처럼 쓰면 양화사를 제거함을 보이라고 한다. (4)의 (i)은 그런 것 없이 순서 기호만으로는 되지 않는다는 것이다."
+    note: "rich.tex:270 이 T_dlo 와 T_rg 가 양화사를 제거한다고 적으며, (1)의 (i), (ii)이다. 출처는 가산인 모형 사이의 부분 동형사상이 모든 논리식의 참을 지킨다는 두 따름정리를 양화사 제거의 판정으로 바꾸어 읽는다. (3)은 rich.tex:259–265 의 정리의 (2)를 두 이론과 무한집합의 이론에 쓴 것의 일부이다. 이 항목은 양화사 제거의 판정의 (4)의 (ii)에서 원소 하나를 더 보내는 것만 확인한다. Corollary corol_QE_back_and_forth 의 (2)가 원소를 하나씩 더 보내는 조건인데 출처는 포화된 모형에서 말하고, 이 강의는 그 개념을 쓰지 않는다. 연습문제 ex_discrete_lo 는 바로 앞과 바로 다음 원소가 언제나 있는 전순서의 이론이, 두 원소 사이에 원소가 n 개 이상 있다는 논리식들과 그 부정을 원자 논리식처럼 쓰면 양화사를 제거함을 보이라고 한다. (4)의 (i)은 그런 것 없이 순서 기호만으로는 되지 않는다는 것이다. elimination.tex:349 도 이 이론이 양화사를 제거하지 않는다고 적는다."
   - ref: cameron-random-graph
     loc: "1.5 Homogeneity and categoricity 절, Theorem 4 다음 문단, p.9"
     checked: original
     note: "출처는 라도 그래프의 두 n-열이 같은 궤도에 있는 것이 정확히 x_i 를 y_i 로 보내는 것이 유도 부분그래프의 동형일 때라고 적는다. (1)의 (ii)가 쓰는 사실, 곧 같은 원자 논리식을 만족시키는 두 열은 원소를 하나 더해도 짝이 맞는다는 것과 같은 까닭에서 나온다."
+  - ref: mathlib4-model-theory
+    loc: "Order.exists_between_finsets, Order_CountableDenseLinearOrder.lean:41–46"
+    checked: original
+    note: "출처의 진술은 끝점 없는 조밀 순서에서 유한집합 lo 의 원소가 모두 유한집합 hi 의 원소보다 작으면 둘 사이에 원소가 있다는 것이고, 두 집합이 공집합인 경우도 넣는다. (2)의 (i)에서 아래 논리식이 위 논리식을 귀결하는 쪽이다."
 status: reviewed
 review_note: "2026-12-24 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-24

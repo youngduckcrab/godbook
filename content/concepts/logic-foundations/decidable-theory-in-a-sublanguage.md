@@ -11,9 +11,13 @@ requires: [complete-axiomatizable-theory-is-decidable, axiomatizable-theory, the
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Theories and Computability 장, Axiomatizable Complete Theories are Decidable 절, content/incompleteness/theories-computability/complete-decidable.tex:13–37"
+    loc: "Theories and Computability 장, Axiomatizable Complete Theories are Decidable 절, content/incompleteness/theories-computability/complete-decidable.tex:13–37; Introduction to Incompleteness 장, Undecidability and Incompleteness 절, 정리와 그 증명, content/incompleteness/introduction/undecidability.tex:74–97"
     checked: original
-    note: "출처의 Lemma(16–19행)는 공리화 가능하고 complete 인 이론이 결정가능하다는 것이고, 증명(21–37행)은 모순인 경우를 먼저 떼어 낸 뒤 A 와 ¬A 의 도출을 함께 찾거나, 여집합이 계산 가능 열거임을 보인다. 이 항목의 (3)은 둘째 길을 L-문장에만 쓴 것이다. T 가 L_A-문장을 모두 가르지 않아도 되므로, 출처의 Lemma 를 L_A 에 그대로 쓴 것이 아니라 같은 논법을 L 에서 다시 한다."
+    note: "출처의 Lemma(16–19행)는 공리화 가능하고 complete 인 이론이 결정가능하다는 것이고, 증명(21–37행)은 모순인 경우를 먼저 떼어 낸 뒤 A 와 ¬A 의 도출을 함께 찾거나, 여집합이 계산 가능 열거임을 보인다. 이 항목의 (3)은 둘째 길을 L-문장에만 쓴 것이다. T 가 L_A-문장을 모두 가르지 않아도 되므로, 출처의 Lemma 를 L_A 에 그대로 쓴 것이 아니라 같은 논법을 L 에서 다시 한다. undecidability.tex 의 정리는 같은 진술이고, 정리를 모두 늘어놓으며 A 나 ¬A 가 나타나기를 기다리는 증명을 적는다. 이 항목의 직관이 이 설명과 겹친다."
+  - ref: cohen-mahboubi-real-closed-fields
+    loc: "6.3. Decidability of the theory of real closed fields and consequences, 첫 문단, p.34"
+    checked: original
+    note: "출처는 양화사 제거에서 결정 가능성이 나온다는 것이 잘 알려져 있다고 적고, 실폐체의 이론에서 양화사를 없앤 뒤 참을 셈하는 절차를 만든다. (6)은 다음 수의 이론에서 양화사 제거로 모든 문장을 가른다는 것을 얻은 뒤 (3)을 쓰므로, 양화사 없는 논리식을 셈하는 대신 도출을 늘어놓는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

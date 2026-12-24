@@ -11,9 +11,13 @@ requires: [first-order-language, structure-for-a-language, formula-with-paramete
 proof: full
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Strongly minimal theories 장, Strong minimality 절, minimal structure 의 정의와 그 앞뒤 문단, geometry.tex:222–228; Invariant sets 장, Heirs and coheirs 절, Remark rk_coheir_stationary, invariant.tex:396–404"
+    loc: "Strongly minimal theories 장, Strong minimality 절, minimal structure 의 정의와 그 앞뒤 문단, geometry.tex:222–228; Invariant sets 장, Heirs and coheirs 절, Remark rk_coheir_stationary, invariant.tex:396–404; Theories and elementarity 장, Embeddings and isomorphisms 절의 연습문제, elementarity.tex:743–752, A nonstandard example 절, elementarity.tex:395–399, 연습문제 ex_dedekindcomplete, elementarity.tex:563–565"
     checked: original
-    note: "출처는 'We say that M is a minimal structure if all its definable subsets of arity one are finite or cofinite.' 로 정의한다. 이 항목은 정의역이 무한집합이라는 조건을 정의에 넣었다. 바로 앞 문장은 유한집합과 여집합이 유한한 집합이 어느 구조에서나 정의가능하다고 적으며, (1)의 (i)이다. 출처는 이어서 최소라는 성질이 구조의 이론만으로 정해지지 않는다고 하고, 순서만 준 자연수를 예로 들어 초등 확대까지 모두 최소인 구조를 strongly minimal 이라 부른다. 이 항목은 그 개념과 예를 다루지 않는다. invariant.tex:401 은 T_dlo 에서 양화사 제거에 의해 정의가능한 부분집합이 유한 개의 구간의 합집합이라고 적고, (4)의 첫 부분이다. 순서최소(o-minimal)의 정의는 이 사이트의 말로 적었다."
+    note: "출처는 'We say that M is a minimal structure if all its definable subsets of arity one are finite or cofinite.' 로 정의한다. 이 항목은 정의역이 무한집합이라는 조건을 정의에 넣었다. 바로 앞 문장은 유한집합과 여집합이 유한한 집합이 어느 구조에서나 정의가능하다고 적으며, (1)의 (i)이다. 출처는 이어서 최소라는 성질이 구조의 이론만으로 정해지지 않는다고 하고, 순서만 준 자연수를 예로 들어 초등 확대까지 모두 최소인 구조를 strongly minimal 이라 부른다. 이 항목은 그 개념과 예를 다루지 않는다. invariant.tex:401 은 T_dlo 에서 양화사 제거에 의해 정의가능한 부분집합이 유한 개의 구간의 합집합이라고 적고, (4)의 첫 부분이다. elementarity.tex:743–752 의 연습문제는 빈 언어에서 A 위에서 정의가능한 부분집합이 A 에 드는 유한집합이거나 여집합이 그런 것임을 보이라고 하며, (3)이 여기서 나온다. elementarity.tex:398 과 연습문제 ex_dedekindcomplete 는 실수의 초등 확대에서 위로 유계인 정의가능한 부분집합이 상한을 갖는다고 하고, (6)의 (i)이 순서최소인 구조에서 말하는 것과 결론이 같다. 이 항목은 그것을 구간의 모양에서 얻는다. 순서최소(o-minimal)의 정의는 이 사이트의 말로 적었다."
+  - ref: open-logic-project-text
+    loc: "Non-standard Models of Arithmetic 절의 연습문제, content/model-theory/basics/nonstandard-arithmetic.tex:194–226"
+    checked: original
+    note: "출처의 연습문제는 순서만 준 자연수에서 정의가능한 부분집합이 유한집합과 여집합이 유한한 집합뿐임을 보이라고 한다. 이 항목의 말로는 그 구조가 최소라는 것이다. 반례 '짝수를 표시한 정수의 순서'는 순서에 기호를 더해 그 밖의 집합이 정의되는 경우이다."
 status: reviewed
 review_note: "2026-12-24 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-24

@@ -11,13 +11,21 @@ requires: [graph, graph-isomorphism, walk-and-path-in-a-graph, components-of-a-g
 proof: full
 sources:
   - ref: pikhurko-verbitsky-logical-complexity
-    loc: "1.1절 Basic notions and examples, 첫 문단, p.3; 3절 끝, 경로 P_n 과 P_{n+1}에 관한 문단, p.14"
+    loc: "1.1절 Basic notions and examples, 첫 문단과 식 (1), 그 뒤의 예, p.3; 3절 끝, 경로 P_n 과 P_{n+1}에 관한 문단, p.14"
     checked: original
-    note: "출처는 꼭짓점만 양화해서는 이분 그래프인지, 연결 그래프인지 같은 기본 성질을 식 하나로 나타낼 수 없다고 적고 증명은 다른 책을 가리킨다. (4)의 두 성질이다. p.14 의 문단은 꼭짓점이 하나 차이 나는 두 경로를 둘째가 버틸 수 있는 판 수를 적는다. 이 항목은 경로를 직접 견주지 않고 순서의 결과를 옮긴다. 출처의 그래프는 이 항목과 같이 꼭짓점 집합이 공집합이 아닌 유한집합이다."
+    note: "출처는 꼭짓점만 양화해서는 이분 그래프인지, 연결 그래프인지 같은 기본 성질을 식 하나로 나타낼 수 없다고 적고 증명은 다른 책을 가리킨다. (4)의 두 성질이다. p.14 의 문단은 꼭짓점이 하나 차이 나는 두 경로를 둘째가 버틸 수 있는 판 수를 적는다. 이 항목은 경로를 직접 견주지 않고 순서의 결과를 옮긴다. 출처의 그래프는 이 항목과 같이 꼭짓점 집합이 공집합이 아닌 유한집합이다. p.3 은 어느 두 꼭짓점이나 거리가 n − 1 이하라는 것을 문장 하나로 적으며, 반례 '문장 하나로 말할 수 있는 성질'이 거리 2 인 경우이다."
   - ref: open-logic-project-text
     loc: "Partial Isomorphisms 절, Corollary cor:b-n-f, content/model-theory/basics/partial-iso.tex:215–221"
     checked: original
     note: "유한한 관계 언어에서 게임과 ≡_n 이 같다는 결과이고, 그래프의 언어에 쓴다."
+  - ref: cameron-random-graph
+    loc: "1.6 First-order theory of random graphs 절, Corollary 1 다음 문단, p.10"
+    checked: original
+    note: "출처는 연결이라는 것과 해밀턴 사이클을 갖는다는 것을 1차 성질이 아닌 예로 들고 증명은 적지 않는다. (4)가 앞의 것을 유한 그래프에서 증명한다."
+  - ref: zambella-creche-model-theory
+    loc: "Preliminaries and notation 장, Yet more notation 절, 연습문제 ex_grafo_bipartito, preliminaries.tex:398–409"
+    checked: original
+    note: "출처는 두 자리 관계의 모든 쌍이 어떤 부분집합 A 에서 그 여집합으로 가는 것임을 문장 하나로 적으라고 한다. 방향을 잊고 A 와 여집합 사이를 잇기만 하면 된다고 하면 그래프에서는 이분 그래프라는 뜻이라고 덧붙인다. (4)는 그 성질이 유한 그래프에서 문장 하나로 되지 않는다는 것이다."
 status: reviewed
 review_note: "2026-12-24 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-24

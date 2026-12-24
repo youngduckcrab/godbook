@@ -12,7 +12,7 @@ sources:
   - ref: cameron-random-graph
     loc: "1.1 Introduction 절, 성질 (∗)와 그 다음 문단, p.1; 1.3 Indestructibility 절, Proposition 1 과 Proposition 5, p.4–6; 1.5 Homogeneity and categoricity 절, Proposition 11 의 증명, p.9"
     checked: original
-    note: "출처의 (∗)는 서로 다른 유한 개의 꼭짓점 u₁, …, u_m, v₁, …, v_n 마다 u 들과 모두 인접하고 v 들과는 인접하지 않은 z 가 있다는 성질이고, 그런 z 를 'correctly joined' 라 부른다. p.9 에서 이것을 문장 σ_{m,n} 들로 옮긴다. 이 항목의 Ext_{m,n} 이 그것인데, p.9 의 문장은 u_i ≠ v_j 만 가정하고 z ≠ v_j 를 적지 않는다. p.1 은 z 가 주어진 꼭짓점들과 모두 다르다는 것을 까닭으로 (∗)를 만족하는 그래프가 무한하다고 적는다. (3)의 무한히 많다는 것은 Proposition 1 의 앞부분이고(출처는 그 집합이 유도하는 부분그래프도 다룬다), (5)는 (∗)가 여그래프에서 그대로라는 Proposition 5 의 까닭을 m, n 마다 나눈 것이다."
+    note: "출처의 (∗)는 서로 다른 유한 개의 꼭짓점 u₁, …, u_m, v₁, …, v_n 마다 u 들과 모두 인접하고 v 들과는 인접하지 않은 z 가 있다는 성질이고, 그런 z 를 'correctly joined' 라 부른다. p.9 에서 이것을 문장 σ_{m,n} 들로 옮긴다. 이 항목의 Ext_{m,n} 이 그것인데, p.9 의 문장은 u_i ≠ v_j 만 가정하고 z ≠ v_j 를 적지 않는다. p.1 은 z 가 주어진 꼭짓점들과 모두 다르다는 것을 까닭으로 (∗)를 만족하는 그래프가 무한하다고 적는다. (3)의 무한히 많다는 것은 Proposition 1 의 앞부분이고(출처는 그 집합이 유도하는 부분그래프도 다룬다. 확인 질문 '$T_{\\mathrm{rg}}$의 모형에서 어떤 두 꼭짓점과도 동시에 인접한 꼭짓점이 있는가? 몇 개 있는가?'는 u 가 둘이고 v 가 없는 경우이다), (5)는 (∗)가 여그래프에서 그대로라는 Proposition 5 의 까닭을 m, n 마다 나눈 것이다."
   - ref: zambella-creche-model-theory
     loc: "Some relational structures 장, Random graphs 절, relational.tex:222–234"
     checked: original

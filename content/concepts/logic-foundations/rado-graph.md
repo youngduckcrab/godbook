@@ -10,11 +10,11 @@ summary: 꼭짓점이 0 이상인 정수이고, x < y 일 때 y 를 이진법으
 requires: [structure-for-a-language, satisfaction-depends-on-free-variables, validity-and-entailment-first-order, orders-and-graphs-as-structures, extension-axioms-for-graphs, countable-graph, countably-infinite-set, finite-set, set-operations, division-theorem, even-and-odd, mathematical-induction, power-of-a-real-number, sum-over-a-finite-set, function]
 sources:
   - ref: cameron-random-graph
-    loc: "1.2 Some constructions 절, Theorem 2 다음 문단, p.3; 1.1 Introduction 절, Fact 1 의 증명과 그 다음 문단, p.2"
+    loc: "1.2 Some constructions 절, Theorem 2 와 그 증명, 그 다음 문단, p.3; 1.1 Introduction 절, Theorem 1, p.1, Fact 1 의 증명과 그 다음 문단, p.2"
     checked: original
-    note: "출처는 꼭짓점이 ℕ 이고, y 를 밑 2 로 쓴 x 번째 자리가 1 이거나 그 반대일 때 x 와 y 가 인접하는 그래프로 이 그래프를 적고, 라도(Rado)가 준 기술이라고 한다. ℕ 의 유한 부분집합 {a₁, …, a_n}을 2^{a₁} + ⋯ + 2^{a_n} 으로 적는 부호화에서 이끌어 낸다. (4)의 2^M 을 더한 수에 해당하는 것은 Theorem 2 의 증명에서 집합 z = {u₁, …, u_m, x}이고 x = {v₁, …, v_n}이다. 출처의 R 은 가산 그래프를 변의 확률 1/2 로 무작위로 뽑으면 확률 1 로 동형이 되는 그래프로 소개된다(Theorem 1, p.1). 이 항목은 이진 자리의 그래프 하나를 라도 그래프라 부르고 확률은 쓰지 않는다."
+    note: "출처는 꼭짓점이 ℕ 이고, y 를 밑 2 로 쓴 x 번째 자리가 1 이거나 그 반대일 때 x 와 y 가 인접하는 그래프로 이 그래프를 적고, 라도(Rado)가 준 기술이라고 한다. ℕ 의 유한 부분집합 {a₁, …, a_n}을 2^{a₁} + ⋯ + 2^{a_n} 으로 적는 부호화에서 이끌어 낸다. (4)의 2^M 을 더한 수에 해당하는 것은 Theorem 2 의 증명에서 집합 z = {u₁, …, u_m, x}이고 x = {v₁, …, v_n}이다. 출처의 R 은 가산 그래프를 변의 확률 1/2 로 무작위로 뽑으면 확률 1 로 동형이 되는 그래프로 소개된다(Theorem 1, p.1). 이 항목은 이진 자리의 그래프 하나를 라도 그래프라 부르고 확률은 쓰지 않는다. 출처는 이어서 4 로 나눈 나머지가 1 인 소수 사이에서 한쪽이 다른 쪽을 법으로 이차잉여일 때 잇는 그래프도 같은 그래프라고 적는다(p.3)."
   - ref: zambella-creche-model-theory
-    loc: "Some relational structures 장, Random graphs 절, Proposition 과 그 증명, relational.tex:259–267; 같은 절, Exercise ex_RGnonfiniteaxiom, relational.tex:336–341"
+    loc: "Some relational structures 장, Random graphs 절, Proposition 과 그 증명, relational.tex:261–267; 같은 절, Exercise ex_RGnonfiniteaxiom, relational.tex:336–341"
     checked: original
     note: "출처는 확장 공리의 모형이 있다는 것을, 자연수 위에서 n 번째 소수가 m 을 나누거나 m 번째 소수가 n 을 나눌 때 n 과 m 을 잇는 다른 관계로 보인다. 연습문제에서는 유전적으로 유한한 집합 사이에서 한쪽이 다른 쪽의 원소일 때 잇는 그래프를 쓴다."
 status: reviewed
