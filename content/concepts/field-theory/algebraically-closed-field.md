@@ -14,19 +14,19 @@ sources:
     checked: original
     note: "출처는 T_acf 를 정역의 이론에 역원의 공리와, 양의 정수 n 마다 n 차 모닉 다항식에 근이 있다는 공리를 더한 것으로 둔다(569–573행). (5)의 이론과 같은 꼴이다. 환의 언어가 조금 다른 것은 체를 구조로 보는 항목의 메모에 적었다."
   - ref: mathlib4-model-theory
-    loc: "genericMonicPoly, genericMonicPolyHasRoot, realize_genericMonicPolyHasRoot, Theory.ACF, isAlgClosed_of_model_ACF, ACF_isSatisfiable, Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean:55–82, 113–138; Monics, Vars, subProdXSubC, spanCoeffs, spanCoeffs_ne_top, maxIdeal, AlgebraicClosure, Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean:18–27, 42–58, 100–128"
+    loc: "genericMonicPoly, genericMonicPolyHasRoot, realize_genericMonicPolyHasRoot, Theory.ACF, isAlgClosed_of_model_ACF, ACF_isSatisfiable, Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean:54–82, 113–137; Monics, Vars, subProdXSubC, spanCoeffs, spanCoeffs_ne_top, maxIdeal, AlgebraicClosure, Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean:18–27, 42–58, 100–128"
     checked: original
-    note: "IsAlgClosed.lean 은 계수를 변수로 둔 n 차 모닉 다항식을 자유 가환환의 원소로 적고, 그 항의 값이 0 이 되는 원소가 있다는 문장을 체의 이론에 더한다. (5)의 문장이 이것이다. ACF_isSatisfiable 은 표수마다 모형이 있다는 것이고((7)), ℤ_p 와 ℚ 의 대수적 폐포를 쓴다. AlgebraicClosure.lean 은 다항식마다 근의 이름을 변수로 두고, 계수를 견준 등식들을 0 으로 만드는 극대 아이디얼로 다항식환을 나눈다. 그 아이디얼이 전체가 아니라는 것은 유한 개의 다항식의 분해체에서 확인한다. (6)의 증명도 계수의 등식을 요구하고 유한 개씩 분해체에서 확인한다. 극대 아이디얼로 나누는 대신 콤팩트성 정리로 가산인 모형을 얻고, 그 안의 대수적인 원소만 모은다."
+    note: "IsAlgClosed.lean 은 계수를 변수로 둔 n 차 모닉 다항식을 자유 가환환의 원소로 적고, 그 항의 값이 0 이 되는 원소가 있다는 문장을 체의 이론에 더한다. (5)의 문장이 이것이다. ACF_isSatisfiable 은 표수마다 모형이 있다는 것이고((7)), ℤ_p 와 ℚ 의 대수적 폐포를 쓴다. AlgebraicClosure.lean 은 모닉 다항식마다 근의 이름을 변수로 두고, 계수를 견준 등식들을 0 으로 만드는 극대 아이디얼로 다항식환을 나눈다. 그 아이디얼이 전체가 아니라는 것은 유한 개의 다항식의 분해체에서 확인한다. (6)의 증명도 계수의 등식을 요구하고 유한 개씩 분해체에서 확인한다. 극대 아이디얼로 나누는 대신 콤팩트성 정리로 가산인 모형을 얻고, 그 안의 대수적인 원소만 모은다."
   - ref: judson-abstract-algebra
-    loc: "21.1절 Extension Fields 의 Algebraic Closure, 대수적으로 닫힌 체의 정의, Theorem 21.25, Corollary 21.26 (p.267–268), Theorem 21.27, 21.28 (p.268); 21.5절 Exercises, 연습문제 17, 18 (p.276); 22.4절 Exercises, 연습문제 12 (p.290)"
+    loc: "21.1절 Extension Fields 의 Algebraic Closure, 대수적으로 닫힌 체의 정의, Theorem 21.23, 21.25, Corollary 21.26 (p.267–268), Theorem 21.27, 21.28 (p.268); 21.5절 Exercises, 연습문제 14, 17, 18 (p.276); 22.4절 Exercises, 연습문제 12 (p.290)"
     checked: original
-    note: "정의는 출처의 'algebraically closed if every nonconstant polynomial in F[x] has a root in F' 와 같다. (1)의 (가)와 (나)의 동치가 Theorem 21.25 이고, (2)의 (ii)가 Corollary 21.26 이다. Theorem 21.27 은 모든 체에 하나뿐인 대수적 폐포가 있다는 것이고, 출처는 증명을 다른 책에 맡긴다. 이 항목은 원소가 번호로 늘어놓인 체에서만 확대체를 만들고, 하나뿐이라는 것은 다루지 않는다. 유한체가 대수적으로 닫혀 있을 수 있는지 묻는 것이 22.4절 연습문제 12 이다((4)). 21.5절 연습문제 18 은 (1)의 (다)에서 (가)로 가는 방향이고, 연습문제 17 은 F 의 대수적 폐포에서 F 위의 다항식이 모두 일차식으로 분해됨을 보이라는 것이다."
+    note: "정의는 출처의 'algebraically closed if every nonconstant polynomial in F[x] has a root in F' 와 같다. (1)의 (가)와 (나)의 동치가 Theorem 21.25 이고, (2)의 (ii)가 Corollary 21.26 이다. Theorem 21.27 은 모든 체에 하나뿐인 대수적 폐포가 있다는 것이고, 출처는 증명을 다른 책에 맡긴다. 이 항목은 원소가 번호로 늘어놓인 체에서만 확대체를 만들고, 하나뿐이라는 것은 다루지 않는다. 유한체가 대수적으로 닫혀 있을 수 있는지 묻는 것이 22.4절 연습문제 12 이다((4)). 21.5절 연습문제 18 은 (1)의 (다)에서 (가)로 가는 방향이고, 연습문제 17 은 F 의 대수적 폐포에서 F 위의 다항식이 모두 일차식으로 분해됨을 보이라는 것이다. 21.5절 연습문제 14 는 E 가 F 위에서, K 가 E 위에서 대수적이면 K 가 F 위에서 대수적임을 보이라는 것이고, (2)의 (i)과 같은 사실이다. Theorem 21.23 은 확대체에서 F 위에서 대수적인 원소 전체가 체를 이룬다는 것이고, (2)의 (iii)의 앞부분에 해당한다."
   - ref: stacks-project-fields
-    loc: "Algebraic closure 절, Definition definition-algebraically-closed, Lemma lemma-algebraically-closed 와 증명, Theorem theorem-existence-algebraic-closure 와 증명, fields.tex:890–1020"
+    loc: "Algebraic closure 절, Definition definition-algebraically-closed, Lemma lemma-algebraically-closed 와 증명, Theorem theorem-existence-algebraic-closure 와 증명, fields.tex:891–1020"
     checked: original
     note: "출처는 대수적인 확대가 자기 자신뿐인 체를 대수적으로 닫힌 체라 정의하고, 기약 다항식이 모두 일차라는 것, 근이 있다는 것, 일차식들의 곱이라는 것과 같음을 보인다. (1)과 (2)의 (ii)에 해당한다. 모든 체에 대수적 폐포가 있다는 정리는 초른의 보조정리로 증명한다."
   - ref: macdonald-modern-algebra
-    loc: "Field Extensions 장, Algebraic Closures 절의 Clooooosing Time 소절: Definition(def-algebraically-closed), Proposition(prop-equivalencies-of-algebraically-closed), Proposition(prop-collection-of-algebraic-elements-is-closed), source/main.ptx:19887–20009"
+    loc: "Field Extensions 장, Algebraic Closures 절의 Clooooosing Time 소절: Definition(def-algebraically-closed), Proposition(prop-equivalencies-of-algebraically-closed), Proposition(prop-collection-of-algebraic-elements-is-closed), source/main.ptx:19888–20007"
     checked: original
     note: "정의와 (1), (2)의 (ii)가 있다. 셋째 명제는 대수적으로 닫힌 체 안에서 부분체 위에서 대수적인 원소 전체가 다시 대수적으로 닫힌 체라는 것이고, (2)의 (iii)과 같은 내용이다."
   - ref: leinster-galois-theory
@@ -34,9 +34,9 @@ sources:
     checked: original
     note: "정의가 같고, Lemma 3.2.10 은 (1)의 (가)에서 (나)로 가는 방향이다. Digression 4.2.5 는 대수적 수 전체가 대수적으로 닫혀 있다고 적는다((3)의 (i))."
   - ref: chen-napkin
-    loc: "Things Galois 장, Field extensions, algebraic extension, and splitting fields 절, Theorem [Algebraic closures], alg-NT/galois.tex:126–151"
+    loc: "Things Galois 장, Field extensions, algebraic extension, and splitting fields 절, Theorem [Algebraic closures]와 뒤의 Example, alg-NT/galois.tex:126–152"
     checked: original
-    note: "출처는 계수가 E 에 있는 모든 다항식이 일차식들의 곱인 체 E 를 대수적으로 닫힌 체라 한다. (1)의 (나)이다. 이어서 모든 체가 대수적으로 닫힌 확대체를 갖는다는 것을 증명 없이 적는다."
+    note: "출처는 계수가 E 에 있는 모든 다항식이 일차식들의 곱인 체 E 를 대수적으로 닫힌 체라 한다. (1)의 (나)이다. 이어서 모든 체가 대수적으로 닫힌 확대체를 갖는다는 것을 증명 없이 적는다. 뒤의 Example 은 ℚ 의 대수적 폐포가 대수적 수 전체이고 ℂ 의 진부분체라고 적는다. '닫힌 체의 진짜 확대'와 같은 예이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

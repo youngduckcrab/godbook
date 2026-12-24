@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "Definition 4 는 가환환의 원소 유한 개를 품고 덧셈과 곱셈에 닫히며 제곱의 합을 모두 품는 가장 작은 집합을 preordering 이라 하고 식으로 적는다. 체에서 S 가 유한집합일 때 이 항목의 Ps_K(S) 는 그 집합과 같다. Theorem 8 은 체 K 의 모든 field ordering 에서 0 이상인 원소가 K 의 제곱의 합이라는 것을 증명 없이 진술한다. −1 이 그런 원소가 아니라는 (5)와 가까운 진술이고, 전사 ℕ → K 를 가정하지 않는다. 이 항목은 원소를 자연수로 늘어놓을 수 있는 체로 좁혀 증명한다."
   - ref: mathlib4-model-theory
-    loc: "Algebra/Order/Ring/Ordering/Basic.lean:82–86, :126–132, :135–139"
+    loc: "Algebra/Order/Ring/Ordering/Basic.lean:82–84, :126–133, :135–139"
     checked: original
     note: "환의 preordering 을 다룬다. 역원에 닫혀 있다는 정리(82행, 129행)와 제곱의 합이 모두 든다는 정리(138행)가 (1)의 (i)과 (ii)에 해당한다."
+  - ref: goel-patil-verma-nullstellensaetze
+    loc: "3절 Real Nullstellensatz 의 3.1 (2) Artin-Schreier theory for fields, (a)와 증명의 개요, 각주 9 p.17, (b) p.18"
+    checked: original
+    note: "(a)는 체가 순서를 갖는 것과, 유한 개의 제곱의 합이 0 이면 각 항이 0 이라는 것이 동치라는 정리이다. 출처는 preorder 가운데 극대인 것을 초른의 보조정리로 얻고 그것이 순서라고 한다. (5)는 이 정리를 전사 ℕ → K 가 있는 체에서 말한 것이고, 이 항목은 원소를 차례로 훑으며 원소나 그 음원을 더한다. (b)는 표수가 2 가 아닌 체에서 제곱의 합인 원소가 모든 순서에서 양인 원소와 같다는 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -10,9 +10,9 @@ summary: 원소의 열의 타입이 모두 고립되는 구조를 원자 모형�
 requires: [type-of-a-tuple, isolated-type, omitting-types-theorem, first-order-language, structure-for-a-language, satisfaction-depends-on-free-variables, validity-and-entailment-first-order, formula-with-parameters, theory-and-elementary-equivalence, theories-that-decide-every-sentence, elementary-substructure, elementary-substructure-from-a-well-ordering, tarski-vaught-test, isomorphic-structures, partial-isomorphism, back-and-forth-theorem, extension-order-on-partial-functions, countably-infinite-set, operations-on-countable-sets, well-ordered-set, dense-linear-order-without-endpoints, cantor-theorem-on-countable-dense-orders, orders-and-graphs-as-structures, extension-axioms-for-graphs, rado-graph, nonstandard-model-of-arithmetic]
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Countable models 장, Prime and atomic models 절, countable.tex:183–302"
+    loc: "Countable models 장, Prime and atomic models 절, countable.tex:183–302; Countable categoricity 절의 Exercise ex_omega_cat_sat=atomic, countable.tex:376–382; Small theories 절, countable.tex:589–601"
     checked: original
-    note: "출처는 매개변수의 집합 A 위에서 atomic 과 prime 을 정의한다. prime 은 A 를 포함하는 모든 모형에 A 를 고정하는 초등 매장이 있다는 것이다. 이 항목은 매개변수를 두지 않는다. Proposition prop_atomic_extension(235–245행)이 (2), Proposition prop_atomic_unique(250–256행)가 (3), 가산이고 atomic 인 것과 prime 인 것이 같다는 Proposition(258–275행)이 (4)와 (5), Proposition prop_idolated_type_dense(277–302행)가 (6)이다. 출처의 prime 은 모든 모형을 말하고, (4)는 정의역이 가산이거나 정렬할 수 있는 모형만 말한다. (6)에서 원자 모형을 얻는 방법이 다르다. 출처는 포화된 모형 안에서 고립된 원소를 하나씩 골라 모형을 만들고, 이 항목은 고립되지 않는 집합들을 한꺼번에 생략한다."
+    note: "출처는 매개변수의 집합 A 위에서 atomic 과 prime 을 정의한다. prime 은 A 를 포함하는 모든 모형에 A 를 고정하는 초등 매장이 있다는 것이다. 이 항목은 매개변수를 두지 않는다. Proposition prop_atomic_extension(235–245행)이 (2), Proposition prop_atomic_unique(250–256행)가 (3), 가산이고 atomic 인 것과 prime 인 것이 같다는 Proposition(258–275행)이 (4)와 (5), Proposition prop_idolated_type_dense(277–302행)가 (6)이다. 출처의 prime 은 모든 모형을 말하고, (4)는 정의역이 가산이거나 정렬할 수 있는 모형만 말한다. (6)에서 원자 모형을 얻는 방법이 다르다. 출처는 포화된 모형 안에서 고립된 원소를 하나씩 골라 모형을 만들고, 이 항목은 고립되지 않는 집합들을 한꺼번에 생략한다. 589–601행은 타입이 가산 개뿐인 이론에 원자 모형이 있다는 명제이고, (6)의 (다)에 해당하는 조건을 확인하여 증명한다. 376–382행의 연습문제는 가산 범주적인 것과, 포화되고 원자인 가산 모형이 있는 것이 같음을 보이라는 것이다."
 status: reviewed
 review_note: "2026-12-24 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-24

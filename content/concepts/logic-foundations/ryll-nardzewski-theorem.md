@@ -11,9 +11,9 @@ requires: [type-of-a-tuple, isolated-type, omitting-types-theorem, atomic-model,
 proof: full
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Countable models 장, Countable categoricity 절, 정리와 증명, Proposition prop_ERNS_equivalents, Exercise ex_oligomorphic, countable.tex:317–366, 384–388"
+    loc: "Countable models 장, Countable categoricity 절, 정리와 증명, Proposition prop_ERNS_equivalents, Exercise ex_oligomorphic, countable.tex:317–366, 384–388; Small theories 절의 Exercise (Vaught), countable.tex:613–622"
     checked: original
-    note: "출처는 정리에 Engeler, Ryll-Nardzewsky, Svenonius 의 이름을 함께 붙이고, 매개변수의 집합 A 위에서 가산 범주적인 것과 유한 개의 변수로 된 타입이 모두 고립되는 것이 같다고 진술한다. Proposition prop_ERNS_equivalents 가 나머지 조건을 다룬다. 출처의 자기동형에 관한 조건은 포화된 모형에 대한 것이고, 가산 모형에 대한 꼴은 Exercise ex_oligomorphic 에 있다. (1)의 (마)는 가산 무한 모형 하나에서만 요구하는 꼴이다. 384–388행의 연습문제는 열의 길이마다 타입을 유한 개만 실현하는 모형이 있으면 가산 범주적임을 보이라는 것이고, (마)⇒(다)의 증명에서 모형 하나가 실현하는 타입이 이론의 타입 전부임을 보이는 부분과 같은 내용이다. (1)의 (가)와 (나) 사이의 증명은 출처와 같은 길이다."
+    note: "출처는 정리에 Engeler, Ryll-Nardzewsky, Svenonius 의 이름을 함께 붙이고, 매개변수의 집합 A 위에서 가산 범주적인 것과 유한 개의 변수로 된 타입이 모두 고립되는 것이 같다고 진술한다. Proposition prop_ERNS_equivalents 가 나머지 조건을 다룬다. 출처의 자기동형에 관한 조건은 포화된 모형에 대한 것이고, 가산 모형에 대한 꼴은 Exercise ex_oligomorphic 에 있다. (1)의 (마)는 가산 무한 모형 하나에서만 요구하는 꼴이다. 384–388행의 연습문제는 열의 길이마다 타입을 유한 개만 실현하는 모형이 있으면 가산 범주적임을 보이라는 것이고, (마)⇒(다)의 증명에서 모형 하나가 실현하는 타입이 이론의 타입 전부임을 보이는 부분과 같은 내용이다. (1)의 (가)와 (나) 사이의 증명은 출처와 같은 길이다. 613–622행의 연습문제는 완전한 이론의 가산 모형이 정확히 둘일 수 없음을 보이라는 것이고, 가산 모형의 개수를 묻는 둘째 확인 질문과 이어진다. 그 질문의 답은 적어도 둘이라는 것까지만 말한다."
   - ref: cameron-random-graph
     loc: "1.5 Homogeneity and categoricity 절, Theorem 4, p.9"
     checked: original

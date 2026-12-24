@@ -11,17 +11,17 @@ requires: [first-order-language, structure-for-a-language, satisfaction-depends-
 proof: full
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Some algebraic structures 장, Integral domains 절, Definition def_id_trans_alg, Proposition prop_di_tipi_princ_comp, algebraic.tex:429–437, 483–494; Algebraically closed fields 절, Corollary corol_acf_completa, algebraic.tex:668–675; Ordered algebraic structures 장, Real closed fields 절, 초월적인 원소와 타입의 명제, oalgebraic.tex:241–258"
+    loc: "Some algebraic structures 장, Integral domains 절, Definition def_id_trans_alg, Proposition prop_di_tipi_princ_comp, algebraic.tex:429–437, 483–494; Algebraically closed fields 절, Corollary corol_acf_completa, algebraic.tex:668–675; Ordered algebraic structures 장, Real closed fields 절, 초월적인 원소와 타입의 명제, oalgebraic.tex:242–258"
     checked: original
     note: "출처는 매개변수의 집합 A 위에서 원자 논리식의 타입이 자명한 원소를 초월적이라 하고, 그렇지 않은 원소의 원자 논리식과 그 부정의 타입은 원자 논리식 하나가 끌어낸다고 진술한다. (4)의 (i)과 (iii)의 앞부분은 A가 공집합이고 구조가 대수적으로 닫힌 체일 때를 모든 논리식의 타입으로 적은 것이다. 출처는 차수가 가장 작은 논리식을 잡고 이 항목은 최소다항식을 쓴다. 표수를 정한 이론이 모든 문장을 가른다는 것은 Corollary corol_acf_completa 에 있다. 실폐체 절의 명제는 순서가 있는 정역의 원소가 초월적이거나, 그 타입을 원자 논리식 하나가 끌어낸다고 진술한다. (5)의 (iv)에서 대수적 수의 타입이 고립된다는 방향이 여기에 해당하고, 이 항목은 원소 하나인 집합이 정의가능하다는 것을 쓴다."
   - ref: zambella-creche-model-theory
-    loc: "Countable models 장, Small theories 절, 정의와 Lemma lem_bin_tree, countable.tex:404–413, 518–526; Saturation and homogeneity 장, Saturated structures 절, saturation.tex:113–124"
+    loc: "Countable models 장, Small theories 절, 정의와 Lemma lem_bin_tree, countable.tex:404–413, 518–526, 567–587; Saturation and homogeneity 장, Saturated structures 절, saturation.tex:113–124"
     checked: original
-    note: "출처는 유한한 길이의 변수마다 타입의 집합이 가산인 이론을 small 이라 부른다. (7)은 small 이 아닌 이론에서 타입을 모두 실현하는 가산 모형이 없다는 쪽이다. 타입이 비가산 개라는 것과 논리식의 이진 나무가 있다는 것이 같다는 것이 Lemma lem_bin_tree 이고, (6)의 증명에서 소수마다 나누어떨어지는지를 정하는 논리식들이 그런 나무를 준다. 포화된 구조의 예로 드는 이론은 조밀 순서, 라도 그래프, 초월차수가 무한한 대수적으로 닫힌 체 등이다."
+    note: "출처는 유한한 길이의 변수마다 타입의 집합이 가산인 이론을 small 이라 부른다. (7)은 small 이 아닌 이론에서 타입을 모두 실현하는 가산 모형이 없다는 쪽이다. 567–587행의 명제는 small 인 것과 가산인 포화 모형이 있는 것이 같다고 진술한다. 타입이 비가산 개라는 것과 논리식의 이진 나무가 있다는 것이 같다는 것이 Lemma lem_bin_tree 이고, (6)의 증명에서 소수마다 나누어떨어지는지를 정하는 논리식들이 그런 나무를 준다. 포화된 구조의 예로 드는 이론은 조밀 순서, 라도 그래프, 초월차수가 무한한 대수적으로 닫힌 체 등이다."
   - ref: zambella-creche-model-theory
-    loc: "Strongly minimal theories 장, Algebraic and definable elements 절, geometry.tex:15–43"
+    loc: "Strongly minimal theories 장, Algebraic and definable elements 절, geometry.tex:16–41"
     checked: original
-    note: "출처는 해가 유한 개인 논리식과 타입을 algebraic 이라 부르고, 해가 n개 이하인 타입에는 해가 n개 이하인 논리식이 들어 있다고 진술한다. (3)은 논리식 쪽에서 출발해 그것을 원소로 갖는 타입의 개수와 고립을 말한다."
+    note: "출처는 해가 유한 개인 논리식과 타입을 algebraic 이라 부르고, 타입의 해가 n개 이하인 것과, 그 타입의 논리식 몇 개의 연언으로서 해가 n개 이하인 것이 있는 것이 같다고 진술한다. (3)은 논리식 쪽에서 출발해 그것을 원소로 갖는 타입의 개수와 고립을 말한다."
 status: reviewed
 review_note: "2026-12-24 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-24

@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "한 변수의 정의가능한 부분집합이 모두 유한하거나 여집합이 유한한 구조를 'minimal structure' 라 부르는 대목(223행)이 (2)와 견줄 곳이다. 장의 첫 문단은 대수적으로 닫힌 체의 양화사 제거를 가환대수에서 'Chevalley's Theorem on constructible sets' 라 부른다고 적는다(9행). (4)는 그 정리를 다항식 사상의 상에 대해 말한 것이다."
   - ref: mathlib4-model-theory
-    loc: "genericMonicPoly, genericMonicPolyHasRoot, Theory.ACF, Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean:55–82"
+    loc: "genericMonicPoly, genericMonicPolyHasRoot, Theory.ACF, Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean:54–82; mvPolynomial_zeroLocus_definable, Mathlib/ModelTheory/Algebra/Ring/Definability.lean:27–42"
     checked: original
-    note: "(5)의 증명에서 쓰는 공리꼴과 견줄 곳이다. 이 파일도 차수마다 문장 하나를 두며, 계수를 변수로 둔 모닉 다항식을 자유 가환환의 원소로 적는다. (5)의 증명은 괴델 수를 계산하려고 x₁ 을 부정원으로 두고 곱과 합을 되풀이한 항을 쓴다."
+    note: "(5)의 증명에서 쓰는 공리꼴과 견줄 곳이다. 이 파일도 차수마다 문장 하나를 두며, 계수를 변수로 둔 모닉 다항식을 자유 가환환의 원소로 적는다. (5)의 증명은 괴델 수를 계산하려고 x₁ 을 부정원으로 두고 곱과 합을 되풀이한 항을 쓴다. mvPolynomial_zeroLocus_definable 은 체 위의 다항식 유한 개의 공통 영점의 집합이 그 계수들을 매개변수로 하여 정의가능하다는 것이고, (1)의 (iii)에서 부등식이 없는 경우이다."
+  - ref: stacks-project-algebra
+    loc: "Images of ring maps of finite presentation 절, Chevalley's Theorem(theorem-chevalley)의 진술과 증명, algebra.tex:5652–5716"
+    checked: original
+    note: "유한 표시를 갖는 환 준동형 R → S 가 주는 스펙트럼 사이의 사상에서 constructible 부분집합의 상이 다시 constructible 이라는 정리이다. (4)는 대수적으로 닫힌 체의 점에서, 다항식 사상의 상에 대해 말한 것이다. 출처는 변수가 하나인 경우로 줄여 증명하고, 이 항목은 양화사 제거에서 얻는다."
 status: reviewed
 review_note: "2026-12-24 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-24

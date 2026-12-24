@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "ACF_isComplete 이 (1)의 (ii)이고, 비가산 범주성으로 증명한다. (2)의 (나)와 (라)의 동치가 ACF_zero_realize_iff_finite_ACF_prime_not_realize, (나)와 (마)의 동치가 ACF_zero_realize_iff_infinite_ACF_prime_realize 이다. 뒤의 두 정리의 설명 글은 이것을 'Lefschetz principle' 이라 부른다. 표수 0 에서 참인 문장이 유한 개를 뺀 표수에서 참이라는 증명은 귀결을 내는 유한 부분집합을 잡고 그 안에 나오는 소수만 피하는 것이며, 이 항목의 증명도 같은 길이다."
   - ref: zambella-creche-model-theory
-    loc: "Some algebraic structures 장, Algebraically closed fields 절, Corollary(corol_acf_completa)와 증명, algebraic.tex:668–676"
+    loc: "Some algebraic structures 장, Algebraically closed fields 절, Corollary(corol_acf_completa)와 증명, algebraic.tex:668–675"
     checked: original
     note: "표수를 정한 이론이 complete 이고 비가산인 크기마다 범주적이라는 따름정리이다. 앞부분이 (1)의 (ii)에 해당한다."
   - ref: serre-finite-fields-infinite-fields

@@ -18,6 +18,10 @@ sources:
     loc: "ax_grothendieck_of_locally_finite, genericPolyMapSurjOnOfInjOn, ACF_models_genericPolyMapSurjOnOfInjOn_of_prime, ax_grothendieck_univ, Mathlib/FieldTheory/AxGrothendieck.lean:43–241"
     checked: original
     note: "증명의 순서가 이 항목과 같다. 유한 부분체로 덮이는 체에서 개수를 세고, 계수를 변수로 둔 다항식 사상으로 문장을 만들고, 표수가 소수인 경우를 거쳐 표수 0 으로 옮긴다. 이 파일은 정의가능한 부분집합 위의 사상까지 다룬다. 이 항목은 Fⁿ 전체 위의 사상만 다룬다."
+  - ref: judson-abstract-algebra
+    loc: "22.4절 Exercises, 연습문제 14, 21, 22 (p.290)"
+    checked: original
+    note: "연습문제 14 는 표수가 p 인 정역에서 차의 pⁿ제곱이 pⁿ제곱의 차와 같다는 것, 21 은 p제곱하는 사상이 원소가 pⁿ 개인 체의 자기동형이라는 것, 22 는 그 체의 원소마다 p제곱근이 하나뿐이라는 것을 보이라는 문제이다. '표수가 p 인 체의 p제곱'은 대수적으로 닫힌 체에서 같은 사상을 본다."
 status: reviewed
 review_note: "2026-12-24 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-24

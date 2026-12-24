@@ -11,13 +11,17 @@ requires: [quantifier-elimination-for-algebraically-closed-fields, algebraically
 proof: full
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Some algebraic structures 장, Hilbert's Nullstellensatz 절, Proposition(prop_Nullstellensatz0), Hilbert's Nullstellensatz (model theoretic version)와 (standard version), algebraic.tex:687–935"
+    loc: "Some algebraic structures 장, Hilbert's Nullstellensatz 절, Proposition(prop_Nullstellensatz0), Hilbert's Nullstellensatz (model theoretic version)와 (standard version), algebraic.tex:687–937"
     checked: original
     note: "출처는 충분히 큰 대수적으로 닫힌 확대에서 해를 얻고, 원자 논리식의 집합을 유한 개로 줄이는 보조정리와 초등 확대로 원래의 체에 돌아온다. standard version 이 (2)의 앞의 등식이다. 이 항목도 다른 체에서 얻은 해를 초등성으로 옮긴다는 생각을 따르지만, 큰 확대를 쓰지 않고 유한 개의 계수로 만든 가산 환에서 소 아이디얼을 재귀로 정한다."
   - ref: mathlib4-model-theory
-    loc: "Theory.ACF, modelField_of_modelACF, Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean:76–125"
+    loc: "Theory.ACF, modelField_of_modelACF, Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean:77–125"
     checked: original
     note: "대수적으로 닫힌 체를 이론의 모형으로 다루는 부분이다. 이 항목의 증명에서 두 체를 같은 이론의 모형으로 보는 자리와 견줄 수 있다."
+  - ref: goel-patil-verma-nullstellensaetze
+    loc: "2.8 의 진술과 증명 p.9, 2.10 Theorem (Versions of HNS) p.10"
+    checked: original
+    note: "2.8 은 대수적으로 닫힌 체 위의 진아이디얼이 공통 영점을 갖는다는 것이고, (1)의 (i)이다. 2.10 은 영점정리의 여러 꼴이 서로 동치라는 것이다. 그 가운데 점마다 극대 아이디얼을 대응시키는 사상이 전단사라는 꼴이 (1)의 (iii)에, 소멸 아이디얼이 근기와 같다는 꼴에서 두 체가 같은 경우가 (2)의 앞의 등식에 해당한다. 출처는 계수의 체 K 와, 점을 잡는 대수적으로 닫힌 확대체 L 을 따로 둔다. 2.8 의 증명은 변수의 개수에 대한 귀납과 종결식으로 하고, 이 항목은 이론의 초등성으로 한다."
 status: reviewed
 review_note: "2026-12-24 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-24

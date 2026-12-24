@@ -12,7 +12,7 @@ sources:
   - ref: zambella-creche-model-theory
     loc: "Compactness theorem(s) 장, Compactness for types 절, compactness.tex:85–109; Types and morphisms 장, Types as filters 절, Proposition prop_test_completezza 와 뒤의 정의, types.tex:386–414"
     checked: original
-    note: "출처는 논리식의 집합을 모두 type 이라 부르고, 어떤 모형이 실현하는 것을 consistent 라 한다. 이 항목은 열이 만족시키는 논리식 전체의 집합만 타입이라 부르고, 나머지는 '논리식의 집합'이라 한다. Fact fact_compattezzatipi 는 이론을 따로 두지 않고 모형의 크기를 말하지 않은 (1)이다. 출처는 Δ 를 정해 두고 원소의 열의 Δ-type 을 정의하며, Δ 가 논리식 전체이면 이 항목의 열의 타입이다. 412–414행은 빈 열의 타입이 구조의 이론이라고 적는다((8)의 (i)). Proposition prop_test_completezza 는 극대인 타입을 논리식마다 그것이나 부정을 귀결로 갖는 것으로 판정한다. (2)는 '귀결로 갖는다'를 '원소로 갖는다'로 바꾼 꼴이다."
+    note: "출처는 논리식의 집합을 모두 type 이라 부르고, 어떤 모형이 실현하는 것을 consistent 라 한다. 이 항목은 열이 만족시키는 논리식 전체의 집합만 타입이라 부르고, 나머지는 '논리식의 집합'이라 한다. Fact fact_compattezzatipi 는 이론을 따로 두지 않고 모형의 크기를 말하지 않은 (1)이다. 출처는 Δ 를 정해 두고 원소의 열의 Δ-type 을 정의하며, Δ 가 논리식 전체이면 이 항목의 열의 타입이다. 414행은 빈 열의 타입이 구조의 이론이라고 적는다((8)의 (i)). Proposition prop_test_completezza 는 극대인 타입을 논리식마다 그것이나 부정을 귀결로 갖는 것으로 판정한다. (2)는 '귀결로 갖는다'를 '원소로 갖는다'로 바꾼 꼴이다."
   - ref: mathlib4-model-theory
     loc: "CompleteType, mem_or_not_mem, not_mem_iff, nonempty_iff, typeOf, formula_mem_typeOf, realizedTypes, exists_modelType_is_realized_in, Types.lean:55–61, 89–90, 103–111, 157–161, 184–202, 230–251"
     checked: original
