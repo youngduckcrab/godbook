@@ -11,17 +11,21 @@ requires: [theories-that-decide-every-sentence, cantor-theorem-on-countable-dens
 proof: full
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Some relational structures 장, Dense linear orders 절, λ-categorical 의 정의, Corollary corol_DLO_omegacat, Proposition thm_categorical->complete 와 그 증명, Exercise ex_dlo_notcategorical, relational.tex:138–157, 177–179"
+    loc: "Some relational structures 장, Dense linear orders 절, λ-categorical 의 정의, Corollary corol_DLO_omegacat, Proposition thm_categorical->complete 와 그 증명, Exercise ex_dlo_notcategorical, Exercise VaughtEsempio3modelli, relational.tex:138–157, 177–179, 185–191"
     checked: original
-    note: "출처는 크기가 λ 인 두 모형이 모두 동형인 이론을 λ-categorical 이라 하고, 유한한 모형이 없고 어떤 λ ≥ |L| 에서 λ-categorical 이면 이론이 완전하다고 적는다. 이 항목은 가산 무한인 경우만 다루고, 그런 모형이 하나 이상 있다는 것을 정의에 넣는다. 출처의 증명은 뢰벤하임–스콜렘 정리로 두 모형의 크기를 λ 로 맞춘다. (1)의 증명이 인용하는 '모든 문장을 가르는 이론'의 (3)이 가산인 경우의 그 논법이다. Corollary corol_DLO_omegacat 이 (3)의 (ii)이다. Exercise ex_dlo_notcategorical 은 비가산인 모든 λ 에서 T_dlo 가 λ-categorical 이 아님을 보이라고 하고, (6)은 그 가운데 정의역이 실수 전체와 크기가 같은 경우이다."
+    note: "출처는 크기가 λ 인 두 모형이 모두 동형인 이론을 λ-categorical 이라 하고, 유한한 모형이 없고 어떤 λ ≥ |L| 에서 λ-categorical 이면 이론이 완전하다고 적는다. 이 항목은 가산 무한인 경우만 다루고, 그런 모형이 하나 이상 있다는 것을 정의에 넣는다. 출처의 증명은 뢰벤하임–스콜렘 정리로 두 모형의 크기를 λ 로 맞춘다. (1)의 증명이 인용하는 '모든 문장을 가르는 이론'의 (3)이 가산인 경우의 그 논법이다. Corollary corol_DLO_omegacat 이 (3)의 (ii)이다. Exercise ex_dlo_notcategorical 은 비가산인 모든 λ 에서 T_dlo 가 λ-categorical 이 아님을 보이라고 하고, (6)은 그 가운데 정의역이 실수 전체와 크기가 같은 경우이다. Exercise VaughtEsempio3modelli 는 T_dlo 에 상수 c_i 와 c_i < c_{i+1} 을 더한 이론이 완전하지만 서로 동형이 아닌 가산 모형을 셋 갖는다는 것을 묻는다. (5)와 같은 발상을 다른 이론으로 보인다."
   - ref: mathlib4-model-theory
     loc: "Cardinal.Categorical, Categorical.isComplete, empty_theory_categorical, empty_infinite_Theory_isComplete, Satisfiability.lean:502–533, aleph0_categorical_dlo, dlo_isComplete, Order.lean:538–555"
     checked: original
     note: "출처의 Categorical 은 크기가 κ 인 모형이 모두 동형이라는 것만 말하고 그런 모형이 있다는 것은 요구하지 않는다. Categorical.isComplete 는 'The Łoś–Vaught Test' 라는 설명이 붙어 있고, 만족가능하고 모형이 모두 무한하다는 가정에서 이론이 완전하다고 한다. empty_infinite_Theory_isComplete 가 (3)의 (i), aleph0_categorical_dlo 와 dlo_isComplete 가 (3)의 (ii)이다. empty_theory_categorical 은 비논리 기호가 없는 언어의 모든 이론이 κ 마다 Categorical 이라고 한다. (2)의 예가 이 가운데 하나이다."
   - ref: open-logic-project-text
-    loc: "Dense Linear Orders 절, 정리 뒤의 Remark, content/model-theory/basics/dlo.tex:69–84"
+    loc: "Dense Linear Orders 절, 정리 뒤의 Remark, content/model-theory/basics/dlo.tex:69–84; Non-standard Models of Arithmetic 절, Theorem thm:non-std 와 증명, content/model-theory/basics/nonstandard-arithmetic.tex:35–64"
     checked: original
-    note: "출처는 실수의 순서와 초등 동치인 가산 구조가 칸토어의 정리로 유리수의 순서와 동형이므로 두 순서가 초등 동치라고 하고, 왔다 갔다 하기 논법으로 직접 보일 수도 있다고 적는다. (4)에 두 순서가 나온다."
+    note: "출처는 실수의 순서와 초등 동치인 가산 구조가 칸토어의 정리로 유리수의 순서와 동형이므로 두 순서가 초등 동치라고 하고, 왔다 갔다 하기 논법으로 직접 보일 수도 있다고 적는다. (4)에 두 순서가 나온다. nonstandard-arithmetic.tex 의 정리는 참인 산술에 표준 모형과 동형이 아닌 가산 모형이 있다는 것이고, (5)가 이것을 쓴다."
+  - ref: cameron-random-graph
+    loc: "1.5 Homogeneity and categoricity, p. 8"
+    checked: original
+    note: "출처는 구조 M 과 같은 1차 문장을 만족하는 가산 구조가 모두 M 과 동형일 때 M 을 ℵ_0-categorical 이라 한다. 이 항목의 말로는 M 의 이론에 대한 조건이다. 출처는 가산이라는 조건이 필요한 까닭으로 위 방향 뢰벤하임–스콜렘 정리를 든다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

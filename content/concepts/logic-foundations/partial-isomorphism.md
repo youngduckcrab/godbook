@@ -10,17 +10,21 @@ summary: 한 구조의 정의역의 일부에서만 정의되고 원자 논리�
 requires: [quantifier-free-formulas-and-embeddings, substructure, formula-with-parameters, orders-and-graphs-as-structures, isomorphic-structures, first-order-language, term-and-first-order-formula, free-variables-and-sentences, structure-for-a-language, satisfaction-in-a-structure, satisfaction-depends-on-free-variables, extension-order-on-partial-functions, chain-and-initial-segment, family-of-sets, partial-order, order-preserving-map, inverse-function, image-and-preimage, function-composition, adding-or-removing-an-element, finite-set, well-ordering-principle, mathematical-induction]
 sources:
   - ref: open-logic-project-text
-    loc: "Partial Isomorphisms 절, 첫째 Definition 과 그 뒤의 문장, Definition defn:partialisom, Remark, content/model-theory/basics/partial-iso.tex:12–50, 102–107"
+    loc: "Partial Isomorphisms 절, 첫째 Definition 과 그 뒤의 문장, Definition defn:partialisom, Remark, content/model-theory/basics/partial-iso.tex:12–50, 102–107, 관계 I_n 의 정의, partial-iso.tex:143–158"
     checked: original
-    note: "출처의 첫째 Definition(12–31행)은 부분 동형사상을 정의역이 유한한 부분함수로서 단사이고, 상수의 값이 정의역에 들면 상수의 값으로 보내고, 정의역의 원소에서 술어를 양쪽으로 지키고, 정의역의 원소 a_1, …, a_n 에서 p(f(a_1, …, a_n)) = f(p(a_1), …, p(a_n)) 인 것으로 정한다. 마지막 조건은 함수 값에서도 p 가 정의되어 있다고 읽히는 꼴이다. 33–34행은 빈 함수가 언제나 어떤 두 구조 사이의 부분 동형사상이라고 적는다. 이 항목은 원자 논리식을 양쪽으로 지킨다는 것으로 정하고 정의역이 무한해도 되게 한다. 항 기호가 없는 언어이면 (3)의 (i)에 의해 정의역이 유한한 것끼리는 출처의 정의와 같고, 상수가 있으면 (6)의 (i)처럼 빈 함수가 부분 동형사상이 아닐 수 있다. 107행의 Remark 는 함수 기호가 있을 때는 a_1, …, a_n 과 b_1, …, b_n 이 생성하는 부분구조 사이의 동형사상을 생각해야 한다고 적는데, 이 항목의 (7)이 그 관계이다. Definition defn:partialisom 은 앞으로(Forth)와 뒤로(Back)의 두 조건을 이 항목과 같은 꼴로 적고, 공집합이 아닌 그런 집합이 있을 때 두 구조가 partially isomorphic 이라 한다."
+    note: "출처의 첫째 Definition(12–31행)은 부분 동형사상을 정의역이 유한한 부분함수로서 단사이고, 상수의 값이 정의역에 들면 상수의 값으로 보내고, 정의역의 원소에서 술어를 양쪽으로 지키고, 정의역의 원소 a_1, …, a_n 에서 p(f(a_1, …, a_n)) = f(p(a_1), …, p(a_n)) 인 것으로 정한다. 마지막 조건은 함수 값에서도 p 가 정의되어 있다고 읽히는 꼴이다. 33–34행은 빈 함수가 언제나 어떤 두 구조 사이의 부분 동형사상이라고 적는다. 이 항목은 원자 논리식을 양쪽으로 지킨다는 것으로 정하고 정의역이 무한해도 되게 한다. 항 기호가 없는 언어이면 (3)의 (i)에 의해 정의역이 유한한 것끼리는 출처의 정의와 같고, 상수가 있으면 (6)의 (i)처럼 빈 함수가 부분 동형사상이 아닐 수 있다. 102–107행의 Remark 는 함수 기호가 있을 때는 a_1, …, a_n 과 b_1, …, b_n 이 생성하는 부분구조 사이의 동형사상을 생각해야 한다고 적는데, 이 항목의 (7)이 그 관계이다. Definition defn:partialisom 은 앞으로(Forth)와 뒤로(Back)의 두 조건을 이 항목과 같은 꼴로 적고, 공집합이 아닌 그런 집합이 있을 때 두 구조가 partially isomorphic 이라 한다. 143–158행의 정의에서 I_0 은 길이가 같은 두 열이 같은 원자 논리식을 만족시킨다는 것이다. (1)의 (ii)의 오른쪽 조건과 같다."
   - ref: mathlib4-model-theory
     loc: "PartialEquiv, PartialEquiv.symm, FGEquiv, IsExtensionPair, isExtensionPair_iff_cod, PartialEquiv.lean:54–61, 74–78, 376–381, 425–431"
     checked: original
     note: "출처의 PartialEquiv 는 두 부분구조와 그 사이의 동형사상의 세 쌍이고, FGEquiv 는 정의역이 유한 생성인 것이다. (7)의 넓힌 사상 쪽을 정의로 삼은 것이다. IsExtensionPair 는 유한 생성인 모든 부분 동형사상을 원소 하나를 더 품게 넓힐 수 있다는 조건이고, 이 항목의 앞으로 조건을 그런 사상 전체의 집합에 쓴 것이다. isExtensionPair_iff_cod 는 역을 잡아 앞으로 조건을 뒤로 조건으로 바꾸는 것으로 (8)의 (i)에 대응한다."
   - ref: zambella-creche-model-theory
-    loc: "Some relational structures 장, Dense linear orders 절, 부분 동형사상의 판정, relational.tex:58–62, Random graphs 절, relational.tex:237–241"
+    loc: "Some relational structures 장, Dense linear orders 절, 부분 동형사상의 판정, relational.tex:58–62, Random graphs 절, relational.tex:237–239; Types and morphisms 장, Morphisms 절, Definition defpreservaveritas, Remark rem_extension_homo, Remark rmk_characteristic, types.tex:515–558, 583–589"
     checked: original
-    note: "출처는 순서의 언어에서 단사 k 가 부분 동형사상인 것은 M ⊨ a<b 와 N ⊨ ka<kb 가 서로 같을 때이고, 두 구조가 전순서이면 한 방향으로 충분하다고 적는다. (3)의 (ii)이다. 그래프의 언어에서의 판정은 (3)의 (iii)이다."
+    note: "출처는 순서의 언어에서 단사 k 가 부분 동형사상인 것은 M ⊨ a<b 와 N ⊨ ka<kb 가 서로 같을 때이고, 두 구조가 전순서이면 한 방향으로 충분하다고 적는다. (3)의 (ii)이다. 그래프의 언어에서의 판정은 (3)의 (iii)이다. types.tex:538–543 은 원자 논리식과 그 부정의 참을 지키는 부분함수를 partial embedding 또는 partial isomorphism 이라 하고, 정의역 전체에서 정의되면 매장, 거기에 전사이면 동형사상이라고 적는다. 이 항목의 정의와 (5)이다. Remark rem_extension_homo(545–558행)는 생성하는 부분구조 사이의 동형사상으로 넓어지고 그것이 하나뿐이라는 것으로 (7)이다. Remark rmk_characteristic(583–589행)는 빈 함수의 경우에 조건이 문장의 참만 말하게 되고, 그래도 뻔하지 않은 요구일 수 있다고 적는다. (6)의 (i)이다."
+  - ref: cameron-random-graph
+    loc: "1.1 Introduction, Fact 2 의 증명, p. 2"
+    checked: original
+    note: "출처는 그래프의 유한한 꼭짓점 집합에서 정의되고 유도 부분그래프의 동형사상인 함수를 꼭짓점 하나를 더 품게 넓힌다. (3)의 (iii)의 부분 동형사상과 앞으로 조건에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

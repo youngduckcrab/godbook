@@ -11,11 +11,11 @@ requires: [elementary-substructure, substructure, quantifier-free-formulas-and-e
 proof: full
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Theories and elementarity 장, The Tarski-Vaught test 절, Lemma lem_TarskiVaught 와 증명, elementarity.tex:1040–1107; Embeddings and isomorphisms 절, Example expl_ordini_elem, elementarity.tex:710–721"
+    loc: "Theories and elementarity 장, The Tarski-Vaught test 절, Lemma lem_TarskiVaught 와 증명, elementarity.tex:1040–1107; Embeddings and isomorphisms 절, Example expl_ordini_elem, elementarity.tex:710–721, 연습문제, elementarity.tex:743–752, 778–780"
     checked: original
-    note: "출처의 진술은 A ⊆ N 에 대하여 A 가 초등 부분구조의 정의역인 것과, A 의 원소를 넣은 변수 하나의 논리식 φ(x)마다 N ⊨ ∃x φ(x)이면 A 에 해가 있는 것이 같다는 것이다((1)). 증명의 길도 같다. 출처는 닫혀 있다는 것을 식 fa = x 로 보이고, 논리식의 구조에 대한 귀납에서 존재 양화사만 다룬다. 이 항목은 묶는 변수의 번호를 맞추는 단계와 전칭 양화사의 단계를 함께 적는다. Example expl_ordini_elem 의 뒤쪽 절반(718–720행)은 구간 (0, 1) 이 (0, 2) 의 초등 부분구조라는 것을, 유한집합을 고정하는 동형사상으로 보인다. (2)와 예시 '유리수의 순서와 실수의 순서'가 비슷한 발상이고, (2)는 자기동형사상과 (1)을 쓴다."
+    note: "출처의 진술은 A ⊆ N 에 대하여 A 가 초등 부분구조의 정의역인 것과, A 의 원소를 넣은 변수 하나의 논리식 φ(x)마다 N ⊨ ∃x φ(x)이면 A 에 해가 있는 것이 같다는 것이다((1)). 증명의 길도 같다. 출처는 닫혀 있다는 것을 식 fa = x 로 보이고, 논리식의 구조에 대한 귀납에서 존재 양화사만 다룬다. 이 항목은 묶는 변수의 번호를 맞추는 단계와 전칭 양화사의 단계를 함께 적는다. Example expl_ordini_elem 의 뒤쪽 절반(718–720행)은 구간 (0, 1) 이 (0, 2) 의 초등 부분구조라는 것을, 유한집합을 고정하는 동형사상으로 보인다. (2)와 예시 '유리수의 순서와 실수의 순서'가 비슷한 발상이고, (2)는 자기동형사상과 (1)을 쓴다. 743–752행의 연습문제는 기호가 없는 언어에서 정의가능한 집합을 정하라고 하고, 모든 전단사가 자기동형사상이라는 것을 힌트로 준다. 예시 '기호가 없는 언어의 무한집합'과 같은 발상이다. 778–780행의 연습문제는 0 을 뺀 실수의 순서가 실수의 순서의 초등 부분구조임을 보이라고 하는데, (2)로 보일 수 있는 종류이다."
   - ref: mathlib4-model-theory
-    loc: "Embedding.isElementary_of_exists, ElementaryMaps.lean:243–; Substructure.isElementary_of_exists, ElementarySubstructures.lean:125–132"
+    loc: "Embedding.isElementary_of_exists, ElementaryMaps.lean:243–277; Substructure.isElementary_of_exists, ElementarySubstructures.lean:126–132"
     checked: original
     note: "출처의 앞의 정리는 매장에 대한 판정의 충분 방향이고((3)), 뒤의 정리는 부분구조에 대한 것이다. 둘 다 처음부터 매장이나 부분구조라고 가정한다. (1)은 부분집합이라는 것만 가정하고 닫혀 있다는 것을 조건에서 얻는다."
 status: reviewed

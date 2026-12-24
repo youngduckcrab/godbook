@@ -14,13 +14,17 @@ sources:
     checked: original
     note: "출처의 정의(19–37행)는 같은 언어의 두 구조 M, M' 에 대해, 정의역이 부분집합이고 상수, 함수, 관계의 해석이 M 의 정의역 위에서 같다는 네 조건으로 부분구조를 정한다. 이 항목의 정의와 같은 내용이고, 상수 기호를 0자리 항 기호로 다루어 조건을 둘로 적었다. 출처는 M' 을 M 의 extension 이라 부른다. 이 사이트에서 '확장'은 해석을 더하는 expansion 의 뜻이므로, 이 항목은 '부분구조로 갖는다'고 적는다. Remark(39–45행)는 상수와 함수 기호가 없는 언어에서 정의역의 모든 부분집합 N 이 부분구조를 정한다고 적고 N 이 공집합이 아니라는 조건은 적지 않는다. 이 항목의 (1)의 (iii)은 공집합이 아닌 부분집합에 대한 진술이다."
   - ref: zambella-creche-model-theory
-    loc: "Preliminaries and notation 장, Substructures 절, Definition sottostrutturadef, Lemma strutturagenerata, Example ex_substructure, preliminaries.tex:195–239; Theories and elementarity 장, Embeddings and isomorphisms 절, Definition isomorfismodef, elementarity.tex:637–656"
+    loc: "Preliminaries and notation 장, Substructures 절, Definition sottostrutturadef, Lemma strutturagenerata, Example ex_substructure, preliminaries.tex:195–239; Theories and elementarity 장, Embeddings and isomorphisms 절, Definition isomorfismodef, elementarity.tex:637–656, Definition def_homomorphism, elementarity.tex:729–737"
     checked: original
-    note: "출처의 Definition sottostrutturadef(200–207행)가 부분구조의 정의이고, 211–219행은 함수의 해석에 닫힌 부분집합 A 가 정의역인 부분구조가 하나뿐임을 적는다((1)). 222행은 A 가 생성하는 부분구조를 A 를 품는 부분구조 전체의 교집합으로 정하고, Lemma strutturagenerata(224–235행)는 그것이 항의 값 전체이고 단계마다 해석의 값을 더해 가는 합집합이기도 하다는 것을 증명 없이 진술한다. 이 항목의 (5)는 유한 개의 원소와 가산집합의 경우에 항의 값으로 바로 적고 증명한다. 매장의 정의(637–648행)는 이 항목과 같고, 전사인 매장을 동형사상이라 부른다. 645행은 M 이 N 의 부분구조인 것이 항등함수가 매장이라는 것과 같다고 적는다((2)의 (i)). 656행이 항의 값에 관한 식이다((4)). Example ex_substructure(237–239행)는 군의 언어에서 부분구조가 부분군이라는 예이다. 예시 '정수의 덧셈에서 언어에 따라 달라지는 부분구조'와 확인 질문 '부분구조라는 말은 언어에 따라 달라지는가?'가 같은 점을 다룬다."
+    note: "출처의 Definition sottostrutturadef(200–207행)가 부분구조의 정의이고, 211–219행은 함수의 해석에 닫힌 부분집합 A 가 정의역인 부분구조가 하나뿐임을 적는다((1)). 222행은 A 가 생성하는 부분구조를 A 를 품는 부분구조 전체의 교집합으로 정하고, Lemma strutturagenerata(224–235행)는 그것이 항의 값 전체이고 단계마다 해석의 값을 더해 가는 합집합이기도 하다는 것을 증명 없이 진술한다. 이 항목의 (5)는 유한 개의 원소와 가산집합의 경우에 항의 값으로 바로 적고 증명한다. 매장의 정의(637–648행)는 이 항목과 같고, 전사인 매장을 동형사상이라 부른다. 645행은 M 이 N 의 부분구조인 것이 항등함수가 매장이라는 것과 같다고 적는다((2)의 (i)). 656행이 항의 값에 관한 식이다((4)). Example ex_substructure(237–239행)는 군의 언어에서 부분구조가 부분군이라는 예이다. 예시 '정수의 덧셈에서 언어에 따라 달라지는 부분구조'와 확인 질문 '부분구조라는 말은 언어에 따라 달라지는가?'가 같은 점을 다룬다. Definition def_homomorphism 은 관계에서 한쪽 방향만 요구하는 homomorphism 을 정한다('only one implication is required'). 예시 '단사이고 관계를 한쪽으로만 지키는 함수'와 닿는다."
   - ref: mathlib4-model-theory
-    loc: "Embedding, Basic.lean:196–205; Substructure, closure, coe_closure_eq_range_term_realize, Set.Countable.substructure_closure, closure_eq_of_isRelational, Embedding.equivRange, Substructures.lean:96–100, 231–234, 269–279, 314–316, 323–327, 932–940"
+    loc: "Hom, Embedding, Basic.lean:174–191, 196–204; Substructure, closure, coe_closure_eq_range_term_realize, Set.Countable.substructure_closure, closure_eq_of_isRelational, Embedding.equivRange, Substructures.lean:96–100, 231–234, 269–279, 314–316, 323–327, 932–940"
     checked: original
-    note: "출처의 Substructure 는 함수 기호의 해석에 닫힌 부분집합이고 공집합도 허락한다. coe_closure_eq_range_term_realize 는 생성하는 부분구조가 항의 값 전체라는 것이고, Set.Countable.substructure_closure 는 언어의 함수 기호가 가산 개이면 가산집합이 생성하는 부분구조가 가산이라는 것이다((5)의 (ii), (iii)). closure_eq_of_isRelational 은 함수 기호가 없으면 닫힘이 자기 자신이라는 것이고, equivRange 는 매장이 상과의 동형을 준다는 것이다((2)의 (iii))."
+    note: "출처의 Substructure 는 함수 기호의 해석에 닫힌 부분집합이고 공집합도 허락한다. coe_closure_eq_range_term_realize 는 생성하는 부분구조가 항의 값 전체라는 것이고, Set.Countable.substructure_closure 는 언어의 함수 기호가 가산 개이면 가산집합이 생성하는 부분구조가 가산이라는 것이다((5)의 (ii), (iii)). closure_eq_of_isRelational 은 함수 기호가 없으면 닫힘이 자기 자신이라는 것이고, equivRange 는 매장이 상과의 동형을 준다는 것이다((2)의 (iii)). Hom 은 관계를 한쪽 방향으로만 지키는 함수이다. 예시 '단사이고 관계를 한쪽으로만 지키는 함수'는 이런 함수이지만 매장이 아니다."
+  - ref: cameron-random-graph
+    loc: "1.5 Homogeneity and categoricity, p. 7"
+    checked: original
+    note: "출처는 함수와 상수가 없는 relational structure 에서는 모든 부분집합이 induced substructure 를 갖고, 일반적으로 부분구조는 상수를 품고 함수에 닫혀 있어야 한다고 적는다. (1)의 (i), (iii)과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

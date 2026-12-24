@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 순서수로 번호를 붙인 구조의 사슬에서 합집합을 정의하고, 초등 사슬의 각 항이 합집합의 초등 부분구조임을 논리식의 구조에 대한 귀납으로 증명한다. 이 항목은 자연수로 번호를 붙인 열만 다루고, 합집합의 해석이 잘 정해진다는 것을 따로 증명한다((1), (2)). 1267–1271행의 연습문제가 모든 항이 한 구조의 초등 부분구조이면 합집합도 그러하다는 (4)이다. 출처는 이 연습문제에 보조정리 lem_el_chain 이 필요하지 않다고 적는데, 이 항목은 (2)에서 바로 끌어낸다."
   - ref: mathlib4-model-theory
-    loc: "DirectLimit, instStructureDirectLimit, of, Equiv_iSup, DirectLimit.lean:154, 229–268, 460"
+    loc: "DirectLimit, instStructureDirectLimit, of, Equiv_iSup, DirectLimit.lean:153–155, 228–278, 459–472"
     checked: original
     note: "출처는 매장으로 이어진 구조들의 직접극한에 해석을 주고, 부분구조가 커지는 열에서 직접극한이 합집합인 부분구조와 동형임을 보인다. 이 항목의 (1)은 부분집합의 합집합만 다루므로 몫을 만들지 않는다."
 status: reviewed

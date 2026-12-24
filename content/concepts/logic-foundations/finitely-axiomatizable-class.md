@@ -11,17 +11,17 @@ requires: [compactness-with-parameters, theory-and-elementary-equivalence, formu
 proof: full
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Theories and elementarity 장, Logical consequences 절, 논리적으로 동치인 이론과 axiomatizable, elementarity.tex:38–44, 59–62; Compactness theorem(s) 장, Compactness via ultraproducts 절, Corollary compattezza2 와 연습문제, compactness.tex:55–65"
+    loc: "Theories and elementarity 장, Logical consequences 절, 논리적으로 동치인 이론과 axiomatizable, elementarity.tex:38–44, 59–62, ccl 의 성질에 관한 Remark, elementarity.tex:97–106, 무한집합의 이론의 예, elementarity.tex:169–171; Compactness theorem(s) 장, Compactness via ultraproducts 절, Corollary compattezza2 와 연습문제, compactness.tex:55–65"
     checked: original
-    note: "출처는 구조의 모임 K 가 어떤 이론 T 의 모형 전체일 때 K 를 axiomatizable, T 가 유한이면 finitely axiomatizable 이라 한다(59–61행). 이 항목은 구조 전체의 모임을 만들지 않고 두 이론이 같은 구조를 모형으로 갖는다는 말로 정한다. 출처는 T ⊢ S 이고 S ⊢ T 인 두 이론을 logically equivalent 라 한다(39행). 확인 질문 '$T$의 모든 원소가 $T'$의 귀결이고 $T'$의 모든 원소가 $T$의 귀결이면 두 이론은 같은 모형을 갖는가?'가 그것이다. compactness.tex:55–57 의 따름정리(T ⊢ φ 이면 유한한 S ⊆ T 로 S ⊢ φ)가 (1)의 바탕이다. 63–65행의 연습문제는 문장 ψ 가 문장의 집합 Φ 의 (무한할 수 있는) 선언과 동치이면 유한한 Φ_0 ⊆ Φ 의 선언과 동치임을 보이라고 하며, (3)과 같은 콤팩트성 논법을 쓴다."
+    note: "출처는 구조의 모임 K 가 어떤 이론 T 의 모형 전체일 때 K 를 axiomatizable, T 가 유한이면 finitely axiomatizable 이라 한다(59–61행). 이 항목은 구조 전체의 모임을 만들지 않고 두 이론이 같은 구조를 모형으로 갖는다는 말로 정한다. 출처는 T ⊢ S 이고 S ⊢ T 인 두 이론을 logically equivalent 라 한다(39행). 확인 질문 '$T$의 모든 원소가 $T'$의 귀결이고 $T'$의 모든 원소가 $T$의 귀결이면 두 이론은 같은 모형을 갖는가?'가 그것이다. compactness.tex:55–57 의 따름정리(T ⊢ φ 이면 유한한 S ⊆ T 로 S ⊢ φ)가 (1)의 바탕이다. 63–65행의 연습문제는 문장 ψ 가 문장의 집합 Φ 의 (무한할 수 있는) 선언과 동치이면 유한한 Φ_0 ⊆ Φ 의 선언과 동치임을 보이라고 하며, (3)과 같은 콤팩트성 논법을 쓴다. elementarity.tex:103 은 T 의 귀결 전체가 유한 부분집합의 귀결 전체의 합집합이라는 것으로, (1)의 바탕과 같은 내용이다. 169–171행은 기호가 없는 언어에서 무한집합의 이론을 '원소가 n 개 이상 있다'는 문장들로 적는다. (4)에 나오는 이론이다."
   - ref: open-logic-project-text
-    loc: "Introduction 절, content/first-order-logic/models-theories/introduction.tex:28–60; Expressing the Size of Structures 절, 끝 문단, content/first-order-logic/models-theories/size-of-structures.tex:63–70; Second-Order logic 절, 정렬 순서를 정의하는 2차 문장, content/first-order-logic/beyond/second-order-logic.tex:183–190"
+    loc: "Introduction 절, content/first-order-logic/models-theories/introduction.tex:28–60; Expressing the Size of Structures 절, 끝 문단, content/first-order-logic/models-theories/size-of-structures.tex:63–70; Second-Order logic 절, 정렬 순서를 정의하는 2차 문장, content/first-order-logic/beyond/second-order-logic.tex:183–190; Overspill 절, Theorem overspill 과 Proposition inf-not-fo, content/model-theory/basics/overspill.tex:12–40; The Compactness Theorem 절, 유한을 말할 수 없다는 예, content/first-order-logic/completeness/compactness.tex:169–196; Non-standard Models of Arithmetic 절, 연습문제, content/model-theory/basics/nonstandard-arithmetic.tex:66–73"
     checked: original
-    note: "출처 introduction.tex:28–35 는 문장의 집합 Γ 가 Δ 로 axiomatized by 라는 말을 Γ 가 Δ 의 귀결 전체일 때로 정하고, 53–57행은 공리계가 뜻한 구조의 모임을 잡는다는 것을 그 구조들이 정확히 Γ 의 모형일 때로 설명한다. size-of-structures.tex:63–70 은 정의역이 무한이라는 것이 참인 순수 논리 문장 하나는 없다고 적는다((4)). second-order-logic.tex:183–190 은 전순서의 정의에 공집합이 아닌 집합마다 가장 작은 원소가 있다는 2차 문장을 더해 정렬 순서의 모임을 정의할 수 있다고 적는다. (5)는 1차 문장의 집합으로는 그 성질을 말할 수 없다는 것이다."
+    note: "출처 introduction.tex:28–35 는 문장의 집합 Γ 가 Δ 로 axiomatized by 라는 말을 Γ 가 Δ 의 귀결 전체일 때로 정하고, 53–57행은 공리계가 뜻한 구조의 모임을 잡는다는 것을 그 구조들이 정확히 Γ 의 모형일 때로 설명한다. size-of-structures.tex:63–70 은 정의역이 무한이라는 것이 참인 순수 논리 문장 하나는 없다고 적는다((4)). second-order-logic.tex:183–190 은 전순서의 정의에 공집합이 아닌 집합마다 가장 작은 원소가 있다는 2차 문장을 더해 정렬 순서의 모임을 정의할 수 있다고 적는다. (5)는 1차 문장의 집합으로는 그 성질을 말할 수 없다는 것이다. overspill.tex 의 Proposition inf-not-fo(28–40행)는 정의역이 무한한 구조에서만 참인 문장이 없다는 것으로 (4)와 같은 내용이고, 부정을 잡는 증명이다. 그 앞의 정리의 증명(17–26행)은 새 상수 c_i 를 더해 {c_i ≠ c_j : i ≠ j} 를 쓴다. 예시 '무한히 많은 이름이 서로 다른 원소를 가리킨다는 이론'과 같은 대상이다. compactness.tex:169–196 은 정의역이 무한하다는 것은 문장의 집합으로 말할 수 있고 유한하다는 것은 말할 수 없음을 보인다. 반례 '한쪽만 문장의 집합으로 말할 수 있어서 (3)을 쓸 수 없는 경우'와 같은 대상이다. nonstandard-arithmetic.tex:66–73 의 연습문제는 ZF 에 끝없이 내려가는 열이 있는 모형이 있음을 보이라고 한다. (5)와 같은 발상이다."
   - ref: mathlib4-model-theory
-    loc: "models_iff_finset_models, Satisfiability.lean:365–381"
+    loc: "models_iff_finset_models, Satisfiability.lean:365–381; distinctConstantsTheory, Syntax.lean:881–884"
     checked: original
-    note: "출처의 정리는 T 가 문장 φ 를 귀결로 갖는 것이 T 의 어떤 유한 부분집합이 φ 를 귀결로 갖는 것과 같다는 것이다. (1)은 φ 대신 유한한 이론 S 를 둔 것이다."
+    note: "출처의 정리는 T 가 문장 φ 를 귀결로 갖는 것이 T 의 어떤 유한 부분집합이 φ 를 귀결로 갖는 것과 같다는 것이다. (1)은 φ 대신 유한한 이론 S 를 둔 것이다. distinctConstantsTheory 는 정해진 상수들이 서로 다른 원소를 가리킨다는 이론이다. 예시 '무한히 많은 이름이 서로 다른 원소를 가리킨다는 이론'과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

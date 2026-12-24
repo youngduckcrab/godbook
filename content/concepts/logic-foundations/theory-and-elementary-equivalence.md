@@ -10,9 +10,9 @@ summary: 언어의 문장의 집합을 그 언어의 이론이라 하고, 한 �
 requires: [formula-with-parameters, first-order-language, term-and-first-order-formula, free-variables-and-sentences, structure-for-a-language, satisfaction-depends-on-free-variables, reduct-and-expansion-of-structures, isomorphic-structures, sentences-about-size, validity-and-entailment-first-order, downward-lowenheim-skolem-theorem, nonstandard-model-of-arithmetic, countably-infinite-set, string-of-symbols, finite-set, subset-of-finite-set, image-of-finite-set, number-of-functions, finite-preimages-lemma, reals-are-not-countably-infinite]
 sources:
   - ref: open-logic-project-text
-    loc: "Isomorphic Structures 절, Definition elementarily equivalent, Theorem 동형이면 기초적으로 동치, content/model-theory/basics/isomorphism.tex:26–33, 61–110; The Theory of a Structure 절, content/model-theory/basics/theory-of-m.tex:13–62"
+    loc: "Isomorphic Structures 절, Definition elementarily equivalent, Theorem 동형이면 기초적으로 동치, content/model-theory/basics/isomorphism.tex:26–33, 61–110; The Theory of a Structure 절, content/model-theory/basics/theory-of-m.tex:13–62; Non-standard Models of Arithmetic 절, Theorem thm:non-std 와 증명, content/model-theory/basics/nonstandard-arithmetic.tex:35–64"
     checked: original
-    note: "출처의 정의(isomorphism.tex:26–33)는 같은 언어의 두 구조 M, M′ 이 모든 문장에서 참이 같을 때 elementarily equivalent 라 하고 M ≡ M′ 으로 쓴다. theory-of-m.tex:18–23 은 Th(M) = {A : M ⊨ A} 를 정의하고, 25–27행은 'theory' 를 논리적 귀결에 닫혀 있는지와 무관하게 문장의 집합에도 쓴다고 적는다. 이 항목의 '이론'이 그 뜻이다. Proposition prop:equiv(38–49행)는 N ⊨ Th(M)이면 M ≡ N 이라는 것이고 이 항목의 (2)와 같다. (3)은 isomorphism.tex 의 Theorem thm:isom(61–65행)이다. Remark(51–62행)는 (ℝ, <)와 초등 동치인 가산 구조를 뢰벤하임–스콜렘 정리에서 얻고 그것이 (ℝ, <)와 동형이 아니라고 적는다. (5)는 그것을 모든 구조에 대해 적은 것이고, 예시 '비논리 기호가 없는 언어의 무한 구조'도 같은 길로 가산 구조로 옮긴다."
+    note: "출처의 정의(isomorphism.tex:26–33)는 같은 언어의 두 구조 M, M′ 이 모든 문장에서 참이 같을 때 elementarily equivalent 라 하고 M ≡ M′ 으로 쓴다. theory-of-m.tex:18–23 은 Th(M) = {A : M ⊨ A} 를 정의하고, 25–27행은 'theory' 를 논리적 귀결에 닫혀 있는지와 무관하게 문장의 집합에도 쓴다고 적는다. 이 항목의 '이론'이 그 뜻이다. Proposition prop:equiv(38–49행)는 N ⊨ Th(M)이면 M ≡ N 이라는 것이고 이 항목의 (2)와 같다. (3)은 isomorphism.tex 의 Theorem thm:isom(61–65행)이다. Remark(51–62행)는 (ℝ, <)와 초등 동치인 가산 구조를 뢰벤하임–스콜렘 정리에서 얻고 그것이 (ℝ, <)와 동형이 아니라고 적는다. (5)는 그것을 모든 구조에 대해 적은 것이고, 예시 '비논리 기호가 없는 언어의 무한 구조'도 같은 길로 가산 구조로 옮긴다. nonstandard-arithmetic.tex 의 정리는 표준 모형과 동형이 아니면서 참인 산술의 모형인 가산 구조가 있다는 것이고, (4)와 같은 내용이다."
   - ref: zambella-creche-model-theory
     loc: "Theories and elementarity 장, Logical consequences 절, elementarity.tex:31–66; Elementary equivalence 절, Definition def_el_eq, elementarity.tex:195–208, 235–253"
     checked: original
@@ -21,6 +21,10 @@ sources:
     loc: "completeTheory, ElementarilyEquivalent, elementarilyEquivalent_iff, Semantics.lean:703–724; realize_iff_of_model_completeTheory, Semantics.lean:787–792"
     checked: original
     note: "출처는 구조의 completeTheory 를 그 구조가 만족하는 문장의 집합으로, 초등 동치를 두 completeTheory 의 같음으로 정의하고 기호 ≅[L] 을 쓴다. realize_iff_of_model_completeTheory 는 N 이 M 의 completeTheory 의 모형이면 두 구조에서 문장의 참이 같다는 것이고 (2)의 둘째 문장과 같다."
+  - ref: pikhurko-verbitsky-logical-complexity
+    loc: "1.1 Basic notions and examples, 식 (3)과 각주 1, p. 4"
+    checked: original
+    note: "출처는 꼭짓점이 유한 개인 그래프마다, 그 그래프와 동형인 그래프에서만 참인 문장을 적는다. 서로 다른 꼭짓점이 n 개 있고 이웃한 것과 이웃하지 않은 것이 정해진 대로이며 서로 다른 꼭짓점이 n + 1 개는 없다는 문장이다. (6)과 같은 발상이다. 각주 1은 유한한 경우와 무한한 경우가 다르다고 하면서, 똑같은 1차 문장을 만족하지만 동형이 아닌 가산 그래프가 있다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

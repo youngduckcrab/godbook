@@ -11,17 +11,17 @@ requires: [formula-with-parameters, theory-and-elementary-equivalence, first-ord
 proof: full
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Compactness theorem(s) 장, Compactness for types 절, Fact fact_compattezzatipi 와 증명, compactness.tex:85–109; Compactness via ultraproducts 절, Corollary compattezza2, compactness.tex:55–61"
+    loc: "Compactness theorem(s) 장, Compactness for types 절, Fact fact_compattezzatipi 와 증명, compactness.tex:85–113, Compactness Theorem for types, compactness.tex:135–153; Compactness via ultraproducts 절, Corollary compattezza2, compactness.tex:55–61"
     checked: original
-    note: "출처의 Fact(99–101행)는 'Every finitely consistent type p(x) ⊆ L is consistent' 이고, 여기서 type 은 논리식의 집합, consistent 는 어떤 구조의 원소의 열이 모두 만족시킨다는 것이다. 증명(103–109행)은 언어에 x 와 길이가 같은 새 상수 기호의 열 c 를 더해 p(c)에 콤팩트성 정리를 쓰고 축소한다. 이 항목의 (3)과 (4)는 이론 T 를 함께 둔 꼴이고, 모형의 정의역을 가산으로 잡을 수 있다는 것을 더했다. 더할 상수로 매개 상수를 쓰고, 언어가 상수 기호를 모두 쓰고 있는 경우까지 다루려고 기호를 옮기는 (1)을 먼저 두었다. Corollary compattezza2(55–57행)는 귀결의 유한한 꼴이고 (2)의 둘째 문장, (5)와 이어진다."
+    note: "출처의 Fact(99–101행)는 'Every finitely consistent type p(x) ⊆ L is consistent' 이고, 여기서 type 은 논리식의 집합, consistent 는 어떤 구조의 원소의 열이 모두 만족시킨다는 것이다. 증명(103–109행)은 언어에 x 와 길이가 같은 새 상수 기호의 열 c 를 더해 p(c)에 콤팩트성 정리를 쓰고 축소한다. 이 항목의 (3)과 (4)는 이론 T 를 함께 둔 꼴이고, 모형의 정의역을 가산으로 잡을 수 있다는 것을 더했다. 더할 상수로 매개 상수를 쓰고, 언어가 상수 기호를 모두 쓰고 있는 경우까지 다루려고 기호를 옮기는 (1)을 먼저 두었다. Corollary compattezza2(55–57행)는 귀결의 유한한 꼴이고 (2)의 둘째 문장, (5)와 이어진다. 111–113행은 유한 부분집합마다 같은 모형 M 안에서 만족시킬 수 있다는 것을 'finitely consistent in M' 이라 부르고, 135–153행의 정리는 그런 집합이 M 을 초등적으로 품는 구조에서 만족된다고 적는다. 반례 '유한 부분집합은 모두 만족시킬 수 있지만 그 모형 안에서는 전체를 만족시킬 수 없는 집합'이 그 구별을 다룬다."
   - ref: mathlib4-model-theory
     loc: "isSatisfiable_of_isSatisfiable_onTheory, isSatisfiable_onTheory_iff, Satisfiability.lean:83–92; LHom.realize_onSentence, LHom.onTheory_model, Semantics.lean:696–698, 745–748"
     checked: original
     note: "출처의 isSatisfiable_onTheory_iff 는 언어 사이의 단사인 옮기기 φ : L →ᴸ L' 에서 이론 T 가 만족가능한 것과 옮긴 이론이 만족가능한 것이 같다는 것이다. 이 항목의 (1)의 (iii)과 같은 내용이다. 증명은 한 방향에서 φ 를 따라 구조를 당기고, 다른 방향에서 φ 의 상 밖의 기호에 기본값을 준다. realize_onSentence 와 onTheory_model 은 옮긴 문장과 이론의 참이 당긴 구조에서의 참과 같다는 것이고 (1)의 (ii)에 대응한다."
   - ref: open-logic-project-text
-    loc: "The Compactness Theorem 절, Definition, Theorem thm:compactness, 산술의 표준 모형에 관한 연습문제, content/first-order-logic/completeness/compactness.tex:29–42, 155–166"
+    loc: "The Compactness Theorem 절, Definition, Theorem thm:compactness, 산술의 표준 모형에 관한 연습문제, content/first-order-logic/completeness/compactness.tex:29–42, 123–153, 156–167; Non-standard Models of Arithmetic 절, Theorem thm:non-std 의 증명, content/model-theory/basics/nonstandard-arithmetic.tex:39–64"
     checked: original
-    note: "출처의 정의(29–31행)는 논리식의 집합 Γ 의 유한 부분집합이 모두 만족가능할 때 finitely satisfiable 이라 하고, 정리(33–42행)는 문장의 집합에 대해 귀결의 꼴과 만족가능의 꼴을 함께 적는다. 이 항목의 (2)는 그 정리를 매개 상수가 나오는 어휘에서 적은 것이다. 출처의 연습문제는 산술의 표준 모형에서 모든 n 에 대한 'n 의 숫자항 < x' 를 만족시키는 원소가 없지만, 참인 문장이 같으면서 그런 원소를 갖는 구조가 있음을 콤팩트성 정리로 보이라고 한다. 예시 '얼마든지 큰 원소를 찾는 조건'과 반례 '유한 부분집합은 모두 만족시킬 수 있지만 그 모형 안에서는 전체를 만족시킬 수 없는 집합'이 같은 대상을 다룬다."
+    note: "출처의 정의(29–31행)는 논리식의 집합 Γ 의 유한 부분집합이 모두 만족가능할 때 finitely satisfiable 이라 하고, 정리(33–42행)는 문장의 집합에 대해 귀결의 꼴과 만족가능의 꼴을 함께 적는다. 이 항목의 (2)는 그 정리를 매개 상수가 나오는 어휘에서 적은 것이다. 출처의 연습문제는 산술의 표준 모형에서 모든 n 에 대한 'n 의 숫자항 < x' 를 만족시키는 원소가 없지만, 참인 문장이 같으면서 그런 원소를 갖는 구조가 있음을 콤팩트성 정리로 보이라고 한다. 예시 '얼마든지 큰 원소를 찾는 조건'과 반례 '유한 부분집합은 모두 만족시킬 수 있지만 그 모형 안에서는 전체를 만족시킬 수 없는 집합'이 같은 대상을 다룬다. 123–153행의 예는 유리수의 이론에 모든 k 에 대한 '0 < c, c × k < 1' 을 더해 무한소를 얻는 것으로 같은 발상이다. nonstandard-arithmetic.tex:39–64 는 참인 산술에 모든 n 에 대한 'n 의 숫자항 < c' 를 더해 가산 모형을 얻는다. 예시 '얼마든지 큰 원소를 찾는 조건'과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

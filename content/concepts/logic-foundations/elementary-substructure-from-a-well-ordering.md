@@ -11,11 +11,11 @@ requires: [tarski-vaught-test, elementary-substructure, substructure, formula-wi
 proof: full
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Theories and elementarity 장, Downward Löwenheim-Skolem 절, Theorem thm_lowenheimskolemallingiu 와 증명, elementarity.tex:1113–1157, 연습문제 ex_elem_sub_of_omega1, elementarity.tex:1201–1205"
+    loc: "Theories and elementarity 장, Downward Löwenheim-Skolem 절, Theorem thm_lowenheimskolemallingiu 와 증명, elementarity.tex:1113–1157, 둘째 증명, elementarity.tex:1177–1188, 연습문제 ex_elem_sub_of_omega1, elementarity.tex:1202–1205"
     checked: original
-    note: "출처의 정리는 아무 무한 구조 N 과 부분집합 A 에 대하여 크기가 |L(A)| 이하인 초등 부분구조가 A 를 품는다는 것이다. 증명은 단계마다 해를 갖는 논리식마다 해를 하나씩 고르고('For every k pick a_k') 그 합집합에 타르스키–보트 판정을 쓴다. 이 항목은 정의역에 정렬 순서가 주어진 구조에서만, 가산인 부분집합에 대해서만 진술하고, 고르는 대신 가장 작은 해를 쓴다. 단계마다 더해 가는 합집합 대신 새 함수 기호를 더한 언어에서 생성하는 부분구조를 쓴다. 연습문제 ex_elem_sub_of_omega1 은 첫 비가산 순서수의 순서에 가산인 초등 부분구조가 있음을 묻는다. 예시 '가산이 아닌 정렬집합의 가산 초등 부분구조'가 그와 닮은 대상을 다룬다."
+    note: "출처의 정리는 아무 무한 구조 N 과 부분집합 A 에 대하여 크기가 |L(A)| 이하인 초등 부분구조가 A 를 품는다는 것이다. 증명은 단계마다 해를 갖는 논리식마다 해를 하나씩 고르고('For every k pick a_k') 그 합집합에 타르스키–보트 판정을 쓴다. 이 항목은 정의역에 정렬 순서가 주어진 구조에서만, 가산인 부분집합에 대해서만 진술하고, 고르는 대신 가장 작은 해를 쓴다. 단계마다 더해 가는 합집합 대신 새 함수 기호를 더한 언어에서 생성하는 부분구조를 쓴다. 연습문제 ex_elem_sub_of_omega1 은 첫 비가산 순서수의 순서에 가산인 초등 부분구조가 있음을 묻는다. 예시 '가산이 아닌 정렬집합의 가산 초등 부분구조'가 그와 닮은 대상을 다룬다. 둘째 증명(1177–1188행)은 원소를 한 단계에 하나씩 더하도록 논리식을 늘어놓는다."
   - ref: mathlib4-model-theory
-    loc: "skolem₁, skolem₁Structure, skolem₁_reduct_isElementary, exists_elementarySubstructure_card_eq, Skolem.lean:40–90, 117–"
+    loc: "skolem₁, skolem₁Structure, skolem₁_reduct_isElementary, exists_elementarySubstructure_card_eq, Skolem.lean:41–45, 73–77, 81–90, 121–156"
     checked: original
     note: "출처는 (n + 1)개의 변수를 갖는 논리식마다 n자리 함수 기호를 더한 언어를 만들고, 해를 고르는 함수(Classical.epsilon)로 해석한 다음, 그 언어의 부분구조가 본디 언어에서 초등 부분구조임을 타르스키–보트 판정으로 보인다. 이 항목의 증명과 같은 틀이고, 이 항목은 해석을 정렬 순서의 최소 원소로 정한다."
 status: reviewed

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 유리수의 순서와 실수의 순서가 초등 동치라는 것을 적는다. (3)과 (4)에서 이것을 쓴다. (3)은 두 순서가 초등 동치라는 것보다 강한 진술이다."
   - ref: zambella-creche-model-theory
-    loc: "Some relational structures 장, Dense linear orders 절, 조밀한 순서의 정의, relational.tex:35–40, Corollary corol_DLO_QE 와 그 증명, relational.tex:161–170, 연습문제, relational.tex:181–183; Theories and elementarity 장, Embeddings and isomorphisms 절, 연습문제, elementarity.tex:778–780"
+    loc: "Some relational structures 장, Dense linear orders 절, 조밀한 순서의 정의, relational.tex:35–40, Corollary corol_DLO_QE 와 그 증명, relational.tex:161–170, 연습문제, relational.tex:181–183; Theories and elementarity 장, Embeddings and isomorphisms 절, Example expl_ordini_elem, elementarity.tex:710–721, 연습문제, elementarity.tex:778–780"
     checked: original
-    note: "출처는 조밀한 순서의 정의에 비교 가능한 두 원소가 있다는 조건 nt 를 넣는다. 이 항목에서는 원소가 둘 이상이라는 문장으로 따로 적고, (5)에서 원소가 하나인 경우를 본다. Corollary corol_DLO_QE 는 T_dlo 의 가산인 모형 사이의 부분 동형사상이 모든 논리식의 참을 지킨다는 것이다. 증명은 가산인 초등 부분구조로 옮겨 가는 말로 적혀 있다. 두 모형 사이의 항등함수의 제한에 쓴 꼴이 (3)이고, 이 항목은 왔다 갔다 하기 조건에서 직접 얻는다. relational.tex:181–183 의 연습문제는 유리수의 순서가 실수의 순서의 초등 부분구조임을 보이라고 한다((3)의 끝 문장). elementarity.tex:778–780 의 연습문제는 0 을 뺀 실수의 순서가 실수의 순서의 초등 부분구조이고 동형은 아님을 보이라고 한다. 예시 '이어 붙인 자리에 틈이 있어도 초등 동치인 순서'가 같은 대상이다."
+    note: "출처는 조밀한 순서의 정의에 비교 가능한 두 원소가 있다는 조건 nt 를 넣는다. 이 항목에서는 원소가 둘 이상이라는 문장으로 따로 적고, (5)에서 원소가 하나인 경우를 본다. Corollary corol_DLO_QE 는 T_dlo 의 가산인 모형 사이의 부분 동형사상이 모든 논리식의 참을 지킨다는 것이다. 증명은 가산인 초등 부분구조로 옮겨 가는 말로 적혀 있다. 두 모형 사이의 항등함수의 제한에 쓴 꼴이 (3)이고, 이 항목은 왔다 갔다 하기 조건에서 직접 얻는다. relational.tex:181–183 의 연습문제는 유리수의 순서가 실수의 순서의 초등 부분구조임을 보이라고 한다((3)의 끝 문장). elementarity.tex:778–780 의 연습문제는 0 을 뺀 실수의 순서가 실수의 순서의 초등 부분구조이고 동형은 아님을 보이라고 한다. 예시 '이어 붙인 자리에 틈이 있어도 초등 동치인 순서'가 같은 대상이다. Example expl_ordini_elem 은 실수의 구간 [0, 1] 과 [0, 2] 가 초등 동치이지만 앞의 것이 초등 부분구조는 아니고, (0, 1) 은 (0, 2) 의 초등 부분구조라고 적는다. 뒤의 것은 (3)의 한 경우이고, 앞의 것은 끝점이 있어 (3)을 쓸 수 없는 경우로 반례 '끝점 없는 조밀 순서 안에 있는 부분집합으로서 초등 부분구조가 아닌 것'과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

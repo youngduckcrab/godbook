@@ -10,9 +10,9 @@ summary: 자유변수가 처음 n 개의 변수 가운데 있는 논리식 A 와
 requires: [first-order-language, term-and-first-order-formula, recursion-on-terms-and-formulas, unique-readability-of-first-order-formulas, free-variables-and-sentences, substitution-of-closed-terms, structure-for-a-language, satisfaction-in-a-structure, satisfaction-depends-on-free-variables, substitution-lemma, reduct-and-expansion-of-structures, isomorphic-structures, sentences-about-size, string-of-symbols, number-of-functions, recursion-theorem, mathematical-induction, finite-set, function-composition]
 sources:
   - ref: open-logic-project-text
-    loc: "Expressing Relations in a Structure 절, Definition(v_1, …, v_n 만 자유롭게 나오는 논리식이 관계를 표현한다), content/first-order-logic/models-theories/expressing-relations.tex:14–53"
+    loc: "Expressing Relations in a Structure 절, Definition(v_1, …, v_n 만 자유롭게 나오는 논리식이 관계를 표현한다), content/first-order-logic/models-theories/expressing-relations.tex:14–67; Substitution 절, 자유로운 대입이 필요한 까닭, content/first-order-logic/syntax-and-semantics/substitution.tex:96–114"
     checked: original
-    note: "출처의 정의(42–53행)는 v_1, …, v_n 만 자유롭게 나오는 논리식 A(v_1, …, v_n)이 관계 R ⊆ |M|^n 을 표현한다는 것을, s(v_i) = a_i 인 모든 할당 s 에서 R a_1 … a_n 인 것과 M, s ⊨ A 인 것이 같다는 조건으로 정한다. 이 항목의 𝔐 ⊨ A[a⃗]는 그 오른쪽 조건을 기호로 쓴 것이고, 관계 R 에 이름을 붙이지 않는다. 출처 30–33행은 a, b 가 언어의 기호가 아니라 정의역의 원소이므로 논리식 안에 그대로 쓸 수 없다고 적는다. 직관의 첫 문단이 같은 점을 말한다. 예시 '산술의 표준 모형에서 짝수'와 같은 종류의 예로 출처 55–67행이 산술의 표준 모형에서 ≤, 다음 수, < 를 표현하는 논리식을 든다."
+    note: "출처의 정의(42–53행)는 v_1, …, v_n 만 자유롭게 나오는 논리식 A(v_1, …, v_n)이 관계 R ⊆ |M|^n 을 표현한다는 것을, s(v_i) = a_i 인 모든 할당 s 에서 R a_1 … a_n 인 것과 M, s ⊨ A 인 것이 같다는 조건으로 정한다. 이 항목의 𝔐 ⊨ A[a⃗]는 그 오른쪽 조건을 기호로 쓴 것이고, 관계 R 에 이름을 붙이지 않는다. 출처 30–33행은 a, b 가 언어의 기호가 아니라 정의역의 원소이므로 논리식 안에 그대로 쓸 수 없다고 적는다. 직관의 첫 문단이 같은 점을 말한다. 예시 '산술의 표준 모형에서 짝수'와 같은 종류의 예로 출처 55–67행이 산술의 표준 모형에서 ≤, 다음 수, < 를 표현하는 논리식을 든다. 반례 '자유변수의 이름만 바꾸면 만족이 달라지는 논리식'은 substitution.tex:100–114 와 같은 대상이다. 출처는 ∃y x < y 의 x 에 y 를 그대로 넣으면 ∃y y < y 가 되어 변수가 'captured' 된다고 적는다."
   - ref: zambella-creche-model-theory
     loc: "Preliminaries and notation 장, Formulas 절, 변수를 밝힌 논리식과 Definition of truth, Definition partitioned formula, preliminaries.tex:294–342; Yet more notation 절, 닫기와 유한 연언, preliminaries.tex:371–378"
     checked: original

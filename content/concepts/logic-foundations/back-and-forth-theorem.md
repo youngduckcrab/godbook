@@ -11,17 +11,17 @@ requires: [partial-isomorphism, elementary-substructure, formula-with-parameters
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Partial Isomorphisms 절, Theorem thm:p-isom1 과 그 증명, 연습문제, Theorem thm:p-isom2 와 그 증명, Remark, content/model-theory/basics/partial-iso.tex:52–107"
+    loc: "Partial Isomorphisms 절, Theorem thm:p-isom1 과 그 증명, 연습문제, Theorem thm:p-isom2 와 그 증명, Remark, content/model-theory/basics/partial-iso.tex:52–107; Dense Linear Orders 절, 정리 뒤의 Remark, content/model-theory/basics/dlo.tex:69–84"
     checked: original
-    note: "Theorem thm:p-isom1(52–78행)이 (3), Theorem thm:p-isom2(85–100행)가 (1)이다. 출처는 정의역을 {a_0, a_1, …}, {b_0, b_1, …} 로 늘어놓고 'find a p_{n+1} ∈ I' 라고만 적는다. 이 항목은 유한 부분 동형사상 전체를 번호로 늘어놓아 조건에 맞는 것 가운데 번호가 가장 작은 것을 쓰고 재귀 정리로 열을 정한다. 합집합이 동형사상임을 자세히 보이는 것은 출처의 연습문제(80–83행)이다. thm:p-isom2 는 함수 기호와 상수가 없는 언어에서 진술하고, 102–107행의 Remark 는 함수 기호가 있어도 생성하는 부분구조 사이의 동형사상을 생각하면 결과가 성립한다고 적는다. 이 항목의 (1)은 처음부터 원자 논리식으로 부분 동형사상을 정해 아무 어휘에서나 진술한다. 출처의 귀납은 부분 동형사상이 a_i 를 b_i 로 보내고 두 할당이 x_i 에서 a_i, b_i 를 값으로 가질 때를 말하고, 이 항목은 자유변수에서만 그럴 것을 요구한다."
+    note: "Theorem thm:p-isom1(52–78행)이 (3), Theorem thm:p-isom2(85–100행)가 (1)이다. 출처는 정의역을 {a_0, a_1, …}, {b_0, b_1, …} 로 늘어놓고 'find a p_{n+1} ∈ I' 라고만 적는다. 이 항목은 유한 부분 동형사상 전체를 번호로 늘어놓아 조건에 맞는 것 가운데 번호가 가장 작은 것을 쓰고 재귀 정리로 열을 정한다. 합집합이 동형사상임을 자세히 보이는 것은 출처의 연습문제(80–83행)이다. thm:p-isom2 는 함수 기호와 상수가 없는 언어에서 진술하고, 102–107행의 Remark 는 함수 기호가 있어도 생성하는 부분구조 사이의 동형사상을 생각하면 결과가 성립한다고 적는다. 이 항목의 (1)은 처음부터 원자 논리식으로 부분 동형사상을 정해 아무 어휘에서나 진술한다. 출처의 귀납은 부분 동형사상이 a_i 를 b_i 로 보내고 두 할당이 x_i 에서 a_i, b_i 를 값으로 가질 때를 말하고, 이 항목은 자유변수에서만 그럴 것을 요구한다. dlo.tex:81–83 은 실수의 순서와 유리수의 순서가 partially isomorphic 임을 같은 논법으로 보일 수 있다고 적는다. 두 순서는 크기가 달라 동형이 아니므로, 반례 '왔다 갔다 하기 조건을 만족하지만 동형이 아닌 두 구조'와 같은 발상이다."
   - ref: zambella-creche-model-theory
     loc: "Some relational structures 장, Dense linear orders 절, Corollary coroll_ordinericco 와 Theorem thm_zigzagcantor 의 증명, relational.tex:85–136"
     checked: original
     note: "출처는 조밀한 전순서에 관한 정리의 증명으로 이 논법을 적고, 그 증명이 순서를 전혀 언급하지 않으며 넓히는 보조정리가 있는 다른 곳에서도 쓸 수 있다고 한다(116–119행). 한 단계를 앞으로 반 단계와 뒤로 반 단계로 나누는 것(130–135행)은 이 항목의 홀수 번째와 짝수 번째 단계이다. Corollary coroll_ordinericco(85–102행)는 앞으로만 가서 매장을 얻는 (4)의 꼴이고, 거기서는 정의역 쪽만 가산이라고 가정한다. 이 항목의 (4)는 두 정의역의 번호를 모두 가정하고 단계마다 번호가 가장 작은 것을 쓴다."
   - ref: cameron-random-graph
-    loc: "1.1 Introduction, Fact 2 의 증명, p. 2, 1.4 Graph-theoretic properties, Proposition 6 의 증명, p. 6"
+    loc: "1.1 Introduction, Fact 2 의 증명, p. 2, 1.4 Graph-theoretic properties, Proposition 6 의 증명, p. 6, 1.5 Homogeneity and categoricity, Proposition 9 의 증명, p. 7"
     checked: original
-    note: "출처는 무작위 그래프에 대해 두 그래프의 꼭짓점을 번호로 늘어놓고 번갈아 넓히며, 'To avoid the use of the Axiom of Choice' 라고 하고 조건에 맞는 꼭짓점 가운데 번호가 가장 작은 것을 고른다. 이 항목의 증명도 가장 작은 번호를 쓴다. 매장을 만들 때는 앞으로만 간다('go forth')고 적는다. (4)가 그것이다. p. 2 는 이 방법이 자주 칸토어의 것으로 여겨지지만, Plotkin 이 보였듯이 칸토어가 쓴 것이 아니라 Huntington 이 찾고 Hausdorff 가 널리 알렸다고 적는다."
+    note: "출처는 무작위 그래프에 대해 두 그래프의 꼭짓점을 번호로 늘어놓고 번갈아 넓히며, 'To avoid the use of the Axiom of Choice' 라고 하고 조건에 맞는 꼭짓점 가운데 번호가 가장 작은 것을 고른다. 이 항목의 증명도 가장 작은 번호를 쓴다. 매장을 만들 때는 앞으로만 간다('go forth')고 적는다. (4)가 그것이다. p. 2 는 이 방법이 자주 칸토어의 것으로 여겨지지만, Plotkin 이 보였듯이 칸토어가 쓴 것이 아니라 Huntington 이 찾고 Hausdorff 가 널리 알렸다고 적는다. Proposition 9 의 증명은 이 방법을 유한 부분구조 사이의 아무 동형사상에서나 시작할 수 있다는 것으로 자기동형사상을 얻는다. (5)와 같은 발상이다."
   - ref: mathlib4-model-theory
     loc: "embedding_from_cg, equiv_between_cg, PartialEquiv.lean:476–534"
     checked: original

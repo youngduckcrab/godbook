@@ -11,17 +11,17 @@ requires: [theory-and-elementary-equivalence, first-order-language, free-variabl
 proof: full
 sources:
   - ref: mathlib4-model-theory
-    loc: "IsComplete, models_not_iff, eq_complete_theory, isComplete_iff_models_elementarily_equivalent, Satisfiability.lean:383–440"
+    loc: "IsComplete, models_not_iff, eq_complete_theory, isComplete_iff_models_elementarily_equivalent, Satisfiability.lean:383–440; Cardinal.Categorical.isComplete, empty_infinite_Theory_isComplete, Satisfiability.lean:506–523, 528–533"
     checked: original
-    note: "출처의 IsComplete(383–385행)는 만족가능하다는 것과, 모든 문장에서 그 문장이나 그 부정을 귀결로 갖는다는 것을 합쳐 정의한다. 이 항목의 '모든 문장을 가른다'는 뒤의 조건만이고, 만족가능하다는 것은 진술마다 따로 가정한다. eq_complete_theory(409–420행)는 그런 이론의 귀결 전체가 어느 모형의 이론과도 같다는 것이고 (2)의 (다)와 끝 문장에 대응한다. isComplete_iff_models_elementarily_equivalent(422–440행)는 (2)의 (가)와 (나)의 동치이다."
+    note: "출처의 IsComplete(383–385행)는 만족가능하다는 것과, 모든 문장에서 그 문장이나 그 부정을 귀결로 갖는다는 것을 합쳐 정의한다. 이 항목의 '모든 문장을 가른다'는 뒤의 조건만이고, 만족가능하다는 것은 진술마다 따로 가정한다. eq_complete_theory(409–420행)는 그런 이론의 귀결 전체가 어느 모형의 이론과도 같다는 것이고 (2)의 (다)와 끝 문장에 대응한다. isComplete_iff_models_elementarily_equivalent(422–440행)는 (2)의 (가)와 (나)의 동치이다. Categorical.isComplete(506–523행)는 두 모형을 뢰벤하임–스콜렘 정리로 같은 크기의 모형으로 옮겨 견준다. (3)과 이어진다. 예시 '비논리 기호가 없는 언어에서 무한을 말하는 이론'은 empty_infinite_Theory_isComplete(528–533행)와 같은 대상이다."
   - ref: open-logic-project-text
-    loc: "The Theory of a Structure 절, Proposition prop:complete, content/model-theory/basics/theory-of-m.tex:29–49"
+    loc: "The Theory of a Structure 절, Th(M)이 완전하다는 Proposition 과 증명, Proposition prop:equiv 와 증명, content/model-theory/basics/theory-of-m.tex:29–49; Non-standard Models of Arithmetic 절, Theorem thm:non-std 와 증명, content/model-theory/basics/nonstandard-arithmetic.tex:35–64"
     checked: original
-    note: "출처는 구조의 이론 Th(M)이 완전하다는 것을, 문장 A 마다 M ⊨ A 이거나 M ⊨ ¬A 라는 것에서 얻는다. (5)와 같은 내용이다."
+    note: "출처는 구조의 이론 Th(M)이 완전하다는 것을, 문장 A 마다 M ⊨ A 이거나 M ⊨ ¬A 라는 것에서 얻는다. (5)와 같은 내용이다. 반례 '모든 문장을 가르지만 가산 무한 모형이 모두 동형은 아닌 이론'은 nonstandard-arithmetic.tex 의 정리와 같은 대상이다. 출처는 참인 산술에 표준 모형과 동형이 아닌 가산 모형이 있음을 보인다."
   - ref: zambella-creche-model-theory
-    loc: "Theories and elementarity 장, Completeness 절, Proposition fattoconsistenzasensolato, 연습문제, elementarity.tex:906–943, 1012–1022"
+    loc: "Theories and elementarity 장, Completeness 절, Proposition fattoconsistenzasensolato, 연습문제, elementarity.tex:906–943, 1012–1025; Logical consequences 절, Example Tg, elementarity.tex:71–92, 무한집합의 이론의 예, elementarity.tex:169–171"
     checked: original
-    note: "출처는 이론 T 의 논리적 귀결 전체가 maximally consistent 일 때 T 를 complete 라 정의하고(912행), 이것이 T 가 consistent 이면서 다음 가운데 하나를 만족하는 것과 각각 동치라고 적는다(934–943행). 모든 M ⊨ T 에서 T ⊢ Th(M)이다. 모든 문장 φ 에서 T ⊢ φ 이거나 T ⊢ ¬φ 이다. T 의 두 모형 M, N 은 늘 M ≡ N 이다. 증명은 독자에게 맡긴다(932행). 이 항목의 (2)가 그 동치 가운데 세 가지를 담는다. 1012–1017행의 연습문제는 complete 인 것이, 모든 문장 φ 에서 T ⊢ φ 와 T ⊢ ¬φ 가운데 하나만 성립하는 것과 동치임을 보이라고 한다((2)의 끝 문장과 확인 질문 '(2)의 끝 문장에서 $T$가 만족가능하다는 가정을 빼면 무엇이 달라지는가?'가 이것과 이어진다). 출처의 ⊢ 는 모든 모형에서의 귀결을 뜻한다."
+    note: "출처는 이론 T 의 논리적 귀결 전체가 maximally consistent 일 때 T 를 complete 라 정의하고(912행), 이것이 T 가 consistent 이면서 다음 가운데 하나를 만족하는 것과 각각 동치라고 적는다(934–943행). 모든 M ⊨ T 에서 T ⊢ Th(M)이다. 모든 문장 φ 에서 T ⊢ φ 이거나 T ⊢ ¬φ 이다. T 의 두 모형 M, N 은 늘 M ≡ N 이다. 증명은 독자에게 맡긴다(932행). 이 항목의 (2)가 그 동치 가운데 세 가지를 담는다. 1012–1017행의 연습문제는 complete 인 것이, 모든 문장 φ 에서 T ⊢ φ 와 T ⊢ ¬φ 가운데 하나만 성립하는 것과 동치임을 보이라고 한다((2)의 끝 문장과 확인 질문 '(2)의 끝 문장에서 $T$가 만족가능하다는 가정을 빼면 무엇이 달라지는가?'가 이것과 이어진다). 출처의 ⊢ 는 모든 모형에서의 귀결을 뜻한다. Example Tg 는 군의 이론이 교환법칙을 결정하지 못한다('does not decide')는 것을 가환군과 가환이 아닌 군으로 보인다. 확인 질문 '$T = \\emptyset$은 모든 문장을 가르는가?'와 같은 발상이다. 169–171행은 기호가 없는 언어에서 무한집합의 이론을 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

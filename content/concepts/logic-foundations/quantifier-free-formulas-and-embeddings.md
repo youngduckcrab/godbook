@@ -11,13 +11,13 @@ requires: [substructure, formula-with-parameters, first-order-language, term-and
 proof: full
 sources:
   - ref: zambella-creche-model-theory
-    loc: "Theories and elementarity 장, Embeddings and isomorphisms 절, 매장과 양화사 없는 논리식, elementarity.tex:650–667, 존재 논리식의 연습문제 dlorlkurb, elementarity.tex:754–762; Types and morphisms 장, Morphisms 절, Remark rem_extension_homo, Proposition presesis, Proposition presuniv, types.tex:545–558, 617–641"
+    loc: "Theories and elementarity 장, Embeddings and isomorphisms 절, 매장과 양화사 없는 논리식, elementarity.tex:650–667, 존재 논리식의 연습문제 dlorlkurb, elementarity.tex:754–762; Types and morphisms 장, Morphisms 절, Remark rem_extension_homo, Proposition presesis, Proposition presuniv, types.tex:538–558, 617–641"
     checked: original
-    note: "출처 658–660행은 매장 h 와 양화사 없는 φ 에서 M ⊨ φ(a) 와 N ⊨ φ(ha) 가 같다는 것을 항의 값(656행)과 원자 논리식(652행)에서 귀납으로 얻고, 667행은 이것을 'the truth of quantifier-free formulas is preserved under sub- and superstructure' 라고 적는다. 이 항목의 (2)와 같은 길이다. 연습문제 dlorlkurb 는 존재 논리식이 매장을 따라 위로 간다는 것이고((4)의 (ii)), 이 항목은 증명을 싣는다. Proposition presesis 와 presuniv 는 정해진 논리식의 집합을 지키는 함수가 앞에 존재 양화사, 전칭 양화사를 붙인 것도 지키는 조건을 말한다. Remark rem_extension_homo 는 원자 논리식을 양쪽으로 지키는 부분함수가 생성하는 부분구조 사이의 동형사상으로 하나뿐인 방식으로 넓어지고 그 값이 k(t(a)) = t(ha) 라고 적는다. 이 항목의 (5)는 유한 개의 원소의 열에 대한 그 진술이고, 값이 잘 정해진다는 것까지 증명한다."
+    note: "출처 658–660행은 매장 h 와 양화사 없는 φ 에서 M ⊨ φ(a) 와 N ⊨ φ(ha) 가 같다는 것을 항의 값(656행)과 원자 논리식(652행)에서 귀납으로 얻고, 667행은 이것을 'the truth of quantifier-free formulas is preserved under sub- and superstructure' 라고 적는다. 이 항목의 (2)와 같은 길이다. 연습문제 dlorlkurb 는 존재 논리식이 매장을 따라 위로 간다는 것이고((4)의 (ii)), 이 항목은 증명을 싣는다. Proposition presesis 와 presuniv 는 정해진 논리식의 집합을 지키는 함수가 앞에 존재 양화사, 전칭 양화사를 붙인 것도 지키는 조건을 말한다. Remark rem_extension_homo 는 원자 논리식을 양쪽으로 지키는 부분함수가 생성하는 부분구조 사이의 동형사상으로 하나뿐인 방식으로 넓어지고 그 값이 k(t(a)) = t(ha) 라고 적는다. 이 항목의 (5)는 유한 개의 원소의 열에 대한 그 진술이고, 값이 잘 정해진다는 것까지 증명한다. types.tex:538–541 은 원자 논리식과 그 부정을 지키는 함수를 partial embedding 이라 하고, 정의역 전체에서 정의된 것은 매장이라고 적는다. (3)과 같은 내용이다."
   - ref: mathlib4-model-theory
-    loc: "IsQF, IsUniversal, IsExistential, IsQF.realize_embedding, IsUniversal.realize_embedding, IsExistential.realize_embedding, Theory.IsUniversal.models_of_embedding, Substructure.models_of_isUniversal, Complexity.lean:68–73, 327–343, 373–406, 417–426"
+    loc: "IsQF, IsUniversal, IsExistential, IsQF.realize_embedding, IsUniversal.realize_embedding, IsExistential.realize_embedding, Theory.IsUniversal.models_of_embedding, Substructure.models_of_isUniversal, Complexity.lean:68–73, 327–343, 373–406, 412–426; linearOrderTheory 의 IsUniversal 과 부분구조의 예, Order.lean:160–168"
     checked: original
-    note: "출처의 IsQF 는 양화사 없는 논리식을 ⊥, 원자 논리식, 함의로 만드는 귀납적 정의이다(출처에서는 다른 연결사가 함의와 ⊥ 로 정의된다). IsQF.realize_embedding 이 (2), IsExistential.realize_embedding 과 IsUniversal.realize_embedding 이 (4)의 (ii), (iii)에 대응한다. Theory.IsUniversal.models_of_embedding 과 Substructure.models_of_isUniversal 은 앞에 전칭 양화사만 붙은 문장으로 이루어진 이론의 모형은 부분구조로 내려간다는 것이다((4)의 (iv))."
+    note: "출처의 IsQF 는 양화사 없는 논리식을 ⊥, 원자 논리식, 함의로 만드는 귀납적 정의이다(출처에서는 다른 연결사가 함의와 ⊥ 로 정의된다). IsQF.realize_embedding 이 (2), IsExistential.realize_embedding 과 IsUniversal.realize_embedding 이 (4)의 (ii), (iii)에 대응한다. Theory.IsUniversal.models_of_embedding 과 Substructure.models_of_isUniversal 은 앞에 전칭 양화사만 붙은 문장으로 이루어진 이론의 모형은 부분구조로 내려간다는 것이다((4)의 (iv)). Order.lean:164–168 은 전순서의 이론이 그런 이론이어서 부분구조도 그 모형이라는 것을 적는다. 예시 '부분구조로 내려가는 이론'과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

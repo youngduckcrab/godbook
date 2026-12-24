@@ -10,9 +10,9 @@ summary: 두 자리 관계 기호 하나로 된 순서의 언어와 그래프의
 requires: [formula-with-parameters, theories-that-decide-every-sentence, theory-and-elementary-equivalence, first-order-language, term-and-first-order-formula, free-variables-and-sentences, structure-for-a-language, satisfaction-depends-on-free-variables, validity-and-entailment-first-order, isomorphic-structures, partial-order, order-preserving-map, properties-of-relations, power-set, finite-set, graph, graph-isomorphism, countable-graph, walk-and-path-in-a-graph, countably-infinite-set, recursion-theorem]
 sources:
   - ref: open-logic-project-text
-    loc: "Examples of First-Order Theories 절, 엄격한 전순서의 예, content/first-order-logic/models-theories/theories.tex:13–27; Dense Linear Orders 절, Definition, content/model-theory/basics/dlo.tex:12–26; Second-Order logic 절, 그래프가 이어져 있음을 말하는 문장, content/first-order-logic/beyond/second-order-logic.tex:190–198; Expressing Properties of Structures 절, 부분순서의 예, content/first-order-logic/models-theories/expressing-props-of-structures.tex:45–63; Introduction 절, content/first-order-logic/models-theories/introduction.tex:89–91"
+    loc: "Examples of First-Order Theories 절, 엄격한 전순서의 예, content/first-order-logic/models-theories/theories.tex:13–27; Dense Linear Orders 절, Definition, content/model-theory/basics/dlo.tex:12–26; Second-Order logic 절, 그래프가 이어져 있음을 말하는 문장, content/first-order-logic/beyond/second-order-logic.tex:190–198; Expressing Properties of Structures 절, 부분순서의 예, content/first-order-logic/models-theories/expressing-props-of-structures.tex:45–63; Introduction 절, content/first-order-logic/models-theories/introduction.tex:89–91; Expressing Relations in a Structure 절, 자연수의 순서에 관한 연습문제, content/first-order-logic/models-theories/expressing-relations.tex:101–119"
     checked: original
-    note: "출처 theories.tex:13–27 은 언어 L_< 에서 엄격한 전순서의 이론을 비반사, 비교 가능, 추이의 세 문장으로 적고, 엄격한 전순서는 모두 이 공리계의 모형이며 거꾸로도 그렇다고 적는다. 이 항목의 T_lin 과 (1)이 그것이다. dlo.tex 의 정의(12–26행)는 끝점 없는 조밀한 전순서의 이론의 처음 세 문장으로 같은 조건을 두는데, 추이성은 x<y → (y<z → x<z) 꼴로 적는다. second-order-logic.tex:190–198 은 그래프가 이어져 있다는 것을 집합에 대한 양화를 쓴 2차 문장으로 적는다. (4)의 (ii)의 δ_d 는 정해진 d 에서 걸음의 길이가 d 이하라는 것만 말한다. expressing-props-of-structures.tex:45–63 은 ≤ 를 관계 기호로 하여 부분순서의 이론을 반사, 반대칭, 추이의 세 문장으로 적는다. introduction.tex:89–91 은 순서 ≤ 와 엄격한 순서 < 가운데 하나가 있으면 다른 하나를 정의할 수 있다고 적는다. 이 항목은 < 쪽을 쓴다."
+    note: "출처 theories.tex:13–27 은 언어 L_< 에서 엄격한 전순서의 이론을 비반사, 비교 가능, 추이의 세 문장으로 적고, 엄격한 전순서는 모두 이 공리계의 모형이며 거꾸로도 그렇다고 적는다. 이 항목의 T_lin 과 (1)이 그것이다. dlo.tex 의 정의(12–26행)는 끝점 없는 조밀한 전순서의 이론의 처음 세 문장으로 같은 조건을 두는데, 추이성은 x<y → (y<z → x<z) 꼴로 적는다. second-order-logic.tex:190–198 은 그래프가 이어져 있다는 것을 집합에 대한 양화를 쓴 2차 문장으로 적는다. (4)의 (ii)의 δ_d 는 정해진 d 에서 걸음의 길이가 d 이하라는 것만 말한다. expressing-props-of-structures.tex:45–63 은 ≤ 를 관계 기호로 하여 부분순서의 이론을 반사, 반대칭, 추이의 세 문장으로 적는다. introduction.tex:89–91 은 순서 ≤ 와 엄격한 순서 < 가운데 하나가 있으면 다른 하나를 정의할 수 있다고 적는다. 이 항목은 < 쪽을 쓴다. expressing-relations.tex:101–119 의 연습문제는 자연수의 순서에서 {0}, {1}, {2} 와 모든 유한집합이 정의가능함을 보이라고 한다. (4)의 (i)의 논리식으로 말할 수 있는 것의 예이다."
   - ref: zambella-creche-model-theory
     loc: "Preliminaries and notation 장, Structures 절, Example expl_graph1, preliminaries.tex:121–125; Theories and elementarity 장, Logical consequences 절, Example expl_Tgraphs, elementarity.tex:157–165; Some relational structures 장, Dense linear orders 절과 Random graphs 절, relational.tex:21–34, 210–220"
     checked: original
@@ -21,6 +21,10 @@ sources:
     loc: "Language.graph, SimpleGraph.structure, Theory.simpleGraph, simpleGraphOfStructure, structure_simpleGraphOfStructure, Graph.lean:42–109; linearOrderTheory, Order.lean:145–162"
     checked: original
     note: "출처는 그래프의 언어(42–50행)와 그래프가 주는 구조(55–58행), 비반사와 대칭의 두 문장으로 된 이론(67–69행)을 두고, 그 이론의 모형에서 그래프를 만들며(84–89행) 두 방향이 서로 되돌린다는 것을 보인다(91–109행). (2)와 같은 내용이다. 출처의 순서의 언어는 < 대신 ≤ 를 관계 기호로 쓴다(67–75행)."
+  - ref: pikhurko-verbitsky-logical-complexity
+    loc: "1.1 Basic notions and examples, 식 (1), p. 3, 식 (4), p. 4"
+    checked: original
+    note: "출처는 두 꼭짓점의 거리가 n 이하라는 것을 말하는 논리식 ∆_n(x, y)를 사이의 꼭짓점 n − 1 개를 한꺼번에 양화하는 꼴 (1)로 적고, 거리를 반으로 나누는 재귀 (4)로 양화사의 깊이를 줄인다. (4)의 (ii)와 예시 '길이가 2 이하인 걸음의 논리식'이 같은 관계를 다루고, 이 항목은 걸음을 한 칸씩 늘리는 재귀를 쓴다. p. 3 은 꼭짓점의 집합에 대한 양화 없이는 이어져 있다는 성질을 논리식 하나로 말할 수 없다고 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

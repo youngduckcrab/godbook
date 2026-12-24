@@ -10,13 +10,13 @@ summary: 서로 다른 두 원소 사이에 늘 다른 원소가 있는 전순�
 requires: [orders-and-graphs-as-structures, partial-isomorphism, back-and-forth-theorem, formula-with-parameters, theory-and-elementary-equivalence, satisfaction-depends-on-free-variables, isomorphic-structures, partial-order, bounds-in-a-partially-ordered-set, well-ordered-set, prime-number, order-preserving-map, lexicographic-and-ordered-sum, rationals-are-dense, real-order-axioms, extension-order-on-partial-functions, finite-set, subset-of-finite-set, adding-or-removing-an-element, dense-subset, rationals-are-countable, reals-are-not-countably-infinite]
 sources:
   - ref: open-logic-project-text
-    loc: "Dense Linear Orders 절, Definition 과 Theorem thm:cantorQ 의 증명, content/model-theory/basics/dlo.tex:12–26, 42–59"
+    loc: "Dense Linear Orders 절, Definition 과 Theorem thm:cantorQ 의 증명, content/model-theory/basics/dlo.tex:12–26, 42–59, 정리 뒤의 Remark, dlo.tex:69–84"
     checked: original
-    note: "출처의 정의(12–26행)는 문장 여섯 개로, 비반사, 추이, 비교 가능, 더 큰 원소가 있음, 더 작은 원소가 있음, 조밀의 차례이다. 이 항목의 이론은 앞의 셋을 전순서의 이론으로 묶은 것이다. 42–59행은 정의역이 a_1 < … < a_n 인 부분 동형사상을 원소 하나 더 넓히는 것을 빈 사상, a_1 앞, a_n 뒤, 두 원소 사이의 네 경우로 나누어 보인다. (4)와 (5)의 (i)이다."
+    note: "출처의 정의(12–26행)는 문장 여섯 개로, 비반사, 추이, 비교 가능, 더 큰 원소가 있음, 더 작은 원소가 있음, 조밀의 차례이다. 이 항목의 이론은 앞의 셋을 전순서의 이론으로 묶은 것이다. 42–59행은 정의역이 a_1 < … < a_n 인 부분 동형사상을 원소 하나 더 넓히는 것을 빈 사상, a_1 앞, a_n 뒤, 두 원소 사이의 네 경우로 나누어 보인다. (4)와 (5)의 (i)이다. 69–84행은 유리수의 순서와 실수의 순서가 초등 동치라고 적는다. 확인 질문 '(5)의 (ii)에서 $n = 0$이면 어떤 문장이 되는가?'의 예와 같은 대상이다."
   - ref: zambella-creche-model-theory
-    loc: "Some relational structures 장, Dense linear orders 절, relational.tex:21–81, 172–175; Preservation theorems 장, Quantifier elimination by back-and-forth 절, 이산 순서의 연습문제, elimination.tex:280–294"
+    loc: "Some relational structures 장, Dense linear orders 절, relational.tex:21–81, 172–175; Preservation theorems 장, Quantifier elimination by back-and-forth 절, 이산 순서의 연습문제, elimination.tex:281–294"
     checked: original
-    note: "출처는 조밀한 순서의 정의에 비교 가능한 두 원소가 있다는 조건 nt 를 넣고(35–40행), 그래서 조밀한 순서가 무한하다고 적는다. 이 항목의 '조밀하다'에는 그 조건이 없고 (2)에서 따로 말한다. 50–55행의 유한집합 A < B 사이에 c 가 있다는 판정이 (3)이고, Lemma lem_ordinericco(64–81행)가 (4)이다. 출처의 증명은 b 보다 작은 원소와 큰 원소의 집합을 보내 그 사이의 c 를 찾으며, 이 항목도 그 길을 따른다. Exercise ex_ricco->dlo 는 거꾸로 이 보조정리의 결론이 끝점 없는 조밀 순서를 특징짓는다는 것을 묻는다. 예시 '유리수를 정수 개 이어 놓은 순서'의 끝에 나오는 사전식 순서를 준 ℚ × ℤ 는 elimination.tex 의 연습문제에서 이산 순서의 모형으로 나온다."
+    note: "출처는 조밀한 순서의 정의에 비교 가능한 두 원소가 있다는 조건 nt 를 넣고(35–40행), 그래서 조밀한 순서가 무한하다고 적는다. 이 항목의 '조밀하다'에는 그 조건이 없고 (2)에서 따로 말한다. 47행은 유리수의 순서가 그 이론의 모형이라고 적는다((6)의 (i)). 50–55행의 유한집합 A < B 사이에 c 가 있다는 판정이 (3)이고, Lemma lem_ordinericco(64–81행)가 (4)이다. 출처의 증명은 b 보다 작은 원소와 큰 원소의 집합을 보내 그 사이의 c 를 찾으며, 이 항목도 그 길을 따른다. Exercise ex_ricco->dlo 는 거꾸로 이 보조정리의 결론이 끝점 없는 조밀 순서를 특징짓는다는 것을 묻는다. 예시 '유리수를 정수 개 이어 놓은 순서'의 끝에 나오는 사전식 순서를 준 ℚ × ℤ 는 elimination.tex 의 연습문제에서 이산 순서의 모형으로 나온다."
   - ref: mathlib4-model-theory
     loc: "noTopOrderSentence, noBotOrderSentence, denselyOrderedSentence, dlo, Order.lean:170–187, exists_between_finsets, exists_orderEmbedding_insert, Order_CountableDenseLinearOrder.lean:41–100"
     checked: original
