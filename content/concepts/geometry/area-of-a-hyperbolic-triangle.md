@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 이상 꼭짓점의 각을 0 으로 정하고, 각이 α₁, …, αₙ 인 다각형의 넓이가 (n − 2)π − Σαᵢ 임을 진술한다. (4)는 그 n = 3 인 경우이다. 증명의 길도 같다. 꼭짓점 하나를 ∞ 로 옮겨 적분하고, 유한한 꼭짓점의 삼각형은 'Area(AB∞) + Area(BC∞) − Area(AC∞)' 로 적는다. 출처는 각을 변수로 하는 극좌표로 적분하고, 이 항목은 가로 좌표로 적분해 아크코사인을 얻는다. Corollary 3.2.10 은 모든 이상 삼각형의 넓이가 π 라는 것으로 (6)의 뒷부분이다."
   - ref: martelli-geometric-topology
-    loc: "6.2.1 Hyperbolic pair-of-pants, Lemma 6.2.2 의 증명과 Corollary 6.2.3, p.159; 3.3.1 Triangles, Exercise 3.3.3, p.84"
+    loc: "6.2.1 Hyperbolic pair-of-pants, Lemma 6.2.2 의 증명과 Corollary 6.2.3, p.159; 3.3.1 Triangles, Exercise 3.3.3, p.84; 2.3.2 Möbius transformations of H², Exercise 2.3.5, p.66"
     checked: original
-    note: "Corollary 6.2.3 은 이상 삼각형이 모두 등거리라는 것으로 (6)의 앞부분이다. 출처는 그 까닭으로 PSL₂(ℝ) 가 이상점의 순서 있는 세쌍 위에 추이적으로 작용한다고 적는다. 0, 1, ∞ 를 차례로 1, 0, ∞ 로 보내는 일차분수변환은 1 − z 하나이고 그 행렬식은 음수이므로, 꼭짓점의 순서까지 맞추려면 (6)의 증명처럼 ref₀ 도 써야 한다. Exercise 3.3.3 은 합이 π 보다 작고 저마다 0 이상 π/2 이하인 세 각을 갖는 삼각형이 있다는 문제이다."
+    note: "Corollary 6.2.3 은 이상 삼각형이 모두 등거리라는 것으로 (6)의 앞부분이다. 출처는 그 까닭으로 PSL₂(ℝ) 가 이상점의 순서 있는 세쌍 위에 추이적으로 작용한다고 적는다. 0, 1, ∞ 를 차례로 1, 0, ∞ 로 보내는 일차분수변환은 1 − z 하나이고 그 행렬식은 음수이므로, 꼭짓점의 순서까지 맞추려면 (6)의 증명처럼 ref₀ 도 써야 한다. Exercise 3.3.3 은 합이 π 보다 작고 저마다 0 이상 π/2 이하인 세 각을 갖는 삼각형이 있다는 문제이다. Exercise 2.3.5 는 PSL₂(ℝ) 가 순서가 양의 방향인 이상점의 세쌍 위에 추이적으로 작용한다는 것으로, 방향의 조건이 붙어 있다."
   - ref: shifrin-differential-geometry
     loc: "3.1 Holonomy and the Gauss-Bonnet Theorem, Corollary 1.7, p.83; 3.2 An Introduction to Hyperbolic Geometry, p.92"
     checked: original
@@ -25,7 +25,11 @@ sources:
   - ref: petrunin-euclidean-plane
     loc: "11 Neutral plane, C The defect, 11.12 Classroom exercise, p.87; E Curvature, p.89–90"
     checked: original
-    note: "11.12 는 삼각형을 나누면 각의 결손이 더해진다는 것이다. E 절은 그 등식이 결손과 넓이의 비례를 암시한다고 적고, 가우스가 1824년에 삼각형의 넓이가 정해진 한계를 넘지 못한다고 쓴 편지를 인용한다."
+    note: "11.12 는 삼각형을 나누면 각의 결손이 더해진다는 것이다. E 절은 그 등식이 결손과 넓이의 비례를 암시한다고 적고, 가우스가 1824년에 삼각형의 넓이가 정해진 한계를 넘지 못한다고 쓴 편지를 인용한다. 확인 질문 '변의 길이를 얼마든지 늘리면 삼각형의 쌍곡 넓이도 얼마든지 커지는가?'가 묻는 것이다. p.90 은 k·area + defect = 0 인 수 k 를 곡률이라 하며, (5)의 (i)은 k = −1 인 경우이다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "3.1. Polygons, Proposition 22, p.15"
+    checked: original
+    note: "출처는 0 이상 π/2 이하인 세 수의 합이 π 보다 작으면 그것을 각으로 갖는 쌍곡 삼각형이 등거리사상으로 옮긴 것을 빼고 하나뿐임을 그람 행렬로 증명한다. 각이 0 인 꼭짓점은 이상점이다. 세 각이 모두 0 인 경우의 유일성이 (6)의 앞부분에서 나온다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

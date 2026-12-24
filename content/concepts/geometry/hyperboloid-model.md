@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "2.1.1 Hyperboloid, Definition 2.1.1, p.45; 2.1.2 Isometries of the hyperboloid, Proposition 2.1.4, p.47; 2.1.3 Subspaces, Definition 2.1.7, Remark 2.1.8, p.47–48; 2.1.4 Reflections, p.48; 2.1.5 Lines, Proposition 2.1.12, p.48–49, Proposition 2.1.15, p.49"
+    loc: "2.1.1 Hyperboloid, Definition 2.1.1, p.45; 2.1.2 Isometries of the hyperboloid, Proposition 2.1.4, p.47; 2.1.3 Subspaces, Definition 2.1.7, Remark 2.1.8, p.47–48; 2.1.4 Reflections, p.48; 2.1.5 Lines, Proposition 2.1.12, p.48–49, Proposition 2.1.15, p.49; 2.2.3 Klein model, p.60; 2.4.3 Convex combinations, p.70"
     checked: original
-    note: "출처는 쌍곡면 모형을 쌍곡공간의 첫 정의로 삼고 로런츠 스칼라곱의 제한을 리만 계량으로 써서 거리를 정한다. Proposition 2.1.15 의 cosh d = −⟨p, q⟩ 는 그 거리에 관한 명제이고, (2)는 상반평면의 거리를 옮긴 식이다. Proposition 2.1.4 는 등거리사상 전체가 위쪽 곡면을 보존하는 O⁺(n, 1)이라는 것으로, 접공간의 틀을 옮기는 논법으로 증명한다. (5)는 같은 내용을 평면에서, 기저 셋의 상으로 선형사상을 정해 보인다. Definition 2.1.7 과 Remark 2.1.8 은 부분공간을 벡터 부분공간과의 교집합으로 정하고 만나는 조건을 적으며, (3)이 평면에서 그 내용이다. 2.1.4 의 반사는 부분공간에서는 그대로, 직교 여공간에서는 −1 배인 사상이다. Proposition 2.1.12 는 p 에서 v 방향으로 가는 직선을 cosh(t)·p + sinh(t)·v 로 적고, 예시 '허수축의 상'의 매개는 p = (0, 0, 1), v = (0, 1, 0)인 경우이다."
+    note: "출처는 쌍곡면 모형을 쌍곡공간의 첫 정의로 삼고 로런츠 스칼라곱의 제한을 리만 계량으로 써서 거리를 정한다. Proposition 2.1.15 의 cosh d = −⟨p, q⟩ 는 그 거리에 관한 명제이고, (2)는 상반평면의 거리를 옮긴 식이다. Proposition 2.1.4 는 등거리사상 전체가 위쪽 곡면을 보존하는 O⁺(n, 1)이라는 것으로, 접공간의 틀을 옮기는 논법으로 증명한다. (5)는 같은 내용을 평면에서, 기저 셋의 상으로 선형사상을 정해 보인다. Definition 2.1.7 과 Remark 2.1.8 은 부분공간을 벡터 부분공간과의 교집합으로 정하고 만나는 조건을 적으며, (3)이 평면에서 그 내용이다. 2.1.4 의 반사는 부분공간에서는 그대로, 직교 여공간에서는 −1 배인 사상이다. Proposition 2.1.12 는 p 에서 v 방향으로 가는 직선을 cosh(t)·p + sinh(t)·v 로 적고, 예시 '허수축의 상'의 매개는 p = (0, 0, 1), v = (0, 1, 0)인 경우이다. 2.2.3 은 공간꼴 벡터가 정하는 반직선과 초평면이 하나씩 짝지어진다고 적으며, (3)의 벡터와 직선의 관계이다. 2.4.3 은 쌍곡면의 점들의 일차결합을 그 크기 √(−⟨v, v⟩) 로 나누어 볼록결합을 정의한다. 확인 질문 '$x$, $y \\in \\mathcal{Q}$이면 $x + y$를 양수로 나누어 $\\mathcal{Q}$의 점으로 만들 수 있는가?'가 두 점에서 같은 계산이다."
   - ref: martelli-coxeter-polyhedra
     loc: "1.1 Hyperbolic space, p.2–3; 1.3 Half-spaces, p.3"
     checked: original

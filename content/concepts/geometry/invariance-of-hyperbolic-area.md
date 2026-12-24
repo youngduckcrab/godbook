@@ -18,6 +18,10 @@ sources:
     loc: "2.4.1 Area and curvature, Proposition 2.4.1 의 증명, p.68; 3.2.3 Polygons, Proposition 3.2.9 의 증명, p.80"
     checked: original
     note: "2.4.1 의 증명은 원판 모형에서 (2/(1 − x² − y²))² 을 적분해 넓이를 구하고, 이것이 (6)의 식이다. 3.2.9 의 증명은 다각형을 삼각형으로 나누어 넓이를 더하고, 삼각형 하나의 넓이를 이상 꼭짓점이 있는 세 삼각형의 넓이의 합과 차로 적는다. 그런 셈에 쓰는 것이 (1)과 (2)이다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.3 The Scalar Product, Exercise 3.11, p.14"
+    checked: original
+    note: "Exercise 3.11 의 1 은 측도 dµ = dxdy/y² 이 SL₂(ℝ) 의 작용에서 변하지 않음을 보이라는 문제이다. (4)에서 행렬식이 1 인 A 의 h_A 에 대한 말이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -15,17 +15,21 @@ sources:
     checked: original
     note: "출처는 평행선 공리를 뺀 공리들이 성립하는 평면이 유클리드 평면인 것과 같은 말 여섯을 (a)부터 (f)까지 적고, 그 책에서는 증명하지 않는다고 밝힌다. (1), (2), (4), (5), (6), (7)은 상반평면에서 그 여섯이 모두 성립하지 않는다는 말이고, 앞 항목들의 정리에서 나온다. 여섯이 서로 같은 말이라는 것은 이 항목이 다루지 않는다."
   - ref: petrunin-euclidean-plane
-    loc: "12 Hyperbolic plane, 12.20 Claim, p.101; 13 Geometry of the h-plane, 13.11 AAA congruence condition, p.108"
+    loc: "12 Hyperbolic plane, C Circles, 12.11 Exercise, p.97; D Axioms, 12.20 Claim, p.101; 13 Geometry of the h-plane, A The angle of parallelism, 13.5 Exercise, p.105; B Inradius of h-triangle, 13.6 Theorem, p.105; C Circles, horocycles, and equidistants, p.106–107; D Hyperbolic triangles, 13.10 Theorem, p.107–108, 13.11 AAA congruence condition, p.108; 11 Neutral plane, E Curvature, p.90"
     checked: original
-    note: "직선 밖의 점을 지나 만나지 않는 쌍곡 직선이 둘 이상이라는 것과, 세 각이 같으면 합동이라는 것이다. (1)과 (3)의 내용이다."
+    note: "직선 밖의 점을 지나 만나지 않는 쌍곡 직선이 둘 이상이라는 것과, 세 각이 같으면 합동이라는 것이다. (1)과 (3)의 내용이다. 12.11 은 (5), 13.6 은 (7), 13.10 은 (2)이고, p.107 은 직선의 등거리곡선이 유클리드 평면에서는 직선이지만 쌍곡평면에서는 다르다고 적어 (6)의 첫 문장과 닿는다. 13.5 는 변의 길이가 100 인 정삼각형의 각이 아주 작다는 문제이다. 11장 p.90 은 거리를 확대하면 곡률이 다른 평면이 된다고 적으며, (8)은 이 평면에서 자신으로 가는 그런 사상이 k = 1 일 때뿐이라는 말이다."
   - ref: papadopoulos-lobachevsky-trigonometry
-    loc: "2 Hyperbolic and spherical geometry, p.2; 3 The geometry of horospheres, p.9"
+    loc: "1 Introduction, p.2; 3 The horosphere as a model of Euclidean space, p.9"
     checked: original
     note: "출처는 로바쳅스키의 기하를 유클리드의 공리 가운데 평행선 공리만 부정으로 바꾼 것으로 설명하고, p.9 에서 닮았지만 합동이 아닌 두 삼각형이 있다고 가정하는 것이 평행선 공리를 더하는 것과 같은 말이라고 적는다. (3)이 뒤의 말과 닿아 있다."
   - ref: shifrin-differential-geometry
     loc: "3.2 An Introduction to Hyperbolic Geometry, p.95; Exercises 3.2, 3, p.97"
     checked: original
     note: "직선 밖의 점을 지나 만나지 않는 직선이 무한히 많다는 것과, 세 각이 같은 두 삼각형이 합동임을 보이라는 연습이다. (1)과 (3)이다."
+  - ref: martelli-geometric-topology
+    loc: "2.1.5 Lines, Remark 2.1.14, p.49"
+    checked: original
+    note: "출처는 직선 밖의 한 점을 지나고 그 직선과 만나지 않는 직선이 유클리드 평면에서는 하나, 구면에서는 0개, 쌍곡평면에서는 무한히 많다고 적는다. (1)이 마지막 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -13,7 +13,7 @@ sources:
   - ref: petrunin-euclidean-plane
     loc: "13 Geometry of the h-plane, C Circles, horocycles, and equidistants, p.107"
     checked: original
-    note: "출처는 원판 모형에서 단위원에 안쪽으로 접하는 원에서 접점을 뺀 것을 horocycle 이라 하고, 한 점을 지나며 중심이 쌍곡 직선을 따라 한없이 멀어지는 원들의 극한으로 볼 수 있다고 말한다. (5)가 뒤의 말을 원판의 합집합으로 증명한 것이다."
+    note: "출처는 원판 모형에서 단위원에 안쪽으로 접하는 원에서 접점을 뺀 것을 horocycle 이라 하고, 한 점을 지나며 중심이 쌍곡 직선을 따라 한없이 멀어지는 원들의 극한으로 볼 수 있다고 말한다. 같은 자리에서 등거리곡선들의 극한이기도 하다고 적는다. (5)가 뒤의 말을 원판의 합집합으로 증명한 것이다."
   - ref: martelli-geometric-topology
     loc: "2.2.7 Horospheres, Definition 2.2.6, Remark 2.2.7, p.62–63; Proposition 2.2.8, p.63–64; Corollary 2.2.9, p.64"
     checked: original
@@ -23,9 +23,13 @@ sources:
     checked: original
     note: "출처는 수평선 v = a 와 v = b 가 두 곡선에 직교하는 측지선을 따라 일정한 거리만큼 떨어져 있다고 말하고 이런 곡선을 horocycle 이라 한다. (4)의 내용이다. 연습 5 는 u축에 접하는 원들이 접점을 이상점으로 갖는 측지선들과 직교한다는 것이고, 연습 6 의 b 는 같은 점에서 접하는 두 원이 일정한 거리를 둔다는 것이다. 출처가 예 2 와 연습 6, 7 에서 다루는 측지적 곡률은 이 항목에서 쓰지 않는다."
   - ref: papadopoulos-lobachevsky-trigonometry
-    loc: "3 The geometry of horospheres, p.8–9"
+    loc: "3 The horosphere as a model of Euclidean space, p.8–9"
     checked: original
     note: "출처는 로바쳅스키가 horocycle 을 limit circle 이라 불렀다고 적는다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "1.1. Hyperbolic space, p.3"
+    checked: original
+    note: "출처는 쌍곡면 모형에서 이상점을 나타내는 벡터 v 마다 ⟨x, v⟩ 가 일정한 점 전체를 horosphere 라 하고, 이것들이 공간을 나누며 저마다 그 이상점으로 가는 모든 측지선과 직교한다고 적는다. (3)과 (4)가 평면에서 닿아 있는 내용이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

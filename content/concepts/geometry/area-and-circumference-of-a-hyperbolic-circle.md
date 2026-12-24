@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, exponential-functi
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "2.4.1 Area and curvature, Proposition 2.4.1, p.68"
+    loc: "2.4.1 Area and curvature, Proposition 2.4.1, p.68; Corollary 2.4.2 의 증명, p.69"
     checked: original
-    note: "출처는 반지름이 r 인 원판의 넓이가 4π sinh²(r/2) = 2π(cosh r − 1) 임을, 원판 모형의 중심으로 옮겨 유클리드 반지름이 tanh(r/2) 인 원판 위에서 극좌표로 적분해 보인다. (1)과 그 증명의 길이 같다."
+    note: "출처는 반지름이 r 인 원판의 넓이가 4π sinh²(r/2) = 2π(cosh r − 1) 임을, 원판 모형의 중심으로 옮겨 유클리드 반지름이 tanh(r/2) 인 원판 위에서 극좌표로 적분해 보인다. (1)과 그 증명의 길이 같다. Corollary 2.4.2 의 증명은 이 넓이를 πr² + πr⁴/12 로 시작하는 꼴로 전개해 곡률이 −1 임을 얻는다. (3)의 앞 부등식이 가리키는 차이의 가장 큰 항이 πr⁴/12 이다."
   - ref: petrunin-euclidean-plane
     loc: "13 Geometry of the h-plane, E The conformal interpretation, 13.14 Proposition, p.110–111, 13.15 Exercise, p.111"
     checked: original

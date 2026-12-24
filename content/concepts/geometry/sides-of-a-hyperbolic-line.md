@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "3 Half-planes, D Half-planes, 3.10 Proposition, 3.11 Corollary, p.26–27"
+    loc: "3 Half-planes, D Half-planes, 3.10 Proposition, 3.11 Corollary, p.26–27, 3.13 Pasch's theorem, p.27"
     checked: original
-    note: "출처는 직선의 여집합이 두 half-plane 으로 나뉘고 두 점이 같은 half-plane 에 있는 것이 두 점을 잇는 선분이 직선과 만나지 않는 것과 같다는 것을 각의 부호로 증명한다. (2)와 (3), (4)의 내용이다. 이 항목은 계수로 정한 함수의 부호를 쓴다."
+    note: "출처는 직선의 여집합이 두 half-plane 으로 나뉘고 두 점이 같은 half-plane 에 있는 것이 두 점을 잇는 선분이 직선과 만나지 않는 것과 같다는 것을 각의 부호로 증명한다. (2)와 (3), (4)의 내용이다. 이 항목은 계수로 정한 함수의 부호를 쓴다. 3.13 은 삼각형의 꼭짓점을 지나지 않는 직선이 변 둘과 만나거나 어느 변과도 만나지 않는다는 파슈의 정리이고, (3)의 (ii)를 세 변에 쓰면 나온다."
   - ref: martelli-coxeter-polyhedra
-    loc: "1.2. Subspaces, 1.3. Half-spaces, p.3"
+    loc: "1.2. Subspaces, 1.3. Half-spaces, p.3; 1.8. Gram matrix, p.6–7"
     checked: original
-    note: "출처는 쌍곡면 모형에서 ⟨v, v⟩ = 1 인 벡터 v 에 대한 {x : ⟨v, x⟩ ≤ 0} 을 half-space 라 하고, 초평면이 공간을 두 연결 성분으로 나눈다고 적는다. 정규화된 계수 n 이 v 의 구실을 하고, (7)의 짝이 두 벡터의 로런츠 곱의 구실을 한다. 출처는 부등호의 방향이 이 항목과 반대이다."
+    note: "출처는 쌍곡면 모형에서 ⟨v, v⟩ = 1 인 벡터 v 에 대한 {x : ⟨v, x⟩ ≤ 0} 을 half-space 라 하고, 초평면이 공간을 두 연결 성분으로 나눈다고 적는다. 정규화된 계수 n 이 v 의 구실을 하고, (7)의 짝이 두 벡터의 로런츠 곱의 구실을 한다. 출처는 부등호의 방향이 이 항목과 반대이다. 1.8 은 두 반공간의 벡터의 곱을, 경계가 각 α 로 만나면 −cos α 라고 적는다. (7)의 (ii)가 평면에서 그 식이다."
   - ref: martelli-geometric-topology
     loc: "3.2.1 Polyhedra, p.78"
     checked: original

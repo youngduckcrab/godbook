@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "출처는 polyhedron 을 유한 개의 닫힌 반공간의 교집합 가운데 부피가 유한하고 0 이 아닌 것으로 정의하고, 이상적인 꼭짓점도 허락한다. Exercise 1 은 가장 작은 반공간의 모임이 하나뿐이고 그 경계가 facet 을 하나씩 품는다는 것, Exercise 2 는 볼록 껍질과의 관계이다. (3)의 (i)과 (4)의 (iii)이 평면에서 닮은 내용이다."
   - ref: petrunin-euclidean-plane
-    loc: "20 Area, A Solid triangles, 20.1 Exercise, p.165–166; G Triangles, 20.19 Exercise, p.173; 20.19 의 풀이, p.195"
+    loc: "20 Area, A Solid triangles, 20.1 Exercise, p.165–166, 20.3 Exercise, p.166; G Triangles, 20.19 Exercise, p.173; 20.19 의 풀이, p.195"
     checked: original
-    note: "출처의 유클리드 평면에 관한 장이다. 순서 있는 세 점인 삼각형과, 세 변의 직선에서 나머지 꼭짓점과 같은 쪽에 있는 점과 변의 점을 모은 solid triangle 을 구별하고, 뒤의 것이 볼록하다는 것을 연습문제로 둔다. (5)의 영역이 𝔥 에서 이것에 해당한다. 20.19 의 풀이는 볼록 다각형을 한 꼭짓점에서 그은 대각선으로 잘라 solid triangle 로 나눈다고 적으며, (7)이 𝔥 에서 같은 나눔이다."
+    note: "출처의 유클리드 평면에 관한 장이다. 순서 있는 세 점인 삼각형과, 세 변의 직선에서 나머지 꼭짓점과 같은 쪽에 있는 점과 변의 점을 모은 solid triangle 을 구별하고, 뒤의 것이 볼록하다는 것을 연습문제로 둔다. (5)의 영역이 𝔥 에서 이것에 해당한다. 20.19 의 풀이는 볼록 다각형을 한 꼭짓점에서 그은 대각선으로 잘라 solid triangle 로 나눈다고 적으며, (7)이 𝔥 에서 같은 나눔이다. 20.3 은 solid triangle 의 점이 꼭짓점인 것과 그 점에서만 solid triangle 과 만나는 직선이 있는 것이 같은 말임을 보이라는 연습문제로, 집합만으로 꼭짓점을 알아낸다는 점에서 (4)와 통한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

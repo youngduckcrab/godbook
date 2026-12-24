@@ -11,17 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, mathematical-induc
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "3.2.3 Polygons, Proposition 3.2.9 와 그 증명, p.80; 그 뒤의 문단과 Corollary 3.2.10, p.81"
+    loc: "3.2.3 Polygons, Proposition 3.2.9 와 그 증명, p.80; 그 뒤의 문단과 Corollary 3.2.10, p.81; 6.2.6 Gauss–Bonnet formula, Proposition 6.2.13 의 증명, p.166"
     checked: original
-    note: "Proposition 3.2.9 는 각이 α₁, …, αₙ 인 다각형의 넓이가 (n − 2)π − Σαᵢ 라는 것이다. 출처의 다각형은 이상 꼭짓점을 허락하고 그 각을 0 으로 정하므로, (2)와 (6)은 저마다 꼭짓점이 모두 𝔥 의 점인 경우와 모두 이상점인 경우이다. 증명은 'Every polygon decomposes into triangles' 라고 쓰고 삼각형에서 식을 보인다. 이 항목은 나누는 방법으로 한 꼭짓점에서 그은 대각선을 쓰고, 조각이 겹치는 부분의 넓이가 0 임을 확인한다. 그 뒤의 문단은 각의 합이 변의 개수가 같은 유클리드 다각형의 것보다 작고 그 차가 넓이라고 적는다."
+    note: "Proposition 3.2.9 는 각이 α₁, …, αₙ 인 다각형의 넓이가 (n − 2)π − Σαᵢ 라는 것이다. 출처의 다각형은 이상 꼭짓점을 허락하고 그 각을 0 으로 정하므로, (2)와 (6)은 저마다 꼭짓점이 모두 𝔥 의 점인 경우와 모두 이상점인 경우이다. 증명은 'Every polygon decomposes into triangles' 라고 쓰고 삼각형에서 식을 보인다. 이 항목은 나누는 방법으로 한 꼭짓점에서 그은 대각선을 쓰고, 조각이 겹치는 부분의 넓이가 0 임을 확인한다. 그 뒤의 문단은 각의 합이 변의 개수가 같은 유클리드 다각형의 것보다 작고 그 차가 넓이라고 적는다. Proposition 6.2.13 의 증명은 이 식을 2n각형에 써서 닫힌 쌍곡 곡면의 넓이를 셈한다."
   - ref: shifrin-differential-geometry
     loc: "3.2 An Introduction to Hyperbolic Geometry, p.96–97"
     checked: original
     note: "출처는 가우스–보네 공식에서 n각형의 넓이가 (n − 2)π 에서 각의 합을 뺀 값이라고 적는다. 이어 한 점에 꼭지각이 2π/n 인 이등변삼각형 n개를 모아, 각의 합이 2π 인 정 n각형(n ≥ 5)을 만든다. 이등변삼각형의 밑각이 변의 길이에 따라 움직이는 범위를 쓰는 것이 (5)의 증명의 생각과 같다. 이 항목은 가우스–보네 공식을 쓰지 않고, 모은 삼각형들이 볼록 다각형이 되는 것을 클라인 모형에서 확인한다. '각이 모두 π/4 인 팔각형' 예시는 출처의 n = 8 인 경우이다."
   - ref: martelli-coxeter-polyhedra
-    loc: "3.1 Polygons, Exercise 23, p.15"
+    loc: "3.1 Polygons, Exercise 23, p.15; 5.13. Right-angled hyperbolic polyhedra, Theorem 58, p.46"
     checked: original
-    note: "Exercise 23 은 k ≥ 4 이고 0 이상 π/2 이하인 k개의 수의 합이 (k − 2)π 보다 작으면 그것을 차례로 각으로 갖는 다각형이 있다는 문제이다. (5)는 각이 모두 같은 경우만 다루고, 각이 π/2 보다 커도 된다."
+    note: "Exercise 23 은 k ≥ 4 이고 0 이상 π/2 이하인 k개의 수의 합이 (k − 2)π 보다 작으면 그것을 차례로 각으로 갖는 다각형이 있다는 문제이다. (5)는 각이 모두 같은 경우만 다루고, 각이 π/2 보다 커도 된다. Theorem 58 의 (1)은 각이 모두 직각인 정 k각형(k ≥ 5)과 이상적인 정 h각형(h ≥ 3)을 든다. '각이 모두 π/2 인 오각형과 육각형' 예시가 앞의 것의 k = 5, 6 이다."
   - ref: petrunin-euclidean-plane
     loc: "20 Area, G Triangles, 20.19 Exercise, p.173; 20.19 의 풀이, p.195; 11 Neutral plane, C The defect, 11.12 Classroom exercise, p.87"
     checked: original

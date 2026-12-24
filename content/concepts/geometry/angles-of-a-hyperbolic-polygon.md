@@ -18,6 +18,10 @@ sources:
     loc: "3.2.3 Polygons, Proposition 3.2.9, p.80; 그 뒤의 문단, p.81"
     checked: original
     note: "출처는 다각형의 넓이가 (n − 2)π 에서 각의 합을 뺀 것이라고 진술하고, 삼각형으로 나누어 증명한다. 그 뒤의 문단은 각의 합이 변의 개수가 같은 유클리드 다각형의 것보다 작고 그 차가 넓이라고 적는다. (4)의 (i)이 앞 반의 내용이다. 이 항목은 넓이를 쓰지 않고 삼각형의 각의 결손을 더한다."
+  - ref: petrunin-euclidean-plane
+    loc: "11 Neutral plane, C The defect, 11.12 Classroom exercise, p.87; 12 Hyperbolic plane, D Axioms, 12.21 Exercise, p.101; 13 Geometry of the h-plane, A The angle of parallelism, 13.1 Exercise, p.103; D Hyperbolic triangles, 13.10 Theorem, p.107–108"
+    checked: original
+    note: "13.10 은 비퇴화 쌍곡 삼각형의 결손이 양수라는 정리, 11.12 는 삼각형을 한 꼭짓점에서 나누면 결손이 더해진다는 문제이고, (4)의 (i)과 (ii)가 다각형에서 같은 말이다. 13.1 은 세 각이 직각인 사각형의 나머지 각을 평행각과 견주는 문제로, 그런 사각형의 넷째 각은 (4)의 (iii)에 의해 직각보다 작다. 12.21 의 (c)는 차례로 수직인 네 직선 가운데 처음과 마지막이 만나지 않는 그림을 그리라는 문제이다. 각이 모두 직각인 오각형의 이어진 네 변의 직선이 (5)의 (i)에 의해 그런 네 직선이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

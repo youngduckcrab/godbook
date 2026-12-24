@@ -18,6 +18,10 @@ sources:
     loc: "17 Projective model, B The projective model, Lines, p.141–142"
     checked: original
     note: "출처는 사영 모형에서 h-line 이 현이라는 것으로 직선과 점에 관한 유클리드 평면의 사실을 옮길 수 있다고 설명하고, 파푸스 정리를 예로 든다. (1)은 같은 생각을 볼록집합에 쓴 것이다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "1.5. Compact and non-compact polyhedra, p.4; 1.6. Exercises, Exercise 2, p.5"
+    checked: original
+    note: "출처는 클라인 모형에서 다면체의 폐포가 닫힌 단위 원판에 든 유클리드 다면체라고 적는다. (1)과 같은 생각이다. Exercise 2 는 볼록 껍질이 잘 정의되고, 한 초평면에 들지 않는 유한 개의 점의 볼록 껍질이 다면체라는 연습문제이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

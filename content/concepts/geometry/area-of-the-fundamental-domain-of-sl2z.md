@@ -11,9 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "3.2.3 Polygons, Proposition 3.2.9, p.80"
+    loc: "3.2.2 Finite polyhedra, Lemma 3.2.7, p.79; 3.2.3 Polygons, Proposition 3.2.9, p.80; 3.4.1 Fundamental and Dirichlet domains, Figure 3.15, Definition 3.4.1, Exercise 3.4.3, p.90"
     checked: original
-    note: "출처의 명제는 이상 꼭짓점의 각을 0 으로 세어 다각형의 넓이를 각으로 적는다. 각이 π/3, π/3, 0 인 삼각형에 쓰면 (2)의 π/3 이 나온다."
+    note: "출처의 명제는 이상 꼭짓점의 각을 0 으로 세어 다각형의 넓이를 각으로 적는다. 각이 π/3, π/3, 0 인 삼각형에 쓰면 (2)의 π/3 이 나온다. Figure 3.15 와 Exercise 3.4.3 은 이상 꼭짓점이 하나인 이 삼각형이 PSL₂(ℤ) 의 기본 영역이라는 것이고, (1)이 그 삼각형을 적는다. Lemma 3.2.7 은 horosphere 의 조각 위로 뻗은 뿔의 부피에 관한 식으로, 평면에서는 (3)의 1/c 을 준다."
+  - ref: girondo-munoz-triangle-groups
+    loc: "2 Preliminaries, p.4"
+    checked: original
+    note: "출처는 바깥 군의 기본 영역을 k개 옮겨 합친 것이 지표가 k 인 부분군의 기본 영역이라는 것과 넓이의 비로 k 를 셈한다. (5)의 마지막 식이 SL₂(ℤ) 에서 옮긴 조각들의 넓이를 더하는 것이다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.3 The Scalar Product, p.14–15"
+    checked: original
+    note: "출처는 모듈러 군에서 변하지 않는 함수를 dxdy/y² 으로 적분할 때 기본 영역 위의 적분으로 적는다. (2)는 그 함수가 1 인 경우의 값이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

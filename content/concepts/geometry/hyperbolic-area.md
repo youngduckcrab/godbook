@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "출처는 상반평면의 측도를 평면의 르베그 측도에 밀도 1/(Im z)² 을 곱한 것으로 정하고, 설명에 'dx dy / y ^ 2' 라고 적는다. 잰 집합의 값이 그 집합 위의 1/(Im z)² 의 적분이라는 것이 volume_eq_lintegral 이다. 이 항목은 측도를 쓰지 않고 닫힌집합에서만, 직사각형으로 자른 조각의 리만 적분의 상한으로 정한다."
   - ref: martelli-geometric-topology
-    loc: "2.4.1 Area and curvature, Proposition 2.4.1 의 증명, p.68; 3.2.3 Polygons, Proposition 3.2.9 의 증명, p.80"
+    loc: "2.4.1 Area and curvature, Proposition 2.4.1 의 증명, p.68; 3.2.2 Finite polyhedra, Lemma 3.2.7, p.79; 3.2.3 Polygons, Proposition 3.2.9 의 증명, p.80"
     checked: original
-    note: "출처는 리만 계량의 부피 형식으로 넓이를 정한다. 3.2.9 의 증명은 꼭짓점 하나가 ∞ 인 삼각형 위에서 1/y² 을 세로 방향으로 먼저 적분하는데, 이것이 (5)의 (ii)와 (iv)에서 그래프 위쪽의 넓이를 1/g 의 적분으로 바꾸는 계산과 같다."
+    note: "출처는 리만 계량의 부피 형식으로 넓이를 정한다. 3.2.9 의 증명은 꼭짓점 하나가 ∞ 인 삼각형 위에서 1/y² 을 세로 방향으로 먼저 적분하는데, 이것이 (5)의 (ii)와 (iv)에서 그래프 위쪽의 넓이를 1/g 의 적분으로 바꾸는 계산과 같다. Lemma 3.2.7 은 horosphere 의 한 조각에서 그 중심으로 뻗은 뿔의 부피가 조각의 부피를 n − 1 로 나눈 값이라는 것이고, '위로 끝없이 뻗은 띠의 넓이' 예시가 n = 2 인 경우이다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.3 The Scalar Product, Exercise 3.11, p.14"
+    checked: original
+    note: "출처는 상반평면의 측도를 dµ = dxdy/y² 으로 적는다. 이 항목의 적분과 밀도가 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

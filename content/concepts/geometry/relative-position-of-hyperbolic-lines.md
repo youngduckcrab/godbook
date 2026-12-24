@@ -11,17 +11,25 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "2.2.4 Incident, parallel, and ultraparallel subspaces, Proposition 2.2.3, p.60–61"
+    loc: "2.2.4 Incident, parallel, and ultraparallel subspaces, Proposition 2.2.3, p.60–61; 2.2.1 Points at infinity, Figure 2.9, p.59; 2.4.2 Convexity of the distance function, Proposition 2.4.4, p.69–70"
     checked: original
-    note: "출처는 여러 차원의 부분공간에 대하여 세 경우를 나누고, 둘째 경우에 거리의 하한이 0 이며 함께 수직인 직선이 없다는 것, 셋째 경우에 함께 수직인 직선이 하나이고 그것이 가장 짧은 길을 준다는 것을 증명한다. (1), (3), (4)의 내용이다. 출처는 셋째 경우의 가장 가까운 두 점을 콤팩트성에서 얻는 부분수열로 찾는다. 이 항목은 한 직선을 허수축으로 옮긴 뒤 계산으로 구하고, 가장 짧은 거리의 식도 얻는다."
+    note: "출처는 여러 차원의 부분공간에 대하여 세 경우를 나누고, 둘째 경우에 거리의 하한이 0 이며 함께 수직인 직선이 없다는 것, 셋째 경우에 함께 수직인 직선이 하나이고 그것이 가장 짧은 길을 준다는 것을 증명한다. (1), (3), (4)의 내용이다. 출처는 셋째 경우의 가장 가까운 두 점을 콤팩트성에서 얻는 부분수열로 찾는다. 이 항목은 한 직선을 허수축으로 옮긴 뒤 계산으로 구하고, 가장 짧은 거리의 식도 얻는다. Figure 2.9 는 이상점을 함께 갖는 세로 두 직선이 위로 갈수록 지수함수의 빠르기로 가까워지는 것을 적으며, (3)에서 하한이 0 인 까닭과 같다. Proposition 2.4.4 는 만나지 않는 두 직선 위의 두 점의 거리가 순볼록함수이고 둘째 경우와 셋째 경우가 이 함수가 고유한지로 갈린다는 것이다. 순볼록이라는 것에서도 (4)의 가장 가까운 두 점이 한 쌍뿐이라는 것이 나온다."
   - ref: petrunin-euclidean-plane
-    loc: "13 Geometry of the h-plane, A The angle of parallelism, 13.2 Exercise, p.104"
+    loc: "13 Geometry of the h-plane, A The angle of parallelism, 13.2 Exercise, p.104; 12 Hyperbolic plane, D Axioms, 12.21 Exercise, p.101; 17 Projective model, C Bolyai's construction, 17.15 Advanced exercise, p.145"
     checked: original
-    note: "출처의 연습은 서로 다른 두 쌍곡 직선이 ultraparallel 인 것과 함께 수직인 직선이 있는 것이 같은 말임을 보이라는 것이다. (5)이다. 출처는 만나지 않는 두 직선을 parallel 이라 하고, 그 가운데 이상점을 함께 갖는 것을 asymptotically parallel, 나머지를 ultra parallel 이라 한다."
+    note: "출처의 연습은 서로 다른 두 쌍곡 직선이 ultraparallel 인 것과 함께 수직인 직선이 있는 것이 같은 말임을 보이라는 것이다. (5)이다. 출처는 만나지 않는 두 직선을 parallel 이라 하고, 그 가운데 이상점을 함께 갖는 것을 asymptotically parallel, 나머지를 ultra parallel 이라 한다. 12.21 의 (a)는 둘씩 만나지 않고 어느 둘이든 나머지 하나의 같은 쪽에 있는 세 쌍곡 직선을 그리라는 문제로, 확인 질문 '세 쌍곡 직선이 둘씩 모두 만나지 않으면 셋에 모두 수직인 쌍곡 직선이 있는가?'처럼 만나지 않는 세 직선을 다룬다. 17.15 는 공통수선의 작도를 그림에서 읽어 내고 증명하라는 문제이다."
   - ref: shifrin-differential-geometry
-    loc: "3.2 An Introduction to Hyperbolic Geometry, Exercises 3.2, 2, p.97"
+    loc: "3.2 An Introduction to Hyperbolic Geometry, p.95; Exercises 3.2, 2, p.97"
     checked: original
-    note: "출처의 연습은 두 측지선에 함께 수직인 측지선이 있을 때 두 측지선에 대하여 무엇을 말할 수 있는지 묻는다. (2), (3), (5)에 의해 두 직선은 만나지도 않고 이상점을 함께 갖지도 않는다."
+    note: "출처의 연습은 두 측지선에 함께 수직인 측지선이 있을 때 두 측지선에 대하여 무엇을 말할 수 있는지 묻는다. (2), (3), (5)에 의해 두 직선은 만나지도 않고 이상점을 함께 갖지도 않는다. p.95 의 본문은 이상점에서 만나는 두 직선과 ultraparallel 이라 불리는 나머지를 나눈다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "1.6. Exercises, Exercise 7, p.6; 1.8. Gram matrix, Figure 2, p.6–7"
+    checked: original
+    note: "출처는 두 초평면의 단위 법벡터의 곱이, 각 α 로 만나면 −cos α, 이상점을 함께 가지면 −1, 거리 d 로 떨어져 있으면 −cosh d 라고 적는다(반공간의 방향을 다면체 쪽으로 정했을 때이다). (1), (2), (4)에서 β 로 나눈 세 경우와 그 값이다. Exercise 7 은 초평면들이 한 점에서 만나거나, 한 horosphere 에 모두 직교하거나, 한 부분공간에 모두 직교한다는 연습문제이고, 평면의 두 직선에서는 (1)의 세 경우이다."
+  - ref: papadopoulos-lobachevsky-trigonometry
+    loc: "2 The spherical trigonometric formulae and the sphere model in hyperbolic space, p.4–5"
+    checked: original
+    note: "출처는 만나지 않는 두 직선을 parallel line 과 hyperparallel line 으로 나눈다. 차례로 (1)의 (ii)와 (iii)의 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

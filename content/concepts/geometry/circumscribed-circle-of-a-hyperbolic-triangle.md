@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "12 Hyperbolic plane, C Circles, 12.11 Exercise, p.97"
+    loc: "12 Hyperbolic plane, C Circles, 12.11 Exercise, p.97; 12.11 의 풀이, p.187"
     checked: original
-    note: "출처의 연습은 외접원이 없는 비퇴화 쌍곡 삼각형을 찾으라는 것이다. (4)이다. 원판 모형에서 묻는 것을 이 항목은 상반평면의 유클리드 직선 위의 세 점으로 답한다."
+    note: "출처의 연습은 외접원이 없는 비퇴화 쌍곡 삼각형을 찾으라는 것이다. (4)이다. 원판 모형에서 묻는 것을 이 항목은 상반평면의 유클리드 직선 위의 세 점으로 답한다. 출처의 풀이는 단위원과 만나고 단위원에 수직이 아닌 유클리드 원 위에서 세 꼭짓점을 잡으며, '세 점이 한 원 위에 보이지만 외접원이 없는 경우' 반례가 상반평면에서 같은 방법이다."
   - ref: petrunin-euclidean-plane
     loc: "13 Geometry of the h-plane, C Circles, horocycles, and equidistants, p.107"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: petrunin-euclidean-plane
     loc: "8 Triangle geometry, A Circumcircle and circumcenter, 8.1 Theorem, p.58; 8.2 Exercise, p.59"
     checked: original
-    note: "출처는 유클리드 평면에서 세 수직이등분선이 한 점에서 만난다는 것을 증명한다. 두 수직이등분선이 만나면 셋째도 그 점을 지난다는 앞부분은 여기서도 같고((2)의 (i)), 둘이 만난다는 뒷부분에 평행선의 성질을 쓴다."
+    note: "출처는 유클리드 평면에서 세 수직이등분선이 한 점에서 만난다는 것을 증명한다. 두 수직이등분선이 만나면 셋째도 그 점을 지난다는 앞부분은 여기서도 같고((2)의 (i)), 둘이 만난다는 뒷부분에 평행선의 성질을 쓴다. 8.2 는 유클리드 평면에서 비퇴화 삼각형의 세 꼭짓점을 지나는 원이 정확히 하나임을 보이라는 연습문제이고, (1)에서는 외접원이 많아야 하나라는 것까지만 성립한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

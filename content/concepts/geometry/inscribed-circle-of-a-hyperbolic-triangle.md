@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "13 Geometry of the h-plane, B Inradius of h-triangle, 13.6 Theorem, p.105"
+    loc: "13 Geometry of the h-plane, B Inradius of h-triangle, 13.6 Theorem, p.105; 17 Projective model, B The projective model, 17.10 Exercise, p.144; 17.10 의 풀이, p.191"
     checked: original
-    note: "출처는 모든 쌍곡 삼각형의 내접원의 반지름이 ½ ln 3 보다 작다는 것을 증명한다. (3)의 첫 문장이다. 출처는 내심에서 두 꼭짓점을 보는 각 가운데 하나가 2π/3 이상이라는 것과 평행각의 식을 쓴다. 이 항목은 내심에 모이는 여섯 직각삼각형의 각을 쓰고, 세 각이 같은 삼각형의 반지름도 구해 상계를 더 줄일 수 없다는 것까지 증명한다."
+    note: "출처는 모든 쌍곡 삼각형의 내접원의 반지름이 ½ ln 3 보다 작다는 것을 증명한다. (3)의 첫 문장이다. 출처는 내심에서 두 꼭짓점을 보는 각 가운데 하나가 2π/3 이상이라는 것과 평행각의 식을 쓴다. 이 항목은 내심에 모이는 여섯 직각삼각형의 각을 쓰고, 세 각이 같은 삼각형의 반지름도 구해 상계를 더 줄일 수 없다는 것까지 증명한다. 17.10 은 이상 삼각형의 내접원의 반지름을 구하는 문제이고, 풀이는 φ = π/3 인 평행각의 식을 쓰므로 그 값이 이 상계 ½ ln 3 이다."
   - ref: petrunin-euclidean-plane
     loc: "8 Triangle geometry, E The equidistant property, 8.15 Proposition, p.62–63; F The incenter, 8.16 Theorem, p.63–64"
     checked: original

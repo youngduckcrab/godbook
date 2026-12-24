@@ -11,11 +11,11 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "13 Geometry of the h-plane, A The angle of parallelism, 13.3 Proposition, p.103–105"
+    loc: "13 Geometry of the h-plane, A The angle of parallelism, 13.3 Proposition, p.103–105, 13.4 Exercise, p.105; B Inradius of h-triangle, 13.6 Theorem, p.105, 13.7 Exercise, p.106; 17 Projective model, B The projective model, 17.9 Exercise, p.144; C Bolyai's construction, p.144–145"
     checked: original
-    note: "출처는 수선과의 각이 φ 인 직선이 ℓ 과 만나지 않는 가장 작은 φ 를 평행각이라 하고 h = ½ ln((1 + cos φ)/(1 − cos φ))를 증명한다. (1)의 식이다. 출처는 원판의 중심에 점을 놓고 유클리드 직각삼각형의 닮음으로, 이 항목은 상반평면에서 방향을 셈해 증명한다. 출처의 정의가 이 항목의 정의와 같은 각을 준다는 것이 (3)이다. 이상점을 함께 갖는 직선이 정확히 둘이라는 것은 p.103 의 본문에, 두 점을 보는 각이 평행각의 두 배보다 작다는 (5)는 같은 명제의 둘째 부분에 있다. φ 가 거리만으로 정해지고 거리가 0 과 ∞ 로 갈 때 π/2 와 0 으로 간다는 말도 p.103 에 있다."
+    note: "출처는 수선과의 각이 φ 인 직선이 ℓ 과 만나지 않는 가장 작은 φ 를 평행각이라 하고 h = ½ ln((1 + cos φ)/(1 − cos φ))를 증명한다. (1)의 식이다. 출처는 원판의 중심에 점을 놓고 유클리드 직각삼각형의 닮음으로, 이 항목은 상반평면에서 방향을 셈해 증명한다. 출처의 정의가 이 항목의 정의와 같은 각을 준다는 것이 (3)이다. 이상점을 함께 갖는 직선이 정확히 둘이라는 것은 p.103 의 본문에, 두 점을 보는 각이 평행각의 두 배보다 작다는 (5)는 같은 명제의 둘째 부분에 있다. φ 가 거리만으로 정해지고 거리가 0 과 ∞ 로 갈 때 π/2 와 0 으로 간다는 말도 p.103 에 있다. 13.4 와 13.7 은 평행각이 π/4 인 거리를 쓰는 문제이고, 13.7 의 풀이(p.188)는 그 거리를 ln(1 + √2) 로 적는다. '평행각이 직각의 절반인 거리' 예시의 거리이다. 13.6 의 증명은 φ = π/3 을 넣어 ½ ln 3 을 얻으며, '평행각이 60도인 거리' 예시의 거리이다. 17.9 는 사영 모형으로 같은 식을 유도하는 문제이고, 볼랴이의 작도는 주어진 점에서 이상점을 함께 갖는 직선을 자와 컴퍼스로 긋는 방법이다."
   - ref: papadopoulos-lobachevsky-trigonometry
-    loc: "4 The hyperbolic trigonometric formulae, p.10–11; 2 Hyperbolic and spherical geometry, p.4–5"
+    loc: "4 The hyperbolic trigonometric formulae, p.10–11; 2 The spherical trigonometric formulae and the sphere model in hyperbolic space, p.4–5"
     checked: original
     note: "출처는 로바쳅스키의 평행각의 함수 Π(p)와 식 sin Π(p) = 1/cosh p 를 적는다. (1)의 식이다. 출처는 만나는 직선들과 만나지 않는 직선들의 경계에 있는 직선을 parallel 이라 하고, 그런 직선이 정확히 둘이라고 적는다. (4)의 내용이다."
   - ref: shifrin-differential-geometry

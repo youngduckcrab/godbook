@@ -11,13 +11,21 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "17 Projective model, 장 첫머리, p.139; A A special bijection on the h-plane, 17.1 Lemma, p.140–141, 17.3 Exercise, p.141; B The projective model, p.141–143, 17.5 Observation, p.143"
+    loc: "17 Projective model, 장 첫머리, p.139; A A special bijection on the h-plane, 17.1 Lemma, p.140–141, 17.3 Exercise, p.141; B The projective model, p.141–143, 17.5 Observation, 17.6 Exercise, p.143"
     checked: original
-    note: "출처는 입체사영과 수직사영을 이어 원판에서 원판으로 가는 전단사를 만들고, 그것이 h-line 을 현으로 보낸다는 것을 보인 뒤 거리를 네 길이의 비의 로그로 적는다. 이 항목은 상반평면에서 바로 식으로 정의하고, (5)가 원판 모형과의 관계를 적는다. (4)의 원판의 중심에서의 각은 출처도 각이 같다고 적는 것이고, 출처의 17.3 은 (4)의 길이의 식과 통한다(중심에서의 유클리드 거리가 tanh 의 값)."
+    note: "출처는 입체사영과 수직사영을 이어 원판에서 원판으로 가는 전단사를 만들고, 그것이 h-line 을 현으로 보낸다는 것을 보인 뒤 거리를 네 길이의 비의 로그로 적는다. 이 항목은 상반평면에서 바로 식으로 정의하고, (5)가 원판 모형과의 관계를 적는다. (4)의 원판의 중심에서의 각은 출처도 각이 같다고 적는 것이고, 출처의 17.3 은 (4)의 길이의 식과 통한다(중심에서의 유클리드 거리가 tanh 의 값). 17.6 의 앞부분은 중심에서 같은 거리에 있는 두 점의 쌍곡 중점이 유클리드 중점과 같다는 것이다. 확인 질문 '$\\lVert \\operatorname{Kl}(z) \\rVert = \\lVert \\operatorname{Kl}(w) \\rVert$이면 무엇이 같은가?'가 같은 처지의 두 점을 다룬다."
   - ref: martelli-geometric-topology
-    loc: "2.1.12 The Klein model, p.57"
+    loc: "2.1.12 The Klein model, p.57; 2.2.3 Klein model, p.60"
     checked: original
-    note: "출처는 쌍곡면을 사영공간에 넣어 이 모형을 얻고, 각과 거리는 일그러지지만 직선은 곧은 선이라고 적는다. Exercise 2.1.31 은 거리를 비조화비의 로그로 적는 연습문제이다. (2)는 직선에 관한 말을 식으로 증명한 것이다."
+    note: "출처는 쌍곡면을 사영공간에 넣어 이 모형을 얻고, 각과 거리는 일그러지지만 직선은 곧은 선이라고 적는다. Exercise 2.1.31 은 거리를 비조화비의 로그로 적는 연습문제이다. (2)는 직선에 관한 말을 식으로 증명한 것이다. 2.2.3 은 원판 바깥의 점이 초평면과 하나씩 짝지어진다고 적으며, 그 초평면은 점을 나타내는 벡터와 직교하는 벡터 전체가 준다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "1.1. Hyperbolic space, p.3; 1.5. Compact and non-compact polyhedra, p.4"
+    checked: original
+    note: "출처는 쌍곡공간의 콤팩트화를 사영공간에 넣고 아핀 좌표로 단위 원판이 된 것을 클라인 모형이라 하고, 이 모형에서 부분공간은 아핀 부분공간과 단위 공의 교집합이라고 적는다. (2)의 (ii)가 평면에서 뒤의 말이다."
+  - ref: shifrin-differential-geometry
+    loc: "3.2 An Introduction to Hyperbolic Geometry, Exercises 3.2, 18, p.101"
+    checked: original
+    note: "연습 18 은 단위 원판을 남반구에 수직으로 사영한 뒤 북극에서 입체사영하여 원판 모형으로 보내는 사상으로 이 모형(Klein-Beltrami model)을 정하고, 제1 기본형식을 구해 측지선이 단위원의 현임을 보이게 한다. (2)의 (ii)와 (5)의 내용이다. b 는 중심에서 (a, 0)까지의 거리를 구하는 문제이고 (4)의 앞 식이 그 답을 준다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

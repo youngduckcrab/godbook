@@ -18,6 +18,10 @@ sources:
     loc: "5 Perpendicular lines, B Perpendicular bisector, 5.2 Theorem, p.37–38; C Uniqueness of a perpendicular, 5.6 Theorem, p.38–39; F The perpendicular is shortest, 5.13 Lemma, p.41–42"
     checked: original
     note: "출처는 합동의 공리로 수직이등분선이 두 점에서 같은 거리에 있는 점 전체라는 것, 수선이 하나뿐이라는 것, 발(footpoint)이 가장 가까운 점이라는 것을 차례로 증명한다. (5), (1), (2)의 내용이다. 출처의 5.13 은 점과 그 거울상을 잇는 선분과 삼각부등식으로 증명하고, 이 항목은 쌍곡 피타고라스 정리로 거리의 식까지 얻는다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "1.8. Gram matrix, p.6–7"
+    checked: original
+    note: "출처는 두 반공간의 단위 법벡터의 곱이, 경계가 각 α 로 만나면 −cos α 라고 적는다. 그 값이 0 인 것이 수직이고, (4)의 (라)가 평면에서 같은 조건이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
