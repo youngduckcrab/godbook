@@ -25,7 +25,7 @@ sources:
   - ref: gerbessiotis-number-theory-for-computer-science
     loc: "1.9.5 Mersenne numbers, Definition 1.16, Theorem 1.23, Example 1.9.3–1.9.4, pp.30–31"
     checked: original
-    note: "출처는 k 가 소수일 때만 2^k − 1 을 메르센 수라 부르고, 2047 = 23·89 이라 소수가 아니라고 적는다. (2)와 같은 수이다."
+    note: "출처는 k 가 소수일 때만 2^k − 1 을 메르센 수라 부르고, 2047 = 23·89 이라 소수가 아니라고 적는다. (2)와 같은 수이다. Example 1.9.4 의 소수 목록에는 예시 '2¹³ − 1 = 8191이 소수임을 나눗셈 한 번으로 보이기'의 8191 도 있다."
   - ref: stein-elementary-number-theory
     loc: "1.2.3절 The Largest Known Prime, pp.12–13"
     checked: original

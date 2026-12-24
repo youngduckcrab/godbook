@@ -18,6 +18,14 @@ sources:
     loc: "Mathlib/NumberTheory/LucasPrimality.lean, 파일 머리의 설명 LucasPrimality.lean:12–31, lucas_primality :35–50, reverse_lucas_primality :52–68, lucas_primality_iff :70–75"
     checked: original
     note: "출처는 ZMod p 의 원소 a 로 두 방향을 각각 진술한다. 앞 방향의 증명은 위수가 p − 1 이고 단원군의 원소 수가 p − 1 이하라는 것을 쓰고, 뒤 방향은 순환군의 생성원을 쓴다. 이 사이트의 (2), (3)과 같은 길이다."
+  - ref: stein-elementary-number-theory
+    loc: "2.5.4절 Computing Primitive Roots, Algorithm 2.5.16 (Primitive Root)과 그 증명, p.44"
+    checked: original
+    note: "출처는 소수 p 가 주어졌을 때 p − 1 의 모든 소인수 p_i 에서 a^{(p−1)/p_i} ≢ 1 인지 보아 법 p 의 원시근을 찾는다. (3)의 앞 문장이 말하는 조건과 같다."
+  - ref: oi-wiki-primality-and-factoring
+    loc: "原根, 原根判定定理 소절 primitive-root.md:216–234"
+    checked: original
+    note: "출처는 m ≥ 3 이고 g 가 m 과 서로소일 때, φ(m) 의 모든 소인수 p 에서 g^{φ(m)/p} ≢ 1 (mod m) 인 것과 g 가 법 m 의 원시근인 것이 동치라고 진술하고 증명한다. m 이 소수이면 (3)의 앞 문장이 말하는 것과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

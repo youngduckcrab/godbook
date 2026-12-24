@@ -13,11 +13,11 @@ sources:
   - ref: schoof-four-primality-testing-algorithms
     loc: "2절 A deterministic polynomial time primality test, Algorithm 2.2의 (ii)와 Proof of correctness, p.8; Running time analysis의 r의 어림, pp.8–9"
     checked: original
-    note: "출처의 Algorithm 2.2 (ii)는 n 과 n^i − 1 (i ≤ (log n/log 2)²) 을 모두 나누지 않는 가장 작은 소수 r 을 찾는다. (1)이 그 조건과 위수의 조건이 같다는 것이다(출처는 i = 0 도 넣어 적지만 n^0 − 1 = 0 은 모든 소수로 나누어떨어지므로 이 사이트는 i ≥ 1 만 쓴다). 출처는 r 보다 작은 소수가 모두 그 곱을 나눈다는 것에서 r = O((log n)^5) 를 얻고, 이때 소수의 로그의 합이 cr 이상이라는 것을 'weak and easily provable form of the prime number theorem' 으로 인용한다. 이 사이트는 같은 곱을 쓰되, 상수를 밝히려고 소수의 개수의 체비쇼프 아래 어림과 서로 다른 소인수의 개수의 어림을 써서 지수가 7 인 (3)을 얻는다. 지수는 출처의 5 보다 크다."
+    note: "출처의 Algorithm 2.2 (ii)는 n 과 n^i − 1 (i ≤ (log n/log 2)²) 을 모두 나누지 않는 가장 작은 소수 r 을 찾는다. (1)이 그 조건과 위수의 조건이 같다는 것이다(출처는 i = 0 도 넣어 적지만 n^0 − 1 = 0 은 모든 소수로 나누어떨어지므로 이 사이트는 i ≥ 1 만 쓴다). 출처는 r 보다 작은 소수가 모두 그 곱을 나눈다는 것에서 r = O((log n)^5) 를 얻고, 이때 소수의 로그의 합이 cr 이상이라는 것을 'weak and easily provable form of the prime number theorem' 으로 인용한다. 이 사이트는 같은 곱을 쓰되, 상수를 밝히려고 소수의 개수의 체비쇼프 아래 어림과 서로 다른 소인수의 개수의 어림을 써서 지수가 7 인 (3)을 얻는다. 지수는 출처의 5 보다 크다. (2)의 r > L² 도 출처가 r 이 n 의 위수보다 크다는 것에서 적는다(p.8)."
   - ref: menon-understanding-the-aks-algorithm
     loc: "3.3절 Proof of Correctness, Lemma 3.3.2, Note 1, Note 2, pp.12–13"
     checked: original
-    note: "출처는 n > 2 에서 위수가 log² n 보다 큰 r 이 log⁵ n 이하에 있다고 진술하고, log⁵ n 이하인 소수의 곱의 아래 어림을 소수 정리에서 가져온다. 출처의 r 은 소수라는 조건이 없다. n = 2 일 때 그런 가장 작은 r 이 3 이라는 것도 적혀 있고, 이것은 반례 'n이 2일 때'와 겹친다. Note 2 의 r > log² n 이 (2)이다."
+    note: "출처는 n > 2 에서 위수가 log² n 보다 큰 r 이 log⁵ n 이하에 있다고 진술하고, log⁵ n 이하인 소수의 곱의 아래 어림을 소수 정리에서 가져온다. 출처의 r 은 소수라는 조건이 없다. n = 2 일 때 그런 가장 작은 r 이 3 이라는 것도 적혀 있고, 이것은 반례 '$n$이 $2$일 때'와 겹친다. Note 2 의 r > log² n 이 (2)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

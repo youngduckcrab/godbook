@@ -17,7 +17,7 @@ sources:
   - ref: menon-understanding-the-aks-algorithm
     loc: "5장 Results, 5.2 Finding the appropriate r와 Table 5.2, 5.3 Testing AKS(n)와 Table 5.3, pp.22–24"
     checked: original
-    note: "출처는 자기 프로그램으로 구한 r 의 표(5부터 7000000000000037 까지)와 판정 결과의 표(5, 33, 861 등 열한 개)를 싣는다. 출처의 r 은 소수가 아니어도 되고 문턱도 달라서 이 항목의 r 과 직접 견줄 수 없다."
+    note: "출처는 자기 프로그램으로 구한 r 의 표(5부터 7000000000000037 까지)와 판정 결과의 표(5, 33, 861 등 열한 개)를 싣는다. 출처의 r 은 소수가 아니어도 되고 문턱도 달라서 이 항목의 r 과 직접 견줄 수 없다. 표에서 n = 5 와 n = 41 의 r 은 n 자신이다. 작은 소수에서 r 을 정하기 전에 a 가 n 에 이르는 것((1), 확인 질문 '$n = 37$에서는 4단계로 갑니까?')과 닮았다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

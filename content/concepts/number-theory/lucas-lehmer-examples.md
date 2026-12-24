@@ -13,15 +13,19 @@ sources:
   - ref: stein-elementary-number-theory
     loc: "2.4절 Primality Testing, SAGE Example 2.4.5 의 뒷부분(메르센 소수의 표와 is_prime_lucas_lehmer), p.39"
     checked: original
-    note: "출처의 표는 100 보다 작은 소수 p 가운데 2^p − 1 이 소수인 것을 2, 3, 5, 7, 13, 17, 19, 31, 61, 89 로 적는다. (3)은 그 표에서 19 이하인 부분이다. 이어서 출처는 같은 판정으로 2^9941 − 1 이 소수라는 것을 프로그램으로 확인한다."
+    note: "출처의 표는 100 보다 작은 소수 p 가운데 2^p − 1 이 소수인 것을 2, 3, 5, 7, 13, 17, 19, 31, 61, 89 로 적는다. (3)은 그 표에서 19 이하인 부분이다. 이어서 출처는 같은 판정으로 2^9941 − 1 이 소수라는 것을 프로그램으로 확인하고, 지수가 1000 다음의 소수일 때는 False 가 나오는 것을 보인다."
   - ref: gerbessiotis-number-theory-for-computer-science
     loc: "1.9.5 Mersenne numbers, Example 1.9.3–1.9.4, pp.30–31"
     checked: original
     note: "출처는 소수 k ≤ 19 에서 2^k − 1 의 여덟 값을 적고, 2047 = 23·89 를 뺀 나머지가 소수라고 한다. (3)과 같은 목록이다."
   - ref: baker-sesquicentennial-of-m127
-    loc: "Lucas's proof that M127 is prime, pp.2–3; 각주 2, p.3"
+    loc: "Lucas's proof that M127 is prime, pp.2–3; 각주 2, p.3; Proof of Theorem 1, pp.4–5"
     checked: original
-    note: "2^11 − 1 = 2047 이 합성수라는 것은 각주 2 에 있다. 2^127 − 1 의 계산에 제곱과 나눗셈이 각각 120 번쯤 필요했다는 문장의 근거는 p.3 이다."
+    note: "2^11 − 1 = 2047 이 합성수라는 것은 각주 2 에 있다. 2^127 − 1 의 계산에 제곱과 나눗셈이 각각 120 번쯤 필요했다는 문장의 근거는 p.3 이다. 정리의 증명은 T(x) = x² − 2 를 4 에 되풀이한 값이 0 다음에 −2, 2 가 된다는 것을 쓰는데(pp.4–5), 확인 질문 '(1)의 줄마다 $0$이 마지막에만 나온다. $0 \\le j < p - 2$이고 $r_j = 0$이라면 $r_{p-2}$는 얼마가 되는가?'의 답이 쓰는 계산과 같다."
+  - ref: mathlib4-primality
+    loc: "Mathlib/NumberTheory/LucasLehmer.lean, 파일 머리의 TODO LucasLehmer.lean:21–24, norm_num 확장의 설명 :617–628"
+    checked: original
+    note: "출처의 TODO 는 2^p 으로 나눈 몫과 나머지를 더해 법 2^p − 1 의 나머지를 구하면 계산을 빠르게 할 수 있다고 적는다. 예시 '$p = 13$의 처음 걸음들'의 둘째 계산이 이 방법이다. 617줄부터의 설명은 이 판정을 계산하는 도구와, 2^4423 − 1 까지의 메르센 소수를 확인한 예의 자리를 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

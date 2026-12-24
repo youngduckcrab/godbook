@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "출처의 절차는 홀수인 n 에서 (i) 완전 거듭제곱이 아닌지 보고, (ii) n 과 n^i − 1 (i ≤ (log n/ log 2)²) 을 나누지 않는 가장 작은 소수 r 을 찾고, (iii) 0 ≤ j < r − 1 에서 등식을 확인하는 세 단계이다. 이 사이트의 2, 3, 4단계가 차례로 여기에 해당한다. 출처의 증명은 'By definition of r, the number n has no prime divisors ≤ r.' 라고 하지만, r 을 정하는 조건은 r 이 n 을 나누지 않는다는 것이고 r 보다 작은 소수가 n 을 나누는 경우를 막지 않는다. 그래서 이 사이트는 3단계에서 작은 약수를 함께 본다(반례 '$r$의 조건만으로는 작은 소인수가 없다고 할 수 없는 $n = 561$'). 문턱도 (log n/ log 2)² 대신 이진 자릿수 b 의 제곱으로 바꾸어 정수의 셈만으로 확인할 수 있게 했다. 출처는 곱셈의 횟수를 O 기호로 어림한 뒤 보통의 곱셈을 쓰면 전체가 많아야 O((log n)^18) 번의 기본 연산으로 끝난다고 적고, r 의 크기에는 소수 정리의 약한 꼴을 인용해 O((log n)^5) 을 얻는다. (라)는 환의 곱셈과 정수의 곱셈의 횟수만 식으로 센 것이다."
   - ref: menon-understanding-the-aks-algorithm
-    loc: "3.2절 The Algorithm, p.11; 3.3절 Proof of Correctness, 첫머리와 Lemma 3.3.1, p.12, Lemma 3.3.8, pp.17–18; Chapter 6 Conclusions, p.25"
+    loc: "3.2절 The Algorithm, pp.11–12; 3.3절 Proof of Correctness, 첫머리와 Lemma 3.3.1, p.12, Lemma 3.3.8, pp.17–18; 4장 Implementation, pp.19–21; Chapter 6 Conclusions, p.25"
     checked: original
-    note: "출처의 절차는 위수가 log² n 보다 큰 가장 작은 r (소수가 아니어도 된다)을 찾은 뒤 r 이하의 a 와 n 의 최대공약수를 보고, n ≤ r 이면 소수라고 출력하는 단계를 둔다. 이 사이트의 3단계는 그 두 일을 r 을 찾는 일과 함께 한다. 출처의 등식은 X^r − 1 을 법으로 한 것이고 a 의 범위도 다르다. Conclusions 는 이 판정이 'still nowhere near to being practical' 이라고 적는다."
+    note: "출처의 절차는 위수가 log² n 보다 큰 가장 작은 r (소수가 아니어도 된다)을 찾은 뒤 r 이하의 a 와 n 의 최대공약수를 보고, n ≤ r 이면 소수라고 출력하는 단계를 둔다. 3.2절의 뒷부분은 (n, r) > 1 인 r 을 만나도 찾기를 멈추도록 고쳐 최대공약수를 보는 일을 r 을 찾는 일과 합치고, 4장의 프로그램은 r 을 2 부터 하나씩 늘린다. 이 사이트의 3단계도 그 일들을 함께 한다. 출처의 등식은 X^r − 1 을 법으로 한 것이고 a 의 범위도 다르다. Conclusions 는 이 판정이 'still nowhere near to being practical' 이라고 적는다."
+  - ref: stein-elementary-number-theory
+    loc: "2.4절 Primality Testing, SAGE Example 2.4.5 앞 문단, p.38"
+    checked: original
+    note: "출처는 자릿수의 다항식으로 눌리는 시간에 소수인지를 정하는 첫 판정을 아그라왈, 카얄, 삭세나가 찾았다고 소개하고, 절차는 다루지 않는다. 참고문헌의 표시는 [AKS02] 이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

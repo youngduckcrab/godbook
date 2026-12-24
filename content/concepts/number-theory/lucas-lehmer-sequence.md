@@ -11,9 +11,9 @@ requires: [divisibility, congruence-modulo-n, congruence-arithmetic, prime-power
 proof: full
 sources:
   - ref: baker-sesquicentennial-of-m127
-    loc: "The Lucas–Lehmer test, 수열 (s_n) 의 정의와 첫 네 항, p.3; 식 (3), (4), p.4"
+    loc: "The Lucas–Lehmer test, 수열 (s_n) 의 정의와 첫 네 항, p.3; 식 (3), (4), (5), p.4"
     checked: original
-    note: "출처는 T(x) = x² − 2 를 4 에 되풀이해 쓴 것으로 수열을 정하고 4, 14, 194, 37634 를 적는다. 식 (3)은 T(u + u^{−1}) = u² + u^{−2} 이고, 식 (4)는 체에서 α + α^{−1} = 4 이면 T 를 k 번 쓴 값이 α^{2^k} + α^{−2^k} 라는 것이다. (2)는 이것을 체가 아닐 수도 있는 환 R_{n,3} 에서 적은 것이다."
+    note: "출처는 T(x) = x² − 2 를 4 에 되풀이해 쓴 것으로 수열을 정하고 4, 14, 194, 37634 를 적는다. 식 (3)은 T(u + u^{−1}) = u² + u^{−2} 이고, 식 (4)는 체에서 α + α^{−1} = 4 이면 T 를 k 번 쓴 값이 α^{2^k} + α^{−2^k} 라는 것이다. (2)는 이것을 체가 아닐 수도 있는 환 R_{n,3} 에서 적은 것이다. 식 (5)는 체에서 u + u^{−1} = 2 인 것이 u = 1 인 것과 같다는 것으로, 확인 질문 '$s_0$을 $4$가 아니라 $2$로 바꾸면 수열은 어떻게 되는가?'의 답이 말하는 것과 겹친다."
   - ref: mathlib4-primality
     loc: "Mathlib/NumberTheory/LucasLehmer.lean, s LucasLehmer.lean:157–161, sMod :168–171, ω 와 ωb :355–367, closed_form :369–384, ω_pow_formula :502–520"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: thery-primality-tests-and-prime-certificate
     loc: "5 Lucas-Lehmer test, Definition 5.5, Theorem 5.1–5.3, pp.7–8"
     checked: original
-    note: "출처는 (Z/nZ)² 위에 D = 3 인 곱셈을 정하고 w = (2, 1), v = (2, n − 1) 에서 w·v = 1 과 w^{2^k} + v^{2^k} 이 수열의 항이라는 것을 보인다. Theorem 5.3 은 그 합이 0 이면 다음 거듭제곱이 −1 이라는 것으로 (3)의 한 방향이다."
+    note: "출처는 (Z/nZ)² 위에 D = 3 인 곱셈을 정하고 w = (2, 1), v = (2, n − 1) 에서 w·v = 1 과 w^{2^k} + v^{2^k} 이 수열의 항이라는 것을 보인다. Theorem 5.3 은 w^{2^{m−2}} + v^{2^{m−2}} = 0 이면 w^{2^{m−1}} ≠ (1, 0) 이고 w^{2^m} = (1, 0) 이라고 진술하며, 증명에서 w^{2^{m−1}} = −(1, 0) 을 얻는다. 이 등식이 (3)의 한 방향이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

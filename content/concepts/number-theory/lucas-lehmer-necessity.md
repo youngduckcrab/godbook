@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 p ≥ 3 에서 (1)을 증명한다. (1 + α)² = 2ω, (1 + α)^{q+1} = −2, 2^{(q+1)/2} = 2 를 차례로 써서 ω^{(q+1)/2} = −1 을 얻는 길이 이 사이트의 증명과 같다. 출처의 α = √3 은 여기의 ξ 이고 ω 는 여기의 α 이다."
   - ref: baker-sesquicentennial-of-m127
-    loc: "Theorem 1 (Lucas–Lehmer), p.3; Proof of Theorem 1, (⇒), pp.4–5; Lucas's proof that M127 is prime, pp.2–3"
+    loc: "첫 문단, p.1; Lucas's proof that M127 is prime, pp.1–3; The Lucas–Lehmer test, 레머를 언급한 문단과 Theorem 1 (Lucas–Lehmer), p.3; Proof of Theorem 1, (⇒), pp.4–5"
     checked: original
-    note: "출처 Theorem 1 은 p 가 3 이상인 소수일 때 (2)와 같은 진술이다. 출처의 (⇒) 증명은 노름이 1 인 원소의 순환군에서 2 + √3 이 제곱이 아니라는 것을 보이는 길이고, 이 사이트는 (1 + ξ)² = 2(2 + ξ) 를 쓰는 다른 계산을 따른다. 체스판과 1876년에 관한 역사 문장의 근거이다."
+    note: "출처 Theorem 1 은 p 가 3 이상인 소수일 때 (2)와 같은 진술이다. 출처의 (⇒) 증명은 노름이 1 인 원소의 순환군에서 2 + √3 이 제곱이 아니라는 것을 보이는 길이고, 이 사이트는 (1 + ξ)² = 2(2 + ξ) 를 쓰는 다른 계산을 따른다. 역사 문장의 근거이기도 하다. 1876년과 39자리는 p.1, 체스판과 레머가 다듬었다는 것은 p.3 에 있다."
   - ref: stein-elementary-number-theory
     loc: "2.4절 Primality Testing, SAGE Example 2.4.5 의 뒷부분(메르센 소수의 표와 is_prime_lucas_lehmer), p.39"
     checked: original

@@ -11,17 +11,17 @@ requires: [divisibility, division-theorem, prime-number, greatest-common-divisor
 proof: full
 sources:
   - ref: thery-primality-tests-and-prime-certificate
-    loc: "6 Pocklington certificate, Theorem 6.3 (Pepin Test), pp.9–10"
+    loc: "6 Pocklington certificate, Definition 6.1 과 Theorem 6.3 (Pepin Test), pp.9–10"
     checked: original
-    note: "출처 Theorem 6.3 은 3^{(F_p −1)/2} ≡ −1 이면 F_p 가 소수라는 한 방향을 크기 조건이 붙은 포클링턴 판정(Theorem 6.2)으로 얻는다. 이 사이트는 프로스 정리를 거쳐 같은 길을 가고, 야코비 기호로 반대 방향도 증명한다. 출처의 Definition 6.1 은 페르마 수를 '2^{2^p} − 1' 로 찍었는데, Theorem 6.3 의 증명에서 F1 = 2^{2^p} 를 쓰므로 + 1 의 잘못이다. 가정 p > 1 대신 이 사이트는 k ≥ 1 로 둔다."
+    note: "출처 Theorem 6.3 은 3^{(F_p −1)/2} ≡ −1 이면 F_p 가 소수라는 한 방향을 크기 조건이 붙은 포클링턴 판정(Theorem 6.2)으로 얻는다. 이 사이트는 프로스 정리를 거쳐 같은 길을 가고, 야코비 기호로 반대 방향도 증명한다. 출처의 Definition 6.1 은 페르마 수를 '2^{2^p} − 1' 로 찍었는데, Theorem 6.3 의 증명에서 F1 = 2^{2^p} 를 쓰고, 이 사이트는 2^{2^k} + 1 로 적는다. 가정 p > 1 대신 이 사이트는 k ≥ 1 로 둔다."
   - ref: mathlib4-primality
-    loc: "Mathlib/NumberTheory/Fermat.lean, pepin_primality Fermat.lean:137–147, pepin_primality' Fermat.lean:149–156"
+    loc: "Mathlib/NumberTheory/Fermat.lean, pepin_primality Fermat.lean:137–148, pepin_primality' Fermat.lean:150–156"
     checked: original
     note: "출처는 3^(2^(2^n − 1)) = −1 이면 2^(2^n) + 1 이 소수라는 한 방향을 루카스의 소수 판정(lucas_primality)에서 얻는다. 지수를 2^(2^n − 1) 로 적는 것이 이 항목의 m 과 같다."
   - ref: gerbessiotis-number-theory-for-computer-science
     loc: "1.9.6 Fermat numbers, Definition 1.17, Theorem 1.24, Example 1.9.5, p.31"
     checked: original
-    note: "출처는 2^{2^k} + 1 을 k ≥ 0 에서 페르마 수라 부르고 k = 0, …, 5 의 값을 적으며, 4294967297 = 641·6700417 이라 다섯째가 합성수라고 한다. (4)의 k = 5 가 그 등식이다."
+    note: "출처는 2^{2^k} + 1 을 k ≥ 0 에서 페르마 수라 부르고 k = 0, …, 5 의 값을 적으며, k = 0, …, 4 의 값은 소수이고 F_5 = 4294967297 = 641·6700417 은 합성수라고 한다. (4)가 적는 값들과 등식이다."
   - ref: judson-abstract-algebra
     loc: "2.2 The Division Algorithm, Historical Note, p.23"
     checked: original

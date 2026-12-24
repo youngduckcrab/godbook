@@ -11,13 +11,13 @@ requires: [divisibility, prime-number, congruence-modulo-n, congruence-arithmeti
 proof: full
 sources:
   - ref: schoof-four-primality-testing-algorithms
-    loc: "2절 A deterministic polynomial time primality test, Theorem 2.1, p.5; 그 증명의 첫 문단(p 를 고르는 곳), p.5, 비둘기집 원리를 쓰는 끝부분, pp.6–7"
+    loc: "2절 A deterministic polynomial time primality test, Theorem 2.1, p.5; 그 증명의 첫 문단(p 를 고르는 곳), p.5, 비둘기집 원리를 쓰는 끝부분, pp.6–7; Algorithm 2.2 와 Proof of correctness, p.8"
     checked: original
     note: "(1)은 출처의 Theorem 2.1 이고 증명도 그 길을 따른다. 출처는 n 을 홀수인 양의 정수로 두고 조건 (iii)을 0 ≤ j < r 에서 요구한다. 이 사이트는 0 ≤ j ≤ r − 2 에서만 요구하고(출처의 Algorithm 2.2 의 (iii)도 0 ≤ j < r − 1 이다), n 이 홀수라는 것은 r ≥ 3 과 (i)에서 나오므로 따로 가정하지 않는다. 출처의 조건 (ii)는 위수가 (log n/ log 2)² 'at least' 이고, 이 사이트는 증명의 끝(p.8)이 쓰는 대로 크다고 둔다. 비둘기집 원리를 쓰는 곱을 출처는 자기동형 σ_p, σ_q (q = n/p)의 곱으로, 이 사이트는 정수 p^i m^j (n = pm)의 법 r 의 동치류로 적는다. (2)와 (3)은 출처의 'Proof of correctness'(p.8)가 하는 말을 진술로 옮긴 것이다."
   - ref: menon-understanding-the-aks-algorithm
-    loc: "3.3절 Proof of Correctness, Lemma 3.3.7, pp.16–17, Lemma 3.3.8, pp.17–18"
+    loc: "3.3절 Proof of Correctness, 소인수 p 를 고르는 문단, p.13, Lemma 3.3.7, pp.16–17, Lemma 3.3.8, pp.17–18"
     checked: original
-    note: "Lemma 3.3.7 도 (n/p)^i p^j (0 ≤ i, j ≤ √t) 꼴의 수들에 비둘기집 원리를 쓴다. 출처는 n 이 p 의 거듭제곱이 아니면 이 수들이 서로 다르다는 데서 군의 크기의 위쪽 어림을 얻고, Lemma 3.3.8 에서 아래쪽 어림과 견주어 모순을 얻는다. 이 사이트는 법 s 의 합동을 등식으로 바꾸어 n 이 p 의 거듭제곱임을 바로 얻는다."
+    note: "p.13 은 O_r(n) > 1 에서 O_r(p) > 1 인 소인수 p 를 잡고, p ≤ r 이면 앞의 단계에서 합성수로 드러나므로 p > r 로 둔다. (1)의 증명의 첫 단계와 같다. Lemma 3.3.7 도 (n/p)^i p^j (0 ≤ i, j ≤ √t) 꼴의 수들에 비둘기집 원리를 쓴다. 출처는 n 이 p 의 거듭제곱이 아니면 이 수들이 서로 다르다는 데서 군의 크기의 위쪽 어림을 얻고, Lemma 3.3.8 에서 아래쪽 어림과 견주어 모순을 얻는다. 이 사이트는 법 s 의 합동을 등식으로 바꾸어 n 이 p 의 거듭제곱임을 바로 얻는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -11,13 +11,21 @@ requires: [divisibility, prime-number, greatest-common-divisor, euclids-lemma, p
 proof: full
 sources:
   - ref: menon-understanding-the-aks-algorithm
-    loc: "3.1절 Basic Idea, Lemma 3.1과 그 증명, p.10"
+    loc: "3.1절 Basic Idea, Lemma 3.1과 그 증명, 다음 문단, p.10; 2.3절 Additional Theorems, Theorem 2.3.1, pp.8–9"
     checked: original
-    note: "출처의 진술은 a 가 법 n 의 가역원일 때 n 이 소수인 것과 (X + a)^n = X^n + a (mod n) 이 동치라는 것으로, 이 항목의 (3)이다. 이 사이트는 어떤 a 에서 등식이 성립하는지를 모두 정해 (2)로 적고 (3)을 그 특별한 경우로 얻는다. 출처의 증명은 합성수 n 의 약수 가운데 a 와 서로소인 것 하나를 잡아 이항계수가 법 n 에서 0 이 아니라고만 적는다. 이 사이트는 소인수 q 에서 C(n, q) 가 q 로 몇 번 나누어떨어지는지를 세어 그 자리를 채운다."
+    note: "출처의 진술은 a 가 법 n 의 가역원일 때 n 이 소수인 것과 (X + a)^n = X^n + a (mod n) 이 동치라는 것으로, 이 항목의 (3)이다. 이 사이트는 어떤 a 에서 등식이 성립하는지를 모두 정해 (2)로 적고 (3)을 그 특별한 경우로 얻는다. 출처의 증명은 합성수 n 의 약수 가운데 a 와 서로소인 것 하나를 잡아 이항계수가 법 n 에서 0 이 아니라고만 적는다. 이 사이트는 소인수 q 에서 C(n, q) 가 q 로 몇 번 나누어떨어지는지를 세어 그 자리를 채운다. Theorem 2.3.1 은 n 이 소수일 때 이항계수가 법 n 에서 0 이라는 것으로 (1)의 계산에 쓰인다. 증명 다음 문단은 이 보조정리를 그대로 판정에 쓰면 계수 n 개를 구해야 한다고 적으며, 직관의 마지막 문단과 같은 말이다."
   - ref: schoof-four-primality-testing-algorithms
     loc: "2절 A deterministic polynomial time primality test, Algorithm 2.2 뒤의 Proof of correctness, p.8"
     checked: original
     note: "출처는 n 이 소수이면 판정을 통과한다는 것을 'by Fermat’s little theorem' 이라고만 적는다. (1)이 그 자리의 계산이다."
+  - ref: judson-abstract-algebra
+    loc: "22.1 Structure of a Finite Field, Lemma 22.3 (Freshman's Dream)과 그 증명, pp.278–279"
+    checked: original
+    note: "출처는 표수가 소수 p 인 정역에서 (a + b)^{p^n} = a^{p^n} + b^{p^n} 임을 이항계수가 p 로 나누어떨어진다는 것으로 증명한다. n = 1 인 경우를 ℤ_p[X] 의 X 와 [a] 에 쓰면 (1)의 첫 단계가 된다."
+  - ref: stein-elementary-number-theory
+    loc: "2.4절 Primality Testing, 카마이클 수를 말하는 문단, p.37"
+    checked: original
+    note: "출처는 n 과 서로소인 모든 a 에서 a^{n−1} ≡ 1 (mod n) 인 합성수를 카마이클 수라 하고, 그 첫째가 561 이라고 적는다. 직관과 예시 '$561$'이 쓰는 수이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

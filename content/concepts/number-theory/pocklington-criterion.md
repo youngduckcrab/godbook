@@ -11,9 +11,9 @@ requires: [divisibility, prime-number, prime-factorization-exists, greatest-comm
 proof: full
 sources:
   - ref: thery-primality-tests-and-prime-certificate
-    loc: "6 Pocklington certificate, Theorem 6.1 과 Theorem 6.2, p.9"
+    loc: "6 Pocklington certificate, Theorem 6.1 과 Theorem 6.2, p.9; Theorem 6.5, p.10"
     checked: original
-    note: "출처 Theorem 6.1 은 N − 1 = F1·R1, F1 > 1, R1 > 0 에서 같은 가정으로 N 의 모든 소인수가 F1 을 법으로 1 과 합동이라고 진술하고, Theorem 6.2 는 거기에 크기 조건을 더해 N 이 소수라고 한다. 크기 조건은 진술에 'F1 > N' 으로 찍혀 있으나 증명은 √N < F1 만 쓴다. 이 사이트의 (1)은 Theorem 6.1 과 같은 길(소인수를 법으로 한 a 의 위수가 q 의 거듭제곱을 모두 품는다)로 증명하되, 소수의 거듭제곱마다 나누는 것을 모으는 단계를 최대공약수로 적는다. (2)의 크기 조건은 제곱근 없이 (F + 1)² > N 으로 적으며, 증명이 쓰는 조건 F1² > N 이면 이 조건도 성립한다. F = 1 도 허락한다. 나눗셈 기호 (N − 1)/p 대신 N − 1 = q·m 의 m 을 쓴다."
+    note: "출처 Theorem 6.1 은 N − 1 = F1·R1, F1 > 1, R1 > 0 에서 같은 가정으로 N 의 모든 소인수가 F1 을 법으로 1 과 합동이라고 진술하고, Theorem 6.2 는 거기에 크기 조건을 더해 N 이 소수라고 한다. 크기 조건은 진술에 'F1 > N' 으로 찍혀 있으나 증명은 √N < F1 만 쓴다. 이 사이트의 (1)은 Theorem 6.1 과 같은 길(소인수를 법으로 한 a 의 위수가 q 의 거듭제곱을 모두 품는다)로 증명하되, 소수의 거듭제곱마다 나누는 것을 모으는 단계를 최대공약수로 적는다. (2)의 크기 조건은 제곱근 없이 (F + 1)² > N 으로 적으며, 증명이 쓰는 조건 F1² > N 이면 이 조건도 성립한다. F = 1 도 허락한다. 출처의 Theorem 6.5 도 Theorem 6.1 에서 소인수가 F1 을 법으로 1 과 합동이라는 것을 가져와 √N 보다 작은 F1 에도 쓸 수 있는 크기 조건을 주지만, 조건의 꼴이 (2)와 다르다. 나눗셈 기호 (N − 1)/p 대신 N − 1 = q·m 의 m 을 쓴다."
   - ref: schoof-four-primality-testing-algorithms
     loc: "4절 The elliptic curve primality test, Theorem 4.1 과 그 증명, 다음 문단, p.17"
     checked: original

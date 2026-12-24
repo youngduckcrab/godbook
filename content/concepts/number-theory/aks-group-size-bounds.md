@@ -13,9 +13,9 @@ sources:
   - ref: schoof-four-primality-testing-algorithms
     loc: "2절 A deterministic polynomial time primality test, Proof of Theorem 2.1의 G, H, Γ와 Claim, p.6; Proof of the claim의 (∗)와 (∗∗), pp.7–8"
     checked: original
-    note: "출처의 G, H, Γ, s 와 두 어림을 따른다. (4)는 출처의 (∗), (5)는 (∗∗), (7)은 Claim 에 해당한다. 출처는 Γ 를 자기동형의 군의 부분군으로 두고 이 사이트는 U(r) 의 부분군으로 둔다. (3)을 출처는 Γ 에서 Z/sZ 의 가역원의 군으로 가는 준동형으로 말하고, 이 사이트는 H 의 생성원으로 바로 보인다. (5)의 증명에서 출처는 곱 ∏(ζ_r + j) 가운데 같을 수 있는 것은 J 가 공집합인 것과 전체인 것뿐이라고 적는다. 전체인 J 와 공집합이 아닌 J′ 의 곱이 같지 않다는 까닭은 따로 적혀 있지 않아, 이 사이트는 X + j 가 원분다항식을 나누지 않는다는 것으로 그 경우를 채운다. 0, …, r − 2 가 법 p 에서 서로 다르다는 것도 p > r 에서 나온다고 밝혀 적는다. 출처의 Theorem 2.1 의 조건 (ii)는 위수가 (log n/log 2)² 'at least' 이고 증명의 끝(p.8)은 'larger than' 을 쓴다. 이 사이트의 (7)은 크다는 가정을 쓴다."
+    note: "출처의 G, H, Γ, s 와 두 어림을 따른다. (4)는 출처의 (∗), (5)는 (∗∗), (7)은 Claim 에 해당한다. 출처는 Γ 를 자기동형의 군의 부분군으로 두고 이 사이트는 U(r) 의 부분군으로 둔다. (3)을 출처는 Γ 에서 Z/sZ 의 가역원의 군으로 가는 준동형으로 말하고, 이 사이트는 H 의 생성원으로 바로 보인다. (5)의 증명에서 출처는 곱 ∏(ζ_r + j) 가운데 같을 수 있는 것은 J 가 공집합인 것과 전체인 것뿐이라고 적는다. 전체인 J 와 공집합이 아닌 J′ 의 곱이 같지 않다는 까닭은 따로 적혀 있지 않아, 이 사이트는 X + j 가 원분다항식을 나누지 않는다는 것으로 그 경우를 채운다. 0, …, r − 2 가 법 p 에서 서로 다르다는 것도 p > r 에서 나온다고 밝혀 적는다. 출처의 Theorem 2.1 의 조건 (ii)는 위수가 (log n/log 2)² 'at least' 이고 증명의 끝(p.8)은 'larger than' 을 쓴다. 이 사이트의 (7)은 크다는 가정을 쓴다. p.6 은 n 이 소수이면 G 가 A* 전체이고 Γ 가 σ_p 로 생성된다고도 적으며, 확인 질문 '$n = p$, 곧 $m = 1$이면 $G$와 $\\Gamma$는 무엇인가?'와 겹친다."
   - ref: menon-understanding-the-aks-algorithm
-    loc: "3.3절 Proof of Correctness, Theorem 3.3.3–3.3.4, p.14, 군 G1과 G2의 정의와 Lemma 3.3.6, pp.15–16"
+    loc: "3.3절 Proof of Correctness, Theorem 3.3.3–3.3.4, pp.14–15, 군 G1과 G2의 정의와 Lemma 3.3.6, pp.15–16"
     checked: original
     note: "출처는 다른 길을 간다. (X + a)^m = X^m + a 가 성립하는 수 m 을 introspective 라 부르고, 그런 수들과 다항식들이 곱에 닫혀 있음을 보인 뒤 체 안의 군의 크기를 이항계수로 아래에서 누른다. (2)와 하는 일이 같은 것은 앞의 두 정리이다. 출처의 G1 은 n/p 와 p 의 거듭제곱의 곱들을 법 r 에서 본 것으로 이 항목의 Γ 와 같은 군이고, 그 크기 t 가 log² n 보다 크다는 것이 (7)의 첫 부분이다."
 status: reviewed

@@ -11,13 +11,17 @@ requires: [divisibility, prime-number, congruence-modulo-n, residues-modulo-n, e
 proof: full
 sources:
   - ref: schoof-four-primality-testing-algorithms
-    loc: "2절 A deterministic polynomial time primality test, 첫 문단과 Proof of Theorem 2.1의 첫 문단, p.5; Proof of the claim, p.7"
+    loc: "2절 A deterministic polynomial time primality test, 첫 문단과 Proof of Theorem 2.1의 앞부분, pp.5–6; Proof of the claim, p.7; Running time analysis, p.8; Remark 2, p.9"
     checked: original
-    note: "출처는 1 의 원시 r제곱근 ζ_r 을 붙인 환 Z[ζ_r] 을 (n) 으로 나눈 환에서 계산하고, 소수 p 에서 A = Z[ζ_r]/(p) 라 쓴다. p.8 은 Z[ζ_r]/(n) 이 Z[X]/(Φ_r(X), n) 과 동형이라고 적는다. 이 사이트는 법 n 의 다항식환의 몫환으로 바로 정의한다. ζ_r 을 ζ_r^k 로 보내는 자기동형을 출처는 증명 없이 쓰고 σ_k 라 쓴다((3)의 θ_k). p 에 해당하는 것이 프로베니우스 자기동형이라는 것((5))도 그렇다. (6)의 (iii)은 출처가 p.7 에서 단사임을 보이는 논법에 들어 있다. 출처는 극대 아이디얼 하나로 나눈 체를 쓰고, a − 1 = f(ζ_r) 의 f 를 원분다항식이 나눈다는 것으로 끝낸다. 이 사이트는 f 의 차수를 r − 2 이하로 잡아 체 안의 근의 개수로 끝낸다. (7)의 ζ + c 가 가역원이라는 것은 출처가 0 ≤ j < r − 1 인 ζ_r + j 에 대해, 원분다항식의 기약 인수의 차수가 2 이상이라는 것으로 보인다."
+    note: "출처는 1 의 원시 r제곱근 ζ_r 을 붙인 환 Z[ζ_r] 을 (n) 으로 나눈 환에서 계산하고, 소수 p 에서 A = Z[ζ_r]/(p) 라 쓴다. p.8 은 Z[ζ_r]/(n) 이 Z[X]/(Φ_r(X), n) 과, Remark 2(p.9)는 (Z/nZ)[X]/(Φ_r(X)) 와 동형이라고 적는다. 이 사이트는 법 n 의 다항식환의 몫환으로 바로 정의한다. ζ_r 을 ζ_r^k 로 보내는 자기동형을 출처는 증명 없이 쓰고 σ_k 라 쓴다((3)의 θ_k). p 에 해당하는 것이 프로베니우스 자기동형이라는 것((5))도 그렇다. (6)의 (iii)은 출처가 p.7 에서 단사임을 보이는 논법에 들어 있다. 출처는 극대 아이디얼 하나로 나눈 체를 쓰고, 그 체가 1 의 원시 r제곱근으로 생성된다고 적는다(p.6. (6)의 (i), (ii)에 해당한다). 단사의 증명은 a − 1 = f(ζ_r) 의 f 를 원분다항식이 나눈다는 것으로 끝낸다. 이 사이트는 f 의 차수를 r − 2 이하로 잡아 체 안의 근의 개수로 끝낸다. (7)의 ζ + c 가 가역원이라는 것은 출처가 0 ≤ j < r − 1 인 ζ_r + j 에 대해, 원분다항식의 기약 인수의 차수가 2 이상이라는 것으로 보인다."
   - ref: menon-understanding-the-aks-algorithm
-    loc: "3.1절 Basic Idea, p.11; 3.3절 Proof of Correctness, pp.13–14"
+    loc: "3.1절 Basic Idea, p.11; 3.3절 Proof of Correctness, pp.13–14, Theorem 3.3.5와 다음 두 문단, p.15"
     checked: original
-    note: "출처는 X^r − 1 로 나눈 나머지로 계산한다. (X + a)^n = X^n + a 를 X^r − 1 과 n 을 법으로 견주는 것과, n 의 소인수 p 로 법을 바꾸는 것은 (4)와 같은 일을 X^r − 1 에서 하는 것이다."
+    note: "출처는 X^r − 1 로 나눈 나머지로 계산한다. (X + a)^n = X^n + a 를 X^r − 1 과 n 을 법으로 견주는 것과, n 의 소인수 p 로 법을 바꾸는 것은 (4)와 같은 일을 X^r − 1 에서 하는 것이다. Theorem 3.3.5 는 r째 원분다항식의 F_p 위의 기약 인수의 차수에 관한 것으로 증명 없이 인용되며, 출처는 거기서 기약 인수 h(X) 의 차수가 1 보다 크다는 것을 얻고 체 F_p[X]/h(X) 에서 계산한다. (6)의 (i)과 (7)에 해당한다."
+  - ref: judson-abstract-algebra
+    loc: "21.1 Extension Fields, Example 21.2와 Figure 21.3–21.4, p.261"
+    checked: original
+    note: "출처는 Z_2[x]/⟨x² + x + 1⟩ 이 원소가 넷인 체라는 것을 보이고 덧셈표와 곱셈표를 적으며 (1 + α)² = α 를 계산한다. 예시 '$A_{2,3}$'과 같은 환이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
