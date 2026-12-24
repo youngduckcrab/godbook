@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "출처는 평행선에 관한 공리를 쓰지 않는 neutral plane 에서 각의 합이 π 이하라는 것(11.10)을 르장드르의 증명으로 보이고, 원판에서 원호와 유클리드 선분을 견주어 한 h-line 위에 있지 않은 h-triangle 의 defect 가 양수라는 것(13.10)을 얻는다. 이 항목은 각의 코사인 법칙에서 부등식을 얻는다. (2)는 11.12 와 같은 내용이고 출처는 연습문제로 둔다. 11.16 의 (e)와 (f)는 defect 가 0 인 삼각형이 있는 것과 네 각이 모두 직각인 사각형이 있는 것이 저마다 neutral plane 이 유클리드 평면인 것과 같다는 말인데, 출처는 증명하지 않는다고 밝힌다. (4)는 𝔥 에서 뒤의 사각형이 없음을 뜻한다. (5)의 마지막 문장은 13.2 의 한 방향, 곧 공통수선을 갖는 서로 다른 두 h-line 이 만나지 않는다는 것을 담는다."
   - ref: martelli-geometric-topology
-    loc: "2.1.6 The Poincaré disc, Exercise 2.1.18 앞의 설명, p.51"
+    loc: "2.1.6 The Poincaré disc, Exercise 2.1.18 앞의 설명, p.51, Figure 2.3, p.52; 2.2.4 Incident, parallel, and ultraparallel subspaces, Proposition 2.2.3, p.60–61; 3.2.3 Polygons, Proposition 3.2.9 와 그 뒤, p.80–81"
     checked: original
-    note: "출처는 원판의 그림에서 α + β + γ < π 임을 쉽게 확인한다고 적는다. (1)의 진술이다."
+    note: "출처는 원판의 그림에서 α + β + γ < π 임을 쉽게 확인한다고 적는다. (1)의 진술이다. 3.2.9 는 다각형의 넓이를 안쪽 각으로 적는 식이고, 삼각형이면 넓이가 이 항목의 각의 결손과 같다. 2.2.3 은 두 부분공간이 무한원까지 만나지 않으면 둘에 모두 수직인 측지선이 정확히 하나 있다고 하는데, (5)의 마지막 문장과는 방향이 거꾸로이다."
+  - ref: petrunin-euclidean-plane
+    loc: "5 Perpendicular lines, C Uniqueness of a perpendicular, 5.6 Theorem, p.38–39; F The perpendicular is shortest, 5.14 Classroom exercise, p.42; 12 Hyperbolic plane, A The conformal disc model, 12.5 Exercise, p.93"
+    checked: original
+    note: "5.14 는 한 각이 직각이거나 둔각이면 나머지 두 각이 예각이라는 연습문제로 (5)의 첫 문장이다. 5.6 과 12.5 는 한 점에서 한 직선에 그은 수선이 하나라는 것이고, 마지막 확인 질문과 같은 내용이다."
+  - ref: shifrin-differential-geometry
+    loc: "3.2 An Introduction to Hyperbolic Geometry, p.92; Exercises 3.2 의 2, p.97"
+    checked: original
+    note: "출처는 가우스–보네 정리의 따름으로 측지선 삼각형의 넓이가 π 에서 세 각의 합을 뺀 것이라고 적는다. 이 수가 이 항목의 각의 결손이다. 연습문제 2 는 한 측지선에 수직인 두 측지선에 대해 무엇을 말할 수 있는지 묻는데, (5)의 마지막 문장이 답의 하나이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

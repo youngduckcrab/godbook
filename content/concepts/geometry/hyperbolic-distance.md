@@ -10,17 +10,17 @@ summary: "상반평면의 두 점의 쌍곡 거리를, 유클리드 거리의 �
 requires: [complex-number, complex-conjugate, modulus-of-complex-number, complex-triangle-inequality, real-order-axioms, order-properties-of-reals, absolute-value, power-of-a-real-number, square-root-exists, natural-logarithm, laws-of-logarithm, exponential-function, laws-of-exponential-function, hyperbolic-cosine-and-sine, hyperbolic-tangent-and-inverses, metric-space, upper-half-plane, cayley-transform, schwarz-pick-theorem]
 sources:
   - ref: mathlib4-upper-half-plane
-    loc: "dist, dist_eq, sinh_half_dist, cosh_half_dist, tanh_half_dist, cosh_dist, dist_triangle, cosh_dist', dist_of_re_eq, dist_log_im_le, dist_coe_le, le_dist_coe, Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean:38–124, 202–247"
+    loc: "dist, dist_eq, sinh_half_dist, cosh_half_dist, tanh_half_dist, exp_half_dist, cosh_dist, dist_triangle, cosh_dist', dist_of_re_eq, dist_log_im_le, im_div_exp_dist_le, dist_coe_le, le_dist_coe, Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean:38–124, 202–247"
     checked: original
-    note: "출처는 거리를 2 arsinh(|z − w|/(2√(Im z Im w))) 로 정의하고 (2)의 세 반각 꼴과 (1)의 두 꼴을 증명한다. 이 항목은 (1)의 첫째 꼴을 정의로 삼는다. (2)에 의해 두 정의는 같은 수를 준다. (4)의 삼각부등식을 출처는 반각의 덧셈 공식과 평면의 네 점의 부등식으로 증명하고, 이 항목은 슈바르츠–픽 정리의 부등식으로 증명한다. (5)는 출처의 dist_of_re_eq 와 dist_log_im_le 이고, (7)은 dist_coe_le 와 le_dist_coe 이다."
+    note: "출처는 거리를 2 arsinh(|z − w|/(2√(Im z Im w))) 로 정의하고 (2)의 세 반각 꼴과 (1)의 두 꼴을 증명한다. 이 항목은 (1)의 첫째 꼴을 정의로 삼는다. (2)에 의해 두 정의는 같은 수를 준다. (4)의 삼각부등식을 출처는 반각의 덧셈 공식과 평면의 네 점의 부등식으로 증명하고, 이 항목은 슈바르츠–픽 정리의 부등식으로 증명한다. (5)는 출처의 dist_of_re_eq 와 dist_log_im_le 이고, (7)은 dist_coe_le 와 le_dist_coe 이다. exp_half_dist 는 exp(d/2) 를 |z − w| + |z − w̄| 를 2√(Im z Im w) 로 나눈 것으로 적고, (2)의 로그 꼴과 통한다. im_div_exp_dist_le 는 Im z·exp(−d) ≤ Im w 이고, 마지막 확인 질문의 답에서 쓰는 아래 한계이다."
   - ref: petrunin-euclidean-plane
-    loc: "12 Hyperbolic plane, A The conformal disc model, Hyperbolic distance, p.93; D Axioms, 12.12 Claim, 12.13 Claim, p.97, 12.14 Claim, p.98"
+    loc: "12 Hyperbolic plane, A The conformal disc model, Hyperbolic distance, 12.4 Exercise, p.93; D Axioms, 12.12 Claim, 12.13 Claim, p.97, 12.14 Claim, p.98; E Hyperbolic trigonometry, 12.25 Advanced exercise, p.102"
     checked: original
-    note: "출처는 원판에서 두 점의 거리를 이상점과의 교차비의 로그로 정의하고 'h-distance' 라 부르며, 0 이상이고 같은 점에서만 0 이라는 것, 대칭, 삼각부등식을 세 Claim 으로 증명한다. (4)와 같은 내용이고, 정의와 증명은 다르다."
+    note: "출처는 원판에서 두 점의 거리를 이상점과의 교차비의 로그로 정의하고 'h-distance' 라 부르며, 0 이상이고 같은 점에서만 0 이라는 것, 대칭, 삼각부등식을 세 Claim 으로 증명한다. (4)와 같은 내용이고, 정의와 증명은 다르다. 12.25 는 원판의 두 점에서 거리의 반의 ch, sh, th 와 거리의 ch 를 단위원에 대한 역점까지의 유클리드 거리로 적는 연습문제이고, (2)의 세 식과 (1)의 원판 쪽 진술이다. 12.4 는 원판의 중심에서 시작하여 유클리드 거리가 같은 두 토막의 쌍곡 거리가 다르다는 연습문제이고, 예시 '같은 유클리드 거리와 다른 쌍곡 거리'와 같은 발상이다."
   - ref: martelli-geometric-topology
-    loc: "2.1.5 Lines, Proposition 2.1.15, p.49"
+    loc: "2.1.5 Lines, Proposition 2.1.15, p.49; 2.2.1 Points at infinity, Proposition 2.2.2 의 증명, p.59"
     checked: original
-    note: "출처는 쌍곡면 모형의 두 점 p, q 에서 cosh(d(p, q)) = −⟨p, q⟩ 임을 보인다. 거리의 쌍곡코사인이 좌표의 유리식이라는 점이 (1)과 같다. 출처의 거리는 리만 계량에서 나온다."
+    note: "출처는 쌍곡면 모형의 두 점 p, q 에서 cosh(d(p, q)) = −⟨p, q⟩ 임을 보인다. 거리의 쌍곡코사인이 좌표의 유리식이라는 점이 (1)과 같다. 출처의 거리는 리만 계량에서 나온다. 2.2.2 의 증명은 반공간 모형에서 한 세로선 위의 두 점의 거리가 높이의 비의 로그의 절댓값이라는 것을 쓴다. 차원이 2 이면 (5)의 마지막 식이다."
   - ref: shifrin-differential-geometry
     loc: "3.2 An Introduction to Hyperbolic Geometry, Example 1, p.92–93; Exercises 3.2 의 1, 12(d), p.97, 99"
     checked: original

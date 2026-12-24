@@ -11,7 +11,7 @@ requires: [complex-number, modulus-of-complex-number, power-of-a-real-number, sq
 proof: full
 sources:
   - ref: mathlib4-upper-half-plane
-    loc: "center, cmp_dist_eq_cmp_dist_coe_center, instance MetricSpace ℍ, image_coe_closedBall, image_coe_ball, image_coe_sphere, instance ProperSpace ℍ, Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean:127–166, 249–309"
+    loc: "center, cmp_dist_eq_cmp_dist_coe_center, instance MetricSpace ℍ, image_coe_closedBall, image_coe_ball, image_coe_sphere, instance ProperSpace ℍ, Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean:127–167, 249–309"
     checked: original
     note: "출처는 중심 z, 반지름 r 인 쌍곡원의 유클리드 중심을 Re z + i Im z cosh r 로 두고, 열린 공·닫힌 공·구면의 상이 반지름 Im z sinh r 인 유클리드 원판과 원이라는 것을 보인다. (1)과 같다. 거리의 위상이 부분공간 위상과 같다는 것과 닫힌 공이 콤팩트라는 것도 증명한다. (3)의 앞부분, (4)의 앞부분과 같다."
   - ref: petrunin-euclidean-plane
@@ -21,7 +21,7 @@ sources:
   - ref: martelli-geometric-topology
     loc: "2.1.5 Lines, Corollary 2.1.13, p.49; 2.1.11 Balls in the conformal models, Proposition 2.1.30, p.57"
     checked: original
-    note: "출처는 두 등각 모형에서 공이 유클리드 공이라는 것(2.1.30)을 대칭과 반전으로 보이고, 'The centre of the ball is not its Euclidean centre in general!' 라고 덧붙인다. 2.1.13 은 쌍곡공간이 완비라는 것이다. (1), (5)와 같은 내용이다."
+    note: "출처는 두 등각 모형에서 공이 유클리드 공이라는 것(2.1.30)을 대칭과 반전으로 보이고, 'The centre of the ball is not its Euclidean centre in general!' 라고 덧붙인다. 2.1.13 은 쌍곡공간이 완비라는 것이다. (1), (5)와 같은 내용이다. 이 덧붙인 말은 상반평면의 두 중심을 묻는 첫째 확인 질문과 같은 물음이다."
   - ref: shifrin-differential-geometry
     loc: "3.2 An Introduction to Hyperbolic Geometry, Exercises 3.2 의 10, p.98"
     checked: original

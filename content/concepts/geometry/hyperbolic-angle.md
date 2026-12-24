@@ -11,13 +11,21 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "12 Hyperbolic plane, A The conformal disc model, Hyperbolic angles, p.93; C Auxiliary statements, 12.7 Main observation (c), p.94–95; D Axioms, 12.16 Claim, 12.17 Claim, p.99; 13 Geometry of the h-plane, D Hyperbolic triangles, 13.12 Exercise, p.109"
+    loc: "12 Hyperbolic plane, A The conformal disc model, Hyperbolic angles, 12.5 Exercise, p.93; C Auxiliary statements, 12.7 Main observation (c), p.94–95; D Axioms, 12.16 Claim, 12.17 Claim, p.99; 13 Geometry of the h-plane, D Hyperbolic triangles, 13.12 Exercise, p.109"
     checked: original
-    note: "출처는 원판에서 두 h-half-line 의 꼭짓점에서의 접선 사이의 유클리드 각을 h-angle measure 로 정한다. 출처의 각은 부호가 있고 2π 의 정수배를 빼고 센다. 이 항목의 각은 0 이상 π 이하의 실수이고, 꼭짓점을 원판의 중심으로 옮긴 뒤 두 반지름의 방향으로 정한다. (4)가 두 정의를 잇는다. 12.7 의 (c)는 absolute 와 직교하는 원에 대한 반전이 각의 부호를 바꾼다는 것이고, (3)의 ref₀ 에 관한 부분과 같은 내용이다. 12.16 은 주어진 각의 반직선이 하나라는 것으로 (5)와, 12.17 은 부호 있는 각의 덧셈으로 (7)과 통한다. 13.12 는 각을 보존하는 전단사가 거리도 보존한다는 연습문제이다."
+    note: "출처는 원판에서 두 h-half-line 의 꼭짓점에서의 접선 사이의 유클리드 각을 h-angle measure 로 정한다. 출처의 각은 부호가 있고 2π 의 정수배를 빼고 센다. 이 항목의 각은 0 이상 π 이하의 실수이고, 꼭짓점을 원판의 중심으로 옮긴 뒤 두 반지름의 방향으로 정한다. (4)가 두 정의를 잇는다. 12.7 의 (c)는 absolute 와 직교하는 원에 대한 반전이 각의 부호를 바꾼다는 것이고, (3)의 ref₀ 에 관한 부분과 같은 내용이다. 12.16 은 주어진 각의 반직선이 하나라는 것으로 (5)와, 12.17 은 부호 있는 각의 덧셈으로 (7)과 통한다. 13.12 는 각을 보존하는 전단사가 거리도 보존한다는 연습문제이다. 12.5 는 h-line 밖의 점에서 그 h-line 에 수직인 h-line 이 하나라는 연습문제이고, (8)의 마지막 문장은 점이 직선 위에 있는 경우이다."
   - ref: martelli-geometric-topology
     loc: "2.1.6 The Poincaré disc, Proposition 2.1.16 뒤의 설명, p.51; 3.2.3 Polygons, 첫 문단, p.80"
     checked: original
     note: "출처는 원판 모형의 계량이 유클리드 계량의 양수배이므로 이웃한 두 벡터 사이의 각이 유클리드 각과 같다고 적는다. (4)의 내용이다. 3.2.3 은 이상점인 꼭짓점의 안쪽 각을 0 으로 정의하고, 이 항목의 약속도 같다."
+  - ref: petrunin-euclidean-plane
+    loc: "5 Perpendicular lines, C Uniqueness of a perpendicular, 5.6 Theorem, p.38–39"
+    checked: original
+    note: "주어진 점을 지나고 주어진 직선에 수직인 직선이 정확히 하나라는 정리이고, 유클리드 평면과 쌍곡평면에 함께 통한다. 점이 직선 위에 있는 경우가 (8)의 마지막 문장이다."
+  - ref: shifrin-differential-geometry
+    loc: "3.2 An Introduction to Hyperbolic Geometry, p.95"
+    checked: original
+    note: "출처는 행렬식이 1 인 실수 계수의 일차분수변환이 실수축과 각을 보존한다고 적는다. (3)의 h_A 에 관한 부분이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

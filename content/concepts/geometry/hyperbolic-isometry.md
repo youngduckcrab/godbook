@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 실수만큼의 가로 이동, 양수배, SL(2, ℝ) 의 원소의 작용이 거리를 보존한다는 것을 증명한다. (1)과 같은 내용이다. 출처는 z 를 −1/z 로 보내는 것을 거리의 식으로 확인한 뒤 원소를 이런 세 가지의 합성으로 나누고, 이 항목은 상반평면의 슈바르츠–픽 부등식의 등호로 한 번에 증명한다."
   - ref: martelli-geometric-topology
-    loc: "2.1.10 Isometries of the conformal models, Proposition 2.1.27, p.56"
+    loc: "2.1.2 Isometries of the hyperboloid, Corollary 2.1.6, p.47; 2.1.10 Isometries of the conformal models, Proposition 2.1.27, p.56"
     checked: original
-    note: "출처는 반공간 모형에서 가로 이동, 확대, 경계와 직교하는 구에 대한 반전이 등거리사상임을 리만 계량이 보존된다는 것으로 보인다. 차원이 2 일 때 앞의 둘은 (1)의 특별한 경우이다."
+    note: "출처는 반공간 모형에서 가로 이동, 확대, 경계와 직교하는 구에 대한 반전이 등거리사상임을 리만 계량이 보존된다는 것으로 보인다. 차원이 2 일 때 앞의 둘은 (1)의 특별한 경우이다. 2.1.6 은 한 점의 정규직교 틀을 다른 점의 정규직교 틀로 옮기는 등거리사상이 정확히 하나라는 것이고, 점 하나와 방향으로 정한다는 점에서 (4)와 통한다."
   - ref: petrunin-euclidean-plane
     loc: "12 Hyperbolic plane, C Auxiliary statements, 12.6 Lemma, p.94, 12.7 Main observation, p.94–95"
     checked: original
@@ -24,7 +24,15 @@ sources:
   - ref: shifrin-differential-geometry
     loc: "3.2 An Introduction to Hyperbolic Geometry, p.94–95; Exercises 3.2 의 8, 9, p.98"
     checked: original
-    note: "출처는 행렬식이 1 인 실수 계수의 일차분수변환이 상반평면의 등거리사상임을 제1 기본형식이 보존된다는 것으로 보인다. 연습문제 8 은 그 합성과 역이 행렬의 곱과 역에 대응한다는 것, 9 는 직선 u = 0 에 대한 반사가 r(z) = −z̄ 라는 것이다. 9 의 함수가 이 항목의 ref₀ 이다."
+    note: "출처는 행렬식이 1 인 실수 계수의 일차분수변환이 상반평면의 등거리사상임을 제1 기본형식이 보존된다는 것으로 보인다. 연습문제 8 은 그 합성과 역이 행렬의 곱과 역에 대응한다는 것, 9 는 직선 u = 0 에 대한 반사가 r(z) = −z̄ 라는 것이다. 9 의 함수가 이 항목의 ref₀ 이다. p.94 의 설명은 등거리사상을 정하려면 한 점이 가는 곳과 그 점의 단위 접벡터 하나가 가는 곳을 말해야 한다고 적는데, 반례 '한 점만 정하면 등거리사상은 하나가 아니다'와 통한다."
+  - ref: fornaess-complex-dynamics
+    loc: "Lemma 3.7 과 그 앞의 푸앵카레 계량 문단 (p.29)"
+    checked: original
+    note: "출처는 단위 원판의 정칙함수가 자기동형이 아니면 서로 다른 두 점의 푸앵카레 거리를 반드시 줄인다는 것을 슈바르츠 보조정리로 보이고, 원판의 자기동형이 그 거리를 보존한다고 적는다. (3)의 원판 쪽 진술이다. 출처의 계량은 접벡터 ξ 의 길이를 |ξ| 를 1 − |z|² 으로 나눈 것으로 정하므로 그 거리는 이 사이트의 쌍곡 거리의 반이다."
+  - ref: lebl-guide-complex-analysis
+    loc: "3.5.1 소절 Schwarz's lemma, Exercise 3.5.2 (p.87); 3.5.2 소절 Automorphisms of the disc, Exercise 3.5.7 (p.89), Exercise 3.5.10 (p.90)"
+    checked: original
+    note: "3.5.2 는 상반평면의 정칙함수가 i 를 고정할 때의 부등식이고, (3)에서 w = f(w) = i 인 경우를 거리 대신 케일리 변환의 절댓값으로 적은 것이다. 3.5.10 은 원판의 슈바르츠–픽 보조정리와 등호의 조건으로 (3)의 근거가 되는 부등식이다. 3.5.7 은 상반평면의 자기동형이 (1)의 함수 꼴이라는 연습문제이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

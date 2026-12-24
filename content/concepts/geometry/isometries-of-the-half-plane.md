@@ -26,6 +26,14 @@ sources:
     loc: "4 Congruent triangles, 4.8 Exercise, p.34"
     checked: original
     note: "한 직선 위에 있지 않은 세 점을 고정하는 평면의 등거리사상이 항등함수라는 연습문제이다. (5)의 (iii)에서 두 사상 가운데 하나를 항등함수로 둔 것과 같은 말이고, 출처는 유클리드 평면과 쌍곡평면에 함께 통하는 공리로 다룬다."
+  - ref: martelli-geometric-topology
+    loc: "2.1.2 Isometries of the hyperboloid, Corollary 2.1.6, p.47; 2.1.10 Isometries of the conformal models, Proposition 2.1.29 의 증명, p.57"
+    checked: original
+    note: "2.1.6 은 한 점의 정규직교 틀을 다른 점의 틀로 옮기는 등거리사상이 정확히 하나라는 것이다. 차원이 2 이면 첫 벡터를 정했을 때 틀이 둘이고, (5)의 (i)에서 등거리사상이 둘인 것과 맞는다. 2.1.29 의 증명은 초평면 하나를 점마다 고정하고 항등함수가 아닌 등거리사상이 그 초평면에 대한 반사뿐이라는 것을 쓴다. 두 점을 고정하는 등거리사상의 수를 묻는 마지막 확인 질문의 답과 통한다."
+  - ref: lebl-guide-complex-analysis
+    loc: "3.5.2 소절 Automorphisms of the disc, Exercise 3.5.6, Exercise 3.5.7, p.89"
+    checked: original
+    note: "3.5.7 은 상반평면의 자기동형이 실수 계수이고 ad − bc > 0 인 일차분수변환이라는 연습문제이고 (3)에서 h_A 꼴 전체가 자기동형군과 같다는 것에 해당한다. 3.5.6 은 원판의 서로 다른 두 점을 맞바꾸는 자기동형이 하나라는 연습문제이고, (5)의 (i)에서 z′ = w, w′ = z 인 경우의 h_A 꼴 쪽이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

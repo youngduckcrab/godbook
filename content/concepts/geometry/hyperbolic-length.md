@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 상반평면 {(u, v) : v > 0} 에 제1 기본형식 E = G = 1/v², F = 0 을 주고 곡선의 길이를 그것으로 잰다. 곡선 (u(t), v(t)) 의 길이는 √(u′² + v′²)/v 의 적분이고, (1)과 같다. Example 1 은 세로 선분과 반원의 호의 길이를 구한다. 일차분수변환이 이 형식을 보존한다는 계산(p.95)이 (3)의 앞부분과 같다. 예시 '세로 선분과 가로 선분'의 앞의 값은 Example 1 의 것이다."
   - ref: martelli-geometric-topology
-    loc: "2.1.8 The half-space model, Proposition 2.1.23, p.54–55; 2.1.10 Isometries of the conformal models, Proposition 2.1.27, p.56"
+    loc: "2.1.8 The half-space model, Proposition 2.1.23, p.54–55; 2.1.10 Isometries of the conformal models, Proposition 2.1.27, p.56; 2.2.1 Points at infinity, Figure 2.9, p.59"
     checked: original
-    note: "출처는 반공간 모형의 리만 계량이 유클리드 계량을 x_n² 으로 나눈 것임을 보이고, 가로 이동과 확대와 반전이 그것을 보존한다고 증명한다. 접벡터의 길이를 마지막 좌표로 나누어 잰다는 점이 이 항목의 정의와 같다."
+    note: "출처는 반공간 모형의 리만 계량이 유클리드 계량을 x_n² 으로 나눈 것임을 보이고, 가로 이동과 확대와 반전이 그것을 보존한다고 증명한다. 접벡터의 길이를 마지막 좌표로 나누어 잰다는 점이 이 항목의 정의와 같다. Figure 2.9 는 두 세로선 사이의 높이 x_n 인 가로 선분의 쌍곡 길이가 유클리드 거리를 x_n 으로 나눈 것이라고 적는다. 예시 '세로 선분과 가로 선분'의 뒤의 값과 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

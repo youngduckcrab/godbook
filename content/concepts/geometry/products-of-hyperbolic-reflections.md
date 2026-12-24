@@ -11,17 +11,17 @@ requires: [function-composition, inverse-function, group, finite-product-in-a-gr
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "5 Perpendicular lines, E Direct and indirect motions, 5.11 Exercise, p.41; Hints 5.11, p.180–181"
+    loc: "5 Perpendicular lines, D Reflection across a line, 5.9 Exercise, p.39; E Direct and indirect motions, 5.11 Exercise, p.41; Hints 5.11, p.180–181"
     checked: original
-    note: "평면의 등거리사상이 모두 세 개 이하의 반사의 합성이라는 연습문제이다. 출처의 풀이는 한 직선 위에 있지 않은 세 점의 상을 수직이등분선에 대한 반사로 하나씩 되돌린다. (1)의 증명은 같은 길이고, 두 점을 되돌린 뒤 남는 것이 항등함수이거나 한 직선에 대한 반사라는 것을 쓴다. 이어지는 문단은 반사의 합성이 direct 인지 indirect 인지를 개수로 따지는데, 각의 부호로 정의한 것이고 (2)는 식의 꼴로 나눈 것이다."
+    note: "평면의 등거리사상이 모두 세 개 이하의 반사의 합성이라는 연습문제이다. 출처의 풀이는 한 직선 위에 있지 않은 세 점의 상을 수직이등분선에 대한 반사로 하나씩 되돌린다. (1)의 증명은 같은 길이고, 두 점을 되돌린 뒤 남는 것이 항등함수이거나 한 직선에 대한 반사라는 것을 쓴다. 이어지는 문단은 반사의 합성이 direct 인지 indirect 인지를 개수로 따지는데, 각의 부호로 정의한 것이고 (2)는 식의 꼴로 나눈 것이다. 5.9 는 한 점에서 만나는 두 직선에 한 점을 각각 반사한 두 상이 두 직선 사이의 각의 두 배를 이룬다는 연습문제이다. (3)의 (ii)처럼 한 점을 지나는 두 직선에 대한 반사를 잇는 경우이고, 이 항목은 각을 말하지 않는다."
   - ref: martelli-geometric-topology
-    loc: "2.1.4 Reflections, Proposition 2.1.11, p.48; 2.1.10 Isometries of the conformal models, Proposition 2.1.29, p.56–57"
+    loc: "2.1.4 Reflections, Proposition 2.1.11, p.48; 2.1.10 Isometries of the conformal models, Proposition 2.1.29, p.56–57; 2.3.2 Möbius transformations of H², Proposition 2.3.6, p.66"
     checked: original
-    note: "출처는 초평면에 대한 반사가 등거리사상의 군을 생성한다는 것을 아무 차원에서 보인다. 한 점을 다른 점으로 보내는 반사로 두 점을 잇는 선분의 중점에서 직교하는 초평면을 쓰고, 한 점을 고정하는 것은 직교행렬이 반사의 곱이라는 것으로 다룬다. 차원이 2 이면 (4)이다."
+    note: "출처는 초평면에 대한 반사가 등거리사상의 군을 생성한다는 것을 아무 차원에서 보인다. 한 점을 다른 점으로 보내는 반사로 두 점을 잇는 선분의 중점에서 직교하는 초평면을 쓰고, 한 점을 고정하는 것은 직교행렬이 반사의 곱이라는 것으로 다룬다. 차원이 2 이면 (4)이다. 2.3.6 은 상반평면을 보존하는 뫼비우스 변환과 반변환의 군이 실수축과 직교하는 원과 직선에 대한 반전과 반사로 생성된다는 것이고, (4)를 식의 꼴로 말한 것이다."
   - ref: shifrin-differential-geometry
     loc: "Exercises 3.2 의 14(a), p.99"
     checked: original
-    note: "방향을 보존하는 등거리사상이 모두 평행이동 z + b, T₂ 와 확대 cz(c > 0)의 합성이라는 연습문제이다. 출처가 쓰는 조각은 반사가 아니다. (4)와 같은 물음에 다른 생성 집합으로 답한 것이다."
+    note: "방향을 보존하는 등거리사상이 모두 평행이동 z + b, T₂(z) = −1/z, 확대 cz(c > 0)의 합성이라는 연습문제이다. 출처가 쓰는 조각은 반사가 아니다. (4)와 같은 물음에 다른 생성 집합으로 답한 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

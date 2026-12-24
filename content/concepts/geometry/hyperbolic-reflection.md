@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 원판 모형에서 단위원과 직교하는 원에 대한 반전(직선이면 반사)이 h-distance 와 h-line 을 보존한다는 것을 보인다. 이 항목의 쌍곡 반사를 원판에서 본 것이다. 12.6 은 원판의 중심과 다른 점을 맞바꾸는 반전을 그 반지름과 함께 적는데, (5)에서 한 점이 원판의 중심인 경우이다."
   - ref: petrunin-euclidean-plane
-    loc: "5 Perpendicular lines, B Perpendicular bisector, 5.2 Theorem, p.37, 5.3 Exercise, p.38; D Reflection across a line, 5.8 Proposition, p.39, 5.10 Corollary, p.40"
+    loc: "5 Perpendicular lines, B Perpendicular bisector, 5.2 Theorem, p.37–38, 5.3 Exercise, 5.5 Exercise, p.38; D Reflection across a line, 5.8 Proposition, p.39, 5.10 Corollary, p.40"
     checked: original
-    note: "출처는 유클리드 평면과 쌍곡평면에 함께 통하는 공리에서, 두 점에서 같은 거리에 있는 점 전체가 수직이등분선이라는 것(5.2), 어느 점에 더 가까운지가 직선의 어느 쪽인지로 정해진다는 것(5.3), 반사가 등거리사상이라는 것(5.10)을 다룬다. (5), (6), (1)에 해당한다. 출처는 수직인 직선으로 정의하고, 이 항목은 거리로 정의한다."
+    note: "출처는 유클리드 평면과 쌍곡평면에 함께 통하는 공리에서, 두 점에서 같은 거리에 있는 점 전체가 수직이등분선이라는 것(5.2), 어느 점에 더 가까운지가 직선의 어느 쪽인지로 정해진다는 것(5.3), 반사가 등거리사상이라는 것(5.10)을 다룬다. (5), (6), (1)에 해당한다. 출처는 수직인 직선으로 정의하고, 이 항목은 거리로 정의한다. 5.5 는 등거리사상의 고정점이, 그 사상으로 움직이는 점과 그 상의 수직이등분선 위에 있다는 연습문제이다."
   - ref: martelli-geometric-topology
-    loc: "2.1.4 Reflections, Exercise 2.1.10, p.48; 2.3.2 Möbius transformations of H², Proposition 2.3.6, p.66"
+    loc: "2.1.4 Reflections, Exercise 2.1.10, Proposition 2.1.11 의 증명, p.48; 2.1.10 Isometries of the conformal models, Proposition 2.1.29 의 증명, p.57; 2.3.2 Möbius transformations of H², Proposition 2.3.6, p.66"
     checked: original
-    note: "출처는 쌍곡면 모형에서 부분공간에 대한 반사를 정의하고 그 고정점 전체가 그 부분공간이라는 연습문제를 둔다. 2.3.6 의 앞 문장은 실수축과 직교하는 원이나 직선에 대한 반전과 반사가 상반평면을 보존한다는 것이다. (1)의 두 식이 이 반사와 반전이다."
+    note: "출처는 쌍곡면 모형에서 부분공간에 대한 반사를 정의하고 그 고정점 전체가 그 부분공간이라는 연습문제를 둔다. 2.3.6 의 앞 문장은 실수축과 직교하는 원이나 직선에 대한 반전과 반사가 상반평면을 보존한다는 것이다. (1)의 두 식이 이 반사와 반전이다. 2.1.29 의 증명은 초평면을 점마다 고정하고 항등함수가 아닌 등거리사상이 그 반사 하나뿐이라는 것을 쓰고, 차원이 2 이면 (2)의 첫 문장이다. 2.1.11 의 증명은 두 점을 잇는 선분에 중점에서 직교하는 초평면의 반사로 한 점을 다른 점으로 보내는데, (5)의 직선이고 마지막 확인 질문과 같은 물음이다."
   - ref: shifrin-differential-geometry
     loc: "Exercises 3.2 의 9, p.98"
     checked: original

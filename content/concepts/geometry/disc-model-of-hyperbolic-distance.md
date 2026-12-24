@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "12 Hyperbolic plane, A The conformal disc model, p.92–93; C Auxiliary statements, 12.8 Lemma, p.95, 12.10 Lemma, p.96–97; 13 Geometry of the h-plane, E The conformal interpretation, 13.13 Lemma, p.109–110"
+    loc: "12 Hyperbolic plane, A The conformal disc model, p.92–93, 12.3 Classroom exercise, 12.4 Exercise, p.93; C Auxiliary statements, 12.8 Lemma, p.95, 12.10 Lemma, p.96–97; E Hyperbolic trigonometry, 12.23 Exercise, 12.25 Advanced exercise, p.102; 13 Geometry of the h-plane, E The conformal interpretation, 13.13 Lemma, p.109–110"
     checked: original
-    note: "출처는 쌍곡평면을 처음부터 원판으로 정의하고 거리를 교차비의 로그로 정한다. 12.8 은 중심에서의 거리가 ln((1 + x)/(1 − x)) 이고 x = (e^y − 1)/(e^y + 1) 이라는 것으로 (3)과 같고, 12.10 은 중심이 원판의 중심인 h-circle 이 같은 중심의 유클리드 원이라는 것을 적는다. 13.13 은 가까운 두 점에서 h-distance 와 유클리드 거리의 비가 2/(1 − OP²) 에 다가간다는 것이고, (5)의 적분에 나오는 배율이다. h-line 을 단위원과 직교하는 원이나 직선의 부분으로 정한다는 점이 (6)과 같다."
+    note: "출처는 쌍곡평면을 처음부터 원판으로 정의하고 거리를 교차비의 로그로 정한다. 12.8 은 중심에서의 거리가 ln((1 + x)/(1 − x)) 이고 x = (e^y − 1)/(e^y + 1) 이라는 것으로 (3)과 같고, 12.10 은 중심이 원판의 중심인 h-circle 이 같은 중심의 유클리드 원이라는 것을 적는다. 13.13 은 가까운 두 점에서 h-distance 와 유클리드 거리의 비가 2/(1 − OP²) 에 다가간다는 것이고, (5)의 적분에 나오는 배율이다. h-line 을 단위원과 직교하는 원이나 직선의 부분으로 정한다는 점이 (6)과 같다. 12.23 은 (3)의 둘째 식이고, 12.25 의 (c)와 (d)는 거리의 반의 th 와 거리의 ch 를 단위원에 대한 역점으로 적은 것으로 정의와 (2)에 해당한다. 12.3 은 h-segment 가 유클리드 선분과 같은 것이 두 점을 지나는 직선이 중심을 지날 때뿐이라는 연습문제이고 반례 '쌍곡 선분의 상이 아닌 유클리드 선분'과 통한다. 12.4 는 중심에서 차례로 놓인 유클리드 길이가 같은 두 토막 가운데 바깥쪽의 h-distance 가 더 크다는 연습문제이고 반례 '원판에서도 유클리드 거리가 같다고 쌍곡 거리가 같지는 않다'와 같은 발상이다."
   - ref: martelli-geometric-topology
-    loc: "2.1.6 The Poincaré disc, Proposition 2.1.16, p.50, Proposition 2.1.17, p.51; 2.1.9 Geodesics in the conformal models, Proposition 2.1.25, p.55–56; 2.1.10 Isometries of the conformal models, Proposition 2.1.28, p.56"
+    loc: "2.1.6 The Poincaré disc, Proposition 2.1.16, p.50, Proposition 2.1.17, p.51; 2.1.9 Geodesics in the conformal models, Proposition 2.1.25, p.55–56; 2.1.10 Isometries of the conformal models, Proposition 2.1.28, p.56; 2.3.2 Möbius transformations of H², Exercise 2.3.7, p.66"
     checked: original
-    note: "출처는 원판 모형의 계량이 유클리드 계량의 (2/(1 − ‖x‖²))² 배라는 것(2.1.16), 부분공간이 경계와 직교하는 구와 평면이라는 것(2.1.17), 원점을 지나는 측지선이 tanh(t/2)·x 라는 것(2.1.25), 원점을 고정하는 직교변환이 등거리사상이라는 것(2.1.28)을 보인다. 차원이 2 일 때 (5), (6), (7), (4)의 내용이다."
+    note: "출처는 원판 모형의 계량이 유클리드 계량의 (2/(1 − ‖x‖²))² 배라는 것(2.1.16), 부분공간이 경계와 직교하는 구와 평면이라는 것(2.1.17), 원점을 지나는 측지선이 tanh(t/2)·x 라는 것(2.1.25), 원점을 고정하는 직교변환이 등거리사상이라는 것(2.1.28)을 보인다. 차원이 2 일 때 (5), (6), (7), (4)의 내용이다. 2.3.7 은 상반평면을 원판으로 보내는 반전을 (z̄ + i)/(iz̄ + 1) 로 적는 연습문제이다. 이 값의 켤레는 Cay_i(z) 의 i 배이다."
   - ref: shifrin-differential-geometry
     loc: "3.2 An Introduction to Hyperbolic Geometry, Exercises 3.2 의 17(c), p.100"
     checked: original
@@ -26,6 +26,10 @@ sources:
     loc: "tanh_half_dist, Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean:57–60"
     checked: original
     note: "출처는 상반평면의 두 점에서 tanh(d/2) 가 |z − w| 를 |z − w̄| 로 나눈 것임을 보인다. (1)의 증명에서 쓰는 등식이다."
+  - ref: arcozzi-functional-analysis
+    loc: "5.2.2절 The Dirichlet space D(D), 식 (5.2.16)과 그 뒤, p.131"
+    checked: original
+    note: "출처는 원판에 계량 4|dz|²/(1 − |z|²)² 을 두고 hyperbolic metric 이라 부르며, 거리가 유사쌍곡거리 ρ 로 log((1 + ρ)/(1 − ρ)) 라는 것을 증명 없이 적는다. 정의의 2 artanh ρ 와 같은 수이고, 계량은 (5)의 배율의 제곱이다. 원판의 자기동형이 이 계량을 보존한다는 계산은 (4)의 첫 문장에 해당한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

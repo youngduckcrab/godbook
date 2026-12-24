@@ -10,17 +10,17 @@ summary: "상반평면의 쌍곡 직선을 절댓값의 제곱과 실수부와 �
 requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists, cross-product, complex-number, complex-conjugate, modulus-of-complex-number, complex-triangle-inequality, compact-space, open-set-in-metric-space, upper-half-plane, extended-complex-plane, moebius-transformation, half-plane-automorphisms, hyperbolic-cosine-and-sine, hyperbolic-distance, hyperbolic-isometry, hyperbolic-circles-and-topology]
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "12 Hyperbolic plane, A The conformal disc model, Hyperbolic lines, p.92, 12.1 Exercise, p.92, 12.2 Exercise, p.92"
+    loc: "12 Hyperbolic plane, A The conformal disc model, Hyperbolic lines, p.92, 12.1 Exercise, 12.2 Exercise, p.92; D Axioms, 12.20 Claim, p.101; 11 Neutral plane, D Proving that something cannot be proved, 공리 h-V, p.88"
     checked: original
-    note: "출처는 원판 모형에서 단위원과 직교하는 원이나 직선의 원판 안의 부분을 'hyperbolic lines or h-lines' 라 부르고, 그 원이 단위원과 만나는 두 점을 'ideal points' 라 하며 이상점은 h-line 에 들지 않는다고 적는다. 서로 다른 두 h-point 를 지나는 h-line 이 하나라는 것도 적는다. 연습문제 12.1 은 이상점 둘이, 12.2 는 이상점 하나와 점 하나가 h-line 을 정한다는 것이다. (3), (5)의 (ii), (iii)과 같다."
+    note: "출처는 원판 모형에서 단위원과 직교하는 원이나 직선의 원판 안의 부분을 'hyperbolic lines or h-lines' 라 부르고, 그 원이 단위원과 만나는 두 점을 'ideal points' 라 하며 이상점은 h-line 에 들지 않는다고 적는다. 서로 다른 두 h-point 를 지나는 h-line 이 하나라는 것도 적는다. 연습문제 12.1 은 이상점 둘이, 12.2 는 이상점 하나와 점 하나가 h-line 을 정한다는 것이다. (3), (5)의 (ii), (iii)과 같다. 12.20 은 h-line 과 그 밖의 h-point 에 대하여 그 점을 지나고 h-line 과 만나지 않는 h-line 이 적어도 둘 있다는 것이고, p.88 의 공리 h-V 를 원판에서 확인한 것이다. 반례 '한 직선과 만나지 않으며 한 점을 지나는 직선이 여럿인 예'가 이것의 한 예이다."
   - ref: shifrin-differential-geometry
-    loc: "3.2 An Introduction to Hyperbolic Geometry, p.92–93, p.95"
+    loc: "3.2 An Introduction to Hyperbolic Geometry, p.92–93, p.95; Exercises 3.2 의 12(c), 14(b), 14(c), p.99"
     checked: original
-    note: "출처는 상반평면의 측지선이 세로 반직선과 u축에 중심을 둔 반원임을 미분방정식으로 구하고, 서로 다른 두 점을 지나는 것이 하나뿐임을 두 점의 수직이등분선으로 보인다. (1), (3)과 같은 집합이다. u축의 점은 'virtual' 한 무한원점으로 생각할 만하다고 적고(p.93), 일차분수변환이 이 집합들을 서로 옮긴다고 적는다(p.95)."
+    note: "출처는 상반평면의 측지선이 세로 반직선과 u축에 중심을 둔 반원임을 미분방정식으로 구하고, 서로 다른 두 점을 지나는 것이 하나뿐임을 두 점의 수직이등분선으로 보인다. (1), (3)과 같은 집합이다. u축의 점은 'virtual' 한 무한원점으로 생각할 만하다고 적고(p.93), 일차분수변환이 이 집합들을 서로 옮긴다고 적는다(p.95). 그 근거는 연습문제 12(c)와 14(b), (c)이고 (6)의 (i)에 해당한다. p.95 는 직선과 그 밖의 점에 대하여 그 점을 지나고 직선과 만나지 않는 직선이 무수히 많다고도 적는데, 반례 '한 직선과 만나지 않으며 한 점을 지나는 직선이 여럿인 예'와 통한다."
   - ref: martelli-geometric-topology
-    loc: "2.1.5 Lines, p.49; 2.1.8 The half-space model, Proposition 2.1.22, p.53"
+    loc: "2.1.5 Lines, Remark 2.1.14 와 그 앞 문장, p.49; 2.1.8 The half-space model, Proposition 2.1.22, p.53–54; 2.2.4 Incident, parallel, and ultraparallel subspaces, 첫 문단들, p.60"
     checked: original
-    note: "출처는 반공간 모형의 부분공간이 경계와 직교하는 평면과 구라는 것을 보인다. 차원이 2 이고 부분공간의 차원이 1 이면 (1)의 두 꼴이다. 2.1.5 는 두 점을 지나는 직선이 하나라는 것을 쉽게 보일 수 있다고만 적는다."
+    note: "출처는 반공간 모형의 부분공간이 경계와 직교하는 평면과 구라는 것을 보인다. 차원이 2 이고 부분공간의 차원이 1 이면 (1)의 두 꼴이다. 2.1.5 는 두 점을 지나는 직선이 하나라는 것을 쉽게 보일 수 있다고만 적는다. 2.1.14 는 직선 밖의 점을 지나고 그 직선과 만나지 않는 직선이 H² 에 무한히 많다고 적는다. 2.2.4 는 직선의 경계가 서로 다른 두 점이고, 무한원의 서로 다른 두 점이 직선 하나의 끝점이 된다고 적는다. (5)의 (i), (ii)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

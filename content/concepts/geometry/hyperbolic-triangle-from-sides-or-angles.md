@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처의 13.11 은 세 각이 같은 두 h-triangle 이 합동이라는 것이고, 한 삼각형을 다른 삼각형 안에 옮겨 놓고 defect 를 견주어 증명한다. 이 항목은 각의 코사인 법칙이 세 변을 정한다는 것에서 얻는다. 12.19 는 두 변과 끼인 각에 관한 합동이다. 11.7 은 한 변과 그 한 끝 각, 맞은편 각으로 합동을 말하는 연습문제이고 이 항목은 그 조건을 다루지 않는다."
   - ref: martelli-geometric-topology
-    loc: "2.1.6 The Poincaré disc, Exercise 2.1.18, p.51; 3.3.1 Triangles, Exercise 3.3.2, Exercise 3.3.3, p.83"
+    loc: "2.1.6 The Poincaré disc, Exercise 2.1.18, p.51; 3.3.1 Triangles, Exercise 3.3.2, p.83, Exercise 3.3.3, p.84"
     checked: original
     note: "2.1.18 은 합이 π 보다 작은 세 양수를 각으로 갖는 삼각형이 있고 등거리사상을 빼면 하나라는 연습문제이다. (3)과 (1)의 내용이다. 3.3.2 는 π/2 이하인 세 양수를 각으로 갖는 삼각형이 각의 합에 따라 쌍곡, 유클리드, 구면 가운데 하나에 있다는 것이고, 3.3.3 은 쌍곡의 경우에 각 0 도 허락한다."
   - ref: martelli-coxeter-polyhedra
@@ -26,6 +26,14 @@ sources:
     loc: "3.2 An Introduction to Hyperbolic Geometry, Exercises 3.2 의 3, p.97"
     checked: original
     note: "세 각이 같은 두 쌍곡 삼각형이 합동임을 보이라는 연습문제이고, 등거리사상으로 한 꼭짓점과 두 반직선을 겹쳐 놓으라는 힌트가 있다."
+  - ref: petrunin-euclidean-plane
+    loc: "4 Congruent triangles, A Side-angle-side, B Angle-side-angle, 4.1 ASA condition, p.31–32; D Side-side-side, 4.4 SSS condition, p.33; E On side-side-angle and side-angle-angle, p.34"
+    checked: original
+    note: "유클리드 평면과 쌍곡평면에 함께 통하는 합동 조건들이다. SAS 는 공리로 두고 4.1 과 4.4 를 증명하며, 차례로 (1)의 (마), (바), (다)에 해당한다. E 절은 두 변과 끼이지 않은 각은 합동을 정하지 않는다고 적고 그림으로 예를 보인다. 반례 '맞은편 각으로 바꾼 두 변과 한 각'과 같은 발상이다."
+  - ref: girondo-munoz-triangle-groups
+    loc: "5. The vertex criterion, 식 (6) 뒤의 문장, p.10"
+    checked: original
+    note: "출처는 쌍곡 삼각형이 등거리사상을 빼고 세 변의 길이로도, 세 각으로도 하나로 정해진다는 것을 코사인 법칙의 두 식에서 나오는 것으로 적는다. (1)의 (다), (라)이고 얻는 길도 같다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

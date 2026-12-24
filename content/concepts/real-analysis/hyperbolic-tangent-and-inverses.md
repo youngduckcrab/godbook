@@ -18,9 +18,13 @@ sources:
     checked: original
     note: "출처는 Proposition 2.1.25 앞에서 tanh(t) = sinh(t)/cosh(t) = (e^t − e^{−t})/(e^t + e^{−t}) = (e^{2t} − 1)/(e^{2t} + 1) 을 적고, 그 명제에서 (e^t − 1)/(e^t + 1) = tanh(t/2) 를 쓴다. (3)의 두 식과 같다."
   - ref: mathlib4-upper-half-plane
-    loc: "dist, sinh_half_dist, cosh_dist, Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean:38–39, 44–46, 66–69"
+    loc: "dist, sinh_half_dist, cosh_dist, Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean:38–39, 44–46, 66–68"
     checked: original
-    note: "arsinh 라는 이름의 근거이다. 출처는 상반평면의 거리를 2 arsinh(…) 로 정하고 sinh(arsinh x) = x 와 반각 공식을 써서 cosh 의 식으로 옮긴다."
+    note: "arsinh 라는 이름의 근거이다. 출처는 상반평면의 거리를 2 arsinh(…) 로 정하고 sinh(arsinh x) = x 와 cosh 의 두 배 공식을 써서 cosh 의 식으로 옮긴다."
+  - ref: petrunin-euclidean-plane
+    loc: "12 Hyperbolic plane, E Hyperbolic trigonometry, 첫 문단, p.101, 12.22 Exercise, 12.23 Exercise, 12.24 Double-argument identities, p.102"
+    checked: original
+    note: "출처는 쌍곡코사인, 쌍곡사인, 쌍곡탄젠트를 ch, sh, th 로 쓰고 th x 를 sh x 를 ch x 로 나눈 것으로 정의한다. 12.24 의 둘째 식 sh(2x) = 2 sh x ch x 는 (6)의 셋째 식이고, 첫째 식 ch(2x) = (ch x)² + (sh x)² 에 12.22 의 (ch x)² − (sh x)² = 1 을 넣으면 (6)의 앞의 두 식이 된다. 12.23 은 원판의 중심에서의 유클리드 거리가 쌍곡 거리의 반의 쌍곡탄젠트라는 연습문제이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

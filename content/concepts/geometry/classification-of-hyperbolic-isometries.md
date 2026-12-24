@@ -22,6 +22,10 @@ sources:
     loc: "Exercises 3.2 의 15, p.100"
     checked: original
     note: "일차분수변환의 세 유형을 고정점으로 정의하고 |a + d| 와 2 의 대소로 가려진다는 것을 보이라는 연습문제이다. (1)과 겹친다."
+  - ref: martelli-geometric-topology
+    loc: "2.2.4 Incident, parallel, and ultraparallel subspaces, Proposition 2.2.3, p.60–61"
+    checked: original
+    note: "출처는 두 부분공간이 만나는 경우, 만나지 않고 무한원의 점 하나를 함께 갖는 경우, 닫힘까지 만나지 않는 경우로 나누고 차례로 incident, asymptotically parallel, ultra-parallel 이라 부른다. 차원이 2 이고 두 부분공간이 서로 다른 직선일 때 (4)의 세 경우이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

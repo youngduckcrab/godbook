@@ -11,17 +11,21 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "12 Hyperbolic plane, 장 첫머리의 그림, p.91; 13 Geometry of the h-plane, A The angle of parallelism, 13.5 Exercise, p.105"
+    loc: "12 Hyperbolic plane, 장 첫머리의 그림, p.91; 13 Geometry of the h-plane, A The angle of parallelism, 13.5 Exercise, p.105; D Hyperbolic triangles, 13.11 AAA congruence condition 앞의 설명, p.108"
     checked: original
-    note: "출처의 장 첫머리 그림은 원판을 각이 π/3, π/3, π/4 인 삼각형으로 나눈 것이다. 이 세 각은 (3)의 (p, q, r) = (3, 3, 4) 에 해당한다. 13.5 는 한 변의 길이가 100 인 정삼각형의 각이 10⁻¹⁰ 보다 작다는 것을 보이라는 연습문제이다. 예시 '한 변의 길이가 100인 정삼각형'은 같은 자료를 (1)로 어림한 것이다."
+    note: "출처의 장 첫머리 그림은 원판을 각이 π/3, π/3, π/4 인 삼각형으로 나눈 것이다. 이 세 각은 (3)의 (p, q, r) = (3, 3, 4) 에 해당한다. 13.5 는 한 변의 길이가 100 인 정삼각형의 각이 10⁻¹⁰ 보다 작다는 것을 보이라는 연습문제이다. 예시 '한 변의 길이가 100인 정삼각형'은 같은 자료를 (1)로 어림한 것이다. 13.11 의 앞은 쌍곡기하에서는 닮은 삼각형이 합동이어야 한다고 적고, 반례 '열 배로 키운 삼각형의 각'과 통한다."
   - ref: shifrin-differential-geometry
     loc: "3.2 An Introduction to Hyperbolic Geometry, Figure 2.7 앞의 설명, p.96"
     checked: original
     note: "출처는 꼭지각 α 와 두 변의 길이 r 를 정한 이등변삼각형의 밑각이 r → 0⁺ 일 때 (π − α)/2 에, r → ∞ 일 때 0 에 다가간다고 적고, 밑각이 연속으로 변한다는 것을 받아들여 0 < β < (π − α)/2 인 밑각을 얻는다. (2)는 변의 길이와 밑각의 관계를 식으로 적어 이것을 증명한다."
   - ref: martelli-geometric-topology
-    loc: "3.3.1 Triangles, p.83–84, Figure 3.7, p.84"
+    loc: "2.1.6 The Poincaré disc, Figure 2.4, p.52; 3.3.1 Triangles, p.83–84, Figure 3.7, p.84"
     checked: original
-    note: "출처는 안쪽 각이 π 를 세 자연수 a, b, c 로 나눈 것인 삼각형이 1/a + 1/b + 1/c 가 1 보다 작은지, 같은지, 큰지에 따라 H², R², S² 에 놓인다고 적고, 유클리드 평면에서는 (2, 3, 6), (2, 4, 4), (3, 3, 3) 이라고 한다. Figure 3.7 은 (2, 3, 7), (2, 4, 5), (3, 3, 4) 의 타일 깔기를 그린다. (3)의 첫 문장과 겹친다."
+    note: "출처는 안쪽 각이 π 를 세 자연수 a, b, c 로 나눈 것인 삼각형이 1/a + 1/b + 1/c 가 1 보다 작은지, 같은지, 큰지에 따라 H², R², S² 에 놓인다고 적고, 유클리드 평면에서는 (2, 3, 6), (2, 4, 4), (3, 3, 3) 이라고 한다. Figure 3.7 은 (2, 3, 7), (2, 4, 5), (3, 3, 4) 의 타일 깔기를 그린다. (3)의 첫 문장과 겹친다. 앞의 두 세쌍은 각을 π/2, π/3, π/7 과 π/2, π/4, π/5 로 둔 두 예시의 것이고, (2, 3, 6) 은 첫째 확인 질문의 것이다. Figure 2.4 의 타일은 각이 π/2, π/5, π/5 인 삼각형이다."
+  - ref: girondo-munoz-triangle-groups
+    loc: "2. Preliminaries, p.3; 6.2. The rigid cases, 식 (8), p.12, 식 (12), p.14"
+    checked: original
+    note: "p.3 은 각이 π/n₁, π/n₂, π/n₃ 인 삼각형이 쌍곡이려면 1/n₁ + 1/n₂ + 1/n₃ < 1 이어야 한다고 적는다. (3)의 첫 문장의 한 방향이다. 식 (8)은 각이 2π/3 인 정칠각형의 외접원의 반지름, 내접원의 반지름, 변의 길이의 반의 쌍곡코사인이고, 차례로 (4)의 a, b, c 의 식과 같다. 식 (12)는 각이 π/2 인 정오각형의 같은 세 값이고, 세 각이 π/2, π/4, π/5 인 삼각형의 세 변의 길이를 준다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23
@@ -152,7 +156,7 @@ $\tfrac{1}{2} + \tfrac{1}{4} + \tfrac{1}{5} = \tfrac{19}{20} < 1$이므로 있�
 (1)에서 $2\sin\tfrac{\alpha}{2} = \dfrac{1}{\cosh 50}$이므로 $\alpha \approx 3.86 \times 10^{-22}$입니다. 한 변의 길이가 $0.5$, $1$, $2$이면 각은 약 $1.0122$, $0.9188$, $0.6600$입니다.
 :::
 
-:::counterexample[두 배로 키운 삼각형의 각]
+:::counterexample[열 배로 키운 삼각형의 각]
 세 변의 길이가 $0.3$, $0.4$, $0.5$인 쌍곡 삼각형의 세 각은 약 $0.6240$, $0.9077$, $1.5511$입니다. 세 변의 길이를 모두 $10$배로 하면 세 각은 약 $0.0918$, $0.2524$, $0.7463$이 됩니다. 유클리드 평면에서는 변의 길이를 모두 같은 배로 하면 각이 그대로입니다. 쌍곡 삼각형에서는 각이 그대로이면 합동이므로 변의 길이도 그대로여야 합니다.
 :::
 

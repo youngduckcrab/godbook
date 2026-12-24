@@ -22,6 +22,10 @@ sources:
     loc: "2.1.5 Lines, Proposition 2.1.12, p.48–49; 2.1.9 Geodesics in the conformal models, Proposition 2.1.24, p.55"
     checked: original
     note: "출처의 2.1.12 는 쌍곡공간의 측지선이 직선을 일정한 속력으로 지나는 곡선임을 반사로 보이고, 2.1.24 는 반공간 모형의 세로 측지선을 (x₁, …, x_{n−1}, e^t) 로 적는다. 이 항목은 측지선이라는 말 대신 쌍곡 길이가 가장 작은 곡선열로 말한다."
+  - ref: petrunin-euclidean-plane
+    loc: "4 Congruent triangles, D Side-side-side, 4.5 Corollary, p.33"
+    checked: original
+    note: "AB + BC = AC 이면 B 가 선분 AC 위에 있다는 것을 유클리드 평면과 쌍곡평면에 함께 통하는 공리에서 얻는다. (1)에서 삼각부등식의 등호를 이루는 점이 쌍곡 직선 위에 있다는 것과 같은 말이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

@@ -18,6 +18,14 @@ sources:
     loc: "2.1.5 Lines, Proposition 2.1.12, p.48–49; 2.1.9 Geodesics in the conformal models, Proposition 2.1.24, p.55"
     checked: original
     note: "출처의 세로 측지선 t 에서의 값이 (x₁, …, x_{n−1}, e^t) 인 곡선은 (1)의 허수축의 거리 매개와 같은 꼴이다."
+  - ref: petrunin-euclidean-plane
+    loc: "5 Perpendicular lines, B Perpendicular bisector, 5.2 Theorem, p.37–38"
+    checked: original
+    note: "두 점에서 같은 거리에 있는 점 전체가 수직이등분선이라는 것이다. 반례 '두 점에서 같은 거리에 있는 점은 중점이 아닐 수 있다'의 점은 그 직선 위의 중점이 아닌 점이다."
+  - ref: mathlib4-upper-half-plane
+    loc: "isometry_vertical_line, Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean:311–314"
+    checked: original
+    note: "출처는 실수부가 a 이고 허수부가 exp y 인 점을 y 에 대응시키는 함수가 거리를 보존한다는 것을 증명한다. a = 0 이면 (1)의 (i)이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

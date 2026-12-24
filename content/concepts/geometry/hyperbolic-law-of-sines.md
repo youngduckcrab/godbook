@@ -11,9 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: papadopoulos-lobachevsky-trigonometry
-    loc: "4. The hyperbolic trigonometric formulae, 식 (3)의 첫째 식과 셋째 식, p.11"
+    loc: "4. The hyperbolic trigonometric formulae, 식 (3)의 첫째 식과 셋째 식, p.11–12"
     checked: original
     note: "출처의 첫째 식은 sin A tan Π(a) = sin B tan Π(b), 셋째 식은 cos A + cos B cos C = sin B sin C/sin Π(a) 이다. 출처의 sin Π(p) = 1/cosh p 에서 tan Π(p) = 1/sinh p 이므로 첫째 식은 (2)의 첫 등호, 셋째 식은 (3)의 첫 식이다. 출처는 로바쳅스키의 증명이 3차원 쌍곡공간의 구면과 호로구면 위의 삼각형에서 나온다고 설명한다. 이 항목은 변의 코사인 법칙에서 계산으로 얻는다."
+  - ref: girondo-munoz-triangle-groups
+    loc: "5. The vertex criterion, 식 (6)의 첫째 식과 그 뒤 문장, p.10"
+    checked: original
+    note: "출처는 쌍곡 삼각법의 잘 알려진 식으로 (3)의 둘째 식을 증명 없이 적고, 세 각이 쌍곡 삼각형을 등거리사상을 빼고 하나로 정한다고 덧붙인다. (3)의 마지막 문장과 통한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

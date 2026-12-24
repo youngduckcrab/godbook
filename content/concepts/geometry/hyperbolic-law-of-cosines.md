@@ -11,13 +11,21 @@ requires: [real-number-arithmetic, order-properties-of-reals, interval, complex-
 proof: full
 sources:
   - ref: papadopoulos-lobachevsky-trigonometry
-    loc: "4. The hyperbolic trigonometric formulae, 식 (3)의 둘째 식, p.11"
+    loc: "4. The hyperbolic trigonometric formulae, 식 (3)의 둘째 식, p.11–12"
     checked: original
     note: "출처는 로바쳅스키의 식을 평행각의 함수 Π 로 적는다. 출처의 둘째 식은 1 − cos Π(b) cos Π(c) cos A = sin Π(b) sin Π(c)/sin Π(a) 이다. 출처가 적는 sin Π(p) = 1/cosh p 와 거기서 나오는 cos Π(p) = tanh p 를 넣고 cosh b cosh c 를 곱하면 (1)의 식이 된다. 출처는 증명의 개요를 3차원 쌍곡공간과 호로구면으로 설명하고, 이 항목은 원판에서 계산한다."
   - ref: petrunin-euclidean-plane
-    loc: "11 Neutral plane, B Three angles of a triangle, 11.9 Proposition, p.85–86; 12 Hyperbolic plane, A The conformal disc model, p.92; D Axioms, 12.19 Claim, p.100"
+    loc: "11 Neutral plane, B Three angles of a triangle, 11.9 Proposition, p.85–86; 12 Hyperbolic plane, A The conformal disc model, p.92; D Axioms, 12.19 Claim, p.100–101"
     checked: original
-    note: "출처의 h-triangle 은 h-point 셋의 순서 있는 묶음이고 한 h-line 위의 세 점도 허락한다. 이 항목의 쌍곡 삼각형은 한 쌍곡 직선 위에 있지 않은 세 점이다. 11.9 는 두 변이 같은 두 삼각형에서 끼인 각이 작은 쪽의 마주 보는 변이 짧다는 것으로 (3)과 같은 내용이고, 출처는 이등분선에 대한 반사로 증명한다. 12.19 는 두 변과 끼인 각이 합동을 정한다는 것이며, 출처도 꼭짓점을 원판의 중심으로 옮겨 증명한다."
+    note: "출처의 h-triangle 은 h-point 셋의 순서 있는 묶음이고 한 h-line 위의 세 점도 허락한다. 이 항목의 쌍곡 삼각형은 한 쌍곡 직선 위에 있지 않은 세 점이다. 11.9 는 두 변이 같은 두 삼각형에서 끼인 각이 작은 쪽의 마주 보는 변이 짧다는 것으로 (3)과 같은 내용이고, 출처는 두 삼각형의 두 변을 겹쳐 놓고, 나머지 두 꼭짓점의 수직이등분선의 어느 쪽에 점이 있는지로 거리를 견주어 증명한다. 12.19 는 두 변과 끼인 각이 합동을 정한다는 것이며, 출처도 꼭짓점을 원판의 중심으로 옮겨 증명한다."
+  - ref: petrunin-euclidean-plane
+    loc: "4 Congruent triangles, C Isosceles triangles, 4.2 Theorem, 4.3 Exercise, p.32; 5 Perpendicular lines, B Perpendicular bisector, 5.4 Exercise, p.38"
+    checked: original
+    note: "유클리드 평면과 쌍곡평면에 함께 통하는 공리로 다룬다. 4.2 는 두 변이 같은 것과 두 각이 같은 것이 서로 같다는 정리이고, 5.4 는 큰 변의 맞은편 각이 크다는 연습문제이다. 둘이 (5)의 내용이다. 4.3 은 세 변이 같은 삼각형의 세 각이 같다는 연습문제로 마지막 확인 질문과 같다."
+  - ref: girondo-munoz-triangle-groups
+    loc: "5. The vertex criterion, 식 (6)의 둘째 식, p.10"
+    checked: original
+    note: "출처는 쌍곡 삼각법의 잘 알려진 식으로 (1)의 식을 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

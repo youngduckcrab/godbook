@@ -18,6 +18,10 @@ sources:
     loc: "2.3.3 Isometries of H², Proposition 2.3.9, p.67; 2.4.3 Convex combinations, Proposition 2.4.6, p.70"
     checked: original
     note: "2.3.9 는 대각합의 절댓값이 2 보다 큰 것이 hyperbolic 이라는 판정이고, 2.4.6 은 hyperbolic 의 거듭제곱이 hyperbolic 이라는 것이다. (1)의 대각합의 식과 (5)는 이 두 명제에 이동 길이의 값을 붙인 꼴이다."
+  - ref: petrunin-euclidean-plane
+    loc: "5 Perpendicular lines, C Uniqueness of a perpendicular, 5.6 Theorem, p.38–39; F The perpendicular is shortest, 5.13 Lemma, p.41–42"
+    checked: original
+    note: "출처는 유클리드 평면과 쌍곡평면에 함께 통하는 공리에서, 점에서 직선에 내린 수선이 하나이고 그 발이 직선 위의 점 가운데 가장 가까운 단 하나의 점이라는 것을 보인다. (2)의 첫 문장에 해당한다. 이 항목은 수직이라는 말 없이 거리의 식으로 그 점을 구한다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

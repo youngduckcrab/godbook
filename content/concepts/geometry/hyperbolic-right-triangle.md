@@ -22,6 +22,14 @@ sources:
     loc: "4. The hyperbolic trigonometric formulae, 식 (3), p.11"
     checked: original
     note: "출처의 식 (3)은 일반 삼각형의 식이다. 셋째 식에 C = π/2 를 넣으면 (3)의 첫 식 cosh a = cos α/sin β 가 되고, 둘째 식에서 꼭짓점의 이름을 바꾸어 직각을 넣으면 (1)이 된다."
+  - ref: petrunin-euclidean-plane
+    loc: "4 Congruent triangles, C Isosceles triangles, 4.2 Theorem, p.32; 5 Perpendicular lines, F The perpendicular is shortest, 5.13 Lemma, p.41–42, 5.14 Classroom exercise, p.42"
+    checked: original
+    note: "5.13 은 직선 밖의 점에서 수선의 발까지가 직선의 다른 점까지보다 가깝다는 것이고 (4)의 a < c, b < c 이다. 5.14 의 (a)는 직각삼각형의 나머지 두 각이 예각이라는 연습문제이다. 4.2 는 길이가 같은 두 변의 맞은편 각이 같다는 것으로 (6)의 β = γ 이다."
+  - ref: girondo-munoz-triangle-groups
+    loc: "5. The vertex criterion, Remark 5.3, 식 (7), p.10–11"
+    checked: original
+    note: "출처는 각이 2π/q 인 정 m각형의 외접원의 반지름, 내접원의 반지름, 변의 길이의 반을 각의 코사인 법칙으로 적는다. 세 값은 세 각이 π/2, π/q, π/m 인 직각삼각형의 빗변과 두 변의 길이이고, 식은 (3)의 세 식에 α, β 로 π/q, π/m 을 넣은 것이다."
 status: reviewed
 review_note: "2026-12-23 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-23

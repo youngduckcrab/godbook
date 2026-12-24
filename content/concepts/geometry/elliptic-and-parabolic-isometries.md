@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 원판의 중심을 고정하는 elliptic 이 직교행렬을 곱하는 것이고, 반공간에서 ∞ 를 고정하는 parabolic 이 높이를 바꾸지 않는 등거리사상이라는 것(2.2.8)과, 점과 그 상의 거리의 하한이 elliptic 에서는 고정점에서 0 이고 parabolic 에서는 0 이지만 이루어지지 않는다는 것(2.2.9)을 증명한다. 차원이 2 이고 뒤집지 않는 경우가 (1)과 (6)이다. 출처의 elliptic 에는 반사도 든다."
   - ref: martelli-geometric-topology
-    loc: "2.4.3 Convex combinations, Proposition 2.4.6, p.70; 3.1.3 의 Corollary 3.1.11 의 증명과 Example 3.1.12, p.76"
+    loc: "2.4.3 Convex combinations, Proposition 2.4.6, p.70; 3.1.3 Discrete groups, Proposition 3.1.10 의 증명, Example 3.1.12, p.76"
     checked: original
-    note: "출처는 등거리사상의 거듭제곱이 유형을 지키고 elliptic 의 거듭제곱만 항등이 될 수 있다는 것을 유한 개 점의 무게중심으로 증명한다. (4)와 (7)에 해당한다. 이 항목은 원판에서의 식과 표준 꼴로 증명한다."
+    note: "출처는 등거리사상의 거듭제곱이 유형을 지키고 elliptic 의 거듭제곱만 항등이 될 수 있다는 것을 유한 개 점의 무게중심으로 증명한다. (4)와 (7)에 해당한다. 이 항목은 원판에서의 식과 표준 꼴로 증명한다. 3.1.10 의 증명은 2.4.6 에서 parabolic 과 hyperbolic 의 위수가 무한하다는 것을 얻고, 불연속인 군에 드는 elliptic 의 위수가 유한하다고 적는다. (4)의 마지막 문장은 그런 군에 들지 않는 타원형 가운데 위수가 무한한 것이 있다는 말이 된다. 예시 '위수가 2 인 타원형'의 함수는 3.1.12 의 것과 같다."
   - ref: shifrin-differential-geometry
     loc: "Exercises 3.2 의 15(b), p.100"
     checked: original
