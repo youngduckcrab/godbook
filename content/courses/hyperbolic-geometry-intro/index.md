@@ -6,9 +6,8 @@ level: undergrad
 order: 58
 track: 해석
 requires: [language-of-math, number-theory-intro, analysis-intro, topology-intro, topology-2, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, metric-spaces-and-completeness, abstract-algebra, group-actions-and-sylow, group-theory-2, free-groups-and-covering-spaces, complex-numbers, complex-analysis, complex-analysis-3, complex-linear-algebra, matrix-groups-and-lie-algebras, p-adic-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-geometry-of-curves, differential-geometry-of-surfaces, convexity-and-linear-programming, modular-forms-intro]
-status: in-progress
-planned_units:
-  - 반사군과 타일 깔기
+status: complete
+planned_units: []
 ---
 
 자의 눈금이 자리마다 달라지는 평면을 생각해 봅시다. 아래쪽 끝에 가까울수록 눈금이 촘촘해서, 같은 간격도 아래에서 재면 길고 위에서 재면 짧습니다. 이런 자로 재면 두 점을 잇는 가장 짧은 길은 곧은 선분이 아니라 위로 휘어진 원호입니다. 이 강의는 상반평면에 이런 거리를 주고, 그 거리에서 직선, 각, 삼각형, 원, 넓이가 어떤 성질을 갖는지 처음부터 증명합니다.
