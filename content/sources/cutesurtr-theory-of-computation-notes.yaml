@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [CuteSurtr (GitHub 계정 이름)]
+title: "Theory of Computation Notes"
+edition: "GitHub 저장소 CuteSurtr/theory-of-computation-notes 의 LaTeX 원본, 커밋 23ed1f6b1139b06441223d47091bb56d6aee0f46 (2026-12-29 에 받음)"
+year: 2026
+url: https://github.com/CuteSurtr/theory-of-computation-notes
+access: open
+license: "저장소에 허락 문서와 허락 표시가 없다(열린 라이선스가 아니다. 문장, 그림, 예를 옮기지 않는다)"
+note: "저자의 실명은 저장소에 없다. 연도는 받은 해이다. 12–15장이 시간 복잡도, NP 완전, 공간 복잡도, 위계 정리·상대화·무작위 계산이고 증명이 문장으로 풀려 있다. 검토를 거친 책이 아니므로 증명은 스스로 다시 확인한다. 위치는 '<장·절 제목>, <정리 이름>, theory-of-computation-notes.tex:<줄>' 로 적는다. sha256: theory-of-computation-notes.tex b94253dcca4a25cc7596b6fbf048a593aa9271b117b67844677a7de77372ce68"

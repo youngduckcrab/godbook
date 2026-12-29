@@ -64,6 +64,8 @@
 - **조건 이름표** (E)(S)(Z)(A)(`shapley-value-axioms`), (Par)(Sym)(Aff)(IIA)(`nash-bargaining-axioms`), (가)(나)(`evolutionarily-stable-strategy`)는 그 항목 안의 이름이다. 다른 항목에서는 항목 이름과 함께 쓴다. (S…), (E…), (Z…), (A…) 꼴의 실수·정수의 계산 법칙 번호와 다르다.
 - **이름이 같은 사람**: 내시 — 내시 균형과 존재 정리, 내시 협상 해. 섀플리 — 섀플리 값, 본다레바–섀플리 정리, 게일–섀플리 정리. 체르멜로 — 게임의 정리(여기)와 정렬 정리(집합론 기초).
 - 동역학계 입문(`dynamical-systems-intro.md`)의 **안장형**(평형점의 분류)과 이 강의의 **안장점**(행렬의 자리)은 다르다. "안정"도 매칭(이 강의), 평형점(미분방정식), 수치적 방법(절대 안정·A-안정)에서 뜻이 다르다.
+- 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 𝒮_N 은 그 강의에서 ℤ^N 위의 형식 급수 전체이다(`lattice-point-series-of-cones`).
+- 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **놀이**와 **전략**(`two-player-game-strategies`)은 두 사람이 한편인 것이고 전략형 게임이 아니다. **균형인 함수**(`deutsch-jozsa-algorithm`)는 값 0 과 1 을 같은 횟수로 갖는 함수이고 내시 균형이나 균형 모임과 관계가 없다.
 
 ## 증명되어 번호로 인용하는 것
 

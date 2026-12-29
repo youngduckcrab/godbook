@@ -1,0 +1,10 @@
+type: paper
+authors: [P. Oscar Boykin, Tal Mor, Matthew Pulver, Vwani Roychowdhury, Farrokh Vatan]
+title: "On Universal and Fault-Tolerant Quantum Computing"
+edition: "arXiv:quant-ph/9906054v1"
+year: 1999
+url: https://arxiv.org/abs/quant-ph/9906054
+arxiv: "quant-ph/9906054"
+access: open
+license: 'arXiv 가 "Assumed arXiv.org perpetual, non-exclusive license to distribute this article for submissions made before January 2004" 로 표시한 문서'
+note: "10쪽, 두 단 조판. 인쇄 쪽 = PDF 쪽. 3절(4쪽)의 직교하는 두 축의 무리수 회전을 쓴다. 뽑은 글에서 두 단과 분수가 섞이므로 식은 PDF 에서 확인한다. sha256(PDF): f2545094a1aae50eca36ae142ecd9609d0630042bf9e5afb87c6280ceee1176a"

@@ -31,7 +31,7 @@ updated: 2026-12-20
 :::statement
 $F$는 [[field|체]]이고 $V$, $W$는 $F$ 위의 유한차원 [[vector-space-over-a-field|벡터공간]]이다. 영벡터, 벡터의 열, 합의 기호 $\sum$은 [[vector-space-over-a-field|체 위의 벡터공간]]의 것이고, 기저와 좌표는 [[basis-over-a-field|체 위의 기저와 좌표]], $\dim_F$는 [[dimension-over-a-field|체 위의 차원]], 선형사상과 동형사상은 [[linear-maps-over-a-field|체 위의 선형사상과 핵]]의 것이다. 쌍대공간 $V^\vee$, 쌍대기저 $b_i^\vee$, 이중 쌍대 사상 $\eta_V$는 [[dual-space|쌍대공간과 쌍대기저]]의 것이고, 쌍선형사상, 쌍선형 범함수와 그 연산은 [[bilinear-map-over-a-field|쌍선형사상]]의 것이다. 함수의 공간 $F^X$와 한 점의 함수 $e_x$는 [[function-space-on-a-finite-set|유한집합 위의 함수 공간]]의 것이다.
 
-**텐서곱.** $V^\vee \times W^\vee$ 위의 쌍선형 범함수 전체를 $V$와 $W$의 **텐서곱**(tensor product)이라 하고 $V \otimes W$로 쓴다. [[bilinear-map-over-a-field|쌍선형사상]]의 (1)에 의해 $V \otimes W$는 값마다의 덧셈과 스칼라배로 $F$ 위의 벡터공간이고, 그 영벡터 $0$은 모든 값이 $0$인 함수이다. 이 사이트는 텐서곱을 유한차원 벡터공간에서만 쓴다.
+**텐서곱.** $V^\vee \times W^\vee$ 위의 쌍선형 범함수 전체를 $V$와 $W$의 **텐서곱**(tensor product)이라 하고 $V \otimes W$로 쓴다. [[bilinear-map-over-a-field|쌍선형사상]]의 (1)에 의해 $V \otimes W$는 값마다의 덧셈과 스칼라배로 $F$ 위의 벡터공간이고, 그 영벡터 $0$은 모든 값이 $0$인 함수이다. 이 항목에서는 유한차원 벡터공간의 텐서곱만 다루고, 가환환 위의 가군의 텐서곱은 '가군의 텐서곱' 항목에서 따로 정의한다.
 
 **순수 텐서.** $v \in V$, $w \in W$이면 $(f, g) \in V^\vee \times W^\vee$에서의 값이 $f(v)\,g(w)$인 쌍선형 범함수를 $v \otimes w$로 쓴다. 곧
 $$
@@ -81,7 +81,7 @@ $$
 :::english
 Let $F$ be a field and let $V$, $W$ be finite-dimensional vector spaces over $F$.
 
-**Tensor product.** The set of all bilinear functionals on $V^\vee \times W^\vee$ is called the **tensor product** of $V$ and $W$ and written $V \otimes W$. By (1) of the entry on bilinear maps, $V \otimes W$ is a vector space over $F$ with pointwise addition and scalar multiplication; its zero vector $0$ is the function all of whose values are $0$. This site uses tensor products only for finite-dimensional vector spaces.
+**Tensor product.** The set of all bilinear functionals on $V^\vee \times W^\vee$ is called the **tensor product** of $V$ and $W$ and written $V \otimes W$. By (1) of the entry on bilinear maps, $V \otimes W$ is a vector space over $F$ with pointwise addition and scalar multiplication; its zero vector $0$ is the function all of whose values are $0$. This entry treats only tensor products of finite-dimensional vector spaces; the tensor product of modules over a commutative ring is defined separately in the entry "Tensor Product of Modules".
 
 **Pure tensors.** For $v \in V$ and $w \in W$, write $v \otimes w$ for the bilinear functional whose value at $(f, g) \in V^\vee \times W^\vee$ is $f(v)\,g(w)$:
 $$

@@ -1,0 +1,10 @@
+type: paper
+authors: [Matthias Köppe, Sven Verdoolaege]
+title: "Computing parametric rational generating functions with a primal Barvinok algorithm"
+edition: "arXiv v2 (2007-08-28)"
+year: 2007
+url: https://arxiv.org/abs/0705.3651
+arxiv: "0705.3651"
+access: open
+license: arXiv 의 가정 라이선스 (assumed-1991-2003)
+note: "16쪽. 인쇄 쪽 = PDF 쪽. Theorem 3(6쪽, 뿔의 지시함수 등식을 반열린 뿔의 등식으로 바꾸기)과 증명(6–7쪽), 2.2절(7쪽, 뿔의 정확한 분할), Lemma 5(8쪽). sha256: a4aee33c73ead84ac3242e62f3dce51b7c336e748cfae2dd41b0ef9b56d20c69"

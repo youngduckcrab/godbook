@@ -1,0 +1,10 @@
+type: paper
+authors: [Damanvir Singh Binner]
+title: "A Complete List of all Numbers not of the Form ax + by"
+edition: "arXiv v1 (2021-10-04)"
+year: 2021
+url: https://arxiv.org/abs/2110.01558
+arxiv: "2110.01558"
+access: open
+license: arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)
+note: "12쪽. 인쇄 쪽 = PDF 쪽. Lemma 1(1쪽, 증명 없음), Theorem 2(2쪽, 표현되지 않는 수의 개수), Theorem 4(2쪽)와 짧은 증명(6–7쪽), 예 a = 7, b = 5(7–8쪽). sha256: 86d48002908a00858e44e0bbce5c028a837736913682d8089445f38e4e5c97a4"

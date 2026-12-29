@@ -65,6 +65,7 @@
 - **거리를 보존한다**는 p진수 입문의 말을 따른다(`circle-rotation` (2)). "등거리 사상"을 쓰지 않는다. **유리수 회전**·**무리수 회전**은 α 가 유리수·무리수인 rot_α 이다.
 - **법 1로 등분포**(`equidistributed-sequence`)는 확률론의 균등 분포, 균등 분할과 다르다. 조밀하다는 것보다 강하다(`dense-but-not-equidistributed`).
 - **"2ⁿ 이 M 으로 시작한다"**·**첫째 자리 숫자**(`leading-digits-of-powers`)는 십진법의 말이고 M·10^k ≤ 2ⁿ < (M + 1)·10^k 인 0 이상인 정수 k 로 정한다.
+- 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: `popoviciu-formula` 안에서만 {t} 를 소수 부분으로 쓴다.
 
 ## 증명되어 번호로 인용하는 것
 

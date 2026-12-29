@@ -117,6 +117,8 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 반사군과 콕세터 군 | [`coxeter-groups.md`](conventions/coxeter-groups.md) |
 | 가환대수 입문 | [`commutative-algebra-intro.md`](conventions/commutative-algebra-intro.md) |
 | 부분순서집합과 매트로이드 | [`posets-and-matroids.md`](conventions/posets-and-matroids.md) |
+| 볼록다포체와 격자점 세기 | [`convex-polytopes-and-lattice-points.md`](conventions/convex-polytopes-and-lattice-points.md) |
+| 양자 정보와 양자 계산 입문 | [`quantum-information-intro.md`](conventions/quantum-information-intro.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 

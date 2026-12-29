@@ -1,0 +1,10 @@
+type: paper
+authors: [Chi-Kwong Li, Rebecca Roberts, Xiaoyan Yin]
+title: "Decomposition of unitary matrices and quantum gates"
+edition: "arXiv:1210.7366v4 (2013-03-08)"
+year: 2013
+url: https://arxiv.org/abs/1210.7366
+arxiv: "1210.7366"
+access: open
+license: "arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
+note: "8쪽. 인쇄 쪽 = PDF 쪽. 명제 2.1(2쪽, 증명 3–4쪽)을 쓴다. sha256(PDF): 9e5b339914570bd8f3ddfc582d407313e0d3655f8ca5a1a1f9369902c7f078f3"

@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Julian Valentin]
+title: "Berechenbarkeit und Komplexität (Mitschrift der Vorlesung von Volker Diekert, Universität Stuttgart, Wintersemester 2011/12)"
+edition: "GitHub 저장소 valentjn/class-notes 의 LaTeX 원본, 커밋 c1ecdff11abbc4a338117583c8c252c0e9a497fd (2026-12-29 에 받음)"
+year: 2012
+url: https://github.com/valentjn/class-notes
+access: open
+license: CC BY-SA 4.0
+note: "독일어. 학생의 강의 필기이고 공식 강의록이 아니라고 README 가 밝힌다. 연도는 강의 학기에서 적었다. 위치는 '<제목>, 01_berechenbarkeit.tex:<줄>' 또는 '02_komplexitaet.tex:<줄>' 로 적는다(앞부분은 src/lectures/computability-and-complexity/). 시간 위계 정리와 이머먼–셀렙체니 정리는 진술만 있거나 증명이 짧다. sha256: 01_berechenbarkeit.tex 7ed7e4dcbd35be0408a66a2e3a6687a2b15fb8594cd7320cfd1bd54428790d1b, 02_komplexitaet.tex 58a09a70dcb7333ad9a30fd180f2fdaea30176a548895954931714beb6a284ca"

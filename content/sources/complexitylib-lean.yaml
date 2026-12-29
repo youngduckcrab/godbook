@@ -1,0 +1,9 @@
+type: web
+authors: [Samuel Schlesinger, Christian Reitwiessner, "그 밖의 기여자(파일 머리에 저자가 있음)"]
+title: "Complexitylib — Lean 4 계산 복잡도 라이브러리 (SeniorMars/complexitylib)"
+edition: "GitHub 저장소의 기본 가지, 커밋 a8c51e2d4d71129e59b5196de6243ccc877eefdb (2026-12-29 에 받음)"
+year: 2026
+url: https://github.com/SeniorMars/complexitylib
+access: open
+license: "Apache License 2.0 (저장소의 LICENSE 와 각 파일 머리의 허락 문구)"
+note: "튜링 기계의 여러 테이프 모형, 다항 시간의 닫힘 성질, 쿡–레빈 정리와 NP 완전 문제들, 공간 복잡도(새비치, 이머먼–셀렙체니, TQBF), 위계 정리, 라드너 정리, 신탁, 다항 위계, 회로, 무작위 계산의 형식 증명이다. README 는 개발에 AI 의 도움을 받는다고 밝힌다. Lean 이 증명을 검사하지만 정의가 뜻에 맞는지는 읽는 쪽이 본다. 쪽 번호가 없으므로 위치는 <파일>:<줄> 과 정리 이름으로 적는다. 경로의 앞부분 Complexity/Computability/ 는 줄이지 않고 적는다. 저자는 파일마다 다르므로 인용하는 파일의 머리(Authors)를 본다. 위의 두 이름은 Complexity/Computability 아래 파일 머리에 가장 많이 나오는 이름이다. 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다."

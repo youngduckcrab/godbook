@@ -1,0 +1,10 @@
+type: paper
+authors: [Charles H. Bennett, Ethan Bernstein, Gilles Brassard, Umesh Vazirani]
+title: "Strengths and Weaknesses of Quantum Computing"
+edition: "arXiv:quant-ph/9701001v1 (1997-01-01)"
+year: 1997
+url: https://arxiv.org/abs/quant-ph/9701001
+arxiv: "quant-ph/9701001"
+access: open
+license: 'arXiv 가 "Assumed arXiv.org perpetual, non-exclusive license to distribute this article for submissions made before January 2004" 로 표시한 문서'
+note: "18쪽. 인쇄 쪽 = PDF 쪽. 정리 3.3 과 따름정리 3.4(7–8쪽)의 물음을 바꾸는 논법을 쓴다. sha256(PDF): 7ade70e376984bcf3ee1770cd3b7670633d02d24afa680039b9058c2e1f8c76e"

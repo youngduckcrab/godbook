@@ -87,6 +87,7 @@
 - **안정화**(`markov-moves-give-equivalence` (4))는 가닥을 하나 늘리고 σ_n^{±1} 을 붙이는 것이다. 안정자, 평형점의 안정과 다르다.
 - **거울상**은 부호만 바꾼 D⁻ 이다. 땋임에서 모든 글자를 뒤집은 낱말의 닫힘은 거울상이 아니라 **D^×** 이다(`closure-of-a-braid-word` (4)(i)).
 - "예"로 부르는 세잎매듭은 언제나 **오른손 세잎매듭** O1+ U2+ O3+ U1+ O2+ U3+(`link-diagram-examples`)이다.
+- 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 변수가 하나인 𝒜_1 은 ℤ[t^{±1}] 과 동형이다(`lattice-point-series-of-cones` (4)).
 
 ## 증명되어 번호로 인용하는 것
 

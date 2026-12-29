@@ -63,6 +63,7 @@
 - 이름의 표기: 투란, 만텔, 스퍼너, 에르되시, 세케레시, 고(Ko), 라도, 헤일스–주잇, 판데르바르던, 갈라이, 카로–웨이, 레데이, 로바스, 체르노프.
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)과 겹치는 것: `monotone-subsequences-from-tableaux` (2)가 에르되시–세케레시의 단조 부분열 정리를 타블로로 다시 증명한다(정의와 진술은 이 강의의 것). **슈어 다항식**은 합에 관한 슈어 정리와 다르다. 게임이론 입문(`game-theory-intro.md`)의 지배되는 전략은 지배집합과 다르다.
 - 유클리드 평면기하(`euclidean-geometry.md`)와 겹치는 것: 그 강의의 **볼록 사각형**(`convex-quadrilateral`)은 순서 있는 네 점이고 차례로 도는 방향이 같다는 조건이 있다. 이 강의의 **볼록 위치**는 순서 없는 집합의 말이다. **닮은 복사** p + λS 는 회전을 넣지 않으므로 평면의 닮음사상의 상과 다르다.
+- 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 격자점은 두 강의에서 같은 뜻(ℤ^d 의 점)이다. **볼록다각형**(`polytopes-in-the-plane`)은 2차원 다포체이고 볼록 위치에 있는 점의 집합이 아니다. 벽을 피하는 점(`point-in-general-position`)은 일반 위치의 점의 집합과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

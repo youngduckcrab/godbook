@@ -1,0 +1,10 @@
+type: paper
+authors: [Matthias Beck, Dennis Pixton]
+title: "The Ehrhart polynomial of the Birkhoff polytope"
+edition: "arXiv v2 (2005-01-02)"
+year: 2005
+url: https://arxiv.org/abs/math/0202267
+arxiv: "math/0202267"
+access: open
+license: arXiv 의 가정 라이선스 (assumed-1991-2003)
+note: "14쪽. 인쇄 쪽 = PDF 쪽. H_n 의 정의와 차수, H_3 의 식 (3), 대칭 (4)와 영점이 모두 2쪽에 있다. sha256: 2207a98eaaa91e03fe44d735056bb96986d70d95d110d8d4cce83da084746d2a"

@@ -58,6 +58,7 @@
 - **횡단 선분**은 볼록집합 쪽의 "공통 횡단선"(`convex-hull-examples`)과 관계없다. **도착 시각**은 마르코프 연쇄의 첫 도달, 그래프 이론 2 의 "처음 돌아오는 시각"과 다르다. 변분법 입문의 횡단 조건(`transversality-condition`)과도 관계없다.
 - **꼭짓점**: 6·7단원의 꼭짓점은 그래프의 것이고 꺾은선의 q_j 는 "꺾은선 호의 꼭짓점 열"로 적는다. 곡선의 꼭짓점(네 꼭짓점 정리)과 다르다.
 - **조르당**: 조르당 곡선 정리와 조르당 가측(5단원이 둘을 함께 쓴다), 선형대수 4 의 조르당 표준형은 이름만 같다.
+- 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: `euler-formula-for-drawings` 는 평면의 그림의 것이고, 다포체의 오일러 관계(`euler-relation-for-polytopes`)는 그림을 쓰지 않고 따로 증명한다. 벡터가 꼭짓점을 "가른다"는 값이 모두 다르다는 뜻이다(`linear-functions-separating-vertices`).
 
 ## 증명되어 번호로 인용하는 것
 

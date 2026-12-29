@@ -1,0 +1,10 @@
+type: paper
+authors: [Michel Boyer, Gilles Brassard, Peter Høyer, Alain Tapp]
+title: "Tight bounds on quantum searching"
+edition: "arXiv:quant-ph/9605034v1 (1996-05-23)"
+year: 1996
+url: https://arxiv.org/abs/quant-ph/9605034
+arxiv: "quant-ph/9605034"
+access: open
+license: 'arXiv 가 "Assumed arXiv.org perpetual, non-exclusive license to distribute this article for submissions made before January 2004" 로 표시한 문서'
+note: "8쪽, 두 단 조판. 인쇄 쪽 = PDF 쪽. 뽑은 글에서 두 단이 섞이므로 PDF 에서 확인한다. sha256(PDF): badd64e3db8079ee2428fc9f869e202d584412b0a003be64464437019d252fde"

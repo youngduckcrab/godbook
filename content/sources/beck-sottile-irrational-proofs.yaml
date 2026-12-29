@@ -1,0 +1,10 @@
+type: paper
+authors: [Matthias Beck, Frank Sottile]
+title: "Irrational proofs for three theorems of Stanley"
+edition: "arXiv v4 (2005-06-13)"
+year: 2005
+url: https://arxiv.org/abs/math/0501359
+arxiv: "math/0501359"
+access: open
+license: arXiv 의 가정 라이선스 (assumed-1991-2003)
+note: "7쪽. 인쇄 쪽 = PDF 쪽. Theorem 1(1쪽), Theorem 2 음이 아님(2쪽), Corollary 4 에르하르트–맥도널드 상호 법칙(3쪽), Lemma 5(4쪽). 다포체를 무리수 벡터만큼 옮겨 단체 뿔의 경계에서 격자점을 없앤다. 이 사이트는 옮기지 않고 반열린 분해를 쓴다. sha256: 1171255c7583b30f78b4b93f9038c891f6d3ef4006ee84ab451fc7a495b5831c"

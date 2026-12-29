@@ -1,0 +1,10 @@
+type: paper
+authors: [Richard Cleve, Artur Ekert, Chiara Macchiavello, Michele Mosca]
+title: "Quantum Algorithms Revisited"
+edition: "arXiv:quant-ph/9708016v1 (1997-08-08)"
+year: 1997
+url: https://arxiv.org/abs/quant-ph/9708016
+arxiv: "quant-ph/9708016"
+access: open
+license: 'arXiv 가 "Assumed arXiv.org perpetual, non-exclusive license to distribute this article for submissions made before January 2004" 로 표시한 문서'
+note: "18쪽. 인쇄 쪽 = PDF 쪽. 위상 추정의 확률 4/π² 의 어림을 쓴다. sha256(PDF): 2f4e608d20c79dc4e7997618a20601500ed6660cfd2f5232a27df6f786895a3f"

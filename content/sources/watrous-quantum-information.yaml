@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [John Watrous]
+title: "Understanding Quantum Information and Computation"
+edition: "arXiv:2507.11536v1 (2025-07-15)"
+year: 2025
+url: https://arxiv.org/abs/2507.11536
+arxiv: "2507.11536"
+access: open
+license: "CC BY-SA 4.0 (arXiv 의 표시)"
+note: "498쪽. 인쇄 쪽 = PDF 쪽 − 6. 위치는 'Lesson N, 절 제목, 인쇄 쪽' 으로 적는다. 정리에 번호가 없다. 내적 ⟨u|v⟩ 는 첫째 자리가 켤레선형이어서 이 사이트의 약속과 자리가 반대이다. 큐비트의 번호는 오른쪽이 0 이다. 치렐손 한계(118쪽), 연분수로 분수를 찾는 사실(225쪽), 인수를 찾을 확률(228쪽), 고전 물음의 하한(141, 154쪽)은 증명 없이 적혀 있다. 문장과 예를 옮겨 싣지 않는다. sha256(PDF): 152c46edc5b04d7d5c166dbd4b2a58a20c8df33faffcf5f26bfafa16c0330344"

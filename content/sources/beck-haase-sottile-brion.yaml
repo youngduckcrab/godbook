@@ -1,0 +1,10 @@
+type: paper
+authors: [Matthias Beck, Christian Haase, Frank Sottile]
+title: "Formulas of Brion, Lawrence, and Varchenko on rational generating functions for cones"
+edition: "arXiv v4 (2008-03-22)"
+year: 2008
+url: https://arxiv.org/abs/math/0506466
+arxiv: "math/0506466"
+access: open
+license: arXiv 의 가정 라이선스 (assumed-1991-2003)
+note: "15쪽. 인쇄 쪽 = PDF 쪽. 제목은 첫 쪽의 그림 제목 아래 괄호 안의 것을 적었다. Theorem 7(7쪽, 급수에서 유리함수로 가는 가군 준동형), Lemma 8(7쪽, 직선을 품는 뿔), Theorem 9(8쪽, 단체), 이어 브리옹 공식의 일반 증명(8쪽). sha256: 31919defb4ad7e6e16fb246c51cfdab2694d5326ed53b2d1fa51d0091536895f"

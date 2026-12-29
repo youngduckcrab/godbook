@@ -46,6 +46,7 @@
 - **함수 방정식**이라고만 하면 대칭꼴(`functional-equation-of-zeta`)이다. Γ 로 쓴 (2)는 s 가 −2, −4, … 와 3, 5, 7, … 일 때 식 자체가 정해지지 않으므로, 모든 s ≠ 0, 1 에서 쓰려면 𝖦 로 쓴 (1)이나 Υ(1 − s) = Υ(s)(`completed-zeta-function` (2))를 인용한다. 이상적분의 `gamma-functional-equation`(Γ(x + 1) = xΓ(x))은 다른 식이다.
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 ζ_1, ζ_2 는 A_6 의 기약 지표이고 제타 함수와 다르다.
 - 베르누이 다항함수 Ber_n 은 수치해석 입문(`numerical-analysis-intro.md`)의 `bernoulli-polynomials` 에 있고, `zeta-at-even-integers` 의 b_k 와의 관계는 그 (5)이다. 베르누이 수의 기호는 없다.
+- 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 𝖥_N 은 ℂ^{ℤ_N} 위의 유니터리이고 이 강의의 𝖥 와 글꼴이 같다. 지수의 부호도 반대로 + 이다. 두 관측량의 **불확정성 부등식**(`uncertainty-for-observables`)은 `heisenberg-uncertainty-principle` 과 다른 진술이다.
 
 ## 증명되어 번호로 인용하는 것
 
