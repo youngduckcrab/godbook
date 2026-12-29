@@ -11,7 +11,7 @@ requires: [number-of-functions, finite-preimages-lemma, finite-products-in-a-com
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Tensor algebra 절(Section 00DM)의 첫 정의, algebra.tex:2164–2191"
+    loc: "Tensor algebra 절(Section 00DM)의 첫 정의, algebra.tex:2164–2189"
     checked: original
     note: "출처는 T⁰(M) = R, T¹(M) = M, T²(M) = M ⊗ M, T³(M) = M ⊗ M ⊗ M 을 'and so on' 으로 잇고, 순수 텐서의 곱을 이어 붙이기로 적은 뒤 'we extend this by linearity' 라고만 한다. 이 항목은 거듭제곱을 재귀로 정하고, 이어 붙이기가 잘 정해지는 동형사상이라는 것을 (2)에서 증명한다."
   - ref: lombardi-quitte-constructive-commutative-algebra

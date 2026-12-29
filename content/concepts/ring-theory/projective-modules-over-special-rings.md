@@ -11,17 +11,17 @@ requires: [integers-modulo-n, integral-domain, rational-numbers-field, principal
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "K-groups 절(Section 00JC), Lemma 00JJ, algebra.tex:13136–13162"
+    loc: "K-groups 절(Section 00JC), Lemma 00JJ, algebra.tex:13136–13162; Example 0FJ8, 13070–13098"
     checked: original
-    note: "(1)의 (i)의 근거이다. 출처는 잉여체 위의 기저를 들어 올린 생성원으로 전사 u 를 만들고, 갈라진다는 것에서 Ker u 가 자신의 𝔪 배와 같다는 것을 얻어 나카야마 보조정리로 끝낸다. (1)의 (i)은 같은 길을 가되, 핵의 원소의 계수가 𝔪 에 든다는 것을 써서 그 등식을 원소로 적었다."
+    note: "(1)의 (i)의 근거이다. 출처는 잉여체 위의 기저를 들어 올린 생성원으로 전사 u 를 만들고, 갈라진다는 것에서 Ker u 가 자신의 𝔪 배와 같다는 것을 얻어 나카야마 보조정리로 끝낸다. (1)의 (i)은 같은 길을 가되, 핵의 원소의 계수가 𝔪 에 든다는 것을 써서 그 등식을 원소로 적었다. Example 0FJ8 은 주 아이디얼 정역 위의 유한생성 사영 가군이 유한생성 자유 가군이라고 증명 없이 말한다. (2)의 (ii)의 일부이다."
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "9장 2절, Lemma 2.2, p.494"
+    loc: "9장 2절, Lemma 2.2, p.494; 10장 5절, Theorem 5.4, p.569; 4장 7절, Proposition 7.3, p.208"
     checked: original
-    note: "국소환 위의 사영 가군이 자유 가군이라는 것과, 같은 뜻의 멱등행렬 꼴을 함께 진술하고 행렬로 증명한다. 여기서는 가군 꼴만 싣는다."
+    note: "국소환 위의 사영 가군이 자유 가군이라는 것과, 같은 뜻의 멱등행렬 꼴을 함께 진술하고 행렬로 증명한다. 여기서는 가군 꼴만 싣는다. Theorem 5.4 는 유한생성 아이디얼이 모두 주 아이디얼인 정역(Bézout domain) 위에서 유한생성 사영 가군이 자유 가군이라는 것이고, 제시 행렬을 삼각 행렬로 줄여 증명한다. Proposition 7.3 은 주 아이디얼 정역 위의 유한 표시 가군을 순환 가군의 직합으로 나누며, (2)의 (iv)는 그 가운데 자유 가군인 부분만 떼어 낸 것이다."
   - ref: stacks-project-more-algebra
-    loc: "Torsion free modules 절(Section 0549), Lemma 0AUU, more-algebra.tex:4852–4870; Lemma 0AUW 의 (3), 4942–4982"
+    loc: "Torsion free modules 절(Section 0549), Lemma 0AUU, more-algebra.tex:4852–4870; Lemma 0AUW 의 (3), 4942–4982; Structure of modules over a PID 절(Section 0ASL), Lemma 0ASV, 38302–38335"
     checked: original
-    note: "(2)의 근거이다. Lemma 0AUU 는 정역 위의 유한생성 꼬임 없는 가군을 분수체 위의 벡터공간을 거쳐 유한생성 자유 가군에 넣는다. 여기서는 분수체로 가지 않고 생성원 가운데 일차독립인 가장 긴 부분열이 생성하는 부분가군에 넣는다. Lemma 0AUW 의 (3)은 자유 가군의 부분가군에 관한 귀납으로 끝나며, (2)의 (i)이 그 귀납이다."
+    note: "(2)의 근거이다. Lemma 0AUU 는 정역 위의 유한생성 꼬임 없는 가군을 분수체 위의 벡터공간을 거쳐 유한생성 자유 가군에 넣는다. 여기서는 분수체로 가지 않고 생성원 가운데 일차독립인 가장 긴 부분열이 생성하는 부분가군에 넣는다. Lemma 0AUW 의 (3)은 자유 가군의 부분가군에 관한 귀납으로 끝나며, (2)의 (i)이 그 귀납이다. Lemma 0ASV 는 유한생성 가군을 자유 가군과 R/fR 꼴의 직합으로 나누며, (2)의 (iv)를 품는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

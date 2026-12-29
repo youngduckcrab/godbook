@@ -11,9 +11,9 @@ requires: [function, finite-set, inverse-function, ring, ring-homomorphism, ring
 proof: full
 sources:
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "II장 5절 A little exterior algebra, The rank of a free module, 식 (4)와 그 뒤의 문단, p.40"
+    loc: "II장 5절 A little exterior algebra, The rank of a free module, 식 (4)와 그 뒤의 문단, p.40; IV장 9절, Lemma 9.6 의 증명, p.222"
     checked: original
-    note: "출처는 수반행렬을 cotransposed matrix 라 부르고 adjoint 라는 이름도 있다고 적는다. 식 (4)는 (1)이고 출처는 증명 없이 떠올린다. 출처는 이 식과 곱 공식을 합쳐, 정사각행렬이 한쪽에서 가역인 것과 가역인 것과 행렬식이 가역인 것이 모두 같고 역행렬이 (det A)⁻¹ Adj A 라고 적는다. (3)과 (4)이다. (1)의 증명은 가환환 위의 여인수 전개에서 얻는다."
+    note: "출처는 수반행렬을 cotransposed matrix 라 부르고 adjoint 라는 이름도 있다고 적는다. 식 (4)는 (1)이고 출처는 증명 없이 떠올린다. 출처는 이 식과 곱 공식을 합쳐, 정사각행렬이 한쪽에서 가역인 것과 가역인 것과 행렬식이 가역인 것이 모두 같고 역행렬이 (det A)⁻¹ Adj A 라고 적는다. (3)과 (4)이다. (1)의 증명은 가환환 위의 여인수 전개에서 얻는다. Lemma 9.6 의 증명에는 정사각행렬 H 가 생성원 사이의 관계를 주면 그 행렬식이 생성원을 모두 0 으로 만든다는 (6)이 쓰인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

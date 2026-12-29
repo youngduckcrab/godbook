@@ -11,9 +11,9 @@ requires: [finite-set, injective-surjective-bijective, inverse-function, maximum
 proof: full
 sources:
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "II장 5절 A little exterior algebra, Injectivity and surjectivity criteria, Theorem 5.22 와 증명 p.51–52, Corollary 5.23 p.52"
+    loc: "II장 5절 A little exterior algebra, Injectivity and surjectivity criteria, Theorem 5.22 와 증명 p.51–52, Corollary 5.23 p.52; Proposition 5.2 p.41; II장 연습문제 Exercise 27 p.70; XV장 8절, 8.7 과 증명 p.882"
     checked: original
-    note: "Theorem 5.22 의 1 은 (2)의 (i)과 (iii)이 같다는 것, 2 는 (1)이다. 출처는 2 의 어려운 방향을 열벡터의 외거듭제곱에 대한 귀납으로 증명한다. 이 항목은 0 이 되지 않는 소행렬식의 가장 큰 차수를 잡고 한 행을 따라 전개해 증명한다. Corollary 5.23 은 (4)의 (i)이고, 출처는 '환이 영환이다'라는 결론으로 적는다."
+    note: "Theorem 5.22 의 1 은 (2)의 (i)과 (iii)이 같다는 것, 2 는 (1)이다. 출처는 2 의 어려운 방향을 열벡터의 외거듭제곱에 대한 귀납으로 증명한다. 이 항목은 0 이 되지 않는 소행렬식의 가장 큰 차수를 잡고 한 행을 따라 전개해 증명한다. Corollary 5.23 은 (4)의 (i)이고, 출처는 'the ring is trivial' 이라는 결론으로 적는다. Proposition 5.2 는 계수가 같을 때 전사이면 동형이라는 것으로 (5)의 (ii)에 해당하고, Exercise 27 의 2 와 3 이 같다는 것이 (3)이다. XV장 8.7 은 매코이 정리를 국소-대역 원리와 열의 개수에 관한 귀납으로 다시 증명한다."
   - ref: stacks-project-algebra
     loc: "Commutative Algebra 장 Miscellany 절, lemma-matrix-left-inverse, algebra.tex:2674–2710; lemma-map-cannot-be-injective, 2753–2793"
     checked: original

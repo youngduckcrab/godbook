@@ -11,13 +11,13 @@ requires: [ring-examples, matrix-over-a-ring, matrix-product-over-a-ring, module
 proof: full
 sources:
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "5장 2절, Theorem 2.1, p.247–248; Fact 2.2, p.249; Fact 2.9, p.252–253; Lemma 2.10, p.253"
+    loc: "5장 2절, Theorem 2.1 과 이어지는 정의, p.247–249; Fact 2.2, p.249; Fact 2.9, p.252–253; Lemma 2.10, p.253; 5장 5절, Proposition 5.3, p.262"
     checked: original
-    note: "Theorem 2.1 의 (b1), (b2)가 (1)의 (i), (iii)이고, 출처는 (b1)의 두 열을 좌표계(coordinate system)라 부르며 기저(basis)라 부르는 저자도 있다고 적는다. 성분이 α_i(g_j) 인 행렬이 (2)의 E 이고 (i, j) 자리의 약속이 같다. 출처는 멱등행렬을 projection matrix, projector 라 부른다. Fact 2.2 가 (1)의 (ii)의 쌍대 가군에 관한 부분과 (6)이고, 쌍대 가군이 전치행렬의 상이라는 것까지 적는다. Fact 2.9 는 사영 가군 사이의 준동형을 행렬로 적는다. (5)는 거기서 두 준동형이 서로 역인 조건을 읽은 것이다. Lemma 2.10 은 두 상이 동형일 조건을 0 을 덧붙인 두 행렬의 닮음으로 적는다. 이 항목의 꼴과 다르다."
+    note: "Theorem 2.1 의 (b1), (b2)가 (1)의 (i), (iii)이고, 출처는 (b1)의 두 열을 좌표계(coordinate system)라 부르며 기저(basis)라 부르는 저자도 있다고 적는다. 성분이 α_i(g_j) 인 행렬이 (2)의 E 이고 (i, j) 자리의 약속이 같다. 출처는 멱등행렬을 projection matrix, projector 라 부른다. Fact 2.2 가 (1)의 (ii)의 쌍대 가군에 관한 부분과 (6)이고, 쌍대 가군이 전치행렬의 상이라는 것까지 적는다. Proposition 5.3 이 같은 말을 되풀이한다. Fact 2.9 는 사영 가군 사이의 준동형을 행렬로 적는다. (5)는 거기서 두 준동형이 서로 역인 조건을 읽은 것이다. Lemma 2.10 은 두 상이 동형일 조건을 0 을 덧붙인 두 행렬의 닮음으로 적는다. 이 항목의 꼴과 다르다."
   - ref: stacks-project-algebra
     loc: "Projective modules 절(Section 05CD), Lemma 0D47 의 증명, algebra.tex:18909–18933"
     checked: original
-    note: "출처는 몫환 R/I 위의 유한생성 사영 가군을 (R/I)^n 위의 projector 인 n×n 행렬로 적고, 그 행렬을 R 위의 projector 로 올려 그 상을 얻는다. (4)의 표현을 쓰는 자리이다."
+    note: "출처는 아이디얼 I 의 원소가 모두 멱영원일 때, 몫환 R/I 위의 유한생성 사영 가군을 (R/I)^n 위의 projector 인 n×n 행렬로 적고, 그 행렬을 R 위의 projector 로 올려 그 상을 얻는다. (4)의 표현을 쓰는 자리이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

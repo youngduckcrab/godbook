@@ -18,6 +18,10 @@ sources:
     loc: "Tensor products 절(Section 00CV), Lemma 00CY, algebra.tex:1778–1802"
     checked: original
     note: "출처의 셋째 사상 (r, x) → rx 가 정하는 동형사상 R ⊗ M → M 이 (1)이다. 출처의 증명은 'Omitted.' 한 마디이다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "Theorem 8.1.5, p. 163; Theorem 8.1.8, p. 164; p. 165"
+    checked: original
+    note: "Theorem 8.1.5 와 Theorem 8.1.8 이 R = ℤ 인 경우의 (1)과, (2)의 아이디얼이 mℤ 인 경우이다. 뒤의 정리는 m 을 곱하는 사상의 완전열에 텐서곱을 취해 증명하고, 이 항목은 역이 되는 준동형을 직접 적는다. (5)의 결과는 p. 165 에 적혀 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

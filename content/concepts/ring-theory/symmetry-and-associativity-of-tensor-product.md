@@ -11,13 +11,17 @@ requires: [cartesian-product, module, module-homomorphism, generated-submodule, 
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Tensor products 절(Section 00CV), Lemma 00CY, algebra.tex:1778–1802; Lemma 00D0, algebra.tex:1822–1860"
+    loc: "Tensor products 절(Section 00CV), Lemma 00CY, algebra.tex:1778–1802; Lemma 00CZ, algebra.tex:1805–1820; Lemma 00D0, algebra.tex:1822–1860"
     checked: original
-    note: "00CY 는 자리를 바꾸는 동형사상을 진술하고 증명을 생략한다. 00D0 은 결합을 세 가군의 텐서곱 M ⊗ N ⊗ P 를 거쳐 증명한다. 셋째 변수 z 를 고정하여 M ⊗ N 에서 나가는 준동형을 먼저 만들고 z 를 다시 변수로 보는 것이 그 증명의 방법이고, (2)와 (3)에서도 그렇게 한다. 여기서는 M ⊗ N ⊗ P 를 따로 만들지 않고 (M ⊗ N) ⊗ P 가 같은 보편 성질을 가짐을 보인다."
+    note: "00CY 는 자리를 바꾸는 동형사상을 진술하고 증명을 생략한다. 00CZ 는 여러 자리 텐서곱의 보편 성질이고 증명을 생략한다. (2)는 자리가 셋인 경우를 괄호를 친 텐서곱에서 말한 것이다. 00D0 은 결합을 세 가군의 텐서곱 M ⊗ N ⊗ P 를 거쳐 증명한다. 셋째 변수 z 를 고정하여 M ⊗ N 에서 나가는 준동형을 먼저 만들고 z 를 다시 변수로 보는 것이 그 증명의 방법이고, (2)와 (3)에서도 그렇게 한다. 여기서는 M ⊗ N ⊗ P 를 따로 만들지 않고 (M ⊗ N) ⊗ P 가 같은 보편 성질을 가짐을 보인다."
   - ref: lombardi-quitte-constructive-commutative-algebra
     loc: "4장 4절, p.193"
     checked: original
     note: "출처는 두 동형사상을 적고, 이것을 텐서곱이 교환적이고 결합적이라는 말로 나타낸다고 한다. 증명은 적지 않는다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "Theorem 8.1.9 의 1과 3, p. 165"
+    checked: original
+    note: "아벨군의 경우의 (1)과 (3)의 동형을 진술하고, 증명은 Munkres 의 책에 맡긴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -13,7 +13,15 @@ sources:
   - ref: stacks-project-algebra
     loc: "Tor groups and flatness 절(Section 00LY), Lemma 00M0, algebra.tex:18302–18323; Lemma 00M5, algebra.tex:18661–18699; Remark 00M6, algebra.tex:18701–18710"
     checked: original
-    note: "(1)의 완전열이 00M0 이고, 출처는 Ext 의 완전열과 같은 증명이라고만 적는다. 이 항목은 평탄 표시와 뱀 보조정리로 증명하고, 연결 준동형을 원소로 적어 표시에 관계없다는 것과 자연성을 함께 증명한다. (3)은 00M5 의 (1), (3), (5)이다. 출처의 (2)는 모든 i > 0 의 Tor_i 를 쓰므로 싣지 않았다. (iii)은 두 자리의 대칭으로 더한 것이다. (3)의 증명에서 Tor₁(M, R/I)를 I ⊗ M → R ⊗ M 의 핵으로 읽는 것이 00M6 이다. (4)와 (5)의 증명과 계산은 이 항목이 짠 것이다."
+    note: "(1)의 완전열이 00M0 이고, 출처는 Ext 의 완전열과 같은 증명이라고만 적는다. 이 항목은 평탄 표시와 뱀 보조정리로 증명하고, 연결 준동형을 원소로 적어 표시에 관계없다는 것과 자연성을 함께 증명한다. (3)은 00M5 의 (1), (3), (5)이다. 출처의 (2)는 모든 i > 0 의 Tor_i 를 쓰므로 싣지 않았다. (iii)은 두 자리의 대칭으로 더한 것이다. (3)의 증명에서 Tor₁(M, R/I)를 I ⊗ M → R ⊗ M 의 핵으로 읽는 것이 00M6 이다."
+  - ref: stacks-project-more-algebra
+    loc: "Example 0H80, more-algebra.tex:15929–15942"
+    checked: original
+    note: "데데킨트 정역 위에서는 번호가 0, 1 이 아닌 Tor 가 모두 0 이라고 적는다. 번호가 2 인 항까지 이은 완전열에 넣으면 주 아이디얼 정역에 대한 (4)의 (i)과 같은 내용이다. 이 항목은 핵도 평탄한 표시로 직접 증명한다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8장 1절, Theorem 8.1.10, p.165; Theorem 8.1.15 의 3, p.169"
+    checked: original
+    note: "아벨군에서 한쪽이 꼬임 없으면 Tor 가 0 이고 텐서곱이 짧은 완전열을 보존한다는 것이다. ℤ 위에서는 평탄한 것과 꼬임 없는 것이 같으므로 (3)의 (i)에서 (ii)와 (iii)이 나오는 것에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

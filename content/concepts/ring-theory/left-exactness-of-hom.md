@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처의 (1)은 이 항목의 (1)과 (3)을, (2)는 (2)와 (4)를 합친 것이고, 출처는 증명을 생략한다. 출처의 거꾸로 방향은 모든 가군 N 에서의 완전성을 가정하는데, (3)은 그 가운데 세 가군만, (4)는 R 하나만 쓴다."
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "2장 6절, Fact 6.1, Fact 6.2, p.61"
+    loc: "2장 6절, Fact 6.1, Fact 6.2, p.61; 4장 4절, Proposition 4.12, p.198"
     checked: original
-    note: "Fact 6.1 이 (2), Fact 6.2 가 (1)이다. 증명의 줄거리도 같다. (2)에서는 단사의 상 위의 역함수를 합성하고, (1)에서는 핵을 포함하는 준동형을 몫으로 내린다."
+    note: "Fact 6.1 이 (2), Fact 6.2 가 (1)이다. 증명의 줄거리도 같다. (2)에서는 단사의 상 위의 역함수를 합성하고, (1)에서는 핵을 포함하는 준동형을 몫으로 내린다. Proposition 4.12 는 연접환 위의 유한 표시 가군 둘에서 준동형의 가군이 유한 표시라는 것이고, (7)은 극대 조건을 갖는 환에서 유한생성만 말한다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "Theorem 8.1.2, p. 160; Example 8.1.2, p. 161"
+    checked: original
+    note: "출처는 아벨군에서 진술한다. Theorem 8.1.2 의 앞부분이 (1)이고, 갈라지는 짧은 완전열이면 쌍대의 열도 갈라진다는 뒷부분이 (5)의 첫째 열이다. Example 8.1.2 는 ℤ 에서 2 를 곱하는 사상으로 오른쪽 끝의 전사가 깨지는 것을 보이며, (8)의 (i)과 같은 예이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

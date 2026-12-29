@@ -11,7 +11,7 @@ requires: [recursion-theorem, finite-preimages-lemma, ring, ring-examples, ring-
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Tensor algebra 절(Section 00DM)의 첫 정의, algebra.tex:2164–2191"
+    loc: "Tensor algebra 절(Section 00DM)의 첫 정의, algebra.tex:2164–2189"
     checked: original
     note: "출처는 텐서 대수를 'noncommutative R-algebra' 라 부르며 텐서 거듭제곱의 직합으로 정하고, 순수 텐서의 곱을 이어 붙이기로 준 뒤 'we extend this by linearity' 라고만 한다. (3)은 그 곱이 잘 정해지고 결합법칙을 만족한다는 증명이다. 직합은 유한 받침 열의 가군으로 적었다."
 status: reviewed

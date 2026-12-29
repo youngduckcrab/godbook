@@ -11,13 +11,21 @@ requires: [integers-modulo-n, module, module-homomorphism, kernel-and-image-of-m
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Tensor products 절(Section 00CV), Lemma 00DF, algebra.tex:1993–2029"
+    loc: "Tensor products 절(Section 00CV), Lemma 00DF, algebra.tex:1993–2029; Remark 00DH 와 Example 00DI, 2031–2052; Lemma 05BS 의 (2), 2063–2085"
     checked: original
-    note: "(1)의 첫째 열이 출처의 진술이다. 출처는 모든 가군 P 에 대하여 준동형의 가군으로 옮기고, 수반과 준동형 가군의 왼쪽 완전성을 두 번 써서 증명한다. 여기서는 몫가군으로 가는 역방향의 준동형을 직접 만들어 증명한다."
+    note: "(1)의 첫째 열이 출처의 진술이다. 출처는 모든 가군 P 에 대하여 준동형의 가군으로 옮기고, 수반과 준동형 가군의 왼쪽 완전성을 두 번 써서 증명한다. 여기서는 몫가군으로 가는 역방향의 준동형을 직접 만들어 증명한다. Remark 00DH 와 Example 00DI 는 텐서곱이 완전열을 늘 보존하지는 않는다는 것을 ℤ 에서 2 를 곱하는 사상과 ℤ/2 로 보이며, (3)과 반례 '가운데의 완전성만으로는 모자란다'가 같은 예를 쓴다. Lemma 05BS 의 (2)는 (5)의 마지막 문장이다."
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "4장 4절, Fact 4.8, p.194; Fact 4.7 의 1과 3, p.192"
+    loc: "4장 4절, Fact 4.8, p.193–194; Fact 4.7 의 1과 3, p.192"
     checked: original
-    note: "Fact 4.8 은 (1)과 같은 진술이고, 텐서곱을 생성원과 관계식으로 서술한 데서 바로 나온다고 적는다. Fact 4.7 의 3은 M 과 N 이 자유 가군 사이의 사상 α, β 의 여핵이면 텐서곱이 α ⊗ Id 와 Id ⊗ β 를 합친 사상의 여핵이라는 진술이다. (5)는 이것을 유한한 크기의 행렬로 적은 것이다."
+    note: "Fact 4.8 은 (1)과 같은 진술이고, 텐서곱을 생성원과 관계식으로 서술한 데서 바로 나온다고 적는다. Fact 4.7 의 3은 M 과 N 이 자유 가군 사이의 사상 α, β 의 여핵이면 텐서곱이 α ⊗ Id 와 Id ⊗ β 를 합친 사상의 여핵이라는 진술이다. (5)는 이것을 유한한 크기의 행렬로 적은 것이다. Fact 4.7 의 1 은 유한생성과 유한 표시가 텐서곱에서 지켜진다는 것이고, (5)의 마지막 문장이 유한 표시에 관한 부분이다."
+  - ref: mathlib4-modules
+    loc: "Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean:191, 308, 422, 449"
+    checked: original
+    note: "rTensor_exact 와 lTensor_exact 가 차례로 (1)의 두 열이고, TensorProduct.map_surjective 와 TensorProduct.map_ker 가 (2)의 전사와 핵의 등식이다. 파일은 한쪽씩 텐서곱한 두 완전열을 이어 핵을 계산하고, 증명이 Bourbaki 의 것이라고 밝힌다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "Theorem 8.1.6, Theorem 8.1.7, p. 164"
+    checked: original
+    note: "Theorem 8.1.7 의 앞부분이 아벨군의 경우의 (1)이다. 출처는 전사 둘의 텐서곱의 핵을 말하는 Theorem 8.1.6 에서 이것을 얻고, Theorem 8.1.6 은 핵으로 나눈 몫으로 돌아오는 준동형을 만들어 증명한다. Theorem 8.1.6 의 문장은 핵을 생성하는 순수 텐서의 조건을 두 성분이 모두 핵에 든다는 것(원문 and)으로 적는다. (2)의 조건은 둘 가운데 하나가 핵에 든다는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

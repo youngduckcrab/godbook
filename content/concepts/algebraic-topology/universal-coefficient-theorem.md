@@ -11,9 +11,9 @@ requires: [euclidean-domain, euclidean-domain-is-a-pid, field, characteristic-of
 proof: full
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "Theorem 8.4.3, p. 178; Definition 4.1.17, p. 60"
+    loc: "Theorem 8.4.3, p. 178; Definition 4.1.17, p. 60; Definition 8.1.4 와 그 뒤의 문단, p. 166"
     checked: original
-    note: "출처는 ℤ 위의 자유 사슬 복합체와 아벨군 G 에 대해 (2)의 완전열을 진술하고, 사슬 사상에 대해 자연스럽고 갈라진다고 적는다. 증명은 적지 않는다. 출처는 'It splits but not naturally.' 라고도 적지만, 이 항목은 갈라짐이 자연스럽지 않다는 것을 증명하지 않으므로 싣지 않는다. 이 항목은 단체 복합체의 사슬 복합체만 다루고 ℤ 를 유클리드 정역 D 로 넓혔다. 증명은 순환 가군이 사슬군의 직합 성분이라는 것과 Tor₁ 의 평탄 표시를 합쳐 이 항목이 짠 것이다."
+    note: "출처는 ℤ 위의 자유 사슬 복합체와 아벨군 G 에 대해 (2)의 완전열을 진술하고, 사슬 사상에 대해 자연스럽고 갈라진다고 적는다. 증명은 적지 않는다. 출처는 'It splits but not naturally.' 라고도 적지만, 이 항목은 갈라짐이 자연스럽지 않다는 것을 증명하지 않으므로 싣지 않는다. 이 항목은 단체 복합체의 사슬 복합체만 다루고 ℤ 를 유클리드 정역 D 로 넓혔다. 증명은 순환 가군이 사슬군의 직합 성분이라는 것과 Tor₁ 의 평탄 표시를 합쳐서 한다. Definition 8.1.4 는 사슬 복합체를 계수군과 텐서곱해 계수가 있는 호몰로지를 정하는 (1)의 (i)의 꼴이고, 그 뒤의 문단은 이것이 계수가 있는 단체 사슬의 복합체와 동형이라고 적는다. (5)의 (ii)에 해당한다."
   - ref: stacks-project-more-algebra
     loc: "Example 0H80, more-algebra.tex:15929–15942"
     checked: original

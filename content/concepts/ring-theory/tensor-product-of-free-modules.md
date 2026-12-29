@@ -11,13 +11,17 @@ requires: [field, integral-domain, vector-space-over-a-field, dimension-over-a-f
 proof: full
 sources:
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "4장 4절, Proposition 4.6 의 2, Fact 4.7 의 2, p.192"
+    loc: "4장 4절, Proposition 4.6 의 2, Fact 4.7 의 2, p.192; 5장 2절, p.247; 5장 5절, Proposition 5.2, p.261, Proposition 5.4 의 1, p.262"
     checked: original
-    note: "출처는 M 과 N 이 자유 가군이면 두 기저의 원소를 묶은 것이 텐서곱의 기저라고 두 번 적고, 증명을 독자에게 맡긴다. 이것이 (2)이다. 출처의 기저는 첨수의 집합이 유한하다고 가정하지 않지만, 이 항목은 길이가 유한한 기저만 다룬다."
+    note: "출처는 M 과 N 이 자유 가군이면 두 기저의 원소를 묶은 것이 텐서곱의 기저라고 두 번 적고, 증명을 독자에게 맡긴다. 이것이 (2)이다. 출처의 기저는 첨수의 집합이 유한하다고 가정하지 않지만, 이 항목은 길이가 유한한 기저만 다룬다. (4)의 준동형은 p.247 의 θ_{M,N} 이고, Proposition 5.4 의 1 은 두 가군 가운데 하나가 유한생성 사영 가군이면 그것이 동형사상이라는 더 넓은 진술이다. Proposition 5.2 는 두 사영 행렬의 텐서곱을 크로네커 곱(Kronecker product)으로 적으며, 성분을 정하는 식이 (3)과 같다."
   - ref: stacks-project-algebra
     loc: "Tensor products 절(Section 00CV), Lemma 00CY, algebra.tex:1778–1802"
     checked: original
     note: "출처의 둘째와 셋째 동형사상, 곧 직합과 텐서곱을 바꾸는 것과 R ⊗ M → M 을 되풀이해 쓰면 Rⁿ ⊗ N 이 N 을 n 번 늘어놓은 직합과 동형이라는 것을 얻는다. 출처의 증명은 생략되어 있다. (1)은 이것을 기저가 있는 가군에서 직접 증명한 것이다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "Theorem 8.1.11, p. 165"
+    checked: original
+    note: "자유 아벨군 둘의 기저를 묶은 것이 텐서곱의 기저라는 것으로 R = ℤ 인 경우의 (2)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,13 @@ requires: [greatest-common-divisor, bezout-identity, integer-cancellation, integ
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Tor groups and flatness 절(Section 00LY), Remark 00M6, algebra.tex:18701–18710"
+    loc: "Tor groups and flatness 절(Section 00LY), Remark 00M6, algebra.tex:18701–18710; Lemma 00ML 뒤의 문단, algebra.tex:23812–23817"
     checked: original
-    note: "(1)이 00M6 이다. 출처는 M 과 R/I 의 차례로 적었고, 이 항목은 R/I 를 첫째 자리에 둔다. (2)–(6)은 (1)에서 이끌어 냈고, 진술을 고른 것과 증명과 계산은 이 항목이 짠 것이다."
+    note: "(1)이 00M6 이다. 출처는 M 과 R/I 의 차례로 적었고, 이 항목은 R/I 를 첫째 자리에 둔다. 뒤의 문단은 x 가 R 에서 영인자가 아닐 때 M 과 R/(x) 의 Tor₁ 이 0 인 것과 x 가 M 에서 영인자가 아닌 것이 같다고 적으며, (2)의 둘째 문장에서 나온다. 이 항목은 (2)–(6)을 (1)에서 이끌어 낸다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8장 1절, Theorem 8.1.15 의 2 와 4, 그 뒤의 문장, Example 8.1.7 과 표, p.169"
+    checked: original
+    note: "ℤ_m 과 아벨군의 Tor 를 m 을 곱하는 준동형의 핵으로 적고, 거기서 ℤ_m 과 ℤ_n 의 Tor 가 최대공약수를 법으로 하는 정수라는 (4)의 (i)을 얻는다. Example 8.1.7 은 직합으로 나누어 유한생성 아벨군의 Tor 를 계산하는 예로 (4)의 (ii)에 해당한다. 표에는 ℤ_m 과 ℤ_n 의 텐서곱과 Tor 가 동형이라는 것도 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

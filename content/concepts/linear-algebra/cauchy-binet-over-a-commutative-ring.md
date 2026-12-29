@@ -11,13 +11,17 @@ requires: [set-operations, finite-set, function-composition, injective-surjectiv
 proof: full
 sources:
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "II장 5절 A little exterior algebra, Definition 5.3, Fact 5.4 와 식 (5), (6), p.42; Fact 5.5 와 증명 p.43; II장 연습문제 Exercise 25 (Binet-Cauchy formula) p.70"
+    loc: "II장 5절 A little exterior algebra, Definition 5.3, Fact 5.4 와 식 (5), (6), p.42; Fact 5.5, Fact 5.6 과 증명, 식 (7), (8) p.43; II장 연습문제 Exercise 25 (Binet-Cauchy formula) p.70"
     checked: original
-    note: "출처도 0 차 이하의 소행렬식 아이디얼을 환 전체로, 크기를 넘는 차수의 것을 영 아이디얼로 둔다. 식 (6)은 (7)이고, 출처는 라플라스 전개로 얻는다고 적는다. Fact 5.5 의 1 은 (5)의 (iii), 2 는 (4)에서 나오는 포함이며, 출처는 열의 일차결합과 행렬식의 다중선형성으로 증명한다. 이 항목은 코시–비네 공식을 거친다. Exercise 25 는 코시–비네 공식을 증명하라는 문제이고, 거기 적힌 첫 두 방침은 다항식 행렬의 행렬식과 외거듭제곱을 쓴다. 이 항목의 (2)는 행의 결합을 전개해 증명한다."
+    note: "출처도 0 차 이하의 소행렬식 아이디얼을 환 전체로, 크기를 넘는 차수의 것을 영 아이디얼로 둔다. 식 (6)은 (7)이고, 출처는 라플라스 전개로 얻는다고 적는다. Fact 5.5 의 1 은 (5)의 (iii), 2 는 (4)에서 나오는 포함이며, 출처는 열의 일차결합과 행렬식의 다중선형성으로 증명한다. 이 항목은 코시–비네 공식을 거친다. Fact 5.6 의 식 (7)은 (4)의 첫째 포함이고, 출처는 외거듭제곱의 행렬이 곱을 보존한다는 데서 얻는다. 식 (8)은 (8)이고 출처는 증명 없이 적는다. Exercise 25 는 코시–비네 공식을 증명하라는 문제이고, 거기 적힌 첫 두 방침은 다항식 행렬의 행렬식과 외거듭제곱을 쓴다. 이 항목의 (2)는 행의 결합을 전개해 증명한다."
   - ref: stacks-project-algebra
-    loc: "Commutative Algebra 장 Basic notions 절, item-cauchy-binet, algebra.tex:281–288"
+    loc: "Commutative Algebra 장 Basic notions 절, item-cauchy-binet(태그 0F0K), algebra.tex:281–288"
     checked: original
     note: "출처는 (2)의 등식을 기본 사실의 목록에 증명 없이 적는다. 출처의 m × n 행렬과 n × m 행렬이 이 항목의 k × n 행렬과 n × k 행렬이다."
+  - ref: stacks-project-more-algebra
+    loc: "Fitting ideals 절, Lemma 07Z7, more-algebra.tex:1325–1353"
+    checked: original
+    note: "소행렬식 아이디얼의 성질을 모은 보조정리이다. (3)은 (4)에서 나오는 포함이고, (4)는 블록 대각행렬에 대한 (8)이다. 출처는 증명을 생략하고 행이나 열을 따른 전개를 쓰라는 힌트만 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

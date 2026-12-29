@@ -11,13 +11,13 @@ requires: [integers-modulo-n, module, module-homomorphism, kernel-and-image-of-m
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Finite projective modules 절, Lemma 00NX 의 (1)과 (2), algebra.tex:19038–19179; Lemma lemma-evaluation-map-iso-finite-projective, algebra.tex:19361–19381"
+    loc: "Finite projective modules 절, Lemma 00NX 의 (1)과 (2), algebra.tex:19038–19179; Lemma 0DVB, algebra.tex:19361–19381"
     checked: original
     note: "앞 보조정리의 (1) ⇔ (2)가 이 항목의 (1)이다. 출처는 여러 조건을 국소적으로 자유인 가군을 거쳐 한꺼번에 잇고, 여기서는 방정식 판정으로 곧바로 증명한다. 뒤 보조정리에서 N 을 환으로 두면 (3)의 (ii)이고, 출처는 국소화해서 자유 가군의 경우로 줄인다. 여기서는 쌍대기저 쌍으로 역함수를 적는다."
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "8장 1절, Theorem 1.4, p.448"
+    loc: "5장 2절, 준동형 θ 의 정의와 Theorem 2.1, p.247–248; 5장 5절, Proposition 5.4, p.262; 8장 1절, Theorem 1.4, p.448"
     checked: original
-    note: "(1)과 같은 진술이다. 증명도 항등함수가 길이가 유한한 기저가 있는 자유 가군을 거친다는 데서 얻는다."
+    note: "Theorem 1.4 가 (1)과 같은 진술이다. 증명도 항등함수가 길이가 유한한 기저가 있는 자유 가군을 거친다는 데서 얻는다. 5장의 θ 가 (3)의 준동형이고, Theorem 2.1 의 (a)와 (b3)이 같다는 것이 (3)의 (iv), Proposition 5.4 의 1 이 (3)의 (ii)이다. 출처의 1 은 둘째 가군이 유한생성 사영인 경우도 함께 적는다."
   - ref: mathlib4-modules
     loc: "Mathlib/RingTheory/Flat/EquationalCriterion.lean:284–287"
     checked: original

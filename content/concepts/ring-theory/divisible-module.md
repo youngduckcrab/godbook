@@ -11,9 +11,9 @@ requires: [ideal, integral-domain, field, polynomial-ring, integers-modulo-n, di
 proof: full
 sources:
   - ref: stacks-project-more-algebra
-    loc: "Injective abelian groups 절(Section 01D6), Lemma 01D7, more-algebra.tex:13639–13699"
+    loc: "Injective abelian groups 절(Section 01D6), Lemma 01D7, more-algebra.tex:13639–13699; Injective modules 절(Section 01D8), Lemma 01DB, 13898–13912"
     checked: original
-    note: "출처는 아벨군이 나눌 수 있다는 것과 단사 대상이라는 것이 같음을 초른의 보조정리로 증명한다. (1)은 이것을 정역과 주 아이디얼 정역에서 바에르 조건으로 적은 것이고, 나눌 수 있는 가군이 아니면 확장이 없다는 앞 문단의 논법을 쓴다. (5)의 한 단계는 출처의 마지막 문단, 곧 nx 가 부분군에 드는 가장 작은 n 으로 값을 정하는 단계이다. 여기서는 그 값을 고르는 규칙 γ 를 정해 두고 재귀 정리로 이어 붙이므로 출처의 진술보다 좁은 가군에 관한 것이다."
+    note: "출처는 아벨군이 나눌 수 있다는 것과 단사 대상이라는 것이 같음을 초른의 보조정리로 증명한다. (1)은 이것을 정역과 주 아이디얼 정역에서 바에르 조건으로 적은 것이고, 나눌 수 있는 가군이 아니면 확장이 없다는 앞 문단의 논법을 쓴다. (5)의 한 단계는 출처의 마지막 문단, 곧 nx 가 부분군에 드는 가장 작은 n 으로 값을 정하는 단계이다. 여기서는 그 값을 고르는 규칙 γ 를 정해 두고 재귀 정리로 이어 붙이므로 출처의 진술보다 좁은 가군에 관한 것이다. Lemma 01DB 의 증명은 0 이 아닌 원소가 생성한 순환 부분군에서 ℚ/ℤ 로 가는 준동형을 전체로 넓혀 그 원소를 0 이 아닌 값으로 보낸다. (4)의 (i)이 유한생성인 경우의 같은 논법이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

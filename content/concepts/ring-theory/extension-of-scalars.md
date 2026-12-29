@@ -13,9 +13,9 @@ sources:
   - ref: lombardi-quitte-constructive-commutative-algebra
     loc: "4장 4절, Definition 4.10, p.196; Proposition 4.11, p.197–198; 4장 연습문제 5의 1, p.226"
     checked: original
-    note: "출처는 (3)의 보편 성질로 스칼라의 확대를 정의하고, 생성원과 관계식으로 만든 가군이 그 성질을 가짐을 말한 뒤 텐서곱 B ⊗ M 과 동형이라고 적는다. 이 항목은 텐서곱을 정의로 삼는다. Proposition 4.11 의 1c 와 2가 (5)와 (6), 4가 (9), 5가 (10), 8이 (2)의 (iii)에 해당하며, 출처는 이 명제의 증명을 독자에게 맡긴다. 연습문제는 (7)의 (ii)의 S = R/I 인 경우이다."
+    note: "출처는 (3)의 보편 성질로 스칼라의 확대를 정의하고, 생성원과 관계식으로 만든 가군이 그 성질을 가짐을 말한 뒤 텐서곱 B ⊗ M 과 동형이라고 적는다. 이 항목은 텐서곱을 정의로 삼는다. Proposition 4.11 의 1c 와 2가 (5)와 (6), 4가 (9), 5가 (10), 8이 (2)의 (iii)에 해당하며, 출처는 이 명제의 증명을 독자에게 맡긴다. 연습문제는 (7)의 (ii)의 S = R/I 인 경우이다. p.198 은 ℤ-가군을 ℚ 로 확대하면 꼬임이 없어져, 동형이 아닌 두 가군에서 차원이 1 인 벡터공간이 똑같이 나올 수 있다고 적는다. 예시 '정수에서 유리수로'에서도 꼬임인 부분이 없어진다."
   - ref: stacks-project-algebra
-    loc: "Tensor products 절(Section 00CV), Definition 00D1 과 Lemma 00D2, algebra.tex:1868–1910; Base change 절, Lemma 05G5, algebra.tex:2433–2467"
+    loc: "Tensor products 절(Section 00CV), Definition 00D1 과 Lemma 00D2, algebra.tex:1868–1903; Base change 절(Section 05G3), Lemma 05G5, algebra.tex:2433–2467"
     checked: original
     note: "앞의 보조정리는 두 환의 스칼라배를 함께 갖는 가군 N 에 대하여 (M ⊗ N) ⊗ P 와 M ⊗ (N ⊗ P) 가 동형이라는 것이고, (8)은 N = S 인 경우이다. 출처는 환 하나일 때의 결합법칙과 같은 사상이라고 증명한다. 여기서는 가운데의 텐서곱이 다른 환 위의 것이므로 양쪽의 준동형을 직접 만든다. Lemma 05G5 의 (1)과 (2)는 유한생성과 유한 표시가 보존된다는 진술이다."
 status: reviewed

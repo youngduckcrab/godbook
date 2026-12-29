@@ -11,9 +11,9 @@ requires: [finite-preimages-lemma, symmetric-group, cycle-permutation, product-o
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Tensor algebra 절(Section 00DM)의 대칭 대수의 정의와 자유 가군의 예, algebra.tex:2210–2228; Lemma 00DO, algebra.tex:2240–2268"
+    loc: "Tensor algebra 절(Section 00DM)의 대칭 대수의 정의와 자유 가군의 예, algebra.tex:2213–2228; Lemma 00DN, algebra.tex:2230–2238; Lemma 00DO, algebra.tex:2240–2268; Lemma 00DP, algebra.tex:2270–2351"
     checked: original
-    note: "출처는 Sym(M) 을 텐서 대수를 x ⊗ y − y ⊗ x 가 생성한 양쪽 아이디얼로 나눈 것으로 정하고, 유한 자유 가군이면 다항식 대수라고 증명 없이 적는다. (2)와 (4)가 그 증명이다. Lemma 00DO 의 완전열은 출처의 증명이 'Omitted.' 이고, (5)의 (ii)에서 전사와 그 핵에 대해 증명한다."
+    note: "출처는 Sym(M) 을 텐서 대수를 x ⊗ y − y ⊗ x 가 생성한 양쪽 아이디얼로 나눈 것으로 정하고, 유한 자유 가군이면 다항식 대수라고 증명 없이 적는다. (2)와 (4)가 그 증명이다. 00DN 은 자유 가군의 대칭 거듭제곱이 자유라는 것이고 증명은 생략한다. 00DP 의 둘째 완전열은 생성원 두 개를 맞바꾼 텐서의 차로 대칭 거듭제곱을 나타내며, 역시 증명을 생략한다. Lemma 00DO 의 완전열은 출처의 증명이 'Omitted.' 이고, (5)의 (ii)에서 전사와 그 핵에 대해 증명한다."
   - ref: lombardi-quitte-constructive-commutative-algebra
     loc: "4장 4절, 대칭 거듭제곱의 보편 성질의 그림, p.194; Proposition 4.9 와 이어지는 Remark, p.194–195; 스칼라의 확대에 관한 말, p.197"
     checked: original

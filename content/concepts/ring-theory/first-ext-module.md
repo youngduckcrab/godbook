@@ -11,13 +11,17 @@ requires: [greatest-common-divisor, integers-modulo-n, integer-cancellation, ide
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Ext groups 절, Lemma 00LS, algebra.tex:17511–17558; Ext 의 정의, algebra.tex:17560–17584; Lemma 00LT, algebra.tex:17586–17632; Lemma 00LU, algebra.tex:17634–17669; Lemma 00LV, algebra.tex:17735–17753"
+    loc: "Ext groups 절, Lemma 00LS, algebra.tex:17511–17558; Ext 의 정의, algebra.tex:17560–17584; Lemma 00LT, algebra.tex:17586–17632; Lemma 00LU, algebra.tex:17634–17669; Lemma 00LV, algebra.tex:17735–17753; Projective modules 절, Lemma 05CF, algebra.tex:18806–18855"
     checked: original
-    note: "출처는 자유 분해를 하나 골라 모든 번호 i 의 Ext^i 를 정하고, 분해에 관계없다는 것(00LT)을 사슬 복합체의 호모토피(00LS)로 증명한다. 이 항목은 M 이 유한생성이고 i = 1 인 경우만 다루며, 분해 대신 유한한 기저가 있는 가군에서 M 으로 가는 전사 하나를 쓰고 두 올림의 차이를 샤누엘 보조정리의 (5)로 다룬다. 표시를 고르지 않고 표시마다 가군을 정한 것은 이 항목이 고른 길이다. (5)는 00LU 의 앞의 여섯 항이고, (3)의 (iii)은 00LV 의 i = 1 인 경우이다. (6)–(8)의 증명은 이 항목이 짠 것이다."
+    note: "출처는 자유 분해를 하나 골라 모든 번호 i 의 Ext^i 를 정하고, 분해에 관계없다는 것(00LT)을 사슬 복합체의 호모토피(00LS)로 증명한다. 이 항목은 M 이 유한생성이고 i = 1 인 경우만 다루며, 분해 대신 유한한 기저가 있는 가군에서 M 으로 가는 전사 하나를 쓰고 두 올림의 차이를 샤누엘 보조정리의 (5)로 다룬다. 이 항목은 표시를 고르지 않고 표시마다 가군을 정한다. (5)는 00LU 의 앞의 여섯 항이고, (3)의 (iii)은 00LV 의 i = 1 인 경우이다. 05CF 의 (1)과 (3)이 같다는 것이 (6)의 (i)과 (ii)이고, 출처의 증명도 핵으로 가는 준동형의 류 하나가 0 이라는 것만 써서 사영임을 얻는다. 그 조건이 (6)의 (iii)이다."
   - ref: stacks-project-more-algebra
-    loc: "Lemma 0AVE, more-algebra.tex:13752–13784"
+    loc: "Lemma 0AVE, more-algebra.tex:13752–13784; Lemma 0AVF, more-algebra.tex:13786–13851"
     checked: original
-    note: "모든 가군 M 에서 Ext¹ 이 0 인 것과 단사 가군인 것이 같다는 진술이다. (8)은 M 을 유한생성 가군으로 좁히고 단사 가군 대신 바에르 조건으로 적은 것이고, 증명은 바에르 조건의 (1)과 (4)에서 바로 얻는다."
+    note: "0AVE 는 모든 가군 M 에서 Ext¹ 이 0 인 것과 단사 가군인 것이 같다는 진술이다. 0AVF 의 (2)와 (3)이 같다는 것이 (8)의 (i)과 (iii)이고, 출처도 R/I 의 짧은 완전열로 증명한다. (8)의 (ii)는 0AVE 에서 M 을 유한생성 가군으로 좁히고 단사 가군 대신 바에르 조건으로 적은 것이고, 증명은 바에르 조건의 (1)과 (4)에서 바로 얻는다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8장 1절, Theorem 8.1.12, p.166–167; Theorem 8.1.13 과 그 뒤의 문장, p.167; Example 8.1.6, p.168; 표, p.169"
+    checked: original
+    note: "아벨군에서 자유 분해의 핵에서 나가는 준동형의 군을 자유 아벨군에서 온 것으로 나눈 몫으로 Ext 를 정한다. 이 항목은 유한생성 가군과 유한한 기저로 좁힌 대신 환을 넓혔다. 8.1.13 의 1 이 (4), 2 는 자유 아벨군에서 Ext 가 0 이라는 것, 3 은 (7)의 (i)에서 R 이 ℤ 인 경우이고, (7)의 (ii)의 세 값이 그 뒤의 문장과 표에 있다. Example 8.1.6 은 (7)의 (iii)처럼 유한생성 아벨군의 Ext 를 직합으로 나누어 계산한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,13 @@ requires: [finite-preimages-lemma, number-of-subsets-of-given-size, increasing-l
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Tensor algebra 절(Section 00DM)의 외대수의 정의, algebra.tex:2191–2202; Lemma 00DP, algebra.tex:2270–2347"
+    loc: "Tensor algebra 절(Section 00DM)의 외대수의 정의, algebra.tex:2191–2202; Lemma 00DP, algebra.tex:2270–2351"
     checked: original
-    note: "출처는 외대수를 텐서 대수를 x ⊗ x 가 생성한 양쪽 아이디얼로 나눈 것으로 정하고, x₁ ∧ … ∧ xₙ 이 자리마다 선형이며 두 항이 같으면 0 이고 외거듭제곱을 생성한다고 증명 없이 적는다. 이 항목은 차수마다 따로, 이웃한 두 항이 같은 순수 텐서로 나누어 정한다."
+    note: "출처는 외대수를 텐서 대수를 x ⊗ x 가 생성한 양쪽 아이디얼로 나눈 것으로 정하고, x₁ ∧ … ∧ xₙ 이 자리마다 선형이며 두 항이 같으면 0 이고 외거듭제곱을 생성한다고 증명 없이 적는다. 이 항목은 차수마다 따로, 이웃한 두 항이 같은 순수 텐서로 나누어 정한다. 00DP 의 첫째 완전열은 생성원만 써서, 두 자리를 맞바꾼 텐서의 합과 두 자리가 같은 텐서로 텐서 거듭제곱을 나눈 것이 외거듭제곱이라고 적고 증명을 생략한다."
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "2장 5절, Exterior powers of a module, p.41–42; 4장 4절, 스칼라의 확대에 관한 말, p.197"
+    loc: "2장 5절, Exterior powers of a module, p.41–42; 4장 4절, Proposition 4.9 의 1, p.194; 스칼라의 확대에 관한 말, p.197"
     checked: original
-    note: "출처는 외거듭제곱을 교대인 여러 자리 선형사상의 보편 성질로 정하고, 그것이 있다는 것은 4장의 텐서곱에서와 비슷한 고찰에서 나온다고 적는다. 준동형의 외거듭제곱과 합성의 보존은 p.42 에 있다. 스칼라의 확대가 외거듭제곱의 구성과 교환된다는 것은 p.197 에 있고, (5)가 그것이다."
+    note: "출처는 외거듭제곱을 교대인 여러 자리 선형사상의 보편 성질로 정하고, 그것이 있다는 것은 4장의 텐서곱에서와 비슷한 고찰에서 나온다고 적는다. 준동형의 외거듭제곱과 합성의 보존은 p.42 에 있다. (3)의 (ii)의 생성원은 유한 표시 가군에 대해 p.194 에 있다. 스칼라의 확대가 외거듭제곱의 구성과 교환된다는 것은 p.197 에 있고, (5)가 그것이다."
   - ref: mathlib4-modules
     loc: "Mathlib/LinearAlgebra/ExteriorPower/Basic.lean, alternatingMapLinearEquiv (Basic.lean:209), map (Basic.lean:257)"
     checked: original
