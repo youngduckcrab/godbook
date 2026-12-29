@@ -6,8 +6,7 @@ level: undergrad
 order: 74
 track: 대수
 requires: [language-of-math, analysis-intro, linear-algebra, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, complex-linear-algebra, complex-numbers, number-theory-2, combinatorics-and-graphs, discrete-probability, number-theory-3, representation-theory-of-finite-groups, primality-and-factoring, representation-theory-2, field-theory-2, riemann-integral, coding-theory, additive-combinatorics-intro, group-theory-2]
-status: in-progress
-planned_units: []
+status: complete
 ---
 
 양자 컴퓨터에 관한 글을 읽으면 "동시에 여러 상태에 있다" 같은 말을 자주 만납니다. 이 강의는 그런 말 대신 정의와 증명으로 같은 이야기를 합니다. 양자 정보의 정의에 필요한 것은 유한차원 복소 내적공간의 선형대수와, 결과가 유한 개인 확률입니다. 뒤로 가면 다른 분야의 도구도 씁니다. 게이트 몇 개로 모든 유니터리 사상을 어림할 때는 대수적 정수를, 인수분해를 다룰 때는 정수론을, 물음 알고리즘과 오류 정정에서는 부호 이론을 씁니다. 물리학의 지식은 쓰지 않습니다.
