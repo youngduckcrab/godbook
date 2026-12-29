@@ -27,6 +27,7 @@
 - **정보이론 입문과 겹치는 낱말**: 부호어가 글자 부호(길이가 제각각)와 채널 부호(f(m), 서로 같을 수 있다)에서도 쓰인다. 채널 부호와 블록 부호의 관계는 `channel-code-and-error-probability` (5), 가장 가까운 부호어로 복호하기와 최대 우도 복호의 관계는 `maximum-likelihood-decoding` (4). 이 강의의 검사 행렬 H, 자리의 집합 D(x, y) 는 엔트로피 \operatorname{H}, 상대 엔트로피 \operatorname{D}(p‖q)(곧은 글자)와 다르다(`information-theory-intro.md`).
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 **단어**는 자연수로 된 유한 열(X_α 의 원소)이고 이 강의의 Fⁿ 의 원소와 다르다.
 - 오토마타와 형식언어(`automata-and-formal-languages.md`)의 **단어**는 유한 알파벳 위의 기호열(길이가 제각각)이고 이 강의의 Fⁿ 의 원소와 다르다.
+- 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **증후** s(E), **무게** wt(E), **거리** d(C) 는 파울리 군의 원소와 부분공간인 양자 부호의 것이고, "t개 이하의 오류를 정정한다"도 따로 정한다. [n, k, d] 는 고전 부호, [[n, k, d]] 는 양자 부호이다. 이 강의의 쌍대 부호와 해밍 부호로 `css-code` 를 만든다.
 
 ## 증명되어 번호로 인용하는 것
 

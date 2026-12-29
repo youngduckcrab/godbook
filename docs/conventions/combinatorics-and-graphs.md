@@ -44,6 +44,8 @@
 - **램지 강의와 겹치는 것**: 𝒫_k(A) 는 램지 강의 `infinite-subsets-of-naturals` 가 아무 집합으로 넓힌다. r-색칠(아무 집합에서 원소 r개인 집합으로, 올바르지 않아도 된다)은 이 강의의 k-색칠과 다르다. `pigeonhole-examples` 의 여섯 사람 문제는 램지 강의의 R(3, 3) ≤ 6 이고, 걸음으로 정한 사이클을 세면 삼각형 하나가 여섯 개이다(`girth`). 투란 그래프 T_r(n), t_r(n) 과 이 강의의 T_n 을 구별한다(`ramsey-and-probabilistic-method.md`).
 - 게임이론 입문(`game-theory-intro.md`)과 겹치는 것: 그 강의의 매칭은 지원자와 자리의 쌍의 집합 M ⊆ E 이고 이 강의의 그래프의 매칭과는 `stable-matching` (3)의 전단사로 잇는다. 촘프의 칸의 집합 K_{m,n}, 자원의 집합 E 도 글자만 같다. 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 **수의 분할**은 집합의 분할·이분할과, 코스트카 수 K_{λ,α} 는 완전그래프와 다르다.
 - 유클리드 평면기하(`euclidean-geometry.md`)의 **슈타이너 고리**(차례로 접하는 원의 열)는 그래프의 고리와 관계없다.
+- 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: **비순환 그래프**(`tree`)는 사이클이 없는 그래프이고 **비순환 방향**(`chromatic-reciprocity`)은 그래프의 변에 준 방향의 성질이다. 다포체의 꼭짓점·모서리·이웃은 면의 말이다.
+- 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **회로**(`quantum-circuit`)는 게이트의 열이고 오일러 회로와 관계가 없다.
 
 ## 증명되어 번호로 인용하는 것
 

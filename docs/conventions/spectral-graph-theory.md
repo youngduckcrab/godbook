@@ -70,6 +70,8 @@
 - **완전 이분 분할**(`graham-pollak-theorem`)은 변 집합의 분할이고 꼭짓점의 이분할이 아니다. **바람개비 그래프**(`friendship-theorem`)는 날개가 0개여도 된다. **경로 그래프**(`spectra-of-cycles-and-paths`)는 그래프 안의 경로와 구별해 늘 이렇게 쓴다.
 - **전단 사상**(`finite-fourier-transform-on-zn-squared`)은 ℤ_n × ℤ_n 의 네 꼴의 함수이고 "단사이면서 전사"인 전단사와 다른 말이다.
 - **대수적 연결도**, **피들러 값**은 λ^↑_2(L_{a^G}) 의 별칭일 뿐이고 기호나 정의된 이름을 두지 않는다. 꼭짓점 연결도 κ(G) 와의 비교는 `algebraic-connectivity-bound` 이다.
+- 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 초입방체는 그래프이고 **d차원 정육면체** [0, 1]^d(`polytope-face-examples` (2))는 다포체이다.
+- 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 𝖥_N(`quantum-fourier-transform`)은 상수가 N^{-1/2} 이고 ℤ_N 위의 것이다. 이 강의의 𝖣𝖥 는 순서쌍 위의 것이다.
 
 ## 증명되어 번호로 인용하는 것
 

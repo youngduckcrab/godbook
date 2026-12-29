@@ -98,6 +98,8 @@
 - **원자**: 원자 논리식, 원자 모형과 다르다. At_L 은 늘 첨자 L 을 붙인다(수리논리 입문의 At, At_M 은 원자 논리식의 집합이다).
 - **특성다항식**: 행렬의 p_A(`characteristic-polynomial`), 점화식의 것(`linear-recurrence-distinct-roots`)과 다르다. "매트로이드의 특성다항식"이라 밝힌다. Ch_M 은 사슬 전체 Ch(P)(`chain-bounding-lemma`), 타원곡선의 Ch_N(`elliptic-curve-arithmetic-modulo-n`)과 글자가 겹친다.
 - **Π_n**: 산술 위계의 Π_n, Π⁰_n(`arithmetical-hierarchy`)과 다르다. **조각**은 `partition-into-equal-blocks` 와 같은 뜻으로 분할의 원소이다.
+- **볼록다포체와 격자점 세기**(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 높이 h(P) 와 h-벡터 h(P), 순서격자와 격자점은 다른 말이다. 다포체의 면은 **면 순서격자** 𝓕(P) 를 이루고 그 뫼비우스 함수는 `mobius-function-of-the-face-lattice` 에 있다. 채색다항식의 음의 정수 값은 `chromatic-reciprocity`, 순서를 지키는 함수의 개수는 `order-polytope` 에 있다. 선형 확장의 방향은 이 강의의 것을 그대로 쓴다. 슈타이니츠의 보조정리(3차원 다포체의 개수)와 매클레인–슈타이니츠 교환은 다르다.
+- 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **회로**(`quantum-circuit`)는 게이트의 열이고 매트로이드의 회로와 관계가 없다. 그 강의의 A_J 는 자리의 열 J 에 놓은 작용소이다.
 
 ## 증명되어 번호로 인용하는 것
 

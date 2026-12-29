@@ -33,6 +33,8 @@
 - 수렴분수의 분자 p_k 와 자유군과 피복 공간 `fundamental-group-of-a-wedge-of-circles` 의 함수 p_k : 𝐖_n → 𝕋 는 같은 글자이고 다른 것이다. 그 강의의 거듭제곱 사상 q_n, 융합곱의 q_A 도 수렴분수의 분모가 아니다.
 - 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: **"지수 μ 로 근사된다"**(`exponent-of-rational-approximation`)는 분모가 N **이상**인 분수를 요구하고 x 와 같은 분수를 세지 않는다. 디리클레 근사 정리(분모가 N 이하)와 최선 근사(둘째 종류)는 이 강의의 뜻 그대로 쓴다. 그 강의 1단원의 r_N 은 칸토어 급수의 나머지이고 완전몫 r_n 이 아니다.
 - **최선 근사**(분수)와 수치해석 입문(`numerical-analysis-intro.md`)의 **최량 근사**(고른 노름으로 가장 가까운 다항함수)를 나눠 부른다.
+- 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: `popoviciu-formula` 안에서만 {t} 를 소수 부분 t − ⌊t⌋ 로 쓴다.
+- 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 `rational-legendre-criterion` 은 **유리수**의 수렴분수 판정이다. 이 강의의 `legendre-convergent-criterion` 은 무리수에만 쓴다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -38,6 +38,8 @@
 - **정보이론 입문·램지 강의와 겹치는 것**: 정보이론의 \operatorname{PM}(A) 는 A = {1, …, n} 이면 Mix_n 과 같은 집합이다. 엔트로피 \operatorname{H} 와 초평면 H(a, β), 상호정보량 \operatorname{I} 와 등호 번호의 집합 I(x), "p 가 q 로 지배된다"(상대 엔트로피)와 지배되는 전략을 구별한다. 램지 강의의 볼록 위치는 극점(이 강의)으로 정한다(`information-theory-intro.md`, `ramsey-and-probabilistic-method.md`).
 - 게임이론 입문(`game-theory-intro.md`)과 겹치는 것: 그 강의의 두 사람 게임은 행렬이 둘(A, B)이고 사람 1 이 행, 사람 2 가 열이다. 이 강의의 행렬 게임(행렬 하나)은 B = −A 인 경우이고 `zero-sum-game-equilibria` (1)이 균형과 안장점을 잇는다. y 가 행 쪽, x 가 열 쪽인 것은 같다. 순수 전략은 여기서는 벡터 e_k, 거기서는 S_i 의 원소이다. Mix_p(묶음마다 합이 1)는 Mix_n 을 넓힌 것, 볼록한 협조 게임은 볼록집합·볼록함수와 다른 말이다.
 - 조르당 곡선 정리와 평면의 위상(`plane-topology.md`)의 **카라테오도리의 연장 정리**(`caratheodory-extension-theorem`, 쌍정칙 함수의 경계까지의 연장)는 볼록 껍질의 카라테오도리의 정리와 다르고, **횡단 선분**(`transversal-segment`)은 공통 횡단선과 다르다.
+- 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: **다포체**(`polytope`)는 공집합이 아닌 유계 다면체이고, 그 강의에서는 차원이 0 인 면을 **꼭짓점**이라 하며 극점과 같다(`faces-by-active-inequalities` (5)). 등호의 번호 I(x) 를 집합에 대한 I(X) 로 넓혔다. 다포체의 면의 이론과 극쌍대는 이제 그 강의에 있다.
+- 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **놀이**(`two-player-game-strategies`)는 두 사람이 한편이고 성공 확률이 하나인 것이라 행렬 게임(`matrix-game`)이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

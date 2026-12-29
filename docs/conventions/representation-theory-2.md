@@ -24,6 +24,7 @@
 - 미분형식과 스토크스 정리의 이름과 구별: V ⊗ V 의 부분공간 ∧²V 와 그 강의의 교대형식의 공간 Alt²(ℝⁿ)(`alternating-form`), 쐐기곱 α ∧ β(`wedge-product`)는 다른 대상이고 잇는 진술은 없다.
 - 쌍대공간 V^∨ 의 ∨ 와 자유군과 피복 공간의 쐐기공간 X ∨ Y(`wedge-of-spaces`)는 다르다. 그 강의의 왼쪽 대표계 T 와 rep_T(g)(`schreier-transversal`)는 유도 표현에 쓰지 않는다(여기서는 대표를 고르지 않는다).
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)과 겹치는 것: **프로베니우스 지표 공식**(`frobenius-character-formula`)은 프로베니우스 상호법칙과 다르다. 그 강의의 피에리 규칙은 이 강의의 외부 텐서곱과 유도 표현 위에서 증명한다. S_5 의 지표표를 분할로 다시 적은 것은 `character-table-of-s5-by-partitions`, 지수 2 인 부분군의 정리를 S_n 과 A_n 에 쓴 것은 `specht-representations-restricted-to-alternating-group`. `character-table-of-a6` 의 γ, γ′ 은 S_6 의 원소로 A₅ 의 지표표의 것과 글자가 같고 α, β 는 같은 수이다.
+- 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 u ⊗ v 와 A ⊗ B 는 ℂ^{X×Y} 의 원소와 그 위의 작용소이다. 이 강의의 텐서곱과는 `joint-register` (3)의 동형사상으로 잇는다.
 
 ## 증명되어 번호로 인용하는 것
 

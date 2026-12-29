@@ -66,6 +66,7 @@
 - **국소–대역 원리**(`local-global-principle-for-modules` 의 별칭)는 푸리에 급수의 국소화 원리와 다르다.
 - **케일리–해밀턴**: `monic-relation-of-an-endomorphism` (2)는 행렬식 없이 "모닉 관계식이 있다"만 말한다. 특성다항식을 대입하면 0 이라는 정리가 아니다.
 - **p의 지수**: p진수 입문의 "x 에서 p의 지수"가 ℤ̂_p 의 값매김이다(`rings-of-integers-are-dedekind` (3)).
+- **볼록다포체와 격자점 세기**(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 그 강의의 **높이**는 ℝ^{n+1} 의 점의 마지막 좌표이다(`lattice-polytope-and-counting-function` (4)). 소 아이디얼의 높이와 관계없다.
 
 ## 증명되어 번호로 인용하는 것
 

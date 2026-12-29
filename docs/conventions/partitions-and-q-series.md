@@ -80,6 +80,7 @@
 - 형식적 급수 Σ_{n∈ℤ} q^{n²} 에는 이름과 기호를 두지 않고 식으로 쓴다. 𝚯 는 상반평면의 함수에만 쓴다.
 - **받침**은 평면 분할 π 의 D_π 이다. 치환의 받침, 함수의 받침과 말이 같다.
 - 가역행렬의 개수는 `number-of-subspaces-over-finite-field` (3)과 군론 3 의 `order-of-general-linear-group-over-a-finite-field` (2)에 모두 있다. 부분공간을 셀 때는 앞의 것을, GLₙ 의 위수로는 뒤의 것을 인용한다. 일차독립인 열의 개수도 두 항목의 (1)에 있다.
+- 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: p_{a,b}(n)(`popoviciu-formula`)은 ax + by = n 의 0 이상인 정수해의 개수이다. pt(n) 과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 
