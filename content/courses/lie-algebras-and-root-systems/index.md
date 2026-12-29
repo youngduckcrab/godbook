@@ -5,14 +5,9 @@ summary: 유한차원 리 대수를 아이디얼과 몫에서 시작해 가해, 
 level: undergrad
 order: 67
 track: 대수
-requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, group-actions-and-sylow, linear-algebra-3, differential-geometry-of-curves, complex-numbers, complex-linear-algebra, polynomials-fields-and-galois, modules-over-euclidean-domains, representation-theory-of-finite-groups, representation-theory-2, topology-intro, multivariable-analysis, ring-theory-2, combinatorics-and-graphs, groebner-bases, matrix-groups-and-lie-algebras]
+requires: [language-of-math, number-theory-intro, analysis-intro, riemann-integral, abstract-algebra, group-actions-and-sylow, group-theory-2, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, simplicial-homology-2, differential-geometry-of-curves, complex-numbers, complex-linear-algebra, polynomials-fields-and-galois, modules-over-euclidean-domains, representation-theory-of-finite-groups, representation-theory-2, topology-intro, multivariable-analysis, ring-theory-2, combinatorics-and-graphs, groebner-bases, quadratic-forms-and-hasse-minkowski, matrix-groups-and-lie-algebras]
 status: in-progress
 planned_units:
-  - 가해 리 대수와 멱영 리 대수
-  - 킬링 형식과 반단순성
-  - 바일의 완전 가약성
-  - 근 공간 분해
-  - 딘킨 도형의 분류
   - 리 대수의 근계와 고전 리 대수
   - 동형 정리와 분류
 ---

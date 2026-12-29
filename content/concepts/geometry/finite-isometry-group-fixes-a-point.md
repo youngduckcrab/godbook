@@ -11,7 +11,7 @@ requires: [real-function-space, matrix-vector-product, linear-map, finite-set, n
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, Theorem 12.15 의 증명, p.149–150"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, Theorem 12.15 의 증명, p.149"
     checked: original
     note: "출처는 평면의 유한한 대칭군을 분류하면서, 유한군에는 위수가 무한한 평행이동과 미끄럼 반사가 없다는 까닭으로 군이 원점을 고정한다고 두고 시작한다. 이 항목은 한 점을 함께 고정한다는 것을 모든 ℝⁿ 에서 진술하고 증명한다. 증명은 여기서 적은 것이다."
 status: reviewed

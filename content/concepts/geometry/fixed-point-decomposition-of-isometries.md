@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 고정점이 없는 등거리변환 Ax + b 에서는 Fix(A) ≠ {0} 이라는 것과, 평행이동으로 켤레하면 b 를 Fix(A)의 원소로 바꿀 수 있다는 것을 적는다. 그 증명에 (1)의 등식이 A − I 의 상과 Fix(A)의 직교 여공간의 같음으로 나온다. 여기서는 켤레 대신 교환되는 두 운동의 곱으로 진술하고, 유일성과 (5), (6)을 덧붙여 증명한다."
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.4 Exercise 12, p.156"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, Theorem 12.15 의 증명, p.149; 12.4 Exercises, 12, p.156"
     checked: original
-    note: "x ≠ 0 인 (A, x) ∈ E(2)의 위수가 늘 무한한지를 묻는 문제이다. (6)이 답을 준다. 위수가 유한한 것은 A 의 위수가 유한하고 고정 방향 성분이 0 일 때이므로, 예시 '평면의 회전에 평행이동을 붙인 것'처럼 b ≠ 0 이어도 위수가 유한할 수 있다."
+    note: "x ≠ 0 인 (A, x) ∈ E(2)의 위수가 늘 무한한지를 묻는 문제이다. (6)이 답을 준다. 위수가 유한한 것은 A 의 위수가 유한하고 고정 방향 성분이 0 일 때이므로, 예시 '평면의 회전에 평행이동을 붙인 것'처럼 b ≠ 0 이어도 위수가 유한할 수 있다. Theorem 12.15 의 증명은 평행이동과 미끄럼 반사의 위수가 무한하다고 증명 없이 적는다. (6)에서 고정 방향 성분이 0 이 아닌 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

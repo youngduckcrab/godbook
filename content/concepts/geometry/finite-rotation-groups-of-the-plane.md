@@ -11,13 +11,13 @@ requires: [matrix-product, determinant, standard-inner-product, group, subgroup,
 proof: full
 sources:
   - ref: banica-invitation-to-finite-groups
-    loc: "7 Low dimensions, 7a. Rotation groups, Theorem 7.7 (1)과 증명, p.158"
+    loc: "7 Low dimensions, 7a. Rotation groups, Theorem 7.5 와 증명, p.157, Theorem 7.7 (1)과 증명, p.158"
     checked: original
-    note: "출처는 SO₂ 의 유한 부분군이 순환군이라고 진술하고, 복소수 절댓값 1 인 수의 군과의 동형으로 설명한다. 여기서는 원소가 n 개인 부분군이 하나뿐이라는 것까지 진술하고, 회전행렬의 각으로 바로 증명한다."
+    note: "출처는 SO₂ 의 유한 부분군이 순환군이라고 진술하고, 복소수 절댓값 1 인 수의 군과의 동형으로 설명한다. 그 군의 경우인 Theorem 7.5 의 증명은 원소가 m 개이면 모든 원소의 m제곱이 1 이라는 것을 쓰고, (2)의 증명과 같은 발상이다. 여기서는 원소가 n 개인 부분군이 하나뿐이라는 것까지 진술하고, 회전행렬의 각으로 바로 증명한다."
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, Theorem 12.15 의 증명 Case 1, p.149"
+    loc: "4 Cyclic Groups, 4.2 Multiplicative Group of Complex Numbers, Theorem 4.25 와 그 앞, p.52; 12 Matrix Groups and Symmetry, 12.2 Symmetry, Theorem 12.15 의 증명 Case 1, p.149"
     checked: original
-    note: "출처는 군에 드는 가장 작은 양의 각이 군 전체를 생성한다는 것으로 순환군임을 보인다. 여기서는 원소의 위수가 군의 위수를 나눈다는 것을 쓴다."
+    note: "출처는 군에 드는 가장 작은 양의 각이 군 전체를 생성한다는 것으로 순환군임을 보인다. 여기서는 원소의 위수가 군의 위수를 나눈다는 것을 쓴다. Theorem 4.25 는 1 의 n제곱근 전체가 원소가 n 개인 순환군이라는 것으로 (1)을 복소수로 적은 것이다. 그 앞의 {1, −1, i, −i} 는 예시 '원소가 4개인 회전군'과 같은 군이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

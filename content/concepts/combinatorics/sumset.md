@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "출처는 아벨군의 두 부분집합에 대하여 덧셈집합(sumset)을 같은 식으로 정의하고, 부분집합 W 가 어떤 부분군의 잉여류인 것은 정확히 W 가 공집합이 아니고 |W + W| = |W| 일 때라는 것을 이어서 적는다. 출처의 이름은 sumset 이고, 한국어 이름 덧셈집합은 이 사이트가 정한 것이다. 출처는 a − b 꼴의 원소의 집합을 A − A 처럼 빼기 기호로 쓰지만, 이 사이트에서 A − B 는 차집합이므로 A + (−B) 로 쓴다."
   - ref: afp-additive-combinatorics
-    loc: "Pluennecke_Ruzsa_Inequality.thy:22–206 (소절 Key definitions), 249–313 (minusset)"
+    loc: "Pluennecke_Ruzsa_Inequality.thy:22–204 (소절 Key definitions), 245–313 (minusset)"
     checked: original
     note: "덧셈집합의 형식 정의와 기본 성질이다. 단조성(sumset_mono, 56줄), 합집합과의 분배(sumset_subset_Un1·2, 65–68줄), 공집합(77줄), 0 과의 합(88줄), 결합·교환(94–98줄), 한 점과의 합의 크기(114줄), 크기의 위와 아래 어림(126, 148줄), −A 의 성질(264, 268, 298줄)이 이 항목의 (1)–(4)의 해당하는 부분과 같은 진술이다."
 status: reviewed

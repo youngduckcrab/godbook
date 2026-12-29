@@ -11,9 +11,13 @@ requires: [real-function-space, standard-inner-product, norm-in-inner-product-sp
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, Theorem 12.15, p.149; 12.4 Exercise 4, p.155"
+    loc: "3 Groups, 3.1 Integer Equivalence Classes and Symmetries, p.31; 3.5 Exercises, 3, 4, p.40; 12 Matrix Groups and Symmetry, 12.2 Symmetry, Theorem 12.15, p.149; 12.4 Exercise 4, p.155"
     checked: original
-    note: "Theorem 12.15 는 평면의 유한한 대칭군이 Zₙ 과 Dₙ 뿐이라는 정리이고, Exercise 4 는 그림으로 준 도형 (a), (b), (c)의 대칭군을 구하라는 문제이다. 여기서는 도형을 좌표로 주고 대칭변환군을 계산한다. (1)–(6)의 진술과 증명은 여기서 적은 것이다."
+    note: "Theorem 12.15 는 평면의 유한한 대칭군이 Zₙ 과 Dₙ 뿐이라는 정리이고, Exercise 4 는 그림으로 준 도형 (a), (b), (c)의 대칭군을 구하라는 문제이다. 여기서는 도형을 좌표로 주고 대칭변환군을 계산한다. 3.1 은 직사각형의 대칭이 항등변환, 180도 회전, 두 축에 대한 반사이고 정사각형이 아니면 90도 회전은 대칭이 아니라고 적는다. (2)와 같은 대상이다. 3.5 의 연습문제 3, 4 는 직사각형과 마름모의 대칭을 구해 견주라는 문제이고, 예시 '평행사변형의 수치'의 끝에 마름모가 나온다. 좌표로 적은 진술과 증명은 여기서 적은 것이다."
+  - ref: banica-invitation-to-finite-groups
+    loc: "3 Permutations, 3c. Graph symmetries, Theorem 3.23, p.74; 7 Low dimensions, 7a. Rotation groups, Theorem 7.8, p.159"
+    checked: original
+    note: "변에 방향을 준 정N각형의 대칭군이 순환군 Zₙ 이라는 정리이다. 정다각형에서 반사를 없애 순환군만 남긴다는 점이 (5)의 바람개비와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

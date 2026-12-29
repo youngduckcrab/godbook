@@ -11,9 +11,9 @@ requires: [set, subset, finite-set, number-of-elements-is-unique, subset-of-fini
 proof: full
 sources:
   - ref: mathlib4-additive-combinatorics
-    loc: "Mathlib/Combinatorics/Additive/CauchyDavenport.lean:25–27 (증명 방법의 설명), 209–213 (cauchy_davenport_mul_of_linearOrder_isCancelMul)"
+    loc: "Mathlib/Combinatorics/Additive/CauchyDavenport.lean:25–27 (증명 방법의 설명), 206–224 (cauchy_davenport_mul_of_linearOrder_isCancelMul)"
     checked: original
-    note: "순서가 있고 소거법칙이 성립하는 반군에서 |A + B| ≥ |A| + |B| − 1 을 증명한다. 정수에서는 (1)이다. 25–27줄은 원소를 크기순으로 놓고 a₁ + b₁ < … < a_k + b₁ < … < a_k + b_l 이 서로 다른 원소라는 것을 쓰는 방법을 적고, 이 항목의 (1)의 증명이 그 방법이다. 209–213줄에 있는 형식 증명은 A 의 최댓값과 B 의 최솟값의 합을 지나는 두 평행이동의 합집합을 센다."
+    note: "순서가 있고 소거법칙이 성립하는 반군에서 |A + B| ≥ |A| + |B| − 1 을 증명한다. 정수에서는 (1)이다. 25–27줄은 원소를 크기순으로 놓고 a₁ + b₁ < … < a_k + b₁ < … < a_k + b_l 이 서로 다른 원소라는 것을 쓰는 방법을 적고, 이 항목의 (1)의 증명이 그 방법이다. 211–224줄의 형식 증명은 A 의 최댓값과 B 의 최솟값의 합을 지나는 두 평행이동의 합집합을 센다."
   - ref: afp-additive-combinatorics
     loc: "Pluennecke_Ruzsa_Inequality.thy:711–756 (card_sumset_geq1, card_sumset_geq2)"
     checked: original

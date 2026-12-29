@@ -11,7 +11,7 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: mathlib4-additive-combinatorics
-    loc: "Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean:14–18 (진술의 설명), 55–97 (소수의 경우), 109–175 (Int.erdos_ginzburg_ziv), 182 (ZMod.erdos_ginzburg_ziv)"
+    loc: "Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean:15–17 (진술의 설명), 55–97 (소수의 경우), 109–176 (Int.erdos_ginzburg_ziv), 182 (ZMod.erdos_ginzburg_ziv)"
     checked: original
     note: "109줄의 진술이 (1)이고 182줄의 진술이 (2)이다. 소수가 아닌 n 을 곱으로 나누어 합이 m 의 배수인 묶음을 하나씩 떼어 내는 증명은 이 항목의 2단계와 같다. 소수의 경우는 셰발리–워닝 정리로 증명하고, 이 항목은 코시–대븐포트 정리로 증명한다."
 status: reviewed

@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 O₂ 의 유한 부분군이 순환군과 이면체군이라고 진술한다. 회전 부분이 Zₙ 이고 S 가 회전이 아닌 원소이면 군이 Zₙ 과 SZₙ 의 합집합이라는 논증은 (2)의 증명과 같고, 그 군이 Dₙ 과 곱셈표가 같다고 적어 동형을 얻는다. 여기서는 회전으로 켤레하여 하나의 표준 모양으로 옮기고, (3)과 (5)를 덧붙여 증명한다."
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, Theorem 12.15 와 증명, p.149–150"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, Theorem 12.15 와 증명, p.149–150, Table 12.22, p.153"
     checked: original
     note: "평면의 유한한 대칭군은 Zₙ 과 Dₙ 뿐이라는 정리이다. 원점을 고정한다고 두고 O(2)의 유한 부분군을 행렬식의 핵으로 나누어 다룬다. (4)는 E(2)의 유한 부분군을 켤레로 원점을 고정하는 것으로 옮긴다. 출처가 p.153 의 표에서 점군으로 쓰는 D₁ 과 D₂ 는 여기의 n = 1, 2 인 경우이다."
+  - ref: martelli-geometric-topology
+    loc: "6.2.4 Orbifolds, p.162"
+    checked: original
+    note: "O(2)의 유한 부분군이 반사 하나가 생성하는 Z₂, 회전이 생성하는 Zₙ, 반사와 회전을 모두 갖는 이면체군이라고 증명 없이 적는다. 반사 하나로 된 군은 여기의 n = 1 인 이면체 대칭군이다. 이면체군의 첨자는 원소의 개수를 뜻한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

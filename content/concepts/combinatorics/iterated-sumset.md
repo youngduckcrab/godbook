@@ -10,13 +10,21 @@ summary: 여러 집합에서 원소를 하나씩 골라 더한 것 전체의 집
 requires: [set, subset, set-operations, function, finite-set, number-of-elements-is-unique, subset-of-finite-set, image-of-finite-set, mathematical-induction, number-groups, group, group-homomorphism, subgroup, power-in-a-group, laws-of-exponents, finite-sums-in-a-ring, sum-over-a-finite-set-in-an-abelian-group, counting-by-fibres, multiset, number-of-multisets, binomial-coefficient, integers-modulo-n, sumset]
 sources:
   - ref: bajnok-additive-combinatorics-menu
-    loc: "3.6 Sumsets, p. 47; Proposition 3.2, p. 51; A.1.1 Fixed number of terms, p. 108–109 (Proposition A.2, Proposition A.3, p. 109)"
+    loc: "3.6 Sumsets, p. 47; Proposition 3.2, p. 51; A.1.1 Fixed number of terms, pp. 108–109 (Proposition A.2, Proposition A.3, p. 109); Proof of Theorem D.8, p. 398"
     checked: original
-    note: "출처는 A 의 원소 h 개(되풀이를 허락한다)의 합 전체의 집합을 h-fold sumset 이라 하고 hA 로 쓴다. 이 사이트는 정수의 배와 겹치지 않도록 A^{+k} 로 쓴다. Proposition 3.2 는 평행이동해도 h 겹 덧셈집합의 크기가 그대로라는 것이고 이 항목의 (3)의 (i)에서 나온다. Proposition A.3 은 유한 아벨군에서 h 겹 덧셈집합의 크기가 군의 위수와 이항계수 C(m + h − 1, h) 가운데 작은 것 이하라는 것이고, (6)은 그 이항계수 쪽의 어림을 아무 아벨군에서 적은 것이다. 확인 질문 '원소가 둘인 집합을 되풀이해 더하면 언제 전체가 될까요?'의 계산은 p. 109 의 원소가 둘인 경우와 같은 발상이다."
+    note: "출처는 A 의 원소 h 개(되풀이를 허락한다)의 합 전체의 집합을 h-fold sumset 이라 하고 hA 로 쓴다. 이 사이트는 정수의 배와 겹치지 않도록 A^{+k} 로 쓴다. Proposition 3.2 는 평행이동해도 h 겹 덧셈집합의 크기가 그대로라는 것이고 이 항목의 (3)의 (i)에서 나온다. Proposition A.3 은 유한 아벨군에서 h 겹 덧셈집합의 크기가 군의 위수와 이항계수 C(m + h − 1, h) 가운데 작은 것 이하라는 것이고, (6)은 그 이항계수 쪽의 어림을 아무 아벨군에서 적은 것이다. 확인 질문 '원소가 둘인 집합을 되풀이해 더하면 언제 전체가 될까요?'의 계산은 p. 108 에서 h{0, a} = {0, a, 2a, …, ha} 의 크기를 a 의 위수와 h + 1 가운데 작은 것으로 셈하는 것과 같은 발상이다. p. 398 은 (k − 1) 겹의 크기가 k 겹의 크기 이하라는 것을 A 의 원소 하나를 더해 보이며, (4)의 (iii)의 앞 부등식을 한 걸음씩 얻는 것과 같다."
   - ref: afp-additive-combinatorics
-    loc: "Pluennecke_Ruzsa_Inequality.thy:208–246 (sumset_iterated), 302 (minusset_iterated_minusset)"
+    loc: "Pluennecke_Ruzsa_Inequality.thy:208–241 (sumset_iterated), 302 (minusset_iterated_minusset)"
     checked: original
     note: "형식 정의는 0 겹이 {0} 이고 (k + 1) 겹이 A 와 k 겹의 덧셈집합이라는 재귀이다. 이 항목은 원소의 열의 합으로 정의하고 그 재귀식을 (1)로 증명한다. 302줄은 −A 의 k 겹이 A^{+k} 의 −1 배라는 것이다."
+  - ref: green-ruzsa-freiman-theorem
+    loc: "1. Introduction 의 Notation and Tools, p. 4"
+    checked: original
+    note: "아벨군의 부분집합 A 와 0 이상인 정수 k, l 에 대하여 A 의 원소 k 개의 합에서 A 의 원소 l 개의 합을 뺀 것 전체의 집합을 kA − lA 로 쓴다. 이 항목의 A^{+k,−l} 이다."
+  - ref: sanders-structure-of-set-addition
+    loc: "5. Relative polynomial growth, p. 12"
+    checked: original
+    note: "아벨군에서 |(n − 1)T| 가 이항계수 C(|T| + n − 2, |T| − 1) 이하라고 적는다. (6)에서 k = n − 1 인 경우이다. 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

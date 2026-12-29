@@ -18,6 +18,10 @@ sources:
     loc: "2.1.4 Reflections, Proposition 2.1.11 과 증명, p.48"
     checked: original
     note: "초평면에 대한 반사가 구면, ℝⁿ, 쌍곡공간의 등거리변환군을 생성한다는 명제이다. ℝⁿ 에서는 원점을 지나는 초평면의 반사가 O(n)을 생성한다는 선형대수의 사실을 받아들이고, 두 점을 잇는 선분을 그 중점에서 수직으로 자르는 초평면의 반사로 한 점을 다른 점에 옮긴다. (2)의 초평면이 이것이다. (6)은 반사의 개수를 함께 적고, O(n)에 관한 사실을 따로 쓰지 않는 귀납법으로 증명한다."
+  - ref: petrunin-euclidean-plane
+    loc: "5 Perpendicular lines, E Direct and indirect motions, 5.11 Exercise, 5.12 Proposition, p.41, 5.11 의 풀이, p.180–181; 4 Congruent triangles, D Side-side-side, 4.8 Exercise, p.34"
+    checked: original
+    note: "평면의 motion 이 세 개 이하의 반사의 합성이라는 5.11 Exercise 는 (6)의 (i)에서 n = 2 인 경우이다. 풀이는 삼각형의 꼭짓점을 하나씩 수직이등분선에 대한 반사로 제자리에 옮기고, 세 꼭짓점을 고정하는 motion 이 항등함수라는 4.8 Exercise 로 맺는다. 4.8 은 (3)의 평면판이고, 한 직선 위에 있지 않은 세 점을 고정하는 강체 운동을 묻는 확인 질문과 같은 내용이다. 5.12 Proposition 은 반사의 개수의 홀짝에 따라 motion 을 direct 와 indirect 로 나눈다. (7)의 평면판이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

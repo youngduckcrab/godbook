@@ -11,9 +11,13 @@ requires: [real-function-space, matrix, matrix-vector-product, matrix-product, d
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.1 Matrix Groups, Example 12.10, p.147; 12.2 Symmetry, p.148 와 Theorem 12.14, p.149"
+    loc: "12 Matrix Groups and Symmetry, 12.1 Matrix Groups, Example 12.10, p.147; 12.2 Symmetry, Lemma 12.13, p.148–149, Theorem 12.14, p.149, Theorem 12.15 의 증명, p.149–150"
     checked: original
-    note: "출처는 O(2)의 원소를 회전행렬과 행렬식이 −1 인 행렬로 나누어 뒤의 것이 직선에 대한 반사임을 적고, 평면의 등거리변환이 E(2)의 원소임을 증명한다. 미끄럼 반사는 반사와 평행이동의 합성으로 설명한다. (4)의 표와 (5), (6)의 진술과 증명은 여기서 적은 것이다."
+    note: "출처는 O(2)의 원소를 회전행렬과 행렬식이 −1 인 행렬로 나누어 뒤의 것이 직선에 대한 반사임을 적고, 평면의 등거리변환이 E(2)의 원소임을 증명한다. 미끄럼 반사는 반사와 평행이동의 합성으로 설명한다. Theorem 12.15 의 증명은 두 꼴의 행렬을 Rθ 와 Tφ 로 적고 Tφ² = I 와, 반사로 켤레한 회전이 역회전이라는 (2)의 관계를 쓴다. (4)의 표와 (5), (6)의 진술과 증명은 여기서 적은 것이다."
+  - ref: banica-invitation-to-finite-groups
+    loc: "7 Low dimensions, 7a. Rotation groups, Theorem 7.6, p.158; 2 Finite groups, 2c. Dihedral groups, Theorem 2.19, p.50"
+    checked: original
+    note: "Theorem 7.6 은 SO₂ 의 원소를 각이 t 인 회전 Rt 로, O₂ 의 나머지 원소를 첫째 축을 t/2 만큼 돌린 직선에 대한 대칭 St 로 적는다. 두 행렬은 이 항목의 회전행렬, 반사행렬과 같고, 거울의 각과 반사행렬을 묻는 확인 질문의 답도 그 설명에 있다. Theorem 2.19 는 정N각형의 회전과 대칭의 곱을 첨자의 합과 차로 적는데, (2)의 곱셈표와 같은 규칙이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

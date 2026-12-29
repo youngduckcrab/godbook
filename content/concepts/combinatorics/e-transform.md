@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, finite-set, number-of-elements-is-unique
 proof: full
 sources:
   - ref: mathlib4-additive-combinatorics
-    loc: "Mathlib/Combinatorics/Additive/ETransform.lean:52–70 (mulDysonETransform, mulDysonETransform.subset, mulDysonETransform.card), 84–90"
+    loc: "Mathlib/Combinatorics/Additive/ETransform.lean:50–69 (mulDysonETransform, mulDysonETransform.subset, mulDysonETransform.card), 72–79 (mulDysonETransform_idem), 84–89 (mulDysonETransform.smul_finset_snd_subset_fst)"
     checked: original
-    note: "곱셈 표기로 같은 변환을 정의하고 Dyson e-transform 이라 부른다. 덧셈집합이 원래의 것에 포함된다는 것이 (1)의 (ii)이고, 크기의 합이 그대로라는 것이 (2)의 (ii)이다. 84–90줄은 e 만큼 옮긴 둘째 집합이 첫째 집합에 포함된다는 것으로 (1)의 (i)의 한 부분이다."
+    note: "곱셈 표기로 같은 변환을 정의하고 Dyson e-transform 이라 부른다. 덧셈집합이 원래의 것에 포함된다는 것이 (1)의 (ii)이고, 크기의 합이 그대로라는 것이 (2)의 (ii)이다. 72–79줄은 같은 e 로 한 번 더 변환해도 그대로라는 것이고, 확인 질문 하나가 그것을 묻는다. 84–89줄은 e 만큼 옮긴 둘째 집합이 첫째 집합에 포함된다는 것으로 (1)의 (i)의 한 부분이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
