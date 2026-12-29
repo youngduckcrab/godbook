@@ -5,11 +5,9 @@ summary: 가환환과 그 위의 가군을 다루는 강의이다. 극대 조건
 level: undergrad
 order: 70
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, modules-over-euclidean-domains, groebner-bases, set-theory-size-order-choice, number-fields, p-adic-numbers, plane-algebraic-curves, quadratic-number-fields, analysis-intro, mathematical-logic-intro, discrete-probability, complex-linear-algebra, representation-theory-of-finite-groups, simplicial-homology]
+requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, modules-over-euclidean-domains, groebner-bases, set-theory-size-order-choice, number-fields, p-adic-numbers, plane-algebraic-curves, quadratic-number-fields, analysis-intro, mathematical-logic-intro, discrete-probability, complex-linear-algebra, representation-theory-of-finite-groups, simplicial-homology, complex-numbers, combinatorics-and-graphs, ordinary-differential-equations, transcendental-numbers]
 status: in-progress
 planned_units:
-  - 뇌터 정규화와 영점정리
-  - 크룰 차원
   - 유한 길이와 주 아이디얼 정리
   - 이산 값매김환과 데데킨트 정역
 ---
