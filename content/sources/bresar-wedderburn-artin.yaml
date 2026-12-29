@@ -1,0 +1,10 @@
+type: paper
+authors: [Matej Brešar]
+title: "The Wedderburn-Artin Theorem"
+edition: "arXiv:2405.04588 v1"
+year: 2024
+url: https://arxiv.org/abs/2405.04588
+arxiv: "2405.04588"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "아르틴–웨더번 정리를 멱등원과 행렬단위로 짧게 증명하는 글이다. arXiv 의 v1 PDF(7쪽, sha256 381e14ba11480f2868396e5791f0674fff20ddf5839d8aa946fa004f083eb0a1)를 2026-12-29 에 받아 기준으로 삼는다. loc 는 '<정리 번호>, p.<쪽>' 으로 적는다. 극소 왼쪽 아이디얼의 존재(Lemma 2.14)는 아이디얼을 되풀이해 고르는 꼴로 적혀 있다."

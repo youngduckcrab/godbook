@@ -1,0 +1,9 @@
+type: web
+authors: [Ralph Bottesch, Jose Divasón, Maximilian Haslbeck, Sebastiaan Joosten, René Thiemann, Akihisa Yamada, Katharina Kreuzer]
+title: "Archive of Formal Proofs — LLL_Basis_Reduction, CVP_Hardness"
+edition: "GitHub 저장소 isabelle-prover/mirror-afp-devel 의 master 가지에 있는 Isabelle 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2023
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: BSD License (항목의 메타데이터와 LLL.thy 머리)
+note: "이사벨의 형식 증명 모음이다. LLL_Basis_Reduction(2018-02-02)은 LLL 알고리즘의 종료와 옳음, LLL_Number_Bounds.thy 는 중간에 나오는 수의 크기를 다룬다. CVP_Hardness(2023-02-02)는 부분집합의 합을 가장 가까운 벡터 문제로 환원한다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. sha256: LLL.thy db32421641a2c9b6d0044c6c657de9b6209eab86475ac9097c88bff8f894b0be, LLL_Number_Bounds.thy 29fb3788aa70f7defeed3b78e427afbdc502db8f6a3268e1e197a1fddc6dfbc6, Gram_Schmidt_2.thy 018e829f218fef4fe2d0fd8cf277a83c5c693601027bc97d4df7f98017676946, CVP_vec.thy e05f0f55aee2fee324453cd7ba3186c4bc509bc30f1e0889a687aba3e2e3acc8, CVP_p.thy 67704a8cfca441b1454b506cc6c59ade9b7519247db35f22b533fde0714ac33f."

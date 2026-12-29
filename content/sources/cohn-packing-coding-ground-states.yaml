@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Henry Cohn]
+title: "Packing, coding, and ground states"
+edition: "arXiv:1603.05202"
+year: 2016
+url: https://arxiv.org/abs/1603.05202
+access: open
+license: arXiv.org perpetual, non-exclusive license 1.0 (초록 쪽의 license 링크)
+note: "61쪽. 인쇄 쪽 = PDF 쪽 − 2. 첫 강의가 공 채우기이다: Proposition 3.1(포화 채우기의 밀도, 인쇄 9쪽), 4절 격자 채우기와 D_n, E_8(인쇄 10–12쪽), Proposition 6.1(밀도 2·2^(−n), 인쇄 14쪽). 6.1 의 증명은 지겔의 평균값 정리를 증명 없이 쓴다. 이 사이트가 2026-12-29 에 받은 PDF 의 sha256 은 9568e2720215d620583beace273aba0195a374417d3a50659e6804c333e11d09 이다."

@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — 격자와 수의 기하, 공의 부피, 쌍대 격자의 파일들"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리이다. 쪽 번호가 없으므로 위치는 '파일 이름의 정리 이름(줄)'로 적는다. 이 사이트는 형식 증명을 옮기지 않고 진술과 이름을 가리키는 데만 쓴다. VolumeOfBalls.lean 은 감마 함수로 공의 부피를, DualLattice.lean 은 쌍선형 형식에 관한 쌍대 부분가군을, GeometryOfNumbers.lean 은 블리히펠트와 민코프스키의 정리를 다룬다. sha256: Archimedean.lean 77d1582d063972cc5cc58422730a1cabfd0180898293a83238c3bcab496a60b4, Basic.lean da33a851c1e114e9691f2bed42cc5af8b2772f8dd0efac533c04a83deda7ca0e, Covolume.lean 619d7d7fb04626a9dbfd59d5a14424ce14f3100040ba0fdbe4594226491fabd3, DenseSubgroup.lean fdc01ca5110d482abbd7fe14d042664bde22b4cfb28266b7da5179b982001ad1, DualLattice.lean 6b7e0ffa6a4e31bbcede20dfe87fc723d745d5550aebafcbfef9e9da79ac3ebe, GeometryOfNumbers.lean ac52cc2aad08c984340cd80b13fc53e63a88978893b91247e7b39cddb15930ea, Summable.lean 06fe2db70283304c373d4839f10296d2083d3069e80c83b4ce205da797818fea, VolumeOfBalls.lean 27f30db9c5177a6d5851d31aacb4c880b99954f55e9d3dc971d1f25b25f76bde."

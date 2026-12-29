@@ -1,0 +1,9 @@
+type: book
+authors: [The Stacks project authors]
+title: "The Stacks project, Chapter 'Brauer groups'"
+edition: "GitHub 저장소 stacks/stacks-project 의 master 가지에 있는 LaTeX 원본 brauer.tex (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2025
+url: https://github.com/stacks/stacks-project
+access: open
+license: "GNU Free Documentation License 1.2 이상 (원본 introduction.tex 의 허락 문구, 저장소의 COPYING)"
+note: "여러 저자가 함께 쓰는 공개 교재의 한 장이다. 쪽 번호가 없으므로 이 사이트의 loc 는 태그(네 글자)와 'brauer.tex:<줄>' 로 적는다. brauer.tex 의 sha256 은 5af294e72503fde66554357acb31ca5aba866ccbd1ddbca6380263aa8d3989b9 이다. 이 장에서 대수는 영환일 수 있고 A-가군은 오른쪽 가군이며, 중심 단순 대수의 차원이 제곱수라는 증명(태그 074N)은 대수적 폐포를 쓴다."

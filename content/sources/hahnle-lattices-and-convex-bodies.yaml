@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Nicolai Hähnle]
+title: "Lattices and Convex Bodies"
+edition: "GitHub 저장소 nhaehnle/lattices 의 master 가지에 있는 LaTeX 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2013
+url: https://github.com/nhaehnle/lattices
+access: open
+license: CC BY-SA 3.0 (lattices.tex 머리와 본문의 허락 문구)
+note: "2013년 가을 학기 강의의 노트이다(README). 저자가 PDF 를 두지 않아 LaTeX 원본만 있고 쪽 번호가 없으므로, 위치는 '파일 이름:줄'로 적는다. 1장 격자와 기저·블리히펠트·민코프스키, 2장 그람–슈미트와 기저 축소·LLL·가까운 평면, 3장 보로노이 세포, 4장 쌍대 격자·연속 최소·푸리에. 격자의 기저는 행렬의 열이고 행렬식 det Λ 가 이 사이트의 여부피이다. LLL 에서 크기 줄이기의 연산 수와 중간 수의 크기는 연습문제로 남긴다. sha256: lattices.tex d1425e9edfa3defe33b057a2ba140793d21224fa5c64ad28b8453ba0b7deb84d, chapter01-basics.tex 88e50f5733b6589330aef4c31d76ed8ececf75d451a24a7d5c3d48fd229cecd3, chapter02-basis-reduction.tex 9cf45ffe8b0031af22d34dbbd972ce639307cb79c7e74a06aa3aaae78f6e1786, chapter04-dual-fourier.tex fd212f8207d8f79c833c631c6ac2a029620ab992d63aefbe666bfd81533fee83."

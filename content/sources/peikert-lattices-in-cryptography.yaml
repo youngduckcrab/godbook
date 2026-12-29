@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Chris Peikert]
+title: "Lattices in Cryptography"
+edition: "GitHub 저장소 cpeikert/LatticesInCryptography, 커밋 57342ec37cd30fc279b52bd50f195a274ec057bd (2026-12-29 에 받음)"
+year: 2026
+url: https://github.com/cpeikert/LatticesInCryptography
+access: open
+license: 표시 없음 (저장소와 문서에서 허락 문구나 재배포 금지 문구를 찾지 못했다)
+note: "미시간 대학 대학원 세미나의 강의 노트이다(course-info 의 학기는 2026년 겨울). 강의마다 파일이 따로 있으므로 위치는 '강의 번호, 절·번호(src 의 tex 파일:줄)'로 적는다. lec02 SVP·그람–슈미트·LLL 축소 기저, lec03 LLL 알고리즘(중간 수의 크기의 증명은 뺐다고 적혀 있다), lec05 배낭 암호의 해독, lec07 CVP 의 NP 완전성, lec12 SIS 격자와 해시, lec13 LWE 와 암호. sha256: lec02 f02bcf9b5048886f493db584b3a9a92e61fca6e1842a3c683c5486582f3127b5, lec03 91f30aff30fdb9b64655b3b33c302be691ffbca96e3a4f6eafd569de7f99d888, lec05 e2b1afce00b3a474a82ca119bf09921f89bee2d73788f1589527989cf7a86791, lec06 532cd9977f6369ba991721d8956cc84e80d865efa30bcf919949b551a7499136, lec07 264c3286a1dd5ee4ccb9be69f6c4af802ce541964d1a32a8a7d241d417219052, lec12 54dda24d627c5fbea1e9681366d16ec9983d0e05a7579e28735b729d068623b6, lec13 fdc01fadffca978fef12751944c171e192a48fd970f406d9b0e8d0709025ed5c."

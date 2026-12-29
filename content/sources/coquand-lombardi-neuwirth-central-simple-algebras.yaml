@@ -1,0 +1,10 @@
+type: paper
+authors: [Thierry Coquand, Henri Lombardi, Stefan Neuwirth]
+title: "Constructive basic theory of central simple algebras"
+edition: "arXiv:2102.12775 v2 (2023-06-30)"
+year: 2023
+url: https://arxiv.org/abs/2102.12775
+arxiv: "2102.12775"
+access: open
+license: CC BY 4.0
+note: "중심 단순 대수의 기본 이론을 구성적으로 쓴 글이다. arXiv 의 v2 PDF(17쪽, sha256 5fe7f10a2f2987044399a1c10c40b3b3fc3fccbe10e63b305f3fd32f5dd53076)를 2026-12-29 에 받아 기준으로 삼는다. 인쇄 쪽은 PDF 쪽과 같고, loc 는 '<정리 번호>, p.<쪽>' 으로 적는다. 대수는 유한 기저를 갖는 것만 다룬다. 사원수 대수의 기본 사실(Theorem 5.2)은 증명 없이 적혀 있다."
