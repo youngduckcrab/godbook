@@ -11,9 +11,13 @@ requires: [set, mathematical-induction, real-number-arithmetic, order-of-an-elem
 proof: full
 sources:
   - ref: martelli-coxeter-polyhedra
-    loc: "4.4 Coxeter subdiagrams, Figure 8, p.21"
+    loc: "4.4 Coxeter subdiagrams, Figure 8, p.21; Figure 9, p.21"
     checked: original
-    note: "출처의 그림은 유클리드 공간의 콕세터 단체의 도형을 모은 것이다. 크기가 2 이고 성분이 무한인 행렬과 (3)의 세 행렬의 도형이 그 가운데 있다. 그림에는 근이나 군의 원소의 계산이 붙어 있지 않다. (2)의 식과 그것으로 군이 무한함을 보이는 증명은 이 사이트에서 쓴 것이다."
+    note: "출처의 그림은 유클리드 공간의 콕세터 단체의 도형을 모은 것이다. 크기가 2 이고 성분이 무한인 행렬과 (3)의 세 행렬의 도형이 그 가운데 있다. 이 항목은 도형이 아니라 근의 계산으로 군이 무한함을 보인다. Figure 9 의 삼각형 (p, q, r)에서 p = q = r = 4 인 것이 예시 '쌍곡평면의 반사군'의 도형이다."
+  - ref: lusztig-hecke-algebras-unequal-parameters
+    loc: "1 Coxeter groups, Proposition 1.3, p.11; Corollary 1.4, p.12; 1.12, p.15; 1.13, p.16; 1.14, p.18; 1.15, p.18"
+    checked: original
+    note: "성분이 무한이면 두 생성원의 곱의 위수가 무한하다는 것이 Proposition 1.3 에 있고, 그때 두 생성원이 만드는 원소의 목록이 Corollary 1.4 에 있다. (3)의 세 행렬 (3, 3, 3), (4, 4, 2), (6, 3, 2)의 군은 차례로 Ã_2, C̃_2, G̃_2 형이고, 크기가 2 이고 성분이 무한인 것은 Ã_1 형이다. 출처는 Ã 와 C̃ 형을 정수의 치환으로 만든다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 기하 표현과 충실성의 증명을 줄마다 다시 따지고 작은 군에서 부호와 길이를 셈해 맞췄다."
 updated: 2026-12-29

@@ -11,13 +11,17 @@ requires: [set, function, injective-surjective-bijective, finite-set, number-of-
 proof: full
 sources:
   - ref: singla-finite-coxeter-groups
-    loc: "1.2 Definition of finite Coxeter groups and their properties, Example 1.13, p.4"
+    loc: "1.1절, Example 1.4, p.3; 1.2 Definition of finite Coxeter groups and their properties, Example 1.13, p.4"
     checked: original
-    note: "(2)의 표시가 출처의 예이고 출처는 증명을 적지 않는다. 이 항목은 역전의 수로 길이를 구하고 교환 조건을 확인해 증명한다."
+    note: "(2)의 표시가 출처의 두 예에 있고 출처는 증명을 적지 않는다. 이 항목은 역전의 수로 길이를 구하고 교환 조건을 확인해 증명한다."
   - ref: geck-malle-reflection-groups
     loc: "2.1, p.10"
     checked: original
     note: "유한 콕세터 계의 표준적인 예로 이웃한 호환의 열을 든다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.3절, Example 2.3.3, p.21; 2.4절, Example 2.4.2, p.22"
+    checked: original
+    note: "Example 2.4.2 는 반사가 모든 호환이라는 것이고 (3)에 해당한다. Example 2.3.3 은 S_4 의 가장 긴 원소가 (14)(23)이고 길이가 6 이라고 적으며, (4)의 n = 4 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 교환 조건과 마쓰모토 정리의 증명, 예의 낱말 계산을 다시 따지고 설명 글의 거짓 문장을 고쳤다."
 updated: 2026-12-29

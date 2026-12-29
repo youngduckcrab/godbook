@@ -18,6 +18,14 @@ sources:
     loc: "2.5, p.12"
     checked: original
     note: "출처는 번호의 집합을 서로 교환하는 두 부분으로 나눌 수 있으면 군이 두 군의 직곱과 동형이라고 증명 없이 적는다. (1)이 이것에 길이를 더한 것이다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.1 Coxeter Systems, p.13"
+    checked: original
+    note: "서로 교환하는 두 부분으로 생성원이 나뉘면 군이 두 부분이 생성하는 군의 직곱이라는 것과, 기약인 인자가 도형의 연결 성분에 대응한다는 것을 증명 없이 적는다. (1)과 (2)가 이것이다."
+  - ref: singla-finite-coxeter-groups
+    loc: "1.4절, p.6"
+    checked: original
+    note: "그래프가 연결되어 있지 않으면 군이 두 콕세터 군의 직곱과 동형이라고 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 경계의 경우를 다시 따졌다. 자기 검토에서 계수가 2 인 근계만의 진술을 아무 계수에 인용한 곳, 출처의 절 번호, 근거 없이 쓴 판정법을 고쳤다."
 updated: 2026-12-29

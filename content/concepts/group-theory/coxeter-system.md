@@ -10,13 +10,17 @@ summary: "군과 그 원소의 열이 어떤 콕세터 행렬의 관계만으로
 requires: [set, function, injective-surjective-bijective, group, order-of-an-element, group-homomorphism, group-isomorphism, homomorphism-kernel-and-image, subgroup-generated-by-a-subset, finite-product-in-a-group, external-direct-product, number-groups, symmetric-group, cycle-permutation, dihedral-group, group-presentation, presentations-of-dihedral-and-quaternion-groups, coxeter-matrix-and-coxeter-group]
 sources:
   - ref: singla-finite-coxeter-groups
-    loc: "1.2 Definition of finite Coxeter groups and their properties, Definition 1.11, p.4"
+    loc: "1.2 Definition of finite Coxeter groups and their properties, Definition 1.11, Example 1.12, Example 1.13, p.4; 1.4절, 첫 문단 p.6"
     checked: original
-    note: "출처는 군과 그 유한 부분집합의 쌍이 같은 꼴의 표시를 가질 때 콕세터 군이라 부른다. 이 항목은 부분집합이 아니라 번호를 붙인 열을 쓰고, 행렬 M 을 밝혀 'M 의 콕세터 계'라 한다."
+    note: "출처는 군 W 와 부분집합 S 의 쌍이 같은 꼴의 표시를 가질 때 그 쌍을 콕세터 계, W 를 콕세터 군이라 부른다. 이 항목은 부분집합이 아니라 번호를 붙인 열을 쓰고, 행렬 M 을 밝혀 'M 의 콕세터 계'라 한다. 예시 '이면체군과 삼차 대칭군'은 Example 1.12 와 1.13 에, 예시 '두 생성원이 교환하는 경우'는 1.4절의 첫 문단에 있는 경우이다."
   - ref: mathlib4-coxeter-groups
-    loc: "CoxeterSystem, Mathlib/GroupTheory/Coxeter/Basic.lean:155; CoxeterSystem.IsLiftable, Mathlib/GroupTheory/Coxeter/Basic.lean:302; CoxeterSystem.lift, Mathlib/GroupTheory/Coxeter/Basic.lean:325"
+    loc: "CoxeterSystem, Mathlib/GroupTheory/Coxeter/Basic.lean:155; CoxeterSystem.reindex, Mathlib/GroupTheory/Coxeter/Basic.lean:178; CoxeterSystem.map, Mathlib/GroupTheory/Coxeter/Basic.lean:183; CoxeterSystem.IsLiftable, Mathlib/GroupTheory/Coxeter/Basic.lean:302; CoxeterSystem.lift, Mathlib/GroupTheory/Coxeter/Basic.lean:325"
     checked: original
-    note: "출처는 콕세터 계를 군과 표시로 정한 군 사이의 동형사상으로 정한다. (1)의 (나)와 같은 내용이다. IsLiftable 과 lift 는 (2)의 조건과 준동형에 해당한다."
+    note: "출처는 콕세터 계를 군과 표시로 정한 군 사이의 동형사상으로 정한다. (1)의 (나)와 같은 내용이다. IsLiftable 과 lift 는 (2)의 조건과 준동형에 해당한다. map 은 동형사상으로 옮긴 열이, reindex 는 번호를 바꾼 열이 다시 콕세터 계라는 것이다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.1, p.10"
+    checked: original
+    note: "군이 S 를 부분집합으로 포함하고 S 위의 콕세터 행렬로 정한 표시를 가질 때의 쌍을 콕세터 계라 한다. 이 항목도 행렬을 함께 밝힌다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 기하 표현과 충실성의 증명을 줄마다 다시 따지고 작은 군에서 부호와 길이를 셈해 맞췄다."
 updated: 2026-12-29

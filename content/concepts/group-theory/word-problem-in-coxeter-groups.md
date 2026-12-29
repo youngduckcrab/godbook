@@ -14,6 +14,10 @@ sources:
     loc: "2.2. Theorem, p.11"
     checked: original
     note: "출처는 이 정리 뒤에 가장 짧지 않은 표현에서 인수 몇 개를 지워 가장 짧은 표현을 얻는다는 것을 증명 없이 적는다. 이 항목은 같은 정리에서, 땋임 바꾸기와 이웃한 같은 두 글자를 지우는 것만으로 충분하다는 것을 증명한다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.6절, Tits' Lemma, p.31"
+    checked: original
+    note: "가장 짧은 낱말들이 땋임 바꾸기로 이어진다는 것을 적고, 티츠가 이것을 낱말 문제를 푸는 데 썼다고 덧붙인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 교환 조건과 마쓰모토 정리의 증명, 예의 낱말 계산을 다시 따지고 설명 글의 거짓 문장을 고쳤다."
 updated: 2026-12-29

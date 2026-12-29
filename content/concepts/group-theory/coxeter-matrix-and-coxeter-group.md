@@ -18,9 +18,17 @@ sources:
     checked: original
     note: "출처는 관계를 두 번갈은 곱의 등식으로 쓸 수 있다고 적는다. (4)는 그 까닭을 증명한다. 출처의 S 는 공집합이 아니다. 예 '이웃한 호환 셋' 은 출처가 든 대칭군과 그 생성원에서 원소가 넷인 경우이다."
   - ref: mathlib4-coxeter-groups
-    loc: "CoxeterMatrix, Mathlib/GroupTheory/Coxeter/Matrix.lean:67; CoxeterMatrix.relation, Mathlib/GroupTheory/Coxeter/Basic.lean:100; CoxeterMatrix.reindexGroupEquiv, Mathlib/GroupTheory/Coxeter/Basic.lean:125"
+    loc: "CoxeterMatrix, Mathlib/GroupTheory/Coxeter/Matrix.lean:67; CoxeterMatrix.relation, Mathlib/GroupTheory/Coxeter/Basic.lean:100; CoxeterMatrix.reindexGroupEquiv, Mathlib/GroupTheory/Coxeter/Basic.lean:125; CoxeterSystem.wordProd_braidWord_eq, Mathlib/GroupTheory/Coxeter/Basic.lean:506; CoxeterSystem.lengthParity, Mathlib/GroupTheory/Coxeter/Length.lean:128"
     checked: original
-    note: "출처는 관계가 없음을 0 으로 적고 첨자의 집합이 무한해도 된다. (6)은 reindexGroupEquiv 와 같은 내용이다."
+    note: "출처는 관계가 없음을 0 으로 적고 첨자의 집합이 무한해도 된다. (6)은 reindexGroupEquiv 와 같은 내용이다. 길이의 홀짝을 주는 준동형 lengthParity 는 (3)의 ε 과 같은 것을 덧셈으로 적은 것이고, wordProd_braidWord_eq 는 (4)에서 관계로부터 두 번갈은 곱의 등식을 얻는 쪽이다."
+  - ref: singla-finite-coxeter-groups
+    loc: "1.2절, Example 1.12, Definition 1.15 p.4; 1.4절, 첫 문단 p.6"
+    checked: original
+    note: "출처는 콕세터 행렬을 콕세터 계에서 읽어 낸 위수의 행렬로 정하고, 이 항목은 행렬을 먼저 두고 군을 만든다. 생성원이 둘이면 이면체군이라는 것을 (5)처럼 적는다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.1 Coxeter Systems, p.13"
+    checked: original
+    note: "행렬을 먼저 두고 같은 관계로 군을 정하는 순서가 이 항목과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 기하 표현과 충실성의 증명을 줄마다 다시 따지고 작은 군에서 부호와 길이를 셈해 맞췄다."
 updated: 2026-12-29

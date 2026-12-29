@@ -11,13 +11,17 @@ requires: [reflection-root-system, root-system, inner-product-space, norm-in-inn
 proof: full
 sources:
   - ref: singla-finite-coxeter-groups
-    loc: "1.1절, Definition 1.2 와 Proposition 1.7 p.3, Φ 의 정의와 Proposition 1.8 p.3–4, Example 1.4 p.3"
+    loc: "1.1절, Definition 1.2, Example 1.4 와 Definition 1.5 다음의 문단, Proposition 1.7 p.3, Φ 의 정의와 Proposition 1.8 p.3–4, Remark 1.9 p.4"
     checked: original
-    note: "Definition 1.2 는 반사로 생성된 유한군을 reflection group 이라 부른다. Proposition 1.7 이 (2)이고 증명 없이 적혀 있다. (4)의 Φ_W 는 출처의 Φ 와 같다. Proposition 1.8 의 증명은 W 가 Φ 의 치환군에 단사로 들어간다는 것을 보이며, (3)의 증명도 같은 길이다. 예시 '좌표의 자리바꿈'은 Example 1.4 의 n = 3 인 경우이다."
+    note: "Definition 1.2 는 반사로 생성된 유한군을 reflection group 이라 부른다. Proposition 1.7 이 (2)이고 증명 없이 적혀 있다. (4)의 Φ_W 는 출처의 Φ 와 같다. Proposition 1.8 의 증명은 W 가 Φ 의 치환군에 단사로 들어간다는 것을 보이며, (3)의 증명도 같은 길이다. 예시 '좌표의 자리바꿈'은 Example 1.4 의 n = 3 인 경우이다. 이 군이 기저벡터의 합을 고정한다는 것도 출처가 적는다. 확인 질문 '같은 유한 반사군을 주는 반사 근계가 여럿일 수 있을까요?'의 답은 Remark 1.9 에 있다."
   - ref: armstrong-noncrossing-partitions-coxeter
     loc: "2.2절, 식 (2.2) 뒤의 문단과 Lemma 2.2.1 p.16"
     checked: original
-    note: "W(Φ)가 Φ 의 치환군에 단사로 들어가므로 유한하다고 적는다. Lemma 2.2.1 의 계산은 (2)의 계산과 같고, 출처는 그것을 콕세터 군의 기하 표현에서 적는다."
+    note: "W(Φ)가 Φ 의 치환군에 단사로 들어가므로 유한하다고 적는다. Lemma 2.2.1 의 계산은 (2)의 계산과 같고, 출처는 그것을 콕세터 군의 기하 표현에서 적는다. 모든 유한 반사군이 근계에서 이렇게 나오고, 근계는 길이를 빼면 하나라는 것도 증명 없이 적는다. (4)와 (5)가 이것에 해당한다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.11. Root systems, p.16"
+    checked: original
+    note: "반사를 켤레로 옮긴 것이 옮긴 벡터의 반사라는 식을 증명 없이 적는다. (2)의 식이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 계산과 출처 위치를 다시 확인하고 빠진 단계를 보완했다."
 updated: 2026-12-29

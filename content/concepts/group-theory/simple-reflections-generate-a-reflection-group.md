@@ -11,13 +11,17 @@ requires: [reflection-root-system, finite-reflection-group, simple-system-of-a-r
 proof: full
 sources:
   - ref: singla-finite-coxeter-groups
-    loc: "1.3절, Theorem 1.19 (2) p.5"
+    loc: "1.3절, Theorem 1.19 (2)와 그 뒤의 문단 p.5"
     checked: original
-    note: "출처는 단순근의 반사가 군을 생성한다는 것을 그 관계식까지 함께 증명 없이 적는다. 이 항목의 (3)은 생성한다는 부분이다."
+    note: "출처는 단순근의 반사가 군을 생성한다는 것을 그 관계식까지 함께 증명 없이 적는다. 이 항목의 (3)은 생성한다는 부분이다. 예시 '좌표를 크기순으로 늘어놓기'의 근과 단순근은 정리 뒤의 문단에 있는 대칭군의 예이다."
   - ref: armstrong-noncrossing-partitions-coxeter
-    loc: "2.2절, 단순계와 콕세터 생성집합의 문단 p.17–18"
+    loc: "2.2절, Figure 2.2 p.17, 단순계와 콕세터 생성집합의 문단 p.17–18; 2.3절, p.20; 2.6절, p.30"
     checked: original
-    note: "출처는 반사군의 단순계들이 콕세터 생성집합들에 대응한다고 적고, 그 바탕이 되는 Theorem 2.2.2 를 다른 책에서 인용한다. 이 항목은 반사 근계에서 바로 증명한다."
+    note: "출처는 반사군의 단순계들이 콕세터 생성집합들에 대응한다고 적고, 그 바탕이 되는 Theorem 2.2.2 를 다른 책에서 인용한다. 이 항목은 반사 근계에서 바로 증명한다. 방이 군의 작용의 기본 영역이라는 것(p.20)과 두 단순 생성집합이 켤레라는 것(p.30)은 (4), (5)와 이어지는 사실이고, 증명 없이 적혀 있다. 예시 '정십각형의 다섯 거울'의 근계는 Figure 2.2 의 것이다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.11. Root systems, p.16"
+    checked: original
+    note: "단순근의 반사가 군을 생성한다는 (3)과, 두 단순계가 군의 원소로 옮겨진다는 (5)를 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 계산과 출처 위치를 다시 확인하고 빠진 단계를 보완했다."
 updated: 2026-12-29

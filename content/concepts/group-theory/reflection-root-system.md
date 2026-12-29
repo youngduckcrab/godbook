@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "조건 R1, R2, R3 이 이 항목의 (i), (ii), (iii)이다. 출처는 이것을 Root system 이라 부르고, 이 항목은 정수 조건이 있는 근계와 구별하려고 이름을 달리했다. 출처의 조건에는 영벡터를 뺀다는 말이 따로 없고, 이 항목은 (i)에 적었다. 원소가 단위벡터일 것을 더 요구하기도 한다고 출처는 덧붙인다. Example 1.10 은 정사각형의 꼭짓점과 변의 중점으로 된, 길이가 두 가지인 예이다."
   - ref: armstrong-noncrossing-partitions-coxeter
-    loc: "2.2절 Root Systems, 첫 두 문단과 식 (2.1), (2.2) p.16, 2.2.1절 Definition 2.2.4 p.18"
+    loc: "2.2절 Root Systems, 첫 두 문단과 식 (2.1), (2.2) p.16, Figure 2.2 p.17, 2.2.1절 Definition 2.2.4 p.18, 2.2.1절의 마지막 문단 p.19"
     checked: original
-    note: "출처는 공간을 생성하는 유한집합에 식 (2.1), (2.2)를 요구한다. 이 항목은 생성을 요구하지 않는다. 출처의 근계에 식 (2.3)의 정수 조건을 더한 것이 Definition 2.2.4 의 crystallographic root system 이고, 이것이 이 사이트의 근계이다."
+    note: "출처는 공간을 생성하는 유한집합에 식 (2.1), (2.2)를 요구한다. 이 항목은 생성을 요구하지 않는다. 출처의 근계에 식 (2.3)의 정수 조건을 더한 것이 Definition 2.2.4 의 crystallographic root system 이고, 이것이 이 사이트의 근계이다. 예시 '정십각형의 꼭짓점'은 Figure 2.2 의 Φ(I_2(5))이고, 그것이 정수 조건을 만족하게 할 수 없다는 것도 p.19 에 적혀 있다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.11. Root systems, p.15–16"
+    checked: original
+    note: "출처는 영벡터가 없는 유한집합에 (R1), (R2)를 요구한다. (R1)이 (ii)이고, (R2)는 두 근 α, β 마다 w_α(β)가 근이라는 꼴이다. 이 항목의 (1)이 (iii)과 이 꼴이 같다는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 계산과 출처 위치를 다시 확인하고 빠진 단계를 보완했다."
 updated: 2026-12-29

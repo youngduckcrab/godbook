@@ -11,13 +11,17 @@ requires: [set, set-operations, function, mathematical-induction, even-and-odd, 
 proof: full
 sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
-    loc: "1 Coxeter groups, 1.8, p.13; Theorem 1.9, p.13–14"
+    loc: "1 Coxeter groups, 1.8, p.13; Theorem 1.9, p.13–14; 9 Cosets of parabolic subgroups, 9.2, p.39"
     checked: original
-    note: "(2)가 출처의 정리이고 증명의 뼈대도 출처의 것이다. 첫 글자를 번갈아 붙인 낱말의 열을 만들고, 이어지지 않는다고 하면 두 생성원만 쓴 낱말에 이른다. 출처는 콕세터 군에서 진술하고, 이 항목은 증명이 교환 조건만 쓴다는 것을 드러내려고 교환 조건을 만족하는 생성열에서 진술한다. 귀납의 짜임도 하나의 주장으로 모아 다시 적었다."
+    note: "(2)가 출처의 정리이고 증명의 뼈대도 출처의 것이다. 첫 글자를 번갈아 붙인 낱말의 열을 만들고, 이어지지 않는다고 하면 두 생성원만 쓴 낱말에 이른다. 출처는 콕세터 군에서 진술하고, 이 항목은 증명이 교환 조건만 쓴다는 것을 드러내려고 교환 조건을 만족하는 생성열에서 진술한다. 귀납의 짜임도 하나의 주장으로 모아 다시 적었다. 글자의 집합이 가장 짧은 표현을 고르는 것과 상관없다는 (4)는 9.2 에 있고, 출처도 이 정리에서 얻는다."
   - ref: geck-malle-reflection-groups
-    loc: "2.2. Theorem, p.11"
+    loc: "2.2. Theorem, p.11; 2.8, p.14"
     checked: original
-    note: "(3)의 모노이드 꼴의 첫 문장과 (4)의 글자의 집합이 출처의 정리와 예 (1)에 해당한다. 출처는 증명을 다른 책으로 미룬다."
+    note: "(3)의 모노이드 꼴의 첫 문장과 (4)의 글자의 집합이 출처의 정리와 예 (1)에 해당한다. 출처는 증명 없이 문헌을 가리킨다. 예시 '부분집합의 모노이드'의 모노이드는 예 (1)의 것이다. 길이가 더해지는 두 원소의 곱에서 값이 곱해진다는 (3)의 마지막 문장은 2.8 에서 쓰인다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.6절, Tits' Lemma, p.31"
+    checked: original
+    note: "가장 짧은 낱말들이 땋임 바꾸기로 이어진다는 (2)를 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 교환 조건과 마쓰모토 정리의 증명, 예의 낱말 계산을 다시 따지고 설명 글의 거짓 문장을 고쳤다."
 updated: 2026-12-29

@@ -11,13 +11,21 @@ requires: [set, function, mathematical-induction, divisibility, real-number-arit
 proof: full
 sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
-    loc: "1 Coxeter groups, Proposition 1.3, p.11; 1.11, p.15"
+    loc: "1 Coxeter groups, 1.1, p.11; Proposition 1.3, p.11; 1.11, p.15"
     checked: original
-    note: "출처는 Proposition 1.3 에서 단순근 위의 값으로 반사를 정하고 표현이 있다는 것과 두 생성원의 곱의 위수를 증명하며, 쌍선형 형식과 표현이 그것을 지킨다는 것은 1.11 에서 따로 적는다. 이 항목은 형식을 먼저 두고 반사를 그 형식으로 정한다. 두 식은 같은 사상을 준다. 출처는 두 반사의 곱을 두 단순근이 생성하는 평면에 제한한 사상의 특성다항식으로 위수를 구하고, 나머지 방향은 몫공간에서 본다. 이 항목은 사인의 비를 계수로 하는 벡터의 열을 두 반사로 옮겨 위수를 구하고, 나머지 방향은 형식에 관해 수직인 벡터로 다룬다. 성분이 무한일 때의 식은 출처의 논법을 단순근에서 셈한 것이다."
+    note: "출처는 Proposition 1.3 에서 단순근 위의 값으로 반사를 정하고 표현이 있다는 것과 두 생성원의 곱의 위수를 증명하며, 쌍선형 형식과 표현이 그것을 지킨다는 것은 1.11 에서 따로 적는다. 이 항목은 형식을 먼저 두고 반사를 그 형식으로 정한다. 두 식은 같은 사상을 준다. 출처는 두 반사의 곱을 두 단순근이 생성하는 평면에 제한한 사상의 특성다항식으로 위수를 구하고, 나머지 방향은 몫공간에서 본다. 이 항목은 사인의 비를 계수로 하는 벡터의 열을 두 반사로 옮겨 위수를 구하고, 나머지 방향은 형식에 관해 수직인 벡터로 다룬다. 성분이 무한일 때의 식은 출처의 논법을 단순근에서 셈한 것이다. 콕세터 행렬이 군과 생성원으로 정해진다는 (6)은 1.1 에 적혀 있고 출처도 Proposition 1.3 의 위수에서 얻는다."
   - ref: geck-malle-reflection-groups
     loc: "2.3, p.11–12; 2.4. Theorem, p.12"
     checked: original
     note: "출처는 더 일반적인 카르탕 행렬로 같은 작용을 정한다. 출처의 표준 카르탕 행렬의 성분은 이 항목의 형식의 값의 두 배이다."
+  - ref: singla-finite-coxeter-groups
+    loc: "1.3절, 식 (1.1)과 그 앞뒤, p.5–6"
+    checked: original
+    note: "유한 콕세터 군에서 같은 식으로 형식과 반사를 정한다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.1 Coxeter Systems, p.13, p.15"
+    checked: original
+    note: "형식과 반사의 식이 이 항목과 같고, 성분이 무한이면 값을 −1 로 둔다. 두 생성원의 곱의 위수가 행렬의 성분과 꼭 같다는 것(p.13)과 표현이 형식을 지킨다는 것(p.15)을 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 기하 표현과 충실성의 증명을 줄마다 다시 따지고 작은 군에서 부호와 길이를 셈해 맞췄다."
 updated: 2026-12-29

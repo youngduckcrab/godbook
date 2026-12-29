@@ -13,11 +13,19 @@ sources:
   - ref: singla-finite-coxeter-groups
     loc: "1.3 Relation between finite reflection groups and finite Coxeter groups, Theorem 1.20, p.6"
     checked: original
-    note: "출처는 충실한 준동형이 하나 있다고 증명 없이 적는다. 증명은 이 사이트에서 쓴 것으로, 쌍곡 반사군에 쓴 '낱말의 길이와 반쪽들' 의 가정을 쌍대공간의 반쪽에서 확인한다. 출처는 바로 앞에서 형식이 비퇴화라고 적지만 모든 콕세터 행렬에서 그런 것은 아니므로(성분이 무한인 크기 2 의 행렬) 옮기지 않았고, 이 항목의 증명도 비퇴화를 쓰지 않는다."
+    note: "출처는 충실한 준동형이 하나 있다고 증명 없이 적는다. 이 항목의 증명은 쌍곡 반사군에 쓴 '낱말의 길이와 반쪽들' 의 가정을 쌍대공간의 반쪽에서 확인한다. 출처의 이 절은 유한 콕세터 군을 다루며 형식이 비퇴화라고 적는다. 이 항목은 군이 무한한 경우도 다루고, 성분이 무한인 크기 2 의 행렬에서는 형식이 퇴화하므로 증명에 비퇴화를 쓰지 않는다."
   - ref: armstrong-noncrossing-partitions-coxeter
     loc: "2.1 Coxeter Systems, p.15"
     checked: original
     note: "출처는 군이 유한하지 않아도 기하 표현이 충실하다고 적고 증명은 다른 책으로 미룬다."
+  - ref: lusztig-hecke-algebras-unequal-parameters
+    loc: "1 Coxeter groups, Corollary 1.4, p.11–12"
+    checked: original
+    note: "두 생성원만 쓴 원소의 길이를 군 전체의 생성원에 관한 길이로 적는다. (4)가 이것이고, 출처는 증명을 따로 적지 않는다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.4. Theorem, p.12"
+    checked: original
+    note: "카르탕 행렬로 정한 반사들이 생성하는 군이 콕세터 계를 이룬다는 정리이고, (1)의 충실성에 해당한다. 증명은 다른 책을 가리킨다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 기하 표현과 충실성의 증명을 줄마다 다시 따지고 작은 군에서 부호와 길이를 셈해 맞췄다."
 updated: 2026-12-29

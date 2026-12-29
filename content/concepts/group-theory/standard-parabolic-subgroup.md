@@ -11,11 +11,11 @@ requires: [coxeter-matrix-and-coxeter-group, coxeter-system, geometric-form-of-a
 proof: full
 sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
-    loc: "9.2–9.4, Proposition 9.5, 9.6, p.39–40"
+    loc: "9 Cosets of parabolic subgroups, 9.2–9.4, Proposition 9.5, 9.6, p.39–40"
     checked: original
     note: "(1)은 Proposition 9.5, (2)는 9.3 과 9.6 이다. 출처는 가장 짧은 표현을 골라 거꾸로 가는 준동형을 만들고, 이 항목은 기하 표현이 충실하다는 것으로 단사임을 보인다. (2)의 증명은 출처와 같은 길이다."
   - ref: armstrong-noncrossing-partitions-coxeter
-    loc: "Definition 2.6.3 과 그 다음 문단, p.30–31"
+    loc: "2.6절, Definition 2.6.3 과 그 다음 문단, p.30–31"
     checked: original
     note: "표준 매개 부분군과 매개 부분군의 정의가 같다. 출처는 유한 콕세터 계에서 정의한다. (4)의 기하 표현을 부분공간으로 제한한다는 말은 출처에 증명 없이 적혀 있다."
 status: reviewed

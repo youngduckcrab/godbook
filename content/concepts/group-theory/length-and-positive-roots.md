@@ -13,11 +13,15 @@ sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
     loc: "1 Coxeter groups, 1.1, p.11; Lemma 1.2, p.11"
     checked: original
-    note: "길이와 가장 짧은 표현의 정의, (1)의 부호와 (1)의 (iii)은 출처와 같고, 길이가 1 만큼 바뀐다는 증명도 출처처럼 부호로 한다. (3)과 (4)는 이 사이트의 근의 정의에 맞추어 귀납법으로 증명을 적었다."
+    note: "길이와 가장 짧은 표현의 정의, (1)의 부호와 (1)의 (iii)은 출처와 같고, 길이가 1 만큼 바뀐다는 증명도 출처처럼 부호로 한다. (3)과 (4)의 증명은 이 항목의 근의 정의에 맞춘 귀납법이다."
   - ref: mathlib4-coxeter-groups
-    loc: "CoxeterSystem.length_mul_simple, Mathlib/GroupTheory/Coxeter/Length.lean:178"
+    loc: "CoxeterSystem.length_eq_zero_iff, Mathlib/GroupTheory/Coxeter/Length.lean:95; CoxeterSystem.length_inv, Mathlib/GroupTheory/Coxeter/Length.lean:105; CoxeterSystem.length_mul_le, Mathlib/GroupTheory/Coxeter/Length.lean:114; CoxeterSystem.length_eq_one_iff, Mathlib/GroupTheory/Coxeter/Length.lean:159; CoxeterSystem.length_mul_simple, Mathlib/GroupTheory/Coxeter/Length.lean:178; CoxeterSystem.length_simple_mul, Mathlib/GroupTheory/Coxeter/Length.lean:185; CoxeterSystem.IsReduced.take, Mathlib/GroupTheory/Coxeter/Length.lean:212; CoxeterSystem.IsReduced.drop, Mathlib/GroupTheory/Coxeter/Length.lean:216"
     checked: original
-    note: "(1)의 (iii)의 오른쪽에 곱하는 경우에 해당한다."
+    note: "(1)의 길이에 관한 사실들에 해당한다. length_mul_simple 과 length_simple_mul 이 (1)의 (iii)의 오른쪽과 왼쪽에 곱하는 경우이다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.12. Proposition, p.16; 2.15, (b), p.19"
+    checked: original
+    note: "유한 콕세터 계에서, 생성원을 곱할 때 길이가 늘고 주는 것을 근의 부호로 읽는다는 것과 길이가 음근이 되는 양근의 개수라는 것을 증명 없이 적는다. (2)와 (3)이 이것이다. 2.15 는 군이 무한할 수 있는 경우에 (2)의 왼쪽에 곱하는 꼴을 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 교환 조건과 마쓰모토 정리의 증명, 예의 낱말 계산을 다시 따지고 설명 글의 거짓 문장을 고쳤다."
 updated: 2026-12-29

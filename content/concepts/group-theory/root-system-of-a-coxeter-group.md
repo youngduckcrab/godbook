@@ -11,9 +11,13 @@ requires: [set, set-operations, cartesian-product, function, inverse-function, i
 proof: full
 sources:
   - ref: armstrong-noncrossing-partitions-coxeter
-    loc: "2.2 Root Systems, Lemma 2.2.1, p.16; Theorem 2.2.2, p.18"
+    loc: "2.2 Root Systems, Lemma 2.2.1, p.16–17; Theorem 2.2.2, p.18"
     checked: original
-    note: "출처는 유한 콕세터 계에서 근의 집합을 같은 식으로 정하고, 근의 반사가 생성원의 켤레라는 것(Lemma 2.2.1)을 증명하며, 단순근이 단순계라는 것(Theorem 2.2.2)은 다른 책으로 미룬다. 이 항목은 군이 무한해도 되는 경우를 다루고, 부호가 섞이지 않는다는 것은 기하 표현의 충실성을 증명하며 얻은 것을 쓴다. (5)는 켤레의 값을 식으로 바로 셈한다. 출처는 근을 음의 것으로 보내고 근에 수직인 벡터를 고정한다는 것으로 보인다."
+    note: "출처는 유한 콕세터 계에서 근의 집합을 같은 식으로 정하고, 근의 반사가 생성원의 켤레라는 것(Lemma 2.2.1)을 증명하며, 단순근이 단순계라는 것(Theorem 2.2.2)은 다른 책으로 미룬다. 이 항목은 군이 무한해도 되는 경우를 다루고, 부호가 섞이지 않는다는 것은 기하 표현의 충실성을 증명하며 얻은 것을 쓴다. (5)는 켤레의 값을 식으로 바로 셈한다. 출처는 근을 음의 것으로 보내고 근에 수직인 벡터를 고정한다는 것으로 보인다. 근이 모두 단위벡터라는 것도 적혀 있다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.11. Root systems, p.16; 2.15, (b), p.19"
+    checked: original
+    note: "2.11 은 유한 콕세터 계에서 같은 식으로 근계를 정하고 단순근이 단순계라고 적으며 다른 책을 가리킨다. 2.15 는 군이 무한할 수 있는 경우에도 근을 같은 식으로 정하고, 군이 유한한 것과 근이 유한 개인 것이 같다고 적는다. 뒤의 것이 (4)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 기하 표현과 충실성의 증명을 줄마다 다시 따지고 작은 군에서 부호와 길이를 셈해 맞췄다."
 updated: 2026-12-29

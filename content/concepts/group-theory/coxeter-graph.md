@@ -13,19 +13,19 @@ sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
     loc: "1.1절 p.10, 1.11절 첫 문단 p.15"
     checked: original
-    note: "생성원을 꼭짓점으로 하고 위수가 2보다 큰 둘을 변으로 잇는다. 이 그래프가 연결되어 있을 때 콕세터 군이 irreducible 이라 한다."
+    note: "생성원을 꼭짓점으로 하고 위수가 2보다 큰 둘을 변으로 잇는다. 이 그래프가 연결되어 있을 때 콕세터 군이 irreducible 이라 한다. 출처는 1.1 에서 위수가 2, 3, 4, 6, ∞ 뿐인 경우의 그래프를 표 대신 겹친 변으로 그린다."
   - ref: singla-finite-coxeter-groups
-    loc: "1.2절, Definition 1.15 p.4, Definition 1.16 과 Example 1.17, Example 1.18 p.5"
+    loc: "1.2절, Definition 1.15 p.4, Definition 1.16 과 Example 1.17, Example 1.18 p.5; 1.4절 p.6"
     checked: original
-    note: "변의 표는 위수가 4 이상일 때만 적는다. 이 항목은 3도 표로 세되 그림에는 적지 않는다."
+    note: "변의 표는 위수가 4 이상일 때만 적는다. 이 항목은 3도 표로 세되 그림에는 적지 않는다. 그래프가 연결되어 있을 때 irreducible 이라 한다는 것은 1.4절에 있다."
   - ref: armstrong-noncrossing-partitions-coxeter
-    loc: "2.1절, 콕세터 도형의 문단과 그 앞뒤 p.13–14"
+    loc: "2.1절, 콕세터 도형의 문단과 그 앞뒤 p.13–14; 2.2.1절 p.19"
     checked: original
-    note: "두 생성원이 교환하는 것은 정확히 변이 없을 때라고 적는다. 반례 '군만 보고는 기약을 알 수 없다'의 군은 p.14 의 예와 같다."
+    note: "두 생성원이 교환하는 것은 정확히 변이 없을 때라고 적는다. 반례 '군만 보고는 기약을 알 수 없다'의 군은 p.14 의 예와 같다. 예시 '화살표를 버리면 같아지는 두 도형'처럼 B_n 과 C_n 의 두 근계가 같은 콕세터 군을 준다는 것은 p.19 에 있다."
   - ref: geck-malle-reflection-groups
-    loc: "2.5절 p.12"
+    loc: "2.1 p.10, 2.5절 p.12, 2.10 p.14–15"
     checked: original
-    note: "콕세터 행렬이 decomposable 이라는 것을 (3)의 (ii)의 부정으로 정의한다."
+    note: "콕세터 행렬이 decomposable 이라는 것을 (3)의 (ii)의 부정으로 정의한다. 2.10 은 딘킨 도형을 콕세터 그래프에 화살표를 더한 것으로 설명하고, (4)는 거꾸로 딘킨 도형에서 화살표를 버린다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 모양마다의 부등식과 분류의 빠진 경우를 다시 따졌다."
 updated: 2026-12-29

@@ -11,7 +11,7 @@ requires: [standard-parabolic-subgroup, length-and-positive-roots, root-system-o
 proof: full
 sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
-    loc: "Lemma 9.7 과 그 다음 문단, p.40"
+    loc: "9 Cosets of parabolic subgroups, Lemma 9.7 과 그 다음 문단, p.40"
     checked: original
     note: "출처의 Lemma 9.7 은 잉여류 W_I a 에서 (2)와 (3)에 해당하는 것을 말하고, 가장 짧은 표현을 이어 붙인 낱말에서 글자를 지워 증명한다. 이 항목은 왼쪽 잉여류 wW_I 를 쓰고 근의 부호로 증명한다. 가장 짧은 대표의 집합의 기호 W^I 는 출처와 같다."
 status: reviewed

@@ -11,9 +11,13 @@ requires: [standard-parabolic-subgroup, minimal-coset-representatives, length-an
 proof: full
 sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
-    loc: "Lemma 9.8, p.40–41; 11.1, 11.2, p.50"
+    loc: "9 Cosets of parabolic subgroups, Lemma 9.8, p.40–41; 11.1, 11.2, p.50"
     checked: original
-    note: "(5)가 Lemma 9.8 의 (a)와 11.1, (3)과 (4)의 켤레에 관한 부분이 11.2 이다. 출처는 가장 긴 표현의 글자를 바꾸어 증명하고, 유한하다는 것은 브루하트 순서로 보인다. 이 항목은 뒤집히는 양근을 세어 증명한다."
+    note: "(5)가 Lemma 9.8 의 (a)와 11.1, (3)과 (4)의 켤레에 관한 부분이 11.2 이다. 출처는 가장 긴 표현의 글자를 바꾸어 증명하고, 유한하다는 것은 브루하트 순서로 보인다. 이 항목은 뒤집히는 양근을 세어 증명한다. 가장 긴 원소가 자기 자신의 역원이라는 것도 11.2 에 있다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.3절, p.20; Example 2.3.3, p.21"
+    checked: original
+    note: "유한 콕세터 군에 길이의 순서에서 가장 큰 원소가 하나 있다고 적는다. Example 2.3.3 의 S_4 는 예시 '순서를 뒤집는 치환'의 n = 4 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 경계의 경우를 다시 따졌다. 자기 검토에서 계수가 2 인 근계만의 진술을 아무 계수에 인용한 곳, 출처의 절 번호, 근거 없이 쓴 판정법을 고쳤다."
 updated: 2026-12-29

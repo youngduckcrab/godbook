@@ -11,13 +11,17 @@ requires: [set, well-ordering-principle, mathematical-induction, even-and-odd, g
 proof: full
 sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
-    loc: "1 Coxeter groups, Proposition 1.7, p.13; Proposition 1.10, p.15"
+    loc: "1 Coxeter groups, Proposition 1.7, p.13; Proposition 1.10, p.15; 9 Cosets of parabolic subgroups, Lemma 9.1, p.39"
     checked: original
-    note: "(1)의 왼쪽에 곱하는 경우가 출처의 Proposition 1.7 이고 출처는 가장 짧은 표현만 다룬다. (5)는 Proposition 1.10 이다. 출처는 1.7 을 써서 (5)를 보이고, 이 항목은 음근이 되는 양근이 하나뿐이라는 것으로 보인다."
+    note: "(1)의 왼쪽에 곱하는 경우가 출처의 Proposition 1.7 이고 출처는 가장 짧은 표현만 다룬다. (5)는 Proposition 1.10 이다. 출처는 1.7 을 써서 (5)를 보이고, 이 항목은 음근이 되는 양근이 하나뿐이라는 것으로 보인다. 낱말에서 글자를 지워 가장 짧은 낱말을 얻는다는 것은 Lemma 9.1 에 있다."
   - ref: armstrong-noncrossing-partitions-coxeter
     loc: "2.3 Reduced Words and Weak Order, Exchange Property, Deletion Property, p.19"
     checked: original
-    note: "두 조건의 이름과 진술만 견주었다. 출처는 증명을 다른 책으로 미룬다."
+    note: "출처는 두 조건을 Exchange Property 와 Deletion Property 라는 이름으로 진술하고, 증명은 다른 책으로 미룬다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.2. Theorem 뒤의 문단, p.11"
+    checked: original
+    note: "출처는 교환 조건을 Exchange Condition 이라 부르며 정리의 귀결로 적는다. 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 교환 조건과 마쓰모토 정리의 증명, 예의 낱말 계산을 다시 따지고 설명 글의 거짓 문장을 고쳤다."
 updated: 2026-12-29

@@ -11,13 +11,13 @@ requires: [angles-between-simple-roots, simple-reflections-generate-a-reflection
 proof: full
 sources:
   - ref: armstrong-noncrossing-partitions-coxeter
-    loc: "2.2절, Figure 2.2 와 그것을 설명하는 문단 p.17, 2.2.1절 마지막 부분 p.18–19"
+    loc: "2.2절, Figure 2.2 와 그것을 설명하는 문단 p.17, 2.2.1절 p.18–19"
     checked: original
-    note: "출처는 m = 5 인 Φ(I_2(5))의 양근과 단순계 {α, β}를 그림으로 보이고, 이것을 결정학적으로 만들 수 없다고 적는다. (4)는 이것을 모든 m 에서 말한 것이다."
+    note: "출처는 m = 5 인 Φ(I_2(5))의 양근과 단순계 {α, β}를 그림으로 보이고, 이것을 결정학적으로 만들 수 없다고 적는다. 바일 군이면 m 이 2, 3, 4, 6 가운데 하나여야 한다는 것과 근의 길이를 바꾸어 정수 조건을 맞춘다는 것도 적는다. (4)는 계수가 2 인 경우에 이 두 가지를 증명한 것이다."
   - ref: singla-finite-coxeter-groups
-    loc: "1.1절, Example 1.3 p.3 과 Example 1.10 p.4"
+    loc: "1.1절, Example 1.3 p.3 과 Example 1.10 p.4; 1.4절, 첫 문단 p.6"
     checked: original
-    note: "Example 1.3 은 정 n 각형의 대칭군이 평면의 두 반사로 생성된 유한 반사군이라고 적는다. Example 1.10 은 m = 4 인 경우에 길이를 바꾼 것이다."
+    note: "Example 1.3 은 정 n 각형의 대칭군이 평면의 두 반사로 생성된 유한 반사군이라고 적는다. Example 1.10 은 m = 4 인 경우에 길이를 바꾼 것이고, 예시 '길이가 두 가지인 근계'가 이 집합이다. 1.4절은 생성원이 둘인 유한 콕세터 군이 m = 2 이면 원소가 둘인 군 두 개의 직곱이고 m 이 3 이상이면 이면체군이라고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 계산과 출처 위치를 다시 확인하고 빠진 단계를 보완했다."
 updated: 2026-12-29

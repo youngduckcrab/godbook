@@ -11,9 +11,17 @@ requires: [reflection-root-system, finite-reflection-group, simple-system-of-a-r
 proof: full
 sources:
   - ref: singla-finite-coxeter-groups
-    loc: "1.3절, Theorem 1.19 (2) p.5"
+    loc: "1.3절, Theorem 1.19 (2)와 그 뒤의 문단 p.5; 1.4절, Theorem 1.21 뒤의 문장 p.6"
     checked: original
-    note: "출처는 유한 반사군이 단순근의 반사들과 두 개씩의 곱의 위수에 관한 관계식으로 주어진다는 것을 증명 없이 적는다. 이 항목의 (2)는 그 위수가 단순근의 내적을 정한다는 것이고, 증명은 평면의 회전으로 직접 한다."
+    note: "출처는 유한 반사군이 단순근의 반사들과 두 개씩의 곱의 위수에 관한 관계식으로 주어진다는 것을 증명 없이 적는다. 이 항목의 (2)는 그 위수가 단순근의 내적을 정한다는 것이고, 증명은 평면의 회전으로 직접 한다. 성분이 −cos(π/m)인 행렬이 단순근에 관한 내적의 행렬이라는 것은 Theorem 1.21 뒤에 적혀 있고, (2)의 식이 이것이다. 예시 '좌표를 뒤섞는 군'의 단순근은 p.5 의 대칭군의 예와 같다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.1절, p.14–15; 2.2절, Figure 2.2 p.17"
+    checked: original
+    note: "출처는 위수 m 이 두 거울 사이의 각을 정하고 그 각이 π/m 이라고 적는다. 예시 '정오각형의 거울'은 Figure 2.2 의 단순계와 같은 m = 5 의 경우이다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.11. Root systems, p.16"
+    checked: original
+    note: "두 단순근의 반사의 곱이 각 2π/m 의 회전이고, 내적의 제곱을 두 노름의 제곱으로 나눈 값이 cos²(π/m)이라고 증명 없이 적는다. (2)는 부호까지 정한 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 계산과 출처 위치를 다시 확인하고 빠진 단계를 보완했다."
 updated: 2026-12-29

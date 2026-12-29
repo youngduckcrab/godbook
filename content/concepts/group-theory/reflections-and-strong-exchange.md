@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "반사의 집합 T 의 정의가 같다. 출처는 부호와 반사의 순서쌍의 집합 위에 군을 작용시켜, 가장 짧은 표현이 주는 반사들이 서로 다르고 표현을 고르는 것과 상관없다는 것을 보인다. 이 항목은 근을 이미 갖고 있으므로 그 작용 대신 양근이 음근으로 바뀌는 자리를 찾는다. (4)의 앞부분에서 두 글자가 지워진다는 계산은 출처의 1.6 (a) 의 증명과 같은 종류이다."
   - ref: armstrong-noncrossing-partitions-coxeter
-    loc: "2.2 Root Systems, Lemma 2.2.1, p.16"
+    loc: "2.2 Root Systems, Lemma 2.2.1, p.16; 2.4절, Definition 2.4.1, p.22"
     checked: original
-    note: "근의 반사가 생성원의 켤레라는 것만 해당한다."
+    note: "근의 반사가 생성원의 켤레라는 것이 Lemma 2.2.1 이고, 생성원의 켤레 전체를 T 로 쓰고 반사라 부르는 것이 Definition 2.4.1 이다."
+  - ref: mathlib4-coxeter-groups
+    loc: "CoxeterSystem.IsReflection, Mathlib/GroupTheory/Coxeter/Inversion.lean:66; CoxeterSystem.IsReflection.pow_two, Mathlib/GroupTheory/Coxeter/Inversion.lean:76; CoxeterSystem.IsReflection.odd_length, Mathlib/GroupTheory/Coxeter/Inversion.lean:90; CoxeterSystem.IsReflection.conj, Mathlib/GroupTheory/Coxeter/Inversion.lean:110; CoxeterSystem.wordProd_mul_getD_rightInvSeq, Mathlib/GroupTheory/Coxeter/Inversion.lean:349; CoxeterSystem.IsReduced.nodup_rightInvSeq, Mathlib/GroupTheory/Coxeter/Inversion.lean:416; CoxeterSystem.IsReduced.nodup_leftInvSeq, Mathlib/GroupTheory/Coxeter/Inversion.lean:445"
+    checked: original
+    note: "반사의 정의가 같다. 낱말이 주는 반사를 곱하면 글자 하나가 지워진다는 것과, 가장 짧은 낱말이 주는 반사들이 서로 다르다는 것을 증명한다. 확인 질문 '반사의 길이는 언제나 홀수인가?'의 답은 IsReflection.odd_length 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 교환 조건과 마쓰모토 정리의 증명, 예의 낱말 계산을 다시 따지고 설명 글의 거짓 문장을 고쳤다."
 updated: 2026-12-29
