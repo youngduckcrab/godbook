@@ -6,8 +6,7 @@ level: undergrad
 order: 68
 track: 대수
 requires: [language-of-math, number-theory-intro, linear-algebra, linear-algebra-2, linear-algebra-3, analysis-intro, riemann-integral, series-and-power-series, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, field-theory-2, groebner-bases, number-theory-2, number-theory-3, combinatorics-and-graphs, representation-theory-of-finite-groups, ramsey-and-probabilistic-method, complex-numbers, complex-linear-algebra, lebesgue-integration, topology-intro, multivariable-analysis, multivariable-analysis-2, number-fields, analytic-number-theory-intro, spectral-graph-theory, dirichlet-theorem]
-status: in-progress
-planned_units: []
+status: complete
 ---
 
 정수 열 개로 된 집합 $A$에서 두 원소를 골라(같은 것을 두 번 골라도 됩니다) 더한 수를 모두 모으면 몇 개가 될까요? 흩어진 수들이면 $55$개까지 나옵니다. $A = \{1, 2, \dots, 10\}$이면 $2$부터 $20$까지 $19$개뿐입니다. 더한 집합이 이렇게 작으면 $A$는 어떤 모양이어야 할까요? 이 강의는 이 물음을 정수와 여러 아벨군에서 다룹니다.
