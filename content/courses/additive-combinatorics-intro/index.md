@@ -5,11 +5,9 @@ summary: 아벨군의 유한 부분집합 둘을 더한 집합이 얼마나 작�
 level: undergrad
 order: 68
 track: 대수
-requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, field-theory-2, groebner-bases, number-theory-2, number-theory-3, combinatorics-and-graphs, representation-theory-of-finite-groups, ramsey-and-probabilistic-method]
+requires: [language-of-math, number-theory-intro, linear-algebra, linear-algebra-3, analysis-intro, riemann-integral, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, field-theory-2, groebner-bases, number-theory-2, number-theory-3, combinatorics-and-graphs, representation-theory-of-finite-groups, ramsey-and-probabilistic-method, complex-numbers, complex-linear-algebra, lebesgue-integration, dirichlet-theorem]
 status: in-progress
 planned_units:
-  - 에너지와 합곱 현상
-  - 유한 아벨군의 푸리에 해석
   - 세 항 등차수열
   - 프라이만 정리
 ---
