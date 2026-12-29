@@ -7,7 +7,7 @@ field: statistics
 msc: ["62F10", "62F12"]
 level: undergrad
 summary: 모수에 따라 정해지는 수를 자료로 어림하는 통계량을 추정량이라 하고, 그 편향과 평균제곱오차와 일치성을 정한다. 평균제곱오차가 분산과 편향의 제곱의 합임을 보이고, 불편추정량에 상수를 곱해 평균제곱오차를 가장 작게 하는 상수를 구한다. 표본평균과 표본분산이 불편추정량임을 이산형과 연속형에서 함께 증명하고, 불편추정량이 없는 양의 예를 든다.
-requires: [statistical-model, expectation, variance, linearity-of-expectation, markov-inequality-for-random-variables, convergence-in-probability, sample-variance, variance-of-a-sum, independent-random-variables, integral-on-an-open-set, probability-density-on-an-open-set, expectation-with-respect-to-a-density, independence-and-samples-with-densities, expectation-from-distribution, binomial-distribution, extended-nonnegative-reals, gamma-function, gamma-functional-equation, change-of-variables-on-open-sets]
+requires: [statistical-model, expectation, variance, linearity-of-expectation, markov-inequality-for-random-variables, convergence-in-probability, sample-variance, variance-of-a-sum, independent-random-variables, integral-on-an-open-set, probability-density-on-an-open-set, expectation-with-respect-to-a-density, independence-and-samples-with-densities, normal-sample-theorem, expectation-from-distribution, binomial-distribution, extended-nonnegative-reals, gamma-function, gamma-functional-equation, change-of-variables-on-open-sets]
 proof: full
 sources:
   - ref: guney-theory-of-statistics
@@ -237,6 +237,14 @@ $$
 마지막 등호는 [[gamma-functional-equation|감마함수의 점화식과 계승]]의 (2)입니다. $m = 0$이면 $p_\lambda$가 밀도라는 것이고, $m = 1, 2$에서 평균은 $1/\lambda$, 분산은 $2/\lambda^2 - 1/\lambda^2 = 1/\lambda^2$입니다.
 
 $u(\lambda) = 1/\lambda$라 하면 표본평균 $\overline{X}_n$은 불편추정량이고 분산은 $u(\lambda)^2/n$입니다. (2)의 (ii)에서 $r = 1/n$이므로 $\tfrac{n}{n+1}\overline{X}_n$은 모든 $\lambda$에서 $\overline{X}_n$의 어떤 상수배보다도 평균제곱오차가 크지 않습니다. 그 값은 $u(\lambda)^2/(n + 1)$이고 $\overline{X}_n$의 값 $u(\lambda)^2/n$보다 작습니다. $n = 1$이면 관측값을 반으로 줄이는 것이 낫습니다.
+:::
+
+:::example[정규표본의 분산을 추정할 때 나누는 수]
+$n \ge 2$이고 정규밀도 $\varphi_{\mu,\sigma^2}$에서 크기 $n$인 표본을 뽑는다고 합시다. 모수는 $\mu \in \mathbb{R}$과 $\sigma > 0$의 짝이고 $u = \sigma^2$입니다. $h(x) = x$일 때 (3)의 $V_n$은 $u$의 불편추정량이고, [[normal-sample-theorem|정규표본의 표본평균과 표본분산]]의 (5)의 (i)에 의해 분산은 $2\sigma^4/(n-1)$입니다. 따라서 (2)의 (ii)를 $r = 2/(n-1)$로 쓸 수 있습니다. $1/(1 + r) = (n-1)/(n+1)$이므로
+$$
+\frac{n-1}{n+1}V_n = \frac{1}{n+1}\sum_{i=1}^{n} (X_i - \overline{X}_n)^2
+$$
+이 모든 $\mu$, $\sigma$에서 $V_n$의 상수배 가운데 평균제곱오차가 가장 작고, 그 값은 $2\sigma^4/(n+1)$입니다. $n - 1$로 나눈 $V_n$의 평균제곱오차는 $2\sigma^4/(n-1)$이고, $n$으로 나누면 (2)의 (i)에 $c = (n-1)/n$을 넣어 $(2n-1)\sigma^4/n^2$입니다. $n = 2$이면 세 값은 차례로 $\tfrac{2}{3}\sigma^4$, $2\sigma^4$, $\tfrac{3}{4}\sigma^4$입니다.
 :::
 
 :::example[동전 던지기의 표본분산]
