@@ -10,13 +10,13 @@ summary: 유한차원 복소 리 대수 위의 불변인 대칭 쌍선형 범함
 requires: [complex-field, characteristic-of-a-ring, vector-space-over-a-field, span-and-independence-over-a-field, basis-over-a-field, basis-extension-over-a-field, subspace-sum-over-a-field, linear-maps-over-a-field, rank-nullity-over-a-field, matrix-over-a-ring, matrices-and-linear-maps-over-a-field, matrix-in-bases-over-a-field, trace-over-a-field, trace-of-linear-map-over-a-field, trace-on-subspace-and-quotient, invariant-subspace-over-a-field, internal-direct-sum-of-submodules, dual-space, bilinear-map-over-a-field, quadratic-form-over-a-field, nondegenerate-quadratic-form, lie-algebra, representation-of-a-lie-algebra, homomorphism-theorems-for-lie-algebras, direct-sum-of-lie-algebras, orthogonal-complement]
 sources:
   - ref: etingof-lie-groups
-    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.2 Invariant inner products, Example 16.11, Proposition 16.12, Exercise 16.13, p.84; 16.3 The Killing form and the Cartan criteria, Definition 16.17, p.85"
+    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.2 Invariant inner products 의 첫 문단, Example 16.11, Proposition 16.12, Exercise 16.13, Example 16.15, p.84; 16.3 The Killing form and the Cartan criteria, Definition 16.17, p.85; 17절의 17.3, Theorem 17.4 의 증명, p.88"
     checked: original
-    note: "출처 Example 16.11 이 표현에서 만든 형식과 (2)이고, Proposition 16.12 가 (3)의 첫 문장이며 그 증명은 Exercise 16.13 으로 남겨져 있다. Definition 16.17 이 킬링 형식의 정의이다. (4)의 둘째 등식은 출처 Theorem 17.4 의 증명(p.88)이 괄호 안에서 쓰는 사실이다."
+    note: "출처 Example 16.11 이 표현에서 만든 형식과 (2)이고, Proposition 16.12 가 (3)의 첫 문장이며 그 증명은 Exercise 16.13 으로 남겨져 있다. Definition 16.17 이 킬링 형식의 정의이다. (4)의 둘째 등식은 출처 Theorem 17.4 의 증명(p.88)이 괄호 안에서 쓰는 사실이다. 불변의 정의는 16.2 의 첫 문단에 있다. 예 '$\\mathfrak{sl}_n(\\mathbb{C})$의 킬링 형식은 비퇴화이다' 와 가까운 것으로 Example 16.15 가 gl_n 의 표준 표현의 대각합 형식이 비퇴화임을 행렬 단위로 보인다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Definition 1.3.10, p.18, Lemma 1.3.11 과 그 증명, p.19, Exercise 1.3.13, p.20"
+    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Definition 1.3.10, p.18, Lemma 1.3.11 과 그 증명, p.19, Example 1.3.12, Exercise 1.3.13, p.20"
     checked: original
-    note: "Lemma 1.3.11 의 (a)와 (b)가 킬링 형식에 대한 (2)와 (3)이고, (c)의 증명 안에 (5)가 있다. Exercise 1.3.13 이 (4)의 둘째 등식을 묻고, 기저를 늘려 행렬을 보라는 도움말을 준다. 이 항목은 몫공간의 대각합으로 증명한다."
+    note: "Lemma 1.3.11 의 (a)와 (b)가 킬링 형식에 대한 (2)와 (3)이고, (c)의 증명 안에 (5)가 있다. Exercise 1.3.13 이 (4)의 둘째 등식을 묻고, 기저를 늘려 행렬을 보라는 도움말을 준다. 이 항목은 몫공간의 대각합으로 증명한다. Example 1.3.12 의 (a)가 (5)의 마지막 문장이고, (b)는 예 '$\\mathfrak{sl}_2(\\mathbb{C})$의 킬링 형식' 의 값을 딸림 표현의 행렬로 구한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

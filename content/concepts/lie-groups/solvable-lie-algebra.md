@@ -10,13 +10,13 @@ summary: 리 대수 L 에서 자신과의 괄호를 되풀이해 얻는 아이�
 requires: [field, span-and-independence-over-a-field, dimension-over-a-field, recursion-theorem, solvable-group, matrix-over-a-ring, lie-algebra, representation-of-a-lie-algebra, ideals-and-centralizers-in-a-lie-algebra, quotient-lie-algebra, homomorphism-theorems-for-lie-algebras, simple-lie-algebra, well-ordering-principle]
 sources:
   - ref: etingof-lie-groups
-    loc: "15절 Solvable and nilpotent Lie algebras, theorems of Lie and Engel, 15.2 Solvable Lie algebras, Definition 15.8, Proposition 15.9, p.77, Proposition 15.10, Exercise 15.11, p.78"
+    loc: "15절 Solvable and nilpotent Lie algebras, theorems of Lie and Engel, 15.2 Solvable Lie algebras, Definition 15.8, Proposition 15.9, p.77, Proposition 15.10, Exercise 15.11, p.78; 15.1 의 Example 15.6, p.77; 15.3 의 Example 15.17, p.78"
     checked: original
-    note: "출처 Definition 15.8 은 도함수열이 {0} 에 이르는 리 대수를 가해라 하고, Proposition 15.9 가 (7)의 (가)와 (나)의 동치를, Proposition 15.10 이 가해 리 대수의 부분 리 대수와 몫이 가해라는 것과, 아이디얼과 몫이 가해이면 전체가 가해라는 것을 적는다. Proposition 15.10 의 증명은 Exercise 15.11 로 맡겨져 있어 이 항목은 증명을 적었다."
+    note: "출처 Definition 15.8 은 도함수열이 {0} 에 이르는 리 대수를 가해라 하고, Proposition 15.9 가 (7)의 (가)와 (나)의 동치를, Proposition 15.10 이 가해 리 대수의 부분 리 대수와 몫이 가해라는 것과, 아이디얼과 몫이 가해이면 전체가 가해라는 것을 적는다. Proposition 15.10 의 증명은 Exercise 15.11 로 맡겨져 있어 이 항목은 증명을 적었다. 반례 '첫 껍질이 벗겨져도 가해는 아닐 수 있다' 의 [L, L] 은 Example 15.6 의 n = 2 인 경우이고, 예 '두 겹으로는 모자란 경우' 의 리 대수는 Example 15.17 의 (i)의 n = 3 인 경우이다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Definition 1.3.1, p.15, Lemma 1.3.5, p.16–17, Corollary 1.3.6 의 증명, p.17–18, Lemma 1.3.9, p.18"
+    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Definition 1.3.1, p.15, Example 1.3.2, p.16, Lemma 1.3.5, p.16–17, Corollary 1.3.6 의 증명, p.17–18, Lemma 1.3.9, p.18; 1.5 Lie's Theorem, Lemma 1.5.9 의 증명, p.33"
     checked: original
-    note: "출처 Lemma 1.3.5 가 (3)과 (4)의 (i)을 증명한다. Corollary 1.3.6 의 증명이 (5)를 거치고, Lemma 1.3.9 가 아이디얼의 도함수열의 항이 전체의 아이디얼이라는 것((1)의 (iii))과 가해 아이디얼 안에서 가환 아이디얼을 찾는 것((6)의 (ii))을 다룬다."
+    note: "출처 Lemma 1.3.5 가 (3)과 (4)의 (i)을 증명한다. Corollary 1.3.6 의 증명이 (5)를 거치고, Lemma 1.3.9 가 아이디얼의 도함수열의 항이 전체의 아이디얼이라는 것((1)의 (iii))과 가해 아이디얼 안에서 가환 아이디얼을 찾는 것((6)의 (ii))을 다룬다. Example 1.3.2 의 (a)는 2차원 이하의 리 대수가 가해라는 (2)의 끝 문장이고, (b)의 n = 3 인 경우가 예 '두 겹으로는 모자란 경우' 의 리 대수이다. 반례 '가해인 부분 리 대수의 합은 가해가 아닐 수 있다' 의 M 은 Lemma 1.5.9 의 증명이 가해라고 적는 S 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

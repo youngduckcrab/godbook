@@ -10,13 +10,13 @@ summary: D[x, y] = [Dx, y] + [x, Dy] 인 선형사상을 리 대수의 미분이
 requires: [field, vector-space-over-a-field, span-and-independence-over-a-field, linear-maps-over-a-field, matrices-and-linear-maps-over-a-field, bilinear-map-over-a-field, invariant-subspace-over-a-field, eigenvalue-over-a-field, polynomial-of-linear-map-over-a-field, mathematical-induction, finite-sums-in-a-ring, laws-of-exponents, binomial-coefficient, matrix-over-a-ring, matrix-product-over-a-ring, first-isomorphism-theorem-for-modules, lie-algebra, representation-of-a-lie-algebra, ideals-and-centralizers-in-a-lie-algebra, quotient-lie-algebra]
 sources:
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.2 Matrix Lie algebras and derivations, Example 1.2.6, Definition 1.2.7, p.10, Exercise 1.2.8, p.11, Exercise 1.2.4, p.9; 1.1 Non-associative algebras, Lemma 1.1.5, p.4–5"
+    loc: "Chapter 1, 1.2 Matrix Lie algebras and derivations, Example 1.2.6, Definition 1.2.7, p.10, Exercise 1.2.8, p.11, Exercise 1.2.4, p.9; 1.1 Non-associative algebras, Lemma 1.1.5, p.4–5; 1.4 Representations of Lie algebras, Example 1.4.5, p.23; Chapter 2, 2.1 Weights and weight spaces, Proposition 2.1.7, p.48"
     checked: original
-    note: "출처 Definition 1.2.7 은 곱이 있는 임의의 대수에서 미분을 정의한다. 이 항목은 리 대수만 다룬다. Example 1.2.6 의 끝이 딸림 표현의 값이 미분이라는 (2)의 (i)이다. Exercise 1.2.8 의 (a)가 (1)의 (i)의 부분 리 대수라는 것, (b)가 (4)의 (ii)의 라이프니츠 규칙이고, 증명은 독자에게 맡긴다. Lemma 1.1.5 는 결합대수에서 a, b 를 뺀 꼴의 이항식을 주며 (4)의 (i)과 닮았지만 다른 등식이다. 예 '2차원 리 대수의 미분' 의 리 대수는 Exercise 1.2.4 에 있다."
+    note: "출처 Definition 1.2.7 은 곱이 있는 임의의 대수에서 미분을 정의한다. 이 항목은 리 대수만 다룬다. Example 1.2.6 의 끝이 딸림 표현의 값이 미분이라는 (2)의 (i)이다. Exercise 1.2.8 의 (a)가 (1)의 (i)의 부분 리 대수라는 것, (b)가 (4)의 (ii)의 라이프니츠 규칙이고, 증명은 독자에게 맡긴다. Lemma 1.1.5 는 결합대수에서 a, b 를 뺀 꼴의 이항식을 주며 (4)의 (i)과 닮았지만 다른 등식이다. 예 '2차원 리 대수의 미분' 의 리 대수는 Exercise 1.2.4 에 있다. 예 '가환 리 대수의 미분' 은 가환 리 대수 V 에서 Der(V) = gl(V) 라고 적는 Example 1.4.5 와 같은 내용이다. Proposition 2.1.7 의 첫 부분은 (4)의 (iii)의 마지막 문장을 가환 부분 리 대수의 무게 공간에 대하여 적은 것이다."
   - ref: etingof-lie-groups
-    loc: "19.1 Semisimple elements, Lemma 19.1 과 그 증명, p.93–94; 8.4 The Lie algebra of vector fields, Proposition 8.10, p.47; 17절의 Proposition 17.9 앞의 문단, p.88–89"
+    loc: "19절의 19.1 Semisimple elements, Lemma 19.1 과 그 증명, p.93–94; 8절의 8.1 The Jacobi identity, Proposition 8.1 의 증명, p.45, 8.4 The Lie algebra of vector fields, Proposition 8.10, p.47; 9절의 Example 9.7, p.50; 17절의 Proposition 17.9 앞의 문단, p.88–89; 48.1 Cohomology of Lie algebras with coefficients, Proposition 48.2 뒤의 3번, p.250"
     checked: original
-    note: "출처 Lemma 19.1 의 증명은 딸림 표현의 값 ad x 에서 (4)의 (i)과 (iii)의 계산을 하고, 이항 전개를 네 첨자의 합으로 묶어 얻는다. 이 항목은 임의의 미분에서 진술하고 n 에 대한 귀납법으로 증명한다. Proposition 8.10 은 임의의 대수의 두 미분의 괄호가 미분이라는 것이고, 그 계산이 (1)의 (i)의 계산이다. Proposition 17.9 앞의 문단이 (2)의 (ii), (iii)을 적는다."
+    note: "출처 Lemma 19.1 의 증명은 딸림 표현의 값 ad x 에서 (4)의 (i)과 (iii)의 계산을 하고, 이항 전개를 네 첨자의 합으로 묶어 얻는다. 이 항목은 임의의 미분에서 진술하고 n 에 대한 귀납법으로 증명한다. Proposition 8.10 은 임의의 대수의 두 미분의 괄호가 미분이라는 것이고, 그 계산이 (1)의 (i)의 계산이다. Proposition 17.9 앞의 문단이 (2)의 (ii), (iii)을 적는다. Example 9.7 은 임의의 유한차원 대수의 미분을 정의한다. Proposition 8.1 의 증명은 야코비 항등식이 (2)의 (i)과 동치라고 적는다. 48.1 의 3번은 미분 전체의 리 대수에서 내부 미분 전체가 아이디얼이라는 것을 다시 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

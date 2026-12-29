@@ -11,13 +11,13 @@ requires: [dimension-over-a-field, basis-over-a-field, determinant-over-a-commut
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.3 The Killing form and the Cartan criteria, Theorem 16.19, p.85; 17절 Proofs of the Cartan criteria, properties of semisimple Lie algebras, 17.2 Proof of the Cartan semisimplicity criterion, p.87"
+    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.3 The Killing form and the Cartan criteria, Theorem 16.19, p.85, 16.2 의 Proposition 16.14, Example 16.15, p.84; 17절 Proofs of the Cartan criteria, properties of semisimple Lie algebras, 17.2 Proof of the Cartan semisimplicity criterion, p.87"
     checked: original
-    note: "출처 Theorem 16.19 가 (1)의 첫 문장이고, 반단순이면 비퇴화라는 방향의 증명이 이 항목과 같다. 거꾸로의 방향을 출처는 가약 리 대수(reductive)라는 개념을 거쳐 보이고, 이 항목은 가환 아이디얼이 킬링 형식에 관하여 전체와 직교한다는 것으로 보인다."
+    note: "출처 Theorem 16.19 가 (1)의 첫 문장이고, 반단순이면 비퇴화라는 방향의 증명이 이 항목과 같다. 거꾸로의 방향을 출처는 가약 리 대수(reductive)라는 개념을 거쳐 보이고, 이 항목은 가환 아이디얼이 킬링 형식에 관하여 전체와 직교한다는 것으로 보인다. Proposition 16.14 는 어떤 표현의 대각합 형식이 비퇴화이면 가약이라고 적고, Example 16.15 의 gl_n 이 반단순이 아닌 예이다. 반례 '비퇴화인 불변 형식이 있어도 반단순은 아니다' 와 같은 발상이다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Lemma 1.3.11 의 (c)와 그 증명, p.19"
+    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Lemma 1.3.11 의 (c)와 그 증명, p.19, Example 1.3.12 의 (b), p.20; Chapter 2, 2.4 Semisimplicity, Theorem 2.4.8, p.76"
     checked: original
-    note: "출처가 비퇴화이면 반단순이라는 방향을 가환 아이디얼로 보인다. 이 항목의 증명과 같은 길이다."
+    note: "출처가 비퇴화이면 반단순이라는 방향을 가환 아이디얼로 보인다. 이 항목의 증명과 같은 길이다. Example 1.3.12 의 (b)는 예 '$\\mathfrak{sl}_2(\\mathbb{C})$를 행렬식으로 확인하기' 와 같은 행렬식 −128 로 같은 결론을 얻는다. Theorem 2.4.8 은 카르탕–킬링 형의 리 대수에서 킬링 형식이 비퇴화임을 보이고 Lemma 1.3.11 의 (c)로 반단순을 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,9 @@ requires: [dimension-over-a-field, bilinear-map-over-a-field, dual-space, trace-
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "17절 Proofs of the Cartan criteria, properties of semisimple Lie algebras, 17.3 Properties of semisimple Lie algebras, Proposition 17.9 와 그 증명, p.89; 19절 Structure of semisimple Lie algebras, 19.1 Semisimple elements, Lemma 19.1, p.93–94, Definition 19.2, Proposition 19.3 과 그 증명, p.94"
+    loc: "17절 Proofs of the Cartan criteria, properties of semisimple Lie algebras, 17.3 Properties of semisimple Lie algebras, Proposition 17.9 와 그 증명, p.89; 19절 Structure of semisimple Lie algebras, I, 19.1 Semisimple elements, Lemma 19.1, p.93–94, Definition 19.2 와 그 뒤의 글, Proposition 19.3 과 그 증명, p.94"
     checked: original
-    note: "출처 Proposition 17.9 가 (1)이고, 출처는 미분 전체의 리 대수 위에 대각합으로 형식을 주고 내부 미분 전체의 직교여공간을 본다. 이 항목은 킬링 형식으로 범함수를 나타내는 원소를 직접 잡는다. (2)와 (3)은 출처 Proposition 19.3 과 그 증명의 길을 따른다. 출처는 Definition 19.2 에서 이 원소들을 semisimple, nilpotent 라 부르고, 이 항목은 리 대수가 반단순이거나 멱영이라는 말과 섞이지 않도록 다른 이름을 쓴다."
+    note: "출처 Proposition 17.9 가 (1)이고, 출처는 미분 전체의 리 대수 위에 대각합으로 형식을 주고 내부 미분 전체의 직교여공간을 본다. 이 항목은 킬링 형식으로 범함수를 나타내는 원소를 직접 잡는다. (2)와 (3)은 출처 Proposition 19.3 과 그 증명의 길을 따른다. 출처는 Definition 19.2 에서 이 원소들을 semisimple, nilpotent 라 부르고, 이 항목은 리 대수가 반단순이거나 멱영이라는 말과 섞이지 않도록 다른 이름을 쓴다. Proposition 19.3 의 끝 문장이 (4)의 (i)의 앞부분이고, Definition 19.2 뒤의 글이 (4)의 (ii)의 마지막 문장이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

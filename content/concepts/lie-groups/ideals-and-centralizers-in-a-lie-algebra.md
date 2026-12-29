@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "출처 Lemma 15.1 이 (1)의 (i)의 합과 교집합, (2)의 (v)의 [I, J] 이다. 증명은 Exercise 15.2 로 독자에게 맡기므로 이 항목은 증명을 적었다. 출처도 [I, J] 를 괄호의 일차결합 전체로 정한다. Definition 15.3 은 [L, L] 을 'commutant' 라 부른다. 중심의 정의는 9.2 의 첫 문단에 있다. 예 '2×2 행렬 전체의 리 대수' 의 [L, L] 은 Example 15.6 의 n = 2 인 경우이다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.1 Non-associative algebras, Example 1.1.8, Exercise 1.1.9, p.6; 1.2 Matrix Lie algebras and derivations, Example 1.2.6, p.10, Exercise 1.2.12, p.13, Exercise 1.2.13, p.14; 1.3 Solvable and semisimple Lie algebras 의 첫 문단, p.15, Exercise 1.3.4, p.16, Lemma 1.3.9 의 증명, p.18"
+    loc: "Chapter 1, 1.1 Non-associative algebras 의 보기 목록과 그 뒤의 글, p.2–3, Example 1.1.8, Exercise 1.1.9, p.6; 1.2 Matrix Lie algebras and derivations, Example 1.2.6, p.10, Exercise 1.2.12, p.13, Exercise 1.2.13, p.14; 1.3 Solvable and semisimple Lie algebras 의 첫 문단, p.15, Exercise 1.3.4, p.16, Lemma 1.3.9 의 증명, p.18"
     checked: original
-    note: "출처 Example 1.1.8 이 정규화 부분 리 대수를 I_L(V) 로 쓰고 (4)의 (i)과, M 이 부분 리 대수일 때 M 이 그 아이디얼이라는 것((4)의 (ii)의 앞부분)을 보인다. (4)의 (i)의 계산은 출처와 같다. Exercise 1.1.9 의 (a), (b)가 (5)의 (iv)이고, (5)의 (ii)는 그 연습문제의 힌트(생성하는 부분 리 대수를 단항식의 생성으로 본다)를 오른쪽으로 되풀이한 괄호로 좁힌 꼴이다. 출처는 X 가 생성하는 부분 리 대수를 ⟨X⟩ 에 첨자 alg 를 붙여 쓴다. Example 1.2.6 이 (3)의 (ii)의 Z(L) = Ker ad 이다. 1.3 의 첫 문단은 부분공간의 곱 U·V 를 곱들의 생성으로 정한다. Lemma 1.3.9 의 증명의 앞부분이 (2)의 (iv)와 (v)의 계산과 같다. 예 '2×2 행렬 전체의 리 대수' 의 중심은 Exercise 1.2.13 의 n = 2 인 경우이고, 예 '대각성분이 0 인 3×3 위삼각행렬' 은 Exercise 1.3.4 의 n = 1 인 경우이다. 예 'sl₂(ℂ) 의 한 원소의 중심화와 정규화' 와 마지막 확인 질문은 Exercise 1.2.12 의 괄호의 표를 쓴다."
+    note: "출처 Example 1.1.8 이 정규화 부분 리 대수를 I_L(V) 로 쓰고 (4)의 (i)과, M 이 부분 리 대수일 때 M 이 그 아이디얼이라는 것((4)의 (ii)의 앞부분)을 보인다. (4)의 (i)의 계산은 출처와 같다. Exercise 1.1.9 의 (a), (b)가 (5)의 (iv)이고, (5)의 (ii)는 그 연습문제의 힌트(생성하는 부분 리 대수를 단항식의 생성으로 본다)를 오른쪽으로 되풀이한 괄호로 좁힌 꼴이다. 출처 1.1 의 목록(p.2)은 부분대수들의 교집합이 부분대수이고 아이디얼들의 교집합이 아이디얼이라는 것((1)의 (ii))을 적고, 그 뒤의 글(p.2–3)은 X 가 생성하는 부분대수를 X 를 포함하는 부분대수 전체의 교집합으로 정하며 ⟨X⟩ 에 첨자 alg 를 붙여 쓴다. Example 1.2.6 이 (3)의 (ii)의 Z(L) = Ker ad 이다. 1.3 의 첫 문단은 부분공간의 곱 U·V 를 곱들의 생성으로 정한다. Lemma 1.3.9 의 증명의 앞부분이 (2)의 (iv)와 (v)의 계산과 같다. 예 '2×2 행렬 전체의 리 대수' 의 중심은 Exercise 1.2.13 의 n = 2 인 경우이고, 예 '대각성분이 0 인 3×3 위삼각행렬' 은 Exercise 1.3.4 의 n = 1 인 경우이다. 예 'sl₂(ℂ) 의 한 원소의 중심화와 정규화' 와 마지막 확인 질문은 Exercise 1.2.12 의 괄호의 표를 쓴다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 4 The Baker-Campbell-Hausdorff Formula, 5. Exercises, 연습문제 1, p.65–66"
+    checked: original
+    note: "출처의 연습문제 1 은 리 대수의 중심을 이 항목과 같이 정하고, 하이젠베르크 군의 리 대수의 중심을 구하게 하며 두 원소의 괄호가 언제나 중심에 든다는 것을 보이게 한다. 예 '대각성분이 0 인 3×3 위삼각행렬' 과 같은 대상이고, 출처는 실수 성분만 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

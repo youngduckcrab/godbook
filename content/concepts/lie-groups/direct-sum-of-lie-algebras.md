@@ -10,13 +10,17 @@ summary: 유한 개의 리 대수의 직합에 성분마다의 괄호를 주어 
 requires: [field, vector-space-over-a-field, span-and-independence-over-a-field, dimension-over-a-field, linear-maps-over-a-field, rank-nullity-over-a-field, matrix-over-a-ring, submodule, module-homomorphism, direct-sum-of-modules, internal-direct-sum-of-submodules, lie-algebra, ideals-and-centralizers-in-a-lie-algebra, quotient-lie-algebra, homomorphism-theorems-for-lie-algebras]
 sources:
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.1 Non-associative algebras, Example 1.1.3, p.4; 1.3 Solvable and semisimple Lie algebras, Proposition 1.3.14 의 (b)와 그 증명, p.20–21; 1.4 Representations of Lie algebras, Example 1.4.7, p.23–24; 1.2 Matrix Lie algebras and derivations, Exercise 1.2.14, p.14"
+    loc: "Chapter 1, 1.1 Non-associative algebras, Example 1.1.3, p.4; 1.3 Solvable and semisimple Lie algebras, Proposition 1.3.14 의 (b)와 그 증명, p.20–21; 1.4 Representations of Lie algebras, Example 1.4.7, p.23–24; 1.2 Matrix Lie algebras and derivations, Exercise 1.2.14, p.14; 1.5 Lie's Theorem, Example 1.5.3, p.30"
     checked: original
-    note: "출처 Example 1.1.3 은 r ≥ 1 개의 대수의 곱집합에 성분마다의 곱을 준 것을 직접곱(direct product)이라 부르고, 각 인자의 상이 아이디얼이며 서로 다른 두 상의 곱이 0 이라고 적는다((2)의 (i), (ii)). 이 항목은 직합이라 부르고 개수가 0 인 경우를 넣었다. Proposition 1.3.14 의 (b)의 증명이 (4)의 (i)의 계산(괄호가 두 아이디얼의 교집합에 든다)과, 직합 인자의 아이디얼이 전체의 아이디얼이라는 (4)의 (iii)을 킬링 형식이 비퇴화인 리 대수에서 쓴다. Example 1.4.7 은 사영이 리 대수 준동형이라고 적는다. 반례 '아이디얼 하나와 부분 리 대수 하나로 나뉜 리 대수' 의 상황은 Exercise 1.2.14 의 반직접곱에 해당한다."
+    note: "출처 Example 1.1.3 은 r ≥ 1 개의 대수의 곱집합에 성분마다의 곱을 준 것을 직접곱(direct product)이라 부르고, 각 인자의 상이 아이디얼이며 서로 다른 두 상의 곱이 0 이라고 적는다((2)의 (i), (ii)). 이 항목은 직합이라 부르고 개수가 0 인 경우를 넣었다. Proposition 1.3.14 의 (b)의 증명이 (4)의 (i)의 계산(괄호가 두 아이디얼의 교집합에 든다)과, 직합 인자의 아이디얼이 전체의 아이디얼이라는 (4)의 (iii)을 킬링 형식이 비퇴화인 리 대수에서 쓴다. Example 1.4.7 은 사영이 리 대수 준동형이라고 적는다. 반례 '아이디얼 하나와 부분 리 대수 하나로 나뉜 리 대수' 의 상황은 Exercise 1.2.14 의 반직접곱에 해당한다. 예 '𝔤𝔩₂(ℂ) 를 대각합과 나머지로 나누기' 는 Example 1.5.3 이 gl(V) 에서 적는 분해의 2차원인 경우이다."
   - ref: etingof-lie-groups
-    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.1 의 Proposition 16.4, p.82; 17절의 Theorem 17.4, p.88, Proposition 17.9 의 증명, p.89"
+    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.1 의 Proposition 16.4, p.82, Theorem 16.7 앞의 문단, p.83; 17절의 Theorem 17.4, p.88, Proposition 17.9 의 증명, p.89"
     checked: original
-    note: "출처는 리 대수의 직합 g ⊕ h 를 정의 없이 쓴다. Theorem 17.4 는 반단순 리 대수를 아이디얼 둘의 직합으로 쓰고, Proposition 17.9 의 증명은 두 아이디얼의 직합에서 둘의 괄호가 0 이라는 것((4)의 (i))을 쓴다."
+    note: "출처 Proposition 16.4 는 리 대수의 직합 g ⊕ h 의 근기를 다룬다. Theorem 16.7 앞의 문단은 반직접곱의 괄호를 정하고, 작용이 0 이면 그 식은 이 항목의 직합의 괄호이다. Theorem 17.4 는 반단순 리 대수를 아이디얼 둘의 직합으로 쓰고, Proposition 17.9 의 증명은 두 아이디얼의 직합에서 둘의 괄호가 0 이라는 것((4)의 (i))을 쓴다. 반례 '아이디얼 하나와 부분 리 대수 하나로 나뉜 리 대수' 의 상황은 그 반직접곱이다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 5 Basic Representation Theory, 10. Exercises, 연습문제 13, p.98"
+    checked: original
+    note: "출처의 연습문제 13 은 두 리 대수의 직합에 성분마다의 괄호를 주면 리 대수가 된다는 것((1)의 (i)의 n = 2 인 경우)을 보이게 하고, 이어서 두 행렬 리 군의 곱의 리 대수가 두 리 대수의 직합과 동형임을 보이게 한다. 예 '블록 대각행렬' 은 곱을 행렬로 보는 뒤의 물음과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

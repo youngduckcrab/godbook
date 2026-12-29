@@ -10,13 +10,17 @@ summary: 유한차원 복소 리 대수에는 다른 모든 가해 아이디얼�
 requires: [complex-field, span-and-independence-over-a-field, dimension-over-a-field, basis-extension-over-a-field, matrix-over-a-ring, sum-and-intersection-of-submodules, internal-direct-sum-of-submodules, well-ordering-principle, radical-of-an-ideal, lie-algebra, representation-of-a-lie-algebra, ideals-and-centralizers-in-a-lie-algebra, quotient-lie-algebra, homomorphism-theorems-for-lie-algebras, direct-sum-of-lie-algebras, simple-lie-algebra, solvable-lie-algebra, triangular-matrix-lie-algebras]
 sources:
   - ref: etingof-lie-groups
-    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.1 Semisimple and reductive Lie algebras, the radical, Proposition 16.1, Definition 16.2, p.81–82, Definition 16.3, Proposition 16.4, Theorem 16.6, p.82, Example 16.8, p.83"
+    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.1 Semisimple and reductive Lie algebras, the radical, Proposition 16.1, Definition 16.2, Definition 16.3, Proposition 16.4, Theorem 16.6, p.82, Example 16.8, p.83; 16.2 의 Example 16.15, p.84"
     checked: original
-    note: "출처 Proposition 16.1 과 Definition 16.2 가 (1)과 근기의 정의이고, Definition 16.3 이 근기가 {0} 인 것으로 반단순을, Proposition 16.4 가 직합의 근기와 단순이면 반단순이라는 것을 적는다. Theorem 16.6 은 근기로 나눈 몫이 반단순이라는 것과 (4)의 (iii)의 내용을 적는다. 예시 '근기가 중심보다 큰 경우' 는 Example 16.8(p.83)의 회전과 평행이동의 리 대수와 같은 발상이다."
+    note: "출처 Proposition 16.1 과 Definition 16.2 가 (1)과 근기의 정의이고, Definition 16.3 이 근기가 {0} 인 것으로 반단순을, Proposition 16.4 가 직합의 근기와 단순이면 반단순이라는 것을 적는다. Theorem 16.6 은 근기로 나눈 몫이 반단순이라는 것과 (4)의 (iii)의 내용을 적는다. 예시 '근기가 중심보다 큰 경우' 는 Example 16.8(p.83)의 회전과 평행이동의 리 대수와 같은 발상이다. 예시 '2×2 행렬 전체의 근기' 의 gl_n 은 Example 16.15 가 근기와 중심이 같은(reductive) 리 대수의 예로 드는 것이다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Corollary 1.3.6, p.17, Definition 1.3.7, Remark 1.3.8, Lemma 1.3.9, p.18; 1.5 Lie's Theorem, Example 1.5.3, p.30"
+    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Corollary 1.3.6, p.17, Definition 1.3.7, Remark 1.3.8, Lemma 1.3.9, p.18; 1.5 Lie's Theorem, Example 1.5.3, p.30, Lemma 1.5.9 의 증명, p.33"
     checked: original
-    note: "출처 Corollary 1.3.6 은 차원이 가장 큰 가해 아이디얼을 잡아 근기를 얻고, 이 항목의 (1)도 그렇게 한다. Definition 1.3.7 은 rad(L) = {0} 인 것으로 반단순을 정하며, Remark 1.3.8 은 반단순이면 중심이 {0} 이고 딸림 표현이 단사라는 것을, Lemma 1.3.9 는 가환 아이디얼로 쓴 판정을 다룬다. 예시 '2×2 행렬 전체의 근기' 의 분해는 Example 1.5.3 에 나온다."
+    note: "출처 Corollary 1.3.6 은 차원이 가장 큰 가해 아이디얼을 잡아 근기를 얻고, 이 항목의 (1)도 그렇게 한다. Definition 1.3.7 은 rad(L) = {0} 인 것으로 반단순을 정하며, Remark 1.3.8 은 반단순이면 중심이 {0} 이고 딸림 표현이 단사라는 것을, Lemma 1.3.9 는 가환 아이디얼로 쓴 판정을 다룬다. 예시 '2×2 행렬 전체의 근기' 의 분해는 Example 1.5.3 에 나온다. 반례 '반단순 리 대수의 부분 리 대수' 의 부분 리 대수는 Lemma 1.5.9 의 증명이 가해라고 적는 S 이다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 7. Complex Semisimple Lie Algebras 의 둘째 문단, p.115"
+    checked: original
+    note: "출처는 단순 리 대수들의 직합으로 쓸 수 있는 것으로 반단순을 정한다. 이 항목은 근기로 정하고, 그런 직합이 반단순이라는 것이 (6)의 마지막 문장이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

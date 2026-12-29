@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Theorem 16.18 이 (1)이고 표수가 0 인 체에서 말한다. 출처는 보조정리를 중심으로 나눈 몫 리 대수의 표현에 쓰고, 이 항목은 같은 것을 딸림 표현의 상으로 쓴다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.5 Lie's Theorem, Example 1.5.6, p.32"
+    loc: "Chapter 1, 1.2 Matrix Lie algebras and derivations, Exercise 1.2.4, p.9; 1.5 Lie's Theorem, Example 1.5.6, p.32"
     checked: original
-    note: "출처가 (1)에서 가해이면 직교한다는 방향을 리 정리로 보인다."
+    note: "출처가 (1)에서 가해이면 직교한다는 방향을 리 정리로 보인다. 거꾸로의 방향은 진술만 적고 증명은 다른 책을 가리킨다. 예 '가환이 아닌 $2$차원 리 대수' 의 리 대수는 Exercise 1.2.4 에 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

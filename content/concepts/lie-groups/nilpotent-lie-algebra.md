@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "출처 Definition 15.12 는 전체와의 괄호를 되풀이한 열이 {0} 에 이르는 리 대수를 멱영이라 하고, Proposition 15.13 이 (7)의 동치를, Remark 15.14 가 멱영이면 가해라는 것을, Proposition 15.15 가 멱영 리 대수의 부분 리 대수와 몫이 멱영이라는 것을 적는다. Proposition 15.15 의 증명은 Exercise 15.16 으로 맡겨져 있어 이 항목은 증명을 적었다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Exercise 1.3.4, p.16"
+    loc: "Chapter 1, 1.2 Matrix Lie algebras and derivations, Exercise 1.2.4, p.9, Exercise 1.2.12 의 (a), p.13; 1.3 Solvable and semisimple Lie algebras, Exercise 1.3.4, p.16"
     checked: original
-    note: "출처 Exercise 1.3.4 는 하이젠베르크 리 대수를 정의하고, 3차원인 경우를 순위삼각인 3 × 3 행렬 전체로 확인하게 한다. 예시 '하이젠베르크 리 대수' 와 같은 대상이다."
+    note: "출처 Exercise 1.3.4 는 하이젠베르크 리 대수를 정의하고, 3차원인 경우를 순위삼각인 3 × 3 행렬 전체로 확인하게 한다. 예시 '하이젠베르크 리 대수' 와 같은 대상이다. 예시 '표수 2에서 달라지는 sl₂' 는 표수가 2 이면 어떻게 되는지를 묻는 Exercise 1.2.12 의 (a)와 같은 대상이고, 반례 '아이디얼과 몫이 멱영이어도 전체는 아닐 수 있다' 의 리 대수는 Exercise 1.2.4 에 있다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 4 The Baker-Campbell-Hausdorff Formula, 5. Exercises, 연습문제 1, p.65–66"
+    checked: original
+    note: "출처의 연습문제 1 은 하이젠베르크 군의 리 대수의 중심을 구하고 모든 괄호가 중심에 든다는 것을 보이게 한다. 예시 '하이젠베르크 리 대수' 와 같은 대상이고 같은 계산이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

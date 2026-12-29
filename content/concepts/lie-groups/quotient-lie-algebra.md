@@ -10,13 +10,13 @@ summary: 리 대수를 아이디얼로 나눈 몫공간에 [x + I, y + I] = [x, 
 requires: [field, vector-space-over-a-field, span-and-independence-over-a-field, dimension-over-a-field, basis-over-a-field, basis-extension-over-a-field, linear-maps-over-a-field, rank-nullity-over-a-field, submodule, module-homomorphism, quotient-module, lie-algebra, representation-of-a-lie-algebra, ideals-and-centralizers-in-a-lie-algebra]
 sources:
   - ref: etingof-lie-groups
-    loc: "15절 Solvable and nilpotent Lie algebras, theorems of Lie and Engel, 15.1 Ideals and commutant 의 첫 문단, p.76, Lemma 15.4, Exercise 15.5, p.77"
+    loc: "15절 Solvable and nilpotent Lie algebras, theorems of Lie and Engel, 15.1 Ideals and commutant 의 첫 문단, p.76, Lemma 15.4, Exercise 15.5, Example 15.6, p.77"
     checked: original
-    note: "출처 15.1 의 첫 문단은 아이디얼로 나눈 몫이 리 대수의 구조를 갖는다고만 적는다. 이 항목은 괄호의 식을 정의로 적고, 잘 정해진다는 것과 세 조건을 (1)에서 확인했다. Lemma 15.4 가 (4)의 (ii)이고, 그 증명은 Exercise 15.5 로 독자에게 맡겨져 있어 이 항목은 증명을 적었다."
+    note: "출처 15.1 의 첫 문단은 아이디얼로 나눈 몫이 리 대수의 구조를 갖는다고만 적는다. 이 항목은 괄호의 식을 정의로 적고, 잘 정해진다는 것과 세 조건을 (1)에서 확인했다. Lemma 15.4 가 (4)의 (ii)이고, 그 증명은 Exercise 15.5 로 독자에게 맡겨져 있어 이 항목은 증명을 적었다. 예 '대각합만 남기기' 의 아이디얼 sl_n 은 Example 15.6 이 [gl_n, gl_n] 이라고 적는 것이다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras 의 첫 문단, p.15; 1.2 Matrix Lie algebras and derivations, Exercise 1.2.12, p.13"
+    loc: "Chapter 1, 1.1 Non-associative algebras 의 보기 목록, p.2; 1.3 Solvable and semisimple Lie algebras 의 첫 문단, p.15, Example 1.3.2 의 (b), p.16, Lemma 1.3.5 의 (a)의 증명, p.17; 1.2 Matrix Lie algebras and derivations, Exercise 1.2.12, p.13"
     checked: original
-    note: "출처 1.3 의 첫 문단은 대수 A 에서 A 를 A² 으로 나눈 몫의 곱이 모두 0 이라고 적는다. 리 대수에서는 (4)의 (ii)의 특별한 경우이다. 반례 '아이디얼이 아닌 부분공간으로 나누기' 는 Exercise 1.2.12 의 괄호의 표를 쓴다."
+    note: "출처 1.1 의 목록은 임의의 대수를 아이디얼로 나눈 몫의 곱을 이 항목의 정의와 같은 식으로 정하고, 잘 정해진다는 확인을 독자에게 맡긴다. 1.3 의 첫 문단은 대수 A 에서 A 를 A² 으로 나눈 몫의 곱이 모두 0 이라고 적는다. 리 대수에서는 (4)의 (ii)의 특별한 경우이다. 반례 '아이디얼이 아닌 부분공간으로 나누기' 는 Exercise 1.2.12 의 괄호의 표를 쓴다. Lemma 1.3.5 의 (a)의 증명이 (4)의 (i)의 계산을 두 부분공간이 같은 경우에 한다. 예 '위삼각행렬을 대각선만 남기고 보기' 의 두 리 대수는 Example 1.3.2 의 (b)에 나온다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

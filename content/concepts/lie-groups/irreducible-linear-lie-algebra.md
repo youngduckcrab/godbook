@@ -11,13 +11,17 @@ requires: [complex-field, vector-space-over-a-field, span-and-independence-over-
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.1 의 Example 16.5, p.82, Proposition 16.9 와 그 증명, p.83"
+    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.1 의 Example 16.5, p.82, Proposition 16.9 와 그 증명, p.83; 16.2 의 Example 16.15, Proposition 16.16 뒤의 글, p.84"
     checked: original
-    note: "출처 Proposition 16.9 의 증명이 기약 표현에서 근기의 원소가 스칼라배로 작용한다는 것을 리 정리와 불변성 보조정리로 보인다. 이 항목의 (1)이 그 단계이고, 증명은 같은 길이다. 예시 '3차원 회전에서 온 리 대수' 는 Example 16.5 가 단순이라고 적는 so_3 이다."
+    note: "출처 Proposition 16.9 의 증명이 기약 표현에서 근기의 원소가 스칼라배로 작용한다는 것을 리 정리와 불변성 보조정리로 보인다. 이 항목의 (1)이 그 단계이고, 증명은 같은 길이다. 예시 '3차원 회전에서 온 리 대수' 는 Example 16.5 가 단순이라고 적는 so_3 이다. Example 16.15 는 sl_n 이 반단순이라는 것((5))을 대각합 형식이 비퇴화라는 것과 중심이 0 이라는 것으로 보이고, Proposition 16.16 뒤의 글은 n 이 2 가 아닐 때의 so_n 도 반단순이라고 적는다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.5 Lie's Theorem, Lemma 1.5.1, p.29, Proposition 1.5.2, Example 1.5.3, p.30"
+    loc: "Chapter 1, 1.5 Lie's Theorem, Lemma 1.5.1 과 그 증명, p.29–30, Proposition 1.5.2, Example 1.5.3, p.30; 1.6 The classical Lie algebras, Exercise 1.6.2 의 (a), p.37, Proposition 1.6.3, p.37–38"
     checked: original
-    note: "출처 Proposition 1.5.2 는 대각합이 0 이고 기약으로 작용하는 리 대수가 반단순이라는 것((3)의 앞부분)을 가환 아이디얼에 관한 Lemma 1.5.1 로 보인다. 이 항목은 리 정리를 쓰는 다른 길이다. Example 1.5.3 은 sl(V) 가 반단순이라는 것((5))과, 표수가 p 인 체 위의 sl_p 는 반단순이 아니라는 것을 적는다. 반례 '표수가 차원을 나눌 때 깨지는 예' 는 p = 2 인 경우이다."
+    note: "출처 Proposition 1.5.2 는 대각합이 0 이고 기약으로 작용하는 리 대수가 반단순이라는 것((3)의 앞부분)을 가환 아이디얼에 관한 Lemma 1.5.1 로 보인다. 이 항목은 리 정리를 쓰는 다른 길이다. Example 1.5.3 은 sl(V) 가 반단순이라는 것((5))과, 표수가 p 인 체 위의 sl_p 는 반단순이 아니라는 것을 적는다. 반례 '표수가 차원을 나눌 때 깨지는 예' 는 p = 2 인 경우이다. 예시 '3차원 회전에서 온 리 대수' 는 n 이 3 이상일 때 비퇴화인 대칭 형식이나 교대 형식의 리 대수가 기약으로 작용하고(Exercise 1.6.2) 그래서 반단순이라는 Proposition 1.6.3 에서, 행렬이 단위행렬이고 n = 3 인 경우이다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 7. Complex Semisimple Lie Algebras 의 셋째 문단, p.115"
+    checked: original
+    note: "출처는 복소 반단순 리 대수의 예로 sl(n; ℂ), n 이 3 이상인 so(n; ℂ), sp(n; ℂ) 를 증명 없이 든다. (5)의 sl_n 과 예시 '3차원 회전에서 온 리 대수' 가 여기에 든다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

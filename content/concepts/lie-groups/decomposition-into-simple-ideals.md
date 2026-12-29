@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "Theorem 17.4 와 그 증명의 J = I^⊥ 가 (1)이고, Corollary 17.5 가 (2)와 (5), Corollary 17.6 이 (4)의 (i), Proposition 17.7 이 (3)의 (ii), Corollary 17.8 이 (1)과 (4)의 반단순이라는 말이다. 출처는 (3)의 (ii)를 조각의 개수에 관한 귀납과 사영으로 보이고, 이 항목은 아이디얼과 단순 아이디얼의 괄호를 보아 한꺼번에 보인다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Proposition 1.3.14 와 그 증명, p.20–21"
+    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Proposition 1.3.14 와 그 증명, p.20–21; 1.4 Representations of Lie algebras, Example 1.4.8, p.24, Example 1.4.10, p.25; Chapter 2, 2.4 Semisimplicity, Remark 2.4.12, p.77"
     checked: original
-    note: "출처는 킬링 형식이 비퇴화인 리 대수에 대하여 (1)의 분해와 (2)를 말한다. I ∩ I^⊥ 가 가환 아이디얼이라는 것으로 (1)을 보이는 길이 같다."
+    note: "출처는 킬링 형식이 비퇴화인 리 대수에 대하여 (1)의 분해와 (2)를 말한다. I ∩ I^⊥ 가 가환 아이디얼이라는 것으로 (1)을 보이는 길이 같다. Example 1.4.8 은 (2)의 분해를 딸림 표현의 기약 표현으로의 분해로 읽고, Remark 2.4.12 는 (1)의 분해를 다시 쓴다. 예 '$1$차원 표현은 모두 영이다' 는 Example 1.4.10 의 끝 문장과 같은 내용이다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 7. Complex Semisimple Lie Algebras 의 둘째와 셋째 문단, p.115"
+    checked: original
+    note: "출처는 단순 리 대수들의 직합인 것으로 반단순을 정한다. 이 항목에서는 그것이 (5)의 동치이다. 셋째 문단은 so(4; ℂ) 가 sl(2; ℂ) 둘의 직합과 동형이라고 적는다. 예 '같은 단순 리 대수를 둘 나란히 놓은 경우' 와 같은 리 대수이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

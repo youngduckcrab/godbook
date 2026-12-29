@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Corollary 15.26 이 (4)의 (i)이다. Theorem 15.24 는 공통으로 0 이 되는 벡터를 주는 정리이고, 거기서 모든 원소의 행렬이 순위삼각인 기저를 얻는 것((1))은 Corollary 15.26 의 증명 안에 한 문장으로 있다. 이 항목은 그 단계를 (1)로 진술하고 증명한다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.2 Matrix Lie algebras and derivations, Exercise 1.2.5 의 (b), p.10"
+    loc: "Chapter 1, 1.2 Matrix Lie algebras and derivations, Exercise 1.2.4, p.9, Exercise 1.2.5 의 (b), p.10; 1.3 Solvable and semisimple Lie algebras, Exercise 1.3.4, p.16"
     checked: original
-    note: "출처 Exercise 1.2.5 의 (b)가 (3)의 내용을 묻는다."
+    note: "출처 Exercise 1.2.5 의 (b)가 (3)의 내용을 묻는다. 예 '기저의 원소만 보고는 알 수 없는 경우' 의 3차원 리 대수는 Exercise 1.3.4 의 n = 1 인 경우이고, 반례 '한 원소의 ad 만 멱영사상인 경우' 의 리 대수는 Exercise 1.2.4 에 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
