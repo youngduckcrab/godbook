@@ -6,4 +6,4 @@ year: 2015
 url: "https://github.com/isabelle-prover/mirror-afp-devel"
 access: open
 license: "BSD (각 파일 머리의 License: BSD)"
-note: "Isabelle/HOL 로 쓴 형식 증명의 원본이다. 쪽 번호가 없으므로 loc 는 정리 이름과 '<파일>.thy:<줄>'로 적는다. 진술과 이름, 증명의 길을 가리키는 데만 쓴다. sha256: Recurrence.thy 2ce5e19848386ca8f714723fd6813ffebd98aa492b081ea844440c4a0acdbc36, Invariants.thy 0b823269ecd20eab56cb89f941eb0117c76353ad5ed3faf0a440e280ad95a7d0, Ergodicity.thy fd10a4cc1987107e829ddf2f7f95679e51d568680f7799a61cbd9b34b5e66d15, Fekete.thy aa6438f3edcb346ae7ffacc61a778bf8040a48e021aff964b2c0c720f0ead31d."
+note: "Isabelle/HOL 로 쓴 형식 증명의 원본이다. 쪽 번호가 없으므로 loc 는 정리 이름과 '<파일>.thy:<줄>'로 적는다. 진술과 이름, 증명의 길을 가리키는 데만 쓴다. sha256: Recurrence.thy 2ce5e19848386ca8f714723fd6813ffebd98aa492b081ea844440c4a0acdbc36, Invariants.thy 0b823269ecd20eab56cb89f941eb0117c76353ad5ed3faf0a440e280ad95a7d0, Ergodicity.thy fd10a4cc1987107e829ddf2f7f95679e51d568680f7799a61cbd9b34b5e66d15, Fekete.thy aa6438f3edcb346ae7ffacc61a778bf8040a48e021aff964b2c0c720f0ead31d, Asymptotic_Density.thy 67157b7767008c9cdef2237d639c50cc12e490bac0bd2faa9598d734fec1c405."
