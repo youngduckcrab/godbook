@@ -107,6 +107,8 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 모형론 입문 | [`model-theory-intro.md`](conventions/model-theory-intro.md) |
 | 정수 분할과 q-급수 | [`partitions-and-q-series.md`](conventions/partitions-and-q-series.md) |
 | 군론 3: 반직곱과 정규열 | [`group-theory-3.md`](conventions/group-theory-3.md) |
+| 조르당 곡선 정리와 평면의 위상 | [`plane-topology.md`](conventions/plane-topology.md) |
+| 유클리드 평면기하 | [`euclidean-geometry.md`](conventions/euclidean-geometry.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 
