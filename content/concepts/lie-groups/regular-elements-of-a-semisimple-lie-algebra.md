@@ -11,9 +11,13 @@ requires: [lie-algebra, ideals-and-centralizers-in-a-lie-algebra, derivations-an
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "20절 Structure of semisimple Lie algebras, II, 20.1 Strongly regular (regular semisimple) elements, Definition 20.2, Lemma 20.4, Lemma 20.5, p.100, Proposition 20.6, Lemma 20.7, p.101, 20.2 Conjugacy of Cartan subalgebras, Theorem 20.8, p.101–102, Corollary 20.9, p.102"
+    loc: "20절 Structure of semisimple Lie algebras, II, 20.1 Strongly regular (regular semisimple) elements, Example 20.1, Definition 20.2, Example 20.3, Lemma 20.4, Lemma 20.5, p.100, Proposition 20.6, Lemma 20.7, p.101, 20.2 Conjugacy of Cartan subalgebras, Theorem 20.8, p.101–102, Corollary 20.9 와 그 뒤의 글, p.102"
     checked: original
-    note: "출처의 strongly regular 가 이 항목의 정칙이다. 출처에서 그냥 regular 라 하는 것은 중심화의 차원이 가장 작은 원소로, 다른 뜻이다. 결과와 순서는 출처를 따르고 증명의 도구를 바꾸었다. 특성다항식의 계수 대신 행렬식 하나로 정칙을 가려내고, 리 군과 그 딸림 작용 대신 멱영원에서 나온 자기동형의 합성을 써서 극대 토랄 부분대수의 원소들을 옮긴 것이 열린집합을 채운다는 것을 보인다. 정칙 원소의 중심화가 극대 토랄 부분대수라는 것은 추상 조르당 분해와 차원 비교로 증명했다."
+    note: "출처의 strongly regular 가 이 항목의 정칙이다. 출처에서 그냥 regular 라 하는 것은 중심화의 차원이 계수와 같은 원소로, 다른 뜻이다. 결과와 순서는 출처를 따르고 증명의 도구를 바꾸었다. 특성다항식의 계수 대신 행렬식 하나로 정칙을 가려내고, 리 군과 그 딸림 작용 대신 멱영원에서 나온 자기동형의 합성을 써서 극대 토랄 부분대수의 원소들을 옮긴 것이 열린집합을 채운다는 것을 보인다. (2)의 (ii)는 Lemma 20.4 의 증명에 나오는, 복소직선에서 유한 개의 점만 빠진다는 논법이다. 정칙 원소의 중심화가 극대 토랄 부분대수라는 것을 출처는 엥겔 정리와 킬링 형식으로 증명하고, 이 항목은 추상 조르당 분해와 차원 비교로 증명한다. x 의 반단순 부분의 중심화가 x 를 품는 극대 토랄 부분대수라는 것에서 x 가 ad-대각화 가능이라고 하는 것은 Corollary 20.9 의 (i)과 같은 논법이다. 예 '$\\mathfrak{sl}_n(\\mathbb{C})$의 대각행렬' 은 Example 20.1, 20.3 과, 확인 질문 '$x \\in L^{\\mathrm{reg}}$를 품는 극대 토랄 부분대수는 몇 개인가?' 는 Corollary 20.9 의 (ii)와 겹친다. 반례 '중심화의 차원이 가장 작아도 정칙이 아닐 수 있다' 는 Corollary 20.9 뒤의 글에서 드는 멱영인 조르당 블록의 2차인 경우이다."
+  - ref: hall-groups-and-representations
+    loc: "6장 The Representations of SU(3), and Beyond, 7절 Complex Semisimple Lie Algebras, Theorem 6.25, p.115, Definition 6.26, p.116"
+    checked: original
+    note: "카르탕 부분대수의 차원이 모두 같다는 (4)의 마지막 문장을 증명 없이 적고, 그 차원을 계수로 정의한다. 이 항목은 계수를 퇴화도의 최솟값으로 정의하고 차원과 같다는 것을 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

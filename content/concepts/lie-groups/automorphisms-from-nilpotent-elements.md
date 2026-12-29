@@ -11,9 +11,17 @@ requires: [lie-algebra, derivation-of-a-lie-algebra, common-kernel-of-nilpotent-
 proof: full
 sources:
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.2 Matrix Lie algebras and derivations, Lemma 1.2.9, p.11–12"
+    loc: "Chapter 1, 1.2 Matrix Lie algebras and derivations, Lemma 1.2.9, p.11–12, Exercise 1.2.15, p.14, Exercise 1.2.16, p.14–15; Chapter 2, 2.1 Weights and weight spaces, Lemma 2.1.9, p.50, 2.4 Semisimplicity, Lemma 2.4.1 의 (a)와 그 증명, p.72–73; Chapter 3, 3.5 Introducing Chevalley groups 의 첫 문단, p.156"
     checked: original
-    note: "멱영인 미분의 지수가 자기동형이고 역이 부호를 바꾼 것의 지수라는 (1)의 내용이다. 합의 법칙, 켤레와의 관계, 자기동형들이 생성하는 부분군은 이 항목에서 직접 증명했다. 이 부분군은 극대 토랄 부분대수의 켤레를 말하는 데 쓴다."
+    note: "Lemma 1.2.9 가 멱영인 미분의 지수가 자기동형이고 역이 부호를 바꾼 것의 지수라는 (1)의 내용이다. (1)의 합의 법칙은 교환하는 두 멱영인 미분에 관한 Exercise 1.2.15 의 경우이다. Exercise 1.2.16 의 (a)는 멱영행렬이 ad-멱영이라는 (4)의 첫 결론이고 거꾸로도 참인지 묻는다. 반례 'ad-멱영이라고 멱영행렬인 것은 아니다' 가 그 답이다. (b)는 예 '$\\mathfrak{sl}_2(\\mathbb{C})$에서의 계산' 의 자기동형을 행렬로 적게 한다. (3)은 Lemma 2.1.9 와, 단순근에 대한 Lemma 2.4.1 의 증명의 계산이다. 예 '반사를 일으키는 자기동형' 은 Lemma 2.4.1 의 (a)에서 t = 1 로 둔 것과 같고, 단순근이 아닌 근에서도 계산이 같다. 3.5절은 단순근 벡터에서 나온 자기동형들만으로 부분군을 생성하고, 이 항목은 모든 ad-멱영인 원소에서 나온 것으로 생성한다. 이 부분군은 극대 토랄 부분대수의 켤레를 말하는 데 쓴다."
+  - ref: hall-groups-and-representations
+    loc: "3장 Lie Algebras and the Exponential Mapping, 8절 Lie Algebras, 식 (3.17), p.48; 10절 Exercises, 연습문제 13, p.51–52"
+    checked: original
+    note: "(4)의 식에 해당한다. 연습문제 13 은 ad 의 거듭제곱을 이항계수로 펴고 급수를 곱해 임의의 행렬에서 이 식을 확인하게 한다. 이 항목은 멱영행렬만 다루어 합이 유한하고, 왼쪽 곱과 오른쪽 곱으로 정한 두 교환하는 사상의 지수로 나누어 증명한다."
+  - ref: etingof-lie-groups
+    loc: "8절 Lie algebras, 8.1 The Jacobi identity, Proposition 8.3, p.45"
+    checked: original
+    note: "리 군에서 (4)에 해당하는 식이다. 멱영이라는 가정이 없고, 두 곡선이 같은 미분방정식을 만족한다는 것으로 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

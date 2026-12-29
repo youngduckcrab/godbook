@@ -11,13 +11,17 @@ requires: [root-space-decomposition, sl2-triple-of-a-root, root-system-of-a-semi
 proof: full
 sources:
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 2, 2.4 Semisimplicity, Proposition 2.4.6, p.75"
+    loc: "Chapter 2, 2.4 Semisimplicity, Proposition 2.4.6, p.75; 2.2 Lie algebras of Cartan–Killing type, Example 2.2.12, p.58–59, Remark 2.2.14, p.59, Remark 2.2.15 의 (c’), p.61, Exercise 2.2.19, p.62; 2.3 The Weyl group, Remark 2.3.5, p.65"
     checked: original
-    note: "단순근의 e_i, f_i 가 리 대수를 생성한다는 (3)의 마지막 문장이다. 증명의 길은 같다. 출처는 높이에 대한 귀납으로 근 공간이 하나씩 들어간다는 것을 보이고, 이 항목은 단순근을 하나씩 더하는 열을 따라 근 벡터를 괄호로 적은 (2)를 먼저 세운다."
+    note: "Proposition 2.4.6 이 단순근의 e_i, f_i 가 리 대수를 생성한다는 (3)의 내용이다. 증명의 길은 같다. 출처는 높이에 대한 귀납으로 근 공간이 하나씩 들어간다는 것을 보이고, 이 항목은 단순근을 하나씩 더하는 열을 따라 근 벡터를 괄호로 적은 (2)를 먼저 세운다. (2)에서 쓰는 열은 Remark 2.3.5 에 있다. 출처는 뒤에서부터의 부분합이 근인 열을 잡고, 순서를 뒤집으면 이 항목의 열이다. Remark 2.2.14 는 (1)의 관계식과, e_i 가 0 이 아닌 스칼라배를 빼고 정해지고 f_i 는 e_i 로 정해진다는 (4)의 내용을 적으며, e_i, f_i 를 Chevalley generators 라 부른다. 예 '$\\mathfrak{sl}_n(\\mathbb{C})$의 생성원' 의 e_i, f_i 는 Example 2.2.12 의 것과 같고, 확인 질문 '$i \\ne j$이고 $c_{ij} = 0$이면 $[e_i, e_j]$는 무엇인가?' 는 Exercise 2.2.19 의 한 방향이다."
   - ref: etingof-lie-groups
-    loc: "24절, 24.1 Serre relations, Theorem 24.1 (i), p.122–123"
+    loc: "24절 Construction of a semisimple Lie algebra from a Dynkin diagram, 24.1 Serre relations, Theorem 24.1, p.122–123"
     checked: original
-    note: "생성한다는 것과 (1)의 관계식이 있다. 출처는 생성되지 않는 근 공간이 있다고 하고 높이가 가장 작은 것을 잡아 모순을 얻는다. 출처의 카르탕 행렬은 괄호 [h_i, e_j] 의 계수를 (i, j) 성분으로 하므로 이 항목의 c_ij 와 첨자가 같다. 책에 따라 이 행렬의 전치를 카르탕 행렬이라 하므로 견줄 때 첨자를 확인해야 한다."
+    note: "Theorem 24.1 의 (i)이 생성한다는 것이고, (ii)의 앞부분이 (1)의 관계식이다. (3)의 삼각분해는 정리 앞의 글에 있다. 출처는 생성되지 않는 근 공간이 있다고 하고 높이가 가장 작은 것을 잡아 모순을 얻는다. 출처의 카르탕 행렬은 괄호 [h_i, e_j] 의 계수를 (i, j) 성분으로 하므로 이 항목의 c_ij 와 첨자가 같다. 책에 따라 이 행렬의 전치를 카르탕 행렬이라 하므로 견줄 때 첨자를 확인해야 한다. 정리 다음의 글은 a_ij = 0 이면 [e_i, e_j] = 0 이라고 적으며, 확인 질문 '$i \\ne j$이고 $c_{ij} = 0$이면 $[e_i, e_j]$는 무엇인가?' 의 답과 같다."
+  - ref: hall-groups-and-representations
+    loc: "6장 The Representations of SU(3), and Beyond, 7절 Complex Semisimple Lie Algebras, Theorem 6.32, p.117"
+    checked: original
+    note: "단순근마다 근 벡터 X_i, Y_i 를 골라 H_i = [X_i, Y_i] 와 함께 sl(2; C) 와 동형인 부분대수를 이루게 할 수 있고 H_i 들이 카르탕 부분대수의 기저라는 것을 증명 없이 적는다. (1)의 첫 문장과 [e_i, f_i] = h_i 에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

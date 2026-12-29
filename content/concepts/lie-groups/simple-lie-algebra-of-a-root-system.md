@@ -11,13 +11,17 @@ requires: [root-system, irreducible-root-system, cartan-matrix-of-a-root-system,
 proof: full
 sources:
   - ref: geck-construction-of-semisimple-lie-algebras
-    loc: "Section 4, Lemma 4.1, Lemma 4.2, p.6–7, Proposition 4.3, p.7, Lemma 4.4, Lemma 4.5, Theorem 4.6, p.8"
+    loc: "Section 3, Remark 3.1, p.5, Section 4, Lemma 4.1, Lemma 4.2, p.6–7, Proposition 4.3, p.7, Lemma 4.4, Lemma 4.5, Theorem 4.6, p.8, Section 5 의 Lemma 5.1 앞의 글, p.10"
     checked: original
-    note: "e_i, f_i 가 생성하는 리 대수가 공간에 기약으로 작용하고, 그래서 반단순이며, 삼각분해를 거쳐 근계가 처음의 것이라는 짜임이 출처와 같다. 출처는 기약성을 보일 때 카르탕 행렬의 대각선 밖의 부호를 바꾼 행렬의 행렬식이 0 이 아니라는 것을 쓴다. 이 항목은 딘킨 도형이 숲이라 꼭짓점을 두 색으로 칠할 수 있다는 것에서 이것을 얻는다. 대각합이 0 이라는 것도 다르게 보인다. 출처는 기저를 높이의 순서로 늘어놓아 e_i 와 f_i 를 삼각행렬로 만들고, 이 항목은 e_i 와 f_i 가 괄호의 상수배라는 것을 쓴다."
+    note: "e_i, f_i 가 생성하는 리 대수가 공간에 기약으로 작용하고, 그래서 반단순이며, 삼각분해를 거쳐 근계가 처음의 것이라는 짜임이 출처와 같다. 출처는 기약성을 보일 때 카르탕 행렬의 대각선 밖의 부호를 바꾼 행렬의 행렬식이 0 이 아니라는 것을 쓰고, 이것을 카르탕 행렬의 분류로 확인한다. 이 항목은 딘킨 도형이 숲이라 꼭짓점을 두 색으로 칠할 수 있다는 것에서 이것을 얻는다. 이어진 두 꼭짓점에서 부호가 다른 함수는 출처의 5절에도 나오지만 다른 목적에 쓰이고, 그것으로 행렬식을 비교하는 방법은 같은 저자의 책 Exercise 3.2.7 의 힌트에 있다. 대각합이 0 이라는 것도 다르게 보인다. 출처는 기저를 높이의 순서로 늘어놓아 e_i 와 f_i 를 삼각행렬로 만들고, 이 항목은 e_i 와 f_i 가 괄호의 상수배라는 것을 쓴다."
   - ref: etingof-lie-groups
-    loc: "24절 Serre relations, 24.2 The Serre presentation for semisimple Lie algebras, Theorem 24.2, p.123–125"
+    loc: "24절 Construction of a semisimple Lie algebra from a Dynkin diagram, 24.2 The Serre presentation for semisimple Lie algebras, Theorem 24.2, p.123–125"
     checked: original
-    note: "같은 존재 정리를 생성원과 관계식으로 정의한 리 대수에서 얻는다. 단순이라는 것의 증명도 다르다. 출처는 아이디얼이 어떤 e_i 를 품는다는 것과 도형의 연결을 쓰고, 이 항목은 근계가 기약이라는 것에서 바로 얻는다."
+    note: "같은 존재 정리를 생성원과 관계식으로 정의한 리 대수에서 얻는다. 단순이라는 것의 증명도 다르다. 출처는 아이디얼이 어떤 e_i 를 품는다는 것과 도형의 연결을 쓰고, 이 항목은 근계가 기약이라는 것에서 바로 얻는다. 기약이 아닌 근계를 기약 성분마다의 리 대수의 직합으로 다루는 것은 (4)와 같다."
+  - ref: geck-lie-algebras-and-chevalley-groups
+    loc: "Chapter 3, 3.2 Finite root systems, Exercise 3.2.7, p.130, 3.3 A glimpse of Kac–Moody theory, Lemma 3.3.3, p.139, Lemma 3.3.4, p.139–140, Lemma 3.3.6, p.140–141, Proposition 3.3.8, p.142, Theorem 3.3.13, p.145, 3.4 Using computers: CHEVIE and ChevLie, Table 9, p.149; Chapter 2, 2.3 The Weyl group, Exercise 2.3.15, p.71"
+    checked: original
+    note: "Theorem 3.3.13 이 같은 행렬로 얻는 존재 정리이다. 출처는 공간에 기약으로 작용한다는 것을 거치지 않고, 삼각분해와 카르탕 행렬의 행렬식이 0 이 아니라는 것에서 카르탕–킬링 유형이라는 것을 바로 얻는다. Exercise 2.3.15 는 숲의 꼭짓점을 두 조각으로 나누어 이어진 두 꼭짓점에서 부호가 바뀌는 함수를 만드는 문제이고, Exercise 3.2.7 은 카르탕 행렬과 성분에 절댓값을 씌운 행렬의 행렬식이 같다는 문제이다. 힌트는 한쪽 조각의 단순근의 부호를 바꾸는 것이며, (1)의 증명과 예 '절댓값을 씌운 행렬과 두 색' 의 방법과 같다. Table 9 는 예 '$\\mathrm{G}_2$형의 단순 리 대수' 의 14차 행렬 네 개를 성분까지 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

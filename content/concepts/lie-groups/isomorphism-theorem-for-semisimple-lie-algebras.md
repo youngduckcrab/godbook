@@ -11,13 +11,17 @@ requires: [root-space-decomposition, sl2-triple-of-a-root, root-system-of-a-semi
 proof: full
 sources:
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 2, 2.7 Lusztig’s canonical basis, Theorem 2.7.14, p.109–110, Example 2.7.15, p.110"
+    loc: "Chapter 2, 2.7 Lusztig’s canonical basis, Theorem 2.7.14, p.109–110, Example 2.7.15, p.110, Exercise 2.7.17, p.112; Chapter 3, 3.2 Finite root systems, Exercise 3.2.19 의 (b), p.135"
     checked: original
-    note: "Theorem 2.7.14 가 (1)이고 Example 2.7.15 가 (3)이다. 증명은 다르다. 출처는 앞에서 만든 표준기저에 관한 생성원의 행렬이 카르탕 행렬만으로 정해진다는 것을 쓴다. 이 항목은 직합 안에서 생성원의 짝이 생성하는 부분 리 대수를 잡고, 그것이 두 성분 사이의 동형사상의 그래프임을 보인다."
+    note: "Theorem 2.7.14 가 (1)이고 Example 2.7.15 가 (3)이다. 증명은 다르다. 출처는 앞에서 만든 표준기저에 관한 생성원의 행렬이 카르탕 행렬만으로 정해진다는 것을 쓴다. 이 항목은 직합 안에서 생성원의 짝이 생성하는 부분 리 대수를 잡고, 그것이 두 성분 사이의 동형사상의 그래프임을 보인다. Exercise 2.7.17 은 동형 정리를 쓰지 않고 표준기저에서 슈발레 대합을 바로 만들게 한다. Exercise 3.2.19 의 (b)는 딘킨 도형의 대칭에서 생성원의 자리를 바꾸는 자기동형을 얻으며, 예 '단순근의 자리를 바꾸는 동형사상' 과 같은 발상이다. 그 문제는 서로 바뀌는 두 꼭짓점이 이어져 있지 않다고 가정하므로 예의 A₂ 형은 들어가지 않는다."
   - ref: etingof-lie-groups
-    loc: "24절 Serre relations, 24.2 The Serre presentation for semisimple Lie algebras, Corollary 24.4, p.125"
+    loc: "24절 Construction of a semisimple Lie algebra from a Dynkin diagram, 24.2 The Serre presentation for semisimple Lie algebras, Theorem 24.2, p.123–125, Corollary 24.4, p.125; 40.1 Automorphisms of semisimple Lie algebras, Remark 40.2 다음의 글, p.203"
     checked: original
-    note: "단순 리 대수가 딘킨 도형으로 정해진다는 결론이 이 정리의 따름이다. 출처는 생성원과 세르 관계식으로 된 표시에서 이것을 얻는다."
+    note: "단순 리 대수가 딘킨 도형으로 정해진다는 결론이 이 정리의 따름이다. 출처는 생성원과 세르 관계식으로 된 표시에서 이것을 얻는다. 40.1절은 딘킨 도형의 자기동형이 e_i, f_i, h_i 의 자리를 바꾸는 리 대수의 자기동형을 준다고 적는다. 예 '단순근의 자리를 바꾸는 동형사상' 은 그 A₂ 형의 경우이다."
+  - ref: geck-construction-of-semisimple-lie-algebras
+    loc: "Section 4, Remark 4.8, p.9"
+    checked: original
+    note: "근계에서 만든 리 대수에서 (3)의 슈발레 대합을 얻는 다른 길이다. 공간의 기저에서 근의 부호를 바꾸는 사상 ω 로 켤레를 취한다. 이 항목은 동형 정리에서 얻으므로 L 이 어떻게 주어졌는지와 상관없다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

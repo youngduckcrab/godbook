@@ -11,13 +11,21 @@ requires: [simple-lie-algebra, radical-of-a-lie-algebra, lie-algebra, lie-algebr
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "24절 Serre relations, 24.2 The Serre presentation for semisimple Lie algebras, Corollary 24.4, p.125"
+    loc: "24절 Construction of a semisimple Lie algebra from a Dynkin diagram, 24.2 The Serre presentation for semisimple Lie algebras, Corollary 24.4, p.125; 21절 Root systems, 21.3 Root systems of rank 2, Theorem 21.9 의 증명 다음 글, p.106; 23절 Dynkin diagrams, Remark 23.18, p.121"
     checked: original
-    note: "단순 리 대수의 동형류가 딘킨 도형과 하나씩 짝지어진다는 결론이다. 이 항목은 동형류의 집합을 말하지 않고, 단순 리 대수마다 형이 정확히 하나 있고 형이 같은 것이 동형인 것과 같다고 진술한다."
+    note: "단순 리 대수의 동형류가 딘킨 도형과 하나씩 짝지어진다는 결론이다. 이 항목은 동형류의 집합을 말하지 않고, 단순 리 대수마다 형이 정확히 하나 있고 형이 같은 것이 동형인 것과 같다고 진술한다. (3)의 동형은 Remark 23.18 이 딘킨 도형의 동형 D₂ = A₁ × A₁, D₃ = A₃, B₂ = C₂ 로 적고, sp_4 와 so_5 가 동형이라는 것은 21.3절에도 있다."
   - ref: geck-construction-of-semisimple-lie-algebras
     loc: "Section 4, Theorem 4.6, p.8"
     checked: original
     note: "형마다 단순 리 대수가 있다는 부분에 쓴 만들기이다. 차원의 표는 이 항목에서 근의 개수로 계산했다."
+  - ref: geck-lie-algebras-and-chevalley-groups
+    loc: "Chapter 1, 1.6 The classical Lie algebras, Exercise 1.6.4, p.38, Theorem 1.6.9, p.41; Chapter 3, 3.2 Finite root systems, Exercise 3.2.18, p.135"
+    checked: original
+    note: "Theorem 1.6.9 는 반단순 리 대수가 sl_n, 고전 리 대수, 다섯 예외형 가운데 하나와 동형인 단순 리 대수들의 직접곱이라는 것과 예외형의 차원 14, 52, 78, 133, 248 을 적는다. 증명은 다른 교과서를 가리킨다. Exercise 1.6.4 는 (3)의 so_3, sp_2, so_4 에 관한 동형이다. Exercise 3.2.18 은 차원이 4, 5, 7 인 것이 없다는 문제이고, 예 '차원이 $6$인 반단순 리 대수' 의 마지막 문장과 같다."
+  - ref: hall-groups-and-representations
+    loc: "6장 The Representations of SU(3), and Beyond, 7절 Complex Semisimple Lie Algebras, Definition 6.23 앞의 글, p.115; 3장 Lie Algebras and the Exponential Mapping, 10절 Exercises, 연습문제 10, 11, p.51"
+    checked: original
+    note: "6장 7절은 so(4; C) 가 sl(2; C) 두 개의 직합과 동형이고 나머지 고전 리 대수는 단순이라고 증명 없이 적는다. 연습문제 10, 11 은 su(2) 가 so(3) 과 동형이고 sl(2; R) 과는 동형이 아니라는 것으로, 반례 '$\\mathbb{R}$ 위에서는 $3$차원 단순 리 대수가 하나가 아니다' 와 같은 대상이다. 출처의 힌트는 2차원 부분대수가 없다는 것이고, 이 항목은 ad-멱영인 원소가 없다는 것으로 구별한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

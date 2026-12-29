@@ -11,9 +11,13 @@ requires: [toral-subalgebra, automorphisms-from-nilpotent-elements, root-system-
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "20절 Structure of semisimple Lie algebras, II, 20.2 Conjugacy of Cartan subalgebras, Theorem 20.10, p.103, 20.1 Strongly regular (regular semisimple) elements, Lemma 20.4, p.100"
+    loc: "20절 Structure of semisimple Lie algebras, II, 20.2 Conjugacy of Cartan subalgebras, Theorem 20.10, p.103, 20.1 Strongly regular (regular semisimple) elements, Lemma 20.4, Lemma 20.5, p.100, Lemma 20.7, p.101; 44절 Maximal tori in compact groups, Cartan decomposition, 44.6 Cartan subalgebras in real semisimple Lie algebras, Exercise 44.19 의 (i), p.232"
     checked: original
-    note: "정칙 원소 위의 동치관계와 동치류가 열린집합이라는 것, 정칙 원소 전체의 연결로 끝맺는 짜임이 (1)의 증명과 같다. 출처는 연결된 리 군의 딸림 작용으로 옮기고, 이 항목은 멱영원에서 나온 자기동형이 생성하는 군으로 옮긴다. 출처의 Lemma 20.4 는 복소직선에서 유한 개의 점을 피하는 길이 있다고만 하고, 이 항목은 그 길을 포물선으로 적어 자연수 가운데 하나를 고르는 일로 바꾸었다."
+    note: "정칙 원소 위의 동치관계와 동치류가 열린집합이라는 것, 정칙 원소 전체의 연결로 끝맺는 짜임이 (1)의 증명과 같다. 출처는 연결된 리 군의 딸림 작용으로 옮기고, 이 항목은 멱영원에서 나온 자기동형이 생성하는 군으로 옮긴다. 출처의 Lemma 20.4 는 복소직선에서 유한 개의 점을 피하는 길이 있다고만 하고, 이 항목은 그 길을 포물선으로 적어 자연수 가운데 하나를 고르는 일로 바꾸었다. Exercise 44.19 의 (i)은 sl_n(R) 에서 서로 켤레가 아닌 카르탕 부분대수를 들며, n = 2 이면 반례 '$\\mathbb{R}$ 위에서는 같은 방법이 통하지 않는다' 의 두 부분대수이다. 출처는 행렬의 고윳값을 보게 하고, 이 항목은 ad 의 고윳값을 본다."
+  - ref: hall-groups-and-representations
+    loc: "6장 The Representations of SU(3), and Beyond, 7절 Complex Semisimple Lie Algebras, Theorem 6.25, p.115"
+    checked: original
+    note: "두 카르탕 부분대수를 옮기는 리 대수의 자기동형이 있다는 것을 증명 없이 적는다. (1)은 그 자기동형을 멱영원에서 나온 것들의 합성으로 고를 수 있다는 것까지 말한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
