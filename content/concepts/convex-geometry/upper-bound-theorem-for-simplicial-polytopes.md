@@ -13,11 +13,11 @@ sources:
   - ref: gallier-convex-sets
     loc: "7.4 절, p.130; Theorem 7.12 와 Proposition 7.13, p.133; Theorem 7.14 와 Corollary 7.15, p.134"
     checked: original
-    note: "(2)는 Theorem 7.14 의 부등식이다. 출처는 그 증명을 싣지 않고 껍질 벗기기(shelling)를 쓰는 증명이 다른 책에 있다고 적는다. 이 항목의 증명은 단순 다포체의 패싯의 합을 쓰며, 이 사이트가 적은 것이다. (4)는 Theorem 7.12 를 단체 다포체로 좁힌 것이고, 출처의 정리는 모든 다포체에 대한 것이다. (5)의 (c)에서 (a)로 가는 것은 Theorem 7.12 의 마지막 문장을 단체 다포체로 좁힌 것에 해당한다. (4)의 패싯의 수의 식은 Corollary 7.15 의 패싯의 식에서 접은 합을 편 꼴이다."
+    note: "(2)는 Theorem 7.14 의 부등식이다. 출처는 그 증명을 싣지 않고 껍질 벗기기(shelling)를 쓰는 증명이 다른 책에 있다고 적는다. 이 항목의 증명은 단순 다포체의 패싯의 합을 쓴다. (4)는 Theorem 7.12 를 단체 다포체로 좁힌 것이고, 출처의 정리는 모든 다포체에 대한 것이다. (5)의 (c)에서 (d)로 가는 것은 Theorem 7.12 의 마지막 문장을 단체 다포체로 좁힌 것이다. Theorem 7.14 의 등호에 대한 문장은 (a)와 (d)에 이어진다. (4)의 패싯의 수의 식은 Corollary 7.15 의 패싯의 식에서 접은 합을 편 꼴이다."
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "5.3 절, Theorem 5.3.1, p.87"
+    loc: "5.2 절의 다섯째 예 (Cyclic polytope), p.86; 5.3 절, Theorem 5.3.1, p.87"
     checked: original
-    note: "모든 다포체에 대한 정리를 증명 없이 적는다."
+    note: "두 곳 모두 모든 다포체에 대한 정리를 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

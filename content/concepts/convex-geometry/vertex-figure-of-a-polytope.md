@@ -13,7 +13,11 @@ sources:
   - ref: ardila-algebraic-and-geometric-methods
     loc: "5.1 절, 'The face lattice', p.83–84"
     checked: original
-    note: "출처는 구간 [F, P] 와 [F, G] 가 어떤 다포체의 면 순서격자와 순서동형이라는 것(p.83)과, F 가 꼭짓점 v 일 때 v 를 다른 꼭짓점과 가르는 초평면 H 로 자른 P ∩ H 가 그런 다포체라는 것(p.84)을 증명 없이 적는다. 앞의 것이 (4), 뒤의 것이 (2)이다. 출처는 그 다포체를 face figure P/F 라 하고 극쌍대로도 만든다. 이 항목은 꼭짓점 도형만 쓰고, P 와 P ∩ H 를 부등식으로 적어 등호로 정한 집합을 견주는 방법으로 증명한다."
+    note: "출처는 구간 [F, P] 와 [F, G] 가 어떤 다포체의 면 순서격자와 순서동형이라는 것(p.83)과, F 가 꼭짓점 v 일 때 v 를 다른 꼭짓점과 가르는 초평면 H 로 자른 P ∩ H 가 그런 다포체라는 것(p.84)을 증명 없이 적는다. 앞의 것이 (4), 뒤의 것이 (2)이다. 출처는 [F, P] 를 면 순서격자로 갖는 다포체를 face figure P/F 라 하고 극쌍대로도 만든다. 이 항목은 꼭짓점 도형만 쓰고, P 와 P ∩ H 를 부등식으로 적어 등호로 정한 집합을 견주는 방법으로 증명한다."
+  - ref: ziegler-extremal-constructions-f-vectors
+    loc: "3.3 절, Definition 3.6 과 Proposition 3.8 앞의 목록, p.41–42"
+    checked: original
+    note: "출처는 모서리마다 점을 하나씩 골라 꼭짓점 v 를 품는 모서리의 점들이 한 초평면 위에 있게 할 때, 그 점들의 볼록 껍질이 v 에서의 vertex figure 라고 적는다. (2)에서 꼭짓점 도형의 꼭짓점이 v 를 품는 모서리에 대응하는 것과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

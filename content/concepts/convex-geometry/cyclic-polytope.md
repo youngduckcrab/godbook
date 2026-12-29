@@ -18,6 +18,10 @@ sources:
     loc: "5.2 절의 다섯째 예 (Cyclic polytope), p.85–86"
     checked: original
     note: "출처는 좌표가 1, t, …, t^{d−1} 인 점으로 정하므로 첫 좌표가 늘 1 이고 차원이 d − 1 이다. d/2 개 이하의 꼭짓점이 면을 이룬다는 것을 증명 없이 적는다."
+  - ref: ziegler-extremal-constructions-f-vectors
+    loc: "Lecture 2 의 Example 2.6, p.27"
+    checked: original
+    note: "출처는 차수가 d 인 곡선 위의 점 n > d 개의 볼록 껍질을 순환 다포체라 하고 d 가 짝수인 경우를 다룬다. k ≤ d/2 이면 점 k개를 어떻게 골라도 (k − 1)차원 면이 된다는 것을 적으며, 이것이 (4)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

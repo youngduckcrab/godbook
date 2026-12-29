@@ -13,7 +13,7 @@ sources:
   - ref: gallier-convex-sets
     loc: "7.3 절, p.124–126; Definition 7.5, p.126; Theorem 7.8, p.127"
     checked: original
-    note: "정의의 식은 Definition 7.5 와 같다. 출처의 이항계수의 아래 수는 d − k 이고 이 항목은 대칭인 k − i 로 적는다. 출처는 (d − 1)차원 단체 복합체에서 정하고 이 항목은 단체 다포체에서만 정한다. (1)의 첫 식은 p.125 의 식 (∗)이다. 성분이 0 이상이라는 것과 대칭을 출처는 껍질 벗기기(shelling)로 얻고, 이 항목은 면 순서격자를 뒤집어 단순 다포체에서 옮긴다."
+    note: "정의의 식은 Definition 7.5 와 같다. 출처의 이항계수의 아래 수는 d − k 이고 이 항목은 대칭인 k − i 로 적는다. 출처는 (d − 1)차원 단체 복합체에서 정하고 이 항목은 단체 다포체에서만 정한다. (1)의 첫 식은 p.125 의 식 (∗)이다. p.126 은 h₀ = 1, h₁ = f₀ − d 와 성분의 합이 f_{d−1} 이라는 것을 적으며, (4)에 있다. 성분이 0 이상이라는 것과 대칭을 출처는 껍질 벗기기(shelling)로 얻고, 이 항목은 면 순서격자를 뒤집어 단순 다포체에서 옮긴다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "5.3 절, 'h-vectors', p.87"
     checked: original

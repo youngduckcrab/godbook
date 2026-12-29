@@ -13,11 +13,15 @@ sources:
   - ref: gallier-convex-sets
     loc: "7.3 절, Definition 7.5, p.126; 7.4 절, Theorem 7.14 와 Corollary 7.15, p.134"
     checked: original
-    note: "정의와 위 한계의 식을 출처와 견주었다. 이 항목의 계산은 이 사이트가 한 것이다."
+    note: "단체 다포체의 h-벡터의 정의는 Definition 7.5 이다. (3)의 h₀, h₁, h₂ 는 Theorem 7.14 의 위 한계에 d = 5 를 넣은 값과 같고, 면의 수의 일반적인 식은 Corollary 7.15 에 있다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "5.1 절, Example 5.1.2, p.82"
     checked: original
-    note: "정육면체와 교차다포체의 정의를 견주었다."
+    note: "출처는 정육면체와 교차다포체를 부등식과 볼록 껍질로 적는다. 출처의 정육면체는 [−1, 1]^d 이다."
+  - ref: ziegler-extremal-constructions-f-vectors
+    loc: "Lecture 3 의 Example 3.1, p.36; 4.1 절, p.49"
+    checked: original
+    note: "p.36 의 4차원 교차다포체의 면의 수 (8, 24, 32, 16) 과 p.49 의 4차원 순환 다포체의 면의 수의 식에 n = 8 을 넣은 것이 예시 '4차원에서 꼭짓점이 여덟 개인 두 다포체'의 표와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

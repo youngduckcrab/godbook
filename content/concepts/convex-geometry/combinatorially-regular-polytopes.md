@@ -18,6 +18,10 @@ sources:
     loc: "7장 Theorem 7.13, p.165"
     checked: original
     note: "출처는 정다면체에 대하여 v = 2e/m, f = 2e/n 을 오일러 관계에 넣어 1/m + 1/n = 1/e + 1/2 을 얻고 다섯 경우를 적는다. (1)과 (2)의 계산이 같다. 출처의 m 은 꼭짓점에 모이는 모서리의 수, n 은 면의 변의 수여서 이 항목의 q, p 이다."
+  - ref: ziegler-extremal-constructions-f-vectors
+    loc: "Lecture 1 의 Exercise 1.6, p.24"
+    checked: original
+    note: "모든 2차원 면이 육각형인 3차원 다포체를 묻는 부분이 확인 질문 '육각형으로만 된 다포체'와 이웃한 문제이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

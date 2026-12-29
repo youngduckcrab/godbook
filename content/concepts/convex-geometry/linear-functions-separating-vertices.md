@@ -11,13 +11,17 @@ requires: [coefficients-of-polynomial-function, counting-by-fibres, archimedean-
 proof: full
 sources:
   - ref: beck-haase-sottile-brion
-    loc: "5절, 식 (15)와 (16) 사이, p.12"
+    loc: "Lawrence–Varchenko 공식의 문단, p.4; 'Valuations' 절, 식 (15)와 (16) 사이, p.12"
     checked: original
-    note: "출처는 일반적인(generic) 방향 벡터 ξ 를 잡으면 면마다 ξ 와의 내적이 한 꼭짓점에서 최댓값을 갖는다고 적고, 그 벡터가 있다는 것을 따로 증명하지 않는다. (3)의 (i)이 이 문장에 해당한다. (1)과 (2)는 그런 벡터를 식으로 적은 것이고, 이 항목의 증명은 이 사이트가 적은 것이다."
+    note: "p.4 는 단순 다포체에서 어느 모서리와도 수직이 아닌 방향 벡터 ξ 를 잡고, 꼭짓점마다 모서리를 ξ 와의 내적의 부호로 나눈다. 이 항목에서 꼭짓점의 모서리를 올라가는 것과 내려가는 것으로 나누는 것과 같다. p.12 는 일반적인(generic) 방향 벡터 ξ 를 잡으면 면마다 ξ 와의 내적이 한 꼭짓점에서 최댓값을 갖는다고 적고, 그 벡터가 있다는 것을 따로 증명하지 않는다. (3)의 (i)이 이 문장에 해당한다. (1)과 (2)는 그런 벡터를 식으로 적은 것이다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "5.1 절, 'Faces', p.83"
     checked: original
     note: "선형함수가 가장 큰 값을 갖는 점들로 면을 정하는 것이 이 항목의 면과 같다."
+  - ref: gallier-convex-sets
+    loc: "7.1 절 Proposition 7.3 과 그 앞의 문단, p.116–117"
+    checked: original
+    note: "출처는 점을 (λ, λ², …, λ^d) 만큼 움직여 일반 위치에 있는 직선을 얻으며, 영이 아닌 다항식의 근이 유한 개라는 것을 쓴다. (1)에서 c_t 의 거듭제곱을 고르는 것과 같은 방법이고, 구하는 대상은 직선으로 이 항목과 다르다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

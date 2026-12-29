@@ -14,6 +14,10 @@ sources:
     loc: "5.1 절, 'The face lattice', p.83"
     checked: original
     note: "출처는 면 순서격자의 모든 구간이 어떤 다포체의 면 순서격자와 순서동형이라고 증명 없이 적는다. 이 항목은 그 가운데 차원의 차가 2인 구간을 따로 진술한 것이다. 이때 그 다포체는 선분이다."
+  - ref: ziegler-extremal-constructions-f-vectors
+    loc: "3.2 절, Definition 3.4 뒤의 문단, p.39"
+    checked: original
+    note: "출처는 4차원 다포체에서 2차원 면이 두 패싯에 들므로 그 면에서 다포체까지의 구간이 언제나 boolean 이라고 적는다. (1)에서 G 가 다포체 자신이고 F 가 2차원 면인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

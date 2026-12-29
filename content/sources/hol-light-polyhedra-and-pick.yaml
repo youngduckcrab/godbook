@@ -1,9 +1,9 @@
 type: web
 authors: [John Harrison]
-title: "HOL Light — 100/ 폴더의 오일러 관계와 픽의 정리 파일"
+title: "HOL Light — 100/ 폴더의 오일러 관계, 픽의 정리, 다섯 정다면체 파일"
 edition: "GitHub 저장소 jrh13/hol-light 의 커밋 c5a0d88b2d138039a37a7656c879bacaaab98c5c"
 year: 2026
 url: https://github.com/jrh13/hol-light
 access: open
 license: HOL Light 의 BSD 꼴 허락 (저장소의 LICENSE 파일)
-note: "쪽 번호가 없으므로 loc 는 '정리 이름, 100/<파일>.ml:<줄>'로 적는다. 저자는 저장소 LICENSE 의 저작권 표시를 따랐다. polyhedron.ml 의 머리 주석은 'Formalization of Jim Lawrence's proof of Euler's relation.' 이다. EULER_POINCARE_FULL(2100), EULER_RELATION(2178), PICK_ELEMENTARY_TRIANGLE(343), PICK_TRIANGLE(545), PICK(3079). 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다. sha256: polyhedron.ml 266cd95c83c1620d4a358416e6db887a929a1da8c829357250aaa6cd82f9fb69, pick.ml 2b9d45cc0ad88eb7d09c5b70cab39b559089f25d412f4c7bd3d23874cecd6c72"
+note: "쪽 번호가 없으므로 loc 는 '정리 이름, 100/<파일>.ml:<줄>'로 적는다. 저자는 저장소 LICENSE 의 저작권 표시를 따랐다. polyhedron.ml 의 머리 주석은 'Formalization of Jim Lawrence's proof of Euler's relation.' 이고, platonic.ml 의 것은 'The five Platonic solids exist and there are no others.' 이다. EULER_POINCARE_FULL(2100), EULER_RELATION(2178), PICK_ELEMENTARY_TRIANGLE(343), PICK_TRIANGLE(545), PICK(3079), PLATONIC_SOLIDS_LIMITS(platonic.ml, 1626), PLATONIC_SOLIDS(platonic.ml, 1829). 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다. sha256: polyhedron.ml 266cd95c83c1620d4a358416e6db887a929a1da8c829357250aaa6cd82f9fb69, pick.ml 2b9d45cc0ad88eb7d09c5b70cab39b559089f25d412f4c7bd3d23874cecd6c72, platonic.ml ec208c94ef8069c4085479ce575f4954bede5a00de9e75febae14e6e89c41c36"

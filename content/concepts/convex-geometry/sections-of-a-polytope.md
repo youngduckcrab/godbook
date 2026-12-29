@@ -13,11 +13,15 @@ sources:
   - ref: ardila-algebraic-and-geometric-methods
     loc: "5.1 절, 'Faces' 의 목록, p.83; 'The face lattice', p.84"
     checked: original
-    note: "출처 p.83 은 다포체가 면들의 상대 내부의 서로소인 합집합이라는 것을 증명 없이 적는다. (2)의 증명이 이 사실을 단면과 원래의 다포체에 함께 쓴다. p.84 는 꼭짓점 하나를 나머지 꼭짓점과 가르는 초평면으로 자른 단면 P ∩ H 를 그 꼭짓점의 face figure 로 드는데, 단면의 면이 무엇인지는 그 자리에서 증명하지 않는다. 이 항목은 초평면이 꼭짓점을 지나는 경우와 받치는 경우까지 함께 다룬다. 증명은 출처의 것이 아니다."
+    note: "출처 p.83 은 다포체가 면들의 상대 내부의 서로소인 합집합이라는 것을 증명 없이 적는다. (2)의 증명이 이 사실을 단면과 원래의 다포체에 함께 쓴다. p.84 는 꼭짓점 하나를 나머지 꼭짓점과 가르는 초평면으로 자른 단면 P ∩ H 를 그 꼭짓점의 face figure 로 드는데, 단면의 면이 무엇인지는 그 자리에서 증명하지 않는다. 이 항목은 초평면이 꼭짓점을 지나는 경우와 받치는 경우까지 함께 다룬다."
   - ref: hol-light-polyhedra-and-pick
     loc: "EULER_POINCARE_LEMMA 의 증명, 100/polyhedron.ml:1827–1835"
     checked: original
     note: "형식 증명은 다포체 p 를 밑으로 하는 뿔 s 의 면 f 를 첫째 좌표가 1 인 초평면으로 자른 것이 p 의 면이라는 것을 라이브러리의 정리 FACE_OF_SLICE 에서 얻는다. (2)의 (i)과 같은 꼴의 사실이다. 이 항목은 다포체를 자르고, 부등식의 등호를 견주어 증명한다."
+  - ref: gallier-convex-sets
+    loc: "4.1 절, Proposition 4.5 뒤의 문단, p.49"
+    checked: original
+    note: "출처는 유계인 다면체 A 와 만나는 초평면 H 에 대하여 H ∩ A 도 유계인 다면체이고 그 패싯이 A 의 패싯 F 에 대한 H ∩ F 꼴이라고 증명 없이 적는다. (2)를 단면의 패싯에 쓴 것과 이어진다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

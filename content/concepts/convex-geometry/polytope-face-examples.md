@@ -18,6 +18,10 @@ sources:
     loc: "4.1 절, n-cube 와 n-cross-polytope 의 정의, p.45–46; 6.1 절 Definition 6.1, p.95"
     checked: original
     note: "Definition 6.1 은 단체의 면을 꼭짓점의 부분집합이 생성하는 단체로 정하고 공집합도 면으로 약속한다. (1)은 선형함수의 최댓값으로 정한 면이 이것과 같다는 것이다. p.45–46 은 성분의 절댓값이 1 이하인 점 전체와, 절댓값의 합이 1 이하인 점 전체를 정의한다."
+  - ref: ziegler-extremal-constructions-f-vectors
+    loc: "Lecture 2 의 Examples 2.4, 2.5, p.27; Lecture 3 의 Example 3.1, p.36"
+    checked: original
+    note: "Example 2.4 와 2.5 는 단체와 교차다포체의 면의 수를 이항계수로 적으며, (1)과 (3)의 개수와 같다. 출처의 단체는 차원이 d − 1 이다. Example 3.1 은 4차원의 단체, 정육면체, 교차다포체의 면의 수를 (5, 10, 10, 5), (16, 32, 24, 8), (8, 24, 32, 16) 으로 적으며, 예시 '4차원까지의 개수'의 d = 4 인 경우와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

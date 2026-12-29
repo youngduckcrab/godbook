@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 relative interior 를 다포체가 펼치는 아핀 부분공간 aff(P)의 부분집합으로 본 위상의 내부로 정하고, 다포체가 면들의 relative interior 의 서로소인 합집합이라는 것을 증명 없이 적는다. (4)가 이 문장에 해당한다. 이 항목은 진면을 빼는 것으로 정하므로 정의가 다르며, (3)은 차원이 공간의 차원과 같을 때 위상의 내부와 같다는 것이다."
   - ref: gallier-convex-sets
-    loc: "4.1 절 Proposition 4.6 의 각주, p.49; 6.1 절 Definition 6.1, p.95"
+    loc: "4.1 절 Proposition 4.6 의 각주, p.49; 6.1 절 Definition 6.1 과 그 뒤의 문단, p.95–96"
     checked: original
-    note: "출처의 각주는 볼록집합의 relative interior 를 affine hull 안에서의 내부로 정한다. Definition 6.1 은 단체의 내부를 단체에서 facet 들의 합집합을 뺀 것으로 정하는데, 이것은 이 항목의 정의를 단체에 쓴 것과 같은 꼴이다."
+    note: "출처의 각주는 볼록집합의 relative interior 를 affine hull 안에서의 내부로 정한다. Definition 6.1 은 단체의 내부를 단체에서 facet 들의 합집합을 뺀 것으로 정하는데, 이것은 이 항목의 정의를 단체에 쓴 것과 같은 꼴이다. p.96 은 단체의 점이 내부에 드는 것이 무게중심 좌표가 모두 양수일 때라는 것과, 점마다 그것을 내부에 품는 면이 하나뿐이라는 것을 증명을 연습으로 남기고 적는다. 단체인 경우의 (2)와 (4)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

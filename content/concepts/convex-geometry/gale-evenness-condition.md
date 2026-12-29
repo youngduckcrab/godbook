@@ -18,6 +18,10 @@ sources:
     loc: "5.2 절의 다섯째 예 (Cyclic polytope), p.86"
     checked: original
     note: "출처는 패싯이 이 조건을 만족하는 d개짜리 부분집합의 볼록 껍질이라는 것과 조합적 구조가 매개변수와 상관없다는 것을 증명 없이 적는다. 출처는 첫 좌표가 1 인 점 (1, t, …, t^{d−1}) 으로 정하므로 차원이 d − 1 인데 부분집합의 크기는 d 로 적는다. 이 항목은 다포체의 차원과 부분집합의 크기를 모두 d 로 맞춘다."
+  - ref: ziegler-extremal-constructions-f-vectors
+    loc: "Lecture 2 의 Example 2.6, p.27, Figure 2.3, p.29"
+    checked: original
+    note: "출처는 d 가 짝수일 때 패싯이 이웃한 두 점의 쌍 d/2 개로 정해진다고 적는다. 곡선이 초평면을 고른 d개의 점에서만 건너므로 나머지 점이 한쪽에 있으려면 고른 점이 이웃한 쌍으로 나뉘어야 한다는 설명이며, 맨 처음과 맨 끝의 점도 이웃으로 친다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

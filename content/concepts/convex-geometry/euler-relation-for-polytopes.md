@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "앞의 것은 차원이 공간의 차원과 같은 다포체에서 (1)의 식이고, 뒤의 것은 ℝ³ 의 3차원 다포체에서 꼭짓점의 수와 2차원 면의 수의 합에서 모서리의 수를 빼면 2 라는 것이다. (4)의 (iii)에 해당한다. 증명은 초평면들이 공간을 나눈 조각들의 교대합을 쓰는 것으로 이 항목과 다르다."
   - ref: afp-polytopes-and-pick
-    loc: "Euler_Poincare_full, Euler_Formula.thy:1579–1582"
+    loc: "Euler_Poincare_full, Euler_Formula.thy:1579–1582; Euler_relation, Euler_Formula.thy:1626–1629"
     checked: original
-    note: "차원이 공간의 차원과 같은 다포체에서 (1)의 식이다. 파일의 첫머리는 HOL Light 에서 옮긴 것이라고 적는다."
+    note: "앞의 것은 차원이 공간의 차원과 같은 다포체에서 (1)의 식이고, 뒤의 것은 3차원 공간의 3차원 다포체에서 (4)의 (iii)에 해당한다. 파일의 첫머리는 HOL Light 에서 옮긴 것이라고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

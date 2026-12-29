@@ -11,9 +11,9 @@ requires: [power-of-a-real-number, binomial-coefficient, sum-over-a-finite-set, 
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "7.3 절의 첫머리, p.123; Theorem 7.8, p.127"
+    loc: "7.3 절의 첫머리, p.123; Theorem 7.8 과 그 앞의 문단, p.127; 그 뒤의 글, p.129"
     checked: original
-    note: "출처의 정리는 단체 다포체의 것이다. 이 항목은 단순 다포체에서 진술하고, 단체 다포체로 옮기는 것은 단체 다포체의 h-벡터 항목이 한다. 출처의 증명은 껍질 벗기기(shelling)의 차례를 거꾸로 하면 h_k 에 드는 것이 h_{d−k} 에 든다는 것이고, 이 항목은 선형함수의 부호를 바꾼다. 거꾸로 세어도 h-벡터가 같다는 것을 쓰는 점이 서로 같다. h_0 = h_d 가 오일러 관계와 같다는 (3)도 출처의 정리에 있다. 역사 문단은 p.123 에 따른다."
+    note: "출처의 정리는 단체 다포체의 것이다. 이 항목은 단순 다포체에서 진술하고, 단체 다포체로 옮기는 것은 단체 다포체의 h-벡터 항목이 한다. 출처의 증명은 껍질 벗기기(shelling)의 차례를 거꾸로 하면 h_k 에 드는 것이 h_{d−k} 에 든다는 것이고, 이 항목은 선형함수의 부호를 바꾼다. 거꾸로 세어도 h-벡터가 같다는 것을 쓰는 점이 서로 같다. h_0 = h_d 가 오일러 관계와 같다는 (3)도 출처의 정리에 있다. p.127 의 d = 3 인 식과 p.129 의 d = 4 에서 h₁ = h₃ 을 푼 식 f₂ = 2f₃ 은 예시 '3차원에서는 패싯의 수가 나머지를 정한다'와 '4차원에서 h₁과 h₃이 같다는 말'을 단체 다포체 쪽에서 적은 것이다. 역사 문단은 p.123 에 따른다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "5.3 절, 'h-vectors', p.87"
     checked: original

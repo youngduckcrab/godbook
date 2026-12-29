@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 정육면체와 교차다포체를 부등식과 꼭짓점으로 나란히 적고, 둘의 닮은 점이 극쌍대의 한 예라고 적는다. (2)의 앞부분이 그 내용이다."
   - ref: gallier-convex-sets
-    loc: "7.4 절 Proposition 7.10 과 그 아래 문단, p.131–132"
+    loc: "4.1 절, Proposition 4.4 의 Remark 다음 문장, p.47; 7.4 절 Proposition 7.10 과 그 아래 문단, p.131–132"
     checked: original
-    note: "출처는 차원이 4 이상인 순환 다포체에서 어느 두 꼭짓점도 이웃한다는 것을 적으며, 이것이 (4)의 모서리에 대한 내용이다. 이 항목은 4차원의 패싯의 수를 게일의 짝수 조건으로 센다."
+    note: "p.47 은 단체의 극쌍대가 단체이고 n-cube 의 극쌍대가 n-cross polytope 라는 것의 확인을 독자에게 맡긴다. 뒤의 것이 (2)이고, 앞의 것이 확인 질문 '단체의 극쌍대'의 내용이다. 출처는 차원이 4 이상인 순환 다포체에서 어느 두 꼭짓점도 이웃한다는 것을 적으며, 이것이 (4)의 모서리에 대한 내용이다. 이 항목은 4차원의 패싯의 수를 게일의 짝수 조건으로 센다."
+  - ref: ziegler-extremal-constructions-f-vectors
+    loc: "Lecture 4 의 첫머리, p.47; 4.1 절, p.49"
+    checked: original
+    note: "p.49 는 4차원 순환 다포체의 면의 수를 n 의 식으로 증명 없이 적으며, (4)의 네 식과 같다. p.47 은 n = 5, 7, 9 인 경우의 수를 적고, 예시 '꼭짓점이 일곱 개와 여덟 개인 4차원 순환 다포체'의 n = 5, 7 인 경우와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

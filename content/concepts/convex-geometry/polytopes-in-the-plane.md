@@ -13,11 +13,15 @@ sources:
   - ref: ardila-algebraic-and-geometric-methods
     loc: "5.1 절, 'Faces' 의 목록, p.83"
     checked: original
-    note: "출처의 목록은 모든 차원의 다포체에 대한 것이고, 이 항목은 그 가운데 면이 facet 들의 교집합이라는 것과 면의 vertex 에 관한 것을 2차원에서 쓴다. (1)의 두 가지로 세기와 (2)–(4)의 증명은 출처의 것이 아니다."
+    note: "출처의 목록은 모든 차원의 다포체에 대한 것이고, 이 항목은 그 가운데 면이 facet 들의 교집합이라는 것과 면의 vertex 에 관한 것을 2차원에서 쓴다. 출처는 목록의 사실들을 증명 없이 적는다."
   - ref: afp-polytopes-and-pick
     loc: "pick_split_path_union_main, Pick.thy:145"
     checked: original
     note: "형식 증명은 볼록이 아니어도 되는 단순 다각형을 꺾은선으로 둘로 나누고, 세 다각형 가운데 둘에서 픽의 공식이 성립하면 나머지에서도 성립한다는 것을 보인다. 이 항목의 (3)과 (4)는 볼록다각형을 한 꼭짓점의 두 이웃을 잇는 선분으로 나누는 경우이며, 격자점은 말하지 않고 나누는 방식만 적는다."
+  - ref: gallier-convex-sets
+    loc: "7.4 절 첫머리, p.130"
+    checked: original
+    note: "출처는 d = 2 이면 다포체가 다각형이고 꼭짓점의 수와 모서리의 수가 같다고 증명 없이 적는다. (1)의 (ii)의 앞부분이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

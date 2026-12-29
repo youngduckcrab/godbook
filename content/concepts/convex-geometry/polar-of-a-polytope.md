@@ -11,13 +11,17 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "3.3 절 Definition 3.4, p.38, Proposition 3.20, p.39; 4.1 절 Proposition 4.3, p.46; 4.2 절 Corollary 4.8, p.50, Corollary 4.9, p.51"
+    loc: "3.3 절 Definition 3.4, p.38, Proposition 3.20, p.39; 4.1 절 Proposition 4.3, p.46, Proposition 4.4, p.47; 4.2 절 Corollary 4.8, p.50, Corollary 4.9, p.51"
     checked: original
-    note: "출처는 임의의 부분집합 A 에 대해 A* 를 정하고 polar dual 이라 부른다. 원점을 품은 공의 반지름으로 유계와 내부를 보이고 엄격한 분리로 A** = A 를 보이는 방법은 Proposition 3.20 의 증명과 같다. (1)과 (2)는 Proposition 4.3 과 Corollary 4.8 의 내용이다. (3)은 Corollary 4.9 의 내용이고, 출처는 앞의 명제들에서 바로 나온다고 적는다. 이 항목은 면의 짝을 직접 정하고 차원을 ⋖ 로 이은 열의 길이로 구한다. 출처의 기호 A* 대신 다른 뜻의 별표와 겹치지 않는 기호를 쓴다."
+    note: "출처는 임의의 부분집합 A 에 대해 A* 를 정하고 polar dual 이라 부른다. 원점을 품은 공의 반지름으로 유계와 내부를 보이고 엄격한 분리로 A** = A 를 보이는 방법은 Proposition 3.20 의 증명과 같다. (1)과 (2)는 Proposition 4.3 과 Corollary 4.8 의 내용이다. Proposition 4.4 는 유한 개의 점의 볼록 껍질의 polar dual 을 그 점들이 정하는 부등식들로, 오른쪽이 1 인 부등식들로 정한 다면체의 polar dual 을 그 계수들과 원점의 볼록 껍질로 적은 것으로 (1), (4)와 이어진다. (3)은 Corollary 4.9 의 내용이고, 출처는 앞의 명제들에서 바로 나온다고 적는다. 이 항목은 면의 짝을 직접 정하고 차원을 ⋖ 로 이은 열의 길이로 구한다. 출처의 기호 A* 대신 다른 뜻의 별표와 겹치지 않는 기호를 쓴다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "5.1 절, 'Polar polytopes' 와 'The face lattice', p.83–84"
     checked: original
     note: "극쌍대의 기호는 이 출처의 것과 같다(p.83). 면의 짝은 출처가 p.84 에서 F^♦ 로 쓴다. 출처는 극쌍대의 꼭짓점과 패싯이 처음 다포체의 패싯과 꼭짓점이라는 것과 두 면 순서격자가 서로 거꾸로 된 순서라는 것을 증명 없이 적는다. 앞의 것이 (4), 뒤의 것이 (3)이다. 원점을 내부로 옮길 수 있다는 것은 p.83 의 각주 10 에 있다."
+  - ref: beck-haase-sottile-brion
+    loc: "'Valuations' 절의 극쌍대의 정의와 예 (1)–(4), p.10–11"
+    checked: original
+    note: "출처는 다면체에 같은 식으로 polar 를 정하고, 예 (3)에서 원점이 내부에 든 다포체의 면 F 의 짝을 polar 에서 F 의 점들과의 내적이 1 인 점 전체로 적는다. 이 항목의 면의 짝과 같은 꼴이다. 두 번 취해 처음으로 돌아오는 것이 원점을 품을 때뿐이라는 것도 적으며, 그 예 (4)의 [1, 2] 는 반례 '원점이 내부에 없는 선분'의 것이다. 출처는 [1, 2] 의 polar 를 [0, 1/2] 로 적는데, 출처의 정의를 계산하면 1/2 이하인 수 전체이고 반례는 이것을 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
