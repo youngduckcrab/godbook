@@ -1,0 +1,10 @@
+type: paper
+authors: ["F. G. Garvan"]
+title: "A New Approach to the Dyson Rank Conjectures"
+edition: "arXiv:2012.06676v1"
+year: 2020
+url: https://arxiv.org/abs/2012.06676
+arxiv: "2012.06676"
+access: open
+license: "CC BY 4.0"
+note: "20쪽 논문이다. 인쇄된 쪽 = PDF 쪽이다. 1절 pp. 1–2 가 분할의 랭크의 정의, 다이슨의 추측과 그것을 증명한 사람을 적는다. 크랭크는 이름만 말하고 정의하지 않는다. 2026-12-29 에 받은 PDF 의 sha256 은 2ed6ad7634fea5f7ebea418e2df389c02aaec8b0e5141f61932e489f6b9c3257 이다."

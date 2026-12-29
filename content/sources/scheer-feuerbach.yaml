@@ -1,0 +1,10 @@
+type: paper
+authors: [Michael Scheer]
+title: "A Simple Vector Proof of Feuerbach's Theorem"
+edition: arXiv:1107.1152v1
+year: 2011
+url: https://arxiv.org/abs/1107.1152
+arxiv: "1107.1152"
+access: open
+license: arXiv 의 비독점 배포 허락 (열린 라이선스가 아니다)
+note: "무게중심좌표로 거리를 셈해 오일러 직선과 포이어바흐 정리를 보이는 글이다. PDF(6쪽, sha256 48d82ac12150404395dfe30e68dbb13b5df9b6459d28a106b05d29683e78360c)를 기준으로 삼고, 인쇄 쪽 번호는 PDF 쪽 번호와 같다."

@@ -1,0 +1,10 @@
+type: paper
+authors: ["Melvyn B. Nathanson"]
+title: "On Erdős's elementary method in the asymptotic theory of partitions"
+edition: "arXiv:math/0002171v1"
+year: 2000
+url: https://arxiv.org/abs/math/0002171
+arxiv: "math/0002171"
+access: open
+license: "arXiv 가 1991–2003 년 제출본 등에 두는 가정 허락(assumed-1991-2003). 열린 라이선스가 아니다"
+note: "14쪽 논문이다. 인쇄된 쪽 = PDF 쪽이다. 정해진 잉여류의 항만 쓰는 분할의 수의 로그의 점근식(Theorem 3, p. 13)을 에르되시의 귀납으로 증명한다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-29 에 받은 PDF 의 sha256 은 99db9ae18ed3314790bd0a18b8827474632322f8a5c6dd2d1fb1f228f196d6af 이다."

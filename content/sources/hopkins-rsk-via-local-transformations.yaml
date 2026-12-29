@@ -1,0 +1,10 @@
+type: paper
+authors: ["Sam Hopkins"]
+title: "RSK via local transformations"
+edition: "arXiv:2510.22082v1"
+year: 2025
+url: https://arxiv.org/abs/2510.22082
+arxiv: "2510.22082"
+access: open
+license: "CC BY 4.0"
+note: "17쪽 해설이다. 인쇄된 쪽 = PDF 쪽이다. loc 은 '<절 번호와 제목>, <번호>, p. <쪽>' 꼴로 적는다. 2절이 분할 모양의 표에 토글을 되풀이해 역평면분할을 만드는 전단사를, 3절이 훅 길이로 쓴 생성함수(Corollary 14)를 증명한다. 2026-12-29 에 받은 PDF 의 sha256 은 e649c49d9c9ff4137b8608feb35b8ecdecab9a8abbd28ce92adfa0da61e1365f 이다."

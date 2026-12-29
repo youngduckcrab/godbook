@@ -1,0 +1,10 @@
+type: paper
+authors: ["Robin Chapman"]
+title: "Franklin's argument proves an identity of Zagier"
+edition: "arXiv:math/0009036v1"
+year: 2000
+url: https://arxiv.org/abs/math/0009036
+arxiv: "math/0009036"
+access: open
+license: "arXiv 가 1991–2003 년 제출본 등에 두는 가정 허락(assumed-1991-2003). 열린 라이선스가 아니다"
+note: "5쪽 논문이다. 인쇄된 쪽 = PDF 쪽이다. 2절 pp. 2–3 이 오각수 정리의 프랭클린 대합과 그 예외인 분할을 정확히 적는다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-29 에 받은 PDF 의 sha256 은 5f21bc61cccf6eaf218f85369ebd1e9c4cb384463be0688e7673f907cbb95f29 이다."

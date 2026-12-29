@@ -1,0 +1,9 @@
+type: web
+authors: [John Harrison]
+title: "HOL Light — 100/ 폴더의 평면기하 파일"
+edition: "GitHub 저장소 jrh13/hol-light 의 커밋 c5a0d88b2d138039a37a7656c879bacaaab98c5c"
+year: 2026
+url: https://github.com/jrh13/hol-light
+access: open
+license: HOL Light 의 BSD 꼴 허락 (저장소의 LICENSE 파일)
+note: "포이어바흐 정리, 몰리 정리, 헤론 공식 등의 형식 증명의 원본 파일이다. morley.ml 의 머리 주석은 'Formalization of Alain Connes's paper \"A new proof of Morley's theorem\".' 이다. 저자는 저장소 LICENSE 의 저작권 표시를 따랐다. 쪽 번호가 없으므로 이 사이트의 loc 는 '정리 이름, 100/<파일>.ml:<줄>'로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 진술과 증명의 길을 가리키는 데만 쓴다. sha256: feuerbach.ml d1391bded699f87ed03ac6cc4d86e4cd39b121d98e669839bcc3b328a2bfb18a, morley.ml 9c49e7db8b439cd004e8604f978638dceba835e50eccbfc7c3219e17204356e6, heron.ml de7cd4bd92e9d6fa19076ae2195d58fe6c68901307a15da05c366bc0b2b40763, ptolemy.ml a60b58fb71379c8dc7d8d07683b1d376704c41453880da7183d871be69c18da7, ceva.ml 64f1e753aa7481cad8fa3962b41df69331ba415bb8ee97bd53b0e8eb693601a0, thales.ml a33f3ee54c333ffc5eb5add50d8bf5da680aaf51501c8c3f5a617f4bdf4856a4, chords.ml 31ee5d270c5d451707f3561134e9370188464ad86c7ddb5175c4415671e783d9, isosceles.ml d5ba9d75047e112113396e22534e24a7ba94b406591cdfa08b714931da0a4d84."
