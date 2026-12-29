@@ -5,10 +5,9 @@ summary: 평면의 콤팩트 집합 위에서 연속 로그가 있는지로 그 
 level: undergrad
 order: 65
 track: 해석
-requires: [language-of-math, linear-algebra, combinatorics-and-graphs, group-actions-and-sylow, analysis-intro, riemann-integral, differential-geometry-of-curves, topology-intro, topology-2, metric-spaces-and-completeness, multivariable-analysis, complex-numbers, complex-analysis, homotopy-and-fundamental-group, free-groups-and-covering-spaces, game-theory-intro]
+requires: [fourier-transform-and-zeta, complex-analysis-2, complex-analysis-3, number-theory-3, linear-algebra-3, multivariable-analysis-2, vector-calculus, language-of-math, linear-algebra, combinatorics-and-graphs, group-actions-and-sylow, analysis-intro, riemann-integral, differential-geometry-of-curves, topology-intro, topology-2, metric-spaces-and-completeness, multivariable-analysis, complex-numbers, complex-analysis, homotopy-and-fundamental-group, free-groups-and-covering-spaces, game-theory-intro]
 status: in-progress
 planned_units:
-  - 곡선의 안쪽
   - 경계까지 넓히기
   - 그린 정리, 유수 정리, 방향
   - 그래프의 그림
