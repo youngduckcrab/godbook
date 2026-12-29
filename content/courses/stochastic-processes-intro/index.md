@@ -5,13 +5,12 @@ summary: 끝없이 이어지는 우연한 과정을 하나의 확률공간에서
 level: undergrad
 order: 85
 track: 해석
-requires: [riemann-integral, language-of-math, analysis-intro, number-theory-intro, linear-algebra-2, polynomials-fields-and-galois, linear-algebra-4, series-and-power-series, lebesgue-integration, combinatorics-and-graphs, discrete-probability, field-theory-2, markov-chains, random-walks-and-electric-networks, ergodic-theory-intro]
+requires: [number-theory-3, mathematical-statistics-intro, riemann-integral, language-of-math, analysis-intro, number-theory-intro, linear-algebra-2, polynomials-fields-and-galois, linear-algebra-4, series-and-power-series, lebesgue-integration, combinatorics-and-graphs, discrete-probability, field-theory-2, markov-chains, random-walks-and-electric-networks, ergodic-theory-intro]
 status: in-progress
 planned_units:
   - 무한 시각의 마팅게일
   - 집중 부등식과 마팅게일의 응용
   - 정상분포와 수렴
-  - 포아송 과정
   - 연속시간 연쇄와 대기행렬
 ---
 
