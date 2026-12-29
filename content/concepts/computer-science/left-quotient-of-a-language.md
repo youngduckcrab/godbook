@@ -11,13 +11,17 @@ requires: [regular-expression, deterministic-finite-automaton, laws-of-language-
 proof: full
 sources:
   - ref: wingbrant-regular-languages-derivatives
-    loc: "1.4절, Definition 14 (ε 이 드는지), p.11; 1.5절, Definition 15, p.11, Theorem 11–12, pp.12–13, Theorem 13–14, p.14; 3.1절, pp.28–29 (글자를 지워 판정하기); 4.3절, Theorem 28, p.35"
+    loc: "1.4절, Definition 14 (ε 이 드는지), Theorem 10, p.11; 1.5절, Definition 15, p.11, Theorem 11–12, pp.12–13, Theorem 13–14, p.14; 2.1절, Theorem 17, p.17, Theorem 18, p.18; 2.3절, Example 4, p.23; 3.1절, pp.28–29 (글자를 지워 판정하기); 4.3절, Theorem 28, p.35"
     checked: original
-    note: "출처는 왼쪽 몫을 도함수(derivative)라 부르고 ∂ 로 쓴다. (2)의 규칙은 Theorem 12, (3)은 Theorem 14, (5)는 Theorem 28 에 해당한다. 별의 규칙은 출처가 거듭제곱마다의 식으로 보이고, 이 항목은 별의 단어에서 빈 단어가 아닌 첫 조각을 떼어 보인다. 출처의 정규표현식에는 교집합과 여집합의 기호도 있어 그 규칙도 식의 규칙에 들어간다."
+    note: "출처는 왼쪽 몫을 도함수(derivative)라 부르고 ∂ 로 쓴다. (1)은 Theorem 11 과 Theorem 13, (2)의 규칙은 Theorem 12, (3)은 Theorem 14, (5)는 Theorem 28 에 해당한다. (5)의 왼쪽 몫이 정규언어이고 유한 개라는 것을 출처는 오토마톤 없이 Theorem 17 과 Theorem 18 에서도 보인다. 별의 규칙은 출처가 거듭제곱마다의 식으로 보이고, 이 항목은 별의 단어에서 빈 단어가 아닌 첫 조각을 떼어 보인다. 출처의 정규표현식에는 교집합과 여집합의 기호도 있어 그 규칙도 식의 규칙에 들어간다. 예시 '빈 단어가 드는지 식에서 읽기'의 규칙은 식 (1.42)와 Theorem 10 이고, 확인 질문 '왼쪽 몫이 유한 개라는 것으로 어떤 언어가 정규언어가 아님을 보일 수 있을까요?'의 방법은 Example 4 에 있다."
   - ref: mathlib4-formal-languages
     loc: "Mathlib/Computability/MyhillNerode.lean:36 (leftQuotient), 40 (leftQuotient_nil), 44 (leftQuotient_append), 51 (leftQuotient_accepts_apply), 59 (finite_range_leftQuotient); RegularExpressions.lean:133 (matchEpsilon), 146 (deriv), 180 (rmatch), 300 (rmatch_iff_matches')"
     checked: original
-    note: "이름 '왼쪽 몫'은 leftQuotient 를 옮긴 것이다. (4)의 식의 규칙은 deriv, 판정은 rmatch_iff_matches' 에 해당한다."
+    note: "이름 '왼쪽 몫'은 leftQuotient 를 옮긴 것이다. (1)은 leftQuotient_nil 과 leftQuotient_append, (5)는 leftQuotient_accepts_apply 와 finite_range_leftQuotient, (4)의 식의 규칙은 deriv, 판정은 rmatch_iff_matches' 에 해당한다."
+  - ref: afp-formal-languages
+    loc: "Regular_Set.thy:332 (Deriv), 335 (Derivs), 344 (Deriv_empty 등), 354 (Der_conc), 359 (Deriv_star); Derivatives.thy:37 (lang_deriv), 48 (matcher_correctness)"
+    checked: original
+    note: "(2)의 규칙은 Regular_Set.thy 의 보조정리들, (4)는 lang_deriv 와 matcher_correctness 에 해당한다. 별의 규칙은 형식화가 별을 푼 등식과 곱의 규칙에서 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29

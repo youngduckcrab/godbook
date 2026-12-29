@@ -13,7 +13,7 @@ sources:
   - ref: bojanczyk-languages-finite-semigroups
     loc: "1.1절, pp.9–10, Theorem 1.7과 그 증명; p.11, Exercise 12, Exercise 13"
     checked: original
-    note: "(1)은 Theorem 1.7 이고 증명도 같다. (3)은 Exercise 13, 전사라는 가정을 뺄 수 없다는 것은 Exercise 12 이다. 출처는 두 문제를 풀지 않으므로 (3)의 증명과 반례는 이 항목에서 적었다."
+    note: "(1)은 Theorem 1.7 이고 증명도 같다. (3)은 Exercise 13, 반례 '전사가 아니면 준동형이 하나가 아닐 수 있다'는 Exercise 12 와 같은 물음이다. 출처의 두 연습문제에는 풀이가 없다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 작은 언어에서 구문 모노이드와 단어의 개수를 셈해 맞추고 곱과 합성의 순서를 다시 따졌다."
 updated: 2026-12-29

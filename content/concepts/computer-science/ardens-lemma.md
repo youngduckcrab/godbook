@@ -11,17 +11,17 @@ requires: [laws-of-language-operations, formal-language, string-of-symbols, well
 proof: full
 sources:
   - ref: wingbrant-regular-languages-derivatives
-    loc: "1.3절, Theorem 9 (Arden's Rule), p.10, Example 1, p.11; 4.3절, Example 14, pp.36–37"
+    loc: "1.3절, Theorem 9 (Arden's Rule)와 각주 2, p.10, Example 1, p.11; 4.3절, Example 14, pp.36–37"
     checked: original
-    note: "출처는 해가 된다는 것과 K 에 빈 단어가 없을 때 하나뿐이라는 것을 보인다. 유일성은 출처가 등식을 거듭 넣어 단어의 길이와 견주는데, 이 항목은 가장 짧은 어긋나는 단어를 잡는다. 출처의 Example 1 은 빈 단어가 있으면 단어 전체도 해라는 것이고, (3)은 그 경우의 해를 모두 적는다. 오토마톤의 상태마다 등식을 세워 푸는 방법은 출처의 Example 14 와 같고, 오토마톤은 다르다."
+    note: "출처는 해가 된다는 것과 K 에 빈 단어가 없을 때 하나뿐이라는 것을 보인다. 유일성은 출처가 등식을 거듭 넣어 단어의 길이와 견주는데, 이 항목은 가장 짧은 어긋나는 단어를 잡는다. 출처의 Example 1 은 빈 단어가 있으면 단어 전체도 해라는 것이고, (3)은 그 경우의 해를 모두 적는다. 오토마톤의 상태마다 등식을 세워 푸는 방법은 출처의 Example 14 와 같고, 오토마톤은 다르다. 반례 'X 가 왼쪽에 붙는 등식'의 꼴은 각주 2 에 있다."
   - ref: afp-formal-languages
-    loc: "Regular_Set.thy:460 (Arden_star_is_sol), 474 (Arden_sol_is_star), 495 (Arden)"
+    loc: "Regular_Set.thy:460 (Arden_star_is_sol), 474 (Arden_sol_is_star), 495 (Arden), 518 (reversed_Arden)"
     checked: original
-    note: "Arden 은 K 에 빈 단어가 없을 때 X 가 해인 것과 X = K^⋆M 인 것이 같다는 문장이고 (2)에 해당한다. 유일성의 증명은 위 출처와 같은 방식이다."
+    note: "Arden 은 K 에 빈 단어가 없을 때 X 가 해인 것과 X = K^⋆M 인 것이 같다는 문장이고 (2)에 해당한다. 유일성의 증명은 Wingbrant 의 것과 같은 방식이다. reversed_Arden 은 X 가 왼쪽에 붙는 등식의 해이다."
   - ref: moore-automata-languages-grammars
     loc: "6절, p.13"
     checked: original
-    note: "예의 정규표현식 (a + ba)*(ε + b)가 bb 를 품지 않는 단어의 언어를 나타낸다는 것이 출처에 있다."
+    note: "예시 '오토마톤의 등식을 풀기'의 정규표현식 (a + ba)*(ε + b)가 bb 를 품지 않는 단어의 언어를 나타낸다는 것이 출처에 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29

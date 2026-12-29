@@ -11,7 +11,7 @@ requires: [generating-function-of-a-regular-language, generating-function, forma
 proof: full
 sources:
   - ref: bousquet-melou-rational-algebraic-series
-    loc: "2.3절, p.7 (오토마톤에서 길이마다의 생성함수를 얻는 예, Definition 2.4)"
+    loc: "2.3절, p.7 (오토마톤에서 길이마다의 생성함수를 얻는 예; Definition 2.4, 음이 아닌 정수 계수의 유리급수)"
     checked: original
     note: "오토마톤에서 생성함수를 얻는 방법이 같고, 이 항목은 그것을 작은 언어에 쓴다."
   - ref: moore-automata-languages-grammars

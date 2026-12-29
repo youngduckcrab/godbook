@@ -13,7 +13,7 @@ sources:
   - ref: moore-automata-languages-grammars
     loc: "3절, p.9 (동치인 상태를 합쳐 최소 오토마톤을 얻는다는 설명); 1절, p.4, Exercise 6"
     checked: original
-    note: "출처는 동치인 상태를 합쳐 가는 것이 다항 시간 알고리즘이 된다고 말하고 그 단계는 적지 않는다. (4)는 Exercise 6 의 길이의 한계 n₁n₂ 를 줄인 것이고, (1)–(4)의 증명은 이 항목에서 적었다."
+    note: "출처는 동치인 상태를 합쳐 가는 것이 다항 시간 알고리즘이 된다고 말하고 그 단계는 적지 않는다. (4)는 Exercise 6 의 길이의 한계 n₁n₂ 를 줄인 것이다."
   - ref: wingbrant-regular-languages-derivatives
     loc: "4.2절, p.33, Definition 27"
     checked: original

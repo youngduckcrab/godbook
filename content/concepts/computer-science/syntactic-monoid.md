@@ -10,9 +10,9 @@ summary: 두 단어의 앞과 뒤에 무엇을 똑같이 붙여도 언어에 드
 requires: [recognition-by-a-finite-monoid, nerode-equivalence, monoid, free-monoid, binary-operation, operation-on-equivalence-classes, equivalence-relation, equivalence-class, equivalence-classes-equal-iff-related, formal-language, string-of-symbols]
 sources:
   - ref: bojanczyk-languages-finite-semigroups
-    loc: "1.1절, pp.9–10, Theorem 1.7과 그 증명의 앞부분"
+    loc: "1.1절, pp.5–6, Lemma 1.3; pp.9–10, Theorem 1.7과 그 증명의 앞부분, p.9, 각주 5; 2장, p.37, Example 5"
     checked: original
-    note: "출처는 증명 안에서 이 관계를 정의하고 syntactic congruence 라 부른다. (1)과 (2)의 모노이드 구조는 출처가 어렵지 않다고 하고 넘어간 것을 적은 것이다."
+    note: "출처는 증명 안에서 이 관계를 정의하고 syntactic congruence 라 부른다. (1)에 해당하는 것을 출처는 어렵지 않다고만 적고, (2)의 모노이드 구조는 Lemma 1.3 을 모노이드에 쓴 것에서 얻는다. 예시 '구문 모노이드가 무한한 언어'처럼 정규언어가 아닌 언어에도 정리가 쓰인다는 것은 각주 5 에 있다. 확인 질문 'a 가 짝수 번 나오는 단어 전체의 구문 모노이드는 무엇일까요?'와 비슷하게, Example 5 는 글자가 하나일 때 길이가 짝수인 단어의 구문 모노이드가 원소가 둘인 군이라고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 작은 언어에서 구문 모노이드와 단어의 개수를 셈해 맞추고 곱과 합성의 순서를 다시 따졌다."
 updated: 2026-12-29

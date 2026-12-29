@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "형식화의 toNFA 는 글자를 읽은 뒤에 ε-이동을 붙이고 처음 상태의 집합을 ε-이동으로 넓힌다. 이 항목의 E′ 는 글자를 읽기 앞에 ε-이동을 붙이고 끝 상태의 집합을 넓힌다. 걸음마다 글자나 '없음'을 표로 단 길로 달림을 적는 것은 IsPath 와 같은 방식이다."
   - ref: moore-automata-languages-grammars
-    loc: "2절, p.6"
+    loc: "2절, pp.5–6"
     checked: original
     note: "출처는 두 오토마톤 가운데 하나를 골라 달리는 예에서 ε-이동을 쓰고, 이것을 허락해도 비결정적 오토마톤의 정의가 달라지지 않는다는 것을 독자의 연습문제로 남긴다. 이 항목의 (2)가 그 증명이다."
+  - ref: coq-reglang
+    loc: "nfa.v:68 (nfa_of), 73 (enfaE), 87 (nfa_ofP)"
+    checked: original
+    note: "ε-이동의 제거이다. 형식화는 글자를 읽은 뒤에 ε-이동을 붙이고 처음 상태의 집합을 넓히며, 이 항목은 글자를 읽기 앞에 붙이고 끝 상태의 집합을 넓힌다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29

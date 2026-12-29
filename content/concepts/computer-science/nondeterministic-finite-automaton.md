@@ -10,13 +10,21 @@ summary: 한 상태에서 같은 글자로 갈 수 있는 상태가 여럿이거
 requires: [deterministic-finite-automaton, formal-language, string-of-symbols, function, cartesian-product, finite-set, injective-surjective-bijective, image-and-preimage]
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "2절, pp.4–5, Definition 2"
+    loc: "2절, pp.4–5, Definition 2, pp.5–6 (두 기계 가운데 하나를 골라 달리기, 여집합에 대한 설명)"
     checked: original
-    note: "출처의 비결정적 오토마톤은 처음 상태가 하나이고 전이를 멱집합으로 가는 함수 δ : S × A → 𝒫(S) 로 준다. 이 항목은 처음 상태의 집합 I 와 전이의 집합 E ⊆ Q × Σ × Q 로 적는다. (p, a, q) ∈ E 인 것이 출처의 q ∈ δ(p, a) 이다. 받아들인다는 말의 정의(끝 상태에서 끝나는 계산이 하나라도 있다)는 출처와 같다."
+    note: "출처의 비결정적 오토마톤은 처음 상태가 하나이고 전이를 멱집합으로 가는 함수 δ : S × A → 𝒫(S) 로 준다. 이 항목은 처음 상태의 집합 I 와 전이의 집합 E ⊆ Q × Σ × Q 로 적는다. (p, a, q) ∈ E 인 것이 출처의 q ∈ δ(p, a) 이다. 받아들인다는 말의 정의(끝 상태에서 끝나는 계산이 하나라도 있다)는 출처와 같다. 예시 '처음 상태를 여럿 두기'는 pp.5–6 에서 두 기계 가운데 하나를 골라 달리게 하는 것과 같은 발상이다. 반례 '끝 상태를 뒤집어도 여집합이 되지 않는다'는 받아들인다는 정의가 대칭이 아니어서 여집합을 바로 다루기 어렵다는 p.6 의 설명에 해당한다."
   - ref: mathlib4-formal-languages
     loc: "Mathlib/Computability/NFA.lean:55 (NFA), 270 (Path), 299 (accepts_iff_exists_path), 338 (toNFA_evalFrom_match), 349 (toNFA_correct)"
     checked: original
     note: "형식화도 처음 상태의 집합을 허락한다. 받아들임을 상태의 집합을 옮기는 것으로 정의하고 길이 있는 것과 같다는 것을 정리로 둔다. (2)는 toNFA_evalFrom_match 와 toNFA_correct 에 해당한다."
+  - ref: bojanczyk-languages-finite-semigroups
+    loc: "1.1절, p.9, Theorem 1.6 의 (1)에서 (2)"
+    checked: original
+    note: "단어에 달림이 있는 상태의 쌍 전체의 관계를 대응시키면 이어 붙이기가 관계의 합성이 된다는 것이 증명에 쓰인다. 이 관계가 이 항목의 R_w 이고, 그 사실이 (1)(iii)이다."
+  - ref: coq-reglang
+    loc: "nfa.v:170 (nfa_plus), 179 (nfa_plus_correct)"
+    checked: original
+    note: "두 오토마톤의 상태를 서로 만나지 않게 모아 합집합의 언어를 받아들이게 하는 구성이고, 예시 '처음 상태를 여럿 두기'와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29

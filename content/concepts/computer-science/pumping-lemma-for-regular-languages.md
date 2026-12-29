@@ -22,6 +22,14 @@ sources:
     loc: "Mathlib/Computability/DFA.lean:128 (evalFrom_split), 165 (pumping_lemma)"
     checked: original
     note: "(1)과 같은 진술이다. 되풀이한 단어 전체를 언어 {x}{y}^⋆{z} 로 적는다."
+  - ref: afp-formal-languages
+    loc: "Non_Regular_Languages.thy:165 (pumping_lemma), 178 (pumping_lemma_not_regular_lang); Pumping_Lemma_Regular.thy:335 (pumping_lemma_regular), 353 (pumping_lemma_regular_contr)"
+    checked: original
+    note: "앞의 파일은 서로 다른 왼쪽 몫의 개수를 상수로 쓰고, 뒤의 파일은 우선형 문법의 변수의 개수를 상수로 쓴다. 두 파일 모두 언어가 정규언어가 아님을 보이는 꼴을 따로 둔다."
+  - ref: coq-reglang
+    loc: "dfa.v:480 (pump_dfa), 499 (pumping)"
+    checked: original
+    note: "되풀이되는 상태를 비둘기집 원리로 찾는 증명이 같다. 형식화는 단어의 가운데 조각을 골라 그 안에서 되풀이할 부분을 찾는 꼴로 적고, 조각의 길이가 상태의 수보다 크다고 가정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 끝의 경우와 무작위 오토마톤에서 진술을 다시 셈하고, 출처가 적지 않은 것에 관한 문장을 바로잡았다."
 updated: 2026-12-29

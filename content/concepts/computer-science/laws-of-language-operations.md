@@ -11,13 +11,17 @@ requires: [formal-language, string-of-symbols, set-operations, family-of-sets, s
 proof: full
 sources:
   - ref: wingbrant-regular-languages-derivatives
-    loc: "1.2절, Theorem 3, p.7; 1.3절, Theorem 6–8, Corollary 1, p.9, Corollary 2, p.10"
+    loc: "1.2절, Theorem 3, p.7; 1.3절, Theorem 6–8, Corollary 1, p.9, Corollary 2, p.10; 3장, Example 8, p.27"
     checked: original
-    note: "(1)과 (5)의 증명은 출처와 같은 길이다. 출처의 식 (1.19)는 이어 붙이기가 합집합뿐 아니라 교집합에도 분배된다고 적었는데, 교집합에서는 성립하지 않는다. (3)의 세 언어가 그 반례이다. 이 항목은 합집합의 분배만 등식으로, 교집합은 한쪽 포함 관계로 적는다. Corollary 2 의 L*L* = L* 는 (5)에서 별의 닫힘으로 바로 보인다."
+    note: "(1)과 (5)의 앞의 두 줄은 출처의 Theorem 3, 6, 7 과 같다. 출처의 식 (1.19)는 이어 붙이기가 교집합에도 분배된다고 적는다. 이 항목은 합집합의 분배만 등식으로, 교집합은 한쪽 포함 관계로 진술하고 (3)에 두 쪽이 다른 세 언어를 적는다. (5)의 셋째 줄은 Theorem 8 과 Corollary 2 이다. 출처는 Theorem 8 을 거듭제곱의 조각으로 보이고, 이 항목은 별의 닫힘으로 보인다. 확인 질문 'ε 이 L 의 원소이면 L⁺ 와 별은 어떤 관계일까요?'는 Corollary 1 과 같은 사실이고, 예시 '두 글자의 단어를 덩어리로 묶기'의 두 언어가 같다는 것은 Example 8 c)에 있다."
   - ref: mathlib4-formal-languages
     loc: "Mathlib/Computability/Language.lean:224 (iSup_mul), 228 (mul_iSup), 272 (mul_self_kstar_comm), 276 (one_add_self_mul_kstar_eq_kstar), 281 (one_add_kstar_mul_self_eq_kstar)"
     checked: original
     note: "(2)의 임의의 합집합에 대한 양쪽 분배와 (5)의 앞의 등식들에 해당한다."
+  - ref: afp-formal-languages
+    loc: "Regular_Set.thy:50 (conc_mono), 59 (conc_assoc), 62 (conc_Un_distrib), 67 (conc_UNION_distrib), 146 (lang_pow_add), 207 (conc_star_star), 210 (conc_star_comm), 243 (star_idemp), 246 (star_unfold_left)"
+    checked: original
+    note: "(1)은 conc_assoc, (2)는 conc_Un_distrib 와 conc_UNION_distrib, (4)는 lang_pow_add, (5)는 star_unfold_left, conc_star_comm, conc_star_star, star_idemp, (8)의 이어 붙이기는 conc_mono 에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29

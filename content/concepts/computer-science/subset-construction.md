@@ -11,13 +11,17 @@ requires: [nondeterministic-finite-automaton, deterministic-finite-automaton, st
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "2절, p.5, Theorem 1"
+    loc: "2절, p.5, Theorem 1; p.6, Exercise 9"
     checked: original
-    note: "구성은 출처와 같다. 출처는 상태의 집합이 읽은 뒤 있을 수 있는 상태 전체라는 것을 말로 설명하고, 이 항목은 아무 부분집합 T 에서 시작하는 꼴 (1)로 적어 단어에 대한 귀납법으로 증명한다."
+    note: "구성은 출처와 같다. 출처는 상태의 집합이 읽은 뒤 있을 수 있는 상태 전체라는 것을 말로 설명하고, 이 항목은 아무 부분집합 T 에서 시작하는 꼴 (1)로 적어 단어에 대한 귀납법으로 증명한다. 반례 '부분집합의 모든 원소가 끝 상태일 필요는 없다'와 관계있는 것으로, Exercise 9 는 모든 계산이 끝 상태에서 끝나야 받아들이는 기계를 다룬다."
   - ref: mathlib4-formal-languages
     loc: "Mathlib/Computability/NFA.lean:307 (toDFA), 313 (toDFA_correct)"
     checked: original
     note: "(2)의 언어가 같다는 문장에 해당한다."
+  - ref: coq-reglang
+    loc: "nfa.v:102 (nfa_to_dfa), 108 (nfa_to_dfa_correct)"
+    checked: original
+    note: "구성이 같다. 형식화도 처음의 부분집합을 아무 것으로나 둔 꼴을 단어에 대한 귀납법으로 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29

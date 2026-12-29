@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "정규표현식이 나타내는 언어가 정규언어라는 쪽은 출처의 증명(Theorem 3)과 같다. 거꾸로 가는 쪽은 다르다. 출처는 화살표에 식을 단 그림에서 상태를 하나씩 지우고, 이 항목은 중간에 지나도 되는 상태를 1 부터 하나씩 늘리는 재귀로 언어를 구한다. 상태 하나를 지울 때 나오는 식 φ₁φ₃*φ₂(Figure 5)와 이 항목의 재귀식의 둘째 항이 같은 꼴이다."
   - ref: wingbrant-regular-languages-derivatives
-    loc: "2장, Definition 19, p.17; 4.3절, Theorem 27, p.34, Theorem 29, pp.35–36"
+    loc: "2장, Definition 19, p.17; 4.3절, Theorem 27, p.34, Theorem 29, pp.35–36, Theorem 30, pp.37–38"
     checked: original
-    note: "출처는 이 정리를 클레이니의 정리로 부르고, 오토마톤에서 언어의 연립식을 세워 푸는 방법으로 증명한다. 출처의 정규언어(Definition 19, p.17)는 ∅, {ε}, {a} 에서 시작해 별, 합집합, 이어 붙이기로 만드는 언어이고, 이 항목의 (2)가 그 정의와 오토마톤의 정의가 같다는 문장이다."
+    note: "출처는 이 정리를 클레이니의 정리로 부르고, 오토마톤에서 정규언어로 가는 쪽은 언어의 연립식을 세워 풀어(Theorem 29), 거꾸로 가는 쪽은 왼쪽 몫을 상태로 삼아(Theorem 30) 증명한다. 출처의 정규언어(Definition 19, p.17)는 ∅, {ε}, {a} 에서 시작해 별, 합집합, 이어 붙이기로 만드는 언어이고, 이 항목의 (2)가 그 정의와 오토마톤의 정의가 같다는 문장이다. (2)의 (가)는 {ε} 을 따로 두지 않는다. {ε} 은 ∅ 의 별이다."
+  - ref: coq-reglang
+    loc: "regexp.v:248 (L_rec), 285 (R), 307 (dfa_to_re_correct), 359 (regularP)"
+    checked: original
+    note: "(1)은 regularP 이다. 중간에 지나도 되는 상태의 집합에 상태를 하나씩 더하며 언어를 구하는 재귀식 L_rec 이 (3)의 재귀식과 같은 꼴이다."
+  - ref: bousquet-melou-rational-algebraic-series
+    loc: "2.3절, p.7, Theorem 2.3"
+    checked: original
+    note: "출처는 오토마톤이 알아보는 언어가 유한 언어에서 합집합, 곱, 별로 만드는 언어와 같다고 적고 증명은 다른 문헌을 인용한다. (2)와 가까운 문장이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29

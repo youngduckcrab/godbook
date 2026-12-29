@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처는 상태들의 일대일 대응으로 유일성을 설명한다. 이 항목은 왼쪽 몫 오토마톤으로 가는 사상을 만들어 (2)에서 유일성까지 얻는다."
   - ref: wingbrant-regular-languages-derivatives
-    loc: "4.2절, p.33, Definition 27; 4.3절, p.38, Definition 29; p.39, Theorem 31"
+    loc: "4.2절, p.32, Definition 26, p.33, Definition 27; 4.3절, p.38, Definition 29; p.39, Theorem 31"
     checked: original
-    note: "Definition 27 의 동치인 상태는 상태의 언어가 같은 두 상태이다. (4)는 Theorem 31 이다."
+    note: "상태의 언어는 Definition 26 에 있고, Definition 27 의 동치인 상태는 상태의 언어가 같은 두 상태이다. (4)는 Theorem 31 이다."
   - ref: coq-reglang
-    loc: "theories/minimization.v:24 (coll), 26 (connected), 27 (collapsed), 28 (minimal), 32 (dfa_iso), 294 (minimalP), 302 (minimal_iso)"
+    loc: "minimization.v:24 (coll), 26 (connected), 27 (collapsed), 28 (minimal), 32 (dfa_iso), 294 (minimalP), 302 (minimal_iso)"
     checked: original
     note: "(3)의 (i)과 (ii)가 같다는 것이 minimalP, (4)의 동형이 있다는 것이 minimal_iso 이다."
 status: reviewed

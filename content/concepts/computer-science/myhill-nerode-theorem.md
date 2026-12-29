@@ -11,17 +11,25 @@ requires: [nerode-equivalence, left-quotient-of-a-language, deterministic-finite
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "3절, p.8, Corollary 1, Theorem 2와 그 증명 (pp.8–9); 4절, p.10, Corollary 2"
+    loc: "3절, p.8, Corollary 1, Theorem 2와 그 증명 (pp.8–9); 4절, p.10, Corollary 2; 5절, p.12, Exercise 22 의 2"
     checked: original
-    note: "출처는 동치류를 상태로 삼는다. 이 항목은 왼쪽 몫을 상태로 삼으며, 언어가 정하는 동치관계의 (3)에 의해 이름만 다른 오토마톤이다. (3)은 Corollary 2, 상태의 수의 하한은 Corollary 1 이다."
+    note: "출처는 동치류를 상태로 삼는다. 이 항목은 왼쪽 몫을 상태로 삼으며, 언어가 정하는 동치관계의 (3)에 의해 이름만 다른 오토마톤이다. (3)은 Corollary 2, 상태의 수의 하한은 Corollary 1 이다. 예시 '회문을 동치류로 보기'의 언어는 출처가 동치류의 방법으로 먼저 보이라고 하는 Exercise 22 의 2 이다."
   - ref: wingbrant-regular-languages-derivatives
-    loc: "2.3절, pp.22–23, Theorem 24; p.23, Example 4"
+    loc: "2.1절, Theorem 18, p.18, Theorem 22, p.20; 2.3절, pp.22–23, Theorem 24; p.23, Example 4; 4.3절, Theorem 30, pp.37–38"
     checked: original
-    note: "출처는 왼쪽 몫이 유한 개라는 것을 정규표현식에 대한 귀납으로 보인다."
+    note: "출처는 정규언어의 왼쪽 몫이 유한 개라는 것을 언어를 만드는 연산의 수에 대한 귀납으로 보인다(Theorem 18). (2)처럼 왼쪽 몫을 상태로 삼는 구성은 Theorem 30 에 있다. Example 4 는 왼쪽 몫이 무한히 많다는 것으로 정규언어가 아님을 보이는 예이다."
   - ref: mathlib4-formal-languages
     loc: "Mathlib/Computability/MyhillNerode.lean:68 (toDFA), 90 (accepts_toDFA), 105 (isRegular_iff_finite_range_leftQuotient)"
     checked: original
     note: "왼쪽 몫을 상태로 삼는 구성과 증명이 (2), (3)과 같다."
+  - ref: afp-formal-languages
+    loc: "Myhill.thy:9 (Myhill_Nerode); Non_Regular_Languages.thy:88 (not_regular_langI)"
+    checked: original
+    note: "(3)의 동치류에 대한 문장이 Myhill_Nerode, (4)(ii)가 not_regular_langI 이다. 형식화의 정규언어는 정규표현식이 나타내는 언어이다."
+  - ref: coq-reglang
+    loc: "dfa.v:428 (residual_langP); myhill_nerode.v:150 (mg_to_dfa), 160 (mg_minimal)"
+    checked: original
+    note: "residual_langP 는 (4)(ii)에 해당한다. mg_to_dfa 는 동치류를 상태로 삼는 오토마톤이고 mg_minimal 은 그 상태의 수가 가장 작다는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 끝의 경우와 무작위 오토마톤에서 진술을 다시 셈하고, 출처가 적지 않은 것에 관한 문장을 바로잡았다."
 updated: 2026-12-29

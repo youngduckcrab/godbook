@@ -11,9 +11,9 @@ requires: [recognition-by-a-finite-monoid, monoid, free-monoid, binary-operation
 proof: full
 sources:
   - ref: bojanczyk-languages-finite-semigroups
-    loc: "1.1절, pp.8–9, Theorem 1.6의 (1)에서 (2); p.10, Exercise 9"
+    loc: "1.1절, p.5, Example 1.2 의 (3); pp.8–9, Theorem 1.6의 (1)에서 (2); p.10, Exercise 9"
     checked: original
-    note: "출처는 비결정적 오토마톤에서 시작해 단어마다 상태 사이의 이항관계를 대응시킨다. 이 항목은 결정적 오토마톤에서 시작하므로 관계가 함수이다. (3)과 (4)는 각주 4 와 Exercise 9 가 말하는 늘어남을 다루지만, (4)의 오토마톤은 글자가 nⁿ 개이고 이 항목에서 만든 것이다."
+    note: "출처는 비결정적 오토마톤에서 시작해 단어마다 상태 사이의 이항관계를 대응시킨다. 이 항목은 결정적 오토마톤에서 시작하므로 관계가 함수이다. (3)과 (4)는 각주 4 와 Exercise 9 가 말하는 늘어남을 다룬다. (4)의 오토마톤은 글자가 nⁿ 개이고, 그 전이 모노이드는 Example 1.2 의 (3)에 나오는 Q 에서 Q 로의 함수 전체의 모노이드이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 작은 언어에서 구문 모노이드와 단어의 개수를 셈해 맞추고 곱과 합성의 순서를 다시 따졌다."
 updated: 2026-12-29

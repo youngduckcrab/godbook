@@ -11,13 +11,21 @@ requires: [pumping-lemma-for-regular-languages, left-quotient-of-a-language, rev
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "4절, p.10 (L_{a=b}); 5절, p.12 (aⁿbⁿ 에 펌핑 보조정리를 쓰는 예), p.12, Exercise 22 의 1, 2, 4"
+    loc: "4절, p.10 (L_{a=b}); 5절, pp.11–12 (조건이 충분하지 않다는 설명), p.12 (aⁿbⁿ 에 펌핑 보조정리를 쓰는 예), p.12, Exercise 22 의 1, 2, 4"
     checked: original
-    note: "(2)(i)은 p.12 의 예, (2)(ii)의 언어는 p.10 의 L_{a=b}, (4)는 Exercise 22 의 2 이다. 출처는 L_{a=b} 를 동치류가 무한히 많다는 것으로 보이고, 이 항목은 두 언어를 (1)로 한꺼번에 보인다. p.12 의 예에 나오는 단어 xz 는 b 의 지수가 p 여야 맞는데 출처에는 q 로 적혀 있다. (5)에 대해 출처는 p.11–12 에서 보조정리의 조건이 충분조건이 아니라고 말한다. 확인 질문 'a 가 b 보다 적지 않게 나오는 aᵐbⁿ 전체의 언어는 정규언어일까요?'는 Exercise 22 의 4 와 같은 발상이다."
+    note: "(2)(i)은 p.12 의 예, (2)(ii)의 언어는 p.10 의 L_{a=b}, (4)는 Exercise 22 의 2 이다. 출처는 L_{a=b} 를 동치류가 무한히 많다는 것으로 보이고, 이 항목은 두 언어를 (1)로 한꺼번에 보인다. 출처는 p.12 의 예에서 xz 를 a^{p−q}b^q 로 적는다. w = a^p b^p 와 y = a^q 로 계산하면 a^{p−q}b^p 이다. (3)은 길이가 2 의 거듭제곱인 단어를 다루는 Exercise 22 의 1 과 같은 발상이다. (5)에 대해 출처는 pp.11–12 에서 보조정리의 조건이 충분조건이 아니라고 말한다. 확인 질문 'a 가 b 보다 적지 않게 나오는 aᵐbⁿ 전체의 언어는 정규언어일까요?'는 Exercise 22 의 4 와 같은 발상이다."
   - ref: wingbrant-regular-languages-derivatives
-    loc: "2.3절, p.23, Example 4; p.25, Example 7"
+    loc: "2.3절, p.23, Example 4; p.24 (조건이 충분하지 않다는 설명); p.25, Example 7"
     checked: original
-    note: "aⁿbⁿ 을 두 가지 방법으로 다룬다."
+    note: "(2)(i)의 aⁿbⁿ 을 Example 4 는 왼쪽 몫이 무한히 많다는 것으로, Example 7 은 펌핑 보조정리로 다룬다. p.24 는 펌핑 보조정리의 조건이 충분조건이 아니라고 적는다."
+  - ref: afp-formal-languages
+    loc: "Non_Regular_Languages.thy:203 (a 와 b 의 개수가 같은 언어), 232 (aⁱbⁱ); Closures.thy:253 (an_bn_not_regular); AnBn_Not_Regular.thy:15 (not_rlin2_ab)"
+    checked: original
+    note: "(2)의 두 언어이다. 개수가 같은 언어와 Closures.thy 의 aⁿbⁿ 은 동치류가 무한히 많다는 것으로, 나머지 둘은 펌핑 보조정리로 보인다."
+  - ref: coq-reglang
+    loc: "dfa.v:459 (Lab_not_regular), 515 (pump_Lab)"
+    checked: original
+    note: "(2)(i)을 왼쪽 몫이 모두 다르다는 것과 펌핑 보조정리의 두 방법으로 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 끝의 경우와 무작위 오토마톤에서 진술을 다시 셈하고, 출처가 적지 않은 것에 관한 문장을 바로잡았다."
 updated: 2026-12-29

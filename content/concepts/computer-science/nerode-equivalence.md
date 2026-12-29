@@ -14,13 +14,17 @@ sources:
     checked: original
     note: "출처는 이 관계를 ∼ 에 아래첨자 L 을 붙여 쓴다. (4)는 Proposition 3, (1)의 둘째 문장은 글자 하나일 때 Exercise 13 이다. 예시 '모두 다른 동치류에 드는 단어들'은 p.10 의 논증과 같은 발상이다."
   - ref: wingbrant-regular-languages-derivatives
-    loc: "1.6절, p.14, Definition 16–17; p.15, Theorem 15, Corollary 4"
+    loc: "1.6절, p.14, Definition 16–17; p.15, Theorem 15, Corollary 4; 2.3절, p.23, Example 4; 4.3절, p.35, Corollary 7"
     checked: original
-    note: "기호 ≡ 에 아래첨자 L 을 붙인 것과, 왼쪽 몫이 같다는 것으로 고쳐 쓴 정의는 출처와 같다. '구별한다'는 Definition 16 의 distinguishing extension 을 옮긴 것이다."
+    note: "기호 ≡ 에 아래첨자 L 을 붙인 것과, 왼쪽 몫이 같다는 것으로 고쳐 쓴 정의는 출처와 같다. '구별한다'는 Definition 16 의 distinguishing extension 을 옮긴 것이다. (3)은 Corollary 4, (4)는 Corollary 7 에 해당한다. 예시 '모두 다른 동치류에 드는 단어들'의 언어를 Example 4 도 다룬다."
   - ref: coq-reglang
-    loc: "theories/myhill_nerode.v:125 (nerode), 132 (mg_right_congruent)"
+    loc: "myhill_nerode.v:125 (nerode), 132 (mg_right_congruent)"
     checked: original
     note: "정의의 둘째 꼴과 (1)의 둘째 문장(글자 하나일 때)에 해당한다."
+  - ref: afp-formal-languages
+    loc: "Myhill_1.thy:19 (str_eq), 29 (str_eq_conv_Derivs), 38 (lang_is_union_of_finals)"
+    checked: original
+    note: "정의의 두 꼴이 같다는 것이 str_eq_conv_Derivs, (2)의 둘째 문장이 lang_is_union_of_finals 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 끝의 경우와 무작위 오토마톤에서 진술을 다시 셈하고, 출처가 적지 않은 것에 관한 문장을 바로잡았다."
 updated: 2026-12-29

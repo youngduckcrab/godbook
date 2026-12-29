@@ -10,17 +10,17 @@ summary: 상태가 유한 개이고, 글자를 하나 읽을 때마다 지금 �
 requires: [formal-language, string-of-symbols, function, cartesian-product, finite-set, subset-of-finite-set, injective-surjective-bijective, inverse-function, image-and-preimage, mathematical-induction]
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "1절, p.2 (오토마톤의 정의, δ* 와 L(M)), p.3, Definition 1"
+    loc: "1절, p.2 (오토마톤의 정의, δ* 와 L(M)), p.3, Definition 1; 3절, p.8, Proposition 3; 7절, p.15, Exercise 26"
     checked: original
-    note: "출처는 상태의 집합을 S, 받아들이는 상태의 집합을 S^yes, 늘린 전이함수를 δ* 로 쓴다. 이 항목은 Q, F, δ̂ 로 쓴다. (1)의 등식은 출처가 귀납법으로 쉽게 나온다고만 적은 것(p.2)을 증명한 것이다. 출처는 비결정적 오토마톤을 정의하기 전의 이 언어들을 DFA-regular 라 부르고 뒤에 regular 로 줄인다."
+    note: "출처는 상태의 집합을 S, 받아들이는 상태의 집합을 S^yes, 늘린 전이함수를 δ* 로 쓴다. 이 항목은 Q, F, δ̂ 로 쓴다. (1)의 등식은 출처가 귀납법으로 쉽게 나온다고만 적은 것(p.2)을 증명한 것이다. 출처는 비결정적 오토마톤을 정의하기 전의 이 언어들을 DFA-regular 라 부르고 뒤에 regular 로 줄인다. 반례 '상태가 유한 개라는 조건을 빼면'은 상태가 무한히 많아도 되면 아무 언어나 알아볼 수 있다는 Exercise 26 과 같은 사실이다. 확인 질문 '두 단어 u 와 v 가 오토마톤을 처음 상태에서 같은 상태로 옮기면, 뒤에 같은 단어 x 를 붙인 ux 와 vx 가운데 하나만 받아들여질 수 있을까요?'는 Proposition 3 의 증명에 쓰이는 사실이다."
   - ref: mathlib4-formal-languages
     loc: "Mathlib/Computability/DFA.lean:59 (DFA), 75 (evalFrom), 111 (evalFrom_of_append), 124 (accepts), 253 (accepts_reindex), 346 (IsRegular)"
     checked: original
     note: "(1)은 evalFrom_of_append, (4)는 accepts_reindex 에 해당한다. 형식화의 구조체 DFA 는 상태의 유한성을 요구하지 않고 IsRegular 에서 요구한다."
   - ref: wingbrant-regular-languages-derivatives
-    loc: "4.1절, Definition 23, p.30, Definition 24, p.31"
+    loc: "4.1절, Definition 23, p.30, Definition 24, p.31; 4.2절, Definition 25–26, p.32, p.33 (전이함수가 모든 곳에서 정해진다는 설명과 Example 13)"
     checked: original
-    note: "출처의 다섯 성분과 받아들인다는 말의 정의가 이 항목과 같은 내용이다."
+    note: "출처의 다섯 성분(4.1절)과 받아들인다는 말의 정의(4.2절)가 이 항목과 같은 내용이다. 반례 '빈칸이 있는 전이표'처럼 갈 곳이 없는 칸을 새 상태로 채우는 것은 p.33 의 설명과 Example 13 의 오류 상태에 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29

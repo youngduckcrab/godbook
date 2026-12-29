@@ -13,11 +13,15 @@ sources:
   - ref: moore-automata-languages-grammars
     loc: "1절, p.4, Exercise 6"
     checked: original
-    note: "(3)의 뒤 문장, 곧 두 언어가 다르면 길이가 n₁n₂ 보다 작은 단어로 구별된다는 것이 출처의 연습문제이고 풀이는 없다. 증명은 가장 짧은 단어의 달림에 비둘기집 원리를 쓰고 곱 오토마톤에 옮긴 것이다."
+    note: "(3)(ii), 곧 두 언어가 다르면 길이가 n₁n₂ 보다 작은 단어로 구별된다는 것이 출처의 연습문제이고 풀이는 없다. 증명은 가장 짧은 단어의 달림에 비둘기집 원리를 쓰고 곱 오토마톤에 옮긴 것이다."
   - ref: mathlib4-formal-languages
     loc: "Mathlib/Computability/DFA.lean:128 (evalFrom_split)"
     checked: original
     note: "길이가 상태의 수 이상인 단어를 읽으면 되풀이되는 상태가 있어 단어를 셋으로 나눌 수 있다는 보조정리이다. (1)의 증명이 같은 생각을 쓴다."
+  - ref: coq-reglang
+    loc: "dfa.v:178 (exseqP), 233 (dfa_inhabP), 238 (dfa_emptyP), 250 (dfa_equiv_correct), 261 (dfa_incl_correct)"
+    checked: original
+    note: "exseqP 는 되풀이되는 값 사이를 잘라 내어, 찾는 단어가 있으면 길이가 상태의 수 이하인 것이 있음을 보인다. 이 항목의 (1), (2)는 상태의 수보다 작은 길이로 적는다. 포함과 같음은 형식화도 곱 오토마톤의 언어가 비어 있는지로 바꾸어 판정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29

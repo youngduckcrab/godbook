@@ -11,11 +11,11 @@ requires: [myhill-nerode-theorem, nerode-equivalence, nondeterministic-finite-au
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "2절, p.5 (끝에서 셋째 글자를 보는 비결정적 오토마톤); 3절, p.9, Exercise 16; p.10, Exercise 17"
+    loc: "2절, pp.4–5 (끝에서 셋째 글자를 보는 비결정적 오토마톤); 3절, p.9, Exercise 16; p.10, Exercise 17"
     checked: original
-    note: "Exercise 16 이 이런 언어를 찾으라고 하고, 끝에서 셋째 글자를 보는 기계를 실마리로 준다. 확인 질문 'L_k 의 단어를 모두 뒤집은 언어는 상태가 몇 개인 결정적 오토마톤으로 알아볼 수 있을까요?'는 Exercise 17 과 같은 발상이다."
+    note: "Exercise 16 이 이런 언어를 찾으라고 하고, 끝에서 셋째 글자를 보는 기계를 실마리로 준다. 확인 질문 'L_k 의 단어를 모두 뒤집은 언어는 상태가 몇 개인 결정적 오토마톤으로 알아볼 수 있을까요?'는 Exercise 17 과 같은 발상이다. 출처의 기계는 끝에서 셋째 글자가 b 인 단어를 받아들인다."
   - ref: wingbrant-regular-languages-derivatives
-    loc: "4.2절, p.34, 식 (4.4)"
+    loc: "4.2.1절, p.34, 식 (4.4)"
     checked: original
     note: "같은 언어를 정규표현식으로 적고 상태가 지수만큼 늘어나는 예로 든다."
 status: reviewed

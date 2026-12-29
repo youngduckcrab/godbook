@@ -11,13 +11,21 @@ requires: [deterministic-finite-automaton, formal-language, string-of-symbols, s
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "1절, p.3, Exercise 4, Proposition 1, p.4, Exercise 5"
+    loc: "1절, p.3, Exercise 4, Proposition 1, p.4, Exercise 5; 3절, p.9, Exercise 15"
     checked: original
-    note: "교집합은 출처의 증명(곱 오토마톤)과 같다. 여집합은 출처의 연습문제이다. 출처는 합집합을 드 모르간 법칙으로 얻고 곱 오토마톤으로 바로 보이는 것을 Exercise 5 로 남겼는데, 이 항목은 끝 상태의 집합 G 를 고르는 한 문장으로 교집합, 합집합, 차집합을 함께 보인다."
+    note: "교집합은 출처의 증명(곱 오토마톤)과 같다. 여집합은 출처의 연습문제이다. 출처는 합집합을 드 모르간 법칙으로 얻고 곱 오토마톤으로 바로 보이는 것을 Exercise 5 로 남겼는데, 이 항목은 끝 상태의 집합 G 를 고르는 한 문장으로 교집합, 합집합, 차집합을 함께 보인다. 확인 질문 '드 모르간 법칙과 (1), 그리고 교집합만으로 합집합을 얻을 수 있을까요?'가 출처의 그 유도이다. 반례 '교집합의 오토마톤에 상태가 꼭 nm 개 필요한 것은 아니다'는 p.3 의 증명 뒤에서 묻는 것이고, Exercise 15 는 곱만큼의 상태가 꼭 필요한 두 언어를 다룬다."
   - ref: mathlib4-formal-languages
     loc: "Mathlib/Computability/DFA.lean:278 (accepts_compl), 307 (accepts_union), 336 (accepts_inter)"
     checked: original
     note: "여집합, 합집합, 교집합의 언어가 각각 한 정리로 있다."
+  - ref: wingbrant-regular-languages-derivatives
+    loc: "2.2절, Theorem 23, pp.21–22, Corollary 6, p.22"
+    checked: original
+    note: "(3)의 여집합과 불 연산에 대한 닫힘이다. 출처는 오토마톤 대신 왼쪽 몫들의 연립식에서 빈 단어가 드는지를 뒤집어 여집합을 얻고, 다른 연산은 합집합과 여집합으로 얻는다."
+  - ref: coq-reglang
+    loc: "dfa.v:94 (dfa_compl), 99 (dfa_compl_correct), 108 (dfa_op), 113 (dfa_op_correct), 127 (regular_inter)"
+    checked: original
+    note: "(1)은 dfa_compl_correct 이다. dfa_op 는 참과 거짓의 이항연산 하나를 골라 곱 오토마톤의 끝 상태를 정하며, (2)에서 G 를 고르는 것과 같은 방식이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29

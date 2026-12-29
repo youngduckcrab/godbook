@@ -11,9 +11,9 @@ requires: [deterministic-finite-automaton, formal-language, generating-function,
 proof: full
 sources:
   - ref: bousquet-melou-rational-algebraic-series
-    loc: "2.2절, p.5, Theorem 2.1; 2.3절, p.7 (Regular languages and walks on digraphs)"
+    loc: "2.1절, pp.3–4 (유리급수의 계수의 점화식); 2.2절, p.5, Theorem 2.1; 2.3절, p.7 (Regular languages and walks on digraphs)"
     checked: original
-    note: "출처는 가중치가 있는 방향 그래프의 걷기의 생성함수가 행렬 1 − tX 의 역행렬의 성분이라는 것으로 유리함수임을 얻는다. 이 항목은 다항식을 성분으로 갖는 행렬의 역행렬 대신 실수 행렬의 케일리–해밀턴 정리를 쓰고, 그 증명은 이 항목에서 적었다. 오토마톤에서 상태 사이의 글자의 수를 행렬로 적는 것은 p.7 과 같다."
+    note: "출처는 가중치가 있는 방향 그래프의 걷기의 생성함수가 행렬 1 − tX 의 역행렬의 성분이라는 것으로 유리함수임을 얻는다. 이 항목은 다항식을 성분으로 갖는 행렬의 역행렬 대신 실수 행렬의 케일리–해밀턴 정리를 쓴다. (2)와 같은 상수 계수 선형 점화식은 pp.3–4 에 유리급수의 성질로 적혀 있다. 오토마톤에서 상태 사이의 글자의 수를 행렬로 적는 것은 p.7 과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 작은 언어에서 구문 모노이드와 단어의 개수를 셈해 맞추고 곱과 합성의 순서를 다시 따졌다."
 updated: 2026-12-29

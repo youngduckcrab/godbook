@@ -11,9 +11,9 @@ requires: [monoid, free-monoid, formal-language, deterministic-finite-automaton,
 proof: full
 sources:
   - ref: bojanczyk-languages-finite-semigroups
-    loc: "1.1절, p.8, Definition 1.5, Theorem 1.6의 (2)에서 (1)"
+    loc: "1.1절, p.5, Example 1.2 의 (5); p.8, Definition 1.5, pp.8–9, Theorem 1.6의 (2)에서 (1); p.11, Exercise 11; 2장, p.37, Example 5"
     checked: original
-    note: "받아들이는 부분집합을 출처는 F, 이 항목은 P 로 쓴다. (1)은 Definition 1.5 의 첫 문장과 둘째 문장이 같다는 것이고, (2)의 오토마톤은 출처의 것과 같다."
+    note: "받아들이는 부분집합을 출처는 F, 이 항목은 P 로 쓴다. (1)은 Definition 1.5 의 첫 문장과 둘째 문장이 같다는 것이고, (2)의 오토마톤은 출처의 것과 같다. 예시 'a 가 짝수 번 나오는 단어'는 Exercise 11 에 나오는, 글자의 횟수를 나머지로 정한 언어의 하나이다. 길이가 짝수인 단어의 언어는 Example 5 에 있다. 예시 'a 로 끝나는 단어'의 모노이드는 Example 1.2 의 (5)에서 오른쪽 성분을 남기는 반군에 항등원을 더한 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 작은 언어에서 구문 모노이드와 단어의 개수를 셈해 맞추고 곱과 합성의 순서를 다시 따졌다."
 updated: 2026-12-29

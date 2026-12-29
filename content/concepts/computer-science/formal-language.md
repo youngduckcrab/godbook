@@ -10,9 +10,9 @@ summary: 유한집합 Σ 위의 기호열을 단어라 하고, 단어의 집합�
 requires: [set, subset, set-operations, function, injective-surjective-bijective, finite-set, number-of-elements-is-unique, subset-of-finite-set, disjoint-union-count, family-of-sets, prime-number, well-ordering-principle, mathematical-induction, recursion-theorem, prime-power-divisors, string-of-symbols, strings-over-countable-alphabet-are-countable]
 sources:
   - ref: wingbrant-regular-languages-derivatives
-    loc: "1.1절, Definition 7–9 (부분 문자열, 앞부분, 끝부분), p.6; 1.2절, Definition 10 (언어), p.6, Definition 11 (이어 붙이기), p.7, Definition 12 (거듭제곱), pp.7–8, Definition 13 (별), p.8; 1.3절, Theorem 5, p.8"
+    loc: "1.1절, Definition 2 (문자열), p.4, Definition 7–9 (부분 문자열, 앞부분, 끝부분), p.6; 1.2절, Definition 10 (언어), p.6, Definition 11 (이어 붙이기), p.7, Definition 12 (거듭제곱), pp.7–8, Theorem 3 의 식 (1.17), p.7, Definition 13 (별), p.8; 1.3절, Theorem 5, p.8"
     checked: original
-    note: "출처는 별을 귀납적으로, 곧 빈 문자열을 갖고 오른쪽에 L 의 문자열을 붙이는 것에 닫힌 것으로 정의하고 Theorem 5 에서 거듭제곱의 합집합과 같다는 것을 보인다. 이 항목은 거듭제곱의 합집합을 정의로 삼고 (4)에서 닫힌 가장 작은 언어임을 보인다. 출처는 언어의 별을 Σ* 와 같은 별 기호로 쓰고 이 항목은 별표 ⋆ 로 구별해 쓴다. 출처의 문자열 정의(Definition 2)는 따르지 않고 이 사이트의 기호열을 쓴다."
+    note: "출처는 별을 귀납적으로, 곧 빈 문자열을 갖고 오른쪽에 L 의 문자열을 붙이는 것에 닫힌 것으로 정의하고 Theorem 5 에서 거듭제곱의 합집합과 같다는 것을 보인다. 이 항목은 거듭제곱의 합집합을 정의로 삼고 (4)에서 닫힌 가장 작은 언어임을 보인다. 출처는 언어의 별을 Σ* 와 같은 별 기호로 쓰고 이 항목은 별표 ⋆ 로 구별해 쓴다. 출처의 문자열 정의(Definition 2)는 따르지 않고 이 사이트의 기호열을 쓴다. 공집합과 이어 붙이면 공집합이라는 것은 출처의 식 (1.17)이다."
   - ref: moore-automata-languages-grammars
     loc: "1절, p.2 (유한 문자열 전체 A* 와 언어), p.4 (이어 붙이기 L₁L₂); 2절, p.6 (별)"
     checked: original
@@ -21,6 +21,14 @@ sources:
     loc: "Mathlib/Computability/Language.lean:140 (mem_mul), 146 (mem_kstar), 197 (mem_kstar_iff_exists_nonempty), 248 (mem_pow), 261 (kstar_eq_iSup_pow)"
     checked: original
     note: "(1)은 mem_pow 와 kstar_eq_iSup_pow 에 해당하고, (3)은 별의 원소를 빈 단어가 아닌 단어들로 이어 붙일 수 있다는 mem_kstar_iff_exists_nonempty 와 가까운 꼴이다."
+  - ref: bousquet-melou-rational-algebraic-series
+    loc: "2.3절, p.6 (알파벳, 단어, 글자의 횟수, 언어의 곱과 별)"
+    checked: original
+    note: "글자 a 가 단어에 나오는 횟수를 |u| 에 아래첨자 a 를 붙여 쓰는 것과, 별을 거듭제곱 전체의 합집합으로 정의하는 것이 이 항목과 같다. 출처는 알파벳을 유한집합으로 둔다."
+  - ref: afp-formal-languages
+    loc: "Regular_Set.thy:11 (conc), 26 (lang_pow), 36 (star), 197 (append_in_starI), 273 (star_conv_concat), 317 (star_image_single)"
+    checked: original
+    note: "별을 거듭제곱의 합집합으로 정의한다. 거듭제곱은 L 을 왼쪽에 붙여 정하고, 이 항목은 오른쪽에 붙여 정한다. star_conv_concat 은 (1)의 별에 대한 문장, star_image_single 은 (2)(i)의 별에 대한 문장, append_in_starI 는 별이 이어 붙이기에 닫혀 있다는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29

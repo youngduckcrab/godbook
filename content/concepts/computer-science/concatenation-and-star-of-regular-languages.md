@@ -13,9 +13,9 @@ sources:
   - ref: moore-automata-languages-grammars
     loc: "2절, p.6, Proposition 2, Exercise 7"
     checked: original
-    note: "(1)의 구성은 Proposition 2 와 같다(출처는 처음 상태가 하나이고, 이 항목은 처음 상태의 집합을 쓴다). 출처는 구성한 오토마톤이 이어 붙이기를 알아본다고만 적고, 이 항목은 달림을 자르는 곳을 정해 증명한다. 별은 출처의 연습문제(Exercise 7)이다."
+    note: "(1)의 구성은 Proposition 2 와 같다(출처는 처음 상태가 하나이고, 이 항목은 처음 상태의 집합을 쓴다). 출처는 구성한 오토마톤이 이어 붙이기를 알아본다고만 적고, 이 항목은 달림을 자르는 곳을 정해 증명한다. 별은 출처의 연습문제(Exercise 7)이다. 확인 질문 '정규언어의 거듭제곱이 모두 정규언어라는 것과 합집합에 닫혀 있다는 것만으로 별이 정규언어라고 할 수 있을까요?'도 Exercise 7 에서 묻는 것이다."
   - ref: coq-reglang
-    loc: "nfa.v:215–257 (enfa_conc, concP), 267–323 (enfa_star)"
+    loc: "nfa.v:215 (enfa_conc), 257 (enfa_concP), 267 (enfa_star), 323 (enfa_starP)"
     checked: original
     note: "형식화의 이어 붙이기는 (1)과 같은 구성이다. 별은 처음이자 끝인 상태 하나를 새로 더해 바로 만들고, 이 항목은 상태를 더하지 않고 L⁺ 를 만든 뒤 빈 단어를 합집합으로 더한다."
 status: reviewed

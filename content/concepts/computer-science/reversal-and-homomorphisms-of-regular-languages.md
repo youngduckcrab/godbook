@@ -11,7 +11,7 @@ requires: [epsilon-transitions, subset-construction, nondeterministic-finite-aut
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "2절, p.6, Exercise 8"
+    loc: "2절, p.6, Exercise 8; 6절, p.14, Exercise 25"
     checked: original
     note: "(2)는 출처의 연습문제이다. 출처는 정규표현식을 배운 뒤 6절 Exercise 25(p.14)에서 정규표현식으로도 보이게 한다."
   - ref: mathlib4-formal-languages
@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "(2)는 isRegular_reverse_iff 이다. accepts_comap 은 글자를 글자로 옮기는 함수의 역상이고, (3)은 글자를 단어로 옮기는 준동형까지 다룬다."
   - ref: coq-reglang
-    loc: "regexp.v:447 (im_regular)"
+    loc: "dfa.v:281 (dfa_preim), 295 (preim_regular); regexp.v:447 (im_regular), 486 (regular_rev)"
     checked: original
-    note: "정규언어의 준동형의 상이 정규언어라는 (4)에 해당한다. 형식화는 정규표현식의 글자를 그 값으로 바꾸어 보이고, 이 항목은 오토마톤으로 보인다."
+    note: "(2)는 regular_rev, (3)은 preim_regular, (4)는 im_regular 에 해당한다. (3)의 오토마톤은 dfa_preim 과 같다. (2)와 (4)에서 형식화는 정규표현식을 뒤집거나 글자를 그 값으로 바꾸어 보이고, 이 항목은 오토마톤으로 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음. 보완: 정규표현식 재귀의 정의역, 별의 예의 화살표 방향, 아덴의 급수 조건"
 updated: 2026-12-29
