@@ -30,7 +30,8 @@ $n$은 자연수이고 $\mathbb{R}^n$에는 [[standard-inner-product|표준내�
 **표현과 받침.** $x \in P$에 대하여
 $$
 \begin{aligned}
-\Lambda(x) = \Bigl\{&\lambda \in \mathbb{R}^m : \text{모든 } i\text{에서 } \lambda_i \ge 0, \\
+\Lambda(x) = \Bigl\{&\lambda \in \mathbb{R}^m : \\
+&\text{모든 } i\text{에서 } \lambda_i \ge 0, \\
 &\sum_{i=1}^{m} \lambda_i = 1,\ \sum_{i=1}^{m} \lambda_i v_i = x\Bigr\}
 \end{aligned}
 $$

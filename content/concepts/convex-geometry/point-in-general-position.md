@@ -37,7 +37,10 @@ $n$은 자연수이고 $\mathbb{R}^n$에는 [[standard-inner-product|표준내�
 
 3. (벽을 피하는 곡선) $d \ge 1$이고 $q_0 \in \operatorname{relint} P$이며 $u_1, \dots, u_d$가 $\operatorname{Dir} P$의 [[basis|기저]]라 하자. 실수 $s$에 대하여
    $$
-   q(s) = q_0 + s u_1 + s^2 u_2 + \cdots + s^d u_d
+   \begin{aligned}
+   q(s) = q_0 &+ s u_1 + s^2 u_2 \\
+   &+ \cdots + s^d u_d
+   \end{aligned}
    $$
    로 두면, 다음을 만족하는 실수 $s_0 > 0$이 있다: $0 < s < s_0$인 모든 $s$에서 $q(s) \in \operatorname{relint} P$이고, 모든 $j \in J$에서 $\beta_j(q(s)) \ne 0$이며, $\lVert q(s) - q_0 \rVert \le s\,(\lVert u_1 \rVert + \cdots + \lVert u_d \rVert)$이다.
 4. (어느 점의 가까이에서나) $x \in P$이고 $\delta > 0$이면, $q \in \operatorname{relint} P$이고 $\lVert q - x \rVert < \delta$이며 모든 $j \in J$에서 $\beta_j(q) \ne 0$인 점 $q$가 있다. 특히 $P$는 $j \in J$에 대한 집합 $\{y \in P : \beta_j(y) = 0\}$들의 합집합이 아니다.
@@ -56,7 +59,10 @@ Below, $J$ is a finite set, and for each $j \in J$ an affine function $\beta_j :
 
 3. (A curve avoiding the walls) Let $d \ge 1$, let $q_0 \in \operatorname{relint} P$ and let $u_1, \dots, u_d$ be a basis of $\operatorname{Dir} P$. For real $s$ put
    $$
-   q(s) = q_0 + s u_1 + s^2 u_2 + \cdots + s^d u_d.
+   \begin{aligned}
+   q(s) = q_0 &+ s u_1 + s^2 u_2 \\
+   &+ \cdots + s^d u_d.
+   \end{aligned}
    $$
    Then there is a real number $s_0 > 0$ with the following property: for all $s$ with $0 < s < s_0$ we have $q(s) \in \operatorname{relint} P$, $\beta_j(q(s)) \ne 0$ for all $j \in J$, and $\lVert q(s) - q_0 \rVert \le s\,(\lVert u_1 \rVert + \cdots + \lVert u_d \rVert)$.
 4. (Near any point) If $x \in P$ and $\delta > 0$, there is a point $q \in \operatorname{relint} P$ with $\lVert q - x \rVert < \delta$ and $\beta_j(q) \ne 0$ for all $j \in J$. In particular, $P$ is not the union of the sets $\{y \in P : \beta_j(y) = 0\}$ for $j \in J$.
