@@ -8,9 +8,7 @@ track: 대수
 requires: [commutative-algebra-intro, set-theory-size-order-choice, representation-theory-of-finite-groups, language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, linear-algebra-4, complex-linear-algebra, ring-theory-2, modules-over-euclidean-domains, matrix-groups-and-lie-algebras, model-theory-intro, modules-2]
 status: in-progress
 planned_units:
-  - 제이컵슨 근기
   - 군대수와 나눗셈환
-  - 텐서곱과 중심 단순 대수
   - 스콜렘–뇌터 정리와 브라우어 군
   - 사원수 대수와 노름 형식
 ---
