@@ -29,3 +29,4 @@ dynamical-systems: { title: 동역학계, title_en: Dynamical systems and ergodi
 numerical-analysis: { title: 수치해석, title_en: Numerical analysis, msc: "65" }
 low-dimensional-topology: { title: 저차원 위상, title_en: Manifolds and cell complexes, msc: "57" }
 calculus-of-variations: { title: 변분법, title_en: Calculus of variations, msc: "49" }
+computer-science: { title: 이론 전산학, title_en: Computer science, msc: "68" }
