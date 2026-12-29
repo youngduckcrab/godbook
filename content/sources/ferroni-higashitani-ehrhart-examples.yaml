@@ -1,0 +1,10 @@
+type: paper
+authors: [Luis Ferroni, Akihiro Higashitani]
+title: "Examples and counterexamples in Ehrhart theory"
+edition: "arXiv:2307.10852v4 [math.CO] 22 Aug 2024"
+year: 2024
+url: https://arxiv.org/abs/2307.10852
+arxiv: "2307.10852"
+access: open
+license: arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)
+note: "44쪽. 인쇄 쪽 = PDF 쪽. Example 2.4(7쪽, 리브 사면체의 에르하르트 다항식과 h*), Example 2.7(7–8쪽, 표준 반사 단체). sha256: 2be7a27bb0d522e4a6d57215be1542e84283d566036e8e9e8f7d306d79aff285"

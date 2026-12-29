@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Daniel Gottesman]
+title: "An Introduction to Quantum Error Correction and Fault-Tolerant Quantum Computation"
+edition: "arXiv:0904.2557v1 (2009-04-16)"
+year: 2009
+url: https://arxiv.org/abs/0904.2557
+arxiv: "0904.2557"
+access: open
+license: "arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
+note: "45쪽. 인쇄 쪽 = PDF 쪽. 정리 3(6쪽)의 필요성은 대강만 적혀 있어 증명은 knill-laflamme-theory-of-codes 의 정리 3.2 와 견준다. 5쪽의 정규화 식은 뽑은 글에서 켤레의 자리가 크라우스 족의 조건과 다르다(ΣE_i†E_i = I 이어야 한다). sha256(PDF): 2d53b60b7616defa1af51a1ad623c0febec565e583b7c1584212436226b3be29"

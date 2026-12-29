@@ -1,0 +1,9 @@
+type: book
+authors: [Boaz Barak]
+title: "Introduction to Theoretical Computer Science"
+edition: "GitHub 저장소 boazbk/tcs 의 markdown 원본, 커밋 68d6ddefcbe733e1604ab94d427b986e6bad5d0e (2026-12-29 에 받음)"
+year: 2026
+url: https://github.com/boazbk/tcs
+access: open
+license: CC BY-NC-ND 4.0
+note: "문장과 그림을 옮기지 않는다. README 는 공간 복잡도 장(lec_14a_space_complexity.md)이 아직 없다고 밝힌다. 실행 시간은 튜링 기계(NAND-TM)와 RAM(NAND-RAM)으로 말한다. 쪽 번호가 없으므로 위치는 '<절 제목>, <파일>.md:<줄>, #<정리 표지>' 로 적는다. sha256: lec_11_running_time.md 59638997de0998af3e001fd63eb53a9a19fa4e47fb740186c93f0a903f41c19a, lec_12_NP.md 6626216ca6e408f2696cce74f709e83afc49d17583f30b3c027d9f939f99d4ac, lec_13_Cook_Levin.md d61b88cb822bb402c98a01b59ae57ca3acc02b6c672effaa962619bbf36525b1, lec_14_PvsNP.md 87c6fa89c7cc08d03f1a95191e0c9680664e1afb3bd9d64478629c132edb53f6, lec_16_randomized_alg.md 7eea5588637e39e64b5cd5ec04f0d8c7ad3fdde6b7691abf27911b100cc81a7d, lec_17_model_rand.md 990c8bc798cf21579f58170a9410811a46549fed1b9e5d585653458a7b50162a"

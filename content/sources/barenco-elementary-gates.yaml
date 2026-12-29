@@ -1,0 +1,10 @@
+type: paper
+authors: [Adriano Barenco, Charles H. Bennett, Richard Cleve, David P. DiVincenzo, Norman Margolus, Peter Shor, Tycho Sleator, John Smolin, Harald Weinfurter]
+title: "Elementary gates for quantum computation"
+edition: "arXiv:quant-ph/9503016v1 (1995-03-23)"
+year: 1995
+url: https://arxiv.org/abs/quant-ph/9503016
+arxiv: "quant-ph/9503016"
+access: open
+license: 'arXiv 가 "Assumed arXiv.org perpetual, non-exclusive license to distribute this article for submissions made before January 2004" 로 표시한 문서'
+note: "31쪽. 인쇄 쪽 = PDF 쪽. 회로 그림은 뽑은 글에서 깨지므로 PDF 에서 본다. sha256(PDF): e329e6e56e234a4c572f8eb2d493b07864e308027fe142985fb76e62229e154d"

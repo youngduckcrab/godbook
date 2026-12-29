@@ -1,0 +1,10 @@
+type: paper
+authors: [Petr Hliněný]
+title: "A Short Proof of Euler–Poincaré Formula"
+edition: "arXiv v3 (2021-09-09)"
+year: 2021
+url: https://arxiv.org/abs/1612.01271
+arxiv: "1612.01271"
+access: open
+license: arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)
+note: "6쪽. 인쇄 쪽 = PDF 쪽. Theorem 1(1쪽), Lemma 2 와 그 증명(2–3쪽). sha256: 0b412430c382df0419e691d376927ef97a4c73ce8f7fa367106a100eb9c51f9a"

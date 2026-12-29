@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Samuel J. Lomonaco Jr.]
+title: "A Rosetta Stone for Quantum Mechanics with an Introduction to Quantum Computation"
+edition: "arXiv:quant-ph/0007045v1 (2000-07-17)"
+year: 2000
+url: https://arxiv.org/abs/quant-ph/0007045
+arxiv: "quant-ph/0007045"
+access: open
+license: 'arXiv 가 "Assumed arXiv.org perpetual, non-exclusive license to distribute this article for submissions made before January 2004" 로 표시한 문서 (본문 1쪽에 Copyright 2000 표시가 있다)'
+note: "97쪽. 인쇄 쪽 = PDF 쪽. 4.8절(18–19쪽)의 불확정성 원리의 진술만 쓴다. 증명은 없다. sha256(PDF): 66e4cada3fe8d3f59e9854e367c28e92410a0a5fcbd859a69522a771fd250d77"

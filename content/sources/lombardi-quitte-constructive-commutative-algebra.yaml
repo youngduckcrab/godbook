@@ -1,0 +1,10 @@
+type: book
+authors: [Henri Lombardi, Claude Quitté]
+title: "Commutative algebra: Constructive methods. Finite projective modules"
+edition: "arXiv:1605.04832v4 (2024-09-18), Tania K. Roblot 의 영어 번역판을 고친 것. PDF 1058쪽"
+year: 2024
+url: https://arxiv.org/abs/1605.04832
+arxiv: "1605.04832"
+access: open
+license: "arXiv 비독점 배포 허락 1.0 (크리에이티브 커먼즈가 아니다)"
+note: "유한생성 사영 가군과 유한 표시 가군, 피팅 아이디얼, 평탄 가군을 선택 공리와 배중률 없이 다루는 교재이다. 이 사이트는 정리의 진술과 증명의 줄거리를 인용하는 데만 쓰고 문장과 예를 옮기지 않는다. 받은 파일의 sha256 은 85b25e3b55b38ab900de8bf0ffc0dbc21e6140bb41c07799b7f899f989881b6d 이다(2026-12-29). 인쇄 쪽 = PDF 쪽 − 32 이다(PDF 74, 252, 279쪽에서 확인). 이 사이트의 loc 는 장(로마 숫자), 절, 정리 번호, 인쇄 쪽으로 적는다. 정리 번호는 장마다 새로 시작하므로 장을 꼭 적는다. 이 책의 환은 가환환이고 영환도 환으로 본다. 이 사이트의 '단위원을 갖는 환'은 1 ≠ 0 을 요구하므로 진술을 옮길 때 이 차이를 따진다."

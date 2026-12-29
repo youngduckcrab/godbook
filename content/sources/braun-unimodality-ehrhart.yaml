@@ -1,0 +1,10 @@
+type: paper
+authors: [Benjamin Braun]
+title: "Unimodality Problems in Ehrhart Theory"
+edition: "arXiv v3 (2017-11-29)"
+year: 2017
+url: https://arxiv.org/abs/1505.07377
+arxiv: "1505.07377"
+access: open
+license: arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)
+note: "25쪽. 인쇄 쪽 = PDF 쪽. h* 의 정의(3쪽), Lemma 1·2(4쪽), 반사 다포체의 정의와 Theorem 1(4쪽, 히비의 정리, 증명 없음), 예 1–8(5–7쪽). sha256: eedd68bb535a25b6bb2b7aecac75cfe49271a3357a9eb42a7591882340160b75"

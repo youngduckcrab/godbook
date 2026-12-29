@@ -1,0 +1,10 @@
+type: paper
+authors: [Emanuel Knill, Raymond Laflamme]
+title: "A Theory of Quantum Error-Correcting Codes"
+edition: "arXiv:quant-ph/9604034v1 (1996-04-26)"
+year: 1996
+url: https://arxiv.org/abs/quant-ph/9604034
+arxiv: "quant-ph/9604034"
+access: open
+license: 'arXiv 가 "Assumed arXiv.org perpetual, non-exclusive license to distribute this article for submissions made before January 2004" 로 표시한 문서'
+note: "34쪽. 인쇄 쪽 = PDF 쪽. 정리 3.1(12쪽, 증명 13쪽)과 정리 3.2(13쪽, 증명 14–15쪽)를 쓴다. sha256(PDF): 756239de9df3e2b29024248fe2681ecd9dd658f28f673a209a1ebd701b8c1950"

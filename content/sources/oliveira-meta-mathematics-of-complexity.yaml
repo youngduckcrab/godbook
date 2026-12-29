@@ -1,0 +1,10 @@
+type: paper
+authors: [Igor C. Oliveira]
+title: "SIGACT News Complexity Theory Column: Meta-Mathematics of Computational Complexity Theory"
+edition: "arXiv v1 (2025-04-06)"
+year: 2025
+url: https://arxiv.org/abs/2504.04416
+arxiv: "2504.04416"
+access: open
+license: CC BY-NC-ND 4.0
+note: "개관 논문. 2.1절(p.3)에 다항 시간 함수가 기본 함수에서 합성과 길이가 유계인 재귀로 얻어진다는 코뱀의 정리가 증명 없이 적혀 있다. 여기서는 그 재귀의 꼴을 가리키는 데만 쓴다. 인쇄 쪽 = PDF 쪽(첫 쪽이 1쪽). sha256(PDF): 43e34cbcea469fb8eef786a6ae1d8d64947cdb1c95fade2db89b92f2809c303d"

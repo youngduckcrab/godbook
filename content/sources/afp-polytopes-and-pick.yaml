@@ -1,0 +1,9 @@
+type: web
+authors: [Lawrence C. Paulson, Sage Binder, Katherine Kosaian]
+title: "Archive of Formal Proofs — Euler_Polyhedron_Formula, Picks_Theorem"
+edition: "GitHub 저장소 isabelle-prover/mirror-afp-devel 의 커밋 96b57e4af6b68c04d67d832e70bb5a2ff9944fea"
+year: 2024
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: BSD License (항목의 메타데이터)
+note: "이사벨의 형식 증명이다. 항목의 날짜는 Euler_Polyhedron_Formula 2023-09-16, Picks_Theorem 2024-04-26. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. Euler_Poincare_full(Euler_Formula.thy:1579), Euler_relation(1626), pick(Pick.thy:5733), elem_triangle_area_is_half(Elementary_Triangle_Area.thy:191). sha256: Euler_Formula.thy 3ef9ea53caa5b45ea1a961869efaf1f198a11a524cf93dcf97a5150f5ea952f1, Pick.thy 0a74ab5bb298c37ab457a64034cdf24ee8b1185265dcecac9cdd3e183ba88c93, Elementary_Triangle_Area.thy e2e70a2b7098fdfea78f2a1e60fec87e115e8ea23e3119a6dbd8ab4af3e1b9f9"

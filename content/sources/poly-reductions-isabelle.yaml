@@ -1,0 +1,9 @@
+type: web
+authors: [The Poly_Reductions contributors]
+title: "Polynomial-Time Reductions in Isabelle/HOL (wimmers/poly-reductions)"
+edition: "GitHub 저장소의 기본 가지, 커밋 b2d7c584bcda9913dd5c3785817a5d63b14d1455 (2026-12-29 에 받음)"
+year: 2026
+url: https://github.com/wimmers/poly-reductions
+access: open
+license: "저장소에 허락 문서가 없다(열린 라이선스로 여기지 않는다. 옮기지 않는다)"
+note: "카프의 환원 가운데 3SAT–안정집합–꼭짓점 덮개–집합 덮개, 꼭짓점 덮개–방향이 있는 해밀턴 회로–방향이 없는 해밀턴 회로 등의 형식 증명이다. 커밋 날짜는 확인하지 못했고 연도는 받은 해이다. 위치는 'Karp21/<폴더>/<파일>.thy:<줄>' 로 적는다. 진술과 증명의 길을 가리키는 데만 쓴다."

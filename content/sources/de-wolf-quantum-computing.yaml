@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Ronald de Wolf]
+title: "Quantum Computing: Lecture Notes"
+edition: "arXiv:1907.09415v6 (2026-08-27)"
+year: 2026
+url: https://arxiv.org/abs/1907.09415
+arxiv: "1907.09415"
+access: open
+license: "arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0). 본문에 저작권 표시가 있고, 허락 없는 번역을 금한다고 적혀 있다"
+note: "239쪽. 본문의 인쇄 쪽 = PDF 쪽 − 12. 번역을 금하는 표시가 있으므로 문장·예·연습문제를 옮기지 않고, 수학적 사실과 증명의 길을 가리키는 데만 쓴다. 내적은 첫째 자리가 켤레선형이다. sha256(PDF): b797f4165555d28180438586412e7629fecadb94a7ea81c761de8bdfd37a1fc1"

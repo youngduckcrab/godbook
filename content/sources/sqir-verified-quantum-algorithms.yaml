@@ -1,0 +1,9 @@
+type: web
+authors: [Kesha Hietala, Robert Rand, Michael Hicks]
+title: "SQIR — A Small Quantum Intermediate Representation (Coq 형식 증명 저장소)"
+edition: "GitHub 의 inQWIRE/SQIR, 커밋 134fb942265091baa3e3972f78f72da41827351f (2025-07-29)"
+year: 2025
+url: https://github.com/inQWIRE/SQIR
+access: open
+license: "MIT (저장소의 LICENSE.md)"
+note: "저자는 LICENSE.md 의 저작권자이다. 쪽 번호가 없으므로 위치는 <파일>:<줄> 과 정리 이름으로 적는다. 앞부분은 examples/ 이다. 형식 증명을 옮기지 않고 진술과 증명의 길을 견주는 데만 쓴다. Coq 로 돌려 보지는 않았다. sha256: shor/ContFrac.v ea7bdec180e0a14af2d7d03ce5b963c4f878ee4a9d53c9e9eac820125b4880aa, shor/Reduction.v 03fe229ea01355e1c5ccf8bb7ff4d8f2cccfc990bfa1cb73087fbb96c3f85156, shor/Shor.v efd221a78048d2cf8183225885f24f1b55403221cc9892158b32c5e1e9c32602, shor/Main.v 92a1b27cfb557f44b92b4e298f9feb97667d5b59e8681fa46d9a693b3b2ca214, examples/Grover.v 507f98db1b0ddba70ed01072b32ffc19ab53f129193f95d586b1f3b245061b5c, examples/Simon.v 1ce4433a5c2221a9c2d01a6eb59cc6c991c7e7d2f992824973e6a9fcc65b0cb4, error-correction/NineQubitCode.v 6b04369eaea487900639999abe9b0335ff57c464cfd01701f67831f5ca17488c"

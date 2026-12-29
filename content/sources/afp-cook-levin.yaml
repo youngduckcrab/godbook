@@ -1,0 +1,9 @@
+type: web
+authors: [Frank J. Balbach]
+title: "The Cook-Levin theorem (Archive of Formal Proofs) — Cook_Levin"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-afp-devel 의 master 가지에 있는 Isabelle 원본 (항목 날짜 2023-01-08, 2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2023
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: "BSD (거울 저장소의 metadata/entries/Cook_Levin.toml 의 license 표시)"
+note: "여러 테이프 튜링 기계의 의미, 기계의 이어 붙이기·갈래·되풀이, 기본 기계, 산술과 목록의 기계, P 와 NP, 다항 시간 환원, CNF 의 부호화와 SAT 의 NP 완전성이다. 스스로 Arora–Barak 교재를 바탕으로 했다고 적는다. 메타데이터에는 저자가 성(balbach)만 있어 이름 Frank J. 는 받은 파일이 아니라 알려진 이름으로 적었다. 쪽 번호가 없으므로 위치는 <파일>.thy:<줄> 과 정의·정리 이름으로 적는다. 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다. sha256: Basics.thy a504a850a797e5b1264f7638b114abe0b0ca425f056289c6460c5f88a51dbc60, Combinations.thy b09cb5228ba35ea159c9ab68f5774f985a6f77c5a226ffce5c53ac4c43afe45d, Elementary.thy 88b0f57b3cba031f783c561975c22ce2eeebb3744302735b076ea888c42217a9, NP.thy 0977a1c5a1f0b65c156f9fe6f133c308febc517c761e8214bbfb3dd8a0abd1af, Satisfiability.thy c7653d8af0c32a764b7c2fc9e86dfae3b0dd9433f5fdf2e1fa2eb32c0993af99"

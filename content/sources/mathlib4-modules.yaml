@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — 텐서곱의 완전성과 영 판정, 평탄 가군, 단사 가군, 외거듭제곱, 행렬식에 관한 파일들"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 같은 저장소의 다른 파일들은 mathlib4 로 시작하는 다른 출처로 따로 등록되어 있다. 쪽 번호가 없으므로 이 사이트의 loc 는 원본 파일 경로, 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고 정의와 정리의 진술, 증명의 줄거리를 인용하는 데만 쓴다. 이 라이브러리의 증명은 선택 공리를 자유롭게 쓰므로, 선택 없이 되는지는 항목마다 따로 따진다. 파일마다의 저자와 sha256 은 다음과 같다. Mathlib/Algebra/Module/Injective.lean(Jujian Zhang) 0edb2147f312b9469a3a6b0a02bf318f025810a88b216c9f4ae9ade0e26ee802; Mathlib/LinearAlgebra/ExteriorPower/Basic.lean(Sophie Morel, Joël Riou) 533de10f4508f5a52d5baf4c953c69117de479590b04c988a8d4b840c1636f28; Mathlib/LinearAlgebra/ExteriorPower/Basis.lean(Sophie Morel, Daniel Morrison) da54b4048632e4909444af07f96a550bc66c80c097765bc51a8db7088d237fb5; Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean(Kenny Lau, Chris Hughes, Anne Baanen) 462e196f32f7460c571653e231a5c37afe0ca8a61ebcadf6ee9bedb24a005cd1; Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean(Antoine Chambert-Loir) 007121c5aed303173d17077620c34f0180a6fc4d60dd0f449917dfad41e810bd; Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean(Mitchell Lee, Junyan Xu) c8001acb1e1cef62d27de85cfb5a68aaf1ff02edde0298319c86628b58969555; Mathlib/RingTheory/Flat/Basic.lean(Johan Commelin, Jujian Zhang, Yongle Hu) 114ecf3c5f12349200c05382b93c2b805df04ab6f700de073093226539df0d9d; Mathlib/RingTheory/Flat/EquationalCriterion.lean(Mitchell Lee, Junyan Xu) 8d1bceb194d48be59459653504760d62da71efcc6573b0ec5382da3ae27bfdd8; Mathlib/RingTheory/Flat/Localization.lean(Junyan Xu) 0b57ca0c60b1149749443a55c3fe24943939e6346eee188bca3df85f93df0d89."
