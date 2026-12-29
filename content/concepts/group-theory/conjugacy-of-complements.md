@@ -18,6 +18,14 @@ sources:
     loc: "SchurZassenhaus_trans_sol, hall.v:100–147, SchurZassenhaus_trans_actsol, hall.v:149–214"
     checked: original
     note: "앞의 것이 (1), 뒤의 것이 (2)에 해당한다. 앞의 증명은 N 에 든 극소 정규부분군으로 나누고 아벨 정규부분군의 경우를 쓴다. (1)은 극소 정규부분군 대신 N 의 유도열의 마지막 항으로 나눈다. 뒤의 증명은 여부분군의 극소 정규부분군의 정규화 부분군으로 내려간다."
+  - ref: judson-abstract-algebra
+    loc: "15.4절 Exercises, 연습문제 2 (p.187)"
+    checked: original
+    note: "출처의 연습문제는 S₄ 의 실로우 3-부분군을 모두 찾아 켤레임을 보이라고 한다. S₄ 의 원소가 3개인 부분군은 모두 A₄ 에 들어 있으므로 확인 질문 '$A_4$에서 원소가 $3$개인 부분군이 모두 켤레라는 것을 이 정리로 얻는 방법은 무엇인가?'와 같은 부분군들이다."
+  - ref: macdonald-modern-algebra
+    loc: "Semidirect Products 절의 소절 Internal Semidirect Products (subsec-internal-sdps), Sₙ 과 Aₙ 의 두 예, source/main.ptx:9479–9489, 9497–9527"
+    checked: original
+    note: "출처는 (1 2) 가 만드는 부분군과 (1 3) 이 만드는 부분군이 모두 Aₙ 의 여부분군이고 서로 켤레라고 적는다. 반례 '서로소가 아니면 $G/N$이 가해군이어도 켤레가 아닐 수 있다'는 n = 6 에서 같은 여부분군 하나와, 호환이 아닌 홀치환이 만드는 여부분군을 견준다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

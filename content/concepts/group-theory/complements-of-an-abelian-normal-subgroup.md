@@ -11,13 +11,17 @@ requires: [group, normal-subgroup, left-coset, lagrange-theorem, schreier-transv
 proof: full
 sources:
   - ref: vendramin-blurbs
-    loc: "The Schur–Zassenhaus theorem 의 The Schur--Zassenhaus theorem 절, Lemma (lem:d), schur_zassenhaus.tex:319–351, Theorem [Schur--Zassenhaus] (thm:SchurZassenhaus:abeliano), schur_zassenhaus.tex:433–490"
+    loc: "The Schur–Zassenhaus theorem 의 The Schur--Zassenhaus theorem 절, Lemma (lem:d), schur_zassenhaus.tex:319–351, Theorem [Schur--Zassenhaus] (thm:SchurZassenhaus:abeliano), schur_zassenhaus.tex:433–490, 여부분군의 정의, schur_zassenhaus.tex:353–357"
     checked: original
     note: "(1)과 (2)는 출처의 보조정리 lem:d 의 세 식이다. 출처의 셋째 식은 S = T 인 경우이다. (3)의 존재와 (4)는 출처의 정리이다. 출처는 g 를 d(gT, T) 로 보내는 함수가 1-cocycle 임을 보이고, 그 핵의 원소의 개수를 1-cocycle 의 일반 보조정리로 센다. 이 항목은 그 말을 쓰지 않고 N 과의 교집합과 곱을 직접 구한다. (4)에서 출처는 고정한 대표계 T 의 여부분군으로 다른 여부분군 K 를 옮기고, 이 항목은 두 여부분군을 처음부터 대표계로 쓴다."
   - ref: mathlib4-group-theory
-    loc: "Subgroup.smul_diff_smul', Subgroup.smul_diff, Subgroup.isComplement'_stabilizer_of_coprime, SchurZassenhaus.lean:49–66, 82–93, 115–117"
+    loc: "Subgroup.smul_diff_smul', Subgroup.smul_diff, Subgroup.eq_one_of_smul_eq_one, Subgroup.exists_smul_eq, Subgroup.isComplement'_stabilizer_of_coprime, SchurZassenhaus.lean:49–63, 82–91, 95–102, 104–113, 115–117"
     checked: original
-    note: "출처는 차이가 항등원인 두 대표계를 같다고 보는 몫 위에 G 를 작용시키고, 한 점의 안정자가 여부분군임을 보인다. (3)의 (ii)의 부분군이 그 안정자이다. 앞의 두 정리는 (2)의 (ii)와 (iii)에 해당하고, 출처의 작용의 방향에 맞게 쓰여 있다."
+    note: "출처는 차이가 항등원인 두 대표계를 같다고 보는 몫 위에 G 를 작용시키고, 한 점의 안정자가 여부분군임을 보인다. (3)의 (ii)의 부분군이 그 안정자이다. 앞의 두 정리는 (2)의 (ii)와 (iii)에 해당하고, 출처의 작용의 방향에 맞게 쓰여 있다. 안정자와 N 의 교집합이 자명하다는 것(95–102)과 N 의 원소로 대표계의 차이를 없앨 수 있다는 것(104–113)이 여부분군임을 보이는 두 단계이고, 두 곳 모두 지표를 지수로 하는 거듭제곱이 N 위의 전단사라는 것(powCoprime)을 쓴다."
+  - ref: judson-abstract-algebra
+    loc: "12.4절 Exercises, 연습문제 15 (a) (p.156)"
+    checked: original
+    note: "출처의 연습문제는 S₃ 이 A₃ 과 {(1), (1 2)} 의 반직곱임을 보이라고 한다. 예시 '$S_3$의 대표계 하나가 정하는 여부분군'이 같은 군과 같은 정규부분군에서 여부분군 {i, (1 3)} 을 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

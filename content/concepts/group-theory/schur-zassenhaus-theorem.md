@@ -11,21 +11,25 @@ requires: [group, normal-subgroup, internal-semidirect-product, lagrange-theorem
 proof: full
 sources:
   - ref: vendramin-blurbs
-    loc: "The Schur–Zassenhaus theorem 의 The Schur--Zassenhaus theorem 절, Theorem [Schur--Zassenhaus] (thm:SchurZassenhaus), schur_zassenhaus.tex:493–529, 첫머리의 물음 24–34; Hall's theorems on solvable groups 의 Hall's theory for solvable groups 절, Theorem (thm:SchurZassenhaus), hall.tex:228–233"
+    loc: "The Schur–Zassenhaus theorem 의 The Schur--Zassenhaus theorem 절, Theorem [Schur--Zassenhaus] (thm:SchurZassenhaus), schur_zassenhaus.tex:493–529, 첫머리의 물음과 예, schur_zassenhaus.tex:25–34; Hall's theorems on solvable groups 의 Hall's theory for solvable groups 절, Theorem (thm:SchurZassenhaus), hall.tex:228–233"
     checked: original
-    note: "(1)이 출처의 정리이다. 출처의 증명도 G 의 원소의 개수에 대한 귀납이다. 출처는 NK = G 이고 G 가 아닌 부분군 K 가 없으면 N 이 프라티니 부분군에 들어 멱영군이 된다는 것을 쓰고, N 의 중심으로 나누어 N 이 아벨군인 경우로 옮긴다. 이 항목은 N 의 실로우 부분군과 그 중심을 쓴다. (4)는 출처가 An application to solvable groups 절(718–720줄)에서 실로우 부분군인 극소 정규부분군에 정리를 쓰는 꼴이다."
+    note: "(1)이 출처의 정리이다. 출처의 증명도 G 의 원소의 개수에 대한 귀납이다. 출처는 NK = G 이고 G 가 아닌 부분군 K 가 없으면 N 이 프라티니 부분군에 들어 멱영군이 된다는 것을 쓰고, N 의 중심으로 나누어 N 이 아벨군인 경우로 옮긴다. 이 항목은 N 의 실로우 부분군과 그 중심을 쓴다. (4)는 출처가 An application to solvable groups 절(718–720줄)에서 실로우 부분군인 극소 정규부분군에 정리를 쓰는 꼴이다. 첫머리(27–29)는 서로소라는 조건이 없으면 여부분군이 없을 수 있다는 것을 'the subgroup of order two of the cyclic group of order four' 로 보인다. 직관이 같은 군을 들고, 예시 '$\\mathbb{Z}_{12}$의 세 부분군'의 원소가 2개인 부분군도 같은 까닭으로 여부분군이 없다."
   - ref: macdonald-modern-algebra
-    loc: "부록 Qualifying Exams, January 2017, Section I: Group Theory, Problem 3, main.ptx:28989–29021"
+    loc: "부록 Qualifying Exams, January 2017, Section I: Group Theory, Problem 3, source/main.ptx:28989–29021; Semidirect Products 절의 소절 Groups of Order pq (subsec-order-pq), Theorem 'Classification for Groups of Order pq' (thm-order-pq), source/main.ptx:9595–9659"
     checked: original
-    note: "확인 질문 '원소가 $pq$개인 군($p < q$는 소수)은 왜 언제나 반직곱인가?'와 같은 논법이 원소가 3p 개인 군의 풀이에 있다. 출처는 지표가 가장 작은 소수인 실로우 부분군이 정규라는 것에서 반직곱을 얻고, 여부분군으로는 다른 실로우 부분군을 바로 쓴다."
+    note: "확인 질문 '원소가 $pq$개인 군($p < q$는 소수)은 왜 언제나 반직곱인가?'와 같은 논법이 원소가 3p 개인 군의 풀이에 있다. 출처는 지표가 가장 작은 소수인 실로우 부분군이 정규라는 것에서 반직곱을 얻고, 여부분군으로는 다른 실로우 부분군을 바로 쓴다. 정리 thm-order-pq 의 증명은 같은 논법을 원소가 pq 개인 모든 군(p < q)에 쓴다."
   - ref: mathcomp-solvable
     loc: "SchurZassenhaus_split, hall.v:31–98"
     checked: original
     note: "(1)이다. 이 항목의 증명은 이 형식 증명과 같은 길이다. 실로우 부분군 P 가 정규가 아니면 프라티니 논법으로 P 의 정규화 부분군으로 내려가고, 정규이면 P 의 중심으로 나눈 다음 아벨 정규부분군의 경우를 쓴다."
   - ref: mathlib4-group-theory
-    loc: "Subgroup.exists_right_complement'_of_coprime, SchurZassenhaus.lean:273–291, 귀납의 단계 step0–step7, 156–260"
+    loc: "Subgroup.exists_right_complement'_of_coprime, SchurZassenhaus.lean:273–291, 귀납의 단계 step0–step7, 156–257"
     checked: original
     note: "(1)이다. 출처는 가장 작은 반례에서 N 이 극소 정규부분군이고 p-군이며 아벨군임을 차례로 보인다."
+  - ref: judson-abstract-algebra
+    loc: "15.2절 Theorem 15.10 (p.184)"
+    checked: original
+    note: "원소가 pq 개인 군(p < q)에서 원소가 q 개인 부분군이 하나뿐이고 정규라는 것이다. 확인 질문 '원소가 $pq$개인 군($p < q$는 소수)은 왜 언제나 반직곱인가?'의 첫 단계에 해당한다. 출처는 실로우 제3 정리로, 이 항목은 지표가 가장 작은 소수인 부분군이 정규라는 것으로 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

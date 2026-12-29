@@ -11,9 +11,13 @@ requires: [prime-number, divisibility, strong-induction, greatest-common-divisor
 proof: full
 sources:
   - ref: vendramin-blurbs
-    loc: "Hall's theorems on solvable groups 의 Wielandt's solvability theorem 절, Theorem [Wielandt's solvability theorem](theorem:Wielandt:solvable), hall.tex:110–148; Hall's theorem 절, Definition, Example, Theorem [Hall](theorem:Hall:solvable), hall.tex:152–194; Introduction 절, hall.tex:29–36"
+    loc: "Hall's theorems on solvable groups 의 Wielandt's solvability theorem 절, Theorem [Wielandt's solvability theorem](theorem:Wielandt:solvable), hall.tex:110–148; Hall's theorem 절, Definition, Example, Theorem [Hall](theorem:Hall:solvable), hall.tex:152–194; 초록, hall.tex:18–23; Introduction 절, hall.tex:29–36; Example, hall.tex:267–270"
     checked: original
-    note: "(1)은 출처의 빌란트 정리(110–117), (2)는 출처의 홀의 정리(164–169)이다. 출처는 (2)의 부분군을 'p-complement' 라 부르고(152–157), S₃ 의 두 부분군을 예로 든다(159–162). (1)의 증명은 출처와 같은 뼈대이지만, 출처는 실로우 부분군이 켤레라는 것으로 둘째 부분군을 M 을 품는 켤레로 바꾸고 M 의 정규닫힘으로 나누며, 이 항목은 지표의 등식으로 M 이 둘째 부분군에 이미 들어 있음을 보이고 그 부분군에 들어 있는 가장 큰 정규부분군으로 나눈다. (2)는 출처가 소인수의 개수에 대한 귀납으로, 이 항목이 원소의 개수에 대한 귀납으로 적은 것 말고는 같은 길이다. 머리말은 홀이 1928년의 존재와 켤레 정리에 이어 'Nine years later' 에 (2)를 증명했다고 적는다(32–36)."
+    note: "(1)은 출처의 빌란트 정리(110–117), (2)는 출처의 홀의 정리(164–169)이다. 출처는 (2)의 부분군을 'p-complement' 라 부르고(152–157), S₃ 의 두 부분군을 예로 든다(159–162). (1)의 증명은 출처와 같은 뼈대이지만, 출처는 실로우 부분군이 켤레라는 것으로 둘째 부분군을 M 을 품는 켤레로 바꾸고 M 의 정규닫힘으로 나누며, 이 항목은 지표의 등식으로 M 이 둘째 부분군에 이미 들어 있음을 보이고 그 부분군에 들어 있는 가장 큰 정규부분군으로 나눈다. (2)는 출처가 소인수의 개수에 대한 귀납으로, 이 항목이 원소의 개수에 대한 귀납으로 적은 것 말고는 같은 길이다. 머리말은 홀이 1928년의 존재와 켤레 정리에 이어 'Nine years later' 에 (2)를 증명했다고 적는다(32–36). 초록은 유한군이 가해군인 것과 모든 소인수에서 'p-complement' 를 갖는 것이 동치라고 적고, 이것이 (3)의 (i)과 (iii)이다. 머리말의 첫 예(29–31)는 Alt₅ 와 15 이고, 267–270 은 Alt₅ 에 Alt₄ 와 동형인 홀 부분군이 있다는 것이다. 반례 '두 부분군으로는 모자란 $A_5$'와 '소인수 하나에서만 부분군이 있는 $A_5$'가 같은 군에서 이 두 사실을 쓴다."
+  - ref: judson-abstract-algebra
+    loc: "15.2절 Example 15.9 (p.184)"
+    checked: original
+    note: "A₅ 의 실로우 부분군의 원소가 3, 4, 5개라는 것이다. 확인 질문 '유한군 $G$의 원소의 개수를 나누는 소수마다 실로우 부분군이 있다는 것에서 (3)의 (ii)가 나오는가?'가 이 세 실로우 부분군을 든다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

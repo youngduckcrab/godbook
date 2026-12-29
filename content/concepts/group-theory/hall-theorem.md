@@ -11,17 +11,17 @@ requires: [prime-number, strong-induction, greatest-common-divisor, prime-power-
 proof: full
 sources:
   - ref: vendramin-blurbs
-    loc: "Hall's theorems on solvable groups 의 Hall's theory for solvable groups 절, Theorem [Hall's existence theorem](theorem:HallE), hall.tex:235–265; Theorem [Hall's conjugacy theorem](theorem:HallC), hall.tex:285–315; Introduction 절, hall.tex:29–36"
+    loc: "Hall's theorems on solvable groups 의 Hall's theory for solvable groups 절, Theorem [Hall's existence theorem](theorem:HallE), hall.tex:235–265; Theorem [Hall's conjugacy theorem](theorem:HallC), hall.tex:285–315; Introduction 절, hall.tex:29–36; 연습문제 (xca:subgroup_in_Hall)와 그 도움말, hall.tex:343–353; Example, hall.tex:267–270"
     checked: original
-    note: "출처는 소수의 집합을 하나 정해 그 집합의 소수만 약수로 갖는 부분군으로 (1)과 (2)를 진술한다. 이 항목은 서로소인 두 인수 a, b 로 진술한다. (1)의 증명은 출처와 같은 길이다. 출처는 (2)를 따로 귀납법으로 증명하고, 이 항목은 원소의 개수가 a 를 나누는 부분군을 켤레로 옮겨 원소가 a 개인 부분군 안에 넣는 명제를 귀납법으로 증명해 (2)와 (3)을 함께 얻는다. 머리말은 $A_5$ 와 15 를 들어 일반 유한군에서는 (1)이 거짓이라고 하고(29–31), 홀이 1928년에 (1)과 (2)를 증명했다고 적는다(32–34). 직관이 같은 예를 든다. 출처의 예(267–270)는 $A_5$ 에 $A_4$ 와 동형이고 원소가 12개인 홀 부분군이 있다는 것이고, 반례 '가해군이 아니면 (3)도 깨진다: $A_5$' 가 이 부분군에서 시작한다."
+    note: "출처는 소수의 집합을 하나 정해 그 집합의 소수만 약수로 갖는 부분군으로 (1)과 (2)를 진술한다. 이 항목은 서로소인 두 인수 a, b 로 진술한다. (1)의 증명은 출처와 같은 길이다. 출처는 (2)를 따로 귀납법으로 증명하고, 이 항목은 원소의 개수가 a 를 나누는 부분군을 켤레로 옮겨 원소가 a 개인 부분군 안에 넣는 명제를 귀납법으로 증명해 (2)와 (3)을 함께 얻는다. 머리말은 $A_5$ 와 15 를 들어 일반 유한군에서는 (1)이 거짓이라고 하고(29–31), 홀이 1928년에 (1)과 (2)를 증명했다고 적는다(32–34). 직관이 같은 예를 든다. (3)은 출처에 연습문제(343–347)로 있다. 도움말(349–351)은 군의 원소의 개수에 대한 귀납으로 극소 정규부분군과 따름정리 cor:Hall 을 쓰라고 한다. 출처의 예(267–270)는 $A_5$ 에 $A_4$ 와 동형이고 원소가 12개인 홀 부분군이 있다는 것이고, 반례 '가해군이 아니면 (3)도 깨진다: $A_5$' 가 이 부분군에서 시작한다."
   - ref: mathcomp-solvable
     loc: "Hall_exists_subJ, Hall_exists, Hall_trans, Hall_superset, Hall_subJ, hall.v:216–292, 300–335"
     checked: original
     note: "Hall_exists_subJ 는 원소가 a 개인 부분군 가운데 하나가 있어, 원소의 개수가 a 의 소인수만 약수로 갖는 모든 부분군이 그 켤레에 들어 있다는 것이다. 이 항목의 (1)과 (3)을 한꺼번에 귀납법으로 증명하는 꼴이고, 이 항목의 증명의 짜임새가 이것에 가깝다. 출처도 소수의 집합으로 진술한다."
   - ref: judson-abstract-algebra
-    loc: "6.2절 Proposition 6.15 (p.76–77); 15.2절 Example 15.9 (p.184)"
+    loc: "6.2절 Proposition 6.15 (p.76–77); 13.4절 Exercises, 연습문제 16 (p.166); 15.2절 Example 15.9 (p.184)"
     checked: original
-    note: "출처의 명제 6.15 는 A₄ 에 원소가 6개인 부분군이 없다는 것으로, 반례 '$a$와 $b$가 서로소가 아니면 거짓이다' 가 쓰는 사실이다. Example 15.9 는 $A_5$ 의 실로우 부분군의 원소가 3, 4, 5개라고 적는다."
+    note: "출처의 명제 6.15 는 A₄ 에 원소가 6개인 부분군이 없다는 것으로, 반례 '$a$와 $b$가 서로소가 아니면 거짓이다' 가 쓰는 사실이다. Example 15.9 는 $A_5$ 의 실로우 부분군의 원소가 3, 4, 5개라고 적는다. 13장 연습문제 16 은 모든 n 에서 Dₙ 이 가해군임을 보이라고 하고, 예시 '이면체군 $D_{15}$의 원소가 $10$개인 부분군'이 n = 15 에서 이 사실을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

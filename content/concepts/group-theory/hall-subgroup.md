@@ -14,6 +14,14 @@ sources:
     loc: "Hall's theorems on solvable groups 의 Introduction 절, hall.tex:27–36, Wielandt's solvability theorem 절, Lemma (lemma:4Wielandt), hall.tex:59–82, Hall's theorem 절의 p-complement 의 정의와 예, hall.tex:152–162, Hall's theory for solvable groups 절의 Hall π-subgroup 의 정의, hall.tex:218–223, Example, hall.tex:267–270"
     checked: original
     note: "(1)의 첫 등식과 셋째 등식이 출처의 보조정리이고 증명도 같은 길이다. 출처는 소수의 집합 π 를 정하고 Hall π-subgroup 을 정의한다. 이 항목은 소수의 집합 대신 원소의 개수와 지표가 서로소라는 것만으로 정의한다. (5)에서 원소가 15개인 부분군이 없다는 것은 출처의 첫머리 예이고, 원소가 12개인 부분군은 출처가 드는 Alt₄ 와 동형인 Hall 부분군이다."
+  - ref: judson-abstract-algebra
+    loc: "15.2절 Lemma 15.18, Example 15.19 (p.186)"
+    checked: original
+    note: "출처는 원소가 48개인 군에서 서로 다른 두 실로우 2-부분군의 교집합의 원소가 8개임을, 두 부분군의 곱의 원소의 개수가 군보다 클 수 없다는 것으로 보인다. 반례 '$N$이 정규부분군이 아닐 때의 교집합'이 S₄ 에서 같은 셈을 한다."
+  - ref: macdonald-modern-algebra
+    loc: "Sylow's Theorems 절, Exercise 'Order 8 of S₄' (exe-order-8-subgroups-of-s4), source/main.ptx:8127–8153"
+    checked: original
+    note: "S₄ 에 원소가 8개인 부분군이 세 개 있다는 것이다. 풀이는 호환이 모두 실로우 2-부분군에 들어 있다는 데서 그런 부분군이 둘 이상임을 얻는다. 반례 '$N$이 정규부분군이 아닐 때의 교집합'도 호환을 품는 실로우 2-부분군 둘을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

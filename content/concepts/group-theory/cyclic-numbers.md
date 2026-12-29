@@ -11,13 +11,17 @@ requires: [prime-number, divisibility, divisibility-is-transitive, strong-induct
 proof: full
 sources:
   - ref: vendramin-blurbs
-    loc: "Burnside's cyclic numbers theorem 의 Introduction 절, Definition, Theorem [Burnside]와 그 증명, cyclic.tex:22–122"
+    loc: "Burnside's cyclic numbers theorem 의 Introduction 절, Definition, Theorem [Burnside]와 그 증명, cyclic.tex:22–122, 이어지는 언급, cyclic.tex:124–127"
     checked: original
-    note: "출처의 정리(52–56)가 (1)이고, 출처는 그런 n 을 'cyclic' 이라 부른다. (2)와 (3)은 출처가 증명 안에서 쓰는 사실을 진술로 올린 것이다. 순환군이 아닌 가장 작은 예의 진부분군과 몫군이 순환군이고, 중심이 자명하고, 극대 부분군이 그 원소의 중심화 부분군이자 자기 정규화 부분군이라는 데까지는 출처와 같은 길이다. 그 뒤 출처는 극대 부분군의 켤레류마다 대표를 하나씩 잡아 n 을 합으로 적고(107–121), 이 항목은 켤레인 극대 부분군의 모임 둘만 써서 n − 1 개보다 많은 원소를 찾는다. 출처는 소수의 제곱이 n 을 나눌 때 C_m 과 C_p 여러 개의 직곱을, 이 항목은 원소가 p 개와 n/p 개인 두 순환군의 직곱을 쓴다. 출처의 예는 2, 3, 15, 255 이고(50), 머리말은 15, 255, 455 를 든다(33). 확인 질문 '원소가 $255$개인 군이 모두 순환군임을 실로우 정리 없이 말할 수 있는가?'의 255 가 그 가운데 하나이다."
+    note: "출처의 정리(52–56)가 (1)이고, 출처는 그런 n 을 'cyclic' 이라 부른다. (2)와 (3)은 출처가 증명 안에서 쓰는 사실을 진술로 올린 것이다. 순환군이 아닌 가장 작은 예의 진부분군과 몫군이 순환군이고, 중심이 자명하고, 극대 부분군이 그 원소의 중심화 부분군이자 자기 정규화 부분군이라는 데까지는 출처와 같은 길이다. 그 뒤 출처는 극대 부분군의 켤레류마다 대표를 하나씩 잡아 n 을 합으로 적고(107–121), 이 항목은 켤레인 극대 부분군의 모임 둘만 써서 n − 1 개보다 많은 원소를 찾는다. 출처는 소수의 제곱이 n 을 나눌 때 C_m 과 C_p 여러 개의 직곱을, 이 항목은 원소가 p 개와 n/p 개인 두 순환군의 직곱을 쓴다. 출처의 예는 2, 3, 15, 255 이고(50), 머리말은 15, 255, 455 를 든다(33). 확인 질문 '원소가 $255$개인 군이 모두 순환군임을 실로우 정리 없이 말할 수 있는가?'의 255 가 그 가운데 하나이다. 머리말(29–30)은 소수 p 에서 원소가 p² 개인 군이 모두 아벨군이라고 적고, 증명 뒤의 언급(124)은 모든 군이 아벨군인 수도 따로 분류되어 있다고 적는다. 반례 '원소가 $n$개인 군이 모두 아벨군이지만 모두 순환군은 아닌 $n = 9$'가 그 두 성질을 가르는 경우이다."
   - ref: judson-abstract-algebra
-    loc: "4.5절 Exercises, 연습문제 1 (d) (p.55); Theorem 15.10, Example 15.11 (p.184); Example 15.14 (p.185); 15.4절 Exercises, 연습문제 17 (p.187)"
+    loc: "4.5절 Exercises, 연습문제 1 (d) (p.55); 14.2절 Corollary 14.16 (p.172); 15.2절 Theorem 15.10, Example 15.11 (p.184); Example 15.14 (p.185); 15.3절 Reading Questions, 2 (p.187); 15.4절 Exercises, 연습문제 17, 20 (p.187); 15.5절 Table 15.21 (p.189)"
     checked: original
-    note: "출처의 Theorem 15.10 은 p < q 인 소수에서 q 가 법 p 로 1 이 아니면 원소가 pq 개인 군이 순환군이라는 것으로, (1)의 n = pq 인 경우이다. Example 15.11 은 15, Example 15.14 는 5·7·47 = 1645, 연습문제 17 은 255 를 다루고, 출처는 실로우 제3 정리와 교환자 부분군을 쓴다. 4장 연습문제 1 (d)는 진부분군이 모두 순환군이면 군도 순환군인지를 묻는다. 직관에서 $S_3$ 을 두고 하는 말이 그 답이 된다."
+    note: "출처의 Theorem 15.10 은 p < q 인 소수에서 q 가 법 p 로 1 이 아니면 원소가 pq 개인 군이 순환군이라는 것으로, (1)의 n = pq 인 경우이다. Example 15.11 은 15, Example 15.14 는 5·7·47 = 1645, 연습문제 17 은 255 를 다루고, 출처는 실로우 제3 정리와 교환자 부분군을 쓴다. 4장 연습문제 1 (d)는 진부분군이 모두 순환군이면 군도 순환군인지를 묻는다. 직관에서 $S_3$ 을 두고 하는 말이 그 답이 된다. 15.3절의 물음 2 는 원소가 69개인 군이 몇 가지인지를 묻고, 69 = 3·23 은 (1)의 조건을 만족한다. 연습문제 20 은 원소의 개수가 홀수인 가장 작은 비아벨군을 묻는다. 반례 '홀수이고 제곱으로 나누어떨어지지 않지만 조건이 깨지는 $n = 21$'이 그런 군을 든다. 표 15.21 은 원소가 60개 이하인 군의 가짓수를 일부 칸을 물음표로 비워 두고 적은 것이고, 예시 '$n \\le 60$인 경우'의 합성수 가운데 15, 33, 35 의 칸이 1, 51 의 칸이 물음표이다. Corollary 14.16 은 원소가 p² 개인 군이 아벨군이라는 것으로, $n = 9$ 의 반례와 같은 사실이다."
+  - ref: macdonald-modern-algebra
+    loc: "Semidirect Products 절의 소절 Groups of Order pq (subsec-order-pq), Theorem 'Classification for Groups of Order pq' (thm-order-pq), source/main.ptx:9595–9659; 부록 Qualifying Exams, January 2017, Section I: Group Theory, Problem 3, source/main.ptx:28989–29021"
+    checked: original
+    note: "thm-order-pq 는 소수 p < q 에서 p 가 q − 1 을 나누지 않으면 원소가 pq 개인 군이 순환군 하나뿐이고, 나누면 비아벨군이 하나 더 있다는 것으로, (1)의 n = pq 인 경우를 두 방향 모두 담는다. 증명은 반직곱을 쓴다. Problem 3 은 원소가 3p 개인 군을 다루고, p = 7 이면 반례 '홀수이고 제곱으로 나누어떨어지지 않지만 조건이 깨지는 $n = 21$'과 같은 원소의 개수이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
