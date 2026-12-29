@@ -13,15 +13,15 @@ sources:
   - ref: watrous-quantum-information
     loc: "Lesson 7, 7.3절 Shor's algorithm, pp.217–222, 226"
     checked: original
-    note: "M_a 의 정의와 유니터리라는 설명(p.218), 고유벡터와 고윳값(pp.219–220), 1 의 기준 기저 벡터가 고유벡터들의 고른 일차결합이라는 식(p.226)이 이 항목의 정의와 (2), (3)이다. 출처의 고유벡터에도 1/√r 이 붙어 있다. (5)의 나머지 비트열을 그대로 두는 방법은 pp.220–221 에 있고, 거듭제곱의 작용소를 a 의 거듭제곱의 나머지로 바꾸어 만드는 방법은 p.222 에 있다. 예 n = 15, a = 2 는 출처의 예와 같은 발상이다."
+    note: "M_a 의 정의와 유니터리라는 설명(p.218), 고유벡터와 고윳값(pp.219–220), 1 의 기준 기저 벡터가 고유벡터들의 고른 일차결합이라는 식(p.226)이 이 항목의 정의와 (2), (3)이다. 출처의 고유벡터에도 1/√r 이 붙어 있다. 이 고유벡터들 말고도 고유벡터가 더 있다는 말은 p.219 에 있고, (4)가 이들이 어디의 기저인지를 적는다. (5)의 나머지 비트열을 그대로 두는 방법은 pp.220–221 에 있고, 거듭제곱의 작용소를 a 의 거듭제곱의 나머지로 바꾸어 만드는 방법은 p.222 에 있다. 예시 '$n = 15$, $a = 2$'는 p.218 의 예와 같은 n, a 를 쓴다."
   - ref: cleve-quantum-algorithms-revisited
     loc: "6절 The Order-Finding Problem, pp.12–13"
     checked: original
-    note: "p.13 의 식 (6.4)가 (3)의 e_1 의 식이다. 출처는 1/√r 을 적지 않는다."
+    note: "p.12 의 식 (6.1), (6.2)가 고유벡터와 고윳값((2))이고, p.13 의 식 (6.4)가 (3)의 e_1 의 식이다. 식 (6.4)의 오른쪽에는 계수 1/√r 이 적혀 있지 않다."
   - ref: sqir-verified-quantum-algorithms
-    loc: "examples/shor/Shor.v:24 (ψ), :314 sum_of_ψ_is_one, :412 MMI_eigen"
+    loc: "examples/shor/Shor.v:24 (ψ), :253 ψ_pure_state_vector, :314 sum_of_ψ_is_one, :412 MMI_eigen, :474 ψ_perp"
     checked: original
-    note: "큐비트의 레지스터 위에서 고유벡터를 정의하고 (2)의 고윳값과 (3)의 e_1 의 식에 해당하는 보조정리를 형식 증명한다."
+    note: "큐비트의 레지스터 위에서 고유벡터를 정의하고, 그 길이가 1 이고 서로 수직이라는 것과 (2)의 고윳값, (3)의 e_1 의 식에 해당하는 보조정리를 형식 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

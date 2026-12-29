@@ -11,13 +11,17 @@ requires: [stabilizer-code, stabilizer-code-error-correction, pauli-group, knill
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 15, CSS codes, pp.434–445"
+    loc: "Lesson 15, 15.1절 CSS codes, pp.434–445; Lesson 14, pp.418, 427–428"
     checked: original
-    note: "출처는 생성원을 $\\mathsf{Z}$로만 된 것과 $\\mathsf{X}$로만 된 것으로 고를 수 있는 안정자 부호를 CSS 부호라 하고, 검사 문자열이 생성하는 두 고전 부호와 그 쌍대로 조건과 부호의 벡터를 적는다. 이 항목은 포함하는 두 선형 부호에서 출발한다. 출처의 $C_Z$가 $C_1$, $D_X$가 $C_2$이다."
+    note: "출처는 생성원을 $\\mathsf{Z}$로만 된 것과 $\\mathsf{X}$로만 된 것으로 고를 수 있는 안정자 부호를 CSS 부호라 하고, 두 종류의 검사 문자열이 저마다 정하는 고전 부호 $C_Z$, $C_X$와 그 문자열이 생성하는 쌍대 부호 $D_Z$, $D_X$로 조건과 부호의 벡터를 적는다. 이 항목은 포함하는 두 선형 부호에서 출발한다. 출처의 $C_Z$가 $C_1$, $D_X$가 $C_2$이다. 아홉 큐비트 부호가 CSS 부호라는 것((5))은 p.440 에, 스틴 부호의 거리((6))는 pp.427–428 에 있다. 예시 '스틴 부호의 생성원과 기저'의 생성원은 pp.418, 440 에, 기저는 p.445 에 있다. 확인 질문 '$k_1 = k_2$인 CSS 부호는 무엇일까요?'의 $1$차원인 경우로 벨 상태벡터가 pp.439–440 에 나온다. $\\mathsf{X}$와 $\\mathsf{Z}$를 따로 고친다는 설명은 p.441 에 있고 확인 질문 '스틴 부호는 $\\mathsf{X}_1\\mathsf{Z}_2$를 정정할까요?'와 겹친다."
   - ref: gottesman-quantum-error-correction
     loc: "3.1절, pp.10–12"
     checked: original
-    note: "출처는 $C_2^\\perp \\subseteq C_1$인 두 고전 부호로 적으므로, 이 항목의 $C_2$는 출처의 $C_2^\\perp$이다. 출처는 거리를 두 최소 거리 가운데 작은 것으로 적고, 실제로는 더 클 수 있다고 각주에 밝힌다. 이 항목은 거리의 정확한 식을 증명하고 하한을 따로 적는다."
+    note: "출처는 $C_2^\\perp \\subseteq C_1$인 두 고전 부호로 적으므로, 이 항목의 $C_2$는 출처의 $C_2^\\perp$이다. 출처는 거리를 두 최소 거리 가운데 작은 것으로 적고, 실제로는 더 클 수 있다고 각주에 밝힌다(p.11). 이 항목은 거리의 정확한 식을 증명하고 하한을 따로 적는다. 스틴 부호는 pp.10–11 과 표 3 에 있다."
+  - ref: de-wolf-quantum-computing
+    loc: "21장 연습문제 5, p.190"
+    checked: original
+    note: "연습문제 5 가 스틴 부호이다. 0001111, 0110011, 1010101 이 생성하는 부호와, 그 원소의 비트를 모두 뒤집은 것으로 두 기저 벡터를 적고, 한 큐비트의 비트 뒤집기와 위상 뒤집기를 고칠 수 있음을 보이게 한다. 예시 '스틴 부호의 생성원과 기저', '스틴 부호에서 증후 읽기'와 (6)이 같은 내용이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

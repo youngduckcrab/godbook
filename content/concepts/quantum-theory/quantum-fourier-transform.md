@@ -13,11 +13,11 @@ sources:
   - ref: watrous-quantum-information
     loc: "Lesson 7, 7.2절 Phase estimation procedure, Quantum Fourier transform, Definition of the quantum Fourier transform, Unitarity, pp.200–204"
     checked: original
-    note: "p.202 의 정의는 이 항목의 정의와 같고, 같은 쪽에 N 이 1 부터 4 까지인 행렬, p.203 에 N = 8 인 행렬이 있다. (1)의 (ii)의 증명은 pp.203–204 처럼 등비합으로 열이 정규직교인 것을 보인다. 예시의 N = 4 인 표는 p.202 의 행렬과 같다."
+    note: "p.202 의 정의는 이 항목의 정의와 같고, 같은 쪽에 N 이 1 부터 4 까지인 행렬, p.203 에 N = 8 인 행렬이 있다. (1)의 (ii)의 증명은 pp.203–204 처럼 등비합으로 열이 정규직교인 것을 보인다. N = 2 인 행렬이 아다마르 행렬이라는 것((3))은 p.203 에 있다. 예시 'N = 4 인 경우'의 표는 p.202 의 행렬과 같다."
   - ref: de-wolf-quantum-computing
-    loc: "4.4절 The quantum Fourier transform, pp.31–32"
+    loc: "4.1절 The classical discrete Fourier transform, p.29; 4.4절 The quantum Fourier transform, pp.31–32; 4장 연습문제 5, 6, pp.35–36; 5.3절, pp.39–40"
     checked: original
-    note: "출처는 유니터리 행렬인 이산 푸리에 변환을 양자 연산으로 읽은 것을 양자 푸리에 변환이라 하고, 결과의 성분이 종이에 적히는 것이 아니라 상태벡터의 성분으로만 나온다고 설명한다. 직관의 마지막 문단이 같은 이야기이다."
+    note: "p.29 에 행렬 F_N 의 정의와 F_2 = H((3)), 등비합으로 열이 정규직교임을 보이는 유니터리의 증명((1)의 (ii))이 있다. 4.4절은 이 행렬을 양자 연산으로 읽은 것을 양자 푸리에 변환이라 하고, 결과의 성분이 종이에 적히는 것이 아니라 상태벡터의 성분으로만 나온다고 설명한다. 직관의 마지막 문단이 같은 이야기이다. 연습문제 6(p.36)은 F_N² 이 기준 기저를 기준 기저로 보내고 F_N⁴ = I 라는 것을 묻는다. (2)가 그 답이다. 연습문제 5(pp.35–36)는 같은 간격으로 놓인 성분만 있는 벡터의 푸리에 변환을 묻고, pp.39–40 은 간격이 레지스터의 크기를 나눌 때 시작하는 자리가 위상으로만 남는 것을 계산한다. 예시 '간격이 3 인 두 값'과 (6)의 마지막 문장이 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

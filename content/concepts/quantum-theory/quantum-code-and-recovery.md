@@ -11,17 +11,21 @@ requires: [general-measurement, pauli-group, density-operator, positive-semidefi
 proof: full
 sources:
   - ref: knill-laflamme-theory-of-codes
-    loc: "3.1절, 정리 3.1, pp.11–13"
+    loc: "3.1절, 정리 3.1, pp.10–13"
     checked: original
     note: "출처는 복구를 크라우스 족으로 주고, 부호의 상태벡터에서 벗어난 정도의 최댓값으로 정한 오차가 $0$일 때 정정한다고 한다. 정리 3.1 은 그것이 부호 위에서 $R_rA_a = \\lambda_{ra} I$라는 것과 같고 정정되는 작용소 전체가 일차결합에 닫혀 있다고 말한다. 이 항목은 이 식을 정의로 삼고, 밀도작용소가 돌아온다는 조건과 같다는 것을 (1)에서 증명한다."
   - ref: gottesman-quantum-error-correction
-    loc: "2.1절, 정리 2, p.4"
+    loc: "2.1절, 정리 2, pp.4–5"
     checked: original
-    note: "출처는 두 오류를 정정하면 그 일차결합도 정정한다는 것과, 무게 $t$인 파울리 오류를 모두 정정하면 큐비트 $t$개의 오류를 모두 정정한다는 것을 예로 설명한다. (2)가 이것이다."
+    note: "출처는 두 오류를 정정하면 그 일차결합도 정정한다는 것과, 무게 $t$인 파울리 오류를 모두 정정하면 큐비트 $t$개의 오류를 모두 정정한다는 것을 예로 설명한다. (2)가 이것이다. p.4 는 각도가 정해지지 않은 위상 회전을 $I$와 $Z$의 일차결합으로 적어 고쳐지는 과정을 보인다. 예시 '각도를 모르는 오류'와 같은 발상이다. pp.4–5 는 일반적인 양자 연산으로 생기는 오류도 같은 까닭으로 고쳐진다고 설명한다((3))."
   - ref: watrous-quantum-information
     loc: "Lesson 13, Discretization of errors, pp.396–400"
     checked: original
     note: "출처는 아홉 큐비트 부호에서 한 큐비트의 유니터리 오류와 임의의 통로가 증후를 재면 파울리 오류 가운데 하나로 바뀐다고 설명한다. 이 항목은 어느 양자 부호와 복구에서도 성립하는 꼴로 적는다."
+  - ref: de-wolf-quantum-computing
+    loc: "21.3절 Quantum errors, pp.184–185; 21.4절 Quantum error-correcting codes, pp.185–187"
+    checked: original
+    note: "p.185 는 $e_1$에 작은 위상을 붙이는 오류를 $I$와 $Z$의 일차결합으로 적고, $X$, $Z$, $Y$를 고치면 한 큐비트의 모든 유니터리 오류를 고친다고 적는다. 앞의 것은 예시 '각도를 모르는 오류'와 같은 오류이고, 뒤의 것은 (2)의 (ii)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

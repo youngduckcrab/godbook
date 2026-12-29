@@ -11,9 +11,9 @@ requires: [quantum-register, rank-one-operators, quantum-state-vector, projectiv
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 7, 7.2절, General procedure and analysis, A special case, Bounding the probabilities, pp.209–213"
+    loc: "Lesson 7, 7.2절, General procedure and analysis, A special case, Bounding the probabilities, pp.209–213; 7.3절, p.226"
     checked: original
-    note: "회로(p.210 그림 7.14)와 확률의 식(p.211)이 같다. (4)와 (5)의 어림은 pp.212–213 의 두 사실에 해당한다. 출처는 원의 호와 현의 길이를 그림으로 비교하고, 이 항목은 그 비교를 평균값 정리로 증명한다. (5)의 마지막 문장이 p.213 의 1/4 이다. 출처는 레지스터를 m 큐비트로 두고 0 ≤ θ < 1 로 잡으며, 여기서는 (1)–(6)을 ℤ_N 과 모든 실수 θ 에 대하여 적는다. 예시와 첫째 확인 질문처럼 N = 4 인 경우의 확률을 출처는 p.200 의 그림 7.10 으로 보인다."
+    note: "회로(p.210 그림 7.14)와 확률의 식(p.211)이 같다. 제어된 U 를 모두 2^m − 1 번 쓴다는 셈((7)의 (iii))은 p.209, 위상이 눈금과 꼭 맞는 경우((3)의 (i))는 pp.210–211 에 있다. (4)와 (5)의 어림은 pp.212–213 의 두 사실에 해당한다. 출처는 원의 호와 현의 길이를 그림으로 비교하고, 이 항목은 사인의 어림으로 바꾸어 아래쪽 어림을 평균값 정리로 증명한다. (5)의 마지막 문장이 p.213 의 1/4 이다. 출처는 레지스터를 m 큐비트로 두고 0 ≤ θ < 1 로 잡으며, 여기서는 (1)–(6)을 ℤ_N 과 모든 실수 θ 에 대하여 적는다. 고유벡터의 일차결합을 넣는 (6)은 p.226 에 위수 찾기의 경우로 있다. 예시 '눈금이 넷이고 θ 가 1/3 인 경우'와 확인 질문 '$U = \\mathsf{T}$, $w = e_1$, $N = 4$이면 결과 $0$과 $1$의 확률에 대해 무엇을 말할 수 있을까요?'처럼 N = 4 인 경우의 확률을 출처는 p.200 의 그림 7.10 으로 보인다."
   - ref: cleve-quantum-algorithms-revisited
     loc: "5절 A Scenario for Estimating Arbitrary Phases, pp.10–11; 6절 The Order-Finding Problem, p.13"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "4.6절 Application: phase estimation, pp.33–34"
     checked: original
     note: "절차와 회로, 제어된 U 를 모두 2ⁿ − 1 번 쓴다는 셈((7)의 (iii))이 있다. 위상이 정확히 적히지 않는 경우의 계산은 생략한다고 적는다."
+  - ref: sqir-verified-quantum-algorithms
+    loc: "examples/examples/QPE.v:879 QPE_semantics_simplified; examples/shor/QPEGeneral.v:56 sin_PIx_ge_2x, :105 QPE_semantics_full"
+    checked: original
+    note: "위상이 정확히 적히는 경우에 결과가 하나로 정해진다는 것((3)의 (i))과, 가장 가까운 결과가 나올 확률이 4/π² 이상이라는 것((4)의 (i))을 큐비트의 레지스터에서 형식 증명한다. 뒤의 것은 이 항목처럼 사인의 어림을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,25 @@ requires: [quantum-code-and-recovery, general-measurement, pauli-group, pauli-an
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 13, Repetition codes, pp.374–384"
+    loc: "Lesson 13, 13.1절 Repetition codes, pp.374–384; Lesson 14, 14.2절 Repetition code revisited, pp.409–413"
     checked: original
-    note: "출처는 부호로 옮기는 회로와 증후를 재는 회로를 그림으로 주고, 오류와 증후와 고치는 작용소의 표를 적는다. 위상 뒤집기에 쓰는 바뀐 부호도 회로로 설명한다. 이 항목은 증후의 측정을 사영 측정 하나로 적고, 정정하지 못한다는 말을 어떤 복구로도 $\\mathsf{I}$와 함께 정정할 수 없다는 뜻으로 증명한다."
+    note: "출처는 부호로 옮기는 회로와 증후를 재는 회로를 그림으로 주고, 오류와 증후와 고치는 작용소의 표를 적는다. 위상 뒤집기에 쓰는 바뀐 부호도 회로로 설명한다. 이 항목은 증후의 측정을 사영 측정 하나로 적고, 정정하지 못한다는 말을 어떤 복구로도 $\\mathsf{I}$와 함께 정정할 수 없다는 뜻으로 증명한다. (2)의 (ii)처럼 $\\mathsf{Z}_1\\mathsf{Z}_2$, $\\mathsf{Z}_2\\mathsf{Z}_3$의 값으로 증후를 읽는 것은 pp.409–413 에 있다. 예시 '큐비트마다 따로 뒤집히는 잡음'의 확률은 pp.375–376 에, 부호로 옮기는 일이 복제가 아니라는 설명((5))은 pp.376–377 에 있다. 예시 '둘째 큐비트가 뒤집힌 경우'와 반례 '기준 측정으로 다수결을 하는 경우'는 p.377 의 설명과, 반례 '두 자리가 뒤집힌 경우'는 pp.374, 380 의 설명과 겹친다."
   - ref: sqir-verified-quantum-algorithms
     loc: "examples/error-correction/ThreeQubitCode.v:137 (three_code_correct), :292 (three_code_correct)"
     checked: original
-    note: "출처의 형식 증명은 다섯 큐비트의 회로로 부호로 옮기기, 오류, 되돌리기, 풀기를 이어 쓰면 처음의 큐비트가 돌아온다는 것이다. 137 행은 비트 뒤집기, 292 행은 위상 뒤집기의 경우이다. 진술만 견주었다."
+    note: "출처의 형식 증명은 다섯 큐비트의 회로로 부호로 옮기기, 오류, 되돌리기, 풀기를 이어 쓰면 처음의 큐비트가 돌아온다는 것이다. 137 행은 비트 뒤집기, 292 행은 위상 뒤집기의 경우이다."
+  - ref: gottesman-quantum-error-correction
+    loc: "1절, p.2; 2.3절, p.8"
+    checked: original
+    note: "p.2 는 반복 부호로 다수결을 하는 것과, 상태벡터를 세 번 복제하는 부호가 없다는 것을 적는다. p.8 은 $Z \\otimes Z \\otimes I$와 $I \\otimes Z \\otimes Z$를 재어 뒤집힌 자리를 읽는다. (2)의 (ii)가 같은 내용이다."
+  - ref: knill-laflamme-theory-of-codes
+    loc: "2절 An intuitive approach, pp.8–9"
+    checked: original
+    note: "p.9 의 식 (15)의 두 벡터가 정규화 상수를 빼면 (4)의 부호 $C'$의 기저이고, 식 (16), (17)이 한 자리의 $\\mathsf{Z}$를 고치는 과정이다."
+  - ref: de-wolf-quantum-computing
+    loc: "21.2절 Classical error-correction, pp.183–184"
+    checked: original
+    note: "고전 반복 부호에서 두 자리 이상 뒤집힐 확률을 센다. 예시 '큐비트마다 따로 뒤집히는 잡음'과 같은 계산이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

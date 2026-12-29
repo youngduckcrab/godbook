@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 한 큐비트 적은 회로에서 다음 회로를 만드는 재귀로 회로를 적고, 맞바꿈까지 세어 게이트가 모두 m² 개라고 센다. p.209 에 맞바꿈을 뒤로 모으면 ⌊m/2⌋ 개면 된다는 말과, 각이 작은 위상 게이트를 빼도 된다는 말이 있다. 이 항목은 맞바꿈을 뒤로 모은 회로를 곱의 식으로 바로 증명하고, 빼는 경우를 (5)의 어림으로 적는다."
   - ref: de-wolf-quantum-computing
-    loc: "4.5절 An efficient quantum circuit, pp.32–33"
+    loc: "4.5절 An efficient quantum circuit, pp.32–33; 4장 연습문제 4, p.35"
     checked: original
-    note: "(2)의 곱의 식과 (3)의 회로가 있다. 출처는 n = 2, 3 인 경우를 풀어 보인 뒤 일반적인 회로를 설명한다. p.33 은 각이 작은 위상 게이트를 빼면 큐비트마다 log n 정도의 게이트만 남는다고 적고 오차의 계산은 연습문제로 둔다."
+    note: "(2)의 곱의 식과 (3)의 회로가 있다. 출처는 n = 2, 3 인 경우를 풀어 보인 뒤 일반적인 회로를 설명한다. p.33 은 각이 작은 위상 게이트를 빼면 큐비트마다 log n 정도의 게이트만 남는다고 적고 오차의 계산은 연습문제로 둔다. 그 연습문제가 p.35 의 4 이고, 게이트 O(n log n)개로 오차를 1/n 이하로 하는 것을 여러 단계로 나누어 묻는다. (5)가 같은 어림이다."
   - ref: cleve-quantum-algorithms-revisited
     loc: "4절 Another Look at the Quantum Fourier Transform, pp.8–9"
     checked: original
     note: "식 (4.1)–(4.4)가 (2)의 곱의 식이고, p.9 의 계산이 (3)의 증명과 같은 길이다. 출처는 자리를 거꾸로 하는 일을 그림에 그리지 않고 말로 적는다."
+  - ref: sqir-verified-quantum-algorithms
+    loc: "examples/examples/QPE.v:236 QFT_semantics, :494 QFT_w_reverse_semantics"
+    checked: original
+    note: "맞바꿈이 없는 회로가 기준 기저 벡터를 곱의 꼴로 보낸다는 것과, 맞바꿈까지 넣은 회로가 (1)의 합의 식을 준다는 것을 형식 증명한다. (2)와 (3)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

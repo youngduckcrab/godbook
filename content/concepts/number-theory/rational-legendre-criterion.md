@@ -21,11 +21,15 @@ sources:
   - ref: de-wolf-quantum-computing
     loc: "5.3절 Shor's period-finding algorithm, p.41 과 각주 4; 5.4절 Continued fractions, pp.41–42"
     checked: original
-    note: "각주 4 는 분모가 N 이하인 서로 다른 두 분수의 차가 1/N² 이상이라는 것을 보이고, 본문은 이것으로 가까운 분수가 하나뿐이라고 결론한다. (2)의 (i)의 증명이 같은 생각을 쓴다."
+    note: "각주 4 는 분모가 N 이하인 서로 다른 두 분수의 차가 1/N² 이상이라는 것을 보이고, 본문은 이것으로 가까운 분수가 하나뿐이라고 결론한다. (2)의 (i)의 증명이 같은 생각을 쓴다. p.42 는 가까운 분수가 수렴분수 가운데 있다는 것을 다른 책을 가리켜 적는다. (2)의 (ii)에 해당한다."
   - ref: sqir-verified-quantum-algorithms
     loc: "examples/shor/ContFrac.v:1400, Legendre_rational"
     checked: original
     note: "출처의 형식 증명은 자연수 a < b 와 q ≥ 1, 서로소인 p, q 가 |a/b − p/q| < 1/(2q²) 을 만족하면 a/b 의 연분수를 계산하는 어떤 단계의 분모가 q 라는 것이다. 증명의 길은 이 항목과 다르다. 출처는 분모가 q 이하인 단계의 수렴분수와 p/q 의 거리를 어림해 둘이 같다는 것을 보인다."
+  - ref: lomonaco-rosetta-stone
+    loc: "13.8절, Theorem 2, Corollary 2, pp.72–73"
+    checked: original
+    note: "Theorem 2 는 (1)의 부등식에 등호를 허락한 꼴로 적혀 있고 다른 책을 가리킨다. 반례 '$\\tfrac{3}{2}$와 $\\tfrac{2}{1}$에서 등호'가 등호일 때 수렴분수가 아닐 수 있음을 보인다. Corollary 2 는 분모가 N 이하이고 거리가 1/(2N²) 이하인 분수에 이 정리를 쓴다. (2)는 분모를 M 보다 작게 두어 등호를 허락해도 (1)을 쓸 수 있게 한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

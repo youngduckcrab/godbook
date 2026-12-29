@@ -13,11 +13,11 @@ sources:
   - ref: watrous-quantum-information
     loc: "Lesson 7, 7.3절 Shor's algorithm, Factoring by order finding 소절, pp.227–229"
     checked: original
-    note: "출처의 절차(p.228)는 a 를 2 이상 N − 1 이하에서 고르고, 위수 r 이 짝수이면 gcd(a^{r/2} − 1, N) 을 구한다. 출처는 실패하는 두 경우를 r 이 홀수인 것과, r 이 짝수이고 그 최대공약수가 1 인 것으로 적는다. (2)에 의해 이것은 이 항목의 위수에서 실패하는 밑과 같다. 실패할 확률이 서로 다른 소인수의 개수 m 에 대하여 2^{−(m−1)} 이하라는 것(p.228)은 기초 정수론으로 증명할 수 있다고만 적고 증명하지 않는다."
+    note: "출처의 절차(p.228)는 a 를 2 이상 N − 1 이하에서 고르고, 위수 r 이 짝수이면 gcd(a^{r/2} − 1, N) 을 구한다. 출처는 실패하는 두 경우를 r 이 홀수인 것과, r 이 짝수이고 그 최대공약수가 1 인 것으로 적는다. (2)에 의해 이것은 이 항목의 위수에서 실패하는 밑과 같다. p.229 는 a^{r/2} − 1 과 a^{r/2} + 1 의 곱이 N 의 배수라는 것에서 약수가 나오는 까닭을 설명한다. 실패할 확률이 서로 다른 소인수의 개수 m 에 대하여 2^{−(m−1)} 이하라는 것(p.228)은 기초 정수론으로 증명할 수 있다고만 적고 증명하지 않는다. 같은 쪽에 소수의 거듭제곱에는 이 방법이 도움이 되지 않고 홀수라는 가정이 필요하다는 말이 있다. 반례 '소수의 거듭제곱 $n = 27$'과 '짝수 $n = 10$'이 그 경우이다."
   - ref: de-wolf-quantum-computing
     loc: "5.2절 Reduction from factoring to period-finding, pp.37–38"
     checked: original
-    note: "홀수이고 소수의 거듭제곱이 아닌 수에서 위수가 짝수이고 두 수 x^{r/2} ± 1 이 모두 그 수의 배수가 아닐 확률이 1/2 이상이라는 것을 다른 책을 가리켜 적고 증명하지 않는다."
+    note: "홀수이고 소수의 거듭제곱이 아닌 수에서 위수가 짝수이고 두 수 x^{r/2} ± 1 이 모두 그 수의 배수가 아닐 확률이 1/2 이상이라는 것을 다른 책을 가리켜 적고 증명하지 않는다. p.38 은 그때 두 최대공약수가 1 도 그 수 자신도 아닌 약수라는 것을 이끌어 낸다. (2)의 (i)가 같은 내용이다."
   - ref: sqir-verified-quantum-algorithms
     loc: "examples/shor/Reduction.v:2398, reduction_factor_order_finding"
     checked: original

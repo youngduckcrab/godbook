@@ -11,17 +11,21 @@ requires: [three-qubit-repetition-code, quantum-code-and-recovery, knill-laflamm
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 13, The 9-qubit Shor code, pp.385–391"
+    loc: "Lesson 13, 13.2절 The 9-qubit Shor code, pp.385–396; 13.3절 Discretization of errors, pp.396–400"
     checked: original
-    note: "출처는 두 세 큐비트 부호를 이어 부호를 만들고, 비트 뒤집기와 위상 뒤집기를 따로 고치는 회로를 그림으로 설명한다. 이 항목은 두 가지를 한꺼번에 재는 사영 측정 하나로 복구를 적고, 서로 다른 오류가 옮긴 부분공간이 수직임을 계산으로 보인다."
+    note: "출처는 두 세 큐비트 부호를 이어 부호를 만들고, 비트 뒤집기와 위상 뒤집기를 따로 고치는 회로를 그림으로 설명한다. 이 항목은 두 가지를 한꺼번에 재는 사영 측정 하나로 복구를 적고, 서로 다른 오류가 옮긴 부분공간이 수직임을 계산으로 보인다. 한 토막 안의 위상 뒤집기가 서로 같은 일을 한다는 것은 p.390, 가운데 토막의 한 큐비트에 두 오류가 함께 생긴 경우는 p.392 에 있고 예시 '다섯째 큐비트의 Y'가 같은 발상이다. p.393 은 여러 자리에 생겨도 고쳐지는 오류를 말한다. 반례 '거리가 3이어도 두 자리의 오류가 고쳐지는 경우'가 그런 경우이다. 한 큐비트의 임의의 오류((4))는 pp.396–400 에 있다."
   - ref: gottesman-quantum-error-correction
-    loc: "1–2.1절, pp.2–4"
+    loc: "1–2.1절, pp.2–4; 2.2–2.3절, pp.7–9"
     checked: original
-    note: "출처는 토막 안의 다수결과 세 토막 앞의 $1$, $-1$의 다수결로 정정을 설명한다. 두 부호어에 정규화 상수가 없다."
+    note: "출처는 토막 안의 다수결과 세 토막 앞의 $1$, $-1$의 다수결로 정정을 설명한다. p.2 의 식 (9), (10)의 두 부호어에는 정규화 상수가 없다. 출처는 같은 쪽에서 정규화를 흔히 생략한다고 밝힌다. 거리가 $3$이라는 것((5))은 p.7 에 있다. p.9 는 $Z_1Z_2$가 부호를 그대로 둔다는 것을 적고, 확인 질문 '$\\mathsf{Z}_1\\mathsf{Z}_2$가 쓰이면 어떤 결과가 나오고 무엇이 남을까요?'가 이것을 묻는다."
   - ref: sqir-verified-quantum-algorithms
     loc: "examples/error-correction/NineQubitCode.v:1106 (shor_arbitrary_correct)"
     checked: original
-    note: "출처의 형식 증명은 큐비트 하나에 임의의 유니터리 사상이 쓰인 뒤 풀면 처음의 큐비트가 돌아온다는 것이다. 진술만 견주었다."
+    note: "출처의 형식 증명은 큐비트 하나에 임의의 유니터리 사상이 쓰인 뒤 풀면 처음의 큐비트가 돌아온다는 것이다. (4)에 해당한다."
+  - ref: de-wolf-quantum-computing
+    loc: "21.4절 Quantum error-correcting codes, pp.185–187; 21장 연습문제 2, 3, p.189"
+    checked: original
+    note: "아홉 큐비트 부호의 두 부호어와, 비트 뒤집기와 위상 뒤집기의 증후를 재어 고치는 과정이 있다. 연습문제 2 의 (b)는 첫째 큐비트에 아다마르 게이트가 오류로 쓰인 경우를 고치는 과정을 묻고((4)의 한 경우), 연습문제 3 은 부호로 옮기는 회로를 묻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -12,7 +12,7 @@ sources:
   - ref: watrous-quantum-information
     loc: "Lesson 7, 7.3절, Factoring by order finding 소절, pp.227–229"
     checked: original
-    note: "p.228 의 절차가 이 항목의 1, 2단계와 5단계이다. 출처는 a 를 2 이상에서 고르고, 이 항목은 1 도 넣어 1 이상 n − 1 이하에서 고른다. 출처는 위수를 정확히 안다고 할 때 한 번의 성공 확률이 1/2 이상이고 되풀이하면 실패 확률이 2 의 거듭제곱의 역수로 줄어든다고 적는다. 이 항목은 위수 찾기가 실패할 확률까지 넣어 4/π⁴ 을 얻는다. 짝수와 소수의 거듭제곱을 먼저 가르는 것도 출처에 있다. 예 n = 15, 21 은 출처의 예와 같은 수를 쓴다."
+    note: "p.228 의 절차가 이 항목의 1, 2단계와 5단계이다. 출처는 a 를 2 이상에서 고르고, 이 항목은 1 도 넣어 1 이상 n − 1 이하에서 고른다. 출처는 위수를 정확히 안다고 할 때 한 번의 성공 확률이 1/2 이상이고 되풀이하면 실패 확률이 2 의 거듭제곱의 역수로 줄어든다고 적는다. 이 항목은 위수 찾기가 실패할 확률까지 넣어 4/π⁴ 을 얻는다. 짝수와 소수의 거듭제곱을 먼저 가르는 것도 출처에 있고(pp.227–228), 소수의 거듭제곱에는 이 방법이 도움이 되지 않는다는 말(p.228)이 반례 '소수의 거듭제곱에 쓴 절차'와 (마)에 해당한다. 예시 '$n = 15$'와 '$n = 21$, $a = 2$'의 수는 같은 절의 p.218 과 p.217 에서 위수의 예로 쓰인 수이다."
   - ref: de-wolf-quantum-computing
     loc: "5.2절, 5.3절, pp.37–41"
     checked: original
@@ -20,7 +20,11 @@ sources:
   - ref: sqir-verified-quantum-algorithms
     loc: "examples/shor/Main.v:118 shor_factoring_succeeds, :177 end_to_end_shors_correct, :326 shor_body_succeeds_with_high_probability, :417 end_to_end_shors_fails_with_low_probability"
     checked: original
-    note: "낸 수가 약수라는 것, 한 번의 성공 확률의 하한, 되풀이할 때의 실패 확률의 상한을 형식 증명한다. 출처의 한 번의 하한은 위수 찾기를 한 번만 하는 것이어서 (1/2)κ/(log₂ n)⁴ 꼴로 n 에 따라 작아진다."
+    note: "낸 수가 약수라는 것, 한 번의 성공 확률의 하한, 되풀이할 때의 실패 확률의 상한을 형식 증명한다. 118행은 위수를 정확히 안다고 할 때의 하한 1/2 이다. 출처의 한 번의 하한은 위수 찾기를 한 번만 하는 것이어서 (1/2)κ/(log₂ n)⁴ 꼴로 n 에 따라 작아진다."
+  - ref: lomonaco-rosetta-stone
+    loc: "13.3절 Overview of Shor's algorithm, pp.62–63; 13.10절 An example of Shor's algorithm, pp.76–80"
+    checked: original
+    note: "p.63 의 다섯 단계가 이 항목의 시행과 같은 뼈대이다. 출처는 최대공약수를 먼저 보고, 주기가 홀수이거나 m^{P/2} ≡ −1 이면 처음으로 돌아간다. 13.10절은 N = 91, m = 3 에서 주기 6 을 얻어 약수 13 을 내는 과정을 끝까지 계산한다. 예시 '$n = 15$'가 더 작은 수로 같은 계산을 한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

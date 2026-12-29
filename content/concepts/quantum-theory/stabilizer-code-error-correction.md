@@ -11,13 +11,13 @@ requires: [stabilizer-code, pauli-group, knill-laflamme-condition, quantum-code-
 proof: full
 sources:
   - ref: gottesman-quantum-error-correction
-    loc: "2.3절, 정리 5, pp.8–10, 다섯 큐비트 부호는 3.1절, p.12"
+    loc: "2.3절, 정리 5, pp.8–10; 3.1절, 다섯 큐비트 부호와 보조정리 1, pp.12–13; 3.4절, p.15"
     checked: original
-    note: "출처는 거리를 $N(S) \\setminus S$의 최소 무게로 적는다. 파울리군에 $\\pm 1$, $\\pm i$배가 들어 있으므로 이 항목은 $S$의 원소의 상수배를 모두 뺀다. 다섯 큐비트 부호의 거리는 출처가 독자에게 맡긴 것을 증후의 표로 확인한다."
+    note: "출처는 거리를 $N(S) \\setminus S$의 최소 무게로 적는다. 파울리군에 $\\pm 1$, $\\pm i$배가 들어 있으므로 이 항목은 $S$의 원소의 상수배를 모두 뺀다. 다섯 큐비트 부호의 거리는 출처가 독자에게 맡긴 것을 증후의 표로 확인한다. 모든 증후가 어떤 파울리 원소에서 나온다는 것((4)의 (i))은 pp.12–13 의 보조정리 1 이고, $N(S)$의 원소의 개수((1))는 p.15 에 있다. 예시 '증후가 같아도 괜찮은 두 오류'의 $\\mathsf{Z}_1$과 $\\mathsf{Z}_2$는 p.9 에서 같은 까닭으로 다룬다."
   - ref: watrous-quantum-information
-    loc: "Lesson 14, Detecting errors, Correcting errors, pp.425–431"
+    loc: "Lesson 14, 14.3절, Detecting errors, Distance of a stabilizer code, Correcting errors, pp.425–431; pp.412, 414, 419"
     checked: original
-    note: "출처는 오류가 생성원과 교환하지 않는 경우, 안정자의 원소에 비례하는 경우, 교환하지만 비례하지 않는 경우를 갈라 설명하고, 증후마다 무게가 가장 작은 것을 골라 고치는 방법을 적는다. 이 항목은 그것을 복구로 적고 정정하는 원소를 정확히 정한다."
+    note: "출처는 오류가 생성원과 교환하지 않는 경우, 안정자의 원소에 비례하는 경우, 교환하지만 비례하지 않는 경우를 갈라 설명하고, 증후마다 무게가 가장 작은 것을 골라 고치는 방법을 적는다. 이 항목은 그것을 복구로 적고 정정하는 원소를 정확히 정한다. 거리((3))는 p.426 에 있고, 고치는 작용소와 오류의 곱이 안정자의 원소에 비례하면 고쳐진다는 말((5)의 (i))은 p.428 에 있다. 다섯 큐비트 부호의 생성원은 p.419 에 있다. 예시 '세 큐비트 부호의 증후'는 p.412 의 표와 겹친다. 반례 '증후가 같아서 잘못 고치는 두 오류'에서 남는 $\\mathsf{X}_1\\mathsf{X}_2\\mathsf{X}_3$은 pp.414, 426 에서 증후로 드러나지 않는 오류의 예이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

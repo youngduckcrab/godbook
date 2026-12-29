@@ -11,13 +11,17 @@ requires: [quantum-register, joint-register, pauli-and-hadamard-operators, quant
 proof: full
 sources:
   - ref: gottesman-quantum-error-correction
-    loc: "2.1절, pp.3–4"
+    loc: "2.1절, pp.3–4; 2.2절, p.7; 3.1절, p.12"
     checked: original
-    note: "출처는 $n$ 큐비트의 파울리군을 $I, X, Y, Z$의 텐서곱에 $\\pm 1, \\pm i$를 곱한 $4^{n+1}$개의 원소로 정하고, 두 원소가 교환하거나 부호가 바뀐다는 것, 제곱이 $\\pm 1$이라는 것, 무게, 행렬의 공간을 생성한다는 것을 증명 없이 적는다. 이 항목은 $\\mathbb{Z}_2^n$의 두 원소로 원소를 적어 이것들을 증명한다."
+    note: "출처는 $n$ 큐비트의 파울리군을 $I, X, Y, Z$의 텐서곱에 $\\pm 1, \\pm i$를 곱한 $4^{n+1}$개의 원소로 정하고, 두 원소가 교환하거나 부호가 바뀐다는 것, 제곱이 $\\pm 1$이라는 것, 무게, 행렬의 공간을 생성한다는 것을 증명 없이 적는다. 이 항목은 $\\mathbb{Z}_2^n$의 두 원소로 원소를 적어 이것들을 증명한다. p.12 는 안정자의 원소를 두 이진 벡터로 적고 교환하는지를 심플렉틱 내적으로 판정한다. (2)의 (ii)가 그 판정이다. p.7 의 식 (35)에는 무게마다 파울리 오류를 센 합이 있고, 확인 질문 '$n$ 큐비트에서 상수를 빼고 센 무게 $w$인 원소는 몇 개일까요?'가 그 합의 한 항을 묻는다."
   - ref: watrous-quantum-information
-    loc: "Lesson 14, Pauli operations and observables, pp.402–404"
+    loc: "Lesson 14, Pauli operations and observables, pp.402–404; 14.2절, p.411"
     checked: original
-    note: "출처는 상수를 곱하지 않은 텐서곱을 파울리 연산이라 부르고 같은 뜻의 무게를 정한다. 한 큐비트의 파울리군은 $X, Y, Z$가 생성하는 $16$개의 행렬의 모임으로 나온다."
+    note: "출처는 상수를 곱하지 않은 텐서곱을 파울리 연산이라 부르고 같은 뜻의 무게를 정한다. 한 큐비트의 파울리군은 $X, Y, Z$가 생성하는 $16$개의 행렬의 모임으로 나온다. 예시 '자리마다는 교환하지 않아도 전체로는 교환하는 경우'의 $\\mathsf{X} \\otimes \\mathsf{X}$와 $\\mathsf{Z} \\otimes \\mathsf{Z}$는 p.404 에 나온다. p.411 은 두 파울리 연산이 교환하거나 부호가 바뀐다는 것을 쓴다."
+  - ref: de-wolf-quantum-computing
+    loc: "21.3절 Quantum errors, pp.184–185; 21장 연습문제 1, 2 (a), p.189, 8, pp.190–191"
+    checked: original
+    note: "p.185 는 $2^k \\times 2^k$ 행렬이 파울리 행렬 $k$개의 텐서곱들의 일차결합으로 한 가지로 쓰인다고 적는다((4)의 (iii)). 연습문제 2 의 (a)는 아다마르 행렬을 파울리 행렬의 일차결합으로 적게 한다. 연습문제 8 은 무게가 정해진 파울리 오류를 이진열로 적고 그 개수의 합이 든 부등식을 묻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
