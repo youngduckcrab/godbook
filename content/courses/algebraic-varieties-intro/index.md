@@ -8,7 +8,6 @@ track: 대수
 requires: [modules-2, complex-linear-algebra, modules-over-euclidean-domains, plane-algebraic-curves, block-designs-and-finite-geometry, quadratic-number-fields, language-of-math, number-theory-intro, set-theory-size-order-choice, topology-intro, abstract-algebra, polynomials-fields-and-galois, combinatorics-and-graphs, ring-theory-2, groebner-bases, model-theory-intro, commutative-algebra-intro, field-theory-2]
 status: in-progress
 planned_units:
-  - 차원
   - 접공간과 매끄러운 점
   - 그라스만 다양체와 삼차곡면의 직선
 ---
