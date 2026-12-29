@@ -1,0 +1,9 @@
+type: book
+authors: [Kan Onn Kit]
+title: A Complete Introduction to Abstract Algebra
+edition: "GitHub 저장소 PhotonicGluon/Abstract-Algebra-Book 의 커밋 a559e8b388065ff09eaeff02a2780aee21c4c838 의 LaTeX 원본"
+year: 2026
+url: https://github.com/PhotonicGluon/Abstract-Algebra-Book
+access: open
+license: CC BY-SA 4.0
+note: "추상대수 교재의 LaTeX 원본이다. 조성열을 다루는 장(book/part1/composition-series.tex)만 읽고 등록했다. PDF 를 받지 않아 정리 번호와 쪽수를 확인하지 못했으므로 위치는 '장 제목, 정리의 이름, book/part1/composition-series.tex:줄'로 적는다. sha256: composition-series.tex 8fb2b5ef1ad08de48ee8fe6cdcec9c7293c7aa4eed156cd605ac5ccefffef295."

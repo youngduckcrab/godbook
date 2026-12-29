@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Leandro Vendramin]
+title: "Blurbs — The Schur–Zassenhaus theorem; Hall's theorems on solvable groups; Burnside's cyclic numbers theorem; The Fitting subgroup and Baer's theorem"
+edition: "GitHub 저장소 vendramin/blurbs 의 커밋 11f2210b53dbefbc47756839232fedd14c9182e4 의 LaTeX 원본"
+year: 2026
+url: https://github.com/vendramin/blurbs
+access: open
+license: CC BY 4.0
+note: "대수의 주제마다 짧게 쓴 노트를 모은 저장소이다. 여기서는 유한군에 관한 네 편(schur_zassenhaus.tex, hall.tex, cyclic.tex, fitting.tex)을 묶어 등록했다. 위치는 '노트 이름, 정리의 이름, 파일 이름:줄'로 적는다(LaTeX 원본에는 인쇄된 정리 번호가 없다). sha256: schur_zassenhaus.tex 14ed6b9067173c7be864992eef95a78b3ec1c19239505bae8abb209aed82e893, hall.tex 2e552fec689b7c57554f654b771c390bc23c77d1037683cc36d0ba00d20773b9, cyclic.tex f4a3749a42381991fa2810b6bbffdc3f78f27bd563d1e56943aeeddf9135d7ab, fitting.tex ed27de9925eed5dab7ed5b4e3c4a1b98a6addf91dab8c80d957f5b41581fda11."

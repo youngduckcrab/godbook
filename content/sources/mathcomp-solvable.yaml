@@ -1,0 +1,9 @@
+type: web
+authors: [The Mathematical Components team]
+title: "Mathematical Components — solvable/maximal.v, solvable/hall.v"
+edition: "GitHub 저장소 math-comp/math-comp 의 커밋 ea0caae248525bf8a0f7be9d96fc46c9469cea08 의 Rocq(Coq) 원본"
+year: 2026
+url: https://github.com/math-comp/math-comp
+access: open
+license: "CeCILL-B (각 파일 머리의 허락 문구)"
+note: "유한군론의 형식 증명의 원본 파일이다. 프라티니 부분군과 피팅 부분군(maximal.v), 슈어–차센하우스 정리와 홀의 정리(hall.v)의 두 파일을 등록했다. 파일 머리에는 저작권자가 Microsoft Corporation and Inria 로 적혀 있다. 쪽 번호가 없으므로 위치는 '보조정리 이름, 파일 이름:줄'로 적는다. sha256: maximal.v 561eaa2df49ae8ddb597fa82ca98e575a79e0a628de4aecbacf016e3379080e8, hall.v bd573af6146515f7d114af9d89cf324c931b89270d1244bc908ad5a0a17944ab."
