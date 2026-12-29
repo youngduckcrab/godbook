@@ -13,7 +13,7 @@ sources:
   - ref: watrous-quantum-information
     loc: "Lesson 2, The swap operation, Controlled-unitary operations, pp.60–62; Lesson 5, Further remarks on the phase kickback, pp.136–137; Lesson 6, pp.180–181"
     checked: original
-    note: "출처는 큐비트 하나와 아무 계 R 에 대하여 제어된 유니터리 연산을 사영 두 개의 식으로 정한다. 이 항목의 정의와 같다. pp.136–137 은 목표가 X 의 고윳값 −1 의 고유벡터일 때 제어하는 쪽의 부호가 바뀌는 것을 설명한다. (4)와 '제어 큐비트가 바뀌는 경우'가 같은 발상이다. p.180 은 맞바꿈이 CNOT 셋으로 된다고 적고 p.181 의 그림 6.11 에 회로를 싣는다. (3)의 (iv)와 같은 내용이다."
+    note: "출처는 큐비트 하나와 아무 계 R 에 대하여 제어된 유니터리 연산을 사영 두 개의 식으로 정한다. 이 항목의 정의와 같다. pp.136–137 은 표적이 X 의 고윳값 −1 의 고유벡터일 때 제어하는 쪽의 부호가 바뀌는 것을 설명한다. (4)와 '제어 큐비트가 바뀌는 경우'가 같은 발상이다. p.180 은 맞바꿈이 CNOT 셋으로 된다고 적고 p.181 의 그림 6.11 에 회로를 싣는다. (3)의 (iv)와 같은 내용이다."
   - ref: barenco-elementary-gates
     loc: "5.1절, Lemma 5.1, 5.2, Corollary 5.3, Lemma 5.4, pp.10–12; Corollary 5.6 다음의 글, p.14"
     checked: original
@@ -35,7 +35,7 @@ added: 2026-12-29
 $$
 C(U) = e_0e_0^* \otimes \mathsf{I} + e_1e_1^* \otimes U
 $$
-로 정한 $C(U) \in L(\mathbb{C}^{\mathbb{Z}_2 \times Y}, \mathbb{C}^{\mathbb{Z}_2 \times Y})$를 $U$의 **제어 게이트**(controlled gate)라 하고, 제어된 $U$라고도 한다. 첫째 자리의 큐비트를 **제어 큐비트**(control qubit), $Y$를 **목표**(target)라 한다. $Y$는 큐비트가 아니어도 된다.
+로 정한 $C(U) \in L(\mathbb{C}^{\mathbb{Z}_2 \times Y}, \mathbb{C}^{\mathbb{Z}_2 \times Y})$를 $U$의 **제어 게이트**(controlled gate)라 하고, 제어된 $U$라고도 한다. 첫째 자리의 큐비트를 **제어 큐비트**(control qubit), $Y$를 **표적**(target)이라 한다. $Y$는 큐비트가 아니어도 된다.
 
 **위상 게이트.** 실수 $\alpha$에 대하여 $e_0$을 $e_0$으로, $e_1$을 $\exp(i\alpha)e_1$로 보내는 한 큐비트의 작용소를 $\mathsf{P}(\alpha)$로 쓰고 **위상 게이트**(phase gate)라 한다. 한 큐비트 유니터리의 분해의 (2)에 의해 $\mathsf{P}(\alpha) = \exp(i\alpha/2)R_z(\alpha)$이고, 이것은 유니터리 사상이다.
 
@@ -52,7 +52,7 @@ $$
    - (ii) $C(\mathsf{Z})e_{(a, b)}$는 $a = b = 1$이면 $-e_{(a, b)}$이고 아니면 $e_{(a, b)}$이다. 따라서 $C(\mathsf{Z})_{(1, 2)} = C(\mathsf{Z})_{(2, 1)}$이다. 더 일반적으로 모든 실수 $\alpha$에서 $C(\mathsf{P}(\alpha))_{(1, 2)} = C(\mathsf{P}(\alpha))_{(2, 1)}$이다.
    - (iii) $\mathsf{CNOT} = (\mathsf{I} \otimes \mathsf{H})C(\mathsf{Z})(\mathsf{I} \otimes \mathsf{H})$이고 $\mathsf{CNOT}_{(2, 1)} = (\mathsf{H} \otimes \mathsf{H})\mathsf{CNOT}(\mathsf{H} \otimes \mathsf{H})$이다.
    - (iv) 두 큐비트의 맞바꿈 사상은 $U_\sigma = \mathsf{CNOT}_{(1, 2)}\mathsf{CNOT}_{(2, 1)}\mathsf{CNOT}_{(1, 2)}$이다.
-4. (고유벡터를 목표에 두기) $\alpha$가 실수이고 $v \in \mathbb{C}^Y$가 $Uv = \exp(i\alpha)v$를 만족하면, 모든 $u \in \mathbb{C}^{\mathbb{Z}_2}$에서 $C(U)(u \otimes v) = \mathsf{P}(\alpha)u \otimes v$이다.
+4. (고유벡터를 표적에 두기) $\alpha$가 실수이고 $v \in \mathbb{C}^Y$가 $Uv = \exp(i\alpha)v$를 만족하면, 모든 $u \in \mathbb{C}^{\mathbb{Z}_2}$에서 $C(U)(u \otimes v) = \mathsf{P}(\alpha)u \otimes v$이다.
 5. ($\mathsf{CNOT}$과 한 큐비트 게이트로 만들기) $U$가 한 큐비트의 유니터리 사상이라 하자. 한 큐비트 유니터리의 분해의 (5)에 의해 $U = \exp(i\alpha)R_z(\beta)R_y(\gamma)R_z(\delta)$인 실수 $\alpha$, $\beta$, $\gamma$, $\delta$가 있고, 그 항목의 (6)의 $A_1$, $A_2$, $A_3$에 대하여
    $$
    \begin{aligned}
@@ -89,9 +89,9 @@ Let $Y$ be a register and $U, U' \in L(\mathbb{C}^Y, \mathbb{C}^Y)$ unitary maps
 
 ## 직관
 
-기찻길의 선로 전환기를 생각해 봅시다. 전환기가 $0$ 쪽이면 기차가 그냥 지나가고, $1$ 쪽이면 정비소 $U$를 거쳐 갑니다. 제어 큐비트가 전환기, 목표가 기차입니다. 비유가 맞지 않는 곳도 있습니다. 제어 큐비트는 $e_0$과 $e_1$의 일차결합일 수 있고, 그때 두 경우가 함께 일차결합으로 나타납니다. 그래서 $\mathsf{CNOT}$은 곱인 상태벡터를 얽힌 상태벡터로 보낼 수 있습니다.
+기찻길의 선로 전환기를 생각해 봅시다. 전환기가 $0$ 쪽이면 기차가 그냥 지나가고, $1$ 쪽이면 정비소 $U$를 거쳐 갑니다. 제어 큐비트가 전환기, 표적이 기차입니다. 비유가 맞지 않는 곳도 있습니다. 제어 큐비트는 $e_0$과 $e_1$의 일차결합일 수 있고, 그때 두 경우가 함께 일차결합으로 나타납니다. 그래서 $\mathsf{CNOT}$은 곱인 상태벡터를 얽힌 상태벡터로 보낼 수 있습니다.
 
-기준 기저의 벡터만 보면 제어 큐비트는 그대로입니다. 그러나 일차결합까지 보면 제어 큐비트도 바뀔 수 있습니다. (4)가 가장 분명한 경우입니다. 목표가 $U$의 고유벡터이면 목표는 그대로이고 고윳값이 제어 큐비트 쪽에 곱해집니다. (3)의 (ii)의 대칭도 같은 이야기입니다. $C(\mathsf{Z})$에서는 어느 쪽이 제어이고 어느 쪽이 목표인지 구별할 수 없습니다.
+기준 기저의 벡터만 보면 제어 큐비트는 그대로입니다. 그러나 일차결합까지 보면 제어 큐비트도 바뀔 수 있습니다. (4)가 가장 분명한 경우입니다. 표적이 $U$의 고유벡터이면 표적은 그대로이고 고윳값이 제어 큐비트 쪽에 곱해집니다. (3)의 (ii)의 대칭도 같은 이야기입니다. $C(\mathsf{Z})$에서는 어느 쪽이 제어이고 어느 쪽이 표적인지 구별할 수 없습니다.
 
 $U$에 절댓값이 $1$인 수를 곱해도 상태벡터가 정하는 확률은 바뀌지 않지만, 제어 게이트에서는 바뀔 수 있습니다. (2)의 (iii)에서 그 수가 제어 큐비트의 위상 게이트가 되기 때문입니다.
 
@@ -179,12 +179,12 @@ $$
 입니다. 제어 큐비트가 $e_0$이면 두 회전이 지워지고, $e_1$이면 더해집니다.
 :::
 
-:::example[목표가 큐비트가 아닌 경우]
+:::example[표적이 큐비트가 아닌 경우]
 $Y = \{0, 1, 2\}$이고 전단사 $\theta : Y \to Y$가 $0$을 $1$로, $1$을 $2$로, $2$를 $0$으로 보낸다고 합시다. $C(U_\theta)$는 $e_{(0, y)}$를 그대로 두고 $e_{(1, y)}$를 $e_{(1, \theta(y))}$로 보냅니다. $v = \tfrac{1}{\sqrt{3}}(e_0 + e_1 + e_2)$이면 $U_\theta v = v$이므로 (4)에서 $\alpha = 0$이고, 모든 $u$에서 $C(U_\theta)(u \otimes v) = u \otimes v$입니다.
 :::
 
 :::counterexample[제어 큐비트가 바뀌는 경우]
-$w = \tfrac{1}{\sqrt{2}}(e_0 - e_1)$이면 $\mathsf{X}w = -w = \exp(i\pi)w$이므로 (4)에 의해 $\mathsf{CNOT}(u \otimes w) = \mathsf{Z}u \otimes w$입니다. $u = \tfrac{1}{\sqrt{2}}(e_0 + e_1)$이면 제어 큐비트가 $\mathsf{Z}u = \tfrac{1}{\sqrt{2}}(e_0 - e_1)$로 바뀌고 목표는 그대로입니다. "제어 큐비트는 바뀌지 않는다"는 말은 기준 기저의 벡터에서만 맞습니다.
+$w = \tfrac{1}{\sqrt{2}}(e_0 - e_1)$이면 $\mathsf{X}w = -w = \exp(i\pi)w$이므로 (4)에 의해 $\mathsf{CNOT}(u \otimes w) = \mathsf{Z}u \otimes w$입니다. $u = \tfrac{1}{\sqrt{2}}(e_0 + e_1)$이면 제어 큐비트가 $\mathsf{Z}u = \tfrac{1}{\sqrt{2}}(e_0 - e_1)$로 바뀌고 표적은 그대로입니다. "제어 큐비트는 바뀌지 않는다"는 말은 기준 기저의 벡터에서만 맞습니다.
 :::
 
 :::counterexample[−1 을 버리면 달라지는 제어 게이트]

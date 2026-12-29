@@ -62,7 +62,7 @@
 - **게이트**·**크기**·**𝒢 위의 회로**·**작업 큐비트로 구현한다**(`quantum-circuit`), **직선 프로그램**(`reversible-computation-of-functions` 안에서만), **"ε 안에 있다"**(`accumulation-of-gate-errors`), **"한 번 묻는다"**·**물음 문제**·**약속**·**확률 p 이상으로 푼다**(`quantum-query-algorithm`), **상수인 함수**·**균형인 함수**(`deutsch-jozsa-algorithm`), **해**(`grover-search-success-probability`).
 - **"M 에 대한 가까운 분수"**(`rational-legendre-criterion`), **어림 분모**(`quantum-order-finding`), **위수에서 실패하는 밑**(`factoring-from-the-order`).
 - **정정한다**·**정정할 수 있다**·**t개 이하의 오류를 정정한다**(`quantum-code-and-recovery`), **토막**(`shor-nine-qubit-code`), **독립인 생성원**(`stabilizer-code`), **증후**(`stabilizer-code-error-correction`), **스틴 부호**(`css-code`).
-- **𝖢𝖭𝖮𝖳 의 둘째 큐비트**를 `bell-basis` 는 "표적 큐비트", `controlled-gates` 는 "목표"라 부른다. 같은 뜻이다.
+- **𝖢𝖭𝖮𝖳 의 둘째 큐비트**는 "표적 큐비트"(표적)라 부른다. "목표"라 하지 않는다.
 - **항목 안에서만 쓰는 이름**: `two-player-game-strategies` 의 V(이기는 조건), `chsh-game-quantum-strategy` 의 A_0, A_1, B_0, B_1, `naimark-dilation` 의 V(유니터리 사상), `cnot-and-one-qubit-gates-are-universal` 의 s_n, `shor-nine-qubit-code` 의 g_s, w_s, h_m(b), F_{j,m}, P_{j,m}.
 - **W 는 항목마다 다르다**: 작업 레지스터(`no-cloning-theorem`, `quantum-query-algorithm`), (𝖧 ⊗ 𝖨)𝖢𝖭𝖮𝖳(`bell-basis`), 𝖳^{-1}𝖧𝖳𝖧(`one-qubit-approximation-by-h-and-t`), 유니터리(`three-qubit-repetition-code` 의 C′ = WC). W_n 은 위수에서 실패하는 밑의 집합이다(`factoring-from-the-order`).
 
