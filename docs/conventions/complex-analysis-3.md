@@ -36,7 +36,7 @@
 | 국소 원시함수의 피복 | $Y_f$, $p_f$, $V(D, F)$, $\mathcal{T}_f$ | `covering-of-local-primitives`. 집합 G × ℂ 에 곱위상보다 섬세한 위상을 준 것 |
 | 1 의 n제곱근 | $\mu_n$ | `holomorphic-logarithm-and-roots` 가 복소수 강의의 기호를 쓴다. 측도 μ, 뫼비우스 함수 μ, 중복도의 함수 μ(s)(7단원)와 다르다 |
 | 빠진 점과 제곱근 걸음 | $\rho(f)$, $q(f)$, $\operatorname{step}(f)$, $f_n$, $c_n$, $\rho_n$ | `koebe-square-root-step`, `koebe-sequence`. **6단원에서만** 쓰는 이름. c_n = f_n′(p), ρ_n = ρ(f_n) |
-| 무한곱 | $\prod_{n=1}^{\infty} c_n$, $P_N$ | `infinite-product`. 절대수렴할 때만. P₀ = 1 |
+| 무한곱 | $\prod_{n=1}^{\infty} c_n$, $P_N$ | `infinite-product`. 절대수렴할 때만. P₀ = 1. 정수 분할과 q-급수의 형식적 무한곱 ∏_{i≥m}, ∏_{i∈I}(`formal-infinite-product`)은 다른 정의이고, `values-of-formal-infinite-products` (3)이 잇는다 |
 | 바이어슈트라스 기본 인수 | $\mathsf{E}_m(z) = (1 - z)\exp\bigl(\sum_{k=1}^{m} z^k/k\bigr)$ | `weierstrass-elementary-factor`. 늘 아래첨자. **아이젠슈타인 급수 𝐄_k(굵은 글자), 기댓값 𝔼 와 다르다** |
 | 크기순 | $\prec_{\mathrm{abs}}$ | `weierstrass-product-theorem`. 절댓값이 먼저, 같으면 사전식 순서 ≺_lex. "μ 만큼 되풀이한 S 의 크기순 열거". ≺_lex 는 무리수와 초월수의 것 |
 | 넓이 | $\mathsf{a}(A)$, $K_{s,r}(p)$ | `area-of-a-holomorphic-image`. ϖ^{−1}(A) 가 조르당 가측일 때만 있고 그 부피이다. K_{s,r}(p) 는 닫힌 원환 s ≤ \|z − p\| ≤ r(s = 0 이면 닫힌 원판) |
