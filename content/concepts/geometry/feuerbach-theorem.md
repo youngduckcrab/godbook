@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, order-properties-of-reals, complex-field, com
 proof: full
 sources:
   - ref: hofbauer-feuerbach
-    loc: "Theorem 1, Theorem 2, Theorem 3, p.2"
+    loc: "Theorem 1, Theorem 2, Theorem 3, p.2–3"
     checked: original
     note: "Theorem 1 은 외심과 내심의 거리의 식으로 (2)의 첫 식이고, 오일러의 이름을 붙인다. Theorem 2 와 3 은 구점원의 중심과 내심, 방심의 거리로 (3)의 두 식이다. 외심을 원점으로 한 벡터의 길이를 변의 길이로 적고 헤론의 공식을 쓴다. 이 항목의 증명은 꼭짓점의 제곱근을 쓰는 복소수 계산으로, 출처와 길이 다르다."
   - ref: scheer-feuerbach
@@ -22,6 +22,10 @@ sources:
     loc: "CIRCLES_TANGENT, FEUERBACH, 100/feuerbach.ml:11, 97–130"
     checked: original
     note: "세 변의 중점을 지나는 원과, 세 직선에 모두 접하는 원은 같은 원이거나 정확히 한 점에서 만난다는 꼴로 진술한다. 내접원과 방접원, 안과 밖을 나누지 않는다. (3)은 같은 원이 되는 때가 정삼각형의 내접원뿐이라는 것까지 적는다."
+  - ref: mathlib4-euclidean-geometry
+    loc: "dist_nsPole_point_eq_dist_nsPole_excenter, dist_southPole_point_eq_dist_southPole_incenter, dist_southPole_point_eq_dist_southPole_excenter, Mathlib/Geometry/Euclidean/Angle/Incenter.lean:545, 560, 567"
+    checked: original
+    note: "꼭짓점 A 에서의 이등분선이 외접원과 다시 만나는 점에서 B, C, 내심, A 의 맞은편 방심까지의 거리가 같다는 정리들이다. (1)의 거리의 등식이고, 설명은 incenter-excenter lemma, trillium theorem 같은 이름을 든다. 첫째는 외각의 이등분선과 다른 두 방심까지 함께 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

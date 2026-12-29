@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 평면에 점 ∞ 를 하나 더하고, 직선과 원을 함께 circline 이라 불러 반전이 circline 을 circline 으로 옮긴다고 진술한다. 증명은 네 점이 한 원 위에 있다는 것이 반전으로 지켜진다는 것과, 원 위에 중심에서 얼마든지 가까운 점이 있다는 것을 쓴다. 이 항목은 ∞ 를 두지 않고 중심을 뺀 집합의 상을 방정식으로 셈한다. 10.11 의 (a), (b), (c)가 (1), (2)와 (3), (4)에 해당한다."
   - ref: petrunin-euclidean-plane
-    loc: "10 Inversion, B Inversive plane and circlines, 10.8 Exercise, p.76–77, 10.10 Exercise, p.77; Hints, p.185"
+    loc: "10 Inversion, B Inversive plane and circlines, 10.8 Exercise, p.76–77, 10.10 Exercise, p.77, 10.13, 10.14 Exercise, p.78; Hints, 10.8, 10.10, 10.13, 10.14, p.185"
     checked: original
-    note: "10.8 은 원의 중심의 반전점이 옮긴 원의 중심이 아님을 보이라는 문제로 (4)의 (iii)이다. 힌트는 두 역수의 평균과 평균의 역수를 견준다. 10.10 은 접하는 두 원을 평행한 두 직선으로 옮기는 반전이 있음을 보이라는 문제이고, 힌트는 접점을 중심으로 반전하라고 한다. (6)의 (ii)이다."
+    note: "10.8 은 원의 중심의 반전점이 옮긴 원의 중심이 아님을 보이라는 문제로 (4)의 (iii)이다. 힌트는 두 역수의 평균과 평균의 역수를 견준다. 10.10 은 접하는 두 원을 평행한 두 직선으로 옮기는 반전이 있음을 보이라는 문제이고, 힌트는 접점을 중심으로 반전하라고 한다. (6)의 (ii)이다. 10.13 과 10.14 는 서로 접하는 원들의 문제이고, 힌트는 두 원의 접점을 중심으로 반전해 평행한 두 직선으로 옮긴다."
   - ref: planetmath-geometry
     loc: "inversion of plane, Properties of inversion, 51K99-InversionOfPlane.tex:99–107"
     checked: original
@@ -25,7 +25,11 @@ sources:
   - ref: mathlib4-euclidean-geometry
     loc: "image_inversion_perpBisector, image_inversion_sphere_dist_center, image_inversion_affineSubspace_of_mem, Mathlib/Geometry/Euclidean/Inversion/ImageHyperplane.lean:65, 77, 87"
     checked: original
-    note: "중심 c 와 점 y 의 수직이등분선의 상이 y 의 반전점을 중심으로 하고 c 를 지나는 구면에서 c 를 뺀 것이라는 정리와 그 역, 중심을 지나는 부분공간의 상이 자기 자신이라는 정리이다. 차례로 (2), (3), (1)에 해당한다. (2)의 원의 중심을 수선의 발의 두 배인 점의 반전점으로 적은 것이 이 꼴이다."
+    note: "중심 c 와 점 y 의 수직이등분선의 상이 y 의 반전점을 중심으로 하고 c 를 지나는 구면에서 c 를 뺀 것이라는 정리와 그 역, 중심을 지나는 부분공간의 상이 자기 자신이라는 정리이다. 차례로 (2), (3), (1)에 해당한다. (2)의 원의 중심을 점 2Q − M 의 반전점으로 적은 것이 이 꼴이다."
+  - ref: petrunin-euclidean-plane
+    loc: "10 Inversion, E Angles after inversion, 10.26 Corollary, p.82"
+    checked: original
+    note: "P 와 Q 가 원 Γ 에 대하여 서로 반전점이면, 다른 원에 대하여 반전한 점들도 반전한 도형에 대하여 서로 반전점이라는 따름정리이다. (4)의 (iii)에서 옮긴 원의 중심을 두 번 반전한 점으로 적은 식과 관련된다. 출처의 평면에서는 중심의 반전점이 ∞ 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

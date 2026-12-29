@@ -11,13 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, complex-field, mod
 proof: full
 sources:
   - ref: planetmath-geometry
-    loc: "Euler line, 51-00-EulerLine.tex:40–43; orthocenter, 51-00-Orthocenter.tex:36–55"
+    loc: "Euler line, 51-00-EulerLine.tex:40–43; orthocenter, 51-00-Orthocenter.tex:36–55; triangle center, 51-00-TriangleCenter.tex:36–38; regular triangle, 51-00-RegularTriangle.tex:51"
     checked: original
-    note: "외심, 무게중심, 수심이 한 직선 위에 있다는 것과 직각삼각형의 수심이 직각의 꼭짓점이라는 것을 적는다. (1)과 (2)의 값이 그 예이다."
+    note: "외심, 무게중심, 수심이 한 직선 위에 있다는 것과 직각삼각형의 수심이 꼭짓점이라는 것을 적는다. (1)과 (2)의 값이 그 예이다. 셋째 항목은 이런 점들을 triangle center 라 부르며 내심, 수심, 무게중심, 외심, 방심, 포이어바흐 점을 든다. 마지막 항목은 정삼각형에서 각의 이등분선, 높이, 중선, 변의 수직이등분선이 같다고 적는데, (3)의 거꾸로 방향에 해당한다."
   - ref: petrunin-euclidean-plane
     loc: "8 Triangle geometry, C Medians and centroid, 8.8 Advanced exercise, p.60; F The incenter, 8.17 Exercise, p.64"
     checked: original
     note: "앞의 것은 세 점이 한 직선 위에 있다는 문제, 뒤의 것은 꼭짓점에서 내접원의 접점까지의 거리의 문제이다. (1)과 (2)에서 두 진술을 수로 확인한다."
+  - ref: petrunin-euclidean-plane
+    loc: "8 Triangle geometry, D Angle bisectors, 8.10 Exercise, p.61, 8.13 Exercise, p.62"
+    checked: original
+    note: "한 꼭짓점에서의 이등분선이 높이선과 같거나 맞은편 변을 이등분하면 이등변삼각형임을 보이라는 문제들이다. 내심이 수심이나 무게중심과 같은 점일 때 (3)의 결론을 주는 사실이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

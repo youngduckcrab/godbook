@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "정리를 바깥쪽 정삼각형으로 진술하고, 두 꼭짓점을 0 과 1 에 놓은 복소평면에서 두 변의 비가 exp(πi/3) 임을 셈해 증명한다. 이 항목은 꼭짓점을 특별한 자리에 놓지 않고 세 중심을 1 의 세제곱근으로 묶는다. 이름에 대해서는 'traditional, but dubious'라고 적는다."
   - ref: planetmath-geometry
-    loc: "Weizenbock's inequality, 51F99-WeizenbocksInequality.tex:41–59"
+    loc: "Weizenbock's inequality, 51F99-WeizenbocksInequality.tex:41–57; Hadwiger-Finsler inequality, 51M16-HadwigerFinslerInequality.tex:41–42; proof of Hadwiger-Finsler inequality, 51M16-ProofOfHadwigerFinslerInequality.tex:40–58"
     checked: original
-    note: "(3)의 부등식을 헤론의 공식으로 증명하고 등호가 정삼각형일 때만 성립한다고 적는다. 그 증명은 이 사이트의 헤론의 공식 항목 (5)에 있고, 이 항목은 같은 부등식을 안쪽 정삼각형의 한 변의 길이에서 얻는다."
+    note: "(3)의 부등식을 헤론의 공식으로 증명하고 등호가 정삼각형일 때만 성립한다고 적는다. 그 증명은 이 사이트의 헤론의 공식 항목 (5)에 있고, 이 항목은 같은 부등식을 안쪽 정삼각형의 한 변의 길이에서 얻는다. 뒤의 두 항목은 작은 쪽에 세 변의 차의 제곱의 합을 더한 더 강한 부등식과 그 증명이고, 앞의 항목은 이 부등식의 따름으로 자기 부등식이 나온다고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

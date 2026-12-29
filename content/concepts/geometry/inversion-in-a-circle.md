@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, order-properties-of-reals, injective-surjecti
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "10 Inversion, 장 첫머리의 정의, 10.1 Exercise, 10.2 Lemma, p.73"
+    loc: "10 Inversion, 장 첫머리의 정의, 10.1 Exercise, p.73, 10.2 Lemma, p.73–74; Hints, 10.1, p.185"
     checked: original
     note: "정의와 (2)의 고정점, 안쪽과 바깥쪽의 맞바꿈, 두 번 하면 제자리라는 것은 정의 바로 뒤의 문장들에 있다. 출처도 중심의 상을 정하지 않는다. 10.1 은 바깥의 점에서 그은 접선의 접점에서 내린 수선의 발이 반전점이라는 (5)의 첫 문장이고, 10.2 는 닮은 삼각형 (4)이다. 출처는 10.2 를 SAS 로 증명하고, 이 항목은 거리의 식 (3)과 SSS 로 증명한다."
   - ref: petrunin-euclidean-plane
@@ -27,9 +27,13 @@ sources:
     checked: original
     note: "안쪽의 점과 바깥쪽의 점으로 나누어 자와 컴퍼스로 반전점을 찾는 차례를 적는다. 바깥쪽의 점은 접점에서 수선을 내려 찾는다. 안쪽의 점은 그 점을 지나는 수선이 원과 만나는 점 T 를 잡고 T 에서의 접선을 긋는데, 수선과 접선을 모두 선분의 수직이등분선으로 그린다. 두 경우 모두 (5)와 같은 점을 찾는 차례이다."
   - ref: mathlib4-euclidean-geometry
-    loc: "inversion, inversion_mul, inversion_inversion, dist_inversion_inversion, Mathlib/Geometry/Euclidean/Inversion/Basic.lean:45, 74, 110, 155"
+    loc: "inversion, inversion_mul, inversion_of_mem_sphere, dist_inversion_center, inversion_inversion, dist_inversion_inversion, Mathlib/Geometry/Euclidean/Inversion/Basic.lean:45, 74, 90, 95, 110, 155; polar, mem_orthRadius_iff_mem_polar_of_mem, Mathlib/Geometry/Euclidean/Sphere/PolePolar.lean:49, 126"
     checked: original
-    note: "정의와 두 번 하면 제자리라는 (2), 거리의 식 (3)의 형식 증명이다. inversion_mul 은 반지름을 a 배 하면 반전이 배율 a² 인 중심 닮음만큼 달라진다는 것으로 (6)과 같은 내용이다. 형식 증명에서는 중심의 상을 중심 자신으로 둔다."
+    note: "정의와, 중심까지의 거리의 식 (1), 원 위의 점은 그대로이고 두 번 하면 제자리라는 (2), 거리의 식 (3)의 형식 증명이다. inversion_mul 은 반지름을 a 배 하면 반전이 배율 a² 인 중심 닮음만큼 달라진다는 것으로 (6)과 같은 내용이다. 형식 증명에서는 중심의 상을 중심 자신으로 둔다. 둘째 파일의 polar 는 반전점을 지나고 중심에서 그 점으로 가는 방향에 수직인 부분공간이고, 구면의 점에서의 접선이 점 P 를 지나는 것은 그 점이 P 의 polar 에 속할 때라는 정리가 있다. (5)와 같은 관계이다."
+  - ref: petrunin-euclidean-plane
+    loc: "10 Inversion, 10.4, 10.5 Exercise, p.74; 18 Complex coordinates, H Elementary transformations, p.152–154, 18.16 Exercise, p.154; Hints, 10.4, 10.5, p.185, 18.16, p.193"
+    checked: original
+    note: "10.5 는 반전점을 자와 컴퍼스로 작도하라는 문제로 (5)와 관련된다. 10.4 는 삼각형의 꼭짓점들을 내접원에 대하여 반전하는 문제이고, 힌트는 (4)의 각의 식을 쓴다. 18장은 원점이 중심이고 반지름이 1 인 원에 대한 반전이 z 를 켤레의 역수로 보낸다는 것을 보이고, 18.16 은 모든 반전이 켤레와 일차분수변환의 합성임을 보이라는 문제이다. 이 항목의 정의식이 이 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

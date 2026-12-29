@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "세 원에 접하는 원의 중심과 반지름을 부호 ± 가 든 세 방정식의 해로 적는다. (1)의 식과 같다. 출처는 부호를 원의 방향으로 풀이하고, 방향을 정한 세 원에 접하는 방향 있는 원이 0, 1, 2 개이며 원의 방향을 하나씩 뒤집어 나머지 답을 얻는다고 적는다. (2)와 (3)의 셈과 같은 짜임이다. 출처는 접하는 직선도 답으로 세고, 이 항목은 원만 센다. Figure 1 은 답이 여덟인 배치를 그리는데, 그 가운데 하나는 직선이다."
   - ref: petrunin-euclidean-plane
-    loc: "19 Geometric constructions, A Classical problems, 19.2 Problem of Apollonius, p.157"
+    loc: "19 Geometric constructions, A Classical problems, 19.2 Problem of Apollonius, p.157; 10 Inversion, C The method of inversion, 10.13 Exercise, p.78"
     checked: original
-    note: "주어진 세 원에 접하는 원을 작도하라는 문제로 진술하고, 풀이는 다른 책을 가리킨다."
+    note: "주어진 세 원에 접하는 원을 작도하라는 문제로 진술하고, 풀이는 다른 책을 가리킨다. 10.13 은 둘씩 접하는 네 원의 접점 여섯 가운데 넷이 한 원이나 직선 위에 있음을 보이라는 문제이다. (6)의 세 원과 답 하나가 그런 네 원이다."
+  - ref: kurnosenko-apollonius
+    loc: "The general case, 식 (16), p.6; The case U = 0, p.7; Descartes' three-circles theorem, 식 (19), p.8"
+    checked: original
+    note: "p.6 은 접하는 원의 곡률을 이차방정식의 해로 얻는다. (2)의 이차방정식과 짜임이 같다. p.7 은 세 원이 한 점을 함께 지나는 경우와 한 점에서 함께 접하는 경우를 따로 다룬다. 앞의 것은 확인 질문 '주어진 세 원이 한 점을 함께 지나면 (2)의 방정식에서 무엇을 알 수 있는가?', 뒤의 것은 반례 '0 에서 함께 접하는 세 원'과 같은 상황이다. p.8 은 둘씩 접하는 세 원에서 답의 곡률이 세 곡률의 합과, 둘씩의 곱의 합의 제곱근의 두 배로 정해진다고 적는다. (6)의 세 원에서 셈하면 반지름 6/23 과 6 이 나온다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

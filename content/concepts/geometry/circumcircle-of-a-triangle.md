@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "8.1 은 세 변의 수직이등분선이 한 점에서 만난다는 정리이고, 그 점을 circumcenter, 세 꼭짓점을 지나는 원을 circumcircle 이라 부르며 중심을 O 로 쓴다. 8.2 는 그런 원이 하나뿐임을 보이라는 연습문제이다. (1)에 해당한다."
   - ref: planetmath-geometry
-    loc: "sines law, 51-00-SinesLaw.tex:35–37; sines law proof, 51-00-SinesLawProof.tex:37–50; circumcircle, 51-00-Circumcircle.tex:40–57; triangle, 51-00-Triangle.tex:87–92"
+    loc: "sines law, 51-00-SinesLaw.tex:35–37; sines law proof, 51-00-SinesLawProof.tex:37–50, 51-00-SinesLawProof1.tex:103–153; circumcircle, 51-00-Circumcircle.tex:40–57; triangle, 51-00-Triangle.tex:87–92"
     checked: original
-    note: "앞의 두 항목은 a/sin A = b/sin B = c/sin C = 2R 을 진술하고, 한 끝이 꼭짓점 B 인 지름을 그어 직각삼각형을 만들어 증명한다. (2)의 첫 식이다. 이 항목은 앞 항목들의 반지름의 식과 사인 법칙을 견주어 얻는다. 셋째 항목은 외접원과 외심의 정의이고, 넷째 항목은 넓이가 abc/(4R) 라는 식을 다른 넓이의 식들과 함께 적는다."
+    note: "앞의 두 항목은 a/sin A = b/sin B = c/sin C = 2R 을 진술하고, 한 끝이 꼭짓점 B 인 지름을 그어 직각삼각형을 만들어 증명한다. 이름이 같은 다른 증명(51-00-SinesLawProof1.tex)은 외접원의 중심을 좌표로 구해 a² = 4R²sin²A 를 얻는다. (2)의 첫 식이다. 이 항목은 앞 항목들의 반지름의 식과 사인 법칙을 견주어 얻는다. 셋째 항목은 외접원과 외심의 정의이고, 두 변의 수직이등분선이 만나는 점이 세 꼭짓점에서 같은 거리에 있다고 설명한다. (1)이다. 넷째 항목은 넓이가 abc/(4R) 라는 식을 다른 넓이의 식들과 함께 적는다."
   - ref: scheer-feuerbach
     loc: "1 Notation and Background, p.1"
     checked: original
@@ -26,6 +26,10 @@ sources:
     loc: "circumsphere_unique_dist_eq, dist_circumcenter_eq_circumradius, Mathlib/Geometry/Euclidean/Circumcenter.lean:193, 227"
     checked: original
     note: "단체의 모든 꼭짓점에서 같은 거리에 있는 점과 그 거리로 외심과 반지름을 정한다. 삼각형이면 (1)의 정의와 같다."
+  - ref: mathlib4-euclidean-geometry
+    loc: "dist_div_sin_angle_eq_two_mul_circumradius, Mathlib/Geometry/Euclidean/Angle/Sphere.lean:542; southPole, southPole_mem_circumsphere, northPole, Mathlib/Geometry/Euclidean/Incenter/SouthPole.lean:79, 178, 199"
+    checked: original
+    note: "첫째는 삼각형의 한 변의 길이를 맞은편 각의 사인으로 나눈 것이 외접원의 반지름의 두 배라는 정리로 (2)의 첫 줄이다. southPole 은 꼭짓점과 내심을 지나는 직선이 외접원과 만나는 둘째 점으로 (4)의 점 J_A 이고, northPole 은 꼭짓점과 그 맞은편이 아닌 방심을 지나는 직선으로 같은 식으로 정한 점이다. 반례 '같은 거리에 있지만 이등분선 위에 있지 않은 점'의 둘째 점이 이것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

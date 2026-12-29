@@ -11,9 +11,9 @@ requires: [complex-field, complex-conjugate, modulus-of-complex-number, cosine-a
 proof: full
 sources:
   - ref: planetmath-geometry
-    loc: "Morley's theorem, 51-00-MorleysTheorem.tex:36–38; proof of Morley's theorem, 51M04-ProofOfMorleysTheorem.tex:29–67"
+    loc: "Morley's theorem, 51-00-MorleysTheorem.tex:36–38; proof of Morley's theorem, 51M04-ProofOfMorleysTheorem.tex:29–67; corollary of Morley's theorem, 51M04-CorollaryOfMorleysTheorem.tex:24–33"
     checked: original
-    note: "첫 항목은 정리의 진술이다. 둘째 항목은 'due to A. Letac'라고 밝힌 증명으로, 사인 법칙과 코사인 법칙으로 한 변의 길이를 셈한다. (3)과 (4)의 길이의 식이 거기 나오고, (3)과 (4)의 증명은 그 순서를 따르되 마지막에 코사인 법칙 대신 합동을 쓴다. 이 항목의 X, P, Q 가 거기서는 차례로 R, P, Q 이다. 세 교점이 있다는 것은 따로 말하지 않는다."
+    note: "첫 항목은 정리의 진술이다. 둘째 항목은 'due to A. Letac'라고 밝힌 증명으로, 사인 법칙과 코사인 법칙으로 한 변의 길이를 셈한다. (3)과 (4)의 길이의 식이 거기 나오고, (3)과 (4)의 증명은 그 순서를 따르되 마지막에 코사인 법칙 대신 합동을 쓴다. 이 항목의 X, P, Q 가 거기서는 차례로 R, P, Q 이다. 세 교점이 있다는 것은 따로 말하지 않는다. 셋째 항목은 꼭짓점 하나를 한없이 멀리 보낸 경우를 형식을 갖추지 않고 설명하는데, 이 항목은 그것을 다루지 않는다."
   - ref: hol-light-plane-geometry
     loc: "MORLEY, 100/morley.ml:301; ALGEBRAIC_LEMMA, 100/morley.ml:228"
     checked: original

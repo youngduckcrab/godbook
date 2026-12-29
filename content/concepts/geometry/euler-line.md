@@ -13,15 +13,15 @@ sources:
   - ref: petrunin-euclidean-plane
     loc: "8 Triangle geometry, B Altitudes and orthocenter, 8.3 Theorem, 8.4 Exercise, p.59; C Medians and centroid, 8.6 Theorem, 8.8 Advanced exercise, p.60; Hints, 8.4, 8.8, p.183"
     checked: original
-    note: "8.3 은 세 높이선, 8.6 은 세 중선이 한 점에서 만난다는 정리이고 (2)와 (1)에 해당한다. 8.4 는 수심이 꼭짓점과 다를 때 A 가 삼각형 HBC 의 수심임을 보이라는 문제로 (6)이다. 8.8 은 세 점이 한 직선 위에 있고 무게중심이 수심과 외심을 2 : 1 로 나눈다는 문제로 (3)이다. 출처는 무게중심을 M 으로 쓴다. 8.3 은 꼭짓점을 지나 맞은편 변에 평행한 세 직선으로 큰 삼각형을 만들고 그 외심으로, 8.8 의 힌트는 무게중심을 중심으로 하고 배율이 −1/2 인 중심 닮음으로 증명한다. 앞의 것은 직관에 적었다. 이 항목의 증명은 외심을 기준으로 한 식의 계산이다."
+    note: "8.3 은 세 높이선, 8.6 은 세 중선이 한 점에서 만난다는 정리이고 (2)와 (1)에 해당한다. 8.4 는 수심이 꼭짓점과 다를 때 A 가 삼각형 HBC 의 수심임을 보이라는 문제로 (6)이다. 힌트는 이런 네 점을 orthocentric system 이라 부른다. 8.8 은 세 점이 한 직선 위에 있고 무게중심이 수심과 외심을 2 : 1 로 나눈다는 문제로 (3)이다. 출처는 무게중심을 M 으로 쓴다. 8.3 은 꼭짓점을 지나 맞은편 변에 평행한 세 직선으로 큰 삼각형을 만들고 그 외심으로, 8.8 의 힌트는 무게중심을 중심으로 하고 배율이 −1/2 인 중심 닮음으로 증명한다. 앞의 것은 직관에 적었다. 이 항목의 증명은 외심을 기준으로 한 식의 계산이다."
   - ref: petrunin-euclidean-plane
     loc: "9 Inscribed angles, B Inscribed angle, 9.5 Exercise, p.67"
     checked: original
     note: "예각삼각형의 A 와 B 에서의 높이선이 외접원과 다시 만나는 점이 C 에서 같은 거리에 있음을 보이라는 문제이다. (5)에서 두 거리는 모두 C 와 수심의 거리이다."
   - ref: planetmath-geometry
-    loc: "Euler line, 51-00-EulerLine.tex:40–43; Euler line proof, 51M99-EulerLineProof.tex:37–44; centroid, 51-00-Centroid.tex:36–45; orthocenter, 51-00-Orthocenter.tex:36–55; common point of triangle medians, 51M04-CommonPointOfTriangleMedians.tex:53–91"
+    loc: "Euler line, 51-00-EulerLine.tex:40–43; Euler line proof, 51M99-EulerLineProof.tex:37–44; centroid, 51-00-Centroid.tex:36–45; orthocenter, 51-00-Orthocenter.tex:36–55; common point of triangle medians, 51M04-CommonPointOfTriangleMedians.tex:53–91; height, 51-00-Height.tex:32–33; Carnot circles, 51-00-CarnotCircles.tex:25–28"
     checked: original
-    note: "첫째 항목은 모든 삼각형에서 외심, 무게중심, 수심이 한 직선 위에 있고 비가 1 : 2 라고 적으며 정삼각형을 따로 말하지 않는다. 둘째 항목은 직선 OG 위에 비를 맞춘 점을 잡고 닮은 삼각형으로 그 점이 수심임을 보인다. 넷째 항목은 예각, 직각, 둔각에 따라 수심이 안쪽, 꼭짓점, 바깥에 있다는 것과 (6)의 사실을 증명 없이 적고 네 점을 orthocentric tetrad 라 부른다. 다섯째 항목은 (1)을 벡터로 증명한다."
+    note: "첫째 항목은 모든 삼각형에서 외심, 무게중심, 수심이 한 직선 위에 있고 비가 1 : 2 라고 적으며 정삼각형을 따로 말하지 않는다. 둘째 항목은 직선 OG 위에 비를 맞춘 점을 잡고 닮은 삼각형으로 그 점이 수심임을 보인다. 넷째 항목은 예각, 직각, 둔각에 따라 수심이 안쪽, 꼭짓점, 바깥에 있다는 것과 (6)의 사실을 증명 없이 적고 네 점을 orthocentric tetrad 라 부른다. 다섯째 항목은 (1)을 벡터로 증명한다. 여섯째 항목은 세 높이가 언제나 한 점에서 만난다고 적고, 마지막 항목은 두 꼭짓점과 수심을 지나는 세 원에 이름을 붙인다. 직각이 없을 때 이 세 원이 (6)의 세 삼각형 HBC, HCA, HAB 의 외접원이다."
   - ref: scheer-feuerbach
     loc: "3 Distances from N to the Vertices, Lemma 1, Lemma 2, p.3–4"
     checked: original
@@ -34,6 +34,10 @@ sources:
     loc: "Theorem 4, p.3"
     checked: original
     note: "수심과 외심의 거리의 제곱이 9R² − (a² + b² + c²) 라는 정리이다. (7)의 둘째 식이다."
+  - ref: mathlib4-euclidean-geometry
+    loc: "centroid_mem_median, eq_centroid_of_forall_mem_median, Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean:457, 491; Affine.Triangle.dist_point_centroid, Mathlib/Geometry/Euclidean/Simplex.lean:102"
+    checked: original
+    note: "앞의 둘은 단체의 무게중심이 모든 중선 위에 있고 모든 중선 위에 있는 점은 무게중심뿐이라는 정리이다. 셋째는 삼각형에서 꼭짓점과 무게중심의 거리가 무게중심과 맞은편 변의 중점의 거리의 두 배라는 것이다. (1)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

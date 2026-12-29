@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "8.16 은 세 이등분선이 한 점에서 만난다는 정리이고, 그 점이 세 변에서 같은 거리에 있어 세 변에 접하는 원의 중심이라고 이어 적는다. 8.17 은 꼭짓점 A 에서 내접원의 접점까지의 거리가 (AB + AC − BC)/2 임을 보이라는 문제로 (4)이다. 출처는 두 이등분선이 만나는 점에서 셋째 각을 다룬다. 이 항목은 같은 거리라는 조건을 무게중심좌표로 풀어 네 점을 한꺼번에 얻는다."
   - ref: petrunin-euclidean-plane
-    loc: "8 Triangle geometry, F The incenter, 8.18 Exercise, 8.19 Exercise, p.64; Hints, 8.18, p.183"
+    loc: "8 Triangle geometry, F The incenter, 8.18 Exercise, 8.19 Exercise, p.64; Hints, 8.18, 8.19, p.183"
     checked: original
-    note: "8.18 은 예각삼각형의 수심이 세 높이의 발로 만든 삼각형의 내심임을 보이라는 문제로, (6)은 방심으로 만든 삼각형에서 같은 관계를 말한다. 힌트에 excenter 라는 말이 나온다. 8.19 는 이등분선이 변 BC 와 만나는 점 D 에서 DI/AI = a/(b + c) 를 보이고 8.16 의 다른 증명에 쓰라는 문제이다. (1)의 내심의 식에서 이 비가 나온다."
+    note: "8.18 은 예각삼각형의 수심이 세 높이의 발로 만든 삼각형의 내심임을 보이라는 문제로, (6)은 방심으로 만든 삼각형에서 같은 관계를 말한다. 힌트는 둔각삼각형이면 수심이 그 삼각형의 방심(excenter)과 같다고 적고, 방심을 외각의 이등분선 둘과 이등분선 하나의 교점으로 설명한다. (2)이다. 8.19 는 이등분선이 변 BC 와 만나는 점 D 에서 DI/AI = a/(b + c) 를 보이고 8.16 의 다른 증명에 쓰라는 문제이다. (1)의 내심의 식에서 이 비가 나온다."
   - ref: planetmath-geometry
-    loc: "incenter, 51M99-Incenter.tex:41–48; incircle, 51M99-Incircle.tex:36–44; proof of triangle incenter, 51M99-ProofOfTriangleIncenter.tex:42–79; some proofs for triangle theorems, 51-00-SomeProofsForTriangleTheorems.tex:52–69"
+    loc: "incenter, 51M99-Incenter.tex:41–48; incircle, 51M99-Incircle.tex:36–44; proof of triangle incenter, 51M99-ProofOfTriangleIncenter.tex:42–79; some proofs for triangle theorems, 51-00-SomeProofsForTriangleTheorems.tex:52–69; orthic triangle, 51-00-OrthicTriangle.tex:34–36; Gergonne triangle, 51-00-GergonneTriangle.tex:36"
     checked: original
-    note: "둘째 항목은 내접원의 반지름의 식 A/p = √((p − x)(p − y)(p − z)/p) 를 적는다. 셋째 항목은 두 이등분선이 만나는 점에서 세 변에 수선을 내려 합동인 삼각형으로 내심을 얻고, 넷째 항목은 삼각형을 내심에서 셋으로 나누어 넓이 = rs 를 보인다."
+    note: "둘째 항목은 내접원의 반지름의 식 A/p = √((p − x)(p − y)(p − z)/p) 를 적는다. 셋째 항목은 두 이등분선이 만나는 점에서 세 변에 수선을 내려 합동인 삼각형으로 내심을 얻고, 넷째 항목은 삼각형을 내심에서 셋으로 나누어 넓이 = rs 를 보인다. 다섯째 항목은 수심이 세 높이의 발로 만든 삼각형의 내심이라고 적는데, 이 항목의 (6)은 방심으로 만든 삼각형에서 같은 관계를 말한다. 마지막 항목은 (4)의 내접원의 세 접점으로 만든 삼각형에 이름을 붙인다."
   - ref: hofbauer-feuerbach
     loc: "p.1–2"
     checked: original
@@ -34,6 +34,14 @@ sources:
     loc: "incenter_mem_interior, exists_forall_dist_eq_iff_exists_excenterExists_and_eq_excenter, excenter_eq_incenter_or_excenter_singleton, Mathlib/Geometry/Euclidean/Incenter/Basic.lean:525, 829, 866"
     checked: original
     note: "모든 면에서 같은 거리에 있는 점은 부호를 붙인 무게중심좌표로 정한 점들이고, 삼각형에서는 내심이거나 세 방심 가운데 하나라는 정리들이다. (1)과 같은 내용이다."
+  - ref: petrunin-euclidean-plane
+    loc: "8 Triangle geometry, E The equidistant property, 8.15 Proposition, p.62–63; 10 Inversion, 10.4 Exercise, p.74; 20 Area, G Triangles, 20.18 Exercise, p.173; Hints, 10.4, p.185, 20.18, p.195"
+    checked: original
+    note: "8.15 는 두 직선에서 같은 거리에 있는 점이 이등분선이나 외각의 이등분선 위의 점이라는 명제로, (1)과 (2)를 잇는 사실이다. 20.18 은 넓이가 반둘레와 내접원의 반지름의 곱임을 보이라는 문제이고, 힌트는 삼각형을 내심에서 셋으로 나눈다. (3)의 r = S/s 이다. 10.4 는 꼭짓점들의 내접원에 대한 반전점으로 만든 삼각형의 수심이 내심임을 보이라는 문제이다."
+  - ref: mathlib4-euclidean-geometry
+    loc: "angle_incenter_eq_angle_div_two, angle_excenter_singleton_eq_angle_div_two, angle_excenter_singleton_eq_pi_sub_angle_div_two, Mathlib/Geometry/Euclidean/Angle/Incenter.lean:281, 308, 361; isTangentAt_insphere_touchpoint, sbtw_touchpoint_empty, sbtw_touchpoint_singleton, touchpoint_singleton_sbtw, Mathlib/Geometry/Euclidean/Incenter/Touchpoint.lean:137, 560, 568, 576; volume_eq_exradius_mul, volume_eq_inradius_mul, Mathlib/Geometry/Euclidean/Volume/Incenter.lean:97, 104"
+    checked: original
+    note: "첫 파일의 정리들은 내심과 방심이 꼭짓점에서의 각이나 외각을 이등분한다는 것으로 (2)이다. 둘째 파일은 접점과, 삼각형에서 접점이 두 꼭짓점 사이에 있는지, 꼭짓점이 다른 꼭짓점과 접점 사이에 있는지를 다룬다. (4)의 자리에 관한 부분이다. 셋째 파일은 단체의 부피를 반지름과 면들의 부피로 적고, 평면의 삼각형이면 (3)의 반지름의 식이 된다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

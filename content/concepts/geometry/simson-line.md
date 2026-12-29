@@ -13,7 +13,7 @@ sources:
   - ref: petrunin-euclidean-plane
     loc: "9 Inscribed angles, D The method of additional circle, 9.22 Advanced exercise, p.70; Hints, 9.22, p.184"
     checked: original
-    note: "외접원 위의 점에서 세 직선에 내린 발이 한 직선 위에 있음을 보이라는 문제이고, 그 직선을 'the so-called Simson line of P'라 부른다. (2)의 한 방향이다."
+    note: "외접원 위의 점에서 세 직선에 내린 발이 한 직선 위에 있음을 보이라는 문제이고, 그 직선을 'the so-called Simson line of P'라 부른다. (2)의 한 방향이다. 힌트는 발과 꼭짓점으로 만든 세 사각형과 네 점 A, B, C, P 가 저마다 한 원 위에 있다는 것에서 두 배 한 각의 합동식으로 결론을 얻는다."
   - ref: planetmath-geometry
     loc: "Simson's line, 51-00-SimsonsLine.tex:29–38; proof of Simson's line, 51-00-ProofOfSimsonsLine.tex:40–85"
     checked: original

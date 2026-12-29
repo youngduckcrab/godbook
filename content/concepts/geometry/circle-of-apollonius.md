@@ -21,7 +21,15 @@ sources:
   - ref: planetmath-geometry
     loc: "Apollonius' circle, 51-00-ApolloniusCircle.tex:28–33; harmonic division, 51N20-HarmonicDivision.tex:51–61"
     checked: original
-    note: "앞의 것은 두 점에서의 거리의 비가 정해진 점의 자취가 원이라고 적는다. 비가 1 인 경우를 따로 말하지 않는다. 뒤의 것은 선분을 안과 밖에서 같은 비로 나누는 두 점을 정의하고, 두 점을 지름의 양 끝으로 하는 원이 이 자취라는 정리와, 삼각형의 각의 이등분선과 외각의 이등분선이 맞은편 변을 두 이웃한 변의 비로 안과 밖에서 나눈다는 정리를 적는다. (2)와 (7)이다."
+    note: "앞의 것은 두 점에서의 거리의 비가 정해진 점의 자취가 원이라고 적는다. 비가 1 인 경우를 따로 말하지 않는다. 둘째 문단은 두 원의 중심에서의 거리의 비가 반지름의 비와 같은 원이 두 닮음의 중심을 지름의 양 끝으로 한다고 적는데, (2)의 두 점이 이것이다. 뒤의 것은 선분을 안과 밖에서 같은 비로 나누는 두 점을 정의하고, 두 점을 지름의 양 끝으로 하는 원이 이 자취라는 정리와, 삼각형의 각의 이등분선과 외각의 이등분선이 맞은편 변을 두 이웃한 변의 비로 안과 밖에서 나눈다는 정리를 적는다. (2)와 (7)이다."
+  - ref: petrunin-euclidean-plane
+    loc: "8 Triangle geometry, D Angle bisectors, 8.11 Lemma, p.61–62, 8.12 Exercise, p.62; Hints, 8.12, p.183"
+    checked: original
+    note: "8.11 은 이등분선이 맞은편 변을 이웃한 두 변의 비로 나눈다는 보조정리이고, 8.12 는 외각의 이등분선에서 같은 꼴을 적고 증명하라는 문제이다. (7)의 두 점 D 와 E 가 이 두 점이다."
+  - ref: kurnosenko-apollonius
+    loc: "Pencils of circles/lines, Figure 3, p.5"
+    checked: original
+    note: "중심이 같은 원들의 모임을 반전하면 hyperbolic pencil 이 된다는 것을 그림으로 보인다. (6)은 비 k 를 바꾸어 얻는 원들을 거꾸로 중심이 같은 원들로 옮기는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

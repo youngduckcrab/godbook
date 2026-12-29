@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "첫째 항목은 세 높이의 발을 지나는 원이 변의 중점과 꼭짓점과 수심의 중점을 지난다는 것, 반지름이 R/2 이고 중심이 수심과 외심의 중점이라는 것을 증명 없이 적는다. (1)이다. 성질 5 는 한 원에 내접하고 수심이 같은 삼각형들의 구점원이 같다는 것으로 확인 질문 '외접원과 수심이 같은 두 삼각형의 구점원은 같은가?'의 내용이다. 같은 항목은 변의 중점에 관한 부분을 오일러가, 꼭짓점과 수심의 중점에 관한 부분을 포이어바흐가 보였다고 적는다. 둘째 항목은 구점원의 중심이 오일러 직선 위에 있고 수심과 외심의 중점이라고 적는다. (5)이다. 셋째 항목은 변의 중점으로 만든 삼각형의 외접원을 medial circle 이라 부르며, (3)에 의해 이 원이 구점원이다."
   - ref: mathlib4-euclidean-geometry
-    loc: "ninePointCircle, faceOppositeCentroid_mem_ninePointCircle, ninePointCircle_eq_circumsphere_medial, isDiameter_ninePointCircle, eulerPoint_mem_ninePointCircle, altitudeFoot_mem_ninePointCircle, Mathlib/Geometry/Euclidean/NinePointCircle.lean:54, 107, 118, 208, 214, 234"
+    loc: "ninePointCircle, faceOppositeCentroid_mem_ninePointCircle, ninePointCircle_eq_circumsphere_medial, isDiameter_ninePointCircle, eulerPoint_mem_ninePointCircle, altitudeFoot_mem_ninePointCircle, dist_ninePointCircle_center_sq, Mathlib/Geometry/Euclidean/NinePointCircle.lean:54, 107, 118, 208, 214, 234, 248"
     checked: original
-    note: "중심을 외심에서 무게중심 쪽으로 3/2 배 간 점, 반지름을 R/2 로 정의하고 아홉 점이 그 위에 있음을 증명한다. 넷째는 변의 중점과, 맞은편 꼭짓점과 수심의 중점이 지름의 두 끝이라는 것으로 (2)에 해당한다. 높이의 발은 지름을 본 각이 직각이라는 것으로 다룬다."
+    note: "단체에 대하여 정의하는데, 삼각형이면 중심은 외심에서 무게중심 쪽으로 3/2 배 간 점이고 반지름은 R/2 이다. 아홉 점이 그 위에 있음을 증명한다. 넷째는 변의 중점과, 맞은편 꼭짓점과 수심의 중점이 지름의 두 끝이라는 것으로 (2)에 해당한다. 높이의 발은 지름을 본 각이 직각이라는 것으로 다룬다. 마지막은 꼭짓점과 구점원의 중심의 거리의 제곱이 (R² + b² + c² − a²)/4 라는 식이다."
   - ref: hol-light-plane-geometry
     loc: "NINE_POINT_CIRCLE_1, NINE_POINT_CIRCLE_2, 100/feuerbach.ml:160, 187"
     checked: original
@@ -26,6 +26,14 @@ sources:
     loc: "p.1"
     checked: original
     note: "외심을 원점으로 한 벡터로 구점원의 중심이 세 꼭짓점의 합의 절반이고 반지름이 R/2 임을 세 변의 중점까지의 거리로 확인한다."
+  - ref: scheer-feuerbach
+    loc: "1 Notation and Background, p.1; 3 Distances from N to the Vertices, Theorem 3, p.4"
+    checked: original
+    note: "배경 지식에서 구점원의 중심을 수심과 외심의 중점으로 두고, 이 원이 세 변의 중점과 세 높이의 발을 지난다고 적는다. (1)이다. Theorem 3 은 꼭짓점 A 와 이 중심의 거리의 네 배 한 제곱이 R² − a² + b² + c² 라는 식이다."
+  - ref: petrunin-euclidean-plane
+    loc: "Hints, 8.8, p.183"
+    checked: original
+    note: "무게중심을 중심으로 하고 배율이 −1/2 인 중심 닮음이 삼각형을 변의 중점으로 만든 삼각형으로 옮긴다는 것으로 오일러 직선을 얻는다. (4)의 둘째 중심 닮음이 이것이고, 이 항목은 외접원의 상을 본다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
