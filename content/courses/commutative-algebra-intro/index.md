@@ -5,7 +5,7 @@ summary: 가환환과 그 위의 가군을 다루는 강의이다. 극대 조건
 level: undergrad
 order: 70
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, modules-over-euclidean-domains, groebner-bases, set-theory-size-order-choice, number-fields, p-adic-numbers, plane-algebraic-curves, quadratic-number-fields, analysis-intro, mathematical-logic-intro, discrete-probability, complex-linear-algebra]
+requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, modules-over-euclidean-domains, groebner-bases, set-theory-size-order-choice, number-fields, p-adic-numbers, plane-algebraic-curves, quadratic-number-fields, analysis-intro, mathematical-logic-intro, discrete-probability, complex-linear-algebra, representation-theory-of-finite-groups, simplicial-homology]
 status: in-progress
 planned_units:
   - 뇌터 정규화와 영점정리
