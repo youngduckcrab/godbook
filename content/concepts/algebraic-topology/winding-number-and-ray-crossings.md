@@ -11,13 +11,17 @@ requires: [set, function, finite-set, real-number-arithmetic, order-properties-o
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "4.1절 The logarithm and the winding number, 4.1.2 소절 Winding numbers, Exercise 4.1.9 (p.96), 4.7절 Domains with piecewise-C¹ boundary, Theorem 4.7.3 의 증명 (p.119)"
+    loc: "4.1절 The logarithm and the winding number, 4.1.1 소절의 Exercise 4.1.4 (p.94), 4.1.2 소절 Winding numbers, Exercise 4.1.9 (p.96), 4.7절 Domains with piecewise-C¹ boundary, Theorem 4.7.3 의 증명 (p.119)"
     checked: original
-    note: "출처 Exercise 4.1.9 는 조각마다 C¹ 인 닫힌 경로 γ : [a, b] → ℂ − {0} 의 시작점이 음의 실수이고, γ(t) 가 음의 실수인 t 가 양 끝을 넣어 정확히 k 개(k ≥ 2)이며, 그런 t 마다 γ 가 미분가능하고 Im γ′(t) < 0 이면 n(γ; 0) = k − 1 임을 보이라는 문제이고, 힌트는 'Use the principal branch.' 이다. 이 항목의 (1)은 v = −1, a = 0 일 때 이 문제를 연속 경로로 넓힌 꼴이다: 미분 대신 부호의 변화를 쓰고, 두 방향으로 건너는 것과 건너지 않고 돌아오는 것을 함께 센다. 시작점이 반직선 위에 있는 출처의 경우는 (3)으로 시작점을 옮긴 뒤 (1)을 쓰면 나온다. 출처의 힌트대로 주 로그를 쓴다. 출처 Theorem 4.7.3(조각마다 C¹ 인 경로의 조르당 곡선 정리)의 증명(p.119)은 안쪽 점에서 나가는 반직선이 경로와 한 번만 만나게 하고 Exercise 4.1.9 로 감는 수가 1 이나 −1 임을 얻는다. 예시 '정사각형을 두 번 도는 꺾은선'에서 시작점을 옮긴 경로를 a = 0 과 v = 1 로 세는 것은 이 문제의 k = 3 인 경우를 −1 배 한 것과 같은 상황이다."
+    note: "출처 Exercise 4.1.9 는 조각마다 C¹ 인 닫힌 경로 γ : [a, b] → ℂ − {0} 의 시작점이 음의 실수이고, γ(t) 가 음의 실수인 t 가 양 끝을 넣어 정확히 k 개(k ≥ 2)이며, 그런 t 마다 γ 가 미분가능하고 Im γ′(t) < 0 이면 n(γ; 0) = k − 1 임을 보이라는 문제이고, 힌트는 'Use the principal branch.' 이다. 이 항목의 (1)은 v = −1, a = 0 일 때 이 문제를 연속 경로로 넓힌 꼴이다: 미분 대신 부호의 변화를 쓰고, 두 방향으로 건너는 것과 건너지 않고 돌아오는 것을 함께 센다. 시작점이 반직선 위에 있는 출처의 경우는 (3)으로 시작점을 옮긴 뒤 (1)을 쓰면 나온다. 출처의 힌트대로 주 로그를 쓴다. 출처 Theorem 4.7.3(조각마다 C¹ 인 경로의 조르당 곡선 정리)의 증명(p.119)은 안쪽 점에서 나가는 반직선이 경로와 한 번만 만나게 하고 Exercise 4.1.9 로 감는 수가 1 이나 −1 임을 얻는다. 예시 '정사각형을 두 번 도는 꺾은선'에서 시작점을 옮긴 경로를 a = 0 과 v = 1 로 세는 것은 이 문제의 k = 3 인 경우를 −1 배 한 것과 같은 상황이다. Exercise 4.1.4 는 양 끝에서만 음의 실수가 되고 두 끝값이 −1 인 경로에서 1/z 의 적분이 −2πi, 0, 2πi 가운데 하나임을 주 로그로 보이고 세 경우의 경로를 찾게 하는 문제이다. 이 항목의 (1)에서 반직선에 드는 시각이 하나이고 부호의 변화가 −1, 0, 1 인 세 경우에 대응한다."
   - ref: isabelle-hol-plane-topology
-    loc: "Winding_Numbers.thy, lemma winding_number_shiftpath (Winding_Numbers.thy:215)"
+    loc: "Winding_Numbers.thy, lemma winding_number_shiftpath (Winding_Numbers.thy:215–218)"
     checked: original
     note: "이 항목의 (3)과 같은 진술이다. 출처는 닫힌 경로 γ 의 시작점을 a 로 옮긴 경로 shiftpath a γ 의 감는 수가 γ 의 감는 수와 같다고 진술한다. 이 항목은 감는 수를 정한 들어올림을 옮겨 붙여 증명한다."
+  - ref: planetmath-plane-topology
+    loc: "winding number, 55M25-WindingNumber.tex:59–65"
+    checked: original
+    note: "출처는 점 z₀ 에서 나가는 서로 다른 세 반직선의 역상인 세 닫힌집합이 z₀ 둘레의 감는 수를 정한다고 증명 없이 적는다. 이 항목의 (1)은 반직선 하나의 역상이 유한집합일 때 그 시각마다의 부호의 변화로 감는 수를 센다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

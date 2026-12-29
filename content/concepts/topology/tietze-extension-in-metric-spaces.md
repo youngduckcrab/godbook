@@ -13,15 +13,19 @@ sources:
   - ref: planetmath-plane-topology
     loc: "Tietze extension theorem, 54D15-TietzeExtensionTheorem.tex:41–52; proof of Tietze extension theorem, 54C20-ProofOfTietzeExtensionTheorem.tex:27–73"
     checked: original
-    note: "출처는 위상공간 X 가 정규인 것과, 닫힌집합 A 위의 [−1, 1] 값 연속함수가 X 전체의 [−1, 1] 값 연속함수로 넓혀지는 것이 같다고 진술한다. 출처의 증명은 우리손의 보조정리로 함수 g_0, g_1, g_2, … 를 차례로 만들어 고르게 수렴하는 급수로 더하는 것이고, 끝의 Remarks 에서 유계가 아닌 f 의 경우를 역탄젠트로 옮겨 다룬다. 이 항목은 X 를 거리공간으로 좁히고, (4)의 하한의 식으로 넓힌 함수를 한 번에 적는다. 함수열을 고르는 단계가 없다. 유계가 아닌 실함수는 이 항목에서 다루지 않는다."
+    note: "출처는 위상공간 X 가 정규인 것과, 닫힌집합 A 위의 [−1, 1] 값 연속함수가 X 전체의 [−1, 1] 값 연속함수로 넓혀지는 것이 같다고 진술한다. 정리 뒤의 Remark 는 값이 열린구간 (−1, 1) 에 드는 경우를 적는다. 출처의 증명은 우리손의 보조정리로 함수 g_0, g_1, g_2, … 를 차례로 만들어 고르게 수렴하는 급수로 더하는 것이고, 끝의 Remarks 에서 유계가 아닌 f 의 경우를 역탄젠트로 옮겨 다룬다. 이 항목은 X 를 거리공간으로 좁히고, (4)의 하한의 식으로 넓힌 함수를 한 번에 적는다. 함수열을 고르는 단계가 없다. 유계가 아닌 실함수는 이 항목에서 다루지 않는다."
   - ref: isabelle-hol-plane-topology
-    loc: "Tietze, Tietze_closed_interval, Tietze_closed_interval_1, Continuous_Extension.thy:461–491"
+    loc: "Tietze, Tietze_closed_interval, Tietze_closed_interval_1, Continuous_Extension.thy:461–491; Tietze_unbounded, Continuous_Extension.thy:515–521"
     checked: original
-    note: "출처 Tietze_closed_interval_1 은 거리공간의 부분집합 U 에서 닫힌 S 위의 연속 실함수로 값이 [a, b] 에 드는 것이 U 위의 [a, b] 값 연속함수로 넓혀진다는 진술이고, 이 항목의 (1)에 대응한다. 출처의 증명은 Dugundji 의 확장 정리에서 얻는 것이다."
+    note: "출처 Tietze_closed_interval_1 은 둘째 가산인 거리공간의 부분집합 U 에서 닫힌 S 위의 연속 실함수로 값이 [a, b] 에 드는 것이 U 위의 [a, b] 값 연속함수로 넓혀진다는 진술이고, 이 항목의 (1)에 대응한다. 출처의 증명은 Dugundji 의 확장 정리에서 얻는 것이다. 이 항목은 둘째 가산을 가정하지 않는다. Tietze_unbounded 는 값이 유계라는 가정이 없는 꼴이다."
   - ref: lebl-guide-complex-analysis
     loc: "3.1절, Remark 3.1.10 (p.59)"
     checked: original
     note: "출처는 티체의 확장 정리를 아무 거리공간의 정리라고 소개하며, 증명 없이 ℂ 의 닫힌 부분집합 위의 연속함수가 ℂ 전체로 넓혀진다고 적는다. 이 항목은 유계인 함수로 좁혀 증명한다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "Theorem 2.5.9, p. 22"
+    checked: original
+    note: "출처는 공간 X 가 정규인 것과, 닫힌집합 A 위의 연속 실함수가 모두 X 위의 연속 실함수로 넓혀지는 것이 같다는 정리를 증명 없이 진술한다. 이 항목의 (1)은 X 가 거리공간이고 함수가 유계인 경우이며, 넓힌 함수의 값의 범위까지 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

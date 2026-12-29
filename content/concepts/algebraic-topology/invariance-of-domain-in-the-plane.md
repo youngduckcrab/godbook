@@ -14,6 +14,14 @@ sources:
     loc: "invariance_of_domain, Further_Topology.thy:1926–1945; invariance_of_domain_ball, Further_Topology.thy:1841–1922; invariance_of_domain_homeomorphism, Further_Topology.thy:2288–2295"
     checked: original
     note: "출처는 같은 유한차원 유클리드 공간 사이의 진술이고 이 항목은 평면의 경우만 다룬다. 출처 invariance_of_domain_ball 은 닫힌 공에서 연속이고 단사인 함수가 열린 공을 열린집합으로 옮긴다는 진술이며, 구면의 상의 여집합의 유계인 성분이 열린 공의 상과 같다는 것을 닫힌 공의 상의 여집합이 연결이라는 것으로 보인다. 이 항목의 (1)도 같은 길이고, 구면의 상의 여집합에 관한 정리 대신 조르당 곡선 정리를 쓴다. 출처는 invariance_of_domain 앞에 'Proved by L. E. J. Brouwer (1912)' 라고 적는다."
+  - ref: ivanov-alexander-sperner
+    loc: "4. Brouwer's invariance of domain theorem, 첫 문단, p. 16; 같은 절의 Brouwer's invariance of domains theorem, p. 18"
+    checked: original
+    note: "출처는 ℝⁿ 의 두 부분집합 사이의 위상동형사상이 내부의 점을 내부의 점으로 옮기고, 따라서 한쪽이 열린집합이면 다른 쪽도 그렇다고 진술한다. 이 항목의 (3)이 n = 2 인 경우이다. 출처의 증명은 닫힌집합의 덮개에 관한 르베그–스퍼너 정리를 쓰고, 이 항목은 조르당 곡선 정리를 쓴다."
+  - ref: qu-univalent-functions
+    loc: "1.3절, Lemma 1.3.3 (p.13)"
+    checked: original
+    note: "출처는 단일연결 영역의 단엽함수가 조르당 곡선을 조르당 곡선으로 옮기면 안쪽을 안쪽으로 일대일로 옮긴다고 진술한다. 이 항목의 (1)은 닫힌 원판 위의 단사인 연속함수에 대한 같은 꼴의 진술이고, 정칙이라는 가정이 없다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

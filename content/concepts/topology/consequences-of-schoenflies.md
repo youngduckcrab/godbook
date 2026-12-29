@@ -11,13 +11,21 @@ requires: [simple-closed-curve, jordan-curve-theorem, schoenflies-theorem, homeo
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "Appendix A Preliminaries, Jordan's theorem, A.12 Theorem, p.177, prelim.tex:248–262"
+    loc: "Appendix A Preliminaries, Jordan's theorem, A.12 Theorem, p.177, prelim.tex:253–258"
     checked: original
     note: "출처는 평면의 위상동형사상이 있으므로 단순 닫힌 곡선이 위상 원판을 둘러싼다('bounds a topological disc')고 적는다. 이 항목의 (1)의 앞부분에 해당한다."
   - ref: teschl-ode-dynamical-systems
     loc: "6.3 Orbits and invariant sets, Lemma 6.8, p.195; 7.3 The Poincaré–Bendixson theorem, Lemma 7.17 의 증명, p.226"
     checked: original
     note: "출처는 주기 궤도의 안쪽에 궤도를 붙인 집합이 닫힌 원판과 위상동형이라는 것을 써서 안쪽에 흐름의 고정점이 있음을 보인다. 여기에 쓰는 Lemma 6.8 이 닫힌 원판과 위상동형인 집합에 브라우어의 정리를 쓴다. 이 항목의 (1)과 (2)는 곡선이 주기 궤도라는 가정 없이 진술한다."
+  - ref: martelli-geometric-topology
+    loc: "6.1.4 Surfaces of finite type, Corollary 6.1.10, p.157"
+    checked: original
+    note: "출처는 평면의 매끄러운 단순 닫힌 곡선이 원판을 둘러싼다는 것을 Smooth Jordan curve Theorem 이라 부르고, 구면을 곡선으로 잘라 얻은 곡면의 오일러 지표로 증명한다. 이 항목의 (1)의 (i)은 연속이기만 한 곡선에 대한 진술이다."
+  - ref: lebl-guide-complex-analysis
+    loc: "6.3.3 소절의 Exercise 6.3.12 (p.163)"
+    checked: original
+    note: "출처의 문제는 점이 둘 이상인 콤팩트 연결집합 K 의 여집합이 연결이면, K 의 여집합에서 닫힌 단위 원판의 여집합으로 가는 쌍정칙 함수가 있음을 보이는 것이다. K 가 곡선과 그 안쪽의 합집합이면 이 항목의 (1)의 (iii)의 앞부분보다 강한 결론이 된다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

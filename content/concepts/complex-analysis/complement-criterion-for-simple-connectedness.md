@@ -11,17 +11,17 @@ requires: [complex-plane-as-metric-space, subspace-topology, connected-space, co
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "4.3절 Simply connected domains, Proposition 4.3.7 과 그 증명, 그 뒤의 문단 (pp.102–103), Exercise 4.3.4, 4.3.5, 4.3.10 (p.103)"
+    loc: "4.3절 Simply connected domains, Proposition 4.3.7 과 그 증명, 그 뒤의 문단 (pp.102–103), Exercise 4.3.1 (p.99), Exercise 4.3.4, 4.3.5, 4.3.10 (p.103)"
     checked: original
-    note: "출처 Proposition 4.3.7 은 확장된 평면 ℂ∞ 에서의 여집합 ℂ∞ ∖ U 가 연결이면 영역 U 가 단일연결이라는 진술이고, 감는 수가 연결집합에서 상수라는 것으로 증명한다. 이 항목의 (1)은 ∞ 를 쓰지 않고 ℂ − U 에 유계인 성분이 없다는 조건으로 진술하며 증명의 생각은 같다. 출처의 단일연결은 모든 사이클이 여집합의 점을 감지 않는다는 뜻(Definition 4.3.1)이고 이 항목의 단일연결은 기본군으로 정한 것이다. 출처는 뒤의 문단에서 ℂ ∖ {0} 을 들어 ℂ 가 아니라 ℂ∞ 에서의 여집합이어야 한다고 적으며, 반례 '한 점을 뺀 평면'이 같은 예이다. Exercise 4.3.4 는 원이 U 에 들고 그 안에 U 밖의 점이 있으면 U 가 단일연결이 아니라는 것, Exercise 4.3.5 는 공집합이 아닌 콤팩트 집합의 여집합의 유계가 아닌 성분이 단일연결이 아니라는 것으로 이 항목의 (2)의 마지막 문장과 이어진다. Exercise 4.3.10 은 여집합의 성분이 무한히 많은 단일연결 영역을 찾는 문제로 예시 '가로로 놓인 띠'와 이어진다."
+    note: "출처 Proposition 4.3.7 은 확장된 평면 ℂ∞ 에서의 여집합 ℂ∞ ∖ U 가 연결이면 영역 U 가 단일연결이라는 진술이고, 감는 수가 연결집합에서 상수라는 것으로 증명한다. 이 항목의 (1)은 ∞ 를 쓰지 않고 ℂ − U 에 유계인 성분이 없다는 조건으로 진술하며 증명의 생각은 같다. 출처의 단일연결은 모든 사이클이 여집합의 점을 감지 않는다는 뜻(Definition 4.3.1)이고 이 항목의 단일연결은 기본군으로 정한 것이다. 출처는 뒤의 문단에서 ℂ ∖ {0} 을 들어 ℂ 가 아니라 ℂ∞ 에서의 여집합이어야 한다고 적으며, 반례 '한 점을 뺀 평면'이 같은 예이다. Exercise 4.3.1 의 b)는 0 을 뺀 평면이 단일연결이 아님을 보이는 문제이다. Exercise 4.3.4 는 원이 U 에 들고 그 안에 U 밖의 점이 있으면 U 가 단일연결이 아니라는 것, Exercise 4.3.5 는 공집합이 아닌 콤팩트 집합의 여집합의 유계가 아닌 성분이 단일연결이 아니라는 것으로 이 항목의 (2)의 마지막 문장과 이어진다. Exercise 4.3.10 은 여집합의 성분이 무한히 많은 단일연결 영역을 찾는 문제로 예시 '가로로 놓인 띠'와 이어진다."
   - ref: lebl-guide-complex-analysis
-    loc: "6.3절 Riemann mapping theorem, Theorem 6.3.8 과 그 증명 (p.163), Lemma 6.3.7 (p.160)"
+    loc: "6.3절 Riemann mapping theorem, Theorem 6.3.8 과 그 증명 (p.163), Lemma 6.3.7 (p.160), Exercise 6.3.16 의 a) (p.164); 9.3절, Corollary 9.3.6 과 그 증명 (pp.215–216)"
     checked: original
-    note: "출처 Theorem 6.3.8 은 ℂ∞ ∖ U 가 연결인 것과 U 가 단일연결인 것이 같다는 진술이다. 역방향은 여집합을 두 닫힌집합 S, K 로 나누고 콤팩트 집합 K 의 모든 점을 한 번 감는 사이클(Lemma 6.3.7)을 U 안에 만들어 증명한다. 이 항목의 (2)는 같은 방향을 사이클을 만들지 않고, U 위의 z − a 의 연속 로그를 조각 P 가까이에서만 써서 평면 전체의 0 이 아닌 연속함수를 만드는 길로 증명한다."
+    note: "출처 Theorem 6.3.8 은 ℂ∞ ∖ U 가 연결인 것과 U 가 단일연결인 것이 같다는 진술이다. 역방향은 여집합을 두 닫힌집합 S, K 로 나누고 콤팩트 집합 K 의 모든 점을 한 번 감는 사이클(Lemma 6.3.7)을 U 안에 만들어 증명한다. 이 항목의 (2)는 같은 방향을 사이클을 만들지 않고, U 위의 z − a 의 연속 로그를 조각 P 가까이에서만 써서 평면 전체의 0 이 아닌 연속함수를 만드는 길로 증명한다. Exercise 6.3.16 의 a)는 단일연결이 아닌 영역에서 감는 수가 1 인 여집합의 점과 사이클을 찾게 하는 문제이다. Corollary 9.3.6 의 증명도 여집합을 유계인 닫힌 조각과 나머지로 나누어 모순을 얻는다."
   - ref: isabelle-hol-complex-analysis
-    loc: "simply_connected_eq_unbounded_complement_components, Riemann_Mapping.thy:1151–1161; simply_connected_iff_simple, Riemann_Mapping.thy:1175–1184"
+    loc: "simply_connected_eq_unbounded_complement_components, Riemann_Mapping.thy:1151–1161; simply_connected_iff_simple, Riemann_Mapping.thy:1175–1185"
     checked: original
-    note: "출처의 앞의 것은 열린집합 S 가 단일연결인 것은 S 가 연결이고 여집합의 모든 성분이 유계가 아닌 것과 같다는 진술이고, 뒤의 것은 유계인 열린집합이 단일연결인 것은 그것과 여집합이 둘 다 연결인 것과 같다는 진술이다. 이 항목의 (3)은 뒤의 것을 공집합이 아닌 유계인 영역에 쓴 것과 같은 내용이다. 이 항목의 (2)는 유계인 성분 대신 떼어 낼 수 있는 유계인 닫힌 조각으로 진술한다."
+    note: "출처의 앞의 것은 열린집합 S 가 단일연결인 것은 S 가 연결이고 여집합의 모든 성분이 유계가 아닌 것과 같다는 진술이고, 뒤의 것은 유계인 열린집합 S 가 단일연결인 것은 S 와 S 의 여집합이 둘 다 연결인 것과 같다는 진술이다. 이 항목의 (3)은 뒤의 것을 공집합이 아닌 유계인 영역에 쓴 것과 같은 내용이다. 이 항목의 (2)는 유계인 성분 대신 떼어 낼 수 있는 유계인 닫힌 조각으로 진술한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

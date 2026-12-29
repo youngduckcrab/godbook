@@ -13,7 +13,7 @@ sources:
   - ref: isabelle-hol-complex-analysis
     loc: "simply_connected_inside_simple_path, Riemann_Mapping.thy:1398–1402; subset_simply_connected_imp_inside_subset, Riemann_Mapping.thy:1187–1191; simply_connected_eq_biholomorphic_to_disc, Riemann_Mapping.thy:757–762"
     checked: original
-    note: "출처의 앞의 것은 단순한 경로(끝점이 같을 수도 있다)의 상이 둘러싼 부분 inside 가 단일연결이라는 진술이고, 조르당 곡선 정리와 경계에 의한 단일연결의 판정으로 증명한다. 이 항목의 (1)은 단순 닫힌 곡선의 경우를 여집합에 의한 판정으로 증명한다. 둘째 것은 단일연결인 열린집합 A 의 부분집합 B 에 대하여 B 의 여집합의 유계인 성분이 모두 A 에 든다는 진술로, 이 항목의 (4)는 B 가 단순 닫힌 곡선인 경우이다."
+    note: "출처의 앞의 것은 단순한 경로(끝점이 같을 수도 있다)의 상이 둘러싼 부분 inside 가 단일연결이라는 진술이고, 조르당 곡선 정리와 경계에 의한 단일연결의 판정으로 증명한다. 이 항목의 (1)은 단순 닫힌 곡선의 경우를 여집합에 의한 판정으로 증명한다. 둘째 것은 단일연결인 열린집합 A 의 부분집합 B 에 대하여 B 의 여집합의 유계인 성분이 모두 A 에 든다는 진술로, 이 항목의 (4)는 B 가 단순 닫힌 곡선인 경우이다. 셋째 것은 열린집합 S 가 단일연결인 것과, S 가 공집합이거나 평면 전체이거나 단위 원판과 서로 역인 정칙함수의 쌍으로 이어지는 것이 같다는 진술이고, 이 항목의 (1)의 둘째 문장은 그 가운데 단일연결에서 쌍정칙을 얻는 방향을 안쪽에 쓴 것이다."
   - ref: teschl-ode-dynamical-systems
     loc: "7.3절 The Poincaré–Bendixson theorem, Lemma 7.17 의 증명 (p.226)"
     checked: original

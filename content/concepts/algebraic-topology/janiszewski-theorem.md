@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Janiszewski_weak 는 콤팩트 집합 S, T 의 교집합이 연결이고 a 와 b 가 S 의 여집합의 한 성분에, 또 T 의 여집합의 한 성분에 들면 합집합의 여집합의 한 성분에 든다는 진술로 이 항목의 (1)과 같다. 출처의 증명도 (x − a)/|x − a| 를 (x − b)/|x − b| 로 나눈 함수를 exp(i g) 꼴로 쓰는 g 를 두 집합에서 잡아 교집합에서의 차 2nπ 를 고쳐 붙이는 것이고, 교집합이 공집합인 경우를 따로 나눈다. 이 항목의 증명은 같은 길을 복소수값 연속 로그로 적은 것이다. 출처 Janiszewski 는 둘 가운데 하나가 닫힌집합이기만 하면 되는 꼴이고, 이 항목은 둘 다 콤팩트인 꼴만 싣는다. Janiszewski_connected 가 이 항목의 (2)에 대응한다(출처는 하나가 닫힌집합이면 된다)."
   - ref: brown-jordan-curve-theorem
-    loc: "4절, Phragmen-Brouwer Property 의 정의 (p.5), Proposition 4.2 (p.6)"
+    loc: "4절, Phragmen-Brouwer Property 의 정의와 원의 예, Proposition 4.1 과 그 증명 (p.5), Proposition 4.2 (p.6)"
     checked: original
-    note: "출처는 서로소인 두 닫힌집합 D, E 가운데 어느 것도 a 와 b 를 가르지 않으면 합집합도 가르지 않는 성질을 Phragmen-Brouwer Property 라 부르고, 구면 등이 이 성질을 갖는다는 것을 기본 준군으로 증명한다. 이 항목의 (1)에서 A ∩ B = ∅ 인 경우가 평면의 콤팩트 집합에 대한 그 성질이다. 출처가 드는 이 성질이 없는 공간의 예는 원이다."
+    note: "출처는 서로소인 두 닫힌집합 D, E 가운데 어느 것도 a 와 b 를 가르지 않으면 합집합도 가르지 않는 성질을 Phragmen-Brouwer Property 라 부르고, Proposition 4.1 의 증명에서 기본 준군을 써서 이 성질의 충분조건을 얻고, 구면 등이 이 성질을 갖는다는 것을 이끌어 낸다. 이 항목의 (1)에서 A ∩ B = ∅ 인 경우가 평면의 콤팩트 집합에 대한 그 성질이다. 출처가 드는 이 성질이 없는 공간의 예는 원이다. 반례 '원의 위쪽 반호와 아래쪽 반호'는 원을 평면 안에 놓고 두 점에서 만나는 두 호로 나눈 것이다. 출처의 예는 원 자체를 공간 X 로 보고 두 점을 뺀다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,13 @@ requires: [compact-space, separation-by-a-compact-plane-set, continuous-logarith
 proof: full
 sources:
   - ref: isabelle-hol-plane-topology
-    loc: "Borsuk_separation_theorem_gen, Further_Topology.thy:1649–1686; Borsuk_separation_theorem, Further_Topology.thy:1689–1694"
+    loc: "Borsuk_separation_theorem_gen, Further_Topology.thy:1649–1686; Borsuk_separation_theorem, Further_Topology.thy:1689–1694; Borsukian_separation_compact, Further_Topology.thy:4550–4554"
     checked: original
-    note: "출처 Borsuk_separation_theorem 은 차원이 2 이상인 유클리드 공간의 콤팩트 집합 S 에 대하여, 여집합이 연결인 것과 S 에서 단위구면으로 가는 모든 연속함수가 상수함수와 호모토픽인 것이 같다는 진술이다. 출처의 증명은 유계 성분의 점 a 에 대한 함수 (x − a)/|x − a| 가 상수함수와 호모토픽이 아니라는 것(Borsuk_map_essential_bounded_component)과, 여집합에 유계 성분이 없으면 구면값 함수가 전체로 넓혀진다는 것을 쓴다. 이 항목은 평면에서 호모토피 대신 연속 로그로 말한다. (4)의 (ii)와 (iii)은 출처의 진술 가운데 z − a 꼴의 함수에 관한 두 방향과, 모든 함수에 로그가 있으면 여집합이 연결이라는 방향이다. 여집합이 연결이면 0 을 값으로 갖지 않는 모든 연속함수가 연속 로그를 갖는다는 방향은 이 항목에서 다루지 않는다. (3)은 점이 여럿이고 지수가 있는 꼴이며, 지수가 1 이고 점이 하나인 경우가 출처의 Borsuk_map_essential_bounded_component 에 대응한다."
+    note: "출처 Borsuk_separation_theorem 은 차원이 2 이상인 유클리드 공간의 콤팩트 집합 S 에 대하여, 여집합이 연결인 것과 S 에서 단위구면으로 가는 모든 연속함수가 상수함수와 호모토픽인 것이 같다는 진술이다. 출처의 증명은 유계 성분의 점 a 에 대한 함수 (x − a)/|x − a| 가 상수함수와 호모토픽이 아니라는 것(Borsuk_map_essential_bounded_component)과, 여집합에 유계 성분이 없으면 구면값 함수가 전체로 넓혀진다는 것을 쓴다. 이 항목은 평면에서 호모토피 대신 연속 로그로 말한다. (4)의 (ii)와 (iii)은 출처의 진술 가운데 z − a 꼴의 함수에 관한 두 방향과, 모든 함수에 로그가 있으면 여집합이 연결이라는 방향이다. 여집합이 연결이면 0 을 값으로 갖지 않는 모든 연속함수가 연속 로그를 갖는다는 방향은 이 항목에서 다루지 않는다. (3)은 점이 여럿이고 지수가 있는 꼴이며, 지수가 1 이고 점이 하나인 경우가 출처의 Borsuk_map_essential_bounded_component 에 대응한다. Borsukian_separation_compact 는 ℂ 의 콤팩트 집합 S 에 대하여, S 위의 0 이 되지 않는 모든 연속함수가 상수함수와 호모토픽인 것(출처의 이름으로 Borsukian)과 여집합이 연결인 것이 같다는 진술이다. 이 항목의 (4)의 (iii)이 그 한 방향이다."
+  - ref: lebl-guide-complex-analysis
+    loc: "4.1절, Proposition 4.1.3 과 그 증명 (pp.95–96), Exercise 4.1.6, 4.1.8 (p.96)"
+    checked: original
+    note: "출처의 명제는 여집합의 성분마다 감는 수가 상수이고 유계가 아닌 성분에서 0 이라는 것이다. 이 항목의 (1)과 (2)는 경로 대신 콤팩트 집합 K 위의 로그로 말한 같은 발상의 진술이다. 예시 '원 위의 $(z - \\tfrac{1}{2})^{m}(z + 3)^{n}$'의 두 성분에서의 감는 수는 Exercise 4.1.6 이 묻는 원의 안과 밖의 감는 수이고, 중심이 같은 두 원을 쓰는 확인 질문의 집합은 Exercise 4.1.8 의 두 원과 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

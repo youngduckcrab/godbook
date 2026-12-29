@@ -11,13 +11,13 @@ requires: [set, function, finite-set, mathematical-induction, real-number-arithm
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "4.2절 Homology versions of Cauchy, Definition 4.2.1 (p.96), Theorem 4.2.2 와 Exercise 4.2.1 (p.97), Theorem 4.2.2 의 증명 (pp.97–98), Theorem 4.2.3, Definition 4.2.4, Corollary 4.2.5 와 Exercise 4.2.2–4.2.4 (p.98), Exercise 4.2.5–4.2.6 (p.99)"
+    loc: "4.2절 Homology versions of Cauchy, Definition 4.2.1 (p.96), Theorem 4.2.2 와 Exercise 4.2.1 (p.97), Theorem 4.2.2 의 증명 (pp.97–98), Theorem 4.2.3, Definition 4.2.4, Corollary 4.2.5 와 Exercise 4.2.2–4.2.4 (p.98), Exercise 4.2.5–4.2.6 (p.99); 3.2절, Theorem 3.2.13 (p.68); 4.1절, Exercise 4.1.8 (p.96)"
     checked: original
-    note: "(3)은 Theorem 4.2.2(코시 적분 공식의 호몰로지 꼴), (4)는 Theorem 4.2.3(코시 정리의 호몰로지 꼴), (5)는 Corollary 4.2.5 이다. 증명의 뼈대(함수 g, 두 식으로 정한 정함수, 리우빌 정리)는 출처의 것이고, 출처의 각주는 이 증명을 'due to John Dixon' 이라 하고 1971년의 것이라고 적는다. 출처는 조각마다 C¹ 인 닫힌 경로에 정수 계수를 붙인 형식적 합(cycle)과 homologous to zero 라는 이름을 쓰는데, 이 항목은 닫힌 경로열의 유한 열을 쓰고 가정을 감는 수의 말로 그대로 적는다. 정수 계수는 같은 경로열을 되풀이하거나 뒤집은 경로열을 쓰는 것으로 나타난다. 출처의 경로는 도함수가 0 이 되지 않는데 이 항목의 C¹ 경로에는 그 조건이 없다. 확인 질문 '두 점을 뺀 평면에서 감는 수가 2 와 −1 인 경로열의 적분은 얼마인가?'는 출처 Exercise 4.2.6(p.99)이 두 특이점을 가진 함수의 적분을 k₁A + k₂B 로 쓰게 하는 것과 같은 발상이다. 반례 '구멍을 도는 단위원과 1/z'의 적분은 출처가 감는 수를 정할 때 쓰는 기본 적분이다."
+    note: "(3)은 Theorem 4.2.2(코시 적분 공식의 호몰로지 꼴), (4)는 Theorem 4.2.3(코시 정리의 호몰로지 꼴), (5)는 Corollary 4.2.5 이다. 증명의 뼈대(함수 g, 두 식으로 정한 정함수, 리우빌 정리)는 출처의 것이고, 출처의 각주는 이 증명을 'due to John Dixon' 이라 하고 1971년의 것이라고 적는다. 출처는 조각마다 C¹ 인 닫힌 경로에 정수 계수를 붙인 형식적 합(cycle)과 homologous to zero 라는 이름을 쓰는데, 이 항목은 닫힌 경로열의 유한 열을 쓰고 가정을 감는 수의 말로 그대로 적는다. 정수 계수는 같은 경로열을 되풀이하거나 뒤집은 경로열을 쓰는 것으로 나타난다. 출처의 경로는 도함수가 0 이 되지 않는데 이 항목의 C¹ 경로에는 그 조건이 없다. 확인 질문 '두 점을 뺀 평면에서 감는 수가 2 와 −1 인 경로열의 적분은 얼마인가?'는 출처 Exercise 4.2.6(p.99)이 두 특이점을 가진 함수의 적분을 k₁A + k₂B 로 쓰게 하는 것과 같은 발상이다. 반례 '구멍을 도는 단위원과 1/z'의 적분은 출처가 감는 수를 정할 때 쓰는 기본 적분이다. Theorem 4.2.3 의 증명은 U 의 점 z 를 하나 잡고 ζ 에서의 값이 (ζ − z)f(ζ) 인 함수에 적분 공식을 쓰는 것이고, 이 항목의 (4)의 증명도 그렇다. 예시 '원환의 두 원'의 두 원은 Exercise 4.1.8 의 순환과 같은 꼴이고, 예시 '별 모양 열린집합'의 결론은 출처 Theorem 3.2.13(별 모양 열린집합의 코시 정리)과 같다. 출처는 Definition 4.2.1 뒤의 문단에서 단위원이 ℂ 에서는 homologous to zero 이지만 0 을 뺀 평면에서는 아니라고 적으며, 반례 '구멍을 도는 단위원과 1/z'가 그 경우이다."
   - ref: isabelle-hol-plane-topology
-    loc: "Cauchy_Integral_Formula.thy, 절 General, homology form of Cauchy's theorem (Cauchy_Integral_Formula.thy:2050–2052), theorem Cauchy_integral_formula_global (:2498–2505), theorem Cauchy_theorem_global (:2541–2559)"
+    loc: "Cauchy_Integral_Formula.thy, 절 General, homology form of Cauchy's theorem (Cauchy_Integral_Formula.thy:2050–2052), theorem Cauchy_integral_formula_global (:2498–2503), theorem Cauchy_theorem_global (:2541–2557)"
     checked: original
-    note: "(3)과 (4)를 닫힌 경로 하나에 대해 진술한다. 출처는 'Proof is based on Dixon\\'s, as presented in Lang\\'s \"Complex Analysis\" book (page 147).' 이라고 적는다. Cauchy_theorem_global 의 증명은 경로의 상이 콤팩트이고 U 는 열린집합이어서 둘이 같지 않으므로 상 밖의 점 z 를 잡고 (w − z)f(w) 에 적분 공식을 쓴다. 이 항목의 (4)의 증명도 같은 길이다."
+    note: "(3)과 (4)를 닫힌 경로 하나에 대해 진술한다. 출처는 'Proof is based on Dixon's, as presented in Lang's \"Complex Analysis\" book (page 147).' 이라고 적는다. Cauchy_theorem_global 의 증명은 경로의 상이 콤팩트이고 U 는 열린집합이어서 둘이 같지 않으므로 상 밖의 점 z 를 잡고 (w − z)f(w) 에 적분 공식을 쓴다. 이 항목의 (4)의 증명도 같은 길이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -14,13 +14,13 @@ sources:
     checked: original
     note: "출처 4절은 공간 X 의 부분집합 D 가 두 점 a 와 b 를 가른다(separates)는 것을 a 와 b 가 X 에서 D 를 뺀 공간의 서로 다른 성분에 드는 것으로 정한다. 이 항목의 (4)가 X = ℂ 이고 D 가 콤팩트인 경우이다. 출처의 표준 예(원에서 D = {+1}, E = {−1}, a = i, b = −i)는 평면이 아니라 원 안에서의 이야기이다. 출처 Theorem 5.2 의 증명은 성분 P 의 폐포에서 P 를 뺀 것이 곡선에 들어간다는 것을 국소 경로연결에서 얻는데, 이 항목의 (3)이 콤팩트 집합에 대한 같은 사실이다."
   - ref: isabelle-hol-plane-topology
-    loc: "no_bounded_connected_component_imp_winding_number_zero, Winding_Numbers.thy:1395–1400"
+    loc: "winding_number_constant, Winding_Numbers.thy:869–871; winding_number_zero_in_outside, Winding_Numbers.thy:909–911; no_bounded_connected_component_imp_winding_number_zero, Winding_Numbers.thy:1395–1398"
     checked: original
-    note: "출처의 보조정리는 감는 수가 집합의 바깥쪽(유계가 아닌 성분)에서 0 이라는 것을 쓴다. 이 항목의 (6)이 그 사실을 진술한다."
+    note: "winding_number_constant 는 닫힌 경로의 감는 수가 상과 만나지 않는 연결집합 위에서 상수라는 진술이고, winding_number_zero_in_outside 는 상의 바깥쪽(outside)의 점에서 감는 수가 0 이라는 진술이다. 이 항목의 (6)이 두 사실을 함께 적은 것이다. 셋째 보조정리는 상을 품는 집합 S 의 여집합에 유계인 성분이 없으면 S 밖의 모든 점에서 감는 수가 0 이라는 진술이고, 둘째 것에서 얻는다."
   - ref: lebl-guide-complex-analysis
-    loc: "4.1절, winding number 가 성분마다 상수이고 유계가 아닌 성분에서 0 이라는 증명 (p.96)"
+    loc: "4.1절, Proposition 4.1.3 과 그 증명 (pp.95–96), Exercise 4.1.8 (p.96)"
     checked: original
-    note: "출처는 감는 수를 경로 적분으로 정하고, 순환 Γ 의 감는 수가 ℂ 에서 Γ 를 뺀 것의 성분마다 상수이며 유계가 아닌 성분에서 0 이라는 것을 적분의 어림으로 증명한다. 이 항목의 (6)은 연속 경로의 감는 수에 대한 같은 진술이고, 감는 수의 성질의 (7)과 (8)에서 얻는다. 예시 '중심이 같은 두 원'의 집합은 출처 Exercise 4.1.8(p.96)의 반지름이 다른 두 원과 같은 꼴이다. 출처의 문제는 두 원으로 만든 순환의 감는 수를 세 영역에서 구하는 것이다."
+    note: "출처는 감는 수를 경로 적분으로 정하고, 순환 Γ 의 감는 수가 ℂ 에서 Γ 를 뺀 것의 성분마다 상수이며 유계가 아닌 성분에서 0 이라는 것을 적분의 어림으로 증명한다. 이 항목의 (6)은 연속 경로의 감는 수에 대한 같은 진술이고, 감는 수의 성질의 (7)과 (8)에서 얻는다. 예시 '중심이 같은 두 원'의 집합은 출처 Exercise 4.1.8(p.96)의 반지름이 다른 두 원과 같은 꼴이다. 출처의 문제는 두 원으로 만든 순환의 감는 수를 세 영역에서 구하는 것이다. 출처는 명제 뒤의 문장에서 Γ 가 콤팩트이므로 여집합의 유계가 아닌 성분이 하나뿐이라고 적으며, 이것이 이 항목의 (2)의 첫 문장이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

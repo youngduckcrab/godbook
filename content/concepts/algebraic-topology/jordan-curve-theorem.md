@@ -15,17 +15,29 @@ sources:
     checked: original
     note: "출처 Theorem 5.2 는 구면 S² 의 단순 닫힌 곡선 C 의 여집합의 성분이 정확히 둘이고 둘 다 C 를 경계로 갖는다는 진술이다. 성분이 셋 이상이면 S² 에서 두 점을 뺀 공간의 기본군이 원소 둘로 생성된 자유군을 품어 ℤ 와 동형이라는 것과 어긋난다는 것으로 성분의 개수를 센다. 이 항목은 평면의 진술이고, (1)의 개수는 유계 성분의 두 점에 대한 거듭제곱의 곱에 연속 로그가 있다는 것으로 센다. (2)의 증명은 출처의 뒷부분과 같은 길이다. 출처는 한 점의 근방에 드는 호 D 와 나머지 호 E 로 C 를 나누고, E 를 피해 두 성분을 잇는 경로가 D 를 만나는 시각을 잡는다."
   - ref: isabelle-hol-plane-topology
-    loc: "Jordan_curve, Jordan_Curve.thy:350–358; Jordan_inside_outside, Jordan_Curve.thy:524–538"
+    loc: "Jordan_curve, Jordan_Curve.thy:350–359; Jordan_inside_outside, Jordan_Curve.thy:524–539"
     checked: original
     note: "출처 Jordan_curve 는 단순 닫힌 경로 c 에 대하여 공집합이 아니고 열려 있고 연결인 inner, outer 가 있어 inner 는 유계이고 outer 는 유계가 아니며, 서로소이고, 합집합이 c 의 상의 여집합이며, 둘의 frontier 가 모두 c 의 상이라고 진술한다. 이 항목의 (1), (2)와 같다. Jordan_inside_outside 는 같은 것을 inside 와 outside 로 적는다."
   - ref: planetmath-plane-topology
-    loc: "54D05-JordanCurveTheorem.tex:64–76"
+    loc: "Jordan curve theorem, 54D05-JordanCurveTheorem.tex:60–76"
     checked: original
     note: "출처는 ℝ² 의 단순 닫힌 곡선의 여집합의 성분이 정확히 둘이라는 정리를 증명 없이 진술하고, 유계인 성분을 inside 로 정의할 수 있다고 적는다. 구면에서의 꼴과, 양 끝이 무한히 멀어지는 단사인 연속함수 ℝ → ℝ² 에 대한 꼴도 함께 진술한다. 이 항목은 평면의 단순 닫힌 곡선만 다룬다."
   - ref: lebl-guide-complex-analysis
-    loc: "4.7절, Theorem 4.7.3 (p.118)과 그 앞의 글"
+    loc: "4.7절, 첫 문단 (p.116), Theorem 4.7.3 과 그 앞의 글 (p.118), 그 증명 (p.119)"
     checked: original
-    note: "출처는 조각마다 연속미분가능한 단순 닫힌 경로에 대하여 성분이 정확히 둘이라는 것과 유계 성분에서 감는 수가 1 이거나 −1 이라는 것을 함께 진술하고, 유계인 성분을 interior, 유계가 아닌 성분을 exterior 라 부른다. 연속이기만 한 경로에서도 성립하지만 증명이 더 어렵다고 적는다. 이 항목은 연속인 경우를 다루고, 내부(Int)와 헷갈리지 않도록 '안쪽', '바깥쪽'이라 부른다."
+    note: "출처는 조각마다 연속미분가능한 단순 닫힌 경로에 대하여 성분이 정확히 둘이라는 것과 유계 성분에서 감는 수가 1 이거나 −1 이라는 것을 함께 진술하고, 유계인 성분을 interior, 유계가 아닌 성분을 exterior 라 부른다. 연속이기만 한 경로에서도 성립하지만 증명이 더 어렵다고 적는다. 이 항목은 연속인 경우를 다루고, 내부(Int)와 헷갈리지 않도록 '안쪽', '바깥쪽'이라 부른다. 출처의 증명은 경로가 국소적으로 그래프라는 것을 써서 곡선의 점마다 근방이 두 조각으로 나뉜다는 데서 성분의 개수와 경계를 함께 얻는다."
+  - ref: afp-poincare-bendixson
+    loc: "Jordan_curve_R2, Poincare_Bendixson.thy:285–295; Jordan_inside_outside_R2, Poincare_Bendixson.thy:352–367; jordan_points_inside_outside, Poincare_Bendixson.thy:386–392"
+    checked: original
+    note: "출처는 복소평면의 조르당 곡선 정리를 평면으로 옮겨 다시 진술하고, 곡선의 모든 점에서 아무 양수 e 에 대해서도 반지름 e 인 공 안에 안쪽의 점과 바깥쪽의 점이 있다고 진술한다. 앞의 둘이 이 항목의 (7), 뒤의 것이 (2)의 둘째 문장에 대응한다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "Appendix A Preliminaries, Jordan's theorem, A.12 Theorem, p.177, prelim.tex:253–258; 7 Supporting curves, B Supporting curves, p.65, supporting-curves.tex:48–50"
+    checked: original
+    note: "출처 A.12 는 평면의 단순 닫힌 곡선의 여집합의 연결 성분이 정확히 둘이라는 것을 증명 없이 진술한다. 뒤의 자리에서는 유계인 쪽에 든 점을 곡선의 inside 에 있다고, 유계가 아닌 쪽에 든 점을 outside 에 있다고 말한다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "7.3 The Poincaré–Bendixson theorem, 첫 문단, p.220"
+    checked: original
+    note: "출처는 조르당 곡선이 평면을 두 연결 영역으로 나눈다는 정리를 증명 없이 인용하고, 자신은 조각마다 매끄러운 곡선의 경우만 쓴다고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -17,7 +17,11 @@ sources:
   - ref: isabelle-hol-plane-topology
     loc: "Jordan_Brouwer_nonseparation, Further_Topology.thy:1814–1817; continuous_logarithm_on_contractible, Further_Topology.thy:3972–3982"
     checked: original
-    note: "출처 Jordan_Brouwer_nonseparation 은 차원이 2 이상인 유클리드 공간에서 구면과 위상동형인 집합의 진부분집합 T 의 여집합이 연결이라는 진술이다(출처의 진술에서 S 는 sphere a r 와 위상동형이고 T 는 S 의 진부분집합이다). 이 항목의 (2)는 평면의 콤팩트하고 축약가능한 집합에 대한 진술로 범위가 다르다."
+    note: "출처 Jordan_Brouwer_nonseparation 은 차원이 2 이상인 유클리드 공간에서 구면과 위상동형인 집합의 진부분집합 T 의 여집합이 연결이라는 진술이다(출처의 진술에서 S 는 sphere a r 와 위상동형이고 T 는 S 의 진부분집합이다). 이 항목의 (2)는 평면의 콤팩트하고 축약가능한 집합에 대한 진술로 범위가 다르다. continuous_logarithm_on_contractible 은 축약가능한 집합 위의 0 이 되지 않는 연속함수가 연속 로그를 갖는다는 진술이고, 이 항목의 (2)의 증명이 콤팩트한 경우에 쓰는 사실과 같다."
+  - ref: lebl-guide-complex-analysis
+    loc: "4.7절, Lemma 4.7.2 와 그 증명 (pp.117–118)"
+    checked: original
+    note: "출처는 단사인 조각마다 연속미분가능한 경로의 점 p 의 작은 근방 W 에서 경로를 빼면 성분이 정확히 둘이라고 진술한다. 이 항목의 (2)는 평면 전체에서는 단순 호가 아무것도 나누지 않는다는 것이고, 경로는 연속이기만 하면 된다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

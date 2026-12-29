@@ -11,7 +11,7 @@ requires: [compact-space, separation-by-a-compact-plane-set, arcs-do-not-separat
 proof: full
 sources:
   - ref: isabelle-hol-plane-topology
-    loc: "Janiszewski, Jordan_Curve.thy:115–119; Jordan_disconnected, Jordan_Curve.thy:516–521; split_inside_simple_closed_curve, Jordan_Curve.thy:563–576"
+    loc: "Janiszewski, Jordan_Curve.thy:115–119; Jordan_disconnected, Jordan_Curve.thy:516–521; split_inside_simple_closed_curve, Jordan_Curve.thy:558–575"
     checked: original
     note: "출처 Janiszewski 는 이 항목의 (2)의 증명에서 두 번 쓰는 야니셰프스키 정리이다. Jordan_disconnected 는 단순 닫힌 경로의 상의 여집합이 연결이 아니라는 진술이고, 이 항목의 (4)에서 K 가 단순 호 B 자신일 때 U − A 가 연결이 아니라는 것과 같다. split_inside_simple_closed_curve 는 단순 닫힌 곡선의 안쪽을 지나는 단순 호가 안쪽을 둘로 나눈다는 진술로, 이 항목의 (4)에서 K 가 단순 닫힌 곡선인 경우와 이어진다. 출처는 그 증명에서 넷째 성분이 없다는 부분을 'Kuratowski's Topology vol 2, para 61, II' 에서 가져왔다고 적는다. 이 항목의 (3)은 성분이 셋일 수 없다는 것을 두 로그의 차가 두 끝점에서 달라지는 정수로 증명한다."
   - ref: brown-jordan-curve-theorem

@@ -10,13 +10,17 @@ summary: 위상공간 X 에서 복소평면으로 가고 0 을 값으로 갖지 
 requires: [complex-plane-as-metric-space, subspace-topology, complex-field, modulus-of-complex-number, complex-exponential-function, continuous-map, continuous-path, circle-from-interval, winding-number, connected-space, contractible-space, simply-connected-space, locally-path-connected-space, continuity-of-complex-operations, subspace-and-continuity, addition-law-of-complex-exponential, unit-circle-parametrization, natural-logarithm, complex-exponential-is-onto, exponential-covering-of-circle, principal-logarithm, max-metric-and-product-topology, closed-interval-is-compact, product-of-compact-spaces, extreme-value-theorem-for-compact-spaces, continuous-on-compact-is-uniformly-continuous, archimedean-property, maps-into-a-product, lifting-criterion, compact-subsets-of-complex-plane, open-connected-sets-are-path-connected, properties-of-winding-number, universal-property-of-quotient-maps, continuous-image-of-compact]
 sources:
   - ref: isabelle-hol-plane-topology
-    loc: "inessential_eq_continuous_logarithm, Further_Topology.thy:3626–3648; continuous_logarithm_on_contractible, continuous_logarithm_on_simply_connected, continuous_logarithm_on_cball, Further_Topology.thy:3972–3998; Borsukian 의 정의, Further_Topology.thy:4291–4299"
+    loc: "inessential_eq_continuous_logarithm, Further_Topology.thy:3626–3648; continuous_logarithm_on_contractible, continuous_logarithm_on_simply_connected, continuous_logarithm_on_cball, Further_Topology.thy:3972–3996; Borsukian 의 정의, Further_Topology.thy:4291–4299; Borsukian_continuous_logarithm, Further_Topology.thy:4354–4359"
     checked: original
-    note: "출처 inessential_eq_continuous_logarithm 은 0 을 뺀 복소평면으로 가는 함수 f 가 상수함수와 호모토픽인 것과 f x = exp(g x) 인 연속함수 g 가 있는 것이 같다는 진술이고, continuous_logarithm_on_contractible 과 continuous_logarithm_on_simply_connected 는 축약가능한 집합과 단일연결이고 국소 경로연결인 집합 위에서 그런 g 가 있다는 진술이다. 출처의 증명은 지수함수가 0 을 뺀 평면의 피복이라는 정리(covering_space_exp_punctured_plane)와 피복의 들어올림을 쓴다. 이 항목의 (6)의 (i)과 (ii)가 그 두 진술에 대응한다. (i)은 콤팩트 거리공간으로 좁혀 (4)와 (5)로 증명했고, (ii)는 원의 피복 사상 e 의 들어올림으로 증명했다. 출처는 모든 연속함수가 이렇게 되는 집합을 Borsukian 이라 부르고, 표준 이름이 없다고 적는다."
+    note: "출처 inessential_eq_continuous_logarithm 은 0 을 뺀 복소평면으로 가는 함수 f 가 상수함수와 호모토픽인 것과 f x = exp(g x) 인 연속함수 g 가 있는 것이 같다는 진술이고, continuous_logarithm_on_contractible 과 continuous_logarithm_on_simply_connected 는 축약가능한 집합과 단일연결이고 국소 경로연결인 집합 위에서 그런 g 가 있다는 진술이다. 출처의 증명은 지수함수가 0 을 뺀 평면의 피복이라는 정리(covering_space_exp_punctured_plane)와 피복의 들어올림을 쓴다. 이 항목의 (6)의 (i)과 (ii)가 그 두 진술에 대응한다. (i)은 콤팩트 거리공간으로 좁혀 (4)와 (5)로 증명했고, (ii)는 원의 피복 사상 e 의 들어올림으로 증명했다. 출처는 모든 연속함수가 이렇게 되는 집합을 Borsukian 이라 부르고, 표준 이름이 없다고 적는다. 정의는 호모토피로 하고, 그것이 연속 로그가 있다는 말과 같다는 것은 Borsukian_continuous_logarithm 이 진술한다."
   - ref: lebl-guide-complex-analysis
-    loc: "4.1절, winding number 가 p 에 대해 연속이고 정수값이라 성분마다 상수라는 증명 (p.96), Exercise 4.1.9 (p.96)"
+    loc: "4.1절, Proposition 4.1.2 의 증명 (pp.94–95), Exercise 4.1.9 (p.96); 4.3절, Corollary 4.3.4 (p.100); 4.5절, Lemma 4.5.3 과 그 증명 (p.110)"
     checked: original
-    note: "출처 Exercise 4.1.9 의 힌트(Use the principal branch)는 주 로그로 감는 수를 세는 것이다. 이 항목의 (4)도 주 로그를 쓴다."
+    note: "출처 Exercise 4.1.9 의 힌트(Use the principal branch)는 주 로그로 감는 수를 세는 것이다. 이 항목의 (4)도 주 로그를 쓴다. Proposition 4.1.2 와 Lemma 4.5.3 의 증명은 경로의 상을 p 를 품지 않는 원판 유한 개로 덮고 log(z − p) 의 가지를 끝점마다 맞춰 가며 고르는 것이다. Lemma 4.5.3 이 만드는 연속인 편각은 [0, 1] 위의 연속 로그의 허수부와 같은 것이고, 이 항목의 (6)에서 X = [0, 1] 인 경우와 이어진다. Corollary 4.3.4 는 단일연결 영역에서 0 이 되지 않는 정칙함수가 정칙인 로그를 갖는다는 진술이고, 이 항목의 (6)의 (ii)는 정칙 대신 연속만 가정한다."
+  - ref: isabelle-hol-complex-analysis
+    loc: "winding_number_as_continuous_log, Riemann_Mapping.thy:1413–1417; winding_number_homotopic_loops_null_eq, Riemann_Mapping.thy:1522–1524"
+    checked: original
+    note: "앞의 것은 상이 ζ 를 지나지 않는 경로 p 에 대하여 p(t) = ζ + exp(q(t)) 이고 q 의 끝값과 처음 값의 차가 2πi 곱하기 p 의 감는 수인 경로 q 가 있다는 진술이고, 뒤의 것은 감는 수가 0 인 것이 ζ 를 뺀 평면에서 상수인 닫힌 경로와 호모토픽인 것과 같다는 진술이다. 이 항목의 (7)의 (iii)은 원 위의 함수에 대해 감는 수가 0 인 것과 연속 로그가 있는 것이 같다고 말하며, 증명에서 [0, 1] 위의 로그의 두 끝값을 비교하는 것은 앞의 진술과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

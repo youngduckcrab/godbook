@@ -11,7 +11,7 @@ requires: [simple-closed-curve, arcs-do-not-separate-the-plane, jordan-curve-the
 proof: full
 sources:
   - ref: isabelle-hol-plane-topology
-    loc: "Triple-curve or \"theta-curve\" theorem, split_inside_simple_closed_curve, Jordan_Curve.thy:558–576, 증명 577–790"
+    loc: "Triple-curve or \"theta-curve\" theorem, split_inside_simple_closed_curve, Jordan_Curve.thy:558–575, 증명 576–790"
     checked: original
     note: "출처는 두 점 a, b 를 잇고 a, b 에서만 서로 만나는 세 단순한 경로 c1, c2, c 에 대하여, c 가 c1 과 c2 가 이루는 곡선의 안쪽을 만나면 c1 과 c, c2 와 c 가 이루는 두 곡선의 안쪽이 서로소이고 그 둘과 양 끝을 뺀 c 의 합집합이 처음 곡선의 안쪽이라는 진술이다. 이 항목의 (2)와 같은 내용이고, 이 항목은 양 끝을 뺀 C 가 모두 안쪽에 든다고 가정한다. 출처의 증명은 야니셰프스키 정리로 넷째 성분이 없음을 보이며 그 부분을 'Kuratowski's Topology vol 2, para 61, II' 에서 가져왔다고 적는다. 이 항목은 호를 더할 때의 성분의 개수로 증명한다."
 status: reviewed

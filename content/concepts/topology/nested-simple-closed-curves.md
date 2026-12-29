@@ -18,6 +18,10 @@ sources:
     loc: "subset_simply_connected_imp_inside_subset, Riemann_Mapping.thy:1187–1191"
     checked: original
     note: "출처는 단일연결인 열린집합 A 의 부분집합 B 에 대하여 inside B 가 A 에 포함된다는 진술이다. A 가 단순 닫힌 곡선의 안쪽이고 B 가 그 안에 든 단순 닫힌 곡선이면 이 항목의 (1)의 특별한 경우가 된다. 이 항목의 (1)은 두 곡선이 만나는 경우도 허락하고 단일연결을 쓰지 않는다."
+  - ref: lebl-guide-complex-analysis
+    loc: "4.7절, Proposition 4.7.4 의 증명 (p.120)"
+    checked: original
+    note: "출처는 경계가 서로 만나지 않는 단순 닫힌 경로 유한 개로 이루어진 유계인 영역에서, 경로 하나의 안쪽에 나머지 경로가 모두 들고 나머지 경로의 바깥쪽에 영역이 든다는 것을 연결성으로 이끌어 낸다. 이 항목의 (2)의 (i)에 해당하는 위치이다. 출처의 경로는 조각마다 연속미분가능하고, 이 항목은 연속이기만 한 두 곡선을 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

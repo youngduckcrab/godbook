@@ -11,9 +11,13 @@ requires: [simple-closed-curve, jordan-curve-theorem, winding-number-of-a-simple
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "4.7절, Theorem 4.7.3 뒤의 정의 (p.118)"
+    loc: "4.7절, Theorem 4.7.3 뒤의 정의 (p.118); 4.1절, Exercise 4.1.6 (p.96)"
     checked: original
-    note: "출처는 단순 닫힌 경로의 여집합의 유계인 성분을 interior, 유계가 아닌 성분을 exterior 라 부른다. 이 항목은 원, 직사각형, 삼각형, 오각형에서 그 두 성분이 무엇인지를 직접 구한다. (1)의 진술과 증명은 이 사이트가 썼다."
+    note: "출처는 단순 닫힌 경로의 여집합의 유계인 성분을 interior, 유계가 아닌 성분을 exterior 라 부른다. 이 항목은 원, 직사각형, 삼각형, 오각형에서 그 두 성분이 무엇인지를 직접 구한다. Exercise 4.1.6 은 원의 안쪽 점에서 원의 감는 수가 1 이고 바깥쪽 점에서 0 임을 보이는 문제이고, 이 항목의 (2)의 (i)과 이어진다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "2 Length, E Convex curves, p.20, length-new.tex:277–278"
+    checked: original
+    note: "출처는 볼록한 영역을 둘러싸는 단순한 평면 곡선을 convex curve 라 부른다. 이 항목의 (1)의 마지막 문장은 콤팩트하고 내부가 공집합이 아닌 볼록집합에서 출발해 그 경계가 단순 닫힌 곡선임을 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

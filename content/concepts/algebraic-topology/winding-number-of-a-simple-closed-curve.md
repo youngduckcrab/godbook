@@ -11,13 +11,13 @@ requires: [winding-number, continuous-path, simple-closed-curve, jordan-curve-th
 proof: full
 sources:
   - ref: isabelle-hol-plane-topology
-    loc: "simple_closed_path_winding_number_inside, Winding_Numbers.thy:2153–2156; simple_closed_path_winding_number_cases, Winding_Numbers.thy:2199–2201; simple_closed_path_wn1–wn3, Winding_Numbers.thy:1594–1601, 1748–1755, 1970–1973; winding_number_zero_in_outside, Winding_Numbers.thy:909"
+    loc: "simple_closed_path_winding_number_inside, Winding_Numbers.thy:2153–2156; simple_closed_path_winding_number_cases, Winding_Numbers.thy:2199–2201; simple_closed_path_wn1–wn3, Winding_Numbers.thy:1594–1601, 1748–1755, 1970–1973; winding_number_zero_in_outside, Winding_Numbers.thy:909–911"
     checked: original
     note: "출처 simple_closed_path_winding_number_inside 는 단순 경로의 inside 의 모든 점에서 감는 수가 1 이거나 모든 점에서 −1 이라고 진술하고, simple_closed_path_winding_number_cases 는 상 밖의 모든 점에서 감는 수가 −1, 0, 1 가운데 하나라고 진술한다. 이 항목의 (1)과 같다. 출처의 증명은 곡선의 일부를 선분으로 바꾼 단순 닫힌 경로에서 먼저 보이고(wn1, wn2) 일반 경우로 옮긴다(wn3). 이 항목은 선분을 쓰지 않고 (3)과 두 단순 호의 여집합 위의 연속 로그를 쓴다."
   - ref: lebl-guide-complex-analysis
-    loc: "4.7절, Theorem 4.7.3 과 그 증명 (pp.118–119)"
+    loc: "4.7절, Theorem 4.7.3 과 그 증명 (pp.118–119), Proposition 4.7.4 뒤의 문단 (p.120); 4.1절, Exercise 4.1.6, 4.1.7 (p.96)"
     checked: original
-    note: "출처는 조각마다 연속미분가능한 단순 닫힌 경로에 대하여 유계 성분의 점에서 감는 수가 1 이거나 −1 이라고 진술한다. 증명은 곡선을 한 번만 만나는 반직선과 로그의 가지를 쓴다. 이 항목은 연속이기만 한 경우를 다룬다."
+    note: "출처는 조각마다 연속미분가능한 단순 닫힌 경로에 대하여 유계 성분의 점에서 감는 수가 1 이거나 −1 이라고 진술한다. 증명은 곡선을 한 번만 만나는 반직선과 로그의 가지를 쓴다. 이 항목은 연속이기만 한 경우를 다룬다. Proposition 4.7.4 뒤의 문단은 안쪽의 점에서 감는 수가 1 인 경계의 방향을 positively oriented 라 부르며, 이 항목의 (2)와 같은 정의이다. 예시 '원을 두 방향으로 도는 매개화'의 감는 수는 Exercise 4.1.6 과, 4.1.7 의 n = 1, −1 인 경우와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -14,13 +14,21 @@ sources:
     checked: original
     note: "출처는 호를 단위구간 I 와 위상동형인 부분공간으로 정한다. 단순 닫힌 곡선 C 를 두 점 a, b 에서만 만나는 두 호 A, B 의 합집합으로 쓰는 것과(5.1 의 증명), 한 점 x 의 근방 N 에 대하여 D ⊆ N ∩ C 이고 두 점에서만 만나는 두 호 D, E 로 C 를 나누는 것을(5.2 의 증명) 증명 없이 쓴다. 이 항목의 (2)와 (4)가 그런 나누기를 증명한다."
   - ref: isabelle-hol-plane-topology
-    loc: "exists_double_arc, Jordan_Curve.thy:165–171"
+    loc: "exists_double_arc, Jordan_Curve.thy:165–171; exists_double_arc_explicit, Jordan_Curve.thy:216–225; winding_number_reversepath, Winding_Numbers.thy:197–199"
     checked: original
-    note: "출처는 단순 닫힌 경로 g 의 상의 서로 다른 두 점 a, b 에 대하여, a 에서 b 로 가는 호와 b 에서 a 로 가는 호가 있어 상의 교집합이 {a, b} 이고 합집합이 g 의 상이라고 진술한다. 이 항목의 (2)의 (i)의 앞부분과 같다. 출처의 단순 닫힌 경로는 [0, 1] 위의 연속함수로, 이 항목의 매개화와 같은 꼴이다."
+    note: "출처는 단순 닫힌 경로 g 의 상의 서로 다른 두 점 a, b 에 대하여, a 에서 b 로 가는 호와 b 에서 a 로 가는 호가 있어 상의 교집합이 {a, b} 이고 합집합이 g 의 상이라고 진술한다. 이 항목의 (2)의 (i)의 앞부분과 같다. 출처의 단순 닫힌 경로는 [0, 1] 위의 연속함수로, 이 항목의 매개화와 같은 꼴이다. exists_double_arc_explicit 은 두 호를 매개화의 정의역의 두 부분의 상으로 적은 꼴이다. winding_number_reversepath 는 거꾸로 간 경로의 감는 수가 부호만 바뀐다는 진술로, 이 항목의 (3)의 (ii)와 같다."
   - ref: planetmath-plane-topology
-    loc: "54D05-JordanCurveTheorem.tex:64–76"
+    loc: "Jordan curve theorem, 54D05-JordanCurveTheorem.tex:60–76"
     checked: original
     note: "출처는 조르당 곡선 정리의 진술에서 simple closed curve 라는 말을, 그 앞의 글에서 Jordan curve 라는 말을 쓴다."
+  - ref: lebl-guide-complex-analysis
+    loc: "4.7절, Lemma 4.7.2 앞의 정의 (p.117); 4.1.2 소절 Winding numbers, Definition 4.1.1 뒤 문단 (p.94), Exercise 4.1.7 (p.96)"
+    checked: original
+    note: "출처는 γ(a) = γ(b) 이고 (a, b] 에서 단사인 경로를 simple closed 라 부른다. 이 항목의 매개화는 [0, 1) 에서 단사라고 하며, 두 끝값이 같으므로 같은 조건이다. 반례 '원을 두 바퀴 도는 연속 경로'는 출처가 감는 수 2 의 예로 드는 e^{2it} 와 같고, Exercise 4.1.7 은 원을 n 번 도는 경로의 감는 수를 묻는다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "7.3 The Poincaré–Bendixson theorem, 첫 문단, p.220"
+    checked: original
+    note: "출처는 원의 위상동형인 상을 Jordan curve 라 부른다. 이 항목의 (1)의 (i)에 의해 단사인 연속함수의 상이라는 정의와 같은 뜻이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
