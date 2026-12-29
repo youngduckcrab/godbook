@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, linear-algebra, combinatorics-and-graphs, group-actions-and-sylow, analysis-intro, riemann-integral, differential-geometry-of-curves, topology-intro, topology-2, metric-spaces-and-completeness, multivariable-analysis, complex-numbers, complex-analysis, homotopy-and-fundamental-group, free-groups-and-covering-spaces, game-theory-intro]
 status: in-progress
 planned_units:
-  - 조르당 곡선 정리
   - 곡선의 안쪽
   - 경계까지 넓히기
   - 그린 정리, 유수 정리, 방향
