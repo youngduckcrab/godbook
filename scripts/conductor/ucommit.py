@@ -1,12 +1,12 @@
 # usage: ucommit.py <course> "<msg>" NN NN...  : 단원 파일의 항목(모두 reviewed)과 새 출처, index.md 를 커밋·푸시
-import sys,re,subprocess as sp,glob,os
+import sys,re,subprocess as sp,glob,os,yaml
 S=__import__('os').environ['S']
 def sh(c,**k): return sp.run(c,shell=True,capture_output=True,text=True,**k)
 c,msg,units=sys.argv[1],sys.argv[2],sys.argv[3:]
 fs=[f'content/courses/{c}/index.md']
 for u in units:
     f=glob.glob(f'content/courses/{c}/{u}-*.md')[0]; fs.append(f)
-    h=open(f).read().split('\n---\n')[0]; ids=re.findall(r'^\s+- ([a-z0-9-]+)$',h,re.M)
+    ids=yaml.safe_load(open(f).read()[4:].split('\n---\n')[0])['concepts']
     for i in ids:
         g=glob.glob(f'content/concepts/*/{i}.md'); assert len(g)==1,(i,g)
         t=open(g[0]).read()
