@@ -18,6 +18,18 @@ sources:
     loc: "4.1절, Assumption 4.1 (p.25); 4.2절, Theorem 4.1 (p.26), Lemma 4.1 (p.26), Theorem 4.2 (p.27); 4.3절, Theorem 4.3 (p.28); 4.5절, 연습문제 4.2 (p.31)"
     checked: original
     note: "Assumption 4.1 은 설계행렬의 열이 일차독립이고 오차의 평균이 0, 공분산행렬이 단위행렬의 상수배라고 둔다. Theorem 4.1, 4.2, 4.3 이 최소제곱추정량의 평균과 공분산행렬, 적합값과 잔차의 평균과 공분산행렬, 분산의 불편추정량이다. 연습문제 4.2 는 단순회귀의 기울기의 분산을 묻는다."
+  - ref: guney-theory-of-statistics
+    loc: "17.1절 Definition 17.2, 17.3 (p.139); 17.9절 Exercise 17.1, 17.2 (p.148, 풀이 p.232)"
+    checked: original
+    note: "Definition 17.2 와 17.3 이 최소제곱추정량, 잔차, 사영행렬이다. Remark 17.8 은 열이 1 하나뿐인 경우가 표본평균과 표본분산이라고 적고, (7)의 (i)이 이것이다. Exercise 17.1 은 단순회귀의 두 추정량의 공분산을 구하고 언제 상관없는지를 묻는다. (7)의 (ii)와 확인 질문 '단순회귀에서 t 의 평균을 빼고 다시 맞추면 무엇이 달라지나요?'가 이것이다. Exercise 17.2 는 사영행렬의 대각합과 잔차의 분산을 다루고, (3), (5)와 같은 식을 쓴다."
+  - ref: ding-linear-model-and-extensions
+    loc: "4.2절 (p.28); 4.5절, 연습문제 4.3 (p.31), 4.4 (p.31–32)"
+    checked: original
+    note: "p.28 의 첫머리는 관측과 오차가 서로 상관없어도 적합값끼리, 잔차끼리는 상관있다고 적고 그 공분산을 준다. 확인 질문 '오차가 서로 상관없으면 잔차도 서로 상관없나요?'가 이와 같은 내용이다. 연습문제 4.3 은 평균만 있는 모형을, 연습문제 4.4 는 잔차의 이차식으로 된 분산의 다른 불편추정량을 다룬다."
+  - ref: statproofbook
+    loc: "P/mlr-ols (Ordinary least squares for multiple linear regression); P/slr-ols (Ordinary least squares for simple linear regression); P/slr-olsdist (Distribution of parameter estimates for simple linear regression); P/slr-meancent (Effects of mean-centering on parameter estimates for simple linear regression); P/slr-olscorr (Parameter estimates for simple linear regression are uncorrelated after mean-centering)"
+    checked: original
+    note: "P/mlr-ols 는 잔차가 설계행렬의 열과 직교한다는 것에서 최소제곱추정량의 식을 얻고, (2)와 같은 방법이다. P/slr-ols 와 P/slr-olsdist 는 (7)의 (ii)의 추정량과 공분산행렬이며, 오차에 정규분포를 가정한다. P/slr-meancent 와 P/slr-olscorr 는 확인 질문 '단순회귀에서 t 의 평균을 빼고 다시 맞추면 무엇이 달라지나요?'의 답인 두 사실, 곧 기울기의 추정량은 그대로이고 두 추정량이 상관없게 된다는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

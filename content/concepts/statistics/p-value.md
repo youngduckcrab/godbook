@@ -13,11 +13,23 @@ sources:
   - ref: guney-theory-of-statistics
     loc: "13.1절 Definition 13.6 (p.106), 13.2절 Theorem 13.10 (p.107)"
     checked: original
-    note: "Definition 13.6 은 겹친 기각역의 족에서 관측값을 기각하는 가장 작은 유의수준으로 p값을 정하고, 통계량이 클 때 기각하는 검정에서는 꼬리 확률의 상한이라고 적는다. 이 항목은 뒤의 것을 정의로 삼고 앞의 것을 (3)과 (4)에 둔다. Theorem 13.10 이 (2)와 (5)에 대응하고, 출처는 연속인 경우를 누적분포함수로 보인다. 이 항목은 (2)를 값의 순서로 증명한다."
+    note: "Definition 13.6 은 겹친 기각역의 족에서 관측값을 기각하는 가장 작은 유의수준으로 p값을 정하고, 통계량이 클 때 기각하는 검정에서는 꼬리 확률의 상한이라고 적는다. 이 항목은 뒤의 것을 정의로 삼고 앞의 것을 (3)과 (4)에 둔다. Theorem 13.10 이 (2)와 (5)에 대응하고, 출처는 연속인 경우를 누적분포함수로 보이고, 이산인 경우의 부등식은 진술에만 적는다. 이 항목은 (2)를 값의 순서로 증명한다."
   - ref: guney-theory-of-statistics
     loc: "14.7절 Exercise 14.4 (p.121), 13.6절 Remark 13.24 (p.114)"
     checked: original
     note: "Exercise 14.4 는 단조 우도비를 가질 때 복합 귀무가설의 상한이 끝점에서 나온다는 것을 묻고, 이 항목의 (7)이 이것이다. Remark 13.24 는 p값이 귀무가설이 맞을 확률이 아니라고 적고, 확인 질문 'p값이 1/50 이면 귀무가설이 맞을 확률이 1/50 인가요?'가 이와 같은 내용이다."
+  - ref: guney-theory-of-statistics
+    loc: "13.5.3절과 Figure 13.3 (p.112); 14.5절 Remark 14.13 (p.120)"
+    checked: original
+    note: "13.5.3절은 귀무가설 아래 p값이 고르게 퍼지는 것을 모의실험으로 보이며, (5)의 (ii)의 경우이다. Remark 14.13 은 자료를 본 뒤 방향을 고르면 제1종 오류의 확률이 유의수준의 두 배로 커진다고 적고, 반례 '자료를 보고 유리한 방향을 고르면 유의수준이 지켜지지 않을 수 있다'가 이와 같은 내용이다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "8강 2.1절 p-value (p.4–6)"
+    checked: original
+    note: "p값을 기각하는 가장 작은 유의수준으로 정하고, 이것이 (3)과 (4)에 해당한다. Remark 3 은 겹친 기각역에서 얻은 p값이 u 이하일 확률이 u 이하라고 적는다. (5)와 이어진다. Example 1 의 이어지는 부분은 정규평균의 한쪽 검정의 p값을 셈한다. p.5 의 목록의 2 는 p값이 귀무가설이 맞을 확률이 아니라고 적고, 확인 질문 'p값이 1/50 이면 귀무가설이 맞을 확률이 1/50 인가요?'가 이와 같은 내용이다."
+  - ref: statproofbook
+    loc: "D/pval (p-value); P/pval-h0 (The p-value follows a uniform distribution under the null hypothesis); P/ugkv-ztest1 (One-sample z-test for independent observations); P/ug-ttest1 (One-sample t-test for independent observations)"
+    checked: original
+    note: "D/pval 은 관측값만큼 또는 그보다 극단인 값이 나올 확률로 p값을 정한다. P/pval-h0 은 누적분포함수의 역함수를 써서 귀무가설 아래 p값의 분포가 균등분포임을 보이고, (5)의 (ii)가 이것이다. 예 '양쪽 z검정과 t검정의 p값'은 P/ugkv-ztest1 과 P/ug-ttest1 의 두 통계량을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

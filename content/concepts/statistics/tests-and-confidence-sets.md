@@ -13,11 +13,23 @@ sources:
   - ref: guney-theory-of-statistics
     loc: "16.1절 Definition 16.1, Remark 16.2 (p.131), 16.3절 Theorem 16.7, Remark 16.8 (p.133)"
     checked: original
-    note: "Definition 16.1 은 모수의 신뢰집합과 신뢰계수를 정하고, 이 항목은 모수로 정해지는 양 u(θ) 의 신뢰집합을 정한다. u(θ) = θ 이면 Theorem 16.7 이 이 항목의 (2)와 (3)이다. Remark 16.8 은 균일최강력검정을 뒤집으면 거짓 값을 포함할 확률이 가장 작은 신뢰한계를 얻는다고 적고, 이 항목은 이것을 (4)로 진술하고 증명한다. Remark 16.2 는 신뢰수준이 방법에 관한 확률이라고 풀이하고, 반례 '신뢰수준은 관측한 뒤 그 집합에 참값이 들 확률이 아니다'가 이와 같은 발상이다."
+    note: "Definition 16.1 은 모수의 신뢰집합과 신뢰계수를 정하고, 이 항목은 모수로 정해지는 양 u(θ) 의 신뢰집합을 정한다. u(θ) = θ 이면 Theorem 16.7 의 1 이 이 항목의 (3), 2 가 (2)이다. Remark 16.8 은 균일최강력검정을 뒤집으면 거짓 값을 포함할 확률이 가장 작은 신뢰한계를 얻는다고 적고, 이 항목은 이것을 (4)로 진술하고 증명한다. Remark 16.2 는 신뢰수준이 방법에 관한 확률이라고 풀이하고, 반례 '신뢰수준은 관측한 뒤 그 집합에 참값이 들 확률이 아니다'가 이와 같은 발상이다."
   - ref: guney-theory-of-statistics
     loc: "16.3절 Figure 16.2 (p.133), 16.4절 Example 16.14 (p.134–135)"
     checked: original
     note: "예 '분산을 아는 정규표본의 평균'은 Figure 16.2 와 같은 대상을 다룬다. 예 '동전 두 번으로 만든 신뢰하한'은 이항분포의 검정을 뒤집어 구간을 얻는 Example 16.14 의 정확한 구간과 같은 발상이다."
+  - ref: guney-theory-of-statistics
+    loc: "15.5절 Remark 15.13 (p.129); 16.6절 Remark 16.16 (p.137)"
+    checked: original
+    note: "Remark 16.16 은 이산분포에서 임의화하지 않으면 포함할 확률을 신뢰수준과 꼭 같게 할 수 없고, 정확한 구간은 넓게 잡힌다고 적는다. 예 '동전 두 번으로 만든 신뢰하한'과 반례 '임의화한 검정은 기각되지 않은 값의 집합으로 옮겨지지 않는다'가 이와 이어진다. Remark 15.13 은 우도비 검정을 비롯한 세 검정을 뒤집어 신뢰집합을 얻는다고 적는다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "11강 Definition 1 (p.1), 1절 Test inversion (p.2), Example 1 (p.2), Example 2 (p.3), 2절 Pratt's theorem (p.3–4)"
+    checked: original
+    note: "Definition 1 은 모수의 함수 g(θ) 의 신뢰집합과 신뢰계수, 신뢰수준을 정한다. 이 항목의 u(θ) 가 이것이다. 1절은 검정에서 신뢰집합을, 신뢰집합에서 검정을 얻는 두 방향을 적고, 이것이 (3)과 (2)이다. Example 1 은 분산을 아는 정규표본에서 양쪽과 한쪽의 구간을 구하고, 예 '분산을 아는 정규표본의 평균'이 같은 대상이다. 2절은 신뢰집합의 길이의 기댓값을 거짓 값을 포함할 확률의 적분으로 적는다. (4)는 거짓 값을 포함할 확률을 다룬다."
+  - ref: statproofbook
+    loc: "D/ci (Confidence interval); P/bin-ci (Exact confidence interval for the success probability of binomial observations)"
+    checked: original
+    note: "P/bin-ci 는 이항분포의 꼬리 확률로 성공 확률의 정확한 신뢰구간을 만들고, 포함할 확률이 신뢰수준 이상임을 증명한다. 예 '동전 두 번으로 만든 신뢰하한'이 아래 끝을 같은 방법으로 정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

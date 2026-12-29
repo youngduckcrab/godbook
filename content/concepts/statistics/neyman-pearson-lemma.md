@@ -13,15 +13,23 @@ sources:
   - ref: guney-theory-of-statistics
     loc: "13.2절 The Neyman–Pearson Lemma, Theorem 13.7, Corollary 13.8, 13.9 (p.107)"
     checked: original
-    note: "Theorem 13.7 의 (1), (2), (3)이 이 항목의 (2), (3), (4)에 대응하고, Corollary 13.8 과 13.9 가 (5)와 (6)에 대응한다. 출처의 (2)는 유의수준이 0 과 1 사이일 때이고, 이 항목은 0 과 1 도 다룬다. 이 항목의 연속형은 사건을 지시함수가 상자마다 적분가능한 집합으로 좁혔으므로 우도비를 견주는 집합들이 사건이라는 가정을 (3)의 (ii)에 두었다. (3)의 'a.e.'는 상자마다 영집합이라는 말로 바꾸었다."
+    note: "Theorem 13.7 의 (1), (2), (3)이 이 항목의 (2), (3), (4)에 대응하고, Corollary 13.8 과 13.9 가 (5)와 (6)에 대응한다. 출처의 (2)는 유의수준이 0 과 1 사이일 때이고, 이 항목은 0 과 1 도 다룬다. 이 항목의 연속형은 사건을 지시함수가 상자마다 적분가능한 집합으로 좁혔으므로 우도비를 견주는 집합들이 사건이라는 가정을 (3)의 (ii)에 두었다. 출처의 (3)에 있는 'a.e.'는 상자마다 영집합이라는 말로 바꾸었다."
   - ref: guney-theory-of-statistics
-    loc: "13.4절 Example 13.19 (p.109–110), 13.8절 Exercise 13.1, 13.2 (p.114)"
+    loc: "13.4절 Example 13.19 (p.109–110), 13.8절 Exercise 13.1, 13.2 (p.114, 풀이 p.229)"
     checked: original
     note: "Example 13.19 는 포아송 표본에서, Exercise 13.2 는 스무 번의 베르누이 시행에서 경계의 값에 임의화를 써서 크기를 맞춘다. 예 '동전 열 번으로 두 확률 가운데 하나 고르기'가 이와 같은 발상이다. Exercise 13.1 은 두 균등분포에서 최강력검정이 하나가 아님을 묻고, 반례 '경계에서는 최강력검정이 하나로 정해지지 않을 수 있다'가 이와 같은 발상이다."
   - ref: kolesar-eco517-lecture-notes
     loc: "9강 1절, Lemma 1 과 그 증명 (p.1–2), Remark 1 (p.2)"
     checked: original
     note: "Lemma 1 의 증명은 (τ − τ′)(p₁ − k p₀) 가 0 이상이라는 것에서 출발한다. Remark 1 은 최강력검정이 경계 밖에서 같다는 것과, 크기가 유의수준보다 작을 수 있는 예외를 적는다. 분모가 0 인 점에서 우도비를 ∞ 로 두는 약속도 p.2 에 있다."
+  - ref: guney-theory-of-statistics
+    loc: "13.5.2절 (p.111–112)"
+    checked: original
+    note: "Example 13.19 의 임의화한 포아송 검정의 크기와 검정력을 수로 셈하고 모의실험으로 확인한다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "9강 1절, Example 1 (p.2), Example 2, 3 (p.3)"
+    checked: original
+    note: "Example 1 은 정규평균의 두 단순가설에서, Example 2 는 구간 (0, 1) 위의 두 밀도에서 최강력검정을 구한다. Example 3 은 베르누이 표본에서 성공의 수가 클 때 기각하고 크기를 맞추려고 임의화한다. 예 '동전 열 번으로 두 확률 가운데 하나 고르기'가 같은 상황이다. 확인 질문 '유의수준 α 인 최강력검정의 크기가 α 보다 작을 수 있나요?'는 Remark 1 의 문턱이 0 인 예외와 같은 경우를 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

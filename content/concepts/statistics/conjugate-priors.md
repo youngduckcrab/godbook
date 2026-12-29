@@ -18,6 +18,22 @@ sources:
     loc: "P/bin-post (Posterior distribution for binomial observations); P/poiss-post (Posterior distribution for Poisson-distributed data); P/ugkv-post (Posterior distribution for the univariate Gaussian with known variance)"
     checked: original
     note: "세 켤레 관계를 하나씩 계산한다. (6), (7), (8)의 사후밀도와 같은 결과이다. 정규분포의 증명은 분산 대신 그 역수인 정밀도로 적는다."
+  - ref: guney-theory-of-statistics
+    loc: "19.1절 Definition 19.6 (p.162); 19.2절 Remark 19.12 (p.163); 19.3절 Example 19.21 (p.164), Example 19.24 (p.165); 19.7절 Exercise 19.1 (p.172, 풀이 p.233–234), Exercise 19.6 (p.173, 풀이 p.234); 부록 A.5 (p.219)"
+    checked: original
+    note: "Example 19.21 은 이항 자료에서 사후평균이 사전평균과 표본의 비율의 가중평균임을 수로 보이고, 예시 '동전을 여섯 번 던진 자료'가 같은 계산을 다른 수로 한다. Remark 19.12 는 사후밀도의 정밀도가 사전밀도와 자료의 정밀도의 합이고 사후평균이 정밀도로 무게를 준 평균이라고 적으며, Example 19.24 는 그 수치 예이다. (8)이 이것이다. Exercise 19.1 은 (7)의 사후평균을 가중평균으로 적게 하고, Exercise 19.6 은 관측이 하나일 때 (7)의 주변질량이 음이항분포임을 보이게 한다. Definition 19.6 은 적분이 무한대인 사전 무게도 사후밀도가 정해지면 쓴다고 적는다. 반례 '적분이 유한하지 않은 사전 무게'가 사후밀도도 정해지지 않는 경우를 든다. 부록 A.5 는 켤레 관계의 표이다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "7강 2절 Bayesian updating (p.1–3), 2.1절과 Example 2 (p.3–4), Remark 1 (p.4), 2.2절 Conjugate Classes (p.4–5)"
+    checked: original
+    note: "p.2 가 주변밀도와 사후밀도의 식이고, 2.2절이 켤레족의 정의이다. Example 1 은 균등한 사전밀도에서 베르누이 표본의 사후밀도가 베타밀도임을 셈하고, 사후평균을 표본의 비율과 사전평균의 가중평균으로 적는다. (6)의 a = b = 1 인 경우이다. Example 2 는 정규–정규의 사후밀도를 제곱을 완성해 얻고, 표본이 커지면 사전밀도의 영향이 사라진다고 적는다. (8)과 확인 질문 '(8)에서 표본이 커지면 사후밀도는 어떻게 되나요?'가 이것이다. Remark 1 은 사전분포가 0 을 준 모수의 집합에는 자료가 아무리 커도 사후분포가 0 을 준다고 적고, 예시 '균등분포의 모수와 사후밀도가 없는 관측값'이 같은 사실을 쓴다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "4.2절 Continuous Conditional Probability, Example 4.23 (p.168–170)"
+    checked: original
+    note: "약의 효과가 있을 확률에 베타밀도를 주고 이항 자료를 본 뒤의 밀도를 셈한다. (6)의 사후밀도와 주변질량, 사후평균이 여기에 있다. 출처는 사전밀도, 사후밀도라는 말 대신 실험 전과 후의 밀도로 적는다."
+  - ref: statproofbook
+    loc: "D/prior-conj (Conjugate and non-conjugate prior distribution)"
+    checked: original
+    note: "사후분포가 사전분포와 같은 족에 들면 그 사전분포를 켤레라고 부른다는 정의이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

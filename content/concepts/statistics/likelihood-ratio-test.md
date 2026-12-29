@@ -13,11 +13,23 @@ sources:
   - ref: guney-theory-of-statistics
     loc: "15.1절 Definitions (p.122), 15.2절 Proposition 15.3 (p.122–123), Proposition 15.4 (p.123), 15.3절 Example 15.9 (p.124)"
     checked: original
-    note: "Proposition 15.4 가 이 항목의 (2)에, Proposition 15.3 이 (3)에, Example 15.9 가 (5)에 대응한다. 출처는 우도를 가장 크게 하는 모수를 넣어 셈하고, 출처의 우도비 검정은 Λ ≤ k 일 때 기각하고, 이 항목은 Λ 가 임계값과 같은 점의 값을 묻지 않는다. 이 항목은 상한으로 정의하여 부등식 1 + x ≤ exp(x) 로 셈한다. 표본의 값이 모두 같은 점에서는 우도의 상한이 ∞ 이므로 우도비 통계량을 정하지 않는다."
+    note: "Proposition 15.4 가 이 항목의 (2)에, Proposition 15.3 이 (3)에, Example 15.9 가 (5)에 대응한다. Definition 15.1 은 상한의 비를 두 최대우도추정값에서의 우도의 비로도 적고, Example 15.9 는 뒤의 꼴로 셈한다. 출처의 우도비 검정은 Λ ≤ k 일 때 기각하고, 이 항목은 Λ 가 임계값과 같은 점의 값을 묻지 않는다. 이 항목은 상한으로 정의하여 부등식 1 + x ≤ exp(x) 로 셈한다. 표본의 값이 모두 같은 점에서는 우도의 상한이 ∞ 이므로 우도비 통계량을 정하지 않는다."
   - ref: guney-theory-of-statistics
     loc: "16.3절 Theorem 16.7 (p.133), 16.4절 Example 16.10 (p.134)"
     checked: original
     note: "Theorem 16.7 의 대응을 t검정에 쓴 것이 (5)의 (iii)이고, 거기서 나오는 구간이 Example 16.10 의 t 구간이다."
+  - ref: guney-theory-of-statistics
+    loc: "14.2절 Theorem 14.7 (p.117–118); 14.5절 Remark 14.12 (p.120); 16.5.1절 (p.135)"
+    checked: original
+    note: "Theorem 14.7 은 지수족의 양쪽 가설에서 양쪽 꼬리로 기각하는 검정을 다루고, 끝에서 정규평균의 양쪽 z검정을 든다. (4)의 (ii)가 같은 꼴의 검정이다. Remark 14.12 는 분산을 모르는 정규평균처럼 다른 모수가 끼면 균일최강력검정이 없는 것이 보통이고, 그때 우도비 검정을 쓴다고 적는다. 16.5.1절은 σ 를 모르는데 t 대신 z 의 임계값을 쓴 구간이 참값을 포함하는 비율이 신뢰수준보다 낮음을 모의실험으로 본다. 확인 질문 'σ 를 아는데도 t검정을 쓰면 크기가 틀리나요?'는 반대쪽 경우를 묻는다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "8강 3절 Example 4 (p.6–7); 10강 1절 (p.1–2), Example 1 (p.2–3); 11강 1절 Example 2 (p.3)"
+    checked: original
+    note: "10강의 1절이 우도의 상한의 비로 검정을 정하고, Example 1 은 σ 를 아는 정규표본에서 그 로그의 −2 배가 표준화한 표본평균의 제곱임을 셈한다. (4)이다. 8강의 Example 4 는 t 통계량으로 하는 검정이고 (5)의 (ii)의 검정과 같다. 11강의 Example 2 는 t검정을 뒤집어 평균의 구간을 얻으며, (5)의 (iii)이 이것이다."
+  - ref: statproofbook
+    loc: "D/lr (Likelihood ratio); P/ugkv-ztest1 (One-sample z-test for independent observations); P/ug-ttest1 (One-sample t-test for independent observations)"
+    checked: original
+    note: "D/lr 은 두 모형의 우도의 최댓값의 비이다. P/ugkv-ztest1 과 P/ug-ttest1 은 귀무가설 아래 z 통계량이 표준정규분포를, t 통계량이 자유도 n − 1 의 t분포를 따름을 보인다. (4)와 (5)의 크기를 정할 때 쓰는 분포이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -18,6 +18,18 @@ sources:
     loc: "5.2절, Assumption 5.2 와 Theorem 5.4 (p.39), 그 증명 (p.40)"
     checked: original
     note: "Theorem 5.4 는 정규분포를 가정한 선형모형에서 여러 일차결합을 함께 다루는 F통계량이 F분포를 따른다는 것이다. (3)의 이차형식 꼴이다."
+  - ref: guney-theory-of-statistics
+    loc: "17.3절 Proposition 17.17 (p.142); 17.5절 Example 17.22 (p.144); 17.9절 Exercise 17.4 (p.148, 풀이 p.232)"
+    checked: original
+    note: "Example 17.22 는 단순회귀에서 기울기가 0 이라는 가설의 F통계량이 t통계량의 제곱이라고 적고, (4)와 예시 '기울기가 0 이라는 가설'이 이것이다. Exercise 17.4 는 이차항의 계수에서 같은 것을 확인하게 한다. Example 17.24 의 끝은 집단이 둘이면 F통계량이 합동 분산을 쓴 두 표본 t통계량의 제곱이라고 적고, 확인 질문 '두 집단의 평균을 견주면 F통계량은 t분포와 어떻게 이어지나요?'가 이와 같은 내용이다. Proposition 17.17 은 정규 선형모형의 F검정이 우도비 검정임을 보인다."
+  - ref: ding-linear-model-and-extensions
+    loc: "5.2절, Example 5.1, 5.2 (p.39); 5.5절, 연습문제 5.5, 5.6 (p.48)"
+    checked: original
+    note: "Example 5.1 과 5.2 는 절편을 뺀 모든 계수가 0 이라는 가설과 계수의 일부가 0 이라는 가설을 (3)의 방정식 꼴로 적는다. 연습문제 5.5 는 두 표본의 t통계량이 선형모형의 계수의 t통계량과 같음을, 연습문제 5.6 은 여러 집단의 평균이 같다는 가설을 다룬다. (5)와 확인 질문 '두 집단의 평균을 견주면 F통계량은 t분포와 어떻게 이어지나요?'가 같은 상황이다."
+  - ref: statproofbook
+    loc: "P/anova1-f (F-test for main effect in one-way analysis of variance); P/mlr-f (F-test for multiple linear regression using contrast-based inference)"
+    checked: original
+    note: "P/anova1-f 가 일원배치의 F통계량과 그 분포로 (5)이고, P/mlr-f 가 여러 일차결합을 함께 다루는 F통계량으로 (3)의 이차형식 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
