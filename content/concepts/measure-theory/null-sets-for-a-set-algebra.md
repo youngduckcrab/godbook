@@ -10,7 +10,7 @@ summary: "집합대수 확률공간에서 확률의 합이 유한한 집합열�
 requires: [set-algebra-probability, sequence-of-sets, series-in-extended-nonnegative-reals, pairing-of-natural-numbers, simple-functions-on-a-set-algebra, power-of-a-real-number, algebra-of-intervals-in-unit-interval, null-set-of-reals, step-function, nonnegative-double-series, well-ordering-principle, geometric-series, mathematical-induction, order-properties-of-reals, subset-of-finite-set]
 sources:
   - ref: lebl-basic-analysis-2
-    loc: 10.3.1 소절, Definition 10.3.1 과 식 (10.2) (p.108), Proposition 10.3.4 (p.110–111)
+    loc: 10.3.1 소절, Definition 10.3.1 과 식 (10.2) (p.108); 10.3.2 소절, Proposition 10.3.4 (p.110–111)
     checked: original
     note: "출처는 외측도가 0 인 ℝⁿ 의 부분집합을 null set 이라 하고, 모든 ε > 0 에서 부피의 합이 ε 보다 작은 열린 직사각형의 열로 덮인다는 것(식 (10.2))으로 다시 적는다. 이 항목은 직사각형 대신 집합대수의 원소를, 부피 대신 확률을 쓰고, ε 마다 덮는 대신 확률의 합이 유한한 집합열 하나의 상극한에 든다는 것으로 정의한다. (1)의 (i)은 이 정의에서 식 (10.2)의 꼴이 나온다는 것이고, (1)의 (ii)는 덮개들이 하나의 족으로 주어졌을 때의 거꾸로이다. 출처의 Proposition 10.3.4 는 가산 개의 영집합의 합집합이 영집합이라는 것으로, 증명에서 'For each 𝑗, there exists a sequence of open rectangles' 로 번호마다 덮개를 하나씩 잡는다. 이 항목의 (3)은 덮개열들이 하나의 족으로 주어진 꼴이다."
   - ref: kocsard-ergodic-theory

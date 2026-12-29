@@ -14,13 +14,17 @@ sources:
     checked: original
     note: "출처는 측도공간에서 f⁻¹(A) = A 인 가측집합 A 의 측도가 0 이나 1 이라는 것을 에르고딕의 정의로 삼는다. 이 항목의 정의는 출처의 Theorem 8.1 의 조건 4 를 집합대수에서 적은 것이고, (4)의 (iii)은 출처가 조건 4 에서 조건 1 을 끌어내는 계산(p.44)과 같은 결론이다. Exercise 8.2 는 σ-대수를 생성하는 집합대수의 원소에서만 조건 4 를 확인해도 출처의 뜻으로 에르고딕임을 보이라는 문제로, 집합대수에서 이 조건을 정의로 삼는 것과 표준 정의를 잇는다. 이 항목은 그 문제를 풀지도 쓰지도 않는다. 출처는 조건 4 를 버코프의 정리와 지배 수렴 정리로 얻고, 이 항목의 증명은 그것들을 쓰지 않는다."
   - ref: ryzhikov-ergodic-transformations
-    loc: "2절 Properties of transformations equivalent to ergodicity, 성질 3, 4 (p.7–8)와 성질 4 의 증명 (p.9–10)"
+    loc: "2절 Properties of transformations equivalent to ergodicity, 성질 3, 4 (p.7–8)와 성질 3 의 증명 (p.8–9), 성질 4 의 증명 (p.9–10)"
     checked: original
     note: "출처는 성질 3(두 집합의 상관의 평균이 측도의 곱으로 간다)과 성질 4(시간 평균이 L² 에서 강하게 수렴한다)를 에르고딕성과 같은 성질로 든다. 이 항목의 (2)의 (a)와 (c)가 그것을 집합대수에서 적은 것이다. 출처는 약한 극한점으로 증명하고, 이 항목은 평균이 코시 열이라는 것으로 증명한다."
   - ref: afp-ergodic-theory
-    loc: "AE_increasing_func_is_AE_constant (Ergodicity.thy:221)"
+    loc: "Ergodicity.thy 의 AE_equal_preimage_then_null_or_conull (:51), AE_Invariant_func_is_AE_constant (:196), AE_increasing_func_is_AE_constant (:221)"
     checked: original
-    note: "출처는 거의 어디서나 f(T x) ≥ f(x) 인 가측함수가 거의 어디서나 상수라고 증명한다. 확인 질문 'T 가 에르고딕이고 f 가 단순함수이며 모든 x 에서 f(T(x)) ≥ f(x)이면 f 는 어떤 함수인가?'는 단순함수의 경우이다."
+    note: ":51 은 역상과 측도 0 만큼만 다른 가측집합의 측도가 0 이거나 여집합의 측도가 0 이라는 것으로 (4)의 (iii)에, :196 은 거의 어디서나 f(T x) = f(x) 인 가측함수가 거의 어디서나 상수라는 것으로 (4)의 (ii)에 해당한다. 출처의 에르고딕은 불변집합으로 정한 것이다. :221 은 거의 어디서나 f(T x) ≥ f(x) 인 가측함수가 거의 어디서나 상수라는 것이다. 확인 질문 '$T$가 에르고딕이고 $f$가 단순함수이며 모든 $x$에서 $f(T(x)) \\ge f(x)$이면 $f$는 어떤 함수인가?'는 단순함수의 경우이다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Week 5 첫머리 (p.10)"
+    checked: original
+    note: "출처는 에르고딕성을 두 가측집합의 상관의 평균이 측도의 곱으로 간다는 것으로 적을 수 있다고 하고, 약한 섞임과 섞임을 그것에 견주어 정한다. 이 항목의 정의는 이 꼴을 집합대수에서 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

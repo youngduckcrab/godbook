@@ -22,6 +22,10 @@ sources:
     loc: Theorem 3.3 (p.7)
     checked: original
     note: "적분가능한 함수의 시간 평균의 상한이 α 를 넘는 집합의 확률을 상수 3 을 붙여 어림한다. (2)의 상수는 1 이다."
+  - ref: neri-finitely-additive-ergodic
+    loc: "Remark 3.3 (p.13)"
+    checked: original
+    note: "확률이 유한 가법이기만 한 경우에도 극대 에르고딕 정리의 유사를 얻을 수 있고, 사건의 모임이 집합대수일 뿐이면 가측성에 관한 가정을 더해야 한다고 말한다. 따로 진술하거나 증명하지는 않는다. 이 항목도 σ-대수가 아닌 집합대수에서 극대 부등식을 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

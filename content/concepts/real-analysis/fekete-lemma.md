@@ -11,17 +11,21 @@ requires: [sequence, limit-of-sequence, limit-is-unique, limit-of-sum-and-produc
 proof: full
 sources:
   - ref: afp-ergodic-theory
-    loc: "Fekete.thy, subadditive :24, subadditive_un_le_nu1 :37, eventually_subadditive_ineq :80, subadditive_converges_bounded :195, subadditive_converges_unbounded :239, superadditive_converges_bounded'' :264"
+    loc: "Fekete.thy, subadditive :24, subadditive_un_le_nu1 :37, eventually_subadditive_ineq :80, subadditive_converges_bounded :195, subadditive_converges_bounded'' :203, subadditive_converges_unbounded :239, superadditive_converges_bounded'' :264, submultiplicative_converges :359"
     checked: original
-    note: ":24 가 준가법의 정의이고(출처의 번호는 0 부터이다), :80 이 번호를 한 수로 나눈 나머지를 써서 비를 어림하는 (1)에 해당한다. 출처는 나머지를 n 이상 2n 미만으로 잡고 오차를 3C/m 으로 적으며, 이 항목은 나머지를 1 이상 m 이하로 잡는다. :195 와 :239 가 (2)와 (3), :264 가 (4)의 유계인 경우이다."
+    note: ":24 가 준가법의 정의이고(출처의 번호는 0 부터이다), :37 이 (1)의 aₙ ≤ n a₁ 이며, :80 이 번호를 한 수로 나눈 나머지를 써서 비를 어림하는 (1)에 해당한다. 출처는 나머지를 n 이상 2n 미만으로 잡고 오차를 3C/m 으로 적으며, 이 항목은 나머지를 1 이상 m 이하로 잡는다. :195 와 :239 가 (2)와 (3), :203 이 (2)의 마지막 부등식, :264 가 (4)의 유계인 경우이다. :359 는 값이 0 이상이고 u(m+n) ≤ u(m)u(n) 인 수열의 n 제곱근의 극한으로, 예시 '1이 잇달아 나오지 않는 낱말'의 개수 Wₙ 이 이런 수열이다."
   - ref: mathlib4-ergodic-theory
-    loc: "Analysis/Subadditive.lean, apply_mul_add_le :115, eventually_div_lt_of_div_lt :128, tendsto_lim :155"
+    loc: "Analysis/Subadditive.lean, Submultiplicative.tendsto_lim :89, Subadditive.apply_mul_add_le :115, eventually_div_lt_of_div_lt :128, tendsto_lim :155"
     checked: original
-    note: ":155 가 (2)이다. :115 가 (1)의 첫 부등식에 해당한다."
+    note: ":155 가 (2)이다. :115 가 (1)의 첫 부등식에 해당하고, :128 은 비 하나가 L 보다 작으면 어떤 번호부터 모든 비가 L 보다 작다는 것이다. :89 는 u(m+n) ≤ u(m)u(n) 인 수열의 판이고, 예시 '1이 잇달아 나오지 않는 낱말'의 개수 Wₙ 이 이런 수열이다."
   - ref: landsman-okinawa-lectures-on-entropy
     loc: "Lemma 12.11 과 Exercise 12.12 (p.120)"
     checked: original
     note: "출처는 값이 0 이상인 준가법 수열에 대해 (2)를 적고 증명을 연습문제로 남긴다. 분할의 엔트로피의 극한이 있다는 것을 보이는 데 쓴다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Week 10: Lemma 10.1 과 그 뒤의 정의 (p.18), Week 11: Definition 11.2 의 뒤 (p.20)"
+    checked: original
+    note: "분할의 엔트로피와 열린 덮개의 개수의 로그가 준가법이라는 것에서 n 으로 나눈 극한을 정한다. 극한이 있다는 이 보조정리의 진술과 증명은 따로 적지 않고 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

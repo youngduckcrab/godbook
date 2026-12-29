@@ -11,7 +11,7 @@ requires: [set-algebra-probability, simple-functions-on-a-set-algebra, null-sets
 proof: full
 sources:
   - ref: sandoval-romero-measure-and-integration
-    loc: 4.3절 Proposition 4.35 (p.109–110), Exercise 4.27 (p.117); 6.1절 Definition 6.1 (p.164); 6.2절 Theorem 6.13 (p.174), Corollary 6.16 (p.177)
+    loc: 4.3절 Proposition 4.35 (p.109–110); 4.5절 Exercise 4.27 (p.117); 6.1절 Definition 6.1 (p.164); 6.2절 Theorem 6.13 (p.174), Corollary 6.16 (p.177)
     checked: original
     note: "측도공간의 적분가능한 함수의 정의(Definition 6.1), 지배 수렴 정리(Theorem 6.13), 크기의 적분의 합이 유한한 함수열의 급수가 거의 어디서나 적분가능한 함수로 수렴하고 항별로 적분할 수 있다는 것(Corollary 6.16)은 출처의 것이다. 이 항목의 (3)은 앞의 두 사실로 급수 표현을 만들고 셋째 사실로 거꾸로 간다. 출처의 Proposition 4.35 는 완비인 측도공간에서 가측함수와 거의 어디서나 같은 함수가 가측이라는 것으로, 완비가 아니면 성립하지 않을 수 있다고 적고 그 예를 Exercise 4.27 로 둔다. 이 항목의 가측이 아닌 적분가능한 함수의 예도 완비가 아닌 측도공간의 것이다."
   - ref: blackstone-mikusinski-daniell-integral

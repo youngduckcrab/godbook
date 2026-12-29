@@ -18,6 +18,10 @@ sources:
     loc: "부록 C, Definition C.11 다음의 문장 (p.230)"
     checked: original
     note: "무리수 회전은 에르고딕이지만 약하게 섞이지도 않는다고 적고, 작은 두 구간의 상관이 0 과 0 이 아닌 값 사이를 계속 오간다는 설명을 붙인다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Week 2, Example 2.6 (p.5), Week 5, Theorem 5.5 (p.11)"
+    checked: original
+    note: "Theorem 5.5 는 약한 섞임인 것이 T 를 합성하는 작용소에 상수가 아닌 고유함수가 없는 것과 같다고 증명 없이 적고, Example 2.6 은 토러스의 평행이동에서 푸리에 기저의 함수들이 고유함수임을 보인다. 둘을 합치면 (3)의 첫 문장, 곧 회전이 약한 섞임이 아니라는 것이 나온다. 이 항목은 고유함수 대신 구간의 상관을 셈한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

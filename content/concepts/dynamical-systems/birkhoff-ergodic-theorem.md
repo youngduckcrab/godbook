@@ -11,21 +11,33 @@ requires: [measure-preserving-map, maximal-ergodic-inequality, birkhoff-theorem-
 proof: full
 sources:
   - ref: kocsard-ergodic-theory
-    loc: 7.5절 Theorem 7.7 (p.35), 증명 (p.39), Corollary 7.12 (p.40)
+    loc: "7.5절 Theorem 7.7 (p.35), 증명 (p.39), Corollary 7.12 (p.40), Corollary 7.13 (pp.40–41)"
     checked: original
-    note: "출처의 정리는 확률공간의 적분가능한 함수에서 시간 평균이 거의 어디서나 적분가능한 함수로 수렴하고, 그 적분이 같으며, 극한이 T 를 합성해도 거의 어디서나 같다는 것이다. (1)과 (2)의 (i), (ii)가 이것에 해당한다. 출처는 상극한과 하극한이 다른 점의 집합에 극대 정리를 쓴다. 이 항목은 단순함수의 경우에서 넘어가고, 극한을 모든 점에서 T 를 합성해도 같은 함수로 정한다."
+    note: "출처의 정리는 확률공간의 적분가능한 함수에서 시간 평균이 거의 어디서나 적분가능한 함수로 수렴하고, 그 적분이 같으며, 극한이 T 를 합성해도 거의 어디서나 같다는 것이다. (1)과 (2)의 (i), (ii)가 이것에 해당한다. 적분의 등식은 Corollary 7.13 에서 증명한다. Corollary 7.12 는 1 ≤ p < ∞ 일 때 극한의 p-노름이 함수의 p-노름 이하라는 것이고, Corollary 7.13 은 p-노름에서의 수렴이다. p = 1 이면 (2)의 (ii)의 부등식과 (iii)이다. 출처는 상극한과 하극한이 다른 점의 집합에 극대 정리를 쓴다. 이 항목은 단순함수의 경우에서 넘어가고, 극한을 모든 점에서 T 를 합성해도 같은 함수로 정한다."
   - ref: keane-petersen-ergodic-theorem
     loc: Corollary (p.249–250)
     checked: original
     note: "적분가능한 함수의 시간 평균이 거의 어디서나 수렴한다는 것이다. 출처는 상극한의 적분이 함수의 적분 이하라는 것을 극대 정리의 일반화에서 끌어낸다."
   - ref: afp-ergodic-theory
-    loc: "birkhoff_theorem_AE_nonergodic, Invariants.thy:813"
+    loc: "birkhoff_theorem_AE_nonergodic (Invariants.thy:813), birkhoff_theorem_L1_nonergodic (Invariants.thy:1184)"
     checked: original
-    note: "에르고딕이라고 가정하지 않은 정리로, 극한을 역상이 자기 자신인 가측집합들의 σ-대수에 대한 조건부 기댓값으로 적는다. (4)의 적분의 등식은 이 극한의 성질에 해당한다."
+    note: "에르고딕이라고 가정하지 않은 두 정리이다. 첫째는 거의 어디서나의 수렴이고 둘째는 (2)의 (iii)의 수렴이다. 두 정리 모두 극한을 역상이 자기 자신인 가측집합들의 σ-대수에 대한 조건부 기댓값으로 적는다. (4)의 적분의 등식은 이 극한의 성질에 해당한다."
   - ref: planetmath-ergodic-theory
-    loc: "ergodic theorem, 37A30-ErgodicTheorem.tex:52"
+    loc: "ergodic theorem, 37A30-ErgodicTheorem.tex:52–56"
     checked: original
     note: "거의 모든 점에서의 수렴, T 를 합성해도 거의 어디서나 같다는 것, 적분의 등식을 증명 없이 적는다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "부록 C, Theorem C.19 와 Exercise C.20 (p.232), 증명에 관한 문장 (p.234)"
+    checked: original
+    note: "적분가능한 함수의 시간 평균이 거의 어디서나, 또 L¹ 에서 T 로 바뀌지 않는 함수로 수렴한다는 정리이고, 적분의 등식은 연습문제로 둔다. (1)과 (2)의 (i)–(iii)에 해당한다. 출처는 거의 어디서나의 수렴은 증명하지 않는다고 밝힌다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Theorem 3.1, Theorem 3.2, Remark 3.1 (p.7)"
+    checked: original
+    note: "L¹ 에서의 수렴과 거의 어디서나의 수렴을 두 정리로 나누어 적고, 부분수열을 잡으면 두 극한이 거의 어디서나 같다고 말한다. 앞의 것은 (2)의 (iii)에, 뒤의 말은 (3)의 (b)에 해당한다. 거의 어디서나의 수렴의 증명은 다 적지 않고 생략한다고 밝힌다."
+  - ref: neri-finitely-additive-ergodic
+    loc: "Example 1.1 (pp.2–3)"
+    checked: original
+    note: "확률이 유한 가법이기만 하면 어느 점에서도 시간 평균이 수렴하지 않을 수 있다는 예이다. 정수에서 1 을 더하는 사상과, 점근 밀도가 없는 집합의 지시함수를 쓴다. 반례 '확률을 보존하지 않으면 거의 모든 점에서 수렴하지 않을 수 있다'도 밀도가 없는 번호의 집합을 쓰는 같은 발상이다. 깨진 가정은 다르다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

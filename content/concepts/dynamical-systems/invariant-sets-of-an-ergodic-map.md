@@ -17,7 +17,7 @@ sources:
   - ref: shi-ergodic-theory-notes
     loc: Proposition 1.2 (p.3)
     checked: original
-    note: "출처의 (4)는 측도가 양수인 두 가측집합 A, B 마다 f⁻ⁿ(A) ∩ B 의 측도가 양수인 n ≥ 1 이 있다는 것이고, 이 항목의 (3)의 (e)에서 A 와 B 의 자리를 바꾼 것이다. 출처의 증명은 함의의 순서만 적는다."
+    note: "출처의 (4)는 측도가 양수인 두 가측집합 A, B 마다 f⁻ⁿ(A) ∩ B 의 측도가 양수인 n ≥ 1 이 있다는 것이고, 이 항목의 (3)의 (e)에서 A 와 B 의 자리를 바꾼 것이다. (2)는 (c)와, 불변인 가측함수가 상수라는 (5)는 (d)와 같은 종류의 조건이다. 출처의 증명은 함의의 순서만 적는다."
   - ref: ryzhikov-ergodic-transformations
     loc: "2절의 성질 1 (p.7)과 그 증명 (p.8)"
     checked: original
@@ -27,9 +27,9 @@ sources:
     checked: original
     note: "출처의 정의는 역상과 거의 어디서나 같은 집합에 관한 것이어서 이 항목의 (c)에 해당하고, of_preimage_eq 는 (b)에 해당하는 조건으로 충분하다는 정리이다."
   - ref: afp-ergodic-theory
-    loc: "preimage_included_then_null_or_conull (Ergodicity.thy:96)"
+    loc: "Ergodicity.thy 의 AE_equal_preimage_then_null_or_conull (:51), preimage_included_then_null_or_conull (:96), AE_Invariant_func_is_AE_constant (:196)"
     checked: original
-    note: "확인 질문 'T 가 에르고딕이고 A 가 가측이며 T⁻¹(A) ⊆ A 이면 무엇을 알 수 있는가?'는 이 보조정리와 같은 내용이다."
+    note: ":51 은 (3)의 (b)에서 (c)로, :196 은 (d)로 가는 것에 해당한다. 확인 질문 '$T$가 에르고딕이고 $A$가 가측이며 $T^{-1}(A) \\subseteq A$이면 무엇을 알 수 있는가?'는 :96 과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

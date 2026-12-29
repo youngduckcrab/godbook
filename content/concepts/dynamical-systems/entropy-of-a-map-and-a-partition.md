@@ -11,13 +11,17 @@ requires: [entropy-of-a-partition, measure-preserving-map, measure-preserving-ma
 proof: full
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "12절의 (12.51)–(12.55), Lemma 12.11, (12.56)–(12.59)와 Exercise 12.13 (p.120)"
+    loc: "12절의 (12.4), (12.5) (p.114), (12.31)–(12.35) (p.118), (12.51)–(12.55), Lemma 12.11, (12.56)–(12.59)와 Exercise 12.13 (p.120)"
     checked: original
-    note: "(2)의 준가법성과 극한은 (12.51)–(12.55)와 같은 길이다. (3)은 (12.56)–(12.59)에 해당한다. 출처는 산술평균의 극한으로 (12.56)을 보이고, 이 항목은 두 부등식으로 바로 보인다. (12.59)의 증명은 출처에서 연습문제이다."
+    note: "(12.5)와 (12.32)가 점의 이름과 이름의 분할에 해당한다. (2)의 준가법성과 극한은 (12.51)–(12.55)와 같은 길이다. (3)의 (i)의 합이 (12.59), (ii)의 극한이 (12.56)에 해당한다. 출처는 산술평균의 극한으로 (12.56)을 보이고, 이 항목은 두 부등식으로 바로 보인다. (12.59)의 증명은 출처에서 연습문제이다."
   - ref: shi-ergodic-theory-notes
     loc: "Week 10: Lemma 10.1, Proposition 10.2, Proposition 10.3, Proposition 10.4 (p.18)"
     checked: original
-    note: "출처는 이 진술들을 증명 없이 적는다. Lemma 10.1 과 그 뒤의 정의가 (2), Proposition 10.2 가 (3)의 (ii), Proposition 10.3 의 (1)–(3)이 (2)의 (ii), (4)의 (iii), (4)의 (i), Proposition 10.4 의 (1), (2)가 (5)에 해당한다. (6)은 Proposition 10.4 의 (3)을 분할 하나에 대해 적은 꼴이다."
+    note: "출처는 이 진술들을 증명 없이 적는다. Lemma 10.1 과 그 뒤의 정의가 (2), Proposition 10.2 가 (3)의 (ii), Proposition 10.3 의 (1)–(3)이 (2)의 (ii), (4)의 (iii), (4)의 (i), Proposition 10.4 의 (1), (2)가 (5)에 해당한다. Proposition 10.3 의 (3)은 왼쪽이 두 분할을 묶은 분할의 엔트로피이다. (6)의 첫 문장은 Proposition 10.4 의 (3)을 분할 하나에 대해 적은 꼴이다."
+  - ref: unakafov-keller-conditional-entropy-of-ordinal-patterns
+    loc: "3.4절 Theorem 6 (p.13)"
+    checked: original
+    note: "주기가 k 이하인 점들이 측도 1 을 이루는 변환의 엔트로피가 0 이라는 등식이 들어 있다. (6)의 둘째 문장은 모든 점의 주기가 m 의 약수인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

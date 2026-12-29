@@ -13,11 +13,15 @@ sources:
   - ref: landsman-okinawa-lectures-on-entropy
     loc: "12절의 Definition 12.14, Theorem 12.15 (p.121)"
     checked: original
-    note: "정의와 정리의 진술이 여기에 있다. 출처는 확률공간의 유한 분할 π 가운데 이름의 분할들이 σ-대수 Σ 를 생성하는 것을 가정하고, 정리의 증명을 적지 않는다(\"We omit the proof\"). 그 가정이 (3)의 (ii)의 가정이다. 이 항목은 생성 분할을 조건부 엔트로피로 정의하고, 출처의 조건에서 이 정의가 나온다는 것을 (3)에서 증명한다."
+    note: "정의와 정리의 진술이 여기에 있다. 출처는 확률공간의 유한 분할 π 가운데 이름의 분할들이 σ-대수 Σ 를 생성하는 것을 가정하고, 정리의 증명을 적지 않고(\"We omit the proof\") 생각의 요점만 적는다. 그 가정이 (3)의 (ii)의 가정이다. 이 항목은 생성 분할을 조건부 엔트로피로 정의하고, 출처의 조건에서 이 정의가 나온다는 것을 (3)에서 증명한다."
   - ref: shi-ergodic-theory-notes
-    loc: "Week 10: h_μ(f) 의 정의, Proposition 10.4 의 (3), (4), Proposition 10.5 (p.18), Theorem 10.8 과 그 뒤의 one-sided generator 의 정의, Theorem 10.9 의 (1) (p.19)"
+    loc: "Week 10: h_μ(f) 의 정의, Proposition 10.4 의 (3), (4), Proposition 10.5 (p.18), Theorem 10.8 과 그 뒤의 one-sided generator 의 정의, Theorem 10.9 의 (1), Lemma 10.10 (p.19)"
     checked: original
-    note: "Theorem 10.9 의 (1)이 (2)의 (ii)에 해당한다. 출처는 엔트로피가 유한한 분할 전체에 대한 상한으로 정의하고, Proposition 10.5 가 유한 분할만으로도 같다고 적는다. 이 항목은 유한 분할만 쓴다. Proposition 10.4 의 (3), (4)가 (4)의 (i), (iii)에 해당한다. 출처의 생성 조건은 확률 0 인 차이를 허락한다(\"mod µ\")."
+    note: "Theorem 10.9 의 (1)이 (2)의 (ii)에 해당한다. Theorem 10.8 은 점점 잘아지는 분할열에 대한 진술로, (2)의 (i)의 𝒬 를 그 분할들의 집합으로 둔 경우와 같은 종류이다. Lemma 10.10 은 분할열이 σ-대수를 생성하면 조건부 엔트로피가 0 으로 간다는 것으로, (3)의 (ii)가 이것에 해당한다. 출처는 엔트로피가 유한한 분할 전체에 대한 상한으로 정의하고, Proposition 10.5 가 유한 분할만으로도 같다고 적는다. 이 항목은 유한 분할만 쓴다. Proposition 10.4 의 (3), (4)가 (4)의 (i), (iii)에 해당한다. 출처의 생성 조건은 확률 0 인 차이를 허락한다(\"mod µ\")."
+  - ref: unakafov-keller-conditional-entropy-of-ordinal-patterns
+    loc: "3.2절 Definition 3 (p.9)과 p.10, 3.4절 Theorem 6 (p.13)"
+    checked: original
+    note: "Definition 3 은 이름의 집합들이 생성하는 σ-대수의 원소로 모든 가측집합을 측도 0 인 차이까지 나타낼 수 있을 때 생성 분할이라 하고, p.10 이 (2)의 (ii)의 등식을 콜모고로프–시나이 정리로 인용한다. Theorem 6 에는 주기가 k 이하인 점들이 측도 1 을 이루면 엔트로피가 0 이라는 것이 들어 있고, (4)의 (ii)가 이것의 한 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

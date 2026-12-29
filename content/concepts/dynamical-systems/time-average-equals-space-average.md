@@ -11,17 +11,29 @@ requires: [measure-preserving-map, ergodic-map, birkhoff-theorem-for-simple-func
 proof: full
 sources:
   - ref: kocsard-ergodic-theory
-    loc: 8절 Theorem 8.1 (p.43–44)
+    loc: "8절 Theorem 8.1 (pp.43–44), 7.5절 Corollary 7.14 (pp.41–42)"
     checked: original
-    note: "출처는 역상이 자신과 같은 가측집합의 확률이 0 이나 1 이라는 것을 에르고딕의 정의로 삼고, T 를 합성해도 거의 어디서나 같은 가측함수가 상수라는 것, 상관의 평균이 확률의 곱으로 간다는 것 등과 같음을 보인다. 증명에서 버코프 정리를 쓴다. (1)의 (d)는 적분가능한 함수에 관한 것이다."
+    note: "출처는 역상이 자신과 같은 가측집합의 확률이 0 이나 1 이라는 것을 에르고딕의 정의로 삼고, T 를 합성해도 거의 어디서나 같은 가측함수가 상수라는 것, 상관의 평균이 확률의 곱으로 간다는 것 등과 같음을 보인다. 증명에서 버코프 정리를 쓴다. (1)의 (d)는 적분가능한 함수에 관한 것이다. Corollary 7.14 는 콤팩트 거리공간에서 조밀한 연속함수열을 써서, 모든 연속함수의 시간 평균이 한꺼번에 수렴하는 점의 집합이 확률 1 이라는 것이다. 가산 개의 함수의 예외를 합치는 (3)과 같은 발상이다."
   - ref: afp-ergodic-theory
-    loc: "birkhoff_theorem_AE, Ergodicity.thy:355"
+    loc: "birkhoff_theorem_AE (Ergodicity.thy:355), birkhoff_theorem_L1 (Ergodicity.thy:367)"
     checked: original
-    note: "에르고딕이면 적분가능한 함수의 시간 평균이 거의 어디서나 적분으로 수렴한다는 정리이다. (1)의 (a)에서 (c)로 가는 것에 해당한다."
+    note: "에르고딕이면 적분가능한 함수의 시간 평균이 거의 어디서나 적분으로 수렴한다는 정리와, 차의 절댓값의 적분이 0 으로 수렴한다는 정리이다. 첫째 정리가 (1)의 (a)에서 (c)로 가는 것에 해당한다."
   - ref: planetmath-ergodic-theory
-    loc: "ergodic theorem, 37A30-ErgodicTheorem.tex:52"
+    loc: "ergodic theorem, 37A30-ErgodicTheorem.tex:57–59"
     checked: original
     note: "에르고딕이면 극한이 거의 어디서나 상수이고 그 상수가 적분이라는 것을 적고, 시간 평균이 공간 평균과 같다는 말로 풀이한다."
+  - ref: ryzhikov-ergodic-transformations
+    loc: "2절의 성질 1 (p.7)과 성질 5 (p.8), 3절 Theorem 3.1 (pp.10–12)"
+    checked: original
+    note: "역이 있는 변환에서 에르고딕과 같은 말들을 늘어놓는다. 성질 1 은 T 를 합성해도 같은 가측함수가 거의 어디서나 상수라는 것, 성질 5 는 적분가능한 함수의 시간 평균이 거의 어디서나 적분으로 수렴한다는 것이고, (1)의 (d), (c)에 해당한다. 성질 5 는 에르고딕이면 시간 평균이 공간 평균으로 수렴한다는 말로 풀이하고, Theorem 3.1 에서 증명한다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "부록 C, Corollary C.21 (p.232), 식 (C.28) (p.233)"
+    checked: original
+    note: "에르고딕이면 적분가능한 함수의 시간 평균이 거의 어디서나 적분으로 수렴한다는 것이다. 증명은 연습문제이고, 극한이 T 로 바뀌지 않는다는 것에서 끌어내라는 힌트를 준다. 시간 평균이 공간 평균과 같다는 것이 볼츠만의 생각이었다고 적는다. (C.28)은 이것을 집합을 방문하는 비율로 읽은 것으로 (1)의 (b)에 해당한다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Proposition 1.2 (p.3)"
+    checked: original
+    note: "에르고딕과 같은 말들을 적는다. 그 가운데 (5)는 T 로 바뀌지 않는 가측함수가 상수라는 것이고, (1)의 (d), (e)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

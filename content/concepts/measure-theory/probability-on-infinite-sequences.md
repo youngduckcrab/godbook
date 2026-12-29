@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 글자가 유한 개(2개 이상)인 무한 열의 공간에서, 유한 개의 자리의 글자를 정한 집합을 cylinder 라 하고 그 값이 글자의 확률의 곱인 보렐 확률측도를 베르누이 측도라 한다. 이 측도가 잘 정의된다는 것은 연습문제 4.2 로 남긴다. 이 항목은 보렐 집합 전체가 아니라 처음 몇 글자로 정해지는 집합 위에서만 확률을 정하고, 글자가 ℕ 전체인 경우와 곱이 아닌 일관된 함수까지 다룬다. 증명은 이 사이트가 썼다."
   - ref: mathlib4-ergodic-theory
-    loc: "IsCompactSystem (Topology/Compactness/CompactSystem.lean:50), nonempty_iInter (:64), IsCompactSystem.pi (:317); addContent_iUnion_eq_sum_of_tendsto_zero (MeasureTheory/Measure/AddContent.lean:594)"
+    loc: "IsCompactSystem (Topology/Compactness/CompactSystem.lean:50), nonempty_iInter (:64), IsCompactSystem.pi (:317); addContent_iUnion_eq_sum_of_tendsto_zero (MeasureTheory/Measure/AddContent.lean:594); isSetAlgebra_measurableCylinders (MeasureTheory/Constructions/ProjectiveFamilyContent.lean:50), projectiveFamilyContent (:115); piContent_tendsto_zero (Probability/ProductMeasure.lean:265)"
     checked: original
-    note: "출처의 IsCompactSystem 은 그 집합족의 집합열의 교집합이 비면 앞의 유한 개의 교집합이 이미 비는 집합족이고, IsCompactSystem.pi 는 이런 집합족의 곱에서 온 상자들도 그렇다는 것이다. (2)의 증명에서 자리마다 글자를 유한 개로 묶어 교집합의 점을 찾는 것은 같은 생각이다. 출처의 증명은 자리 하나에서 이미 빈 교집합을 찾고, 이 항목은 점을 한 글자씩 가장 작은 글자로 만든다. (2)의 증명이 집합대수와 그 위의 확률의 (4)로 넘어가는 것은 addContent_iUnion_eq_sum_of_tendsto_zero 에 해당한다."
+    note: "출처의 IsCompactSystem 은 그 집합족의 집합열의 교집합이 비면 앞의 유한 개의 교집합이 이미 비는 집합족이고, IsCompactSystem.pi 는 이런 집합족의 곱에서 온 상자들도 그렇다는 것이다. (2)의 증명에서 자리마다 글자를 유한 개로 묶어 교집합의 점을 찾는 것은 같은 생각이다. 출처의 증명은 자리 하나에서 이미 빈 교집합을 찾고, 이 항목은 점을 한 글자씩 가장 작은 글자로 만든다. (2)의 증명이 집합대수와 그 위의 확률의 (4)로 넘어가는 것은 addContent_iUnion_eq_sum_of_tendsto_zero 에 해당한다. isSetAlgebra_measurableCylinders 는 유한 개의 좌표로 정해지는 가측인 기둥집합들이 집합대수를 이룬다는 것으로 (1)의 (iii)에, projectiveFamilyContent 는 서로 맞는 유한 차원 측도들이 그 위의 유한 가법적 함수를 정한다는 것으로 (2)에 해당한다. piContent_tendsto_zero 는 확률측도들의 곱에서, 감소하고 교집합이 공집합인 기둥집합의 열의 값이 0 으로 간다는 정리이다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "부록 B, 식 (B.6)–(B.8) (p.221), Lemma B.4 와 Exercise B.5, 식 (B.16)–(B.19) (p.222)"
+    checked: original
+    note: "글자가 유한 개일 때 출처의 식 (B.19)는 빈 낱말에서 1 이고 p(σ) = Σ p(σa) 인 함수 p 로, 이 항목의 일관된 함수와 같다. 그런 p 가 무한 열의 공간 위의 확률측도 하나를 정한다는 것을 Kolmogorov 의 확장 보조정리(Lemma B.4)를 써서 보이는 것이 Exercise B.5 이고, (2)의 (ii)가 이것에 해당한다. 출처는 Lemma B.4 의 증명에서 기둥집합들의 집합대수 위의 가산 가법성을 어려운 부분이라 하고 생략한다. 이 항목은 σ-대수로 넓히지 않고 집합대수 위의 가산 가법성을 증명하며, 글자가 ℕ 전체인 경우도 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

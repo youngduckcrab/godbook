@@ -11,17 +11,21 @@ requires: [probability-on-infinite-sequences, stationary-measure-on-sequences, m
 proof: full
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "부록 C, Proposition C.13 (p.230)"
+    loc: "부록 C, Proposition C.13 (p.230), 식 (C.33) (p.233), 부록 D, Theorem D.6 (p.241), Proposition D.7 (p.242)"
     checked: original
-    note: "출처는 글자가 유한 개일 때 베르누이 시프트가 섞임이고 따라서 에르고딕임을, 기둥집합 둘의 상관이 충분히 뒤에서 곱과 같다는 것으로 보인다. 기둥집합만 보면 된다는 것은 다른 책을 인용한다. 이 항목은 글자가 자연수 전체인 경우도 다룬다."
+    note: "출처는 글자가 유한 개일 때 베르누이 시프트가 섞임이고 따라서 에르고딕임을, 기둥집합 둘의 상관이 충분히 뒤에서 곱과 같다는 것으로 보인다. 기둥집합만 보면 된다는 것은 다른 책을 인용한다. 이 항목은 글자가 자연수 전체인 경우도 다룬다. (C.33)은 시프트가 에르고딕이면 거의 모든 열에서 글자의 비율이 그 확률로 간다는 것으로, (3)에서 길이 1 인 낱말의 경우이다. 부록 D 의 두 결과를 합치면 거의 모든 이진열에 모든 유한 열이 무한히 자주 나온다. 예시 '언젠가는 나오는 낱말'과 같은 이야기이다."
   - ref: ryzhikov-ergodic-transformations
     loc: "1절 An example of a mixing transformation (p.2–3)"
     checked: original
     note: "출처는 글자가 둘인 양쪽 무한 열에서 고른 베르누이 시프트가 섞임임을 같은 방법으로 설명한다."
   - ref: kocsard-ergodic-theory
-    loc: "8.1.3절 Theorem 8.5 (p.47)"
+    loc: "8.1.3소절 Bernoulli shifts, Theorem 8.5 (pp.46–47)"
     checked: original
-    note: "출처는 글자가 2개 이상 유한 개이고 확률이 모두 양수일 때 한쪽 무한 열의 베르누이 시프트가 에르고딕임을 보인다."
+    note: "출처는 글자가 2개 이상 유한 개이고 확률이 모두 양수일 때 한쪽 무한 열의 베르누이 시프트가 에르고딕임을 보인다. 기둥집합 둘의 상관이 충분히 뒤에서 곱과 같다는 것을 쓰므로 (1)과 같은 방법이다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Example 2.1, Example 2.3 (p.4)"
+    checked: original
+    note: "Example 2.1 은 글자가 유한 개인 양쪽 무한 열의 베르누이 시프트가 에르고딕임을, 유한 개의 자리로 정해지는 집합으로 근사하고 충분히 멀리 옮기면 확률이 곱해진다는 것으로 보인다. Example 2.3 은 한쪽 무한 열의 시프트가 그 인자라서 에르고딕이라고 적는다. (2)의 에르고딕에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

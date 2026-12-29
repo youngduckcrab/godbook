@@ -10,9 +10,17 @@ summary: "콤팩트 거리공간의 연속 사상에서, 연속함수에 평균�
 requires: [compact-metric-space-sequences, continuous-map, composition-of-continuous-maps, space-of-bounded-functions-is-banach, linear-map, iterates-of-a-map, measure-preserving-map, ergodic-map, separable-normed-space, weakly-convergent-subsequence, subsequence, cauchy-iff-convergent, limit-of-sum-and-product, limits-preserve-inequalities, distance-to-a-set]
 sources:
   - ref: kocsard-ergodic-theory
-    loc: "9절 첫머리와 Theorem 9.1 (pp.49–50)"
+    loc: "9절 첫머리와 Theorem 9.1 (pp.49–50), 4.1절 Periodic orbits (p.15), 6절 Theorem 6.1 (p.26)"
     checked: original
-    note: "출처는 불변인 보렐 확률측도가 하나뿐인 사상을 유일 에르고딕이라 하고, 콤팩트 거리공간의 연속 사상에서 이것이 연속함수의 시간 평균이 상수로 점마다, 또는 고르게 수렴하는 것과 같다고 진술한다. 증명은 확률측도의 공간이 약한-* 위상으로 콤팩트라는 것과 버코프의 정리를 쓴다. 이 항목은 측도 대신 연속함수 위의 불변 평균으로 정의하고, 콤팩트성 대신 주어진 조밀한 수열과 대각선 부분수열을 쓴다. (2)와 (3)의 증명은 이 사이트가 썼다. (3)의 (ii)에서 어긋나는 점을 뽑아 다른 불변 평균을 만드는 생각은 출처의 (1)에서 (2)로 가는 증명과 같다."
+    note: "출처는 불변인 확률측도가 하나뿐인 가측사상을 유일 에르고딕이라 하고, 콤팩트 거리공간의 연속 사상에서 이것이 연속함수의 시간 평균이 상수로 점마다, 또는 고르게 수렴하는 것과 같다고 진술한다. 증명은 확률측도의 공간이 약한-* 위상으로 콤팩트라는 것과 버코프의 정리를 쓴다. 이 항목은 측도 대신 연속함수 위의 불변 평균으로 정의하고, 콤팩트성 대신 주어진 조밀한 수열과 대각선 부분수열을 쓴다. (3)의 (ii)에서 평균이 어긋나는 궤도로 다른 불변 평균을 만드는 생각은 출처의 (1)에서 (2)로 가는 증명과 같다. 출처는 점 하나를 정해 두고, 이 항목은 n 마다 점을 달리 뽑는다. Theorem 6.1 은 불변인 보렐 확률측도가 있다는 것으로 (3)의 (i)에 해당하고, 4.1절의 궤도 한 바퀴에 고르게 준 확률은 (4)의 불변 평균에 해당한다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Lemma 6.1 (p.12)"
+    checked: original
+    note: "콤팩트 거리공간의 연속 사상에 불변인 확률측도가 있다는 것을, 점 하나의 궤도의 처음 N 개에 고르게 준 확률들의 집적점으로 보인다. (3)의 (i)에 해당한다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "부록 C, Theorem C.15 (p.231)"
+    checked: original
+    note: "콤팩트 거리공간에 불변인 확률측도가 있다는 크릴로프와 보골류보프의 정리이다. 확률측도를 T 로 옮긴 것들의 평균의 집적점을 잡는 증명이고, (3)의 (i)에 해당한다. 이어서 에르고딕인 측도가 하나뿐인지를 물음으로 던진다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
