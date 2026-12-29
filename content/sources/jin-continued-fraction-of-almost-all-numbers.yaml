@@ -1,0 +1,10 @@
+type: paper
+authors: [Alex Jin, Shreyas Singh, Zhuo Zhang, AJ Hildebrand]
+title: "On the Continued Fraction Expansion of Almost All Real Numbers"
+edition: "arXiv:2403.16761v1 (2024년 3월 25일)"
+year: 2024
+url: https://arxiv.org/abs/2403.16761
+arxiv: "2403.16761"
+access: open
+license: CC BY 4.0 (arXiv 초록 쪽의 라이선스 표시)
+note: "정규수와 보렐의 정리(p.2), 힌친의 정리와 가우스–쿠즈민 정리(p.3), 연분수 숫자의 빈도(p.9)를 증명 없이 진술한다. PDF 18쪽이고 인쇄 쪽 = PDF 쪽. PDF 의 sha256 604de1c53539671ab548b11c9722832999694cbc54fc8afa2effbeb0914ea45e."
