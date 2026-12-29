@@ -7,7 +7,7 @@ field: group-theory
 msc: ["20E15", "20A05"]
 level: undergrad
 summary: "군 G의 두 부분군 A, B와 그 정규부분군 A′, B′이 있을 때, A′(A∩B)를 A′(A∩B′)로 나눈 몫군과 B′(A∩B)를 B′(A′∩B)로 나눈 몫군이 동형임을 보인다. 두 몫군은 모두 A∩B를 (A′∩B)(A∩B′)로 나눈 몫군과 동형이다."
-requires: [group, subgroup, subgroup-examples, normal-subgroup, quotient-group, left-coset, product-of-subsets-of-a-group, group-homomorphism, homomorphism-kernel-and-image, first-isomorphism-theorem, group-isomorphism, second-isomorphism-theorem, number-groups, symmetric-group, alternating-group, lagrange-theorem, cycle-permutation, bezout-identity, least-common-multiple]
+requires: [group, internal-semidirect-product, subgroup, subgroup-examples, normal-subgroup, quotient-group, left-coset, product-of-subsets-of-a-group, group-homomorphism, homomorphism-kernel-and-image, first-isomorphism-theorem, group-isomorphism, second-isomorphism-theorem, number-groups, symmetric-group, alternating-group, lagrange-theorem, cycle-permutation, bezout-identity, least-common-multiple]
 proof: full
 sources:
   - ref: judson-abstract-algebra
@@ -83,7 +83,7 @@ $(ad)(a_1 d_1) = \bigl(a \cdot d a_1 d^{-1}\bigr)(d d_1)$입니다.
 :::
 
 :::proof
-**(1)** $x \in A(B \cap C)$이면 $x = ab$이고 $a \in A$, $b \in B \cap C$이다. $x \in AB$이고, $a \in A \subseteq C$와 $b \in C$에서 $x \in C$이다. 거꾸로 $x \in AB \cap C$이면 $x = ab$인 $a \in A$, $b \in B$가 있다. $a \in C$이므로 $b = a^{-1}x \in C$이다. 따라서 $b \in B \cap C$이고 $x \in A(B \cap C)$이다.
+**(1)** [[internal-semidirect-product|여부분군과 내부 반직곱]]의 (7)이다.
 
 **(2)** $D = A \cap B$로 두자. [[subgroup-examples|부분군의 예와 교집합]]의 (4)와 [[subgroup|부분군]]의 (6)에 의해 $D$는 $G$의 부분군이고 군 $A$와 군 $B$의 부분군이다.
 
