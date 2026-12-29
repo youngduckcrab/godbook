@@ -84,6 +84,7 @@
 - **행렬군과 리 대수 입문**: `rotation-about-an-axis` 의 Rot(u, θ) 는 ℝ³ 의 회전이고 R_x(t) 는 ℂ² 의 유니터리이다. 유니터리가 정하는 ℝ³ 의 사상은 `bloch-ball` (6)에 있고 내적을 보존한다는 것까지다.
 - **계산 복잡도 입문**(`computational-complexity-intro.md`): 불 **회로**(`boolean-circuit`)의 게이트는 0/1 의 셈이고, 집합 𝒢_p 는 읽는 번호가 p 이하인 게이트 전체이다. 언어의 모임 𝖯 는 위상 게이트 𝖯(α)와 글자가 같다. 신탁 튜링 기계가 언어를 **묻는다**(`oracle-turing-machine`)는 것과 여기의 "한 번 묻는다"는 다르다. 거기서는 0/1 단어의 자리마다 더하기를 ⊕ 로 쓴다. "다항 시간"은 거기서 정의되었지만 양자 회로의 다항 시간이나 BQP 는 두 강의 모두 정의하지 않았다.
 - 블록 설계와 유한기하(`block-designs-and-finite-geometry.md`)와 겹치는 것: 그 강의의 **아다마르 행렬**(`hadamard-matrix`)은 성분이 1 이나 −1 이고 1/√2 을 곱하지 않는다. 𝖧𝖺𝖽_k 는 위수가 2^k 인 행렬이고 이 강의의 𝖧 와 다르다.
+- 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: 베타밀도 β_{a,b}(`gamma-and-beta-densities`)는 벨 기저 β_{ab} 가 아니고, 사전밀도 ρ(`conjugate-priors`)는 밀도작용소가 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

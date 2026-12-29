@@ -14,6 +14,18 @@ sources:
     loc: "11.2절 Main Theorems and Proofs, Theorem 11.8 (p.84); 11.3절, Example 11.15 (p.85)"
     checked: original
     note: "Theorem 11.8 은 자연모수 집합이 열린집합인 자연 꼴의 지수족(모수가 여럿이어도 된다)에서 로그우도가 순오목이고, 최대우도추정량이 있으면 하나뿐이며, 우도방정식이 자연통계량의 이론 평균과 표본평균을 같게 놓는 식이라는 것을 증명한다. 이 항목은 모수가 하나인 경우만 다루고, 그 식의 해가 없으면 최대우도추정값도 없다는 것과 우도의 차의 식 (1)의 (iii)을 더한다. Example 11.15 는 코시 밀도의 우도에 봉우리가 여럿 있을 수 있다는 것을 말한다."
+  - ref: guney-theory-of-statistics
+    loc: "8.3절 Example 8.14 (p.66); 11.3절 Example 11.11 (p.85); 11.4.3절 (p.87–88); 12.11절 Exercise 12.1 (p.104); 15.3절 Example 15.8 (p.124)"
+    checked: original
+    note: "Example 15.8 은 포아송 표본에서 로그우도의 차의 두 배를 표본평균으로 적고, 표본평균이 0 일 때의 값도 적는다. (1)의 (iii)을 포아송분포에 쓴 식이고, 예시 '로그우도가 얼마나 낮은지 재기'가 같은 양을 셈한다. Example 11.11 은 베르누이 표본에서 앞면이 한 번도 나오지 않으면 열린구간에 최대우도추정값이 없다고 적는다. 11.4.3절은 코시 밀도의 로그우도에 극대점이 둘 이상 있는 자료를 수로 보이고, 반례 '지수족이 아니면 최대우도추정값이 둘일 수 있습니다'가 이와 같은 현상을 다룬다. Example 8.14 와 Exercise 12.1 은 (4)의 (iii)의 지수분포를 다룬다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "6강 1절, Example 2 (p.3); 10강 1절, Example 2 (p.3)"
+    checked: original
+    note: "6강의 Example 2 는 지수분포의 비율의 최대우도추정량이 표본평균의 역수임을 구한다. (4)의 (iii)이다. 10강의 Example 2 는 포아송 표본의 로그우도의 차의 두 배를 적는다. (1)의 (iii)을 포아송분포에 쓴 식이다."
+  - ref: statproofbook
+    loc: "P/poiss-mle (Maximum likelihood estimation for Poisson-distributed data)"
+    checked: original
+    note: "포아송분포의 최대우도추정값이 표본평균임을 로그우도를 미분해 얻는다. (4)의 (i)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

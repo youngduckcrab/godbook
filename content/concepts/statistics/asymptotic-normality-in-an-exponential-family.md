@@ -18,6 +18,18 @@ sources:
     loc: "6강 1절 Consistency and asymptotic normality, Theorem 2 (p.2–3), Example 3 (p.3–4)"
     checked: original
     note: "Theorem 2 가 같은 정리의 일반적인 꼴이고, 증명은 개요만 적는다. Example 3 은 균등분포의 최댓값에 표본의 크기를 곱한 오차가 지수분포로 수렴한다는 것을 계산해, 매끄러움이 없으면 점근 정규성이 깨질 수 있음을 보인다. 이 항목의 반례가 같은 모형이다."
+  - ref: guney-theory-of-statistics
+    loc: "12.9절 Remark 12.31 (p.103); 15.3절 Example 15.8 (p.124)"
+    checked: original
+    note: "Example 15.8 은 포아송 표본에서 로그우도의 차의 두 배를 적고 카이제곱분포로 어림한다. (4)의 예이다. Remark 12.31 은 오즈의 추정량이 유한한 표본에서 기댓값이 무한대이면서도 점근분포를 가진다고 적고, 확인 질문 '이 정리에서 최대우도추정량의 분산이 1/(nI) 로 간다고 할 수 있나요?'가 이와 같은 발상이다. Example 12.22 가 다루는 오즈의 로그가 예시 '동전의 로그오즈에 대한 신뢰구간'의 모수이다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "6강 1절, Example 1 (p.3); 10강 1절 Theorem 1 (p.2), Example 2 (p.3), 2절 Wald test (p.3–6); 11강 3절 Example 3 (p.6–7)"
+    checked: original
+    note: "10강의 Theorem 1 은 모수가 하나이고 귀무가설이 점 하나일 때 로그우도의 차의 두 배가 자유도 1 의 카이제곱분포로 수렴한다는 것이고, (4)가 지수족에서 이것이다. Example 2 는 포아송 표본에서의 식이다. 2절은 정보량을 추정량으로 바꾸어 표준화한 오차가 표준정규분포로 수렴한다는 것을 쓰고, (3)이 이와 같은 꼴이다. 6강의 Example 1 은 최대우도추정량이 평균을 가지지 않아도 점근 정규일 수 있음을 보이고, 확인 질문 '이 정리에서 최대우도추정량의 분산이 1/(nI) 로 간다고 할 수 있나요?'가 이와 같은 발상이다. 11강의 Example 3 은 베르누이 표본에서 오즈의 근사 신뢰구간과, 로그우도의 차로 만든 신뢰집합을 구한다. 예시 '동전의 로그오즈에 대한 신뢰구간'은 오즈의 로그를 다룬다."
+  - ref: statproofbook
+    loc: "P/llr-wilks (Wilks' theorem for nested regular models); P/ci-wilks (Construction of confidence intervals using Wilks' theorem)"
+    checked: original
+    note: "P/llr-wilks 는 모수가 여럿인 매끄러운 모형에서 로그우도의 차의 두 배가 카이제곱분포로 수렴한다는 것이고, P/ci-wilks 는 그것으로 근사 신뢰집합을 만든다. (4)는 모수가 하나인 지수족의 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

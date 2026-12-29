@@ -39,6 +39,7 @@
 - **램지 강의·정보이론 입문과 겹치는 것**: 램지 강의의 `tail-bound-for-random-signs` 는 이 강의의 공정한 부호의 합 T_m 의 꼬리를 어림한다. 투란 그래프 T_r(n), 채널 W, 판데르바르던 수 \operatorname{W}(r, k) 는 T_m, W_n 과 다르고, 정보이론의 v, v_p 는 정보량의 분산이다(`ramsey-and-probabilistic-method.md`, `information-theory-intro.md`).
 - **랴푸노프**: 이 강의의 랴푸노프 조건과 동역학계 입문(`dynamical-systems-intro.md`)의 랴푸노프 함수는 이름만 같다. 정규분포의 φ, Φ 와 한 단계 방법의 해 φ, 증분함수 Φ(수치해석 입문(`numerical-analysis-intro.md`))도 다르다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 치환의 뒤집힘은 순서쌍 (i, j) 의 것이고 **하강**(`half-open-decomposition-examples`)은 이웃한 두 자리의 것이다.
+- 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: **피어슨의 정리**의 Q_n, 글리벤코–칸텔리의 D_n 은 `studentized-central-limit-theorem` 의 Q_n, D_n 과 다르다. 그 강의의 **정확한 신뢰구간**(`quantiles-and-exact-confidence-intervals`)은 n 마다 확률이 꼭 1 − α 이고, 이 강의의 CI_n 은 극한에서만 그렇다. 여러 변수의 중심극한정리(`central-limit-theorem-in-several-variables`) (3)의 시험함수는 유계인 연속함수이면 된다.
 
 ## 증명되어 번호로 인용하는 것
 

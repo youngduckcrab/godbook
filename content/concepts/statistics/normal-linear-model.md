@@ -18,6 +18,14 @@ sources:
     loc: "5.1절, Theorem 5.1 과 Theorem 5.2 (p.36); 5.2절, Theorem 5.3 (p.37); 5.5절, 연습문제 5.1 (p.47)"
     checked: original
     note: "정규분포를 가정한 선형모형에서 최소제곱추정량과 분산의 추정량의 결합분포와, 계수의 일차결합을 표준화한 비의 t분포를 적는다. (3)과 (4)의 계수가 가득한 경우이다. 연습문제 5.1 은 (5)의 두 추정량이 최대우도추정량임을 보이게 한다."
+  - ref: guney-theory-of-statistics
+    loc: "17.1절 Definition 17.1 (p.139); 17.3절 Corollary 17.14 (p.142); 17.5절 Example 17.22 (p.144)"
+    checked: original
+    note: "Definition 17.1 의 끝이 오차가 정규분포를 따르는 정규 선형모형을 정한다. Example 17.22 는 단순회귀의 기울기의 추정량과 분산을 구하고, 예시 '단순회귀의 기울기'가 같은 모형이다. Corollary 17.14 는 t분포로 평균의 신뢰구간과 새 관측의 예측구간을 만든다."
+  - ref: statproofbook
+    loc: "P/mlr-olsdist (Distributions of estimated parameters, fitted signal and residuals in multiple linear regression upon ordinary least squares); P/mlr-ind (Independence of estimated parameters and residuals in multiple linear regression); P/mlr-rssdist (Distribution of residual sum of squares in multiple linear regression with weighted least squares); P/mlr-t (t-test for multiple linear regression using contrast-based inference); P/mlr-mle (Maximum likelihood estimation for multiple linear regression)"
+    checked: original
+    note: "차례로 최소제곱추정량의 분포, 잔차와의 독립, 잔차제곱합의 카이제곱분포, 일차결합의 t분포, 최대우도추정량이다. (3), (4), (5)의 계수가 가득한 경우이고, P/mlr-olsdist 를 뺀 넷은 오차의 공분산행렬이 σ² V 인 모형에서 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

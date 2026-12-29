@@ -34,6 +34,7 @@
 - **정보이론 입문·램지 강의와 겹치는 글자**: 정보이론의 엔트로피 \operatorname{H}(X) 와 이진 엔트로피 h(t)(곧은 글자)는 확률 생성함수 h_X, 초기하 분포 h_{N,K,n} 과 다르고, P^n 은 A^n 위의 곱 확률이지 이 강의의 P_n(n번째 공간의 확률)이 아니다. 램지 강의의 무작위 그래프는 표본점이 변의 집합 E 이고 확률을 P_{n,p} 로 쓴다. 거기의 "사건의 모임 전체와 독립"과 이 강의의 서로 독립의 관계는 `independence-from-a-family-of-events` (3)(`information-theory-intro.md`, `ramsey-and-probabilistic-method.md`).
 - 게임이론 입문(`game-theory-intro.md`)과 겹치는 것: 전략 프로필의 집합이 이 강의의 Seq(S_1, …, S_N) 이고 혼합 전략의 이득은 곱 확률공간의 기댓값이다. m_e, m_i, m^{π,w} 는 확률 질량 함수가 아니다. 상관 균형은 상관계수와 다른 말이다.
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 **상관** μ(A ∩ T^{-k}(B))(`ergodic-map`)는 확률이고 상관계수나 공분산이 아니다. 큰 수의 **강법칙**(`strong-law-of-large-numbers`)은 무한 열의 집합대수 확률공간 하나 위에서 진술하고, 이 강의의 약한 큰 수의 법칙은 n 마다 다른 이산 확률공간 위에서 진술한다. 그 강의의 "집합대수 확률공간"은 이산 확률공간보다 넓은 말이다.
+- 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: 그 강의의 **밀도의 뜻으로 독립**(`independence-and-samples-with-densities`)은 밀도가 있는 통계량의 말이고 이 강의의 독립과 다른 정의이다. 연속형의 **사건**은 표본공간의 부분집합 가운데 일부이다. 표본평균은 X̄_n 으로 쓰고 이 강의의 S̄_n 에 해당한다. 자연모수 η 는 음이항분포 η_{r,p} 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

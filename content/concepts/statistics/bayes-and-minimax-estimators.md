@@ -11,13 +11,25 @@ requires: [conjugate-priors, statistical-model, estimator-bias-and-mean-squared-
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "19.1절, Definition 19.4 (p.161); 19.2절, Theorem 19.10 (p.162); 20.1절, Definition 20.3 (p.175), Definition 20.4 (p.175–176); 20.2절, Theorem 20.6, Corollary 20.7, Theorem 20.8, Remark 20.10 (p.176); 20.3절, Example 20.13 (p.177), Example 20.14 (p.177–178); 20.4절, 20.4.1 (p.178)"
+    loc: "19.1절, Definition 19.4 (p.161); 19.2절, Theorem 19.10 (p.162); 20.1절, Definition 20.3 (p.175), Definition 20.4 (p.175–176); 20.2절, Theorem 20.6, Corollary 20.7, Theorem 20.8, Remark 20.10 (p.176); 20.3절, Example 20.13 (p.177), Example 20.14 (p.177–178); 20.4절, 20.4.1 (p.178–179)"
     checked: original
     note: "Definition 19.4 가 베이즈 위험과 베이즈 추정량을, Definition 20.3 이 최소최대를 정한다. Theorem 19.10 의 1 이 (2)의 사후평균이다. Theorem 20.6 과 Corollary 20.7 이 (3)의 (iii), Theorem 20.8 이 (3)의 (ii)에 해당한다. 출처는 사전밀도의 열과 상극한으로 적고, 이 항목은 사전밀도의 집합과 상한으로 적는다. (4)는 Example 20.14, (5)는 Example 20.13 의 앞부분이다. 출처는 적분의 순서를 푸비니 정리로 바꾸고, 이 항목은 위험 조건을 두고 상자마다 적분가능한 함수의 반복적분으로 바꾼다. 20.4.1 은 n = 16 에서 앞면의 비율, 균등한 사전밀도의 베이즈 추정량, 최소최대 추정량의 위험을 견준다. 예시 '동전을 아홉 번 던질 때' 와 반례 '균등한 사전밀도의 베이즈 추정량' 은 같은 추정량들을 n = 9 에서 견준다. Remark 20.10 이 제곱오차에서 베이즈 추정량이 하나로 정해지는 까닭을 적는다."
   - ref: statproofbook
     loc: "P/post-meansqr (Posterior mean is optimal under squared error loss)"
     checked: original
-    note: "사후밀도에 관한 제곱오차의 평균을 사후분산과 사후평균에서 떨어진 거리의 제곱의 합으로 나눈다. (2)의 증명에서 x 마다 쓰는 식이 이것이다."
+    note: "사후밀도에 관한 제곱오차의 평균을 사후분산과 사후평균에서 떨어진 거리의 제곱의 합으로 나눈다. (2)의 증명에서 x 마다 쓰는 식이 이것이다. 모수의 제곱의 평균이 유한할 때 사후평균이 베이즈 위험도 가장 작게 한다고 적는다."
+  - ref: guney-theory-of-statistics
+    loc: "19.2절 Theorem 19.10 의 2 (p.162); 20.1절 Definition 20.5 (p.176); 20.7절 Exercise 20.1–20.3 (p.182, 풀이 p.235)"
+    checked: original
+    note: "Theorem 19.10 의 2 는 절댓값 오차에서 사후밀도의 중앙값이 베이즈 추정량이라는 것으로, 확인 질문 '사후평균이 베이즈 추정량인 것은 제곱오차를 쓰기 때문일까요?'가 이와 이어진다. Exercise 20.2 는 n = 100 에서 최소최대 추정량의 위험이 비율의 위험보다 작은 성공 확률의 범위를 묻고, 예시 '동전을 아홉 번 던질 때'가 n = 9 에서 같은 비교를 한다. Exercise 20.3 은 제곱오차에서 베이즈 위험이 유한한 베이즈 추정량은 위험이 0 인 경우를 빼면 불편추정량일 수 없음을 보이게 하며, 확인 질문 '앞면의 비율 $x/n$은 $(0, 1)$ 위의 어떤 사전밀도에 관한 베이즈 추정량일까요?'의 답을 다른 길로 준다. Exercise 20.1 은 제곱오차를 모수로 나눈 손실에서 포아송 표본평균이 최소최대임을 묻는다. 예시 '포아송분포의 평균에서는 최대 위험이 모두 무한대이다'는 나누지 않은 제곱오차를 쓴다. Definition 20.5 는 위험이 상수인 추정량에 이름을 붙인다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "3강 (p.5–7), Example 5 (p.5, 7); 7강 3절 Bayesian decisions (p.6), 4절 (p.7), Remark 2 (p.7–8), Theorem 3 과 그 증명 (p.11)"
+    checked: original
+    note: "3강 p.5–6 이 위험의 평균과 최대 위험으로 추정량을 고르는 두 기준을 정한다. 7강 p.6 은 제곱오차에서 사후평균이, 절댓값 오차에서 사후밀도의 중앙값이 답임을 적고, p.7 은 관측값마다 가장 작게 하는 결정이 위험의 평균도 가장 작게 함을 적분의 순서를 바꾸어 보인다. (2)와 같은 방법이다. Theorem 3 은 관측이 하나이고 분산이 1 인 정규평균에서 관측값이 최소최대임을, 정규 사전밀도의 베이즈 위험을 하한으로 쓰고 분산을 키워 증명한다. (5)와 (3)의 (ii)가 이 방법이다. Remark 2 는 베이즈 추정량이 대개 불편추정량이 아니며, 정규평균의 사후평균은 최대 위험이 무한대라고 적는다."
+  - ref: statproofbook
+    loc: "D/risk-fct (Risk function and Bayes risk)"
+    checked: original
+    note: "위험함수와, 그것을 사전분포로 평균한 베이즈 위험의 정의이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

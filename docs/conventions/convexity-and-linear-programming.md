@@ -40,6 +40,7 @@
 - 조르당 곡선 정리와 평면의 위상(`plane-topology.md`)의 **카라테오도리의 연장 정리**(`caratheodory-extension-theorem`, 쌍정칙 함수의 경계까지의 연장)는 볼록 껍질의 카라테오도리의 정리와 다르고, **횡단 선분**(`transversal-segment`)은 공통 횡단선과 다르다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: **다포체**(`polytope`)는 공집합이 아닌 유계 다면체이고, 그 강의에서는 차원이 0 인 면을 **꼭짓점**이라 하며 극점과 같다(`faces-by-active-inequalities` (5)). 등호의 번호 I(x) 를 집합에 대한 I(X) 로 넓혔다. 다포체의 면의 이론과 극쌍대는 이제 그 강의에 있다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **놀이**(`two-player-game-strategies`)는 두 사람이 한편이고 성공 확률이 하나인 것이라 행렬 게임(`matrix-game`)이 아니다.
+- 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: **최소최대 추정량**(`bayes-and-minimax-estimators`)은 최대 위험이 가장 작은 추정량이고, 행렬 게임의 최소최대 정리를 쓰지 않는다.
 
 ## 증명되어 번호로 인용하는 것
 

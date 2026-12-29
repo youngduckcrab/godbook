@@ -14,9 +14,17 @@ sources:
     checked: original
     note: "Definition 11.1 이 우도함수와 로그우도, Definition 11.3 이 최대우도추정량이다. 출처의 정의는 모든 자료에서 최댓값을 갖는 통계량을 말하고, 이 항목은 최댓값을 갖는 모수가 없는 자료를 빼고 정의역을 정할 수 있게 한다. Definition 11.4 와 Theorem 11.5 가 일대일이 아닌 함수에 대한 유도된 우도와 불변성이고 (2)의 (ii)이다. Proposition 11.7 이 (3)이다. 출처는 충분통계량이고 최댓값을 갖는 모수가 하나뿐이라고 가정한다. 이 항목은 인수분해의 식만 가정하고 최댓값을 갖는 모수 전체의 집합으로 적는다. Example 11.9 는 정규표본을 미분과 헤세 행렬로 다루고, 이 항목은 로그의 부등식으로 다룬다. Example 11.10 이 (6), Example 11.11 이 (5)의 끝값에서 생기는 문제이다. Example 11.12 는 최댓값을 갖는 모수가 여럿인 다른 예이다."
   - ref: kolesar-eco517-lecture-notes
-    loc: "5강 1절 Maximum likelihood (p.1–3), Remark 3 과 그 아래의 문단, Example 1 (p.2), Example 2 (p.3)"
+    loc: "5강 1절 Maximum likelihood (p.1–3), Remark 3 과 그 아래의 문단, Example 1 (p.2–3), Example 2 (p.3)"
     checked: original
-    note: "p.2 가 최대우도추정량과 로그우도, 점수를 정하고, Remark 3 이 충분통계량과의 관계를 말한다. 그 아래의 문단은 길이가 1 인 구간의 균등분포에서 최댓값을 갖는 모수가 구간 하나를 채우는 것을 적는다. 이 항목의 예시는 구간을 다르게 잡은 같은 모형이다. Example 1 이 정규표본, Example 2 가 균등분포이다."
+    note: "p.2 가 최대우도추정량과 로그우도, 점수를 정하고, Remark 3 이 충분통계량과의 관계를 말한다. 그 아래의 문단은 길이가 1 인 구간의 균등분포에서 최댓값을 갖는 모수가 구간 하나를 채우는 것을 적는다. 이 항목의 예시는 구간을 다르게 잡은 같은 모형이다. Example 1 이 정규표본, Example 2 가 균등분포이다. p.3 은 모수의 함수의 최대우도추정량이 최대우도추정량을 그 함수에 넣은 것이라는 불변성을 적고 변동계수에 쓴다. (2)가 이것이다."
+  - ref: guney-theory-of-statistics
+    loc: "11.1절 Remark 11.2 (p.83); 11.2절 Remark 11.6 (p.84); 11.3절 Example 11.11, 11.13 (p.85); 11.7절 Exercise 11.1 (p.88, 풀이 p.227); 9.7절 Exercise 9.2 (p.75, 풀이 p.226)"
+    checked: original
+    note: "Remark 11.6 은 분산의 최대우도추정량의 제곱근이 표준편차의 최대우도추정량이라고 적고, 예시 '정규표본의 표준편차와 분산'이 같은 내용이다. Example 11.11 은 앞면이 한 번도 나오지 않으면 열린구간 (0, 1) 에 최대우도추정값이 없다고 적고, 반례 '모두 뒷면일 때 열린구간에서 찾기'가 같은 대상이다. Example 11.13 은 정규분포의 꼬리 확률과 베르누이 분포의 오즈에 불변성을 쓴다. Exercise 11.1 은 포아송 표본에서 값이 0 일 확률의 최대우도추정량을 묻고, 확인 질문 '포아송분포의 모수가 λ 이고 최대우도추정값이 3 이면, 값이 0 일 확률의 최대우도추정값은 무엇인가요?'가 같은 물음이다. Remark 11.2 는 우도가 모수의 확률분포가 아니며 비만 뜻을 가진다고 적는다. Exercise 9.2 의 모형은 길이가 1 인 구간의 균등분포로, 예시 '최대우도추정값이 구간을 채우는 모형'과 같은 종류이다."
+  - ref: statproofbook
+    loc: "D/mle (Maximum likelihood estimation); P/bin-mle (Maximum likelihood estimation for binomial observations); P/ug-mle (Maximum likelihood estimation for the univariate Gaussian); P/ugkv-mle (Maximum likelihood estimation for the univariate Gaussian with known variance); P/mle-bias (Maximum likelihood estimation can result in biased estimates)"
+    checked: original
+    note: "P/ug-mle 와 P/ugkv-mle 가 (4), P/bin-mle 가 (5)의 추정값을 로그우도를 미분해 얻는다. P/mle-bias 는 정규표본에서 분산의 최대우도추정량이 불편추정량이 아님을 예로 든다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

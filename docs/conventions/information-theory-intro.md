@@ -67,6 +67,7 @@
 - 게임이론 입문(`game-theory-intro.md`)과 겹치는 것: 그 강의의 혼합 전략은 이 강의의 PM(S_i) 의 원소이다. 만장일치 게임 𝐮_T 는 균등 분포 𝐮_n 과, "강하게/약하게/혼합 지배한다"는 "p 가 q 로 지배된다"와 다르다. 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 지배 순서 ⊵ 도 다른 말이다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 일반 측정과 크라우스 족은 이 강의의 채널 W 가 아니고, 그 강의는 "채널"이라는 말을 쓰지 않는다.
 - 가군 2(`modules-2.md`)와 겹치는 것: Ext_n(u) 는 기호열의 집합이고 그 강의의 Ext_ε(N), Ext¹_R(M, N)(`first-ext-module`)은 가군에 관한 것이다.
+- 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: 피셔 정보량 I(θ)(`fisher-information`)는 정보량 −ln p(a) 도 상호정보량 I(X; Y) 도 아니다. **우도**(`maximum-likelihood-estimator`)는 이 강의의 최대 우도 복호와 말을 맞춘 것이고, 네이만–피어슨 꼴의 문턱은 문턱 복호의 문턱과 따로 정한 말이다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -21,6 +21,18 @@ sources:
     loc: "8강 1절 Hypotheses, 2절 Testing (p.1–3)"
     checked: original
     note: "1절이 단순가설과 복합가설을, 2절이 두 가지 오류와 검정력 함수, 크기, 유의수준을 정한다. 2절의 검정은 값이 0 과 1 뿐인 함수로 시작한다."
+  - ref: guney-theory-of-statistics
+    loc: "13.2절 Corollary 13.8 (p.107); 13.6절 Remark 13.22, 13.24 (p.114)"
+    checked: original
+    note: "Remark 13.22 는 귀무가설을 기각하지 못한 것이 귀무가설이 맞다는 뜻이 아니며 검정력이 낮은 검정은 자주 기각하지 못한다고 적는다. 확인 질문 '첫째 예의 기각역이 {3} 인 검정에서 앞면이 두 번 나와 기각하지 않았습니다. 동전이 치우치지 않았다고 결론지어도 되나요?'가 이와 같은 내용이다. Remark 13.24 는 p값이 귀무가설이 맞을 확률이 아니라고 적고, 확인 질문 '유의수준 1/20 인 검정에서 기각했다면 귀무가설이 맞을 확률은 1/20 이하인가요?'가 이와 같은 발상이다. Corollary 13.8 의 증명은 값이 유의수준으로 일정한 검정과 견준다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "8강 1절 Example 1, 2 (p.1), 2.1절의 번호 붙은 목록 (p.5); 9강 1절 (p.1), 3절 Example 4 (p.5)"
+    checked: original
+    note: "9강의 1절은 기각할 확률을 값으로 하는 임의화한 검정을 정한다. Example 4 는 정규평균의 양쪽 대립가설에 균일최강력검정이 없음을 보이고, 반례 '모든 대립가설에서 한꺼번에 가장 좋은 검정은 없을 수 있다'가 이와 같은 발상이다. 8강 p.5 의 목록은 p값과 유의수준을 귀무가설이 맞을 확률로 읽는 오해를 든다."
+  - ref: statproofbook
+    loc: "D/test (Statistical hypothesis test); D/size (Size of a statistical test); D/power (Power of a statistical test); D/hyp-simp (Simple and composite hypothesis)"
+    checked: original
+    note: "귀무가설과 대립가설, 단순가설과 복합가설, 검정의 크기와 검정력의 정의이다. D/size 는 복합 귀무가설의 크기를 상한으로 정하고, 이 항목의 정의가 이와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

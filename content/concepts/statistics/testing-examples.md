@@ -18,6 +18,18 @@ sources:
     loc: "13.4절 Example 13.18 (p.109), Example 13.19 (p.109–110)"
     checked: original
     note: "Example 13.18 의 표본 크기의 식이 (4)의 (iii)에 대응한다. Example 13.19 는 포아송 표본의 두 단순가설에서 임의화한 최강력검정을 셈하고, 예시 '포아송 표본에서 유의수준 1/20 맞추기'가 같은 방법을 다른 수로 쓴다."
+  - ref: guney-theory-of-statistics
+    loc: "13.4절 Example 13.17 (p.109); 13.5.2절 (p.111–112); 13.8절 Exercise 13.2 (p.114, 풀이 p.229); 14.3절 Example 14.9 (p.118); 14.4.2절 (p.119), Figure 14.1 (p.120)"
+    checked: original
+    note: "Example 13.17 은 분산을 아는 정규표본의 한쪽 검정과 그 검정력의 식을 구하고, (4)의 (i)이 이것이다. Example 14.9 와 Exercise 13.2 는 이항분포의 한쪽 검정과 임의화를 다루고, (2)의 (i)과 같은 상황이다. 13.5.2절은 임의화한 포아송 검정의 크기를 수로 확인한다. 14.4.2절과 Figure 14.1 은 정규평균에서 한쪽 z검정과 양쪽 z검정의 검정력을 견주고, 예시 '양쪽 z검정이 치르는 값'이 같은 비교를 다른 수로 한다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "8강 2절 Example 1 의 이어지는 부분 (p.4); 9강 Example 1 (p.2, 4), Example 3 (p.3, 4), Example 4 (p.5)"
+    checked: original
+    note: "9강의 Example 1 이 (4)의 한쪽 z검정, Example 3 이 (2)의 베르누이 표본의 임의화한 검정, Example 4 가 (5)의 양쪽 가설이다. 8강의 Example 1 은 한쪽 z검정의 임계값을 유의수준에 맞춘다."
+  - ref: statproofbook
+    loc: "P/ug-ttest1power (Power analysis, minimum detectable effect and minimum required sample size for a one-sample t-test)"
+    checked: original
+    note: "한쪽 검정의 검정력과 필요한 표본의 크기를 표준정규분포의 분위수로 적은 식이 (4)의 (i), (iii)과 같은 꼴이다. 출처는 σ 를 모르는 t검정의 식으로 적고, 이 항목은 σ 를 아는 z검정을 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
