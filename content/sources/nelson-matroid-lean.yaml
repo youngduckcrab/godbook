@@ -1,0 +1,9 @@
+type: web
+authors: [Peter Nelson]
+title: "Matroid — Lean 4 의 매트로이드 라이브러리"
+edition: "GitHub 저장소 apnelson1/Matroid, 커밋 8f0511ddd2c36691ff9353a04057b23b46d31e7b (2026-12-28)"
+year: 2026
+url: https://github.com/apnelson1/Matroid
+access: open
+license: Apache License 2.0 (저장소의 LICENSE)
+note: "Lean 4 의 형식 증명 원본이다. 쪽 번호가 없으므로 위치는 '<경로>:<줄>'로 적는다. 교집합 정리(Matroid/Intersection.lean), 회로·닫힘·플랫·계수의 공리(Matroid/Axioms/), 플랫의 격자(Matroid/Flat/Lattice.lean), 그래프 매트로이드(Matroid/Graphic.lean)를 본다. 라도의 정리의 충분성은 주석으로 막힌 옛 코드(Intersection.lean:168–221)뿐이라 형식 증명이 아니다. sha256: Matroid/Intersection.lean 027eba2a98eaafd26c681fd5e9b85463c1b100c625467881b382d2a3f5ac3b35, Matroid/Axioms/Circuit.lean ba08e5dadf0757eb175efb1ba12e2d754203083e4504813969665e26bc68b0cd, Matroid/Axioms/Closure.lean 4649d1d22861aab5377d26c3324724352cc354798873ea105abb40bc14a95915, Matroid/Axioms/Flat.lean 017e9d64a923fb6c2009da61ec87228aef3d2ba7a3c73df1418d069523fd9044, Matroid/Axioms/Rank.lean cbd43360d117985ec23f0e5007d4fe4e6eac7b94f10e746b59d4dfd795c69cc8, Matroid/Flat/Lattice.lean c2d5d7eb5930fefd6c4c4463c7dee7c654814b7edc7bab4c58584bb3e5d147b9, Matroid/Graphic.lean ddd40dd5aa8027eeb9030ea092867962dc48813f31b99677c94487c5ae9f3d32."

@@ -1,0 +1,10 @@
+type: paper
+authors: [Federico Ardila-Mantilla]
+title: "The geometry of geometries: matroid theory, old and new"
+edition: "arXiv:2111.08726"
+year: 2021
+url: https://arxiv.org/abs/2111.08726
+arxiv: "2111.08726"
+access: open
+license: "CC BY 4.0 (arXiv 초록 쪽)"
+note: "arXiv PDF 31쪽(sha256 4876cfa6fed66cf11f6e78576e2c9e9cccd7da2976329383a06f3c5b524a6539). 인쇄 쪽 = PDF 쪽. loc 은 '<절 번호와 제목>, p. <쪽>'. 개관 논문이라 2–4절(p.2–11)의 정의와 성질은 대부분 증명 없이 적혀 있다. 예 (2.1) 은 기저가 abc, abd, abe, acd, ace 인 매트로이드이다. 끊긴 회로는 가장 작은 원소를 뺀 것이다."

@@ -1,0 +1,10 @@
+type: paper
+authors: [Eric Katz]
+title: "Matroid theory for algebraic geometers"
+edition: "arXiv:1409.3503"
+year: 2014
+url: https://arxiv.org/abs/1409.3503
+arxiv: "1409.3503"
+access: open
+license: "arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
+note: "arXiv PDF 74쪽(sha256 c0d5e3dfde7b4289f3fb42c1c1dbbb1be50527ef7106d33a1b2500ea41e0283f). 인쇄 쪽 = PDF 쪽(쪽 머리글). loc 은 '<절 번호와 제목>, <번호>, p. <쪽>'. 3–5절(p.7–19)이 매트로이드의 정의들, 예, 삭제·축약·쌍대이고 7.1절(p.25–28)이 특성다항식과 터트 다항식이다. 동치인 정의 사이의 증명은 거의 없다. 열린 라이선스가 아니므로 문장을 옮기지 않는다."

@@ -1,0 +1,10 @@
+type: paper
+authors: [Darij Grinberg]
+title: "Generalized Whitney formulas for broken circuits in ambigraphs and matroids"
+edition: "arXiv:1604.03063v3 (version 2.1, June 17, 2026)"
+year: 2026
+url: https://arxiv.org/abs/1604.03063
+arxiv: "1604.03063"
+access: open
+license: "CC0 1.0 (arXiv 초록 쪽)"
+note: "arXiv PDF 99쪽(sha256 6d90e37e6d7919c18941a4300734b108591ce6b317079f095874a0011418f1f1). 인쇄 쪽 = PDF 쪽(쪽 아래의 번호). loc 은 '<절 번호와 제목>, <번호>, p. <쪽>'. 8절(p.70–97)이 유한 매트로이드를 독립집합의 공리로 정의하고 계수 함수, 플랫, 닫힘, 플랫의 격자, 특성다항식을 증명과 함께 다룬다. 이 책의 ℕ 은 0 을 품는다. 고리가 있는 매트로이드에서 특성다항식을 두 가지(χ_M 과 물결표를 붙인 것)로 나누는데, 부분집합의 합으로 쓴 것은 물결표를 붙인 쪽이다. 이 사이트의 그래프는 단순 그래프뿐이다."
