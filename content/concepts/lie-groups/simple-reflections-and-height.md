@@ -11,13 +11,13 @@ requires: [root-system, two-roots-in-a-root-system, base-of-a-root-system, group
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "21.4절 Positive and simple roots, Corollary 21.19 뒤의 문단 p.108; 22.3절 Length of an element of the Weyl group, Example 22.12, Proposition 22.13 과 증명 p.112"
+    loc: "21.4절 Positive and simple roots, Corollary 21.19 뒤의 문단 p.108; 22.3절 Length of an element of the Weyl group, Example 22.12, Proposition 22.13 과 증명 p.112; 23.7절 The elements ρ and ρ^∨ p.118"
     checked: original
-    note: "높이의 정의는 p.108 의 것이다. Example 22.12 는 (1)의 (ii)를 바일 방을 가르는 초평면의 개수로 얻고, 이 항목은 계수의 부호를 비교해 얻는다. Proposition 22.13 과 그 증명은 (2)와 같다. 출처는 (ρ, α_i^∨) = 1 로 적는다."
+    note: "높이의 정의는 p.108 의 것이고, 출처는 양근에 대해서만 정한다. Example 22.12 는 (1)의 (ii)를 바일 방을 가르는 초평면의 개수로 얻고, 이 항목은 계수의 부호를 비교해 얻는다. Proposition 22.13 과 그 증명은 (2)와 같다. 출처는 (ρ, α_i^∨) = 1 로 적는다. 예 '이웃한 좌표의 차를 더하기' 의 높이 j − i 는 p.108 에도 있다. 예 '길이가 다른 단순근의 ρ' 는 23.7절의 B_n 의 ρ 에서 n = 2 인 경우이다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "2.2절 Lie algebras of Cartan–Killing type, Lemma 2.2.13 과 증명 p.59; 2.3절 The Weyl group, Lemma 2.3.4 (Key Lemma) 와 증명 pp.64–65, Remark 2.3.5 p.65"
+    loc: "2.2절 Lie algebras of Cartan–Killing type, Remark 2.2.4 p.54, Lemma 2.2.13 과 증명 p.59; 2.3절 The Weyl group, Lemma 2.3.4 (Key Lemma) 와 증명 pp.64–65, Remark 2.3.5 p.65"
     checked: original
-    note: "출처는 근계의 공리 대신 카르탕–킬링형 리 대수의 근에 대해 말한다. Lemma 2.2.13 은 (1)의 (i), Lemma 2.3.4 는 (3), Remark 2.3.5 는 (5)에 해당하고, 증명은 근계만 써서 그대로 옮길 수 있다. Remark 2.3.5 는 합의 뒤쪽 부분합이 근이라고 적고, 이 항목은 앞쪽 부분합으로 적는다. 더하는 차례를 뒤집은 것이다."
+    note: "출처는 근계의 공리 대신 카르탕–킬링형 리 대수의 근에 대해 말한다. Lemma 2.2.13 은 (1)의 (i), Lemma 2.3.4 는 (3), Remark 2.3.5 는 (5)에 해당한다. 높이는 Remark 2.2.4 에서 정한다. Lemma 2.3.4 의 증명은 단순근을 뺀 것이 근이라는 것을 Remark 2.2.15 의 근열에서 얻고, 이 항목은 두 근의 내적의 부호에서 얻는다. Remark 2.3.5 는 합의 뒤쪽 부분합이 근이라고 적고, 이 항목은 앞쪽 부분합으로 적는다. 더하는 차례를 뒤집은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,13 @@ requires: [complex-field, rational-numbers-field, basis-over-a-field, dimension-
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "21절 Root systems, 21.1 Abstract root systems, Proposition 21.3, p.105, 19절 Structure of semisimple Lie algebras, 19.4 Root decomposition, Theorem 19.19, p.98, Corollary 19.20, p.98–99"
+    loc: "21절 Root systems, 21.1 Abstract root systems, Proposition 21.3, p.105, 19절 Structure of semisimple Lie algebras, 19.4 Root decomposition, Example 19.14, p.96–97, Theorem 19.19, p.98, Corollary 19.20, p.99"
     checked: original
-    note: "Proposition 21.3 이 (4)와 (5)의 첫 등식이고, 출처의 증명은 Theorem 19.19 에서 바로 나온다는 한 줄이다. 양의 정부호라는 것은 Corollary 19.20 이 근 쪽이 아니라 h_α 들이 실수 위에서 생성하는 공간 쪽에서 적는다. 이 항목은 근 쪽에서 (α, α) 가 양의 유리수라는 것부터 따로 증명한다. 출처의 α∨ 는 E 의 쌍대공간의 원소이고 이 항목의 쌍대근은 E 의 원소이다."
+    note: "Proposition 21.3 이 (4)의 첫 문장과 (5)의 첫 등식이고, 출처의 증명은 Theorem 19.19 에서 바로 나온다는 한 줄이다. 양의 정부호라는 것은 Corollary 19.20 이 근 쪽이 아니라 h_α 들이 실수 위에서 생성하는 공간 쪽에서 적는다. 이 항목은 근 쪽에서 (α, α) 가 양의 유리수라는 것부터 따로 증명한다. 출처의 α∨ 는 E 의 쌍대공간의 원소이고 이 항목의 쌍대근은 E 의 원소이다. 예 '$\\mathfrak{sl}_3(\\mathbb{C})$의 근의 길이와 각' 의 근은 Example 19.14 에서 n = 3 인 경우이다."
+  - ref: geck-lie-algebras-and-chevalley-groups
+    loc: "Chapter 1, 1.2 Matrix Lie algebras and derivations, Exercise 1.2.4, p.9; Chapter 2, 2.3 The Weyl group, p.63–64 의 E 와 내적을 정하는 문단, Remark 2.3.3, p.64, Remark 2.3.13, p.70; 2.6 The structure constants N_{α,β}, Lemma 2.6.2, p.91–92, Lemma 2.6.3, p.92"
+    checked: original
+    note: "출처도 근이 생성하는 실벡터공간 E 를 쓰지만, 내적은 킬링 형식이 아니라 바일 군의 원소마다 옮긴 값을 모두 더해 만든다. Remark 2.3.3 과 Lemma 2.6.2 가 (4)의 n(λ, α) = λ(h_α), Lemma 2.6.3 이 (5)의 (ii), Remark 2.3.13 이 (5)의 (iii)에 해당한다. 출처는 단순근이 있다는 것을 카르탕–킬링 유형의 정의에 넣고, 이 항목은 근계의 밑에서 얻는다. 반례 '반단순이 아니면 근의 집합이 근계가 아닐 수 있다' 의 2차원 리 대수는 Exercise 1.2.4 의 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

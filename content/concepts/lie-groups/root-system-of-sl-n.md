@@ -11,13 +11,17 @@ requires: [lie-algebra, representation-of-a-lie-algebra, simple-lie-algebra, irr
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "19절 Structure of semisimple Lie algebras, 19.4 Root decomposition, Example 19.14, p.96–97, 21절 Root systems, 21.1 Abstract root systems, Example 21.4 의 1, p.105"
+    loc: "19절 Structure of semisimple Lie algebras, 19.4 Root decomposition, Example 19.14, p.96–97, 21절 Root systems, 21.1 Abstract root systems, Example 21.4 의 1, p.105, 16절, 16.2 Invariant inner products, Example 16.15, p.84"
     checked: original
-    note: "Example 19.14 가 (1)과 (2)이고 Example 21.4 가 형의 이름이다. 출처는 근을 대각합이 0 인 공간의 범함수 e_i − e_j 로 적고 이 항목은 범함수를 ε_i 로, 실벡터를 e_i 로 구별해 적는다."
+    note: "Example 19.14 가 (1)과 (2)이고 Example 21.4 가 형의 이름이다. 출처는 근을 대각합이 0 인 공간의 범함수 e_i − e_j 로 적고 이 항목은 범함수를 ε_i 로, 실벡터를 e_i 로 구별해 적는다. Example 16.15 는 sl_n 이 단순이라는 (5)를 증명 없이 적고, gl_n 이 가약이라는 것도 적는다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 2, 2.2 Lie algebras of Cartan–Killing type, Example 2.2.12, p.58, 2.4 Semisimple Lie algebras, Remark 2.4.14, p.78"
+    loc: "Chapter 2, 2.2 Lie algebras of Cartan–Killing type, Example 2.2.12, p.58–59, 2.3 The Weyl group, Example 2.3.8, p.67–68, 2.4 Semisimplicity, Remark 2.4.14, p.78"
     checked: original
-    note: "Example 2.2.12 가 (3)의 h_α 와 이웃한 단순근에 대한 카르탕 행렬이고, Remark 2.4.14 가 (5)이다. 출처는 카르탕 행렬의 그래프가 연결되어 있다는 것으로 단순임을 보인다. 이 항목은 앞에서 분류한 근계와의 동형사상을 적어 형과 단순성을 함께 얻는다."
+    note: "Example 2.2.12 가 (1), (2)와, 단순근에 대한 (3), 카르탕 행렬을 적는다. 예 '$n = 4$일 때의 카르탕 행렬' 은 그 한 경우이다. Example 2.3.8 은 n = 3 일 때 카르탕 행렬에서 근을 구한다. Remark 2.4.14 는 (5)이다. 출처는 카르탕 행렬의 그래프가 연결되어 있다는 것으로 단순임을 보인다. 이 항목은 앞에서 분류한 근계와의 동형사상을 적어 형과 단순성을 함께 얻는다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 2. Weights and Roots, 식 (6.3), p.104; 7. Complex Semisimple Lie Algebras, 첫머리, p.115, Definition 6.26 뒤의 문단, p.116"
+    checked: original
+    note: "대각합이 0 인 대각행렬 전체가 sl(n; C) 의 카르탕 부분대수이고 그 차원이 n − 1 이라는 것과, sl(n; C) 가 단순이라는 것을 증명 없이 적는다. 식 (6.3)은 n = 3 일 때의 여섯 근이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,17 @@ requires: [dual-space, lie-algebra, simple-lie-algebra, direct-sum-of-lie-algebr
 proof: full
 sources:
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 2, 2.5 Classical Lie algebras revisited, Lemma 2.5.1, p.82–83, Remark 2.5.2, Lemma 2.5.3, p.83–84, Proposition 2.5.4, p.84, Proposition 2.5.8, p.86–87, Theorem 2.5.10, p.87, Chapter 1, 1.6 The classical Lie algebras, Exercise 1.6.4, p.38"
+    loc: "Chapter 2, 2.5 Classical Lie algebras revisited, Lemma 2.5.1, p.82–83, Remark 2.5.2, Lemma 2.5.3, p.83–84, Proposition 2.5.4, p.84, Remark 2.5.5, p.84–85, Proposition 2.5.8 과 Table 2, p.86–87, Theorem 2.5.10, p.87, 2.2 Lie algebras of Cartan–Killing type, Example 2.2.10, p.57, 2.3 The Weyl group, Example 2.3.9, p.68, Chapter 3, 3.1 Classification, Definition 3.1.8 뒤의 보기, p.122, Chapter 1, 1.6 The classical Lie algebras, Exercise 1.6.4, p.38"
     checked: original
-    note: "Lemma 2.5.3 과 Proposition 2.5.4 가 (2), Remark 2.5.2 와 Proposition 2.5.8 의 증명이 (3), Theorem 2.5.10 이 (5), Exercise 1.6.4 의 (b)와 (c)가 (6)이다. 출처는 근이 더 없다는 것을 차원을 세어 얻고, 이 항목은 생성하는 행렬이 모두 근 벡터이거나 대각행렬이라는 것으로 얻는다. 출처는 단순근의 번호를 거꾸로 붙이고 카르탕 행렬이 연결되어 있다는 것으로 단순임을 보인다. 이 항목은 앞에서 다룬 네 계열의 근계와의 동형사상을 적는다. 출처의 절은 n 이 3 이상이라고 가정하고, sp_2 는 Exercise 1.6.4 의 (a)에 있다."
+    note: "Lemma 2.5.3 과 Proposition 2.5.4 가 (2), Remark 2.5.2 와 Proposition 2.5.8 의 증명이 (3), Theorem 2.5.10 이 (5), Exercise 1.6.4 의 (b)와 (c)가 (6)이다. 출처는 근이 더 없다는 것을 차원을 세어 얻고, 이 항목은 생성하는 행렬이 모두 근 벡터이거나 대각행렬이라는 것으로 얻는다. (4)의 표의 처음 세 줄은 p.122 의 보기와 같다. 출처는 단순근의 번호를 거꾸로 붙이고(Remark 2.5.5) 카르탕 행렬이 연결되어 있다는 것으로 단순임을 보인다. 이 항목은 앞에서 다룬 네 계열의 근계와의 동형사상을 적는다. 출처의 절은 n 이 3 이상이라고 가정하고, sp_2 는 Exercise 1.6.4 의 (a)에 있다. 예 '$\\mathfrak{so}_3(\\mathbb{C})$의 $\\mathfrak{sl}_2$-삼중' 과 반례 '(B)에서 $h_{\\varepsilon_i}$는 $d_i$가 아니다' 의 계산은 Example 2.2.10 과 같다. 예 '$\\mathfrak{sp}_4(\\mathbb{C})$의 여덟 근' 은 Example 2.3.9 와 같은 리 대수이고 단순근의 번호가 반대이다. 예 '$\\mathfrak{so}_4(\\mathbb{C})$의 두 아이디얼' 의 I_2 는 Exercise 1.6.4 의 (c)의 L_1 과 같은 꼴이다. 반례 '$\\mathfrak{so}_2(\\mathbb{C})$는 이 표에 들지 않는다' 는 Exercise 1.6.4 의 (a)의 리 대수이다."
   - ref: etingof-lie-groups
-    loc: "20절 Structure of semisimple Lie algebras, II, 20.3 Root systems of classical Lie algebras, Example 20.12–20.14, p.103–104, 21절 Root systems, 21.4 Positive and simple roots, Example 21.18, p.108"
+    loc: "20절 Structure of semisimple Lie algebras, II, 20.3 Root systems of classical Lie algebras, Example 20.12–20.14, p.103–104, 21절 Root systems, 21.4 Positive and simple roots, Example 21.18, p.108, 23.8 Proof of Theorem 23.7, Remark 23.18, p.121"
     checked: original
-    note: "Example 20.12–20.14 가 세 경우의 근을, Example 21.18 이 단순근을 적는다. 출처는 형식의 행렬을 블록 꼴로 잡으므로 대각행렬의 뒤쪽 성분의 순서가 이 항목과 다르다."
+    note: "Example 20.12–20.14 가 세 경우의 근을, Example 21.18 이 단순근을 적는다. 출처는 형식의 행렬을 블록 꼴로 잡으므로 대각행렬의 뒤쪽 성분의 순서가 이 항목과 다르다. Remark 23.18 의 작은 계수의 겹침이 (4)의 표의 뒤쪽 줄에 해당한다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 7. Complex Semisimple Lie Algebras, 첫머리, p.115, Definition 6.26 뒤의 문단, p.116"
+    checked: original
+    note: "n 이 3 이상인 so(n; C) 와 sp(n; C) 가 so(4; C) 를 빼고 모두 단순이라는 (5)와, so(4; C) 가 sl(2; C) 둘의 직합과 동형이라는 (6)의 뒷부분을 증명 없이 적는다. so(2n; C) 와 so(2n + 1; C) 의 계수가 n 이라는 것도 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

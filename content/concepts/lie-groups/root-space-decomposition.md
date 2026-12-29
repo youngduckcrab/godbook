@@ -11,9 +11,17 @@ requires: [dimension-over-a-field, span-and-independence-over-a-field, basis-ove
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "19절 Structure of semisimple Lie algebras, 19.4 Root decomposition, Proposition 19.11, Definition 19.12, Example 19.14, p.96–97, Lemma 19.15 와 그 앞의 문단, p.97, Theorem 19.19 의 (i)과 그 증명, p.98"
+    loc: "19절 Structure of semisimple Lie algebras, 19.4 Root decomposition, Proposition 19.11, Definition 19.12, Proposition 19.13, Example 19.14, p.96–97, Lemma 19.15 와 그 앞의 문단, p.97, Theorem 19.19 의 (i)과 그 증명, p.98, Corollary 19.20 의 증명, p.99"
     checked: original
-    note: "Proposition 19.11 이 (1)–(3), Theorem 19.19 의 (i)이 (4), Lemma 19.15 와 그 앞의 문단이 (5)와 (6)이다. 출처는 아무 비퇴화 불변 대칭 쌍선형 형식으로 적고, 이 항목은 킬링 형식만 쓴다. 출처의 H_α 가 이 항목의 t_α 이고, 출처의 h_α 는 뒤 항목의 h_α 이다. 출처는 근의 집합을 이 자리에서 근계(root system)라 부르고, 이 항목은 그 말을 쓰지 않고 근의 집합이라고만 한다. 예 '대각합이 0인 3차 행렬의 근' 은 Example 19.14 의 n = 3 인 경우와 같은 대상이고, 이 항목은 거기에 킬링 형식과 t_α 의 계산을 더했다."
+    note: "Proposition 19.11 이 (1), (2)와 (3)의 (i), (ii), Corollary 19.20 의 증명에 나오는 고윳값의 제곱의 합이 (3)의 (iii)의 식, Theorem 19.19 의 (i)이 (4), Lemma 19.15 와 그 앞의 문단이 (5)와 (6)이다. 출처는 아무 비퇴화 불변 대칭 쌍선형 형식으로 적고, 이 항목은 킬링 형식만 쓴다. 출처의 H_α 가 이 항목의 t_α 이고, 출처의 h_α 는 뒤 항목의 h_α 이다. 출처는 근의 집합을 이 자리에서 근계(root system)라 부르고, 이 항목은 그 말을 쓰지 않고 근의 집합이라고만 한다. 예 '대각합이 0인 3차 행렬의 근' 은 Example 19.14 의 n = 3 인 경우와 같은 대상이고, 이 항목은 거기에 킬링 형식과 t_α 의 계산을 더했다. 예 '두 아이디얼의 직합' 은 Proposition 19.13 의, 단순 리 대수의 직합에서 근계가 나뉜다는 것의 한 경우이다. 별명 카르탕 분해라는 말을 이 출처는 44.4절 Theorem 44.13(p.229)에서 군의 다른 분해에 쓴다."
+  - ref: geck-lie-algebras-and-chevalley-groups
+    loc: "Chapter 2, 2.1 Weights and weight spaces, Lemma 2.1.9, p.50, Example 2.1.12, p.52, 2.2 Lie algebras of Cartan–Killing type, Definition 2.2.1, p.53, Example 2.2.12, p.58–59, Exercise 2.2.20, p.62"
+    checked: original
+    note: "Definition 2.2.1 은 근의 집합과 근 공간 분해를 정하고, 이 분해를 카르탕 분해(Cartan decomposition)라 부른다. 별명은 이것을 따른다. 출처의 정의는 반단순이라는 가정이 아니라 카르탕–킬링 유형이라는 조건에서 출발한다. Lemma 2.1.9 는 (2)의 근 공간의 원소가 ad-멱영이라는 것에 해당한다. Example 2.2.12 의 n = 3 인 경우는 예 '대각합이 0인 3차 행렬의 근' 과, Exercise 2.2.20 의 직접곱은 예 '두 아이디얼의 직합' 과 겹친다. Example 2.1.12 의 δ = 2 인 경우는 반례 '반단순이 아니면 근의 부호가 짝을 이루지 않는다' 와 같은 발상이고 리 대수는 다르다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 2. Weights and Roots, 식 (6.3), p.104; 7. Complex Semisimple Lie Algebras, Definition 6.24, p.115, Theorem 6.31 의 2, p.117"
+    checked: original
+    note: "Definition 6.24 의 근과 근 공간은 이 항목의 것과 같다. Theorem 6.31 의 2 는 근의 부호를 바꾼 것도 근이라는 것이고 증명 없이 적혀 있다. 식 (6.3)은 sl(3; C) 의 여섯 근을 두 대각행렬에서의 값의 쌍으로 적으며, 예 '대각합이 0인 3차 행렬의 근' 과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

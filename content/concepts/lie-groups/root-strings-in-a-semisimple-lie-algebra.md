@@ -11,13 +11,13 @@ requires: [dimension-over-a-field, complex-field, finite-set, lie-algebra, direc
 proof: full
 sources:
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 2, 2.2 Lie algebras of Cartan–Killing type, Remark 2.2.15, p.59–61, Exercise 2.2.18, p.62"
+    loc: "Chapter 2, 2.2 Lie algebras of Cartan–Killing type, Remark 2.2.15, p.59–61, Exercise 2.2.18, p.62; 2.3 The Weyl group, Example 2.3.9, p.68; 2.6 The structure constants N_{α,β}, Lemma 2.6.2, p.91–92"
     checked: original
-    note: "Remark 2.2.15 의 (a)가 (1)의 (ii), (b)가 (2), (c)가 (5), (c′)이 (3)의 바탕이다. 출처는 단순근 α_i 를 지나는 열에 대해 적고 이 항목은 모든 근 α 에 대해 적는다. 출처는 p 와 q 를 β 에서 이어지는 근만 보고 정하고, 그것이 가장 큰 n 과 같다는 것을 Exercise 2.2.18 로 남긴다. 이 항목은 가장 큰 정수와 가장 작은 정수로 정하고, α 와 −α 두 방향에서 만든 부분표현을 견주어 열이 끊어지지 않는다는 것과 (1)의 (ii)를 함께 얻는다."
+    note: "Remark 2.2.15 의 (a)가 (1)의 (ii), (b)가 (2), (c)가 (5), (c′)이 (3)의 바탕이다. 출처는 여기서 단순근 α_i 방향의 열에 대해 적고, Lemma 2.6.2 에서 바일 군으로 옮겨 모든 근 α 방향의 열로 넓힌다. 이 항목은 처음부터 모든 근 α 에 대해 적는다. 출처는 p 와 q 를 β 에서 이어지는 근만 보고 정하고, 그것이 가장 큰 n 과 같다는 것을 Exercise 2.2.18 로 남긴다. 이 항목은 가장 큰 정수와 가장 작은 정수로 정하고, α 와 −α 두 방향에서 만든 부분표현을 견주어 열이 끊어지지 않는다는 것과 (1)의 (ii)를 함께 얻는다. Example 2.3.9 의 양근 (1, 0), (0, 1), (1, 1), (1, 2) 는 예 '항이 세 개인 근열' 의 리 대수와 형이 같은 심플렉틱 리 대수의 것이다."
   - ref: etingof-lie-groups
-    loc: "19절 Structure of semisimple Lie algebras, 19.4 Root decomposition, Theorem 19.19 의 (iii), (iv)와 그 증명, p.98"
+    loc: "19절 Structure of semisimple Lie algebras, 19.4 Root decomposition, Theorem 19.19 의 (iii), (iv)와 그 증명, p.98; 20절, 20.3 Root systems of classical Lie algebras, Example 20.12, p.103"
     checked: original
-    note: "(iii)이 (2), (iv)가 (4)이다. 출처의 (iii)의 증명은 근 공간의 원소에 e_α 나 f_α 를 |β(h_α)| 번 쓰는 것이고, (iv)의 증명은 h_α 의 고유공간이 모두 1차원이고 고윳값의 홀짝이 같다는 것이다."
+    note: "(iii)이 (2), (iv)가 (4)이다. 출처의 (iii)의 증명은 근 공간의 원소에 e_α 나 f_α 를 |β(h_α)| 번 쓰는 것이고, (iv)의 증명은 h_α 의 고유공간이 모두 1차원이고 고윳값의 홀짝이 같다는 것이다. 예 '항이 세 개인 근열' 의 4차 행렬들은 Example 20.12 의 심플렉틱 리 대수에서 n = 2 로 둔 것과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

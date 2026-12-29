@@ -11,13 +11,17 @@ requires: [root-system, two-roots-in-a-root-system, base-of-a-root-system, weyl-
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "23.1절 Cartan matrices and Dynkin diagrams, Lemma 23.2, Proposition 23.3, Cartan 행렬의 정의, Proposition 23.4 p.114, Example 23.5 와 딘킨 도형의 정의 p.115; 21.5절 Dual root system p.109"
+    loc: "23.1절 Cartan matrices and Dynkin diagrams, Lemma 23.2, Proposition 23.3, Cartan 행렬의 정의, Proposition 23.4 p.114, Example 23.5 와 딘킨 도형의 정의 p.115; 23.8절 Proof of Theorem 23.7 p.119–121; 23.9절 Simply laced and non-simply laced diagrams p.121; 21.5절 Dual root system p.109"
     checked: original
-    note: "카르탕 행렬의 첨자의 순서는 출처와 같다. 책에 따라 이 행렬의 전치행렬을 카르탕 행렬이라 부른다. 출처는 두 점을 여러 줄로 잇고, 줄이 여럿이면 긴 근에서 짧은 근 쪽으로 화살표를 그린다. 이 항목은 변을 하나만 두고 줄의 개수를 변에 붙은 수로 적는다. Proposition 23.4 의 조건들은 (1)과 (3)에 들어 있다. 출처의 (iv)는 양의 정부호성을 행렬의 말로 적고, 이 항목은 (3)의 식으로 적는다. 도형이 행렬을 정한다는 것과 기약의 판정은 출처에 한 줄씩 적혀 있고 증명은 이 항목이 채웠다."
+    note: "카르탕 행렬의 첨자의 순서는 출처와 같다. 출처는 두 점을 여러 줄로 잇고, 줄이 여럿이면 긴 근에서 짧은 근 쪽으로 화살표를 그린다. 이 항목은 변을 하나만 두고 줄의 개수를 변에 붙은 수로 적는다. Proposition 23.4 의 조건들은 (1)과 (3)에 들어 있다. 출처의 (iv)는 양의 정부호성을 행렬의 말로 적고, 이 항목은 (3)의 식으로 적는다. 도형이 행렬을 정한다는 것과 기약의 판정은 출처에 한 줄씩 적혀 있고 증명은 이 항목이 채웠다. 반례 '세 점이 서로 이어진 도형' 은 23.8절의, 고리 모양의 도형에서 성분이 모두 1 인 벡터가 0 으로 간다는 것에서 점이 셋인 경우이다. 확인 질문 '카르탕 행렬이 대칭행렬이면 근의 길이는 모두 같을까요?' 는 23.9절의 첫머리와 같은 물음이고, 출처는 거기서 기약이라는 조건을 따로 적지 않는다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "2.3절 The Weyl group, Remark 2.3.7 p.67; 3.1절 Definition 3.1.8 p.120–121"
+    loc: "2.3절 The Weyl group, Remark 2.3.7 p.67, Example 2.3.9 p.68, Exercise 2.3.11 p.69–70, Remark 2.3.13 p.70; 2.4절 Semisimplicity, Definition 2.4.9, Remark 2.4.10 p.76–77; 3.1절 Definition 3.1.8 p.120–121"
     checked: original
-    note: "Remark 2.3.7 은 (1)의 단순 반사의 식이다. Definition 3.1.8 은 행렬의 성분으로 변과 화살표를 정하고, 화살표의 방향은 이 항목과 같다. 출처는 겹수가 4 인 경우까지 함께 다룬다."
+    note: "Remark 2.3.7 은 (1)의 단순 반사의 식이다. Definition 3.1.8 은 행렬의 성분으로 변과 화살표를 정하고, 화살표의 방향은 이 항목과 같다. 출처는 겹수가 4 인 경우까지 함께 다룬다. Remark 2.3.13 은 (3)과 같은 식으로 행렬식이 양수라는 것을 얻는다. Remark 2.4.10 은 도형이 연결되어 있다는 것과 행렬이 나누어지지 않는다는 것이 같다는 것이다. 예 '길이가 다른 두 단순근' 의 카르탕 행렬은 Example 2.3.9 의 것과 같고, 반례 '세 점이 서로 이어진 도형' 의 행렬은 Exercise 2.3.11 의 첫째 행렬과 같다. 출처는 그 행렬로 만든 군이 무한하다는 것을 묻고, 이 항목은 가역이 아니라는 것을 본다."
+  - ref: geck-construction-of-semisimple-lie-algebras
+    loc: "2절 Root systems and root strings, 첫 문단 p.2"
+    checked: original
+    note: "기약 근계의 카르탕 행렬을 a_ij = (α_j, α_i^∨) 로 정하며 이 항목과 첨자의 순서가 같다. 단순근을 달리 골라도 행과 열을 함께 바꾸는 것을 빼면 같다는 (4)의 첫 문장을 알려진 사실로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

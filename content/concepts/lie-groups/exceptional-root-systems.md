@@ -11,13 +11,13 @@ requires: [classical-root-systems, classification-of-connected-dynkin-diagrams, 
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "23.3절 The root system F₄, Definition 23.8, Exercise 23.9–23.10 p.116; 23.4절 The root system E₈, Definition 23.11, Exercise 23.12–23.13 p.117; 23.5절 The root system E₇, Definition 23.14 p.117; 23.6절 The root system E₆, Definition 23.15 p.118; 23.2절 Theorem 23.7 p.115"
+    loc: "23.3절 The root system F₄, Definition 23.8, Exercise 23.9–23.10 p.116; 23.4절 The root system E₈, Definition 23.11, Exercise 23.12–23.13 p.117; 23.5절 The root system E₇, Definition 23.14 p.117–118; 23.6절 The root system E₆, Definition 23.15 p.118; 23.2절 Theorem 23.7 p.115; 21.3절 Root systems of rank 2, Theorem 21.9 뒤의 문단 p.106"
     checked: original
-    note: "E₈, E₇, E₆, F₄ 의 벡터는 출처와 같고, E₇ 과 E₆ 을 E₈ 에서 잘라 내는 방법도 같다. F₄ 의 단순근은 출처와 순서가 반대이다. 출처는 E₈ 과 F₄ 가 기약 근계라는 것과 그 밑을 연습문제로 남긴다. 이 항목은 정해진 길이를 갖는 벡터 전체로 보는 방법으로 증명을 채웠다. (6)은 출처의 Theorem 23.7 의 (ii)를 근계의 말로 적은 것이다."
+    note: "E₈, E₇, E₆, F₄ 의 벡터는 출처와 같고, E₇ 과 E₆ 을 E₈ 에서 잘라 내는 방법도 같다. F₄ 의 단순근은 출처와 순서가 반대이다. 출처는 E₈ 과 F₄ 가 기약 근계라는 것과 그 밑을 연습문제로 남긴다. 이 항목은 정해진 길이를 갖는 벡터 전체로 보는 방법으로 증명을 채웠다. (6)의 (i)의 첫 문장은 출처의 Theorem 23.7 의 (ii)를 근계의 말로 적은 것이다. G₂ 를 출처는 두 단순근의 내적 6, 2, −3 으로 정하고, (5)의 밑의 내적도 이 수이다. 확인 질문 'E₈ 의 근 가운데 e₁ 과 수직인 것은 몇 개이고 어떤 근계를 이룰까요?' 의 D₇ 은 Exercise 23.13 에도 나온다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "3.2절 Finite root systems, Proposition 3.2.4 p.128–130, Table 6 p.129, Table 7 p.134"
+    loc: "2.3절 The Weyl group, Example 2.3.10 p.68; 3.2절 Finite root systems, Proposition 3.2.4 p.128–130, Table 6 p.129, Table 7 p.134"
     checked: original
-    note: "출처는 예외형의 근의 계수를 컴퓨터로 모두 구해 유한하다는 것을 보인다. 이 항목은 좌표를 쓴다. (7)의 계수는 Table 7 의 것과 같다."
+    note: "출처는 예외형의 근의 계수를 컴퓨터로 모두 구해 유한하다는 것을 보인다. 이 항목은 좌표를 쓴다. (7)의 계수는 Table 7 의 것과 같다. Example 2.3.10 은 G₂ 의 양근 여섯의 계수를 구한다. 예 'E₈ 의 근 하나를 단순근으로 쓰기' 의 계수는 Table 6 의 E₈ 의 목록에 있는 13354321 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

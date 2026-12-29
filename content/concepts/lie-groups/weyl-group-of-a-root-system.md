@@ -11,13 +11,17 @@ requires: [root-system, base-of-a-root-system, simple-reflections-and-height, or
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "21.2절 The Weyl group, Definition 21.6, Proposition 21.7 과 증명 p.105, Example 21.8 p.106; 22.1절 Weyl chambers, Theorem 22.5 pp.110–111, Corollary 22.7 p.111; 22.2절 Simple reflections, Lemma 22.8, Corollary 22.9 와 증명 p.111"
+    loc: "21.2절 The Weyl group, Definition 21.6, Proposition 21.7 과 증명 p.105, Example 21.8 p.106; 22.1절 Weyl chambers, Theorem 22.5 와 증명 pp.110–111, Corollary 22.7 p.111; 22.2절 Simple reflections, Lemma 22.8, Corollary 22.9 와 증명 p.111"
     checked: original
-    note: "정의와 유한성은 21.2절과 같다. Theorem 22.5 와 Corollary 22.7, 22.9 는 (5), (3), (2)에 해당한다. 출처는 바일 방 두 개를 선분으로 이어 그 선분이 건너는 초평면을 세어 증명한다. 이 항목은 바일 방을 쓰지 않는다. (2)는 높이에 대한 귀납으로, (4)와 (5)는 유한군에서 ρ 와의 내적이 가장 큰 원소를 골라 얻는다."
+    note: "정의와 유한성은 21.2절과 같다. Theorem 22.5 와 Corollary 22.7 은 (5), Corollary 22.9 의 (i)은 (3), (ii)는 (2)에 해당한다. 출처는 바일 방 두 개를 선분으로 이어 그 선분이 건너는 초평면을 세어 증명한다. 이 항목은 바일 방을 쓰지 않는다. (2)는 높이에 대한 귀납으로, (4)와 (5)는 유한군에서 ρ 와의 내적이 가장 큰 원소를 골라 얻는다. 예 '좌표의 순열로 이루어진 바일 군' 과 반례 '근계의 대칭이지만 바일 군에 없는 것' 은 Example 21.8 의, A_{n−1} 의 바일 군이 S_n 이고 n 이 3 이상이면 v 를 −v 로 보내는 사상이 거기에 없다는 것과 같은 내용이다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "2.3절 The Weyl group, Definition 2.3.1, Remark 2.3.2 p.63, Theorem 2.3.6 (a) 와 증명 pp.65–66; 3.4절 Using computers: CHEVIE and ChevLie, Remark 3.4.5 p.153"
+    loc: "2.3절 The Weyl group, Definition 2.3.1, Remark 2.3.2 p.63, Theorem 2.3.6 (a) 와 증명 pp.65–66, Example 2.3.8 pp.67–68, Example 2.3.9 p.68; 3.4절 Using computers: CHEVIE and ChevLie, Remark 3.4.5 p.153"
     checked: original
-    note: "출처는 처음부터 단순 반사가 생성하는 군을 바일 군이라 정의한다. 이 항목은 모든 근의 반사로 정의하고 (3)에서 같음을 보인다. Theorem 2.3.6 (a)의 증명은 (2)의 증명과 같은, 높이에 대한 귀납이다. Remark 3.4.5 는 (1)의 (iii)과 모든 근의 반사가 바일 군에 든다는 것이다."
+    note: "출처는 처음부터 단순 반사가 생성하는 군을 바일 군이라 정의한다. 이 항목은 모든 근의 반사로 정의하고 (3)에서 같음을 보인다. Theorem 2.3.6 (a)의 증명은 (2)의 증명과 같은, 높이에 대한 귀납이다. Remark 3.4.5 는 (1)의 (iii)과 모든 근의 반사가 바일 군에 든다는 것이다. Example 2.3.8 은 sl_3 의 바일 군이 S_3 이라는 것으로 예 '좌표의 순열로 이루어진 바일 군' 의 n = 3 인 경우와, Example 2.3.9 의 위수 8 인 이면체군은 예 '정사각형의 대칭 여덟 개' 와 같은 대상이다. 출처는 단순근의 기저에 관한 행렬로 적는다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 6. The Weyl Group, p.112–115"
+    checked: original
+    note: "sl(3; C) 의 바일 군만 다룬다. 출처는 SU(3) 의 부분군의 몫으로 정하고, 정삼각형의 대칭군과 같다는 것을 보인다. 예 '좌표의 순열로 이루어진 바일 군' 의 n = 3 인 경우와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -13,11 +13,15 @@ sources:
   - ref: geck-lie-algebras-and-chevalley-groups
     loc: "Chapter 1, 1.6 The classical Lie algebras, p.35–40 (Proposition 1.6.1, p.36–37, Exercise 1.6.2, p.37, Proposition 1.6.3, p.37–38, Exercise 1.6.4, p.38, Proposition 1.6.6, p.39–40, Remark 1.6.7, p.40), Chapter 2, 2.5 Classical Lie algebras revisited, Lemma 2.5.1, p.82–83"
     checked: original
-    note: "정의와 (1), (3)은 이 절의 첫머리와 Exercise 1.6.2, (4)는 Proposition 1.6.1 과 Proposition 1.6.3, (5)는 Proposition 1.6.6 과 Remark 1.6.7(괄호는 Lemma 2.5.1), (6)은 Exercise 1.6.2 의 (b)와 Exercise 1.6.4 의 (a)이다. 출처는 이 리 대수를 go_n(Q, k) 로 적는다. (4)의 증명은 같은 사상 v ↦ β(v, x)y − β(y, v)x 를 쓰고, 끝의 차원 셈 대신 핵이 같은 두 범함수가 비례한다는 것으로 마친다. (5)의 F_{i,j} 는 출처의 A_ij 에 부호 δ_i 를 곱한 것이고, 출처의 부호 δ_i 는 δ_iδ_{n+1−i} 만 정해져 있으며 이 항목은 하나로 고른다."
+    note: "정의와 (1), (3)은 이 절의 첫머리와 Exercise 1.6.2, (4)는 Proposition 1.6.1 과 Proposition 1.6.3, (5)는 Proposition 1.6.6 과 Remark 1.6.7(괄호는 Lemma 2.5.1), (6)은 Exercise 1.6.2 의 (b)와 Exercise 1.6.4 의 (a)이다. 예 '$\\mathfrak{so}_3(\\mathbb{C})$의 원소' 의 행렬은 Exercise 1.6.4 의 (b)에서 부호를 모두 1 로 둔 것이고, 반례 '$n = 2$에서는 기약이 아닐 수 있다' 는 Exercise 1.6.4 의 (a)와 같은 내용이다. 출처는 이 리 대수를 go_n(Q, k) 로 적는다. (4)의 증명은 같은 사상 v ↦ β(v, x)y − β(y, v)x 를 쓰고, 끝의 차원 셈 대신 핵이 같은 두 범함수가 비례한다는 것으로 마친다. (5)의 F_{i,j} 는 출처의 A_ij 에 부호 δ_i 를 곱한 것이고, 출처의 부호 δ_i 는 δ_iδ_{n+1−i} 만 정해져 있으며 이 항목은 하나로 고른다."
   - ref: etingof-lie-groups
-    loc: "16절, Proposition 16.16, p.84, 20절 Structure of semisimple Lie algebras, II, 20.3 Root systems of classical Lie algebras, Example 20.12–20.14, p.103–104"
+    loc: "16절, 16.2 Invariant inner products, Proposition 16.16 과 그 뒤의 문장, p.84, 20절 Structure of semisimple Lie algebras, II, 20.3 Root systems of classical Lie algebras, Example 20.12–20.14, p.103–104"
     checked: original
-    note: "Example 20.12–20.14 가 sp_{2n}, so_{2n}, so_{2n+1} 을 정한다. 출처는 조건을 AJ + JA^T = 0 으로 적고 J 를 블록 꼴로 잡으며, 이 항목은 A^TQ + QA = O 로 적고 Q 를 반대각선 위에 잡는다. 둘 다 대각행렬이 극대 토랄 부분대수가 되도록 고른 것이다."
+    note: "Proposition 16.16 뒤의 문장은 n 이 2 가 아닌 so_n 과 sp_{2n} 이 반단순이라고 적으며 (4)의 뒷부분에 해당한다. 출처는 표준표현의 대각합 형식이 비퇴화라는 것과 중심이 {0} 이라는 것을 쓴다. Example 20.12–20.14 가 sp_{2n}, so_{2n}, so_{2n+1} 을 정한다. 출처는 조건을 AJ + JA^T = 0 으로 적고 J 를 블록 꼴로 잡으며, 이 항목은 A^TQ + QA = O 로 적고 Q 를 반대각선 위에 잡는다. 둘 다 대각행렬이 극대 토랄 부분대수가 되도록 고른 것이다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 3, 5. The Lie Algebra of a Matrix Lie Group, 5.5, 5.7, p.38; Chapter 2, 2.7, p.12–13"
+    checked: original
+    note: "so(n; C) 를 전치가 자기 자신의 음수인 복소행렬 전체로 정하며, 이것은 (2)의 𝔬(I_n) 이다. sp(n; C) 는 교대 형식의 행렬 J 로 정하는 2n × 2n 행렬의 리 대수이고, 이 항목의 𝔰𝔭_{2m}(ℂ) 과 좌표를 바꾸면 같다. 이름의 숫자는 행렬의 크기의 절반이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

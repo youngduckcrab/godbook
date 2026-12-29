@@ -11,9 +11,9 @@ requires: [dimension-over-a-field, vector-space-over-a-field, matrices-and-linea
 proof: full
 sources:
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 2, 2.1 Weights and weight spaces, Remark 2.1.11, p.51–52, 2.4 Semisimple Lie algebras, Remark 2.4.11, Remark 2.4.12, Theorem 2.4.13, p.77–78, Proposition 2.4.15, Proposition 2.4.16, p.79–81, Exercise 2.4.17, p.81"
+    loc: "Chapter 2, 2.1 Weights and weight spaces, Remark 2.1.11, p.51–52, 2.2 Lie algebras of Cartan–Killing type, Exercise 2.2.20, p.62, 2.4 Semisimplicity, Remark 2.4.11, Remark 2.4.12, Theorem 2.4.13, p.77–78, Proposition 2.4.15, Proposition 2.4.16, p.79–81, Exercise 2.4.17, Remark 2.4.18, p.81"
     checked: original
-    note: "Remark 2.1.11 이 대각화 가능한 행렬의 ad 와 자기 자신을 중심화하는 가환 부분대수를 다루고, (1)과 (2)의 바탕이다. Theorem 2.4.13 이 (4)의 첫 문장이다. 출처는 카르탕 행렬이 나누어지지 않는다는 말로 적고 이 항목은 근계가 직교하는 두 조각으로 나뉘지 않는다는 말로 적는다. 증명에서 한 조각의 근 공간이 아이디얼을 생성한다는 생각은 같다. 출처는 e_i, f_i 로 생성되는 부분대수로 따지고, 이 항목은 근 공간과 h_α 를 직접 더해 아이디얼임을 확인한다."
+    note: "Remark 2.1.11 이 대각화 가능한 행렬의 ad 와 자기 자신을 중심화하는 가환 부분대수를 다루고, (1)과 (2)의 바탕이다. Theorem 2.4.13 이 (4)의 첫 문장, Remark 2.4.18 이 (4)의 둘째 문장이다. Proposition 2.4.15 의 (b)와 Proposition 2.4.16 이 (3)의 (i), (ii)에, Exercise 2.4.17 이 (3)의 (iii)에 해당한다. 출처는 카르탕 행렬이 나누어지지 않는다는 말로 적고 이 항목은 근계가 직교하는 두 조각으로 나뉘지 않는다는 말로 적는다. 증명에서 한 조각의 근 공간이 아이디얼을 생성한다는 생각은 같다. 출처는 e_i, f_i 로 생성되는 부분대수로 따지고, 이 항목은 근 공간과 h_α 를 직접 더해 아이디얼임을 확인한다. Exercise 2.2.20 은 직접곱을 다루고, 예 '두 개의 $\\mathfrak{sl}_2(\\mathbb{C})$의 직합' 은 그 한 경우이다."
   - ref: etingof-lie-groups
     loc: "19절 Structure of semisimple Lie algebras, 19.4 Root decomposition, Proposition 19.13, p.96"
     checked: original

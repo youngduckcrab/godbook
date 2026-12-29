@@ -11,13 +11,13 @@ requires: [admissible-unit-vectors, cartan-matrix-of-a-root-system, cartan-matri
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "23.2절 Classification of Dynkin diagrams, Theorem 23.7 p.115; 23.8절 Proof of Theorem 23.7 p.119–121, Remark 23.18 p.121; 23.9절 Simply laced and non-simply laced diagrams p.121–122"
+    loc: "23.2절 Classification of Dynkin diagrams, Theorem 23.7 p.115; 23.8절 Proof of Theorem 23.7 p.119–121, Remark 23.18 p.121; 23.9절 Simply laced and non-simply laced diagrams p.121–122; 21.5절 Dual root system p.109; 23.1절 Example 23.5 p.115"
     checked: original
-    note: "Theorem 23.7 의 (i)이 이 항목의 (1)이다. 증명의 길은 다르다. 출처는 금지된 도형을 부분도형으로 갖지 않는다는 것으로 모양을 좁힌다. Remark 23.18 은 계수가 작을 때 겹치는 이름을 적고, 이 항목은 그 겹침을 막도록 번호의 범위를 정한다. (3)의 길이의 비는 23.9절의 첫머리에 설명으로 나온다."
+    note: "Theorem 23.7 의 (i)이 이 항목의 (1)이다. 증명의 길은 다르다. 출처는 금지된 도형을 부분도형으로 갖지 않는다는 것으로 모양을 좁힌다. Remark 23.18 은 계수가 작을 때 겹치는 이름을 적고, 이 항목은 그 겹침을 막도록 번호의 범위를 정한다. (3)의 (i), (ii)는 23.9절의 첫머리에 설명으로 나온다. (4)는 21.5절이 B_n 과 C_n 이 서로 쌍대이고 A, D, G₂ 가 자기 자신과 쌍대라고 증명 없이 적은 것을 넓힌 것이다. 예 '카르탕 행렬에서 형 읽기' 의 행렬은 Example 23.5 의 C_n 에서 n = 3 인 경우이다. 반례 '조건을 하나만 살짝 넘은 도형' 은 23.8절이 금지하는 아핀 E₆ 이고, 0 으로 가는 벡터를 찾는 일은 Exercise 23.17 이 묻는다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "3.1절 Table 4 p.120, Theorem 3.1.12 p.123–124; 3.2절 Remark 3.2.8 p.131"
+    loc: "3.1절 Table 4 p.120, Table 5 p.121, Theorem 3.1.12 p.123–124; 3.2절 Remark 3.2.8 p.131, Table 8 p.135"
     checked: original
-    note: "E, F₄, G₂ 의 번호는 출처의 Table 4 와 같고 B, C, D 의 번호는 거꾸로이다. 출처의 표에는 계수가 2 인 C 와 계수가 3 인 D 도 들어 있다. (3)의 첫 부분은 Remark 3.2.8 에 해당한다."
+    note: "E, F₄, G₂ 의 번호는 출처의 Table 4 와 같고 B, C, D 의 번호는 거꾸로이다. 출처의 표에는 계수가 2 인 C 와 계수가 3 인 D 도 들어 있다. (3)의 (i), (ii)는 Remark 3.2.8 에 해당한다. 반례 '조건을 하나만 살짝 넘은 도형' 의 점에 놓은 수 1, 2, 3 은 Table 5 의 아핀 E₆ 의 줄과 같다. 예 '계수가 4 인 기약 근계의 후보' 에 나오는 D₄ 의 세 잎의 대칭은 Table 8 에 있다."
   - ref: geck-construction-of-semisimple-lie-algebras
     loc: "2절 Root systems and root strings, Remark 2.1 p.2"
     checked: original

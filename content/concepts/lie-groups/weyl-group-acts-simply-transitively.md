@@ -11,13 +11,13 @@ requires: [root-system, two-roots-in-a-root-system, base-of-a-root-system, simpl
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "21.3절 Root systems of rank 2, Theorem 21.9 뒤의 문단, Theorem 21.10 과 증명 p.106; 22.3절 Length of an element of the Weyl group, Definition 22.11, Theorem 22.14 와 증명 pp.112–113, Proposition 22.15, Corollary 22.17, Exercise 22.18 p.113"
+    loc: "21.3절 Root systems of rank 2, Theorem 21.9 뒤의 문단, Theorem 21.10 과 증명 p.106; 22.3절 Length of an element of the Weyl group, Definition 22.11, Theorem 22.14 와 증명 pp.112–113, Proposition 22.15, Corollary 22.17, Exercise 22.18, Example 22.19 p.113"
     checked: original
-    note: "출처는 길이를 두 바일 방을 가르는 초평면의 개수로 정의하고 Theorem 22.14 에서 가장 짧은 표현의 길이와 같음을 보인다. 이 항목은 가장 짧은 표현의 길이로 정의한다. Theorem 22.14 의 증명 첫 문단의 두 글자 지우기가 (1)이다. Corollary 22.17 은 (4)이고 그 증명은 Exercise 22.18 로 남겨 두었다. Theorem 21.10 은 이루는 각이 가장 큰 두 근을 골라 (5)의 분류를 얻는다. 이 항목은 밑을 골라 얻고, 네 근계가 실제로 근계인 것도 확인한다."
+    note: "출처는 길이를 두 바일 방을 가르는 초평면의 개수로 정의하고 Theorem 22.14 에서 가장 짧은 표현의 길이와 같음을 보인다. 이 항목은 가장 짧은 표현의 길이로 정의한다. Theorem 22.14 의 증명 첫 문단의 두 글자 지우기가 (1)이다. Proposition 22.15 는 (3)이다. Corollary 22.17 은 (4)이고 그 증명은 Exercise 22.18 로 남겨 두었다. Theorem 21.10 은 이루는 각이 가장 큰 두 근을 골라 (5)의 분류를 얻는다. 이 항목은 밑을 골라 얻고, 네 근계가 실제로 근계인 것도 확인한다. 예 '이웃한 좌표를 바꾸어 정렬하기' 의 가장 긴 원소는 Example 22.19 의, 좌표의 순서를 뒤집는 순열에서 n = 3 인 경우이다. 예 '정육각형과 별 모양을 겹친 근계' 는 Theorem 21.9 뒤의 문단의 G_2 와 두 단순근의 내적과 양근의 목록이 같다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "3.2절 Finite root systems, Exercise 3.2.14 pp.132–133; 3.4절 Using computers: CHEVIE and ChevLie, Lemma 3.4.6 과 증명 pp.153–154, Lemma 3.4.9, Proposition 3.4.10 과 증명 pp.155–156, Exercise 3.4.11 p.156"
+    loc: "2.3절 The Weyl group, Example 2.3.10 p.68; 3.2절 Finite root systems, Exercise 3.2.14 pp.132–133; 3.4절 Using computers: CHEVIE and ChevLie, Definition 3.4.3, Remark 3.4.4 p.152, Lemma 3.4.6 과 증명 pp.153–154, Lemma 3.4.9, Proposition 3.4.10 과 증명 pp.155–156, Exercise 3.4.11 p.156"
     checked: original
-    note: "Proposition 3.4.10 은 (2)의 (i), Lemma 3.4.6 의 (b)는 (2)의 (ii)에 해당한다. 출처는 길이의 홀짝을 행렬식으로 가려 길이가 언제나 1 만큼 바뀜을 보이고, 이 항목은 행렬식을 쓰지 않고 음근으로 가는 양근을 세어 보인다. Exercise 3.4.11 은 (4)이고, Exercise 3.2.14 는 두 단순 반사의 곱의 위수로서 (5)의 (iii)의 뒷부분과 같다."
+    note: "길이의 정의는 Definition 3.4.3 과 같다. Proposition 3.4.10 은 (2)의 (i), Lemma 3.4.6 의 (b)는 (2)의 (ii)에 해당한다. 출처는 길이의 홀짝을 행렬식으로 가려 길이가 언제나 1 만큼 바뀜을 보이고, 이 항목은 행렬식을 쓰지 않고 음근으로 가는 양근을 세어 보인다. Exercise 3.4.11 은 (4)이고, Exercise 3.2.14 는 두 단순 반사의 곱의 위수로서 (5)의 (iii)의 뒷부분과 같다. Example 2.3.10 은 G_2 의 단순 반사 둘이 위수 12 인 이면체군을 생성한다는 것과 양근 여섯을 적으며, 예 '정육각형과 별 모양을 겹친 근계' 와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
