@@ -11,13 +11,13 @@ requires: [integer-partition, formal-power-series, summable-family-of-power-seri
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.5. References and further reading, p. 274"
+    loc: "4.5. References, p. 274"
     checked: original
     note: "로저스–라마누잔 항등식이 법 5 로 ±1 과 합동인 항, ±2 와 합동인 항으로 된 분할을 세는 데 쓰인다고 적는다. (1)과 (2)의 오른쪽 분할이다. 이웃한 항의 차로 정한 분할은 그 자리에서 말하지 않는다."
   - ref: bal-bhatnagar-partition-frequency
     loc: "Example 4.1, pp. 15–16"
     checked: original
-    note: "(1)의 두 종류의 분할을 모두 적는다. 이웃한 항의 차가 2 이상인 n 의 분할의 개수를 n = 0 부터 15 까지 적고, 모든 항이 법 5 로 1 이나 4 와 합동인 분할의 생성함수와 같으리라는 것을 셈으로 발견하는 예이다. 예시 '$n \\le 12$인 개수의 표'의 첫째 줄이 그 수열의 앞부분이다."
+    note: "(1)의 두 종류의 분할을 모두 적는다. 이웃한 항의 차가 2 이상인 n 의 분할의 개수를 n = 0 부터 15 까지 적고, 모든 항이 법 5 로 1 이나 4 와 합동인 분할의 생성함수와 같으리라는 것을 셈으로 발견하는 예이다. 예시 '$n \\le 12$인 개수의 표'에서 '(1)의 개수'라고 적은 열이 그 수열의 앞부분이다. 반례 '차의 하한을 $3$으로 올리기'도 낮은 n 부터 비교해 쓸 수 있는 항을 정하는 같은 방법이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

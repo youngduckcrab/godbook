@@ -11,11 +11,11 @@ requires: [number-of-elements-is-unique, ring, integers-modulo-n, finite-product
 proof: full
 sources:
   - ref: gnang-zeilberger-ramanujan-congruences
-    loc: "Michael Hirschhorn's proof that p(11n+6) is divisible by 11, pp. 2–3"
+    loc: "p(7n+5) is divisible by 7, p. 2; Michael Hirschhorn’s proof that p(11n+6) is divisible by 11, pp. 2–3"
     checked: original
-    note: "(1)의 진술과 증명의 길. 출처는 허시혼의 증명을 옮긴 것으로, E(q)³ 의 일곱제곱에서 지수가 6 과 합동인 부분을 R₃Q₃ + R₆Q₆ + R₈Q₈ + R₉Q₉ + R₁₀Q₁₀ 으로 쓴다. 다섯 삼차식 R 은 컴퓨터로 찾았다고 하고 그 계수는 적지 않으며 출력 파일을 가리킨다. 이 항목은 한 삼차식 A₀ 의 첨자를 옮긴 것으로 다섯을 정하고, 곱의 전개와 항이 빠짐없다는 것을 손으로 확인하는 꼴로 썼다."
+    note: "(1)의 진술과 증명의 길. 출처는 허시혼의 증명을 옮긴 것으로, E(q)³ 의 일곱제곱에서 지수가 6 과 합동인 부분을 R₃Q₃ + R₆Q₆ + R₈Q₈ + R₉Q₉ + R₁₀Q₁₀ 으로 쓴다. 다섯 삼차식 R 은 컴퓨터로 찾았다고 하고 그 계수는 적지 않으며 출력 파일을 가리킨다. 이 항목은 한 삼차식 A₀ 의 첨자를 옮긴 것으로 다섯을 정하고, 곱의 전개와 항이 빠짐없다는 것을 손으로 확인하는 꼴로 썼다. 본문에 옮긴 하디의 문장은 2쪽의 법 7 의 증명 뒤에 있다. 확인 질문 '법 $5$나 법 $7$의 증명에서처럼 나머지만 보아서는 왜 끝나지 않는가?'의 답이 가리키는 것, 곧 지수가 6 과 합동인 부분이 법 11 로 항등적으로 0 이 되지 않는다는 것도 2쪽에 적혀 있다."
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.5 References, p. 273"
+    loc: "4.5. References, p. 273"
     checked: original
     note: "라마누잔이 1919년에 발견한 세 합동식의 셋째로 진술하고, 증명은 다른 책들을 가리킨다."
   - ref: garvan-dyson-rank-conjectures

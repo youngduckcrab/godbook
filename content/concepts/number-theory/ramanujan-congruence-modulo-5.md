@@ -11,19 +11,19 @@ requires: [ring, integers-modulo-n, formal-power-series, q-shifted-factorial, su
 proof: full
 sources:
   - ref: gnang-zeilberger-ramanujan-congruences
-    loc: "p(5n+4) is divisible by 5, pp. 1–2"
+    loc: "Preamble, p. 1; p(5n+4) is divisible by 5, pp. 1–2"
     checked: original
     note: "(1)의 진술과 증명의 길. 출처는 생성함수를 E(q)³ 의 세제곱을 E(q)¹⁰ 으로 나눈 꼴로 쓰고, 법 5 로 E(q)³ ≡ J₀ + J₁ 임을 쓴다. 이 증명은 하디의 책에 실린 것을 다듬은 것이라고 적는다."
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.5 References, p. 273"
+    loc: "4.5. References, p. 273"
     checked: original
     note: "세 합동식(법 5, 7, 11)을 라마누잔이 1919년에 발견했다고 적는다. 첫째 합동식은 5n + 4 의 분할의 개수의 생성함수를 무한곱으로 쓴 등식에서도 나온다고 하고, 그 등식의 증명은 다른 책들을 가리킨다."
   - ref: garvan-dyson-rank-conjectures
-    loc: "1. Some guesses in the theory of partitions, (1.1), p. 1"
+    loc: "1. Some guesses in the theory of partitions, (1.1), pp. 1–2"
     checked: original
-    note: "(1)의 진술."
+    note: "(1)의 진술. 확인 질문 '이 증명은 $5n + 4$의 분할을 개수가 같은 다섯 묶음으로 나누는 방법도 주는가?'는 여기에 적힌 다이슨의 물음과 같은 종류이고, 다이슨은 분할의 랭크를 5 로 나눈 나머지가 그렇게 나눈다고 추측했다."
   - ref: bal-bhatnagar-partition-frequency
-    loc: "7. Application 3: Infinite families of congruences, Theorem 7.1 (4), p. 26"
+    loc: "7. Application 3: Infinite families of congruences, (6.1), p. 23, Theorem 7.1 (4), pp. 26–27"
     checked: original
     note: "유리수 r 에 대하여 1/(q; q)∞ 의 r제곱의 5m + 4 차 계수에 관한 합동식을 r ≡ 1 (mod 5) 일 때 진술한다. r = 1 이면 (1)이고 r = 1 − 5k 이면 (2)이다. 출처의 증명은 이 멱급수의 계수의 점화식에 대한 귀납으로, 이 항목의 증명과 다르다."
 status: reviewed

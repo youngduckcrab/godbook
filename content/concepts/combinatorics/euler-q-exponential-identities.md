@@ -22,6 +22,10 @@ sources:
     loc: "qbinomial_theorem_inf, Combinatorial_Q_Analogues/Q_Binomial_Identities.thy:72"
     checked: original
     note: "(2)에 해당하는 등식을 |q| < 1 인 수렴하는 급수로 적은 정리이다. 분모를 q-계승과 1 − q 의 거듭제곱의 곱으로 쓴다. 형식 증명도 q-이항정리에서 n 을 무한대로 보내고, 극한과 합의 순서는 태너리의 정리로 바꾼다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.7 Product Expansions and the Dedekind Eta Function, Exercise 3.30, 1, 3, pp. 24–25"
+    checked: original
+    note: "1 이 (3), 3 이 (1)이다. 출처는 1 에서 무한곱을 a 의 멱급수로 전개하고 a 를 aq 로 바꾸었을 때의 함수 방정식으로 계수를 구하게 한다. a 를 1, −1, −1/q, q^{1/2}, −q^{1/2} 으로 두어 얻는 등식도 묻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

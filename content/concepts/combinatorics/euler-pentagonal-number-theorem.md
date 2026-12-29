@@ -13,19 +13,31 @@ sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
     loc: "4.2. Euler’s pentagonal number theorem, Theorem 4.2.2, pp. 224–225; 4.3.2. Jacobi implies Euler, pp. 228–230"
     checked: original
-    note: "진술이 같다. 출처는 야코비 삼중곱에서 밑이 x³ 인 경우로 증명한다. 이 항목의 증명은 다른 길(프랭클린의 대합)이다. 출처의 225쪽도 처음 항들을 x²⁶ 까지 적는다."
+    note: "진술이 같다. 출처는 야코비 삼중곱에 q = x³, z = −x 를 넣어 x² 의 멱급수로 된 등식을 얻고, x² 을 x 로 바꾸어 증명한다. 이 항목의 증명은 다른 길(프랭클린의 대합)이다. 출처의 225쪽도 처음 항들을 x²⁶ 까지 적는다."
   - ref: chapman-franklin-argument-zagier
     loc: "1 Introduction, (1), pp. 1–2; 2 Proof of Theorem 1, (3), pp. 2–3"
     checked: original
     note: "이 항목의 증명과 같은 길이다. 무한곱을 항이 서로 다른 분할 위의 부호 있는 합으로 쓰고((3)), 예외가 아닌 분할의 몫이 지워진다는 것에서 (1)을 얻는다."
   - ref: afp-partitions-and-q-series
-    loc: "fps_Partition'_eq, Pentagonal_Number_Theorem/Pentagonal_Number_Theorem.thy:242"
+    loc: "pentagonal_number_theorem_complex, Pentagonal_Number_Theorem/Pentagonal_Number_Theorem.thy:19; fps_Partition'_eq, 같은 파일:242"
     checked: original
-    note: "분할의 생성함수와 오각수 자리의 급수가 형식적 멱급수로서 서로 역원이라는 꼴이다. 해석적인 등식을 먼저 얻고 멱급수의 등식으로 옮긴다."
+    note: "242 행은 분할의 생성함수와 오각수 자리의 급수가 형식적 멱급수로서 서로 역원이라는 꼴이다. 절댓값이 1 보다 작은 복소수에 대한 등식(19 행)을 삼중곱에서 먼저 얻고 멱급수의 등식으로 옮긴다."
   - ref: mathlib4-integer-partitions
     loc: "Combinatorics/Enumerative/Pentagonal/PowerSeries.lean, coeff_prod_one_sub_X_pow_eventually_eq, 169행, hasProd_one_sub_X_pow, 183행, tprod_one_sub_X_pow, 190행"
     checked: original
     note: "아무 가환환 위의 멱급수환에서 증명한다. 169 행은 유한한 곱의 계수가 어느 번호부터 (2)의 값과 같다는 꼴이다. 증명은 대합이 아니라 보조 급수의 점화식을 되풀이해 쓰는 것이다(Pentagonal/Ring.lean)."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.7 Product Expansions and the Dedekind Eta Function, Corollary 3.28, pp. 23–24"
+    checked: original
+    note: "(1)을 |q| < 1 인 수렴하는 급수로, 데데킨트 에타 함수의 전개로 적는다. 출처의 증명은 삼중곱에 (1/q, q³) 을 넣는 것이고 이 항목의 길과 다르다. 24쪽은 처음 항들을 −q¹⁵ 까지 적는다."
+  - ref: gnang-zeilberger-ramanujan-congruences
+    loc: "Preamble, p. 1"
+    checked: original
+    note: "(1)을 정수 전체에 걸친 합으로, 지수를 (3n² + n)/2 로 적는다. 증명은 적지 않는다."
+  - ref: bal-bhatnagar-partition-frequency
+    loc: "1. Introduction, p. 1; Example 3.2 뒤의 (3.9), p. 13"
+    checked: original
+    note: "(1)과 (2)를 증명 없이 적는다. (2)의 계수를 ϵ(n) 으로 쓴다. 1쪽은 처음 항들을 −q¹⁵ 까지 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

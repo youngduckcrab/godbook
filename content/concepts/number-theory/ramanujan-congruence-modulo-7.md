@@ -11,11 +11,11 @@ requires: [ring, integers-modulo-n, formal-power-series, q-shifted-factorial, su
 proof: full
 sources:
   - ref: gnang-zeilberger-ramanujan-congruences
-    loc: "p(7n+5) is divisible by 7, p. 2"
+    loc: "Preamble, p. 1; p(7n+5) is divisible by 7, p. 2; Extending Hirschhorn’s Method, p. 4; SECOND Encore: Infinitely Many Congruences, p. 7"
     checked: original
-    note: "(1)의 진술과 증명의 길. 출처는 생성함수를 E(q)³ 의 제곱을 E(q)⁷ 으로 나눈 꼴로 쓰고, 법 7 로 E(q)³ ≡ J₀ + J₁ + J₃ 임을 쓴다."
+    note: "(1)의 진술과 증명의 길. 출처는 생성함수를 E(q)³ 의 제곱을 E(q)⁷ 으로 나눈 꼴로 쓰고, 법 7 로 E(q)³ ≡ J₀ + J₁ + J₃ 임을 쓴다. 하디의 책에 실린 증명을 다듬은 것이라고 적는다. 4쪽은 E(q)³ 의 몇 제곱을 쓸지를 (αℓ − a)/3 이 정수인 가장 작은 α 로 정하는데, 확인 질문 '법 $7$에서 $(q; q)_{\\infty}^3$의 세제곱이 아니라 제곱을 쓴 까닭은?'이 ℓ = 7, a = 1 인 경우이다. 7쪽은 이 증명을 법 12 로 7 이나 11 과 합동인 소수 ℓ 로 넓힌 명제와 그 증명의 개요를 적는다."
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.5 References, p. 273"
+    loc: "4.5. References, p. 273"
     checked: original
     note: "라마누잔이 1919년에 발견한 세 합동식의 둘째로 진술하고, 증명은 다른 책들을 가리킨다."
   - ref: garvan-dyson-rank-conjectures

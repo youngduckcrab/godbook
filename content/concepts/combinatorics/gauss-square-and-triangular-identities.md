@@ -18,6 +18,10 @@ sources:
     loc: "2.2 Jacobi’s triple product identity and theta functions, (2.2.4), (2.2.5), (2.2.8), (2.2.9), pp. 10–11"
     checked: original
     note: "세타 함수 ϑ₃, ϑ₄ 의 무한합과 무한곱이다. 거기에서 x = 0 으로 두면 (2)와 (1)의 왼쪽의 합이 되고, 무한곱은 (2)의 오른쪽과 (1)의 증명에 나오는 곱이다. 출처는 수렴하는 급수로 다룬다."
+  - ref: bal-bhatnagar-partition-frequency
+    loc: "Example 4.5, (4.7), p. 20; Example 6.3, p. 25"
+    checked: original
+    note: "(4.7)이 (2)이다. 삼중곱에 z = 1 을 넣은 것이라고 하고 가우스의 등식이라 부른다. 25쪽은 (2)의 왼쪽을 φ(q), (3)의 왼쪽을 ψ(q) 로 쓰고, 그 거듭제곱의 계수가 제곱수나 삼각수의 합으로 쓰는 방법의 개수라고 적는다. (3)의 무한곱은 그 자리에 적혀 있지 않다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

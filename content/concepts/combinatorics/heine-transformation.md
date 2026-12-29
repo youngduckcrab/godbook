@@ -11,9 +11,9 @@ requires: [ring, formal-power-series, summable-family-of-power-series, product-o
 proof: full
 sources:
   - ref: gasper-q-series-lecture-notes
-    loc: "3.4 Heine's 2φ1 transformation and summation formulas, (3.4.1)–(3.4.6), p. 18, (3.4.8), (3.4.9), p. 19"
+    loc: "3.1 Basic hypergeometric series, (3.1.9), p. 13; 3.4 Heine's 2φ1 transformation and summation formulas, (3.4.1)–(3.4.6), p. 18, (3.4.8), (3.4.9), p. 19"
     checked: original
-    note: "(1)이 (3.4.2)이다. 출처의 b, c, z 가 이 항목의 bq, cq, zq 이고, 출처의 (c/b; q)_m b^m 이 이 항목에서는 b − cq^i 들의 곱이어서 b 로 나누지 않는다. 출처는 |z| < 1, |b| < 1 인 수렴하는 급수로 진술하고, 토메의 q-적분 표현을 급수로 고쳐 써서 얻으며, q-이항정리와 이중 급수의 조작으로 하는 유도는 다른 책을 가리킨다. (2)가 (3.4.9)이다. 출처는 (3.4.2)에서 z = c/ab 로 두고 남은 급수를 q-이항정리로 더하며, 이 합 공식을 가우스의 합 공식의 q-유사라고 적는다. (3.4.3)–(3.4.5)는 변환을 되풀이해 얻는 다른 꼴이고 이 항목은 싣지 않는다."
+    note: "(1)이 (3.4.2)이다. 출처의 b, c, z 가 이 항목의 bq, cq, zq 이고, 출처의 (c/b; q)_m b^m 이 이 항목에서는 b − cq^i 들의 곱이어서 b 로 나누지 않는다. 출처는 |z| < 1, |b| < 1 인 수렴하는 급수로 진술하고, 토메의 q-적분 표현을 급수로 고쳐 써서 얻으며, q-이항정리와 이중 급수의 조작으로 하는 유도는 다른 책을 가리킨다. (2)가 (3.4.9)이다. 출처는 (3.4.2)에서 z = c/ab 로 두고 남은 급수를 q-이항정리로 더하며, 이 합 공식을 가우스의 합 공식의 q-유사라고 적는다. (3.4.3)은 (3.4.2)와 같은 식이고, (3.4.4)–(3.4.6)은 변환을 되풀이해 얻는 다른 꼴이다. 이 항목은 뒤의 셋을 싣지 않는다. 예시 '$b = c$인 경우'에서 왼쪽의 급수가 q-이항급수가 되는 것은 (3.1.9)에 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

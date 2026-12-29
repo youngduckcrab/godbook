@@ -18,6 +18,10 @@ sources:
     loc: "Partition'_recurrence, Pentagonal_Number_Theorem/Pentagonal_Number_Theorem.thy:362"
     checked: original
     note: "(1)을 1 부터 n 까지의 오각수에 걸친 합으로 적은 것이다. 정리 앞의 설명 글(357 행 무렵)의 식에는 부호가 빠져 있고 정리에는 있다."
+  - ref: bal-bhatnagar-partition-frequency
+    loc: "1. Introduction, (1.1), p. 1; Example 3.4, (3.13), p. 14"
+    checked: original
+    note: "(3.13)이 (2)를 정수 j 전체에 걸친 합으로 적은 것이고, (1.1)은 처음 몇 항을 적은 꼴이다. (1.1)에서는 σ₁(0) 이 나오면 n 으로 읽고, (3.13)은 이 항목처럼 그 값을 오른쪽에 따로 둔다. 증명은 오각수 정리와, 무한곱의 계수에 관한 일반적인 등식 (3.3b)로 한다. 출처는 이 점화식이 오일러의 것이라고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

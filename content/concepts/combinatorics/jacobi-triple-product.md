@@ -11,17 +11,33 @@ requires: [ring, formal-power-series, summable-family-of-power-series, q-shifted
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.3. Jacobi’s triple product identity, 4.3.1. The identity, (149), Theorem 4.3.1, Theorem 4.3.2, pp. 226–228, 4.3.3. Proof of Jacobi’s triple product identity, pp. 230–237; A.3.3. Jacobi’s triple product identity, Exercise A.3.3.2, p. 552; A.3.4. q-binomial coefficients, Exercise A.3.4.10, p. 555"
+    loc: "4.3. Jacobi’s triple product identity, 4.3.1. The identity, (149), Theorem 4.3.1, Theorem 4.3.2, pp. 226–228, 4.3.2. Jacobi implies Euler, pp. 228–230, 4.3.3. Proof of Jacobi’s triple product identity, pp. 230–237; A.3.3. Jacobi’s triple product identity, Exercise A.3.3.2, p. 552; A.3.4. q-binomial coefficients, Exercise A.3.4.10, p. 555"
     checked: original
-    note: "출처는 이 등식을 두 환에서 진술한다. Theorem 4.3.1 은 정수 계수의 로랑 다항식환 위의 멱급수환에서, Theorem 4.3.2 는 유리수 위의 로랑 급수환에서 a > 0, a ≥ |b| 인 정수와 유리수 u, v(v ≠ 0)에 대하여 q = ux^a, z = vx^b 로 둔 것이다. (3)의 부등식 조건은 뒤의 것의 조건과 같은 구실을 한다. 227쪽은 앞의 환에서 q 와 z 에 모두 x 를 넣는 대입이 정의되지 않는다는 것을 뜻이 없는 합의 예로 보이고, 반례 '무한합에 나중에 넣는 대입'이 그 종류이다. 출처의 증명은 이 항목과 다르다. 준위에 전자가 놓인 상태를 에너지와 입자 수로 세어 두 변을 비교하며, 출처는 이 증명이 Borcherds 의 것이라 적는다. 유한한 꼴에서 극한을 취하는 길은 Exercise A.3.4.10 (b)에 문제로 있다. Exercise A.3.3.2 는 부정원이 u, v 인 멱급수환에서 (4)의 부호를 바꾼 것과 같은 꼴의 등식을 묻는다."
+    note: "출처는 이 등식을 두 환에서 진술한다. Theorem 4.3.1 은 정수 계수의 로랑 다항식환 위의 멱급수환에서, Theorem 4.3.2 는 유리수 위의 로랑 급수환에서 a > 0, a ≥ |b| 인 정수와 유리수 u, v(v ≠ 0)에 대하여 q = ux^a, z = vx^b 로 둔 것이다. (3)의 부등식 조건은 뒤의 것의 조건과 같은 구실을 한다. 227쪽은 앞의 환에서 q 와 z 에 모두 x 를 넣는 대입이 정의되지 않는다는 것을 뜻이 없는 합의 예로 보이고, 반례 '무한합에 나중에 넣는 대입'이 그 종류이다. 4.3.2절은 뒤의 꼴에 q = x³, z = −x 를 넣어 오각수 정리를 얻고, 예시 '$k = 3$, $l = -1$, $u = -1$인 경우'가 밑을 q³ 으로 하여 같은 계산을 한 것이다. 출처의 증명은 이 항목과 다르다. 준위에 전자가 놓인 상태를 에너지와 입자 수로 세어 두 변을 비교하며, 출처는 이 증명이 Borcherds 의 것이라 적는다. 유한한 꼴에서 극한을 취하는 길은 Exercise A.3.4.10 (b)에 문제로 있다. Exercise A.3.3.2 는 부정원이 u, v 인 멱급수환에서 (4)의 부호를 바꾼 것과 같은 꼴의 등식을 묻는다."
   - ref: gasper-q-series-lecture-notes
-    loc: "2.2 Jacobi’s triple product identity and theta functions, (2.2.1), p. 10"
+    loc: "2.2 Jacobi’s triple product identity and theta functions, (2.2.1), p. 10; 3.4 Heine's 2φ1 transformation and summation formulas, p. 19"
     checked: original
-    note: "(2.2.1)은 밑이 q² 이고 지수가 k² 인 꼴이다. (3)에서 k = 2, l = −1 로 둔 것에 해당한다. 출처는 수렴하는 급수의 등식으로 적고, 라마누잔의 양쪽 합 공식에서 얻는다."
+    note: "(2.2.1)은 밑이 q² 이고 지수가 k² 인 꼴이다. (3)에서 k = 2, l = −1 로 둔 것에 해당한다. 출처는 수렴하는 급수의 등식으로 적고, 라마누잔의 양쪽 합 공식에서 얻는다. 19쪽은 하이네의 합 공식 (3.4.9)에서도 얻을 수 있다고 하고 다른 책을 가리킨다."
   - ref: afp-partitions-and-q-series
     loc: "jacobi_theta_nome_triple_product_complex, Theta_Functions/Jacobi_Triple_Product.thy:32; ramanujan_theta_triple_product_complex, 같은 파일:425"
     checked: original
     note: "425 행은 라마누잔의 세타 함수로 적은 꼴로, 절댓값이 1 보다 작은 곱을 갖는 두 복소수 a, b 에 대하여 (−a; ab)_∞(−b; ab)_∞(ab; ab)_∞ 와 같다는 것이다. (4)는 이것과 같은 모양의 형식적 멱급수의 등식이다. 형식 증명은 복소함수로 하고 해석적 연속을 쓴다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.7 Product Expansions and the Dedekind Eta Function, Theorem 3.27, p. 23, Corollary 3.28, pp. 23–24"
+    checked: original
+    note: "(2)의 첫째 등식을 0 이 아닌 복소수 u 와 |q| < 1 에 대하여 적고, 오른쪽을 k ≥ 0 에 걸쳐 두 항씩 묶는다. 증명은 u 를 u/q 로 바꾸었을 때의 함수 방정식으로 계수를 정하고 상수 계수가 1 임을 두 특별한 값으로 보이는 길의 개요이다. 이어서 (1/q, q³) 을 넣어 오각수 정리를 얻는데, 예시 '$k = 3$, $l = -1$, $u = -1$인 경우'와 같은 계산이다."
+  - ref: defranco-two-squares
+    loc: "2 Proof of Jacobi Triple Product, pp. 3–4"
+    checked: original
+    note: "(3)에서 k = 2, l = −1 로 둔 등식을 다르게 증명한다. 1 − q^{2m} 들의 곱으로 양쪽을 나눈 뒤, 양의 홀수의 유한집합 둘의 쌍을 정수 n 과 모든 항이 짝수인 분할의 쌍에 대응시키는 전단사를 만든다."
+  - ref: garvan-dyson-rank-conjectures
+    loc: "2. Hecke-Rogers series, (2.3), p. 3"
+    checked: original
+    note: "(2)의 둘째 등식의 왼쪽을 j(z; q) 로 쓰고 그 등식을 적는다. 증명은 적지 않는다."
+  - ref: bal-bhatnagar-partition-frequency
+    loc: "Example 4.5, p. 20"
+    checked: original
+    note: "(3)에서 k = 2, l = −1 로 둔 등식을 삼중곱 등식이라 부르고, z = 1 을 넣어 제곱수의 급수의 곱 꼴을 얻는다. 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

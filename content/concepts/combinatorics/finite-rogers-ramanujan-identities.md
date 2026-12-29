@@ -11,7 +11,7 @@ requires: [ring, sum-over-a-finite-set-in-an-abelian-group, q-binomial-coefficie
 proof: full
 sources:
   - ref: cigler-rogers-ramanujan-polynomial-versions
-    loc: "(8)–(11), p. 3, (12), p. 4"
+    loc: "1. Bressoud's identity, p. 1, (8)–(11), p. 3, (12), p. 4"
     checked: original
     note: "(1)이 (11)이고 (2)가 (12)이다. 출처는 (11)을 브레수(Bressoud)의 등식이라 부르고, 앤드루스와 에릭손의 증명을 더 간단하게 한 것이 이 증명이라고 적는다. (1)의 증명은 출처의 (8)–(10)과 같다. 출처는 (2)를 지수가 j(3j − 3)/2 인 합이 q^k 배라는 등식에서 같은 방법으로 얻고, 이 항목은 앞 항목의 (3)에서 얻는다. 출처는 k 와 j 의 범위를 자세히 적지 않는다."
 status: reviewed

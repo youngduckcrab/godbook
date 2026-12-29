@@ -11,9 +11,13 @@ requires: [ring, formal-power-series, summable-family-of-power-series, product-o
 proof: full
 sources:
   - ref: gasper-q-series-lecture-notes
-    loc: "1.2 The q-binomial theorem, (1.2.3)–(1.2.8), pp. 2–3, (1.2.11)–(1.2.17), pp. 4–5; 1.3 Related formulas, (1.3.6), (1.3.8), p. 6"
+    loc: "1.2 The q-binomial theorem, (1.2.3)–(1.2.8), pp. 2–3, (1.2.11)–(1.2.17), pp. 4–5; 1.3 Related formulas, (1.3.1), p. 5, (1.3.6), (1.3.8), p. 6"
     checked: original
-    note: "(2)가 (1.2.8)이다. 출처의 z 가 이 항목의 zq 이고, 출처는 |z| < 1, |q| < 1 인 수렴하는 급수로 진술한다. 출처는 이 공식을 q-binomial theorem 이라 부르고 'derived by Cauchy [1843] and Heine [1847]'라고 적는다. 이 사이트에서 'q-이항정리'는 유한한 곱의 등식의 이름이다. 출처의 증명은 급수가 만족하는 함수 방정식을 되풀이해 쓰는 것이고, 하이네의 증명과 멱급수의 계수를 구하는 증명도 적는다. 이 항목은 오일러의 두 q-급수를 곱한다. (1.2.11)은 a 가 q 의 음의 거듭제곱이어서 급수가 끝나는 경우이고, (3)은 같은 일을 음의 거듭제곱 없이 적은 것이다. (1.3.6)과 (1.3.8)은 a = 0 인 경우와, z 를 −z/a 로 바꾸고 a 를 무한대로 보내는 경우이다. 예시 '한 원소가 $0$인 경우'가 이 둘에 해당하며, (1)에서는 극한 없이 0 을 넣는다."
+    note: "(2)가 (1.2.8)이다. 출처의 z 가 이 항목의 zq 이고, 출처는 |z| < 1, |q| < 1 인 수렴하는 급수로 진술한다. 출처는 이 공식을 q-binomial theorem 이라 부르고 'derived by Cauchy [1843] and Heine [1847]'라고 적는다. 이 사이트에서 'q-이항정리'는 유한한 곱의 등식의 이름이다. 출처의 증명은 급수가 만족하는 함수 방정식을 되풀이해 쓰는 것이고, 하이네의 증명과 멱급수의 계수를 구하는 증명도 적는다. 이 항목은 오일러의 두 q-급수를 곱한다. (1.2.11)은 a 가 q 의 음의 거듭제곱이어서 급수가 끝나는 경우이고, (3)은 같은 일을 음의 거듭제곱 없이 적은 것이다. 반례 '$a$에 $q$의 음의 거듭제곱 넣기'가 말하는 것이 이 경우이다. (1.3.1)은 이 급수 둘의 곱을 급수 하나로 쓴 등식이고, 확인 질문 '(2)를 두 번 써서 $\\frac{(abzq; q)_{\\infty}}{(zq; q)_{\\infty}}$를 두 급수의 곱으로 쓰면?'이 그 유도이다. (1.3.6)과 (1.3.8)은 a = 0 인 경우와, z 를 −z/a 로 바꾸고 a 를 무한대로 보내는 경우이다. 예시 '한 원소가 $0$인 경우'가 이 둘에 해당하며, (1)에서는 극한 없이 0 을 넣는다."
+  - ref: grinberg-introduction-to-algebraic-combinatorics
+    loc: "A.3.4. q-binomial coefficients, Exercise A.3.4.5 (b), p. 554"
+    checked: original
+    note: "예시 '$a = q^n$인 경우'의 전개를 부정원이 z, q 둘인 형식적 멱급수환에서 증명하라는 문제이다. 출처의 z 가 이 항목의 zq 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

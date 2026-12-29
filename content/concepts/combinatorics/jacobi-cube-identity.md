@@ -18,6 +18,18 @@ sources:
     loc: "has_sum_euler_phi_cube_complex, Theta_Functions/Jacobi_Triple_Product.thy:543; powser_euler_phi_cube_complex, 같은 파일:675"
     checked: original
     note: "675 행이 (2)의 등식을 절댓값이 1 보다 작은 복소수 q 의 수렴하는 급수로 적은 것이고, 543 행은 정수 n 전체에 걸쳐 (−1)ⁿ n q^{n(n+1)/2} 을 더한 꼴이다. 537 행의 설명은 삼중곱을 z 에 관하여 미분해 얻는다고 적는다. 이 항목이 이중수의 ε 의 계수를 읽는 것은 이 미분에 해당하는 계산이고, 두 합을 n 과 −n − 1 로 묶는 것은 675 행의 증명과 같다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.7 Product Expansions and the Dedekind Eta Function, Corollary 3.28, pp. 23–24"
+    checked: original
+    note: "(2)를 |q| < 1 인 수렴하는 급수로, 데데킨트 에타 함수의 세제곱의 전개로 적는다. 증명은 삼중곱의 양쪽을 1 − 1/u 로 나누고 u 를 1 로 보내는 것이다. 이 항목이 이중수의 ε 의 계수를 읽는 것이 이 극한에 해당한다. 24쪽은 처음 항들을 −11q¹⁵ 까지 적는다."
+  - ref: gnang-zeilberger-ramanujan-congruences
+    loc: "Preamble, p. 1; p(5n+4) is divisible by 5, p. 1"
+    checked: original
+    note: "(2)를 야코비의 등식이라 부르며 증명 없이 적는다. 이어서 법 5 로 2n + 1 이 0 이 아닌 항의 지수를 5 로 나눈 나머지가 0 과 1 뿐임을 적는데, 예시 '법 $5$에서 살아남는 항'이 같은 계산이다."
+  - ref: bal-bhatnagar-partition-frequency
+    loc: "Example 3.4, (3.14), p. 14"
+    checked: original
+    note: "(2)를 야코비의 결과라 하고 증명 없이 적는다. 이것으로 약수의 합 σ₁ 의 다른 점화식을 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

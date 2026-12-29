@@ -11,13 +11,17 @@ requires: [integer-partition, generalized-pentagonal-numbers, prime-number, inje
 proof: full
 sources:
   - ref: chapman-franklin-argument-zagier
-    loc: "2 Proof of Theorem 1, pp. 2–3"
+    loc: "1 Introduction, p. 2; 2 Proof of Theorem 1, pp. 2–3; References [3], p. 5"
     checked: original
-    note: "두 조작과 예외인 분할의 정의가 이 항목과 같다. 출처는 가장 작은 항을 a, 처음부터 1 씩 줄어드는 항의 개수를 b 로 쓰고, 예외가 아닌 분할이 예외가 아닌 분할로 가고 두 번 하면 제자리로 온다는 것을 증명 없이 적는다. 이 항목의 증명은 그 확인을 경우를 나누어 적은 것이다. 빈 분할도 예외로 보는 것과 예외인 분할의 두 꼴도 출처와 같다. 출처는 이 논법이 Franklin 의 1881년 논문의 것이라고 적는다."
+    note: "두 조작과 예외인 분할의 정의가 이 항목과 같다. 출처는 가장 작은 항을 a, 처음부터 1 씩 줄어드는 항의 개수를 b 로 쓰고, 예외가 아닌 분할이 예외가 아닌 분할로 가고 두 번 하면 제자리로 온다는 것을 증명 없이 적는다. 이 항목의 증명은 그 확인을 경우를 나누어 적은 것이다. 빈 분할도 예외로 보는 것과 예외인 분할의 두 꼴도 출처와 같다. (3)은 서론에 항의 개수가 짝수인 것과 홀수인 것의 개수의 차 d_e(N) − d_o(N) 의 식으로 있다. 출처는 이 식과 논법이 Franklin 의 1881년 논문의 것이라고 적는다."
   - ref: grinberg-introduction-to-algebraic-combinatorics
     loc: "4.3.3. Proof of Jacobi’s triple product identity, p. 237"
     checked: original
     note: "오각수 정리를 삼중곱에서 얻은 뒤, 더 직접적인 증명이 있는 문헌들을 가리킨다. 대합 자체는 이 자리에서 설명하지 않는다."
+  - ref: bal-bhatnagar-partition-frequency
+    loc: "Example 3.2 뒤의 (3.9), p. 13"
+    checked: original
+    note: "(3)을 기호 ϵ(n) 으로 적는다. ϵ(n) 은 오각수 정리의 오른쪽의 n차 계수이고, 출처는 이것이 서로 다른 항 짝수 개로 된 n 의 분할의 개수에서 홀수 개로 된 것의 개수를 뺀 수라고 되새긴다. 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -12,7 +12,7 @@ sources:
   - ref: garvan-dyson-rank-conjectures
     loc: "1. Some guesses in the theory of partitions, pp. 1–2"
     checked: original
-    note: "랭크의 정의(가장 큰 항에서 항의 개수를 뺀 것)와 다이슨이 랭크를 정한 까닭. 랭크의 나머지로 나눈 묶음에 관한 다이슨의 추측 (1.4), (1.5), 그 증명의 역사, 크랭크라는 이름도 여기에 있다."
+    note: "랭크의 정의(가장 큰 항에서 항의 개수를 뺀 것)와 다이슨이 랭크를 정한 까닭. 랭크의 나머지로 나눈 묶음에 관한 다이슨의 추측 (1.4), (1.5), 그 증명의 역사, 크랭크라는 이름도 여기에 있다. (3)은 (1.4)와 (1.5)에서 n = 0 인 경우이고, 예시 '$9$의 분할의 랭크'는 (1.4)에서 n = 1 인 경우이다. 출처는 법 11 에 대한 같은 추측이 거짓이라고만 적으며, (4)가 그 한 예이다."
   - ref: garvan-dyson-rank-conjectures
     loc: "2. Hecke-Rogers series, (2.2), p. 3"
     checked: original

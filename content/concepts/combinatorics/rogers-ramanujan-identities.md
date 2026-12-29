@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "(1)이 (13), (14)이다. 출처는 유한한 꼴에서 n 을 무한대로 보내면 얻는다고만 하고 다른 문헌을 가리키며, 극한과 합의 순서는 적지 않는다. 출처는 오른쪽을 교대합인 채로 두고 이 두 식을 첫째, 둘째 로저스–라마누잔 항등식이라 부른다. (2)와 (3)의 곱으로 바꾸는 단계는 그 자리에 적혀 있지 않다."
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.5. References and further reading, p. 274"
+    loc: "4.5. References, p. 274"
     checked: original
     note: "(3)의 두 등식을 증명 없이 진술한다. 법 5 로 ±1 이나 ±2 와 합동인 항으로 된 분할을 세는 데 쓸 수 있다고 적고, q-이항계수의 극한(Proposition 4.4.28)과 야코비 삼중곱 등식으로 증명할 수 있다며 다른 글을 가리킨다."
   - ref: gasper-q-series-lecture-notes
@@ -29,7 +29,7 @@ sources:
   - ref: bal-bhatnagar-partition-frequency
     loc: "Example 4.1, pp. 15–16"
     checked: original
-    note: "이웃한 항의 차가 2 이상인 분할의 개수를 처음 몇 개 적고, 그것을 1 − q^k 의 거듭제곱의 곱으로 쓸 때의 지수를 차례로 구해 (3)의 첫째 등식의 곱을 추측하는 예이다. 증명은 아니다."
+    note: "이웃한 항의 차가 2 이상인 분할의 개수를 처음 몇 개 적고, 그것을 1 − q^k 의 거듭제곱의 곱으로 쓸 때의 지수를 차례로 구해 (3)의 첫째 등식의 곱을 추측하는 예이다. 증명은 아니다. 예시 '낮은 차수의 계수'의 수열이 그 처음 여덟 값이고, 반례 '지수를 $k^2 + 2k$로 한 번 더 밀기'도 낮은 차수부터 곱의 지수를 차례로 정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

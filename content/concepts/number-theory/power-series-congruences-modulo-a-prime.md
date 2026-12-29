@@ -18,6 +18,10 @@ sources:
     loc: "p(5n+4) is divisible by 5, pp. 1–2"
     checked: original
     note: "지수가 법 5 로 i 와 합동인 항만 모은 급수를 J_i 로 쓴다. (4)의 나머지 r 부분은 이것을 아무 법과 아무 멱급수에서 정한 것이다."
+  - ref: gnang-zeilberger-ramanujan-congruences
+    loc: "Extending Hirschhorn’s Method, pp. 4–5"
+    checked: original
+    note: "(5)와 (6)에 해당하는 생각을 소수 ℓ 에서 일반적으로 적는다. E(q) 의 −a 제곱의 분모와 분자에 E(q) 의 αℓ − a 제곱을 곱해 분모를 법 ℓ 로 E(q^ℓ) 의 거듭제곱으로 바꾸고, 분자를 J_i 들로 전개해 지수가 r 과 합동인 부분만 본다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

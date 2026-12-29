@@ -12,7 +12,7 @@ sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
     loc: "4.2. Euler’s pentagonal number theorem, Definition 4.2.1, p. 224; 4.3.4. Application: A recursion for the sum of divisors, p. 238"
     checked: original
-    note: "정의는 Definition 4.2.1 과 같다. 출처는 k 가 음수인 것까지 모두 pentagonal number 라 부르고, −5 부터 5 까지의 표를 준다. 크기순 부등식은 238 쪽에 확인하기 쉬운 사실로 적혀 있다."
+    note: "정의는 Definition 4.2.1 과 같다. 출처는 k 가 음수인 것까지 모두 pentagonal number 라 부르고, −5 부터 5 까지의 표를 준다. (3)의 크기순 부등식은 238 쪽에 확인하기 쉬운 사실로 적혀 있고, 거기서 오각수가 서로 다르며 주어진 수가 오각수일 때 그 번호가 하나로 정해진다는 것((4)의 뒷부분)을 얻는다."
   - ref: mathlib4-integer-partitions
     loc: "Combinatorics/Enumerative/Pentagonal/Basic.lean, def pentagonal, 33행, pentagonal_neg, 37행, two_mul_natCast_pentagonal, 43행, pentagonal_injective, 50행, pentagonal_lt_pentagonal_neg, 59행, pentagonal_neg_lt_pentagonal_add_one, 62행"
     checked: original
