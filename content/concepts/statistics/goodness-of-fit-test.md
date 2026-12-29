@@ -7,7 +7,7 @@ field: statistics
 msc: ["62G10", "62E20"]
 level: undergrad
 summary: "칸의 확률이 q 라는 가설을 피어슨의 카이제곱 통계량이 기준값 c 이상일 때 기각하는 방법을 다룬다. 가설이 참이면 기각할 확률이 미리 정한 α 로 수렴하고, 거짓이면 1 로 수렴한다는 것을 증명한다. 거짓인 경우에는 기각하지 못할 확률을 표본의 크기로 위에서 누르는 부등식을 체비쇼프 부등식으로 얻는다."
-requires: [discrete-probability-space, random-variable-and-its-distribution, independent-random-variables, multinomial-distribution, cumulative-distribution-function, central-limit-theorem-in-several-variables, natural-logarithm, pearson-chi-squared-theorem, real-number-arithmetic, order-properties-of-reals, convergence-in-distribution, triangle-inequality, properties-of-probability, chebyshev-inequality, squeeze-lemma]
+requires: [discrete-probability-space, random-variable-and-its-distribution, independent-random-variables, multinomial-distribution, cumulative-distribution-function, central-limit-theorem-in-several-variables, natural-logarithm, pearson-chi-squared-theorem, real-number-arithmetic, order-properties-of-reals, convergence-in-distribution, triangle-inequality, properties-of-probability, chebyshev-inequality, squeeze-lemma, p-value]
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
@@ -69,6 +69,8 @@ Fix a hypothesised probability vector $q$ with positive entries on $k \ge 2$ cel
 [[pearson-chi-squared-theorem|피어슨의 정리]]가 자를 줍니다. 가설이 참이면 어긋남을 한 수로 모은 $Q_n$은 $n$이 클 때 자유도 $2$의 카이제곱분포에 가깝게 놓입니다. 그래서 "가설이 참일 때 $Q_n$이 이 값 이상일 확률이 $5\%$쯤"인 기준값을 미리 정해 두고, 그 값 이상이면 가설을 버립니다. 가설이 참인데도 버리는 잘못은 백 번에 다섯 번쯤 생기고, 이것은 우리가 받아들이기로 한 값입니다.
 
 가설이 거짓이면 어떻게 될까요? 어느 칸의 실제 확률이 $q_i$와 $e$만큼 다르면 그 칸의 도수는 기대 도수에서 $ne$쯤 벗어나고, 제곱해서 $nq_i$로 나누면 $ne^2/q_i$쯤 됩니다. $n$에 비례해 커지므로 어떤 기준값이라도 언젠가는 넘습니다. 표본이 크면 작은 차이도 드러납니다. 거꾸로 표본이 작으면 가설을 기각하지 못한 것이 가설이 맞다는 뜻은 아닙니다.
+
+(4)의 $1 - G_{k-1}(Q_n)$은 $Q_n$이 클 때 기각하기로 한 [[p-value|p값]]을 극한분포로 어림한 것입니다.
 
 ## 증명
 
