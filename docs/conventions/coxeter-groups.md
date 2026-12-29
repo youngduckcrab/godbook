@@ -35,7 +35,7 @@
 | 콕세터 군의 근 | $\Phi(M)$, $\Phi^+$, $\Phi^-$ | 같은 항목. M 만으로 정해진다. 근은 모두 B(β, β) = 1 |
 | 근의 반사 | $s_\beta$ | 같은 항목 (5). 여기서는 **W 의 원소**이고, 반사 근계의 s_α 는 E 위의 사상이다. 유한할 때 둘은 `finite-coxeter-groups-are-positive-definite` (2)로 이어진다 |
 | 낱말 | $i_1 \cdots i_k$, $\mathbf{i}$, $\mathbf{j}$ | `length-and-positive-roots`. **번호의 열**이고 군의 원소가 아니다. 군의 원소는 그 **곱** s_{i_1}⋯s_{i_k} |
-| 길이 | $\operatorname{len}(w)$ | 같은 항목. 바일 군의 len 과 같고(`coxeter-presentation-of-a-finite-reflection-group` (5)), n ≥ 1 이면 wl(w) 와 같다. 기호열의 길이 len(s) 와 같은 이름 |
+| 길이 | $\operatorname{len}(w)$ | 같은 항목. 바일 군의 len 과 같고(`coxeter-presentation-of-a-finite-reflection-group` (5)), n ≥ 1 이면 wl(w) 와 같다. 기호열의 길이 len(s) 와 같은 이름. 가환대수 입문(`commutative-algebra-intro.md`)의 가군의 길이 len_R M 과 다르다. |
 | 뒤집히는 양근 | $\operatorname{Neg}(w)$ | 같은 항목. {β ∈ Φ⁺ : wβ ∈ Φ⁻}. **집합**이고, 바일 군의 N(w) 가 그 원소의 개수에 해당한다 |
 | 콕세터 계의 반사 전체 | $T$ | `reflections-and-strong-exchange`. ws_iw⁻¹ 전체. 사상 T 와 같은 글자 |
 | 땋임 바꾸기로 이어진다 | $\mathbf{i} \sim \mathbf{j}$ | `matsumoto-theorem`. **낱말** 사이의 관계. 겹글자 지우기는 들어 있지 않다 |

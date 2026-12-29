@@ -35,7 +35,7 @@
 | 매칭 | $M$, $M(p)$, $M(q)$, $P^M$, $Q^M$ | 같은 항목. E 의 부분집합으로 정한 매칭이고 그래프의 매칭(`matching-and-hall-theorem`)과는 (3)의 전단사로 잇는다. P^M, Q^M 은 짝이 있는 사람과 자리의 집합 |
 | 두 쪽을 바꾼 시장 | $E^*$, $M^*$ | 같은 항목 (4). E^* = {(q, p) : (p, q) ∈ E}. **켤레전치 A\*, 수반사상 T\* 와 다르다** |
 | 받아들이기를 미루는 과정 | $\operatorname{fav}_R(p)$, $M_P$, $M_Q$, $V_p$ | `deferred-acceptance`: R 은 거절된 쌍의 집합, fav_R(p) 는 남은 자리 가운데 가장 좋은 것. `proposer-optimal-stable-matching`: V_p 는 어떤 안정 매칭에서 p 의 짝이 되는 자리 전체, M_P 는 지원자에게 가장 좋은 안정 매칭, M_Q 는 자리에게 가장 좋은 것 |
-| 안정 매칭의 격자 | $\mathcal{S}$, $M \vee M'$, $M \wedge M'$, $M \preceq M'$ | `stable-matching-lattice`. **⪯ 의 큰 쪽이 지원자에게 좋다**, ∨ 는 지원자마다 더 좋은 짝, ∧ 는 더 나쁜 짝. 논리의 "또는"·"그리고", 지수 벡터의 α ∨ β, 쐐기곱과 다르다. 이 격자는 순서집합의 말이고 수체의 격자 𝔏 가 아니다 |
+| 안정 매칭의 격자 | $\mathcal{S}$, $M \vee M'$, $M \wedge M'$, $M \preceq M'$ | `stable-matching-lattice`. **⪯ 의 큰 쪽이 지원자에게 좋다**, ∨ 는 지원자마다 더 좋은 짝, ∧ 는 더 나쁜 짝. 논리의 "또는"·"그리고", 지수 벡터의 α ∨ β, 쐐기곱과 다르다. 이 격자는 순서집합의 말이고 수체의 격자 𝔏 가 아니다. 순서격자의 일반론은 부분순서집합과 매트로이드의 `order-lattice` 에 있다. |
 | 협조 게임 | $w$, $x(T)$, $\operatorname{Core}(w)$ | 7단원. `coalitional-game-core`: w : 𝒫(I) → ℝ, w(∅) = 0. I 의 부분집합이 **모임**. x(T) = Σ_{i∈T}x_i 이고 함수의 상이 아니다. **코어**는 x(I) = w(I) 이고 모든 T 에서 x(T) ≥ w(T) 인 x 전체 |
 | 균형 잡힌 가중치 | $\lambda_T$, $\mathcal{P}^*(I)$ | `bondareva-shapley-theorem`. 𝒫*(I) 는 공집합이 아닌 부분집합 전체. i 가 드는 T 의 λ_T 의 합이 1. **내시 균형의 "균형"과 다르다** |
 | 한계 기여, 섀플리 값 | $L^\pi_k$, $m^{\pi,w}$, $p_T$, $\operatorname{Shv}_i(w)$ | `convex-coalitional-game`: 순서 π 의 처음 k 명 L^π_k, 한계 기여의 벡터 m^{π,w}. `shapley-value`: Shv 는 m^{π,w} 의 평균 |
