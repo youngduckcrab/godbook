@@ -1,7 +1,7 @@
 ---
 title: 극값곡선의 정칙성
 title_en: Regularity of Extremals
-aliases: [극값곡선의 정칙성, 힐베르트의 정칙성 정리, 극값곡선의 미분가능성, regularity of extremals, Hilbert's differentiability theorem]
+aliases: [극값곡선의 정칙성, 극값곡선의 미분가능성, regularity of extremals]
 kind: theorem
 field: calculus-of-variations
 msc: ["49N60", "49K05"]
