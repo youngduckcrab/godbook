@@ -5,10 +5,9 @@ summary: 유한차원 복소 내적공간의 선형대수와 유한 확률만으
 level: undergrad
 order: 74
 track: 대수
-requires: [language-of-math, analysis-intro, linear-algebra, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, complex-linear-algebra, complex-numbers, number-theory-2, combinatorics-and-graphs, discrete-probability, number-theory-3, representation-theory-of-finite-groups, primality-and-factoring, representation-theory-2, field-theory-2, riemann-integral]
+requires: [language-of-math, analysis-intro, linear-algebra, number-theory-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, complex-linear-algebra, complex-numbers, number-theory-2, combinatorics-and-graphs, discrete-probability, number-theory-3, representation-theory-of-finite-groups, primality-and-factoring, representation-theory-2, field-theory-2, riemann-integral, coding-theory, additive-combinatorics-intro]
 status: in-progress
 planned_units:
-  - 밀도작용소와 일반 측정
   - 물음 알고리즘
   - 푸리에 변환과 인수분해
   - 양자 오류 정정
