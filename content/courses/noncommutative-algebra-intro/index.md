@@ -5,7 +5,7 @@ summary: 곱셈이 가환이 아닌 환과 그 위의 왼쪽 가군을 정의하
 level: undergrad
 order: 83
 track: 대수
-requires: [analytic-number-theory-intro, commutative-algebra-intro, set-theory-size-order-choice, representation-theory-of-finite-groups, language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, linear-algebra-4, complex-linear-algebra, ring-theory-2, modules-over-euclidean-domains, matrix-groups-and-lie-algebras, model-theory-intro, modules-2]
+requires: [group-actions-and-sylow, field-theory-2, group-theory-2, complex-numbers, linear-algebra-3, ordinary-differential-equations, analytic-number-theory-intro, commutative-algebra-intro, set-theory-size-order-choice, representation-theory-of-finite-groups, language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, linear-algebra-4, complex-linear-algebra, ring-theory-2, modules-over-euclidean-domains, matrix-groups-and-lie-algebras, model-theory-intro, modules-2]
 status: in-progress
 planned_units:
   - 스콜렘–뇌터 정리와 브라우어 군
