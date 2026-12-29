@@ -52,7 +52,10 @@ $$
    - (i) 모든 $v \in V$, $w \in W$에서 $V \otimes_F W$의 순수 텐서 $v \otimes w$를 $V \otimes W$의 순수 텐서 $v \otimes w$로 보내는 $F$-준동형 $\theta_{V,W} : V \otimes_F W \to V \otimes W$가 정확히 하나 있고, 그것은 동형사상이다. 따라서 $\dim_F(V \otimes_F W) = \dim_F V \cdot \dim_F W$이다.
    - (ii) $V_1$, $W_1$도 $F$ 위의 유한차원 벡터공간이고 $P : V \to V_1$, $Q : W \to W_1$이 선형사상이면, $V \otimes_F W$에서 나가는 준동형의 텐서곱 $P \otimes Q$와 $V \otimes W$에서 나가는 [[tensor-product-of-linear-maps|선형사상의 텐서곱]] $P \otimes Q$ 사이에
      $$
-     \theta_{V_1,W_1} \circ (P \otimes Q) = (P \otimes Q) \circ \theta_{V,W}
+     \begin{aligned}
+     &\theta_{V_1,W_1} \circ (P \otimes Q) \\
+     &\quad = (P \otimes Q) \circ \theta_{V,W}
+     \end{aligned}
      $$
      가 성립한다. 왼쪽의 $P \otimes Q$가 앞의 것, 오른쪽의 $P \otimes Q$가 뒤의 것이다.
 :::
@@ -85,7 +88,10 @@ The following hold.
    - (i) There is exactly one $F$-homomorphism $\theta_{V,W} : V \otimes_F W \to V \otimes W$ sending the pure tensor $v \otimes w$ of $V \otimes_F W$ to the pure tensor $v \otimes w$ of $V \otimes W$ for all $v \in V$, $w \in W$, and it is an isomorphism. Hence $\dim_F(V \otimes_F W) = \dim_F V \cdot \dim_F W$.
    - (ii) If $V_1$, $W_1$ are also finite-dimensional vector spaces over $F$ and $P : V \to V_1$, $Q : W \to W_1$ are linear maps, then between the tensor product $P \otimes Q$ of homomorphisms on $V \otimes_F W$ and the tensor product $P \otimes Q$ of linear maps on $V \otimes W$ we have
      $$
-     \theta_{V_1,W_1} \circ (P \otimes Q) = (P \otimes Q) \circ \theta_{V,W}.
+     \begin{aligned}
+     &\theta_{V_1,W_1} \circ (P \otimes Q) \\
+     &\quad = (P \otimes Q) \circ \theta_{V,W}.
+     \end{aligned}
      $$
      The $P \otimes Q$ on the left is the former and the one on the right is the latter.
 :::
@@ -127,7 +133,8 @@ $r_i(b_i) = 1$이고 $k \ne i$이면 $r_k(b_i) = 0$이므로 $\kappa(b_i \otimes
 $$
 \begin{aligned}
 \lambda(\kappa(x \otimes y)) &= \sum_{i=1}^{n} b_i \otimes (r_i(x)y) \\
-&= \Bigl(\sum_{i=1}^{n} r_i(x)b_i\Bigr) \otimes y = x \otimes y
+&= \Bigl(\sum_{i=1}^{n} r_i(x)b_i\Bigr) \otimes y \\
+&= x \otimes y
 \end{aligned}
 $$
 이므로 가군의 텐서곱의 (4)에 의해 $\lambda \circ \kappa$는 항등함수이다. 따라서 $\lambda$는 동형사상이고 $\kappa$가 역함수이다. 둘째 문장은 $\lambda$가 전단사라는 것이고, $M = R^n$, $b_i = e_i$이면 $r_i(a) = a_i$이다.

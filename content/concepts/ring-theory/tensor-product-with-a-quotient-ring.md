@@ -135,7 +135,10 @@ $$
 
 **(4)** $r + I = r' + I$이고 $s + J = s' + J$이면
 $$
-rs - r's' = (r - r')s + r'(s - s') \in I + J
+\begin{aligned}
+rs - r's' &= (r - r')s + r'(s - s') \\
+&\in I + J
+\end{aligned}
 $$
 이다. 따라서 $(r + I, s + J)$에서의 값이 $rs + (I + J)$인 함수 $R/I \times R/J \to R/(I + J)$가 있고, 네 등식은 $R$의 곱셈이 쌍선형사상이라는 데서 나온다. 가군의 텐서곱의 (4)에 의해 진술의 $R$-준동형 $\rho$가 정확히 하나 있다.
 
