@@ -5,12 +5,11 @@ summary: 거리를 바꾸지 않는 변환으로 도형의 대칭을 정의하�
 level: undergrad
 order: 66
 track: 대수
-requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, complex-numbers, abstract-algebra, group-actions-and-sylow, group-theory-2, group-theory-3, representation-theory-of-finite-groups, differential-geometry-of-curves, differential-geometry-of-surfaces, matrix-groups-and-lie-algebras, convexity-and-linear-programming, euclidean-geometry]
+requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, complex-numbers, abstract-algebra, group-actions-and-sylow, group-theory-2, group-theory-3, representation-theory-of-finite-groups, differential-geometry-of-curves, differential-geometry-of-surfaces, matrix-groups-and-lie-algebras, convexity-and-linear-programming, number-fields, analysis-intro, riemann-integral, topology-intro, multivariable-analysis, combinatorics-and-graphs, modules-over-euclidean-domains, number-theory-3, euclidean-geometry]
 status: in-progress
 planned_units:
   - 공간의 유한 회전군
   - 정다면체와 O(3)의 유한 부분군
-  - 이산군과 격자
   - 띠무늬군
   - 벽지군의 자료
   - 열일곱 벽지군
@@ -24,7 +23,7 @@ planned_units:
 
 첫 단원은 강체 운동을 직교행렬과 벡터의 짝으로 적고 그 종류를 나눕니다. 다음 세 단원은 유한한 대칭을 다룹니다. 평면에서는 회전만 있는 것과 반사가 섞인 것의 두 계열뿐이고, 공간에서는 거기에 정다면체의 회전군 셋이 더해집니다. 뒤의 네 단원은 평행이동이 들어 있는 대칭을 다룹니다. 평행이동의 벡터들이 만드는 격자와 직교행렬 부분이 만드는 점군을 떼어 놓고 보는 것이 핵심이고, 띠무늬와 벽지 무늬의 분류는 이 둘을 다시 맞추는 방법을 세는 일이 됩니다.
 
-선형대수 3 강의의 내적과 직교행렬, 추상대수 강의의 군과 준동형, 군의 작용과 실로우 정리 강의의 궤도, 군론 2 강의의 이면체군을 알고 있으면 됩니다. 강체 운동의 정의는 곡선의 미분기하 강의에서, 공간의 회전은 행렬군과 리 대수 입문 강의에서, 평면의 등거리사상의 분류는 유클리드 평면기하 강의에서 빌립니다. 볼록 껍질과 극점은 볼록집합과 선형계획법 강의의 것입니다. 군론 3 강의의 반직곱, 유한군의 표현론 강의의 유한군 위의 합, 곡면의 미분기하 강의의 아크코사인도 한두 번 씁니다. 이 강의들을 모두 읽지 않았어도, 링크를 따라가 진술을 확인하면 읽을 수 있습니다.
+선형대수 3 강의의 내적과 직교행렬, 추상대수 강의의 군과 준동형, 군의 작용과 실로우 정리 강의의 궤도, 군론 2 강의의 이면체군을 알고 있으면 됩니다. 강체 운동의 정의는 곡선의 미분기하 강의에서, 공간의 회전은 행렬군과 리 대수 입문 강의에서, 평면의 등거리사상의 분류는 유클리드 평면기하 강의에서 빌립니다. 볼록 껍질과 극점은 볼록집합과 선형계획법 강의의 것입니다. 격자와 이산 부분군의 정의, 그 기저가 있다는 것은 대수적 정수론 2 강의의 격자 단원에서 빌립니다. 군론 3 강의의 반직곱, 유한군의 표현론 강의의 유한군 위의 합, 곡면의 미분기하 강의의 아크코사인도 한두 번 씁니다. 이 강의들을 모두 읽지 않았어도, 링크를 따라가 진술을 확인하면 읽을 수 있습니다.
 
 내용은 Thomas W. Judson 의 *Abstract Algebra: Theory and Applications*(출처 항목 `judson-abstract-algebra`), Teo Banica 의 *Invitation to finite groups*(출처 항목 `banica-invitation-to-finite-groups`), Bruno Martelli 의 *An Introduction to Geometric Topology*(출처 항목 `martelli-geometric-topology`)를 바탕으로 합니다. 정의나 증명이 출처와 다른 곳과, 출처의 진술에 여기서 증명을 붙인 곳은 각 항목의 출처 메모에 적습니다.
 
