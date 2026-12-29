@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Nils Berglund]
+title: "Processus aléatoires et applications"
+edition: "arXiv:1312.7796v1"
+year: 2013
+url: https://arxiv.org/abs/1312.7796
+arxiv: "1312.7796"
+access: open
+license: arXiv.org perpetual, non-exclusive license 1.0
+note: "프랑스어 강의록, PDF 127쪽. 쪽수는 인쇄 쪽이고 PDF 쪽에서 4 를 뺀 값이다. 문장을 옮겨 싣지 않고 정리와 증명의 위치만 가리킨다. PDF 의 sha256 은 9ff2021556ca6f9463e746748d41ff900019dd814f86ebff3689d06a88cb0609 이다."
