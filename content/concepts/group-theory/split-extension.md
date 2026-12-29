@@ -11,11 +11,11 @@ requires: [group, lagrange-theorem, left-coset, group-homomorphism, homomorphism
 proof: full
 sources:
   - ref: mathlib4-group-theory
-    loc: "GroupTheory/GroupExtension/Defs.lean:71–83 (GroupExtension), 146–149 (inl_conjAct_comm), 239–288 (Section, Splitting), 321–347 (반직곱이 주는 확대와 그 갈라짐)"
+    loc: "GroupTheory/GroupExtension/Defs.lean:71–83 (GroupExtension), 146–149 (inl_conjAct_comm), 238–270 (Section, Splitting), 327–343 (반직곱이 주는 확대와 그 갈라짐)"
     checked: original
     note: "출처의 GroupExtension N E G 는 단사 준동형 inl, 전사 준동형 rightHom 과 inl 의 상이 rightHom 의 핵이라는 조건으로 이루어지고 Splitting 은 준동형인 오른쪽 역함수이다. 이 항목의 j, π, s 가 그것이다."
   - ref: judson-abstract-algebra
-    loc: "12.4절 Exercises, 연습문제 15 (b), (c) (p.156)"
+    loc: "12.4절 Exercises, 연습문제 15 (b) (p.156)"
     checked: original
     note: "출처의 (b)는 사원수군 Q₈ 을 자명하지 않은 반직곱으로 쓸 수 없음을 보이게 하는 문제이다((5)의 (iii))."
   - ref: vendramin-blurbs

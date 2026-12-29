@@ -11,13 +11,13 @@ requires: [group, subgroup, centralizer-and-normalizer, subgroup-examples, autom
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Qualifying Exams 부록, Section I: Group Theory(June 2010 은 Section I: Groups)의 문제들: June 2023 절의 Problem 1, source/main.ptx:23258–23329; May 2019 절의 Problem 2, 27227–27245; January 2015 절의 Problem 3, 30129–30159; June 2010 절의 Problem 1, 32519–32552; Orbits and Stabilizers 절의 소절 The Class Equation (subsec-class-eq), Definition 'Centralizer' (def-centralizer)와 Exercise 'Center is Intersection of Centrilizers' (exe-centrilizer-intersection-is-center), 7527–7558"
+    loc: "Qualifying Exams 부록, Section I: Group Theory(June 2010 은 Section I: Groups)의 문제들: June 2023 절의 Problem 1, source/main.ptx:23258–23329; May 2019 절의 Problem 2, 27227–27245; January 2015 절의 Problem 2, 30103–30127과 Problem 3, 30129–30158; June 2010 절의 Problem 1, 32519–32552; Orbits and Stabilizers 절의 소절 The Class Equation (subsec-class-eq), Definition 'Centralizer' (def-centralizer)와 Exercise 'Center is Intersection of Centrilizers' (exe-centrilizer-intersection-is-center), 7527–7558"
     checked: original
-    note: "출처(main.ptx:23258–23329)는 C_G(H)가 N_G(H)의 정규부분군이고 N_G(H)/C_G(H)가 Aut(H)의 부분군과 동형이라는 것을 증명하는 시험 문제이고, 풀이는 g 에 켤레 자기동형을 대응시키는 준동형의 핵이 C_G(H)라는 것이다. 이 항목의 (2)의 증명도 이것이다. 27227–27245, 30129–30159, 32519–32552줄의 세 문제는 H 가 정규부분군일 때 G/C_G(H)가 Aut(H)의 부분군과 동형이라는 같은 문제이다((3)). 출처의 본문(7527–7540줄)은 원소의 중심화 부분군만 정의하고 Z_G(g)로 쓰며, 7549–7558줄은 Z(G)가 모든 원소의 중심화 부분군의 교집합이라는 연습문제이다((1)의 (i))."
+    note: "출처(main.ptx:23258–23329)는 C_G(H)가 N_G(H)의 정규부분군이고 N_G(H)/C_G(H)가 Aut(H)의 부분군과 동형이라는 것을 증명하는 시험 문제이고, 풀이는 g 에 켤레 자기동형을 대응시키는 준동형의 핵이 C_G(H)라는 것이다. 이 항목의 (2)의 증명도 이것이다. 27227–27245, 30129–30158, 32519–32552줄의 세 문제는 H 가 정규부분군일 때 G/C_G(H)가 Aut(H)의 부분군과 동형이라는 같은 문제이다((3)). 출처의 본문(7527–7540줄)은 원소의 중심화 부분군만 정의하고 Z_G(g)로 쓰며, 7549–7558줄은 Z(G)가 모든 원소의 중심화 부분군의 교집합이라는 연습문제이다((1)의 (i)). 30103–30127줄은 원소가 385개인 군에서 원소가 7개인 정규부분군이 중심에 든다는 것을, 켤레가 주는 Aut(P)로의 준동형의 상의 원소의 개수가 385 와 6 을 함께 나누어야 한다는 것으로 보이는 문제이다. 출처의 풀이에는 그 수가 핵의 원소의 개수로 적혀 있다. (4)와 (5)가 같은 논법이다."
   - ref: judson-abstract-algebra
-    loc: "3.5절 Exercises, 연습문제 53 (p.43)"
+    loc: "3.5절 Exercises, 연습문제 53 (p.43); 10.4절 Exercises, 연습문제 12 (p.131)"
     checked: original
-    note: "출처의 연습문제 53 은 부분군 H 의 모든 원소와 교환되는 원소 전체 C(H)가 G 의 부분군임을 증명하게 하고 이것을 'the centralizer of H in G' 라 부른다."
+    note: "출처의 연습문제 53 은 부분군 H 의 모든 원소와 교환되는 원소 전체 C(H)가 G 의 부분군임을 증명하게 하고 이것을 'the centralizer of H in G' 라 부른다. 10.4절의 연습문제 12 는 원소 g 의 중심화 부분군 C(g)가 부분군이라는 것과, g 가 정규부분군을 생성하면 C(g)도 정규부분군이라는 것을 증명하게 한다. 뒤의 것은 (3)의 첫 결론에서 H 가 순환군인 경우이다."
   - ref: vendramin-blurbs
     loc: "Burnside's cyclic numbers theorem, cyclic.tex:101–105"
     checked: original

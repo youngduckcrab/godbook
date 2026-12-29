@@ -19,11 +19,11 @@ sources:
     checked: original
     note: "출처는 순환군의 조성열을 원소의 개수의 소인수분해 하나에서 만들고, 이면체군의 조성열을 회전 전체의 부분군의 조성열에 D 를 붙여 만든다. 이 항목 (4)의 열이 뒤의 것과 같다. S₄ 의 조성열과 조성인자, S₅ 의 조성인자 ℤ/2, A₅ 도 출처에 있다. 이면체군과 순환군의 조성인자가 같다는 것은 출처의 끝 설명에 있다."
   - ref: kit-abstract-algebra
-    loc: "Composition Series, ℤ₁₂ 의 예와 D₆ 의 예, book/part1/composition-series.tex:116–148; S₄ 의 문제, 423–426"
+    loc: "Composition Series, ℤ₁₂ 의 예와 D₆ 의 예, book/part1/composition-series.tex:116–148; S₄ 의 문제, 423–426; D₆ 의 조성인자의 예, 372–394"
     checked: original
-    note: "출처는 ℤ₁₂ 의 조성열 셋과, 동형을 무시하고 본 D₆ 의 조성열 셋을 적는다. 예시 '원소가 12개인 이면체군의 조성열'은 같은 군을 부분군으로 센 것이고, 출처가 D₃ 자리에 올 수 있다고 적은 두 부분군을 따로 세면 넷이 된다. S₄ 의 조성열이 동형을 무시하면 하나뿐이라는 것은 출처의 문제이고, 힌트는 A₄ 의 원소의 위수와 지표가 2인 부분군을 보라는 것이다."
+    note: "출처는 ℤ₁₂ 의 조성열 셋과, 동형을 무시하고 본 D₆ 의 조성열 셋을 적는다. 예시 '원소가 12개인 이면체군의 조성열'은 같은 군을 부분군으로 센 것이고, 출처가 D₃ 자리에 올 수 있다고 적은 두 부분군을 따로 세면 넷이 된다. S₄ 의 조성열이 동형을 무시하면 하나뿐이라는 것은 출처의 문제이고, 힌트는 A₄ 의 원소의 위수와 지표가 2인 부분군을 보라는 것이다. 372–394줄은 D₆ 의 세 조성열의 인자를 차례로 적고, 조르당–횔더 정리로 D₆ 을 원소가 6개인 두 부분군으로 나눈 몫군이 동형임을 말한다."
   - ref: chen-napkin
-    loc: "Find all groups 장, (Optional) Simple groups and Jordan–Hölder 절, Example [Fundamental theorem of arithmetic when n = 12], sylow.tex:241–254"
+    loc: "Find all groups 장, (Optional) Simple groups and Jordan–Hölder 절, Example [Fundamental theorem of arithmetic when n = 12], tex/H113/sylow.tex:241–254"
     checked: original
     note: "출처는 원소가 12개인 순환군의 조성열 셋과 그 인자를 적고 12 = 2² · 3 과 맞춘다. (1)의 끝 문장과 예시 '원소가 12개인 순환군의 조성열 셋'이 같은 대상이다."
 status: reviewed

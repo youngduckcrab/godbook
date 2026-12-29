@@ -11,13 +11,13 @@ requires: [injective-surjective-bijective, finite-set, number-of-elements-is-uni
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "13.4 Exercises, 연습문제 13 (p.166); 13.2절 Solvable Groups, 가해군의 정의 (p.165)"
+    loc: "13.4 Exercises, 연습문제 13 (p.166); 13.2절 Solvable Groups, Example 13.15 (p.163), Example 13.17 (p.164), 가해군의 정의와 Example 13.19 (p.165)"
     checked: original
-    note: "출처 연습문제 13 은 G 가 가해군인 것과, 이웃한 항의 몫군의 위수가 모두 소수인 부분군의 열이 있는 것이 같은 말임을 보이게 한다. 출처는 유한군이라는 말을 적지 않는데, 그런 열이 있는 군은 유한군이고 (ℤ, +) 는 가해군이지만 그런 열이 없다. 이 항목의 (2)는 조성열이 있다는 가정 아래 같은 사실을 조성인자로 적은 것이다."
+    note: "출처 연습문제 13 은 G 가 가해군인 것과, 이웃한 항의 몫군의 위수가 모두 소수인 부분군의 열이 있는 것이 같은 말임을 보이게 한다. 출처는 유한군이라는 말을 적지 않는데, 그런 열이 있는 군은 유한군이고 (ℤ, +) 는 가해군이지만 그런 열이 없다. 이 항목의 (2)는 조성열이 있다는 가정 아래 같은 사실을 조성인자로 적은 것이다. Example 13.15 는 ℤ₆₀ 의 조성열 둘을 적고, 반례 '원소의 개수는 같지만 조성인자가 다른 두 군'의 둘째 군이 ℤ₆₀ 이다. Example 13.17 은 ℤ 에 조성열이 없다는 것으로, 반례 '조성열이 없는 가해군'과 같은 대상이다. Example 13.19 는 S₄ 가 가해군임을 인자가 아벨군인 열로 보이고, 예시 '원소가 24개인 가해군의 층'이 같은 군의 조성인자를 센다."
   - ref: macdonald-modern-algebra
-    loc: "Solvable Groups (*), 소절 Composition Series 끝의 설명, source/main.ptx:8734–8739"
+    loc: "Solvable Groups (*), 소절 Composition Series 끝의 설명, source/main.ptx:8734–8739; S₄ 의 예, 8698–8725"
     checked: original
-    note: "출처는 조성인자의 목록이 군을 하나로 정하지 않는다고 적고, 원소가 2n 개인 이면체군과 ℤ/(2n) 을 예로 들면서 원소가 2n 개인 가해군은 모두 조성인자가 같다고 덧붙인다('any solvable group of order 2n'). 이 항목의 (4)가 이것을 아무 원소의 개수에 대하여 진술한 것이다."
+    note: "출처는 조성인자의 목록이 군을 하나로 정하지 않는다고 적고, 원소가 2n 개인 이면체군과 ℤ/(2n) 을 예로 들면서 원소가 2n 개인 가해군은 모두 조성인자가 같다고 덧붙인다('any solvable group of order 2n'). 이 항목의 (4)가 이것을 아무 원소의 개수에 대하여 진술한 것이다. 8698–8725줄은 S₄ 의 조성인자가 ℤ/2, ℤ/2, ℤ/2, ℤ/3 이라고 적는다. 예시 '원소가 24개인 가해군의 층'의 개수와 같다."
   - ref: kit-abstract-algebra
     loc: "Composition Series, 원소가 p² 개인 군의 연습문제, book/part1/composition-series.tex:396–398"
     checked: original

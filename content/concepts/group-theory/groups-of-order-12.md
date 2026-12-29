@@ -11,9 +11,9 @@ requires: [prime-number, group, group-isomorphism, group-homomorphism, homomorph
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "15.5절 A Project, Table 15.21 (p.189); 9.4절 Exercises, 연습문제 19 (p.122), 21 (p.123)"
+    loc: "15.5절 A Project, Table 15.21 (p.189); 9.4절 Exercises, 연습문제 19 (p.122), 21 (p.123); 6.2절 Lagrange's Theorem, Proposition 6.15 (p.76–77)"
     checked: original
-    note: "출처의 표에서 12의 칸이 5이고, 다섯 군을 찾는 일은 과제로 남긴다((4)). 연습문제 19는 S₃ × Z₂ 와 D₆ 이 동형임을 보이는 문제이고, 21은 원소의 개수가 6의 배수인 비아벨군에 원소가 6개인 부분군이 늘 있는지를 묻는다(확인 질문 '원소가 $12$개이고 원소가 $6$개인 부분군이 없는 군은 무엇인가?')."
+    note: "출처의 표에서 12의 칸이 5이고, 다섯 군을 찾는 일은 과제로 남긴다((4)). 연습문제 19는 S₃ × Z₂ 와 D₆ 이 동형임을 보이는 문제이고, 21은 원소의 개수가 6의 배수인 비아벨군에 원소가 6개인 부분군이 늘 있는지를 묻는다(확인 질문 '원소가 $12$개이고 원소가 $6$개인 부분군이 없는 군은 무엇인가?'). Proposition 6.15 는 A₄ 에 원소가 6개인 부분군이 없다는 것으로, 같은 확인 질문의 답에 쓰는 사실이다."
   - ref: macdonald-modern-algebra
     loc: "Simple Groups 절의 소절 Keeping it Simple (subsec-simple), 예 'No Simple Groups of Order 12 (Counting Elements)' (ex-no-order-12-simple), source/main.ptx:8226–8258"
     checked: original

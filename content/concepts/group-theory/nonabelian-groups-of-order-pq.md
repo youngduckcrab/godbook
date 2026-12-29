@@ -11,21 +11,21 @@ requires: [prime-number, group, subgroup, normal-subgroup, group-isomorphism, gr
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Semidirect Products 절의 소절 Groups of Order pq (subsec-order-pq), Theorem 'Classification for Groups of Order pq' (thm-order-pq), source/main.ptx:9595–9659"
+    loc: "Semidirect Products 절의 소절 Groups of Order pq (subsec-order-pq), Theorem 'Classification for Groups of Order pq' (thm-order-pq), source/main.ptx:9595–9659; Theorem 'Groups of Order 6' (thm-groups-of-order-6), 9551–9589; 부록 Qualifying Exams, January 2017, Section I: Group Theory, Problem 3, 28989–29021"
     checked: original
-    note: "출처의 정리가 (3)과 (4)이다. 출처의 증명도 원소가 q개인 정규부분군과 p개인 부분군으로 나눈 뒤, 유한 순환군의 부분군이 원소의 개수마다 하나라는 것으로 작용의 상이 하나임을 보인다. 비아벨이라는 것은 과제에서 다룬 두 순환군의 반직곱의 표시에서 얻는다."
+    note: "출처의 정리가 (3)과 (4)이다. 출처의 증명도 원소가 q개인 정규부분군과 p개인 부분군으로 나눈 뒤, 유한 순환군의 부분군이 원소의 개수마다 하나라는 것으로 작용의 상이 하나임을 보인다. 비아벨이라는 것은 과제에서 다룬 두 순환군의 반직곱의 표시에서 얻는다. 9551–9589줄은 원소가 6개인 군이 C₆ 이나 D₆(원소가 6개인 이면체군)과 동형임을 같은 길로 보인다((6)에서 q = 3). 28989–29021줄은 원소가 3p개인 군의 가짓수를 묻는 문제이고, p > 3 이면 (4)에서 작은 소수가 3 인 경우이다."
   - ref: macdonald-modern-algebra
-    loc: "부록 Qualifying Exams (appendix-quals), January 2023, Section I: Group Theory, Problem 2, source/main.ptx:23700–23748"
+    loc: "부록 Qualifying Exams (appendix-quals), January 2023, Section I: Group Theory, Problem 2, source/main.ptx:23700–23748; June 2023, Section I: Group Theory, Problem 2, 23331–23399"
     checked: original
-    note: "출처의 문제는 원소가 21개인 군 둘을 들고, 그런 군이 많아야 세 가지임을 보이게 한다. 풀이는 법 7에서 세제곱하면 1이 되는 수 2와 4가 두 준동형을 준다고 하고, 이 둘이 켤레라는 것은 증명하지 않는다고 적는다. (2)의 (ii)가 그 자리를 다룬다."
+    note: "출처의 문제는 원소가 21개인 군 둘을 들고, 그런 군이 많아야 세 가지임을 보이게 한다. 풀이는 법 7에서 세제곱하면 1이 되는 수 2와 4가 두 준동형을 준다고 하고, 이 둘이 켤레라는 것은 증명하지 않는다고 적는다. (2)의 (ii)가 그 자리를 다룬다. 23331–23399줄의 문제는 원소가 21개인 비아벨군의 켤레류의 개수와 크기를 묻고, 풀이에서 중심의 원소가 하나임을 보인다. (5)의 첫 결론이 같은 내용이다."
   - ref: macdonald-modern-algebra
     loc: "부록 Qualifying Exams (appendix-quals), May 2021, Section I: Group Theory, Problem 2, source/main.ptx:25301–25319; The Fundamental Theorem of Galois Theory 절 (sec-ftgt), source/main.ptx:21698–21701"
     checked: original
-    note: "앞의 문제는 원소가 21개인 비아벨군을 만들고 그 표시를 적게 한다. 뒤의 곳은 원소가 21개인 군이 동형인 것끼리 묶어 정확히 둘이라고 증명 없이 적는다. (4)에서 p = 3, q = 7 인 경우이다."
+    note: "앞의 문제는 원소가 21개인 비아벨군을 만들고 그 표시를 적게 한다. 뒤의 곳은 원소가 21개인 군이 동형인 것끼리 묶어 정확히 둘이라고 증명 없이 적는다. (4)에서 p = 3, q = 7 인 경우이다. 앞의 문제의 풀이는 C₂₁ 안의 두 부분군에서 시작하여 그 반직곱을 적으며, 준동형을 따로 고르거나 표시를 적는 줄은 없다."
   - ref: judson-abstract-algebra
-    loc: "15.2절 Examples and Applications, Theorem 15.10 (p.184); 15.5절 A Project, Table 15.21 (p.189)"
+    loc: "15.2절 Examples and Applications, Theorem 15.10, Example 15.11 (p.184); 9.4절 Exercises, 연습문제 55 (p.124); 15.5절 A Project, Table 15.21 (p.189)"
     checked: original
-    note: "출처의 정리는 p < q 인 소수 p, q 에서 원소가 pq개인 군에 원소가 q개인 부분군이 하나뿐이고 그것이 정규라는 것과, q 가 법 p 로 1과 합동이 아니면 순환군이라는 것이다. 표에서 22, 26, 39, 55, 57의 칸이 2이고 15, 33, 35, 51의 칸이 1이다."
+    note: "출처의 정리는 p < q 인 소수 p, q 에서 원소가 pq개인 군에 원소가 q개인 부분군이 하나뿐이고 그것이 정규라는 것과, q 가 법 p 로 1과 합동이 아니면 순환군이라는 것이다. 표에서 22, 26, 39, 46, 55, 57의 칸이 2이고 15, 33, 35의 칸이 1이며, 6, 10, 14, 21, 34, 38, 51, 58의 칸은 물음표이다. Example 15.11 은 원소가 15개인 군이 순환군이라는 것으로, 반례 '$q = 5$, $p = 3$'과 같은 대상이다. 연습문제 55 는 홀수인 소수 p 에서 원소가 2p개인 군이 순환군이거나 이면체군임을 차례로 보이게 하며, (4)와 (6)에서 작은 소수가 2 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

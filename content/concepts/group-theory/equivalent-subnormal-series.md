@@ -14,11 +14,11 @@ sources:
     checked: original
     note: "출처는 {Kⱼ} 가 {Hᵢ} 의 세분이라는 것을 'each Hᵢ is one of the Kⱼ' 로 정하고, 이 항목의 정의도 같다. 출처는 인자들의 모임 사이에 일대일 대응이 있는 두 열을 'isomorphic' 이라 부르며, 그 문장에는 대응하는 인자가 동형이라는 말이 적혀 있지 않지만 이어지는 Example 13.14 는 인자를 동형인 것끼리 짝짓는다. 이 항목은 군의 동형과 낱말이 겹치지 않도록 '동치'라 한다. 예시 '정수의 덧셈군의 열과 그 세분'은 출처 Example 13.13(ℤ 의 배수로 만든 열과 그 세분)과 같은 종류이고, 예시 '원소가 12개인 순환군의 동치인 두 열'은 출처 Example 13.14(ℤ₆₀ 의 두 열)와 같은 발상이다."
   - ref: kit-abstract-algebra
-    loc: "Composition Series, 세분의 정의(번호 없음), book/part1/composition-series.tex:265–272; 슈라이어 세분 정리 증명의 끝부분, book/part1/composition-series.tex:353–356"
+    loc: "Composition Series, 세분의 정의(번호 없음), book/part1/composition-series.tex:265–272; 슈라이어 세분 정리 증명의 끝부분, book/part1/composition-series.tex:354"
     checked: original
     note: "출처는 세분을 'every Hᵢ appears in 𝒦' 로 정한다. 출처의 증명은 같은 항이 이어지는 자리를 빼면 길이가 같고 인자가 동형인 두 세분이 남는다고 한 문장으로 적는다('Eliminating redundancies in both'). 이 항목의 (5)와 (6)은 그 단계를 따로 진술하고 증명한 것이다."
   - ref: mathlib4-group-theory
-    loc: "Mathlib/Order/JordanHolder.lean:268 (Equivalent), 276–288 (refl, symm, trans), 354 (length_eq)"
+    loc: "Mathlib/Order/JordanHolder.lean:265–271 (Equivalent), 275–287 (refl, symm, trans), 354 (length_eq)"
     checked: original
     note: "출처의 Equivalent 는 조성열 사이에서, 첨자의 전단사가 있어 대응하는 구간이 관계 Iso 로 이어진다는 것이다. 이 항목의 동치는 같은 꼴을 부분정규열과 몫군의 동형으로 적은 것이고, (3)은 출처의 refl, symm, trans, length_eq 에 대응한다."
 status: reviewed

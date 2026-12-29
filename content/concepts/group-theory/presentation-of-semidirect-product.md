@@ -11,9 +11,9 @@ requires: [semidirect-product, semidirect-product-examples, group-presentation, 
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Semidirect Products 절의 소절 External Semidirect Products (subsec-external-sdps)의 이면체군의 예, source/main.ptx:9177–9226; 소절 Groups of Order pq (subsec-order-pq), Theorem 'Classification for Groups of Order pq' (thm-order-pq)의 증명 끝, source/main.ptx:9655–9656"
+    loc: "Semidirect Products 절의 소절 External Semidirect Products (subsec-external-sdps)의 이면체군의 예, source/main.ptx:9176–9226; 소절 Groups of Order pq (subsec-order-pq), Theorem 'Classification for Groups of Order pq' (thm-order-pq)의 증명 끝, source/main.ptx:9655–9656; 부록 Qualifying Exams, May 2022, Section I: Group Theory, Problem 2, 24038–24099"
     checked: original
-    note: "출처의 예는 n번째 이면체군의 관계를 반직곱에서 확인하고 원소의 개수를 세어 동형임을 보인다. 이 항목의 (2)에서 m = 2, r = −1 인 경우이다. 출처는 뒤의 증명에서 순환군들의 반직곱의 표시를 숙제 문제로 돌린다."
+    note: "출처의 예는 n번째 이면체군의 관계를 반직곱에서 확인하고 원소의 개수를 세어 동형임을 보인다. 이 항목의 (2)에서 m = 2, r = −1 인 경우이다. 출처는 뒤의 증명에서 순환군들의 반직곱의 표시를 숙제 문제로 돌린다. 24092줄의 풀이는 원소가 27개인 비아벨군의 표시로 ⟨a, b | a³ = b⁹ = 1, bab⁻¹ = a²⟩ 를 적는다. (3)에 n = 3, m = 9, r = 2 를 넣으면 gcd(3, 2⁹ − 1) = gcd(3, 511) = 1 이므로 이 표시로 정한 군의 원소는 9개이다. 반례 '관계에 적은 지수가 위수가 되지 않는 표시'와 같은 현상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

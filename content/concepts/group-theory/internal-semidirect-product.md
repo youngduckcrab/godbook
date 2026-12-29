@@ -11,7 +11,7 @@ requires: [group, subgroup, normal-subgroup, semidirect-product, product-of-subs
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Semidirect Products 절의 소절 Internal Semidirect Products (subsec-internal-sdps), Theorem 'Recognition Theorem for Internal Semidirect Products' (thm-sdp-recognition), Definition 'Internal Semidirect Products' (def-spd-internal), source/main.ptx:9398–9469"
+    loc: "Semidirect Products 절의 소절 Internal Semidirect Products (subsec-internal-sdps), Theorem 'Recognition Theorem for Internal Semidirect Products' (thm-sdp-recognition), Definition 'Internal Semidirect Products' (def-spd-internal), source/main.ptx:9398–9469; Sₙ 과 Aₙ 의 두 예, 9479–9489, 9497–9527"
     checked: original
     note: "(1)의 (i)이 출처의 판정 정리이고, 출처의 정규부분군 H, 부분군 K 가 이 항목의 N, H 이다. 출처는 이때 G 를 internal semi-direct product 라 부른다. 예시 'S₃에서 A₃의 여부분군'의 두 부분군 (1 2), (1 3)은 출처가 Sₙ 과 Aₙ 에서 드는 두 부분군과 같은 꼴이다."
   - ref: judson-abstract-algebra
@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "출처는 H ∩ N = {id} 이고 HN = G 일 때 G 를 N 과 H 의 반직곱이라 부르고(내부 반직곱의 정의), (a)에서 S₃ 이 A₃ 과 {(1), (1 2)}의 반직곱임을 보이게 한다."
   - ref: vendramin-blurbs
-    loc: "schur_zassenhaus.tex:24–34 (여부분군이 있는지의 물음과 원소가 넷인 순환군의 예), 353–357 (여부분군의 정의), 572–574 (부분군에서의 여부분군), 581–595 (몫군에서의 여부분군)"
+    loc: "schur_zassenhaus.tex:24–34 (여부분군이 있는지의 물음과 원소가 넷인 순환군의 예), 129–143 (데데킨트의 보조정리), 353–357 (여부분군의 정의), 572–574 (부분군에서의 여부분군), 581–595 (몫군에서의 여부분군)"
     checked: original
-    note: "출처는 'admits a complement' 라고 하고 353–357줄에서 정의한다. 정의가 정규부분군이 아닌 부분군에도 적용되는 꼴이다. 반례 '여부분군이 없는 정규부분군'은 출처의 첫머리 예와 같다. (8)의 (ii)는 출처의 581–595줄에서 원소의 개수가 서로소라는 가정으로 보이는 것과 같은 결론이고, 이 항목은 나누는 정규부분군이 N 에 들어 있다고 가정한다. 출처의 572–574줄은 (8)의 (i)과 짝이 되는 경우로, 여부분군을 품는 부분군 U 에서 그것이 N 과 U 의 교집합의 여부분군임을 데데킨트의 보조정리로 보인다."
+    note: "출처는 'admits a complement' 라고 하고 353–357줄에서 정의한다. 정의가 정규부분군이 아닌 부분군에도 적용되는 꼴이다. 반례 '여부분군이 없는 정규부분군'은 출처의 첫머리 예와 같다. (8)의 (ii)는 출처의 581–595줄에서 원소의 개수가 서로소라는 가정으로 보이는 것과 같은 결론이고, 이 항목은 나누는 정규부분군이 N 에 들어 있다고 가정한다. 출처의 572–574줄은 (8)의 (i)과 짝이 되는 경우로, 여부분군을 품는 부분군 U 에서 그것이 N 과 U 의 교집합의 여부분군임을 데데킨트의 보조정리로 보인다. 129–143줄의 보조정리가 (7)이고, 증명도 같은 계산이다."
+  - ref: mathlib4-group-theory
+    loc: "GroupTheory/SemidirectProduct.lean:232–242 (monoidHomSubgroup, mulEquivSubgroup)"
+    checked: original
+    note: "출처의 mulEquivSubgroup 은 정규부분군 H 와 그 여부분군 K 에서, K 가 켤레로 H 에 작용하는 반직곱이 전체 군과 동형이라는 것이다. (1)의 (i)이 같은 내용이고, 출처의 H, K 가 이 항목의 N, H 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

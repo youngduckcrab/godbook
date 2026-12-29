@@ -11,13 +11,13 @@ requires: [semidirect-product, isomorphism-of-semidirect-products, internal-semi
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Semidirect Products 절의 소절 External Semidirect Products (subsec-external-sdps)의 이면체군의 예, source/main.ptx:9177–9226; 소절 Internal Semidirect Products (subsec-internal-sdps)의 예, source/main.ptx:9472–9488; 소절 Groups of Order pq (subsec-order-pq), Theorem 'Classification for Groups of Order pq' (thm-order-pq), source/main.ptx:9595–9659"
+    loc: "Semidirect Products 절의 소절 External Semidirect Products (subsec-external-sdps)의 이면체군의 예, source/main.ptx:9176–9226; 소절 Internal Semidirect Products (subsec-internal-sdps)의 예, source/main.ptx:9471–9489; 소절 Groups of Order pq (subsec-order-pq), Theorem 'Classification for Groups of Order pq' (thm-order-pq), source/main.ptx:9595–9659"
     checked: original
     note: "출처는 원소가 2n개인 이면체군을 D_{2n}으로 쓰고 순환군 둘의 반직곱과 동형임을 보인다((2)의 첫 부분). Sₙ 을 Aₙ 과 (1 2)가 생성하는 부분군으로 나누는 것도 출처의 예이다((3)). 출처의 thm-order-pq 의 비아벨군은 (6)에서 d 가 소수인 경우이다."
   - ref: macdonald-modern-algebra
-    loc: "부록 Qualifying Exams (appendix-quals)의 원소 27개인 비아벨군 문제의 풀이, source/main.ptx:24060–24076"
+    loc: "부록 Qualifying Exams (appendix-quals)의 원소 27개인 비아벨군 문제의 풀이, source/main.ptx:24060–24076; January 2023, Section I: Group Theory, Problem 2, 23700–23748; May 2021, Section I: Group Theory, Problem 2, 25301–25319"
     checked: original
-    note: "출처의 풀이는 C₃ 과 C₉ 의 반직곱으로 원소가 27개인 비아벨군을 얻는다고 하지만, 그 식 φ(bⁱ)(a) = aⁱ 은 i 가 3의 배수이면 자기동형이 아니다. 확인 질문 '원소가 3개인 순환군을 왼쪽에, 원소가 9개인 순환군을 오른쪽에 둔 반직곱에는 어떤 것이 있는가?'가 이 경우를 다룬다."
+    note: "출처의 풀이는 C₃ 과 C₉ 의 반직곱으로 원소가 27개인 비아벨군을 얻는다고 하지만, 그 식 φ(bⁱ)(a) = aⁱ 은 i 가 3의 배수이면 자기동형이 아니다. 확인 질문 '원소가 $3$개인 순환군을 왼쪽에, 원소가 $9$개인 순환군을 오른쪽에 둔 반직곱에는 어떤 것이 있는가?'가 이 경우를 다룬다. 뒤의 두 문제는 원소가 21개인 비아벨군을 묻고, 23700–23748줄의 풀이는 법 7 에서 1 을 2 로 보내는 자기동형을 쓴다. 예시 '원소가 21개인 비아벨군'이 같은 군이다."
   - ref: judson-abstract-algebra
     loc: "12.4절 Exercises, 연습문제 15 (a) (p.156)"
     checked: original

@@ -11,13 +11,21 @@ requires: [prime-number, field, finite-integral-domain-is-a-field, power-in-a-gr
 proof: full
 sources:
   - ref: vendramin-blurbs
-    loc: "The Schur–Zassenhaus theorem 의 The Frattini subgroup 절, Lemma (lem:minimal_normal), schur_zassenhaus.tex:38–52; Hall's theorems on solvable groups 의 Wielandt's solvability theorem 절, 연습문제 (xca:minimal_normal), hall.tex:40–45"
+    loc: "The Schur–Zassenhaus theorem 의 The Frattini subgroup 절, Lemma (lem:minimal_normal), schur_zassenhaus.tex:38–52; Hall's theorems on solvable groups 의 Wielandt's solvability theorem 절, 연습문제 (xca:minimal_normal), hall.tex:40–44"
     checked: original
     note: "출처는 유한 가해군인 극소 정규부분군이 'elementary abelian p-group' 이라 하고(schur_zassenhaus.tex:41), 증명에서 M 이 아벨군이고 M = {x ∈ M : x^p = 1} 이라는 것을 보인다. 이 항목의 정의는 증명이 보이는 이 두 조건이다."
   - ref: mathcomp-solvable
     loc: "abelem_charsimple, maximal.v:538–560"
     checked: original
     note: "출처의 maximal.v 는 기본 아벨 p-군을 p.-abelem 으로 쓰고, 보조정리 abelem_charsimple(538줄)이 원소가 하나가 아닌 기본 아벨 p-군이 charsimple 이라는 것을 형식 증명으로 싣는다. 이 항목의 (7)의 특성부분군에 관한 부분이 같은 내용이다. 출처의 증명은 원소 하나가 생성하는 부분군을 직곱의 인자로 떼어 내는 것으로, 이 항목의 증명은 기저로 한다."
+  - ref: judson-abstract-algebra
+    loc: "3.5절 Exercises, 연습문제 31, 34 (p.42)"
+    checked: original
+    note: "출처의 연습문제 31 은 모든 원소 a 에서 a² = e 인 군이 아벨군임을 보이는 문제이고, 확인 질문 '유한군 $G$의 모든 원소 $x$에서 $x^2 = e$이면 $G$는 기본 아벨 $2$-군인가?'의 답이 같은 내용이다. 연습문제 34 는 ℤ₃ × ℤ₃ 의 부분군을 모두 찾아 ℤ₉ 와 같은 군이 아님을 보이게 하며, 예시 '$\\mathbb{Z}_3 \\times \\mathbb{Z}_3$의 원소가 $3$개인 부분군'이 같은 대상이다."
+  - ref: macdonald-modern-algebra
+    loc: "부록 Qualifying Exams, May 2018, Section I: Group Theory, Problem 1, source/main.ptx:28111–28171"
+    checked: original
+    note: "출처는 Aut(H) × Aut(K)와 Aut(H × K)가 동형이 아닌 예를 묻고, 풀이는 H = K = ℤ₂ 를 들어 Aut(ℤ₂ × ℤ₂)에 비아벨 부분군이 있다고 적는다(28155–28164줄). (6)은 이 군이 S₃ 과 동형임을 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

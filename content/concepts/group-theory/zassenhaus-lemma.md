@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처 연습문제 22 의 (a), (b), (c)가 이 항목 (2)의 정규성 둘과 세 몫군의 동형이다. 출처는 부분군을 H, K, 그 정규부분군을 H*, K* 로 쓰고, 증명은 독자에게 맡긴다."
   - ref: kit-abstract-algebra
-    loc: "Composition Series, Lemma [Zassenhaus], book/part1/composition-series.tex:196–208 (이름과 진술), 215–259 (증명)"
+    loc: "Composition Series, Lemma [Zassenhaus], book/part1/composition-series.tex:197–208 (이름과 진술), 215–259 (증명)"
     checked: original
     note: "출처는 두 준동형 φ, ψ 를 정하고 제1 동형 정리를 쓴다. 이 항목의 증명도 같은 길이다. 출처는 φ 의 값을 'hc ↦ hA' 로 적었으나 잘 정의됨과 준동형을 확인하는 줄은 c 의 잉여류로 계산하고, 이 항목의 함수 f 도 둘째 인수의 잉여류를 값으로 한다. 출처는 이 보조정리를 제4 동형 정리라고도 부른다고 적는다."
+  - ref: vendramin-blurbs
+    loc: "The Schur–Zassenhaus theorem 의 The Frattini subgroup 절, Lemma [Dedekind] (lem:Dedekind), schur_zassenhaus.tex:129–143"
+    checked: original
+    note: "출처의 보조정리는 H ⊆ L 이면 HK ∩ L = H(K ∩ L) 이라는 것으로 (1)과 같고, 증명도 같은 계산이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

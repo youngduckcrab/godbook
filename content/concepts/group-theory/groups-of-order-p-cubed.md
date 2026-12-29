@@ -13,11 +13,11 @@ sources:
   - ref: judson-abstract-algebra
     loc: "3.5절 Exercises, 연습문제 10 (p.41)"
     checked: original
-    note: "출처는 실수를 성분으로 하는 대각성분이 1 인 3 × 3 위삼각행렬의 곱의 식을 적고 이 집합이 군임을 보이게 하며, 이 군을 the Heisenberg group 이라 부른다. (1)의 (i)의 첫 식을 F = ℝ 에서 쓴 것이고, 성분에 붙인 글자의 차례는 이 항목과 다르다."
+    note: "출처는 대각성분이 1 인 3 × 3 위삼각행렬의 곱의 식을 적고 이 집합이 군임을 보이게 하며, 이 군을 'the Heisenberg group' 이라 부른다. 성분이 어디에 드는지는 적지 않는다. 식은 (1)의 (i)의 첫 식과 같고, 성분에 붙인 글자의 차례는 이 항목과 다르다."
   - ref: judson-abstract-algebra
-    loc: "14.5절 Exercises, 연습문제 23 (p.180); 15.5절 A Project, Table 15.21 (p.189)"
+    loc: "14.5절 Exercises, 연습문제 23 (p.180); 15.5절 A Project, Table 15.21 (p.189); 9.4절 Exercises, 연습문제 11 (p.122)"
     checked: original
-    note: "연습문제 23은 원소가 pⁿ개인 비아벨군의 중심의 원소가 p^{n−1}개보다 적음을 보이는 문제이고, n = 3 이면 (2)의 (i)이다. 표에서 27의 칸이 5이다((6))."
+    note: "연습문제 23은 원소가 pⁿ개인 비아벨군의 중심의 원소가 p^{n−1}개보다 적음을 보이는 문제이고, n = 3 이면 (2)의 (i)이다. 표에서 27의 칸이 5이다((6)). 9.4절의 연습문제 11 은 원소가 8개이고 서로 동형이 아닌 군 다섯을 찾는 문제이고, (6)에서 p = 2 인 다섯 군이 답이다."
   - ref: macdonald-modern-algebra
     loc: "부록 Qualifying Exams (appendix-quals), June 2020, Section I: Group Theory, Problem 1 (b), source/main.ptx:26123–26170"
     checked: original
@@ -26,6 +26,10 @@ sources:
     loc: "부록 Qualifying Exams (appendix-quals), May 2022, Section I: Group Theory, Problem 2, source/main.ptx:24038–24099"
     checked: original
     note: "출처의 문제는 원소가 27개인 아벨군이 아닌 군이 있음을 보이고 그 표시를 찾게 한다. 풀이는 원소가 9개인 순환군을 3개인 순환군에 작용시키는데, ℤ₃ 의 자기동형은 둘뿐이므로 그런 작용은 자명하다. 예시 '원소가 $27$개인 군'의 두 비아벨군이 문제가 묻는 군이다."
+  - ref: macdonald-modern-algebra
+    loc: "Exercise 'Something's Missing' (exe-not-isomorphic), source/main.ptx:3045–3075"
+    checked: original
+    note: "출처는 Q₈ 과 D₈(원소가 8개인 이면체군, 이 사이트의 D₄)이 동형이 아닌 까닭을 묻는다. (4)의 (i)의 앞부분이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

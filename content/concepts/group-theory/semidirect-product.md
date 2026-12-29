@@ -11,13 +11,17 @@ requires: [group, group-homomorphism, automorphism-group-of-a-group, cartesian-p
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Semidirect Products 절의 소절 External Semidirect Products (subsec-external-sdps), Definition 'External Semidirect Products' (def-sdp-external), Example 'Semidirect, Sans the Semi' (def-trivial-sdp), 이면체군의 예, Theorem 'Semidirect Products are Groups' (thm-sdp), source/main.ptx:9120–9378"
+    loc: "Semidirect Products 절의 소절 External Semidirect Products (subsec-external-sdps), Definition 'External Semidirect Products' (def-sdp-external), Example 'Semidirect, Sans the Semi' (def-trivial-sdp), 이면체군의 예, Theorem 'Semidirect Products are Groups' (thm-sdp), source/main.ptx:9120–9378; 소절 Groups of Order pq (subsec-order-pq), Theorem 'Groups of Order 6' (thm-groups-of-order-6), 9551–9589"
     checked: original
-    note: "출처는 H ⋊_ρ K 로 쓰고 정규인 쪽이 H 이다. 이 항목의 N, H, α 가 출처의 H, K, ρ 이다. 출처의 정리는 군이라는 것((1)), 두 성분이 각각 정규부분군과 부분군으로 들어 있다는 것((2)), 첫째 성분으로 나눈 몫군이 둘째 군과 동형이라는 것이다. (1)의 결합법칙의 계산은 출처와 같은 길이다. 직곱이 되는 경우는 출처의 예이고, 예시 '원소가 6개인 반직곱'은 출처가 드는 이면체군의 예에서 n = 3 인 경우이다."
+    note: "출처는 H ⋊_ρ K 로 쓰고 정규인 쪽이 H 이다. 이 항목의 N, H, α 가 출처의 H, K, ρ 이다. 출처의 정리는 군이라는 것((1)), 두 성분이 각각 정규부분군과 부분군으로 들어 있다는 것((2)), 첫째 성분으로 나눈 몫군이 둘째 군과 동형이라는 것이다. (1)의 결합법칙의 계산은 출처와 같은 길이다. 직곱이 되는 경우는 출처의 예이고, 예시 '원소가 6개인 반직곱'은 출처가 드는 이면체군의 예에서 n = 3 인 경우이다. 9551–9589줄의 정리는 원소가 6개인 군이 C₆ 이나 D₆(원소가 6개인 이면체군)과 동형이라는 것이고, 같은 예시의 반직곱이 뒤의 군이다."
   - ref: mathlib4-group-theory
-    loc: "GroupTheory/SemidirectProduct.lean:47–93 (정의와 군), 101–140 (inl, inr, inl_aut), 166–192 (rightHom, 핵, 자명한 경우), 199–244 (lift 와 그 유일성), 324–326 (원소의 개수)"
+    loc: "GroupTheory/SemidirectProduct.lean:47–97 (정의와 군), 101–140 (inl, inr, inl_aut), 152–191 (rightHom, 핵, 자명한 경우), 198–230 (lift 와 그 유일성), 312–314 (원소의 개수)"
     checked: original
     note: "출처의 lift 는 모든 g 에서 켤레의 조건이 성립하는 두 준동형으로 반직곱에서 나가는 준동형을 만들고 lift_unique 가 그 유일성이다((7)의 (i))."
+  - ref: judson-abstract-algebra
+    loc: "12.4절 Exercises, 연습문제 15 (c) (p.156)"
+    checked: original
+    note: "출처의 (c)는 평면의 운동 전체의 군 E(2)가 O(2)와 평행이동 전체의 군의 반직곱임을 보이는 문제이다. 예시 '기울기가 0이 아닌 일차함수의 군'이 직선에서 같은 발상, 곧 평행이동과 원점을 고정하는 사상의 반직곱이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

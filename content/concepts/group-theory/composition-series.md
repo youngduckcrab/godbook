@@ -12,7 +12,7 @@ sources:
   - ref: judson-abstract-algebra
     loc: "13.2절 Solvable Groups, 조성열의 정의(번호 없음, p.163), Example 13.12 (p.162), Example 13.17 (p.164), 13.4 Exercises, 연습문제 4(h) (p.166), 연습문제 11 (p.166), 연습문제 17 (p.166)"
     checked: original
-    note: "출처는 모든 인자가 단순군인 부분정규열을 조성열이라 하고, 정규열이면서 그런 것을 'principal series' 라 한다. 이 항목은 앞의 것만 다룬다. 연습문제 11 은 N 과 G/N 에 조성열이 있으면 G 에도 있는지를 묻고 이 항목 (5)의 (ii)가 그 답이다. Example 13.17 은 (ℤ, +) 에 조성열이 없다는 것을 첫째 인자가 무한 순환군이라는 것으로 보이고, 연습문제 4(h)는 ℚ 의 조성열을 묻는다. 이 항목의 (6)은 두 경우를 아벨군의 판정 하나로 얻는다. 반례 '전체 군의 정규부분군이 아닌 항이 있는 조성열'은 출처 Example 13.12 가 D₄ 에서 정규열이 아닌 부분정규열로 드는 것과 같은 종류의 열이다."
+    note: "출처는 모든 인자가 단순군인 부분정규열을 조성열이라 하고, 정규열이면서 그런 것을 'principal series' 라 한다. 이 항목은 앞의 것만 다룬다. 연습문제 11 은 N 과 G/N 에 조성열이 있으면 G 에도 있는지를 묻고 이 항목 (5)의 (ii)가 그 답이다. Example 13.17 은 (ℤ, +) 에 조성열이 없다는 것을 첫째 인자가 무한 순환군이라는 것으로 보이고, 연습문제 4(h)는 ℚ 의 조성열을 묻는다. 이 항목의 (6)은 두 경우를 아벨군의 판정 하나로 얻는다. 반례 '전체 군의 정규부분군이 아닌 항이 있는 조성열'은 출처 Example 13.12 가 D₄ 에서 정규열이 아닌 부분정규열로 드는 것과 같은 종류의 열이다. 연습문제 17 은 G 에 조성열이 있고 N 이 정규부분군이면 N 과 G/N 에도 조성열이 있음을 보이는 문제이다. (5)의 (iii)이 N 이 조성열의 항인 경우에 같은 결론을 준다."
   - ref: kit-abstract-algebra
     loc: "Composition Series, 극대 정규부분군과 단순한 몫군의 정리, book/part1/composition-series.tex:81–89; 조성열의 정의와 참고, 100–112; ℤ 에 조성열이 없다는 예, 158–172; 유한군의 조성열의 존재, 176–195"
     checked: original
@@ -22,11 +22,11 @@ sources:
     checked: original
     note: "출처의 명제 prop-solv-1 은 N 과 G/N 에 조성열이 있으면 G 에도 있고 G 의 조성인자의 목록은 두 목록을 이어 붙인 것이라고 진술한다. 이 항목 (5)의 (ii)와 같다. 출처는 층 M_{i+1}/M_i 의 동형을 동형 정리에서 얻고, 이 항목은 (5)의 (i)로 따로 진술한다."
   - ref: mathlib4-group-theory
-    loc: "Mathlib/Order/JordanHolder.lean:27–36, 74–80"
+    loc: "Mathlib/Order/JordanHolder.lean:28–37, 74–79"
     checked: original
     note: "출처는 부분군의 격자에서 'H is a maximal normal subgroup of K' 라는 관계로 이웃한 항이 이어지는 유한 열을 조성열로 다루고, 열의 끝이 {e} 와 G 일 것을 요구하지 않는다고 적는다. 이 항목의 조성열은 부분정규열이므로 양 끝이 {e} 와 G 이다."
   - ref: chen-napkin
-    loc: "Find all groups 장, (Optional) Simple groups and Jordan–Hölder 절, 조성열의 정의(번호 없음), sylow.tex:222–232"
+    loc: "Find all groups 장, (Optional) Simple groups and Jordan–Hölder 절, 조성열의 정의(번호 없음), tex/H113/sylow.tex:222–232"
     checked: original
     note: "출처는 항이 서로 다른 열 가운데 길이가 가장 긴 것을 조성열이라 정의하고, 그러면 인자가 모두 단순군임을 보일 수 있다고만 적는다. 유한군에서는 이 항목의 정의와 같은 열을 준다. 이 항목 (3)의 (iii)은 길이 대신 세분으로 적은 조건이다."
 status: reviewed

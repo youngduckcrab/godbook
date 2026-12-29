@@ -11,11 +11,11 @@ requires: [semidirect-product, automorphism-group-of-a-group, group-homomorphism
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "Semidirect Products 절의 소절 Internal Semidirect Products (subsec-internal-sdps), Theorem 'Isomorphisms of Semidirect Products' (thm-conjugate-aut), source/main.ptx:9529–9538; 그 앞의 예, source/main.ptx:9496–9527"
+    loc: "Semidirect Products 절의 소절 Internal Semidirect Products (subsec-internal-sdps), Theorem 'Isomorphisms of Semidirect Products' (thm-conjugate-aut), source/main.ptx:9529–9537; 그 앞의 예, source/main.ptx:9497–9527; 부록 Qualifying Exams, January 2023, Section I: Group Theory, Problem 2, source/main.ptx:23700–23748"
     checked: original
-    note: "출처의 정리가 (3)이고 출처는 증명을 적지 않는다. 바로 앞의 예는 Sₙ 을 두 부분군으로 나눈 두 반직곱이 준동형은 달라도 동형이라는 것이다."
+    note: "출처의 정리가 (3)이고 출처는 증명을 적지 않는다. 바로 앞의 예는 Sₙ 을 두 부분군으로 나눈 두 반직곱이 준동형은 달라도 동형이라는 것이다. 23700–23748줄의 풀이는 원소가 21개인 군을 나누면서 ℤ₇ 에서 1 을 2 와 4 로 보내는 두 자기동형을 들고, 두 준동형이 켤레라는 것은 보이지 않는다고 적는다. 예시 'ℤ₇과 ℤ₃의 두 반직곱'이 이 두 준동형을 다룬다."
   - ref: mathlib4-group-theory
-    loc: "GroupTheory/SemidirectProduct.lean:283–319 (congr, congr')"
+    loc: "GroupTheory/SemidirectProduct.lean:292–308 (congr, congr')"
     checked: original
     note: "출처의 congr 이 (1)의 (n, h)를 (φ(n), ψ(h))로 보내는 동형사상이고, congr' 은 둘째 준동형을 φ 와 ψ 로 옮긴 것으로 정한 경우이다."
 status: reviewed

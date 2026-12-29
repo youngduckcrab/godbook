@@ -11,23 +11,23 @@ requires: [injective-surjective-bijective, finite-set, number-of-elements-is-uni
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "13.2절 Solvable Groups, Theorem 13.18 Jordan–Hölder (p.164–165), 13.4 Exercises, 연습문제 10 (p.166), 연습문제 17 (p.166), 연습문제 24 (p.167)"
+    loc: "13.2절 Solvable Groups, Theorem 13.18 Jordan–Hölder (p.164–165), 13.4 Exercises, 연습문제 4(d) (p.166), 연습문제 10 (p.166), 연습문제 17 (p.166), 연습문제 24 (p.167)"
     checked: original
     note: "Theorem 13.18 이 이 항목의 (1)이다. 출처의 증명은 조성열의 길이에 대한 귀납이고, 이 항목의 증명은 출처 연습문제 24 가 시키는 대로 슈라이어 세분 정리를 쓴다. (3)은 출처 연습문제 17, 그 증명에 쓰는 'N 을 항으로 갖는 조성열'은 연습문제 10 과 같은 진술이다. 예시 '이면체군 D₄의 두 조성열'은 출처 연습문제 4(d)(p.166, D₄ 의 조성열을 모두 찾기)의 답의 일부이다."
   - ref: kit-abstract-algebra
-    loc: "Composition Series, Theorem [Jordan-Hölder], book/part1/composition-series.tex:361–370"
+    loc: "Composition Series, Theorem [Jordan-Hölder], book/part1/composition-series.tex:361–370; D₄ 의 부분정규열의 예, 47–59"
     checked: original
-    note: "출처는 유한군에만 진술하고 슈라이어 세분 정리에서 얻는다. 출처의 증명은 조성열의 세분이 조성열 자신이라고 적고 끝난다. 세분에 되풀이가 생기는 경우를 이 항목은 '부분정규열의 세분과 동치'의 (6)으로 다룬다."
+    note: "출처는 유한군에만 진술하고 슈라이어 세분 정리에서 얻는다. 출처의 증명은 조성열의 세분이 조성열 자신이라고 적고 끝난다. 세분에 되풀이가 생기는 경우를 이 항목은 '부분정규열의 세분과 동치'의 (6)으로 다룬다. 47–59줄은 회전으로 만든 {e} ◁ {e, r²} ◁ {e, r, r², r³} ◁ D₄ 를 부분정규열의 예로 든다. 예시 '이면체군 D₄의 두 조성열'의 첫째 열과 같은 열이다."
   - ref: macdonald-modern-algebra
     loc: "Solvable Groups (*), 소절 Composition Series, prop-solv-1, source/main.ptx:8682–8696"
     checked: original
     note: "출처의 명제는 정규부분군 N 과 몫군 G/N 의 조성인자의 목록을 이어 붙이면 G 의 목록이 된다고 진술한다. 이 항목 (4)의 (ii)가 이것을 개수로 적은 것이다."
   - ref: mathlib4-group-theory
-    loc: "Mathlib/Order/JordanHolder.lean:455–457 (jordan_holder)"
+    loc: "Mathlib/Order/JordanHolder.lean:455–459 (jordan_holder)"
     checked: original
     note: "출처는 군과 가군에 함께 쓸 수 있는 격자 위에서 같은 정리를 증명한다. 양 끝이 같은 두 조성열이 Equivalent 라는 꼴이다."
   - ref: chen-napkin
-    loc: "Find all groups 장, (Optional) Simple groups and Jordan–Hölder 절, Theorem [Jordan–Hölder](번호 없음), sylow.tex:234–239"
+    loc: "Find all groups 장, (Optional) Simple groups and Jordan–Hölder 절, Theorem [Jordan–Hölder](번호 없음), tex/H113/sylow.tex:234–239"
     checked: original
     note: "출처는 인자가 순서를 빼면 같은 두 조성열을 'equivalent' 라 하고, 유한군의 조성열이 그런 뜻으로 하나뿐이라고 증명 없이 진술한다."
 status: reviewed
