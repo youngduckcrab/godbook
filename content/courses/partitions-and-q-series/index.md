@@ -6,7 +6,7 @@ level: undergrad
 order: 63
 track: 대수
 requires: [group-actions-and-sylow, linear-algebra, analytic-number-theory-intro, riemann-integral, central-limit-theorem, complex-linear-algebra, language-of-math, number-theory-intro, analysis-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, complex-analysis-3, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-of-symmetric-groups, transcendental-numbers, modular-forms-intro, ring-theory-2, lebesgue-integration, discrete-probability, complex-numbers, linear-algebra-2, series-and-power-series, fourier-transform-and-zeta, number-theory-3]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
