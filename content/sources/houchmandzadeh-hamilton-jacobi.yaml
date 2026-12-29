@@ -1,0 +1,10 @@
+type: paper
+authors: [Bahram Houchmandzadeh]
+title: "The Hamilton-Jacobi Equation: an intuitive approach"
+edition: arXiv:1910.09414v1
+year: 2019
+url: https://arxiv.org/abs/1910.09414
+arxiv: "1910.09414"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "끝점을 움직일 때 작용이 어떻게 변하는지에서 해밀턴–야코비 방정식을 끌어내고 파면과 궤적의 관계로 설명하는 물리학 글이다. 정리와 증명의 꼴로 쓰이지 않았고 미분가능성의 가정을 적지 않으므로, 식과 예의 배치를 견줄 때만 쓴다. 문장과 그림을 옮기지 않는다. PDF(7쪽, sha256 6c353974989554226a01bb6d52aab84f849a8e90bdcb28ffc93017a79685f23e)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."
