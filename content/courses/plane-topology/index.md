@@ -5,11 +5,9 @@ summary: 평면의 콤팩트 집합 위에서 연속 로그가 있는지로 그 
 level: undergrad
 order: 65
 track: 해석
-requires: [ordinary-differential-equations, dynamical-systems-intro, improper-integrals, differential-geometry-of-surfaces, differential-forms-and-stokes, fourier-transform-and-zeta, complex-analysis-2, complex-analysis-3, number-theory-3, linear-algebra-3, multivariable-analysis-2, vector-calculus, language-of-math, linear-algebra, combinatorics-and-graphs, group-actions-and-sylow, analysis-intro, riemann-integral, differential-geometry-of-curves, topology-intro, topology-2, metric-spaces-and-completeness, multivariable-analysis, complex-numbers, complex-analysis, homotopy-and-fundamental-group, free-groups-and-covering-spaces, game-theory-intro]
+requires: [hilbert-spaces-intro, graph-theory-2, linear-algebra-4, ordinary-differential-equations, dynamical-systems-intro, improper-integrals, differential-geometry-of-surfaces, differential-forms-and-stokes, fourier-transform-and-zeta, complex-analysis-2, complex-analysis-3, number-theory-3, linear-algebra-3, multivariable-analysis-2, vector-calculus, language-of-math, linear-algebra, combinatorics-and-graphs, group-actions-and-sylow, analysis-intro, riemann-integral, differential-geometry-of-curves, topology-intro, topology-2, metric-spaces-and-completeness, multivariable-analysis, complex-numbers, complex-analysis, homotopy-and-fundamental-group, free-groups-and-covering-spaces, game-theory-intro]
 status: in-progress
 planned_units:
-  - 경계까지 넓히기
-  - 그래프의 그림
   - 그림과 회전계
   - 푸앵카레–벤딕손 정리
 ---
