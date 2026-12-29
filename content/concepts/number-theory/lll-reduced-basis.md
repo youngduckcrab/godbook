@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "정의와 (1), (2)의 첫 부등식에 해당한다. 출처의 μ_{i,i+1} 은 이 항목의 μ_{i+1,i} 이다. 출처는 노름으로 쓰고 이 항목은 제곱으로 쓴다."
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "2장 δ-reduced bases 절, chapter02-basis-reduction.tex:434–443, 518–540"
+    loc: "2장 δ-reduced bases 절, chapter02-basis-reduction.tex:434–443, 518–540; 그냥 축소 기저의 정의는 232–238"
     checked: original
     note: "δ = 3/4 인 δ-축소 기저를 LLL 축소 기저라 부른다. 보조정리의 1, 2 가 (1)이고 3 이 (2)의 첫 부등식이다. 출처는 3/4 을 1 로 바꾼 조건을 만족하는 기저를 그냥 축소 기저라 부른다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "3.5절 The LLL algorithm, Definition 3.44, p.51, Theorem 3.45, p.51–53, Remark 3.46, p.53"
+    checked: original
+    note: "¼ < α ≤ 1 인 α 마다 축소 기저를 정하며, 이 항목의 정의는 α = ¾ 인 경우이다. Theorem 3.45 의 a)와 c)가 (2)의 두 부등식, b)가 (3)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -13,11 +13,15 @@ sources:
   - ref: cohn-packing-coding-ground-states
     loc: "4절 Constructions, p.11–12, Exercise 4.1, 4.2"
     checked: original
-    note: "𝔏(D₈) 과 그것을 모든 좌표가 ½ 인 벡터만큼 옮긴 것을 합쳐 이 격자를 만든다. 격자가 된다는 것은 Exercise 4.1, 가장 짧은 벡터를 구하는 것은 Exercise 4.2 로 남긴다. 이 항목은 두 가지를 증명하고, 짝수 유니모듈러 격자라는 것과 ℤ-기저를 더했다."
+    note: "𝔏(D₈) 과 그것을 모든 좌표가 ½ 인 벡터만큼 옮긴 것을 합쳐 이 격자를 만든다. 격자가 된다는 것은 Exercise 4.1, 가장 짧은 벡터를 구하는 것은 Exercise 4.2 로 남긴다. 이 항목은 두 가지를 증명하고, 짝수 유니모듈러 격자라는 것과 ℤ-기저도 함께 다룬다."
   - ref: de-laat-vallentin-breakthrough-in-sphere-packing
     loc: "2.2절 The E8 Lattice, p.4–5"
     checked: original
     note: "이 격자를 길이 8 의 부호에서 구성 A로 만들어 정의하고, 가장 짧은 벡터 240 개를 부호어의 무게로 16 개와 224 개로 나누어 센다. 이 항목은 정의를 좌표의 조건으로 하고, 두 격자를 잇는 직교사상을 (4)에 적었다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "6.4절 Lattices over ℤ, continued, Example 6.20 c), p.81"
+    checked: original
+    note: "8 의 배수인 n 에서 Dₙ 에 모든 좌표가 ½ 인 벡터를 더한 격자가 짝수 유니모듈러 격자라고 말하고, n = 8 일 때의 것을 E₈ 이라 부른다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

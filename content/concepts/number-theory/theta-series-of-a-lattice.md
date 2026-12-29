@@ -11,9 +11,13 @@ proof: full
 requires: [real-number-arithmetic, even-and-odd, number-of-elements-is-unique, real-function-space, matrix-vector-product, invertible-linear-maps, standard-inner-product, norm-in-inner-product-space, operator-norm, exponential-function, definition-of-pi, complex-number, complex-field, power-of-a-complex-number, modulus-of-complex-number, complex-finite-sum, complex-exponential-function, complex-derivative, complex-series, absolute-convergence-of-complex-series, sum-of-nonnegative-terms-over-a-set, absolutely-summable-complex-function, series-of-holomorphic-functions, upper-half-plane, q-expansion, theta-function, theta-function-on-upper-half-plane, rn-identifications-and-concatenation, lattice-in-rn, gram-matrix-of-a-lattice, integral-and-unimodular-lattices, root-lattices-a-and-d]
 sources:
   - ref: de-laat-vallentin-breakthrough-in-sphere-packing
-    loc: "2.4절 Theta Series and Modular Forms, p.6–7"
+    loc: "2.4절 Theta Series and Modular Forms, p.7"
     checked: original
-    note: "짝수 유니모듈러 격자의 세타 급수를 노름의 제곱이 2r 인 원소의 수를 q 의 r 제곱의 계수로 하는 급수로 정한다. 이 항목은 모든 격자에서 격자점 위의 합으로 정하고, 짝수 격자일 때 그 꼴이 된다는 것을 (3)에서 증명한다."
+    note: "짝수 유니모듈러 격자를 다루는 자리에서, 격자의 세타 급수를 노름의 제곱이 2r 인 원소의 수를 q 의 r 제곱의 계수로 하는 급수로 정한다. 이 항목은 모든 격자에서 격자점 위의 합으로 정하고, 짝수 격자일 때 그 꼴이 된다는 것을 (3)에서 증명한다."
+  - ref: rose-introduction-modular-forms
+    loc: "1.2절 Basic definitions, Remark 7, p.8"
+    checked: original
+    note: "격자의 세타 함수를 q 의 (λ·λ)/2 제곱을 모든 격자점 λ 에서 더한 것으로 정하고 ℤ 를 예로 든다. 짝수 격자로 한정하지 않는 것이 이 항목의 정의와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

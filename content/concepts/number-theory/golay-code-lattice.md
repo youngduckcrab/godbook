@@ -14,6 +14,10 @@ sources:
     loc: "2.3절 The Leech Lattice, p.5–6"
     checked: original
     note: "확장 이진 골레이 부호에 구성 A 를 써서 짝수 유니모듈러 격자를 얻고, 노름의 제곱이 2 인 벡터가 48 개라고 말한다. 이어서 이 벡터들을 없애 리치 격자를 만든다. 이 항목은 앞부분만 증명하고 리치 격자는 만들지 않는다. 원문은 무게가 12 와 16 인 부호어의 개수 2576 과 759 를 무게 16 과 20 의 것으로 적었는데, 확장 이진 골레이 부호의 부호어의 무게는 0, 8, 12, 16, 24 이다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.4절, Example 1.15, p.17"
+    checked: original
+    note: "확장 이진 골레이 부호가 자기 쌍대이고 부호어의 무게가 0, 8, 12, 16, 24 라고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

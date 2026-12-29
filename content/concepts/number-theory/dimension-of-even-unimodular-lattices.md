@@ -14,6 +14,10 @@ sources:
     loc: "2.4절 Theta Series and Modular Forms, p.6–7"
     checked: original
     note: "짝수 유니모듈러 격자가 있는 차원이 8 의 배수라고 말하고, 그 까닭을 푸아송 합으로 얻는 세타 급수의 변환 공식으로 설명한다. 이 항목의 증명은 다른 길이다. 그람 행렬의 이차형식에 하세 불변량의 곱 공식을 쓴다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "7.4절 Classifying invariants over local and global fields, Corollary 7.36, p.96; 6.4절 Lattices over ℤ, continued, Example 6.20 c), p.81"
+    checked: original
+    note: "부호가 (n₊, n₋) 인 짝수 유니모듈러 격자가 있는 것이 정확히 n₊ 와 n₋ 가 법 8 로 합동일 때라는 따름정리이고, (1)은 n₋ = 0 인 경우이다. 2 에서의 하세 불변량과 힐베르트 상호법칙을 쓰는 증명도 이 항목의 것과 같은 길이다. Example 6.20 c)는 8 의 배수인 차원마다 그런 격자를 하나 만든다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

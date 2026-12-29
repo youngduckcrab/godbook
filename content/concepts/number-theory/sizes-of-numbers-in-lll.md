@@ -13,7 +13,7 @@ sources:
   - ref: afp-lattices
     loc: "LLL_Number_Bounds.thy:683(reduce_basis_bound), 690–692(f_bnd), 852(LLL_f_bound), 862(LLL_d_bound), 939(LLL_dμ_bound)"
     checked: original
-    note: "같은 종류의 어림을 이사벨로 증명한 것이다. 크기를 줄인 기저의 노름의 제곱이 N·m 이하라는 것, 도중의 성분이 N 의 m 제곱과 2 의 m − 1 제곱과 m 의 곱 이하라는 것, 앞부분의 그람 행렬식의 어림이 (2)–(4)에 해당한다. 출처의 알고리즘은 벡터를 하나씩 처리하고 이 항목의 것은 매번 전체의 크기를 줄이므로 증명은 이 사이트가 적었다."
+    note: "같은 종류의 어림을 이사벨로 증명한 것이다. 크기를 줄인 기저의 노름의 제곱이 N·m 이하라는 것, 도중의 성분이 N 의 m 제곱과 2 의 m − 1 제곱과 m 의 곱 이하라는 것, 앞부분의 그람 행렬식과 그것에 μ 를 곱한 수의 어림이 (1)–(4)와 견줄 수 있다. 출처의 알고리즘은 벡터를 하나씩 처리하고 이 항목의 것은 매번 전체의 크기를 줄이므로 증명은 이 사이트가 적었다."
   - ref: peikert-lattices-in-cryptography
     loc: "lec03, The LLL Algorithm 절의 끝, lec03 - LLL Algorithm.tex:198–205"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "2장 연습문제 4(b), chapter02-basis-reduction.tex:713–714"
     checked: original
     note: "중간에 나오는 수의 이진법 길이가 입력의 길이의 다항식으로 어림된다는 것을 연습문제로 둔다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "3.5절 The LLL algorithm, Proposition 3.47 의 증명, p.54"
+    checked: original
+    note: "걸음 수를 어림한 뒤, 도중에 나오는 수의 크기도 같은 방식으로 어림된다고 짧게 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

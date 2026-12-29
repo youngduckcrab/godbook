@@ -11,9 +11,9 @@ proof: full
 requires: [lattices-from-linear-congruences, lll-reduced-basis, pigeonhole-principle]
 sources:
   - ref: peikert-lattices-in-cryptography
-    loc: "lec12, SIS 문제의 정의와 Collision-Resistant Hashing 절, lec12 - SIS Lattices & Applications.tex:32–40, 75, 136–177"
+    loc: "lec12, SIS 문제의 정의와 Collision-Resistant Hashing 절, lec12 - SIS Lattices & Applications.tex:32–39, 75, 136–177; lec11, The SIS Problem 절, lec11 - Worst- to Average-Case Reductions.tex:53–62"
     checked: original
-    note: "출처는 A 를 무작위로 고르고, 짧은 해를 찾기 어렵다고 가정하면 값이 같은 두 벡터를 찾기 어렵다는 꼴로 적는다. 이 항목은 어렵다는 말을 쓰지 않고, 값이 같은 두 벡터와 짧은 해를 서로 바꾸는 식만 적는다. 출처의 증명은 두 벡터의 차를 쓰는 것이다."
+    note: "출처는 A 를 무작위로 고르고, 짧은 해를 찾기 어렵다고 가정하면 값이 같은 두 벡터를 찾기 어렵다는 꼴로 적는다. 이 항목은 어렵다는 말을 쓰지 않고, 값이 같은 두 벡터와 짧은 해를 서로 바꾸는 식만 적는다. 출처의 증명은 두 벡터의 차를 쓰는 것이다. (1)의 b = 1 인 경우와 그 비둘기집 논법은 lec11 에 있다."
   - ref: peikert-lattices-in-cryptography
     loc: "lec02, lec02 - SVP, Gram--Schmidt, LLL.tex:326–372"
     checked: original

@@ -13,7 +13,7 @@ sources:
   - ref: hahnle-lattices-and-convex-bodies
     loc: "2장 Nearest plane approximation for the closest vector problem 절, chapter02-basis-reduction.tex:548–669(알고리즘 601–609, 정리 637–640)"
     checked: original
-    note: "출처는 차원에 대한 귀납법으로 배수 2 의 d/2 제곱을 보이며, 거리의 비를 쓴다. 이 항목은 두 격자점의 계수가 달라지는 가장 큰 번호를 잡아 비를 쓰지 않고 보인다. 그래서 거리가 0 인 경우를 따로 다루지 않는다."
+    note: "출처는 차원에 대한 귀납법으로 배수 2 의 r/2 제곱(r 는 격자의 차원)을 보이며, 거리의 비를 쓴다. 이 항목은 두 격자점의 계수가 달라지는 가장 큰 번호를 잡아 비를 쓰지 않고 보인다. 그래서 거리가 0 인 경우를 따로 다루지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

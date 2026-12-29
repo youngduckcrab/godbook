@@ -14,6 +14,10 @@ sources:
     loc: "2.2절 The E8 Lattice, p.4"
     checked: original
     note: "길이 8 의 부호를 정사면체의 그래프에서 만든 4 × 8 생성 행렬로 정하고, 부호어 16개를 늘어놓아 해밍 무게가 0, 4, 8 인 것이 1, 14, 1개임을 말하며, 해밍 무게가 모두 4 의 배수라는 것을 doubly even 이라 부른다. 자기 쌍대라는 것은 생성 행렬의 곱으로 보인다. 이 항목은 같은 길이의 부호를 길이 7 의 해밍 부호에 한 자리를 덧붙여 만들고, 자기 쌍대라는 것을 (2)와 차원에서 얻는다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.2절, Example 1.9, p.12"
+    checked: original
+    note: "(5)와 겹친다. 길이 8 의 확장 해밍 부호를 생성 행렬 (I₄, J₄ − I₄) 로 적고, 자기 쌍대이며 무게가 0, 4, 8 인 부호어가 1, 14, 1개라고 말한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

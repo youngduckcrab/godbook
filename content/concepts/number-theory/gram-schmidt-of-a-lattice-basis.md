@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "앞의 보조정리가 (2)의 여부피의 식이고 뒤의 것이 (3)의 마지막 문장이다. 출처는 기저의 행렬을 직교행렬, 대각행렬, 대각성분이 1 인 위삼각행렬의 곱으로 쓰고 직교행렬을 단위행렬로 놓는다. 이 항목은 부분공간의 격자까지 다루므로 그람 행렬의 행렬식으로 쓴다. 출처의 첨자는 μ_{i,j} 에서 앞의 것이 작은 번호이고 여기서는 뒤의 것이 작은 번호이다."
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "2장, chapter02-basis-reduction.tex:79–135(그람–슈미트와 아래쪽 한계), 372–379(앞부분의 행렬식이 정수), 연습문제 1(680–681)"
+    loc: "2장, chapter02-basis-reduction.tex:79–142(그람–슈미트와 아래쪽 한계), 372–379(앞부분의 행렬식이 정수), 연습문제 1(680–681)"
     checked: original
     note: "(4)의 (ii)가 연습문제 1 이고 출처는 풀이를 싣지 않았다. (5)의 (i) 가운데 정수 성분의 기저에 대한 것이 372–379 줄의 보조정리의 증명에 있다."
   - ref: afp-lattices
-    loc: "LLL_Number_Bounds.thy:939(LLL_dμ_bound)"
+    loc: "LLL.thy:1358(LLL_mu_d_Z), LLL_Number_Bounds.thy:939(LLL_dμ_bound), Gram_Schmidt_2.thy:1596(아다마르 부등식)"
     checked: original
-    note: "출처는 앞부분의 그람 행렬식과 μ 의 곱의 크기를 어림한다. (5)의 (iii)은 그 곱이 정수라는 것이고, 이 항목은 크라메르 공식으로 증명한다."
+    note: "앞부분의 그람 행렬식과 μ 의 곱이 정수라는 LLL_mu_d_Z 가 (5)의 (iii)에 해당하고, LLL_dμ_bound 는 그 곱의 크기를 어림한다. 이 항목은 (5)의 (iii)을 크라메르 공식으로 증명한다. Gram_Schmidt_2.thy 의 것은 (4)의 (ii)를 실수 정사각행렬의 행렬식에 대해 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

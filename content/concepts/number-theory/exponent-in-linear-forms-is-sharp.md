@@ -11,7 +11,7 @@ proof: full
 requires: [set, finite-set, prime-number, euclids-lemma, real-number-arithmetic, real-order-axioms, order-properties-of-reals, absolute-value, archimedean-property, rational-numbers-field, extension-field, span-and-independence-over-a-field, power-of-a-real-number, nth-root, real-power, well-ordering-principle, small-values-of-linear-forms]
 sources:
   - ref: chen-napkin
-    loc: "The ring of integers 장, Norms and traces 절, Example [Norm of a + b∛2 + c∛4] alg-NT/norm-trace.tex:83–94"
+    loc: "The ring of integers 장, Norms and traces 절, Example [Norm of a + b∛2 + c∛4], alg-NT/norm-trace.tex:83–94"
     checked: original
     note: "a + b∛2 + c∛4 의 노름이 a³ + 2b³ + 4c³ − 6abc 라는 예이고, (1)의 왼쪽이 이 식이다. 이 항목은 수체와 노름을 쓰지 않고 세제곱의 합의 항등식으로 (1)을 얻으며, (2)–(4)의 진술과 증명은 이 사이트가 적었다."
 status: reviewed

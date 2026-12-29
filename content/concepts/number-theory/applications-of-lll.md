@@ -11,9 +11,13 @@ proof: full
 requires: [lll-reduced-basis, lll-algorithm, floor-function, real-power, minkowski-theorem-examples, determinant-of-triangular-matrix, lattice-in-rn, lattice-in-a-subspace, cauchy-schwarz-inequality]
 sources:
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "2장 δ-reduced bases 절, chapter02-basis-reduction.tex:518–540; 1장, chapter01-basics.tex:424–427, 450–465"
+    loc: "2장 δ-reduced bases 절, chapter02-basis-reduction.tex:518–540; 1장, chapter01-basics.tex:423–426, 450–465"
     checked: original
-    note: "2장은 증명이 쓰는 LLL 축소 기저의 성질이다. 1장은 두 제곱수의 합과 동시 디오판토스 근사를 격자의 짧은 벡터의 문제로 소개한다. LLL 축소 기저로 두 문제를 푸는 (1), (3)과 정수 관계에 대한 (2)는 이 사이트가 단계를 적었다."
+    note: "2장은 증명이 쓰는 LLL 축소 기저의 성질이다. 1장은 두 제곱수의 합과 동시 디오판토스 근사를 격자의 짧은 벡터의 문제로 소개한다. LLL 축소 기저로 두 제곱수의 합을 찾는 (3)과 정수 관계에 대한 (2)는 이 사이트가 단계를 적었다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "3.5절 The LLL algorithm, Theorem 3.48, p.54–55"
+    checked: original
+    note: "(1)과 겹친다. LLL 축소 기저의 첫 벡터로 유리수들의 동시 근사를 얻는 정리이고, ε = 1/Q 로 두면 분모와 오차의 한계가 (1)의 것과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

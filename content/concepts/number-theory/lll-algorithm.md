@@ -13,11 +13,15 @@ sources:
   - ref: peikert-lattices-in-cryptography
     loc: "lec03, The LLL Algorithm 절의 알고리즘, 정리, 퍼텐셜에 관한 주장과 보조정리, lec03 - LLL Algorithm.tex:58–100, 123–196"
     checked: original
-    note: "(1)의 (i)과 (ii), (3)이 출처의 주장과 보조정리이다. 출처의 퍼텐셜은 앞부분의 여부피의 곱이고, 이 항목의 Φ 는 그 제곱에서 전체의 여부피를 뺀 것이다. 출처는 조건이 깨진 i 를 아무것이나 고르고, 이 항목은 가장 작은 것으로 정한다."
+    note: "(1)의 (i)과 (ii), (3)이 출처의 주장과 보조정리이다. 출처의 퍼텐셜은 앞부분의 여부피의 곱이고, 이 항목의 Φ 는 그 제곱에서 전체의 여부피의 제곱인 인수 D_k 를 뺀 것이다. 출처는 조건이 깨진 i 를 아무것이나 고르고, 이 항목은 가장 작은 것으로 정한다."
   - ref: hahnle-lattices-and-convex-bodies
     loc: "2장 Existence of reduced bases 절과 δ-reduced bases 절, chapter02-basis-reduction.tex:353–422, 445–497"
     checked: original
     note: "정수 격자에서 Φ 가 자연수이고 줄어든다는 것으로 끝남을 보이고, 유리수 격자에 축소 기저가 있다는 정리를 적는다. (2)는 실수 성분의 격자까지 다루며, 유계집합 안의 격자의 원소가 유한 개라는 것을 써서 이 사이트가 증명을 적었다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "3.5절 The LLL algorithm, Proposition 3.47, p.53–54"
+    checked: original
+    note: "그람 행렬이 정수인 기저에서 LLL 축소 기저를 다항식으로 어림되는 걸음 수로 얻는다는 명제이다. 조건이 깨진 가장 작은 번호를 고르는 것과 앞부분의 그람 행렬식의 곱이 줄어드는 것을 쓰는 점이 이 항목과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

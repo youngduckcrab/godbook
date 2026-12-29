@@ -14,6 +14,14 @@ sources:
     loc: "2장 δ-reduced bases 절, chapter02-basis-reduction.tex:434–443, 518–540"
     checked: original
     note: "증명이 쓰는 LLL 축소 기저의 정의와 성질이 있는 곳이다. 유한성은 고전적인 결과이고, 이 항목은 LLL 축소 기저의 길이의 곱의 어림으로 증명을 적었다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "6.2절 Lattices over ℤ, Theorem 6.10, p.77, Example 6.14 a), p.78"
+    checked: original
+    note: "계수와 행렬식을 정한 정수 격자의 등거리류가 유한 개라는 정리가 (3)에 해당하고, 부호가 정해지지 않은 형식까지 다룬다. 출처는 최솟값을 이루는 벡터의 직교여공간으로 차원을 낮추는 귀납법을 쓴다. Example 6.14 a)는 행렬식이 1 이고 차원이 2 이상 5 이하인 격자를 모두 구한다."
+  - ref: de-laat-vallentin-breakthrough-in-sphere-packing
+    loc: "2.4절 Theta Series and Modular Forms, p.6–7"
+    checked: original
+    note: "차원마다 짝수 유니모듈러 격자가 유한 개라고 증명 없이 말하고, 알려진 개수를 표로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

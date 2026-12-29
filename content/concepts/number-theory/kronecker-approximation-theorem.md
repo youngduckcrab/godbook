@@ -11,13 +11,13 @@ proof: full
 requires: [set, real-number-arithmetic, real-order-axioms, order-properties-of-reals, absolute-value, archimedean-property, power-of-a-real-number, floor-function, finite-sum-of-reals, nth-root, limit-of-sequence, limits-of-nth-roots, rational-and-irrational-numbers, rational-numbers-field, extension-field, span-and-independence-over-a-field, cosine-and-sine, definition-of-pi, periodicity-of-trigonometric-functions, averages-of-trigonometric-products, exponent-in-linear-forms-is-sharp, dirichlet-simultaneous-approximation, dense-orbits-of-irrational-rotations]
 sources:
   - ref: isabelle-hol-plane-topology
-    loc: "Kronecker_thm_2, Kronecker_Approximation_Theorem.thy:1173; Kronecker_thm_1, Kronecker_Approximation_Theorem.thy:1011; Kronecker_simult_aux2, Kronecker_Approximation_Theorem.thy:609"
+    loc: "Kronecker_thm_2, Kronecker_Approximation_Theorem.thy:1173; Kronecker_thm_1, Kronecker_Approximation_Theorem.thy:1011; Kronecker_simult_aux2, Kronecker_Approximation_Theorem.thy:609; Kronecker_approx_1_explicit, Kronecker_approx_1, sequence_of_fractional_parts_is_dense, Kronecker_Approximation_Theorem.thy:305, 457, 478"
     checked: original
-    note: "Kronecker_thm_2 가 1 을 포함한 일차독립을 가정하고 정수 k 와 정수들로 목표에 가까이 가는 정리이다. 이 항목의 (1)은 q 를 자연수로 잡고 목표와 무관한 길이 T 를 함께 준다. 출처는 실수 t 로 가까이 가는 Kronecker_thm_1 에서 이 꼴을 끌어낸다. 유한 합의 거듭제곱과 평균을 견주는 큰 흐름은 같고, 쓰는 함수와 평균을 잡는 방법은 다르다."
+    note: "Kronecker_thm_2 가 1 을 포함한 일차독립을 가정하고 정수 k 와 정수들로 목표에 가까이 가는 정리이다. 이 항목의 (1)은 q 를 자연수로 잡고 목표와 무관한 길이 T 를 함께 준다. 출처는 실수 t 로 가까이 가는 Kronecker_thm_1 에서 이 꼴을 끌어낸다. 유한 합의 거듭제곱과 평균을 견주는 큰 흐름은 같고, 쓰는 함수와 평균을 잡는 방법은 다르다. Kronecker_approx_1 과 그 앞뒤의 두 정리는 n = 1 인 경우이며, 분수부분들이 닫힌 구간 [0, 1] 에서 조밀하다는 꼴이 (3)과 견줄 수 있다."
   - ref: mathlib4-geometry-of-numbers
     loc: "DenseSubgroup.lean 의 dense_addSubgroupClosure_pair_iff (34–35), denseRange_zsmul_coe_iff (60–61)"
     checked: original
-    note: "n = 1 인 경우와 견줄 수 있는 정리들이다. 원 위에서 한 수의 정수배가 조밀한 것이 정확히 비가 무리수일 때라고 말한다."
+    note: "n = 1 인 경우와 견줄 수 있는 정리들이다. 앞의 것은 두 실수 a, b 가 생성하는 실수의 덧셈 부분군이 조밀한 것이 정확히 a/b 가 무리수일 때라는 것이고, 뒤의 것은 둘레가 p 인 원 위에서 a 의 정수배가 조밀한 것이 정확히 a/p 가 무리수일 때라는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

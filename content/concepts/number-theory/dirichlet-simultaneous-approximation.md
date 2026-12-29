@@ -11,13 +11,13 @@ proof: full
 requires: [set, finite-set, real-number-arithmetic, real-order-axioms, order-properties-of-reals, absolute-value, rational-and-irrational-numbers, rational-numbers-field, archimedean-property, floor-function, power-of-a-real-number, finite-product-of-reals, nth-root, matrix, matrix-vector-product, determinant, determinant-of-triangular-matrix, minkowski-theorem-examples, dirichlet-approximation-theorem]
 sources:
   - ref: mathlib4-geometry-of-numbers
-    loc: "Basic.lean 의 exists_pi_nat_abs_mul_sub_lt (163–166)"
+    loc: "Basic.lean 의 exists_pi_nat_abs_mul_sub_lt (163–168), finite_rat_abs_sub_lt_one_div_den_sq (278–280), Real.infinite_rat_abs_sub_lt_one_div_den_sq_iff_irrational (301–304)"
     checked: original
-    note: "(1)에 해당한다. 출처는 부등호가 < 인 꼴이고 비둘기집 원리로 증명한다. 이 항목은 ≤ 인 꼴을 민코프스키 정리로 증명하며, 두 꼴의 차이는 '등호를 뺄 수 있는가' 질문에서 다룬다."
+    note: "앞의 정리가 (1)에 해당한다. 출처는 부등호가 < 인 꼴이고 비둘기집 원리로 증명한다. 이 항목은 ≤ 인 꼴을 민코프스키 정리로 증명하며, 두 꼴의 차이는 '(1)에서 등호를 뺄 수 있는가?' 질문에서 다룬다. 뒤의 두 정리는 n = 1 일 때 좋은 근사가 유한 개인 것과 유리수인 것이 같은 말이라는 것이고, (2)의 n = 1 인 경우와 견줄 수 있다."
   - ref: isabelle-hol-plane-topology
-    loc: "Dirichlet_approx_simult, Kronecker_Approximation_Theorem.thy:13; rational_iff_finite_approx_set, Kronecker_Approximation_Theorem.thy:198"
+    loc: "Dirichlet_approx_simult, Kronecker_Approximation_Theorem.thy:13; infinite_approx_set, Kronecker_Approximation_Theorem.thy:159; rational_iff_finite_approx_set, Kronecker_Approximation_Theorem.thy:198"
     checked: original
-    note: "앞의 정리가 (1)에 해당하고, 역시 < 인 꼴이다. 뒤의 정리는 n = 1 일 때 유리수인 것과 좋은 근사가 유한 개인 것이 같은 말임을 보이며, (2)의 n = 1 인 경우와 견줄 수 있다."
+    note: "앞의 정리가 (1)에 해당하고, 역시 < 인 꼴이다. 뒤의 두 정리는 n = 1 일 때 무리수이면 좋은 근사가 무한히 많고, 유리수인 것과 좋은 근사가 유한 개인 것이 같은 말임을 보이며, (2)의 n = 1 인 경우와 견줄 수 있다."
   - ref: hahnle-lattices-and-convex-bodies
     loc: "1장, chapter01-basics.tex:450–456"
     checked: original

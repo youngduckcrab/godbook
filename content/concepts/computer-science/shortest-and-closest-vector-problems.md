@@ -11,9 +11,9 @@ proof: full
 requires: [standard-inner-product, lattice-in-rn, successive-minima, subset-sum-problem, lll-reduced-basis, nearest-plane-algorithm, closure-of-polynomial-time-functions, basic-polynomial-time-functions, polynomial-time-list-operations, polynomial-time-function]
 sources:
   - ref: peikert-lattices-in-cryptography
-    loc: "lec02, SVP 의 정의와 근사, lec02 - SVP, Gram--Schmidt, LLL.tex:37–69; lec07, CVP 의 판정하는 꼴, lec07 - (non-)NP-Hardness of SVP, CVP.tex:35–41"
+    loc: "lec02, SVP 의 정의와 근사, lec02 - SVP, Gram--Schmidt, LLL.tex:37–69; lec07, CVP 의 판정하는 꼴, lec07 - (non-)NP-Hardness of SVP, CVP.tex:35–40"
     checked: original
-    note: "출처는 어림의 배수를 차원의 함수로 두고, 판정하는 꼴을 거리가 d 이하인 것과 배수 곱하기 d 보다 큰 것을 가리는 문제로 정한다. 이 항목의 판정하는 꼴은 배수가 1 인 경우이고, 자료를 모두 정수로 하며 거리 대신 거리의 제곱을 준다. 입력을 단어로 적는 법은 부분집합의 합 문제의 수의 목록에 맞추어 정했다."
+    note: "출처는 어림의 배수를 차원의 함수로 두고, 판정하는 꼴을 거리가 d 이하인 것과 배수 곱하기 d 보다 큰 것을 가리는 문제로 정한다. 이 항목의 판정하는 꼴은 배수가 1 인 경우이고, 자료를 모두 정수로 하며 거리 대신 거리의 제곱을 준다. lec02 도 정수 격자에서 거리의 제곱을 자연수로 줄 수 있다고 각주에 적는다. 입력을 단어로 적는 법은 부분집합의 합 문제의 수의 목록에 맞추어 정했다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

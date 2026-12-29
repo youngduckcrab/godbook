@@ -13,11 +13,15 @@ sources:
   - ref: de-laat-vallentin-breakthrough-in-sphere-packing
     loc: "2.4절 Theta Series and Modular Forms, p.7"
     checked: original
-    note: "차원 16 의 짝수 유니모듈러 격자가 등거리 동치를 빼고 두 개라고 표로 적는다. 두 격자가 무엇인지와 그 세타 급수는 말하지 않는다. 이 항목은 두 격자를 만들어 등거리 동치가 아님을 증명하고, 그 밖에 없다는 것은 다루지 않는다."
+    note: "차원 16 의 짝수 유니모듈러 격자가 등거리 동치를 빼고 두 개라고 표에 개수만 적는다. 이 항목은 두 격자를 만들어 등거리 동치가 아님을 증명하고, 그 밖에 없다는 것은 다루지 않는다."
   - ref: cohn-packing-coding-ground-states
     loc: "4절 Constructions, p.11–12"
     checked: original
     note: "𝔏(Dₙ) 의 모든 좌표가 ½ 인 구멍과, n = 8 에서 거기에 복사본을 끼워 넣는 것을 다룬다. 이 항목의 (1)은 8 의 배수인 모든 n 에서 같은 일을 한다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "6.4절 Lattices over ℤ, continued, Example 6.20 c), p.81; 8.5절 The global Tamagawa measure, Example 8.35, p.113–114"
+    checked: original
+    note: "(1)의 격자를 8 의 배수인 n 에서 만들고, n = 16 일 때 그것은 직교합으로 나뉘지 않고 E₈ 두 개의 직교합은 나뉘므로 둘이 등거리 동치가 아니라고 한다. 차원 16 의 짝수 유니모듈러 격자가 이 둘뿐이라는 것은 증명 없이 말한다. 이 항목의 (3)은 노름의 제곱이 2 인 원소들의 내적을 견주어 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

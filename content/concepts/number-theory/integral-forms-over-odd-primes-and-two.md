@@ -13,7 +13,11 @@ sources:
   - ref: de-laat-vallentin-breakthrough-in-sphere-packing
     loc: "2.4절 Theta Series and Modular Forms, p.6–7"
     checked: original
-    note: "짝수 유니모듈러 격자의 차원이 8 의 배수라는 사실을 세타 급수로 설명하는 곳이다. 이 사이트는 같은 사실을 이차형식의 하세 불변량으로 증명하고, 이 항목은 그 증명에 쓰는 행렬의 계산이다. 이 보조정리와 그 증명은 이 문헌에 나오지 않는다."
+    note: "짝수 유니모듈러 격자의 차원이 8 의 배수라는 사실을 세타 급수로 설명하는 곳이다. 이 사이트는 같은 사실을 이차형식의 하세 불변량으로 증명하고, 이 항목은 그 증명에 쓰는 행렬의 계산이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "5.2절 Orthogonal decomposition of lattices over valuation rings, Theorem 5.10, p.65–66, Corollary 5.11, p.66"
+    checked: original
+    note: "값매김환(valuation ring) 위의 격자가 계수 1 또는 2 인 모듈러 격자의 직교합으로 나뉘고, 2 가 가역원이면 직교기저가 있다는 정리이다. 홀수인 소수의 (1)과 소수 2 의 (2)가 이 두 경우와 견줄 수 있다. 이 항목은 유리수 안의 환 R_p 에서 행렬로 계산하고, 2 × 2 블록의 행렬식까지 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
