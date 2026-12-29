@@ -5,10 +5,9 @@ summary: 확률을 보존하는 변환을 되풀이할 때 시간 평균이 어�
 level: undergrad
 order: 81
 track: 해석
-requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, topology-intro, combinatorics-and-graphs, lebesgue-integration, series-and-power-series, topology-2, number-theory-3, dynamical-systems-intro, discrete-probability, linear-algebra-2, markov-chains]
+requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, topology-intro, combinatorics-and-graphs, lebesgue-integration, series-and-power-series, topology-2, number-theory-3, dynamical-systems-intro, discrete-probability, linear-algebra-2, markov-chains, complex-numbers, metric-spaces-and-completeness, polynomials-fields-and-galois, modules-over-euclidean-domains, linear-algebra-3, complex-linear-algebra, hilbert-spaces-intro, improper-integrals, information-theory-intro, convexity-and-linear-programming, mathematical-logic-intro]
 status: in-progress
 planned_units:
-  - 평균 에르고딕 정리와 에르고딕성
   - 버코프의 에르고딕 정리
   - 회전, b배 사상과 정규수
   - 시프트와 약한 섞임
