@@ -13,15 +13,19 @@ sources:
   - ref: teschl-ode-dynamical-systems
     loc: "7.3절 The Poincaré–Bendixson theorem, Lemma 7.15 와 Theorem 7.16 (pp.223–224), Theorem 7.16 의 증명과 뒤의 예 (pp.224–225), 'even infinitely many' 의 문단과 그 예 (p.225)"
     checked: original
-    note: "출처 Theorem 7.16 은 ω±(x) 가 공집합이 아니고 콤팩트이며 연결이고 평형점이 유한 개일 때, 평형점 하나이거나, 주기해의 궤도이거나, 유한 개의 평형점 x_j 와 ω±(y) ∈ {x_j} 인 닫히지 않은 궤도들로 이루어진다고 진술한다((2), (4)). 출처의 증명은 평형점과 평형점 아닌 점을 함께 품을 때 ω±(y) 가 평형점이 아닌 점을 품으면 y 의 궤도가 주기해의 궤도가 되어 모순임을 보인다. 이 부분은 평형점이 유한 개라는 가정을 쓰지 않으므로, 이 항목은 (1)로 따로 진술한다. 출처는 셋째 경우의 예로 불변인 두 곡선으로 둘러싸인 영역의 벡터장과, 에너지 E(x, y) = y²/2 + x²(x² − 1) 가 줄어드는 벡터장을 든다. 뒤의 것에서는 원점과 두 궤도로 된 8자 모양의 집합이 ω-극한집합이다. 출처 Lemma 7.15 는 ω±(x) 안에서 서로 다른 두 평형점을 정해진 방향으로 잇는 궤도가 많아야 하나라는 것이고, 이어서 같은 평형점을 잇는 궤도는 여럿, 'even infinitely many' 일 수도 있다고 적는다. 이 항목은 이 두 가지를 다루지 않는다."
+    note: "출처 Theorem 7.16 은 ω±(x) 가 공집합이 아니고 콤팩트이며 연결이고 평형점이 유한 개일 때, 평형점 하나이거나, 주기해의 궤도이거나, 유한 개의 평형점 x_j 와 ω±(y) ∈ {x_j} 인 닫히지 않은 궤도들로 이루어진다고 진술한다((2), (4)). 출처의 증명은 평형점과 평형점 아닌 점을 함께 품을 때 ω±(y) 가 평형점이 아닌 점을 품으면 y 의 궤도가 주기해의 궤도가 되어 모순임을 보인다. 이 부분은 평형점이 유한 개라는 가정을 쓰지 않으므로, 이 항목은 (1)로 따로 진술한다. 출처는 셋째 경우의 예로 불변인 두 곡선으로 둘러싸인 영역의 벡터장과, 에너지 E(x, y) = y²/2 + x²(x² − 1) 가 줄어드는 벡터장을 든다. 뒤의 것에서는 원점과 두 궤도로 된 8자 모양의 집합이 ω-극한집합이다. 예시 '평형점에 끝없이 들르며 도는 해'는 한 평형점에서 나와 같은 평형점으로 돌아가는 궤도가 ω-극한집합에 든다는 점에서 이 뒤의 예와 같은 종류이고, 방정식은 다르다. 출처 Lemma 7.15 는 ω±(x) 안에서 서로 다른 두 평형점을 정해진 방향으로 잇는 궤도가 많아야 하나라는 것이고, 이어서 같은 평형점을 잇는 궤도는 여럿, 'even infinitely many' 일 수도 있다고 적는다. 이 항목은 이 두 가지를 다루지 않는다."
   - ref: afp-poincare-bendixson
-    loc: "poincare_bendixson_general, Poincare_Bendixson.thy:2682–2694; fixed_point_in_ω_limit_set_imp_ω_limit_set_singleton_fixed_point, Poincare_Bendixson.thy:2595–2603"
+    loc: "poincare_bendixson_general, Poincare_Bendixson.thy:2682–2694; fixed_point_in_ω_limit_set_imp_ω_limit_set_singleton_fixed_point, Poincare_Bendixson.thy:2595–2602"
     checked: original
     note: "이 원본의 poincare_bendixson_general 은 해가 콤팩트 집합 K 에 갇히고 K 의 평형점이 유한 개일 때의 세 갈래이고, 셋째 갈래에서 평형점이 아닌 점이 있다는 것과 ω-극한집합과 α-극한집합이 각각 평형점 하나라는 것을 함께 적는다. 이 항목의 (2)와 같은 꼴이다. 원본은 세 갈래를 '또는'으로 잇고, 이 항목은 정확히 하나라고 진술한다. fixed_point_in_ω_limit_set_imp_ω_limit_set_singleton_fixed_point 는 셋째 갈래에 쓰는 보조정리이다."
   - ref: planetmath-dynamical-systems
     loc: "Poincaré–Bendixson theorem, 34C05-PoincareBendixsonTheorem.tex:41–51"
     checked: original
-    note: "출처는 평형점이 유한 개인 평면의 벡터장에서 콤팩트인 ω-극한집합의 세 갈래를 증명 없이 적고, 'The same result holds when replacing omega limit sets by alpha limit sets.' 라고 덧붙인다((4))."
+    note: "출처는 평면의 벡터장에서 공집합이 아니고 콤팩트이며 연결이고 평형점을 유한 개만 품는 ω-극한집합의 세 갈래를 증명 없이 적고, 'The same result holds when replacing omega limit sets by alpha limit sets.' 라고 덧붙인다((4))."
+  - ref: lebl-diffyqs
+    loc: "8.4절 Limit cycles, Theorem 8.4.1 뒤의 문단 (p.374). 쪽수는 version 6.12 의 PDF"
+    checked: original
+    note: "출처는 영역에 임계점이 있으면 해가 임계점들과 그것을 잇는 궤도로 된 고리로 다가가거나 한 임계점으로 다가갈 수 있다고 증명 없이 말한다. (2)의 (다)와 (가)가 그 두 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

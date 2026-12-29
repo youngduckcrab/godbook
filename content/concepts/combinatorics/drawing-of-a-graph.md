@@ -14,13 +14,17 @@ sources:
     checked: original
     note: "출처는 변이 서로 가로지르지 않게 평면에 그릴 수 있는 그래프를 planar 라 하고, 변을 무엇으로 그리는지는 정하지 않는다. 이 항목은 변을 단순 호로 정하고 두 호가 만날 수 있는 점을 조건 (다)로 적는다. Figure 5.10.2 는 K_4 를 두 가지로 그려, 변이 가로지르는 그림이 있어도 가로지르지 않는 그림이 있으면 planar 라는 것을 보인다. (6)의 (i)과 반례 '정사각형의 두 대각선'이 이 두 그림과 같은 내용이다."
   - ref: levin-discrete-mathematics
-    loc: "2.3 Planar Graphs, 소절 Section Preview, source/sec_gt-planar.ptx:36–78"
+    loc: "2.3 Planar Graphs, 소절 Section Preview, source/sec_gt-planar.ptx:38–41, 62–77; K_4 의 두 그림, :151–189"
     checked: original
-    note: "출처는 변이 가로지르지 않게 그릴 수 있는 그래프를 planar 라 한다. 'can' 이 정의에 들어 있어서 그렇게 보이지 않는 그래프도 planar 일 수 있다는 말을 덧붙인다. 이 항목이 '그림이 있다'로 정의하는 것과 같은 뜻이다."
+    note: "출처는 변이 가로지르지 않게 그릴 수 있는 그래프를 planar 라 한다. 정의에 'it is possible to' 라는 말이 들어 있어서 그렇게 보이지 않는 그래프도 planar 일 수 있다는 말을 덧붙인다. 이 항목이 '그림이 있다'로 정의하는 것과 같은 뜻이다. 반례 '정사각형의 두 대각선'은 출처가 face 를 세는 법을 설명하며 견주는 K_4 의 두 그림 가운데 두 대각선이 가운데에서 엇갈리는 그림과 같다."
   - ref: planetmath-plane-topology
     loc: "05C10-PlanarGraph.tex:43–58 (Description, K_4 의 그림), :62–76 (Definition)"
     checked: original
     note: "출처는 다양체 위의 그래프를 그래프의 위상공간에서 다양체로 가는, 상 위로의 위상동형사상으로 정의하고, 평면에 그런 사상이 있는 그래프를 planar graph 라 한다. 이 항목은 그래프의 위상공간을 만들지 않고 자리와 단순 호로 정의한다. K_4 의 그림은 (6)의 (i)과 같은 모양이다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Planar Graphs, source/s_graphs_planar.ptx:22, 32–38"
+    checked: original
+    note: "출처는 graph 의 drawing 을 꼭짓점에 평면의 점을, 변에 그 두 점을 끝으로 하는 단순한 꺾은선 호(simple polygonal arc)를 대응시키는 것으로 정하고, 두 변의 호가 두 변에 함께 붙은 꼭짓점의 점에서만 만나는 것을 planar drawing, 그런 그림이 있는 그래프를 planar 라 한다. 조건 (다)가 이것과 같은 말이다. 이 항목은 호를 꺾은선으로 한정하지 않고, 변의 호가 다른 꼭짓점의 자리를 지나지 않는다는 조건 (나)를 따로 적는다. 출처도 (6)의 (i)의 K_4 를 엇갈리지 않게 그려 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

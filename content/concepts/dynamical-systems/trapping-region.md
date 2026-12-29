@@ -11,13 +11,21 @@ summary: "평면의 콤팩트 집합이 앞쪽 불변이고 평형점을 품지 
 requires: [set, subset, set-operations, function, real-number-arithmetic, real-order-axioms, order-properties-of-reals, absolute-value, interval, upper-bound-and-supremum, infimum-exists, derivative, derivative-and-monotonicity, real-function-space, standard-inner-product, norm-in-inner-product-space, open-set-in-metric-space, compact-space, compact-metric-closed-and-bounded, heine-borel-in-rn, continuity-of-maps-into-rn, curves-and-mean-value-inequality, continuously-differentiable-map, continuously-differentiable-rules, continuously-differentiable-maps-are-locally-lipschitz, vector-fields-and-forms, plane-and-complex-plane, equilibrium-and-stability, derivative-along-solutions, flow-of-an-autonomous-system, flow-examples, orbit-of-an-autonomous-system, invariant-set-of-an-autonomous-system, omega-limit-set, limit-set-in-a-compact-set, limit-cycle-example, poincare-bendixson-theorem]
 sources:
   - ref: afp-poincare-bendixson
-    loc: "poincare_bendixson_applied, Poincare_Bendixson.thy:2757–2761; limit_cycle, Poincare_Bendixson.thy:2781–2784; poincare_bendixson_limit_cycle, Poincare_Bendixson.thy:2786–2792; trapC, Examples.thy:52"
+    loc: "poincare_bendixson_applied, Poincare_Bendixson.thy:2757–2761; limit_cycle, Poincare_Bendixson.thy:2781–2784; poincare_bendixson_limit_cycle, Poincare_Bendixson.thy:2786–2791; cx, cy, trapC, Examples.thy:14–15, 52"
     checked: original
     note: "이 원본의 poincare_bendixson_applied 는 정의역에 포함되는 공집합이 아닌 콤팩트 집합 K 가 앞쪽 불변이고 평형점을 품지 않으면 K 에 포함되는 주기 궤도가 있다는 것이다((1)). limit_cycle 은 자기 위에 있지 않은 점의 ω-극한집합이나 α-극한집합이 되는 주기 궤도이고, poincare_bendixson_limit_cycle 은 K 의 점 가운데 시각을 거꾸로 돌리면 K 를 벗어나는 것이 있을 때 그런 궤도가 K 에 있다는 것이다. 이 항목은 두 준위의 점에서 출발한 해로 같은 결론을 얻는다((2)의 (ii)). 원본의 Examples.thy 는 첫 예로 x′ = −y + x(1 − x² − y²), y′ = x + y(1 − x² − y²) 와 반지름 1/2, 2 인 두 원 사이의 고리 trapC 를 쓴다. 고리로 주기해를 찾는 방법이 (3)과 같고, 이 항목의 예시는 다른 방정식이다."
   - ref: teschl-ode-dynamical-systems
     loc: "7.3절 The Poincaré–Bendixson theorem, Lemma 7.13 (p.222), limit cycle 의 설명과 ṙ = rf(r), θ̇ = 1 의 예 (p.226)"
     checked: original
     note: "(1)은 출처 Lemma 7.13 을 앞쪽 불변인 콤팩트 집합의 점에 쓴 것이다. 출처 p.226 은 다른 궤도를 끌어당기는 주기 궤도를 limit cycle 이라 부른다. 이 항목은 이름을 붙이지 않고 '다른 해의 ω-극한집합이 되는 주기해의 궤도'라고 말한다."
+  - ref: lebl-diffyqs
+    loc: "8.4절 Limit cycles, Theorem 8.4.1 뒤의 문단 (p.374), x′ = y + (x² + y² − 1)x, y′ = −x + (x² + y² − 1)y 의 예와 그 뒤 (p.375). 쪽수는 version 6.12 의 PDF"
+    checked: original
+    note: "출처는 푸앵카레–벤딕손 정리를 쓸 때 보통 영역에서 임계점마다 그 둘레의 작은 원판을 떼어 낸다고 적는다. (3)의 고리가 그렇게 얻은 영역이다. 첫째 확인 질문의 방정식은 출처 p.375 의 예에서 도는 방향을 바꾼 것이고, 출처는 단위원이 닫힌 궤도이며 다른 궤도가 모두 거기에서 멀어진다고 적는다. 둘째 확인 질문의 f(x) = Jx 도 도는 방향을 바꾸면 출처가 이어서 드는 선형계 x′ = y, y′ = −x 이고, 출처는 원이 모두 닫힌 궤도이지만 어느 것도 limit cycle 이 아니라고 적는다."
+  - ref: planetmath-dynamical-systems
+    loc: "limit cycle, 34A12-LimitCycle.tex:61–63"
+    checked: original
+    note: "출처는 주기해 Γ 가 Γ 위에 있지 않은 점에서 출발한 해의 α-극한집합이나 ω-극한집합이면 Γ 를 limit cycle 이라 한다. (2)의 (ii)의 마지막 문장이 말하는 궤도가 ω-극한집합 쪽의 뜻에서 이것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

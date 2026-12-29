@@ -11,13 +11,17 @@ requires: [set, function, finite-set, real-number-arithmetic, order-properties-o
 proof: full
 sources:
   - ref: cufi-verdera-green-formula
-    loc: "1절 Introduction, Theorem (p.1), Corollary 와 그 앞뒤 문단 (p.2)"
+    loc: "1절 Introduction, Theorem (p.1), Corollary 와 그 앞뒤 문단 (p.2), Theorem (pointwise version) (pp.2–3)"
     checked: original
-    note: "출처의 정리는 길이가 유한한 닫힌 곡선 γ 하나와, 감는 수가 0 이 아닌 점의 집합 D 와 γ 를 합한 집합 위의 연속함수 f 에 대하여, f 의 ∂̄-도함수가 초함수의 뜻으로 L²(D) 에 들면 ∫_γ f dz 가 ∂̄f 와 감는 수의 곱의 적분의 2i 배와 같다고 진술한다. 이 항목은 닫힌 곡선열의 유한 열과 연속미분가능한 P, Q 를 쓰고, 감는 수가 유계라고 가정해 리만 적분으로 진술한다. 증명은 출처와 다르다: 출처는 곡선을 그대로 두고 f 를 근사하는데('keeps the curve fixed'), 이 항목은 곡선을 좌표축에 나란한 꺾은선으로 근사한다. 출처(p.2)는 J. H. Michael 이 정사각형들의 경계로 만든 사슬로 γ 를 근사하는 정리를 써서 Corollary(정칙함수의 경우)를 보였다고 적는다. 증명의 여섯째 단계에서 감는 수의 제곱의 합을 어림하는 것은 출처가 감는 수가 L²(ℂ) 에 든다고 적는 사실에 해당하는 유한한 꼴이다. 감는 수가 유계라는 가정에 대해 출처는 'With the extra hypothesis that Ind(γ, z) is bounded on C \\ γ the Corollary was proven by Nöbeling in 1949' 라고 적는다."
+    note: "출처의 정리는 길이가 유한한 닫힌 곡선 γ 하나와, 감는 수가 0 이 아닌 점의 집합 D 와 γ 를 합한 집합 위의 연속함수 f 에 대하여, f 의 ∂̄-도함수가 초함수의 뜻으로 L²(D) 에 들면 ∫_γ f dz 가 ∂̄f 와 감는 수의 곱의 적분의 2i 배와 같다고 진술한다. 이 항목은 닫힌 곡선열의 유한 열과 연속미분가능한 P, Q 를 쓰고, 감는 수가 유계라고 가정해 리만 적분으로 진술한다. 증명은 출처와 다르다: 출처는 곡선을 그대로 두고 f 를 근사하는데('keeps the curve fixed'), 이 항목은 곡선을 좌표축에 나란한 꺾은선으로 근사한다. 출처(p.2)는 J. H. Michael 이 정사각형들의 경계로 만든 사슬로 γ 를 근사하는 정리를 써서 Corollary(정칙함수의 경우)를 보였다고 적는다. 증명의 여섯째 단계에서 감는 수의 제곱의 합을 어림하는 것은 출처가 감는 수가 L²(ℂ) 에 든다고 적는 사실에 해당하는 유한한 꼴이다. 감는 수가 유계라는 가정에 대해 출처는 'With the extra hypothesis that Ind(γ, z) is bounded on C \\ γ the Corollary was proven by Nöbeling in 1949' 라고 적는다. 반례 '한 점에 모이는 원들을 점점 더 여러 번 도는 곡선'은 감는 수가 유계가 아닌 예이고, 출처 p.2 는 p > 2 이면 감는 수가 Lᵖ(ℂ) 에 들지 않을 수 있다고 예 없이 적는다. 출처의 pointwise version 은 초함수 대신 점마다의 편도함수로 진술한 꼴이다."
   - ref: lebl-guide-complex-analysis
-    loc: "4.6절 Green's theorem and the Cauchy–Pompeiu formula, Theorem 4.6.1 (p.114)"
+    loc: "4.6절 Cauchy via Green's, 4.6.1소절 Green's theorem in the complex plane, Theorem 4.6.1 (p.114)"
     checked: original
     note: "출처는 모든 점에서 감는 수가 0 이거나 1 인 cycle Γ 에 대하여 그린 정리를 진술하고, 증명은 하지 않는다('Let us state a version of Green\\'s theorem without proof'). 출처의 식의 오른쪽은 감는 수가 1 인 점의 집합 위의 적분이다. 이 항목의 (2)는 감는 수가 다른 값을 가져도 되는 꼴이다."
+  - ref: lebl-basic-analysis-2
+    loc: "9.3절 Path independence, Example 9.3.7 (p.88); 10.6절 Green's theorem, Example 10.6.5 와 Figure 10.16 (pp.131–132)"
+    checked: original
+    note: "반례 '정의역의 구멍을 한 번 도는 정사각형 둘레'의 벡터장은 출처의 vortex vector field 이다. 출처는 Example 9.3.7 에서 이 벡터장에 퍼텐셜이 없음을 단위원을 따른 적분 2π 로 보이고, Example 10.6.5 에서 원점을 안에 둔 직사각형을 따른 적분도 2π 임을 보인다. Example 10.6.5 는 직사각형과, 거꾸로 도는 작은 원 사이의 영역에서 그린 정리를 쓴다. 예시 '반대로 도는 두 정사각형 사이'가 안쪽 원을 정사각형으로 바꾼 같은 종류의 영역이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

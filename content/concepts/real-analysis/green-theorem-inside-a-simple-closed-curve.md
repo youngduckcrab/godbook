@@ -11,9 +11,9 @@ requires: [euclidean-metric-on-rn, simple-closed-curve, jordan-curve-theorem, ch
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "10.6절 Green's theorem, Definition 10.6.1 (p.128), Proposition 10.6.3 과 Theorem 10.6.4 (p.129); 10.6.1소절 Exercises, Exercise 10.6.5 (p.133)"
+    loc: "10.6절 Green's theorem, Definition 10.6.1 (p.128), Proposition 10.6.3 과 Theorem 10.6.4 (p.129), Example 10.6.5 와 Figure 10.16 (pp.131–132); 10.6.1소절 Exercises, Exercise 10.6.4, Exercise 10.6.5 (p.133)"
     checked: original
-    note: "(2)와 (6)은 Theorem 10.6.4 의 경우이다. 출처는 경계가 서로소인 유한 개의 단순 닫힌 조각마다 매끄러운 경로인 유계 연결 열린집합에서 정리를 진술하고, 증명은 type III 인 영역에서만 한다고 적는다('we will only prove it for a special kind of domain'). 이 항목은 경계가 단순 닫힌 곡선 하나일 때와 둘일 때를 감는 수로 쓴 그린 정리에서 얻는다. (1)의 조르당 가측은 Proposition 10.6.3 에 해당한다. 출처는 곡선이 매끄러운 사상에 의한 영집합의 상이라는 것으로 보인다. (5)에서 n = 3 인 경우는 Exercise 10.6.5(그린 정리로 삼각형의 넓이를 꼭짓점의 좌표로 나타내는 문제)이다."
+    note: "(2)와 (6)은 Theorem 10.6.4 의 경우이다. 출처는 경계가 서로소인 유한 개의 단순 닫힌 조각마다 매끄러운 경로인 유계 연결 열린집합에서 정리를 진술하고, 증명은 type III 인 영역에서만 한다고 적는다('we will only prove it for a special kind of domain'). 이 항목은 경계가 단순 닫힌 곡선 하나일 때와 둘일 때를 감는 수로 쓴 그린 정리에서 얻는다. (1)의 조르당 가측은 Proposition 10.6.3 에 해당한다. 출처는 곡선이 매끄러운 사상에 의한 영집합의 상이라는 것으로 보인다. (5)에서 n = 3 인 경우는 Exercise 10.6.5(그린 정리로 삼각형의 넓이를 꼭짓점의 좌표로 나타내는 문제)이다. (3)의 두 선적분 x dy 와 −(y/2) dx + (x/2) dy 를 원판의 경계에서 계산하는 것이 Exercise 10.6.4 이다. 예시 '구멍에서 정해지지 않은 벡터장'은 출처 Example 10.6.5 와 같은 벡터장이고 방법도 같다. 출처는 원점을 안에 둔 직사각형에서, 이 항목은 원점을 안쪽에 둔 단순 닫힌 곡선에서 작은 원과 견주어 2π 를 얻는다."
   - ref: lebl-guide-complex-analysis
     loc: "4.7절 Domains with piecewise-C¹ boundary, Proposition 4.7.4 (p.120), Theorem 4.7.5 (p.121)"
     checked: original

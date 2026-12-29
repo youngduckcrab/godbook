@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 연결 그래프를 변이 가로지르지 않게 그렸을 때 r = m − n + 2 임을 변의 개수에 대한 귀납으로 증명한다. 나무이면 영역이 하나라는 것과 사이클 위의 변을 지우면 영역이 하나 준다는 것은 따로 증명하지 않는다. 이 항목의 귀납은 변이 없는 그래프에서 시작하고, 변 하나마다 영역의 개수가 어떻게 바뀌는지는 그림의 영역 항목의 (3)에서 가져온다."
   - ref: levin-discrete-mathematics
-    loc: "2.3 Planar Graphs, 소절 Euler's Formula for Planar Graphs, source/sec_gt-planar.ptx:371–474; Additional Exercises, source/exercises/gt-planar.ptx:151–174, 184–195"
+    loc: "2.3 Planar Graphs, 소절 Euler's Formula for Planar Graphs, source/sec_gt-planar.ptx:371–474; 소절 Section Preview, :146–148; Practice Problems, source/practice/gt-planar.ptx:117–133; Additional Exercises, source/exercises/gt-planar.ptx:151–174, 184–195"
     checked: original
-    note: "출처는 v − e + f = 2 를 연결 그래프에서 진술하고, 그래프를 한 변씩 만들어 가는 설명을 준 뒤 그 설명에 빈틈이 있다고 적는다. 연습문제의 풀이는 사이클 위의 변을 지우는 최소 반례 논법이다. 다른 연습문제는 연결 성분이 k개일 때 v − e + f 의 값을 묻는다. 이 항목의 (1)이 그 답이다. 예시 '정육면체의 겨냥도를 눌러 편 그림'처럼 작은 정사각형을 큰 정사각형 안에 넣고 꼭짓점끼리 이은 정육면체의 그림과 8 − 12 + 6 = 2 는 출처의 :726–748 에도 있다. 확인 질문 '꼭짓점이 7개, 변이 9개인 그래프를 영역이 3개가 되게 그릴 수 있는가?'는 꼭짓점 7개, 변 10개인 연결 그래프로 face 4개를 만들 수 있는지를 묻는 연습문제(source/exercises/gt-planar.ptx:48–59), 꼭짓점 10개, 변 14개인 그래프의 face 수를 묻는 Reading Question(source/sec_gt-planar.ptx:953–958)과 같은 종류이다. 예시 '몇 가지 그림의 영역 세기'의 K_4 의 영역이 4개라는 것은 출처의 :150–190 에도 있다."
+    note: "출처는 v − e + f = 2 를 연결 그래프에서 진술하고, 그래프를 한 변씩 만들어 가는 설명을 준 뒤 그 설명에 빈틈이 있다고 적는다. 연습문제의 풀이는 사이클 위의 변을 지우는 최소 반례 논법이다. 다른 연습문제는 연결 성분이 k개일 때 v − e + f 의 값을 묻는다. 이 항목의 (1)이 그 답이다. Practice Problems 에도 연결 성분의 수를 정해 주고 v − e + f 를 묻는 문제가 있다. (3)은 출처가 Section Preview 에서 변이 가로지르지 않는 한 어떻게 그려도 face 의 수가 같다고 증명 없이 적는 것이다. 예시 '정육면체의 겨냥도를 눌러 편 그림'처럼 작은 정사각형을 큰 정사각형 안에 넣고 꼭짓점끼리 이은 정육면체의 그림과 8 − 12 + 6 = 2 는 출처의 :726–745 에도 있다. 확인 질문 '꼭짓점이 7개, 변이 9개인 그래프를 영역이 3개가 되게 그릴 수 있는가?'는 꼭짓점 7개, 변 10개인 연결 그래프로 face 4개를 만들 수 있는지를 묻는 연습문제(source/exercises/gt-planar.ptx:48–59), 꼭짓점 10개, 변 14개인 그래프의 face 수를 묻는 Reading Question(source/sec_gt-planar.ptx:953–958)과 같은 종류이다. 예시 '몇 가지 그림의 영역 세기'의 K_4 의 영역이 4개라는 것은 출처의 :151–189 에도 있다."
   - ref: planetmath-plane-topology
     loc: "05C10-PlanarGraph.tex:47 (Description)"
     checked: original
     note: "출처는 변이 m개, 꼭짓점이 n개, 연결 성분이 k개일 때 face 의 수가 m − n + k + 1 이라고 증명 없이 적는다. (1)과 같은 식이다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Planar Graphs, Euler's Formula 와 그 증명, source/s_graphs_planar.ptx:52–88; K_4 의 그림, :32–43"
+    checked: original
+    note: "출처는 꼭짓점이 n개, 변이 m개인 연결 그래프를 평면에 그린 모든 그림에서 face 의 수 f 가 n − m + f = 2 를 만족한다고 진술한다((2), 연결 그래프에서의 (3)). 증명은 변의 개수에 대한 귀납이고, 변 하나를 지운 그래프가 연결일 때와 아닐 때로 나눈다. (4)의 두 경우와 같은 나눔이다. 이 항목은 연결이 아닌 그래프까지 (1)로 한꺼번에 세므로 연결 성분 둘에 귀납 가정을 따로 쓰지 않는다. 예시 '몇 가지 그림의 영역 세기'의 K_4 의 영역이 4개라는 것과 4 − 6 + 4 = 2 는 출처에도 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

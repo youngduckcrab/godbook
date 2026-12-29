@@ -14,6 +14,10 @@ sources:
     loc: "05C10-PlanarGraph.tex:60 (Description)"
     checked: original
     note: "출처는 planar graph 에 모든 변을 선분으로 그린 그림이 있다고 진술하고 Wagner, Fáry, Stein 이 저마다 찾았다고 적는다. 증명은 주지 않는다. 이 항목의 (4)는 선분 하나가 아니라 꺾은선을 허락하는 더 약한 진술이고, 대신 꼭짓점의 자리를 그대로 둔다. (1)–(5)의 증명은 이 사이트가 썼다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Planar Graphs, source/s_graphs_planar.ptx:22–25"
+    checked: original
+    note: "출처는 그래프의 drawing 을 처음부터 변마다 단순한 꺾은선 호(simple polygonal arc)를 쓰는 것으로 정한다. 이 항목의 꺾은선 그림이 이것이다. 출처는 임의의 곡선 대신 꺾은선 호를 골라도 제약이 되지 않는다고 하고, 아주 짧은 선분들로 어떤 곡선이든 어림할 수 있다는 것을 까닭으로 든다. (4)가 그 사실에 해당한다. 확인 질문 '(4)의 증명에서 원판을 쓰지 않고 변의 호마다 가까운 꺾은선으로 바꾸기만 하면 되는가?'가 호마다 따로 어림하는 것과 (4)의 증명이 다른 점을 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

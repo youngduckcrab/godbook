@@ -11,17 +11,21 @@ summary: "평면의 벡터장 f에 함수 B를 곱한 Bf의 발산 ∂₁(Bf)₁
 requires: [set, subset, set-operations, function, real-number-arithmetic, order-properties-of-reals, interval, real-function-space, standard-inner-product, norm-in-inner-product-space, open-set-in-metric-space, connected-space, continuously-differentiable-map, continuously-differentiable-rules, continuously-differentiable-maps-are-locally-lipschitz, partial-derivative, exponential-function, square-root-exists, complex-plane-as-metric-space, zero-derivative-on-a-region, simply-connected-space, fundamental-group-of-convex-sets, plane-and-complex-plane, periodic-curve, chain-of-curves, vector-field-and-line-integral, properties-of-line-integrals, simple-closed-curve, jordan-curve-theorem, inside-of-a-simple-closed-curve, nested-simple-closed-curves, green-theorem-inside-a-simple-closed-curve, equilibrium-and-stability, flow-of-an-autonomous-system, flow-examples, orbit-of-an-autonomous-system, poincare-bendixson-theorem]
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "7.3절 The Poincaré–Bendixson theorem, Problem 7.11 (Bendixson's criterion), Problem 7.12 (Dulac's criterion) (p.227)"
+    loc: "7.3절 The Poincaré–Bendixson theorem, Problem 7.11 (Bendixson's criterion), Problem 7.12 (Dulac's criterion) (p.227), ṙ = rf(r), θ̇ = 1 의 예 (p.226); 6.7절 Newton's equation in one dimension, Problem 6.27 (p.207)"
     checked: original
-    note: "Problem 7.11 은 단일연결 영역 U 에서 div f 가 'does not change sign and does not vanish identically' 이면 U 에 온전히 포함되는 주기 궤도가 없음을 보이라는 문제이고, 선적분과 평면의 가우스 정리를 쓰라는 힌트가 있다. Problem 7.12 는 div(αf) 로 바꾼 것이다. (3)이 이 두 문제의 진술에 해당하고, 가정은 다르다. 출처는 U 전체에서 항등적으로 0 이 아니라는 것을 가정하고, 이 항목은 공집합이 아닌 모든 열린 부분집합에서 항등적으로 0 이 아니라는 것을 가정한다. 반례 '한 원판에서만 발산이 0인 벡터장'은 출처의 가정을 U = ℝ² 에서 만족하면서 주기해를 갖는다. Problem 7.11 은 이어서 p(x) > 0 일 때 ẍ + p(x)ẋ + q(x) = 0 에 주기해가 없음을 보이라고 한다. 첫째 확인 질문의 방정식은 이 꼴에서 p(x) = x² 으로 두어 p 가 한 점에서 0 이 되는 경우이다."
+    note: "Problem 7.11 은 단일연결 영역 U 에서 div f 가 'does not change sign and does not vanish identically' 이면 U 에 온전히 포함되는 주기 궤도가 없음을 보이라는 문제이고, 선적분과 평면의 가우스 정리를 쓰라는 힌트가 있다. Problem 7.12 는 div(αf) 로 바꾼 것이다. (3)이 이 두 문제의 진술에 해당하고, 가정은 다르다. 출처는 U 전체에서 항등적으로 0 이 아니라는 것을 가정하고, 이 항목은 공집합이 아닌 모든 열린 부분집합에서 항등적으로 0 이 아니라는 것을 가정한다. 반례 '한 원판에서만 발산이 0인 벡터장'은 출처의 가정을 U = ℝ² 에서 만족하면서 주기해를 갖는다. Problem 7.11 은 이어서 p(x) > 0 일 때 ẍ + p(x)ẋ + q(x) = 0 에 주기해가 없음을 보이라고 한다. 첫째 확인 질문의 방정식은 이 꼴에서 p(x) = x² 으로 두어 p 가 한 점에서 0 이 되는 경우이다. Problem 6.27 의 (i)은 마찰이 자리에 따라 다른 ẍ = −η(x)ẋ − U′(x), η(x) > 0 에 주기해가 없음을 에너지로 보이라는 문제이다. 예시 '원점을 뺀 평면의 하나뿐인 주기해의 궤도'와 반례 '한 원판에서만 발산이 0인 벡터장'의 벡터장은 출처 p.226 의 꼴 ẋ = −y + f(r)x, ẏ = x + f(r)y 이다."
   - ref: planetmath-dynamical-systems
     loc: "Bendixson's negative criterion, 34C25-BendixsonsNegativeCriterion.tex:40–44; proof of Bendixson's negative criterion, 34C25-ProofOfBendixsonsNegativeCriterion.tex:41–49; Dulac's criteria, 34C25-DulacsCriteria.tex:40–44; van der Pol equation, 34C25-VanDerPolEquation.tex:72–81"
     checked: original
     note: "출처는 단일연결 영역 E 에서 발산이 'always of the same sign but not identically zero' 이면 주기해가 없다고 적고, 증명에서 안쪽 위의 적분이 0 이 아니라는 것을 이 가정에서 얻는다. 이 항목의 가정은 그보다 강하다. (1)의 증명은 출처의 증명과 같은 계산이다. Dulac's criteria 는 함수 p(x, y) 를 곱한 꼴을 적고, 고리 모양 영역에서는 주기해가 많아야 하나라고 덧붙인다. (4)는 점 하나를 뺀 영역에서의 이 결론이다. 예시 '좁은 띠 안의 판데르폴 방정식'의 방정식은 출처의 van der Pol 방정식 d²x/dt² − μ(1 − x²)dx/dt + x = 0 을 1계로 옮긴 것이다."
   - ref: gasull-giacomini-bendixson-dulac
-    loc: "1절 Introduction (pp.2–3), Theorem 1.2 (p.3), 2.1절 Theorem 2.1 (p.4)"
+    loc: "1절 Introduction (pp.2–3), Theorem 1.2 (p.3), 2.1절 Proof of Theorem 1.2, Theorem 2.1 (p.4)"
     checked: original
     note: "출처 Theorem 2.1 은 ℝ² − U 의 유계인 성분이 ℓ 개인 열린집합 U 와 0 이상의 값을 갖는 연속미분가능한 B 에 대하여, div(BX) 가 부호를 바꾸지 않고 측도가 0 인 집합에서만 0 이면 극한 순환이 U 에 많아야 ℓ 개라는 것이다. (4)는 유계인 성분이 점 하나인 경우의 주기해의 궤도에 관한 진술이다. 이 항목은 B 의 부호를 가정하지 않고, 측도가 0 이라는 가정 대신 열린집합에 관한 가정을 쓴다. 출처 Theorem 2.1 에는 극한 순환이 쌍곡적이라는 것과 그 안정성에 관한 결론도 있고, 이 항목은 그것을 다루지 않는다. 출처 p.2 는 Bendixson 이 1901년에 이 정리를 처음 적었고 Dulac 이 1937년에 곱하는 함수를 넣어 넓혔다고 적는다."
+  - ref: lebl-diffyqs
+    loc: "8.4절 Limit cycles, Theorem 8.4.2 와 각주, 그 뒤 (p.376), Example 8.4.5 와 Exercise 8.4.103 (p.377). 쪽수는 version 6.12 의 PDF"
+    checked: original
+    note: "출처 Theorem 8.4.2 는 단일연결 영역에서 발산이 고립된 점이나 곡선 같은 작은 집합을 빼고 늘 양수이거나 늘 음수이면 닫힌 궤도가 없다고 증명 없이 진술하고, 각주에 함수를 곱한 꼴을 적는다((3)). 발산이 점 몇 개나 곡선에서 0 이어도 되지만 더 큰 집합에서는 안 된다는 설명은 조건 (나)와 같은 뜻이다. 예시 '좁은 띠 안의 판데르폴 방정식'은 Exercise 8.4.103(판데르폴 방정식의 극한 순환이 −1 < x < 1 인 곳에 모두 들 수 없음을 보이는 문제)과 같은 내용이다. Example 8.4.5 는 구멍이 있는 영역에서 발산이 늘 양수인데 닫힌 궤도가 있는 예이고, 예시 '원점을 뺀 평면의 하나뿐인 주기해의 궤도'가 다른 방정식으로 같은 것을 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

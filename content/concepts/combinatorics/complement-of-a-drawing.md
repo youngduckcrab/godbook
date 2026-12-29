@@ -11,9 +11,9 @@ requires: [graph, drawing-of-a-graph, components-of-a-graph, subgraph, separatio
 proof: full
 sources:
   - ref: levin-discrete-mathematics
-    loc: "2.3 Planar Graphs, source/sec_gt-planar.ptx:136–153; 소절 Euler's Formula for Planar Graphs, :452–461"
+    loc: "2.3 Planar Graphs, source/sec_gt-planar.ptx:136–149; Preview Activity, :195–230; 소절 Euler's Formula for Planar Graphs, :413–461"
     checked: original
-    note: "출처는 변이 가로지르지 않게 그린 그림이 평면을 나눈 조각을 face 라 하고, 바깥 조각도 센다. 오일러 공식의 설명에서 새 꼭짓점과 함께 변을 붙이면 face 의 수가 그대로이고 있던 두 꼭짓점을 이으면 하나 는다고 증명 없이 말한다. 이 항목의 (3)이 그 둘을 증명한다. 출처의 그래프는 연결 그래프이고, 이 항목의 (3)의 (ii)는 두 연결 성분을 잇는 변까지 다룬다. 예시 '정사각형에 대각선 긋기'와 '안쪽에 매단 변'은 출처가 네 꼭짓점의 그래프에 변을 하나 더해 보이는 두 그림(:422–448)과 같은 종류이다."
+    note: "출처는 변이 가로지르지 않게 그린 그림이 평면을 나눈 조각을 face 라 하고, 바깥 조각도 센다. 오일러 공식의 설명에서 새 꼭짓점과 함께 변을 붙이면 face 의 수가 그대로이고 있던 두 꼭짓점을 이으면 하나 는다고 증명 없이 말한다. 이 항목의 (3)이 그 둘을 증명한다. 출처의 그래프는 연결 그래프이고, 이 항목의 (3)의 (ii)는 두 연결 성분을 잇는 변까지 다룬다. 예시 '정사각형에 대각선 긋기'와 '안쪽에 매단 변'은 출처가 네 꼭짓점의 그래프에 변을 하나 더해 보이는 두 그림(:424–450)과 같은 종류이다. Preview Activity 도 연결 그래프에 변 하나를, 이어서 새 꼭짓점으로 가는 변 하나를 더하며 face 의 수를 묻는다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.10 Coloring Planar Graphs, Theorem 5.10.2 와 그 증명 (pp.126–127)"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "05C10-PlanarGraph.tex:43–47 (Description)"
     checked: original
     note: "출처는 그림이 나눈 조각을 face 또는 country 라 하고, 평면에 그렸을 때 그림 바깥을 모두 차지하는 것 하나를 outer country 라 한다. 이 항목의 (2)의 유계가 아닌 영역이 그것이다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Planar Graphs, source/s_graphs_planar.ptx:22–25, Euler's Formula 의 증명 :64–87"
+    checked: original
+    note: "출처는 그림이 나눈 조각을 face 라 하고 유계가 아닌 것도 센다. 오일러 공식의 증명에서 변 e 를 지운 그래프가 연결이면 두 face 가 하나로 합쳐지고, 연결이 아니면 두 부분의 face 의 수의 합에서 1 을 뺀 것이 원래의 face 의 수라고 따로 증명하지 않고 쓴다. 이 항목의 (3)의 (i)과 (ii)가 이 두 경우이다. 출처는 뒤의 경우에 e 가 유계가 아닌 face 의 경계에 든다고 적는다. 예시 '안쪽에 매단 변'에서 더한 변은 지우면 그래프가 연결이 아니게 되지만 유계인 영역 안에 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

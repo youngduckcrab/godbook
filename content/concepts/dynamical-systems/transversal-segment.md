@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처 7.3절은 도함수가 0 이 아닌 매끄러운 사상으로 매개된 arc Σ 를 쓰고, 평형점이 아닌 점마다 그 점을 품고 f 에 transversal 인, 곧 접벡터와 f 로 만든 행렬식이 0 이 아닌 arc 를 찾을 수 있다고 적는다((2)의 (i)). 이 항목은 선분만 쓰고, 화살표가 가로지르는 쪽을 단위벡터 ν 로 정해 정의에 넣는다. 출처 6.4절은 ℝⁿ 의 여차원 1 인 부분다양체에 대하여 transversal 을 정의하고, Lemma 6.9 에서 Φ(T, x) ∈ Σ 이면 x 의 근방에서 Φ(τ(y), y) ∈ Σ 이고 τ(x) = T 인 C^k 함수 τ 가 있음을 음함수 정리로 보인다. 진술 (3)은 T = 0 이고 Σ 가 선분인 경우이며, 이 항목은 τ 의 연속만 말하고 단조와 사잇값 정리로 증명한다. 대신 시각의 범위 안에서 지나는 시각이 하나뿐이라는 것을 진술에 넣는다. 출처 p.221 은 지나는 점이 무한히 많으면 그 시각이 해의 존재 구간의 끝으로 가야 한다는 것을 극한점 가까이에서 흐름을 곧게 펴서 보인다. 진술 (4)의 (ii)가 이 사실에 해당한다. 출처 p.222 는 y ∈ Σ ∩ ω₊(x) 이면 Σ 와 x 의 궤도의 공통점으로 y 에 다가갈 수 있음을 Lemma 6.9 로 보인다. 진술 (5)가 이것이고, 이 항목은 y 가 선분의 끝점이 아니라는 조건을 적는다."
   - ref: afp-poincare-bendixson
-    loc: "transversal_segment, Poincare_Bendixson.thy:550–552; transversal_segment_exists, Poincare_Bendixson.thy:634–637; flow_transversal_segment_finite_intersections, Poincare_Bendixson.thy:699–702; cross_time_continuous, Poincare_Bendixson.thy:2008; ω_limit_crossings, Poincare_Bendixson.thy:2096"
+    loc: "transversal_segment, Poincare_Bendixson.thy:550–552; transversal_segment_exists, Poincare_Bendixson.thy:634–637; flow_transversal_segment_finite_intersections, Poincare_Bendixson.thy:699–702; cross_time_continuous, Poincare_Bendixson.thy:2008–2016; ω_limit_crossings, Poincare_Bendixson.thy:2096–2104; cx, cy, Examples.thy:14–15"
     checked: original
-    note: "이 원본의 transversal_segment a b 는 서로 다른 두 점을 잇고 정의역에 포함되는 닫힌 선분으로, 모든 점에서 f 와 선분에 수직인 벡터의 내적이 0 이 아닌 것이다. 이 항목은 그 내적이 양수가 되는 쪽의 단위벡터 ν 를 함께 적는다. transversal_segment_exists 는 평형점이 아닌 점마다 그 점을 양 끝이 아닌 자리에 둔 횡단 선분이 있다는 것이고((2)의 (i)), flow_transversal_segment_finite_intersections 는 존재 구간에 포함되는 닫힌 시간 구간에서 지나는 시각이 유한 개라는 것이다((4)의 (ii)). cross_time_continuous 와 ω_limit_crossings 는 (3)과 (5)에 해당한다."
+    note: "이 원본의 transversal_segment a b 는 서로 다른 두 점을 잇고 정의역에 포함되는 닫힌 선분으로, 모든 점에서 f 와 선분에 수직인 벡터의 내적이 0 이 아닌 것이다. 이 항목은 그 내적이 양수가 되는 쪽의 단위벡터 ν 를 함께 적는다. transversal_segment_exists 는 평형점이 아닌 점마다 그 점을 양 끝이 아닌 자리에 둔 횡단 선분이 있다는 것이고((2)의 (i)), flow_transversal_segment_finite_intersections 는 존재 구간에 포함되는 닫힌 시간 구간에서 지나는 시각이 유한 개라는 것이다((4)의 (ii)). cross_time_continuous 와 ω_limit_crossings 는 (3)과 (5)에 해당한다. 반례 '끝점에만 다가가는 해'의 방정식은 Examples.thy 의 첫 예와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

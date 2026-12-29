@@ -11,13 +11,13 @@ requires: [simple-closed-curve, jordan-curve-theorem, winding-number-of-a-simple
 proof: full
 sources:
   - ref: lebl-guide-complex-analysis
-    loc: "5.4절 Counting zeros and poles, 5.4.1 소절 The argument principle, Theorem 5.4.1 과 그 뒤 (pp.136–138), Exercises 5.4.1, 5.4.2 (p.138); 5.4.2 소절 Rouché's theorem, Theorem 5.4.2, Corollary 5.4.3 과 그 뒤 (pp.139–140), Exercise 5.4.12 (p.142)"
+    loc: "5.4절 Counting zeros and poles, 5.4.1 소절 The argument principle, Theorem 5.4.1 과 그 뒤 (pp.136–138), Exercises 5.4.1, 5.4.2 (p.138); 5.4.2 소절 Rouché's theorem, Theorem 5.4.2, Corollary 5.4.3 과 그 뒤 (pp.139–140), Example 5.4.5 (p.141), Exercise 5.4.12 (p.142)"
     checked: original
-    note: "(2)는 Theorem 5.4.1 의 정칙함수의 경우를 단순 닫힌 곡선에서 진술한 것이다. 출처는 0 과 호몰로그인 cycle Γ 와 유리형 함수에 대해 극까지 세고, 정칙함수 h 를 곱한 꼴도 진술한다. 감는 수가 0 이 아닌 영점이 유한 개라는 것과 U 를 줄여 그런 영점만 남기는 것은 출처에서 Exercises 5.4.1, 5.4.2 이고, 이 항목의 (1)과 (2)의 증명이 단순 닫힌 곡선에서 그것을 보인다. 출처 p.137 은 감는 수가 1 인 점들을 'inside of Γ' 로 생각한다고 적고, 닫힌 경로 γ 에서 f′/f 의 적분을 2πi 로 나눈 것이 f∘γ 의 0 둘레의 감는 수와 같다는 식을 둔다. 이 항목의 (2)의 (i)은 γ 가 연속이기만 한 매개화에서도 성립하는 꼴이고, 증명에서 꺾은선으로 바꾸어 출처의 식을 쓴다. (3)은 Theorem 5.4.2 와 Corollary 5.4.3 의 정칙함수의 경우이다. 출처의 증명은 주 로그와 f/g 를 합성하는 것이고, 이 항목은 목줄 보조정리를 쓴다. 고전적인 꼴은 출처 pp.139–140 이 다룬다. (4)는 Exercise 5.4.12(닫힌 단위원판에서 경계의 값과 안의 값 하나로 상이 단위원판을 포함함을 보이는 문제)와 같은 생각, 곧 f − w 의 영점의 개수가 w 에 따라 바뀌지 않는다는 것을 쓴다."
+    note: "(2)는 Theorem 5.4.1 의 정칙함수의 경우를 단순 닫힌 곡선에서 진술한 것이다. 출처는 0 과 호몰로그인 cycle Γ 와 유리형 함수에 대해 극까지 세고, 정칙함수 h 를 곱한 꼴도 진술한다. 감는 수가 0 이 아닌 영점이 유한 개라는 것과 U 를 줄여 그런 영점만 남기는 것은 출처에서 Exercises 5.4.1, 5.4.2 이고, 이 항목의 (1)과 (2)의 증명이 단순 닫힌 곡선에서 그것을 보인다. 출처 p.137 은 감는 수가 1 인 점들을 'inside of Γ' 로 생각한다고 적고, 닫힌 경로 γ 에서 f′/f 의 적분을 2πi 로 나눈 것이 f∘γ 의 0 둘레의 감는 수와 같다는 식을 둔다. 이 항목의 (2)의 (i)은 γ 가 연속이기만 한 매개화에서도 성립하는 꼴이고, 증명에서 꺾은선으로 바꾸어 출처의 식을 쓴다. (3)은 Theorem 5.4.2 와 Corollary 5.4.3 의 정칙함수의 경우이다. 출처의 증명은 주 로그와 f/g 를 합성하는 것이고, 이 항목은 목줄 보조정리를 쓴다. 출처 p.140 은 이 정리를 목줄을 한 개와 주인이 기둥을 도는 이야기로 설명하고, 목줄 보조정리가 그 이야기와 같은 생각이다. 예시 '정사각형 안의 영점의 개수'는 4차 다항식의 단위원 안의 영점을 루셰 정리로 세는 출처의 Example 5.4.5 와 같은 종류이고, 이 항목은 정사각형에서 센다. 고전적인 꼴은 출처 pp.139–140 이 다룬다. (4)는 Exercise 5.4.12(닫힌 단위원판에서 경계의 값과 안의 값 하나로 상이 단위원판을 포함함을 보이는 문제)와 같은 생각, 곧 f − w 의 영점의 개수가 w 에 따라 바뀌지 않는다는 것을 쓴다."
   - ref: beck-first-course-complex-analysis
-    loc: "Argument Principle and Rouché's Theorem 절, Theorem argprinc, source/sec_argprinc.ptx:96–121; Theorem rouche, source/sec_argprinc.ptx:191–206"
+    loc: "Argument Principle and Rouché's Theorem 절, Theorem argprinc, source/sec_argprinc.ptx:96–121; Theorem rouche, source/sec_argprinc.ptx:191–206; Example roucheexample, source/sec_argprinc.ptx:212–248; 9장 연습문제 ex_9_1, source/exercises-chap9.ptx:406–442"
     checked: original
-    note: "출처의 두 정리는 영역 G 에서 0 과 호모토픽한 'positively oriented, simple, closed, piecewise smooth path' 에 대한 것이다. Theorem argprinc 는 유리형 함수에서 영점의 수에서 극의 수를 뺀 것을, Theorem rouche 는 |f| > |g| 인 꼴((3)의 뒷부분)을 진술한다. 이 항목은 호모토피 조건 대신 곡선과 그 안쪽이 정의역에 포함된다고 가정한다."
+    note: "출처의 두 정리는 영역 G 에서 0 과 호모토픽한 'positively oriented, simple, closed, piecewise smooth path' 에 대한 것이다. Theorem argprinc 는 유리형 함수에서 영점의 수에서 극의 수를 뺀 것을, Theorem rouche 는 |f| > |g| 인 꼴((3)의 뒷부분)을 진술한다. 이 항목은 호모토피 조건 대신 곡선과 그 안쪽이 정의역에 포함된다고 가정한다. 예시 '정사각형 안의 영점의 개수'처럼 다항식의 영점을 루셰 정리로 세는 것은 원 위에서 하는 출처의 Example roucheexample(z⁵ + z⁴ + z³ + z² + z + 1)과 연습문제 ex_9_1(z⁴ − 5z + 1 등)에도 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

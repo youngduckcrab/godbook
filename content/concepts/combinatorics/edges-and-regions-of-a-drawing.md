@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 변마다 양쪽에 영역이 하나씩 있고, 같은 영역이 양쪽에 있는 변은 두 번 센다고 하며, 영역에 닿는 변을 그 영역의 boundary edge 라 부른다. 증명은 하지 않는다. 이 항목의 (1)은 두 영역인 경우와 한 영역인 경우를 사이클로 가른다."
   - ref: levin-discrete-mathematics
-    loc: "2.3 Planar Graphs, 소절 Non-planar Graphs, source/sec_gt-planar.ptx:571–583, 672–684"
+    loc: "2.3 Planar Graphs, 소절 Non-planar Graphs, source/sec_gt-planar.ptx:571–583, 672–676"
     checked: original
     note: "출처는 K_5 의 증명에서 변마다 경계로 정확히 두 번 쓰인다고 하고, face 를 둘러싼 변이 사이클을 이룬다고 증명 없이 말한다. 이 항목은 영역의 경계가 사이클이라는 말을 하지 않는다. 반례 '영역의 경계가 사이클의 상이 아닌 그림'은 경계가 한 사이클이 지나는 변의 호로만 이루어지지 않는 경우이다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Planar Graphs, source/s_graphs_planar.ptx:90, 108"
+    checked: original
+    note: "출처는 변의 개수를 3n − 6 으로 어림하면서 변 하나가 경계가 되는 face 는 하나이거나 둘이라고 증명 없이 말한다. (1)의 (i)과 (ii)가 그 두 경우를 사이클로 가른다. K_{3,3} 이 planar 가 아니라는 증명에서는 변마다 두 face 의 경계에 들고 face 가 사이클로 둘러싸인다고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

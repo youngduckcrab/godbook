@@ -13,11 +13,11 @@ sources:
   - ref: lebl-guide-complex-analysis
     loc: "5.3절 Residue theorem, Theorem 5.3.2 와 그 증명, Figure 5.1 (p.132)"
     checked: original
-    note: "(1)은 Theorem 5.3.2 이다. 출처는 U 안에서 고립된 점들의 집합 S 를 빼고 homologous to zero 인 순환 Γ 에 대해 진술하고, 감는 수가 0 이 아닌 S 의 점이 유한 개임을 증명 안에서 보인다. 이 항목은 S 가 유한집합인 경우만 진술한다. 출처의 증명은 특이점마다 작은 원의 경계를 감는 수만큼 Γ 에서 뺀 순환에 코시 정리를 쓴다. 이 항목의 증명은 주요부를 모두 뺀 함수에 코시 정리를 쓰는 것이어서 작은 원을 잡지 않는다. 예시 '두 번 도는 경로와 한 번 도는 경로'는 감는 수가 서로 다른 특이점을 함께 두는 점에서 출처 Figure 5.1(감는 수가 1, 0, 2 인 점)과 같은 상황이다."
+    note: "(1)은 Theorem 5.3.2 이다. 출처도 S 를 열린집합 U 의 유한 부분집합으로 두고, U − S 안의 순환 Γ 가 U 에서 homologous to zero 라고 가정한다. 출처의 증명은 특이점마다 작은 원의 경계를 감는 수만큼 Γ 에서 뺀 순환에 코시 정리를 쓴다. 이 항목의 증명은 주요부를 모두 뺀 함수에 코시 정리를 쓰는 것이어서 작은 원을 잡지 않는다. 예시 '두 번 도는 경로와 한 번 도는 경로'는 감는 수가 서로 다른 특이점을 함께 두는 점에서 출처 Figure 5.1(감는 수가 1, 0, 2 인 점)과 같은 상황이다."
   - ref: beck-first-course-complex-analysis
     loc: "Residues 절, Theorem residuethm 의 진술, source/sec_residues.ptx:41–57"
     checked: original
-    note: "(3)의 (iii)은 Theorem residuethm 과 결론이 같다. 출처는 영역 G 에서 고립 특이점을 뺀 곳에서 정칙인 f 와, G 에서 0 과 호모토픽하고 특이점을 지나지 않는 'positively oriented, simple, closed, piecewise smooth path' 에 대하여 진술하고, 안쪽의 특이점이 유한 개라는 것도 함께 진술한다. 이 항목은 호모토피 조건 대신 곡선과 그 안쪽이 U 에 포함된다고 가정하고, 뺀 점의 집합을 유한집합으로 둔다."
+    note: "(3)의 (iii)은 Theorem residuethm 과 결론이 같다. 출처는 영역 G 에서 고립 특이점을 뺀 곳에서 정칙인 f 와, G 에서 0 과 호모토픽하고 특이점을 지나지 않는 'positively oriented, simple, closed, piecewise smooth path' 에 대하여 진술하고, 안쪽의 특이점이 유한 개라는 것도 함께 진술한다. 9장 연습문제에는 원을 따른 적분 여섯을 유수로 계산하는 문제가 있고(source/exercises-chap9.ptx:194–244), 예시 '오각형의 안쪽에 있는 특이점만 센다'는 원 대신 오각형에서 같은 종류의 계산을 한다. 이 항목은 호모토피 조건 대신 곡선과 그 안쪽이 U 에 포함된다고 가정하고, 뺀 점의 집합을 유한집합으로 둔다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

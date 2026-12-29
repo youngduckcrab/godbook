@@ -11,9 +11,9 @@ requires: [plane-and-complex-plane, regular-curve, periodic-curve, rotation-inde
 proof: full
 sources:
   - ref: petrunin-curves-and-surfaces
-    loc: "6 Signed curvature, C Total signed curvature, Proposition 6.5 (p.58), plane-curves.tex:229–237"
+    loc: "6 Signed curvature, C Total signed curvature, Proposition 6.5 와 그 증명 (pp.58–59), plane-curves.tex:229–234 (진술)"
     checked: original
-    note: "출처 Proposition 6.5 는 단순 닫힌 매끄러운 평면 곡선 γ 의 전부호곡률이 ±2π 이고, γ 가 두르는 영역이 γ 의 왼쪽에 있으면('if the region bounded by γ lies on the left from it') +2π, 아니면 −2π 라고 진술하고, 조각마다 매끄러운 곡선에서도 같다고 덧붙인다. (4)가 2번 연속미분가능한 곡선에서 그 진술이고, 안쪽이 왼쪽에 있다는 말은 (2)의 식으로 쓴다. 출처의 증명은 내접하는 꺾은선의 내각의 합으로 하고, 이 항목은 회전 지수 정리와, 곡선을 한 번 건널 때 감는 수가 1 만큼 바뀐다는 것으로 한다."
+    note: "출처 Proposition 6.5 는 단순 닫힌 매끄러운 평면 곡선 γ 의 전부호곡률이 ±2π 이고, γ 가 두르는 영역이 γ 의 왼쪽에 있으면('if the region bounded by γ lies on the left from it') +2π, 아니면 −2π 라고 진술하고, 조각마다 매끄러운 곡선에서도 전부호곡률이 정의되면 같다고 덧붙인다. (4)가 2번 연속미분가능한 곡선에서 그 진술이고, 안쪽이 왼쪽에 있다는 말은 (2)의 식으로 쓴다. 출처의 증명은 내접하는 꺾은선의 내각의 합으로 하고, 이 항목은 회전 지수 정리와, 곡선을 한 번 건널 때 감는 수가 1 만큼 바뀐다는 것으로 한다."
   - ref: lebl-basic-analysis-2
     loc: "10.6절 Green's theorem, Definition 10.6.2 와 그 앞뒤 문단 (pp.128–129)"
     checked: original
