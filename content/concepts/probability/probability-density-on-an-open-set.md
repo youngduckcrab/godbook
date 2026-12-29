@@ -10,9 +10,9 @@ summary: "ℝⁿ 의 열린집합 U 위에서 상자마다 적분가능하고 �
 requires: [euclidean-metric-on-rn, closed-box-in-rn, integral-on-an-open-set, decreasing-limits-of-integrals, jordan-measurable-set, jordan-measurable-set-operations, integral-over-a-jordan-measurable-set, null-set-in-rn, null-sets-and-content-zero, set-of-content-zero, riemann-lebesgue-criterion-in-rn, consequences-of-the-lebesgue-criterion-in-rn, boundary, indicator-function, discrete-probability-space, change-of-variables-on-open-sets, compact-space, distance-to-a-set, rationals-are-countable, geometric-series, riemann-integral-on-a-box-in-low-dimensions, fundamental-theorem-of-calculus-second-form, intermediate-value-theorem]
 sources:
   - ref: guney-theory-of-statistics
-    loc: "2.1절 Definitions, Definition 2.5 (p.9); 4.1절 Definitions, Definition 4.1 (p.25)"
+    loc: "1.2절의 Theorem 1.10 (p.4); 2.1절 Definitions, Definition 2.5 (p.9); 2.2절의 Theorem 2.9, Corollary 2.10 (p.10); 4.1절 Definitions, Definition 4.1 (p.25)"
     checked: original
-    note: "출처 Definition 2.5 의 2번은 분포함수가 0 이상인 적분가능 함수의 적분으로 적히는 확률변수를 (절대)연속이라 하고 그 함수를 확률밀도함수라 부르며, 밀도가 연속인 점에서 분포함수의 미분계수가 밀도의 값과 같다고 적는다. Definition 4.1 은 모든 보렐집합의 확률이 적분으로 적히는 0 이상의 함수를 결합밀도라 한다. 이 항목은 측도와 보렐집합을 쓰지 않고, 표본공간을 열린집합으로 두고 리만 적분의 상한으로 확률을 정한다. 그래서 확률을 말할 수 있는 집합을 사건으로 따로 정하고, 진술 (1)–(8)과 (10)은 앞 항목들의 적분으로 직접 증명한다. (9)는 Definition 2.5 의 2번이 적는 두 식을 이 틀에서 증명한 것이다."
+    note: "출처 Definition 2.5 의 2번은 분포함수가 0 이상인 적분가능 함수의 적분으로 적히는 확률변수를 (절대)연속이라 하고 그 함수를 확률밀도함수라 부르며, 밀도가 연속인 점에서 분포함수의 미분계수가 밀도의 값과 같다고 적는다. Definition 4.1 은 모든 보렐집합의 확률이 적분으로 적히는 0 이상의 함수를 결합밀도라 한다. 이 항목은 측도와 보렐집합을 쓰지 않고, 표본공간을 열린집합으로 두고 리만 적분의 상한으로 확률을 정한다. 그래서 확률을 말할 수 있는 집합을 사건으로 따로 정하고, 진술 (1)–(8)과 (10)은 앞 항목들의 적분으로 직접 증명한다. (9)는 Definition 2.5 의 2번이 적는 두 식을 이 틀에서 증명한 것이다. Theorem 1.10(p.4)은 단조인 사건열의 확률의 극한이고, (6)은 극한 집합도 사건이라는 가정을 붙인 꼴이다. 둘째 확인 질문도 이것에 관한 것이다. Corollary 2.10(p.10)은 분포함수가 연속이면 한 점의 확률이 0 이라고 적으며, 반례 '확률이 0 이지만 공집합이 아닌 사건'과 같은 사실이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,13 @@ requires: [statistical-model, estimator-bias-and-mean-squared-error, sufficient-
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "4.1절, Definition 4.6 (p.26); 7.3절, Example 7.16 (p.58); 9.3절 Worked Examples, Example 9.12 (p.72), Example 9.14, Example 9.15 (p.73)"
+    loc: "4.1절, Definition 4.6 (p.26); 7.3절, Example 7.16 (p.58); 8.3절, Example 8.15 (p.66); 9.3절 Worked Examples, Example 9.12 (p.72), Example 9.14, Example 9.15 (p.73); 9.4.2절 (p.74), 9.4.3절 (p.74–75); 10.3절, Example 10.13 (p.79)"
     checked: original
-    note: "Example 9.14 는 포아송 표본에서 첫 관측이 0 인지를 보는 추정량을 합으로 고친다. (1)이 이것이고, 이 항목은 마지막 관측을 쓰며 n = 1 과 모수 0 을 포함한다. Example 9.12 는 균등분포의 최댓값이 충분하다는 것을 지시함수를 넣은 인수분해로 보이고, Example 9.15 는 첫 관측의 두 배를 최댓값으로 고친다. (2)가 이것이다. 이 항목은 최댓값에 보충 좌표를 더해 연속형의 정의로 충분함을 증명한다. Example 7.16 은 균등분포의 여러 추정량의 평균제곱오차를 적는다. Definition 4.6 이 순서통계량을 정한다."
+    note: "Example 9.14 는 포아송 표본에서 첫 관측이 0 인지를 보는 추정량을 합으로 고친다. (1)이 이것이고, 이 항목은 마지막 관측을 쓰며 n = 1 과 모수 0 을 포함한다. Example 9.12 는 균등분포의 최댓값이 충분하다는 것을 지시함수를 넣은 인수분해로 보이고, Example 9.15 는 첫 관측의 두 배를 최댓값으로 고친다. (2)가 이것이다. 이 항목은 최댓값에 보충 좌표를 더해 연속형의 정의로 충분함을 증명한다. Example 7.16 은 균등분포의 여러 추정량의 평균제곱오차를 적는다. 거기 있는 최댓값의 기댓값 nθ/(n + 1) 은 반례 '최댓값을 그대로 추정량으로 쓰기'의 값이다. 고친 추정량의 분산 θ²/(n(n + 2)) 은 Example 8.15(p.66), 9.4.3절, Example 10.13(p.79)에 있고 (2)의 (iii)에 해당한다. 9.4.2절(p.74)은 (1)의 포아송 표본의 추정량을 모의실험으로 견준다. Definition 4.6 이 순서통계량을 정한다."
   - ref: kolesar-eco517-lecture-notes
-    loc: "4강 1절, Example 4 (p.4), Example 5 (p.5)"
+    loc: "4강 2절, Example 4 (p.4); 3절, Example 5 (p.5)"
     checked: original
-    note: "순서통계량의 기호와, 순서통계량이 충분통계량으로 나오는 예가 있다. (3)은 이산형의 표본에서 이것을 증명한다."
+    note: "Example 4 는 순서통계량의 기호를 정하고 [θ, 1 + θ] 위의 균등분포에서 최솟값과 최댓값의 쌍이 충분하다는 것을 보인다. Example 5 는 코시표본에서 순서통계량 전체가 최소충분이라고 한다. (3)은 이산형의 표본에서 이것을 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

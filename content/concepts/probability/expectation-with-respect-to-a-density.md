@@ -10,9 +10,17 @@ summary: "열린집합 위의 밀도 p 에 대하여, 상자마다 적분가능�
 requires: [probability-density-on-an-open-set, integral-on-an-open-set, decreasing-limits-of-integrals, extended-nonnegative-reals, expectation, variance, covariance-and-correlation]
 sources:
   - ref: guney-theory-of-statistics
-    loc: "3.1절 Definitions, Definition 3.1 (p.17); 3.2절 Main Theorems and Proofs, Proposition 3.7, Theorem 3.8 (p.18), Corollary 3.9 (p.19); 3.3절 Worked Examples, Example 3.17 (p.20); 5.2절 Probability Inequalities, Theorem 5.5, 5.6 (p.34)과 Theorem 5.6 의 증명 (p.35)"
+    loc: "3.1절 Definitions, Definition 3.1 (p.17), Definition 3.3 (p.17–18); 3.2절 Main Theorems and Proofs, Proposition 3.7, Theorem 3.8 (p.18), Corollary 3.9 (p.19); 3.3절 Worked Examples, Example 3.17 (p.20); 3.7절 Exercise 3.3 (p.23); 5.2절 Probability Inequalities, Theorem 5.5, 5.6 (p.34)과 Theorem 5.6 의 증명 (p.35)"
     checked: original
-    note: "출처 Proposition 3.7 은 기댓값의 선형성과 단조성, Var(aX + b) = a²Var(X), 두 변수와 여러 변수의 합의 분산을 적고, 증명은 단순한 확률변수에서 시작해 단조수렴 정리로 극한을 잡는다고 요약한다. 이 항목의 (1), (3), (5), (6)은 그 가운데 밀도가 있는 경우를 열린집합 위의 적분의 선형성으로 직접 증명한다. Theorem 3.8 은 코시–슈바르츠 부등식과 등호 조건(어떤 (a, b) ≠ (0, 0) 에서 확률 1 로 aX + bY = 0)이고 판별식으로 증명한다. (7)은 이차식에 최솟값을 주는 t 를 넣어 같은 부등식을 얻고, 등호 조건은 '확률 1 로' 대신 제곱의 기댓값이 0 이라는 말로 적은 뒤 (4)로 뜻을 밝힌다. Theorem 5.5, 5.6 은 마르코프 부등식과 체비쇼프 부등식이다. 이 항목의 (8)은 {X ≥ c} 가 사건이 아닐 수 있으므로 사건이라는 가정을 붙이고, 그 집합에 포함되는 모든 사건에 대한 부등식을 함께 적는다. 둘째 확인 질문은 Example 3.17 (표준정규분포에서 X 와 X²)과 같은 현상을 구간 (−1, 1) 위의 상수 밀도에서 보인 것이다."
+    note: "출처 Definition 3.3 은 분산, 공분산, 상관없음을 정한다. Proposition 3.7 은 기댓값의 선형성과 단조성, Var(aX + b) = a²Var(X), 두 변수와 여러 변수의 합의 분산을 적고, 증명은 단순한 확률변수에서 시작해 단조수렴 정리로 극한을 잡는다고 요약한다. 이 항목의 (1), (3), (5), (6)은 그 가운데 밀도가 있는 경우를 열린집합 위의 적분의 선형성으로 직접 증명한다. Theorem 3.8 은 코시–슈바르츠 부등식과 등호 조건(어떤 (a, b) ≠ (0, 0) 에서 확률 1 로 aX + bY = 0)이고 판별식으로 증명한다. (7)은 이차식에 최솟값을 주는 t 를 넣어 같은 부등식을 얻고, 등호 조건은 확률 1 로 같다는 말 대신 제곱의 기댓값이 0 이라는 말로 적은 뒤 (4)로 뜻을 밝힌다. Corollary 3.9(p.19)는 상관계수의 절댓값이 1 이하라는 것이고 (7)의 (ii)에 해당한다. Exercise 3.3(p.23)은 (3)의 (iii)에 해당하는 문제이다. Theorem 5.5, 5.6 은 마르코프 부등식과 체비쇼프 부등식이다. 이 항목의 (8)은 {X ≥ c} 가 사건이 아닐 수 있으므로 사건이라는 가정을 붙이고, 그 집합에 포함되는 모든 사건에 대한 부등식을 함께 적는다. 둘째 확인 질문은 Example 3.17 (표준정규분포에서 X 와 X²)과 같은 현상을 구간 (−1, 1) 위의 상수 밀도에서 보인 것이다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "1강 3절 Expectations (p.7–9), 4.3절 Covariance (p.11); 2강 1절, Theorem 1, Corollary 2 (p.1)"
+    checked: original
+    note: "1강 3절은 기댓값이 있을 조건, 선형성, 분산의 두 식과 var(aX + b) = a² var(X) 를 적고, (1)과 (3)이 이것에 해당한다. 4.3절은 공분산의 성질을 번호를 붙여 늘어놓으며, 5번이 코시–슈바르츠 부등식의 꼴이고 7번이 상관없는 확률변수의 합의 분산이다. (5)–(7)과 같은 내용이다. 2강의 Theorem 1 과 Corollary 2 는 마르코프 부등식과 체비쇼프 부등식이고, (8)은 여기에 사건이라는 가정을 붙인 꼴이다."
+  - ref: statproofbook
+    loc: "Proof: mean-mse, cuni-mean, cuni-var"
+    checked: original
+    note: "mean-mse 는 평균이 E[(X − a)²] 을 가장 작게 하는 a 라는 것을 보이며, (3)의 (iii)의 식에서 나오는 사실이다. cuni-mean 과 cuni-var 는 구간 위의 균등분포의 평균과 분산이고, 예시 '단위구간의 균등밀도'의 값 1/2 과 1/12 은 구간이 (0, 1) 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

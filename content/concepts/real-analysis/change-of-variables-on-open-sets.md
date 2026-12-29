@@ -11,9 +11,9 @@ requires: [continuously-differentiable-map, total-derivative, invertible-linear-
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "10.7절 Change of variables, Proposition 10.7.1, Theorem 10.7.2 와 그 증명 (p.134–137); 10.7.1 소절 Exercises, Exercise 10.7.2 (p.137), Exercise 10.7.5, 10.7.6 (p.138)"
+    loc: "10.7절 Change of variables, Proposition 10.7.1, Theorem 10.7.2 와 그 증명 (p.134–137); 10.7.1 소절 Exercises, Exercise 10.7.2 (p.137), Exercise 10.7.5, 10.7.6 (p.138); 8.5절의 Exercise 8.5.8 (p.59)"
     checked: original
-    note: "출처 Theorem 10.7.2 는 콤팩트 조르당 가측 집합 S 위에서 g 가 단사이고 연속미분가능하며 야코비 행렬식이 0 이 아닐 때, g(S) 위의 리만 적분가능한 f 에 대한 식이다. 출처의 J_g 는 행렬식 자체이고 식에 |J_g| 를 쓰지만, 이 항목의 J_g 는 처음부터 절댓값이다. Exercise 10.7.6(p.138)은 이것을 유계이고 조르당 가측인 열린집합으로 넓히는 문제이고, 힌트는 'Write 𝑆 as an increasing union of compact Jordan measurable sets, then apply the theorem of the section to those. Then prove that you can take the limit.'이다. 이 항목은 열린집합이 유계나 조르당 가측이라고 가정하지 않고, 함수가 상자마다 적분가능하다고만 가정한다. 콤팩트 집합의 적분의 상한으로 적분을 정했으므로 극한을 잡는 단계는 (3)에서 두 상한을 견주는 것으로 바뀐다. 이 사이트의 앞 항목 '변수 바꾸기 정리'는 연속함수에 대한 것이어서, 불연속인 함수로 넓히는 (1), (2)의 증명은 리만–르베그 판정과 부피의 식으로 이 사이트가 한 것이다."
+    note: "출처 Theorem 10.7.2 는 콤팩트 조르당 가측 집합 S 위에서 g 가 단사이고 연속미분가능하며 야코비 행렬식이 0 이 아닐 때, g(S) 위의 리만 적분가능한 f 에 대한 식이다. 출처의 J_g 는 행렬식 자체이고 식에 |J_g| 를 쓰지만, 이 항목의 J_g 는 처음부터 절댓값이다. Exercise 10.7.6(p.138)은 이것을 유계이고 조르당 가측인 열린집합으로 넓히는 문제이고, 힌트는 'Write 𝑆 as an increasing union of compact Jordan measurable sets, then apply the theorem of the section to those. Then prove that you can take the limit.'이다. 이 항목은 열린집합이 유계나 조르당 가측이라고 가정하지 않고, 함수가 상자마다 적분가능하다고만 가정한다. 콤팩트 집합의 적분의 상한으로 적분을 정했으므로 극한을 잡는 단계는 (3)에서 두 상한을 견주는 것으로 바뀐다. 이 사이트의 앞 항목 '변수 바꾸기 정리'는 연속함수에 대한 것이어서, 불연속인 함수로 넓히는 (1), (2)의 증명은 리만–르베그 판정과 부피의 식으로 이 사이트가 한 것이다. Exercise 10.7.2(p.137)는 콤팩트 조르당 가측 집합을 내부가 서로소인 유한 개의 닫힌 직사각형으로 덮는 문제로, 출처의 정리의 증명이 첫 단계(p.135)에서 쓴다. Exercise 10.7.5(p.138)는 받침이 콤팩트인 리만 적분가능한 함수에 대한 ℝⁿ 위의 식이다. Proposition 10.7.1(p.134)은 일차사상이 부피를 행렬식의 절댓값만큼 바꾼다는 것이고, (5)의 J_g 가 그 값이다. 예시 '극좌표와 평면 전체의 적분'의 사상 (r cos θ, r sin θ)는 Exercise 8.5.8(p.59)에 나오며, 그 연습문제는 연속미분가능하고 r 이 0 이 아니면 미분이 가역이라는 것과 원점을 뺀 평면으로의 전단사를 묻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

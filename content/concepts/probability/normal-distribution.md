@@ -11,13 +11,17 @@ requires: [probability-density-on-an-open-set, expectation-with-respect-to-a-den
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "4.2절 Main Theorems and Proofs, Theorem 4.13 의 1번과 2번 (p.27); 4.3절 Worked Examples, Example 4.16 의 마지막 문장 (p.28), Example 4.21 (p.29)"
+    loc: "4.2절 Main Theorems and Proofs, Definition 4.5 (p.26), Proposition 4.12 의 2번, Theorem 4.13 의 1번과 2번 (p.27); 4.3절 Worked Examples, Example 4.16 의 마지막 문장 (p.28), Example 4.21 (p.29); 6.5절, Example 6.18 (p.48); 7.7절 Exercise 7.5 (p.61)와 그 풀이 (p.225)"
     checked: original
-    note: "출처 Theorem 4.13 의 1번은 다변량 정규 벡터의 일차변환이 정규라는 것을 말하고, 특성함수에 기대어 증명한다. Example 4.16 은 독립인 정규 통계량의 합이 정규라는 것을 합성곱으로 보일 수 있다고 적는다. 이 항목의 (4)는 정규직교 열에 관한 (3)으로 증명하고, 다변량 정규분포를 따로 정하지 않는다. Example 4.21 은 두 성분이 각각 정규이지만 합이 정규가 아닌 예로, 반례 '독립이 아닌 두 정규 통계량'은 같은 현상의 더 간단한 경우이다."
+    note: "출처 Theorem 4.13 의 1번은 다변량 정규 벡터의 일차변환이 정규라는 것을 말하고, 성분의 모든 일차결합이 정규인 벡터를 다변량 정규라 하는 정의(Definition 4.5)와 평균·공분산행렬의 변환식(Proposition 4.12 의 2번)으로 증명한다. Example 4.16 은 독립인 정규 통계량의 합이 정규라는 것을 합성곱으로 보일 수 있다고 적고, Example 6.18(p.48)은 같은 사실을 특성함수로 보인다. 이 항목의 (4)는 정규직교 열에 관한 (3)으로 증명하고, 다변량 정규분포를 따로 정하지 않는다. Example 4.21 은 두 성분이 각각 정규이지만 합이 정규가 아닌 예로, 반례 '독립이 아닌 두 정규 통계량'은 같은 현상의 더 간단한 경우이다. Exercise 7.5(p.61)의 풀이(p.225)는 표준정규분포에서 Z^{2m} 의 기댓값이 1·3·…·(2m − 1) 이라는 것을 쓰며, (1)에 있는 값이다."
   - ref: statproofbook
-    loc: "Definition: Normal distribution (D/norm); Proof: norm-pdf, norm-snorm, norm-mean, norm-var, norm-lincomb"
+    loc: "Definition: Normal distribution (D/norm); Proof: norm-pdf, norm-snorm, norm-mean, norm-var, norm-lincomb, norm-corrind, norm-margjoint"
     checked: original
-    note: "출처 norm-snorm 은 표준화한 것이 표준정규분포를 따른다는 것을 누적분포함수로 증명한다. 이 항목의 (2)는 밀도를 옮기는 식으로 증명한다. norm-lincomb 은 독립인 정규 확률변수의 일차결합을 다변량 정규분포의 일차변환 정리로 증명하고, 계수가 모두 0 인 경우를 따로 말하지 않는다. 이 항목의 (4)는 계수가 모두 0 인 경우를 뺀다."
+    note: "출처 norm-snorm 은 표준화한 것이 표준정규분포를 따른다는 것을 누적분포함수로 증명한다. 이 항목의 (2)는 밀도를 옮기는 식으로 증명한다. norm-lincomb 은 독립인 정규 확률변수의 일차결합을 다변량 정규분포의 일차변환 정리로 증명하고, 계수가 모두 0 인 경우를 따로 말하지 않는다. 이 항목의 (4)는 계수가 모두 0 인 경우를 뺀다. norm-corrind 와 norm-margjoint 는 각각 정규인 두 확률변수가 상관없어도 독립이 아닐 수 있고 함께 정규가 아닐 수 있다는 것으로, 반례 '독립이 아닌 두 정규 통계량'과 같은 현상이다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "1강 5.2절의 Normal (p.14); 6절, Digression (p.15), 성질 3, 4, Remark 2 (p.16)"
+    checked: original
+    note: "6절의 성질 3, 4 는 다변량 정규 벡터의 일차변환이 정규라는 것이다. Remark 2 는 X 에 독립인 부호 W 를 곱한 Y = WX 가 정규이지만 X + Y 가 확률 1/2 로 0 이라는 예이고, 반례 '독립이 아닌 두 정규 통계량'과 같은 발상이다. p.15 의 Digression 은 주변밀도는 정규이지만 결합밀도는 정규가 아닌 밀도를 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,17 @@ requires: [statistical-model, expectation, variance, linearity-of-expectation, m
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "7.1절, Definition 7.1–7.3 (p.54); 7.2절, Theorem 7.6, Theorem 7.8, Theorem 7.9 (p.55); 7.3절, Example 7.15, Example 7.18, Example 7.19 (p.58), Remark 7.20 (p.60)"
+    loc: "7.1절, Definition 7.1–7.3 (p.54); 7.2절, Theorem 7.6, Theorem 7.8, Theorem 7.9 (p.55–56); 7.3절, Example 7.15, Example 7.18, Example 7.19 (p.58), Remark 7.20 (p.60); 10.3절, Example 10.12 (p.79)"
     checked: original
-    note: "Definition 7.1–7.3 이 추정량, 편향, 평균제곱오차, 일치성을 정한다. 이 항목의 일치성은 사건이 아닌 집합의 확률을 쓰지 않도록 포함되는 사건의 확률로 적는다. Theorem 7.6 이 (1), Theorem 7.8 이 (4)의 (ii)이다. Theorem 7.9 는 표본분산의 불편성과 n 으로 나눈 것의 편향을 적고, (3)의 (ii)가 이것이다. Example 7.15 는 정규표본에서 표본분산에 곱할 가장 좋은 상수를 구한다. (2)는 그 계산에서 분포에 매이지 않는 부분을 적은 것이다. Example 7.18 이 (5)의 이항분포의 경우이고, 출처는 유한합이 θ 의 다항식이라는 것을 쓰고 이 항목은 유계라는 것을 쓴다. Example 7.19 와 Remark 7.20 이 마지막 두 반례의 바탕이다."
+    note: "Definition 7.1–7.3 이 추정량, 편향, 평균제곱오차, 일치성을 정한다. 이 항목의 일치성은 사건이 아닌 집합의 확률을 쓰지 않도록 포함되는 사건의 확률로 적는다. Theorem 7.6 이 (1), Theorem 7.8 이 (4)의 (ii)이다. Theorem 7.9 는 표본분산의 불편성과 n 으로 나눈 것의 편향을 적고, (3)의 (ii)가 이것이다. Example 7.15 는 정규표본에서 표본분산에 곱할 가장 좋은 상수를 구한다. (2)는 그 계산에서 분포에 매이지 않는 부분을 적은 것이다. 예시 '정규표본의 분산을 추정할 때 나누는 수'는 Example 7.15 와 같은 대상이다. Example 7.18 이 (5)의 이항분포의 경우이다. 출처는 기댓값이 p 의 다항식이어서 p 가 0 으로 갈 때 유계인데 1/p 는 그렇지 않다고 하고, (5)도 유계라는 것을 쓴다. 반례 '불편추정량이지만 일치하지 않는 경우'는 Example 7.19 와, 반례 '자료를 보지 않는 추정량'은 Remark 7.20 의 상수인 추정량과 같은 대상이다. Remark 7.20 의 (ii)는 불편성이 함수를 씌우면 보존되지 않는다는 것으로 첫 확인 질문과 같은 내용이다. 셋째 확인 질문은 Theorem 7.8 의 조건이 필요조건이 아니라고 출처가 적는 것과 같다. Example 10.12(p.79)는 0 과 1 로 된 자료의 표본분산이 p(1 − p) 의 불편추정량이라는 것이고, 예시 '동전 던지기의 표본분산'과 같은 대상이다."
   - ref: statproofbook
-    loc: "P/mse-bnv (Partition of the mean squared error into bias and variance)"
+    loc: "Definition: D/est-bias, D/mse; Proof: mse-bnv (Partition of the mean squared error into bias and variance), resvar-bias, resvar-unb"
     checked: original
-    note: "평균제곱오차가 분산과 편향의 제곱의 합이라는 (1)의 식을 증명한다. 이 항목은 평균제곱오차가 유한한 것과 분산이 있는 것이 같다는 말을 더한다."
+    note: "평균제곱오차가 분산과 편향의 제곱의 합이라는 (1)의 식을 증명한다. 이 항목은 평균제곱오차가 유한한 것과 분산이 있는 것이 같다는 말을 더한다. resvar-bias 와 resvar-unb 는 정규표본에서 제곱의 합을 n 으로 나눈 것의 기댓값이 (n − 1)σ²/n 이고 n − 1 로 나누면 불편이라는 것으로, (3)의 (ii)에 해당한다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "3강 1절, Example 2 (p.3), Example 5 (p.5); 2절, Example 7 (p.8–9), Example 8 과 편향·분산에 관한 문단 (p.10)"
+    checked: original
+    note: "Example 2 는 평균제곱오차를 편향의 제곱과 분산으로 나누며 (1)과 같다. Example 7 은 표본평균과 표본분산이 불편이라는 것이고, Example 8 은 베르누이 표본에서 1/p 의 불편추정량이 없다는 것으로 (5)와 같은 종류의 사실이다. 출처는 1/p 가 다항식이 아니라는 것을 쓴다. Example 5 는 자료를 보지 않고 늘 1 이라 하는 추정량을 다루며, 반례 '자료를 보지 않는 추정량'과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

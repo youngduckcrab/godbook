@@ -11,11 +11,11 @@ requires: [statistical-model, sufficient-statistic, image-and-preimage, equivale
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "9.1절 Definition 9.3 (p.70); 9.2절 Theorem 9.6 (p.71); 9.7절 Exercise 9.2 (p.75)"
+    loc: "9.1절 Definition 9.3 (p.70); 9.2절 Theorem 9.6, Theorem 9.7 (p.71); 9.3절 Example 9.13 (p.73); 9.7절 Exercise 9.2 (p.75)"
     checked: original
-    note: "Definition 9.3 은 충분하고 다른 모든 충분통계량 U 에 대하여 T = h(U) 인 함수 h 가 있는 T 를 최소충분이라 한다. 이 항목은 어떤 모수에서도 확률이 양수가 아닌 점을 빼고 이 조건을 묻는다. 마지막 반례가 그 까닭을 보인다. Theorem 9.6 은 우도의 비가 모수와 상관없는 것과 T(x) = T(y) 가 같은 말이면 T 가 최소충분이라는 것이고, (4)의 한 방향이다. 출처의 증명은 T 의 값마다 대표 점을 하나씩 고르고 확률이 0 인 점의 세부를 다루지 않는다. 이 항목은 대표를 고르지 않고, 비 대신 비례 상수로 관계를 정한다. Exercise 9.2 는 (θ, θ + 1) 위의 연속인 균등분포에서 최솟값과 최댓값의 쌍이 최소충분임을 보이게 한다. 이 항목의 '이웃한 세 정수 가운데 하나를 고르게 뽑기'는 이것을 정수로 옮긴 꼴이다."
+    note: "Definition 9.3 은 충분하고 다른 모든 충분통계량 U 에 대하여 T = h(U) 인 함수 h 가 있는 T 를 최소충분이라 한다. 이 항목은 어떤 모수에서도 확률이 양수가 아닌 점을 빼고 이 조건을 묻는다. 마지막 반례가 그 까닭을 보인다. Theorem 9.6 은 우도의 비가 모수와 상관없는 것과 T(x) = T(y) 가 같은 말이면 T 가 최소충분이라는 것이고, (4)의 한 방향이다. 출처의 증명은 T 의 값마다 대표 점을 하나씩 고르고, 'ignoring “almost sure” details' 라고 밝힌다. 이 항목은 대표를 고르지 않고, 비 대신 비례 상수로 관계를 정한다. Exercise 9.2 는 (θ, θ + 1) 위의 연속인 균등분포에서 최솟값과 최댓값의 쌍이 최소충분임을 보이게 한다. 이 항목의 '이웃한 세 정수 가운데 하나를 고르게 뽑기'는 이것을 정수로 옮긴 꼴이다. Theorem 9.7(p.71)은 지수족의 최소충분통계량이고 Example 9.13(p.73)은 분포마다 그것을 표로 적는다. (7)의 두 모형이 거기에 든다."
   - ref: kolesar-eco517-lecture-notes
-    loc: "4강 3절, Definition 2, Theorem 2, Example 4 (continued), 각주 1 (p.5)"
+    loc: "4강 2절, Example 4 (p.4); 3절, Definition 2, Theorem 2, Example 4 (continued), 각주 1 (p.5)"
     checked: original
     note: "Definition 2 와 Theorem 2 는 같은 정의와 판정이고, 증명은 확률이 양수라고 두고 값마다 점 하나를 고정한다. p.5 는 최소충분통계량의 일대일 함수도 최소충분이라고 적으며, (6)이 이것에 해당한다. 각주 1 은 최소충분통계량이 없는 경우가 있다고 적는다. (5)는 이산형에서는 언제나 있음을 보인다. Example 4 는 [θ, 1 + θ] 위의 연속인 균등분포이고 이 항목의 정수의 예와 같은 발상이다."
 status: reviewed

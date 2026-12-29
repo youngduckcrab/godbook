@@ -11,11 +11,11 @@ requires: [statistical-model, sufficient-statistic, factorization-theorem, integ
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "9.1절 Definitions, Definition 9.1 (p.70); 9.2절, Theorem 9.5 와 그 증명 (p.70–71)"
+    loc: "9.1절 Definitions, Definition 9.1 (p.70); 9.2절, Theorem 9.5 와 그 증명 (p.70–71); 4.3절, Example 4.17 (p.28); 10.7절, Exercise 10.4 (p.82)"
     checked: original
-    note: "Definition 9.1 은 조건부 분포가 모수와 상관없는 것으로 충분통계량을 정하고, Theorem 9.5 의 인수분해 정리는 이산형만 증명한다. 연속형은 다른 문헌을 가리킨다. 이 항목은 측도론을 쓰지 않으려고 연속형의 충분함을 통계량에 좌표를 더해 변수를 바꿀 수 있는 경우로 좁혀 다시 정하고, 그 범위에서 인수분해 정리의 두 방향을 증명한다."
+    note: "Definition 9.1 은 조건부 분포가 모수와 상관없는 것으로 충분통계량을 정하고, Theorem 9.5 의 인수분해 정리는 이산형만 증명한다. 연속형은 다른 문헌을 가리킨다. 이 항목은 측도론을 쓰지 않으려고 연속형의 충분함을 통계량에 좌표를 더해 변수를 바꿀 수 있는 경우로 좁혀 다시 정하고, 그 범위에서 인수분해 정리의 두 방향을 증명한다. Example 4.17(p.28)은 독립인 두 감마 확률변수의 합과 비율이 독립이라는 것이고, Exercise 10.4(p.82)는 지수표본에서 합 T 와 (X₁/T, …, Xₙ/T) 가 독립이라는 것을 바수의 정리로 보이게 한다. (5)는 같은 사실을 보충 좌표로 얻는다."
   - ref: kolesar-eco517-lecture-notes
-    loc: "4강 1절, Definition 1 (p.1), Example 2 (p.2)"
+    loc: "4강 1절, Definition 1 (p.1), Example 2 (p.2–3)"
     checked: original
     note: "Definition 1 은 조건부 분포로 정한 충분통계량이고, Example 2 는 정규표본에서 통계량이 주어졌을 때의 조건부 분포에 모수가 없음을 본다. 이 항목의 공통 조건부 밀도가 그 조건부 분포의 자리에 있다. 이 항목의 예는 지수분포이다."
 status: reviewed

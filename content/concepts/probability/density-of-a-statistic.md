@@ -10,9 +10,17 @@ summary: "열린집합 U 위의 밀도 p 와 연속인 사상 T: U → V 에 대
 requires: [probability-density-on-an-open-set, expectation-with-respect-to-a-density, integral-on-an-open-set, decreasing-limits-of-integrals, iterated-integrals-on-open-sets, change-of-variables-on-open-sets, closed-box-in-rn, partition-of-a-box, riemann-integral-on-a-box, continuous-image-of-compact, indicator-function, continuously-differentiable-map, invertible-linear-maps, distance-to-a-set]
 sources:
   - ref: guney-theory-of-statistics
-    loc: "4.1절 Definitions, Definition 4.2 (p.25); 4.2절 Main Theorems and Proofs, Remark 4.8 (p.26), Theorem 4.10 과 그 증명, Remark 4.11 (p.27), Theorem 4.15 (p.28)"
+    loc: "2.2절, Theorem 2.16 (p.11); 3.1절 Remark 3.2 (p.17); 4.1절 Definitions, Definition 4.2 (p.25); 4.2절 Main Theorems and Proofs, Remark 4.8 (p.26), Theorem 4.10 과 그 증명, Remark 4.11 (p.27), Theorem 4.15 (p.28); 4.3절, Example 4.20 (p.29)"
     checked: original
-    note: "출처 Theorem 4.10 은 열린집합 사이의 일대일이고 위로의 연속미분가능한 사상 g 의 역사상의 야코비 행렬식이 0 이 아닐 때 g(X) 의 밀도가 f_X(h(y))|J(y)| 라는 것이고, 모든 보렐집합의 확률을 중적분의 변수 바꾸기로 계산해 증명한다. 이 항목의 (4)는 같은 식을 닫힌 상자의 확률로 증명한다. Definition 4.2 는 결합밀도를 한 변수로 적분한 것을 주변밀도로 정의한다. (5)는 그 함수가 이 항목의 뜻으로 좌표 묶음의 밀도라는 것을 단면 조건 아래에서 증명한다. Remark 4.11 은 보조 변수를 더해 일대일로 만든 뒤 적분해 없애는 방법이고, (4)에 이어 (5)를 쓰는 것이 그것이다. (1), (2), (6)은 측도를 쓰지 않는 이 사이트의 정의에서 필요한 것이고 앞의 적분 항목들로 증명한다. 예시 '두 수 가운데 큰 것'은 Theorem 4.15 의 1번(p.28)이 주는 최댓값의 분포함수 F(x)ⁿ 의 특별한 경우이다. Remark 4.8 (p.26)은 다른 삼각형 x < y 위에서 상수인 밀도를 독립이 아닌 예로 든다. 예시 '삼각형 위의 밀도와 주변밀도'는 x + y < 1 인 삼각형에서 주변밀도를 계산한다."
+    note: "출처 Theorem 4.10 은 열린집합 사이의 일대일이고 위로의 연속미분가능한 사상 g 의 역사상의 야코비 행렬식이 0 이 아닐 때 g(X) 의 밀도가 f_X(h(y))|J(y)| 라는 것이고, 모든 보렐집합의 확률을 중적분의 변수 바꾸기로 계산해 증명한다. 이 항목의 (4)는 같은 식을 닫힌 상자의 확률로 증명한다. Theorem 2.16(p.11)은 한 변수에서 순단조인 g 에 대한 같은 식이고, 예시 '단위구간의 수를 제곱하기'가 그 경우이다. Remark 3.2(p.17)는 g(X) 의 기댓값을 X 의 분포로 계산하는 식이고 (2)의 (ii)에 해당한다. Definition 4.2 는 결합밀도를 한 변수로 적분한 것을 주변밀도로 정의한다. (5)는 그 함수가 이 항목의 뜻으로 좌표 묶음의 밀도라는 것을 단면 조건 아래에서 증명한다. Remark 4.11 은 보조 변수를 더해 일대일로 만든 뒤 적분해 없애는 방법이고, (4)에 이어 (5)를 쓰는 것이 그것이다. (1), (2), (6)은 측도를 쓰지 않는 이 사이트의 정의에서 필요한 것이고 앞의 적분 항목들로 증명한다. 예시 '두 수 가운데 큰 것'은 Theorem 4.15 의 1번(p.28)이 주는 최댓값의 분포함수 F(x)ⁿ 의 특별한 경우이다. Example 4.20(p.29)은 균등분포의 순서통계량이 베타분포를 따른다는 것이고, 이 예시의 밀도도 그 가운데 하나이다. Remark 4.8 (p.26)은 다른 삼각형 x < y 위에서 상수인 밀도를 독립이 아닌 예로 든다. 예시 '삼각형 위의 밀도와 주변밀도'는 x + y < 1 인 삼각형에서 주변밀도를 계산한다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "1강 2.3절, Lemma 1 과 그 뒤의 예 (p.6); 3절 (p.7); 4.1절 (p.9)"
+    checked: original
+    note: "2.3절의 Lemma 1 은 일대일이고 미분계수가 0 이 아닌 g 에 대한 한 변수의 밀도의 식이고, 뒤에 일차함수의 예가 있다. (4)와 (6)의 (iii)이 이것에 해당한다. 3절은 E[g(X)] 를 X 의 밀도로 적는 식을, 4.1절은 결합밀도를 적분해 얻는 주변밀도를 적는다."
+  - ref: statproofbook
+    loc: "Proof: pdf-invfct, pdf-linfct, mean-lotus"
+    checked: original
+    note: "pdf-invfct 는 역함수의 야코비 행렬식으로 적은 밀도의 식으로 (4)와 같은 꼴이고, pdf-linfct 는 일차변환한 확률변수의 밀도로 (6)의 (iii)과 같은 발상이다. mean-lotus 는 함수의 기댓값을 원래의 분포로 계산하는 식이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

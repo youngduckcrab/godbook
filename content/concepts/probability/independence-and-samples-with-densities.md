@@ -10,9 +10,13 @@ summary: "연속인 통계량 T₁, …, T_r 을 이어 붙인 사상이 각 밀
 requires: [probability-density-on-an-open-set, expectation-with-respect-to-a-density, density-of-a-statistic, integral-on-an-open-set, iterated-integrals-on-open-sets, finite-product-of-reals, independent-random-variables, weak-law-of-large-numbers, archimedean-property, continuity-of-maps-into-rn]
 sources:
   - ref: guney-theory-of-statistics
-    loc: "4.1절 Definitions, Definition 4.3 (p.25); 4.2절 Main Theorems and Proofs, Theorem 4.7 과 그 증명, Remark 4.8 (p.26); 4.3절 Worked Examples, Example 4.16, 4.17 (p.28); 5.3절 Laws of Large Numbers, Theorem 5.11 과 그 증명, Remark 5.12 (p.36)"
+    loc: "3.2절, Proposition 3.7 의 3번 (p.18); 4.1절 Definitions, Definition 4.3 (p.25); 4.2절 Main Theorems and Proofs, Theorem 4.7 과 그 증명, Remark 4.8 (p.26), Proposition 4.12 의 3번 (p.27); 4.3절 Worked Examples, Example 4.16, 4.17 (p.28); 5.3절 Laws of Large Numbers, Theorem 5.11 과 그 증명, Remark 5.12 (p.36)"
     checked: original
-    note: "출처 Definition 4.3 은 모든 보렐집합에 대해 확률이 곱으로 나뉘는 것을 독립이라 하고, Theorem 4.7 은 결합밀도가 있을 때 독립인 것과 결합밀도가 거의 모든 점에서 g(x)h(y) 꼴인 것이 같다고 한다. 이 항목은 곱밀도를 정의로 삼고, 보렐집합 대신 닫힌 상자의 확률로 하는 판정을 (2)의 (ii)에, Theorem 4.7 의 한쪽 방향에 해당하는 곱꼴의 판정을 (2)의 (iv)에 둔다. (2)의 (iv)의 상수 c_i 는 그 정리의 증명에 나오는 상수와 같다. Theorem 5.11 은 약한 큰 수의 법칙이고 그 증명은 표본평균의 평균 μ 와 분산 σ²/n 을 구한 뒤 체비쇼프 부등식을 쓴다. (6)은 같은 길을 가되 부등식의 왼쪽이 사건의 확률인지를 확인한다. Remark 5.12 는 상관없고 분산이 고르게 유계이면 충분하다고 적는다. 반례 '식은 상수이지만 독립이 아닌 두 좌표'는 Remark 4.8 이 x < y 인 삼각형에서 말하는 것을 x + y < 1 인 삼각형에서 상자의 확률로 보인 것이다. 예시 '지수함수 꼴 밀도의 합과 비'는 Example 4.17 에서 α = β = 1 로 둔 경우이고, 합의 밀도는 Example 4.16 에서 λ = 1 로 둔 것과 같다."
+    note: "출처 Definition 4.3 은 모든 보렐집합에 대해 확률이 곱으로 나뉘는 것을 독립이라 하고, Theorem 4.7 은 결합밀도가 있을 때 독립인 것과 결합밀도가 거의 모든 점에서 g(x)h(y) 꼴인 것이 같다고 한다. 이 항목은 곱밀도를 정의로 삼고, 보렐집합 대신 닫힌 상자의 확률로 하는 판정을 (2)의 (ii)에, Theorem 4.7 의 한쪽 방향에 해당하는 곱꼴의 판정을 (2)의 (iv)에 둔다. (2)의 (iv)의 상수 c_i 는 그 정리의 증명에 나오는 상수와 같다. Proposition 3.7 의 3번(p.18)은 독립인 확률변수의 곱의 기댓값이고 (4)가 이것이다. Theorem 5.11 은 약한 큰 수의 법칙이고 그 증명은 표본평균의 평균 μ 와 분산 σ²/n 을 구한 뒤 체비쇼프 부등식을 쓴다. (6)은 같은 길을 가되 부등식의 왼쪽이 사건의 확률인지를 확인한다. Remark 5.12 는 상관없고 분산이 고르게 유계이면 충분하다고 적는다. 반례 '식은 상수이지만 독립이 아닌 두 좌표'는 Remark 4.8 이 x < y 인 삼각형에서 말하는 것을 x + y < 1 인 삼각형에서 상자의 확률로 보인 것이다. 예시 '지수함수 꼴 밀도의 합과 비'는 Example 4.17 에서 α = β = 1 로 둔 경우이고, 합의 밀도는 Example 4.16 에서 λ = 1 로 둔 것과 같다. Proposition 4.12 의 3번(p.27)은 공분산행렬이 특이인 다변량 정규 벡터에는 결합밀도가 없다고 적으며, 반례 '저마다 밀도가 있지만 함께 묶으면 밀도가 없는 두 통계량'과 같은 현상이다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "1강 4.1절 (p.9–10), 4.2절 (p.11); 2강 4절, Theorem 8 (p.7); 3강 1절, Remark 1 (p.2)"
+    checked: original
+    note: "1강은 결합밀도가 주변밀도의 곱인 것(p.9–10)과, 독립인 확률변수의 함수도 독립이고 곱의 기댓값이 기댓값의 곱이라는 것(p.11)을 적는다. (2)–(4)에 해당한다. 2강의 Theorem 8 은 상관없고 분산이 고르게 유계인 경우의 약한 큰 수의 법칙이고, (6)은 표본의 경우이다. 3강의 Remark 1 은 표본의 밀도를 곱으로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

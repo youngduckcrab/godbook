@@ -11,13 +11,13 @@ requires: [statistical-model, sufficient-statistic, conditional-probability, ext
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "9.2절 Main Theorems and Proofs, Theorem 9.5 (p.70, 증명은 p.71); 9.3절 Example 9.12 (p.72)"
+    loc: "9.2절 Main Theorems and Proofs, Theorem 9.5 (p.70, 증명은 p.71); 9.3절 Example 9.10, Example 9.12 (p.72), Example 9.13 (p.73); 10.3절, Example 10.13 (p.79)"
     checked: original
-    note: "(1)이 Theorem 9.5 의 이산형 부분이고 증명의 뼈대도 같다. 출처의 증명은 조건부 확률 P(X = x | T = T(x)) 를 h(x) 로 쓰고, 이 항목은 모든 모수에서 T = T(x) 의 확률이 0 인 점에서 h(x) = 0 으로 정한다. 거꾸로의 방향에서 이 항목은 h 의 합이 양수이고 유한하다는 것을 따로 보인다. 출처는 연속형의 증명에 측도론의 도구가 필요하다고 적는다. 이 항목은 이산형만 다룬다. Example 9.12 는 연속인 균등분포 (0, θ) 에서 최댓값의 인수분해와, 지시함수를 빠뜨리는 실수를 다룬다. 이 항목의 예와 반례는 자연수 위의 균등 분포에서 같은 점을 본다."
+    note: "(1)이 Theorem 9.5 의 이산형 부분이고 증명의 뼈대도 같다. 출처의 증명은 조건부 확률 P(X = x | T = T(x)) 를 h(x) 로 쓰고, 이 항목은 모든 모수에서 T = T(x) 의 확률이 0 인 점에서 h(x) = 0 으로 정한다. 거꾸로의 방향에서 이 항목은 h 의 합이 양수이고 유한하다는 것을 따로 보인다. 출처는 연속형의 증명에 측도론의 도구가 필요하다고 적는다. 이 항목은 이산형만 다룬다. Example 9.12 는 연속인 균등분포 (0, θ) 에서 최댓값의 인수분해와, 지시함수를 빠뜨리는 실수를 다룬다. 이 항목의 예와 반례는 자연수 위의 균등 분포에서 같은 점을 본다. 예시 '베르누이 표본과 포아송 표본을 식만 보고 다시 보기'의 두 모형은 Example 9.10(p.72)과 Example 9.13 의 표(p.73)에도 있다. Example 10.13(p.79)은 일련번호의 최댓값으로 개수를 추정하는 문제를 비복원으로 뽑는 경우로 적으며, 예시 '1부터 θ 까지의 번호를 고르게 뽑기'와 같은 발상이다."
   - ref: kolesar-eco517-lecture-notes
-    loc: "4강 2절, Theorem 1 (p.3)"
+    loc: "4강 2절, Theorem 1 (p.3)과 그 뒤의 문단 (p.4)"
     checked: original
-    note: "Theorem 1 도 같은 인수분해 정리이고 증명은 이산형에서 한다."
+    note: "Theorem 1 도 같은 인수분해 정리이고 증명은 이산형에서 한다. 증명에서 조건부 확률을 h(x) 를 같은 값의 점들의 h 의 합으로 나눈 것으로 적으며, (3)과 같은 계산이다. p.4 는 충분통계량에 통계량을 덧붙여도 충분하다고 적고, (4)가 이것을 포함한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
