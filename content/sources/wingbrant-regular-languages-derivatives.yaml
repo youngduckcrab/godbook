@@ -7,4 +7,4 @@ url: https://arxiv.org/abs/1907.13577
 arxiv: "1907.13577"
 access: open
 license: "arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
-note: "75쪽. 쪽수는 인쇄 쪽이고 PDF 쪽과 같다. 왼쪽 몫 언어(이 글의 말로 도함수)로 정규언어를 다룬다: 아덴의 규칙(Theorem 9), 글자마다의 계산 규칙(Theorem 12), 마이힐–네로드 정리(Theorem 22, 24), 펌핑(Theorem 25), 클레이니 정리(Theorem 27), 최소 오토마톤(Theorem 31). 이 글은 문자열과 알파벳에 무한을 허락하는 말을 쓰므로 정의는 따르지 않는다. sha256(PDF): 23c76b6eed200c192876e6ae8504210ee9a1c6b36f3c32aeedf7fb80b700282a"
+note: "75쪽. 쪽수는 인쇄 쪽이고 PDF 쪽과 같다. 왼쪽 몫 언어(이 글의 말로 도함수)로 정규언어를 다룬다: 아덴의 규칙(Theorem 9), 글자마다의 계산 규칙(Theorem 12), 마이힐–네로드 정리(Theorem 22, 24), 펌핑(Theorem 25), 클리니 정리(Theorem 27), 최소 오토마톤(Theorem 31). 이 글은 문자열과 알파벳에 무한을 허락하는 말을 쓰므로 정의는 따르지 않는다. sha256(PDF): 23c76b6eed200c192876e6ae8504210ee9a1c6b36f3c32aeedf7fb80b700282a"

@@ -1,7 +1,7 @@
 ---
-title: 클레이니 정리
+title: 클리니 정리
 title_en: Kleene's Theorem
-aliases: [정규표현식과 유한 오토마톤, 정규언어와 정규표현식, Kleene theorem, regular expressions and finite automata]
+aliases: [클레이니 정리, 정규표현식과 유한 오토마톤, 정규언어와 정규표현식, Kleene theorem, regular expressions and finite automata]
 kind: theorem
 field: computer-science
 msc: ["68Q45"]
@@ -17,7 +17,7 @@ sources:
   - ref: wingbrant-regular-languages-derivatives
     loc: "2장, Definition 19, p.17; 4.3절, Theorem 27, p.34, Theorem 29, pp.35–36, Theorem 30, pp.37–38"
     checked: original
-    note: "출처는 이 정리를 클레이니의 정리로 부르고, 오토마톤에서 정규언어로 가는 쪽은 언어의 연립식을 세워 풀어(Theorem 29), 거꾸로 가는 쪽은 왼쪽 몫을 상태로 삼아(Theorem 30) 증명한다. 출처의 정규언어(Definition 19, p.17)는 ∅, {ε}, {a} 에서 시작해 별, 합집합, 이어 붙이기로 만드는 언어이고, 이 항목의 (2)가 그 정의와 오토마톤의 정의가 같다는 문장이다. (2)의 (가)는 {ε} 을 따로 두지 않는다. {ε} 은 ∅ 의 별이다."
+    note: "출처는 이 정리를 클리니의 정리로 부르고, 오토마톤에서 정규언어로 가는 쪽은 언어의 연립식을 세워 풀어(Theorem 29), 거꾸로 가는 쪽은 왼쪽 몫을 상태로 삼아(Theorem 30) 증명한다. 출처의 정규언어(Definition 19, p.17)는 ∅, {ε}, {a} 에서 시작해 별, 합집합, 이어 붙이기로 만드는 언어이고, 이 항목의 (2)가 그 정의와 오토마톤의 정의가 같다는 문장이다. (2)의 (가)는 {ε} 을 따로 두지 않는다. {ε} 은 ∅ 의 별이다."
   - ref: coq-reglang
     loc: "regexp.v:248 (L_rec), 285 (R), 307 (dfa_to_re_correct), 359 (regularP)"
     checked: original
@@ -35,7 +35,7 @@ added: 2026-12-29
 :::statement
 정규언어는 [[deterministic-finite-automaton|결정적 유한 오토마톤]]의 것이고, 정규표현식 $\alpha$와 그것이 나타내는 언어 $L(\alpha)$는 [[regular-expression|정규표현식]]의 것이다. 언어의 연산은 [[formal-language|언어와 언어의 연산]]의 것이고, $\Sigma$는 알파벳이다.
 
-1. (클레이니 정리) $\Sigma$ 위의 언어 $L$이 정규언어인 것은 정확히 $L = L(\alpha)$인 $\Sigma$ 위의 정규표현식 $\alpha$가 있을 때이다.
+1. (클리니 정리) $\Sigma$ 위의 언어 $L$이 정규언어인 것은 정확히 $L = L(\alpha)$인 $\Sigma$ 위의 정규표현식 $\alpha$가 있을 때이다.
 2. (가장 작은 모음) $\Sigma$ 위의 정규언어 전체의 집합 $\mathcal{R} \subseteq \mathscr{P}(\Sigma^*)$는 다음 두 조건을 만족하고, 두 조건을 만족하는 $\mathscr{P}(\Sigma^*)$의 부분집합은 모두 $\mathcal{R}$을 포함한다.
    - (가) $\emptyset$과, 모든 글자 $a \in \Sigma$에 대한 $\{a\}$를 원소로 갖는다.
    - (나) $K$와 $M$이 원소이면 $K \cup M$, $KM$, $K^{\star}$도 원소이다.

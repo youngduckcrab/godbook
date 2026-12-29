@@ -1,7 +1,7 @@
 ---
 title: 언어와 언어의 연산
 title_en: Languages and Operations on Languages
-aliases: [형식언어, 단어, 글자, 알파벳, 언어의 이어 붙이기, 언어의 거듭제곱, 언어의 별, 클레이니 별, 부분단어, 끝부분, formal language, word, letter, concatenation of languages, Kleene star, Kleene plus, factor, suffix]
+aliases: [형식언어, 단어, 글자, 알파벳, 언어의 이어 붙이기, 언어의 거듭제곱, 언어의 별, 클리니 별, 클레이니 별, 부분단어, 끝부분, formal language, word, letter, concatenation of languages, Kleene star, Kleene plus, factor, suffix]
 kind: definition
 field: computer-science
 msc: ["68Q45", "68R15"]

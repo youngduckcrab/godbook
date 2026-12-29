@@ -91,7 +91,7 @@ $\{a^ib^j : i \ne j\}$는 $\{a\}^{+}\{a^nb^n : n \ge 0\}$과 $\{a^nb^n : n \ge 0
 
 **(1)** $M_1 = \{a^nb^n : n \ge 0\}\{c\}^{\star}$, $M_2 = \{a\}^{\star}\{b^nc^n : n \ge 0\}$이므로 OP (3)에 의해 문맥자유언어이다. $w \in M_1 \cap M_2$이면 $|w|_a = |w|_b$이고 $|w|_b = |w|_c$이며 $w$는 $a^ib^jc^k$ 꼴이므로 $w = a^nb^nc^n$이다. 거꾸로는 분명하다. 이 언어가 문맥자유가 아닌 것은 [[languages-that-are-not-context-free|문맥자유가 아닌 언어]]의 (1)이다.
 
-**(2)** $R = \{a\}^{\star}\{b\}^{\star}\{c\}^{\star}$라 하자. $R$는 정규표현식 $a^{\star}b^{\star}c^{\star}$가 나타내는 언어이므로 [[kleenes-theorem|클레이니 정리]]의 (1)에 의해 정규언어이고, [[boolean-operations-on-regular-languages|정규언어의 여집합, 교집합, 합집합]]의 (3)과 [[right-linear-grammars|오른쪽 선형 문법과 정규언어]]의 (3)에 의해 $R' = \{a, b, c\}^* - R$는 정규언어이고 문맥자유언어이다. $R$의 단어는 $a^ib^jc^k$ 꼴이고, $i, j, k$는 글자의 개수이므로 하나로 정해진다. 그것이 $\{a^nb^nc^n : n \ge 0\}$에 들지 않는 것은 $i \ne j$이거나 $j \ne k$일 때이다. 따라서 구하는 여집합은
+**(2)** $R = \{a\}^{\star}\{b\}^{\star}\{c\}^{\star}$라 하자. $R$는 정규표현식 $a^{\star}b^{\star}c^{\star}$가 나타내는 언어이므로 [[kleenes-theorem|클리니 정리]]의 (1)에 의해 정규언어이고, [[boolean-operations-on-regular-languages|정규언어의 여집합, 교집합, 합집합]]의 (3)과 [[right-linear-grammars|오른쪽 선형 문법과 정규언어]]의 (3)에 의해 $R' = \{a, b, c\}^* - R$는 정규언어이고 문맥자유언어이다. $R$의 단어는 $a^ib^jc^k$ 꼴이고, $i, j, k$는 글자의 개수이므로 하나로 정해진다. 그것이 $\{a^nb^nc^n : n \ge 0\}$에 들지 않는 것은 $i \ne j$이거나 $j \ne k$일 때이다. 따라서 구하는 여집합은
 $$
 \begin{aligned}
 R' &\cup \{a^ib^j : i \ne j\}\{c\}^{\star} \\

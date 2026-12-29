@@ -95,7 +95,7 @@ $$
 ## 예시와 반례
 
 :::example[$ww$를 정규언어로 걸러 내기]
-(3)은 (2)에서 바로 얻을 수도 있습니다. $R = \{a\}^{\star}\{b\}^{\star}\{a\}^{\star}\{b\}^{\star}$는 [[kleenes-theorem|클레이니 정리]]의 (1)에 의해 정규언어이고
+(3)은 (2)에서 바로 얻을 수도 있습니다. $R = \{a\}^{\star}\{b\}^{\star}\{a\}^{\star}\{b\}^{\star}$는 [[kleenes-theorem|클리니 정리]]의 (1)에 의해 정규언어이고
 $$
 \begin{aligned}
 &\{ww : w \in \{a, b\}^*\} \cap R \\
@@ -119,7 +119,7 @@ K = \{&a^ib^jc^kd^l : i, j, k, l \ge 0, \\
 $$
 라 합시다. $K$는 펌핑 보조정리의 조건을 $p = 1$로 만족합니다. $w \in K$, $w \ne \varepsilon$의 첫 글자를 $v$로, $w$의 나머지를 $z$로 두고 $u = x = y = \varepsilon$으로 둡니다. $w$가 $a$로 시작하면 $a$의 개수만 바뀌고 $j = k = l$은 그대로입니다. $a$로 시작하지 않으면 $i = 0$이고, 첫 글자를 되풀이하거나 지워도 여전히 $a$가 없는 $b^jc^kd^l$ 꼴입니다.
 
-그런데 $K$는 문맥자유가 아닙니다. $\{a\}\{b\}^{\star}\{c\}^{\star}\{d\}^{\star}$는 [[kleenes-theorem|클레이니 정리]]의 (1)에 의해 정규언어이고, $K$와의 교집합은 $\{ab^nc^nd^n : n \ge 0\}$입니다. $a$를 $\varepsilon$으로, $b, c, d$를 차례로 $a, b, c$로 보내는 준동형을 쓰면 $\{a^nb^nc^n : n \ge 0\}$이 됩니다. $K$가 문맥자유라면 교집합도, [[operations-on-context-free-languages|준동형의 상]]도 문맥자유이므로 (1)에 모순입니다.
+그런데 $K$는 문맥자유가 아닙니다. $\{a\}\{b\}^{\star}\{c\}^{\star}\{d\}^{\star}$는 [[kleenes-theorem|클리니 정리]]의 (1)에 의해 정규언어이고, $K$와의 교집합은 $\{ab^nc^nd^n : n \ge 0\}$입니다. $a$를 $\varepsilon$으로, $b, c, d$를 차례로 $a, b, c$로 보내는 준동형을 쓰면 $\{a^nb^nc^n : n \ge 0\}$이 됩니다. $K$가 문맥자유라면 교집합도, [[operations-on-context-free-languages|준동형의 상]]도 문맥자유이므로 (1)에 모순입니다.
 :::
 
 :::counterexample[길이의 조건을 쓰지 않으면]
