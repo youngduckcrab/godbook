@@ -1,0 +1,10 @@
+type: paper
+authors: [Abbas Khademi, Ava Azarshab]
+title: "The Duality Zoo: A Taxonomy of Dual Problems in Mathematical Optimization"
+edition: "arXiv:2612.41844v1 (2026-12-25)"
+year: 2026
+url: https://arxiv.org/abs/2612.41844
+arxiv: "2612.41844"
+access: open
+license: CC BY 4.0
+note: "인쇄 쪽 = PDF 쪽(첫 쪽에는 쪽 번호가 없다). 조사 논문이라 성질(Property)마다 증명이 없거나 몇 줄의 스케치만 있고, 예는 부록 C 에 있다. loc 은 '<절 번호 제목>, <번호>, p.<쪽>' 꼴로 적는다. 받은 PDF 의 sha256 은 af662f5548b73dfb083251d14df6d47d80b3e93371279d47c34186005a2e3f14 이다."

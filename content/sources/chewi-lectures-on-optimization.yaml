@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Sinho Chewi]
+title: "Lectures on Optimization"
+edition: "arXiv:2605.07006v1 (2026-05-07)"
+year: 2026
+url: https://arxiv.org/abs/2605.07006
+arxiv: "2605.07006"
+access: open
+license: "arXiv 비독점 배포 라이선스 (열린 라이선스가 아님)"
+note: "인쇄 쪽 = PDF 쪽. loc 은 '<절 번호 제목>, <번호>, p.<쪽>' 꼴로 적는다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 받은 PDF 의 sha256 은 9e28afeacb0121b79691fadc6af9c145ccd787bffd2cf9c3f2310806112e644b 이다."

@@ -1,0 +1,10 @@
+type: book
+authors: [İbrahim Güney]
+title: "Theory of Statistics: Axiomatic Foundations, Proofs and Computational Applications"
+edition: "2026년 10월 27일에 조판한 판"
+year: 2026
+publisher: 저자의 GitHub 저장소
+url: https://github.com/ibrahimguney/statistical-theory
+access: open
+license: "표시 없음 (저장소에 LICENSE 파일이 없고 책에 '© 2026 İbrahim Güney' 가 적혀 있다)"
+note: "저장소의 main.pdf(262쪽, sha256 a821e9efd4dda9cb883c92ce7da1e5f9d090ac03313d3340c5e553fb98154b27)를 기준으로 삼는다. 쪽수는 책에 인쇄된 쪽 번호이고 PDF 파일의 쪽 번호는 여기에 13을 더한 값이다. 정리·보조정리·따름정리·명제·예의 번호는 장마다 한 줄로 이어진다. 감마분포의 둘째 모수는 비율(rate)이다. 측도론을 쓰는 책이라 지배수렴 정리와 강한 큰 수의 법칙을 인용하고, 인수분해 정리의 연속인 경우와 지수족의 완비성(Theorem 10.7)은 증명을 다른 책에 맡긴다."

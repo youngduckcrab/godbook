@@ -1,0 +1,11 @@
+type: paper
+authors: [Sébastien Bubeck]
+title: "Convex Optimization: Algorithms and Complexity"
+edition: "arXiv:1405.4980v2 (2015-11-16)"
+year: 2015
+publisher: "Foundations and Trends in Machine Learning, Vol. 8, No. 3-4, 231–358"
+url: https://arxiv.org/abs/1405.4980
+arxiv: "1405.4980"
+access: open
+license: "arXiv 비독점 배포 라이선스 (열린 라이선스가 아님)"
+note: "arXiv 의 PDF 는 130쪽이고 인쇄 쪽 = PDF 쪽 + 227 이다(PDF 36쪽 = 인쇄 263쪽, PDF 49쪽 = 276쪽, PDF 119쪽 = 346쪽에서 확인). loc 은 '<절 번호 제목>, <번호>, p.<인쇄 쪽>' 꼴로 적는다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 받은 PDF 의 sha256 은 f6ce8bec9af0b47e098469cbe27b4820614fed0904d58028c9e05cc2e8e4ece3 이다."

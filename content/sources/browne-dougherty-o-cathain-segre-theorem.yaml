@@ -1,0 +1,10 @@
+type: paper
+authors: [Patrick J. Browne, Steven T. Dougherty, Padraig Ó Catháin]
+title: "Segre's theorem on ovals in Desarguesian projective planes"
+edition: "arXiv:2301.05171v1"
+year: 2023
+url: https://arxiv.org/abs/2301.05171
+arxiv: "2301.05171"
+access: open
+license: CC BY 4.0
+note: "13쪽. 인쇄 쪽과 PDF 쪽이 같다. 원소의 개수가 홀수인 유한체 위의 사영평면에서 점이 q + 1개인 오벌이 이차곡선이라는 세그레의 정리를 증명한다. 출처의 oval 은 어떤 직선과도 많아야 두 점에서 만나는 집합이고 점의 개수를 정하지 않는다(Definition 9). 받은 PDF 의 sha256 의 처음 16자: 4433777b63e25fc8."

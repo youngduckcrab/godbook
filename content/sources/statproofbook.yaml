@@ -1,0 +1,8 @@
+type: web
+authors: [Joram Soch 외]
+title: The Book of Statistical Proofs
+year: 2026
+url: https://github.com/StatProofBook/StatProofBook.github.io
+access: open
+license: CC BY-SA 4.0
+note: "위 GitHub 저장소의 묶음 파일(sha256 25a5a5f48ee8401e0493104c2eb4dac7a4ac54654c4c8dba336c08ec2a893275)을 기준으로 삼는다. 쪽수가 없다. 정의는 폴더 D 의, 증명은 폴더 P 의 파일 이름(예: P/norm-t)으로 위치를 적는다. 글마다 쓴 사람이 다를 수 있고 이름은 파일 머리에 있다."
