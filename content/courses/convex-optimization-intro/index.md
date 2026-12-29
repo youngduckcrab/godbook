@@ -5,10 +5,9 @@ summary: 볼록함수를 볼록집합 위에서 가장 작게 만드는 문제�
 level: undergrad
 order: 80
 track: 해석
-requires: [language-of-math, analysis-intro, riemann-integral, improper-integrals, series-and-power-series, linear-algebra, linear-algebra-2, linear-algebra-3, topology-intro, metric-spaces-and-completeness, multivariable-analysis, multivariable-analysis-2, differential-forms-and-stokes, convexity-and-linear-programming, ramsey-and-probabilistic-method, graph-theory-2, spectral-graph-theory, combinatorics-and-graphs, number-theory-3, complex-numbers, differential-geometry-of-surfaces]
+requires: [language-of-math, number-theory-intro, analysis-intro, riemann-integral, improper-integrals, series-and-power-series, linear-algebra, linear-algebra-2, linear-algebra-3, topology-intro, metric-spaces-and-completeness, multivariable-analysis, multivariable-analysis-2, differential-forms-and-stokes, convexity-and-linear-programming, ramsey-and-probabilistic-method, graph-theory-2, spectral-graph-theory, combinatorics-and-graphs, number-theory-3, complex-numbers, differential-geometry-of-surfaces, numerical-analysis-intro]
 status: in-progress
 planned_units:
-  - 부분기울기
   - 켤레함수와 펜셸 쌍대
   - 라그랑주 쌍대와 KKT 조건
   - 경사하강법과 가속
