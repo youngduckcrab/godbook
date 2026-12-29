@@ -121,6 +121,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 양자 정보와 양자 계산 입문 | [`quantum-information-intro.md`](conventions/quantum-information-intro.md) |
 | 가군 2: 텐서곱과 외대수 | [`modules-2.md`](conventions/modules-2.md) |
 | 계산 복잡도 입문 | [`computational-complexity-intro.md`](conventions/computational-complexity-intro.md) |
+| 블록 설계와 유한기하 | [`block-designs-and-finite-geometry.md`](conventions/block-designs-and-finite-geometry.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 

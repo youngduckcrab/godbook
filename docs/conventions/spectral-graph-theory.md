@@ -73,6 +73,7 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 초입방체는 그래프이고 **d차원 정육면체** [0, 1]^d(`polytope-face-examples` (2))는 다포체이다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 𝖥_N(`quantum-fourier-transform`)은 상수가 N^{-1/2} 이고 ℤ_N 위의 것이다. 이 강의의 𝖣𝖥 는 순서쌍 위의 것이다.
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 그 강의는 "불 함수"를 쓰지 않고 {0, 1}^n 에서 {0, 1} 로 가는 함수라 한다. 그 함수를 계산하는 **불 회로**(`boolean-circuit`)의 크기와 이 강의의 감도는 서로 인용하지 않는다.
+- 블록 설계와 유한기하(`block-designs-and-finite-geometry.md`)와 겹치는 것: **페일리 차이집합**(`paley-difference-set`)은 q ≡ 3 (mod 4)이고 페일리 그래프는 q ≡ 1 (mod 4)이다. 그 강의의 n 은 k − λ, k 는 블록의 크기이고 강한 정칙 그래프의 n, k 와 다르다. 설계와 직교 배열에서 얻는 강한 정칙 그래프는 `strongly-regular-graphs-from-designs` 에 있다.
 
 ## 증명되어 번호로 인용하는 것
 

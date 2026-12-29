@@ -101,6 +101,7 @@
 - **볼록다포체와 격자점 세기**(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 높이 h(P) 와 h-벡터 h(P), 순서격자와 격자점은 다른 말이다. 다포체의 면은 **면 순서격자** 𝓕(P) 를 이루고 그 뫼비우스 함수는 `mobius-function-of-the-face-lattice` 에 있다. 채색다항식의 음의 정수 값은 `chromatic-reciprocity`, 순서를 지키는 함수의 개수는 `order-polytope` 에 있다. 선형 확장의 방향은 이 강의의 것을 그대로 쓴다. 슈타이니츠의 보조정리(3차원 다포체의 개수)와 매클레인–슈타이니츠 교환은 다르다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **회로**(`quantum-circuit`)는 게이트의 열이고 매트로이드의 회로와 관계가 없다. 그 강의의 A_J 는 자리의 열 J 에 놓은 작용소이다.
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 불 **회로**(`boolean-circuit`)는 게이트의 목록이고 매트로이드의 회로와 관계가 없다. 유향그래프의 **고리**는 (v, v) 꼴의 화살표이다. 환원에 대하여 **아래로 닫혀 있다**는 것은 언어의 모임의 성질이고 시작 마디가 아니다.
+- 블록 설계와 유한기하(`block-designs-and-finite-geometry.md`)와 겹치는 것: 그 강의의 **파노 평면**(`block-design-examples` (2))의 블록 F_i 는 파노 매트로이드 F_7 과 글자가 같다. **라틴 방진의 횡단**(`orthogonal-latin-squares` (6))은 칸의 집합이고, 직교 배열 𝒜 는 횡단 매트로이드의 𝒜(부분집합의 열)와 다르다. 쌍대 설계는 쌍대 매트로이드와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 
