@@ -19,7 +19,7 @@ sources:
     checked: original
     note: "이 강의의 그래프 쪽 출처에서도 처음 돌아오는 치환을 찾았다. 검색어 'first return'(0건), 'induced permutation'(0건), 'dart'(1건, 참고문헌의 'dartmouth'), 'rotation'(6건, 모두 순환을 돌려 적는 뜻이나 그래프의 자기동형)이다. 이 항목은 회전계와 면의 증명이 쓰도록 이 사이트가 세운 것이다."
 status: reviewed
-review_note: "2026-12-15 자기 검토와 지휘자의 확인. 평면성은 회전계로 정의하고 그림과의 동치는 증명하지 않는다"
+review_note: "2026-12-15 자기 검토와 지휘자의 확인. 평면성은 회전계로 정의하고 이 강의에서는 그림과의 동치를 증명하지 않는다"
 added: 2026-12-15
 ---
 
