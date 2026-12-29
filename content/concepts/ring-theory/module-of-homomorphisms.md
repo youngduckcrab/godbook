@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 준동형 전체에 값마다의 덧셈과 (xφ)(m) = xφ(m) = φ(xm) 으로 정한 스칼라배를 주고, 앞뒤의 합성이 R-가군의 사상이며 서로 바뀐다는 것을 그림으로 적는다. 이것이 정의와 (1), (2)의 내용이고 출처는 확인을 적지 않는다. 출처의 기호 Hom_R(M, N) 을 이 사이트는 ModHom_R(M, N) 으로 쓴다."
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "2장 6절, p.61; 5장 2절, Fact 2.2, p.249"
+    loc: "2장 6절, p.61; 5장 2절, p.247, Fact 2.2, p.249"
     checked: original
-    note: "p.61 은 준동형의 가군 L_A(M, P) 와 쌍대 가군 L_A(M, A) 를 정하고 쌍대 가군을 M 에 별을 붙여 쓴다. 이 사이트는 체 위의 쌍대공간과 같은 기호 M^∨ 를 쓴다. Fact 2.2 는 유한생성 사영 가군에서 쌍대의 생성원과 이중 쌍대와의 동형을 말하며, (7)은 길이가 유한한 기저가 있는 가군에서만 말한다."
+    note: "p.61 은 준동형의 가군 L_A(M, P) 와 쌍대 가군 L_A(M, A) 를 정하고 쌍대 가군을 M 에 별을 붙여 쓴다. 이 사이트는 체 위의 쌍대공간과 같은 기호 M^∨ 를 쓴다. Fact 2.2 는 유한생성 사영 가군에서 쌍대의 생성원과 이중 쌍대와의 동형을 말하며, (7)은 길이가 유한한 기저가 있는 가군에서만 말한다. p.247 은 쌍대의 원소 α 와 y 가 주는 준동형 x ↦ α(x)y 를 텐서곱에서 나가는 사상 θ_{M,N} 의 값으로 적는다. (7)의 (iv)의 κ(f, y) 가 이 준동형이다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8.1.1절, p. 160–162, Example 8.1.1, Theorem 8.1.3, Theorem 8.1.4"
+    checked: original
+    note: "출처는 아벨군에서 말한다. Example 8.1.1 이 (3)의 (i)이고 Theorem 8.1.3 의 1 이 (4), 3 이 (5)의 (i)에서 아이디얼이 mℤ 인 경우이다. (5)의 (ii)와 (iii)의 결과는 p. 161–162 에 적혀 있으며, 출처는 (5)의 (ii)를 최대공약수가 나오는 완전열에서 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

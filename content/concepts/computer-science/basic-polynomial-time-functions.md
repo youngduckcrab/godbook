@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처가 드는 기본 함수는 0, 다음 수, ⌊x/2⌋, 2x, 사영, 2^{|x||y|}, 대소 비교, 경우 나누기이다. 이진 표기로 보면 ⌊x/2⌋와 2x 는 (1)의 마지막 글자 지우기와 글자 붙이기, 2^{|x||y|}은 길이의 곱을 적는 (2)의 (ii)에 해당한다."
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Machines/Turing/MultiTape/Combinators/TakeDropUnary.lean, Reverse.lean"
+    loc: "Complexity/Computability/Machines/Turing/MultiTape/Combinators/TakeDropUnary.lean, Reverse.lean; Complexity/Computability/Machines/Turing/MultiTape/Complexity/PolyTime/Nat.lean:84 (unary_add), 91 (unary_sub), 97 (unary_mul), 111 (unary_min), 117 (unary_max), 127 (unary_le), 175 (unary_pow), 183 (unary_eval)"
     checked: original
-    note: "출처는 1 의 줄로 적은 수만큼 앞에서 떼거나 버리는 기계와 뒤집는 기계를 직접 만든다. 이 항목은 재귀로 얻는다."
+    note: "출처는 1 의 줄로 적은 수만큼 앞에서 떼거나 버리는 기계와 뒤집는 기계를 직접 만든다. 이 항목은 재귀로 얻는다. Nat.lean 의 정리들은 1 의 줄로 적은 수의 덧셈, 뺄셈, 곱셈, 작은 것과 큰 것, 견주기, 거듭제곱, 다항식의 값이 다항 시간에 계산된다는 것으로, (2)의 (i)–(iv)와 (4)의 (i)에 해당한다."
   - ref: afp-cook-levin
-    loc: "Symbol_Ops.thy:267 (The length of the input), 789 (Stripping trailing symbols)"
+    loc: "Symbol_Ops.thy:267 (The length of the input), 789 (Stripping trailing symbols), 1067 (Writing arbitrary length sequences of the same symbol); Two_Four_Symbols.thy:22 (Encoding and decoding), 385 (Turing machines for encoding and decoding); Oblivious_Polynomial.thy:1156 (Polynomials of higher degree)"
     checked: original
-    note: "출처는 이런 일을 하는 기계를 직접 만든다. 길이를 재는 일과 끝에 이어진 같은 글자를 지우는 일이 (2)의 (i), (3)의 (iv)에 가깝다."
+    note: "출처는 이런 일을 하는 기계를 직접 만든다. 길이를 재는 일과 끝에 이어진 같은 글자를 지우는 일이 (2)의 (i), (3)의 (iv)에 가깝다. Two_Four_Symbols.thy 는 네 글자를 두 비트씩으로 옮기고 되돌리며, 이것은 (5)에서 블록의 길이가 2 인 경우이다. Oblivious_Polynomial.thy 는 정해 둔 차수의 다항식만큼 긴 같은 글자의 줄을 적는 기계를 만들며, (2)의 (iv)와 같은 발상이다."
+  - ref: barak-introduction-tcs
+    loc: "lec_05_infinite.md:636, #reglintimethm (Matching regular expressions in linear time)"
+    checked: original
+    note: "정규표현식 하나를 정하면 단어가 그것에 맞는지 선형 시간에 판정된다는 정리이다. (6)은 같은 언어들이 P 에 속한다는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

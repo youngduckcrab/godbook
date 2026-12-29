@@ -11,9 +11,9 @@ requires: [reachability-is-nl-complete, multihead-programs, log-space-reduction,
 proof: full
 sources:
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:30987–31054 (정리, 보조정리 둘, 증명)"
+    loc: "theory-of-computation-notes.tex:30987–31054 (정리, 보조정리 둘, 증명), 31076–31124 (풀이 예), 31244–31247, 31268–31271, 31273–31278, 31297–31300 (연습문제)"
     checked: original
-    note: "출처는 그래프의 도달 문제의 여집합이 NL 에 속함을 보이고 환원으로 옮긴다. 이 항목은 머리 프로그램의 배치에서 바로 센다. 걸음 수마다 다시 세는 방법은 같다."
+    note: "출처는 그래프의 도달 문제의 여집합이 NL 에 속함을 보이고 환원으로 옮긴다. 이 항목은 머리 프로그램의 배치에서 바로 센다. 걸음 수마다 다시 세는 방법은 같다. 예시 '네 꼭짓점에서 세기'는 꼭짓점 다섯 개의 그래프에서 같은 세기를 하는 출처의 풀이 예, 연습문제와 같은 발상이다. 반례 '수가 틀리면 틀린 답이 나온다'는 확인한 개수가 모자라도 통과시키면 어떤 답이 나오는지 묻는 출처의 연습문제와 같은 발상이다. NP 와 coNP 에 대하여 무엇이 남는지는 출처의 마지막 연습문제에서도 묻는다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Complexity/Classes/LogSpace/Complement.lean:53 (coNL), 74 (compl_mem_NL), 88 (NL_eq_coNL); Complexity/Foundations/Relation/InductiveCounting.lean (reachableWithin_succ, IsRoundList.mem_iff, exists_isRoundList); Complexity/Computability/Complexity/Problems/STCON/Completeness.lean:101 (compl_logSpaceComplete)"
     checked: original

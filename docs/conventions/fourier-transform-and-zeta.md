@@ -47,6 +47,7 @@
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 ζ_1, ζ_2 는 A_6 의 기약 지표이고 제타 함수와 다르다.
 - 베르누이 다항함수 Ber_n 은 수치해석 입문(`numerical-analysis-intro.md`)의 `bernoulli-polynomials` 에 있고, `zeta-at-even-integers` 의 b_k 와의 관계는 그 (5)이다. 베르누이 수의 기호는 없다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 𝖥_N 은 ℂ^{ℤ_N} 위의 유니터리이고 이 강의의 𝖥 와 글꼴이 같다. 지수의 부호도 반대로 + 이다. 두 관측량의 **불확정성 부등식**(`uncertainty-for-observables`)은 `heisenberg-uncertainty-principle` 과 다른 진술이다.
+- 가군 2(`modules-2.md`)와 겹치는 것: 세타 함수 𝖳(t) 와 그 강의의 텐서 대수 𝖳(M)(`tensor-algebra`)은 글꼴이 같다. 인자가 실수인지 가군인지로 가린다.
 
 ## 증명되어 번호로 인용하는 것
 

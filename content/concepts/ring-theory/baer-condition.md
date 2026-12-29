@@ -11,9 +11,9 @@ requires: [ideal, integers-modulo-n, module, submodule, module-homomorphism, ker
 proof: full
 sources:
   - ref: stacks-project-more-algebra
-    loc: "Injective modules 절(Section 01D8), Definition 0AVD, more-algebra.tex:13717–13722; Lemma 0AVF, 13786–13851"
+    loc: "Injective modules 절(Section 01D8), Definition 0AVD 와 이어지는 설명, more-algebra.tex:13717–13729; Lemma 0AVF, 13786–13851"
     checked: original
-    note: "Lemma 0AVF 의 (3)이 바에르 조건이고, 출처는 이것이 모든 가군의 모든 부분가군에서 준동형이 넓혀진다는 것(Definition 0AVD 의 단사 가군)과 같음을 초른의 보조정리로 증명한다. (2)와 (3)은 그 증명의 마지막 문단, 곧 원소 하나를 덧붙이는 단계이다. 여기서는 그 단계를 유한 번 되풀이하는 (4)까지만 싣고, 단사 가군이라는 말은 쓰지 않는다."
+    note: "Lemma 0AVF 의 (3)이 바에르 조건이고, 출처는 이것이 단사 가군이라는 것(Definition 0AVD)과 같음을 초른의 보조정리로 증명한다. Definition 0AVD 는 그 가군으로 가는 준동형을 만드는 함자가 완전하다는 것으로 정의하며, 바로 뒤의 설명이 이것을 부분가군에서 준동형이 넓혀진다는 말로 바꾼다. (2)와 (3)은 그 증명의 마지막 문단, 곧 원소 하나를 덧붙이는 단계이다. 여기서는 그 단계를 유한 번 되풀이하는 (4)까지만 싣고, 단사 가군이라는 말은 쓰지 않는다."
   - ref: mathlib4-modules
     loc: "Mathlib/Algebra/Module/Injective.lean:69–83, 257–368"
     checked: original

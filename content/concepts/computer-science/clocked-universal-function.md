@@ -11,11 +11,11 @@ summary: 기계의 부호와 입력과 1 의 줄로 적은 걸음 수를 받아,
 requires: [code-of-a-turing-machine, turing-machine, time-and-space-of-a-turing-machine, polynomial-time-function, closure-of-polynomial-time-functions, bounded-recursion-on-notation, basic-polynomial-time-functions, polynomial-time-list-operations, prime-number, well-ordering-principle, mathematical-induction]
 sources:
   - ref: barak-introduction-tcs
-    loc: "Timed Universal Turing Machine, lec_11_running_time.md:413–440, #timeduniversalTM"
+    loc: "Timed Universal Turing Machine, lec_11_running_time.md:413–440, #timeduniversalTM; lec_08_uncomputability.md:68, #universaltmthm"
     checked: original
-    note: "출처의 함수는 T 걸음 안에 멈추지 않으면 0 을 준다. 이 항목은 거부와 아직 멈추지 않은 것을 0 과 ε 으로 가른다. 걸음 수를 1 의 줄로 주는 것이 같다. 출처의 증명은 다른 계산 모형으로 옮겨 가는 개요이고, 이 항목은 배치의 부호를 재귀로 고쳐 간다."
+    note: "출처의 함수는 T 걸음 안에 멈추지 않으면 0 을 준다. 이 항목은 거부와 아직 멈추지 않은 것을 0 과 ε 으로 가른다. 걸음 수를 1 의 줄로 주는 것이 같다. 출처의 증명은 다른 계산 모형으로 옮겨 가는 개요이고, 이 항목은 배치의 부호를 재귀로 고쳐 간다. lec_08 의 정리는 걸음 수의 제한이 없는 보편 기계이다."
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Machines/Turing/MultiTape/Universal/PolyTime.lean:252 (computableInPolyTime_universal); Universal/Basic.lean (SCfg, step, simulate); Universal/Bound.lean (length_eCfg_iterate_le)"
+    loc: "Complexity/Computability/Machines/Turing/MultiTape/Universal/PolyTime.lean:252 (computableInPolyTime_universal); Universal/Basic.lean:91 (SCfg), 185 (step), 208 (simulate); Universal/Bound.lean:259 (length_eCfg_iterate_le)"
     checked: original
     note: "출처도 배치의 부호와 한 걸음 함수를 정하고, 걸음마다 부호의 길이를 부호의 길이와 입력의 길이와 걸음 수로 어림한 뒤 되풀이한다. 출처의 기계는 테이프가 여러 개이고 출력까지 준다."
   - ref: cutesurtr-theory-of-computation-notes

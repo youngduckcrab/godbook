@@ -79,6 +79,7 @@
 - **잔류유한군**은 `free-groups-are-residually-finite` 에서만 쓴다. 정규닫힘·정규형·정규 피복·정규부분군의 "정규"는 서로 다른 말이다.
 - **D_∞ 와 D**: 정보이론의 상대 엔트로피 \operatorname{D}(p‖q) 는 무한 이면체군 \operatorname{D}_∞ 와 같은 곧은 글자이지만 늘 두 분포를 붙여 쓴다(`information-theory-intro.md`).
 - 동역학계 입문(`dynamical-systems-intro.md`)의 **낱말**은 글자 1, …, N 의 유한한 열이고 줄이기와 역글자가 없다. 추이적도 거기서는 사상의 성질이다.
+- 가군 2(`modules-2.md`)와 겹치는 것: 군의 **유한 표시**와 그 강의의 유한 표시 가군(`finitely-presented-module`)은 다른 정의이다. 생성나무 𝖳 와 텐서 거듭제곱 𝖳^k(M), 텐서 대수 𝖳(M) 은 글꼴이 같다.
 
 ## 증명되어 번호로 인용하는 것
 

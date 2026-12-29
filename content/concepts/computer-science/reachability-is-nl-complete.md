@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 기계의 배치를 꼭짓점으로 하고 수용하는 배치가 하나라고 가정한다. 이 항목은 머리 프로그램의 배치에 번호를 붙이고, 수용하는 배치마다 새 꼭짓점 하나로 가는 화살표를 둔다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:30857–30905 (NL 완전의 정의, PATH 의 NL 완전성, NL ⊆ P)"
+    loc: "theory-of-computation-notes.tex:30539–30565 (PATH 와 그것이 NL 에 속한다는 것), 30857–30905 (NL 완전의 정의, PATH 의 NL 완전성, NL ⊆ P), 30712–30715, 30726–30730, 31238–31242, 31293–31295 (연습문제)"
     checked: original
-    note: "NL ⊆ P 를 도달 문제가 다항 시간에 풀린다는 것과 환원에서 얻는 길이 같다."
+    note: "NL ⊆ P 를 도달 문제가 다항 시간에 풀린다는 것과 환원에서 얻는 길이 같다. 출처는 수용하는 배치를 하나로 만들어 두고 환원하며, 걷기에 걸음 수의 계수기를 두어 모든 갈래가 멈추게 한다. 확인 질문 '걷는 동안 지나온 꼭짓점을 모두 적어 두면 어떻게 될까요?'는 지나온 꼭짓점의 목록을 적는 알고리즘의 틀린 곳을 찾는 출처의 연습문제와, 확인 질문 '걷기에서 고르는 일이 영원히 이어질 수도 있을까요?'는 고리가 있는 배치의 그래프에서 끝나지 않는 갈래를 묻는 출처의 연습문제와 같은 발상이다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Complexity/Problems/STCON/Completeness.lean:69 (mem_NL), 75 (logSpaceReducible_of_mem_NL), 90 (logSpaceComplete), 108 (mem_L_iff_forall_NL_eq_L); Complexity/Computability/Complexity/Classes/LogSpace/PolyTime.lean:57 (NL_subset_P)"
     checked: original

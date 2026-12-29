@@ -16,7 +16,7 @@ sources:
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Complexity/Classes/Time.lean:159 (DTIME), 190 (setOf_mem_DTIME_of_computableInO), 207 (DTIME_mono_of_le_mul_add), 217 (computableInO_indicator_of_mem_DTIME), 341 (mem_P_iff_exists_mem_DTIME)"
     checked: original
-    note: "DTIME 을 c₁·t(n) + c₂ 걸음으로 정의하는 것이 이 항목과 같다. (3)의 (i)은 DTIME_mono_of_le_mul_add, (1)의 (iii)과 (iv)에 가까운 것은 computableInO_indicator_of_mem_DTIME 과 setOf_mem_DTIME_of_computableInO 이다. 출처는 테이프 글자를 두 글자로 고정한다."
+    note: "출처는 DTIME 을 c₁·t(n) + c₂ 걸음으로 정의하고 두 상수를 따로 둔다. 이 항목은 상수 C 하나를 두 자리에 쓴다. 출처에서 n 은 대상을 0, 1 의 단어로 부호화한 것의 길이이고, 답은 기계가 출력하는 참·거짓이며, 테이프 글자는 두 글자로 고정한다. 이 항목은 수용 상태와 거부 상태로 답한다. (3)의 (i)은 DTIME_mono_of_le_mul_add, (3)의 (iii)은 mem_P_iff_exists_mem_DTIME 에 해당한다. 190 행과 217 행은 특성함수가 O(t) 시간에 계산되는 것과 DTIME 에 속하는 것을 잇는 정리이고, 멈춤 상태로 답하는 기계를 다루는 (1)의 (iii), (iv)와는 다르다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
     loc: "Grundlagen, 02_komplexitaet.tex:22–36 (Zeitbedarf, Platzbedarf), 40–70 (Komplexitätsklassen)"
     checked: original

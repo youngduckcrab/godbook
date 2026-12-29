@@ -35,6 +35,7 @@
 - **부호와 H 의 다른 뜻**: 정보이론의 글자 부호·채널 부호는 기호열의 부호(code)와 다르고, 엔트로피 \operatorname{H}(p), \operatorname{H}(X) 는 같은 곧은 글자인 정지 관계 \mathrm{H} 와 다르다(`information-theory-intro.md`).
 - 게임이론 입문(`game-theory-intro.md`)의 협조 게임 w 를 책들이 **특성함수**라 부르지만 이 강의의 특성함수 χ_R, χ_A 와 다르다. Uni(A)(봉우리가 하나인 선호)와 보편 함수 Univ_k 도 다르다.
 - 오토마타와 형식언어(`automata-and-formal-languages.md`)의 "계산 기록"은 계수기 기계의 배치를 이어 적은 단어이고 T 관계의 기록(수)과 다르다. 부분 재귀 함수를 계수기 기계로 계산하는 것은 그 강의 `counter-machines-compute-partial-recursive-functions` 에 있다.
+- 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 부분 재귀 함수가 튜링 기계로 계산되는 부분함수와 같다는 것은 그 강의 `turing-machines-and-partial-recursive-functions` (2)에서 증명된다. "계산 가능"의 정의는 그대로 재귀 함수이다. 언어의 모임 𝖯 는 산세리프이고 부분 재귀 함수의 모임 \operatorname{P} 와 다르다. 그 강의의 **증명서**는 계산 가능 열거 집합의 증인과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -11,13 +11,13 @@ requires: [injective-surjective-bijective, integers-modulo-n, field, integral-do
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Flat modules and flat ring maps 절(Section 00H9), Definition 00HB, algebra.tex:8627–8649; Lemma 0BBY 와 Lemma 00HC, algebra.tex:8650–8711; Lemma 00HI, algebra.tex:8895–8907; Lemma 00HT 의 (1)과 (2), algebra.tex:9202–9208"
+    loc: "Flat modules and flat ring maps 절(Section 00H9), Definition 00HB, algebra.tex:8627–8645; Lemma 0BBY, algebra.tex:8650–8664; Lemma 05UT, algebra.tex:8666–8676; Lemma 00HC, algebra.tex:8678–8712; Lemma 00HI, algebra.tex:8895–8907; Lemma 00HT 의 (1)과 (2), algebra.tex:9202–9208"
     checked: original
-    note: "출처는 모든 완전열을 보존한다는 (1)의 (ii)를 정의로 삼고, 단사를 보존한다는 조건이 이것과 같음은 Lemma 00HD 의 증명에서 보인다. (6)의 (i)과 (ii), (7)의 (ii), (8)의 (ii)가 이 보조정리들에 해당한다. 출처는 쌍극한의 완전성을 쓰지만 (1)의 (iv)의 증명은 텐서 하나가 0 이 되는 유한 증거만 쓴다."
+    note: "출처는 모든 완전열을 보존한다는 (1)의 (ii)를 정의로 삼고, 단사를 보존한다는 조건이 이것과 같음은 Lemma 00HD 의 증명에서 보인다. 00HI 가 (6)의 (i), 00HC 가 (6)의 (ii), 00HT 의 (1)과 (2)가 (7)의 (i)과 (ii), 0BBY 가 (8)의 (ii)에 해당한다. 05UT 는 평탄 가군들의 유향계의 쌍극한이 평탄하다는 것으로, 부분가군의 합집합에서는 (5)와 겹친다. 출처는 쌍극한의 완전성을 쓰지만 (1)의 (iv)의 증명은 텐서 하나가 0 이 되는 유한 증거만 쓴다."
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "8장 1절, 보기 2)와 3), p.447; 직합에 관한 문장, p.448; Fact 1.6, p.448; Theorem 1.11, Corollary 1.12, Corollary 1.14, p.451"
+    loc: "8장 1절, 보기 1), p.446; 보기 2), 3), 5), p.447; 직합에 관한 문장, p.448; Fact 1.6, p.448; Theorem 1.11, Corollary 1.12, Corollary 1.14, p.451; Corollary 1.15, p.452; Exercise 16, p.476–477"
     checked: original
-    note: "출처는 원소 사이의 관계식으로 평탄 가군을 정의하고 Theorem 1.11 에서 단사와 완전열의 보존이 그것과 같음을 보인다. 보기 2)가 (5)에서 부분가군들이 서로를 품으며 커지는 경우, 보기 3)이 (8)의 (iii), Corollary 1.12 가 (4), Corollary 1.14 가 (8)의 (ii)의 일반형이다."
+    note: "출처는 원소 사이의 관계식으로 평탄 가군을 정의하고 Theorem 1.11 에서 단사와 완전열의 보존이 그것과 같음을 보인다. 보기 1)은 유한한 기저가 있는 경우의 (3), 보기 2)는 (5)에서 평탄한 부분가군들 가운데 어느 둘도 그 가운데 하나에 함께 들어가는 경우, 보기 3)은 (8)의 (iii), 보기 5)는 (9)의 두 부정원이 생성한 아이디얼이다. Fact 1.6 이 (7)의 (i)과 (iii), Theorem 1.11 의 조건 3 이 (8)의 (i)의 동형, Corollary 1.12 가 (4), Corollary 1.14 가 (8)의 (ii)의 일반형, Corollary 1.15 가 (6)의 (i)이다. Exercise 16 은 임의의 집합을 번호로 쓰는 직합을 만들며 (3)과 (4)의 무한 직합에 해당한다."
   - ref: mathlib4-modules
     loc: "Mathlib/RingTheory/Flat/Basic.lean:92–122"
     checked: original

@@ -87,6 +87,7 @@
 - **멈춤 시각**(`optional-stopping-theorem`)은 계산 가능성의 정지 문제, 정보이론의 멈춤과 다르다. **둡의 최대 부등식**(`doob-maximal-inequality`)은 회로망의 최대 원리와 다르다.
 - **회로망의 리우빌 성질**(`bounded-harmonic-functions-on-recurrent-networks` 의 별칭)은 "유계인 조화함수는 상수"이다. 복소해석과 조화함수의 리우빌 정리, 리우빌 수와 다르다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: D_r(o) 와 마방진의 다포체 D_r(`magic-square-counting`)은 다르다.
+- 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 불 **회로**는 회로망과 관계없다. 언어의 모임 𝖫 은 첨자가 없고 여기의 𝖫_{2m} 과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

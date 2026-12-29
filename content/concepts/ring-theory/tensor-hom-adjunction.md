@@ -11,9 +11,9 @@ requires: [injective-surjective-bijective, inverse-function, category, functor, 
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Tensor products 절(Section 00CV), Lemma 00DE, algebra.tex:1905–1931"
+    loc: "Tensor products 절(Section 00CV), Lemma 00DE, algebra.tex:1905–1931; Lemma 00DD 의 첫째 증명, algebra.tex:1945–1950"
     checked: original
-    note: "출처는 세 가군에 대하여 두 준동형 가군이 동형이라고 진술하고, 쌍선형사상을 거쳐 서로 짝짓는다. (1)의 증명은 같은 짝짓기를 가군의 쌍선형사상과 텐서곱의 보편 성질에서 읽는다. 출처는 짝짓기가 자연스럽다고 말하고 확인을 적지 않는다. (2)가 그 확인이다."
+    note: "출처는 세 가군에 대하여 두 준동형 가군이 동형이라고 진술하고, 쌍선형사상을 거쳐 서로 짝짓는다. (1)의 증명은 같은 짝짓기를 가군의 쌍선형사상과 텐서곱의 보편 성질에서 읽는다. 출처는 짝짓기가 자연스럽다고 말하고 확인을 적지 않는다. (2)가 그 확인이다. Lemma 00DD 의 첫째 증명은 이 동형에서 N 과의 텐서곱이 N 에서 나가는 준동형의 가군을 만드는 함자의 왼쪽 수반이라고 말한다. (4)는 이것을 집합 𝔘 안에 사본이 주어진 경우에 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

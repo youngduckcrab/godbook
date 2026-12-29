@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "00HL 이 (1)의 완전열이고, 자유 가군에서 오는 전사와 그 핵으로 만든 그림에 뱀 보조정리를 쓰는 증명도 같다. 00HM 이 (2)이며 출처는 아이디얼 판정으로 증명한다. 00HT 의 (3), (4)가 국소 판정이고 환에 극대 조건을 두지 않는다. 이 항목은 이 사이트의 국소-대역 정리가 극대 조건 아래의 것이어서 (4)의 (ii)에 그 가정을 둔다. 00NX 의 (2)와 (5)가 같다는 것에서 유한 표시를 극대 조건과 유한생성으로 바꾸면 (5)의 (ii)이다."
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "8장 1절, 1.8, p.449; Theorem 1.16, p.452–454"
+    loc: "8장 1절, Proposition 1.5, p.448; 1.8, p.449; Theorem 1.16, p.452–454"
     checked: original
-    note: "Theorem 1.16 의 1 이 (1)의 (i), 2 와 3 이 (2)이고, 4 의 a ⇒ b 를 원소로 적으면 가운데 가군이 평탄하고 I 가 유한생성일 때의 (1)의 (ii)이다. 출처의 1 의 증명은 텐서곱하는 가군이 유한생성인 경우를 먼저 하고 일반의 경우를 거기로 줄인다. 1.8 이 극대 아이디얼마다의 판정이다."
+    note: "Theorem 1.16 의 1 이 (1)의 (i), 2 와 3 이 (2)이고, 4 의 a ⇒ b 를 원소로 적으면 가운데 가군이 평탄하고 I 가 유한생성일 때의 (1)의 (ii)이다. 출처의 1 의 증명은 텐서곱하는 가군이 유한생성인 경우를 먼저 하고 일반의 경우를 거기로 줄인다. Proposition 1.5 는 양 끝이 평탄하면 가운데가 평탄하다는 (2)의 한 방향을 관계식으로 증명한다. 1.8 이 극대 아이디얼마다의 판정이다."
   - ref: mathlib4-modules
     loc: "Mathlib/RingTheory/Flat/Localization.lean:67–79"
     checked: original

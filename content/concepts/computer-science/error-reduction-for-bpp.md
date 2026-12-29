@@ -10,17 +10,17 @@ summary: 무작위 판정을 새 동전으로 되풀이하면 틀릴 확률이 �
 requires: [randomized-polynomial-time, polynomial-time-function, closure-of-polynomial-time-functions, basic-polynomial-time-functions, polynomial-time-list-operations, bounded-recursion-on-notation, time-and-space-of-a-turing-machine, counting-by-fibres, disjoint-union-count, number-of-functions, power-of-a-real-number, bernoulli-inequality, archimedean-property, prime-number, well-ordering-principle, order-properties-of-reals]
 sources:
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Complexity/Classes/BPP/Amplification.lean:104 (BoundedErrorAt.repeatMajority), 159 (SolvesWithBoundedError.repeatMajority), 198 (mem_BPP_iff_forall_decidesWithErrorExponent); Complexity/Computability/Complexity/Classes/RP.lean:217 (SolvesWithOneSidedError.repeatAny), 304 (mem_RP_iff_forall_decidesWithOneSidedErrorExponent); Complexity/Computability/Complexity/Classes/RepeatedTrials.lean:92 (repeatMajority), 125 (repeatAny); Complexity/Foundations/Combinatorics/MajorityVote.lean:66, 98 (two_pow_mul_eight_pow_lt)"
+    loc: "Complexity/Computability/Complexity/Classes/BPP/Amplification.lean:104 (BoundedErrorAt.repeatMajority), 159 (SolvesWithBoundedError.repeatMajority), 198 (mem_BPP_iff_forall_decidesWithErrorExponent); Complexity/Computability/Complexity/Classes/RP.lean:217 (SolvesWithOneSidedError.repeatAny), 304 (mem_RP_iff_forall_decidesWithOneSidedErrorExponent); Complexity/Computability/Complexity/Classes/RepeatedTrials.lean:92 (repeatMajority), 125 (repeatAny); Complexity/Foundations/Combinatorics/MajorityVote.lean:66 (card_filter_card_filter_le_le), 98 (two_pow_mul_eight_pow_lt)"
     checked: original
     note: "오류 1/3 에서 시작해 12q(n)번의 다수결로 오류를 1/2^{q(n)} 이하로 줄인다. 이 항목의 (5)에서 K = 6s 로 두는 것과 2 · 8^6 < 9^6 을 쓰는 것이 같다. 이 항목은 되풀이의 횟수를 K(n) 으로 두고, 오류 ε 을 남긴 식을 먼저 증명한다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:32870–32899 (Amplification for two-sided error), 32901–32909 (한쪽 오류)"
+    loc: "theory-of-computation-notes.tex:32870–32899 (Amplification for two-sided error), 32901–32909 (한쪽 오류), 32911–32949 (오류 1/3 에서 0.01 이하로), 33201–33209 (주의)"
     checked: original
-    note: "2k 번의 다수결의 오류가 (4ε(1−ε))^k 이하라는 어림과, 틀린 자리의 집합마다 확률을 어림하고 그 개수를 2^{2k} 로 어림하는 증명이 (4)와 같다. RP 에서 t 번 되풀이하면 놓칠 확률이 1/2^t 이하라는 설명이 있다."
+    note: "2k 번의 다수결의 오류가 (4ε(1−ε))^k 이하라는 어림과, 틀린 자리의 집합마다 확률을 어림하고 그 개수를 2^{2k} 로 어림하는 증명이 (4)와 같다. RP 에서 t 번 되풀이하면 놓칠 확률이 1/2^t 이하라는 설명이 있다. 예시 '오류 3분의 1 에서 시작한 다수결'의 K = 40 인 줄의 어림 (8/9)^40 은 32911 줄의 예의 값과 같다. 반례 '양쪽 오류에 한 번이라도 규칙을 쓰면'은 33201–33209 줄의 주의와 같은 내용이다."
   - ref: barak-introduction-tcs
-    loc: "lec_17_model_rand.md:200 (#amplificationthm); lec_16_randomized_alg.md:184 (#amplifyalg)"
+    loc: "lec_17_model_rand.md:200 (#amplificationthm); lec_16_randomized_alg.md:127–133 (한쪽 오류의 되풀이), 173–180 (양쪽 오류), 184 (#amplifyalg)"
     checked: original
-    note: "여러 번 되풀이한 다수결의 오류를 체르노프 부등식으로 어림한다. 맞힐 확률이 1/2 + 1/p(n) 이상(p 는 다항식)이기만 해도 된다는 더 일반적인 진술이고, 이 항목의 (6)은 오류의 상한이 상수인 경우만 다룬다. 이 항목은 체르노프 부등식을 쓰지 않고 개수를 직접 센다."
+    note: "여러 번 되풀이한 다수결의 오류를 체르노프 부등식으로 어림한다. 맞힐 확률이 1/2 + 1/p(n) 이상(p 는 다항식)이기만 해도 된다는 더 일반적인 진술이고, 이 항목의 (6)은 오류의 상한이 상수인 경우만 다룬다. 이 항목은 체르노프 부등식을 쓰지 않고 개수를 직접 센다. 반례 '양쪽 오류에 한 번이라도 규칙을 쓰면'은 lec_16 의 178 줄과 같은 내용이다. 확인 질문 '문턱이 1/100 과 0 인 판정을 (6)의 (i)로 바꾸려면 몇 번 되풀이하면 될까요?'는 성공할 확률이 1/k 이면 k 번쯤 되풀이해 실패할 확률을 1/2 이하로 만드는 lec_16 의 129–133 줄의 셈과 같은 발상이다."
 proof: full
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"

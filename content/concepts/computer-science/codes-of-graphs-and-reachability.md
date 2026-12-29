@@ -15,17 +15,17 @@ sources:
     checked: original
     note: "출처도 유향그래프를 꼭짓점의 개수와 행마다 늘어놓은 0, 1 의 표로 적고 고리를 허용하며, 길이 0 인 길을 도달하는 길로 센다. 출처는 개수와 두 꼭짓점을 앞에 한꺼번에 적고 0 으로 끊지만, 이 항목은 표까지 적은 부호 뒤에 두 꼭짓점을 붙이고 # 로 끊는다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:24550–24596 (Reachability in a directed graph)"
+    loc: "theory-of-computation-notes.tex:24550–24602 (Reachability in a directed graph), 16840 (Encoding a finite graph as a string)"
     checked: original
-    note: "표시를 넓혀 가는 방법으로 도달 문제가 P 에 속한다는 것을 보인다. (3)의 증명은 같은 생각을 다항 시간 함수의 되풀이로 적은 것이다."
+    note: "표시를 넓혀 가는 방법으로 도달 문제가 P 에 속한다는 것을 보인다. (3)의 증명은 같은 생각을 다항 시간 함수의 되풀이로 적은 것이다. 16840 행은 그래프를 꼭짓점의 목록과 변의 목록으로 적는 부호이고, 이 항목은 표로 적는다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
     loc: "02_komplexitaet.tex:271–300 (Grapherreichbarkeitsproblem (GAP)와 그 뒤의 Bem)"
     checked: original
     note: "도달 문제의 정의와, 너비 우선 탐색으로 P 에 속한다는 언급이 있다."
   - ref: barak-introduction-tcs
-    loc: "lec_00_1_math_background.md:424–432 (Directed graphs), 386 (가장 짧은 길)"
+    loc: "lec_00_1_math_background.md:424–432 (Directed graphs), 386 (가장 짧은 길); lec_02_representation.md:937–942 (Representing graphs); lec_10_efficient_alg.md:528 (#reduceP)"
     checked: original
-    note: "유향그래프를 꼭짓점의 집합과 순서쌍의 집합으로 정의한다. 출처의 길은 길이가 1 이상이지만 이 항목의 걸음은 길이 0 을 허용한다."
+    note: "유향그래프를 꼭짓점의 집합과 순서쌍의 집합으로 정의한다. 출처의 길은 길이가 1 이상이지만 이 항목의 걸음은 길이 0 을 허용한다. lec_02 는 유향그래프를 행렬의 성분을 늘어놓은 길이 n² 의 0, 1 의 단어로 적고, 그래프는 변마다 두 방향의 화살표를 두어 유향그래프로 바꾼다. 이 항목의 부호와 D_G 도 이와 같다. lec_10 의 연습문제는 이분 그래프인지를 다항 시간에 판정할 수 있다는 (4)를 사실로 적어 두고 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

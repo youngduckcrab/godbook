@@ -11,17 +11,17 @@ requires: [clocked-universal-function, code-of-a-turing-machine, single-tape-sim
 proof: full
 sources:
   - ref: barak-introduction-tcs
-    loc: "lec_11_running_time.md:444 (#time-hierarchy-thm), 454–461 (#hierarchytoyrem), 535–546 (#PvsEXPexercise); lec_13_Cook_Levin.md:202–208"
+    loc: "lec_11_running_time.md:444 (#time-hierarchy-thm), 455–461 (#hierarchytoyrem), 476–533 (증명), 535–547 (#PvsEXPexercise 와 풀이); lec_13_Cook_Levin.md:202–208; lec_08_uncomputability.md:225–245 (#uncomputable-func)"
     checked: original
-    note: "출처의 정리는 걸음 수 T(n) 과 T(n)·log n 을 가르는 더 정밀한 꼴이고 NAND-RAM 프로그램으로 증명한다. 이 항목은 튜링 기계로 하고, 걸음 수의 차이를 넉넉히 둔 꼴만 증명한다. 출처는 부호 뒤에 1 을 많이 붙인 입력을 쓰고, 이 항목은 0 을 붙인다. (4)는 lec_13 의 같은 자리에 있다."
+    note: "출처의 정리는 걸음 수 T(n) 과 T(n)·log n 을 가르는 더 정밀한 꼴이고 NAND-RAM 프로그램으로 증명한다. 이 항목은 튜링 기계로 하고, 걸음 수의 차이를 넉넉히 둔 꼴만 증명한다. 출처는 부호 뒤에 1 을 많이 붙인 입력을 쓰고, 이 항목은 0 을 붙인다. (4)는 lec_13 의 같은 자리에 있다. 반례 '시계를 아예 떼면'은 #uncomputable-func 의 함수, 곧 기계의 부호에서 그 기계의 답을 뒤집는 함수와 같은 발상이다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Complexity/Classes/Hierarchy/Time.lean:242 (timeDiagonal), 316 (setOf_timeDiagonal_notMem_DTIME_of_frequently_le), 385 (DTIME_ssubset_DTIME_of_clock); Hierarchy/Polynomial.lean:124 (DTIME_pow_ssubset_DTIME_pow); EXP.lean:153 (setOf_diagonal_mem_EXP), 161 (P_ssubset_EXP)"
     checked: original
-    note: "Hierarchy/Polynomial.lean 과 EXP.lean 도 Classes 폴더 아래의 파일이다. (1)의 조건을 모든 긴 길이가 아니라 얼마든지 긴 어떤 길이에서만 요구하는 것이 316 줄의 정리와 같다. 출처의 대각 함수는 부호가 입력에 견주어 짧을 때만 답을 뒤집는다. 출처는 지수 a < b 마다 DTIME(n^a) 와 DTIME(n^b) 가 다르다는 것까지 증명하고, 이 항목은 a 마다 그런 b 가 있다는 것만 증명한다."
+    note: "Hierarchy/Polynomial.lean 과 EXP.lean 도 Classes 폴더 아래의 파일이다. (1)의 조건을 모든 긴 길이가 아니라 얼마든지 긴 어떤 길이에서만 요구하는 것이 316 줄의 정리와 같다. 출처의 대각 함수는 부호가 입력에 견주어 짧을 때만 답을 뒤집는다. 출처는 1 이상인 지수 a < b 마다 DTIME(n^a) 와 DTIME(n^b) 가 다르다는 것까지 증명하고, 이 항목은 a 마다 그런 b 가 있다는 것만 증명한다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:31534 (Time hierarchy), 31561 (따름정리)"
+    loc: "theory-of-computation-notes.tex:31534 (Time hierarchy), 31561 (따름정리), 31575–31605 (n² 과 n³ 의 예), 31730–31733, 31741–31747 (연습문제)"
     checked: original
-    note: "출처는 t(n) 과 t(n)/log t(n) 을 가르는 꼴을 말한다. 부호 뒤에 글자를 붙여 길이를 늘리고 답을 뒤집는 증명의 길이 같다."
+    note: "출처는 t(n) 과 t(n)/log t(n) 을 가르는 꼴을 말한다. 부호 뒤에 글자를 붙여 길이를 늘리고 답을 뒤집는 증명의 길이 같다. 확인 질문 '시계를 n 의 네제곱으로 하면 대각 언어가 DTIME(n) 을 벗어난다는 것을 (1)에서 알 수 있을까요? 제곱으로 하면 어떨까요?'는 정해진 두 상한이 정리의 가정에 맞는지를 따지는 31575 줄의 예와 연습문제들과 같은 발상이다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
     loc: "02_komplexitaet.tex:597 (Zeithierarchiesatz), 606 (따름정리)"
     checked: original

@@ -11,13 +11,13 @@ requires: [mathematical-induction, integers-modulo-n, field, ideal, ideal-genera
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Flat modules and flat ring maps 절(Section 00H9), Lemma 00HD, algebra.tex:8713–8861"
+    loc: "Flat modules and flat ring maps 절(Section 00H9), Lemma 00HD, algebra.tex:8714–8861"
     checked: original
     note: "(2)의 (i), (ii), (iii)이 같다는 것이 이 보조정리이다. 출처는 가군을 유한생성 부분가군의 쌍극한으로 보아 줄이고, 자유 가군 Rⁿ 의 부분가군에서 n 에 관한 귀납으로 아이디얼의 경우에 이른다. 여기서는 쌍극한 대신 부분가군에 원소를 하나씩 덧붙이는 (1)을 되풀이한다."
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "8장 1절, Theorem 1.11, p.451"
+    loc: "8장 1절, 보기 5), p.447; Theorem 1.11, p.451; 8장 2절, Theorem 2.3, p.456"
     checked: original
-    note: "출처의 조건 3 이 유한생성 아이디얼 b 마다 b ⊗ M → M 이 단사라는 (2)의 (iv)이고, 조건 4 가 모든 부분가군의 포함 함수에 대한 조건이다. 출처는 텐서가 0 이 되는 조건을 거쳐 둘을 잇는다."
+    note: "출처의 조건 3 이 유한생성 아이디얼 b 마다 b ⊗ M → M 이 단사라는 (2)의 (iv)이고, 조건 4 가 모든 부분가군의 포함 함수에 대한 조건이다. 출처는 텐서가 0 이 되는 조건을 거쳐 둘을 잇는다. Theorem 2.3 은 모든 가군이 평탄한 환을 특징짓는 정리이고 (5)는 체의 경우이다. 두 부정원이 생성한 아이디얼이 꼬임 없지만 평탄하지 않다는 것은 보기 5)에 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

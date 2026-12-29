@@ -44,6 +44,7 @@
 - 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: 그 강의의 `lexicographic-order-on-complex-numbers` 가 **복소수**의 사전식 순서(실수부 먼저)에 같은 기호 ≺_lex, ⪯_lex 를 쓴다. 이 강의의 ⪯_lex 는 지수 벡터의 순서이다. "힐베르트의 보조정리"(지수함수의 값의 합)는 힐베르트 영점정리와 다르다. 아무 체 위의 약한·강한 영점정리는 가환대수 입문(`commutative-algebra-intro.md`)에 `weak-nullstellensatz-over-an-arbitrary-field`, `strong-nullstellensatz-over-an-arbitrary-field` 로 따로 있다(이 강의의 것은 ℂ 위).
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)과 겹치는 것: 그 강의의 7단원이 이 강의의 대칭다항식과 𝔢_k 를 쓴다(s_{(1ⁿ)} = 𝔢_n). 지수 벡터와 합성열은 같은 자료이고, |λ| 는 항의 합이다. ν ≺ λ(가로 띠를 줄인 기호)는 단항식 순서가 아니다. 게임이론 입문(`game-theory-intro.md`)의 𝐮_T 는 𝐮_k 와 다르다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: P_J 는 그 강의에서 J 의 부등식이 모두 등호인 점 전체이다(`faces-by-active-inequalities`). supp λ 는 극점의 집합, supp s 는 ℤ^N 의 부분집합이다.
+- 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 그 강의의 단어의 **사전순**(`polynomial-size-circuits`)은 길이가 짧은 것을 먼저 놓고, 이 강의의 사전식 순서는 길이가 같은 지수 벡터의 것이다.
 
 ## 증명되어 번호로 인용하는 것
 

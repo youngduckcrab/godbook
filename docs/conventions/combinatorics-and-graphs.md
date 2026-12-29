@@ -46,6 +46,7 @@
 - 유클리드 평면기하(`euclidean-geometry.md`)의 **슈타이너 고리**(차례로 접하는 원의 열)는 그래프의 고리와 관계없다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: **비순환 그래프**(`tree`)는 사이클이 없는 그래프이고 **비순환 방향**(`chromatic-reciprocity`)은 그래프의 변에 준 방향의 성질이다. 다포체의 꼭짓점·모서리·이웃은 면의 말이다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **회로**(`quantum-circuit`)는 게이트의 열이고 오일러 회로와 관계가 없다.
+- 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: **유향그래프**와 **화살표**, 그 위의 걸음(`codes-of-graphs-and-reachability`)은 정의가 따로이고 그래프 G 와는 D_G 로 잇는다. 튜링 기계의 **걸음**은 기계의 한 동작이다. 불 회로는 오일러 회로와 관계없다. `sipser-lautemann-theorem` 의 **덮는다**는 꼭짓점을 덮는다는 말이 아니다. k-색칠과 꼭짓점 덮개를 찾는 문제의 NP 완전성이 그 강의에 있다.
 
 ## 증명되어 번호로 인용하는 것
 

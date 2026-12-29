@@ -88,6 +88,8 @@
 - **거울상**은 부호만 바꾼 D⁻ 이다. 땋임에서 모든 글자를 뒤집은 낱말의 닫힘은 거울상이 아니라 **D^×** 이다(`closure-of-a-braid-word` (4)(i)).
 - "예"로 부르는 세잎매듭은 언제나 **오른손 세잎매듭** O1+ U2+ O3+ U1+ O2+ U3+(`link-diagram-examples`)이다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 변수가 하나인 𝒜_1 은 ℤ[t^{±1}] 과 동형이다(`lattice-point-series-of-cones` (4)).
+- 가군 2(`modules-2.md`)와 겹치는 것: 알렉산더 아이디얼과 그 강의의 **피팅 아이디얼** Fitt_j(`fitting-ideals`)는 둘 다 행(생성원)의 개수에서 센 𝔡_{m−j} 이다. 그 강의의 자기준동형의 행렬식 det f 는 다이어그램의 행렬식과 다르다.
+- 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 3COL(`three-coloring-is-np-complete`)은 그래프의 꼭짓점의 올바른 3-색칠이고 폭스 색칠과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

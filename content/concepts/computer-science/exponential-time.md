@@ -11,13 +11,13 @@ requires: [turing-machine, time-and-space-of-a-turing-machine, building-turing-m
 proof: full
 sources:
   - ref: barak-introduction-tcs
-    loc: "lec_11_running_time.md:128–133 (#PandEXPdef); lec_13_Cook_Levin.md:191 (#NPinEXP)"
+    loc: "lec_11_running_time.md:128–133 (#PandEXPdef); lec_13_Cook_Levin.md:191 (#NPinEXP), 202–204 (P, NP, EXP 의 포함); lec_11_running_time.md:907 (#definitionofP)"
     checked: original
-    note: "EXP 를 2 의 다항식 제곱 걸음으로 정의하고, NP 가 EXP 에 포함된다는 것은 풀이가 있는 연습문제이다. 증명서를 하나씩 확인한다는 생각은 같고, 이 항목은 걸음 수를 채운 언어로 센다."
+    note: "EXP 를 2 의 다항식 제곱 걸음으로 정의하고, NP 가 EXP 에 포함된다는 것은 풀이가 있는 연습문제이다. 증명서를 하나씩 확인한다는 생각은 같고, 이 항목은 걸음 수를 채운 언어로 센다. 907 행은 EXP 가 TIME(2^(n^c)) 들의 합집합임을 보이라는 연습문제로, (2)의 (i)과 같은 물음이다."
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Complexity/Classes/EXP.lean:76 (EXP), 149 (P_subset_EXP), 171 (setOf_mem_E_of_computableInPolyTime_pad)"
+    loc: "Complexity/Computability/Complexity/Classes/EXP.lean:76 (EXP), 149 (P_subset_EXP), 171 (setOf_mem_E_of_computableInPolyTime_pad); Complexity/Computability/Complexity/Classes/Inclusions.lean:192 (NP_subset_EXP)"
     checked: original
-    note: "출처의 171 행은 입력 y 뒤에 길이 2^|y| 를 붙인 문제가 다항 시간에 풀리면 원래 문제가 2 의 일차식 제곱 시간에 풀린다는 정리이다. (3)의 (ii)는 지수를 다항식으로 넓힌 것이다."
+    note: "출처의 171 행은 입력 y 뒤에 길이 2^|y| 를 붙인 문제가 다항 시간에 풀리면 원래 문제가 2 의 일차식 제곱 시간에 풀린다는 정리이다. (3)의 (ii)는 지수를 다항식으로 넓힌 것이다. NP_subset_EXP 는 (4)에 해당하고, 출처는 다항 공간의 모임을 거쳐 증명한다."
   - ref: cutesurtr-theory-of-computation-notes
     loc: "theory-of-computation-notes.tex:24285 (Nondeterministic simulation costs at most an exponential)"
     checked: original

@@ -11,13 +11,17 @@ requires: [integers-modulo-n, prime-number, bezout-identity, module, module-homo
 proof: full
 sources:
   - ref: stacks-project-homology
-    loc: "Extensions 절(Section 010I), Definition 010J, homology.tex:1262–1291; Definition 010K, homology.tex:1298–1308; Lemma 05E2, homology.tex:1417–1455"
+    loc: "Extensions 절(Section 010I), Definition 010J, homology.tex:1262–1291; Definition 010K, homology.tex:1298–1308; 확대의 당기기와 밀기, homology.tex:1321–1374; Lemma 05E2, homology.tex:1417–1455"
     checked: original
-    note: "확대와 확대의 준동형의 정의가 010J 이다. 출처는 확대의 동형류 전체의 집합으로 Ext 를 정하지만(010K), 이 항목은 확대 전체를 집합으로 모으지 않고 확대마다 류를 정한다. 05E2 의 증명은 출처에서 생략되고 연결 사상을 확대의 당기기와 밀기로 만든다는 힌트만 있다."
+    note: "확대와 확대의 준동형의 정의가 010J 이다. 출처는 확대의 동형류 전체의 집합으로 Ext 를 정하지만(010K), 이 항목은 확대 전체를 집합으로 모으지 않고 확대마다 류를 정한다. (4)의 확대는 유한 자유 표시를 f 를 따라 민 것이다. 05E2 의 증명은 출처에서 생략되고 연결 사상을 확대의 당기기와 밀기로 만든다는 힌트만 있다."
   - ref: stacks-project-more-algebra
     loc: "Lemma 0AUL, more-algebra.tex:13736–13750"
     checked: original
-    note: "확대로 정한 Ext 와 분해로 정한 Ext¹ 이 자연스럽게 동형이라는 진술이고, 증명은 출처에서 생략된다. (2)–(5)가 M 이 유한생성일 때 이 진술에 해당한다. 증명과 (6)의 계산은 이 항목이 짠 것이다."
+    note: "확대로 정한 Ext 와 분해로 정한 Ext¹ 이 자연스럽게 동형이라는 진술이고, 증명은 출처에서 생략된다. (2)–(5)가 M 이 유한생성일 때 이 진술에 해당한다."
+  - ref: stacks-project-algebra
+    loc: "An application of Ext groups 절(Section 02HN), lemma-split-injection-after-completion 의 증명, algebra.tex:18168–18183"
+    checked: original
+    note: "짧은 완전열에서 자유 분해의 준동형을 가운데 가군으로 올리고 그것이 유도하는 준동형의 류를 Ext¹ 에서 잡아, 그 류가 0 인 것이 완전열이 갈라지는 것과 같다고 적는다. (2)의 (i)에서 류를 정하는 방법과 (5)의 첫 문장이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

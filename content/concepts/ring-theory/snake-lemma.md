@@ -13,7 +13,7 @@ sources:
   - ref: stacks-project-algebra
     loc: "Snake lemma 절(Section 07JV), Lemma 07JW, algebra.tex:295–335"
     checked: original
-    note: "출처는 아벨군의 그림에서 진술하고, 사상을 ∂ : Ker(γ) → Coker(α) 로 쓴다. z 의 원상 y 를 '고르고'(Choose) β(y) 가 U 의 원소 u 의 상임을 보여 ∂z 를 u 의 류로 정한 뒤, 완전성의 증명은 생략한다고 적는다. 이 항목은 R-가군에서 진술하고, δ 를 고른 원상으로 정하지 않고 모든 δ-쌍이 주는 하나뿐인 류로 정하며((3)), 완전성을 네 자리에서 원소로 증명한다((4)). (5)는 출처의 'Moreover' 부분이다."
+    note: "출처는 아벨군의 그림에서 진술하고, 사상을 ∂ : Ker(γ) → Coker(α) 로 쓴다. z 의 원상 y 를 고르고(원문 Choose) β(y) 가 U 의 원소 u 의 상임을 보여 ∂z 를 u 의 류로 정한 뒤, 완전성의 증명은 생략한다고 적는다. 이 항목은 R-가군에서 진술하고, δ 를 고른 원상으로 정하지 않고 모든 δ-쌍이 주는 하나뿐인 류로 정하며((3)), 완전성을 네 자리에서 원소로 증명한다((4)). (5)는 출처의 'Moreover' 부분이다."
   - ref: stacks-project-homology
     loc: "Abelian categories 절(Section 00ZX), Lemma 08N6, homology.tex:968–1009; Lemma 010H, 1011–1127; Lemma 08N7, 1129–1177"
     checked: original

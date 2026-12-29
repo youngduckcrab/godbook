@@ -14,6 +14,14 @@ sources:
     loc: "Complexity/Computability/Machines/Turing/MultiTape/Complexity/InSpace/Plain.lean:128 (comp), 154 (ite), 194 (정해진 횟수의 되풀이); Complexity/Computability/Complexity/Classes/Space/Closure.lean:79 (mem_PSPACE_iff_computableInPolySpace), 97 (compl_mem_PSPACE), 143 (PolyTimeReducible.mem_PSPACE), 158 (setOf_exists_mem_PSPACE); Complexity/Computability/Machines/Turing/MultiTape/Complexity/LogSpace/Savitch.lean:26–36, 621 (더미로 하는 재귀)"
     checked: original
     note: "출처도 공간 안에서 계산되는 함수의 합성, 갈래, 되풀이를 따로 정리하고, 재귀를 줄의 더미와 한 단계의 함수로 바꾸어 돌린다. 진술의 꼴, 곧 입력 테이프를 따로 두고 단어 여러 개를 고치는 프로그램의 칸을 C S + C 로 재는 것과 (6)의 두 수 δ, μ 로 재귀의 끝남을 적는 것은 이 항목에서 정했고 증명도 이 강의의 기계로 새로 썼다."
+  - ref: cutesurtr-theory-of-computation-notes
+    loc: "theory-of-computation-notes.tex:28929–28962 (SAT 를 선형 공간에서 결정하는 풀이 예), 29194–29200 (공간을 다시 쓴다는 주의), 29213–29217, 29248–29251, 29258–29261 (연습문제), 29758–29760 (PSPACE 가 다항 시간 환원에 닫혀 있다는 연습문제)"
+    checked: original
+    note: "할당을 하나씩만 적고 칸을 다시 쓰는 출처의 풀이 예와 주의는 (7)의 (iii), 예시 '증명서를 모두 확인하는 데 드는 칸'과 같은 발상이다. 만족하는 할당의 개수를 계수기로 세는 연습문제는 (8)의 (ii)와, 환원에 닫혀 있다는 연습문제는 (8)의 (i)과, NP ⊆ PSPACE 의 까닭을 묻는 연습문제는 (8)의 (iii)과 같은 내용이다. 출처는 칸의 상한을 기계의 설명에서 바로 읽는다."
+  - ref: valentin-berechenbarkeit-und-komplexitaet
+    loc: "02_komplexitaet.tex:350–377 (NTIME(f) ⊆ DSPACE(f) 와 증명)"
+    checked: original
+    note: "f(n) ≥ n 일 때 비결정적 선택을 차례로 모두 시험하며 칸을 다시 쓰는 증명이다. (8)의 (iii)의 NP ⊆ PSPACE 는 증명서를 차례로 모두 시험하는 같은 발상에서 나온다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,9 @@ requires: [turing-machine, time-and-space-of-a-turing-machine, building-turing-m
 proof: full
 sources:
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:30318–30403 (읽기만 하는 입력 테이프, 로그 공간, 배치의 개수)"
+    loc: "theory-of-computation-notes.tex:30318–30403 (읽기만 하는 입력 테이프, 로그 공간, 배치의 개수), 30500–30533 (풀이 예), 31255–31257 (연습문제)"
     checked: original
-    note: "로그 공간의 뜻을 정해진 개수의 자리와 계수기를 드는 것으로 설명한다. 이 항목은 그 말을 머리 프로그램으로 정의하고, 두 방향의 증명은 이 강의의 진술로 새로 썼다."
+    note: "로그 공간의 뜻을 정해진 개수의 자리와 계수기를 드는 것으로 설명한다. 이 항목은 그 말을 머리 프로그램으로 정의하고, 두 방향의 증명은 이 강의의 진술로 새로 썼다. 예시 '회문을 손가락 둘로 알아보기'는 자리 몇 개를 들고 입력의 두 글자를 견주는 출처의 풀이 예와 같은 발상이고 언어가 다르다. NL 이 합집합에 닫혀 있다는 연습문제는 (6)의 앞쪽이다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Machines/Turing/MultiTape/Complexity/LogSpace/ConfigurationGraph.lean, CounterProgram.lean (파일 머리의 설명과 computableInLogSpace)"
     checked: original

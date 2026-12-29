@@ -14,13 +14,13 @@ sources:
     checked: original
     note: "길이가 정확히 다항식의 값인 0, 1 의 열을 여분의 입력으로 받고 확률을 개수로 적는다. 이 항목의 정의와 같은 꼴이다. BPP 가 환원에 대하여 아래로 닫혀 있다는 증명도, 환원한 입력에 필요한 길이만큼만 앞에서 잘라 쓴다는 점이 (1), (4)와 같다."
   - ref: barak-introduction-tcs
-    loc: "lec_17_model_rand.md:79 (#BPPdef), 148–167 (#randextrainput), 180–186 (#BPPandNP), 240 (#NPCandBPP)"
+    loc: "lec_17_model_rand.md:79 (#BPPdef), 88–89, 148–175 (#randextrainput 와 증명), 180–189 (#BPPandNP), 240 (#NPCandBPP), 312 (그림 설명)"
     checked: original
-    note: "동전을 던지는 프로그램으로 BPP 를 정의하고, 동전을 여분의 입력으로 받는 꼴과 같다는 것을 증명한다. 이 항목은 순서를 바꾸어 여분의 입력으로 정의하고 (6)에서 튜링 기계와 견준다. BPP 와 NP 의 포함 관계가 알려지지 않았다는 설명이 있다. 확인 질문 'NP 완전 언어가 BPP 에 속하면 어떻게 될까요?'의 내용은 #NPCandBPP 와 같다."
+    note: "동전을 던지는 프로그램으로 BPP 를 정의하고, 동전을 여분의 입력으로 받는 꼴과 같다는 것을 증명한다. 이 항목은 순서를 바꾸어 여분의 입력으로 정의하고 (6)에서 튜링 기계와 견준다. BPP 와 NP 의 포함 관계가 알려지지 않았다는 설명이 있다. 확인 질문 'NP 완전 언어가 BPP 에 속하면 어떻게 될까요?'의 내용은 #NPCandBPP 와 같다. 반례 '대부분의 입력에서 맞는 답'은 확률을 입력이 아니라 동전에 대해서만 잡는다는 88–89 줄의 설명, 그리고 312 줄의 그림에서 평균의 뜻으로만 맞는 알고리즘을 따로 그린 것과 같은 내용이다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:32790 (Probabilistic Turing machine), 32833 (Deciding with bounded error), 32844 (The randomized classes), 32862–32865 (포함 관계)"
+    loc: "theory-of-computation-notes.tex:32790 (Probabilistic Turing machine), 32833 (Deciding with bounded error), 32844 (The randomized classes), 32861–32866 (포함 관계), 33224–33226 (연습문제)"
     checked: original
-    note: "비결정적 기계의 갈래마다 동전을 던진 횟수로 무게를 주어 수용 확률을 정한다. 이 항목은 선택 단어의 길이를 하나로 맞추어 개수의 비로 정하며, (6)의 (i)이 길이를 어떻게 맞추어도 비가 같다는 것이다."
+    note: "비결정적 기계의 갈래마다 동전을 던진 횟수로 무게를 주어 수용 확률을 정한다. 이 항목은 선택 단어의 길이를 하나로 맞추어 개수의 비로 정하며, (6)의 (i)이 길이를 어떻게 맞추어도 비가 같다는 것이다. RP 가 BPP 와 NP 에 포함된다는 (5)의 부분은 연습문제로도 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

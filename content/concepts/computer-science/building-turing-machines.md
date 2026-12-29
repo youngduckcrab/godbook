@@ -11,9 +11,9 @@ summary: 한 기계의 멈춤 상태를 다른 기계의 처음 상태에 이으
 requires: [turing-machine, time-and-space-of-a-turing-machine, formal-language, extension-order-on-partial-functions, reversal-and-homomorphisms-of-regular-languages, disjoint-union-count, prime-number, well-ordering-principle, mathematical-induction]
 sources:
   - ref: afp-cook-levin
-    loc: "Combinations.thy:48 (relocate), 110 (turing_machine_sequential), 317 (transforms_turing_machine_sequential), 422 (turing_machine_branch), 514 (transforms_branch_true), 580 (transforms_branch_false), 668 (turing_machine_loop), 887 (transforms_loop_for); Elementary.thy:55 (clean_tape), 945 (tm_cp_until)"
+    loc: "Combinations.thy:48 (relocate), 110 (turing_machine_sequential), 317 (transforms_turing_machine_sequential), 422 (turing_machine_branch), 514 (transforms_branch_true), 580 (transforms_branch_false), 668 (turing_machine_loop), 887 (transforms_loop_for); Elementary.thy:55 (clean_tape), 506 (Copying and translating tape contents), 945 (tm_cp_until), 1481 (Moving to the start of the tape), 1628 (Erasing a tape), 1690 (Writing a symbol sequence), 1859 (Comparing two tapes); Basics.thy:2210 (Increasing the number of tapes)"
     checked: original
-    note: "출처도 첫 기계의 멈춤 상태를 둘째 기계의 처음 상태로 삼아 잇는다. (3)은 transforms_turing_machine_sequential, (4)는 transforms_branch_true 와 transforms_branch_false, (5)는 turing_machine_loop 에 해당한다. 출처의 보조정리는 정해진 걸음 안에 멈추는 계산을 말하고, 이 항목은 멈추지 않는 경우도 진술에 넣는다. 출처의 갈래에서 조건이 참인 쪽과 되풀이의 몸통에는 끝에서 뛰는 걸음이 하나 더 있다. 머리를 단어의 마지막 글자에 두는 배치는 이 항목에서 정한 것이다."
+    note: "출처도 첫 기계의 멈춤 상태를 둘째 기계의 처음 상태로 삼아 잇는다. (3)은 transforms_turing_machine_sequential, (4)는 transforms_branch_true 와 transforms_branch_false, (5)는 turing_machine_loop 에 해당한다. 출처의 보조정리는 정해진 걸음 안에 멈추는 계산을 말하고, 이 항목은 멈추지 않는 경우도 진술에 넣는다. 출처의 갈래에서 조건이 참인 쪽과 되풀이의 몸통에는 끝에서 뛰는 걸음이 하나 더 있다. 머리를 단어의 마지막 글자에 두는 배치는 이 항목에서 정한 것이다. (8)의 단어 붙이기, 비우기, 복사, 같은지 보기와 (9)의 처음으로 가기에 해당하는 기계를 Elementary.thy 도 하나씩 만들고 걸음 수를 센다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Machines/Turing/MultiTape/Combinators/Comp.lean, Ite.lean, IterateWhile.lean, CopyWord.lean, Reverse.lean; Machine/ExtendTapes.lean:114 (Config.step_embed)"
     checked: original

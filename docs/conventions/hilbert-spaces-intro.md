@@ -63,6 +63,7 @@
 - 동역학계 입문(`dynamical-systems-intro.md`)의 밀기 사상 shift 는 글자의 무한한 열 위의 것이고 여기의 밀기 작용소와 다르다. 행렬의 스펙트럼 반지름 spr(A) 는 수치해석 입문(`numerical-analysis-intro.md`)에 있고 `spectral-radius` (6)이 Sp 와 잇는다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 자르기 a_F 와 면의 에르하르트 다항식의 최고차계수 a_F(`second-ehrhart-coefficient`)는 글자가 같다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 작용소는 유한차원 ℂ^X 사이의 선형사상이고 작용소 노름을 쓰지 않는다. 유니터리 사상의 뜻(전사가 아니어도 된다)은 같다.
+- 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: "S 를 u 로 민 것"(`sipser-lautemann-theorem`)은 0/1 단어의 집합을 옮긴 것이고 밀기 작용소와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

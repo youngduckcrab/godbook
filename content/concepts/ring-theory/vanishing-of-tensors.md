@@ -11,9 +11,9 @@ requires: [integers-modulo-n, field, polynomial-ring-in-several-variables, modul
 proof: full
 sources:
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "4장 4절, Null tensor lemma 4.14, p.200; 4장 연습문제 4, p.226, 풀이 p.233"
+    loc: "4장 4절, Example, p.195, Null tensor lemma 4.14, p.200; 4장 연습문제 4, p.226, 풀이 p.233"
     checked: original
-    note: "보조정리 4.14 는 (2)와 같은 진술을 행렬로 적은 것이고, 연습문제 4 가 (4)에 해당한다. 출처의 증명은 둘째 자리의 가군을 유한생성 부분가군으로 줄인 뒤 그 가군으로 가는 전사에 첫째 가군을 텐서곱한다. 여기서는 첫째 자리의 가군으로 가는 전사 Rⁿ → M 에 둘째 가군을 텐서곱하므로 둘째 가군을 줄이는 단계가 없다."
+    note: "보조정리 4.14 는 (2)와 같은 진술을 행렬로 적은 것이고, 연습문제 4 가 (4)에 해당한다. 출처의 증명은 둘째 자리의 가군을 유한생성 부분가군으로 줄인 뒤 그 가군으로 가는 전사에 첫째 가군을 텐서곱한다. 여기서는 첫째 자리의 가군으로 가는 전사 Rⁿ → M 에 둘째 가군을 텐서곱하므로 둘째 가군을 줄이는 단계가 없다. p.195 의 Example 은 두 변수가 생성한 아이디얼의 제시 행렬을 적는다. 예시 '두 부정원 사이의 관계'가 쓰는 관계식이 그 행렬의 열이다."
   - ref: mathlib4-modules
     loc: "Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean:72–83, 100–182, 210–221"
     checked: original

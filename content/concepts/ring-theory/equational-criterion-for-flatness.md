@@ -11,15 +11,15 @@ requires: [mathematical-induction, integers-modulo-n, field, polynomial-ring-in-
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Flat modules and flat ring maps 절(Section 00H9), 자명한 관계의 정의와 Lemma 00HK, algebra.tex:8987–9041"
+    loc: "Flat modules and flat ring maps 절(Section 00H9), 자명한 관계의 정의와 Lemma 00HK, algebra.tex:8987–9041; Characterizing flatness 절(Section 058C), Lemma 058D, algebra.tex:19607–19645; Lemma 058E, algebra.tex:19647–19659"
     checked: original
-    note: "정의와 (2)가 같다. 출처는 관계의 핵을 텐서곱하는 계산을 증명 안에서 하고, 이 항목은 그 계산을 '텐서가 0이 되는 조건'에서 빌린다."
+    note: "정의와 (2)가 같다. 출처는 관계의 핵을 텐서곱하는 계산을 증명 안에서 하고, 이 항목은 그 계산을 '텐서가 0이 되는 조건'에서 빌린다. 058D 의 (1)과 (4)가 같다는 것이 (4)이고, 관계를 하나씩 처리하는 귀납도 같다. 058E 가 (5)이다."
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "8장 1절, Definition 1.1, p.446; Proposition 1.2, p.447; Theorem 1.3, p.448"
+    loc: "8장 1절, Definition 1.1, p.446; 보기 5)와 Proposition 1.2, p.447; Theorem 1.3, p.448"
     checked: original
-    note: "출처는 (2)의 조건을 평탄 가군의 정의로 삼는다. Proposition 1.2 가 (3)이고 증명도 관계식을 하나씩 처리하는 같은 방법이다. Theorem 1.3 이 (5)이며 증명은 독자에게 맡긴다."
+    note: "출처는 (2)의 조건을 평탄 가군의 정의로 삼는다. Proposition 1.2 가 (3)이고 증명도 관계식을 하나씩 처리하는 같은 방법이다. Theorem 1.3 이 (5)이며 증명은 독자에게 맡긴다. 보기 5)는 두 부정원 사이의 관계가 다항식환에서는 설명되고 아이디얼에서는 설명되지 않는다고 적는다."
   - ref: mathlib4-modules
-    loc: "Mathlib/RingTheory/Flat/EquationalCriterion.lean:74–99, 118–172, 198–201, 257–275"
+    loc: "Mathlib/RingTheory/Flat/EquationalCriterion.lean:67–77, 118–172, 198–201, 257–282"
     checked: original
     note: "자명한 관계의 정의와 (2), 준동형으로 적은 꼴이 있다. (4)와 (5)의 한쪽 방향은 exists_factorization_of_comp_eq_zero_of_free 와 exists_factorization_of_finitePresentation 이다."
 status: reviewed

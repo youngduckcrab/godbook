@@ -18,6 +18,10 @@ sources:
     loc: "5장 2절, Fact 2.6 바로 앞의 정의, p.250; Fact 2.6 의 3, p.251"
     checked: original
     note: "출처는 전사 φ 에 φ∘ψ 가 항등함수인 ψ 가 있을 때 φ 가 갈라진 전사라 하고 ψ 를 단면(section)이라 부르며, 전사가 갈라진 짧은 완전열을 갈라진다고 한다. 정의역이 Ker φ 와 ψ 의 상의 직합이라는 것도 같은 곳에 적혀 있다. Fact 2.6 의 3 은 오른쪽 가군이 사영 가군이면 짧은 완전열이 갈라진다는 것이고, (4)는 길이가 유한한 기저가 있는 가군에서만 말한다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "Theorem 3.2.5, Corollary 3.2.6, p. 40"
+    checked: original
+    note: "출처는 아벨군에서 진술한다. 첫 가군의 상이 직합인자인 것으로 갈라짐을 정의하고(Definition 3.2.4), 그것이 왼쪽 역이 있다는 것, 단면이 있다는 것과 같음을 원소를 두 부분으로 나누어 증명한다. (1)의 (iii), (ii), (i)이 그 셋이다. Corollary 3.2.6 은 오른쪽 가군이 자유 아벨군이면 갈라진다는 것이고, (4)는 길이가 유한한 기저가 있는 가군에서만 말한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

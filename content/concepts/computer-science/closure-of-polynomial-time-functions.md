@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 다항식의 합성을 먼저 보이고, 단계의 수와 한 단계의 시간으로 전체 시간을 어림한다. (1)의 시간 어림도 이와 같다."
   - ref: afp-cook-levin
-    loc: "Composing.thy:1–56 (Composing functions); Basics.thy:1473 (Pairing strings)"
+    loc: "Composing.thy:1–56 (Composing functions); Basics.thy:1473 (Pairing strings); Symbol_Ops.thy:1223 (Extracting the elements of a pair)"
     checked: original
-    note: "출처는 한 자리 함수 둘의 합성을 두 기계의 테이프를 나란히 두어 만든다. 두 단어의 짝은 구분 글자로 이은 뒤 글자마다 두 비트로 옮긴다. (8)은 구분 글자로 잇는 데까지만 하고 자리의 수를 정하지 않는다."
+    note: "출처는 한 자리 함수 둘의 합성을 두 기계의 테이프를 나란히 두어 만든다. 두 단어의 짝은 구분 글자로 이은 뒤 글자마다 두 비트로 옮긴다. (8)은 구분 글자로 잇는 데까지만 하고 자리의 수를 정하지 않는다. 짝에서 두 단어를 꺼내는 기계가 (8)의 풀기에 해당한다."
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Complexity/Classes/P.lean:105 (compl_mem_P)"
+    loc: "Complexity/Computability/Complexity/Classes/P.lean:101 (compl_mem_P); Complexity/Computability/Complexity/Classes/P/Closure.lean:40 (inter_mem_P), 56 (union_mem_P), 64 (symmDiff_mem_P)"
     checked: original
-    note: "(4)의 여집합에 해당한다."
+    note: "(4)의 여집합, 교집합, 합집합에 해당한다. 64 행은 둘 가운데 하나에만 속하는 것의 모임도 P 에 속한다는 정리이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

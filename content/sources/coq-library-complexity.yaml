@@ -1,0 +1,9 @@
+type: web
+authors: [Fabian Kunze, Lennard Gäher, Maximilian Wuttke, Yannick Forster, Stefan Haan]
+title: "The Coq Library of Complexity Theory (uds-psl/coq-library-complexity)"
+edition: "GitHub 저장소, 커밋 14b5f413d2fb7adecde79c5451b483f9a1af59a8 (2026-12-29 에 받음, 커밋 날짜는 확인하지 못함)"
+year: 2026
+url: https://github.com/uds-psl/coq-library-complexity
+access: open
+license: "CeCILL 2.1 (저장소의 CeCILL_LICENSE.txt 와 opam 파일)"
+note: "람다 계산 L 과 튜링 기계 위에서 NP, 다항 시간 환원, NP 완전을 정의하고 일반적인 NP 어려운 문제와 쿡–레빈 정리를 다루는 형식 증명이다. 저자는 opam 파일의 것이다. year 는 받은 해이다. 쪽 번호가 없으므로 위치는 <파일>:<줄> 과 정리 이름으로 적는다. 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다. sha256: NP.v f4e1c3f66f99e13ba12998963a0375672d0ea245ee14e69e9cfd7e41b531055f, GenNP.v edd509d6d2729dd08a024807bb920c87aafe547d26c063d18c0678e87a8f2575, GenNP_is_hard.v 784ca30f189220f293eb88b29d44554b5fe21f24fdfedbab57914185a3f9532a, GenNPBool.v fc5a5aeb97575c9218e1fefd847fd78c03dd28e127c666bf07f9e7c17f81e378, SingleTMGenNP.v 7295716c04835026c9bdbf2453a1166d45794685347afd5911883ac50a82b593"

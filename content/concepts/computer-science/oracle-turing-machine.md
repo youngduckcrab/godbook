@@ -10,9 +10,9 @@ summary: 정해 둔 언어 B 에 단어가 속하는지를 한 걸음에 답해 
 requires: [turing-machine, time-and-space-of-a-turing-machine, building-turing-machines, polynomial-time-function, closure-of-polynomial-time-functions, bounded-recursion-on-notation, basic-polynomial-time-functions, polynomial-time-binary-arithmetic, class-np, polynomial-time-reduction, time-hierarchy-theorem, formal-language, prime-power-divisors, prime-number, well-ordering-principle, mathematical-induction]
 sources:
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:31801 (Oracle, oracle Turing machine), 31846 (Relativized classes); 22577 (Oracle and oracle Turing machine), 22646 (Turing reducibility generalizes mapping reducibility)"
+    loc: "theory-of-computation-notes.tex:31801 (Oracle, oracle Turing machine), 31846 (Relativized classes), 31858 (NP 와 coNP 가 P^SAT 에 포함됨), 31873–31909 (신탁 기계를 따라가는 예), 32273–32281, 32325–32329 (연습문제); 22577 (Oracle and oracle Turing machine), 22646 (Turing reducibility generalizes mapping reducibility), 22656–22690 (둘의 차이)"
     checked: original
-    note: "출처의 31801 줄의 정의는 물은 다음에 신탁 테이프를 지우고, 이 항목은 그대로 둔다. 출처는 NP^A 를 비결정적 신탁 기계로 정의하고, 이 항목은 P^B 에 속하는 검증기로 정의한다. (6)의 (v)는 환원을 계산하고 한 번 묻는 22646 줄의 증명과 같은 생각이다."
+    note: "출처의 31801 줄의 정의는 물은 다음에 신탁 테이프를 지우고, 이 항목은 그대로 둔다. 출처는 NP^A 를 비결정적 신탁 기계로 정의하고, 이 항목은 P^B 에 속하는 검증기로 정의한다. (6)의 (v)는 환원을 계산하고 한 번 묻는 22646 줄의 증명과 같은 생각이다. (6)의 (ii)와 (iii)은 연습문제(32273–32281 줄)로도 있다. 예시 '두 번 묻는 되풀이'는 두 단어를 차례로 물어 하나라도 신탁에 있으면 수용하는 31873 줄의 예와 같은 발상이다. 확인 질문 '한 언어로 환원된다는 것과 그 언어를 신탁으로 써서 푼다는 것은 무엇이 다를까요?'는 22656–22690 줄의 설명, 곧 신탁 기계는 여러 번 묻고 답을 뒤집을 수도 있다는 것과 같은 내용이다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Complexity/Classes/Oracle.lean:125 (interpret_id_congr), 248 (PWithOracle), 259 (NPWithOracle), 269 (P_subset_PWithOracle), 274 (NP_subset_NPWithOracle); Oracle/PolyTime.lean:69 (PWithOracle_eq_P), 75 (NPWithOracle_eq_NP); Oracle/Closure.lean:135 (mem_PWithOracle_self), 141 (PWithOracle_subset_NPWithOracle), 148 (PolyTimeReducible.mem_PWithOracle)"
     checked: original

@@ -34,6 +34,7 @@
 - 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: `cantor-series-irrationality` (4)의 "칸토어의 정리"는 칸토어 급수가 무리수인지의 판정이고, 멱집합의 크기에 관한 칸토어 정리(`cantors-theorem`)가 아니다.
 - 게임이론 입문(`game-theory-intro.md`)과 겹치는 것: **체르멜로 정리**는 거기서 끝나는 두 사람 게임의 값에 관한 정리(`zermelo-theorem`)이고 여기의 정렬 정리(`zermelo-well-ordering-theorem`)가 아니다. 선호 ≻ 는 엄격한 전순서이고 앞에 적은 쪽이 더 좋다.
 - **베른슈타인**(칸토어–베른슈타인 정리)과 수치해석 입문(`numerical-analysis-intro.md`)의 **번스타인**(번스타인 다항식)은 다른 사람이다.
+- 가군 2(`modules-2.md`)와 겹치는 것: 전사의 단면은 함수, 그 강의의 짧은 완전열의 **단면**(`split-exact-sequence`)은 준동형이다. 부분함수의 확장과 그 강의의 준동형의 **확장**(`baer-condition`)도 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -11,9 +11,9 @@ requires: [function, finite-set, function-composition, injective-surjective-bije
 proof: full
 sources:
   - ref: mathlib4-modules
-    loc: "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean:62–69, det, det_apply, det_apply'; :124–140, det_mul_aux, det_mul; :205, det_transpose; :215–220, det_permute, det_permute'; :702, det_fromBlocks_zero₂₁; :753, det_fromBlocks_zero₁₂; :759–814, det_succ_column_zero, det_succ_row_zero, det_succ_row, det_succ_column"
+    loc: "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean:62–69, det, det_apply, det_apply'; :124–169, det_mul_aux, det_mul; :205, det_transpose; :215–220, det_permute, det_permute'; :391, det_eq_zero_of_column_eq_zero; :403, det_zero_of_column_eq; :421, det_updateCol_add; :430, det_updateCol_smul; :702, det_fromBlocks_zero₂₁; :753, det_fromBlocks_zero₁₂; :759–819, det_succ_column_zero, det_succ_row_zero, det_succ_row, det_succ_column"
     checked: original
-    note: "출처도 성분이 가환환의 원소인 행렬을 다룬다. det_apply 는 행렬식을 치환에 대한 합으로 적은 것으로 (3)에 해당하고, 출처는 j 열에서 σ(j) 행의 성분을 곱하므로 이 항목의 식과는 전치만큼 다르다. 출처는 교대인 다중선형 함수로 행렬식을 정의하고, 이 항목은 첫째 열 전개로 정의한 행렬식에서 (2)의 전개로 이 식을 얻는다. det_mul 의 증명은 모든 함수에 대한 합으로 편 뒤 전단사가 아닌 함수의 항을 지운다. (6)의 증명은 곱을 X 의 함수로 보고 행렬식 함수가 하나뿐임을 쓴다. det_transpose 의 증명은 치환을 그 역으로 바꾸는 것으로 (4)의 증명과 같다. det_fromBlocks_zero₂₁ 과 det_fromBlocks_zero₁₂ 는 (8), det_succ_row 와 det_succ_column 은 (7)이다. 출처의 번호는 0 부터 시작한다."
+    note: "출처도 성분이 가환환의 원소인 행렬을 다룬다. det_apply 는 행렬식을 치환에 대한 합으로 적은 것으로 (3)에 해당하고, 출처는 j 열에서 σ(j) 행의 성분을 곱하므로 이 항목의 식과는 전치만큼 다르다. 출처는 교대인 다중선형 함수로 행렬식을 정의하고, 이 항목은 첫째 열 전개로 정의한 행렬식에서 (2)의 전개로 이 식을 얻는다. det_mul 의 증명은 모든 함수에 대한 합으로 편 뒤 전단사가 아닌 함수의 항을 지운다. 이 항목의 (6)의 증명은 곱을 X 의 함수로 보고 행렬식 함수가 하나뿐임을 쓴다. det_transpose 의 증명은 치환을 그 역으로 바꾸는 것으로 (4)의 증명과 같다. 열에 대한 선형성과 두 열이 같으면 0 이라는 것은 det_updateCol_add, det_updateCol_smul, det_zero_of_column_eq 이고 (5)에 해당한다. det_fromBlocks_zero₂₁ 과 det_fromBlocks_zero₁₂ 는 (8), det_succ_row 와 det_succ_column 은 (7)이다. 출처의 번호는 0 부터 시작한다."
   - ref: lombardi-quitte-constructive-commutative-algebra
     loc: "II장 5절 A little exterior algebra, The rank of a free module, 곱 공식 det(AB) = det(A) det(B), p.40"
     checked: original

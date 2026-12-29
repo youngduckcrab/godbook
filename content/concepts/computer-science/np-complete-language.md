@@ -14,20 +14,25 @@ sources:
     checked: original
     note: "정의와 (2)의 (i), (3)의 (ii)에 해당한다. 출처는 NP 에 대해서만 정의하고, 이 항목은 언어의 모임에 대해 정의한다."
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Complexity/Reduction/ManyOne.lean:120 (HardUnder), 126 (CompleteUnder), 140 (HardUnder.trans), 161 (HardUnder.compl), 168 (CompleteUnder.compl)"
+    loc: "Complexity/Computability/Complexity/Reduction/ManyOne.lean:120 (HardUnder), 126 (CompleteUnder), 140 (HardUnder.trans), 161 (HardUnder.compl), 168 (CompleteUnder.compl); Complexity/Computability/Complexity/Reduction.lean:188 (NPHard), 191 (NPComplete), 279 (NPHard.trans), 297 (NPComplete.compl), 319 (NPComplete.P_eq_NP_of_mem_P), 326 (NPComplete.mem_P_iff), 331 (NPComplete.mem_P_iff_mem_P)"
     checked: original
-    note: "문제의 모임과 환원의 종류를 매개변수로 두고 어려움과 완전을 정의한다. 모든 부호화에서 환원되기를 요구하는 것이 이 항목에서 모든 알파벳을 요구하는 것에 해당한다. (2)의 (i)과 (4)의 진술도 일반적인 모임에 대한 것이다."
+    note: "문제의 모임과 환원의 종류를 매개변수로 두고 어려움과 완전을 정의한다. 모든 부호화에서 환원되기를 요구하는 것이 이 항목에서 모든 알파벳을 요구하는 것에 해당한다. (2)의 (i)과 (4)의 진술도 일반적인 모임에 대한 것이다. Reduction.lean 은 이것을 NP 에 쓴 것이며, 319 행과 326 행이 (3)의 (ii)에 해당한다. 331 행은 NP 완전 문제 둘 가운데 하나가 P 에 속하는 것과 다른 하나가 P 에 속하는 것이 같다는 정리이다."
   - ref: barak-introduction-tcs
     loc: "lec_13_Cook_Levin.md:257 (#NPC-def), 269 (#npcomplete), 286 (그림 #PNPscenariosfig 의 설명)"
     checked: original
     note: "그림의 설명에 P = NP 이면 값이 늘 0 이거나 늘 1 인 함수를 뺀 P 의 함수가 모두 NP 완전이라는 말이 있다. (5)의 (iii)이 이에 해당한다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:26383 (NP-hard, NP-complete), 26414 (The keystone collapse), 26426 (Two equivalent forms), 26447 (Reduction propagates completeness)"
+    loc: "theory-of-computation-notes.tex:26383 (NP-hard, NP-complete), 26414 (The keystone collapse), 26426 (Two equivalent forms), 26447 (Reduction propagates completeness), 26555 (Why direction is not optional); Polynomial-Time Reducibility, 26047, 26052, 26062 (같은 정의와 두 정리)"
     checked: original
+    note: "정의와 (2)의 (i), (3)의 (ii)에 해당한다. 26555 행은 NP 의 문제에서 NP 어려운 문제로 가는 환원은 늘 있으므로 어려움을 보이지 못한다는 예로, 거꾸로 만든 환원의 반례와 같은 발상이다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
     loc: "02_komplexitaet.tex:1013 (schwierig), 1020 (vollständig), 1029 (Abschluss unter Komplement)"
     checked: original
     note: "로그 공간 환원으로 정의한다. 여집합에 닫혀 있는 모임에서 완전한 언어의 여집합도 완전하다는 것이 (4)의 한 경우이다."
+  - ref: coq-library-complexity
+    loc: "theories/Complexity/NP.v:250 (NPhard), 254 (red_NPhard), 274 (NPcomplete)"
+    checked: original
+    note: "NP 의 모든 문제가 환원되는 것을 NP 어려움으로, 거기에 NP 에 속하는 것을 더해 NP 완전으로 정의하는 것이 같고, (2)의 (i)은 red_NPhard 에 해당한다. 출처는 NP 에 대해서만 정의하고, 이 항목은 언어의 모임에 대해 정의한다. 출처의 시간은 람다 계산 L 에서 재고, 문제는 부호화할 수 있는 대상의 술어이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

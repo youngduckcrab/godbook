@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "칸마다 글자와, 머리가 있으면 상태를 함께 적는 것과 세 칸이 다음 칸을 정한다는 진술이 이 항목의 (1)과 같다. 출처는 증명을 연습문제로 남기고 생각만 적으며, 줄의 바깥은 머리가 없는 빈칸으로 본다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:26811 (def:tableau), 26928 (def:window), 26937 (lem:windows)"
+    loc: "theory-of-computation-notes.tex:26811 (def:tableau), 26928 (def:window), 26937 (lem:windows), 27206–27213 (창의 폭), 27243–27246 (연습문제)"
     checked: original
-    note: "출처는 비결정 기계의 계산 가지 하나를 양 끝을 # 로 두른 격자로 적고, 상태를 글자와 다른 칸에 둔다. 그래서 두 줄 여섯 칸의 창이 맞는지를 묻는다. 이 항목은 결정 기계만 다루고 상태와 글자를 한 칸에 적어, 다음 칸을 함수의 값으로 얻는다."
+    note: "출처는 비결정 기계의 계산 가지 하나를 양 끝을 # 로 두른 격자로 적고, 상태를 글자와 다른 칸에 둔다. 그래서 두 줄 여섯 칸의 창이 맞는지를 묻는다. 이 항목은 결정 기계만 다루고 상태와 글자를 한 칸에 적어, 다음 칸을 함수의 값으로 얻는다. 반례 '폭이 걸음 수보다 작은 경우'는 표 전체의 폭을 줄인 것이고, 창의 폭을 줄이면 안 된다는 출처의 주의와 연습문제는 칸 하나를 정하는 데 볼 칸의 개수에 대한 것이다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
     loc: "Komplexität, 02_komplexitaet.tex:1199–1290 (Satz von Cook 의 증명. 1262 부터 네 칸의 규칙, 1282 부터 계산의 행렬)"
     checked: original

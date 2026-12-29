@@ -14,13 +14,13 @@ sources:
     checked: original
     note: "출처는 {0,1} 위의 한 자리 함수로 P 를 정의하고, 다항식 p(n) 걸음으로 정한 것과 n^c 걸음으로 정한 모임들의 합집합이 같다는 것을 풀이가 있는 연습문제로 둔다. (5)의 (ii)가 이에 해당한다. 이 항목은 여러 자리 함수와 단어를 값으로 하는 함수를 함께 정의한다."
   - ref: afp-cook-levin
-    loc: "Basics.thy:1316 (computes_in_time); NP.thy:44–50 (DTIME, complexity_class_P)"
+    loc: "Basics.thy:1316 (computes_in_time); NP.thy:44–51 (DTIME, complexity_class_P)"
     checked: original
     note: "출처도 언어를 특성함수로 다룬다. 출처의 함수는 한 자리이다."
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Complexity/Classes/P.lean:66 (P), 77 (mem_P_iff_exists_decidableInTimeAndSpace), 97 (empty_mem_P), 101 (univ_mem_P); Complexity/Computability/Machines/Turing/MultiTape/PolyTime.lean:57 (ComputableInPolyTime)"
+    loc: "Complexity/Computability/Complexity/Classes/P.lean:66 (P), 76 (mem_P_iff_exists_decidableInTimeAndSpace), 86 (mem_P_of_decidableInTimeAndSpace), 93 (empty_mem_P), 97 (univ_mem_P); Complexity/Computability/Machines/Turing/MultiTape/PolyTime.lean:57 (ComputableInPolyTime)"
     checked: original
-    note: "출처도 P 를 특성함수가 다항 시간에 계산되는 것으로 정의하고, 기계가 결정한다는 것과 같음을 따로 증명한다."
+    note: "출처도 P 를 특성함수가 다항 시간에 계산되는 것으로 정의하고, 기계가 결정한다는 것과 같음을 따로 증명한다. 출처의 다항 시간 계산은 시간과 공간을 함께 다항식으로 제한하지만, 공간에 조건이 없어도 P 에 속한다는 것이 86 행이다. 출처의 문제는 단어의 언어가 아니라 0, 1 의 단어로 부호화한 대상의 집합이다."
   - ref: cutesurtr-theory-of-computation-notes
     loc: "The Class P, theory-of-computation-notes.tex:24463 (The class P)"
     checked: original

@@ -13,11 +13,15 @@ sources:
   - ref: lombardi-quitte-constructive-commutative-algebra
     loc: "6장 3절, The tensor product of two k-algebras, Theorem 3.9, p.318–319; Fact 3.11, p.320"
     checked: original
-    note: "출처는 두 대수의 직합을 보편 성질로 정하고, 다항식환의 몫으로 적는 방법과 텐서곱에 (x ⊗ a)(y ⊗ b) = xy ⊗ ab 로 곱을 주는 방법을 나란히 적은 뒤 증명을 독자에게 맡긴다. (3)의 보편 성질과 (6)의 몫의 계산이 여기에 해당하고, Fact 3.11 의 유한생성에 관한 부분이 (7)이다. 이 사이트의 가환 R-대수는 1 ≠ 0 이므로 텐서곱이 영환인 경우를 (2)에서 따로 다룬다."
+    note: "출처는 두 대수의 직합을 보편 성질로 정하고, 다항식환의 몫으로 적는 방법과 텐서곱에 (x ⊗ a)(y ⊗ b) = xy ⊗ ab 로 곱을 주는 방법을 나란히 적은 뒤 증명을 독자에게 맡긴다. (3)의 보편 성질과 (6)의 몫의 계산이 여기에 해당하고, Fact 3.11 의 유한생성에 관한 부분이 (7)이다. Theorem 3.9 의 B 는 텐서곱을 스칼라를 확대한 대수로 보는 것으로 (5)의 (i)이다. 정리 뒤의 설명은 k 가 A 에 들어 있어도 B 가 텐서곱에 들어 있지 않을 수 있다고 하며, 반례 '$j_A$가 단사가 아닌 경우'가 그런 예이다. 이 사이트의 가환 R-대수는 1 ≠ 0 이므로 텐서곱이 영환인 경우를 (2)에서 따로 다룬다."
   - ref: stacks-project-algebra
-    loc: "Base change 절, Definition 05G4 와 이어지는 설명, Lemma 05G5 의 (3), algebra.tex:2414–2467"
+    loc: "Base change 절(Section 05G3), Definition 05G4 와 이어지는 설명, Lemma 05G5 의 (3), algebra.tex:2414–2467"
     checked: original
     note: "출처는 S = R[x_i]/(f_j) 이면 S ⊗ R′ 이 R′[x_i]/(f′_j) 라는 것을 밑환을 바꾸는 일의 요점으로 적는다. (5)와 (6)의 (ii)는 부정원이 유한 개인 경우를 증명한 것이다."
+  - ref: mathlib4-modules
+    loc: "Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean:621"
+    checked: original
+    note: "Algebra.TensorProduct.map_ker 가 (6)의 (i)의 핵이다. 파일은 전사인 두 대수 준동형의 텐서곱의 핵을 두 핵의 상이 생성한 아이디얼의 합으로 적고, 이 항목은 순수 텐서가 생성한 부분가군으로 적은 뒤 그것이 아이디얼임을 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

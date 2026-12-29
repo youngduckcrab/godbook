@@ -41,7 +41,7 @@
 - 램지 이론과 확률론적 방법의 용어: **쌍의 색칠**·**동질**·**서로 인접한 꼭짓점의 집합**·**안정집합**·**여그래프**(`graph-homogeneous-set`), **램지 수**(`ramsey-number`), **차로 정한 그래프**(`small-ramsey-numbers`), **무늬**·**피한다**(`compactness-for-finite-colorings`), **색이 같은 합**·**슈어 수**(`schur-theorem`), **부분열**·**순증가 부분열**·**단조증가 부분열**(`erdos-szekeres-monotone-subsequence`), **일반 위치**·**볼록 위치**(`convex-position`), **k-컵**·**l-캡**(`cups-and-caps`), **조합적 직선**·**움직이는 자리**·**r-색칠**·**한 색**(`combinatorial-line`), **등차수열**·**판데르바르던 수**(`van-der-waerden-theorem`), **닮은 복사**(`gallai-homothety-theorem`), **삼각형**(`mantel-theorem`), **투란 그래프**(`turan-graph`), **반사슬**(`lym-inequality`), **만나는 집합족**(`intersecting-family`), **변의 확률이 p 인 무작위 그래프**(`random-graph`), **토너먼트**·**이긴다**·**해밀턴 경로**(`tournament`), **합이 없다**(`sum-free-subset`), **지배집합**(`dominating-set`), **안둘레**(`girth`), **고립된 꼭짓점**(`isolated-vertices-in-random-graphs`), **전체와 독립**(`independence-from-a-family-of-events`), **이웃**(`lovasz-local-lemma`), **두 색이 다 나온다**(`two-coloring-of-set-systems`), **평행이동**·**모든 색이 나온다**(`colorings-meeting-all-translates`).
 - **색칠의 여러 낱말**: r-색칠은 아무 집합 X 에서 원소가 r개인 집합으로 가는 함수이고 **색이 모두 쓰일 필요도, 올바를 필요도 없다**. 조합론과 그래프 이론의 k-색칠(값이 {1, …, k} 인 꼭짓점의 색칠. "올바르다"는 따로 말한다), 그래프 이론 2 의 변 색칠, 수리논리 입문의 그래프의 k-색칠과 구별한다. r-색칠은 4단원에서 정의하므로 1·2단원은 "함수 c : … → {1, …, r}"로 적는다.
 - **동질**은 𝒫_k(A) 의 색칠에, **한 색**은 점의 색칠(조합적 직선, 등차수열)에 쓴다. 동질에는 색 j 를 붙여 "색 j 로 동질"이라 하고, 원소가 k개보다 적은 집합은 모든 색으로 동질이다.
-- **안정집합**은 변이 없는 꼭짓점의 집합이다. 군의 작용의 안정자와 다르고, "독립집합"이라 하지 않는다(일차독립·확률의 독립과 겹친다). "클리크"도 쓰지 않는다.
+- **안정집합**은 변이 없는 꼭짓점의 집합이다. 군의 작용의 안정자와 다르고, "독립집합"이라 하지 않는다(일차독립·확률의 독립과 겹친다). "클리크"도 쓰지 않는다(계산 복잡도 입문에서만 "서로 인접한 꼭짓점의 집합"의 다른 이름으로 쓴다).
 - **유한 색칠의 콤팩트성**은 위상의 콤팩트를 쓰지 않는 조합론의 정리이다. 수리논리 입문의 콤팩트성 정리와 그 응용 `coloring-of-countable-graph-by-compactness` 와는 다른 항목이다.
 - **에르되시–세케레시의 세 정리**를 이름으로 구별한다: 램지 수의 이항계수 상한(`ramsey-binomial-upper-bound`), 단조 부분열 정리(`erdos-szekeres-monotone-subsequence`), 볼록 다각형 정리(`erdos-szekeres-convex-polygon`). 에르되시의 정리도 여럿이다(`erdos-ramsey-lower-bound`, `graphs-with-large-girth-and-chromatic-number` (2), 해석적 정수론 입문의 베르트랑 공준의 증명).
 - **합에 관한 슈어 정리**(`schur-theorem`)는 유한군의 표현론의 슈어 보조정리, 복소 선형대수의 슈어 삼각화와 다른 정리이다. "슈어 정리"라고만 쓰지 않는다. **색이 같은 합**은 x + y = z 이고 색이 같은 x, y, z 이며 **x = y 를 허락한다**. **합이 없다**(`sum-free-subset`)도 x = y 를 허락하므로 0 이 들지 않는다. 덧셈 조합론 6단원 연습문제가 "합이 없다"를 유한 아벨군의 부분집합에 같은 뜻으로 쓴다.
@@ -64,6 +64,7 @@
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)과 겹치는 것: `monotone-subsequences-from-tableaux` (2)가 에르되시–세케레시의 단조 부분열 정리를 타블로로 다시 증명한다(정의와 진술은 이 강의의 것). **슈어 다항식**은 합에 관한 슈어 정리와 다르다. 게임이론 입문(`game-theory-intro.md`)의 지배되는 전략은 지배집합과 다르다.
 - 유클리드 평면기하(`euclidean-geometry.md`)와 겹치는 것: 그 강의의 **볼록 사각형**(`convex-quadrilateral`)은 순서 있는 네 점이고 차례로 도는 방향이 같다는 조건이 있다. 이 강의의 **볼록 위치**는 순서 없는 집합의 말이다. **닮은 복사** p + λS 는 회전을 넣지 않으므로 평면의 닮음사상의 상과 다르다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 격자점은 두 강의에서 같은 뜻(ℤ^d 의 점)이다. **볼록다각형**(`polytopes-in-the-plane`)은 2차원 다포체이고 볼록 위치에 있는 점의 집합이 아니다. 벽을 피하는 점(`point-in-general-position`)은 일반 위치의 점의 집합과 다르다.
+- 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 안정집합, 서로 인접한 꼭짓점의 집합, 여그래프는 이 강의의 것을 그대로 쓴다. 그 강의의 유향그래프는 토너먼트가 아니어도 되고 고리와 양쪽 화살표를 허락한다.
 
 ## 증명되어 번호로 인용하는 것
 

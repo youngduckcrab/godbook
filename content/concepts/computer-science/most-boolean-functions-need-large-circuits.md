@@ -11,17 +11,17 @@ summary: 크기가 정해진 회로의 개수를 세면, 길이 n 인 단어에 
 requires: [boolean-circuit, formal-language, time-and-space-of-a-turing-machine, number-of-functions, number-of-elements-is-unique, subset-of-finite-set, image-of-finite-set, disjoint-union-count, double-counting, polynomial-time-binary-arithmetic, prime-power-divisors, prime-number, well-ordering-principle, mathematical-induction]
 sources:
   - ref: barak-introduction-tcs
-    loc: "lec_04_code_and_data.md:122 (#program-count), 150 (#counting-lb), 814 (#rand-lb-id); lec_11_running_time.md:574 (#nonuniformdef)"
+    loc: "lec_04_code_and_data.md:122 (#program-count), 150 (#counting-lb), 814 (#rand-lb-id); lec_11_running_time.md:574 (#nonuniformdef), 984–995 (NANDHARD 와 FINDHARD 연습문제)"
     checked: original
-    note: "출처는 NAND 만 쓰는 프로그램을 0 과 1 의 단어로 적어 개수를 어림하고, 충분히 큰 n 에서 2^n/n 의 상수배보다 많은 줄이 필요한 함수가 있다고 증명한다. 대부분의 함수가 그렇다는 것은 연습문제이다. 이 항목은 회로를 단어로 적지 않고 게이트를 하나씩 세며, 상수를 모두 적어 n 이 1 이상인 모든 경우를 다룬다."
+    note: "출처는 NAND 만 쓰는 프로그램을 0 과 1 의 단어로 적어 개수를 어림하고, 충분히 큰 n 에서 2^n/n 의 상수배보다 많은 줄이 필요한 함수가 있다고 증명한다. 대부분의 함수가 그렇다는 것은 연습문제이다. 이 항목은 회로를 단어로 적지 않고 게이트를 하나씩 세며, 상수를 모두 적어 n 이 1 이상인 모든 경우를 다룬다. 큰 회로가 필요한 함수의 진리표를 알고리즘으로 찾는 FINDHARD 연습문제는, (4)에서 어려운 함수를 규칙으로 정하는 것과 같은 발상이다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Circuit/Boolean/PPolyHard.lean:40 (PPoly.exists_not_mem)"
     checked: original
-    note: "길이마다 어려운 함수를 하나씩 모아 언어를 만드는 (4)의 논법이 있다. 출처는 충분히 큰 길이에서 어려운 함수를 선택 공리로 고르고 하한이 2^n/n 이다. 이 항목은 진리표의 단어가 뜻하는 수가 가장 작은 것을 고르고 하한이 2^n/(4n) 이다."
+    note: "길이마다 어려운 함수를 하나씩 모아 언어를 만드는 (4)의 논법이 있다. 출처는 충분히 큰 길이에서 어려운 함수를 선택 공리로 고르고 하한이 2^n/n 이다(그 하한 자체는 Shannon.lt_complexity 에서 가져온다). 이 항목은 진리표의 단어가 뜻하는 수가 가장 작은 것을 고르고 하한이 2^n/(4n) 이다."
   - ref: cutesurtr-theory-of-computation-notes
     loc: "Counting functions versus counting circuits, theory-of-computation-notes.tex:6640–6686"
     checked: original
-    note: "게이트 g 개인 회로의 개수를 (3(g+n)^2)^g 이하로 세어 2^{2^n} 과 견주고, g = 2^n/(10n) 일 때의 값을 표로 보인다. 이 항목의 (1)은 상수 게이트와 출력의 번호도 센다."
+    note: "게이트 g 개인 회로의 개수를 (3(g+n)^2)^g 이하로 세어 2^{2^n} 과 견주고, g = 2^n/(10n) 일 때의 값을 표로 보인다. 이 항목의 (1)은 상수 게이트와 출력의 번호도 센다. 반례 '입력도 게이트도 하나일 때'는 n 이 작으면 개수를 견주어도 아무것도 나오지 않는 경우가 있다는 6681–6685 줄의 확인과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

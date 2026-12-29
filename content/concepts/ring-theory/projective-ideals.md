@@ -11,11 +11,11 @@ requires: [ideal, integral-domain, polynomial-ring, product-of-ideals, ideal-gen
 proof: full
 sources:
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "3장 8절, Definition 8.19, Fact 8.20, p.131–132; 5장 7절, Lemma 7.7, p.270"
+    loc: "3장 8절, Definition 8.19, Fact 8.20, p.131–132, Theorem 8.21, p.132; 5장 7절, Lemma 7.7, p.270; 6장 연습문제 6, p.365, 풀이 p.374"
     checked: original
-    note: "가역 아이디얼의 정의는 Definition 8.19 이고, 출처는 정역이 아닌 환에서 0 이 아닌 원소 대신 정칙인 원소로 정의한다. (3)의 소거는 Fact 8.20 의 3번이다. Lemma 7.7 은 국소적으로 주 아이디얼이라는 말을 거쳐 가역 아이디얼과 유한생성 사영 아이디얼을 잇는다. (1)은 정역에서 쌍대기저 쌍으로 바로 증명한다."
+    note: "가역 아이디얼의 정의는 Definition 8.19 이고, 출처는 정역이 아닌 환에서 0 이 아닌 원소 대신 정칙인 원소로 정의한다. (3)의 소거는 Fact 8.20 의 3번이고, 유한생성이라는 (1)의 마지막 문장은 그 1번이다. Theorem 8.21 은 수체의 정수환에서 0 이 아닌 유한생성 아이디얼이 모두 가역이라는 것이며, (5)는 데데킨트 정역에서 말한다. Lemma 7.7 은 국소적으로 주 아이디얼이라는 말을 거쳐 가역 아이디얼과 유한생성 사영 아이디얼을 잇는다. (1)은 정역에서 쌍대기저 쌍으로 바로 증명한다. 6장 연습문제 6 의 풀이는 a 가 4 로 나누어 3 이 남는 정수일 때 ℤ[√a] 에서 2 와 √a − 1 이 생성한 아이디얼이 사영 가군이고 보통은 자유 가군이 아니라고 적는다. 예시 '자유 가군이 아닌 사영 가군'의 아이디얼은 a = −5 인 경우이다."
   - ref: stacks-project-more-algebra
-    loc: "Picard groups of rings 절, Definition 0B8H, Lemma 0B8I, more-algebra.tex:36516–36598"
+    loc: "Picard groups of rings 절(Section 0AFW), Definition 0B8H, more-algebra.tex:36522–36531; Lemma 0B8I, 36533–36583"
     checked: original
     note: "출처의 가역 가군은 텐서곱으로 정한 말이고 아이디얼에 한정되지 않는다. 여기의 가역 아이디얼은 아이디얼의 곱으로 정한 것이며 두 정의를 비교하지 않는다."
 status: reviewed

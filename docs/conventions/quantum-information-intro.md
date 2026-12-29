@@ -72,7 +72,7 @@
 - **군의 작용과 실로우 정리**: **안정자**(`stabilizer-and-fixed-points`)는 작용의 G_x 이고, 안정자 부호의 S 는 −𝖨 를 갖지 않는 𝒫_n 의 부분군이다. **중심화·정규화 부분군**은 거기서 C_G(a), N_G(H)이고, 여기의 N(S) 는 S 의 원소 모두와 교환하는 원소 전체이며 N_{𝒫_n}(S) 와 같다(`stabilizer-code-error-correction` (1)). 군론 3 의 `centralizer-of-a-subgroup` 의 C_G(H) 에 해당한다. **받침** supp σ 는 치환의 것이다.
 - **덧셈 조합론**: Stab(A) 는 집합의 안정자(`stabilizer-of-a-set`). 유한 아벨군의 푸리에 변환 f̂(`fourier-transform-on-finite-abelian-group`)은 켤레가 붙고 상수가 다르다. 𝖥_N 과의 관계는 `quantum-fourier-transform` (4), 𝖧^{⊗n} 과의 관계는 `hadamard-transform-on-qubits` (6).
 - **푸리에 변환과 제타 함수**: 산세리프 𝖥 는 거기서 ℝ 위의 변환이다. **불확정성 부등식**은 둘이다. 여기의 `uncertainty-for-observables` 는 유한차원의 두 관측량, 거기의 `heisenberg-uncertainty-principle` 은 함수와 그 변환. 스펙트럼 그래프 이론의 𝖣𝖥 는 ℤ_n 의 순서쌍 위의 것이다.
-- **유한군의 표현론 1·2**: **얽힘 사상**(`intertwining-map`)은 얽힌 상태벡터와 관계가 없다. 텐서곱은 `tensor-product-of-vector-spaces` 의 몫공간이 아니라 ℂ^{X×Y}. 강의 `modules-2` 의 크로네커 곱(`tensor-product-of-free-modules`)은 행렬에 번호를 붙인 것이다.
+- **유한군의 표현론 1·2**: **얽힘 사상**(`intertwining-map`)은 얽힌 상태벡터와 관계가 없다. 텐서곱은 `tensor-product-of-vector-spaces` 의 쌍선형 범함수의 공간이 아니라 ℂ^{X×Y}. 강의 `modules-2` 의 크로네커 곱(`tensor-product-of-free-modules`)은 행렬에 번호를 붙인 것이다.
 - **선형대수 3**: `positive-semidefinite-square-root`, `singular-value-decomposition` 은 실수 전용이다. 복소수의 것은 `positive-semidefinite-complex-operator`, `schmidt-decomposition` 을 쓴다.
 - **게임이론 입문·볼록집합과 선형계획법**: **놀이**와 **전략**은 거기의 전략형 게임(`strategic-form-game`)·행렬 게임(`matrix-game`)과 다르다. 두 사람이 한편이고 이득이 하나이다. **균형인 함수**는 내시 균형이나 균형 모임이 아니다.
 - **소수 판정과 소인수분해**: **실패하는 밑**(`factoring-from-exponent-multiple`)은 모든 단원에 통하는 지수로 나누지 못하는 밑, 여기의 **위수에서 실패하는 밑**은 그 밑의 위수로 나누지 못하는 밑이다.
@@ -82,6 +82,7 @@
 - **힐베르트 공간과 함수해석**: 거기의 작용소는 유계 작용소이고 노름이 있다. 여기의 작용소는 유한차원의 선형사상이며 작용소 노름을 쓰지 않는다. 유니터리 사상의 뜻은 같다.
 - **오토마타·마르코프 연쇄·계산 복잡도**의 **상태**는 유한집합의 원소이고 상태벡터가 아니다. 정보이론의 **채널**은 확률의 표이다.
 - **행렬군과 리 대수 입문**: `rotation-about-an-axis` 의 Rot(u, θ) 는 ℝ³ 의 회전이고 R_x(t) 는 ℂ² 의 유니터리이다. 유니터리가 정하는 ℝ³ 의 사상은 `bloch-ball` (6)에 있고 내적을 보존한다는 것까지다.
+- **계산 복잡도 입문**(`computational-complexity-intro.md`): 불 **회로**(`boolean-circuit`)의 게이트는 0/1 의 셈이고, 집합 𝒢_p 는 읽는 번호가 p 이하인 게이트 전체이다. 언어의 모임 𝖯 는 위상 게이트 𝖯(α)와 글자가 같다. 신탁 튜링 기계가 언어를 **묻는다**(`oracle-turing-machine`)는 것과 여기의 "한 번 묻는다"는 다르다. 거기서는 0/1 단어의 자리마다 더하기를 ⊕ 로 쓴다. "다항 시간"은 거기서 정의되었지만 양자 회로의 다항 시간이나 BQP 는 두 강의 모두 정의하지 않았다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -11,17 +11,21 @@ requires: [turing-machine, time-and-space-of-a-turing-machine, building-turing-m
 proof: full
 sources:
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Complexity/Classes/NP/GuessVerify.lean:62 (IsVerifier.exists_decidesInTime), 95 (decidableInPolyTime_of_mem_NP); Complexity/Computability/Complexity/Classes/NP/Nondeterministic.lean:89 (mem_iff_exists_checkChoices), 144 (mem_NP_iff_decidableInPolyTime); Complexity/Computability/Machines/Turing/MultiTape/Complexity/Nondeterministic.lean:171 (Accepts), 192 (DecidesInTime); Complexity/Computability/Complexity/Classes/Time.lean:265 (NTIME), 284 (DTIME_subset_NTIME)"
+    loc: "Complexity/Computability/Complexity/Classes/NP/GuessVerify.lean:62 (IsVerifier.exists_decidesInTime), 95 (decidableInPolyTime_of_mem_NP); Complexity/Computability/Complexity/Classes/NP/Nondeterministic.lean:89 (mem_iff_exists_checkChoices), 144 (mem_NP_iff_decidableInPolyTime); Complexity/Computability/Machines/Turing/MultiTape/Complexity/Nondeterministic.lean:171 (Accepts), 192 (DecidesInTime); Complexity/Computability/Complexity/Classes/Time.lean:265 (NTIME), 284 (DTIME_subset_NTIME), 357 (mem_NP_iff_exists_mem_NTIME)"
     checked: original
-    note: "출처의 기계는 한 배치에서 갈 수 있는 걸음의 집합을 정하고, 갈 곳이 없는 배치도 허용한다. 이 항목은 전이함수 둘로 정의하고, 여러 갈래의 기계를 (2)에서 이 꼴로 바꾼다. 증명서를 먼저 적고 확인한다는 길은 같다."
+    note: "출처의 기계는 한 배치에서 갈 수 있는 걸음의 집합을 정하고, 갈 곳이 없는 배치도 허용한다. 이 항목은 전이함수 둘로 정의하고, 여러 갈래의 기계를 (2)에서 이 꼴로 바꾼다. 증명서를 먼저 적고 확인한다는 길은 같다. (1)의 (iii)은 DTIME_subset_NTIME, (3)의 (ii)는 mem_NP_iff_decidableInPolyTime, (3)의 (iii)은 mem_NP_iff_exists_mem_NTIME 에 해당한다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
     loc: "01_berechenbarkeit.tex:10, 51 (비결정적 튜링 기계); 02_komplexitaet.tex:21–25 (Zeitbedarf), 36–60 (DTIME, NTIME), 95 (NP)"
     checked: original
     note: "전이를 관계로 정의하고, 시간을 모든 계산이 끝나는 걸음 수로 잰다. NP 를 NTIME(n^k) 들의 합집합으로 정의한다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:24901 (NTIME), 24907–24941 (증명서로 정의한 것과 같음)"
+    loc: "theory-of-computation-notes.tex:24901 (NTIME), 24907–24941 (증명서로 정의한 것과 같음), 16379 (Nondeterministic Turing machine), 16417 (Nondeterminism collapses to determinism)"
     checked: original
-    note: "두 정의가 같다는 정리와 증명이 있다. 고른 갈래의 번호를 차례로 적은 단어를 증명서로 삼는 방법이 같다."
+    note: "두 정의가 같다는 정리와 증명이 있다. 고른 갈래의 번호를 차례로 적은 단어를 증명서로 삼는 방법이 같다. 16417 행의 정리는 시간을 재지 않고 비결정적 기계를 보통의 기계로 흉내 낸다."
+  - ref: afp-cook-levin
+    loc: "NP.thy:84–106 (비결정적 기계로 정의한 것과 같다는 설명)"
+    checked: original
+    note: "증명서로 정의한 NP 가 비결정적 기계로 정의한 것과 같다는 증명의 두 방향을 형식 증명 없이 글로 설명한다. 증명서의 글자를 선택으로 쓰는 것과 증명서를 먼저 고른 뒤 확인하는 것이 (3)의 증명과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

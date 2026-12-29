@@ -11,13 +11,17 @@ requires: [injective-surjective-bijective, subset-of-finite-set, number-of-subse
 proof: full
 sources:
   - ref: lombardi-quitte-constructive-commutative-algebra
-    loc: "II장 5절 A little exterior algebra 의 Exterior powers of a module, p.41–42"
+    loc: "II장 5절 A little exterior algebra 의 The rank of a free module, p.40, Exterior powers of a module, p.41–42; II장 연습문제 Exercise 26, p.70"
     checked: original
-    note: "출처는 유한 계수 자유 가군의 외거듭제곱의 기저가 (1)의 꼴이라는 것을 행렬식의 가장 간단한 이론에서 나온다고만 적고 증명하지 않는다. 외거듭제곱 사이 준동형의 행렬 성분이 k차 소행렬식이라는 (3)도 같은 자리에 있다."
+    note: "출처는 유한 계수 자유 가군의 외거듭제곱의 기저가 (1)의 꼴이라는 것을 행렬식의 가장 간단한 이론에서 나온다고만 적고 증명하지 않는다. 외거듭제곱 사이 준동형의 행렬 성분이 k차 소행렬식이라는 (3)도 같은 자리에 있다. p.40 은 계수가 다른 두 자유 가군이 동형이 아니라는 것을 외거듭제곱으로 보일 수 있다고 적고, Exercise 26 은 외거듭제곱의 행렬식을 처음 행렬식의 거듭제곱으로 나타내는 문제이다."
   - ref: mathlib4-modules
     loc: "Mathlib/LinearAlgebra/ExteriorPower/Basis.lean:44–99"
     checked: original
     note: "출처는 기저의 좌표함수로 외거듭제곱 위의 일차형식을 만들고, 고른 원소에서 그 값이 1, 다르게 고른 원소에서 0 임을 보여 일차독립을 얻는다. (1)의 증명이 같은 줄거리이고, 이 항목은 그 일차형식을 행렬식으로 직접 적는다. 출처는 순서가 있는 임의의 집합을 번호로 쓰는 기저를 다루고, 이 항목은 길이가 유한한 기저만 다룬다."
+  - ref: stacks-project-algebra
+    loc: "Tensor algebra 절(Section 00DM)의 자유 가군의 예, algebra.tex:2204–2211; Lemma 00DN, algebra.tex:2230–2238"
+    checked: original
+    note: "유한 자유 가군의 외대수가 번호가 커지는 순서로 고른 기저 원소의 곱을 기저로 갖는다고 증명 없이 적는다. (1)의 기저를 차수마다 모은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -10,13 +10,21 @@ summary: 테이프가 하나이고 상태와 글자에 표준 이름을 붙인 �
 requires: [turing-machine, time-and-space-of-a-turing-machine, building-turing-machines, polynomial-time-function, closure-of-polynomial-time-functions, basic-polynomial-time-functions, polynomial-time-list-operations, polynomial-time-binary-arithmetic, formal-language, string-of-symbols, prime-number, well-ordering-principle]
 sources:
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Machines/Turing/MultiTape/Universal/Basic.lean (Desc), Universal/Decode.lean:82 (decodeDesc), 85 (decodeDesc_eDesc), 90 (decodeDesc_unframe_frame_append)"
+    loc: "Complexity/Computability/Machines/Turing/MultiTape/Universal/Basic.lean:70 (Desc), Universal/Decode.lean:82 (decodeDesc), 85 (decodeDesc_eDesc), 90 (decodeDesc_unframe_frame_append)"
     checked: original
     note: "출처도 상태와 글자를 수로 하는 기계를 전이표로 적고, 모든 단어가 어떤 기계를 뜻하게 하며, 부호의 뒤에 무엇을 붙여도 같은 기계로 읽히게 한다. (2)와 (4)가 이에 해당한다. 출처의 기계는 테이프가 여러 개이고, 표에 없는 전이에서 멈춘다. 이 항목은 테이프가 하나이고 표를 빠짐없이 적는다."
   - ref: cutesurtr-theory-of-computation-notes
     loc: "Encoding objects as strings, theory-of-computation-notes.tex:16823 (Encoding)"
     checked: original
     note: "출처는 부호가 갖출 조건으로 단사인 것과, 주어진 단어가 부호인지 판정하고 되돌릴 수 있는 것을 든다."
+  - ref: barak-introduction-tcs
+    loc: "lec_08_uncomputability.md:106, #representTM"
+    checked: original
+    note: "상태의 개수, 글자의 개수, 전이표의 값을 차례로 적은 수의 목록을 0, 1 의 단어로 적는다. 이 꼴이 아닌 단어는 모든 입력에서 바로 멈추는 기계를 뜻하게 하여, 모든 단어가 어떤 기계를 뜻하게 하는 것이 이 항목과 같다."
+  - ref: valentin-berechenbarkeit-und-komplexitaet
+    loc: "02_komplexitaet.tex:552–562 (공간 위계 정리의 증명 속의 부호화)"
+    checked: original
+    note: "1 로 시작하는 모든 단어가 기계를 뜻하게 하고, 앞에 0 을 몇 개 붙여도 같은 기계로 읽어 충분히 긴 모든 길이에 그 기계의 부호가 있게 한다. (4)와 같은 발상이고, 이 항목은 뒤에 붙인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

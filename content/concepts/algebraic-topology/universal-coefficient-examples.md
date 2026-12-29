@@ -11,9 +11,9 @@ requires: [greatest-common-divisor, integers-modulo-n, ring-homomorphism, module
 proof: full
 sources:
   - ref: postol-algebraic-topology-for-data-scientists
-    loc: "Example 8.4.3, Example 8.4.4, p. 178"
+    loc: "Example 8.4.3, Example 8.4.4, p. 178; 8장 1절의 표, p. 169"
     checked: original
-    note: "출처는 원환면과 클라인 병의 ℤ₂ 계수 호몰로지를 보편 계수 정리로 계산한다. 이 항목은 공간 대신 두 복합체 T 와 N 을 쓰고, 계수를 ℤ_q 로, 더 넓게는 모든 가환환과 아벨군으로 바꾸었다. (1)과 (2)의 사영평면 모양 복합체와 Ξ_k 의 줄, (3), (4)는 앞 항목의 진술에서 이 항목이 계산하고 증명한 것이다."
+    note: "출처는 원환면과 클라인 병의 ℤ₂ 계수 호몰로지를 보편 계수 정리로 계산한다. 이 항목은 공간 대신 두 복합체 T 와 N 을 쓰고, 계수를 ℤ_q 로, 더 넓게는 모든 가환환과 아벨군으로 바꾸었다. (1)은 보편 계수 정리의 직합에 순환군과의 텐서곱과 Tor₁ 의 값을 넣은 것이고, 그 값이 p. 169 의 표에 있다. (2)의 사영평면 모양 복합체와 Ξ_k 는 이 사이트의 복합체이고, (3)과 (4)는 (1)에서 이끌어 낸다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

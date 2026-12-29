@@ -10,9 +10,9 @@ summary: 유한 개의 상태와, 왼쪽 끝이 있고 오른쪽으로 끝없이
 requires: [string-of-symbols, formal-language, number-of-functions, function, set-operations, injective-surjective-bijective, function-composition, finite-set, image-of-finite-set, cartesian-product, prime-number, well-ordering-principle, mathematical-induction, recursion-theorem]
 sources:
   - ref: afp-cook-levin
-    loc: "Basics.thy:391 (turing_machine), 411 (act), 444 (exe), 451 (execute), 881 (contents), 900 (start_config), 1282 (halts), 1290 (running_time)"
+    loc: "Basics.thy:391 (turing_machine), 411 (act), 444 (exe), 451 (execute), 881 (contents), 900 (start_config), 1282 (halts), 1290 (running_time), 2043 (Enlarging the alphabet), 2210 (Increasing the number of tapes)"
     checked: original
-    note: "출처의 기계는 테이프가 둘 이상이고, 첫 테이프에는 읽은 글자를 그대로 쓰며, 글자와 상태가 0 이상인 정수이고, 멈춤 상태가 하나이다. 빈칸이 0, 왼쪽 끝 기호가 1, 글자 0, 1 이 2, 3 이다. 이 항목은 테이프를 하나 이상으로 하고 모든 테이프에 쓸 수 있게 하며, 멈춤 상태의 집합 H 를 두고, 글자 0, 1 을 정수 0, 1 로 둔다. 출처의 머리는 칸 0 에서 왼쪽으로 가라고 하면 그대로 있다. 멈춤 상태에서 배치가 바뀌지 않는다는 것, 칸 0 에 왼쪽 끝 기호가 있고 단어가 칸 1 부터 적힌다는 것, 머리가 모두 칸 0 에서 시작한다는 것은 출처와 같다."
+    note: "출처의 기계는 테이프가 둘 이상이고, 첫 테이프에는 읽은 글자를 그대로 쓰며, 글자와 상태가 0 이상인 정수이고, 멈춤 상태가 하나이다. 빈칸이 0, 왼쪽 끝 기호가 1, 글자 0, 1 이 2, 3 이다. 이 항목은 테이프를 하나 이상으로 하고 모든 테이프에 쓸 수 있게 하며, 멈춤 상태의 집합 H 를 두고, 글자 0, 1 을 정수 0, 1 로 둔다. 출처의 머리는 칸 0 에서 왼쪽으로 가라고 하면 그대로 있다. 멈춤 상태에서 배치가 바뀌지 않는다는 것, 칸 0 에 왼쪽 끝 기호가 있고 단어가 칸 1 부터 적힌다는 것, 머리가 모두 칸 0 에서 시작한다는 것은 출처와 같다. 출처는 글자를 늘린 기계와, 테이프를 앞이나 뒤에 덧붙이고 거기에서는 아무 일도 하지 않는 기계를 만든다. (5)에서 글자의 집합과 테이프를 늘리는 부분과 같은 일이다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Machines/Turing/MultiTape/Map.lean:114 (step_map), 126 (runFrom_map_map); Machine/ExtendTapes.lean:67 (extendTapes), 114 (Config.step_embed); Deterministic.lean:73 (HaltsAt), 94 (runFrom_eq); Locality.lean:77 (abs_headPos_apply_sub_le)"
     checked: original
@@ -25,6 +25,10 @@ sources:
     loc: "Turing machines: a formal definition, lec_06_loops.md:169, #TM-def"
     checked: original
     note: "출처는 한 테이프 기계이고, 멈춤을 상태가 아니라 머리의 움직임 가운데 하나로 둔다."
+  - ref: cutesurtr-theory-of-computation-notes
+    loc: "The Turing Machine Model, theory-of-computation-notes.tex:15405 (Turing machine), 15439 (Configuration), 15451 (The yields relation); Robustness: Multitape, Nondeterministic, and Enumerators, 16212 (Multitape Turing machine)"
+    checked: original
+    note: "한 테이프 기계를 먼저 정의하고 여러 테이프로 넓힌다. 테이프가 한쪽으로만 끝없이 이어지고 테이프마다 머리가 따로 움직이는 것이 이 항목과 같다. 출처에는 왼쪽 끝 기호가 없고, 멈춤 상태는 수용 상태와 거부 상태 둘이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

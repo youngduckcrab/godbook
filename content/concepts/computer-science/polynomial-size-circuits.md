@@ -11,9 +11,9 @@ summary: 길이마다 다항식 크기의 회로가 있는 언어의 모임을 P
 requires: [boolean-circuit, computation-tableau, turing-machine, time-and-space-of-a-turing-machine, polynomial-time-function, closure-of-polynomial-time-functions, basic-polynomial-time-functions, polynomial-time-list-operations, polynomial-time-binary-arithmetic, polynomial-time-reduction, turing-machines-and-partial-recursive-functions, halting-problem, decidable-set-and-relation, formal-language, prime-number, well-ordering-principle, mathematical-induction]
 sources:
   - ref: barak-introduction-tcs
-    loc: "lec_11_running_time.md:574 (#nonuniformdef), 600 (#non-uniform-thm), 747 (#nand-compiler), 783 (#characterizationofp), 804 (#adviceppoly), 831 (#Ppolyuncomputable)"
+    loc: "lec_03_computation.md:289 (#xorthreebits), 332; lec_11_running_time.md:574 (#nonuniformdef), 600 (#non-uniform-thm), 640–650, 702 (#obliviousnandtmthm), 747 (#nand-compiler), 783 (#characterizationofp), 804 (#adviceppoly), 831 (#Ppolyuncomputable)"
     checked: original
-    note: "출처는 모든 길이에 회로가 있고 충분히 큰 길이에서 크기가 정해진 상한 이하라고 정의하며, 이 항목은 모든 길이에서 Cn^d + C 이하라고 정의한다. 출처는 머리의 자리가 입력에 달려 있지 않은 프로그램으로 먼저 바꾼 뒤 되풀이를 펼치고, 이 항목은 계산표의 칸마다 같은 회로를 놓는다. (2)와 (3)은 출처에서 풀이가 있는 연습문제이고, (5)는 출처도 정지 문제를 입력의 길이로 옮겨 얻는다."
+    note: "출처는 모든 길이에 회로가 있고 충분히 큰 길이에서 크기가 정해진 상한 이하라고 정의하며, 이 항목은 모든 길이에서 Cn^d + C 이하라고 정의한다. 출처는 머리의 자리가 입력에 달려 있지 않은 프로그램으로 먼저 바꾼 뒤 되풀이를 펼치고, 이 항목은 계산표의 칸마다 같은 회로를 놓는다. (2)와 (3)은 출처에서 풀이가 있는 연습문제이고, (5)는 출처도 정지 문제를 입력의 길이로 옮겨 얻는다. 예시 '1 의 개수가 홀수인 단어'는 출처의 XOR_n 과 같은 대상이다. 출처도 4n 걸음 이하로 계산해 보라고 하고(lec_03 의 332 줄), 되풀이를 펼치는 보기로 쓴다(lec_11 의 640–650 줄)."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Circuit/Boolean/PPoly.lean:71 (PPoly), 82 (mem_PPoly_iff_exists_circuits), 116 (of_slice_const); Complexity/Computability/Circuit/Boolean/MachineSimulation.lean:431 (acceptedWithin_mem_PPoly); Complexity/Computability/Circuit/Boolean/Advice.lean:72 (PPoly.of_advice), 250 (PPoly_eq_PAdvice)"
     checked: original

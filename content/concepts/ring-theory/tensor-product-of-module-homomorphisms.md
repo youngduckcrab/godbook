@@ -18,6 +18,10 @@ sources:
     loc: "Tensor products 절(Section 00CV), Lemma 00CX, algebra.tex:1715–1776"
     checked: original
     note: "모든 진술의 증명이 쓰는 텐서곱의 보편 성질의 출처이다. 준동형을 쌍선형사상에서 얻고 순수 텐서에서의 값으로 하나로 정한다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "Definition 8.1.3, p. 163; p. 164"
+    checked: original
+    note: "Definition 8.1.3 이 아벨군의 경우의 (1)이다. p. 164 는 전사 둘의 텐서곱이 전사라는 것, 곧 (4)의 뒷부분을 Theorem 8.1.6 의 앞부분으로 진술한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

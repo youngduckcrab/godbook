@@ -10,13 +10,13 @@ summary: 동전 단어의 집합이 전체에 가까우면 그것을 몇 번 밀
 requires: [randomized-polynomial-time, error-reduction-for-bpp, polynomial-hierarchy, collapse-of-the-polynomial-hierarchy, class-np, polynomial-time-function, closure-of-polynomial-time-functions, basic-polynomial-time-functions, polynomial-time-list-operations, polynomial-time-binary-arithmetic, time-and-space-of-a-turing-machine, uniform-distribution, properties-of-probability, power-of-a-real-number, order-properties-of-reals]
 sources:
   - ref: complexitylib-lean
-    loc: "Complexity/Foundations/Combinatorics/Lautemann.lean:22–42 (머리글), 75–204 (덮는 보조정리와 두 꼴의 동치); Complexity/Computability/Complexity/Classes/PH/SipserLautemann.lean:23–60, 462 (BPP_subset_SigmaP_two), 471 (BPP_subset_PiP_two), 476 (BPP_subset_SigmaP_two_inter_PiP_two)"
+    loc: "Complexity/Foundations/Combinatorics/Lautemann.lean:22–42 (머리글), 75, 93, 107, 128, 145, 157 (덮는 보조정리), 173 (BitString.mem_iff_exists_forall_exists), 195 (BitString.mem_iff_forall_exists_forall); Complexity/Computability/Complexity/Classes/PH/SipserLautemann.lean:23–60 (머리글), 462 (BPP_subset_SigmaP_two), 471 (BPP_subset_PiP_two), 476 (BPP_subset_SigmaP_two_inter_PiP_two)"
     checked: original
-    note: "합의 어림으로 덮는 밀기를 얻고 개수로 덮지 못함을 보인다. 이 항목의 (1)과 같은 증명이고, 출처는 유한군에서 진술한다. (2)의 두 동치는 mem_iff_exists_forall_exists 와 mem_iff_forall_exists_forall 에 해당한다. 되풀이의 횟수는 다르다. 출처는 처음 동전 길이 m 에서 6m + 48 을 절반으로 하는 다수결을 쓰고, 이 항목은 60p 를 쓴다. 출처는 둘째 단의 Π 쪽을 여집합으로 얻는다."
+    note: "합의 어림으로 덮는 밀기를 얻고 개수로 덮지 못함을 보인다. 이 항목의 (1)과 같은 증명이고, 출처는 유한군에서 진술한다. (2)의 두 동치는 mem_iff_exists_forall_exists 와 mem_iff_forall_exists_forall 에 해당한다. 되풀이의 횟수는 다르다. 출처는 처음 동전 길이 m 에서 6m + 48 을 절반으로 하는 다수결을 쓰고, 이 항목은 60p 를 쓴다. 밀기의 개수도 다르다. 출처는 다수결의 횟수 12m + 96 만큼 밀고, 이 항목은 줄인 뒤의 동전 단어의 길이만큼 민다. 출처는 둘째 단의 Π 쪽을 여집합으로 얻는다."
   - ref: barak-introduction-tcs
-    loc: "lec_17_model_rand.md:526–617 (#BPPvsNP)"
+    loc: "lec_17_model_rand.md:517–524, 526–618 (#BPPvsNP)"
     checked: original
-    note: "P = NP 이면 BPP = P 라는 꼴로 진술하고, 증명에서 밀기로 덮는지를 있다와 모든의 두 한정 기호로 적는다. 덮는 보조정리의 두 주장은 CLAIM I 과 CLAIM II 이다. 출처는 100m 개의 밀기를 쓰고 이 항목은 m 개를 쓴다. 수용하는 동전 단어가 하나 있는지만 물어서는 안 된다는 설명도 출처에 있다."
+    note: "P = NP 이면 BPP = P 라는 꼴로 진술하고, 증명에서 밀기로 덮는지를 있다와 모든의 두 한정 기호로 적는다. 덮는 보조정리의 두 주장은 CLAIM I 과 CLAIM II 이다. 출처는 100m 개의 밀기를 쓰고 이 항목은 m 개를 쓴다. 수용하는 동전 단어가 하나 있는지만 물어서는 안 된다는 설명도 출처에 있다. 확인 질문 'BPP 와 P 가 다르다는 것을 증명하면 무엇이 따라올까요?'는 두 물음 가운데 적어도 하나에서는 널리 믿는 답이 맞다는 523–524 줄의 말과 같은 내용이다."
 proof: full
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"

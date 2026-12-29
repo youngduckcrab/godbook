@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 논리식이 아니라 불 회로를 옮긴다. 게이트마다 변수를 하나씩 두고 그 값이 게이트의 값과 같다는 절을 적는 것이 이 항목의 (4)와 같은 방법이다. 출처는 짧은 절에 리터럴을 겹쳐 적어 절의 길이를 모두 3 으로 맞추고, 이 항목은 길이 3 이하로 두었다가 (5)의 (ii)에서 맞춘다. 출처의 게이트에는 조건문이 없다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:26719 (def:sat), 26744–26758 (prop:satinnp 와 증명)"
+    loc: "theory-of-computation-notes.tex:26719 (def:sat), 26744–26758 (prop:satinnp 와 증명), 26760–26798 (풀이 예), 27225–27229 (연습문제)"
     checked: original
-    note: "출처의 SAT 는 논리식 전체에 대한 언어이고, 이 항목의 FSAT 에 해당한다. 할당을 대입해 논리식을 아래에서 위로 계산한다는 것이 (2)의 값 계산이다. 이 항목은 그 계산을 단어를 끝에서부터 읽는 재귀로 적는다."
+    note: "출처의 SAT 는 논리식 전체에 대한 언어이고, 이 항목의 FSAT 에 해당한다. 할당을 대입해 논리식을 아래에서 위로 계산한다는 것이 (2)의 값 계산이다. 이 항목은 그 계산을 단어를 끝에서부터 읽는 재귀로 적는다. 예시 '끝에서부터 값을 쌓기'는 논리식의 나무에서 아래부터 값을 구하는 출처의 풀이 예, 연습문제와 같은 발상이다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
-    loc: "Komplexität, 02_komplexitaet.tex:970–989 (진리표에서 KNF 를 얻는 정리와 증명); Berechenbarkeit, 01_berechenbarkeit.tex:1601–1607 (항진식의 집합에 대한 참고)"
+    loc: "Komplexität, 02_komplexitaet.tex:923–926 (SAT 의 정의), 969–989 (진리표에서 KNF 를 얻는 정리와 증명), 1199–1332 (Satz von Cook und Levin); Berechenbarkeit, 01_berechenbarkeit.tex:1601–1607 (항진식의 집합에 대한 참고)"
     checked: original
-    note: "앞의 정리는 값이 거짓인 줄마다 절을 하나씩 두어 동치인 KNF 를 만든다. 직관에서 견주는 방법이 이것이다. 뒤의 참고는 명제 논리의 항진식 전체를 NP 완전이라고 적는데, 이 항목이 증명하는 것은 coNP 완전이다."
+    note: "출처의 SAT 는 논리식 전체에 대한 언어여서 이 항목의 FSAT 에 해당하고, 출처는 그 NP 완전성을 기계의 계산에서 바로 증명한다. KNF 를 얻는 정리는 값이 거짓인 줄마다 절을 하나씩 두어 동치인 KNF 를 만든다. 직관에서 견주는 방법이 이것이다. 뒤의 참고는 명제 논리의 항진식 전체를 NP 완전이라고 적는데, 이 항목이 증명하는 것은 coNP 완전이다."
+  - ref: barak-introduction-tcs
+    loc: "lec_13_Cook_Levin.md:472–502 (#threenand-sat-thm 과 증명)"
+    checked: original
+    note: "출처는 NAND 의 식에서 줄마다 값이 앞의 두 값의 NAND 와 같다는 것을 절 셋으로 적는다. 부분식마다 새 변수를 두고 그 값을 절로 적는 (4)와 같은 방법이다. 출처는 나무가 아니라 앞의 값을 여러 번 쓸 수 있는 식의 열을 옮긴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -18,6 +18,10 @@ sources:
     loc: "4장 4절, Fact 4.7 의 2, p.192"
     checked: original
     note: "출처는 첨수의 집합이 유한하다고 가정하지 않고, 두 자유 가군의 기저를 묶은 것이 텐서곱의 기저라고 적는다. (5)가 집합 위의 자유 가군으로 적은 같은 내용이다. 출처는 이것을 텐서곱을 생성원과 관계식으로 만드는 방법에서 읽고, 여기서는 (3)과 같은 방법으로 직접 증명한다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "Theorem 8.1.7, p. 164; Theorem 8.1.9 의 2, p. 165; Example 8.1.5, p. 165"
+    checked: original
+    note: "Theorem 8.1.9 의 2 가 아벨군의 경우의 (2)이고 증명은 적지 않는다. Theorem 8.1.7 의 뒷부분은 갈라지는 짧은 완전열에 텐서곱을 취하면 다시 갈라진다는 것으로 (6)의 (i)에 해당하며, 출처는 단면 대신 왼쪽 역을 옮긴다. Example 8.1.5 는 유한생성 아벨군 둘의 텐서곱을 직합의 조각마다 계산하며, 예시 '유한생성 아벨군의 텐서곱'과 같은 방법이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -38,6 +38,7 @@
 - 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: 거기서 "켤레"는 ι(ℚ) 위의 켤레(최소다항식의 근 전체, 자기 자신 포함)이다. 이 강의의 켤레 σ_d(α) 는 하나로 정해진 값이다. 거기서는 켤레들의 곱을 노름이라 부르지 않는다.
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 𝓔_1, …, 𝓔_11 은 S_6 의 켤레류이고 표준 정수 기저 𝓔_d 와 다르다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 판별식 Δ_d 와 표준 단체 Δ_d(`ehrhart-examples` (2))는 글자까지 같다.
+- 가군 2(`modules-2.md`)와 겹치는 것: 아이디얼의 동치 I ∼ J 는 그 강의의 `projective-ideals` (4)에 의해 가군으로 I ≅ J 라는 것과 같다. 그 강의의 **가역 아이디얼**은 IJ 가 0 이 아닌 주 아이디얼이 되는 J 가 있다는 뜻이다.
 
 ## 증명되어 번호로 인용하는 것
 

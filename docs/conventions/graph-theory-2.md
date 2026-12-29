@@ -32,6 +32,7 @@
 - 미분형식과 스토크스 정리의 이름과 구별: **라플라스 행렬** L_G 와 그 강의의 **라플라시안** lap g(`vector-fields-and-forms`)는 다르다. 코시–비네 공식은 그 강의의 `cauchy-binet-formula` 에 있지만 이 강의의 행렬-나무 정리는 그것을 쓰지 않는다.
 - **램지 강의와 겹치는 낱말**: 안정집합·ω(G)·α(G)·여그래프는 램지 강의 `graph-homogeneous-set` 이 정의한다. 토너먼트의 해밀턴 경로는 그래프의 해밀턴 경로와 다르고, 국소 보조정리의 "이웃" J_i 는 Γ_G(v) 가 아니다. 쌍의 색칠·r-색칠은 올바른 변 색칠이 아니다(`ramsey-and-probabilistic-method.md`).
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 회전계의 면과 다포체의 면은 다른 말이다. 3차원 다포체의 V − E + F = 2(`counts-for-three-dimensional-polytopes`)는 회전계의 오일러 공식에서 끌어온 것이 아니다.
+- 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: **방향이 있는 해밀턴 사이클**(`directed-hamiltonian-cycle-problem`)은 유향그래프의 것이고 길이 2 도 된다. 그래프의 해밀턴 사이클은 이 강의의 정의를 그대로 쓴다(`hamiltonian-cycle-problem`).
 
 ## 증명되어 번호로 인용하는 것
 
