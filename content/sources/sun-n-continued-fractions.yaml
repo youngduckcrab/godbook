@@ -1,0 +1,10 @@
+type: paper
+authors: [Peng Sun]
+title: "Ergodic properties of N-continued fractions"
+edition: "arXiv:1704.08281v3 (2018년 4월 29일)"
+year: 2018
+url: https://arxiv.org/abs/1704.08281
+arxiv: "1704.08281"
+access: open
+license: arXiv 의 비독점 배포 허락 (열린 라이선스가 아니다)
+note: "열린 라이선스가 아니므로 문장과 예를 옮기지 않는다. 자연수 N 마다 N/x 의 소수 부분으로 보내는 사상을 다루고 N = 1 이 가우스 변환이다. PDF 15쪽이고 인쇄 쪽 = PDF 쪽. PDF 의 sha256 d1a8e0471667f456ceca25f15d5e3bd3dfc6eaa201420860b83b639cad5a80d5."
