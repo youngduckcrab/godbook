@@ -9,7 +9,6 @@ requires: [language-of-math, linear-algebra, analysis-intro, complex-numbers, fi
 status: in-progress
 planned_units:
   - 넓이와 선분의 비
-  - 원
   - 삼각형의 중심들
   - 원에 대한 반전
 ---
