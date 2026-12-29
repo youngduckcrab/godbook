@@ -1,7 +1,7 @@
 ---
 title: 그릴 수 없는 그래프와 오색 정리
 title_en: Graphs That Cannot Be Drawn and the Five Colour Theorem
-aliases: [K5 와 K3,3 은 평면에 그릴 수 없다, 평면에 그릴 수 있는 그래프의 오색 정리, 변 위에 꼭짓점 더하기, K5 and K3,3 are not planar, five colour theorem for planar graphs, subdivision]
+aliases: ["K5 와 K3,3 은 평면에 그릴 수 없다", 평면에 그릴 수 있는 그래프의 오색 정리, 변 위에 꼭짓점 더하기, "K5 and K3,3 are not planar", five colour theorem for planar graphs, subdivision]
 kind: corollary
 field: combinatorics
 msc: ["05C10", "05C15"]

@@ -1,7 +1,7 @@
 ---
 title: K₅와 K₃,₃은 평면 회전계를 갖지 않는다
 title_en: K5 and K3,3 Have No Planar Rotation System
-aliases: [K5는 평면 그래프가 아니다, K3,3은 평면 그래프가 아니다, 세 집과 세 공급원 문제, K5 is not planar, K3,3 is not planar, utilities problem]
+aliases: [K5는 평면 그래프가 아니다, "K3,3은 평면 그래프가 아니다", 세 집과 세 공급원 문제, K5 is not planar, "K3,3 is not planar", utilities problem]
 kind: proposition
 field: combinatorics
 msc: ["05C10"]

@@ -6,7 +6,7 @@ level: undergrad
 order: 62
 track: 기초
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, complex-numbers, field-theory-2]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
