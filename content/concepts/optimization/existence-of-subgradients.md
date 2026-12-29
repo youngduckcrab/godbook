@@ -11,9 +11,9 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: habring-convex-optimization
-    loc: "3 Subgradients, Theorem 3.8 p.33 과 증명 pp.35–36, Theorem 3.11 p.35"
+    loc: "3 Subgradients, Example 3.4 의 (i) p.31, Theorem 3.8 p.33 과 증명 pp.35–36, Theorem 3.11 p.35"
     checked: original
-    note: "Theorem 3.8 은 정의역의 내부의 점마다 부분기울기가 있다는 것으로, (1)의 첫 부분이다. 에피그래프를 받치는 초평면에서 부분기울기를 얻고 마지막 성분이 0 이 아님을 내부의 점이라는 것에서 끌어내는 길이 이 항목과 같다. (4)와 (5)는 이 사이트의 가장 가까운 점과 법선 뿔에서 얻는다."
+    note: "Theorem 3.8 은 정의역의 내부의 점마다 부분기울기가 있다는 것으로, (1)의 첫 부분이다. 에피그래프를 받치는 초평면에서 부분기울기를 얻고 마지막 성분이 0 이 아님을 내부의 점이라는 것에서 끌어내는 길이 이 항목과 같다. (4)와 (5)는 이 사이트의 가장 가까운 점과 법선 뿔에서 얻는다. 예시 '절댓값의 합'은 Example 3.4 의 (i)에 있는 것과 같은 대상이다."
   - ref: chewi-lectures-on-optimization
     loc: "6.1 Convex analysis, Theorem 6.9 p.43 과 증명 pp.43–44, Exercise 6.3 p.56"
     checked: original
@@ -26,6 +26,10 @@ sources:
     loc: "Optlib/Convex/Subgradient.lean:244(존재)"
     checked: original
     note: "내부에서 연속인 볼록함수가 내부의 점에서 부분기울기를 가진다는 정리이다. 이 항목에서 내부에서의 연속은 가정이 아니라 볼록에서 나온다."
+  - ref: khademi-azarshab-duality-zoo
+    loc: "Appendix C, Example C.7 p.54"
+    checked: original
+    note: "반례 '가장자리의 점에서는 부분기울기가 없을 수 있다'는 이 예의 함수와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

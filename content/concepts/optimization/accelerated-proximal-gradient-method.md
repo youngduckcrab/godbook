@@ -11,13 +11,13 @@ requires: [standard-inner-product, norm-in-inner-product-space, first-order-opti
 proof: full
 sources:
   - ref: chewi-lectures-on-optimization
-    loc: "8.2 Convergence analysis, (APGD) 와 Theorem 8.6, p.66"
+    loc: "8.2 Convergence analysis, (8.1) 뒤의 설명, pp.65–66, (APGD) 와 Theorem 8.6, p.66"
     checked: original
     note: "같은 방법이다. 출처는 상계를 2β‖x₀ − x_*‖²/N² 으로 적고, 증명은 Theorem 5.10 의 증명에서 한 걸음 부등식만 (8.1)로 바꾸면 된다고 본문에서 설명한다."
   - ref: habring-convex-optimization
-    loc: "6.2 Nesterov acceleration, (6.34), Lemma 6.4, Lemma 6.5, Theorem 6.6 과 증명, pp.57–60"
+    loc: "6 Acceleration 의 첫머리, (6.2), p.53; 6.2 Nesterov acceleration, (6.34), Lemma 6.4, Lemma 6.5, Theorem 6.6 과 증명, pp.57–60"
     checked: original
-    note: "출처는 1 부터 번호를 붙이고, 상계의 상수를 시작에 달린 C 로만 적는다. 이 항목은 상수를 구했다."
+    note: "출처는 1 부터 번호를 붙이고, 상계의 상수를 시작에 달린 C 로만 적는다. 이 항목은 상수를 구했다. 비고 '더 빠르게 할 수 있는가'의 상수 3/32 의 하한은 (6.2)에 증명 없이 있다."
   - ref: bubeck-convex-optimization
     loc: "5.1 의 FISTA, p.311"
     checked: original

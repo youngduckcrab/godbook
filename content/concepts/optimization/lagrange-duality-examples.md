@@ -14,6 +14,10 @@ sources:
     loc: "C Worked examples, Example C.6, p.54; 4.3 Strong duality and KKT conditions, Property 4.14, p.11"
     checked: original
     note: "Example C.6 은 두 흐름이 용량 2 인 한 연결을 나누어 쓰며 log(1 + r₁) + log(1 + r₂) 를 가장 크게 하는 문제를, 용량의 제약만 승수로 옮겨 흐름마다 따로 푼다. (3)은 항이 n 개이고 로그 안의 상수가 저마다 다르며 흐름마다의 상한이 없는 비슷한 문제이고, (5)는 등식만 승수로 옮겨 성분마다 따로 푸는 같은 방법을 사영에 쓴 것이다. Property 4.14 는 KKT 조건을 만족하면 최적이라는 진술이다. 이 항목의 증명은 출처의 것이 아니다."
+  - ref: chewi-lectures-on-optimization
+    loc: "10 의 연습문제 Exercise 10.4, p.88"
+    checked: original
+    note: "확률 벡터의 집합으로 사영할 때 합으로 나누기만 하면 되는 것은 거리를 엔트로피에서 나온 브레그만 발산으로 바꾸었을 때라는 것을 증명하게 하는 문제이다. 유클리드 거리에서는 그렇지 않다는 것이 이 항목의 반례 '음수를 $0$으로 바꾸고 합으로 나누기'이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

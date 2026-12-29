@@ -10,17 +10,17 @@ summary: "점마다, 함수의 값에 그 점까지의 거리의 제곱을 더�
 requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric-on-rn, convex-set, convex-function, epigraph-and-closed-convex-function, minimizers-of-closed-convex-functions, strongly-convex-function, first-order-optimality-and-normal-cone, subgradient, subgradient-examples, projection-onto-a-closed-convex-set, lipschitz-map, cauchy-schwarz-inequality, natural-logarithm, self-adjoint-map, positive-definite-matrix, invertible-matrix, transpose, orthogonal-matrix, projected-subgradient-method]
 sources:
   - ref: habring-convex-optimization
-    loc: "5 Proximal gradient methods, Definition 5.1 p.45, Lemma 5.2 p.46, Example 5.6 pp.47–48, Lemma 5.7 p.48"
+    loc: "5 Proximal gradient methods, Definition 5.1 p.45, Lemma 5.2 p.46, Lemma 5.3 p.47, Example 5.6 pp.47–48, Lemma 5.7 p.48"
     checked: original
-    note: "출처의 정의에는 τ 가 없고, 함수에 τ 를 곱해 이 항목과 같은 것을 얻는다. Lemma 5.2 가 최소점이 하나라는 것과 (1)의 (i)이다. 출처는 정의역의 내부가 공집합이 아닌 경우만 증명하고 일반의 경우는 다른 책을 가리킨다. 이 항목은 강볼록 함수의 최소점이 있다는 정리를 써서 내부에 대한 가정 없이 증명한다. (4)의 (i), (iii)은 Example 5.6 에, (5)의 네 규칙은 Lemma 5.7 의 (i), (v), (iii), (iv)에 있고, Lemma 5.7 에는 증명이 없다. (5)의 (i)은 출처에서 변수를 여러 묶음으로 나눈 꼴이고 이 항목은 성분마다 나눈다."
+    note: "출처의 정의에는 τ 가 없고, 함수에 τ 를 곱해 이 항목과 같은 것을 얻는다. Lemma 5.2 가 최소점이 하나라는 것과 (1)의 (i)이다. 출처는 정의역의 내부가 공집합이 아닌 경우만 증명하고 일반의 경우는 다른 책을 가리킨다. 이 항목은 강볼록 함수의 최소점이 있다는 정리를 써서 내부에 대한 가정 없이 증명한다. (3)에서 움직이지 않는 점이 최소점이라는 방향은 Lemma 5.3 에서 매끄러운 항이 0 인 경우이다. (4)의 (i), (iii)과 예시 '상자로 돌아오기'의 집합은 Example 5.6 에, (5)의 네 규칙은 Lemma 5.7 의 (i), (v), (iii), (iv)에 있고, Lemma 5.7 에는 증명이 없다. (5)의 (i)은 출처에서 변수를 여러 묶음으로 나눈 꼴이고 이 항목은 성분마다 나눈다."
   - ref: chewi-lectures-on-optimization
     loc: "8 Proximal methods, Definition 8.1 p.61, Example 8.3 pp.62–63, Example 8.4 p.63, 9 의 Corollary 9.13 p.75"
     checked: original
     note: "정의와 절댓값, 집합의 예가 같다. 출처는 거리를 늘리지 않는다는 것을 켤레함수로 얻고, 이 항목은 부분기울기의 단조성으로 (2)를 바로 증명한다."
   - ref: optlib-lean
-    loc: "Optlib/Function/Proximal.lean:28–34, 346–347, 414–416, 491–493, 550–551, 628–629"
+    loc: "Optlib/Function/Proximal.lean:28–34, 313–315, 346–347, 414–416, 491–493, 550–551, 628–629"
     checked: original
-    note: "28–34줄이 정의이고 550–551줄과 628–629줄이 (1)의 (i)이다. 346줄은 최소점이 많아야 하나라는 것, 414줄과 491줄은 (5)의 (iii)과 (ii)에 해당하는 규칙이다. 출처의 함수는 공간 전체에서 정한 실숫값 함수이다."
+    note: "28–34줄이 정의이고 550–551줄과 628–629줄이 (1)의 (i)이다. 313줄은 최소점이 있다는 것, 346줄은 많아야 하나라는 것, 414줄과 491줄은 (5)의 (iii)과 (ii)에 해당하는 규칙이다. 출처의 함수는 공간 전체에서 정한 실숫값 함수이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -74,6 +74,7 @@
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 𝖥_N(`quantum-fourier-transform`)은 상수가 N^{-1/2} 이고 ℤ_N 위의 것이다. 이 강의의 𝖣𝖥 는 순서쌍 위의 것이다.
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 그 강의는 "불 함수"를 쓰지 않고 {0, 1}^n 에서 {0, 1} 로 가는 함수라 한다. 그 함수를 계산하는 **불 회로**(`boolean-circuit`)의 크기와 이 강의의 감도는 서로 인용하지 않는다.
 - 블록 설계와 유한기하(`block-designs-and-finite-geometry.md`)와 겹치는 것: **페일리 차이집합**(`paley-difference-set`)은 q ≡ 3 (mod 4)이고 페일리 그래프는 q ≡ 1 (mod 4)이다. 그 강의의 n 은 k − λ, k 는 블록의 크기이고 강한 정칙 그래프의 n, k 와 다르다. 설계와 직교 배열에서 얻는 강한 정칙 그래프는 `strongly-regular-graphs-from-designs` 에 있다.
+- 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 **섞임**(`mixing-map`)과 **약한 섞임**(`weakly-mixing-map`)은 확률을 보존하는 변환의 성질이고 섞임 보조정리와 관계없다.
 
 ## 증명되어 번호로 인용하는 것
 

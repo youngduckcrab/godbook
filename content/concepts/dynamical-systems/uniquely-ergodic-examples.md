@@ -11,9 +11,13 @@ requires: [uniquely-ergodic-map, mixing-map, ergodicity-of-circle-rotation, circ
 proof: full
 sources:
   - ref: kocsard-ergodic-theory
-    loc: "9.1절 Theorem 9.2 (p.50), Corollary 9.3 (pp.51–52), 8.1.2소절 Theorem 8.3 (p.46)"
+    loc: "9.1절 Theorem 9.2 (pp.50–51), Corollary 9.3 (pp.51–52), 8.1.2소절 Theorem 8.3 (p.46), 4.3절 Bernoulli shifts (pp.16–17)"
     checked: original
-    note: "출처는 불변인 확률측도의 푸리에 계수가 0번째 말고는 모두 0 임을 보여 무리수 회전이 유일 에르고딕임을 증명한다. (1)은 이것을 불변 평균으로 말한 것이고, 증명은 구간에서의 고른 수렴에서 출발하는 다른 길로 이 사이트가 썼다. Theorem 8.3 은 (2)의 사상을 구간에서 본 것이 르베그 측도로 에르고딕이라는 정리이다."
+    note: "출처는 불변인 확률측도의 푸리에 계수가 0번째 말고는 모두 0 임을 보여 무리수 회전이 유일 에르고딕임을 증명한다. (1)은 이것을 불변 평균으로 말한 것이고, 증명은 푸리에 계수 대신 구간에서의 고른 수렴에서 출발한다. Theorem 9.2 는 콤팩트 가환군의 평행이동에서 조밀한 궤도가 있는 것, 모든 궤도가 조밀한 것, 유일 에르고딕인 것, 하르 측도가 에르고딕인 것이 서로 같다는 정리이고, 원에서는 (1)의 (ii)와 이어진다. Theorem 8.3 은 (2)의 사상을 구간에서 본 것이 르베그 측도로 에르고딕이라는 정리이다. 4.3절은 시프트에 주기 궤도가 무한히 많고 베르누이 확률이라는 불변 확률도 있다고 적는다. (3)은 주기 궤도 가운데 고정점 둘을 쓴다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "부록 C, 2배 사상에 관한 문장 (p.232)"
+    checked: original
+    note: "원에서 z 를 z² 으로 보내는 사상에 불변인 확률측도 전체가, 에르고딕인 것들이 조밀하게 들어 있는 심플렉스를 이룬다고 증명 없이 적는다. (2)에서 b = 2 일 때와 같은 사상이고, 불변인 것이 하나가 아니라는 이야기이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

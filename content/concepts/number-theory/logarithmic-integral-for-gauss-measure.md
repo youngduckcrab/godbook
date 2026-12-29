@@ -11,9 +11,13 @@ requires: [gauss-transformation, gauss-measure-on-digit-sequences, product-formu
 proof: full
 sources:
   - ref: sun-n-continued-fractions
-    loc: "5절 Theorem 5.1 의 증명 (p.11)"
+    loc: "5절 Theorem 5.1 의 증명과 그 뒤의 문단 (p.11)"
     checked: original
     note: "출처의 N = 1 인 경우의 적분 계산이 이 항목의 적분의 두 배이다. 출처는 부분적분으로 ln(1 + t)/t 의 적분에 이르고, 1 에서의 값 π²/12 를 알려진 것으로 쓴다. 이 항목은 같은 급수로 원시함수를 만들고, 그 값을 제곱수의 역수의 합에서 끌어낸다. 처음 몇 숫자로 정해지는 단순함수에서 적분까지 가는 (2)의 증명은 이 사이트에서 썼다."
+  - ref: hazard-quadratic-irrationals-and-zeta-functions
+    loc: "부록 A, 식 (A.7) (p.23)"
+    checked: original
+    note: "가우스 측도에 대한 log x 의 적분을 계산 없이 π²/(12 log 2) 로 적는다. 이 항목의 (2)의 (ii)는 −ln 의 적분이 이 수라고 진술한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

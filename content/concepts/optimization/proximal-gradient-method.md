@@ -15,15 +15,15 @@ sources:
     checked: original
     note: "(1)의 한쪽 방향, (3)의 (i)과 최소점에 대한 (ii), (4)가 출처에 있다. 출처는 걸음이 번호마다 달라도 되게 하고 가장 작은 걸음으로 상계를 적는다. 이 항목은 걸음을 하나로 두고, 최소점이 없을 때의 (3)의 (iii)을 더했다."
   - ref: chewi-lectures-on-optimization
-    loc: "8 Proximal methods, (PGD), p.64; Theorem 8.5 와 증명, pp.64–65"
+    loc: "8 Proximal methods, Example 8.4, pp.63–64, (PGD), p.64; Theorem 8.5 와 증명, pp.64–65"
     checked: original
-    note: "(2)는 출처의 (8.1)에서 g 가 볼록하기만 한 경우이고, 최소점의 성장 부등식으로 증명하는 길도 같다. 출처는 g 가 강볼록인 경우까지 한 식으로 적고, 되풀이한 결론을 값의 차로 적는다."
+    note: "(2)는 출처의 (8.1)에서 g 가 볼록하기만 한 경우이고, 최소점의 성장 부등식으로 증명하는 길도 같다. 출처는 g 가 강볼록인 경우까지 한 식으로 적고, 되풀이한 결론을 값의 차로 적는다. (6)의 (ii)와 (iii)이 특수한 경우라는 것도 p.64 에 있다."
   - ref: bubeck-convex-optimization
     loc: "5.1 Sum of a smooth and a simple non-smooth term, p.310; 3.2 의 Theorem 3.7, pp.270–271"
     checked: original
     note: "출처의 p.310 은 방법과 (3)의 상계를 증명 없이 적는다. Theorem 3.7 은 사영경사법에 관한 것이고 상계의 꼴이 이 항목과 다르다."
   - ref: optlib-lean
-    loc: "Optlib/Algorithm/ProximalGradient.lean:29–42"
+    loc: "Optlib/Algorithm/ProximalGradient.lean:29–41"
     checked: original
     note: "최소점에 대한 (3)의 (ii)의 진술이 같다. 그 파일은 g 가 공간 전체에서 연속이라고 가정한다."
 status: reviewed

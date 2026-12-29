@@ -11,17 +11,21 @@ requires: [mixing-map, ergodic-map, ergodicity-of-circle-rotation, measure-prese
 proof: full
 sources:
   - ref: kocsard-ergodic-theory
-    loc: "8.1.2소절, Theorem 8.3 (p.46)"
+    loc: "8.1.2소절, Theorem 8.3 (pp.45–46), 8.1.3소절 Theorem 8.5 의 증명 (p.47)"
     checked: original
-    note: "출처는 k ≥ 2 를 곱해 소수 부분을 취하는 사상이 르베그 측도에 대하여 에르고딕임을 르베그 밀도 정리로 증명한다. 길이가 1/kⁿ 인 눈금 구간에서 n 번 반복이 일차함수라는 것은 이 항목도 쓴다. 이 항목은 밀도 정리 대신 상관을 직접 셈해 섞임과 오차의 크기를 얻는다. (1)과 (2)의 증명은 이 사이트에서 짠 것이다."
+    note: "출처는 k ≥ 2 를 곱해 소수 부분을 취하는 사상이 르베그 측도에 대하여 에르고딕임을 르베그 밀도 정리로 증명한다. 길이가 1/kⁿ 인 눈금 구간에서 n 번 반복이 일차함수라는 것은 이 항목도 쓴다. 이 항목은 밀도 정리 대신 상관을 직접 셈해 섞임과 오차의 크기를 얻는다. Theorem 8.5 의 증명은 시프트의 두 기둥집합에서 n 이 충분히 크면 상관이 확률의 곱과 정확히 같다는 것을 쓴다. 겹치지 않는 자리의 숫자를 본다는 점에서 (1)과 같은 발상이다."
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "부록 C, Proposition C.4 (p.227), Exercise C.10 (p.229)"
+    loc: "부록 C, Proposition C.4 (p.227), Exercise C.10 (p.229), Proposition C.13 (p.230), 12절 식 (12.10)–(12.12) (p.115)"
     checked: original
-    note: "원에서 z 를 zᵖ 으로 보내는 사상이 에르고딕인 것은 정확히 |p| ≥ 2 일 때라고 진술하고, 증명은 푸리에 급수로 하는 연습문제로 둔다. (3)에서 b ≥ 2 와 에르고딕이 같다는 것에 해당한다."
+    note: "원에서 z 를 zᵖ 으로 보내는 사상이 에르고딕인 것은 정확히 |p| ≥ 2 일 때라고 진술하고, 증명은 푸리에 급수로 하는 연습문제로 둔다. (3)에서 b ≥ 2 와 에르고딕이 같다는 것에 해당한다. 115쪽은 2배 사상이 이진 전개에서 시프트에 대응한다고 설명하고, Proposition C.13 은 독립인 글자의 시프트가 섞임이라는 것을 n 이 크면 상관이 확률의 곱과 같다는 것으로 증명한다. (1)과 같은 발상이다."
   - ref: mathlib4-ergodic-theory
     loc: "ergodic_nsmul (Dynamics/Ergodic/AddCircle.lean:158), ergodic_nsmul_add (:176)"
     checked: original
     note: "둘레가 T 인 원에서 n > 1 배 하는 사상과, n 배 한 뒤 정해진 점을 더하는 사상이 에르고딕이라는 정리이다. 확인 질문 '$b \\ge 2$이면 $b$배 한 뒤 $\\beta$만큼 돌리는 사상 $R_\\beta \\circ T_b$도 섞임인가?'가 다루는 사상이 둘째 정리의 것이고, 거기서는 에르고딕보다 강한 섞임을 보인다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Example 2.4, Example 2.5 (p.5)"
+    checked: original
+    note: "Example 2.5 는 행렬식이 0 이 아닌 정수행렬이 토러스에 주는 사상이 에르고딕인 것은 정확히 1의 거듭제곱근이 고윳값이 아닐 때라는 것이고, 푸리에 급수로 증명한다. 1차원에서 b 를 곱하는 사상이면 (3)의 (a)와 (c)가 같다는 것이다. Example 2.4 는 알맞은 측도를 준 ℝ/ℤ 가 m 글자의 한쪽 시프트의 인자라서 에르고딕이라고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,17 @@ requires: [probability-density-on-an-open-set, expectation-with-respect-to-a-den
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "표기표의 Gamma(α, β), Exp(λ) 줄; 4.2절 Main Theorems and Proofs, Theorem 4.10, Remark 4.11 (p.27); 4.3절 Worked Examples, Example 4.16, Example 4.17 (p.28)"
+    loc: "표기표의 Gamma(α, β), Exp(λ) 줄; 3.3절, Example 3.15 (p.20); 3.4.3절 (p.22); 4.2절 Main Theorems and Proofs, Theorem 4.10, Remark 4.11 (p.27); 4.3절 Worked Examples, Example 4.16, Example 4.17 (p.28); 8.3절, Example 8.14 (p.66); 부록 A 의 첫머리 (p.217)"
     checked: original
-    note: "출처는 감마분포를 모양 α 와 비율 β 로 적는다. 이 항목의 모양 a 와 비율 λ 에 해당한다. (7)의 (i)은 Example 4.17 과 같은 변환 x = uv, y = u(1 − v) 로 계산한다. 출처는 비율이 1 인 경우를 적었고 이 항목은 비율이 λ 로 같은 경우를 적는다. (7)의 (ii)는 Example 4.16 이 지수분포에서 합성곱과 귀납법으로 보인 것을 (i)의 귀납법으로 증명한다. (1), (2)는 이 사이트의 밀도와 사건의 정의에서 필요한 것이다."
+    note: "출처는 감마분포를 모양 α 와 비율 β 로 적는다. 이 항목의 모양 a 와 비율 λ 에 해당한다. (7)의 (i)은 Example 4.17 과 같은 변환 x = uv, y = u(1 − v) 로 계산한다. 출처는 비율이 1 인 경우를 적었고 이 항목은 비율이 λ 로 같은 경우를 적는다. (7)의 (ii)는 Example 4.16 이 지수분포에서 합성곱과 귀납법으로 보인 것을 (i)의 귀납법으로 증명한다. (1), (2)는 이 사이트의 밀도와 사건의 정의에서 필요한 것이다. Example 3.15(p.20)의 지수분포의 적률 k!/λ^k 는 (4)에서 a = 1 로 둔 것이다. 3.4.3절(p.22)의 Gamma(5, 1) 에서 E[1/X] = 1/4 과 Example 8.14(p.66)의 E[1/T] = λ/(n − 1) 은 (4)를 지수 −1 에서 쓴 값이다. 부록 A 의 첫머리(p.217)는 B(a, b) = Γ(a)Γ(b)/Γ(a + b) 를 적는다."
   - ref: statproofbook
     loc: "Definition: Gamma distribution (D/gam), Beta distribution (D/beta); Proof: gam-pdf, gam-scal, gam-mean, gam-var, exp-gam, beta-pdf, beta-mean, beta-var"
     checked: original
     note: "출처는 감마분포를 Gam(a, b), 베타분포를 Bet(α, β) 로 적고 밀도, 평균, 분산을 따로 증명한다. 평균과 분산은 거듭제곱을 밀도에 합쳐 모수가 바뀐 밀도의 적분이 1 이라는 것으로 계산한다(gam-mean, gam-var, beta-mean, beta-var). (4)와 (6)은 같은 계산을 모든 실수 지수에서 하고 값이 ∞ 인 경우를 함께 적는다. (5)의 척도 식은 gam-scal 의 것이고, 지수밀도가 모양이 1 인 감마밀도라는 것은 exp-gam 의 것이다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "1강 5.2절의 Beta, Exponential (p.15)"
+    checked: original
+    note: "베타분포와 지수분포의 밀도와 평균, 분산을 적은 목록이다. 증명은 이 항목의 (4)와 (6)이 한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

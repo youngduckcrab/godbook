@@ -17,7 +17,7 @@ sources:
   - ref: habring-convex-optimization
     loc: "4 Projected subgradient descent, Theorem 4.8 과 각주 3 p.43, 증명 pp.43–44"
     checked: original
-    note: "같은 걸음을 1 부터 번호를 붙여 쓴다. 번호 k 의 걸음이 2/(μk)이므로 첫 걸음이 이 항목의 두 배이다. 출처는 (i)의 상계를 L²/(μ(n − 1))로 적지만, 그 증명의 (4.33)을 n(n − 1)/2 로 나누면 2L²/(μ(n − 1))이 나온다. 이 항목의 상수는 증명에서 나오는 것이다. (3)은 각주 3 의 사실을 부분기울기의 길이로 적은 것이다."
+    note: "같은 걸음을 1 부터 번호를 붙여 쓴다. 번호 k 의 걸음이 2/(μk)이므로 첫 걸음이 이 항목의 두 배이다. 출처는 (i)의 상계를 L²/(μ(n − 1))로 적지만, 그 증명의 (4.33)을 n(n − 1)/2 로 나누면 2L²/(μ(n − 1))이 나온다. 이 항목의 상수는 증명에서 나오는 것이다. (2)와 같은 차수의 어림이 Theorem 4.8 의 (ii)이다. (3)은 각주 3 의 사실을 부분기울기의 길이로 적은 것이다."
   - ref: chewi-lectures-on-optimization
     loc: "6 의 연습문제 Exercise 6.5 의 마지막 문장 p.56, Exercise 6.6 pp.56–57"
     checked: original

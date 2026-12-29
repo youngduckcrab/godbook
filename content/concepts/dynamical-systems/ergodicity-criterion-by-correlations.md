@@ -11,9 +11,13 @@ requires: [ergodic-map, invariant-sets-of-an-ergodic-map, measure-preserving-map
 proof: full
 sources:
   - ref: kocsard-ergodic-theory
-    loc: "Theorem 8.1 의 조건 4 (p.43), Exercise 8.2 (p.45)"
+    loc: "Theorem 8.1 의 조건 4 (p.43), Exercise 8.2 (p.45); 8.1절 Theorem 8.5 의 증명 (p.47)"
     checked: original
-    note: "출처의 조건 4 는 상관의 평균의 극한이 측도의 곱과 같다는 것이고, Exercise 8.2 는 그것을 σ-대수를 생성하는 집합대수에서만 확인해도 된다는 것이다. 이 항목의 (1)은 극한이 같다는 조건을 하극한이 곱의 양의 상수 배 이상이라는 조건으로 바꾼 것이고, (2)와 (3)은 확인할 집합을 줄인 것이다. 증명은 이 사이트에서 짠 것이다."
+    note: "출처의 조건 4 는 상관의 평균의 극한이 측도의 곱과 같다는 것이고, Exercise 8.2 는 그것을 σ-대수를 생성하는 집합대수에서만 확인해도 된다는 것이다. 이 항목의 (1)은 극한이 같다는 조건을 하극한이 곱의 양의 상수 배 이상이라는 조건으로 바꾼 것이고, (2)와 (3)은 확인할 집합을 줄인 것이다. Theorem 8.5 의 증명은 베르누이 측도에서 기둥집합만 보고, 큰 n 마다 상관이 측도의 곱과 같다는 것으로 에르고딕성을 얻는다. (3)은 이 등식을 곱의 c 배 이상이라는 부등식으로 바꾼 꼴이다. 증명은 이 사이트에서 짠 것이다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Proposition 1.2 의 (4) (p.3), Lemma 5.4 (p.11)"
+    checked: original
+    note: "Lemma 5.4 는 상관과 곱의 차의 절댓값의 평균이 0 으로 간다는 조건을 σ-대수를 생성하는 반집합대수의 원소에서만 확인해도 된다는 것으로, (2)와 (3)처럼 확인할 집합을 줄인다. Proposition 1.2 의 (4)는 측도가 양수인 두 집합마다 상관이 양수인 때가 있으면 에르고딕이라는 것이고, 확인 질문 '$\\mathcal{A}$가 σ-대수이면 (1)의 비율 $c$가 $A$와 $B$에 따라 달라도 되는가?'의 답이 이 조건을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,17 @@ requires: [probability-density-on-an-open-set, density-of-a-statistic, independe
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "표기표의 z_α 줄과 χ²_{k,α}, t_{k,α} 줄; 16.1절, Definition 16.1, Remark 16.2, Definition 16.3 (p.131); 16.3절, Theorem 16.6 (p.132–133), Theorem 16.9 (p.133–134); 16.4절 Worked Examples, Example 16.10, Example 16.11, Example 16.12 (p.134)"
+    loc: "2.1절, Definition 2.6 (p.9); 표기표의 z_α 줄과 χ²_{k,α}, t_{k,α} 줄; 16.1절, Definition 16.1, Remark 16.2, Definition 16.3 (p.131); 16.3절, Theorem 16.6 (p.132–133), Theorem 16.9 (p.133–134); 16.4절 Worked Examples, Example 16.10, Example 16.11, Example 16.12 (p.134); 16.5.1절 (p.135)"
     checked: original
-    note: "출처 Definition 16.1 은 모수를 담을 확률의 하한이 1 − α 이상인 구간을 신뢰구간이라 하고, Theorem 16.6 은 분포가 모수에 따르지 않는 양(pivot)에서 신뢰구간을 얻는다. 이 항목은 확률이 모든 모수에서 정확히 1 − α 인 경우만 정한다. (4)의 (ii), (iii), (iv)가 차례로 Example 16.10, 16.11, 16.12 의 구간이고, (i)은 Example 16.10 이 σ 를 아는 경우로 적은 것이다. Theorem 16.9 는 가장 짧은 구간을 다루고, 이 항목은 길이를 비교하지 않는다."
+    note: "출처 Definition 16.1 은 모수를 담을 확률의 하한이 1 − α 이상인 구간을 신뢰구간이라 하고, Theorem 16.6 은 분포가 모수에 따르지 않는 양(pivot)에서 신뢰구간을 얻는다. 이 항목은 확률이 모든 모수에서 정확히 1 − α 인 경우만 정한다. (4)의 (ii), (iii), (iv)가 차례로 Example 16.10, 16.11, 16.12 의 구간이고, (i)은 Example 16.10 이 σ 를 아는 경우로 적은 것이다. Theorem 16.9 는 가장 짧은 구간을 다루고, 이 항목은 길이를 비교하지 않는다. Remark 16.2(p.131)는 자료를 본 뒤의 구간에 확률을 말할 수 없다는 것으로 반례 '자료를 본 뒤의 확률'과 같은 내용이고, 16.5.1절(p.135)은 t 의 분위수 대신 z 의 분위수를 쓴 구간이 모수를 담는 비율을 모의실험으로 구하며 반례 't 대신 z 를 쓰면'과 같은 발상이다. Definition 2.6(p.9)은 분위수를 정한다."
   - ref: statproofbook
-    loc: "Definition: qf"
+    loc: "Definition: Quantile function (D/qf), Confidence interval (D/ci)"
     checked: original
-    note: "출처는 누적분포함수의 값이 p 와 같은 가장 작은 점을 p 의 분위수로 정한다. 이 항목의 상위 α 분위수는 연속이고 양수인 밀도에서 p = 1 − α 로 읽은 것이다."
+    note: "출처는 누적분포함수의 값이 p 와 같은 가장 작은 점을 p 의 분위수로 정한다. 이 항목의 상위 α 분위수는 연속이고 양수인 밀도에서 p = 1 − α 로 읽은 것이다. D/ci 는 모든 모수에서 모수를 담을 확률이 정확히 γ = 1 − α 인 구간을 신뢰구간이라 하며, 이 항목의 정확한 신뢰구간과 같은 꼴이다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "1강 2.2절의 분위수 (p.5); 8강 3절 Pivotal statistics, Example 4 (p.6–7); 11강, Definition 1 (p.1), 1절 Test inversion, Example 1 (p.2), Example 2 (p.3)"
+    checked: original
+    note: "11강의 Definition 1 은 모수를 담을 확률의 하한이 1 − α 이상인 것으로 신뢰집합을 정한다. Example 1 은 분산을 아는 정규표본의 평균의 구간, Example 2 는 분산의 구간과 t 구간을 검정을 뒤집어 얻으며, (4)의 구간들과 같은 대상이다. 8강 3절은 분포가 모수에 따르지 않는 통계량을 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

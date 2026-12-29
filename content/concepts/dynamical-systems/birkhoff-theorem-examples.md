@@ -11,9 +11,9 @@ requires: [birkhoff-theorem-for-simple-functions, birkhoff-ergodic-theorem, meas
 proof: full
 sources:
   - ref: kocsard-ergodic-theory
-    loc: 7.5절 Theorem 7.7 (p.35), Exercise 8.4 (p.45), Corollary 8.7 (p.48)
+    loc: "1.2.2소절 (p.6), 4.1절 Periodic orbits (p.15), 7.5절 Theorem 7.7 (p.35), 8.1.1소절 Exercise 8.4 (p.45), 8.2절 Corollary 8.7 (p.48)"
     checked: original
-    note: "Theorem 7.7 은 예들이 보여 주는 정리이다. Exercise 8.4 는 유리수만큼의 회전이 에르고딕이 아니라는 것이고, (2)는 이때의 극한을 구한 것이다. Corollary 8.7 은 에르고딕이 아닌 불변 확률이 서로 다른 두 불변 확률의 가중 평균이라는 것과 같다는 정리이고, (4)의 확률은 그런 평균이다."
+    note: "Theorem 7.7 은 예들이 보여 주는 정리이다. 4.1절은 제자리로 돌아오는 점의 궤도 한 바퀴에 고르게 준 확률을 정의한다. (1)에서 m = 0 일 때의 극한이 이 확률로 f 를 평균한 값이다. 6쪽은 방문 비율이 점마다 다를 수 있다고 적고, (3)이 그런 예이다. Exercise 8.4 는 유리수만큼의 회전이 에르고딕이 아니라는 것이고, (2)는 이때의 극한을 구한 것이다. Corollary 8.7 은 에르고딕이 아닌 불변 확률이 서로 다른 두 불변 확률의 가중 평균이라는 것과 같다는 정리이고, (4)의 확률은 그런 평균이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

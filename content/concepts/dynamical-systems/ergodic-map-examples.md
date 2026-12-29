@@ -14,6 +14,18 @@ sources:
     loc: "Exercise 8.4 (p.45), Corollary 8.7 (p.48)"
     checked: original
     note: "출처는 유리수만큼의 회전이 에르고딕이 아니라는 것을 연습문제로 둔다. (3)은 그것을 집합 하나로 보인 것이다. Corollary 8.7 은 보존되는 확률이 에르고딕이 아닌 것과, 보존되는 서로 다른 두 확률의 가중 평균으로 적히는 것이 같다는 정리이다. 출처의 에르고딕은 역상이 자신과 같은 가측집합에 관한 정의이다. (4)의 확률도 서로 다른 두 베르누이 확률의 평균이고, 에르고딕이 아니라는 것은 상관을 계산해 보인다. (4)의 증명은 이 사이트에서 짠 것이다."
+  - ref: ryzhikov-ergodic-transformations
+    loc: "p.2 의 회전 T_a 의 예"
+    checked: original
+    note: "출처는 a 만큼의 회전이 르베그 측도에 대하여 에르고딕인 것은 정확히 a 가 무리수일 때라고 적고 증명은 실마리만 준다. (3)은 유리수인 쪽이다."
+  - ref: mathlib4-ergodic-theory
+    loc: "AddCircle.ergodic_add_left (Dynamics/Ergodic/AddCircleAdd.lean:29), ergodic_add_right (:32)"
+    checked: original
+    note: "원에서 a 를 더하는 사상이 에르고딕인 것은 정확히 a 의 위수가 무한할 때라는 정리이다. (3)은 a 의 위수가 유한한 경우에 해당한다. 출처의 에르고딕은 불변집합으로 정한 것이다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Week 6, Theorem 6.2 와 증명 (p.12)"
+    checked: original
+    note: "출처는 콤팩트 거리공간의 연속사상에서, 보존되는 확률이 에르고딕인 것은 정확히 보존되는 확률들의 집합의 극점일 때라고 증명한다. (4)의 확률은 서로 다른 두 확률의 평균이어서 극점이 아니다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

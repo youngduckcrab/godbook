@@ -11,13 +11,17 @@ requires: [kolmogorov-sinai-entropy, entropy-of-a-map-and-a-partition, entropy-o
 proof: full
 sources:
   - ref: unakafov-keller-conditional-entropy-of-ordinal-patterns
-    loc: "Example 5 (p.13–14)"
+    loc: "3.4절 Theorem 6 과 Example 5 (p.13–14)"
     checked: original
-    note: "출처는 α 가 유리수인 회전의 콜모고로프–시나이 엔트로피가 0 이라고 적는다. (2)의 (iii)의 유리수인 경우에 해당한다. 무리수인 경우까지 한꺼번에 이름의 개수로 보이는 증명은 이 사이트에서 세운 것이다."
+    note: "출처는 거의 모든 점이 주기점이고 주기가 유계인 변환의 콜모고로프–시나이 엔트로피가 0 이라는 정리를 적고, α 가 유리수인 회전을 그 예로 든다. (2)의 (iii)의 유리수인 경우에 해당한다. 무리수인 경우까지 한꺼번에 이름의 개수로 보이는 증명은 이 사이트에서 세운 것이다."
   - ref: shi-ergodic-theory-notes
     loc: "Week 10: Theorem 10.9 의 (1) (p.19)"
     checked: original
     note: "(3)의 (iii)은 이 정리에 해당하는 콜모고로프–시나이 엔트로피의 (2)의 (ii)를 첫 숫자 분할에 쓴 것이다. 첫 숫자 분할이 생성 분할이라는 것을 눈금으로 보이는 증명은 이 사이트에서 세운 것이다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "12절의 (12.10)–(12.15) (p.115–116)"
+    checked: original
+    note: "2배 사상을 구간 [0, 1/2), [1/2, 1) 로 나누어 적은 이름이 이진 전개의 숫자 열이라는 것을 적는다. (3)의 (i)에서 b = 2 인 경우에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

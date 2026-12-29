@@ -11,9 +11,13 @@ requires: [set, function, real-number-arithmetic, real-order-axioms, upper-bound
 proof: full
 sources:
   - ref: khademi-azarshab-duality-zoo
-    loc: "6.4 Semidefinite, second-order, exponential, and power cones, Definition 6.10, Property 6.11 의 첫 문장, Property 6.12, p.20; 6.3 절의 Property 6.9 와 그 앞 문단, p.19"
+    loc: "6.4 Semidefinite, second-order, exponential, and power cones, Definition 6.10, Property 6.11 의 첫 문장, Property 6.12, p.20; 6.3 절의 Property 6.9 와 그 앞 문단, p.19; Appendix C 의 Example C.4, p.53; Table F1 의 11번, p.63 과 13번, p.64"
     checked: original
-    note: "출처 Definition 6.10 의 짝 (20) 이 이 항목의 (P) 와 (D) 이다. 출처는 값을 처음부터 inf 와 sup 으로 적고, 이 항목은 가능한 점이 없거나 값이 유계가 아닐 수 있으므로 값의 집합을 먼저 두고 하한과 최적값을 나누어 부른다. (1)의 식은 6.3 절의 Property 6.9 바로 앞 문단에 일반 뿔에 대하여 증명 없이 있다. (2)의 판정은 Property 6.9 의 두 문장이다. (5)는 Property 6.11 의 첫 문장과 같다. 출처는 대각성분을 늘어놓은 벡터의 범위가 Rⁿ₊ 라는 한마디로 넘긴다. (6)은 Property 6.12 의 부호를 이 항목의 (P) 에 맞춘 것이다. 출처는 가장 큰 고윳값이 두 최적값이 되도록 목적함수의 부호를 바꾸어 적는다. 이 항목의 증명은 출처의 것이 아니다."
+    note: "출처 Definition 6.10 의 짝 (20) 이 이 항목의 (P) 와 (D) 이다. 출처는 값을 처음부터 inf 와 sup 으로 적고, 이 항목은 가능한 점이 없거나 값이 유계가 아닐 수 있으므로 값의 집합을 먼저 두고 하한과 최적값을 나누어 부른다. (1)의 식은 6.3 절의 Property 6.9 바로 앞 문단에 일반 뿔에 대하여 증명 없이 있다. (2)의 판정은 Property 6.9 의 두 문장이다. (5)는 Property 6.11 의 첫 문장과 같다. 출처는 대각성분을 늘어놓은 벡터의 범위가 Rⁿ₊ 라는 까닭만 적는다. (6)은 Property 6.12 의 부호를 이 항목의 (P) 에 맞춘 것이다. 출처는 가장 큰 고윳값이 두 최적값이 되도록 목적함수의 부호를 바꾸어 적는다. Table F1 의 11번이 준정부호 계획의 짝, 13번이 가장 큰 고윳값의 짝이다. 반례 '가능하고 유계인데 최적해가 없는 문제'의 행렬 (t 1; 1 1/t) 는 Example C.4 에서 불가능한 문제의 등식에 다가가는 행렬로 나온다. 이 항목의 증명은 출처의 것이 아니다."
+  - ref: bubeck-convex-optimization
+    loc: "1.5 Structured optimization p.240"
+    checked: original
+    note: "출처는 준정부호 행렬 X 에서 ⟨X, C⟩ 를 부등식 제약 ⟨X, A_i⟩ ≤ b_i 아래 최소화하는 문제를 SDP 라 한다. 이 항목의 (P)는 제약을 등식으로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

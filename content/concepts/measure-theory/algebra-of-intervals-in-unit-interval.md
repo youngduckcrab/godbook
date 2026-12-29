@@ -19,7 +19,7 @@ sources:
     checked: original
     note: "출처의 onIoc 은 왼쪽 끝을 담지 않고 오른쪽 끝을 담는 구간 (u, v] 에 f(v) − f(u) 를 주는 유한 가법적 함수이다. 이 항목은 왼쪽 끝을 담고 오른쪽 끝을 담지 않는 구간을 쓰고 f(x) = x 인 경우만 다룬다. 가산 가법성을 공집합에서의 연속으로 확인하는 것은 출처의 :594 의 정리와 같은 길이다."
   - ref: kanovei-katz-positive-function-vanishing-integral
-    loc: 1절 Introduction (p.1–2); 2절 On Lebesgue measure in the Feferman–Levy model (p.3)
+    loc: 1절 Introduction (p.1–2); 2절 On Lebesgue measure in the Feferman–Levy model (p.2–3)
     checked: original
     note: "출처는 1절(p.1)에서 르베그 측도가 가산 가법적이라는 명제가 선택 공리의 약한 꼴이고 'it cannot be proved in Zermelo–Fraenkel set theory ZF' 라고 적는다. 이 항목이 르베그 측도를 쓰지 않고 구간 유한 개의 합집합의 길이만 쓰는 것은 이 때문이다. (3)의 가산 가법성은 합집합이 다시 구간 유한 개의 합집합인 집합열에 대한 것이다."
 status: reviewed

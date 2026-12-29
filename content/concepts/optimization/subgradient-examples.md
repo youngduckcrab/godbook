@@ -11,17 +11,25 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: habring-convex-optimization
-    loc: "3 Subgradients, Example 3.4 의 (i) p.31, Example 3.6 p.32"
+    loc: "3 Subgradients, Example 3.4 의 (i) p.31, Example 3.6 p.32, 5 Proximal gradient methods, Example 5.6 의 (iii) p.48"
     checked: original
-    note: "Example 3.6 의 (i)이 (1)이고, Example 3.4 의 (i)은 절댓값의 합의 0 에서의 부분기울기를 쌍대 노름의 단위 공으로 적는다. (2)는 모든 점에서의 것이다. (4)와 (5)는 정의와 앞 항목에서 직접 증명한다."
+    note: "Example 3.6 의 (i)이 (1)이고, Example 3.4 의 (i)은 절댓값의 합의 0 에서의 부분기울기를 쌍대 노름의 단위 공으로 적는다. (2)는 모든 점에서의 것이다. (4)와 (5)는 정의와 앞 항목에서 직접 증명한다. 예시 '변수가 하나인 라쏘'의 최소점은 Example 5.6 의 (iii)의 식과 같은 대상이다."
   - ref: chewi-lectures-on-optimization
-    loc: "1.1, Example 1.3 pp.6–7, 6 의 Exercise 6.4 의 1 p.56"
+    loc: "1.1 Overview of the course, Example 1.3 pp.6–7, 6 의 연습문제 Exercise 6.4 의 1 p.56, 8.1 Algorithms and examples, Example 8.3 pp.62–63"
     checked: original
-    note: "Exercise 6.4 의 1 은 (1)을 구하라는 문제이다. Example 1.3 은 (6)의 라쏘 문제를 표본의 개수로 나눈 꼴로 소개한다. (6)의 판정은 이 단원의 규칙에서 증명한다."
+    note: "Exercise 6.4 의 1 은 (1)을 구하라는 문제이다. Example 1.3 은 (6)의 라쏘 문제를 표본의 개수로 나눈 꼴로 소개한다. (6)의 판정은 이 단원의 규칙에서 증명한다. Example 8.3 은 예시 '변수가 하나인 라쏘'와 같은 최소점을 적고 계산을 연습으로 남긴다."
   - ref: optlib-lean
-    loc: "Optlib/Convex/Subgradient.lean:644(노름, 영벡터에서), 661(절댓값)"
+    loc: "Optlib/Convex/Subgradient.lean:644(노름, 영벡터에서), 661(절댓값), Optlib/Algorithm/LASSO.lean:204"
     checked: original
-    note: "644 는 내적공간의 노름의 영벡터에서의 부분기울기이고 661 은 절댓값의 모든 점에서의 부분기울기이다."
+    note: "644 는 내적공간의 노름의 영벡터에서의 부분기울기이고 661 은 절댓값의 모든 점에서의 부분기울기이다. LASSO.lean 의 204행은 예시 '변수가 하나인 라쏘'의 최소점을 좌표마다 적은 정리이다."
+  - ref: bubeck-convex-optimization
+    loc: "1.1 Some convex optimization problems in machine learning p.233, 5.1 Sum of a smooth and a simple non-smooth term p.311"
+    checked: original
+    note: "p.233 은 라쏘 문제를 소개한다. p.311 은 한 변수의 라쏘의 최소점을 계산 없이 식으로 적는다. 예시 '변수가 하나인 라쏘'와 같은 대상이다."
+  - ref: khademi-azarshab-duality-zoo
+    loc: "Appendix C, Example C.1 pp.51–52"
+    checked: original
+    note: "(6)에서 γ 가 1 인 문제를 펜셸 쌍대로 다루고, 최소점의 조건에서 열과 나머지의 내적의 크기가 1 보다 작은 좌표는 0 이라고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

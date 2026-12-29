@@ -11,9 +11,9 @@ requires: [measure-preserving-map, measure-preserving-map-examples, ergodic-map,
 proof: full
 sources:
   - ref: kocsard-ergodic-theory
-    loc: "8.1.1소절, Exercise 8.4, Theorem 8.2 (p.45)"
+    loc: "8.1.1소절, Exercise 8.4, Theorem 8.2 (p.45), 9절 Theorem 9.1 (p.49), 9.1절 Corollary 9.3 (pp.51–52), 1.2.5소절 (p.7)"
     checked: original
-    note: "출처는 원 ℝ/ℤ 위의 하르 측도에서 α 가 무리수이면 회전이 에르고딕임을, 회전으로 바뀌지 않는 L² 함수의 푸리에 계수를 비교해 증명하고, 유리수이면 에르고딕이 아님을 연습문제로 둔다. 이 항목은 구간 유한 개의 합집합과 길이만 쓰며, 이미 증명한 수열 nα + β 의 등분포에서 출발한다."
+    note: "출처는 원 ℝ/ℤ 위의 하르 측도에서 α 가 무리수이면 회전이 에르고딕임을, 회전으로 바뀌지 않는 L² 함수의 푸리에 계수를 비교해 증명하고, 유리수이면 에르고딕이 아님을 연습문제로 둔다. 이 항목은 구간 유한 개의 합집합과 길이만 쓰며, 이미 증명한 수열 nα + β 의 등분포에서 출발한다. Corollary 9.3 은 무리수 회전이 유일 에르고딕이라는 것이고, Theorem 9.1 에 의해 연속함수의 시간 평균이 상수로 고르게 수렴한다는 말과 같다. (1)은 연속함수 대신 구간의 합집합과 단순함수에서 고른 수렴을 말한다. 1.2.5소절은 2의 거듭제곱의 첫째 자리가 k 인 비율이 log₁₀((k+1)/k) 로 간다고 증명 없이 적으며, 예시 '처음 수를 바꾼 2배 늘리기의 첫째 자리'에서 c = 1 인 경우가 여기서 k = 1 인 경우이다."
   - ref: landsman-okinawa-lectures-on-entropy
     loc: "부록 C, Proposition C.4 (p.227)와 그 증명 (p.229)"
     checked: original
@@ -26,6 +26,10 @@ sources:
     loc: "1절 Introduction 의 Example of ergodic transformation (p.2)"
     checked: original
     note: "[0, 1) 에서 a 를 더해 소수 부분을 취하는 변환이 에르고딕인 것은 정확히 a 가 무리수일 때라고 적고, 밀도가 높은 짧은 구간을 쓰는 증명의 힌트를 준다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Example 2.6 (p.5)"
+    checked: original
+    note: "n차원 토러스의 평행이동이 에르고딕인 것은 정확히 1 과 이동량의 좌표들이 유리수 위에서 일차독립일 때라는 예이다. n = 1 이면 (3)의 (a)와 (b)가 같다는 것이다. 출처는 푸리에 급수의 기저가 고유함수라는 것으로 설명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

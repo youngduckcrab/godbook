@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "Theorem 3.3 은 0 < h ≤ 1/L 에서 비율 (1 − μh)^{1/2} 를 준다. Exercise 3.2 는 두 번 연속미분가능한 함수에서 야코비 행렬의 적분으로 걸음 2/(μ+L) 와 비율 (L−μ)/(L+μ) 를 얻게 한다. (1)은 모든 양수 h 에서 비율 max{1 − μh, Lh − 1} 을 적고, 두 번 미분가능을 가정하지 않는 부등식으로 증명한다. (3)은 Exercise 3.3 이 묻는 이차함수의 계산이다."
   - ref: bubeck-convex-optimization
-    loc: "3.4.2 Strongly convex and smooth functions, Theorem 3.12 와 증명 p.279"
+    loc: "3.4.2 Strongly convex and smooth functions, Theorem 3.10 과 Lemma 3.11 p.278, Theorem 3.12 와 증명 p.279"
     checked: original
-    note: "출처는 걸음이 2/(μ+L) 일 때 최소점까지의 거리로 함숫값의 차를 누르고, 증명에서 거리의 제곱이 한 걸음에 ((L−μ)/(L+μ))² 배 이하가 된다는 것을 보인다. (1)의 증명은 출처가 쓰는 Lemma 3.11 의 부등식을 최소점이 아닌 두 점에, 그리고 모든 걸음에 쓴 것이다. (4)의 걸음 수는 출처의 지수함수 꼴 상계를 풀어 적은 것이다."
+    note: "출처는 걸음이 2/(μ+L) 일 때 최소점까지의 거리로 함숫값의 차를 누르고, 증명에서 거리의 제곱이 한 걸음에 ((L−μ)/(L+μ))² 배 이하가 된다는 것을 보인다. (1)의 증명은 출처가 쓰는 Lemma 3.11 의 부등식을 최소점이 아닌 두 점에, 그리고 모든 걸음에 쓴 것이다. (4)의 걸음 수는 출처의 지수함수 꼴 상계를 풀어 적은 것이다. Theorem 3.10 은 걸음이 1/L 일 때 거리의 제곱이 한 걸음에 1 − μ/L 배 이하가 된다는 것이다."
+  - ref: optlib-lean
+    loc: "Optlib/Algorithm/GD/GradientDescentStronglyConvex.lean:32–35, 140–143"
+    checked: original
+    note: "32–35줄은 위의 Lemma 3.11 과 같은 부등식이고, 140–143줄은 걸음 h 가 2/(μ + L) 이하이면 최소점까지의 거리의 제곱이 한 걸음에 1 − 2hμL/(μ + L) 배 이하가 된다는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

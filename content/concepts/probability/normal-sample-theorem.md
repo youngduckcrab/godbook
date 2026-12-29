@@ -11,13 +11,17 @@ requires: [probability-density-on-an-open-set, expectation-with-respect-to-a-den
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "16.2절 Normal Sampling Theory, Theorem 16.5 와 그 증명 (p.132); 7.3절 Worked Examples, Example 7.15 (p.58)"
+    loc: "16.2절 Normal Sampling Theory, Theorem 16.5 와 그 증명 (p.132); 3.3절, Example 3.18 (p.20); 3.4.3절 (p.22); 7.2절, Theorem 7.9 의 3번 (p.56); 7.3절 Worked Examples, Example 7.15 (p.58); 8.3절, Example 8.13 (p.66); 10.3절, Example 10.14 (p.79)"
     checked: original
-    note: "출처 Theorem 16.5 는 (1)–(4)를 진술한다. 독립은 바수의 정리로, 카이제곱분포는 제곱합의 분해와 적률생성함수로 증명한다. 이 항목은 둘을 직교변환 한 번으로 함께 증명한다. (5)의 표본분산의 분산은 출처의 Example 7.15 가 가장 좋은 나누는 수를 구할 때 쓰는 값이다."
+    note: "출처 Theorem 16.5 는 표본평균의 분포, 표본평균과 표본분산의 독립, 표본분산의 카이제곱분포, t 통계량의 분포를 차례로 적는다. 독립이 2번, 카이제곱분포가 3번이어서 이 항목의 (2), (3)과는 순서가 다르다. 독립은 바수의 정리로(Example 10.14 에도 있다), 카이제곱분포는 제곱합의 분해와 적률생성함수로 증명한다. 이 항목은 둘을 직교변환 한 번으로 함께 증명한다. (5)의 표본분산의 분산은 출처의 Example 7.15 가 가장 좋은 나누는 수를 구할 때 쓰는 값이고, Theorem 7.9 의 3번(p.56)과 Example 8.13(p.66)에도 있다. Example 3.18(p.20)은 표본표준편차의 기댓값이 σ 보다 작다는 것을 옌센 부등식으로 보이고, 3.4.3절(p.22)은 그 비 c₄(n) 을 다룬다. (5)의 (ii)와 예시 '표본표준편차의 치우침'이 이것이다."
   - ref: statproofbook
     loc: "Proof: norm-chi2, norm-t"
     checked: original
     note: "출처 norm-chi2 는 표본분산이 카이제곱분포를 따른다는 것을 코크란의 정리로 증명하고, norm-t 는 그것으로 비가 자유도 n − 1 인 t분포를 따른다는 것을 보인다. (4)의 증명은 norm-t 와 같은 비로 쓴다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "3강 2절, Theorem 1 과 그 증명, Digression (p.9)"
+    checked: original
+    note: "Theorem 1 은 정규표본의 표본평균과 표본분산에 관한 같은 정리이다. 독립은 결합정규이고 공분산이 0 이라는 것으로 증명하며, 카이제곱분포의 증명은 과제로 남긴다. Digression 은 t 통계량을 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

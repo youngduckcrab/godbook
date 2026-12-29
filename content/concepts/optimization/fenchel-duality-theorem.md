@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Theorem 7.9 는 두 함수가 닫힌 볼록함수이고 원래 문제에 최소점이 있다고 가정한 뒤 두 문제의 값이 같고 쌍대 문제에 해가 있다는 것과 (3)의 조건을 보인다. 내부에 관한 가정은 (2)의 가정과 같다. 출처의 증명은 최소점에서 부분기울기의 합과 합성의 법칙을 써서 쌍대 문제의 해를 얻는다. 이 항목은 최소점의 존재 대신 값이 아래로 유계라는 것만 가정하고 닫힌 볼록함수라는 가정도 두지 않으므로, 볼록집합과 점의 분리로 직접 증명한다."
   - ref: khademi-azarshab-duality-zoo
-    loc: "5.1 Fenchel-Rockafellar duality, Definition 5.1 p.12; 5.2 Strong duality and primal recovery, Property 5.4, 5.5 p.13; Appendix C, Example C.7 p.54"
+    loc: "5.1 Fenchel-Rockafellar duality, Definition 5.1 p.12; 5.2 Strong duality and primal recovery, Property 5.4 와 그 다음 문단, Property 5.5 p.13; Appendix C, Example C.1 pp.51–52, Example C.7 p.54"
     checked: original
-    note: "Definition 5.1 이 쌍대 문제이고, Property 5.5 가 (1)의 등호 조건이다. Property 5.4 는 상대적 내부로 적은 더 약한 조건에서 값이 같고 최댓값이 있다는 것을 증명 없이 인용한다. (5)의 (i)은 Example C.7 의 문제를 옮긴 것이다. 출처는 등식 제약 x = 0 의 라그랑주 쌍대로 적고, 이 항목은 0 에서만 정의된 함수를 더하는 꼴로 바꾸었다."
+    note: "Definition 5.1 이 쌍대 문제이고, Property 5.5 가 (1)의 등호 조건이다. Property 5.4 는 상대적 내부로 적은 더 약한 조건에서 값이 같고 최댓값이 있다는 것을 증명 없이 인용한다. 다음 문단은 g 가 어떤 Ax₀ 에서 연속이어도 충분하다고 적고, 이것이 (2)의 가정에 해당한다. Example C.1 의 첫 문제는 (4)의 (i)에서 γ 가 1 인 경우이고 쌍대 변수의 부호가 반대이다. 둘째 문제는 노름의 공으로 제약한 근사 문제이며, (4)의 (ii)는 제약이 없는 꼴이다. (5)의 (i)은 Example C.7 의 문제를 옮긴 것이다. 출처는 등식 제약 x = 0 의 라그랑주 쌍대로 적고, 이 항목은 0 에서만 정의된 함수를 더하는 꼴로 바꾸었다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

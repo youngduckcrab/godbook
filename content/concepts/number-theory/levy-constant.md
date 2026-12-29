@@ -11,17 +11,17 @@ requires: [product-formula-for-denominators, logarithmic-integral-for-gauss-meas
 proof: full
 sources:
   - ref: hazard-quadratic-irrationals-and-zeta-functions
-    loc: "1.1절 식 (1.1), (1.2) (p.1), 부록 A The Gauss transformation and the theorem of Lévy (pp.23–24)"
+    loc: "1.1절 식 (1.1)–(1.3) (p.1), 부록 A The Gauss transformation and the theorem of Lévy (pp.23–24)"
     checked: original
-    note: "(1)의 진술과, 가우스 변환의 에르고딕성과 버코프 정리로 끌어내는 증명의 개요가 있다. 부록의 몇 식은 부호가 (1.2)와 맞지 않아 값은 (1.2)의 것을 따른다. 이 항목은 앞 항목들의 곱 공식과 적분에서 끌어낸다."
+    note: "(1)의 진술과, 가우스 변환의 에르고딕성과 버코프 정리로 끌어내는 증명의 개요가 있다. 부록의 (A.10)은 qₙ 의 n 제곱근의 극한을 지수에 음의 부호를 붙여 적고, (1.2)는 (1/n) log qₙ 의 극한을 양수 π²/(12 log 2) 로 적는다. 이 항목의 값은 (1.2)의 것이다. 이 항목은 앞 항목들의 곱 공식과 적분에서 끌어낸다. 이차 무리수에서는 극한이 있지만 일반적으로 다른 값이라는 것이 (1.3)과 (A.14)에 있고, 반례 '모든 무리수에서 같은 상수가 나온다는 추측'의 앞의 두 수가 그런 경우이다."
   - ref: sun-n-continued-fractions
-    loc: "5절 Theorem 5.2 와 증명 (p.11–12)"
+    loc: "1절 Theorem 1.4 의 (2) (p.3), 5절 Theorem 5.2 와 증명 (p.11–12), 그 뒤의 Remark 의 식 (6) (p.12), 6절 (p.13–15)"
     checked: original
-    note: "출처의 N = 1 인 경우가 (1)이다."
+    note: "출처의 N = 1 인 경우가 (1)이고, 식 (6)이 (2)이다. 식 (6) 뒤에서 말하는 로흐의 상수는 ln 10 을 (2)의 상수로 나눈 수로, 예시 '상수의 값과 소수의 자리수'의 약 1.0306 의 역수이다. p.13–14 는 숫자가 모두 같은 수에서 따로 계산한 값을 적으며 반례 '모든 무리수에서 같은 상수가 나온다는 추측'의 앞의 두 수가 이런 수이다. Corollary 6.2 (p.15)에서 N = 1 로 두면 모든 무리수에서 하극한이 ln((1 + √5)/2) 이상이라는 것이고, 확인 질문 '어떤 무리수 $x$에서도 $\\frac{1}{n} \\ln q_n(x)$의 극한이 $0.4$가 될 수 없는 까닭은?'의 답과 같은 사실이다."
   - ref: cheung-chevallier-levy-khintchin
-    loc: "1절 Introduction (p.1–2)"
+    loc: "1절 Introduction 의 첫 문단과 Theorem 1 (p.1–2)"
     checked: original
-    note: "극한의 존재는 힌친이 1936년에 보였고 값은 그 뒤 레비가 구했다는 역사가 있다."
+    note: "극한의 존재는 힌친이 1936년에 보였고 값은 그 뒤 레비가 구했다는 역사가 있다. Theorem 1 은 행렬의 가장 좋은 근사로 넓힌 정리이고, 1 × 1 행렬이면 (1)의 극한과 (1/n) ln |qₙx − pₙ| 의 극한이 있다는 것에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

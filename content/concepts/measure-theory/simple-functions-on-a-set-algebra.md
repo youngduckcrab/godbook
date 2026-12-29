@@ -11,11 +11,11 @@ requires: [set-algebra-probability, measurable-function, indicator-function, sum
 proof: full
 sources:
   - ref: neri-finitely-additive-ergodic
-    loc: 2절, Definition 2.1 과 그 뒤의 설명 (p.5)
+    loc: 2.1절, Definition 2.1 과 그 뒤의 설명 (p.5)
     checked: original
     note: "출처 Definition 2.1 은 집합대수의 원소로 된 유한 분할의 조각마다 값이 일정한 실숫값 함수를 simple 이라 하고, 적분을 값과 확률의 곱의 합으로 정한다. 이 항목은 값이 유한 개이고 값마다 그 값을 갖는 점의 집합이 집합대수에 든다는 것으로 정의하며, 두 정의가 같다는 것이 (1)의 (i)이다. 출처는 적분이 분할에 무관하다는 것을 'straightforward to verify' 라고만 적고, 일차결합과 절댓값이 단순함수라는 것은 다른 책을 인용한다. 이 항목은 이것들을 증명한다. 출처의 확률은 유한 가법적인 것까지 다루고, 이 항목의 (5)는 가산 가법성을 쓴다."
   - ref: sandoval-romero-measure-and-integration
-    loc: "3.1절 Proposition 3.15, 3.16 (p.64–65); 5.1절 Definition 5.1, Proposition 5.2 (p.122), Proposition 5.4 (p.125); 6.4절 Exercise 6.13 (p.186); 7.2절 Theorem 7.6 (p.200), Theorem 7.7 (p.202); 7.3절 식 (7.10), (7.11) (p.206)"
+    loc: "3.1절 Proposition 3.15, 3.16 (p.64–65); 5.1절 Definition 5.1, Proposition 5.2 (p.122), Proposition 5.4 (p.125); 6.4절 Exercise 6.13 (p.186); 7.2절 Theorem 7.6 (p.200), Theorem 7.7 (p.202), Theorem 7.13 의 증명 안의 식 (7.10), (7.11) (p.206)"
     checked: original
     note: "출처는 모두 측도공간의 것이다. 적분의 정의와 (2)의 (i)(ii)는 출처의 Definition 5.1, Proposition 5.2, 5.4 와 같은 꼴이고, 이 항목은 음의 값도 갖는 단순함수를 바로 다룬다. (3)의 코시–슈바르츠 부등식은 Theorem 7.6 의 (a)에서 p = q = 2 인 경우, 삼각부등식은 Theorem 7.7 에서 p 가 1, 2, ∞ 인 경우, 세 크기의 비교는 전체의 측도가 1 일 때의 식 (7.10), (7.11)에 해당한다. (4)는 Exercise 6.13 에서 φ 가 t 와 t² 인 경우이다."
   - ref: blackstone-mikusinski-daniell-integral

@@ -11,9 +11,9 @@ requires: [set, real-number-arithmetic, real-order-axioms, order-properties-of-r
 proof: full
 sources:
   - ref: khademi-azarshab-duality-zoo
-    loc: "6.6 Strong conic duality and facial reduction, Definition 6.17, Property 6.18 과 그다음 문장, p.22"
+    loc: "6.3 Conic programming duality, Property 6.9, p.19; 6.6 Strong conic duality and facial reduction, Definition 6.17, Property 6.18 과 그다음 문장, p.22; 10.2 The Shor relaxation, Property 10.8 뒤의 문단, p.37; Appendix C 의 Example C.4 의 셋째 문제, p.53; Table F1 의 11번, p.63"
     checked: original
-    note: "출처 Definition 6.17 과 Property 6.18 은 내부가 있고 직선을 품지 않는 닫힌 볼록 뿔의 문제 전체에 대한 것이고, Property 6.18 바로 뒤의 문장이 준정부호 계획에서는 양의 정부호인 행렬이나 여유 행렬을 뜻한다고 적는다. (1)–(3)은 그것을 준정부호 뿔에 쓴 것이다. 출처는 Property 6.18 을 증명 없이 적는다. (4)는 Property 6.18 과 Property 6.9 를 이은 것이다. 이 항목의 증명은 출처의 것이 아니다."
+    note: "출처 Definition 6.17 과 Property 6.18 은 내부가 있고 직선을 품지 않는 닫힌 볼록 뿔의 문제 전체에 대한 것이고, Property 6.18 바로 뒤의 문장이 준정부호 계획에서는 양의 정부호인 행렬이나 여유 행렬을 뜻한다고 적는다. (1)–(3)은 그것을 준정부호 뿔에 쓴 것이다. 출처는 Property 6.18 을 증명 없이 적는다. (4)는 Property 6.18 과 Property 6.9 를 이은 것이다. Table F1 의 11번은 준정부호 계획의 짝에 대하여 같은 조건을 적는다. 반례 '엄격히 가능한 점이 없으면'은 Example C.4 의 셋째 문제와 같다. 예시 '대각성분을 고정한 문제는 둘 다 엄격히 가능하다'의 문제에서 I_n 과 큰 상수 벡터가 엄격히 가능하다는 것은 Property 10.8 뒤의 문단에 있다. 이 항목의 증명은 출처의 것이 아니다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

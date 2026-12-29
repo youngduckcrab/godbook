@@ -11,9 +11,9 @@ requires: [standard-inner-product, euclidean-metric-on-rn, convex-set, epigraph-
 proof: full
 sources:
   - ref: habring-convex-optimization
-    loc: "7.1 Fenchel duality, Lemma 7.7 과 증명 p.64"
+    loc: "5 Proximal gradient methods, Example 5.6 의 (iii) p.48, 7.1 Fenchel duality, Lemma 7.7 과 증명 p.64"
     checked: original
-    note: "Lemma 7.7 은 닫힌 볼록함수에서 펜셸 부등식의 등호, x 에서의 부분기울기, 켤레함수의 부분기울기라는 세 조건이 같다는 것이다. (3)이 이것이고, 등호와 부분기울기를 정의에서 잇고 켤레를 한 번 더 취해 같은 논법을 되풀이하는 증명의 길도 같다. 이 항목은 앞의 두 조건이 같다는 것에 닫힌 볼록함수라는 가정이 필요하지 않다는 것을 (1)로 나누어 적고, x 가 정의역의 점이라는 것도 결론에 넣는다."
+    note: "Lemma 7.7 은 닫힌 볼록함수에서 펜셸 부등식의 등호, x 에서의 부분기울기, 켤레함수의 부분기울기라는 세 조건이 같다는 것이다. (3)이 이것이고, 등호와 부분기울기를 정의에서 잇고 켤레를 한 번 더 취해 같은 논법을 되풀이하는 증명의 길도 같다. 이 항목은 앞의 두 조건이 같다는 것에 닫힌 볼록함수라는 가정이 필요하지 않다는 것을 (1)로 나누어 적고, x 가 정의역의 점이라는 것도 결론에 넣는다. 예시 '문턱을 넘어야 움직이는 최소점'의 최소점은 Example 5.6 의 (iii)의 식에서 τ 가 1 인 경우와 같은 대상이다."
   - ref: chewi-lectures-on-optimization
     loc: "9.2 Duality correspondences, Theorem 9.6 과 증명 p.72, Theorem 9.7 다음의 두 문단 p.73"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "2.3 Extended-real-valued functions and conjugacy p.5"
     checked: original
     note: "볼록이 아니어도 등호가 정확히 부분기울기일 때 성립한다는 것과, 닫힌 볼록함수이면 켤레함수의 부분기울기와도 같은 말이라는 것을 증명 없이 적는다."
+  - ref: bubeck-convex-optimization
+    loc: "5.1 Sum of a smooth and a simple non-smooth term p.311"
+    checked: original
+    note: "예시 '문턱을 넘어야 움직이는 최소점'의 최소점은 이 쪽의 수축 연산자 τ 에서 문턱이 1 인 경우와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

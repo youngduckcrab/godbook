@@ -14,6 +14,10 @@ sources:
     loc: "13.1 Self-concordant analysis of Newton's method, Definition 13.3 아래 문단 p.129, Lemma 13.6 과 증명 pp.130–131"
     checked: original
     note: "(2)의 두 부등식은 Lemma 13.6 의 3 이고, (3)의 (i) 가운데 아래 어림은 5 이다. 출처는 세 번째 미분으로 쓴 정의에서 출발해 국소 노름의 역수를 미분하고 적분으로 마무리한다. 이 항목은 두 점의 국소 노름을 비교하는 정의에서 출발하고, 적분 대신 도함수의 부호를 쓴다. (4)에 해당하는 성질을 출처는 Definition 13.3 의 regular 라는 가정에서 얻는다. 이 항목은 자기일치의 정의에서 증명한다. (1)과 (3)의 (ii), (iii)은 이 항목에서 증명을 새로 적은 것이다."
+  - ref: bubeck-convex-optimization
+    loc: "5.3.1 The barrier method p.318, 5.3.3 Self-concordant functions, Definition 5.1 아래 문단 p.323"
+    checked: original
+    note: "5.3.1 은 집합의 경계에 다가갈 때 값이 +∞ 로 가는 함수를 barrier 라 하고, Definition 5.1 아래 문단은 자기일치 함수가 그 집합의 barrier 라는 것을 정의의 쉬운 결과라고 적으며 증명은 다른 책을 가리킨다. (4)가 이 성질에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

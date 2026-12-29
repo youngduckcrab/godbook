@@ -11,13 +11,13 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: chewi-lectures-on-optimization
-    loc: "13.1 Self-concordant analysis of Newton's method, Definition 13.2 p.129, Definition 13.7, Theorem 13.8 과 증명 pp.132–133, 13.4 Convergence analysis, Lemma 13.16 의 증명 p.139"
+    loc: "13.1 Self-concordant analysis of Newton's method, Definition 13.2 와 그 앞의 아핀 불변성의 문단 p.129, Definition 13.7, Theorem 13.8 과 증명 pp.132–133, 13.4 Convergence analysis, Lemma 13.16 의 증명 p.139"
     checked: original
-    note: "(2)의 첫 부등식은 Theorem 13.8 의 상수가 1 인 경우이다. 출처의 정의는 세 번째 미분으로 쓴 것이고 이 항목의 정의와 글자가 다르다. 출처는 헤세 행렬의 차를 적분한 행렬의 연산자 노름을 재고, 이 항목은 벡터 하나와의 내적을 매개변수의 함수로 보고 도함수를 비교한다. (3)의 거리의 어림은 Lemma 13.16 의 증명 끝에 중심 경로의 점에 대하여 나오는 논법을 최소점에 쓴 것이다. 최소점이 있다는 것과 값의 차의 어림은 이 항목에서 증명을 새로 적은 것이다."
+    note: "p.129 는 가역행렬로 변수를 바꾸면 뉴턴 방법의 점들도 그 역행렬로 옮겨진다고 적는다. (1)의 (v)가 이 성질이다. (2)의 첫 부등식은 Theorem 13.8 의 상수가 1 인 경우이다. 출처의 정의는 세 번째 미분으로 쓴 것이고 이 항목의 정의와 글자가 다르다. 출처는 헤세 행렬의 차를 적분한 행렬의 연산자 노름을 재고, 이 항목은 벡터 하나와의 내적을 매개변수의 함수로 보고 도함수를 비교한다. (3)의 거리의 어림은 Lemma 13.16 의 증명 끝에 중심 경로의 점에 대하여 나오는 논법을 최소점에 쓴 것이다. 최소점이 있다는 것과 값의 차의 어림은 이 항목에서 증명을 새로 적은 것이다."
   - ref: bubeck-convex-optimization
-    loc: "5.3.2 Traditional analysis of Newton's method p.320, 5.3.3 Self-concordant functions p.322, Definition 5.2, (5.5), Theorem 5.4 p.323"
+    loc: "2.3.4 Constraints and the volumetric barrier p.254, 5.3.2 Traditional analysis of Newton's method p.320, 5.3.3 Self-concordant functions p.322, Definition 5.2, (5.5), Theorem 5.4 p.323"
     checked: original
-    note: "(1)의 (iv)는 5.3.2 첫머리에서 뉴턴 방법을 이끌어 내는 이차 근사이고, (v)는 5.3.3 첫머리의 아핀 변환에 대한 불변성이다. (2)의 2λ² 은 Theorem 5.4, (3)의 거리의 어림은 (5.5)이다. 출처는 이 둘을 증명하지 않고 다른 책을 가리킨다."
+    note: "(1)의 (iv)는 5.3.2 첫머리에서 뉴턴 방법을 이끌어 내는 이차 근사이고, (v)는 5.3.3 첫머리의 아핀 변환에 대한 불변성이다. (2)의 2λ² 은 Theorem 5.4, (3)의 거리의 어림은 (5.5)이다. 출처는 이 둘을 증명하지 않고 다른 책을 가리킨다. 2.3.4 는 자기일치 장벽에서 값과 최솟값의 차가 뉴턴 감소량과 밀접하게 관련된다고 식 없이 적는다. (3)의 값의 차의 어림이 그런 관계의 하나이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,17 @@ requires: [entropy-of-rotations-and-multiplication, entropy-of-shifts, kolmogoro
 proof: full
 sources:
   - ref: shi-ergodic-theory-notes
-    loc: "Week 10: Proposition 10.7 (p.19)"
+    loc: "Week 2: Example 2.3, 2.4 (p.4–5), Week 10: Proposition 10.7 (p.19)"
     checked: original
-    note: "(3)의 (i)에 해당하는 명제이다. 출처는 σ-대수 위의 확률공간에서 다룬다. 집합대수 위의 확률공간에서 (1)과 (2)로 집합대수를 넓혀 증명하는 길은 이 사이트에서 세운 것이다."
+    note: "Proposition 10.7 이 (3)의 (i)에 해당하는 명제이다. Example 2.4 는 알맞은 측도를 준 ℝ/ℤ 가 한쪽으로 무한한 베르누이 시프트의 인자라고 적으며, (4)의 (ii)가 글자가 고르게 나오는 경우에 해당한다. 출처는 σ-대수 위의 확률공간에서 다룬다. 집합대수 위의 확률공간에서 (1)과 (2)로 집합대수를 넓혀 증명하는 길은 이 사이트에서 세운 것이다."
   - ref: bowen-examples-in-the-entropy-theory-of-group-actions
     loc: "1.1절의 끝 (p.7), 1.2절의 첫 문단 (p.7), 1.3절 (p.9)"
     checked: original
-    note: "p.7 이 영집합을 빼고 움직임을 옮기는 인자 사상의 정의와, 엔트로피가 다른 베르누이 시프트를 구별하는 데 쓰인다는 것의 근거이다. 1.3절은 엔트로피가 인자 사상에서 커지지 않으므로 글자가 둘인 고른 시프트가 글자가 넷인 고른 시프트를 인자로 갖지 않는다고 적는다. 출처의 정수의 작용은 양쪽으로 무한한 열의 시프트이고, 이 항목은 한쪽으로 무한한 열에서 (5)로 같은 종류의 결론을 얻는다. (4)의 두 함수가 인자 사상이라는 증명은 이 사이트에서 세운 것이다."
+    note: "p.7 이 영집합을 빼고 움직임을 옮기는 인자 사상의 정의와, 엔트로피가 다른 베르누이 시프트를 구별하는 데 쓰인다는 것의 근거이다. 1.3절은 엔트로피가 인자 사상에서 커지지 않으므로 글자가 둘인 고른 시프트가 글자가 넷인 고른 시프트를 인자로 갖지 않는다고 적는다. 출처의 정수의 작용은 양쪽으로 무한한 열의 시프트이고, 이 항목은 한쪽으로 무한한 열에서 (5)로 같은 종류의 결론을 얻는다. 일반적인 b 에서 (4)의 두 함수가 인자 사상이라는 증명은 이 사이트에서 썼다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "12절의 (12.5)–(12.8) (p.114), (12.10)–(12.13)과 각주 228 (p.115), p.116"
+    checked: original
+    note: "점을 이름의 무한 열로 보내는 함수가 변환을 시프트로 옮긴다는 것(12.7)과, 2배 사상에서는 이 함수가 이진 숫자 열을 주고 이진 유리수를 빼면 전단사라는 것을 적는다. (4)에서 b = 2 인 경우에 해당한다. (12.7)과 숫자가 한 칸 밀린다는 확인의 일부는 출처에서 연습문제이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
@@ -29,7 +33,7 @@ added: 2026-12-29
 
 아래에서 $(X, \mathcal{A}, \mu)$와 $(Y, \mathcal{B}, \nu)$는 집합대수 확률공간이고, $T : X \to X$와 $S : Y \to Y$는 각각의 보측변환이다.
 
-**외측도.** $E \subseteq X$에 대하여, $\mathcal{A}$의 원소로 된 집합열 $(A_n)$이 $E \subseteq \bigcup_{n=1}^{\infty} A_n$을 만족하고 $\sum_{n=1}^{\infty} \mu(A_n)$이 실수일 때 이 합 전체의 집합을 생각하자. 첫 항이 $X$이고 나머지가 $\emptyset$인 집합열이 있으므로 이 집합은 $1$을 원소로 갖고, 원소는 모두 $0$ 이상이다. 그 [[infimum-exists|하한]]을 $\mu^*(E)$로 쓰고 $E$의 **외측도**이라 한다. $0 \le \mu^*(E) \le 1$이다.
+**외측도.** $E \subseteq X$에 대하여, $\mathcal{A}$의 원소로 된 집합열 $(A_n)$이 $E \subseteq \bigcup_{n=1}^{\infty} A_n$을 만족하고 $\sum_{n=1}^{\infty} \mu(A_n)$이 실수일 때 이 합 전체의 집합을 생각하자. 첫 항이 $X$이고 나머지가 $\emptyset$인 집합열이 있으므로 이 집합은 $1$을 원소로 갖고, 원소는 모두 $0$ 이상이다. 그 [[infimum-exists|하한]]을 $\mu^*(E)$로 쓰고 $E$의 **외측도**라 한다. $0 \le \mu^*(E) \le 1$이다.
 
 **넓힌 집합대수.** $E \subseteq X$ 가운데, 모든 양의 실수 $\varepsilon$에 대하여 $\mu^*(E \mathbin{\triangle} A) < \varepsilon$인 $A \in \mathcal{A}$가 있는 것 전체의 집합을 $\overline{\mathcal{A}}$라 하고, $E \in \overline{\mathcal{A}}$에서 $\overline{\mu}(E) = \mu^*(E)$로 둔다.
 

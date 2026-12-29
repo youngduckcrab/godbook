@@ -11,13 +11,17 @@ requires: [euclidean-metric-on-rn, convex-set, convex-function, rn-identificatio
 proof: full
 sources:
   - ref: habring-convex-optimization
-    loc: "2.2 Convex functions, Theorem 2.24 와 증명, Example 2.25 p.27, Example 2.27 p.28"
+    loc: "2.2 Convex functions, Example 2.22 의 (ii) p.26, Theorem 2.24 와 증명, Example 2.25 p.27, Example 2.27 p.28"
     checked: original
-    note: "Theorem 2.24 는 정의역이 두 볼록집합의 곱 C × D 이고 하한이 유한하다고 가정한 (1)이다. 이 항목은 정의역을 아무 볼록집합으로 넓히고, 증명에서 값이 하한으로 가는 열 대신 양수 ε 하나에 점 두 개를 쓴다. Example 2.25 는 집합까지의 거리가 볼록이라고 적고 집합이 볼록이라는 가정을 적지 않는다. 볼록이 아니면 성립하지 않으므로 (2)는 볼록집합으로 가정하고, 반례 '볼록이 아닌 집합까지의 거리'에 두 점 집합을 든다. Example 2.27 은 (3)의 원근 함수를 볼록함수의 예로 증명 없이 적는다."
+    note: "Theorem 2.24 는 정의역이 두 볼록집합의 곱 C × D 이고 하한이 유한하다고 가정한 (1)이다. 이 항목은 정의역을 아무 볼록집합으로 넓히고, 증명에서 값이 하한으로 가는 열 대신 양수 ε 하나에 점 두 개를 쓴다. Example 2.25 는 집합까지의 거리가 볼록이라고 적고 집합이 볼록이라는 가정을 적지 않는다. 볼록이 아니면 성립하지 않으므로 (2)는 볼록집합으로 가정하고, 반례 '볼록이 아닌 집합까지의 거리'에 두 점 집합을 든다. Example 2.27 은 (3)의 원근 함수를 볼록함수의 예로 증명 없이 적는다. 예시 '제곱의 원근 함수'의 첫 함수는 Example 2.22 의 (ii)와 같은 대상이다."
   - ref: chewi-lectures-on-optimization
     loc: "9.1 (Optional) Connection with classical mechanics, Definition 9.4 p.70"
     checked: original
     note: "하한 합성곱의 정의와 이름은 Definition 9.4 이다. 출처는 공간 전체에서 정의되고 +∞ 를 값으로 가질 수 있는 함수로 적고, (4)는 두 정의역의 합에서 하한이 있을 때로 적는다."
+  - ref: khademi-azarshab-duality-zoo
+    loc: "2.3 Extended-real-valued functions and conjugacy p.5, 5.4 Indicators, support functions, and perspectives, Definition 5.9 p.14"
+    checked: original
+    note: "p.5 는 하한 합성곱의 정의이다. Definition 5.9 는 닫힌 볼록함수의 원근 함수를 τ 가 0 인 곳까지 정의하고, 거기에서의 값을 함수가 멀리서 커지는 비율로 정한다. (3)은 τ 가 양수인 곳에서만 정의하고, 함수가 닫힌 볼록함수라고 가정하지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

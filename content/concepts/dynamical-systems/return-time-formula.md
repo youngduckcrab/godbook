@@ -11,9 +11,13 @@ requires: [measure-preserving-map, poincare-recurrence-theorem, set-algebra-prob
 proof: full
 sources:
   - ref: afp-ergodic-theory
-    loc: "return_time_function, Recurrence.thy:566; kac_formula_nonergodic, Recurrence.thy:2164"
+    loc: "Recurrence.thy 의 return_time_function (:566), first_entrance_set (:671), kac_formula_nonergodic (:2164), return_time_integrable (:2178)"
     checked: original
     note: "처음 돌아오는 시각의 적분이 A 의 모든 역상의 합집합의 측도와 같다는 정리이다. 출처는 돌아오지 않는 점에서 시각을 0 으로 두고 σ-대수 위의 적분으로 다루며, 유한한 측도에서 이 함수가 적분가능하다는 것을 바로 뒤의 return_time_integrable 에 둔다. (4)가 이것에 해당한다. 이 항목은 N 에서 자른 등식 (2)를 먼저 보이고 극한으로 (4)를 얻는다. 출처의 증명은 A 에 처음 들어가는 때에 따른 집합(first_entrance_set)을 쓰고, (2)의 증명은 A 를 마지막으로 지나는 때로 나눈다."
+  - ref: kocsard-ergodic-theory
+    loc: "5.2절 (p.22)"
+    checked: original
+    note: "출처는 확률이 양수인 가측집합 A 에서 처음 돌아오는 시각을 정하고, 재귀 정리의 따름정리(Corollary 3.4)에 의해 그것이 거의 모든 점에서 정해진다고 적는다. 이 항목은 돌아오지 않는 점에서 값을 ∞ 로 두며, (4)의 첫 문장이 출처의 그 말에 해당한다. 출처의 이 절은 이어서 첫 귀환 사상이 확률을 보존한다는 것(Theorem 5.1)으로 간다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

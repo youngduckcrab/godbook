@@ -11,13 +11,17 @@ requires: [probability-density-on-an-open-set, expectation-with-respect-to-a-den
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "4.2절 Main Theorems and Proofs, Theorem 4.13 의 5번 (p.27); 4.3절 Worked Examples, Example 4.16 (p.28), Example 4.18 (p.29); 16.1절, Definition 16.4 의 1번 (p.131)"
+    loc: "2.3절, Example 2.21 (p.12); 4.2절 Main Theorems and Proofs, Theorem 4.13 의 5번 (p.27); 4.3절 Worked Examples, Example 4.16 (p.28), Example 4.18 (p.29); 7.2절, Theorem 7.12 의 증명 (p.57); 16.1절, Definition 16.4 의 1번 (p.131)"
     checked: original
-    note: "출처 Definition 16.4 는 표준정규 표본의 제곱합으로 카이제곱분포를 정의하고, 그것이 모양 k/2, 비율 1/2 인 감마분포이며 평균이 k, 분산이 2k 라고 적는다. 이 항목은 감마밀도로 정의하고 제곱합이 그 밀도를 가진다는 것을 (3)에서 증명한다. (4)의 덧셈과 2λΣX_i 의 분포는 Example 4.16 이 적은 것이다. 자유도 2 의 카이제곱분포가 비율 1/2 인 지수분포라는 것은 Example 4.18 에도 나온다."
+    note: "출처 Definition 16.4 는 표준정규 표본의 제곱합으로 카이제곱분포를 정의하고, 그것이 모양 k/2, 비율 1/2 인 감마분포이며 평균이 k, 분산이 2k 라고 적는다. 이 항목은 감마밀도로 정의하고 제곱합이 그 밀도를 가진다는 것을 (3)에서 증명한다. (4)의 덧셈과 2λΣX_i 의 분포는 Example 4.16 이 적은 것이다. 자유도 2 의 카이제곱분포가 비율 1/2 인 지수분포라는 것은 Example 4.18 에도 나오며, 예시 '평면에서 원점까지의 거리'와 같은 대상이다. Example 2.21(p.12)은 표준정규 통계량의 제곱의 밀도를 분포함수로 구하고, (2)를 표준정규밀도에 쓴 것과 같은 결과이다. Theorem 7.12 의 증명(p.57)은 k 가 3 이상일 때 1/χ²_k 의 기댓값이 1/(k − 2) 라는 것을 쓰며, (1)에서 지수를 −1 로 둔 값이다."
   - ref: statproofbook
     loc: "Definition: Chi-squared distribution (D/chi2); Proof: chi2-gam, chi2-pdf, chi2-momraw"
     checked: original
     note: "출처 D/chi2 는 독립인 표준정규 확률변수의 제곱합으로 정의한다. chi2-pdf 는 제곱합의 밀도를 k 차원 구 껍질의 부피로 구하고, 이 항목의 (3)은 한 개의 제곱의 밀도와 감마밀도의 덧셈으로 구한다. chi2-momraw 는 거듭제곱의 기댓값을 지수가 −k/2 보다 클 때 계산한다. (1)은 그 밖의 지수에서 값이 ∞ 라는 것을 함께 적는다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "1강 2.3절 (p.6–7), 5.2절의 Chi-squared (p.14)"
+    checked: original
+    note: "2.3절은 X² 의 밀도를 X 의 밀도로 적고 X 가 표준정규인 경우를 계산한다. (2)와 같은 결과이다. 5.2절은 카이제곱분포를 독립인 표준정규 확률변수의 제곱합으로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

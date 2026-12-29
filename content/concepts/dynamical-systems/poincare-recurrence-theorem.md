@@ -13,19 +13,23 @@ sources:
   - ref: kocsard-ergodic-theory
     loc: 3절 Theorem 3.1, Corollary 3.2 (p.12), Corollary 3.3, 3.4 (p.13); 3.1절 Theorem 3.5 (p.13)
     checked: original
-    note: "Theorem 3.1 은 확률이 양수인 집합 A 와 그 역상의 교집합의 확률이 양수인 때가 있다는 것, Corollary 3.2 는 그런 때가 1/μ(A) 이하에 있다는 것(증명은 Exercise 3.1), Corollary 3.3 과 3.4 는 거의 모든 점이 돌아온다는 것과 끝없이 많이 돌아온다는 것(뒤의 것은 Exercise 3.2)으로, (2), (3), (4)에 해당한다. 출처는 σ-대수의 가산 합집합의 측도를 쓴다. 이 항목은 유한 번의 어림 (1)에서 출발하여 덮개열을 적는다. Theorem 3.5 는 가산 기저를 갖는 위상공간에서 거의 모든 점이 자기 가까이로 돌아온다는 것이고, 예시의 단위구간 이야기는 그것과 같은 발상이다."
+    note: "Theorem 3.1 은 확률이 양수인 집합 A 와 그 역상의 교집합의 확률이 양수인 때가 있다는 것, Corollary 3.2 는 그런 때가 1/μ(A) 이하에 있다는 것(증명은 Exercise 3.1), Corollary 3.3 과 3.4 는 거의 모든 점이 돌아온다는 것과 끝없이 많이 돌아온다는 것(뒤의 것은 Exercise 3.2)으로, (2), (3), (4)에 해당한다. 출처는 σ-대수의 가산 합집합의 측도를 쓴다. 이 항목은 유한 번의 어림 (1)에서 출발하여 덮개열을 적는다. Theorem 3.5 는 가산 기저를 갖는 위상공간에서 거의 모든 점이 자기 가까이로 돌아온다는 것이고, 예시 '거의 모든 점이 자기 가까이로 돌아온다'는 그것과 같은 발상이다."
   - ref: planetmath-ergodic-theory
-    loc: "Poincaré recurrence theorem, 37B20-PoincareRecurrenceTheorem.tex:52"
+    loc: "Poincaré recurrence theorem, 37B20-PoincareRecurrenceTheorem.tex:52–58, 62–66"
     checked: original
-    note: "거의 모든 점이 돌아오고 끝없이 많이 돌아온다는 진술이 (3), (4)에 해당한다."
+    note: "거의 모든 점이 돌아오고 끝없이 많이 돌아온다는 진술(:52–58)이 (3), (4)에 해당한다. 가산 기저를 갖는 하우스도르프 공간에서 거의 모든 점이 재귀점이라는 둘째 정리(:62–66)는 예시 '거의 모든 점이 자기 가까이로 돌아온다'와 같은 종류의 결론이다."
   - ref: afp-ergodic-theory
-    loc: "Poincare_recurrence_thm, Recurrence.thy:465"
+    loc: "Recurrence.thy 의 첫머리 설명 (:11–17), Poincare_recurrence_thm (:465)"
     checked: original
-    note: "보존적인 변환에서 A 의 거의 모든 점이 A 로 돌아오고 끝없이 많이 돌아온다는 형식 증명이다. 유한한 측도를 보존하는 변환은 보존적이라는 것을 같은 파일의 앞에서 따로 증명한다고 적는다."
+    note: "보존적인 변환에서 A 의 거의 모든 점이 A 로 돌아오고 끝없이 많이 돌아온다는 형식 증명이다. 유한한 측도를 보존하는 변환은 보존적이라는 것을 같은 파일의 앞에서 따로 증명한다고 적는다. 첫머리의 설명은 측도가 무한하면 보존적이 아닐 수 있다는 예로 ℤ 의 평행이동을 든다. 반례 '전체의 크기가 무한한 경우'도 ℤ 의 평행이동이다."
   - ref: shi-ergodic-theory-notes
     loc: Theorem 1.1 (p.3)
     checked: original
     note: "돌아오지 않는 점들의 집합의 역상들이 서로소라는 것으로 (3)을 보인다. (1)의 (i)은 이 생각을 처음 N 걸음에 쓴 것이다."
+  - ref: mathlib4-ergodic-theory
+    loc: "Dynamics/Ergodic/MeasurePreserving.lean 의 exists_mem_iterate_mem_of_measure_univ_lt_mul_measure (:213); Dynamics/Ergodic/Conservative.lean 의 MeasurePreserving.conservative (:61), measure_mem_forall_ge_image_notMem_eq_zero (:142), ae_mem_imp_frequently_image_mem (:156), ae_frequently_mem_of_mem_nhds (:194)"
+    checked: original
+    note: "MeasurePreserving.lean:213 은 전체의 측도가 A 의 측도의 n 배보다 작으면 0 < m < n 인 m 번 만에 A 로 돌아오는 A 의 점이 있다는 것으로 (2)에 해당한다. 유한한 측도를 보존하는 변환이 보존적이라는 것(:61)과 함께 읽으면 Conservative.lean:142 와 :156 은 (3), (4)에 해당한다. :194 는 가산 기저를 갖는 위상공간에서의 정리로, 예시 '거의 모든 점이 자기 가까이로 돌아온다'와 같은 종류의 결론이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,13 @@ requires: [stationary-measure-on-sequences, probability-on-infinite-sequences, s
 proof: full
 sources:
   - ref: landsman-okinawa-lectures-on-entropy
-    loc: "부록 C, Theorem C.14 와 각주 453, 454 (p.230), 부록 B, Definition B.9 (p.224)"
+    loc: "부록 C, Theorem C.14 와 각주 453, 454 (p.230), Proposition C.24 (p.234), 부록 B, Definition B.9 (p.224)"
     checked: original
-    note: "Theorem C.14 는 상태가 유한 개인 정상 마르코프 연쇄의 시프트가 에르고딕인 것이 확률행렬이 기약인 것, 곧 이 사이트의 말로 에르고딕 연쇄인 것과 같다는 정리이다. 출처는 기약이면 에르고딕이라는 쪽의 증명을 줄거리로 적고 거꾸로는 다른 책을 인용한다. 각주 454 는 섞임인 것이 모든 성분이 양수인 거듭제곱이 있는 것과 같다는 것을 증명 없이 적는다."
+    note: "Theorem C.14 는 상태가 유한 개인 정상 마르코프 연쇄의 시프트가 에르고딕인 것이 확률행렬이 기약인 것, 곧 이 사이트의 말로 에르고딕 연쇄인 것과 같다는 정리이다. 출처는 기약이면 에르고딕이라는 쪽의 증명을 줄거리로 적고 거꾸로는 다른 책을 인용한다. 각주 454 는 섞임인 것이 모든 성분이 양수인 거듭제곱이 있는 것과 같다는 것을 증명 없이 적는다. Proposition C.24 는 기약인 정상 마르코프 연쇄의 거의 모든 열에서 글자의 비율이 정상 확률로 간다는 것으로, (4)의 (ii)에서 상태 하나의 비율에 해당한다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "11.3절 Ergodic Markov Chains, Example 11.16 (p.433), Theorem 11.12 (p.439); 11.5절 Theorem 11.15 (p.455)"
+    checked: original
+    note: "Example 11.16 은 두 상태를 맞바꾸는 연쇄가 에르고딕 연쇄이지만 정칙 연쇄가 아니라는 예이고, 반례 '에르고딕이지만 섞임이 아닌 시프트'가 같은 전이행렬이다. Theorem 11.12 는 처음 n 걸음에서 상태 하나에 있는 비율이 고정 확률벡터의 성분에서 ε 넘게 벗어날 확률이 0 으로 간다는 것이고, (4)의 (ii)는 거의 모든 열에서의 수렴을 말한다. Theorem 11.15 는 평균 귀환 시간이 고정 확률벡터의 성분의 역수라는 것으로, (4)의 (i)과 같은 값이다. 출처는 일차방정식으로 구한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

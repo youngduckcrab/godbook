@@ -11,17 +11,25 @@ requires: [normal-number, multiplication-by-b-is-mixing, time-average-equals-spa
 proof: full
 sources:
   - ref: aistleitner-berkes-tichy-lacunary-sequences
-    loc: "1절 (p.2), 6절 Normality and pseudorandomness (p.20, p.22)"
+    loc: "1절 (p.2), 6절 Normality and pseudorandomness (p.20, pp.22–23)"
     checked: original
-    note: "20쪽은 밑 b 를 하나 정하면 르베그 측도로 거의 모든 실수가 b 에서 정규이고, 따라서 거의 모든 실수가 모든 밑에서 정규라는 것을 보렐의 결과로 적는다. 증명은 싣지 않는다. 22쪽은 {bⁿx} 가 b 를 곱하는 변환의 궤도이고 이 변환이 측도를 보존하며 에르고딕이라는 데서 에르고딕 이론과 이어진다고 적는다. 이 항목의 증명은 이 말을 따라 이 사이트가 썼다. '역사와 맥락'은 2쪽과 20쪽을 따른다."
+    note: "20쪽은 밑 b 를 하나 정하면 르베그 측도로 거의 모든 실수가 b 에서 정규이고, 따라서 거의 모든 실수가 모든 밑에서 정규라는 것을 보렐의 결과로 적는다. 증명은 싣지 않는다. 22쪽에서 23쪽으로 이어지는 문단은 {bⁿx} 가 b 를 곱하는 변환의 궤도이고 이 변환이 측도를 보존하며 에르고딕이라는 데서 에르고딕 이론과 이어진다고 적는다. 이 항목의 증명은 이 연결을 쓴다. '역사와 맥락'은 2쪽과 20쪽을 따른다."
   - ref: jin-continued-fraction-of-almost-all-numbers
     loc: "1.1절 Decimal expansions and normal numbers (p.2)"
     checked: original
     note: "모든 밑에서 정규가 아닌 수의 집합의 르베그 측도가 0 이라는 것을 보렐의 고전적인 결과로 적고, 증명은 다른 책을 가리킨다. (2)에 해당한다."
   - ref: planetmath-dynamical-systems
-    loc: "normal number, 11K16-NormalNumber.tex:103"
+    loc: "normal number, 11K16-NormalNumber.tex:103–104"
     checked: original
-    note: "절대 정규가 아닌 수의 집합의 르베그 측도가 0 이라는 것을 보렐이 증명했다고 적는다. 출처의 절대 정규가 이 사이트의 정규수이다. 증명은 싣지 않는다."
+    note: "절대 정규가 아닌 수의 집합의 르베그 측도가 0 이라는 것을 보렐이 증명했다고 적는다. 출처의 절대 정규가 이 사이트의 정규수이다. 증명은 싣지 않는다. 104행은 어느 밑 b 에서도 b진 정규가 아닌 수를 비가산 개 쉽게 만들 수 있다고 적는다. 정규수가 아닌 수가 영집합을 이루면서도 많다는 점에서 반례 '영집합이지만 어디에나 있다'와 이어진다."
+  - ref: kocsard-ergodic-theory
+    loc: "1.2.4소절 Normal numbers (p.7)"
+    checked: original
+    note: "에르고딕 이론의 방법으로 [0, 1] 의 거의 모든 점이 normal 임을 보일 수 있다고 증명 없이 적는다. 출처의 normal 은 숫자 하나하나의 비율만 보는 뜻이고, 이 항목은 모든 낱말의 비율을 본다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "부록 D, Theorem D.6 (p.241), Proposition D.7 (p.242)"
+    checked: original
+    note: "거의 모든 이진열이 콜모고로프의 뜻으로 무작위라는 정리와 무작위인 열은 모든 밑에서 정규라는 명제를 증명 없이 적고, 이것이 보렐의 1909년 결과를 함의한다고 말한다. (2)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

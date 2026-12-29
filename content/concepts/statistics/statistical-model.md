@@ -17,6 +17,10 @@ sources:
     loc: "12.2절 Consistency, Lemma 12.4 (p.90)"
     checked: original
     note: "Lemma 12.4 는 참 모수 θ₀ 과 다른 θ 의 확률이 P_θ₀ 과 다르다는 가정에 'identifiability' 라는 말을 붙인다. 이 항목은 이것을 모든 두 모수에 대해 요구하여 식별가능을 정의한다."
+  - ref: kolesar-eco517-lecture-notes
+    loc: "3강 1절과 Remark 1 (p.2); 4강 1절 (p.1)"
+    checked: original
+    note: "3강은 통계적 모형(statistical model)과 모수공간을 정하고, Remark 1 에서 독립이고 분포가 같은 표본의 밀도를 곱으로 적는다. 4강은 통계량을 자료의 함수라 한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

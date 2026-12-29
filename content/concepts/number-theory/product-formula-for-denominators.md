@@ -13,11 +13,19 @@ sources:
   - ref: hazard-quadratic-irrationals-and-zeta-functions
     loc: "부록 A The Gauss transformation and the theorem of Lévy, (A.3)–(A.9), pp.23–24"
     checked: original
-    note: "출처의 T 는 x 를 1/x 의 소수 부분으로 보내는 사상이고, 무리수 θ = [0; a₁, a₂, …] 에서 Tᵏ(θ) 는 이 항목의 θ(shiftᵏ a) 이다. 출처는 |qₙθ − pₙ| 과 |qₙ₋₁θ − pₙ₋₁| 의 비가 Tⁿ(θ) 라는 (A.5)를 곱해 (A.6)을 얻으며, 첫 인수 θ 를 더하고 번호를 하나 옮기면 (3)의 등식이다. (A.8), (A.9)에서 ln qₙ 과 견준다. (3)의 두 상수 1/2 과 1 은 기존 항목의 오차 식에서 얻었고, 증명은 완전몫의 곱으로 이 사이트가 썼다. (1)의 곱과 (2)의 증명도 이 사이트가 썼다."
+    note: "출처의 T 는 x 를 1/x 의 소수 부분으로 보내는 사상이고, 무리수 θ = [0; a₁, a₂, …] 에서 Tᵏ(θ) 는 이 항목의 θ(shiftᵏ a) 이다. 출처는 |qₙθ − pₙ| 과 |qₙ₋₁θ − pₙ₋₁| 의 비가 Tⁿ(θ) 라는 (A.5)를 곱해 (A.6)을 얻으며, 첫 인수 θ 를 곱하고 번호를 하나 옮기면 (3)의 등식이다. (A.8), (A.9)에서 ln qₙ 과 견준다. (3)의 두 상수 1/2 과 1 은 기존 항목의 오차 식에서 얻었고, 증명은 완전몫의 곱으로 이 사이트가 썼다. (1)의 (ii)와 (2)의 증명도 이 사이트가 썼다."
   - ref: stein-elementary-number-theory
     loc: "5.3절 Infinite Continued Fractions, 5.3.2 소절 Convergence of Infinite Continued Fractions, Theorem 5.3.10 의 증명, pp.106–107"
     checked: original
     note: "값과 수렴분수의 차의 정확한 식이 이 증명 안에 있다. 여기서는 그것을 진술로 올린 연분수의 꼬리와 완전몫 항목의 (5)로 쓴다."
+  - ref: sun-n-continued-fractions
+    loc: "5절 Theorem 5.2 의 증명 (p.11–12)"
+    checked: original
+    note: "출처의 N = 1 인 경우이다. 변환을 n 번 한 값이 |qₙx − pₙ| 과 |qₙ₋₁x − pₙ₋₁| 의 비라는 식으로 로그의 합을 ln |qₙx − pₙ| 으로 바꾸고, 이것을 qₙ 과 qₙ₊₁ 의 역수로 위아래에서 누른다. (3)과 같은 발상이다."
+  - ref: singh-zhang-hildebrand-gauss-kuzmin
+    loc: "2.2절 Lemma 2.2 의 (iii) (p.10)"
+    checked: original
+    note: "낱말 앞에 글자 t 를 붙였을 때 새 분자가 원래 낱말의 분모와 같다는 것이 행렬의 첫 행에 있다. (1)의 (i)의 등식이 이것에 해당하고, 확인 질문 '$p_n(a)$는 $a_1$에 따라 달라질까?'도 이 사실을 묻는다. 출처는 행렬의 곱으로, 이 항목은 연분수의 뒤집기 공식으로 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

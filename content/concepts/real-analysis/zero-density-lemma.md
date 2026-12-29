@@ -11,9 +11,9 @@ requires: [sequence, limit-of-sequence, limit-is-unique, limit-of-sum-and-produc
 proof: full
 sources:
   - ref: afp-ergodic-theory
-    loc: "Asymptotic_Density.thy, cesaro_imp_density_one :723, density_one_imp_cesaro :795"
+    loc: "Asymptotic_Density.thy, upper_asymptotic_density_union :110, upper_asymptotic_density_finite :198, upper_asymptotic_density_shift :238, upper_asymptotic_density_zero_Union :450, cesaro_imp_density_one :723, density_one_imp_cesaro :795"
     checked: original
-    note: "출처는 번호가 0 부터이고, 밀도가 0 인 집합 대신 하밀도가 1 인 여집합으로 적는다. :723 은 값이 0 이상인 수열의 평균이 0 으로 가면 그런 집합 위에서 수열이 0 으로 간다는 것이고 유계를 가정하지 않는다. :795 는 그 역이고 유계를 가정한다. 둘을 합친 것이 (2)의 (a)와 (c)이다. (a)에서 (d)로 가는 어림과, (c)에서 (a)로 가는 증명에서 번호를 셋으로 나누는 것은 출처의 증명과 같다. (d)에서 (c)로 가는 증명은 이 사이트에서 다시 적었고, 집합을 하나로 정하기 위해 가장 작은 번호와 가장 큰 번호를 쓴다."
+    note: "출처는 번호가 0 부터이고, 밀도가 0 인 집합 대신 하밀도가 1 인 여집합으로 적는다. :723 은 값이 0 이상인 수열의 평균이 0 으로 가면 그런 집합 위에서 수열이 0 으로 간다는 것이고 유계를 가정하지 않는다. :795 는 그 역이고 유계를 가정한다. 둘을 합친 것이 (2)의 (a)와 (c)이다. (a)에서 (d)로 가는 어림과, (c)에서 (a)로 가는 증명에서 번호를 셋으로 나누는 것은 출처의 증명과 같다. (d)에서 (c)로 가는 것은 출처의 :450 과 같은 내용이다. :450 은 밀도가 0 인 집합열마다 밀도가 0 인 집합 하나가 있어, 집합열의 집합이 저마다 어느 번호부터는 그 안에 든다는 것이다. 이 항목은 집합을 하나로 정하기 위해 가장 작은 번호와 가장 큰 번호를 쓴다. :110, :198, :238 은 상밀도에 관한 합집합의 어림, 유한집합의 상밀도가 0 이라는 것, 세는 구간의 양 끝을 정해진 만큼 옮겨도 상밀도가 같다는 것이고, 차례로 (1)의 (ii), (i), (iii)과 이어진다."
   - ref: shi-ergodic-theory-notes
     loc: "Week 5, Lemma 5.2 (p.10)"
     checked: original

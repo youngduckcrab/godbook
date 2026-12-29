@@ -18,6 +18,10 @@ sources:
     loc: "Analysis/InnerProductSpace/MeanErgodic.lean, LinearMap.tendsto_birkhoffAverage_of_ker_subset_closure :47, ContinuousLinearMap.tendsto_birkhoffAverage_orthogonalProjection :89"
     checked: original
     note: "출처의 :89 도 노름이 1 이하인 작용소를 다룬다(등거리사상일 필요가 없다). 완비인 공간에서 직교사영으로의 수렴을 말하고, 그 결론은 이 항목이 아니라 완비인 경우의 정리에 해당한다. :47 의 증명은 고정점과 fx − x 꼴의 점에서 따로 수렴을 보인다."
+  - ref: shi-ergodic-theory-notes
+    loc: "Week 2, Theorem 2.3 의 증명 (p.6)"
+    checked: original
+    note: "출처는 확률공간의 제곱적분가능한 함수의 공간에서 U ψ − ψ 의 평균이 (Uᴺ ψ − ψ)/N 이어서 0 으로 간다고 적는다. (2)의 (ii)의 첫 등식과 같은 계산이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

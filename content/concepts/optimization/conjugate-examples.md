@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "Example 9.2 는 양의 정부호 행렬의 이차식, 거듭제곱, 노름의 켤레를 적고 확인을 연습으로 남긴다. (1), (4), (5)의 (iii)에 해당한다."
   - ref: khademi-azarshab-duality-zoo
-    loc: "Appendix B, Table B2 p.50"
+    loc: "2.3 Extended-real-valued functions and conjugacy p.4, Appendix B, Table B2 p.50, Table B3 과 표의 주 p.51"
     checked: original
-    note: "여러 함수의 켤레를 증명 없이 모은 표이다. (1), (3), (4), (5), (6)의 식을 이 표와 대조했다. 이 항목의 증명은 표에서 가져온 것이 아니다."
+    note: "p.4 는 받침함수의 정의이다. Table B2 는 여러 함수의 켤레를 증명 없이 모은 표이고, (1), (3)의 (ii), (4), (5), (6)의 식이 이 표에 있다. Table B3 의 주는 집합과 그 볼록 껍질의 폐포의 받침함수가 같다고 적는다. 반례 '받침함수가 구별하지 못하는 집합'은 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

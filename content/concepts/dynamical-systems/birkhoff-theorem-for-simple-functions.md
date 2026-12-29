@@ -11,9 +11,9 @@ requires: [measure-preserving-map, maximal-ergodic-inequality, averages-of-a-con
 proof: full
 sources:
   - ref: kocsard-ergodic-theory
-    loc: 7.5절 Theorem 7.7 (p.35), 증명 (p.39)
+    loc: "1.2.2소절 (p.6), 7.5절 Theorem 7.7 (p.35), 증명과 Exercise 7.7 (p.39), Corollary 7.13 (pp.40–41)"
     checked: original
-    note: "출처는 확률공간의 적분가능한 함수에서 시간 평균이 거의 어디서나 수렴한다는 것을 상극한과 하극한이 다른 점의 집합에 극대 정리를 써서 보인다. 이 항목은 그 정리를 집합대수 위의 단순함수에서 다루고, 평균의 열이 제곱의 적분에 대한 코시 열이라는 것과 극대 부등식으로 증명한다."
+    note: "출처는 확률공간의 적분가능한 함수에서 시간 평균이 거의 어디서나 수렴한다는 것을 상극한과 하극한이 다른 점의 집합에 극대 정리를 써서 보인다. 이 항목은 그 정리를 집합대수 위의 단순함수에서 다루고, 평균의 열이 제곱의 적분에 대한 코시 열이라는 것과 극대 부등식으로 증명한다. Exercise 7.7 은 시간 평균의 상극한과 하극한이 거의 어디서나 T 를 합성해도 같다는 것을 연습문제로 둔 것이고, (1)은 극한에 관한 같은 성질을 모든 점에서 말한다. Corollary 7.13 의 노름에서의 수렴과 적분의 등식은 (4)에 해당한다. 6쪽은 방문 비율의 극한이 모든 집합에서 정해지지는 않는다고 적으며, 예시 '수렴하지 않는 점이 있다'가 그런 경우이다."
   - ref: shi-ergodic-theory-notes
     loc: Theorem 3.1, 3.2 (p.7)
     checked: original

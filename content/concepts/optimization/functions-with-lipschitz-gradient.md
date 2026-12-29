@@ -11,17 +11,21 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: bubeck-convex-optimization
-    loc: "3.2 Gradient descent for smooth functions, Lemma 3.4 와 증명, (3.4), (3.5) p.267, Lemma 3.5 와 증명 p.268, 3.4.2 Strongly convex and smooth functions, Lemma 3.11 과 증명 pp.278–279"
+    loc: "3.2 Gradient descent for smooth functions, 정의 p.266, Lemma 3.4 와 증명, (3.4), (3.5) p.267, Lemma 3.5 와 증명 p.268, (3.6) p.269, 3.4.2 Strongly convex and smooth functions, Lemma 3.11 과 증명 pp.278–279"
     checked: original
-    note: "Lemma 3.4 는 공간 전체에서 (1)의 어림이고 적분으로 증명한다. (1)은 적분 대신 한 변수 함수의 도함수의 부호를 쓰고 정의역을 열린 볼록집합으로 넓힌다. Lemma 3.5 는 (3)의 (b)에서 (c)로 가는 길이고, 이 항목의 증명도 같은 점 z 를 쓴다. Lemma 3.11 은 (5)이고, 출처는 두 상수가 같은 경우를 괄호 안에 따로 적는다."
+    note: "Lemma 3.4 는 공간 전체에서 (1)의 어림이고 적분으로 증명한다. (1)은 적분 대신 한 변수 함수의 도함수의 부호를 쓰고 정의역을 열린 볼록집합으로 넓힌다. Lemma 3.5 는 (3)의 (b)에서 (c)로 가는 길이고, 이 항목의 증명도 같은 점 z 를 쓴다. Lemma 3.11 은 (5)이고, 출처는 두 상수가 같은 경우를 괄호 안에 따로 적는다. 정의는 p.266 의 것과 같고, 출처는 연속미분가능한 함수에 대하여 적는다. (3.6)이 (3)의 (d)이다."
   - ref: chewi-lectures-on-optimization
-    loc: "1.2 Preliminaries on convexity and smoothness, Definition 1.12, Proposition 1.13 과 (1.8) p.11, 3 의 연습문제 Exercise 3.1 pp.22–23"
+    loc: "1.2 Preliminaries on convexity and smoothness, Definition 1.12, Proposition 1.13 과 (1.8) p.11, 3 Gradient descent: smooth case, Lemma 3.1 과 증명 p.18, 3 의 연습문제 Exercise 3.1 pp.22–23, Exercise 3.5 pp.23–24"
     checked: original
-    note: "Definition 1.12 는 (3)의 (b)의 한쪽 부등식으로 정의하고, 볼록이면 그래디언트가 립시츠라는 것을 두 번 연속미분가능한 경우에 설명한 뒤 일반의 경우를 Exercise 3.1 로 미룬다. 그 연습문제가 (3)의 (b)에서 (c), (d), (a)로 가는 길을 일러 준다."
+    note: "Definition 1.12 는 (3)의 (b)의 한쪽 부등식으로 정의하고, 볼록이면 그래디언트가 립시츠라는 것을 두 번 연속미분가능한 경우에 설명한 뒤 일반의 경우를 Exercise 3.1 로 미룬다. 그 연습문제가 (3)의 (b)에서 (c), (d), (a)로 가는 길을 일러 준다. Lemma 3.1 은 걸음의 크기가 1/L 이하일 때 (1)의 (ii)에서 얻는 감소이다. Exercise 3.5 는 아핀 함수들의 최댓값을 지수의 합의 로그로 바꾼 함수의 상수를 구하라는 문제이고, 그 로그는 (6)의 (ii)의 함수를 아핀 사상과 합성한 꼴이다."
   - ref: habring-convex-optimization
-    loc: "5 Proximal gradient methods, Lemma 5.10 과 증명 p.50"
+    loc: "2.2 Convex functions, Example 2.22 의 (i) p.26, 5 Proximal gradient methods, Lemma 5.10 과 증명 p.50"
     checked: original
-    note: "(1)의 위쪽 부등식을 연속미분가능한 함수에 대하여 적분으로 증명한다."
+    note: "Lemma 5.10 은 (1)의 위쪽 부등식을 연속미분가능한 함수에 대하여 적분으로 증명한다. Example 2.22 의 (i)은 (6)의 (ii)의 함수가 볼록이라고 적는다."
+  - ref: optlib-lean
+    loc: "Optlib/Function/Lsmooth.lean:146, 170, 410, 415"
+    checked: original
+    note: "공간 전체에서 정의된 함수에 대하여, 146행은 (1)의 (i)의 위쪽 부등식, 170행은 (4)의 왼쪽 부등식이다. 410행과 415행은 볼록함수에서 (3)의 (a)가 (d), (e)와 각각 같은 말이라는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -10,13 +10,13 @@ summary: 볼록함수의 헤세 행렬로 점마다 길이를 재는 국소 노�
 requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric-on-rn, open-set-in-metric-space, convex-set, convex-function, second-partial-derivatives, hessian-matrix, positive-definite-matrix, first-order-optimality-and-normal-cone, convexity-by-hessian, self-adjoint-map, matrix, linear-independence, interior-and-closure, linear-combination-and-span, semidefinite-cauchy-schwarz, rayleigh-quotient, least-upper-bound-property, natural-logarithm, derivative-rules, convexity-by-derivatives, partial-derivative, operator-norm, continuously-differentiable-rules, quadratic-form, rank-of-a-matrix, row-rank-equals-column-rank]
 sources:
   - ref: bubeck-convex-optimization
-    loc: "5.3.3 Self-concordant functions, Definition 5.1 과 그 앞뒤 문단 pp.322–323"
+    loc: "5.3.3 Self-concordant functions, Definition 5.1 과 그 앞뒤 문단 pp.322–323; 2.3.1 The volumetric barrier p.251; 5.3.6 IPMs for LPs and SDPs p.328"
     checked: original
-    note: "국소 노름은 이 절의 것이다. 정의는 출처와 글자가 다르다. Definition 5.1 은 세 번 연속미분가능한 볼록함수의 세 번째 미분을 국소 노름의 세제곱으로 누르는 조건이고, 그 상수가 2 인 것을 standard self-concordant 라 한다. 이 항목은 세 번째 미분을 쓰지 않고 두 점의 국소 노름을 비교하는 조건으로 정의하며, 두 번 연속미분가능까지만 가정한다. 출처는 자기일치 함수의 주된 예로 음의 로그를 든다."
+    note: "국소 노름은 이 절의 것이다. 정의는 출처와 글자가 다르다. Definition 5.1 은 세 번 연속미분가능한 볼록함수의 세 번째 미분을 국소 노름의 세제곱으로 누르는 조건이고, 그 상수가 2 인 것을 standard self-concordant 라 한다. 이 항목은 세 번째 미분을 쓰지 않고 두 점의 국소 노름을 비교하는 조건으로 정의하며, 두 번 연속미분가능까지만 가정한다. 출처는 자기일치 함수의 주된 예로 음의 로그를 든다. 2.3.1 은 부등식의 방향이 반대인 다면체 {Ax > b} 에서 로그 장벽을 정하고 그 헤세 행렬을 적는다. 부호를 맞추면 (5)의 로그 장벽과 국소 노름의 식이다. 5.3.6 은 Rⁿ₊ 에서 음의 로그의 합을 든다."
   - ref: chewi-lectures-on-optimization
-    loc: "13.1 Self-concordant analysis of Newton's method, Definition 13.2, 13.3 과 그 아래 문단 p.129, Example 13.4, Definition 13.5, Lemma 13.6 p.130, 13.3 Barrier calculus and applications, Proposition 13.11 p.135, Example 13.14 p.136"
+    loc: "13.1 Self-concordant analysis of Newton's method, Definition 13.2, 13.3 과 그 아래 문단 p.129, Example 13.4, Definition 13.5 p.130, Lemma 13.6 pp.130–131, 13.3 Barrier calculus and applications, Proposition 13.11 p.135, Example 13.14 p.136"
     checked: original
-    note: "국소 노름은 Definition 13.2 이다. Definition 13.3 은 세 번째 미분으로 쓴 조건으로 자기일치를 정의하고, 이 항목의 정의가 요구하는 두 가지(가까운 점이 정의역에 든다는 것과 국소 노름의 비교)는 Lemma 13.6 의 2 와 4 로 끌어낸다. 이 항목은 그 결론 쪽을 정의로 삼는다. (3)의 (i)은 Example 13.4 의 함수를 이 정의로 다시 확인한 것이고, 이차함수는 13.3 아래 문단이 언급한다. Proposition 13.11 은 합과 아핀 사상과의 합성을 장벽에 대하여 적고 증명하지 않는다. (4)의 (ii), (iii)은 자기일치 함수에 대한 것이고 증명은 이 항목의 정의에서 바로 한다. (5)의 함수는 Example 13.14 의 1 이다."
+    note: "국소 노름은 Definition 13.2 이다. Definition 13.3 은 세 번째 미분으로 쓴 조건으로 자기일치를 정의하고, 이 항목의 정의가 요구하는 두 가지(가까운 점이 정의역에 든다는 것과 국소 노름의 비교)는 Lemma 13.6 의 2 와 4 로 끌어낸다. Definition 13.5 의 Dikin ellipsoid 에서 반지름을 1 로 둔 것이 이 항목의 (a)가 정의역에 들기를 요구하는 점들의 집합이다. 이 항목은 그 결론 쪽을 정의로 삼는다. (3)의 (i)은 Example 13.4 의 함수를 이 정의로 다시 확인한 것이고, 이차함수는 13.3 아래 문단이 언급한다. Proposition 13.11 은 합과 아핀 사상과의 합성을 장벽에 대하여 적고 증명하지 않는다. (4)의 (ii), (iii)은 자기일치 함수에 대한 것이고 증명은 이 항목의 정의에서 바로 한다. (5)의 함수는 Example 13.14 의 1 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

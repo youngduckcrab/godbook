@@ -13,11 +13,15 @@ sources:
   - ref: chewi-lectures-on-optimization
     loc: "Appendix A Background on symmetric matrices, Definition A.2, p.140; Lemma A.3, Definition A.4, p.141"
     checked: original
-    note: "출처 Definition A.2 는 고윳값이 모두 0 이상인 대칭행렬을 양의 준정부호라 하고 그 전체를 S₊ᵈ 로, 고윳값이 모두 양수인 것 전체를 S₊₊ᵈ 로 쓴다. 이 항목은 이차형식의 부호로 정한 앞 강의의 정의를 쓰고, 두 정의가 같다는 것은 출처 Lemma A.3 뒤의 문장과 같다. 기호는 Sym_n⁺(ℝ) 로 쓴다. 순서 A ⪰ B 의 정의는 출처 Definition A.4(Loewner order)와 같다. 출처는 그 뒤에서 비교되지 않는 두 대각행렬을 들고, A ⪰ αI 가 모든 고윳값이 α 이상이라는 뜻이라고 적는다. (8)의 (iv)와 (9)의 (ii)가 그 내용이다. (8)의 (iv)의 행렬은 출처의 것이 아니다. (2), (3), (7)의 증명은 출처의 것이 아니다."
+    note: "출처 Definition A.2 는 고윳값이 모두 0 이상인 대칭행렬을 양의 준정부호라 하고 그 전체를 S₊ᵈ 로, 고윳값이 모두 양수인 것 전체를 S₊₊ᵈ 로 쓴다. 이 항목은 이차형식의 부호로 정한 앞 강의의 정의를 쓰고, 두 정의가 같다는 것은 출처 Lemma A.3 뒤의 문장과 같다. 기호는 Sym_n⁺(ℝ) 로 쓴다. 순서 A ⪰ B 의 정의는 출처 Definition A.4(Loewner order)와 같다. 출처는 그 뒤에서 비교되지 않는 두 대각행렬을 들고, A ⪰ αI 가 모든 고윳값이 α 이상이라는 뜻이라고 적는다. (8)의 (iv)와 (9)의 (ii)가 그 내용이다. (2), (3), (7)의 증명은 출처의 것이 아니다."
   - ref: khademi-azarshab-duality-zoo
-    loc: "2.1 절의 대각합 내적과 Sⁿ₊ 의 문단, pp.3–4; 2.2 Convex sets and cones 의 쌍대뿔의 문단, p.4; Property 6.9 의 둘째 문장, p.19; Property 6.12, p.20; Appendix C 의 Example C.4 의 첫 문장, p.53"
+    loc: "2.1 절의 대각합 내적과 Sⁿ₊ 의 문단, pp.3–4; 2.2 Convex sets and cones 의 쌍대뿔의 문단, p.4; Property 6.9 의 둘째 문장, p.19; Property 6.12, p.20; Appendix C 의 Example C.4 의 첫 문장, p.53; Table B2, p.50; Table B3, p.51"
     checked: original
-    note: "출처는 pp.3–4 에서 행렬의 내적을 tr(UᵀV) 로 정하고, 양의 준정부호 뿔 Sⁿ₊ 의 내부가 양의 정부호 행렬 전체라는 것과 U ⪰ V 의 뜻을 증명 없이 적는다. (4)의 내부가 그것이다. p.4 는 쌍대뿔 K* 를 정하고 S₊ 가 self-dual 이라고 증명 없이 적는다. (5)의 (iii)이 그것이고, 쌍대뿔의 기호는 두지 않고 부등식으로 적는다. Property 6.9 의 둘째 문장은 준정부호인 X 와 S 에서 ⟨X, S⟩ = 0 인 것이 SX = 0 인 것과 같다고 적는다. (5)의 (i)의 뒷부분이다. Property 6.12 는 가장 큰 고윳값이 tI − C ⪰ 0 인 t 의 최솟값이고 대각합이 1 인 X ⪰ 0 에서 ⟨C, X⟩ 의 최댓값이며 단위 고유벡터 v 의 vvᵀ 가 최대점이라고 적는다. (9)의 (i), (ii)가 그 내용이다. 출처는 준정부호 계획의 쌍대로 보고, 이 항목은 (8)의 (iii)의 부등식으로 바로 증명한다. Example C.4 의 첫 문장은 대각성분이 0 이면 그 행이 0 이라는 사실을 쓴다. (6)의 (i)의 뒷부분이다. 이 항목의 증명은 출처의 것이 아니다."
+    note: "출처는 pp.3–4 에서 행렬의 내적을 tr(UᵀV) 로 정하고, 양의 준정부호 뿔 Sⁿ₊ 의 내부가 양의 정부호 행렬 전체라는 것과 U ⪰ V 의 뜻을 증명 없이 적는다. (4)의 내부가 그것이다. p.4 는 쌍대뿔 K* 를 정하고 S₊ 가 self-dual 이라고 증명 없이 적는다. (5)의 (iii)이 그것이고, 쌍대뿔의 기호는 두지 않고 부등식으로 적는다. Property 6.9 의 둘째 문장은 준정부호인 X 와 S 에서 ⟨X, S⟩ = 0 인 것이 SX = 0 인 것과 같다고 적는다. (5)의 (i)의 뒷부분이다. Property 6.12 는 가장 큰 고윳값이 tI − C ⪰ 0 인 t 의 최솟값이고 대각합이 1 인 X ⪰ 0 에서 ⟨C, X⟩ 의 최댓값이며 단위 고유벡터 v 의 vvᵀ 가 최대점이라고 적는다. (9)의 (i), (ii)가 그 내용이다. 출처는 준정부호 계획의 쌍대로 보고, 이 항목은 (8)의 (iii)의 부등식으로 바로 증명한다. Example C.4 의 첫 문장은 대각성분이 0 이면 그 행이 0 이라는 사실을 쓴다. (6)의 (i)의 뒷부분이다. Table B3 은 대각합이 1 인 준정부호 행렬 전체의 지지함수가 λ_max 라고, Table B2 는 λ_max 의 켤레가 그 집합의 지시함수라고 적는다. (9)의 (i)과 같은 내용이다. 이 항목의 증명은 출처의 것이 아니다."
+  - ref: bubeck-convex-optimization
+    loc: "1.5 Structured optimization p.240; 4.3 Standard setups for mirror descent, Spectrahedron setup 의 문단 p.302; 6.6 Convex relaxation and randomized rounding, Lemma 6.12 의 증명 p.345, Theorem 6.13 의 증명 p.347"
+    checked: original
+    note: "1.5 는 대칭행렬의 공간과 준정부호 행렬 전체의 기호, 내적 Tr(AᵀB) 를 정한다. 4.3 은 대각합이 1 인 준정부호 행렬 전체를 spectrahedron 이라 부른다. (6)의 (iii)의 집합 가운데 하나이다. Lemma 6.12 의 증명은 준정부호 행렬을 VVᵀ 로 쓰고, Theorem 6.13 의 증명은 그람 행렬이 준정부호라는 것을 쓴다. (7)의 (ii)의 두 방향이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

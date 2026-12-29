@@ -11,13 +11,17 @@ requires: [gauss-transformation-is-ergodic, gauss-transformation, gauss-measure-
 proof: full
 sources:
   - ref: singh-zhang-hildebrand-gauss-kuzmin
-    loc: "1절 Proposition 1.2 (p.3)"
+    loc: "1절 Proposition 1.1 (p.2–3), Proposition 1.2 (p.3), Proposition 1.3 (p.5), 2.4절 Lemma 2.5 (p.13)"
     checked: original
-    note: "거의 모든 수에서 낱말이 나오는 빈도가 가우스 확률이라는 진술, 곧 (1)이다. 이 항목은 예외가 되는 영집합을 모든 낱말에 대해 하나로 잡고, 앞 항목들의 시간 평균 정리에서 끌어낸다."
+    note: "Proposition 1.2 가 거의 모든 수에서 모든 낱말의 빈도가 가우스 확률이라는 진술, 곧 (1)이고, Proposition 1.1 이 (3)의 (i)이다. 출처는 둘을 다른 책에서 인용한다. 이 항목은 에르고딕 보측변환의 시간 평균이 공간 평균이라는 정리에서 끌어낸다. Lemma 2.5 의 식 (2.13)이 (2)에 해당한다. 확인 질문 '$0 < x < 1$인 거의 모든 $x$에서 낱말 $12$와 낱말 $21$ 가운데 어느 것이 더 자주 나올까?'는 거꾸로 읽은 낱말의 빈도가 같다는 Proposition 1.3 의 한 경우이다."
   - ref: jin-continued-fraction-of-almost-all-numbers
-    loc: "Table 1 (p.7)"
+    loc: "1.3절 식 (1.4), (1.5) (p.3), 1.4절 Theorem 3 (p.6)과 Table 1 (p.7), 2절 Lemma 2.1, 2.2 와 3절 Proposition 3.1 (p.9)"
     checked: original
-    note: "낱말 1, 11, 111 의 빈도의 수치 0.415037, 0.152003, 0.058893 이 있다. (2)의 식으로 다시 계산해 맞추어 보았다."
+    note: "Lemma 2.2 의 식 (2.13)이 (2)의 식이고, Lemma 2.1 이 (3)의 (i)이다. 두 보조정리는 인용이고 증명이 없다. Proposition 3.1 은 숫자가 주어진 집합에 드는 빈도의 식으로, 그 집합을 K 이상인 자연수 전체로 두면 (3)의 (ii)이다. Table 1 에 낱말 1, 11, 111 의 빈도의 수치 0.415037, 0.152003, 0.058893 이 있고, 예시 '1 이 이어지는 낱말'의 세 값이 이것이다. Theorem 3 은 1 이 이어지는 낱말의 빈도를 피보나치 수로 적는다."
+  - ref: sun-n-continued-fractions
+    loc: "4절 Theorem 4.1 과 Proposition 4.2 의 (1) (p.6)"
+    checked: original
+    note: "출처의 N = 1 인 경우가 (3)의 (i)이다. 출처도 시간 평균의 정리(Theorem 4.1)에 첫 숫자가 M 인 구간의 지시함수를 넣어 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

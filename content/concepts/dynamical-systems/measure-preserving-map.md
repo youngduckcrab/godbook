@@ -10,15 +10,15 @@ summary: "집합대수 확률공간에서 자기 자신으로 가는 함수 가�
 requires: [set-algebra-probability, simple-functions-on-a-set-algebra, null-sets-for-a-set-algebra, integral-on-a-set-algebra, measurable-function, indicator-function, image-and-preimage, function-composition, inverse-function, iterates-of-a-map, sum-over-a-finite-set, mathematical-induction, algebra-of-intervals-in-unit-interval, set-algebra-probability-from-a-measure-space]
 sources:
   - ref: kocsard-ergodic-theory
-    loc: 1.1절 (p.5); 2.2절 끝부분 (p.9)
+    loc: 1.1절 (p.5); 2.2절 Exercise 2.2 와 그 뒤의 정의 (p.9)
     checked: original
-    note: "출처는 σ-대수 위의 확률측도에서 모든 가측집합의 역상의 측도가 그 집합의 측도와 같은 가측사상을 다루고, 반복을 항등함수에서 시작하여 합성으로 정한다(p.5). p.9 에서는 두 측도공간 사이의 보측사상도 정한다. 이 항목은 σ-대수 대신 집합대수를 쓰고, 한 공간에서 자기 자신으로 가는 변환만 다룬다."
+    note: "출처는 σ-대수 위의 확률측도에서 모든 가측집합의 역상의 측도가 그 집합의 측도와 같은 가측사상을 다루고, 반복을 항등함수에서 시작하여 합성으로 정한다(p.5). p.9 에서는 두 측도공간 사이의 보측사상도 정한다. 이 항목은 σ-대수 대신 집합대수를 쓰고, 한 공간에서 자기 자신으로 가는 변환만 다룬다. Exercise 2.2 는 값이 0 이상인 가측함수를 사상과 합성한 것의 적분이 밀어낸 측도에 대한 적분과 같다는 것으로, 보측변환이면 (5)의 적분 등식의 꼴이 된다."
   - ref: mathlib4-ergodic-theory
-    loc: "Dynamics/Ergodic/MeasurePreserving.lean 의 MeasurePreserving (:44), id (:55), comp (:98), measure_preimage (:143), preimage_null (:165), iterate (:193)"
+    loc: "Dynamics/Ergodic/MeasurePreserving.lean 의 MeasurePreserving (:44), id (:55), symm (:72), comp (:98), measure_preimage (:143), preimage_null (:165), iterate (:193)"
     checked: original
-    note: "항등함수, 합성, 반복이 보측이라는 것((1)의 (i)과 (ii))과 확률이 0 인 집합의 역상의 확률이 0 이라는 것((4)의 (i)에 해당)은 출처에 정리로 있다. 출처의 측도는 σ-대수 위의 것이고, 이 항목의 (4)는 집합대수의 원소가 아닐 수도 있는 영집합을 덮개열로 다룬다."
+    note: "항등함수, 합성, 반복이 보측이라는 것((1)의 (i)과 (ii)), 양쪽으로 가측인 전단사가 보측이면 역함수도 보측이라는 것((1)의 (iii))과 확률이 0 인 집합의 역상의 확률이 0 이라는 것((4)의 (i)에 해당)은 출처에 정리로 있다. 출처의 측도는 σ-대수 위의 것이고, 이 항목의 (4)는 집합대수의 원소가 아닐 수도 있는 영집합을 덮개열로 다룬다."
   - ref: neri-finitely-additive-ergodic
-    loc: 2절, Proposition 2.4 (p.6–7)
+    loc: 2.1절, Proposition 2.4 (p.6–7)
     checked: original
     note: "출처의 Proposition 2.4 는 집합대수 위의 유한 가법적인 확률에서 적분가능한 함수와 역이 있는 보측변환의 합성이 적분가능하고 적분이 같다는 것이다. (5)는 이 사이트의 적분가능의 정의에서 같은 결론을 급수 표현으로 보이고, 역이 있다고 가정하지 않는다."
 status: reviewed

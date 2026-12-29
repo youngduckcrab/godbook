@@ -11,9 +11,9 @@ requires: [probability-density-on-an-open-set, independence-and-samples-with-den
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "16.2절, Theorem 16.5 (p.132); 16.4절, Example 16.10, Example 16.11 (p.134); 4.3절, Example 4.19 (p.29); 16.5절의 t 구간과 카이제곱 구간의 모의실험 (p.135)"
+    loc: "16.2절, Theorem 16.5 (p.132); 16.4절, Example 16.10, Example 16.11 (p.134); 4.3절, Example 4.19 (p.29); 16.5.1절의 t 구간과 카이제곱 구간의 모의실험 (p.135)"
     checked: original
-    note: "(1)과 (2)는 Theorem 16.5 와 Example 16.10, 16.11 의 구간을 n = 2, 3 에서 계산한 것이다. 자유도 1 의 t분포가 코시밀도라는 것은 Example 4.19 에 있다. 출처의 16.5절은 지수분포에서 뽑은 표본에서 t 구간과 분산의 구간이 모수를 담을 확률을 모의실험으로 어림한다. (4)는 크기 2 인 표본에서 같은 물음을 적분으로 계산한 것이다."
+    note: "(1)의 n = 2 인 부분과 (2)는 Theorem 16.5 와 Example 16.10, 16.11 의 구간을 작은 표본에서 계산한 것이다. 자유도 1 의 t분포가 코시밀도라는 것은 Example 4.19 에 있다. 출처의 16.5.1절은 지수분포에서 뽑은 표본에서 t 구간과 분산의 구간이 모수를 담을 확률을 모의실험으로 어림한다. (4)는 크기 2 인 표본에서 같은 물음을 적분으로 계산한 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

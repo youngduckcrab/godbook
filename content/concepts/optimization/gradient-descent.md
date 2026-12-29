@@ -10,13 +10,13 @@ summary: 지금 있는 점에서 그래디언트의 반대 방향으로 정해�
 requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric-on-rn, first-order-optimality-and-normal-cone, functions-with-lipschitz-gradient, recursion-theorem, sequence-in-a-space, linearity-and-order-of-finite-sums, telescoping-sum, monotone-convergence-theorem, limit-of-sum-and-product, squeeze-lemma, limit-of-absolute-value-and-square-root, triangle-inequality-for-norm, limits-preserve-inequalities, geometric-sequence-limit, well-ordering-principle]
 sources:
   - ref: chewi-lectures-on-optimization
-    loc: "3 Gradient descent: smooth case, 절 첫머리와 Lemma 3.1 p.18, Theorem 3.7 과 증명 p.21"
+    loc: "3 Gradient descent: smooth case, 절 첫머리와 Lemma 3.1 p.18, Theorem 3.7 과 증명 p.21, 3 의 연습문제 Exercise 3.3 p.23"
     checked: original
-    note: "출처는 이 절에서 함수가 두 번 연속미분가능하다고 가정하고, 이 항목은 그래디언트가 립시츠라는 것만 쓴다. Lemma 3.1 은 (1)의 0 < h ≤ 1/L 인 경우이고, Theorem 3.7 은 (2)의 (ii)의 0 < h ≤ 1/L 인 경우이다. 이 항목은 걸음의 범위를 2/L 보다 작은 데까지 넓혀 상수를 h(1 − Lh/2) 로 적는다. (2)의 (iii)과 (3)은 이 항목에서 계산했다."
+    note: "출처는 이 절에서 함수가 두 번 연속미분가능하다고 가정하고, 이 항목은 그래디언트가 립시츠라는 것만 쓴다. Lemma 3.1 은 (1)의 0 < h ≤ 1/L 인 경우이고, Theorem 3.7 은 (2)의 (ii)의 0 < h ≤ 1/L 인 경우이다. 이 항목은 걸음의 범위를 2/L 보다 작은 데까지 넓혀 상수를 h(1 − Lh/2) 로 적는다. 이 상수는 Lemma 3.1 의 증명 안에도 나온다. Exercise 3.3 은 이차함수에서 경사하강법의 되풀이를 묻고, (3)은 그 가운데 (L/2)‖x‖² 인 경우를 걸음마다 나누어 적은 것이다."
   - ref: bubeck-convex-optimization
-    loc: "3.2 Gradient descent for smooth functions, 절 첫머리와 (3.5) p.267"
+    loc: "3.2 Gradient descent for smooth functions, 절 첫머리 pp.266–267, (3.5) p.267; 1.6 Overview of the results and disclaimer, p.242"
     checked: original
-    note: "걸음이 1/L 인 경우의 (1)이 (3.5)이다. (4)의 되돌아가며 걸음을 정하는 규칙은 출처에서 옮긴 것이 아니라 이 항목에서 적고 증명한 것이다."
+    note: "걸음이 1/L 인 경우의 (1)이 (3.5)이다. p.242 는 상수를 모를 때 직선 탐색을 쓴다고 말로만 적는다. (4)는 그런 규칙 하나를 정하고 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

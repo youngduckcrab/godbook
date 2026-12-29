@@ -11,9 +11,21 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: chewi-lectures-on-optimization
-    loc: "9.2 Duality correspondences, Lemma 9.12 와 증명 pp.74–75"
+    loc: "9.2 Duality correspondences, Definition 9.11 다음 문단 p.74, Lemma 9.12 와 증명 pp.74–75, 10 의 연습문제 Exercise 10.2 p.88"
     checked: original
-    note: "Lemma 9.12 는 (1)의 앞부분, 곧 강볼록 함수의 켤레의 그래디언트가 립시츠라는 것이다. 출처는 켤레가 모든 점에서 정의되고 미분가능하다는 것을 증명하지 않은 대응 정리들에서 가져온다. 이 항목은 강볼록 함수의 최소점이 정확히 하나라는 것과 켤레함수의 부분기울기로 얻는다. 두 점에서의 강볼록 부등식을 더해 립시츠 상수를 얻는 마지막 부분은 출처와 같은 길이다. (2)–(4)의 증명은 출처의 것이 아니다."
+    note: "Lemma 9.12 는 (1)의 앞부분, 곧 강볼록 함수의 켤레의 그래디언트가 립시츠라는 것이다. 출처는 켤레가 모든 점에서 정의되고 미분가능하다는 것을 증명하지 않은 대응 정리들에서 가져온다. 이 항목은 강볼록 함수의 최소점이 정확히 하나라는 것과 켤레함수의 부분기울기로 얻는다. 두 점에서의 강볼록 부등식을 더해 립시츠 상수를 얻는 마지막 부분은 출처와 같은 길이다. p.74 는 함수와 켤레함수가 충분히 매끄러운 경우에 헤세 행렬이 서로 역행렬이라는 것으로 강볼록과 그래디언트의 립시츠가 짝을 이룬다고 설명하고, Lemma 9.12 로 한쪽 방향을 증명한다. (2)–(4)는 반대 방향과 두 방향을 합친 판정이다. Exercise 10.2 는 (1)의 (iii)의 립시츠를 아무 노름과 그 쌍대노름으로 적은 문제이다."
+  - ref: bubeck-convex-optimization
+    loc: "3.4 Strong convexity p.277"
+    checked: original
+    note: "강볼록이 평활의 쌍대라는 것을 두 이차 부등식을 견주어 설명하고, 펜셸 쌍대로 정밀하게 할 수 있다고만 적는다. (3)과 (4)가 그 진술이다."
+  - ref: khademi-azarshab-duality-zoo
+    loc: "Appendix B, Table B2 p.50"
+    checked: original
+    note: "예시 '구간으로 자른 이차식'은 표의 후버 함수의 행과 같은 짝을 거꾸로 읽은 것이다."
+  - ref: habring-convex-optimization
+    loc: "5 Proximal gradient methods, Example 5.6 의 (iii) p.48"
+    checked: original
+    note: "예시 '구간으로 자른 이차식'의 켤레함수는 (5.19)의 후버 함수와 같은 대상이다. 출처는 이것을 절댓값의 모로 포락선으로 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

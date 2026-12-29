@@ -69,6 +69,7 @@
 - **비르팅거 부등식의 둘**: `dirichlet-wirtinger-inequality`(끝값 0, 상수 (π/(b − a))²)와 `wirtinger-inequality`(2π-주기이고 평균 0). 서로 바꿔 인용하지 않는다.
 - **사이클로이드 호**(`cycloid-through-two-points`)의 y 는 아래로 잰 깊이이고, `hanging-chain` 의 y 는 위로 잰다.
 - **조각마다 C¹ 의 앞선 정의**: 곡선은 `piecewise-continuously-differentiable-curve`(같다는 것은 `piecewise-c1-function` (13)), 분할이 붙은 실함수는 벡터 미적분 `simple-regions-in-the-plane` 에 있다. 푸리에 급수의 "조각마다 연속미분가능"은 제목의 말이다. 새 항목은 `piecewise-c1-function` 을 인용한다.
+- 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 **정상**(stationary. `stationary-measure-on-sequences`)은 일관된 함수의 성질 p(u) = Σ_a p(au) 이고, 곧 시프트가 확률을 보존한다는 말이다. 이 강의의 정상·비정상과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

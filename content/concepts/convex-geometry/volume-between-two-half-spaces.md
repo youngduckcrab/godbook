@@ -13,7 +13,11 @@ sources:
   - ref: bubeck-convex-optimization
     loc: "6.6 Convex relaxation and randomized rounding, Lemma 6.12 와 증명, pp.345–346"
     checked: original
-    note: "출처 Lemma 6.12 는 대각성분이 1 인 공분산 Σ 의 정규분포를 따르는 벡터 ξ 의 부호 ζ 에 대하여 ζ_iζ_j 의 기댓값이 (2/π)arcsin(Σ_ij) 라는 것이다. arcsin 과 arccos 의 관계로 고쳐 쓰면 (4)의 (ii)의 오른쪽과 같은 수이다. 출처의 증명은 ξ 를 단위벡터 V_i 와 표준정규벡터의 내적으로 쓰고, V_i 와의 내적이 0 이상일 때 V_j 와의 내적이 음수일 조건부확률이 arccos(V_iᵀV_j)/π 라는 것을 'a quick picture shows' 라는 말로 넘긴다. 그 자리에서 정규분포를 노름으로 나누면 구면에 고르게 퍼진다는 것을 쓴다. 이 항목은 정규분포 대신 단위공의 조르당 부피로 적고, 그 조건부확률에 해당하는 (2)를 증명한다. (1)–(4)의 증명은 출처의 것이 아니다."
+    note: "출처 Lemma 6.12 는 대각성분이 1 인 공분산 Σ 의 정규분포를 따르는 벡터 ξ 의 부호 ζ 에 대하여 ζ_iζ_j 의 기댓값이 (2/π)arcsin(Σ_ij) 라는 것이다. arcsin 과 arccos 의 관계로 고쳐 쓰면 (4)의 (ii)의 오른쪽과 같은 수이다. 출처의 증명은 ξ 를 단위벡터 V_i 와 표준정규벡터의 내적으로 쓰고, V_i 와의 내적이 0 이상일 때 V_j 와의 내적이 음수일 조건부확률이 arccos(V_iᵀV_j)/π 라는 것을 'a quick picture shows' 라고 적고 계산은 싣지 않는다. 그 자리에서 정규분포를 노름으로 나누면 구면에 고르게 퍼진다는 것을 쓴다. 이 항목은 정규분포 대신 단위공의 조르당 부피로 적고, 그 조건부확률에 해당하는 (2)를 증명한다. (1)–(4)의 증명은 출처의 것이 아니다."
+  - ref: khademi-azarshab-duality-zoo
+    loc: "10.2 The Shor relaxation, Property 10.8 뒤의 문단, p.37"
+    checked: original
+    note: "출처는 원점을 지나는 무작위 초평면이 각이 θ 인 변을 가를 확률이 θ/π 라고 증명 없이 적는다. (3)이 그것을 부피의 비율로 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
