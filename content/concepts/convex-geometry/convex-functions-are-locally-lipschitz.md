@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "Lemma 6.7 은 정의역의 내부의 점 둘레에서 국소 립시츠라는 것이고, 십자다포체의 꼭짓점에서의 값으로 위를 막고 2f(0) − f(−x) 로 아래를 막은 뒤, 두 점을 이은 선분을 늘여 립시츠 어림을 얻는다. (1)과 (2)는 같은 길을 정육면체로 걸은 것이다. 이 항목은 상수를 꼭짓점 값의 최댓값과 가운데 값으로 적는다. (3)의 콤팩트 부분집합의 립시츠 상수는 같은 늘이기를 거리의 절반만큼 넓힌 콤팩트 집합에 써서 얻는다."
   - ref: optlib-lean
-    loc: "FiniteDimensionalConvexFunctionsLocallyLipschitz.lean:71, 130, 314, 488, 498"
+    loc: "Optlib/Convex/FiniteDimensionalConvexFunctionsLocallyLipschitz.lean:71, 130, 314, 488, 498"
     checked: original
     note: "71행은 위로 유계인 볼록함수가 공에서 유계라는 것, 130행은 유계이면 더 작은 공에서 립시츠라는 것, 314행은 유한차원에서 국소적으로 위로 유계라는 것이고, 488행과 498행은 열린 볼록집합 위의 볼록함수가 국소 립시츠이고 연속이라는 것이다. 314행의 증명은 기저 벡터의 배수로 만든 점들의 볼록 껍질을 쓴다. (1)은 그 자리에 정육면체를 쓴다."
+  - ref: habring-convex-optimization
+    loc: "2.2 Convex functions, Example 2.22 의 (ii) p.26"
+    checked: original
+    note: "x₂ 가 양수인 곳에서 x₁² 을 x₂ 로 나눈 함수가 볼록이라고 적는다. (4)의 (ii)는 이 함수에 원점에서의 값 0 을 더한 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

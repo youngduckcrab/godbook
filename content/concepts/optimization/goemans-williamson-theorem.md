@@ -11,11 +11,11 @@ requires: [set, function, finite-set, real-number-arithmetic, real-order-axioms,
 proof: full
 sources:
   - ref: bubeck-convex-optimization
-    loc: "6.6 Convex relaxation and randomized rounding, Theorem 6.11, Lemma 6.12 와 두 증명, 식 (6.8), pp.345–346"
+    loc: "6.6 Convex relaxation and randomized rounding, Theorem 6.11, Lemma 6.12 와 두 증명, 식 (6.8), Theorem 6.13, pp.345–347"
     checked: original
-    note: "출처 Theorem 6.11 은 완화의 최적해 Σ 를 공분산으로 하는 정규분포에서 뽑은 벡터의 부호로 절단의 평균을 어림한다. 이 항목은 정규분포 대신 단위공의 부피를 쓰고, 출처 Lemma 6.12 의 자리에 두 반공간 사이에 낀 공의 부피의 (4)를 쓴다. 출처는 부등식 (6.8) 1 − (2/π)arcsin t ≥ 0.878(1 − t) 를 증명 없이 쓴다. t = cos θ 로 두면 (1)의 마지막 부등식에서 α₀ 을 0.878 로 바꾼 것과 같다. 쌍마다의 부등식에 0 이상인 무게를 곱해 더하는 (2)의 줄거리는 출처와 같다. (1)의 증명은 출처의 것이 아니다."
+    note: "출처 Theorem 6.11 은 완화의 최적해 Σ 를 공분산으로 하는 정규분포에서 뽑은 벡터의 부호로 절단의 평균을 어림한다. 이 항목은 정규분포 대신 단위공의 부피를 쓰고, 출처 Lemma 6.12 의 자리에 두 반공간 사이에 낀 공의 부피의 (4)를 쓴다. 출처는 부등식 (6.8) 1 − (2/π)arcsin t ≥ 0.878(1 − t) 를 증명 없이 쓴다. t = cos θ 로 두면 (1)의 마지막 부등식에서 α₀ 을 0.878 로 바꾼 것과 같다. 쌍마다의 부등식에 0 이상인 무게를 곱해 더하는 (2)의 줄거리는 출처와 같다. p.346 은 이 논법이 라플라스 행렬의 꼴에 기댄다고 적고, Theorem 6.13 은 일반의 준정부호 행렬에 대하여 상수가 2/π 인 부등식을 증명한다. 반례 '무게가 음수인 쌍이 있으면'은 무게가 0 이상이라는 가정을 뺀 경우를 본다. (1)의 증명은 출처의 것이 아니다."
   - ref: khademi-azarshab-duality-zoo
-    loc: "Property 10.8 과 그 뒤의 두 문단, p.37"
+    loc: "10.2 The Shor relaxation, Property 10.8 과 그 뒤의 두 문단, p.37"
     checked: original
     note: "출처 Property 10.8 의 αB_cut ≤ p_MC ≤ B_cut 이 (3)이고, 출처의 α 가 α₀ 이다. 출처는 최솟값이 있다는 것과 α > 0.878 을 증명 없이 적는다. 그 뒤의 문단은 최적해를 단위벡터들의 그람 행렬로 쓰고 원점을 지나는 무작위 초평면으로 가르면 각이 θ 인 변이 확률 θ/π 로 갈린다고 적는다. (2)가 그것을 부피의 비율로 적은 것이다. 상한 α₀ < 0.879 는 이 항목에서 더했다."
 status: reviewed

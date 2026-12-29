@@ -11,13 +11,25 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: bubeck-convex-optimization
-    loc: "1.3 Why convexity?, Proposition 1.3 과 증명 p.238"
+    loc: "1.3 Why convexity?, Proposition 1.3 과 증명 p.238, 3 Dimension-free convex optimization, Lemma 3.1 p.263"
     checked: original
-    note: "Proposition 1.3 은 닫힌 볼록집합 위에서 (4)의 (ii)와 같은 판정이다. 출처의 증명은 선분 위의 한 변수 함수의 미분계수를 본다. (4)도 같은 길이고, 집합이 닫혀 있다는 것은 쓰지 않으며, 볼록이 아닌 함수에서도 성립하는 반쪽을 (i)로 따로 적는다."
+    note: "Proposition 1.3 은 닫힌 볼록집합 위에서 (4)의 (ii)와 같은 판정이다. 출처의 증명은 선분 위의 한 변수 함수의 미분계수를 본다. (4)도 같은 길이고, 집합이 닫혀 있다는 것은 쓰지 않으며, 볼록이 아닌 함수에서도 성립하는 반쪽을 (i)로 따로 적는다. Lemma 3.1 은 가장 가까운 점이 (5)의 조건을 만족한다는 쪽이고, 출처는 Proposition 1.3 에서 얻는다고 적는다."
   - ref: habring-convex-optimization
-    loc: "3 Subgradients, Definition 3.2 와 (3.3) p.30, Example 3.4 의 (ii) pp.31–32"
+    loc: "2.2 Convex functions, Theorem 2.13 과 증명 pp.21–22, Proposition 2.15 p.22, Theorem 2.16 과 Theorem 2.17 p.23, 3 Subgradients, Definition 3.2 와 (3.3) p.30, Example 3.4 의 (ii) pp.31–32"
     checked: original
-    note: "Definition 3.2 는 그래디언트를 전미분을 내적으로 나타내는 하나뿐인 벡터로 정의한다. 이 항목은 편도함수를 모은 벡터로 정의하고 (1)의 (i)에서 둘이 같다는 것을 밝힌다. 법선 뿔의 정의는 Example 3.4 의 (ii)에 있다. 이 쪽들에서 법선 뿔을 계산한 예는 단위 공의 것이다. (6)과 (7)은 기존 항목의 파르카스 보조정리와 유한생성 볼록 뿔의 판정으로 증명한다."
+    note: "Definition 3.2 는 그래디언트를 전미분을 내적으로 나타내는 하나뿐인 벡터로 정의한다. 이 항목은 편도함수를 모은 벡터로 정의하고 (1)의 (i)에서 둘이 같다는 것을 밝힌다. 법선 뿔의 정의는 Example 3.4 의 (ii)에 있다. 이 쪽들에서 법선 뿔을 계산한 예는 단위 공의 것이다. (6)과 (7)은 기존 항목의 파르카스 보조정리와 유한생성 볼록 뿔의 판정으로 증명한다. Theorem 2.13 과 Theorem 2.17 은 연속미분가능한 함수에서 (2)의 (ii)의 (a)가 (b), (c)와 각각 같은 말이라는 것이다. Theorem 2.17 은 (c)에서 (a)로 가는 쪽을 적분으로 증명한다. Proposition 2.15 와 Theorem 2.16 은 그래디언트가 영벡터인 점이 최소점이라는 것과, 내부의 점에서는 거꾸로도 성립한다는 것으로, (4)의 (ii), (iii)에 해당한다."
+  - ref: chewi-lectures-on-optimization
+    loc: "1.2 Preliminaries on convexity and smoothness, Proposition 1.6 과 증명 pp.8–9, Lemma 1.8 과 증명 pp.9–10, Lemma 1.9 p.10, 6.1 Convex analysis, Lemma 6.12 p.44"
+    checked: original
+    note: "Proposition 1.6 의 1 에서 상수가 0 인 경우가 공간 전체에서 정의된 연속미분가능한 함수의 (2)의 (ii)이다. Lemma 1.8 의 1 과 Lemma 1.9 는 제약이 없을 때의 최소점의 조건이고, (4)에서 K 가 공간 전체인 경우이다. Lemma 6.12 는 가장 가까운 점을 (5)와 같은 부등식으로 판정한다."
+  - ref: khademi-azarshab-duality-zoo
+    loc: "2.2 Convex sets and cones p.4"
+    checked: original
+    note: "볼록집합의 법선 뿔의 정의이다."
+  - ref: optlib-lean
+    loc: "Optlib/Convex/ConvexFunction.lean:233, 302, Optlib/Optimality/OptimalityConditionOfUnconstrainedProblem.lean:127"
+    checked: original
+    note: "233행은 (2)의 (ii)의 (a)와 (b), 302행은 (a)와 (c)가 같은 말이라는 것이고, 볼록집합의 모든 점에서 그래디언트가 있다고 가정한다. 127행은 공간 전체에서 정의되고 그래디언트가 연속인 볼록함수의 최소점이 그래디언트가 영벡터인 점과 같다는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

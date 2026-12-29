@@ -11,13 +11,13 @@ requires: [standard-inner-product, euclidean-metric-on-rn, central-path, convex-
 proof: full
 sources:
   - ref: bubeck-convex-optimization
-    loc: "5.3.4 ν-self-concordant barriers, (5.12) p.326, 5.3.5 Path-following scheme, Theorem 5.6 과 증명 pp.326–327"
+    loc: "5.3.4 ν-self-concordant barriers, (5.12) p.326, 5.3.5 Path-following scheme, Theorem 5.6 과 증명 pp.326–327, 5.3.6 IPMs for LPs and SDPs pp.327–328"
     checked: original
-    note: "(1)–(3)은 Theorem 5.6 의 방법을 따랐다. 출처의 상수 13 을 15 로 바꾸었다. 그 책이 인용하는 Theorem 5.4 의 가정(감소량 1/4 이하)이 그 자리의 어림에서 확인되지 않아 상수를 바꾸었다. 걸음 수를 16√ν ln(2ν/(t₀ε)) 이라는 식으로 적은 것은 이 항목의 계산이다. 시작점을 얻는 방법은 출처와 다르다. 출처는 다른 중심 경로를 거꾸로 따라간다."
+    note: "(1)–(3)은 Theorem 5.6 의 방법을 따랐다. 출처의 상수 13 을 15 로 바꾸었다. 그 책이 인용하는 Theorem 5.4 의 가정(감소량 1/4 이하)이 그 자리의 어림에서 확인되지 않아 상수를 바꾸었다. 출처는 Theorem 5.6 앞에서 걸음 수를 O(√ν log(ν/(t₀ε))) 로 적는다. 걸음 수를 16√ν ln(2ν/(t₀ε)) 이라는 식으로 적은 것은 이 항목의 계산이다. 시작점을 얻는 방법은 출처와 다르다. 출처는 다른 중심 경로를 거꾸로 따라간다. 5.3.6 은 Rⁿ₊ 의 로그 장벽을 들어 선형계획에 쓰는 경우를 말한다. (5)는 다면체의 로그 장벽에 쓴 것이다."
   - ref: chewi-lectures-on-optimization
-    loc: "13.4 Convergence analysis, Main stage p.138, Preliminary stage p.139"
+    loc: "13.3 Barrier calculus and applications, Linear programs 의 문단 p.136, 13.4 Convergence analysis, Main stage p.138, Lemma 13.16 뒤의 문단과 Preliminary stage p.139"
     checked: original
-    note: "출처의 Main stage 는 t 를 (1 + c₀/√ν) 배로 키우고 c₀ ≤ 1/16 이면 충분하다고 적는다. (1)의 논법은 이것과 같다. (4)는 줄인 뉴턴 걸음으로 해석적 중심 가까이에 가서 t₀ 을 정하는 것이고, 이 항목에서 증명을 새로 적은 것이다."
+    note: "출처의 Main stage 는 t 를 (1 + c₀/√ν) 배로 키우고 c₀ ≤ 1/16 이면 충분하다고 적는다. (1)의 논법은 이것과 같다. p.139 는 걸음 수를 O(√ν log(ν/(εt₀))) 로 적고, p.136 은 로그 장벽을 쓴 선형계획의 계산량을 어림한다. (3)의 (ii)와 (5)에 해당하는 내용이다. (4)는 줄인 뉴턴 걸음으로 해석적 중심 가까이에 가서 t₀ 을 정하는 것이고, 이 항목에서 증명을 새로 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

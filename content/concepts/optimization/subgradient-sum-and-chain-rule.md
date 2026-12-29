@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "488 은 정의역이 공간 전체이고 한 함수가 연속일 때의 합의 규칙이다. 함수의 차이로 만든 두 집합을 가르는 증명의 길을 이 항목의 (2)의 (ii)가 따른다. 정의역이 전체가 아닌 경우에는 가르는 벡터의 마지막 성분이 0 이 아님을 내부의 점으로 보인다."
   - ref: khademi-azarshab-duality-zoo
-    loc: "5.3 Subdifferential calculus, Property 5.7 p.14"
+    loc: "5.3 Subdifferential calculus, Property 5.7, Property 5.8 과 그 다음 문단 p.14"
     checked: original
-    note: "합과 합성을 한 식으로 적은 규칙이고, 등호의 조건을 상대내부로 적는다. 이 항목은 내부로 적는다."
+    note: "Property 5.7 은 합과 합성을 한 식으로 적은 규칙이고, 등호의 조건을 상대내부로 적는다. 이 항목은 내부로 적는다. 반례 '한 점에서만 닿는 두 원판'은 Property 5.8 다음 문단의 예와 좌표의 순서만 다른 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

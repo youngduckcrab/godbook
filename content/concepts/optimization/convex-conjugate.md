@@ -18,9 +18,9 @@ sources:
     checked: original
     note: "Definition 9.1 은 볼록이라고 가정하지 않은 함수의 켤레를 정의하고, 다음 문단은 켤레가 아핀 함수들의 상한이므로 늘 볼록이고 아래로 반연속이라고 적는다. (2)의 증명은 같은 길이다. Theorem 9.6 의 첫 부등식이 (3)이다."
   - ref: khademi-azarshab-duality-zoo
-    loc: "2.3 Extended-real-valued functions and conjugacy p.5, Appendix B, Table B1 의 1–4행과 8행 p.49"
+    loc: "2.3 Extended-real-valued functions and conjugacy p.5, Appendix B, Table B1 의 1–4행과 8행 p.49, Table B2 의 5행 p.50, Appendix C, Example C.7 p.54"
     checked: original
-    note: "2.3 은 켤레의 값의 부호를 바꾼 것이 그래프 아래에 놓이는 일차함수의 가장 큰 상수항이라고 적는다. (1)의 (i)이 이것이다. Table B1 의 1–4행은 (5)의 (i), (iii), (iv), (ii)에 해당하고(2행은 a 의 부호가 반대이다), 표의 주는 이 행들이 켤레의 정의에서 나온다고 적는다. 8행은 가역행렬로 변수를 바꾸는 법칙이고, 행렬이 rI_n 이고 평행이동이 없는 경우가 (5)의 (v)이다."
+    note: "2.3 은 켤레의 값의 부호를 바꾼 것이 그래프 아래에 놓이는 일차함수의 가장 큰 상수항이라고 적는다. (1)의 (i)이 이것이다. Table B1 의 1–4행은 (5)의 (i), (iii), (iv), (ii)에 해당하고(2행은 a 의 부호가 반대이다), 표의 주는 이 행들이 켤레의 정의에서 나온다고 적는다. 8행은 가역행렬로 변수를 바꾸는 법칙이고, 행렬이 rI_n 이고 평행이동이 없는 경우가 (5)의 (v)이다. 반례 '켤레함수의 정의역이 닫힌집합이 아닌 예'는 Table B2 의 5행에서 α 가 1/2 인 함수를 2 로 나눈 것이고, Example C.7 의 함수와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

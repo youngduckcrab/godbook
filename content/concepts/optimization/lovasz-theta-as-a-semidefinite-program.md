@@ -11,13 +11,13 @@ requires: [set, function, finite-set, number-of-elements-is-unique, mathematical
 proof: full
 sources:
   - ref: lavi-sason-shannon-capacity
-    loc: "2.3 The Lovász ϑ-function of graphs, Definition 2.26, p. 13; 식 (37), Theorem 2.16, p. 14"
+    loc: "2.3 The Lovász ϑ-function of graphs, Definition 2.26, p. 13; 식 (37), Theorem 2.16, p. 14; 2.4 Concluding preliminaries, Theorem 2.22, p. 15, Theorem 2.24, 2.25, p. 16; 5 절의 첫 문단, p. 28"
     checked: original
-    note: "식 (37) 이 (2)의 최대화 문제이고 Theorem 2.16 이 (3)의 첫 등식이다. 출처는 둘 다 증명 없이 적고, Theorem 2.16 에서는 다른 문헌을 가리킨다. Definition 2.26 은 로바스 수를 처음부터 최솟값으로 정한다. 이 사이트는 하한으로 정했으므로, 그 하한이 도달된다는 것을 (1)에서 증명한다. 이 항목의 증명은 출처의 것이 아니다."
+    note: "식 (37) 이 (2)의 최대화 문제이고 Theorem 2.16 이 (3)의 첫 등식이다. 출처는 둘 다 증명 없이 적고, Theorem 2.16 에서는 다른 문헌을 가리킨다. Definition 2.26 은 로바스 수를 처음부터 최솟값으로 정한다. 이 사이트는 하한으로 정했으므로, 그 하한이 도달된다는 것을 (1)에서 증명한다. Theorem 2.22 의 식 (47) 에 (4)의 부등식이 들어 있다. Theorem 2.25 는 사이클의 ϑ 를 적고 k = 5 이면 (5)의 값이다. Theorem 2.24 는 경로의 ϑ 를 적고, 꼭짓점이 셋인 경우가 예시 '꼭짓점 세 개를 한 줄로 이은 그래프'이다. p. 28 은 꼭짓점이 다섯 개인 사이클의 강한 곱의 α 가 5 라고 적는다. 마지막 확인 질문의 상한이 도달된다는 뜻이다. 이 항목의 증명은 출처의 것이 아니다."
   - ref: sason-strongly-regular-friendship
-    loc: "식 (3) 과 그 앞의 문장, p. 4"
+    loc: "Definition 2.4 와 그 뒤의 문단, 식 (3) 과 그 앞의 문장, 식 (4), p. 4; Remark 5.2, p. 23; Example 5.1 의 식 (58), p. 25"
     checked: original
-    note: "식 (3) 이 (2)의 최대화 문제이다. 출처는 로바스의 1979년 논문의 Theorem 4 에 의한다고 적고 증명은 싣지 않는다. 같은 쪽은 식 (1) 의 최솟값에서 표현의 차원을 꼭짓점의 개수로 잡을 수 있다고 적는다. (1)의 (ii)는 차원이 하나 더 큰 공간에서 표현을 만든다."
+    note: "식 (3) 이 (2)의 최대화 문제이다. 출처는 로바스의 1979년 논문의 Theorem 4 에 의한다고 적고 증명은 싣지 않는다. 같은 쪽은 식 (1) 의 최솟값에서 표현의 차원을 꼭짓점의 개수로 잡을 수 있다고 적는다. (1)의 (ii)는 차원이 하나 더 큰 공간에서 표현을 만든다. 식 (4) 에 (4)의 부등식이 들어 있다. Definition 2.4 뒤의 문단은 ϑ(G) ≥ 1 이고 등호가 완전그래프에서만 성립한다고 적는다. 예시 '변이 없는 그래프와 완전그래프'가 등호인 쪽을 계산한다. Remark 5.2 는 식 (3) 의 변수의 개수와 등식의 개수의 크기를 센다. 식 (58) 은 사이클의 ϑ 를 적고 꼭짓점이 다섯 개이면 (5)의 값이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -10,17 +10,21 @@ summary: 볼록 부등식의 오른쪽에서 두 점의 거리의 제곱에 비�
 requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric-on-rn, convex-set, convex-function, epigraph-and-closed-convex-function, minimizers-of-closed-convex-functions, first-order-optimality-and-normal-cone, hessian-matrix, self-adjoint-map, positive-definite-matrix, matrix, second-partial-derivatives, convexity-by-hessian, open-ball, heine-borel-in-rn, rayleigh-quotient, convex-function-examples, convexity-by-derivatives, exponential-function]
 sources:
   - ref: chewi-lectures-on-optimization
-    loc: "1.2 Preliminaries on convexity and smoothness, Definition 1.5, Proposition 1.6 과 증명 pp.8–9, Lemma 1.10, Corollary 1.11 p.10, Exercise 1.1 p.11, 2 Gradient flow, Definition 2.5 p.14, Proposition 2.7 의 1 과 증명 p.15"
+    loc: "1.2 Preliminaries on convexity and smoothness, Definition 1.5, Proposition 1.6 과 증명 pp.8–9, Lemma 1.10, Corollary 1.11 p.10, Exercise 1.1 p.11, 2 Gradient flow, Definition 2.5 p.14, Proposition 2.7 과 증명 p.15"
     checked: original
-    note: "정의는 Definition 1.5 의 부등식이다. 출처는 상수가 0 인 경우도 한 이름으로 부르고 양수일 때를 강볼록이라 하며, 이 항목은 양수일 때만 정의한다. Proposition 1.6 은 정의역이 공간 전체이고 연속미분가능한 함수의 동치를 적분으로 증명한다. (2)와 (3)은 정의역을 볼록집합으로 넓히고 이차함수를 뺀 볼록함수의 판정으로 옮겨 증명한다. Corollary 1.11 은 연속미분가능한 경우의 최소점의 존재와 유일성이다. (4)는 미분가능을 쓰지 않고 증명한다. (2)의 (iii)의 마지막 부등식은 Proposition 2.7 의 1 이고, 출처는 이것을 Definition 2.5 의 폴랴크–워야시에비치 부등식이라 부른다. 출처는 최소점을 넣고 내적을 노름의 곱으로 눌러 증명하고, (iii)은 완전제곱으로 모든 점에서의 부등식을 먼저 얻는다."
+    note: "정의는 Definition 1.5 의 부등식이다. 출처는 상수가 0 인 경우도 한 이름으로 부르고 양수일 때를 강볼록이라 하며, 이 항목은 양수일 때만 정의한다. Proposition 1.6 은 정의역이 공간 전체이고 연속미분가능한 함수의 동치를 적분으로 증명한다. (2)와 (3)은 정의역을 볼록집합으로 넓히고 이차함수를 뺀 볼록함수의 판정으로 옮겨 증명한다. Corollary 1.11 은 연속미분가능한 경우의 최소점의 존재와 유일성이다. (4)는 미분가능을 쓰지 않고 증명한다. (2)의 (iii)의 마지막 부등식은 Proposition 2.7 의 1 이고, 출처는 이것을 Definition 2.5 의 폴랴크–워야시에비치 부등식이라 부른다. 출처는 최소점을 넣고 내적을 노름의 곱으로 눌러 증명하고, (iii)은 완전제곱으로 모든 점에서의 부등식을 먼저 얻는다. Proposition 2.7 의 2 는 폴랴크–워야시에비치 부등식에서 (4)의 (i)과 같은 성장 부등식을 얻는다. (4)의 (i)은 강볼록에서 직접 얻는다. Exercise 1.1 은 이차함수에서 정의의 부등식이 등호로 성립한다는 것을 계산하는 문제이다."
   - ref: habring-convex-optimization
     loc: "2.2 Convex functions, (2.22) p.20, Theorem 2.28 p.29"
     checked: original
-    note: "(2.22)는 정의의 부등식이다. Theorem 2.28 은 이차함수를 뺀 함수의 볼록, 일계 조건, 이계 조건의 세 동치를 적고 증명을 연습으로 남긴다. 첫 줄의 이차함수에는 상수 μ 없이 1/2 만 적혀 있는데, 정의와 둘째 줄에 맞추면 μ/2 여야 한다. (1)은 μ/2 로 적는다."
+    note: "(2.22)는 정의의 부등식이다. Theorem 2.28 은 이차함수를 뺀 함수의 볼록, 일계 조건, 이계 조건의 세 동치를 적고 증명을 연습으로 남긴다. 첫 줄의 이차함수의 계수는 1/2 로, 둘째 줄의 이차항의 계수는 μ/2 로 적혀 있다. (1)은 (2.22)의 상수에 맞추어 μ/2 로 적는다."
   - ref: bubeck-convex-optimization
     loc: "3.4 Strong convexity, (3.13) 과 그 아래 문단 p.276"
     checked: original
-    note: "(2)의 (b)와 같은 부등식을 정의로 삼고, 이차함수를 뺀 함수가 볼록인 것과 같은 말이라고 적는다. 같은 문단은 일차함수에는 휘어짐이 없어 상수가 0 이라고 적는다. 반례 '일차함수는 강볼록이 아니다'가 같은 대상이다."
+    note: "(2)의 (ii)의 (b)와 같은 부등식을 정의로 삼고, 이차함수를 뺀 함수가 볼록인 것과 같은 말이라고 적는다. 같은 문단은 일차함수에는 휘어짐이 없어 상수가 0 이라고 적는다. 반례 '일차함수는 강볼록이 아니다'가 같은 대상이다."
+  - ref: optlib-lean
+    loc: "Optlib/Convex/StronglyConvex.lean:49, 157, 161"
+    checked: original
+    note: "49행은 강볼록 함수의 최소점이 많아야 하나라는 것으로 (4)의 (i)의 마지막 문장이다. 157행은 (2)의 (ii)의 (a)와 (c)가 같은 말이라는 것이고, 161행은 (2)의 (i)의 부등식이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

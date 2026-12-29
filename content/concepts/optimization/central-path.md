@@ -11,13 +11,17 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: bubeck-convex-optimization
-    loc: "5.3.4 ν-self-concordant barriers, (5.10), (5.11) p.325"
+    loc: "5.3.1 The barrier method p.319, 5.3.4 ν-self-concordant barriers, (5.10), (5.11) p.325, 5.3.5 Path-following scheme, Theorem 5.6 의 증명 p.327"
     checked: original
-    note: "(2)의 위쪽 부등식은 (5.10)이고 출처는 증명하지 않고 다른 책을 가리킨다. (3)은 (5.11)의 계산을 따랐고, 상수 2 는 Theorem 5.6 의 증명(p.327)에 나오는 어림이다."
+    note: "중심 경로의 정의는 5.3.1 에 있다. (2)의 위쪽 부등식은 (5.10)이고 출처는 증명하지 않고 다른 책을 가리킨다. (3)은 (5.11)의 계산을 따랐고, 상수 2 는 Theorem 5.6 의 증명에 나오는 어림이다."
   - ref: chewi-lectures-on-optimization
-    loc: "13.2 Following the central path p.133–134, 13.4 Convergence analysis, Lemma 13.16 과 증명 pp.138–139"
+    loc: "13.2 Following the central path pp.133–134, 13.4 Convergence analysis, Lemma 13.16 과 증명 pp.138–139"
     checked: original
     note: "중심 경로의 정의와 (2), (3)의 논법이 여기에 있다. (4)와 (5)는 이 항목에서 증명을 새로 적은 것이다. (5)의 쌍대 문제는 이 사이트의 라그랑주 쌍대이다."
+  - ref: khademi-azarshab-duality-zoo
+    loc: "6.1 Linear programming duality, 식 (17) 과 그 뒤의 문단 p.18"
+    checked: original
+    note: "출처는 등식 꼴의 선형계획의 짝 (17)에서 두 문제가 모두 엄격히 가능하면 중심 경로의 점이 모든 j 에서 x_jr_j = µ 를 만족하고 두 값의 차가 nµ 라고 증명 없이 적는다. (5)는 부등식 꼴의 문제에서 µ = 1/t 로 둔 같은 꼴의 관계이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

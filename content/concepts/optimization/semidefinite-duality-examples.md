@@ -11,9 +11,9 @@ requires: [set, real-number-arithmetic, real-order-axioms, square-root-exists, u
 proof: full
 sources:
   - ref: khademi-azarshab-duality-zoo
-    loc: "Appendix C 의 Example C.4 (A positive gap, weak infeasibility, and nonattainment), p.53; 6.6 Strong conic duality and facial reduction, Property 6.19, p.22"
+    loc: "Appendix C 의 Example C.4 (A positive gap, weak infeasibility, and nonattainment), p.53; 6.6 Strong conic duality and facial reduction, Property 6.19, p.22; Property 6.21, pp.22–23"
     checked: original
-    note: "(1), (2), (4)는 출처 Example C.4 의 세 문제와 같다. (4)의 둘째 등식은 출처의 X₁₂ = 1 을 이 항목의 등식 꼴에 맞추어 두 배 해 적었고, 출처의 여유 행렬에는 y₂ 자리에 y₂/2 가 있다. 세 문제가 저마다 무엇의 예인지는 Property 6.19 에 있다. 출처는 (4)와 같은 문제를 'weakly infeasible' 이라 부르고, 등식을 만족하는 행렬 전체에서 거리 t 안에 준정부호 행렬이 있다고 적는다. (3)은 출처의 것이 아니다. 계산은 출처의 것을 풀어 썼고, 어느 쪽이 엄격히 가능한지와 (4)의 가능한 점 전체는 이 항목에서 계산해 더했다."
+    note: "(1), (2), (4)는 출처 Example C.4 의 세 문제와 같다. (4)의 둘째 등식은 출처의 X₁₂ = 1 을 이 항목의 등식 꼴에 맞추어 두 배 해 적었고, 출처의 여유 행렬에는 y₂ 자리에 y₂/2 가 있다. 세 문제가 저마다 무엇의 예인지는 Property 6.19 에 있다. 출처는 (4)와 같은 문제를 'weakly infeasible' 이라 부르고, 등식을 만족하는 행렬 전체에서 거리 t 안에 준정부호 행렬이 있다고 적는다. (3)에 쓰는 행렬 (t 1; 1 1/t) 는 Example C.4 가 (4)의 문제에서 쓰는 것이다. Property 6.19 는 최적값이 다르면 어느 쪽도 엄격히 가능하지 않다는 것과, 쌍대 문제가 엄격히 가능해도 쌍대 문제의 상한이 도달되지 않을 수 있다는 것을 적는다. (1)과 (2)의 경우이다. 또 (4)와 같은 경우에는 Property 6.21 의 뜻의 불가능의 증거가 없다고 적는다. (4)에 대한 확인 질문이 이것을 계산으로 본다. 계산은 출처의 것을 풀어 썼고, (3)과 (4)에서 어느 쪽이 엄격히 가능한지와 (4)의 쌍대 문제의 가능한 점 전체는 이 항목에서 계산했다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

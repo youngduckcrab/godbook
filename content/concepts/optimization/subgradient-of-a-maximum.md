@@ -14,6 +14,10 @@ sources:
     loc: "6.2 Projected subgradient methods, Lemma 6.15 와 증명 p.48"
     checked: original
     note: "Lemma 6.15 는 (3)의 등식이고 에피그래프가 닫힌집합인 함수로 적는다. 출처는 볼록 껍질이 부분기울기에 포함된다는 쪽만 증명하고, 거꾸로인 쪽은 증명을 생략한다고 적는다. 거꾸로인 쪽을 이 항목은 한쪽 방향 미분계수와 점과 닫힌 볼록집합의 분리로 증명한다."
+  - ref: khademi-azarshab-duality-zoo
+    loc: "8.3 Supergradients and inexact subproblems, Property 8.6 과 그 다음 문단 p.27"
+    checked: original
+    note: "Property 8.6 은 유한 개의 아핀 함수의 최솟값인 오목함수에서 부분기울기에 해당하는 집합이 볼록 껍질이라는 것과, 영벡터가 거기에 드는 것이 최대인 점의 판정이라는 것이다. 부호를 바꾸면 (4)의 특수한 경우이다. 다음 문단은 이 함수의 오른쪽 방향 미분계수를 적고, 부호를 바꾸면 (2)의 특수한 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

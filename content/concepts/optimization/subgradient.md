@@ -10,13 +10,13 @@ summary: 함수의 그래프를 한 점에서 아래로 받치는 일차함수�
 requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric-on-rn, convex-set, convex-function, minimizers-of-closed-convex-functions, first-order-optimality-and-normal-cone, strongly-convex-function, interior-and-closure, total-derivative, epigraph-and-closed-convex-function, half-space, closed-set, minimum-of-a-convex-function, supporting-hyperplane-theorem, derivative]
 sources:
   - ref: habring-convex-optimization
-    loc: "3 Subgradients, Definition 3.3 과 Example 3.4 의 (ii) pp.31–32, Lemma 3.5 와 증명 p.32, Lemma 3.7 과 증명 p.33, Theorem 3.16 과 증명 p.37"
+    loc: "3 Subgradients, Definition 3.3 과 Example 3.4 의 (ii) pp.31–32, Lemma 3.5 와 증명, Example 3.6 의 (ii) p.32, Lemma 3.7 과 증명 p.33, Theorem 3.16 과 증명 p.37"
     checked: original
-    note: "Definition 3.3 은 부분기울기를 쌍대공간의 원소로 정의한다. 이 항목은 표준내적을 써서 ℝⁿ 의 벡터로 정의한다. Lemma 3.5 는 정의역의 내부에 드는 미분가능한 점에서 (3)의 (iii)과 같은 진술이고, Lemma 3.7 은 (5), Theorem 3.16 은 (2)의 (i)의 둘째 문장이다. (5)의 증명은 출처와 같은 길이다. Example 3.4 의 (ii)는 (7)의 (i)과 같은 집합을 지시함수로 적은 것이다. (3)은 미분가능한 볼록함수를 더하는 꼴을 먼저 보이고 거기서 끌어낸다."
+    note: "Definition 3.3 은 부분기울기를 쌍대공간의 원소로 정의한다. 이 항목은 표준내적을 써서 ℝⁿ 의 벡터로 정의한다. Lemma 3.5 는 정의역의 내부에 드는 미분가능한 점에서 (3)의 (iii)과 같은 진술이고, Lemma 3.7 은 (5), Theorem 3.16 은 (2)의 (i)의 둘째 문장이다. (5)의 증명은 출처와 같은 길이다. Example 3.4 의 (ii)는 (7)의 (i)과 같은 집합을 지시함수로 적은 것이다. (3)은 미분가능한 볼록함수를 더하는 꼴을 먼저 보이고 거기서 끌어낸다. Example 3.6 의 (ii)가 (7)의 (iii)이다."
   - ref: bubeck-convex-optimization
-    loc: "1.2 Basic properties of convexity, Definition 1.2 와 Proposition 1.1 p.235, 3.4 Strong convexity, (3.13) p.276"
+    loc: "1.2 Basic properties of convexity, Definition 1.2 와 Proposition 1.1 p.235 와 증명 pp.235–236, 1.3 Why convexity?, Proposition 1.2 와 증명 p.237, 3.4 Strong convexity, (3.13) p.276"
     checked: original
-    note: "Definition 1.2 는 이 항목과 같이 정의역을 정해 두고, 볼록이 아니어도 되는 함수에 부분기울기를 정의한다. Proposition 1.1 의 첫 문장이 (5)이다. p.276 은 강볼록을 (6)의 부등식으로 정의하고, 정의에 미분가능이 필요하지 않으며 그래디언트를 부분기울기로 바꿀 수 있다고 적는다. (6)은 그 부등식을 볼록 부등식으로 한 정의에서 증명한다."
+    note: "Definition 1.2 는 이 항목과 같이 정의역을 정해 두고, 볼록이 아니어도 되는 함수에 부분기울기를 정의한다. Proposition 1.1 의 첫 문장이 (5)이고, 셋째 문장은 미분가능한 점의 그래디언트가 부분기울기라는 것이다. Proposition 1.2 는 극소점이 최소점이라는 것과 함께 (2)의 (i)의 둘째 문장을 적는다. p.276 은 강볼록을 (6)의 부등식으로 정의하고, 정의에 미분가능이 필요하지 않으며 그래디언트를 부분기울기로 바꿀 수 있다고 적는다. (6)은 그 부등식을 볼록 부등식으로 한 정의에서 증명한다."
   - ref: chewi-lectures-on-optimization
     loc: "6.1 Convex analysis, Definition 6.8 p.43, Exercise 6.2 p.56"
     checked: original
@@ -25,6 +25,10 @@ sources:
     loc: "Optlib/Convex/Subgradient.lean:59(정의), 174(닫힘), 203(볼록), 223(단조), 279(그래디언트), 403(최소점)"
     checked: original
     note: "정의역의 부분집합 위의 부분기울기를 정의하고 (1), (4), (3)의 (iii), (2)의 (i)의 둘째 문장에 해당하는 정리를 형식 증명으로 둔다. (4)에 해당하는 정리는 전체 공간의 함수에 대한 것이다. 이 항목은 닫힘을 반공간의 교집합으로 보인다."
+  - ref: khademi-azarshab-duality-zoo
+    loc: "2.3 Extended-real-valued functions and conjugacy p.5, Appendix C, Example C.7 p.54"
+    checked: original
+    note: "p.5 는 볼록이 아닌 함수에도 쓰는 부분기울기의 정의이다. (7)의 (ii)와 반례 '볼록함수라도 부분기울기가 없는 점'은 Example C.7 의 함수와 같은 대상이다. 출처는 0 과 다른 점을 이은 직선의 기울기가 끝없이 작아진다는 것으로 받치는 직선이 없음을 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -10,13 +10,13 @@ summary: 닫힌 볼록집합의 내부에서 정의된 비퇴화 자기일치 �
 requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric-on-rn, convex-set, interior-and-closure, first-order-optimality-and-normal-cone, self-concordant-function, newton-decrement-and-quadratic-convergence, linear-independence, matrix, linear-combination-and-span, minimizers-of-closed-convex-functions, hessian-matrix, cauchy-schwarz-inequality, growth-of-self-concordant-functions]
 sources:
   - ref: bubeck-convex-optimization
-    loc: "5.3.4 ν-self-concordant barriers, (5.9) p.324, Definition 5.3 과 그 앞뒤 문단 p.325"
+    loc: "5.3.4 ν-self-concordant barriers, (5.9) p.324, Definition 5.3 과 그 앞뒤 문단 p.325; 5.3.1 The barrier method p.320; 5.3.6 IPMs for LPs and SDPs p.328"
     checked: original
-    note: "Definition 5.3 은 standard self-concordant 함수 가운데 exp(−F/ν) 가 오목한 것을 ν-self-concordant barrier 라 하고, 그 조건을 (5.9)의 헤세 행렬의 부등식과 같은 말로 적는다. 이 항목의 조건은 (5.9)를 벡터를 넣어 쓴 것이다. 자기일치는 두 점의 국소 노름을 비교하는 정의이고, 비퇴화를 정의에 넣었다."
+    note: "Definition 5.3 은 standard self-concordant 함수 가운데 exp(−F/ν) 가 오목한 것을 ν-self-concordant barrier 라 하고, 그 조건을 (5.9)의 헤세 행렬의 부등식과 같은 말로 적는다. 이 항목의 조건은 (5.9)를 벡터를 넣어 쓴 것이다. 자기일치는 두 점의 국소 노름을 비교하는 정의이고, 비퇴화를 정의에 넣었다. p.325 첫머리는 (5.9)에서 그래디언트의 쌍대 국소 노름이 √ν 이하라는 것을 끌어낸다. (1)의 (ii)의 꼴이다. Definition 5.3 아래 문단은 −log x 가 1-self-concordant barrier 라고 적고, 5.3.6 은 Rⁿ₊ 에서 음의 로그의 합이 n-self-concordant barrier 라고 증명 없이 적는다. (3)의 경우들이다. (4)의 최소점은 p.320 에서 analytical center 라 부르는 점이다."
   - ref: chewi-lectures-on-optimization
-    loc: "13.2 Following the central path, analytical center 를 정하는 문장과 Definition 13.9 p.134, 13.3 Barrier calculus and applications, Example 13.10 pp.134–135, Proposition 13.11 p.135, Example 13.14 p.136, 13.4 Convergence analysis, Lemma 13.15 와 증명 p.137"
+    loc: "13.2 Following the central path, analytical center 를 정하는 문장과 Definition 13.9 p.134, 13.3 Barrier calculus and applications, Example 13.10 pp.134–135, Proposition 13.11, 13.12 p.135, Example 13.14 p.136, 13.4 Convergence analysis, Lemma 13.15 와 증명 p.137"
     checked: original
-    note: "정의는 Definition 13.9 와 같은 꼴이다. (1)의 (i)은 Lemma 13.15 의 2 이고, 출처는 정의역의 두 점에 대하여 적는다. 이 항목은 집합의 경계의 점까지 넣는다. (2)는 Proposition 13.11 의 1 과 3 에 대응하며 출처는 증명하지 않는다. (3)은 Example 13.10 과 Example 13.14 의 1 이고, (4)의 최소점은 13.2 에서 analytical center 라 부르는 점이다. 다면체에서 매개변수가 얼마나 작을 수 있는지는 Proposition 13.12(p.135)가 다룬다. (1)의 (iii)과 (2)의 (i)은 이 항목에서 증명을 새로 적은 것이다."
+    note: "Definition 13.9 는 그래디언트의 쌍대 국소 노름이 √ν 이하라는 조건이고 (1)의 (ii)의 꼴이다. 이 항목이 정의로 삼은 부등식은 Lemma 13.15 의 1 이다. (1)의 (i)은 Lemma 13.15 의 2 이고, 출처는 정의역의 두 점에 대하여 적는다. 이 항목은 집합의 경계의 점까지 넣는다. (2)의 (ii), (iii)은 Proposition 13.11 의 1 과 3 에 대응하며 출처는 증명하지 않는다. (3)은 Example 13.10 과 Example 13.14 의 1 이고, (4)의 최소점은 13.2 에서 analytical center 라 부르는 점이다. 다면체에서 매개변수가 얼마나 작을 수 있는지는 Proposition 13.12 가 다룬다. d 차원 정육면체에서는 매개변수가 d 이상이라고 적고 증명은 다른 책을 가리킨다. 확인 질문 '상자의 장벽'의 로그 장벽의 매개변수는 2n 이다. (1)의 (iii)과 (2)의 (i)은 이 항목에서 증명을 새로 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

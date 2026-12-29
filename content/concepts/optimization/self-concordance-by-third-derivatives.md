@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "세 번째 미분으로 쓴 조건은 Definition 5.1 에서 상수를 2 로 둔 것(standard self-concordant)이다. 이 항목은 그 조건과 이 사이트의 자기일치 함수의 정의를 견준다."
   - ref: chewi-lectures-on-optimization
-    loc: "13.1 Self-concordance and Newton’s method, Definition 13.3 p.129, Lemma 13.6 과 증명 pp.130–131"
+    loc: "13.1 Self-concordant analysis of Newton's method, Definition 13.3 과 그 아래 문단 p.129, Example 13.4 p.130, Lemma 13.6 과 증명 pp.130–131"
     checked: original
-    note: "(2)의 한 방향에서 두 방향으로 넘어가는 부등식은 Lemma 13.6 의 1 의 경우이고, 출처는 다른 책을 가리킨다. (3)의 뒤쪽 방향에서 국소 노름의 역수를 미분하는 논법은 Lemma 13.6 의 증명에 있다. (2)의 증명은 이 항목에서 새로 적은 것이다."
+    note: "(2)의 한 방향에서 두 방향으로 넘어가는 부등식은 Lemma 13.6 의 1 에서 M = 1 인 경우이고, 출처는 증명을 다른 책에 맡긴다. (3)의 뒤쪽 방향에서 국소 노름의 역수를 미분하는 논법은 Lemma 13.6 의 증명에 있다. Definition 13.3 은 함수가 regular 이고 정의역이 열려 있다고 가정하며, 이 가정이 (3)의 (i)의 자리에 있다. Example 13.4 의 계산이 예시 '음의 로그의 등호'에 있고, 이차함수가 자기일치라는 것은 Definition 13.3 아래 문단이 언급한다. (2)의 증명은 이 항목에서 새로 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

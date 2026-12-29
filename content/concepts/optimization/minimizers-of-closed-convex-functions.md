@@ -18,6 +18,10 @@ sources:
     loc: "1.3 Functions, Definition 1.37, Theorem 1.38 과 증명 pp.13–14"
     checked: original
     note: "Theorem 1.38 은 노름이 커지면 값이 끝없이 커지는 함수(출처의 coercive)가 아래로 반연속이면 최솟값을 갖는다는 것이다. 그 가정 아래에서는 (1)의 집합이 모두 유계이다. 이 항목은 가정을 유계로 적고, 볼록일 때는 (2)에서 거꾸로 값이 멀리서 커진다는 것을 증명한다."
+  - ref: optlib-lean
+    loc: "Optlib/Function/MinimaClosedFunction.lean:68, 94"
+    checked: original
+    note: "아래로 반연속이고 값이 어떤 수 이하인 점의 집합 하나가 공집합이 아니고 콤팩트이면, 68행은 최소점이 있다는 것, 94행은 최소점 전체의 집합이 콤팩트라는 것이다. 68행이 (1)에 해당하고, 값이 하한으로 가는 열에서 수렴하는 부분수열을 고르는 증명이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

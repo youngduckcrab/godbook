@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(3.9)는 부분기울기와 방향의 내적이 차분몫 이하라는 것으로, (3)의 한쪽 포함이다. p.32 는 부분기울기가 하나뿐이면 미분가능하다는 것을 증명하지 않고 적는다. (6)은 그 증명이며, 편도함수가 모두 있다는 조건을 함께 넣었다. 나머지 번호는 이 사이트의 항목에서 증명했다."
   - ref: khademi-azarshab-duality-zoo
-    loc: "p.5 의 부분기울기의 정의, p.27 의 right directional derivative 문장"
+    loc: "2.3 Extended-real-valued functions and conjugacy p.5, 8.3 Supergradients and inexact subproblems, Property 8.6 다음 문단 p.27"
     checked: original
-    note: "p.27 은 최솟값 함수의 오른쪽 방향 미분계수를 최솟값을 주는 점들에 대한 내적의 최솟값으로 적는다. (4)는 부분기울기 전체에 대한 내적의 최댓값이다."
+    note: "p.5 는 부분기울기의 정의이다. p.27 은 최솟값 함수의 오른쪽 방향 미분계수를 최솟값을 주는 점들에 대한 내적의 최솟값으로 적는다. (4)는 부분기울기 전체에 대한 내적의 최댓값이다."
   - ref: optlib-lean
     loc: "Optlib/Convex/Subgradient.lean:279(그래디언트)"
     checked: original

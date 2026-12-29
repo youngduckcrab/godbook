@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Theorem 3.17 은 정의역의 내부와 제약 집합의 내부가 만난다고 가정하고 (2)의 판정을 증명 없이 적는다. 이 항목은 한쪽의 내부만 쓰는 조건으로 적고 합의 규칙에서 증명한다."
   - ref: khademi-azarshab-duality-zoo
-    loc: "8.3 Supergradients and inexact subproblems, Property 8.6 p.27"
+    loc: "5.3 Subdifferential calculus, Property 5.8 다음 문단 p.14, 8.3 Supergradients and inexact subproblems, Property 8.6 p.27"
     checked: original
-    note: "Property 8.6 은 유한 개의 아핀 함수의 최솟값인 오목함수를 닫힌 볼록집합 위에서 최대로 만드는 점을, 부분기울기에 해당하는 집합이 법선 뿔과 만난다는 것으로 판정한다. 부호를 바꾸면 (2)의 특수한 경우이다."
+    note: "Property 8.6 은 유한 개의 아핀 함수의 최솟값인 오목함수를 닫힌 볼록집합 위에서 최대로 만드는 점을, 부분기울기에 해당하는 집합이 법선 뿔과 만난다는 것으로 판정한다. 부호를 바꾸면 (2)의 특수한 경우이다. (4)의 두 집합은 Property 5.8 다음 문단의 두 원판과 좌표의 순서만 다르다. 출처는 교집합의 법선 뿔이 두 법선 뿔의 합과 다르다는 예로 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
