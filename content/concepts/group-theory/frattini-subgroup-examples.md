@@ -7,7 +7,7 @@ field: group-theory
 msc: ["20D25", "20D15", "20B30"]
 level: undergrad
 summary: 유한 순환군과 이면체군의 프라티니 부분군은 원소의 개수의 소인수로 정해지는 순환 부분군이다. 대칭군의 프라티니 부분군은 자명하다. 원소의 개수가 서로소인 두 유한군의 직곱의 프라티니 부분군은 각각의 프라티니 부분군의 직곱이다. 사원수군과 원소가 p개인 체 위의 위삼각행렬의 군에서는 프라티니 부분군이 중심과 같다.
-requires: [prime-number, divisibility, greatest-common-divisor, least-common-multiple, bezout-identity, prime-factorization-exists, prime-power-divisors, group, number-groups, power-in-a-group, order-of-an-element, order-divides-group-order, subgroup, subgroup-examples, normal-subgroup, lagrange-theorem, cyclic-subgroup, subgroups-of-finite-cyclic-group, symmetric-group, cycle-permutation, dihedral-group, subgroups-of-dihedral-group, quaternion-group, external-direct-product, homomorphism-kernel-and-image, group-homomorphism, commutator-subgroup, p-group, finite-integral-domain-is-a-field, nilpotent-group-examples, alternating-group, a4-has-no-subgroup-of-order-6, maximal-subgroup, frattini-subgroup, burnside-basis-theorem, maximal-subgroups-of-p-groups]
+requires: [prime-number, divisibility, greatest-common-divisor, least-common-multiple, bezout-identity, prime-factorization-exists, prime-power-divisors, group, number-groups, power-in-a-group, order-of-an-element, order-divides-group-order, subgroup, subgroup-examples, normal-subgroup, lagrange-theorem, cyclic-subgroup, subgroups-of-finite-cyclic-group, symmetric-group, cycle-permutation, dihedral-group, subgroups-of-dihedral-group, quaternion-group, external-direct-product, homomorphism-kernel-and-image, group-homomorphism, commutator-subgroup, p-group, finite-integral-domain-is-a-field, groups-of-order-p-cubed, alternating-group, a4-has-no-subgroup-of-order-6, maximal-subgroup, frattini-subgroup, burnside-basis-theorem, maximal-subgroups-of-p-groups]
 proof: full
 sources:
   - ref: vendramin-blurbs
@@ -29,7 +29,7 @@ $\operatorname{Frat}(G)$는 [[frattini-subgroup|프라티니 부분군]]의 것�
 4. (원소의 개수가 서로소인 직곱) $G$와 $H$가 유한군이고 $\gcd(|G|, |H|) = 1$이라 하자.
    - (i) [[external-direct-product|직곱]] $G \times H$의 [[subgroup|부분군]]은 정확히 $G$의 부분군 $A$와 $H$의 부분군 $B$에 대한 $A \times B$이다.
    - (ii) $\operatorname{Frat}(G \times H) = \operatorname{Frat}(G) \times \operatorname{Frat}(H)$이다.
-5. (중심과 같은 두 예) [[quaternion-group|사원수군]] $Q_8$에서 $\operatorname{Frat}(Q_8) = Z(Q_8) = \{e, a^2\}$이다. $p$가 소수이고 $\operatorname{UT}_3(\mathbb{Z}_p)$와 $u(a, b, c)$가 [[nilpotent-group-examples|멱영군의 예]]의 (3)의 것이면
+5. (중심과 같은 두 예) [[quaternion-group|사원수군]] $Q_8$에서 $\operatorname{Frat}(Q_8) = Z(Q_8) = \{e, a^2\}$이다. $p$가 소수이고 $\operatorname{UT}_3(\mathbb{Z}_p)$와 $u(a, b, c)$가 [[groups-of-order-p-cubed|위수 p³인 군]]의 (1)의 것이면
    $$\begin{aligned} &\operatorname{Frat}(\operatorname{UT}_3(\mathbb{Z}_p)) \\ &\quad = Z(\operatorname{UT}_3(\mathbb{Z}_p)) \\ &\quad = \{u(0, 0, c) : c \in \mathbb{Z}_p\} \end{aligned}$$
    이고, 이 군의 극대 부분군은 $p + 1$개이다.
 :::
@@ -43,7 +43,7 @@ $\operatorname{Frat}(G)$ is the Frattini subgroup. For a natural number $n \ge 2
 4. (Direct products of coprime orders) Let $G$ and $H$ be finite groups with $\gcd(|G|, |H|) = 1$.
    - (i) The subgroups of the direct product $G \times H$ are exactly the $A \times B$ with $A$ a subgroup of $G$ and $B$ a subgroup of $H$.
    - (ii) $\operatorname{Frat}(G \times H) = \operatorname{Frat}(G) \times \operatorname{Frat}(H)$.
-5. (Two examples where it equals the center) For the quaternion group $Q_8$ we have $\operatorname{Frat}(Q_8) = Z(Q_8) = \{e, a^2\}$. If $p$ is a prime and $\operatorname{UT}_3(\mathbb{Z}_p)$ and $u(a, b, c)$ are those of (3) of the entry on examples of nilpotent groups, then
+5. (Two examples where it equals the center) For the quaternion group $Q_8$ we have $\operatorname{Frat}(Q_8) = Z(Q_8) = \{e, a^2\}$. If $p$ is a prime and $\operatorname{UT}_3(\mathbb{Z}_p)$ and $u(a, b, c)$ are those of (1) of the entry on groups of order $p^3$, then
    $$\begin{aligned} &\operatorname{Frat}(\operatorname{UT}_3(\mathbb{Z}_p)) \\ &\quad = Z(\operatorname{UT}_3(\mathbb{Z}_p)) \\ &\quad = \{u(0, 0, c) : c \in \mathbb{Z}_p\}, \end{aligned}$$
    and this group has $p + 1$ maximal subgroups.
 :::
@@ -85,7 +85,7 @@ $$(g, h)^{t|H|} = (g^{1 - s|G|}, h^{t|H|}) = (g, e')$$
 
 **(5)** $Q_8$은 $2$-군이고, 사원수군의 (4)에 의해 원소의 제곱은 $e$와 $a^2$뿐이며 $a^2$은 실제로 제곱이다. [[burnside-basis-theorem|번사이드 기저 정리]]의 (7)에 의해 $\operatorname{Frat}(Q_8) = \{e, a^2\}$이고, 사원수군의 (5)에 의해 이것은 중심이다.
 
-$U = \operatorname{UT}_3(\mathbb{Z}_p)$라 하자. [[finite-integral-domain-is-a-field|유한 정역은 체이다]]의 (3)에 의해 $\mathbb{Z}_p$는 체이고, 멱영군의 예의 (3)에 의해 $|U| = p^3$이고 중심은 $Z = \{u(0, 0, c) : c \in \mathbb{Z}_p\}$이다. 같은 (3)의 (ii)에 의해 $u(a, b, c)$와 $u(a', b', c')$의 교환자는 $u(0, 0, ab' - a'b)$이므로 $Z$에 속하고, $a = [1]$, $b = [0]$, $a' = [0]$으로 두면 $u(0, 0, b')$을 모두 얻는다. 또 (i)에 의해 $u(a, b, c)$에 $(a, b)$를 대응시키는 함수 $U \to \mathbb{Z}_p \times \mathbb{Z}_p$는 준동형이고 핵은 $Z$이다. $\mathbb{Z}_p \times \mathbb{Z}_p$에서 $p$배는 항등원이므로 $U$의 원소의 $p$제곱은 $Z$에 속한다. 번사이드 기저 정리의 (1)에 의해 $\operatorname{Frat}(U) = Z$이다. $|U/Z| = p^2$이므로 $\mathbb{Z}_p$ 위의 벡터공간 $U/Z$의 차원은 $2$이고, [[maximal-subgroups-of-p-groups|p-군의 극대 부분군의 개수]]의 (2)에 의해 극대 부분군의 개수 $N$은 $(p - 1)N = p^2 - 1$, 곧 $N = p + 1$이다.
+$U = \operatorname{UT}_3(\mathbb{Z}_p)$라 하자. [[finite-integral-domain-is-a-field|유한 정역은 체이다]]의 (3)에 의해 $\mathbb{Z}_p$는 체이고, 위수 $p^3$인 군의 (1)에 의해 $|U| = p^3$이고 중심은 $Z = \{u(0, 0, c) : c \in \mathbb{Z}_p\}$이다. 같은 (1)의 (ii)에 의해 $u(a, b, c)$와 $u(a', b', c')$의 교환자는 $u(0, 0, ab' - a'b)$이므로 $Z$에 속하고, $a = [1]$, $b = [0]$, $a' = [0]$으로 두면 $u(0, 0, b')$을 모두 얻는다. 또 (i)에 의해 $u(a, b, c)$에 $(a, b)$를 대응시키는 함수 $U \to \mathbb{Z}_p \times \mathbb{Z}_p$는 준동형이고 핵은 $Z$이다. $\mathbb{Z}_p \times \mathbb{Z}_p$에서 $p$배는 항등원이므로 $U$의 원소의 $p$제곱은 $Z$에 속한다. 번사이드 기저 정리의 (1)에 의해 $\operatorname{Frat}(U) = Z$이다. $|U/Z| = p^2$이므로 $\mathbb{Z}_p$ 위의 벡터공간 $U/Z$의 차원은 $2$이고, [[maximal-subgroups-of-p-groups|p-군의 극대 부분군의 개수]]의 (2)에 의해 극대 부분군의 개수 $N$은 $(p - 1)N = p^2 - 1$, 곧 $N = p + 1$이다.
 :::
 
 ## 예시와 반례

@@ -8,7 +8,6 @@ track: 대수
 requires: [simplicial-homology, language-of-math, number-theory-intro, number-theory-2, abstract-algebra, group-actions-and-sylow, group-theory-2, polynomials-fields-and-galois, topology-intro, linear-algebra-2, linear-algebra-4, complex-linear-algebra, analysis-intro, modules-over-euclidean-domains, representation-theory-of-finite-groups, free-groups-and-covering-spaces, combinatorics-and-graphs, matrix-groups-and-lie-algebras, plane-algebraic-curves, representation-theory-2, analytic-number-theory-intro]
 status: in-progress
 planned_units:
-  - "작은 군의 분류"
   - "슈어–차센하우스 정리와 홀 부분군"
 ---
 

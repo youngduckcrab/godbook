@@ -1,19 +1,19 @@
 ---
 title: 멱영군의 예
 title_en: Examples of Nilpotent Groups
-aliases: [이면체군의 멱영 단계, nilpotent dihedral groups, unitriangular matrices, UT_3(F), Heisenberg group over a field]
+aliases: [이면체군의 멱영 단계, nilpotent dihedral groups]
 kind: proposition
 field: group-theory
 msc: ["20F18", "20D15", "20G15"]
 level: undergrad
 summary: 이면체군이 멱영군인 것은 정확히 n 이 2 의 거듭제곱일 때이고, 그때 멱영 단계는 그 지수이다. 세 개 이상의 원소 위의 대칭군과 네 개 이상의 원소 위의 교대군은 멱영군이 아니다. 체 위의 대각성분이 1 인 3 × 3 위삼각행렬의 군은 멱영 단계가 2 이다. 무한 이면체군은 가해군이지만 멱영군이 아니고, 사원수군의 멱영 단계는 2 이다.
-requires: [prime-number, mathematical-induction, prime-power-divisors, group, subgroup, subgroup-examples, normal-subgroup, order-of-an-element, cyclic-subgroup, subgroup-generated-by-a-subset, commutator-subgroup, solvable-group, symmetric-group, alternating-group, cycle-permutation, dihedral-group, subgroups-of-dihedral-group, quaternion-group, infinite-dihedral-group, field, matrix-over-a-ring, matrix-product-over-a-ring, invertible-matrix-over-a-domain, matrix-group-examples, integers-modulo-n, lower-central-series, nilpotent-group, subgroups-and-quotients-of-nilpotent-groups, finite-nilpotent-groups]
+requires: [prime-number, mathematical-induction, prime-power-divisors, group, subgroup, subgroup-examples, normal-subgroup, order-of-an-element, cyclic-subgroup, subgroup-generated-by-a-subset, commutator-subgroup, solvable-group, symmetric-group, alternating-group, cycle-permutation, dihedral-group, subgroups-of-dihedral-group, quaternion-group, infinite-dihedral-group, field, groups-of-order-p-cubed, matrix-group-examples, integers-modulo-n, lower-central-series, nilpotent-group, subgroups-and-quotients-of-nilpotent-groups, finite-nilpotent-groups]
 proof: full
 sources:
   - ref: judson-abstract-algebra
     loc: "3.5절 Exercises, 연습문제 10 (p.41)"
     checked: original
-    note: "출처는 실수를 성분으로 하는 대각성분이 1 인 3 × 3 위삼각행렬의 곱의 식을 적고 이 집합이 군임을 보이게 하며, 이 군을 the Heisenberg group 이라 부른다. (3)의 (i)의 첫 식을 F = ℝ 에서 쓴 것이고, 성분에 붙인 글자의 차례는 이 항목과 다르다."
+    note: "출처는 실수를 성분으로 하는 대각성분이 1 인 3 × 3 위삼각행렬 전체가 군임을 보이게 하며, 이 군을 the Heisenberg group 이라 부른다. (3)에서 F = ℝ 인 경우이다."
   - ref: macdonald-modern-algebra
     loc: "부록 Qualifying Exams, June 2020, Section I: Group Theory, Problem 1 (b), main.ptx:26123–26170"
     checked: original
@@ -33,14 +33,7 @@ added: 2026-12-29
 
 1. (이면체군) $n \ge 3$인 자연수 $n$에 대하여 $D_n$과 $r$은 [[dihedral-group|이면체군]]의 것이라 하자. 모든 자연수 $k$에서 $\operatorname{Lc}_k(D_n) = \langle r^{2^k} \rangle$이다. 따라서 $D_n$이 멱영군인 것은 정확히 $n = 2^k$인 자연수 $k$가 있을 때이고, 그때 $D_n$의 멱영 단계는 $k$이다.
 2. (대칭군과 교대군) $n \ge 3$이면 [[symmetric-group|대칭군]] $S_n$은 멱영군이 아니다. $n \ge 4$이면 [[alternating-group|교대군]] $A_n$은 멱영군이 아니다.
-3. (체 위의 위삼각행렬) $F$가 [[field|체]]이고, $a, b, c \in F$에 대하여
-   $$u(a, b, c) = \begin{pmatrix} 1 & a & c \\ 0 & 1 & b \\ 0 & 0 & 1 \end{pmatrix}$$
-   으로 두자. $\operatorname{UT}_3(F) = \{u(a, b, c) : a, b, c \in F\}$는 군 $GL_3(F)$([[invertible-matrix-over-a-domain|정역 위의 가역행렬]]의 (1)의 (iii))의 [[subgroup|부분군]]이다. $a, b, c, a', b', c' \in F$에 대하여 다음이 성립한다.
-   - (i) $u(a, b, c)u(a', b', c') = u(a + a', b + b', c + c' + ab')$이고 $u(a, b, c)^{-1} = u(-a, -b, ab - c)$이다.
-   - (ii) $u(a, b, c)$와 $u(a', b', c')$의 교환자는 $u(0, 0, ab' - a'b)$이다.
-   - (iii) $Z(\operatorname{UT}_3(F)) = \{u(0, 0, c) : c \in F\}$이고, $\operatorname{UT}_3(F)$는 멱영 단계가 $2$인 멱영군이다.
-
-   $F = \mathbb{R}$이면 $\operatorname{UT}_3(\mathbb{R})$는 [[matrix-group-examples|행렬군의 예]]의 (1)의 하이젠베르크 군이다. $F$가 원소가 $q$개인 유한체이면 $|\operatorname{UT}_3(F)| = q^3$이다.
+3. (체 위의 위삼각행렬) $F$가 [[field|체]]이면 [[groups-of-order-p-cubed|위수 p³인 군]]의 (1)의 군 $\operatorname{UT}_3(F)$는 멱영 단계가 $2$인 멱영군이다. $F = \mathbb{R}$이면 $\operatorname{UT}_3(\mathbb{R})$는 [[matrix-group-examples|닫힌 행렬군인 것과 아닌 것]]의 (1)의 하이젠베르크 군이다.
 4. (무한 이면체군) [[infinite-dihedral-group|무한 이면체군]] $\operatorname{D}_\infty$는 가해군이고 $Z(\operatorname{D}_\infty) = \{e\}$이다. 따라서 멱영군이 아니다.
 5. (사원수군) [[quaternion-group|사원수군]] $Q_8$은 멱영 단계가 $2$인 멱영군이다.
 :::
@@ -50,12 +43,7 @@ Nilpotent groups and the nilpotency class, the terms $\operatorname{Lc}_k(G)$ of
 
 1. (Dihedral groups) For a positive integer $n \ge 3$ let $D_n$ and $r$ be those of the entry on dihedral groups. Then $\operatorname{Lc}_k(D_n) = \langle r^{2^k} \rangle$ for every positive integer $k$. Hence $D_n$ is nilpotent if and only if $n = 2^k$ for some positive integer $k$, and in that case the nilpotency class of $D_n$ is $k$.
 2. (Symmetric and alternating groups) If $n \ge 3$, the symmetric group $S_n$ is not nilpotent. If $n \ge 4$, the alternating group $A_n$ is not nilpotent.
-3. (Upper triangular matrices over a field) Let $F$ be a field, and for $a, b, c \in F$ let $u(a, b, c)$ be the $3 \times 3$ matrix with rows $(1, a, c)$, $(0, 1, b)$, $(0, 0, 1)$. The set $\operatorname{UT}_3(F) = \{u(a, b, c) : a, b, c \in F\}$ is a subgroup of the group $GL_3(F)$. For $a, b, c, a', b', c' \in F$ the following hold.
-   - (i) $u(a, b, c)u(a', b', c') = u(a + a', b + b', c + c' + ab')$ and $u(a, b, c)^{-1} = u(-a, -b, ab - c)$.
-   - (ii) The commutator of $u(a, b, c)$ and $u(a', b', c')$ is $u(0, 0, ab' - a'b)$.
-   - (iii) $Z(\operatorname{UT}_3(F)) = \{u(0, 0, c) : c \in F\}$, and $\operatorname{UT}_3(F)$ is nilpotent of class $2$.
-
-   For $F = \mathbb{R}$, $\operatorname{UT}_3(\mathbb{R})$ is the Heisenberg group of (1) of the examples of matrix groups. If $F$ is a finite field with $q$ elements, then $|\operatorname{UT}_3(F)| = q^3$.
+3. (Upper triangular matrices over a field) If $F$ is a field, the group $\operatorname{UT}_3(F)$ of (1) of the entry on groups of order $p^3$ is nilpotent of class $2$. For $F = \mathbb{R}$, $\operatorname{UT}_3(\mathbb{R})$ is the Heisenberg group of (1) of the examples of matrix groups.
 4. (The infinite dihedral group) The infinite dihedral group $\operatorname{D}_\infty$ is solvable and $Z(\operatorname{D}_\infty) = \{e\}$. Hence it is not nilpotent.
 5. (The quaternion group) The quaternion group $Q_8$ is nilpotent of class $2$.
 :::
@@ -64,7 +52,7 @@ Nilpotent groups and the nilpotency class, the terms $\operatorname{Lc}_k(G)$ of
 
 이면체군에서 회전 $r^l$과 반사의 교환자는 $r^{2l}$입니다. 교환자를 한 번 만들 때마다 회전의 지수가 두 배가 됩니다. 두 배를 거듭해서 $n$의 배수에 이르려면 $n$이 $2$의 거듭제곱이어야 합니다. 이면체군은 모두 가해군이므로([[subgroups-of-dihedral-group|이면체군의 부분군]]의 (5)), 가해군과 멱영군의 차이를 눈으로 보기에 좋은 예입니다. $n$이 $2$의 거듭제곱인 $D_n$들은 멱영 단계가 얼마든지 커질 수 있다는 것도 보여 줍니다.
 
-$\operatorname{UT}_3(F)$에서는 오른쪽 위 구석의 성분만 특별합니다. $a$와 $b$는 그냥 더해지고, 곱의 순서에 따라 달라지는 것은 구석의 $ab'$뿐입니다. 그래서 교환자는 구석만 남은 행렬이고, 구석만 남은 행렬은 모두와 교환됩니다. 단계가 $2$라는 것이 곱셈의 식에서 바로 보입니다.
+$\operatorname{UT}_3(F)$의 교환자는 대각성분 말고는 오른쪽 위 구석만 남은 행렬이고, 그런 행렬은 모두와 교환됩니다. 교환자를 한 번 만들면 중심에 들어가고, 아벨군은 아니므로 단계가 $2$입니다.
 
 $\operatorname{D}_\infty$는 두 배를 거듭해도 $0$이 아닌 정수가 $0$이 되지 않는 경우입니다.
 
@@ -89,15 +77,7 @@ $k$에 대한 귀납을 한다. 모든 교환자는 $r^2$의 거듭제곱이고 
 
 **(2)** 유한군이므로 [[finite-nilpotent-groups|유한 멱영군의 판정]]의 (1)의 (vi)를 쓴다. $n \ge 3$이면 $S_n$에서 $\sigma = (1\ 2\ 3)$과 $\tau = (1\ 2)$의 위수는 $3$과 $2$이고 서로소이다. $\sigma\tau$는 $1$을 $3$으로, $\tau\sigma$는 $1$을 $1$로 보내므로 $\sigma\tau \ne \tau\sigma$이다. $n \ge 4$이면 $A_n$에서 $\sigma$와 $\tau' = (1\ 2)(3\ 4)$의 위수는 $3$과 $2$이고, $\sigma\tau'$은 $1$을 $3$으로, $\tau'\sigma$는 $1$을 $1$로 보낸다.
 
-**(3)** [[matrix-product-over-a-ring|환 위의 행렬의 곱과 전치]]의 정의에 따라 곱을 계산하면 $(1, 2)$ 성분은 $a' + a$, $(2, 3)$ 성분은 $b' + b$, $(1, 3)$ 성분은 $c' + ab' + c$이고 나머지는 $1$과 $0$이므로 (i)의 첫 식이 나온다. 따라서
-$$\begin{aligned} &u(a, b, c)u(-a, -b, ab - c) \\ &\quad = u(0, 0, c + ab - c - ab) = I_3 \end{aligned}$$
-이고, 순서를 바꾼 곱의 셋째 자리도 $(ab - c) + c + (-a)b = 0$이므로 $u(-a, -b, ab - c)$는 $u(a, b, c)$의 역행렬이다. 그러므로 $\operatorname{UT}_3(F)$는 $GL_3(F)$의 부분집합이고, $I_3 = u(0, 0, 0)$을 품으며, 곱과 역원에 닫혀 있어 부분군이다.
-
-*(ii).* $x = u(a, b, c)$, $y = u(a', b', c')$, $z = u(0, 0, ab' - a'b)$라 하자. (i)에 의해 $yx = u(a + a', b + b', c + c' + a'b)$이고 $z(yx) = u(a + a', b + b', c + c' + ab') = xy$이다. 따라서 $xyx^{-1}y^{-1} = z$이다.
-
-*(iii).* $u(a, b, c)$가 중심에 속하는 것은 (ii)에 의해 정확히 모든 $a', b' \in F$에서 $ab' - a'b = 0$일 때이다. $a = b = 0$이면 성립한다. 거꾸로 성립하면 $(a', b') = (0, 1)$에서 $a = 0$, $(a', b') = (1, 0)$에서 $b = 0$이다. (ii)에 의해 모든 교환자가 중심에 들므로 멱영군의 (3)에 의해 멱영 단계는 $2$ 이하이다. $u(1, 0, 0)$과 $u(0, 1, 0)$의 교환자는 $u(0, 0, 1) \ne I_3$이므로 $\operatorname{UT}_3(F)$는 아벨군이 아니고, 멱영군의 (3)에 의해 단계는 $1$ 이하가 아니다.
-
-$F = \mathbb{R}$이면 두 집합은 같은 행렬들의 집합이고 곱도 실행렬의 곱으로 같다. $u(a, b, c)$는 성분에서 $a$, $b$, $c$가 정해지므로 서로 다른 세 순서쌍은 서로 다른 행렬을 주고, $|F| = q$이면 원소는 $q^3$개이다.
+**(3)** 위수 $p^3$인 군의 (1)의 (ii)와 (iii)에 의해 $\operatorname{UT}_3(F)$의 모든 교환자는 중심에 들고 $\operatorname{UT}_3(F)$는 아벨군이 아니다. 멱영군의 (3)에 의해 멱영 단계는 $2$ 이하이고 $1$ 이하가 아니다. $F = \mathbb{R}$이면 두 집합은 같은 행렬들의 집합이고 곱도 실행렬의 곱으로 같다.
 
 **(4)** 무한 이면체군의 (6)을 $n = 1$에 쓰면 $\langle \tau \rangle$는 $\operatorname{D}_\infty$의 정규부분군이고 $\operatorname{D}_\infty / \langle \tau \rangle$는 원소가 $2$개이므로 아벨군이다. $\langle \tau \rangle$는 순환군이므로 아벨군이다. 따라서 $\{e\}, \langle \tau \rangle, \operatorname{D}_\infty$는 가해열이다. 그 항목의 (2)에 의해 정수 $k$에서 $\sigma\tau^k = \tau^{-k}\sigma$이고, $k \ne 0$이면 $\tau^k\sigma \ne \tau^{-k}\sigma$이므로 $\tau^k$은 $\sigma$와 교환되지 않는다. 또 $\tau(\tau^k\sigma) = \tau^{k+1}\sigma$와 $(\tau^k\sigma)\tau = \tau^{k-1}\sigma$는 다르므로 $\tau^k\sigma$는 $\tau$와 교환되지 않는다. 따라서 중심은 $\{e\}$이고, $\operatorname{D}_\infty \ne \{e\}$이므로 멱영군의 (5)에 의해 멱영군이 아니다.
 
@@ -117,7 +97,7 @@ $16 = 2^4$이므로 $D_{16}$은 멱영 단계가 $4$입니다. 하강 중심열�
 ## 확인 질문
 
 :::check[$p$가 소수이면 원소가 $p^3$개이고 아벨군이 아닌 군이 있는가?]
-있습니다. $\mathbb{Z}_p$는 원소가 $p$개인 체이므로 $\operatorname{UT}_3(\mathbb{Z}_p)$는 원소가 $p^3$개이고, (3)에 의해 아벨군이 아닙니다. $p = 2$여도 됩니다. $u(1, 0, 0)$과 $u(0, 1, 0)$의 교환자 $u(0, 0, 1)$은 $\mathbb{Z}_2$ 위에서도 단위행렬이 아닙니다.
+있습니다. $\mathbb{Z}_p$는 원소가 $p$개인 체이므로 $\operatorname{UT}_3(\mathbb{Z}_p)$는 원소가 $p^3$개이고, (3)에 의해 멱영 단계가 $2$이므로 아벨군이 아닙니다. $p = 2$여도 됩니다.
 :::
 
 :::check[멱영 단계가 정확히 $5$인 유한군의 예를 들어 보라.]
