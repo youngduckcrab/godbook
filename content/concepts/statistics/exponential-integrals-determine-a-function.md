@@ -11,9 +11,9 @@ requires: [statistical-model, integral-on-an-open-set, probability-density-on-an
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "10.2절 Main Theorems and Proofs, Theorem 10.7 의 Idea of proof (p.78)"
+    loc: "10.2절 Main Theorems and Proofs, Theorem 10.7 의 Idea of proof (p.78); 10.3절 Worked Examples, Example 10.11 (p.79); 11.2절 Main Theorems and Proofs, Theorem 11.8 의 증명 (p.84)"
     checked: original
-    note: "출처는 지수족의 완비성을 증명의 뼈대로만 적는다. g 의 양의 부분과 음의 부분의 라플라스 변환이 열린집합에서 같다는 데까지 가고, 거기서 두 함수가 같다는 것은 라플라스 변환의 유일성(해석적 확장)을 다른 책에서 인용한다. 이 항목은 그 자리에 쓸 사실을 이 사이트의 합과 적분으로 진술하고 증명한다. 복소함수의 해석적 확장 대신, 실수 지수의 멱급수 전개로 코사인과 사인을 곱한 적분이 0 임을 얻고 삼각다항식으로 근사한다."
+    note: "출처는 지수족의 완비성을 증명의 뼈대로만 적는다. g 의 양의 부분과 음의 부분의 라플라스 변환이 열린집합에서 같다는 데까지 가고, 거기서 두 함수가 같다는 것은 라플라스 변환의 유일성(해석적 확장)을 다른 책에서 인용한다. 이 항목은 그 자리에 쓸 사실을 이 사이트의 합과 적분으로 진술하고 증명한다. 복소함수의 해석적 확장 대신, 실수 지수의 멱급수 전개로 코사인과 사인을 곱한 적분이 0 임을 얻고 삼각다항식으로 근사한다. 예시 '유한 합에서는 다항식의 계수' 는 Example 10.11 이 이항분포의 완비성을 보이는 방법, 곧 열린구간에서 0 인 다항식의 계수가 모두 0 이라는 것과 같은 발상이다. Theorem 11.8 의 증명은 h(x)exp(η·t(x)) 의 적분을 적분 안에서 미분하고 그래도 되는 까닭은 적지 않는다. (2)가 한 모수에서 그 까닭을 준다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

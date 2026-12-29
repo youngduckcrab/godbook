@@ -11,13 +11,17 @@ requires: [discrete-probability-space, random-variable-and-its-distribution, ind
 proof: full
 sources:
   - ref: grinstead-snell-introduction-to-probability
-    loc: "5.2절 Important Densities, Example 5.10 (p.216–218); 7.2절 Sums of Continuous Random Variables, Example 7.8 (p.297)"
+    loc: "5.2절 Important Densities, Example 5.10 (p.216–218); 7.2절 Sums of Continuous Random Variables, Example 7.8 (p.297), Exercise 15 (p.303)"
     checked: original
-    note: "출처 Example 7.8 은 공정한 주사위라는 가설을 V 의 값이 카이제곱분포에서 드물게 큰 값이면 기각하고, 가설이 참일 때 나올 값의 95% 보다 크면 기각한다고 적는다. Example 5.10 은 같은 방법을 두 특성이 독립인가 하는 물음에 쓰고 5% 의 기준값을 표에서 찾는다. 이 항목은 기각할 확률의 극한을 증명하고, 두 특성의 독립은 다루지 않는다."
+    note: "출처 Example 7.8 은 공정한 주사위라는 가설을 V 의 값이 카이제곱분포에서 드물게 큰 값이면 기각하고, 가설이 참일 때 나올 값의 95% 보다 크면 기각한다고 적는다. Example 5.10 은 같은 방법을 두 특성이 독립인가 하는 물음에 쓰고 5% 의 기준값을 표에서 찾는다. 이 항목은 기각할 확률의 극한을 증명하고, 두 특성의 독립은 다루지 않는다. Exercise 15 는 동전이 공정하다는 가설의 통계량을 공정한 동전과 앞면의 확률이 1/3 인 동전에서 모의실험하게 한다. (2)와 (3)의 두 경우에 해당한다."
   - ref: guney-theory-of-statistics
-    loc: "15.3절 Worked Examples, Example 15.10 (p.125); 15.4.3 Multinomial Goodness of Fit (p.126–127)"
+    loc: "15.3절 Worked Examples, Example 15.10 (p.125); 15.4.3 Multinomial Goodness of Fit (p.126–127); 15.4.4 Real Data: Deaths by Horse Kick in the Prussian Army (p.127)"
     checked: original
-    note: "출처 Example 15.10 은 칸의 확률이 정해진 값이라는 가설에서 피어슨의 통계량이 자유도 k − 1 의 카이제곱분포로 분포수렴한다고 적고, 가설이 모수 s 개를 추정하게 하면 자유도가 k − 1 − s 가 된다고 적는다. 15.4.3 은 기대 도수가 작을 때의 어림을 모의실험으로 본다. 이 항목은 칸의 확률이 모두 정해진 가설만 다룬다."
+    note: "출처 Example 15.10 은 칸의 확률이 정해진 값이라는 가설에서 피어슨의 통계량이 자유도 k − 1 의 카이제곱분포로 분포수렴한다고 적고, 가설이 모수 s 개를 추정하게 하면 자유도가 k − 1 − s 가 된다고 적는다. 15.4.3 은 기대 도수가 작을 때의 어림을 모의실험으로 본다. 반례 '표본이 작으면 기각할 확률은 $\\alpha$가 아니다' 도 표본이 작을 때의 차이를 다룬다. 15.4.4 는 칸으로 묶지 않은 자료에서 모수를 추정하면 극한이 k − 1 − s 의 카이제곱분포와 꼭 같지는 않다고 적는다. 이 항목은 칸의 확률이 모두 정해진 가설만 다루고, 비고 '칸의 확률에 모르는 모수가 있을 때' 에서 그 까닭을 말한다."
+  - ref: statproofbook
+    loc: "P/mult-test"
+    checked: original
+    note: "칸의 확률이 정해진 값이라는 같은 가설을, 관측된 도수보다 확률이 크지 않은 도수들의 다항분포 확률을 더해 유의수준과 견주는 방법으로 검정한다. 카이제곱분포의 극한을 쓰지 않는 방법이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

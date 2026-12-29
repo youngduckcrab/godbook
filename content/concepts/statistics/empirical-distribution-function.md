@@ -11,13 +11,13 @@ requires: [function, finite-set, number-of-elements-is-unique, real-number-arith
 proof: full
 sources:
   - ref: statproofbook
-    loc: "D/ecdf"
+    loc: "D/ecdf, P/ecdf-mompwc"
     checked: original
-    note: "D/ecdf 는 관측값 n 개 가운데 t 이하인 것의 비율로 F_n(t) 를 정의하고, 관측값을 확률변수로 바꾸면 F_n 이 확률적인 함수가 된다고 적는다. 관측이 독립이 아니거나 분포가 달라도 정의된다는 것도 적는다."
+    note: "D/ecdf 는 관측값 n 개 가운데 t 이하인 것의 비율로 F_n(t) 를 정의하고, 관측값을 확률변수로 바꾸면 F_n 이 확률적인 함수가 된다고 적는다. 관측이 독립이 아니거나 분포가 달라도 정의된다는 것도 적는다. P/ecdf-mompwc 는 독립이고 같은 분포를 갖는 관측에서 F_n(x) 의 평균과 분산을 지시함수의 합으로 구하고, 체비쇼프 부등식으로 1/(4nε²) 의 어림과 점마다의 확률수렴을 얻는다. (2), (3)의 분산, (4), (5)의 F̂ₙ 에 관한 부분과 같은 진술이고 증명의 길도 같다."
   - ref: guney-theory-of-statistics
-    loc: "2.1절 Definitions, Definition 2.7 (p.10); 2.2절 Main Theorems and Proofs, Theorem 2.17 의 증명 (p.12)"
+    loc: "2.1절 Definitions, Definition 2.7 (p.10); 2.2절 Main Theorems and Proofs, Theorem 2.17 의 증명, Remark 2.18 (p.12); 18.1절 Definitions, Definition 18.1 (p.149)"
     checked: original
-    note: "Definition 2.7 은 같은 식으로 경험분포함수를 정의하고, 점 하나를 정하면 nF̂ₙ(x) 가 이항분포를 따른다고 적는다(그 자리에 증명은 없다). (3)이 그것이다. Theorem 2.17 의 증명은 부등호가 < 인 비율도 함께 쓰는데, 이 항목은 그것을 따로 이름 붙여 같은 성질을 적는다. (4)는 체비쇼프 부등식으로 얻는다."
+    note: "Definition 2.7 은 같은 식으로 경험분포함수를 정의하고, 점 하나를 정하면 nF̂ₙ(x) 가 이항분포를 따른다고 적는다(그 자리에 증명은 없다). (3)이 그것이다. Theorem 2.17 의 증명은 부등호가 < 인 비율도 함께 쓰는데, 이 항목은 그것을 따로 이름 붙여 같은 성질을 적는다. Remark 2.18 은 점마다의 수렴이 큰 수의 법칙에서 바로 나온다고 적는다. (5)는 이것을 확률수렴으로 말한 것이다. Definition 18.1 은 경험분포를 관측값마다 1/n 의 무게를 주는 이산 분포라고 한다. (1)과 같은 관점이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

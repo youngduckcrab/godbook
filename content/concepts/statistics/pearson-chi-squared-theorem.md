@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "2절이 통계량과 그 극한 분포를 진술하고, 3절이 같은 정리의 여러 증명을 모은다. 3.3절은 표준화한 도수의 벡터에 여러 변수의 중심극한정리를 쓰고, 그 공분산행렬의 고윳값이 1 이 k − 1 개, 0 이 한 개라는 것을 계산해 회전으로 좌표 하나를 없앤다. 이 항목은 고윳값을 계산하지 않고 성분이 √pᵢ 인 단위벡터를 정규직교 기저로 늘리며, 회전한 좌표를 처음부터 시행마다의 벡터의 합으로 써서 공분산이 단위행렬인 중심극한정리를 바로 쓴다. (1)의 기댓값은 도수의 분산에서 계산한다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "7.2절 Sums of Continuous Random Variables, Chi-Squared Density (p.296–297), Example 7.8 (p.297)"
+    loc: "7.2절 Sums of Continuous Random Variables, Chi-Squared Density (p.296–297), Example 7.8 (p.297), Exercise 15 (p.303); 5.2절 Important Densities, Example 5.10 (p.217)"
     checked: original
-    note: "출처는 V = Σ(oₓ − n·m(x))²/(n·m(x)) 가 n 이 크면 근사적으로 자유도가 결과의 개수보다 하나 작은 카이제곱분포를 따른다고 적고, 증명은 책의 범위를 넘는다고 한다. Example 7.8 은 주사위를 60 번 던진 자료로 계산하고, 직관의 도수는 그 자료(Table 7.1)이다."
+    note: "출처는 V = Σ(oₓ − n·m(x))²/(n·m(x)) 가 n 이 크면 근사적으로 자유도가 결과의 개수보다 하나 작은 카이제곱분포를 따른다고 적고, 증명은 책의 범위를 넘는다고 한다. Example 7.8 은 주사위를 60 번 던진 자료로 계산하고, 직관의 도수는 그 자료(Table 7.1)이다. Example 5.10 은 기대가 10 인 칸의 18 이 기대가 50 인 칸의 58 보다 놀랍다는 것으로 기대 도수로 나누는 까닭을 설명한다. 직관의 설명과 같은 발상이다. Exercise 15 는 칸이 둘이고 기대 도수가 모두 n/2 인 동전 던지기에서 자유도 1 의 카이제곱분포를 모의실험으로 확인하게 한다. (4)와 예시 '동전 네 번' 과 같은 통계량이다."
+  - ref: guney-theory-of-statistics
+    loc: "15.3절 Worked Examples, Example 15.10 (p.125); 15.4.3 Multinomial Goodness of Fit (p.126–127)"
+    checked: original
+    note: "Example 15.10 은 다항분포를 따르는 도수에서 피어슨의 통계량이 자유도 k − 1 의 카이제곱분포로 분포수렴한다고 증명 없이 적는다. (3)의 꼴이다. 15.4.3 의 모의실험은 칸이 넷이고 n = 40 일 때 통계량의 평균을 이론값 3 과 견준다. (1)의 기댓값 k − 1 이 그 값이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

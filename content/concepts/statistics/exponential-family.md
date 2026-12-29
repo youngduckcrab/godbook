@@ -12,7 +12,7 @@ sources:
   - ref: guney-theory-of-statistics
     loc: "9.1절 Definitions, Definition 9.4 (p.70); 9.2절 Theorem 9.7 (p.71); 9.3절 Example 9.13 (p.73)"
     checked: original
-    note: "Definition 9.4 는 h(x)c(θ) 에 지수함수를 곱한 꼴로 k모수 지수족을 정하고, 새 모수로 고쳐 쓴 꼴을 natural (canonical) form, 그 함수 A 를 log-partition function 이라 한다. 이 항목은 A 를 K 로 쓴다. (3)과 (2)의 합이 충분통계량이라는 부분은 Theorem 9.7 의 앞 문장이다. Example 9.13 의 표는 이항, 포아송, 지수, 정규, 감마, 베타 분포의 자연모수와 통계량을 적는다. 감마 분포를 표는 h = 1, η 의 첫 성분 α − 1 로 쓰고, 이 항목은 h(x) = 1/x, 첫 성분 a 로 쓴다. 두 꼴은 같은 밀도를 준다. 받침이 모수에 따라 달라지는 균등분포가 지수족이 아니라는 말도 그 자리에 있다."
+    note: "Definition 9.4 는 h(x)c(θ) 에 지수함수를 곱한 꼴로 k모수 지수족을 정하고, 새 모수로 고쳐 쓴 꼴을 natural (canonical) form, 그 함수 A 를 log-partition function 이라 한다. 이 항목은 A 를 K 로 쓴다. (3)과 (2)의 합이 충분통계량이라는 부분은 Theorem 9.7 의 앞 문장이다. Example 9.13 의 표는 이항, 포아송, 지수, 정규, 감마, 베타 분포의 자연모수와 통계량을 적는다. 표에는 h 의 칸이 없다. 감마 분포에서 표는 자연모수의 첫 성분을 α − 1 로 쓰고, 이 항목은 h(x) = 1/x 로 두어 첫 성분을 a 로 쓴다. 두 꼴은 같은 밀도를 준다. 그 자리에는 받침이 모수에 따라 달라지는 분포가 지수족이 아니라는 말도 있고 구간 (0, θ) 위의 균등분포를 예로 든다. 반례 '받침이 모수에 따라 달라지는 균등분포' 와 같은 대상이다."
   - ref: guney-theory-of-statistics
     loc: "11.2절 Theorem 11.8 (p.84)"
     checked: original

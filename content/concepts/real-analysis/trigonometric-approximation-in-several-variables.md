@@ -11,9 +11,9 @@ requires: [function, real-function-space, recursion-theorem, well-ordering-princ
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.7절 The Stone–Weierstrass Theorem, Theorem 11.7.12 (p.185), Theorem 11.7.16 (p.188), Example 11.7.17 (p.189), Exercise 11.7.8 (p.190)"
+    loc: "11.7절 The Stone–Weierstrass theorem, Theorem 11.7.16 (p.188), Example 11.7.17 (p.189), Exercise 11.7.8 (p.190); 11.8.1 Trigonometric polynomials (p.192); 11.8.5 Localization 의 끝 (p.203)"
     checked: original
-    note: "Exercise 11.7.8 은 양 끝값이 같은 연속함수 [−π, π] → ℂ 를 복소 지수함수의 유한 합으로 고르게 근사하는 문제이고, (3)에서 k = 1 인 경우와 닿아 있다. Example 11.7.17 은 [0, 1] × [0, 1] 위의 연속함수를 f_j(x)g_j(y) 꼴의 유한 합으로 고르게 근사할 수 있다는 것을 복소함수의 스톤–바이어슈트라스 정리(Theorem 11.7.16)에서 얻는다. 이 항목의 증명은 스톤–바이어슈트라스 정리를 쓰지 않고, 한 변수의 근사와 모자 모양의 함수로 변수의 개수에 대한 귀납을 한다. 모든 점에서의 |P| ≤ H + ε 는 P 의 주기에서 나온다."
+    note: "Exercise 11.7.8 은 양 끝값이 같은 연속함수 [−π, π] → ℂ 를 복소 지수함수의 유한 합으로 고르게 근사하는 문제이고, (3)에서 k = 1 인 경우와 닿아 있다. Example 11.7.17 은 [0, 1] × [0, 1] 위의 연속함수를 f_j(x)g_j(y) 꼴의 유한 합으로 고르게 근사할 수 있다는 것을 복소함수의 스톤–바이어슈트라스 정리(Theorem 11.7.16)에서 얻는다. 이 항목의 증명은 스톤–바이어슈트라스 정리를 쓰지 않고, 한 변수의 근사와 모자 모양의 함수로 변수의 개수에 대한 귀납을 한다. (3)의 (ii)의 |P| ≤ H + ε 는 P 의 주기에서 나온다. 11.8.1 은 한 변수의 삼각다항식을 상수와 cos(nx), sin(nx) 의 유한 일차결합으로 정하고, x 의 눈금을 바꾸면 다른 주기로 쓸 수 있다고 적는다. 11.8.5 의 끝은 양 끝값이 같은 연속함수를 삼각다항식으로 고르게 근사할 수 있다고 다시 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

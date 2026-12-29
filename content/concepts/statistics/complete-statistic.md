@@ -14,9 +14,17 @@ sources:
     checked: original
     note: "Definition 10.1 은 모든 가측함수 g 에 대하여, 모든 θ 에서 g(T) 의 기댓값이 0 이면 모든 θ 에서 g(T) = 0 일 확률이 1 이라는 것으로 완비를 정의하고, 유계인 g 에만 요구하는 것을 boundedly complete 라 한다. 이 항목은 측도를 쓰지 않으므로, 이산형에서는 모든 함수 g 를, 연속형에서는 T 가 밀도를 가진다고 두고 상자마다 적분가능한 g 를 쓰며, 결론을 |g(T)| 의 기댓값의 식이 0 이라는 것으로 적는다. Remark 10.2 는 완비를 T 의 분포족이 충분히 많다는 뜻으로 풀이한다."
   - ref: guney-theory-of-statistics
-    loc: "10.3절 Worked Examples, Example 10.11, Example 10.13 (p.79), Example 10.15 (p.80)"
+    loc: "10.3절 Worked Examples, Example 10.11, Example 10.13 (p.79), Example 10.15 (p.80); 10.4.3 Checking the Characterisation of the UMVUE (p.81)"
     checked: original
-    note: "(5)의 (i)은 Example 10.11 처럼 성공과 실패의 확률의 비를 변수로 하는 다항식을 쓰고, 모수가 유한 개일 때의 판정을 더한다. (5)의 (iii)은 Example 10.13 의 최댓값의 완비성이다. 출처는 르베그의 미분정리를 쓰고, 이 항목은 두 끝점의 적분의 차를 모든 구간에서 견준다. Example 10.15 는 구간 (θ, θ + 1) 위의 균등분포에서 최솟값과 최댓값의 쌍이 완비가 아니라는 것을 범위의 평균으로 보인다. 반례 '이웃한 두 정수 위의 균등 분포' 는 정수 위의 비슷한 모형에서 부호가 번갈아 바뀌는 함수를 쓴다."
+    note: "(5)의 (i)은 Example 10.11 처럼 성공과 실패의 확률의 비를 변수로 하는 다항식을 쓰고, 모수의 값이 n + 1 개 이상인 것이 완비일 필요충분조건이라고 진술한다. (5)의 (iii)은 Example 10.13 의 최댓값의 완비성이다. 출처는 르베그의 미분정리를 쓰고, 이 항목은 두 끝점의 적분의 차를 모든 구간에서 견준다. Example 10.15 는 구간 (θ, θ + 1) 위의 균등분포에서 최솟값과 최댓값의 쌍이 완비가 아니라는 것을 범위의 평균으로 보인다. 반례 '이웃한 두 정수 위의 균등 분포' 는 정수 위의 비슷한 모형에서 부호가 번갈아 바뀌는 함수를 쓴다. 10.4.3 은 베르누이 표본에서 처음 두 관측값의 차가 0 의 불편추정량이라는 것을 쓴다. 예시 '동전을 두 번 던진 기록과 앞면의 횟수' 의 g 와 같은 함수이다."
+  - ref: guney-theory-of-statistics
+    loc: "10.2절 Main Theorems and Proofs, Theorem 10.5 의 증명의 Uniqueness 부분 (p.77)"
+    checked: original
+    note: "T 의 함수인 두 불편추정량의 차의 기댓값이 모든 모수에서 0 이므로 완비에 의해 두 함수가 확률 1 로 같다는 것이다. (2)와 같은 논증이다."
+  - ref: guney-theory-of-statistics
+    loc: "7.7절 Exercises, Exercise 7.2 (p.61)와 부록 B 의 풀이 (p.224–225)"
+    checked: original
+    note: "포아송 관측값 하나에서 불편추정량이 하나뿐이라는 것을 멱급수의 계수가 하나로 정해진다는 것으로 보인다. (5)의 (ii)의 증명과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

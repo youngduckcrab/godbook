@@ -11,13 +11,17 @@ requires: [exponential-family, complete-statistic, exponential-integrals-determi
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "10.2절, Theorem 10.7 과 'Idea of proof' (p.78)"
+    loc: "10.2절 Main Theorems and Proofs, Theorem 10.7 과 'Idea of proof' (p.78)"
     checked: original
     note: "Theorem 10.7 은 자연모수의 값 전체가 공집합이 아닌 열린집합을 포함하는 k모수 지수족에서 뽑은 표본에서 통계량의 합이 완비이고 충분하다는 것이다. 출처는 라플라스 변환의 유일성으로 가는 증명의 뼈대만 적고 자세한 것은 다른 책에 맡긴다. 이 항목은 앞의 항목 '지수함수를 곱한 적분이 함수를 정한다' 로 끝까지 증명한다. 연속형에서는 통계량이 밀도를 가진다고 가정하고, 충분하다는 것은 이산형에서만 진술한다."
   - ref: guney-theory-of-statistics
-    loc: "10.3절, Example 10.14 (p.79)"
+    loc: "10.3절 Worked Examples, Example 10.14 (p.79)"
     checked: original
     note: "정규표본에서 합과 제곱의 합의 쌍, 따라서 표본평균과 표본분산의 쌍이 완비이고 충분하다는 것을 Theorem 10.7 에서 얻는다. (4)는 그 가운데 완비성을, 모든 관측값이 같은 점을 뺀 표본공간에서 말한다."
+  - ref: guney-theory-of-statistics
+    loc: "10.7절 Exercises, Exercise 10.1, Exercise 10.3 (p.82)과 부록 B 의 풀이 (p.227)"
+    checked: original
+    note: "Exercise 10.3 은 평균이 θ, 분산이 θ² 인 정규표본에서 표본평균과 표본분산의 쌍이 최소충분이지만 완비가 아님을 보이는 문제이다. 풀이는 반례 '표준편차가 평균과 같은 정규분포' 와 같은 함수를 쓰고, 자연모수가 평면의 곡선을 그려 열린집합을 포함하지 않는다고 적는다. Exercise 10.1 의 풀이는 지수표본의 합이 감마분포를 따르는 완비 충분통계량이라는 데서 시작한다. 예시 '지수밀도의 표본' 과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,25 @@ requires: [lehmann-scheffe-theorem, completeness-of-exponential-families, expone
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "10.3절, Example 10.11–10.14, 10.16 (p.79–80); 9.3절, Example 9.14 (p.73)"
+    loc: "10.3절 Worked Examples, Example 10.11–10.14 (p.79), Example 10.16 (p.80); 9.3절 Worked Examples, Example 9.14 (p.73)"
     checked: original
-    note: "이항 표본의 p 와 p(1−p), 균등분포의 최댓값, 정규표본의 표본평균과 표본분산, 포아송 표본에서 값이 k 일 확률의 최소분산 불편추정량을 레만–셰페 정리로 얻는다. (1), (2)의 a = −1 인 경우, (3)의 추정량은 이것과 같다. (5)는 출처가 완비와 레만–셰페 정리로 얻은 것을, 균등분포의 식에서 바로 증명한 것이다. (4)의 지수표본은 감마밀도의 적률로 계산했다."
+    note: "이항 표본의 p 와 p(1−p), 균등분포의 최댓값, 정규표본의 표본평균과 표본분산, 포아송 표본에서 값이 k 일 확률의 최소분산 불편추정량을 레만–셰페 정리로 얻는다. (1)의 (i)과 (ii), (2)의 (ii)에서 a = −1 인 경우, (3)의 추정량은 이것과 같다. 예시 '포아송 표본에서 값이 1 일 확률' 은 Example 10.16 에서 k = 1 인 경우이다. 출처는 조건부 확률로 얻고 이 항목은 평균을 계산해 확인한다. (5)는 출처가 완비와 레만–셰페 정리로 얻은 것을, 균등분포의 식에서 바로 증명한 것이다."
   - ref: guney-theory-of-statistics
-    loc: "10.2절, Remark 10.6 (p.78)"
+    loc: "10.2절 Main Theorems and Proofs, Remark 10.6 (p.78)"
     checked: original
     note: "완비 충분통계량의 함수 가운데 평균이 맞는 것을 찾는 길과, 아무 불편추정량이나 조건부 기댓값으로 고치는 길을 견준다. 이 항목의 (1)–(4)는 앞의 길로 간다."
+  - ref: guney-theory-of-statistics
+    loc: "10.7절 Exercises, Exercise 10.1 (p.82)과 부록 B 의 풀이 (p.227); 8.3절 Worked Examples, Example 8.14 (p.66)"
+    checked: original
+    note: "Exercise 10.1 은 지수표본에서 λ 와 1/λ 의 최소분산 불편추정량을 묻고, 풀이의 답은 (4)의 (i), (ii)의 추정량과 같다. Example 8.14 는 합의 역수와 그 제곱의 평균에서 λ 의 추정량이 불편이고 분산이 λ²/(n − 2) 임을 얻는다. (4)의 (ii)와 같은 계산이다."
+  - ref: guney-theory-of-statistics
+    loc: "7.7절 Exercises, Exercise 7.1, Exercise 7.2 (p.61)와 부록 B 의 풀이 (p.224–225); 10.5절 Comments and Notes, Remark 10.17 (p.81–82); 7.3절 Worked Examples, Example 7.15 (p.58)"
+    checked: original
+    note: "Exercise 7.2 는 포아송 관측값 하나에서 exp(−2λ) 의 불편추정량이 (−1)^X 뿐임을 보이고 왜 불합리한지 묻는 문제이며, 풀이는 그 평균제곱오차 1 − exp(−4λ) 를 편향이 있는 추정량 exp(−2X) 의 것과 견준다. (2)의 (iii)과 같고, 반례 '상수보다 못한 최소분산 불편추정량' 은 상수 0 과 견준다. Exercise 7.1 의 풀이는 포아송 표본의 표본평균이 λ 의 최소분산 불편추정량이라고 적는다((2)의 (i)). Remark 10.17 은 최소분산 불편추정량이 평균제곱오차에서 질 수 있다는 것을 Example 7.15 의 표본분산으로 든다. 반례 '분산이 가장 작아도 평균제곱오차가 가장 작지는 않다' 와 같은 대상이다."
+  - ref: guney-theory-of-statistics
+    loc: "7.3절 Worked Examples, Example 7.16, Example 7.18 (p.58); 9.7절 Exercises, Exercise 9.3 (p.75)과 부록 B 의 풀이 (p.226); 18.7절 Exercises, Exercise 18.4 (p.159)와 부록 B 의 풀이 (p.233)"
+    checked: original
+    note: "Example 7.16 은 구간 (0, θ) 위의 균등분포에서 표본평균의 두 배와 최댓값으로 만든 추정량들의 평균제곱오차를 견준다. 예시 '균등분포에서 두 추정량의 분산' 과 같은 두 추정량이 들어 있다. Example 7.18 은 이항분포에서 추정량의 기댓값이 차수가 n 이하인 다항식이라는 것으로 1/p 의 불편추정량이 없음을 보인다. 확인 질문 '베르누이 표본에서 불편추정량이 있는 양은 어떤 것인가요?' 와 (1)의 (iii)이 같은 발상이다. Exercise 9.3 은 베르누이 표본에서 p² 의 추정량을 처음 두 관측값의 곱에서 얻는다. Exercise 18.4 와 풀이는 정규표본에서 μ² 의 최소분산 불편추정량으로 확인 질문 '정규표본에서 μ² 의 최소분산 불편추정량은 무엇인가요?' 의 답과 같은 식을 준다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

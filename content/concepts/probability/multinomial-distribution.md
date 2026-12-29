@@ -14,6 +14,10 @@ sources:
     loc: "D/mult, P/mult-pmf, P/mult-mean, P/mult-marg, P/mult-cov, P/bin-mult"
     checked: original
     note: "D/mult 는 다항분포를 서로 독립인 n 번의 시행에서 k 개의 칸마다 나온 관측의 수로 정의하고, P/mult-pmf 는 순서가 있는 결과 하나의 확률에 다항계수를 곱해 (2)의 식을 얻는다. 이 항목은 같은 식을 시행 횟수에 대한 귀납으로 증명하고, 도수의 분포라는 것에서 값의 합이 1 이라는 것도 얻는다. P/mult-marg 는 성분 하나가 이항분포를 따른다는 것을, P/mult-mean 은 평균을, P/mult-cov 는 공분산을 다룬다. (4)의 증명은 P/mult-cov 처럼 도수를 지시확률변수의 합으로 쓰고 공분산을 펼친다. P/bin-mult 는 k = 2 인 다항분포가 이항분포라는 것이다."
+  - ref: guney-theory-of-statistics
+    loc: "부록 A.3 Multivariate Distributions (p.218)"
+    checked: original
+    note: "다항분포의 확률의 식과 성분의 평균, 분산, 공분산을 증명 없이 표로 적는다. (2), (3), (4)의 식과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,9 @@ requires: [function, finite-set, well-ordering-principle, real-number-arithmetic
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "2.2절 Main Theorems and Proofs, Definition 2.6 (p.9), Theorem 2.17 과 그 증명 (p.11–12)"
+    loc: "2.2절 Main Theorems and Proofs, Definition 2.6 (p.9), Theorem 2.17 과 그 증명 (p.11–12); 2.7절 Exercises, Exercise 2.4 (p.16)"
     checked: original
-    note: "Theorem 2.17 은 하나의 확률공간 위의 무한 독립열에 대하여 Dₙ 이 확률 1 로 0 으로 수렴한다고 진술하고, F 의 값을 k 등분하는 분위수를 격자로 잡아 유한 개의 점에 강한 큰 수의 법칙을 쓴다. 이 항목의 증명은 같은 격자를 쓰되, 유한 개의 점에 체비쇼프 부등식을 써서 (2)와 (3)의 부등식을 얻고 확률수렴으로 진술한다. 출처는 Dₙ 이 ε 보다 클 확률이 2exp(−2nε²) 이하라는 드보레츠키–키퍼–울포위츠 부등식도 적지만 증명하지 않으며, 이 항목은 그것을 쓰지 않는다."
+    note: "Theorem 2.17 은 하나의 확률공간 위의 무한 독립열에 대하여 Dₙ 이 확률 1 로 0 으로 수렴한다고 진술하고, F 의 값을 k 등분하는 분위수를 격자로 잡아 유한 개의 점에 강한 큰 수의 법칙을 쓴다. 이 항목의 증명은 같은 격자를 쓰되, 유한 개의 점에 체비쇼프 부등식을 써서 (2)와 (3)의 부등식을 얻고 확률수렴으로 진술한다. 출처는 Dₙ 이 ε 보다 클 확률이 2exp(−2nε²) 이하라는 드보레츠키–키퍼–울포위츠 부등식도 적지만 증명하지 않으며, 이 항목은 그것을 쓰지 않는다. Exercise 2.4 는 그 부등식으로 Dₙ 이 0.02 보다 클 확률을 0.05 이하로 만드는 가장 작은 n 을 구하게 한다. 예시 '필요한 시행 횟수' 는 같은 종류의 물음에 (3)의 부등식으로 답한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

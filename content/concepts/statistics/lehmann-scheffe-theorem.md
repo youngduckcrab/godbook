@@ -11,17 +11,21 @@ requires: [estimator-bias-and-mean-squared-error, statistical-model, complete-st
 proof: full
 sources:
   - ref: guney-theory-of-statistics
-    loc: "10.1절, Definition 10.4 (p.77); 10.2절, Theorem 10.5 와 증명 (p.77–78)"
+    loc: "10.1절 Definitions, Definition 10.4 (p.77); 10.2절 Main Theorems and Proofs, Theorem 10.5 와 증명 (p.77–78), Remark 10.6 (p.78)"
     checked: original
-    note: "Definition 10.4 는 불편추정량이고 모든 불편추정량과 모든 모수에서 분산이 크지 않은 것을 uniformly minimum variance unbiased estimator 로 정의한다. Theorem 10.5 는 완비 충분통계량의 함수인 불편추정량이 하나뿐이고 그것이 최소분산이라는 것이며, 라오–블랙웰 정리와 완비를 이어 증명한다. (2)와 (3)의 증명은 이 길을 따른다. 이 항목의 정의는 분산이 없는 불편추정량이 있는 경우를 나누어 적는다. (4)는 라오–블랙웰을 거치지 않고 '지수함수를 곱한 적분이 함수를 정한다' 로 따로 증명한 것이다."
+    note: "Definition 10.4 는 불편추정량이고 모든 불편추정량과 모든 모수에서 분산이 크지 않은 것을 uniformly minimum variance unbiased estimator 로 정의한다. Theorem 10.5 는 완비 충분통계량의 함수인 불편추정량이 하나뿐이고 그것이 최소분산이라는 것이며, 라오–블랙웰 정리와 완비를 이어 증명한다. (2)와 (3)의 증명은 이 길을 따른다. 이 항목의 정의는 분산이 없는 불편추정량이 있는 경우를 나누어 적는다. (4)는 라오–블랙웰을 거치지 않고 '지수함수를 곱한 적분이 함수를 정한다' 로 따로 증명한 것이다. Remark 10.6 은 평균이 맞는 T 의 함수를 찾는 길과 아무 불편추정량이나 T 로 고치는 길을 견준다. 직관에서 말한 두 길이 이것이다."
   - ref: guney-theory-of-statistics
-    loc: "10.2절, Theorem 10.9 와 증명 (p.78–79)"
+    loc: "10.2절 Main Theorems and Proofs, Theorem 10.9 와 증명 (p.78–79)"
     checked: original
-    note: "Theorem 10.9 는 분산이 유한한 불편추정량이 최소분산인 것이 0 의 모든 불편추정량과 상관없는 것과 같다는 것이다. (4)의 증명에서 0 의 불편추정량과의 곱의 기댓값이 0 임을 보이는 것은 그 증명의 한 방향과 같은 생각이다."
+    note: "Theorem 10.9 는 분산이 유한한 불편추정량이 최소분산인 것이 분산이 유한한 0 의 모든 불편추정량과 상관없는 것과 같다는 것이다. 그 증명의 (⇐)는 다른 불편추정량과의 차가 상관없으므로 분산이 더해진다는 계산이고, (4)의 (ii)의 증명이 (i)에서 분산의 등식을 얻는 계산과 같다."
   - ref: guney-theory-of-statistics
-    loc: "10.3절, Example 10.15 (p.80)"
+    loc: "10.3절 Worked Examples, Example 10.15 (p.80)"
     checked: original
     note: "길이가 1 인 구간 위의 균등분포에서 모수의 최소분산 불편추정량이 없고 모수의 값마다 다른 추정량이 가장 작은 분산을 가진다는 것을 증명 없이 적는다. 반례 '최소분산 불편추정량이 없는 모형' 은 같은 현상을 이웃한 두 정수 위의 균등 분포에서 계산한 것이다."
+  - ref: guney-theory-of-statistics
+    loc: "9.4.1 Bernoulli (p.73)"
+    checked: original
+    note: "베르누이 표본에서 첫 관측값을 합으로 고치면 표본평균이 되고 분산이 n 분의 1 로 준다는 것을 모의실험과 함께 적으며, 조건부 기댓값은 대칭으로 얻는다. 예시 '첫 번째 던지기에서 출발하기' 와 같은 대상이고, 이 항목은 기록의 개수를 세어 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
