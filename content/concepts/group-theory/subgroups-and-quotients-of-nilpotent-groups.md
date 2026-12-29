@@ -11,7 +11,7 @@ requires: [mathematical-induction, well-ordering-principle, subset-of-finite-set
 proof: full
 sources:
   - ref: mathlib4-group-theory
-    loc: "GroupTheory/Nilpotent.lean:533–551(부분군), 580–608(핵이 중심에 든 준동형), 610–659(전사 준동형의 상과 몫군), 703–744(중심으로 나눈 몫군), 897–919(두 군의 직곱), 940–959(유한 개의 직곱), 1078–1089(p-군)"
+    loc: "GroupTheory/Nilpotent.lean:533–551(부분군), 580–608(핵이 중심에 든 준동형), 610–659(전사 준동형의 상과 몫군), 703–744(중심으로 나눈 몫군), 897–914(두 군의 직곱), 940–959(유한 개의 직곱), 1078–1089(p-군)"
     checked: original
     note: "(1)은 isNilpotent, nilpotencyClass_le, nilpotencyClass_le_of_surjective, nilpotencyClass_quotient_le, (2)의 (ii)는 nilpotencyClass_prod, (3)은 nilpotencyClass_pi, (4)의 (i)은 nilpotencyClass_le_of_ker_le_center, (4)의 (ii)는 nilpotencyClass_eq_quotient_center_add_one 과 같은 내용이다. 출처는 직곱을 하강 중심열로 다루고 이 항목은 상승 중심열로 다룬다. p-군은 출처도 중심으로 나눈 몫군에 대한 귀납으로 보인다."
   - ref: judson-abstract-algebra

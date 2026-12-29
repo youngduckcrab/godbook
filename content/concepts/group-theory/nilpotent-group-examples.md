@@ -22,6 +22,10 @@ sources:
     loc: "GroupTheory/Nilpotent.lean:393–395, 1016–1028"
     checked: original
     note: "(1)은 앞의 정리(하강 중심열로 쓴 판정)를, (2)는 뒤의 정리(멱영군에서 위수가 서로소인 두 원소는 교환된다)의 대우를 구체적인 군에 쓴 것이다."
+  - ref: chen-napkin
+    loc: "Find all groups 장의 문제, Problem [Engel's PSS?]의 풀이, tex/H113/sylow.tex:318–341"
+    checked: original
+    note: "출처는 원소가 3 개인 체 위에서 대각성분이 1 인 3 × 3 위삼각행렬 전체를, 항등원이 아닌 모든 원소의 위수가 3 인 비아벨군의 예로 든다. (3)에서 F 의 원소가 3 개인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

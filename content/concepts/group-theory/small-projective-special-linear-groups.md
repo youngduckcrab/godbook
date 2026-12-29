@@ -11,7 +11,7 @@ requires: [group, subgroup, normal-subgroup, group-homomorphism, homomorphism-ke
 proof: full
 sources:
   - ref: macdonald-modern-algebra
-    loc: "정리 'A_5 the Unique Simple Group of Order 60'(thm-simple-60), main.ptx:8372–8440; 부록 Qualifying Exams, Section I: Groups 의 Problem 3, main.ptx:32593–32596"
+    loc: "정리 'A_5 the Unique Simple Group of Order 60'(thm-simple-60), main.ptx:8372–8440; 부록 Qualifying Exams, June 2010, Section I: Groups, Problem 3, main.ptx:32593–32596"
     checked: original
     note: "(5)는 앞의 정리(이 사이트에서는 '원소가 60개인 단순군' 항목)를 PSL₂(F) 에 쓴 것이다. 뒤의 문제는 \"Suppose G is a simple group of order 168 = 2^3 · 3 · 7. (Yes, there is such a group.)\" 라고 적고 그 군을 밝히지 않는다. (7)의 군이 그런 군이다."
   - ref: etingof-introduction-to-representation-theory
@@ -22,6 +22,10 @@ sources:
     loc: "Hall's theorems on solvable groups, 정리 뒤의 Exercise, hall.tex:272–275"
     checked: original
     note: "출처는 \"the simple group PSL_3(2) of order 168\" 이라고 적고 그 군에 원소가 56 개인 부분군이 없음을 보이라고 한다. 이 항목의 (7)은 원소가 일곱인 체 위의 PSL₂ 이고, 두 군이 어떤 관계인지는 이 항목에서 다루지 않는다."
+  - ref: vendramin-blurbs
+    loc: "Berkovich's theorem on subgroups of minimal index 의 Solvable groups 절, Example, berkovich.tex:90–95; Itô's factorization theorem 의 Metabelian groups and factorizations 절, Example, ito.tex:87–90"
+    checked: original
+    note: "앞의 예는 'The group SL₂(3) is solvable, as the derived series is' 라고 적고 SL₂(3) ⊇ Q₈ ⊇ C₂ ⊇ {1} 을 계산 없이 보인다. (4)의 가해군이라는 것과 예시 '$SL_2(\\mathbb{Z}_3)$의 유도열'이 이것이다. 뒤의 예는 SL₂(3)의 교환자 부분군이 Q₈ 과 동형이고 아벨군이 아니라는 것을 쓴다. (4)의 $Q \\cong Q_8$ 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,17 +11,21 @@ requires: [group, subgroup, subgroup-examples, normal-subgroup, group-homomorphi
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "3장 Groups, 3.3 Subgroups, Example 3.26 (p.38); 3.5 Exercises, 연습문제 9 (p.41); 11장 Homomorphisms, 11.1 Group Homomorphisms, Example 11.6 (p.135)"
+    loc: "3장 Groups, 3.3 Subgroups, Example 3.26 (p.38); 3.5 Exercises, 연습문제 9 (p.41); 6장 Cosets and Lagrange’s Theorem, 6.5 Exercises, 연습문제 6 (p.79); 11장 Homomorphisms, 11.1 Group Homomorphisms, Example 11.6 (p.135)"
     checked: original
-    note: "출처 Example 3.26 은 실수 성분에서 행렬식이 1 인 2 × 2 행렬의 집합 SL2 (R) 이 GL2 (R) 의 부분군임을 보이고 (1)의 역행렬의 식을 적는다. Example 11.6 은 SL2 (R) 이 준동형 det 의 핵이라고 적는다. (1)은 같은 논법을 아무 체에서 쓴 것이다. 연습문제 9 는 SL2 (R) 의 두 원소의 곱의 행렬식이 1 임을 묻는다."
+    note: "출처 Example 3.26 은 실수 성분에서 행렬식이 1 인 2 × 2 행렬의 집합 SL2 (R) 이 GL2 (R) 의 부분군임을 보이고 (1)의 역행렬의 식을 적는다. Example 11.6 은 SL2 (R) 이 준동형 det 의 핵이라고 적는다. (1)은 같은 논법을 아무 체에서 쓴 것이다. 연습문제 9 는 SL2 (R) 의 두 원소의 곱의 행렬식이 1 임을 증명하게 한다. 6장의 연습문제 6 은 GL2 (R) 에서 SL2 (R) 의 왼쪽 잉여류와 지표를 묻는다. 확인 질문 '$|F| = q$일 때 $GL_2(F)$의 원소는 몇 개인가?'의 풀이가 유한체에서 같은 잉여류를 센다."
   - ref: etingof-introduction-to-representation-theory
     loc: "4.24절 Representations of GL2 (Fq ), 4.24.2 1-dimensional representations, Proposition 4.70 과 그 증명 (p.70)"
     checked: original
     note: "출처 Proposition 4.70 은 G = GL2 (Fq ) 의 교환자 부분군이 SL2 (Fq ) 라는 것이고, 이 항목의 (7)은 군 SL₂(F) 자신의 교환자 부분군에 관한 것이라 다른 진술이다. 그 증명은 행이 (1, 1), (0, 1)인 행렬, 대각성분이 a, a⁻¹ 인 대각행렬, 행이 (1, 0), (1, 1)인 행렬이 SL2 (Fq ) 를 생성한다고 적고 이 세 행렬을 교환자로 쓴다. (3)은 대각행렬 없이 두 종류의 기본행렬만으로 생성한다는 꼴이다."
   - ref: macdonald-modern-algebra
-    loc: "Normal Subgroups 절, The New Normal, 예 Normal Subgroups (ex-normal-examples), main.ptx:5320, 5361"
+    loc: "Normal Subgroups 절, The New Normal, 예 Normal Subgroups (ex-normal-examples), main.ptx:5320, 5361; 연습문제 Special Linear Quotients (exe-gl-sl-iso)와 그 풀이, main.ptx:5694–5717"
     checked: original
-    note: "출처는 실수 성분의 SL₂ 가 GL₂ 의 정규부분군이라는 것을 예의 하나로 적는다. (1)의 첫 문장을 실수에서 말한 것이다."
+    note: "출처는 실수 성분의 SL₂ 가 GL₂ 의 정규부분군이라는 것을 예의 하나로 적는다. (1)의 첫 문장을 실수에서 말한 것이다. 뒤의 연습문제는 GL_n/SL_n 이 체의 곱셈군과 동형임을 보이게 하며, 풀이는 왼쪽 위 성분이 x 이고 나머지 대각성분이 1 인 행렬을 쓴다. 확인 질문 '$|F| = q$일 때 $GL_2(F)$의 원소는 몇 개인가?'의 풀이도 n = 2 에서 같은 행렬을 쓴다."
+  - ref: singh-representation-theory-of-finite-groups
+    loc: "22장 Characters of the group GL2(q), Exercise 22.1, 22.2, 22.3 (p.101)"
+    checked: original
+    note: "출처는 q ≥ 5 가 홀수인 유한체만 다룬다. Exercise 22.2 는 두 종류의 기본행렬이 SL₂(q) 를 생성한다는 것을, c ≠ 0 인 행렬을 이 항목의 (3)의 증명과 같은 세 기본행렬의 곱으로 써서 보이게 한다. Exercise 22.1 은 원소의 개수를 '|SL₂(q)| = (q² − 1)(q − 1)' 로, Exercise 22.3 은 교환자 부분군을 '[SL₂(q), SL₂(q)] = 1' 로 적는다. 앞의 값은 (6)의 q(q² − 1) 과 다르고, 뒤의 것은 (7)의 결론과 어긋난다. (6)과 (7)은 이 항목에서 직접 증명한다. Exercise 22.1 의 det 가 전사이고 핵이 SL₂(q) 라는 물음은 확인 질문 '$|F| = q$일 때 $GL_2(F)$의 원소는 몇 개인가?'의 풀이가 쓰는 사실이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

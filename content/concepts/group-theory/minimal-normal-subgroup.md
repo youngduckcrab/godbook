@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "앞의 보조정리는 (2)의 첫 문장이고 증명도 같은 길이다. 출처는 극소 정규부분군이라는 말을 정의 없이 쓴다. 뒤의 정리는 유한 가해군 G 와 |G| 를 나누는 소수 p 마다 지표가 p 의 거듭제곱인 극대 부분군이 있다는 것으로, (3)과 다른 진술이다."
   - ref: mathcomp-solvable
-    loc: "minnormal_charsimple, charsimple_solvable, minnormal_solvable, solvable_norm_abelem, maximal.v:498–507, 642–661, 663–672"
+    loc: "minnormal_charsimple, charsimple_solvable, minnormal_solvable, solvable_norm_abelem, maximal.v:498–503, 642–661, 663–672"
     checked: original
     note: "minnormal_solvable(654)은 (2)에 해당하고, minnormal_charsimple(498)은 (5)에 해당한다. 출처는 특성부분군이 둘뿐인 가해군이 기본 아벨군이라는 것(642)을, 그런 군이 서로 동형인 단순군들의 직곱이라는 것으로 증명한다. 이 항목의 증명은 교환자 부분군과 p-꼬임 부분군만 쓴다."
   - ref: judson-abstract-algebra

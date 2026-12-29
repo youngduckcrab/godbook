@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 이와사와 판정의 형식 증명이고, 이 항목의 (4)와 (5)는 그 판정(이 사이트의 이와사와 판정 항목의 꼴)을 SL₂(F) 의 사영직선 위의 작용에 쓴 것이다. 출처의 이 파일에는 PSL₂ 가 나오지 않는다."
   - ref: macdonald-modern-algebra
-    loc: "부록 Qualifying Exams, Section I: Groups 의 Problem 3, main.ptx:32593–32596"
+    loc: "부록 Qualifying Exams, June 2010, Section I: Groups, Problem 3, main.ptx:32593–32596; January 2022, Section I: Group Theory, Problem 3 의 둘째 물음, main.ptx:24693–24765"
     checked: original
-    note: "출처는 \"Suppose G is a simple group of order 168 = 2^3 · 3 · 7. (Yes, there is such a group.)\" 라고 적고 그 군을 밝히지 않는다. 이 항목의 (3)과 (5)에서 |F| = 7 이면 PSL₂(F) 가 원소가 168 개인 단순군이다."
+    note: "June 2010 의 문제는 \"Suppose G is a simple group of order 168 = 2^3 · 3 · 7. (Yes, there is such a group.)\" 라고 적고 그 군을 밝히지 않는다. 이 항목의 (3)과 (5)에서 |F| = 7 이면 PSL₂(F) 가 원소가 168 개인 단순군이다. January 2022 의 문제는 SL₂(ℤ) 의 원소 가운데 법 p 로 단위행렬과 합동인 것 전체가 정규부분군임을 보이게 하고, 풀이는 성분을 법 p 로 읽는 준동형의 핵으로 보인다. 확인 질문 '$F$ 대신 정수를 쓰면 (4)가 성립하는가?'는 p = 5 로 이 정규부분군을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

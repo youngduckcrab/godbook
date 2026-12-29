@@ -11,13 +11,13 @@ requires: [prime-number, well-ordering-principle, subset-of-finite-set, group, n
 proof: full
 sources:
   - ref: vendramin-blurbs
-    loc: "The Schur–Zassenhaus theorem 의 The Frattini subgroup 절, 정의(Frattini subgroup)와 S₃, C₁₂ 의 예, schur_zassenhaus.tex:71–97"
+    loc: "The Schur–Zassenhaus theorem 의 The Frattini subgroup 절, 정의(Frattini subgroup)와 S₃, C₁₂ 의 예, schur_zassenhaus.tex:71–127"
     checked: original
-    note: "출처는 극대 부분군이라는 말을 정의 없이 쓰고, S₃ 과 원소가 12 개인 순환군의 극대 부분군을 적는다. S₃ 의 극대 부분군은 원소가 3 개인 것 하나와 2 개인 것 셋이다."
+    note: "출처는 극대 부분군이라는 말을 정의 없이 쓰고, S₃ 의 극대 부분군 넷(원소가 3 개인 것 하나와 2 개인 것 셋)을 적는다. 원소가 12 개인 순환군에서는 Φ(G) 를 ⟨g³⟩ ∩ ⟨g²⟩ 로 적으며, 이 둘이 극대 부분군 전체라는 문장은 LaTeX 원본의 주석(123–126)에만 있다."
   - ref: macdonald-modern-algebra
-    loc: "부록 Qualifying Exams, May 2019, Section I: Group Theory, Problem 1, main.ptx:27200–27225"
+    loc: "부록 Qualifying Exams, May 2019, Section I: Group Theory, Problem 1, main.ptx:27201–27225"
     checked: original
-    note: "출처는 진부분군 M 이 극대라는 것을 'if whenever H is a subgroup of G containing M, then H = M or H = G' 로 정의하고, 유한생성 군에 극대 부분군이 있다는 것을 초른의 보조정리로 보이게 한다. 이 항목의 (1)은 유한군에서만 말하고 초른의 보조정리를 쓰지 않는다."
+    note: "출처는 진부분군 H 가 극대라는 것을 'whenever K is another subgroup of G containing H, either K = H or K = G' 로 정의하고, 자명하지 않은 유한생성 군에 극대 부분군이 있다는 것을 초른의 보조정리로 보이게 한다. 이 항목의 (1)은 유한군에서만 말하고 초른의 보조정리를 쓰지 않는다."
   - ref: mathlib4-group-theory
     loc: "GroupTheory/Nilpotent.lean:1034–1041(isCoatom_iff_index_prime)"
     checked: original

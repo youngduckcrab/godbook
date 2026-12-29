@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처 연습문제 21 은 (1)을 증명하라는 문제이다. 연습문제 4 는 유한군 G 의 실로우 p-부분군 H 가 N(H) 안의 하나뿐인 실로우 p-부분군임을 보이게 한다."
   - ref: vendramin-blurbs
-    loc: "The Schur–Zassenhaus theorem 의 The Frattini subgroup 절, Lemma (lem:Frattini_argument), schur_zassenhaus.tex:54–70, 정리 (thm:Frattini)의 증명 218–227"
+    loc: "The Schur–Zassenhaus theorem 의 The Frattini subgroup 절, Lemma (lem:Frattini_argument), schur_zassenhaus.tex:54–69, 정리 (thm:Frattini)의 증명 221–227"
     checked: original
     note: "(1)의 진술과 증명은 이것과 같은 길이다. 출처는 이것을 써서 프라티니 부분군이 멱영군임을 보인다."
   - ref: macdonald-modern-algebra

@@ -14,6 +14,10 @@ sources:
     loc: "trivg_Phi, Phi_quotient_abelem, Phi_joing, PhiS, Phi_min, maximal.v:245–274, 283–284, 286–307, 319–323, 337–343"
     checked: original
     note: "Phi_joing(286)은 (1)의 등식이고, trivg_Phi(245)는 p-군의 프라티니 부분군이 자명한 것이 기본 아벨군인 것과 같다는 말로 (2)의 (ii)에서 N = {e} 인 경우이다. Phi_quotient_abelem(283)은 (2)의 (i), Phi_min(338)은 (2)의 (ii)의 한 방향, PhiS(319)는 (6)이다. (1)의 증명은 출처와 같이 기본 아벨군의 프라티니 부분군이 자명하다는 것으로 돌리지만, 그 사실은 여부분군 대신 벡터공간의 기저로 보인다."
+  - ref: vendramin-blurbs
+    loc: "The Schur–Zassenhaus theorem 의 The Frattini subgroup 절, 원본에 주석으로 남은 예, schur_zassenhaus.tex:201–213"
+    checked: original
+    note: "인쇄되지 않는 이 예는 기본 아벨 p-군의 프라티니 부분군이 자명하다는 것을, 직곱의 생성원 하나를 빼면 생성하지 못한다는 것과 비생성원의 판정으로 보인다. 이 항목의 (1)의 증명이 쓰는 보조 사실과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

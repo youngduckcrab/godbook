@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 |G| 를 나누는 소수마다의 O_p(G) 의 곱으로 피팅 부분군을 정의하고 F(G) 로 쓴다. 이 항목은 모든 소수에 걸친 합집합이 생성하는 부분군으로 정의하고 Fit(G) 로 쓰며, 두 정의는 같은 부분군을 준다((1)의 증명). (1), (2)와 (3)의 중심에 관한 부분은 출처의 보조정리와 정리와 따름정리이다. S₃ 의 피팅 부분군은 출처의 예이고, S₄ 의 피팅 부분군은 출처의 연습문제(124–127)이다."
   - ref: mathcomp-solvable
-    loc: "Fitting, Fitting_nil, Fitting_max, nilpotent_Fitting, FittingEgen, trivg_Fitting, maximal.v:61, 391–395, 397–411, 423–426, 434–445, 674–680"
+    loc: "Fitting, Fitting_nil, Fitting_max, nilpotent_Fitting, FittingEgen, FittingS, Fitting_char, trivg_Fitting, maximal.v:61, 391–395, 397–411, 423–426, 434–445, 460–464, 483, 674–680"
     checked: original
-    note: "Fitting_nil(391)과 Fitting_max(397)는 (2)의 (i)과 (ii), nilpotent_Fitting(423)은 (2)의 (iii)의 한 방향이다. trivg_Fitting(674)은 가해군에서 피팅 부분군이 자명한 것과 군이 자명한 것이 같다는 것으로 (4)의 (ii)이다."
+    note: "Fitting_nil(391)과 Fitting_max(397)는 (2)의 (i)과 (ii), nilpotent_Fitting(423)은 (2)의 (iii)의 한 방향이다. Fitting_char(483)는 피팅 부분군이 특성부분군이라는 것((2)의 (i))이고, FittingS(460)는 정규가 아니어도 되는 부분군 H 에서 H ∩ F(G) ⊆ F(H) 라는 것으로 (2)의 (v)의 한쪽 포함을 넓힌 꼴이다. trivg_Fitting(674)은 가해군에서 피팅 부분군이 자명한 것과 군이 자명한 것이 같다는 것으로 (4)의 (ii)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

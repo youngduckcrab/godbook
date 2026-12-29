@@ -11,9 +11,9 @@ requires: [group, prime-number, divisibility, congruence-modulo-n, simple-group,
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "15.2절 Examples and Applications 의 Finite Simple Groups 소절, Example 15.15–15.17, p.185–186; 15.5절 A Project, 1번, p.189"
+    loc: "15.2절 Examples and Applications 의 Finite Simple Groups 소절, Example 15.15–15.17, p.185; 15.2절, Theorem 15.10, p.184; 15.5절 A Project, 1번, p.189"
     checked: original
-    note: "15.5절의 1번은 'Find all simple groups G ( |G| ≤ 60). Do not use the Odd Order Theorem unless you are prepared to prove it.' 라는 과제이고 풀이가 실려 있지 않다. 이 항목의 (2)는 그 가운데 |G| < 60 인 부분의 답이고, |G| = 60 은 다음 항목이 다룬다. Example 15.17(p.185–186)은 원소가 56개인 군에 실로우 7-부분군이 여덟이면 위수가 7 인 원소가 48개이고 남은 8개가 하나뿐인 실로우 2-부분군이 된다는 셈으로 단순군이 아님을 보인다. 직관 절에서 56 을 없애는 셈이 이것이다. (1)의 셈도 그 예의 셈과 같은 발상이다."
+    note: "15.5절의 1번은 'Find all simple groups G ( |G| ≤ 60). Do not use the Odd Order Theorem unless you are prepared to prove it.' 라는 과제이고 풀이가 실려 있지 않다. 이 항목의 (2)는 그 가운데 |G| < 60 인 부분의 답이고, |G| = 60 은 다음 항목이 다룬다. Example 15.17(p.185)은 원소가 56개인 군에 실로우 7-부분군이 여덟이면 위수가 7 인 원소가 48개이고 남은 8개가 하나뿐인 실로우 2-부분군이 된다는 셈으로 단순군이 아님을 보인다. 직관 절에서 56 을 없애는 셈이 이것이다. (1)의 셈도 그 예의 셈과 같은 발상이다. Example 15.15 는 원소가 20개인 군이, Example 15.16 은 원소가 소수의 거듭제곱 pⁿ(n > 1)개인 군이, Theorem 15.10 은 원소가 서로 다른 두 소수의 곱인 군이 단순군이 아님을 보인다. 뒤의 것이 예시 '원소가 59개인 군과 58개인 군'의 58 을 포함한다."
   - ref: macdonald-modern-algebra
     loc: "Simple Groups 절의 소절 A Wealth of Problems on Simple Groups (subsec-simple-qual) 의 원소가 60개인 단순군과 30개인 군에 관한 연습문제와 풀이, source/main.ptx:8547–8587; Qualifying Exams 부록, January 2019 절의 Section I: Group Theory, Problem 3, source/main.ptx:27741–27781"
     checked: original
@@ -26,6 +26,18 @@ sources:
     loc: "9.3절 An unsolvable polynomial, p.140"
     checked: original
     note: "절의 첫 문단이 'The smallest non-solvable group is A5 (of order 60).' 라고 증명 없이 적는다. 이 항목의 (4)의 둘째 문장이다."
+  - ref: macdonald-modern-algebra
+    loc: "Simple Groups 절, 예 No Simple Groups of Order 12 (Counting Elements) (ex-no-order-12-simple), source/main.ptx:8226–8258, 예 No Simple Groups of Order 80 (Group Actions) (ex-no-order-80-simple), 8269–8287; 소절 A Wealth of Problems on Simple Groups 의 원소가 p²q 개인 군에 관한 연습문제와 풀이, 8529–8545"
+    checked: original
+    note: "원소가 12개인 군은 원소를 세어, 80개인 군은 실로우 2-부분군 다섯 위의 작용이 단사가 아니라는 것으로 없앤다. 앞의 셈은 직관 절에서 30 과 56 을 없애는 셈과 같은 발상이고, 뒤의 것은 직관 절의 둘째 방법이다. 연습문제는 p < q 인 소수에 대하여 원소가 p²q 개인 군이 단순군이 아님을 원소를 세어 보이게 한다."
+  - ref: chen-napkin
+    loc: "Find all groups 장, Sylow theorems 절, Proposition [Triple product of primes]와 그 증명, tex/H113/sylow.tex:59–86; 장 끝의 문제, tex/H113/sylow.tex:298–316"
+    checked: original
+    note: "명제는 원소가 서로 다른 세 소수의 곱만큼인 군에 정규인 실로우 부분군이 있다는 것이고 원소를 세어 증명한다. (2)의 증명에 나오는 30 과 42 가 이 꼴이다. 문제는 원소가 56개인 단순군이 없다는 것이고, 풀이는 직관 절에서 56 을 없애는 셈과 같다."
+  - ref: vendramin-blurbs
+    loc: "Berkovich's theorem on subgroups of minimal index 의 Solvable groups 절, Bonus exercise (xca:Robinson:5.4.1), berkovich.tex:118–122, Bonus exercise (xca:less60), 124–127"
+    checked: original
+    note: "뒤의 문제는 'Prove that groups of order <60 are solvable.' 이고 이 항목의 (3)이다. 앞의 문제는 p, q, r 가 소수일 때 원소가 p^α q 개, p²q² 개, pqr 개인 군이 가해군임을 보이라는 것이다. (2)의 증명에 나오는 30 과 42 가 pqr 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,9 @@ requires: [prime-number, well-ordering-principle, prime-factorization-exists, pr
 proof: full
 sources:
   - ref: mathlib4-group-theory
-    loc: "GroupTheory/Nilpotent.lean:873–886(inf_center_ne_bot_of_normal), 994–1011(normalizerCondition_of_isNilpotent), 1034–1041(isCoatom_iff_index_prime), 1049–1057(isCoatom_iff_index_eq_prime)"
+    loc: "GroupTheory/Nilpotent.lean:873–886(inf_center_ne_bot_of_normal), 975–985(단순한 멱영군), 994–1011(normalizerCondition_of_isNilpotent), 1034–1041(isCoatom_iff_index_prime), 1049–1057(isCoatom_iff_index_eq_prime)"
     checked: original
-    note: "출처는 (1)을 중심으로 나눈 몫군에 대한 귀납으로 보이고, 이 항목은 H 에 드는 가장 큰 Zu_k(G) 를 잡아 직접 보인다. (3)의 첫 문장은 출처가 하강 중심열로, 이 항목이 상승 중심열로 보인다. 1034–1041줄은 멱영군에서 극대 부분군이 정확히 지표가 소수인 부분군이라는 것, 1049–1057줄은 멱영인 p-군에서 지표가 p 인 부분군이라는 것이다."
+    note: "출처는 (1)을 중심으로 나눈 몫군에 대한 귀납으로 보이고, 이 항목은 H 에 드는 가장 큰 Zu_k(G) 를 잡아 직접 보인다. (3)의 첫 문장은 출처가 하강 중심열로, 이 항목이 상승 중심열로 보인다. 1034–1041줄은 멱영군에서 극대 부분군이 정확히 지표가 소수인 부분군이라는 것, 1049–1057줄은 멱영인 p-군에서 지표가 p 인 부분군이라는 것이다. 975–985줄은 단순군인 멱영군이 가환이고 순환군이라는 것으로, 확인 질문 '멱영군인 단순군은 어떤 군인가?'와 겹친다."
   - ref: mathcomp-solvable
     loc: "p_maximal_normal, p_maximal_index, p_index_maximal, maximal.v:125–155"
     checked: original

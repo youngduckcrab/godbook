@@ -11,9 +11,9 @@ requires: [group, subgroup, group-action, group-action-examples, orbit-of-an-act
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "14장 Group Actions, 14.3 Burnside’s Counting Theorem, Lemma 14.18 과 Theorem 14.19 (p.173), Example 14.20 (p.173–174)"
+    loc: "14장 Group Actions, 14.2 The Class Equation, Example 14.13 (p.171); 14.3 Burnside’s Counting Theorem, Lemma 14.18 과 Theorem 14.19 (p.173), Example 14.20 (p.173–174)"
     checked: original
-    note: "(1)이 출처 Theorem 14.19 이다. 출처의 증명도 고정되는 쌍을 두 가지로 세고 궤도마다 안정자의 크기를 더한다. 출처는 X 가 유한집합이라는 가정을 적지 않고 셈에서 쓴다. Example 14.20 은 원소가 다섯인 집합 위의 원소가 넷인 군으로 궤도 셋을 센다."
+    note: "(1)이 출처 Theorem 14.19 이다. 출처의 증명도 고정되는 쌍을 두 가지로 세고 궤도마다 안정자의 크기를 더한다. 출처는 X 가 유한집합이라는 가정을 적지 않고 셈에서 쓴다. Example 14.20 은 원소가 다섯인 집합 위의 원소가 넷인 군으로 궤도 셋을 센다. Example 14.13 은 D₄ 의 중심과 켤레류를 적으며, 확인 질문 '$D_4$에서 서로 교환되는 순서쌍은 몇 개인가?'가 쓰는 켤레류 다섯 개가 그것이다."
   - ref: keller-trotter-applied-combinatorics
     loc: "Burnside's Lemma 절, source/s_polya_burnside.ptx:3–57"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "6장 Pólya–Redfield Counting, 6.2 Burnside’s Theorem, Theorem 6.2.5 (p.142)"
     checked: original
     note: "출처 Theorem 6.2.5 는 색칠 위의 작용에서 같은 등식을 진술하고, 궤도의 크기가 군의 크기를 안정자의 크기로 나눈 것이라는 사실로 증명한다."
+  - ref: chen-napkin
+    loc: "Group actions overkill AIME problems 장, Burnside's lemma 절, Theorem [Burnside's lemma], tex/H113/action.tex:143–158; 장 끝의 문제, tex/H113/action.tex:306–312"
+    checked: original
+    note: "출처는 (1)을 진술하고 증명을 문제로 남기며, 힌트는 g·x = x 인 쌍 (g, x) 를 두 가지로 세라는 것이다. 이름에 대해서는 번사이드가 증명한 것이 아니며 'Cauchy got there first' 라고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

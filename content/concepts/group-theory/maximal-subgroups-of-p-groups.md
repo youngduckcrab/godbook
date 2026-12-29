@@ -18,6 +18,10 @@ sources:
     loc: "15.4절 Exercises, 연습문제 12 (p.187)"
     checked: original
     note: "출처 연습문제 12 는 원소가 pʳ 개인 군에 원소가 p^{r−1} 개인 정규부분군이 있음을 보이게 한다. 이 항목의 (2)는 그런 부분군의 개수를 준다."
+  - ref: mathlib4-group-theory
+    loc: "GroupTheory/Nilpotent.lean:1049–1057(isCoatom_iff_index_eq_prime), 1059–1066(not_isCyclic_iff_exists_ne_index_eq_prime)"
+    checked: original
+    note: "뒤의 정리는 진부분군이 모두 극대 부분군에 들어 있는 멱영 p-군이 순환군이 아닌 것과 지표가 p 인 서로 다른 두 부분군이 있는 것이 같다는 것이다. 유한군이면 (3)의 (i)과 (iii)이 동치라는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

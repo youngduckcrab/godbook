@@ -11,17 +11,21 @@ requires: [group, group-action, group-action-examples, orbit-of-an-action, stabi
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "14장 Group Actions, 14.3 Burnside’s Counting Theorem, A Geometric Example (p.174–175), Proposition 14.21, Example 14.22, Example 14.23 (p.175); 14.5 Exercises, 연습문제 8, 15 (p.179), 19 (p.180)"
+    loc: "14장 Group Actions, 14.3 Burnside’s Counting Theorem, A Geometric Example (p.174–175), Proposition 14.21, Example 14.22, Example 14.23 (p.175); 14.5 Exercises, 연습문제 8, 15 (p.179), 19 (p.180); 부록 B Hints and Answers, 14.5.8, 14.5.15 (p.328)"
     checked: original
-    note: "출처 Proposition 14.21 은 X 위의 치환군이 색칠 전체의 집합에 작용하고, 치환 σ 가 고정하는 색칠의 개수가 |Y| 를 σ 의 순환의 개수만큼 거듭제곱한 것이라고 한다. (1)이 이것이고, 이 항목은 순환의 개수 대신 궤도의 개수(고정점의 궤도도 센다)로 적었다. 예시 '정사각형의 꼭짓점을 세 가지 색으로 칠하기' 는 연습문제 8 과 같은 셈이고, 연습문제 15 는 정육각형의 꼭짓점을 두 색으로 칠해 대칭까지 같게 보는 것으로 예시 '구슬 여섯 개와 두 가지 색' 의 팔찌 쪽과 같다. Example 14.23 은 네 색의 정사각형이고, 연습문제 19 는 띠 열두 개를 네 색으로 칠하는 줄무늬 넥타이의 개수를 묻는다."
+    note: "출처 Proposition 14.21 은 X 위의 치환군이 색칠 전체의 집합에 작용하고, 치환 σ 가 고정하는 색칠의 개수가 |Y| 를 σ 의 순환의 개수만큼 거듭제곱한 것이라고 한다. (1)이 이것이고, 이 항목은 순환의 개수 대신 궤도의 개수(고정점의 궤도도 센다)로 적었다. 예시 '정사각형의 꼭짓점을 세 가지 색으로 칠하기' 는 연습문제 8 과 같은 문제이고, 부록 B 의 답 21 은 뒤집는 것까지 같게 본 셈이다. 연습문제 15 는 정육각형의 꼭짓점을 두 색으로 칠해 대칭까지 같게 보는 것으로 예시 '구슬 여섯 개와 두 가지 색' 의 팔찌 쪽과 같으며 부록 B 의 답은 13 이다. Example 14.23 은 네 색의 정사각형이고, 연습문제 19 는 띠 열두 개를 네 색으로 칠하는 줄무늬 넥타이의 개수를 묻는다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "6장 Pólya–Redfield Counting, 6.2 Burnside’s Theorem (p.142–145), Example 6.2.6 (p.144), Corollary 6.2.8 (p.145)"
+    loc: "6장 Pólya–Redfield Counting, 6.2 Burnside’s Theorem (p.140–146), 정오각형의 예 (p.143), Example 6.2.6 (p.144), Corollary 6.2.8 (p.145)"
     checked: original
     note: "출처 Corollary 6.2.8 이 (2)이다. 출처 6.2절은 정오각형의 k 가지 색칠을 이면체군으로 세어 다항식 (k⁵ + 5k³ + 4k)/10 을, Example 6.2.6 은 정사각형에서 (k⁴ + 2k³ + 3k² + 2k)/8 을 얻는다. (4)에서 n = 5, n = 4 로 둔 것과 같다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "Pólya's Theorem 절, source/s_polya_polya.ptx:24–40, 97–113; Pólya's Enumeration Theorem 장의 연습문제, source/s_polya_exercises.ptx:62–71, 79–83"
+    loc: "Pólya's Theorem 절, source/s_polya_polya.ptx:11–40, 91–94, 97–113; Applications of Pólya's Enumeration Formula 절, source/s_polya_apps.ptx:47–65; Pólya's Enumeration Theorem 장의 연습문제, source/s_polya_exercises.ptx:44–73, 79–83"
     checked: original
-    note: "출처 s_polya_polya.ptx 는 순환의 개수로 고정되는 색칠을 세고, 정사각형의 두 색 색칠 6 가지를 얻으며, 구슬 500 개의 목걸이를 이면체군으로 센다. 이 항목이 팔찌라 부르는 것이다. s_polya_exercises.ptx 의 오각형 문제는 두 색의 정오각형을 이면체군으로 세고, 일곱 음의 음계 문제는 음의 부분집합을 옮김으로 같게 보고 크기별로 세는 것이다. 확인 질문 '구슬 일곱 개를 두 가지 색으로 만드는 목걸이는 몇 가지인가?' 는 그 개수를 공집합까지 모두 더한 것과 같다."
+    note: "출처 s_polya_polya.ptx 는 순환의 개수로 고정되는 색칠을 세고, 정사각형의 두 색 색칠 6 가지를 얻으며, 구슬 500 개의 목걸이를 이면체군으로 센다. 이 항목이 팔찌라 부르는 것이다. 91–94줄은 세 색의 정사각형 색칠을 색의 개수별로 적으며, 계수를 모두 더하면 예시 '정사각형의 꼭짓점을 세 가지 색으로 칠하기'의 21 이다. s_polya_apps.ptx 는 벤젠 고리를 위해 정육각형의 이면체군의 원소마다 순환 분해를 적는다. 예시 '구슬 여섯 개와 두 가지 색' 의 팔찌를 세는 군이 이것이다. s_polya_exercises.ptx 의 오각형 문제는 두 색의 정오각형을 이면체군으로 세고, 일곱 음의 음계 문제는 음의 부분집합을 옮김으로 같게 보고 크기별로 세는 것이다. 확인 질문 '구슬 일곱 개를 두 가지 색으로 만드는 목걸이는 몇 가지인가?' 는 그 개수를 공집합까지 모두 더한 것과 같다."
+  - ref: chen-napkin
+    loc: "Group actions overkill AIME problems 장, Burnside's lemma 절, Exercise [MathCounts Chapter Target Round], tex/H113/action.tex:177–182; 장 끝의 문제, Problem [PUMaC 2009 C8], tex/H113/action.tex:284–294"
+    checked: original
+    note: "앞의 연습문제는 일곱 칸의 원판을 두 색으로 칠해 돌려서 겹치는 것을 같게 보는 개수를 묻고 답 20 을 적는다. 확인 질문 '구슬 일곱 개를 두 가지 색으로 만드는 목걸이는 몇 가지인가?'와 같은 셈이다. 뒤의 문제는 구슬 일곱 개를 세 색으로 만드는 팔찌의 개수이고 답은 198 이다. (4)에서 n = 7, k = 3 으로 둔 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

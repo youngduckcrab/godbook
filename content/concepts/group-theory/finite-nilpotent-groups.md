@@ -13,11 +13,15 @@ sources:
   - ref: mathlib4-group-theory
     loc: "GroupTheory/Nilpotent.lean:1013–1028(위수가 서로소인 두 원소), 1093–1122(isNilpotent_of_finite_tfae), 1127–1134(prime_dvd_card_center), 1136–1164(지표와 개수마다의 정규부분군)"
     checked: original
-    note: "출처의 isNilpotent_of_finite_tfae 는 (1)의 (i)–(v)가 동치라는 것이다. (vi)와 (vii)은 출처가 (i)에서 나온다는 방향만 따로 둔다(1016, 1137, 1159줄). (i)에서 (vii)로 가는 귀납은 출처와 같은 길이고, 중심의 부분군으로 나눈다."
+    note: "출처의 isNilpotent_of_finite_tfae 는 (1)의 (i)–(v)가 동치라는 것이다. (vi)와 (vii)은 출처가 (i)에서 나온다는 방향만 따로 둔다(1016, 1137, 1159줄). (i)에서 (vii)로 가는 귀납은 출처와 같은 길이고, 중심의 부분군으로 나눈다. prime_dvd_card_center(1127)는 (2)이다."
   - ref: judson-abstract-algebra
     loc: "15.4절 Exercises, 연습문제 12, 18 (p.187); 14.5절 Exercises, 연습문제 25 (p.180)"
     checked: original
     note: "출처 연습문제 12 는 원소가 pʳ 개인 군에 원소가 p^{r−1} 개인 정규부분군이 있음을, 연습문제 18 은 실로우 p-부분군이 소수마다 하나씩이면 군이 그 직곱과 동형임을 보이게 한다. 뒤의 것이 (iv)에서 (v)로 가는 방향이다. 14장 연습문제 25 는 원소가 pⁿ 개(n ≥ 2)인 군에 원소가 p 개인 진부분군이 있음을 보이게 하고, n ≥ 3 이면 원소가 p² 개인 진부분군도 있는지 묻는다."
+  - ref: macdonald-modern-algebra
+    loc: "부록 Qualifying Exams, January 2017, Section I: Group Theory, Problem 2 의 둘째 물음, main.ptx:28937–28987"
+    checked: original
+    note: "출처는 원소가 pⁿ 개인 군에 0 ≤ j ≤ n 인 모든 j 에서 원소가 pʲ 개인 부분군이 있음을 보이게 한다. (vii)의 p-군의 경우에서 정규라는 말을 뺀 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

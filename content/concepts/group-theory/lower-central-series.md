@@ -11,7 +11,7 @@ requires: [power-set, recursion-theorem, mathematical-induction, group, subgroup
 proof: full
 sources:
   - ref: mathlib4-group-theory
-    loc: "GroupTheory/Nilpotent.lean:21–23(⁅H, K⁆ 의 뜻), 215–220, 516–527(하강 중심열과 상승 중심열), 963–970(유도열과의 포함)"
+    loc: "GroupTheory/Nilpotent.lean:21–23(⁅H, K⁆ 의 뜻), 516–525(하강 중심열과 상승 중심열이 같은 번호에서 끝난다는 것), 963–970(유도열과의 포함)"
     checked: original
     note: "출처 파일은 두 부분군 H, K 의 교환자 hkh⁻¹k⁻¹ 들이 생성하는 부분군을 ⁅H, K⁆ 로 쓴다. 하강 중심열의 정의는 이 파일이 불러오는 다른 파일(Mathlib.GroupTheory.Nilpotent.LowerCentralSeries, 9줄)에 있고 이 파일은 그것을 가져다 쓴다. 969–970줄의 가해군 증명은 유도열의 n 번째 항이 하강 중심열의 n 번째 항에 든다는 것을 쓰며, 이것이 (3)이다."
   - ref: judson-abstract-algebra
