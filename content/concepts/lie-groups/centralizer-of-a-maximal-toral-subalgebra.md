@@ -104,7 +104,7 @@ $$
 ## 예시와 반례
 
 :::example[$\mathfrak{sl}_3(\mathbb{C})$의 대각행렬]
-$\mathfrak{sl}_3(\mathbb{C})$는 반단순입니다([[irreducible-linear-lie-algebra|기약으로 작용하는 행렬 리 대수]]의 (5)). $\mathfrak{t}$가 그 대각행렬 전체라 합시다. $h = \operatorname{diag}(h_1, h_2, h_3)$이면 $[h, A]$의 $(i, j)$ 성분은 $(h_i - h_j)a_{i,j}$입니다. $h = \operatorname{diag}(1, 2, -3)$으로 두면 $A$가 $\mathfrak{t}$와 교환할 때 $i \ne j$인 $a_{i,j}$가 모두 $0$이므로 $C_L(\mathfrak{t}) = \mathfrak{t}$입니다. $\operatorname{Kil}(A, B) = 6 \operatorname{tr}(AB)$이므로(불변 형식과 킬링 형식의 (8)) $\mathfrak{t}$의 기저 $\operatorname{diag}(1, -1, 0)$, $\operatorname{diag}(0, 1, -1)$에 관한 제한의 행렬은
+$\mathfrak{sl}_3(\mathbb{C})$는 반단순입니다([[irreducible-linear-lie-algebra|기약으로 작용하는 리 대수의 근기]]의 (5)). $\mathfrak{t}$가 그 대각행렬 전체라 합시다. $h = \operatorname{diag}(h_1, h_2, h_3)$이면 $[h, A]$의 $(i, j)$ 성분은 $(h_i - h_j)a_{i,j}$입니다. $h = \operatorname{diag}(1, 2, -3)$으로 두면 $A$가 $\mathfrak{t}$와 교환할 때 $i \ne j$인 $a_{i,j}$가 모두 $0$이므로 $C_L(\mathfrak{t}) = \mathfrak{t}$입니다. $\operatorname{Kil}(A, B) = 6 \operatorname{tr}(AB)$이므로(불변 형식과 킬링 형식의 (8)) $\mathfrak{t}$의 기저 $\operatorname{diag}(1, -1, 0)$, $\operatorname{diag}(0, 1, -1)$에 관한 제한의 행렬은
 $$
 \begin{pmatrix} 12 & -6 \\ -6 & 12 \end{pmatrix}
 $$

@@ -172,7 +172,7 @@ $$
 &E_{1,4} + E_{2,3}, \quad E_{4,1} + E_{3,2}
 \end{aligned}
 $$
-괄호를 계산해 보면 $L$은 $\mathfrak{gl}_4(\mathbb{C})$의 부분 리 대수입니다. $L$이 반단순인 것은 다음과 같이 봅니다. $L$의 모든 원소에 대하여 불변인 부분공간 $U \ne \{0\}$이 있다고 합시다. $\operatorname{diag}(2, 1, -2, -1) \in L$의 고윳값이 서로 다르므로 $U$는 표준기저의 벡터 $e_i$를 하나 포함하고, 나머지 원소를 곱해 $e_1, e_2, e_3, e_4$를 모두 얻습니다. 그래서 $L$은 $\mathbb{C}^4$에 기약으로 작용하고, 대각합이 모두 $0$이므로 [[irreducible-linear-lie-algebra|기약으로 작용하는 행렬 리 대수]]의 (3)에 의해 반단순입니다.
+괄호를 계산해 보면 $L$은 $\mathfrak{gl}_4(\mathbb{C})$의 부분 리 대수입니다. $L$이 반단순인 것은 다음과 같이 봅니다. $L$의 모든 원소에 대하여 불변인 부분공간 $U \ne \{0\}$이 있다고 합시다. $\operatorname{diag}(2, 1, -2, -1) \in L$의 고윳값이 서로 다르므로 $U$는 표준기저의 벡터 $e_i$를 하나 포함하고, 나머지 원소를 곱해 $e_1, e_2, e_3, e_4$를 모두 얻습니다. 그래서 $L$은 $\mathbb{C}^4$에 기약으로 작용하고, 대각합이 모두 $0$이므로 [[irreducible-linear-lie-algebra|기약으로 작용하는 리 대수의 근기]]의 (3)에 의해 반단순입니다.
 
 앞의 두 원소가 생성하는 $\mathfrak{t}$는 자기 자신을 중심화하는 토랄 부분대수이므로 극대입니다. $h = \operatorname{diag}(a, b, -a, -b)$에서 $\alpha(h) = a - b$, $\beta(h) = 2b$로 두면 $E_{1,2} - E_{4,3} \in L_\alpha$, $E_{2,4} \in L_\beta$입니다. $\beta + \alpha$의 값은 $a + b$, $\beta + 2\alpha$의 값은 $2a$이고 둘 다 근이며, $\beta + 3\alpha$와 $\beta - \alpha$는 근이 아닙니다. 그래서 $p = 2$, $q = 0$입니다. $h_\alpha = \operatorname{diag}(1, -1, -1, 1)$에서 $\beta(h_\alpha) = -2 = q - p$입니다.
 

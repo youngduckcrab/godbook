@@ -29,7 +29,7 @@ added: 2026-12-29
 ---
 
 :::statement
-$n$은 자연수이다. 리 대수 $\mathfrak{gl}_n(\mathbb{C})$와 $\mathfrak{sl}_n(\mathbb{C})$는 [[lie-algebra|리 대수]], 행렬의 곱과 전치 $A^T$는 [[matrix-product-over-a-ring|환 위의 행렬의 곱과 전치]], 가역과 $A^{-1}$는 [[invertible-matrix-over-a-field|체 위의 가역행렬]], 반단순은 [[radical-of-a-lie-algebra|리 대수의 근기와 반단순 리 대수]], 기약으로 작용한다는 말은 [[irreducible-linear-lie-algebra|기약으로 작용하는 행렬 리 대수]]의 것이다. 행렬 $A$는 [[matrices-and-linear-maps-over-a-field|체 위의 행렬과 선형사상]]의 $T_A$로 $\mathbb{C}^n$에 작용한다. $E_{j,k}$는 $(j, k)$ 성분이 $1$이고 나머지 성분이 $0$인 $n \times n$ 행렬이다.
+$n$은 자연수이다. 리 대수 $\mathfrak{gl}_n(\mathbb{C})$와 $\mathfrak{sl}_n(\mathbb{C})$는 [[lie-algebra|리 대수]], 행렬의 곱과 전치 $A^T$는 [[matrix-product-over-a-ring|환 위의 행렬의 곱과 전치]], 가역과 $A^{-1}$는 [[invertible-matrix-over-a-field|체 위의 가역행렬]], 반단순은 [[radical-of-a-lie-algebra|리 대수의 근기와 반단순 리 대수]], 기약으로 작용한다는 말은 [[irreducible-linear-lie-algebra|기약으로 작용하는 리 대수의 근기]]의 것이다. 행렬 $A$는 [[matrices-and-linear-maps-over-a-field|체 위의 행렬과 선형사상]]의 $T_A$로 $\mathbb{C}^n$에 작용한다. $E_{j,k}$는 $(j, k)$ 성분이 $1$이고 나머지 성분이 $0$인 $n \times n$ 행렬이다.
 
 **쌍선형 형식의 리 대수.** $Q \in M_{n \times n}(\mathbb{C})$에 대하여
 $$
@@ -225,7 +225,7 @@ $$
 
 $\dim_{\mathbb{C}} U = n - 1 \ge 2$이므로 $U$에 일차독립인 $w$, $w'$이 있다. $f_w(y) = 1$인 $y$를 잡고 $c = f_{w'}(y)$라 하자. 범함수 $f_{w'} - cf_w$는 $U = \operatorname{Ker} f_w = \operatorname{Ker} f_{w'}$에서 $0$이고 $y$에서도 $0$이다. 모든 $v \in \mathbb{C}^n$은 $v = (v - f_w(v)y) + f_w(v)y$이고 $v - f_w(v)y \in \operatorname{Ker} f_w$이므로 $f_{w'} - cf_w = f_{w' - cw}$는 영범함수이다. 그러면 $w' - cw = 0$이고, 이것은 $w$, $w'$이 일차독립이라는 것에 모순이다. 따라서 $\mathfrak{o}(Q)$는 $\mathbb{C}^n$에 기약으로 작용한다.
 
-*반단순.* $A$를 $T_A$로 보내는 함수는 $\mathfrak{o}(Q)$에서 $L(\mathbb{C}^n, \mathbb{C}^n)$의 부분 리 대수로의 동형사상이다. 그 부분 리 대수는 $\mathbb{C}^n$에 기약으로 작용하고 원소의 대각합이 모두 $0$이므로((3)) 반단순이다([[irreducible-linear-lie-algebra|기약으로 작용하는 행렬 리 대수]]의 (3)). 따라서 $\mathfrak{o}(Q)$도 반단순이다.
+*반단순.* $A$를 $T_A$로 보내는 함수는 $\mathfrak{o}(Q)$에서 $L(\mathbb{C}^n, \mathbb{C}^n)$의 부분 리 대수로의 동형사상이다. 그 부분 리 대수는 $\mathbb{C}^n$에 기약으로 작용하고 원소의 대각합이 모두 $0$이므로((3)) 반단순이다([[irreducible-linear-lie-algebra|기약으로 작용하는 리 대수의 근기]]의 (3)). 따라서 $\mathfrak{o}(Q)$도 반단순이다.
 
 **5의 증명.** $Q$의 $(i^*, i)$ 성분은 $\eta_{i^*} = \eta\eta_i$이므로 $Q^T = \eta Q$이다. $Q^TQ$의 $(j, k)$ 성분은 $\sum_i q_{i,j}q_{i,k}$이고, $q_{i,j} \ne 0$인 $i$는 $j^*$뿐이므로 $j \ne k$이면 $0$, $j = k$이면 $\eta_{j^*}^2 = 1$이다. 따라서 $Q^TQ = I_n$이다.
 
@@ -252,7 +252,7 @@ $$
 
 (iv) (i)에 의해 $h \in \mathfrak{o}(Q)$인 것은 정확히 모든 $i$에서 $x_{i^*} = -\eta_i^2x_i = -x_i$일 때이다. $i \ne j$인 자리의 성분은 모두 $0$이라 조건이 저절로 성립한다. $[h, E_{i,j}] = (x_i - x_j)E_{i,j}$이고 $[h, E_{j^*, i^*}] = (x_{j^*} - x_{i^*})E_{j^*, i^*} = (x_i - x_j)E_{j^*, i^*}$이므로 $[h, F_{i,j}] = (x_i - x_j)F_{i,j}$이다.
 
-**6의 증명.** (5)의 (iii)에 의해 $\dim_{\mathbb{C}} \mathfrak{so}_1(\mathbb{C}) = 0$이다. $\{O\}$는 반단순이다. $\mathfrak{sp}_2(\mathbb{C})$는 $3$차원이고 (3)에 의해 $3$차원인 $\mathfrak{sl}_2(\mathbb{C})$에 포함되므로 둘은 같다. $\mathfrak{sl}_2(\mathbb{C})$는 반단순이다(기약으로 작용하는 행렬 리 대수의 (5)). $\mathfrak{so}_2(\mathbb{C})$는 $F_{1,1} = E_{1,1} - E_{2,2}$로 생성되는 $1$차원 공간이고 가환이다. $\{0\}$이 아닌 가환 리 대수는 자기 자신이 가해 아이디얼이므로 반단순이 아니다. $\operatorname{span}_{\mathbb{C}}(e_1)$은 불변이므로 기약으로 작용하지 않는다.
+**6의 증명.** (5)의 (iii)에 의해 $\dim_{\mathbb{C}} \mathfrak{so}_1(\mathbb{C}) = 0$이다. $\{O\}$는 반단순이다. $\mathfrak{sp}_2(\mathbb{C})$는 $3$차원이고 (3)에 의해 $3$차원인 $\mathfrak{sl}_2(\mathbb{C})$에 포함되므로 둘은 같다. $\mathfrak{sl}_2(\mathbb{C})$는 반단순이다(기약으로 작용하는 리 대수의 근기의 (5)). $\mathfrak{so}_2(\mathbb{C})$는 $F_{1,1} = E_{1,1} - E_{2,2}$로 생성되는 $1$차원 공간이고 가환이다. $\{0\}$이 아닌 가환 리 대수는 자기 자신이 가해 아이디얼이므로 반단순이 아니다. $\operatorname{span}_{\mathbb{C}}(e_1)$은 불변이므로 기약으로 작용하지 않는다.
 :::
 
 ## 예시와 반례

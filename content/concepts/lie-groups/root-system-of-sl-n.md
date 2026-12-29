@@ -107,7 +107,7 @@ $(\varepsilon_k - \varepsilon_l)(E_{i,i} - E_{j,j})$를 $k$, $l$이 $i$, $j$와 
 :::
 
 :::proof
-$L$이 반단순이라는 것은 [[irreducible-linear-lie-algebra|기약으로 작용하는 행렬 리 대수]]의 (5)이다. $i \ne j$이면 $\operatorname{tr} E_{i,j} = 0$이므로 $E_{i,j} \in L$이다.
+$L$이 반단순이라는 것은 [[irreducible-linear-lie-algebra|기약으로 작용하는 리 대수의 근기]]의 (5)이다. $i \ne j$이면 $\operatorname{tr} E_{i,j} = 0$이므로 $E_{i,j} \in L$이다.
 
 **1과 2의 증명.** 두 대각행렬은 교환하므로 $\mathfrak{t}$는 가환인 부분 리 대수이다. $h = \operatorname{diag}(x_1, \dots, x_n) \in \mathfrak{t}$이고 $i \ne j$이면
 $$

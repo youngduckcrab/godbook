@@ -212,7 +212,7 @@ $H$, $X$, $Y$는 [[representation-of-a-lie-algebra|리 대수의 표현]]의 (6)
 :::
 
 :::example[대각합이 0인 3차 행렬의 근]
-$L = \mathfrak{sl}_3(\mathbb{C})$이고 $\mathfrak{t}$가 그 대각행렬 전체라 합시다. $L$은 반단순이고([[irreducible-linear-lie-algebra|기약으로 작용하는 행렬 리 대수]]의 (5)), $\mathfrak{t}$는 $C_L(\mathfrak{t}) = \mathfrak{t}$인 토랄 부분대수이므로 극대입니다. $\varepsilon_i(\operatorname{diag}(h_1, h_2, h_3)) = h_i$로 두면 $[h, E_{i,j}] = (\varepsilon_i - \varepsilon_j)(h)E_{i,j}$입니다. 근은 $i \ne j$인 $\varepsilon_i - \varepsilon_j$ 여섯 개이고 근 공간은 $\operatorname{span}_{\mathbb{C}}(E_{i,j})$이며, 차원의 식은 $8 = 2 + 6$입니다.
+$L = \mathfrak{sl}_3(\mathbb{C})$이고 $\mathfrak{t}$가 그 대각행렬 전체라 합시다. $L$은 반단순이고([[irreducible-linear-lie-algebra|기약으로 작용하는 리 대수의 근기]]의 (5)), $\mathfrak{t}$는 $C_L(\mathfrak{t}) = \mathfrak{t}$인 토랄 부분대수이므로 극대입니다. $\varepsilon_i(\operatorname{diag}(h_1, h_2, h_3)) = h_i$로 두면 $[h, E_{i,j}] = (\varepsilon_i - \varepsilon_j)(h)E_{i,j}$입니다. 근은 $i \ne j$인 $\varepsilon_i - \varepsilon_j$ 여섯 개이고 근 공간은 $\operatorname{span}_{\mathbb{C}}(E_{i,j})$이며, 차원의 식은 $8 = 2 + 6$입니다.
 
 $\operatorname{Kil}(A, B) = 6 \operatorname{tr}(AB)$이므로 $\alpha = \varepsilon_1 - \varepsilon_2$에 대하여 $t_\alpha = \tfrac{1}{6}\operatorname{diag}(1, -1, 0)$이고 $(\alpha, \alpha) = \tfrac{1}{3}$입니다. $\beta = \varepsilon_2 - \varepsilon_3$이면 $(\alpha, \beta) = \beta(t_\alpha) = -\tfrac{1}{6}$입니다. $\alpha + \beta = \varepsilon_1 - \varepsilon_3$은 근이고 $[E_{1,2}, E_{2,3}] = E_{1,3}$입니다. $\alpha - \beta = \varepsilon_1 - 2\varepsilon_2 + \varepsilon_3$은 근이 아니고, 과연 $[E_{1,2}, E_{3,2}] = 0$입니다.
 :::
