@@ -6,7 +6,7 @@ level: undergrad
 order: 75
 track: 기초
 requires: [ramsey-and-probabilistic-method, graph-theory-2, abstract-algebra, language-of-math, number-theory-intro, analysis-intro, combinatorics-and-graphs, group-actions-and-sylow, set-theory-size-order-choice, mathematical-logic-intro, computability-and-incompleteness, computability-2, automata-and-formal-languages, discrete-probability, primality-and-factoring]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
