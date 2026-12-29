@@ -1,7 +1,7 @@
 ---
 title: 선형사상과 부피의 예
 title_en: Examples of Volume under Linear Maps
-aliases: [평행사변형의 넓이, 타원판의 넓이, 단체의 부피, 가역이 아닌 행렬과 넓이, volume of a simplex]
+aliases: [평행사변형의 넓이, 타원판의 넓이, 표준 단체의 부피, 가역이 아닌 행렬과 넓이]
 kind: proposition
 field: real-analysis
 msc: ["26B15"]

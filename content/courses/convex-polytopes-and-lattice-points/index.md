@@ -9,7 +9,6 @@ requires: [number-theory-intro, number-theory-3, linear-algebra-2, modules-over-
 status: in-progress
 planned_units:
   - h-벡터와 위 한계
-  - 에르하르트 이론
   - 상호 법칙과 응용
 ---
 
