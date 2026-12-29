@@ -11,9 +11,13 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: huber-coding-theory-algebraic-combinatorics
-    loc: "1.3.3절 Example 1.13, p.14. 1.3.4절 Example 1.15, p.17"
+    loc: "1.3.3절 Theorem 1.6, p.13; Example 1.13, p.14. 1.3.4절 Example 1.15, p.17"
     checked: original
-    note: "해밍 무게 8 인 부호어의 받침이 5-(24, 8, 1) 설계, 최소 거리 7 인 부호의 해밍 무게 7 인 부호어의 받침이 4-(23, 7, 1) 설계라는 것을 적는다. 출처는 앞의 것을 확장 부호와 설계에 관한 일반적인 정리에서 얻는다. 이 항목은 다섯 점 가운데 하나의 자리를 지우고 완전 부호에서 얻는 설계의 성질을 쓰는 증명을 직접 적었다."
+    note: "해밍 무게 8 인 부호어의 받침이 5-(24, 8, 1) 설계, 최소 거리 7 인 부호의 해밍 무게 7 인 부호어의 받침이 4-(23, 7, 1) 설계라는 것을 적는다. 출처는 앞의 것을 확장 부호와 설계에 관한 일반적인 정리에서 얻는다. 이 항목은 다섯 점 가운데 하나의 자리를 지우고 완전 부호에서 얻는 설계의 성질을 쓰는 증명을 적었다. Theorem 1.6 의 뒷부분은 영벡터를 품은 이진 완전 부호를 한 자리 늘린 부호의 최소 무게 부호어의 받침이 슈타이너 (e + 2)-(n + 1, 2e + 2, 1) 설계라는 것이고, e = 3, n = 23 이면 (1)이다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.1절 Example 1.7의 뒷부분과 Lemma 1.1, p.10. 1.7절 Exercises (1), (5), (10)과 풀이, p.25–26"
+    checked: original
+    note: "p.10 은 위수 4 인 사영평면의 2-(21, 5, 1) 설계를 3-(22, 6, 1), 4-(23, 7, 1), 5-(24, 8, 1) 로 차례로 늘린다고 적는다. (4)의 세 설계를 거꾸로 따라간 것이다. Lemma 1.1 은 (2)의 λ_s 의 공식이고, 연습 (1)의 풀이는 759 를, 연습 (5)의 풀이는 길이 23 인 골레이 부호에 해밍 무게 7 인 부호어가 253 개라는 것을 적는다. 253 은 (4)의 (i)의 블록의 개수이다. 연습 (10)은 네 점에서 만나는 두 블록의 합도 블록이라는 토드의 보조정리로, 확인 질문의 첫째와 같다."
   - ref: havlicek-lenz-small-witt-design
     loc: "1절 Introduction, p.1–2"
     checked: original

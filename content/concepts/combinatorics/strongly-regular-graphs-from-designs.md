@@ -11,9 +11,21 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "17절의 Proposition 17.9 와 그 증명, p.182–183. 20.2절, p.214"
+    loc: "17.4절 Systems of mutually orthogonal Latin squares, Proposition 17.9 와 그 증명, p.182–183. 20.2절, p.214. 20.6절 Problem 164, p.223"
     checked: original
-    note: "Proposition 17.9 가 (2)이다. 출처는 직교 배열을 최소 거리가 정해진 부호로 적고 좌표의 개수를 n, 기호의 개수를 q 로 쓰며, 좌표가 하나 더 많으면 완전그래프라는 것도 적는다. p.182 의 증명은 거리가 n − 1 인 두 원소의 공통 이웃을 q − 2 개로 센다. 이것은 두 원소가 함께 갖는 항을 그대로 갖는 이웃만 센 것이고, 좌표가 셋 이상이면 두 원소와 서로 다른 좌표에서 만나는 이웃 (g − 1)(g − 2) 개가 더 있다. 이 항목의 (2)는 그것까지 센다. p.214 는 공통 이웃의 두 수가 같은 강한 정칙 그래프의 인접행렬의 행이 대칭 설계의 블록이고 거꾸로도 된다고 적으며, 이것이 (3)이다. (1)은 이 항목에서 적었다."
+    note: "Proposition 17.9 가 (2)이다. 출처는 직교 배열을 최소 거리가 정해진 부호로 적고 좌표의 개수를 n, 기호의 개수를 q 로 쓰며, 좌표가 하나 더 많으면 완전그래프라는 것도 적는다. p.182 의 증명은 거리가 n − 1 인 두 원소의 공통 이웃을 q − 2 개로 센다. 이것은 두 원소가 함께 갖는 항을 그대로 갖는 이웃만 센 것이고, 좌표가 셋 이상이면 두 원소와 서로 다른 좌표에서 만나는 이웃 (g − 1)(g − 2) 개가 더 있다. 이 항목의 (2)는 그것까지 센다. p.214 는 공통 이웃의 두 수가 같은 강한 정칙 그래프의 인접행렬의 행이 대칭 설계의 블록이고 거꾸로도 된다고 적으며, 이것이 (3)이다. Problem 164 는 서로 다른 두 꼭짓점의 공통 이웃의 수가 λ 와 λ + 2 인 강한 정칙 그래프에서 인접행렬에 단위행렬을 더해 대칭 설계를 얻는 문제이고, (3)의 (i)과 비슷하게 행을 블록으로 읽는다."
+  - ref: nica-spectral-graph-theory
+    loc: "Example 4.2, p.20; Example 4.4와 4.5, Theorem 4.8, p.21"
+    checked: original
+    note: "Example 4.4 의 룩 그래프는 (2)에서 g = 2 인 경우이고 매개변수가 같다. Example 4.5 는 K₄ × K₄ 의 두 공통 이웃 수가 모두 2 라고 적는다. '점이 열여섯 개인 대칭 설계'의 첫 그래프이다. Theorem 4.8 의 (i)은 군으로 만든 그래프의 매개변수 (n², 3n − 3, n, 6) 을 주고, 이것은 (2)에서 g = 3 인 때의 매개변수이다. Example 4.2 의 C₄ 는 n = 2, g = 2 인 확인 질문의 그래프이다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "2.3절 Example 2.3.2의 (ii), p.43"
+    checked: original
+    note: "위수 n 인 라틴 방진의 칸을 꼭짓점으로 하고 행, 열, 기호 가운데 하나가 같은 칸을 이은 그래프가 매개변수 (n², 3(n − 1), n, 6) 인 강한 정칙 그래프라고 적는다. (2)에서 g = 3 인 경우이다. 증명은 적지 않는다."
+  - ref: sason-strongly-regular-friendship
+    loc: "Example 3.1, p.14; Example 3.2, p.15"
+    checked: original
+    note: "Example 3.2 는 완전그래프 Kₙ 의 선그래프의 매개변수를 적는다. '두 점짜리 블록'의 블록 그래프와 같은 그래프이다. Example 3.1 은 K₄ □ K₄ 의 매개변수가 (16, 6, 2, 2) 라고 적는다. '점이 열여섯 개인 대칭 설계'의 첫 그래프이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

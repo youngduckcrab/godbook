@@ -11,13 +11,17 @@ requires: [set, set-operations, cartesian-product, function, injective-surjectiv
 proof: full
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "18.2절 Theorem 18.1 과 그 증명 가운데 n 을 6으로 나눈 나머지가 1인 경우, p.192–194"
+    loc: "18.2절 Theorem 18.1 과 그 증명 가운데 n 을 6으로 나눈 나머지가 1인 경우, p.192–194. 16.6절 Symmetric Latin Squares, Theorem 16.10, p.169–170"
     checked: original
-    note: "Theorem 18.1 이 (3)이다. 블록의 세 종류가 같다. 출처는 필요한 연산이 있다는 것을 Theorem 16.10 에서 가져오고, 이 항목은 나머지와 절반으로 바로 준다. 두 점을 담은 블록이 하나뿐이라는 것은 출처에서는 어떤 쌍이 셋째 종류의 블록에만 드는지 따져서, 이 항목에서는 블록의 개수를 세어 얻는다. 출처는 위수 1 을 따로 말하지 않고, 이 항목은 v ≥ 3 으로 둔다."
+    note: "Theorem 18.1 이 (3)이다. 블록의 세 종류가 같다. 출처는 필요한 연산이 있다는 것을 Theorem 16.10 에서 가져오고, 이 항목은 나머지와 절반으로 바로 준다. 두 점을 담은 블록이 하나뿐이라는 것은 출처에서는 어떤 쌍이 셋째 종류의 블록에만 드는지 따져서, 이 항목에서는 블록의 개수를 세어 얻는다. 출처는 위수 1 을 따로 말하지 않고, 이 항목은 v ≥ 3 으로 둔다. Theorem 16.10 의 증명이 처음에 놓는 2 × 2 방진(p.169)은 '점이 일곱 개일 때'의 연산의 표와 같다."
   - ref: dukes-lamken-kirkman-subdesigns
     loc: "1절 Introduction, p.1"
     checked: original
     note: "(3)의 조건이 필요하고 충분하다는 것을 문헌을 들어 적는다. 출처의 위수는 1 부터이다."
+  - ref: havlicek-lenz-small-witt-design
+    loc: "1절 Introduction, p.1"
+    checked: original
+    note: "S(2, 3, v) 가 있는 것은 정확히 v 를 6으로 나눈 나머지가 1이나 3일 때라는 것, 곧 (3)을 커크먼이 1847년에 증명했다고 적는다. 증명은 싣지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

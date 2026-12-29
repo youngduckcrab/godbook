@@ -11,13 +11,17 @@ proof: full
 requires: [set-operations, finite-set, number-of-elements-is-unique, subset-of-finite-set, disjoint-union-count, image-of-finite-set, even-and-odd, well-ordering-principle, counting-by-fibres, double-counting, sum-over-a-finite-set, finite-projective-plane, field, projective-plane-over-a-field, lines-in-the-projective-plane, projective-transformation]
 sources:
   - ref: browne-dougherty-o-cathain-segre-theorem
-    loc: "1절 Conics and ovals in a projective plane, Definition 9와 Proposition 10, p.6–7"
+    loc: "1절 Conics and ovals in a projective plane, Definition 9와 Proposition 10, p.6–7; 접선의 정의, p.4"
     checked: original
-    note: "Definition 9 는 어떤 직선과도 많아야 두 점에서 만나는 집합을 oval 이라 하고 점의 개수를 정하지 않는다. 이 항목은 그것을 아크라 하고, 오벌은 점이 n + 1 개인 것으로 한정한다. Proposition 10 이 (3)의 두 한계이다. 출처는 oval 의 한 점을 지나는 직선으로 q + 2 라는 한계를 얻고, 점이 q + 2 개일 때 바깥의 한 점을 지나는 직선들이 oval 을 둘씩 나눈다는 것에서 q 가 짝수임을 얻는다. (3)의 증명도 같은 길이고, 이 항목은 그 셈을 점의 개수가 m 인 아크에 대한 (2)로 먼저 적는다. 출처는 바깥의 점이 있다는 것을 따로 말하지 않는다. '삼각형과 한 점으로 된 오벌'에 나오는 세 직선 x + y = 0, x + z = 0, y + z = 0 은 p.9 의 Example 14 에도 나온다."
+    note: "Definition 9 는 어떤 직선과도 많아야 두 점에서 만나는 집합을 oval 이라 하고 점의 개수를 정하지 않는다. 이 항목은 그것을 아크라 하고, 오벌은 점이 n + 1 개인 것으로 한정한다. Proposition 10 이 (3)의 두 한계이다. 출처는 oval 의 한 점을 지나는 직선으로 q + 2 라는 한계를 얻고, 점이 q + 2 개일 때 바깥의 한 점을 지나는 직선들이 oval 을 둘씩 나눈다는 것에서 q 가 짝수임을 얻는다. (3)의 증명도 같은 길이고, 이 항목은 그 셈을 점의 개수가 m 인 아크에 대한 (2)로 먼저 적는다. 출처는 바깥의 점이 있다는 것을 따로 말하지 않는다. '삼각형과 한 점으로 된 오벌'에 나오는 세 직선 x + y = 0, x + z = 0, y + z = 0 은 p.9 의 Example 14 에도 나온다. 이 예의 네 점 (1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 1) 은 p.2 에서 사영평면의 공리를 확인할 때 쓰는 네 점과 같다. p.4 는 다양체와 한 점에서만 만나는 직선을 접선이라 하고, 이 항목의 접선도 같은 뜻이다."
   - ref: huber-coding-theory-algebraic-combinatorics
     loc: "1.3.5절 Codes and finite geometries, Theorem 1.10 뒤의 문단, p.19"
     checked: original
     note: "짝수 위수의 사영평면에서 어느 셋도 한 직선에 있지 않은 n + 2 개의 점을 hyperoval 이라 하고, 이것을 그냥 oval 이라 부르는 책도 있다고 적는다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.1절 Introduction to finite projective planes and combinatorial designs, Example 1.1, p.7"
+    checked: original
+    note: "점 1, …, 7 의 파노 평면을 블록 일곱 개로 적는다. 번호에서 1 을 빼면 '점이 일곱 개인 평면의 오벌과 초오벌'의 직선 일곱 개와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

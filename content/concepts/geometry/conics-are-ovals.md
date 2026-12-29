@@ -13,11 +13,19 @@ sources:
   - ref: browne-dougherty-o-cathain-segre-theorem
     loc: "1절 Conics and ovals in a projective plane, Definition 5와 Proposition 6, p.5; Example 8, p.5–6; Corollary 11, p.7"
     checked: original
-    note: "Proposition 6 은 비퇴화 이차곡선의 점이 q + 1 개이고 직선과 많아야 두 점에서 만난다는 것이고, Corollary 11 은 홀수 위수에서 이차곡선이 가장 큰 oval 이라는 것이다. 이 항목의 (2)에서 오벌을 얻는 방향에 해당한다. Definition 5 는 공집합이 아니고 직선을 통째로 품지 않는 이차곡선을 비퇴화라 하는데, 이 조건만으로는 점이 하나뿐인 이차곡선이 남는다('점이 하나뿐인 기약 이차곡선'). Proposition 6 의 증명은 곡선 위의 모든 점에서 기울기 벡터가 0 이 아니라는 조건을 비퇴화와 같은 것으로 쓴다. 이 항목은 매개화한다는 조건으로 진술한다. 출처는 한 점을 지나는 직선마다 나머지 교점을 찾아 점을 세고, 이 항목은 매개식을 쓴다. Example 8 은 x² − yz 의 점을 [α : α² : 1] 과 [0 : 1 : 0] 으로 적는다. 좌표의 순서만 다른 XZ − Y² 의 매개식이다."
+    note: "Proposition 6 은 비퇴화 이차곡선의 점이 q + 1 개이고 직선과 많아야 두 점에서 만난다는 것이고, Corollary 11 은 홀수 위수에서 이차곡선이 가장 큰 oval 이라는 것이다. 이 항목의 (2)에서 오벌을 얻는 방향에 해당한다. Definition 5 는 공집합이 아니고 직선을 통째로 품지 않는 이차곡선을 비퇴화라 하는데, 이 조건만으로는 점이 하나뿐인 이차곡선이 남는다('점이 하나뿐인 기약 이차곡선'). Proposition 6 의 증명은 곡선 위의 모든 점에서 기울기 벡터가 0 이 아니라는 조건을 비퇴화와 같은 것으로 쓴다. 이 항목은 매개화한다는 조건으로 진술한다. 출처는 한 점을 지나는 직선마다 나머지 교점을 찾아 점을 세고, 이 항목은 매개식을 쓴다. Example 8 은 x² − yz 의 점을 [α : α² : 1] 과 [0 : 1 : 0] 으로 적는다. 좌표의 순서만 다른 XZ − Y² 의 매개식이다. 표수가 2 이면 x² − yz 는 확인 질문의 X² + YZ 와 같은 식이다. '원소가 다섯 개인 체의 XY + YZ + ZX'의 이차곡선은 p.12 의 Theorem 16 의 증명 끝에 나오는 x₁x₂ + x₂x₃ + x₃x₁ 과 같다."
   - ref: browne-dougherty-o-cathain-segre-theorem
     loc: "1절, Corollary 11 뒤의 둘째 문단, p.7"
     checked: original
     note: "짝수 위수의 평면에 점이 q + 2 개인 oval 이 있다고 적는다. (5)의 뒷부분이다. 증명은 적지 않는다."
+  - ref: browne-dougherty-o-cathain-segre-theorem
+    loc: "1절, Proposition 3과 그 앞 문단, Example 4, p.4–5"
+    checked: original
+    note: "접선을 다양체와 한 점에서만 만나는 직선으로 정하고, Proposition 3 은 접공간이 기울기 벡터의 직교여공간이라고 적는다. (3)이 견주는 두 가지 접선이다. Proposition 3 에는 증명 대신 x² − yz 의 예가 붙어 있다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.5절 Codes and finite geometries, Theorem 1.10 뒤의 문단, p.19"
+    checked: original
+    note: "짝수 위수 n 의 사영평면에 어느 셋도 한 직선에 있지 않은 n + 2 개의 점, 곧 hyperoval 이 있다고 적는다. (5)의 뒷부분이다. 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

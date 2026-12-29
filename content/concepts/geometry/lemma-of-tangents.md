@@ -11,7 +11,7 @@ proof: full
 requires: [set-operations, injective-surjective-bijective, number-of-elements-is-unique, subset-of-finite-set, disjoint-union-count, image-of-finite-set, field, integral-domain, finite-products-in-a-commutative-ring, product-over-a-finite-set-in-a-commutative-ring, polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, factor-theorem-for-polynomials, characteristic-of-a-ring, order-of-a-finite-field, projective-plane-over-a-field, lines-in-the-projective-plane, projective-transformation, homogenization, plane-algebraic-curve, arc-in-a-projective-plane, tangents-of-an-oval, conics-are-ovals]
 sources:
   - ref: browne-dougherty-o-cathain-segre-theorem
-    loc: "3절 The main theorem, Lemma 15와 그 증명, 식 (1)과 (2), p.9–10"
+    loc: "3절 The main theorem, Lemma 15와 그 증명, 식 (1)과 (2), p.9–10; Theorem 16의 증명, p.11"
     checked: original
     note: "출처의 진술은 오벌의 세 점이 이루는 삼각형과 세 접선이 이루는 삼각형에서 대응하는 꼭짓점을 이은 세 직선이 한 점에서 만난다는 것이고, 그 증명의 식 (2)가 k₁k₂k₃ = −1 이다. 이 항목의 (2)는 식 (2)를 a₁a₂a₃ = −1 로 적은 것이고 증명도 같은 셈이다. (3)은 이것을 좌표를 옮기지 않은 세 점에 대한 등식으로 바꾼 꼴이고, 이 꼴은 출처의 Lemma 15 에 적혀 있지 않다. p.11 에서 넷째 점에 대해 얻는 세 등식은 (3)의 특수한 경우와 같다. 출처는 q 가 홀수라고 가정한다. 이 항목은 (1)을 q 가 짝수일 때에도 증명해 그 가정을 없앤다. 출처는 0 이 아닌 원소의 곱이 −1 이라는 것을 곱셈군이 순환군이어서 위수가 2 인 원소가 하나라는 말로 보이고, 이 항목은 다항식 X^(q−1) − 1 의 인수분해로 보인다. 인쇄본의 식 (1)은 세 직선 L₁(k₂k₃), L₂(k₁k₃), L₃(k₁k₂)의 식을 적는데, 바로 앞에서 정한 점 s₁ = [k₃ : 1 : k₃k₂] 는 x₂ = k₂k₃x₃ 을 만족하지 않는 경우가 있다. 이 항목은 이 식을 쓰지 않는다."
 status: reviewed

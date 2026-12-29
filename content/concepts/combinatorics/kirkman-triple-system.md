@@ -13,7 +13,15 @@ sources:
   - ref: dukes-lamken-kirkman-subdesigns
     loc: "1절 Introduction, p.1 (정의와 블록의 개수, 여학생 문제), p.2 (v 를 6으로 나눈 나머지가 3이라는 가정)"
     checked: original
-    note: "정의가 같다. 출처는 블록이 평행류 (v − 1)/2 개로 나뉘고 하나의 크기가 v/3 이라고 적는다. 이 항목은 그 까닭을 세어 보인다. (3)의 판정은 다음의 구성에서 확인할 것을 줄이려고 따로 적었다. (4)의 점 아홉 개의 배열은 셋씩 줄지은 숫자판의 가로줄, 세로줄, 두 방향의 비스듬한 줄로 직접 만들었다."
+    note: "정의가 같다. 출처는 블록이 평행류 (v − 1)/2 개로 나뉘고 하나의 크기가 v/3 이라고 적는다. 이 항목은 그 까닭을 세어 보인다. (3)의 판정은 다음의 구성에서 확인할 것을 줄이려고 따로 적었다. p.2 의 Figure 1 은 커크먼이 낸 KTS(15) 의 표이다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.1절 Introduction to finite projective planes and combinatorial designs, Example 1.2, p.7–8"
+    checked: original
+    note: "(4)의 점 아홉 개의 블록 열두 개가 여기에 같은 차례로 적혀 있고, 123, 456, 789 를 세 줄로 놓은 배열에서 얻는다고 적는다. 위수 3 인 아핀평면이다. 이 항목은 그 열두 블록을 셋씩 네 줄로 나눈 것이 평행류로의 분해라는 것까지 확인한다."
+  - ref: afp-design-theory
+    loc: "resolution_class_size2, Resolvable_Designs.thy:116; resolvable_design_num_res_classes, Resolvable_Designs.thy:135"
+    checked: original
+    note: "(1)을 블록의 크기가 k 인 설계에서 형식 증명한 것이다. 평행류 하나의 블록은 v/k 개이고, 평행류의 개수는 한 점을 담은 블록의 개수와 같다. 출처의 블록은 중복집합이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "18.2절 Proposition 18.4 와 그 증명, 그 뒤의 문단, p.191–192"
+    loc: "18.2절 Proposition 18.4 와 그 증명, 그 뒤의 문단, p.191–192; 18.3절 Example 18.2, p.195"
     checked: original
-    note: "Proposition 18.4 가 (1)과 (2)이고, 원소가 e + 1 개인 집합을 단어로 보아 그 단어를 담은 공을 찾는 증명이 같다. 출처는 길이가 2e + 1 인 경우를 따로 말하지 않는다. 이 항목은 설계의 정의가 블록보다 점이 많을 것을 요구하므로 그 경우를 (3)으로 떼어 놓았다. (4)의 삼중계를 검사 행렬의 두 열과 그 합으로 읽는 것이 p.192 의 설명과 같다."
+    note: "Proposition 18.4 가 (1)과 (2)이고, 원소가 e + 1 개인 집합을 단어로 보아 그 단어를 담은 공을 찾는 증명이 같다. 출처는 길이가 2e + 1 인 경우를 따로 말하지 않는다. 이 항목은 설계의 정의가 블록보다 점이 많을 것을 요구하므로 그 경우를 (3)으로 떼어 놓았다. (4)의 삼중계를 검사 행렬의 두 열과 그 합으로 읽는 것이 p.192 의 설명과 같다. '길이가 7인 해밍 부호'의 일곱 블록은 Example 18.2 의 파노 평면의 일곱 직선과 같다."
   - ref: huber-coding-theory-algebraic-combinatorics
-    loc: "1.3.3절 Example 1.12, p.14"
+    loc: "1.3.3절 Perfect codes and designs, Theorem 1.6, p.13; Example 1.12, p.14; 1.3.2절 Example 1.8, p.12"
     checked: original
-    note: "길이 2^m − 1 인 이진 해밍 부호의 해밍 무게 3 인 부호어의 받침이 슈타이너 삼중계를 이룬다고 적는다. (4)의 앞부분이다."
+    note: "길이 2^m − 1 인 이진 해밍 부호의 해밍 무게 3 인 부호어의 받침이 슈타이너 삼중계를 이룬다고 적는다. (4)의 뒷부분이다. Theorem 1.6 은 영벡터를 품은 이진 부호가 완전 부호인 것이 해밍 무게 2e + 1 인 부호어의 받침이 슈타이너 (e + 1)-(n, 2e + 1, 1) 설계를 이루는 것과 같다는 것이고, 한 방향이 (1)과 (2)이다. 부호가 선형일 것을 요구하지 않는 점도 같다. 증명은 문헌을 가리킨다. Example 1.8 은 길이 7 인 해밍 부호의 해밍 무게 3 인 부호어 일곱 개가 파노 평면의 결합행렬의 행이라고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

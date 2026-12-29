@@ -11,9 +11,13 @@ requires: [set, set-operations, cartesian-product, finite-set, number-of-element
 proof: full
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "18.2절 Theorem 18.1 의 증명 가운데 n 을 6으로 나눈 나머지가 3인 경우, p.193. 보스의 구성이라는 말은 p.194"
+    loc: "18.2절 Theorem 18.1 의 증명 가운데 n 을 6으로 나눈 나머지가 3인 경우, p.193. 보스의 구성이라는 말은 p.194. 16.6절 Symmetric Latin Squares, Theorem 16.10, p.169–170"
     checked: original
-    note: "블록의 두 종류와 두 점을 담은 블록을 찾는 길이 같다. 출처는 x ∘ x = x 이고 순서를 바꾸어도 값이 같은 연산(대칭인 준군)이 있다는 것을 Theorem 16.10 에서 가져오고, 이 항목은 그런 연산을 2로 나누는 식으로 바로 준다. 두 점을 담은 블록이 하나뿐이라는 것은 블록의 개수를 세어 얻는다."
+    note: "블록의 두 종류와 두 점을 담은 블록을 찾는 길이 같다. 출처는 x ∘ x = x 이고 순서를 바꾸어도 값이 같은 연산(대칭인 준군)이 있다는 것을 Theorem 16.10 에서 가져오고, 이 항목은 그런 연산을 2로 나누는 식으로 바로 준다. 두 점을 담은 블록이 하나뿐이라는 것을 출처는 블록을 찾는 과정에서 한 가지로 정해진다고 적어 얻고, 이 항목은 블록의 개수를 세어 얻는다. Theorem 16.10 의 증명이 처음에 놓는 3 × 3 방진(p.170)은 '점이 아홉 개일 때'의 연산의 표와 같다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.1절 Introduction to finite projective planes and combinatorial designs, Example 1.2, p.7–8"
+    checked: original
+    note: "점이 아홉 개인 2-(9, 3, 1) 설계를 블록 열두 개로 적고, 이름 바꾸기를 빼면 하나뿐이라고 적는다. '점이 아홉 개일 때'의 삼중계와 매개변수가 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

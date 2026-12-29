@@ -13,7 +13,7 @@ sources:
   - ref: browne-dougherty-o-cathain-segre-theorem
     loc: "1절의 Definition 9와 Proposition 10, p.6–7; 3절 The main theorem 의 첫 문단, p.9"
     checked: original
-    note: "Proposition 10 과 그 증명은 oval 의 점의 개수의 한계를 다루고, 점이 q + 2 개이면 접선이 없다고 적는다. 이 항목의 증명은 같은 셈, 곧 한 점을 지나는 직선들이 오벌의 점을 하나나 둘씩 나누는 것을 점이 n + 1 개일 때에 쓴다. p.9 는 세그레의 원래 증명이 접선의 교점에 관한 Qvist 의 결과를 썼다고만 적고 그 내용은 적지 않는다. 짝수 위수에서 접선이 한 점을 지난다는 (2)와 홀수 위수에 관한 (4)는 이 글에 진술되어 있지 않다. p.10 의 Lemma 15 의 증명은 점마다 접선이 하나라는 (1)을 쓴다."
+    note: "Proposition 10 과 그 증명은 oval 의 점의 개수의 한계를 다루고, 점이 q + 2 개이면 접선이 없다고 적는다. 이 항목의 증명은 같은 셈, 곧 한 점을 지나는 직선들이 오벌의 점을 하나나 둘씩 나누는 것을 점이 n + 1 개일 때에 쓴다. p.9 는 세그레의 원래 증명이 접선의 교점에 관한 Qvist 의 결과를 썼다고만 적고 그 내용은 적지 않는다. 짝수 위수에서 접선이 한 점을 지난다는 (2)와 홀수 위수에 관한 (4)는 이 글에 진술되어 있지 않다. p.10 의 Lemma 15 의 증명은 점마다 접선이 하나라는 (1)을 쓴다. '위수 3에서 한 점을 지나지 않는 접선'의 앞의 세 접선은 p.9 의 Example 14 에 나오는 세 직선 x₁ + x₂ = 0, x₁ + x₃ = 0, x₂ + x₃ = 0 과 같다."
   - ref: huber-coding-theory-algebraic-combinatorics
     loc: "1.3.5절 Codes and finite geometries, Theorem 1.10 뒤의 문단, p.19"
     checked: original

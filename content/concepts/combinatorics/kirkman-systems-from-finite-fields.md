@@ -11,9 +11,9 @@ requires: [set, set-operations, cartesian-product, function, injective-surjectiv
 proof: full
 sources:
   - ref: dukes-lamken-kirkman-subdesigns
-    loc: "2.1절의 Lemma 2.4 와 그 앞 문단, p.4. 여학생 문제는 1절, p.1–2"
+    loc: "2.1절의 Lemma 2.4 와 그 앞 문단, p.4. 여학생 문제와 Theorem 1.1 은 1절, p.1–2"
     checked: original
-    note: "Lemma 2.4 는 q 가 6으로 나눈 나머지가 1인 소수의 거듭제곱일 때 KTS(2q + 1) 로서 점이 q 개인 슈타이너 삼중계를 품은 것이 있다는 진술이고, 출처는 증명 대신 Ray-Chaudhuri 와 Wilson 의 유한체 구성을 가리킨다. 하루치 묶음의 블록과 (1), (2)의 증명은 이 항목에서 적었고, 여섯제곱하여 1이 되는 원소의 등식으로 모든 차가 나오는 것을 확인했다. (3)의 배열은 이 구성에 q = 7 을 넣은 것이다. 출처의 p.2 는 커크먼의 답을 따로 싣는다."
+    note: "Lemma 2.4 는 q 가 6으로 나눈 나머지가 1인 소수의 거듭제곱일 때 KTS(2q + 1) 로서 점이 q 개인 슈타이너 삼중계를 품은 것이 있다는 진술이고, 출처는 증명 대신 Ray-Chaudhuri 와 Wilson 의 유한체 구성을 가리킨다. 하루치 묶음의 블록과 (1), (2)의 증명은 이 항목에서 적었고, 여섯제곱하여 1이 되는 원소의 등식으로 모든 차가 나오는 것을 확인했다. (3)의 배열은 이 구성에 q = 7 을 넣은 것이다. 출처의 p.2 는 커크먼의 답을 따로 싣는다. 그 답도 '이레 동안의 산책'처럼 점 일곱 개의 슈타이너 삼중계를 품는다. p.2 의 Theorem 1.1 은 u 를 6으로 나눈 나머지가 1이면 언제나 STS(u) 를 품은 KTS(2u + 1) 이 있다는 것이고, (4)는 u 가 소수의 거듭제곱인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

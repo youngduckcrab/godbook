@@ -11,9 +11,13 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: huber-coding-theory-algebraic-combinatorics
-    loc: "1.3.6절 Construction 1.12 의 둘째 구성, p.20. 1.3.3절 Example 1.13, p.14"
+    loc: "1.3.6절 Construction 1.12 의 둘째 구성, p.20. 1.3.3절 Example 1.13과 Remark 1.4, p.14. 1.3.4절 Example 1.15, p.17"
     checked: original
-    note: "2-(11, 6, 3) 설계의 결합행렬에 0 과 1 로 된 행과 열을 붙이고 단위행렬과 나란히 놓는 구성이 같다. 출처는 이 행렬이 확장 이진 골레이 부호를 생성한다고만 적고, 증명은 이 항목에서 적었다. 이 항목은 결합행렬이 전치와 같아지도록 점의 순서를 골랐고, 그래서 두 절반을 맞바꾸는 것만으로 증명의 뒤쪽 절반이 끝난다. (5)의 부호가 완전 부호라는 것은 Example 1.13 에 있다. 매개변수가 같은 부호가 하나뿐이라는 것은 이 항목에서 다루지 않는다."
+    note: "2-(11, 6, 3) 설계의 결합행렬에 0 과 1 로 된 행과 열을 붙이고 단위행렬과 나란히 놓는 구성이 같다. 출처는 이 행렬이 확장 이진 골레이 부호를 생성한다고만 적고, 증명은 이 항목에서 적었다. 이 항목은 결합행렬이 전치와 같아지도록 점의 순서를 골랐고, 그래서 두 절반을 맞바꾸는 것만으로 증명의 뒤쪽 절반이 끝난다. (5)의 부호가 완전 부호라는 것은 Example 1.13 에 있다. Example 1.15 는 확장 부호가 자기 쌍대이고 부호어의 해밍 무게가 0, 8, 12, 16, 24 라고 적는다. (2)와 (4)이다. Remark 1.4 는 골레이 부호가 동치를 빼면 하나뿐이라고 적는다. 이 항목은 그것을 다루지 않는다."
+  - ref: potapov-perfect-combinatorial-structures
+    loc: "19.4절 Perfect Codes in Hamming Graphs, p.210"
+    checked: original
+    note: "길이 23 인 이진 3-완전 부호를 골레이가 선형 부호로 찾았고 등거리변환을 빼면 하나뿐이라고 적는다. (5)의 부호이다. 만드는 법과 증명은 싣지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

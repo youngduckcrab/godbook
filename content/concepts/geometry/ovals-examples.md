@@ -13,11 +13,11 @@ sources:
   - ref: browne-dougherty-o-cathain-segre-theorem
     loc: "1절, Corollary 11 뒤의 둘째 문단, p.7"
     checked: original
-    note: "짝수 위수의 평면에는 점이 q + 2 개이고 이차곡선에서 오지 않는 가장 큰 oval 이 있다고만 적고, 예나 증명은 적지 않는다. 이 항목은 점이 q + 1 개인 오벌에 대해 진술하고, 이차곡선의 점 하나를 중심점과 바꾸어 예를 만든다. 이 만드는 방법은 이 글에 나오지 않는다. 첫 예의 이차곡선 X² − YZ 는 p.5–6 의 Example 8 의 곡선과 같다."
+    note: "짝수 위수의 유한 평면에 점이 q + 2 개인 가장 큰 oval 이 있고 그 모두를 이차곡선으로 만들 수 있는 것은 아니라고 적으며, 예나 증명은 적지 않는다. 이 뜻에서 세그레의 결과가 best possible 이라고 하는데, '원소가 여덟 개인 체에서 세그레의 정리'도 홀수라는 가정을 뺄 수 없다는 것을 보인다. 이 항목은 점이 q + 1 개인 오벌에 대해 진술하고, 이차곡선의 점 하나를 중심점과 바꾸어 예를 만든다. 이 만드는 방법은 이 글에 나오지 않는다. '원소가 두 개나 네 개인 체에서 점을 바꾸기'의 이차곡선 X² − YZ 는 p.4–5 의 Example 4 와 p.5–6 의 Example 8 의 곡선과 같다."
   - ref: huber-coding-theory-algebraic-combinatorics
-    loc: "1.3.5절 Codes and finite geometries, Theorem 1.10 뒤의 문단, p.19"
+    loc: "1.3.5절 Codes and finite geometries, Theorem 1.10 뒤의 문단과 Theorem 1.11, p.19; 1.3.2절 Example 1.8, p.12"
     checked: original
-    note: "hyperoval 이라는 이름과 짝수 위수의 평면에 그런 집합이 있다는 것이 나온다."
+    note: "hyperoval 이라는 이름과 짝수 위수의 평면에 그런 집합이 있다는 것이 나온다. Theorem 1.11 은 위수 n 을 4로 나눈 나머지가 2일 때 결합행렬의 행이 생성하는 이진 부호에서 해밍 무게 n + 2 인 부호어가 hyperoval 에 대응한다는 것이다. n = 2 이면 이 부호는 Example 1.8 의 [7, 4, 3] 해밍 부호이고 해밍 무게 4 인 부호어가 7개이므로, (2)의 초오벌의 개수와 맞는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

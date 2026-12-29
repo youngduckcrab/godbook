@@ -11,9 +11,9 @@ proof: full
 requires: [set-operations, number-of-elements-is-unique, subset-of-finite-set, field, characteristic-of-a-ring, polynomial-ring-in-several-variables, projective-plane-over-a-field, lines-in-the-projective-plane, projective-transformation, homogenization, plane-algebraic-curve, formal-partial-derivatives, multiplicity-of-a-point-on-a-curve, parametrization-of-a-conic, classification-of-conics, five-points-determine-a-conic, arc-in-a-projective-plane, tangents-of-an-oval, conics-are-ovals, lemma-of-tangents]
 sources:
   - ref: browne-dougherty-o-cathain-segre-theorem
-    loc: "3절 The main theorem, Theorem 16과 그 증명, p.11–12; Remark 17, p.12"
+    loc: "3절 The main theorem, Theorem 16과 그 증명, p.11–12; Remark 17, p.12; 1절의 Corollary 11과 그 뒤의 문단, p.7"
     checked: original
-    note: "Theorem 16 은 홀수 위수의 데자르그 평면의 oval 이 이차곡선이라는 것이고, (2)의 중심 부분이다. 세 점을 좌표점으로, 세 접선을 두 좌표의 합이 0 인 직선으로 맞춘 뒤 넷째 점에서의 접선을 접선 보조정리로 정하는 길은 같다. 출처는 넷째 점과 좌표점 둘로 된 세 삼각형에 데자르그 정리를 써서 접선의 계수에 관한 세 등식을 얻는다. 이 항목은 그 가운데 두 등식을 접선 보조정리의 (3)에서 바로 얻어 쓰고, 셋째 등식은 쓰지 않는다. Remark 17 은 이차곡선이 모두 사영 동치라고 적는다. (3)은 세 점을 정해 옮길 수 있다는 것까지 진술한다."
+    note: "Theorem 16 은 표수가 홀수인 유한 사영평면에서 점이 가장 많은 oval(maximal oval)의 점이 이차식을 만족한다는 것이고, (2)의 중심 부분이다. 세 점을 좌표점으로, 세 접선을 두 좌표의 합이 0 인 직선으로 맞춘 뒤 넷째 점에서의 접선을 접선 보조정리로 정하는 길은 같다. 출처는 넷째 점과 좌표점 둘로 된 세 삼각형에 데자르그 정리를 써서 접선의 계수에 관한 세 등식을 얻는다. 이 항목은 그 가운데 두 등식을 접선 보조정리의 (3)에서 바로 얻어 쓰고, 셋째 등식은 쓰지 않는다. 표수가 홀수라는 가정은 출처에서도 마지막 식 2b₃(c₁c₂ + c₂c₃ + c₃c₁) = 0 에서 2 를 없앨 때 쓰인다(p.12). Remark 17 은 이차곡선이 모두 사영 동치라고 적는다. p.7 은 이차곡선이 가장 큰 oval 이라는 Corollary 11 의 역이 세그레의 정리라고 적는다. (3)은 세 점을 정해 옮길 수 있다는 것까지 진술한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

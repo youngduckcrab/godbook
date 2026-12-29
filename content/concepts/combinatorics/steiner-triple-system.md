@@ -17,11 +17,15 @@ sources:
   - ref: dukes-lamken-kirkman-subdesigns
     loc: "1절 Introduction, p.1"
     checked: original
-    note: "점의 집합과 원소가 세 개인 부분집합의 모임으로 정의한다. 출처는 위수 1 도 허락하고, 이 항목은 v ≥ 3 으로 둔다."
+    note: "점의 집합과 원소가 세 개인 부분집합의 모임으로 정의한다. 출처는 위수 1 도 허락하고, 이 항목은 v ≥ 3 으로 둔다. (3)의 필요조건을 간단한 세기로 얻는다고 적고, (2)의 블록의 개수 v(v − 1)/6 도 적는다."
   - ref: huber-coding-theory-algebraic-combinatorics
-    loc: "1.3.1절 Introduction to finite projective planes and combinatorial designs, p.6"
+    loc: "1.3.1절 Introduction to finite projective planes and combinatorial designs, p.6; Example 1.1, p.7"
     checked: original
-    note: "슈타이너가 1853년에 낸 문제와 그보다 앞선 연구에 관한 이야기의 근거이다."
+    note: "슈타이너가 1853년에 낸 문제와 그보다 앞선 연구에 관한 이야기의 근거이다. p.6 은 t = 2, k = 3 인 슈타이너 설계로 STS(v) 를 정의한다. Example 1.1 의 일곱 블록에서 번호를 1씩 줄이면 '점이 일곱 개일 때'의 일곱 블록과 같다."
+  - ref: havlicek-lenz-small-witt-design
+    loc: "1절 Introduction, p.1"
+    checked: original
+    note: "슈타이너의 1853년 문제를 S(2, 3, v) 를 묻는 것으로 읽고, 커크먼이 1847년에 이미 v 를 6으로 나눈 나머지가 1이나 3인 것이 필요하고 충분하다는 것을 증명했다고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
