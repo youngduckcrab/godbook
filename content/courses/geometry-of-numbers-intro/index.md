@@ -5,10 +5,9 @@ summary: 공간에 규칙적으로 놓인 점들인 격자를 다룬다. 쌍대 
 level: undergrad
 order: 84
 track: 대수
-requires: [language-of-math, analysis-intro, linear-algebra, number-theory-intro, abstract-algebra, linear-algebra-2, topology-intro, linear-algebra-3, riemann-integral, polynomials-fields-and-galois, linear-algebra-4, series-and-power-series, complex-numbers, multivariable-analysis, modules-over-euclidean-domains, multivariable-analysis-2, number-theory-3, representation-theory-of-finite-groups, field-theory-2, analytic-number-theory-intro, coding-theory, differential-forms-and-stokes, quadratic-forms-and-hasse-minkowski, modular-forms-intro, transcendental-numbers, number-fields, dynamical-systems-intro, symmetry-of-plane-and-space, lie-algebras-and-root-systems, additive-combinatorics-intro, computational-complexity-intro, convex-polytopes-and-lattice-points, block-designs-and-finite-geometry]
+requires: [convexity-and-linear-programming, vector-calculus, language-of-math, analysis-intro, linear-algebra, number-theory-intro, abstract-algebra, linear-algebra-2, topology-intro, linear-algebra-3, riemann-integral, polynomials-fields-and-galois, linear-algebra-4, series-and-power-series, complex-numbers, multivariable-analysis, modules-over-euclidean-domains, multivariable-analysis-2, number-theory-3, representation-theory-of-finite-groups, field-theory-2, analytic-number-theory-intro, coding-theory, differential-forms-and-stokes, quadratic-forms-and-hasse-minkowski, modular-forms-intro, transcendental-numbers, number-fields, dynamical-systems-intro, symmetry-of-plane-and-space, lie-algebras-and-root-systems, additive-combinatorics-intro, computational-complexity-intro, convex-polytopes-and-lattice-points, block-designs-and-finite-geometry]
 status: in-progress
 planned_units:
-  - 볼록체와 연속 최소
   - 에르미트 상수와 이차형식의 축소
   - 공 채우기
   - 부호와 짝수 유니모듈러 격자
