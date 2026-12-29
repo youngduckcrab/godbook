@@ -9,7 +9,6 @@ requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3,
 status: in-progress
 planned_units:
   - 정다면체와 O(3)의 유한 부분군
-  - 벽지군의 자료
   - 열일곱 벽지군
 ---
 
