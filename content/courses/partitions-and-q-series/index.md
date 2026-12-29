@@ -5,10 +5,9 @@ summary: 수의 분할을 세는 형식적 멱급수의 등식을 수렴을 묻�
 level: undergrad
 order: 63
 track: 대수
-requires: [riemann-integral, central-limit-theorem, complex-linear-algebra, language-of-math, number-theory-intro, analysis-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, complex-analysis-3, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-of-symmetric-groups, transcendental-numbers]
+requires: [group-actions-and-sylow, linear-algebra, analytic-number-theory-intro, riemann-integral, central-limit-theorem, complex-linear-algebra, language-of-math, number-theory-intro, analysis-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, complex-analysis-3, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-of-symmetric-groups, transcendental-numbers]
 status: in-progress
 planned_units:
-  - 분할의 전단사
   - q-이항계수
   - 오각수 정리와 야코비 삼중곱
   - 라마누잔 합동식
