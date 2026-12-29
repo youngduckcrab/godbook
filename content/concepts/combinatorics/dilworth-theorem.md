@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: keller-trotter-applied-combinatorics
-    loc: "Dilworth's Chain Covering Theorem and its Dual, source/s_posets_dilworth.ptx:9–19, 122–186; 너비의 정의: Basic Notation and Terminology, source/s_posets_intro.ptx:219–226"
+    loc: "Dilworth's Chain Covering Theorem and its Dual, source/s_posets_dilworth.ptx:9–19, 122–186; 너비의 정의: Basic Notation and Terminology, source/s_posets_intro.ptx:219–226; Partially Ordered Sets 장의 연습문제, source/s_posets_exercises.ptx:164–182"
     checked: original
-    note: "Theorem 'Dilworth's Theorem' 은 너비가 w 인 부분순서집합이 w 개의 사슬로 나누어지고 더 적은 사슬로는 나눌 수 없다고 진술한다. (2)와 같다. 증명은 점의 개수에 대한 귀납법으로, 극대 점 x 와 그 아래의 극소 점 y 로 된 사슬 C 를 떼어 내어 너비가 줄면 끝내고, 줄지 않으면 남은 것에서 원소가 w 개인 반사슬 A 를 잡아 A 의 위쪽과 아래쪽을 각각 w 개의 사슬로 나누어 A 의 점에서 잇는다. 이 항목의 증명은 이것을 따른다. 출처의 귀납법은 점이 하나인 경우에서 시작하고 너비가 1 인 경우를 따로 떼지만, 이 항목은 공집합에서 시작하고 그 경우를 떼지 않는다. 반사슬의 점이 위쪽 사슬의 최소 원소이고 아래쪽 사슬의 최대 원소라는 것과, 이은 사슬이 서로소라는 것은 출처에 적혀 있지 않아 이 항목에서 보충했다."
+    note: "Theorem 'Dilworth's Theorem' 은 너비가 w 인 부분순서집합이 w 개의 사슬로 나누어지고 더 적은 사슬로는 나눌 수 없다고 진술한다. (2)와 같다. 증명은 점의 개수에 대한 귀납법으로, 극대 점 x 와 그 아래의 극소 점 y 로 된 사슬 C 를 떼어 내어 너비가 줄면 끝내고, 줄지 않으면 남은 것에서 원소가 w 개인 반사슬 A 를 잡아 A 의 위쪽과 아래쪽을 각각 w 개의 사슬로 나누어 A 의 점에서 잇는다. 이 항목의 증명은 이것을 따른다. 출처의 귀납법은 점이 하나인 경우에서 시작하고 너비가 1 인 경우를 따로 떼지만, 이 항목은 공집합에서 시작하고 그 경우를 떼지 않는다. 반사슬의 점이 위쪽 사슬의 최소 원소이고 아래쪽 사슬의 최대 원소라는 것과, 이은 사슬이 서로소라는 것은 출처에 적혀 있지 않아 이 항목에서 보충했다. 연습문제 하나는 작은 부분순서집합에서 너비 w, 원소가 w 개인 반사슬, 원소가 w 개인 사슬 분할을 함께 찾게 하며, 예시 '$12$의 약수를 두 줄로 세우기'와 같은 방법이다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "4.2 Lattices, p. 65"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "Dilworth.thy:1499, 1705"
     checked: original
     note: "정리 Dilworth 는 유한 부분순서집합에서 가장 큰 반사슬의 크기와 같은 개수의 사슬로 덮는 가장 작은 덮개가 있다고, 정리 Dilworth_Decomposition 은 서로소인 사슬로 나누는 것에 대하여 같은 것을 진술한다. (2)는 뒤의 것과 같다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "1.7 Sperner's Theorem, Theorem 1.7.6 의 증명, p.36–37"
+    checked: original
+    note: "부분집합 전체를 사슬로 나누면 반사슬의 크기가 사슬의 개수 이하라는 논법을 쓴다. 원소가 3개인 집합에 대해 적은 사슬 셋은 예시 '원소가 셋인 집합의 부분집합'의 사슬 분할과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 경계 경우(공집합, 원소 하나)와 출처에 적히지 않은 단계를 보완했다."
 updated: 2026-12-29

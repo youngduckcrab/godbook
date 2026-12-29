@@ -11,13 +11,13 @@ requires: [set, set-operations, function, finite-set, partial-order, bounds-in-a
 proof: full
 sources:
   - ref: godsil-introduction-to-the-moebius-function
-    loc: "10 Lemma 10.5 (Weisner) 와 증명, p.16–17"
+    loc: "10 Retracts, Lemma 10.4, Lemma 10.5 (Weisner) 와 증명, p.16–17"
     checked: original
-    note: "Lemma 10.5 는 (1)과 같은 꼴의 진술이고, 순서격자를 부분격자로 줄이는 함수에 관한 앞의 보조정리로 증명한다. 이 항목은 그 보조정리를 쓰지 않고 아래쪽 합의 반전으로 증명한다."
+    note: "Lemma 10.5 는 (2)와 같은 진술이다. 증명은 모든 x 에서 a ∨ x 가 있는 부분순서집합의 뫼비우스 수가 0 이라는 Lemma 10.4 를 쓰고, Lemma 10.4 는 x 를 x ∨ a 로 보내는 함수의 고정점 전체가 retract 라는 데서 얻는다. 이 항목은 그 보조정리를 쓰지 않고 아래쪽 합의 반전으로 증명한다."
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.5.4 Proposition 4.5.5, p.76"
+    loc: "4.5.4 Proposition 4.5.5 와 그다음의 예, p.76; 4.5.1 Theorem 4.5.1 의 5, p.71; 4.1 Basic definitions and examples, 그림 4.1, p.63"
     checked: original
-    note: "Proposition 4.5.5 는 일반적인 구간 p < a ≤ q 에 대한 진술로, 구간을 순서격자로 보면 이 항목의 (1)에서 t 가 최대 원소인 경우이다. 이어지는 부분공간의 순서격자의 예에서 a 를 가장 작은 비영 부분공간으로 잡아 값을 구한다. 예시 '부분집합의 순서격자에서 원소 하나를 고르기'는 같은 방법을 부분집합의 순서격자에 쓴 것이다. 이 책은 폐포 연산에 관한 앞의 명제에서 끌어내고, 순서를 뒤집은 꼴도 있다고 적는다. 그 꼴이 이 항목의 (3)이다."
+    note: "Proposition 4.5.5 는 일반적인 구간 p < a ≤ q 에 대한 진술로, 구간을 순서격자로 보면 이 항목의 (1)에서 t 가 최대 원소인 경우이다. 이어지는 부분공간의 순서격자의 예에서 a 를 가장 작은 비영 부분공간으로 잡아 값을 구한다. 예시 '부분집합의 순서격자에서 원소 하나를 고르기'는 같은 방법을 부분집합의 순서격자에 쓴 것이다. 이 책은 폐포 연산에 관한 앞의 명제에서 끌어내고, 순서를 뒤집은 꼴도 있다고 적는다. 그 꼴이 이 항목의 (3)이다. 예시 '가운데에 나란한 원소가 셋인 순서격자'는 그림 4.1 의 원소가 3개인 집합의 분할의 순서와 같은 모양이고, 값 2 는 Theorem 4.5.1 의 5 에서 n = 3 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 작은 경우를 프로그램으로 전수 확인하고 설명 글의 거짓 문장과 출처 메모를 고쳤다."
 updated: 2026-12-29

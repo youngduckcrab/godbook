@@ -11,9 +11,9 @@ requires: [matroid, rank-function-of-a-matroid, closure-in-a-matroid, loops-and-
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "7.2 Proposition 7.2.2 의 4, p.112, 단순 매트로이드와의 대응 p.113"
+    loc: "7.2 Proposition 7.2.2 의 4, p.112, 단순 매트로이드와의 대응 p.113; 4.2 p.66"
     checked: original
-    note: "p.112 의 4 는 매트로이드의 플랫의 순서격자인 것과 기하 순서격자인 것이 같은 조건이라는 진술이다. p.113 에 단순 매트로이드와 기하 순서격자의 대응이 한 문장으로 있다. 증명은 없다."
+    note: "p.112 의 4 는 매트로이드의 플랫의 순서격자인 것과 기하 순서격자인 것이 같은 조건이라는 진술이다. p.113 에 단순 매트로이드와 기하 순서격자의 대응이 한 문장으로 있다. p.66 에는 벡터의 집합의 플랫 전체가 기하 순서격자라는 것과, 기하 순서격자가 본질적으로 매트로이드와 같다는 말이 있다. 증명은 없다."
   - ref: godsil-introduction-to-the-moebius-function
     loc: "17 Broken Circuits, p.27–28"
     checked: original

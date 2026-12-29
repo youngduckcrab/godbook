@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "Proposition 8.14 는 플랫 전체가 순서격자라는 것이고 Definition 8.15 가 lattice of flats 라는 이름을 준다. (1)에 해당한다. 폐포의 성질은 Proposition 8.12 에 있다. 플랫의 정의는 여기와 다르게 적혀 있으나 같은 집합을 정한다."
   - ref: katz-matroid-theory-for-algebraic-geometers
-    loc: "3 Matroids, Definition 3.4–3.5 와 그 뒤의 문단, p.8"
+    loc: "3 Matroids, Definition 3.4–3.5 와 그 뒤의 문단, p.8; 5.1 p.15–16 (제한과 축약의 플랫)"
     checked: original
-    note: "Definition 3.5 는 (3)의 분할을 플랫의 집합이 만족할 공리로 삼아 매트로이드를 정한다. 이 항목은 그것을 랭크에서 증명한다. 플랫의 순서격자를 쓰는 기호와 이름도 이 쪽에 있다."
+    note: "Definition 3.5 는 (3)의 분할을 플랫의 집합이 만족할 공리로 삼아 매트로이드를 정한다. 이 항목은 그것을 랭크에서 증명한다. 플랫의 순서격자를 쓰는 기호와 이름도 이 쪽에 있다. 5.1 에는 플랫으로 제한한 것과 축약한 것의 플랫의 순서격자가 두 구간이라는 것이 있다((5))."
   - ref: nelson-matroid-lean
     loc: "Matroid/Flat/Lattice.lean:59–94 (flatLattice), 252 (CovBy.closure_insert_eq), 396 (covBy_iff_eRelRk_eq_one), 503–526 (IsFlat.covByPartition)"
     checked: original
     note: "플랫의 순서격자의 상한과 하한, 덮는 플랫이 원소 하나를 더한 것의 폐포라는 것, 덮는 것이 상대적인 랭크가 1 인 것과 같다는 것을 형식 증명한다. 또 덮는 플랫들이 나머지 원소를 나눈다는 것을 분할로 적는다. (1), (2)의 (ii), (3)에 해당한다."
+  - ref: ardila-algebraic-and-geometric-methods
+    loc: "7.1 p.110, Example 7.1.1 p.111; 4.2 Figure 4.3, p.66"
+    checked: original
+    note: "플랫 전체에 포함으로 순서를 준 것을 플랫의 순서격자라 한다. Example 7.1.1 과 Figure 4.3 의, 한 평면의 세 벡터와 그 밖의 벡터 하나로 된 배치는 예시 '삼각형에 변 하나를 단 그래프'와 같은 매트로이드를 주고, 플랫 열 개를 모두 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 출처 메모의 번호와 쪽수, 인용 번호를 보완. 독립 검토 없음"
 updated: 2026-12-29

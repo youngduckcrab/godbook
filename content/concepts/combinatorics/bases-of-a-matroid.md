@@ -19,13 +19,13 @@ sources:
     checked: original
     note: "Definition 3.6 은 매트로이드를 기저의 모임으로 정하는 조건으로, 공집합이 아니라는 것과 (2)의 교환 조건을 적는다. 그다음 문단은 교환을 되풀이하면 기저의 크기가 모두 같음을 알 수 있다고 적는다. (4)의 증명의 첫 단계는 이것을 차집합의 크기가 가장 작은 쌍을 잡아 자세히 쓴 것이다."
   - ref: afp-posets-and-matroids
-    loc: "Matroids/Indep_System.thy:139 (basis 의 정의); Matroids/Matroid.thy:86–115 (basis_card, basis_indep_card, basis_augment)"
+    loc: "Matroids/Indep_System.thy:139 (basis 의 정의); Matroids/Matroid.thy:86–146 (basis_card, basis_indep_card, basis_augment)"
     checked: original
     note: "basis_card 는 두 기저의 크기가 같다는 것, basis_indep_card 는 독립집합의 크기가 기저의 크기 이하라는 것, basis_augment 는 두 기저 사이의 교환이다. 앞의 둘은 (1)의 (ii)이고 마지막 것은 (2)이며, 한 기저에서 원소를 뺀 독립집합에 (ㄷ)을 쓰는 증명도 (2)의 증명과 같다."
   - ref: mathlib4-matroids-and-order
-    loc: "Mathlib/Combinatorics/Matroid/Basic.lean:285–316 (교환 조건만으로 기저의 크기가 같음), 396–428 (IsBase.exchange 와 그 따름)"
+    loc: "Mathlib/Combinatorics/Matroid/Basic.lean:285–319 (교환 조건만으로 기저의 크기가 같음), 396–430 (IsBase.exchange 와 그 따름)"
     checked: original
-    note: "이 라이브러리는 매트로이드를 기저의 교환 조건으로 정하고(무한한 바탕 집합도 허락한다), 285–316 행에서 교환 조건만으로 두 기저의 크기가 같음을 끌어낸다. (4)의 증명의 첫 단계와 같은 내용이다."
+    note: "이 라이브러리는 매트로이드를 기저의 교환 조건으로 정하고(무한한 바탕 집합도 허락한다), 285–319 행에서 교환 조건만으로 두 기저의 크기가 같음을 끌어낸다. (4)의 증명의 첫 단계와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 작은 경우를 프로그램으로 전수 확인하고 설명 글의 거짓 문장과 출처 메모를 고쳤다."
 updated: 2026-12-29

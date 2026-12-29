@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "기저의 여집합으로 쌍대를 정하고, 쌍대의 쌍대가 처음 매트로이드이며 고리가 쌍대의 쌍대고리라고 적는다. 증명은 없다."
   - ref: katz-matroid-theory-for-algebraic-geometers
-    loc: "5.3 Duality, Definition 5.4 와 그 뒤의 문단, p.17"
+    loc: "5.3 Duality, Definition 5.4 와 그 뒤의 문단, p.17; Section 4, Example 4.8, p.13"
     checked: original
-    note: "쌍대를 (3)의 랭크 함수로 정하고 기저가 여집합임을 뒤에 적는다. 이 항목은 거꾸로 기저로 정하고 랭크 함수를 얻는다. 균등 매트로이드의 쌍대와, 고리와 쌍대고리가 바뀐다는 것도 그 문단에 있다."
+    note: "쌍대를 (3)의 랭크 함수로 정하고 기저가 여집합임을 뒤에 적는다. 이 항목은 거꾸로 기저로 정하고 랭크 함수를 얻는다. 균등 매트로이드의 쌍대와, 고리와 쌍대고리가 바뀐다는 것도 그 문단에 있다. Example 4.8 은 생성 숲의 여집합을 기저로 하는 매트로이드를 다룬다. 예시 '삼각형의 쌍대'가 그 한 경우이다."
   - ref: mathlib4-matroids-and-order
-    loc: "Mathlib/Combinatorics/Matroid/Dual.lean:119 (dual_indep_iff_exists), 144 (setOfPred_dual_isBase_eq), 153 (dual_dual)"
+    loc: "Mathlib/Combinatorics/Matroid/Dual.lean:119 (dual_indep_iff_exists), 144 (setOfPred_dual_isBase_eq), 153 (dual_dual); Mathlib/Combinatorics/Matroid/Constructions.lean:144, 147 (자유 매트로이드의 쌍대); Mathlib/Combinatorics/Matroid/Loop.lean:502, 506 (고리와 쌍대고리)"
     checked: original
     note: "쌍대의 독립집합을 어떤 기저와 만나지 않는 집합으로 정하고, 기저가 여집합이라는 것과 쌍대의 쌍대가 처음 매트로이드라는 것을 형식 증명한다. (1)의 독립집합의 조건이 이것이다."
+  - ref: ardila-geometry-of-geometries
+    loc: "2. Matroids, p.4"
+    checked: original
+    note: "기저의 여집합으로 쌍대를 정하고 쌍대고리를 쌍대의 고리로 정한다. 평면그래프의 매트로이드의 쌍대가 쌍대 그래프의 매트로이드라는 것을 그림의 예와 함께 적는다. 증명은 없다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 예의 수를 따졌다. 횡단 매트로이드의 마이너에 관한 출처의 문장이 뒤바뀐 것을 원문에서 확인했다."
 updated: 2026-12-29

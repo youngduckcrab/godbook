@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: keller-trotter-applied-combinatorics
-    loc: "Basic Notation and Terminology, source/s_posets_intro.ptx:52–83"
+    loc: "Basic Notation and Terminology, source/s_posets_intro.ptx:52–83; Additional Concepts for Posets, source/s_posets_additional-concepts.ptx:91–113; Partially Ordered Sets 장의 연습문제, source/s_posets_exercises.ptx:21–29"
     checked: original
-    note: "서로 다른 x, y 에서 x < y 이고 x < z, z < y 인 점 z 가 없을 때 x 가 y 로 덮인다(covered)고 하고, 'y covers x'도 같은 뜻으로 쓴다고 각주에 적는다. 이 항목의 x ⋖ y 와 같다. 이어서 덮는 쌍을 변으로 하는 cover graph 와, y 가 x 를 덮으면 y 의 점을 더 높이 두고 변을 다른 원소의 점을 지나지 않는 선분으로 그린 Hasse diagram 을 정한다. 하세 도형의 약속은 이것과 같다. 이 책은 도형으로 부분순서집합을 정할 때가 많다고 적지만 그것이 되는 까닭, 곧 (2)와 (3)은 이 자리에서 증명하지 않는다. 확인 질문 '위아래를 지운 하세 도형, 곧 어느 두 원소가 선으로 이어지는지만 알아도 순서를 알 수 있는가?'는 이 책의 다음 절(s_posets_additional-concepts.ptx)이 cover graph 가 같은 두 부분순서집합의 높이와 너비를 묻는 것과 같은 종류의 물음이다."
+    note: "서로 다른 x, y 에서 x < y 이고 x < z, z < y 인 점 z 가 없을 때 x 가 y 로 덮인다(covered)고 하고, 'y covers x'도 같은 뜻으로 쓴다고 각주에 적는다. 이 항목의 x ⋖ y 와 같다. 이어서 덮는 쌍을 변으로 하는 cover graph 와, y 가 x 를 덮으면 y 의 점을 더 높이 두고 변을 다른 원소의 점을 지나지 않는 선분으로 그린 Hasse diagram 을 정한다. 하세 도형의 약속은 이것과 같다. 이 책은 도형으로 부분순서집합을 정할 때가 많다고 적지만 그것이 되는 까닭, 곧 (2)와 (3)은 이 자리에서 증명하지 않는다. 확인 질문 '위아래를 지운 하세 도형, 곧 어느 두 원소가 선으로 이어지는지만 알아도 순서를 알 수 있는가?'는 이 책의 다음 절 Additional Concepts for Posets 가 드는 네 주장 가운데 둘과 같은 종류의 물음이다. 그 둘은 부분순서집합과 그 쌍대의 cover graph 가 같다는 것과, cover graph 가 같으면 높이와 너비가 같다는 것이고, 네 주장 가운데 어느 둘이 옳은지는 독자에게 묻는다. 같은 절은 삼각형을 품은 그래프는 cover graph 가 아니라고 적는데, 확인 질문 '$x \\lessdot y$이고 $y \\lessdot z$이면 $x \\lessdot z$인가?'와 같은 관찰이다. 연습문제 하나는 30 의 양의 약수의 하세 도형을 그리게 하며, 예시 '$12$의 약수의 하세 도형'과 같은 종류이다."
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.1 Basic definitions, p. 62–63"
+    loc: "4.1 Basic definitions and examples, p. 62–63"
     checked: original
-    note: "q > p 이고 q > r > p 인 r 이 없으면 q 가 p 를 덮는다(covers)고 정하고, 유한 부분순서집합의 원소마다 점을 찍고 q 가 p 를 덮을 때 변을 그린 것을 Hasse diagram 이라 한다. 이 항목의 정의와 같다. 유한집합의 부분집합 전체의 하세 도형이 n차원 정육면체의 1-골격이라고 적고 그림 4.1 에 원소가 3개인 집합의 경우를 그린다. 예시 '부분집합의 포함 관계'는 같은 순서를 다룬다. (1)–(5)의 성질은 이 자리에 진술되어 있지 않다."
+    note: "q > p 이고 q > r > p 인 r 이 없으면 q 가 p 를 덮는다(covers)고 정하고, 유한 부분순서집합의 원소마다 점을 찍고 q 가 p 를 덮을 때 변을 그린 것을 Hasse diagram 이라 한다. 이 항목의 정의와 같다. 유한집합의 부분집합 전체의 하세 도형이 n차원 정육면체의 1-골격이라고 적고 그림 4.1 에 원소가 3개인 집합의 경우를 그린다. 예시 '부분집합의 포함 관계'는 같은 순서를 다룬다. 같은 그림에 18 의 약수의 도형도 있는데, 예시 '$12$의 약수의 하세 도형'과 같은 모양이다. (1)–(5)의 성질은 이 자리에 진술되어 있지 않다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 경계 경우(공집합, 원소 하나)와 출처에 적히지 않은 단계를 보완했다."
 updated: 2026-12-29

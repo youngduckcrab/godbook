@@ -11,11 +11,11 @@ requires: [set, subset, set-operations, function, finite-set, number-of-elements
 proof: full
 sources:
   - ref: godsil-introduction-to-the-moebius-function
-    loc: "2 The Möbius Function, Lemma 2.2 와 그다음의 두 식, 사슬의 값, p.4; 5 에서 거꾸로 된 순서의 뫼비우스 함수, p.8"
+    loc: "1 Posets and Matrices 의 뫼비우스 함수의 정의, p.3; 2 Möbius Inversion, Lemma 2.2 와 그다음의 식, 사슬의 값, p.4; 5 Posets and Chains 에서 거꾸로 된 순서의 뫼비우스 함수, p.8"
     checked: original
-    note: "뫼비우스 함수를 제타 행렬의 역행렬로 정하고, Lemma 2.2 에서 점화식을, 이어서 사슬의 값을 적는다. Lemma 2.2 의 인쇄된 식에는 오류가 둘 있다. 두 원소가 같은 경우를 나타내는 줄의 글자가 잘못 적혀 있고, 엄격히 작은 경우의 합의 범위에 끝점까지 들어가 있다. 이 항목의 (1)의 점화식은 끝점 y 를 뺀 범위로 적었다. 8쪽의 거꾸로 된 순서에 관한 문장은 (3)의 (iii)이다."
+    note: "뫼비우스 함수를 제타 행렬의 역행렬로 정하고, Lemma 2.2 에서 점화식을, 이어서 사슬의 값을 적는다. Lemma 2.2 의 인쇄된 식은 값이 1 인 줄의 조건을 a = n 으로, 마지막 줄의 합의 범위를 x ≤ b 로 적고, 증명은 a = b 인 경우와 x < b 인 범위의 합으로 끝난다. 이 항목의 (1)의 점화식은 증명의 끝 식처럼 끝점 y 를 뺀 범위로 적었다. 8쪽의 거꾸로 된 순서에 관한 문장은 (3)의 (iii)이다."
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.5.1 의 (19), (20), Theorem 4.5.1 의 1, p.70–71; 4.5.3, p.73–74"
+    loc: "4.5.1 의 (19), (20), Theorem 4.5.1 의 1, p.70; 4.5.3 The incidence algebra, p.74"
     checked: original
     note: "(19)와 (20)은 (1)의 두 합의 조건이고, Theorem 4.5.1 의 1 은 사슬의 값으로 (4)에 해당한다. 4.5.3 에서 뫼비우스 함수가 제타 함수의 역원임을 적는다."
   - ref: mathlib4-matroids-and-order

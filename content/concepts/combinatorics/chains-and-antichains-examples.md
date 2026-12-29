@@ -11,9 +11,13 @@ requires: [set, subset, function, injective-surjective-bijective, finite-set, nu
 proof: full
 sources:
   - ref: keller-trotter-applied-combinatorics
-    loc: "The Subset Lattice, source/s_posets_subset-lattice.ptx:5–40; Basic Notation and Terminology, source/s_posets_intro.ptx:128–166"
+    loc: "The Subset Lattice, source/s_posets_subset-lattice.ptx:5–40; Basic Notation and Terminology, source/s_posets_intro.ptx:128–155"
     checked: original
-    note: "The Subset Lattice 는 {1, …, t} 의 부분집합 전체를 포함 관계로 본 부분순서집합의 높이가 t + 1 이라고 적고, 스퍼너의 정리를 '너비가 t 를 2 로 나눈 몫 자리의 이항계수와 같다'는 꼴로 진술한다. (3)과 같은 내용이다. 그 자리에서 높이에 관한 문장에는 증명을 붙이지 않는다. Example 1 은 자연수의 집합을 나눔으로 순서를 주는 것과, 전순서 여럿의 공통 부분으로 부분순서를 만드는 것을 부분순서집합을 만드는 방법으로 든다. (4)는 앞의 것의 한 경우이고, (2)의 순서는 자리의 순서와 값의 순서라는 두 전순서의 공통 부분이므로 뒤의 것의 한 경우이다."
+    note: "The Subset Lattice 는 {1, …, t} 의 부분집합 전체를 포함 관계로 본 부분순서집합의 높이가 t + 1 이라고 적고, 스퍼너의 정리를 너비가 t 를 2 로 나눈 몫 자리의 이항계수와 같다는 꼴로 진술한다. (3)과 같은 내용이다. 그 자리에서 높이에 관한 문장에는 증명을 붙이지 않는다. 부분순서집합을 만드는 방법을 든 Example(source/s_posets_intro.ptx:128–155)은 자연수의 집합을 나눔으로 순서를 주는 것과, 전순서 여럿의 공통 부분으로 부분순서를 만드는 것을 든다. (4)는 앞의 것의 한 경우이고, (2)의 순서는 자리의 순서와 값의 순서라는 두 전순서의 공통 부분이므로 뒤의 것의 한 경우이다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "1.7 Sperner's Theorem, Definition 1.7.3, Example 1.7.4, Theorem 1.7.6 과 증명, p.36–38"
+    checked: original
+    note: "집합 [n] 의 부분집합 전체에서 사슬과 anti-chain 을 정하고, 가장 큰 anti-chain 은 크기가 n/2 를 내림하거나 올림한 수인 부분집합 전체뿐임을 증명한다. (3)의 너비는 그 크기이고, 가장 큰 반사슬이 어떤 것인지까지는 (3)이 말하지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 경계 경우(공집합, 원소 하나)와 출처에 적히지 않은 단계를 보완했다."
 updated: 2026-12-29

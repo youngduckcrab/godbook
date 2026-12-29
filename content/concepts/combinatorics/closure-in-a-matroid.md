@@ -11,7 +11,7 @@ requires: [set, subset, set-operations, family-of-sets, power-set, function, fin
 proof: full
 sources:
   - ref: grinberg-broken-circuits-and-matroids
-    loc: "8.2 The lattice of flats, Lemma 8.9 와 증명, p.74–76, Corollary 8.10 과 증명, p.76, Definition 8.11, p.77, Proposition 8.12 와 증명, p.77–79"
+    loc: "8.1 An introduction to matroids, Definition 8.4 (b), p.71; 8.2 The lattice of flats, Lemma 8.9 와 증명, p.74–76, Corollary 8.10 과 증명, p.76, Definition 8.11, p.77, Proposition 8.12 와 증명, p.77–79"
     checked: original
     note: "플랫을 같은 랭크를 갖는 더 큰 집합이 없는 부분집합으로 정하고, 폐포를 그것을 품는 플랫 전체의 교집합으로 정한다. 이 항목은 폐포를 랭크로 먼저 정하고 플랫을 폐포가 자기 자신인 집합으로 정하며, 두 방식이 같은 것을 준다는 것이 (1)의 (iv)와 (4)이다. Lemma 8.9 는 플랫을 회로로 나타낸 것으로 (3)에 가깝고, Corollary 8.10 은 (4)의 (ii)이다. Proposition 8.12 는 (1)의 성질들과 폐포의 랭크를 증명한다."
   - ref: katz-matroid-theory-for-algebraic-geometers
@@ -27,9 +27,9 @@ sources:
     checked: original
     note: "폐포를 이 항목과 같이 랭크가 늘지 않는 원소의 집합으로 정한다. 812, 939, 976 행이 차례로 (1)의 (ii), (1)의 (iii), (2)이다. 1071 행은 (6)의 증명의 첫째 보조 사실과 같고, 1096 행은 폐포의 네 조건에서 매트로이드를 얻는 (6)에 해당하는 정리이다. 거기서는 공통 원소가 가장 많은 쌍을 잡고, 이 항목은 차집합의 크기에 관한 귀납을 쓴다."
   - ref: nelson-matroid-lean
-    loc: "Matroid/Axioms/Closure.lean:13–71 (폐포의 조건과 독립), 73–101 (늘리기), 125 이하 (폐포가 처음 함수와 같음)"
+    loc: "Matroid/Axioms/Closure.lean:13–23 (폐포의 조건), 51–69 (독립), 71–97 (늘리기), 101–116 (매트로이드), 122–151 (폐포가 처음 함수와 같음)"
     checked: original
-    note: "폐포의 네 조건에서 매트로이드를 만들고 그 폐포가 처음 함수임을 보인다. (6)에 해당하는 형식 증명이다."
+    note: "폐포의 네 조건에 바탕 집합에 관한 조건과, 부분집합마다 그 안에 극대인 독립집합이 있다는 조건(102행)을 더해 매트로이드를 만들고 그 폐포가 처음 함수임을 보인다. (6)에 해당하는 형식 증명이고, 바탕 집합은 무한해도 된다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 작은 경우를 프로그램으로 전수 확인하고 설명 글의 거짓 문장과 출처 메모를 고쳤다."
 updated: 2026-12-29

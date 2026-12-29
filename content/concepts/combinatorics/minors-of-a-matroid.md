@@ -17,11 +17,11 @@ sources:
   - ref: katz-matroid-theory-for-algebraic-geometers
     loc: "5.1 Deletion and Contraction, p.15–16"
     checked: original
-    note: "삭제와 축약을 랭크 함수로 정하며, 고리가 아닌 원소를 축약한 매트로이드의 기저((2)의 (ii))도 적혀 있다. 정의의 꼴은 여기와 같다."
+    note: "삭제와 축약을 랭크 함수로 정하며, 고리가 아닌 원소를 축약한 매트로이드의 기저((2)의 (ii))도 적혀 있다. 정의의 꼴은 여기와 같다. 마이너의 정의는 Definition 5.1(p.16)이다."
   - ref: ardila-geometry-of-geometries
     loc: "2. Matroids, p.3 (제한과 축약)"
     checked: original
-    note: "제한과 축약의 독립집합을 적고, 축약의 독립집합이 극대 독립집합을 고르는 방법에 따라 달라지지 않는다고 적는다. (2)의 (i)이다."
+    note: "제한과 축약의 독립집합을 적고, 축약의 독립집합이 극대 독립집합을 고르는 방법에 따라 달라지지 않는다고 적는다. (2)의 (i)이다. 먼저 제한하고 다음에 축약한 매트로이드를 기호 하나로 적는다. 여기의 마이너와 같은 꼴이다."
   - ref: mathlib4-matroids-and-order
     loc: "Mathlib/Combinatorics/Matroid/Minor/Contract.lean:62 (정의), 72 (dual_delete), 76 (dual_contract), 83 (contract_contract), 260 (독립집합), 425 (contract_closure_eq); Minor/Delete.lean:51, 91, 134"
     checked: original

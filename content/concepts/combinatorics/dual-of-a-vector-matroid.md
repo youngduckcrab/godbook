@@ -11,13 +11,17 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: katz-matroid-theory-for-algebraic-geometers
-    loc: "5.3 Duality, p.17–18"
+    loc: "5.3 Duality, p.17–18; Section 4, Example 4.3 p.10, Example 4.4 p.11, Example 4.8 p.13"
     checked: original
-    note: "벡터들이 공간을 생성한다고 하고, 계수의 공간에서 그 공간으로의 전사의 핵의 쌍대공간에서 좌표 범함수의 상을 잡아 쌍대를 표현한다. (2)의 범함수들이 바로 그것이다. 출처는 랭크를 차원으로 계산하여 확인하고, 여기서는 두 매트로이드의 기저를 직접 견주며, 벡터들이 공간을 생성한다는 가정을 두지 않았다."
+    note: "벡터들이 공간을 생성한다고 하고, 계수의 공간에서 그 공간으로의 전사의 핵의 쌍대공간에서 좌표 범함수의 상을 잡아 쌍대를 표현한다. (2)의 범함수들이 바로 그것이다. 출처는 랭크를 차원으로 계산하여 확인하고, 여기서는 두 매트로이드의 기저를 직접 견주며, 벡터들이 공간을 생성한다는 가정을 두지 않았다. Example 4.3 과 4.4 는 부분공간에서 좌표 범함수를 제한한 매트로이드와 몫공간의 매트로이드이고, 둘이 쌍대라고 적는다. Example 4.8 은 그래프 매트로이드의 쌍대를 벡터로 표현한다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "7.5 A few structural results, Duality, p.116"
     checked: original
     note: "'The dual of a linear matroid is linear' 라는 진술과, 부분공간의 매트로이드의 쌍대가 직교여공간의 매트로이드라는 말이 증명 없이 있다."
+  - ref: ardila-geometry-of-geometries
+    loc: "2. Matroids, p.4"
+    checked: original
+    note: "행공간이 U 인 행렬의 열의 매트로이드의 쌍대는 행공간이 U 의 직교여공간인 행렬의 열의 매트로이드라고 증명 없이 적는다. (2)를 행렬의 말로 쓴 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 예의 수를 따졌다. 횡단 매트로이드의 마이너에 관한 출처의 문장이 뒤바뀐 것을 원문에서 확인했다."
 updated: 2026-12-29

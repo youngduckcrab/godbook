@@ -13,7 +13,7 @@ sources:
   - ref: ardila-algebraic-and-geometric-methods
     loc: "7.2 Basic definitions, 회로의 정의, p.111; Proposition 7.2.2 의 3 (C1)–(C3), p.112"
     checked: original
-    note: "회로를 극소인 종속집합으로 정한다. Proposition 7.2.2 의 3 은 부분집합의 모임이 매트로이드의 회로의 모임일 조건을 (C1) 공집합이 아니다, (C2) 한 회로가 다른 회로를 진부분집합으로 품지 않는다, (C3) 소거의 셋으로 적고 증명은 적지 않는다. 인쇄된 (C3)에는 두 회로가 서로 다르다는 가정이 빠져 있다. 두 회로가 같으면 회로에서 원소 하나를 뺀 독립집합 안에서 회로를 찾으라는 말이 되므로, 이 항목의 (2)의 (iii)은 서로 다르다는 가정을 적었다. (4)의 증명은 이 책의 것이 아니다."
+    note: "회로를 극소인 종속집합으로 정한다. Proposition 7.2.2 의 3 은 부분집합의 모임이 매트로이드의 회로의 모임일 조건을 (C1) 공집합이 아니다, (C2) 한 회로가 다른 회로를 진부분집합으로 품지 않는다, (C3) 소거의 셋으로 적고 증명은 적지 않는다. 인쇄된 (C3)은 두 회로가 서로 다르다는 가정을 적지 않는다. 이 항목의 (2)의 (iii)은 그 가정을 적었고, 까닭은 반례 '같은 회로 둘에서는 소거할 수 없다'에 있다. (4)의 증명은 이 책의 것이 아니다."
   - ref: katz-matroid-theory-for-algebraic-geometers
     loc: "Section 3, 회로에 관한 문단, p.9"
     checked: original
@@ -23,13 +23,17 @@ sources:
     checked: original
     note: "circuit_elim 의 증명은 한 회로에서 원소 하나를 뺀 독립집합을 두 회로의 합집합 안에서 늘려 크기를 세는 것으로, (2)의 (iii)의 증명과 같은 논법이다. 268 행의 보조정리가 (3)의 유일성이다."
   - ref: nelson-matroid-lean
-    loc: "Matroid/Axioms/Circuit.lean:29–38 (회로의 세 조건), 50–97 (늘리기의 증명), 100 (매트로이드)"
+    loc: "Matroid/Axioms/Circuit.lean:29–37 (회로의 조건), 51–95 (늘리기의 증명), 97–109 (매트로이드), 117 (회로가 처음 것과 같음)"
     checked: original
-    note: "회로의 세 조건에서 매트로이드를 만든다. 50–97 행은 한 독립집합을 다른 독립집합 쪽으로 원소 하나씩 바꾸어 가며 (ㄷ)을 끌어내는 귀납이고, (4)의 증명의 (ㄷ) 부분은 이 논법을 차집합의 크기가 가장 작은 집합을 잡는 꼴로 쓴 것이다."
+    note: "회로의 세 조건에 회로가 유한하고 바탕 집합의 부분집합이라는 조건을 더해 매트로이드를 만든다. 바탕 집합은 무한해도 된다. 51–95 행은 한 독립집합을 다른 독립집합 쪽으로 원소 하나씩 바꾸어 가며 (ㄷ)을 끌어내는 귀납이고, (4)의 증명의 (ㄷ) 부분은 이 논법을 차집합의 크기가 가장 작은 집합을 잡는 꼴로 쓴 것이다."
   - ref: mathlib4-matroids-and-order
     loc: "Mathlib/Combinatorics/Matroid/Circuit.lean:211 (fundCircuit), 251–277 (기본 회로의 원소와 유일성), 496–510 (소거)"
     checked: original
     note: "fundCircuit 이 기본 회로이고, 262 행은 기본 회로의 원소 f 를 I ∪ {e} 에서 뺀 것이 독립이라는 (3)의 (ii)에 해당한다. 510 행이 (2)의 (iii)이고 496 행은 없애지 않을 원소까지 정하는 더 강한 소거이다. 이 항목은 강한 소거를 다루지 않는다."
+  - ref: grinberg-broken-circuits-and-matroids
+    loc: "8.1 An introduction to matroids, Definition 8.4 (c), p.72, Lemma 8.7 과 증명, p.73"
+    checked: original
+    note: "Definition 8.4 (c)는 회로를 독립이 아닌 부분집합 가운데 극소인 것으로 정한다. 이 항목의 정의와 같다. Lemma 8.7 은 독립이 아닌 부분집합이 회로를 품는다는 것으로 (1)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 작은 경우를 프로그램으로 전수 확인하고 설명 글의 거짓 문장과 출처 메모를 고쳤다."
 updated: 2026-12-29

@@ -11,13 +11,21 @@ requires: [set, subset, set-operations, finite-set, number-of-elements-is-unique
 proof: full
 sources:
   - ref: mathlib4-matroids-and-order
-    loc: "Mathlib/Combinatorics/Matroid/Circuit.lean:573 (IsCocircuit), 598 (isCocircuit_iff_minimal), 609 (isCocircuit_iff_minimal_compl_nonspanning), 617"
+    loc: "Mathlib/Combinatorics/Matroid/Circuit.lean:571–573 (IsCocircuit), 598 (isCocircuit_iff_minimal), 609 (isCocircuit_iff_minimal_compl_nonspanning), 617"
     checked: original
-    note: "쌍대회로를 쌍대 매트로이드의 회로로 정하고, 모든 기저와 만나는 집합 가운데 극소인 것이라는 것과 여집합의 랭크로 적은 조건을 형식 증명한다. (1)에 해당한다. 617번 줄은 기저에서 원소 하나를 뺀 것의 폐포의 여집합이 쌍대회로라는 것이다."
+    note: "쌍대회로를 쌍대 매트로이드의 회로로 정하고, 모든 기저와 만나는 집합 가운데 극소인 것이라는 것과 여집합이 생성집합이 아닌 집합 가운데 극소인 것이라는 것을 형식 증명한다. (1)에 해당한다. 571–572번 줄의 설명은 쌍대회로를 초평면의 여집합이라고도 적는다((2)). 617번 줄은 기저에서 원소 하나를 뺀 것의 폐포의 여집합이 쌍대회로라는 것이다."
   - ref: nelson-matroid-lean
     loc: "Matroid/Graphic.lean:119 (쌍대회로)"
     checked: original
     note: "그래프 매트로이드의 쌍대회로를 그래프의 말로 옮긴 형식 증명이다. (4)에 해당한다. 그 라이브러리의 그래프는 겹친 변과 고리를 허락한다."
+  - ref: katz-matroid-theory-for-algebraic-geometers
+    loc: "Section 4, Example 4.12, p.14"
+    checked: original
+    note: "랭크가 하나 작은 플랫을 매트로이드의 초평면이라 부르고, 초평면으로 매트로이드를 정하는 방법이 있다고 적는다. 여기의 초평면의 정의와 같다."
+  - ref: godsil-introduction-to-the-moebius-function
+    loc: "14 Geometric Lattices, p.23"
+    checked: original
+    note: "기하 순서격자에서 극대인 플랫을 초평면이라 부르고, 모든 원소가 초평면들의 하한이라는 것을 연습문제로 둔다. 초평면이라는 이름이 겹친다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 예의 수를 따졌다. 횡단 매트로이드의 마이너에 관한 출처의 문장이 뒤바뀐 것을 원문에서 확인했다."
 updated: 2026-12-29

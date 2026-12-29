@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, cartesian-product, function, injective-s
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.5.3 The incidence algebra, p.73–75"
+    loc: "4.5.3 The incidence algebra, p.73–74"
     checked: original
-    note: "국소 유한 부분순서집합의 구간 전체 위의 함수로 입사대수를 정하고, 단위원, 대각선의 값이 0 이 아닌 것과 가역인 것이 같다는 것, 제타 함수의 거듭제곱이 열의 개수를 센다는 것을 적는다. 계수는 체에서 잡는다. 이 항목은 유한 부분순서집합과 단위원을 갖는 가환환으로 적었고, 그래서 (3)의 조건은 대각선의 값이 가역원이라는 것이다."
+    note: "국소 유한 부분순서집합의 구간 전체 위의 함수로 입사대수를 정하고, 단위원, 대각선의 값이 0 이 아닌 것과 가역인 것이 같다는 것, 제타 함수의 거듭제곱이 열의 개수를 센다는 것을 적는다. 계수는 체에서 잡는다. 이 항목은 유한 부분순서집합과 단위원을 갖는 가환환으로 적었고, 그래서 (3)의 조건은 대각선의 값이 가역원이라는 것이다. 73쪽은 같은 대수를 순서에 맞는 자리에만 0 아닌 성분이 있는 행렬의 대수로도 적는다. 예시 '원소가 둘인 사슬'은 그 행렬이 2 × 2 인 경우이다."
   - ref: godsil-introduction-to-the-moebius-function
-    loc: "1 The Incidence Algebra, Lemma 1.1 과 그 앞뒤, p.2–3"
+    loc: "1 Posets and Matrices, Lemma 1.1 과 그 앞뒤, p.2–3; 5 Posets and Chains, Lemma 5.1 (a), p.7"
     checked: original
-    note: "유한 부분순서집합의 원소로 행과 열을 매긴 복소수 행렬 가운데 순서에 맞는 자리에만 0 아닌 성분이 있는 것들로 입사대수를 정하고, 대각성분이 모두 0 이 아니면 역행렬도 그런 행렬이라는 것을 보인다. 이 항목은 행렬 대신 순서쌍 위의 함수로 적었다. 곱의 식은 같다."
+    note: "유한 부분순서집합의 원소로 행과 열을 매긴 복소수 행렬 가운데 순서에 맞는 자리에만 0 아닌 성분이 있는 것들로 입사대수를 정하고, 대각성분이 모두 0 이 아니면 역행렬도 그런 행렬이라는 것을 보인다. 이 항목은 행렬 대신 순서쌍 위의 함수로 적었다. 곱의 식은 같다. Lemma 5.1 (a)는 제타 행렬에서 단위행렬을 뺀 것의 거듭제곱의 성분이 사슬의 개수라는 것으로 (4)의 (ii)에 해당한다."
   - ref: mathlib4-matroids-and-order
     loc: "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean:82 (정의), 210 (곱), 244 (환), 335–345 (제타 함수와 그 제곱)"
     checked: original

@@ -11,17 +11,21 @@ requires: [set, subset, set-operations, function, function-composition, injectiv
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "7.1 The main motivating example, p.110; 7.3 Examples 의 1a (Vector configurations), p.113"
+    loc: "7.1 The main motivating example, p.110; 7.3 Examples 의 1a (Vector configurations), p.113; 7.5 Obstructions to representability, p.118"
     checked: original
-    note: "7.1절은 0 과 되풀이되는 벡터가 없는 유한한 벡터의 집합에서 독립집합과 랭크 함수를 (2), (3)의 (i)과 같이 적고, 이렇게 얻는 매트로이드를 'linear or representable matroid' 라 부른다. 여기서는 벡터의 집합이 아니라 함수 v 로 정해 0 과 되풀이되는 벡터를 허락한다. 두 곳 모두 매트로이드가 된다는 것을 증명 없이 적는다."
+    note: "7.1절은 0 과 되풀이되는 벡터가 없는 유한한 벡터의 집합에서 독립집합과 랭크 함수를 (2), (3)의 (i)과 같이 적고, 이렇게 얻는 매트로이드를 'linear or representable matroid' 라 부른다. 여기서는 벡터의 집합이 아니라 함수 v 로 정해 0 과 되풀이되는 벡터를 허락한다. 두 곳 모두 매트로이드가 된다는 것을 증명 없이 적는다. p.118 의 목록은 원소가 둘인 체 위에서 표현 가능한 것이 U_{2,4} 와 동형인 마이너가 없는 것과 같고, 원소가 셋인 체에서는 U_{2,5} 등이 그 구실을 한다고 증명 없이 적는다. 반례 '체를 정하지 않으면 답이 없다'와 같은 종류의 사실이다."
   - ref: katz-matroid-theory-for-algebraic-geometers
-    loc: "Section 3, Definition 3.8 과 그 뒤의 문단, p.9; Section 4, Example 4.1, p.9–10, Example 4.2 의 랭크 식, p.10"
+    loc: "Section 3, p.7 (벡터의 배치의 랭크), Definition 3.3 p.8 (representable), Definition 3.8 과 그 뒤의 문단, p.9; Section 4, Example 4.1, p.9–10, Example 4.2 의 랭크 식, p.10"
     checked: original
-    note: "고리가 영벡터에, 평행한 원소가 평행한 벡터에 해당한다는 것이 Definition 3.8 뒤에 적혀 있고 (3)의 (iii)이 그것이다. Example 4.1 은 U_{2,4} 가 원소가 둘인 체 위에서 표현되지 않는다는 것을 영이 아닌 벡터가 셋뿐이라는 까닭과 함께 적는다. (5)는 모든 n 과 모든 체로 넓힌 것이다."
+    note: "고리가 영벡터에, 평행한 원소가 평행한 벡터에 해당한다는 것이 Definition 3.8 뒤에 적혀 있고 (3)의 (iii)이 그것이다. Example 4.1 은 U_{2,4} 가 원소가 둘인 체 위에서 표현되지 않는다는 것을 영이 아닌 벡터가 셋뿐이라는 까닭과 함께 적는다. (5)는 모든 n 과 모든 체로 넓힌 것이다. 예시 '원소가 둘인 체 위의 평면'은 Example 4.1 의 이 부분과 같은 대상이다."
   - ref: nelson-matroid-lean
     loc: "Matroid/Representation/Uniform.lean:22 (encard_le_of_unifOn_two), 31, 54 (unifOn_rep)"
     checked: original
     note: "22번 줄은 랭크 2 인 균등 매트로이드가 체 위에서 표현되면 원소의 개수가 체의 원소의 개수에 1 을 더한 수 이하라는 것으로 (5)의 한쪽이다. 54번 줄은 바탕 집합을 체에 원소 하나를 더한 집합에 단사로 넣어 균등 매트로이드의 표현을 만든다. (5)의 증명에서 방향 (1, t) 와 (0, 1) 을 쓰는 것과 같은 생각이다."
+  - ref: ardila-geometry-of-geometries
+    loc: "2. Matroids, p.3 (Linear or realizable matroids)"
+    checked: original
+    note: "벡터공간의 유한한 벡터의 집합에서 일차독립인 부분집합을 독립집합으로 하는 매트로이드를 든다. 같은 매트로이드를 부분공간으로 정하는 방법도 적는다. 매트로이드가 된다는 것의 증명은 없다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 예의 수를 따졌다. 횡단 매트로이드의 마이너에 관한 출처의 문장이 뒤바뀐 것을 원문에서 확인했다."
 updated: 2026-12-29

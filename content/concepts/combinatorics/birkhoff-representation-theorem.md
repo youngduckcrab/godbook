@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Theorem 4.2.3 은 부분순서집합 L 이 분배 lattice 인 것이 L 과 J(P) 가 동형인 부분순서집합 P 가 있는 것과 같다고 진술한다. (3)의 (i)과 (ii)가 같다는 것이 유한한 경우의 이 진술이다. 줄거리는 P 를 결합 기약원의 집합으로 잡고, 시작 마디 I 를 그 원소들의 상한으로 보내는 함수와 l 을 l 이하인 결합 기약원의 집합으로 보내는 함수가 서로 역이라고 적는다. (1)의 두 함수이다. 왜 서로 역인지는 적지 않으며 이 항목에서 증명한다."
   - ref: afp-posets-and-matroids
-    loc: "Birkhoff_Finite_Distributive_Lattices.thy:413, 495, 563–623"
+    loc: "Birkhoff_Finite_Distributive_Lattices.thy:413, 495, 563–636, 729"
     checked: original
-    note: "x 를 x 이하인 결합 기약원의 집합으로 보내는 함수를 두고, 어떤 x 의 그런 집합인 것 전체의 모임을 정한 뒤, 정리 birkhoffs_theorem 에서 이 함수가 격자에서 그 모임으로의 전단사라고 진술한다(495행). 뒤의 보조정리들은 이 함수가 순서와 두 연산을 지킨다고 진술한다(563–623행). 413행의 보조정리는 그 모임의 S 에서 S 의 상한 이하인 결합 기약원의 집합이 S 라는 것이다. (1)과 (ㄱ), (ㄴ)이 말하는 내용에 해당하고, 이 항목은 그 모임 대신 결합 기약원의 시작 마디 전체로 진술한다."
+    note: "x 를 x 이하인 결합 기약원의 집합으로 보내는 함수를 두고, 어떤 x 의 그런 집합인 것 전체의 모임을 정한 뒤, 정리 birkhoffs_theorem 에서 이 함수가 격자에서 그 모임으로의 전단사라고 진술한다(495행). 뒤의 보조정리들은 이 함수가 순서와 두 연산을 지킨다고 진술한다(563–636행). 413행의 보조정리는 그 모임의 S 에서 S 의 상한 이하인 결합 기약원의 집합이 S 라는 것이다. (1)과 (ㄱ), (ㄴ)이 말하는 내용에 해당하고, 이 항목은 그 모임 대신 결합 기약원의 시작 마디 전체로 진술한다. 729행의 보조정리는 유한 불 대수에서 그 모임이 결합 기약원의 집합의 부분집합 전체와 같다는 것이다."
   - ref: mathlib4-matroids-and-order
     loc: "OrderIso.lowerSetSupIrred, exists_birkhoff_representation (Order/Birkhoff.lean:152, 240)"
     checked: original

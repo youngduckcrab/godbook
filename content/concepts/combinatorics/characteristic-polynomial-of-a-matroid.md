@@ -22,6 +22,10 @@ sources:
     loc: "7.1 p.26 (특성다항식의 네 성질), 7.3 Lemma 7.13 과 Theorem 7.12, p.30"
     checked: original
     note: "고리가 있으면 0, U_{1,1} 의 값, 직합의 곱, 삭제와 축약의 점화식이라는 네 성질로 특성다항식을 소개한다. (1), (3), (4)와 같다. Theorem 7.12 는 (2)의 (i)이고 Lemma 7.13 은 (2)의 증명의 가운데 단계이다."
+  - ref: ardila-algebraic-and-geometric-methods
+    loc: "7.7.1 General evaluations, p.122; 6.3 Theorem 6.3.1, Proposition 6.3.2, p.97–98"
+    checked: original
+    note: "p.122 는 특성다항식을 플랫의 합으로 적는다((2)의 (i)). 6.3 은 초평면 배치의 특성다항식을 부분집합의 합으로 쓴 식과 삭제와 축약의 점화식이고, 매트로이드로 옮기면 (3)의 (i)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 출처 메모의 번호와 쪽수, 인용 번호를 보완. 독립 검토 없음"
 updated: 2026-12-29

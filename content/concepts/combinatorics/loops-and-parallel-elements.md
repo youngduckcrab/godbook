@@ -11,17 +11,21 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: katz-matroid-theory-for-algebraic-geometers
-    loc: "Section 3, Definition 3.8, Definition 3.9, p.9"
+    loc: "Section 3, Definition 3.8, Definition 3.9, p.9; Section 4, Example 4.1 다음 문단, p.10"
     checked: original
-    note: "Definition 3.8 은 고리, 평행한 원소, 단순 매트로이드를, Definition 3.9 는 쌍대고리를 정한다. 고리는 랭크가 0 인 원소이고 쌍대고리는 모든 기저에 들어가는 원소로, 이 항목의 뜻과 같다."
+    note: "Definition 3.8 은 고리, 평행한 원소, 단순 매트로이드를, Definition 3.9 는 쌍대고리를 정한다. 고리는 랭크가 0 인 원소이고 쌍대고리는 모든 기저에 들어가는 원소로, 이 항목의 뜻과 같다. 10쪽은 U_{0,1} 의 원소가 고리이고 U_{1,1} 의 원소가 쌍대고리라고 적는다. 예시 '균등 매트로이드가 단순할 조건'의 k = 0 인 경우와 k = n 인 경우에 해당한다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "7.2 Basic definitions, 고리와 쌍대고리, 평행, 단순의 정의, p.113"
     checked: original
-    note: "고리를 랭크가 0 인 원소로, 쌍대고리를 모든 기저에 들어가는 원소로 정하고, 고리가 아닌 두 원소의 랭크가 1 이면 평행하다고 하며, 고리도 평행한 원소도 없는 매트로이드를 단순하다고 한다. (1)과 (3)의 (i)에 의해 이 항목의 뜻과 같다."
+    note: "고리를 랭크가 0 인 원소로, 쌍대고리를 E − e 와 독립인 원소, 곧 r(E − e) = r − 1 인 원소로 정하고, 고리가 아닌 두 원소의 랭크가 1 이면 평행하다고 하며, 고리도 평행한 원소도 없는 매트로이드를 단순하다고 한다. (1), (2)와 (3)의 (i)에 의해 이 항목의 뜻과 같다."
   - ref: mathlib4-matroids-and-order
-    loc: "Mathlib/Combinatorics/Matroid/Loop.lean:70–120 (고리 전체의 집합, IsLoop 와 그 동치 조건), 471 (IsColoop)"
+    loc: "Mathlib/Combinatorics/Matroid/Loop.lean:70–120 (고리 전체의 집합, IsLoop 와 그 동치 조건), 471 (IsColoop), 512 (isColoop_tfae), 547 (isColoop_iff_forall_mem_isBase)"
     checked: original
-    note: "고리 전체의 집합을 공집합의 폐포로 정하고 한 원소 집합이 회로라는 것 등과 같음을 보인다. (1)과 같은 내용이다. IsColoop 는 쌍대 매트로이드의 고리로 정한다. 이 항목은 쌍대를 쓰지 않고 모든 기저에 들어간다는 것으로 정한다."
+    note: "고리 전체의 집합을 공집합의 폐포로 정하고 한 원소 집합이 회로라는 것 등과 같음을 보인다. (1)과 같은 내용이다. IsColoop 는 쌍대 매트로이드의 고리로 정한다. 이 항목은 쌍대를 쓰지 않고 모든 기저에 들어간다는 것으로 정하며, 547행이 두 조건이 같다는 것이다."
+  - ref: grinberg-broken-circuits-and-matroids
+    loc: "8.1 An introduction to matroids, Definition 8.4 (d), p.72"
+    checked: original
+    note: "{e} 가 독립이 아닌 원소 e 를 loop 라 하고, loop 가 없는 매트로이드를 loopless 라 한다. 고리의 정의가 이 항목과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 작은 경우를 프로그램으로 전수 확인하고 설명 글의 거짓 문장과 출처 메모를 고쳤다."
 updated: 2026-12-29

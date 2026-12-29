@@ -11,17 +11,25 @@ requires: [set, subset, set-operations, power-set, finite-set, number-of-element
 proof: full
 sources:
   - ref: katz-matroid-theory-for-algebraic-geometers
-    loc: "5.2 Direct sums and connectivity, p.16–17"
+    loc: "5.2 Direct sums of matroids, p.16–17; 5.3 Duality, p.17"
     checked: original
-    note: "랭크의 합으로 직합을 정하고 기저, 회로, 플랫을 적는다((1), (2)). 고리와 쌍대고리를 떼어 낼 수 있다는 것은 Proposition 5.3 에 있다((4)의 한쪽). 직합이 쌍대와 어울린다는 것은 5.3 의 p.17 에 있다((3)의 (i)). 증명은 짧은 말이거나 없다."
+    note: "랭크의 합으로 직합을 정하고 기저, 회로, 플랫을 적는다((1), (2)). 고리와 쌍대고리를 떼어 낼 수 있다는 것은 Proposition 5.3 에 있다((4)의 한쪽). 직합이 쌍대와 어울린다는 것은 5.3 의 p.17 에 있다((3)의 (i)). 증명은 짧은 말이거나 없다. 그래프 매트로이드의 직합이 서로소인 그래프의 합집합에 해당한다는 p.16 의 말은 예시 '한 점에서 만나는 두 삼각형'과 겹친다."
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "7.4 Basic constructions, Proposition/Definition 7.4.5, p.116"
+    loc: "7.4 Basic constructions, Proposition/Definition 7.4.5, p.116; 7.5 Direct sums and connectivity, p.117"
     checked: original
-    note: "독립집합으로 직합을 정한다. 여기의 정의와 같다."
+    note: "독립집합으로 직합을 정한다. 여기의 정의와 같다. p.117 에는 그래프의 매트로이드의 직합이 서로소인 합집합의 매트로이드라는 것과, 고리가 없는 그래프의 매트로이드가 직합으로 나뉘지 않는 것이 그래프가 2-연결인 것과 같다는 것이 있다. 예시 '한 점에서 만나는 두 삼각형'의 그래프는 2-연결이 아닌 경우이다."
   - ref: mathlib4-matroids-and-order
     loc: "Mathlib/Combinatorics/Matroid/Sum.lean:263 (disjointSum) 과 그 뒤의 보조정리"
     checked: original
     note: "바탕 집합이 서로소인 두 매트로이드의 직합의 독립집합과 기저를 형식 증명한다. (1), (2)의 (i)에 해당한다."
+  - ref: ardila-geometry-of-geometries
+    loc: "2. Matroids, p.3 (직합)"
+    checked: original
+    note: "독립집합의 합집합으로 직합을 정한다. 여기의 정의와 같다."
+  - ref: nelson-matroid-lean
+    loc: "Matroid/Graphic.lean:315 (cycleMatroid_disjointSum)"
+    checked: original
+    note: "꼭짓점을 많아야 하나 함께 갖고 변이 서로소인 두 그래프의 합집합의 매트로이드가 두 매트로이드의 직합이라는 형식 증명이다. 예시 '한 점에서 만나는 두 삼각형'이 그 한 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 예의 수를 따졌다. 횡단 매트로이드의 마이너에 관한 출처의 문장이 뒤바뀐 것을 원문에서 확인했다."
 updated: 2026-12-29

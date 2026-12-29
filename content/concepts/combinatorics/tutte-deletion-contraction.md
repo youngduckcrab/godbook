@@ -11,13 +11,13 @@ requires: [matroid, rank-function-of-a-matroid, loops-and-parallel-elements, min
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "7.6.2 Theorem 7.6.1, p.120 (정의는 식 (26), p.119)"
+    loc: "7.6.2 Theorem 7.6.1, p.120 (정의는 식 (26), p.119); 7.6.3 p.120; 7.8 p.129"
     checked: original
-    note: "Theorem 7.6.1 의 1 이 (1)이다. 증명은 정의에서 바로 계산하라는 한 줄이다. 그 정리의 2 는 모든 매트로이드 위의 함수에 관한 더 일반적인 진술이고, (2)는 매트로이드 하나를 정하고 그 마이너 위의 함수로 좁힌 것이다. 계수가 0 이상이라는 말은 7.6.3 의 첫머리에 있다."
+    note: "Theorem 7.6.1 의 1 이 (1)이다. 증명은 정의에서 바로 계산하라는 한 줄이다. 그 정리의 2 는 모든 매트로이드 위의 함수에 관한 더 일반적인 진술이고, (2)는 매트로이드 하나를 정하고 그 마이너 위의 함수로 좁힌 것이다. 계수가 0 이상이라는 말은 7.6.3 의 첫머리에 있다. 쌍대고리의 식은 출처가 축약으로, (1)의 (ii)가 삭제로 적는다. 확인 질문 '$e$가 쌍대고리일 때 (1)의 (ii)에서 $M - \\{e\\}$를 $M/\\{e\\}$로 바꾸어도 되는가?'가 그 차이를 다룬다. 7.8 의 첫 식은 균등 매트로이드의 터트 다항식으로 (4)와 겹친다."
   - ref: katz-matroid-theory-for-algebraic-geometers
     loc: "7.1 Proposition 7.4, p.27"
     checked: original
-    note: "점화식과 직합의 곱과 원소가 하나인 매트로이드의 값으로 터트 다항식이 하나로 정해진다는 진술이다. (2)와 견주었다. 증명은 없다."
+    note: "점화식과 직합의 곱과 원소가 하나인 매트로이드의 값으로 터트 다항식이 하나로 정해진다는 진술이다. (2)와 같은 종류의 진술이다. 증명은 없다."
   - ref: ardila-geometry-of-geometries
     loc: "3 식 (3.2), p.5–6"
     checked: original

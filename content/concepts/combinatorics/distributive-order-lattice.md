@@ -11,7 +11,7 @@ requires: [set, subset, set-operations, family-of-sets, injective-surjective-bij
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.2 Lattices, (16), Example 4.2.2, p. 64"
+    loc: "4.2 Lattices, (16), Example 4.2.2, p. 64; 4.1 Basic definitions and examples, 그림 4.1, p. 63"
     checked: original
     note: "(16)의 두 등식이 모든 x, y, z 에서 성립하는 lattice 를 distributive 라 하고, 둘 가운데 하나만 확인하면 된다고 적는다. 이 항목은 한 등식으로 정의하고 둘째가 같은 조건임을 (1)의 (ii)로 증명한다. Example 4.2.2 는 사슬, 부분집합 전체, 약수의 lattice 가 분배라는 것이 (최솟값, 최댓값), (최대공약수, 최소공배수), (교집합, 합집합)이 분배법칙을 만족하는 데서 나온다고 적고, 원소가 셋인 집합의 분할의 lattice 는 분배가 아니라고 든다. (3)의 (i)–(iii)과 같은 예이다. 그 분할의 lattice 는 원소가 다섯이고 M_3 과 같은 모양이다(그림 4.1)."
 status: reviewed

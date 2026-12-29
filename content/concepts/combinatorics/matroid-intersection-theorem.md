@@ -11,7 +11,7 @@ requires: [set, subset, set-operations, finite-set, number-of-elements-is-unique
 proof: full
 sources:
   - ref: nelson-matroid-lean
-    loc: "Matroid/Intersection.lean:19 (ncard_le_rk_add_rk), 41 (exists_common_ind_aux), 100 (exists_common_ind), 142 (matroid_intersection_minmax)"
+    loc: "Matroid/Intersection.lean:19 (ncard_le_rk_add_rk), 26 (등호일 때의 기저), 41 (exists_common_ind_aux), 100 (exists_common_ind), 142 (matroid_intersection_minmax)"
     checked: original
     note: "(1)과 (2)의 형식 증명이다. 바탕 집합의 크기에 관한 귀납으로 삭제와 축약에 귀납 가정을 쓰는 길이며 이 항목의 증명도 같은 길이다."
 status: reviewed

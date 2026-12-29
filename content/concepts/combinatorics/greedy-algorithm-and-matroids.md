@@ -22,6 +22,10 @@ sources:
     loc: "Matroids/MinWeightBasis.thy:60 (exists_greater), 200 (greedy_approach_leads_to_minBasis)"
     checked: original
     note: "무게가 가장 작은 기저에 관한 형식 증명이다. 결과보다 가벼운 기저가 있으면 무게 순서로 적었을 때 어느 자리에서 더 가벼운 원소가 있다는 것을 쓴다. (2)의 (ii)의 증명은 이것과 같은 생각을 모든 자리의 비교로 적은 것이다."
+  - ref: ardila-algebraic-and-geometric-methods
+    loc: "7.2 Proposition 7.2.2 의 5, p.112"
+    checked: original
+    note: "독립집합의 조건 (I3) 대신, 모든 무게 함수에서 가벼운 원소부터 더하는 알고리즘이 무게가 가장 작은 극대 원소를 준다는 조건 (I3’)을 써서 매트로이드를 정할 수 있다고 적는다. (3), (4)에 해당하고 증명은 없다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 예의 수를 따졌다. 횡단 매트로이드의 마이너에 관한 출처의 문장이 뒤바뀐 것을 원문에서 확인했다."
 updated: 2026-12-29

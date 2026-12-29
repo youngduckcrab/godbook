@@ -11,25 +11,25 @@ requires: [set, subset, set-operations, power-set, function, finite-set, number-
 proof: full
 sources:
   - ref: grinberg-broken-circuits-and-matroids
-    loc: "8.1 An introduction to matroids, Definition 8.4, p.71–72, Lemma 8.6 과 증명, p.72–73, Lemma 8.8 과 증명, p.73–74"
+    loc: "8.1 An introduction to matroids, Definition 8.4 (a), p.71, Lemma 8.6 과 증명, p.72–73, Lemma 8.8 과 증명, p.73–74"
     checked: original
-    note: "Definition 8.4 는 부분집합 T 의 랭크를 T 안의 독립집합의 가장 큰 크기로 정한다. Lemma 8.6 은 독립집합의 랭크가 크기와 같다는 것으로 (1)의 (ii)의 한쪽이고, Lemma 8.8 은 T 안의 독립집합을 T 안에서 크기 r(T) 까지 늘릴 수 있다는 것으로 (1)의 (i)이다."
+    note: "Definition 8.4 (a)는 부분집합 T 의 랭크를 T 안의 독립집합의 가장 큰 크기로 정한다. Lemma 8.6 은 독립집합의 랭크가 크기와 같다는 것으로 (1)의 (ii)의 한쪽이고, Lemma 8.8 은 T 안의 독립집합을 T 안에서 크기 r(T) 까지 늘릴 수 있다는 것으로 (1)의 (i)이다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "7.2 Basic definitions, 랭크의 정의, p.111; Proposition 7.2.2 의 2 (R1)–(R3), p.112"
     checked: original
     note: "Proposition 7.2.2 의 2 는 함수가 매트로이드의 랭크 함수일 조건을 (2)의 (i), (ii), (iii)과 같은 셋으로 적는다. 증명 없이 진술만 적혀 있으며, (4)의 증명은 이 책의 것이 아니다."
   - ref: katz-matroid-theory-for-algebraic-geometers
-    loc: "Section 3, Definition 3.1, p.7"
+    loc: "Section 3, Definition 3.1, p.7; Section 4, Example 4.1, p.9"
     checked: original
-    note: "매트로이드를 정수값 랭크 함수로 정의하는 조건으로 (2)의 (i), (ii), (iii)을 적는다. (4)는 이 정의와 독립집합으로 하는 정의가 같은 대상을 준다는 것이다."
+    note: "매트로이드를 정수값 랭크 함수로 정의하는 조건으로 (2)의 (i), (ii), (iii)을 적는다. (4)는 이 정의와 독립집합으로 하는 정의가 같은 대상을 준다는 것이다. Example 4.1 은 균등 매트로이드를 랭크 함수 min(|S|, d + 1) 로 정한다. 예시 '균등 매트로이드의 랭크 함수'의 값과 같다."
   - ref: afp-posets-and-matroids
     loc: "Matroids/Matroid.thy:413–638 (랭크. rank_of_mono 465, rank_of_insert_le 478, rank_of_Un_Int_le 519, rank_of_Un_absorbI 576, indep_iff_rank_of 620)"
     checked: original
     note: "rank_of_Un_Int_le 의 증명은 교집합 안의 가장 큰 독립집합을 합집합 안에서 늘려 크기를 세는 것으로 (2)의 (iii)의 증명과 같은 논법이다. rank_of_Un_absorbI 는 (3)과 같은 진술이다."
   - ref: nelson-matroid-lean
-    loc: "Matroid/Axioms/Rank.lean:224 (FinsetRankMatroid), 262–317 (독립집합의 세 조건), 333 (랭크 함수가 처음 함수와 같음)"
+    loc: "Matroid/Axioms/Rank.lean:224–230 (FinsetRankMatroid 의 조건), 236–257 (단조와 크기 이하), 259–314 (독립집합의 조건), 317 (매트로이드), 333 (랭크 함수가 처음 함수와 같음)"
     checked: original
-    note: "유한집합의 부분집합에서 정한 함수의 조건에서 매트로이드를 만들고 그 랭크 함수가 처음 함수임을 보인다. (4)에 해당하는 형식 증명이다."
+    note: "유한한 부분집합에서 정한 함수의 조건에서 매트로이드를 만들고 그 랭크 함수가 처음 함수임을 보인다. (4)에 해당하는 형식 증명이되 조건의 꼴이 다르다. 공집합의 값이 0 이고 원소 하나의 값이 1 이하이며, 원소 둘을 더할 때의 준모듈러 부등식이 성립하고, 바탕 집합 밖의 원소의 값이 0 이라는 것을 가정하며, (2)의 (i), (ii)에 해당하는 것은 여기서 끌어낸다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 작은 경우를 프로그램으로 전수 확인하고 설명 글의 거짓 문장과 출처 메모를 고쳤다."
 updated: 2026-12-29

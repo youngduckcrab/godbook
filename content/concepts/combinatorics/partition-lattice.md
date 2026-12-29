@@ -11,13 +11,13 @@ requires: [partition, partial-order, covering-relation-and-hasse-diagram, order-
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.2 Example 4.2.6 p.66; 4.5.1 Theorem 4.5.1 의 5, p.71"
+    loc: "4.2 Example 4.2.6 p.66; 4.2 Example 4.2.1 p.64; 4.5.1 Theorem 4.5.1 의 5, p.71; 4.5 p.75–76 (Partition lattice); 6.4 의 3 (Braid arrangement), p.102"
     checked: original
-    note: "Theorem 4.5.1 의 5 가 (3)의 값이다. Example 4.2.6 은 원소가 셋인 집합의 분할의 순서격자가 기하 순서격자라는 것으로 (1)에서 n = 3 인 경우이다. 그 자리에는 증명이 없다. 이 책은 뫼비우스 함수의 값을 구하는 여러 방법을 뒤에서 다루고, 여기서는 채색다항식을 쓴다."
+    note: "Theorem 4.5.1 의 5 가 (3)의 값이다. Example 4.2.6 은 원소가 셋인 집합의 분할의 순서격자가 기하 순서격자라는 것으로 (1)에서 n = 3 인 경우이다. 그 자리에는 증명이 없다. p.75 는 낱말을 같은 글자의 자리로 나누어 세고 뫼비우스 반전으로 q(q − 1)⋯(q − n + 1) 을 분할의 합으로 쓴 뒤 일차항의 계수를 견주어 (3)을 얻는다. 완전그래프의 채색다항식에서 계수를 읽는 (3)의 증명과 같은 계산이고, p.102 에도 이 다항식이 있다. p.76 은 바이스너의 정리의 쌍대로 다시 구한다. 두 분할의 하한이 조각의 교집합들이라는 Example 4.2.1 의 말은 확인 질문 '두 분할 $\\pi$와 $\\sigma$의 하한은 무엇인가?'와 겹친다."
   - ref: godsil-introduction-to-the-moebius-function
-    loc: "16 의 끝, p.27; 18 The Partition Lattice, p.29"
+    loc: "14 p.23 의 연습문제; 16 의 끝, p.27; 18 The Partition Lattice, p.29"
     checked: original
-    note: "분할의 순서격자의 원자를 완전그래프의 변과 같게 보고 (3)의 값을 얻는다. 이 출처는 16 절에서 모듈러 원소로 점화식을 세워, 18 절에서 끊긴 회로가 없는 숲을 세어 두 번 증명하고, 여기서는 완전그래프의 채색다항식을 쓴다."
+    note: "분할의 순서격자의 원자를 완전그래프의 변과 같게 보고 (3)의 값을 얻는다. 이 출처는 16 절에서 모듈러 원소로 점화식을 세워, 18 절에서 끊긴 회로가 없는 숲을 세어 두 번 증명하고, 여기서는 완전그래프의 채색다항식을 쓴다. p.23 의 연습문제는 분할의 순서격자가 기하 순서격자임을 보이라는 것이다((1))."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 출처 메모의 번호와 쪽수, 인용 번호를 보완. 독립 검토 없음"
 updated: 2026-12-29

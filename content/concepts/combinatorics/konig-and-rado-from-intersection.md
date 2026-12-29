@@ -13,11 +13,19 @@ sources:
   - ref: katz-matroid-theory-for-algebraic-geometers
     loc: "Theorem 4.10 (Rado), p.13"
     checked: original
-    note: "(3)의 진술이 증명 없이 있다. 매트로이드 교집합 정리에서 얻는 여기의 증명은 출처를 따르지 않고 적었다."
+    note: "(3)의 진술이 증명 없이 있다. 이 항목은 매트로이드 교집합 정리에서 (2)를 거쳐 증명한다."
   - ref: nelson-matroid-lean
-    loc: "Matroid/Intersection.lean:155 (rado_necessary)"
+    loc: "Matroid/Intersection.lean:155 (rado_necessary), 182–211 (주석 안의 rado_sufficient), 213–218 (주석 안의 rado_iff)"
     checked: original
-    note: "라도의 정리의 조건이 필요하다는 쪽만 형식 증명되어 있다. 충분하다는 쪽은 주석으로 남은 미완성의 글에 분할 매트로이드를 만드는 데까지 적혀 있다."
+    note: "집합들이 바탕 집합의 분할인 경우를 다룬다. 155번 줄은 라도의 정리의 조건이 필요하다는 쪽의 형식 증명이다. 충분하다는 쪽과 라도의 정리는 앞 판의 Lean 으로 쓴 증명이 주석으로 남아 있고, 분할 매트로이드와 매트로이드 교집합 정리에서 얻는다. (3)의 증명과 같은 생각이다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "4.1 Theorem 4.1.1, p.72–73; 4.2 Theorem 4.2.1, p.74–76; 4.5 Theorem 4.5.4–4.5.6, p.88"
+    checked: original
+    note: "Theorem 4.1.1 이 (4)의 (ii)의 홀의 정리이고 Theorem 4.2.1 은 (4)의 (i)에서 X 가 E 인 경우이다. 둘 다 집합의 개수에 관한 귀납으로 증명한다. Theorem 4.5.6 은 (1)의 쾨니그의 정리이고 교대 경로를 찾는 알고리즘에서 얻는다. p.72 의, 같은 두 원소의 집합 셋이 대표를 갖지 못하는 예는 예시 '모자라는 배정'과 같은 발상이다."
+  - ref: grinberg-introduction-to-graph-theory
+    loc: "8.4 Theorem 8.4.6, 8.4.7, p.349; 9.5 p.389–390"
+    checked: original
+    note: "Theorem 8.4.6 이 (1)의 쾨니그의 정리이고, Theorem 8.4.7 은 이분 그래프에서 홀의 정리와 쾨니그의 정리를 함께 주는 부등식으로 (4)의 (i)에서 X 가 E 인 경우와 같은 식이다. 출처는 9.5 절에서 최대 흐름과 최소 절단으로 증명하고, 여기서는 매트로이드 교집합 정리에서 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 예의 수를 따졌다. 횡단 매트로이드의 마이너에 관한 출처의 문장이 뒤바뀐 것을 원문에서 확인했다."
 updated: 2026-12-29

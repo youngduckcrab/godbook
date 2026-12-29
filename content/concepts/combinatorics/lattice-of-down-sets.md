@@ -14,6 +14,10 @@ sources:
     loc: "4.2 Lattices, p. 64–65; 4.3 Zeta polynomials and order polynomials, Proposition 4.3.2, p. 67, Proposition 4.3.3, p. 68"
     checked: original
     note: "부분집합 I 가 i ∈ I, j < i 이면 j ∈ I 일 때 downset 또는 order ideal 이라 하고, 그 전체를 포함 관계로 본 것을 J(P) 로 쓴다. 이 항목의 J(P) 와 같다. Theorem 4.2.3 의 증명 줄거리는 J(P) 가 합집합과 교집합으로 닫혀 있어 부분집합 전체의 분배성을 물려받는다고 적는다. (1)의 증명이 이것이다. Proposition 4.3.2 는 순서를 지키는 함수 P → [k] 와 J(P) 의 원소의 커지는 열을 짝짓고, Proposition 4.3.3 은 J(P) 에서 덮는 관계를 따라 선형 확장의 개수를 센다. (4)는 이 두 문장이 쓰는 대응을 ⋖ 로 이은 열에 대하여 적은 것이다. Example 4.2.4 는 사슬과 반사슬의 J(P) 가 사슬과 부분집합 전체라고 든다. 예시 '사슬과 반사슬의 시작 마디'와 같은 예이다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Dilworth's Chain Covering Theorem and its Dual, source/s_posets_dilworth.ptx:124–147"
+    checked: original
+    note: "딜워스의 정리의 증명에서 점 x 나 점의 집합 S 의 아래쪽에 있는 점의 집합을 down set 이라 한다. 이 항목의 시작 마디 가운데 주어진 원소들에서 정해지는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 경계 경우(공집합, 원소 하나)와 출처에 적히지 않은 단계를 보완했다."
 updated: 2026-12-29

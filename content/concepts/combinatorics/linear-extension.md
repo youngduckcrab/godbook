@@ -13,7 +13,15 @@ sources:
   - ref: ardila-algebraic-and-geometric-methods
     loc: "4.3 Zeta polynomials and order polynomials, p. 68"
     checked: original
-    note: "전단사 f : P → [n] 으로서 p < q 이면 f(p) < f(q) 인 것을 linear extension 이라 하고, 그 개수를 e(P) 로 쓴다. 이 항목은 거꾸로 자리에서 원소로 가는 전단사 σ 로 적는다. 이 책의 f 는 σ 의 역함수이다. Proposition 4.3.3 은 e(P) 를 J(P) 위의 점화식으로 구하고, 증명에서 선형 확장의 마지막 자리에는 극대 원소가 온다고 적는다. (1)의 증명이 극대 원소를 마지막에 두는 것과 같은 관찰이다. 이 자리에서는 선형 확장이 있다는 것을 따로 증명하지 않는다. Example 4.3.4 의 첫째 식은 서로 비교 가능하지 않은 사슬 k 개를 모은 것의 선형 확장이 다항계수만큼 있다고 적으며, 예시 '선형 확장이 가장 많은 순서와 가장 적은 순서'의 두 경우는 그 양 끝(모든 사슬이 원소 하나, 사슬이 하나)이다."
+    note: "전단사 f : P → [n] 으로서 p < q 이면 f(p) < f(q) 인 것을 linear extension 이라 하고, 그 개수를 e(P) 로 쓴다. 이 항목은 거꾸로 자리에서 원소로 가는 전단사 σ 로 적는다. 이 책의 f 는 σ 의 역함수이다. Proposition 4.3.3 은 e(P) 를 J(P) 위의 점화식으로 구하고, 증명에서 선형 확장의 마지막 자리에는 극대 원소가 온다고 적는다. (1)의 증명이 극대 원소를 마지막에 두는 것과 같은 관찰이다. 이 자리에서는 선형 확장이 있다는 것을 따로 증명하지 않는다. Example 4.3.4 의 첫째 식은 서로 비교 가능하지 않은 사슬 k 개를 모은 것의 선형 확장이 다항계수만큼 있다고 적으며, 예시 '선형 확장이 가장 많은 순서와 가장 적은 순서'의 두 경우는 그 양 끝(모든 사슬이 원소 하나, 사슬이 하나)이다. 둘째 식은 원소가 2개인 사슬과 n 개인 사슬의 곱의 선형 확장이 카탈랑 수 C_n 만큼 있다는 것이고, n = 3 이면 5 이다. 12 의 약수의 순서가 그 곱과 같은 모양이므로 예시 '$12$의 약수의 선형 확장'의 다섯 개와 맞는다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Linear Extensions of Partially Ordered Sets, source/s_posets_sorting.ptx:3–40; Partially Ordered Sets 장의 연습문제, source/s_posets_exercises.ptx:38–72"
+    checked: original
+    note: "X 위의 linear order L 로서 P 에서 x < y 이면 L 에서도 x < y 인 것을 linear extension 이라 하고, topological sort 라고도 한다고 적는다. (5)가 말하는 전순서와 같다. 원소가 6개인 부분순서집합의 선형 확장 11개를 표로 늘어놓는데, 예시 '$12$의 약수의 선형 확장'도 같은 방식으로 모두 적는다. 모든 유한 부분순서집합에 선형 확장이 있는가는 Bob 과 Alice 의 대화로 묻고, 이 절에 증명은 없다. (1)의 끝 문장이 그 답이다. 연습문제는 세 부분순서집합의 선형 확장을 하나씩 들고 개수를 세어 보게 한다."
+  - ref: godsil-introduction-to-the-moebius-function
+    loc: "1 Posets and Matrices, p.3"
+    checked: original
+    note: "원소의 번호를 다시 매겨 p_i ≤ p_j 이면 i ≤ j 이게 할 수 있음을 간단한 귀납법으로 알 수 있다고 적는다. 선형 확장이 있다는 (1)의 끝 문장과 같은 내용이며, 귀납법의 자세한 내용은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 경계 경우(공집합, 원소 하나)와 출처에 적히지 않은 단계를 보완했다."
 updated: 2026-12-29

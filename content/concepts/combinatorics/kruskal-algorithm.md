@@ -11,17 +11,21 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: keller-trotter-applied-combinatorics
-    loc: "Minimum Weight Spanning Trees, source/s_graphalgorithms_min-wt-span.ptx:75–93 (보조정리), 99–136 (Kruskal's Algorithm)"
+    loc: "Minimum Weight Spanning Trees, source/s_graphalgorithms_min-wt-span.ptx:75–88 (보조정리), 99–133 (Kruskal's Algorithm), 134–152 와 187–205 (두 알고리즘의 예), 210–212 (Comments on Efficiency)"
     checked: original
-    note: "연결 그래프에서 알고리즘을 적고, 숲을 품는 생성나무 가운데 무게가 가장 작은 것에 관한 보조정리로 귀납하여 결과가 무게가 가장 작은 생성나무임을 보인다. 여기서는 그 보조정리를 쓰지 않고 그래프 매트로이드에 탐욕 알고리즘의 정리를 쓴다. 연결이 아닌 그래프와 (3)의 유일성을 함께 적었다."
+    note: "연결 그래프에서 알고리즘을 적고, 숲을 품는 생성나무 가운데 무게가 가장 작은 것에 관한 보조정리로 귀납하여 결과가 무게가 가장 작은 생성나무임을 보인다. 여기서는 그 보조정리를 쓰지 않고 그래프 매트로이드에 탐욕 알고리즘의 정리를 쓴다. 연결이 아닌 그래프와 (3)의 유일성을 함께 적었다. 같은 그래프에 크러스컬의 알고리즘과 프림의 알고리즘을 써서 다른 생성나무를 얻는 예는 반례 '무게가 같은 변이 있으면 하나뿐이 아닐 수 있다'와 같은 현상이고, 연결 성분을 기록해 두면 된다는 211번 줄의 말은 (2)의 판정과 겹친다."
   - ref: afp-posets-and-matroids
-    loc: "Matroids/Kruskal.thy:6–16 (설명), 156 (늘리기)"
+    loc: "Matroids/Kruskal.thy:7–15 (설명), 156 (늘리기)"
     checked: original
     note: "사이클이 없는 변의 집합들이 매트로이드를 이룬다는 것을 보이고 무게가 가장 작은 기저를 찾는 알고리즘의 한 경우로 크러스컬의 알고리즘을 얻는다. 이 항목이 따르는 길이다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.6 Optimal Spanning Trees, 연습문제 1, 2, p.109"
     checked: original
-    note: "본문은 한 꼭짓점에서 나무를 키우는 야르니크의 알고리즘을 다루고, 크러스컬의 알고리즘은 연습문제 1에 있다. 연결 그래프에서 무게가 서로 다르면 무게가 가장 작은 생성나무가 하나뿐이라는 것((3))은 연습문제 2이다."
+    note: "본문은 한 꼭짓점에서 나무를 키우는 야르니크의 알고리즘을 다루고, 크러스컬의 알고리즘은 연습문제 1에 있다. 연결 그래프에서 무게가 서로 다르면 무게가 가장 작은 생성나무가 하나뿐이라는 것((3))은 연습문제 2이다. 연습문제 2 는 무게가 가장 작은 생성나무가 여럿인 그래프의 예도 묻는다. 반례 '무게가 같은 변이 있으면 하나뿐이 아닐 수 있다'가 그런 예이다."
+  - ref: grinberg-introduction-to-graph-theory
+    loc: "5.4.6 Exercise 5.10, p.181"
+    checked: original
+    note: "연결된 다중그래프에서 다리가 아닌 변 가운데 가장 무거운 것을 차례로 지우면 무게가 가장 작은 생성나무가 남는다는 연습문제이다. (1)과 같은 대상을 반대 방향의 알고리즘으로 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 예의 수를 따졌다. 횡단 매트로이드의 마이너에 관한 출처의 문장이 뒤바뀐 것을 원문에서 확인했다."
 updated: 2026-12-29

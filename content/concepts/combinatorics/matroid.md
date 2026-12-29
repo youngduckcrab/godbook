@@ -13,17 +13,17 @@ sources:
   - ref: grinberg-broken-circuits-and-matroids
     loc: "8.1 An introduction to matroids, Definition 8.3, p.70–71"
     checked: original
-    note: "Definition 8.3 은 유한집합 E 와 E 의 부분집합들의 모임의 쌍으로 매트로이드를 정하고 세 조건을 이 항목의 (ㄱ), (ㄴ), (ㄷ)과 같은 순서로 적는다. 셋째 조건은 원소의 개수가 |S| < |T| 인 두 독립집합에서 T − S 의 원소 하나를 S 에 더할 수 있다는 것으로, (ㄷ)과 같다."
+    note: "Definition 8.3 은 유한집합 E 와 E 의 부분집합들의 모임의 쌍으로 매트로이드를 정하고 세 조건을 이 항목의 (ㄱ), (ㄴ), (ㄷ)과 같은 순서로 적는다. 셋째 조건은 원소의 개수가 |S| < |T| 인 두 독립집합에서 T − S 의 원소 하나를 S 에 더할 수 있다는 것으로, (ㄷ)과 같다. 71쪽은 셋째 조건 대신 모든 T ⊆ E 에서 T 의 부분집합인 독립집합 가운데 극대인 것의 크기가 같다는 조건을 써도 같다고 적는다. 반례 '더 늘릴 수 없는 것들의 크기가 같아도 모자란다'는 그 조건을 T = E 에서만 요구하면 모자란다는 것을 보인다."
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "7.2 Basic definitions, (I1)–(I3), p.111; 7.3 Examples 의 첫 예(균등 매트로이드), p.113"
+    loc: "7.2 Basic definitions, (I1)–(I3), p.111, 동형의 정의, p.113; 7.3 Examples 의 첫 예(균등 매트로이드), p.113"
     checked: original
     note: "(I1), (I2), (I3)은 이 항목의 (ㄱ), (ㄴ), (ㄷ)과 같은 조건이다. 균등 매트로이드를 원소가 n 개인 집합에서 크기 k 의 부분집합 전체를 기저로 하는 것으로 적고 n ≥ k ≥ 1 로 둔다. 이 항목은 k = 0 도 허락하고, 크기가 k 이하인 부분집합 전체를 독립집합의 모임으로 적는다. 이 책은 동형을 기저의 모임으로 정하고(p.113), 이 항목은 독립집합의 모임으로 정한다."
   - ref: katz-matroid-theory-for-algebraic-geometers
-    loc: "Section 3, Definition 3.2, p.7, Definition 3.7, p.9; Example 4.1, p.9"
+    loc: "Section 3, Definition 3.2, p.7, Definition 3.7, p.9; Section 4, Example 4.1, p.9–10"
     checked: original
-    note: "Definition 3.7 은 독립집합의 조건을 적으면서 셋째 조건을 원소의 개수가 하나 차이 나는 두 독립집합에서만 요구한다. 큰 쪽에서 원소를 덜어 내면 이 항목의 (ㄷ)과 같은 조건이 된다. Definition 3.2 는 랭크 함수를 보존하는 전단사로 동형을 정한다. Example 4.1 은 균등 매트로이드이다."
+    note: "Definition 3.7 은 독립집합의 조건을 적으면서 셋째 조건을 원소의 개수가 하나 차이 나는 두 독립집합에서만 요구한다. 큰 쪽에서 원소를 덜어 내면 이 항목의 (ㄷ)과 같은 조건이 된다. Definition 3.2 는 랭크 함수를 보존하는 전단사로 동형을 정한다. 첫째 조건은 독립집합의 모임이 공집합이 아니라는 것이고, 둘째 조건과 함께 쓰면 (ㄱ)과 같다. Example 4.1 은 균등 매트로이드이며, 예시 '균등 매트로이드 $U_{2,4}$'의 매트로이드가 원소가 둘인 체 위의 벡터들로는 나타나지 않는다고 적는다."
   - ref: afp-posets-and-matroids
-    loc: "Matroids/Indep_System.thy:32–39 (locale indep_system); Matroids/Matroid.thy:31–36 (locale matroid 와 보조정리 augment)"
+    loc: "Matroids/Indep_System.thy:32–39 (locale indep_system); Matroids/Matroid.thy:31–45 (locale matroid 와 보조정리 augment)"
     checked: original
     note: "indep_system 은 바탕 집합이 유한하다는 것과 (ㄱ), (ㄴ)에 해당하는 조건을, matroid 는 원소의 개수가 하나 차이 나는 두 독립집합의 조건을 둔다. 이어지는 보조정리 augment 가 (ㄷ)의 꼴을 끌어낸다."
 status: reviewed

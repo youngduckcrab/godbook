@@ -14,6 +14,10 @@ sources:
     loc: "Chain partitioning, source/s_flowapplications_chain-partition.ptx:1–102"
     checked: original
     note: "부분순서집합의 점 x 마다 점 둘 x′, x″ 를 두고 x_i < x_j 일 때 x_i′ 에서 x_j″ 로 가는 변을 둔 네트워크를 만들어, 최대 흐름에서 사슬 분할을 읽고 이름표가 붙은 점에서 같은 크기의 반사슬을 읽는다. (3)의 그래프 G_P 는 이 네트워크에서 시작점과 끝점을 뺀 것이고, 흐름이 지나는 변의 모임이 매칭이다. 이 책은 흐름의 이름표로 반사슬을 얻지만, 이 항목은 꼭짓점 덮개로 얻는다. 이 책은 사슬을 만드는 것을 원소에서 시작해 흐름을 앞뒤로 따라가는 과정으로 설명하고, 이 항목은 매칭의 변의 개수에 대한 귀납법으로 증명한다."
+  - ref: grinberg-introduction-to-graph-theory
+    loc: "8.4 König and Hall–König, Example 8.4.2, p. 348"
+    checked: original
+    note: "완전 그래프 K_n 의 꼭짓점 n − 1 개의 집합은 vertex cover 이고 n − 1 개보다 적은 집합은 아니라고 적는다. 반례 '이분 그래프가 아니면 두 수가 다를 수 있다'에서 K_3 의 최소 꼭짓점 덮개의 원소가 2개라는 것은 n = 3 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 경계 경우(공집합, 원소 하나)와 출처에 적히지 않은 단계를 보완했다."
 updated: 2026-12-29

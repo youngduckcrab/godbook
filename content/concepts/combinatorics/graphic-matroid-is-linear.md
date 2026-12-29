@@ -11,9 +11,17 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: katz-matroid-theory-for-algebraic-geometers
-    loc: "Section 4, Example 4.7, p.12–13; Example 4.8 뒤의 문단, p.13"
+    loc: "Section 4, Example 4.7, p.12–13; Example 4.8 의 마지막 문단, p.13"
     checked: original
-    note: "변마다 방향을 정하고, 변을 두 끝의 차로 보내는 단체 사슬의 경계 사상의 값으로 그래프 매트로이드를 표현한다. 독립집합이 같다는 것은 따로 증명하지 않고 랭크를 적는다. (1)의 벡터는 이것과 같은 꼴이다. p.13 의 문단은 그래프 매트로이드가 'regular' 이고 U_{2,4} 는 그렇지 않으므로 그래프에서 나오지 않는다고 적는다. (3)은 같은 결론을 원소가 둘인 체 하나로 얻는다."
+    note: "변마다 방향을 정하고, 변을 두 끝의 차로 보내는 단체 사슬의 경계 사상의 값으로 그래프 매트로이드를 표현한다. 독립집합이 같다는 것은 따로 증명하지 않고 랭크를 적는다. (1)의 벡터는 이것과 같은 꼴이다. Example 4.8 의 마지막 문단은 그래프 매트로이드가 'regular' 이고 U_{2,4} 는 그렇지 않으므로 그래프에서 나오지 않는다고 적는다. (3)은 같은 결론을 원소가 둘인 체 하나로 얻는다."
+  - ref: ardila-algebraic-and-geometric-methods
+    loc: "7.5 A few structural results, Relating various classes 와 Obstructions to representability, p.118"
+    checked: original
+    note: "그래프 매트로이드가 선형이라는 것과, 그래프 매트로이드인 것이 U_{2,4}, 파노 매트로이드 등 다섯 매트로이드를 마이너로 갖지 않는 것과 같다는 것을 증명 없이 적는다. (2), (3)과 겹친다."
+  - ref: nelson-matroid-lean
+    loc: "Matroid/Graphic.lean:576 (숲의 벡터의 일차독립), 635 (cycleMatroidRep), 673 (cycleMatroid_representable)"
+    checked: original
+    note: "변에 방향을 주고 부호가 붙은 결합행렬로 그래프 매트로이드를 모든 체 위에서 표현하는 형식 증명이다. (1), (2)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 예의 수를 따졌다. 횡단 매트로이드의 마이너에 관한 출처의 문장이 뒤바뀐 것을 원문에서 확인했다."
 updated: 2026-12-29

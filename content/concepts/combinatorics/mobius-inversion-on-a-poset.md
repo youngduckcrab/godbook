@@ -11,13 +11,13 @@ requires: [set, subset, function, finite-set, partial-order, power-in-a-group, l
 proof: full
 sources:
   - ref: godsil-introduction-to-the-moebius-function
-    loc: "2 The Möbius Function, Theorem 2.1 과 증명, p.3–4"
+    loc: "2 Möbius Inversion, Theorem 2.1 과 증명, p.3–4"
     checked: original
     note: "Theorem 2.1 의 (a)는 위쪽 원소 위의 합, (b)는 아래쪽 원소 위의 합으로, 차례로 이 항목의 (2)와 (1)이다. 증명은 제타 행렬과 벡터의 곱으로 한다. 이 항목은 값을 아벨군에서 잡고 이중 합의 순서를 바꾸는 계산으로 적었다."
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.5.2 Theorem 4.5.2, p.72; Example 4.5.3, p.73; 4.5.3 의 증명, p.74"
+    loc: "4.4 Theorem 4.4.2 의 2, p.69; 4.5.2 Theorem 4.5.2, p.72; Example 4.5.3, p.73; 4.5.3 의 증명, p.74"
     checked: original
-    note: "Theorem 4.5.2 가 두 방향의 반전 공식이고, 증명은 입사대수가 함수의 공간에 작용하는 것으로 74쪽에 있다. Example 4.5.3 은 사슬, 부분집합, 약수의 경우를 적는다. 예시 '사슬에서는 이웃한 값의 차'는 그 사슬의 경우와 같은 내용이다."
+    note: "Theorem 4.5.2 가 두 방향의 반전 공식이고, 증명은 입사대수가 함수의 공간에 작용하는 것으로 74쪽에 있다. Example 4.5.3 은 사슬, 부분집합, 약수의 경우를 적는다. 예시 '사슬에서는 이웃한 값의 차'는 그 사슬의 경우와 같은 내용이다. 예시 '부분집합 네 개의 순서'는 Theorem 4.4.2 의 2 에서 집합의 원소가 둘인 경우이다."
   - ref: mathlib4-matroids-and-order
     loc: "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean:542 (moebius_inversion_top), 578 (moebius_inversion_bot)"
     checked: original

@@ -14,6 +14,10 @@ sources:
     loc: "4.2 Lattices, p. 64"
     checked: original
     note: "어느 두 원소에도 최소 상계 p ∨ q 와 최대 하계 p ∧ q 가 있는 부분순서집합을 lattice 라 한다. 이 항목의 정의와 같되, 이 항목은 공집합을 뺀다고 밝힌다. 이어서 lattice 에는 최소 원소와 최대 원소가 하나씩 있다고 적는데, (4)의 (ii)는 이것을 유한한 경우에만 말한다(정수의 순서에는 둘 다 없다). 유한 부분순서집합에 최대 원소가 있고 어느 두 원소에도 하한이 있으면 공통 상계들의 하한이 상한이 되어 lattice 이고, 최소 원소와 상한에 대해서도 같다고 적는다. (5)와 같은 진술과 논법이다. (1)–(3), (6), (7)의 진술은 이 자리에 없다. Example 4.2.1 은 부분집합 전체에서 두 연산이 교집합과 합집합이라고 적고, 예시 '합집합과 교집합'은 원소가 3개인 경우이다."
+  - ref: grinberg-broken-circuits-and-matroids
+    loc: "8.2 The lattice of flats, Definition 8.13, p.79"
+    checked: original
+    note: "최소 원소와 최대 원소가 있고 어느 두 원소에도 meet 와 join 이 있는 부분순서집합을 lattice 라 한다. (4)의 (ii)에 의해 유한한 경우에는 이 항목의 정의와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 경계 경우(공집합, 원소 하나)와 출처에 적히지 않은 단계를 보완했다."
 updated: 2026-12-29

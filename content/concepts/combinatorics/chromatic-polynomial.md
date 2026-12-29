@@ -11,25 +11,29 @@ requires: [graph, subgraph, components-of-a-graph, graph-isomorphism, graph-colo
 proof: full
 sources:
   - ref: grinberg-introduction-to-graph-theory
-    loc: "6.5 Theorem 6.5.1 p.308, Lemma 6.5.3 p.309, Lemma 6.5.7 p.310–311, 증명 p.312–313, Definition 6.5.9 p.314"
+    loc: "6.5 Theorem 6.5.1 p.308, Lemma 6.5.3 p.309, Lemma 6.5.7 p.310–311, 증명 p.312–313, Definition 6.5.9 p.314; 6.5 Exercise 6.10 p.317; 6.8 Theorem 6.8.2 p.319"
     checked: original
-    note: "Theorem 6.5.1 이 같은 합으로 정한 다항식이고 (1)의 (i)이다. 부분집합의 변마다 두 끝의 색이 같은 색칠을 세는 것(Lemma 6.5.7)이 여기의 증명과 같다. 이 책은 부호의 합을 직접 바꾸어 더하고, 여기서는 포함배제의 원리를 인용한다. 이 책의 그래프는 다중그래프이다."
+    note: "Theorem 6.5.1 이 같은 합으로 정한 다항식이고 (1)의 (i)이다. 부분집합의 변마다 두 끝의 색이 같은 색칠을 세는 것(Lemma 6.5.7)이 여기의 증명과 같다. 이 책은 부호의 합을 직접 바꾸어 더하고, 여기서는 포함배제의 원리를 인용한다. 이 책의 그래프는 다중그래프이다. Theorem 6.8.2 는 계수의 부호가 번갈아 바뀐다는 것 등을 적고 (3)과 겹친다. Exercise 6.10 은 일차항의 계수가 홀수인 것이 연결된 이분 그래프인 것과 같다는 것이다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.9 The Chromatic Polynomial, p.124–125 (Theorem 5.9.3 과 Exercises 5.9 의 1–4, p.125)"
     checked: original
     note: "색칠의 개수를 세는 함수로 정하고, 변 하나를 지운 그래프와 두 끝을 합친 그래프의 색칠을 견주어 그것이 다항식임을 보인다. (6)의 증명의 생각이 이것이다. 이 항목은 다항식을 먼저 정하고 (6)을 정리로 증명한다. 연습문제 1–4 가 최고차계수, 연결 성분마다의 곱, 상수항과 일차항의 계수, 변의 개수에 관한 것으로 (3), (5), (1)의 (ii)와 겹친다."
   - ref: grinberg-broken-circuits-and-matroids
-    loc: "3 Theorem 3.1, Definition 3.2, Theorem 3.4, p.20"
+    loc: "3 Theorem 3.1, Definition 3.2, Theorem 3.4, p.20; 8.2 Example 8.18, p.82"
     checked: original
-    note: "색칠의 개수를 값으로 갖는 단 하나의 다항식으로 정하고, 여기서 정의로 삼은 합을 정리로 적는다. (1)에 해당한다."
+    note: "색칠의 개수를 값으로 갖는 단 하나의 다항식으로 정하고, 여기서 정의로 삼은 합을 정리로 적는다. (1)에 해당한다. Example 8.18 은 (2)의 식이다."
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "7.7.2 Graphs, p.123"
+    loc: "7.7.2 Graphs, p.123; 6.3.3 Theorem 6.3.5, p.99"
     checked: original
-    note: "채색다항식이 그래프 매트로이드의 터트 다항식에서 나온다는 것을 적는다. (2)는 같은 관계를 특성다항식으로 쓴 것이다."
+    note: "채색다항식이 그래프 매트로이드의 터트 다항식에서 나온다는 것을 적는다. (2)는 같은 관계를 특성다항식으로 쓴 것이다. Theorem 6.3.5 는 채색다항식이 그래프에서 얻는 초평면 배치의 특성다항식과 같다는 것이고, 색칠을 유한체 위의 점으로 세어 증명한다."
   - ref: katz-matroid-theory-for-algebraic-geometers
     loc: "7.1 p.25–26, Proposition 7.1 p.26"
     checked: original
-    note: "Proposition 7.1 이 (2)이다. 삭제와 축약의 점화식으로 증명한다고 적고, 여기서는 두 합을 항마다 견준다. 이 글의 축약한 그래프는 겹친 변을 허락하는 것이고, (6)의 합친 그래프는 겹친 변을 하나로 본 것이다."
+    note: "Proposition 7.1 이 (2)이다. 삭제와 축약의 점화식으로 증명한다고 적고, 여기서는 두 합을 항마다 견준다. p.25 는 색칠을 세어 삭제와 축약의 식을 설명하며 (6)의 증명과 같은 생각이다. 출처는 변과 두 끝을 한 꼭짓점으로 줄인 그래프로 적고, (6)의 합친 그래프는 겹친 변을 하나로 본 것이다."
+  - ref: ardila-geometry-of-geometries
+    loc: "3 Enumerative invariants, p.4 (Graphs)"
+    checked: original
+    note: "연결 그래프에서 매트로이드의 특성다항식에 변수를 한 번 곱한 것이 채색다항식이라고 증명 없이 적는다. (2)에서 연결 성분이 하나인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 출처 메모의 번호와 쪽수, 인용 번호를 보완. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,17 +11,21 @@ requires: [set, subset, set-operations, function, function-composition, injectiv
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "7.5 A few structural results, Minors, p.117"
+    loc: "7.5 A few structural results, Minors, p.117; Obstructions to representability, p.118"
     checked: original
-    note: "(1)과 (2)에 해당하는 말이 증명 없이 있다. 그래프의 축약은 변의 두 끝을 합친 그래프로 적혀 있고, 그 그래프에는 겹친 변이 생길 수 있다. 횡단 매트로이드에 관해서는 'Transversal matroids are closed under contraction, but not deletion.' 이라고 적혀 있는데, (3)에서 증명하듯이 제한과 삭제에는 닫혀 있고 축약에는 닫혀 있지 않으므로 이 문장은 삭제와 축약이 서로 바뀐 것이다. 여기서는 (3)대로 적었다."
+    note: "(1)과 (2)에 해당하는 말이 증명 없이 있다. 그래프의 축약은 변의 두 끝을 합친 그래프로 적혀 있고, 그 그래프에는 겹친 변이 생길 수 있다. 횡단 매트로이드에 관해서는 'Transversal matroids are closed under contraction, but not deletion.' 이라고 적혀 있다. 이 항목의 (3)은 횡단 매트로이드가 제한과 삭제에 닫혀 있고 축약에는 닫혀 있지 않다는 것을 증명한다. p.118 의, 원소가 둘인 체 위에서 표현 가능한 것이 U_{2,4} 와 동형인 마이너가 없는 것과 같다는 말은 확인 질문 '$U_{2,4}$를 마이너로 갖는 매트로이드는 $\\mathbb{Z}_2$ 위에서 표현 가능한가?'의 결론을 포함한다."
   - ref: ardila-geometry-of-geometries
     loc: "2. Matroids, p.3 (선형 매트로이드의 제한과 축약)"
     checked: original
     note: "축약이 부분공간으로 나눈 몫공간에서 얻는 선형 매트로이드라고 적는다. 여기서는 몫공간 대신 핵이 그 부분공간인 선형사상을 쓴다."
   - ref: nelson-matroid-lean
-    loc: "Matroid/Representation/Minor.lean:34 (축약), 37 (삭제), 43 (마이너)"
+    loc: "Matroid/Representation/Minor.lean:34 (축약), 37 (삭제), 43 (마이너); Matroid/Graphic.lean:176 (변의 삭제), 180 (변의 축약)"
     checked: original
-    note: "표현 가능한 매트로이드의 축약, 삭제, 마이너가 표현 가능하다는 형식 증명이다. (1)에 해당한다."
+    note: "표현 가능한 매트로이드의 축약, 삭제, 마이너가 표현 가능하다는 형식 증명이다. (1)에 해당한다. Graphic.lean 의 두 줄은 그래프의 삭제와 축약이 매트로이드의 삭제와 축약에 맞는다는 것이다. 그 라이브러리의 그래프는 겹친 변과 고리를 허락한다. (2)의 (iii)은 겹친 변을 허락하지 않는 그래프에 관한 말이다."
+  - ref: katz-matroid-theory-for-algebraic-geometers
+    loc: "5.1 Deletion and Contraction, p.15–16; 6.1, p.22"
+    checked: original
+    note: "벡터의 삭제는 나머지 벡터로, 축약은 축약하는 벡터가 생성하는 부분공간으로 나눈 몫공간의 상으로 표현된다고 적고, 표현 가능한 매트로이드의 마이너가 표현 가능하다는 것을 거기서 얻는다((1)). 그래프 매트로이드의 삭제는 변의 삭제라고 적는다((2)의 (i)). p.22 에는 U_{2,4} 와 원소가 둘인 체에 관한 마이너의 조건도 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 예의 수를 따졌다. 횡단 매트로이드의 마이너에 관한 출처의 문장이 뒤바뀐 것을 원문에서 확인했다."
 updated: 2026-12-29

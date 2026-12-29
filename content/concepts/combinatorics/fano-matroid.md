@@ -13,11 +13,11 @@ sources:
   - ref: ardila-algebraic-and-geometric-methods
     loc: "7.5 A few structural results, Non-representability, p.117–118 과 Figure 7.3 의 왼쪽 그림"
     checked: original
-    note: "파노 매트로이드를 원소가 둘인 체 위의 3차원 공간의 영이 아닌 벡터 일곱 개로 정하고, 'representable over k if and only if char(k) = 2' 라고 증명 없이 적는다. 같은 0 과 1 의 벡터를 실수에서 읽은 매트로이드가 다른 것이라는 것도 바로 뒤에 있다. 반례 블록은 같은 발상이다."
+    note: "파노 매트로이드를 원소가 둘인 체 위의 3차원 공간의 영이 아닌 벡터 일곱 개로 정하고, 'representable over k if and only if char(k) = 2' 라고 증명 없이 적는다. 같은 0 과 1 의 벡터를 실수에서 읽은 매트로이드가 다른 것이라는 것도 바로 뒤에 있다. 반례 '같은 숫자를 실수로 읽으면 다른 매트로이드가 된다'와 같은 대상이고, 출처는 그 매트로이드가 표수가 2 가 아닌 체 위에서만 표현된다고 적는다. p.118 의 목록에는 그래프 매트로이드가 파노 매트로이드를 마이너로 갖지 않는다는 말도 있다."
   - ref: katz-matroid-theory-for-algebraic-geometers
-    loc: "Section 4, Example 4.5, p.11–12 와 Figure 1"
+    loc: "Section 4, Example 4.5, p.11–12 와 Figure 1; 6.1, p.22"
     checked: original
-    note: "점 일곱과 직선 일곱의 그림으로 정하고, 표수가 2 인 체 위에서만 표현된다는 것을 증명 없이 적는다. (2)의 증명은 표현하는 벡터의 스칼라배를 골라 계수를 맞추는 방법으로 따로 썼다."
+    note: "점 일곱과 직선 일곱의 그림으로 정하고, 표수가 2 인 체 위에서만 표현된다는 것을 증명 없이 적는다. 이 항목은 (2)를 표현하는 벡터의 스칼라배를 골라 계수를 맞추는 방법으로 증명한다. 같은 예에 가운데 직선을 뺀 매트로이드가 표수가 2 가 아닌 체 위에서만 표현된다는 말이 있고, p.22 에도 두 매트로이드가 다시 나온다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 예의 수를 따졌다. 횡단 매트로이드의 마이너에 관한 출처의 문장이 뒤바뀐 것을 원문에서 확인했다."
 updated: 2026-12-29

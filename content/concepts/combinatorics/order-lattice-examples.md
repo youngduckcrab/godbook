@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, power-set, family-of-sets, finite-set, p
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.1 Basic definitions, Example 4.1.1, p. 62–63; 4.2 Lattices, Example 4.2.1, p. 64"
+    loc: "4.1 Basic definitions and examples, Example 4.1.1, p. 62–63; 4.2 Lattices, Example 4.2.1, p. 64"
     checked: original
-    note: "Example 4.2.1 은 앞에서 든 부분순서집합 가운데 브뤼아 순서만 빼고 모두 lattice 라고 적고, 사슬에서는 최솟값과 최댓값, 부분집합 전체에서는 교집합과 합집합, n 의 약수에서는 최대공약수와 최소공배수가 두 연산이라고 든다. (1), (3), (4)와 같은 내용이며 이 자리에 증명은 없다. lattice 가 아닌 예로는 순열의 브뤼아 순서를 든다. (7)은 원소가 넷인 예이다."
+    note: "Example 4.2.1 은 앞에서 든 부분순서집합 가운데 브뤼아 순서만 빼고 모두 lattice 라고 적고, 사슬에서는 최솟값과 최댓값, 부분집합 전체에서는 교집합과 합집합, n 의 약수에서는 최대공약수와 최소공배수가 두 연산이라고 든다. (1), (3), (4)와 같은 내용이며 이 자리에 증명은 없다. lattice 가 아닌 예로는 순열의 브뤼아 순서를 든다. (7)은 원소가 넷인 예이다. 그림 4.1(p.63)의 원소가 3개인 집합의 분할의 순서는 이 항목의 M_3 과 같은 모양이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 경계 경우(공집합, 원소 하나)와 출처에 적히지 않은 단계를 보완했다."
 updated: 2026-12-29

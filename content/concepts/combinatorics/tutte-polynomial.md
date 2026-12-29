@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "식 (25)가 여기의 정의이다. Proposition 7.6.2 가 (1), (2)이고, p.122 의 목록에 (3)의 값들과 (4)의 식이 있다. 이 책은 이 사실들을 증명 없이 적거나 점화식에서 얻을 수 있다고 하고, 여기서는 정의에서 바로 증명한다."
   - ref: katz-matroid-theory-for-algebraic-geometers
-    loc: "7.1 Definition 7.3 과 그 뒤, p.27"
+    loc: "7.1 Definition 7.3, Proposition 7.4 와 그 뒤, p.27"
     checked: original
-    note: "변수를 1 씩 옮기기 전의 다항식을 먼저 정하고 거기서 터트 다항식을 얻는다. 같은 식이다. (4)의 식도 이 쪽에 있고, 여기와 달리 점화식의 성질로 설명한다."
+    note: "변수를 1 씩 옮기기 전의 다항식을 먼저 정하고 거기서 터트 다항식을 얻는다. 같은 식이다. (4)의 식도 이 쪽에 있고, 여기와 달리 점화식의 성질로 설명한다. 쌍대의 식((1))도 같은 쪽에 있다. Proposition 7.4 에 적힌 원소가 하나인 두 매트로이드의 값은 예시 '원소가 하나인 두 매트로이드'와 같다."
   - ref: ardila-geometry-of-geometries
     loc: "3 The Tutte polynomial, 식 (3.1) p.5, 쌍대와 특성다항식 p.6"
     checked: original

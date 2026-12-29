@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "Lemma 3.1 은 (1)의 (ii)이고, 이어서 부분집합의 순서를 원소가 둘인 사슬의 곱으로 보아 (2)의 값을 얻는다. 이 항목은 (2)를 원소 하나를 넣고 빼는 짝으로 바로 증명한다."
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.5.1 Theorem 4.5.1 의 2, p.70–71; 4.5.3 의 곱에 관한 문단, p.74–75"
+    loc: "4.5.1 Theorem 4.5.1 의 2, p.70; 4.5.4 Computing Möbius functions 의 곱에 관한 문단, p.74–75"
     checked: original
     note: "Theorem 4.5.1 의 2 가 (2)와 같은 진술이고, 곱의 뫼비우스 함수가 값의 곱이라는 것과 그것으로 부분집합의 경우를 얻는 것은 74–75쪽에 있다."
   - ref: mathlib4-matroids-and-order

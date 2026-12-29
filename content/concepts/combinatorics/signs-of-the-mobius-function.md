@@ -11,13 +11,17 @@ requires: [order-lattice, geometric-lattice, mobius-function-of-a-poset, matroid
 proof: full
 sources:
   - ref: godsil-introduction-to-the-moebius-function
-    loc: "16 Corollary 16.3, p.26; 14 Lemma 14.3, p.23–24"
+    loc: "16 Corollary 16.3, p.26; 14 Lemma 14.3, p.23–24; 17 Theorem 17.1, p.28–29"
     checked: original
-    note: "Corollary 16.3 이 (1)이다. 원자의 여원을 쓰는 귀납이라는 큰 줄기가 같다. 이 출처는 모듈러 원소에 관한 정리에서 뫼비우스 함수의 식을 얻고, 여기서는 바이스너의 정리에서 얻는다. 증명에서 상한이 최대 원소가 되는 원소가 있음을 보이는 부분은 Lemma 14.3 의 생각과 같으나, 그 증명의 끝부분에 글자가 잘못된 곳이 있어 다시 적었다."
+    note: "Corollary 16.3 이 (1)이다. 원자의 여원을 쓰는 귀납이라는 큰 줄기가 같다. 이 출처는 모듈러 원소에 관한 정리에서 뫼비우스 함수의 식을 얻고, 여기서는 바이스너의 정리에서 얻는다. 증명에서 상한이 최대 원소가 되는 원소가 있음을 보이는 부분은 Lemma 14.3 의 생각과 같다. 출처는 그 증명의 한 단계를 'r(a ∨ p) = r(a ∨ q) and therefore a ≤ a ∨ p' 라고 적고, 이 항목은 그 단계를 다르게 적는다. Theorem 17.1 은 (2)의 계수의 절댓값을 끊긴 회로를 포함하지 않는 독립집합의 개수로 적는다."
   - ref: katz-matroid-theory-for-algebraic-geometers
     loc: "7.3 Lemma 7.11, p.30"
     checked: original
-    note: "고리가 없는 매트로이드의 플랫에 대해, 원소 하나를 포함하지 않고 바로 아래에 있는 플랫의 합으로 뫼비우스 함수를 적는다. (1)의 증명에 나오는 식을 플랫의 말로 쓴 것이다."
+    note: "고리가 없는 매트로이드의 플랫에 대해, 원소 하나를 포함하지 않고 바로 아래에 있는 플랫의 합으로 뫼비우스 함수를 적는다. (1)의 증명에 나오는 식을 플랫의 말로 쓴 것이다. 이 문헌도 바이스너의 정리에서 얻는다고 적는다."
+  - ref: ardila-algebraic-and-geometric-methods
+    loc: "6.3.2 Theorem 6.3.4, p.98–99"
+    checked: original
+    note: "초평면 배치의 특성다항식의 계수의 부호가 번갈아 바뀐다는 것이다. 삭제와 축약에 관한 귀납으로 증명된다고 적는다. (2)와 겹치며, 계수가 0 이 아니라는 것까지는 적지 않고 0 이상으로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 출처 메모의 번호와 쪽수, 인용 번호를 보완. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, power-set, function, injective-surjectiv
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.4 Theorem 4.4.1, Theorem 4.4.2, p.69; 4.5.1 Theorem 4.5.1 의 3, p.70–71; 4.5.2 Example 4.5.3, p.73"
+    loc: "4.4 Theorem 4.4.1, Theorem 4.4.2, p.69; 4.5.1 Theorem 4.5.1 의 3, p.71; 4.5.2 Example 4.5.3, p.73; 4.5.4 의 곱에 관한 문단의 3, p.75"
     checked: original
-    note: "4.4 에서 포함배제와 정수론의 뫼비우스 반전을 나란히 적고, Theorem 4.5.1 의 3 이 약수의 순서의 뫼비우스 함수로 (1)이며, Example 4.5.3 이 두 공식을 부분순서집합의 반전의 특별한 경우로 읽는다. 이 책은 약수의 순서를 사슬의 곱으로 보아 값을 얻는다. 이 항목의 (1)의 증명은 정수론의 뫼비우스 함수의 약수 위의 합을 쓴다."
+    note: "4.4 는 포함배제를 두 꼴로 적고, Theorem 4.5.1 의 3 이 약수의 순서의 뫼비우스 함수로 (1)이며, Example 4.5.3 이 포함배제와 정수론의 뫼비우스 반전을 부분순서집합의 반전의 특별한 경우로 읽는다. 이 책은 약수의 순서를 사슬의 곱으로 보아 값을 얻는다. 이 항목의 (1)의 증명은 정수론의 뫼비우스 함수의 약수 위의 합을 쓴다. Theorem 4.4.2 의 1 은 S 의 성질을 모두 갖는 원소의 수에서 S 의 성질만 정확히 갖는 원소의 수를 되찾는 식으로 읽히며, (3)과 같은 식이다. 예시 '정확히 하나에만 들어가는 원소의 수'도 그런 수를 구한다."
   - ref: godsil-introduction-to-the-moebius-function
-    loc: "3 Products, Lemma 3.1 과 그다음 문단, p.5"
+    loc: "3 Products, Lemma 3.1 과 그다음 문단, p.5; 4 Derangements, p.5–6"
     checked: original
-    note: "부분집합의 순서의 뫼비우스 함수를 적는다. (3)은 그 값을 위쪽 합의 반전에 넣은 것이다."
+    note: "3 은 부분집합의 순서의 뫼비우스 함수를 적는다. (3)은 그 값을 위쪽 합의 반전에 넣은 것이다. 4 는 같은 계산으로 S 의 점만 정확히 고정하는 순열의 수를 S 의 점을 모두 고정하는 순열의 수에서 구하고, 고정점이 없는 순열을 센다. (3)을 순열의 집합에 쓴 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 작은 경우를 프로그램으로 전수 확인하고 설명 글의 거짓 문장과 출처 메모를 고쳤다."
 updated: 2026-12-29

@@ -11,9 +11,9 @@ requires: [set, function, finite-set, number-of-elements-is-unique, partial-orde
 proof: full
 sources:
   - ref: godsil-introduction-to-the-moebius-function
-    loc: "5 The Euler Characteristic, Lemma 5.1 과 증명, Lemma 5.2 (P. Hall) 와 증명, p.7"
+    loc: "5 Posets and Chains, Lemma 5.1 과 증명, Lemma 5.2 (P. Hall), p.7; 6 Simplicial Complexes, p.8"
     checked: original
-    note: "Lemma 5.2 가 이 정리이다. Lemma 5.1 은 제타 행렬에서 단위행렬을 뺀 것의 거듭제곱의 성분이 사슬의 개수라는 것이고, 이 항목은 그것을 입사대수 항목의 (4)로 인용한다. 이 책은 이어서 단체 복합체의 오일러 지표로 읽는데 이 항목은 다루지 않는다."
+    note: "Lemma 5.2 가 이 정리이며, Lemma 5.1 (c)를 다시 적은 것이다. Lemma 5.1 (a)는 제타 행렬에서 단위행렬을 뺀 것의 거듭제곱의 성분이 사슬의 개수라는 것이고, 이 항목은 그것을 입사대수 항목의 (4)로 인용한다. (c)의 증명은 제타 행렬의 역행렬을 그 거듭제곱들의 부호 붙은 합으로 펴는 것으로, 이 항목의 증명과 같은 길이다. 이 글은 6 에서 이 값을 단체 복합체의 오일러 지표로 읽는데 이 항목은 다루지 않는다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "4.5.4 Proposition 4.5.8 과 그 뒤의 문단, p.77; 4.5.3 의 제타 함수와 사슬 세기, p.74"
     checked: original

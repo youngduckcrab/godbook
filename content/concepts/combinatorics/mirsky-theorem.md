@@ -11,11 +11,11 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: keller-trotter-applied-combinatorics
-    loc: "Dilworth's Chain Covering Theorem and its Dual, source/s_posets_dilworth.ptx:25–49, 61–64; 높이의 정의: Basic Notation and Terminology, source/s_posets_intro.ptx:211–219"
+    loc: "Dilworth's Chain Covering Theorem and its Dual, source/s_posets_dilworth.ptx:25–49, 61–64; 높이의 정의: Basic Notation and Terminology, source/s_posets_intro.ptx:211–219; The Subset Lattice, source/s_posets_subset-lattice.ptx:13–20; Partially Ordered Sets 장의 연습문제, source/s_posets_exercises.ptx:132–163"
     checked: original
-    note: "사슬의 점의 개수 가운데 가장 큰 것을 height 라 한다. 이 항목의 높이와 같다. Theorem 'Dual of Dilworth's Theorem' 은 높이가 h 인 부분순서집합이 h 개의 반사슬로 나누어지고 더 적은 반사슬로는 나눌 수 없다고 진술한다. (3)과 같다. 이 책은 이것을 미르스키의 이름으로 부르지 않고 딜워스 정리의 쌍대라 한다. 증명은 점 x 로 끝나는 사슬의 최대 크기 height(x) 를 매기고 값이 같은 점을 모으며, 하한은 비둘기집 원리로 얻는다. (2)와 (3)의 증명이 이것을 따른다. 값이 i 인 점이 모든 i 에서 있다는 것((2)의 (iii))은 그 증명에 적혀 있지 않다. 정리 뒤에는 극소 점의 집합을 되풀이해 떼어 내는 방법을 적는데, 직관 절의 뒤쪽이 그 방법이다."
+    note: "사슬의 점의 개수 가운데 가장 큰 것을 height 라 한다. 이 항목의 높이와 같다. Theorem 'Dual of Dilworth's Theorem' 은 높이가 h 인 부분순서집합이 h 개의 반사슬로 나누어지고 더 적은 반사슬로는 나눌 수 없다고 진술한다. (3)과 같다. 이 책은 이것을 미르스키의 이름으로 부르지 않고 딜워스 정리의 쌍대라 한다. 증명은 점 x 로 끝나는 사슬의 최대 크기 height(x) 를 매기고 값이 같은 점을 모으며, 하한은 비둘기집 원리로 얻는다. (2)와 (3)의 증명이 이것을 따른다. 값이 i 인 점이 모든 i 에서 있다는 것((2)의 (iii))은 그 증명에 적혀 있지 않다. 정리 뒤에는 극소 점의 집합을 되풀이해 떼어 내는 방법을 적는데, 직관 절의 뒤쪽이 그 방법이다. The Subset Lattice 는 {1, …, t} 의 부분집합 전체의 높이가 t + 1 이고 원소의 개수가 같은 것끼리 모은 반사슬 t + 1 개로 나누어진다고 적는다. 예시 '부분집합을 원소의 개수로 나누기'는 t = 3 인 경우이다. 연습문제 하나는 점이 26개인 부분순서집합의 높이와 반사슬 분할을 극소 점을 떼어 내는 방법으로 구하게 한다."
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.1 Basic definitions, p. 63"
+    loc: "4.1 Basic definitions and examples, p. 63"
     checked: original
     note: "사슬 C 의 길이를 |C| − 1 로 두고, 랭크 함수가 있는 부분순서집합에서 가장 큰 랭크를 height 라 한다. 이 항목의 높이는 원소의 개수로 세므로 그것보다 1 이 크고, 랭크 함수가 없어도 정해진다."
 status: reviewed

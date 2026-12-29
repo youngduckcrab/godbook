@@ -14,6 +14,10 @@ sources:
     loc: "4.2 Lattices, Example 4.2.4, p. 65"
     checked: original
     note: "Example 4.2.4 는 분배 lattice 와 그 결합 기약원의 부분순서집합을 나란히 든다. 원소 n 개인 사슬에는 원소 n − 1 개인 사슬이, 부분집합 전체에는 반사슬이, n 의 약수에는 소수마다 하나씩인 사슬들을 서로 비교되지 않게 모은 것이 대응한다. (1)과 (2)의 내용이 이것이다. 이 자리에 증명은 없다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Partially Ordered Sets 장의 연습문제, source/s_posets_exercises.ptx:21–29"
+    checked: original
+    note: "1, 2, 3, 5, 6, 10, 15, 30 에 나눔으로 순서를 준 부분순서집합의 도형을 그리게 한다. 예시 '$30$의 약수와 부분집합'과 같은 순서이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 경계 경우(공집합, 원소 하나)와 출처에 적히지 않은 단계를 보완했다."
 updated: 2026-12-29

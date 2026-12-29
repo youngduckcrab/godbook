@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "4.2 Lattices, Theorem 4.2.3 의 증명 줄거리, p. 65"
+    loc: "4.2 Lattices, Theorem 4.2.3 의 증명 줄거리, Example 4.2.4, p. 65"
     checked: original
-    note: "최소 원소보다 크고 자기보다 작은 q, r 로 p = q ∨ r 로 쓸 수 없는 원소 p 를 join-irreducible 이라 한다. 이 항목의 정의와 같은 조건이다. 이어서 이것이 정확히 원소 하나를 덮는 원소와 같다고 증명 없이 적는다. (1)의 (i)이 그것이다. 이 책은 분배인 경우에 정의하지만 이 항목의 정의와 (1), (2)는 분배를 쓰지 않는다."
+    note: "최소 원소보다 크고 자기보다 작은 q, r 로 p = q ∨ r 로 쓸 수 없는 원소 p 를 join-irreducible 이라 한다. 이 항목의 정의와 같은 조건이다. 이어서 이것이 정확히 원소 하나를 덮는 원소와 같다고 증명 없이 적는다. (1)의 (i)이 그것이다. 이 책은 분배인 경우에 정의하지만 이 항목의 정의와 (1), (2)는 분배를 쓰지 않는다. Example 4.2.4 는 원소 n 개인 사슬의 결합 기약원이 원소 n − 1 개인 사슬을, 부분집합 전체의 결합 기약원이 반사슬을 이룬다고 적는다. 예시 '전순서집합', '부분집합 전체에서는 원소 하나짜리 집합'과 같은 예이다."
   - ref: afp-posets-and-matroids
     loc: "Birkhoff_Finite_Distributive_Lattices.thy:29, 72, 263, 366"
     checked: original
