@@ -11,9 +11,9 @@ requires: [system-of-first-order-equations, lipschitz-in-the-state-variable, max
 proof: full
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "2.4절 Dependence on the initial condition, 식 (2.49)–(2.50)과 Theorem 2.10 (p.46), 그 증명 (pp.46–47), Theorem 2.11 (p.47)"
+    loc: "2.4절 Dependence on the initial condition, 식 (2.49)–(2.50)과 Theorem 2.10 (p.46), 그 증명 (pp.46–47), Theorem 2.11 (p.47)과 그 증명 (p.48), Problem 2.15 (p.48)"
     checked: original
-    note: "출처 Theorem 2.10 은 오른쪽이 C^k 이면 해가 시각, 처음 시각, 초깃값 모두에 대해 국소적으로 C^k 라고 진술하고, 해의 차에서 변분방정식의 해를 뺀 것을 그론월 부등식으로 어림한 뒤 k 에 대한 귀납법을 쓴다. 이 항목은 처음 시각을 고정하고, 최대 해가 정해지는 짝 전체의 집합에서 진술한다. 어림은 같은 길이고, 귀납 단계는 해와 변분방정식을 이어 붙인 방정식으로 적었다. (6)은 이 강의에서 쓸 꼴로 더했다. 매개변수에 대한 의존은 출처 Theorem 2.11 이 따로 다룬다."
+    note: "출처 Theorem 2.10 은 오른쪽이 C^k 이면 해가 시각, 처음 시각, 초깃값 모두에 대해 국소적으로 C^k 라고 진술하고, 해의 차에서 변분방정식의 해를 뺀 것을 그론월 부등식으로 어림한 뒤 k 에 대한 귀납법을 쓴다. 이 항목은 처음 시각을 고정하고, 최대 해가 정해지는 짝 전체의 집합에서 진술한다. 어림은 같은 길이고, 귀납 단계는 해와 변분방정식을 이어 붙인 방정식으로 적었다. (6)은 이 강의에서 쓸 꼴로 더했다. 매개변수에 대한 의존은 출처 Theorem 2.11 이 다루고, 매개변수를 도함수가 0 인 미지함수로 덧붙여 Theorem 2.10 을 쓴다. 확인 질문의 매개변수 $\\mu$ 가 이것이다. 확인 질문의 $n = 1$ 인 경우는 Problem 2.15 와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

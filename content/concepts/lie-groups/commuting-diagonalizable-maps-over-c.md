@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 가환 리 대수의 표현의 말로 적는다. Lemma 2.1.2 가 (2)의 부분공간에 관한 말이고(출처의 증명은 방데르몽드 행렬을 쓰고 이 항목은 (1)의 판정을 쓴다), Proposition 2.1.3 과 2.1.5 가 (3)이다. 출처의 (3)의 증명은 공간의 차원에 관한 귀납이고 이 항목은 H 의 차원에 관한 귀납이다."
   - ref: etingof-lie-groups
-    loc: "19절 Structure of semisimple Lie algebras, 19.2 Toral subalgebras, Proposition 19.6, p.95"
+    loc: "19절 Structure of semisimple Lie algebras, I, 19.2 Toral subalgebras, Proposition 19.6, p.95"
     checked: original
     note: "출처는 (3)을 리 대수의 딸림 표현에 쓰는 꼴로 적는다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 7. Complex Semisimple Lie Algebras, Definition 6.23 뒤의 글, p.115"
+    checked: original
+    note: "출처는 서로 교환하고 저마다 대각화 가능한 ad H 들이 동시에 대각화된다는 것((3))을 선형대수의 표준 사실로 증명 없이 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

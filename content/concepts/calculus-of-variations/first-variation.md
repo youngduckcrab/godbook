@@ -11,13 +11,17 @@ requires: [piecewise-c1-function, variational-functional, weak-and-strong-minimu
 proof: full
 sources:
   - ref: lopez-molgado-vallejo-stationary-action
-    loc: "Proposition 2.4와 증명, 식 (1) (pp.3–4), Theorem 2.6 (1) (p.4)"
+    loc: "§2.1의 Definition 2.1 (p.3), Proposition 2.4와 증명, 식 (1) (pp.3–4), Theorem 2.6 (1) (p.4)"
     checked: original
-    note: "출처는 L 이 C² 이고 함수가 C¹ 인 경우를 다루며, 적분 기호 아래의 미분에 라이프니츠의 정리를 써서 (3)의 s = 0 인 경우와 식을 얻고, 극값이면 변분이 0임을 보인다. 이 항목은 L 이 C¹ 이고 함수가 조각마다 연속미분가능한 경우를 다루고, 콤팩트 집합 위의 고른 연속과 평균값 정리로 (2)를 먼저 보인 뒤 (3)과 (4)를 끌어낸다. (2)의 진술과 증명은 이 항목에서 짠 것이다."
+    note: "출처는 일차 변분을 방향마다의 극한으로 정의한다. L 이 C² 이고 함수가 C¹ 인 경우를 다루며, 적분 기호 아래의 미분에 라이프니츠의 정리를 써서 (3)의 s = 0 인 경우와 식을 얻고, 극값이면 변분이 0임을 보인다. 이 항목은 L 이 C¹ 이고 함수가 조각마다 연속미분가능한 경우를 다루고, 콤팩트 집합 위의 고른 연속과 평균값 정리로 (2)를 먼저 보인 뒤 (3)과 (4)를 끌어낸다. 출처는 극한이 있다는 것을 바로 계산하고, (2)처럼 가까운 함수 전체에 대한 오차를 따로 적지 않는다."
   - ref: mardanov-melikov-malik-sufficient-conditions
     loc: "§1 Introduction and problem statement, 식 (1.3) (p.3)"
     checked: original
     note: "약한 극소의 필요조건으로 일차 변분이 0이라는 것을 적은 자리이다. 출처는 이것을 알려진 사실로 인용하고 증명하지 않는다."
+  - ref: ferguson-history-of-calculus-of-variations
+    loc: "Mathematical Background 절 (pp.2–3)"
+    checked: original
+    note: "견주는 함수를 수 하나로 매긴 가족을 넣어 값을 그 수로 미분하고, 최소이면 그 도함수가 0이라는 것에서 시작하는 유도이다. (3)과 (5)의 발상과 같다. 출처의 가족은 두 번 연속미분가능하고 끝점의 값을 지킨다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

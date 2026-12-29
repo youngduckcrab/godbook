@@ -13,7 +13,7 @@ sources:
   - ref: hollwieser-altarawneh-catenary
     loc: "Appendix A, 식 (A1)–(A6) (p.11)"
     checked: original
-    note: "출처는 오일러–라그랑주 방정식에 y' 을 곱해 (1)의 식과 L_x = 0 인 경우의 상수를 얻고, 회전면의 라그랑지언에 쓴다. 함수가 몇 번 미분가능한지는 적지 않는다. 역을 다루는 (3)과 상수함수를 다루는 (4)는 이 항목에서 더한 것이다. 역사 절의 연도와 이름도 이 자리의 문장에서 가져왔다."
+    note: "출처는 오일러–라그랑주 방정식에 y' 을 곱해 (1)의 식과 L_x = 0 인 경우의 상수를 얻고, 회전면의 라그랑지언에 쓴다. 함수가 몇 번 미분가능한지는 적지 않는다. 출처는 방정식에서 항등식으로 가는 쪽만 다룬다. 반례 '항등식을 만족하지만 극값곡선이 아닌 상수함수'의 라그랑지언은 출처의 회전면의 것과 같다. 역사 절의 연도와 이름도 이 자리의 문장에서 가져왔다."
   - ref: cerf-mariconda-lavrentiev-phenomenon
     loc: "Theorem 7의 둘째 식과 증명 (p.9)"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: chua-variational-principles
     loc: "First integrals 소절 (원고 695–730행)"
     checked: original
-    note: "L_y = 0 인 경우와 L_x = 0 인 경우의 첫 적분을 나란히 끌어내는 자리이다."
+    note: "확인 질문의 L_y = 0 인 경우와 L_x = 0 인 경우의 첫 적분을 나란히 끌어내는 자리이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

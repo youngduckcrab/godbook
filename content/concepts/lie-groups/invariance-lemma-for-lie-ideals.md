@@ -11,9 +11,13 @@ requires: [field, vector-space-over-a-field, span-and-independence-over-a-field,
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "15절 Solvable and nilpotent Lie algebras, theorems of Lie and Engel, 15.4 Lie's theorem, Lemma 15.18 과 그 증명, p.78–79, Remark 15.20, p.80"
+    loc: "15절 Solvable and nilpotent Lie algebras, theorems of Lie and Engel, 15.4 Lie's theorem, Lemma 15.18 과 그 증명, p.78–79, Remark 15.20, p.80; 16절의 16.1, Proposition 16.9 의 증명, p.83; 11절의 11.1, Example 11.7, p.61"
     checked: original
-    note: "출처 Lemma 15.18 이 (2)와 (3)이고, 증명도 같은 계산(한 벡터에 x 를 되풀이해 얻은 공간에서의 대각합)이다. (4)는 (3)을 기약 표현에 쓴 것이다. Remark 15.20 은 표수가 p 이면 성립하지 않는 예를 든다. 반례 '표수 3에서 깨지는 예' 의 두 행렬은 그 예의 p = 3 인 경우와 같은 모양이다."
+    note: "출처 Lemma 15.18 이 (2)와 (3)이고, 증명도 같은 계산(한 벡터에 x 를 되풀이해 얻은 공간에서의 대각합)이다. (4)는 (3)을 기약 표현에 쓴 것이고, Proposition 16.9 의 증명이 아이디얼이 근기인 경우에 같은 논법을 쓴다. Remark 15.20 은 표수가 p 이면 성립하지 않는 예를 든다. 반례 '표수 3에서 깨지는 예' 의 두 행렬은 그 예의 p = 3 인 경우와 같은 모양이다. 예 '중심인 경우' 는 중심의 원소의 일반화된 고유공간이 부분표현이라는 Example 11.7 과 같은 발상이다."
+  - ref: geck-lie-algebras-and-chevalley-groups
+    loc: "Chapter 1, 1.5 Lie's Theorem, Lemma 1.5.1 의 증명, p.29–30; 1.4 Representations of Lie algebras, Exercise 1.4.12, p.25"
+    checked: original
+    note: "출처 Lemma 1.5.1 의 증명의 끝은 아이디얼 H 의 모든 원소가 0 으로 보내는 벡터의 공간이 부분표현임을 보이고, 기약이면 그것이 전체라고 한다. (3)과 (4)에서 λ = 0 인 경우이고 계산도 같다. Exercise 1.4.12 는 표수 2 에서 2차원 가해 리 대수의 2차원 기약 표현을 든다. 반례 '표수 3에서 깨지는 예' 와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

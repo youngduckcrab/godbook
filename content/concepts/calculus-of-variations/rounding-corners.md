@@ -17,7 +17,7 @@ sources:
   - ref: cerf-mariconda-lavrentiev-phenomenon
     loc: "Example 4 (pp.6–7)"
     checked: original
-    note: "출처는 꺾인 점이 하나인 함수를 그 점 가까이에서만 고친 C¹ 함수의 열을 말로 적고 그림으로 보인다. 이 항목의 (1)은 그 방법을 일반의 함수에 대해 식으로 적은 것이다."
+    note: "출처는 꺾인 점이 하나인 함수를 그 점 가까이에서만 고친 C¹ 함수의 열을 말로 적고 그림으로 보인다. 이 항목의 (1)은 그 방법을 일반의 함수에 대해 식으로 적은 것이다. 반례 '최솟값을 주는 함수까지 옮겨지지는 않는 경우'는 이 Example 4 와 같은 문제이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

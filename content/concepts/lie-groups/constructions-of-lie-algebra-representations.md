@@ -10,13 +10,17 @@ summary: 리 대수의 표현에서 몫 표현, 직합, 쌍대 표현, 선형사
 requires: [vector-space-over-a-field, span-and-independence-over-a-field, dimension-over-a-field, linear-maps-over-a-field, rank-nullity-over-a-field, matrices-and-linear-maps-over-a-field, invariant-subspace-over-a-field, bilinear-map-over-a-field, trace-of-linear-map-over-a-field, trace-on-subspace-and-quotient, dual-space, dual-map, submodule, module-homomorphism, quotient-module, direct-sum-of-modules, internal-direct-sum-of-submodules, dual-representation, hom-representation, lie-algebra, representation-of-a-lie-algebra, irreducible-representations-of-sl2, invariant-forms-and-the-killing-form]
 sources:
   - ref: etingof-lie-groups
-    loc: "11절 Representations of Lie groups and Lie algebras, 11.1 Representations, Definition 11.1 과 Example 11.3 뒤의 글, p.59–60, 11.4 Representations of sl2, Exercise 11.19, p.65; 16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.3 The Killing form and the Cartan criteria, Corollary 16.20 의 증명, p.85"
+    loc: "11절 Representations of Lie groups and Lie algebras, 11.1 Representations, Definition 11.1, p.59, Exercise 11.4 뒤의 글, p.59–60, Definition 11.5 뒤의 글, p.60, 11.4 Representations of sl2, Exercise 11.19, p.65; 16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.3 The Killing form and the Cartan criteria, Corollary 16.20 의 증명, p.85"
     checked: original
-    note: "출처 11.1절의 글이 몫 표현, 직합, 쌍대 표현, Hom(V, W) 위의 표현을 식으로 주고 불변 벡터의 공간을 정하며, Hom(V, W) 의 불변 벡터가 얽힘 사상이라고 적는다. 이 항목은 표현이라는 것과 (1)–(4)를 증명한다. 출처가 같은 자리에서 주는 텐서곱은 다루지 않는다. (5)는 Corollary 16.20 의 증명이 불변인 쌍선형 형식을 딸림 표현에서 그 쌍대로의 준동형으로 보는 것을 두 방향의 진술로 적은 것이다. 예시 '표준 모형 𝒱₁ 의 쌍대 표현' 은 sl₂ 의 기약 표현 V_n 이 그 쌍대와 동형임을 묻는 Exercise 11.19 의 n = 1 인 경우이다."
+    note: "출처 11.1절의 글이 몫 표현, 직합, 쌍대 표현, Hom(V, W) 위의 표현을 식으로 주고 불변 벡터의 공간을 정하며, Hom(V, W) 의 불변 벡터가 얽힘 사상이라고 적는다. 이 항목은 표현이라는 것과 (1)–(4)를 증명한다. 출처가 같은 자리에서 주는 텐서곱은 다루지 않는다. (5)는 Corollary 16.20 의 증명이 불변인 쌍선형 형식을 딸림 표현에서 그 쌍대로의 준동형으로 보는 것을 두 방향의 진술로 적은 것이다. 예시 '표준 모형 𝒱₁ 의 쌍대 표현' 은 sl₂ 의 기약 표현 V_n 이 그 쌍대와 동형임을 묻는 Exercise 11.19 의 n = 1 인 경우이다. 반례 '부분표현과 몫 표현이 같아도 표현은 다를 수 있다' 의 둘째 표현은 Definition 11.5 뒤의 글이 드는 ℂ 의 2차원 표현을 리 대수에서 적은 것이다."
   - ref: hall-groups-and-representations
     loc: "Chapter 5 Basic Representation Theory, 5. Direct Sums of Representations and Complete Reducibility, Definition 5.12, p.79; Chapter 5 의 연습문제 14, p.98"
     checked: original
     note: "Definition 5.12 가 리 대수의 표현의 직합이다. 연습문제 14 가 쌍대 표현이 표현이라는 것, 쌍대의 쌍대가 처음 표현과 동형이라는 것, 쌍대가 기약인 것과 처음 표현이 기약인 것이 같다는 것을 묻는다((3))."
+  - ref: geck-lie-algebras-and-chevalley-groups
+    loc: "Chapter 1, 1.4 Representations of Lie algebras, Exercise 1.4.4, p.22, Definition 1.4.6, p.23, Example 1.4.7, p.23–24, Proposition 1.4.9 의 증명, p.25"
+    checked: original
+    note: "출처 Exercise 1.4.4 가 쌍대 표현, Definition 1.4.6 이 몫 표현, Example 1.4.7 이 두 표현의 직합이고 식이 이 항목과 같다. Exercise 1.4.4 는 표현이라는 확인((3)의 (i)의 앞부분)을 묻는다. Proposition 1.4.9 의 증명은 몫 표현의 부분표현의 역상이 부분표현이라는 것((1)의 (ii))을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

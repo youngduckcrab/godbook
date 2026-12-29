@@ -11,13 +11,17 @@ requires: [vector-space-over-a-field, span-and-independence-over-a-field, basis-
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "18절 Extensions of representations, Whitehead's theorem, complete reducibility, 18.3 Proof of Theorem 18.4, Lemma 18.5 와 Lemma 18.6, p.91–93, 18.4 의 Theorem 18.8, p.93; 11절의 Definition 11.6, p.60"
+    loc: "18절 Extensions of representations, Whitehead's theorem, complete reducibility, 18.3 Proof of Theorem 18.4, Lemma 18.5 와 Lemma 18.6, p.91–93, 18.4 의 Theorem 18.8, p.93; 11절의 Definition 11.5 뒤의 글, Definition 11.6, p.60"
     checked: original
-    note: "(2)가 Theorem 18.8 이다. 출처는 표현의 확대와 코호몰로지로 화이트헤드 정리를 먼저 증명하고 거기서 이 정리를 얻는다. 이 항목은 그 말을 쓰지 않고 불변인 여공간을 직접 만든다. 증명의 1단계 가운데 카시미르 사상의 핵이 여공간이라는 논법은 Lemma 18.5 의 것이고, 차원에 대한 귀납과 2단계는 이 항목에서 풀어 쓴 것이다. (3)은 슈어 보조정리에서 끌어냈다."
+    note: "(2)가 Theorem 18.8 이다. 출처는 표현의 확대와 코호몰로지로 화이트헤드 정리를 먼저 증명하고 거기서 이 정리를 얻는다. 이 항목은 그 말을 쓰지 않고 불변인 여공간을 직접 만든다. 증명의 1단계 가운데 카시미르 사상의 핵이 여공간이라는 논법은 Lemma 18.5 의 것이고, 출처는 기약인 경우로 줄이는 일을 Lemma 18.2 의 완전열로, 임의의 확대로 넓히는 일을 Ext¹ 로 하고, 이 항목은 같은 두 일을 차원에 대한 귀납과 2단계의 선형사상 공간으로 한다. (3)은 슈어 보조정리에서 끌어냈다. 반례 '2×2 위삼각행렬의 리 대수' 는 Definition 11.5 뒤의 글이 드는 ℂ 의 2차원 표현과 같은 발상이다."
   - ref: hall-groups-and-representations
-    loc: "Chapter 5 Basic Representation Theory, 5. Direct Sums of Representations and Complete Reducibility, Definition 5.13, p.79, Proposition 5.14 와 그 증명, 그 뒤의 글, p.80"
+    loc: "Chapter 5 Basic Representation Theory, 5. Direct Sums of Representations and Complete Reducibility, Definition 5.13, p.79, Proposition 5.14 와 그 증명, 그 뒤의 글, p.80; 10. Exercises, 연습문제 8, 9, p.97; Chapter 6 The Representations of SU(3), and Beyond, Proposition 6.2, p.102"
     checked: original
-    note: "Definition 5.13 은 완전 가약을 불변 부분공간마다 그 안의 불변 부분공간의 불변인 여공간이 있다는 것으로 정한다((1)의 꼴). Proposition 5.14 가 그런 표현이 기약 표현의 직합과 동형이라는 것이고, 차원에 대한 귀납법은 (2)의 증명과 같은 방법이다."
+    note: "Definition 5.13 은 완전 가약을 불변 부분공간마다 그 안의 불변 부분공간의 불변인 여공간이 있다는 것으로 정한다((1)의 꼴). Proposition 5.14 가 그런 표현이 기약 표현의 직합과 동형이라는 것이고, 차원에 대한 귀납법은 (2)의 증명과 같은 방법이다. Proposition 6.2 는 sl(2; ℂ) 와 sl(3; ℂ) 의 경우를 콤팩트 군의 표현이 완전 가약이라는 것에서 얻는다. 연습문제 8 과 9 는 하이젠베르크 군의 3차원 표현이 완전 가약인지와, 완전 가약이 아닌 ℝ 의 표현을 묻는다. 반례 '2×2 위삼각행렬의 리 대수' 와 같은 발상이다."
+  - ref: geck-lie-algebras-and-chevalley-groups
+    loc: "Chapter 1, 1.4 Representations of Lie algebras, Example 1.4.10, p.25"
+    checked: original
+    note: "출처는 L = [L, L] 이면 1차원 표현에서 L 이 0 으로 작용한다고 적는다. 첫 확인 질문의 앞부분과 1단계의 처음에 쓰는 사실이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

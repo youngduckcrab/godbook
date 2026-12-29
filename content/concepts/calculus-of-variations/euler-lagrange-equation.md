@@ -17,11 +17,15 @@ sources:
   - ref: cerf-mariconda-lavrentiev-phenomenon
     loc: "Theorem 7, 식 (4)와 증명 (p.9)"
     checked: original
-    note: "출처는 절대연속인 최소화 함수에 대해 방정식을 진술하고, L 과 함수가 C² 인 경우에만 증명한다고 밝힌다. 그 증명은 섭동의 에너지를 미분하고 부분적분하는 것이다."
+    note: "출처는 절대연속인 최소화 함수에 대해 방정식을 진술하고, L 과 함수가 C² 인 경우에만 증명한다고 밝힌다. 그 증명은 섭동의 에너지를 미분하고 부분적분하는 것이다. 반례 '적분 꼴을 만족하지만 극값곡선이 아닌 함수'는 출처의 Example 4 (pp.6–7)와 같은 문제이다."
   - ref: mardanov-melikov-malik-sufficient-conditions
     loc: "§1 Introduction and problem statement, 식 (1.4) (p.3)"
     checked: original
-    note: "조각마다 연속미분가능한 약한 극소의 필요조건으로 적분 꼴의 방정식을 적은 자리이다. 출처는 증명 없이 인용한다. (1)의 진술과 같고, 이 항목은 일차 변분과 뒤부아레몽 보조정리로 증명한다."
+    note: "조각마다 연속미분가능한 약한 극소의 필요조건으로 적분 꼴의 방정식을 적은 자리이다. 출처는 증명 없이 인용한다. (1)의 진술과 같고, 이 항목은 일차 변분과 뒤부아레몽 보조정리로 증명한다. 출처는 적분 꼴을 만족하는 조각마다 매끄러운 함수를 꺾인 점이 있어도 extremal 이라 하고(p.4), 이 항목은 꺾인 점이 없을 때만 극값곡선이라 한다."
+  - ref: ferguson-history-of-calculus-of-variations
+    loc: "Mathematical Background 절 (pp.2–4)"
+    checked: original
+    note: "피적분함수가 두 번 미분가능한 경우에 견주는 함수의 가족을 미분하고 부분적분해 방정식을 얻고, 도함수를 펼친 식까지 적은 자리이다. (5)와 (6)의 꼴이 이것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

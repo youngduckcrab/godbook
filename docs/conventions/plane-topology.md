@@ -26,7 +26,7 @@
 | 세로 선분의 상의 길이 | $\ell_\eta(u)$, $E_\zeta$ | `length-area-estimate`. ℓ_η(u) 는 띠의 세로 선분(양 끝을 η 만큼 뺀 것)을 옮긴 곡선의 길이, E_ζ(s) = −ζCay(exp s) 는 띠에서 원판으로 가는 쌍정칙 함수. **그 항목과 그것을 인용하는 곳에서만 쓴다.** 경로의 길이 ℓ(γ), 에너지 E 와 다르다 |
 | 안쪽의 영점의 개수 | $N(f; \mathcal{J})$ | `argument-principle-for-simple-closed-curves` (1). 𝒥 의 안쪽에 있는 영점을 중복도로 센 수. 𝒥 가 원이면 복소해석 2 의 N(f; a, r) 과 같다. 노름 N, 그림의 영역의 개수 N(`euler-formula-for-drawings`)과 다르다 |
 | 안쪽의 넓이 | $\operatorname{vol}(\operatorname{ins}(\mathcal{J}))$ | `green-theorem-inside-a-simple-closed-curve`. 다변수 해석학 2 의 부피이고 이 강의는 **넓이**라고도 한다. 새 기호를 두지 않는다. 부호 있는 넓이 A_L(γ) 과의 관계는 (4), 곡면의 넓이 Area(𝐱; S), 복소해석 3 의 𝖺(A) 와 다른 정의이다 |
-| 그림 | $\mathfrak{s}$, $\mathfrak{t}$, $\mathfrak{s}(v)$, $\mathfrak{s}(e)$, $\|\mathfrak{s}\|$ | `drawing-of-a-graph`. 그래프 G 의 **그림**은 꼭짓점에 서로 다른 점(**자리** 𝔰(v)), 변에 단순 호(**호** 𝔰(e))를 주는 함수. \|𝔰\| 는 그림의 **상(ℂ 의 부분집합)**이고 원소의 개수나 절댓값이 아니다. 𝔰\|_H 는 부분그래프의 그림((2)), "𝔰 를 h 로 옮긴 그림"은 (3). 리 대수 𝔰𝔩, 𝔰𝔬, 𝔰𝔲 의 글자와 관계없다 |
+| 그림 | $\mathfrak{s}$, $\mathfrak{t}$, $\mathfrak{s}(v)$, $\mathfrak{s}(e)$, $\|\mathfrak{s}\|$ | `drawing-of-a-graph`. 그래프 G 의 **그림**은 꼭짓점에 서로 다른 점(**자리** 𝔰(v)), 변에 단순 호(**호** 𝔰(e))를 주는 함수. \|𝔰\| 는 그림의 **상(ℂ 의 부분집합)**이고 원소의 개수나 절댓값이 아니다. 𝔰\|_H 는 부분그래프의 그림((2)), "𝔰 를 h 로 옮긴 그림"은 (3). 리 대수 𝔰𝔩, 𝔰𝔬, 𝔰𝔲 의 글자, 극대 토랄 부분대수 𝔱(리 대수와 근계)와 관계없다 |
 | 연결 성분만의 그림 | $\mathfrak{s}_C$ | `complement-of-a-drawing`. C ∈ 𝒞_G 에서 𝔰\|_{G[C]} |
 | 선분 | $[p, q]$ | `polygonal-drawing`(복소수 p, q). [p, p] = {p}. 실수의 닫힌구간과 같은 꼴이므로 끝이 복소수임을 밝힌다. 선분 경로는 복소해석의 σ_{p,q} |
 | 나가는 방향 | $u_{\mathfrak{s}}(v, w)$, $u_{\mathfrak{s}}(d)$ | `polygonal-drawing` (3). **꺾은선 그림에서만 정의한다.** 변 {v, w} 가 자리 𝔰(v) 에서 나가는 방향인 절댓값 1 의 복소수. (1)의 u_f 와 다르다 |
@@ -55,7 +55,7 @@
 - **그린 정리의 세 항목**: 벡터 미적분 `green-theorem`(단순 영역), **감는 수로 쓴 그린 정리**(`green-theorem-with-winding-numbers`), **단순 닫힌 곡선의 안쪽의 그린 정리**(`green-theorem-inside-a-simple-closed-curve`). 앞의 경계 곡선열이 반시계 방향으로 돈다는 것은 뒤 항목의 (8)이다.
 - **유수 정리와 코시 정리의 꼴**: "감는 수로 쓴"이 붙은 것이 이 강의의 것이고, 별 모양 열린집합과 원 위의 것은 복소해석 2, 단일연결 영역의 것은 복소해석 3 이다. **편각 원리·루셰 정리**도 원 위의 것(복소해석 2)과 단순 닫힌 곡선의 것(`argument-principle-for-simple-closed-curves`)이 있다.
 - **카라테오도리의 세 이름**: "카라테오도리의 연장 정리"(`caratheodory-extension-theorem`), 볼록 껍질의 "카라테오도리의 정리"(`caratheodory-theorem-for-convex-hulls`), 복소 미분의 "카라테오도리 꼴"(`complex-derivative` (2)). 앞의 것은 언제나 "연장 정리"까지 적는다.
-- **횡단 선분**은 볼록집합 쪽의 "공통 횡단선"(`convex-hull-examples`)과 관계없다. **도착 시각**은 마르코프 연쇄의 첫 도달, 그래프 이론 2 의 "처음 돌아오는 시각"과 다르다.
+- **횡단 선분**은 볼록집합 쪽의 "공통 횡단선"(`convex-hull-examples`)과 관계없다. **도착 시각**은 마르코프 연쇄의 첫 도달, 그래프 이론 2 의 "처음 돌아오는 시각"과 다르다. 변분법 입문의 횡단 조건(`transversality-condition`)과도 관계없다.
 - **꼭짓점**: 6·7단원의 꼭짓점은 그래프의 것이고 꺾은선의 q_j 는 "꺾은선 호의 꼭짓점 열"로 적는다. 곡선의 꼭짓점(네 꼭짓점 정리)과 다르다.
 - **조르당**: 조르당 곡선 정리와 조르당 가측(5단원이 둘을 함께 쓴다), 선형대수 4 의 조르당 표준형은 이름만 같다.
 

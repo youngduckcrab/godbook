@@ -13,11 +13,15 @@ sources:
   - ref: etingof-lie-groups
     loc: "19절 Structure of semisimple Lie algebras, 19.4 Root decomposition, Lemma 19.16 과 그 증명, 그 뒤의 문장, p.97, Theorem 19.19 의 (i), (ii)와 그 증명, p.98"
     checked: original
-    note: "Lemma 19.16 의 (i), (ii)가 (1), (3)이다. (1)의 증명은 출처와 같이 리의 정리를 쓴다. Theorem 19.19 의 (ii)가 (5)이다. 출처는 sl₂ 의 표현론에서 나온다고 한 줄로 적고, 이 항목은 고유벡터에 e_α 를 되풀이해 올려 근거를 채운다."
+    note: "Lemma 19.16 의 (i), (ii)가 (1), (3)이고 그 뒤의 문장이 (4)이다. (1)의 증명은 출처와 같이 리의 정리를 쓴다. Theorem 19.19 의 (i)의 뒷부분이 (2)의 (iv), (ii)가 (5)이다. 출처는 sl₂ 의 표현론에서 나온다고 한 줄로 적고, 이 항목은 고유벡터에 e_α 를 되풀이해 올려 근거를 채운다."
   - ref: geck-lie-algebras-and-chevalley-groups
     loc: "Chapter 2, 2.2 Lie algebras of Cartan–Killing type, Lemma 2.2.6 과 그 증명, p.55, Example 2.2.12, p.58–59, Remark 2.2.14, p.59, Remark 2.2.16, p.61"
     checked: original
-    note: "Lemma 2.2.6 이 (1)의 핵심이다. sl₂-삼중(sl_2-triple)이라는 이름은 Remark 2.2.14 의 것이다. 출처는 카르탕–킬링 유형이라는 공리를 두고 단순근에 대해서만 말하고, 이 항목은 반단순 리 대수의 모든 근에 대해 말한다. Example 2.2.12 는 대각합이 0인 n차 행렬에서 이웃한 첨자의 e_i, f_i, h_i 를 적으며, n = 3 인 경우가 이 항목의 첫 예와 겹친다. 이 항목은 이웃하지 않은 첨자 1, 3 의 근을 계산한다."
+    note: "Lemma 2.2.6 은 [g_α, g_{−α}] 의 원소 h 에서 α(h) = 0 이면 ad(h) = 0 이라는 것이고 (1)에 해당한다. sl₂-삼중(sl_2-triple)이라는 이름은 Remark 2.2.14 의 것이다. 출처는 카르탕–킬링 유형이라는 공리를 두고 단순근에 대해서만 말하고, 이 항목은 반단순 리 대수의 모든 근에 대해 말한다. Example 2.2.12 는 대각합이 0인 n차 행렬에서 이웃한 첨자의 e_i, f_i, h_i 를 적으며, n = 3 인 경우가 이 항목의 첫 예와 겹친다. 이 항목은 이웃하지 않은 첨자 1, 3 의 근을 계산한다. Remark 2.2.14 는 e_i 가 0 이 아닌 스칼라배를 빼고 정해지고 e_i 를 고르면 f_i 가 정해진다고 적으며, 예 '삼중은 하나로 정해지지 않는다' 와 같은 내용이다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 1. Preliminaries, p.102–103; 2. Weights and Roots, Proposition 6.5, p.104; 7. Complex Semisimple Lie Algebras, Theorem 6.32, p.117"
+    checked: original
+    note: "Theorem 6.32 는 단순근마다 sl(2; C) 와 동형인 부분대수가 있다는 것이고 증명 없이 적혀 있다. 6장 1절은 sl(3; C) 의 기저를 적고 [X_3, Y_3] = H_1 + H_2 를 계산하며, 이것은 예 '$\\mathfrak{sl}_3(\\mathbb{C})$의 세 벌' 의 근 ε_1 − ε_3 의 계산과 같다. Proposition 6.5 는 sl(3; C) 의 표현에서 H_1, H_2 의 고윳값이 정수라는 것이고, 딸림표현에 쓰면 (5)의 한 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,17 @@ requires: [vector-space-over-a-field, span-and-independence-over-a-field, basis-
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "11절 Representations of Lie groups and Lie algebras, 11.2 Schur's lemma, Lemma 11.9 와 그 증명, p.61, Corollary 11.12, p.62; 16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.3 의 Corollary 16.20, p.85"
+    loc: "11절 Representations of Lie groups and Lie algebras, 11.2 Schur's lemma, Lemma 11.9 와 그 증명, p.61, Corollary 11.10, p.61, Corollary 11.12, p.62; 16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.3 의 Corollary 16.20, p.85"
     checked: original
-    note: "(1)의 (iii), (2), (3)이 Lemma 11.9 이고 증명도 같다. (4)는 두 완전 가약 표현 사이의 얽힘 사상의 공간을 행렬의 공간으로 적는 Corollary 11.12 에서 한쪽이 기약인 경우이다. (5)는 Corollary 16.20 이고, 불변 형식을 딸림 표현에서 그 쌍대로의 준동형으로 보는 증명도 같다. 출처는 불변인 쌍선형 형식에 대해 적고, 이 항목은 대칭인 것만 다룬다."
+    note: "(1)의 (iii), (2), (3)이 Lemma 11.9 이고 증명도 같다. (4)는 두 완전 가약 표현 사이의 얽힘 사상의 공간을 행렬의 공간으로 적는 Corollary 11.12 에서 한쪽이 기약인 경우이다. (5)는 Corollary 16.20 이고, 불변 형식을 딸림 표현에서 그 쌍대로의 준동형으로 보는 증명도 같다. 출처는 불변인 쌍선형 형식에 대해 적고, 이 항목은 대칭인 것만 다룬다. 예시 '중심의 원소가 작용하는 방법' 은 Corollary 11.10 과 같은 내용이다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.4 Representations of Lie algebras, Example 1.4.11, p.25; Lemma 1.4.15 (Schur's Lemma), p.26"
+    loc: "Chapter 1, 1.4 Representations of Lie algebras, Example 1.4.11, p.25; Lemma 1.4.15 (Schur's Lemma), p.26, Proposition 1.4.16 과 그 증명, p.26–27"
     checked: original
-    note: "Example 1.4.11 이 얽힘 사상의 핵과 상이 부분표현이라는 것이고, Lemma 1.4.15 가 기약 표현에 대한 슈어 보조정리이다."
+    note: "Example 1.4.11 이 얽힘 사상의 핵과 상이 부분표현이라는 것이고, Lemma 1.4.15 가 기약 표현에 대한 슈어 보조정리이다. Proposition 1.4.16 의 증명의 앞부분이 가환인 리 대수의 기약 표현이 1차원이라는 것을 이 보조정리로 보인다. 예시 '중심의 원소가 작용하는 방법' 의 뒷부분과 같다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 5 Basic Representation Theory, 7. Schur's Lemma, Theorem 5.28, Corollary 5.29, Corollary 5.30, p.87"
+    checked: original
+    note: "출처 Theorem 5.28 의 1번이 (1)의 (iii), 2번이 (2), 3번이 (3)의 첫 문장이다. 군과 리 대수를 함께 진술하고 증명은 군에서만 적는다. Corollary 5.29 와 5.30 은 예시 '중심의 원소가 작용하는 방법' 과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

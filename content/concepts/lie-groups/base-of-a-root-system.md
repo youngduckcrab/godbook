@@ -11,13 +11,21 @@ requires: [root-system, two-roots-in-a-root-system, inner-product-space, orthono
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "21.4절 Positive and simple roots, 첫 문단, Definition 21.13, Lemma 21.14–21.15, Theorem 21.16, Lemma 21.17 의 진술 p.107, Lemma 21.17 의 증명과 Corollary 21.19 p.108; 21.5절 Dual root system p.109; 23.1절 Cartan matrices and Dynkin diagrams, Definition 23.1 앞의 문단 p.114"
+    loc: "21.4절 Positive and simple roots, 첫 문단, Example 21.12, Definition 21.13, Lemma 21.14–21.15, Theorem 21.16, Lemma 21.17 의 진술 p.107, Lemma 21.17 의 증명과 Example 21.18, Corollary 21.19 p.108; 21.5절 Dual root system p.109; 23.1절 Cartan matrices and Dynkin diagrams, Definition 23.1 앞의 문단 p.114"
     checked: original
-    note: "출처는 벡터 t 로 양근을 정하고, 다른 두 양근의 합이 아닌 양근을 단순근이라 한다. 이 항목은 t 를 쓰지 않는 두 조건으로 밑을 정의하고 (2)와 (3)에서 두 정의가 같음을 보인다. Lemma 21.17 은 (6)이고, Lemma 21.14, 21.15, Theorem 21.16, Corollary 21.19 는 (2)와 (4)에 들어 있다. 증명의 길은 같다. 출처는 어느 근과도 직교하지 않는 t 가 있다는 것을 따로 증명하지 않는다. (8)은 21.5절에 증명 없이 적혀 있다."
+    note: "출처는 쌍대공간의 원소 t 로 양근을 정하고, 다른 두 양근의 합이 아닌 양근을 단순근이라 한다. 이 항목은 t 를 내적으로 E 의 벡터로 바꾸어 쓰고, t 가 나오지 않는 두 조건으로 밑을 정의하고 (2)와 (3)에서 두 정의가 같음을 보인다. Lemma 21.17 은 (6), Lemma 21.15 는 (4)의 (iii), Theorem 21.16 은 (4)의 (i)이고, Lemma 21.14 와 Corollary 21.19 는 (2)에 들어 있다. 증명의 길은 같다. 출처는 어느 근과도 직교하지 않는 t 가 있다는 것을 따로 증명하지 않는다. (8)은 21.5절에 증명 없이 적혀 있다. 23.1절의 문단은 직교하는 두 근계의 합집합의 단순근을 적는다. 예 '정육각형 모양의 근계의 밑' 은 Example 21.12 와 Example 21.18 의 1 에서 n = 3 인 경우이고, 예 '길이가 다른 단순근' 은 Example 21.18 의 3 에서 n = 2 인 경우이다."
   - ref: geck-construction-of-semisimple-lie-algebras
     loc: "2절 Root systems and root strings, 첫 문단과 둘째 문단 p.2"
     checked: original
     note: "단순근의 집합이 기저이고 모든 근의 계수가 0 이상인 정수이거나 0 이하인 정수라는 것을, 다른 책을 가리키며 증명 없이 적는다. 이 항목의 정의의 두 조건과 같다."
+  - ref: geck-lie-algebras-and-chevalley-groups
+    loc: "2.1절 Weights and weight spaces, Example 2.1.10 의 끝부분 p.51; 2.2절 Lie algebras of Cartan–Killing type, Definition 2.2.1 p.53"
+    checked: original
+    note: "출처는 리 대수의 근에 대하여 밑의 두 조건을 정의에 넣는다. 일차독립이라는 것과 (CK2)의 계수의 부호에 관한 것이다. 이 항목은 근계에서 그런 집합이 있다는 것을 (2)에서 증명한다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 7. Complex Semisimple Lie Algebras, Definition 6.29 와 그 뒤의 문단 p.116, Theorem 6.31 의 3 p.117"
+    checked: original
+    note: "Definition 6.29 의 simple system 은 이 항목의 밑과 같은 두 조건으로 정한다. sl(3; C) 의 단순근 둘과 양근 셋을 적으며, 예 '정육각형 모양의 근계의 밑' 과 같은 대상이다. 밑이 있다는 것은 Theorem 6.31 의 3 에 증명 없이 적혀 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

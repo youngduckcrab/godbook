@@ -13,11 +13,15 @@ sources:
   - ref: cerf-mariconda-lavrentiev-phenomenon
     loc: "Example 4 (pp.6–7), Example 6 (p.8)"
     checked: original
-    note: "(2)와 (3)의 문제는 출처의 Example 4 와 Example 6 이다. Example 4 에서 출처는 천막 함수를 꼭대기 가까이에서만 고친 C¹ 함수의 열을 말로 적어 하한이 0 임을 보인다. 출처는 그 함수의 도함수가 [0, 1] 전체에서 0 이상 1 이하라고 적는데, 천막 함수와 같은 오른쪽 구간에서는 도함수가 −1 이므로 그 절댓값에 관한 말로 읽어야 한다. 이 항목은 꺾인 점 다듬기의 정리로 하한을 얻는다. 하한에 닿지 않는 까닭으로 출처는 도함수가 1 뿐이거나 −1 뿐이라는 것을 쓰고, 이 항목은 롤의 정리를 쓴다. Example 6 에서 출처의 허용함수는 절대연속함수이고 이 항목의 허용함수는 조각마다 연속미분가능한 함수이다. 톱니 함수와 어림은 같다."
+    note: "(2)와 (3)의 문제는 출처의 Example 4 와 Example 6 이다. Example 4 에서 출처는 천막 함수를 꼭대기 가까이에서만 고친 C¹ 함수의 열을 말로 적어 하한이 0 임을 보인다. 출처는 그 함수의 도함수가 [0, 1] 전체에서 0 이상 1 이하라고 적는데, 천막 함수와 같은 오른쪽 구간에서 도함수는 −1 이고 절댓값이 1 이하이다. 이 항목은 꺾인 점 다듬기의 정리로 하한을 얻는다. 하한에 닿지 않는 까닭으로 출처는 도함수가 1 뿐이거나 −1 뿐이라는 것을 쓰고, 이 항목은 롤의 정리를 쓴다. Example 6 에서 출처의 허용함수는 절대연속함수이고 이 항목의 허용함수는 조각마다 연속미분가능한 함수이다. 톱니 함수와 어림은 같고, 예시 '(3)의 톱니의 정확한 값'은 그 톱니의 값을 계산한 것이다."
   - ref: ferguson-history-of-calculus-of-variations
     loc: "바이어슈트라스와 디리클레 원리에 관한 대목 (pp.19–20)"
     checked: original
-    note: "역사와 맥락 절의 근거이다. 예나 정리의 근거로는 쓰지 않았다."
+    note: "역사와 맥락 절의 근거이다."
+  - ref: mardanov-melikov-malik-sufficient-conditions
+    loc: "§5 Discussion and Examples, Example 5.1 (p.14)"
+    checked: original
+    note: "(1)과 구간, 끝값이 같고 피적분함수가 (1)의 것에 12x² 을 더한 t²ẋ² + 12x² 인 문제이다. 출처는 x = t³ 이 absolute minimum 이라고 적는다. 더한 항이 없는 (1)에는 최소가 없다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

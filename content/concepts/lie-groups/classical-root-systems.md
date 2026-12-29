@@ -11,13 +11,13 @@ requires: [classification-of-connected-dynkin-diagrams, cartan-matrix-of-a-root-
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "20.3절 Abstract root systems, Example 20.12–20.14 p.103–104; 21.1절 Example 21.4 p.105; 21.2절 The Weyl group, Example 21.8 p.106; 21.4절 Example 21.18 p.108; 21.5절 Dual root system p.109; 23.1절 Example 23.5 p.115; 23.8절 Remark 23.18 p.121"
+    loc: "20.3절 Abstract root systems, Example 20.12–20.14 p.103–104; 21.1절 Example 21.4 p.105; 21.2절 The Weyl group, Example 21.8 p.106; 21.4절 Example 21.18 p.108; 21.5절 Dual root system p.109; 23.1절 Example 23.5 p.115; 23.8절 Remark 23.18 p.121; 32.2절 The maximal root p.164"
     checked: original
-    note: "근계의 벡터와 단순근은 출처와 같다. 출처는 이 벡터들을 고전 리 대수의 근으로 얻고, 근계라는 것도 리 대수의 정리에서 나온다. 이 항목은 리 대수를 쓰지 않고 벡터만으로 확인한다. Remark 23.18 은 작은 계수의 겹침이다."
+    note: "근계의 벡터와 단순근은 출처와 같다. 출처는 이 벡터들을 고전 리 대수의 근으로 얻고, 근계라는 것도 리 대수의 정리에서 나온다. 이 항목은 리 대수를 쓰지 않고 벡터만으로 확인한다. Remark 23.18 은 작은 계수의 겹침이다. 예 '계수가 3 인 D 와 A' 는 그 가운데 D₃ 과 A₃ 의 것이다. 32.2절에는 sl_n 의 가장 높은 근이 있다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "2.2절 Example 2.2.12 p.58–59; 2.5절 Classical Lie algebras revisited, Proposition 2.5.4 p.84, Remark 2.5.5 p.84–85, Definition 2.5.11 과 Exercise 2.5.12 p.88–89, Proposition 2.5.13 과 Remark 2.5.14 p.89"
+    loc: "2.2절 Example 2.2.12 p.58–59; 2.5절 Classical Lie algebras revisited, Proposition 2.5.4 p.84, Remark 2.5.5 p.84–85, Definition 2.5.11 과 Exercise 2.5.12 p.88–89, Proposition 2.5.13 과 Remark 2.5.14 p.89, Remark 2.5.15 p.89–90; 3.2절 Finite root systems, Table 7 p.134, Table 8 p.135"
     checked: original
-    note: "출처는 고전 리 대수의 근으로 이 벡터들을 얻는다. B, C, D 의 단순근의 번호는 이 항목과 거꾸로이다. (4)의 부호 치환은 Definition 2.5.11 의 것이다. 부호 치환의 개수는 출처의 연습문제이고, 이 항목은 직접 센다."
+    note: "출처는 고전 리 대수의 근으로 이 벡터들을 얻는다. B, C, D 의 단순근의 번호는 이 항목과 거꾸로이다. (4)의 부호 치환은 Definition 2.5.11 의 것이다. (4)의 (i)은 Remark 2.5.15, (ii)는 Proposition 2.5.13, (iii)은 Remark 2.5.14 이다. (5)의 계수는 Table 7 의 것과 같다. 반례 '바일 군보다 많은 대칭' 에서 밑의 두 원소를 맞바꾸는 것은 Table 8 의 D_n 의 대칭과 같다. 부호 치환의 개수는 출처의 연습문제이고, 이 항목은 직접 센다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

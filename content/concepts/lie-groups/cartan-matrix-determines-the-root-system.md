@@ -13,11 +13,11 @@ sources:
   - ref: etingof-lie-groups
     loc: "23.1절 Cartan matrices and Dynkin diagrams, Proposition 23.6 과 증명 p.115"
     checked: original
-    note: "출처는 연결된 경우로 줄이고, 카르탕 행렬이 단순근의 내적을 상수배를 빼고 정한다는 데서 결론을 얻는다. 그 계산은 (4)의 증명에 있다. (1)의 증명은 내적 대신 단순 반사를 옮긴다."
+    note: "출처는 연결된 경우로 줄이고, 카르탕 행렬이 단순근의 내적을 상수배를 빼고 정한다는 데서 결론을 얻는다. (4)의 증명의 계산이 이것에 해당한다. (1)의 증명은 내적 대신 단순 반사를 옮긴다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "2.3절 The Weyl group, Remark 2.3.7 p.67"
+    loc: "2.3절 The Weyl group, Remark 2.3.7 p.67, Example 2.3.8 p.67–68, Example 2.3.9 p.68, Table 1 p.69"
     checked: original
-    note: "출처는 리 대수의 근에 대하여 단순 반사의 행렬이 카르탕 행렬만으로 정해지고, 따라서 근의 계수 전체의 집합도 그렇다는 것을 보인다. (2)는 그 논법을 근계에 대해 적은 것이다."
+    note: "출처는 리 대수의 근에 대하여 단순 반사의 행렬이 카르탕 행렬만으로 정해지고, 따라서 근의 계수 전체의 집합도 그렇다는 것을 보인다. (2)는 그 논법을 근계에 대해 적은 것이다. 예 '행렬만으로 근을 모두 찾기' 는 Example 2.3.9 와 같은 카르탕 행렬이고 양근의 계수 네 쌍도 같다. Table 1 은 같은 계산을 하는 프로그램이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

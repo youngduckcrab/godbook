@@ -11,9 +11,9 @@ requires: [root-system, two-roots-in-a-root-system, base-of-a-root-system, simpl
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "23.1절 Cartan matrices and Dynkin diagrams, Definition 23.1 과 그 앞의 문단, Lemma 23.2, Proposition 23.3 과 증명 p.114; 23.9절의 길이의 비에 관한 문단 p.121; 32.2절 The maximal root p.164"
+    loc: "23.1절 Cartan matrices and Dynkin diagrams, Definition 23.1 과 그 앞의 문단, Lemma 23.2, Proposition 23.3 과 증명 p.114; 23.9절의 길이의 비에 관한 문단 p.121–122; 32.2절 The maximal root p.164"
     checked: original
-    note: "Lemma 23.2 와 Proposition 23.3 은 (1)과 (2)에 해당한다. 출처는 밑을 직교하는 조각으로 가장 잘게 나누어 분해를 얻고, 이 항목은 근 전체에서 수직이 아닌 두 근을 잇는 사슬로 나눈다. 32.2절은 가장 높은 근을 단순 리 대수의 딸림 표현의 최고 무게로 정한다. 이 항목은 표현을 쓰지 않고 (5)를 근계만으로 증명한다."
+    note: "Lemma 23.2 와 Proposition 23.3 은 (1)과 (2)에 해당한다. 출처는 밑을 직교하는 조각으로 가장 잘게 나누어 분해를 얻고, 이 항목은 근 전체에서 수직이 아닌 두 근을 잇는 사슬로 나눈다. 32.2절은 가장 높은 근을 단순 리 대수의 딸림 표현의 최고 무게로 정한다. 이 항목은 표현을 쓰지 않고 (5)를 근계만으로 증명한다. 예 '좌표의 차로 된 근계의 가장 높은 근' 은 32.2절이 sl_n 에서 적는 (1, 0, …, 0, −1) 과 같다."
   - ref: geck-construction-of-semisimple-lie-algebras
     loc: "2절 Root systems and root strings, Remark 2.1 (b) p.2; 4절 Remark 4.9 p.9"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: geck-lie-algebras-and-chevalley-groups
     loc: "3.2절 Finite root systems, Remark 3.2.8 p.131, Remark 3.2.16, Table 7, Exercise 3.2.17 p.134"
     checked: original
-    note: "출처는 근의 길이가 많아야 두 가지라는 것과 가장 높은 근이 하나뿐이라는 것을 분류의 결과를 하나씩 살펴 얻고, 일반적인 논법은 다른 책을 가리킨다. 이 항목은 분류를 쓰지 않는다. Exercise 3.2.17 은 가장 높은 근이 긴 근이라는 것이고 (5)의 (iv)에 해당한다. 길이가 한 가지이면 모든 근을 긴 근이라 부르는 약속은 Remark 3.2.8 의 것과 같다."
+    note: "출처는 근의 길이가 많아야 두 가지라는 것과 가장 높은 근이 하나뿐이라는 것을 분류의 결과를 하나씩 살펴 얻는다. 가장 높은 근의 일반적인 논법은 다른 책을 가리킨다. 이 항목은 분류를 쓰지 않는다. Exercise 3.2.17 은 가장 높은 근이 긴 근이라는 것이고 (5)의 (iv)에 해당한다. 길이가 한 가지이면 모든 근을 긴 근이라 부르는 약속은 Remark 3.2.8 의 것과 같다. 예 '좌표의 차로 된 근계의 가장 높은 근' 은 Table 7 의 A_n 의 줄과, 예 '두 길이가 있는 근계' 의 가장 높은 근은 B_n 의 줄에서 n = 2 인 경우와 같다. 출처의 B_2 는 짧은 단순근의 번호가 1 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

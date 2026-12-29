@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처 Theorem 15.24 가 (4)의 첫 문장이고, 증명도 같은 길(차원에 관한 귀납법)이다. 출처의 증명 안에서 짧게 말하는 (2)를 이 항목은 따로 진술하고 증명한다. 진부분 리 대수 가운데 극대인 것을 잡는 단계는 차원이 가장 큰 것을 잡는 것으로 적었다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.2 Matrix Lie algebras and derivations, Exercise 1.2.5, p.10, Exercise 1.2.16 의 (a), p.14"
+    loc: "Chapter 1, 1.2 Matrix Lie algebras and derivations, Exercise 1.2.5, p.10, Exercise 1.2.16 의 (a), p.14, (b), p.15"
     checked: original
-    note: "출처 Exercise 1.2.5 가 멱영사상을 (1)과 같은 뜻으로 정하고, Exercise 1.2.16 의 (a)가 (2)의 내용을 ℂ 위에서 묻는다. 풀이는 없어 이 항목은 증명을 적었다."
+    note: "출처 Exercise 1.2.5 가 멱영사상을 이 항목과 같은 뜻으로 정하고, Exercise 1.2.16 의 (a)가 (2)의 내용을 ℂ 위에서 묻는다. 풀이는 없어 이 항목은 증명을 적었다. 반례 '저마다 핵이 있어도 공통 핵은 없을 수 있다' 의 두 멱영행렬은 Exercise 1.2.16 의 (b)에 나온다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 10. Exercises, 연습문제 13, p.51"
+    checked: original
+    note: "출처의 연습문제 13 은 ad X 를 n 번 쓴 값을 X 의 거듭제곱을 양쪽에 곱한 항들의 이항 전개로 적는다. (2)의 증명은 이 전개에서 계수를 따지지 않은 꼴을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

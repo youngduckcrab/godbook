@@ -14,6 +14,14 @@ sources:
     loc: "19절 Structure of semisimple Lie algebras, 19.2 Toral subalgebras, Proposition 19.6 의 (iv), Corollary 19.7, p.95; 19.3 Cartan subalgebras, Definition 19.8 과 그 뒤의 문장, Theorem 19.10 과 그 증명, p.95–96"
     checked: original
     note: "출처 Theorem 19.10 이 (1)이다. 출처는 중심화 g_0 가 가약(reductive)이면서 멱영이므로 가환이라고 짧게 말한다. 이 항목은 가약 리 대수라는 개념을 쓰지 않고, 킬링 형식을 𝔱 로 제한한 것이 비퇴화라는 것((2))을 먼저 보인 뒤 멱영 리 대수의 중심의 원소를 조르당 분해하여 가환을 얻는다. ad-멱영인 원소가 g_0 전체와 직교한다는 마지막 단계는 출처와 같다. Definition 19.8 은 g_0 = h 인 토랄 부분대수를 카르탕 부분대수라 정의하고, 그 뒤의 문장과 Theorem 19.10 을 합친 것이 (3)이다."
+  - ref: geck-lie-algebras-and-chevalley-groups
+    loc: "Chapter 2, 2.1 Weights and weight spaces, Remark 2.1.11, p.51–52"
+    checked: original
+    note: "대각성분이 서로 다른 대각행렬이 하나 있으면 대각행렬로 된 부분대수가 자기 자신을 중심화한다는 판정이다. sl_n 에서 드는 행렬은 n = 3 일 때 diag(1, 2, −3) 이고, 예 '$\\mathfrak{sl}_3(\\mathbb{C})$의 대각행렬' 과 확인 질문 '$h \\in \\mathfrak{t}$ 하나만으로 $C_L(h) = \\mathfrak{t}$가 되는가?' 에 나오는 행렬과 같다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 7. Complex Semisimple Lie Algebras, Definition 6.23, Theorem 6.25, p.115"
+    checked: original
+    note: "출처는 카르탕 부분대수를 극대 가환이고 모든 원소의 ad 가 대각화 가능한 부분공간으로 정의한다. 자기 자신을 중심화하는 토랄 부분대수라는 말과 같다. 존재와, 두 카르탕 부분대수가 자기동형사상으로 옮겨진다는 것은 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
@@ -96,7 +104,7 @@ $$
 ## 예시와 반례
 
 :::example[$\mathfrak{sl}_3(\mathbb{C})$의 대각행렬]
-$\mathfrak{sl}_3(\mathbb{C})$는 반단순입니다([[irreducible-linear-lie-algebra|기약으로 작용하는 행렬 리 대수]]의 (5)). $\mathfrak{t}$가 그 대각행렬 전체라 합시다. $h = \operatorname{diag}(h_1, h_2, h_3)$이면 $[h, A]$의 $(i, j)$ 성분은 $(h_i - h_j)a_{i,j}$입니다. $h = \operatorname{diag}(1, 2, -3)$으로 두면 $A$가 $\mathfrak{t}$와 교환할 때 $i \ne j$인 $a_{i,j}$가 모두 $0$이므로 $C_L(\mathfrak{t}) = \mathfrak{t}$입니다. $\operatorname{Kil}(A, B) = 6 \operatorname{tr}(AB)$이므로(불변 형식과 킬링 형식의 (8)) $\mathfrak{t}$의 기저 $\operatorname{diag}(1, -1, 0)$, $\operatorname{diag}(0, 1, -1)$에 관한 제한의 행렬은
+$\mathfrak{sl}_3(\mathbb{C})$는 반단순입니다([[irreducible-linear-lie-algebra|기약으로 작용하는 리 대수의 근기]]의 (5)). $\mathfrak{t}$가 그 대각행렬 전체라 합시다. $h = \operatorname{diag}(h_1, h_2, h_3)$이면 $[h, A]$의 $(i, j)$ 성분은 $(h_i - h_j)a_{i,j}$입니다. $h = \operatorname{diag}(1, 2, -3)$으로 두면 $A$가 $\mathfrak{t}$와 교환할 때 $i \ne j$인 $a_{i,j}$가 모두 $0$이므로 $C_L(\mathfrak{t}) = \mathfrak{t}$입니다. $\operatorname{Kil}(A, B) = 6 \operatorname{tr}(AB)$이므로(불변 형식과 킬링 형식의 (8)) $\mathfrak{t}$의 기저 $\operatorname{diag}(1, -1, 0)$, $\operatorname{diag}(0, 1, -1)$에 관한 제한의 행렬은
 $$
 \begin{pmatrix} 12 & -6 \\ -6 & 12 \end{pmatrix}
 $$

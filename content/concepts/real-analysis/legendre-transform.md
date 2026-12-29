@@ -10,9 +10,9 @@ summary: 이계도함수가 양수인 함수 f 를 기울기 z 의 함수로 다
 requires: [interval, higher-derivative, rules-for-higher-derivatives-of-real-functions, continuously-differentiable, derivative-rules, chain-rule, derivative-and-monotonicity, inverse-of-strictly-monotone-function, derivative-of-inverse-function, convexity-by-derivatives, interior-extremum, extreme-value-theorem, image-and-preimage, mean-value-theorem, intermediate-value-theorem]
 sources:
   - ref: zia-redish-mckay-legendre-transform
-    loc: "THE MATHEMATICS OF THE LEGENDRE TRANSFORM 절, 식 (1)–(2) (p.2)과 식 (3)–(8) (p.3), 식 (14) (p.4)"
+    loc: "THE MATHEMATICS OF THE LEGENDRE TRANSFORM 절, 식 (1)–(2) (p.2)과 식 (3)–(8) (p.3), 식 (14) (p.4), 상대론적 운동에너지의 예 (p.5)"
     checked: original
-    note: "출처는 이계도함수가 양수인 매끄러운 F 에 대해 s = dF/dx 를 풀어 G(s) = s x(s) − F(x(s)) 로 정하고, x = dG/ds, 두 번 하면 돌아온다는 것, G + F = sx, 두 이계도함수의 곱이 1 이라는 것을 끌어낸다. 이 항목은 두 번 연속미분가능만 가정하고, 변환된 함수의 정의역을 도함수의 상으로 적는다. 부등식 (4)와 (5), 정의역에 관한 (6)은 이 항목에서 더했다."
+    note: "출처는 이계도함수가 양수인 매끄러운 F 에 대해 s = dF/dx 를 풀어 G(s) = s x(s) − F(x(s)) 로 정하고, x = dG/ds, 두 번 하면 돌아온다는 것, G + F = sx, 두 이계도함수의 곱이 1 이라는 것을 끌어낸다. 이 항목은 두 번 연속미분가능만 가정하고, 변환된 함수의 정의역을 도함수의 상으로 적는다. 부등식 (4)와 (5), 정의역에 관한 (6)의 증명은 이 항목에서 썼다. 예시 '제곱함수'는 p.4 의 이차함수와, 예시 '쌍곡선의 한 가지'는 p.5 의 상대론적 운동에너지에서 질량이 1 인 경우와 같은 대상이다."
   - ref: chua-variational-principles
     loc: "르장드르 변환 소절 (원고 285–433행)"
     checked: original

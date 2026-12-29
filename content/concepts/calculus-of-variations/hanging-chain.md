@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: hollwieser-altarawneh-catenary
-    loc: "III절의 첫 문단 (p.4)"
+    loc: "I절의 마지막 문단 (p.2), III절의 첫 문단 (p.4)"
     checked: original
-    note: "출처는 매달린 사슬이 무게중심이 가장 낮은 모양이라는 것을 받아들이고 최소 회전면과 같은 꼴의 문제라고 적는다. 이 항목은 길이를 고정한 문제를 직접 풀며, (1)–(3)의 진술과 증명은 이 항목에서 만들었다."
+    note: "앞의 자리는 끝점과 길이가 같은 다른 곡선을 돌린 회전면이 현수면보다 넓다고 증명 없이 적는다. (3)과 같은 양을 길이를 고정하고 견주는 말이다. 뒤의 자리에서 출처는 매달린 사슬이 무게중심이 가장 낮은 모양이라는 것을 받아들이고 최소 회전면과 같은 꼴의 문제라고 적는다. 이 항목은 길이를 고정한 문제를 직접 풀어 증명한다."
   - ref: teschl-ode-dynamical-systems
     loc: "Problem 1.25 (p.19)"
     checked: original

@@ -11,9 +11,9 @@ requires: [vector-space-over-a-field, span-and-independence-over-a-field, dimens
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "19절 Structure of semisimple Lie algebras, I, 19.1 Semisimple elements, Definition 19.2 와 Proposition 19.3, p.94; 18절의 Theorem 18.8, p.93; 44절의 Exercise 44.6, p.227"
+    loc: "19절 Structure of semisimple Lie algebras, I, 19.1 Semisimple elements, Definition 19.2 와 그 뒤의 글, Proposition 19.3, p.94; 18절의 Theorem 18.8, p.93; 44절의 44.2 Semisimple and unipotent elements, Exercise 44.6, p.227"
     checked: original
-    note: "Proposition 19.3 이 추상 조르당 분해의 존재와 유일성이다. Definition 19.2 는 sl_n 에서 반단순인 원소와 멱영인 원소가 행렬의 뜻과 같다고 적는다. Theorem 18.8 이 증명에서 쓰는 완전 가약성이다. Exercise 44.6 은 리 군의 원소에 대해, 표현에서 대각화 가능하게 작용하는지로 반단순인 원소를 판정하는 비슷한 물음이다. (1)–(4)의 증명은 완전 가약성과 슈어 보조정리로 이 항목에서 풀어 쓴 것이다."
+    note: "Proposition 19.3 이 추상 조르당 분해의 존재와 유일성이다. Definition 19.2 뒤의 글은 sl_n 에서 반단순인 원소와 멱영인 원소가 행렬의 뜻과 같다고 적는다. Theorem 18.8 이 증명에서 쓰는 완전 가약성이다. Exercise 44.6 은 복소 가약 리 군의 원소가 반단순인지를 충실한 표현 하나에서 판정할 수 있음을 보이게 한다. (3)과 비슷한 물음이다. (1)–(4)의 증명은 완전 가약성과 슈어 보조정리로 이 항목에서 풀어 쓴 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -14,6 +14,14 @@ sources:
     loc: "11절 Representations of Lie groups and Lie algebras, 11.4 Representations of sl2, Theorem 11.16 의 (iii), (iv)와 그 증명, p.63–65, 그 뒤의 지표에 관한 글, p.65"
     checked: original
     note: "(1)이 Theorem 11.16 의 (iii)과 (iv)를 합친 것이다. 출처는 sl₂ 의 카시미르 작용소의 일반화된 고유공간으로 (iv)를 직접 증명하고, 이 항목은 바일의 정리를 쓴다. 출처가 z^h 의 대각합으로 정한 지표 χ_V 가 고유공간의 차원을 모은 것이고, (3)의 식은 χ_{V_n} 의 식을 고유공간의 차원으로 읽은 것이다. (5)는 출처가 같은 자리에서 표현이 지표로 정해진다고 적은 것이다."
+  - ref: geck-lie-algebras-and-chevalley-groups
+    loc: "Chapter 1, 1.5 Lie's Theorem, Remark 1.5.10, p.33–34, Corollary 1.5.11, p.34–35, Proposition 1.5.12, p.35"
+    checked: original
+    note: "출처 Proposition 1.5.12 가 (2)에서 고윳값이 정수이고 부호를 바꾼 고윳값의 중복도가 같다는 부분이다. 출처는 완전 가약성을 쓰지 않고, 잇따른 몫이 기약인 부분표현의 열에서 특성다항식의 곱으로 보인다. 기약인 경우는 Corollary 1.5.11 이다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 5 Basic Representation Theory, 4. The Irreducible Representations of su(2), Theorem 5.9, Lemma 5.10, p.76; Chapter 6 The Representations of SU(3), and Beyond, Proposition 6.2 와 그 뒤의 글, p.102"
+    checked: original
+    note: "출처 Proposition 6.2 는 sl(2; ℂ) 의 표현이 기약인 불변 부분공간의 직합이라는 것, Theorem 5.9 는 기약 표현이 차원마다 하나라는 것이고, 둘을 합치면 (1)의 존재이다. Lemma 5.10 이 (4)의 (i)이다. Proposition 6.2 뒤의 글은 sl(3; ℂ) 에서 셋째 행과 열을 무시해 sl(2; ℂ) 를 얻는다. 예시 '3×3 행렬의 왼쪽 위 칸에 넣은 sl₂(ℂ)' 와 같은 부분 리 대수이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

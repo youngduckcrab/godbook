@@ -12,7 +12,7 @@ sources:
   - ref: mardanov-melikov-malik-sufficient-conditions
     loc: "§1 Introduction and problem statement, 조각마다 매끄러운 함수의 정의 (p.2)"
     checked: original
-    note: "출처는 값이 ℝⁿ 의 원소인 함수에 대해, 연속이고 도함수가 유한 개의 안쪽 점을 뺀 모든 점에서 연속이며 그 점들에서 도함수가 제일종 불연속인 함수를 piecewise-smooth 라 하고, 그 점들을 corner points 라 부른다. 끝점의 도함수는 한쪽 도함수로 읽는다. 이 항목은 실숫값 함수를 다루고, 구간의 분할을 하나 잡아 작은 구간마다의 제한이 연속미분가능하다는 말로 정의한다. 꺾인 점은 미분가능하지 않은 점으로 정의한다. 출처의 같은 자리에는 (1)–(13)에 해당하는 진술이 없고 정의만 있다."
+    note: "출처는 값이 ℝⁿ 의 원소인 함수에 대해, 연속이고 도함수가 유한 개의 안쪽 점을 뺀 모든 점에서 연속이며 그 점들에서 도함수가 제일종 불연속인 함수를 piecewise-smooth 라 하고, 그 점들을 corner points 라 부른다. 끝점의 도함수는 한쪽 도함수로 읽는다. 이 항목은 실숫값 함수를 다루고, 구간의 분할을 하나 잡아 작은 구간마다의 제한이 연속미분가능하다는 말로 정의한다. 꺾인 점은 미분가능하지 않은 점으로 정의한다. 출처의 이 자리에는 정의만 있다."
   - ref: soga-tonelli-calculus-of-variations
     loc: "§2, 조각마다 C¹ 인 곡선의 정의 (p.4)"
     checked: original

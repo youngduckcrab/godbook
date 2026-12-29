@@ -11,10 +11,10 @@
 | 뜻 | 표기 | 비고 |
 |---|---|---|
 | 볼록 껍질 (일반) | $\operatorname{conv} S$ | 볼록집합과 선형계획법 1단원. `convex-hull-of-a-set`: 아무 벡터공간 V 의 아무 부분집합 S 에서 유한 부분집합 위의 **볼록 계수**로 쓰이는 점 전체(conv ∅ = ∅). S 가 ℝⁿ 의 공집합이 아닌 유한집합이면 단체 호몰로지 입문 `geometric-simplex` 의 conv A 와 같은 집합이다((1)(i)). 볼록집합의 글자는 K, D 이다(C(p, r) 이 닫힌 공이라 C 를 쓰지 않는다). 이 강의의 K 는 단체 복합체의 K 와 다르다 |
-| 초평면, 반공간, 분리 | $H(a, \beta)$ | 2단원. `half-space`: a ≠ 0 에서 **초평면** H(a, β) = {x : ⟨a, x⟩ = β}, **닫힌 반공간**·**열린 반공간**. 영벡터가 아닌 a 가 A 와 B 를 **분리한다**(⟨a, x⟩ ≤ ⟨a, y⟩), **엄격하게 분리한다**(사이에 β_1 < β_2 가 있다) — 두 집합을 말하는 차례가 뜻에 들어 있다. 위상공간의 분리와 다른 말이다. `closed-convex-set-is-intersection-of-half-spaces` 의 ℋ_S 는 그 항목 안의 이름 |
+| 초평면, 반공간, 분리 | $H(a, \beta)$ | 2단원. `half-space`: a ≠ 0 에서 **초평면** H(a, β) = {x : ⟨a, x⟩ = β}, **닫힌 반공간**·**열린 반공간**. 영벡터가 아닌 a 가 A 와 B 를 **분리한다**(⟨a, x⟩ ≤ ⟨a, y⟩), **엄격하게 분리한다**(사이에 β_1 < β_2 가 있다) — 두 집합을 말하는 차례가 뜻에 들어 있다. 위상공간의 분리와 다른 말이다. `closed-convex-set-is-intersection-of-half-spaces` 의 ℋ_S 는 그 항목 안의 이름. 아무 체 위의 Fⁿ 의 것은 덧셈 조합론 `hyperplanes-covering-the-cube` 의 **아핀 초평면**이다 |
 | 가장 가까운 점 | $\operatorname{near}_K(x)$ | `projection-onto-a-closed-convex-set`: 공집합이 아닌 닫힌 볼록집합 K 에서 x 에 **가장 가까운 점**. K 가 부분공간 E 이면 직교사영 proj_E x 이다((4)) |
 | 받침 초평면, 받침 직선 | $H(a, \langle a, p \rangle)$ | `supporting-hyperplane-theorem`: 볼록이 아니어도 되는 K 의 p ∈ K̄ 에서의 **받침 초평면**. 4단원 `slope-inequalities-for-convex-functions` (3)의 **받침 직선**은 함수의 그래프 아래의 직선이다. 치환·다항식·함수의 받침 supp 와 다른 말이다 |
-| 극점 | $\operatorname{ext} K$ | 3단원. `extreme-point`: 볼록집합 K 의 **극점** 전체 ext K(ext ∅ = ∅). 함수의 극값·극대·극소, 복소해석의 극과 다른 말이다. 진술에서는 다면체의 극점을 "꼭짓점"이라 부르지 않는다(그래프·복합체·기하적 단체의 꼭짓점과 구별) |
+| 극점 | $\operatorname{ext} K$ | 3단원. `extreme-point`: 볼록집합 K 의 **극점** 전체 ext K(ext ∅ = ∅). 함수의 극값·극대·극소, 복소해석의 극과 다른 말이다. 진술에서는 다면체의 극점을 "꼭짓점"이라 부르지 않는다(그래프·복합체·기하적 단체의 꼭짓점과 구별). 평면과 공간의 대칭은 ℝ³ 의 볼록다면체(유계이고 한 평면에 들지 않는 것)에서 차원 0 인 노출면을 꼭짓점이라 하고 극점과 같음을 증명한다(`faces-of-a-convex-polyhedron` (2)) |
 | 볼록집합의 방향공간과 차원 | $\operatorname{Dir} K$, $\dim K$ | `direction-space-of-a-convex-set`: 공집합이 아닌 볼록집합 K 의 **방향공간** Dir K = {s(x − y)}, **차원** dim K = dim Dir K. 부분공간이면 벡터공간의 차원과((2)(iii)), 기하적 단체이면 그 차원과 같다((5)). 공집합에는 정하지 않는다 |
 | 볼록함수, 아핀 함수 | $f$, $q_c$ | 4단원. `convex-function`: 볼록집합 K 위의 **볼록**·**순볼록**·**오목**·**순오목** 함수, V 전체에서 정의한 **아핀 함수** Lx + b. "순볼록 함수"는 곡선의 미분기하의 강볼록 곡선과 다른 말이다. `slope-inequalities-for-convex-functions`: 차분몫 q_c(x) = (f(x) − f(c))(x − c)^{−1} 를 **기울기**라고도 한다 |
 | 산술–기하·영·횔더의 약속 | $0^r = 0$ | `weighted-am-gm-inequality`: 실수 r > 0 에서 0^r = 0 이라는 약속은 이 항목과 그 (3)(영 부등식), (4)(횔더 부등식)를 인용하는 곳에서만 쓴다. 리만 적분의 x^y 는 여전히 밑이 양수일 때만이다 |

@@ -17,7 +17,7 @@ sources:
   - ref: chua-variational-principles
     loc: "Constrained variation of functionals (원고 854–862행)"
     checked: original
-    note: "승수로 제약이 있는 문제를 푸는 방법의 자리이다. (3)의 문제와 (1), (4)는 이 항목에서 고른 것이다."
+    note: "승수로 제약이 있는 문제를 푸는 방법의 자리이다. (3)이 이 방법을 쓰는 문제이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

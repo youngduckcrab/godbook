@@ -13,7 +13,7 @@ sources:
   - ref: mardanov-melikov-malik-sufficient-conditions
     loc: "§1 Introduction and problem statement, 식 (1.10) (p.4)"
     checked: original
-    note: "출처는 여러 미지함수의 약한 극소에 대해 꺾인 점의 한쪽 값까지 넣어 진술하고 증명은 다른 문헌에 맡긴다. (2)는 미지함수가 하나인 경우이고, 이 항목은 둘째 변분에 삿갓 모양 함수를 넣어 증명한다."
+    note: "출처는 여러 미지함수의 약한 극소에 대해 꺾인 점의 한쪽 값까지 넣어 진술하고 두 문헌을 인용할 뿐 증명은 쓰지 않는다. 약한 극소에서 초과함수가 0 이상이라는 (1.6)의 결과로 나온다고 적는다. (2)는 미지함수가 하나인 경우이고, 이 항목은 둘째 변분에 삿갓 모양 함수를 넣어 증명한다."
   - ref: lopez-molgado-vallejo-stationary-action
     loc: "§3 Conjugate points, 식 (10)과 그 아래 문장 (p.9)"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "Legendre 절 (p.16)"
     checked: original
     note: "역사와 맥락의 근거이다."
+  - ref: chua-variational-principles
+    loc: "The second variation 절의 르장드르 조건 (원고 1491–1512행)"
+    checked: original
+    note: "출처는 L 을 기울기로 두 번 미분한 값이 0 이상이라는 것을 극소의 필요조건인 르장드르 조건이라 하고, 그 값이 음수인 구간에서 작고 빠르게 진동하는 방향을 넣는다는 생각을 적는다. 형식적인 증명은 생략한다. 양수여도 충분조건이 아니라는 것도 적는다. 이 항목의 증명은 삿갓 모양 함수 하나를 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

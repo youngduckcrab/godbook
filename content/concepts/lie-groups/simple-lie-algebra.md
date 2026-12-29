@@ -10,13 +10,17 @@ summary: 가환이 아니고 아이디얼이 {0} 과 자신뿐인 리 대수를 
 requires: [field, vector-space-over-a-field, span-and-independence-over-a-field, basis-over-a-field, basis-extension-over-a-field, dimension-over-a-field, linear-maps-over-a-field, matrix-over-a-ring, trace-over-a-field, integers-modulo-n, standard-inner-product, cross-product, simple-group, lie-algebra, representation-of-a-lie-algebra, ideals-and-centralizers-in-a-lie-algebra, quotient-lie-algebra, homomorphism-theorems-for-lie-algebras]
 sources:
   - ref: etingof-lie-groups
-    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.1 Semisimple and reductive Lie algebras, the radical, Definition 16.3 의 (ii), Proposition 16.4 의 (ii)의 증명, Example 16.5, p.82"
+    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.1 Semisimple and reductive Lie algebras, the radical, Definition 16.3 의 (ii), Proposition 16.4 의 (ii)의 증명, Example 16.5, p.82; 16.2 의 Example 16.15, p.84"
     checked: original
-    note: "출처 Definition 16.3 의 (ii)는 가환이 아닌 g 에 {0} 과 g 말고 아이디얼이 없을 때 단순이라 한다. 이 항목의 정의와 같다. 16.1 은 유한차원 리 대수만 다루지만 이 항목은 차원에 가정을 두지 않는다. Proposition 16.4 의 (ii)의 증명이 (1)의 [L, L] = L 을 적는다. Example 16.5 는 표수가 2 가 아니면 sl₂ 가 단순이고 so₃ 도 단순이라고 증명 없이 적는다. (5)와 예 '외적의 리 대수' 는 그 증명을 적었다."
+    note: "출처 Definition 16.3 의 (ii)는 가환이 아닌 g 에 {0} 과 g 말고 아이디얼이 없을 때 단순이라 한다. 이 항목의 정의와 같다. 16.1 은 유한차원 리 대수만 다루지만 이 항목은 차원에 가정을 두지 않는다. Proposition 16.4 의 (ii)의 증명이 (1)의 [L, L] = L 을 적는다. Example 16.5 는 표수가 2 가 아니면 sl₂ 가 단순이고 so₃ 도 단순이라고 증명 없이 적는다. (5)와 예 '외적의 리 대수' 는 그 증명을 적었다. Example 16.15 는 n 이 표수로 나누어떨어지지 않으면 sl_n 이 단순이라고 증명 없이 적는다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.1 Non-associative algebras, Definition 1.1.11, p.7; 1.2 Matrix Lie algebras and derivations, Exercise 1.2.4, p.9, Exercise 1.2.12 의 (a), p.13"
+    loc: "Chapter 1, 1.1 Non-associative algebras, Example 1.1.7, p.5–6, Definition 1.1.11, p.7; 1.2 Matrix Lie algebras and derivations, Exercise 1.2.4, p.9, Exercise 1.2.12 의 (a), p.13; 1.5 Lie's Theorem, Lemma 1.5.9 의 증명, p.33"
     checked: original
-    note: "출처 Definition 1.1.11 은 곱이 모두 0 이지는 않은 대수에서 같은 조건을 둔다. Exercise 1.2.4 가 (4)의 (i)–(iv)의 내용이고, Exercise 1.2.12 의 (a)가 (5)를 묻는다. 둘 다 풀이가 없어 이 항목은 증명을 적었다. 표수 2 인 경우와 ℝ³ 의 외적도 그 연습문제가 묻는다."
+    note: "출처 Definition 1.1.11 은 곱이 모두 0 이지는 않은 대수에서 같은 조건을 둔다. Exercise 1.2.4 가 (4)의 (i)–(iv)의 내용이고, Exercise 1.2.12 의 (a)가 (5)를 묻는다. 둘 다 풀이가 없어 이 항목은 증명을 적었다. 표수 2 인 경우와 ℝ³ 의 외적도 그 연습문제가 묻는다. 예 '외적의 리 대수' 는 Example 1.1.7 의 리 대수이다. 마지막 확인 질문의 2차원 부분 리 대수는 Lemma 1.5.9 의 증명이 쓰는 S 이다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 7. Complex Semisimple Lie Algebras 의 둘째 문단, p.115; Chapter 3 Lie Algebras and the Exponential Mapping, 10. Exercises, 연습문제 9, p.51"
+    checked: original
+    note: "출처는 차원이 2 이상이고 아이디얼이 {0} 과 자신뿐인 것으로 단순을 정한다. 이 항목은 차원 대신 가환이 아니라는 조건을 두며, 차원이 2 이상이고 가환이면 1차원 부분공간이 아이디얼이므로 두 정의는 같다. Chapter 3 의 연습문제 9 는 su(2) 를 ℝ³ 의 외적의 리 대수와 동일시하게 한다. 예 '외적의 리 대수' 와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

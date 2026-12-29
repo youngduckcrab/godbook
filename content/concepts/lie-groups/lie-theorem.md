@@ -11,13 +11,13 @@ requires: [field, complex-field, vector-space-over-a-field, span-and-independenc
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "15절 Solvable and nilpotent Lie algebras, theorems of Lie and Engel, 15.4 Lie's theorem, Theorem 15.19 와 그 증명, p.79–80, Remark 15.20, Corollary 15.21, Corollary 15.22, p.80"
+    loc: "15절 Solvable and nilpotent Lie algebras, theorems of Lie and Engel, 15.4 Lie's theorem, Theorem 15.19 와 그 증명, p.79–80, Remark 15.20, Corollary 15.21, Corollary 15.22, Example 15.23, p.80"
     checked: original
-    note: "출처 Theorem 15.19 의 진술은 (3)이고 그 증명이 (1)을 보인다. Corollary 15.21 과 15.22 가 (2)와, (5)의 (가)와 (나)의 동치, (6)의 한 방향을 적는다. (1)의 증명은 출처와 같은 길(차원이 하나 작은 아이디얼에 귀납 가정을 쓰고 남은 원소의 고유벡터를 찾는 것)이다. 출처는 표수가 0 인 대수적으로 닫힌 체에서 말하고 이 항목은 ℂ 에서만 말한다."
+    note: "출처 Theorem 15.19 의 진술은 (3)이고 그 증명이 (1)을 보인다. Corollary 15.21 과 15.22 가 (2)와, (5)의 (가)와 (나)의 동치, (6)의 한 방향을 적는다. (1)의 증명은 출처와 같은 길(차원이 하나 작은 아이디얼에 귀납 가정을 쓰고 남은 원소의 고유벡터를 찾는 것)이다. 출처는 표수가 0 인 대수적으로 닫힌 체에서 말하고 이 항목은 ℂ 에서만 말한다. 반례 '표수 2에서 깨지는 예' 는 Remark 15.20 이 표수 p 에서 드는 예의 p = 2 인 경우이다. Example 15.23 은 그 표현으로 만든 반직접곱에서 (5)의 (가)와 (나)의 동치와 (6)이 표수 p 에서 성립하지 않는다고 적는다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.5 Lie's Theorem, Theorem 1.5.4, p.30–31; 1.4 Representations of Lie algebras, Exercise 1.4.12, p.25, Example 1.4.17, p.27, Exercise 1.5.8, p.32"
+    loc: "Chapter 1, 1.5 Lie's Theorem, Theorem 1.5.4, p.30–31; 1.4 Representations of Lie algebras, Exercise 1.4.12, p.25, Proposition 1.4.16, p.26–27, Example 1.4.17, p.27, Exercise 1.5.8, p.32"
     checked: original
-    note: "출처 Theorem 1.5.4 는 대각성분을 선형사상 λ_i 로 적고 [L, L] 이 그 핵에 든다고 진술한다. (2)의 꼴이 그것과 같다. 출처의 증명은 이 항목과 달리 기약인 경우를 먼저 보인다. Exercise 1.4.12 는 표수 2 에서 2차원 가해 리 대수의 2차원 기약 표현을 확인하게 한다. 반례 '표수 2에서 깨지는 예' 와 같은 예이다. 예시 '교환하는 사상들' 은 Example 1.4.17 과 같은 내용이고, 반례 '실수 위에서는 공통 고유벡터가 없을 수 있다' 는 실수와 복소수를 견주는 Exercise 1.5.8 과 같은 발상이다."
+    note: "출처 Theorem 1.5.4 는 대각성분을 선형사상 λ_i 로 적고 [L, L] 이 그 핵에 든다고 진술한다. (2)의 꼴이 그것과 같다. 출처의 증명은 이 항목과 달리 기약인 경우를 먼저 보인다. Exercise 1.4.12 는 표수 2 에서 2차원 가해 리 대수의 2차원 기약 표현을 확인하게 한다. 반례 '표수 2에서 깨지는 예' 와 같은 예이다. 예시 '교환하는 사상들' 은 Example 1.4.17 과 같은 내용이고, 반례 '실수 위에서는 공통 고유벡터가 없을 수 있다' 는 실수와 복소수를 견주는 Exercise 1.5.8 과 같은 발상이다. Proposition 1.4.16 은 (2)의 삼각화를 가환 리 대수에서 먼저 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

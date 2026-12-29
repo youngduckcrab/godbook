@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Example 15.17 은 위삼각행렬의 리 대수가 가해이고 n 이 2 이상이면 멱영이 아니라는 것, 순위삼각행렬의 리 대수가 멱영이라는 것, n 이 2 이상이면 n = 2 이고 표수가 2 인 경우를 빼고 정사각행렬 전체가 가해가 아니라는 것을 증명 없이 적는다. 이 항목은 그 증명을 적었다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Example 1.3.2, p.16"
+    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Example 1.3.2, p.16; 1.5 Lie's Theorem, Exercise 1.5.8, p.32"
     checked: original
-    note: "출처 Example 1.3.2 는 위삼각행렬의 리 대수의 도함수열의 항에서 대각선부터 몇 개의 띠가 0 이라는 것으로 가해임을 보인다. (2)의 부분공간 W_r 이 그 띠와 같은 모양이다."
+    note: "출처 Example 1.3.2 는 위삼각행렬의 리 대수의 도함수열의 항에서 대각선부터 몇 개의 띠가 0 이라는 것으로 가해임을 보인다. (2)의 부분공간 W_r 이 그 띠와 같은 모양이다. 반례 '어떤 기저로도 위삼각이 되지 않는 가해 리 대수' 는 실수 위에서도 위삼각으로 만들 수 있는지를 묻는 Exercise 1.5.8 과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

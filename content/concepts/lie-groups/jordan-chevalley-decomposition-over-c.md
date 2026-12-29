@@ -11,9 +11,13 @@ requires: [vector-space-over-a-field, matrices-and-linear-maps-over-a-field, pol
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.4 Jordan decomposition, Proposition 16.21 과 그 증명, p.85–86; 17절 Proofs of the Cartan criteria, properties of semisimple Lie algebras, 17.1 Proof of the Cartan solvability criterion, Lemma 17.1 의 증명, p.86–87"
+    loc: "16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.4 Jordan decomposition, Proposition 16.21 과 그 증명, p.85–86, Remark 16.22 의 1번, p.86; 17절 Proofs of the Cartan criteria, properties of semisimple Lie algebras, 17.1 Proof of the Cartan solvability criterion, Lemma 17.1 의 증명, p.86–87"
     checked: original
-    note: "출처 Proposition 16.21 이 (1)과, (2)의 첫 문장에서 상수항에 관한 말을 뺀 것이다. 출처도 중국인의 나머지 정리로 다항식을 만든다. 상수항이 0 이라는 것과 (5)의 (ii)는 출처 Lemma 17.1 의 증명 안에서 딸림 표현의 값에 대해 쓰인다. 출처는 표수가 0 인 체 위의 정사각행렬로 말하고 이 항목은 ℂ 위에서만 말한다."
+    note: "출처 Proposition 16.21 이 (1)과, (2)의 첫 문장에서 상수항에 관한 말을 뺀 것이다. 출처도 중국인의 나머지 정리로 다항식을 만든다. 상수항이 0 이라는 것과 (5)의 (ii)는 출처 Lemma 17.1 의 증명 안에서 딸림 표현의 값에 대해 쓰인다. 출처는 표수가 0 인 체 위의 정사각행렬로 말하고 이 항목은 ℂ 위에서만 말한다. Remark 16.22 의 1번은 대각화 가능 부분이 대각선이 되고 멱영 부분이 나머지가 되는 위삼각 기저가 있다고 적는다. 반례 '위삼각행렬의 대각성분만 남긴 것은 대각화 가능 부분이 아닐 수 있다' 는 기저를 아무렇게나 잡으면 그렇지 않음을 보이는 예이다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 3 Lie Algebras and the Exponential Mapping, 2.3 Case 3: X arbitrary, p.30, 10. Exercises, 연습문제 2, p.50–51, 연습문제 20, p.52"
+    checked: original
+    note: "출처는 행렬이 교환하는 대각화 가능 행렬과 멱영행렬의 합이라는 (1)의 존재를 조르당 표준형으로 보이게 하고(연습문제 2) 지수함수의 계산에 쓴다(2.3). 연습문제 20 이 (5)의 (i)의 첫 문장이고, 대각행렬인 경우를 먼저 보라는 힌트를 준다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

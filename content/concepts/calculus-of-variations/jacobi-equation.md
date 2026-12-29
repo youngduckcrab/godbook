@@ -13,6 +13,10 @@ sources:
     loc: "§3 Conjugate points, 식 (9)–(12), Definition 3.3 (p.9), §5 Sturmian Theory, Proposition 5.1 (p.13)"
     checked: original
     note: "출처는 야코비 방정식을 −(Pf′)′ + Qf = 0 (Q = T − R′)으로 정하고, 완전제곱을 만드는 리카티 방정식에서 이 방정식을 얻는다. (3)의 둘째 꼴이 이것이다. 이 항목은 R 이 미분가능하지 않아도 뜻이 있도록 (Pu′ + Ru)′ = Ru′ + Tu 로 정한다. (2)의 영점은 Proposition 5.1 에 있고, 출처는 롤의 정리와 수열로 보이지만 여기서는 콤팩트성으로 보인다. (5)의 항등식은 식 (9)에 g = −Pf′/f 를 넣은 것과 같은 계산이다."
+  - ref: chua-variational-principles
+    loc: "Jacobi condition for local minima 소절 (원고 1526–1588행)"
+    checked: original
+    note: "출처는 적분이 0 인 전미분을 더해 완전제곱을 만들고, 거기에 나오는 일계 방정식을 치환해 부분적분한 꼴의 야코비 방정식을 얻는다. (3)의 둘째 꼴과 (5)의 완전제곱에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

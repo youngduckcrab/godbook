@@ -11,13 +11,17 @@ requires: [dimension-over-a-field, span-and-independence-over-a-field, complex-f
 proof: full
 sources:
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 2, 2.2 Lie algebras of Cartan–Killing type, Lemma 2.2.7 과 그 증명, p.55–56, Remark 2.2.14, p.59; 2.3 The Weyl group, Theorem 2.3.6 의 (b)와 그 증명, p.65–66"
+    loc: "Chapter 2, 2.2 Lie algebras of Cartan–Killing type, Lemma 2.2.7 과 그 증명, p.55–56, Exercise 2.2.11, p.57, Remark 2.2.14, p.59; 2.3 The Weyl group, Theorem 2.3.6 의 (b)와 그 증명, p.65–66; Chapter 1, 1.3 Solvable and semisimple Lie algebras, Exercise 1.3.3, p.16; Chapter 3, 3.2 Finite root systems, Exercise 3.2.18, p.135"
     checked: original
-    note: "(1)의 증명은 Lemma 2.2.7 의 증명에 나오는 부분공간 M 과 h 의 대각합을 쓴다. 출처는 M 에 𝔱 전체를 넣고 고윳값이 대칭이라는 것으로 2 이상의 배수를 먼저 없애며, 이 항목은 𝔱 대신 h_α 가 생성하는 1차원 부분공간만 넣어 대각합 하나로 차원과 배수를 함께 얻는다. (2)는 출처의 Theorem 2.3.6 의 (b)에 해당하고, 출처는 바일 군으로 단순근의 경우로 옮겨 증명한다. 이 항목은 바일 군을 쓰지 않고 두 정수 2c 와 2/c 의 곱이 4 라는 것을 쓴다."
+    note: "(1)의 증명은 Lemma 2.2.7 의 증명에 나오는 부분공간 M 과 h 의 대각합을 쓴다. 출처는 M 에 𝔱 전체를 넣고 고윳값이 대칭이라는 것으로 2 이상의 배수를 먼저 없애며, 이 항목은 𝔱 대신 h_α 가 생성하는 1차원 부분공간만 넣어 대각합 하나로 차원과 배수를 함께 얻는다. (2)는 출처의 Theorem 2.3.6 의 (b)에 해당하고, 출처는 바일 군으로 단순근의 경우로 옮겨 증명한다. 이 항목은 바일 군으로 옮기지 않고 모든 근에서 바로 따진다. 곱이 4 인 두 정수를 살피는 마지막 계산은 출처와 같다. Remark 2.2.14 의 관계식은 (4)의 (i), (ii)에 해당한다. 확인 질문 '$\\dim_{\\mathbb{C}} \\mathfrak{t} = 1$이고 $L$이 반단순이면 $L$은 무엇인가?' 는 Exercise 2.2.11 과, 확인 질문 '차원이 $4$인 반단순 복소 리 대수가 있는가?' 는 차원 4, 5, 7 을 묻는 Exercise 3.2.18 과 겹친다. 반례 '반단순이 아니면 동시 고유공간이 $1$차원이 아닐 수 있다' 의 리 대수는 Exercise 1.3.3 의 L_δ 에서 δ = 1 로 둔 것이다."
   - ref: etingof-lie-groups
     loc: "19절 Structure of semisimple Lie algebras, 19.4 Root decomposition, Proposition 19.17, Corollary 19.18 과 그 증명, p.98"
     checked: original
     note: "Corollary 19.18 이 (1)이다. 출처는 α 의 배수인 근 공간을 모두 모은 부분 리 대수가 sl₂ 의 기약 표현이라는 것으로 증명한다. 이 항목은 기약 표현의 분류를 쓰지 않는다."
+  - ref: hall-groups-and-representations
+    loc: "Chapter 6 The Representations of SU(3), and Beyond, 7. Complex Semisimple Lie Algebras, Theorem 6.31 의 1, p.116"
+    checked: original
+    note: "(1)을 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

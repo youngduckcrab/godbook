@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: cerf-mariconda-lavrentiev-phenomenon
-    loc: "Example 3 (p.5–6)"
+    loc: "Example 3 (pp.5–6)"
     checked: original
     note: "출처는 시간을 주는 적분을 세우고 답이 사이클로이드 호라고 증명 없이 적는다. 출처의 y 는 위를 향하는 높이이고, 이 항목의 y 는 출발점에서 잰 깊이이다."
   - ref: chua-variational-principles
@@ -19,13 +19,13 @@ sources:
     checked: original
     note: "출처는 첫 적분에서 사이클로이드의 매개식을 얻고, 뒤에서 이차 변분의 두 계수가 양수라는 것으로 사이클로이드가 시간을 최소로 한다고 적는다. 그 계산은 가까운 함수와 견주는 것이고 출발점에서 기울기가 무한한 것은 따지지 않는다. 이 항목은 이차 변분을 쓰지 않고 모든 함수와 견준다."
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "Example 12 (p.53–56)"
+    loc: "Example 12 (pp.53–56)"
     checked: original
-    note: "출처는 최적제어의 조건으로 사이클로이드를 얻는다. 함수의 그래프인 길로 한정하지 않는 꼴이다. 높이의 제곱근으로 바꾸어 볼록성을 쓰는 이 항목의 증명은 출처를 따르지 않고 만들었다."
+    note: "출처는 최적제어의 조건으로 사이클로이드를 얻는다. 함수의 그래프인 길로 한정하지 않는 꼴이다. 이 항목은 높이의 제곱근으로 바꾸어 볼록성을 쓴다. 높이가 같은 끝점까지의 시간은 출처의 풀이(p.55)에도 있고 예시 '높이가 같은 두 점'과 같은 경우이다."
   - ref: ferguson-history-of-calculus-of-variations
-    loc: "The Brachistochrone 절 (p.7–8)"
+    loc: "The Brachistochrone 절 (pp.7–10)"
     checked: original
-    note: "역사 절의 근거이다."
+    note: "앞부분(pp.7–8)이 역사 절의 근거이다. 뒷부분(pp.9–10)은 아래를 향하는 깊이로 시간의 적분을 세우고 첫 적분에서 사이클로이드의 매개식을 얻는다. 그 곡선이 최소라는 것은 따로 증명하지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

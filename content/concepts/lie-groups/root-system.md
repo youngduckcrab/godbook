@@ -11,9 +11,9 @@ requires: [inner-product-space, standard-inner-product, orthogonal-vectors, orth
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "21.1절 Abstract root systems, Definition 21.1 p.104, 그 뒤의 문단과 Definition 21.2, Example 21.4, Definition 21.5 p.105; 21.5절 Dual root system p.109; 23.1절 Cartan matrices and Dynkin diagrams, Definition 23.1 앞의 문단 p.114"
+    loc: "21.1절 Abstract root systems, Definition 21.1 p.104–105, 그 뒤의 문단과 Definition 21.2, Example 21.4, Definition 21.5 와 그 뒤의 문장 p.105; 21.3절 Root systems of rank 2, Theorem 21.9 뒤의 문단 p.106; 21.5절 Dual root system p.109; 23.1절 Cartan matrices and Dynkin diagrams, Definition 23.1 앞의 문단 p.114"
     checked: original
-    note: "Definition 21.1 의 (R1)–(R3)은 이 항목의 조건 (i), (iv), (iii)에 해당한다. 조건 (ii)를 만족하는 것은 Definition 21.2 에서 reduced 라고 따로 부른다. 이 항목은 (ii)를 정의에 넣었으므로 여기의 근계는 출처의 reduced root system 이다. 출처의 n_{αβ} 는 2(α,β)/(α,α) 이고 이 항목의 n(β,α)와 같다. 첨자의 순서가 반대이다. 출처는 coroot 를 쌍대공간의 원소로 두고, 이 항목은 내적으로 E 의 원소로 둔다. Definition 21.5 의 동형은 (4)의 (ii)와 같다. 부분공간과 만나는 집합이 근계라는 것, 쌍대 근계, 직교하는 두 근계의 합집합은 증명 없이 적혀 있다."
+    note: "Definition 21.1 의 (R1)–(R3)은 이 항목의 조건 (i), (iv), (iii)에 해당한다. 조건 (ii)를 만족하는 것은 Definition 21.2 에서 reduced 라고 따로 부른다. 이 항목은 (ii)를 정의에 넣었으므로 여기의 근계는 출처의 reduced root system 이다. 출처의 n_{αβ} 는 2(α,β)/(α,α) 이고 이 항목의 n(β,α)와 같다. 첨자의 순서가 반대이다. 출처는 coroot 를 쌍대공간의 원소로 두고, 이 항목은 내적으로 E 의 원소로 둔다. Definition 21.5 의 동형은 (4)의 (ii)와 같다. 부분공간과 만나는 집합이 근계라는 것, 쌍대 근계, 직교하는 두 근계의 합집합은 증명 없이 적혀 있다. 예 '정육각형 모양의 근계' 는 Example 21.4 의 1 에서 n = 3 인 경우이고, 반례 '한 직선 위에 근이 넷인 집합' 은 Example 21.4 의 2 와 같은 집합이다. 예 '정사각형의 꼭짓점과 변의 중점' 은 21.3절이 B_2 를 정사각형의 꼭짓점과 변의 중점으로 적은 것과 같은 대상이고, 그 쌍대는 21.5절의 B_n 과 C_n 의 쌍대에서 n = 2 인 경우이다. 동형사상이 내적을 보존할 필요가 없다는 것은 Definition 21.5 뒤의 문장에 있으며, 예 '길이의 비를 바꾸는 동형사상' 은 그것과 이어진다."
   - ref: geck-construction-of-semisimple-lie-algebras
     loc: "2절 Root systems and root strings, 첫 문단 p.2"
     checked: original

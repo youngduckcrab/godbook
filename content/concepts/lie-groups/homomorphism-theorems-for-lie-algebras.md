@@ -11,13 +11,13 @@ requires: [field, vector-space-over-a-field, span-and-independence-over-a-field,
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "15절 Solvable and nilpotent Lie algebras, theorems of Lie and Engel, 15.1 Ideals and commutant 의 첫 문단, p.76–77; 16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.1 의 Proposition 16.1 의 증명, Theorem 16.6 의 증명, p.82"
+    loc: "15절 Solvable and nilpotent Lie algebras, theorems of Lie and Engel, 15.1 Ideals and commutant 의 첫 문단, p.76–77; 16절 Semisimple and reductive Lie algebras, the Cartan criteria, 16.1 의 Proposition 16.1 의 증명, Theorem 16.6 의 증명, p.82; 17절의 Proposition 17.9 앞의 문단, p.88–89"
     checked: original
-    note: "출처 15.1 의 첫 문단은 (2)를 진술하고 확인을 독자에게 맡긴다. Proposition 16.1 의 증명은 두 아이디얼 I, J 에서 (I + J)/I 와 J/(I ∩ J) 가 같다는 것을 까닭 없이 쓴다. (3)은 그것을 부분 리 대수 M 과 아이디얼 I 에서 진술한 것이다. Theorem 16.6 의 증명은 몫의 아이디얼의 역상이 아이디얼이라는 것((4)의 일부)을 쓴다."
+    note: "출처 15.1 의 첫 문단은 (2)를 진술하고 확인을 독자에게 맡긴다. Proposition 16.1 의 증명은 두 아이디얼 I, J 에서 (I + J)/I 와 J/(I ∩ J) 가 같다는 것을 까닭 없이 쓴다. (3)은 그것을 부분 리 대수 M 과 아이디얼 I 에서 진술한 것이다. Theorem 16.6 의 증명은 몫의 아이디얼의 역상이 아이디얼이라는 것((4)의 일부)을 쓴다. Proposition 17.9 앞의 문단은 중심이 0 인 리 대수에서 딸림 표현이 단사라는 것((6)의 따름)을 쓴다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "Chapter 1, 1.3 Solvable and semisimple Lie algebras, Corollary 1.3.6 의 증명, p.17–18, Remark 1.3.8, p.18, Lemma 1.3.5 의 (a)의 증명, p.17; Exercise 1.3.3 의 힌트, p.16"
+    loc: "Chapter 1, 1.1 Non-associative algebras 의 보기 목록, p.2; 1.2 Matrix Lie algebras and derivations, Example 1.2.2, p.9; 1.3 Solvable and semisimple Lie algebras, Corollary 1.3.6 의 증명, p.17–18, Remark 1.3.8, p.18, Lemma 1.3.5 의 (a)의 증명, p.17; Exercise 1.3.3 의 힌트, p.16; 1.5 Lie's Theorem, Example 1.5.3, p.30"
     checked: original
-    note: "출처 Corollary 1.3.6 의 증명은 J 에서 (I + J)/I 로의 사상이 전사라는 것과, 몫의 아이디얼 J 의 역상을 핵으로 나눈 것이 J 와 동형이라는 것을 쓴다. Lemma 1.3.5 의 (a)의 증명이 (5)의 (i)의 계산을 두 부분공간이 같은 경우에 한다. Exercise 1.3.3 의 힌트에 (5)의 (iv)의 등식이 동형사상에 대하여 있다. Remark 1.3.8 은 중심이 {0} 이면 딸림 표현이 단사라는 것, 곧 (6)의 따름을 반단순 리 대수에서 적는다."
+    note: "출처 1.1 의 목록은 임의의 대수에서 핵이 아이디얼이고 상이 부분대수라는 것과 (2)를 적는다. Corollary 1.3.6 의 증명은 J 에서 (I + J)/I 로의 사상이 전사라는 것과, 몫의 아이디얼 J 의 역상을 핵으로 나눈 것이 J 와 동형이라는 것을 쓴다. Lemma 1.3.5 의 (a)의 증명이 (5)의 (i)의 계산을 두 부분공간이 같은 경우에 한다. Exercise 1.3.3 의 힌트에 (5)의 (iv)의 등식이 동형사상에 대하여 있다. Remark 1.3.8 은 중심이 {0} 이면 딸림 표현이 단사라는 것, 곧 (6)의 따름을 반단순 리 대수에서 적는다. 예 '대각합이 주는 동형' 의 대각합과 그 핵 sl_n 은 Example 1.2.2 에 있고, 예 '스칼라행렬을 더해도 달라지지 않는 몫' 의 분해는 Example 1.5.3 이 gl(V) 에서 적는 것과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -16,7 +16,7 @@
 
 | 뜻 | 표기 | 비고 |
 |---|---|---|
-| 군의 자기동형군 | $\operatorname{Aut}(G)$ | `automorphism-group-of-a-group`. S_G 의 부분군. **다항식환과 체의 Aut(E)·Aut(E/F) 와 두 뜻**: 괄호 안이 체이면 환 자기동형이고 군이면 군의 자기동형이다. 체의 덧셈군의 것은 $\operatorname{Aut}((E, +))$ 로 적는다. 복소해석 3 의 Bih(G) 와도 다르다 |
+| 군의 자기동형군 | $\operatorname{Aut}(G)$ | `automorphism-group-of-a-group`. S_G 의 부분군. **다항식환과 체의 Aut(E)·Aut(E/F) 와 두 뜻**: 괄호 안이 체이면 환 자기동형이고 군이면 군의 자기동형이다. 체의 덧셈군의 것은 $\operatorname{Aut}((E, +))$ 로 적는다. 복소해석 3 의 Bih(G) 와도 다르다. 괄호 안이 리 대수이면 리 대수의 자기동형군이다(리 대수와 근계 `automorphisms-from-nilpotent-elements`) |
 | 내부자기동형 | $c_g$, $\operatorname{Inn}(G)$ | 같은 항목. c_g(x) = gxg⁻¹. Inn(G) ≅ G/Z(G)((2)). 몫 Aut(G)/Inn(G) 에는 기호를 두지 않는다 |
 | 부분군의 중심화 부분군 | $C_G(H)$ | `centralizer-of-a-subgroup`. H 의 모든 원소와 교환되는 원소 전체. 군의 작용 강의의 원소의 C_G(a) 와는 C_G(⟨a⟩) = C_G(a)((1)). N_G(H) 는 앞 강의의 정규화 부분군 |
 | H 에 들어 있는 가장 큰 정규부분군 | (말로 쓴다) | `core-of-a-subgroup`. 책의 core 에 **기호를 두지 않는다.** 증명 안의 K 는 그 항목의 이름이다. 자유군 강의의 Core(w)(순환으로 줄인 낱말)와 다르다 |
@@ -29,7 +29,7 @@
 | 3 × 3 단위 위삼각행렬 | $u(a, b, c)$, $\operatorname{UT}_3(F)$ | **정의는 `groups-of-order-p-cubed` (1)에 있다.** 아무 체 F. a 는 (1, 2), b 는 (2, 3), **c 는 (1, 3)** 자리. F = ℝ 이면 행렬군 강의의 하이젠베르크 군과 같은 군이다(`nilpotent-group-examples` (3)) |
 | 되풀이를 뺀 부분정규열 | $\mathbf{K}^{\flat}$ | `equivalent-subnormal-series` (5) |
 | 상승 중심열 | $\operatorname{Zu}_k(G)$ | `upper-central-series`. **0부터**: Zu₀(G) = {e}, Zu₁(G) = Z(G). 책의 Z_k 는 ℤ_k 와 섞여 쓰지 않는다 |
-| 하강 중심열 | $\operatorname{Lc}_k(G)$ | `lower-central-series`. **0부터**: Lc₀(G) = G, Lc₁(G) = ⟨Comm(G)⟩. 1 부터 세는 책의 γ_{k+1}(G) 이다. γ 는 곡선·경로의 글자라 쓰지 않는다 |
+| 하강 중심열 | $\operatorname{Lc}_k(G)$ | `lower-central-series`. **0부터**: Lc₀(G) = G, Lc₁(G) = ⟨Comm(G)⟩. 1 부터 세는 책의 γ_{k+1}(G) 이다. γ 는 곡선·경로의 글자라 쓰지 않는다. 리 대수의 내림 중심열 L^{[k]}(리 대수와 근계 `nilpotent-lie-algebra`)는 **1 부터** 센다 |
 | 두 부분집합의 교환자 | $\operatorname{Comm}(A, B)$ | 같은 항목. {aba⁻¹b⁻¹} 라는 **집합**이고 부분군은 ⟨Comm(A, B)⟩ 로 적는다. Comm(A, A) = Comm(A)(군론 2). [A, B] 를 쓰지 않는다(리 괄호, 지표 [G : H]) |
 | 프라티니 부분군 | $\operatorname{Frat}(G)$ | `frattini-subgroup`. 극대 부분군 전체의 교집합, 극대 부분군이 없으면 G. 책의 Φ(G) 는 원분다항식 Φ_n 과 섞여 쓰지 않는다 |
 | 피팅 부분군 | $\operatorname{Fit}(G)$ | `fitting-subgroup`. **유한군에만.** 책의 F(G) 는 자유군 F(S) 와 섞여 쓰지 않는다. O_p 는 그 항목 안에서만 |

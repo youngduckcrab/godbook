@@ -11,17 +11,17 @@ requires: [root-system, cauchy-schwarz-inequality, orthogonal-vectors, linear-in
 proof: full
 sources:
   - ref: etingof-lie-groups
-    loc: "21.3절 Root systems of rank 2, Theorem 21.9 와 증명, Corollary 21.11 p.106"
+    loc: "21.3절 Root systems of rank 2, Theorem 21.9 와 증명, 그 뒤의 문단, Corollary 21.11 p.106"
     checked: original
-    note: "Theorem 21.9 는 각과 길이의 비를 일곱 경우로 나눈 것이고, 증명은 두 정수의 곱이 각의 코사인의 제곱의 네 배라는 것이다. 이 항목은 코시–슈바르츠 부등식의 등호 조건으로 같은 것을 얻고 각은 쓰지 않는다. Corollary 21.11 은 (3)의 음수인 경우이고, 출처는 계수 2 인 근계의 분류에서 읽는다. 이 항목은 두 정수 가운데 하나가 −1 이라는 것과 반사로 바로 얻는다."
+    note: "Theorem 21.9 는 각과 길이의 비를 일곱 경우로 나눈 것이고, 증명은 두 정수의 곱이 각의 코사인의 제곱의 네 배라는 것이다. 이 항목은 코시–슈바르츠 부등식의 등호 조건으로 같은 것을 얻고 각은 쓰지 않는다. Corollary 21.11 은 (3)의 음수인 경우이고, 출처는 계수 2 인 근계의 분류에서 읽는다. 이 항목은 두 정수 가운데 하나가 −1 이라는 것과 반사로 바로 얻는다. 예 '두 정수로 읽은 배치' 의 표는 Theorem 21.9 의 일곱 경우와 같다. 예 '항이 넷인 근열' 의 두 근의 내적 6, 2, −3 은 Theorem 21.9 뒤의 문단이 G_2 를 정하는 수와 같고, 출처는 좌표를 적지 않는다."
   - ref: geck-construction-of-semisimple-lie-algebras
     loc: "2절 Root systems and root strings, Remark 2.1 (a) 와 그 뒤의 문장, 2.2 Root strings p.2; Lemma 2.4 p.3"
     checked: original
     note: "2.2 는 (4)의 등식과 부등식을 증명 없이 적고 다른 책을 가리킨다. 출처의 근열은 β 에서 끊기지 않고 이어지는 부분만으로 정한다. 이 항목은 β + kα 가 근인 정수 k 전체에 틈이 없다는 것까지 진술한다. Lemma 2.4 는 (3)의 양수인 경우이다."
   - ref: geck-lie-algebras-and-chevalley-groups
-    loc: "2.2절 Lie algebras of Cartan–Killing type, Remark 2.2.15 pp.59–60; 3.2절 Finite root systems, Remark 3.2.8 p.131"
+    loc: "2.2절 Lie algebras of Cartan–Killing type, Remark 2.2.15 pp.59–60; 3.2절 Finite root systems, Exercise 3.2.7 뒤의 문단 p.130, Remark 3.2.8 p.131, Example 3.2.10 p.132"
     checked: original
-    note: "Remark 2.2.15 는 단순근에 대한 근열의 등식을 sl_2 의 표현의 고윳값으로 얻는다. 이 항목은 리 대수를 쓰지 않는다. Remark 3.2.8 은 두 단순근의 길이의 제곱의 비를 (2)와 같은 계산으로 구한다."
+    note: "Remark 2.2.15 는 단순근에 대한 근열의 등식을 sl_2 의 표현의 고윳값으로 얻는다. 이 항목은 리 대수를 쓰지 않는다. Remark 3.2.8 은 두 단순근의 길이의 제곱의 비를 (2)와 같은 계산으로 구한다. p.130 의 문단은 코시–슈바르츠 부등식에서 두 정수의 곱이 0 이상 4 미만이라는 것을 얻으며 (1)과 같은 길이다. Example 3.2.10 은 2α + β 와 α + 2β 가 모두 근일 수 있는 것은 G_2 일 때뿐이라는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

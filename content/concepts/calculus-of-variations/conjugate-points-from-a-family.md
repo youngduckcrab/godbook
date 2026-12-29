@@ -11,9 +11,9 @@ requires: [variational-functional, euler-lagrange-equation, second-partial-deriv
 proof: full
 sources:
   - ref: lopez-molgado-vallejo-stationary-action
-    loc: "§3 Conjugate points, Remark 3.8과 각주 1 (p.11)"
+    loc: "§3 Conjugate points, Remark 3.8과 각주 1 (p.11), §6.2.3 (pp.16–17)"
     checked: original
-    note: "출처는 상수 둘을 품은 일반해를 각 상수로 미분한 것이 야코비 방정식의 독립인 두 해라고 적고, 오일러–라그랑주 방정식을 상수로 미분하면 된다고 각주에서 설명한다. 이 항목은 방정식의 적분 꼴을 미분해 야코비 방정식을 얻으므로 족이 x 에 대해 두 번 미분가능하다고 가정하지 않는다. (2)의 한 점에서 나오는 족과 (4)는 이 항목에서 더한 것이다."
+    note: "출처는 상수 둘을 품은 일반해를 각 상수로 미분한 것이 야코비 방정식의 독립인 두 해라고 적고, 오일러–라그랑주 방정식을 상수로 미분하면 된다고 각주에서 설명한다. 이 항목은 방정식의 적분 꼴을 미분해 야코비 방정식을 얻으므로 족이 x 에 대해 두 번 미분가능하다고 가정하지 않는다. §6.2.3 은 이 방법으로 레인–엠덴 방정식의 해를 매개변수로 미분해 첫 영점을 구하는 예이다. (2)와 (4)의 증명은 이 항목에서 썼다."
   - ref: ferguson-history-of-calculus-of-variations
     loc: "Jacobi 절 (pp.16–17)"
     checked: original

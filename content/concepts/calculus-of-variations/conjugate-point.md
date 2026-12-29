@@ -10,9 +10,9 @@ summary: 왼쪽 끝점에서 0 인 야코비 방정식의 해가 다시 0 이 �
 requires: [variational-functional, second-variation, legendre-condition, jacobi-equation, second-partial-derivatives, continuously-differentiable, extreme-value-theorem, intermediate-value-theorem, derivative-and-monotonicity, derivative-rules, maximum-of-finite-set]
 sources:
   - ref: lopez-molgado-vallejo-stationary-action
-    loc: "§3 Conjugate points, Definition 3.4 (p.9), §5 Sturmian Theory, Proposition 5.1 아래의 문단 (p.13)"
+    loc: "§3 Conjugate points, Definition 3.4 (p.9), §5 Sturmian Theory, Proposition 5.1 아래의 문단 (p.13), Theorem 5.4 (p.14), §6.1 (pp.14–15)"
     checked: original
-    note: "출처는 두 점 사이에서 0 이 되지 않고 두 점에서 0 인 해가 있을 때 두 점이 서로 켤레라 한다. 곧 이 항목의 첫 켤레점만 가리킨다. 이 항목은 사이에 다른 영점이 있어도 켤레점이라 한다. 왼쪽 끝점 가까이에 켤레점이 없다는 것은 p.13 에 있다. (3)의 양수인 해와의 동치는 이 항목에서 더한 것이다."
+    note: "출처는 두 점 사이에서 0 이 되지 않고 두 점에서 0 인 해가 있을 때 두 점이 서로 켤레라 한다. 곧 이 항목의 첫 켤레점만 가리킨다. 이 항목은 사이에 다른 영점이 있어도 켤레점이라 한다. 왼쪽 끝점 가까이에 켤레점이 없다는 것은 p.13 에 있다. (5)는 Theorem 5.4 와 견줄 수 있다. 출처는 u″ + ru = 0 꼴에서 r ≤ 0 이면 0 이 아닌 해의 영점이 많아야 하나라고 적는다. 예시 '조화진동자의 켤레점'은 §6.1 에서 감쇠가 없는 경우와 같은 대상이다. (3)의 증명은 이 항목에서 썼다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

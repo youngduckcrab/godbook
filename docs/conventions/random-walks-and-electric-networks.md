@@ -33,7 +33,7 @@
 | 유효 전도도, 유효저항 | $\operatorname{Ceff}(A, B)$, $\operatorname{Reff}(A, B) = 1/\operatorname{Ceff}(A, B)$ | 같은 항목. V 가 유한이면 A 와 B 를 맞바꾸어도 같다((3)). 원소 하나이면 Ceff(a, b) |
 | 벗어날 확률, 돌아올 확률 | $\operatorname{esc}_N$, $\operatorname{ret}_N$, $\operatorname{esc}(a, B)$, $\operatorname{ret}(a, B)$ | `escape-probability-and-effective-conductance`. 앞은 a 로 돌아오기 전에 B 에 닿을 확률 |
 | 방문 횟수의 기댓값 | $q^D_n(x, y)$, $G_D(x, y)$ | `voltage-and-expected-visits`. x 에서 출발해 D 를 벗어나기 전에 y 에 있는 횟수. **"그린 함수"라 부르지 않는다**(힐베르트 공간의 G_q, 편미분방정식의 𝔊). 매듭의 G_D(다이어그램의 그래프)와 다르다. [x = a] 는 참이면 1, 거짓이면 0 |
-| 에너지 | $\operatorname{En}(f)$, $\operatorname{En}(\theta)$ | `energy-on-a-network`. **함수의 에너지는 B 에서 상수인 함수에만** 정한다. En(θ) 는 저항을 곱해 더한다. 파동방정식의 𝔈, 디리클레 적분 𝔍, 동역학의 역학적 에너지와 다르다 |
+| 에너지 | $\operatorname{En}(f)$, $\operatorname{En}(\theta)$ | `energy-on-a-network`. **함수의 에너지는 B 에서 상수인 함수에만** 정한다. En(θ) 는 저항을 곱해 더한다. 파동방정식의 𝔈, 디리클레 적분 𝔍, 동역학의 역학적 에너지와 다르다. 덧셈 조합론의 덧셈 에너지 E₊(A, B)와 곱셈 에너지 E_×(A, B), 변분법 입문 `geodesics-as-extremals` 의 곡선의 에너지와도 다르다 |
 | 경로가 정하는 흐름 | $\theta_\omega$ | 같은 항목 (6). 단순 경로를 따라 1 |
 | 단락한 회로망 | $(W, c^\pi)$ | `rayleigh-monotonicity` (4). π : V → W 로 점을 붙인 것. V 는 유한 |
 | 층과 절단 | $\lambda$, $\mathbf{P}_k$, $S_k$, $S_k(o)$ | `cut-bound-for-effective-resistance`. 𝐏_k 는 층 k 와 k + 1 을 건너는 순서쌍, S_k 는 그 전도도의 합. S_k(o) 는 D_k(o) 에서 밖으로 나가는 전도도의 합. 대칭군 S_n 이 아니다 |

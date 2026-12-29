@@ -11,13 +11,17 @@ requires: [piecewise-c1-function, variational-functional, weak-and-strong-minimu
 proof: full
 sources:
   - ref: lopez-molgado-vallejo-stationary-action
-    loc: "§3 Conjugate points, Theorem 3.6과 증명 (pp.10–11), Lemma 3.5 (p.10), §5 Sturmian Theory, Proposition 5.1 아래의 문단 (p.13), 조건 (2c)가 있는 Theorem 2.6 (pp.4–5)"
+    loc: "§3 Conjugate points, Theorem 3.6과 증명 (pp.10–11), Lemma 3.5 (p.10), §5 Sturmian Theory, Proposition 5.1 아래의 문단 (p.13), 노름의 정의 (p.3), 조건 (2c)가 있는 Theorem 2.6 (pp.4–5)"
     checked: original
-    note: "(2)가 Theorem 3.6 이다. 출처는 P 를 P − σ 로 바꾼 방정식의 해가 σ 에 연속으로 의존한다는 정리로 둘째 변분이 도함수의 제곱의 적분의 σ 배 이상임을 얻는다. 이 항목은 그 정리 대신 야코비 방정식의 양수인 해 하나로 나누어 같은 꼴을 얻는다. 출처는 이어서 둘째 변분이 v 의 노름의 제곱의 상수배 이상이라고 적고 Theorem 2.6 을 쓴다. 노름이 함수와 도함수의 최댓값으로 잰 것이면 이 부등식은 성립하지 않는다. 높이를 고정한 도함수의 봉우리를 좁히면 적분은 0 으로 가지만 최댓값은 그대로이기 때문이다. 이 항목은 적분으로 잰 어림만 쓴다. (4)는 p.13 의 문단이 말하는 것이다."
+    note: "(2)가 Theorem 3.6 이다. 출처는 P 를 P − σ 로 바꾼 방정식의 해가 σ 에 연속으로 의존한다는 정리로 둘째 변분이 도함수의 제곱의 적분의 σ 배 이상임을 얻는다. 이 항목은 그 정리 대신 야코비 방정식의 양수인 해 하나로 나누어 같은 꼴을 얻는다. 출처는 이어서 둘째 변분이 v 의 노름의 제곱의 상수배 이상이라고 적고 Theorem 2.6 을 쓴다. 출처는 p.3 에서 노름을 함수와 도함수의 최댓값의 합으로 정한다. 적어 둔 상수는 v² 과 (v′)² 의 적분으로 잰 노름에서 나오는 것이고, 최댓값으로 잰 노름에서는 양수인 상수로 이 부등식이 성립하지 않는다. 높이를 고정한 도함수의 봉우리를 좁히면 적분은 0 으로 가지만 최댓값은 그대로이기 때문이다. 반례 '최댓값으로 재면 없는 하계'가 이것이다. 이 항목은 적분으로 잰 어림만 쓴다. (4)는 p.13 의 문단이 말하는 것이다."
   - ref: ferguson-history-of-calculus-of-variations
     loc: "Jacobi 절 (pp.16–17)"
     checked: original
     note: "역사와 맥락의 근거이다. 출처는 1836년의 이 조건을 증명 없이 진술한다."
+  - ref: chua-variational-principles
+    loc: "Jacobi condition for local minima 소절 (원고 1526–1588행)"
+    checked: original
+    note: "출처는 구간에서 0 이 되지 않는 야코비 방정식의 해가 있으면 끝점에서 0 인 0 아닌 방향에서 둘째 변분이 양수라는 것을 완전제곱으로 보이고, 짧은 구간에는 그런 해가 늘 있다고 적는다. (1)과 (4)에 해당한다. 출처는 둘째 변분이 양수라는 데서 바로 극소라고 결론짓고, 이 항목은 둘째 변분의 하계 (다)를 거친다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

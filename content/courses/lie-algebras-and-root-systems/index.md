@@ -6,10 +6,7 @@ level: undergrad
 order: 67
 track: 대수
 requires: [language-of-math, number-theory-intro, analysis-intro, riemann-integral, abstract-algebra, group-actions-and-sylow, group-theory-2, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, simplicial-homology-2, differential-geometry-of-curves, complex-numbers, complex-linear-algebra, polynomials-fields-and-galois, modules-over-euclidean-domains, representation-theory-of-finite-groups, representation-theory-2, topology-intro, multivariable-analysis, ring-theory-2, combinatorics-and-graphs, groebner-bases, quadratic-forms-and-hasse-minkowski, matrix-groups-and-lie-algebras]
-status: in-progress
-planned_units:
-  - 리 대수의 근계와 고전 리 대수
-  - 동형 정리와 분류
+status: complete
 ---
 
 두 행렬 $A$, $B$의 곱셈 순서를 바꾸면 $AB - BA$만큼 어긋납니다. 이 어긋남을 연산으로 삼은 벡터공간이 리 대수입니다. 강의 "행렬군과 리 대수 입문"은 회전군 같은 행렬군마다 리 대수를 하나씩 짝지었습니다. 이 강의는 군을 떠나 리 대수만 봅니다. 어떤 리 대수가 있고, 서로 어떻게 다를까요?

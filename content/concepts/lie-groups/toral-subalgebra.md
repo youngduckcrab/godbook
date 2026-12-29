@@ -10,9 +10,13 @@ summary: 모든 원소가 ad-대각화 가능인 부분 리 대수를 토랄 부
 requires: [dimension-over-a-field, span-and-independence-over-a-field, basis-extension-over-a-field, eigenvalue-over-a-field, invariant-subspace-over-a-field, internal-direct-sum-of-submodules, dual-space, lie-algebra, representation-of-a-lie-algebra, ideals-and-centralizers-in-a-lie-algebra, homomorphism-theorems-for-lie-algebras, solvable-lie-algebra, nilpotent-lie-algebra, engel-theorem, radical-of-a-lie-algebra, invariant-forms-and-the-killing-form, commuting-diagonalizable-maps-over-c, derivations-and-jordan-decomposition-in-semisimple-lie-algebras]
 sources:
   - ref: etingof-lie-groups
-    loc: "19절 Structure of semisimple Lie algebras, 19.1 Semisimple elements, Corollary 19.4, p.94; 19.2 Toral subalgebras, Definition 19.5 와 각주 11, Proposition 19.6 과 그 증명, p.95; 19.3 Cartan subalgebras, Example 19.9, p.95"
+    loc: "19절 Structure of semisimple Lie algebras, 19.1 Semisimple elements, Definition 19.2, Corollary 19.4, p.94; 19.2 Toral subalgebras, Definition 19.5 와 각주 11, Proposition 19.6 과 그 증명, p.95; 19.3 Cartan subalgebras, Example 19.9, Theorem 19.10 의 증명의 첫 부분, p.95"
     checked: original
-    note: "출처 Definition 19.5 는 가환이라는 것을 정의에 넣고, 각주 11 에서 원소가 모두 반단순인 유한차원 리 대수는 저절로 가환이라고 적는다. 이 항목은 가환을 정의에서 빼고 (2)에서 증명한다. 출처의 반단순 원소는 이 사이트의 ad-대각화 가능인 원소이다. Proposition 19.6 의 (i)–(iii)이 (5)이다. 출처는 L 이 반단순이고 형식이 비퇴화라고 하고, 이 항목은 아무 유한차원 리 대수의 킬링 형식에서 적는다. Corollary 19.4 가 (6)의 바탕이 되는 말이고 증명도 엥겔 정리를 쓰는 같은 길이다. 예 '대각합이 0인 3차 대각행렬' 은 Example 19.9 의 n = 3 인 경우와 같은 대상이다."
+    note: "출처 Definition 19.5 는 가환이라는 것을 정의에 넣고, 각주 11 에서 원소가 모두 반단순인 유한차원 리 대수는 저절로 가환이라고 적는다. 이 항목은 가환을 정의에서 빼고 (2)에서 증명한다. 출처의 반단순 원소(Definition 19.2)는 이 사이트의 ad-대각화 가능인 원소이다. Proposition 19.6 의 (i)–(iii)이 (5)이다. 출처는 L 이 반단순이고 형식이 비퇴화라고 하고, 이 항목은 아무 유한차원 리 대수의 킬링 형식에서 적는다. Corollary 19.4 가 (6)의 바탕이 되는 말이고 증명도 엥겔 정리를 쓰는 같은 길이다. 예 '대각합이 0인 3차 대각행렬' 은 Example 19.9 의 n = 3 인 경우와 같은 대상이다. Theorem 19.10 의 증명의 첫 부분은 극대성에서 반단순 부분이 토랄 부분대수에 든다는 것을 얻으며 (3)의 둘째 문장과 같은 논법이다."
+  - ref: geck-lie-algebras-and-chevalley-groups
+    loc: "Chapter 2, 2.1 Weights and weight spaces, Proposition 2.1.5, p.47–48, Proposition 2.1.7, p.48, Remark 2.1.11, p.51–52"
+    checked: original
+    note: "출처는 토랄 부분대수라는 이름을 쓰지 않고, 가환인 부분대수 h 에 대하여 g 가 h-diagonalisable 이라고 말한다. Proposition 2.1.5 가 (5)의 (i), Proposition 2.1.7 이 (5)의 (ii)에 해당한다. Remark 2.1.11 은 대각행렬로 된 부분대수가 이 조건을 만족한다는 것과, 대각성분이 서로 다른 원소가 하나 있으면 그 부분대수가 자기 자신을 중심화한다는 것을 적는다. 출처가 sl_n 에서 드는 행렬은 대각성분이 1, 2, …, n−1, −n(n−1)/2 이고, n = 3 이면 예 '대각합이 0인 3차 대각행렬' 과 같은 부분대수의 diag(1, 2, −3) 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
