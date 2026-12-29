@@ -1,6 +1,5 @@
 ---
 title: 두 제곱수의 합과 분할의 수의 크기
-title_en: Sums of two squares and the growth of the partition numbers
 summary: 야코비 삼중곱에서 수를 두 제곱수의 합으로 쓰는 방법의 수를 약수로 세는 야코비의 정리를 얻는다. 이어 형식적 무한곱에 복소수를 넣어도 되는 조건을 증명하고, 그것으로 모듈러 판별식과 세타 함수의 곱을 읽고, 분할의 개수의 로그를 √n 으로 나눈 수가 π√(2/3) 로 수렴한다는 것을 보인다.
 concepts:
   - two-squares-lambert-identity

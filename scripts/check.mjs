@@ -41,8 +41,17 @@ for (const c of concepts) {
 const PROVABLE = new Set(['theorem', 'lemma', 'proposition', 'corollary']);
 const KINDS = new Set(['definition', 'axiom', 'theorem', 'lemma', 'proposition', 'corollary', 'method']); // src/content.config.ts 의 KINDS 와 같게
 const LEVELS = new Set(['intro', 'undergrad', 'grad', 'research']); // src/content.config.ts 의 LEVELS 와 같게
+// 스키마는 모르는 필드가 있으면 빌드를 멈춘다. src/content.config.ts 의 필드와 같게 둔다.
+const onlyKeys = (file, data, keys) => { for (const k of Object.keys(data ?? {})) if (!keys.has(k)) err(file, `모르는 필드 '${k}'`); };
+const CONCEPT_KEYS = new Set(['title', 'title_en', 'aliases', 'kind', 'field', 'msc', 'level', 'summary', 'requires', 'proof', 'proof_note', 'sources', 'status', 'review_note', 'added', 'updated']);
+const CITE_KEYS = new Set(['ref', 'loc', 'checked', 'note']);
+const COURSE_KEYS = new Set(['title', 'title_en', 'summary', 'level', 'order', 'track', 'requires', 'status', 'planned_units']);
+const UNIT_KEYS = new Set(['title', 'summary', 'concepts']);
+const EXERCISE_KEYS = new Set(['written_by', 'status', 'sources', 'added']);
 for (const c of concepts) {
   const d = c.data;
+  onlyKeys(c.file, d, CONCEPT_KEYS);
+  for (const s of d.sources ?? []) onlyKeys(c.file, s, CITE_KEYS);
   const folder = c.file.split('/')[2];
   if (!KINDS.has(d.kind)) err(c.file, `kind '${d.kind}' 는 쓸 수 없다 (${[...KINDS].join(', ')})`);
   if (!LEVELS.has(d.level)) err(c.file, `level '${d.level}' 는 쓸 수 없다 (${[...LEVELS].join(', ')})`);
@@ -97,9 +106,11 @@ for (const course of courses) {
   // 값을 비운 planned_units: 는 null 이 되어 빌드가 멈춘다.
   if (course.data && 'planned_units' in course.data && !Array.isArray(course.data.planned_units)) err(course.file ?? course.id, 'planned_units 가 목록이 아니다 (없으면 [] 로 적는다)');
   if (!course.data) { err(course.file, '머리말이 없다'); continue; }
+  onlyKeys(course.file, course.data, COURSE_KEYS);
   for (const r of course.data.requires ?? []) if (!courseIds.has(r)) err(course.file, `선행 강의 '${r}' 가 없다`);
   const seen = new Set();
   for (const u of course.units) {
+    onlyKeys(u.file, u.data, UNIT_KEYS);
     if (!/^\d\d-[a-z0-9-]+$/.test(u.slug)) err(u.file, '단원 파일 이름은 01-이름.md 형식이어야 한다');
     for (const m of u.body.matchAll(WIKILINK)) if (!ids.has(m[1])) err(u.file, `링크 [[${m[1]}]] 의 대상이 없다`);
     if (/[$\\]/.test(u.data?.summary ?? '')) err(u.file, 'summary 에는 수식이나 LaTeX 명령을 쓸 수 없다');
@@ -139,6 +150,7 @@ for (const file of walk(path.join(CONTENT, 'exercises'), '.md')) {
   const course = courses.find((c) => c.units.some((u) => u.id === unit));
   if (!course) err(rel, `대응하는 단원 content/courses/${unit}.md 가 없다`);
   const { data, body } = readMd(file);
+  onlyKeys(rel, data, EXERCISE_KEYS);
   for (const s of data?.sources ?? []) if (!sources.has(s.ref)) err(rel, `출처 '${s.ref}' 가 없다`);
   if (data?.written_by && /claude-[a-z]+-?\d|sonnet|haiku|opus|fable/i.test(data.written_by)) err(rel, 'written_by 에 모델 이름을 쓰지 않는다(Claude 로 쓴다)');
   // 연습문제는 그 단원까지 배운 항목만 쓴다: 같은 강의의 뒤 단원 항목과, 선행 강의가 아닌 강의의 항목을 가리킬 수 없다.

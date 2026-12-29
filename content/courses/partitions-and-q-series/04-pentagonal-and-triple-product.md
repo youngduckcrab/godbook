@@ -1,6 +1,5 @@
 ---
 title: 오각수 정리와 야코비 삼중곱
-title_en: The pentagonal number theorem and the Jacobi triple product
 summary: 무한곱 (1 − q)(1 − q²)(1 − q³)⋯ 을 펼치면 오각수 자리에만 항이 남는다는 오일러의 정리를 프랭클린의 대합으로 증명하고, 분할의 개수와 약수의 합의 점화식을 얻는다. 이어 q-이항계수에서 야코비 삼중곱을 유한한 꼴로 먼저 증명한 뒤 극한을 취하고, 가우스의 제곱수와 삼각수 등식, 야코비의 세제곱 등식을 이끌어 낸다.
 concepts:
   - generalized-pentagonal-numbers

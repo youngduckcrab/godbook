@@ -1,6 +1,5 @@
 ---
 title: 라마누잔 합동식
-title_en: Ramanujan's congruences
 summary: 5n + 4, 7n + 5, 11n + 6 의 분할의 개수가 차례로 5, 7, 11 로 나누어떨어진다는 라마누잔의 합동식을 증명한다. 소수를 법으로 한 멱급수의 거듭제곱과 야코비의 세제곱 등식을 쓰고, 법 11 에서는 오각수 정리를 함께 쓴다. 끝으로 분할의 랭크를 정의하고 그 생성함수를 구한다.
 concepts:
   - power-series-congruences-modulo-a-prime

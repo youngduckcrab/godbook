@@ -1,6 +1,5 @@
 ---
 title: q-급수와 로저스–라마누잔 항등식
-title_en: q-Series and the Rogers–Ramanujan identities
 summary: 분모에 (1 − q)(1 − q²)⋯(1 − qᵏ)이 놓인 급수를 무한곱으로 더하는 공식들을 증명한다. 오일러의 두 q-급수, q-이항급수, 하이네의 변환 공식을 얻은 뒤, q-이항계수의 유한한 등식에서 극한을 취해 로저스–라마누잔 항등식과 그 분할의 정리를 증명한다.
 concepts:
   - euler-q-exponential-identities
