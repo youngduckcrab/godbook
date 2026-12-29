@@ -11,13 +11,17 @@ proof: full
 requires: [set, subset, function, mathematical-induction, real-number-arithmetic, order-properties-of-reals, absolute-value, power-of-a-real-number, square-root-exists, factorial, finite-product-of-reals, definition-of-pi, bernoulli-inequality, real-function-space, norm-in-inner-product-space, derivative, chain-rule, derivative-of-inverse-function, continuous-function, riemann-integral, antiderivative-and-integral-of-power, euclidean-metric-on-rn, open-ball, rn-identifications-and-concatenation, closed-box-in-rn, jordan-measurable-set, integral-over-a-jordan-measurable-set, volume-under-linear-map, riemann-integral-on-a-box, riemann-integral-on-a-box-in-low-dimensions, iterated-integrals-on-a-box, area-of-a-disc, polar-cylindrical-and-spherical-cubes, convex-set, bounded-convex-set-is-jordan-measurable]
 sources:
   - ref: mathlib4-geometry-of-numbers
-    loc: "VolumeOfBalls.lean 의 EuclideanSpace.volume_ball (304줄), EuclideanSpace.volume_closedBall (321줄), InnerProductSpace.volume_ball_of_dim_even (356줄), volume_ball_of_dim_odd (368줄)"
+    loc: "VolumeOfBalls.lean 의 EuclideanSpace.volume_ball (304줄), EuclideanSpace.volume_closedBall (321줄), InnerProductSpace.volume_ball_of_dim_even (356줄), volume_ball_of_dim_odd (368줄), volume_ball_fin_two (391줄), volume_ball_fin_three (401줄)"
     checked: original
-    note: "출처는 부피를 √π 의 n 제곱을 Γ(n/2 + 1) 로 나눈 값으로 적고, 짝수 차원 2k 와 홀수 차원 2k + 1 에서 각각 π^k/k! 과 2^{k+1}π^k/(2k + 1)!! 로 다시 적는다. 이중 계승 (2k + 1)!! 은 이 항목의 1 · 3 · … · (2k + 1) 이다. 형식 증명은 exp(−‖x‖^p) 의 적분과 감마함수로 계산하고, 이 항목은 좌표 두 개를 떼어 내는 점화식으로 유한한 상자 위의 리만 적분만 쓴다."
+    note: "출처는 부피를 √π 의 n 제곱을 Γ(n/2 + 1) 로 나눈 값으로 적고, 짝수 차원 2k 와 홀수 차원 2k + 1 에서 각각 π^k/k! 과 2^{k+1}π^k/(2k + 1)!! 로 다시 적는다. 이중 계승 (2k + 1)!! 은 이 항목의 1 · 3 · … · (2k + 1) 이다. 2 차원과 3 차원의 값은 따로 적혀 있고, 예시 '작은 차원의 값'의 표에도 있다. 형식 증명은 exp(−‖x‖^p) 의 적분과 감마함수로 계산하고, 이 항목은 좌표 두 개를 떼어 내는 점화식으로 유한한 상자 위의 리만 적분만 쓴다."
   - ref: peikert-lattices-in-cryptography
     loc: "Lecture 1, Minkowski's First Theorem 의 증명, lec01 - Introduction.tex:336–341"
     checked: original
     note: "반지름 √n 인 공이 [−1, 1]ⁿ 을 품는다는 것을 쓴다. 이것을 1/√n 배로 줄이면 이 항목의 (4)이다."
+  - ref: de-laat-vallentin-breakthrough-in-sphere-packing
+    loc: "2.1절 Lattice Packings, p.3"
+    checked: original
+    note: "반지름이 r₁/2 인 n 차원 공의 부피를 (r₁/2)ⁿπ^{n/2}/Γ(n/2 + 1) 로 적는다. 증명은 적지 않는다. (3)의 값을 감마함수로 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

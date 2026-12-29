@@ -11,9 +11,17 @@ proof: full
 requires: [real-function-space, matrix, matrix-product, matrix-vector-product, transpose, standard-inner-product, standard-basis, norm-in-inner-product-space, subspace, linear-combination-and-span, linear-independence, basis, dimension, dimension-of-subspace, independent-and-spanning-bounds, extension-to-a-basis, isomorphism, orthonormal-basis, orthonormal-basis-exists, orthogonal-map, positive-definite-matrix, square-root-exists, determinant, determinant-of-product, determinant-of-transpose, subgroup, lagrange-theorem, generated-submodule, independence-and-basis-of-modules, invertible-matrix-over-a-domain, subset-of-finite-set, compact-metric-closed-and-bounded, lattice-in-rn, discrete-subgroup-has-basis]
 sources:
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "1장의 격자의 정의와 Lemma(기저의 교환), chapter01-basics.tex:96–99, 215–243. 2장 The determinant of general lattices 절, chapter02-basis-reduction.tex:282–349. 2장 연습문제 3(a), chapter02-basis-reduction.tex:693–697"
+    loc: "1장의 격자의 정의와 Lemma(기저의 교환), chapter01-basics.tex:96–99, 215–240, 연습문제 1, chapter01-basics.tex:579–589. 2장 The determinant of general lattices 절, chapter02-basis-reduction.tex:282–347. 2장 연습문제 3(a), chapter02-basis-reduction.tex:693–697"
     checked: original
-    note: "출처는 ℝᵈ 의 이산 부분군을 모두 격자라 하고 그것이 생성하는 부분공간의 차원을 계수라 한다. 이 항목은 ℝⁿ 의 기저를 담는 것만 격자라 하는 이 사이트의 정의를 지키고, 부분공간을 밝혀 W 의 격자라 한다. 여부피의 식 √det(GᵀG) 와 그것이 기저에 따르지 않는다는 계산은 출처의 것이다. (5)는 연습문제 3(a)이고 출처에 풀이는 없다."
+    note: "출처는 ℝᵈ 의 이산 부분군을 모두 격자라 하고 그것이 생성하는 부분공간의 차원을 계수라 한다. 이 항목은 ℝⁿ 의 기저를 담는 것만 격자라 하는 이 사이트의 정의를 지키고, 부분공간을 밝혀 W 의 격자라 한다. 여부피의 식 √det(GᵀG) 와 그것이 기저에 따르지 않는다는 계산은 출처의 것이다. 직교변환이 여부피를 바꾸지 않는다는 것도 같은 절의 끝(343–347)에 있고 (3)의 (ii)에 해당한다. 부분격자의 지표가 행렬식의 비와 같다는 (4)는 1장 연습문제 1 이고, 그 (b)가 꽉 차지 않은 차원의 격자까지 넓히는 문제이다. (5)는 연습문제 3(a)이고 출처에 풀이는 없다."
+  - ref: peikert-lattices-in-cryptography
+    loc: "1강 Mathematical Background 절, 계수의 정의와 그 뒤의 문단, src/lec01 - Introduction.tex:115–123"
+    checked: original
+    note: "계수가 k 인 격자를 그것이 생성하는 부분공간으로 제한하고, 내적을 지키는 선형사상으로 그 부분공간을 ℝᵏ 로 옮길 수 있다고 적는다. (3)의 (i)과 (ii)를 쓰는 방법이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "1.6절 Lattices and their duals, Remark 1.62 와 Lemma 1.63, p.21"
+    checked: original
+    note: "한 격자가 다른 격자에 들어 있을 때 지표의 제곱으로 두 그람 행렬식을 잇고, 행렬식이 같으면 두 격자가 같다고 적는다. (4)와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

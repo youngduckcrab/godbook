@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "D₃, D₄, D₅ 가 격자 채우기 가운데 가장 좋다는 것이 증명되어 있다고 적고 다른 문헌을 가리킨다. 4 차원에서 이 문장은 (1)과 같은 뜻이다. 이 항목은 3 차원의 값과 모델 부등식에서 (1)을 얻는다."
   - ref: de-laat-vallentin-breakthrough-in-sphere-packing
-    loc: "표의 h₈ = 1 (Mordell, 1938) 줄, p.7"
+    loc: "2.4절 Theta Series and Modular Forms, 표의 h₈ = 1 (Mordell, 1938) 줄, p.7, 2.2절의 첫 문단, p.4"
     checked: original
-    note: "h_n 은 n 차원의 짝수 유니모듈러 격자의 개수를 나타낸다. 8 차원의 이야기이고, (3)은 6 차원 이하에서 짝수라는 조건 없이 여부피가 1 인 정수 격자를 다룬다."
+    note: "h_n 은 n 차원의 짝수 유니모듈러 격자의 개수를 나타낸다. 2.2절은 짝수 유니모듈러 격자가 처음 나오는 차원이 8 이라고 적는다. 확인 질문 '$6$차원 이하의 유니모듈러 격자가 짝수 격자일 수 있는가?'의 답이 여기에 포함된다. 표는 8 차원의 이야기이고, (3)은 6 차원 이하에서 짝수라는 조건 없이 여부피가 1 인 정수 격자를 다룬다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "6.2절 Lattices over ℤ, Example 6.14 a), p.78"
+    checked: original
+    note: "행렬식이 1 이고 2 ≤ n ≤ 5 이면 (4/3)^{(n−1)/2} < 2 에서 최솟값이 1 이고, 가장 짧은 벡터가 직교로 떨어져 나가므로 양의 정부호인 격자는 표준기저가 생성하는 격자와 등거리 동치라고 적는다. (3)과 (4)의 n ≤ 5 인 경우이고 증명의 길도 같다. 이 항목은 (2)의 더 작은 한계를 써서 n = 6 까지 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

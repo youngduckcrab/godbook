@@ -13,7 +13,11 @@ sources:
   - ref: cohn-packing-coding-ground-states
     loc: "3절 끝의 ℤⁿ 의 밀도, p.10, 4절의 D_n, p.11"
     checked: original
-    note: "정수점에 반지름 1/2 인 공을 놓은 밀도 π^{n/2}/((n/2)! 2ⁿ) 을 적고 분모의 계승 때문에 나쁘다고 적는다. (1)의 식과 같다. 4절에는 D_n 이 n ≥ 3 에서 ℤⁿ 보다 좋다고 적혀 있고, (3)이 이것을 포함한다."
+    note: "정수점에 반지름 1/2 인 공을 놓은 밀도 π^{n/2}/((n/2)! 2ⁿ) 을 적고 분모의 계승 때문에 나쁘다고 적는다. (1)의 식과 같다. 4절에는 D_n 이 n ≥ 3 에서 ℤⁿ 보다 좋다고 적혀 있고, (3)이 이것을 포함한다. n ≥ 6 이면 D_n 이 가장 조밀하지 않다는 말도 있고, 반례 '차원이 크면 좋지 않은 $\\mathfrak{L}(\\mathrm{D}_n)$'과 겹친다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "6.4절 Lattices over ℤ, continued, Example 6.20 a), b), pp.80–81"
+    checked: original
+    note: "A_n 의 행렬식이 n + 1 이고 D_n 이 ℤⁿ 에서 지표가 2 라는 것이 (2)의 분모이다. D₃ 과 A₃ 이 등거리 동치라는 말은 예시 '면심입방 격자의 두 모습'에서 쓰는 사실이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

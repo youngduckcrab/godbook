@@ -11,13 +11,17 @@ proof: full
 requires: [real-function-space, matrix, matrix-product, matrix-vector-product, matrix-of-a-linear-map, transpose, invertible-matrix, inverse-matrix-properties, self-adjoint-map, standard-basis, standard-inner-product, norm-in-inner-product-space, inner-product-space, subspace, basis, linear-map, linear-map-determined-by-basis, isomorphism, composition-of-linear-maps, orthonormal-basis, orthonormal-basis-exists, orthogonal-map, orthogonal-matrix, quadratic-form, positive-definite-matrix, determinant, determinant-of-product, determinant-of-transpose, determinant-and-invertibility, invertible-matrix-over-a-domain, equivalent-quadratic-forms, lattice-in-rn, lattice-in-a-subspace, dual-lattice]
 sources:
   - ref: peikert-lattices-in-cryptography
-    loc: "2강 Gram–Schmidt 절의 각주, src/lec02 - SVP, Gram--Schmidt, LLL.tex:194–198"
+    loc: "2강 Gram--Schmidt Orthogonalization 절의 각주, src/lec02 - SVP, Gram--Schmidt, LLL.tex:195–198"
     checked: original
     note: "그람 행렬 BᵀB 가 기저와 격자를 회전까지만 빼고 정한다는 말이 있다(증명 없음). (4)가 그 말의 정확한 꼴이고 증명은 이 항목이 적었다."
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "2장 The determinant of general lattices 절, chapter02-basis-reduction.tex:318–349"
+    loc: "2장 The determinant of general lattices 절, chapter02-basis-reduction.tex:318–332"
     checked: original
     note: "기저를 바꾸면 BᵀB 가 UᵀBᵀBU 꼴로 바뀐다는 (2)의 계산의 근거이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "3.1절 Minkowski reduced forms and successive minima, Lemma 3.3 뒤의 문단, p.34"
+    checked: original
+    note: "ℝⁿ 위의 양의 정부호 이차형식은 모두 ℝ 위에서 표준내적의 이차형식과 동치이므로 표준내적만 다루어도 된다고 적는다. (3)이 이 사실을 격자로 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

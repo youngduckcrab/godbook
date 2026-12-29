@@ -11,9 +11,17 @@ proof: full
 requires: [real-function-space, matrix, matrix-product, matrix-vector-product, transpose, standard-inner-product, norm-in-inner-product-space, cauchy-schwarz-inequality, orthogonal-vectors, subspace, linear-independence, linear-combination-and-span, basis, dimension, independent-and-spanning-bounds, orthonormal-list, orthonormal-basis, orthonormal-basis-exists, orthogonal-matrix, orthogonal-projection, orthogonal-complement, properties-of-orthogonal-projection, determinant, determinant-of-product, determinant-of-transpose, determinant-and-invertibility, block-triangular-determinant, generated-submodule, lattice-in-rn, lattice-in-a-subspace, basis-adapted-to-sublattice-flag, dual-lattice]
 sources:
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "2장 연습문제 3(a)–(c), chapter02-basis-reduction.tex:693–704. 4장 The dual lattice 절의 끝 문단과 연습문제 1, chapter04-dual-fourier.tex:126–136, 915–922"
+    loc: "2장 연습문제 3(a)–(c), chapter02-basis-reduction.tex:693–704. 4장 The dual lattice 절의 끝 문단과 연습문제 1, chapter04-dual-fourier.tex:128–136, 918–922"
     checked: original
     note: "(1)이 2장 연습문제 3 의 (b)와 (c)이고, 출처는 풀이를 싣지 않았다. (3)의 (iii)은 4장 연습문제 1 의 한 방향이고, 이웃한 초평면의 거리가 1/‖y‖ 라는 것은 4장 본문에 증명 없이 적혀 있다. 이 항목의 증명은 자른 것의 ℤ-기저를 전체의 ℤ-기저로 늘린 뒤 두 부분공간의 정규직교 기저로 행렬식을 블록 위삼각행렬로 만든다."
+  - ref: hahnle-lattices-and-convex-bodies
+    loc: "1장 The existence of bases 절, 안쪽의 Lemma 와 증명, chapter01-basics.tex:487–534"
+    checked: original
+    note: "원시 벡터 하나에 수직인 부분공간으로 격자를 사영하면 다시 격자가 된다는 것을 증명한다. dim W = 1 인 (1)의 (i)이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "2장 Theorem 2.16 b), pp.29–30, 3.1절 Theorem 3.9 의 증명, p.36"
+    checked: original
+    note: "직교하는 두 부분공간으로 나눌 때 한쪽으로 자른 격자와 다른 쪽으로 사영한 격자의 행렬식의 곱이 전체의 행렬식이라는 것이다. 자른 것의 기저를 전체의 기저로 늘리고, 나머지 벡터를 그 사영으로 바꾸는 행렬식이 1 인 선형사상을 쓴다. (1)의 (ii)와 같다. 정리는 내적의 값이 정수인 격자에서 진술하고, Theorem 3.9 의 증명에서 이 부분에는 그 조건이 필요하지 않다고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -10,13 +10,17 @@ summary: "격자의 점을 중심으로 하고 반지름이 같은 열린 공들
 requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, triangle-inequality-for-norm, set-operations, subset-of-finite-set, power-of-a-real-number, real-power, volume-under-linear-map, lattice-in-rn, successive-minima, open-ball, jordan-measurable-set, volume-of-the-n-ball, hermite-constant, gram-matrix-of-a-lattice, jordan-measurable-set-operations, limit-of-sum-and-product, squeeze-lemma, gauss-reduced-basis-in-the-plane]
 sources:
   - ref: cohn-packing-coding-ground-states
-    loc: "4절 Constructions 의 처음, packing radius 와 격자 채우기의 밀도, p.10"
+    loc: "1절 Introduction, 밀도의 정의, p.5, 4절 Constructions 의 처음, packing radius 와 격자 채우기의 밀도, p.10"
     checked: original
-    note: "가장 짧은 0 이 아닌 벡터의 길이의 절반을 격자의 packing radius 라 하고, 격자 채우기에는 기본 칸 하나에 공이 하나씩 있으므로 밀도가 공과 칸의 부피의 비라고 적는다. 이 항목은 이 비로 밀도를 정하고, 큰 공 안에서 덮인 부피의 비의 극한이 되는 것을 (2)에서 증명한다."
+    note: "가장 짧은 0 이 아닌 벡터의 길이의 절반을 격자의 packing radius 라 하고, 격자 채우기에는 기본 칸 하나에 공이 하나씩 있으므로 밀도가 공과 칸의 부피의 비라고 적는다. 1절은 일반 채우기의 밀도를 반지름 r 인 공에서 덮인 부분의 비의 극한으로 다룬다. 이 항목은 이 비로 밀도를 정하고, 큰 공 안에서 덮인 부피의 비의 극한이 되는 것을 (2)에서 증명한다."
   - ref: schulze-pillot-quadratic-forms
     loc: "3.4절 Extreme forms and sphere packings, Remark 3.33 b), p.47"
     checked: original
-    note: "가장 짧은 벡터의 길이가 1 이 되도록 놓은 격자에서 공이 기본 평행체 안에서 차지하는 부피를 적고, 행렬식이 가장 작은 격자가 가장 조밀한 격자 채우기를 준다고 적는다. (4)가 에르미트 상수로 적은 같은 관계이다."
+    note: "가장 짧은 벡터의 길이가 1 이 되도록 놓은 격자에서 반지름이 1/2 인 공의 부피를 그람 행렬식의 제곱근으로 나눈 값을 적고, 행렬식이 가장 작은 격자가 가장 조밀한 격자 채우기를 준다고 적는다. (4)가 에르미트 상수로 적은 같은 관계이다."
+  - ref: de-laat-vallentin-breakthrough-in-sphere-packing
+    loc: "2.1절 Lattice Packings, pp.2–3"
+    checked: original
+    note: "격자가 정하는 채우기의 밀도를 반지름이 가장 짧은 벡터의 길이의 절반인 공의 부피와 ℝⁿ/L 의 부피의 비로 정한다. 이 항목의 δ(𝔏)과 같은 식이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

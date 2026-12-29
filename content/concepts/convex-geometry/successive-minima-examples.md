@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "대각선 성분이 1 과 3 인 평면의 격자에서 λ₁ = 1, λ₂ = 3 이라고 적는다. (1)의 특별한 경우이다."
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "4장 연습문제, chapter04-dual-fourier.tex:930–940"
+    loc: "4장 연습문제 4, chapter04-dual-fourier.tex:930–940"
     checked: original
     note: "(b)는 성분의 홀짝이 모두 같은 정수점의 격자(parity lattice)가 d ≥ 5 이면 노름이 λ_j 인 벡터들로 된 기저를 갖지 않음을 보이는 문제이다. 이 격자는 (2)의 격자를 2 배로 늘인 것이다. (a)는 2 차원에서는 그런 기저가 늘 있음을 보이는 문제이다."
   - ref: henk-successive-minima-and-lattice-points
     loc: "1절, Theorem 1.3 뒤의 문단 (p.2)"
     checked: original
     note: "ℤ^d 와 좌표축에 평행한 상자에서 둘째 정리의 등호가 성립한다고 적는다. (3)의 (i)이 이것이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "3.1절 Minkowski reduced forms and successive minima, Example 3.13 a), p.40"
+    checked: original
+    note: "ℝ⁵ 에서 (2)의 격자를 든다. 다섯 연속 최소가 모두 같고, e₁, …, e₄ 와 (1/2, …, 1/2) 로 된 민코프스키 축소 기저의 마지막 벡터는 그보다 길다고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,17 @@ proof: full
 requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists, real-power, greatest-common-divisor, divisibility, determinant, lattice-in-rn, successive-minima, gauss-reduced-basis-in-the-plane, reduced-binary-quadratic-forms, hermite-constant, root-lattices-a-and-d, hermite-constant-in-dimension-four-and-small-unimodular-lattices, sum-of-two-squares-theorem]
 sources:
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "2장 Reduced bases 절의 처음, 두 벡터를 번갈아 줄이는 그림과 설명, chapter02-basis-reduction.tex:145–181"
+    loc: "2장 Reduced bases 절의 처음, 두 벡터를 번갈아 줄이는 그림과 설명, chapter02-basis-reduction.tex:146–180"
     checked: original
     note: "한 벡터에서 다른 벡터의 정수배를 빼고 둘의 순서를 바꾸는 과정을 다른 기저로 그려 보인다. (1)은 같은 과정을 성분이 더 큰 기저에 쓴 것이다."
+  - ref: hahnle-lattices-and-convex-bodies
+    loc: "1장 Applying Minkowski's theorem 절, chapter01-basics.tex:393–427"
+    checked: original
+    note: "홀수인 소수가 두 제곱수의 합인 것은 4 로 나눈 나머지가 1 일 때라는 정리를 볼록체 정리로 증명한다. (3)은 m² + 1 의 약수에 대한 말이고, 이 항목은 축소형식으로 증명한다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "6.3절, Corollary 6.16 a), p.79"
+    checked: original
+    note: "어떤 정수가 두 제곱수의 합인지, 서로소인 두 제곱수의 합인지를 소인수로 가르는 오일러의 정리이다. (3)과 반례 '$m^2 + 1$의 약수가 아닌 두 제곱수의 합'이 다루는 것과 겹친다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

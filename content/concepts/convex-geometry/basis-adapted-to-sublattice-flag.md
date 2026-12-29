@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "(1)의 앞부분, 곧 처음 i 개의 생성이 같은 기저가 있다는 것을 다른 책을 가리키며 증명 없이 쓴다. 이 항목은 v_i 의 계수가 가장 작은 양수인 원소를 차례로 고르는 증명을 적었고, 부분공간의 격자에 대하여 진술한다."
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "1장 The existence of bases 절, Lemma(격자의 기저의 존재), chapter01-basics.tex:460–565"
+    loc: "1장 The existence of bases 절, Lemma(격자의 기저의 존재), chapter01-basics.tex:460–567"
     checked: original
-    note: "원시 벡터를 0 과 1 사이의 실수를 곱하면 격자에 들지 않는 원소로 정하고, 원시 벡터 b₁ 에 수직인 부분공간으로 사영하는 귀납으로 b₁ 에서 시작하는 기저를 만든다. 이 항목은 원시 벡터를 자연수 배로 정하고 (3)의 (i)에서 이것이 span(v) 로 자른 것이 ℤv 라는 조건과 같음을 보인다."
+    note: "원시 벡터를 0 과 1 사이의 실수를 곱하면 격자에 들지 않는 원소로 정하고, 원시 벡터 b₁ 에 수직인 부분공간으로 사영하는 귀납으로 b₁ 에서 시작하는 기저를 만든다. 원시 벡터의 예로 가장 짧은 벡터를 드는데, 이것이 (3)의 (iii)이다. 이 항목은 원시 벡터를 자연수 배로 정하고 (3)의 (i)에서 이것이 span(v) 로 자른 것이 ℤv 라는 조건과 같음을 보인다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "3.1절 Minkowski reduced forms and successive minima, Lemma 3.3 의 증명, p.34"
+    checked: original
+    note: "정수점 x 와 앞쪽의 표준기저 벡터들이 ℤⁿ 의 원시 부분격자를 생성하는 것은 뒤쪽 성분들의 최대공약수가 1 일 때라고 적는다. 앞쪽 벡터가 없는 경우가 M = ℤⁿ 에서의 (3)의 (iv)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,9 @@ proof: full
 requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, square-root-exists, floor-function, power-of-a-real-number, real-power, even-and-odd, archimedean-property, prime-number, lattice-in-rn, successive-minima, volume-of-the-n-ball, hermite-constant, lattice-packing-density, lattices-from-lines-modulo-p, counting-and-volume, limit-of-sum-and-product, set-of-primes-is-infinite, densest-lattice-packings-in-low-dimensions]
 sources:
   - ref: cohn-packing-coding-ground-states
-    loc: "6절, Proposition 6.1 과 그 앞의 문단, p.14"
+    loc: "6절, Proposition 6.1 과 그 앞의 문단, p.14, 3절, Proposition 3.1, p.9"
     checked: original
-    note: "ℝⁿ 의 공 채우기의 밀도가 2·2⁻ⁿ 이상이라는 명제이다. 부피가 2 인 공과 지겔의 평균값 정리를 쓰고, 0 이 아닌 격자점의 개수가 짝수라는 것으로 인수 2 를 얻는다. 짝수라는 생각은 이 항목도 같다. 이 항목은 증명 없이 적힌 지겔의 평균값 정리 대신 소수를 법으로 한 유한 개의 격자에 걸친 평균을 쓰고, 부피가 2 보다 작은 공만 다루어 최대 밀도인 상한의 한계를 얻는다."
+    note: "ℝⁿ 의 공 채우기의 밀도가 2·2⁻ⁿ 이상이라는 명제이다. 부피가 2 인 공과 지겔의 평균값 정리를 쓰고, 0 이 아닌 격자점의 개수가 짝수라는 것으로 인수 2 를 얻는다. 짝수라는 생각은 이 항목도 같다. 이 항목은 지겔의 평균값 정리 대신 소수를 법으로 한 유한 개의 격자에 걸친 평균을 쓰고, 부피가 2 보다 작은 공만 다루어 최대 밀도인 상한의 한계를 얻는다. Proposition 3.1 은 공을 더 넣을 수 없는 채우기의 밀도가 2⁻ⁿ 이상이라는 것이다. 확인 질문 '증명에서 개수가 짝수라는 것을 쓰지 않으면 어떤 결론을 얻는가?'의 한계와 수가 같지만, 격자 채우기로 좁히지 않은 말이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

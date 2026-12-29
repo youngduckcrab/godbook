@@ -11,9 +11,13 @@ proof: full
 requires: [real-number-arithmetic, square-root-exists, real-power, lattice-packing-density, root-lattices-a-and-d, square-and-hexagonal-lattices, volume-of-the-n-ball, hermite-constant, gauss-reduced-basis-in-the-plane, hermite-constant-in-dimension-three, hermite-constant-in-dimension-four-and-small-unimodular-lattices]
 sources:
   - ref: cohn-packing-coding-ground-states
-    loc: "4절 Constructions, D_n 을 정한 뒤의 문단, p.11"
+    loc: "1절, Exercise 1.1 과 그 앞의 문단, pp.5–6, 4절 Constructions, D_n 을 정한 뒤의 문단, p.11, 키싱 수의 문단, p.12"
     checked: original
-    note: "D₃, D₄, D₅ 가 그 차원에서 가장 조밀한 격자 채우기임이 증명되어 있다고 적고 다른 문헌을 가리킨다. 이 항목은 5 차원을 다루지 않는다."
+    note: "D₃, D₄, D₅ 가 그 차원에서 가장 조밀한 격자 채우기임이 증명되어 있다고 적고 다른 문헌을 가리킨다. 이 항목은 5 차원을 다루지 않는다. Exercise 1.1 은 육각 격자의 층을 조밀하게 쌓는 방법이 셀 수 없이 많음을 보이라는 문제이고, 반례 '같은 밀도의 격자가 아닌 채우기'와 겹친다. 키싱 수가 2, 3, 4 차원에서 6, 12, 24 라는 말은 확인 질문 '육각 격자의 채우기에서 원 하나는 몇 개의 원과 맞닿는가?'의 세 수와 같다."
+  - ref: de-laat-vallentin-breakthrough-in-sphere-packing
+    loc: "1절 Introduction, p.1, 2.1절 Lattice Packings, p.2"
+    checked: original
+    note: "육각 격자의 원 채우기가 평면의 모든 채우기 가운데 가장 조밀하다는 투에의 정리와 3 차원의 케플러 추측의 역사를 적고, 1, 2, 3 차원에서 가장 조밀한 채우기를 주는 격자의 기저를 든다. 증명은 적지 않는다. 격자 채우기로 좁힌 것이 (1), (2), (3)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,9 @@ proof: full
 requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists, floor-function, basis, norm-in-inner-product-space, subspace, standard-inner-product, cauchy-schwarz-inequality]
 sources:
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "4장 Successive minima and covering radius 절, covering radius 의 정의와 그 뒤의 문단, chapter04-dual-fourier.tex:152–166"
+    loc: "4장 Successive minima and covering radius 절, covering radius 의 정의와 그 뒤의 문단과 Example, chapter04-dual-fourier.tex:144–183"
     checked: original
-    note: "공간의 점에서 격자까지의 거리의 최댓값을 covering radius 로 정한다. 이 항목의 (2)는 평면 격자의 covering radius 가 삼각형의 외접원의 반지름 이하라는 것이다. 외접원과의 관계는 이 문단에 나오지 않는다."
+    note: "공간의 점에서 격자까지의 거리의 최댓값을 covering radius 로 정한다. 이 항목의 (2)는 평면 격자의 covering radius 가 삼각형의 외접원의 반지름 이하라는 것이다. Example 은 대각선 성분이 1 과 3 인 격자의 covering radius 가 √10/2 라고 적고, 격자에서 가장 먼 점 p 를 중심으로 하는 원을 그린다. v₁ = (1, 0), v₂ = (0, 3) 에서 (1)의 식이 주는 ρ 와 같은 값이고, 확인 질문 '$v_1$과 $v_2$가 수직이면 $o$는 어디에 있는가?'의 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

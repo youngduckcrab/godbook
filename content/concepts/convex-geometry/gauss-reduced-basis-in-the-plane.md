@@ -11,11 +11,11 @@ proof: full
 requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, floor-function, subset-of-finite-set, linear-combination-and-span, basis, norm-in-inner-product-space, positive-definite-matrix, lattice-in-a-subspace, standard-inner-product, successive-minima, square-and-hexagonal-lattices, hermite-constant, discrete-subgroup-has-basis, gram-matrix-of-a-lattice, lattice-examples, orthogonal-map, translation-lattice-and-point-group, plane-isometries-in-matrix-form]
 sources:
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "2장 Reduced bases 절, 2차원 격자의 reduced basis 의 정의와 그 뒤의 Fact, chapter02-basis-reduction.tex:181–230"
+    loc: "2장 Reduced bases 절, 2차원 격자의 reduced basis 의 정의와 그 뒤의 Fact, chapter02-basis-reduction.tex:181–229, 연습문제 2(a), chapter02-basis-reduction.tex:685–686"
     checked: original
-    note: "|μ₁₂| ≤ 1/2 이고 ‖b₁‖ ≤ ‖b₂‖ 인 ℤ-기저를 reduced 라 하고, b₁ 이 가장 짧은 벡터임을 보이기는 어렵지 않다고 적는다. μ₁₂ = ⟨b₁, b₂⟩/‖b₁‖² 이므로 이 항목의 조건과 같다. Fact 의 ‖b₂*‖ ≥ √(3/4)‖b₁‖ 는 (3)의 약한 꼴이다."
+    note: "|μ₁₂| ≤ 1/2 이고 ‖b₁‖ ≤ ‖b₂‖ 인 ℤ-기저를 reduced 라 하고, b₁ 이 가장 짧은 벡터임을 보이기는 어렵지 않다고 적으며, 그것을 연습문제 2(a)로 낸다. (2)의 앞부분이다. μ₁₂ = ⟨b₁, b₂⟩/‖b₁‖² 이므로 이 항목의 조건과 같다. Fact 의 ‖b₂*‖ ≥ √(3/4)‖b₁‖ 는 (3)의 약한 꼴이다."
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "4장 연습문제 (a), chapter04-dual-fourier.tex:930–940"
+    loc: "4장 연습문제 4(a), chapter04-dual-fourier.tex:930–933"
     checked: original
     note: "2 차원 격자에는 노름이 차례로 λ₁, λ₂ 인 ℤ-기저가 늘 있음을 보이는 문제이다. (1)과 (2)에 해당한다."
   - ref: schulze-pillot-quadratic-forms

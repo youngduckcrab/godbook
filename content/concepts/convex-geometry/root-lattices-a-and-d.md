@@ -13,7 +13,15 @@ sources:
   - ref: cohn-packing-coding-ground-states
     loc: "1강 4절의 D_n 의 정의 (p.11)와 그 채우기의 반지름을 적은 문장 (pp.11–12), 연습문제 4.2 (p.12)"
     checked: original
-    note: "D_n 을 성분의 합이 짝수인 정수점 전체로 정하고, 𝟎 에 가장 가까운 격자점의 거리가 √2 라고 적는다. 연습문제 4.2 는 D_n 의 가장 짧은 벡터를 묻는다. 𝔏(Aₙ)의 여부피는 합이 0 인 초평면이 ℤⁿ⁺¹ 의 원시 벡터 (1, …, 1)에 수직이라는 것으로 구했다."
+    note: "D_n 을 성분의 합이 짝수인 정수점 전체로 정하고, 𝟎 에 가장 가까운 격자점의 거리가 √2 라고 적는다. 연습문제 4.2 는 D_n 의 가장 짧은 벡터를 묻는다. 연습문제의 바로 앞 문단은 공 하나에 닿는 공의 최대 개수가 3 차원에서 12, 4 차원에서 24 라고 적고, 연습문제는 D_n 의 가장 짧은 벡터가 이 배치를 준다고 적는다. 예시 '$\\mathfrak{L}(\\mathrm{D}_3)$의 가장 짧은 원소 열두 개'가 3 차원의 배치이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "6.4절 Lattices over ℤ, continued, Example 6.20 a), b), pp.80–81, 3.1절 Example 3.13 b), p.40"
+    checked: original
+    note: "A_n 의 행렬식이 n + 1 이라는 것을 A_n 이 ℤⁿ⁺¹ 에서 (1, …, 1)에 수직인 부분이라는 것으로 얻는다. (2)의 증명도 같은 길이다. D_n 은 ℤⁿ 에서 지표가 2 이고, D₃ 은 A₃ 과 등거리 동치라고 적는다. (2)와 (5)에 해당한다. Example 3.13 b)는 (1)의 n = 4 인 ℤ-기저로 D₄ 를 정한다."
+  - ref: peikert-lattices-in-cryptography
+    loc: "1강 Mathematical Background 절의 격자의 예, src/lec01 - Introduction.tex:78"
+    checked: original
+    note: "성분의 합이 짝수인 정수점 전체를 checkerboard 격자라 부른다. 𝔏(Dₙ)과 같은 집합이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

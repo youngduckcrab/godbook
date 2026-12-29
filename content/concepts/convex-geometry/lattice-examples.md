@@ -11,13 +11,17 @@ proof: full
 requires: [real-function-space, matrix, matrix-product, matrix-vector-product, transpose, standard-basis, standard-inner-product, norm-in-inner-product-space, subspace, orthogonal-matrix, determinant, positive-definite-matrix, finite-product-of-reals, diagonalizable, translation-lattice-and-point-group, plane-isometries-in-matrix-form, square-and-hexagonal-lattices, lattice-in-rn, lattice-in-a-subspace, basis-adapted-to-sublattice-flag, dual-lattice, gram-matrix-of-a-lattice, sections-and-projections-of-a-lattice, integral-and-unimodular-lattices, root-lattices-a-and-d]
 sources:
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "4장 Successive minima and covering radius 절의 두 Example, chapter04-dual-fourier.tex:169–187, 244–258"
+    loc: "4장 Successive minima and covering radius 절의 두 Example, chapter04-dual-fourier.tex:167–183, 243–255"
     checked: original
-    note: "대각행렬로 정한 ℝ² 의 격자의 쌍대 격자와 가장 짧은 벡터의 길이를 적는다. (2)의 n = 2 인 경우이다."
+    note: "대각행렬로 정한 ℝ² 의 격자의 쌍대 격자와 가장 짧은 벡터의 길이를 적는다. (2)의 n = 2 인 경우이다. 앞의 Example 의 격자는 확인 질문 '(2)에서 $a_1 = 1$, $a_2 = 3$이면 $\\mathfrak{L}^{*}$에서 $\\mathfrak{L}$의 지표는 얼마인가?'의 격자와 같다."
   - ref: peikert-lattices-in-cryptography
-    loc: "1강 Lemma(두 기저가 같은 격자를 정하는 조건)와 그 앞 문단, src/lec01 - Introduction.tex:150–171"
+    loc: "1강 Lemma(두 기저가 같은 격자를 정하는 조건)와 그 앞 문단, src/lec01 - Introduction.tex:149–172"
     checked: original
-    note: "한 격자의 여러 기저가 모두 유니모듈러 행렬로 이어진다는 것과, 기저가 여럿이라는 것이 암호에 쓰인다는 말이 있다. (4)의 기저는 이 사이트가 골랐다."
+    note: "한 격자의 여러 기저가 모두 유니모듈러 행렬로 이어진다는 것과, 기저가 여럿이라는 것이 암호에 쓰인다는 말이 있다. ℤⁿ 의 기저가 바로 유니모듈러 행렬이라는 Corollary(169–172)를 행렬식이 1 인 2 차 행렬에 쓴 것이 (4)이다."
+  - ref: de-laat-vallentin-breakthrough-in-sphere-packing
+    loc: "2.1절 Lattice Packings, 세 격자의 기저, p.2"
+    checked: original
+    note: "2 차원에서 가장 조밀한 격자를 (2, 0)과 (−1, √3)으로 정한다. (3)에서 c = 2 인 육각 격자의 ℤ-기저 v, Rt(2π/3)v 와 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

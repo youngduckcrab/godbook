@@ -11,13 +11,17 @@ proof: full
 requires: [real-function-space, matrix, matrix-product, matrix-vector-product, transpose, invertible-matrix, inverse-matrix-properties, matrix-of-a-linear-map, invertible-linear-maps, standard-inner-product, orthogonal-matrix, determinant, determinant-of-product, determinant-of-transpose, determinant-and-invertibility, subgroup, lagrange-theorem, lattice-in-rn]
 sources:
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "4장 The dual lattice 절의 정의와 Lemma, Corollary, chapter04-dual-fourier.tex:48–124"
+    loc: "4장 The dual lattice 절의 정의와 Lemma, Corollary, chapter04-dual-fourier.tex:48–126, 연습문제 2, chapter04-dual-fourier.tex:924"
     checked: original
-    note: "정의와 (1)–(4)의 근거이다. Corollary 의 증명은 연습문제로 남아 있어 이 항목이 적었다. 배율은 α > 0 에서 말하는데 이 항목은 0 이 아닌 실수로 넓혔다."
+    note: "정의와 (1)–(4)의 근거이다. Corollary 의 증명은 연습문제 2 로 남아 있어 이 항목이 적었다. 배율은 α > 0 에서 말하는데 이 항목은 0 이 아닌 실수로 넓혔다."
   - ref: peikert-lattices-in-cryptography
-    loc: "9강 Properties of the Dual Lattice 소절, src/lec09 - Fourier, Gaussians.tex:87–139"
+    loc: "9강 Definitions 소절의 쌍대 격자의 정의, src/lec09 - Fourier, Gaussians.tex:88–97, Properties of the Dual Lattice 소절의 앞의 세 Claim, src/lec09 - Fourier, Gaussians.tex:107–143"
     checked: original
     note: "Bᵀ 의 역행렬이 쌍대 격자의 기저라는 것과 두 번 쌍대, 행렬식의 역수를 증명한다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "1.6절 Lattices and their duals, Definition 1.58 (p.21), Lemma 1.64 (p.22)"
+    checked: original
+    note: "정역 위의 격자에서 쌍대 격자를 정하고, 두 번 쌍대를 취하면 처음 격자가 된다는 것, 포함관계가 뒤집힌다는 것, 행렬식이 역수가 된다는 것을 적는다. 차례로 (3), (5)의 첫 문장, (2)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -13,13 +13,13 @@ sources:
   - ref: henk-successive-minima-and-lattice-points
     loc: "1절, Theorem 1.2 와 그 뒤의 문장 (p.2)"
     checked: original
-    note: "(1)과 같은 진술이다. 출처는 원래의 책을 가리키고 증명을 적지 않으며, 부피가 2^d det Λ 이상이면 0 이 아닌 격자의 점이 있다는 정리가 여기에서 나온다는 것을 적는다. 이 항목은 거꾸로 볼록체 정리에서 (1)을 끌어낸다."
+    note: "(1)과 같은 진술이다. 출처는 원래의 책을 가리키고 증명을 적지 않으며, 부피가 2^d det Λ 이상이면 0 이 아닌 격자의 점이 있다는 정리가 여기에서 나온다는 것을 적는다. 이 항목은 거꾸로 볼록체 정리에서 (1)을 끌어낸다. Theorem 1.3 뒤의 문장은 ℤ^d 와 좌표축에 평행한 상자에서 둘째 정리의 등호가 성립한다고 적는데, 정육면체를 잡으면 예시 '$1$차원과 정육면체에서의 등호'의 뒷부분이 된다."
   - ref: peikert-lattices-in-cryptography
     loc: "Lecture 1, Corollary [Minkowski's First Theorem] 과 그 증명과 뒤의 문단, lec01 - Introduction.tex:329–348"
     checked: original
-    note: "공의 경우의 마지막 부등식 λ₁ ≤ √n det(L)^{1/n} 을 여부피가 1 인 격자로 줄인 뒤, 반지름 √n 인 공이 정육면체 [−1, 1]ⁿ 을 품는다는 것으로 증명한다. 뒤의 문단에서 공의 부피를 더 정확히 쓰면 상수가 좋아진다는 것과, 여부피가 1 인데 λ₁ 이 2^{−100} 인 평면의 격자를 적는다. 이 항목의 예시 '여부피가 1 이고 아주 짧은 벡터를 가진 격자'가 같은 꼴이다."
+    note: "공의 경우의 마지막 부등식 λ₁ ≤ √n det(L)^{1/n} 을 여부피가 1 인 격자로 줄인 뒤, 반지름 √n 인 공이 정육면체 [−1, 1]ⁿ 을 품는다는 것으로 증명한다. 뒤의 문단에서 공의 부피를 더 정확히 쓰면 상수가 좋아진다는 것과, 여부피가 1 인데 λ₁ 이 2^{−100} 인 평면의 격자를 적는다. 이 항목의 반례 '여부피가 $1$이고 아주 짧은 벡터를 가진 격자'가 같은 꼴이다."
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "4장 연습문제, chapter04-dual-fourier.tex:945–950"
+    loc: "4장 연습문제 6(a), chapter04-dual-fourier.tex:945–949"
     checked: original
     note: "공의 경우의 첫째 부등식 λ₁ ≤ 2(det Λ/V_d)^{1/d} 를 보이는 문제이다."
 status: reviewed

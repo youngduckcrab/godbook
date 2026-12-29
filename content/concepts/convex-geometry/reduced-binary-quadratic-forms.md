@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "n 차원의 비퇴화 정수 대칭행렬에 대한 결과이다. 모든 행렬은 에르미트 축소 행렬과 정수 동치이고, 행렬식을 정하면 정수 성분의 에르미트 축소 행렬은 유한 개이다. 이 항목의 (3)은 두 변수이고 양의 정부호인 경우에 해당하며, 행렬식이 1 인 정수행렬만 쓰고 직접 계산으로 증명한다."
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "2장 Reduced bases 절, 2차원 격자의 reduced basis 의 정의, chapter02-basis-reduction.tex:181–187"
+    loc: "2장 Reduced bases 절, 2차원 격자의 reduced basis 의 정의, chapter02-basis-reduction.tex:181–188"
     checked: original
     note: "축소의 두 부등식 |b| ≤ a ≤ c 는 이 정의를 그람 행렬의 성분으로 적은 것이다. 경계에서 b ≥ 0 으로 정하는 조건은 이 정의에 없다."
 status: reviewed

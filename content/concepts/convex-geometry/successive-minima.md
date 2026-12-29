@@ -11,17 +11,29 @@ proof: full
 requires: [set, subset, function, finite-set, subset-of-finite-set, maximum-of-finite-set, well-ordering-principle, mathematical-induction, real-number-arithmetic, order-properties-of-reals, absolute-value, power-of-a-real-number, upper-bound-and-supremum, real-function-space, norm-in-inner-product-space, subspace, linear-combination-and-span, linear-independence, basis, dimension, dimension-of-subspace, independent-and-spanning-bounds, independent-list-extension, linear-map, invertible-linear-maps, orthogonal-map, orthogonal-matrix, matrix-vector-product, matrix-of-a-linear-map, determinant, euclidean-metric-on-rn, open-ball, open-set-in-metric-space, interior-and-closure, compact-space, heine-borel-in-rn, convex-set, jordan-measurable-set, volume-under-linear-map, bounded-convex-set-is-jordan-measurable, minkowski-convex-body-theorem, lattice-in-rn, short-independent-lattice-vectors, square-and-hexagonal-lattices, lattice-in-a-subspace]
 sources:
   - ref: henk-successive-minima-and-lattice-points
-    loc: "1절, Definition 1.1 과 그 뒤의 문단 (pp.1–2)"
+    loc: "1절, Definition 1.1 과 그 뒤의 문단 (pp.1–2), 2절, ℤ^d 로 옮기는 식 (p.3)과 식 (2.2) (pp.3–4)"
     checked: original
-    note: "원점에 대해 대칭이고 내부가 공집합이 아닌 볼록체 K 와 격자 Λ 에 대하여 λ_i(K, Λ) 를 λK 가 일차독립인 격자의 점 i 개를 품는 가장 작은 λ ≥ 0 으로 정한다. 최솟값이 있다는 것은 증명하지 않고, λ₁ ≤ … ≤ λ_d 와 λ₁ 의 뜻을 바로 뒤에 적는다."
+    note: "원점에 대해 대칭이고 내부가 공집합이 아닌 볼록체 K 와 격자 Λ 에 대하여 λ_i(K, Λ) 를 λK 가 일차독립인 격자의 점 i 개를 품는 가장 작은 λ ≥ 0 으로 정한다. 최솟값이 있다는 것은 증명하지 않고, λ₁ ≤ … ≤ λ_d 와 λ₁ 의 뜻을 바로 뒤에 적는다. 2절에서 선형사상으로 K 와 Λ 를 함께 옮겨도 연속 최소가 같다는 것과, λ_iK 의 내부에 드는 격자의 점이 앞의 i − 1 개의 벡터가 생성하는 부분공간에 든다는 것을 쓴다. 차례로 (5)의 (i)과 (3)의 (ii)이다."
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "4장 Successive minima and covering radius 절, 정의와 예와 그 뒤의 문단, chapter04-dual-fourier.tex:144–193, 연습문제 926–929"
+    loc: "4장 Successive minima and covering radius 절, 정의와 예와 그 뒤의 문단, chapter04-dual-fourier.tex:144–193, 연습문제 3, chapter04-dual-fourier.tex:926–928"
     checked: original
-    note: "공의 경우만 정의한다. λ_j 는 반지름이 r 인 공 안의 격자의 점이 생성하는 부분공간의 차원이 j 이상인 가장 작은 r 이고, 노름이 λ_j 인 일차독립인 벡터 v_1, …, v_d 를 잡을 수 있다고 적는다. 최솟값이 있다는 것은 연습문제로 낸다. 이 항목은 K 의 노름으로 두 가지를 함께 증명한다."
+    note: "이 절은 공의 경우를 정의한다. λ_j 는 반지름이 r 인 공 안의 격자의 점이 생성하는 부분공간의 차원이 j 이상인 가장 작은 r 이고, 노름이 λ_j 인 일차독립인 벡터 v_1, …, v_d 를 잡을 수 있다고 적는다. 최솟값이 있다는 것은 연습문제로 낸다. 이 항목은 K 의 노름으로 두 가지를 함께 증명한다. 절의 첫 Example 은 대각선 성분이 1 과 3 인 격자에서 λ₁ = 1, λ₂ = 3 을 적고, 뒤의 문단은 λ₂ 가 둘째로 짧은 벡터의 길이일 필요가 없다고 적는다. 예시 '가로 $1$, 세로 $3$인 직사각 격자'와 같은 격자이고 같은 말이다."
   - ref: hahnle-lattices-and-convex-bodies
     loc: "1장, 가장 짧은 벡터의 Corollary 와 Notation, chapter01-basics.tex:151–162"
     checked: original
     note: "{0} 이 아닌 격자에는 0 이 아닌 가장 짧은 벡터가 있고 그 길이를 λ₁ 로 적는다. (6)에 해당한다."
+  - ref: hahnle-lattices-and-convex-bodies
+    loc: "6장 The polar of a convex body 절, chapter06-lattice-enumeration.tex:241–247"
+    checked: original
+    note: "연속 최소를 대칭 볼록체 K 의 노름으로 넓혀 정한다. 이 항목의 λ_i(K, 𝔏) 와 같다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "3.1절 Minkowski reduced forms and successive minima, Definition 3.7 과 Remark 3.8, pp.35–36"
+    checked: original
+    note: "길이의 제곱의 절반으로 연속 최소를 정한다. 유계인 부분에 드는 격자의 점이 유한 개이므로 최솟값이 있다는 것과, 앞의 벡터들을 고정하고 차례로 다음 것을 정해도 같은 값이라는 것을 적는다. K 가 공일 때의 (2)와 (4)에 해당한다."
+  - ref: peikert-lattices-in-cryptography
+    loc: "10강 Smoothing Parameter 절, i 번째 연속 최소의 정의, src/lec10 - Smoothing Parameter.tex:179–189"
+    checked: original
+    note: "공의 경우를 두 가지로 적는다. 하나는 일차독립인 벡터의 개수, 하나는 생성하는 부분공간의 차원으로 센다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

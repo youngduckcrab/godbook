@@ -13,11 +13,15 @@ sources:
   - ref: hahnle-lattices-and-convex-bodies
     loc: "4장 Successive minima and covering radius 절, Lemma(쌍대 격자의 가장 짧은 벡터와 λ_d)와 증명과 그 뒤의 예, chapter04-dual-fourier.tex:225–255"
     checked: original
-    note: "(1)에서 i = n 인 경우 λ₁*·λ_d ≥ 1 을 증명한다. 쌍대 격자의 가장 짧은 벡터는 기저 v_1, …, v_d 모두와 직교할 수 없다는 것과 코시–슈바르츠 부등식을 쓴다. 이 항목은 벡터 하나 대신 쌍대 격자의 일차독립인 벡터 n + 1 − i 개에 같은 논법을 쓴다. 뒤의 예는 대각선 성분이 1 과 M 인 격자에서 등호가 성립한다는 것이고, 예시 '직사각 격자에서의 등호'가 이것을 넓힌 것이다."
+    note: "(1)에서 i = n 인 경우 λ₁*·λ_d ≥ 1 을 증명한다. 쌍대 격자의 가장 짧은 벡터는 기저 v_1, …, v_d 모두와 직교할 수 없다는 것과 코시–슈바르츠 부등식을 쓴다. 이 항목은 벡터 하나 대신 쌍대 격자의 일차독립인 벡터 n + 1 − i 개에 같은 논법을 쓴다. 뒤의 예는 대각선 성분이 1 과 M 인 격자에서 등호가 성립한다는 것이고, 예시 '직사각 격자에서의 등호'가 이것을 넓힌 것이다. 같은 절의 첫 Example(167–183)의 대각선 성분이 1 과 3 인 격자는 반례 '같은 번호끼리 곱하면'의 격자이다."
   - ref: hahnle-lattices-and-convex-bodies
-    loc: "4장 연습문제, chapter04-dual-fourier.tex:945–952"
+    loc: "4장 연습문제 6(b), chapter04-dual-fourier.tex:945–952"
     checked: original
     note: "λ₁·λ₁* ≤ d 를 보이는 문제가 있다. (2)와 같은 부등식이다."
+  - ref: peikert-lattices-in-cryptography
+    loc: "9강 Properties of the Dual Lattice 소절의 마지막 Claim, src/lec09 - Fourier, Gaussians.tex:145–153"
+    checked: original
+    note: "(2)와 같은 부등식을 증명한다. 격자와 쌍대 격자에 λ₁ ≤ √n·(행렬식)^{1/n} 을 쓰고 두 행렬식의 곱이 1 이라는 것을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

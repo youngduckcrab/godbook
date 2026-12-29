@@ -14,6 +14,10 @@ sources:
     loc: "2.1절의 끝 문단 (p.3)"
     checked: original
     note: "유니모듈러 격자를 L = L* 인 격자, 짝수 격자를 나타나는 벡터의 길이의 제곱이 모두 짝수인 격자로 정한다. 이 항목은 부분공간의 격자에도 쓰려고 유니모듈러를 여부피가 1 인 정수 격자로 정하고, ℝⁿ 의 격자에서 𝔏 = 𝔏* 와 같음을 (2)에서 증명한다. 쌍대 격자와 여부피가 역수라는 것도 같은 문단에 있다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "1.7절 Lattices and orthogonal decompositions, Definition 1.66 과 Lemma 1.69, p.23, 3.1절, p.34"
+    checked: original
+    note: "Definition 1.66 은 쌍대 격자와 같은 격자를 유니모듈러라 하고, 모든 x 의 b(x, x)가 짝수이면 짝수 유니모듈러라 한다. 3.1절은 기저의 내적이 모두 정수인 격자를 integral, 거기에 더해 ‖x‖²/2 이 언제나 정수인 격자를 even integral 이라 한다. Lemma 1.69 를 ℤ 위의 유니모듈러 부분격자에 쓰면 (5)의 직교합이 된다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

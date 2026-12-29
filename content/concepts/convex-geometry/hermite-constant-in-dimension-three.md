@@ -14,6 +14,10 @@ sources:
     loc: "4절 Constructions, D_n 을 정한 뒤의 문단, p.11"
     checked: original
     note: "D₃, D₄, D₅ 가 격자 채우기 가운데 가장 좋다는 것이 증명되어 있다고 적고 다른 문헌을 가리킨다. 3 차원에서 이 문장은 (2)와 같은 뜻이다. 증명은 이 문단에 적혀 있지 않고, 이 항목은 (1)의 부등식을 직접 증명해 얻는다."
+  - ref: de-laat-vallentin-breakthrough-in-sphere-packing
+    loc: "2.1절 Lattice Packings, 세 격자의 기저, p.2"
+    checked: original
+    note: "3 차원에서 가장 조밀한 채우기를 주는 격자의 기저를 적는다. 그 벡터를 √2 로 나누면 성분의 합이 짝수인 정수점이고 𝔏(D₃)을 √2 배로 늘인 격자이다. (2)에서 γ₃ 을 이루는 격자이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

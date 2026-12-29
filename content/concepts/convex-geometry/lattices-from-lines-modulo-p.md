@@ -11,9 +11,13 @@ proof: full
 requires: [prime-number, divisibility, congruence-arithmetic, congruence-is-an-equivalence-relation, power-of-a-real-number, order-properties-of-reals, subgroup, finite-set, congruence-modulo-n, lattice-in-rn, lagrange-theorem, euclids-lemma, inverse-modulo-n, counting-by-fibres]
 sources:
   - ref: cohn-packing-coding-ground-states
-    loc: "6절, 지겔의 평균값 정리의 문단, p.14"
+    loc: "6절, 지겔의 평균값 정리의 문단, pp.13–14"
     checked: original
-    note: "여부피가 1 인 격자 전체에 걸친 평균에 대한 지겔의 평균값 정리를 증명 없이 적는다. (3)은 유한 개의 격자에 걸친 평균으로, 같은 구실을 하는 것을 개수를 세어 얻는다."
+    note: "여부피가 1 인 격자 전체에 걸친 평균에 대한 지겔의 평균값 정리를 적고, 까닭으로 SL_n(ℝ) 로 변하지 않는 측도가 상수배를 빼고 하나라는 줄거리를 든다. (3)은 유한 개의 격자에 걸친 평균으로, 같은 구실을 하는 것을 개수를 세어 얻는다."
+  - ref: peikert-lattices-in-cryptography
+    loc: "13강 LWE as a Lattice Problem 소절, src/lec13 - Learning With Errors.tex:139–142"
+    checked: original
+    note: "q 를 법으로 행렬 A 의 행들의 일차결합과 합동인 정수점 전체를 격자로 정한다. q = p 가 소수이고 A 의 행이 a 하나뿐이면 𝔏_{p,a} 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
