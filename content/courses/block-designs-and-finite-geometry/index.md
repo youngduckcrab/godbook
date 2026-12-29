@@ -8,7 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, abstract-algebra, group-actions-and-sylow, polynomials-fields-and-galois, linear-algebra-3, combinatorics-and-graphs, complex-linear-algebra, representation-theory-of-finite-groups, modules-2, elliptic-curves-intro, coding-theory, quadratic-forms-and-hasse-minkowski, plane-algebraic-curves, groebner-bases, field-theory-2]
 status: in-progress
 planned_units:
-  - 블록 설계와 대칭 설계
   - 브루크–라이저–촐라 정리와 차이집합
   - 아다마르 행렬
   - 오일러의 추측과 서른여섯 장교
