@@ -8,8 +8,6 @@ track: 기초
 requires: [language-of-math, number-theory-intro, set-theory-size-order-choice, analysis-intro, abstract-algebra, combinatorics-and-graphs, topology-intro, group-actions-and-sylow, category-theory-intro, mathematical-logic-intro, linear-algebra, linear-algebra-2, linear-algebra-4, riemann-integral, polynomials-fields-and-galois, random-walks-and-electric-networks, representation-theory-of-symmetric-groups]
 status: in-progress
 planned_units:
-  - 촘스키 정규형과 펌핑
-  - 푸시다운 오토마톤과 판정
   - 결정 문제
 ---
 
