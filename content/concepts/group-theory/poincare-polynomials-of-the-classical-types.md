@@ -13,7 +13,11 @@ sources:
   - ref: geck-malle-reflection-groups
     loc: "1.4절 Theorem, p.3; Table 1, p.9; 2.6절 Theorem, p.12; Table 3, p.13"
     checked: original
-    note: "출처의 1.4 는 다항식을 (xᵈ − 1)/(x − 1) 꼴의 곱으로 적고, d 의 값은 Table 1 에 Sₙ₊₁, G(2, 1, n), G(2, 2, n), G(e, e, 2)의 줄로 나온다. 이 항목의 (1)–(4)의 g 의 아래 첨자와 같은 수이다. 다만 출처의 다항식은 길이가 아니라 쌍대불변식 대수로 정한 것이다. 이 항목의 인수는 길이를 직접 세어 얻는다. Table 3 의 B_n 은 표 4 인 변이 1 과 2 사이에 있어 번호가 이 항목과 다르다."
+    note: "출처의 1.4 는 다항식을 (xᵈ − 1)/(x − 1) 꼴의 곱으로 적고, d 의 값은 Table 1 에 Sₙ₊₁, G(d, 1, n), G(e, e, n), G(e, e, 2)의 줄로 나온다. B_n 과 D_n 은 p.13 의 대응표에 따라 G(2, 1, n)과 G(2, 2, n)이다. 이 항목의 (1)–(4)의 g 의 아래 첨자와 같은 수이다. 다만 출처의 다항식은 길이가 아니라 쌍대불변식 대수로 정한 것이다. 이 항목의 인수는 길이를 직접 세어 얻는다. Table 3 의 B_n 은 표 4 인 변이 1 과 2 사이에 있고 D_n 은 1 과 2 가 갈림점 3 에 붙어 있어, 둘 다 번호가 이 항목과 다르다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.7 Invariant Theory and Catalan Numbers, 첫 문단, p.35, Figure 2.7, p.36"
+    checked: original
+    note: "길이로 정한 다항식이 (qᵈ − 1)/(q − 1) 꼴의 곱이라는 것과 형마다의 d 의 표가 있고, A_n, B_n, D_n, I₂(m)의 줄이 (1)–(4)의 아래 첨자와 같다. 출처는 예에서 관찰되는 사실로 소개하고 d 를 불변다항식의 차수로 설명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 증명의 단계와 예의 수(길이의 분포, 위수, 번갈은 합)를 다시 셈했다."
 updated: 2026-12-29

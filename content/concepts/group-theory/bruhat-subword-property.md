@@ -11,17 +11,17 @@ requires: [set, mathematical-induction, partial-order, coxeter-system, length-an
 proof: full
 sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
-    loc: "2 Partial order on W, Proposition 2.4, p.21"
+    loc: "2 Partial order on W, Proposition 2.4, p.21; 9 Lemma 9.8 의 증명, p.41"
     checked: original
-    note: "(1)이 출처의 정리이고, 증명도 출처처럼 한쪽은 강한 교환을 되풀이하고 다른 쪽은 낱말의 길이에 대한 귀납으로 보인다. 출처가 귀납에서 Lemma 2.3 을 쓰는 자리에 이 항목은 올림 성질의 (4)를 쓴다."
+    note: "(1)이 출처의 정리이고, 증명도 출처처럼 한쪽은 강한 교환을 되풀이하고 다른 쪽은 낱말의 길이에 대한 귀납으로 보인다. 출처가 귀납에서 Lemma 2.3 을 쓰는 자리에 이 항목은 올림 성질의 (4)를 쓴다. 9.8 의 증명은 길이가 더해지는 곱의 앞 인수가 곱보다 작거나 같다는 것과, 한 원소보다 작거나 같은 원소가 유한 개라는 것을 쓴다. (5)와 (4)의 결론에 있는 것이다."
   - ref: geck-malle-reflection-groups
-    loc: "2.2절 Theorem 뒤의 (2), p.11"
+    loc: "2.2절 Theorem 뒤의 (2)와 그 다음 문단, p.11"
     checked: original
     note: "출처는 (1)의 (ii)를 순서의 정의로 삼고, 가장 짧은 표현을 고르는 것과 상관없다는 것을 마쓰모토 정리에서 끌어낸다."
   - ref: armstrong-noncrossing-partitions-coxeter
     loc: "2.3 Reduced Words and Weak Order, 절의 끝에서 둘째 문단 p.22"
     checked: original
-    note: "출처도 부분낱말로 브루하트 순서를 소개한다. 정의만 견주었다."
+    note: "출처는 부분낱말로 브루하트 순서를 정한다. (1)의 (ii)에 해당하고, 오르는 길로 정한 순서와 견주지는 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 증명의 단계와 예의 수(길이의 분포, 위수, 번갈은 합)를 다시 셈했다."
 updated: 2026-12-29

@@ -13,7 +13,7 @@ sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
     loc: "2 Partial order on W, Lemma 2.3, p.20–21; Corollary 2.5, p.21–22"
     checked: original
-    note: "(2)의 앞의 결론이 출처의 Lemma 2.3 이고, (3)의 (i)과 (ii)가 Corollary 2.5 의 (a)와 (b)이다. 출처는 2.3 을 길이의 차에 대한 귀납으로 보이고 2.5 를 부분낱말로 쓰는 Proposition 2.4 에서 끌어낸다. 이 항목은 오르는 길에서 방향이 바뀌는 자리를 골라 (2)를 보이고, (3)을 (2)에서 바로 끌어낸다."
+    note: "(4)의 (ii)가 출처의 Lemma 2.3 이고, (3)의 (i)과 (ii)가 Corollary 2.5 의 (a)와 (b)이다. (2)의 두 결론은 출처에서는 2.5 의 (b)와 (a)의 한 경우이다. 출처는 2.3 을 길이의 차에 대한 귀납으로 보이고 2.5 를 부분낱말로 쓰는 Proposition 2.4 에서 끌어낸다. 이 항목은 오르는 길에서 방향이 바뀌는 자리를 골라 (2)를 보이고, (3)을 (2)에서 바로 끌어낸다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 증명의 단계와 예의 수(길이의 분포, 위수, 번갈은 합)를 다시 셈했다."
 updated: 2026-12-29

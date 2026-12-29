@@ -11,9 +11,9 @@ requires: [set, partial-order, coxeter-system, length-and-positive-roots, reflec
 proof: full
 sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
-    loc: "11 The longest element, 11.2, Lemma 11.3, p.50"
+    loc: "9 9.6, Lemma 9.8, p.40; 11 The longest element, 11.2, p.50, Lemma 11.3, p.50–51"
     checked: original
-    note: "(1)의 앞부분은 11.2 에 있고, (2)의 (i)–(iii)이 Lemma 11.3 의 (a)이다. 출처의 11.3 (a)의 증명도 이 항목처럼 한 칸짜리에서 길이의 차와 반사를 확인하는 것이다."
+    note: "(1)의 앞부분은 11.2 에 있고, (3)에서 매개 부분군의 순서가 전체의 순서를 제한한 것이라는 부분은 9.6 에 있고, (2)의 (i)–(iii)이 Lemma 11.3 의 (a)이다. 출처의 11.3 (a)의 증명도 이 항목처럼 한 칸짜리에서 길이의 차와 반사를 확인하는 것이다. 9.8 의 (a)는 무한한 매개 부분군의 잉여류에 길이가 가장 긴 원소가 없다는 것까지 담는다. 반례 '무한군의 가장 큰 원소'에서 쓰는 사실과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 증명의 단계와 예의 수(길이의 분포, 위수, 번갈은 합)를 다시 셈했다."
 updated: 2026-12-29

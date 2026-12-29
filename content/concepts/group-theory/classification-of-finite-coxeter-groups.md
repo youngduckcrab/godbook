@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "(1)은 Theorem 1.25 의 (2)이고, (2)의 연결된 경우는 Theorem 1.27 이다. 출처는 둘 다 증명을 적지 않는다."
   - ref: armstrong-noncrossing-partitions-coxeter
-    loc: "1.1절 Coxeter Groups, p.1–2, Figure 1.1"
+    loc: "1.1절 Coxeter-Catalan Combinatorics, p.1–2, Figure 1.1; 2.1절 Figure 2.1, p.14, 2.1절의 끝 문단, p.15–16"
     checked: original
-    note: "출처는 유한 반사군의 분류를 역사와 함께 소개하고, 기약인 것의 목록을 정다포체의 대칭군과 바일 군으로 나누어 그림으로 보인다."
+    note: "출처는 유한 반사군의 분류를 역사와 함께 소개하고, 기약인 것의 목록을 정다포체의 대칭군과 바일 군이라는 서로 겹치는 두 부류로 그림에 보인다. 그래프의 목록은 Figure 2.1 이다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "4.5 Coxeter simplexes, Theorem 29, p.21–23; 5.6 Regular polyhedra and tessellations, Corollary 40, p.28"
+    checked: original
+    note: "Theorem 29 의 구면의 경우가 (2)의 그래프의 목록이다. Corollary 40 은 {3, 6}과 {4, 4}를 평면의 정규 타일링으로 적는다. 예시 '한 줄짜리 그래프의 표를 바꾸어 보기'에서 행렬식이 0 이 되는 두 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 푸앵카레 다항식의 등식과 앞 주 소행렬식, 위수의 곱을 다시 계산했다."
 updated: 2026-12-29

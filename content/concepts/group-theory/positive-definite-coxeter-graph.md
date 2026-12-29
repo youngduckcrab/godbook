@@ -11,13 +11,21 @@ requires: [coxeter-graph, coxeter-matrix-and-coxeter-group, coxeter-system, dihe
 proof: full
 sources:
   - ref: singla-finite-coxeter-groups
-    loc: "1.3절, 식 (1.1) p.5–6, Definition 1.22 p.6, Dynkin+ 그래프의 목록 p.7"
+    loc: "1.3절, 행렬을 정하는 식 (1.1) p.5–6; 1.4절, Definition 1.22 p.6, Dynkin+ 그래프의 목록 p.7"
     checked: original
-    note: "Definition 1.22 는 그래프에 딸린 행렬이 양의 정부호일 때 그래프가 양의 정부호라 한다. 출처는 이 항목의 목록을 Dynkin+ 라 부른다. 꼭짓점의 번호는 출처에 없고, 이 항목은 이 사이트의 딘킨 도형의 번호를 따랐다."
+    note: "Definition 1.22 는 그래프에 딸린 행렬이 양의 정부호일 때 그래프가 양의 정부호라 한다. 출처는 이 항목의 목록을 Dynkin+ 라 부른다. 목록의 그림에는 꼭짓점의 번호가 붙어 있지 않고, 이 항목은 이 사이트의 딘킨 도형의 번호를 따랐다."
   - ref: geck-malle-reflection-groups
     loc: "2.4절의 조건 (∗)과 2.5절 p.12, Table 3 p.13"
     checked: original
     note: "Table 3 이 이 항목의 목록과 같은 그래프들이다. 꼭짓점의 번호는 B_n, D_n 에서 다르다. 2.5절은 행렬이 나누어지면 공간이 직합으로 나누어진다고 적는다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.1절 Figure 2.1, p.14"
+    checked: original
+    note: "기약인 유한 콕세터 군의 그래프로 이 항목의 목록과 같은 것을 그린다. I₂(m)은 m ≥ 5 로 둔다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "4.3 Coxeter diagrams, Figure 7, p.20; 4.4 Coxeter subdiagrams, Figure 8, p.21; 4.5 Coxeter simplexes, Remark 31, p.23–24"
+    checked: original
+    note: "Figure 7 이 구면의 콕세터 단체의 그래프로 그린 같은 목록이고, 두 꼭짓점의 표를 5 이상으로 두는 까닭도 적혀 있다. 이름은 Remark 31 에 있다. Figure 8 의 다각형 가운데 꼭짓점이 셋인 것이 반례 '삼각형'의 그래프이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 모양마다의 부등식과 분류의 빠진 경우를 다시 따졌다."
 updated: 2026-12-29

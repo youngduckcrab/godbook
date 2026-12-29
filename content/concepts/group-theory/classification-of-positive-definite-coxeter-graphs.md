@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처의 정리는 조건 (∗)을 만족하는 나누어지지 않는 콕세터 행렬의 그래프가 정확히 Table 3 의 것이라는 것이고, 목록의 그래프가 모두 조건을 만족한다는 것까지 담는다. 이 항목은 목록의 것뿐이라는 방향이다. 출처는 증명을 다른 책으로 미룬다."
   - ref: singla-finite-coxeter-groups
-    loc: "1.3절, Theorem 1.25–1.26 p.7–8, Theorem 1.27 p.8"
+    loc: "1.4절, Theorem 1.25–1.26 p.7–8, Theorem 1.27 p.8"
     checked: original
-    note: "Theorem 1.27 은 기약인 콕세터 군의 그래프로 분류를 적는다. 증명은 적지 않는다."
+    note: "Theorem 1.27 은 기약인 콕세터 군의 그래프로 분류를 적는다. 유한이라는 말은 문장에 없으나 유한 콕세터 군을 다루는 절에 있다. 증명은 적지 않는다. Theorem 1.26 의 Ẽ₆ 와 F̃₄ 가 예시 '그래프 하나를 판정하기'와 반례 '한 줄이지만 목록에 없는 것'의 그래프이다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "4.3 Coxeter diagrams, Figure 7, p.20; 4.5 Coxeter simplexes, Theorem 29, p.21–23"
+    checked: original
+    note: "구면의 기약인 콕세터 단체의 그래프가 Figure 7 의 것이라는 부분이 이 정리에 해당한다. 출처의 증명의 줄거리는 꼭짓점 하나를 뺀 그래프가 이미 분류된 것이 되도록 하는 그래프를 차례로 늘어놓고 그람 행렬의 행렬식으로 가려내는 것이다. 이 항목은 딘킨 도형의 분류에 쓴 허용된 단위벡터의 열로 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 모양마다의 부등식과 분류의 빠진 경우를 다시 따졌다."
 updated: 2026-12-29

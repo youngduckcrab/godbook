@@ -11,9 +11,9 @@ requires: [positive-definite-coxeter-graph, coxeter-graph, coxeter-matrix-and-co
 proof: full
 sources:
   - ref: singla-finite-coxeter-groups
-    loc: "1.3절, Definition 1.23 p.6, Theorem 1.24 p.7"
+    loc: "1.4절, Definition 1.23 p.6, Theorem 1.24 p.7, Theorem 1.26 p.7–8"
     checked: original
-    note: "꼭짓점을 지우거나 표를 낮추어 얻은 것을 subgraph 라 부르고, 연결된 양의 정부호 그래프의 subgraph 가 양의 정부호라는 것을 증명 없이 적는다. 이 항목은 연결을 가정하지 않는다."
+    note: "꼭짓점을 지우거나 표를 낮추어 얻은 것을 subgraph 라 부르고, 연결된 양의 정부호 그래프의 subgraph 가 양의 정부호라는 것을 증명 없이 적는다. 이 항목은 연결을 가정하지 않는다. Theorem 1.26 의 양의 정부호가 아닌 그래프에는 사이클과, 표 6 인 변에 표 3 인 변을 이은 줄이 있다. 예시 '사이클은 양의 정부호가 아니다'와 '표 6 옆에는 아무것도 붙지 못한다'의 그래프이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 모양마다의 부등식과 분류의 빠진 경우를 다시 따졌다."
 updated: 2026-12-29

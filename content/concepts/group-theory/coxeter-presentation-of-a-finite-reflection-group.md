@@ -11,13 +11,21 @@ requires: [reflection-root-system, finite-reflection-group, simple-system-of-a-r
 proof: full
 sources:
   - ref: singla-finite-coxeter-groups
-    loc: "Theorem 1.19, p.5"
+    loc: "1.1절 Example 1.3, Example 1.6, p.3; 1.2절 Example 1.12, Example 1.14, p.4; 1.3절 Theorem 1.19, p.5"
     checked: original
-    note: "(1)은 Theorem 1.19 의 (2)이다. 출처는 증명 없이 적는다."
+    note: "(1)은 Theorem 1.19 의 (2)이다. 출처는 증명 없이 적는다. 정다각형의 대칭군과 부호 치환의 군의 표시도 예로 있다. 앞의 것의 정오각형인 경우가 예시 '정오각형의 대칭군'의 군이고, 뒤의 것이 예시 '좌표를 바꾸고 부호를 바꾸는 군'의 군이다."
   - ref: armstrong-noncrossing-partitions-coxeter
-    loc: "2.1절 Theorem 2.1.1 뒤의 두 문단, p.15; 2.2절 p.16–18, Theorem 2.2.2, p.18"
+    loc: "2.1절 Theorem 2.1.1 뒤의 셋째 문단, p.15; 2.2절 p.16–18, Figure 2.2, p.17, Theorem 2.2.2, p.18; 2.4절 Definition 2.4.1 앞의 문단, p.22"
     checked: original
-    note: "출처는 모든 유한 반사군이 유한 콕세터 계의 기하 표현에서 나온다고 증명 없이 적고(p.15), 콕세터 계의 단순근이 단순계라는 Theorem 2.2.2 를 다른 책에서 인용한다. (2)는 두 쪽의 근을 견주는 것으로, 이 항목에서 증명한다."
+    note: "출처는 모든 유한 반사군이 유한 콕세터 계의 기하 표현에서 나온다고 증명 없이 적고(p.15), 콕세터 계의 단순근이 단순계라는 Theorem 2.2.2 를 다른 책에서 인용한다. (2)는 두 쪽의 근을 견주는 것으로, 이 항목에서 증명한다. 기하 표현의 반사가 모두 생성원의 켤레라는 것((4)에 해당한다)은 2.4절에 다른 책을 인용해 적혀 있고, 위수가 2 이지만 반사가 아닌 원소의 예로 A₅형의 (16)(25)(34)를 든다. 반례 '제곱이 1 인 원소가 모두 반사인 것은 아니다'와 같은 생각이다. Figure 2.2 는 정오각형의 대칭군의 근계의 그림이다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.11 Root systems, 2.12 Proposition, p.16"
+    checked: original
+    note: "출처는 근계와 단순계에서 시작해 두 단순 반사의 곱의 위수로 콕세터 행렬을 만들고, 근계의 반사군이 그 행렬의 콕세터 군이라고 적는다. (1)에 해당한다. (3)은 2.12 이다. 출처는 2.12 에 증명을 붙이지 않는다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "4.2 Coxeter polyhedron, Theorem 27, p.19"
+    checked: original
+    note: "출처는 콕세터 다면체의 면의 반사로 생성된 군의 표시를, 다면체를 옮긴 조각들이 공간을 채운다는 것과 함께 증명의 줄거리로 적는다. 구면의 경우가 (1)에 해당한다. 이 항목은 조각을 이어 붙이지 않고 근으로 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 경계의 경우를 다시 따졌다. 자기 검토에서 계수가 2 인 근계만의 진술을 아무 계수에 인용한 곳, 출처의 절 번호, 근거 없이 쓴 판정법을 고쳤다."
 updated: 2026-12-29

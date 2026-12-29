@@ -11,13 +11,17 @@ requires: [positive-definite-coxeter-graph, coxeter-graph, finite-reflection-gro
 proof: full
 sources:
   - ref: armstrong-noncrossing-partitions-coxeter
-    loc: "1.1절 p.1–2, Figure 1.1; 2.1절 p.13"
+    loc: "1.1절 p.1–2, Figure 1.1; 2.1절 p.13; 2.3절 Example 2.3.3, p.21"
     checked: original
-    note: "출처는 A_n, B_n, H₃, H₄, F₄, I₂(m)형이 정다포체의 대칭군이고 갈라지지 않은 그래프가 정다포체에 대응한다고 증명 없이 적는다. (2)는 3차원의 경우이다. 증명은 좌표로 적은 근계의 군이 꼭짓점의 집합을 보존한다는 것과 원소의 개수를 견주는 방법으로 여기서 적었다."
+    note: "출처는 A_n, B_n, H₃, H₄, F₄, I₂(m)형이 정다포체의 대칭군이고 갈라지지 않은 그래프가 정다포체에 대응한다고 증명 없이 적는다. (2)는 3차원의 경우이다. Example 2.3.3 은 A₃형의 군이 정사면체의 대칭군이라는 것을 꼭짓점의 순열로 설명한다. 증명은 좌표로 적은 근계의 군이 꼭짓점의 집합을 보존한다는 것과 원소의 개수를 견주는 방법으로 여기서 적었다."
   - ref: mathlib4-coxeter-groups
-    loc: "Mathlib/GroupTheory/Coxeter/Matrix.lean 의 머리 설명(Main definitions)"
+    loc: "머리 설명의 Main definitions, Mathlib/GroupTheory/Coxeter/Matrix.lean:33"
     checked: original
     note: "A_n, B_n, H₃형의 콕세터 행렬을 차례로 정단체, 정육면체와 그 쌍대(일반 차원), 정십이면체와 정이십면체의 대칭군의 것이라고 설명한다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "5.6 Regular polyhedra and tessellations, Theorem 39, Corollary 40, p.27–28; 5.6.2 Regular tessellations, p.30"
+    checked: original
+    note: "출처는 표가 차례로 k₁, …, k_n 인 한 줄짜리 그래프와 정다포체 {k₁, …, k_n}의 대응을 Wythoff construction 으로 증명하고, 그래프의 분류에서 정다포체의 목록을 얻는다. (2)는 n = 2 인 경우에 해당한다. {3, 6}은 평면의 정규 타일링으로 나오며, 확인 질문 '유형이 $\\{3, 6\\}$인 정다면체가 있다면 (2)에 의해 어떤 모순이 생기는가?'의 유형이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 푸앵카레 다항식의 등식과 앞 주 소행렬식, 위수의 곱을 다시 계산했다."
 updated: 2026-12-29

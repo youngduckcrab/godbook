@@ -11,9 +11,13 @@ requires: [positive-definite-coxeter-graph, coxeter-matrix-and-coxeter-group, ge
 proof: full
 sources:
   - ref: geck-malle-reflection-groups
-    loc: "2.6절 Theorem p.12, Table 3 의 H_3, H_4 와 I_2(m) p.13"
+    loc: "2.3절의 곱 c_st c_ts 의 값의 표 p.12, 2.6절 Theorem p.12, Table 3 의 H_3, H_4 와 I_2(m) p.13"
     checked: original
-    note: "출처의 Table 3 에서 표 5 가 나타나는 그래프는 I_2(5), H_3, H_4 이고 (3)의 세 경우와 맞는다. 분류의 증명은 다른 책으로 미룬다. 이 항목의 부등식은 두 벡터에 코시–슈바르츠 부등식을 써서 직접 얻는다."
+    note: "출처의 Table 3 에서 표 5 가 나타나는 그래프는 I_2(5), H_3, H_4 이고 (3)의 다섯 쌍을 순서를 무시하고 셋으로 본 것과 맞는다. 2.3절의 표에서 위수 5 의 값 (3 + √5)/2 는 (1)의 γ² 이다. 분류의 증명은 다른 책으로 미룬다. 이 항목의 부등식은 두 벡터에 코시–슈바르츠 부등식을 써서 직접 얻는다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "4.4 Coxeter subdiagrams, Figure 9, p.21; 5.6 Regular polyhedra and tessellations, Corollary 40, p.28–29"
+    checked: original
+    note: "표가 차례로 5, 3, 3, 3 인 줄과 3, 5, 3 인 줄은 출처에서 쌍곡공간의 콕세터 단체와 정규 타일링의 그래프이다. 반례 '한 점 더 붙인 줄'과 '양쪽에 두 점씩'의 그래프이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 모양마다의 부등식과 분류의 빠진 경우를 다시 따졌다."
 updated: 2026-12-29

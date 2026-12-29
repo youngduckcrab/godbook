@@ -11,13 +11,17 @@ requires: [reflection-root-system, finite-reflection-group, simple-system-of-a-r
 proof: full
 sources:
   - ref: geck-malle-reflection-groups
-    loc: "1.5, p.3–4; Theorem 1.6, p.4"
+    loc: "1.5, p.3–4; Theorem 1.6, p.4; 1.10 Theorem 뒤에서 regular 를 정하는 문단, p.6"
     checked: original
-    note: "출처는 부분공간의 점을 모두 고정하는 부분군을 parabolic subgroup 이라 하고, 복소 반사군에서 이 부분군이 그 안의 반사로 생성된다는 Steinberg 의 정리를 적은 뒤 미분연산자를 쓰는 증명의 생각만 말한다. (4)와 (5)는 이 정리의 유한 실반사군의 경우이고, 이 항목은 길이에 대한 귀납법으로 증명한다."
+    note: "출처는 부분공간의 점을 모두 고정하는 부분군을 parabolic subgroup 이라 하고, 복소 반사군에서 이 부분군이 그 안의 반사로 생성된다는 Steinberg 의 정리를 적은 뒤 미분연산자를 쓰는 증명의 생각만 말한다. (4)와 (5)는 이 정리의 유한 실반사군의 경우이고, 이 항목은 길이에 대한 귀납법으로 증명한다. 어느 거울에도 놓이지 않은 벡터는 안정자가 자명한 벡터와 같다는 것이 p.6 에 Theorem 1.6 의 결과로 적혀 있다. 확인 질문 '$W_y$가 $\\{1\\}$인 것은 언제인가?'의 답이다."
   - ref: armstrong-noncrossing-partitions-coxeter
     loc: "2.3절, Weak(W) 의 기하적 해석을 말하는 문단, p.20"
     checked: original
     note: "출처는 방이 군의 작용의 fundamental domain 이라고 증명 없이 적는다. 이 항목의 (2)는 닫힌 방에 대한 정확한 꼴이다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "4.2 Coxeter polyhedron, Theorem 27 과 그 증명의 마지막 문단, p.19"
+    checked: original
+    note: "출처는 콕세터 다면체를 군의 원소로 옮긴 조각들이 공간을 겹침 없이 채운다고 하고, 유한 부피의 몫을 갖는 이산 반사군에서는 거울로 나뉜 다면체 하나를 fundamental domain 이라 부른다. 구면으로 옮기면 (2)의 기하적 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 경계의 경우를 다시 따졌다. 자기 검토에서 계수가 2 인 근계만의 진술을 아무 계수에 인용한 곳, 출처의 절 번호, 근거 없이 쓴 판정법을 고쳤다."
 updated: 2026-12-29

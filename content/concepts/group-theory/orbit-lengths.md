@@ -13,7 +13,15 @@ sources:
   - ref: lusztig-hecke-algebras-unequal-parameters
     loc: "Lemma 9.7, p.40"
     checked: original
-    note: "출처에는 가장 짧은 잉여류 대표의 성질이 있다. 이 항목은 그 대표를 유한 반사군의 궤도의 점으로 바꾸어 읽는다."
+    note: "출처에는 오른쪽 잉여류 W_I a 의 가장 짧은 대표의 성질이 있다. 이 항목은 그 대표를 유한 반사군의 궤도의 점으로 바꾸어 읽는다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.12 Proposition, p.16"
+    checked: original
+    note: "원소의 길이가 그 원소가 음근으로 보내는 양근의 개수라는 것이 있다. (2)는 이 등식을 궤도의 점과 양근의 내적의 부호로 옮긴 것이다. 출처는 증명을 붙이지 않는다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.3절, Weak(W) 의 기하적 해석을 말하는 문단, p.20"
+    checked: original
+    note: "출처는 방의 안쪽 점의 궤도가 방마다 한 점씩 |W| 개라고 적는다. 확인 질문 '$x \\in C_\\Delta$이면 (1)과 (2)는 무엇을 말하는가?'의 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 경계의 경우를 다시 따졌다. 자기 검토에서 계수가 2 인 근계만의 진술을 아무 계수에 인용한 곳, 출처의 절 번호, 근거 없이 쓴 판정법을 고쳤다."
 updated: 2026-12-29

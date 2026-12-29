@@ -18,6 +18,14 @@ sources:
     loc: "1 Coxeter groups, 1.21, p.19"
     checked: original
     note: "출처는 H_4 형의 군을 E_8 형 바일 군의 부분군으로, 가환인 두 단순 반사의 곱 네 개가 생성하는 것으로 소개한다. 이 항목은 E_8 을 거치지 않고 4차원 공간에 근을 바로 적는다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "5.6.1 Regular polyhedra, p.29–30"
+    checked: original
+    note: "출처는 정600포체를 단위 사원수 가운데 binary icosahedral group 의 볼록 껍질로 정하고, 꼭짓점이 120 개라고 적는다. 꼭짓점의 개수가 (1)의 근의 개수와 같다. 출처는 좌표를 적지 않는다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.2.1절 Addendum — Crystallography, 끝에서 둘째 문단, p.19"
+    checked: original
+    note: "출처는 표 5 가 있는 I₂(5)의 근계를 길이를 바꾸어 결정학적으로 만들 수 없다고 적는다. 반례 '근의 길이를 바꾸어 근계로 만들기'와 같은 까닭이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 푸앵카레 다항식의 등식과 앞 주 소행렬식, 위수의 곱을 다시 계산했다."
 updated: 2026-12-29

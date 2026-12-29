@@ -11,9 +11,13 @@ requires: [reflection-root-system, finite-reflection-group, simple-system-of-a-r
 proof: full
 sources:
   - ref: armstrong-noncrossing-partitions-coxeter
-    loc: "1장, p.3; 2.2절, p.17; 2.3절, Weak(W) 의 기하적 해석을 말하는 문단, p.20"
+    loc: "1.1절, p.3; 2.2절, p.17; 2.3절, Weak(W) 의 기하적 해석을 말하는 문단, p.20"
     checked: original
     note: "출처는 거울의 합집합의 여집합의 연결 성분을 방이라 하고, 이 항목은 단순계로 방을 정한다. 출처는 군이 방에 단순 추이적으로 작용한다는 것(p.3), 방의 안쪽 점의 궤도가 방마다 한 점씩 |W| 개라는 것(p.20), 단순계와 양근의 집합이 서로를 정한다는 것(p.17)을 증명 없이 적는다. 이것이 (1)과 (3)에 해당한다."
+  - ref: geck-malle-reflection-groups
+    loc: "2.11 Root systems, p.16"
+    checked: original
+    note: "출처는 단순계가 늘 있고 두 단순계가 군의 원소로 서로 옮겨진다는 것을 알려진 사실로 적는다. (3)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 경계의 경우를 다시 따졌다. 자기 검토에서 계수가 2 인 근계만의 진술을 아무 계수에 인용한 곳, 출처의 절 번호, 근거 없이 쓴 판정법을 고쳤다."
 updated: 2026-12-29

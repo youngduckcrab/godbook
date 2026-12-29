@@ -18,6 +18,10 @@ sources:
     loc: "9 Lemma 9.7, p.40; 11 The longest element, 11.2, p.50"
     checked: original
     note: "(3)과 (5)는 각각 출처의 두 곳에 있는 길이의 등식을 다항식으로 옮긴 것이다. 출처의 두 곳은 길이만 다룬다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.1절, Figure 2.1 뒤의 문단, p.14; 2.3절 Example 2.3.3, p.21; 2.7 Invariant Theory and Catalan Numbers, 첫 문단, p.35"
+    checked: original
+    note: "2.7 은 유한 콕세터 군의 다항식을 이 항목처럼 원소의 길이로 정하고 length generating polynomial 이라 부른다. 2.1절에는 원소가 12 개인 이면체군이 두 가지로 콕세터 군이 된다는 예가 있고, 반례 '군만으로 정해지는 다항식'이 이와 같은 현상을 다룬다. Example 2.3.3 은 A₃형에서 가장 긴 원소의 길이가 6 이라고 적는다. 예시 '$S_4$의 길이'의 군이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 증명의 단계와 예의 수(길이의 분포, 위수, 번갈은 합)를 다시 셈했다."
 updated: 2026-12-29

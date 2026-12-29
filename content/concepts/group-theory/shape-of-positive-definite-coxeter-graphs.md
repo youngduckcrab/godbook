@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 분류의 결과만 적고 증명은 다른 책으로 미룬다. 이 항목은 표를 낮추어 딘킨 도형의 분류에 쓰는 허용된 단위벡터의 열로 바꾸어 증명한다."
   - ref: singla-finite-coxeter-groups
-    loc: "1.3절, Theorem 1.26 p.7–8, Theorem 1.27 p.8"
+    loc: "1.4절, Theorem 1.26 p.7–8, Theorem 1.27 p.8"
     checked: original
-    note: "출처는 양의 정부호가 아닌 그래프의 목록을 적고, 이것을 품지 않는 그래프를 가려내는 길을 택한다. 그 목록에서 분류를 얻는 과정은 적지 않는다."
+    note: "출처는 행렬식이 0 이어서 양의 정부호가 아닌 그래프의 목록을 적고, 이어서 분류의 결과를 적는다. 목록에서 분류를 얻는 과정은 적지 않는다. 목록의 C̃₂ 와, D̃_n 에서 꼭짓점이 다섯인 것이 반례 '특징이 두 군데인 그래프'와 '이웃이 넷인 꼭짓점'의 그래프이다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "4.4 Coxeter subdiagrams, Figure 9, p.21"
+    checked: original
+    note: "표가 차례로 3, 5, 3 인 줄이 쌍곡공간의 콕세터 단체의 그래프로 나온다. 예시 '표 5 를 낮추어 얻는 것과 잃는 것'의 그래프이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 모양마다의 부등식과 분류의 빠진 경우를 다시 따졌다."
 updated: 2026-12-29

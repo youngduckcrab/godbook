@@ -22,6 +22,10 @@ sources:
     loc: "Theorem 1.20, Theorem 1.21, p.6"
     checked: original
     note: "출처는 유한하면 행렬이 양의 정부호라는 것(Theorem 1.21)에 한 문장의 까닭을 붙이고, 유한 콕세터 군이 반사군이라는 것(Theorem 1.20)은 증명 없이 적는다. 이 항목은 거꾸로의 방향도 증명한다."
+  - ref: lusztig-hecke-algebras-unequal-parameters
+    loc: "1 Coxeter groups, 1.11, p.15"
+    checked: original
+    note: "출처는 형식의 값 (e, e)가 모두 0 이상인 콕세터 군을 tame 이라 부르고, 유한하면 tame 이라는 것과 tame 이면서 무한한 것이 있다는 것을 적는다. 반례 '음수 값이 없는 것만으로는 부족하다'가 뒤의 경우의 예이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고 증명과 경계의 경우를 다시 따졌다. 자기 검토에서 계수가 2 인 근계만의 진술을 아무 계수에 인용한 곳, 출처의 절 번호, 근거 없이 쓴 판정법을 고쳤다."
 updated: 2026-12-29

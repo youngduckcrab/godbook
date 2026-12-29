@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "정의는 출처의 것이고, 출처는 y ≤ w 로 쓴다. 출처는 이것이 부분순서이고 역원과 맞으며 길이를 키운다는 것을 증명 없이 적는다. 이 항목의 (2)와 (3)은 그 증명이다."
   - ref: geck-malle-reflection-groups
-    loc: "2.2절 Theorem 뒤의 (2), p.11"
+    loc: "2.2절 Theorem 뒤의 (2)와 그 다음 문단, p.11"
     checked: original
     note: "출처는 가장 짧은 표현 하나의 부분낱말의 곱인 것으로 순서를 정하고 the Bruhat–Chevalley order 라 부른다. 이 항목의 정의와는 다른 정의이다."
+  - ref: armstrong-noncrossing-partitions-coxeter
+    loc: "2.3 Reduced Words and Weak Order, 절의 끝에서 둘째 문단, p.22"
+    checked: original
+    note: "출처도 가장 짧은 표현의 부분낱말로 순서를 정하고 the Bruhat order (or strong order) 라 부른다. 이 항목의 정의와는 다른 정의이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 증명의 단계와 예의 수(길이의 분포, 위수, 번갈은 합)를 다시 셈했다."
 updated: 2026-12-29

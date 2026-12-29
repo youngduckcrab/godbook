@@ -18,6 +18,10 @@ sources:
     loc: "2.7절 p.35, Figure 2.7 p.36"
     checked: original
     note: "길이를 세는 다항식이 (2)의 꼴의 곱이라는 것과 형마다의 수의 표가 있다. 출처는 예를 보면 알 수 있는 사실로 소개하고 뒤에서 불변다항식의 차수로 설명한다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "5.10 Uniform polyhedra, p.42–43"
+    checked: original
+    note: "출처는 정120포체의 대칭군이 어떤 균일 다포체의 꼭짓점 14400 개에 자유롭고 추이적으로 작용한다고 적는다. (1)의 H₄형의 위수와 같은 수이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 푸앵카레 다항식의 등식과 앞 주 소행렬식, 위수의 곱을 다시 계산했다."
 updated: 2026-12-29
