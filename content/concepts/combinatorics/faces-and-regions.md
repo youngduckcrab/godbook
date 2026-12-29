@@ -11,17 +11,29 @@ requires: [graph, subgraph, components-of-a-graph, degree-and-handshake-lemma, d
 proof: full
 sources:
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "5.10 Coloring Planar Graphs, Theorem 5.10.2 (p.126), Lemma 5.10.3 의 증명 (p.127)"
+    loc: "5.10 Coloring Planar Graphs, Theorem 5.10.2 와 그 증명 (pp.126–127), Lemma 5.10.3 의 증명 (p.127)"
     checked: original
     note: "출처는 연결 그래프를 변이 가로지르지 않게 그렸을 때 영역의 개수가 r = m − n + 2 임을 증명하고, 영역에 붙은 변을 셀 때 같은 영역이 변의 양쪽에 있으면 그 변을 두 번 센다고 적는다. 영역마다 붙은 변의 수를 더한 것이 2m 이라는 출처의 셈은, (2)의 (ii)의 대응으로 보면 면의 길이의 합이 다트의 개수라는 것이다."
   - ref: levin-discrete-mathematics
-    loc: "2.3 Planar Graphs, source/sec_gt-planar.ptx:571–583 (K_5 정리의 증명)"
+    loc: "2.3 Planar Graphs, 소절 Non-planar Graphs, source/sec_gt-planar.ptx:571–583 (K_5 정리의 증명); Additional Exercises 10번, source/exercises/gt-planar.ptx:184–195; Practice Problems, source/practice/gt-planar.ptx:117–133"
     checked: original
-    note: "출처는 모든 face 를 둘러싼 변의 수를 더하면 변마다 두 번씩 세어 2e 라고 적는다. (2)의 (ii)가 영역의 둘레를 다트의 집합인 면으로 바꾸어 이 셈을 정확히 한다."
+    note: "출처는 모든 face 를 둘러싼 변의 수를 더하면 변마다 두 번씩 세어 2e 라고 적는다. (2)의 (ii)가 영역의 둘레를 다트의 집합인 면으로 바꾸어 이 셈을 정확히 한다. 연습문제 10번은 연결 성분이 둘일 때와 k개일 때 v − e + f 의 값을 묻고, Practice Problems 에도 같은 물음이 있으며 그 답은 1 + k 이다. 반례 '떨어져 있는 두 삼각형의 면과 영역'의 영역 3개가 k = 2 인 경우의 셈이다."
   - ref: afp-planarity-certificates
     loc: "초록"
     checked: original
-    note: "출처의 초록은 combinatorial map 으로 정의한 평면성을 combinatorial planarity 라 부른다. 이 항목의 (4)는 그림에서 조합적인 자료로 가는 방향이고, 증명은 이 사이트가 썼다."
+    note: "출처의 초록은 평면성을 combinatorial map 으로 형식화하고, 쿠라토프스키 정리에서 combinatorial planarity 가 나온다는 것을 증명한다고 적는다. 이 항목의 (4)는 그림에서 조합적인 자료로 가는 방향이고, 증명은 이 사이트가 썼다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Planar Graphs, Euler's Formula 의 증명, source/s_graphs_planar.ptx:64–87; 활동지 Euler's Polyhedral Formula, source/worksheets/graphs.ptx:499–506"
+    checked: original
+    note: "출처는 변 하나를 지워 두 연결 성분으로 나뉜 그래프에서 유계가 아닌 face 가 성분마다 한 번씩 두 번 세어진다고 하고, 두 성분의 face 의 수를 더한 것에서 1 을 뺀다. (3)의 둘째 등식에서 |𝒞_G| = 2 인 경우와 같은 셈이다. 활동지는 연결이 아닌 그래프에서 n − m + f = 2 가 성립하지 않는 예를 찾으라고 한다. 반례 '떨어져 있는 두 삼각형의 면과 영역'이 그런 예이기도 하다."
+  - ref: planetmath-plane-topology
+    loc: "05C10-PlanarGraph.tex:47 (Description)"
+    checked: original
+    note: "출처는 변이 m개, 꼭짓점이 n개, 연결 성분이 k개일 때 face 의 수가 m − n + k + 1 이라고 증명 없이 적는다. (3)의 영역의 개수 N 이 이 수이다. 회전계의 면의 개수는 이것보다 k − 1 만큼 크다."
+  - ref: przytycki-graphs-and-links
+    loc: "V장 1절, p. 16"
+    checked: original
+    note: "출처는 연결인 plane graph 의 쌍대그래프의 꼭짓점을 평면에서 그래프를 뺀 것의 연결 성분으로 정하고, 연결이 아닌 그래프의 쌍대그래프는 성분마다의 쌍대그래프를 서로소로 합한 것으로 정한다. 그래서 그 꼭짓점의 개수는 영역의 개수가 아니라 성분마다 센 영역의 개수의 합이고, (3)의 F(G, ρ) 가 면을 세는 방식과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

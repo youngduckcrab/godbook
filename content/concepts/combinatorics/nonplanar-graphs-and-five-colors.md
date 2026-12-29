@@ -11,13 +11,25 @@ requires: [graph, subgraph, graph-isomorphism, bipartite-graph, degree-and-hands
 proof: full
 sources:
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "5.10 Coloring Planar Graphs, Lemma 5.10.3, Theorem 5.10.4, Lemma 5.10.5, Theorem 5.10.6 (pp.127–128), Exercises 5.10 의 1번 (p.128)"
+    loc: "5.10 Coloring Planar Graphs, Lemma 5.10.3, Theorem 5.10.4, Lemma 5.10.5, Theorem 5.10.6 (pp.127–128), Exercises 5.10 의 1번 (p.128); 1.1 Examples (p.10), Exercises 1.1 의 9번, 10번 (p.11)"
     checked: original
-    note: "출처의 네 진술이 차례로 (3)의 앞 문장, (2)의 n = 5 인 경우, (4)의 앞 문장, (5)이다. 출처의 Lemma 5.10.3 은 연결 그래프에 대한 것이고 이 항목의 (3)은 연결 그래프가 아니어도 된다. 연습문제 1번은 K_{3,3} 이 planar 가 아님을 보이고 그 채색수를 구하라고 한다. 출처의 오색 정리의 증명은 번갈아 칠해진 경로와 v 가 이루는 사이클의 안과 밖을 그림으로 말한다. 이 항목은 그 부분을 회전계로 증명한 강의 '그래프 이론 2'의 정리를 인용한다."
+    note: "출처의 네 진술이 차례로 (3)의 앞 문장, (2)의 n = 5 인 경우, (4)의 앞 문장, (5)이다. 출처의 Lemma 5.10.3 은 연결 그래프에 대한 것이고 이 항목의 (3)은 연결 그래프가 아니어도 된다. 연습문제 1번은 K_{3,3} 이 planar 가 아님을 보이고 그 채색수를 구하라고 하며, 이분 그래프에 대해 Lemma 5.10.3 과 같은 보조정리를 증명하라는 도움말을 붙인다. (3)의 뒤 문장이 그 보조정리이다. 1.1절은 K_5 를 변이 가로지르지 않게 그릴 수 없다는 것을 몇 분 그려 보면 납득할 것이라고 적고, 연습문제 1.1 의 9번과 10번은 K_5 와 K_{3,3} 을 가로지르는 곳이 한 쌍뿐이게 그리라고 한다. 출처의 오색 정리의 증명은 번갈아 칠해진 경로와 v 가 이루는 사이클의 안과 밖에 v 의 이웃 v_2 와 v_4 가 하나씩 있다고 하며, 그 까닭은 따로 적지 않는다. 이 항목은 그 부분을 회전계로 증명한 강의 '그래프 이론 2'의 정리를 인용한다."
   - ref: levin-discrete-mathematics
-    loc: "2.3 Planar Graphs, 소절 Non-planar Graphs, source/sec_gt-planar.ptx:480–517, 548–591, 610–661; Additional Exercises, source/exercises/gt-planar.ptx:233–271"
+    loc: "2.3 Planar Graphs, 소절 Non-planar Graphs, source/sec_gt-planar.ptx:480–517, 548–591, 610–661; 같은 절의 K_{2,3} 의 두 그림 :70–134, 정육면체의 그림 :726–745; Additional Exercises 12번, 13번, source/exercises/gt-planar.ptx:233–271; 2.5 Coloring, 소절 Coloring Vertices, source/sec_gt-coloring.ptx:315–343; 2.5 Additional Exercises, source/exercises/gt-coloring.ptx:183–216, 354–364; 2.8 Chapter Summary 의 Chapter Review, source/exercises/gt-conc.ptx:530–621"
     checked: original
-    note: "출처는 K_5 와 K_{3,3} 이 planar 가 아님을 오일러 공식으로 증명한다. 어떤 m, n 에서 K_n 과 K_{m,n} 이 planar 인지 묻는 물음(515)의 답이 (2)이다. 예시 '세 집과 세 공급원'은 출처가 K_{3,3} 으로 풀었다고 말하는 퍼즐(610–613)이다."
+    note: "출처는 K_5 와 K_{3,3} 이 planar 가 아님을 오일러 공식으로 증명한다. 어떤 m, n 에서 K_n 과 K_{m,n} 이 planar 인지 묻는 물음(515)의 답이 (2)이다. 예시 '세 집과 세 공급원'은 출처가 K_{3,3} 이 planar 가 아니라는 것이 그 답이라고 적는 퍼즐(610–613)이다. 출처는 K_{2,3} 을 변이 엇갈리지 않게 다시 그려 보인다((2)의 K_{2,n} 에서 n = 3 인 경우). 연습문제 12번은 e ≤ 3v − 6 을, 13번은 차수가 5 이하인 꼭짓점이 있음을 증명하라고 한다((3)과 (4)의 앞 문장). 출처는 (5)보다 강한 사색 정리를 증명 없이 진술하고, 2.5절의 연습문제는 채색수가 6 이하임을 증명하라고 한다. Chapter Review 의 풀이는 K_{n,n} 이 planar 인 것은 n < 3 일 때뿐이라 하고, K_{3,4} 는 K_{3,3} 을 부분그래프로 가지므로 planar 가 아니라고 한다((2)와 (1)). 확인 질문 '정육면체의 꼭짓점과 모서리로 만든 그래프에 변을 더해, 평면에 그릴 수 있는 이분 그래프로 남게 할 수 있는가?'의 그래프는 출처가 작은 정사각형을 큰 정사각형 안에 넣어 그리고(726–745), 2.5절의 연습문제가 두 색으로 칠해 이분 그래프라고 하는 것이다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Planar Graphs, source/s_graphs_planar.ptx:3, 90–128, 148–161; 장 Graph Theory 의 첫머리, source/ch_graphs.ptx:9; Exercises, source/s_graphs_exercises.ptx:467–494, 573–577"
+    checked: original
+    note: "출처는 세 집에 물, 전기, 가스를 선이 가로지르지 않게 잇는 문제로 장을 시작하고 그 그래프가 K_{3,3} 이라고 한다. 예시 '세 집과 세 공급원'과 같은 문제이다. 이어 m ≤ 3n − 6 을 증명하고, 그것으로 K_5 가, 따라서 n ≥ 5 인 K_n 이 planar 가 아니라고 한다. K_{3,3} 은 이 부등식을 만족하지만 planar 가 아니라는 것도 적는다(105–108). 반례 '변이 적은데 그릴 수 없는 그래프'와 같은 대상, 같은 결론이다. (6)의 바꾼 그래프를 출처는 elementary subdivision 이라 하고(114), planar 가 아닌 그래프의 elementary subdivision 은 planar 가 아니라고 증명 없이 말한다(117). 쿠라토프스키 정리는 증명 없이 진술한다. 연습문제의 한 풀이는 차수가 4 이상인 꼭짓점이 다섯 개가 되지 않아 K_5 의 세분이 없다고 한다. 반례 '변 위에 꼭짓점을 하나 더한 $K_{3,3}$'에서 K_5 를 제외하는 까닭과 같은 논법이다. 다른 연습문제는 K_5 에서 변 하나를 뺀 그래프를 그리라고 하고, 차수가 5 이하인 꼭짓점이 있음을 보이라고 한다. 예시 '세 집과 세 공급원'은 K_{3,3} 에서 변 하나를 뺀 그래프를 그린다. 출처는 Heawood 가 모든 planar 그래프의 채색수가 5 이하임을 보였다고 적고, 증명은 하지 않는다."
+  - ref: planetmath-plane-topology
+    loc: "05C10-PlanarGraph.tex:49–58 (Description); 05C10-KuratowskisTheorem.tex:29"
+    checked: original
+    note: "출처는 K_4 보다 큰 완전그래프는 planar 가 아니라고 증명 없이 적고 K_4 의 그림을 보인다((2)의 첫 문장). 쿠라토프스키 정리의 진술은 K_5 나 K_{3,3} 과 동형인 부분그래프뿐 아니라 그 세분인 부분그래프도 말한다. 반례 '변 위에 꼭짓점을 하나 더한 $K_{3,3}$'은 (1)의 조건만으로는 모자라 세분까지 보아야 하는 경우이다."
+  - ref: grinberg-introduction-to-graph-theory
+    loc: "2.2 Drawing graphs, Example 2.2.2 의 (c), pp. 13–14; 6.8 Some recent results, p. 319"
+    checked: original
+    note: "출처는 K_5 를 두 곡선이 한 번만 만나게 그린 뒤 만나는 곳을 모두 없앨 수 있느냐고 묻고, 답은 'no' 이며 평면에 그린 곡선에 관한 위상수학의 문제라고 적는다. 증명은 다른 책을 가리킨다. (2)의 n = 5 인 경우가 그 답이다. 6.8절은 사색 정리를 증명 없이 소개한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

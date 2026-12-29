@@ -13,11 +13,23 @@ sources:
   - ref: afp-planarity-certificates
     loc: "초록"
     checked: original
-    note: "출처의 초록은 평면성을 combinatorial map 으로 형식화하고, 쿠라토프스키 정리에서 combinatorial planarity 가 나온다는 것을 증명한다고 적는다. 이 항목의 (3)과 (4)는 쿠라토프스키 정리를 거치지 않고 그림과 회전계를 바로 잇는다. 진술과 증명은 이 사이트가 썼다."
+    note: "출처의 초록은 평면성을 combinatorial map 으로 형식화하고, 쿠라토프스키 정리에서 combinatorial planarity 가 나온다는 것을 증명한다고 적는다. 이 항목의 (3)과 (4)는 쿠라토프스키 정리를 거치지 않고 그림과 회전계를 바로 잇는다. 초록은 평면성의 증서인 combinatorial map 을 검사하는 프로그램도 다룬다고 적는다. 확인 질문 '주어진 그래프를 평면에 그릴 수 있는지를 유한 번의 셈으로 알아낼 수 있는가?'에서 회전계마다 결손을 확인하는 것과 같은 발상이다. 진술과 증명은 이 사이트가 썼다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.10 Coloring Planar Graphs, Definition 5.10.1 (p.126), Theorem 5.10.2 의 증명 (p.127)"
     checked: original
     note: "출처는 그림이 있는 그래프를 planar 라 정의한다. (4)의 (i)이 그 정의이다. Theorem 5.10.2 의 증명은 사이클 위의 변을 하나씩 지워 나무까지 내려가는 귀납이다. 이 항목의 (3)의 증명도 차수가 1 인 꼭짓점이 없으면 사이클 위의 변을 지우는데, 지운 변을 다시 그려 넣는 방향이 증명의 내용이다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Planar Graphs, source/s_graphs_planar.ptx:22, 64–87, 120–128"
+    checked: original
+    note: "출처는 변을 꺾은선 호로 그린 그림으로 planar 를 정의하고, 임의의 곡선 대신 꺾은선 호를 써도 제약이 되지 않는다고 한다. (4)의 (i)과 (ii)가 같다는 것이 그 내용이다. 오일러 공식의 증명은 변 하나를 지울 때 그래프가 연결로 남는지에 따라 나눈다. 출처는 planar 인지의 판정으로 쿠라토프스키 정리를 증명 없이 진술하고, 그것을 쓰는 효율적인 알고리즘이 있다고 적는다. (4)는 부분그래프 대신 회전계로 하는 판정이다."
+  - ref: levin-discrete-mathematics
+    loc: "2.3 Planar Graphs, 소절 Euler's Formula for Planar Graphs, source/sec_gt-planar.ptx:413–461; 2.8 Chapter Summary 의 Chapter Review, source/exercises/gt-conc.ptx:259–264"
+    checked: original
+    note: "출처는 그림을 한 단계씩 만들면서 새 꼭짓점과 그것을 잇는 변을 함께 더하거나 있던 두 꼭짓점을 변으로 잇는다. (1)과 (2)가 이 두 단계를 정해진 회전계에 맞추어 하는 것이다. 정사각형에 대각선 하나를 그은 그래프가 그 단계를 보이는 그림(424–450)에 나오며, 예시 '사각형에 대각선을 그려 넣기'에서 얻는 그래프와 같다. Chapter Review 의 풀이는 모든 나무가 planar 라고 적는다. 예시 '나무는 어떤 차례로든 그려진다'는 이웃의 차례까지 정해 준 경우이다."
+  - ref: planetmath-plane-topology
+    loc: "05C10-KuratowskisTheorem.tex:29"
+    checked: original
+    note: "출처는 유한그래프가 planar 인 것은 K_5 나 K_{3,3} 과 동형이거나 그 세분인 부분그래프를 갖지 않는 것과 같다고 증명 없이 진술한다. (4)는 같은 성질을 회전계로 판정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

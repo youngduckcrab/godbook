@@ -11,13 +11,21 @@ requires: [graph, graph-isomorphism, degree-and-handshake-lemma, drawing-of-a-gr
 proof: full
 sources:
   - ref: planetmath-plane-topology
-    loc: "example of planar graph with two different embeddings into the plane, 05C10-ExampleOfPlanarGraphWithTwoDifferentEmbeddingsIntoThePlane.tex:46–57"
+    loc: "example of planar graph with two different embeddings into the plane, 05C10-ExampleOfPlanarGraphWithTwoDifferentEmbeddingsIntoThePlane.tex:46–57; 05C10-PlanarGraph.tex:45–47 (Description)"
     checked: original
-    note: "출처는 그림 파일로 준 두 plane graph G_1, G_2 가 같은 multigraph 를 갖지만 동형이 아니라고 하고, 까닭으로 G_1 에서는 모든 face 가 가운데 영역과 이웃하는데 G_2 에는 다른 모든 face 와 이웃하는 face 가 없다는 것을 든다. 받은 원본에는 그림 파일이 없어 어떤 그래프인지는 확인하지 못했다. 이 항목의 (3)은 같은 현상의 예이고, 구별하는 데 이웃한 영역 대신 영역의 경계에 포함되는 변의 개수를 쓴다."
+    note: "출처는 그림 파일로 준 두 plane graph G_1, G_2 가 같은 multigraph 를 갖지만 동형이 아니라고 하고, 까닭으로 G_1 에서는 모든 face 가 가운데 영역과 이웃하는데 G_2 에는 다른 모든 face 와 이웃하는 face 가 없다는 것을 든다. 받은 원본에는 그림 파일이 없어 어떤 그래프인지는 확인하지 못했다. 이 항목의 (3)은 같은 현상의 예이고, 구별하는 데 이웃한 영역 대신 영역의 경계에 포함되는 변의 개수를 쓴다. 다른 항목 05C10-PlanarGraph 는 face 의 수를 꼭짓점, 변, 연결 성분의 개수로 적는다((1)의 (i)). 또 구면에 그리면 바깥 영역이 특별하지 않게 된다고 적는다. 예시 '둘 다 안쪽에 매단 그림'과 반례 '면의 길이가 같은데 옮길 수 없는 두 그림'은 평면에서 유계인 영역과 유계가 아닌 영역이 구별되기 때문에 두 그림이 달라지는 경우이다."
   - ref: levin-discrete-mathematics
-    loc: "2.3 Planar Graphs, source/sec_gt-planar.ptx:140–149"
+    loc: "2.3 Planar Graphs, 소절 Section Preview, source/sec_gt-planar.ptx:136–149"
     checked: original
     note: "출처는 변이 가로지르지 않게 그리는 한 face 의 수가 그리는 방법과 상관없이 같다고 적는다. (1)의 (i)이 그 사실이다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Planar Graphs, Euler's Formula 의 진술, source/s_graphs_planar.ptx:52–61"
+    checked: original
+    note: "출처는 연결 그래프의 모든 planar drawing 에서 face 의 수가 n − m + f = 2 로 정해진다고 진술한다. 연결 그래프일 때의 (1)의 (i)의 영역의 개수이다."
+  - ref: przytycki-graphs-and-links
+    loc: "V장 1절, Fig. 1.6 과 각주 11, p. 16"
+    checked: original
+    note: "출처는 연결 그래프를 평면에 다르게 매장하면 쌍대그래프가 달라질 수 있다고 하고 Fig. 1.6 에 두 예를 그린다. 하나는 한 꼭짓점에 고리 셋이 붙은 그래프이고, 다른 하나는 겹친 변이 있는 그래프이다. (3)은 같은 현상을 고리도 겹친 변도 없는 그래프에서 보인다. 출처는 3-연결인 planar 그래프에서는 쌍대그래프가 하나로 정해진다고도 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처의 초록은 평면성을 combinatorial map 으로 형식화했다고 적는다. 회전계는 이 사이트가 강의 '그래프 이론 2'에서 정의한 것이고, 출처의 초록에는 그림에서 그런 자료를 얻는 방법이 적혀 있지 않다. 이 항목의 진술과 증명은 이 사이트가 썼다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "5.10 Coloring Planar Graphs, Theorem 5.10.6 의 증명과 Figure 5.10.4 (pp.127–128)"
+    loc: "5.10 Coloring Planar Graphs, Theorem 5.10.6 의 증명 (pp.127–128)과 Figure 5.10.4 (p.128)"
     checked: original
     note: "출처는 차수가 5 인 꼭짓점 둘레의 이웃 다섯에 Figure 5.10.4 처럼 v1 부터 v5 까지 차례로 이름을 붙이고 그 차례를 증명에 쓴다. 차례가 무엇인지는 그림으로만 보인다. 이 항목의 (2)는 꺾은선 그림에서 그런 차례를 각으로 정한 것이다."
 status: reviewed
