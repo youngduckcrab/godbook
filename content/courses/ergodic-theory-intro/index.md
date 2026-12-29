@@ -1,12 +1,26 @@
 ---
 title: 에르고딕 이론 입문
 title_en: Introduction to Ergodic Theory
-summary: 확률을 보존하는 변환을 되풀이할 때 시간 평균이 어떻게 되는지를 다루는 강의입니다. 집합대수 위의 확률에서 시작해 푸앵카레의 재귀 정리와 버코프의 에르고딕 정리를 증명하고, 정규수와 연분수 숫자의 빈도에 쓴 뒤 엔트로피로 변환을 구별합니다.
+summary: 확률을 보존하는 변환을 되풀이할 때 시간 평균이 어디로 가는지를 다루는 강의입니다. 집합대수 위의 확률에서 시작해 푸앵카레의 재귀 정리와 버코프의 에르고딕 정리를 증명하고, 정규수, 큰 수의 강법칙, 연분수 숫자의 빈도에 씁니다. 섞임과 약한 섞임을 견주고, 끝으로 엔트로피로 변환을 구별합니다.
 level: undergrad
 order: 81
 track: 해석
-requires: [language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, topology-intro, combinatorics-and-graphs, lebesgue-integration, series-and-power-series, topology-2, number-theory-3, dynamical-systems-intro, discrete-probability, linear-algebra-2, markov-chains, complex-numbers, metric-spaces-and-completeness, polynomials-fields-and-galois, modules-over-euclidean-domains, linear-algebra-3, complex-linear-algebra, hilbert-spaces-intro, improper-integrals, information-theory-intro, convexity-and-linear-programming, mathematical-logic-intro, fourier-series, transcendental-numbers]
+requires: [abstract-algebra, language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, topology-intro, combinatorics-and-graphs, lebesgue-integration, series-and-power-series, topology-2, number-theory-3, dynamical-systems-intro, discrete-probability, linear-algebra-2, markov-chains, complex-numbers, metric-spaces-and-completeness, polynomials-fields-and-galois, modules-over-euclidean-domains, linear-algebra-3, complex-linear-algebra, hilbert-spaces-intro, improper-integrals, information-theory-intro, convexity-and-linear-programming, mathematical-logic-intro, fourier-series, transcendental-numbers]
 status: in-progress
 ---
 
-원 위의 점을 일정한 각도만큼 계속 돌리거나, 소수의 첫 자리를 하나씩 지워 나간다고 해 봅시다. 같은 규칙을 되풀이할 뿐인데 점은 여기저기를 돌아다닙니다. 이때 점이 정해진 구간에 머무는 시간의 비율은 얼마일까요? 많은 경우에 답은 구간의 길이이고, 어디서 출발했는지는 거의 상관이 없습니다. 이 강의는 이 "거의"가 무슨 뜻인지를 정하고, 언제 시간 평균이 공간 평균과 같아지는지를 증명합니다.
+원 위의 점을 일정한 각도만큼 계속 돌리거나, 소수 전개의 첫 자리를 하나씩 지워 나간다고 해 봅시다. 이때 점이 정해진 구간에 머무는 시간의 비율은 얼마일까요? 돌리는 각도가 한 바퀴의 무리수 배이면 답은 구간의 길이이고, 어디서 출발해도 같습니다. 첫 자리를 지우는 쪽에서는 거의 모든 출발점에서 답이 구간의 길이이지만, 그렇지 않은 출발점도 있습니다. 이 강의는 이 "거의 모든"이 무슨 뜻인지를 정하고, 언제 시간 평균이 공간 평균과 같아지는지를 증명합니다.
+
+앞부분은 틀과 첫 정리들입니다. 확률은 σ-대수가 아니라 **집합대수**, 곧 여집합과 두 집합의 합집합에 닫힌 집합족 위에 둡니다. 예를 들어 $[0, 1)$에서는 유한 개의 구간의 합집합에만 길이를 줍니다. 이 틀 위에서 영집합과 적분을 정하고, 확률을 보존하는 변환인 보측변환을 정의합니다. 푸앵카레의 재귀 정리는 확률이 양수인 집합의 거의 모든 점이 그 집합으로 돌아온다는 것입니다. 이어서 힐베르트 공간에서 폰 노이만의 평균 에르고딕 정리를 증명하고, 에르고딕 보측변환을 정의합니다. 에르고딕이면 확률이 양수인 집합의 점이 처음 돌아오기까지 걸리는 시간의 평균은 그 확률의 역수입니다. 이것이 카츠의 보조정리입니다.
+
+가운데 부분의 중심은 버코프의 에르고딕 정리입니다. 적분가능한 함수의 시간 평균은 거의 모든 점에서 수렴하고, 변환이 에르고딕이면 그 극한은 함수의 적분입니다. 이 정리를 숫자를 한 자리씩 미는 변환에 쓰면 거의 모든 실수가 정규수라는 보렐의 정리가 나옵니다. 어느 밑으로 써도 길이가 같은 숫자 묶음들이 같은 비율로 나온다는 뜻입니다. 글자의 무한 열을 미는 시프트에 쓰면 큰 수의 강법칙이 나옵니다. 에르고딕보다 강한 성질인 약한 섞임과 섞임도 다룹니다. 섞임이면 약한 섞임이고 약한 섞임이면 에르고딕입니다. 무리수만큼의 회전은 에르고딕이지만 약한 섞임이 아니고, $2$ 이상인 자연수 $b$를 곱하고 정수 부분을 버리는 변환은 섞임입니다.
+
+뒷부분은 두 가지 쓰임입니다. $0$과 $1$ 사이의 무리수 $x$를 $\frac{1}{x}$의 소수 부분으로 보내는 가우스 변환은 연분수의 첫 숫자를 지웁니다. 이 변환이 보존하는 확률을 찾고 에르고딕임을 보이면, 거의 모든 수에서 연분수의 숫자마다 나오는 비율이 정해집니다. 숫자들의 기하평균은 힌친 상수로 수렴하고, $n$번째 수렴분수의 분모의 $n$제곱근은 레비 상수로 수렴합니다. 마지막 단원은 변환의 엔트로피입니다. 회전의 엔트로피는 $0$이고 $b$배 사상의 엔트로피는 $\ln b$이며, 글자가 유한 개인 베르누이 시프트의 엔트로피는 글자의 분포의 엔트로피입니다. 인자의 엔트로피는 원래 것보다 크지 않으므로, 예를 들어 $3$배 사상은 $2$배 사상의 인자가 될 수 없습니다.
+
+이름의 약속은 다음과 같습니다. **집합대수 확률공간**의 확률은 합집합이 집합대수에 드는 서로소인 집합열에서만 가산 가법성을 요구합니다. **거의 어디서나**는 예외인 점들을 집합대수의 원소로 된 집합열이 끝없이 여러 번 덮고 그 확률의 합이 유한하다는 뜻입니다. **에르고딕**은 두 집합 $A$, $B$의 상관 $\mu(A \cap T^{-k}(B))$의 평균이 $\mu(A)\mu(B)$로 수렴한다는 것으로 정의합니다. 흔한 정의는 $T^{-1}(A) = A$인 집합의 확률이 $0$이나 $1$뿐이라는 것인데, 집합대수에서는 이것만으로 모자란 예가 있습니다. σ-대수에서는 두 정의가 같다는 것을 증명합니다. **유일 에르고딕**은 측도 대신 연속함수 위의 불변 평균이 하나뿐이라는 말로 정합니다. 행렬의 성질인 에르고딕 연쇄와 보측변환의 에르고딕은 다른 말이고, 둘의 관계는 마르코프 시프트에서 밝힙니다.
+
+앞의 강의에서 여러 도구를 빌립니다. 측도공간과 실수의 영집합은 강의 "르베그 적분과 측도론", 원의 회전과 등분포와 기호 공간은 강의 "동역학계 입문"의 것입니다. 연분수는 "정수론 3", 직교사영과 수반작용소는 "힐베르트 공간과 함수해석 입문", 에르고딕 연쇄와 정칙 연쇄는 "마르코프 연쇄", 유한 확률분포의 엔트로피는 "정보이론 입문", 기댓값은 "이산 확률"에서 가져옵니다. 이 도구들은 쓰는 자리마다 해당 항목으로 이어 두었습니다.
+
+주로 견주어 본 문헌은 Alejandro Kocsard 의 강의록(출처 항목 `kocsard-ergodic-theory`), Ronggang Shi 의 강의를 받아 적은 노트(출처 항목 `shi-ergodic-theory-notes`), Valery V. Ryzhikov 의 강의록(출처 항목 `ryzhikov-ergodic-transformations`), Klaas Landsman 의 엔트로피 강의록(출처 항목 `landsman-okinawa-lectures-on-entropy`)입니다. 이 문헌들은 σ-대수 위의 측도로 쓰므로, 집합대수에 맞춘 진술과 증명은 출처와 다릅니다. 다른 곳은 항목마다 출처 메모에 적습니다.
+
+이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)를 쓰지 않습니다. 실수 위의 르베그 측도도 쓰지 않습니다. 가산 개의 영집합의 합집합은 덮는 집합열들이 함께 주어졌을 때만 영집합이라고 말합니다. 다음은 다루지 않습니다: 르베그 측도 위의 σ-대수 판, σ-대수에 대한 조건부 기댓값과 에르고딕 분해, 불변인 보렐 측도의 존재, 약한 섞임을 고유함수로 판정하는 정리, 약한 섞임이지만 섞임이 아닌 변환의 예, 가우스 변환의 섞임, 가산 분할과 가우스 변환의 엔트로피, 섀넌–맥밀런–브라이먼 정리, 엔트로피가 같은 베르누이 시프트에 관한 오른스타인의 정리, 위상 엔트로피, 양쪽으로 무한한 시프트.

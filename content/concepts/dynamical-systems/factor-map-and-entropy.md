@@ -33,7 +33,7 @@ added: 2026-12-29
 
 아래에서 $(X, \mathcal{A}, \mu)$와 $(Y, \mathcal{B}, \nu)$는 집합대수 확률공간이고, $T : X \to X$와 $S : Y \to Y$는 각각의 보측변환이다.
 
-**외측도.** $E \subseteq X$에 대하여, $\mathcal{A}$의 원소로 된 집합열 $(A_n)$이 $E \subseteq \bigcup_{n=1}^{\infty} A_n$을 만족하고 $\sum_{n=1}^{\infty} \mu(A_n)$이 실수일 때 이 합 전체의 집합을 생각하자. 첫 항이 $X$이고 나머지가 $\emptyset$인 집합열이 있으므로 이 집합은 $1$을 원소로 갖고, 원소는 모두 $0$ 이상이다. 그 [[infimum-exists|하한]]을 $\mu^*(E)$로 쓰고 $E$의 **외측도**이라 한다. $0 \le \mu^*(E) \le 1$이다.
+**외측도.** $E \subseteq X$에 대하여, $\mathcal{A}$의 원소로 된 집합열 $(A_n)$이 $E \subseteq \bigcup_{n=1}^{\infty} A_n$을 만족하고 $\sum_{n=1}^{\infty} \mu(A_n)$이 실수일 때 이 합 전체의 집합을 생각하자. 첫 항이 $X$이고 나머지가 $\emptyset$인 집합열이 있으므로 이 집합은 $1$을 원소로 갖고, 원소는 모두 $0$ 이상이다. 그 [[infimum-exists|하한]]을 $\mu^*(E)$로 쓰고 $E$의 **외측도**라 한다. $0 \le \mu^*(E) \le 1$이다.
 
 **넓힌 집합대수.** $E \subseteq X$ 가운데, 모든 양의 실수 $\varepsilon$에 대하여 $\mu^*(E \mathbin{\triangle} A) < \varepsilon$인 $A \in \mathcal{A}$가 있는 것 전체의 집합을 $\overline{\mathcal{A}}$라 하고, $E \in \overline{\mathcal{A}}$에서 $\overline{\mu}(E) = \mu^*(E)$로 둔다.
 
