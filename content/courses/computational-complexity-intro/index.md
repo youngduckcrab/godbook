@@ -5,12 +5,9 @@ summary: 튜링 기계의 걸음 수와 칸 수로 문제의 어려움을 재고
 level: undergrad
 order: 75
 track: 기초
-requires: [abstract-algebra, language-of-math, number-theory-intro, analysis-intro, combinatorics-and-graphs, group-actions-and-sylow, set-theory-size-order-choice, mathematical-logic-intro, computability-and-incompleteness, computability-2, automata-and-formal-languages, discrete-probability, primality-and-factoring]
+requires: [ramsey-and-probabilistic-method, graph-theory-2, abstract-algebra, language-of-math, number-theory-intro, analysis-intro, combinatorics-and-graphs, group-actions-and-sylow, set-theory-size-order-choice, mathematical-logic-intro, computability-and-incompleteness, computability-2, automata-and-formal-languages, discrete-probability, primality-and-factoring]
 status: in-progress
-planned_units:
-  - NP 완전 문제들
-  - 공간 복잡도
-  - 위계 정리와 신탁
+planned_units: []
 ---
 
 지도의 나라들을 세 가지 색으로 칠하되 이웃한 나라끼리는 다른 색이 되게 하고 싶다고 해 봅시다. 누가 다 칠한 지도를 보여 주면, 이웃한 나라끼리 색이 다른지는 경계를 하나씩 보며 금방 확인할 수 있습니다. 그런데 빈 지도를 받아 직접 칠하려면 어떨까요? 모든 방법을 해 보면 언젠가는 답을 알지만, 나라가 백 개만 되어도 방법의 수가 $3^{100}$가지입니다. 답을 확인하는 일과 답을 찾는 일의 어려움이 정말로 다른지를 묻는 것이 이 강의의 중심에 있는 물음입니다.
