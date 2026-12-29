@@ -9,7 +9,6 @@ requires: [simplicial-homology, language-of-math, number-theory-intro, number-th
 status: in-progress
 planned_units:
   - "작은 군의 분류"
-  - "프라티니 부분군과 유한 p-군"
   - "슈어–차센하우스 정리와 홀 부분군"
 ---
 
