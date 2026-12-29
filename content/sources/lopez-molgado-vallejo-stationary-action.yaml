@@ -1,0 +1,10 @@
+type: paper
+authors: [E. López, A. Molgado, J. A. Vallejo]
+title: "The principle of stationary action in the calculus of variations"
+edition: arXiv:1205.0865v2
+year: 2012
+url: https://arxiv.org/abs/1205.0865
+arxiv: "1205.0865"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "일차 변분과 둘째 변분, 오일러–라그랑주 방정식, 야코비 방정식과 켤레점, 볼록 라그랑지언의 최소를 물리의 예와 함께 정리한 해설 논문이다. 정리 2.6 과 3.6 의 증명은 둘째 변분이 도함수의 제곱의 적분보다 크다는 것까지만 보이고, C¹ 노름의 제곱보다 크다는 진술에는 이르지 않는다. 그 부분은 인용하지 않는다. 문장과 예를 옮기지 않는다. PDF(25쪽, sha256 104eef557697e8a4df29f07c1ae7262361915114e9169d69b8f8ab322206fca8)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

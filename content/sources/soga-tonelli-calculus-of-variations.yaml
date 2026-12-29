@@ -1,0 +1,10 @@
+type: paper
+authors: [Kohei Soga]
+title: "A remark on Tonelli's calculus of variations"
+edition: arXiv:2205.07676v2
+year: 2023
+url: https://arxiv.org/abs/2205.07676
+arxiv: "2205.07676"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "볼록하고 초선형인 라그랑지언의 최소화 함수의 존재를, 구간을 나눈 유한 차원 문제의 최소점에서 극한을 취해 절대연속함수 없이 증명한 논문이다. v1 은 2022년에 나왔다. 문장과 예를 옮기지 않는다. PDF(10쪽, sha256 2b3685ea71f117065d0fba1d3e161abeb07711a6c63b606dd5ecc5f56b87d80a)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

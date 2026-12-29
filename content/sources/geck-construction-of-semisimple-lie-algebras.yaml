@@ -1,0 +1,10 @@
+type: paper
+authors: [Meinolf Geck]
+title: "On the construction of semisimple Lie algebras and Chevalley groups"
+edition: "arXiv:1602.04583 v5 (2016-09-26)"
+year: 2016
+url: https://arxiv.org/abs/1602.04583
+arxiv: "1602.04583"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "루스티그의 표준기저를 써서, 근계로부터 단순 리 대수를 행렬로 바로 만드는 짧은 논문이다. 이 사이트는 arXiv 의 v5 PDF(14쪽)를 기준으로 삼고, 인쇄 쪽은 PDF 쪽과 같다. 번호는 절마다 하나로 이어진다."

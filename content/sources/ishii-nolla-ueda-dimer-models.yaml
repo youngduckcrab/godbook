@@ -1,0 +1,10 @@
+type: paper
+authors: [Akira Ishii, Álvaro Nolla de Celis, Kazushi Ueda]
+title: "Dimer models and group actions"
+edition: arXiv:1903.01775v2
+year: 2023
+url: https://arxiv.org/abs/1903.01775
+arxiv: "1903.01775"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "주제는 다이머 모형이지만 4절에 GL(2, ℤ) 의 유한 부분군의 분류와 그 증명(격자의 가장 짧은 벡터를 쓴다)이, 7절에 벽지군의 정의가 있다. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. PDF 27쪽(sha256 f853e6ae3099a2441fbc3c982f5b1c37755e8b6d8636ed231efce9f3d975587e), 인쇄 쪽 = PDF 쪽. 이 사이트의 loc 은 '<절 번호> <절 제목>, <번호 이름>, p.<쪽>' 꼴로 적는다."

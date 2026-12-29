@@ -1,0 +1,10 @@
+type: paper
+authors: [R. K. P. Zia, Edward F. Redish, Susan R. McKay]
+title: "Making Sense of the Legendre Transform"
+edition: arXiv:0806.1147v2
+year: 2009
+url: https://arxiv.org/abs/0806.1147
+arxiv: "0806.1147"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "도함수가 순증가하는 한 변수 함수의 르장드르 변환과 그 대칭성을 설명한 해설 논문이다. 출판본의 doi 는 10.1119/1.3119512 이다. v1 은 2008년에 나왔다. 문장과 예를 옮기지 않는다. PDF(11쪽, sha256 116c83a6f34f57d1aeb2b235c80f89118f2e8a1f59a9d338b6edfcd864800407)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

@@ -1,0 +1,10 @@
+type: paper
+authors: [Ben Green]
+title: "Finite field models in additive combinatorics"
+edition: "arXiv:math/0409420v1"
+year: 2004
+url: https://arxiv.org/abs/math/0409420
+arxiv: "math/0409420"
+access: open
+license: arXiv assumed-1991-2003
+note: "유한체 위의 벡터공간에서 덧셈 조합론의 정리를 다룬 개관 논문이다. 2절(푸리에 해석)과 4절(메슐럼의 정리)을 쓴다. PDF 의 쪽 머리말의 제목은 'FINITE FIELD MODELS IN ARITHMETIC COMBINATORICS' 이다. arXiv 초록 쪽의 라이선스 표시는 assumed-1991-2003 이며 Creative Commons 라이선스가 아니다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. PDF 는 24쪽이고 인쇄된 쪽 번호는 PDF 쪽과 같다. loc 은 '<절이나 번호>, p. <쪽>' 꼴로 적는다."

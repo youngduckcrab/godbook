@@ -1,0 +1,10 @@
+type: book
+authors: [Teo Banica]
+title: "Invitation to finite groups"
+edition: arXiv:2511.18392v1
+year: 2025
+url: https://arxiv.org/abs/2511.18392
+arxiv: "2511.18392"
+access: open
+license: CC BY 4.0
+note: "유한군을 순환군·이면체군·대칭군에서 시작해 반사군과 표현까지 소개하는 책이다. 7장에 평면과 공간의 유한 회전군, 정다면체, 클라인의 분류(극을 세는 증명)가 있다. 몇 단계(위수 12, 24, 60 인 군의 확인, 정이십면체군이 A₅ 라는 것, O₃ 의 경우)는 연습으로 남겨 두었다. PDF 400쪽(sha256 032e748baeb90eec7b3cb46b7ce88013008dc9dfdc7c6f76a459c699002eb8f6), 인쇄 쪽 = PDF 쪽. 이 사이트의 loc 은 '<장> <장 제목>, <번호 이름>, p.<쪽>' 꼴로 적는다."

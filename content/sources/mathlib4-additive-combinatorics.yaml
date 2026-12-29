@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Combinatorics/Additive 의 파일들, Mathlib/Combinatorics/Nullstellensatz.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. sha256: Mathlib/Combinatorics/Additive/CauchyDavenport.lean b0a2174013b77de28699a88a5e8ee54d05f55695bca3831831109cdec0d1433e, Mathlib/Combinatorics/Additive/ETransform.lean 85509ffe03f3d5ac89c3f0cffc624d8ba0ba94657f545253e78228a540002edb, Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean 23db8020ea55b2827deebe509d99624a17987409eaa744964ac0e967b365b3fc, Mathlib/Combinatorics/Additive/VerySmallDoubling.lean 56489430d741adca252f5fcef80a2af803c1fadba0965b628a2bdd51a6d9ea0c, Mathlib/Combinatorics/Additive/FreimanHom.lean 8acc58138c597ee475ca3887039fa553984a4d1a1024b71d773abd4ab08c9b33, Mathlib/Combinatorics/Additive/RuzsaCovering.lean 73654fb12cd4fe815260b88d59234e700b4945c1da0010a61b9d259d2c538199, Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean ad71256048ba7e83450f429ccd5d13f17b349d8c742ba1b96709a2a30cc0cc88, Mathlib/Combinatorics/Additive/Energy.lean 5e4ef98682d08d630f3d8dd4e4d6d25dce614005e6638f716075390c5f2073d3, Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean a3064c0c0bef6c2ba9f8de8a5964c115e960fa3c9efe816db243fa8224ea29b9, Mathlib/Combinatorics/Additive/AP/Three/Defs.lean c7b010a578b5450b402f1278f409815b8aa57f93635689aa8c286ec915277d55, Mathlib/Combinatorics/Nullstellensatz.lean 130cc3e868b6ab9f6299a982c0357c9c6cf3847f3c834f2db046691d854ecb87."
