@@ -25,7 +25,7 @@
 | 볼록다각형의 경계 | $\operatorname{bd} P$ | `polytopes-in-the-plane`. P − relint P. **2차원 다포체에만** 쓰고, ℝⁿ 안의 볼록다각형이면 위상의 경계 ∂P 와 다를 수 있다 |
 | 정육면체와 그 면 | $[0, 1]^d$, $Q_\sigma$ | `polytope-face-examples` (2). σ : {1, …, d} → {0, 1, ∗}. dim Q_σ 는 ∗ 의 개수. **좌표가 −1 이상 1 이하인 것은 K_d**(`face-lattice-examples` (2)) |
 | 교차다포체와 그 면 | $\operatorname{conv} S_d$, $O_d$, $C_{I, \varepsilon}$ | 같은 항목 (3)에서 S_d = {±e_1, …, ±e_d}. 뒤에서는 다포체를 O_d 로 쓴다(`face-lattice-examples`, `h-vector-examples`) |
-| 면 순서격자 | $\mathcal{F}(P)$ | `face-lattice-of-a-polytope`. 순서는 ⊆, F ∧ G = F ∩ G, 최소 원소 ∅, 최대 원소 P |
+| 면 순서격자 | $\mathscr{F}(P)$ | `face-lattice-of-a-polytope`. 순서는 ⊆, F ∧ G = F ∩ G, 최소 원소 ∅, 최대 원소 P |
 | 극쌍대, 면의 짝 | $P^{\triangle}$, $F^{\diamond}$ | `polar-of-a-polytope`. **0 ∈ Int P 일 때만** 정한다. F^⋄ 는 P 로도 정해진다. **P^⋄ = ∅ 와 P^△ 는 다른 집합**이다 |
 | 꼭짓점을 품는 모서리 | $\mathscr{E}_v(F)$ | `simple-and-simplicial-polytopes`. v 를 품고 F 에 포함되는 모서리 전체 |
 | 적률곡선 위의 점, 순환 다포체 | $m_d(t)$, $C_d(T)$ | `cyclic-polytope`. m_d(t) = (t, t², …, t^d), C_d(T) = conv m_d(T). \|T\| ≥ d + 1 |
