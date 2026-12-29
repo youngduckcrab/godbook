@@ -5,10 +5,9 @@ summary: 튜링 기계의 걸음 수와 칸 수로 문제의 어려움을 재고
 level: undergrad
 order: 75
 track: 기초
-requires: [abstract-algebra, language-of-math, number-theory-intro, analysis-intro, combinatorics-and-graphs, group-actions-and-sylow, set-theory-size-order-choice, mathematical-logic-intro, computability-and-incompleteness, automata-and-formal-languages]
+requires: [abstract-algebra, language-of-math, number-theory-intro, analysis-intro, combinatorics-and-graphs, group-actions-and-sylow, set-theory-size-order-choice, mathematical-logic-intro, computability-and-incompleteness, computability-2, automata-and-formal-languages]
 status: in-progress
 planned_units:
-  - P 와 NP
   - 쿡–레빈 정리
   - NP 완전 문제들
   - 공간 복잡도
