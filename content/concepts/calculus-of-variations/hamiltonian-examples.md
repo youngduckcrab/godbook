@@ -17,7 +17,7 @@ sources:
   - ref: teschl-ode-dynamical-systems
     loc: "8.5절 The Kepler problem, 식 (8.82)–(8.88) (pp.247–248)"
     checked: original
-    note: "출처는 두 물체의 라그랑지언이 평행이동과 회전에 불변이라는 것에서 전체 운동량과 각운동량이 제일적분이라는 것을 얻는다. (3)의 (ii)는 물체 하나를 평면에서 본 경우이다."
+    note: "출처는 뇌터 정리(Theorem 8.9)를 써서 두 물체의 라그랑지언이 평행이동과 회전에 불변이라는 것에서 전체 운동량과 각운동량이 제일적분이라는 것을 얻는다. (3)의 (ii)는 물체 하나를 평면에서 본 경우이다."
   - ref: soga-tonelli-calculus-of-variations
     loc: "식 (2.1) (p.4)과 그 뒤의 관계식 (p.5)"
     checked: original

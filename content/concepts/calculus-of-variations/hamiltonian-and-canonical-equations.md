@@ -22,6 +22,14 @@ sources:
     loc: "THE MATHEMATICS OF THE LEGENDRE TRANSFORM 절 (pp.2–4)"
     checked: original
     note: "기울기 변수 하나에 대한 변환의 식을 대조했다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "8.3절 Hamiltonian mechanics, 식 (8.39)–(8.44) (p.239), 식 (8.47) (p.240), Problem 8.9 (p.241)"
+    checked: original
+    note: "출처는 운동량이 속도의 미분동형사상일 때 르장드르 변환으로 해밀토니안을 정하고, 정준방정식을 pv − H 의 적분의 오일러–라그랑주 방정식으로 얻는다. 라그랑지언에 시각이 들어 있지 않은 경우만 쓰며, 이때 해밀토니안이 일정하다는 (8.47)이 (4)의 마지막 부분이다. Problem 8.9 는 이계도함수의 행렬식이 0 이 아닌 점 가까이에서 르장드르 변환을 다룬다."
+  - ref: houchmandzadeh-hamilton-jacobi
+    loc: "식 (3)–(5) (pp.2–3)"
+    checked: original
+    note: "출처는 운동량을 정하고 H = pq̇ − L 로 두어 정준방정식 (4)를 적은 뒤, 해를 따른 H 의 변화율이 ∂H/∂t 라는 (5)와 H 에 시각이 들어 있지 않으면 일정하다는 것을 얻는다. (3)과 (4)에 해당한다. 미분가능성의 가정은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,7 +11,7 @@ requires: [piecewise-c1-function, variational-functional, open-set-in-metric-spa
 proof: full
 sources:
   - ref: houchmandzadeh-hamilton-jacobi
-    loc: "식 (7), (8) (p.3), 식 (10), (11), (12) (p.4), 식 (14)와 그 해 (pp.4–5)"
+    loc: "식 (7), (8) (p.3), 식 (10), (11), (12) (p.4), 식 (13) (p.4), 식 (14)와 그 해 (pp.4–5)"
     checked: original
     note: "방정식의 꼴과, 해에서 운동량을 얻어 일계 방정식으로 궤적을 찾는 순서를 견주었다. 출처는 독립변수를 시각 t, 미지함수를 q 로 쓰고 한 점에서 나온 작용에서 방정식을 끌어낸다. 미분가능성의 가정과 역은 적지 않는다. 이 항목은 장과 해가 일대일로 대응한다는 꼴로 진술하고 증명한다."
   - ref: ferguson-history-of-calculus-of-variations

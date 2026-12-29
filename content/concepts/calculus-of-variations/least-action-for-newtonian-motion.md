@@ -13,11 +13,15 @@ sources:
   - ref: lopez-molgado-vallejo-stationary-action
     loc: "§1 Introduction (p.1), §6.1 Driven harmonic oscillator (pp.14–15)"
     checked: original
-    note: "출처는 조화진동자의 해가 작용을 최소로 하는 것은 진동수에 따라 정해지는 길이의 시간 구간에서만이라고 말하고(p.1), 켤레점을 계산해 그 길이가 π/ω₀ 인 것을 적는다(p.15). 이 항목은 켤레점 대신 끝값이 0인 함수의 비르팅거 부등식을 써서, 퍼텐셜의 이계도함수가 k² 이하인 모든 뉴턴 방정식에서 전역 최소를 얻는다. 증명은 이 항목에서 했다."
+    note: "출처는 조화진동자의 해가 작용을 최소로 하는 것은 진동수에 따라 정해지는 길이의 시간 구간에서만이라고 말하고(p.1), 켤레점을 계산해 그 길이가 π/ω₀ 인 것을 적는다(p.15). 정류 작용의 원리(principle of stationary action)가 한때 최소 작용의 원리(principle of least action)라 불렸다고도 적는다(p.1). 이 항목은 켤레점 대신 끝값이 0인 함수의 비르팅거 부등식을 써서, 퍼텐셜의 이계도함수가 k² 이하인 모든 뉴턴 방정식에서 전역 최소를 얻는다. 증명은 이 항목에서 했다."
   - ref: chua-variational-principles
-    loc: "해밀턴의 원리 절 (원고 982–1010행)"
+    loc: "Principle of least action 예 (원고 773–799행), 해밀턴의 원리 절 (원고 982–1033행)"
     checked: original
-    note: "출처는 운동에너지에서 퍼텐셜에너지를 뺀 것의 적분을 작용이라 하고, 실제 경로가 작용을 정류로 만든다는 것을 원리로 적는다. (1)의 앞부분이 이 말에 해당한다."
+    note: "출처는 운동에너지에서 퍼텐셜에너지를 뺀 것의 적분을 작용이라 하고, 실제 경로가 작용을 정류로 만든다는 것을 원리로 적는다. (1)의 앞부분이 이 말에 해당한다. 출처가 최소 작용의 원리라 부르는 앞의 예는 에너지가 일정한 입자에서 운동량의 크기를 길이로 적분한 옛 작용에 대한 것이고, 이 항목의 작용과 다르다."
+  - ref: ferguson-history-of-calculus-of-variations
+    loc: "Euler, Maupertuis, and the Principle of Least Action 절 (pp.10–12)"
+    checked: original
+    note: "최소 작용의 원리라는 이름의 근거이다. 출처는 마우페르튀이가 1744년과 1746년에 이 원리를 발표했고 오일러도 1744년의 책에서 다루었다고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

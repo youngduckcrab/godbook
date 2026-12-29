@@ -11,9 +11,9 @@ requires: [absolute-value, power-of-a-real-number, square-root-exists, order-pro
 proof: full
 sources:
   - ref: cerf-mariconda-lavrentiev-phenomenon
-    loc: "§2 의 Example 6 (p.8)"
+    loc: "§1 의 회전면의 넓이 (p.1), §2 의 Example 6 (p.8)"
     checked: original
-    note: "(2)의 라그랑지언은 출처의 Example 6 이다. 최소가 없다는 증명은 최소가 없는 범함수 항목의 (3)에 있고, 이 항목은 존재 정리의 어느 조건이 성립하고 어느 조건이 성립하지 않는지를 확인한다. (1), (3), (4)의 계산은 이 항목에서 했다."
+    note: "(2)의 라그랑지언은 출처의 Example 6 이다. 최소가 없다는 증명은 최소가 없는 범함수 항목의 (3)에 있고, 이 항목은 존재 정리의 어느 조건이 성립하고 어느 조건이 성립하지 않는지를 확인한다. (1), (3), (4)의 계산은 이 항목에서 했다. 예시 '회전면의 넓이'의 범함수는 출처의 p.1 에 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

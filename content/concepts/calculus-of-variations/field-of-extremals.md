@@ -10,7 +10,7 @@ summary: 평면의 열린집합에서 점마다 기울기를 하나씩 정하고
 requires: [piecewise-c1-function, variational-functional, open-set-in-metric-space, continuously-differentiable, continuously-differentiable-map, second-partial-derivatives, symmetry-of-mixed-partial-derivatives, chain-rule-along-a-curve, euler-lagrange-equation, weak-and-strong-minimum, weierstrass-excess-function, differentiable-dependence-on-initial-values, maximal-solution]
 sources:
   - ref: botelho-central-fields
-    loc: "§2 (pp.2–6), 식 (3) (pp.3–4), Theorem 2.1 (pp.5–6)"
+    loc: "§2 (pp.2–6), 식 (3) (p.4), Theorem 2.1 (pp.5–6)"
     checked: original
     note: "장의 정의와 (2), (4)의 근거이다. 출처는 극값곡선의 족에서 기울기 함수를 얻고, 힐베르트 적분이 경로에 무관함을 보인 뒤 초과함수의 적분으로 범함수의 차를 나타낸다. 이 항목은 끝점의 값을 주는 함수 S 를 장의 정의에 넣고, 족에서 장을 얻는 일은 따로 다룬다. 출처의 §2 는 독립변수가 여럿이고 미지함수가 하나인 경우를 쓴다."
   - ref: ferguson-history-of-calculus-of-variations

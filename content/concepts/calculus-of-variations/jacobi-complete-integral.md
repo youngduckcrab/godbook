@@ -13,7 +13,7 @@ sources:
   - ref: houchmandzadeh-hamilton-jacobi
     loc: "식 (14)–(16)과 그 아래 (pp.4–5)"
     checked: original
-    note: "자유 입자의 해밀턴–야코비 방정식에서 적분 상수가 든 해를 구하고 그 상수로 궤적을 얻는 예를 견주었다. 출처는 해의 편도함수를 운동량으로 읽어 일계 방정식을 푸는 길을 쓴다. 이 항목의 (1)은 그 방정식을 풀지 않고 매개변수에 대한 편도함수를 일정하게 두는 길이다."
+    note: "자유 입자의 해밀턴–야코비 방정식에서 적분 상수가 든 해를 구하고 그 상수로 궤적을 얻는 예를 견주었다. 출처는 해의 편도함수를 운동량으로 읽어 일계 방정식을 푸는 길을 쓴다. 일반 정리로는 진술하지 않는다. 이 항목의 (1)은 그 방정식을 풀지 않고 매개변수에 대한 편도함수를 일정하게 두는 길이다."
   - ref: ferguson-history-of-calculus-of-variations
     loc: "Hamilton-Jacobi Theory 절 (p.17)"
     checked: original

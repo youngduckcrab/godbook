@@ -13,11 +13,15 @@ sources:
   - ref: lopez-molgado-vallejo-stationary-action
     loc: "§3 Conjugate points, Definition 3.3 아래의 문단 (p.9), Theorem 3.6 (p.10)"
     checked: original
-    note: "출처는 켤레점이 없다는 것을 충분조건으로 증명한다. 필요조건인 이 항목의 증명은 이 항목에서 쓴 것이다."
+    note: "출처는 켤레점이 없다는 것을 충분조건으로 증명한다. 필요조건의 증명은 이 항목에서 썼다."
   - ref: chua-variational-principles
     loc: "The second variation 절, Geodesics on unit sphere 예 (원고 1590–1649행)"
     checked: original
     note: "출처는 켤레점을 지난 적도의 호에 대해, 자신이 쓴 조건은 충분조건일 뿐이므로 극소가 아니라고 결론지을 수 없다고 적는다. 이 항목의 (2)가 그 경우를 정한다."
+  - ref: mardanov-melikov-malik-sufficient-conditions
+    loc: "§1의 충분조건의 역사에 관한 문단 (p.5)"
+    checked: original
+    note: "출처는 야코비가 켤레점의 개념으로 약한 극값의 필요충분조건을 얻었다고 적고 진술과 증명은 싣지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,17 @@ requires: [piecewise-c1-function, variational-functional, weak-and-strong-minimu
 proof: full
 sources:
   - ref: lopez-molgado-vallejo-stationary-action
-    loc: "식 (3) (p.6), §3 Conjugate points, Proposition 3.1 (p.8)"
+    loc: "Theorem 2.6의 조건 (2c) (p.4), 식 (3)과 그 아래 문장 (p.6), §3 Conjugate points, Proposition 3.1 (p.8)"
     checked: original
-    note: "출처는 식 (3)에서 둘째 변분을 1/2 없이 정하고, Proposition 3.1 의 식 (6)에서는 1/2 을 붙여 적는다. 이 항목은 식 (3)을 따른다. (5)의 부분적분한 꼴이 Proposition 3.1 이고, 출처의 Q 가 여기의 T − R′ 이다. 출처는 끝점에서 0 인 연속미분가능한 방향만 다룬다. (3)의 어림은 이 항목에서 더한 것이다."
+    note: "출처는 식 (3)에서 둘째 변분을 1/2 없이 정하고, Proposition 3.1 의 식 (6)에서는 1/2 을 붙여 적는다. 이 항목은 식 (3)을 따른다. (5)의 부분적분한 꼴이 Proposition 3.1 이고, 출처의 Q 가 여기의 T − R′ 이다. 출처는 연속미분가능한 함수와 방향을 다루고, Proposition 3.1 에서는 끝점에서 0 인 방향만 쓴다. (3)과 견줄 것은 조건 (2c)와 p.6 의 문장이다. 출처는 가까운 두 함수에서 둘째 변분의 차가 방향의 노름의 제곱의 ε 배 이하라는 꼴로 적고, 계산은 싣지 않고 다른 책을 가리킨다. 이 항목은 노름 대신 η² + (η′)² 의 적분으로 어림한다."
   - ref: ferguson-history-of-calculus-of-variations
     loc: "Legendre 절 (p.16)"
     checked: original
     note: "역사와 맥락의 근거이다."
+  - ref: chua-variational-principles
+    loc: "The second variation 절의 첫 소절과 Geodesics in the plane 예 (원고 1439–1490행)"
+    checked: original
+    note: "출처는 끝점에서 0 인 방향으로 함수를 움직여 이차 항까지 전개하고, 부분적분한 꼴의 적분을 1/2 없이 둘째 변분이라 부른다. 이 꼴이 (5)이다. 예시 '$L = \\sqrt{1 + p^2}$의 둘째 변분'은 이 자리의 예와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
