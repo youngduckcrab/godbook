@@ -23,7 +23,17 @@ export const COURSE_STATUS: Record<string, string> = { planned: '예정', 'in-pr
 export const FIELDS: Record<string, { title: string; title_en: string; msc: string }> =
   yaml.load(fs.readFileSync('content/fields.yaml', 'utf8')) as any;
 
-export async function loadAll() {
+// Every page asks for the same lists. The build computes them once; the dev server computes them again because files change.
+const once = <T>(make: () => Promise<T>) => {
+  let value: Promise<T> | undefined;
+  return () => (import.meta.env.DEV ? make() : (value ??= make()));
+};
+
+/** Unit id → number of exercises. */
+export const exerciseCounts = once(async () =>
+  new Map((await getCollection('exercises')).map((e) => [e.id, (e.body!.match(/^:::exercise\[/gm) ?? []).length])));
+
+export const loadAll = once(async () => {
   const concepts = await getCollection('concepts');
   const byId = new Map(concepts.map((c) => [c.id, c]));
   const usedBy = new Map<string, Concept[]>();
@@ -38,7 +48,7 @@ export async function loadAll() {
   const sequence = (courseId: string) => unitsOf(courseId).flatMap((u) => u.data.concepts.map((id) => ({ id, unit: u })));
   const sources = await getCollection('sources');
   return { concepts, byId, usedBy, courses, units, unitsOf, sequence, sources };
-}
+});
 
 // All transitive prerequisites, in an order where each item comes after what it needs.
 export function prerequisiteOrder(id: string, byId: Map<string, Concept>): Concept[] {
