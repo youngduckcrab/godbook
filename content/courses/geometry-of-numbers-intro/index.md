@@ -6,10 +6,8 @@ level: undergrad
 order: 84
 track: 대수
 requires: [free-groups-and-covering-spaces, ring-theory-2, combinatorics-and-graphs, elliptic-curves-intro, complex-linear-algebra, p-adic-numbers, complex-analysis, discrete-probability, prime-number-theorem, fourier-transform-and-zeta, convexity-and-linear-programming, vector-calculus, language-of-math, analysis-intro, linear-algebra, number-theory-intro, abstract-algebra, linear-algebra-2, topology-intro, linear-algebra-3, riemann-integral, polynomials-fields-and-galois, linear-algebra-4, series-and-power-series, complex-numbers, multivariable-analysis, modules-over-euclidean-domains, multivariable-analysis-2, number-theory-3, representation-theory-of-finite-groups, field-theory-2, analytic-number-theory-intro, coding-theory, differential-forms-and-stokes, quadratic-forms-and-hasse-minkowski, modular-forms-intro, transcendental-numbers, number-fields, dynamical-systems-intro, symmetry-of-plane-and-space, lie-algebras-and-root-systems, additive-combinatorics-intro, computational-complexity-intro, convex-polytopes-and-lattice-points, block-designs-and-finite-geometry]
-status: in-progress
-planned_units:
-  - LLL
-  - 격자의 계산 문제와 암호
+status: complete
+planned_units: []
 ---
 
 평면의 정수점 전체는 가장 익숙한 격자입니다. 이것을 가역인 선형사상으로 늘이고 기울여도 점들은 여전히 규칙적으로 놓입니다. 이렇게 얻은 격자에서 원점에 가장 가까운 점은 얼마나 가까울 수 있을까요? 점들이 듬성듬성하면 멀 수도 있지만, 기본 칸의 부피를 정해 두면 한없이 멀 수는 없습니다. 이 짧은 관찰이 정수에 관한 문제를 도형의 문제로 바꾸어 줍니다. 이 방법을 수의 기하라고 합니다.
