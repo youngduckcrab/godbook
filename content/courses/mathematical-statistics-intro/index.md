@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, number-theory-intro, polynomials-fields-and-galois, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, analysis-intro, riemann-integral, improper-integrals, series-and-power-series, topology-intro, metric-spaces-and-completeness, multivariable-analysis, multivariable-analysis-2, complex-numbers, fourier-series, lebesgue-integration, combinatorics-and-graphs, discrete-probability, central-limit-theorem, stirling-and-de-moivre-laplace]
 status: in-progress
 planned_units:
-  - 정규표본의 분포
   - 지수족과 완비성
   - 정보 부등식과 최대우도추정
   - 가설 검정
