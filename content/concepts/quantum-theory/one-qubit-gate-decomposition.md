@@ -11,9 +11,9 @@ requires: [quantum-register, pauli-and-hadamard-operators, complex-adjoint-map, 
 proof: full
 sources:
   - ref: barenco-elementary-gates
-    loc: "4절 Matrix Properties, Lemma 4.1–4.3, pp.8–10"
+    loc: "4절 Matrix Properties, Lemma 4.1–4.3, pp.8–10; 5.1절, p.12"
     checked: original
-    note: "Lemma 4.1 은 네 각으로 쓰는 분해와 행렬식이 1 일 때의 분해이고, Lemma 4.2 는 각의 덧셈과 X 로 감싸면 각의 부호가 바뀐다는 것, Lemma 4.3 은 (6)의 A₁, A₂, A₃ 이다(출처의 글자는 A, B, C). 출처의 R_y 는 (0, 1) 자리의 사인에 음의 부호가 없고 R_z 는 (0, 0) 자리에 exp(iα/2) 를 둔다. 곧 출처의 R_y(θ), R_z(α) 는 이 항목의 R_y(−θ), R_z(−α) 이다. 출처는 유니터리 행렬이 그런 꼴이라는 것을 열과 행의 직교에서 바로 적는다. 이 항목은 성분의 꼴 (4)의 (나)와 각의 존재를 나누어 증명한다. (2)의 첫 두 식은 Lemma 4.2 에 있다."
+    note: "Lemma 4.1 은 네 각으로 쓰는 분해와 행렬식이 1 일 때의 분해이고, Lemma 4.2 는 각의 덧셈과 X 로 감싸면 각의 부호가 바뀐다는 것, Lemma 4.3 은 (6)의 A₁, A₂, A₃ 이다(출처의 글자는 A, B, C). 출처의 R_y 는 (0, 1) 자리의 사인에 음의 부호가 없고 R_z 는 (0, 0) 자리에 exp(iα/2) 를 둔다. 곧 출처의 R_y(θ), R_z(α) 는 이 항목의 R_y(−θ), R_z(−α) 이다. 출처는 유니터리 행렬이 그런 꼴이라는 것을 열과 행의 직교에서 바로 적는다. 이 항목은 성분의 꼴 (4)의 (나)와 각의 존재를 나누어 증명한다. (2)의 첫 두 식은 Lemma 4.2 에 있다. p.12 는 R_x 를 R_z(π/2), R_y, R_z(−π/2) 의 곱으로 적는다. 부호의 약속을 바꾸면 첫째 확인 질문의 식이다."
   - ref: de-wolf-quantum-computing
     loc: "1장 연습문제 5, p.11; 2장 연습문제 5, 6, p.20"
     checked: original

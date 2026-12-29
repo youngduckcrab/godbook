@@ -11,9 +11,9 @@ requires: [quantum-register, joint-register, rank-one-operators, pauli-and-hadam
 proof: full
 sources:
   - ref: barenco-elementary-gates
-    loc: "6.1절, Lemma 6.1, Corollary 6.2, pp.14–15; 7.2절, Lemma 7.5, Corollary 7.6, p.21"
+    loc: "6.1절, Lemma 6.1, Corollary 6.2, pp.14–15; 7.2절, Lemma 7.5, Corollary 7.6, p.21; 8절, p.28"
     checked: original
-    note: "Lemma 6.1 은 제어 비트가 둘일 때, Lemma 7.5 는 여럿일 때 제곱이 U 인 V 로 제어 비트를 하나 줄이는 회로이다. Lemma 7.5 의 증명은 Lemma 6.1 과 비슷하다는 한 문장이고, 이 항목은 네 경우를 계산한다. 직관의 p + q − (p ⊕ q) = 2pq 는 Lemma 6.1 다음의 글(pp.14–15)에 있는 식과 같다. Corollary 6.2 는 제어 비트가 둘일 때 16 개의 게이트로 된다고 적는데, 이웃한 한 비트 게이트를 합치고 지워서 얻은 수이다. 이 항목의 상한은 합치지 않고 센 것이라 더 크다. Corollary 7.6 은 게이트 수가 비트 수의 제곱에 비례하는 회로를 적고, 이 항목은 그것을 다루지 않는다."
+    note: "Lemma 6.1 은 제어 비트가 둘일 때, Lemma 7.5 는 여럿일 때 제곱이 U 인 V 로 제어 비트를 하나 줄이는 회로이다. Lemma 7.5 의 증명은 Lemma 6.1 과 비슷하다는 한 문장이고, 이 항목은 네 경우를 계산한다. 직관의 p + q − (p ⊕ q) = 2pq 는 Lemma 6.1 다음의 글(pp.14–15)에 있는 식과 같다. Corollary 6.2 는 제어 비트가 둘일 때 16 개의 게이트로 된다고 적는데, 이웃한 한 비트 게이트를 합치고 지워서 얻은 수이다. 이 항목의 상한은 합치지 않고 센 것이라 더 크다. Corollary 7.6 은 게이트 수가 비트 수의 제곱에 비례하는 회로를 적고, 이 항목은 그것을 다루지 않는다. p.15 는 토폴리 게이트의 역이 자기 자신이라고 적고, 첫째 확인 질문과 같은 내용이다. p.28 은 제어 비트가 모두 1 이 아닐 때 NOT 을 앞뒤에 쓴다고 적고, (2)와 '비트열 01 로 제어하기'가 같은 방법이다."
   - ref: watrous-quantum-information
     loc: "Lesson 2, Controlled-unitary operations, p.62; Lesson 6, Toffoli gates, pp.177–178"
     checked: original

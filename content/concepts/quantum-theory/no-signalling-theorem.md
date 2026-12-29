@@ -11,13 +11,13 @@ requires: [general-measurement, partial-trace, density-operator, two-player-game
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 2, p.50; Lesson 11, Partial measurements, pp.331–333"
+    loc: "Lesson 2, p.50; Lesson 9, p.280; Lesson 11, Partial measurements, pp.331–333"
     checked: original
-    note: "p.50 은 기준 측정에서 한쪽만 잴 때의 확률을 성분의 합으로 적고, 다른 쪽을 쟀는지에 달려 있을 수 없다고 설명한다. pp.331–333 은 한쪽을 일반 측정으로 잴 때의 확률이 줄인 상태만으로 정해진다는 것과, 다른 쪽에 남는 조건부 상태의 식을 준다. 이 항목의 (2)의 (iii)이 그 조건부 상태이다."
+    note: "p.50 은 기준 측정에서 한쪽만 잴 때의 확률을 성분의 합으로 적고, 다른 쪽을 쟀는지에 달려 있을 수 없다고 설명한다. p.280 은 벨 상태벡터를 나누어 가졌을 때 한 사람이 무엇을 하든 다른 사람의 큐비트의 상태에 영향이 없다고 적는다. pp.331–333 은 한쪽을 일반 측정으로 잴 때의 확률이 줄인 상태만으로 정해진다는 것과, 다른 쪽에 남는 조건부 상태의 식을 준다. 이 항목의 (2)의 (iii)이 그 조건부 상태이다."
   - ref: de-wolf-quantum-computing
     loc: "17.1절, p.145; 18장 연습문제 7, p.162"
     checked: original
-    note: "p.145 는 EPR 쌍에서 한 사람이 재어도 다른 사람에게는 차이가 없다고 말하고, 연습문제는 얽힌 순수 상태에서 한쪽의 유니터리 연산으로 정보를 줄 수 없음을 보이라고 한다. 이 항목은 밀도작용소와 일반 측정에서 부분대각합의 성질로 증명한다."
+    note: "p.145 는 EPR 쌍에서 한 사람이 재어도 다른 사람에게는 차이가 없다고 말하고, 이때의 결과를 나누어 가진 동전 던지기에 견준다. '상관은 있고 소식은 없는 경우'의 첫 부분이 같은 상황이다. 18장의 연습문제는 얽힌 순수 상태에서 한쪽의 유니터리 연산으로 정보를 줄 수 없음을 보이라고 한다. 이 항목은 밀도작용소와 일반 측정에서 부분대각합의 성질로 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -17,11 +17,15 @@ sources:
   - ref: boyer-tight-bounds-quantum-searching
     loc: "Lemma 6, p.6; Theorem 7, p.7"
     checked: original
-    note: "Theorem 7 은 고르게 뽑은 하나뿐인 해를 확률 1/2 이상으로 정하려면 물음의 수의 기댓값이 sin(π/8)√N 의 바닥 이상이어야 한다는 것이다. sin(π/8) 은 0.38 보다 크다. 이 항목의 (2)에서 p = 1/2 로 두면 √N 의 계수가 1/4 이므로 상수는 출처의 것이 더 좋다. 이 항목의 (2)는 모든 p 에서 성립하는 꼴이다."
+    note: "Theorem 7 은 고르게 뽑은 하나뿐인 해를 확률 1/2 이상으로 정하려면 물음의 수의 기댓값이 sin(π/8)√N 의 바닥 이상이어야 한다는 것이다. sin(π/8) 은 0.38 보다 크다. 이 항목의 (2)에서 p = 1/2 로 두면 √N 의 계수가 1/4 이므로 상수는 출처의 것이 더 크다. 이 항목의 (2)는 모든 p 에서 성립하는 꼴이다."
   - ref: de-wolf-quantum-computing
     loc: "11장 연습문제 12, p.96"
     checked: original
     note: "같은 방법의 하한을 단계로 나눈 연습문제이다. 이 항목의 증명은 스스로 쓴 것이다."
+  - ref: watrous-quantum-information
+    loc: "Lesson 8, 8.5 Concluding remarks, p.252"
+    checked: original
+    note: "물음의 수로 볼 때 그로버 알고리즘이 점근적으로 최적이고, 해가 하나뿐인 경우에도 √N 보다 낮은 차수로 물어서는 풀 수 없다고 증명 없이 적는다. (2)가 그 하한이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

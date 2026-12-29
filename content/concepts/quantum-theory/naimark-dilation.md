@@ -11,9 +11,13 @@ requires: [general-measurement, density-operator, partial-trace, positive-semide
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 11, Naimark's theorem, pp.334–339"
+    loc: "Lesson 11, Naimark's theorem, pp.334–340"
     checked: original
-    note: "출처는 양의 준정부호 행렬의 모임 $\\{P_a\\}$에서 시작해 $\\sqrt{P_a}$를 첫째 열의 블록으로 갖는 유니터리 행렬을 그람–슈미트 과정으로 채우고, 작업 레지스터를 앞자리에 둔다. pp.338–339 에는 이 실현에서 얻는 측정 뒤의 상태가 있다. 이 항목은 크라우스 족에서 시작하고 작업 레지스터를 뒷자리에 두며, 제곱근을 쓰는 경우는 (4)에 둔다."
+    note: "출처는 양의 준정부호 행렬의 모임 $\\{P_a\\}$에서 시작해 $\\sqrt{P_a}$를 첫째 열의 블록으로 갖는 유니터리 행렬을 그람–슈미트 과정으로 채우고, 작업 레지스터를 앞자리에 둔다. pp.338–339 에는 이 실현에서 얻는 측정 뒤의 상태가 있다. 이 항목은 크라우스 족에서 시작하고 작업 레지스터를 뒷자리에 두며, 제곱근을 쓰는 경우는 (4)에 둔다. pp.339–340 은 다른 유니터리 행렬을 골라도 확률은 같고 측정 뒤의 상태가 달라질 수 있다고 적고, p.340 은 첫째 열의 블록이 크라우스 행렬인 유니터리 행렬을 적는다. 뒤의 것은 (3)의 (i)과 같은 구성이다."
+  - ref: de-wolf-quantum-computing
+    loc: "1.2.2절, 각주 5, p.6"
+    checked: original
+    note: "각주는 모든 POVM 을 조금 더 큰 공간의 사영 측정으로 확률이 똑같게 흉내 낼 수 있고 이것이 노이마르크 정리에서 나온다고 증명 없이 적는다. (4)와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

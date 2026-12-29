@@ -13,7 +13,7 @@ sources:
   - ref: boykin-universal-quantum-computing
     loc: "3절 A Proof of Universality, p.4"
     checked: original
-    note: "출처는 σz 와 σx 의 1/4 제곱의 곱과, 그것을 H 의 1/2 제곱으로 감싼 것이 서로 직교하는 두 축의 회전이고 각이 π 의 무리수 배임을 써서 조밀성을 보인다. (1)–(4)는 이 줄거리를 따른다. 출처는 무리수인 것을 최소다항식이 원분다항식이 아니라는 것으로 보이고, 이 항목은 대수적 정수로 보인다. 각의 어림은 출처가 한 줄로 적고 이 항목은 디리클레의 근사 정리로 증명한다. (3)의 게이트 열은 계산으로 확인했다."
+    note: "출처는 σz 와 σx 의 1/4 제곱의 곱과, 그것을 H 의 1/2 제곱으로 감싼 것이 서로 직교하는 두 축의 회전이고 각이 π 의 무리수 배임을 써서 조밀성을 보인다. (1)–(4)는 이 줄거리를 따른다. 출처는 무리수인 것을 최소다항식이 원분다항식이 아니라는 것으로 보이고, 이 항목은 대수적 정수로 보인다. 각의 어림은 출처가 한 줄로 적고 이 항목은 디리클레의 근사 정리로 증명한다. (3)의 게이트 열은 이 항목에서 구한 것이다."
   - ref: de-wolf-quantum-computing
     loc: "2.2절 Universality of various sets of elementary gates, p.16"
     checked: original

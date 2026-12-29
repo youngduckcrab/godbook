@@ -17,7 +17,7 @@ sources:
   - ref: cleve-quantum-algorithms-revisited
     loc: "3절, 식 (3.7), p.7"
     checked: original
-    note: "비트 b 를 더한 꼴의 함수에서 같은 회로가 a 를 부호 (−1)^b 와 함께 내놓는다는 것이다. (1)과 같은 내용이고, 출처의 a 가 이 항목의 s 이다."
+    note: "비트 b 를 더한 꼴의 함수에서 같은 회로가 a 를 부호 (−1)^b 와 함께 내놓는다는 것이다. (1)과 같은 내용이고, 출처의 a 가 이 항목의 s 이다. p.7 은 a 가 0 이면 함수가 상수이고 아니면 균형이라고도 적으며, 첫째 확인 질문과 같은 내용이다."
   - ref: de-wolf-quantum-computing
     loc: "2.4.2절 Bernstein-Vazirani, p.19"
     checked: original

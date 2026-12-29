@@ -11,9 +11,9 @@ requires: [quantum-register, joint-register, pauli-and-hadamard-operators, quant
 proof: full
 sources:
   - ref: li-decomposition-of-unitary-matrices
-    loc: "1절 Introduction, pp.1–2; 2절, Proposition 2.1, pp.2–4"
+    loc: "1절 Introduction, pp.1–2; 2절, Proposition 2.1, pp.2–4; 3절, p.5"
     checked: original
-    note: "p.1 은 두 준위 유니터리 행렬을 정하고 모든 d × d 유니터리 행렬이 d(d−1)/2 개 이하의 곱임을 적는다. Proposition 2.1 은 정해진 순열의 이웃한 자리에만 작용하는 것들을 쓰고 인자의 행렬식도 미리 정하는 더 강한 결과이다. 이 항목은 자리의 짝과 행렬식에 조건을 두지 않으며, 두 원소가 남았을 때 남은 부분 전체를 인자 하나로 쓴다."
+    note: "p.1 은 두 준위 유니터리 행렬을 정하고 모든 d × d 유니터리 행렬이 d(d−1)/2 개 이하의 곱임을 적는다. Proposition 2.1 은 정해진 순열의 이웃한 자리에만 작용하는 것들을 쓰고 인자의 행렬식도 미리 정하는 더 강한 결과이다. 이 항목은 자리의 짝과 행렬식에 조건을 두지 않으며, 두 원소가 남았을 때 남은 부분 전체를 인자 하나로 쓴다. p.5 는 두 큐비트에서 한쪽으로 제어하는 게이트의 행렬을 제어하는 값마다 적고 그것이 두 준위 행렬임을 말한다. (5)와 '두 큐비트에서 한 자리만 다른 비트열'이 같은 내용이다."
   - ref: barenco-elementary-gates
     loc: "8절, pp.27–28"
     checked: original

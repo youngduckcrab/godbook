@@ -11,17 +11,17 @@ requires: [density-operator, partial-trace, positive-semidefinite-complex-operat
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 10, Kraus representations, pp.304–305; Lesson 11, Mathematical formulations of measurements, pp.322–334; Non-destructive measurements, pp.337–339"
+    loc: "Lesson 10, Kraus representations, pp.304–305; Lesson 11, Mathematical formulations of measurements, pp.322–334; Non-destructive measurements, pp.337–340"
     checked: original
-    note: "출처는 일반 측정을 더해서 항등행렬이 되는 양의 준정부호 행렬의 모임으로 정하고, 측정 뒤의 상태까지 주는 것은 비파괴 측정이라는 이름으로 나누어 설명한다. 크라우스 행렬의 조건은 통로를 나타내는 방법으로 p.304 에 있다. 이 항목은 크라우스 족을 측정의 정의로 삼고 확률만 주는 족을 그 다음에 둔다. 한쪽 레지스터에만 쓰는 측정은 출처의 pp.331–333 에 있다."
+    note: "출처는 일반 측정을 더해서 항등행렬이 되는 양의 준정부호 행렬의 모임으로 정하고, 측정 뒤의 상태까지 주는 것은 비파괴 측정이라는 이름으로 나누어 설명한다. 크라우스 행렬의 조건은 통로를 나타내는 방법으로 p.304 에 있고, p.340 은 같은 조건의 정사각행렬들로 비파괴 측정을 정하며 확률과 측정 뒤의 상태를 이 항목의 정의와 같은 식으로 적는다. 이 항목은 그것을 다른 레지스터로 가는 경우까지 넓혀 일반 측정의 정의로 삼고, 확률만 주는 족을 그 다음에 둔다. p.338 은 확률이 같은 비파괴 측정이 여럿이라고 적으며, '확률이 같아도 측정 뒤가 다른 두 측정'이 같은 발상이다. 한쪽 레지스터에만 쓰는 측정은 출처의 pp.331–333 에 있다."
   - ref: gottesman-quantum-error-correction
     loc: "2.1절, pp.4–5"
     checked: original
     note: "출처는 밀도행렬을 $\\sum E_i\\rho E_i^\\dagger$로 보내는 것을 가장 일반적인 양자 연산으로 적고, 상태벡터 $\\psi$를 확률 $|E_i\\psi|^2$으로 $E_i\\psi$로 보내는 것으로 읽는다. (1)의 (ii)가 이 읽기이다."
   - ref: de-wolf-quantum-computing
-    loc: "15.1절 Mixed states and general measurements, p.128"
+    loc: "1.2.2절 가운데 POVM measurement, p.6; 1장 연습문제 11, p.12; 15.1절 Mixed states and general measurements, p.128"
     checked: original
-    note: "출처는 확률만 필요할 때의 측정을 더해서 항등행렬이 되는 양의 준정부호 행렬들로 정하고 POVM 이라 부른다. 이 항목의 측정 작용소 족이다."
+    note: "두 곳은 확률만 필요할 때의 측정을 더해서 항등행렬이 되는 양의 준정부호 행렬들로 정하고 POVM 이라 부른다. 이 항목의 측정 작용소 족이다. p.6 은 |0⟩ 과 |+⟩ 가운데 하나를 받아 틀리지 않게 가리되 모른다고 답할 수 있는 측정을 든다. '틀리지 않지만 모른다고 할 수 있는 측정'은 이 예와 결과의 이름만 다르고, 확률 1/4 과 3/4 도 같다. 연습문제 11 은 1/4 을 더 키울 수 있음을 보이라고 한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
