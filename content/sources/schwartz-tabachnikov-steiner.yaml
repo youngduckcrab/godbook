@@ -1,0 +1,10 @@
+type: paper
+authors: [Richard Evan Schwartz, Serge Tabachnikov]
+title: "Descartes Circle Theorem, Steiner Porism, and Spherical Designs"
+edition: arXiv:1811.08030v1
+year: 2018
+url: https://arxiv.org/abs/1811.08030
+arxiv: "1811.08030"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv 초록 쪽의 표시)
+note: "서로 접하는 원들의 곡률에 관한 데카르트의 정리와 슈타이너 고리를 함께 다루는 글이다. 이 사이트는 1절의 슈타이너 고리에 관한 설명만 쓴다. PDF(14쪽, sha256 85b54b082f9d169911714db2a8a37002ab829deb6a90824c85e084f8fbc5c79a)를 기준으로 삼고, 인쇄 쪽 번호는 PDF 쪽 번호와 같다."
