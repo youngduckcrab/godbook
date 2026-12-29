@@ -11,13 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, segments-and-rays-
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "3 Half-planes, D Half-planes, 3.13 Pasch's theorem, p.27–28, 3.15 Exercise, p.28"
+    loc: "3 Half-planes, D Half-planes, 3.13 Pasch's theorem, p.27–28, 3.15 Exercise, p.28(힌트 p.180)"
     checked: original
-    note: "3.13 은 꼭짓점을 지나지 않는 직선이 'either two or zero sides of the triangle' 과 만난다는 정리이고 (1)의 앞부분이다. 증명은 꼭짓점들이 직선의 어느 쪽에 있는지를 나누는 것으로 이 항목과 같다. 3.15 는 A′ ∈ [BC], B′ ∈ [AC] 일 때 두 선분 [AA′], [BB′]가 만난다는 것을 보이라는 연습문제이다. (3)은 두 점이 끝점이 아닐 때 만나는 점이 하나이고 안쪽에 있다는 것까지 진술하고, 끝점인 경우를 따로 적는다."
+    note: "3.13 은 꼭짓점을 지나지 않는 직선이 'either two or zero sides of the triangle' 과 만난다는 정리이고 (1)의 앞부분이다. 증명은 꼭짓점들이 직선의 어느 쪽에 있는지를 나누는 것으로 이 항목과 같다. 3.15 는 A′ ∈ [BC], B′ ∈ [AC] 일 때 두 선분 [AA′], [BB′]가 만난다는 것을 보이라는 연습문제이고, 힌트는 파슈의 정리를 두 번 쓴다. (3)은 두 점이 끝점이 아닐 때 만나는 점이 하나이고 안쪽에 있다는 것까지 진술하고, 끝점인 경우를 따로 적는다."
   - ref: planetmath-geometry
     loc: "Pasch's theorem, 51G05-PaschsTheorem.tex:37–50"
     checked: original
     note: "순서 기하에서, 한 변의 두 끝점 사이에 있는 점을 지나는 직선은 나머지 두 변과 맞은편 꼭짓점 가운데 정확히 하나와 만난다고 진술한다. 꼭짓점을 지나지 않는 경우가 (1)이다. 이어지는 'companion property' 는 한 꼭짓점과 삼각형의 다른 점을 지나는 직선에 관한 말로 (2)와 견줄 수 있다."
+  - ref: petrunin-euclidean-plane
+    loc: "7 Parallel lines, B The transversal property, 7.11 Exercise, p.53(힌트 p.182)"
+    checked: original
+    note: "변 AB 의 안쪽 점을 지나고 AC 에 평행한 직선이 변 BC 와 만난다는 것을 보이라는 연습문제이고, 힌트는 파슈의 정리를 쓴다. 예시 '가로 직선과 삼각형 0, 14, 5 + 12i'도 한 변에 평행한 직선이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

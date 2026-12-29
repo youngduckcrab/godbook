@@ -18,6 +18,10 @@ sources:
     loc: "equilateral triangle, 51-00-EquilateralTriangle.tex:34–61"
     checked: original
     note: "세 변이 합동인 삼각형을 정삼각형으로 정의하고 높이와 넓이의 식을 적는다. (4)의 정삼각형은 같은 뜻이다."
+  - ref: petrunin-euclidean-plane
+    loc: "4 Congruent triangles, C Isosceles triangles, 4.3 Exercise, p.32; 5 Perpendicular lines, E Direct and indirect motions, p.41"
+    checked: original
+    note: "4.3 은 정삼각형의 세 각이 같다는 연습문제이다. (4)의 회전각 π/3 이 그 각이다. 5장 E절은 두 direct motion 의 합성이 direct 라고 적고, (2)의 두 회전의 합성이 그런 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, complex-field, mod
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "7 Parallel lines, D Parallelograms, 7.18 Lemma, p.54–55, 7.20 Exercise, 7.21 Exercise, 7.22 Exercise, p.55(힌트 p.182)"
+    loc: "7 Parallel lines, D Parallelograms, 7.18 Lemma, p.54–55, 7.20 Exercise, 7.21 Exercise, 7.22 Exercise, p.55(힌트 p.182); 6 Similar triangles, D Ptolemy’s inequality, p.47–48"
     checked: original
-    note: "출처의 평행사변형은 어느 세 점도 한 직선 위에 있지 않고 마주 보는 변이 평행한 네 점이다. (4)의 (iii)이 그 정의와 이 항목의 정의가 같다는 말이다. 7.18 은 평행사변형의 대각선, 마주 보는 각, 마주 보는 변에 관한 보조정리로 (4)의 (i)에 해당하고, 7.20 은 네 변의 길이가 같으면 평행사변형이라는 연습문제, 7.21 과 7.22 는 (5)의 두 판정이다."
+    note: "출처의 평행사변형은 어느 세 점도 한 직선 위에 있지 않고 마주 보는 변이 평행한 네 점이다. (4)의 (iii)이 그 정의와 이 항목의 정의가 같다는 말이다. 7.18 은 평행사변형의 대각선, 마주 보는 각, 마주 보는 변에 관한 보조정리로 (4)의 (i)에 해당하고, 7.20 은 네 변의 길이가 같으면 평행사변형이라는 연습문제, 7.21 과 7.22 는 (5)의 두 판정이다. 마름모, 직사각형, 정사각형의 정의도 p.55 에 있다. 6장 D절은 서로 다른 네 점의 순서 있는 묶음을 quadrangle 이라 하고 변과 대각선을 이 항목과 같이 정한다."
   - ref: petrunin-euclidean-plane
     loc: "7 Parallel lines, C Angles of triangles, 7.17 Exercise, p.54(힌트 p.182); 8 Triangle geometry, C Medians and centroid, 8.7 Exercise, p.60"
     checked: original
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "출처의 다섯 정리는 마주 보는 변이 같다, 마주 보는 두 쌍의 변이 같으면 평행사변형이다, 한 쌍이 평행하고 같으면 평행사변형이다, 대각선이 서로 이등분한다, 그 역이다. (4)의 (i)과 (ii)에 들어 있다. 출처는 볼록하다는 가정을 따로 적지 않는다. 변이 엇갈린 네 점까지 사각형으로 치면 둘째와 셋째 정리의 결론은 성립하지 않고, 이 항목의 '변이 엇갈린 네 점'이 두 경우의 예이다. 출처는 삼각형의 합동으로 증명하고 이 항목은 벡터의 계산으로 증명한다."
   - ref: planetmath-geometry
-    loc: "rhombus, 51-00-Rhombus.tex:32–43; rectangle, 51-00-Rectangle.tex:35–54"
+    loc: "rhombus, 51-00-Rhombus.tex:32–43; rectangle, 51-00-Rectangle.tex:35–54; parallelogram, 51-00-Parallelogram.tex:35–42; triangle mid-segment theorem, 51M04-TriangleMidsegmentTheorem.tex:55–77"
     checked: original
-    note: "앞의 항목은 마름모의 대각선이 수직이고 네 변의 중점이 직사각형을 이룬다고 적고, 뒤의 항목은 직사각형의 대각선의 길이가 같고 네 변의 중점이 마름모를 이룬다고 적는다. 둘째 확인 질문이 뒤의 것이다."
+    note: "첫 항목은 마름모의 대각선이 수직이고 네 변의 중점이 직사각형을 이룬다고 적고, 둘째 항목은 직사각형의 대각선의 길이가 같고 네 변의 중점이 마름모를 이룬다고 적는다. 둘째 확인 질문의 답에서 마름모가 되는 경우가 둘째 항목의, 직사각형이 되는 경우가 첫 항목의 것이고, 이 항목은 볼록 사각형 전체에서 말한다. 셋째 항목은 마주 보는 각이 같고 이웃한 두 각의 합이 180도라고 증명 없이 적는다. (4)의 (i)에 들어 있다. 끝 항목은 두 변의 중점을 이은 벡터가 셋째 변의 벡터의 반이라는 정리로, (6)의 첫 등식을 삼각형 하나에서 말한 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

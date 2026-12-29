@@ -11,7 +11,7 @@ requires: [real-number-arithmetic, order-properties-of-reals, function-compositi
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "1 Preliminaries, E Isometries, motions, and lines, p.12, 1.11 Exercise, p.13"
+    loc: "1 Preliminaries, E Isometries, motions, and lines, 1.5 Exercise, 1.6 Exercise, p.12, F Half-lines and segments, 1.11 Exercise, p.13"
     checked: original
     note: "출처는 거리공간 사이의 사상이 모든 두 점의 거리를 지키면 'distance-preserving', 거기에 전단사이면 'isometry', 한 공간에서 자신으로 가는 isometry 를 'motion' 이라 부른다. 이 항목의 정의는 앞의 것이고, 평면에서는 전단사가 따라 나온다는 것이 (2)이다. 1.5 Exercise 는 거리를 지키는 사상이 단사임을 보이라는 것이고, 1.11 Exercise 는 motion 이 직선을 직선으로 옮긴다는 것을 보이라는 것으로 (3)의 (i)의 일부이다. 1.6 Exercise 는 실수 직선의 motion 이 f(0) + x 이거나 f(0) − x 라는 것으로 (1)의 직선판이다."
   - ref: petrunin-euclidean-plane
@@ -25,7 +25,7 @@ sources:
   - ref: planetmath-geometry
     loc: "geometry as the study of invariants under certain transformations, 51-01-GeometryAsTheStudyOfInvariantsUnderCertainTransformations.tex:107–121"
     checked: original
-    note: "ℝⁿ 의 거리를 지키는 전단사를 isometry 라 하고, n × n 직교행렬 U 와 벡터 c 로 Ux + c 꼴이라고 증명 없이 적는다. (1)은 n = 2 인 경우를 복소수로 적은 것이다."
+    note: "ℝⁿ 의 거리를 지키는 전단사를 isometry 라 하고, n × n 직교행렬 U 와 벡터 c 로 Ux + c 꼴이라고 증명 없이 적는다. 각을 지킨다는 말도 있다. (1)은 n = 2 인 경우를 복소수로 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -18,6 +18,10 @@ sources:
     loc: "16 Spherical insights, F The Pythagorean theorem, p.137"
     checked: original
     note: "출처는 공간의 두 위치벡터의 scalar product 를 성분의 곱의 합으로 정의한다. (1)의 dot 의 식은 그것의 평면판이다."
+  - ref: petrunin-euclidean-plane
+    loc: "6 Similar triangles, B The Pythagorean theorem, 6.6 Theorem, p.46, 6.8 Exercise, p.47; 힌트 1.3(b), p.178"
+    checked: original
+    note: "6.6 은 피타고라스 정리이고 6.8 은 그 역을 묻는 연습문제이다. 확인 질문 '$0$이 아닌 두 복소수 $z$, $w$에 대하여 $|z + w|^2 = |z|^2 + |w|^2$인 것은 언제인가?'가 두 방향을 벡터로 적은 것이다. 힌트 1.3(b)는 평면의 삼각부등식을 0 ⩽ (x₁·y₂ − x₂·y₁)² 으로 돌린다. (3)에서 |dot(z, w)| ≤ |z||w| 를 얻는 것과 같은 식이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

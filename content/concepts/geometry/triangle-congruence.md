@@ -11,17 +11,21 @@ requires: [real-number-arithmetic, order-properties-of-reals, equivalence-relati
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "4 Congruent triangles, B Angle-side-angle, 4.1 ASA condition, p.31–32; D Side-side-side, 4.4 SSS condition, 4.6 Advanced exercise, p.33; E On side-side-angle and side-angle-angle, p.34"
+    loc: "1 Preliminaries, J Congruent triangles, p.16–17; 2 Axioms, A The axioms, Axiom IV, p.19; 4 Congruent triangles, B Angle-side-angle, 4.1 ASA condition, p.31–32; D Side-side-side, 4.4 SSS condition, 4.6 Advanced exercise, p.33; E On side-side-angle and side-angle-angle, p.34"
     checked: original
-    note: "출처는 합동을 꼭짓점을 차례로 옮기는 motion 이 있는 것으로 정의하고 SAS 를 공리(Axiom IV)로 둔다. ASA 는 SAS 와 반직선의 유일성으로, SSS 는 이등변삼각형의 밑각으로 증명한다. 이 항목은 SSS 를 좌표 계산으로 먼저 증명하고 SAS 를 거기에서 얻는다. 출처는 SSS 가 'valid for degenerate triangles as well' 라고 적고, ASA 가 한 직선 위의 세 점에서 성립하지 않는 예로 세 변이 1, 4, 5 인 것과 2, 3, 5 인 것을 든다. SSA 가 합동 조건이 아니라는 것은 그림과 함께 증명 없이 적는다. SAA 는 ASA 와 각의 합으로 얻을 수 있다고 적는다. 확인 질문 '두 변의 길이와, 그 두 변이 만나는 꼭짓점에서 그은 중선의 길이가 같으면 합동인가?'는 4.6 과 같은 문제이다."
+    note: "출처는 합동을 꼭짓점을 차례로 옮기는 motion 이 있는 것으로 정의하고, motion 의 역과 합성이 motion 이라는 것에서 합동이 동치관계임을 얻는다. (1)의 끝 문장이다. 삼각형 ABC 와 ACB 를 다른 삼각형으로 보는 것도 이 항목과 같다. SAS 는 공리(Axiom IV)로 둔다. ASA 는 SAS 와 반직선의 유일성으로, SSS 는 이등변삼각형의 밑각으로 증명한다. 이 항목은 SSS 를 좌표 계산으로 먼저 증명하고 SAS 를 거기에서 얻는다. 출처는 SSS 가 'valid for degenerate triangles as well' 라고 적고, ASA 가 한 직선 위의 세 점에서 성립하지 않는 예로 세 변이 1, 4, 5 인 것과 2, 3, 5 인 것을 든다. SSA 가 합동 조건이 아니라는 것은 그림과 함께 증명 없이 적는다. SAA 는 ASA 와 각의 합으로 얻을 수 있다고 적는다. 확인 질문 '두 변의 길이와, 그 두 변이 만나는 꼭짓점에서 그은 중선의 길이가 같으면 합동인가?'는 4.6 과 같은 문제이다."
   - ref: mathlib4-euclidean-geometry
-    loc: "side_side_side, side_angle_side, angle_side_angle, angle_angle_side, Mathlib/Geometry/Euclidean/Congruence.lean:48–101"
+    loc: "side_side_side, side_angle_side, angle_side_angle, angle_angle_side, Mathlib/Geometry/Euclidean/Congruence.lean:48–103"
     checked: original
     note: "세 점의 합동을 대응하는 거리가 모두 같은 것으로 다루고, SAS 를 코사인 법칙과 SSS 로 증명한다. (3)의 증명과 같은 길이다. ASA 와 SAA 에서는 두 세 점 가운데 하나만 한 직선 위에 있지 않다고 가정한다."
   - ref: planetmath-geometry
     loc: "geometric congruence, 51M99-GeometricCongruence.tex:51–64; SSA, 51M99-SSA.tex:41–51"
     checked: original
-    note: "앞의 항목은 등거리변환을 이어서 한 것으로 서로 옮겨지는 것을 합동이라 하고, 삼각형의 합동 조건 SSS, SAS, ASA, AAS 를 증명 없이 적는다. (2)–(5)에 해당한다. 뒤의 항목은 두 변과 끼이지 않은 각이 같은데 합동이 아닌 경우를 직각삼각형의 빗변이 아닌 변 위에 직각 꼭짓점에서 같은 거리의 두 점을 잡아 만든다. 반례 '끼이지 않은 각과 두 변'에서도 두 점 2 와 4 는 수선의 발 3 에서 같은 거리에 있다. 같은 각이 직각이거나 둔각이면 합동이라고 증명 없이 적으며, 직각인 경우가 (6)이다."
+    note: "앞의 항목은 평행이동, 회전, 반사를 이어서 한 것으로 서로 옮겨지는 것을 합동이라 하고, 삼각형의 합동 조건 SSS, SAS, ASA, AAS 를 증명 없이 적는다. (2)–(5)에 해당한다. 뒤의 항목은 두 변과 끼이지 않은 각이 같은데 합동이 아닌 경우를 직각삼각형의 빗변이 아닌 변을 품는 직선 위에 직각 꼭짓점에서 같은 거리의 두 점을 잡아 만든다. 반례 '끼이지 않은 각과 두 변'에서도 두 점 2 와 4 는 수선의 발 3 에서 같은 거리에 있다. 같은 각이 직각이거나 둔각이면 합동이라고 증명 없이 적으며, 직각인 경우가 (6)이다."
+  - ref: planetmath-geometry
+    loc: "lengths of triangle medians, 51M04-LengthsOfTriangleMedians.tex:49–52; AAA, 51M10-AAA.tex:31–37; comparison of common geometries, 51M10-ComparisonOfCommonGeometries.tex:119–137"
+    checked: original
+    note: "첫 항목은 중선의 길이를 세 변의 길이로 적은 식이다. 확인 질문 '두 변의 길이와, 그 두 변이 만나는 꼭짓점에서 그은 중선의 길이가 같으면 합동인가?'의 답에 나오는 4m² 의 식에서 dot(x, y)를 없앤 것과 같다. 뒤의 두 항목은 세 각이 같으면 합동이라는 말이 쌍곡기하와 구면기하에서는 성립하고 유클리드 평면에서는 성립하지 않는다고 적는다. 반례 '세 각만 같은 두 삼각형'의 내용이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

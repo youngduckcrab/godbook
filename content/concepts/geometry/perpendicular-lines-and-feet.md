@@ -13,11 +13,11 @@ sources:
   - ref: petrunin-euclidean-plane
     loc: "5 Perpendicular lines, A Right, acute and obtuse angles, p.37, B Perpendicular bisector, 5.2 Theorem, p.37–38, 5.3 Exercise, p.38"
     checked: original
-    note: "출처는 두 반직선 사이의 각이 직각인 것으로 수직을 정의한다. 이 항목은 방향의 dot 으로 정의하고 (1)의 (iii)에서 같은 뜻임을 보인다. 5.2 는 (4)의 (i), 5.3 은 (4)의 (ii)이다. 출처는 5.2 를 세 변이 같은 두 삼각형의 합동으로 증명한다."
+    note: "출처는 두 반직선 사이의 각이 직각인 것으로 수직을 정의한다. 이 항목은 방향의 dot 으로 정의하고 (1)의 (iii)에서 같은 뜻임을 보인다. 5.2 는 (4)의 (i), 5.3 은 (4)의 (ii)이다. 출처는 두 점에서 같은 거리에 있는 점이 수직이등분선 위에 있다는 방향을 세 변이 같은 두 삼각형의 합동으로, 거꾸로를 두 변과 끼인각이 같은 두 삼각형의 합동으로 증명한다."
   - ref: petrunin-euclidean-plane
     loc: "5 Perpendicular lines, C Uniqueness of a perpendicular, 5.6 Theorem, p.38–39, F The perpendicular is shortest, 5.13 Lemma, p.41–42, 5.15 Exercise, p.42; 7 Parallel lines, 7.1 Proposition, p.49"
     checked: original
-    note: "5.6 은 수선이 정확히 하나라는 (2)이고 발을 footpoint 라 부른다. 5.13 은 발까지의 거리가 가장 짧다는 (3)이다. 출처는 직선에 대한 반사와 삼각부등식으로 증명하고, 이 항목은 길이의 제곱을 셈한다. 5.15 는 X 가 V 와 W 사이에 있으면 X 가 V 와 W 가운데 적어도 하나보다 P 에 가깝다는 연습문제이고, (5)에서 나온다. 7.1 은 한 직선에 수직인 두 직선이 평행하다는 명제로 (6)의 앞 문장에 해당한다."
+    note: "5.6 은 수선이 정확히 하나라는 (2)이고 발을 footpoint 라 부른다. 5.13 은 발까지의 거리가 가장 짧다는 (3)이다. 출처는 직선에 대한 반사와 삼각부등식으로 증명하고, 이 항목은 길이의 제곱을 셈한다. 5.15 는 X 가 V 와 W 사이에 있으면 X 가 V 와 W 가운데 적어도 하나보다 P 에 가깝다는 연습문제이고, (5)에서 나온다. 7.1 은 한 직선에 수직인 두 직선이 평행하다는 명제로 (6)의 한 방향이다."
   - ref: planetmath-geometry
     loc: "distance from point to a line, 51N20-DistanceFromPointToALine.tex:44–68"
     checked: original
@@ -25,11 +25,23 @@ sources:
   - ref: planetmath-geometry
     loc: "perpendicular bisector, 51M15-PerpendicularBisector.tex:41–43; corresponding angles in transversal cutting, 51M04-CorrespondingAnglesInTransversalCutting.tex:71–77"
     checked: original
-    note: "앞의 항목은 수직이등분선을 중점을 지나는 수직인 직선으로 정의하고 두 점에서 같은 거리에 있다는 성질을 연습문제로 남긴다. 뒤의 항목의 두 따름정리는 (6)의 두 문장이다."
+    note: "앞의 항목은 수직이등분선을 중점을 지나는 수직인 직선으로 정의하고 두 점에서 같은 거리에 있다는 성질을 연습문제로 남긴다. 뒤의 항목의 두 따름정리는 (6)의 두 방향이다."
   - ref: mathlib4-euclidean-geometry
     loc: "AffineSubspace.perpBisector, mem_perpBisector_iff_dist_eq, Mathlib/Geometry/Euclidean/PerpBisector.lean:40, 95"
     checked: original
     note: "형식 증명도 수직이등분선을 중점에서 잰 벡터와의 내적이 0 이라는 조건으로 정의하고, 두 점까지의 거리가 같다는 조건과 동치임을 보인다. (4)의 (i)과 같은 길이다."
+  - ref: petrunin-euclidean-plane
+    loc: "7 Parallel lines, 7.4 Classroom exercise, p.50, E The method of coordinates, 7.26 Exercise, p.56"
+    checked: original
+    note: "7.4 는 k ⊥ ℓ, ℓ ⊥ m, m ⊥ n 이면 k 와 n 이 평행하지 않다는 연습문제로 (6)에서 나온다. 7.26 은 두 점의 좌표로 수직이등분선의 방정식을 적게 한다. 예시 '두 점 0 과 5 + 12i 의 수직이등분선'의 식이 그 방정식의 한 경우이다."
+  - ref: planetmath-geometry
+    loc: "center normal and center normal plane as loci, 51M15-CenterNormalAndCenterNormalPlaneAsLoci.tex:53–109; angle between two lines, 51N20-AngleBetweenTwoLines.tex:67–71"
+    checked: original
+    note: "앞의 항목의 Theorem 1 은 선분의 수직이등분선이 두 끝점에서 같은 거리에 있는 점 전체라는 정리로 (4)의 (i)이다. 두 방향을 모두 합동인 삼각형으로 증명한다. 뒤의 항목은 두 직선의 기울기의 곱이 −1 일 때 두 직선이 수직이라고 적는다. (1)의 (i)은 세로인 직선에도 쓸 수 있는 방향수로 적은 것이다."
+  - ref: mathlib4-euclidean-geometry
+    loc: "EuclideanGeometry.inter_eq_singleton_orthogonalProjection, dist_sq_eq_dist_orthogonalProjection_sq_add_dist_orthogonalProjection_sq, Mathlib/Geometry/Euclidean/Projection.lean:115, 302; dist_lt_of_sbtw_of_inner_eq_zero, Mathlib/Geometry/Euclidean/PerpBisector.lean:131"
+    checked: original
+    note: "앞의 둘은 아핀 부분공간에 내린 발이 하나뿐이라는 것과 (3)의 첫 식이고, 직선이 아닌 부분공간까지 넣은 꼴이다. 끝의 것은 발에서 한쪽으로 나갈 때 멀수록 멀다는 것으로 (5)의 특별한 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

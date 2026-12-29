@@ -26,6 +26,14 @@ sources:
     loc: "2 Vector Formalism, Theorem 1, p.2"
     checked: original
     note: "변 위의 점 X 에서 X − B = t(C − B)인 t 가 |BX|/a 라는 것을 보인다. (1)의 끝 문장과 같은 계산이다."
+  - ref: petrunin-euclidean-plane
+    loc: "5 Perpendicular lines, B Perpendicular bisector, p.37; 힌트 1.10, p.179"
+    checked: original
+    note: "5장 B절은 선분 [AB]의 중점 M 을 두 끝점 사이에 있고 AM = MB 인 점으로 적는다. (3)이 이 말과 (A + B)/2 가 같은 점이라는 것이다. 힌트 1.10 은 한 직선 위의 세 점에서는 세 삼각부등식 가운데 하나가 등식이 된다고 적는다. (1)의 한 방향이다."
+  - ref: mathlib4-euclidean-geometry
+    loc: "EuclideanGeometry.angle_eq_pi_iff_sbtw, dist_eq_add_dist_iff_angle_eq_pi, Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean:290, 218"
+    checked: original
+    note: "가운데 점에서 본 각이 π 인 것이 그 점이 두 점 사이에 있는 것과 같고, 거리의 합의 등식과도 같다는 정리이다. 둘을 이으면 (1)의 첫 문장에서 C 가 끝점이 아닌 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

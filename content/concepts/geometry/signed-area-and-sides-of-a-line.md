@@ -11,9 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, complex-number, co
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "3 Half-planes, C Same sign lemmas, 3.6 Lemma, p.25–26, D Half-planes, 3.10 Proposition, 3.11 Corollary, p.26–27"
+    loc: "3 Half-planes, A Sign of an angle, 3.2 Lemma, p.24, C Same sign lemmas, 3.6 Lemma, p.25–26, 3.7 Signs of angles of a triangle, p.26, D Half-planes, 3.10 Proposition, 3.11 Corollary, p.26–27"
     checked: original
-    note: "출처는 각의 부호로 직선의 여집합을 두 half-plane 으로 나누고, 두 점이 같은 half-plane 에 있는 것이 두 점을 잇는 선분이 직선과 만나지 않는 것과 같다는 것을 증명한다. (5)와 (6)의 내용이고, 3.6 은 반직선 위의 점에 관한 (7)의 앞부분에 해당한다. 출처의 증명은 각의 연속성과 사잇값 정리를 쓴다. 이 항목은 각 대신 부호 있는 넓이의 부호를 쓰고, 증명은 일차식의 계산뿐이다."
+    note: "출처는 각의 부호로 직선의 여집합을 두 half-plane 으로 나누고, 두 점이 같은 half-plane 에 있는 것이 두 점을 잇는 선분이 직선과 만나지 않는 것과 같다는 것을 증명한다. (5)와 (6)의 내용이고, 3.6 은 반직선 위의 점에 관한 (7)의 앞부분에 해당한다. 3.2 는 평각의 두 변에서 본 각의 부호가 반대라는 보조정리로 (7)의 뒷부분에, 3.7 은 삼각형의 세 각의 부호가 같다는 명제로 (1)의 (i)의 순환하는 등식과 첫째 확인 질문에 해당한다. 출처의 증명은 각의 연속성과 사잇값 정리를 쓴다. 이 항목은 각 대신 부호 있는 넓이의 부호를 쓰고, 증명은 일차식의 계산뿐이다."
+  - ref: petrunin-euclidean-plane
+    loc: "20 Area, G Triangles, 20.14 Theorem, p.172"
+    checked: original
+    note: "삼각형의 넓이가 밑변과 높이의 곱의 반이라는 정리이다. 예시 '세 점 0, 14, 5 + 12i'의 84 를 부호 없이 이 식으로 셈할 수 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

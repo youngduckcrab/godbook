@@ -13,7 +13,7 @@ sources:
   - ref: petrunin-euclidean-plane
     loc: "5 Perpendicular lines, E Direct and indirect motions, 5.11 Exercise, p.41"
     checked: original
-    note: "모든 motion 이 세 개 이하의 반사의 합성임을 보이라는 연습문제이고 (3)의 앞부분에 해당한다."
+    note: "모든 motion 이 세 개 이하의 반사의 합성임을 보이라는 연습문제이고 (3)의 앞부분에 해당한다. 같은 절은 반사가 indirect 이고 motion 둘을 합성할 때 종류가 어떻게 되는지를 적는데, 반사의 개수의 홀짝을 말하는 (3)의 끝 문장이 여기서 나온다."
   - ref: planetmath-geometry
     loc: "geometry as the study of invariants under certain transformations, 51-01-GeometryAsTheStudyOfInvariantsUnderCertainTransformations.tex:118–119; Euclidean transformation, 51A10-EuclideanTransformation.tex:114"
     checked: original

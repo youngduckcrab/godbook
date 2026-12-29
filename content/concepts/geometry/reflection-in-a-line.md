@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, function-compositi
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "5 Perpendicular lines, D Reflection across a line, p.39–40"
+    loc: "5 Perpendicular lines, D Reflection across a line, 5.8 Proposition, p.39, 5.10 Corollary, p.40; 18 Complex coordinates, C Conjugation and absolute value, p.147"
     checked: original
-    note: "출처는 점 P 에서 직선에 수선을 내리고 다른 쪽으로 같은 거리만큼 이어 간 점을 P 의 reflection 이라 한다. 이 항목은 식으로 정의하고, 출처의 정의에 해당하는 성질을 (3)의 (i)로 증명한다. 5.10 Corollary 는 반사가 motion 이고 각의 부호를 뒤집는다는 것으로 (1)의 앞부분에 해당한다. 출처의 증명은 두 변과 끼인각이 같은 삼각형의 합동을 쓴다. P 와 P′ 이 같은 것은 P 가 직선 위에 있을 때뿐이라는 말도 이 절에 있다."
+    note: "출처는 점 P 에서 직선에 수선을 내리고 다른 쪽으로 같은 거리만큼 이어 간 점을 P 의 reflection 이라 한다. 이 항목은 식으로 정의하고, 출처의 정의에 해당하는 성질을 (3)의 (i)로 증명한다. 5.10 Corollary 는 반사가 motion 이고 각의 부호를 뒤집는다는 것으로 (1)의 앞부분에 해당한다. 출처의 증명은 두 변과 끼인각이 같은 삼각형의 합동을 쓴다. P 와 P′ 이 같은 것은 P 가 직선 위에 있을 때뿐이라는 말도 이 절에 있다. 18장 C절은 켤레를 취하는 것이 실수축에 대한 반사라고 적는다. 정의의 식에서 ℓ 이 실수축인 경우이다."
   - ref: petrunin-euclidean-plane
     loc: "5 Perpendicular lines, B Perpendicular bisector, 5.3 Exercise, 5.5 Exercise, p.38, F The perpendicular is shortest, 5.16 Exercise, p.42"
     checked: original
@@ -21,15 +21,15 @@ sources:
   - ref: planetmath-geometry
     loc: "Heron's principle, 51M04-HeronsPrinciple.tex:53–113"
     checked: original
-    note: "직선 위의 점 X 에서 AX + XB 가 가장 작을 때 두 직선 AX, BX 가 직선과 같은 각을 이룬다는 정리이다. 끝부분(112–113줄)에서 A 를 반사한 점 A′ 으로 꺾은 길의 길이를 견준다. (6)의 증명은 이 견주기와 같다. 각에 관한 결론은 이 항목이 다루지 않는다."
+    note: "직선 위의 점 X 에서 AX + XB 가 가장 작을 때 두 직선 AX, BX 가 직선과 같은 각을 이룬다는 정리이다. 끝부분(112–113줄)에서 A 를 반사한 점 A′ 으로 꺾은 길의 길이를 견준다. (6)의 증명은 이 견주기와 같다. 각에 관한 결론은 이 항목이 다루지 않는다. 두 점이 직선의 다른 쪽에 있으면 X 가 직선 AB 위에 있다는 말(62줄)은 반례 '두 점이 다른 쪽에 있을 때'의 경우이다."
   - ref: planetmath-geometry
-    loc: "determining rotations and reflections in ℝ², 51A15-DeterminingRotationsAndReflectionsInmathbbR2.tex:51–85"
+    loc: "determining rotations and reflections in ℝ², 51A15-DeterminingRotationsAndReflectionsInmathbbR2.tex:51–85; Euclidean transformation, 51A10-EuclideanTransformation.tex:85–96"
     checked: original
-    note: "직선 y = mx + b 와 x = c 에 대한 반사의 좌표 식을, 직선을 원점을 지나는 직선으로 옮겼다가 되돌리는 방법으로 구한다."
+    note: "직선 y = mx + b 와 x = c 에 대한 반사의 좌표 식을, 직선을 원점을 지나는 직선으로 옮겼다가 되돌리는 방법으로 구한다. 두 항목 모두 원점을 지나는 직선의 기울어진 각의 두 배를 θ 로 두고 반사의 식을 적는다. 직관의 2θ 와 같은 두 배이다."
   - ref: mathlib4-euclidean-geometry
-    loc: "EuclideanGeometry.reflection, reflection_eq_self_iff, reflection_perpBisector_left, Mathlib/Geometry/Euclidean/Projection.lean:417, 472, 600"
+    loc: "EuclideanGeometry.reflection, reflection_reflection, reflection_eq_self_iff, le_perpBisector_self_reflection, reflection_perpBisector_left, Mathlib/Geometry/Euclidean/Projection.lean:417, 454, 472, 584, 600"
     checked: original
-    note: "아핀 부분공간에 대한 반사를 정의한다. reflection_eq_self_iff 는 (2)에, 수직이등분선에 대한 반사가 한 끝점을 다른 끝점으로 옮긴다는 reflection_perpBisector_left 는 (3)의 (iii)의 일부에 해당한다."
+    note: "아핀 부분공간에 대한 반사를 정의한다. reflection_reflection 은 두 번 하면 항등함수라는 (1)의 일부이고, le_perpBisector_self_reflection 은 부분공간이 점과 그 대칭점의 수직이등분선에 들어 있다는 것으로 (3)의 (ii)에 해당한다. reflection_eq_self_iff 는 (2)에, 수직이등분선에 대한 반사가 한 끝점을 다른 끝점으로 옮긴다는 reflection_perpBisector_left 는 (3)의 (iii)의 일부에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

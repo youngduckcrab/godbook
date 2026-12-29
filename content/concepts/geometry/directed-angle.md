@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, complex-field, com
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "1 Preliminaries, G Angles, H Reals modulo 2·π, p.13–15; 2 Axioms, A The axioms, III, p.19"
+    loc: "1 Preliminaries, G Angles, H Reals modulo 2·π, p.13–15, 1.13 Exercise, p.15; 2 Axioms, A The axioms, III, p.19"
     checked: original
-    note: "출처는 각의 크기를 (−π, π] 안의 수 하나로 두고, 2π 의 배수만큼 다른 두 수를 ≡ 로 잇는다. 공리 III(b)가 이어서 도는 각의 덧셈 (2)이고, III(a)가 각마다 반직선이 하나라는 (6)이다. 출처에서는 공리이고 이 항목에서는 편각의 성질로 증명한다. 이 항목은 기호 ≡ 를 쓰지 않고 방향각을 실수의 집합으로 둔다."
+    note: "출처는 각의 크기를 (−π, π] 안의 수 하나로 두고, 2π 의 배수만큼 다른 두 수를 ≡ 로 잇는다. 공리 III(b)가 이어서 도는 각의 덧셈 (2)이고, III(a)가 각마다 반직선이 하나라는 (6)이다. 출처에서는 공리이고 이 항목에서는 편각의 성질로 증명한다. 이 항목은 기호 ≡ 를 쓰지 않고 방향각을 실수의 집합으로 둔다. 1.13 은 2·α ≡ 0 인 것이 α ≡ 0 이거나 α ≡ π 일 때라는 연습문제로, (8)의 (iii)에서 두 배 한 각을 π 의 배수로 옮기는 것과 같은 계산이다."
   - ref: petrunin-euclidean-plane
     loc: "2 Axioms, C A zero angle, 2.4 Proposition, 2.5 Exercise, 2.6 Proposition, p.20, D A straight angle, 2.7 Theorem, p.20–21, 2.9 Exercise, p.21, 2.10 Exercise, p.22, E Vertical angles, 2.12 Proposition, p.22"
     checked: original
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "출처는 각의 크기가 좌표의 차의 몫의 편각이라는 식을 적는다. 이 항목은 그 식을 정의로 삼는다."
   - ref: mathlib4-euclidean-geometry
-    loc: "EuclideanGeometry.oangle_add, Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean:321"
+    loc: "EuclideanGeometry.oangle_add, oangle_rev, oangle_eq_pi_iff_sbtw, Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean:321, 165, 555"
     checked: original
-    note: "형식 증명도 방향각의 값을 2π 의 배수를 무시한 실수로 둔다. 가리킨 정리가 (2)이다."
+    note: "형식 증명도 방향각의 값을 2π 의 배수를 무시한 실수로 둔다. 가리킨 정리는 차례로 (2), (3), (5)의 둘째 문장이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

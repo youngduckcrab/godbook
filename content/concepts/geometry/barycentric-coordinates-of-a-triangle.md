@@ -11,21 +11,25 @@ requires: [real-number-arithmetic, order-properties-of-reals, complex-number, co
 proof: full
 sources:
   - ref: scheer-feuerbach
-    loc: "2 Vector Formalism, p.1–2, Theorem 1, p.2"
+    loc: "2 Vector Formalism, p.1–2, Theorem 1, p.2; 3 Distances from N to the Vertices, Lemma 1, p.3"
     checked: original
-    note: "출처는 두 벡터 A − C, B − C 의 일차독립에서 X = αA + βB + γC, α + β + γ = 1 인 표현의 존재와 유일성을 얻고 (α, β, γ)를 barycentric coordinates 라 한다. (1)의 (i)이다. Theorem 1 은 변 BC 위의 점의 좌표를 두 끝점까지의 거리의 비로 적는다. (4)의 내용이다."
+    note: "출처는 두 벡터 A − C, B − C 의 일차독립에서 X = αA + βB + γC, α + β + γ = 1 인 표현의 존재와 유일성을 얻고 (α, β, γ)를 barycentric coordinates 라 한다. (1)의 (i)이다. Theorem 1 은 변 BC 위의 점의 좌표를 두 끝점까지의 거리의 비로 적는다. (4)의 내용이다. 3절의 Lemma 1 은 세 중선이 만나는 점의 좌표가 모두 1/3 이라는 것으로, 예시 '비 1 : 1 : 1 이 정하는 점'과 같은 점이다."
   - ref: petrunin-euclidean-plane
     loc: "20 Area, A Solid triangles, 20.1 Exercise, p.165; 3 Half-planes, D Half-planes, p.27"
     checked: original
-    note: "출처는 A 와 X 가 직선 BC 의 같은 쪽, B 와 X 가 직선 CA 의 같은 쪽, C 와 X 가 직선 AB 의 같은 쪽에 있을 때 X 가 삼각형 안에 있다고 정의한다. 이 항목은 세 좌표가 양수인 것으로 정의하고 (3)에서 두 말이 같음을 보인다. 20.1 은 안쪽과 변의 합집합이 볼록하다는 연습문제이고 (8)의 내용이다. 변을 선분으로 정한 것은 3장 D절과 같다."
+    note: "출처는 A 와 X 가 직선 BC 의 같은 쪽, B 와 X 가 직선 CA 의 같은 쪽, C 와 X 가 직선 AB 의 같은 쪽에 있을 때 X 가 삼각형 안에 있다고 정의한다. 이 항목은 세 좌표가 양수인 것으로 정의하고 (3)에서 두 말이 같음을 보인다. 20.1 은 안쪽과 변의 합집합이 볼록하다는 연습문제이고 (8)의 내용이다. 변을 선분으로 정한 것은 3장 D절과 같다. 출처의 삼각형은 한 직선 위에 있어도 되는 서로 다른 세 점이고(1장 J절, p.16), 이 항목의 삼각형은 출처의 nondegenerate triangle 이다."
   - ref: petrunin-euclidean-plane
     loc: "6 Similar triangles, A Similarity conditions, 6.3 Exercise, p.45; 8 Triangle geometry, C Medians and centroid, 8.6 Theorem, p.60"
     checked: original
     note: "8.6 은 세 중선이 한 점에서 만난다는 정리이다. '비 1 : 1 : 1 이 정하는 점'이 직선으로 말한 것과 같은 내용이다. 6.3 은 세 변의 중점이 이루는 삼각형의 닮음비를 묻는 연습문제이고, '세 중점의 부호 있는 넓이'와 같은 대상이다."
   - ref: planetmath-geometry
-    loc: "when is a point inside a triangle, 51-00-WhenIsAPointInsideATriangle.tex:69–76; barycentric coordinates, 51N10-BarycentricCoordinates.tex:37–46; common point of triangle medians, 51M04-CommonPointOfTriangleMedians.tex:53, 75–91"
+    loc: "when is a point inside a triangle, 51-00-WhenIsAPointInsideATriangle.tex:69–76; barycentric coordinates, 51N10-BarycentricCoordinates.tex:37–46; common point of triangle medians, 51M04-CommonPointOfTriangleMedians.tex:53, 75–91; proof of when is a point inside a triangle, 51-00-ProofOfWhenIsAPointInsideATriangle.tex:41–60; triangle mid-segment theorem, 51M04-TriangleMidsegmentTheorem.tex:55–77"
     checked: original
-    note: "앞의 항목은 꼭짓점이 0, u, v 인 삼각형에 점 su + tv 가 속하는 것이 s, t ≥ 0, s + t ≤ 1 과 같다고 적는다. 변까지 넣은 삼각형이고, (4)의 끝 문장에서 A = u, B = v, C = 0 으로 둔 것이다. 뒤의 항목은 아핀공간의 아핀 독립인 유한 개의 점에 대하여 좌표를 정의하고, 좌표가 모두 양수인 점을 interior point 라 한다. 끝 항목은 세 중선이 한 점에서 만나는 것을 벡터의 계산으로 증명한다. '비 1 : 1 : 1 이 정하는 점'과 같은 점이다."
+    note: "앞의 항목은 꼭짓점이 0, u, v 인 삼각형에 점 su + tv 가 속하는 것이 s, t ≥ 0, s + t ≤ 1 과 같다고 적는다. 변까지 넣은 삼각형이고, (4)의 끝 문장에서 A = u, B = v, C = 0 으로 둔 것이다. 뒤의 항목은 아핀공간의 아핀 독립인 유한 개의 점에 대하여 좌표를 정의하고, 좌표가 모두 양수인 점을 interior point 라 한다. 끝 항목은 세 중선이 한 점에서 만나는 것을 벡터의 계산으로 증명한다. '비 1 : 1 : 1 이 정하는 점'과 같은 점이다. 이 밖에 앞의 항목의 증명은 변까지 넣은 삼각형이 세 꼭짓점의 볼록 결합 전체라는 것을 쓰고, triangle mid-segment theorem 은 두 변의 중점을 이은 선분이 셋째 변의 절반이라는 정리로 예시 '세 중점의 부호 있는 넓이'의 삼각형의 변에 관한 것이다."
+  - ref: petrunin-euclidean-plane
+    loc: "20 Area, H The area method, 20.23 Exercise, 20.25 Exercise, p.175"
+    checked: original
+    note: "20.25 는 세 선분 [AA′], [BB′], [CC′]가 한 점 X 에서 만날 때 삼각형 ABX 와 BCX 의 넓이의 비가 AB′ 과 B′C 의 비라는 연습문제이다. X 의 좌표를 넓이의 비로 적은 (1)의 (i)과, 직선 BX 가 변 CA 와 만나는 점을 적은 (7)의 (i)에서 나온다. 20.23 은 세 중선이 삼각형을 넓이가 같은 여섯 삼각형으로 나눈다는 연습문제이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

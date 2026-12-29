@@ -15,13 +15,25 @@ sources:
     checked: original
     note: "4.2 는 (1)과 같은 정리이고, 삼각형 CAB 와 CBA 를 견주는 같은 증명을 알렉산드리아의 파푸스의 것이라고 적는다. 4.3 은 정삼각형의 세 각이 같음을 보이라는 연습문제로 (2)의 한 방향이다."
   - ref: planetmath-geometry
-    loc: "isosceles triangle theorem, 51-00-IsoscelesTriangleTheorem.tex:36–89; converse of isosceles triangle theorem, 51-00-ConverseOfIsoscelesTriangleTheorem.tex:37–133; determining from angles that a triangle is isosceles, 51M04-DeterminingFromAnglesThatATriangleIsIsosceles.tex:33–60; pons asinorum, 51M04-PonsAsinorum.tex:36–54"
+    loc: "isosceles triangle theorem, 51-00-IsoscelesTriangleTheorem.tex:36–91; converse of isosceles triangle theorem, 51-00-ConverseOfIsoscelesTriangleTheorem.tex:37–133; determining from angles that a triangle is isosceles, 51M04-DeterminingFromAnglesThatATriangleIsIsosceles.tex:33–60; pons asinorum, 51M04-PonsAsinorum.tex:36–54"
     checked: original
     note: "첫 항목은 (3)에, 둘째 항목은 (4)에 해당한다. 둘째 항목은 중선이면서 각을 반으로 나누는 경우를, 중점에서 두 변에 수선을 내려 합동인 직각삼각형을 만들어 증명한다. 이 항목은 중점에 대한 점대칭으로 증명한다. 셋째 항목은 두 각이 같으면 이등변삼각형이라는 것을 ASA 로 증명하고, (1)의 한 방향과 같다. 넷째 항목은 밑각이 같다는 유클리드의 명제가 중세에 pons asinorum(당나귀의 다리)이라 불렸다고 적는다."
   - ref: hol-light-plane-geometry
-    loc: "ISOSCELES_TRIANGLE_THEOREM, ISOSCELES_TRIANGLE_CONVERSE, 100/isosceles.ml:11–25"
+    loc: "ISOSCELES_TRIANGLE_THEOREM, ISOSCELES_TRIANGLE_CONVERSE, 100/isosceles.ml:11–24; ISOSCELES_TRIANGLE_1–6, 100/isosceles.ml:57–237"
     checked: original
-    note: "(1)의 두 방향을 각각 SSS 와 ASA 로 증명한다. 역에서는 세 점이 한 직선 위에 있지 않다고 가정한다."
+    note: "(1)의 두 방향을 각각 SSS 와 ASA 로 증명한다. 역에서는 세 점이 한 직선 위에 있지 않다고 가정한다. 이어지는 1–3 은 두 변이 같을 때 중점, 각의 이등분, 수직을 차례로 이은 것으로 (3)에, 4–6 은 셋 가운데 둘에서 두 변이 같다는 것을 얻는 (4)에 해당한다."
+  - ref: petrunin-euclidean-plane
+    loc: "8 Triangle geometry, D Angle bisectors, 8.10 Exercise, p.61, 8.13 Exercise, p.62; 7 Parallel lines, C Angles of triangles, 7.15 Exercise, p.54"
+    checked: original
+    note: "8.10 은 한 꼭짓점에서 각의 이등분선과 높이가 겹치면 이등변삼각형이라는 것, 8.13 은 각의 이등분선이 맞은편 변을 이등분하면 이등변삼각형이라는 것을 보이라는 연습문제이다. (4)의 세 경우 가운데 둘이다. 8.13 의 힌트는 각의 이등분선이 맞은편 변을 나누는 비(8.11)를 쓰고, 이 항목은 중점에 대한 점대칭을 쓴다. 7.15 는 꼭짓점과 맞은편 변의 한 점을 이어 이등변삼각형 둘로 나뉘는 삼각형을 다룬다. 그 삼각형의 각을 셈하면 2π/5, 2π/5, π/5 이고, 둘째 확인 질문에서 밑각이 2π/5 인 경우와 같은 세 각이다."
+  - ref: planetmath-geometry
+    loc: "angles of an isosceles triangle, 51-00-AnglesOfAnIsoscelesTriangle.tex:36–63; isosceles triangle, 51-00-IsoscelesTriangle.tex:36–47; equivalent conditions for triangles, 51-00-EquivalentConditionsForTriangles.tex:39–86"
+    checked: original
+    note: "첫 항목은 밑각이 같다는 것을, 삼각형 ABC 와 ACB 의 합동(SAS)으로 증명한다. (1)의 나머지 방향이고, 같은 세 점을 차례를 바꾸어 견주는 것이 이 항목과 같다. 둘째 항목은 밑각과 꼭지각의 이름을 정하고, 셋째 항목은 세 변이 같은 것과 세 각이 같은 것이 동치라고 증명한다. (2)의 첫 문장의 앞부분이다."
+  - ref: mathlib4-euclidean-geometry
+    loc: "EuclideanGeometry.angle_eq_angle_of_dist_eq, dist_eq_of_angle_eq_angle_of_angle_ne_pi, Mathlib/Geometry/Euclidean/Triangle.lean:281, 290"
+    checked: original
+    note: "(1)의 두 방향이다. 각에서 변으로 가는 정리는 꼭지각이 π 가 아니라는 것만 가정한다. 반례 '한 직선 위의 세 점에서는 밑각이 같아도 거리가 다를 수 있다'는 꼭지각이 π 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

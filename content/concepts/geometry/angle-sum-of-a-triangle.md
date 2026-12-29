@@ -25,11 +25,15 @@ sources:
   - ref: planetmath-geometry
     loc: "sum of angles of triangle in Euclidean geometry, 51M05-SumOfAnglesOfTriangleInEuclideanGeometry.tex:42–46; complementary angles, 51G05-ComplementaryAngles.tex:52–54"
     checked: original
-    note: "앞의 항목은 꼭짓점을 지나 변에 평행한 직선을 그어 증명한다. 이 항목의 직관에 적은 그림이 이것이다. 뒤의 항목은 직각삼각형의 두 예각의 합이 직각이라고 적는다. (3)이다."
+    note: "앞의 항목은 꼭짓점 A 에서 변 AB, AC 와 저마다 β, γ 를 이루는 두 직선을 긋고, 둘 다 BC 와 만나지 않으므로 평행선이 하나라는 공준에 의해 같은 직선이라고 증명한다. 이 항목의 직관에 적은 그림과 같은 그림이고, 평행선과 각 가운데 무엇을 먼저 두는지가 다르다. 뒤의 항목은 직각삼각형의 두 예각의 합이 직각이라고 적는다. (3)이다."
   - ref: mathlib4-euclidean-geometry
-    loc: "EuclideanGeometry.angle_add_angle_add_angle_eq_pi, exterior_angle_eq_angle_add_angle, Mathlib/Geometry/Euclidean/Triangle.lean:315, 326"
+    loc: "EuclideanGeometry.angle_add_angle_add_angle_eq_pi, exterior_angle_eq_angle_add_angle, oangle_add_oangle_add_oangle_eq_pi, Mathlib/Geometry/Euclidean/Triangle.lean:315, 326, 333"
     checked: original
-    note: "앞의 정리는 두 꼭짓점이 다르기만 하면 되는 꼴의 각의 합이고, 뒤의 정리는 (2)이다. 앞의 정리에서는 셋째 점이 두 꼭짓점 가운데 하나와 같아도 되는데, 이 항목은 꼭짓점과 같은 점의 각을 정하지 않으므로 세 점이 서로 다를 때만 말한다."
+    note: "첫 정리는 두 꼭짓점이 다르기만 하면 되는 꼴의 각의 합이고, 둘째 정리는 (2)이며, 셋째 정리는 방향각의 합이다. 첫 정리에서는 셋째 점이 두 꼭짓점 가운데 하나와 같아도 되는데, 이 항목은 꼭짓점과 같은 점의 각을 정하지 않으므로 세 점이 서로 다를 때만 말한다."
+  - ref: planetmath-geometry
+    loc: "exterior angles of triangle, 51M05-ExteriorAnglesOfTriangle.tex:41–47"
+    checked: original
+    note: "외각이 이웃하지 않은 두 각보다 크다는 정리로 (2)의 끝 문장이다. 각의 합을 쓰지 않고, 변의 중점에 대해 옮긴 삼각형의 합동으로 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

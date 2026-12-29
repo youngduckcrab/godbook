@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, complex-number, mo
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "7 Parallel lines, E The method of coordinates, p.56"
+    loc: "7 Parallel lines, E The method of coordinates, p.56, 7.25 Exercise, p.56(힌트 p.182)"
     checked: original
-    note: "출처는 평면의 문제를 좌표의 계산으로 푸는 방법을 소개하고 직선을 일차방정식으로 적는 연습문제 7.26 을 둔다. 이 항목은 그 방법을 삼각형 하나에 쓴 것이다."
+    note: "출처는 평면의 문제를 좌표의 계산으로 푸는 방법을 소개하고 직선을 일차방정식으로 적는 연습문제 7.26 을 둔다. 이 항목은 그 방법을 삼각형 하나에 쓴 것이다. 7.25 는 세 변의 길이가 주어진 삼각형이 있음을 좌표로 보이라는 연습문제이고, 힌트는 A = (0, 0), B = (c, 0), C = (x, y)로 놓는다. 한 변을 가로축에 놓은 이 항목의 A, B, C 와 같은 배치이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

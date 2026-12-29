@@ -23,9 +23,13 @@ sources:
     checked: original
     note: "앞의 항목은 평각, 둔각, 직각, 예각을 도로 정의한다. 그 정의에서 예각은 0도보다 크고 둔각은 180도보다 작아, 0 과 π 를 세는 방법이 이 항목과 다르다. 뒤의 항목은 합이 π 인 두 각의 사인은 같고 코사인은 부호가 반대라고 적는다."
   - ref: mathlib4-euclidean-geometry
-    loc: "EuclideanGeometry.angle_add_angle_eq_pi_of_angle_eq_pi, angle_eq_angle_of_angle_eq_pi_of_angle_eq_pi, Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean:186, 195; oangle_eq_angle_or_eq_neg_angle, oangle_eq_angle_of_sign_eq_one, Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean:390, 486"
+    loc: "EuclideanGeometry.angle_add_angle_eq_pi_of_angle_eq_pi, angle_eq_angle_of_angle_eq_pi_of_angle_eq_pi, angle_eq_pi_iff_sbtw, Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean:186, 195, 290; angle_add_angle_eq_of_sbtw, Mathlib/Geometry/Euclidean/Triangle.lean:358; oangle_eq_angle_or_eq_neg_angle, oangle_eq_angle_of_sign_eq_one, Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean:390, 486"
     checked: original
-    note: "앞의 둘은 (7)의 두 문장이다. 뒤의 둘은 방향각이 각이거나 그 음수라는 것과 부호가 양수이면 각이라는 것으로, 이 항목의 정의와 (4)에 해당한다."
+    note: "앞의 둘은 (7)의 두 문장이고, angle_eq_pi_iff_sbtw 는 (3)의 (ii)의 둘째 문장이다. angle_add_angle_eq_of_sbtw 는 가운데 점이 두 점 사이에 있을 때의 (6)이다. 끝의 둘은 방향각이 각이거나 그 음수라는 것과 부호가 양수이면 각이라는 것으로, 이 항목의 정의와 (4)에 해당한다."
+  - ref: petrunin-euclidean-plane
+    loc: "16 Spherical insights, F The Pythagorean theorem, 식 ➍, p.137; 1 Preliminaries, H Reals modulo 2·π, 1.14 Exercise, p.15; 3 Half-planes, E Triangle with given sides, 3.19 Proposition, p.29"
+    checked: original
+    note: "16장의 식 ➍는 scalar product 가 두 길이와 사잇각의 코사인의 곱이라는 것으로, (2)의 첫 식을 공간에서 적은 것이다. 1.14 는 수의 범위를 써서 2π 의 배수를 무시한 등식을 보통의 등식으로 바꾸는 연습문제이고, 3.8 의 힌트(p.180)가 이것을 쓴다. 3.19 는 거리와 0 부터 π 까지의 각을 주면 점이 하나로 정해진다는 명제로 (8)과 견줄 수 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

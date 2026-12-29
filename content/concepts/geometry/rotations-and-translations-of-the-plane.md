@@ -19,9 +19,17 @@ sources:
     checked: original
     note: "점 a 둘레로 t 만큼 도는 회전을 a + rotate2d t (x − a)로 정의하고, a 를 지나는 두 직선에 대한 반사의 합성이 a 둘레로 편각의 두 배만큼 도는 회전임을 증명한다. (3)의 (i)과 같은 진술이다."
   - ref: planetmath-geometry
-    loc: "determining rotations and reflections in ℝ², 51A15-DeterminingRotationsAndReflectionsInmathbbR2.tex:33–49; Euclidean transformation, 51A10-EuclideanTransformation.tex:64–87"
+    loc: "determining rotations and reflections in ℝ², 51A15-DeterminingRotationsAndReflectionsInmathbbR2.tex:33–49; Euclidean transformation, 51A10-EuclideanTransformation.tex:64–84"
     checked: original
     note: "앞의 항목은 한 점 둘레의 회전의 좌표 식을, 그 점을 원점으로 옮겨 돌리고 되돌리는 방법으로 구한다. 뒤의 항목은 평행이동을 벡터 하나를 더하는 변환으로, 회전을 행렬식이 1 인 직교변환으로 설명한다."
+  - ref: petrunin-euclidean-plane
+    loc: "18 Complex coordinates, H Elementary transformations, p.152"
+    checked: original
+    note: "출처는 z ↦ z + w 를 parallel translation, z ↦ w·z 를 중심이 0 인 rotational homothety 라 부른다. |w| = 1 이면 뒤의 사상이 0 둘레의 회전이다."
+  - ref: mathlib4-euclidean-geometry
+    loc: "Equiv.pointReflection_midpoint_left, Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean:69; Orientation.rotation_rotation, rotation_pi, rotation_oangle_eq_iff_norm_eq, Mathlib/Geometry/Euclidean/Angle/Oriented/Rotation.lean:143, 129, 269"
+    checked: original
+    note: "첫 정리는 중점에 대한 점대칭이 한 끝점을 다른 끝점으로 옮긴다는 것으로 (5)의 첫 부분이다. 나머지는 벡터의 회전에 관한 것으로, 차례로 회전각이 더해진다는 (2)의 (ii), π 만큼 도는 회전이 부호를 바꾸는 것이라는 (5), 길이가 같은 두 벡터를 옮기는 회전에 관한 (4)를 중심이 0 일 때 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
