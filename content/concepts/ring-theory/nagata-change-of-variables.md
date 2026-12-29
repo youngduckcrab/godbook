@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 지수 e_1 ≫ e_2 ≫ … ≫ e_{n−1} 을 충분히 크게 잡는다고 하고, 유한 개의 지수 벡터에서 무게가 서로 다르게 되는 것을 Lemma 051M 으로 보인다. 이 항목은 지수를 N 의 거듭제곱으로 고정하고 N 진법의 자리 숫자가 하나로 정해진다는 것을 쓴다. 출처의 Lemma 051N 은 아무 환 위의 다항식을 다루어 최고차계수가 g 의 계수 가운데 하나라고 말하고, 이 항목은 체 위로 좁혀 모닉으로 만든다. (4)는 Lemma 00OX 에 해당한다. 출처는 y_i 들로 만든 부분환 위에서 몫환이 유한이라는 것까지 말하고, 이 항목은 다항식환에서 오는 준동형이 단사라는 것과 기저를 함께 적었다."
   - ref: mathlib4-commutative-algebra
-    loc: "Mathlib/RingTheory/NoetherNormalization.lean, 머리말 14–60; T1 81–91; varChange 93–94; leadingCoeff_finSuccEquiv_varChange 132–150; varChange_leadingCoeff_isUnit 152–158"
+    loc: "Mathlib/RingTheory/NoetherNormalization.lean, 머리말 14–60; T1 81–91; varChange 93–94; sum_r_mul_ne 96–103; leadingCoeff_finSuccEquiv_varChange 132–148; varChange_leadingCoeff_isUnit 152–177"
     checked: original
-    note: "지수를 up 의 거듭제곱으로 잡는 것과 최고차계수가 가역원이라는 결론이 이 항목과 같다. 형식화는 첫째 부정원을 남기고, 이 항목은 마지막 부정원을 남긴다."
+    note: "지수를 f 의 전차수에 2 를 더한 수 up 의 거듭제곱으로 잡는 것, 서로 다른 지수 벡터의 무게가 다르다는 것을 up 진법의 자리 숫자에서 얻는 것(sum_r_mul_ne), 최고차계수가 가역원이라는 결론이 이 항목과 같다. 형식화는 첫째 부정원을 남기고, 이 항목은 마지막 부정원을 남긴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고, 이 항목들에서 새로 쓴 증명과 끝의 경우(부정원 0 개·1 개, 체, 단위 아이디얼)를 다시 따졌다. 출처의 줄 번호를 원문에서 맞췄다."
 updated: 2026-12-29

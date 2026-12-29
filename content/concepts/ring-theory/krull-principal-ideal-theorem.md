@@ -11,11 +11,11 @@ requires: [ring, ideal, integral-domain, maximal-and-prime-ideals, ideals-of-a-q
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Dimension, Lemma 00KV, algebra.tex:14640–14669"
+    loc: "절 Dimension, Lemma 00KK, algebra.tex:14452–14525; Lemma 00KV, algebra.tex:14640–14669"
     checked: original
-    note: "(1)과 (3)이 출처의 (1)과 (2)이다. 출처는 (1)을 국소환의 차원을 정의 아이디얼의 생성원의 개수로 재는 앞의 보조정리에서 얻는다. 이 항목의 증명은 그 길이 아니라 아래 mathlib4 의 증명처럼 기호적 거듭제곱을 쓴다."
+    note: "(1)과 (3)이 Lemma 00KV 의 (1)과 (2)이다. 출처는 (1)을 국소환의 차원을 정의 아이디얼의 생성원의 개수로 재는 앞의 보조정리(Lemma 00KK)에서 얻는다. 이 항목의 증명은 그 길이 아니라 아래 mathlib4 의 증명처럼 기호적 거듭제곱을 쓴다."
   - ref: mathlib4-commutative-algebra
-    loc: "Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes_of_isLocalRing, RingTheory/Ideal/KrullsHeightTheorem.lean:62–107; Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes, RingTheory/Ideal/KrullsHeightTheorem.lean:109–117; Ideal.map_height_le_one_of_mem_minimalPrimes, RingTheory/Ideal/KrullsHeightTheorem.lean:119–131; Ideal.height_span_singleton_eq_one_of_mem_nonZeroDivisors, RingTheory/Ideal/KrullsHeightTheorem.lean:141–145"
+    loc: "Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes_of_isLocalRing, Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean:62–104; Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes, Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean:109–117; Ideal.map_height_le_one_of_mem_minimalPrimes, Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean:119–130; Ideal.height_span_singleton_eq_one_of_mem_nonZeroDivisors, Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean:141–144"
     checked: original
     note: "(1)의 증명은 출처의 앞의 두 보조정리의 길을 따른다. 출처는 몫환이 아르틴 환이라는 데서 내림 열이 멈춘다고 하고, 이 항목은 몫환이 유한 길이라는 데서 얻는다. (3)은 세 번째 것에 해당한다. (2)에 해당하는 네 번째 것은 주 아이디얼 자체의 높이가 1 이라는 꼴로 적혀 있다."
 status: reviewed

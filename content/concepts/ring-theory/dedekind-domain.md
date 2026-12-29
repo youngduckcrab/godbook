@@ -10,13 +10,13 @@ summary: 극대 조건을 갖고 정수적으로 닫혀 있으며 0 이 아닌 �
 requires: [field, integral-domain, ideal, maximal-and-prime-ideals, principal-ideal-domain, euclidean-domain, maximal-condition-on-submodules, ring-of-fractions, ideals-of-a-ring-of-fractions, local-ring, integrally-closed-domain, krull-dimension, euclidean-domain-is-a-pid, discrete-valuation-ring, characterizations-of-discrete-valuation-rings]
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Factorization, Definition 034W, algebra.tex:29655–29663; Lemma 034X, algebra.tex:29703–29766"
+    loc: "절 Factorization, Definition 034W, algebra.tex:29655–29663; Lemma 0AUQ, algebra.tex:29665–29676; Lemma 034X, algebra.tex:29703–29766"
     checked: original
-    note: "출처는 {0} 이 아닌 아이디얼마다 소 아이디얼의 곱으로 하나로 분해되는 정역을 데데킨트 정역이라 정하고, Lemma 034X 에서 이것이 (2) 극대 조건(출처의 말로는 Noetherian)을 갖고 {0} 이 아닌 극대 아이디얼에서의 분수환이 이산 값매김환인 것, (3) 극대 조건을 갖는 정규 정역이고 차원이 1 이하인 것과 같음을 보인다. 이 항목은 (3)에 해당하는 조건을 정의로 삼았고, (1)과 (4)가 (2)와 (3)이 같다는 것이다. 출처의 정의에서 이 항목의 정의가 나온다는 것은 다루지 않는다."
+    note: "출처는 {0} 이 아닌 아이디얼마다 소 아이디얼의 곱으로 하나로 분해되는 정역을 데데킨트 정역이라 정하고, Lemma 034X 에서 이것이 (2) 극대 조건(출처의 말로는 Noetherian)을 갖고 {0} 이 아닌 극대 아이디얼에서의 분수환이 이산 값매김환인 것, (3) 극대 조건을 갖는 정규 정역이고 차원이 1 이하인 것과 같음을 보인다. 이 항목은 (3)에 해당하는 조건을 정의로 삼았고, (1)과 (4)가 (2)와 (3)이 같다는 것이다. 출처의 정의에서 이 항목의 정의가 나온다는 것은 다루지 않는다. (2)의 주 아이디얼 정역은 Lemma 0AUQ 에 해당한다. 출처는 원소의 소인수분해에서 아이디얼의 분해를 얻고, 이 항목은 정의의 세 조건을 확인한다."
   - ref: mathlib4-commutative-algebra
-    loc: "IsLocalization.AtPrime.isDiscreteValuationRing_of_dedekind_domain, RingTheory/DedekindDomain/Dvr.lean:114; isDedekindDomain_iff_isDiscreteValuationRing_atPrime, RingTheory/DedekindDomain/Dvr.lean:131; IsLocalization.isDedekindDomain, RingTheory/DedekindDomain/Dvr.lean:66"
+    loc: "IsLocalization.AtPrime.isDiscreteValuationRing_of_dedekind_domain, Mathlib/RingTheory/DedekindDomain/Dvr.lean:114–123; isDedekindDomain_iff_isDiscreteValuationRing_atPrime, Mathlib/RingTheory/DedekindDomain/Dvr.lean:131–161; IsLocalization.isDedekindDomain, Mathlib/RingTheory/DedekindDomain/Dvr.lean:66–86"
     checked: original
-    note: "(1)이 앞의 두 정리이고 (3)이 셋째 정리이다."
+    note: "(1)이 둘째 정리이고 첫째 정리는 그 한쪽 방향이며 (3)이 셋째 정리이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 차원을 말하던 설명을 높이의 말로 고치고 반례를 보완. 독립 검토 없음"
 updated: 2026-12-29

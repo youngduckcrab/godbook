@@ -11,9 +11,9 @@ requires: [ring, field, module, ideal, ring-homomorphism, first-isomorphism-theo
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Artinian rings, Definition 00J5, algebra.tex:12714–12718; Lemma 00J7, algebra.tex:12730–12743; Lemma 00J8, algebra.tex:12745–12762; Lemma 00JA, algebra.tex:12764–12791; Lemma 00JB, algebra.tex:12793–12826; 절 Dimension, Lemma 00KH, algebra.tex:14370–14404"
+    loc: "절 Artinian rings, Definition 00J5, algebra.tex:12714–12718; Lemma 00J6, algebra.tex:12720–12728; Lemma 00J7, algebra.tex:12730–12743; Lemma 00J8, algebra.tex:12745–12762; Lemma 00JA, algebra.tex:12764–12791; Lemma 00JB, algebra.tex:12793–12826; 절 Dimension, Lemma 00KH, algebra.tex:14370–14404; 절 Length, Lemma 00IW, algebra.tex:12427–12449; Lemma 00J0, algebra.tex:12496–12513; 절 Applications of dimension theory, Lemma 0ALW, algebra.tex:14797–14846"
     checked: original
-    note: "출처는 아이디얼의 내림 사슬이 멈추는 환을 아르틴 환이라 정하고, Lemma 00JB 에서 그것이 유한 길이인 것과 같음을, Lemma 00KH 에서 극대 조건(출처의 말로는 Noetherian)을 갖고 차원이 0 인 것과 같음을 보인다. 이 항목은 아르틴 환이라는 이름을 쓰지 않고 유한 길이로 적었으며, 극소 조건만으로 유한 길이가 되는지는 다루지 않는다. (2)와 (3)은 Lemma 00JA 와 00JB 의 끝부분에 해당한다."
+    note: "출처는 아이디얼의 내림 사슬이 멈추는 환을 아르틴 환이라 정하고, Lemma 00JB 에서 그것이 유한 길이인 것과 같음을, Lemma 00KH 에서 극대 조건(출처의 말로는 Noetherian)을 갖고 차원이 0 인 것과 같음을 보인다. 이 항목은 아르틴 환이라는 이름을 쓰지 않고 유한 길이로 적었으며, 극소 조건만으로 유한 길이가 되는지는 다루지 않는다. (2)에서 극대 아이디얼이 유한 개라는 것은 Lemma 00J7, 그 곱의 거듭제곱이 {0} 이라는 것은 야콥슨 근기가 멱영이라는 Lemma 00J8 에 해당하고, (3)은 Lemma 00JA 와 00JB 의 끝부분에 해당한다. (4)의 두 방향은 Lemma 00IW 와 00J0 에서 가군을 환 자신으로 둔 것이다. (5)는 Lemma 0ALW 의 (1), (5), (6)과 겹치고, 유한차원이면 아르틴 환이라는 쪽은 Lemma 00J6 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 차원을 말하던 설명을 높이의 말로 고치고 반례를 보완. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,9 @@ requires: [field, integral-domain, ideal, field-of-fractions, universal-property
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Factorization, Lemma 034X, algebra.tex:29703–29766; 절 Around Krull-Akizuki, Lemma 00PD, algebra.tex:29121–29176"
+    loc: "절 Factorization, Lemma 034X, algebra.tex:29703–29766; Lemma 09IG, algebra.tex:29771–29789; 절 Around Krull-Akizuki, Lemma 00PD, algebra.tex:29121–29176; 절 The Cohen structure theorem, Definition 0327, algebra.tex:44902–44906; Lemma 0328 의 증명의 첫 문장, algebra.tex:44916–44917"
     checked: original
-    note: "출처의 두 보조정리는 데데킨트 정역과 이산 값매김환의 판정이다. 이 항목은 이 사이트의 정수환과 p진 정수환이 그 조건을 만족하는 것을, 앞에서 증명한 진술을 인용하여 확인한다."
+    note: "Lemma 034X 와 00PD 는 데데킨트 정역과 이산 값매김환의 판정이다. 이 항목은 이 사이트의 정수환과 p진 정수환이 그 조건을 만족하는 것을, 앞에서 증명한 진술을 인용하여 확인한다. (1)은 차원이 1 인 뇌터 정역 A 와 그 분수체의 유한 확대 L 에서 A 의 L 안의 정수적 폐포가 데데킨트 정역이라는 Lemma 09IG 에서 A = ℤ 인 경우와 같은 결론이다. 출처는 크룰–아키즈키 정리로 극대 조건을 얻고, 이 항목은 아이디얼의 노름으로 얻는다. (3)은 p진 정수환이 p 를 균등화원으로 갖는 완비 이산 값매김환(출처의 말로는 Cohen ring)이라고 적은 문장과 겹친다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 차원을 말하던 설명을 높이의 말로 고치고 반례를 보완. 독립 검토 없음"
 updated: 2026-12-29

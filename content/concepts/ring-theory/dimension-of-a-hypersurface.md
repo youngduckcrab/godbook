@@ -11,9 +11,9 @@ requires: [field, integral-domain, ideal, maximal-and-prime-ideals, ideals-of-a-
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Noether normalization, Lemma 00OX, algebra.tex:28014–28040; Lemma 00OY, algebra.tex:28042–28072; 절 Factorization, Lemma 0AFT, algebra.tex:29476–29500"
+    loc: "절 Noether normalization, Lemma 00OX, algebra.tex:28014–28040; Lemma 00OY, algebra.tex:28042–28072; 절 Factorization, Lemma 0AFT, algebra.tex:29476–29500; 절 Dimension, Lemma 00KW, algebra.tex:14700–14717; 절 Examples of spectra of rings, Example 00F0, algebra.tex:4896–4936"
     checked: original
-    note: "(1)은 Lemma 00OX 의 유한 확대와, 정규화의 길이가 차원이라는 Lemma 00OY 를 함께 쓴 것이다. (2)는 유일 인수분해 정역에서 높이가 1 인 소 아이디얼을 말하는 Lemma 0AFT 를 다항식환에 쓴 것이다. (3)과 (4)는 이 둘에서 직접 증명했다."
+    note: "(1)은 Lemma 00OX 의 유한 확대와, 정규화의 길이가 차원이라는 Lemma 00OY 를 함께 쓴 것이다. (2)는 유일 인수분해 정역에서 높이가 1 인 소 아이디얼을 말하는 Lemma 0AFT 를 다항식환에 쓴 것이다. (3)과 (4)는 이 둘에서 직접 증명했다. Lemma 00KW 는 뇌터 국소환을 극소 소 아이디얼에 속하지 않는 원소 하나로 나누면 차원이 1 줄어든다는 것으로, (1)과 같은 꼴의 진술이다. (3)의 분류는 k[x, y] 의 소 아이디얼을 모두 적는 Example 00F0 과 겹친다. 출처는 k(x)[y] 의 유클리드 알고리즘으로 주 아이디얼이 아닌 것이 (p, f) 꼴임을 보이고, 이 항목은 사슬의 길이로 나눈다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고, 이 항목들에서 새로 쓴 증명과 끝의 경우(부정원 0 개·1 개, 체, 단위 아이디얼)를 다시 따졌다. 출처의 줄 번호를 원문에서 맞췄다."
 updated: 2026-12-29

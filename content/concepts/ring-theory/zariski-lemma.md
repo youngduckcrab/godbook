@@ -11,11 +11,11 @@ requires: [field, subring, integral-domain, prime-number, maximal-and-prime-idea
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Hilbert Nullstellensatz, Theorem 00FV 의 (1)과 증명, algebra.tex:6533–6615; Lemma 00FY, algebra.tex:6617–6634"
+    loc: "절 Hilbert Nullstellensatz, Theorem 00FV 의 (1)과 증명, algebra.tex:6530–6615; Lemma 00FY, algebra.tex:6617–6634; 절 Jacobson rings, Example 00G7, algebra.tex:7002–7012; Proposition 00GB, algebra.tex:7057–7094; Lemma 00GC, algebra.tex:7096–7104"
     checked: original
-    note: "(2)는 Theorem 00FV 의 (1)이고 (1)은 그 특별한 경우이다. 출처는 n 에 관한 귀납법으로 증명하고, 한 경우에 상이 구성 가능 집합이라는 셰발레의 정리를 쓴다. 이 항목은 뇌터 정규화를 쓴다. (3)은 출처가 같은 정리의 (2)를 증명하면서 분수환에서 오는 준동형에 쓰는 논법이고, 이 항목은 아무 가환 k-대수에서 오는 준동형으로 따로 적었다."
+    note: "(2)는 Theorem 00FV 의 (1)이고 (1)은 그 특별한 경우이다. 출처는 n 에 관한 귀납법으로 증명하고, 한 경우에 상이 구성 가능 집합이라는 셰발레의 정리를 쓴다. 이 항목은 뇌터 정규화를 쓴다. (3)은 출처가 같은 정리의 (2)를 증명하면서 분수환에서 오는 준동형에 쓰는 논법이고, 이 항목은 아무 가환 k-대수에서 오는 준동형으로 따로 적었다. Lemma 00FY 는 정역 R 을 포함하는 체 K 가 R 위에서 유한형이면 0 이 아닌 f ∈ R 이 있어 R_f 가 체이고 K/R_f 가 유한 확대체라는 것으로, 밑환이 체가 아닐 때의 꼴이다. (4)의 환은 Example 00G7 의 R 을 소수 2 대신 p 로 쓴 것이고, 그 예도 R_2 ≅ ℚ 의 닫힌 점이 R 의 닫힌 점으로 가지 않는다고 적는다. 확인 질문 'ℤ 위의 유한생성 가환 대수가 체이면 그 체에 대해 무엇을 말할 수 있는가?'의 결론은 ℤ 에 Proposition 00GB 의 (2)와 (3)을 쓴 것과 같다."
   - ref: mathlib4-commutative-algebra
-    loc: "Mathlib/RingTheory/Jacobson/Ring.lean, finite_of_finite_type_of_isJacobsonRing 687–699"
+    loc: "Mathlib/RingTheory/Jacobson/Ring.lean, finite_of_finite_type_of_isJacobsonRing 687–697"
     checked: original
     note: "형식화는 밑환을 체보다 넓은 야콥슨 환으로 두고 가군으로 유한생성이라는 결론을 얻는다. (1)은 밑환이 체인 경우이다."
   - ref: stevens-early-proofs-nullstellensatz

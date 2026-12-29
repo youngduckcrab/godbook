@@ -11,11 +11,11 @@ requires: [field, mathematical-induction, polynomial-ring-in-several-variables, 
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Noether normalization, Lemma 00OY, algebra.tex:28042–28072; Lemma 00OX, algebra.tex:28014–28040"
+    loc: "절 Noether normalization, Lemma 00OY, algebra.tex:28042–28072; Lemma 00OX, algebra.tex:28014–28040; Lemma 07NA, algebra.tex:28143–28179; 절 Jacobson rings, Example 00GF, algebra.tex:7227–7261"
     checked: original
-    note: "출처는 (1)과 함께 부정원의 개수가 S 의 차원이라는 것, 새 원소를 생성원의 정수 계수 다항식으로 잡을 수 있다는 것을 말한다. 이 항목은 개수가 n 이하라는 것과 (2)를 적는다. 귀납법의 줄거리는 출처와 같다. 출처는 S′ → S 가 유한이라는 것을 Lemma 00OX 에서 얻고, 이 항목은 거듭제곱을 더해 모닉으로 만들기의 (4)에서 얻는다. (3)은 정의에서 바로 증명했다."
+    note: "출처는 (1)과 함께 부정원의 개수가 S 의 차원이라는 것, 새 원소를 생성원의 정수 계수 다항식으로 잡을 수 있다는 것을 말한다. 이 항목은 개수가 n 이하라는 것과 (2)를 적는다. 귀납법의 줄거리는 출처와 같다. 출처는 S′ → S 가 유한이라는 것을 Lemma 00OX 에서 얻고, 이 항목은 거듭제곱을 더해 모닉으로 만들기의 (4)에서 얻는다. (3)은 정의에서 바로 증명했다. 반례 '체가 아닌 환 위에서'는 Lemma 07NA 와 같은 상황을 다룬다. 그 보조정리는 밑환이 정역 R 일 때 0 이 아닌 원소 f ∈ R 을 가역원으로 만든 뒤의 유한 확대를 말한다. 예시 '만나는 두 직선'의 환 k[x, y]/(xy) 는 Example 00GF 의 첫 예와 같은 대상이다."
   - ref: mathlib4-commutative-algebra
-    loc: "Mathlib/RingTheory/NoetherNormalization.lean, exists_integral_inj_algHom_of_quotient 249–275; exists_finite_inj_algHom_of_fg 296–308"
+    loc: "Mathlib/RingTheory/NoetherNormalization.lean, exists_integral_inj_algHom_of_quotient 249–275; exists_finite_inj_algHom_of_fg 299–306"
     checked: original
     note: "s ≤ n 이라는 결론이 첫째 정리의 진술에 들어 있고, 유한이라는 결론은 둘째 정리의 것이다."
 status: reviewed

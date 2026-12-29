@@ -11,13 +11,13 @@ requires: [ring, field, module, submodule, generated-submodule, quotient-module,
 proof: full
 sources:
   - ref: mathlib4-commutative-algebra
-    loc: "exists_compositionSeries_of_isNoetherian_isArtinian, RingTheory/FiniteLength.lean:50–53; isFiniteLength_iff_isNoetherian_isArtinian, RingTheory/FiniteLength.lean:73–80"
+    loc: "exists_compositionSeries_of_isNoetherian_isArtinian, Mathlib/RingTheory/FiniteLength.lean:50–53; isFiniteLength_iff_isNoetherian_isArtinian, Mathlib/RingTheory/FiniteLength.lean:73–80"
     checked: original
     note: "(1)에 해당한다. 출처는 두 조건이 있을 때 한 걸음씩 올라가는 열을 만드는 순서집합의 정리를 부른다. 이 항목은 유한 길이인 부분가군 가운데 극대인 것을 잡는다."
   - ref: stacks-project-algebra
-    loc: "절 Artinian rings, Definition 00J5, algebra.tex:12714–12718"
+    loc: "절 Artinian rings, Definition 00J5, algebra.tex:12714–12718; 절 Length, Lemma 00IY, algebra.tex:12466–12481; Lemma 00J0, algebra.tex:12496–12513; 절 Support and dimension of modules, Lemma 00L5, algebra.tex:14980–15001"
     checked: original
-    note: "출처는 아이디얼의 내림 사슬이 멈추는 환을 아르틴 환이라 정한다. 이 항목은 이 이름을 쓰지 않고, 부분가군의 집합마다 극소 원소가 있다는 조건을 가군에 대하여 정한다."
+    note: "출처는 아이디얼의 내림 사슬이 멈추는 환을 아르틴 환이라 정한다. 이 항목은 이 이름을 쓰지 않고, 부분가군의 집합마다 극소 원소가 있다는 조건을 가군에 대하여 정한다. (2)는 Lemma 00J0(유한생성 극대 아이디얼 𝔪 의 거듭제곱이 유한생성 가군 M 을 0 으로 만들면 M 의 길이가 유한하다)과, 뇌터 국소환에서 0 이 아닌 유한생성 가군의 지지집합이 {𝔪} 인 것과 길이가 유한한 것이 같다는 Lemma 00L5 의 한쪽 방향과 겹친다. 이 항목은 국소환이라는 가정을 두지 않고, 지지집합 대신 소멸 아이디얼을 포함하는 소 아이디얼로 적었다. (3)의 끝 식은 Lemma 00IY 에서 환이 체인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 차원을 말하던 설명을 높이의 말로 고치고 반례를 보완. 독립 검토 없음"
 updated: 2026-12-29

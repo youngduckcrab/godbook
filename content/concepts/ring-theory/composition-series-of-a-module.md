@@ -10,11 +10,11 @@ summary: 영가군이 아니면서 부분가군이 영부분가군과 자기 자
 requires: [ring, field, module, module-homomorphism, submodule, quotient-module, ideal, maximal-and-prime-ideals, correspondence-theorem-for-modules, second-and-third-isomorphism-theorems-for-modules, cyclic-module-and-annihilator, modules-vector-spaces-and-abelian-groups, basis-over-a-field, span-and-independence-over-a-field, dimension-over-a-field, simple-group, composition-series]
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Length, Definition 02LY, algebra.tex:12356–12372; Definition 00J1, algebra.tex:12515–12521; Lemma 00J2, algebra.tex:12523–12550"
+    loc: "절 Length, Definition 02LY, algebra.tex:12356–12372; 정의 뒤의 글, algebra.tex:12374–12384; Definition 00J1, algebra.tex:12515–12521; Lemma 00J2, algebra.tex:12523–12550"
     checked: original
     note: "단순 가군의 정의는 출처와 같다. (1)은 Lemma 00J2 의 (1)과 (3)이 같다는 것이다. 출처의 증명은 원소의 소멸 아이디얼을 포함하는 극대 아이디얼을 하나 잡는데, 이 항목은 소멸 아이디얼이 이미 극대임을 바로 보인다. 출처는 길이를 부분가군의 사슬의 길이의 상한으로 정하고, 사슬이 다른 사슬의 세분이라는 말은 정의 뒤의 글에서 설명한다."
   - ref: mathlib4-commutative-algebra
-    loc: "isFiniteLength_of_exists_compositionSeries, RingTheory/FiniteLength.lean:55; isFiniteLength_iff_exists_compositionSeries, RingTheory/FiniteLength.lean:82"
+    loc: "isFiniteLength_of_exists_compositionSeries, Mathlib/RingTheory/FiniteLength.lean:55–71; isFiniteLength_iff_exists_compositionSeries, Mathlib/RingTheory/FiniteLength.lean:82–86"
     checked: original
     note: "출처의 조성열은 이웃한 두 부분가군 사이에 다른 부분가군이 없는 열이고, 처음과 끝이 가장 작은 부분가군과 가장 큰 부분가군이라는 조건을 따로 붙인다. (2)의 (나)에 해당한다."
 status: reviewed

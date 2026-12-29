@@ -11,11 +11,11 @@ requires: [field, mathematical-induction, maximal-and-prime-ideals, ideal-genera
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Dimension of finite type algebras over fields, Lemma 00OP, algebra.tex:27677–27738; Lemma 00OR, algebra.tex:27754–27778"
+    loc: "절 Dimension of finite type algebras over fields, Lemma 00OP, algebra.tex:27677–27738; Lemma 00OR, algebra.tex:27754–27778; 절 Examples of spectra of rings, Example 00EZ, algebra.tex:4870–4894"
     checked: original
-    note: "출처는 극대 아이디얼 𝔪 에서의 분수환이 차원 n 인 정칙 국소환이라는 것으로 차원을 구한다. 이 항목의 증명은 이 길을 따르지 않고, 관계식 하나로 나눈 환이 부정원 n − 1 개의 다항식환의 유한 확대라는 것으로 귀납법을 쓴다."
+    note: "출처는 극대 아이디얼 𝔪 에서의 분수환이 차원 n 인 정칙 국소환이라는 것으로 차원을 구한다. 이 항목의 증명은 이 길을 따르지 않고, 관계식 하나로 나눈 환이 부정원 n − 1 개의 다항식환의 유한 확대라는 것으로 귀납법을 쓴다. 확인 질문 'k[X, Y] 의 소 아이디얼의 사슬 가운데 더 늘릴 수 없지만 길이가 2 보다 작은 것이 보이는가?'의 답은 Lemma 00OR 에 들어 있다. 출처는 두 소 아이디얼 사이의 더 늘릴 수 없는 사슬의 길이가 높이의 차라고 진술하고, 그 증명에서 k[x_1, …, x_n] 의 더 늘릴 수 없는 사슬은 모두 길이가 n 이라고 적는다. 반례 '체가 아닌 계수환에서는'의 ℤ[X] 는 Example 00EZ 가 소 아이디얼을 모두 적은 환이다."
   - ref: mathlib4-commutative-algebra
-    loc: "Mathlib/RingTheory/KrullDimension/Polynomial.lean, MvPolynomial.ringKrullDim_of_isNoetherianRing_of_finite 117–131"
+    loc: "Mathlib/RingTheory/KrullDimension/Polynomial.lean, Polynomial.ringKrullDim_of_isNoetherianRing 104–113; MvPolynomial.ringKrullDim_of_isNoetherianRing_of_finite 117–131"
     checked: original
     note: "형식화는 뇌터 환 R 에서 dim R[X₁, …, Xₙ] = dim R + n 을 높이로 증명한다. (1)은 R 이 체인 경우이다."
 status: reviewed

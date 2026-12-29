@@ -11,7 +11,7 @@ requires: [field, ideal, maximal-and-prime-ideals, homomorphism-through-a-quotie
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Hilbert Nullstellensatz, Theorem 00FV 의 (1), algebra.tex:6533–6615"
+    loc: "절 Hilbert Nullstellensatz, Theorem 00FV 의 (1), algebra.tex:6530–6615"
     checked: original
     note: "출처는 극대 아이디얼의 잉여체가 k 의 유한 확대라는 것을 진술하고, 이 항목은 그것을 점과 공통 영점의 말로 옮겼다."
   - ref: mathlib4-commutative-algebra

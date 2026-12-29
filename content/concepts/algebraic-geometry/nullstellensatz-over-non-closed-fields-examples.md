@@ -11,13 +11,17 @@ requires: [field, ideal, irreducible-polynomial, algebraic-element-and-minimal-p
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Hilbert Nullstellensatz, Theorem 00FV, algebra.tex:6533–6615"
+    loc: "절 Hilbert Nullstellensatz, Theorem 00FV, algebra.tex:6530–6615"
     checked: original
     note: "출처의 정리를 실수체와 원소가 둘인 체에서 셈해 보는 항목이다. (1)은 몫환의 동형에서, (2)는 실계수 다항식의 분해에서 직접 증명했다."
   - ref: mathlib4-commutative-algebra
     loc: "Mathlib/RingTheory/Nullstellensatz.lean, eq_vanishingIdeal_singleton_of_isMaximal 152–163"
     checked: original
     note: "(2)의 앞 문장은 이 정리에서 k 를 실수체, K 를 복소수체로 둔 것과 같은 내용이다."
+  - ref: stacks-project-fields
+    loc: "절 Finite extensions, Example 09G4, fields.tex:443–448"
+    checked: original
+    note: "ℂ 가 1, i 를 기저로 갖는 ℝ 위의 2차원 공간이고 따라서 유한 확대라는 예이다. (2)에서 쓰는 사실과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고, 이 항목들에서 새로 쓴 증명과 끝의 경우(부정원 0 개·1 개, 체, 단위 아이디얼)를 다시 따졌다. 출처의 줄 번호를 원문에서 맞췄다."
 updated: 2026-12-29

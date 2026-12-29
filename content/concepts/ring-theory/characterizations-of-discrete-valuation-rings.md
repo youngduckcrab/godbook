@@ -11,13 +11,13 @@ requires: [field, module-homomorphism, integral-domain, ideal, field-of-fraction
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Around Krull-Akizuki, Lemma 00PD, algebra.tex:29121–29176"
+    loc: "절 Around Krull-Akizuki, Lemma 00PD, algebra.tex:29121–29176; Definition 09DZ, algebra.tex:29178–29182; 절 Dimension, Definition 00KU, algebra.tex:14621–14633"
     checked: original
-    note: "(가), (나), (라)가 출처의 (1), (4), (5)에 해당한다. 출처의 (5)는 정규이고 차원이 1 이라는 말로 적혀 있다. 출처의 (2)(값매김환)와 (3)(정칙 국소환)은 이 강의가 그 말을 정하지 않으므로 싣지 않았고, (3)이 뜻하는 것은 (바)로 적었다."
+    note: "(가), (나), (라)가 출처의 (1), (4), (5)에 해당한다. 출처의 (5)는 정규이고 차원이 1 이라는 말로 적혀 있다. 출처의 (2)(값매김환)와 (3)(정칙 국소환)은 이 강의가 그 말을 정하지 않으므로 싣지 않았고, (3)이 뜻하는 것은 (바)로 적었다(정칙 국소환은 Definition 00KU 의 것이다). 끝 문장에서 𝔪 = πD 인 π 가 균등화원이라는 것이 출처의 균등화원의 정의이다. 확인 질문 '이산 값매김환에서 𝔪/𝔪² 의 원소는 어떻게 생겼는가?'의 답은 출처가 (3)에서 (1)로 가는 증명에서 𝔪ⁿ/𝔪ⁿ⁺¹ 이 πⁿ 으로 생성되는 1차원 공간이라고 적은 것과 같다. 출처는 (5)에서 (4)로 갈 때 𝔪 이 원소 하나로 생성되지 않으면 동형사상이 아닌 유한 준동형 A → A′ 이 있다는 보조정리를 쓴다."
   - ref: mathlib4-commutative-algebra
-    loc: "exists_maximalIdeal_pow_eq_of_principal, RingTheory/DiscreteValuationRing/TFAE.lean:38; maximalIdeal_isPrincipal_of_isDedekindDomain, RingTheory/DiscreteValuationRing/TFAE.lean:91; IsDiscreteValuationRing.TFAE, RingTheory/DiscreteValuationRing/TFAE.lean:208–225"
+    loc: "exists_maximalIdeal_pow_eq_of_principal, Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean:38–89; maximalIdeal_isPrincipal_of_isDedekindDomain, Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean:91–149; tfae_of_isNoetherianRing_of_isLocalRing_of_isDomain, Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean:165–192; IsDiscreteValuationRing.TFAE, Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean:208–223"
     checked: original
-    note: "출처의 조건 가운데 (가)–(바)에 해당하는 것을 골랐다. 출처의 데데킨트 정역이라는 조건은 싣지 않았다. (라)에서 (나)로 가는 증명은 출처의 둘째 정리처럼 𝔪 의 거듭제곱이 aD 에 들어가는 가장 작은 지수를 잡는다."
+    note: "(가), (나), (라), (마), (바)는 넷째 정리의 조건이고, (다)는 체인 경우도 허락하는 셋째 정리의 첫 조건이다. 두 정리에 있는 값매김환이라는 조건과 데데킨트 정역이라는 조건은 싣지 않았다. (나)에서 (마)를 얻는 것이 첫째 정리이다. (라)에서 (나)로 가는 증명은 출처의 둘째 정리처럼 𝔪 의 거듭제곱이 aD 에 들어가는 가장 작은 지수를 잡는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 차원을 말하던 설명을 높이의 말로 고치고 반례를 보완. 독립 검토 없음"
 updated: 2026-12-29

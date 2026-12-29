@@ -10,9 +10,9 @@ summary: 소 아이디얼 P 로 끝나는 가장 긴 소 아이디얼의 사슬�
 requires: [ring, field, integral-domain, well-ordering-principle, ideal, maximal-and-prime-ideals, quotient-ring, ideals-of-a-quotient-ring, divisibility-in-integral-domains, unique-factorization-domain, uniqueness-when-irreducibles-are-prime, polynomial-ring-in-several-variables, minimal-prime-ideals, ring-of-fractions, ideals-of-a-ring-of-fractions, krull-dimension, dimension-of-a-polynomial-ring-over-a-field]
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Dimension, Definition 00KF, algebra.tex:14353–14357; Lemma 00KG, algebra.tex:14359–14368; 절 Factorization, Lemma 0AFT, algebra.tex:29476–29500"
+    loc: "절 Dimension, Definition 00KF, algebra.tex:14353–14357; Lemma 00KG, algebra.tex:14359–14368; 절 Factorization, Lemma 0AFT, algebra.tex:29476–29500; 절 Jacobson rings, Example 00GF, algebra.tex:7227–7261"
     checked: original
-    note: "출처는 높이를 분수환 R_𝔭 의 차원으로 정한다. 이 항목은 P 로 끝나는 사슬로 정하고 (1)에서 두 뜻이 같음을 보인다. (4)는 Lemma 00KG 를 유한한 경우로 적은 것이다. (6)의 (ii)에서 높이가 1 이면 기약원 하나로 생성된다는 쪽은 Lemma 0AFT 의 증명의 앞부분과 같다. 그 보조정리의 나머지 방향은 싣지 않았다."
+    note: "출처는 높이를 분수환 R_𝔭 의 차원으로 정한다. 이 항목은 P 로 끝나는 사슬로 정하고 (1)에서 두 뜻이 같음을 보인다. (4)의 (i)은 Lemma 00KG 를 유한한 경우로 적은 것이다. (6)의 (i)과, (ii)에서 높이가 1 이면 기약원 하나로 생성된다는 쪽은 Lemma 0AFT 의 증명의 앞부분과 같다. 그 보조정리의 나머지 방향은 싣지 않았다. 반례 '주 아이디얼이라고 높이가 1 인 것은 아니다'의 환 k[X, Y]/(XY) 는 Example 00GF 의 첫 예와 같은 대상이고, 그 예는 (xy) 를 포함하는 소 아이디얼 가운데 극소인 것이 (x) 와 (y) 라고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고, 이 항목들에서 새로 쓴 증명과 끝의 경우(부정원 0 개·1 개, 체, 단위 아이디얼)를 다시 따졌다. 출처의 줄 번호를 원문에서 맞췄다."
 updated: 2026-12-29

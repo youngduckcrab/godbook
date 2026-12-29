@@ -11,9 +11,9 @@ requires: [field, integral-domain, quotient-ring, polynomial-ring-in-several-var
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Around Krull-Akizuki, Lemma 00PD, algebra.tex:29121–29176; 절 Factorization, Lemma 034X, algebra.tex:29703–29766"
+    loc: "절 Around Krull-Akizuki, Lemma 00PD, algebra.tex:29121–29176; 절 Factorization, Lemma 034X, algebra.tex:29703–29766; 절 Smooth algebras over fields, Lemma 00TR, algebra.tex:38502–38530; Lemma 00TS, algebra.tex:38532–38634"
     checked: original
-    note: "출처의 두 보조정리는 이산 값매김환과 데데킨트 정역의 판정이고, 이 항목은 그것을 평면곡선의 환에 쓴 것이다. 편도함수로 𝔪/𝔪² 의 차원을 재는 계산은 이 항목이 직접 썼다."
+    note: "Lemma 00PD 와 034X 는 이산 값매김환과 데데킨트 정역의 판정이고, 이 항목은 그것을 평면곡선의 환에 쓴 것이다. (1)과 (4)는 Lemma 00TS 와 겹친다. 그 보조정리는 대수적으로 닫힌 체 위의 유한형 대수 S 와 극대 아이디얼 𝔪 에서 S_𝔪 이 정칙 국소환인 것과 S 가 𝔪 에서 매끄러운 것이 같다는 것이고, 미분가군의 차원이 𝔪/𝔪² 의 차원과 같다는 Lemma 00TR 을 쓴다. 다항식환의 극대 아이디얼 M 에서 M/M² 을 관계식의 일차 부분으로 나누어 𝔪/𝔪² 을 얻는 것은 Lemma 00TS 의 증명에 나오는 완전열과 같은 발상이다. 이 항목은 미분가군을 쓰지 않고 형식적 편도함수의 값으로 셈하며, (1)에서 체가 대수적으로 닫혔다고 가정하지 않고 좌표가 k 에 있는 점을 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 차원을 말하던 설명을 높이의 말로 고치고 반례를 보완. 독립 검토 없음"
 updated: 2026-12-29

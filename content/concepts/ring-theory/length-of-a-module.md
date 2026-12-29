@@ -11,9 +11,9 @@ requires: [ring, field, module, submodule, generated-submodule, quotient-module,
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Length, Definition 02LY, algebra.tex:12356–12372; Lemma 00IV, algebra.tex:12400–12425; Lemma 00IX, algebra.tex:12451–12464; Lemma 00IY, algebra.tex:12466–12481"
+    loc: "절 Length, Definition 02LY, algebra.tex:12356–12372; 정의 뒤의 글, algebra.tex:12374–12384; Lemma 00IV, algebra.tex:12400–12425; Lemma 00IX, algebra.tex:12451–12464; Lemma 00IY, algebra.tex:12466–12481; Lemma 00J2, algebra.tex:12523–12550"
     checked: original
-    note: "출처는 길이를 부분가군의 사슬의 길이의 상한으로 정하고, 유한하지 않은 길이도 값으로 허락한다. 이 항목은 조성열이 있는 가군에만 길이를 정하고, (1)에서 조성열의 길이가 출처의 상한과 같음을 보인다. (3)은 Lemma 00IV, (5)의 (ii)와 (iii)은 Lemma 00IX 의 전사인 경우와 Lemma 00IY 에 해당한다. (1)의 증명은 조성열의 가장 짧은 길이가 진부분가군에서 줄어든다는 것을 쓰고, 출처의 (3)의 증명은 사슬을 부분가군과 몫가군으로 나누어 걸음 수를 센다."
+    note: "출처는 길이를 부분가군의 사슬의 길이의 상한으로 정하고, 유한하지 않은 길이도 값으로 허락한다. 이 항목은 조성열이 있는 가군에만 길이를 정하고, (1)에서 조성열의 길이가 출처의 상한과 같음을 보인다. (3)은 Lemma 00IV, (5)의 (ii)와 (iii)은 Lemma 00IX 의 전사인 경우와 Lemma 00IY 에 해당한다. (1)의 증명은 조성열의 가장 짧은 길이가 진부분가군에서 줄어든다는 것을 쓰고, Lemma 00IV 의 증명은 사슬을 부분가군과 몫가군으로 나누어 걸음 수를 센다. (1)에서 길이가 1 인 것과 단순 가군인 것이 같다는 말은 Lemma 00J2 의 (1)과 (2)이다. (2)의 앞 문장은 출처가 정의 뒤의 글에서 길이가 유한하면 모든 사슬을 극대 사슬로 세분할 수 있다고 적은 것이다. 반례 '스칼라를 줄이면 길이가 달라질 수 있다'는 Lemma 00IX 의 부등식 length_R(M) ≥ length_S(M) 이 등호가 아닌 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 차원을 말하던 설명을 높이의 말로 고치고 반례를 보완. 독립 검토 없음"
 updated: 2026-12-29

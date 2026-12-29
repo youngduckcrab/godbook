@@ -11,9 +11,9 @@ requires: [field, ideal, maximal-and-prime-ideals, product-of-ideals, product-of
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Factorization, Definition 034W, algebra.tex:29655–29663; Lemma 034X 의 증명, algebra.tex:29751–29765"
+    loc: "절 Factorization, Lemma 034V, algebra.tex:29645–29653; Definition 034W, algebra.tex:29655–29663; Lemma 034X 의 증명, algebra.tex:29752–29765"
     checked: original
-    note: "(1)이 출처의 정의가 요구하는 분해이다. 출처의 증명은 극대 아이디얼 하나를 나누어 가며 뇌터 귀납법으로 분해를 만들고, 유일성은 'We omit the proof of uniqueness of the factorization' 이라 적는다. 이 항목은 소 아이디얼마다 분수환에서 지수를 정하고, 두 아이디얼이 같은지를 극대 아이디얼마다 확인하여 존재와 유일성을 함께 얻는다."
+    note: "(1)이 출처의 정의가 요구하는 분해이다. 출처의 증명은 극대 아이디얼 하나를 나누어 가며 뇌터 귀납법으로 분해를 만들고, 유일성은 'We omit the proof of uniqueness of the factorization' 이라 적는다. 이 항목은 소 아이디얼마다 분수환에서 지수를 정하고, 두 아이디얼이 같은지를 극대 아이디얼마다 확인하여 존재와 유일성을 함께 얻는다. (5)에서 주 아이디얼 정역이 유일 인수분해 정역이라는 쪽은 Lemma 034V 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 차원을 말하던 설명을 높이의 말로 고치고 반례를 보완. 독립 검토 없음"
 updated: 2026-12-29

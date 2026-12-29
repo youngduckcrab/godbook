@@ -11,9 +11,9 @@ requires: [field, maximal-condition-on-submodules, number-of-functions, exponent
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Noether normalization, Lemma 00OY, algebra.tex:28042–28072; 절 Dimension of finite type algebras over fields, reprise, Lemma 00P0, algebra.tex:28195–28216"
+    loc: "절 Noether normalization, Lemma 00OY, algebra.tex:28042–28072; 절 Dimension of finite type algebras over fields, reprise, Lemma 00P0, algebra.tex:28195–28216; 절 Applications of dimension theory, Lemma 0ALW, algebra.tex:14797–14846"
     checked: original
-    note: "출처의 Lemma 00P0 은 S 가 정역일 때 dim(S) 가 S 의 분수체의 초월 차수와 같다는 것이다. 이 항목은 분수체를 쓰지 않고 A 안의 대수적으로 독립인 원소의 개수로 적었고, A 가 정역이라고 가정하지 않는다. (1)의 정규화의 길이가 차원이라는 것은 Lemma 00OY 의 뒷부분에 해당한다. (2)의 증명은 단항식의 값이 놓이는 공간의 차원을 세는 것으로, 출처의 증명과 다르다."
+    note: "출처의 Lemma 00P0 은 S 가 정역일 때 dim(S) 가 S 의 분수체의 초월 차수와 같다는 것이다. 이 항목은 분수체를 쓰지 않고 A 안의 대수적으로 독립인 원소의 개수로 적었고, A 가 정역이라고 가정하지 않는다. (1)의 정규화의 길이가 차원이라는 것은 Lemma 00OY 의 뒷부분에 해당한다. (2)의 증명은 단항식의 값이 놓이는 공간의 차원을 세는 것으로, 출처의 증명과 다르다. (5)에서 크룰 차원이 0 인 것과 유한차원인 것이 같다는 부분은 Lemma 0ALW 의 (1)과 (5)이다. 출처는 그 증명의 끝에 뇌터 정규화를 쓰는 길도 있다고 적는데, 이 항목이 그 길을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고, 이 항목들에서 새로 쓴 증명과 끝의 경우(부정원 0 개·1 개, 체, 단위 아이디얼)를 다시 따졌다. 출처의 줄 번호를 원문에서 맞췄다."
 updated: 2026-12-29

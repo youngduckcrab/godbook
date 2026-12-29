@@ -10,9 +10,9 @@ summary: 원소 하나를 골라 0 이 아닌 모든 원소를 가역원과 그 
 requires: [field, subring, integral-domain, ideal, field-of-fractions, group-homomorphism, maximal-and-prime-ideals, product-of-finitely-many-ideals, divisibility-in-integral-domains, factorization-into-irreducibles, uniqueness-when-irreducibles-are-prime, unique-factorization-domain, principal-ideal-domain, euclidean-domain, maximal-condition-on-submodules, ring-of-fractions, local-ring, krull-dimension]
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Valuation rings, Definition 00IE, algebra.tex:11993–12005; 절 Around Krull-Akizuki, Lemma 00PD 의 끝 문장, algebra.tex:29121–29135; Definition 09DZ, algebra.tex:29178–29182"
+    loc: "절 Valuation rings, Lemma 00IB, algebra.tex:11807–11827; Definition 00IE, algebra.tex:11993–12005; Lemma 00IG, algebra.tex:12049–12080; Lemma 00II, algebra.tex:12103–12132; 절 Applications of dimension theory, algebra.tex:14774–14777; 절 Around Krull-Akizuki, Lemma 00PD 의 끝 문장, algebra.tex:29121–29135; Definition 09DZ 와 그 뒤의 글, algebra.tex:29178–29186"
     checked: original
-    note: "출처는 값매김환을 먼저 정하고, 그 값의 군이 ℤ 와 동형인 것을 이산 값매김환이라 한다. 이 항목은 출처의 Lemma 00PD 의 끝 문장, 곧 0 이 아닌 원소가 가역원과 π 의 거듭제곱의 곱이라는 것을 정의로 삼았고, (2)와 (3)에서 ℤ 로 가는 값매김으로 정한 것과 같음을 보인다. 값매김환은 정하지 않는다. 균등화원은 출처의 uniformizer 이다."
+    note: "출처는 값매김환을 먼저 정하고, 그 값의 군이 ℤ 와 동형인 것을 이산 값매김환이라 한다. 이 항목은 출처의 Lemma 00PD 의 끝 문장, 곧 0 이 아닌 원소가 가역원과 π 의 거듭제곱의 곱이라는 것을 정의로 삼았고, (2)와 (3)에서 ℤ 로 가는 값매김으로 정한 것과 같음을 보인다. 값매김환은 정하지 않는다. (3)은 Lemma 00IG 에서 값의 군을 ℤ 로 둔 경우이고(출처는 증명을 생략한다), 끝 문장의 z ∈ D_v 이거나 z⁻¹ ∈ D_v 라는 것은 Lemma 00IB 에 해당한다. (4)의 (i)과 주 아이디얼 정역이라는 것은 Lemma 00II 의 증명의 앞부분과 같다. 균등화원은 출처의 uniformizer 이다. 출처는 극대 아이디얼을 생성하는 원소로 정하고, 두 균등화원이 서로 연관원이라고 적는다((1)의 끝 문장). 예시 'p진 정수환'의 대상은 출처가 소 아이디얼이 유한 개이고 차원이 1 인 뇌터 환의 예로 드는 것과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 차원을 말하던 설명을 높이의 말로 고치고 반례를 보완. 독립 검토 없음"
 updated: 2026-12-29

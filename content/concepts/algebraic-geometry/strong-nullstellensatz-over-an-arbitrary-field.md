@@ -11,9 +11,9 @@ requires: [field, ideal, prime-number, maximal-and-prime-ideals, quotient-ring, 
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Hilbert Nullstellensatz, Theorem 00FV 의 (2)와 증명, algebra.tex:6533–6615"
+    loc: "절 Hilbert Nullstellensatz, Theorem 00FV 의 (2)와 증명, algebra.tex:6530–6615; 절 Jacobson rings, Definition 00G0, algebra.tex:6666–6672; Lemma 00G1, algebra.tex:6674–6682; Example 00G5, algebra.tex:6836–6849"
     checked: original
-    note: "(1)은 Theorem 00FV 의 (2)와 그 뒤의 문장 'The same is true in any finite type k-algebra' 이다. 출처는 근기 아이디얼에 관하여 진술하고, 이 항목은 아무 진아이디얼의 근기로 적었다. 증명은 출처와 같이 분수환의 극대 아이디얼을 끌어온다. (3)은 (1)을 점의 말로 옮긴 것이다."
+    note: "(1)은 Theorem 00FV 의 (2)와 그 뒤의 문장 'The same is true in any finite type k-algebra' 이다. 출처는 근기 아이디얼에 관하여 진술하고, 이 항목은 아무 진아이디얼의 근기로 적었다. 증명은 출처와 같이 분수환의 극대 아이디얼을 끌어온다. (3)은 (1)을 점의 말로 옮긴 것이다. 출처는 근기 아이디얼이 모두 그것을 포함하는 극대 아이디얼의 교집합인 환을 야콥슨 환이라 부르고(Definition 00G0), (1)을 체 위의 유한형 대수가 야콥슨 환이라는 말로 다시 적는다(Lemma 00G1). (5)는 극대 아이디얼이 유한 개이고 체가 아닌 정역은 야콥슨 환이 아니라는 Example 00G5 의 특별한 경우이다."
   - ref: mathlib4-commutative-algebra
     loc: "Mathlib/RingTheory/Nullstellensatz.lean, vanishingIdeal_zeroLocus_eq_radical 170–181; Mathlib/RingTheory/Jacobson/Ring.lean, radical_eq_jacobson 102–104"
     checked: original

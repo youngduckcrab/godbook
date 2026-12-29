@@ -11,11 +11,11 @@ requires: [ring, ideal, ideal-generated-by-finitely-many-elements, maximal-and-p
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Dimension, Lemma 0BBZ, algebra.tex:14671–14698"
+    loc: "절 Dimension, Proposition 00KQ, algebra.tex:14527–14604; 명제 뒤의 글, algebra.tex:14606–14619; Lemma 0BBZ, algebra.tex:14671–14698"
     checked: original
-    note: "(1)이 출처의 (1)이다. 출처는 국소환의 차원을 정의 아이디얼의 생성원의 개수로 재는 앞의 명제에서 바로 얻는다. 출처의 (2), 곧 소 아이디얼 하나와 원소 r개를 합한 것 위의 극소 소 아이디얼까지의 사슬의 길이는 싣지 않았다."
+    note: "(1)이 Lemma 0BBZ 의 (1)이다. 출처는 국소환의 차원을 정의 아이디얼의 생성원의 개수로 재는 앞의 명제(Proposition 00KQ)에서 바로 얻는다. (3)의 부등식은 출처가 그 명제 뒤의 글에서 적은 dim(R) ≤ dim 𝔪/𝔪² 이고, 출처는 등호가 성립하는 환을 정칙 국소환이라 부른다. Lemma 0BBZ 의 (2), 곧 소 아이디얼 하나와 원소 r개를 합한 것 위의 극소 소 아이디얼까지의 사슬의 길이는 싣지 않았다."
   - ref: mathlib4-commutative-algebra
-    loc: "Ideal.mem_minimalPrimes_span_of_mem_minimalPrimes_span_insert, RingTheory/Ideal/KrullsHeightTheorem.lean:149–184; Ideal.height_le_spanRank_toENat_of_mem_minimalPrimes, RingTheory/Ideal/KrullsHeightTheorem.lean:186–235"
+    loc: "Ideal.mem_minimalPrimes_span_of_mem_minimalPrimes_span_insert, Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean:149–180; Ideal.height_le_spanRank_toENat_of_mem_minimalPrimes, Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean:186–235"
     checked: original
     note: "(1)의 증명은 출처의 귀납법을 따른다. 출처는 P 바로 아래의 소 아이디얼을 잡아 그것이 원소 하나를 뺀 개수로 생성한 아이디얼 위의 극소임을 보인다. 이 항목은 길이 h 인 사슬이 주어졌을 때 끝에서 둘째 항을 포함하고 P 와 다른 소 아이디얼 가운데 극대인 것을 잡는다."
 status: reviewed

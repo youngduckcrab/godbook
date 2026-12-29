@@ -10,9 +10,13 @@ summary: 가환환 R 에서 오는 준동형을 갖춘 가환환을 가환 R-대
 requires: [ring, field, subring, ideal, ring-homomorphism, quotient-ring, homomorphism-through-a-quotient-ring, polynomial-ring, degree-of-a-polynomial, polynomial-ring-in-several-variables, substitution-in-several-variables, extension-field, dimension-over-a-field, module, generated-submodule, restriction-of-scalars, maximal-condition-on-submodules, hilbert-basis-theorem-for-the-maximal-condition, ring-of-fractions, integral-element-over-a-ring, integral-extension-basic-properties]
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Ring maps of finite type and of finite presentation, Definition 00F3, algebra.tex:517–530; Lemma 00F4, algebra.tex:539–563"
+    loc: "절 Ring maps of finite type and of finite presentation, Definition 00F3, algebra.tex:517–530; Lemma 00F4, algebra.tex:539–563; 절 Finite ring maps, Lemma 0D46, algebra.tex:671–695; 절 Noetherian rings, Lemma 00FN, algebra.tex:5997–6032"
     checked: original
-    note: "출처는 환 준동형 R → S 가 유한형이라는 말을 R[x_1, …, x_n] 에서 S 로 가는 전사인 R-대수 준동형이 있는 것으로 정한다. 이 항목의 유한생성과 같은 조건이고, 이 항목은 생성하는 원소의 열을 먼저 정한 뒤 (2)에서 그 꼴로 옮긴다. (3)의 (iii)은 Lemma 00F4 의 (1)이고, 출처는 그 증명을 적지 않는다. 출처의 환에는 영환이 들어가지만 이 항목의 환은 1 ≠ 0 이므로 (2), (3)에서 진아이디얼과 멱영원이 아닌 원소만 다룬다. (4)는 이 강의의 극대 조건으로 적었다."
+    note: "출처는 환 준동형 R → S 가 유한형이라는 말을 R[x_1, …, x_n] 에서 S 로 가는 전사인 R-대수 준동형이 있는 것으로 정한다. 이 항목의 유한생성과 같은 조건이고, 이 항목은 생성하는 원소의 열을 먼저 정한 뒤 (2)에서 그 꼴로 옮긴다. (3)의 (iii)은 Lemma 00F4 의 (1)이고, 출처는 그 증명을 적지 않는다. 출처의 환에는 영환이 들어가지만 이 항목의 환은 1 ≠ 0 이므로 (2), (3)에서 진아이디얼과 멱영원이 아닌 원소만 다룬다. (4)는 Noetherian 환 위의 유한생성 환이 Noetherian 이라는 Lemma 00FN 을 이 강의의 극대 조건으로 적은 것이다. (5)의 앞 문장은 Lemma 0D46 의 (1)이다."
+  - ref: stacks-project-fields
+    loc: "절 Algebraic extensions, Lemma 0BID, fields.tex:785–804"
+    checked: original
+    note: "대수적 확대 E/F 에서 F 를 포함하는 E 의 부분환은 모두 체라는 보조정리이다. (6)의 (iv)는 E 가 F 위의 유한 확대체인 경우이고, 부분환도 유한 확대체라는 것을 함께 적었다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고, 이 항목들에서 새로 쓴 증명과 끝의 경우(부정원 0 개·1 개, 체, 단위 아이디얼)를 다시 따졌다. 출처의 줄 번호를 원문에서 맞췄다."
 updated: 2026-12-29
