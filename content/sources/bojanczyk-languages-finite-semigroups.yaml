@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Mikołaj Bojańczyk]
+title: "Languages recognised by finite semigroups, and their generalisations to objects such as trees and graphs, with an emphasis on definability in monadic second-order logic"
+edition: "arXiv v1 (2020-08-26)"
+year: 2020
+url: https://arxiv.org/abs/2008.11635
+arxiv: "2008.11635"
+access: open
+license: "arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
+note: "258쪽. 쪽수는 인쇄 쪽이고 PDF 쪽 = 인쇄 쪽 + 6 이다. 1장 1절의 모노이드로 언어 알아보기(Definition 1.5, Theorem 1.6), 구문 준동형(Theorem 1.7)과 연습문제만 쓴다. sha256(PDF): f1bd9f38c5da190cf9fa7ef7c98b83c0c7134184145d8eb22a9561778b7b6f4b"

@@ -1,0 +1,10 @@
+type: paper
+authors: [Mireille Bousquet-Mélou]
+title: "Rational and algebraic series in combinatorial enumeration"
+edition: "arXiv v1 (2008-05-05)"
+year: 2008
+url: https://arxiv.org/abs/0805.0588
+arxiv: "0805.0588"
+access: open
+license: "arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
+note: "37쪽. 쪽수는 인쇄 쪽이고 PDF 쪽과 같다. 유향그래프의 걸음과 정규언어의 생성함수가 유리함수라는 것(2절), 문맥자유언어와 대수적 급수(3절)를 쓴다. pdftotext 로 뽑은 글에는 c, fi 같은 글자가 빠져 있어 식과 말은 PDF 에서 확인한다. sha256(PDF): 172cbaf43500402c8e84fbded929cc01729a77740f7017a2d70b869331b3d385"

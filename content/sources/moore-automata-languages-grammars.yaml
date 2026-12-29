@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Cristopher Moore]
+title: "Automata, languages, and grammars"
+edition: "arXiv v1 (2019-07-30)"
+year: 2019
+url: https://arxiv.org/abs/1907.12713
+arxiv: "1907.12713"
+access: open
+license: "arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
+note: "30쪽. 쪽수는 인쇄 쪽이고 PDF 쪽과 같다. 유한 오토마톤, 마이힐–네로드 정리, 펌핑, 정규표현식, 푸시다운 오토마톤, 문맥자유문법, 결정 불가능한 문제의 짧은 강의 노트로, 많은 증명이 연습문제로 남아 있다. ε-이동의 제거, 촘스키 정규형, 펌핑 보조정리에서 v 와 y 가 함께 비지 않는다는 것도 연습문제이다. pdftotext 로 뽑으면 여집합을 뜻하는 윗줄이 사라진다(예: p.23 연습 46). sha256(PDF): fa93e0450a120ab82e987c9090a534d3ae31ec42713ca2bc0d52f1b06ba46494"
