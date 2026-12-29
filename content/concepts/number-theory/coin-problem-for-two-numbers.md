@@ -11,13 +11,13 @@ proof: full
 requires: [function, injective-surjective-bijective, finite-set, number-of-elements-is-unique, subset-of-finite-set, disjoint-union-count, divisibility, even-and-odd, prime-number, well-ordering-principle, division-theorem, greatest-common-divisor, bezout-identity, coprime-divides-product]
 sources:
   - ref: binner-coin-problem
-    loc: "1절 Introduction, Lemma 1 (p.1), Theorem 2 (p.2); 4절 Examples 의 첫 예 (pp.7–8)"
+    loc: "1절 Introduction, Lemma 1 (p.1), Theorem 2 (p.2), Remark 5 (pp.2–3); 4절 Examples 의 첫 예 (pp.7–8)"
     checked: original
-    note: "Lemma 1 은 n ≥ (a − 1)(b − 1) 이면 표현된다는 것으로 (3)의 뒷부분과 같고((a − 1)(b − 1) = (ab − a − b) + 1), Theorem 2 는 (4)와 같다. 출처는 둘을 실베스터의 결과로 인용하고 증명하지 않는다. 4절의 첫 예는 a = 7, b = 5 에서 표현되지 않는 수 12개를 모두 적는다. 예시 '4 와 9 로 만들 수 없는 수' 는 이 예와 같은 종류의 계산이다."
+    note: "Lemma 1 은 n ≥ (a − 1)(b − 1) 이면 표현된다는 것으로 (3)의 뒷부분과 같고((a − 1)(b − 1) = (ab − a − b) + 1), Theorem 2 는 (4)와 같다. 출처는 둘을 실베스터의 결과로 인용하고, Theorem 2 는 Remark 5 에서 표현되지 않는 수의 목록(Theorem 4)의 원소를 세어 다시 얻는다. 4절의 첫 예는 a = 7, b = 5 에서 표현되지 않는 수 12개를 모두 적는다. 예시 '4 와 9 로 만들 수 없는 수' 는 이 예와 같은 종류의 계산이고, 확인 질문 '$a = 5$, $b = 7$일 때 $16$이 표현되는지 (1)로 판정해 보세요.' 는 이 예와 같은 두 수를 다룬다. 16 은 출처의 목록에 있다."
   - ref: beck-robins-frobenius-extension
-    loc: "1절 Introduction, Theorem 1 과 Theorem 2 (p.1); 2절 The restricted partition function, 첫 증명 (p.4)"
+    loc: "1절 Introduction, Theorem 1 과 Theorem 2 (p.1); 2절 The restricted partition function, 첫 증명 (p.4); 3절 Elementary proofs (p.6)"
     checked: original
-    note: "Theorem 1 은 (3)의 가장 큰 수, Theorem 2 는 1 부터 (a − 1)(b − 1) 까지의 정수 가운데 정확히 절반이 표현된다는 것으로 (4)와 같은 내용이다. 출처의 첫 증명은 포포비추의 공식을 쓰며, a 의 배수도 b 의 배수도 아닌 1 ≤ n ≤ ab − 1 에서 n 과 ab − n 을 짝짓는다. 이 항목은 n 과 ab − a − b − n 을 짝짓고 포포비추의 공식을 쓰지 않는다."
+    note: "Theorem 1 은 (3)의 가장 큰 수, Theorem 2 는 1 부터 (a − 1)(b − 1) 까지의 정수 가운데 정확히 절반이 표현된다는 것으로 (4)와 같은 내용이다. 출처의 첫 증명은 포포비추의 공식을 쓰며, a 의 배수도 b 의 배수도 아닌 1 ≤ n ≤ ab − 1 에서 n 과 ab − n 을 짝짓는다. 이 항목은 n 과 ab − a − b − n 을 짝짓고 포포비추의 공식을 쓰지 않는다. 3절은 포포비추의 공식 대신 표현의 수의 점화식을 쓰는 증명을 따로 준다."
   - ref: bagherpour-frobenius-three-variables
     loc: "1절 Introduction, Lemma 1.2 와 Remark 1.3 (p.2)"
     checked: original

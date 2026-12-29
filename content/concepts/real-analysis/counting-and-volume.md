@@ -11,9 +11,9 @@ requires: [jordan-measurable-set, jordan-measurable-set-operations, set-of-conte
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "5.4 절 Proposition 5.4.2, p.91"
+    loc: "5.4 절, 정규화한 부피를 정하는 문단과 그 뒤의 예, p.90; Proposition 5.4.2, p.91"
     checked: original
-    note: "출처는 에르하르트 다항식의 최고차계수가 부피라는 것을, P 안의 간격 1/n 인 격자점마다 부피 1/n^d 인 정육면체를 놓아 부피를 어림하는 개요로 설명한다. 이 항목은 같은 생각을 (1)에서 모든 조르당 가측 집합에 대하여 상자의 균등 분할로 증명한다. 정육면체의 중심 대신 좌표가 가장 작은 꼭짓점을 격자점에 맞춘다."
+    note: "출처는 에르하르트 다항식의 최고차계수가 부피라는 것을, P 안의 간격 1/n 인 격자점마다 부피 1/n^d 인 정육면체를 놓아 부피를 어림하는 개요로 설명한다. 이 항목은 같은 생각을 (1)에서 모든 조르당 가측 집합에 대하여 상자의 균등 분할로 증명한다. 정육면체의 중심 대신 좌표가 가장 작은 꼭짓점을 격자점에 맞춘다. 차원이 낮은 다포체에서 출처는 다포체를 품는 아핀 부분공간의 격자로 정규화한 부피를 쓴다. 예시 '평면에 놓인 선분' 은 p.90 의 (1, 1) 과 (4, 7) 을 잇는 선분과 같은 발상이다."
   - ref: ferroni-higashitani-ehrhart-examples
     loc: "1 절, p.1"
     checked: original

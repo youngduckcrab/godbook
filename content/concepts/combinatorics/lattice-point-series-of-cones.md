@@ -10,9 +10,9 @@ summary: "격자점마다 정수를 하나씩 매긴 함수를 형식 급수로 
 requires: [function, set-operations, finite-set, subset-of-finite-set, disjoint-union-count, image-of-finite-set, recursion-theorem, maximum-of-finite-set, group, group-homomorphism, ring, ring-examples, ring-homomorphism, integral-domain, finite-sums-in-a-ring, sum-over-a-finite-set-in-an-abelian-group, product-over-a-finite-set-in-a-commutative-ring, module, submodule, laurent-polynomial-ring, formal-power-series, linear-independence, lattice-points-on-a-segment, lattice-in-rn, compact-metric-closed-and-bounded, lattice-points-of-a-half-open-cone]
 sources:
   - ref: beck-haase-sottile-brion
-    loc: "'Proofs' 절, 식 (6), p.6; Theorem 7 앞의 문단, Theorem 7과 그 증명, Lemma 8과 그 증명, p.7; 단체 뿔의 생성함수, p.5"
+    loc: "'Proofs' 절, 식 (6), p.6; Theorem 7 앞의 문단, Theorem 7과 그 증명, Lemma 8과 그 증명, p.7; 첫머리의 식 (1), p.1; 'Proofs' 절의 뿔의 예, p.4; 단체 뿔의 생성함수, p.5"
     checked: original
-    note: "출처는 여러 변수의 복소수 계수 로랑 다항식환 위에서 형식적 로랑 급수들이 이루는 가군을 쓴다. 이 항목은 계수를 정수로 하고, 급수와 로랑 다항식을 격자점 전체에서 정수로의 함수로 정의한다. (6)의 등식은 Theorem 7의 증명 첫머리의 등식을 반열린 뿔로 넓힌 것이고, 출처 p.5는 뿔을 평행육면체의 평행이동으로 덮어 같은 식을 얻는다. 여기서는 인수를 하나씩 곱하며 증명한다. (5)의 (ii)의 둘째 문장은 Lemma 8의 증명에 나오는 등식이다. 출처는 이어서 급수를 유리함수로 보내는 가군 준동형을 만들지만 이 항목은 유리함수를 쓰지 않는다."
+    note: "출처는 여러 변수의 복소수 계수 로랑 다항식환 위에서 형식적 로랑 급수들이 이루는 가군을 쓴다. 이 항목은 계수를 정수로 하고, 급수와 로랑 다항식을 격자점 전체에서 정수로의 함수로 정의한다. (6)의 등식은 Theorem 7의 증명 첫머리의 등식을 반열린 뿔로 넓힌 것이고, 출처 p.5는 뿔을 평행육면체의 평행이동으로 덮어 같은 식을 얻는다. 여기서는 인수를 하나씩 곱하며 증명한다. (5)의 (ii)의 둘째 문장은 Lemma 8의 증명에 나오는 등식이다. 출처는 이어서 급수를 유리함수로 보내는 가군 준동형을 만들지만 이 항목은 유리함수를 쓰지 않는다. 예시 '반직선의 급수' 는 p.1 의 식 (1)과, 예시 '평면의 뿔' 은 p.4 의 뿔 ℝ≥0(0, 1) + ℝ≥0(2, 1) 의 계산과 같은 발상이고, 반례 '없어지는 전체 직선' 은 Lemma 8 에서 뿔이 직선 하나인 경우이다."
   - ref: koppe-verdoolaege-half-open
     loc: "3.1 절, 식 (27)과 그 뒤의 문단, p.11–12"
     checked: original

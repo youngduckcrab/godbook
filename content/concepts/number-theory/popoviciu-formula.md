@@ -11,9 +11,9 @@ proof: full
 requires: [function, injective-surjective-bijective, finite-set, number-of-elements-is-unique, even-and-odd, prime-number, well-ordering-principle, divisibility, division-theorem, greatest-common-divisor, coprime-divisors-product-divides, congruence-modulo-n, congruence-arithmetic, congruence-cancellation, inverse-modulo-n, residues-modulo-n, floor-function, real-number-arithmetic, order-properties-of-reals, real-function-space, convex-set, lattice-points-on-a-segment, coin-problem-for-two-numbers]
 sources:
   - ref: beck-robins-frobenius-extension
-    loc: "2절 The restricted partition function, Theorem 6 (p.3), 첫 증명들의 식 (3) (p.5)"
+    loc: "2절 The restricted partition function, Theorem 6 과 뒤의 연습문제 (p.3), Theorem 2 의 증명 뒤의 Note 문단 (p.4), 식 (3) (p.5); 3절 Elementary proofs, Theorem 4 의 둘째 증명 (p.7)"
     checked: original
-    note: "Theorem 6 이 (1)이다. 출처는 n 을 양의 정수로 두고, 증명을 적는 대신 유리함수 1/((1 − z^a)(1 − z^b)z^(n+1)) 의 유수로 공식을 얻는 다섯 단계의 연습문제를 준다. 이 항목은 가장 작은 x, y 를 나머지로 정해 직접 세는 다른 증명을 쓰고 n = 0 도 다룬다. 출처의 식 (3)이 (2)의 첫 식이고, 출처는 Theorem 6 에서 곧 나온다고 적는다. 4쪽 끝의 Note 문단은 ab 보다 작은 양의 정수의 표현이 많아야 하나라고 적고, 이것이 (2)의 둘째 주장이다. 3쪽의 연습문제 3 은 b = 1 인 경우이고, 확인 질문 '$a = 1$이면 공식은 어떻게 되나요?' 와 같은 계산이다."
+    note: "Theorem 6 이 (1)이다. 출처는 n 을 양의 정수로 두고, 증명을 적는 대신 유리함수 1/((1 − z^a)(1 − z^b)z^(n+1)) 의 유수로 공식을 얻는 다섯 단계의 연습문제를 준다. 이 항목은 가장 작은 x, y 를 나머지로 정해 직접 세는 다른 증명을 쓰고 n = 0 도 다룬다. 출처의 식 (3)이 (2)의 첫 식이고, 출처는 Theorem 6 에서 곧 나온다고 적는다. 4쪽 끝의 Note 문단은 ab 보다 작은 양의 정수의 표현이 많아야 하나라고 적고, 이것이 (2)의 둘째 주장이다. 3쪽의 연습문제 3 은 b = 1 인 경우이고, 확인 질문 '$a = 1$이면 공식은 어떻게 되나요?' 와 같은 계산이다. 확인 질문 '$4x + 7y = 84$의 $0$ 이상인 정수해는 몇 개인가요?' 는 p.7 의 식 p(kab) = k + 1 에서 k = 3 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

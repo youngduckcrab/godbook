@@ -11,17 +11,17 @@ requires: [ring, ring-examples, polynomial-ring, formal-power-series, invertible
 proof: full
 sources:
   - ref: braun-unimodality-ehrhart
-    loc: "2.1 절, p.3"
+    loc: "2.1 절, p.3; 2.1 절 Lemma 2, p.4; 2.2 절 Example 2, p.5"
     checked: original
-    note: "출처는 생성함수의 분자를 h*-다항식, 그 계수의 벡터를 h*-벡터라 하고, δ 로 쓰는 문헌도 있다고 적는다. (2)가 이 정의와 이 항목의 정의가 같다는 것이다."
+    note: "출처는 생성함수의 분자를 h*-다항식, 그 계수의 벡터를 h*-벡터라 하고, δ 로 쓰는 문헌도 있다고 적는다. (2)가 이 정의와 이 항목의 정의가 같다는 것이다. Lemma 2 는 격자 단체의 h*-벡터가 평행육면체의 격자점을 첫 좌표로 센 수라는 것이고 (5)와 같다. 예시 '안에 격자점이 하나 있는 삼각형' 은 Example 2 의 단체에서 차원이 2 인 것을 (1, 1) 만큼 옮긴 것이다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "5.4 절, 식 (24), p.89; Theorem 5.4.1 의 증명 개요 Step 1, p.89–90; Proposition 5.4.3, p.91"
     checked: original
     note: "출처는 h*-다항식을 생성함수의 분자로 정한다. (5)는 단체에서 생성함수를 평행육면체의 격자점의 높이로 적는 출처의 Step 1 이다."
   - ref: ferroni-higashitani-ehrhart-examples
-    loc: "1 절 첫 두 문단, p.1"
+    loc: "1 절, h*-다항식을 정하는 문단, p.1–2; 2.2 절, p.6"
     checked: original
-    note: "출처는 h*-다항식을 차수가 d 이하이고 생성함수의 등식을 만족하는 하나뿐인 다항식으로 정한다."
+    note: "출처는 h*-다항식을 차수가 d 이하이고 생성함수의 등식을 만족하는 하나뿐인 다항식으로 정한다. 계수의 벡터를 h*-벡터, 생성함수를 Ehrhart series 라 부르는 것은 p.2 에 있다. (1)의 식은 p.6 에 h_1 의 기하적인 뜻으로 적혀 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

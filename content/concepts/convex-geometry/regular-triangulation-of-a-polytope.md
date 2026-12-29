@@ -11,13 +11,17 @@ requires: [standard-inner-product, matrix, polytope, polyhedron, extreme-point, 
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "5.1 절, triangulation 의 정의와 Theorem 5.1.3, p.84"
+    loc: "5.1 절, triangulation 의 정의와 Theorem 5.1.3, p.84–85"
     checked: original
-    note: "출처의 Theorem 5.1.3 은 모든 다포체에 triangulation 이 있다는 것이고, 증명은 개요이다. 꼭짓점 v 를 높이 h(v) 로 한 차원 위에 올려 그 볼록 껍질의 아래쪽 패싯을 내려다보며, 확인할 것은 'One may check' 라고 적고 높이는 'generically' 고른다고만 한다. 이 항목의 무게는 출처의 높이이고, 한 점 위에서 볼록 껍질의 가장 낮은 점을 찾는 일이 이 항목의 최솟값에 해당한다. 이 항목은 올린 다포체의 면을 쓰지 않고 볼록 계수의 최솟값으로 분할을 정하며, 어떤 무게면 되는지를 ω_t 로 적고 증명을 모두 적는다."
+    note: "출처의 Theorem 5.1.3 은 모든 다포체에 triangulation 이 있다는 것이고, 증명은 개요이다. 꼭짓점 v 를 높이 h(v) 로 한 차원 위에 올려 그 볼록 껍질의 패싯 가운데 아래에서 보이는 것들을 원래 공간으로 사영하며, 확인할 것은 'One may check' 라고 적고 높이는 'generically' 고른다고만 한다. 이 항목의 무게는 출처의 높이이고, 한 점 위에서 볼록 껍질의 가장 낮은 점을 찾는 일이 이 항목의 최솟값에 해당한다. 이 항목은 올린 다포체의 면을 쓰지 않고 볼록 계수의 최솟값으로 분할을 정하며, 어떤 무게면 되는지를 ω_t 로 적고 증명을 모두 적는다. 이렇게 얻는 분할을 출처는 regular 또는 coherent 라 부른다. 볼록다각형에서는 모든 분할이 regular 라고 p.85 에 적는다."
   - ref: gallier-convex-sets
     loc: "6.1 절 Proposition 6.8, p.106"
     checked: original
     note: "출처의 진술은 꼭짓점을 새로 넣지 않고 다포체를 단체 복합체로 나눌 수 있다는 것이다. 증명은 꼭짓점의 수에 대한 귀납법의 개요이고, 단체들이 면에서만 만난다는 확인은 생략한다고 밝힌다. 이 항목의 증명은 이와 다른 길이다."
+  - ref: ferroni-higashitani-ehrhart-examples
+    loc: "2.1 절, triangulation 의 정의 문단, p.5"
+    checked: original
+    note: "출처는 다포체의 꼭짓점을 한 차원 위로 올린 것의 볼록 껍질의 아래쪽을 사영해 얻는 분할을 regular 라 한다. 이 항목의 영어 이름 regular triangulation 이 이 뜻이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

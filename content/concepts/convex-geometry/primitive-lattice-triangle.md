@@ -11,13 +11,21 @@ proof: full
 requires: [function, injective-surjective-bijective, even-and-odd, prime-number, factorial, floor-function, real-number-arithmetic, order-properties-of-reals, absolute-value, real-function-space, linear-independence, matrix, matrix-vector-product, matrix-of-a-linear-map, invertible-matrix, determinant, determinant-and-invertibility, independence-and-basis-of-modules, geometric-simplex, convex-hull-of-a-set, extreme-point, jordan-measurable-set, volume-under-linear-map, volume-under-linear-map-examples, lattice-in-rn, lattice-points-on-a-segment]
 sources:
   - ref: hol-light-polyhedra-and-pick
-    loc: "PICK_ELEMENTARY_TRIANGLE, 100/pick.ml:343; PICK_ELEMENTARY_TRIANGLE_0, 100/pick.ml:242"
+    loc: "PICK_ELEMENTARY_TRIANGLE, 100/pick.ml:343; PICK_ELEMENTARY_TRIANGLE_0, 100/pick.ml:242; INTEGRAL_BASIS_UNIMODULAR, 100/pick.ml:195"
     checked: original
-    note: "출처의 정리는 격자점이 세 꼭짓점뿐인 볼록 껍질의 넓이가, 세 점이 한 직선 위에 있으면 0, 아니면 1/2 이라는 것이다. (3)의 (가)에서 (라)로 가는 방향이다. 좌표에서 바닥을 뺀 점과 그것을 1 에서 뺀 점 가운데 하나가 삼각형에 든다는 논법은 출처의 보조정리에 있고, 이 항목도 같은 논법을 쓴다. 행렬식의 절댓값이 1 이라는 것은 출처와 달리 격자의 여부피로 얻는다."
+    note: "출처의 정리는 격자점이 세 꼭짓점뿐인 볼록 껍질의 넓이가, 세 점이 한 직선 위에 있으면 0, 아니면 1/2 이라는 것이다. (3)의 (가)에서 (라)로 가는 방향이다. 좌표에서 바닥을 뺀 점과 그것을 1 에서 뺀 점 가운데 하나가 삼각형에 든다는 논법은 PICK_ELEMENTARY_TRIANGLE_0 의 증명에 있고, 이 항목도 같은 논법을 쓴다. 행렬식의 절댓값이 1 이라는 것을 출처는 INTEGRAL_BASIS_UNIMODULAR 에서 역사상의 행렬식도 정수라는 것으로 얻고, 이 항목은 격자의 여부피로 얻는다."
   - ref: afp-polytopes-and-pick
-    loc: "elem_triangle_area_is_half, Elementary_Triangle_Area.thy:191; elem_triangle_integral_mat_bij, Elementary_Triangle_Area.thy:67"
+    loc: "elem_triangle_area_is_half, Elementary_Triangle_Area.thy:191; elem_triangle_integral_mat_bij, Elementary_Triangle_Area.thy:67; nonint_in_square_img_IMP_nonint_triangle_img, Elementary_Triangle_Area.thy:9"
     checked: original
-    note: "출처는 격자점이 꼭짓점뿐인 삼각형을 elem_triangle 이라 부르고 넓이가 1/2 임을 증명한다. 두 변 벡터의 행렬이 정수점 전체를 정수점 전체로 옮기는 전단사라는 것을 거친다. 이 항목의 (3)에서는 (나)가 그 자리에 있다."
+    note: "출처는 격자점이 꼭짓점뿐인 삼각형을 elem_triangle 이라 부르고 넓이가 1/2 임을 증명한다. 두 변 벡터의 행렬이 정수점 전체를 정수점 전체로 옮기는 전단사라는 것을 거친다. 이 항목의 (3)에서는 (나)가 그 자리에 있다. 단위정사각형의 점을 좌표마다 1 에서 뺀 점으로 바꾸어 삼각형 안으로 옮기는 논법은 Elementary_Triangle_Area.thy:9 의 보조정리이다."
+  - ref: ardila-algebraic-and-geometric-methods
+    loc: "5.4절 Counting lattice points: Ehrhart theory, Proposition 5.4.3 앞의 문단 (p.91)"
+    checked: original
+    note: "출처는 한 꼭짓점에서 나머지 꼭짓점으로 가는 벡터들이 단체를 품는 아핀 부분공간의 격자의 기저일 때 그 격자 단체를 unimodular 라 한다. 삼각형에서는 (3)의 (나)이다."
+  - ref: ferroni-higashitani-ehrhart-examples
+    loc: "2.3절 Warm-up examples, Remark 2.6 과 각주 3 (p.7)"
+    checked: original
+    note: "출처는 꼭짓점 말고 격자점이 없는 단체를 empty simplex 라 한다. 빈 격자삼각형은 평면의 삼각형인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

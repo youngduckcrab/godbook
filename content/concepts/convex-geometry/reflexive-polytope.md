@@ -11,9 +11,13 @@ requires: [direction-space-of-a-convex-set, standard-inner-product, polytope, ex
 proof: full
 sources:
   - ref: braun-unimodality-ehrhart
-    loc: "2.1 절의 정의와 Theorem 1 (Hibi), p.4"
+    loc: "2.1 절의 정의와 Theorem 1 (Hibi), p.4, Gorenstein 뿔의 정의, p.5; 2.2 절 Example 2, p.5, Example 3, p.5–6"
     checked: original
-    note: "출처는 원점을 내부에 갖는 격자 다포체의 극쌍대가 격자 다포체일 때 반사 다포체라 한다. Theorem 1 은 격자 다포체가 유니모듈러 동치까지 반사인 것이, 차원이 공간의 차원과 같고 내부에 격자점이 있으며 h*-벡터가 좌우 대칭인 것과 같은 말이라고 적고 증명은 하지 않는다. (4)가 이 꼴에 가까우나, 유니모듈러 동치 대신 평행이동만으로 적는다. 여기의 증명은 출처의 것이 아니다. 교차다포체와 좌표가 −1 과 1 사이인 정육면체가 서로의 극쌍대라는 예는 출처의 같은 쪽에 있다."
+    note: "출처는 원점을 내부에 갖는 격자 다포체의 극쌍대가 격자 다포체일 때 반사 다포체라 한다. Theorem 1 은 격자 다포체가 유니모듈러 동치까지 반사인 것이, 차원이 공간의 차원과 같고 내부에 격자점이 있으며 h*-벡터가 좌우 대칭인 것과 같은 말이라고 적고 증명은 하지 않는다. (4)가 이 꼴에 가까우나, 유니모듈러 동치 대신 평행이동만으로 적는다. 교차다포체와 좌표가 −1 과 1 사이인 정육면체가 서로의 극쌍대라는 것은 p.4 와 Example 3 에 있고 예시 '교차다포체와 정육면체' 와 같은 대상이다. 예시 '짝을 이루는 두 삼각형' 의 P 는 Example 2 의 단체에서 차원이 2 인 것이다. 확인 질문 '일차원의 반사 다포체' 의 답은 p.4 에 일차원에는 하나라고 적힌 것이다. (1)의 (c)는 p.5 의 조건 c + ℤ^(1+n) ∩ C = ℤ^(1+n) ∩ int(C) 를 다포체 위의 뿔에서 높이마다 읽은 것과 같은 발상이다."
+  - ref: ferroni-higashitani-ehrhart-examples
+    loc: "2.3 절 Example 2.7, p.7–8"
+    checked: original
+    note: "출처는 e_1, …, e_d 와 −(e_1 + ⋯ + e_d) 의 볼록 껍질을 표준 반사 단체라 하고 h*-다항식이 1 + x + ⋯ + x^d 이라고 적는다. 예시 '짝을 이루는 두 삼각형' 의 P 가 d = 2 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

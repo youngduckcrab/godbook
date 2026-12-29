@@ -11,7 +11,7 @@ requires: [standard-basis, polytope, polytope-face-examples, face-of-a-polytope,
 proof: full
 sources:
   - ref: braun-unimodality-ehrhart
-    loc: "Example 4, p.6"
+    loc: "2.2 절 Example 4, p.6"
     checked: original
     note: "출처는 치환의 하강 집합과 하강의 개수를 정하고, 정육면체의 격자점을 세는 생성함수의 분자가 치환을 하강의 개수로 센 다항식이라고 적는다. (4)에서 높이로 센 평행육면체의 격자점의 수가 이 다항식의 계수에 해당한다. 출처는 n 차원 정육면체에 A_{n−1} 을 적지만, 그 예가 정한 A_n 으로 계산하면 3차원에서 1, 4, 1 을 계수로 갖는 것은 A_3 이다. 출처는 증명을 다른 문헌에 맡긴다."
   - ref: ardila-algebraic-and-geometric-methods

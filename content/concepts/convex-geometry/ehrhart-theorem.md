@@ -11,9 +11,9 @@ requires: [direction-space-of-a-convex-set, linear-map, linear-independence, dis
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "5.4 절 Theorem 5.4.1 의 1, p.88; 그 증명 개요, p.89–90; Proposition 5.4.2, p.91"
+    loc: "5.4 절 Theorem 5.4.1 의 1, p.88; 그 증명 개요, p.89–90; 정규화한 부피의 예, p.90; Proposition 5.4.2 와 Proposition 5.4.3 의 1, p.91"
     checked: original
-    note: "출처는 L_P(n) 이 차수 dim P 인 다항식의 값이라는 것을 진술하고, 단체에서는 뿔을 평행육면체로 타일처럼 덮어 증명한 뒤 삼각분할의 면의 내부를 더해 일반의 경우를 얻는다. 이 항목은 면의 내부 대신 차원이 가장 높은 단체들의 반열린 분해를 써서 모든 단체를 한꺼번에 다루고, 유리함수인 생성함수 대신 높이별 개수를 이항계수로 바로 센다. 상수항이 1 이라는 것은 출처의 Proposition 5.4.2 에 있다."
+    note: "출처는 L_P(n) 이 차수 dim P 인 다항식의 값이라는 것을 진술하고, 단체에서는 뿔을 평행육면체로 타일처럼 덮어 증명한 뒤 삼각분할의 면의 내부를 더해 일반의 경우를 얻는다. 이 항목은 면의 내부 대신 차원이 가장 높은 단체들의 반열린 분해를 써서 모든 단체를 한꺼번에 다루고, 유리함수인 생성함수 대신 높이별 개수를 이항계수로 바로 센다. 상수항이 1 이라는 것은 출처의 Proposition 5.4.2 에 있다. Proposition 5.4.3 의 1 은 (2)의 수가 0 이상이라는 것이고, 출처는 Stanley 의 결과로 인용한다. 예시 '평면에 놓인 선분' 은 p.90 의 (1, 1) 과 (4, 7) 을 잇는 선분과 같은 발상이다."
   - ref: braun-unimodality-ehrhart
     loc: "2.1 절, p.3"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "1 절 Theorem 2, p.2; 3 절의 증명, p.5–6"
     checked: original
     note: "출처의 Theorem 2 는 꼭짓점이 유리점인 다포체에서 생성함수의 분자의 계수가 0 이상이라는 것이다. 증명은 뿔을 단체 뿔로 나누고 뿔 전체를 조금 옮겨 격자점이 벽에 놓이지 않게 한다. 이 항목은 뿔을 옮기지 않고 벽을 한쪽 단체에만 준다."
+  - ref: ferroni-higashitani-ehrhart-examples
+    loc: "1 절, p.2; 4.3 절 Theorem 4.10 의 증명, p.23"
+    checked: original
+    note: "출처는 에르하르트 다항식을 h*-벡터와 이항계수로 적은 (2)의 식을 밑을 바꾸는 식으로 적고, h*-벡터의 수가 0 이상인 정수라는 것을 Stanley 의 결과로 인용한다. (5)는 p.23 에서 상호 법칙에서 나온 식으로 적은 것과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

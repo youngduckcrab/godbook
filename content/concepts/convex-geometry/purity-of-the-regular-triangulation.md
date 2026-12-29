@@ -11,9 +11,9 @@ requires: [standard-inner-product, euclidean-metric-on-rn, polytope, extreme-poi
 proof: full
 sources:
   - ref: gallier-convex-sets
-    loc: "8.2 절 Definition 8.2, p.144; 6.1 절 Proposition 6.8, p.106"
+    loc: "8.2 절 Definition 8.2, p.144; 6.1 절 Definition 6.3 과 Figure 6.5, p.99, Proposition 6.8, p.106"
     checked: original
-    note: "출처의 Definition 8.2 는 순수 단체 복합체로 triangulation 을 정하고, Proposition 6.8 의 증명 개요는 d 차원 단체를 하나씩 더해 분할을 만든다. 이 항목은 무게로 만든 분할에서 (1)과 (2)를 따로 증명한다."
+    note: "출처의 Definition 8.2 는 순수 단체 복합체로 triangulation 을 정하고, Proposition 6.8 의 증명 개요는 꼭짓점을 하나씩 더하면서 그 꼭짓점에서 보이는 패싯마다 d 차원 단체를 붙여 분할을 만든다. 순수(pure)하다는 말은 Definition 6.3 에 있고, 모든 면이 가장 높은 차원의 단체의 면이라는 뜻이다. 이 항목은 무게로 만든 분할에서 (1)과 (2)를 따로 증명한다. 반례 '단체들로 이루어졌어도 순수하지 않은 모임' 은 Figure 6.5 의 (a)와 같은 발상이다. 그 그림은 삼각형에 변과 점을 더한 복합체이다."
   - ref: ardila-algebraic-and-geometric-methods
     loc: "5.1 절, subdivision 과 triangulation 의 정의, p.84"
     checked: original

@@ -18,6 +18,10 @@ sources:
     loc: "5.4 절 Theorem 5.4.1 뒤의 Note, p.89"
     checked: original
     note: "출처는 유리 다포체에서 격자점의 수가 나머지마다 다른 다항식으로 주어진다는 것을 증명 없이 적는다."
+  - ref: beck-pixton-birkhoff-polytope
+    loc: "2 절, Theorem 1 뒤의 문단, p.3"
+    checked: original
+    note: "출처는 꼭짓점이 격자점이 아닌 유리 다포체에서 격자점의 수가 일반으로 다항식이 아니라 계수가 주기함수인 준다항식이라고 다른 책을 가리켜 적는다. 이 항목은 계수 대신 나머지마다의 다항함수로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

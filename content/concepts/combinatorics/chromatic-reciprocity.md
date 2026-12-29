@@ -11,9 +11,9 @@ requires: [graph, graph-coloring, chromatic-polynomial, chromatic-polynomial-exa
 proof: full
 sources:
   - ref: ardila-algebraic-and-geometric-methods
-    loc: "6.3.3 절 Theorem 6.3.5 와 Corollary 6.3.6, p.99"
+    loc: "6.3.3 절 Theorem 6.3.5 와 Corollary 6.3.6, p.99; 6.4 절의 예 3 (Braid arrangement), p.102; 7.7.2 절 Colorings 와 Acyclic orientations, p.123–124"
     checked: original
-    note: "출처는 방향을 준 변을 따라 도는 사이클이 없는 방향을 정하고, 그 개수가 채색다항식의 −1 에서의 값의 절댓값과 같다는 것을 초평면 배치의 영역의 개수로 증명한다. (4)가 이것이다. 여기서는 초평면 배치를 쓰지 않고 순서다항식의 상호 법칙에서 얻으며, −1 이 아닌 음의 정수에서의 값인 (3)도 함께 적는다."
+    note: "출처는 방향을 준 변을 따라 도는 사이클이 없는 방향을 정하고, 그 개수가 채색다항식의 −1 에서의 값의 절댓값과 같다는 것을 초평면 배치의 영역의 개수로 증명한다. (4)가 이것이다. 여기서는 초평면 배치를 쓰지 않고 순서다항식의 상호 법칙에서 얻으며, −1 이 아닌 음의 정수에서의 값인 (3)도 함께 적는다. 7.7.2 절은 채색다항식을 텃 다항식으로 적은 식과, 비순환 방향의 수가 텃 다항식의 (2, 0) 에서의 값이라는 것을 증명 없이 적으며, 둘을 합쳐도 (4)가 나온다. 예시 '삼각형' 은 6.4 절의 예 3 에서 n = 3 인 경우이다. 그 예는 완전그래프의 채색다항식에 해당하는 식과 영역의 수 n! 을 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

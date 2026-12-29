@@ -13,7 +13,7 @@ sources:
   - ref: ardila-algebraic-and-geometric-methods
     loc: "5.4절 Counting lattice points: Ehrhart theory, 격자 다포체의 정규화한 부피를 정하는 문단과 그 뒤의 예 (p.90)"
     checked: original
-    note: "출처는 점 (1, 1) 과 (4, 7) 을 잇는 선분의 정규화한 부피, 곧 격자 길이(lattice length)가 3 이라고 적고, (4, 7) − (1, 1) = 3(1, 2) 임을 까닭으로 든다. 이 항목의 g 가 그 격자 길이이다. (1)과 (2)의 진술과 증명은 출처의 것이 아니다. 예시 '공간의 선분'은 이 예와 같은 발상이다."
+    note: "출처는 점 (1, 1) 과 (4, 7) 을 잇는 선분의 정규화한 부피, 곧 격자 길이(lattice length)가 3 이라고 적고, (4, 7) − (1, 1) = 3(1, 2) 임을 까닭으로 든다. 이 항목의 g 가 그 격자 길이이다. 출처는 이 예만 들고, 이 항목은 격자점의 개수를 (1)과 (2)에서 증명한다. 예시 '공간의 선분'은 이 예와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
