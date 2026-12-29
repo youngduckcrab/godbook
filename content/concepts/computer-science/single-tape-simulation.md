@@ -18,6 +18,10 @@ sources:
     loc: "Grundlagen, Turingmaschinen, 01_berechenbarkeit.tex:155–168 (Äquivalenz von Einband- und Mehrband-TM)"
     checked: original
     note: "출처의 증명은 테이프 하나를 2k 개의 트랙으로 나누어 k 개의 트랙에 글자를, k 개의 트랙에 머리의 자리를 적는다고 적는다. 이 항목의 겹쳐 적기도 같다."
+  - ref: afp-cook-levin
+    loc: "Oblivious_2_Tape.thy:1 (Existence of two-tape oblivious Turing machines), 140 (Encoding multiple tapes into one), 424 (Construction of the simulator Turing machine), 7615 (Shrinking the Turing machine to two tapes)"
+    checked: original
+    note: "출처는 테이프가 여러 개인 기계를 테이프가 둘인 기계로 흉내 내며, 테이프마다의 글자와 머리의 자리를 나타내는 표시를 묶어 한 글자로 만들어 한 칸에 적는다. 한 칸에 겹쳐 적는 것이 이 항목과 같다. 출처의 목적은 머리의 움직임이 입력의 길이로만 정해지는 기계를 얻는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

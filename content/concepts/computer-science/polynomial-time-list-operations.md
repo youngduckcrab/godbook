@@ -11,13 +11,13 @@ summary: 단어 여러 개를 구분하는 글자로 끝맺어 한 단어로 적
 requires: [polynomial-time-function, closure-of-polynomial-time-functions, bounded-recursion-on-notation, basic-polynomial-time-functions, time-and-space-of-a-turing-machine, formal-language, prime-number, well-ordering-principle, mathematical-induction]
 sources:
   - ref: afp-cook-levin
-    loc: "Lists_Lists.thy:25 (Representation as symbol sequence), 612 (Appending an element), 821 (Computing the length), 1098 (Extracting the n-th element), 2209 (Checking containment in a list), 2895 (Extending with a list), 3035 (Lists of lists of numbers)"
+    loc: "Lists_Lists.thy:25 (Representation as symbol sequence), 612 (Appending an element), 821 (Computing the length), 1098 (Extracting the n-th element), 1516 (Finding the previous position of an element), 2209 (Checking containment in a list), 2895 (Extending with a list), 3035 (Lists of lists of numbers); Wellformed.thy:411 (A criterion for well-formed lists of lists), 1228 (Checking well-formedness for lists)"
     checked: original
-    note: "출처도 구분하는 글자를 항마다 끝에 붙여 빈 목록과 빈 항 하나의 목록을 가르고, 목록의 이어 붙이기가 부호의 이어 붙이기가 되게 한다. 출처의 항은 이진 표기로 적은 수이고 이 항목의 항은 단어이다. 출처는 일마다 기계를 만들어 걸음 수를 세고, 이 항목은 재귀로 얻는다."
+    note: "출처도 구분하는 글자를 항마다 끝에 붙여 빈 목록과 빈 항 하나의 목록을 가르고, 목록의 이어 붙이기가 부호의 이어 붙이기가 되게 한다. 출처의 항은 이진 표기로 적은 수이고 이 항목의 항은 단어이다. 출처는 일마다 기계를 만들어 걸음 수를 세고, 이 항목은 재귀로 얻는다. 단어가 목록의 꼴인지 판정하는 Wellformed.thy 는 (1)의 (i)의 관계와 같은 일을 한다."
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Machines/Turing/MultiTape/Internal/PolyTimeLoops.lean:51 (foldl'), 91 (foldlWith)"
+    loc: "Complexity/Computability/Machines/Turing/MultiTape/Internal/PolyTimeLoops.lean:51 (foldl'), 91 (foldlWith); Complexity/Computability/Machines/Turing/MultiTape/Complexity/PolyTime/List.lean:176 (listAppend), 266 (filter), 297 (map), 340 (flatten), 396 (length), 433 (countPWith), 542 (anyWith), 550 (allWith), 601 (idxOf), 654 (listDropWithInput), 671 (listTakeWithInput), 680 (getElem?); Membership.lean:47 (decide_mem), EraseDupsBy.lean:39 (eraseDupsByWithInput)"
     checked: original
-    note: "목록의 항을 차례로 읽으며 값을 고쳐 가는 함수를 다루는 정리이다. 이 항목은 목록의 번호에 대한 재귀로 같은 일을 한다."
+    note: "목록의 항을 차례로 읽으며 값을 고쳐 가는 함수를 다루는 정리이다. 이 항목은 목록의 번호에 대한 재귀로 같은 일을 한다. 뒤의 두 파일은 List.lean 과 같은 폴더에 있다. 이 세 파일의 정리는 (1)의 이어 붙이기와 항 꺼내기, 앞의 몇 항과 나머지, (3)의 항마다 바꾸기, (4)의 세기와 유계 한정, (5)의 첫 번째 자리, (6)의 거르기, (7)의 항인지 보기와 겹치는 항 지우기에 해당한다. 출처의 번호도 1 의 줄로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

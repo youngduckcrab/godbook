@@ -18,17 +18,21 @@ sources:
     checked: original
     note: "출처는 {0,1} 위의 함수 사이의 환원으로 정의한다. P 로 내려오는 것, 추이, NP 로 내려오는 것이 모두 풀이가 있는 연습문제이다. NP 의 증명에서 증명서를 그대로 두고 옮긴 단어로 확인하는 것이 같다."
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Complexity/Classes/NP/Witness.lean:259 (PolyTimeReducible.mem_NP), 279 (PolyTimeReducible.mem_coNP); Complexity/Computability/Complexity/Classes/EXP.lean:229 (PolyTimeReducible.mem_EXP)"
+    loc: "Complexity/Computability/Complexity/Classes/NP/Witness.lean:259 (PolyTimeReducible.mem_NP), 279 (PolyTimeReducible.mem_coNP); Complexity/Computability/Complexity/Reduction.lean:151 (PolyTimeReducible), 222 (refl), 228 (trans), 233 (mem_P), 238 (compl); Complexity/Computability/Complexity/Classes/EXP.lean:229 (PolyTimeReducible.mem_EXP)"
     checked: original
-    note: "(4)의 NP, coNP, EXP 에 해당한다. 출처는 EXP 를 함수와 결정하는 기계의 합성으로 증명하고, 이 항목은 채운 언어로 증명한다."
+    note: "(2), (3)과 (4)의 P, NP, coNP, EXP 에 해당한다. 출처는 EXP 를 함수와 결정하는 기계의 합성으로 증명하고, 이 항목은 채운 언어로 증명한다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:25781 (Polynomial-time reducibility), 25818 (Reductions transfer tractability), 25841 (Transitivity), 25865 (Closure of P and NP downward)"
+    loc: "theory-of-computation-notes.tex:25781 (Polynomial-time reducibility), 25818 (Reductions transfer tractability), 25841 (Transitivity), 25865 (Closure of P and NP downward), 25879 (A reduction in the wrong direction proves nothing), 26356 (A subtle wrong reduction)"
     checked: original
-    note: "추이 뒤의 설명에 공집합과 전체가 아닌 P 의 언어는 모두 서로 환원된다는 말이 있다. (5)의 (ii)가 이에 해당한다."
+    note: "추이 뒤의 설명에 공집합과 전체가 아닌 P 의 언어는 모두 서로 환원된다는 말이 있다. (5)의 (ii)가 이에 해당한다. 26356 행은 원소가 아닌 단어가 원소로 가서 환원이 아닌 항등함수의 예로, 예인 쪽만 맞는 함수의 반례와 같은 발상이다. 25879 행은 환원의 방향을 거꾸로 하면 어려움을 알 수 없다는 예로, 쉬운 언어에서 온 환원의 반례와 같은 발상이다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
     loc: "02_komplexitaet.tex:703 (Reduktion), 714 (Polynomialzeit-Reduktion), 720 (Übertragbarkeit bei Polynomialzeit-Reduktionen)"
     checked: original
     note: "두 언어의 알파벳이 다를 수 있게 정의하는 것이 이 항목과 같다."
+  - ref: coq-library-complexity
+    loc: "theories/Complexity/NP.v:167 (reducesPolyMO), 189 (reducesPolyMO_reflexive), 198 (reducesPolyMO_transitive), 217 (red_inNP)"
+    checked: original
+    note: "다항 시간에 계산되고 원소인지가 그대로 옮겨지는 함수로 환원을 정의하는 것이 이 항목과 같다. 출처의 함수는 단어가 아니라 부호화할 수 있는 대상 사이의 함수이고, 시간은 람다 계산 L 에서 잰다. (2)와 (4)의 NP 에 해당하며, NP 의 증명에서 증명서를 그대로 두고 옮긴 대상으로 확인하는 것이 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

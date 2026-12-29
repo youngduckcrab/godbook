@@ -22,6 +22,10 @@ sources:
     loc: "theory-of-computation-notes.tex:19089 (연습문제)"
     checked: original
     note: "기계와 입력과 1 의 줄 t 개를 받아 t 걸음 안에 수용하는지 묻는 언어가 결정가능함을 보이라는 연습문제이다. (4)에서 증명서의 길이가 0 인 경우와 같은 물음이다."
+  - ref: coq-library-complexity
+    loc: "theories/NP/L/GenNP.v:13 (GenNP'), 29 (GenNP); theories/NP/L/GenNP_is_hard.v:10 (NPhard_GenNP); theories/NP/L/GenNPBool.v:6 (GenNPBool), 12 (NPhard_GenNPBool), 64 (inNP_GenNPBool); theories/NP/SAT/CookLevin/Subproblems/SingleTMGenNP.v:14 (SingleTMGenNP), 20 (FlatSingleTMGenNP)"
+    checked: original
+    note: "프로그램, 증명서의 크기의 상한, 1 의 줄로 적은 걸음 수를 받아, 그 상한 안의 증명서 가운데 프로그램이 그 걸음 안에 끝나는 것이 있는지 묻는 문제들이다. 걸음 수를 1 의 줄로 주는 것과, 입력을 프로그램에 넣어 NP 의 문제를 모두 환원하는 것이 이 항목과 같은 발상이다. GenNP 와 GenNPBool 의 프로그램은 튜링 기계가 아니라 람다 항이다. NP 어려움은 두 문제에서, NP 에 속한다는 것은 GenNPBool 에서 증명한다. SingleTMGenNP 는 한 테이프 기계와 입력을 따로 받아 BH 에 더 가깝다. 출처의 증명서는 크기가 상한 이하이고 BH 의 증명서는 길이가 정확히 m 이며, GenNP 와 SingleTMGenNP 는 수용이 아니라 멈추는지를 묻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

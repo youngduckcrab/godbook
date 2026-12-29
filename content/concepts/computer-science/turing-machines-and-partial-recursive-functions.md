@@ -11,9 +11,9 @@ summary: 수 x 를 1 을 x 개 쓴 단어로 적으면, 튜링 기계가 계산�
 requires: [turing-machine, time-and-space-of-a-turing-machine, building-turing-machines, single-tape-simulation, counter-machine, counter-machines-compute-partial-recursive-functions, partial-functions-of-several-variables, partial-recursive-function, primitive-recursive-function, basic-primitive-recursive-functions, primitive-recursive-relation, bounded-minimization, division-and-primes-are-primitive-recursive, division-theorem, code-of-finite-sequence, decidable-set-and-relation, prime-number, well-ordering-principle, mathematical-induction]
 sources:
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Machines/Turing/MultiTape/Halting/Partrec.lean:392 (primrec_step), 462 (primrec_simulate), 648 (partrec_eval); Halting.lean:167 (halting_problem)"
+    loc: "Complexity/Computability/Machines/Turing/MultiTape/Halting/Partrec.lean:392 (primrec_step), 462 (primrec_simulate), 623 (primrec_runFor), 648 (partrec_eval), 750 (IsDecidable.computablePred); Halting.lean:167 (halting_problem)"
     checked: original
-    note: "(3)은 primrec_simulate, (2)의 (ii)에서 (i)로 가는 쪽은 partrec_eval 에 해당한다. 출처는 기계의 표도 입력으로 받고, 테이프를 목록으로 적는다. 이 항목은 기계를 하나 고정하고 테이프를 수 하나로 적는다. 출처의 정지 문제는 기계의 표와 입력의 쌍에 관한 것이고, (4)는 고정한 기계 하나의 입력에 관한 것이다."
+    note: "(3)은 primrec_simulate 와 primrec_runFor, (2)의 (ii)에서 (i)로 가는 쪽은 partrec_eval, (5)에서 기계로 결정되면 결정가능 집합이라는 쪽은 IsDecidable.computablePred 에 해당한다. primrec_simulate 는 기계의 표도 입력으로 받고, primrec_runFor 와 partrec_eval 은 이 항목처럼 기계를 하나 고정한다. 출처는 테이프를 목록으로 적고, 이 항목은 수 하나로 적는다. 출처의 정지 문제는 기계의 표와 입력의 쌍에 관한 것이고, (4)는 고정한 기계 하나의 입력에 관한 것이다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
     loc: "Das Halteproblem, 01_berechenbarkeit.tex:553–554 (spezielles Halteproblem), 581–582 (allgemeines Halteproblem), 602–603 (auf leerem Band)"
     checked: original

@@ -11,13 +11,25 @@ summary: 0 과 1 로 된 단어를 이진 표기로 읽을 때, 덧셈과 뺄셈
 requires: [polynomial-time-function, closure-of-polynomial-time-functions, bounded-recursion-on-notation, basic-polynomial-time-functions, polynomial-time-list-operations, time-and-space-of-a-turing-machine, examples-of-finite-automata, formal-language, basic-primitive-recursive-functions, division-theorem, congruence-arithmetic, prime-power-divisors, prime-number, well-ordering-principle, mathematical-induction]
 sources:
   - ref: afp-cook-levin
-    loc: "Arithmetic.thy:19 (Binary numbers), 333 (canrepr), 1075 (Incrementing), 1543 (Decrementing), 2138 (Addition), 3152 (Multiplication), 5391 (Division by two)"
+    loc: "Arithmetic.thy:19 (Binary numbers), 333 (canrepr), 1075 (Incrementing), 1543 (Decrementing), 2138 (Addition), 3152 (Multiplication), 4366 (Powers), 5391 (Division by two)"
     checked: original
-    note: "출처도 수마다 표기를 하나씩 정하고 0 을 빈 단어로 적는다. 출처의 표기는 가장 낮은 자리가 맨 앞에 오고, 이 항목은 가장 높은 자리가 맨 앞에 온다. 덧셈을 올림수로, 곱셈을 두 배와 덧셈의 되풀이로 하는 것이 같다. 출처는 기계를 만들고 이 항목은 재귀로 적는다."
+    note: "출처도 수마다 표기를 하나씩 정하고 0 을 빈 단어로 적는다. 출처의 표기는 가장 낮은 자리가 맨 앞에 오고, 이 항목은 가장 높은 자리가 맨 앞에 온다. 덧셈을 올림수로, 곱셈을 두 배와 덧셈의 되풀이로 하는 것이 같다. 출처는 기계를 만들고 이 항목은 재귀로 적는다. 출처의 거듭제곱은 지수를 하나로 정해 둔 것이고, (5)는 지수도 입력으로 받는 대신 나머지만 구한다."
   - ref: oliveira-meta-mathematics-of-complexity
     loc: "2.1 Complexity Theory, p.3"
     checked: original
     note: "수를 이진 표기로 적고 표기의 길이로 시간을 재는 약속이 같다."
+  - ref: complexitylib-lean
+    loc: "Complexity/Computability/Machines/Turing/MultiTape/Complexity/PolyTime/Nat/Binary.lean:188 (binary_add), 194 (binary_mul), 208 (binary_sum), 246 (binary_lt), 252 (binary_le), 316 (binary_sub), 470 (binary_min_unary); Nat/BinaryDiv.lean:60 (binary_divMod); Nat/PowMod.lean:106 (binary_powMod); Nat.lean:193 (unary_to_binary)"
+    checked: original
+    note: "뒤의 세 파일도 PolyTime 폴더 아래의 파일이다. (2)의 네 가지 셈과 견주기, (3)의 두 함수, (4)의 목록의 합, (5)의 나머지만 구하는 거듭제곱에 해당한다. 거듭제곱을 지수의 이진 표기의 앞에서부터 읽으며 제곱하고 곱하는 것이 같고, 파일 머리의 설명은 나머지를 구하지 않으면 자릿수가 지수의 길이에 대하여 지수적으로 는다고 적는다."
+  - ref: cutesurtr-theory-of-computation-notes
+    loc: "The Class P, theory-of-computation-notes.tex:24738 (pitfall, 되풀이의 횟수와 입력의 길이), 24747 (pitfall, 1 의 줄로 적은 수); The Church--Turing Thesis, Encodings, and the Universal TM, 17121 (이진 표기를 1 의 줄로 바꾸는 연습문제)"
+    checked: original
+    note: "이진 표기로 받은 수만큼 되풀이하면 입력의 길이에 대하여 지수 시간이 든다는 것과, 1 의 줄로 적으면 입력이 길어져 다항 시간처럼 보인다는 것을 주의로 적는다. 이진 표기를 1 의 줄로 바꾸는 반례와 같은 발상이다. 연습문제는 두 표기를 서로 바꾸는 알고리즘을 묻고 시간은 묻지 않는다."
+  - ref: barak-introduction-tcs
+    loc: "lec_11_running_time.md:841–848 (#Ppolyuncomputable 의 증명)"
+    checked: original
+    note: "수 n 에 n 의 이진 표기에서 맨 앞의 1 을 뺀 단어를 대응시키는 함수를 쓰고, 이 함수가 전사라고 적는다. (7)의 word 와 같은 함수이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 예는 길이가 짝수인 회문을 한 테이프 기계로 판정하고, 양 끝의 글자를 다른 글자로 덮어 지워 간다. (3)은 양 끝의 글자를 지워 간다는 발상이 같고, 전이표는 따로 만들었으며 길이가 홀수인 회문도 받아들인다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "Designing Turing Machines, theory-of-computation-notes.tex:15790 (Matching two blocks); Measuring Time; Big-O and the Class TIME, 24210 (A second tape buys linear time)"
+    loc: "Designing Turing Machines, theory-of-computation-notes.tex:15790 (Matching two blocks), 16153 (회문 연습문제); The Turing Machine Model, 15603 (A recognizer that loops); Robustness: Multitape, Nondeterministic, and Enumerators, 16339 (Using a second tape); Measuring Time; Big-O and the Class TIME, 24210 (A second tape buys linear time)"
     checked: original
-    note: "두 예는 (1)의 언어를 한 테이프와 두 테이프로 다룬다. 두 테이프의 예는 0 을 둘째 테이프에 베껴 놓고 1 마다 하나씩 지우며, (1)의 기계는 둘째 테이프에 아무것도 쓰지 않고 머리의 자리로 센다."
+    note: "15790 행은 (1)의 언어를 한 테이프로, 16339 행과 24210 행은 두 테이프로 다룬다. 24210 행의 예는 0 을 둘째 테이프에 베껴 놓고 1 마다 하나씩 지우며, (1)의 기계는 둘째 테이프에 아무것도 쓰지 않고 머리의 자리로 센다. 회문 연습문제는 양 끝의 글자부터 견주어 지우는 기계를 묻는 것으로 (3)과 같은 발상이고, 15603 행은 어떤 입력에서도 멈추지 않는 기계의 예이다. (4)의 기계는 입력에 따라 멈추기도 한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

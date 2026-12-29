@@ -10,21 +10,25 @@ summary: 단어가 언어에 속한다는 것을 짧은 증명서로 보일 수 
 requires: [polynomial-time-function, closure-of-polynomial-time-functions, basic-polynomial-time-functions, polynomial-time-list-operations, polynomial-time-binary-arithmetic, time-and-space-of-a-turing-machine, formal-language, codes-of-graphs-and-reachability, graph-coloring, prime-number, well-ordering-principle]
 sources:
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Complexity/Classes/NP.lean:74 (IsVerifier), 80 (NP), 111 (IsVerifier.of_padding), 132 (coNP), 140 (NP_eq_coNP_iff_coNP_subset_NP); Complexity/Computability/Complexity/Classes/NP/Closure.lean:33 (inter_mem_NP), 40 (union_mem_NP), 47, 51 (coNP)"
+    loc: "Complexity/Computability/Complexity/Classes/NP.lean:74 (IsVerifier), 80 (NP), 111 (IsVerifier.of_padding), 132 (coNP), 140 (NP_eq_coNP_iff_coNP_subset_NP); Complexity/Computability/Complexity/Classes/NP/Closure.lean:33 (inter_mem_NP), 40 (union_mem_NP), 47, 51 (coNP); Complexity/Computability/Complexity/Reduction.lean:309 (P_subset_NP), 314 (P_subset_coNP); Complexity/Computability/Complexity/Problems/Coloring.lean:198 (KColoring.mem_NP); Complexity/Computability/Complexity/Problems/Primes.lean:47 (primes_mem_P)"
     checked: original
-    note: "출처는 증명서의 길이가 정확히 다항식의 값인 꼴로 정의하고, 이 항목은 그 값 이하인 꼴로 정의한다. (2)의 (i)이 둘이 같다는 것이다. 출처는 합집합과 교집합을 증명서의 개수를 세는 함수로 증명하지만 이 항목은 증명서를 직접 만든다."
+    note: "출처는 증명서의 길이가 정확히 다항식의 값인 꼴로 정의하고, 이 항목은 그 값 이하인 꼴로 정의한다. (2)의 (i)이 둘이 같다는 것이다. 출처는 합집합과 교집합을 증명서의 개수를 세는 함수로 증명하지만 이 항목은 증명서를 직접 만든다. (4)와 (6)의 (iii)은 P_subset_NP 와 P_subset_coNP, (7)의 (ii)는 KColoring.mem_NP 에 해당한다. primes_mem_P 는 소수 전체가 P 에 속한다는 정리로 (7)의 (i)보다 강하다."
   - ref: afp-cook-levin
-    loc: "NP.thy:53–72 (complexity_class_NP), 499 (P_subseteq_NP)"
+    loc: "NP.thy:53–72 (complexity_class_NP), 74–82 (다항식이어야 한다는 설명), 500 (P_subseteq_NP); Satisfiability.thy:849–852 (증명서를 채우고 떼는 설명)"
     checked: original
-    note: "길이가 정확히 p(|x|) 인 증명서로 정의하며, p 가 다항식으로 유계일 뿐인 함수가 아니라 다항식이어야 하는 자리라고 적는다. 이 항목의 정의와 (2)의 (iii), 그리고 그 뒤의 반례가 이 점을 다룬다."
+    note: "길이가 정확히 p(|x|) 인 증명서로 정의하며, p 가 다항식으로 유계일 뿐인 함수가 아니라 다항식이어야 하는 자리라고 적는다. 이 항목의 정의와 (2)의 (iii), 그리고 그 뒤의 반례가 이 점을 다룬다. Satisfiability.thy 의 검증기는 짧은 증명서 뒤에 다른 글자를 채워 길이를 정확히 p(|x|) 로 맞추고 확인하기 전에 떼어 낸다. (2)의 (ii)와 같은 발상이다."
   - ref: barak-introduction-tcs
-    loc: "lec_13_Cook_Levin.md:64 (#NP-def), 79 (#NPalternativeex), 106 (#NPassymetric), 537 (#npconppnpex)"
+    loc: "lec_13_Cook_Levin.md:64 (#NP-def), 79–97 (#NPalternativeex 와 풀이), 106 (#NPassymetric), 170 (#PinNP), 183 (#NPandNOTPolynomial), 537 (#npconppnpex)"
     checked: original
-    note: "길이를 정확히 정한 꼴과 다항식 이하인 꼴이 같다는 것이 풀이가 있는 연습문제이다. P 와 NP, NP 와 여집합의 모임이 다르다고 믿어지지만 증명되지 않았다는 설명이 있다."
+    note: "길이를 정확히 정한 꼴과 다항식 이하인 꼴이 같다는 것이 풀이가 있는 연습문제이다. 풀이는 증명서 뒤에 1 과 0 들을 붙여 길이를 맞추며, (2)의 (ii)에서 채우는 방법과 같다. (4)도 풀이가 있는 연습문제이다. 183 행은 NP 가 다항 시간이 아니라는 뜻의 줄임말이 아니라는 주의이다. P 와 NP, NP 와 여집합의 모임이 다르다고 믿어지지만 증명되지 않았다는 설명이 있다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:24834 (Verifier and certificate), 24855 (The class NP), 24949 (P 가 NP 에 포함됨), 25155 (합성수), 25195 (3-색칠)"
+    loc: "theory-of-computation-notes.tex:24834 (Verifier and certificate), 24855 (The class NP), 24949 (P 가 NP 에 포함됨), 25155 (합성수), 25194 (3-색칠)"
     checked: original
     note: "검증하는 시간을 x 의 길이로만 재어 정의한다. 이 항목은 관계를 다항 시간 관계로 두고 증명서의 길이를 따로 제한한다."
+  - ref: coq-library-complexity
+    loc: "theories/Complexity/NP.v:22 (polyCertRel), 74 (inNP), 137 (inP), 141 (P_NP_incl)"
+    checked: original
+    note: "관계가 다항 시간에 판정되고 원소마다 크기가 다항식 이하인 증명서가 있다는 것으로 NP 를 정의하는 것이 이 항목과 같다. 출처의 시간은 튜링 기계의 걸음이 아니라 람다 계산 L 의 것이고, 문제는 부호화할 수 있는 대상의 술어이며, 증명서는 L 의 항이다. 출처는 크기와 상관없이 관계를 만족하는 증명서가 있으면 원소일 것을 요구하고, 이 항목은 길이가 상한 이하인 증명서만 본다. (4)는 P_NP_incl 에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
