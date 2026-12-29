@@ -5,10 +5,9 @@ summary: 수의 분할을 세는 형식적 멱급수의 등식을 수렴을 묻�
 level: undergrad
 order: 63
 track: 대수
-requires: [group-actions-and-sylow, linear-algebra, analytic-number-theory-intro, riemann-integral, central-limit-theorem, complex-linear-algebra, language-of-math, number-theory-intro, analysis-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, complex-analysis-3, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-of-symmetric-groups, transcendental-numbers, modular-forms-intro]
+requires: [group-actions-and-sylow, linear-algebra, analytic-number-theory-intro, riemann-integral, central-limit-theorem, complex-linear-algebra, language-of-math, number-theory-intro, analysis-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, complex-analysis-3, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-of-symmetric-groups, transcendental-numbers, modular-forms-intro, ring-theory-2, lebesgue-integration, discrete-probability, complex-numbers, linear-algebra-2, series-and-power-series, fourier-transform-and-zeta, number-theory-3]
 status: in-progress
-planned_units:
-  - 두 제곱수의 합과 분할의 수의 크기
+planned_units: []
 ---
 
 $4$를 양의 정수의 합으로 쓰는 방법은 더하는 순서를 따지지 않으면 $4$, $3 + 1$, $2 + 2$, $2 + 1 + 1$, $1 + 1 + 1 + 1$의 다섯 가지입니다. 이렇게 수를 양의 정수의 합으로 나눈 것을 수의 분할이라 합니다. 이 강의는 분할의 개수를 계수로 갖는 형식적 멱급수가 간단한 무한곱으로 쓰인다는 오일러의 발견에서 출발해, 그 곱을 다루는 계산이 분할에 관한 어떤 정리를 주는지 살펴봅니다.
