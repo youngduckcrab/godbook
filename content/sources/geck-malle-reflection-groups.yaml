@@ -1,0 +1,10 @@
+type: paper
+authors: [Meinolf Geck, Gunter Malle]
+title: "Reflection Groups. A Contribution to the Handbook of Algebra"
+edition: arXiv:math/0311012v2 (2003-11-06)
+year: 2003
+url: https://arxiv.org/abs/math/0311012
+arxiv: "math/0311012"
+access: open
+license: arXiv 에 올린 글(arXiv 가 1991–2003년 글에 붙이는 '배포 허락으로 간주' 표시. 열린 라이선스가 아니다)
+note: "실·복소 반사군의 개관이다. 증명은 거의 없고 원전을 가리킨다. 이 사이트는 1.4(불변식의 차수와 푸앵카레 다항식), 2.1–2.6(콕세터 군, 마쓰모토 정리, 유한성 판정, 분류표), 2.10–2.11(결정학적 조건, 근계)의 진술만 쓴다. 내용을 옮겨 싣지 않는다. PDF 40쪽(sha256 956a9c391d737defd24cf3ec407b6b33232efb5ee1010b470673ae2bf92f3775), 인쇄 쪽 = PDF 쪽. 번호는 절마다 하나로 이어진다(예: 2.2. Theorem)."

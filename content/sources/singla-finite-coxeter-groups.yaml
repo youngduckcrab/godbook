@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Pooja Singla]
+title: "Introduction to finite Coxeter groups and their representations"
+edition: arXiv:2509.11778v1
+year: 2025
+url: https://arxiv.org/abs/2509.11778
+arxiv: "2509.11778"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "유한 반사군과 콕세터 군의 짧은 소개(1절)와 대칭군 등의 표현론이다. 1절의 정리는 대부분 증명 없이 인용되어 있다(1.19, 1.20, 1.24 등). 열린 라이선스가 아니므로 내용을 옮겨 싣지 않고 정의와 진술의 위치를 인용하는 데만 쓴다. PDF 20쪽(sha256 3a0bb39b91a4b37b8c192769b88cb3ef6d8aa0cb505cea865eee4aef44fc3379), 인쇄 쪽 = PDF 쪽. 번호는 절마다 하나로 이어진다(예: Theorem 1.27)."

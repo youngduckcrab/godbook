@@ -1,0 +1,9 @@
+type: web
+authors: ["The mathlib community"]
+title: "mathlib4 의 콕세터 군 파일(행렬, 정의, 길이, 반사와 역전)"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 2fafe2cd20c8b2fdc7a3ee4165e453877b664a22"
+year: 2026
+url: "https://github.com/leanprover-community/mathlib4"
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 형식 증명의 원본이다. 생성집합이 무한해도 되고, m(i, j) = ∞ 를 0 으로 적는다. 마쓰모토 정리, 기하 표현의 충실성, 브루하트 순서, 분류는 이 네 파일에 없다. 이 사이트의 loc 는 '정리 이름, Mathlib/<파일>:<줄>'로 적는다. sha256(Mathlib/GroupTheory/Coxeter/ 아래): Basic.lean 5ca642f72b997c4086041b24fbc69f96852bcb35a752ba64fba8d307129ad08b, Inversion.lean 034217392049e5c5a27f4948626b288a9a1823b73d390ffefc01961d8212a99c, Length.lean 726b45348f90977501a43d67d9409326dfce182d9048c59554938cb670d48b1f, Matrix.lean aa6cd1308d33523e8de8f40de3f42584b35ecef72507d5b03086c6f49d4db1cd."
