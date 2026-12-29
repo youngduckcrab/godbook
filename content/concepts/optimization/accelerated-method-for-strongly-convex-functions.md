@@ -13,7 +13,11 @@ sources:
   - ref: bubeck-convex-optimization
     loc: "3.7.1 The smooth and strongly convex case, Theorem 3.18 과 증명, (3.17)–(3.22) pp.290–293"
     checked: original
-    note: "방법은 출처와 같고, 출처는 그래디언트를 재는 점을 x, 이 항목이 x 로 쓰는 점을 y 로 적어 이름이 반대이다. 출처의 상계는 exp 꼴이고, 그 증명에서 (1)의 (ii)의 (1 − s)^k 꼴이 나온다. 출처는 함수를 아래에서 어림하는 이차함수의 열을 귀납적으로 만들어 증명한다. 이 항목은 그 이차함수의 꼭짓점인 v_k 만 남기고, 값의 차와 v_k 까지의 거리를 더한 양이 한 걸음에 (1 − s) 배 이하가 된다는 (1)의 (i)로 고쳐 적었다. (2)와 (3)은 이 항목에서 계산했다."
+    note: "방법은 출처와 같고, 출처는 그래디언트를 재는 점을 x, 이 항목이 x 로 쓰는 점을 y 로 적어 이름이 반대이다. 출처의 상계는 exp 꼴이고, 그 증명에서 (1)의 (ii)의 (1 − s)^k 꼴이 나온다. 출처는 함수를 아래에서 어림하는 이차함수의 열을 귀납적으로 만들어 증명한다. 이 항목은 그 이차함수의 꼭짓점인 v_k 만 남기고, 값의 차와 v_k 까지의 거리를 더한 양이 한 걸음에 (1 − s) 배 이하가 된다는 (1)의 (i)로 고쳐 적었다."
+  - ref: chewi-lectures-on-optimization
+    loc: "5.2 General case: continuous time, Theorem 5.9 pp.34–35; 5 의 연습문제 Exercise 5.3 p.39"
+    checked: original
+    note: "연속 시간에서 같은 방법을 다룬다. Exercise 5.3 의 힌트가 쓰는 양은 (1)의 E_k 와 같은 꼴로, 값의 차에 거리의 제곱의 μ/2 배를 더한 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

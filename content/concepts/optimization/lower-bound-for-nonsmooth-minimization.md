@@ -17,7 +17,7 @@ sources:
   - ref: chewi-lectures-on-optimization
     loc: "6.4 Lower bounds, Theorem 6.21 과 증명 pp.52–53"
     checked: original
-    note: "같은 꼴의 함수에 다른 상수를 쓰고, 하한을 상수를 적지 않은 꼴로 말한다."
+    note: "같은 꼴의 함수에 다른 상수를 쓰고, 하한을 상수를 적지 않은 꼴로 말한다. 증명 뒤에 이 하한이 사영 부분기울기법의 상계와 같은 차수라고 적으며, 이것은 (4)와 겹친다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

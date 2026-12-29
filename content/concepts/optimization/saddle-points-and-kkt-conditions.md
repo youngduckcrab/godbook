@@ -11,13 +11,13 @@ requires: [set, real-number-arithmetic, order-properties-of-reals, finite-sum-of
 proof: full
 sources:
   - ref: khademi-azarshab-duality-zoo
-    loc: "4.2 Weak duality and saddle points, Definition 4.8 과 Property 4.9, p.9; 4.3 Strong duality and KKT conditions, Definition 4.13 과 Property 4.14, p.11"
+    loc: "4.2 Weak duality and saddle points, Definition 4.8 과 Property 4.9, p.9; 4.3 Strong duality and KKT conditions, Definition 4.10 뒤의 문단, p.10, Definition 4.13 과 Property 4.14, p.11"
     checked: original
-    note: "(1)은 Property 4.9 이고, 출처의 안장점의 정의(Definition 4.8)와 같다. (3)과 (4)는 Property 4.14 와 이어진다. 출처의 KKT 조건(Definition 4.13)은 미분가능하지 않은 볼록함수를 위해 부분기울기 전체의 집합과 법선 뿔로 적혀 있고, 이 항목은 미분가능한 경우를 그래디언트로 적는다. 출처에서는 정류 조건과 라그랑지언의 최소점이 같은 말이라는 것이 부분기울기의 합의 법칙(Property 5.7)에서 나온다. 이 항목의 증명은 출처의 것이 아니다."
+    note: "(1)은 Property 4.9 이고, 출처의 안장점의 정의(Definition 4.8)와 같다. (3)과 (4)는 Property 4.14 와 이어진다. 출처의 KKT 조건(Definition 4.13)은 미분가능하지 않은 볼록함수를 위해 부분기울기 전체의 집합과 법선 뿔로 적혀 있고, 이 항목은 미분가능한 경우를 그래디언트로 적는다. 출처에서는 정류 조건과 라그랑지언의 최소점이 같은 말이라는 것이 부분기울기의 합의 법칙(Property 5.7)에서 나온다. 반례 '최적해인데 승수가 없는 문제'의 제약 x² ≤ 0 은 p.10 에서 슬레이터 조건을 만족하지 않는 예로 든 것이다. 이 항목의 증명은 출처의 것이 아니다."
   - ref: optlib-lean
-    loc: "Optlib/Optimality/Weak_Duality.lean:37–42, 319–327"
+    loc: "Optlib/Optimality/Weak_Duality.lean:37–41, 319–326"
     checked: original
-    note: "출처의 KKT_point(37–42줄)는 라그랑주 함수의 그래디언트가 0 이고, 점이 가능하고, 부등식의 승수가 0 이상이며, 상보성이 성립한다는 조건이다. 319–327줄의 정리는 등식 제약이 없고 목적함수가 공간 전체에서 볼록이며 부등식 제약이 0 이상으로 적힌 오목함수일 때, 최소점에서 KKT 조건을 만족하는 승수가 쌍대 문제의 최적해라는 것이다. 이 항목은 부등식을 0 이하로 적으므로 출처와 부호가 다르고, 등식 제약과 공간 전체가 아닌 볼록집합 K 도 다룬다."
+    note: "출처의 KKT_point(37–41줄)는 라그랑주 함수의 그래디언트가 0 이고, 점이 가능하고, 부등식의 승수가 0 이상이며, 상보성이 성립한다는 조건이다. 319–326줄의 정리는 등식 제약이 없고 목적함수가 공간 전체에서 볼록이며 부등식 제약이 0 이상으로 적힌 오목함수일 때, 최소점에서 KKT 조건을 만족하는 승수가 쌍대 문제의 최적해라는 것이다. 이 항목은 부등식을 0 이하로 적으므로 출처와 부호가 다르고, 등식 제약과 공간 전체가 아닌 볼록집합 K 도 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

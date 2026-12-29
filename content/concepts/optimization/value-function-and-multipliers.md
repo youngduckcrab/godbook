@@ -11,9 +11,9 @@ requires: [set, real-number-arithmetic, order-properties-of-reals, upper-bound-a
 proof: full
 sources:
   - ref: khademi-azarshab-duality-zoo
-    loc: "3.3 Equality of values and supporting multipliers, Property 3.6 과 그 뒤의 두 문단, Property 3.7, p.7"
+    loc: "Definition 3.1, p.6; 3.3 Equality of values and supporting multipliers, Property 3.6 과 그 뒤의 두 문단, Property 3.7, p.7; 11.1 의 예, p.42; C Worked examples, Example C.7, p.54, Example C.9, pp.54–55"
     checked: original
-    note: "출처는 임의의 섭동의 값 함수에 ±∞ 를 허락하고 켤레함수로 적는다. 이 항목은 부등식의 오른쪽을 흔드는 경우만 다루고, 값 함수를 아래로 유계인 곳에서만 정한다. (4)는 Property 3.6 이고, 승수와 부분기울기의 부호가 반대라는 말과 미분가능하면 승수가 그래디언트의 부호를 바꾼 것이라는 말은 그 뒤의 문단에 있다. (5)의 공집합이 아닌 콤팩트 집합이라는 부분은 Property 3.7 의 첫 문장에 해당한다. 이 항목의 증명은 출처의 것이 아니다."
+    note: "출처는 임의의 섭동의 값 함수에 ±∞ 를 허락하고 켤레함수로 적는다. 이 항목은 부등식의 오른쪽을 흔드는 경우만 다루고, 값 함수를 아래로 유계인 곳에서만 정한다. (4)는 Property 3.6 이고, 승수와 부분기울기의 부호가 반대라는 말과 미분가능하면 승수가 그래디언트의 부호를 바꾼 것이라는 말은 그 뒤의 문단에 있다. (5)의 공집합이 아닌 콤팩트 집합이라는 부분은 Property 3.7 의 첫 문장에 해당한다. (6)의 (ii)의 값 함수 −√u 와, 그것이 0 에서 부분기울기를 갖지 않는다는 것은 문제가 다른 Example C.7 에 있다. (6)의 (iii)은 p.42 의 문제와 같다. 반례 '볼록이 아닌 문제'처럼 볼록이 아닌 값 함수를 살피는 예는 정수 조건이 있는 Example C.9 이다. 이 항목의 증명은 출처의 것이 아니다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

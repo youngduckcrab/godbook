@@ -10,13 +10,13 @@ summary: "부등식과 일차등식으로 제약한 최소화 문제에서, 제�
 requires: [set, real-number-arithmetic, order-properties-of-reals, upper-bound-and-supremum, infimum-exists, finite-sum-of-reals, matrix, transpose, standard-inner-product, norm-in-inner-product-space, euclidean-metric-on-rn, continuity-of-maps-into-rn, rn-identifications-and-concatenation, convex-set, convex-function, componentwise-order-on-rn, polyhedron, linear-program, dual-linear-program, epigraph-and-closed-convex-function, minimizers-of-closed-convex-functions]
 sources:
   - ref: khademi-azarshab-duality-zoo
-    loc: "4.1 Dualizing selected constraints, Property 4.1, Definition 4.2, Property 4.3, p.8; 4.2 Weak duality and saddle points, Property 4.6 과 Property 4.7, p.9"
+    loc: "4.1 Dualizing selected constraints, Property 4.1, Definition 4.2, Property 4.3, p.8; 4.2 Weak duality and saddle points, Property 4.6 과 Property 4.7, p.9; 6.1 Linear programming duality, Definition 6.1 p.17 과 (17) p.18; C Worked examples, Example C.9, pp.54–55"
     checked: original
-    note: "출처는 어떤 조건을 승수로 옮기고 어떤 조건을 집합 X 에 남길지를 고르는 데서 시작한다. Definition 4.2 가 쌍대함수와 두 문제의 정의이고, 값으로 ±∞ 를 허락한다. 이 항목은 하한이 있는 승수의 쌍에서만 쌍대함수를 정한다. 등식을 일차식으로 제한한 것도 다르다(출처는 4.3절에서 그렇게 한다). (2)는 Property 4.6 과 Property 4.7 이고, (3)의 앞부분은 Property 4.3 과 이어진다. (5)의 (i)은 Property 4.7 뒤의 문단에 있는 문제 그대로이다. 쌍대함수가 아핀 함수들의 하한이어서 오목이라는 말은 p.9 첫머리에 있다. 이 항목의 증명은 출처의 것이 아니다."
+    note: "출처는 어떤 조건을 승수로 옮기고 어떤 조건을 집합 X 에 남길지를 고르는 데서 시작한다. Definition 4.2 가 쌍대함수와 두 문제의 정의이고, 값으로 ±∞ 를 허락한다. 이 항목은 하한이 있는 승수의 쌍에서만 쌍대함수를 정한다. 등식을 일차식으로 제한한 것도 다르다(출처는 4.3절에서 그렇게 한다). (2)는 Property 4.6 과 Property 4.7 이고, (3)의 앞부분은 Property 4.3 과 이어진다. (5)의 (i)은 Property 4.7 뒤의 문단에 있는 문제 그대로이다. 쌍대함수가 아핀 함수들의 하한이어서 오목이라는 말은 p.9 첫머리에 있다. (3)의 어림과 예시 '최적값을 모르고 하는 어림'은 Property 4.6 의 끝에서 쌍대함수의 값으로 가능한 점의 오차를 누르는 것과 겹치고, 반례 '부등식의 승수가 음수이면'은 Property 4.1 이 승수에 요구하는 부호에 관한 것이다. (4)는 6.1절의 선형계획의 쌍대와, (5)의 (ii)는 정수 조건을 집합에 남겨 최적값 1 과 라그랑주 하한 1/2 을 견주는 Example C.9 와 겹친다. 이 항목의 증명은 출처의 것이 아니다."
   - ref: optlib-lean
     loc: "Optlib/Optimality/Weak_Duality.lean:20–29, 130–151"
     checked: original
-    note: "출처의 weak_duality 는 쌍대함수의 값이 주어진 문제의 하한 이하라는 진술이고, 볼록이라는 가정이 없다. 쌍대함수(dual_objective, 20–22줄)는 확장된 실수값이고, 쌍대 문제(dual_problem, 24–29줄)의 정의역은 그 값이 −∞ 가 아닌 승수 전체이다. 이 항목의 Q 가 그것에 해당한다. 출처는 부등식 제약을 0 이상으로 적고 승수를 곱한 항을 목적함수에서 뺀다(Constrained_Problem.lean:65–67, 139–142)."
+    note: "출처의 weak_duality 는 쌍대함수의 값이 주어진 문제의 하한 이하라는 진술이고, 볼록이라는 가정이 없다. 쌍대함수(dual_objective, 20–22줄)는 확장된 실수값이고, 쌍대 문제(dual_problem, 24–29줄)의 정의역은 그 값이 −∞ 가 아닌 승수 전체이며, 부등식의 승수가 0 이상이라는 것은 제약으로 따로 적는다. 이 항목의 Q 는 두 조건을 모두 만족하는 승수의 쌍 전체이다. 출처는 부등식 제약을 0 이상으로 적고 승수를 곱한 항을 목적함수에서 뺀다(Constrained_Problem.lean:65–67, 139–142)."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

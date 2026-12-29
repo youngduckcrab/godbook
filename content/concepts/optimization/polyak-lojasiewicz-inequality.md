@@ -11,9 +11,9 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: chewi-lectures-on-optimization
-    loc: "2 의 Definition 2.5 p.14, Proposition 2.7 과 증명 pp.15–16, 3 Gradient descent: smooth case, Theorem 3.6 과 증명 p.21"
+    loc: "2 의 Definition 2.5 p.14, Proposition 2.7 과 증명 pp.15–16, 2 의 연습문제 Exercise 2.3 p.17, 3 Gradient descent: smooth case, Theorem 3.6 과 증명 p.21"
     checked: original
-    note: "Definition 2.5 는 연속미분가능한 함수에 대하여 최솟값을 써서 정하고, 이 항목은 최소점이 있다고 가정하지 않으려고 값의 집합의 하한을 쓴다. (1)은 Proposition 2.7 의 1번, (3)은 Theorem 3.6 이다. (5)는 Proposition 2.7 의 2번이다. 출처는 기울기 흐름이 한 점으로 수렴한다고 가정하고 증명하며 그 가정을 없앨 수 있다고 적는다. 이 항목은 그래디언트가 립시츠라고 가정하고, 흐름 대신 (4)의 거리 어림에서 걸음을 0 으로 보내 증명한다. (4)와 (6)은 이 항목에서 증명을 썼다."
+    note: "Definition 2.5 는 연속미분가능한 함수에 대하여 최솟값을 써서 정하고, 이 항목은 최소점이 있다고 가정하지 않으려고 값의 집합의 하한을 쓴다. (1)은 Proposition 2.7 의 1번, (3)은 Theorem 3.6 이다. (5)는 Proposition 2.7 의 2번이다. 출처는 기울기 흐름이 한 점으로 수렴한다고 가정하고 증명하며 그 가정을 없앨 수 있다고 적는다. 이 항목은 그래디언트가 립시츠라고 가정하고, 흐름 대신 (4)의 거리 어림에서 걸음을 0 으로 보내 증명한다. 강볼록함수와 선형사상의 합성에 관한 (6)은 전사인 사상과의 합성을 다루는 Exercise 2.3 과 이어진다. (4)와 (6)은 이 항목에서 증명을 썼다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

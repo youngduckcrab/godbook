@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "출처의 정리는 강볼록 상수를 함께 적은 부등식이고, (1)과 (2)는 그 상수가 0 인 경우이다. 출처도 최소점 대신 아무 점을 넣어도 된다는 것을 (3.3)으로 적는다. 출처는 두 번 연속미분가능과 0 < h ≤ 1/L 을 가정하고, (1)은 값이 (h/2)‖grad f(x)‖² 만큼 줄어드는 걸음이면 된다는 꼴로 적는다. (4)는 그 덕분에 같은 증명으로 얻는다."
   - ref: bubeck-convex-optimization
-    loc: "3.2 Gradient descent for smooth functions, Theorem 3.3 p.267 과 증명, (3.6) 까지 pp.267–269"
+    loc: "3.2 Gradient descent for smooth functions, Theorem 3.3 p.267 과 증명, pp.268–269, (3.6) p.269"
     checked: original
-    note: "Theorem 3.3 은 걸음이 1/L 일 때 (2)의 (ii)와 같은 차수의 상계를 상수 2 로 준다. 이 항목의 상수는 1/2 이고 증명도 다르다. 출처의 증명 끝에 최소점까지의 거리가 늘지 않는다는 (3.6)이 있고, (3)의 앞부분은 그것을 2/L 보다 작은 걸음으로 적은 것이다. 점들이 수렴한다는 (3)의 뒷부분은 이 항목에서 증명을 썼다."
+    note: "Theorem 3.3 은 걸음이 1/L 일 때 (2)의 (ii)와 같은 차수의 상계를 상수 2 로 준다. 이 항목의 상수는 1/2 이고 증명도 다르다. 출처는 증명 안에서 그래디언트의 차에 관한 부등식 (3.6)을 얻고, 그것으로 최소점까지의 거리가 늘지 않는다는 것을 보인다(p.269). (3)의 앞부분은 이것을 2/L 보다 작은 걸음으로 적은 것이다. 점들이 수렴한다는 (3)의 뒷부분은 이 항목에서 증명을 썼다."
+  - ref: habring-convex-optimization
+    loc: "5 Proximal gradient methods, Theorem 5.11 과 증명, pp.51–52"
+    checked: original
+    note: "둘째 함수가 0 이고 걸음이 1/L 이하이면 이 항목의 경사하강법이다. (5.36)이 (1)의 부등식에 해당하고, (2)의 (ii)와 점들이 한 최소점으로 수렴한다는 (3)의 뒷부분도 그 증명에 있다."
+  - ref: optlib-lean
+    loc: "Optlib/Algorithm/GD/GradientDescent.lean:157–159, 198–199"
+    checked: original
+    note: "157–159줄은 걸음이 1/L 이하일 때 (1)의 부등식을 한 점 xm 에 대하여 적은 것이고, 198–199줄은 (2)의 상계 ‖x₀ − xm‖²/(2hN) 이다(출처의 번호 k 가 N − 1 이다)."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

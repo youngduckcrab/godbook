@@ -11,13 +11,21 @@ requires: [standard-inner-product, norm-in-inner-product-space, first-order-opti
 proof: full
 sources:
   - ref: bubeck-convex-optimization
-    loc: "3.7.2 The smooth case, Theorem 3.19 와 증명 pp.293–295"
+    loc: "3.7.2 The smooth case, 방법의 정의 p.293, Theorem 3.19 p.294, 증명 pp.294–295"
     checked: original
     note: "방법과 (2)의 (ii)의 상수는 출처와 같다. 출처는 1 부터 번호를 붙이고 그래디언트를 재는 점을 x, 이 항목이 x 로 쓰는 점을 y 로 적어 이름이 반대이다. 증명은 출처처럼 한 걸음의 부등식을 두 점에 쓰고 무게를 주어 더하지만, 최소점 대신 아무 점을 써서 (2)의 (i)과 (iii)도 얻는다."
   - ref: chewi-lectures-on-optimization
-    loc: "5 Acceleration 의 (AGD) 와 Theorem 5.10, 증명 pp.36–37"
+    loc: "5.2 General case: continuous time, Figure 1 p.35; 5.3 General case: discrete time, (AGD) 와 Theorem 5.10, 증명 pp.36–37"
     checked: original
-    note: "같은 방법과 증명이고, 출처가 적는 상계는 2L‖x₀ − x_*‖²/N² 이다. (1)의 t_k 는 출처의 λ_{k+1} 이다. (4)의 예는 이 항목에서 만들었다."
+    note: "같은 방법과 증명이고, 출처가 적는 상계는 2L‖x₀ − x_*‖²/N² 이다. (1)의 t_k 는 출처의 λ_{k+1} 이다. (4)처럼 값이 줄기만 하지는 않는다는 것은 Figure 1 이 연속 시간의 방법을 이차함수에 써서 보인다."
+  - ref: habring-convex-optimization
+    loc: "6.2 Nesterov acceleration, (6.34)와 Theorem 6.6, pp.57–60"
+    checked: original
+    note: "둘째 함수가 0 이면 같은 방법이다. 상계의 상수는 시작에 달린 C 로만 적는다."
+  - ref: optlib-lean
+    loc: "Optlib/Algorithm/Nesterov/NesterovSmooth.lean:24–31, 164–167"
+    checked: original
+    note: "(2)의 (ii)와 같은 상계이다. 그 파일은 점 셋을 두고 무게를 2/(k + 1) 로 두는 꼴로 적어 방법의 식이 조금 다르다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

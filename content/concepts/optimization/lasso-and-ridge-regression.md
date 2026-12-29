@@ -19,13 +19,17 @@ sources:
     checked: original
     note: "(4)의 (ii)와 (5)에 쓰는 연한 문턱의 식이다."
   - ref: bubeck-convex-optimization
-    loc: "5.1 의 ISTA, pp.310–311"
+    loc: "1.1 의 (1.1)과 그 뒤 문단, p.233; 5.1 의 ISTA, pp.310–311"
     checked: original
-    note: "절댓값의 합에 양수를 곱한 벌점에서 한 걸음이 연한 문턱이 된다는 것과 (5)의 첫 상계를 적는다."
+    note: "절댓값의 합에 양수를 곱한 벌점에서 한 걸음이 연한 문턱이 된다는 것과 (5)의 첫 상계를 적는다. 리지와 라쏘의 문제는 p.233 에 있고, 제곱의 합에 1/2 을 곱하지 않는다."
   - ref: optlib-lean
-    loc: "Optlib/Algorithm/LASSO.lean:300–315, 410–411"
+    loc: "Optlib/Algorithm/LASSO.lean:300–313, 410–411"
     checked: original
     note: "(5)의 첫 상계와 같은 진술이다. 그 파일은 A 가 영행렬이 아니라고 가정하고 걸음을 AᵀA 의 작용소 노름의 역수로 둔다."
+  - ref: khademi-azarshab-duality-zoo
+    loc: "C Worked examples, Example C.1, pp.51–52"
+    checked: original
+    note: "벌점의 계수가 1 인 라쏘와 그 쌍대 문제를 적는다. 최소점에서 Ax − b 가 하나로 정해지고 상관의 크기가 1 보다 작은 성분은 0 이라는 것이 (2)의 (ii)의 앞부분과 (iii)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

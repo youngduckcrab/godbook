@@ -13,11 +13,15 @@ sources:
   - ref: habring-convex-optimization
     loc: "5 Proximal gradient methods, Definition 5.4, Lemma 5.5, Example 5.6, pp.47–48; Lemma 5.8 과 증명, Remark, pp.48–50; 7 Duality, Theorem 7.8, pp.64–65"
     checked: original
-    note: "정의와 (2), (3)의 (i)에서 τ = 1 인 경우, (4)의 (i)과 n = 1 인 (ii), (5)의 첫 문장이 출처에 있다. 출처는 Lemma 5.5 의 증명을 연습문제로 둔다. (2)의 증명에서 출처는 아래쪽 어림을 볼록성에서 얻고, 이 항목은 부분기울기 부등식에서 바로 얻어 볼록성까지 함께 증명한다. (3)의 (iii)은 (i)을 볼록 뿔에서 값이 0 인 함수에 쓴 것이다."
+    note: "정의와 (1)의 (i), (2), (3)의 (i)에서 τ = 1 인 경우, (4)의 (i)과 n = 1 인 (ii)가 출처에 있고, (5)에서 근접점 방법의 걸음이 M_τ 에 대한 경사하강법의 걸음이라는 것은 Lemma 5.8 뒤의 Remark(p.50)에 있다. 출처는 Lemma 5.5 의 증명을 연습문제로 둔다. (2)의 증명에서 출처는 아래쪽 어림을 볼록성에서 얻고, 이 항목은 부분기울기 부등식에서 바로 얻어 볼록성까지 함께 증명한다. (3)의 (iii)은 (i)을 볼록 뿔에서 값이 0 인 함수에 쓴 것이다."
   - ref: chewi-lectures-on-optimization
     loc: "8 Proximal methods, Definition 8.2, p.61; 8.1 Algorithms and examples 의 (PPM), p.62"
     checked: original
     note: "포락선과 근접점 방법의 정의를 대조했다. 출처는 포락선을 모로–요시다 포락선이라 하고 매개변수를 h 로 쓴다."
+  - ref: khademi-azarshab-duality-zoo
+    loc: "9.5 Augmented Lagrangian duality, Property 9.12 뒤의 문단, p.33; B 의 Table B1 의 12번, p.49, Table B2 의 h_μ, p.50"
+    checked: original
+    note: "p.33 은 (2)의 그래디언트의 식과, 근접 사상의 한 걸음이 포락선에 대한 경사하강법의 걸음이라는 (5)의 말을 다른 책을 가리켜 적는다. Table B1 의 12번은 포락선의 켤레함수이고, 후버 함수와 그 켤레함수가 Table B2 에 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

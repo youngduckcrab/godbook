@@ -11,9 +11,9 @@ requires: [set, subset, finite-set, real-number-arithmetic, order-properties-of-
 proof: full
 sources:
   - ref: khademi-azarshab-duality-zoo
-    loc: "4.3 Strong duality and KKT conditions, Definition 4.10 과 Property 4.11, p.10; C Worked examples, Example C.7, p.54"
+    loc: "3.3 Equality of values and supporting multipliers, Property 3.7, p.7; 4.3 Strong duality and KKT conditions, Definition 4.10 과 그 뒤 문단, Property 4.11, p.10; 11.1 의 예, p.42; C Worked examples, Example C.7, p.54"
     checked: original
-    note: "출처의 슬레이터 조건은 더 약하다. 가능한 점이 X 의 상대내부에 있고 아핀이 아닌 부등식만 엄격하면 되며, 아핀인 부등식은 등호로 성립해도 된다. 이 항목은 모든 부등식이 엄격하다고 하고, 등식이 있을 때에는 상대내부가 아니라 내부의 점을 요구한다. 그래서 이 항목의 조건을 만족하는 문제는 출처의 조건도 만족하지만(점은 다를 수 있다) 거꾸로는 아니다. (1)은 Property 4.11 의 첫 문장이고, 출처는 증명을 적지 않는다. (3)의 (i)은 Example C.7 의 문제이고, 출처에서는 등식의 승수를 ν 로 쓴다. 이 항목의 증명은 출처의 것이 아니다."
+    note: "출처의 슬레이터 조건은 더 약하다. 가능한 점이 X 의 상대내부에 있고 아핀이 아닌 부등식만 엄격하면 되며, 아핀인 부등식은 등호로 성립해도 된다. 이 항목은 모든 부등식이 엄격하다고 하고, 등식이 있을 때에는 상대내부가 아니라 내부의 점을 요구한다. 그래서 이 항목의 조건을 만족하는 문제는 출처의 조건도 만족하지만(점은 다를 수 있다) 거꾸로는 아니다. (1)은 Property 4.11 의 첫 문장이고, 출처는 증명을 적지 않는다. (2)에서 쌍대 문제의 최적해 전체가 콤팩트라는 부분은 값 함수로 적은 Property 3.7 과 겹친다. (3)의 (i)은 Example C.7 의 문제이고, 출처에서는 등식의 승수를 ν 로 쓴다. 반례 '같은 조건을 다르게 적으면'의 두 표현, 곧 x = 0 과 x² ≤ 0 은 p.10 의 문단이 슬레이터 조건을 만족하는 것과 만족하지 않는 것으로 견주는 것이고, 부등식으로 적은 문제의 값 함수 −√u 는 Example C.7 의 것과 같다. 예시 '슬레이터 조건 없이 틈이 없는 문제'는 p.42 에 있는 문제이다. 이 항목의 증명은 출처의 것이 아니다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

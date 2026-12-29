@@ -11,13 +11,13 @@ requires: [standard-inner-product, euclidean-metric-on-rn, open-set-in-metric-sp
 proof: full
 sources:
   - ref: khademi-azarshab-duality-zoo
-    loc: "4.3 Strong duality and KKT conditions, Definition 4.10, Property 4.11 과 그 뒤 문단, p.10; Definition 4.13 과 Property 4.14, p.11"
+    loc: "4.3 Strong duality and KKT conditions, Definition 4.10, Property 4.11 과 그 뒤 문단, p.10; Definition 4.13 과 Property 4.14, p.11; 5.3 Subdifferential calculus, Property 5.8, p.14; 6.2 Complementarity and alternatives, Property 6.3, p.18"
     checked: original
-    note: "출처의 슬레이터 조건(Definition 4.10)은 아핀 부등식의 등호를 허락하는 약한 꼴이고, Property 4.11 뒤의 문단은 집합이 다면체이고 부등식이 아핀이며 목적함수가 공간 전체에서 유한한 볼록함수이면 모든 가능한 점이 그 조건을 만족한다고 적는다. 그 경우의 (2)는 여기에 Property 4.14 를 쓴 것이다. 이 항목은 목적함수를 열린 볼록집합 위에 두고, 법선 뿔을 계산해 증명한다. 출처에는 이 사실의 증명이 없다. (b)의 정류 조건은 Definition 4.13 의 정류 조건에서 부등식 함수가 아핀이고 법선 뿔이 {0} 인 경우이다."
+    note: "출처의 슬레이터 조건(Definition 4.10)은 아핀 부등식의 등호를 허락하는 약한 꼴이고, Property 4.11 뒤의 문단은 집합이 다면체이고 부등식이 아핀이며 목적함수가 공간 전체에서 유한한 볼록함수이면 모든 가능한 점이 그 조건을 만족한다고 적는다. 그 경우의 (2)는 여기에 Property 4.14 를 쓴 것이다. 이 항목은 목적함수를 열린 볼록집합 위에 두고, 법선 뿔을 계산해 증명한다. 출처에는 이 사실의 증명이 없다. (b)의 정류 조건은 Definition 4.13 의 정류 조건에서 부등식 함수가 아핀이고 법선 뿔이 {0} 인 경우이다. 반례 '같은 집합을 제곱으로 적으면'처럼 x² ≤ 0 으로 적은 집합의 법선 뿔을 그래디언트로 얻지 못하는 예는 Property 5.8 의 자리(p.14)에도 있다. 비고 '선형계획 문제'는 Property 6.3 의 상보성과 겹친다."
   - ref: optlib-lean
-    loc: "Optlib/Optimality/Constrained_Problem.lean:161–163, 1399–1412"
+    loc: "Optlib/Optimality/Constrained_Problem.lean:161–163, 1399–1411"
     checked: original
-    note: "161–163줄은 활성인 제약이 모두 아핀이라는 정류 조건(LinearCQ)의 정의이고, 1399–1412줄의 정리는 그 조건에서 국소 최소점이 KKT 조건을 만족하는 승수를 갖는다는 것이다. 그 정리는 목적함수가 미분가능하고 정의역이 공간 전체이며, 볼록을 가정하지 않으므로 필요조건만 말한다. 이 항목은 볼록함수를 다루는 대신 미분가능을 가정하지 않고, 충분조건과 쌍대 문제의 최적해도 다룬다."
+    note: "161–163줄은 활성인 제약이 모두 아핀이라는 정류 조건(LinearCQ)의 정의이고, 1399–1411줄의 정리는 그 조건에서 국소 최소점이 KKT 조건을 만족하는 승수를 갖는다는 것이다. 그 정리는 목적함수가 미분가능하고 정의역이 공간 전체이며, 볼록을 가정하지 않으므로 필요조건만 말한다. 이 항목은 볼록함수를 다루는 대신 미분가능을 가정하지 않고, 충분조건과 쌍대 문제의 최적해도 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

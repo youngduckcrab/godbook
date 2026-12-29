@@ -17,7 +17,11 @@ sources:
   - ref: chewi-lectures-on-optimization
     loc: "4.2 Lower bounds, Definition 4.3 과 Theorem 4.4 p.26, 증명 pp.27–28, 4 의 연습문제 Exercise 4.1 p.28"
     checked: original
-    note: "Definition 4.3 이 이 항목의 그래디언트 생성 조건이고, Theorem 4.4 는 (2)를 상수를 적지 않은 꼴로 말한다. (3)은 Exercise 4.1 이 증명하게 하는 부등식이고, 상수 1/8 은 이 항목에서 계산했다."
+    note: "Definition 4.3 이 이 항목의 그래디언트 생성 조건이고, Theorem 4.4 는 (2)를 상수를 적지 않은 꼴로 말한다. 그 증명의 함수는 시작점이 원점일 때 (2)의 함수와 같다. (3)은 Exercise 4.1 이 증명하게 하는 부등식이고, 상수 1/8 은 이 항목에서 계산했다."
+  - ref: habring-convex-optimization
+    loc: "6 Acceleration 의 첫머리, (6.1)과 (6.2), p.53"
+    checked: original
+    note: "그래디언트 생성 조건과 상수 3/32 의 하한을 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
