@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 평면에서 (6)의 결론을 추상군의 말로 적고 증명은 다른 책에 맡긴다. 여기서는 켤레의 말로 적고 증명을 붙인다. (4)는 공간의 경우이다."
   - ref: ishii-nolla-ueda-dimer-models
-    loc: "4 Finite subgroups of GL(2, Z), Proposition 4.1, p.11"
+    loc: "4 Finite subgroups of GL(2, Z), Proposition 4.1 과 증명, p.11"
     checked: original
-    note: "출처는 위수가 m 인 정수행렬의 특성다항식이 m 번째 원분다항식으로 나누어떨어진다는 것으로 m 이 1, 2, 3, 4, 6 임을 얻는다. 여기의 증명은 대각합이 정수라는 것만 쓴다."
+    note: "출처는 위수가 m 인 정수행렬의 특성다항식이 m 번째 원분다항식으로 나누어떨어진다는 것으로 m 이 1, 2, 3, 4, 6 임을 얻는다. 여기의 증명은 대각합이 정수라는 것과 (1)을 쓴다. 출처는 이어서 유한 부분군이 O(2)의 부분군과 켤레이므로 순환군이거나 이면체군이라고 적는데, (5)가 이것을 격자와 직교행렬의 말로 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

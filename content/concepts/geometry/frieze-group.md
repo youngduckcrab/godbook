@@ -11,9 +11,9 @@ requires: [equivalence-relation, linear-independence, standard-inner-product, su
 proof: full
 sources:
   - ref: kolbe-robins-ribbons
-    loc: "2 Definitions and Preliminaries, 2.1 Groups of isometries, p.4"
+    loc: "2 Definitions and Preliminaries, 2.1 Groups of isometries, p.4, Table 1, p.4"
     checked: original
-    note: "출처는 [0, 1] × ℝ 과 위상동형인 타일의 이산인 대칭군으로 있을 수 있는 것이 D₁, D₂, C₂ 와 일곱 띠무늬군이라고 적는다. 여기서는 평행이동 계수로 정의하고, 띠를 보존한다는 것과의 관계를 (4)와 (5)에서 증명한다. (1)–(5)의 진술과 증명은 여기서 적은 것이다."
+    note: "출처는 [0, 1] × ℝ 과 위상동형인 타일의 이산인 대칭군으로 있을 수 있는 것이 D₁, D₂, C₂ 와 일곱 띠무늬군이라고 적는다. 여기서는 평행이동 계수로 정의하고, 띠를 보존한다는 것과의 관계를 (4)와 (5)에서 증명한다. 예시 '마주 보는 두 거울'은 Table 1 에서 두 반사 r₁, r₂ 의 곱이 평행이동 t 인 군 p1m1 이고, 예시 '기울어진 띠'는 두 180도 회전 q₁, q₂ 의 곱이 t 인 군 p2 이다. (1)–(5)의 진술과 증명은 여기서 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

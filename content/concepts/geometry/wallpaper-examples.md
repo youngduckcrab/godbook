@@ -11,9 +11,25 @@ requires: [plane-isometries-in-matrix-form, euclidean-group, lattice-in-rn, symm
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.4 Exercises, 16, 17, 19, p.156"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Figure 12.24, p.154; 12.4 Exercises, 16, 17, 19, p.156"
     checked: original
-    note: "연습문제 16과 17은 그림으로 준 무늬의 벽지군을 찾으라고 하고, 연습문제 19는 17개의 벽지군마다 그것을 대칭의 군으로 갖는 무늬를 그리라고 한다. 여기서는 그림 대신 점의 좌표로 도형을 준다. (2)는 모든 벽지군에 대하여 그런 도형이 있다는 것을 보인다. 진술과 증명은 여기서 적은 것이다."
+    note: "연습문제 16과 17은 그림으로 준 무늬의 벽지군을 찾으라고 하고, 연습문제 19는 17개의 벽지군마다 그것을 대칭의 군으로 갖는 무늬를 그리라고 한다. 여기서는 그림 대신 점의 좌표로 도형을 준다. (2)는 모든 벽지군에 대하여 그런 도형이 있다는 것을 보인다. (4)의 (i)은 Figure 12.24 에서 정사각형 모눈으로 그린 p4m 의 무늬와 같은 대상이다. 진술과 증명은 여기서 적은 것이다."
+  - ref: ishii-nolla-ueda-dimer-models
+    loc: "7 Wallpaper groups, p.22, Figure 7.1, p.23"
+    checked: original
+    note: "출처는 열일곱 종류마다 그것을 대칭의 군으로 갖는 다이머 모형이 있다고 적고 그림으로 하나씩 보인다. (2)의 끝 문장과 같은 발상이고, 여기서는 유한집합을 격자만큼 되풀이한 점으로 만든다."
+  - ref: kolbe-robins-ribbons
+    loc: "2 Definitions and Preliminaries, 2.1 Groups of isometries, p.3"
+    checked: original
+    note: "출처는 정사각형 넷이 꼭짓점마다 만나는 타일의 등거리변환의 군을 ∗244 (p4m)라고 적는다. (4)의 (i)이 그 꼭짓점의 무늬이다."
+  - ref: martelli-geometric-topology
+    loc: "3.3.3 Regular tessellations, p.87"
+    checked: original
+    note: "출처는 {3, 6}, {4, 4}, {6, 3}이 평면을 정삼각형, 정사각형, 정육각형으로 덮는 정칙 타일이라고 적는다. (4)의 (ii), (i), (iii)이 차례로 그 꼭짓점의 무늬이다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "5.6 Regular polyhedra and tessellations, p.30, Figure 16, p.31"
+    checked: original
+    note: "같은 세 정칙 타일 {3, 6}, {4, 4}, {6, 3}의 그림이 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

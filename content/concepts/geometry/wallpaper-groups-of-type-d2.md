@@ -14,6 +14,10 @@ sources:
     loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, Theorem 12.23, p.153"
     checked: original
     note: "pmm, pmg, pgg 의 이름과 점군, 격자의 모양이 표에 있고, cmm 은 c2mm 으로 적혀 있다. 표는 반사와 미끄럼 반사의 칸에 pmg 는 미끄럼 반사, pgg 는 둘 다라고 적는다. (3)에 의하면 pmg 에는 반사가 있고 pgg 에는 반사가 없으므로, 두 줄의 칸이 서로 바뀐 것으로 보인다. 출처는 정리를 증명 없이 진술한다. 여기의 진술은 그 가운데 점군의 원소가 넷인 부분이고, 증명과 (3), (4)의 계산은 여기서 적은 것이다."
+  - ref: martelli-geometric-topology
+    loc: "6.2.5 Geometrisation of orbifolds, p.164"
+    checked: original
+    note: "출처는 축이 서로 수직인 두 미끄럼 반사, (x, y)를 (x + 1, −y)로 보내는 것과 (−x, y + 1)로 보내는 것이 생성하는 군을 든다. 두 방향을 절반으로 줄이고 원점을 옮기면 pgg 이므로, 예시 'pgg의 두 미끄럼 반사'와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

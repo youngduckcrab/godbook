@@ -11,9 +11,9 @@ requires: [standard-inner-product, norm-in-inner-product-space, basis, linear-ma
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, p.151–152, Figure 12.21, p.153"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, p.151–152, Figure 12.21, p.153; 12.4 Exercises 7, p.155"
     checked: original
-    note: "출처는 대칭변환군이 같은 두 격자를 같은 것으로 본다고 적고, 칸의 모양으로 평행사변형, 직사각형, 정사각형, 마름모, 육각형 다섯을 들며 그림을 보인다. 다섯뿐이라는 것의 증명은 그 자리에 적지 않는다. 반례 '칸의 모양으로 유형을 정할 수 없다'는 한 격자에 기저가 여럿이라는 p.151 의 예와 같은 발상이다. 여기서는 전체 점군과 반사에 대한 꼴로 유형을 정의하고 증명한다."
+    note: "출처는 대칭변환군이 같은 두 격자를 같은 것으로 본다고 적고, 칸의 모양으로 평행사변형, 직사각형, 정사각형, 마름모, 육각형 다섯을 들며 그림을 보인다. 다섯뿐이라는 것의 증명은 그 자리에 적지 않는다. 반례 '칸의 모양으로 유형을 정할 수 없다'는 한 격자에 기저가 여럿이라는 p.151 의 예, 두 벡터 쌍이 같은 격자의 기저임을 보이라는 연습문제 7 과 같은 발상이다. 여기서는 전체 점군과 반사에 대한 꼴로 유형을 정의하고 증명한다."
   - ref: ishii-nolla-ueda-dimer-models
     loc: "4 Finite subgroups of GL(2, Z), Proposition 4.1, p.11–12"
     checked: original

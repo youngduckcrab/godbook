@@ -13,7 +13,7 @@ sources:
   - ref: kolbe-robins-ribbons
     loc: "2 Definitions and Preliminaries, 2.1 Groups of isometries, Table 1, p.4; Table 2, p.5"
     checked: original
-    note: "(1)–(4)는 Table 1 의 표시와 맞는다. Table 1 은 p11m 을 생성원 r, t 와 관계 r² = 1, rtr = t 로, p2mm 을 생성원 r₁, r₂, r₃, t 와 관계 r₁² = r₂² = r₃² = 1, (r₁r₂)² = (r₂r₃)² = 1, r₁r₃ = t 로 적는다. Table 2 는 같은 두 군을 자유곱 C₂ ∗ C_∞, C₂ ∗ C₂ ∗ C₂ 로 적는데, 거기에는 rtr = t 와 (r₁r₂)² = (r₂r₃)² = 1 에 해당하는 관계가 없다. (2)에 의해 p11m 은 아벨군이고, (4)에 의해 p2mm 에는 항등원이 아니면서 모든 원소와 교환되는 원소가 있다. 여기서는 Table 1 을 따른다. 진술의 묶음 (5), (6)과 모든 증명은 여기서 적은 것이다."
+    note: "(1)–(4)는 Table 1 의 표시와 맞는다. Table 1 은 p11m 을 생성원 r, t 와 관계 r² = 1, rtr = t 로, p2mm 을 생성원 r₁, r₂, r₃, t 와 관계 r₁² = r₂² = r₃² = 1, (r₁r₂)² = (r₂r₃)² = 1, r₁r₃ = t 로 적는다. Table 2 는 같은 두 군을 자유곱 C₂ ∗ C_∞, C₂ ∗ C₂ ∗ C₂ 로 적는데, 거기에는 rtr = t 와 (r₁r₂)² = (r₂r₃)² = 1 에 해당하는 관계가 없다. (2)에 의해 p11m 은 아벨군이고, (4)에 의해 p2mm 에는 항등원이 아니면서 모든 원소와 교환되는 원소가 있다. 여기서는 Table 1 을 따른다. Table 2 의 나머지 다섯 줄은 p1 과 p11g 를 C_∞ 로, p1m1, p2, p2mg 를 C₂ ∗ C₂ 로 적고, 이것은 (1), (3)과 맞는다. 예시 '위수가 2 인 두 원소로 생성되는 p2mg'는 Table 2 가 p2mg 를 반사 r 와 회전 q 로 적은 것과 같은 발상이다. 진술의 묶음 (5), (6)과 모든 증명은 여기서 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,13 @@ requires: [polar-form, standard-inner-product, basis, subgroup, lagrange-theorem
 proof: full
 sources:
   - ref: ishii-nolla-ueda-dimer-models
-    loc: "4 Finite subgroups of GL(2, Z), Proposition 4.1 의 증명, p.12"
+    loc: "4 Finite subgroups of GL(2, Z), Proposition 4.1, p.11, 그 증명, p.12"
     checked: original
-    note: "출처는 위수가 2 인 반사가 생성하는 GL(2, ℤ)의 부분군을 두 켤레류 R1, R2 로 나눈다. 고정되는 벡터와 부호가 바뀌는 벡터를 잡고, 둘이 기저가 아니면 두 계수가 모두 2분의 1 인 격자점이 있다는 계산이 (2)의 핵심이다. 출처는 정수행렬의 말로, 여기서는 격자와 직교행렬의 말로 적는다."
+    note: "출처는 위수가 2 인 반사가 생성하는 GL(2, ℤ)의 부분군을 두 켤레류 R1, R2 로 나눈다. 고정되는 벡터와 부호가 바뀌는 벡터를 잡고, 둘이 기저가 아니면 두 계수가 모두 2분의 1 인 격자점이 있다는 계산이 (2)의 핵심이다. 출처는 정수행렬의 말로, 여기서는 격자와 직교행렬의 말로 적는다. (7)의 두 행렬이 R1 과 R2 의 생성원이다."
+  - ref: judson-abstract-algebra
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, p.152, Figure 12.21, p.153"
+    checked: original
+    note: "출처는 격자를 칸의 모양으로 나누면서 직사각형과 마름모를 든다. 여기의 직사각 꼴과 마름모 꼴은 격자 하나가 아니라 격자와 반사행렬의 짝에 붙인 이름이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

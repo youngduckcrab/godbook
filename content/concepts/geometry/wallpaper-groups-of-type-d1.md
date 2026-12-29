@@ -14,6 +14,10 @@ sources:
     loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, Theorem 12.23, p.153"
     checked: original
     note: "pm, pg, cm 의 이름과 점군, 격자의 모양이 표에 있다. 표는 반사와 미끄럼 반사의 칸에 pm 은 반사, pg 는 미끄럼 반사, cm 은 둘 다라고 적는다. 여기의 정의로는 pm 에도 미끄럼 반사가 있지만 그 미끄럼 벡터는 모두 격자에 든다((3)의 (i)). 출처는 정리를 증명 없이 진술한다. 여기의 진술은 그 가운데 점군의 원소가 둘이고 반사가 있는 부분이고, 증명은 여기서 적은 것이다."
+  - ref: martelli-geometric-topology
+    loc: "3.4.8 Flat tori, p.96"
+    checked: original
+    note: "출처는 (x, y)를 (x + 1, y)로 보내는 τ 와 (1 − x, y + 1)로 보내는 η 가 생성하는 군으로 클라인 병을 만들고, τ 와 η² 이 생성하는 평행이동의 군의 지표가 2 라고 적는다. η 는 평행이동의 벡터가 아닌 (0, 1)만큼 나아가는 미끄럼 반사이므로 이 군은 pg 와 아핀 켤레이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,17 @@ requires: [basis, linear-independence, standard-inner-product, norm-in-inner-pro
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "4.4.3 Discrete groups, Example 4.4.7, p.130; Theorem 4.4.8, p.131"
+    loc: "4.4.3 Discrete groups, Example 4.4.7, p.130; Theorem 4.4.8, p.131; 3.4.8 Flat tori, Proposition 3.4.12 의 증명, p.95"
     checked: original
-    note: "출처는 모든 차원의 이산군이 지표가 유한한 아벨 부분군을 갖는다는 정리를 거쳐 평행이동 부분을 다룬다. 여기의 증명은 평면에서 회전행렬끼리 교환된다는 것만 쓰는 다른 증명이다. 반례 '공간의 나사 운동'은 Example 4.4.7 과 같은 발상이다."
+    note: "출처는 모든 차원의 이산군이 지표가 유한한 아벨 부분군을 갖는다는 정리를 거쳐 평행이동 부분을 다룬다. 여기의 증명은 그 정리를 쓰지 않고 평면에서 회전행렬끼리 교환된다는 것을 쓴다. Proposition 3.4.12 의 증명은 평면의 평행이동만으로 된 이산군을 계수로 나누어, 계수가 1 이면 몫공간이 콤팩트가 아니므로 격자라고 결론짓는다. 반례 '공간의 나사 운동'은 Example 4.4.7 과 같은 발상이다."
   - ref: judson-abstract-algebra
     loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, p.152"
     checked: original
     note: "출처는 평행이동 부분이 격자인 군만 다룬다. (4)가 그 경우이다."
+  - ref: kolbe-robins-ribbons
+    loc: "2 Definitions and Preliminaries, 2.1 Groups of isometries, Table 1, p.4"
+    checked: original
+    note: "표의 p11g 는 g² = t 인 원소 g 하나로 생성되고 t 는 평행이동이다. 예시 '발자국의 군'이 이 군이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

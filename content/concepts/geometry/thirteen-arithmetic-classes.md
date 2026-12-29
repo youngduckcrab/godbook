@@ -14,6 +14,10 @@ sources:
     loc: "4 Finite subgroups of GL(2, Z), Proposition 4.1 과 증명, p.11–12"
     checked: original
     note: "출처는 GL(2, ℤ)의 자명하지 않은 유한 부분군이 열두 개의 군 가운데 하나와 켤레라고 진술한다. 자명군을 더하면 여기의 열셋이다. 출처의 C2, C3, C4, C6, R1, R2 는 차례로 C2, C3, C4, C6, D1p, D1c 이고, 위수 4 인 두 이면체군은 D2p, D2c, 위수 6 인 두 이면체군은 D3b, D3a(출처의 위첨자 1, 2 의 순서), D8 과 D12 는 D4 와 D6 이다. 가장 짧은 벡터와 그것을 돌린 벡터로 기저를 잡는 길도 출처에 있다. 열셋이 서로 다르다는 증명은 여기서 적은 것이다. C1, D1p 같은 이름은 여기서 붙인 것이다."
+  - ref: judson-abstract-algebra
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, p.153"
+    checked: original
+    note: "표는 열일곱 벽지군마다 점군과 격자의 모양을 적는다. 점군과 격자의 모양의 짝은 열두 가지이고, 점군이 D1 이거나 D2 일 때 직사각형과 마름모로 갈리는 것이 여기의 p 와 c 의 구별이다. p3m1 과 p31m 은 표에서 한 줄에 있고, 여기서는 D3b 와 D3a 로 갈린다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,7 +11,7 @@ requires: [invertible-matrix, determinant-and-invertibility, determinant-of-prod
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, p.152"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, p.152, Table 12.22, p.153"
     checked: original
     note: "출처는 평행이동 부분군과 점군을 정의한 뒤 둘을 어떻게 합칠 수 있는지가 분류의 물음이라고 적고, 격자의 모양과 반사의 종류로 나눈 표를 준다. 합치는 방법을 점군에서 격자의 잉여류로 가는 함수로 적은 이 항목의 진술과 증명은 여기서 적은 것이다."
 status: reviewed

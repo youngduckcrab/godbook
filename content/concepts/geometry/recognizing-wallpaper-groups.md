@@ -11,9 +11,17 @@ requires: [order-of-an-element, plane-isometries-in-matrix-form, translation-lat
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, p.153; Theorem 12.23 아래 글, p.154"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, p.153; Theorem 12.23 아래 글, p.154; 12.4 Exercises, 16, 17, p.156"
     checked: original
-    note: "출처는 p.154에서 p3m1과 p31m을 세 겹 회전의 중심이 모두 반사축 위에 있는지로, p4m과 p4g를 네 겹 회전의 중심이 반사축 위에 있는지로 구별한다. 여기서는 그 두 판정을 모든 종류를 가르는 표로 넓혔다. 증명은 여기서 적은 것이다."
+    note: "출처는 p.154에서 p3m1과 p31m을 세 겹 회전의 중심이 모두 반사축 위에 있는지로, p4m과 p4g를 네 겹 회전의 중심이 반사축 위에 있는지로 구별한다. 여기서는 그 두 판정을 모든 종류를 가르는 표로 넓혔다. 반례 '중심 하나만 보고 p3m1 이라 하면'은 세 겹 회전의 중심을 모두 보라는 그 판정과 같은 발상이다. 연습문제 16, 17 은 그림으로 준 무늬의 벽지군을 찾으라고 한다. 증명은 여기서 적은 것이다."
+  - ref: ishii-nolla-ueda-dimer-models
+    loc: "7 Wallpaper groups, Table 7.1, p.22, Figure 7.1, p.23"
+    checked: original
+    note: "출처는 열일곱 종류를 오비폴드 기호로 적는다. 기호는 위수가 n 인 회전의 중심을, 반사축 n 개가 지나는 점이면 ∗ 의 뒤에, 그렇지 않으면 ∗ 의 앞에 적는다. ∗333 과 3∗3, ∗442 와 4∗2, ∗2222 와 2∗22 의 구별이 차례로 (1)의 표와 (2)에서 p3m1 과 p31m, p4m 과 p4g, pmm 과 cmm 의 구별이다."
+  - ref: martelli-geometric-topology
+    loc: "3.4.8 Flat tori, p.95–96"
+    checked: original
+    note: "(4)의 두 종류는 고정점 없이 작용하는 벽지군이다. 출처는 평행이동의 격자에서 원환면을, 평행이동 하나와 미끄럼 반사 하나가 생성하는 군에서 클라인 병을 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

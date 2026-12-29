@@ -11,9 +11,9 @@ requires: [polar-form, subset-of-finite-set, maximum-of-finite-set, floor-functi
 proof: full
 sources:
   - ref: ishii-nolla-ueda-dimer-models
-    loc: "4 Finite subgroups of GL(2, Z), Proposition 4.1 의 증명, p.11–12"
+    loc: "4 Finite subgroups of GL(2, Z), Proposition 4.1 과 증명, p.11–12"
     checked: original
-    note: "가장 짧은 벡터와 그것을 돌린 벡터가 ℤ-기저라는 발상과, 가장 짧은 벡터가 만드는 정사각형이나 육각형을 군이 보존한다는 것이 출처에 있다. 출처는 세 점 0, v, Av 가 만드는 삼각형 안에 다른 격자점이 없다고 적고, 여기서는 좌표를 반올림한 나머지의 길이를 어림한다."
+    note: "가장 짧은 벡터와 그것을 돌린 벡터가 ℤ-기저라는 발상과, 가장 짧은 벡터가 만드는 정사각형이나 육각형을 군이 보존한다는 것이 출처에 있다. 출처는 세 점 0, v, Av 가 만드는 삼각형 안에 다른 격자점이 없다고 적고, 여기서는 좌표를 반올림한 나머지의 길이를 어림한다. 가장 짧은 벡터가 위수 4 인 회전에서는 ±v, ±Av 이고 위수 3 인 회전에서는 ±v, ±Av, ±A²v 라는 (3), (4)의 (ii)도 출처의 증명에 있다. (6)의 표에서 R 의 두 행렬과 60도 회전의 행렬은 출처의 C4, C3, C6 의 생성원과 같다."
   - ref: judson-abstract-algebra
     loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, p.151–152"
     checked: original

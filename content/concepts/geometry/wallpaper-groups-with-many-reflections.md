@@ -11,9 +11,13 @@ requires: [plane-isometries-in-matrix-form, finite-rotation-groups-of-the-plane,
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, Theorem 12.23, p.153; Figure 12.24 과 그 아래 글, p.154"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, Theorem 12.23, p.153; Figure 12.24 와 그 아래 글, p.154"
     checked: original
-    note: "p3m1, p31m, p4m, p4g, p6m 의 이름과 점군, 격자의 모양이 표에 있고, 벽지군이 정확히 열일곱이라는 정리가 이어진다. 출처는 증명을 다른 책에 맡긴다. p.154 에서 p3m1 과 p31m 을 세 겹 회전의 중심이 모두 반사축 위에 있는지로, p4m 과 p4g 를 네 겹 회전의 중심이 반사축 위에 있는지로 구별한다. (5)가 그 말의 증명이다. (6)은 열일곱 모형으로 빠짐없다는 쪽만 진술한다. 증명은 모두 여기서 적은 것이다."
+    note: "p3m1, p31m, p4m, p4g, p6m 의 이름과 점군, 격자의 모양이 표에 있고, 벽지군이 정확히 열일곱이라는 정리가 이어진다. 출처는 증명을 다른 책에 맡긴다. p.154 에서 p3m1 과 p31m 을 세 겹 회전의 중심이 모두 반사축 위에 있는지로, p4m 과 p4g 를 네 겹 회전의 중심이 반사축 위에 있는지로 구별한다. (5)가 그 말의 증명이다. (6)은 열일곱 모형으로 빠짐없다는 것과 산술류가 다른 모형과는 아핀 켤레가 아니라는 것까지만 진술한다. 증명은 모두 여기서 적은 것이다."
+  - ref: martelli-geometric-topology
+    loc: "3.3.1 Triangles, p.83, Figure 3.6, p.84; 3.4.5 Triangle groups, p.92; 3.6.4 Hyperbolic, flat, and elliptic orbifolds, Example 3.6.12, p.105"
+    checked: original
+    note: "출처는 평면의 삼각형을 변마다 거듭 비추어 타일을 만들고, 그 반사들이 생성하는 삼각형 군을 다룬다. 세 각이 π/2, π/3, π/6 이거나 π/2, π/4, π/4 이거나 모두 π/3 인 경우가 차례로 p6m, p4m, p3m1 이다. 삼각형의 꼭짓점의 안정자가 모두 이면체군이라는 출처의 말은 (5)의 (i)과 맞는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

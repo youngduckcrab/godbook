@@ -11,9 +11,9 @@ requires: [finite-set, subset-of-finite-set, image-of-finite-set, number-of-func
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "1.5.2 Isometry group, Exercise 1.5.3, p.33; 1.5.3 Discrete groups, Proposition 1.5.8, p.34; 3.1.3 Discrete groups, Proposition 3.1.8, p.75; 4.4.3 Discrete groups, p.130"
+    loc: "1.5.1 Definitions, Exercise 1.5.3, p.33; 1.5.3 Discrete groups, Proposition 1.5.8, p.34; 3.1.3 Discrete groups, Proposition 3.1.8, p.75; 3.4.8 Flat tori, p.95; 4.4.3 Discrete groups, p.130"
     checked: original
-    note: "출처는 등거리변환 전체의 리 군에서 이산인 부분군을 이산군이라 하고, Proposition 1.5.8 에서 이것이 'properly discontinuous' 한 작용과 같다고 적는다. Exercise 1.5.3 은 그것을 콤팩트 집합 K 와 g(K)가 만나는 g 가 유한 개라는 조건과 잇는다. 여기서는 위상을 쓰지 않고 점 하나의 상을 세는 조건으로 정의한다. (1)의 (iv)가 출처의 조건에서 콤팩트 집합을 유계집합으로 바꾼 것이다. Proposition 3.1.8 은 쌍곡공간의 이산군에서 안정자가 유한하고 궤도가 이산이라는 명제이며, (2)는 그 유클리드 공간의 꼴이다."
+    note: "출처는 등거리변환 전체의 리 군에서 이산인 부분군을 이산군이라 하고, Proposition 1.5.8 에서 이것이 'properly discontinuous' 한 작용과 같다고 적는다. Exercise 1.5.3 은 그것을 콤팩트 집합 K 와 g(K)가 만나는 g 가 유한 개라는 조건과 잇는다. 여기서는 위상을 쓰지 않고 점 하나의 상을 세는 조건으로 정의한다. (1)의 (iv)가 출처의 조건에서 콤팩트 집합을 유계집합으로 바꾼 것이다. Proposition 3.1.8 은 쌍곡공간의 이산군에서 안정자가 유한하고 궤도가 이산이라는 명제이다. 유클리드 공간에서 안정자에 대한 것이 (2)이고 궤도에 대한 것이 (1)의 (v)이다. p.95 는 정수 벡터만큼의 평행이동 전체가 이산 부분군이라고 적는데, 이것은 (5)에서 벡터의 군이 ℤⁿ 인 경우이다."
   - ref: judson-abstract-algebra
     loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, p.152"
     checked: original

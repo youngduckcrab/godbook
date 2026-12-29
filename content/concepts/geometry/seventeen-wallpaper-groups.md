@@ -18,6 +18,10 @@ sources:
     loc: "7 Wallpaper groups, p.22"
     checked: original
     note: "출처는 벽지군이 몫 오비폴드의 미분동형류에 따라 17개의 류로 나뉜다고 적는다. 여기의 기준과 다르고, 두 기준이 같다는 것은 이 항목에서 다루지 않는다."
+  - ref: kolbe-robins-ribbons
+    loc: "2 Definitions and Preliminaries, 2.1 Groups of isometries, p.2"
+    checked: original
+    note: "출처는 콤팩트한 기본 영역을 갖는 유클리드 평면의 등거리변환의 이산군이 열일곱 벽지군 가운데 하나라고 증명 없이 적는다. 여기서는 콤팩트한 기본 영역 대신 일차독립인 두 평행이동으로 벽지군을 정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

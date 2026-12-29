@@ -11,13 +11,17 @@ requires: [linear-map-determined-by-basis, matrix-vector-product, matrix-of-a-li
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, p.152, Theorem 12.23, p.153, 그 아래 글, p.154"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, Theorem 12.23, p.153, 그 아래 글과 Historical Note, p.154"
     checked: original
-    note: "출처는 벽지군이 정확히 17개라고 적고 증명은 다른 책에 맡긴다. 여기서는 두 군을 같은 것으로 보는 기준으로 추상군의 동형과 아핀 켤레를 놓고, 두 기준이 같다는 것을 모든 차원에서 증명한다. 증명은 여기서 적은 것이다."
+    note: "출처는 벽지군이 정확히 17개라고 적고 증명은 다른 책에 맡긴다. 여기서는 두 군을 같은 것으로 보는 기준으로 추상군의 동형과 아핀 켤레를 놓고, 두 기준이 같다는 것을 모든 차원에서 증명한다. 증명은 여기서 적은 것이다. Historical Note 는 차원마다 결정학적 군이 유한 가지라는 것을 비베르바흐가 1910년에 증명했다고 적는다. 반례 '격자와 점군이 같지만 동형이 아닌 두 군'의 두 군은 Table 12.22 의 pm 과 pg 이고, 표에서도 두 줄은 점군과 격자의 모양이 같고 반사의 칸이 다르다."
   - ref: ishii-nolla-ueda-dimer-models
     loc: "7 Wallpaper groups, p.22"
     checked: original
     note: "출처는 벽지군을 몫 오비폴드의 미분동형류로 17개의 류로 나눈다고 적는다. 여기의 기준은 추상군의 동형과 아핀 켤레이고 오비폴드를 쓰지 않는다."
+  - ref: kolbe-robins-ribbons
+    loc: "2 Definitions and Preliminaries, 2.1 Groups of isometries, Table 1, p.4; Table 2, p.5"
+    checked: original
+    note: "Table 2 는 띠무늬군 p1 과 p11g 를 모두 무한순환군으로 적는다. 반례 '격자 조건이 없는 동형인 두 군'의 두 군이 이 둘이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

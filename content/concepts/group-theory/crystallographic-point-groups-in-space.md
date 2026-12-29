@@ -11,9 +11,9 @@ requires: [lattice-in-rn, translation-lattice-and-point-group, cyclic-and-dihedr
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, p.151–153; Historical Note, p.154"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, p.152; Historical Note, p.154"
     checked: original
-    note: "출처는 공간군의 점군과 평면의 결정학적 점군을 다루고, 역사 글에서 3차원의 공간군이 230가지라고 적는다. 여기의 정의는 격자를 지키는 직교행렬의 군으로 적은 것이고, 32개의 목록과 증명은 새로 적은 것이다."
+    note: "출처는 공간군의 점군과 평면의 결정학적 점군을 다루고, 역사 글에서 3차원의 공간군이 230가지라고 적는다. 여기의 정의는 격자를 지키는 직교행렬의 군으로 적은 것이고, 32개의 목록과 증명은 여기서 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 평행이동 전체가 격자를 이루는 E(2) 의 부분군을 다루고, 평행이동 부분군과 점군을 정하며, 앞의 것으로 나눈 몫군이 점군과 동형이라고 적는다. 여기서는 같은 조건을 모든 차원에서 쓴다. (3)과 (4)의 증명은 여기서 적은 것이다."
   - ref: martelli-geometric-topology
-    loc: "4.4.4 Crystallographic groups, p.132, Corollary 4.4.10, p.132"
+    loc: "4.4.4 Crystallographic groups, 첫머리의 정의, Proposition 4.4.9, Corollary 4.4.10, p.132"
     checked: original
-    note: "출처는 몫공간이 콤팩트인 이산군을 결정학적 군(crystallographic group)이라 하고, 그런 군에 지표가 유한하고 ℤⁿ 과 동형인 평행이동 부분군이 있다고 적는다. 여기서는 평행이동 벡터의 군이 격자라는 것을 정의로 삼는다. 두 정의가 같은 군을 가리키는지는 이 항목에서 다루지 않는다."
+    note: "출처는 몫공간이 콤팩트인 이산군을 결정학적 군(crystallographic group)이라 하고, 그런 군에 지표가 유한하고 ℤⁿ 과 동형인 평행이동 부분군이 있다고 적는다. (1)의 끝에서 P_G 가 유한군이라는 것에 해당하는 것이 Proposition 4.4.9 이다. 여기서는 평행이동 벡터의 군이 격자라는 것을 정의로 삼는다. 두 정의가 같은 군을 가리키는지는 이 항목에서 다루지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

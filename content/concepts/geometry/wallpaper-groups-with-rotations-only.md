@@ -11,9 +11,13 @@ requires: [plane-isometries-in-matrix-form, finite-rotation-groups-of-the-plane,
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, Theorem 12.23, p.153"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, Theorem 12.23, p.153, 그 아래 글, p.154"
     checked: original
-    note: "p1, p2, p3, p4, p6 의 이름과 점군, 격자의 모양, 반사도 미끄럼 반사도 없다는 것이 표에 있다. 출처는 정리를 증명 없이 진술하고 다른 책을 가리킨다. 여기의 진술은 그 정리 가운데 점군에 반사가 없는 부분이고, 증명과 (2)의 중심의 계산은 여기서 적은 것이다."
+    note: "p1, p2, p3, p4, p6 의 이름과 점군, 격자의 모양, 반사도 미끄럼 반사도 없다는 것이 표에 있다. 출처는 정리를 증명 없이 진술하고 p.154 에서 증명이 있는 다른 책을 가리킨다. 여기의 진술은 그 정리 가운데 점군에 반사가 없는 부분이고, 증명과 (2)의 중심의 계산은 여기서 적은 것이다."
+  - ref: martelli-geometric-topology
+    loc: "3.6.4 Hyperbolic, flat, and elliptic orbifolds, Example 3.6.12, Example 3.6.15, p.105"
+    checked: original
+    note: "Example 3.6.15 는 원환면 ℝ²/ℤ² 에서 (x, y)를 (−x, −y)로 보내는 등거리변환의 고정점이 넷이라고 적는다. (2)의 (i)에서 잉여류가 넷인 것이 이것이다. Example 3.6.12 의 몫 오비폴드에는 회전의 중심에서 오는 특이점이 셋 있다. 세 각이 π/2, π/3, π/6 이거나 π/2, π/4, π/4 이거나 모두 π/3 인 삼각형의 경우가 차례로 p6, p4, p3 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

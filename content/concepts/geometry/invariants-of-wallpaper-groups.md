@@ -11,9 +11,9 @@ requires: [order-of-an-element, group-isomorphism, euclidean-group, plane-isomet
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, p.153"
+    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, The Wallpaper Groups, Table 12.22, p.153; Theorem 12.23 아래 글, p.154"
     checked: original
-    note: "출처의 표는 17개의 벽지군마다 점군, 격자의 모양, 반사와 미끄럼 반사 가운데 무엇이 있는지를 적는다. 여기서는 셋째 칸 대신 반사가 있는 방향의 수를 세고, 이 수가 추상군의 불변량임을 증명한다. 증명은 여기서 적은 것이다."
+    note: "출처의 표는 17개의 벽지군마다 점군, 격자의 모양, 반사와 미끄럼 반사 가운데 무엇이 있는지를 적는다. 여기서는 반사와 미끄럼 반사의 칸 대신 반사가 있는 방향의 수를 세고, 이 수가 추상군의 불변량임을 증명한다. 증명은 여기서 적은 것이다. 표에서 p3m1 과 p31m, p4m 과 p4g 는 각각 한 줄에 있고, 출처는 p.154 에서 회전의 중심이 반사축 위에 있는지로 둘을 가른다. 반례 '반사 방향의 수만으로는 모자란다'의 p31m 과 p3m1 을 여기서는 산술류로 가른다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
