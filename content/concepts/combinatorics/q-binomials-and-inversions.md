@@ -11,9 +11,13 @@ requires: [mathematical-induction, integer-partition, increasing-listing-of-fini
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.4.1. Motivation, pp. 242–243; 4.4.3. Basic properties, Proposition 4.4.7 (a), (b), pp. 246–247, Example 4.4.8, p. 247; 5.3.1. Inversions and lengths, Definition 5.3.1, p. 282, Proposition 5.3.5, p. 284; 5.3.2. Lehmer codes, Proposition 5.3.5 의 증명, p. 291; A.4.4. V-permutations, Exercise A.4.4.3, p. 563"
+    loc: "4.4.1. Motivation, pp. 242–243; 4.4.3. Basic properties, Proposition 4.4.7 (a), (b), pp. 246–247, Example 4.4.8, p. 247; 5.3.1. Inversions and lengths, Definition 5.3.1, p. 282, Proposition 5.3.3 (c), p. 283, Example 5.3.4, Proposition 5.3.5, p. 284; 5.3.2. Lehmer codes, Proposition 5.3.5 의 증명, p. 291; A.4.4. V-permutations, Exercise A.4.4.3, p. 563"
     checked: original
-    note: "(3)은 출처 Proposition 4.4.7 (b)이다. 출처는 양변에 q^{1+2+⋯+k} 를 곱하지 않고 지수에서 뺀 꼴로 적는다. (1)의 h_1 ≤ ⋯ ≤ h_a 에 걸친 합은 Proposition 4.4.7 (a)의 꼴이다. 출처 4.4.1 은 분할의 영 그림의 아래 경계를 격자 경로로 보아 분할을 센다. (4)는 Proposition 5.3.5 이고, 출처는 역전의 수를 순열의 길이라 부르며 레머 부호의 전단사로 증명한다. 이 항목이 쓰는 역전표는 자리마다 앞쪽의 더 큰 값을 센다. Exercise A.4.4.3 은 처음 p 개의 값이 감소하고 나머지 값이 증가하는 순열을 역전의 수로 세는 합이 q-이항계수에 q^{k(k−1)/2} 을 곱한 것의 합과 같음을 묻는다. 예시 '다섯 개에서 두 개를 고른 부분집합의 합'의 다항식은 Example 4.4.8 의 셈과 같은 것이다."
+    note: "(3)은 출처 Proposition 4.4.7 (b)이다. 출처는 양변에 q^{1+2+⋯+k} 를 곱하지 않고 지수에서 뺀 꼴로 적는다. (1)의 h_1 ≤ ⋯ ≤ h_a 에 걸친 합은 Proposition 4.4.7 (a)의 꼴이다. 출처 4.4.1 은 분할의 영 그림의 아래 경계를 격자 경로로 보아 분할을 센다. (4)는 Proposition 5.3.5 이고, 출처는 역전의 수를 순열의 길이라 부르며 레머 부호의 전단사로 증명한다. 이 항목이 쓰는 역전표는 자리마다 앞쪽의 더 큰 값을 센다. Exercise A.4.4.3 은 처음 p 개의 값이 감소하고 나머지 값이 증가하는 순열을 역전의 수로 세는 합이 q-이항계수에 q^{k(k−1)/2} 을 곱한 것의 합과 같음을 묻는다. 예시 '다섯 개에서 두 개를 고른 부분집합의 합'의 다항식은 Example 4.4.8 의 셈과 같은 것이다. 첫 확인 질문에서 역전이 가장 많은 순열이 하나뿐이라는 것은 Proposition 5.3.3 (c)이고, 둘째 확인 질문은 Example 5.3.4 와 같은 셈이다."
+  - ref: kahle-stump-inversions-descents
+    loc: "2 Probability distributions from Coxeter group statistics, Theorem 2.3 의 식 (2.2), p.4"
+    checked: original
+    note: "유한 콕세터 군에서 역전의 수의 생성함수가 차수마다 1 + z + ⋯ 꼴의 다항식을 곱한 것이라는 진술이다. 대칭군의 경우가 (4)이다. 출처는 다른 문헌을 가리키고 증명을 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

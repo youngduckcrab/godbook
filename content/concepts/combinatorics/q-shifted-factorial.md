@@ -10,13 +10,13 @@ summary: "1 − a, 1 − aq, 1 − aq², … 를 n 개 곱한 것과 끝없이 �
 requires: [function, injective-surjective-bijective, prime-number, division-theorem, mathematical-induction, ring, ring-homomorphism, field, finite-products-in-a-commutative-ring, product-over-a-finite-set-in-a-commutative-ring, formal-power-series, invertible-formal-power-series, coefficientwise-limit, summable-family-of-power-series, formal-infinite-product, rescaling-substitution-of-power-series]
 sources:
   - ref: gasper-q-series-lecture-notes
-    loc: "1.2 The q-binomial theorem, (1.2.3), p. 2"
+    loc: "1.2 The q-binomial theorem, (1.2.3), p. 2, (1.2.7), p. 3"
     checked: original
-    note: "(a; q)_n 을 이름 q-shifted factorial 과 함께 정의하는 곳이다. 출처의 a, q 는 수이고 |q| < 1 로 놓는다. 이 항목의 q 는 부정원이고 무한곱은 형식적 무한곱이다."
+    note: "(a; q)_n 을 이름 q-shifted factorial 과 함께 정의하는 곳이다. 무한한 꼴은 (1.2.7)이 유한한 꼴의 극한으로 정한다. 출처의 a, q 는 수이고 |q| < 1 로 놓는다. 이 항목의 q 는 부정원이고 무한곱은 형식적 무한곱이다."
   - ref: afp-partitions-and-q-series
-    loc: "definition qpochhammer, Combinatorial_Q_Analogues/Q_Analogues.thy:893–903"
+    loc: "definition qpochhammer, Combinatorial_Q_Analogues/Q_Analogues.thy:893–903; qpochhammer_1_right, 같은 파일:940; qpochhammer_0_right, 같은 파일:949; qpochhammer_nat_add, 같은 파일:1093"
     checked: original
-    note: "'q-Pochhammer symbol' 이라는 이름으로 유한한 꼴을 체 위에서 정의한다. 출처는 n 이 음의 정수인 경우로도 넓힌다. 이 항목은 0 이상인 n 만 다룬다."
+    note: "'q-Pochhammer symbol' 이라는 이름으로 유한한 꼴을 체 위에서 정의한다. 출처는 n 이 음의 정수인 경우로도 넓힌다. 이 항목은 0 이상인 n 만 다룬다. 1093 행은 (1)의 첫 등식이고, 940 행과 949 행은 예시 '수를 넣은 유한한 꼴'에서 $Q = 1$과 $Q = 0$을 넣은 값이다."
   - ref: grinberg-introduction-to-algebraic-combinatorics
     loc: "3.11.8 Another example, Proposition 3.11.33, pp. 161–163"
     checked: original

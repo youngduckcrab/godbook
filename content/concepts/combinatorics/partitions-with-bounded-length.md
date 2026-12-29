@@ -11,13 +11,17 @@ requires: [injective-surjective-bijective, number-of-elements-is-unique, integer
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.1.1–4.1.2, Definition 4.1.3, p. 205, Proposition 4.1.7, pp. 207–208; 4.1.3, Theorem 4.1.10, pp. 211–212; 4.1.5 Partitions with a given largest part, Proposition 4.1.15, p. 216, Corollary 4.1.18, Theorem 4.1.19, pp. 218–219; Exercise A.3.4.11 (a)(b), p. 555"
+    loc: "4.1.1–4.1.2, Definition 4.1.3, p. 205, Example 4.1.4, p. 206, Proposition 4.1.7, pp. 207–209; 4.1.3, Theorem 4.1.10, pp. 211–212; 4.1.5 Partitions with a given largest part, Proposition 4.1.15, p. 216, Corollary 4.1.18, Theorem 4.1.19, pp. 218–219; 4.5 References, p. 274; Exercise A.3.4.11 (a)(b), p. 555"
     checked: original
-    note: "(1)은 Corollary 4.1.18 과 Theorem 4.1.19, (2)의 가장 큰 항에 관한 문장은 Proposition 4.1.15 의 진술이다. 출처도 영 그림을 뒤집어 증명한다. 출처는 길이가 k 인 n 의 분할의 개수를 p_k(n) 으로 쓴다. Proposition 4.1.7 의 (b), (c), (g)가 정의 바로 뒤에 적은 사실들이고 (e)가 (5)의 점화식이다. 208쪽은 (e)를 1 인 항이 있는지로 나누어 증명하는데, 둘째 확인 질문의 설명과 같다. Exercise A.3.4.11 의 두 등식의 k 번째 항에서 zᵏ 을 뺀 것이 (4)의 첫째 멱급수와 (2)의 멱급수이다."
+    note: "(1)은 Corollary 4.1.18 과 Theorem 4.1.19, (2)의 가장 큰 항에 관한 문장은 Proposition 4.1.15 의 진술이다. 출처도 영 그림을 뒤집어 증명한다. 출처는 길이가 k 인 n 의 분할의 개수를 p_k(n) 으로 쓴다. Proposition 4.1.7 의 (b), (c), (g)가 정의 바로 뒤에 적은 사실들이고 (e)가 (5)의 점화식이다. 207–209쪽은 (e)를 1 인 항이 있는지로 나누어 증명하는데, 둘째 확인 질문의 설명과 같다. Exercise A.3.4.11 의 두 등식의 k 번째 항에서 zᵏ 을 뺀 것이 (4)의 첫째 멱급수와 (2)의 멱급수이다. 274쪽이 적는 두 로저스–라마누잔 항등식의 왼쪽은 (4)의 (ii)와 (iii)의 멱급수를 모든 k 에 걸쳐 더한 것이다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "3.3 Partitions of Integers, pp. 61–62; Exercises 3.3, 5, 6, p. 62"
     checked: original
     note: "61쪽이 (5)의 점화식을 1 인 항이 있는지로 나누어 얻고, 61–62쪽이 켤레로 (2)의 가장 큰 항에 관한 문장을 말한다. 연습 5 는 (2)의 생성함수를 구하는 문제이고, 예시 '점화식으로 세기'의 여덟 수는 연습 6 이 채우라고 한 표의 줄이다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.7절의 Exercise 3.30, 1·3, pp.24–25"
+    checked: original
+    note: "두 문제가 무한곱을 a 의 거듭제곱으로 펴서 얻는 k번째 계수가, 부호를 빼면 (4)의 (i)의 멱급수와 (2)의 멱급수이다. 출처는 a 에 q 를 곱해 넣는 함수 등식으로 계수를 구하게 한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

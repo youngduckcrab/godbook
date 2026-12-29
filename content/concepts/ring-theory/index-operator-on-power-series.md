@@ -11,9 +11,9 @@ requires: [function, prime-number, mathematical-induction, group-homomorphism, i
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "3.6 Derivatives of FPSs, Definition 3.6.1, p. 90, Theorem 3.6.2, pp. 90–91; 3.7.5 The logarithmic derivative, Definition 3.7.12, pp. 106–107, Proposition 3.7.14–Corollary 3.7.16, p. 108; 4.1.6 Partition number vs. sums of divisors, pp. 219–223"
+    loc: "3.1.4 Example 4: Solving a recurrence, p. 26; 3.6 Derivatives of FPSs, Definition 3.6.1, p. 90, Theorem 3.6.2, pp. 90–91; 3.7.5 The logarithmic derivative, Definition 3.7.12, pp. 106–107, Proposition 3.7.14–Corollary 3.7.16, p. 108; 3.13 Limits of FPSs, Proposition 3.13.13, p. 188; 4.1.6 Partition number vs. sums of divisors, pp. 219–223"
     checked: original
-    note: "출처는 멱급수의 도함수 f′ 와 상수항이 1 인 f 의 로그 도함수 loder f = f′/f 를 쓴다. 이 항목의 연산자는 x 와 f′ 의 곱이다. (1)은 Theorem 3.6.2 의 합·상수배·곱·거듭제곱의 규칙, (3)은 Corollary 3.7.16, (4)는 유한 곱에 대한 Corollary 3.7.15 와, 출처가 221쪽에서 'By a simple limit argument'라는 말로 무한곱에 넓힌 등식에 해당한다. 이 항목은 인수의 상수항이 1 이라는 조건 대신 인수가 가역이라는 조건을 쓴다. 예시 '모든 인수가 1 − q^n 인 곱'의 계산은 출처 222쪽에 있다."
+    note: "출처는 멱급수의 도함수 f′ 와 상수항이 1 인 f 의 로그 도함수 loder f = f′/f 를 쓴다. 이 항목의 연산자는 x 와 f′ 의 곱이다. (1)은 Theorem 3.6.2 의 합·상수배·곱·거듭제곱의 규칙, 계수별 극한을 지킨다는 것은 Proposition 3.13.13, (3)은 Corollary 3.7.16, (5)는 Theorem 3.6.2 (h), (4)는 유한 곱에 대한 Corollary 3.7.15 와, 출처가 221쪽에서 'By a simple limit argument'라는 말로 무한곱에 넓힌 등식에 해당한다. 이 항목은 인수의 상수항이 1 이라는 조건 대신 인수가 가역이라는 조건을 쓴다. 예시 '모든 인수가 1 − q^n 인 곱'의 계산은 출처 222쪽에 있다. 예시 '모든 계수가 1 인 급수'의 등식은 출처 26쪽의 식 (19)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

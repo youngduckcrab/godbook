@@ -13,7 +13,7 @@ sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
     loc: "4.4. q-binomial coefficients, 4.4.6. Limits of q-binomial coefficients, Proposition 4.4.28 과 두 증명, pp. 269–273; A.3.4. q-binomial coefficients, Exercise A.3.4.9, p. 555"
     checked: original
-    note: "(2)의 (i)이 Proposition 4.4.28 이다. 출처는 극한을 n 의 분할 가운데 길이가 k 이하인 것의 개수를 계수로 갖는 멱급수로도 적는다. 첫째 증명은 곱 꼴의 분자가 1 로 가는 것을 쓰고, 둘째 증명은 상자에 드는 분할의 합이 길이가 k 이하인 분할의 합의 부분합이라는 것을 쓴다. 이 항목의 (1)의 (i)의 증명은 첫째 증명의 길을 유한한 차수의 비교로 적은 것이다. Exercise A.3.4.9 는 r > s > 0 인 정수에 대하여 위 번호가 rn + u, 아래 번호가 sn + v 인 q-이항계수의 극한을 묻는 문제로, (2)의 (ii)의 한 경우이다. 예시 '$k = 2$인 경우'의 다항식들은 270 쪽에 n = 6 까지 적혀 있다."
+    note: "(2)의 (i)이 Proposition 4.4.28 이다. 출처는 극한을 n 의 분할 가운데 길이가 k 이하인 것의 개수를 계수로 갖는 멱급수로도 적는다. 첫째 증명은 곱 꼴의 분자가 1 로 가는 것을 쓰고, 둘째 증명은 상자에 드는 분할의 합이 길이가 k 이하인 분할의 합의 부분합이라는 것을 쓴다. 이 항목의 (1)의 (i)의 증명은 첫째 증명의 길을 유한한 차수의 비교로 적은 것이다. Exercise A.3.4.9 는 r > s > 0 인 정수에 대하여 위 번호가 rn + u, 아래 번호가 sn + v 인 q-이항계수의 극한을 묻는 문제로, (2)의 (ii)의 한 경우이다. 예시 '$k = 2$인 경우'의 다항식들은 270 쪽에 n = 6 까지 적혀 있다. 269–270쪽은 보통의 이항계수에서는 n 을 키운 극한이 없다고 견주는데, 직관의 마지막 문단과 같은 말이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

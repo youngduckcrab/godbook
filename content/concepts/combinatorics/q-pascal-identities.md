@@ -11,13 +11,13 @@ requires: [mathematical-induction, number-of-elements-is-unique, integer-partiti
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.4.3. Basic properties, Proposition 4.4.7 (c), p. 247, Theorem 4.4.12, p. 254; A.3.4. q-binomial coefficients, Exercise A.3.4.1 (b), p. 552"
+    loc: "4.4.3. Basic properties, Proposition 4.4.7 (c), p. 247, p. 253, Theorem 4.4.12, pp. 254–256; A.3.4. q-binomial coefficients, Exercise A.3.4.1 (b), p. 552"
     checked: original
     note: "출처 Theorem 4.4.12 의 (a), (b)가 이 항목의 (1)의 (i), (ii)이다(출처는 n − 1 에서 n 으로, 이 항목은 n 에서 n + 1 로 적는다). 출처는 (a)를 {1, …, n} 의 원소 k 개인 부분집합에 걸친 합(Proposition 4.4.7 (b))에서 n 이 드는지로 나누어 증명하고, (b)를 연습문제로 남긴다. 이 항목은 분할의 첫 항으로 나누어 (i)을 얻고 대칭으로 (ii)를 얻는다. 지수가 음수가 되는 경우를 출처도 같은 항이 0 이라는 말로 설명한다. (3)은 Proposition 4.4.7 (c)이고, 출처의 증명은 같은 부분집합의 합에 1 을 넣는 것이다. 예시 '한 칸씩 채우는 표'의 $n = 5$, $k = 2$ 인 다항식은 Example 4.4.8 (p. 247)에 있다."
   - ref: afp-partitions-and-q-series
-    loc: "qbinomial_1_left, Combinatorial_Q_Analogues/Q_Analogues.thy:519; qbinomial_rec1, 같은 파일:609"
+    loc: "fun qbinomial, Combinatorial_Q_Analogues/Q_Analogues.thy:509; qbinomial_1_left, 같은 파일:519; qbinomial_rec1, 같은 파일:609; qbinomial_rec4, 같은 파일:646"
     checked: original
-    note: "형식 증명은 (1)의 (ii)의 점화식을 q-이항계수의 정의로 삼는다. (2)가 이 항목의 정의와 그 정의를 잇는다. 519 행은 (3)이다."
+    note: "형식 증명은 (1)의 (ii)의 점화식을 q-이항계수의 정의로 삼는다. (2)가 이 항목의 정의와 그 정의를 잇는다. 519 행은 (3)이다. 646 행은 둘째 확인 질문 '두 점화식을 빼면 무엇이 나오는가?'의 등식을 몫의 꼴로 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

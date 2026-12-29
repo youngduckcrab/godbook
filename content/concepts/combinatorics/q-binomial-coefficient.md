@@ -10,13 +10,21 @@ summary: 항이 k 개 이하이고 가장 큰 항이 n − k 이하인 분할을
 requires: [injective-surjective-bijective, subset-of-finite-set, number-of-functions, well-ordering-principle, even-and-odd, integer-partition, young-diagram, ring-basic-properties, ring-homomorphism, ring-examples, laws-of-exponents, finite-products-in-a-commutative-ring, sum-over-a-finite-set-in-an-abelian-group, polynomial-ring, degree-of-a-polynomial, evaluation-homomorphism, formal-power-series, integers-modulo-n]
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.4.2. Definition, Definition 4.4.3, Remark 4.4.5, Example 4.4.6, pp. 245–246; 4.4.3. Basic properties, Propositions 4.4.9–4.4.10, p. 253, Convention 4.4.11, p. 254, Proposition 4.4.18, p. 259; A.3.4. q-binomial coefficients, Exercises A.3.4.1, A.3.4.3, p. 552"
+    loc: "4.4.2. Definition, Definition 4.4.3, Remark 4.4.5, Example 4.4.6, pp. 245–246; 4.4.3. Basic properties, Propositions 4.4.9–4.4.10, p. 253, Convention 4.4.11, p. 254, Proposition 4.4.18, p. 259; A.3.4. q-binomial coefficients, Exercises A.3.4.1, A.3.4.3, p. 552, Exercise A.3.4.4, pp. 553–554; 4.4.6. Limits of q-binomial coefficients, p. 270"
     checked: original
-    note: "출처 Definition 4.4.3 은 가장 큰 항이 n − k 이하이고 길이가 k 이하인 분할 λ 에 걸친 q^{|λ|} 의 합으로 정의하고, 아무 환의 원소 a 를 q 에 넣은 값을 아래첨자 a 로 쓴다. 이 항목의 정의와 같다. 출처는 다항식 자신에도 아래첨자 q 를 붙이고, 이 항목은 붙이지 않는다. (2)는 Propositions 4.4.9, 4.4.10 과 Example 4.4.6 (b), (3)은 Proposition 4.4.18, (4)는 Exercise A.3.4.3 의 (a), (b)이다. 출처는 Proposition 4.4.10 과 4.4.18 의 증명을 Exercise A.3.4.1 의 (a), (e)로 남긴다. (5)의 다항식과 여섯 분할의 목록은 Example 4.4.6 (a)에 있다. Remark 4.4.5 와 Exercise A.3.4.4 는 n 이 음수인 경우로 넓히는 것을 다룬다. 이 항목은 n ≥ 0 만 다룬다."
+    note: "출처 Definition 4.4.3 은 가장 큰 항이 n − k 이하이고 길이가 k 이하인 분할 λ 에 걸친 q^{|λ|} 의 합으로 정의하고, 아무 환의 원소 a 를 q 에 넣은 값을 아래첨자 a 로 쓴다. 이 항목의 정의와 같다. 출처는 다항식 자신에도 아래첨자 q 를 붙이고, 이 항목은 붙이지 않는다. (2)는 Propositions 4.4.9, 4.4.10 과 Example 4.4.6 (b), (3)은 Proposition 4.4.18, (4)는 Exercise A.3.4.3 의 (a), (b)이다. 출처는 Proposition 4.4.10 과 4.4.18 의 증명을 Exercise A.3.4.1 의 (a), (e)로 남긴다. (5)의 다항식과 여섯 분할의 목록은 Example 4.4.6 (a)에 있다. Remark 4.4.5 와 Exercise A.3.4.4 는 n 이 음수인 경우로 넓히는 것을 다룬다. 이 항목은 n ≥ 0 만 다룬다. 예시 '세로 두 칸, 가로 네 칸인 상자의 분할 세기'의 다항식은 270쪽의 목록에 있다."
   - ref: afp-partitions-and-q-series
-    loc: "qbinomial_0_left, Combinatorial_Q_Analogues/Q_Analogues.thy:528; coeff_0_gauss_poly, 같은 파일:768; degree_gauss_poly, 같은 파일:814"
+    loc: "qbinomial_0_left, Combinatorial_Q_Analogues/Q_Analogues.thy:528; qbinomial_symmetric, 같은 파일:603; coeff_0_gauss_poly, 같은 파일:768; degree_gauss_poly, 같은 파일:814"
     checked: original
-    note: "형식 증명은 체의 원소 q 에서의 값 qbinomial q n k 를 점화식으로 정의하고, 다항식 gauss_poly n k 를 따로 둔다. 528 행은 확인 질문 'q 자리에 0을 넣으면 값은 얼마인가?'의 답과 같은 등식이고, 768 행은 (4)에서 상수항이 1 이라는 것, 814 행은 (4)의 차수이다."
+    note: "형식 증명은 체의 원소 q 에서의 값 qbinomial q n k 를 점화식으로 정의하고, 다항식 gauss_poly n k 를 따로 둔다. 528 행은 확인 질문 'q 자리에 0을 넣으면 값은 얼마인가?'의 답과 같은 등식이고, 768 행은 (4)에서 상수항이 1 이라는 것, 814 행은 (4)의 차수이다. 603 행은 (3)을 |q| ≠ 1 인 q 에서 적은 것이다."
+  - ref: etingof-lie-groups
+    loc: "47.1. Grassmannians, p. 245, Proposition 47.1, p. 246"
+    checked: original
+    note: "영 그림이 m × n 직사각형에 드는 분할을 칸의 개수로 나누어 센 다항식을 Gaussian binomial coefficients 라 부른다. 이 항목의 정의와 같은 다항식이다. 출처는 이것을 그라스만 다양체의 베티 수로 얻는다."
+  - ref: gasper-q-series-lecture-notes
+    loc: "1.3 Related formulas, (1.3.4), p. 6"
+    checked: original
+    note: "출처는 q-이항계수를 (q; q)_n 의 몫으로 정의한다. 이 항목의 정의와 같다는 것은 q-이항계수의 곱셈 공식의 (3)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -17,7 +17,11 @@ sources:
   - ref: prasad-introduction-to-schur-polynomials
     loc: "16 Giambelli's Identity, Definition 16.1, p. 24"
     checked: original
-    note: "칸 (i, i) 가 영 그림에 드는 가장 큰 i 를 더피 랭크(Durfee rank)라 하는데, 이 항목의 dur(λ) 와 같은 수이다. 출처는 그것으로 프로베니우스 좌표를 정한다."
+    note: "칸 (i, i) 가 영 그림에 드는 가장 큰 i 를 더피 랭크(Durfee rank)라 하는데, 이 항목의 dur(λ) 와 같은 수이다. 출처는 그것으로 프로베니우스 좌표를 정한다. 켤레 분할의 프로베니우스 좌표는 두 열을 맞바꾼 것이라고도 적는데, 여기서 (1)의 dur(λ′) = dur(λ)를 읽을 수 있다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.7절의 Exercise 3.30, 4, p.25"
+    checked: original
+    note: "(4)에서 z = 1 인 등식을 묻는 문제이다. 출처는 무한곱을 a 의 거듭제곱으로 편 두 등식을 곱하고 세 겹 곱 항등식을 써서 증명하게 한다. 이어서 지수가 제곱수이므로 분할의 개수의 표를 만들 때 몇 항만 쓰면 된다고 적는데, 직관의 마지막 문단과 같은 말이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

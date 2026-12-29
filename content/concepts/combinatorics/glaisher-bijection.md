@@ -11,13 +11,13 @@ requires: [injective-surjective-bijective, bijective-iff-inverse-is-a-function, 
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.1.4 Odd parts and distinct parts, Theorem 4.1.14, Second proof, pp. 214–215; Exercise A.3.1.6, p. 549"
+    loc: "4.1.4 Odd parts and distinct parts, Theorem 4.1.14, Second proof, pp. 214–215; Exercise A.3.1.6, p. 549; 3.14 Laurent power series, Theorem 3.14.2, p. 190"
     checked: original
-    note: "(4)의 첫 문장은 Exercise A.3.1.6 의 진술이다(그 문제는 d 가 양의 정수라고만 둔다). 215쪽은 d = 2 일 때 홀수인 항 k 의 개수를 이진법으로 쓰고 2ⁱk 를 자릿수만큼 넣는 전단사를 적는다. (3)은 그것을 d 진 자릿수로 바꾼 것이다."
+    note: "(4)의 첫 문장은 Exercise A.3.1.6 의 진술이다(그 문제는 d 가 양의 정수라고만 둔다). 215쪽은 d = 2 일 때 홀수인 항 k 의 개수를 이진법으로 쓰고 2ⁱk 를 자릿수만큼 넣는 전단사를 적는다. (3)은 그것을 d 진 자릿수로 바꾼 것이다. 214쪽은 같은 항을 둘씩 합치고 짝수인 항을 반으로 쪼개는 과정으로 같은 전단사를 적는데, 직관의 설명과 같다. (2)에서 d = 2 인 경우가 Theorem 3.14.2 이다."
   - ref: mathlib4-integer-partitions
-    loc: "Combinatorics/Enumerative/Partition/Glaisher.lean, theorem card_restricted_eq_card_countRestricted, 156행"
+    loc: "Combinatorics/Enumerative/Partition/Glaisher.lean, theorem card_restricted_eq_card_countRestricted, 156행, theorem card_odds_eq_card_distincts, 161행"
     checked: original
-    note: "(4)의 첫 문장과 같은 진술이다. 라이브러리의 증명은 생성함수를 비교한다."
+    note: "(4)의 첫 문장과 같은 진술이다. 라이브러리의 증명은 생성함수를 비교한다. 161행은 거기에 d = 2 를 넣은 것이고 (5)의 개수에 관한 부분이다."
   - ref: afp-partitions-and-q-series
     loc: "theorem Euler_partition_theorem, Euler_Partition/Euler_Partition.thy:466"
     checked: original

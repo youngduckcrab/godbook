@@ -11,17 +11,21 @@ requires: [set, subset, function, injective-surjective-bijective, finite-set, nu
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.1 Partition basics, 4.1.1–4.1.3, Definition 4.1.1, Definition 4.1.3, pp. 205–206, Theorem 4.1.8, Example 4.1.9, pp. 209–211, Theorem 4.1.10, pp. 211–212, Theorem 4.1.11, p. 213; Exercise A.3.1.6, p. 549"
+    loc: "4.1 Partition basics, 4.1.1–4.1.3, Definition 4.1.1, Definition 4.1.3, p. 205, Example 4.1.4, p. 206, Theorem 4.1.8, Example 4.1.9, pp. 209–211, Theorem 4.1.10, pp. 211–212, Theorem 4.1.11, p. 213; 3.11.8 Another example, p. 163; Exercise A.3.1.6, p. 549; Exercise A.3.4.11, pp. 555–556"
     checked: original
-    note: "(2)는 Theorem 4.1.8, (3)의 (i)은 Theorem 4.1.11, (ii)는 Theorem 4.1.10 과 같은 진술이다. 출처는 pt(n) 을 p(n) 으로 쓴다. 출처의 증명은 기하급수들의 무한곱을 전개한 뒤 분할과 유한한 받침을 갖는 열을 맞추는 것으로, 이 항목의 증명과 같은 길이다. 206쪽의 표에 n = 0 부터 14 까지의 값과 n = 100 의 값이 있다."
+    note: "(2)는 Theorem 4.1.8, (3)의 (i)은 Theorem 4.1.11, (ii)는 Theorem 4.1.10 과 같은 진술이다. 출처는 pt(n) 을 p(n) 으로 쓴다. 출처의 증명은 기하급수들의 무한곱을 전개한 뒤 분할과 유한한 받침을 갖는 열을 맞추는 것으로, 이 항목의 증명과 같은 길이다. 206쪽의 표에 n = 0 부터 14 까지의 값이 있고, n = 100 의 값은 표 아래의 문장에 있다. 항이 서로 다른 분할의 생성함수((3)의 (iii)에서 A 가 자연수 전체인 경우)는 163쪽의 식 (131)이다. (4)의 두 무한곱은 Exercise A.3.4.11 이 급수로 펴는 것이다. Exercise A.3.1.6 의 둘째 개수가 (5)의 것이다. 예시 '길이로 나누어 센 5의 분할'의 다섯 수는 Example 4.1.4 에 있다."
   - ref: mathlib4-integer-partitions
-    loc: "Combinatorics/Enumerative/Partition/GenFun.lean, def genFun, 59행, theorem hasProd_genFun, 175행"
+    loc: "Combinatorics/Enumerative/Partition/GenFun.lean, def genFun, 59행, theorem hasProd_genFun, 175행; Combinatorics/Enumerative/Partition/Glaisher.lean, theorem card_restricted_eq_card_countRestricted, 156행"
     checked: original
-    note: "(1)은 이 정리와 같은 꼴이다. 라이브러리는 항 k 가 m 번 나온 것의 무게 f k m 을 항마다 곱한 값을 분할에 걸쳐 더한 것을 genFun f 로 정의하고, 그것이 무한곱임을 보인다. 무한곱을 위상으로 정의하는 점이 다르다."
+    note: "(1)은 이 정리와 같은 꼴이다. 라이브러리는 항 k 가 m 번 나온 것의 무게 f k m 을 항마다 곱한 값을 분할에 걸쳐 더한 것을 genFun f 로 정의하고, 그것이 무한곱임을 보인다. 무한곱을 위상으로 정의하는 점이 다르다. Glaisher.lean 의 156행은 (5)의 분할, 곧 같은 항이 정해진 개수보다 적게 나오는 분할을 세는 정리를 생성함수로 증명한다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "3.3 Partitions of Integers, pp. 59–60, Example 3.3.3, p. 60, Exercises 3.3, p. 62"
+    loc: "3.3 Partitions of Integers, pp. 59–61, Example 3.3.3, p. 60, Exercises 3.3, p. 62"
     checked: original
-    note: "(2)의 등식을 인수마다 항을 하나씩 고르는 말로 설명한다. 항이 서로 다른 분할과 항이 모두 홀수인 분할의 생성함수가 60쪽에, 항이 서로 다른 홀수나 짝수인 분할의 생성함수를 구하는 문제가 연습 2, 3 에 있다. 예시 '항이 3 이하인 분할'은 이 책이 pt(8) 을 구할 때 곱을 펴는 계산과 같은 방법이다."
+    note: "(2)의 등식을 인수마다 항을 하나씩 고르는 말로 설명한다. 항이 서로 다른 분할과 항이 모두 홀수인 분할의 생성함수가 60쪽에, 항이 서로 다른 홀수나 짝수인 분할의 생성함수를 구하는 문제가 연습 2, 3 에 있다. 예시 '항이 3 이하인 분할'은 이 책이 pt(8) 을 구할 때 곱을 펴는 계산과 같은 방법이다. 예시 '길이로 나누어 센 5의 분할'의 다섯 수는 61쪽 표의 다섯째 줄이다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "An Application of Generating Functions: Partitions of Integers, source/s_genfunction_partitions-integer.ptx:6–41; Exercises, source/s_genfunction_exercises.ptx:282"
+    checked: original
+    note: "6행이 분할의 개수를 정의하고 38–41행이 (2)의 무한곱을 1 의 개수, 2 의 개수, … 를 고르는 말로 얻는다. 직관과 같은 설명이다. 282행은 모든 항이 짝수인 분할의 생성함수를 묻는 문제로, (3)의 (i)에서 A 가 짝수 전체인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처 Exercise A.3.4.8 의 (b)가 (1), (a)가 (2)이다(출처의 a, b, n, k 가 이 항목의 m, n, K, i 이다). 출처는 증명을 연습문제로 남기고, 지수가 음수가 되는 항은 q-이항계수가 0 이라고 덧붙인다. 이 항목은 합의 범위를 q-이항계수가 0 이 아닌 i 로 줄여 음의 지수가 나오지 않게 한다. Exercise A.6.1.5 (c)는 대칭다항식의 등식에 q 의 거듭제곱을 넣어 q-이항계수의 등식을 얻으라는 열린 물음이다."
   - ref: afp-partitions-and-q-series
-    loc: "qvandermonde, Combinatorial_Q_Analogues/Q_Binomial_Identities.thy:232"
+    loc: "qvandermonde, Combinatorial_Q_Analogues/Q_Binomial_Identities.thy:232; qbinomial_square_sum, 같은 파일:375"
     checked: original
-    note: "형식 증명의 진술은 노름이 있는 체의 원소 q 가 |q| ≠ 1 일 때의 (1)이고, 증명은 이 항목처럼 인수가 m + n 개인 곱을 둘로 나누어 계수를 견준다."
+    note: "형식 증명의 진술은 노름이 있는 체의 원소 q 가 |q| ≠ 1 일 때의 (1)이고, 증명은 이 항목처럼 인수가 m + n 개인 곱을 둘로 나누어 계수를 견준다. 375 행은 같은 조건에서 (4)이고, (1)에서 두 수를 같게 두고 대칭으로 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

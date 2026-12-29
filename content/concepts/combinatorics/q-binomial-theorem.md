@@ -18,6 +18,18 @@ sources:
     loc: "qbinomial_theorem, Combinatorial_Q_Analogues/Q_Binomial_Identities.thy:15; qbinomial_theorem', 같은 파일:59"
     checked: original
     note: "15 행이 (2)의 첫 등식이고 59 행이 그 부호를 바꾼 꼴이다. 형식 증명도 n 에 대한 귀납이다."
+  - ref: grinberg-reiner-hopf-algebras-in-combinatorics
+    loc: "4.9. The Hall algebra, 식 (4.9.3), p. 136, 식 (4.9.5), p. 137"
+    checked: original
+    note: "식 (4.9.3)이 n ≥ 1 인 (3)의 등식이고, 식 (4.9.5)가 (1)에서 인수마다 두 항의 자리를 바꾸고 부호를 붙인 꼴이다. 출처는 뒤의 것에 1 을 넣어 앞의 것을 얻는데, 이 항목이 (3)을 얻는 방법과 같다."
+  - ref: etingof-lie-groups
+    loc: "47.1. Grassmannians, 식 (47.1), p. 246"
+    checked: original
+    note: "(4)의 (iii)과 같은 전개를 무한합으로 적고 q-이항정리라 부른다. 증명은 Exercise 47.2 로 남긴다."
+  - ref: cohen-introduction-modular-forms
+    loc: "3.7절의 Exercise 3.30, 1, pp.24–25"
+    checked: original
+    note: "첫 확인 질문의 곱을 인수가 끝없이 이어지는 경우로 바꾼 전개를 묻는 문제이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

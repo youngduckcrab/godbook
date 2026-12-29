@@ -13,11 +13,15 @@ sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
     loc: "4.4.5. Counting subspaces of vector spaces, Theorem 4.4.24, p. 263, Lemmas 4.4.25–4.4.27, pp. 264–267, Theorem 4.4.24 의 증명, pp. 267–269; A.3.4. q-binomial coefficients, Exercise A.3.4.12, p. 556"
     checked: original
-    note: "(2)는 출처 Theorem 4.4.24, (1)은 Lemma 4.4.26 이다. 출처의 증명도 일차독립인 열을 그 생성으로 나누어 세며, 덧붙인 열이 일차독립일 조건을 Lemma 4.4.25, 섬유의 크기가 같은 함수로 세는 것을 Lemma 4.4.27 로 둔다. (3)은 (1)에서 k = n 인 경우이고, 출처 Exercise A.3.4.12 (b)는 계수가 k 인 행렬 전체의 개수를 묻는다. 그 식에 두 크기와 k 를 모두 n 으로 두면 (3)이다."
+    note: "(2)는 출처 Theorem 4.4.24, (1)은 Lemma 4.4.26 이다. 출처의 증명도 일차독립인 열을 그 생성으로 나누어 세며, 덧붙인 열이 일차독립일 조건을 Lemma 4.4.25, 섬유의 크기가 같은 함수로 세는 것을 Lemma 4.4.27 로 둔다. (3)은 (1)에서 k = n 인 경우이고, 출처 Exercise A.3.4.12 (b)는 계수가 k 인 행렬 전체의 개수를 묻는다. 그 식에 두 크기와 k 를 모두 n 으로 두면 (3)이다. 부분집합의 개수와 견주는 말은 263쪽에 있다."
   - ref: nica-spectral-graph-theory
-    loc: "5절 Finite fields 의 Projective combinatorics, Proposition 5.6 과 그 증명, p.25, Theorem 5.9, p.27"
+    loc: "5절 Finite fields 의 Projective combinatorics, Proposition 5.6 과 그 증명, p.25, Proposition 5.8, p.26; Incidence graphs, Theorem 5.9, p.27"
     checked: original
-    note: "출처 Proposition 5.6 은 k차원 부분공간의 개수를 일차독립인 열의 개수의 몫으로 적고 그것을 q-이항계수라 부른다. (1)과 (2)이다. 출처의 q 는 체의 원소의 개수이다. Theorem 5.9 의 m 은 예시 '1차원 부분공간의 개수'의 수이다."
+    note: "출처 Proposition 5.6 은 k차원 부분공간의 개수를 일차독립인 열의 개수의 몫으로 적고 그것을 q-이항계수라 부른다. (1)과 (2)이다. 출처의 q 는 체의 원소의 개수이다. Theorem 5.9 의 m 은 예시 '1차원 부분공간의 개수'의 수이다. 26쪽은 (4)를 q-이항계수의 대칭으로 설명한 뒤, 스칼라곱에 대해 W 와 수직인 벡터 전체를 W 에 대응시키면 두 차원의 부분공간이 짝지어진다는 것(Proposition 5.8)으로 다시 설명한다."
+  - ref: grinberg-reiner-hopf-algebras-in-combinatorics
+    loc: "4.9. The Hall algebra, p. 136"
+    checked: original
+    note: "유한체 위의 벡터공간의 k차원 부분공간의 개수가 q-이항계수라는 사실을 (q; q) 들의 몫으로 적어 쓴다. 증명은 다른 책을 가리킨다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

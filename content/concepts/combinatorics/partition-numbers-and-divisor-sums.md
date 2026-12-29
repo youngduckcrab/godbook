@@ -11,13 +11,13 @@ requires: [injective-surjective-bijective, number-of-elements-is-unique, divisib
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.1.6 Partition number vs. sums of divisors, Theorem 4.1.20, pp. 219–222, Theorem 4.1.21, p. 223; Exercise A.3.1.11, p. 551"
+    loc: "4.1.6 Partition number vs. sums of divisors, Theorem 4.1.20, pp. 219–223, Theorem 4.1.21, pp. 223–224; 4.3.4, 식 (155), p. 238; Exercise A.3.1.11, p. 551"
     checked: original
-    note: "(3)은 Theorem 4.1.20, (2)는 Theorem 4.1.21 의 진술이다. 출처는 생성함수의 로그 도함수로 증명하고, 생성함수를 쓰지 않는 증명은 Exercise A.3.1.11 로 남긴다. 219쪽에 n = 3 의 셈이 있다."
+    note: "(3)은 Theorem 4.1.20, (2)는 Theorem 4.1.21 의 진술이다. 출처는 생성함수의 로그 도함수로 증명하고, 생성함수를 쓰지 않는 증명은 Exercise A.3.1.11 로 남긴다. (4)의 등식은 220–223쪽의 증명이 도함수에 x 를 곱한 꼴로 얻고 238쪽이 식 (155)로 다시 적는다. 219쪽에 n = 3 의 셈과 약수의 합의 표가 있고, 223쪽은 홀수인 약수와 짝수인 약수의 합을 예로 든다."
   - ref: nathanson-erdos-partitions
     loc: "1 Asymptotic formulas for partition functions, p. 2"
     checked: original
-    note: "(2)의 증명 가운데에 나오는, 자연수의 쌍 위에서 더한 꼴의 등식을 A 가 자연수 전체인 경우에 쓴다. 이 논문은 그 등식을 증명 없이 적는다."
+    note: "(2)의 증명 가운데에 나오는, 자연수의 쌍 위에서 더한 꼴의 등식을 A 가 자연수 전체인 경우에 쓴다. 이 논문은 그 등식을 증명 없이 적는다. 모든 항이 A 에 속하는 분할의 개수 p_A(n)도 이 쪽에서 정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

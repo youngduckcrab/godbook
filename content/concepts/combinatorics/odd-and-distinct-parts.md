@@ -11,17 +11,17 @@ requires: [injective-surjective-bijective, even-and-odd, integer-partition, form
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.1.4 Odd parts and distinct parts, Definition 4.1.12, p. 213, Example 4.1.13, Theorem 4.1.14, pp. 214–215; 3.11, Proposition 3.11.33, Theorem 3.11.34, pp. 161–164; 6.2.2, pp. 341–342"
+    loc: "4.1.4 Odd parts and distinct parts, Definition 4.1.12, p. 213, Example 4.1.13, Theorem 4.1.14, pp. 214–215; 3.11, Proposition 3.11.33, Theorem 3.11.34, Example 3.11.35, pp. 161–165; 6.2.2, pp. 341–342; Exercise A.3.1.8 (c)(d), p. 549"
     checked: original
-    note: "(1)은 Theorem 4.1.14 와 Theorem 3.11.34 의 진술이고, 이 항목의 증명은 출처가 3.11절에서 한 생성함수의 증명과 같은 길이다. 출처의 214쪽은 같은 항을 둘씩 합치는 전단사 증명을, 341쪽은 포함배제로 하는 셋째 증명을 준다. Example 4.1.13 은 n = 7 의 두 목록이다."
+    note: "(1)은 Theorem 4.1.14 와 Theorem 3.11.34 의 진술이고, 이 항목의 증명은 출처가 3.11절에서 한 생성함수의 증명과 같은 길이다. 출처의 214쪽은 같은 항을 둘씩 합치는 전단사 증명을, 341쪽은 포함배제로 하는 셋째 증명을 준다. Example 4.1.13 은 n = 7 의 두 목록이다. Example 3.11.35 는 n = 6 의 두 목록이다. Exercise A.3.1.8 의 (c), (d)는 두 분할을 길이와 교대합으로 더 잘게 나누어 센 등식에서 (1)을 다시 얻게 한다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "3.3 Partitions of Integers, Example 3.3.4, p. 60"
+    loc: "3.3 Partitions of Integers, Example 3.3.4, p. 60; Exercises 3.3, 3, p. 62"
     checked: original
-    note: "Example 3.3.4 가 n = 6 의 두 목록을 적고, 이어서 모든 n 에서 두 개수가 같다는 것을 두 생성함수의 인수를 약분해 보인다. 직관의 약분과 같은 계산이다."
+    note: "Example 3.3.4 가 n = 6 의 두 목록을 적고, 이어서 모든 n 에서 두 개수가 같다는 것을 두 생성함수의 인수를 약분해 보인다. 직관의 약분과 같은 계산이다. 연습 3 은 첫 확인 질문의 뒷부분처럼 항이 서로 다른 짝수인 분할을 센다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "An Application of Generating Functions: Partitions of Integers, source/s_genfunction_partitions-integer.ptx:46; Exercises, source/s_genfunction_exercises.ptx:267, 282"
+    loc: "An Application of Generating Functions: Partitions of Integers, source/s_genfunction_partitions-integer.ptx:46; Exercises, source/s_genfunction_exercises.ptx:267, 272, 282; Combinatorics and Number Theory, source/s_intro_number.ptx:86–126"
     checked: original
-    note: "xml:id 가 thm_partition 인 정리가 (1)의 진술이고 증명도 두 무한곱을 비교하는 것이다. 정리 앞에 n = 8 의 두 목록이 있다. 예시 '9의 두 목록'은 9 의 분할을 모두 적고 두 종류를 표시하라는 연습문제(267행)와 같은 대상이고, 첫 확인 질문의 앞부분은 모든 항이 짝수인 분할의 생성함수를 묻는 연습문제(282행)와 같은 것을 센다."
+    note: "xml:id 가 thm_partition 인 정리가 (1)의 진술이고 증명도 두 무한곱을 비교하는 것이다. 정리 앞에 n = 8 의 두 목록이 있다. 예시 '9의 두 목록'은 9 의 분할을 모두 적고 두 종류를 표시하라는 연습문제(267행)와 같은 대상이고, 첫 확인 질문의 앞부분은 모든 항이 짝수인 분할의 생성함수를 묻는 연습문제(282행)와 같은 것을 센다. 연습문제 272행은 모든 항이 홀수인 10 의 분할의 개수를 묻는데, 그 답이 (3)의 마지막 수이다. n = 8 의 목록은 책의 첫 장에도 있다."
   - ref: mathlib4-integer-partitions
     loc: "Combinatorics/Enumerative/Partition/Glaisher.lean, theorem card_odds_eq_card_distincts, 161행"
     checked: original

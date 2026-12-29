@@ -11,9 +11,13 @@ requires: [injective-surjective-bijective, subset-of-finite-set, image-of-finite
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "Exercise A.3.2.1 (a)(d), p. 551"
+    loc: "4.1.1, p. 206; Exercise A.3.2.1 (a)(d), p. 551"
     checked: original
-    note: "(2)의 부등식이 (a)의 진술이고, (d)는 (a)로 피보나치 수를 쓴 위 어림을 구하라는 문제이다. (3)이 그 답 가운데 하나이다. 이 연습문제는 오각수 정리의 연습문제 모음에 있다."
+    note: "(2)의 부등식이 (a)의 진술이고, (d)는 (a)로 피보나치 수를 쓴 위 어림을 구하라는 문제이다. (3)이 그 답 가운데 하나이다. 이 연습문제는 오각수 정리의 연습문제 모음에 있다. 206쪽은 분할의 개수가 다항식보다 빠르고 지수함수보다 느리게 커진다고 적는다. 직관의 마지막 문단과 닿아 있는 말이다."
+  - ref: cohen-antonir-shapira-hardy-ramanujan
+    loc: "1.1 Historical perspective, p. 2"
+    checked: original
+    note: "하디와 라마누잔이 초등적인 방법으로 log p(n) 을 2√n 과 √(8n) 사이에 두었다고 적는다. (5)는 이것과 크기가 같은 √n 의 지수를 갖는 아래 어림이다. 이 논문은 그 어림을 증명하지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

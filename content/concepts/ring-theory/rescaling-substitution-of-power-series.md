@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, prime-number, divisibility,
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "3.5 Substitution and evaluation of power series, 3.5.1, pp. 73–77, Definition 3.5.1, p. 75, Proposition 3.5.4, pp. 78–79; 3.11 Infinite products, Proposition 3.11.36, p. 165"
+    loc: "3.5 Substitution and evaluation of power series, 3.5.1, pp. 73–78, Definition 3.5.1, p. 75; 3.5.2, Proposition 3.5.4, pp. 78–79; 3.11 Infinite products, Proposition 3.11.36, p. 165; 3.13 Limits of FPSs, Proposition 3.13.12, pp. 187–188; 4.3.2, Lemma 4.3.3, p. 230"
     checked: original
-    note: "출처는 상수항이 0 인 아무 멱급수 g 를 f 에 넣은 f[g] 를 정의하고 합, 곱, 역원, 합성, 합산 가능한 족의 합을 지킨다는 것을 Proposition 3.5.4 로, 무한곱을 지킨다는 것을 Proposition 3.11.36 으로 진술한다. 이 항목은 g = cq^k 인 경우만 다루고, 계수를 바로 셀 수 있으므로 증명이 짧다. 2x 를 넣는 예가 출처 74쪽에 있다."
+    note: "출처는 상수항이 0 인 아무 멱급수 g 를 f 에 넣은 f[g] 를 정의하고 합, 곱, 역원, 합성, 합산 가능한 족의 합을 지킨다는 것을 Proposition 3.5.4 로, 무한곱을 지킨다는 것을 Proposition 3.11.36 으로 진술한다. 이 항목은 g = cq^k 인 경우만 다루고, 계수를 바로 셀 수 있으므로 증명이 짧다. 2x 를 넣는 예가 출처 74쪽에 있다. 대입이 계수별 극한을 지킨다는 것은 Proposition 3.13.12 이다. 반례 '$k = 0$을 허락할 수 없는 까닭'의 급수와 1 은 출처가 73쪽에서 드는 것과 같다. 첫 확인 질문은 Lemma 4.3.3 의 진술이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

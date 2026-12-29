@@ -11,13 +11,21 @@ requires: [mathematical-induction, integral-domain, field, finite-products-in-a-
 proof: full
 sources:
   - ref: grinberg-introduction-to-algebraic-combinatorics
-    loc: "4.4.3. Basic properties, Theorem 4.4.13, Remark 4.4.14, p. 257, Remark 4.4.16, Theorem 4.4.17, p. 258; A.3.4. q-binomial coefficients, Exercise A.3.4.1 (c), (d), p. 552, Exercise A.3.4.16, p. 558; 6.1. Cancellations in alternating sums, Example 6.1.5, p. 323, Theorem 6.1.7, p. 331; A.5.1. Cancellations in alternating sums, Exercise A.5.1.4 (a), p. 587"
+    loc: "4.4.3. Basic properties, Theorem 4.4.13, Remark 4.4.14, Definition 4.4.15, p. 257, Remark 4.4.16, Theorem 4.4.17, p. 258; A.3.4. q-binomial coefficients, Exercise A.3.4.1 (c), (d), p. 552, Exercise A.3.4.16, p. 558; 6.1. Cancellations in alternating sums, Example 6.1.5, p. 323, Theorem 6.1.7, p. 331; A.5.1. Cancellations in alternating sums, Exercise A.5.1.4 (a), p. 587"
     checked: original
-    note: "(1)의 (ii)가 출처 Theorem 4.4.13 (a), (3)이 (b)이다. 출처는 ℤ 위의 형식적 멱급수환이나 ℚ 위의 유리함수체에서 몫으로 적고, 아무 환의 원소를 넣을 때에는 분모가 없는 (a)가 편하다고 적는다. 증명은 Exercise A.3.4.1 (c)로 남기며 n 에 대한 귀납을 쓰라고 한다. (4)의 1 + Q + ⋯ + Q^{i−1} 을 출처는 'q-integer' [i]_q 라 부르고 그 곱을 'q-factorial' 이라 부른다. (4)는 Remark 4.4.16 의 등식 (1 − q)(q^0 + ⋯ + q^{n−1}) = 1 − q^n 을 곱한 것이고, 출처 Theorem 4.4.17 은 그 기호로 쓴 몫 꼴이다. 이 항목은 이 두 이름과 기호를 쓰지 않는다. Exercise A.3.4.16 (p. 558)은 1 의 p제곱근에서의 값을 다루며, 반례 '분모가 0이 되는 원소에서의 값'과 같은 상황이다. 출처 Example 6.1.5 는 그 반례와 같은 n = 4, k = 2, q = −1 의 값을 셈한다. Theorem 6.1.7(q-Lucas)과 Exercise A.5.1.4 (a)는 원시 d제곱근에서의 값을 다루고, 뒤의 것은 둘째 확인 질문의 결론을 소수가 아닌 d 에서도 묻는다."
+    note: "(1)의 (ii)가 출처 Theorem 4.4.13 (a), (3)이 (b)이다. 출처는 ℤ 위의 형식적 멱급수환이나 ℚ 위의 유리함수체에서 몫으로 적고, 아무 환의 원소를 넣을 때에는 분모가 없는 (a)가 편하다고 적는다. 증명은 Exercise A.3.4.1 (c)로 남기며 n 에 대한 귀납을 쓰라고 한다. (4)의 1 + Q + ⋯ + Q^{i−1} 을 출처는 'q-integer' [i]_q 라 부르고 그 곱을 'q-factorial' 이라 부른다. (4)는 Remark 4.4.16 의 등식 (1 − q)(q^0 + ⋯ + q^{n−1}) = 1 − q^n 을 곱한 것이고, 출처 Theorem 4.4.17 은 그 기호로 쓴 몫 꼴이다. 이 항목은 이 두 이름과 기호를 쓰지 않는다. Exercise A.3.4.16 (p. 558)은 1 의 p제곱근에서의 값을 다루며, 반례 '분모가 0이 되는 원소에서의 값'과 같은 상황이다. 출처 Example 6.1.5 는 그 반례와 같은 n = 4, k = 2, q = −1 의 값을 셈한다. Theorem 6.1.7(q-Lucas)과 Exercise A.5.1.4 (a)는 원시 d제곱근에서의 값을 다루고, 뒤의 것은 둘째 확인 질문의 결론을 소수가 아닌 d 에서도 묻는다. 그 문제의 힌트에 있는 등식이 (2)의 (iii)의 몫 꼴이다. 예시 '$n = 4$, $k = 2$의 곱을 직접 확인하기'의 몫도 Example 6.1.5 에 있다."
   - ref: afp-partitions-and-q-series
-    loc: "qbinomial_qfact_lemma, Combinatorial_Q_Analogues/Q_Analogues.thy:540; qbinomial_conv_qpochhammer, 같은 파일:1225"
+    loc: "qbinomial_qfact_lemma, Combinatorial_Q_Analogues/Q_Analogues.thy:540; qbinomial_rec2, qbinomial_rec3, qbinomial_rec4, 같은 파일:614, 637, 646; qbinomial_conv_qpochhammer, 같은 파일:1225"
     checked: original
-    note: "540 행은 분모를 곱한 꼴의 등식이고 1225 행은 (q; q)_n 의 몫으로 쓴 꼴이다."
+    note: "540 행은 분모를 곱한 꼴의 등식이고 1225 행은 (q; q)_n 의 몫으로 쓴 꼴이다. 614, 637, 646 행은 차례로 (2)의 (ii), (iii), (i)을 |q| ≠ 1 인 q 에서 몫으로 적은 것이다."
+  - ref: gasper-q-series-lecture-notes
+    loc: "1.3 Related formulas, (1.3.4), p. 6"
+    checked: original
+    note: "(3)의 (ii)의 식을 q-이항계수의 정의로 삼는다."
+  - ref: etingof-lie-groups
+    loc: "47.1. Grassmannians, Proposition 47.1, p. 246"
+    checked: original
+    note: "직사각형에 드는 분할을 센 다항식이 (4)의 g_i 들의 곱의 몫과 같다는 명제이다. 출처는 q-이항정리의 역원 꼴에서 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
