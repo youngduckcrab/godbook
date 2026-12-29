@@ -8,8 +8,6 @@ track: 대수
 requires: [group-actions-and-sylow, linear-algebra, analytic-number-theory-intro, riemann-integral, central-limit-theorem, complex-linear-algebra, language-of-math, number-theory-intro, analysis-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, complex-analysis-3, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-of-symmetric-groups, transcendental-numbers, modular-forms-intro]
 status: in-progress
 planned_units:
-  - 라마누잔 합동식
-  - q-급수와 로저스–라마누잔 항등식
   - 두 제곱수의 합과 분할의 수의 크기
 ---
 
