@@ -21,6 +21,10 @@ sources:
     loc: "Euler-Lagrange equation 절, Functional derivatives 소절, Functional 의 정의와 그 뒤 문단 (원고 571–591행)"
     checked: original
     note: "출처는 함수에 수를 대응시키는 것을 functional 이라 하고, 그 가운데 함수와 그 도함수, 변수로 정한 식의 적분을 주로 다룬다. 이 항목은 범함수라는 말의 뜻만 견주었다."
+  - ref: ferguson-history-of-calculus-of-variations
+    loc: "Introduction의 첫 문제 (p.1), Mathematical Background 절 (pp.2–4)"
+    checked: original
+    note: "두 점을 잇는 가장 짧은 곡선, 가장 빨리 내려오는 길, 넓이가 가장 작은 회전면을 변분 문제의 세 보기로 든 자리이다. (6)의 그래프의 길이가 첫째 문제의 범함수이다. 출처는 끝값을 정한 적분을 가장 작게 하는 함수를 찾는 문제로 적고, 피적분함수가 두 번 미분가능하다고 둔다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -12,7 +12,11 @@ sources:
   - ref: mardanov-melikov-malik-sufficient-conditions
     loc: "§1 Introduction and problem statement, strong (weak) local minimum 과 absolute minimum 의 정의 (p.2)"
     checked: original
-    note: "출처는 허용함수 가운데서 두 함수의 차의 최대 크기가 어떤 수 이하인 것과 견주면 strong, 차와 도함수의 차의 최대 크기가 모두 어떤 수 이하인 것과 견주면 weak 라 하고, strong 이면 weak 라는 것을 적는다. 이 항목은 노름 대신 부등식으로 적고, 견주는 함수의 집합 𝒴 를 따로 두었다. '이하'와 '미만'의 차이는 δ 를 줄이면 없어지므로 뜻은 같다. absolute minimum 을 전역 최소로 옮겼다. 엄격한 극소와 (3), (4), (5)의 진술은 출처의 이 자리에 없다."
+    note: "출처는 허용함수 가운데서 두 함수의 차의 최대 크기가 어떤 수 이하인 것과 견주면 strong, 차와 도함수의 차의 최대 크기가 모두 어떤 수 이하인 것과 견주면 weak 라 하고, strong 이면 weak 라는 것을 적는다. 이 항목은 노름 대신 부등식으로 적고, 견주는 함수의 집합 𝒴 를 따로 두었다. '이하'와 '미만'의 차이는 δ 를 줄이면 없어지므로 뜻은 같다. absolute minimum 을 전역 최소로 옮겼다. 예시의 $L = p^2$ 문제는 출처의 Example 2.1 (pp.7–8)과 피적분함수가 같다. 출처는 [0, 1]에서 끝값이 1과 0일 때 선분이 absolute minimum 임을, 피적분함수에 전미분을 더해 보인다."
+  - ref: lopez-molgado-vallejo-stationary-action
+    loc: "§2.2 Local extrema of functionals, Definition 2.5 (p.4)"
+    checked: original
+    note: "출처는 C¹ 함수의 공간에서 한 함수의 볼록한 근방에 드는 함수들과 견주어 극소를 정의한다. 노름이 함수와 도함수의 크기를 함께 재므로 이 항목의 약한 극소에 해당하고, 출처는 약하다거나 강하다는 말을 쓰지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

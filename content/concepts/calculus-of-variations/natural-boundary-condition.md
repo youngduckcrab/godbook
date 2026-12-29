@@ -17,7 +17,11 @@ sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
     loc: "Theorem 10의 식 (2.10) (p.33), Remark 21 (p.35)"
     checked: original
-    note: "최적제어의 꼴로, 끝점이 자유로우면 수반벡터의 끝값이 끝점 비용의 기울기로 정해진다고 적은 자리이다. 부호의 약속이 다르다. 이 항목은 최대 원리를 쓰지 않고 일차 변분으로 (1)–(4)를 직접 증명한다."
+    note: "최적제어의 꼴로, 끝점이 자유로우면 수반벡터의 끝값이 끝점 비용의 기울기로 정해진다고 적은 자리이다. 부호의 약속이 다르다. 최단강하선에서 끝점의 높이를 자유롭게 두면 접선이 수평인 곳에서 끝난다는 Remark 26 (p.56)이 이런 조건의 예이다. 이 항목은 최대 원리를 쓰지 않고 일차 변분으로 (1)–(4)를 직접 증명한다."
+  - ref: soga-tonelli-calculus-of-variations
+    loc: "§1 Introduction의 식 (1.1) (p.2), §2.1 Problem with one fixed end point and one free end point (p.5)"
+    checked: original
+    note: "한 끝을 고정하고 다른 끝점의 값의 함수를 적분에 더해 가장 작게 하는 문제를 놓은 자리이다. 자유로운 쪽이 왼쪽 끝이고, 더하는 함수는 연속이라고만 가정한다. 이 항목의 자유 끝점 문제와 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

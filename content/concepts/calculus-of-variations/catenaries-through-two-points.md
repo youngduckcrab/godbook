@@ -11,13 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, po
 proof: full
 sources:
   - ref: hollwieser-altarawneh-catenary
-    loc: "III절의 식 (3)–(8) (p.5), Appendix A의 식 (A6)–(A8) (p.11), Appendix B의 식 (B1)–(B3) (p.11–12)"
+    loc: "III절의 식 (3)–(8) (p.5), Appendix A의 식 (A6)–(A8) (p.11), Appendix B의 식 (B1)–(B3) (pp.11–12)"
     checked: original
-    note: "출처는 벨트라미 항등식에서 현수선의 식을 얻고, 높이가 같은 두 끝점에서 현수선이 있을 수 있는 가장 큰 거리의 비를 구한다. 출처의 D 는 두 끝점 사이의 거리 전체이므로 그 비 1.32549 의 절반이 (5)의 ρ₀ 이다. (1)의 역, 기울기로 매긴 (2)와 (3), 개수를 가르는 높이 β 로 쓴 (4)의 진술과 증명은 이 항목에서 만들었다."
+    note: "출처는 벨트라미 항등식에서 현수선의 식을 얻고, 높이가 같은 두 끝점에서 현수선이 있을 수 있는 가장 큰 거리의 비를 구한다. 출처의 D 는 두 끝점 사이의 거리 전체이므로 그 비 1.32549 의 절반이 (5)의 ρ₀ 이다. 출처는 (1)의 한쪽 방향과 높이가 같은 (5)의 경우를 다룬다. 이 항목은 출발점의 기울기로 현수선을 매겨 높이가 다른 (4)까지 센다."
   - ref: akamine-lopez-number-of-catenoids
     loc: "1 Introduction and motivation의 첫 문단 (p.1), Theorem 4.1 (p.13)"
     checked: original
     note: "앞의 자리는 높이가 같은 경우의 개수 2, 1, 0 을 증명 없이 요약한다. 출처의 h 는 두 원 사이의 거리 전체이다. 뒤의 자리는 같은 현수선을 단면으로 갖는 로런츠 공간의 곡면의 개수가 0, 1, 2 라고, 높이가 같다는 조건을 그 자리에 적지 않고 말한다."
+  - ref: cerf-mariconda-lavrentiev-phenomenon
+    loc: "최소 회전면을 다시 다룬 문단과 식 (5) (p.10)"
+    checked: original
+    note: "출처는 뒤부아레몽 방정식을 적분해 현수선의 식을 얻고, 두 상수가 끝점의 조건으로 정해진다고 적는다. (1)의 한쪽 방향이다. 두 점을 지나는 것이 몇 개인지는 이 문단에서 말하지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

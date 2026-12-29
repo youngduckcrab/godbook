@@ -11,13 +11,17 @@ requires: [variational-functional, piecewise-c1-function, weak-and-strong-minimu
 proof: full
 sources:
   - ref: chua-variational-principles
-    loc: "평면의 측지선 예 (원고 624–694행), First integrals 소절의 굴절률 예 (731–771행), 평면의 측지선이 최소라는 예 (1478–1489행)"
+    loc: "평면의 측지선 예 (원고 624–694행), First integrals 소절의 굴절률 예 (731–771행), 최소 작용의 예 (773–799행), 평면의 측지선이 최소라는 예 (1478–1489행)"
     checked: original
-    note: "(1)의 선분과 그것이 최소라는 것, 그리고 (4)와 견줄 예가 있는 자리이다. 출처의 굴절률은 높이의 함수이고, (4)의 n 은 가로 좌표 x 의 함수라 쓰는 첫 적분이 다르다. 이 항목의 최소성은 모두 볼록성으로 따로 증명했다."
+    note: "(1)의 선분과 그것이 최소라는 것, 그리고 (4)와 견줄 예가 있는 자리이다. 출처의 굴절률은 높이의 함수이고, (4)의 n 은 가로 좌표 x 의 함수라 쓰는 첫 적분이 다르다. 굴절률과 최소 작용의 두 예의 답도 (2)처럼 포물선이지만 피적분함수가 다르다. 이 항목의 최소성은 모두 볼록성으로 따로 증명했다."
   - ref: lopez-molgado-vallejo-stationary-action
     loc: "Theorem 2.11 (p.6), Theorem 4.3 (p.12)"
     checked: original
-    note: "여기서 쓰는 방정식과 볼록이면 최소라는 정리의 출처이다. (3)을 로그로 바꾸어 볼록한 문제로 만드는 증명과 (2), (4)–(6)의 증명은 이 항목에서 짠 것이다."
+    note: "여기서 쓰는 방정식과 볼록이면 최소라는 정리의 출처이다. (3)은 로그로 바꾸어 볼록한 문제로 만든 뒤 이 정리를 쓴다."
+  - ref: mardanov-melikov-malik-sufficient-conditions
+    loc: "§2의 Definition 2.1과 그 뒤 문단 (pp.6–7), §4의 Corollary 4.1 (p.13)"
+    checked: original
+    note: "출처는 피적분함수에 전미분을 더해도 끝값이 정해진 문제가 바뀌지 않는다는 것을 쓴다. (6)의 $y + xp$ 는 그런 전미분 하나이다. Corollary 4.1 은 피적분함수가 x 에 대해 일차일 때 바이어슈트라스 조건이 최소의 필요충분조건이라는 것이고, (2)의 라그랑지언이 그런 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

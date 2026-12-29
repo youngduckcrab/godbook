@@ -14,6 +14,10 @@ sources:
     loc: "§1 Introduction (p.3), 가정 (L1), (L2) (p.1), 최소화 곡선의 C² 정칙성을 보이는 문단 (p.9)"
     checked: original
     note: "출처는 L 이 C² 이고 속도 변수에 대한 헤세 행렬이 양의 정부호인 경우에, 적분 꼴의 방정식에서 도함수가 연속이고 이어서 곡선이 C² 임을 몇 줄로 끌어낸다. 이 항목은 미지함수가 하나인 경우를 다루고, L_pp 가 곡선 위의 점에서 0이 아니라는 것만 가정하며, 음함수 정리를 끝점까지 쓰는 방법과 k 에 대한 귀납을 새로 적었다."
+  - ref: cerf-mariconda-lavrentiev-phenomenon
+    loc: "Example 4 (pp.6–7)"
+    checked: original
+    note: "반례 '꺾인 점은 없어지지 않는다'와 같은 문제이다. 출처는 꺾인 함수가 최소이고 C¹ 함수 가운데는 최소가 없다는 것을 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

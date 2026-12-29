@@ -18,6 +18,10 @@ sources:
     loc: "§2.3, Theorem 2.15 (p.8)"
     checked: original
     note: "적분 제약이 있는 문제의 필요조건이다. (3)의 증명이 그 한 제약의 경우인 승수 정리를 쓴다."
+  - ref: ferguson-history-of-calculus-of-variations
+    loc: "Pappus and Isoperimetric Problems 절 (p.5)"
+    checked: original
+    note: "쟁기 고랑으로 둘러싼 땅에서 등주 문제가 나왔다는 이야기와, 파푸스가 모은 결과를 적은 자리이다. 둘레가 같은 활꼴 가운데 반원의 넓이가 가장 크다는 것이 그 가운데 있다. 증명은 없다. 이 항목은 활꼴의 현에 해당하는 선분의 길이를 고정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

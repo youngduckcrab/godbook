@@ -11,9 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, sq
 proof: full
 sources:
   - ref: chua-variational-principles
-    loc: "Constrained variation of functionals 소절의 측지선 예 (원고 968–980행), Jacobi condition 소절의 단위구면 예 (원고 1590–1652행)"
+    loc: "Constrained variation of functionals 소절의 측지선 예 (원고 968–980행), Jacobi condition 소절의 단위구면 예 (원고 1590–1650행)"
     checked: original
-    note: "출처는 단위구면에서 길이의 적분을 적고, 뒤에서 한 좌표를 다른 좌표의 함수로 본 길이의 첫 적분으로 적도를 찾아 이차 변분을 본다. 적도의 긴 쪽 호가 가장 짧지 않다는 말도 거기에 있다. 앞의 예의 매개화에서는 적분 안의 sin²θ 가 cos²θ 여야 한다. 이 항목은 일반 매개 곡면에서 에너지를 쓴다. 곡면의 측지선을 가속도가 접평면에 수직인 곡선으로 정의한 이 사이트의 정의와 잇는 (1), 꺾인 곡선과 속력이 0 인 곡선까지 견주는 (3)과 (4)의 진술과 증명은 이 항목에서 만들었다."
+    note: "출처는 단위구면에서 길이의 적분을 적고, 뒤에서 한 좌표를 다른 좌표의 함수로 본 길이의 첫 적분으로 적도를 찾아 이차 변분을 본다. 적도의 긴 쪽 호가 가장 짧지 않다는 말도 거기에 있고, 반례 '측지선이지만 가장 짧지 않은 곡선'과 같은 대상이다. 앞의 예는 적분 안에 sin²θ 를 적는데, 그 예의 매개화로 계산하면 cos²θ 이다. 이 항목은 일반 매개 곡면에서 에너지를 쓴다. 곡면의 측지선을 가속도가 접평면에 수직인 곡선으로 정의한 이 사이트의 정의와 잇는 (1)과, 꺾인 곡선과 속력이 0 인 곡선까지 견주는 (3), (4)는 이 자리의 범위 밖이다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "Problem 8.8 (p.241)"
+    checked: original
+    note: "ℝⁿ 에서 속력의 적분과 속력의 제곱의 반의 적분을 견주는 부등식을 코시–슈바르츠 부등식으로 보이고, 위치에 따라 변하는 양의 정부호 행렬로 잰 길이와 그 극값곡선인 측지선으로 넓히라는 문제이다. (2)가 이 부등식의 곡면판이고, 증명의 발상이 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

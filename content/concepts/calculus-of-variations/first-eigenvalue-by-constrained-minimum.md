@@ -11,9 +11,13 @@ requires: [piecewise-c1-function, variational-functional, weak-and-strong-minimu
 proof: full
 sources:
   - ref: chua-variational-principles
-    loc: "Sturm–Liouville problem (원고 925–967행)"
+    loc: "Sturm–Liouville problem (원고 925–966행)"
     checked: original
-    note: "도함수와 제곱에 무게 함수가 붙은 이차 범함수에서, 제약을 만족하는 정류점이 고유함수이고 그 값이 고윳값임을 승수로 끌어내는 자리이다. 이 항목은 최소가 있다는 것을 고유함수 전개로 증명하고, 꺾인 함수까지 견주며, 약한 극소가 첫째 고유함수뿐임을 보인다."
+    note: "도함수와 제곱에 무게 함수가 붙은 이차 범함수에서, 제약을 만족하는 정류점이 고유함수이고 그 값이 고윳값임을 승수로 끌어내는 자리이다. 두 이차 범함수의 비의 정류점으로도 같은 것을 얻는다. 이 항목은 최소가 있다는 것을 고유함수 전개로 증명하고, 꺾인 함수까지 견주며, 약한 극소가 첫째 고유함수뿐임을 보인다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "5장, 식 (5.71)–(5.74) (p.161), Lemma 5.12와 식 (5.76) (p.162)"
+    checked: original
+    note: "정칙 스투름–리우빌 문제의 가장 작은 고윳값이 노름이 1 인 함수에서 이차 형식의 최솟값이고, 등호는 첫째 고유함수일 때라는 레일리–리츠 원리이다. 출처는 고유함수 전개로 증명하고, 조각마다 연속미분가능한 함수까지 이차 형식을 정의한다. (2)와 (3)의 앞부분에 해당한다. 최솟값을 견주는 함수는 연산자의 정의역에 드는 것이고, 이 항목은 꺾인 함수까지 견준다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

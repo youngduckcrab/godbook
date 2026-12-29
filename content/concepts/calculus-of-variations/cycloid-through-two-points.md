@@ -11,9 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, in
 proof: full
 sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "Example 12의 풀이 (p.55–56)"
+    loc: "Example 12의 풀이 (pp.55–56), Remark 26 (p.56)"
     checked: original
-    note: "출처는 최적제어의 조건에서 사이클로이드를 얻고, 끝점의 높이가 출발점과 같은 경우의 매개변수를 구한 뒤 나머지 끝점은 최적 궤적의 성질로 다룬다. 바닥을 지나는지의 경계 y = −(2/π)x 도 적는다. 출처의 y축은 위를 향한다. 이 항목은 최적성을 쓰지 않고 비 (θ − sin θ)/(1 − cos θ)가 순증가라는 것으로 증명한다."
+    note: "출처는 최적제어의 조건에서 사이클로이드를 얻고, 끝점의 높이가 출발점과 같은 경우의 매개변수를 구한 뒤 나머지 끝점은 최적 궤적의 성질로 다룬다. 바닥을 지나는지의 경계 y = −(2/π)x 도 적는다. 출처의 y축은 위를 향한다. Remark 26 은 끝점의 높이를 정하지 않으면 접선이 수평인 곳에서 끝난다는 것이고, 예시 '바닥에서 끝나는 호'가 그 모양이다. 이 항목은 최적성을 쓰지 않고 비 (θ − sin θ)/(1 − cos θ)가 순증가라는 것으로 증명한다."
+  - ref: ferguson-history-of-calculus-of-variations
+    loc: "The Brachistochrone 절의 끝 문단 (p.10)"
+    checked: original
+    note: "원점과 주어진 점을 지나는 사이클로이드가 하나뿐이고 반지름을 알맞게 고르면 얻는다고 증명 없이 적은 자리이다. (3)이 이것이다. 이 항목은 한 바퀴 안의 호로 한정해 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

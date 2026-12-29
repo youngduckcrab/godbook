@@ -17,7 +17,11 @@ sources:
   - ref: chua-variational-principles
     loc: "Constrained variation of functionals (원고 854–862행), Isoperimetric problem (원고 863–924행)"
     checked: original
-    note: "승수를 붙인 범함수의 정류점을 찾는 방법과 등주 문제의 셈이 있는 자리이다. 출처는 F − λ(P − c)로 적으므로 승수의 부호가 이 항목과 반대이다. (3)의 충분조건과 (4)의 예는 이 항목에서 적은 것이다."
+    note: "승수를 붙인 범함수의 정류점을 찾는 방법과 등주 문제의 셈이 있는 자리이다. 출처는 F − λ(P − c)로 적으므로 승수의 부호가 이 항목과 반대이다. 출처는 정류점을 찾는 데까지 다루고, (3)은 그 점이 최소가 되는 충분조건이다."
+  - ref: ferguson-history-of-calculus-of-variations
+    loc: "Lagrange 절의 승수에 관한 문단과 예 (pp.14–15)"
+    checked: original
+    note: "라그랑주가 승수를 처음 쓴 것과, 제약을 풀지 않고 승수로 최소를 찾는 방법을 부피를 정한 상자의 예로 보인 자리이다. 함수가 아니라 수 세 개를 찾는 유한 차원의 예이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
