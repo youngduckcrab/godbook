@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처의 Eps_free 는 오른쪽이 빈 규칙이 없다는 뜻이다. Chomsky_Normal_Form.thy 는 빈 규칙을 없앤 문법 eps_elim ps 의 언어가 원래 언어에서 빈 단어를 뺀 것이라는 lang_eps_elim 을 인용해 쓴다. 이 항목은 새 규칙의 집합을 식으로 적고, 포함 관계 하나는 규칙마다의 확인으로, 다른 하나는 유도의 길이에 대한 귀납법으로 증명한다."
   - ref: moore-automata-languages-grammars
-    loc: "Exercise 41, p.19"
+    loc: "Exercise 41, p.19; §10, Lemma 2 의 증명, p.22"
     checked: original
-    note: "촘스키 정규형으로 고치라는 연습문제이다. 출처의 정의는 규칙이 시작 변수에서 빈 단어로 가는 것 하나뿐인 문법을 예외로 허락한다. 이 항목은 예외를 두지 않고 언어에서 빈 단어를 뺀다."
+    note: "촘스키 정규형으로 고치라는 연습문제이다. 출처의 정의는 규칙이 시작 변수에서 빈 단어로 가는 것 하나뿐인 문법을 예외로 허락한다. 이 항목은 예외를 두지 않고 언어에서 빈 단어를 뺀다. Lemma 2 의 증명은 시작 변수 말고는 빈 단어를 만드는 변수가 없는 문법으로 고칠 수 있다는 것을 독자의 연습으로 두고, 첫째 확인 질문이 그런 문법을 얻는 방법이다."
+  - ref: bousquet-melou-rational-algebraic-series
+    loc: "Example 3.6, p.20 (Dyck words)"
+    checked: original
+    note: "예시 '올바른 괄호열의 문법'에서 얻는 네 규칙은 출처가 비지 않은 Dyck words 의 문법으로 드는 네 규칙과 같다. 출처의 문맥자유문법은 처음부터 규칙의 오른쪽이 비지 않은 것으로 정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 무작위 문법에서 정규형과 교집합의 구성을 셈해 맞추고 펌핑의 경우 나누기를 다시 따졌다."
 updated: 2026-12-29

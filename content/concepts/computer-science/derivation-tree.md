@@ -10,9 +10,9 @@ summary: 문맥자유문법의 유도 나무는 어느 변수에 어느 생성�
 requires: [context-free-grammar, formal-language, string-of-symbols, closure-under-operations, set, set-operations, cartesian-product, function, finite-set, prime-number, well-ordering-principle, mathematical-induction]
 sources:
   - ref: afp-formal-languages
-    loc: "Parse_Tree.thy:9–31 (datatype ptree, size_pt, root, fringe, parse_tree)"
+    loc: "Parse_Tree.thy:9–31 (datatype ptree, size_pt, root, fringe, parse_tree), 218–333 (subsection Positions and Subtrees, Subtree replacement: sub_pt, subst_pt, parse_tree_sub_pt, root_subst_pt', parse_tree_subst_pt), 385 (fringe_subst_pt)"
     checked: original
-    note: "출처는 유도 나무를 자식의 목록을 갖는 귀납적 자료형으로 정의하고, 바꾸지 않은 변수도 잎으로 허락한다. 이 항목은 유도 나무를 기호열로 정의하고 잎이 모두 글자이거나 오른쪽이 빈 규칙인 것만 다룬다. 크기는 출처의 size_pt 와 같이 규칙을 쓴 횟수이다. 기호열로 읽는 정의와 (3), (4), (7), (8)의 증명은 이 항목에서 만들었다."
+    note: "출처는 유도 나무를 자식의 목록을 갖는 귀납적 자료형으로 정의하고, 바꾸지 않은 변수도 잎으로 허락한다. 이 항목은 유도 나무를 기호열로 정의하고 잎이 모두 글자이거나 오른쪽이 빈 규칙인 것만 다룬다. 크기는 출처의 size_pt 와 같이 규칙을 쓴 횟수이다. (7)의 바꿔 넣기는 parse_tree_subst_pt, root_subst_pt', fringe_subst_pt 와 같은 내용이고, 출처는 부분나무의 자리를 자식의 번호를 늘어놓은 목록으로, 여기서는 기호열 안의 자리로 적는다. (3)과 (4)는 나무를 기호열로 적었기 때문에 필요한 진술이다."
   - ref: moore-automata-languages-grammars
     loc: "9절, p.18 (그림 7과 유도 나무를 말로 소개한 곳)"
     checked: original

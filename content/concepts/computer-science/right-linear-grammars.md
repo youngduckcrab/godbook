@@ -11,13 +11,13 @@ requires: [context-free-grammar, splitting-a-derivation, ambiguous-grammar, nond
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "9절, Theorem 6, p.19 (정규문법의 정의와 진술. 증명은 Exercise 40)"
+    loc: "9절, Theorem 6, p.19 (정규문법의 정의와 진술. 증명은 Exercise 40); 1절, p.3, Exercise 2 의 1; 11절, p.24 (DPDA 언어는 모호하지 않다는 본문)"
     checked: original
-    note: "출처는 이런 문법을 regular 라 부르고 Theorem 6 의 증명을 연습문제로 남긴다. 그 문제가 묻는 '변수가 무엇에 해당하는가'의 답이 (1)이다."
+    note: "출처는 이런 문법을 regular 라 부르고 Theorem 6 의 증명을 연습문제로 남긴다. Exercise 40 은 \"What do the variables correspond to?\" 라고 묻고, (1)과 (2)에서 변수는 오토마톤의 상태에 해당한다. 예시 'b 가 짝수 번 나오는 단어의 문법'의 언어는 Exercise 2 의 1 의 언어이다. 출처는 결정적 푸시다운 오토마톤을 문법으로 바꾸면 모호하지 않은 문법을 얻는다고 적고, (2)는 결정적 유한 오토마톤에서 같은 일을 보인다."
   - ref: afp-formal-languages
     loc: "Right_Linear_Automata.thy:16–22 (nfa_rlin2), 115–117 (Prods_dfa), 161–170 (Prods_dfa_iff_dfa)"
     checked: original
-    note: "(1)의 오토마톤은 nfa_rlin2, (2)의 문법은 Prods_dfa 와 같은 구성이다. (2)의 모호하지 않다는 말은 이 두 구성의 진술에 들어 있지 않고 이 항목에서 덧붙였다."
+    note: "(1)의 오토마톤은 nfa_rlin2, (2)의 문법은 Prods_dfa 와 같은 구성이다. (2)의 모호하지 않다는 말은 이 두 구성의 진술에 들어 있지 않다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 유도와 유도 나무의 증명을 다시 따지고 작은 문법에서 셈해 맞췄다."
 updated: 2026-12-29

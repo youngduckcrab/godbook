@@ -11,9 +11,9 @@ requires: [derivation-tree, splitting-a-derivation, context-free-grammar, formal
 proof: full
 sources:
   - ref: afp-formal-languages
-    loc: "Parse_Tree.thy:45–58 (fringe_deriven_if_parse_tree, derives_fringe_if_parse_tree), 118–143 (parse_tree_if_deriven, parse_tree_if_derives); Context_Free_Grammar.thy:1208–1221 (subsection Leftmost/Rightmost Derivations: derivel, deriveln)"
+    loc: "Parse_Tree.thy:45–58 (fringe_deriven_if_parse_tree, derives_fringe_if_parse_tree), 118–143 (parse_tree_if_deriven, parse_tree_if_derives); Context_Free_Grammar.thy:1208–1221 (subsection Leftmost/Rightmost Derivations: derivel, deriveln), 1538 (deriveln_iff_deriven)"
     checked: original
-    note: "(1)은 fringe_deriven_if_parse_tree 와 parse_tree_if_deriven 을 단어의 경우로 적은 것이다. 출처는 뒤의 것을 유도의 마지막 걸음을 떼고 잎을 바꾸는 귀납법으로, 이 항목은 첫 규칙을 떼고 유도를 조각마다 나누는 귀납법으로 증명한다. 맨 왼쪽 유도의 정의는 derivel 과 같다. (2)의 전단사와 그 증명은 이 항목에서 만들었다."
+    note: "(1)은 fringe_deriven_if_parse_tree 와 parse_tree_if_deriven 을 단어의 경우로 적은 것이다. 출처는 뒤의 것을 유도의 마지막 걸음을 떼고 잎을 바꾸는 귀납법으로, 이 항목은 첫 규칙을 떼고 유도를 조각마다 나누는 귀납법으로 증명한다. 맨 왼쪽 유도의 정의는 derivel 과 같고, (3)은 deriveln_iff_deriven 의 한 방향이다. 출처의 Parse_Tree.thy 는 나무를 유도와 잇고 맨 왼쪽 유도와는 잇지 않는다. (2)의 전단사는 이 항목에서 적었다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 유도와 유도 나무의 증명을 다시 따지고 작은 문법에서 셈해 맞췄다."
 updated: 2026-12-29

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(1)의 방정식과 (3)의 개수는 괄호가 한 쌍일 때의 Exercise 52 이다. 출처는 방정식의 근을 제곱근으로 적어 개수를 얻게 하고, 이 항목의 (3)은 투표 정리에서 얻는다."
   - ref: bousquet-melou-rational-algebraic-series
-    loc: "Example 3.6, p.20 (Dyck words)"
+    loc: "Example 3.6, p.20 (Dyck words); p.21 (문법에서 얻는 방정식); p.31 (카탈란 수)"
     checked: original
-    note: "출처의 언어에는 빈 단어가 없다. 문법에서 생성함수의 방정식을 얻는 방법은 그 뒤 p.21 에 있다. (2)의 증명은 이 항목에서 적었다."
+    note: "출처의 언어에는 빈 단어가 없다. 문법에서 유도 나무의 생성함수의 방정식을 얻는 방법은 p.21 에 있고, p.31 은 카탈란 수가 Dyck words 를 센다는 것을 문헌을 들어 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 유도와 유도 나무의 증명을 다시 따지고 작은 문법에서 셈해 맞췄다."
 updated: 2026-12-29

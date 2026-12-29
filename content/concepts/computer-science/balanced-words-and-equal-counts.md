@@ -11,13 +11,17 @@ requires: [languages-that-are-not-regular, ambiguous-grammar, derivation-tree, s
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "4절, p.10 (L_{a=b}, Exercise 21: 괄호의 언어가 정규언어가 아니라는 것); 9절, p.18 (괄호 두 쌍의 문법 (1)), p.19 (Exercise 38: L_{a=b} 의 문법); 11절, p.23 (Exercise 51: D₂ 의 문법이 모호하지 않다는 것)"
+    loc: "4절, p.10 (L_{a=b}, Exercise 21: 괄호의 언어가 정규언어가 아니라는 것); 9절, p.18 (괄호 두 쌍의 문법 (1)), p.19 (Exercise 38: L_{a=b} 의 문법, aⁿbⁿ 의 문법); 11절, p.23 (Exercise 51: D₂ 의 문법이 모호하지 않다는 것, 이어지는 본문의 모호한 문법)"
     checked: original
-    note: "출처의 D₂ 는 괄호가 두 쌍이고, 이 항목의 D 는 한 쌍이다. 문법의 꼴은 같다. (1)(iii)은 한 쌍일 때의 Exercise 51 이고, (2)(i)은 Exercise 38 의 답 하나이다. 출처는 두 문제를 풀지 않는다. (1)(i)의 쪼개기와 증명은 이 항목에서 적었다. (3)의 D 는 Exercise 21, D₌ 는 p.10 의 L_{a=b} 이고, 출처는 뒤의 것을 동치류가 무한히 많다는 것으로 보인다."
+    note: "이 항목의 D 는 괄호가 한 쌍인 Exercise 21 의 D₁ 이고, 출처가 문법을 적는 D₂ 는 괄호가 두 쌍이다. 문법의 꼴은 같다. (1)(iii)은 한 쌍일 때의 Exercise 51 이고, (2)(i)은 Exercise 38 의 답 하나이다. 출처는 두 문제를 풀지 않는다. (3)의 D 는 Exercise 21, D₌ 는 p.10 의 L_{a=b} 이고, 출처는 뒤의 것을 동치류가 무한히 많다는 것으로 보인다. 반례 '규칙의 끝에 S 를 빠뜨린 문법'의 문법은 출처가 p.19 에서 aⁿbⁿ 을 만드는 예로 드는 것이다. 확인 질문 '규칙이 S → SS | aSb | ε 인 문법도 D 를 만들까요? 모호할까요?'는 출처가 p.23 에서 같은 언어의 모호한 문법으로 S → S(S)S, ε 을 드는 것과 같은 발상이다."
   - ref: bousquet-melou-rational-algebraic-series
     loc: "Example 3.6, p.20 (Dyck words)"
     checked: original
     note: "출처의 문법은 빈 단어를 만들지 않도록 규칙을 넷으로 나눈 것이고, 언어를 두 글자의 개수와 앞부분의 조건으로 적는 것은 이 항목과 같다."
+  - ref: afp-formal-languages
+    loc: "Non_Regular_Languages.thy:203–212"
+    checked: original
+    note: "(3)의 D₌ 에 해당하는, 두 글자가 같은 횟수로 나오는 단어의 언어가 정규언어가 아니라는 보조정리이다. 한 글자만 m 번 쓴 단어들을 구별하는 논법이 이 항목이 인용하는 정리와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 유도와 유도 나무의 증명을 다시 따지고 작은 문법에서 셈해 맞췄다."
 updated: 2026-12-29

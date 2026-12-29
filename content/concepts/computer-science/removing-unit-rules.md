@@ -11,7 +11,7 @@ requires: [removing-empty-rules, context-free-grammar, splitting-a-derivation, s
 proof: full
 sources:
   - ref: afp-formal-languages
-    loc: "Context_Free_Grammar.thy:2332 (subsection Unit-Freeness), 2337 (Unit_free), 2340 (rhs_if_Unit_Eps_free); Chomsky_Normal_Form.thy:1006–1036 (unit_elim, lang_unit_elim 을 쓰는 곳)"
+    loc: "Context_Free_Grammar.thy:2335 (subsection Unit-Freeness), 2337 (Unit_free), 2340 (rhs_if_Unit_Eps_free); Chomsky_Normal_Form.thy:1006–1036 (unit_elim, lang_unit_elim 을 쓰는 곳)"
     checked: original
     note: "출처의 Unit_free 는 오른쪽이 변수 하나인 규칙이 없다는 뜻이다. Chomsky_Normal_Form.thy 는 lang_unit_elim 을 인용해 단위 규칙을 없앤 문법의 언어가 그대로라는 것을 쓴다. 이 항목은 새 규칙의 집합을 식으로 적고, 빈 규칙이 있는 문법에서도 성립하므로 빈 규칙이 없다는 가정을 두지 않는다."
   - ref: moore-automata-languages-grammars

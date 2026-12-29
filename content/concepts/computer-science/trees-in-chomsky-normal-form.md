@@ -11,9 +11,9 @@ requires: [chomsky-normal-form, context-free-grammar, derivation-tree, derivatio
 proof: full
 sources:
   - ref: afp-formal-languages
-    loc: "Pumping_Lemma_CFG.thy:102 (lpath), 116 (lpath_length); Context_Free_Grammar.thy:2363, 2379 (deriven_bound_if_Unit_Eps_free, deriven_bound_if_Unit_Eps_free_NtTm); Chomsky_Normal_Form.thy:1052 (cnf_length_derive), 1097 (cnf_word)"
+    loc: "Pumping_Lemma_CFG.thy:102 (lpath), 116 (lpath_length); Context_Free_Grammar.thy:2363, 2379 (deriven_bound_if_Unit_Eps_free, deriven_bound_if_Unit_Eps_free_NtTm); Parse_Tree.thy:163 (parse_tree_bound_if_Unit_Eps_free_NtTm), 205 (finite_ptrees_height_le); Chomsky_Normal_Form.thy:1052 (cnf_length_derive), 1097 (cnf_word)"
     checked: original
-    note: "출처의 lpath_length 는 나무에서 가장 긴 길의 길이로 단어의 길이를 위로 묶고, 바로 앞의 주석에 지수를 하나 줄일 수 있다고 적었다. 이 항목의 (2)는 그 줄인 꼴이다. 출처의 deriven_bound_if_Unit_Eps_free 는 빈 규칙과 단위 규칙이 없는 문법에서 유도의 길이를 단어의 길이의 두 배 이하로 묶고, 이 항목의 (1)은 촘스키 정규형에서 정확한 값을 준다."
+    note: "출처의 lpath_length 는 나무에서 가장 긴 길의 길이로 단어의 길이를 위로 묶고, 바로 앞의 주석에 지수를 하나 줄일 수 있다고 적었다. 이 항목의 (2)는 그 줄인 꼴이다. 출처의 deriven_bound_if_Unit_Eps_free_NtTm 과 parse_tree_bound_if_Unit_Eps_free_NtTm 은 빈 규칙과 단위 규칙이 없는 문법에서 길이가 n 인 단어로 가는 유도의 길이와 나무의 크기가 2n − 1 이하라는 것이고, (1)은 촘스키 정규형에서 두 수가 바로 2n − 1 이라는 것이다. 출처의 finite_ptrees_height_le 는 크기가 정해진 수 이하인 나무가 유한 개라는 것이고, (4)는 단어를 정했을 때의 진술이다."
   - ref: moore-automata-languages-grammars
     loc: "§10, Lemma 2 의 증명, p.21–22"
     checked: original

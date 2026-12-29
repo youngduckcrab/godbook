@@ -12,11 +12,11 @@ sources:
   - ref: moore-automata-languages-grammars
     loc: "9절, pp.18–19 (문맥자유문법과 L(G)의 정의, 괄호의 문법 (1), aⁿbⁿ 과 회문의 문법)"
     checked: original
-    note: "출처는 변수가 글자의 단어를 만든다는 것만 기호로 적는다. 이 항목은 한 걸음의 유도와 걸음의 수를 센 유도를 따로 적고, 변수마다 만드는 언어도 정의한다. aⁿbⁿ 과 회문의 문법은 출처가 증명 없이 드는 예이고, 여기서는 만드는 언어를 확인한다. 출처의 화살표는 규칙과 유도에 같은 모양을 쓰지만 여기서는 둘을 구별한다."
+    note: "출처는 변수가 단어를 만든다는 것 A ⇝ w 를 규칙을 차례로 쓴 것으로 정의한다. 이 항목은 한 걸음의 유도와 걸음의 수를 센 유도를 따로 적고, 변수마다 만드는 언어도 정의한다. aⁿbⁿ 과 회문의 문법은 출처가 증명 없이 드는 예이고, 여기서는 만드는 언어를 확인한다. 출처는 규칙과 한 걸음의 유도에 같은 화살표 → 를 쓰고 여러 걸음의 유도에 ⇝ 를 쓴다. 여기서는 규칙에 →, 유도에 ⇒ 를 쓴다."
   - ref: afp-formal-languages
-    loc: "Context_Free_Grammar.thy:335–348 (subsection Derivations: derive, deriven, derives), Context_Free_Grammar.thy:1040–1045 (subsection Languages: Lang)"
+    loc: "Context_Free_Grammar.thy:335–348 (subsection Derivations: derive, deriven, derives), Context_Free_Grammar.thy:1040–1045 (subsection Languages: Lang); CFL_Not_Intersection_Closed.thy:103 (anbn_CFL)"
     checked: original
-    note: "한 걸음, n 걸음, 몇 걸음이든의 유도와 변수마다의 언어 Lang P A 를 정의하는 방식이 이 항목과 같다."
+    note: "한 걸음, n 걸음, 몇 걸음이든의 유도와 변수마다의 언어 Lang P A 를 정의하는 방식이 이 항목과 같다. anbn_CFL 은 예시 'a 와 b 를 같은 수만큼 차례로 쓰는 문법'과 같은 문법이 aⁿbⁿ 을 만든다는 것을 증명한다."
   - ref: mathlib4-formal-languages
     loc: "Mathlib/Computability/ContextFreeGrammar.lean:45–63 (ContextFreeRule, ContextFreeGrammar), 101 (rewrites_iff), 130–158 (Produces, Derives, Generates, language), 212 (Derives.append_left), 220 (Derives.append_right)"
     checked: original

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "기계는 출처의 cfg_to_pda_pda 와 같다. 이 항목은 유도와 계산의 걸음의 수 사이의 등식까지 진술에 적는다."
   - ref: moore-automata-languages-grammars
-    loc: "Theorem 8, p.20–21"
+    loc: "Theorem 8 과 Figure 8, p.20–21"
     checked: original
-    note: "모든 문맥자유언어를 비결정적 푸시다운 오토마톤이 알아본다는 정리이다."
+    note: "모든 문맥자유언어를 비결정적 푸시다운 오토마톤이 알아본다는 정리이다. 증명의 기계도 스택의 맨 위가 글자이면 읽을 글자와 맞추어 꺼내고, 변수이면 규칙의 오른쪽으로 바꾼다. 출처는 스택이 유도 나무의 자라는 부분을 담는다는 말과 그림으로 까닭을 적고, 이 항목은 걸음의 수에 대한 등식으로 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 무작위 기계와 문법의 변환, 짧은 나무의 한계, CYK 표를 셈해 맞췄다."
 updated: 2026-12-29

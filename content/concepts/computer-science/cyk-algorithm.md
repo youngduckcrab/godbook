@@ -11,13 +11,13 @@ requires: [chomsky-normal-form, context-free-grammar, splitting-a-derivation, fo
 proof: full
 sources:
   - ref: afp-formal-languages
-    loc: "CYK.thy:496 (subword), 500 (CYK), 575 (CYK_Lang), 581 (CYK_eq1), 588 (CYK_eq2), 1009 (cyk)"
+    loc: "CYK.thy:86 (G_anbn), 496 (subword), 500 (CYK), 575 (CYK_Lang), 581 (CYK_eq1), 588 (CYK_eq2), 1009 (cyk)"
     checked: original
-    note: "(1), (2), (3)은 차례로 CYK_eq1, CYK_eq2, CYK_Lang 이다. 출처는 단어의 자리를 0 부터 세고 여기서는 1 부터 센다. 표를 채우는 프로그램이 바르다는 cyk 는 다루지 않는다."
+    note: "(1), (2), (3)은 차례로 CYK_eq1, CYK_eq2, CYK_Lang 이다. 출처는 단어의 자리를 0 부터 세고 여기서는 1 부터 센다. 표를 채우는 프로그램이 바르다는 cyk 는 다루지 않는다. 예시 '$aabb$의 표'의 언어 aⁿbⁿ (n ≥ 1) 은 출처가 G_anbn 이라는 다른 촘스키 정규형 문법으로 드는 언어이다."
   - ref: moore-automata-languages-grammars
     loc: "§9, p.21"
     checked: original
-    note: "문법이 단어를 만드는지를 작은 문제로 나누어 푸는 방법을 증명 없이 언급한다."
+    note: "문법이 단어를 만드는지를 작은 문제로 나누어 푸는 방법을 증명 없이 언급하고, 서로 다른 작은 문제가 몇 개인지 독자에게 묻는다. (4)의 칸의 개수가 그 물음에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 무작위 기계와 문법의 변환, 짧은 나무의 한계, CYK 표를 셈해 맞췄다."
 updated: 2026-12-29

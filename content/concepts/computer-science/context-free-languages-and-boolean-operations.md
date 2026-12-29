@@ -11,11 +11,11 @@ requires: [languages-that-are-not-context-free, intersection-with-a-regular-lang
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "Exercise 45, Exercise 46, Exercise 50, p.23"
+    loc: "§10, p.23 (Exercise 45, Exercise 46, Exercise 50 과 그 사이의 본문)"
     checked: original
-    note: "세 결과 모두 출처에서는 연습문제이다. Exercise 45 는 두 문맥자유언어의 교집합을, Exercise 46 은 세 글자의 개수가 같은 언어의 여집합을, Exercise 50 은 복사 언어의 여집합의 문법을 묻는다."
+    note: "(1)–(3)의 문맥자유라는 부분은 출처에서 연습문제이다. Exercise 45 는 두 문맥자유언어의 교집합을, Exercise 46 은 aⁿbⁿcⁿ 의 여집합을, Exercise 50 은 복사 언어의 여집합의 문법을 묻는다. 예시 '합집합과 여집합으로 교집합 만들기'는 출처가 Exercise 45 뒤의 본문에서 여집합에 대해 닫혀 있지 않다는 것을 보이는 논법이다."
   - ref: afp-formal-languages
-    loc: "CFL_Not_Intersection_Closed.thy:41 (anbn_CFL), 177 (intersection_anbncn), 202 (CFL_intersection_not_closed)"
+    loc: "CFL_Not_Intersection_Closed.thy:103 (anbn_CFL), 177 (intersection_anbncn), 202 (CFL_intersection_not_closed)"
     checked: original
     note: "(1)에 해당한다. 출처도 같은 두 언어를 쓴다."
 status: reviewed

@@ -11,9 +11,9 @@ requires: [context-free-grammar, splitting-a-derivation, formal-language, revers
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "9절, p.19, Exercise 39"
+    loc: "9절, p.19, Exercise 39 와 그 앞의 {aᵐbⁿ : m > n} 의 문법"
     checked: original
-    note: "(3)과 (4)는 이 연습문제가 묻는 것이다. 출처는 풀이를 적지 않는다."
+    note: "(3)과 (4)는 이 연습문제가 묻는 것이다. 출처는 풀이를 적지 않는다. 예시 '두 언어를 이어 붙인 문법'은 aⁿbⁿ 을 만드는 변수 하나에 남는 글자를 만드는 규칙을 더한다는 점에서 출처의 {aᵐbⁿ : m > n} 의 문법과 같은 발상이다."
   - ref: afp-formal-languages
     loc: "Context_Free_Language.thy:66 (CFL_Un_closed), 95 (CFL_concat_closed)"
     checked: original

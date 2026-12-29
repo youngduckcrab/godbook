@@ -14,6 +14,10 @@ sources:
     loc: "Stack_To_Final_PDA.thy:37–51 (final_of_stack_delta, final_of_stack_pda), 338 (final_of_stack); Final_To_Stack_PDA.thy:35–49 (stack_of_final_delta, stack_of_final_pda), 433 (final_to_stack)"
     checked: original
     note: "(1)과 (2)는 각각 final_of_stack 과 final_to_stack 이다. (1)의 기계는 출처의 것과 같다. (2)에서 출처의 기계는 끝 상태에서 새 상태로 갈 때 맨 위 기호를 그대로 두고, 여기서는 그때 기호 하나를 꺼낸다."
+  - ref: moore-automata-languages-grammars
+    loc: "9절, Theorem 7 의 증명, p.20"
+    checked: original
+    note: "빈 스택일 때만 받아들인다고 해도 된다는 것을, 글자를 읽지 않는 걸음으로 남은 기호를 꺼내면 된다는 한 문장으로 적는다. (2)의 기계가 상태 d 에서 하는 일이 그것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 무작위 기계와 문법의 변환, 짧은 나무의 한계, CYK 표를 셈해 맞췄다."
 updated: 2026-12-29

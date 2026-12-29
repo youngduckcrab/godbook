@@ -11,9 +11,9 @@ requires: [context-free-grammar, formal-language, string-of-symbols, set, subset
 proof: full
 sources:
   - ref: afp-formal-languages
-    loc: "Context_Free_Grammar.thy:541–543 (deriven_concat1), 607–625 (derive_appendD), 627–659 (deriven_appendD); Context_Free_Language.thy:381–388 (Lang_lfp_eq_Lang, Lang_unfold), 407–408 (Langs_eq_inst_syms_Lang)"
+    loc: "Context_Free_Grammar.thy:541–543 (deriven_concat1), 607–625 (derive_appendD), 627–659 (deriven_appendD); Context_Free_Language.thy:381–388 (Lang_lfp_eq_Lang, Lang_unfold), 407–408 (Langs_eq_inst_syms_Lang), 410–419 (Lang_subset_if)"
     checked: original
-    note: "(1)은 deriven_appendD, (2)의 거꾸로 방향은 deriven_concat1, (3)의 첫 식은 Langs_eq_inst_syms_Lang 에 해당한다. 출처의 Lang_lfp_eq_Lang 은 변수마다의 언어가 규칙이 주는 연산의 가장 작은 고정점이라는 것이고, (4)는 그 가운데 가장 작다는 쪽을 포함 관계로 적은 것이다. (4)는 고정점 없이 유도의 길이에 대한 귀납법으로 증명한다."
+    note: "(1)은 deriven_appendD, (2)의 거꾸로 방향은 deriven_concat1, (3)의 첫 식은 Langs_eq_inst_syms_Lang 에 해당한다. (4)의 포함 관계는 Lang_subset_if 와 같은 진술이다. 출처는 변수마다의 언어가 규칙이 주는 연산의 가장 작은 고정점이라는 Lang_lfp_eq_Lang 에서 그것을 얻고, 이 항목은 고정점 없이 유도의 길이에 대한 귀납법으로 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 유도와 유도 나무의 증명을 다시 따지고 작은 문법에서 셈해 맞췄다."
 updated: 2026-12-29

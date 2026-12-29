@@ -11,9 +11,9 @@ requires: [derivation-tree, derivations-and-derivation-trees, context-free-gramm
 proof: full
 sources:
   - ref: afp-formal-languages
-    loc: "Pumping_Lemma_CFG.thy:161 (substitution); Infinite_iff_Pumpable.thy:21, 160 (reach_Tm_ctxt1, infinite_Lang_iff_pumpable)"
+    loc: "Pumping_Lemma_CFG.thy:161 (substitution); Infinite_iff_Pumpable.thy:21, 160 (reach_Tm_ctxt1, infinite_Lang_iff_pumpable); Parse_Tree.thy:205 (finite_ptrees_height_le)"
     checked: original
-    note: "큰 나무의 자리에 작은 나무를 넣는 방법은 substitution 과 같은 생각이다. (3)과 견줄 수 있는 출처의 infinite_Lang_iff_pumpable 은, 쓸모 있는 변수만 있는 아무 문법에서 언어가 무한한 것을 어떤 변수가 글자를 더하며 자기 자신에 이르는 것으로 나타낸다. 이 항목의 (3)은 촘스키 정규형에서 단어의 길이로 나타낸다."
+    note: "큰 나무의 자리에 작은 나무를 넣는 방법은 substitution 과 같은 생각이다. (3)과 견줄 수 있는 출처의 infinite_Lang_iff_pumpable 은, 쓸모 있는 변수만 있는 아무 문법에서 언어가 무한한 것을 어떤 변수가 글자를 더하며 자기 자신에 이르는 것으로 나타낸다. 이 항목의 (3)은 촘스키 정규형에서 단어의 길이로 나타낸다. 확인 질문 '(1) 에서 높이가 |V| 이하인 유도 나무는 유한 개일까요?'는 finite_ptrees_height_le 와 같은 발상이고, 출처의 그 진술은 높이가 아니라 크기를 묶는다."
   - ref: moore-automata-languages-grammars
     loc: "§10, Lemma 2 의 증명, p.21–22"
     checked: original

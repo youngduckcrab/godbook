@@ -11,9 +11,9 @@ requires: [pumping-lemma-for-context-free-languages, intersection-with-a-regular
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "§10, p.22–23 (세 글자의 개수가 같은 언어); Exercise 48, Exercise 49, p.23"
+    loc: "§10, p.22–23 (세 글자의 개수가 같은 언어); Exercise 48, Exercise 49, p.23; Exercise 43, p.21"
     checked: original
-    note: "출처는 세 글자의 개수가 같은 단어 전체의 언어를 정규언어와의 교집합으로 (1)의 언어로 바꾼 뒤 펌핑 보조정리를 쓰고, (2)와 (3)의 언어는 연습문제로 낸다. Exercise 49 의 힌트는 정규언어와의 교집합으로 (3)을 (2)로 돌리라는 것이다. 이 항목은 (2)와 (3)을 같은 단어 하나로 한꺼번에 증명하고, 힌트의 방법은 예시에 적는다."
+    note: "출처는 세 글자의 개수가 같은 단어 전체의 언어를 정규언어와의 교집합으로 (1)의 언어로 바꾼 뒤 펌핑 보조정리를 쓰고, (2)와 (3)의 언어는 연습문제로 낸다. Exercise 49 의 힌트는 정규언어와의 교집합으로 (3)을 (2)로 돌리라는 것이다. 이 항목은 (2)와 (3)을 같은 단어 하나로 한꺼번에 증명하고, 힌트의 방법은 예시 '$ww$를 정규언어로 걸러 내기'에 적는다. Exercise 48 은 Exercise 44 의 길이 조건이 필요하다고 적고, 반례 '길이의 조건을 쓰지 않으면'이 그 까닭이다. 예시 '안에 들어 있는 두 쌍'은 문맥자유언어가 엇갈린 관계는 다루지 못하고 안에 든 관계는 다룬다는 p.23 의 말과 같은 내용이다. 마지막 확인 질문의 언어는 출처의 첫 언어이다. (4)는 한 글자 위의 문맥자유언어가 정규언어라는 Exercise 43 에서도 얻을 수 있다."
   - ref: afp-formal-languages
     loc: "AnBnCn_not_CFL.thy:225 (anbncn_not_cfl)"
     checked: original

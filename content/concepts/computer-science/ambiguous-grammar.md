@@ -12,7 +12,11 @@ sources:
   - ref: moore-automata-languages-grammars
     loc: "11절, pp.23–24 (모호한 문법과 모호하지 않은 문법, Exercise 51)"
     checked: original
-    note: "출처는 단어마다 유도 나무가 하나뿐이라는 것으로 모호하지 않은 문법을 정의하고, 괄호의 언어 D₂ 의 모호하지 않은 문법과 모호한 문법을 예로 든다. (1)–(3)은 출처의 진술이 아니다. (2)의 판정은 이 항목에서 만들었다. 출처가 이어서 말하는, 어떤 문법으로도 모호함을 피할 수 없는 언어는 이 항목에서 다루지 않는다."
+    note: "출처는 단어마다 유도 나무가 하나뿐이라는 것으로 모호하지 않은 문법을 정의하고, 괄호의 언어 D₂ 의 모호하지 않은 문법과 모호한 문법을 예로 든다. 한 언어가 모호한 문법과 모호하지 않은 문법을 함께 가질 수 있다는 것도 본문(p.23)에 있고, (3)은 그것을 더하기 기호의 식으로 보인다. (2)는 Exercise 51 같은 확인을 규칙마다의 두 조건으로 적은 것이다. 출처가 이어서 말하는, 어떤 문법으로도 모호함을 피할 수 없는 언어는 이 항목에서 다루지 않는다."
+  - ref: afp-formal-languages
+    loc: "Parse_Tree.thy:538–600 (subsection Ambiguity: ambiguous, unambiguous, ambiguous_if_not_laminar, ambiguous_if_disj_same)"
+    checked: original
+    note: "모호하다는 것의 정의가 이 항목과 같다. 출처의 두 보조정리는 문법이 모호하기 위한 충분조건이고, 이 항목의 (2)는 모든 변수에서 모호하지 않기 위한 필요충분조건이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 유도와 유도 나무의 증명을 다시 따지고 작은 문법에서 셈해 맞췄다."
 updated: 2026-12-29

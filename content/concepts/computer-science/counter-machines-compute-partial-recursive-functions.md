@@ -11,13 +11,17 @@ requires: [counter-machine, building-counter-machines, partial-recursive-functio
 proof: full
 sources:
   - ref: afp-formal-languages
-    loc: "Minsky.thy:435–528 (subsection Primitive recursive functions: mk_minsky_apply3, mk_minsky_comp3_3, mk_minsky_prim_rec, mk_minsky_PrimRec), Minsky.thy:530–697 (subsection Recursively enumerable sets as Minsky machines: ce_set_pair_by_minsky, ce_set_by_minsky), Minsky.thy:746–764 (minsky_reaching_0_not_computable)"
+    loc: "Minsky.thy:435–528 (subsection Primitive recursive functions: mk_minsky_apply3, mk_minsky_comp3_3, mk_minsky_prim_rec, mk_minsky_PrimRec), Minsky.thy:530–693 (subsection Recursively enumerable sets as Minsky machines: ce_set_pair_by_minsky, ce_set_by_minsky), Minsky.thy:746–760 (minsky_reaching_0_not_computable), Minsky.thy:762–789 (rec_inseparable_fixed_minsky_reaching_0_1)"
     checked: original
-    note: "출처는 1, 2, 3자리 원시 재귀 함수를 계산하는 기계를 만들고, 계산 가능 열거 집합의 기계는 원시 재귀 함수의 값이 0 인 y 를 차례로 찾는 되풀이 하나를 더해 만든다. 이 항목은 자리 수를 제한하지 않고 최소화까지 귀납법에 넣어 부분 재귀 함수 전체를 다루며, (2)는 계산 가능 열거 집합이 부분 재귀 함수의 정의역이라는 사실로 얻는다. 원시 재귀의 되풀이에서 한 걸음마다 지키는 등식은 mk_minsky_prim_rec 의 것과 같은 생각이다. 출처의 minsky_reaching_0_not_computable 은 기계와 처음 값을 함께 부호화한 수의 집합에 관한 것이고, 여기의 (3)은 기계 하나를 정해 두고 입력만 바꾼다."
+    note: "출처는 1, 2, 3자리 원시 재귀 함수를 계산하는 기계를 만들고, 계산 가능 열거 집합의 기계는 원시 재귀 함수의 값이 0 인 y 를 차례로 찾는 되풀이 하나를 더해 만든다. 이 항목은 자리 수를 제한하지 않고 최소화까지 귀납법에 넣어 부분 재귀 함수 전체를 다루며, (2)는 계산 가능 열거 집합이 부분 재귀 함수의 정의역이라는 사실로 얻는다. 원시 재귀의 되풀이에서 한 걸음마다 지키는 등식은 mk_minsky_prim_rec 의 것과 같은 생각이다. 출처의 minsky_reaching_0_not_computable 은 기계와 처음 값을 함께 부호화한 수의 집합에 관한 것이고, 그 증명은 기계 하나를 정해 두고 입력만 바꾼 것을 환원에 쓴다. rec_inseparable_fixed_minsky_reaching_0_1 은 기계 하나를 정해 두고, 상태 0 에 이르는 입력과 상태 1 에 이르는 입력을 결정가능 집합으로 가를 수 없다고 진술한다. 여기의 (3)도 기계 하나를 정해 두고 입력만 바꾼다."
   - ref: coq-undecidability-context-free
     loc: "MM.v:92–96 (MM_computable)"
     checked: original
     note: "계수기 기계로 계산할 수 있는 관계의 정의만 견주었다. 이 파일은 정의만 담고 있다."
+  - ref: moore-automata-languages-grammars
+    loc: "7절, p.15"
+    checked: original
+    note: "입력을 한 글자씩 읽으며 걸음마다 계수기를 1 씩 바꾸는 오토마톤을 다루고, 글자마다 한 걸음이라는 제한을 풀면 계수기 두 개로도 모든 계산을 할 수 있다고 증명 없이 적는다. 이 항목은 계수기의 개수를 둘로 줄이지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 부호와 한계의 식, 배치의 짝, 환원의 방향을 다시 따졌다."
 updated: 2026-12-29

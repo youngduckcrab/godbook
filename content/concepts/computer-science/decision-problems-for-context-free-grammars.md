@@ -11,11 +11,11 @@ requires: [context-free-grammar, derivation-tree, short-derivation-trees, chomsk
 proof: full
 sources:
   - ref: afp-formal-languages
-    loc: "CYK.thy:500 (CYK 표의 정의가 놓인 곳), CYK.thy:1009, Context_Free_Grammar.thy:2046–2215 (쓸모 있는 변수의 계산)"
+    loc: "CYK.thy:500 (CYK 표의 정의가 놓인 곳), CYK.thy:1009 (cyk), Context_Free_Grammar.thy:2046–2217 (쓸모 있는 변수의 계산: useful_reachable_productive)"
     checked: original
     note: "출처는 촘스키 정규형 문법에서 단어의 소속을 CYK 표로 셈하고, 쓸모 있는 변수를 셈하는 일을 단어를 만드는 변수만 남기는 것과 거기서 시작 변수에서 닿는 변수를 찾는 것으로 나눈다. 이 항목은 정규형으로 고치지 않고 유도 나무의 높이에 대한 재귀로 두 물음을 한 방법으로 다루며, 셈하는 관계가 원시 재귀임을 보인다."
   - ref: coq-undecidability-context-free
-    loc: "CFG.v:7–33 (rule, cfg, rew_cfg, L)"
+    loc: "CFG.v:8–29 (sig, rule, cfg, rew_cfg, rewt, terminal, L)"
     checked: original
     note: "출처도 기호를 수로, 규칙을 수와 수의 목록의 쌍으로, 문법을 시작 기호와 규칙의 목록으로 적는다. 출처에서는 왼쪽에 나오지 않는 수가 글자의 구실을 하고, 여기서는 짝수가 글자, 홀수가 변수이다."
 status: reviewed

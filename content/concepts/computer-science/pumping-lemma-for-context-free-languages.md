@@ -11,9 +11,9 @@ requires: [chomsky-normal-form, trees-in-chomsky-normal-form, derivation-tree, d
 proof: full
 sources:
   - ref: moore-automata-languages-grammars
-    loc: "§10, Lemma 2 와 Figure 9, p.21–22; Exercise 44, p.22"
+    loc: "§10, Lemma 2 와 Figure 9, p.21–22; Exercise 44, p.22; 5절, p.12"
     checked: original
-    note: "Lemma 2 는 상수보다 긴 단어를 다섯 조각으로 나누고, 가운데 세 조각의 길이에 관한 조건은 Exercise 44 가 따로 묻는다. 둘째와 넷째 조각이 함께 비지 않게 하려고 문법을 먼저 고치는데, 그렇게 고칠 수 있다는 것은 출처에서 독자의 연습이다. 이 항목은 촘스키 정규형에서 두 조건을 한꺼번에 증명하고, 단어의 길이가 상수와 같을 때도 넣는다."
+    note: "Lemma 2 는 상수보다 긴 단어를 다섯 조각으로 나누고, 가운데 세 조각의 길이에 관한 조건은 Exercise 44 가 따로 묻는다. 둘째와 넷째 조각이 함께 비지 않게 하려고 문법을 먼저 고치는데, 그렇게 고칠 수 있다는 것은 출처에서 독자의 연습이다. 이 항목은 촘스키 정규형에서 두 조건을 한꺼번에 증명하고, 단어의 길이가 상수와 같을 때도 넣는다. 확인 질문 '펌핑 보조정리의 조건이 성립하면 그 언어는 문맥자유언어라고 말할 수 있을까요?'는 출처가 정규언어의 펌핑 보조정리에 대해 p.12 에서 하는 말과 같은 내용이고, 반례 '한 조각만 되풀이하려 하면'의 aⁿbⁿ 은 같은 쪽에서 정규언어의 펌핑 보조정리를 쓰는 예이다."
   - ref: afp-formal-languages
     loc: "Pumping_Lemma_CFG.thy:161 (substitution), 296 (inner_pumping), 354 (pumping_property), 358 (Pumping_Lemma_CNF), 363 (Pumping_Lemma)"
     checked: original

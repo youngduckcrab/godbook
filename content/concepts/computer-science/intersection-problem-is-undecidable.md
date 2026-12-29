@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 주어진 튜링 기계가 빈 단어를 받아들이는지를 묻는 일로 바꾸어 보이라는 연습문제이다. 이 항목은 정지 집합과 계수기 기계를 쓰고, 문법을 수로 적어 환원하는 함수가 원시 재귀임을 보인다."
   - ref: coq-undecidability-context-free
-    loc: "CFG.v:40 (CFI), CFG_undec.v:21 (CFI_undec), CFPI_to_CFI.v:11"
+    loc: "CFG.v:40 (CFI), CFG_undec.v:21 (CFI_undec), CFPI_to_CFI.v:10–11, CFP.v:25–30 (CFPI), PCP_to_CFPI.v:119"
     checked: original
-    note: "같은 정리의 형식 증명이다. 출처는 포스트 대응 문제에서 카드 문제를 거쳐 환원하고, 이 항목은 계산 기록을 쓴다."
+    note: "같은 정리의 형식 증명이다. 출처는 포스트 대응 문제를, 변수가 하나이고 규칙마다 그 변수를 두 단어 사이에 두는 문법(Post grammar) 둘의 교집합 문제 CFPI 로 환원하고 그것을 다시 이 문제로 환원하며, 이 항목은 계산 기록을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 단원을 끝까지 읽고, 부호와 한계의 식, 배치의 짝, 환원의 방향을 다시 따졌다."
 updated: 2026-12-29

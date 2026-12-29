@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "두 오토마톤의 언어가 다르면 상태의 수의 곱보다 짧은 단어에서 답이 갈린다는 연습문제이다. (4)의 같은가의 판정이 이 한계를 쓴다. 오토마톤을 수로 적고 판정하는 관계가 원시 재귀임을 보이는 부분은 이 사이트에서 적었다."
   - ref: coq-reglang
-    loc: "dfa.v:218–262 (Decidability of Language Equivalence: dfa_inhab, dfa_empty, dfa_equiv, dfa_incl)"
+    loc: "dfa.v:218–269 (Decidability of Language Equivalence: dfa_inhab, dfa_empty, dfa_equiv, dfa_incl)"
     checked: original
     note: "출처는 언어가 비어 있는지를 도달 가능한 상태로 판정하고, 같은가와 포함되는가를 두 오토마톤을 합친 오토마톤이 비어 있는가로 바꾼다. 이 항목은 길이가 정해진 단어를 모두 살펴보는 방법을 쓴다. 출처에서 판정할 수 있다는 것은 증명 보조기 안의 계산이고, 여기서는 원시 재귀 관계라는 것이다."
 status: reviewed
