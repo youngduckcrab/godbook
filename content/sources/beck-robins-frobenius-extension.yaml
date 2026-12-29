@@ -1,0 +1,10 @@
+type: paper
+authors: [Matthias Beck, Sinai Robins]
+title: "An extension of the Frobenius coin-exchange problem"
+edition: "arXiv:math/0204037v1 [math.NT] 2 Apr 2002"
+year: 2002
+url: https://arxiv.org/abs/math/0204037
+arxiv: "math/0204037"
+access: open
+license: arXiv 의 assumed-1991-2003 표시 (열린 라이선스가 아니다)
+note: "8쪽. 인쇄 쪽 = PDF 쪽. Theorem 1, 2(1쪽, 두 수의 프로베니우스 수와 표현되지 않는 수의 개수), Theorem 6(3쪽, 포포비추의 공식. 증명 대신 유수로 푸는 연습문제의 차례를 준다), 식 (3)(5쪽, n 을 ab 만큼 늘리기). 열린 라이선스가 아니므로 문장을 옮기지 않는다. sha256: 3bb8fba30171f5f3a6b6445e67381e8e3fe8b9c331711fb1be33fdf32a0cab6b"
