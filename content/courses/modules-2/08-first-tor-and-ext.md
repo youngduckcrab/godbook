@@ -1,7 +1,7 @@
 ---
 title: Tor 와 Ext 의 입문
-summary: 텐서곱이 짧은 완전열의 왼쪽 끝을 지키지 못할 때 그 어긋남을 재는 가군 Tor₁ 을 평탄 표시로 정의하고, 여섯 항의 완전열과 평탄성의 판정, 순환 가군과 유한생성 아벨군의 계산을 다룬다.
-concepts: [first-tor-module, six-term-sequence-for-tor, tor-of-cyclic-modules]
+summary: 텐서곱이 짧은 완전열의 왼쪽 끝을 지키지 못할 때 그 어긋남을 재는 가군 Tor₁ 과, 부분가군에서 나가는 준동형이 전체로 넓혀지지 않을 때 그 어긋남을 재는 가군 Ext¹ 을 다룬다. 둘 다 여섯 항의 완전열을 증명하고 순환 가군에서 계산한다. Ext¹ 로 가군의 확대를 가려내고, Tor₁ 로 단체 호몰로지의 계수를 바꾸는 보편 계수 정리를 증명한다.
+concepts: [first-tor-module, six-term-sequence-for-tor, tor-of-cyclic-modules, first-ext-module, extensions-of-modules, universal-coefficient-theorem, universal-coefficient-examples]
 ---
 
 평탄하지 않은 가군을 텐서곱하면 단사 준동형이 단사로 남지 않을 수 있습니다. 앞에서는 언제 이런 일이 없는지를 물었습니다. 이 단원에서는 일어났을 때 얼마나 어긋나는지를 가군 하나로 잽니다.
@@ -11,3 +11,11 @@ concepts: [first-tor-module, six-term-sequence-for-tor, tor-of-cyclic-modules]
 [[six-term-sequence-for-tor|Tor₁의 완전열과 평탄성]]은 텐서곱의 오른쪽 완전열을 왼쪽으로 세 항 늘립니다. 왼쪽 끝의 핵은 $\operatorname{Tor}_1^R(M, N'')$에서 오는 연결 준동형의 상입니다. 그래서 $M$이 평탄한 것은 정확히 모든 $\operatorname{Tor}_1^R(M, N)$이 영가군일 때이고, 평탄성의 아이디얼 판정도 Tor₁의 말로 다시 읽힙니다.
 
 [[tor-of-cyclic-modules|순환 가군과 유한생성 아벨군의 Tor₁]]에서는 답을 직접 계산합니다. $\mathbb{Z}_m$과 $\mathbb{Z}_n$의 Tor₁은 $\mathbb{Z}_{\gcd(m, n)}$이고, 유한생성 아벨군에서는 두 꼬임 부분만 답에 남습니다. 정역 $D$의 분수체를 $D$로 나눈 몫과의 Tor₁은 꼬임 부분가군입니다. 꼬임곱이라는 이름은 이 결과와 맞습니다.
+
+텐서곱 대신 준동형의 가군을 쓰면 짝이 되는 물음이 나옵니다. $F$의 부분가군 $K$에서 $N$으로 가는 준동형을 $F$ 전체로 넓힐 수 있을까요? [[first-ext-module|유한생성 가군의 Ext¹]]은 넓혀지지 않는 정도를 잽니다. 여기서는 $M$이 유한생성일 때만 다루고, 유한한 기저가 있는 가군 $F$에서 $M$으로 가는 전사마다 가군을 하나씩 둡니다. 전사를 바꾸어도 답은 동형이고, 그 동형사상은 하나로 정해집니다. $M$이 사영 가군이라는 것과 둘째 자리의 가군이 바에르 조건을 만족한다는 것이 모두 Ext¹이 사라진다는 말로 적힙니다.
+
+[[extensions-of-modules|가군의 확대와 Ext¹]]은 이 가군의 원소가 무엇을 세는지 보여 줍니다. 부분가군이 $N$이고 몫이 $M$인 짧은 완전열마다 Ext¹의 원소가 하나 정해지고, 두 짧은 완전열의 원소가 같은 것은 정확히 둘이 동치일 때입니다. $0$은 갈라지는 경우입니다. 소수 $p$에서 $\mathbb{Z}_p$의 $\mathbb{Z}_p$에 의한 확대는 동치를 빼고 $p$개이지만, 가운데에 오는 가군은 $\mathbb{Z}_p \oplus \mathbb{Z}_p$와 $\mathbb{Z}_{p^2}$ 두 가지뿐입니다.
+
+끝의 두 항목은 단체 호몰로지로 돌아갑니다. [[universal-coefficient-theorem|호몰로지의 보편 계수 정리]]는 계수를 바꾼 $p$번째 호몰로지가 $p$번째 호몰로지의 텐서곱과 $p - 1$번째 호몰로지의 Tor₁로 이루어진다고 말합니다. 정수 계수에서는 두 배해야 경계가 되던 순환이 $\mathbb{Z}_2$ 계수에서 새 순환을 만드는 일을 Tor₁이 셉니다. [[universal-coefficient-examples|보편 계수 정리의 예]]에서는 원환면, 사영평면, 클라인 병 모양의 복합체에서 앞서 직접 계산한 답을 정수 계수의 답만으로 다시 얻습니다. 거꾸로 모든 $n \ge 2$에서 $\mathbb{Z}_n$ 계수 호몰로지의 원소의 개수를 알면 정수 계수 호몰로지가 정해집니다.
+
+이름에 붙은 $1$은 번호입니다. 이 단원은 첫째 것만 다루고, $\operatorname{Tor}_2$ 이후와 $\operatorname{Ext}^2$ 이후의 높은 번호는 다루지 않습니다.
