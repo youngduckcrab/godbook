@@ -5,11 +5,9 @@ summary: 곱셈이 가환이 아닌 환과 그 위의 왼쪽 가군을 정의하
 level: undergrad
 order: 83
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, linear-algebra-4, complex-linear-algebra, ring-theory-2, modules-over-euclidean-domains, matrix-groups-and-lie-algebras, model-theory-intro, modules-2]
+requires: [commutative-algebra-intro, set-theory-size-order-choice, representation-theory-of-finite-groups, language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, linear-algebra-4, complex-linear-algebra, ring-theory-2, modules-over-euclidean-domains, matrix-groups-and-lie-algebras, model-theory-intro, modules-2]
 status: in-progress
 planned_units:
-  - 단순가군과 반단순가군
-  - 아르틴–웨더번 정리
   - 제이컵슨 근기
   - 군대수와 나눗셈환
   - 텐서곱과 중심 단순 대수
