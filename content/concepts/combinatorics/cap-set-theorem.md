@@ -14,6 +14,18 @@ sources:
     loc: "Theorem 4, p. 2 와 그 증명, p. 3; Corollary 5, p. 3"
     checked: original
     note: "Theorem 4 는 임의의 유한체에서 합이 0 인 세 계수의 방정식에 대한 것이고, (1)은 원소가 셋인 체의 경우이다. 출처의 증명은 d 를 2(q − 1)n/3 으로 두고, 여기서는 d 를 4n/3 이하인 가장 큰 정수로 둔다. Corollary 5 는 크라메르의 정리로 o(2.756ⁿ) 을 얻는다. (2)는 극한을 쓰지 않고 모든 n 에서 성립하는 상수 3 의 부등식을 유한 합으로 증명한 것이다."
+  - ref: zhang-roth-type-theorems
+    loc: "3.4. Results in the Model Setting, p. 6; 4.3절, p. 12"
+    checked: original
+    note: "크루트, 레브, 파흐가 2016년에 다항식 방법을 들여오고 같은 해에 엘런버그와 헤이스베이트가 상한을 얻었다는 것을 적는다. 역사와 맥락의 근거이다. 4.3절에서 그 방법을 소개한다."
+  - ref: green-finite-field-models
+    loc: "4. Roth's Theorem and the iteration method, Conjecture 4.3, p. 8"
+    checked: original
+    note: "이 정리가 나오기 전의 글로, 세 원소의 체 위의 공간에서 최댓값이 3 보다 작은 수의 거듭제곱으로 눌린다는 것을 추측으로 적는다."
+  - ref: bajnok-additive-combinatorics-menu
+    loc: "Appetizers 의 cap-set 을 다루는 대목의 표, p. 66"
+    checked: original
+    note: "1차원부터 6차원까지의 정확한 최댓값 2, 4, 9, 20, 45, 112 를 적는다. 예시 '작은 차원에서의 수'의 실제 최댓값 2, 4, 9 와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

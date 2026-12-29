@@ -11,9 +11,13 @@ requires: [set, subset, set-operations, finite-set, number-of-elements-is-unique
 proof: full
 sources:
   - ref: mathlib4-additive-combinatorics
-    loc: "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean, 87–93행(big_intersection), 153–200행(invMulSubgroup), 319–335행(doubling_lt_three_halves)"
+    loc: "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean, 87–94행(big_intersection), 153–198행(invMulSubgroup), 319–338행(doubling_lt_three_halves)"
     checked: original
-    note: "아벨군이 아닐 수도 있는 군에서 같은 결론을 형식화한 것이다. 거기서는 곱셈 표기로 A 의 역원과 A 의 곱이 부분군이고 A 가 그 왼쪽 잉여류와 오른쪽 잉여류에 들어 있다고 적는다. 이 항목은 아벨군으로 좁히고 덧셈 표기로 썼다. 두 평행이동의 겹침을 2|A| − |A + A| 로 어림하고, A 의 절반보다 큰 두 부분집합이 만난다는 것으로 닫혀 있음을 보이며, 짝을 세어 부분군의 크기를 2|A| 아래로 누르는 줄기는 같다. (3)의 ℤ 의 집합 {0, 1} 은 156행과 323행의 주석에 있는 예와 같다. (2)는 이 사이트가 역으로 더한 것이다."
+    note: "아벨군이 아닐 수도 있는 군에서 같은 결론을 형식화한 것이다. 거기서는 곱셈 표기로 A 의 역원과 A 의 곱이 부분군이고 A 가 그 왼쪽 잉여류와 오른쪽 잉여류에 들어 있다고 적는다. 이 항목은 아벨군으로 좁히고 덧셈 표기로 썼다. 두 평행이동의 겹침을 2|A| − |A + A| 로 어림하고, A 의 절반보다 큰 두 부분집합이 만난다는 것으로 닫혀 있음을 보이며, 짝을 세어 부분군의 크기를 2|A| 아래로 누르는 줄기는 같다. (3)의 ℤ 의 집합 {0, 1} 은 156행과 323행의 주석에 있는 예와 같다."
+  - ref: sanders-structure-of-set-addition
+    loc: "1. Introduction, p. 1–2; Proposition 1.1, p. 2"
+    checked: original
+    note: "Proposition 1.1 은 |A + A| ≤ K|A| 이고 K 가 1.5 보다 작으면 크기가 K|A| 이하인 부분군이 있고 A 가 그 잉여류에 든다는 것으로, (1)의 결론에 해당하며 증명 없이 인용한다. 그 앞에서는 잉여류 W 의 부분집합 A 가 |W| ≤ K|A| 이면 배증이 K 라는 것을 A + A ⊂ W + W 로 보이고, 명제 뒤에서는 그렇게 만든 집합의 배증이 모두 1.5 보다 작다고 적는다. (2)의 부등식이 이것이고, (2)의 두 등식은 이 항목에서 더 적은 것이다. 2쪽은 x + H 의 위수가 4 일 때 H 와 x + H 의 합집합의 배증이 꼭 1.5 라는 예도 들며, 반례 '유한군에서 배증이 꼭 2분의 3인 집합'은 거기서 H 가 자명한 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

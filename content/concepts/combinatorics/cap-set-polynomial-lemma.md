@@ -11,13 +11,17 @@ requires: [exponent-vectors, polynomial-ring-in-several-variables, substitution-
 proof: full
 sources:
   - ref: ellenberg-gijswijt-cap-sets
-    loc: "Proposition 2 와 그 증명, p. 2; 그 앞의 S_n, m_d 의 정의, p. 2"
+    loc: "Proposition 2 와 그 증명, p. 2; 그 앞의 M_n, S_n 의 정의, p. 1 과 S_n^d, m_d 의 정의, p. 2"
     checked: original
     note: "임의의 유한체 위에서 합이 0 인 세 계수 α, β, γ 에 대하여 증명한다. 여기서는 원소가 셋인 체와 α = β = 1, γ = −2 인 경우만 적는다. 출처는 성분이 P(αa + βb) 인 행렬을 두 행렬의 합으로 써서 계수를 누르고, 여기서는 같은 식을 함수 공간의 선형사상으로 읽어 상의 차원을 누른다. (1)의 평가 사상은 출처가 단항식의 공간에서 함수 공간으로의 동형사상으로 적은 것이다."
   - ref: ellenberg-gijswijt-cap-sets
     loc: "Theorem 4 의 증명, p. 3"
     checked: original
     note: "차수가 d 보다 큰 단항식과 차수가 (q − 1)n − d 보다 작은 단항식이 일대일로 대응한다고 적는다. (1)의 마지막 등식이 q = 3 인 경우이다."
+  - ref: zhang-roth-type-theorems
+    loc: "4.3절, Lemma 4.16, p. 12"
+    checked: original
+    note: "엘런버그와 헤이스베이트의 Proposition 2 를 같은 꼴로 옮겨 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,13 @@ requires: [group, power-in-a-group, sumset, iterated-sumset, subgroup-generated-
 proof: full
 sources:
   - ref: sanders-structure-of-set-addition
-    loc: "4. Ruzsa's covering lemma, Proposition 4.3, p. 11"
+    loc: "4. Ruzsa's covering lemma, Proposition 4.3, p. 11; 1. Introduction, p. 1; 5. Relative polynomial growth, p. 12"
     checked: original
-    note: "출처의 진술은 G 의 지수(exponent)가 r 일 때 ⟨A⟩ 의 크기가 K² r^{K⁴}|A| 이하라는 것이다. 이 항목은 모든 g 에서 r·g = 0 이라는 것만 가정하고 지수의 자리에 K⁴ 의 바닥을 썼다. T 를 잡아 A + A + (−A) 를 덮는 데까지는 출처의 증명이다. 그 뒤에 출처는 A 를 n 번 더한 집합이 ⟨T⟩ + A + (−A) 에 든다는 것을 귀납법으로 보이고 뺀 쪽은 대칭으로 처리한다. 이 항목은 A 의 원소가 ⟨T⟩ + A + (−A) 의 안정자에 든다는 것을 보여 한 번에 끝낸다. (2)의 (i)의 등식과 (3)은 이 사이트가 덧붙인 것이다. (1)은 출처의 증명이 이유를 적지 않고 쓰는 어림이다."
+    note: "출처의 진술은 G 의 지수(exponent)가 r 일 때 ⟨A⟩ 의 크기가 K² r^{K⁴}|A| 이하라는 것이다. 이 항목은 모든 g 에서 r·g = 0 이라는 것만 가정하고 지수의 자리에 K⁴ 의 바닥을 썼다. T 를 잡아 A + A + (−A) 를 덮는 데까지는 출처의 증명이다. 그 뒤에 출처는 A 를 n 번 더한 집합이 ⟨T⟩ + A + (−A) 에 든다는 것을 귀납법으로 보이고 뺀 쪽은 대칭으로 처리한다. 이 항목은 A 의 원소가 ⟨T⟩ + A + (−A) 의 안정자에 든다는 것을 보여 한 번에 끝낸다. 출처의 증명은 ⟨A⟩ 가 ⟨T⟩ + A + (−A) 에 포함된다는 것을 얻고, (2)의 (i)은 그것을 등식으로 적은 것이다. 1쪽은 잉여류 W 의 부분집합 A 가 |W| ≤ K|A| 이면 배증이 K 라는 것을 A + A ⊂ W + W 로 보이며, W = ⟨A⟩ 인 경우가 (3)이다. 12쪽은 지수가 유계가 아니면 A 가 생성하는 부분군이 유한하다고 기대할 수 없다고 하고 ℤ 를 예로 들며, 반례 '정수에서 깨지는 예'가 그 경우이다. (1)은 출처의 증명이 이유를 적지 않고 쓰는 어림이다."
+  - ref: green-ruzsa-freiman-theorem
+    loc: "1. Introduction, p. 2"
+    checked: original
+    note: "꼬임이 r 로 유계인 군에서 |A + A| ≤ K|A| 이면 A 가 크기 K² r^{K⁴}|A| 이하인 부분군의 잉여류에 든다는 것을 루자의 정리로 증명 없이 인용한다. (2)의 (ii)는 A 가 생성하는 부분군의 크기로 적은 같은 꼴의 어림이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

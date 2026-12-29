@@ -11,13 +11,17 @@ requires: [fourier-transform-on-finite-abelian-group, parseval-and-convolution-o
 proof: full
 sources:
   - ref: green-finite-field-models
-    loc: "3. Uniformity, Proposition 3.3 과 그 증명, p. 5"
+    loc: "3. Uniformity, Proposition 3.3 과 그 증명과 그 다음 문단, p. 5; 4. Roth's Theorem and the iteration method, Lemma 4.2, p. 7"
     checked: original
-    note: "출처는 원소가 p 개인 체 위의 벡터공간에서 계수가 p 와 서로소인 k 변수의 일차방정식을 다루고, 해의 개수를 계수 λ₁ξ, …, λ_kξ 에서의 푸리에 변환의 곱의 합으로 쓴 뒤 자명한 항을 떼어 나머지를 횔더 부등식으로 어림한다. (1)은 k = 3 인 식을 일반 유한 아벨군과 임의의 정수 계수에 대하여 적은 것이고, (5)는 세 변수 가운데 하나의 계수만 어림하고 나머지는 코시–슈바르츠 부등식으로 다룬 것이다."
+    note: "출처는 원소가 p 개인 체 위의 벡터공간에서 계수가 p 와 서로소인 k 변수의 일차방정식을 다루고, 해의 개수를 계수 λ₁ξ, …, λ_kξ 에서의 푸리에 변환의 곱의 합으로 쓴 뒤 자명한 항을 떼어 나머지를 횔더 부등식으로 어림한다. (1)은 k = 3 인 식을 일반 유한 아벨군과 임의의 정수 계수에 대하여 적은 것이고, (5)는 세 변수 가운데 하나의 계수만 어림하고 나머지는 코시–슈바르츠 부등식으로 다룬 것이다. 출처는 계수가 (1, 1, −2) 인 경우가 길이 3 인 등차수열이고 (1, 1, −1) 인 경우가 x + y = z 의 해라는 것을 따로 짚고, Lemma 4.2 에서 앞의 경우를 쓴다."
   - ref: zhang-roth-type-theorems
     loc: "4.1. The Integer Case 의 4.1.1. Global 3-AP Counting, p. 7"
     checked: original
     note: "정수의 집합의 세 항 등차수열의 개수를 원 위의 적분으로 쓰고, 법 N 의 정수의 집합에 대해서는 푸리에 변환의 내적으로 쓴다. 앞의 식의 적분할 함수가 (2)의 항과 같은 꼴이다."
+  - ref: zhang-roth-type-theorems
+    loc: "3.2. Roth's Theorem and the Relative Version in the Primes, Remark (1), p. 4"
+    checked: original
+    note: "두 원소의 체 위의 공간에서 첫 성분이 1 인 원소 전체는 밀도가 1/2 인데도 x + y − z = 0 의 해를 갖지 않는다고 적는다. 부분군의 잉여류에 해가 없다는 예시 '부분군과 그 잉여류'와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

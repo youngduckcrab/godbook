@@ -18,6 +18,10 @@ sources:
     loc: "Mathlib/Combinatorics/Additive/RuzsaCovering.lean:30–54 (ruzsa_covering_mul)"
     checked: original
     note: "덧셈 표기로 읽으면 (1)의 (i)과 (ii)의 형식 증명이고, S 가 공집합이 아니라는 가정이 진술에 있다."
+  - ref: petridis-plunnecke-estimates
+    loc: "4 The Non-Abelian Setting: Tao's Theorem, Lemma 4.1, p. 8"
+    checked: original
+    note: "아벨군이 아닐 수도 있는 군에서 (1)의 (i)과 (ii)에 해당하는 진술을 증명 없이 인용한다. 출처의 A, B, S 가 차례로 이 항목의 S, A, T 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

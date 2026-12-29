@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "Theorem 4.1 은 상수를 밝히지 않은 어림이고, 큰 푸리에 계수가 있으면 어떤 초평면의 평행이동에서 밀도가 늘어난다는 것을 되풀이해 증명한다. 여기서는 밀도를 되풀이해 늘리는 대신 차원 n 과 n − 1 의 최댓값을 잇는 부등식 (1)을 증명하고 귀납법을 쓴다. (1)과 (2)의 상수 2 는 그 귀납법에서 나온다."
   - ref: zhang-roth-type-theorems
-    loc: "3.4. Roth's Theorem on General Abelian Groups, p. 6"
+    loc: "3.4. Results in the Model Setting, pp. 5–6"
     checked: original
     note: "원소의 개수가 홀수인 유한 아벨군 G 에서 최댓값이 G 의 원소의 개수의 2 배를 계수로 나눈 것 이하라는 1995 년의 결과로 소개한다. 증명은 싣지 않는다. (2)는 그 부등식에서 G 가 세 원소의 체 위의 n 차원 공간인 경우이다."
+  - ref: bajnok-additive-combinatorics-menu
+    loc: "Appetizers 의 cap-set 을 다루는 대목, pp. 66–68"
+    checked: original
+    note: "1차원부터 6차원까지의 정확한 최댓값의 표가 있고 처음 셋은 2, 4, 9 이다. 예시 '2차원과 3차원의 정확한 값'이 구하는 값과 같다. 출처는 3차원의 원소 아홉 개짜리 예를 다른 집합으로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

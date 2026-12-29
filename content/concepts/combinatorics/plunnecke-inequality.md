@@ -22,6 +22,10 @@ sources:
     loc: "Pluennecke_Ruzsa_Inequality.thy:505–553 (Cor_Plu_2_3), 559–621 (Cor_Plu_2_3_Pluennecke_ineq, Cor_Plu_2_3_1, Cor_Plu_2_3_2)"
     checked: original
     note: "(1)의 (i), (2)의 (i), (2)의 (iii)의 형식 증명이다. 형식 진술도 B 가 공집합인 경우를 허락한다."
+  - ref: mathlib4-additive-combinatorics
+    loc: "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean:212–227 (card_mul_pow_le), 257–267 (pluennecke_ruzsa_inequality_pow_mul, pluennecke_ruzsa_inequality_pow_div)"
+    checked: original
+    note: "덧셈 표기로 읽으면 212–227줄은 비율이 가장 작은 집합에서 (1)의 (i)의 어림을 페트리디스의 부등식과 k 에 대한 귀납법으로 얻는 것이고, 257–267줄은 (2)의 (i)과 (ii)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,17 @@ requires: [set, subset, finite-set, subset-of-finite-set, power-of-a-real-number
 proof: full
 sources:
   - ref: green-ruzsa-freiman-theorem
-    loc: "1. Introduction, 정수의 프라이만 정리의 진술, p. 1; 정수의 경우의 증명 개요 Step 1–4, p. 3"
+    loc: "1. Introduction, 정수의 프라이만 정리의 진술, p. 1; Theorem 1.1, p. 2; 정수의 경우의 증명 개요 Step 1–4, p. 3"
     checked: original
-    note: "이 항목의 증명은 출처의 개요와 같은 네 단계이다. 출처는 셋째 단계에서 창의 정리를, 넷째 단계에서 창의 덮기 방법을 써서 더 나은 상수를 얻는다. 이 항목은 큰 스펙트럼 전체와 루자의 덮기 보조정리를 쓰므로 차원의 상한이 K 의 거듭제곱을 지수로 갖는 훨씬 큰 수이다. 상수의 식은 이 항목에서 계산한 것이다. 출처의 진술은 A 를 담는 등차수열이 겹침 없다고 하지만, 이 항목은 그것을 주장하지 않는다. 출처의 본문은 일반 아벨군의 정리를 다룬다."
+    note: "이 항목의 증명은 출처의 개요와 같은 네 단계이다. 출처는 둘째 단계에서 더 큰 보어 집합을 찾고 넷째 단계를 더 경제적으로 하는 데에 창의 정리와 창의 덮기 방법을 써서 더 나은 상수를 얻는다. 이 항목은 큰 스펙트럼 전체와 루자의 덮기 보조정리를 쓰므로 차원의 상한이 K 의 거듭제곱을 지수로 갖는 훨씬 큰 수이다. 상수의 식은 이 항목에서 계산한 것이다. 출처의 진술은 A 를 담는 등차수열이 겹침 없다고 하지만, 이 항목은 그것을 주장하지 않는다. 출처의 본문은 일반 아벨군의 정리를 다룬다."
   - ref: sanders-structure-of-set-addition
-    loc: "6절, Proposition 6.1 과 그 뒤의 설명, p. 14"
+    loc: "Theorem 1.3 과 그 다음 문단, p. 3; 6절, Proposition 6.1 과 그 뒤의 설명, p. 14"
     checked: original
-    note: "보고류보프의 결과를 프라이만 정리의 증명에 들여온 것이 루자라는 것과, 두 사람의 결과가 덧셈집합 안에서 차원이 낮은 보어 집합을 찾는다는 것을 적은 곳이다."
+    note: "보고류보프의 결과를 프라이만 정리의 증명에 들여온 것이 루자라는 것과, 두 사람이 A 를 네 번 더한 집합 안에서 차원이 낮은 보어 집합을 찾는다는 것을 적은 곳이다. 3쪽은 이 정리를 프라이만이 비틀림이 없는 군에서 처음 증명했고 루자가 더 나은 상수의 새 증명을 주었다고 적는다."
+  - ref: green-finite-field-models
+    loc: "10. Freiman's Theorem, Theorem 10.7 과 그 다음의 Remark, p. 22"
+    checked: original
+    note: "Green 과 Ruzsa 의 일반 아벨군의 정리를 진술하고, 부분군과 일반화 등차수열의 합으로 담는다고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

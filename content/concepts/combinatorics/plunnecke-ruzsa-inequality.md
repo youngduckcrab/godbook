@@ -21,19 +21,23 @@ sources:
   - ref: sanders-structure-of-set-addition
     loc: "3. Plünnecke's inequality, Lemma 3.4, p. 9"
     checked: original
-    note: "출처가 결론으로 적은 |B||A + C| ≤ |A − B||B − C| 는 (3)의 (i)에서 가운데 집합의 부호를 바꾼 것과 같다. 출처의 증명은 두 성분을 더하는 곳에서 부호가 맞지 않으므로 따르지 않는다."
+    note: "출처가 결론으로 적은 |B||A + C| ≤ |A − B||B − C| 는 (3)의 (i)에서 가운데 집합의 부호를 바꾼 것과 같다. 출처의 증명은 (a(s) − b, b − c(s)) 의 두 성분의 합이 s 라고 적는데, 더한 값은 a(s) − c(s) 이고 출처에서 s 는 a(s) + c(s) 이다. 이 항목은 (3)의 (i)을 페트리디스 보조정리로 증명한다."
   - ref: green-ruzsa-freiman-theorem
     loc: "1. Introduction 의 Notation and Tools, Proposition 1.3, p. 4"
     checked: original
     note: "|A + A| 에 관한 (2)를 k, l 이 0 이상인 정수일 때로 적고 증명 없이 인용한다."
   - ref: mathlib4-additive-combinatorics
-    loc: "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean:173–189 (ruzsa_triangle_inequality_mul_mul_mul), 229–255 (pluennecke_ruzsa_inequality_pow_div_pow_mul, pluennecke_ruzsa_inequality_pow_div_pow_div)"
+    loc: "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean:173–189 (ruzsa_triangle_inequality_mul_mul_mul), 191–196 (ruzsa_triangle_inequality_mul_div_div), 229–255 (pluennecke_ruzsa_inequality_pow_div_pow_mul, pluennecke_ruzsa_inequality_pow_div_pow_div)"
     checked: original
-    note: "덧셈 표기로 읽으면 173–189줄이 (3)의 (i)이고 229–255줄이 (1)이다. (3)의 (i)의 증명은 이 형식 증명과 같은 길이다. 229–230줄의 설명은 더하기 꼴이 빼기 꼴보다 참으로 어렵고 두 가지로 세는 논증을 쓸 수 없다고 적는다."
+    note: "덧셈 표기로 읽으면 173–189줄이 (3)의 (i)이고 229–255줄이 (1)이다. (3)의 (i)의 증명은 이 형식 증명과 같은 길이다. 191–196줄은 가운데 집합의 부호를 바꾼 꼴 |A + C||B| ≤ |A − B||B − C| 이다. 229–230줄의 설명은 더하기 꼴이 빼기 꼴보다 참으로 어렵고 두 가지로 세는 논증을 쓸 수 없다고 적는다."
   - ref: afp-additive-combinatorics
     loc: "Pluennecke_Ruzsa_Inequality.thy:626–663 (Pluennecke_Ruzsa_ineq), 668–698 (Pluennecke_Ruzsa_ineq_alt, Pluennecke_Ruzsa_ineq_alt_2)"
     checked: original
     note: "k 와 l 이 1 이상일 때의 (1)의 (i)과 (2)의 형식 증명이다."
+  - ref: green-finite-field-models
+    loc: "10. Freiman's Theorem, p. 21"
+    checked: original
+    note: "|A + A| ≤ K|A| 이면 양의 정수 s, t 에서 |sA − tA| ≤ K^{s+t}|A| 라는 것을 플뤼네케 부등식(Plünnecke's inequality)이라는 이름으로 증명 없이 인용한다. (2)의 앞의 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

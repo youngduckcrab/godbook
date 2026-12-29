@@ -10,13 +10,25 @@ summary: 아벨군의 부분집합 안에서 x + y = 2z 인 원소가 x = y = z 
 requires: [group, number-groups, power-in-a-group, subgroup, sumset, group-homomorphism, group-isomorphism, injective-surjective-bijective, image-and-preimage, external-direct-product, integers-modulo-n, van-der-waerden-theorem, number-of-elements-is-unique, subset-of-finite-set, sum-over-a-finite-set, well-ordering-principle]
 sources:
   - ref: mathlib4-additive-combinatorics
-    loc: "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean 의 ThreeGPFree, mulRothNumber, rothNumberNat, rothNumberNat_add_le"
+    loc: "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean:73 (ThreeGPFree), 84 (ThreeGPFree.mono), 263 (mulRothNumber), 407 (rothNumberNat), 429 (rothNumberNat_add_le)"
     checked: original
     note: "곱셈 표기에서 a·c = b·b 이면 a = b 라는 조건으로 등비수열이 없는 집합을 정하고 덧셈 표기로 옮긴다. 0 부터 n − 1 까지의 자연수의 부분집합에 대한 가장 큰 크기를 rothNumberNat 으로 둔다. 이 항목은 1 부터 N 까지를 쓰고, 조건을 x = y = z 로 적는다."
   - ref: green-finite-field-models
-    loc: "4. Roth's Theorem and the iteration method, Problem 1.1 과 그 다음 문단들, p. 6; p. 8"
+    loc: "4. Roth's Theorem and the iteration method, Problem 1.1 과 그 다음 문단들, p. 6; Conjecture 4.3 앞뒤, p. 8"
     checked: original
     note: "1 부터 N 까지의 정수에서 가장 큰 크기를 r₃(N) 으로 쓰고, 2-비틀림이 없는 군 G 에 대해서도 같은 수를 r₃(G) 로 정하는 것이 자연스럽다고 적는다. 이 항목은 같은 수에 다른 기호를 쓴다."
+  - ref: ellenberg-gijswijt-cap-sets
+    loc: "서론, p. 1"
+    checked: original
+    note: "아벨군 G 의 부분집합 가운데 세 항 등차수열이 없는 것의 최대 크기를 r₃(G) 로 쓰고, 세 원소의 체 위의 공간에서 가장 큰 것을 찾는 문제를 cap problem 이라 부른다."
+  - ref: zhang-roth-type-theorems
+    loc: "3.1. Early Motivation, 식 (1)과 Definition 3.3, p. 3"
+    checked: original
+    note: "세 항 등차수열을 방정식 x + y − 2z = 0 으로 적고, 1 부터 N 까지에서의 최댓값을 N 으로 나눈 비를 r_k(N) 으로 둔다. 이 항목은 나누지 않은 크기를 쓴다."
+  - ref: bajnok-additive-combinatorics-menu
+    loc: "Appetizers 의 cap-set 을 다루는 대목, pp. 66–68"
+    checked: original
+    note: "세 원소의 체 위의 공간에서 서로 다른 세 원소의 합이 0 이 되지 않는 집합을 다룬다. 2차원에서 (0,0), (0,1), (1,0), (1,1) 을 가장 큰 예로 들고 이것이 원소가 넷인 cap-set 이라고 적는데, 예시 '(ℤ₃)² 의 캡 집합'과 같은 집합이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

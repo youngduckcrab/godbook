@@ -22,6 +22,10 @@ sources:
     loc: "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean:118–150 (pluennecke_petridis_inequality_mul)"
     checked: original
     note: "덧셈 표기로 읽으면 (1)의 형식 증명이다. 가정과 결론을 이 항목처럼 원소의 개수의 곱으로 적고, C 에 원소를 하나씩 보태는 귀납법을 쓴다."
+  - ref: afp-additive-combinatorics
+    loc: "Pluennecke_Ruzsa_Inequality.thy:408–503 (Plu_2_2)"
+    checked: original
+    note: "(2)의 (iii)에 해당하는 진술을 상수 K 를 써서 적은 형식 증명이다. 주어진 집합의 공집합이 아닌 부분집합 가운데 비율이 가장 작은 것을 잡고, C 에 원소를 하나씩 보태는 귀납법으로 (1)의 부등식을 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

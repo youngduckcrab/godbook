@@ -11,7 +11,7 @@ requires: [group, finite-set, sumset, additive-energy, energy-and-sumset-size, p
 proof: full
 sources:
   - ref: afp-additive-combinatorics
-    loc: "Balog_Szemeredi_Gowers_Main_Proof.thy:673–1178 (obtains_subsets_differenceset_card_bound), 1180–1219 (Balog_Szemeredi_Gowers), 1221–1265 (Balog_Szemeredi_Gowers_sumset)"
+    loc: "Balog_Szemeredi_Gowers_Main_Proof.thy:673–1177 (obtains_subsets_differenceset_card_bound), 1180–1219 (Balog_Szemeredi_Gowers), 1221–1265 (Balog_Szemeredi_Gowers_sumset)"
     checked: original
     note: "출처는 집합 하나 A 에 대하여 에너지를 |A|³ 으로 나눈 값을 2c 로 두고, |A′| ≥ c²|A|/4 이고 |A′ + (−A′)| ≤ 2³⁰|A|/c³⁴ 인 부분집합과, 덧셈집합에 대한 같은 꼴의 부분집합을 얻는다. 길이 3 인 걸음의 보조정리를 자주 나오는 차가 정하는 이분 그래프에 쓰고 삼각부등식으로 마치는 줄기는 같다. 이 항목은 두 집합의 합으로 적고, 차와 합의 어림을 같은 부분집합에서 함께 얻으며, 상수를 앞의 보조정리에 맞추어 다시 계산했다. (3)의 (ii)는 덧붙인 것이다."
   - ref: sanders-structure-of-set-addition

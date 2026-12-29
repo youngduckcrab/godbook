@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 s ≥ 2 에서 정의하고 s-동형을 역함수도 s-준동형인 전단사로 정한다. 이 항목은 s = 1 도 허락하고, 원소 s 개의 합이 같은 것과 그 상의 합이 같은 것이 서로 같다는 조건으로 정한다. (1)의 (ii)에 의해 두 정의는 같다."
   - ref: mathlib4-additive-combinatorics
-    loc: "Mathlib/Combinatorics/Additive/FreimanHom.lean:79–87 (IsMulFreimanHom), 99–107 (IsMulFreimanIso), 332–357 (차수를 낮추는 정리)"
+    loc: "Mathlib/Combinatorics/Additive/FreimanHom.lean:79–97 (IsAddFreimanHom, IsMulFreimanHom), 99–117 (IsAddFreimanIso, IsMulFreimanIso), 138–177 (역함수), 281–287 (차수가 1 인 경우), 331–355 (차수를 낮추는 정리)"
     checked: original
-    note: "형식 정의는 열 대신 원소가 n 개인 중복집합의 곱으로 적고, 동형은 전단사이면서 두 곱의 등식이 서로 같다는 조건으로 정한다. 덧셈 표기로 읽으면 이 항목의 정의이다. (1)의 (iii)은 332–357줄의 정리와 같은 내용이다."
+    note: "형식 정의는 열 대신 원소가 n 개인 중복집합의 곱으로 적고, 동형은 전단사이면서 두 곱의 등식이 서로 같다는 조건으로 정한다. 덧셈 표기로 읽으면 이 항목의 정의이다. (1)의 (iii)은 331–355줄의 정리와 같은 내용이다. 역함수도 준동형인 전단사가 동형이라는 것은 165줄의 정리이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -12,15 +12,19 @@ sources:
   - ref: mathlib4-additive-combinatorics
     loc: "Mathlib/Combinatorics/Additive/Energy.lean:47–57 (mulEnergy, addEnergy), 79–94, 120–138, 167–171, 178–197"
     checked: original
-    note: "정의는 네 원소의 묶음의 개수로 같다. 78–94줄이 (2)의 (iv)와 (3)의 (i)의 아래쪽 부등식, 126–138줄이 (1)의 (ii), 168줄이 (2)의 (i)의 첫째 등식의 형식 증명이다. 확인 질문 'ℤ₇ 전체와 원소가 3개인 집합'은 179–197줄의 등식(한쪽이 군 전체일 때의 에너지)과 같은 발상이다."
+    note: "정의는 네 원소의 묶음의 개수로 같다. 79–94줄이 (2)의 (iv)와 (3)의 (i)의 아래쪽 부등식, 126–138줄이 (1)의 (ii), 168줄이 (2)의 (i)의 첫째 등식의 형식 증명이다. 확인 질문 'ℤ₇ 전체를 A 로 하고 원소가 3개인 집합을 B 로 하면 덧셈 에너지는 얼마인가요?'는 179–197줄의 등식(한쪽이 군 전체일 때의 에너지)과 같은 발상이다."
   - ref: solymosi-multiplicative-energy
-    loc: "2.1절, p. 3 (E(A) 의 정의); 2.3절, p. 5 (E(A, B))"
+    loc: "2.1절, p. 3 (E(A) 의 정의); 2.2절, 식 (1), p. 3; 2.3절, p. 5 (E(A, B))"
     checked: original
-    note: "출처는 실수의 유한집합 A 의 곱셈 에너지를, (a, b) = (λc, λd) 인 실수 λ 가 있는 네 원소의 묶음의 개수로 정한다. 양수의 집합에서는 ad = bc 와 같은 조건이고, 글자를 바꾸면 이 항목의 곱셈 에너지이다."
+    note: "출처는 실수의 유한집합 A 의 곱셈 에너지를, (a, b) = (λc, λd) 인 실수 λ 가 있는 네 원소의 묶음의 개수로 정한다. 양수의 집합에서는 ad = bc 와 같은 조건이고, 글자를 바꾸면 이 항목의 곱셈 에너지이다. 식 (1)은 E(A) 를 x 마다 |xA ∩ A|² 을 더한 것으로 다시 세는데, (1)의 (iii)처럼 교집합의 크기의 제곱을 더하는 셈을 곱셈에 대하여 쓴 것이다."
   - ref: zhang-roth-type-theorems
-    loc: "4절, p. 9 (E(A, A) 의 정의)"
+    loc: "4.1.3. Density Increment Strategy, p. 9 (E(A, A) 의 정의)"
     checked: original
     note: "유한한 군의 집합 하나에 대한 같은 정의이다."
+  - ref: green-finite-field-models
+    loc: "3. Uniformity, Lemma 3.2 앞의 문단, p. 4"
+    checked: original
+    note: "유한체 위의 벡터공간의 부분집합 A 에서 a₁ + a₂ = a₃ + a₄ 인 네 원소의 묶음을 additive quadruple 이라 하고 그 개수를 M(A) 로 쓴다. A = B 인 경우의 같은 정의이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

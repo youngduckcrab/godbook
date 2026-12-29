@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, finite-set, number-of-elements-is-unique
 proof: full
 sources:
   - ref: bajnok-additive-combinatorics-menu
-    loc: "Proof of Theorem D.8 안의 Vosper's Theorem, p. 397; Theorem D.8, p. 179, 증명은 p. 397–398"
+    loc: "Proof of Theorem D.8 안의 Vosper's Theorem, p. 397; Theorem D.8, p. 179, 증명은 p. 397–398; Theorem D.10, p. 180"
     checked: original
-    note: "397쪽은 (3)과 같은 진술(|A + B| < p 일 때 등호가 성립하는 것은 정확히 세 조건 가운데 하나가 성립할 때)을 증명 없이 적고 보스퍼의 논문과 다른 책을 가리킨다. (1)은 그 진술에서 |A + B| = p − 1 인 경우와 원소가 하나인 경우를 뺀 것이다. Theorem D.8 은 (4)이고, 397–398쪽의 증명은 h 겹에서 2 겹으로 내려와 보스퍼 정리를 쓴다. (4)의 증명도 같은 길이다. (1)–(3)의 증명은 출처의 것을 옮긴 것이 아니라 이 사이트가 앞의 두 항목으로 쓴 것이다. 반례 '덧셈집합이 전체인 여섯 원소의 집합'은 179쪽에서 hm − h + 1 = p 인 경우에 드는 ℤ_7 의 집합 {0, 1, 2, 4} 와 같은 발상이다."
+    note: "397쪽은 (3)과 같은 진술(|A + B| < p 일 때 등호가 성립하는 것은 정확히 세 조건 가운데 하나가 성립할 때)을 증명 없이 적고 보스퍼의 논문과 다른 책을 가리킨다. (1)은 그 진술에서 |A + B| = p − 1 인 경우와 원소가 하나인 경우를 뺀 것이다. Theorem D.8 은 (4)이고, 397–398쪽의 증명은 h 겹에서 2 겹으로 내려와 보스퍼 정리를 쓴다. (4)의 증명도 같은 길이다. Theorem D.10 은 (4)를, p 를 군의 위수의 가장 작은 소인수로 바꾸어 유한 아벨군으로 넓힌 것이고 다른 정리에서 얻는다. (1)–(3)의 증명은 출처의 것을 옮긴 것이 아니라 이 사이트가 앞의 두 항목으로 쓴 것이다. 반례 '덧셈집합이 전체인 여섯 원소의 집합'은 179쪽에서 hm − h + 1 = p 인 경우에 드는 ℤ_7 의 집합 {0, 1, 2, 4} 와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

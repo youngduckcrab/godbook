@@ -19,7 +19,7 @@ sources:
     checked: original
     note: "Theorem 1 이 이 항목의 (1)과 같은 진술이고 증명은 없다. Theorem 2 는 전체 차수의 조건을, 그 단항식이 다항식에 나오는 단항식 가운데 성분별 순서로 극대라는 조건으로 약하게 한 꼴이다. 이 항목은 그 꼴을 다루지 않는다."
   - ref: mathlib4-additive-combinatorics
-    loc: "Mathlib/Combinatorics/Nullstellensatz.lean:235, combinatorial_nullstellensatz_exists_eval_ne_zero; 파일 머리의 설명, Nullstellensatz.lean:15–35"
+    loc: "Mathlib/Combinatorics/Nullstellensatz.lean:235, combinatorial_nullstellensatz_exists_eval_ne_zero; 파일 머리의 설명, Nullstellensatz.lean:14–35; combinatorial_nullstellensatz_exists_linearCombination, Nullstellensatz.lean:200; eq_zero_of_eval_zero_at_prod_finset, Nullstellensatz.lean:63"
     checked: original
     note: "정역 위에서 (1)과 같은 진술이다. 증명은 다르다. 상자 위에서 0 인 다항식을 부정원마다의 일차식의 곱 ∏(X_i − r) 들의 다항식 계수 일차결합으로 쓰고, 그 식에서 계수를 비교한다. 파일 머리의 설명은 부정원마다의 차수가 집합의 크기보다 작으면 다항식이 0 이라는 정리도 함께 적는다. 이 사이트의 '모든 점에서 0 인 여러 변수 다항식'의 (1)이 그것이다."
 status: reviewed

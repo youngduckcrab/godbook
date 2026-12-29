@@ -19,7 +19,7 @@ sources:
     checked: original
     note: "일반 유한 아벨군에서 플랑셰렐 등식과 합성곱의 변환을 적는다. 변환과 합성곱을 모두 평균으로 정하므로 (1)과 (2)에서 |G| 가 붙는 자리가 다르다."
   - ref: zhang-roth-type-theorems
-    loc: "2. Notations and Preliminary Facts, p. 2–3"
+    loc: "2. Basic Notation and Definitions, 2.2. Analytic Side, pp. 2–3"
     checked: original
     note: "합성곱의 변환과 파스발 등식을 증명 없이 모아 적는다. 이름을 Parseval's identity 라 한다."
 status: reviewed

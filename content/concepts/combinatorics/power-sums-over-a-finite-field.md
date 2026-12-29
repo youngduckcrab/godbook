@@ -11,9 +11,9 @@ requires: [set, function, injective-surjective-bijective, finite-set, number-of-
 proof: full
 sources:
   - ref: mathlib4-chevalley-warning
-    loc: "sum_pow_of_ne_zero, Finite/Basic.lean:311; sum_pow_units, Finite/Basic.lean:290; sum_pow_lt_card_sub_one, Finite/Basic.lean:318; MvPolynomial.sum_eval_eq_zero, ChevalleyWarning.lean:55"
+    loc: "sum_pow_of_ne_zero, Finite/Basic.lean:311; sum_pow_units, Finite/Basic.lean:290; sum_pow_lt_card_sub_one, Finite/Basic.lean:318; sum_univ_id_eq_ite, Finite/Basic.lean:325; MvPolynomial.sum_eval_eq_zero, ChevalleyWarning.lean:55"
     checked: original
-    note: "sum_pow_of_ne_zero 가 (1)에서 k 가 0 이 아닌 경우이고, 마지막 정리가 (3)의 뒤의 문장이다. 출처는 곱셈군에서 체로 가는 준동형의 값의 합으로 (1)을 얻고, 이 항목은 생성원을 곱하는 전단사로 얻는다. 마지막 정리의 증명은 단항식마다 지수가 q − 1 보다 작은 변수를 하나 골라 그 변수부터 더한다. 이 항목은 단항식의 합을 변수마다의 합의 곱으로 쓰므로 (2)의 정확한 값과 (3)의 등식까지 얻는다."
+    note: "sum_pow_of_ne_zero 가 (1)에서 k 가 0 이 아닌 경우이고, sum_univ_id_eq_ite 는 k = 1 인 경우로 모든 원소의 합이 q = 2 이면 1 이고 아니면 0 이라는 것이며, 마지막 정리가 (3)의 뒤의 문장이다. 출처는 곱셈군에서 체로 가는 준동형의 값의 합으로 (1)을 얻고, 이 항목은 생성원을 곱하는 전단사로 얻는다. 마지막 정리의 증명은 단항식마다 지수가 q − 1 보다 작은 변수를 하나 골라 그 변수부터 더한다. 이 항목은 단항식의 합을 변수마다의 합의 곱으로 쓰므로 (2)의 정확한 값과 (3)의 등식까지 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

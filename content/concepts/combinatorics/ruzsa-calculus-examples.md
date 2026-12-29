@@ -18,6 +18,14 @@ sources:
     loc: "1 Introduction, p. 2"
     checked: original
     note: "아벨군이 아닌 군에서 부분군 H 에 한 점을 보탠 집합 H ∪ {x} 가 여러 겹 곱집합의 어림의 반례가 될 수 있다고 적는다. (4)는 같은 꼴의 집합을 아벨군에서 계산한 것이다."
+  - ref: green-ruzsa-freiman-theorem
+    loc: "1. Introduction, p. 1"
+    checked: original
+    note: "d 차원 등차수열과, 나타내는 합이 모두 다르다는 뜻의 proper 를 정의하고, proper 인 d 차원 등차수열에 든 집합 A 의 |A + A| 를 2^d 과 그 등차수열의 크기로 누른다. (2)는 2 차원의 경우를 직접 셈한 것이다."
+  - ref: green-finite-field-models
+    loc: "10. Freiman's Theorem, p. 20"
+    checked: original
+    note: "원소가 두 개인 체 위의 벡터공간에서 부분공간 H 에 독립인 점 K 개를 보탠 집합은 |A + A| ≤ K|A| 이지만 그것을 담는 가장 작은 부분공간의 잉여류의 크기는 2^K|A| 쯤이라고 적는다. (5)에서 r = 2 인 경우와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

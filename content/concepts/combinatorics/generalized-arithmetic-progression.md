@@ -12,11 +12,15 @@ sources:
   - ref: green-ruzsa-freiman-theorem
     loc: "1. Introduction, 등차수열과 proper 의 정의, |P + P| 의 어림, p. 1; 2-동형이 proper 인 등차수열을 보존한다는 언급, p. 2"
     checked: original
-    note: "출처는 0 ≤ l_i < L_i 인 정수 l_i 로 progression 을 정의하고 원소의 개수가 길이의 곱과 같을 때 proper 라 한다. 이 항목의 정의는 (1)에 의해 이것과 같다. (2)의 (iii)은 1쪽에서 겹침 없는 등차수열에 담긴 집합에 관해 적은 어림에 해당한다. 이 항목은 겹침이 있어도 되는 꼴로 증명한다. (5)는 2쪽에서 독자에게 확인을 맡긴 사실이다."
+    note: "출처는 0 ≤ l_i < L_i 인 정수 l_i 로 progression 을 정의하고 그 합이 모두 서로 다를 때 proper 라 하며, 이때 원소의 개수가 길이의 곱과 같다고 적는다. 이 항목의 정의와 같은 조건이고, 개수에 관한 말은 (1)에 해당한다. (2)의 (iii)은 1쪽에서 겹침 없는 등차수열에 담긴 집합에 관해 적은 어림에 해당한다. 이 항목은 겹침이 있어도 되는 꼴로 증명한다. 2쪽은 proper coset progression 이 2-동형으로 옮겨진다는 것의 확인을 독자에게 맡기는데, (5)는 부분군이 없는 경우에 해당한다."
   - ref: green-finite-field-models
-    loc: "10. Freiman's theorem, Theorem 10.7 뒤의 Remark, p. 22"
+    loc: "10. Freiman's Theorem, Theorem 10.7 뒤의 Remark, p. 22"
     checked: original
     note: "Green 은 일반화 등차수열을 끝값까지 허락하는 0 ≤ λ_i ≤ L_i 로 적는다. 이 항목의 길이 L_i 와 1 만큼 차이가 난다."
+  - ref: sanders-structure-of-set-addition
+    loc: "12.7절의 끝, p. 32"
+    checked: original
+    note: "계수의 절댓값이 L_i 이하인 정수를 쓰는 꼴로 generalised arithmetic progression 을 정하고, 계수의 열에서 원소로 가는 함수가 단사인지를 proper 인지로 묻는다. (6)의 대칭인 꼴을 시작점만큼 옮긴 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

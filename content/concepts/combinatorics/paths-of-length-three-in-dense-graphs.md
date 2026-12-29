@@ -11,7 +11,7 @@ requires: [finite-set, double-counting, sum-over-a-finite-set, subset-of-finite-
 proof: full
 sources:
   - ref: afp-additive-combinatorics
-    loc: "Balog_Szemeredi_Gowers_Main_Proof.thy:249–595 (walks_of_length_3_subsets_bipartite)"
+    loc: "Balog_Szemeredi_Gowers_Main_Proof.thy:249–594 (walks_of_length_3_subsets_bipartite)"
     checked: original
     note: "같은 꼴의 정리이고, 차수가 작은 꼭짓점을 버린 뒤 길이 2 의 보조정리를 쓰는 순서도 같다. 출처의 상수는 밀도 δ 에 대하여 |X′| ≥ δ²|X|/16, |Y′| ≥ δ|Y|/4, 걸음의 수 ≥ δ⁶|X||Y|/2¹³ 이다. 이 항목은 버리고 남은 관계의 밀도를 따로 어림해 |X′| ≥ c|X|/8 과 c⁵|X||Y|/2¹² 을 얻는다. 그 어림과 증명은 이 사이트가 적었다."
 status: reviewed

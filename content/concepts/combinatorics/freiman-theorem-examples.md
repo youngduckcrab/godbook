@@ -14,6 +14,14 @@ sources:
     loc: "1. Introduction, 프라이만 정리를 진술하기에 앞서 등차수열에 담긴 집합의 덧셈집합을 어림하는 대목, p. 1"
     checked: original
     note: "(1)은 출처가 정리의 동기로 적는 관찰이다. 출처는 겹침 없는 등차수열로 적고, 이 항목은 겹침이 있어도 되는 꼴로 증명한다. (2)–(4)는 이 사이트의 앞 항목의 계산에 (1)을 써서 얻는다."
+  - ref: sanders-structure-of-set-addition
+    loc: "1. Introduction, 식 (1.1), p. 3"
+    checked: original
+    note: "차원이 낮은 등차수열 꼴의 집합과 원소가 적은 집합의 합에 담기고 크기가 견줄 만하면 덧셈집합이 작다는 것을 적는다. (1)과 같은 발상이다."
+  - ref: green-finite-field-models
+    loc: "10. Freiman's Theorem, Theorem 10.1 뒤의 문단들, p. 20"
+    checked: original
+    note: "원소가 두 개인 체 위의 공간에서, 부분공간에 그것과 무관한 K 개의 점을 더하면 배증 상수가 K 이하인데 그것을 담는 부분공간의 잉여류의 크기는 거의 2^K 배가 된다고 적는다. 담는 집합의 상수가 배증 상수보다 작아질 수 없다는 (4)처럼 상수의 하한을 예로 보이는 대목이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

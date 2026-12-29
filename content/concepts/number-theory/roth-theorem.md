@@ -11,13 +11,13 @@ requires: [three-term-progression-free-sets, density-increment-on-a-progression,
 proof: full
 sources:
   - ref: zhang-roth-type-theorems
-    loc: "3.2. Roth's Theorem and the Relative Version in the Primes, Theorem 3.5, p. 4"
+    loc: "3.2. Roth's Theorem and the Relative Version in the Primes, Theorem 3.5 와 Remark (1)과 상한의 표, p. 4; 3.1. Early Motivation, p. 3"
     checked: original
-    note: "가장 큰 크기를 N 으로 나눈 수가 1/log log N 의 상수배 이하라고 적고, 따라서 0 으로 간다고 적는다. 증명은 싣지 않는다. (2)가 이 어림이고 상수 22 와 (1)의 문턱은 여기서 계산한 것이다."
+    note: "가장 큰 크기를 N 으로 나눈 수가 1/log log N 의 상수배 이하라고 적고, 따라서 0 으로 간다고 적는다. 증명은 싣지 않는다. (2)가 이 어림이고 상수 22 와 (1)의 문턱은 여기서 계산한 것이다. 표에는 2021년과 2023년의 상한이 연도와 이름과 함께 있고, 역사와 맥락의 뒷부분이 그것을 따른다. 반례 '다른 방정식 x + y = z'는 Remark (1)이 두 원소의 체 위의 공간에서 드는 예와 같은 발상이고, 예시 '색칠에서 얻는 등차수열'은 3.1절이 밀도에 대한 정리에서 색칠에 대한 정리가 나온다고 적는 것과 같은 발상이다."
   - ref: green-finite-field-models
     loc: "4. Roth's Theorem and the iteration method, pp. 6–7"
     checked: original
-    note: "세 원소의 체 위의 공간에서 밀도 증가를 되풀이하는 증명을 싣는다. 여기서는 같은 반복을 정수의 등차수열 위에서 한다."
+    note: "세 원소의 체 위의 공간에서 밀도 증가를 되풀이하는 증명을 싣는다. 여기서는 같은 반복을 정수의 등차수열 위에서 한다. 6쪽에 에르되시와 투란의 물음부터 부르갱까지의 상한의 역사가 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

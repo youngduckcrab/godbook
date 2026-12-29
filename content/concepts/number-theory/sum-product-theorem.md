@@ -11,9 +11,9 @@ requires: [finite-set, sumset, additive-energy, energy-and-sumset-size, solymosi
 proof: full
 sources:
   - ref: solymosi-multiplicative-energy
-    loc: "Theorem 2.1, Corollary 2.2, p. 2; 증명은 2.1절, p. 3; 역사는 1절, p. 1"
+    loc: "초록과 1절(역사), p. 1; Theorem 2.1, Corollary 2.2, p. 2; 증명은 2.1절, pp. 2–3; 3절, p. 5"
     checked: original
-    note: "(1)의 (i)은 Theorem 2.1 에서 ⌈log |A|⌉ 를 L(n) 으로 바꾼 것이다. Corollary 2.2 는 양의 실수의 집합에서 큰 쪽이 |A|^{4/3} / (2⌈log |A|⌉^{1/3}) 이상이라는 것이고, (1)의 (ii)는 2 대신 4 의 세제곱근을 쓴다. 출처는 양수의 집합으로 진술하고 초록에서는 실수의 유한집합 전체에 대하여 |A|^{4/3−ε} 을 말한다. (2)는 양수인 부분과 음수인 부분 가운데 큰 쪽에 (1)을 써서 상수까지 적은 것이다."
+    note: "(1)의 (i)은 Theorem 2.1 에서 ⌈log |A|⌉ 를 L(n) 으로 바꾼 것이다. Corollary 2.2 는 양의 실수의 집합에서 큰 쪽이 |A|^{4/3} / (2⌈log |A|⌉^{1/3}) 이상이라는 것이고, (1)의 (ii)는 2 대신 4 의 세제곱근을 쓴다. 출처는 양수의 집합으로 진술하고 초록에서는 실수의 유한집합 전체에 대하여 |A|^{4/3−ε} 을 말한다. (2)는 양수인 부분과 음수인 부분 가운데 큰 쪽에 (1)을 써서 상수까지 적은 것이다. 3절의 첫머리는 곱셈집합이 작으면 덧셈집합의 크기의 지수가 3/2 에 가까워진다는 것이 Theorem 2.1 에서도 나온다고 적는데, 곱셈집합의 크기가 2n 이하일 때를 묻는 확인 질문과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

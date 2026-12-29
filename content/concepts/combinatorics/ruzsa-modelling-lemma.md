@@ -11,9 +11,9 @@ requires: [set, subset, function, finite-set, image-of-finite-set, counting-by-f
 proof: full
 sources:
   - ref: green-ruzsa-freiman-theorem
-    loc: "1. Introduction, 정수의 경우의 증명 개요 Step 1 (Finding a good model), p. 3"
+    loc: "1. Introduction, 정수의 경우의 증명 개요 Step 1 (Finding a good model), p. 3; 6절, Proposition 6.2, pp. 12–13"
     checked: original
-    note: "출처는 정수의 경우에 소수를 법으로 하는 순환군과 크기가 A 의 절반 이상인 부분집합 사이의 8-동형이 있다는 것을 개요로 적고, 본문에서는 일반 아벨군에 맞는 다른 방법으로 모형을 찾는다. 이 항목은 정수의 경우를 아무 s 와, 소수가 아니어도 되는 N 에 대하여 증명한다. 이 항목이 얻는 부분집합의 크기의 하한은 A 의 s 분의 1 이므로, s = 8 일 때 출처의 절반보다 약하다."
+    note: "출처는 정수의 경우에 소수를 법으로 하는 순환군과 크기가 A 의 절반 이상인 부분집합 사이의 8-동형이 있다는 것을 개요로 적고, 본문에서는 일반 아벨군에 맞는 다른 방법으로 모형을 찾는다. 이 항목은 정수의 경우를 아무 s 와, 소수가 아니어도 되는 N 에 대하여 증명한다. 이 항목이 얻는 부분집합의 크기의 하한은 A 의 s 분의 1 이므로, s = 8 일 때 출처의 절반보다 약하다. Proposition 6.2 는 정수의 집합 전체에서 법 m 의 정수의 집합으로 가는 2-동형을 얻는 정리로, 2A − 2A 의 0 아닌 원소가 법의 배수가 되지 않도록 법을 고르며 법이 소수일 필요가 없다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

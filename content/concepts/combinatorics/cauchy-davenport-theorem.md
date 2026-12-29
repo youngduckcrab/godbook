@@ -19,7 +19,7 @@ sources:
     checked: original
     note: "199–202줄이 (1)과 같은 진술이다. 거기서는 아무 군에서 가장 작은 자명하지 않은 유한 부분군의 크기로 적은 어림을 먼저 증명하고 거기서 얻는다. 28–31줄은 e-변환으로 증명하는 방법을 설명한다. 이 항목의 증명은 두 집합의 e-변환(같은 저장소의 ETransform.lean 의 mulDysonETransform)과 둘째 집합의 크기에 대한 귀납법을 쓴다."
   - ref: afp-additive-combinatorics
-    loc: "Kneser_Cauchy_Davenport_main_proofs.thy:820"
+    loc: "Kneser_Cauchy_Davenport_main_proofs.thy:813–842 (Cauchy_Davenport)"
     checked: original
     note: "(1)의 형식 진술이 있고, 크네저 정리에서 얻는다."
 status: reviewed

@@ -16,11 +16,11 @@ sources:
   - ref: sanders-structure-of-set-addition
     loc: "9절, 진동수 집합 Γ 와 너비 δ 의 Bohr set 의 정의, p. 24"
     checked: original
-    note: "Sanders 는 |γ(x) − 1| ≤ δ 라는 조건을 쓴다. 지표의 값이 1 에 가깝다는 것을 편각이 아니라 두 복소수의 거리로 재므로, 같은 집합을 주는 너비의 값이 이 항목의 반지름과 다르다."
+    note: "Sanders 는 |γ(x) − 1| ≤ δ 라는 조건을 쓴다. 지표의 값이 1 에 가깝다는 것을 편각이 아니라 두 복소수의 거리로 재므로, 같은 집합을 주는 너비의 값이 이 항목의 반지름과 다르다. 두 원소의 합에서는 그 거리가 더해진 것 이하라는 삼각부등식을 적는데, (3)과 같은 발상이다."
   - ref: zhang-roth-type-theorems
-    loc: "4.1절, Bohr set 의 정의, p. 8"
+    loc: "4.1.3. Density Increment Strategy, Bohr set 의 정의와 Lemma 4.2, p. 8; Definition 4.6 앞, p. 10; 4.2. Transference Principle in the Prime Case, p. 12"
     checked: original
-    note: "법 N 의 정수에서 정의하는 문헌이다."
+    note: "8쪽에서는 유한 아벨군의 지표의 값과 1 의 거리가 ν 이하라는 조건으로 정의하고, 12쪽에서는 법 N 의 정수에서 xr/N 에서 가장 가까운 정수까지의 거리로 적는다. 뒤의 꼴이 이 항목의 정의와 같다. 10쪽에서 보어 집합이 덧셈에 닫혀 있지 않을 수 있다고 짚는데, 반례 '보어 집합은 덧셈에 닫혀 있지 않을 수 있다'가 그 예이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

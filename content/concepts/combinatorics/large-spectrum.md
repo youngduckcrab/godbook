@@ -17,6 +17,10 @@ sources:
     loc: "4.2. Transference Principle in the Prime Case, p. 12"
     checked: original
     note: "함수 f 의 푸리에 계수의 절댓값이 δ 이상인 r 전체의 집합을 Spec(f, δ) 로 쓰고 large spectrum 이라 부르며, 보어 집합의 진동수 집합으로 쓴다. 문턱을 |A| 의 배수로 잡지 않고 수 δ 로 바로 정하는 것이 이 항목과 다르다."
+  - ref: sanders-structure-of-set-addition
+    loc: "10. Relative polynomial growth and Bohr sets, LSpec 의 정의, p. 25"
+    checked: original
+    note: "지표가 1 에 가까운 정도를 평균해서 재는 꼴로 큰 스펙트럼을 정하고, 그 조건이 정규화한 푸리에 계수의 절댓값의 제곱이 1 − ε²/2 이상이라는 것과 같다고 적는다. 문턱이 1 에 가까운 경우만 다루는 꼴이고, 두 원소의 곱이 다시 큰 스펙트럼에 드는 것을 삼각부등식으로 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

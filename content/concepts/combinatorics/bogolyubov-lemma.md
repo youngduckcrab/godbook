@@ -11,11 +11,11 @@ requires: [set, subset, finite-set, group, subgroup, integers-modulo-n, number-g
 proof: full
 sources:
   - ref: green-ruzsa-freiman-theorem
-    loc: "3. Bohr sets in 2A − 2A, Proposition 3.1 의 증명, p. 8"
+    loc: "3. The Bogolyubov-Chang argument, Proposition 3.1, p. 6 과 그 증명, pp. 8–9"
     checked: original
-    note: "출처의 Proposition 3.1 은 창의 정리를 써서 진동수의 개수를 더 줄이고 반지름 1/6 의 보어 집합을 얻는다. 이 항목은 창의 정리를 쓰지 않고 큰 스펙트럼 전체를 진동수 집합으로 삼는다. 네제곱의 합을 큰 스펙트럼의 안과 밖으로 나누는 것은 같다."
+    note: "출처는 먼저 큰 스펙트럼 전체를 진동수 집합으로 하는 반지름 1/6 의 보어 집합이 2A − 2A 에 담긴다는 것을 보이고, 이어서 창의 정리로 진동수의 개수를 줄이는데 그 대신 반지름이 진동수의 개수에 반비례해 작아진다. 이 항목은 창의 정리를 쓰지 않고 앞의 꼴에서 멈춘다. 네제곱의 합을 큰 스펙트럼의 안과 밖으로 나누는 것은 같다."
   - ref: green-finite-field-models
-    loc: "10. Freiman's theorem, 2A − 2A 안의 부분공간에 관한 설명, p. 21"
+    loc: "10. Freiman's Theorem, 2A − 2A 안의 부분공간에 관한 설명, p. 21"
     checked: original
     note: "Green 은 유한체 위의 벡터공간에서 여차원이 밀도의 제곱의 역수의 상수배 이하인 부분공간을 얻는다고 적고 보고류보프의 방법이라고 부른다. 이 항목의 진동수의 개수도 밀도의 제곱의 역수 이하이다."
 status: reviewed

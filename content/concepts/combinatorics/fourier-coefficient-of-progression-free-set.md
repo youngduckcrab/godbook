@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "세 원소의 체 위의 공간에서, 자명하지 않은 푸리에 계수가 모두 작고 집합이 충분히 크면 자명하지 않은 해가 있다는 꼴로 적는다. 이 보조정리는 그 대우를 정수의 구간에서 적은 것이고 상수는 여기서 계산한 것이다."
   - ref: zhang-roth-type-theorems
-    loc: "3.1. Notations and conventions, p. 3; 4.1.1. Global 3-AP Counting, p. 7"
+    loc: "3.1. Early Motivation, p. 3; 4.1.1. Global 3-AP Counting, p. 7"
     checked: original
     note: "1 부터 N 까지의 정수를 법 2N + 1 의 정수에 넣어 정수의 등차수열과 법 2N + 1 의 등차수열을 맞춘다. 세 항 등차수열의 개수를 지수합의 적분으로 쓴다."
 status: reviewed

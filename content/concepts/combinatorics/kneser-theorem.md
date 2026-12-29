@@ -22,6 +22,10 @@ sources:
     loc: "Proof of Theorem D.9 안의 Kneser's Theorem, p. 398"
     checked: original
     note: "유한 아벨군에서 한 집합을 h 번 더한 꼴로 증명 없이 적는다. h = 2 이면 이 항목의 (1)에서 두 집합이 같은 경우이다."
+  - ref: sanders-structure-of-set-addition
+    loc: "1. Introduction, p. 2"
+    checked: original
+    note: "배증이 2 보다 작은 집합을 더 정밀하게 기술하는 정리로 크네저 정리를 든다. 진술은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

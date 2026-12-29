@@ -11,17 +11,21 @@ requires: [three-term-progression-free-sets, division-theorem, counting-by-fibre
 proof: full
 sources:
   - ref: mathlib4-additive-combinatorics
-    loc: "Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean 의 sphere, map, threeAPFree_sphere, exists_large_sphere, roth_lower_bound"
+    loc: "Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean:110 (sphere), 133 (map), 175 (threeAPFree_sphere), 244 (exists_large_sphere), 261 (bound_aux'), 480 (roth_lower_bound)"
     checked: original
-    note: "반지름이 같은 격자점을 진법의 자릿수로 읽는 구성과 비둘기집 원리를 형식화하고, 자연로그로 쓴 하한 N·exp(−4√log N) 을 증명한다. 자릿수의 밑은 2d − 1 이고, (1)은 밑을 2M 으로 둔 같은 구성이다. (2)의 상수는 밑이 2 인 로그로 쓰고 여기서 따로 계산한 것이다."
+    note: "반지름이 같은 격자점을 진법의 자릿수로 읽는 구성과 비둘기집 원리를 형식화하고, 자연로그로 쓴 하한 N·exp(−4√log N) 을 증명한다. 자릿수의 밑은 2d − 1 이고, (1)은 밑을 2M 으로 둔 같은 구성이다. bound_aux' 가 계산으로 다듬기 전의 하한으로, (1)에 해당한다. (2)의 상수는 밑이 2 인 로그로 쓰고 여기서 따로 계산한 것이다."
   - ref: zhang-roth-type-theorems
     loc: "3.2. Roth's Theorem and the Relative Version in the Primes, Theorem 3.7 과 그 다음 문단, p. 4"
     checked: original
-    note: "하한을 상수를 밝히지 않은 꼴로 적고, 고차원의 구면 위의 서로 다른 세 점은 한 직선 위에 있지 않다는 생각과 자릿수로 쓴 집합을 소개한다. 비둘기집 원리로 큰 집합이 나온다고만 적고 계산은 싣지 않는다."
+    note: "하한을 상수를 밝히지 않은 꼴로 적고, 고차원의 구면 위의 서로 다른 세 점은 한 직선 위에 있지 않다는 생각과 밑이 2d − 1 인 자릿수로 쓴 집합을 소개한다. 비둘기집 원리로 큰 집합이 나온다고만 적고 계산은 싣지 않는다."
   - ref: green-wolf-behrend-construction
     loc: "1. Introduction, p. 1"
     checked: original
     note: "베렌트의 구성을 꼼꼼히 분석해 얻는 하한과 엘킨이 그것을 개선한 하한을 적는다. 역사와 맥락의 뒷문장이 이 자리의 두 식을 따른다."
+  - ref: green-finite-field-models
+    loc: "4. Roth's Theorem and the iteration method, p. 6; p. 8"
+    checked: original
+    note: "베렌트의 예가 1946년의 것이라고 적는다. 역사와 맥락의 첫 문장의 근거이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

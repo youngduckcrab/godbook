@@ -22,6 +22,10 @@ sources:
     loc: "Balog_Szemeredi_Gowers_Main_Proof.thy:597–670 (popular_differences_card)"
     checked: original
     note: "(3)과 같은 발상을 집합 하나의 차에 대하여 적는다. 출처는 자주 나오는 차의 개수를 아래에서 어림하고, 이 항목은 자주 나오는 합의 개수를 위에서, 그런 합을 만드는 쌍의 개수를 아래에서 어림한다."
+  - ref: green-ruzsa-freiman-theorem
+    loc: "3. The Bogolyubov-Chang argument, 식 (3.5), p. 8"
+    checked: original
+    note: "덧셈집합이 작으면 지시함수의 푸리에 계수의 네제곱의 합이 크다는 부등식을 코시–슈바르츠 부등식으로 얻는다. (2)의 (iii)과 같은 발상을 푸리에 변환으로 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

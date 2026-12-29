@@ -18,7 +18,7 @@ sources:
     checked: original
     note: "일반 유한 아벨군에서 푸리에 변환을 정하고 역변환 공식을 적는다. 출처의 변환은 합 대신 평균이어서 이 항목의 값을 |G| 로 나눈 것이고, 그래서 역변환 공식에는 |G| 의 역수가 붙지 않는다. 출처의 정의에는 지표의 켤레가 없고 역변환 공식에 켤레가 있다."
   - ref: zhang-roth-type-theorems
-    loc: "2. Notations and Preliminary Facts, p. 2–3"
+    loc: "2. Basic Notation and Definitions, 2.2. Analytic Side, pp. 2–3"
     checked: original
     note: "유한 아벨군의 쌍대군 위에 평균으로 푸리에 변환을 정하고 역변환 공식을 적는다. 정의에 지표의 켤레를 곱하는 것은 같고, 정규화가 이 항목과 |G| 배만큼 다르다."
 status: reviewed

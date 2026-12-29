@@ -14,9 +14,17 @@ sources:
     checked: original
     note: "안정자를 같은 식으로 정의하고 S(A) 로 쓰며, 부분군이라는 것을 적는다. 정리 1 의 증명의 첫 문단이 안정자로 나눈 몫군에서 상의 안정자가 자명하다는 것을 쓰고, 그것이 이 항목의 (4)의 (ii)이다. 기호 Stab 은 이 사이트가 정한 것이다."
   - ref: bajnok-additive-combinatorics-menu
-    loc: "Proofs of Proposition D.6, p. 396–397; Proof of Theorem D.9 의 앞부분, p. 398"
+    loc: "Proof of Proposition D.6, p. 396–397; Proof of Theorem D.9 의 앞부분, p. 398"
     checked: original
     note: "398쪽은 공집합이 아닌 S 의 안정자 H 를 정의하고 H + S = S, 곧 S 가 H 의 잉여류 몇 개의 합집합이라는 것을 적는다. 396–397쪽은 Proposition D.6(p. 178)의 증명으로, h 가 2 이상일 때 h 겹 덧셈집합의 크기가 A 의 크기와 같은 것은 정확히 A 가 어떤 부분군의 잉여류일 때라는 것을 안정자로 보인다. h = 2 인 경우가 (3)의 (ii)이다."
+  - ref: sanders-structure-of-set-addition
+    loc: "1. Introduction, p. 1"
+    checked: original
+    note: "부분집합 W 가 어떤 부분군의 잉여류인 것은 정확히 W 가 공집합이 아니고 |W + W| = |W| 일 때라고 증명 없이 적는다. (3)의 (ii)에서 k = 2 인 경우이다."
+  - ref: mathlib4-additive-combinatorics
+    loc: "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean:75–83 (smul_stabilizer_of_no_doubling, op_smul_stabilizer_of_no_doubling)"
+    checked: original
+    note: "아벨군이 아닐 수도 있는 군에서, 공집합이 아닌 유한집합 A 의 자기 자신과의 곱의 크기가 |A| 이하이면 A 가 그 안정자의 왼쪽 잉여류이자 오른쪽 잉여류라는 것이다. 아벨군에서는 (3)의 (ii)에서 k = 2 인 경우의 한 방향이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

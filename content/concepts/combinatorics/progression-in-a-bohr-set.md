@@ -14,6 +14,10 @@ sources:
     loc: "4. The structure of Bohr sets, Proposition 4.2 와 그 증명, pp. 9–10"
     checked: original
     note: "출처는 아무 유한 아벨군에서 진동수가 d 개인 보어 집합이 크기가 (ρ/d)^d·|G| 이상인 coset progression 을 포함한다는 것을 민코프스키의 둘째 정리로 증명한다. 이 항목은 소수를 법으로 하는 정수로 좁혀 부분군의 몫이 나오지 않게 하고, 둘째 정리 대신 약한 꼴인 짧은 일차독립 격자벡터를 써서 상수가 (ρ/(k√k))^k 이다. 노름도 출처의 볼록집합 대신 유클리드 노름을 쓴다. 격자벡터의 계수의 한계를 ρ/(kλ_i) 의 바닥으로 잡는 것은 출처와 같다."
+  - ref: zhang-roth-type-theorems
+    loc: "4.1.3. Density Increment Strategy, Lemma 4.2 와 Lemma 4.3, p. 8"
+    checked: original
+    note: "소수를 법으로 하는 정수에서 진동수가 d 개인 보어 집합이 길이가 그 크기의 d 제곱근의 상수배 이상인 등차수열을 포함한다고 증명 없이 적는다. 이 항목은 등차수열 하나 대신 차원이 k 인 등차수열을 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -13,15 +13,23 @@ sources:
   - ref: bajnok-additive-combinatorics-menu
     loc: "Proof of Theorem D.9 안의 Kneser's Theorem, p. 398; Corollary D.4, p. 177"
     checked: original
-    note: "398쪽의 크네저 정리는 유한 아벨군에서 한 집합을 h 번 더한 꼴이고 (1)의 마지막 문장과 같다. Corollary D.4 는 원소가 m 개인 집합을 h 번 더한 집합의 크기가 군의 크기의 가장 작은 소인수 p 와 hm − h + 1 가운데 작은 쪽 이상이라는 것과 그 등호 조건이며, h = 2 인 하한은 (4)의 (ii)에서 두 집합이 같은 경우이다. 출처는 그것을 다른 정리에서 얻고, 이 항목은 크네저 정리에서 얻는다."
+    note: "398쪽의 크네저 정리는 유한 아벨군에서 한 집합을 h 번 더한 꼴이고, (1)의 마지막 문장에서 G 가 유한군인 경우와 같다. Corollary D.4 는 원소가 m 개인 집합을 h 번 더한 집합의 크기가 군의 크기의 가장 작은 소인수 p 와 hm − h + 1 가운데 작은 쪽 이상이라는 것과 그 등호 조건이며, h = 2 인 하한은 (4)의 (ii)에서 두 집합이 같은 경우이다. 출처는 그것을 다른 정리에서 얻고, 이 항목은 크네저 정리에서 얻는다."
   - ref: mathlib4-additive-combinatorics
-    loc: "Mathlib/Combinatorics/Additive/CauchyDavenport.lean, 111–118행(cauchy_davenport_minOrder_mul)"
+    loc: "Mathlib/Combinatorics/Additive/CauchyDavenport.lean, 111–118행(cauchy_davenport_minOrder_mul), 185–193행(cauchy_davenport_of_isMulTorsionFree)"
     checked: original
-    note: "(4)의 (i)에 해당하는 진술을 아벨군이 아닐 수도 있는 군에서 적는다. 거기서는 자명하지 않은 유한 부분군의 가장 작은 크기를 쓰고, 증명은 크네저 정리를 거치지 않는다."
+    note: "(4)의 (i)에 해당하는 진술을 아벨군이 아닐 수도 있는 군에서 적는다. 거기서는 자명하지 않은 유한 부분군의 가장 작은 크기를 쓰고, 증명은 크네저 정리를 거치지 않는다. 185–193행은 꼬임이 없는 군에서의 어림을 거기서 얻은 것이고, 아벨군에서는 (4)의 (iii)이다."
   - ref: afp-additive-combinatorics
-    loc: "Kneser_Cauchy_Davenport_main_proofs.thy, 812–820행"
+    loc: "Kneser_Cauchy_Davenport_main_proofs.thy, 813–842행(Cauchy_Davenport)"
     checked: original
     note: "소수를 법으로 한 코시–대븐포트 정리를 크네저 정리에서 얻는다. (4)의 (ii)에서 군이 ℤ_p 인 경우이다."
+  - ref: sanders-structure-of-set-addition
+    loc: "1. Introduction, Proposition 1.1, p. 2"
+    checked: original
+    note: "배증이 1.5 보다 작은 집합이 작은 부분군의 잉여류에 든다는 명제를 증명 없이 인용한다. 배증이 2분의 3 보다 작은 집합에 관한 확인 질문은 같은 사실을 크네저 정리에서 얻는다."
+  - ref: tringali-cauchy-davenport-semigroups
+    loc: "1. Introduction, Theorem 2 (Chowla's theorem)와 그 다음의 설명, p. 3"
+    checked: original
+    note: "(3)과 같은 진술을 Chowla의 정리라는 이름으로 적고, 크네저 정리가 이 정리를 함의한다고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
