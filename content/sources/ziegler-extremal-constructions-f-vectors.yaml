@@ -1,0 +1,10 @@
+type: paper
+authors: [Günter M. Ziegler]
+title: "Convex Polytopes: Extremal Constructions and f-Vector Shapes"
+edition: "arXiv:math/0411400v2 (2005-12-07)"
+year: 2005
+url: https://arxiv.org/abs/math/0411400
+arxiv: "math/0411400"
+access: open
+license: "arXiv 의 1991–2003 추정 허락 (assumed-1991-2003. 열린 라이선스가 아님)"
+note: "IAS/Park City 여름학교(2004)의 강의록이고 73쪽이다. 인쇄 쪽 = PDF 쪽. 1.1 절(3차원 다포체의 f-벡터, 슈타이니츠의 보조정리)과 Lecture 1 의 연습문제(24쪽)를 쓴다. 보조정리의 증명은 연습문제로 남겨져 있다. 문장과 그림을 옮기지 않는다. sha256: 6f515ffdfe93405847c2e40f676cc38026943c2034b343c77651c7002507a1b3"
