@@ -1,0 +1,10 @@
+type: paper
+authors: [Raphaël Cerf, Carlo Mariconda]
+title: "The Lavrentiev phenomenon"
+edition: arXiv:2404.02901v1
+year: 2024
+url: https://arxiv.org/abs/2404.02901
+arxiv: "2404.02901"
+access: open
+license: CC BY 4.0
+note: "변분법의 기본 문제와 최소가 없는 예, 뒤부아레몽 방정식, 라브렌티예프 현상을 소개하는 해설 논문이다. 마니아의 예의 증명은 다른 문헌에 맡긴다. 10쪽의 현수선의 1계 방정식 y²(1+y'²)=c² 은 y²=c²(1+y'²) 의 잘못이다. PDF(20쪽, sha256 611ad71779ef9f6e552e793fd1f94b0543013ee601edf1466871fdc3bd9b6e2b)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

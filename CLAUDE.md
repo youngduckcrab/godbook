@@ -183,10 +183,12 @@ src/                        Astro 사이트 (화면). 내용 추가 때는 건�
 - 전체 빌드는 지휘자가 병합 전에 한 번만 한다. 그 전에 작업 폴더가 지워진 dev 서버가 남았는지 본다(메모리 15GB, 부족하면 137 로 죽는다).
 - 연습문제 작성자에게는 뒤 단원의 계획된 진술도 준다(그대로 증명하는 문제가 생기지 않게).
 
-### 빌드 시간과 메모리 (2026-12-22)
+### 빌드 시간과 메모리 (2026-12-29 에 고침)
 
-항목이 2,727개가 되자 병합 빌드가 두 번 실패했다. 한 번은 2시간 제한에, 한 번은 메모리 부족(약 14GB)에 걸렸다. 원인은 둘 다 화면 코드였다: `remark-wikilinks` 가 파일마다 항목 전체의 머리말을 다시 읽었고, Astro 의 `render()` 가 모든 본문을 모듈로 묶어 빌드가 끝날 때까지 메모리에 두었다. 지금은 `src/lib/markdown.mjs` 가 쪽을 만들 때 본문을 렌더하고 버린다. 빌드는 이 컨테이너에서 약 19분이다. 앞의 강의 기록에 적힌 빌드 시간과 `deferRender` 는 그 전의 것이다.
-- 쪽에서 본문을 넣을 때는 `<Markdown body={...} />`(`src/components/Markdown.astro`)를 쓴다. `render()` 를 다시 쓰지 않는다. 플러그인 목록도 `astro.config.mjs` 가 아니라 `src/lib/markdown.mjs` 에 있다.
+전체 빌드는 이 컨테이너(프로세서 4개)에서 처음에 약 7분, 그다음부터는 바뀐 본문만 다시 만들어 1~2분이다(5,314쪽. 앞 방식은 21분이었고, 두 방식의 결과가 같은 것을 확인했다).
+- `npm run build` = `check` → `scripts/prerender.mjs` → `astro build` → pagefind. `prerender.mjs` 가 본문을 프로세스 여러 개로 나눠 HTML 로 만들어 `.cache/html`(git 에 넣지 않는다)에 두고, `src/lib/markdown.mjs` 의 `renderMarkdown` 이 그것을 읽는다. 캐시의 이름은 본문, 링크한 항목의 제목, 플러그인 코드, 패키지 버전에서 만든 해시이므로 지울 일이 없다. 캐시가 없으면 그 자리에서 렌더하므로 느려질 뿐 결과는 같다. 새 작업 폴더(worktree)에서는 `.cache` 를 복사하면 빠르다.
+- 본문에 영향을 주는 코드 파일을 새로 만들면 `src/lib/markdown.mjs` 의 해시 대상에 더한다. `astro.config.mjs` 의 `base` 를 고치면 `prerender.mjs` 의 `base` 도 고친다.
+- 쪽에서 본문을 넣을 때는 `<Markdown body={...} />`(`src/components/Markdown.astro`)를 쓴다. Astro 의 `render()` 를 쓰지 않는다(모든 본문을 메모리에 두어 14GB 에서 죽었다). 플러그인 목록도 `src/lib/markdown.mjs` 에 있다.
 - `(time npm run build) > 로그; echo $?` 처럼 묶으면 죽은 빌드도 종료 코드 0 으로 보일 수 있다. 로그 끝의 pagefind "Finished" 와 `Killed` 가 없는 것을 확인한다.
 - `scripts/render-check.cjs` 는 탭 셋을 동시에 연다(`JOBS` 로 바꾼다). 3,000쪽이 넘어도 약 5분이다.
 

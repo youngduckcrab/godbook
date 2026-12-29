@@ -135,8 +135,15 @@ for (const course of courses) {
 const courseOfItem = new Map();
 for (const course of courses) for (const u of course.units) for (const id of u.data?.concepts ?? []) if (!courseOfItem.has(id)) courseOfItem.set(id, course.id);
 const courseById = new Map(courses.map((c) => [c.id, c]));
-const reqClosure = (id, seen = new Set()) => {
-  for (const r of ids.get(id)?.data.requires ?? []) if (!seen.has(r)) { seen.add(r); reqClosure(r, seen); }
+// 항목의 선행 항목 전체. 항목마다 한 번만 계산한다(결과를 고치지 않는다). 순환이 있으면(위에서 이미 오류) 그때그때 걷는다.
+const hasCycle = errors.some((e) => e.includes('선행 관계가 순환한다'));
+const closureMemo = new Map();
+const closure = (id) => {
+  if (closureMemo.has(id)) return closureMemo.get(id);
+  const seen = new Set();
+  const add = (x) => { for (const r of ids.get(x)?.data.requires ?? []) if (!seen.has(r)) { seen.add(r); if (hasCycle) add(r); else for (const q of closure(r)) seen.add(q); } };
+  add(id);
+  closureMemo.set(id, seen);
   return seen;
 };
 const courseClosure = (cid, seen = new Set()) => {
@@ -159,7 +166,7 @@ for (const file of walk(path.join(CONTENT, 'exercises'), '.md')) {
   const allowedCourses = course ? new Set([course.id, ...courseClosure(course.id)]) : new Set();
   // 강의가 다른 강의의 항목을 하나씩 빌리는 일(예: real-number-arithmetic)이 많으므로, 그 단원까지의 항목이 선행으로 쓰는 항목도 허용한다.
   const borrowed = new Set();
-  if (course) for (const u of course.units.slice(0, idx + 1)) for (const id of u.data?.concepts ?? []) for (const r of reqClosure(id)) borrowed.add(r);
+  if (course) for (const u of course.units.slice(0, idx + 1)) for (const id of u.data?.concepts ?? []) for (const r of closure(id)) borrowed.add(r);
   for (const m of body.matchAll(WIKILINK)) {
     if (!ids.has(m[1])) { err(rel, `링크 [[${m[1]}]] 의 대상이 없다`); continue; }
     if (later.has(m[1])) err(rel, `[[${m[1]}]] 는 이 강의의 뒤 단원 항목이다(연습문제는 그 단원까지 배운 항목만 쓴다)`);
@@ -181,10 +188,6 @@ const hasFinal = (word) => {
 const AFTER_FINAL = ['으로', '은', '을', '과'];
 const AFTER_VOWEL = ['는', '를', '와', '가'];
 const UNDEFINED_SYMBOLS = ['\\iff', '\\Leftrightarrow', '\\mapsto', '\\subsetneq', '\\supsetneq', '\\implies', '\\sum'];
-const closure = (id, seen = new Set()) => {
-  for (const r of ids.get(id)?.data.requires ?? []) if (!seen.has(r)) { seen.add(r); closure(r, seen); }
-  return seen;
-};
 const BLOCK_NAMES = new Set(['statement', 'english', 'idea', 'hint', 'proof', 'example', 'counterexample', 'remark', 'check', 'exercise', 'solution']);
 function lintBody(file, body, requires, self) {
   // src/plugins/remark-blocks.mjs 가 모르는 블록 이름(예: :::answer, :::hints)은 상자가 되지 않고, 안에 든 ::: 가 바깥 블록을 닫아 화면에 ":::" 가 남는다.

@@ -7,4 +7,6 @@ git diff --cached > $S/staged.patch; rm -rf $S/wt-chk; git worktree add -q --det
 grep -q '검사 통과' $S/chk.log || { echo FAIL; exit 1; }
 git commit -q -m "$M
 
-$(cat $S/trailer.txt)" && git push -q; git log --oneline -1
+$(cat $S/trailer.txt)" || { echo "커밋 실패"; exit 1; }
+git push -q -u origin HEAD || { echo "푸시 실패(커밋은 되었다)"; exit 1; }
+git log --oneline -1

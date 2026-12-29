@@ -1,8 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { getCollection } from 'astro:content';
 import Markdown from '../../../components/Markdown.astro';
-import { loadAll, url, LEVEL, COURSE_STATUS, unitSlug, unitNo, KIND } from '../../../lib/site';
+import { loadAll, exerciseCounts, url, LEVEL, COURSE_STATUS, unitSlug, unitNo, KIND } from '../../../lib/site';
 export async function getStaticPaths() {
   const { courses } = await loadAll();
   return courses.filter((c) => c.data.status !== 'planned').map((c) => ({ params: { course: c.id }, props: { course: c } }));
@@ -11,7 +10,7 @@ const { course } = Astro.props;
 const { byId, unitsOf, sequence, courses } = await loadAll();
 const units = unitsOf(course.id);
 const ids = sequence(course.id).map((x) => x.id);
-const exCount = new Map((await getCollection('exercises')).map((e) => [e.id, (e.body.match(/^:::exercise\[/gm) ?? []).length]));
+const exCount = await exerciseCounts();
 const title = (id) => courses.find((c) => c.id === id)?.data.title ?? id;
 ---
 <Base title={course.data.title} description={course.data.summary}>

@@ -1,0 +1,10 @@
+type: paper
+authors: [Matt DeVos]
+title: "A short proof of Kneser's addition theorem for abelian groups"
+edition: "arXiv:1303.3539v1"
+year: 2013
+url: https://arxiv.org/abs/1303.3539
+arxiv: "1303.3539"
+access: open
+license: arXiv nonexclusive-distrib 1.0
+note: "아벨군의 크네저 정리를 교집합과 합집합을 쓰는 귀납법으로 증명한 짧은 논문이다. 라이선스는 arXiv 의 비독점 배포 허락(perpetual, non-exclusive license 1.0)이며 Creative Commons 라이선스는 아니다. 이 사이트는 문장을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. PDF 는 3쪽이고 인쇄된 쪽 번호는 PDF 쪽과 같다. loc 은 '<절이나 번호>, p. <쪽>' 꼴로 적는다."

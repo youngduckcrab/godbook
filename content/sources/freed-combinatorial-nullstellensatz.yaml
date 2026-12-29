@@ -1,0 +1,10 @@
+type: paper
+authors: [Daniel L. Freed]
+title: "Combinatorial Nullstellensatz Techniques"
+edition: "arXiv:2408.03443v2"
+year: 2024
+url: https://arxiv.org/abs/2408.03443
+arxiv: "2408.03443"
+access: open
+license: CC BY 4.0
+note: "조합적 영점정리의 응용을 모은 논문이다. 셰발리 정리의 증명을 쓴다. 라이선스는 arXiv 초록 쪽에 적힌 CC BY 4.0 이다. PDF 는 9쪽이고 인쇄된 쪽 번호는 PDF 쪽과 같다. loc 은 '<절이나 번호>, p. <쪽>' 꼴로 적는다."

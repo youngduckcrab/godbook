@@ -1,0 +1,10 @@
+type: paper
+authors: [Ragnar-Olaf Buchweitz, Eleonore Faber, Colin Ingalls]
+title: "The magic square of reflections and rotations"
+edition: arXiv:1806.04600v2
+year: 2024
+url: https://arxiv.org/abs/1806.04600
+arxiv: "1806.04600"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "SO(3), O(3), SL(2, ℂ), GL(2, ℂ) 의 유한 부분군 사이의 대응을 다룬다. 3절에 SO(3) 의 유한 부분군의 목록과, 두 유한 부분군이 켤레인 것이 동형인 것과 같다는 진술이 증명 없이 있다. Creative Commons 라이선스가 아니므로 진술을 인용하는 데만 쓴다. PDF 26쪽(sha256 b323b24394e90301c419bcca22be15955c65ebfd722b2543150e982074a8e519), 인쇄 쪽 = PDF 쪽. 이 사이트의 loc 은 '<소절 번호>, p.<쪽>' 꼴로 적는다."

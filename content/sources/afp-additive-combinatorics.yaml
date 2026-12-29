@@ -1,0 +1,9 @@
+type: web
+authors: [Angeliki Koutsoukou-Argyraki, Mantas Bakšys, Chelsea Edmonds, Lawrence C. Paulson]
+title: "Archive of Formal Proofs — Kneser_Cauchy_Davenport, Balog_Szemeredi_Gowers, Pluennecke_Ruzsa_Inequality"
+edition: "GitHub 저장소 isabelle-prover/mirror-afp-devel 의 master 가지에 있는 Isabelle 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2022
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: BSD License (항목의 메타데이터)
+note: "이사벨의 형식 증명 모음이다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. sha256: Kneser_Cauchy_Davenport_main_proofs.thy 1dc50e11c6355fba6a36f1618b8758c9d1446b626a7d08762e7bef241854c9f4, Balog_Szemeredi_Gowers_Main_Proof.thy cedfc6272a57901e6b81b0ad755915e5da4e45ad50f8bf618a82c14b05d33c21, Graph_Theory_Preliminaries.thy aef2996bd328ec2d442183d033cf75e4abd57744e743f3395173d90b0983cd8d, Pluennecke_Ruzsa_Inequality.thy 2f7e8481f504f8601cd29d2c3b3a9141bdf32bba9ee242c7784aff43d2aae8c9."

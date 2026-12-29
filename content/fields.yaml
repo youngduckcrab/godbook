@@ -28,3 +28,4 @@ game-theory: { title: 게임이론, title_en: "Game theory, economics, finance, 
 dynamical-systems: { title: 동역학계, title_en: Dynamical systems and ergodic theory, msc: "37" }
 numerical-analysis: { title: 수치해석, title_en: Numerical analysis, msc: "65" }
 low-dimensional-topology: { title: 저차원 위상, title_en: Manifolds and cell complexes, msc: "57" }
+calculus-of-variations: { title: 변분법, title_en: Calculus of variations, msc: "49" }

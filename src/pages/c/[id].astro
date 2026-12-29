@@ -1,8 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Markdown from '../../components/Markdown.astro';
-import { getCollection } from 'astro:content';
-import { loadAll, url, KIND, LEVEL, STATUS, CHECKED, FIELDS, prerequisiteOrder, unitSlug, unitNo } from '../../lib/site';
+import { loadAll, exerciseCounts, url, KIND, LEVEL, STATUS, CHECKED, FIELDS, prerequisiteOrder, unitSlug, unitNo } from '../../lib/site';
 export async function getStaticPaths() {
   const { concepts } = await loadAll();
   return concepts.map((c) => ({ params: { id: c.id }, props: { concept: c } }));
@@ -23,7 +22,7 @@ const places = courses.flatMap((course) => {
 });
 const main = places[0];
 // 단원의 마지막 항목이면 그 단원의 연습문제로 가는 길을 보여 준다.
-const exIds = new Map((await getCollection('exercises')).map((e) => [e.id, (e.body.match(/^:::exercise\[/gm) ?? []).length]));
+const exIds = await exerciseCounts();
 const lastInUnit = main && main.unit.data.concepts[main.unit.data.concepts.length - 1] === concept.id && exIds.get(main.unit.id) > 0;
 const fmt = (x) => x.toISOString().slice(0, 10);
 const cite = (s) => `${s.authors.join(', ')}, ${s.title}${s.edition ? ` (${s.edition})` : ''}, ${s.publisher ?? s.journal ?? ''} ${s.year}`.replace(' ,', ',').replace(/,\s+(\d{4})$/, ', $1');

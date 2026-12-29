@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Emmanuel Trélat]
+title: "Control in finite and infinite dimension"
+edition: arXiv:2312.15925v1
+year: 2023
+url: https://arxiv.org/abs/2312.15925
+arxiv: "2312.15925"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "제어 이론 강의록이다. 최적제어를 다룬 앞부분의 횡단 조건, 켤레 시각, 최단강하선의 예를 본다. 문장과 예를 옮기지 않는다. PDF(131쪽, sha256 42d9a251115c4ec5f76fc947fa6c6497f003c748f8bf2c25f6010372ff0d78a5)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."
