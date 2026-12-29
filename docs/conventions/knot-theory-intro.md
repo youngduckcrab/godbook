@@ -63,7 +63,7 @@
 | 알렉산더 행렬, 알렉산더 가군 | $\mathsf{M}_D$, $\mathbf{d}_c$, $\operatorname{AM}(D)$, $v_D$, $\mathsf{M}_D(u)$ | `alexander-matrix`. ℤ[t^{±1}] 위의 행렬이고 A_D 처럼 행이 변, 열이 조건. 힐베르트 공간 강의의 곱셈 작용소 𝖬_a 와 다르다 |
 | 알렉산더 아이디얼 | $\mathfrak{f}_j(D) = \mathfrak{d}_{\lvert E_D \rvert - j}(\mathsf{M}_D)$ | `alexander-ideal-is-invariant`. **𝔣₁(D) 가 알렉산더 아이디얼**이고 모든 다이어그램에 정한다 |
 | 알렉산더 다항식 | $\mathsf{Al}_D$ | `alexander-polynomial`. **평면 다이어그램에만 정한다.** 𝔣₁(D) 의 생성원 가운데 0 이거나, 최저차수가 0 이고 최고차계수가 양수인 것. 문헌의 Δ_D 를 쓰지 않는다(판별식). 𝖠𝗅_D 와 𝖠𝗅_{D⁻} 가 언제나 같은지는 증명하지 않았다 |
-| 땋임군 | $\mathfrak{B}_n$, $\sigma_i$, $\operatorname{es}$, $\operatorname{perm}$, $\operatorname{rev}$ | `braid-group`. n ≥ 1. σ_i 는 자연 준동형 𝔅_n → 𝔅_m 에서도 같은 글자((7)). perm(β) 의 곱은 치환의 합성. **rev(β)** 는 생성원을 거꾸로 곱하는 것이고 랜덤워크·마르코프 강의의 경로를 거꾸로 읽는 rev 와 다르다. 단어를 뒤집는 rev(w)(오토마타와 형식언어)와도 다르다. |
+| 땋임군 | $\mathfrak{B}_n$, $\sigma_i$, $\operatorname{es}$, $\operatorname{perm}$, $\operatorname{rev}$ | `braid-group`. n ≥ 1. σ_i 는 자연 준동형 𝔅_n → 𝔅_m 에서도 같은 글자((7)). perm(β) 의 곱은 치환의 합성. **rev(β)** 는 생성원을 거꾸로 곱하는 것이고 랜덤워크·마르코프 강의의 경로를 거꾸로 읽는 rev 와 다르다. 단어를 뒤집는 rev(w)(오토마타와 형식언어)와도 다르다. 반사군과 콕세터 군의 **땋임 관계**는 m(i, j)개씩의 번갈은 곱의 등식이고 생성원의 제곱이 1 이다. 그 강의의 σ_i 는 기하 표현의 반사이다 |
 | 차례로 곱한 땋임 | $\delta = \sigma_1 \sigma_2 \cdots \sigma_{n-1}$ | 같은 항목 (9), `artin-action-on-free-group` (8). 괄호의 δ 와 다르다 |
 | 땋임군의 작용 | $A_i$, $g \cdot \beta$, $\theta_\beta$, $P_\beta$ | `artin-action-on-free-group`. **g·β 는 오른쪽에 적고 왼쪽 글자부터 차례로** 바꾼다: g·(βγ) = (g·β)·γ. θ_{βγ} = θ_β ∘ θ_γ. "오른쪽 작용"이라는 말은 정의하지 않는다. P_β 는 표시가 정하는 군 |
 | 땋임 낱말 | $\mathbf{b}$, $\beta(\mathbf{b})$ | `closure-of-a-braid-word`. 낱말은 기호의 열이고(σ₁σ₁⁻¹ 은 길이가 2) β(𝐛) 는 그것을 𝔅_n 에서 셈한 땋임이다 |

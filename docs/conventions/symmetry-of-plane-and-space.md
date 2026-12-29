@@ -31,7 +31,7 @@
 | 공간의 순환·이면체 회전군 | $A^{\uparrow}$, $K^{\uparrow}$, $a_k$, $\mathrm{Cs}_n$, $\mathrm{Ds}_n$ | `cyclic-and-dihedral-rotation-groups`. A^↑ = diag(A, det A) ∈ SO(3). Cs_n = Cp_n^↑(n ≥ 1), Ds_n = Dp_n^↑(**n ≥ 2**, 원소 2n 개). 축은 e₃ |
 | 정사면체 회전군 | $\mathrm{Ts}$, $X_T$, $v_1, \dots, v_4$, $P$, $A_\sigma$ | `tetrahedral-rotation-group`. P 는 좌표를 돌리는 위수 3 의 행렬. A_σ 는 v_i 를 v_{σ(i)} 로 보내고 det A_σ = sgn σ |
 | 정팔면체 회전군 | $\mathrm{Os}$, $X_O$, $X_C$ | `octahedral-rotation-group`. 행렬식 1 인 부호 붙은 순열행렬 24개. X_O 는 ±e_i 여섯, X_C 는 정육면체의 꼭짓점 여덟 |
-| 정이십면체 회전군 | $\mathrm{Is}$, $X_I$, $w_1, \dots, w_6$, $\gamma$, $B$, $D$ | `icosahedral-rotation-group`. **γ = (1 + √5)/2 는 황금비**이고 군의 원소나 곡선이 아니다. D = diag(1, −1, −1) |
+| 정이십면체 회전군 | $\mathrm{Is}$, $X_I$, $w_1, \dots, w_6$, $\gamma$, $B$, $D$ | `icosahedral-rotation-group`. **γ = (1 + √5)/2 는 황금비**이고 군의 원소나 곡선이 아니다. D = diag(1, −1, −1). 반사군과 콕세터 군의 H₃형, H₄형 근계도 같은 γ 를 쓴다 |
 | 정십이면체의 꼭짓점 | $X_D$, $\delta$, $X_{p,q}$ | `five-regular-polyhedra`: δ = γ − 1. **X_D 의 좌표는 Is 와 맞는 쪽이고 거울상을 쓰면 군이 어긋난다.** X_{p,q} 는 `uniqueness-of-regular-polyhedra` 에서 유형마다의 표준 꼭짓점 집합 |
 | 각기둥, 각뿔 | $\mathrm{Prism}_{n,h}$, $\mathrm{Pyr}_{n,h}$, $(v, t)$ | `finite-rotation-group-examples`. (v, t) 는 v ∈ ℝ² 와 높이 t 의 점. **예외: 각기둥 n = 4, h = 1/√2(정육면체)와 각뿔 n = 3, h = √2(정사면체)** |
 | 노출면 | $\operatorname{Fc}_K(a)$ | `faces-of-a-convex-polyhedron`: ⟨·, a⟩ 가 K 에서 최댓값을 갖는 점들. 차원 0, 1, 2 가 **꼭짓점, 모서리, 면**. **바깥 단위법선**, K 의 중심 o, 면의 중심 c_F(꼭짓점의 평균)도 여기에서 정한다 |
