@@ -35,7 +35,7 @@
 | 퀀들 | $(Q, \triangleleft)$, $\triangleleft^{-}$, $Q^-$ | `quandle`. **a ◁ b 는 b 아래를 지난 a.** 조건 이름표 **(제자리)**, **(되돌림)**, **(자기 분배)**. ◁ 는 정규부분군의 기호가 아니다. 지배 순서 ⊵ 와 다르다 |
 | 퀀들의 예 | $\operatorname{Di}(A)$, $\operatorname{Conj}(G)$, $\operatorname{Alex}_t(M)$ | 같은 항목 (3)–(5). Di(A): 2b − a. **Conj(G): a ◁ b = b⁻¹ab** — 출처 Carter 의 한 예와 Boden 등의 켤레 방향과 반대이다. Alex_t(M): ta + (1 − t)b. "이면체 퀀들"은 이면체군 D_n 이 아니다(반사와의 관계는 `dihedral-homomorphisms-and-colorings` (1)) |
 | 퀀들 색칠, 색칠의 맞대응 | $\operatorname{QC}_Q(D)$, $\Phi$, $\Phi_Q$ | `quandle-coloring`, `colorings-are-invariant`. Φ 는 퀀들마다 전단사 하나를 정하고 퀀들 준동형과 바꿀 수 있는 규칙이다 |
-| 색칠 행렬, 색칠 가군 | $A_D$, $\mathbf{a}_c$, $\mathbf{b}_c$, $\operatorname{CM}(D)$, $u_D$, $s_D$ | `coloring-matrix-and-module`. **행이 변, 열이 조건**이고 CM(D) = Coker A_D. A_D 는 유리 표준형의 A_D 와 다르다 |
+| 색칠 행렬, 색칠 가군 | $A_D$, $\mathbf{a}_c$, $\mathbf{b}_c$, $\operatorname{CM}(D)$, $u_D$, $s_D$ | `coloring-matrix-and-module`. **행이 변, 열이 조건**이고 CM(D) = Coker A_D. A_D 는 유리 표준형의 A_D 와 다르다. 계수기 기계의 CM_r(오토마타와 형식언어)와 다르다. |
 | 다이어그램의 행렬식 | $\operatorname{dt}(D)$, $T_q$ | `determinant-of-a-link-diagram`. 0 이상인 정수. 행렬의 det 와 다른 기호를 쓴다. (7)의 T_q(q 는 홀수, 이름 0, …, q − 1)와 아래 T_n 은 이름만 다르다 — q = 5 에서 동형임은 `alexander-polynomial-examples` (3)의 증명이 보이고 일반 진술은 없다 |
 | 다이어그램의 군 | $\operatorname{KG}(D)$, $\xi_D$, $\operatorname{st}(p)$ | `group-of-a-link-diagram`. ⟨E_D \| R_D⟩, ξ_D(p) 는 변 p 의 생성원. 정수론 3 의 전개 과정의 값 ξ_n 과 다르다. π₁ 을 쓰지 않는다 |
 | 호 | $\operatorname{Arc}(D)$, $\mathsf{a}(p)$, $x_a$ | 같은 항목. **호**는 위로 지나며 이어진 변을 모은 것이고 군의 생성원은 호마다 하나로 줄어든다((3)). 원호, 호의 길이와 다르다 |
@@ -63,7 +63,7 @@
 | 알렉산더 행렬, 알렉산더 가군 | $\mathsf{M}_D$, $\mathbf{d}_c$, $\operatorname{AM}(D)$, $v_D$, $\mathsf{M}_D(u)$ | `alexander-matrix`. ℤ[t^{±1}] 위의 행렬이고 A_D 처럼 행이 변, 열이 조건. 힐베르트 공간 강의의 곱셈 작용소 𝖬_a 와 다르다 |
 | 알렉산더 아이디얼 | $\mathfrak{f}_j(D) = \mathfrak{d}_{\lvert E_D \rvert - j}(\mathsf{M}_D)$ | `alexander-ideal-is-invariant`. **𝔣₁(D) 가 알렉산더 아이디얼**이고 모든 다이어그램에 정한다 |
 | 알렉산더 다항식 | $\mathsf{Al}_D$ | `alexander-polynomial`. **평면 다이어그램에만 정한다.** 𝔣₁(D) 의 생성원 가운데 0 이거나, 최저차수가 0 이고 최고차계수가 양수인 것. 문헌의 Δ_D 를 쓰지 않는다(판별식). 𝖠𝗅_D 와 𝖠𝗅_{D⁻} 가 언제나 같은지는 증명하지 않았다 |
-| 땋임군 | $\mathfrak{B}_n$, $\sigma_i$, $\operatorname{es}$, $\operatorname{perm}$, $\operatorname{rev}$ | `braid-group`. n ≥ 1. σ_i 는 자연 준동형 𝔅_n → 𝔅_m 에서도 같은 글자((7)). perm(β) 의 곱은 치환의 합성. **rev(β)** 는 생성원을 거꾸로 곱하는 것이고 랜덤워크·마르코프 강의의 경로를 거꾸로 읽는 rev 와 다르다 |
+| 땋임군 | $\mathfrak{B}_n$, $\sigma_i$, $\operatorname{es}$, $\operatorname{perm}$, $\operatorname{rev}$ | `braid-group`. n ≥ 1. σ_i 는 자연 준동형 𝔅_n → 𝔅_m 에서도 같은 글자((7)). perm(β) 의 곱은 치환의 합성. **rev(β)** 는 생성원을 거꾸로 곱하는 것이고 랜덤워크·마르코프 강의의 경로를 거꾸로 읽는 rev 와 다르다. 단어를 뒤집는 rev(w)(오토마타와 형식언어)와도 다르다. 반사군과 콕세터 군의 **땋임 관계**는 m(i, j)개씩의 번갈은 곱의 등식이고 생성원의 제곱이 1 이다. 그 강의의 σ_i 는 기하 표현의 반사이다 |
 | 차례로 곱한 땋임 | $\delta = \sigma_1 \sigma_2 \cdots \sigma_{n-1}$ | 같은 항목 (9), `artin-action-on-free-group` (8). 괄호의 δ 와 다르다 |
 | 땋임군의 작용 | $A_i$, $g \cdot \beta$, $\theta_\beta$, $P_\beta$ | `artin-action-on-free-group`. **g·β 는 오른쪽에 적고 왼쪽 글자부터 차례로** 바꾼다: g·(βγ) = (g·β)·γ. θ_{βγ} = θ_β ∘ θ_γ. "오른쪽 작용"이라는 말은 정의하지 않는다. P_β 는 표시가 정하는 군 |
 | 땋임 낱말 | $\mathbf{b}$, $\beta(\mathbf{b})$ | `closure-of-a-braid-word`. 낱말은 기호의 열이고(σ₁σ₁⁻¹ 은 길이가 2) β(𝐛) 는 그것을 𝔅_n 에서 셈한 땋임이다 |

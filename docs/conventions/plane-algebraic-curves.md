@@ -31,7 +31,7 @@
 | 점에서 곡선의 중복도 | $\mathsf{m}_P(F)$ | `multiplicity-of-a-point-on-a-curve` |
 | 이차곡선 | $C_0 = XZ - Y^2$, $C_A$, $\varphi_M$, $\theta_M$ | `parametrization-of-a-conic`(C₀, φ_M, θ_M), `classification-of-conics`(대칭행렬 A 의 이차곡선 C_A) |
 | 극선 | $\delta_C(P)$ | `polar-line`. 쌍대의 δ 와 첨자로 구별한다 |
-| 잘라 낸 다항식 | $\mathfrak{m}^N$, $\mathsf{U}_N$, $\lambda_{M,N}$ | `truncated-polynomials-at-points`. 𝔪^N 은 항의 전체 차수가 모두 N 이상인 k[X, Y] 의 원소 전체, 𝖴_N = k[X, Y]/𝔪^N. p진수 입문의 극대 아이디얼 𝔪 와 다르다 |
+| 잘라 낸 다항식 | $\mathfrak{m}^N$, $\mathsf{U}_N$, $\lambda_{M,N}$ | `truncated-polynomials-at-points`. 𝔪^N 은 항의 전체 차수가 모두 N 이상인 k[X, Y] 의 원소 전체, 𝖴_N = k[X, Y]/𝔪^N. p진수 입문의 극대 아이디얼 𝔪 와 다르다. 가환대수 입문(`commutative-algebra-intro.md`)의 분수환으로 가는 준동형 λ_S, λ_M 과도 다르다. |
 | 교점의 중복도 | $\mathsf{i}_P(F, G)$, $\mathsf{h}_N$, $I_M(F, G)$ | `intersection-multiplicity`. 공통인수가 P 를 지나지 않을 때만 정해진다. 𝗁_N(I) = dim k[X, Y]/(I + 𝔪^N) 이고 𝗂_P 는 𝗁_N(I_M(F, G)) 가 멈춘 값 |
 | 단순점을 지나는 기약인수 | $F_P$ (또는 $F_1$) | `order-along-a-curve-at-a-simple-point`. F 의 기약인수 가운데 P 를 지나는 하나뿐인 것 |
 | 헤세 행렬식 | $\mathscr{H}_F$ | `hessian-curve`. 형식적 이계 편도함수의 행렬식이라 다항식이다. 실수에서 다변수 해석학 2 의 헤세 행렬의 행렬식과 같다((1)(iv)) |

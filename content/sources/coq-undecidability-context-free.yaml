@@ -1,0 +1,9 @@
+type: web
+authors: [The Coq Library of Undecidability Proofs contributors]
+title: "Coq Library of Undecidability Proofs — 문맥자유문법과 민스키 기계 파일"
+edition: "GitHub 저장소 uds-psl/coq-library-undecidability 의 master 가지에 있는 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/uds-psl/coq-library-undecidability
+access: open
+license: "Mozilla Public License 2.0 (저장소의 허락 문서)"
+note: "포스트 대응 문제에서 문맥자유문법의 회문 문제(CFP)와 두 언어의 교집합 문제(CFI)로 환원하는 파일과, 민스키 기계의 정의(MM.v, Dominique Larchey-Wendling)이다. 이 사이트는 포스트 대응 문제를 거치지 않고 계수기 기계의 계산 기록을 쓰므로 진술을 견주는 데만 쓴다. 커밋 번호는 확인하지 못했다. 쪽 번호가 없으므로 위치는 <파일>:<줄> 과 정리 이름으로 적는다. 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다. sha256: CFG.v ee14263b0210d7a346d58cabba4528c6d49af40d74914cf2d3485691ae059f2c, CFG_undec.v d91b3bd5a745da7d5113c8df7b38904d2ef57cf214bf39b37c9441256b44e446, CFP.v 821958f39e299b52e3fffe8439853ef02013b748ad4a16869452f119a8a23eea, CFPI_to_CFI.v 1acbcc9c7863d728c5f5752821ccd4305a63fe975ff29fda22164a2fba4f6f27, CFPP_to_CFP.v c246f770f2cb72b21beef8511d08aea278b51e21f29ec80f59844330a972f344, MM.v d106422a057972d61c5bd410e68587f7e92781b8d2937799359da42c8d25dd22, MM_computable.v 18eaf57c0f2bf451a2241303651adf62342cddbd8ef4712c81c65a256489adf5, PCP_to_CFPI.v c2d56b1a7c5dd608bac3b2ec2ad4975e59223891dc1f316b066a259b3fab1095, PCP_to_CFPP.v 95dbe4128fdda9765db0d9dd607635feb49ea300594632d58d35fdbc5a040e41"

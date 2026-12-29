@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Chris Godsil]
+title: "An Introduction to the Moebius Function"
+edition: "arXiv:1803.06664"
+year: 2018
+url: https://arxiv.org/abs/1803.06664
+arxiv: "1803.06664"
+access: open
+license: "arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
+note: "arXiv PDF 49쪽(sha256 10e2e5abfea5d2378d857b25b4a1857d149e396ce491a5d49c3c2b56b7271db3). 인쇄 쪽 = PDF 쪽. loc 은 '<절 번호와 제목>, <번호>, p. <쪽>'. 유한 부분순서집합의 뫼비우스 함수를 제타 행렬의 역행렬로 정한다. 증명 가운데 연습으로 남긴 것이 많고, 2.2 의 점화식의 둘째 줄은 'a = n' 이라 찍혔으나 a = b 이고 셋째 줄의 합의 범위는 x < b 여야 한다. 열린 라이선스가 아니므로 문장을 옮기지 않는다."

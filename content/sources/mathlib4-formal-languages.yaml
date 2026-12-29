@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Computability/{Language, DFA, NFA, EpsilonNFA, RegularExpressions, MyhillNerode, ContextFreeGrammar}.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: "Apache License 2.0 (각 파일 머리의 허락 문구)"
+note: "Lean 4 의 수학 라이브러리의 형식언어 부분이다. 각 파일 머리의 저자: DFA·NFA·Language(Fox Thomson 외), EpsilonNFA(Fox Thomson, Yaël Dillies, Anthony DeRossi), RegularExpressions(Fox Thomson), MyhillNerode(Chris Wong), ContextFreeGrammar(Martin Dvorak). 커밋 번호는 확인하지 못했다. 쪽 번호가 없으므로 위치는 <파일>:<줄> 과 정리 이름으로 적는다. 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다. sha256: ContextFreeGrammar.lean 0f12dc4ec59ace536d9cd90e35dbb3a66b925199932c9d5f76a84dae9c8308e5, DFA.lean 48381f72f4c63d289b624fae75b87cd02a218bbb50de69c71738f7f01b9596f3, EpsilonNFA.lean b13219b2ec9b3549d4324691a31b17dd26511ec297316106b921c1afb39be4c1, Language.lean 1207499ff8e31d410710401f7ef6ea5851ba7da188e01ac70eef9ade372fa2c9, MyhillNerode.lean b93aaf59f15df59201013fc8103f30ca9197acb506d627e12ca459fbfa09e15f, NFA.lean 449e34ed582302f37ca2f23c771bdda6b227b3f33d5993a5091580ef7d201931, RegularExpressions.lean bbed984537d684a4a15182db5613a300bd842b13c242894e38c172dd37697fa5"

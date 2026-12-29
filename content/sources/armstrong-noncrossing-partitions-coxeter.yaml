@@ -1,0 +1,10 @@
+type: thesis
+authors: [Drew Armstrong]
+title: "Generalized Noncrossing Partitions and Combinatorics of Coxeter Groups"
+edition: arXiv:math/0611106v2 (2007-10-18)
+year: 2007
+url: https://arxiv.org/abs/math/0611106
+arxiv: "math/0611106"
+access: open
+license: arXiv 에 올린 글(arXiv 가 옛 글에 붙이는 '배포 허락으로 간주' 표시. 열린 라이선스가 아니다)
+note: "콕세터 군의 교차하지 않는 분할에 관한 연구서이다. 이 사이트는 배경을 모은 2장의 2.1(콕세터 계), 2.2(결정학적 조건 없는 근계), 2.3(가장 짧은 낱말과 약한 순서)만 쓴다. 정리는 대부분 증명 없이 Humphreys 와 Björner–Brenti 를 가리키고, 보조정리 2.2.1 은 증명이 있다. 내용을 옮겨 싣지 않는다. PDF 169쪽(sha256 cb0fbe1e158bccf2e46753c0cf0cab50806871cba68dfd6d3daaea6857997428), 본문의 인쇄 쪽 = PDF 쪽 − 10. loc 은 인쇄 쪽으로 적는다."

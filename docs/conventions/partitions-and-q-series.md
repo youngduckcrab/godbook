@@ -33,7 +33,7 @@
 | d진 자릿수 | $c_i(m)$ | `glaisher-bijection`. m = Σ c_i(m)dⁱ, 0 ≤ c_i(m) < d. d 는 기호에 없다. 중심극한정리의 역전표 c_k(σ), 해석적 정수론의 c_p(x) 와 다르다 |
 | 더피 정사각형의 한 변 | $\operatorname{dur}(\lambda)$ | `durfee-square-identity`. dur(∅) = 0 |
 | 상자에 드는 분할 | $\operatorname{Part}(a, b)$ | `q-binomial-coefficient`. 길이 ≤ a, 가장 큰 항 ≤ b. a 나 b 가 음수이면 ∅ |
-| q-이항계수 | $\genfrac{[}{]}{0pt}{}{n}{k}$ | 같은 항목. **ℤ[q] 의 다항식**이고 상자에 드는 분할의 생성함수로 정의한다(몫의 꼴은 `q-binomial-product-formula` (3)). k < 0 이나 k > n 이면 0. 이항계수 C(n, k), 일반화한 이항계수 \binom{α}{k} 와 괄호가 다르다. q-정수 [n]_q 와 q-계승을 두지 않는다 |
+| q-이항계수 | $\genfrac{[}{]}{0pt}{}{n}{k}$ | 같은 항목. **ℤ[q] 의 다항식**이고 상자에 드는 분할의 생성함수로 정의한다(몫의 꼴은 `q-binomial-product-formula` (3)). k < 0 이나 k > n 이면 0. 이항계수 C(n, k), 일반화한 이항계수 \binom{α}{k} 와 괄호가 다르다. q-정수 [n]_q 와 q-계승을 두지 않는다. 반사군과 콕세터 군의 g_k = 1 + q + ⋯ + q^{k−1} 은 `q-binomials-and-inversions` (4)의 g_i 와 같은 식이다 |
 | q-이항계수의 값 | $\genfrac{[}{]}{0pt}{}{n}{k}_{Q}$ | 같은 항목. 가환환 S 의 원소 Q 를 넣은 값. **아래첨자는 늘 넣은 원소이고 다항식 자신에는 아래첨자를 붙이지 않는다.** Q = 1 이면 C(n, k)·1_S, 유한체에서는 Q = \|F\| |
 | 단어의 역전의 수 | $\operatorname{inv}(w)$ | `q-binomials-and-inversions`. 글자 1, 2 의 단어의 역전. 순열의 inv(σ)(중심극한정리 `inversion-code-of-permutation`)와 잇는 것은 (4). 미분형식 강의의 두 집합 사이의 inv(I, J) 와 다르다 |
 | 부분공간 전체의 개수 | $G_n$ | `gauss-alternating-q-binomial-sum` (3). 원소가 \|F\| 개인 체 위의 n차원 공간의 부분공간의 개수. 같은 항목의 H_n(t) 는 q-이항계수로 만든 다항식이고 조화수, 호몰로지 군과 다르다 |

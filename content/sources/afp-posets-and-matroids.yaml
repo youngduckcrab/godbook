@@ -1,0 +1,9 @@
+type: web
+authors: [Jonas Keinholz, Vivek Soorya Maadoori, Syed Mohammad Meesum, Shiv Pillai, T. V. H. Prathamesh, Aditya Swami, Matthew Doty, Maximilian P. L. Haslbeck, Peter Lammich, Julian Biendarra]
+title: "Archive of Formal Proofs — Matroids, Dilworth, Birkhoff_Finite_Distributive_Lattices, Kruskal"
+edition: "GitHub 저장소 isabelle-prover/mirror-afp-devel 의 master 가지에 있는 Isabelle 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2025
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: BSD License (항목의 메타데이터)
+note: "이사벨의 형식 증명 모음이다. 네 항목의 날짜는 Matroids 2018-11-16, Kruskal 2019-02-14, Birkhoff 2022-12-06, Dilworth 2025-03-25(metadata/entries). 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. Matroid.thy 는 유한 집합 위의 매트로이드를 독립집합으로 정의하고 기저, 회로 소거, 계수, 닫힘을 증명한다. sha256: Indep_System.thy c307b537bb3f63c6c4dde837010f199397788db3a24ea10e051f0104319e5d19, Matroid.thy 57b8849fa6acaa26f88e2174583e6bbf1a4f2e91eb91a678d9e7e52f6fcbfad9, Dilworth.thy a1324273cf87c421234438ec7b7823bd436f2de64edc7598f3ef4458b410a730, Birkhoff_Finite_Distributive_Lattices.thy eb9142f38cf040d1b3d575612fc914cdb7dabc680cdc8ac98c456a53378c9756, MinWeightBasis.thy dd3e5f6b1350d03885787492eae252724b765a5501ee88a3849d687bb40b16b2, Kruskal.thy 99b80cbdd1a2790ad182101c4e2e29f23ea2f048ff264af06e220f3aa2846bde."

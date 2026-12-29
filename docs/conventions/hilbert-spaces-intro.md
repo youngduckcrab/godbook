@@ -22,7 +22,7 @@
 | 노름, 급수 | $\lVert x \rVert_X$, $\sum_{n=m}^{\infty} x_n$ | `normed-space`. 노름공간의 급수는 m ≥ 0 부터, 수렴할 때의 합에만. 곱 X × Y 에는 최대 노름((7)) |
 | 유계 함수의 공간, 고른 노름 | $\operatorname{Bd}(S, Y)$, $\lVert f \rVert_\infty$, $C_b(Z, Y)$, $C(Z, Y)$ | `space-of-bounded-functions-is-banach`. d_∞ 는 거리공간과 완비성 `bounded-maps-and-uniform-metric` 의 것. C(Z, Y) 는 **Z 가 콤팩트일 때의** C_b(Z, Y). S = ∅ 도 된다. p_k(t) = t^k |
 | 적분으로 정한 두 노름 | $\lVert f \rVert_{L^1}$, $\langle f, g \rangle = \int_a^b f\,\overline{g}$ | `normed-space-examples`. C([a, b], 𝕂) 위에서만, 리만 적분. 르베그 강의의 L¹ 반노름 ‖f‖₁ 과 다르고, 푸리에 급수의 ⟨f, g⟩₂ 는 이 내적의 1/(2π) 배이다 |
-| 유계 작용소의 공간, 작용소 노름 | $\mathscr{L}(X, Y)$, $\mathscr{L}(X)$, $\lVert T \rVert_{\mathrm{op}}$ | `space-of-bounded-operators`, `bounded-linear-operator`. L(X, Y) 는 선형사상 전체. ST 는 합성, T^0 = i_X. ‖T‖_op 는 ℝⁿ → ℝᵐ 에서 다변수 해석학의 연산자 노름과 같은 수((8)). 𝓛¹(μ)(르베그), 𝓛_m(F)(부호 이론), 직선의 집합 𝓛 은 \mathcal 이고 다른 것 |
+| 유계 작용소의 공간, 작용소 노름 | $\mathscr{L}(X, Y)$, $\mathscr{L}(X)$, $\lVert T \rVert_{\mathrm{op}}$ | `space-of-bounded-operators`, `bounded-linear-operator`. L(X, Y) 는 선형사상 전체. ST 는 합성, T^0 = i_X. ‖T‖_op 는 ℝⁿ → ℝᵐ 에서 다변수 해석학의 연산자 노름과 같은 수((8)). 𝓛¹(μ)(르베그), 𝓛_m(F)(부호 이론), 직선의 집합 𝓛 은 \mathcal 이고 다른 것. 부분순서집합과 매트로이드의 𝓛(M)(플랫의 순서격자, `lattice-of-flats`)은 글꼴까지 같고, 괄호 안이 매트로이드이다. |
 | 수열공간 | $\ell^p(I)$, $\lVert x \rVert_{\ell^p}$, $x(s)$, $e_s$ | `lp-space-on-a-set`. 1 ≤ p ≤ ∞, I 는 아무 집합(∅ 도). **늘 괄호와 함께 쓴다**(곡선의 길이 ℓ 과 겹친다). 0^r = 0(r > 0) |
 | 유한 개의 점 밖에서 0 인 함수, 0 으로 가는 함수, 자르기 | $\mathrm{c}_{00}(I)$, $\mathrm{c}_0(I)$, $x_E$ | `finitely-supported-and-null-functions`. 로만체 |
 | 짝짓기 범함수 | $\varphi_y(x) = \sum_{s} x(s)y(s)$ | `duals-of-lp-spaces`. **켤레가 없다.** 내적이 주는 f_u(x) = ⟨x, u⟩ 와 다르다 |

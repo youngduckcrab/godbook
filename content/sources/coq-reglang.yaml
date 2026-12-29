@@ -1,0 +1,9 @@
+type: web
+authors: [Christian Doczkal, Jan-Oliver Kaiser]
+title: "coq-community/reglang — Regular Language Representations in Coq"
+edition: "GitHub 저장소 coq-community/reglang 의 master 가지에 있는 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/coq-community/reglang
+access: open
+license: "CeCILL-B (각 파일 머리의 허락 문구)"
+note: "정규표현식, 결정적·비결정적 유한 오토마톤, 최소화, 마이힐–네로드 정리의 형식 증명이다. 저자는 파일 머리의 것이다. 커밋 번호는 확인하지 못했다. 쪽 번호가 없으므로 위치는 <파일>:<줄> 과 정리 이름으로 적는다. 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다. sha256: dfa.v b6203727b472b5f106bbf69865d11eb5a1fa28b1455c02f570f086d7c92fd85c, languages.v a48de196ab9d6f78f3c91de4e7f8669989153c5a417926822c96ad197bf1f637, minimization.v 4ca1036477fa8d05f17352f4de1745d8d077ca658c0f9ae71af983e01402f4cd, misc.v 22ce8b776a15426aee70ac1daed22d812d5b7dd0131938212be698173a3b1832, myhill_nerode.v 3823b9d8edaf9d6ac61cbf895ea7d28aa996ec335bcd687b2774277416929d49, nfa.v d98c73643d13d5b6b96d6ba09954b1c7cb6b7022cdf105632ea74cdfcd80e4b5, regexp.v 9d9202bec11b45f201f1f070ecdcb9ea0377de7f5a6fadc25bf03f7c4147ab7f"

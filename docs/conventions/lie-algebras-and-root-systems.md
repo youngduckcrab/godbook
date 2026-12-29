@@ -40,14 +40,14 @@
 | 𝔱^∨ 위의 형식 | $(\lambda, \mu)$, $t_\lambda$ | `root-space-decomposition` (5). λ(h) = Kil_L(t_λ, h), (λ, μ) = Kil_L(t_λ, t_μ). **순서쌍이 아니라 복소수이다** |
 | E 위의 내적 | $\langle \lambda, \mu \rangle$, $E = \operatorname{span}_{\mathbb{R}} \Phi$ | `root-system-of-a-semisimple-lie-algebra` (3). (λ, μ) 의 값인 실수. λ, μ ∈ E 일 때만 |
 | sl₂-삼중 | $h_\alpha$, $e_\alpha$, $f_\alpha$, $S_\alpha$ | `sl2-triple-of-a-root`: h_α = 2t_α/(α, α). `root-spaces-are-one-dimensional` (4): S_α = L_α + span(h_α) + L_{−α}. H ↦ h_α, X ↦ e_α, Y ↦ f_α |
-| 근계의 정수, 반사 | $n(v, \alpha)$, $s_\alpha$, $s_i$ | `root-system`. n(v, α) = 2⟨v, α⟩/⟨α, α⟩, **v 에 대해서만 선형**. Etingof 의 n_{αβ} 는 n(β, α). s_i = s_{α_i} |
+| 근계의 정수, 반사 | $n(v, \alpha)$, $s_\alpha$, $s_i$ | `root-system`. n(v, α) = 2⟨v, α⟩/⟨α, α⟩, **v 에 대해서만 선형**. Etingof 의 n_{αβ} 는 n(β, α). s_i = s_{α_i}. 반사군과 콕세터 군은 같은 s_α 를 쓰고, 콕세터 군의 원소인 근의 반사 s_β 도 같은 글자로 쓴다 |
 | 쌍대근, 쌍대 근계 | $\alpha^\vee$, $\Phi^\vee$ | 같은 항목 (7). **E 의 원소** 2α/⟨α, α⟩ 이고 범함수가 아니다. 리 대수에서 t_{α^∨} = h_α |
-| 밑, 양근, 음근 | $\Delta$, $\Phi^+$, $\Phi^-$, $\Phi^+_\Delta$, $\Phi^+(t)$, $\Delta(t)$ | `base-of-a-root-system`. 최대 차수 Δ(G) 와 다르다. t ∈ E 는 Φ-정칙인 벡터 |
-| 높이, 양근의 합의 절반 | $\operatorname{ht}(\beta)$, $\rho$ | `simple-reflections-and-height`. **근의 높이**는 계수의 합. ρ 는 표현 (V, ρ) 가 아니다. 유리수·타원곡선의 높이 H 와 다르다 |
-| 바일 군, 길이, 가장 긴 원소 | $W(\Phi)$, $\operatorname{len}(w)$, $w_0$ | `weyl-group-of-a-root-system`, `weyl-group-acts-simply-transitively`. W 뒤의 (Φ) 를 생략하지 않는다. 기호열의 길이 len(s) 와 같은 이름 |
+| 밑, 양근, 음근 | $\Delta$, $\Phi^+$, $\Phi^-$, $\Phi^+_\Delta$, $\Phi^+(t)$, $\Delta(t)$ | `base-of-a-root-system`. 최대 차수 Δ(G) 와 다르다. t ∈ E 는 Φ-정칙인 벡터. 반사군과 콕세터 군의 단순계 Δ 는 계수가 실수인 것이고, 근계이면 밑과 같다 |
+| 높이, 양근의 합의 절반 | $\operatorname{ht}(\beta)$, $\rho$ | `simple-reflections-and-height`. **근의 높이**는 계수의 합. ρ 는 표현 (V, ρ) 가 아니다. 유리수·타원곡선의 높이 H 와 다르다. 오토마타와 형식언어의 유도 나무의 높이 ht(t)와 같은 기호이고 다른 뜻이다. 가환대수 입문(`commutative-algebra-intro.md`)의 소 아이디얼의 높이 ht P 와도 다르다. |
+| 바일 군, 길이, 가장 긴 원소 | $W(\Phi)$, $\operatorname{len}(w)$, $w_0$ | `weyl-group-of-a-root-system`, `weyl-group-acts-simply-transitively`. W 뒤의 (Φ) 를 생략하지 않는다. 기호열의 길이 len(s) 와 같은 이름. 반사군과 콕세터 군의 W(Φ), len, w₀ 는 근계이면 이것과 같다(`coxeter-presentation-of-a-finite-reflection-group` (5)). 그 강의의 W(M) 은 콕세터 행렬 M 의 군이다 |
 | 가장 높은 근 | $\theta$, $m_i$ | `irreducible-root-system` (5). 기약일 때만. θ = Σ m_iα_i |
 | 카르탕 행렬 | $C = (c_{ij})$ | `cartan-matrix-of-a-root-system`. **c_ij = n(α_j, α_i) = 2⟨α_i, α_j⟩/⟨α_i, α_i⟩ = α_j(h_{α_i})**, [h_i, e_j] = c_ij e_j. 분모는 **앞** 첨자. 전치를 쓰는 책이 있다(Etingof 와 Geck 의 논문은 여기와 같다) |
-| 형의 이름 | $\mathrm{A}_\ell$, …, $\mathrm{G}_2$, $\Phi(\mathrm{X})$ | `classification-of-connected-dynkin-diagrams`, `classical-root-systems`, `exceptional-root-systems`. **로만체 + "형"**. 이면체군 D_n, 교대군 A_X 와 구별한다 |
+| 형의 이름 | $\mathrm{A}_\ell$, …, $\mathrm{G}_2$, $\Phi(\mathrm{X})$ | `classification-of-connected-dynkin-diagrams`, `classical-root-systems`, `exceptional-root-systems`. **로만체 + "형"**. 이면체군 D_n, 교대군 A_X 와 구별한다. 반사군과 콕세터 군에서는 같은 이름이 콕세터 그래프의 형이고, B_ℓ형과 C_ℓ형 근계의 콕세터 그래프는 둘 다 B_ℓ 이다 |
 | 부호 치환 | $T(e_i) = \eta_i e_{\sigma(i)}$ | `classical-root-systems` (4). 이 η_i 와 8단원의 η_i 는 다르다 |
 | 쌍선형 형식의 리 대수 | $\mathfrak{o}(Q)$, $b_Q$ | `lie-algebra-of-a-bilinear-form`. AᵀQ + QA = O. 켤레를 쓰지 않는다 |
 | 복소 직교·심플렉틱 리 대수 | $\mathfrak{so}_n(\mathbb{C})$, $\mathfrak{sp}_{2m}(\mathbb{C})$, $Q_n^{\pm}$, $i^*$, $\eta$, $\eta_i$ | 같은 항목. i* = n + 1 − i, Q_n^± 는 **반대각선** (i, i*) 에 η_i. **반대칭행렬 전체가 아니다**(그것은 𝔬(I_n) 이고 동형일 뿐이다). 실수의 𝔰𝔬(n)(행렬군 강의, ℝ 위)과 다르다. 𝔰𝔭 의 아래첨자는 2m |
@@ -101,7 +101,7 @@
 
 ## 다루지 않은 것과 조심할 것
 
-- **다루지 않은 것**: 세르의 표시, 보편 포락 대수와 푸앵카레–버코프–비트 정리, 레비 분해, 최고 무게에 의한 표현의 분류와 바일 지표 공식, 리 대수의 표현의 텐서곱, 카르탕 부분대수의 일반 정의, 바일 방, 콕세터 군의 일반론, 실수 위의 반단순 리 대수, 슈발레 군, 축소가 아닌 근계.
+- **다루지 않은 것**: 세르의 표시, 보편 포락 대수와 푸앵카레–버코프–비트 정리, 레비 분해, 최고 무게에 의한 표현의 분류와 바일 지표 공식, 리 대수의 표현의 텐서곱, 카르탕 부분대수의 일반 정의, 바일 방과 콕세터 군의 일반론(둘 다 강의 '반사군과 콕세터 군'에 있다), 실수 위의 반단순 리 대수, 슈발레 군, 축소가 아닌 근계.
 - 카르탕 행렬의 첨자를 쓸 때마다 B₂형(긴 α₁, 짧은 α₂)을 넣어 본다: c₁₂ = −1, c₂₁ = −2 이고 α₁(h_{α₂}) = −2, α₂(h_{α₁}) = −1.
 - Kil_M 을 Kil_L 의 제한으로 쓸 수 있는 것은 M 이 **아이디얼**일 때이다. 부분 리 대수에서는 다르다.
 - 근 벡터로 근계를 읽는 판정은 **L 이 반단순임을 먼저** 보여야 한다.

@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Combinatorics/Matroid/, Mathlib/Order/Birkhoff.lean, Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 형식 증명 원본이다. 파일 머리의 저자는 Matroid 폴더: Peter Nelson(Loop, Circuit, Minor, Rank 포함), Order/Birkhoff.lean: Yaël Dillies 외, IncidenceAlgebra.lean: Alex J. Best, Yaël Dillies. 무한 매트로이드까지 다루므로 이 사이트의 유한 매트로이드와 정의가 다르다. 쪽 번호가 없으므로 위치는 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. sha256: Order/Birkhoff.lean ac83408dbe9e011cd6295a098c92e5f5a31aaccf4881c38a123106be36a9c038, Combinatorics/Enumerative/IncidenceAlgebra.lean e82258e9afe8650af3015cc2708f65f4a00bfcb65cc42d3c8b581f7b5e0f8004, Combinatorics/Matroid/Basic.lean 159c655aff06059269f8e4ff6213a7799251b29a8a1d14291db22e72c7491b64, Combinatorics/Matroid/IndepAxioms.lean c8ea093cb799524701634a238b51c8a07d747eaaebbfa6530cee182ca7b0ae3a, Combinatorics/Matroid/Circuit.lean 36e065457a891d7d67ae3472c6044e7b2a0c3942170a32c0d6e92992ea06c625, Combinatorics/Matroid/Closure.lean 71ae2d8cecbbf46b79de43143e1a4fad4d77599f8f655a3ec79996a86c99f22d, Combinatorics/Matroid/Loop.lean 920834d1b04c116213a22b73cf2468be2197518ecfc13295728ecdb71c2be112, Combinatorics/Matroid/Dual.lean e8ee39d72790d9461b40326e627445e3a63d1f8e601610007d6ee45ea912e44d, Combinatorics/Matroid/Minor/Delete.lean bb17facebf202c38e02d36d9637b69a4455ed9272e4998031420b1c389cdb1d2, Combinatorics/Matroid/Minor/Contract.lean 3965e11086d9c4b394b60745cfbb8a3e4a5db4e187101c921c42ef3ec9def51f, Combinatorics/Matroid/Rank/ENat.lean aac979569841dd1b62735684e0e4887ef0b37fbeafab6d725a3cb16efdc022f5."

@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Federico Ardila]
+title: "Algebraic and geometric methods in enumerative combinatorics"
+edition: "arXiv:1409.2562"
+year: 2014
+url: https://arxiv.org/abs/1409.2562
+arxiv: "1409.2562"
+access: open
+license: "arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)"
+note: "arXiv PDF 144쪽(sha256 87686343429062f10fbcc7af38070238f82c54a076857c7a171c22e036b1b0e8). 인쇄 쪽 = PDF 쪽(쪽 아래의 번호). loc 은 '<절 번호와 제목>, <번호>, p. <쪽>'. 4절(부분순서집합, 격자, 뫼비우스 함수, p.61–80)과 7절(매트로이드와 터트 다항식, p.109–125)을 쓴다. 7절의 명제는 대부분 증명 없이 적혀 있고 4.2절의 비르코프 정리는 증명의 줄거리만 있다. 열린 라이선스가 아니므로 문장과 그림을 옮기지 않는다."

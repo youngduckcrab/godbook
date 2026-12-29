@@ -1,0 +1,116 @@
+---
+title: 소 아이디얼의 높이
+title_en: Height of a Prime Ideal
+aliases: [높이, 여차원, height, codimension of a prime ideal]
+kind: definition
+field: ring-theory
+msc: ["13C15"]
+level: undergrad
+summary: 소 아이디얼 P 로 끝나는 가장 긴 소 아이디얼의 사슬의 길이를 P 의 높이라 한다. 높이는 P 에서의 분수환의 크룰 차원과 같고, 높이가 0 인 소 아이디얼은 극소 소 아이디얼이다. 유일 인수분해 정역에서 높이가 1 인 소 아이디얼은 기약원 하나로 생성되는 것이다.
+requires: [ring, field, integral-domain, well-ordering-principle, ideal, maximal-and-prime-ideals, quotient-ring, ideals-of-a-quotient-ring, divisibility-in-integral-domains, unique-factorization-domain, uniqueness-when-irreducibles-are-prime, polynomial-ring-in-several-variables, minimal-prime-ideals, ring-of-fractions, ideals-of-a-ring-of-fractions, krull-dimension, dimension-of-a-polynomial-ring-over-a-field]
+sources:
+  - ref: stacks-project-algebra
+    loc: "절 Dimension, Definition 00KF, algebra.tex:14353–14357; Lemma 00KG, algebra.tex:14359–14368; 절 Factorization, Lemma 0AFT, algebra.tex:29476–29500; 절 Jacobson rings, Example 00GF, algebra.tex:7227–7261"
+    checked: original
+    note: "출처는 높이를 분수환 R_𝔭 의 차원으로 정한다. 이 항목은 P 로 끝나는 사슬로 정하고 (1)에서 두 뜻이 같음을 보인다. (4)의 (i)은 Lemma 00KG 를 유한한 경우로 적은 것이다. (6)의 (i)과, (ii)에서 높이가 1 이면 기약원 하나로 생성된다는 쪽은 Lemma 0AFT 의 증명의 앞부분과 같다. 그 보조정리의 나머지 방향은 싣지 않았다. 반례 '주 아이디얼이라고 높이가 1 인 것은 아니다'의 환 k[X, Y]/(XY) 는 Example 00GF 의 첫 예와 같은 대상이고, 그 예는 (xy) 를 포함하는 소 아이디얼 가운데 극소인 것이 (x) 와 (y) 라고 적는다."
+status: reviewed
+review_note: "2026-12-29 자기 검토와 지휘자의 확인(독립 검토 없음). 두 단원을 끝까지 읽고, 이 항목들에서 새로 쓴 증명과 끝의 경우(부정원 0 개·1 개, 체, 단위 아이디얼)를 다시 따졌다. 출처의 줄 번호를 원문에서 맞췄다."
+updated: 2026-12-29
+added: 2026-12-29
+---
+
+:::statement
+$R$이 단위원을 갖는 [[ring|가환환]]이고 $P$가 $R$의 [[maximal-and-prime-ideals|소 아이디얼]]이라 하자. 소 아이디얼의 사슬과 크룰 차원은 [[krull-dimension|소 아이디얼의 사슬과 크룰 차원]]의 것이다.
+
+**높이.** $n$이 $0$ 이상인 정수라 하자. 마지막 항이 $P$인 길이 $n$의 사슬 $P_0, \dots, P_n = P$가 있고 마지막 항이 $P$인 길이 $n + 1$의 사슬은 없으면, $P$의 **높이**(height)가 $n$이라 하고 $\operatorname{ht} P = n$으로 쓴다. 이런 $n$은 많아야 하나이다. 이런 $n$이 있을 때 $P$의 높이가 **유한하다**고 하고, $0$ 이상인 모든 정수 $n$에 대하여 마지막 항이 $P$인 길이 $n$의 사슬이 있으면 $P$의 높이가 **유한하지 않다**고 한다. $P$의 높이는 유한하거나 유한하지 않다.
+
+다음이 성립한다.
+
+1. (분수환의 크룰 차원) $P$의 높이가 유한한 것은 정확히 [[ring-of-fractions|분수환]] $R_P$의 크룰 차원이 유한할 때이고, 이때 $\operatorname{ht} P = \operatorname{kdim} R_P$이다.
+2. (높이 $0$) $\operatorname{ht} P = 0$인 것은 정확히 $P$가 $R$의 [[minimal-prime-ideals|극소 소 아이디얼]]일 때이다. $R$이 [[integral-domain|정역]]이면 $\operatorname{ht} P = 0$인 것은 정확히 $P = \{0\}$일 때이다.
+3. (커지면 높아진다) $P'$이 $P \subseteq P'$, $P \ne P'$인 $R$의 소 아이디얼이고 $P'$의 높이가 유한하면, $P$의 높이도 유한하고 $\operatorname{ht} P + 1 \le \operatorname{ht} P'$이다.
+4. (크룰 차원과 높이) $R$의 크룰 차원이 유한하다고 하자.
+   - (i) $R$의 모든 소 아이디얼의 높이는 유한하고 $\operatorname{kdim} R$ 이하이며, 높이가 $\operatorname{kdim} R$인 소 아이디얼이 있다.
+   - (ii) $R/P$의 크룰 차원은 유한하고 $\operatorname{ht} P + \operatorname{kdim} R/P \le \operatorname{kdim} R$이다.
+5. (좌표로 생성한 아이디얼) $k$가 [[field|체]]이고 $0 \le i \le n$이면, [[polynomial-ring-in-several-variables|다항식환]] $k[X_1, \dots, X_n]$에서 $X_1, \dots, X_i$로 생성한 소 아이디얼의 높이는 $i$이다.
+6. (유일 인수분해 정역) $D$가 [[unique-factorization-domain|유일 인수분해 정역]]이고 $Q$가 $D$의 소 아이디얼이라 하자.
+   - (i) $a \in Q$이고 $a \ne 0$이면, $p \mid a$이고 $p \in Q$인 기약원 $p \in D$가 있다.
+   - (ii) $\operatorname{ht} Q = 1$인 것은 정확히 $Q = pD$인 기약원 $p \in D$가 있을 때이다.
+:::
+
+:::english
+Let $R$ be a commutative ring with identity and let $P$ be a prime ideal of $R$. Chains of prime ideals and the Krull dimension are as in chains of prime ideals and Krull dimension.
+
+**Height.** Let $n$ be an integer with $n \ge 0$. If there is a chain $P_0, \dots, P_n = P$ of length $n$ whose last term is $P$ and there is no chain of length $n + 1$ whose last term is $P$, we say that the **height** of $P$ is $n$ and write $\operatorname{ht} P = n$. There is at most one such $n$. If there is such an $n$, we say that the height of $P$ is **finite**, and if for every integer $n \ge 0$ there is a chain of length $n$ whose last term is $P$, we say that the height of $P$ is **not finite**. The height of $P$ is either finite or not finite.
+
+The following hold.
+
+1. (Krull dimension of a ring of fractions) The height of $P$ is finite exactly when the Krull dimension of the ring of fractions $R_P$ is finite, and then $\operatorname{ht} P = \operatorname{kdim} R_P$.
+2. (Height $0$) We have $\operatorname{ht} P = 0$ exactly when $P$ is a minimal prime ideal of $R$. If $R$ is an integral domain, then $\operatorname{ht} P = 0$ exactly when $P = \{0\}$.
+3. (Larger means higher) If $P'$ is a prime ideal of $R$ with $P \subseteq P'$ and $P \ne P'$ and the height of $P'$ is finite, then the height of $P$ is finite and $\operatorname{ht} P + 1 \le \operatorname{ht} P'$.
+4. (Krull dimension and height) Let the Krull dimension of $R$ be finite.
+   - (i) The height of every prime ideal of $R$ is finite and at most $\operatorname{kdim} R$, and there is a prime ideal of height $\operatorname{kdim} R$.
+   - (ii) The Krull dimension of $R/P$ is finite and $\operatorname{ht} P + \operatorname{kdim} R/P \le \operatorname{kdim} R$.
+5. (Ideals generated by coordinates) If $k$ is a field and $0 \le i \le n$, then in the polynomial ring $k[X_1, \dots, X_n]$ the prime ideal generated by $X_1, \dots, X_i$ has height $i$.
+6. (Unique factorization domains) Let $D$ be a unique factorization domain and let $Q$ be a prime ideal of $D$.
+   - (i) If $a \in Q$ and $a \ne 0$, then there is an irreducible element $p \in D$ with $p \mid a$ and $p \in Q$.
+   - (ii) We have $\operatorname{ht} Q = 1$ exactly when there is an irreducible element $p \in D$ with $Q = pD$.
+:::
+
+## 직관
+
+소 아이디얼을 아래에서 위로 쌓아 올린 그림을 그리면 높이는 $P$가 바닥에서 몇 층 위에 있는지를 말합니다. 크룰 차원은 건물 전체의 층수입니다. 다항식환에서 도형으로 읽으면 방향이 뒤집힙니다. $\{0\}$은 공간 전체이고, 소 아이디얼이 커질수록 도형은 작아집니다. 그래서 높이는 "전체 공간에서 몇 차원을 깎아 냈는가"를 재는 수입니다. 공간 안의 평면의 아이디얼은 높이가 $1$, 직선의 아이디얼은 높이가 $2$입니다.
+
+$R_P$는 $P$에 속하지 않는 원소를 모두 분모로 허락한 환이라서, $P$ 안에 들어 있는 소 아이디얼만 남습니다. 위층을 모두 지우고 $P$를 꼭대기로 만든 건물이므로 그 층수가 $P$의 높이입니다.
+
+(4)의 (ii)는 $P$ 아래의 층수와 $P$ 위의 층수를 더해도 전체 층수를 넘지 않는다는 말입니다. $P$를 지나는 가장 긴 줄이 건물에서 가장 긴 줄이라는 보장은 없으므로 부등식으로 적습니다.
+
+이 "높이"는 곡면을 함수의 그래프로 쓸 때의 높이 함수나 유리점의 높이와는 관계가 없는 말입니다. 근계에서 근을 단순근의 합으로 쓸 때의 높이([[simple-reflections-and-height|단순근의 반사와 근의 높이]])도 같은 기호 $\operatorname{ht}$를 쓰지만 다른 뜻입니다.
+
+:::remark[(1)–(6)의 증명]
+**정의.** 마지막 항이 $P$인 사슬에서 첫 항을 빼면 마지막 항이 $P$이고 길이가 $1$ 작은 사슬이 된다. $P$ 하나는 길이 $0$인 사슬이다. 따라서 크룰 차원에서처럼 $n$은 많아야 하나이고, 유한하지 않은 경우가 아니면 [[well-ordering-principle|정렬 원리]]에 의해 길이 $m$인 것이 없는 가장 작은 $m \ge 1$이 있어 높이가 $m - 1$이다.
+
+**1.** [[ideals-of-a-ring-of-fractions|분수환의 아이디얼]]의 (3)의 (ii)와 (iii)에 의해 $Q$를 $QR_P$로 보내는 함수는 $Q \subseteq P$인 $R$의 소 아이디얼 전체에서 $R_P$의 소 아이디얼 전체로 가는 전단사이고, 두 방향으로 포함관계를 지킨다. $R_P$의 모든 소 아이디얼은 $PR_P$에 포함된다. 따라서 $R_P$에 길이 $n$인 사슬이 있으면, 마지막 항을 $PR_P$로 바꾸어도 길이 $n$인 사슬이다($n \ge 1$이면 마지막 바로 앞의 항은 $PR_P$와 다르다. 마지막 항이 $PR_P$에 포함되기 때문이다). 그러므로 $R_P$에 길이 $n$인 사슬이 있는 것은 정확히 $R$에 마지막 항이 $P$인 길이 $n$의 사슬이 있을 때이다.
+
+**2.** $\operatorname{ht} P = 0$인 것은 $P_0 \subseteq P$, $P_0 \ne P$인 소 아이디얼 $P_0$이 없는 것이고, 이것이 극소 소 아이디얼의 정의이다. 정역에서는 $\{0\}$이 모든 소 아이디얼에 포함되는 소 아이디얼이므로 뒤 문장이 나온다.
+
+**3.** 마지막 항이 $P$인 길이 $m$의 사슬 뒤에 $P'$을 놓으면 마지막 항이 $P'$인 길이 $m + 1$의 사슬이다. 따라서 $m + 1 \le \operatorname{ht} P'$이다.
+
+**4.** (i) 마지막 항이 $P$인 사슬도 $R$의 사슬이므로 길이가 $\operatorname{kdim} R$ 이하이다. 길이가 $\operatorname{kdim} R$인 사슬의 마지막 항의 높이는 $\operatorname{kdim} R$ 이상이고, 따라서 $\operatorname{kdim} R$이다. (ii) $R/P$는 정역이므로 소 아이디얼을 갖고, 크룰 차원의 (4)의 (i)에 의해 크룰 차원이 유한하다. $P_0, \dots, P_h = P$가 길이 $h = \operatorname{ht} P$인 사슬이고 $J_0, \dots, J_m$이 [[quotient-ring|몫환]] $R/P$의 길이 $m = \operatorname{kdim} R/P$인 사슬이라 하자. $Q_j = \pi_P^{-1}(J_j)$는 [[ideals-of-a-quotient-ring|몫환의 극대 아이디얼과 소 아이디얼]]의 (4)에 의해 $P$를 포함하는 $R$의 소 아이디얼이고 서로 다르다. $j \ge 1$이면 $Q_0 \ne Q_j$이고 $P \subseteq Q_0 \subseteq Q_j$이므로 $Q_j \ne P$이다. 따라서 $P_0, \dots, P_h, Q_1, \dots, Q_m$은 길이 $h + m$인 사슬이다.
+
+**5.** $\mathfrak{p}_i = X_1P + \cdots + X_iP$, $P = k[X_1, \dots, X_n]$이라 하자. [[dimension-of-a-polynomial-ring-over-a-field|체 위 다항식환의 크룰 차원]]의 (1)에 의해 $\mathfrak{p}_0, \dots, \mathfrak{p}_i$는 길이 $i$인 사슬이므로 $i \le \operatorname{ht} \mathfrak{p}_i$이다. 같은 항목의 (1)과 (2)에 의해 $\operatorname{kdim} P/\mathfrak{p}_i = n - i$이고 $\operatorname{kdim} P = n$이므로 (4)의 (ii)에 의해 $\operatorname{ht} \mathfrak{p}_i \le n - (n - i) = i$이다.
+
+**6.** (i) $Q$에 속하고 $a$를 나누며 $0$이 아닌 원소들이 있다($a$ 자신이 그렇다). 그 가운데 유일 인수분해 정역의 (2)의 길이가 가장 작은 것을 $b$라 하자. $b \in Q$이고 $Q$는 진[[ideal|아이디얼]]이므로 $b$는 가역원이 아니고, 같은 항목의 (3)에 의해 $p \mid b$인 기약원 $p$가 있다. $b = pb'$이라 쓰면 $b'$은 $0$이 아니고 $a$를 나누며, 같은 항목의 (2)의 (iv)에 의해 길이가 $b$보다 작다. $b$를 고른 방법에 의해 $b' \notin Q$이고, $Q$가 소 아이디얼이므로 $p \in Q$이다. $p \mid b$이고 $b \mid a$이므로 $p \mid a$이다.
+
+(ii) $p$가 기약원이면 [[uniqueness-when-irreducibles-are-prime|기약원이 소원일 때 분해의 유일성]]의 (2)에 의해 $p$는 소원이고, [[divisibility-in-integral-domains|정역의 나누어떨어짐과 기약원]]의 (7)에 의해 $pD$는 소 아이디얼이다. $\operatorname{ht} Q = 1$이라 하자. (2)에 의해 $Q \ne \{0\}$이고, (i)에 의해 $p \in Q$인 기약원 $p$가 있다. $\{0\} \subseteq pD \subseteq Q$이고 $pD \ne \{0\}$이므로, $pD \ne Q$이면 마지막 항이 $Q$인 길이 $2$의 사슬이 있어 모순이다. 따라서 $Q = pD$이다.
+
+거꾸로 $Q = pD$이고 $p$가 기약원이라 하자. $Q \ne \{0\}$이므로 $\{0\}, Q$는 길이 $1$인 사슬이다. 길이 $2$인 사슬 $Q_0, Q_1, Q_2 = pD$가 있다고 하자. $Q_1 \ne \{0\}$이므로 (i)에 의해 $q \in Q_1$인 기약원 $q$가 있다. $q \in pD$이므로 $q = pu$인 $u \in D$가 있고, $q$가 기약원이고 $p$는 가역원이 아니므로 $u$는 가역원이다. 그러면 $p = qu^{-1} \in Q_1$이므로 $Q_1 = pD$가 되어 모순이다. 따라서 $\operatorname{ht} Q = 1$이다.
+:::
+
+## 예시와 반례
+
+:::example[정수와 다항식]
+$\mathbb{Z}$에서 $\operatorname{ht} \{0\} = 0$이고 소수 $p$마다 $\operatorname{ht} p\mathbb{Z} = 1$입니다. $\mathbb{Q}[X, Y]$에서 $\operatorname{ht}(Y - X^2) = 1$입니다. $Y - X^2$이 기약원이므로 (6)에 의한 것입니다. (5)에 의해 $\operatorname{ht}(X, Y) = 2$입니다.
+:::
+
+:::example[분수환으로 본 높이]
+$P = (X)$가 $k[X, Y]$의 소 아이디얼이면 $R_P$는 $X$로 나누어떨어지지 않는 다항식을 모두 분모로 허락한 환입니다. 그 소 아이디얼은 $\{0\}$과 $PR_P$ 둘뿐이고 크룰 차원은 $1$입니다. $Y$가 가역원이 되었으므로 $(X, Y)$는 사라졌습니다.
+:::
+
+:::counterexample[합이 크룰 차원보다 작을 수 있다]
+$R = k[X, Y, Z]/(XZ, YZ)$에서 $x$, $y$, $z$를 잉여류라 하고 $P = (x, y, z - 1)$이라 합시다. $P$는 직선 $X = Y = 0$ 위의 점 $(0, 0, 1)$의 극대 아이디얼입니다. $z \notin P$이고 $xz = yz = 0$이므로 $P$에 포함되는 소 아이디얼은 $x$와 $y$를 품습니다. $R/(x, y) \cong k[Z]$이므로 $\operatorname{ht} P = 1$입니다. $\operatorname{kdim} R/P = 0$이므로 합은 $1$이지만, $R/(z) \cong k[X, Y]$이므로 $R$의 크룰 차원은 $2$ 이상입니다.
+:::
+
+:::counterexample[주 아이디얼이라고 높이가 1 인 것은 아니다]
+$k[X, Y]/(XY)$에서 $X$의 잉여류가 생성하는 소 아이디얼은 극소 소 아이디얼이므로 높이가 $0$입니다. (6)의 (ii)는 유일 인수분해 정역에서의 진술입니다. 이 환은 정역이 아닙니다.
+:::
+
+## 확인 질문
+
+:::check[체의 {0} 의 높이는 얼마인가?]
+$0$입니다. 체의 소 아이디얼은 $\{0\}$ 하나이므로 $\{0\}$으로 끝나는 사슬은 길이 $0$인 것뿐입니다. (6)의 (ii)에도 어긋나지 않습니다. 체에는 기약원이 없고, 높이가 $1$인 소 아이디얼도 없습니다.
+:::
+
+:::check[높이가 같은 두 소 아이디얼 P, P' 이 P ⊆ P' 이면 어떻게 되는가?]
+높이가 유한하면 $P = P'$입니다. 다르다면 (3)에 의해 $\operatorname{ht} P + 1 \le \operatorname{ht} P'$이어야 하기 때문입니다. 그래서 소 아이디얼의 포함관계만 알고 있을 때 높이를 비교하면 둘이 같은지 판정할 수 있습니다.
+:::
