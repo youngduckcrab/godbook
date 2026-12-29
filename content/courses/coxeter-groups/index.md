@@ -8,8 +8,6 @@ track: 대수
 requires: [language-of-math, linear-algebra, analysis-intro, number-theory-intro, abstract-algebra, group-actions-and-sylow, linear-algebra-3, riemann-integral, polynomials-fields-and-galois, complex-numbers, group-theory-2, combinatorics-and-graphs, representation-theory-of-finite-groups, differential-geometry-of-surfaces, representation-theory-2, category-theory-intro, central-limit-theorem, free-groups-and-covering-spaces, hyperbolic-geometry-intro, symmetry-of-plane-and-space, lie-algebras-and-root-systems]
 status: in-progress
 planned_units:
-  - 매개 부분군과 잉여류
-  - 유한 콕세터 군과 유한 반사군
   - 브루하트 순서와 푸앵카레 다항식
   - 존재와 유한 콕세터 군의 분류
 ---
