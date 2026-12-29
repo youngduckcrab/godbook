@@ -13,11 +13,15 @@ sources:
   - ref: banica-invitation-to-finite-groups
     loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.15 (3)과 증명 (4)–(7), p.166–167"
     checked: original
-    note: "출처는 정이십면체와 정십이면체의 방향을 지키는 대칭군이 A₅ 라고 진술하고, 계산의 뒷부분을 연습으로 남긴다. 여기서는 열두 점의 좌표와 세 회전의 행렬을 적어 군이 있다는 것과 원소가 60개라는 것을 직접 증명한다."
+    note: "출처는 정이십면체와 정십이면체의 방향을 지키는 대칭군이 A₅ 라고 진술하고, 원소가 60개라는 것은 정십이면체의 꼭짓점 20개와 한 꼭짓점에 모이는 면 3개의 곱으로 센다. A₅ 임을 보이는 계산은 연습으로 남긴다. 여기서는 열두 점의 좌표와 세 회전의 행렬을 적어 군이 있다는 것과 원소가 60개라는 것을 직접 증명한다."
   - ref: judson-abstract-algebra
     loc: "12 Matrix Groups and Symmetry, 12.4 Exercises, Exercise 18, p.156"
     checked: original
     note: "정십이면체의 회전군을 구하라는 문제이다."
+  - ref: martelli-geometric-topology
+    loc: "6.2.7 Lie subgroups of SO(3), Proposition 6.2.15, p.167–168; 6.2.5 Geometrisation of orbifolds, Table 6.1, p.164"
+    checked: original
+    note: "출처는 정이십면체의 방향을 지키는 등거리변환군 I₆₀ 을 SO(3)의 부분군의 목록에 두고, 표의 설명에 A₅ 와 동형이라고 적는다. 군이 있다는 것과 동형의 증명은 그 자리에 없다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

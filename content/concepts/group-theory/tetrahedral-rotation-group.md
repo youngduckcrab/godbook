@@ -13,11 +13,15 @@ sources:
   - ref: banica-invitation-to-finite-groups
     loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.15 (1)과 증명 (1), p.166"
     checked: original
-    note: "출처는 정사면체의 대칭군이 S₄ 이고 방향을 지키는 것은 A₄ 라고 진술하며 앞 장의 경험에서 나온다고 적는다. 여기서는 네 점의 좌표로 치환마다 직교행렬을 만들고 행렬식이 부호와 같다는 것을 반사로 증명한다. (4)의 회전극은 여기서 계산한 것이다."
+    note: "출처는 정사면체의 대칭군이 S₄ 이고 방향을 지키는 것은 A₄ 라고 진술하며 5장의 경험에서 나온다고 적는다. −1 이 정사면체의 대칭이 아니라는 것도 그 증명에 있고, 반례 '−I 는 네 점을 지키지 않는다'와 같은 내용이다. 여기서는 네 점의 좌표로 치환마다 직교행렬을 만들고 행렬식이 부호와 같다는 것을 반사로 증명한다. (4)의 회전극은 여기서 계산한 것이다."
   - ref: judson-abstract-algebra
     loc: "5 Permutation Groups, 5.4 Exercises, Exercise 16, p.72"
     checked: original
     note: "정사면체의 강체 운동의 군을 구하고 A₄ 와 같음을 보이라는 문제이다. (3)의 동형이 이것이다."
+  - ref: martelli-geometric-topology
+    loc: "6.2.7 Lie subgroups of SO(3), Proposition 6.2.15 의 증명, p.168; 6.2.5 Geometrisation of orbifolds, Table 6.1, p.164"
+    checked: original
+    note: "출처는 안정자의 위수가 (2, 3, 3)인 군의 궤도의 크기가 (6, 4, 4)이고 원소가 넷인 궤도가 정사면체의 꼭짓점이라고 적는다. (4)의 궤도와 같다. 표의 설명에는 이 군이 A₄ 와 동형이라는 말이 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

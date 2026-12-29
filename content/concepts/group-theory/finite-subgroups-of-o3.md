@@ -11,9 +11,17 @@ requires: [rotation-group, cyclic-and-dihedral-rotation-groups, tetrahedral-rota
 proof: full
 sources:
   - ref: banica-invitation-to-finite-groups
-    loc: "7 Low dimensions, 7c. Klein subgroups, Proposition 7.14, p.166; Theorem 7.17 의 증명 뒤의 문단, p.170"
+    loc: "7 Low dimensions, 7c. Klein subgroups, Proposition 7.14, p.166; Theorem 7.17 의 증명 뒤의 문단, p.170; 7e. Exercises, Exercise 7.33, p.176"
     checked: original
-    note: "출처의 명제는 O₃ 이 SO₃ 과 −SO₃ 의 서로소인 합집합이고 −1 을 가진 부분군이 회전 부분과 Z₂ 의 직곱이라는 것이다. O₃ 의 유한 부분군의 분류는 이 명제를 써서 할 수 있다고 적고 독자의 연습으로 남긴다. 목록과 증명은 여기서 새로 적은 것이다."
+    note: "출처의 명제는 O₃ 이 SO₃ 과 −SO₃ 의 서로소인 합집합이고 −1 을 가진 부분군이 회전 부분과 Z₂ 의 직곱이라는 것이다. O₃ 의 유한 부분군의 분류는 이 명제를 써서 할 수 있다고 적고 독자의 연습으로 남긴다. Exercise 7.33 도 O₃ 의 부분군을 살펴보라고 한다. 목록과 증명은 여기서 적은 것이다."
+  - ref: buchweitz-faber-ingalls-magic-square
+    loc: "3 The magic square of rotations and reflections, Theorem 3.4, p.5"
+    checked: original
+    note: "O(3)의 유한한 부분군 가운데 반사가 생성하는 것의 켤레류가, SO(3)과의 교집합을 취하는 것으로 SO(3)의 유한한 부분군의 켤레류와 하나씩 대응한다는 정리이다. 증명은 문헌에 맡긴다. 이 항목은 반사가 생성하지 않는 부분군까지 다룬다."
+  - ref: martelli-geometric-topology
+    loc: "12.7.2 Sol geometry, Exercise 12.7.3, p.397"
+    checked: original
+    note: "(±x, ±y, z)와 (±y, ±x, −z)로 보내는 여덟 사상이 원소가 여덟인 이면체군을 이루고 방향을 지키는 것이 Z₂×Z₂ 라는 연습문제이다. 직교행렬의 군으로 보면 (5)의 목록에서 Mx(Ds₄, Ds₂)와 켤레인 군이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

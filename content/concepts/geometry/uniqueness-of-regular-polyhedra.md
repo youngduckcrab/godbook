@@ -13,11 +13,11 @@ sources:
   - ref: banica-invitation-to-finite-groups
     loc: "7 Low dimensions, 7b. Platonic solids, Theorem 7.10, p.160–161"
     checked: original
-    note: "출처의 정리는 정다면체가 다섯 있다는 것이고 그림으로 설명한다. 닮음까지 하나뿐이라는 것을 회전군의 유일성에서 끌어내는 증명은 여기서 새로 적은 것이다."
+    note: "출처의 정리는 정다면체가 다섯 있다는 것이고 그림으로 설명한다. 닮음까지 하나뿐이라는 것을 회전군의 유일성에서 끌어내는 증명은 여기서 적은 것이다."
   - ref: martelli-coxeter-polyhedra
-    loc: "5.6절, Theorem 39 와 Corollary 40, p.28"
+    loc: "5.6 Regular polyhedra and tessellations, Theorem 39 와 Corollary 40, p.28"
     checked: original
-    note: "출처는 모든 차원의 정다면체가 콕서터 도형 하나에서 하나로 정해진다는 정리로 목록을 얻는다. 여기의 증명과는 다른 길이다."
+    note: "출처는 유클리드 공간의 다면체를 닮음까지만 구별하고(p.28), 모든 차원의 정다면체가 콕세터 도형 하나에서 하나로 정해진다는 정리로 목록을 얻는다. 여기의 증명과는 다른 길이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

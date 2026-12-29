@@ -11,13 +11,13 @@ requires: [regular-polyhedron, faces-of-a-convex-polyhedron, convex-hull-of-a-se
 proof: full
 sources:
   - ref: banica-invitation-to-finite-groups
-    loc: "7 Low dimensions, 7b. Platonic solids, Theorem 7.10, p.160–161"
+    loc: "7 Low dimensions, 7b. Platonic solids, Theorem 7.10, p.160–161; 5 Reflection groups, 5a. Cube symmetries, Theorem 5.2 의 증명, p.109"
     checked: original
-    note: "출처는 다섯 정다면체를 그림으로 만들어 보인다. 좌표와 이웃한 점의 부등식, 대칭의 개수를 견주는 증명은 여기서 새로 적은 것이다."
+    note: "출처는 다섯 정다면체를 그림으로 만들어 보인다. 5장은 정육면체를 좌표가 ±1 인 점들을 꼭짓점으로 하여 놓는다. X_C 와 같다. 나머지 도형의 좌표와 이웃한 점의 부등식, 대칭의 개수를 견주는 증명은 여기서 적은 것이다."
   - ref: martelli-coxeter-polyhedra
-    loc: "5.6절, Corollary 40, p.28"
+    loc: "5.6 Regular polyhedra and tessellations, Corollary 40, p.28–29; 5.6.1 Regular polyhedra, p.29"
     checked: original
-    note: "출처는 모든 차원의 정다면체를 콕서터 도형의 분류에서 얻는다. 3차원에서는 {3, 3}, {3, 4}, {3, 5}, {4, 3}, {5, 3} 이다. 여기의 증명과는 다른 길이다."
+    note: "출처는 모든 차원의 정다면체를 콕세터 도형의 분류에서 얻는다. 3차원에서는 {3, 3}, {3, 4}, {3, 5}, {4, 3}, {5, 3} 이다. 5.6.1 은 다섯 기호에 이름을 붙이고, 정팔면체를 모든 차원으로 넓힌 도형을 ±e₁, …, ±eₙ 의 볼록 껍질로 적는다. n = 3 이면 X_O 의 볼록 껍질이다. 여기의 증명과는 다른 길이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

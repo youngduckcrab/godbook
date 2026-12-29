@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 유한 부분군이 순환군, 이면체군, A₄, S₄, A₅ 라는 목록을 진술하고, 등식의 해마다 군을 가려내는 단계를 연습으로 남긴다. 여기서는 그 단계를 앞의 항목들에서 증명하고, 목록을 켤레까지의 분류로 적는다."
   - ref: buchweitz-faber-ingalls-magic-square
-    loc: "3.5, p.5"
+    loc: "3 The magic square of rotations and reflections, 3.5, p.5"
     checked: original
-    note: "SO(3)의 두 유한 부분군이 켤레인 것은 추상군으로 동형일 때뿐이라는 (3)의 진술과 동형류의 목록이 있다. 증명은 적혀 있지 않다. 여기의 증명은 새로 적은 것이다."
+    note: "SO(3)의 두 유한 부분군이 켤레인 것은 추상군으로 동형일 때뿐이라는 (3)의 진술과 동형류의 목록이 있다. 증명은 적혀 있지 않다. (1)–(3)의 증명은 여기서 적은 것이다."
+  - ref: martelli-geometric-topology
+    loc: "6.2.7 Lie subgroups of SO(3), Proposition 6.2.15 와 증명, p.167–168; 12.2.2 Finite groups of quaternions, p.372"
+    checked: original
+    note: "SO(3)의 자명하지 않은 진부분군인 리 부분군을 켤레까지 나눈 명제이고, 유한한 것은 여기의 순환, 이면체, 정사면체, 정팔면체, 정이십면체 회전군이다. (1)의 내용이다. 증명은 회전극의 등식을 거치며 여기와 같은 길이고, 몇 경우는 짧게 적는다. p.372 는 유한한 부분군만의 목록을 n ≥ 1 과 m ≥ 2 의 범위와 함께 다시 적는다. 이면체군의 첨자는 원소의 개수이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

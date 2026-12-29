@@ -11,9 +11,13 @@ requires: [real-function-space, matrix-vector-product, finite-set, number-of-ele
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "12 Matrix Groups and Symmetry, 12.2 Symmetry, p.149"
+    loc: "3 Groups, 3.1 Integer Equivalence Classes and Symmetries, p.31; 12 Matrix Groups and Symmetry, 12.2 Symmetry, p.149"
     checked: original
-    note: "출처는 ℝⁿ 의 점집합 X 를 고정하는 등거리변환군의 부분군을 대칭군(symmetry group)이라 하고, 원점의 대칭군이 ℝ¹ 에서는 Z₂, ℝ² 에서는 O(2)라는 예로 대칭군이 X 와 ℝⁿ 에 함께 달려 있다고 적는다. (6)의 한 점의 경우가 이 예이다. 이 사이트에서 대칭군은 집합의 치환 전체의 군 S_X 를 뜻하므로 여기서는 대칭변환군이라 부른다. (2)–(5)의 진술과 증명은 여기서 적은 것이다."
+    note: "출처는 ℝⁿ 의 점집합 X 를 고정하는 등거리변환군의 부분군을 대칭군(symmetry group)이라 하고, 원점의 대칭군이 ℝ¹ 에서는 Z₂, ℝ² 에서는 O(2)라는 예로 대칭군이 X 와 ℝⁿ 에 함께 달려 있다고 적는다. (6)의 한 점의 경우가 이 예이고, 원점의 대칭변환군을 ℝ¹ 과 ℝ² 에서 견주는 확인 질문도 같은 예이다. 3.1 은 도형의 대칭을 변과 꼭짓점의 배열, 거리와 각을 지키는 재배치라고 말로 설명한다. 이 사이트에서 대칭군은 집합의 치환 전체의 군 S_X 를 뜻하므로 여기서는 대칭변환군이라 부른다. (2)–(5)의 진술과 증명은 여기서 적은 것이다."
+  - ref: banica-invitation-to-finite-groups
+    loc: "2 Finite groups, 2c. Dihedral groups, Definition 2.17 뒤의 N = 2 인 경우, p.48"
+    checked: original
+    note: "출처는 선분의 대칭을 항등변환과 가운데에 대한 대칭의 둘로 센다. 예시 '평면의 두 점'은 같은 대상을 평면에서 보아 넷으로 센다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

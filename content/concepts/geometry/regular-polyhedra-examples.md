@@ -11,9 +11,13 @@ requires: [regular-polyhedron, faces-of-a-convex-polyhedron, five-regular-polyhe
 proof: full
 sources:
   - ref: banica-invitation-to-finite-groups
-    loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.15 의 증명 (3), (4), p.166–167"
+    loc: "7 Low dimensions, 7b. Platonic solids, Theorem 7.10 의 증명 (3), (4), p.161; 7c. Klein subgroups, Theorem 7.15 의 증명 (3), (4), p.166, (7), p.167"
     checked: original
-    note: "출처는 정팔면체가 정육면체의 쌍대이고 정이십면체와 정십이면체가 서로 쌍대여서 대칭군이 같다고 적는다. 쌍대의 정의와 증명, 다른 세 진술의 증명은 여기서 새로 적은 것이다."
+    note: "출처는 정팔면체가 정육면체의 쌍대이고 정이십면체와 정십이면체가 서로 쌍대여서 대칭군이 같다고 적는다. p.161 은 정팔면체의 꼭짓점이 정육면체의 면의 가운데에 오고 거꾸로도 그렇다는 것을 쌍대라 부르며, 정사면체는 자기 자신과 쌍대라고 적는다. 확인 질문 '쌍대를 했을 때 자기 자신과 닮은 정다면체는 무엇인가?'와 같은 내용이다. p.167 에는 정십이면체의 꼭짓점 가운데에서 꼭짓점을 고른 정육면체가 정확히 다섯이라는 (2)의 말이 증명 없이 있다. 네 진술의 증명은 여기서 적은 것이다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "5.12 Dual polyhedra, p.43, Exercise 54, p.44, Figure 32 와 그 뒤, p.45; 5.6 Regular polyhedra and tessellations, p.29"
+    checked: original
+    note: "출처는 쌍대 다면체를 P 의 모든 점과의 내적이 1 이하인 점의 집합으로 정의한다. 여기의 정의는 면의 중심의 볼록 껍질이다. 면의 포함 관계가 뒤집힌다는 것과 쌍대를 두 번 하면 닮음까지 처음의 것이라는 것이 Exercise 54 이고, 대칭군이 같다는 것은 p.45 에, 기호가 거꾸로 된다는 것은 p.29 에 있다. (3)의 내용이다. Figure 32 의 설명에는 쌍각뿔의 무한한 계열이 나온다. (4)의 도형은 그 가운데 밑면이 정삼각형인 것과 같은 종류이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

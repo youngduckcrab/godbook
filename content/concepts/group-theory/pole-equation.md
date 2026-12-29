@@ -14,6 +14,10 @@ sources:
     loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.17 의 증명 (5)–(7), p.169–170"
     checked: original
     note: "출처는 등식의 왼쪽이 2 보다 작고 오른쪽의 각 항이 1/2 이상이라는 것에서 궤도가 둘이나 셋이라고 적고, 두 경우의 해를 나열한다. 여기서는 등식을 군과 떼어 자연수의 문제로 진술하고, 해가 그것뿐이라는 것을 항의 크기로 증명한다."
+  - ref: martelli-geometric-topology
+    loc: "6.2.7 Lie subgroups of SO(3), Proposition 6.2.15 의 증명, p.168; 6.2.5 Geometrisation of orbifolds, Theorem 6.2.10 의 증명, p.164"
+    checked: original
+    note: "출처는 궤도가 하나, 둘, 셋인 경우로 나누어, 셋이면 안정자의 위수의 역수의 합이 1 보다 크다는 것에서 (2, 2, n), (2, 3, 3), (2, 3, 4), (2, 3, 5)를 적고 위수와 궤도의 크기를 등식에서 계산한다. (ii)와 (iii)의 N/rᵢ 가 (n, n, 2)와 (6, 4, 4)로 적혀 있다. p.164 의 오비폴드의 목록에는 역수의 합이 1 인 (2, 3, 6), (2, 4, 4), (3, 3, 3)이 있고, 등식의 왼쪽이 정확히 2 인 경우를 묻는 확인 질문의 답과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

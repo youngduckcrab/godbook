@@ -11,9 +11,13 @@ requires: [real-function-space, matrix-vector-product, standard-inner-product, n
 proof: full
 sources:
   - ref: banica-invitation-to-finite-groups
-    loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.17 의 증명 (7), p.169–170"
+    loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.17 의 증명 (7), p.170"
     checked: original
-    note: "출처는 등식의 네 해를 적은 뒤 각 경우에 어떤 군이 나오는지 살피는 일을 연습으로 남긴다. 켤레까지 하나뿐이라는 진술과 세 경우의 증명은 여기서 적은 것이다."
+    note: "출처는 등식의 네 해를 적은 뒤 각 경우에 어떤 군이 나오는지 살피는 일을 연습으로 남긴다. 켤레까지 하나뿐이라는 것은 따로 말하지 않는다. 내적으로 점의 자리를 정하는 세 경우의 증명은 여기서 적은 것이다."
+  - ref: martelli-geometric-topology
+    loc: "6.2.7 Lie subgroups of SO(3), Proposition 6.2.15 와 증명, p.167–168"
+    checked: original
+    note: "출처의 명제는 켤레까지의 분류이다. 증명은 (2, 3, 3)인 경우에 원소가 넷인 궤도에서 한 점의 안정자가 나머지 세 점을 돌린다는 것으로 네 점이 정사면체의 꼭짓점이라고 하고, 나머지 두 경우는 같은 방법이라고만 적는다. (1)의 증명의 첫 단계가 이것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

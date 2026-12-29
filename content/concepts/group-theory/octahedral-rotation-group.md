@@ -11,13 +11,13 @@ requires: [real-function-space, matrix-vector-product, standard-inner-product, s
 proof: full
 sources:
   - ref: judson-abstract-algebra
-    loc: "5 Permutation Groups, 5.2 Dihedral Groups, The Motion Group of a Cube, Proposition 5.26 과 Theorem 5.27, p.69–70"
+    loc: "5 Permutation Groups, 5.2 Dihedral Groups, The Motion Group of a Cube, Proposition 5.26 과 Theorem 5.27, p.69–70; 5.4 Exercises, 15, p.72; 14 Group Actions, 14.5 Exercises, 11, p.179; 부록 B Hints and Answers, 14.5.11, p.328"
     checked: original
-    note: "출처는 정육면체의 운동군의 원소가 24개라는 것을 면의 자리로 세고, 네 대각선에 작용시켜 S₄ 임을 보인다. 여기서는 세 축을 옮기는 행렬로 정의해 24개를 세고, 대각선에 작용하는 준동형의 핵이 자명함을 보인 뒤 개수를 맞춘다. 정사면체 회전군과의 관계 (3)과 회전극 (4)는 여기서 적은 것이다."
+    note: "출처는 정육면체의 운동군의 원소가 24개라는 것을 면의 자리로 세고, 네 대각선에 작용시켜 S₄ 임을 보인다. 여기서는 세 축을 옮기는 행렬로 정의해 24개를 세고, 대각선에 작용하는 준동형의 핵이 자명함을 보인 뒤 개수를 맞춘다. 정사면체 회전군과의 관계 (3)과 회전극 (5)의 증명은 여기서 적은 것이다. 5.4 의 연습문제 15 는 대각선의 치환마다 정육면체의 어떤 운동이 대응하는지를 묻는다. 예시 '90도 회전과 대각선'이 그런 대응 하나이다. 14.5.11 의 힌트는 운동 24개를 축의 종류별로 세고, 예시 '회전 24개의 목록'과 같은 목록이다."
   - ref: banica-invitation-to-finite-groups
-    loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.15 (2)와 증명 (2)–(3), p.166–167"
+    loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.15 (2)와 증명 (2)–(3), p.166; 5 Reflection groups, 5a. Cube symmetries, Theorem 5.2, p.109, Theorem 5.4, p.110, Theorem 5.5, p.110–111, Definition 5.8, p.111, Theorem 5.9 와 그 앞의 N = 3 인 경우, p.112–113"
     checked: original
-    note: "출처는 정육면체의 방향을 지키는 대칭군이 S₄ 이고 네 대각선의 치환으로 나타난다고 적는다. 정팔면체의 군이 같다는 것도 그곳에 있다."
+    note: "출처는 정육면체의 방향을 지키는 대칭군이 S₄ 이고 네 대각선의 치환으로 나타난다고 적는다. 정팔면체의 군이 같다는 것도 그곳에 있다. 5장은 n차원 정육면체의 대칭군을 부호 붙은 순열행렬 전체로 적고 원소가 2ⁿn! 개, 방향을 지키는 것은 그 절반이라고 센다. n = 3 이면 (1)의 48개와 24개이다. 정육면체의 대칭과 좌표축의 대칭이 같다는 (2)의 내용과, 축의 치환과 부호로 나누는 반직곱도 있다. 반례 '축의 치환만으로는 부족하다'가 이 나눔과 이어진다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

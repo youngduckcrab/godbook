@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "평행이동 (I, x)를 (A, a)로 켤레한 것이 (I, Ax)라는 계산이 공간군의 점군을 설명하는 곳에 있다. (3)의 식이다."
   - ref: martelli-geometric-topology
-    loc: "4.4.2 Isometries of Euclidean space, Proposition 4.4.5, Exercise 4.4.6, p.130; 4.4.3 Discrete groups, p.130"
+    loc: "2.1.2 Isometries of the hyperboloid, Proposition 2.1.5, p.47; 4.4.2 Isometries of Euclidean space, Proposition 4.4.5, Exercise 4.4.6, p.130; 4.4.3 Discrete groups, p.130, Theorem 4.4.8 의 증명, p.131"
     checked: original
-    note: "Proposition 4.4.5 에 역원의 식이, Exercise 4.4.6 에 두 등거리변환의 교환자의 식이 있다. 두 직교행렬 부분이 교환되면 그 식은 (8)이 된다. 4.4.3 은 직교행렬 부분을 주는 준동형의 핵이 평행이동 전체라는 (2)를 완전열로 적는다."
+    note: "Proposition 2.1.5 는 ℝⁿ 의 등거리변환이 A ∈ O(n) 인 Ax + b 꼴이라는 것이고, 4.4.2 는 그렇게 쓰는 길이 하나뿐이라고 적는다. Proposition 4.4.5 에 역원의 식이, Exercise 4.4.6 에 두 등거리변환의 교환자의 식이 있다. 두 직교행렬 부분이 교환되면 그 식은 (8)이 되고, 교환되는 경우의 식은 p.131 에 따로 적혀 있다. 한쪽이 평행이동인 경우도 Exercise 4.4.6 에 있으며, 평행이동과 교환되는 때를 묻는 확인 질문과 같은 계산이다. 4.4.3 은 직교행렬 부분을 주는 준동형의 핵이 평행이동 전체라는 (2)를 완전열로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

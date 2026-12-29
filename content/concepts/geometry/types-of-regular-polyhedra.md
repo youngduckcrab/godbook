@@ -11,9 +11,9 @@ requires: [regular-polyhedron, faces-of-a-convex-polyhedron, finite-rotation-gro
 proof: full
 sources:
   - ref: banica-invitation-to-finite-groups
-    loc: "7 Low dimensions, 7b. Platonic solids, Theorem 7.10, p.160–161; Theorem 7.13, p.165"
+    loc: "7 Low dimensions, 7b. Platonic solids, Theorem 7.10, p.160–161; Proposition 7.12, p.164; Theorem 7.13, p.165"
     checked: original
-    note: "출처는 정다면체가 다섯이라는 것을 한 꼭짓점에 모이는 면의 각의 합으로 설명하고(Theorem 7.10), 오일러의 공식으로 다시 설명한다(Theorem 7.13). 꼭짓점, 면, 모서리의 개수의 표도 있다. 여기의 증명은 회전극의 등식에서 끌어낸 것으로 출처의 것과 다르다."
+    note: "출처는 정다면체가 다섯이라는 것을 한 꼭짓점에 모이는 면의 각의 합으로 설명하고(Theorem 7.10), 오일러의 공식으로 다시 설명한다(Theorem 7.13). 꼭짓점, 면, 모서리의 개수의 표도 있다(p.161). Proposition 7.12 는 (3)의 등식을 모든 볼록다면체에 대하여 적는다. 정육각형은 쓸 수 없고 정오각형은 한 꼭짓점에 셋이 모이는 경우만 남는다는 예시 '오각형과 육각형'의 내용은 Theorem 7.10 의 증명 (1)에, 정육면체와 정팔면체의 개수가 서로 바뀐다는 것은 같은 증명의 (3)에 있다. 여기의 증명은 회전극의 등식에서 끌어낸 것으로 출처의 것과 다르다."
   - ref: martelli-geometric-topology
     loc: "3 Hyperbolic manifolds, 3.3.3 Regular tessellations, p.87"
     checked: original

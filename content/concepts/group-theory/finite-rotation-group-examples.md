@@ -13,7 +13,11 @@ sources:
   - ref: banica-invitation-to-finite-groups
     loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.17, p.168"
     checked: original
-    note: "출처는 목록의 군이 모두 정다각형과 정다면체의 대칭군으로 나타난다고 적는다. 각기둥, 각뿔, 직육면체의 좌표와 예외인 높이, 그 증명은 여기서 적은 것이다."
+    note: "출처는 목록의 군이 모두 정다각형과 정다면체의 대칭군으로 나타난다고 적는다. 여기서는 도형을 좌표로 준다. 각기둥, 각뿔, 직육면체의 좌표와 예외인 높이, 그 증명은 여기서 적은 것이다."
+  - ref: martelli-geometric-topology
+    loc: "6.2.7 Lie subgroups of SO(3), Proposition 6.2.15, p.167; 12.2.2 Finite groups of quaternions, p.372"
+    checked: original
+    note: "출처는 목록의 군이 정n각뿔, 정n각기둥, 정사면체, 정팔면체, 정이십면체의 방향을 지키는 등거리변환군이라고 증명 없이 적는다. (1), (2)와 (4)의 표의 도형이 이것이다. 각기둥이 정육면체가 되고 각뿔이 정사면체가 되는 경우는 따로 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

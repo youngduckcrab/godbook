@@ -14,6 +14,10 @@ sources:
     loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.15 (3)과 증명 (6)–(7), p.166–167"
     checked: original
     note: "출처는 이 군이 A₅ 라고 진술하고 계산을 연습으로 남기며, 정십이면체의 꼭짓점에 든 정육면체 다섯 개로 S₅ 에 넣는 길을 적는다. 여기서는 정사면체 회전군의 잉여류 다섯 개에 작용시키고, 회전극으로 센 원소의 개수로 핵이 자명함을 보인다."
+  - ref: judson-abstract-algebra
+    loc: "5 Permutation Groups, 5.4 Exercises, 11, p.71; 14 Group Actions, 14.5 Exercises, 7, p.179"
+    checked: original
+    note: "A₅ 의 원소의 순환 모양을 모두 구하라는 문제와 A₅ 의 류 등식을 적으라는 문제이다. 예시 'A₅ 의 원소와 견주기'가 순환 모양마다의 개수를 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

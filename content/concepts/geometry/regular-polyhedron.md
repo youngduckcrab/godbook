@@ -13,9 +13,9 @@ sources:
   - ref: martelli-geometric-topology
     loc: "3 Hyperbolic manifolds, 3.3.3 Regular tessellations, p.85–87"
     checked: original
-    note: "출처는 깃발과 정칙성을 테셀레이션에 대하여 정의하고(p.85) 그 정의가 polyhedra 에도 적용된다고 적으며(p.87), 기호 {p, q} 를 정p각형이 꼭짓점마다 q개 만나는 테셀레이션의 이름으로 쓴다. 이웃한 깃발과 면의 모양에 관한 진술의 증명은 여기서 새로 적은 것이다."
+    note: "출처는 깃발과 정칙성을 테셀레이션에 대하여 정의하고(p.85) 그 정의가 polyhedra 에도 적용된다고 적으며(p.87), 기호 {p, q} 를 정p각형이 꼭짓점마다 q개 만나는 테셀레이션의 이름으로 쓴다. 이웃한 깃발과 면의 모양에 관한 진술의 증명은 여기서 적은 것이다."
   - ref: martelli-coxeter-polyhedra
-    loc: "5.1절, Definition 32 와 그 앞 문단, p.24"
+    loc: "5.1 Definitions, Definition 32 와 그 앞 문단, p.24"
     checked: original
     note: "출처는 등거리변환이 깃발 위에 추이적으로 작용하는 테셀레이션이나 polyhedron 을 Regular 라 한다. 유클리드 공간의 볼록다면체로 좁히면 여기의 정의와 같다."
 status: reviewed

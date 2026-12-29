@@ -11,9 +11,17 @@ requires: [regular-polyhedron, faces-of-a-convex-polyhedron, euclidean-group, sy
 proof: full
 sources:
   - ref: banica-invitation-to-finite-groups
-    loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.15 의 증명 (5), p.167"
+    loc: "7 Low dimensions, 7b. Platonic solids, Theorem 7.13 의 증명, p.165; 7c. Klein subgroups, Theorem 7.15 의 증명 (5), p.167"
     checked: original
-    note: "출처는 정다면체에서 회전 대칭의 개수가 꼭짓점의 수와 꼭짓점마다 모이는 면의 수의 곱이고 모서리의 수의 두 배라고 적고, 까닭을 한두 문장으로 설명한다. 깃발로 정한 정다면체에서의 증명과 회전극에 관한 진술은 여기서 새로 적은 것이다."
+    note: "출처는 정다면체에서 회전 대칭의 개수가 꼭짓점의 수와 꼭짓점마다 모이는 면의 수의 곱이고 모서리의 수의 두 배라고 적고, 까닭을 한두 문장으로 설명한다. Theorem 7.13 의 증명에는 (4)의 두 식이 있다. 깃발로 정한 정다면체에서의 증명과 회전극에 관한 (5)의 증명은 여기서 적은 것이다."
+  - ref: martelli-coxeter-polyhedra
+    loc: "5.6 Regular polyhedra and tessellations, Theorem 39 의 증명, p.28"
+    checked: original
+    note: "출처는 정다면체가 여차원 2 인 면을 따라가는 반사로 보존되어야 한다고 적고, 무게중심 세분의 단체 하나로 도형을 얻는다. 이웃한 깃발을 옮기는 (2)의 반사와 같은 발상이다."
+  - ref: judson-abstract-algebra
+    loc: "5 Permutation Groups, 5.2 Dihedral Groups, The Motion Group of a Cube, p.69; 부록 B Hints and Answers, 14.5.11, p.328"
+    checked: original
+    note: "정육면체의 회전을 마주 보는 면, 모서리, 꼭짓점을 지나는 축의 회전으로 나눈다. 힌트의 개수는 예시 '정육면체의 회전축'의 개수와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

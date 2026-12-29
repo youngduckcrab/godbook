@@ -11,9 +11,9 @@ requires: [standard-inner-product, euclidean-metric-on-rn, polyhedron, compact-m
 proof: full
 sources:
   - ref: martelli-coxeter-polyhedra
-    loc: "1 Coxeter polyhedra, 1.4 Polyhedra, p.3–4; 1.5 Compact and non-compact polyhedra, Exercise 2, p.5"
+    loc: "1 Polyhedra, 1.4 Polyhedra, p.3–4; 1.6 Exercises, Exercise 2, 3, p.5"
     checked: original
-    note: "출처는 유한 개의 반공간의 교집합이고 부피가 유한하며 0 이 아닌 것을 polyhedron 이라 하고, 그것을 품는 반공간의 경계와의 교집합을 face, 차원이 0, 1, n−2, n−1 인 face 를 차례로 vertex, edge, ridge, facet 이라 한다. 한 초평면에 들지 않는 유한 개의 점의 볼록 껍질이 polyhedron 이라는 것은 연습 문제 2 이다. 여기서는 3차원 유클리드 공간에서 차원이 2 인 것을 면이라 하고, 노출면을 벡터가 최대인 점들로 적는다. 차원마다의 모양, 모서리와 면의 개수, 중심에 관한 진술의 증명은 새로 적은 것이다."
+    note: "출처는 유한 개의 반공간의 교집합이고 부피가 유한하며 0 이 아닌 것을 polyhedron 이라 하고, 그것을 품는 반공간의 경계와의 교집합을 face, 차원이 0, 1, n−2, n−1 인 face 를 차례로 vertex, edge, ridge, facet 이라 한다. 한 초평면에 들지 않는 유한 개의 점의 볼록 껍질이 polyhedron 이라는 것과, 유클리드 공간의 polyhedron 이 그 vertex 전체의 볼록 껍질이라는 것이 연습문제 2 이다. 뒤의 것은 (1)과 (2)에 해당한다. 연습문제 3 은 공집합과 전체를 더한 face 들이 포함 관계로 격자를 이룬다는 것이고, (4)의 (i)과 이어진다. 여기서는 3차원 유클리드 공간에서 차원이 2 인 것을 면이라 하고, 노출면을 벡터가 최대인 점들로 적는다. 차원마다의 모양, 모서리와 면의 개수, 중심에 관한 진술의 증명은 여기서 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

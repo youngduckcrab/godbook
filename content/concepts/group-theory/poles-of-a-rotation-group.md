@@ -14,6 +14,10 @@ sources:
     loc: "7 Low dimensions, 7c. Klein subgroups, Theorem 7.17 의 증명 (2)–(4), p.168–169"
     checked: original
     note: "출처는 회전의 축이 단위구면과 만나는 두 점을 그 회전의 pole 이라 하고, 군이 pole 전체의 집합에 작용한다는 것에 번사이드의 세는 법을 써서 (3)의 등식을 얻는다. 여기서는 회전과 회전극의 짝을 직접 두 번 센다. 이 사이트에서 극은 복소함수의 극이고 극점은 볼록집합의 것이므로 회전극이라 부른다. 안정자의 모양을 적은 (1)과 (4), (5)의 증명은 여기서 적은 것이다."
+  - ref: martelli-geometric-topology
+    loc: "6.2.7 Lie subgroups of SO(3), Proposition 6.2.15 와 증명, p.167–168"
+    checked: original
+    note: "출처는 유한한 부분군의 항등원이 아닌 원소가 구면에서 고정하는 두 점을 모으고, 그 점과 원소의 짝을 두 번 세어 (3)의 등식을 얻는다. (3)의 증명과 같은 길이다. 고정하는 두 점이 마주 보는 점이라는 말도 있고, (4)와 이어진다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,13 @@ requires: [real-function-space, standard-inner-product, matrix-vector-product, l
 proof: full
 sources:
   - ref: banica-invitation-to-finite-groups
-    loc: "7 Low dimensions, 7a. Rotation groups, Theorem 7.8 과 증명, p.159"
+    loc: "2 Finite groups, 2c. Dihedral groups, Definition 2.17, p.47, Proposition 2.18, p.49; 7 Low dimensions, 7a. Rotation groups, Theorem 7.8 과 증명, p.159"
     checked: original
-    note: "출처는 평면의 유한 회전군이 정다각형의 대칭군으로 나타나고, 변에 방향을 준 다각형의 대칭이나 방향을 지키는 대칭만 보면 SO₂ 의 유한 부분군이 된다고 적고, 증명은 그림으로 분명하다고 한다. 여기서는 꼭짓점의 좌표로 정다각형을 정하고 대칭변환군을 계산하여 증명한다."
+    note: "출처는 평면의 유한 회전군이 정다각형의 대칭군으로 나타나고, 변에 방향을 준 다각형의 대칭이나 방향을 지키는 대칭만 보면 SO₂ 의 유한 부분군이 된다고 적고, 증명은 Theorem 7.7 에서 저절로 나온다고만 한다. 2장은 이면체군을 정N각형의 대칭군으로 정의하고, 회전 N 개와 대칭 N 개가 꼭짓점의 번호 i 를 k + i 와 k − i 로 보낸다고 적는다. (2)와 (3)의 내용이다. N = 3, 4, 5, 6 일 때의 대칭축도 하나씩 적는다(p.48–49). 여기서는 꼭짓점의 좌표로 정다각형을 정하고 대칭변환군을 계산하여 증명한다."
+  - ref: judson-abstract-algebra
+    loc: "5 Permutation Groups, 5.2 Dihedral Groups, Theorem 5.20, Theorem 5.21, p.65–68, Example 5.24, p.68; 3 Groups, 3.1 Integer Equivalence Classes and Symmetries, p.32–33; 3.5 Exercises, 5, p.41"
+    checked: original
+    note: "출처는 이면체군을 정n각형의 강체 운동의 군으로 정의하고, 첫 꼭짓점이 가는 곳과 이웃한 꼭짓점의 자리로 원소가 2n 개임을 센다. (3)의 개수와 (4)에 해당한다. n 의 홀짝에 따라 반사가 고정하는 꼭짓점이 하나이거나 둘이라는 것도 적는데, 꼭짓점을 고정하지 않는 반사를 묻는 확인 질문과 이어진다. 3.1 은 정삼각형의 여섯 치환이 모두 대칭임을 보인다. 예시 '정삼각형'과 같은 대상이다. 3.5 의 연습문제 5 는 정사각형의 꼭짓점의 치환이 모두 대칭인지를 묻고, 반례 '꼭짓점의 치환이 모두 대칭은 아니다'와 같은 물음이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
