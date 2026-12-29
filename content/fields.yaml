@@ -30,3 +30,4 @@ numerical-analysis: { title: 수치해석, title_en: Numerical analysis, msc: "6
 low-dimensional-topology: { title: 저차원 위상, title_en: Manifolds and cell complexes, msc: "57" }
 calculus-of-variations: { title: 변분법, title_en: Calculus of variations, msc: "49" }
 computer-science: { title: 이론 전산학, title_en: Computer science, msc: "68" }
+quantum-theory: { title: 양자 이론, title_en: Quantum theory, msc: "81" }
