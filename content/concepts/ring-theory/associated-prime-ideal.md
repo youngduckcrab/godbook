@@ -16,7 +16,7 @@ sources:
   - ref: mathlib4-commutative-algebra
     loc: "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean:143 (exists_le_isAssociatedPrime_of_isNoetherianRing), 175 (subset_union_of_exact), 210 (prod), 233 (biUnion_associatedPrimes_eq_zero_divisors)"
     checked: original
-    note: "차례로 (3)의 (ii), (2)의 (ii), (2)의 (iii)에서 두 가군인 경우, (4)에 해당한다."
+    note: "차례로 (3)의 (ii), (2)의 (ii), (2)의 (iii)에서 두 가군인 경우, (4)에 해당한다. 143줄의 정리는 이 항목과 같이 소멸 아이디얼 가운데 극대인 것을 잡아 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 소 아이디얼을 피하는 논법과 준소 분해의 진술, 예와 반례의 계산을 다시 따졌다."
 updated: 2026-12-29

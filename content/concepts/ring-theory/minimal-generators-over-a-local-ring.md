@@ -11,9 +11,9 @@ requires: [field, module, generated-submodule, quotient-module, ideal, modules-v
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Nakayama's lemma, Lemma 00DV, algebra.tex:3622–3703"
+    loc: "절 Nakayama's lemma, Lemma 00DV, algebra.tex:3622–3703; 절 Dimension, algebra.tex:14606–14612"
     checked: original
-    note: "(2)는 출처의 나카야마 보조정리 가운데 x_1, …, x_n 이 M/IM 을 생성하면 M 을 생성한다는 부분을 I = 𝔪 인 국소환에 쓴 것이다. (1), (3), (4), (5)는 이것과 체 위의 벡터공간의 기저에 관한 사실을 합쳐 증명했다."
+    note: "(2)는 출처의 나카야마 보조정리 가운데 x_1, …, x_n 이 M/IM 을 생성하면 M 을 생성한다는 부분을 I = 𝔪 인 국소환에 쓴 것이다. (5)에서 𝔪 의 생성원의 최소 개수가 𝔪/𝔪² 의 차원이라는 것은 14606–14612줄에 뇌터 국소환에 대해 적혀 있고, 출처도 나카야마 보조정리에서 얻는다. (1), (3), (4), (5)는 나카야마 보조정리와 체 위의 벡터공간의 기저에 관한 사실을 합쳐 증명했다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 국소화와 국소환의 진술을 끝의 경우와 인용한 번호로 다시 따지고 출처 메모를 원문과 맞췄다."
 updated: 2026-12-29

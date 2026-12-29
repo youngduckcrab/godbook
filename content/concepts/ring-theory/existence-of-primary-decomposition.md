@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 모든 아이디얼이 군더더기 없는 준소 분해를 갖는다는 것을 Lasker–Noether Theorem 이라 부르고, 증명은 판데르바르던의 Algebra II 15장을 가리킨다. 이 항목의 증명은 아래 출처와 같은 줄거리이다."
   - ref: mathlib4-commutative-algebra
-    loc: "Mathlib/RingTheory/Lasker.lean:90 (exists_minimal_isPrimary_decomposition_of_isPrimary_decomposition), 100–107 (IsMinimalPrimaryDecomposition), 244–270 (InfIrred.isPrimary), 272–275 (isLasker)"
+    loc: "Mathlib/RingTheory/Lasker.lean:90 (exists_minimal_isPrimary_decomposition_of_isPrimary_decomposition), 100–107 (IsMinimalPrimaryDecomposition), 244–269 (InfIrred.isPrimary), 272–275 (isLasker)"
     checked: original
-    note: "출처는 뇌터 가군의 부분가군에 대해 말하고, 이 항목은 환의 아이디얼만 다룬다. (2)는 InfIrred.isPrimary 이고 증명의 줄거리가 같다: (I : bⁿ) 꼴의 오름차순 열이 멈추는 n 에서 I 를 두 아이디얼의 교집합으로 쓴다. 출처는 멈춘 아이디얼 f(n) 과 I + bⁿR 을 쓰고, 이 항목은 I + aR 과 I + bⁿR 을 쓴다. '군더더기 없는'의 두 조건은 IsMinimalPrimaryDecomposition 의 distinct 와 minimal 이다."
+    note: "출처는 뇌터 가군의 부분가군에 대해 말하고, 이 항목은 환의 아이디얼만 다룬다. (1)은 isLasker 의 증명이 인용하는 exists_infIrred_decomposition 에, (3)의 준소 분해가 있다는 부분은 isLasker 에 해당한다. (2)는 InfIrred.isPrimary 이고 증명의 줄거리가 같다: (I : bⁿ) 꼴의 오름차순 열이 멈추는 n 에서 I 를 두 아이디얼의 교집합으로 쓴다. 출처는 멈춘 아이디얼 f(n) 과 I + bⁿR 을 쓰고, 이 항목은 I + aR 과 I + bⁿR 을 쓴다. '군더더기 없는'의 두 조건은 IsMinimalPrimaryDecomposition 의 distinct 와 minimal 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 소 아이디얼을 피하는 논법과 준소 분해의 진술, 예와 반례의 계산을 다시 따졌다."
 updated: 2026-12-29

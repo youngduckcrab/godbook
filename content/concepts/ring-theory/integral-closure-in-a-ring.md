@@ -11,9 +11,9 @@ requires: [subring, algebraic-integers-form-a-ring, ring-of-integers-of-a-number
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Finite and integral ring extensions, Lemma 00GN, algebra.tex:7524–7546; Lemma 00GO, algebra.tex:7548–7561; Definition 00GP, algebra.tex:7575–7583; Lemma 0308, algebra.tex:7729–7739"
+    loc: "절 Finite and integral ring extensions, Lemma 00GN, algebra.tex:7524–7546; Lemma 00GO, algebra.tex:7548–7561; Definition 00GP, algebra.tex:7575–7583; lemma-integral-permanence(태그 02JM), algebra.tex:7716–7727; Lemma 0308, algebra.tex:7729–7739"
     checked: original
-    note: "(1)은 Lemma 00GO, (2)는 00GN 이고, 정수적 폐포와 정수적으로 닫혀 있다는 말은 Definition 00GP 의 것이다. (2)의 증명은 출처와 같이 관계식의 계수 유한 개를 붙인 유한 확대를 쓴다. (3)은 Lemma 0308 에서 두 확대를 같은 환 안에 둔 경우와 견줄 수 있고, 출처는 그 증명을 'Omitted' 라고 적는다. (4)는 정의에서 바로 보였다."
+    note: "(1)은 Lemma 00GO, (2)는 00GN 이고, 정수적 폐포와 정수적으로 닫혀 있다는 말은 Definition 00GP 의 것이다. (2)의 증명은 출처와 같이 관계식의 계수 유한 개를 붙인 유한 확대를 쓴다. (2)의 (ii)에서 B 가 C 의 정수적 확대라는 것은 02JM 의 (1)이다. (3)은 Lemma 0308 에서 두 확대를 같은 환 안에 둔 경우와 견줄 수 있고, 출처는 그 증명을 'Omitted' 라고 적는다. (4)는 정의에서 바로 보였다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 작은 환에서 정리를 전수로 셈하고, 출처 메모의 절 이름과 줄을 바로잡았다."
 updated: 2026-12-29

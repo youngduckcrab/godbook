@@ -11,13 +11,13 @@ requires: [ideal, integral-domain, quotient-ring, maximal-and-prime-ideals, inte
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Finite and integral ring extensions, Lemma 00GT, algebra.tex:7819–7836; 절 Homomorphisms and dimension, Lemma 00OI, algebra.tex:27352–27363"
+    loc: "절 Finite and integral ring extensions, Lemma 00GS 의 (3), algebra.tex:7788–7817; Lemma 00GT, algebra.tex:7819–7836; 절 Homomorphisms and dimension, Lemma 00OI, algebra.tex:27352–27363"
     checked: original
-    note: "(2)는 Lemma 00GT 이다. 출처는 공통의 상 위의 올에 해당하는 체 위의 정수적 대수로 옮겨 보인다. 이 항목은 몫환 B/Q 의 0 이 아닌 원소가 R 의 상에 0 이 아닌 배수를 갖는다는 것으로 (1)을 보이고 (2)를 얻는다. Lemma 00OI 는 올라가기 성질이 있는 환 준동형에서 극대 아이디얼의 역상이 극대임을 말하고 증명을 'Trivial.' 이라고만 적는다. (3)은 그 방향과 거꾸로 방향을 정수적 확대에서 함께 보인 것이다."
+    note: "(2)는 Lemma 00GT 이다. 출처는 공통의 상 위의 올에 해당하는 체 위의 정수적 대수로 옮겨 보인다. 이 항목은 몫환 B/Q 의 0 이 아닌 원소가 R 의 상에 0 이 아닌 배수를 갖는다는 것으로 (1)을 보이고 (2)를 얻는다. Lemma 00OI 는 올라가기 성질이 있는 환 준동형에서 극대 아이디얼의 역상이 극대임을 말하고 증명을 'Trivial.' 이라고만 적는다. (3)은 그 방향과 거꾸로 방향을 정수적 확대에서 함께 보인 것이다. 확인 질문 'R 이 체이고 B 가 R 의 정수적 확대이면 B 의 소 아이디얼은 모두 극대 아이디얼인가?'의 답은 Lemma 00GS 의 (3)과 같은 내용이다."
   - ref: mathlib4-commutative-algebra
-    loc: "Mathlib/RingTheory/Ideal/GoingUp.lean:238 (IsIntegral.under_lt_under), 245 (IsIntegral.isMaximal_of_isMaximal_under), 261 (IsIntegral.under_ne_bot)"
+    loc: "Mathlib/RingTheory/Ideal/GoingUp.lean:225–229 (isMaximal_comap_of_isIntegral_of_isMaximal), 238 (IsIntegral.under_lt_under), 245 (IsIntegral.isMaximal_of_isMaximal_under), 261 (IsIntegral.under_ne_bot)"
     checked: original
-    note: "238행이 (1), 245행이 (3)의 한 방향, 261행이 (4)에 해당한다. 238행도 작은 쪽 아이디얼만 소 아이디얼이라고 가정한다."
+    note: "238줄이 (1), 245줄이 (3)에서 Q ∩ R 이 극대이면 Q 가 극대라는 방향, 225줄이 그 거꾸로 방향, 261줄이 (4)에 해당한다. 238줄도 작은 쪽 아이디얼만 소 아이디얼이라고 가정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 작은 환에서 정리를 전수로 셈하고, 출처 메모의 절 이름과 줄을 바로잡았다."
 updated: 2026-12-29

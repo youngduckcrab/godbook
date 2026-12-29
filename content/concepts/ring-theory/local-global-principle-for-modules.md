@@ -11,9 +11,9 @@ requires: [ring, module, submodule, module-homomorphism, kernel-and-image-of-mod
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Glueing properties, Lemma 00HN, algebra.tex:4057–4138"
+    loc: "절 Glueing properties, Lemma 00HN, algebra.tex:4057–4138; 절 Normal rings, Lemma 030B 의 증명, algebra.tex:8195–8205"
     checked: original
-    note: "출처의 Lemma 00HN 은 원소, 가군, 완전열, 단사와 전사를 극대 아이디얼마다(소 아이디얼마다) 확인할 수 있다는 것을 여러 번호로 적고, 원소의 소멸 아이디얼이 어느 극대 아이디얼에도 포함되지 않아 환 전체라는 것으로 증명한다. 이 항목도 같은 생각을 쓰되, 부분가군에 드는지를 (1)로 두고 나머지를 거기서 얻는다. 출처는 아무 환에서나 진술하고, 이 항목은 진아이디얼을 품는 극대 아이디얼을 극대 조건에서 얻으므로 R 의 극대 조건을 가정한다. (5)는 분모가 될 수 있는 원소의 아이디얼에 같은 논증을 쓴 것이다."
+    note: "출처의 Lemma 00HN 은 원소, 가군, 완전열, 단사와 전사를 극대 아이디얼마다(소 아이디얼마다) 확인할 수 있다는 것을 여러 번호로 적고, 원소의 소멸 아이디얼이 어느 극대 아이디얼에도 포함되지 않아 환 전체라는 것으로 증명한다. 이 항목도 같은 생각을 쓰되, 부분가군에 드는지를 (1)로 두고 나머지를 거기서 얻는다. 출처는 아무 환에서나 진술하고, 이 항목은 진아이디얼을 품는 극대 아이디얼을 극대 조건에서 얻으므로 R 의 극대 조건을 가정한다. (5)는 분모가 될 수 있는 원소의 아이디얼에 같은 논증을 쓴 것이다. 정역 R 이 분수체 안에서 모든 R_𝔪 의 교집합이라는 것은 Lemma 030B 의 증명에 같은 아이디얼 {x ∈ R : xg ∈ R} 을 쓰는 논증으로 들어 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 국소화와 국소환의 진술을 끝의 경우와 인용한 번호로 다시 따지고 출처 메모를 원문과 맞췄다."
 updated: 2026-12-29

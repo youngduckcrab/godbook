@@ -11,9 +11,9 @@ requires: [ring, field, ring-homomorphism, injective-surjective-bijective, ring-
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Localization, Proposition 00CP, algebra.tex:1083–1108; Proposition 02C6, algebra.tex:1275–1296"
+    loc: "절 Localization, Proposition 00CP, algebra.tex:1083–1108; SS′ 의 정의와 Proposition 02C6, algebra.tex:1267–1296; 절 The naive cotangent complex 의 보조정리의 증명, algebra.tex:35659–35660"
     checked: original
-    note: "(1)은 Proposition 00CP 이고, 출처의 식 g(x/s) = f(x)f(s)⁻¹ 을 쓴다. 출처는 식으로 함수를 만든 뒤 하나뿐임을 보이며, 식이 잘 정해진다는 확인은 'easily checked' 라고만 적는다. 이 항목은 하나뿐임을 먼저 보이고 그 확인을 적는다. 핵의 식도 이 식에서 얻었다. (2)의 (i)은 이 식의 핵과 상을 읽은 것이고, (ii)는 같은 보편 성질을 갖는 두 대상이 동형이라는 흔한 논증이다. (4)는 출처의 Proposition 02C6 과 견줄 수 있다. 출처는 두 곱셈에 닫힌 집합 S, S′ 과 곱의 집합 SS′, S′ 의 S⁻¹A 에서의 상에 대하여 (SS′)⁻¹A 가 두 번 분수를 만든 환과 동형이라고 하고, 이 항목은 S ⊆ T 인 경우를 다룬다. S ⊆ T 이면 ST = T 이다. (5)는 (1)과 몫환의 성질로 증명했다."
+    note: "(1)은 Proposition 00CP 이고, 출처의 식 g(x/s) = f(x)f(s)⁻¹ 을 쓴다. 출처는 식으로 함수를 만든 뒤 하나뿐임을 보이며, 식이 잘 정해진다는 확인은 'easily checked' 라고만 적는다. 이 항목은 하나뿐임을 먼저 보이고 그 확인을 적는다. 핵의 식도 이 식에서 얻었다. (2)의 (i)은 이 식의 핵과 상을 읽은 것이고, (ii)는 같은 보편 성질을 갖는 두 대상이 동형이라는 흔한 논증이다. (4)는 출처의 Proposition 02C6 과 견줄 수 있다. 출처는 두 곱셈에 닫힌 집합 S, S′ 과 곱의 집합 SS′, S 의 S′⁻¹A 에서의 상에 대하여 (SS′)⁻¹A 가 S′ 으로, 이어서 그 상으로 두 번 분수를 만든 환과 동형이라고 하고, 이 항목은 S ⊆ T 인 경우를 다룬다. S ⊆ T 이면 ST = T 이다. (5)의 동형은 출처가 뒤의 증명에서 B[x]/(gx − 1) = B_g 로 까닭을 적지 않고 쓰는 등식이다. 이 항목은 (1)과 몫환의 성질로 증명했다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 국소화와 국소환의 진술을 끝의 경우와 인용한 번호로 다시 따지고 출처 메모를 원문과 맞췄다."
 updated: 2026-12-29

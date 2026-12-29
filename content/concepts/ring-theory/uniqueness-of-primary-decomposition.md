@@ -13,9 +13,9 @@ sources:
   - ref: stevens-early-proofs-nullstellensatz
     loc: "6절 'Proofs using primary decomposition', 21쪽 둘째 문단"
     checked: original
-    note: "출처는 준소 성분의 개수와 연관 소 아이디얼이 언제나 같다고 적고 증명은 적지 않는다((1)). 출처는 준소 성분의 근기를 연관 소 아이디얼이라 부르고, 이 항목은 (1)에서 그것이 몫가군 R/I 의 연관 소 아이디얼과 같음을 보인다."
+    note: "출처는 준소 성분의 개수와 연관 소 아이디얼이 언제나 같다고 적고 증명은 적지 않는다((1)). 출처는 준소 성분의 근기를 연관 소 아이디얼이라 부르고, 이 항목은 (1)에서 그것이 몫가군 R/I 의 연관 소 아이디얼과 같음을 보인다. 반례 '극소가 아닌 자리의 성분은 하나로 정해지지 않는다'의 아이디얼과 두 분해는 출처의 (x², xy) = (x) ∩ (x², y) = (x) ∩ (x², xy, y²) 와 같은 대상이다."
   - ref: mathlib4-commutative-algebra
-    loc: "Mathlib/RingTheory/Lasker.lean:124–148 (image_radical_eq_associated_primes), 196–217 (comap_localized₀_eq_iInf), 221–234 (minimalPrimes_subset_image_radical)"
+    loc: "Mathlib/RingTheory/Lasker.lean:124–148 (image_radical_eq_associated_primes), 196–215 (comap_localized₀_eq_iInf), 221–232 (minimalPrimes_subset_image_radical)"
     checked: original
     note: "차례로 (1), (3), (4)에 해당한다. 출처의 설명은 앞의 둘을 Atiyah–Macdonald 의 Theorem 4.5와 Theorem 4.10 이라 적는다. 출처의 첫 정리는 극대 조건을 가정하지 않고, 연관 소 아이디얼을 (N : x) 의 근기로 나타나는 소 아이디얼로 말한다. 이 항목은 극대 조건을 가정하고 (I : x) 자신이 소 아이디얼인 x 를 만든다. (3)에 해당하는 출처의 정리는 분수가군으로 말하고 극소 원소 하나가 아니라 아래로 닫힌 유한집합을 다룬다."
 status: reviewed

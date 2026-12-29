@@ -11,13 +11,13 @@ requires: [set, function, mathematical-induction, well-ordering-principle, proof
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Noetherian rings 절, lemma-Noetherian-permanence(태그 00FN), algebra.tex:5997–6032"
+    loc: "Noetherian rings 절, lemma-Noetherian-permanence(태그 00FN), algebra.tex:5997–6032; lemma-obvious-Noetherian(태그 00FO), algebra.tex:6081–6092"
     checked: original
-    note: "출처의 정리는 뇌터 환(모든 아이디얼이 유한생성) 위의 유한생성 환이 뇌터 환이라는 것이다. 증명은 R[X] 의 아이디얼의 오름차순 열 J_1 ⊂ J_2 ⊂ … 에서 J_i 의 d차 다항식의 최고차계수의 아이디얼 I_{i,d} 가 유한 개뿐임을 보이고, 모든 I_{i,d} 가 같아진 뒤로는 J_i 도 같다고 한다. 이 항목의 증명의 첫째 단계(포함관계에 있고 최고차계수 아이디얼이 모두 같으면 같다)는 이 마지막 논법이다. 열 대신 아이디얼의 집합에서 극대 원소를 찾는 둘째부터 넷째 단계는 출처의 증명과 다르다."
+    note: "출처의 정리는 뇌터 환(모든 아이디얼이 유한생성) 위의 유한생성 환이 뇌터 환이라는 것이다. 증명은 R[X] 의 아이디얼의 오름차순 열 J_1 ⊂ J_2 ⊂ … 에서 J_i 의 d차 다항식의 최고차계수의 아이디얼 I_{i,d} 가 유한 개뿐임을 보이고, 모든 I_{i,d} 가 같아진 뒤로는 J_i 도 같다고 한다. 이 항목의 증명의 첫째 단계(포함관계에 있고 최고차계수 아이디얼이 모두 같으면 같다)는 이 마지막 논법이다. 열 대신 아이디얼의 집합에서 극대 원소를 찾는 둘째부터 넷째 단계는 출처의 증명과 다르다. (3)과 (4)는 lemma-obvious-Noetherian(체 위와 ℤ 위의 유한생성 대수는 뇌터 환이다)을 극대 조건으로 말한 것이고, 출처도 체와 ℤ 가 뇌터 환이라는 것에 앞 보조정리를 써서 얻는다."
   - ref: mathlib4-commutative-algebra
-    loc: "Mathlib/RingTheory/Noetherian/Defs.lean:38–39 (머리말)"
+    loc: "Mathlib/RingTheory/Noetherian/Defs.lean:38–39 (머리말); Mathlib/RingTheory/Polynomial/Basic.lean:752–823 (Polynomial.isNoetherianRing), 927–934 (isNoetherianRing)"
     checked: original
-    note: "머리말은 환 R 이 Noetherian 이면 R[X] 도 Noetherian 이라는 힐베르트 기저 정리가 다른 파일에서 증명된다고 알린다. 출처에서 Noetherian 은 극대 조건과 동치이다(같은 파일 149–153줄)."
+    note: "머리말은 환 R 이 Noetherian 이면 R[X] 도 Noetherian 이라는 힐베르트 기저 정리가 다른 파일에서 증명된다고 알리고, 그 증명이 Polynomial/Basic.lean 에 있다. Polynomial.isNoetherianRing 이 (1)에, 유한 개의 부정원에 대한 isNoetherianRing 이 (2)의 첫 문장에 해당한다. 출처는 아이디얼 I 하나를 잡아 최고차계수 아이디얼의 열에서 극대인 것 M 을 고르고, M 이 나오는 차수 N 이하의 다항식으로 I 가 생성됨을 보인다. 이 항목은 아이디얼의 집합에서 극대 원소를 찾는다. 출처에서 Noetherian 은 극대 조건과 동치이다(Defs.lean 149–153줄)."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 계산과 출처 위치를 다시 확인하고 빠진 단계를 보완했다."
 updated: 2026-12-29

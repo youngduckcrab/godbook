@@ -11,11 +11,11 @@ requires: [set, function, ring, ring-homomorphism, field, ideal, integers-modulo
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "lemma-NAK(태그 00DV), algebra.tex:3622–3703"
+    loc: "Nakayama's lemma 절, lemma-NAK(태그 00DV), algebra.tex:3622–3703"
     checked: original
-    note: "(1)은 출처의 (1), (2)는 (2), (3)은 (4)에서 N′ = M 인 경우, (4)는 (8), (6)은 (3)의 앞부분과 (4)이다. 출처는 I 가 Jacobson radical 에 포함된다고 가정하고, 그때 1 + I 의 원소가 가역원임을 다른 보조정리로 얻는다. 이 항목은 '모든 a ∈ I 에서 1 − a 가 가역원'을 바로 가정한다. 출처의 (1)의 증명은 생성원에 대한 계수의 행렬 (δ_ij − z_ij) 의 행렬식과 왼쪽 역행렬 꼴의 행렬을 쓴다. 이 항목은 자기준동형의 모닉 관계식을 항등함수에 쓴다. '역사와 맥락'의 문장은 이 보조정리에 달린 history 주석이 Matsumura 의 책을 인용한 것을 옮긴 것이다."
+    note: "(1)은 출처의 (1), (2)는 (2), (3)은 (4)에서 N′ = M 인 경우, (4)는 (8), (6)은 (3)의 앞부분과 (4)이다. 출처는 I 가 Jacobson radical 에 포함된다고 가정하고, 그때 1 + I 의 원소가 가역원임을 다른 보조정리로 얻는다. 이 항목은 '모든 a ∈ I 에서 1 − a 가 가역원'을 바로 가정한다. 출처의 (1)의 증명은 생성원에 대한 계수의 행렬 (δ_ij − z_ij) 의 행렬식과 왼쪽 역행렬 꼴의 행렬을 쓴다. 이 항목은 자기준동형의 모닉 관계식을 항등함수에 쓴다. 예시 '거듭제곱이 0이 되는 아이디얼'의 아이디얼은 출처의 (9)–(12)가 다루는 멱영 아이디얼이다. 출처는 그때 M 이 유한생성이라는 가정 없이 같은 결론을 말한다. '역사와 맥락'의 문장은 이 보조정리에 달린 history 주석이 Matsumura 의 책을 인용한 것을 옮긴 것이다."
   - ref: mathlib4-commutative-algebra
-    loc: "Mathlib/RingTheory/Nakayama.lean:57–72 (eq_smul_of_le_smul_of_le_jacobson), 181–184 (exists_sub_one_mem_and_smul_le_of_fg_of_le_sup)"
+    loc: "Mathlib/RingTheory/Nakayama.lean:56–69 (eq_smul_of_le_smul_of_le_jacobson), 181–206 (exists_sub_one_mem_and_smul_le_of_fg_of_le_sup)"
     checked: original
     note: "첫 정리는 (2)를 넓힌 것이고, 둘째 정리는 (6)의 앞 문장(출처의 P 가 전체 가군인 경우)이다. 이 파일은 Stacks 의 태그 00DV 의 번호를 정리마다 적어 둔다."
 status: reviewed

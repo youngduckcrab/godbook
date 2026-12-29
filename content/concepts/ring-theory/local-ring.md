@@ -10,9 +10,9 @@ summary: 가역원이 아닌 원소 전체가 아이디얼을 이루는 가환�
 requires: [ring, field, ideal, integral-domain, maximal-and-prime-ideals, quotient-ring, generated-submodule, product-of-finitely-many-ideals, radical-of-an-ideal, field-of-fractions, maximal-condition-on-submodules, monic-relation-of-an-endomorphism, nakayama-lemma, ring-of-fractions, ideals-of-a-ring-of-fractions, p-adic-integers, ideals-of-p-adic-integers]
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Local rings, Definition 07BI, algebra.tex:3318–3334, R_𝔭 가 국소환이라는 것 algebra.tex:3336–3356, Lemma 00E9, algebra.tex:3373–3404"
+    loc: "절 Local rings, Definition 07BI, algebra.tex:3318–3334, R_𝔭 가 국소환이라는 것 algebra.tex:3336–3354, Lemma 00E9, algebra.tex:3373–3404"
     checked: original
-    note: "출처의 정의는 'a ring with exactly one maximal ideal' 이고, 이 항목은 가역원이 아닌 원소 전체가 아이디얼인 것으로 정한다. 출처의 Lemma 00E9 는 국소환이라는 것, 극대 아이디얼 𝔪 이 있어 그 바깥의 원소가 모두 가역원이라는 것, 영환이 아니고 모든 x 에서 x 나 1 − x 가 가역원이라는 것 등이 서로 같다고 한다. 뒤의 둘이 (1)의 (라), (다)에 해당한다. 극대 아이디얼이 하나뿐이면 이 항목의 뜻에서 국소환이라는 방향은 가역원이 아닌 원소마다 그것을 품는 극대 아이디얼이 있어야 하므로, 이 항목은 극대 조건을 가정하여 (3)으로 증명한다. 이 항목의 뜻에서 국소환이면 출처의 뜻에서도 국소환이라는 방향은 (2)이고 가정이 더 없다. (4)는 출처가 R_𝔭 의 소 아이디얼을 보아 극대 아이디얼이 하나뿐이라고 하는 것을 가역원의 판정으로 바꾸어 보였다. (5)는 나카야마 보조정리를 국소환에 옮긴 것이고, (6)은 정의에서 바로 증명했다."
+    note: "출처의 정의는 'a ring with exactly one maximal ideal' 이고, 이 항목은 가역원이 아닌 원소 전체가 아이디얼인 것으로 정한다. 출처의 Lemma 00E9 는 국소환이라는 것, 극대 아이디얼 𝔪 이 있어 그 바깥의 원소가 모두 가역원이라는 것, 영환이 아니고 모든 x 에서 x 나 1 − x 가 가역원이라는 것 등이 서로 같다고 한다. 뒤의 둘이 (1)의 (라), (다)에 해당한다. 극대 아이디얼이 하나뿐이면 이 항목의 뜻에서 국소환이라는 방향은 가역원이 아닌 원소마다 그것을 품는 극대 아이디얼이 있어야 하므로, 이 항목은 극대 조건을 가정하여 (3)으로 증명한다. 이 항목의 뜻에서 국소환이면 출처의 뜻에서도 국소환이라는 방향은 (2)이고 가정이 더 없다. 잉여체라는 이름도 Definition 07BI 의 것이다. (4)의 앞부분은 출처가 R_𝔭 의 소 아이디얼을 보아 극대 아이디얼이 하나뿐이라고 하는 것을 가역원의 판정으로 바꾸어 보인 것이고, 잉여체를 R/𝔭 의 분수체와 같은 것으로 보는 문장도 같은 자리에 있다. (7)의 (i)은 그 바로 앞 문장 'A field is a local ring.' 이다. (5)는 나카야마 보조정리를 국소환에 옮긴 것이고, (6)은 정의에서 바로 증명했다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 국소화와 국소환의 진술을 끝의 경우와 인용한 번호로 다시 따지고 출처 메모를 원문과 맞췄다."
 updated: 2026-12-29

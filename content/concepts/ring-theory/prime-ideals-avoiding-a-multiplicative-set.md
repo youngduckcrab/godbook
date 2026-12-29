@@ -11,13 +11,13 @@ requires: [set, set-operations, ring, ideal, finite-products-in-a-commutative-ri
 proof: full
 sources:
   - ref: mathlib4-commutative-algebra
-    loc: "Mathlib/RingTheory/Ideal/Oka.lean:49–61 (IsOka.isPrime_of_maximal_not)"
+    loc: "Mathlib/RingTheory/Ideal/Oka.lean:49–58 (IsOka.isPrime_of_maximal_not)"
     checked: original
     note: "출처의 정리는 '어떤 조건을 만족하지 않는 것 가운데 극대인 아이디얼은 소 아이디얼'이라는 일반 틀이다. (1)은 '아이디얼이 S 와 만난다'를 그 조건으로 둔 경우와 같은 모양이고, 이 항목은 일반 틀을 세우지 않고 바로 증명한다."
   - ref: stacks-project-algebra
-    loc: "The spectrum of a ring 절, lemma-Zariski-topology(태그 00E0)의 (7), algebra.tex:2993–3109"
+    loc: "The spectrum of a ring 절, lemma-Zariski-topology(태그 00E0)의 (7)과 (12), algebra.tex:2993–3109; A meta-observation about prime ideals 절, example-oka-family-not-meet-multiplicative-set(태그 05KA), algebra.tex:5153–5161; proposition-oka(태그 05KE), algebra.tex:5209–5223"
     checked: original
-    note: "(3)의 첫 문장이 출처의 (7)이다. 출처는 f 가 근기에 속하지 않을 때 S = {1, f, f², …} 에 대한 분수환의 소 아이디얼을 R 로 당겨 온다. 출처의 환은 아무 환이고 극대 아이디얼의 존재에 초른의 보조정리를 쓴다. 이 항목은 극대 조건을 가정하고, 분수환을 거치지 않고 (2)를 쓴다."
+    note: "(1)은 proposition-oka(Oka family 에 들지 않는 것 가운데 극대인 아이디얼은 소 아이디얼이다)를 05KA 의 예, 곧 S 와 만나는 아이디얼 전체에 쓴 것과 같다. (3)의 첫 문장이 lemma-Zariski-topology 의 (7)이고, 둘째 문장은 f 가 멱영인 것과 f 를 품지 않는 소 아이디얼이 없는 것이 같다는 (12)에 해당한다. 출처는 f 가 근기에 속하지 않을 때 S = {1, f, f², …} 에 대한 분수환의 소 아이디얼을 R 로 당겨 온다. 출처의 환은 아무 환이고 극대 아이디얼의 존재에 초른의 보조정리를 쓴다. 이 항목은 극대 조건을 가정하고, 분수환을 거치지 않고 (2)를 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 소 아이디얼을 피하는 논법과 준소 분해의 진술, 예와 반례의 계산을 다시 따졌다."
 updated: 2026-12-29

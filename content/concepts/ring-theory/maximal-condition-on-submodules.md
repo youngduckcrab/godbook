@@ -10,13 +10,13 @@ summary: "가군의 부분가군으로 이루어진 공집합이 아닌 모든 �
 requires: [set, subset, power-set, function, injective-surjective-bijective, image-and-preimage, finite-set, subset-of-finite-set, mathematical-induction, well-ordering-principle, proof-by-contradiction, partial-order, bounds-in-a-partially-ordered-set, ring, ring-homomorphism, field, ideal, correspondence-theorem-for-rings, maximal-and-prime-ideals, polynomial-ring, euclidean-domain, euclidean-domain-is-a-pid, noetherian-ring, non-noetherian-ring-example, rational-numbers-field, module, submodule, sum-and-intersection-of-submodules, generated-submodule, module-homomorphism, kernel-and-image-of-module-homomorphism, modules-vector-spaces-and-abelian-groups]
 sources:
   - ref: mathlib4-commutative-algebra
-    loc: "Mathlib/RingTheory/Noetherian/Defs.lean:149–153 (set_has_maximal_iff_noetherian), 155–158 (monotone_stabilizes_iff_noetherian); Mathlib/RingTheory/Noetherian/Basic.lean:70–75 (isNoetherian_of_surjective), 242–245 (IsNoetherian.induction)"
+    loc: "Mathlib/RingTheory/Noetherian/Defs.lean:149–153 (set_has_maximal_iff_noetherian), 155–158 (monotone_stabilizes_iff_noetherian); Mathlib/RingTheory/Noetherian/Basic.lean:70–75 (isNoetherian_of_surjective), 242–245 (IsNoetherian.induction), 343–345 (isNoetherianRing_of_surjective)"
     checked: original
-    note: "출처의 IsNoetherian 은 '모든 부분가군이 유한생성'이다. 정리 set_has_maximal_iff_noetherian 은 부분가군으로 이루어진 공집합이 아닌 모든 집합에 극대인 부분가군이 있다는 것과 IsNoetherian 이 동치라고 한다. 앞의 조건이 이 항목의 정의이다. 이 항목은 극대 조건에서 유한생성으로 가는 쪽만 (1)에서 증명한다. (2)는 monotone_stabilizes_iff_noetherian 의 한쪽에, (5)는 IsNoetherian.induction 에 해당한다. (7)의 (i)은 isNoetherian_of_surjective 를 이 조건으로 옮긴 것이다."
+    note: "출처의 IsNoetherian 은 '모든 부분가군이 유한생성'이다. 정리 set_has_maximal_iff_noetherian 은 부분가군으로 이루어진 공집합이 아닌 모든 집합에 극대인 부분가군이 있다는 것과 IsNoetherian 이 동치라고 한다. 앞의 조건이 이 항목의 정의이다. 이 항목은 극대 조건에서 유한생성으로 가는 쪽만 (1)에서 증명한다. (2)는 monotone_stabilizes_iff_noetherian 의 한쪽에, (5)는 IsNoetherian.induction 에 해당한다. (7)의 (i)은 isNoetherian_of_surjective 를 이 조건으로 옮긴 것이고, (7)의 (ii)는 isNoetherianRing_of_surjective 에 해당한다."
   - ref: stacks-project-algebra
-    loc: "Noetherian rings 절(태그 00FM), algebra.tex:5991–5992"
+    loc: "Noetherian rings 절(태그 00FM), algebra.tex:5991–5992; The spectrum of a ring 절, lemma-Zariski-topology(태그 00E0)의 (2)와 (8), algebra.tex:2993–3109"
     checked: original
-    note: "출처는 모든 아이디얼이 유한생성인 환을 Noetherian 이라 하고, 이것이 아이디얼의 ascending chain condition 과 'clearly equivalent' 라고 적는다. 이 사이트의 뇌터 환도 모든 아이디얼이 유한생성인 환이다. 이 항목의 극대 조건은 이름과 진술을 따로 둔 조건이고, (1)이 극대 조건을 갖는 환은 뇌터 환임을 말한다. 출처의 환은 영환을 포함하고 이 항목의 환은 1 ≠ 0 이다."
+    note: "출처는 모든 아이디얼이 유한생성인 환을 Noetherian 이라 하고, 이것이 아이디얼의 ascending chain condition 과 'clearly equivalent' 라고 적는다. 이 사이트의 뇌터 환도 모든 아이디얼이 유한생성인 환이다. 이 항목의 극대 조건은 이름과 진술을 따로 둔 조건이고, (1)이 극대 조건을 갖는 환은 뇌터 환임을 말한다. 출처의 환은 영환을 포함하고 이 항목의 환은 1 ≠ 0 이다. (4)는 lemma-Zariski-topology 의 (2)(영환이 아닌 환에는 극대 아이디얼이 있다)와 (8)(V(I) 가 공집합인 것은 정확히 I 가 환 전체일 때이다)에 견줄 수 있다. 출처는 환에 조건을 두지 않고 초른의 보조정리를 쓰며, 이 항목은 극대 조건을 가정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토(docs/self-review.md)와 지휘자의 확인. 계산과 출처 위치를 다시 확인하고 빠진 단계를 보완했다."
 updated: 2026-12-29

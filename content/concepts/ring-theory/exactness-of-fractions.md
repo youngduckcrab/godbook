@@ -13,7 +13,7 @@ sources:
   - ref: stacks-project-algebra
     loc: "절 Localization, Proposition 00CS, algebra.tex:1335–1353; Lemma 02C8, algebra.tex:1355–1372; Lemma 00CU, algebra.tex:1420–1433"
     checked: original
-    note: "(1)은 Proposition 00CS 이다. 출처는 완전열 L → M → N 에서 핵의 원소 x/s 를 잡아 분모를 곱한 원소가 M 에서 핵에 드는 것을 보인다. 이 항목은 그 계산을 (3)의 핵과 상에 관한 등식으로 나누어 적고 (1)을 그것에서 얻는다. (2)의 (iii)은 Lemma 02C8 이며, 출처는 짧은 완전열에 00CS 를 써서 얻는다. (5)의 첫 부분은 Lemma 00CU 이고 출처도 L 의 M 에서의 역상을 쓴다. (4)의 소멸 아이디얼과 곱 IM 에 관한 등식은 정의에서 바로 계산했다."
+    note: "(1)은 Proposition 00CS 이다. 출처는 완전열 L → M → N 에서 핵의 원소 x/s 를 잡고, x 에 S 의 알맞은 원소 t 를 곱한 xt 가 M 에서 핵에 드는 것을 보인다. 이 항목은 그 계산을 (3)의 핵과 상에 관한 등식으로 나누어 적고 (1)을 그것에서 얻는다. (2)의 (iii)은 Lemma 02C8 이며, 출처는 짧은 완전열에 00CS 를 써서 얻는다. (5)의 첫 부분은 Lemma 00CU 이고 출처도 L 의 M 에서의 역상을 쓴다. (4)의 소멸 아이디얼과 곱 IM 에 관한 등식은 정의에서 바로 계산했다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 국소화와 국소환의 진술을 끝의 경우와 인용한 번호로 다시 따지고 출처 메모를 원문과 맞췄다."
 updated: 2026-12-29

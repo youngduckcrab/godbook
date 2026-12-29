@@ -12,7 +12,7 @@ sources:
   - ref: stevens-early-proofs-nullstellensatz
     loc: "6절 'Proofs using primary decomposition', 20–21쪽, Definition 6.1과 Proposition 6.2"
     checked: original
-    note: "정의와 (1)의 (ii)는 Definition 6.1과 그 다음 문장이다. 출처의 정의는 뇌터 환에 대한 것이고 진아이디얼이라는 조건을 적지 않는다. (4)의 (ii)는 Proposition 6.2 이고, 출처는 소 아이디얼이 유한생성이라는 것에서 바로 나온다고 한다. 이 항목은 극소 소 아이디얼의 (3)에서 얻는다. '역사와 맥락'의 문장은 20쪽의 두 문단을 옮긴 것이다."
+    note: "정의와 (1)의 (ii)는 Definition 6.1과 그 다음 문장이다. 출처의 정의는 뇌터 환에 대한 것이고 진아이디얼이라는 조건을 적지 않는다. (4)의 (ii)는 Proposition 6.2 이고, 출처는 소 아이디얼이 유한생성이라는 것에서 바로 나온다고 한다. 이 항목은 극소 소 아이디얼의 (3)에서 얻는다. 반례 '근기가 소 아이디얼이라는 것만으로는 부족하다'의 아이디얼은 21쪽에서 분해가 하나가 아닌 예로 든 (x², xy) 와 같은 대상이다. '역사와 맥락'의 문장은 20쪽의 두 문단을 옮긴 것이다."
   - ref: mathlib4-commutative-algebra
     loc: "Mathlib/RingTheory/Ideal/IsPrimary.lean:34–39 (isPrimary_iff), 41–43 (IsPrime.isPrimary), 45–46 (isPrime_radical), 48–61 (isPrimary_of_isMaximal_radical), 63–65 (IsPrimary.inf); Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean:288 (associatedPrimes.eq_singleton_of_isPrimary)"
     checked: original

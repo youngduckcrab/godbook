@@ -11,9 +11,9 @@ requires: [set, finite-set, subset-of-finite-set, well-ordering-principle, proof
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Noetherian rings 절, lemma-Noetherian-irreducible-components(태그 00FR), algebra.tex:6141–6157"
+    loc: "Noetherian rings 절, lemma-Noetherian-irreducible-components(태그 00FR), algebra.tex:6141–6157; The spectrum of a ring 절, lemma-Zariski-topology(태그 00E0)의 (3)과 (4), algebra.tex:2993–3109; Locally nilpotent ideals 절, lemma-Noetherian-power(태그 00IM), algebra.tex:6306–6323; Jacobson rings 절, example-product-matrices-zero(태그 00GF), algebra.tex:7227–7259"
     checked: original
-    note: "출처의 진술은 뇌터 환의 극소 소 아이디얼이 유한 개라는 것이다((2)에서 I = {0} 인 경우). 출처는 소 아이디얼 전체의 위상공간이 뇌터 공간이라는 것과 그 기약성분이 유한 개라는 위상의 정리로 증명한다. 이 항목은 위상을 쓰지 않고, 소 아이디얼의 곱이 I 에 든다는 (1)을 극대인 반례를 잡아 먼저 보인다."
+    note: "00FR 의 진술은 뇌터 환의 극소 소 아이디얼이 유한 개라는 것이다((2)에서 I = {0} 인 경우). 출처는 소 아이디얼 전체의 위상공간이 뇌터 공간이라는 것과 그 기약성분이 유한 개라는 위상의 정리로 증명한다. 이 항목은 위상을 쓰지 않고, 소 아이디얼의 곱이 I 에 든다는 (1)을 극대인 반례를 잡아 먼저 보인다. (2)에서 극소 소 아이디얼이 있다는 것과 마지막 문장은 lemma-Zariski-topology 의 (3), (4)이고, 출처는 환에 조건을 두지 않고 초른의 보조정리를 쓴다. (3)의 둘째 문장은 lemma-Noetherian-power 에서 J 가 I 의 근기인 경우이고, 출처는 J 의 생성원의 거듭제곱을 세어 얻는다. (4)의 (iii)은 00GF 의 첫 부분에서 xy 를 포함하는 k[x, y] 의 극소 소 아이디얼이 (x) 와 (y) 라고 한 것과 같은 대상이고, 예시 '극소가 아닌 소 아이디얼'도 같은 아이디얼을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 소 아이디얼을 피하는 논법과 준소 분해의 진술, 예와 반례의 계산을 다시 따졌다."
 updated: 2026-12-29

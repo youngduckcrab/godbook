@@ -13,7 +13,7 @@ sources:
   - ref: stacks-project-algebra
     loc: "Miscellany 절, lemma-silly(태그 00DS), algebra.tex:2570–2601"
     checked: original
-    note: "(1)의 진술과 증명은 출처와 같은 줄거리이다. 출처는 r ≥ 3 에서 'We may also assume there are no inclusions among the I_i' 라고만 적는다. 이 항목은 포함관계가 있을 때 하나를 빼도 가정이 유지되고 결론이 옮겨 온다는 것을 적는다. (2)는 (1)의 대우이다. (3)의 예는 출처의 이 보조정리에 없다."
+    note: "(1)의 진술과 증명은 출처와 같은 줄거리이다. 출처는 r ≥ 3 에서 'We may also assume there are no inclusions among the I_i' 라고만 적는다. 이 항목은 포함관계가 있을 때 하나를 빼도 가정이 유지되고 결론이 옮겨 온다는 것을 적는다. (2)는 (1)의 대우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 소 아이디얼을 피하는 논법과 준소 분해의 진술, 예와 반례의 계산을 다시 따졌다."
 updated: 2026-12-29

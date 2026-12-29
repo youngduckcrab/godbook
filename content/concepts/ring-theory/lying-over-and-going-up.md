@@ -17,7 +17,7 @@ sources:
   - ref: mathlib4-commutative-algebra
     loc: "Mathlib/RingTheory/Ideal/GoingUp.lean:285 (exists_ideal_over_prime_of_isIntegral_of_isDomain), 306 (exists_ideal_over_prime_of_isIntegral_of_isPrime), 326 (exists_ideal_over_prime_of_isIntegral)"
     checked: original
-    note: "326행의 정리가 (1)과 같은 꼴이다. 극대 조건은 가정에 없다. 형식화는 B 가 정역인 경우를 285행에서 극대 아이디얼을 잡아 보이고, 소 아이디얼로 나눈 몫환을 거쳐 일반의 J 로 넓힌다."
+    note: "326줄의 정리가 (1)과 같은 꼴이다. 극대 조건은 가정에 없다. 형식화는 B 가 정역인 경우를 285줄에서 극대 아이디얼을 잡아 보이고, 소 아이디얼로 나눈 몫환을 거쳐 일반의 J 로 넓힌다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 작은 환에서 정리를 전수로 셈하고, 출처 메모의 절 이름과 줄을 바로잡았다."
 updated: 2026-12-29

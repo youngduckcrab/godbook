@@ -10,9 +10,9 @@ summary: R-가군 M 의 원소를 분자로, 곱셈에 닫힌 집합 S 의 원�
 requires: [ring, module, module-homomorphism, kernel-and-image-of-module-homomorphism, generated-submodule, cyclic-module-and-annihilator, restriction-of-scalars, ring-of-fractions, operation-on-equivalence-classes, equivalence-classes-equal-iff-related, injective-surjective-bijective, subring, quotient-module, field-of-fractions]
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Localization, 분수가군의 구성 algebra.tex:1137–1157, Definition 07JZ, algebra.tex:1158–1162; Lemma 07K0, algebra.tex:1170–1211; 준동형이 옮겨지는 것 algebra.tex:1324–1333"
+    loc: "절 Localization, lemma-localization-and-modules(태그 07JY), algebra.tex:1120–1136; 분수가군의 구성 algebra.tex:1138–1156, Definition 07JZ, algebra.tex:1158–1162; Lemma 07K0, algebra.tex:1170–1211; 준동형이 옮겨지는 것 algebra.tex:1326–1333"
     checked: original
-    note: "출처는 M × S 위에서 (m, s) ∼ (n, t) 를 u(mt − ns) = 0 인 u ∈ S 가 있는 것으로 정한다. 스칼라배의 식은 m/s·n/t = mn/st 로 적혀 있고, 이 항목은 앞의 분자를 R 의 원소로 읽는다. 이 항목은 원소를 x, y 로 쓰고 스칼라를 왼쪽에 쓴다. 출처는 이 연산으로 S⁻¹R-가군이 된다는 확인을 적지 않으며, (1)의 증명이 그것을 쓴다. (3)은 Lemma 07K0 과 견줄 수 있다. 출처의 그 보조정리는 S 의 모든 원소가 N 의 자기 동형으로 작용할 때 Hom_R(S⁻¹M, N) → Hom_R(M, N) 이 전단사라는 것이고, (3)의 (iii)이 그 내용이다. (4)의 (ii), (5), (6)은 정의에서 바로 증명했다."
+    note: "출처는 M × S 위에서 (m, s) ∼ (n, t) 를 u(mt − ns) = 0 인 u ∈ S 가 있는 것으로 정한다. 스칼라배의 식은 m/s·n/t = mn/st 로 적혀 있고, 이 항목은 앞의 분자를 R 의 원소로 읽는다. 이 항목은 원소를 x, y 로 쓰고 스칼라를 왼쪽에 쓴다. 출처는 S⁻¹A-가군이 된다는 것을 'It is clear that this makes S⁻¹M an S⁻¹A-module' 이라고만 적으며, (1)의 증명이 그 확인을 쓴다. (2)의 사상과 (i)의 합성은 준동형이 옮겨지는 것을 적은 문단의 S⁻¹u(x/s 를 u(x)/s 로 보낸다)와 그 함자성이고, 출처는 'immediately checked' 라고만 적는다. (3)은 Lemma 07K0 과 견줄 수 있다. 출처의 그 보조정리는 S 의 모든 원소가 N 의 자기 동형으로 작용할 때 Hom_R(S⁻¹M, N) → Hom_R(M, N) 이 전단사라는 것이고, (3)의 (iii)이 그 내용이다. (3)의 (ii)의 조건을 갖는 R-가군은 lemma-localization-and-modules 가 S⁻¹R-가군과 같은 것으로 보는 가군이다. (4)의 (ii), (5), (6)은 정의에서 바로 증명했다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 국소화와 국소환의 진술을 끝의 경우와 인용한 번호로 다시 따지고 출처 메모를 원문과 맞췄다."
 updated: 2026-12-29

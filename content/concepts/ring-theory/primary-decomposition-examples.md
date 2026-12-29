@@ -11,9 +11,9 @@ requires: [set, set-operations, mathematical-induction, fundamental-theorem-of-a
 proof: full
 sources:
   - ref: stevens-early-proofs-nullstellensatz
-    loc: "6절 'Proofs using primary decomposition', 21쪽 둘째 문단"
+    loc: "6절 'Proofs using primary decomposition', 21쪽 둘째 문단; 2.6절 'Noether', 11쪽"
     checked: original
-    note: "(1)의 아이디얼과 세 가지 분해 (x) ∩ (x², xy, y²), (x) ∩ (x², y), (x) ∩ (x², y + λx) 는 출처의 것이다. 출처는 분해를 적기만 하고 확인은 적지 않는다. 출처는 Noether 가 이 예를 K. Hentzelt 에게서 배웠다고 적는다. (2)–(4)는 이 문단에 없는 예이다."
+    note: "(1)의 아이디얼과 세 가지 분해 (x) ∩ (x², xy, y²), (x) ∩ (x², y), (x) ∩ (x², y + λx) 는 출처의 것이다. 출처는 분해를 적기만 하고 확인은 적지 않는다. 출처는 Noether 가 이 예를 K. Hentzelt 에게서 배웠다고 적으며, 11쪽에도 같은 말이 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 소 아이디얼을 피하는 논법과 준소 분해의 진술, 예와 반례의 계산을 다시 따졌다."
 updated: 2026-12-29

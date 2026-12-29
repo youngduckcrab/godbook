@@ -11,13 +11,13 @@ requires: [set, mathematical-induction, ring, ideal, maximal-and-prime-ideals, m
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "lemma-filter-Noetherian-module(태그 00L0), algebra.tex:14922–14954; Associated primes 절, lemma-ass-filter(태그 00LB), 15159–15180; lemma-finite-ass(태그 00LC), 15182–15192; lemma-ass-minimal-prime-support(태그 05BV), 15266–15282"
+    loc: "Support and dimension of modules 절, lemma-filter-Noetherian-module(태그 00L0), algebra.tex:14922–14965; Associated primes 절, lemma-ass-filter(태그 00LB), 15159–15180; lemma-finite-ass(태그 00LC), 15182–15192; lemma-ass-minimal-prime-support(태그 05BV), 15266–15282; proposition-minimal-primes-associated-primes(태그 02CE), 15194–15238"
     checked: original
-    note: "(1)은 lemma-filter-Noetherian-module 이다. 출처의 첫 증명은 M = R/I 인 경우로 줄인 뒤 결론이 성립하지 않는 아이디얼 가운데 극대인 것을 잡아 모순을 얻는다. 이 항목은 그런 열을 갖는 부분가군 가운데 극대인 것을 잡고 연관 소 아이디얼 하나로 열을 잇는다. (2)는 lemma-ass-filter 와 lemma-finite-ass 이다. (3)은 lemma-ass-minimal-prime-support 를 유한생성 가군에서 소멸 아이디얼로 말한 것이고, 증명은 분수가군으로 옮기는 것으로 바꾸었다."
+    note: "(1)은 lemma-filter-Noetherian-module 이다. 출처의 첫 증명은 M = R/I 인 경우로 줄인 뒤 결론이 성립하지 않는 아이디얼 가운데 극대인 것을 잡아 모순을 얻고, 둘째 증명은 그런 아이디얼이 소 아이디얼이라는 것을 proposition-oka 에서 얻는다. 이 항목은 그런 열을 갖는 부분가군 가운데 극대인 것을 잡고 연관 소 아이디얼 하나로 열을 잇는다. (2)는 lemma-ass-filter 와 lemma-finite-ass 이다. (3)은 lemma-ass-minimal-prime-support 를 유한생성 가군에서 소멸 아이디얼로 말한 것이고(02CE 는 받침, 연관 소 아이디얼, (1)과 같은 열의 소 아이디얼의 세 집합이 같은 극소 원소를 갖는다고 한다), 증명은 분수가군으로 옮기는 것으로 바꾸었다."
   - ref: mathlib4-commutative-algebra
     loc: "Mathlib/RingTheory/Ideal/AssociatedPrime/Finiteness.lean:87 (IsNoetherianRing.exists_relSeries_isQuotientEquivQuotientPrime), 153 (associatedPrimes.finite)"
     checked: original
-    note: "차례로 (1)과 (2)의 유한성이다."
+    note: "차례로 (1)과 (2)의 유한성이다. 앞 정리의 증명은 이 항목과 같이 열을 갖는 부분가군 N 에서 M/N 의 연관 소 아이디얼 하나로 열을 잇는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 소 아이디얼을 피하는 논법과 준소 분해의 진술, 예와 반례의 계산을 다시 따졌다."
 updated: 2026-12-29

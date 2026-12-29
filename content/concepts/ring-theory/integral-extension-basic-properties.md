@@ -11,9 +11,9 @@ requires: [field, integral-domain, subring, ideal, ring-homomorphism, quotient-r
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Finite and integral ring extensions, Lemma 0307, algebra.tex:7603–7634; Lemma 00GR, algebra.tex:7771–7786; Lemma 00GS, algebra.tex:7788–7817"
+    loc: "절 Finite and integral ring extensions, Lemma 0307, algebra.tex:7603–7634; Lemma 02JK, algebra.tex:7671–7693; Lemma 00GR, algebra.tex:7771–7786; Lemma 00GS, algebra.tex:7788–7817"
     checked: original
-    note: "(2)는 Lemma 0307 이고, 관계식의 분모를 없애는 계산이 출처의 증명과 같다. (4)는 Lemma 00GR 의 앞부분과 00GS 의 (2)를 합친 것이다. 출처는 00GR 을 모든 소 아이디얼 위에 소 아이디얼이 있다는 Lemma 00GQ 에서, 00GS 를 유한차원 벡터공간의 곱셈 사상이 전사라는 것에서 얻는다. 이 항목은 정수적 관계식을 직접 고쳐 둘 다 보이므로 극대 아이디얼의 존재를 쓰지 않는다. (3)은 그 계산에서 나오는 것을 따로 적었다. (1)은 관계식을 몫환으로 옮긴 것이다."
+    note: "(2)는 Lemma 0307 이고, 관계식의 분모를 없애는 계산이 출처의 증명과 같다. (4)는 Lemma 00GR 의 앞부분과 00GS 의 (2)를 합친 것이다. 출처는 00GR 을 모든 소 아이디얼 위에 소 아이디얼이 있다는 Lemma 00GQ 에서, 00GS 를 유한차원 벡터공간의 곱셈 사상이 전사라는 것에서 얻는다. 이 항목은 정수적 관계식을 직접 고쳐 둘 다 보이므로 극대 아이디얼의 존재를 쓰지 않는다. (3)은 그 계산에서 나오는 것을 따로 적었다. (1)은 관계식을 몫환으로 옮긴 것이다. (2)의 (iii)은 정수적 확대와 유한 확대가 R′ ⊗_R S 로 옮겨 간다는 Lemma 02JK 와 견줄 수 있고, 이 항목은 텐서곱을 쓰지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 작은 환에서 정리를 전수로 셈하고, 출처 메모의 절 이름과 줄을 바로잡았다."
 updated: 2026-12-29

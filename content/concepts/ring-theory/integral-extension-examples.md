@@ -11,9 +11,9 @@ requires: [field, subring, maximal-and-prime-ideals, principal-ideal-domain, div
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "절 Finite and integral ring extensions, Lemma 00GQ, algebra.tex:7741–7769; Lemma 00GT, algebra.tex:7819–7836"
+    loc: "절 Finite and integral ring extensions, Lemma 00GQ, algebra.tex:7741–7769; Lemma 00GT, algebra.tex:7819–7836; 절 Universal homeomorphisms, lemma-2-3-ring-map(태그 0EUH), algebra.tex:10776–10818"
     checked: original
-    note: "출처의 두 보조정리는 정수적 확대에서 소 아이디얼마다 그 위에 소 아이디얼이 있고, 같은 소 아이디얼 위의 둘은 서로 포함하지 않는다는 것이다. 이 항목은 그 내용을 구체적인 네 확대에서 확인한다. 계산은 이 사이트의 가우스 소수의 분류와 한 변수 다항식환이 주 아이디얼 정역이라는 것으로 직접 하였다."
+    note: "출처의 두 보조정리는 정수적 확대에서 소 아이디얼마다 그 위에 소 아이디얼이 있고, 같은 소 아이디얼 위의 둘은 서로 포함하지 않는다는 것이다. 이 항목은 그 내용을 구체적인 확대에서 확인한다. (2)는 lemma-2-3-ring-map(제곱과 세제곱이 R 의 상에 드는 원소들로 S 가 생성되고 핵이 국소 멱영이면 스펙트럼 사이의 사상이 위상동형이다)이 적용되는 예이다. (4)는 정수적이 아닌 확대이다. 계산은 이 사이트의 가우스 소수의 분류와 한 변수 다항식환이 주 아이디얼 정역이라는 것으로 직접 하였다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자 확인. 작은 환에서 정리를 전수로 셈하고, 출처 메모의 절 이름과 줄을 바로잡았다."
 updated: 2026-12-29
