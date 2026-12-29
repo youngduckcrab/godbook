@@ -6,8 +6,7 @@ level: undergrad
 order: 66
 track: 대수
 requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, complex-numbers, abstract-algebra, group-actions-and-sylow, group-theory-2, group-theory-3, representation-theory-of-finite-groups, differential-geometry-of-curves, differential-geometry-of-surfaces, matrix-groups-and-lie-algebras, convexity-and-linear-programming, number-fields, analysis-intro, riemann-integral, topology-intro, multivariable-analysis, combinatorics-and-graphs, modules-over-euclidean-domains, number-theory-3, polynomials-fields-and-galois, free-groups-and-covering-spaces, euclidean-geometry]
-status: in-progress
-planned_units: []
+status: complete
 ---
 
 정사각형은 90도 돌려도 그대로이고, 대각선을 따라 접어도 포개집니다. 눈 결정은 60도를 돌려도 같은 모양입니다. 타일을 깐 바닥이나 벽지는 한 칸씩 밀어도 같은 무늬입니다. 이런 말을 하나로 묶는 물음이 있습니다. 도형을 자기 자신에게 포개는 방법은 무엇무엇이고, 그 방법들의 모임은 어떤 모양일 수 있는가 하는 것입니다.
