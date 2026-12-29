@@ -133,7 +133,7 @@
 - **형식의 크기**: Geck–Malle 의 표준 카르탕 행렬의 성분은 여기의 B_M(α_i, α_j) 의 두 배이다.
 - **푸앵카레 다항식**: Geck–Malle 1.4 는 쌍대불변식 대수로 정한다. 인수의 첨자는 같은 수이다.
 - **표**: Singla 는 위수가 4 이상일 때만 표를 적는다. 이 사이트는 3 도 표로 세되 그림에는 적지 않는다.
-- **∞**: mathlib 는 0 으로 적고 생성원이 무한 개여도 된다. Singla 의 콕세터 군은 군과 유한 **부분집합**의 쌍이다.
+- **∞**: mathlib 는 0 으로 적고 생성원이 무한 개여도 된다. Singla(Definition 1.11)는 군과 생성원의 **집합**의 쌍을 콕세터 계라 하고, 그런 쌍이 있는 군을 콕세터 군이라 한다.
 - **근계**: Singla 와 Armstrong 의 root system 은 정수 조건이 없는 것(여기의 반사 근계)이고, Armstrong 은 공간을 생성할 것을 요구한다. 정수 조건을 더한 것이 그쪽의 crystallographic root system 이다. Singla 는 Theorem 1.20 앞에서 형식이 비퇴화라고 적지만 모든 콕세터 행렬에서 그런 것은 아니다.
 - **매개 부분군**: Geck–Malle 의 parabolic subgroup 은 점들을 모두 고정하는 부분군이다. 유한 반사군에서 그것이 여기의 매개 부분군이라는 것이 `closed-chamber-is-a-fundamental-domain` (5)이다.
 - 네 arXiv 출처(Singla, Armstrong, Lusztig, Geck–Malle)는 모두 열린 라이선스가 아니다. 문장과 예를 옮기지 않는다. 증명이 있는 것은 주로 Lusztig 이고 나머지는 대부분 다른 책으로 미룬다.
