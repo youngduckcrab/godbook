@@ -5,10 +5,9 @@ summary: 거리를 바꾸지 않는 변환으로 도형의 대칭을 정의하�
 level: undergrad
 order: 66
 track: 대수
-requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, complex-numbers, abstract-algebra, group-actions-and-sylow, group-theory-2, group-theory-3, representation-theory-of-finite-groups, differential-geometry-of-curves, differential-geometry-of-surfaces, matrix-groups-and-lie-algebras, convexity-and-linear-programming, number-fields, analysis-intro, riemann-integral, topology-intro, multivariable-analysis, combinatorics-and-graphs, modules-over-euclidean-domains, number-theory-3, euclidean-geometry]
+requires: [language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, complex-numbers, abstract-algebra, group-actions-and-sylow, group-theory-2, group-theory-3, representation-theory-of-finite-groups, differential-geometry-of-curves, differential-geometry-of-surfaces, matrix-groups-and-lie-algebras, convexity-and-linear-programming, number-fields, analysis-intro, riemann-integral, topology-intro, multivariable-analysis, combinatorics-and-graphs, modules-over-euclidean-domains, number-theory-3, polynomials-fields-and-galois, euclidean-geometry]
 status: in-progress
 planned_units:
-  - 공간의 유한 회전군
   - 정다면체와 O(3)의 유한 부분군
   - 띠무늬군
   - 벽지군의 자료
