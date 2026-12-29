@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, linear-algebra, analysis-intro, complex-numbers, field-theory-2]
 status: in-progress
 planned_units:
-  - 닮음과 삼각형의 공식
   - 넓이와 선분의 비
   - 원
   - 삼각형의 중심들
