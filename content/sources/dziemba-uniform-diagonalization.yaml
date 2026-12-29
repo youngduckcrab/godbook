@@ -1,0 +1,10 @@
+type: paper
+authors: [Friederike Anna Dziemba]
+title: "Uniform Diagonalization Theorem for Complexity Classes of Promise Problems including Randomized and Quantum Classes"
+edition: "arXiv:1712.07276v3 (2019-02-21)"
+year: 2019
+url: https://arxiv.org/abs/1712.07276
+arxiv: "1712.07276"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "균일 대각화 정리를 약속 문제의 복잡도 모임으로 넓히고, 그 따름으로 래드너의 정리를 얻는 논문이다. v1 은 2017년 12월에 나왔다. 문장과 그림을 옮기지 않는다. PDF(15쪽, sha256 c1c6a4edbf7086bd48bcf4e6ee03c59b24b3b6e2f4fa770f47ca430f906156aa)를 기준으로 삼고, 인쇄 쪽 = PDF 쪽이다."

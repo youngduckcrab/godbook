@@ -18,6 +18,10 @@ sources:
     loc: "lec_13_Cook_Levin.md:286 (그림 설명), 290, 533 (#ladner-ex), 580 (Bibliographical notes)"
     checked: original
     note: "출처는 정리를 말로 소개하고 증명은 싣지 않는다. 연습문제 #ladner-ex 는 3SAT 에 대한 더 강한 가정에서 지수를 log 로 정해 둔 꼬리를 단다. 역사와 맥락 절의 연도와 후보의 예는 580 줄과 286 줄의 것이다."
+  - ref: dziemba-uniform-diagonalization
+    loc: "pp. 11–13 (Definition 21, Lemma 9, Theorem 1 과 증명), pp. 13–14 (Theorem 2 와 증명), p. 14 (Corollary 8, Corollary 9)"
+    checked: original
+    note: "진술은 (6)과 같은 꼴이고 증명의 길은 다르다. Theorem 2 는 QMA 와 BQP 에 대한 것이고, Corollary 9 가 P 와 NP 의 쌍에도 성립한다고 적는다. 출처는 A 가 B 로 튜링 환원되지 않는다는 것까지 말하며, 이 항목은 다항 시간 환원만 다룬다. 출처는 꼬리를 달지 않는다. 단어의 길이를 구간으로 나누어 한 구간 걸러 A 의 답을 그대로 두고 나머지 구간에서는 모두 아니오로 바꾸며, 구간의 끝은 기계마다 틀리는 단어가 그 안에 들도록 멀리 잡는다. A 가 B 로 환원되지 않는다는 것도 그런 문제의 모임을 기계로 늘어놓아 대각화로 얻는다. 확인 질문 'P ≠ NP 이면 사이에 있는 언어 아래에 또 다른 언어가 있을까요?'는 Corollary 8 과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
