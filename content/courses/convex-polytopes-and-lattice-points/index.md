@@ -5,7 +5,7 @@ summary: 유한 개의 점의 볼록 껍질인 다포체의 면과 오일러 관
 level: undergrad
 order: 77
 track: 대수
-requires: [number-theory-intro, number-theory-3, linear-algebra-2, modules-over-euclidean-domains, multivariable-analysis-2, number-fields, abstract-algebra, language-of-math, linear-algebra, analysis-intro, topology-intro, riemann-integral, linear-algebra-3, linear-algebra-4, combinatorics-and-graphs, multivariable-analysis, representation-theory-of-finite-groups, simplicial-homology, convexity-and-linear-programming, symmetry-of-plane-and-space, polynomials-fields-and-galois]
+requires: [number-theory-intro, number-theory-3, linear-algebra-2, modules-over-euclidean-domains, multivariable-analysis-2, number-fields, abstract-algebra, language-of-math, linear-algebra, analysis-intro, topology-intro, riemann-integral, linear-algebra-3, linear-algebra-4, combinatorics-and-graphs, multivariable-analysis, representation-theory-of-finite-groups, simplicial-homology, convexity-and-linear-programming, symmetry-of-plane-and-space, polynomials-fields-and-galois, set-theory-size-order-choice, posets-and-matroids]
 status: in-progress
 planned_units:
   - 면 순서격자와 극쌍대
