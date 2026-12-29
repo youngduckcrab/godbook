@@ -11,17 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, modulus-of-complex
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "6 Similar triangles, B The Pythagorean theorem, 6.6 Theorem, p.46–47, 6.7, 6.8 Exercise, p.47"
+    loc: "6 Similar triangles, B The Pythagorean theorem, 6.6 Theorem, p.46, 6.7, 6.8 Exercise, p.47; 20 Area, H The area method, p.174"
     checked: original
-    note: "피타고라스 정리 6.6 은 직각인 꼭짓점에서 빗변에 수선의 발을 내리고, 생긴 두 작은 삼각형이 처음 삼각형과 닮았다는 것으로 증명한다. 직관의 첫 문단이 이 생각이다. 6.7 은 (4)의 끝 등식 CD² = AD·BD 이고, 6.8 은 피타고라스 정리의 역을 보이라는 연습문제이다. 이 항목은 내적 꼴의 계산으로 코사인 법칙을 먼저 증명하고 두 방향을 거기에서 얻는다."
+    note: "피타고라스 정리 6.6 은 직각인 꼭짓점에서 빗변에 수선의 발을 내리고, 생긴 두 작은 삼각형이 처음 삼각형과 닮았다는 것으로 증명한다. 직관의 첫 문단이 이 생각이다. 6.7 은 (4)의 끝 등식 CD² = AD·BD 이고, 6.8 은 피타고라스 정리의 역을 보이라는 연습문제이다. 이 항목은 내적 꼴의 계산으로 코사인 법칙을 먼저 증명하고 두 방향을 거기에서 얻는다. 20장 H 절은 피타고라스 정리를 넓이로 다시 증명한다."
   - ref: planetmath-geometry
-    loc: "cosines law, 51M04-CosinesLaw.tex:40–47; proof of cosines law, 51M04-ProofOfCosinesLaw.tex:45–65; projection formula, 51N99-ProjectionFormula.tex:48–52; Pythagorean theorem, 51-00-PythagoreanTheorem.tex:48–60; parallelogram law, 51-00-ParallelogramLaw.tex:28–29"
+    loc: "cosines law, 51M04-CosinesLaw.tex:40–47; proof of cosines law, 51M04-ProofOfCosinesLaw.tex:45–65; projection formula, 51N99-ProjectionFormula.tex:48–52; Pythagorean theorem, 51-00-PythagoreanTheorem.tex:48–60; parallelogram law, 51-00-ParallelogramLaw.tex:28–29; derivation of cosines law, 51-00-DerivationOfCosinesLaw.tex:64–93; proof of Pythagorean theorem, 51-00-ProofOfPythagoreanTheorem1.tex:29–44; construction of central proportional, 51M15-ConstructionOfCentralProportional.tex:77–79; alternate proof of parallelogram law, 51-00-AlternateProofOfParallelogramLaw.tex:49–66; proof of parallelogram law, 51-00-ProofOfParallelogramLaw.tex:32–39"
     checked: original
-    note: "51M04-ProofOfCosinesLaw.tex 는 (3)의 식 셋에 a, −b, −c 를 곱해 더하는 것으로 코사인 법칙을 증명한다. 이 항목은 거꾸로 코사인 법칙 둘을 더해 (3)을 얻는다. projection formula 항목은 (3)을 두 각이 예각이든 직각이든 둔각이든 성립하는 정리로 진술하고 그림으로 설명한다. Pythagorean theorem 항목은 코사인 법칙에서 역이 나온다고 적으며, (2)의 증명과 같은 길이다. (7)은 parallelogram law 항목의 식을 네 점이 한 직선 위에 있는 경우까지 넓힌 것이다."
+    note: "51M04-ProofOfCosinesLaw.tex 는 (3)의 식 셋에 a, −b, −c 를 곱해 더하는 것으로 코사인 법칙을 증명한다. 이 항목은 거꾸로 코사인 법칙 둘을 더해 (3)을 얻는다. projection formula 항목은 (3)을 두 각이 예각이든 직각이든 둔각이든 성립하는 정리로 진술하고 그림으로 설명한다. Pythagorean theorem 항목은 코사인 법칙에서 역이 나온다고 적으며, (2)의 증명과 같은 길이다. (7)은 parallelogram law 항목의 식을 네 점이 한 직선 위에 있는 경우까지 넓힌 것이다. 51-00-DerivationOfCosinesLaw.tex 는 높이를 내려 피타고라스 정리를 두 번 써서 코사인 법칙을 얻는다. 51-00-ProofOfPythagoreanTheorem1.tex 는 직각인 꼭짓점에서 내린 높이가 만드는 닮은 삼각형으로 피타고라스 정리를 증명하며, 직관의 첫 문단과 같은 길이고 도중의 두 식이 (4)의 |A − H|, |B − H| 이다. 51M15-ConstructionOfCentralProportional.tex 의 비례식 p : CD = CD : q 는 (4)의 끝 등식이다. (7)의 식을 51-00-AlternateProofOfParallelogramLaw.tex 는 코사인 법칙 둘을 더해, 51-00-ProofOfParallelogramLaw.tex 는 아폴로니우스 정리로 증명한다."
   - ref: mathlib4-euclidean-geometry
-    loc: "law_cos, angle_lt_iff_dist_lt, Mathlib/Geometry/Euclidean/Triangle.lean:240–251, 462; dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two, dist_sq_add_dist_sq_le_dist_sq_iff_pi_div_two_le_angle, Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean:332, 341"
+    loc: "law_cos, angle_lt_iff_dist_lt, angle_le_iff_dist_le, Mathlib/Geometry/Euclidean/Triangle.lean:240–251, 462, 480; dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two, dist_sq_add_dist_sq_le_dist_sq_iff_pi_div_two_le_angle, Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean:332, 341"
     checked: original
-    note: "law_cos 는 (1)과 같은 식이고 세 점이 한 직선 위에 있거나 겹쳐도 된다고 진술한다. 뒤의 둘은 (2)에서 직각인 경우의 동치와, 각이 직각 이상인 것과 a² + b² ≤ c² 의 동치이다. angle_lt_iff_dist_lt 는 (6)이다."
+    note: "law_cos 는 (1)과 같은 식이고 세 점이 한 직선 위에 있거나 겹쳐도 된다고 진술한다. 뒤의 둘은 (2)에서 직각인 경우의 동치와, 각이 직각 이상인 것과 a² + b² ≤ c² 의 동치이다. angle_lt_iff_dist_lt 는 (6)이고, angle_le_iff_dist_le 는 그것을 ≤ 로 적은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

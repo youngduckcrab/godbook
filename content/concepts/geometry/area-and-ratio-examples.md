@@ -19,17 +19,21 @@ sources:
     checked: original
     note: "세 사인의 비의 곱이 1 인 것과 세 직선이 한 점에서 만나는 것이 같다고 진술하고, 덧붙인 말에서 방향 있는 각을 쓰면 점이 변을 늘인 곳에 있어도 된다고 한다. 증명은 변을 나누는 비를 사인의 비로 적어 셋을 곱하는 것이고 (4)의 증명과 같다. (4)는 세 점이 변의 끝점이 아닌 점일 때만 말한다."
   - ref: planetmath-geometry
-    loc: "some proofs for triangle theorems, 51-00-SomeProofsForTriangleTheorems.tex:52–69"
+    loc: "some proofs for triangle theorems, 51-00-SomeProofsForTriangleTheorems.tex:52–69; incircle, 51M99-Incircle.tex:43–44"
     checked: original
-    note: "내접원의 중심에서 삼각형을 셋으로 나누어 넓이를 rc/2 + ra/2 + rb/2 로 더하는 증명이다. (5)는 r = 4 인 삼각형에서 이 덧셈을 수로 한 것이다."
+    note: "내접원의 중심에서 삼각형을 셋으로 나누어 넓이를 rc/2 + ra/2 + rb/2 로 더하는 증명이다. (5)는 r = 4 인 삼각형에서 이 덧셈을 수로 한 것이다. incircle 항목은 r = 2A/(x + y + z) 를 세 변의 식으로도 적는다."
   - ref: planetmath-geometry
     loc: "Gergonne point, 51-00-GergonnePoint.tex:37; medial triangle, 51-00-MedialTriangle.tex:31–41"
     checked: original
     note: "앞의 항목은 내접원이 세 변과 접하는 점을 맞은편 꼭짓점과 이은 세 직선이 한 점에서 만난다고 적고 그 점을 Gergonne point 라 한다. (3)은 세 점을 원 없이 꼭짓점까지의 거리로 정한다. 뒤의 항목은 세 변의 중점이 이루는 삼각형을 medial triangle 이라 하고, (1)의 (ii)의 삼각형이 이것이다."
   - ref: petrunin-euclidean-plane
-    loc: "20 Area, G Triangles, 20.18 Exercise, p.173, Hints, 20.18, p.195"
+    loc: "20 Area, G Triangles, 20.18 Exercise, p.173, Hints, 20.18, p.195; 8 Triangle geometry, C Medians and centroid, 8.6 Theorem, p.60; F The incenter, 8.17 Exercise, p.64"
     checked: original
-    note: "안쪽의 한 점에서 삼각형을 셋으로 나누어 넓이가 반둘레와 내접원의 반지름의 곱임을 보이는 연습문제이다. (5)는 세 거리가 모두 4 인 점에서 이 셈을 수로 한 것이다."
+    note: "넓이가 반둘레와 내접원의 반지름의 곱임을 보이라는 연습문제이고, 힌트는 내접원의 중심에서 삼각형을 셋으로 나눈다. (5)는 세 거리가 모두 4 인 점에서 이 셈을 수로 한 것이다. 8.6 은 세 중선이 한 점에서 만난다는 정리로, 그 점이 (1)의 G 이다. 8.17 은 내접원이 AC, AB 와 접하는 점 Y, Z 에 대하여 AY = AZ = ½(AB + AC − BC) 임을 보이라는 연습문제이고, 이 값이 (3)의 s − a 이다."
+  - ref: mathlib4-euclidean-geometry
+    loc: "Affine.Simplex.volume_eq_inradius_mul, Mathlib/Geometry/Euclidean/Volume/Incenter.lean:104"
+    checked: original
+    note: "n 차원 단체의 부피가 내접구의 반지름과 면들의 부피의 합의 곱을 n 으로 나눈 것이라는 정리이다. n = 2 이면 (5)에서 수로 한 덧셈의 일반 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

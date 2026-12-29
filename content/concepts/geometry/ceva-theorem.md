@@ -15,17 +15,17 @@ sources:
     checked: original
     note: "출처는 세 직선 (AA′), (BB′), (CC′)이 한 점 X 에서 만날 때의 체바 정리 (a)와 판아우벨 정리 (b)를 메넬라오스 정리로 증명하라는 연습문제로 싣고, 힌트에서 삼각형 AA′B 와 AA′C 에 메넬라오스 정리를 쓰라고 한다. p.120 의 'Signed versions' 는 비에 부호를 붙인 식과 역을 말한다. 출처의 부호 있는 비 AX/BX 는 X 가 A 와 B 사이에 있을 때 음수여서 체바 정리의 곱이 −1 이고, 이 항목의 비는 그때 양수여서 곱이 1 이다. 이 항목은 무게중심좌표로 증명하고, 세 직선이 서로 평행한 경우를 함께 다룬다."
   - ref: petrunin-euclidean-plane
-    loc: "20 Area, 20.25 Exercise, p.175–176, Hints, 20.25, p.195"
+    loc: "20 Area, H The area method, 20.25 Exercise, p.175, Hints, 20.25, p.195; 8 Triangle geometry, C Medians and centroid, 8.6 Theorem, p.60"
     checked: original
-    note: "세 점이 변의 끝점이 아니고 세 선분이 한 점 X 에서 만날 때, 삼각형 ABX, BCX, CAX 의 넓이의 비로 거리의 비를 적어 거리의 비의 곱이 1 임을 끌어내는 연습문제이다. 직관 글의 넓이 설명이 이 생각과 같다."
+    note: "세 점이 변의 끝점이 아니고 세 선분이 한 점 X 에서 만날 때, 삼각형 ABX, BCX, CAX 의 넓이의 비로 거리의 비를 적어 거리의 비의 곱이 1 임을 끌어내는 연습문제이다. 직관 글의 넓이 설명이 이 생각과 같다. 8.6 은 세 중선이 한 점에서 만난다는 정리로 예시 '세 중선'과 같은 사실이다."
   - ref: planetmath-geometry
-    loc: "Ceva's theorem, 51A05-CevasTheorem.tex:44–51; proof of Ceva's theorem, 51A05-ProofOfCevasTheorem.tex:23–60; cevian, 51M99-Cevian.tex:33"
+    loc: "Ceva's theorem, 51A05-CevasTheorem.tex:44–51; proof of Ceva's theorem, 51A05-ProofOfCevasTheorem.tex:32–58; cevian, 51M99-Cevian.tex:33; Van Aubel theorem, 51N20-VanAubelTheorem.tex:34–37; proof of Van Aubel theorem, 51N20-ProofOfVanAubelTheorem.tex:35–61; proof of Van Aubel's theorem, 51N20-ProofOfVanAubelsTheorem.tex:67–114"
     checked: original
-    note: "방향 있는 선분의 비의 곱이 1 인 것과 세 직선이 한 점에서 만나는 것이 같다고 진술하고, 덧붙인 말에서 점이 변을 늘인 곳에 있거나 무한히 먼 곳에 있어도 된다고 한다. 세 직선이 서로 평행한 경우가 만나는 점이 무한히 먼 곳에 있는 경우에 해당한다. 증명은 닮은 삼각형을 쓴다. 'cevian' 항목은 꼭짓점과 맞은편 변의 점을 잇는 선분을 cevian 이라 한다."
+    note: "방향 있는 선분의 비의 곱이 1 인 것과 세 직선이 한 점에서 만나는 것이 같다고 진술하고, 덧붙인 말에서 점이 변을 늘인 곳에 있거나 무한히 먼 곳에 있어도 된다고 한다. 세 직선이 서로 평행한 경우가 만나는 점이 무한히 먼 곳에 있는 경우에 해당한다. 증명은 닮은 삼각형을 쓴다. 'cevian' 항목은 꼭짓점과 맞은편 변의 점을 잇는 선분을 cevian 이라 한다. Van Aubel theorem 항목은 (6)의 식을 거리의 비로 진술한다. 증명은 둘로, 하나는 각의 이등분선 정리의 일반화와 체바 정리를, 하나는 여섯 조각의 넓이를 쓴다."
   - ref: mathlib4-euclidean-geometry
-    loc: "Affine.Triangle.prod_eq_prod_one_sub_of_mem_line_point_lineMap, Mathlib/LinearAlgebra/AffineSpace/Ceva.lean:133"
+    loc: "Affine.Triangle.prod_eq_prod_one_sub_of_mem_line_point_lineMap, prod_div_one_sub_eq_one_of_mem_line_point_lineMap, Mathlib/LinearAlgebra/AffineSpace/Ceva.lean:133, 202"
     checked: original
-    note: "세 직선이 한 점 p′ 을 함께 지나면 매개변수의 곱 ∏ r_i 와 ∏ (1 − r_i)가 같다는 정리이다. 비 대신 xyz 와 (1 − x)(1 − y)(1 − z)를 쓰는 (2)의 한 방향과 같은 꼴이다."
+    note: "앞의 것은 세 직선이 한 점 p′ 을 함께 지나면 매개변수의 곱 ∏ r_i 와 ∏ (1 − r_i)가 같다는 정리이다. 비 대신 xyz 와 (1 − x)(1 − y)(1 − z)를 쓰는 (2)의 한 방향과 같은 꼴이다. 뒤의 것은 r_i 가 모두 0 이 아닐 때 r_i/(1 − r_i)의 곱이 1 이라고 적으며, (5)의 식에 해당한다."
   - ref: hol-light-plane-geometry
     loc: "CEVA, 100/ceva.ml:95–101"
     checked: original

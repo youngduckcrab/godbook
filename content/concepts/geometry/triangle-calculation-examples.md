@@ -19,13 +19,13 @@ sources:
     checked: original
     note: "원에 내접하는 정십각형의 한 변을 밑변으로 하고 중심을 꼭짓점으로 하는 이등변삼각형에서 밑각의 이등분선을 그어 생긴 작은 삼각형이 처음 것과 닮았다는 것으로 변의 비를 구한다. (4)는 같은 삼각형에 같은 이등분선을 긋고, 비는 이등분선 정리로 구한다."
   - ref: petrunin-euclidean-plane
-    loc: "19 Geometric constructions, C Constructible numbers, 19.9 Exercise (a), p.160"
+    loc: "19 Geometric constructions, C Constructible numbers, 19.9 Exercise (a), p.160; 7 Parallel lines, C Angles of triangles, 7.15 Exercise, p.54"
     checked: original
-    note: "정오각형의 대각선이 변의 (1 + √5)/2 배임을 보이라는 연습문제이다. 예시 '정오각형의 한 변과 대각선'의 결론과 같다."
+    note: "정오각형의 대각선이 변의 (1 + √5)/2 배임을 보이라는 연습문제이다. 예시 '정오각형의 한 변과 대각선'의 결론과 같다. 7.15 는 ∠A 의 이등분선이 변 BC 와 만나는 점 D 에서 BA = AD = DC 이면 AC = BC 임을 보이라는 연습문제로, 그 그림이 (4)에서 이등분선을 그은 그림과 같다."
   - ref: planetmath-geometry
-    loc: "pentagon, 51-00-Pentagon.tex:31–35"
+    loc: "pentagon, 51-00-Pentagon.tex:31–35; compass and straightedge construction of regular pentagon, 51-00-CompassAndStraightedgeConstructionOfRegularPentagon.tex:192"
     checked: original
-    note: "정오각형의 대각선과 변의 비가 (1 + √5)/2 라는 것을 증명 없이 적는다. 예시 '정오각형의 한 변과 대각선'과 같은 사실이다."
+    note: "정오각형의 대각선과 변의 비가 (1 + √5)/2 라는 것을 증명 없이 적는다. 예시 '정오각형의 한 변과 대각선'과 같은 사실이다. 뒤의 항목도 작도를 설명하며 같은 길이를 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

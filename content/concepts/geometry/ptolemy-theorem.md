@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "세 복소수의 등식 u(v − w) + v(w − u) + w(u − v) = 0 과 삼각부등식으로 부등식을 증명하라는 연습문제이다. 한 점을 0 으로 옮기면 (1)의 증명에 쓰는 등식과 같다."
   - ref: petrunin-euclidean-plane
-    loc: "6 Similar triangles, D Ptolemy's inequality, 6.12, p.48; 10 Inversion, C The method of inversion, 10.12 Ptolemy's identity, p.77–78; 9 Inscribed angles, E Arcs of circlines, 9.25 Exercise, p.71"
+    loc: "6 Similar triangles, D Ptolemy's inequality, 6.12, p.48; 10 Inversion, C The method of inversion, 10.12 Ptolemy's identity, p.77–78; 9 Inscribed angles, E Arcs of circlines, 9.25 Exercise, p.71; 19 Geometric constructions, C Constructible numbers, 19.9 Exercise (a), p.160"
     checked: original
-    note: "6.12 는 (1)을 닮은 삼각형으로 증명하고, 등호는 네 점이 한 직선이나 원 위에 이 순서로 놓일 때만 성립한다고 증명 없이 적는다. 10.12 는 (2)의 (iii)에서 (i)로 가는 방향으로, 한 직선 위의 경우는 항등식으로, 원의 경우는 반전으로 증명한다. 9.25 는 P 가 정삼각형의 외접원 위에 있을 때 가장 먼 꼭짓점까지의 거리가 나머지 두 거리의 합이라는 연습문제로, (3)의 등호의 경우이다."
+    note: "6.12 는 (1)을 닮은 삼각형으로 증명하고, 등호는 네 점이 한 직선이나 원 위에 이 순서로 놓일 때만 성립한다고 증명 없이 적는다. 10.12 는 (2)의 (iii)에서 (i)로 가는 방향으로, 한 직선 위의 경우는 항등식으로, 원의 경우는 반전으로 증명한다. 9.25 는 P 가 정삼각형의 외접원 위에 있을 때 가장 먼 꼭짓점까지의 거리가 나머지 두 거리의 합이라는 연습문제로, (3)의 등호의 경우이다. 19.9 (a)는 정오각형의 대각선이 변의 (1 + √5)/2 배임을 보이라는 연습문제이고 (4)의 값이다."
   - ref: planetmath-geometry
-    loc: "Ptolemy's theorem, 51-00-PtolemysTheorem.tex:39–49; proof of Ptolemy's theorem, 51-00-ProofOfPtolemysTheorem.tex:29–45; proof of Ptolemy's inequality, 51-00-ProofOfPtolemysInequality.tex:40–71"
+    loc: "Ptolemy's theorem, 51-00-PtolemysTheorem.tex:39–49; proof of Ptolemy's theorem, 51-00-ProofOfPtolemysTheorem.tex:29–45; proof of Ptolemy's inequality, 51-00-ProofOfPtolemysInequality.tex:40–71; Schooten theorem, 51-00-SchootenTheorem.tex:26–35"
     checked: original
-    note: "둘째 항목은 닮은 삼각형 두 쌍으로 등식을, 셋째 항목은 점 하나를 더해 부등식과 등호의 조건을 증명한다. 셋째 항목은 등호가 정확히 원에 내접할 때라고 적는데, 네 점이 한 직선 위에 있는 경우는 말하지 않는다. 첫째 항목은 두 대각선이 모두 지름일 때 피타고라스 정리가 나온다고 적는다. 첫 예시와 같은 내용이다."
+    note: "둘째 항목은 닮은 삼각형 두 쌍으로 등식을, 셋째 항목은 점 하나를 더해 부등식과 등호의 조건을 증명한다. 셋째 항목은 등호가 정확히 원에 내접할 때라고 적는데, 네 점이 한 직선 위에 있는 경우는 말하지 않는다. 첫째 항목은 두 대각선이 모두 지름일 때 피타고라스 정리가 나온다고 적는다. 예시 '직사각형과 피타고라스 정리'와 같은 내용이다. 넷째 항목은 정삼각형의 외접원 위의 점에서 한 꼭짓점까지의 거리가 나머지 두 거리의 합이라는 정리로, 합동인 삼각형을 만들어 증명한다. (3)의 등호의 경우이다."
   - ref: planetmath-geometry
     loc: "pentagon, 51-00-Pentagon.tex:32–35"
     checked: original

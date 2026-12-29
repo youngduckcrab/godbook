@@ -15,15 +15,15 @@ sources:
     checked: original
     note: "출처는 변 BC 위의 점 X 에 대하여 BX = m, XC = n, AX = p 로 두고 a(p² + mn) = b²m + c²n 이라 진술한다. (2)의 첫 식이다. 증명은 X 로 나뉜 두 삼각형에 코사인 법칙을 쓰고 두 각의 합이 π 라는 것으로 코사인을 지운다. 이 항목은 A 를 원점으로 옮겨 길이의 제곱을 펼치므로 각을 쓰지 않고, D 가 변을 늘인 곳에 있거나 A 가 직선 BC 위에 있어도 성립한다."
   - ref: planetmath-geometry
-    loc: "median, 51-00-Median.tex:39–47; lengths of triangle medians, 51M04-LengthsOfTriangleMedians.tex:48–52; Apollonius theorem, 51-00-ApolloniusTheorem.tex:38–48; proof of Apollonius theorem, 51-00-ProofOfApolloniusTheorem.tex:42–45, 51-00-ProofOfApolloniusTheorem1.tex:38–44"
+    loc: "median, 51-00-Median.tex:39–47; lengths of triangle medians, 51M04-LengthsOfTriangleMedians.tex:48–52; Apollonius theorem, 51-00-ApolloniusTheorem.tex:38–48; proof of Apollonius theorem, 51-00-ProofOfApolloniusTheorem.tex:42–45, 51-00-ProofOfApolloniusTheorem1.tex:38–44; centroid, 51-00-Centroid.tex:43–45; common point of triangle medians, 51M04-CommonPointOfTriangleMedians.tex:53–91"
     checked: original
-    note: "중선의 정의와 세 중선의 길이의 식, 그 바탕인 b² + c² = 2m² + a²/2 를 적는다. 마지막 식의 증명은 둘이고, 하나는 코사인 법칙을, 하나는 스튜어트 정리를 쓴다. (3)의 증명은 뒤의 것과 같은 길이다. 출처는 b = c 이면 이 식이 피타고라스 정리가 된다고 적는다."
+    note: "앞의 네 항목은 중선의 정의와 세 중선의 길이의 식, 그 바탕인 b² + c² = 2m² + a²/2 를 적는다. 마지막 식의 증명은 둘이고, 하나는 코사인 법칙을, 하나는 스튜어트 정리를 쓴다. (3)의 증명은 뒤의 것과 같은 길이다. 출처는 b = c 이면 이 식이 피타고라스 정리가 된다고 적는다. centroid 항목은 세 중선이 만나는 점이 중선을 2 : 1 로 나눈다고 적고, 마지막 항목은 그것을 벡터로 증명한다. (4)의 점 G 에 관한 사실이다."
   - ref: mathlib4-euclidean-geometry
     loc: "EuclideanGeometry.dist_sq_mul_dist_add_dist_sq_mul_dist, dist_sq_add_dist_sq_eq_two_mul_dist_midpoint_sq_add_half_dist_sq, Mathlib/Geometry/Euclidean/Triangle.lean:382–403"
     checked: original
     note: "앞의 것은 각 BPC 가 π 라는 가정으로 진술한 스튜어트 정리이고, 뒤의 것은 아무 세 점에서 진술한 아폴로니우스 정리이다."
   - ref: petrunin-euclidean-plane
-    loc: "8 Triangle geometry, C Medians and centroid, p.60"
+    loc: "8 Triangle geometry, C Medians and centroid, 8.6 Theorem, p.60"
     checked: original
     note: "중선을 꼭짓점과 맞은편 변의 중점을 잇는 선분으로 정하고, 세 중선이 한 점에서 만나며 그 점이 중선을 2 : 1 로 나눈다는 8.6 을 증명한다. (4)의 점 G 가 그 점이다."
 status: reviewed

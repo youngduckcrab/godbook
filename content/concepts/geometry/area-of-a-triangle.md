@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, co
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "20 Area, C The definition of area, p.167–168; F Parallelograms, 20.12 Proposition, p.170–172; G Triangles, 20.14 Theorem, p.172–173"
+    loc: "20 Area, C The definition of area, p.167–168; F Parallelograms, 20.12 Proposition, p.171–172; G Triangles, 20.14 Theorem, p.172–173"
     checked: original
     note: "출처는 다각형 집합마다 수를 주는 함수를 정규화, 합동에서의 불변성, 단조성, 가법성으로 정하고, 그런 함수가 있다는 것은 증명 없이 쓴다. 삼각형의 넓이가 밑변과 높이의 곱의 절반이라는 20.14 는 그 성질들에서 평행사변형을 거쳐 증명한다. 이 항목은 삼각형의 넓이를 세 점의 식으로 바로 정하므로 (1)이 점과 직선의 거리의 식에서 나온다. 볼록 사각형에서는 두 대각선으로 나눈 합이 같다는 (6)이 가법성을 대신한다."
   - ref: petrunin-euclidean-plane
-    loc: "20 Area, G Triangles, 20.15 Exercise, p.173; H The area method, 20.21 Exercise, 20.22 Claim, p.174–175, 20.25 Exercise, p.175; Hints, p.195"
+    loc: "20 Area, G Triangles, 20.15, 20.17 Exercise, p.173; H The area method, 20.21 Exercise, 20.22 Claim, p.174–175, 20.25 Exercise, p.175; Hints, p.195"
     checked: original
-    note: "20.15 는 밑변과 높이의 곱이 세 변에서 같다는 연습문제로 (1)의 첫 식과 같다. 20.22 는 높이가 같은 두 삼각형의 넓이의 비가 밑변의 비라는 주장이고 (5)의 (i)이 그 가운데 꼭짓점이 같고 밑변이 한 직선 위에 있는 경우이다. 20.21 은 확인 질문 '정삼각형 안쪽의 점에서 세 변을 품는 직선까지의 거리의 합은 점에 따라 달라지는가?'와 같은 문제이다. 20.25 는 세 체비안이 만나는 점에서 넓이의 비가 변을 나누는 비와 같음을 보이는 연습문제이고, (5)의 (iii)은 그 비를 분수 없이 적은 식이다."
+    note: "20.15 는 밑변과 높이의 곱이 세 변에서 같다는 연습문제로 (1)의 첫 식과 같다. 20.17 은 두 대각선이 M 에서 만나는 사각형에서 마주 보는 두 조각의 넓이의 곱이 같다는 연습문제이고, (5)의 (i)을 두 번 쓰면 나온다. 20.22 는 높이가 같은 두 삼각형의 넓이의 비가 밑변의 비라는 주장이고 (5)의 (i)이 그 가운데 꼭짓점이 같고 밑변이 한 직선 위에 있는 경우이다. 20.21 은 확인 질문 '정삼각형 안쪽의 점에서 세 변을 품는 직선까지의 거리의 합은 점에 따라 달라지는가?'와 같은 문제이다. 20.25 는 세 체비안이 만나는 점에서 넓이의 비가 변을 나누는 비와 같음을 보이는 연습문제이고, (5)의 (iii)은 그 비를 분수 없이 적은 식이다."
   - ref: planetmath-geometry
     loc: "base and height of triangle, 51M25-BaseAndHeightOfTriangle.tex:77–84; area, 51M25-Area.tex:52, 68; triangle, 51-00-Triangle.tex:85–105; trapezoid, 51-00-Trapezoid.tex:75–77; rhombus, 51-00-Rhombus.tex:45–49; kite, 51-00-Kite.tex:39–41"
     checked: original

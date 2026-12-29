@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 직선 ℓ 이 세 직선 (BC), (CA), (AB)와 서로 다른 세 점 A′, B′, C′ 에서 만나면 거리의 비 AC′/BC′, BA′/CA′, CB′/AB′ 의 곱이 1 이라고 진술하고, 세 꼭짓점에서 ℓ 에 내린 수선과 닮은 삼각형으로 증명한다. p.120 의 'Signed versions' 에서 비에 부호를 붙이면 곱이 1 이고 그 역도 성립한다고 적는다. 출처의 부호 있는 비 AX/BX 는 X 가 A 와 B 사이에 있을 때 음수이고, 이 항목의 비 (C′ − A)/(B − C′)은 그때 양수이다. 그래서 곱이 출처에서는 1, 여기서는 −1 이다. 이 항목은 무게중심좌표로 부호 있는 넓이를 계산해 증명한다."
   - ref: planetmath-geometry
-    loc: "Menelaus' theorem, 51A05-MenelausTheorem.tex:38–40; proof of Menelaus' theorem, 51A05-ProofOfMenelausTheorem.tex:40–65"
+    loc: "Menelaus' theorem, 51A05-MenelausTheorem.tex:38–40; proof of Menelaus' theorem, 51A05-ProofOfMenelausTheorem.tex:40–63"
     checked: original
     note: "꼭짓점이 아닌 세 점이 한 직선 위에 있으면 방향 있는 선분의 비의 곱이 −1 이고 역도 성립한다고 진술한다. (3)과 부호까지 같은 꼴이다. 증명은 세 꼭짓점에서 직선까지의 수선의 길이를 견준다."
 status: reviewed

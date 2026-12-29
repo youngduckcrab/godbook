@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 증명은 코사인 법칙으로 cos α 를 구하고 sin α 를 거쳐 넓이 ½·bc·sin α 를 셈한다. 이 항목은 dot 과 crs 의 제곱의 합이 두 길이의 제곱의 곱이라는 식을 쓴다. 두 식의 양쪽을 b²c² 으로 나누면 cos² + sin² = 1 이 되므로 같은 계산이고, 나누지 않으면 세 점이 겹치거나 한 직선 위에 있는 경우까지 (1)이 성립한다."
   - ref: planetmath-geometry
-    loc: "Weizenbock's inequality, 51F99-WeizenbocksInequality.tex:41–55; area of a quadrilateral, 51N20-AreaOfAQuadrilateral.tex:41–48"
+    loc: "Weizenbock's inequality, 51F99-WeizenbocksInequality.tex:41–55; Hadwiger-Finsler inequality, 51M16-HadwigerFinslerInequality.tex:41–42; area of a quadrilateral, 51N20-AreaOfAQuadrilateral.tex:41–48"
     checked: original
-    note: "앞의 항목은 (5)의 부등식을 헤론의 공식을 펼쳐 제곱의 합으로 증명하고 등호가 정삼각형일 때뿐이라고 적는다. (5)의 증명이 이것이다. 이름은 출처의 철자로 Weizenbock 이다. 뒤의 항목은 사각형의 넓이의 식에서 한 변의 길이를 0 으로 보내면 헤론의 공식이 된다고 적는다."
+    note: "앞의 항목은 (5)의 부등식을 헤론의 공식을 펼쳐 제곱의 합으로 증명하고 등호가 정삼각형일 때뿐이라고 적는다. (5)의 증명이 이것이다. 이름은 출처의 철자로 Weizenbock 이다. Hadwiger-Finsler inequality 항목은 (5)의 작은 쪽에 세 변의 차의 제곱의 합을 더한 더 강한 부등식을 적는다. 마지막 항목은 사각형의 넓이의 식에서 한 변의 길이를 0 으로 보내면 헤론의 공식이 된다고 적는다."
   - ref: planetmath-geometry
     loc: "equilateral triangle, 51-00-EquilateralTriangle.tex:61; semiperimeter, 51-00-Semiperimeter.tex:32"
     checked: original
@@ -27,9 +27,9 @@ sources:
     checked: original
     note: "평면의 아무 세 점 A, B, C 에서 볼록 껍질의 측도가 헤론의 식과 같다고 진술한다. 세 점이 한 직선 위에 있어도 된다. 증명은 좌표로 두 제곱을 견준다."
   - ref: mathlib4-euclidean-geometry
-    loc: "Affine.Triangle.volume_eq_sqrt_mul_sub_mul_sub_mul_sub, Mathlib/Geometry/Euclidean/Volume/Triangle.lean:79–86"
+    loc: "EuclideanGeometry.mul_sin_eq_sqrt_mul_sub_mul_sub_mul_sub, Affine.Triangle.volume_eq_sqrt_mul_sub_mul_sub_mul_sub, Mathlib/Geometry/Euclidean/Volume/Triangle.lean:56–86"
     checked: original
-    note: "삼각형의 넓이로 쓴 헤론의 공식이다."
+    note: "앞의 것은 두 변의 길이의 곱과 끼인각의 사인으로 쓴 헤론의 공식이고, 뒤의 것은 삼각형의 넓이로 쓴 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

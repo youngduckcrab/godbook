@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "8 Triangle geometry, D Angle bisectors, 8.9 Classroom exercise, 8.11 Lemma, p.61–62, 8.12, 8.13 Exercise, p.62; E The equidistant property, 8.15 Proposition, p.62–63"
+    loc: "8 Triangle geometry, D Angle bisectors, 8.9 Classroom exercise, 8.11 Lemma, p.61–62, 8.12, 8.13 Exercise, p.62; E The equidistant property, 8.15 Proposition, p.62–63; 7 Parallel lines, F Apollonian circles, 7.28 Exercise, p.57; 20 Area, H The area method, p.175"
     checked: original
-    note: "8.9 는 (1)의 (i), 8.11 은 (2)의 비, 8.12 는 외각의 이등분선에서 (2)에 짝이 되는 정리를 만들어 증명하라는 문제로 (3)에 해당하고, 8.15 는 (4)이다. 8.13 은 이등분선이 맞은편 변을 이등분하면 이등변삼각형임을 보이라는 문제로, 확인 질문 '이등분선이 맞은편 변의 중점을 지나면 삼각형은 어떤 모양인가?'와 같다. 출처는 8.11 을 꼭짓점 C 를 지나고 AB 와 평행한 직선이 이등분선과 만나는 점을 잡아 닮은 삼각형으로, 8.15 를 점을 두 직선에 대하여 반사하여 증명한다. 이 항목은 두 변의 단위 벡터의 합과 차로 계산한다."
+    note: "8.9 는 (1)의 (i), 8.11 은 (2)의 비, 8.12 는 외각의 이등분선에서 (2)에 짝이 되는 정리를 만들어 증명하라는 문제로 (3)에 해당하고, 8.15 는 (4)이다. 8.13 은 이등분선이 맞은편 변을 이등분하면 이등변삼각형임을 보이라는 문제로, 확인 질문 '이등분선이 맞은편 변의 중점을 지나면 삼각형은 어떤 모양인가?'와 같다. 출처는 8.11 을 꼭짓점 C 를 지나고 AB 와 평행한 직선이 이등분선과 만나는 점을 잡아 닮은 삼각형으로, 8.15 를 점을 두 직선에 대하여 반사하여 증명한다. 이 항목은 두 변의 단위 벡터의 합과 차로 계산한다. 20장 H 절은 8.11 을 넓이의 비로 다시 증명한다. 7.28 은 두 점까지의 거리의 비가 1 이 아닌 일정한 수인 점 전체가 원이라는 연습문제로, 반례 '거리의 비가 같지만 이등분선 위에 있지 않은 점'과 이어진다."
   - ref: planetmath-geometry
-    loc: "bisectors theorem, 51A05-BisectorsTheorem.tex:34–38; proof of bisectors theorem, 51A05-ProofOfBisectorsTheorem.tex:30–44; lengths of angle bisectors, 51M05-LengthsOfAngleBisectors.tex:47–71; angle bisector as locus, 51N20-AngleBisectorAsLocus.tex:50–67"
+    loc: "bisectors theorem, 51A05-BisectorsTheorem.tex:34–38; proof of bisectors theorem, 51A05-ProofOfBisectorsTheorem.tex:30–44; proof of bisectors theorem, 51A05-ProofOfBisectorsTheorem1.tex:30–48; lengths of angle bisectors, 51M05-LengthsOfAngleBisectors.tex:47–71; angle bisector as locus, 51N20-AngleBisectorAsLocus.tex:50–67; harmonic division, 51N20-HarmonicDivision.tex:57–59"
     checked: original
-    note: "앞의 두 항목은 (2)의 비를 두 삼각형의 넓이의 비로 증명한다. 51M05-LengthsOfAngleBisectors.tex 의 식 w_a = √(bc[(b + c)² − a²])/(b + c) 는 (5)의 첫 식에서 제곱근을 취한 것이고, 출처는 나뉜 두 삼각형에 코사인 법칙을 써서 얻는다. 51N20-AngleBisectorAsLocus.tex 는 두 직선에서 같은 거리에 있는 점의 식을 부호 둘로 적고 두 이등분선이 수직이라고 덧붙인다."
+    note: "앞의 두 항목은 (2)의 비를 두 삼각형의 넓이의 비로 증명한다. 51A05-ProofOfBisectorsTheorem1.tex 는 두 삼각형에 사인 법칙을 쓴다. 51M05-LengthsOfAngleBisectors.tex 의 식 w_a = √(bc[(b + c)² − a²])/(b + c) 는 (5)의 첫 식에서 제곱근을 취한 것이고, 출처는 나뉜 두 삼각형에 코사인 법칙을 써서 얻는다. 51N20-AngleBisectorAsLocus.tex 는 두 직선에서 같은 거리에 있는 점의 식을 부호 둘로 적고 두 이등분선이 수직이라고 덧붙인다. 51N20-HarmonicDivision.tex 는 각과 그 외각의 이등분선이 맞은편 변을 이웃한 두 변의 비로 안과 밖에서 나눈다는 것을 정리로 적고 증명은 적지 않는다. (2)와 (3)의 비이다."
   - ref: mathlib4-euclidean-geometry
     loc: "dist_orthogonalProjection_eq_iff_angle_eq, dist_orthogonalProjection_line_eq_iff_two_zsmul_oangle_eq, Mathlib/Geometry/Euclidean/Angle/Bisector.lean:72, 335"
     checked: original

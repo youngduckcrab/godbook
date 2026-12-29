@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "주어진 것을 ASA, SSS, SAS, SSA 의 네 경우로 나누어 나머지를 셈하는 식을 적는다. SSA 에서는 sin β = b sin α/a 가 1 보다 크면 삼각형이 없고, 1 보다 작으면 β 의 두 값 β₁ < β₂ = 180° − β₁ 가운데 β₁ > α 이면 삼각형이 둘이고 β₁ ⩽ α 이면 하나라고 적는다. 이 항목은 β 대신 c 의 이차방정식의 양의 근을 세고, 근이 없거나 겹치는 경우까지 함께 가른다. SSA 항목은 끼이지 않은 각이 직각이거나 둔각이면 합동이 정해진다고 증명 없이 적는다."
   - ref: planetmath-geometry
-    loc: "sine of angle of triangle, 51M04-SineOfAngleOfTriangle.tex:45–65"
+    loc: "sine of angle of triangle, 51M04-SineOfAngleOfTriangle.tex:45–65; proof of Mollweide's equations, 51-00-ProofOfMollweidesEquations.tex:47–52"
     checked: original
-    note: "코사인 법칙과 반각 공식으로 sin(α/2) 를 세 변의 길이로 적는다. (5)의 둘째 식을 s 없이 적은 것이다. 같은 자리에서 sin α 를 네 인수의 곱의 제곱근으로 적으며, (1)의 y 의 식과 같은 계산이다."
+    note: "앞의 항목은 코사인 법칙과 반각 공식으로 sin(α/2) 를 세 변의 길이로 적는다. (5)의 둘째 식을 s 없이 적은 것이다. 같은 자리에서 sin α 를 네 인수의 곱의 제곱근으로 적으며, (1)의 y 의 식과 같은 계산이다. 뒤의 항목은 반둘레 s 로 쓴 반각의 식 둘을 증명 없이 쓴다. sin(α/2) 의 식은 (5)의 둘째 식이고, cos(β/2) 로 적힌 √(s(s − a)/(bc)) 는 (5)의 첫 식의 cos(α/2) 의 값이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

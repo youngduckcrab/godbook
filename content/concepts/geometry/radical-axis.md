@@ -14,6 +14,14 @@ sources:
     loc: "chordal, 51M99-Chordal.tex:42–50"
     checked: original
     note: "출처는 두 방멱의 식을 같다고 두어 일차식을 얻고 그 자취가 중심선에 수직인 직선이라고 적으며, 이 직선을 chordal 또는 radical axis 라 부른다. 49행의 식에 있는 (x_2-x_2)x 는 (x_2-x_1)x 의 오식이다. 중심이 같은 경우는 말하지 않는다."
+  - ref: petrunin-euclidean-plane
+    loc: "7 Parallel lines, E The method of coordinates, 7.26 Exercise, p.56"
+    checked: original
+    note: "두 점의 수직이등분선을 좌표의 일차식으로 적으라는 연습문제이다. 두 점을 중심으로 하고 반지름이 같은 두 원에서 (1)의 식이 이 식이 된다."
+  - ref: kurnosenko-apollonius
+    loc: "근축의 식과 식 (11), p.4"
+    checked: original
+    note: "두 원의 근축(radical axis)의 식을 적고, 세 원의 근심(radical center)을 보통은 세 방멱이 같은 점으로 정의한다고 적은 뒤, 원에 직선이 섞여도 되도록 두 근축이 만나는 점으로 정하여 좌표를 행렬식의 비로 적는다. (5)의 (i)의 점이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

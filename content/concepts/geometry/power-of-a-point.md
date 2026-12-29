@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 할선 위의 두 선분의 길이의 곱이 할선의 방향과 상관없다는 정리로 시작해 원주각과 닮은 삼각형으로 증명하고, 그 곱을 방멱이라 부른다. 이어서 점이 안쪽에 있을 때 음수로 바꾸면 안과 밖에서 같은 식이 된다고 적는다. 이 항목은 그 식을 정의로 삼는다."
   - ref: petrunin-euclidean-plane
-    loc: "9 Inscribed angles, C Points on a circle, 9.3 Exercise, p.67"
+    loc: "9 Inscribed angles, B Inscribed angles, 9.3 Exercise, p.67"
     checked: original
-    note: "(c)는 할선 위의 두 거리의 곱이 |OP² − r²| 이라는 연습문제이다. 출처는 OP² − r² 을 power 라 부른다고 적는다."
+    note: "(b)는 두 할선이 만드는 두 삼각형이 닮았다는 것이고, (c)는 할선 위의 두 거리의 곱이 |OP² − r²| 이라는 연습문제이다. 출처는 OP² − r² 을 power 라 부른다고 적는다."
   - ref: planetmath-geometry
     loc: "orthogonal circles, 51N20-OrthogonalCircles.tex:68"
     checked: original

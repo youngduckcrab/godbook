@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: planetmath-geometry
-    loc: "sines law, 51-00-SinesLaw.tex:35–37; sines law proof, 51-00-SinesLawProof.tex:37–50; proof of sines law, 51-00-SinesLawProof1.tex:67–101"
+    loc: "sines law, 51-00-SinesLaw.tex:35–37; sines law proof, 51-00-SinesLawProof.tex:37–50; sines law proof, 51-00-SinesLawProof1.tex:67–101; triangle, 51-00-Triangle.tex:90–92"
     checked: original
-    note: "출처의 진술은 세 비가 같다는 것에 더해 그 값이 외접원의 지름 2R 이라는 것까지 담는다. 이 항목은 그 값을 abc/(2|sa(A, B, C)|)로 적는다. 51-00-SinesLawProof.tex 는 외접원의 지름을 한 변으로 하는 직각삼각형을 그려 증명하고, 51-00-SinesLawProof1.tex 는 한 꼭짓점의 높이 y 를 b sin A 와 a sin B 두 가지로 적어 비가 같다는 것을 보인다. 뒤의 것이 (3)의 두 식에 해당한다."
+    note: "출처의 진술은 세 비가 같다는 것에 더해 그 값이 외접원의 지름 2R 이라는 것까지 담는다. 이 항목은 그 값을 abc/(2|sa(A, B, C)|)로 적는다. 51-00-SinesLawProof.tex 는 외접원의 지름을 한 변으로 하는 직각삼각형을 그려 증명하고, 51-00-SinesLawProof1.tex 는 한 꼭짓점의 높이 y 를 b sin A 와 a sin B 두 가지로 적어 비가 같다는 것을 보인다. 뒤의 것이 (3)의 두 식에 해당한다. triangle 항목은 넓이를 두 변과 끼인각의 사인으로 쓴 세 식과 abc/(4R)을 증명 없이 나란히 적으며, 앞의 것이 (1)이다."
   - ref: planetmath-geometry
-    loc: "bisectors theorem, 51A05-BisectorsTheorem.tex:42–49; proof of bisectors theorem, 51A05-ProofOfBisectorsTheorem.tex:30–44; triangle solving, 51-00-TriangleSolving.tex:49–51"
+    loc: "bisectors theorem, 51A05-BisectorsTheorem.tex:42–49; proof of bisectors theorem, 51A05-ProofOfBisectorsTheorem.tex:30–44; proof of bisectors theorem, 51A05-ProofOfBisectorsTheorem1.tex:30–48; triangle solving, 51-00-TriangleSolving.tex:49–51"
     checked: original
-    note: "앞의 두 항목은 (5)를 각의 이등분선 정리의 일반화로 진술하고, 두 삼각형의 넓이의 비를 두 가지로 적어 증명한다. 이 항목의 증명과 같은 생각이다. 출처는 점이 선분 밖에 있을 때도 비에 부호를 붙이고 각을 방향 있는 각으로 보면 성립한다고 적는다. triangle solving 항목의 ASA 경우가 (4)의 두 식이다."
+    note: "앞의 두 항목은 (5)를 각의 이등분선 정리의 일반화로 진술하고, 두 삼각형의 넓이의 비를 두 가지로 적어 증명한다. 이 항목의 증명과 같은 생각이다. 51A05-ProofOfBisectorsTheorem1.tex 는 같은 식을 나뉜 두 삼각형에 사인 법칙을 써서 증명한다. 출처는 점이 선분 밖에 있을 때도 비에 부호를 붙이고 각을 방향 있는 각으로 보면 성립한다고 적는다. triangle solving 항목의 ASA 경우가 (4)의 두 식이다."
   - ref: mathlib4-euclidean-geometry
     loc: "law_sin, sin_angle_div_dist_eq_sin_angle_div_dist, dist_eq_dist_mul_sin_angle_div_sin_angle, Mathlib/Geometry/Euclidean/Triangle.lean:254–273"
     checked: original

@@ -17,11 +17,11 @@ sources:
   - ref: petrunin-euclidean-plane
     loc: "9 Inscribed angles, C Points on a circle, 9.14 Corollary, p.68, 9.15 Exercise, p.68; E Arcs of circlines, 9.26 Proposition, p.71; 18 Complex coordinates, 18.5 Theorem, p.150"
     checked: original
-    note: "9.14 는 부호 있는 각의 두 배로 쓴 네 점의 판정이고, 9.26 은 각의 합이 π 인 경우가 네 점이 원 위에 이 순서로 놓인 경우라는 명제이다. (5)와 (6)에 해당한다. 18.5 는 교차비가 실수라는 판정으로 (3)과 같은 내용이다. 9.15 는 두 수선의 발과 두 꼭짓점이 한 원 위에 있다는 연습문제로 마지막 예시의 내용이다."
+    note: "9.14 는 부호 있는 각의 두 배로 쓴 네 점의 판정이고, 9.26 은 각의 합이 π 인 경우가 네 점이 원 위에 이 순서로 놓인 경우라는 명제이다. (5)와 (6)에 해당한다. 18.5 는 교차비가 실수라는 판정으로 (3)과 같은 내용이다. 9.15 는 두 수선의 발과 두 꼭짓점이 한 원 위에 있다는 연습문제로 예시 '꼭짓점 둘과 수선의 발 둘'의 내용이다."
   - ref: planetmath-geometry
-    loc: "concyclic, 51-00-Concyclic.tex:36–44; circumcircle, 51-00-Circumcircle.tex:40–66"
+    loc: "concyclic, 51-00-Concyclic.tex:36–44; circumcircle, 51-00-Circumcircle.tex:40–66; circle, 51-00-Circle.tex:113–194"
     checked: original
-    note: "앞의 항목은 네 점의 판정을 ∠CAD = ∠CBD 라는 조건 하나로 적는데 A 와 B 가 직선 CD 의 어느 쪽에 있는지를 말하지 않는다. (4)는 쪽을 나누어 진술한다. 뒤의 항목은 세 수직이등분선으로 세 꼭짓점을 지나는 원을 만들고, 직사각형이 아닌 평행사변형의 네 꼭짓점을 지나는 원은 없다고 적는다."
+    note: "첫 항목은 네 점의 판정을 ∠CAD = ∠CBD 라는 조건 하나로 적는데 A 와 B 가 직선 CD 의 어느 쪽에 있는지를 말하지 않는다. (4)는 쪽을 나누어 진술한다. 둘째 항목은 세 수직이등분선으로 세 꼭짓점을 지나는 원을 만들고, 직사각형이 아닌 평행사변형의 네 꼭짓점을 지나는 원은 없다고 적는다. 셋째 항목은 세 점의 좌표를 원의 식에 넣은 세 일차방정식을 크라메르 공식으로 풀어 세 점을 지나는 원의 식을 얻는다. (1)의 중심의 식과 같은 목적의 셈이다."
   - ref: planetmath-geometry
     loc: "opposing angles in a cyclic quadrilateral are supplementary, 51M04-OpposingAnglesInACyclicQuadrilateralAreSupplementary.tex:43–84; cyclic quadrilateral, 51-00-CyclicQuadrilateral.tex:35–41; angle of view of a line segment, 51M04-AngleOfViewOfALineSegment.tex:53–80"
     checked: original

@@ -13,15 +13,15 @@ sources:
   - ref: petrunin-euclidean-plane
     loc: "5 Perpendicular lines, G Circles, p.42, 5.17 Exercise, p.42, 5.20 Lemma, p.42–43, 5.22 Lemma, p.43, 5.25 Exercise, p.43"
     checked: original
-    note: "원의 안쪽과 바깥쪽, 현, 지름은 p.42 의 정의이고, 할선과 접선은 p.43 이 만나는 점이 둘인지 하나인지로 정의한다. 5.17 은 (3)의 (ii)의 앞 문장이고, 5.20 은 직선과 원이 많아야 두 점에서 만난다는 보조정리로 출처는 두 현의 수직이등분선이 같은 점을 지난다는 모순으로 증명한다. 5.22 는 접선과 반지름의 수직인 (2)이다. 5.25 는 주어진 점을 지나는 접선의 작도 문제로 (6)과 이어진다. 이 항목은 이 사실들을 만나는 점의 식 (1)에서 얻는다."
+    note: "원의 안쪽과 바깥쪽, 현, 지름은 p.42 의 정의이고, 할선과 접선은 p.43 이 만나는 점이 둘인지 하나인지로 정의한다. 5.17 은 (3)의 (ii)의 앞 문장이고, 5.20 은 직선과 원이 많아야 두 점에서 만난다는 보조정리이다. 출처는 세 점 A, B, C 에서 만난다면 두 현 AB, BC 의 수직이등분선이 서로 다르면서 모두 중심을 지나므로, 한 점에서 직선에 그은 수선이 하나라는 정리에 어긋난다는 것으로 증명한다. 5.22 는 접선과 반지름의 수직인 (2)이다. 5.25 는 주어진 점을 지나는 접선의 작도 문제로 (6)과 이어진다. 이 항목은 이 사실들을 만나는 점의 식 (1)에서 얻는다."
   - ref: petrunin-euclidean-plane
     loc: "9 Inscribed angles, C Points on a circle, 9.9 Exercise, p.68, 9.13 Exercise, p.68"
     checked: original
-    note: "9.9 는 선분 OP 를 지름으로 하는 원이 처음 원과 만나는 점 X 에서 직선 PX 가 접선이라는 연습문제로, 마지막 확인 질문의 내용이다. 9.13 은 두 접선과 할선 하나에서 접점 둘과 현의 중점, 바깥의 점이 한 원 위에 있다는 연습문제이다."
+    note: "9.9 는 선분 OP 를 지름으로 하는 원이 처음 원과 만나는 점 X 에서 직선 PX 가 접선이라는 연습문제로, 확인 질문 '$P$가 바깥쪽의 점일 때, $P$와 $M$의 중점을 중심으로 하고 $M$을 지나는 원은 $\\Gamma$와 어디에서 만나는가?'의 내용이다. 9.13 은 두 접선과 할선 하나에서 접점 둘과 현의 중점, 바깥의 점이 한 원 위에 있다는 연습문제이다."
   - ref: planetmath-geometry
-    loc: "tangent of circle, 51-00-TangentOfCircle.tex:51–58; equation of tangent of circle, 51M20-EquationOfTangentOfCircle.tex:48–65; construction of tangent, 51M15-ConstructionOfTangent.tex:53–55"
+    loc: "tangent of circle, 51-00-TangentOfCircle.tex:51–58; equation of tangent of circle, 51M20-EquationOfTangentOfCircle.tex:48–65; construction of tangent, 51M15-ConstructionOfTangent.tex:53–55; construct the center of a given circle, 51M15-ConstructTheCenterOfAGivenCircle.tex:46–108"
     checked: original
-    note: "첫 항목은 접선의 세 가지 특징(거리가 반지름, 접점에서 반지름에 수직, 만나는 점이 하나)을 증명 없이 나란히 적는다. (1)과 (2)가 이 셋이 같은 말임을 보인다. 둘째 항목은 중심이 원점일 때의 접선의 식과, 같은 식이 두 접점을 지나는 직선의 식도 된다는 것을 적는다. (2)와 (6)의 (iii)의 식이다. 셋째 항목은 선분 OP 를 지름으로 하는 원으로 접선을 작도한다."
+    note: "첫 항목은 접선의 세 가지 특징(거리가 반지름, 접점에서 반지름에 수직, 만나는 점이 하나)을 증명 없이 나란히 적는다. (1)과 (2)가 이 셋이 같은 말임을 보인다. 둘째 항목은 중심이 원점일 때의 접선의 식과, 같은 식이 두 접점을 지나는 직선의 식도 된다는 것을 적는다. (2)와 (6)의 (iii)의 식이다. 셋째 항목은 선분 OP 를 지름으로 하는 원으로 접선을 작도한다. 넷째 항목은 유클리드 원론 3권 명제 1 이라고 적고, 현의 수직이등분선이 중심을 지난다는 것을 합동으로 증명하여 원의 중심을 작도한다. (3)의 (i)이 이 사실이다."
   - ref: mathlib4-euclidean-geometry
     loc: "IsTangentAt.dist_eq_of_mem_of_mem, Mathlib/Geometry/Euclidean/Sphere/Tangent.lean:109; dist_orthogonalProjection_eq_radius_iff_isTangent, Mathlib/Geometry/Euclidean/Sphere/Tangent.lean:193"
     checked: original

@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, complex-field, mod
 proof: full
 sources:
   - ref: planetmath-geometry
-    loc: "Brahmagupta's formula, 51-00-BrahmaguptasFormula.tex:38–42; proof of Brahmagupta's formula, 51-00-ProofOfBrahmaguptasFormula.tex:40–67; cyclic quadrilateral, 51-00-CyclicQuadrilateral.tex:45"
+    loc: "Brahmagupta's formula, 51-00-BrahmaguptasFormula.tex:38–42; proof of Brahmagupta's formula, 51-00-ProofOfBrahmaguptasFormula.tex:40–67; cyclic quadrilateral, 51-00-CyclicQuadrilateral.tex:45; area of a quadrilateral, 51N20-AreaOfAQuadrilateral.tex:41–48; proof of area of a quadrilateral, 51N20-ProofOfAreaOfAQuadrilateral.tex:50–122"
     checked: original
-    note: "출처는 원에 내접하는 사각형의 넓이를 대각선으로 나눈 두 삼각형의 합으로 적고, 대각선의 길이를 코사인 법칙으로 두 번 써서 공식을 얻는다. (2)의 증명은 같은 계산을 각의 합이 π 라는 가정 없이 한 것이다. 셋째 항목은 네 변이 주어진 사각형 가운데 원에 내접하는 것의 넓이가 가장 크다고 증명 없이 적는다. (2)의 부등식에서 나온다."
+    note: "출처는 원에 내접하는 사각형의 넓이를 대각선으로 나눈 두 삼각형의 합으로 적고, 대각선의 길이를 코사인 법칙으로 두 번 써서 공식을 얻는다. (2)의 증명은 같은 계산을 각의 합이 π 라는 가정 없이 한 것이다. 셋째 항목은 네 변이 주어진 사각형 가운데 원에 내접하는 것의 넓이가 가장 크다고 증명 없이 적는다. (2)의 부등식에서 나온다. 넷째 항목은 (2)의 넓이의 식을 마주 보는 두 각의 합의 절반의 코사인으로 적고, 한 변의 길이를 0 으로 보내면 헤론 공식이 된다고 덧붙인다. 확인 질문 '(2)의 식에서 $D$가 $A$로 다가가 $d$가 $0$에 가까워지면 어떤 공식이 보이는가?'와 같은 관찰이다. 다섯째 항목이 그 식의 증명이다."
   - ref: petrunin-euclidean-plane
     loc: "9 Inscribed angles, C Points on a circle, 9.15 Exercise, p.68"
     checked: original

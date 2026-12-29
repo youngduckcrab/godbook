@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, complex-field, com
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "9 Inscribed angles, A Angle between a tangent line and a chord, 9.1 Theorem, p.65, B Inscribed angles, 9.2 Theorem, p.66, C Points on a circle, 9.8 Corollary, p.67"
+    loc: "9 Inscribed angles, A Angle between a tangent line and a chord, 9.1 Theorem, p.65, B Inscribed angles, 9.2 Theorem, p.66, C Points on a circle, 9.8 Corollary, p.67, 9.10 Exercise, p.68, E Arcs of circlines, 9.23 Proposition, p.71"
     checked: original
-    note: "출처의 각은 부호가 있고 2π 의 정수배만큼의 차이를 무시한다. 9.2 는 (1)의 (ii)와 그 역으로, 출처는 접선과 현의 각 9.1 을 두 번 더해 증명한다. 9.1 은 (5)에 해당하고, 출처는 중심각의 절반이라는 꼴로 적는다. 9.8 은 (4)에서 점이 원 위에 있는 경우이다. 이 항목은 단위원에서 켤레가 역수라는 것으로 (1)과 (5)를 한 번에 셈한다."
+    note: "출처의 각은 부호가 있고 2π 의 정수배만큼의 차이를 무시한다. 9.2 는 (1)의 (ii)와 그 역으로, 출처는 접선과 현의 각 9.1 을 두 번 쓴 두 식을 빼서 증명한다. 9.1 은 (5)에 해당하고, 출처는 중심각의 절반이라는 꼴로 적는다. 9.8 은 (4)에서 점이 원 위에 있는 경우이고, 9.10 은 지름의 끝과 원의 다른 점을 이은 두 직선이 수직이라는 같은 내용의 연습문제이다. 9.23 은 점이 놓인 호에 따라 원주각이 같거나 π 만큼 다르다는 명제로 (3)에 해당한다. 이 항목은 단위원에서 켤레가 역수라는 것으로 (1)과 (5)를 한 번에 셈한다."
   - ref: planetmath-geometry
     loc: "circumferential angle is half the corresponding central angle, 51M04-CircumferentialAngleIsHalfTheCorrespondingCentralAngle.tex:49–162"
     checked: original
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "지름을 본 각이 직각이라는 정리이고, 셋째 항목은 두 벡터의 내적을 펼쳐 증명한다. (4)의 식은 그 계산을 원 위에 있지 않은 점까지 한 것이다."
   - ref: mathlib4-euclidean-geometry
-    loc: "oangle_center_eq_two_zsmul_oangle, Mathlib/Geometry/Euclidean/Angle/Sphere.lean:195; angle_center_eq_two_mul_angle_of_two_mul_angle_le_pi, Mathlib/Geometry/Euclidean/Angle/Sphere.lean:207; angle_center_eq_two_pi_sub_two_mul_angle_of_pi_le_two_mul_angle, Mathlib/Geometry/Euclidean/Angle/Sphere.lean:220; two_zsmul_oangle_tangent_eq, Mathlib/Geometry/Euclidean/Angle/Sphere.lean:305"
+    loc: "oangle_center_eq_two_zsmul_oangle, Mathlib/Geometry/Euclidean/Angle/Sphere.lean:195; angle_center_eq_two_mul_angle_of_two_mul_angle_le_pi, Mathlib/Geometry/Euclidean/Angle/Sphere.lean:207; angle_center_eq_two_pi_sub_two_mul_angle_of_pi_le_two_mul_angle, Mathlib/Geometry/Euclidean/Angle/Sphere.lean:220; two_zsmul_oangle_tangent_eq, Mathlib/Geometry/Euclidean/Angle/Sphere.lean:305; two_zsmul_oangle_eq, Mathlib/Geometry/Euclidean/Angle/Sphere.lean:245; angle_eq_pi_div_two_iff_mem_sphere_ofDiameter, Mathlib/Geometry/Euclidean/Angle/Sphere.lean:99"
     checked: original
-    note: "차례로 (1)의 (ii), (2)의 두 식, (5)의 두 배 꼴에 해당한다. 가운데 두 정리는 점이 놓인 쪽 대신 각의 두 배가 π 이하인지 이상인지로 경우를 나눈다."
+    note: "앞의 넷은 차례로 (1)의 (ii), (2)의 두 식, (5)의 두 배 꼴에 해당한다. (2)의 두 식인 정리는 점이 놓인 쪽 대신 각의 두 배가 π 이하인지 이상인지로 경우를 나눈다. two_zsmul_oangle_eq 는 (3)을 방향각의 두 배로 적은 것이고, 마지막 정리는 (4)에서 직각인 경우의 동치이다."
   - ref: hol-light-plane-geometry
     loc: "THALES, 100/thales.ml:71"
     checked: original

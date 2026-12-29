@@ -11,17 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, modulus-of-complex
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "7 Parallel lines, B The transversal property, 7.11, 7.12 Exercise, p.53; 6 Similar triangles, A Similarity conditions, 6.3 Exercise, p.45"
+    loc: "7 Parallel lines, B The transversal property, 7.11, 7.12 Exercise, p.53; 6 Similar triangles, A Similarity conditions, 6.3 Exercise, p.45; 8 Triangle geometry, C Medians and centroid, 8.7 Exercise, p.60"
     checked: original
-    note: "7.11 은 두 꼭짓점 A, B 사이의 점 P 를 지나고 AC 와 평행한 직선이 변 BC 와 만나며 생긴 작은 삼각형이 처음 삼각형과 닮았다는 것, 따라서 AB/PB = CB/QB 라는 것을 보이라는 연습문제이다. (2)와 같은 내용이다. 7.12 는 자와 컴퍼스로 선분을 삼등분하라는 문제이고, 예시 '선분을 셋으로 똑같이 나누기'의 계산이 그 바탕이다. 6.3 은 세 변의 중점이 이루는 삼각형에 관한 문제로 (4)와 이어진다."
+    note: "7.11 은 두 꼭짓점 A, B 사이의 점 P 를 지나고 AC 와 평행한 직선이 변 BC 와 만나며 생긴 작은 삼각형이 처음 삼각형과 닮았다는 것, 따라서 AB/PB = CB/QB 라는 것을 보이라는 연습문제이다. (2)와 같은 내용이다. 7.12 는 자와 컴퍼스로 선분을 삼등분하라는 문제이고, 예시 '선분을 셋으로 똑같이 나누기'의 계산이 그 바탕이다. 6.3 은 세 변의 중점이 이루는 삼각형에 관한 문제로 (4)와 이어진다. 8.7 은 네 변의 중점이 평행사변형을 이룬다는 연습문제이고, (4)의 앞 문장을 대각선으로 나뉜 두 삼각형에 쓰면 나온다."
   - ref: planetmath-geometry
-    loc: "intercept theorem, 51-01-InterceptTheorem.tex:51–67; triangle mid-segment theorem, 51M04-TriangleMidsegmentTheorem.tex:55–77"
+    loc: "intercept theorem, 51-01-InterceptTheorem.tex:51–67; triangle mid-segment theorem, 51M04-TriangleMidsegmentTheorem.tex:55–79"
     checked: original
-    note: "앞의 항목은 만나는 두 직선을 평행선들이 자를 때 대응하는 선분의 비가 같다고 진술하고, 높이가 같은 삼각형의 넓이의 비가 밑변의 비라는 것으로 증명한다. 뒤의 항목은 (4)의 앞 문장을 벡터 계산으로 증명하며, 이 항목의 계산과 같다."
+    note: "앞의 항목은 만나는 두 직선을 평행선들이 자를 때 대응하는 선분의 비가 같다고 진술하고, 높이가 같은 삼각형의 넓이의 비가 밑변의 비라는 것으로 증명한다. 뒤의 항목은 (4)의 앞 문장을 벡터 계산으로 증명하며, 이 항목의 계산과 같다. 덧붙인 말에서 볼록 사각형의 네 변의 중점이 평행사변형을 이룬다는 따름을 적는다."
   - ref: planetmath-geometry
-    loc: "trapezoid, 51-00-Trapezoid.tex:38–81; median of trapezoid, 51M04-MedianOfTrapezoid.tex:52–65"
+    loc: "trapezoid, 51-00-Trapezoid.tex:38–81; median of trapezoid, 51M04-MedianOfTrapezoid.tex:52–65; n-section of line segment with compass and straightedge, 51F99-NsectionOfLineSegmentWithCompassAndStraightedge.tex:48–77; construction of fourth proportional, 51M15-ConstructionOfFourthProportional.tex:50–54"
     checked: original
-    note: "앞의 항목은 적어도 한 쌍의 마주 보는 변이 평행한 사각형을 사다리꼴이라 하고, 정확히 한 쌍이어야 한다는 관례도 있다고 적는다. 뒤의 항목은 두 옆변의 중점을 잇는 선분이 밑변과 평행하고 길이가 평균이라는 것, 곧 (5)의 (i)를 벡터로 증명하며 이 항목의 계산과 같다."
+    note: "첫 항목은 적어도 한 쌍의 마주 보는 변이 평행한 사각형을 사다리꼴이라 하고, 정확히 한 쌍이어야 한다는 관례도 있다고 적는다. 둘째 항목은 두 옆변의 중점을 잇는 선분이 밑변과 평행하고 길이가 평균이라는 것, 곧 (5)의 (i)을 벡터로 증명하며 이 항목의 계산과 같다. 출처의 진술은 두 legs 의 평균이라고 적지만 증명은 평행한 두 밑변의 평균을 얻는다. 셋째 항목은 선분을 n 등분하는 작도를 적고 n = 3 인 경우를 닮은 삼각형으로 증명한다. 예시 '선분을 셋으로 똑같이 나누기'와 같은 그림이다. 넷째 항목은 a : b = c : x 인 x 를 평행선으로 작도하고 근거로 intercept theorem 을 든다. (2)의 비를 쓰는 작도이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

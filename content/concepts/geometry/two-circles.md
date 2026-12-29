@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "3 Half-planes, E Triangle with given sides, 3.21 Exercise, p.30; 5 Perpendicular lines, G Circles, 5.18 Exercise, p.42, 5.21 Exercise, p.43, 5.23 Exercise, p.43, 5.24 Exercise, p.43"
+    loc: "3 Half-planes, E Triangle with given sides, 3.18 Theorem, p.29, 3.21 Exercise, p.30; 5 Perpendicular lines, G Circles, 5.18 Exercise, p.42, 5.21 Exercise, p.43, 5.23 Exercise, p.43, 5.24 Exercise, p.43"
     checked: original
-    note: "3.21 은 두 원이 만나는 것과 |r₁ − r₂| ≤ d ≤ r₁ + r₂ 의 동치로 (1)에 들어 있다. 5.18 은 (4), 5.21 은 많아야 두 점이라는 (3), 5.23 은 접한다는 말의 세 가지 조건으로 (1)과 (5)에 나누어 있다. 5.24 는 두 점을 함께 지나는 세 원의 중심이 한 직선 위에 있다는 연습문제로 (4)에서 나온다. 출처는 원이 자기 자신에 모든 점에서 접한다고도 친다. 이 항목에서 접하는 두 원은 정확히 한 점에서 만나는 서로 다른 두 원이다."
+    note: "3.21 은 두 원이 만나는 것과 |r₁ − r₂| ≤ d ≤ r₁ + r₂ 의 동치로 (1)에 들어 있다. 3.18 은 세 변의 길이가 주어진 삼각형이 있다는 정리로, 확인 질문 '양수 $a$, $b$, $c$를 세 변의 길이로 갖는 삼각형은 언제 있는가?'와 이어진다. 출처의 삼각형은 한 직선 위의 세 점도 포함한다. 5.18 은 (4), 5.21 은 많아야 두 점이라는 (3), 5.23 은 접한다는 말의 세 가지 조건으로 (1)과 (5)에 나누어 있다. 5.24 는 두 점을 함께 지나는 세 원의 중심이 한 직선 위에 있다는 연습문제로 (4)에서 나온다. 출처는 원이 자기 자신에 모든 점에서 접한다고도 친다. 이 항목에서 접하는 두 원은 정확히 한 점에서 만나는 서로 다른 두 원이다."
   - ref: mathlib4-euclidean-geometry
     loc: "eq_of_mem_sphere_of_mem_sphere_of_finrank_eq_two, Mathlib/Geometry/Euclidean/Sphere/Basic.lean:507"
     checked: original

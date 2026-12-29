@@ -11,21 +11,21 @@ requires: [real-number-arithmetic, order-properties-of-reals, equivalence-relati
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "6 Similar triangles, A Similarity conditions, 6.2 Similarity conditions, 6.3, 6.4 Exercise, p.45"
+    loc: "6 Similar triangles, 닮은 삼각형의 정의, p.44, A Similarity conditions, 6.2 Similarity conditions, 6.3, 6.4 Exercise, p.45"
     checked: original
-    note: "출처는 두 삼각형이 닮았다는 것을 대응하는 변의 비가 같고 대응하는 각이 부호를 빼고 같은 것으로 정의하고, SAS, AA, SSS 를 합동 조건과 공리 하나(Axiom V)로 증명한다. (2)–(4)가 이 세 조건이다. 한 삼각형을 다른 삼각형의 크기로 늘여 놓고 합동 조건을 쓰는 순서는 이 항목의 증명과 같다. 6.3 은 세 변의 중점이 이루는 삼각형이 처음 삼각형과 닮았음을 보이고 비를 구하라는 문제이며, 예시 '세 변의 중점이 이루는 삼각형'과 같다."
+    note: "출처는 두 삼각형이 닮았다는 것을 대응하는 변의 비가 같고 대응하는 각이 부호를 빼고 같은 것으로 정의하고, SAS, AA, SSS 를 합동 조건과 공리 하나(Axiom V)로 증명한다. (2)–(4)가 이 세 조건이다. 한 삼각형을 다른 삼각형의 크기로 늘여 놓고 합동 조건을 쓰는 순서는 이 항목의 증명과 같다. 6.3 은 세 변의 중점이 이루는 삼각형이 처음 삼각형과 닮았음을 보이고 비를 구하라는 문제이며, 예시 '세 변의 중점이 이루는 삼각형'과 같다. 6.4 는 한 점에서 뻗은 세 반직선 위에서 거리를 k 배 한 세 점의 삼각형이 처음 삼각형과 닮았음을 보이라는 문제로, 변마다 (3)을 쓴 다음 (2)를 쓰면 나온다."
   - ref: petrunin-euclidean-plane
     loc: "18 Complex coordinates, 18.4 Exercise, p.150, 18.10 Exercise, p.151"
     checked: original
     note: "18.4 는 z = vw 일 때 0, 1, v 의 삼각형과 0, w, z 의 삼각형이 닮았다는 것으로 (5)의 특별한 경우이다. 18.10 은 닮은 삼각형 셋을 복소수의 몫이 같다는 식으로 옮겨 넷째 삼각형도 닮았음을 보이라는 문제이다."
   - ref: planetmath-geometry
-    loc: "similarity of triangles, 51F99-SimilarityOfTriangles.tex:55–63"
+    loc: "similarity of triangles, 51F99-SimilarityOfTriangles.tex:55–63; similarity in geometry, 51F99-SimilarityInGeometry.tex:55–59, 77–94"
     checked: original
-    note: "AA, SAS, SSS 의 세 정리를 진술하고, 뒤의 둘은 코사인 법칙으로 나머지 변과 각을 정하여 증명할 수 있다고 적는다."
+    note: "AA, SAS, SSS 의 세 정리를 진술하고, 뒤의 둘은 코사인 법칙으로 나머지 변과 각을 정하여 증명할 수 있다고 적는다. similarity in geometry 항목은 거리의 비가 일정한 전단사로 두 도형의 닮음을 정의하고, 대응하는 각이 같고 넓이가 k² 배라는 것과 대응하는 선분 한 쌍의 길이가 같으면 합동이라는 것을 증명 없이 적는다. (1)의 내용이다. 정삼각형이 모두 닮았다는 것을 예로 든다."
   - ref: mathlib4-euclidean-geometry
-    loc: "similar_of_angle_angle, similar_of_side_angle_side, Similar.angle_eq, Mathlib/Geometry/Euclidean/Similarity.lean:36, 77, 113"
+    loc: "similar_of_angle_angle, similar_of_side_angle_side, Similar.angle_eq, Mathlib/Geometry/Euclidean/Similarity.lean:36, 77, 113; dist_mul_of_eq_angle_of_dist_mul, Mathlib/Geometry/Euclidean/Triangle.lean:407"
     checked: original
-    note: "세 점의 닮음을 대응하는 거리가 모두 같은 양수배인 것으로 다룬다. (2)에 의해 이 항목의 정의와 같은 말이다. AA 에서는 처음 세 점이, SAS 에서는 두 세 점이 모두 한 직선 위에 있지 않다고 가정하는데, (3)은 한 직선 위에 있는 경우도 포함한다."
+    note: "세 점의 닮음을 대응하는 거리가 모두 같은 양수배인 것으로 다룬다. (2)에 의해 이 항목의 정의와 같은 말이다. AA 에서는 처음 세 점이, SAS 에서는 두 세 점이 모두 한 직선 위에 있지 않다고 가정하는데, (3)은 한 직선 위에 있는 경우도 포함한다. dist_mul_of_eq_angle_of_dist_mul 은 한 각이 같고 그 각을 끼는 두 변이 같은 수배이면 나머지 변도 같은 수배라는 정리로, 한 직선 위의 세 점도 허락한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

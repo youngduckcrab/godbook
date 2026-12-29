@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, function-compositi
 proof: full
 sources:
   - ref: petrunin-euclidean-plane
-    loc: "6 Similar triangles, A Similarity conditions, 6.4 Exercise, p.45, 6.5 Exercise, p.46"
+    loc: "6 Similar triangles, A Similarity conditions, 6.4 Exercise, p.45, 6.5 Exercise, p.46; 18 Complex coordinates, H Elementary transformations, The geometric interpretations, p.152"
     checked: original
-    note: "6.4 는 한 점 O 에서 뻗은 반직선 위에서 거리를 k 배 한 세 점의 삼각형이 처음 삼각형과 닮았다는 것으로, k 가 양수인 중심 닮음의 경우이다. 6.5 는 각을 보존하는 전단사(출처의 이름은 angle-preserving transformation)가 거리를 일정한 배로 만든다는 연습문제이다. 이 항목은 거꾸로 거리의 비가 일정하다는 것을 정의로 삼고 각이 보존된다는 것을 증명한다."
+    note: "6.4 는 한 점 O 에서 뻗은 반직선 위에서 거리를 k 배 한 세 점의 삼각형이 처음 삼각형과 닮았다는 것으로, k 가 양수인 중심 닮음의 경우이다. 6.5 는 각을 보존하는 전단사(출처의 이름은 angle-preserving transformation)가 거리를 일정한 배로 만든다는 연습문제이다. 이 항목은 거꾸로 거리의 비가 일정하다는 것을 정의로 삼고 각이 보존된다는 것을 증명한다. 18장 H 절은 0 이 아닌 복소수 w 를 곱하는 함수를 원점을 중심으로 하는 rotational homothety 라 하고, OZ′ = |w|·OZ 이고 각 ZOZ′ 이 w 의 편각이라고 적는다. (1)의 (i)에서 v = 0 인 경우이고, 예시 '돌리면서 늘이는 사상의 고정점'의 사상이 다른 점을 중심으로 이렇게 움직인다."
   - ref: planetmath-geometry
-    loc: "similarity in geometry, 51F99-SimilarityInGeometry.tex:55–59, 85–87"
+    loc: "similarity in geometry, 51F99-SimilarityInGeometry.tex:55–59, 85–87; homothetic, 51Axx-Homothetic.tex:27–57"
     checked: original
-    note: "평면이나 공간의 두 도형 사이에 거리의 비가 늘 같은 수 k 인 전단사가 있으면 두 도형이 닮았다고 정의하고, k 를 닮음비(ratio of similarity)라 한다. 대응하는 각이 같고 넓이가 k² 배가 된다는 것을 성질로 증명 없이 적는다. 이 항목의 닮음사상은 평면 전체에서 정의된 함수이다."
+    note: "평면이나 공간의 두 도형 사이에 거리의 비가 늘 같은 수 k 인 전단사가 있으면 두 도형이 닮았다고 정의하고, k 를 닮음비(ratio of similarity)라 한다. 대응하는 각이 같고 넓이가 k² 배가 된다는 것을 성질로 증명 없이 적는다. 이 항목의 닮음사상은 평면 전체에서 정의된 함수이다. homothetic 항목은 대응하는 꼭짓점을 이은 직선이 모두 한 점에서 만나는 닮은 두 다각형을 homothetic 이라 하고, 방향 있는 선분으로 잰 비를 homothety ratio 라 하여 음수도 허락한다. 비가 음수이면 대응하는 직선이 여전히 평행하고 그림이 거꾸로 보인다고, 방향이 같은 합동인 두 도형에서는 중심이 무한히 먼 점이라고 적는다. (7)의 (i)–(iii)과 이어진다. 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
