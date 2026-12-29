@@ -27,7 +27,7 @@
 | 표준편차를 바꾸어 넣은 비 | $R_n$, $D_n$, $Q_n$, $R_n'$ | `studentized-central-limit-theorem`: D_n(ω) = 0 이면 R_n(ω) = 0. Q_n 은 D_n = √V_n 인 경우. 7단원의 R_n(기록의 개수)과 다르다. D_n 은 이면체군·디리클레 핵이 아니다 |
 | 상위 α 분위수 | $z_\alpha$ | `upper-normal-quantile`: 0 < α < 1 에서 1 − Φ(z_α) = α. 복소수열 z_n 과 다르고 늘 아래첨자를 단다. 유의수준 α 의 양쪽 구간에는 z_{α/2} |
 | 근사 신뢰구간 | $\operatorname{CI}_n(\omega)$, $\operatorname{CP}_n(\omega)$ | `asymptotic-confidence-interval`(평균), `confidence-interval-for-a-proportion`(비율). **결과 ω 마다의 닫힌구간**이고 분산이 0 으로 나오면 원소 하나인 집합 |
-| 역전, 역전표, 기록 | $\operatorname{inv}(\sigma)$, $c_k(\sigma)$, $A_k$, $E_k$ | `inversion-code-of-permutation`(폴더 combinatorics): 유한 대칭군 S_n 의 치환을 **순열**이라고도 부른다. A_k = {0, …, k − 1}. c_k 는 연분수의 수렴분수·로랑 계수의 c_k 와 다르다. 조합론의 k-순열(단사)은 다른 말이다 |
+| 역전, 역전표, 기록 | $\operatorname{inv}(\sigma)$, $c_k(\sigma)$, $A_k$, $E_k$ | `inversion-code-of-permutation`(폴더 combinatorics): 유한 대칭군 S_n 의 치환을 **순열**이라고도 부른다. A_k = {0, …, k − 1}. c_k 는 연분수의 수렴분수·로랑 계수의 c_k 와 다르다. 조합론의 k-순열(단사)은 다른 말이다. 단어의 역전의 수 inv(w)(정수 분할과 q-급수 `q-binomials-and-inversions`)는 글자 1, 2 의 단어에 쓰고, 그 (4)가 순열의 역전의 수의 생성함수이다 |
 | 기록의 개수, 조화수 | $R_n(\sigma)$, $H_n$ | `normal-approximation-of-records`: H_n = Σ_{k=1}^{n} 1/k. 해석적 정수론 입문은 조화수에 기호를 두지 않는다. H_n(K; R)(호몰로지)와, `studentized-central-limit-theorem` 증명 속의 사건 H_n 과 다르다 |
 
 - 중심극한정리의 항목 안의 이름(인용하지 않는다): R_1, R_2(`taylor-remainder-minimum-bound`), τ_g(c)(`truncated-second-moment` — "자른 둘째 적률"에 기호를 두지 않고 다른 항목은 𝔼(X²χ_{\{\|X\|>c\}}) 꼴을 그대로 쓴다), β_{n,p}(`lyapunov-central-limit-theorem`), λ(c)(`law-of-large-numbers-with-finite-mean`), 오차 e(`sample-size-examples` — 자연로그의 밑이 아니다), K_n(`poisson-median-limit`), c = √(2π)/4 와 p, q(`stein-solution-increments`).

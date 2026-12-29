@@ -1,0 +1,9 @@
+type: "web"
+authors: ["Fabian Immler", "Yong Kiam Tan"]
+title: "The Poincaré–Bendixson Theorem (Archive of Formal Proofs)"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-afp-devel 의 master 가지, thys/Poincare_Bendixson (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2019
+url: "https://github.com/isabelle-prover/mirror-afp-devel"
+access: "open"
+license: "BSD (항목의 메타데이터와 thys/LICENSE)"
+note: "Isabelle/HOL 로 쓴 형식 증명의 원본이다. 쪽 번호가 없으므로 loc 는 정리 이름과 '<파일>.thy:<줄>'로 적는다. 진술과 이름, 증명의 길을 가리키는 데만 쓴다. 연도는 메타데이터의 날짜(2019-12-18)이다. sha256: Poincare_Bendixson.thy 1e83bfc938325e4fdec21656adbb0809f46f64608cfc5f10d4db590b5e76571d, Limit_Set.thy 868f160559a8485d64e2afabba9540c3901eea550f7fcfa970947f6614b5cddc, Periodic_Orbit.thy 14228afbdde4c65e620169dec5c1886602920b543fdc0e686ba5e32ec6457c36, Examples.thy 226d45a71b5fb7b0c4860a2de51685723d27e170c8a0c6987b1fa2123779e39e."

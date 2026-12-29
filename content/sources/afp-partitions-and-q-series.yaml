@@ -1,0 +1,9 @@
+type: web
+authors: ["Manuel Eberl", "Lukas Bulwahn"]
+title: "Archive of Formal Proofs — Pentagonal Number Theorem, Theta Functions, Rogers–Ramanujan Identities, Combinatorial q-Analogues, Euler’s Partition Theorem, Sum-of-Squares Function"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-afp-devel 의 master 가지에 있는 Isabelle 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2025
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: "BSD (거울 저장소의 metadata/entries 에 있는 여섯 항목 toml 의 license 표시)"
+note: "Isabelle/HOL 로 쓴 여섯 항목의 원본이다(항목의 날짜는 2015, 2024, 2025년이고 연도에는 마지막 것을 적었다). Euler's Partition Theorem 은 Lukas Bulwahn, 나머지 다섯은 Manuel Eberl 의 것이다. 쪽 번호가 없으므로 loc 는 정리 이름과 '<항목>/<파일>.thy:<줄>'로 적는다. 형식 증명을 옮기지 않고 진술과 이름, 증명의 길을 가리키는 데만 쓴다. sha256: Combinatorial_Q_Analogues/Q_Analogues.thy 8ffa78fa17ff1e0d56cec11a37739639d7e630ae647496c60b857fa0d6a37dbb, Combinatorial_Q_Analogues/Q_Binomial_Identities.thy 004d53d326a6810f10e53365add43282c51fe90a107ea503aa8e3adb3ff0939f, Euler_Partition/Euler_Partition.thy 95931e078bc7b8c67fdaf633e0836afde3a2da2a48c6325f7247e2375111e33d, Pentagonal_Number_Theorem/Pentagonal_Number_Theorem.thy bd6098127b5d95aa11c595648abbd60b22c1bf221edaf737b304e1856ebd2e85, Rogers_Ramanujan/Rogers_Ramanujan.thy 06264690e2460acf682c1137d310db7f6d7348a15901b753705fa095dd6d3f2f, Sum_Of_Squares_Count/Sum_Of_Squares_Count.thy bff94211f84562026432a6f010bd129f82f2491d9b2322132aaa8cbdadc7beb3, Theta_Functions/Jacobi_Triple_Product.thy 085de7e989bfda2eeeaaa0bbdfe93363c3823d8715026039294bd55f36bd1bb5."

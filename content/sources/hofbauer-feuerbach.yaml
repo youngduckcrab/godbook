@@ -1,0 +1,10 @@
+type: paper
+authors: [Franz Hofbauer]
+title: "A simple proof of Feuerbach's theorem"
+edition: arXiv:1610.03962v1
+year: 2016
+url: https://arxiv.org/abs/1610.03962
+arxiv: "1610.03962"
+access: open
+license: CC0 1.0 (arXiv 초록 쪽의 표시)
+note: "외심을 원점으로 하는 벡터로 구점원과 내접원, 방접원이 접한다는 것을 계산으로 보이는 글이다. PDF(3쪽, sha256 f76c85853831d3ca5b7285f76f5a81a4dcbea1e8c63a19bbfe150612d33d50b0)를 기준으로 삼고, 쪽은 PDF 쪽이다."

@@ -1,0 +1,9 @@
+type: "web"
+authors: ["Lawrence C. Paulson", "John Harrison", "Robert Himmelmann"]
+title: "Isabelle/HOL — HOL-Analysis 와 HOL-Complex_Analysis 의 평면 위상 (Jordan_Curve, Further_Topology, Winding_Numbers 외)"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-isabelle 의 master 가지, src/HOL/Analysis 와 src/HOL/Complex_Analysis (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: "https://github.com/isabelle-prover/mirror-isabelle"
+access: "open"
+license: "BSD 꼴의 허락 문구 (저장소의 COPYRIGHT 파일)"
+note: "Isabelle/HOL 로 쓴 형식 증명의 원본이다. 쪽 번호가 없으므로 loc 는 정리 이름과 '<파일>.thy:<줄>'로 적는다. 형식 증명을 옮기지 않고 진술과 이름, 증명의 길을 가리키는 데만 쓴다. 저자는 파일 머리의 표시(HOL Light 에서 옮긴 것이라는 말 포함)를 따랐고 파일마다 다르다. Riemann_Mapping 과 같은 다른 복소해석 파일은 출처 isabelle-hol-complex-analysis 에 있다. sha256: Jordan_Curve.thy b5a0598fb6ebb78e21eaea9eeb7566e10cddb1b716681955eba7e2fc03b17155, Further_Topology.thy 51af80391c3def62ca1faabdc023ce6de46aeb22123da3f78abc80a6073f69f9, Continuous_Extension.thy 45a3a4b37eb31e384bcbfb090ee4f1e3ac9960c8c1605fb0fcb1ecf9856aa0ea, Fashoda_Theorem.thy ac6a1408fac0d10aefe5ddbb0232d4c6b9211ca472b4f243c40dd32795fb2876, Winding_Numbers.thy 0cc426940ed8a76c1c488f3ef2dbb892016883bb6f1f14a718616ba59309095d, Cauchy_Integral_Formula.thy da5071563196cc28b591535b9972a808918a6da6c524fb495caf34421ccac09a."

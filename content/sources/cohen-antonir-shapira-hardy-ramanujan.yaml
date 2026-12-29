@@ -1,0 +1,10 @@
+type: paper
+authors: ["Asaf Cohen Antonir", "Asaf Shapira"]
+title: "An Elementary Proof of a Theorem of Hardy and Ramanujan"
+edition: "arXiv:2207.09410v1"
+year: 2022
+url: https://arxiv.org/abs/2207.09410
+arxiv: "2207.09410"
+access: open
+license: "CC BY 4.0"
+note: "10쪽 논문이다. 인쇄된 쪽 = PDF 쪽이다. 분할의 수가 아니라 다른 개수 함수 Q(n)을 다루지만, p. 2 가 분할의 수 p(n)의 초등적인 어림과 점근식의 역사를 적는다. 이 사이트는 그 역사 문장만 인용한다. 2026-12-29 에 받은 PDF 의 sha256 은 d941af144a69917e18b01c47b84a3be7826e847950aed4d36bffef5030fc8549 이다."

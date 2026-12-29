@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/GroupTheory/Nilpotent.lean, Mathlib/GroupTheory/Frattini.lean, Mathlib/GroupTheory/SchurZassenhaus.lean, Mathlib/GroupTheory/SemidirectProduct.lean, Mathlib/GroupTheory/GroupExtension/Defs.lean, Mathlib/GroupTheory/GroupAction/Iwasawa.lean, Mathlib/Order/JordanHolder.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 7afdd1c2b0348aa306e4f50d4c48e05b4b5ee5e6 의 Lean 원본"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: "Apache License 2.0 (각 파일 머리의 허락 문구)"
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 멱영군, 프라티니 부분군, 슈어–차센하우스 정리, 반직곱, 군의 확대, 이와사와 판정, 조르당–횔더 정리에 관한 파일을 묶어 등록했고, 같은 저장소의 다른 파일들은 다른 출처 항목으로 따로 등록되어 있다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. 저자는 파일 머리에 적힌 대로 Nilpotent.lean Kevin Buzzard, Ines Wright, Joachim Breitner; Frattini.lean Colva Roney-Dougal, Inna Capdeboscq, Susanna Fishel, Kim Morrison; SchurZassenhaus.lean Thomas Browning; SemidirectProduct.lean Chris Hughes; Defs.lean Yudai Yamazaki; Iwasawa.lean Antoine Chambert-Loir; JordanHolder.lean Chris Hughes 이다. sha256: GroupTheory/Nilpotent.lean 9dd436357883c9c64213fa148e8f43be205b1669bbdba7bb34ae6c2ebaaa0ed9, GroupTheory/Frattini.lean a3a853b1e6fdeb4f01c7b6d9eba84e2bb253639e07b119c4cfa8bc4ef465888a, GroupTheory/SchurZassenhaus.lean c2fc8740a5ebf9e5688d63f50e5ae3581302c8d32aae60d9b3d8e606857b24a5, GroupTheory/SemidirectProduct.lean f7a0233d684eede18c3faf33f793a4816ce2167c5f504477090dfbd7d020868b, GroupTheory/GroupExtension/Defs.lean 8e30172deffcf5bdb35e0b1c36003604bad5f1b49ee9d88cf15852c3449cdc49, GroupTheory/GroupAction/Iwasawa.lean 52df017edc404c40d5683ed155714f6ebd8d30048855f07de644c255ae1de947, Order/JordanHolder.lean 3b92eeddbc4815d7a9987f35e69863f3abbdcd0abc11e0a0fbf5f6eac0eccd75."

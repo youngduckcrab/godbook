@@ -36,6 +36,7 @@
 - 미분형식과 스토크스 정리의 이름과 구별: **그린 정리**(이 강의)와 **그린의 첫째·둘째 항등식**(`green-identities`), 이 강의의 단순 영역 위의 그린 정리와 입방체로 매개된 집합의 것(`green-theorem-from-stokes` — 서로를 포함하지 않는다)은 다르다. 곡선 위의 윗줄 \overline{γ} 는 폐포가 아니라 옮긴 1-입방체이다.
 - 게임이론 입문(`game-theory-intro.md`)의 **퍼텐셜** Φ(`potential-game`)는 전략 프로필의 집합 위의 실함수이고, grad g = F 인 퍼텐셜과 다르다.
 - 동역학계 입문(`dynamical-systems-intro.md`)의 해밀턴계는 f = (∂₂H, −∂₁H) 이고 그래디언트계는 f = −grad V 이다. 뉴턴 방정식 y″ = −W′(y) 의 퍼텐셜 W 는 여기의 퍼텐셜(grad g = F)과 부호가 반대이다. 수치해석 입문(`numerical-analysis-intro.md`)의 꺾은선 함수는 실함수이다.
+- 조르당 곡선 정리와 평면의 위상(`plane-topology.md`)과 겹치는 것: 그 강의의 **감는 수로 쓴 그린 정리**(`green-theorem-with-winding-numbers`)와 **단순 닫힌 곡선의 안쪽의 그린 정리**(`green-theorem-inside-a-simple-closed-curve`)는 이 강의의 `green-theorem`(단순 영역)과 다른 항목이다. 이 강의의 경계 곡선열과 원 곡선이 반시계 방향으로 돈다는 것은 뒤 항목의 (8)이 증명한다. 이 강의의 **꺾은선**은 곡선열이고 그 강의의 **꺾은선의 상**·**꺾은선 호**는 점의 집합이다.
 
 ## 증명되어 번호로 인용하는 것
 

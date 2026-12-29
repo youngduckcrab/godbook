@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: ["George Gasper"]
+title: "Lecture notes for an introductory minicourse on q-series"
+edition: "arXiv:math/9509223v1"
+year: 1995
+url: https://arxiv.org/abs/math/9509223
+arxiv: "math/9509223"
+access: open
+license: "arXiv 가 1991–2003 년 제출본 등에 두는 가정 허락(assumed-1991-2003). 열린 라이선스가 아니다"
+note: "q-급수의 39쪽 강의록이다. 인쇄된 쪽 = PDF 쪽이다. loc 은 '<절 번호와 제목>, (<식 번호>), p. <쪽>' 꼴로 적는다. |q| < 1, |z| < 1 인 수렴하는 급수로 쓴다(이 사이트는 형식적 멱급수로 옮긴다). 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-29 에 받은 PDF 의 sha256 은 ea5f3d8fe15dc47902f4bdf8ad630c7044e495d5c0934d247aa1a81f1be819bb 이다."

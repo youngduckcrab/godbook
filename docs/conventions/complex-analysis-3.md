@@ -14,14 +14,14 @@
 - 확장된 복소평면은 복소수 위의 사영직선 ℙ¹(ℂ) 이고(대수곡선 입문의 것) 새로 만들지 않는다. **기호 ∞ 를 점의 이름으로 쓰지 않는다**([1 : 0] 은 "ℙ¹(ℂ) 의 무한원점"). ℂ ⊆ ℙ¹(ℂ) 로 보지 않고 𝚥(z) = [z : 1] 로 옮긴다. ℝ ⊆ ℂ 로도 보지 않고 ι 로 옮긴다.
 - **∏_{n=1}^∞ 는 절대수렴할 때만 쓴다**(`infinite-product`). 부분곱이 수렴하기만 하는 것은 무한곱이라 하지 않고 극한으로 적는다. 앞 강의가 부분곱의 극한으로 적은 곱(사인, 월리스, 𝚫, 오일러 곱)과의 일치는 `infinite-product-examples` 에 있다.
 - **유리형 함수는 극에서 값을 갖지 않는다**(`meromorphic-function`). 정의역은 G − S 이고, 합과 곱은 (3)의 "극만 남기기"를 거친 것이다. ℙ¹(ℂ) 값 함수로 보지 않는다.
-- **다루지 않은 것**: 쌍정칙 함수의 경계까지의 연장(카라테오도리), 슈바르츠–크리스토펠 공식, 단일연결이 아닌 영역의 분류, 균일화 정리와 리만 곡면, 감는 수로 진술한 일반 코시 정리와 유수 정리, ℙ¹(ℂ) − U 의 연결성으로 하는 단일연결의 판정, 룽게 정리, ℂ 아닌 열린집합의 곱 정리와 미타그레플레르 정리, 정함수의 차수와 아다마르의 분해, 피카르 정리, 비버바흐 추측의 일반항(\|a_n\| ≤ n), 디리클레 문제(편미분방정식 입문에 원판·직사각형·반평면의 것이 있다). `missing-tools.md` 에 한 줄로 있다.
+- **다루지 않은 것**: 쌍정칙 함수의 경계까지의 연장(카라테오도리), 감는 수로 진술한 일반 코시 정리와 유수 정리, 여집합의 연결성으로 하는 단일연결의 판정(이 셋은 뒤의 강의 '조르당 곡선 정리와 평면의 위상' 3–5단원에 있다. 판정은 ℂ − U 의 성분으로 진술한다), 슈바르츠–크리스토펠 공식, 단일연결이 아닌 영역의 분류, 균일화 정리와 리만 곡면, 룽게 정리, ℂ 아닌 열린집합의 곱 정리와 미타그레플레르 정리, 정함수의 차수와 아다마르의 분해, 피카르 정리, 비버바흐 추측의 일반항(\|a_n\| ≤ n), 디리클레 문제(편미분방정식 입문에 원판·직사각형·반평면의 것이 있다). `missing-tools.md` 에 한 줄로 있다.
 - 주 출처 Lebl 의 *Guide to Cultivating Complex Analysis* 는 ∞ 를 점으로 쓴다. 책의 증명은 극값 함수의 길이고 그것은 출처의 말로만 적는다. Qu 는 후르비츠·몽텔·리만 사상·비탈리를 진술만 한다.
 
 ## 표기
 
 | 뜻 | 표기 | 비고 |
 |---|---|---|
-| 단위 원판, 자기동형군 | $\mathbb{D}$, $\operatorname{Bih}(G)$ | `biholomorphic-function`. 𝔻 = B(0, 1), **열린 원판만**. Bih(G) 는 G 의 쌍정칙 자기동형 전체의 군. 푸리에 급수의 디리클레 핵 D_N 과 다르다 |
+| 단위 원판, 자기동형군 | $\mathbb{D}$, $\operatorname{Bih}(G)$ | `biholomorphic-function`. 𝔻 = B(0, 1), **열린 원판만**. Bih(G) 는 G 의 쌍정칙 자기동형 전체의 군. 푸리에 급수의 디리클레 핵 D_N 과 다르다. Aut 은 체(다항식환과 체)와 군(군론 3)의 자기동형군에만 쓴다 |
 | 두 복소수 사이의 각, 방향의 비 | $\angle(v, w)$, $\operatorname{dir}(v, w) = \overline{v}w/(\lvert v\rvert\lvert w\rvert)$ | `holomorphic-functions-preserve-angles`. 각에는 방향이 없고 dir 에는 있다 |
 | 띠, 부채꼴 | $\operatorname{Strip}(\alpha, \beta)$, $\operatorname{Sect}(\alpha, \beta)$ | `elementary-biholomorphic-maps`. α < Im z < β 와 r exp(iθ)(α < θ < β). 0 은 부채꼴에 들지 않는다 |
 | 쾨베 함수, 돌린 것 | $\mathsf{k}(z) = z/(1 - z)^2$, $\mathsf{k}_\lambda(z) = z/(1 - \lambda z)^2$ | `elementary-biholomorphic-maps` (5), `bieberbach-second-coefficient`. \|λ\| = 1, 𝗄₁ = 𝗄 |
@@ -36,7 +36,7 @@
 | 국소 원시함수의 피복 | $Y_f$, $p_f$, $V(D, F)$, $\mathcal{T}_f$ | `covering-of-local-primitives`. 집합 G × ℂ 에 곱위상보다 섬세한 위상을 준 것 |
 | 1 의 n제곱근 | $\mu_n$ | `holomorphic-logarithm-and-roots` 가 복소수 강의의 기호를 쓴다. 측도 μ, 뫼비우스 함수 μ, 중복도의 함수 μ(s)(7단원)와 다르다 |
 | 빠진 점과 제곱근 걸음 | $\rho(f)$, $q(f)$, $\operatorname{step}(f)$, $f_n$, $c_n$, $\rho_n$ | `koebe-square-root-step`, `koebe-sequence`. **6단원에서만** 쓰는 이름. c_n = f_n′(p), ρ_n = ρ(f_n) |
-| 무한곱 | $\prod_{n=1}^{\infty} c_n$, $P_N$ | `infinite-product`. 절대수렴할 때만. P₀ = 1 |
+| 무한곱 | $\prod_{n=1}^{\infty} c_n$, $P_N$ | `infinite-product`. 절대수렴할 때만. P₀ = 1. 정수 분할과 q-급수의 형식적 무한곱 ∏_{i≥m}, ∏_{i∈I}(`formal-infinite-product`)은 다른 정의이고, `values-of-formal-infinite-products` (3)이 잇는다 |
 | 바이어슈트라스 기본 인수 | $\mathsf{E}_m(z) = (1 - z)\exp\bigl(\sum_{k=1}^{m} z^k/k\bigr)$ | `weierstrass-elementary-factor`. 늘 아래첨자. **아이젠슈타인 급수 𝐄_k(굵은 글자), 기댓값 𝔼 와 다르다** |
 | 크기순 | $\prec_{\mathrm{abs}}$ | `weierstrass-product-theorem`. 절댓값이 먼저, 같으면 사전식 순서 ≺_lex. "μ 만큼 되풀이한 S 의 크기순 열거". ≺_lex 는 무리수와 초월수의 것 |
 | 넓이 | $\mathsf{a}(A)$, $K_{s,r}(p)$ | `area-of-a-holomorphic-image`. ϖ^{−1}(A) 가 조르당 가측일 때만 있고 그 부피이다. K_{s,r}(p) 는 닫힌 원환 s ≤ \|z − p\| ≤ r(s = 0 이면 닫힌 원판) |
@@ -66,6 +66,7 @@
   - **슈바르츠 보조정리**(Schwarz, `schwarz-lemma`)는 코시–슈바르츠 부등식과 다르고, 급감소함수의 다른 이름인 슈바르츠 함수(Schwartz)와는 이름만 닮았다.
   - **면적 정리**(`area-theorem`)는 그린 정리로 하는 넓이 공식과 다르다. **왜곡**·**성장** 정리는 `koebe-distortion-theorem` (2), (3)이다.
   - 호모토피와 기본군 강의의 원 위에 연속 제곱근이 없다는 것과 이 강의의 `holomorphic-logarithm-and-roots` (7)은 비슷한 말이고 정의역과 증명이 다르다.
+- 유클리드 평면기하(`euclidean-geometry.md`)의 **원에 대한 반전** Inv_{M,R} 은 ℂ − {M} 위의 함수이고 켤레를 거친 뫼비우스 변환이다(`plane-geometry-and-other-courses` (6)). 그 강의는 확장된 복소평면을 두지 않으므로 직선과 원을 따로 적는다. 이 강의의 "ℙ¹(ℂ) 의 원"은 둘을 함께 부르는 말이다.
 
 ## 증명되어 번호로 인용하는 것
 

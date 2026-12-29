@@ -18,4 +18,4 @@ planned_units: []
 
 내용은 Jiří Lebl 의 *Guide to Cultivating Complex Analysis*(출처 항목 `lebl-guide-complex-analysis`)를 바탕으로 하고, 뫼비우스 변환에는 Matthias Beck, Gerald Marchesi, Dennis Pixton, Lucas Sabalka 의 *A First Course in Complex Analysis*(출처 항목 `beck-first-course-complex-analysis`)를, 마지막 단원에는 Jiakai Qu 의 단엽함수 강의록(출처 항목 `qu-univalent-functions`)과 John Erik Fornæss 의 강의록(출처 항목 `fornaess-complex-dynamics`)을, 그리고 공개된 형식 증명을 함께 봅니다. 출처와 진술이나 증명이 다른 곳은 각 항목의 출처 메모에 적습니다.
 
-이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)와 조르당 곡선 정리를 쓰지 않습니다. 그래서 리만 사상 정리는 여러 책이 하듯 극값을 이루는 함수를 고르는 대신, 다음 함수가 식으로 정해지는 반복으로 증명합니다. 쌍정칙 함수를 경계까지 넓히는 문제, 단일연결이 아닌 영역의 분류, 리만 곡면은 다루지 않습니다.
+이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)와 조르당 곡선 정리를 쓰지 않습니다. 그래서 리만 사상 정리는 여러 책이 하듯 극값을 이루는 함수를 고르는 대신, 다음 함수가 식으로 정해지는 반복으로 증명합니다. 쌍정칙 함수를 경계까지 넓히는 문제, 단일연결이 아닌 영역의 분류, 리만 곡면은 다루지 않습니다. 이 가운데 단순 닫힌 곡선의 안쪽에서 경계까지 넓히는 것은 뒤의 강의 "조르당 곡선 정리와 평면의 위상"에 있습니다.

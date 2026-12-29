@@ -1,0 +1,9 @@
+type: web
+authors: ["The mathlib community"]
+title: "mathlib4 — Mathlib/Combinatorics/Enumerative/Partition, Pentagonal"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: "Apache License 2.0 (파일 머리의 허락 문구)"
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 수의 분할, 분할의 생성함수, 글레이셔의 정리, 영 그림과의 대응, 오각수 정리를 다룬다. 쪽 번호가 없으므로 loc 는 파일 이름, 선언 이름과 줄로 적는다. 형식 증명을 옮기지 않고 정의와 진술, 증명의 길을 인용하는 데만 쓴다. sha256: Partition/Basic.lean 1515b06df4ec8da0cf6d19654aa1a89622442e9e95e1abf0bce36d9fded56975, Partition/GenFun.lean f762a2fc6b5fdf72ff541b43c2290d1807edc618c795585a3fa2fdb4898bce91, Partition/Glaisher.lean 35df4bd8dc634c0569de8ac29bc7d5bb37439a8cbe5030bce9c96d692a64c41a, Partition/YoungDiagram.lean f35894d6c22351be151e59db5fac5dedf4068a67c017af6da8b2a6a6934e647e, Pentagonal/Basic.lean f4944e2d31eba3abe88f85d5488a0d69b1c657d8c21ba55a0a67803e4117b67e, Pentagonal/EulerFunction.lean 271d3865cc066c024029821349294bf1973ef45ffc350df5c3c6a8da5ae29b1f, Pentagonal/PowerSeries.lean a7bfe329eacc3bd8b20edace6db0a8ffd2ec4d7eed55f18bb773c8a566c64ece, Pentagonal/Ring.lean ff6947471787bba1d3c0bf2320287416cacf98c429b5cebcab9f5fdc981b9c51."

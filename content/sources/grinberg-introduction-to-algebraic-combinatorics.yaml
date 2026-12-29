@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: ["Darij Grinberg"]
+title: "An Introduction to Algebraic Combinatorics"
+edition: "arXiv:2506.00738 (쪽 머리글 version 2026-11-21)"
+year: 2025
+url: https://arxiv.org/abs/2506.00738
+arxiv: "2506.00738"
+access: open
+license: "CC0 1.0"
+note: "형식적 멱급수, 수의 분할, q-이항계수, 치환, 부호 있는 합을 다루는 724쪽 교재이다. arXiv 의 라이선스 표시는 CC0 1.0 이다. 인쇄된 쪽 번호는 PDF 쪽과 같다(쪽 머리글에 'page N'). loc 은 '<절 번호와 제목>, <번호>, p. <쪽>' 꼴로 적는다. 부록 A 의 연습문제는 'Exercise A.3.4.5' 처럼 번호가 붙어 있다. 이 책의 ℕ 은 0 을 포함하고 형식적 멱급수의 부정원은 x(4.4절에서는 q)이다. 2026-12-29 에 받은 PDF 의 sha256 은 9deef6e6d37810cf7c21133fece0c54c9fb1dcbebf05ebfa594f1b726376b468 이다."
