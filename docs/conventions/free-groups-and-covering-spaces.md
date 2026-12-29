@@ -10,7 +10,7 @@
 
 | 뜻 | 표기 | 비고 |
 |---|---|---|
-| 글자, 낱말, 역글자, 역낱말 | $S^{\pm}$, $(s, \delta)$, $\operatorname{inv}(a)$, $\operatorname{inv}(w)$ | `word-and-reduced-word`. S 는 공집합이어도 된다. S^± = S × {1, −1} 의 원소가 **글자**, S^± 위의 기호열(수리논리 입문 `string-of-symbols`)이 **낱말**. inv((s, δ)) = (s, −δ). 이어 붙이기는 늘 **u ⌢ v 로 쓰고 줄이지 않는다**(uv 는 자유군의 곱). 다변수 해석학의 이어 붙이기 x ⌢ y 와 같은 기호다 |
+| 글자, 낱말, 역글자, 역낱말 | $S^{\pm}$, $(s, \delta)$, $\operatorname{inv}(a)$, $\operatorname{inv}(w)$ | `word-and-reduced-word`. S 는 공집합이어도 된다. S^± = S × {1, −1} 의 원소가 **글자**, S^± 위의 기호열(수리논리 입문 `string-of-symbols`)이 **낱말**. inv((s, δ)) = (s, −δ). 이어 붙이기는 늘 **u ⌢ v 로 쓰고 줄이지 않는다**(uv 는 자유군의 곱). 다변수 해석학의 이어 붙이기 x ⌢ y 와 같은 기호다. 오토마타와 형식언어의 글자·단어는 유한 알파벳 Σ 의 것이고 역글자가 없다. |
 | 글자 붙이기, 줄이기 | $u \odot a$, $\rho(w)$ | 같은 항목. u ⊙ a 는 u 의 끝이 inv(a) 이면 그 끝을 지우고 아니면 붙인다. ρ(w) 는 w 를 **줄인 것**. **ρ 의 다른 뜻**: `fundamental-groups-of-torus-and-klein-bottle` 의 사각형의 테두리를 도는 닫힌 연속 경로, `coverings-of-wedge-of-two-circles` 의 치환 ρ ∈ S_k, 표현론의 표현 ρ, 이산 확률·마르코프의 ρ_j |
 | 집합 위의 자유군 | $F(S)$, $\kappa_S$ | `free-group`. **F(S) 는 S 위의 줄인 낱말 전체의 집합**이고 곱은 ρ(g ⌢ h), 항등원은 빈 낱말 ε. κ_S(s) = ⟨(s, 1)⟩ : S → F(S). 뜻이 분명하면 κ_S(s) 를 s 로 쓴다. 체 F, 누적분포함수 F 와 다르다. 자유 기저를 갖는 군도 자유군이라 하지만(`free-basis-of-a-group`) F(S) 로 쓰는 것은 이 군뿐이다. κ_S 는 곡률 κ_γ, 클라인 병의 κ, 연결도 κ(G) 와 다르다 |
 | φ가 정하는 준동형 | $\widehat{\varphi}$, $F(h)$ | `universal-property-of-free-groups`. φ : S → G 에서 φ̂ : F(S) → G. h : S → T 에서 F(h) = (κ_T ∘ h)^ : F(S) → F(T). 푸리에 계수·변환의 f̂, 감는 수의 γ̂, p진 정수환 ẑ_p, 지표군 Ĝ, 보편 피복 p̂ 의 모자와 다르다 |
@@ -24,7 +24,7 @@
 | 무한 이면체군 | $\operatorname{D}_\infty$, $t_{\delta,m}$, $\tau$, $\sigma$ | `infinite-dihedral-group`: S_ℤ 의 부분군 {x ↦ δx + m}. τ = t_{1,1}(x ↦ x + 1), σ = t_{−1,0}(x ↦ −x), στσ⁻¹ = τ⁻¹. 곱은 합성(오른쪽 먼저). ∞ 는 이름의 일부다. 곧은 글자 \operatorname{D} 로 쓴다 |
 | 군의 자유곱 | $A \amalg B$, $j_A$, $j_B$ | `free-product-of-groups`. **∗ 를 쓰지 않는다**(∗ 는 경로의 이음 γ ∗ δ, 디리클레 곱). A × {1} 과 B × {2} 를 생성원으로 하는 표시로 정한 실제 군. **딸린 준동형** j_A, j_B(같은 군이면 j₁, j₂). 셋 이상의 자유곱의 기호는 없다. 포함함수 j_U, j_V(판 카펜)와 글자가 닮았다 |
 | 준동형의 자유곱 | $f \amalg g$ | 같은 항목 (6): A ⨿ B → A′ ⨿ B′. f, g 를 **합친 준동형**(A ⨿ B → G, (2))과 다르고, 합친 준동형에는 기호를 두지 않는다 |
-| 교대 열, 쪽, 교대 곱 | $L$, $\operatorname{val}(w)$ | `normal-form-in-free-products`. L 의 원소는 (a, 1)(a ≠ e_A)과 (b, 2)(b ≠ e_B)이고 둘째 성분이 **쪽**이다(책의 쪽이 아니다). 이웃한 기호의 쪽이 늘 다른 기호열이 **교대 열**. val(w) 는 A ⨿ B 에서의 **교대 곱**. G 로 옮긴 것은 "f와 g에 의한 w의 교대 곱" |
+| 교대 열, 쪽, 교대 곱 | $L$, $\operatorname{val}(w)$ | `normal-form-in-free-products`. L 의 원소는 (a, 1)(a ≠ e_A)과 (b, 2)(b ≠ e_B)이고 둘째 성분이 **쪽**이다(책의 쪽이 아니다). 이웃한 기호의 쪽이 늘 다른 기호열이 **교대 열**. val(w) 는 A ⨿ B 에서의 **교대 곱**. G 로 옮긴 것은 "f와 g에 의한 w의 교대 곱". 오토마타와 형식언어의 이진 표기의 값 val(w)와 다르다. |
 | 모듈러 군 | $SL_2(\mathbb{Z})$, $E$, $M$, $N$ | `modular-group-is-a-free-product`. SL₂(ℤ) = {A ∈ SL₂(ℝ) : 성분이 정수}. E = {I₂, −I₂}, M = (0 −1; 1 0), N = (1 −1; 1 0) 은 **그 항목 안의 이름**. **모듈러 군은 몫군 SL₂(ℤ)/E** 이고 SL₂(ℤ) 자신이 아니다. PSL₂ 를 쓰지 않는다(군론 3 의 PSL₂(F) 는 체 F 위의 SL₂(F)/{I₂, −I₂} 뿐이고 ℤ 에는 쓰지 않는다). 모듈러 형식 입문은 M 과 같은 행렬을 S 로, NM⁻¹ = (1 1; 0 1) 을 T 로 쓰고, 상반평면에 작용하는 군을 늘 "SL₂(ℤ)"라 부른다(`two-generators-of-sl2z`). N 은 정규부분군, 단체 호몰로지의 클라인 병 모양 복합체의 이름이기도 하다 |
 | 융합곱 | $A \amalg_C B$, $q_A$, $q_B$ | `amalgamated-product`: (A ⨿ B)/Ncl({j_A(α(c)) j_B(β(c))⁻¹}). **준동형 α : C → A, β : C → B 를 먼저 밝힌다**(기호에 적히지 않는다). **단사를 요구하지 않으므로 q_A, q_B 도 단사가 아닐 수 있다**((11)). 몫환·가군의 텐서곱 기호가 아니다. 거듭제곱 사상 q_n, 표준 몫사상 q 와 다르다 |
 | 왼쪽 대표계와 대표 | $T$, $\operatorname{rep}_T(g)$ | `schreier-transversal`. T 는 H 의 **왼쪽** 잉여류마다 원소를 하나씩 갖는 부분집합, rep_T(g) 는 T ∩ gH 의 원소. 생성나무 𝖳, 여섯 꼭짓점의 복합체 T(원환면 모양), 선형사상 T 와 글꼴·종류가 다르다 |

@@ -32,7 +32,7 @@
 | q 의 곱 확률 | $P_q^n$ | `type-of-a-string`. (A^n, q^n) 의 확률. 5단원의 P^n 에 분포를 밝힌 것 |
 | 정보량의 분산, 정보량의 평균 | $v$, $J_n$, $E_n$ | `self-information-and-aep`. v = Var(ι_p). J_n(x) 는 열 x 의 정보량의 평균, E_n 은 p^n(x) > 0 이고 J_n(x) 와 H(p) 의 차가 δ 보다 작은(<) x 의 집합(전형 집합은 ≤). J_n, E_n 은 그 항목과 바로 뒤 항목의 이름 |
 | 전형 집합 | $\operatorname{Typ}_{n,\delta}(p)$ | `typical-set`. "폭이 δ". 확률이 exp(−n(H(p) ± δ)) 사이인 열(부등호는 ≤, 확률 0 인 열은 없다) |
-| 확률이 λ 이상인 집합의 가장 작은 크기 | $\operatorname{sz}_n(\lambda)$ | `smallest-high-probability-sets`. p 는 기호에 적지 않는다 |
+| 확률이 λ 이상인 집합의 가장 작은 크기 | $\operatorname{sz}_n(\lambda)$ | `smallest-high-probability-sets`. p 는 기호에 적지 않는다. 유도 나무의 크기 sz(t)(오토마타와 형식언어)와 다르다. |
 | 고정 길이 부호화 | $(f, g)$, $\operatorname{Ok}(f, g)$, $\operatorname{Fail}_p(f, g)$ | `fixed-length-source-coding-theorem`. Ok 는 맞게 되찾는 열, Fail_p 는 **되찾기 오류 확률**. 채널 부호의 err_m, Err 와 다른 수이다 |
 | 채널, 결합분포, 출력 분포 | $W(a, b)$, $W(a, \cdot)$, $r$, $pW$, $W^n$, $\Psi$ | `discrete-memoryless-channel`. W : A × B → ℝ, 행 W(a, ·) 가 B 위의 확률 질량 함수. r(a, b) = p(a)W(a, b), pW(b) = Σ_a r(a, b). 늘 "채널 W" 로 쓴다. **감는 수 W(γ, a), 월리스 적분 W_n, 극한 행렬 W(마르코프 연쇄), 표준화한 합 W_n(중심극한정리), 판데르바르던 수 \operatorname{W}(r, k)(램지 강의, 곧은 글자)와 다르다** |
 | 이진 대칭 채널 | $\operatorname{BSC}_e$ | 같은 항목. ℤ_2 → ℤ_2, 0 ≤ e ≤ 1 은 글자가 바뀔 확률이고 **자연로그의 밑 e 가 아니다**. 이름 붙은 채널: 잡음 없는 채널, 지움 채널(지워짐을 뜻하는 글자 ∗), Z 채널 |

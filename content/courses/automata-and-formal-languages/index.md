@@ -6,7 +6,7 @@ level: undergrad
 order: 73
 track: 기초
 requires: [language-of-math, number-theory-intro, set-theory-size-order-choice, analysis-intro, abstract-algebra, combinatorics-and-graphs, topology-intro, group-actions-and-sylow, category-theory-intro, mathematical-logic-intro, linear-algebra, linear-algebra-2, linear-algebra-4, riemann-integral, polynomials-fields-and-galois, random-walks-and-electric-networks, representation-theory-of-symmetric-groups, computability-and-incompleteness, computability-2]
-status: in-progress
+status: complete
 ---
 
 $0$과 $1$로 된 긴 문자열을 한 글자씩 읽으면서, 다 읽었을 때 이 수가 $3$의 배수인지 말해야 한다고 해 봅시다. 읽은 글자를 모두 기억할 필요는 없습니다. 지금까지 읽은 수를 $3$으로 나눈 나머지 하나만 기억하면 됩니다. 그러면 괄호가 올바르게 짝지어졌는지도 정해진 양의 기억만으로 알 수 있을까요? 열린 괄호의 수는 얼마든지 커질 수 있으므로 어려워 보입니다. "어려워 보인다"를 "할 수 없다"로 바꾸려면, 할 수 있다는 것이 무엇인지부터 정해야 합니다.

@@ -43,7 +43,7 @@
 | 근계의 정수, 반사 | $n(v, \alpha)$, $s_\alpha$, $s_i$ | `root-system`. n(v, α) = 2⟨v, α⟩/⟨α, α⟩, **v 에 대해서만 선형**. Etingof 의 n_{αβ} 는 n(β, α). s_i = s_{α_i} |
 | 쌍대근, 쌍대 근계 | $\alpha^\vee$, $\Phi^\vee$ | 같은 항목 (7). **E 의 원소** 2α/⟨α, α⟩ 이고 범함수가 아니다. 리 대수에서 t_{α^∨} = h_α |
 | 밑, 양근, 음근 | $\Delta$, $\Phi^+$, $\Phi^-$, $\Phi^+_\Delta$, $\Phi^+(t)$, $\Delta(t)$ | `base-of-a-root-system`. 최대 차수 Δ(G) 와 다르다. t ∈ E 는 Φ-정칙인 벡터 |
-| 높이, 양근의 합의 절반 | $\operatorname{ht}(\beta)$, $\rho$ | `simple-reflections-and-height`. **근의 높이**는 계수의 합. ρ 는 표현 (V, ρ) 가 아니다. 유리수·타원곡선의 높이 H 와 다르다 |
+| 높이, 양근의 합의 절반 | $\operatorname{ht}(\beta)$, $\rho$ | `simple-reflections-and-height`. **근의 높이**는 계수의 합. ρ 는 표현 (V, ρ) 가 아니다. 유리수·타원곡선의 높이 H 와 다르다. 오토마타와 형식언어의 유도 나무의 높이 ht(t)와 같은 기호이고 다른 뜻이다. |
 | 바일 군, 길이, 가장 긴 원소 | $W(\Phi)$, $\operatorname{len}(w)$, $w_0$ | `weyl-group-of-a-root-system`, `weyl-group-acts-simply-transitively`. W 뒤의 (Φ) 를 생략하지 않는다. 기호열의 길이 len(s) 와 같은 이름 |
 | 가장 높은 근 | $\theta$, $m_i$ | `irreducible-root-system` (5). 기약일 때만. θ = Σ m_iα_i |
 | 카르탕 행렬 | $C = (c_{ij})$ | `cartan-matrix-of-a-root-system`. **c_ij = n(α_j, α_i) = 2⟨α_i, α_j⟩/⟨α_i, α_i⟩ = α_j(h_{α_i})**, [h_i, e_j] = c_ij e_j. 분모는 **앞** 첨자. 전치를 쓰는 책이 있다(Etingof 와 Geck 의 논문은 여기와 같다) |

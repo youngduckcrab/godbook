@@ -113,6 +113,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 덧셈 조합론 | [`additive-combinatorics-intro.md`](conventions/additive-combinatorics-intro.md) |
 | 변분법 입문 | [`calculus-of-variations-intro.md`](conventions/calculus-of-variations-intro.md) |
 | 리 대수와 근계 | [`lie-algebras-and-root-systems.md`](conventions/lie-algebras-and-root-systems.md) |
+| 오토마타와 형식언어 | [`automata-and-formal-languages.md`](conventions/automata-and-formal-languages.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 
