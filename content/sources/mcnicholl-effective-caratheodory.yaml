@@ -1,0 +1,10 @@
+type: "paper"
+authors: ["Timothy H. McNicholl"]
+title: "An effective Carathéodory Theorem"
+edition: "arXiv:1106.4803v2"
+year: 2011
+url: "https://arxiv.org/abs/1106.4803"
+arxiv: "1106.4803"
+access: "open"
+license: "arXiv.org perpetual, non-exclusive license 1.0 (열린 라이선스가 아니다)"
+note: "인쇄 쪽 = PDF 쪽(9쪽). 계산 가능 해석학의 논문이다. 머리말의 카라테오도리 정리의 진술만 가리킨다. sha256 (PDF): 2fb67fe334faed23463d9c55bd75910c4101454b093b929bc0de739838b16a9f."

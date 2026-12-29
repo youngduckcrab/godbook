@@ -1,0 +1,9 @@
+type: "web"
+authors: ["Lars Noschinski"]
+title: "Planarity Certificates (Archive of Formal Proofs)"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-afp-devel 의 master 가지, thys/Planarity_Certificates (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2015
+url: "https://github.com/isabelle-prover/mirror-afp-devel"
+access: "open"
+license: "BSD (항목의 메타데이터와 thys/LICENSE)"
+note: "평면성을 조합 지도(combinatorial map)로 정의한 형식 증명이다. 그 초록은 쿠라토프스키 정리에서 조합적 평면성이 나온다는 것을 증명한다고 적는다. 받은 것은 초록과 맨 위 파일 Planarity_Certificates.thy 뿐이므로 정의의 방식을 가리키는 데만 쓴다. loc 는 '초록'으로 적는다. 연도는 메타데이터의 날짜(2015-11-11)이다."

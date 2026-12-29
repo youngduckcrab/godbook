@@ -1,0 +1,9 @@
+type: "web"
+authors: ["PlanetMath contributors"]
+title: "PlanetMath — 평면의 위상, 감는 수, 평면 그래프 항목들"
+edition: "GitHub 저장소 planetmath/05_Combinatorics, planetmath/30_Functions_of_a_complex_variable, planetmath/54_General_topology, planetmath/55_Algebraic_topology (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2013
+url: "https://github.com/planetmath/54_General_topology"
+access: "open"
+license: "CC BY-SA 3.0 (저장소의 LICENSE 파일)"
+note: "여러 사람이 쓴 수학 사전 PlanetMath 의 LaTeX 원본이다. 쪽 번호가 없으므로 loc 는 '항목 제목, <파일>.tex:<줄>'로 적는다. 연도는 파일들의 머리에 적힌 수정 날짜를 따랐다. 푸앵카레–벤딕손 정리와 벤딕손–뒬락 판정법은 출처 planetmath-dynamical-systems 에 있다. sha256: 05C10-PlanarGraph.tex 03df751666bc082219b582b18cda8ecdd9da87fdb77e141975615f51d62e15eb, 05C10-KuratowskisTheorem.tex 71bd1297d77518239e6f5eb59c626540724e8b27fa1d7136d86c52c8acc0c5f4, 05C10-ExampleOfPlanarGraphWithTwoDifferentEmbeddingsIntoThePlane.tex df8125be2026d0d75e5ab70d23466e83378253528b528a27152a9afacb4c4ed6, 54D05-JordanCurveTheorem.tex 99ffe097d02eaaac3fb66541d89bcb8541a651d09e17582e2c745376fdd2af7e, 54D15-TietzeExtensionTheorem.tex a125421cad1a98e2683a482ffbdb185b13bef40ed9c72d7c0ba9f6b152714087, 54C20-ProofOfTietzeExtensionTheorem.tex fcf9c2988ba9c66d8bc3cd809b59fae451433b0ad0c3a0a017a8cbe49ed04f45, 55M25-WindingNumber.tex ceec126b742c2fa6e428407b8464bd72e870727c9b09ef931b86c2c7273a7b09, 30A99-WindingNumberAndFundamentalGroup.tex 704dceab4080588b60538ab76304da24c93f5b6f2a1f1e9e7871e7c03953872e."
