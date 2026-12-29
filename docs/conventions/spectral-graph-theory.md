@@ -72,6 +72,7 @@
 - **대수적 연결도**, **피들러 값**은 λ^↑_2(L_{a^G}) 의 별칭일 뿐이고 기호나 정의된 이름을 두지 않는다. 꼭짓점 연결도 κ(G) 와의 비교는 `algebraic-connectivity-bound` 이다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 초입방체는 그래프이고 **d차원 정육면체** [0, 1]^d(`polytope-face-examples` (2))는 다포체이다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 𝖥_N(`quantum-fourier-transform`)은 상수가 N^{-1/2} 이고 ℤ_N 위의 것이다. 이 강의의 𝖣𝖥 는 순서쌍 위의 것이다.
+- 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 그 강의는 "불 함수"를 쓰지 않고 {0, 1}^n 에서 {0, 1} 로 가는 함수라 한다. 그 함수를 계산하는 **불 회로**(`boolean-circuit`)의 크기와 이 강의의 감도는 서로 인용하지 않는다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -39,6 +39,7 @@
 - D_n 은 n ≥ 3 에서만 쓴다. 자유군과 피복 공간의 **무한 이면체군** \operatorname{D}_\infty 와 표시 P_n = ⟨a, b ∣ aⁿ = 1, b² = 1, bab⁻¹ = a⁻¹⟩(n ≥ 0. n = 1, 2 도 이면체군이라 부르지 않는다)은 다른 기호이고, 그 P_n 은 여기의 P_m(G) 나 정수론의 P_n 이 아니다. 교환자 부분군에 의한 몫군의 이름 **아벨화**는 그 강의가 쓴다(기호는 없다). 모형론 입문의 두 항목이 논리식의 이름으로 D_n 을 쓰지만 그 항목 안의 이름이고 이면체군이 아니다(`model-theory-intro.md`). 쌍곡기하 입문은 두 쌍곡 반사가 생성하는 원소 2m 개인 군을 m = 2 일 때 이면체군이라 부르지 않는다.
 - **글자 T_m, P_m, D 의 다른 뜻**: 램지 강의의 투란 그래프 T_r(n), 무작위 그래프의 확률 P_{n,p}, 정보이론의 상대 엔트로피 \operatorname{D}(p‖q) 는 꼬임 부분군 T_m, P_m, 이면체군 D_n 과 다르다(`ramsey-and-probabilistic-method.md`, `information-theory-intro.md`).
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 `partitions-and-cycle-types` 는 이 강의의 순환형(`cycle-type-of-a-permutation`)을 수의 분할로 적은 것이고 켤레 판정 (2)는 `conjugacy-classes-of-symmetric-group` 과 같은 내용이다.
+- 가군 2(`modules-2.md`)와 겹치는 것: m-꼬임 부분군 T_m(G) 를 덧셈으로 적은 것이 그 강의의 A[m](`universal-coefficient-examples`)이다. 그 강의의 ⟨E⟩_R(`tensor-product-of-modules`)는 생성한 부분가군이다.
 
 ## 증명되어 번호로 인용하는 것
 

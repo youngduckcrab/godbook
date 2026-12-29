@@ -62,6 +62,7 @@
 - **실패하는 밑**은 `factoring-from-exponent-multiple` (2)의 절차가 약수를 내지 못하는 밑이다. 강한 판정을 통과하는 밑과 조건이 다르다.
 - **아기걸음–거인걸음**의 "걸음"은 군의 연산이고 호제법의 걸음이 아니다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **위수에서 실패하는 밑**(`factoring-from-the-order`)은 그 밑의 위수로 약수를 내지 못하는 밑이고, 모든 단원에 통하는 지수를 쓰는 이 강의의 **실패하는 밑**과 다르다.
+- 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: **"다항 시간"의 뜻은 그 강의에서 정의되었다**(`polynomial-time-function`). 이진 표기로 적은 수의 셈과 법 거듭제곱이 다항 시간이라는 것은 `polynomial-time-binary-arithmetic` (2)(5), 강한 판정으로 합성수의 언어가 𝖱𝖯 에 속한다는 것은 `compositeness-is-in-rp` 에 있다. 이 강의의 정리는 그대로 횟수로만 말한다. 소수의 언어가 𝖯 에 속한다는 것은 두 강의 모두 증명하지 않았다. 튜링 기계의 **걸음**, `ladner-theorem` 의 **꼬리**, `search-and-decision-for-sat` 의 "확인을 **통과한다**"는 이 강의의 말과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

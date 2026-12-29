@@ -37,6 +37,7 @@
 - **슈어의 다른 정리**: 슈어 삼각화와 램지 강의의 합에 관한 슈어 정리(`schur-theorem`)는 다른 정리이다. "슈어 정리"라고만 쓰지 않는다(`ramsey-and-probabilistic-method.md`).
 - 위첨자 * 의 다른 뜻: 게임이론 입문(`game-theory-intro.md`)의 E^*, M^*(두 쪽을 바꾼 매칭 시장), 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 φ^*V(준동형으로 끌어올린 표현)는 켤레전치·수반사상이 아니다. **슈어 다항식**(`schur-polynomial`)도 슈어 삼각화와 다르다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)은 이 강의의 내적(첫째 자리가 선형), 수반, 유니터리 사상을 그대로 쓰고 책의 ⟨u|v⟩ 를 쓰지 않는다. 그 강의의 전치 B^T 와 켤레 B̄ 는 기준 기저에 관한 작용소의 것이다(`vector-operator-correspondence`).
+- 가군 2(`modules-2.md`)와 겹치는 것: 가환환 위의 행렬식의 곱, 전치, 라이프니츠 공식, 행과 열의 전개는 그 강의의 `determinant-product-and-transpose-over-a-commutative-ring` 에 있다. 정의는 이 강의의 것을 그대로 쓴다.
 
 ## 증명되어 번호로 인용하는 것
 

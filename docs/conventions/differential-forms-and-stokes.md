@@ -62,6 +62,7 @@
 - **디리클레 문제**는 유일성만 증명했다. "해가 있다"고 쓰지 않는다. 디리클레 핵·디리클레 정리·디리클레 급수와 다른 말이다. 이 강의의 항목에 대한 말이다. 원판·직사각형·반평면에서 해가 있다는 것은 편미분방정식 입문 5·6단원에 있다.
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 φ^*V 는 준동형 φ 로 끌어올린 표현이고 형식의 당김 φ^*ω 와 다르다.
 - 유량 형식 fl_a, fl_F 와 수치해석 입문(`numerical-analysis-intro.md`)의 반올림 산술 𝖿𝗅_+, 𝖿𝗅_×, 𝖿𝗅_÷ 는 다르다.
+- 가군 2(`modules-2.md`)와 겹치는 것: 그 강의의 **교대 사상**은 아무 가군으로 가는 것이고 외거듭제곱 ⋀^k ℝⁿ 의 원소는 함수가 아니다. Alt^k(ℝⁿ) 과는 `exterior-power-of-a-module` (7)로, dx_I 와는 `exterior-powers-of-a-free-module` (7)로 잇는다. 가환환 위의 코시–비네 공식은 `cauchy-binet-over-a-commutative-ring` (2)이다.
 
 ## 증명되어 번호로 인용하는 것
 

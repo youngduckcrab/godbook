@@ -63,6 +63,7 @@
 - **번사이드의 이름이 붙은 것**: `burnside-orbit-counting`(**번사이드 보조정리**, 궤도의 개수), `burnside-paqb-theorem`(표현론 2, p^a q^b 정리), `burnside-basis-theorem`(번사이드 기저 정리). p^a q^b 정리의 진술 (2)와 별명에 "번사이드 정리"가 있으므로, 새 글에서는 셋을 온전한 이름으로 부른다. 표현론의 `orbit-counting-by-characters` (2)와 번사이드 보조정리는 같은 등식이고 증명이 다르다.
 - **색칠**: `counting-colorings-by-orbits`. 유한집합 Y 에서 원소가 k개인 색의 집합 C 로 가는 함수이고 **이웃 조건이 없다.** `graph-coloring` 의 "올바른" 색칠과 다르다. **목걸이**는 돌리기만, **팔찌**는 돌리기와 뒤집기를 같게 본 것이고 구슬이 n개이다(팔찌는 n ≥ 3).
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 N(S) 는 이 강의의 C_G(H)(`centralizer-of-a-subgroup`)에 해당하는 것을 파울리 군에서 따로 정한 것이다.
+- 가군 2(`modules-2.md`)와 겹치는 것: 피팅 부분군 Fit(G) 와 그 강의의 **피팅 아이디얼** Fitt_j(M)(`fitting-ideals`)은 다르다. 군의 확대가 갈라지면 반직곱이고, 가군의 확대(`extensions-of-modules`)가 갈라지면 직합이다.
 
 ## 증명되어 번호로 인용하는 것
 

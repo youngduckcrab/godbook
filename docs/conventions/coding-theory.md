@@ -28,6 +28,7 @@
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 **단어**는 자연수로 된 유한 열(X_α 의 원소)이고 이 강의의 Fⁿ 의 원소와 다르다.
 - 오토마타와 형식언어(`automata-and-formal-languages.md`)의 **단어**는 유한 알파벳 위의 기호열(길이가 제각각)이고 이 강의의 Fⁿ 의 원소와 다르다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **증후** s(E), **무게** wt(E), **거리** d(C) 는 파울리 군의 원소와 부분공간인 양자 부호의 것이고, "t개 이하의 오류를 정정한다"도 따로 정한다. [n, k, d] 는 고전 부호, [[n, k, d]] 는 양자 부호이다. 이 강의의 쌍대 부호와 해밍 부호로 `css-code` 를 만든다.
+- 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: **bin 의 방향이 반대**이다. 이 강의의 bin(101) = 5 는 열을 읽은 값이고, 그 강의의 bin(5) = 101 은 수를 적은 단어이다(읽은 값은 val). 그 강의의 **블록 부호** φ(`basic-polynomial-time-functions` (5))는 글자마다 길이 m 인 단어를 주는 함수이고 이 강의의 블록 부호가 아니다. H_C(`three-coloring-is-np-complete`)는 그래프이다.
 
 ## 증명되어 번호로 인용하는 것
 

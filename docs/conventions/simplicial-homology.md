@@ -45,6 +45,7 @@
 - 자유군과 피복 공간의 이름과 구별: 복합체의 **쐐기**(`wedge-of-complexes`)는 두 복합체의 합집합이고 그 강의의 **쐐기공간** X ∨ Y(`wedge-of-spaces`)는 위상공간이다. 사영평면 모양·클라인 병 모양 복합체 P, N 은 그 강의의 사영평면 𝕊²/∼, 클라인 병 𝐊 와 다른 대상이고, 실현이 그 공간들과 위상동형이라는 것은 두 강의 모두 주장하지 않는다(기본군이 동형이라는 것만 `edge-path-group-examples` (4)에서 읽을 수 있다). 걸음의 사슬은 그 강의의 변 경로의 사슬 c_w 와 걸음에서 같다.
 - 유클리드 평면기하(`euclidean-geometry.md`)와 겹치는 것: 그 강의의 **무게중심좌표**(`barycentric-coordinates-of-a-triangle`, 붙여 쓴다)는 평면의 모든 점에 있고 음수일 수 있다. 이 강의의 **무게중심 좌표**는 단체의 점에만 있는 0 이상인 수이다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: `euler-poincare-formula` 는 복합체의 베티 수, `euler-relation-for-polytopes` 는 다포체의 면의 수에 관한 것이다. 단체 분할 𝒦_ω 의 원소는 극점의 집합이고 ∅ 는 들지 않는다. 무게중심 좌표 함수 β_{A,v} 는 아핀 껍질 전체에서 정하므로 음수일 수 있다.
+- 가군 2(`modules-2.md`)와 겹치는 것: 긴 완전열의 연결 준동형 δ_p 와 그 강의의 뱀 준동형 δ(`snake-lemma`), δ_ε(`six-term-sequence-for-tor`)는 다르다. 계수를 바꾸는 보편 계수 정리는 `universal-coefficient-theorem` 에 있다.
 
 ## 증명되어 번호로 인용하는 것
 
