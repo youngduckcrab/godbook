@@ -6,7 +6,7 @@ level: undergrad
 order: 65
 track: 해석
 requires: [hilbert-spaces-intro, graph-theory-2, linear-algebra-4, ordinary-differential-equations, dynamical-systems-intro, improper-integrals, differential-geometry-of-surfaces, differential-forms-and-stokes, fourier-transform-and-zeta, complex-analysis-2, complex-analysis-3, number-theory-3, linear-algebra-3, multivariable-analysis-2, vector-calculus, language-of-math, linear-algebra, combinatorics-and-graphs, group-actions-and-sylow, analysis-intro, riemann-integral, differential-geometry-of-curves, topology-intro, topology-2, metric-spaces-and-completeness, multivariable-analysis, complex-numbers, complex-analysis, homotopy-and-fundamental-group, free-groups-and-covering-spaces, game-theory-intro]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
