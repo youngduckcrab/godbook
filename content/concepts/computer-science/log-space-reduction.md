@@ -10,13 +10,13 @@ summary: 결과의 글자를 자리마다 따로 답하는 머리 프로그램�
 requires: [multihead-programs, space-complexity-classes, iteration-in-bounded-space, time-and-space-of-a-turing-machine, polynomial-time-function, closure-of-polynomial-time-functions, basic-polynomial-time-functions, polynomial-time-list-operations, polynomial-time-reduction, formal-language, prime-power-divisors, turing-machine]
 sources:
   - ref: valentin-berechenbarkeit-und-komplexitaet
-    loc: "02_komplexitaet.tex:819–895 (Logspace-Transducer, in Logspace berechenbar, Logspace-Reduktion, 추이성)"
+    loc: "02_komplexitaet.tex:819–896 (Logspace-Transducer, in Logspace berechenbar, Logspace-Reduktion, 추이성)"
     checked: original
-    note: "출처는 쓰기만 하는 출력 테이프가 따로 있는 기계로 로그 공간 함수를 정의한다. 이 항목은 자리를 주면 글자를 답하는 머리 프로그램으로 정의한다. 합성의 증명에서 앞 함수의 글자를 필요할 때마다 다시 계산하는 발상은 같다."
+    note: "출처는 쓰기만 하는 출력 테이프가 따로 있는 기계로 로그 공간 함수를 정의한다. 이 항목은 자리를 주면 글자를 답하는 머리 프로그램으로 정의한다. 합성의 증명에서 앞 함수의 글자를 필요할 때마다 다시 계산하는 발상은 같다. 확인 질문 '합성에서 가운데 단어를 작업 테이프에 적어 두면 왜 안 될까요?'는 출처가 합성의 증명 앞에 둔 Bem(863–868)과 같은 내용이다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:30771–30857 (로그 공간 변환기와 환원, L 과 NL 의 닫힘, 합성), 30901–30903 (다항 시간 환원이 된다는 것)"
+    loc: "theory-of-computation-notes.tex:30426–30432 (변환기의 정의), 30771–30847 (로그 공간 변환기와 환원, L 과 NL 의 닫힘, 합성), 30849–30855 (가운데 단어를 적을 때의 주의), 30901–30903 (다항 시간 환원이 된다는 것), 31283–31286 (연습문제)"
     checked: original
-    note: "출처의 정의도 출력 테이프가 있는 기계이다. 닫힘과 합성의 증명은 글자를 다시 계산하는 같은 방법이다."
+    note: "출처의 정의도 출력 테이프가 있는 기계이다. 닫힘과 합성의 증명은 글자를 다시 계산하는 같은 방법이다. 확인 질문 '합성에서 가운데 단어를 작업 테이프에 적어 두면 왜 안 될까요?'는 출처의 주의와 연습문제와 같은 물음이다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Complexity/Classes/LogSpace.lean:176 (LogSpaceReducible), 191 (LogSpaceReducible.trans), 196 (LogSpaceReducible.mem_L); Complexity/Computability/Machines/Turing/MultiTape/Complexity/LogSpace.lean:240 (ComputableInLogSpace.computableInPolyTime), 271 (ComputableInLogSpace.comp)"
     checked: original

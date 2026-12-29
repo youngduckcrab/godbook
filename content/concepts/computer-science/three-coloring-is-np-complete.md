@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "출처는 3SAT 가 아니라, 절마다 참인 리터럴과 거짓인 리터럴이 모두 있어야 하는 문제 NAE-SAT 에서 환원하고 절마다 삼각형 하나만 둔다. 변수마다 두 꼭짓점을 두고 둘을 공통의 꼭짓점 하나에 잇는 부분은 이 항목과 같다. 출처는 삼각형의 꼭짓점을 반대인 리터럴의 꼭짓점에 잇는다. 반례 '절마다 삼각형 하나만 두면'은 비슷한 부품을 3SAT 에 쓴 것이다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:25194–25223 (3COL 이 NP 에 속한다는 풀이 예)"
+    loc: "theory-of-computation-notes.tex:25194–25223 (3COL 이 NP 에 속한다는 풀이 예), 3765–3808 (이분 그래프인지 색칠로 정하는 풀이 예), 30742–30747 (연습문제)"
     checked: original
-    note: "색칠을 증명서로 삼아 3COL 이 NP 에 속한다는 것을 보인다."
+    note: "색칠을 증명서로 삼아 3COL 이 NP 에 속한다는 것을 보인다. 두 색을 번갈아 칠해 이분 그래프인지 정하는 풀이 예는 (5)와 같은 대상을 다룬다. 출처의 연습문제는 2-색칠 문제의 여집합을 비결정적 로그 공간에서 판정하는 것을 묻는다."
+  - ref: barak-introduction-tcs
+    loc: "lec_10_efficient_alg.md:529–531 (연습문제)"
+    checked: original
+    note: "이분 그래프인지 판정하는 문제가 다항 시간에 풀린다는 사실을 주고, 꼭짓점을 클리크 둘로 나누는 문제에 쓰게 하는 연습문제이다. 주어진 사실이 (5)와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

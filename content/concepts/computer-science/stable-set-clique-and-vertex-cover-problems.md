@@ -11,25 +11,25 @@ requires: [three-sat-is-np-complete, cnf-formula, np-complete-language, polynomi
 proof: full
 sources:
   - ref: barak-introduction-tcs
-    loc: "The independent set problem, lec_12_NP.md:420 (#isetnpc), 463–510 (증명); Some exercises and anatomy of a reduction, 524–545 (#vertexcoverex), 548–561 (#iscliqueex)"
+    loc: "The independent set problem, lec_12_NP.md:420 (#isetnpc), 460–512 (증명); Some exercises and anatomy of a reduction, 524–542 (#vertexcoverex), 548–561 (#iscliqueex)"
     checked: original
     note: "절마다 삼각형을 두고 서로 반대인 리터럴을 잇는 환원, 여집합과 여그래프로 옮기는 환원이 이 항목과 같다. 출처의 안정집합 문제는 원소가 k 개 이상인 것을 묻는데, 원소가 정확히 k 개인 것을 묻는 것과 같다. 이 항목은 절이 없는 식과 k 가 꼭짓점의 개수보다 큰 경우를 따로 적고, 환원이 다항 시간 함수라는 것을 앞 항목의 번호로 보인다."
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Complexity/Problems/IndependentSet.lean:112 (toIndependentSet), 167 (exists_card_add_countUnsat_le), 237 (toIndependentSet_mem_iff), 345 (IndependentSet_npComplete), 370 (le_indepNum_iff); Clique.lean:189 (polyTimeReducible_IndependentSet_Clique), 198 (Clique_npComplete); VertexCover.lean:130 (toVertexCover), 314 (polyTimeReducible_IndependentSet_VertexCover), 325 (VertexCover_npComplete)"
+    loc: "Complexity/Computability/Complexity/Problems/IndependentSet.lean:112 (toIndependentSet), 167 (exists_card_add_countUnsat_le), 237 (toIndependentSet_mem_iff), 345 (IndependentSet_npComplete), 370 (le_indepNum_iff); Complexity/Computability/Complexity/Problems/Clique.lean:189 (polyTimeReducible_IndependentSet_Clique), 198 (Clique_npComplete); Complexity/Computability/Complexity/Problems/VertexCover.lean:130 (toVertexCover), 314 (polyTimeReducible_IndependentSet_VertexCover), 325 (VertexCover_npComplete)"
     checked: original
     note: "출처는 절의 길이에 제한이 없는 SAT 에서 환원하고, 이 항목은 3SAT 에서 환원한다. 세 언어 사이의 환원은 같다. k 가 꼭짓점의 개수 n 보다 클 때 출처의 toVertexCover 는 수를 n + 1 로 바꾸고, 이 항목은 언어에 속하지 않는 빈 단어로 보낸다. 식 (k ≤ α(G))는 le_indepNum_iff 와 같다. 확인 질문 '만족시킬 수 있는 절의 개수와 α(G_C) 는 어떤 관계일까요?'의 한쪽 부등식은 exists_card_add_countUnsat_le 과 같은 내용이다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:27393 (thm:3sat-clique@c13), 27512 (thm:clique-is@c13), 27578 (thm:3sat-vc@c13), 27738–27799 (연습문제)"
+    loc: "theory-of-computation-notes.tex:27393 (thm:3sat-clique@c13), 27513 (thm:clique-is@c13), 27525–27566 (풀이 예), 27578 (thm:3sat-vc@c13), 27722–27727 (절 안의 변에 대한 주의), 27738–27800 (연습문제), 28615–28618 (thm:fpt@c13), 28794–28797, 28804–28807 (연습문제), 25960–26017, 26501–26553 (풀이 예), 26664–26670 (연습문제)"
     checked: original
-    note: "출처는 3SAT 에서 클리크 문제로 먼저 환원하고, 그 그래프는 이 항목의 G_C 의 여그래프이다. 꼭짓점 덮개 문제로는 변수마다 변 하나를 더 두는 다른 환원을 쓴다. 한 절에 같은 리터럴이 겹친 경우는 출처의 연습문제에도 있다. 반례 '같은 절 안의 변을 빼면'은 절 안의 세 꼭짓점을 잇느냐를 틀리게 한 출처의 연습문제와 같은 발상이다."
+    note: "출처는 3SAT 에서 클리크 문제로 먼저 환원하고, 그 그래프는 이 항목의 G_C 의 여그래프이다. 꼭짓점 덮개 문제로는 변수마다 변 하나를 더 두는 다른 환원을 쓴다. 한 절에 같은 리터럴이 겹친 경우는 출처의 연습문제에도 있다. 반례 '같은 절 안의 변을 빼면'은 절 안의 세 꼭짓점을 잇느냐를 틀리게 한 출처의 연습문제와 주의와 같은 발상이다. 안정집합의 여집합이 꼭짓점 덮개라는 것은 출처의 연습문제에 있다. 예시 '한 그래프를 세 가지로 보기'는 꼭짓점 다섯 개의 그래프와 그 여그래프에서 클리크, 안정집합, 꼭짓점 덮개를 찾는 출처의 풀이 예, 연습문제와 같은 발상이고 그래프가 다르다. k 를 정해 두면 다항 시간에 풀린다는 (5)의 (iii)을 꼭짓점 덮개에 대하여는 출처가 다른 알고리즘, 곧 2^k n 의 상수배 시간의 알고리즘으로 보인다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
     loc: "Komplexität, 02_komplexitaet.tex:1476–1526 (VC 의 정의와 NP 완전성)"
     checked: original
     note: "출처는 이 항목의 G_C 와 같은 그래프를 만들어, 3SAT 를 원소가 2m 개인 꼭짓점 덮개로 바로 환원한다(m 은 절의 개수). 이 항목에서는 (2)와 (3)의 환원을 이은 것이 된다."
   - ref: poly-reductions-isabelle
-    loc: "Karp21/Three_Sat_To_Set_Cover.thy:66 (is_reduction_is_vc), 111 (is_reduction_sat_is)"
+    loc: "Karp21/Three_Sat_To_Set_Cover.thy:66 (is_reduction_is_vc), 111 (is_reduction_sat_is); Karp21/CNF_SAT_To_Clique/CNF_SAT_To_Clique.thy:22 (cnf_sat_to_clique), 425 (is_reduction_cnf_sat_to_clique)"
     checked: original
-    note: "3SAT 에서 안정집합으로, 안정집합에서 꼭짓점 덮개로 가는 환원의 길이 이 항목과 같다."
+    note: "3SAT 에서 안정집합으로, 안정집합에서 꼭짓점 덮개로 가는 환원의 길이 이 항목과 같다. 출처의 3SAT 에서는 절이 서로 다른 리터럴 세 개의 집합이고, 이 항목에서는 겹친 리터럴을 허락한다. 클리크 문제로는 출처가 절의 길이에 제한이 없는 식에서 바로 환원하며, 그 그래프는 서로 다른 절에 놓이고 반대가 아닌 리터럴을 이은 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

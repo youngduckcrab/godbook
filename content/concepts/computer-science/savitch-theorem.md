@@ -11,13 +11,13 @@ requires: [space-complexity-classes, iteration-in-bounded-space, nondeterministi
 proof: full
 sources:
   - ref: valentin-berechenbarkeit-und-komplexitaet
-    loc: "02_komplexitaet.tex:436–441 (platzkonstruierbar), 452–517 (정리와 증명), 525–532 (따름)"
+    loc: "02_komplexitaet.tex:436–441 (platzkonstruierbar), 452–513 (정리와 증명), 525–531 (따름)"
     checked: original
     note: "출처도 공간 구성 가능을 가정하고 증명한다. 출처의 공간 구성 가능은 기계가 정확히 그만큼의 칸을 표시한다는 것이고, 이 항목은 1 을 그만큼 적은 단어를 얻는다는 것이다. 가운데 배치에 대한 재귀는 같다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:28999–29048 (정리와 증명, 구성 가능하지 않은 때)"
+    loc: "theory-of-computation-notes.tex:28993–28995 (길을 적지 않는 까닭), 28999–29045 (정리와 증명, 구성 가능하지 않은 때), 29103–29130 (풀이 예), 29132–29142 (PSPACE = NPSPACE), 29194–29200 (공간을 다시 쓴다는 주의), 29230–29233, 29240–29242 (연습문제)"
     checked: original
-    note: "출처는 끝에서 구성 가능하다는 가정을 없애는 방법도 적는다. 이 항목은 그것을 다루지 않는다."
+    note: "출처는 끝에서 구성 가능하다는 가정을 없애는 방법도 적는다. 이 항목은 그것을 다루지 않는다. 예시 '네 걸음을 둘로 나누기'는 걸음 수 4 에서 재귀를 따라가는 출처의 연습문제와, 예시 '더미의 높이'는 걸음 수 8 에서 더미의 높이를 구하는 출처의 풀이 예와 같은 발상이다. 반례 '길을 처음부터 따라가며 적으면 공간이 모자란다'는 출처가 증명 앞에 적은 까닭과 같은 내용이다. 반례 '로그 공간에서는 같다는 결론이 나오지 않는다'와 (4)는 출처의 연습문제와 같은 내용이다. 확인 질문 '두 절반의 물음에 드는 칸을 왜 더하지 않을까요?'는 출처의 주의와 같은 내용이다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Complexity/Classes/Space/Savitch.lean:49 (mem_PSPACE_of_recognizesInSpace), 66 (NPSPACE_eq_PSPACE); Complexity/Computability/Complexity/Classes/LogSpace/Savitch.lean:72 (NL_subset_DSPACE_log2_sq)"
     checked: original

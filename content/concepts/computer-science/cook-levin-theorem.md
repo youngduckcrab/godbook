@@ -11,7 +11,7 @@ requires: [cnf-formula, computation-tableau, np-complete-language, polynomial-ti
 proof: full
 sources:
   - ref: valentin-berechenbarkeit-und-komplexitaet
-    loc: "Komplexität, 02_komplexitaet.tex:1199–1335 (Satz von Cook und Levin 과 증명), 1346–1353 (KNF ∩ SAT 의 NP 완전성)"
+    loc: "Komplexität, 02_komplexitaet.tex:1199–1332 (Satz von Cook und Levin 과 증명), 1346–1353 (KNF ∩ SAT 의 NP 완전성)"
     checked: original
     note: "계산의 행렬에서 (글자, 자리, 시각)마다 변수를 두고, 한 칸에 글자 하나, 가장자리, 첫 줄, 수용, 걸음의 조건을 적는 길이 이 항목과 같다. 출처는 비결정 기계의 계산을 적고, 이 항목은 증명서를 입력 뒤에 붙인 결정 기계의 계산을 적어 증명서의 칸만 두 가지로 열어 둔다."
   - ref: complexitylib-lean
@@ -23,9 +23,9 @@ sources:
     checked: original
     note: "출처는 머리의 움직임이 입력의 길이로만 정해지는 테이프 두 개의 기계로 옮긴 뒤 시각마다의 상태와 읽은 글자를 적는다. 정리의 진술은 같고 식을 만드는 길이 다르다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:26734 (thm:cooklevin), 26744 (prop:satinnp), 26811 (def:tableau), 26928 (def:window), 26937 (lem:windows)"
+    loc: "theory-of-computation-notes.tex:26734 (thm:cooklevin), 26744 (prop:satinnp), 26811 (def:tableau), 26870–26920 (변수와 네 묶음의 식), 26928 (def:window), 26937 (lem:windows), 26957–26967 (걸음의 식), 27176–27179 (걸음의 식을 뺀 때), 27235–27237, 27253–27257, 27278–27282 (연습문제)"
     checked: original
-    note: "출처는 비결정 기계의 계산 가지를 격자로 적고 네 묶음(칸, 처음, 걸음, 수용)의 식을 쓴다. 걸음의 식은 두 줄 여섯 칸의 창에 대한 것이다. 이 항목은 세 칸이 다음 칸을 정하는 함수로 걸음을 적어 처음부터 논리곱 표준형을 얻는다."
+    note: "출처는 비결정 기계의 계산 가지를 격자로 적고 네 묶음(칸, 처음, 걸음, 수용)의 식을 쓴다. 걸음의 식은 두 줄 여섯 칸의 창에 대한 것이다. 이 항목은 세 칸이 다음 칸을 정하는 함수로 걸음을 적어 처음부터 논리곱 표준형을 얻는다. 반례 '(나)를 뺀 경우'는 한 칸에 글자가 많아야 하나라는 절을 뺀 식을 묻는 출처의 연습문제와 같은 발상이고, 반례 '(라)나 (마)를 뺀 경우'의 앞쪽은 걸음의 식을 빼면 줄 사이의 관계가 없어진다는 출처의 설명과 같은 발상이다. 확인 질문 'f 를 계산하는 기계는 M 을 돌려 볼까요?'와 (5)의 앞쪽은 출처의 참·거짓 연습문제 (b), (d)와 같은 물음이다. 예시 '작은 검증 자료 하나'처럼 표의 크기와 변수의 개수를 세는 연습문제도 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

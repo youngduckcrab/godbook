@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "같은 정리를 SAT 에서 오는 다른 환원으로 증명한다. 출처의 정의에서는 고리가 있는 꼭짓점 하나짜리 유향그래프도 해밀턴 사이클을 갖는다. 꼭짓점을 늘어놓은 것을 증명서로 삼는 것은 (2)와 같다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:27911 (def:hampath), 27920 (thm:hampath)"
+    loc: "theory-of-computation-notes.tex:27911 (def:hampath), 27920 (thm:hampath), 27924–27995 (증명)"
     checked: original
-    note: "두 꼭짓점을 정해 둔 해밀턴 경로의 문제가 NP 완전이라는 것을 3SAT 에서 오는 환원으로 보인다. 이 항목은 다른 부품을 쓴다."
+    note: "두 꼭짓점을 정해 둔 해밀턴 경로의 문제가 NP 완전이라는 것을 3SAT 에서 오는 환원으로 보인다. 이 항목은 다른 부품을 쓴다. 꼭짓점을 늘어놓은 것을 증명서로 삼는 것은 (2)와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -10,17 +10,21 @@ summary: 명제 변수마다 "있다" 또는 "모든"을 하나씩 앞에 붙인
 requires: [propositional-formula, truth-assignment, tautology-and-satisfiable-formula, subformula-and-occurring-variables, truth-value-depends-only-on-occurring-variables, cnf-formula, satisfiability-of-propositional-formulas, polynomial-time-function, closure-of-polynomial-time-functions, basic-polynomial-time-functions, polynomial-time-list-operations, polynomial-time-reduction, time-and-space-of-a-turing-machine, formal-language, string-of-symbols, term-and-first-order-formula, quantifiers, mathematical-induction]
 sources:
   - ref: valentin-berechenbarkeit-und-komplexitaet
-    loc: "02_komplexitaet.tex:1797–1819 (정의), 1821–1827 (한정 기호가 앞에 모인 꼴), 1829–1832 (그 꼴의 존재), 1835–1838 (문제 QBF)"
+    loc: "02_komplexitaet.tex:1797–1818 (정의), 1820–1826 (한정 기호가 앞에 모인 꼴), 1828–1831 (그 꼴의 존재), 1835–1838 (문제 QBF)"
     checked: original
     note: "출처는 한정 기호가 식의 안쪽에도 나올 수 있게 정의하고, 한정 기호가 모두 앞에 모인 꼴로 다항 시간에 바꿀 수 있다고 증명 없이 적는다. 이 항목은 처음부터 앞에 모인 꼴만 다룬다. 출처는 참인 식의 문제를 QBF 라 부르고, 이 항목은 식을 QBF, 참인 식의 부호의 언어를 TQBF 라 부른다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:29347–29356 (앞에 모인 꼴), 29358–29362 (def:tqbf@c14), 29364–29367 (만족가능성과의 관계), 29408–29446 (한정 기호의 순서)"
+    loc: "theory-of-computation-notes.tex:29347–29356 (앞에 모인 꼴), 29358–29362 (def:tqbf@c14), 29364–29367 (만족가능성과의 관계), 29409–29444 (한정 기호의 순서), 29744–29747, 29749–29752, 29754–29756, 29799–29803 (연습문제)"
     checked: original
-    note: "출처도 한정 기호가 앞에 모인 꼴을 쓰고, 한정 기호의 순서를 두 사람의 놀이로 설명한다. 순서에 관한 출처의 예는 두 변수의 값이 다르다는 식이고, '순서가 바뀌면 값이 바뀐다'의 식은 두 변수의 값이 같다는 식이다."
+    note: "출처도 한정 기호가 앞에 모인 꼴을 쓰고, 한정 기호의 순서를 두 사람의 놀이로 설명한다. 순서에 관한 출처의 본문의 예는 두 변수의 값이 다르다는 식이다. 반례 '순서가 바뀌면 값이 바뀐다'의 식은 두 한정 기호를 맞바꾸어 보는 출처의 연습문제 (b)의 식과 같다. 만족가능성을 있다만 쓰는 식으로 옮기는 연습문제는 (4)와 같은 내용이고, 한정 기호를 모두 뒤바꾸면 늘 거짓이 되는지를 묻는 연습문제는 본체도 부정하는 (2)의 (iii)과 견줄 수 있다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Complexity/Problems/TQBF.lean:18–37 (머리 설명), Complexity/Logics/Propositional/QBF.lean:104 (eval)"
     checked: original
     note: "형식적 정의. 한정 기호가 안쪽에도 나올 수 있고, 변수의 번호를 부호에 적으며, 묶이지 않은 변수가 있는 식은 TQBF 에 넣지 않는다. 이 항목의 부호는 한정 기호의 자리가 변수의 번호를 정하므로 번호를 적지 않는다."
+  - ref: barak-introduction-tcs
+    loc: "lec_14_PvsNP.md:292–330 (번갈아 나오는 한정 기호)"
+    checked: original
+    note: "한정 기호가 번갈아 나오는 조건을 두 사람이 번갈아 두는 놀이에서 이기는 수가 있는지로 설명하는 것이 이 항목의 직관과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

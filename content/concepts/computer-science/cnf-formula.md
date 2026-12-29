@@ -18,7 +18,7 @@ sources:
     checked: original
     note: "식이 나오는 변수의 값에만 달려 있다는 것이 (3)의 (i)이다. 출처의 번호 바꾸기는 단사일 때 만족가능성이 같다는 것이고, (3)의 (iv)는 단사가 아니어도 되는 대신 할당을 함께 바꾼다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
-    loc: "Komplexität, 02_komplexitaet.tex:930–965 (Literal, Klausel, KNF, k-KNF, k-SAT), 970–989 (진리표에서 KNF 를 얻는 증명)"
+    loc: "Komplexität, 02_komplexitaet.tex:930–965 (Literal, Klausel, KNF, k-KNF, k-SAT), 969–989 (진리표에서 KNF 를 얻는 증명)"
     checked: original
     note: "출처의 k-KNF 도 절마다 리터럴이 정확히 k 개이다. 값이 거짓인 줄마다 절을 하나씩 두는 방법이 (6)의 방법이다."
   - ref: cutesurtr-theory-of-computation-notes

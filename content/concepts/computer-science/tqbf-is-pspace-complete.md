@@ -11,7 +11,7 @@ requires: [quantified-boolean-formula, space-complexity-classes, iteration-in-bo
 proof: full
 sources:
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Complexity/Classes/Space/TQBF.lean:70 (TQBF_pspaceHard), 87 (TQBF_pspaceComplete); .../Space/TQBF/Formula.lean:241 (halves), 248 (midpoint), 256 (eval_midpoint), 339 (savitchFormula); .../Space/TQBF/Membership.lean:421 (TQBF_mem_PSPACE)"
+    loc: "Complexity/Computability/Complexity/Classes/Space/TQBF.lean:70 (TQBF_pspaceHard), 87 (TQBF_pspaceComplete); Complexity/Computability/Complexity/Classes/Space/TQBF/Formula.lean:241 (halves), 248 (midpoint), 256 (eval_midpoint), 339 (savitchFormula); Complexity/Computability/Complexity/Classes/Space/TQBF/Membership.lean:421 (TQBF_mem_PSPACE)"
     checked: original
     note: "형식적 증명. 가운데 점의 식은 두 절반 가운데 하나이면 아래층의 식이 성립한다는 꼴로 이 항목과 같다. 출처의 식은 한정 기호가 안쪽에 나오고, 맨 아래층은 한 걸음을 검사하는 기계의 계산표에서 만든다. 이 항목은 한정 기호를 모두 앞에 두고, 맨 아래층을 국소 규칙에서 바로 적는다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 어려움을 증명 없이 진술한다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:29448–29450 (thm:tqbf@c14), 29457–29496 (다항 공간에 속함), 29498–29586 (어려움)"
+    loc: "theory-of-computation-notes.tex:29448–29450 (thm:tqbf@c14), 29457–29496 (다항 공간에 속함), 29498–29586 (어려움), 29588–29627, 29629–29664 (풀이 예), 29744–29747, 29766–29770, 29772–29776, 29778–29782, 29799–29803 (연습문제)"
     checked: original
-    note: "출처도 변수의 값을 하나씩 정하는 재귀로 속함을 보이고, 가운데 배치를 두고 두 절반을 모든 하나로 묶는 식으로 어려움을 보인다. 출처의 블록은 배치를 적고 수용하는 배치를 하나로 만든다. 이 항목은 배치가 아닌 0 과 1 의 단어까지 포함해 모든 단어에서 한 걸음의 함수를 정하고, 수용은 줄에 수용 상태의 칸이 있는지로 본다. 식의 부호를 만드는 번호는 이 항목에서 적었다."
+    note: "출처도 변수의 값을 하나씩 정하는 재귀로 속함을 보이고, 가운데 배치를 두고 두 절반을 모든 하나로 묶는 식으로 어려움을 보인다. 출처의 블록은 배치를 적고 수용하는 배치를 하나로 만든다. 이 항목은 배치가 아닌 0 과 1 의 단어까지 포함해 모든 단어에서 한 걸음의 함수를 정하고, 수용은 줄에 수용 상태의 칸이 있는지로 본다. 식의 부호를 만드는 번호는 이 항목에서 적었다. 예시 '재귀로 값을 구하기'는 재귀를 따라가는 출처의 풀이 예, 연습문제와 같은 발상이고 식이 다르다. 반례 '두 절반을 따로 적으면 식이 너무 길다'는 출처의 증명 가운데의 설명과 연습문제와 같은 내용이고, 예시 '층을 하나 더할 때 늘어나는 것'은 두 식의 길이를 견주는 출처의 풀이 예와 같은 발상이다. 확인 질문 'SAT 처럼 있다만 쓰는 식으로는 왜 안 됩니까?'의 물음은 출처의 연습문제에도 있는데, 출처는 식의 길이를 묻고 이 항목은 NP 와의 관계로 답한다. (7)의 앞쪽은 출처의 참·거짓 연습문제 (b)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,7 +11,7 @@ requires: [cnf-formula, cook-levin-theorem, np-complete-language, polynomial-tim
 proof: full
 sources:
   - ref: valentin-berechenbarkeit-und-komplexitaet
-    loc: "Komplexität, 02_komplexitaet.tex:1358–1421 (Satz: 3-SAT 의 NP 완전성과 증명)"
+    loc: "Komplexität, 02_komplexitaet.tex:1358–1422 (Satz: 3-SAT 의 NP 완전성과 증명)"
     checked: original
     note: "긴 절을 새 변수 k − 3 개로 자르는 방법이 이 항목과 같다. 출처는 리터럴이 하나나 둘인 절에 새 변수를 더해 절을 두 배로 늘리고, 이 항목은 리터럴을 겹쳐 적는다."
   - ref: cutesurtr-theory-of-computation-notes
@@ -23,7 +23,7 @@ sources:
     checked: original
     note: "출처의 3SAT 는 절의 길이가 3 이하인 것이고, 이 항목은 정확히 3 인 것이다. 새 변수의 번호를 짝에서 수로 가는 단사로 주는 대신, 이 항목은 앞 절들의 길이의 합으로 준다."
   - ref: barak-introduction-tcs
-    loc: "lec_13_Cook_Levin.md:241 (#cook-levin-thm), 311–325 (세 단계), 472 (#threenand-sat-thm)"
+    loc: "lec_13_Cook_Levin.md:241 (#cook-levin-thm), 307–325 (세 단계), 472 (#threenand-sat-thm)"
     checked: original
     note: "출처의 쿡–레빈 정리는 처음부터 3SAT 에 대한 진술이고, 회로와 NAND 의 식을 거쳐 증명한다."
 status: reviewed
