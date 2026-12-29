@@ -5,7 +5,7 @@ summary: 가환환 위의 가군을 준동형과 완전열로 다루는 강의�
 level: undergrad
 order: 76
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algebra-4, complex-linear-algebra, ring-theory-2, modules-over-euclidean-domains, simplicial-homology, representation-theory-2, category-theory-intro, commutative-algebra-intro]
+requires: [combinatorics-and-graphs, polynomials-fields-and-galois, representation-theory-of-finite-groups, field-theory-2, group-actions-and-sylow, riemann-integral, knot-theory-intro, linear-algebra-2, language-of-math, number-theory-intro, abstract-algebra, linear-algebra-4, complex-linear-algebra, ring-theory-2, modules-over-euclidean-domains, simplicial-homology, representation-theory-2, category-theory-intro, commutative-algebra-intro]
 status: in-progress
 planned_units:
   - 텐서곱의 구성
