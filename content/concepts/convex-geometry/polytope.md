@@ -1,7 +1,7 @@
 ---
 title: 다포체
 title_en: Polytope
-aliases: [다포체의 차원, 아핀 사상으로 옮긴 다포체, convex polytope, dimension of a polytope, d-polytope]
+aliases: [볼록 다포체, 다포체의 차원, 아핀 사상으로 옮긴 다포체, convex polytope, dimension of a polytope, d-polytope]
 kind: definition
 field: convex-geometry
 msc: ["52B05", "52A20"]

@@ -1,7 +1,7 @@
 ---
 title: 유계인 다면체와 유한집합의 볼록 껍질
 title_en: Bounded Polyhedra and Convex Hulls of Finite Sets
-aliases: [유계인 다면체, 볼록 다포체, 바일–민코프스키 정리의 유계인 경우, polytope, V-polytope, H-polytope, bounded polyhedra]
+aliases: [유계인 다면체, 바일–민코프스키 정리의 유계인 경우, V-polytope, H-polytope, bounded polyhedra]
 kind: theorem
 field: convex-geometry
 msc: ["52B11", "52B05"]
