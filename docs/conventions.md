@@ -125,6 +125,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 볼록 최적화 입문 | [`convex-optimization-intro.md`](conventions/convex-optimization-intro.md) |
 | 에르고딕 이론 입문 | [`ergodic-theory-intro.md`](conventions/ergodic-theory-intro.md) |
 | 수리통계학 입문 | [`mathematical-statistics-intro.md`](conventions/mathematical-statistics-intro.md) |
+| 격자와 수의 기하 | [`geometry-of-numbers-intro.md`](conventions/geometry-of-numbers-intro.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 
