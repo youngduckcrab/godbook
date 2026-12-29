@@ -7,8 +7,6 @@ order: 77
 track: 대수
 requires: [number-theory-intro, number-theory-3, linear-algebra-2, modules-over-euclidean-domains, multivariable-analysis-2, number-fields, abstract-algebra, language-of-math, linear-algebra, analysis-intro, topology-intro, riemann-integral, linear-algebra-3, linear-algebra-4, complex-linear-algebra, combinatorics-and-graphs, multivariable-analysis, representation-theory-of-finite-groups, simplicial-homology, convexity-and-linear-programming, symmetry-of-plane-and-space, polynomials-fields-and-galois, set-theory-size-order-choice, posets-and-matroids, group-actions-and-sylow, field-theory-2, ring-theory-2, knot-theory-intro]
 status: in-progress
-planned_units:
-  - 상호 법칙과 응용
 ---
 
 삼각형, 정육면체, 그리고 그것들을 더 높은 차원으로 넓힌 도형은 모두 유한 개의 점의 볼록 껍질입니다. 이런 도형을 다포체라 부릅니다. 이 강의는 다포체에 관해 두 가지를 셉니다. 하나는 꼭짓점, 모서리, 면의 개수이고, 다른 하나는 다포체 안에 든 격자점, 곧 좌표가 모두 정수인 점의 개수입니다.
