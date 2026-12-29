@@ -11,13 +11,21 @@ requires: [mathematical-induction, real-number-arithmetic, order-properties-of-r
 proof: full
 sources:
   - ref: afp-partitions-and-q-series
-    loc: "Pentagonal_Number_Theorem.thy:424 (Partition'_le); 증명의 설명 399–423"
+    loc: "Partition'_le, Pentagonal_Number_Theorem/Pentagonal_Number_Theorem.thy:424; 증명의 설명, 401–423행"
     checked: original
-    note: "출처는 n > 1 에서 π·exp(π√(2n/3))/√(6(n − 1)) 이하라는 부등식을 증명하고, 증명은 판 린트의 것을 아포스톨의 책 14.5 정리를 따라 옮긴 것이라고 적는다. n 이 크면 (3)보다 작은 상한이다. 출처의 증명은 pt(m) ≥ pt(n)(m ≥ n)을 함께 쓰고, 이 항목은 급수의 항 하나만 쓴다."
+    note: "출처는 n > 1 에서 π·exp(π√(2n/3))/√(6(n − 1)) 이하라는 부등식을 증명하고, 증명은 판 린트의 것을 아포스톨의 책 14.5 정리를 따라 옮긴 것이라고 적는다. n 이 크면 (3)보다 작은 상한이다. 출처의 증명은 pt(m) ≥ pt(n)(m ≥ n)을 함께 쓰고, 이 항목은 급수의 항 하나만 쓴다. 증명의 가운데에 있는 ln(1/φ(x)) ≤ π²/(6t)(t = (1 − x)/x)가 (1)에 해당한다. 설명의 끝(420–422행)이 역사와 맥락에 적은 점근식을 적는다."
   - ref: nathanson-erdos-partitions
     loc: "1 Asymptotic formulas for partition functions, (2), p. 1"
     checked: original
-    note: "출처의 (2)는 분할의 개수의 로그가 π√(2n/3)에 가까이 간다는 것이다. (3)의 지수가 그 수이다."
+    note: "출처의 (2)는 분할의 개수의 로그와 π√(2n/3)의 비가 1로 간다는 것이다. (3)의 지수가 그 수이다."
+  - ref: cohen-antonir-shapira-hardy-ramanujan
+    loc: "1.1 Historical perspective, p. 2"
+    checked: original
+    note: "출처는 하디와 라마누잔이 초등적인 방법으로 log p(n) ≤ √(8n) 을 얻었다고 적는다. (3)의 지수 π√(2n/3) 은 √(8n) 보다 작다."
+  - ref: grinberg-introduction-to-algebraic-combinatorics
+    loc: "4.1.1 Definitions, p. 206"
+    checked: original
+    note: "n 이 14 이하일 때의 p(n) 의 표와 p(100) = 190 569 292 가 있다. 예시 '상한과 실제 값'의 두 값이 여기에 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

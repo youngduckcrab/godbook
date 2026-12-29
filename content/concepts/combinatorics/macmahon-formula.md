@@ -13,15 +13,15 @@ sources:
   - ref: bal-bhatnagar-partition-frequency
     loc: "2. Enumeration of Partitions, 식 (2.1) (p. 5), Examples 2.1 의 (5) Plane partitions (p. 9)"
     checked: original
-    note: "(2)의 등식을 진술로 쓰는 곳이다. 출처는 식 (2.1)의 무한곱에서 k번째 인수의 지수를 k 로 둔 것이 평면 분할의 경우라고 말하고, 크기 k 의 항이 k 가지 색을 갖는 분할로 읽을 수 있다고 하며 다른 책의 정리를 가리킨다. 증명은 적지 않는다. 예시 '색을 칠한 분할로 센 4 차 계수' 는 이 해석을 쓴다."
+    note: "(2)의 등식을 진술로 쓰는 곳이다. 출처는 식 (2.1)의 무한곱에서 k번째 인수의 지수를 k 로 둔 것이 평면 분할의 경우라고 말하고, 크기 k 의 항이 k 가지 색을 갖는 분할로 읽을 수 있다고 하며 다른 책의 정리를 가리킨다. 증명은 적지 않는다. 예시 '색을 칠한 분할로 센 $4$차 계수'는 이 해석을 쓴다."
   - ref: hopkins-rsk-via-local-transformations
     loc: "3. An application: hook-length formulas, Corollary 14 (p. 9)"
     checked: original
-    note: "(1)은 이 따름정리에서 모양을 직사각형으로 둔 것이다. 직사각형을 키워 (2)와 (3)을 얻는 증명은 이 사이트가 썼다."
+    note: "(1)은 이 따름정리에서 모양을 직사각형으로 둔 것이다. 출처는 모양 λ 를 하나 정한 꼴까지만 다루고, 이 항목은 직사각형을 키워 (2)와 (3)을 얻는다."
   - ref: moshkovitz-shapira-erdos-szekeres
-    loc: "1.2 High-dimensional integer partitions, 식 (3)과 그 앞 문단 (p. 3); 2.2 의 마지막 문단 (pp. 10–11)"
+    loc: "1.2 High-dimensional integer partitions, 식 (3)과 그 앞 문단 (p. 3), p. 4 의 첫 두 문단; p. 5; 2.2 의 마지막 문단 (pp. 10–11)"
     checked: original
-    note: "출처가 'MacMahon’s formula' 라 부르는 식 (3)은 이 항목의 (2)와 다른 공식이다. n × n 행렬이고 값도 n 이하인 평면 분할의 개수 P₂(n) 을 유한 곱으로 적은 것이고, pp. 10–11 은 a × b 직사각형 안에서 값이 c 이하인 것의 개수도 적는다. 이 항목은 값의 크기를 제한한 개수를 다루지 않는다. 출처는 평면 분할을 1897년에 맥마흔이 도입했다고 적는다."
+    note: "출처가 p. 5 에서 'MacMahon’s formula' 라 부르는 식 (3)은 이 항목의 (2)와 다른 공식이다. n × n 행렬이고 값도 n 이하인 평면 분할의 개수 P₂(n) 을 유한 곱으로 적은 것이고, pp. 10–11 은 a × b 직사각형 안에서 값이 c 이하인 것의 개수도 적는다. 이 항목은 값의 크기를 제한한 개수를 다루지 않는다. 출처는 평면 분할을 1897년에 맥마흔이 도입했다고 적는다. 값의 합을 정해 세는 문제는 p. 4 에서 따로 말한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

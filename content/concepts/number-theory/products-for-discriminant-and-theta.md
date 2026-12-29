@@ -11,15 +11,15 @@ requires: [number-of-elements-is-unique, even-and-odd, finite-products-in-a-comm
 proof: full
 sources:
   - ref: cohen-introduction-modular-forms
-    loc: "3.6절, Theorem 3.21, p. 20; 3.7절 Product Expansions and the Dedekind Eta Function, Theorem 3.27, p. 23; Corollary 3.28, p. 23–24"
+    loc: "3.6 The Ramanujan Delta Function, pp. 19–20, Theorem 3.21, p. 20; 3.7 Product Expansions and the Dedekind Eta Function, Theorem 3.27, p. 23; Corollary 3.28, pp. 23–24; 6.5 Modular Forms with Characters, pp. 49–50"
     checked: original
-    note: "Theorem 3.21 이 𝚫 의 곱이고, Theorem 3.27 은 |q| < 1 인 수 q 에 대한 야코비 삼중곱이다."
+    note: "Theorem 3.21 이 𝚫 의 곱이고, Theorem 3.27 은 |q| < 1 인 수 q 에 대한 야코비 삼중곱이다. Corollary 3.28 은 오각수 정리와 세제곱 등식이고, 출처는 그 아래에 (q; q)_∞³ 의 처음 몇 항을 적는다(p. 24). 예시 '세제곱 등식으로 구한 $\\boldsymbol{\\tau}(2)$와 $\\boldsymbol{\\tau}(3)$'은 그 등식을 쓰고, 두 값은 출처 p. 20 의 전개 q − 24q² + 252q³ − ⋯ 에도 있다. 6.5절은 세타 함수의 제곱을 약수에 부호를 붙여 더한 수의 급수로 적어 (4)와 같은 내용을 무게 1 의 모듈러 형식으로 얻는다. 출처의 θ(τ) 는 exp(2πiτ) 의 급수이므로 이 항목의 𝚯(2τ) 이다."
   - ref: gasper-q-series-lecture-notes
-    loc: "2.2 Jacobi’s triple product identity and theta functions, (2.2.4)–(2.2.9), p. 10–11"
+    loc: "2.2 Jacobi’s triple product identity and theta functions, (2.2.4)–(2.2.9), pp. 10–11"
     checked: original
     note: "(2)의 두 등식은 출처의 ϑ₃과 ϑ₄의 곱 (2.2.8), (2.2.9)에서 x = 0 인 경우이다. 출처는 삼중곱에 z 의 값을 넣어 얻는다."
   - ref: afp-partitions-and-q-series
-    loc: "Theta_Functions_Jacobi_Triple_Product.thy:32 (jacobi_theta_nome_triple_product_complex), 913 (jacobi_theta_nome_1_left_nonzero_complex)"
+    loc: "jacobi_theta_nome_triple_product_complex, Theta_Functions/Jacobi_Triple_Product.thy:32; jacobi_theta_nome_1_left_nonzero_complex, Theta_Functions/Jacobi_Triple_Product.thy:913"
     checked: original
     note: "앞의 것은 |q| < 1 에서의 삼중곱이고, w = 1 로 두면 (2)의 첫째 등식이다. 뒤의 것은 |q| < 1 이면 세타 함수의 값이 0 이 아니라는 것으로 (3)에 해당한다."
   - ref: defranco-two-squares

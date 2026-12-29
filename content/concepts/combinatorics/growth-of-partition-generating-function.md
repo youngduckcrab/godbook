@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: nathanson-erdos-partitions
-    loc: "2 Estimates for sums of exponential functions, Lemma 2, p. 2"
+    loc: "1 Asymptotic formulas for partition functions, p. 2 의 첫머리; 2 Estimates for sums of exponential functions, Lemma 2, pp. 2–3"
     checked: original
-    note: "출처의 Lemma 2 는 e⁻ˣ/(1 − e⁻ˣ)² 을 1/x² 과 견주는 부등식이다. (2)의 증명은 1/(exp(u) − 1)을 1/u 과 견준다. 출처는 생성함수의 크기를 거치지 않고 np(n)의 등식에 대한 귀납으로 분할의 개수를 어림한다."
+    note: "출처의 Lemma 2 는 e⁻ˣ/(1 − e⁻ˣ)² 을 1/x² 과 견주는 부등식이다. x > 0 이면 1/x² 보다 작고, 0 < x ≤ 1 이면 1/x² − 2 보다 크다. (2)의 증명은 1/(exp(u) − 1)을 1/u 과 견준다. 출처는 생성함수의 크기를 거치지 않고 np(n)의 등식에 대한 귀납으로 분할의 개수를 어림한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

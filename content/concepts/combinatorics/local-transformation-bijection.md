@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, composition-preserves-injec
 proof: full
 sources:
   - ref: hopkins-rsk-via-local-transformations
-    loc: "1. Introduction, Example 2 (pp. 2–3); 2. The RSK algorithm via toggles, p. 5 의 끝부터 Example 8 까지 (pp. 5–7), Proposition 9 (p. 7), Proposition 10 (pp. 7–8); Example 20 (p. 13)"
+    loc: "1. Introduction, Example 2 (pp. 2–3); 2. The RSK algorithm via toggles, p. 5 의 끝부터 Example 8 까지 (pp. 5–7), Proposition 9 (p. 7), Proposition 10 (pp. 7–8); 4. RSK = RSK: the Greene-Kleitman invariant and the octahedron recurrence, p. 12, Example 20 (p. 13)"
     checked: original
-    note: "출처는 이 사상을 'RSK' 라는 이름으로 부르고, 모양이 λ 인 'N-tableau' 에서 역평면분할로 가는 전단사라는 것을 Proposition 10 으로 증명한다. (3)이 그것이다. 출처는 칸을 더하는 차례를 정해 두지 않고, 차례를 바꾸어도 결과가 같다는 것을 Proposition 9 로 보인다. 이 항목은 행을 따라가는 차례 하나로 정의해 그 명제를 쓰지 않는다. (4)는 Example 8 의 첫 줄, (5)는 Example 8 의 2 × 2 모양의 식과 같다. Example 8 에는 훅 모양의 식도 있다. '$3 \\times 3$ 행렬 하나를 끝까지 옮기기'의 행렬과 결과는 출처 Example 2 와 Example 20 의 것이고, 출처는 그것을 표의 삽입을 거쳐 구한다. 출처는 4절에서 이 사상이 고전적인 대응과 같다는 것을 다룬다. 이 항목은 그것을 진술하지 않는다."
+    note: "출처는 이 사상을 'RSK' 라는 이름으로 부르고, 모양이 λ 인 'N-tableau' 에서 역평면분할로 가는 전단사라는 것을 Proposition 10 으로 증명한다. (3)이 그것이다. 출처는 칸을 더하는 차례를 정해 두지 않고, 차례를 바꾸어도 결과가 같다는 것을 Proposition 9 로 보인다. 이 항목은 행을 따라가는 차례 하나로 정의해 그 명제를 쓰지 않는다. (4)는 Example 8 의 첫 줄, (5)는 Example 8 의 2 × 2 모양의 식과 같다. Example 8 에는 훅 모양의 식도 있다. '$3 \\times 3$ 행렬 하나를 끝까지 옮기기'의 행렬과 결과는 출처 Example 2 의 것이고, 거기에서는 반표준 표의 쌍과 겔판트–체틀린 배열을 거쳐 구한다. Example 20 은 같은 행렬에서 단계마다의 값을 3차원 배열로 적는다. '되돌리기'가 하는 일은 Proposition 10 의 증명의 역사상이다. 출처는 4절에서 행렬 위에서는 이 사상이 고전적인 대응과 같다는 것을 다룬다. 이 항목은 그것을 진술하지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

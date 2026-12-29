@@ -11,9 +11,13 @@ requires: [set, subset, cartesian-product, function, finite-set, subset-of-finit
 proof: full
 sources:
   - ref: afp-partitions-and-q-series
-    loc: "Pentagonal_Number_Theorem.thy:242 (fps_Partition'_eq), 321 (sums_inverse_euler_phi_complex)"
+    loc: "fps_Partition'_eq, Pentagonal_Number_Theorem/Pentagonal_Number_Theorem.thy:242; sums_inverse_euler_phi_complex, 321행; sums_inverse_euler_phi_real, 338행; sums_euler_phi_complex, 202행"
     checked: original
-    note: "(5)의 등식 Σp(k)zᵏ = 1/φ(z)(|z| < 1)가 출처의 sums_inverse_euler_phi_complex 이다. 출처는 정칙함수의 멱급수 전개와 고른 극한으로 형식적 멱급수와 수렴하는 급수를 잇는다. 이 항목은 절댓값의 합의 순서를 바꾸는 것으로 잇고 정칙함수를 쓰지 않는다."
+    note: "(5)의 등식 Σp(k)zᵏ = 1/φ(z)(|z| < 1)가 출처의 sums_inverse_euler_phi_complex 이다. 출처는 정칙함수의 멱급수 전개와 고른 극한으로 형식적 멱급수와 수렴하는 급수를 잇는다. 이 항목은 절댓값의 합의 순서를 바꾸는 것으로 잇고 정칙함수를 쓰지 않는다. 202행의 정리는 |q| < 1 에서 φ(q) 의 값을 오각수가 지수인 급수의 합으로 적는다."
+  - ref: grinberg-introduction-to-algebraic-combinatorics
+    loc: "3.2절, p. 48; 3.5.1 Defining substitution, pp. 73–74"
+    checked: original
+    note: "출처는 형식적 멱급수에 수를 넣는 일이 언제나 되지는 않는다는 것을 1 + x + x² + ⋯ 에 1 을 넣는 것과 Σ n! xⁿ 으로 보인다. 이 항목은 절댓값의 합이 유한할 때만 값을 정한다. '값이 있는 원소의 역원에 값이 없을 수 있다'는 같은 급수 1 + q + q² + ⋯ 에 2 를 넣는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

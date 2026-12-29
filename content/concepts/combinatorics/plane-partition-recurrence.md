@@ -11,9 +11,9 @@ requires: [cartesian-product, formal-power-series, summable-family-of-power-seri
 proof: full
 sources:
   - ref: bal-bhatnagar-partition-frequency
-    loc: "3. Connection with arithmetic functions, Proposition 3.1 (p. 10), Remarks 의 (1), (4), Example 3.1 (p. 11)"
+    loc: "2. Enumeration of Partitions, Examples 2.1 의 (5) (p. 9); 3. Connection with arithmetic functions, Proposition 3.1 (p. 10), Remarks 의 (1), (4) (p. 11), Example 3.1 (pp. 11–12)"
     checked: original
-    note: "(2)는 Example 3.1 이 평면 분할의 'well-known recursion' 으로 적는 식이다. 출처의 PL(n) 이 pp(n) 이다. (1)은 식 (3.3b)에서 z = 1, b_k = k 로 둔 것이다. 출처는 분할에 나오는 항의 개수를 세는 행렬로 이 식들을 얻고, Remarks 의 (4)에서 이런 결과가 로그 도함수로 얻어지던 것이라고 말한다. 이 항목의 증명은 그 로그 도함수의 길이다. 확인 질문 '지수를 바꾼 무한곱에서는 점화식이 어떻게 되나요?' 는 식 (3.1)과 (3.3a)에서 z = 1 로 둔 일반 꼴이다."
+    note: "(2)는 Example 3.1 이 평면 분할의 'well-known recursion' 으로 적는 식이다. 출처의 PL(n) 이 pp(n) 이다. (1)은 식 (3.3b)에서 z = 1, b_k = k 로 둔 것이다. 출처는 분할에 나오는 항의 개수를 세는 행렬로 이 식들을 얻고, Remarks 의 (4)에서 이런 결과가 로그 도함수로 얻어지던 것이라고 말한다. 이 항목의 증명은 그 로그 도함수의 길이다. 확인 질문 '지수를 바꾼 무한곱에서는 점화식이 어떻게 되나요?' 는 식 (3.1)과 (3.3a)에서 z = 1 로 둔 일반 꼴이다. 출처는 모든 b_k 를 r 로 둔 경우의 점화식도 적는다(p. 12)."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

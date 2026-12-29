@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, bijective-iff-inverse-is-a-
 proof: full
 sources:
   - ref: hopkins-rsk-via-local-transformations
-    loc: "2. The RSK algorithm via toggles, p. 5 의 끝부터 Example 8 앞까지와 Figure 1 (pp. 5–6), Proposition 10 의 증명 (pp. 7–8), Proposition 11 의 증명의 식 (p. 8), Example 8 (p. 7)"
+    loc: "2. The RSK algorithm via toggles, p. 5 의 끝부터 Example 8 앞까지와 Figure 1 (pp. 5–6), Example 8 (pp. 6–7), Proposition 10 의 증명 (pp. 7–8), Proposition 11 의 증명의 식 (p. 8)"
     checked: original
-    note: "출처는 칸을 하나 더할 때 대각선 위의 값을 두 한계 사이에서 'toggle' 한다고 말하고, 이웃한 대각선의 값을 α_k, γ_k 로, 바꿀 값을 β_k 로 쓴다. 이 항목의 이름과 글자가 이것이다. 출처는 표 하나를 만드는 절차의 한 단계로 적고, 이 항목은 그 한 단계를 따로 떼어 (2)와 (3)을 진술한다. 되돌리는 규칙은 Proposition 10 의 증명에, 대각선의 합의 식은 Proposition 11 의 증명에 있다. 출처의 증명은 모든 k ≥ 1 에 걸친 합으로 적고, 이 항목은 k 의 범위의 끝에서 두 값 가운데 하나가 0 이라는 것을 따로 밝힌다. '토글하지 않고 새 칸만 적으면 (3)의 식이 깨지는 경우'는 출처 Example 8(p. 7)이 (1, 1)의 값을 토글하는 것과 같은 모양을 쓴다."
+    note: "출처는 칸을 하나 더할 때 대각선 위의 값을 두 한계 사이에서 'toggle' 한다고 말하고, 이웃한 대각선의 값을 α_k, γ_k 로, 바꿀 값을 β_k 로 쓴다. 이 항목의 이름과 글자가 이것이다. 출처는 표 하나를 만드는 절차의 한 단계로 적고, 이 항목은 그 한 단계를 따로 떼어 (2)와 (3)을 진술한다. 되돌리는 규칙은 Proposition 10 의 증명에, 대각선의 합의 식은 Proposition 11 의 증명에 있다. 출처의 증명은 모든 k ≥ 1 에 걸친 합으로 적고, 이 항목은 k 의 범위의 끝에서 두 값 가운데 하나가 0 이라는 것을 따로 밝힌다. '토글하지 않고 새 칸만 적으면 (3)의 식이 깨지는 경우'는 출처 Example 8(p. 7)이 (1, 1)의 값을 토글하는 것과 같은 모양을 쓴다. '첫째 행에 칸을 더할 때'는 Example 8 의 첫 줄(p. 6)에서 부분합이 나오는 까닭이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

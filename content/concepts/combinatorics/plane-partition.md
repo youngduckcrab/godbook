@@ -13,13 +13,13 @@ sources:
   - ref: moshkovitz-shapira-erdos-szekeres
     loc: "1.2 High-dimensional integer partitions, Figure 1 과 그 아래 문단, 식 (3)과 그 앞 문단 (p. 3)"
     checked: original
-    note: "출처는 행과 열을 따라 커지지 않는, 0 이상인 정수의 행렬을 'plane partition' 이라 하고, 자리 (i, j) 에 값만큼의 높이로 쌓은 그림으로 읽는다. 크기가 정해진 행렬이 아니라 끝없는 배열 위에서 정의하고 0 이 아닌 값이 유한 개라는 조건을 둔 것은 이 항목의 꼴이다. 출처의 P₂(n) 은 n × n 이고 값이 n 이하인 행렬의 개수이고, 크기를 정해 세는 pp(n) 과 다른 수이다. 출처의 각주 2 는 수의 분할을 커지지 않는 열로 적는 약속을 적는다."
+    note: "출처는 행과 열을 따라 커지지 않는, 0 이상인 정수의 행렬을 'plane partition' 이라 하고, 자리 (i, j) 에 값만큼의 높이로 쌓은 그림으로 읽는다. 출처는 행렬 A 로 말하고, 이 항목은 끝없는 배열 위의 함수로 정의해 0 이 아닌 값이 유한 개라는 조건을 둔다. 출처의 P₂(n) 은 n × n 이고 값이 n 이하인 행렬의 개수이고, 크기를 정해 세는 pp(n) 과 다른 수이다. 출처의 각주 2 는 수의 분할을 커지지 않는 열로 적는 약속을 적는다. (5)가 말하는 한 행짜리를 출처는 'line partition' 이라 부르고, 평면 분할을 그 2차원 꼴이라고 말한다."
   - ref: hopkins-rsk-via-local-transformations
     loc: "2. The RSK algorithm via toggles, Definition 6 (pp. 4–5); 3. An application: hook-length formulas, p. 8 의 첫 문단"
     checked: original
     note: "출처의 'N-tableau of shape λ' 가 이 항목의 정수표, '(weak) reverse plane partition of shape λ' 가 역평면분할이다. 출처는 0 을 값으로 허락한다는 뜻의 'weak' 를 뒤에서 생략한다. 크기는 출처가 p. 8 에서 역평면분할의 'weight' 라 하고 |T| 로 쓰는 수이다."
   - ref: bal-bhatnagar-partition-frequency
-    loc: "2절의 예 (5) Plane partitions (p. 9), 3절의 Example 3.1 (p. 11)"
+    loc: "2. Enumeration of Partitions, Examples 2.1 의 (5) Plane partitions (p. 9); 3. Connection with arithmetic functions, Example 3.1 (p. 11)"
     checked: original
     note: "출처는 평면 분할의 개수를 PL(n) 으로 쓰고, 약수의 제곱의 합이 나오는 점화식을 적는다. 이 항목의 pp(n) 과 같은 수이고, 그 점화식으로 n 이 10 이하일 때의 값을 셈하면 직접 센 값과 같다."
 status: reviewed

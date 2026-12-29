@@ -11,9 +11,9 @@ requires: [injective-surjective-bijective, even-and-odd, ring, ring-homomorphism
 proof: full
 sources:
   - ref: defranco-two-squares
-    loc: "1 Introduction, (2), p. 1; 3.1 The vertices of G, (6)–(9), p. 4; 3.3 The vertices of G′, p. 7"
+    loc: "1 Introduction, (2), pp. 1–2; 2 Proof of Jacobi Triple Product, p. 3; 3.1 The vertices of G, (6)–(9), p. 4; 3.3 The vertices of G′, pp. 7–8; 3.6절, p. 11"
     checked: original
-    note: "(1)이 출처의 (2)이다. 출처는 (2)가 두 제곱수의 합의 개수의 식과 같은 말이라고 적고, 히르시혼의 증명이 야코비 삼중곱에서 출발한다고 적는다(p. 2). (6)–(9)는 문자 a 가 든 세 무한곱 사이의 등식이고, 3.3절은 그것을 a 로 미분한 뒤 a = 1 로 둔다. 출처는 이 과정을 그래프의 짝짓기로 옮겨 전단사를 만든다. 이 항목의 증명도 삼중곱 하나를 지수의 홀짝으로 나누어 삼중곱 둘과 견주는 길이지만, 미분 대신 이중수에서 ε 의 계수를 읽는다."
+    note: "(1)이 출처의 (2)이다. 출처는 (2)가 두 제곱수의 합의 개수의 식과 같은 말이라고 적고, 히르시혼의 증명이 야코비 삼중곱에서 출발한다고 적는다(p. 2). (6)–(9)는 문자 a 가 든 세 무한곱 사이의 등식이고, 3.3절에서 그것을 a 로 미분하고(p. 7), 3.6절에서 a = 1 로 둔다(p. 11). 출처는 이 과정을 그래프의 짝짓기로 옮겨 전단사를 만든다. 이 항목의 증명도 삼중곱 하나를 지수의 홀짝으로 나누어 삼중곱 둘과 견주는 길이지만, 미분 대신 이중수에서 ε 의 계수를 읽는다. 출처의 2절은 야코비 삼중곱도 그래프의 짝짓기로 증명한다."
   - ref: gasper-q-series-lecture-notes
     loc: "2.2 Jacobi’s triple product identity and theta functions, (2.2.1), p. 10"
     checked: original

@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "(2)의 진술은 출처의 식 (1)이다. 출처는 이것이 급수의 등식 (2)와 같은 말이라고 적는다. 이 항목의 증명도 급수의 등식의 계수를 견주는 것이다."
   - ref: afp-partitions-and-q-series
-    loc: "Sum_Of_Squares_Count.thy:1265 (소절 Jacobi's two-square Theorem)"
+    loc: "sum_of_two_squares_eq, Sum_Of_Squares_Count/Sum_Of_Squares_Count.thy:1421 (소절 Jacobi's two-square Theorem, 1265행부터); card_gauss_ints_with_norm'_prime_power, 978행; count_sos_2_double, 1477행; count_sos_2_eq_0_iff, 1485행"
     checked: original
-    note: "출처는 같은 정리를 가우스 정수의 환에서 증명한다. 이 항목은 멱급수로 한다."
+    note: "출처는 같은 정리를 가우스 정수의 환에서 증명한다. 이 항목은 멱급수로 한다. 따름으로 r₂(2n) = r₂(n)((4)의 둘째 식)과, r₂(n) = 0 인 것은 4로 나눈 나머지가 3인 소수 가운데 n 에서의 지수가 홀수인 것이 있을 때라는 판정('$n = 9$에서 판정과 견주기'가 쓰는 판정)을 적는다. 978행의 정리는 노름이 소수의 거듭제곱인 가우스 정수를 네 가역원을 곱한 것끼리 묶어 센 수이고, 네 배 하면 두 확인 질문의 r₂(pᵏ) 이다."
   - ref: cohen-introduction-modular-forms
     loc: "6.5절 Modular Forms with Characters, p. 50"
     checked: original
-    note: "출처는 무게 1 의 모듈러 형식의 공간이 1차원이라는 것에서 같은 식을 얻는다. 약수마다 4 로 나눈 나머지가 1 이면 1, 3 이면 −1 을 주어 더한 수의 네 배로 적는다."
+    note: "출처는 무게 1 의 모듈러 형식의 공간이 1차원이라는 것에서 같은 식을 얻는다. 약수마다 4 로 나눈 나머지가 1 이면 1, 3 이면 −1 을 주어 더한 수의 네 배로 적는다. 이 식을 본질적으로 페르마가 발견했다고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

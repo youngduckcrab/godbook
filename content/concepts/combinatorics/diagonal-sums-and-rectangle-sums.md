@@ -11,9 +11,9 @@ requires: [function, mathematical-induction, finite-set, number-of-elements-is-u
 proof: full
 sources:
   - ref: hopkins-rsk-via-local-transformations
-    loc: "1. Introduction, Definition 3 (p. 3); 2. The RSK algorithm via toggles, Definition 7 (p. 5), Proposition 11 (p. 8); 3. An application: hook-length formulas, Proposition 13 (p. 9)"
+    loc: "1. Introduction, Definition 3 (p. 3)과 성질 (b) (p. 4); 2. The RSK algorithm via toggles, Definition 7 과 그 뒤 (p. 5), Proposition 11 (p. 8); 3. An application: hook-length formulas, Proposition 13 (p. 9)"
     checked: original
-    note: "Definition 7 의 'border box' 가 테두리 칸, 'rectangle sum' 이 직사각형의 합이고, 대각선의 합은 Definition 3 의 것을 옮겨 쓴 것이다. (2)는 Proposition 11 이다. 출처는 직사각형의 합을 행의 합과 열의 합으로 고쳐 적어 귀납하고, 이 항목은 직사각형 넷의 포함과 배제로 귀납한다. 새 칸의 대각선의 합을 이웃한 세 대각선의 합으로 적는 식은 출처와 같다. (4)는 Proposition 13 에 해당한다."
+    note: "Definition 7 의 'border box' 가 테두리 칸, 'rectangle sum' 이 직사각형의 합이고, 대각선의 합은 Definition 3 의 것을 옮겨 쓴 것이다. (2)는 Proposition 11 이다. 출처는 직사각형의 합을 행의 합과 열의 합으로 고쳐 적어 귀납하고, 이 항목은 직사각형 넷의 포함과 배제로 귀납한다. 새 칸의 대각선의 합을 이웃한 세 대각선의 합으로 적는 식은 출처와 같다. (4)는 Proposition 13 에 해당한다. (3)의 개수는 출처가 Proposition 13 의 증명에서 쓰는 말, 곧 t_ij 가 드는 직사각형의 합이 훅 길이만큼 있다는 것이다. '직사각형 모양에서 읽는 열의 합과 행의 합'은 출처의 성질 (b)와 p. 5 의 설명에 있는 내용이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

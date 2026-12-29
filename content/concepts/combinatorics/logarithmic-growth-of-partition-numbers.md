@@ -17,7 +17,7 @@ sources:
   - ref: cohen-antonir-shapira-hardy-ramanujan
     loc: "1.1 Historical perspective, (2), p. 2"
     checked: original
-    note: "출처는 하디와 라마누잔이 초등적인 방법으로 2√n ≤ log p(n) ≤ √(8n) 을 얻었다고 적고, (3)의 극한을 식 (2)로 적는다."
+    note: "출처는 하디와 라마누잔이 초등적인 방법으로 2√n ≤ log p(n) ≤ √(8n) 을 얻었다고 적고, (3)의 극한을 식 (2)로 적는다. 에르되시가 분할의 개수의 점화식에 대한 귀납으로 (2)를 증명했다는 것도 적는다."
   - ref: grinberg-introduction-to-algebraic-combinatorics
     loc: "4.5 References, (169), p. 273"
     checked: original
