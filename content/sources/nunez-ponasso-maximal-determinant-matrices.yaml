@@ -1,0 +1,10 @@
+type: thesis
+authors: [Guillermo Nuñez Ponasso]
+title: "Combinatorics of Complex Maximal Determinant Matrices"
+edition: "arXiv:2404.09040v2"
+year: 2023
+url: https://arxiv.org/abs/2404.09040
+arxiv: "2404.09040"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "Worcester Polytechnic Institute 박사학위 논문(2023년 8월), 받은 판은 2026년 2월의 v2 이다. PDF 258쪽이고 본문의 인쇄 쪽 = PDF 쪽 − 16 이다. Creative Commons 라이선스가 아니므로 이 사이트는 내용을 옮겨 싣지 않고 인용만 한다. 이 사이트가 쓰는 것은 4.4절의 q 를 4로 나눈 나머지가 3일 때의 페일리의 아다마르 행렬(93쪽), 5.1절의 아다마르 행렬의 위수 목록(115쪽), 5.2.3절의 페일리 행렬의 곱(135–136쪽)이다. 받은 PDF 의 sha256 의 처음 16자: cb0a276ca90f4bd2."
