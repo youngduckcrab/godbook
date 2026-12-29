@@ -5,10 +5,9 @@ summary: 함수 하나마다 수 하나를 주는 적분을 가장 작게 하는
 level: undergrad
 order: 69
 track: 해석
-requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, improper-integrals, linear-algebra, metric-spaces-and-completeness, series-and-power-series, multivariable-analysis, vector-calculus]
+requires: [language-of-math, analysis-intro, topology-intro, riemann-integral, improper-integrals, linear-algebra, linear-algebra-2, linear-algebra-3, metric-spaces-and-completeness, series-and-power-series, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-geometry-of-curves, convexity-and-linear-programming]
 status: in-progress
 planned_units:
-  - 오일러–라그랑주 방정식
   - 고전 문제
   - 끝점, 꺾인 점, 제약
   - 둘째 변분
