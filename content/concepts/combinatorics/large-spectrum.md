@@ -42,7 +42,14 @@ $$
 2. (자명한 지표와 문턱) $\eta \le 1$이면 $u_G \in \Lambda_\eta(A)$이다. $A \ne \emptyset$이고 $\eta > 1$이면 $\Lambda_\eta(A) = \emptyset$이다. $0 < \eta \le \eta'$이면 $\Lambda_{\eta'}(A) \subseteq \Lambda_\eta(A)$이다.
 3. (켤레와 옮기기) $\lambda \in \Lambda_\eta(A)$이면 $\overline{\lambda} \in \Lambda_\eta(A)$이다. $a \in G$이면 $\Lambda_\eta(a + A) = \Lambda_\eta(-A) = \Lambda_\eta(A)$이다.
 4. (나머지 계수)
-   - (i) $\sum_{\lambda \in \widehat{G} - \Lambda_\eta(A)} |\widehat{\chi_A}(\lambda)|^2\,|\widehat{\chi_B}(\lambda)|^2 \le \eta^2\,|G|\,|A|^2\,|B|$이다.
+   - (i)
+     $$
+     \begin{aligned}
+     &\sum_{\lambda \in \widehat{G} - \Lambda_\eta(A)} |\widehat{\chi_A}(\lambda)|^2\,|\widehat{\chi_B}(\lambda)|^2 \\
+     &\quad \le \eta^2\,|G|\,|A|^2\,|B|
+     \end{aligned}
+     $$
+     이다.
    - (ii) $\eta \le 1$이면
      $$
      \begin{aligned}
@@ -72,7 +79,13 @@ The following hold. Below, $A, B \subseteq G$ and $\eta > 0$.
 2. (Trivial character and threshold) If $\eta \le 1$, then $u_G \in \Lambda_\eta(A)$. If $A \ne \emptyset$ and $\eta > 1$, then $\Lambda_\eta(A) = \emptyset$. If $0 < \eta \le \eta'$, then $\Lambda_{\eta'}(A) \subseteq \Lambda_\eta(A)$.
 3. (Conjugation and translation) If $\lambda \in \Lambda_\eta(A)$, then $\overline{\lambda} \in \Lambda_\eta(A)$. If $a \in G$, then $\Lambda_\eta(a + A) = \Lambda_\eta(-A) = \Lambda_\eta(A)$.
 4. (Remaining coefficients)
-   - (i) $\sum_{\lambda \in \widehat{G} - \Lambda_\eta(A)} |\widehat{\chi_A}(\lambda)|^2\,|\widehat{\chi_B}(\lambda)|^2 \le \eta^2\,|G|\,|A|^2\,|B|$.
+   - (i)
+     $$
+     \begin{aligned}
+     &\sum_{\lambda \in \widehat{G} - \Lambda_\eta(A)} |\widehat{\chi_A}(\lambda)|^2\,|\widehat{\chi_B}(\lambda)|^2 \\
+     &\quad \le \eta^2\,|G|\,|A|^2\,|B|.
+     \end{aligned}
+     $$
    - (ii) If $\eta \le 1$, then
      $$
      \begin{aligned}
