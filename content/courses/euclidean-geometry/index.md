@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, linear-algebra, analysis-intro, complex-numbers, field-theory-2]
 status: in-progress
 planned_units:
-  - 삼각형의 중심들
   - 원에 대한 반전
 ---
 
