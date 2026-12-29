@@ -8,7 +8,6 @@ track: 기초
 requires: [abstract-algebra, language-of-math, number-theory-intro, analysis-intro, combinatorics-and-graphs, group-actions-and-sylow, set-theory-size-order-choice, mathematical-logic-intro, computability-and-incompleteness, computability-2, automata-and-formal-languages, discrete-probability, primality-and-factoring]
 status: in-progress
 planned_units:
-  - 쿡–레빈 정리
   - NP 완전 문제들
   - 공간 복잡도
   - 위계 정리와 신탁
