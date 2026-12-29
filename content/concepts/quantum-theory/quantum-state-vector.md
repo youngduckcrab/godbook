@@ -11,13 +11,17 @@ requires: [quantum-register, rank-one-operators, norm-in-complex-inner-product-s
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 1, Quantum state vectors, pp.12–16; Measuring quantum states, pp.17–18; Unitary operations, pp.18–19; Lesson 3, Irrelevance of global phases, pp.85–87; Lesson 9, pp.261–262"
+    loc: "Lesson 1, Quantum state vectors, pp.12–16; Measuring quantum states, pp.17–18; Unitary operations, pp.18–19; Examples of unitary operations on qubits, p.21; Lesson 3, Irrelevance of global phases, pp.85–87; Lesson 9, pp.261–262"
     checked: original
-    note: "pp.12–16 은 절댓값의 제곱의 합이 1 인 열벡터를 양자 상태 벡터라 한다. pp.17–18 은 기준 측정의 결과의 확률을 성분의 절댓값의 제곱으로 정한다. pp.18–19 는 유니터리 행렬이 나타내는 사상이 상태벡터를 늘 상태벡터로 보내는 선형사상과 같다고 적는다. (2)와 같은 내용이다. pp.85–87 은 절댓값 1 인 수를 곱한 만큼 다른 것을 전역 위상만 다르다고 하고, 유니터리 연산 뒤에도 그 관계가 남는다고 적는다. (3)과 겹친다. '확률은 같지만 전역 위상만 다른 것이 아닌 두 상태벡터'는 pp.86–87 의 예와 같은 두 벡터를 다루고, 출처도 유니터리 연산 뒤의 기준 측정으로 둘을 구별한다. pp.261–262 는 전역 위상만 다르면 밀도행렬이 같다는 것을 적는다. (3)의 (iii)의 한 방향이다."
+    note: "pp.12–16 은 절댓값의 제곱의 합이 1 인 열벡터를 양자 상태 벡터라 한다. pp.17–18 은 기준 측정의 결과의 확률을 성분의 절댓값의 제곱으로 정한다. pp.18–19 는 유니터리 행렬이 나타내는 사상이 상태벡터를 늘 상태벡터로 보내는 선형사상과 같다고 적는다. (2)와 같은 내용이다. pp.85–87 은 절댓값 1 인 수를 곱한 만큼 다른 것을 전역 위상만 다르다고 하고, 유니터리 연산 뒤에도 그 관계가 남는다고 적는다. (3)과 겹친다. '확률은 같지만 전역 위상만 다른 것이 아닌 두 상태벡터'는 p.21 과 pp.86–87 의 예와 같은 두 벡터를 다루고, 출처도 유니터리 연산 뒤의 기준 측정으로 둘을 구별한다. pp.261–262 는 전역 위상만 다르면 밀도행렬이 같다는 것을 적는다. (3)의 (iii)의 한 방향이다. p.86 은 성분의 일부에만 위상을 곱한 차이를 상대 위상의 차이라 한다. 반례 '자리마다 다른 수를 곱하기'가 그런 경우이다."
   - ref: de-wolf-quantum-computing
-    loc: "1.2.1절 Superposition, p.3; 1.2.2절 Measurement, pp.4–5; 부록 A.4, p.194"
+    loc: "1.2.1절 Superposition, p.3; 1.2.2절 Measurement, pp.4–5; 1.2.3절 Unitary evolution, p.7; 부록 A.4, p.194"
     checked: original
-    note: "1.2.1절은 상태를 기준이 되는 상태의 중첩으로, 1.2.2절은 측정의 확률을 진폭의 절댓값의 제곱으로 적는다. (1)과 이어진다. p.4 는 전역 위상을 곱해도 측정의 확률이 같다고 적는다. 부록 A.4 는 정사각행렬이 유니터리인 것과 단위벡터를 단위벡터로 보내는 것이 같다고 적는다. (2)와 같은 내용이다."
+    note: "1.2.1절은 상태를 기준이 되는 상태의 중첩으로, 1.2.2절은 측정의 확률을 진폭의 절댓값의 제곱으로 적는다. (1)과 이어진다. p.4 는 전역 위상을 곱해도 측정의 확률이 같다고 적는다. 1.2.3절과 부록 A.4 는 정사각행렬이 유니터리인 것과 단위벡터를 단위벡터로 보내는 것이 같다고 적는다. (2)와 같은 내용이다."
+  - ref: lomonaco-rosetta-stone
+    loc: "4.2절 Quantum mechanics: Part I. The state of a quantum system, p.10"
+    checked: original
+    note: "출처는 0 이 아닌 상수배만 다른 두 벡터가 같은 상태를 나타낸다고 하고, 그 가운데 단위벡터를 골라 쓴다. 단위벡터끼리 견주면 (3)의 (ii)에 의해 이 항목의 전역 위상만 다르다는 관계와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

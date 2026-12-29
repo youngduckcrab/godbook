@@ -11,9 +11,9 @@ requires: [two-player-game-strategies, chsh-game-classical-bound, quantum-regist
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 4, 4.3 The CHSH game, CHSH game strategy, pp.111–118"
+    loc: "Lesson 4, 4.3 The CHSH game, CHSH game strategy, pp.111–118; Geometric picture, pp.118–122; Lesson 7, Spectral theorem, Example 2, p.187"
     checked: original
-    note: "출처는 벨 상태를 나누어 갖고 질문에 따라 정한 각만큼 큐비트를 돌린 뒤 기준 측정으로 재는 전략을 적는다. 각은 첫째 사람이 0, π/4, 둘째 사람이 π/8, −π/8 이고, 이 항목의 관측량 Z, X, (Z+X)/√2, (Z−X)/√2 를 재는 것과 같다. pp.115–118 은 질문마다 네 답의 확률을 코사인으로 계산하여 이길 확률이 모두 같음을 보인다. 이 항목은 관측량의 대각합으로 계산한다."
+    note: "출처는 벨 상태를 나누어 갖고 질문에 따라 정한 각만큼 큐비트를 돌린 뒤 기준 측정으로 재는 전략을 적는다. 각은 첫째 사람이 0, π/4, 둘째 사람이 π/8, −π/8 이고, 이 항목의 관측량 Z, X, (Z+X)/√2, (Z−X)/√2 를 재는 것과 같다. pp.115–118 은 질문마다 네 답의 확률을 코사인으로 계산하여 이길 확률이 모두 같음을 보인다. 이 항목은 관측량의 대각합으로 계산한다. pp.118–122 는 두 사람이 재는 기저를 각으로 나타내고 답이 같을 확률을 두 각의 차이의 코사인의 제곱으로 적는다. p.187 은 아다마르 행렬의 스펙트럼 분해를 각 π/8 의 벡터로 적는다. 예시 '둘째 사람이 재는 기저를 각으로 적기'와 겹친다."
   - ref: de-wolf-quantum-computing
     loc: "17.2절 CHSH: Clauser-Horne-Shimony-Holt, pp.147–148"
     checked: original

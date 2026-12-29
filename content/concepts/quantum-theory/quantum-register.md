@@ -11,13 +11,13 @@ requires: [function-space-on-a-finite-set, sum-over-a-finite-set-in-an-abelian-g
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 1, Classical states and probability vectors, p.4; Quantum state vectors, pp.12–16; Unitary operations, pp.18–19; Lesson 3, Inner products, pp.73–76; Orthogonal and orthonormal sets, pp.76–77; Orthonormal sets and unitary matrices, pp.77–79"
+    loc: "Lesson 1, Classical states and probability vectors, p.4; Quantum state vectors, pp.12–16; Unitary operations, pp.18–19; Lesson 2, Unitary operations, pp.57–58; The swap operation, pp.60–61; Lesson 3, Inner products, pp.73–76; Orthogonal and orthonormal sets, pp.76–77; Orthonormal sets and unitary matrices, pp.77–79"
     checked: original
-    note: "출처는 유한하고 비어 있지 않은 고전 상태의 집합을 두고, 그 원소로 자리를 매긴 복소수의 열벡터를 쓴다. 이 항목은 열벡터 대신 집합 위의 함수를 쓴다. 출처의 내적 ⟨u|v⟩ 은 첫째 자리에 켤레가 붙는다. 이 항목의 ⟨u, v⟩ 는 둘째 자리에 켤레가 붙으므로, 출처의 ⟨u|v⟩ 은 이 항목의 ⟨v, u⟩ 이다. 출처의 |a⟩ 는 이 항목의 e_a 이다. pp.77–79 는 정사각행렬이 유니터리인 것과 열이 정규직교 기저인 것이 같다고 하고 열의 내적을 성분으로 가진 행렬로 설명한다. (3)의 (i)과 이어진다. p.79 는 정규직교 집합을 처음 몇 열로 가진 유니터리 행렬이 있다고 적는다. (3)의 (iv)와 이어진다. p.19 는 정사각이 아닌 행렬에서는 M†M 이 항등행렬이어도 MM† 는 아닐 수 있다고 경고한다. '유니터리 사상이지만 TT* 가 항등사상이 아닌 경우'가 그런 예이다."
+    note: "출처는 유한하고 비어 있지 않은 고전 상태의 집합을 두고, 그 원소로 자리를 매긴 복소수의 열벡터를 쓴다. 이 항목은 열벡터 대신 집합 위의 함수를 쓴다. 출처의 내적 ⟨u|v⟩ 은 첫째 자리에 켤레가 붙는다. 이 항목의 ⟨u, v⟩ 는 둘째 자리에 켤레가 붙으므로, 출처의 ⟨u|v⟩ 은 이 항목의 ⟨v, u⟩ 이다. 출처의 |a⟩ 는 이 항목의 e_a 이다. pp.77–79 는 정사각행렬이 유니터리인 것과 열이 정규직교 기저인 것이 같다고 하고 열의 내적을 성분으로 가진 행렬로 설명한다. (3)의 (i)과 이어진다. p.79 는 정규직교 집합을 처음 몇 열로 가진 유니터리 행렬이 있다고 적는다. (3)의 (iv)와 이어진다. p.19 는 정사각이 아닌 행렬에서는 M†M 이 항등행렬이어도 MM† 는 아닐 수 있다고 경고한다. '유니터리 사상이지만 TT* 가 항등사상이 아닌 경우'가 그런 예이다. p.13 은 큐비트를 고전 상태의 집합이 {0, 1} 인 시스템으로 정한다. pp.57–58 은 결정적이면서 유니터리인 연산이 치환행렬이고 켤레전치가 그 역이라고 적는다. (4)와 이어진다. pp.60–61 은 두 시스템의 내용을 맞바꾸는 연산을 정하고 두 큐비트일 때의 행렬을 적는다. '두 큐비트의 자리를 맞바꾸기'와 같은 사상이다."
   - ref: de-wolf-quantum-computing
-    loc: "1.2.1절 Superposition, p.3; 부록 A.3, p.194; 부록 A.4, p.194"
+    loc: "1.2.1절 Superposition, p.3; 1.3절 Qubits and quantum memory, p.7; 부록 A.3, p.194; 부록 A.4, pp.194–195"
     checked: original
-    note: "1.2.1절은 서로 구별되는 N 개의 고전 상태를 정규직교 기저로 하는 N 차원 공간의 벡터로 상태를 적는다. 부록 A.3 의 내적은 첫째 자리에 켤레가 붙고, p.194 의 각주가 수학에서는 둘째 자리에 붙이는 일이 많다고 알린다. 부록 A.4 는 정사각행렬이 유니터리인 것의 동치 조건을 내적과 노름으로 적는다."
+    note: "1.2.1절은 서로 구별되는 N 개의 고전 상태를 정규직교 기저로 하는 N 차원 공간의 벡터로 상태를 적는다. 부록 A.3 의 내적은 첫째 자리에 켤레가 붙고, p.194 의 각주가 수학에서는 둘째 자리에 붙이는 일이 많다고 알린다. 부록 A.4 는 정사각행렬이 유니터리인 것의 동치 조건을 내적과 노름으로 적는다. 1.3절은 큐비트 하나의 상태를 ℂ² 의 벡터로 적고 n 큐비트의 기저가 2ⁿ 개라고 적는다. (1)의 (ii)와 이어진다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,13 @@ requires: [quantum-register, rank-one-operators, quantum-state-vector, joint-reg
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 10, pp.314–315"
+    loc: "Lesson 10, 10.3 Equivalence of the representations, pp.314–315"
     checked: original
     note: "출처는 행렬의 열을 차례로 쌓아 벡터를 만드는 사상과, 벡터를 첫째 자리에 따라 나눈 조각을 열로 하는 행렬을 쓴다. 출처의 그 행렬은 첫째 레지스터의 공간에서 둘째 레지스터의 공간으로 가므로, 이 항목의 대응이 주는 작용소의 전치이다. 출처도 벡터로 바꾸는 방법에 두 가지 약속이 있다고 적는다."
   - ref: de-wolf-quantum-computing
-    loc: "부록 A.6 Tensor products, pp.196–197; 17장 연습문제 1, 3, p.151"
+    loc: "1장 연습문제 15 (a), 16 (b), p.12; 부록 A.6 Tensor products, pp.196–197; 17.4절, p.150; 17장 연습문제 1, 3, p.151"
     checked: original
-    note: "크로네커 곱과 전치의 관계가 성질의 목록에 있다. p.151 의 연습문제에 (4)의 (ii), (iii)에서 레지스터가 큐비트나 큐비트 여러 개이고 작용소가 유니터리 사상인 경우가 있다. 이 항목의 진술과 증명은 성분의 계산으로 새로 썼다."
+    note: "크로네커 곱과 전치의 관계가 성질의 목록에 있다. p.151 의 연습문제에 (4)의 (ii), (iii)에서 레지스터가 큐비트나 큐비트 여러 개이고 작용소가 유니터리 사상인 경우가 있다. 이 항목은 일반의 레지스터에서 성분의 계산으로 증명한다. 1장 연습문제 15 (a)는 EPR 쌍의 한쪽에 작용소를 쓴 대각합이 그 작용소의 대각합의 반이라는 식이고, 큐비트에서 B 가 항등사상인 (4)의 (iv)이다. 16 (b)는 EPR 쌍을 실수 성분의 다른 정규직교 기저로 적는 식이고, (4)의 (iii)의 둘째 문장의 특별한 경우이다. 17장 연습문제 1 (b)는 두 쪽에 모두 아다마르 변환을 쓴 결과를 묻는다. 둘째 확인 질문에서 U 의 성분이 실수인 경우이다. p.150 의 최대로 얽힌 상태는 이 항목의 ω_X 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

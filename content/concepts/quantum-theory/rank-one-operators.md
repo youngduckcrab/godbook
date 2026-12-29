@@ -11,13 +11,17 @@ requires: [quantum-register, function-space-on-a-finite-set, sum-over-a-finite-s
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 1, Deterministic operations, p.9; Lesson 3, Projection matrices, pp.79–80; Lesson 7, Spectral theorem, p.186"
+    loc: "Lesson 1, Deterministic operations, p.9; Lesson 3, Projection matrices, pp.79–80; Lesson 7, Spectral theorem, p.186; Lesson 9, 9.1 Density matrix basics, pp.259–262"
     checked: original
-    note: "p.9 는 |b⟩⟨a| 꼴의 행렬과 그것을 더해 만든 행렬을 쓴다. (4)의 첫 식과 같은 발상이다. pp.79–80 은 Π = Π† = Π² 인 행렬을 사영 행렬이라 하고, 정규직교 집합의 |ψ_k⟩⟨ψ_k| 를 더한 것이 사영이며 모든 사영이 그 꼴이라고 적는다. 뒤의 것은 증명 없이 적는다. (5)는 이 두 가지를 부분공간으로의 직교사영과 함께 증명한다. p.186 은 정규행렬을 고윳값과 정규직교 기저로 (6)과 같은 꼴로 나타낸다. (6)은 자기수반인 경우이고 역도 함께 적는다."
+    note: "p.9 는 |b⟩⟨a| 꼴의 행렬과 그것을 더해 만든 행렬을 쓴다. (4)의 첫 식과 같은 발상이다. pp.79–80 은 Π = Π† = Π² 인 행렬을 사영 행렬이라 하고, 정규직교 집합의 |ψ_k⟩⟨ψ_k| 를 더한 것이 사영이며 모든 사영이 그 꼴이라고 적는다. 뒤의 것은 증명 없이 적는다. (5)는 이 두 가지를 부분공간으로의 직교사영과 함께 증명한다. p.186 은 정규행렬을 고윳값과 정규직교 기저로 (6)과 같은 꼴로 나타낸다. (6)은 자기수반인 경우이고 역도 함께 적는다. p.79 는 제곱이 자기 자신이라는 조건만으로 projection 이라 부르기도 하고 그때는 두 조건을 다 만족하는 것을 orthogonal projection 이라 한다고 알린다. 반례 '제곱이 자기 자신이지만 직교사영이 아닌 작용소'가 두 조건의 차이를 다룬다. p.259 는 단위벡터의 |ψ⟩⟨ψ| 가 사영이라고 적고, p.260 은 |+i⟩ 와 |−i⟩ 의 이런 행렬을 계산한다. 예시 '큐비트의 두 직교사영'의 두 작용소와 같다. pp.261–262 는 전역 위상만 다른 두 벡터의 |ψ⟩⟨ψ| 가 같음을 보인다. (7)의 한 방향이다."
   - ref: de-wolf-quantum-computing
-    loc: "부록 A.3, p.194; 부록 A.7, p.197"
+    loc: "부록 A.3, p.194; 부록 A.5, pp.195–196; 부록 A.7, p.197"
     checked: original
-    note: "A.3 은 두 벡터의 외적(outer product)을 행렬 vw* 로 정한다. 이 항목의 uv* 와 같은 것이다. A.7 의 Tr(Avv*) = v*Av 는 (3)의 둘째 식에서 두 벡터가 같은 경우이다."
+    note: "A.3 은 두 벡터의 외적(outer product)을 행렬 vw* 로 정한다. 이 항목의 uv* 와 같은 것이다. A.7 의 Tr(Avv*) = v*Av 는 (3)의 둘째 식에서 두 벡터가 같은 경우이다. A.5 는 유니터리 대각화를 고유벡터의 u_iu_i^* 의 합으로 쓰고(p.195), 에르미트 행렬의 고윳값이 실수라는 것과 고윳값이 모두 0 이나 1 인 것을 사영이라 한다는 것을 적는다(p.196). (6), (5)의 (i)과 이어진다."
+  - ref: lomonaco-rosetta-stone
+    loc: "4.2.1절, p.12; 4.4절 Observables, p.14"
+    checked: original
+    note: "p.12 는 원편광 상태 하나의 사영을 2 × 2 행렬로 계산한다. 예시 '큐비트의 두 직교사영'의 bb^* 와 같은 행렬이다. p.14 는 고윳값이 겹치지 않는 관측량의 고유벡터로 항등사상과 관측량을 |a_i⟩⟨a_i| 의 합으로 적는다. (4), (6)과 이어진다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

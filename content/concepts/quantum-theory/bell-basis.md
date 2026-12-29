@@ -11,13 +11,17 @@ requires: [quantum-register, rank-one-operators, quantum-state-vector, projectiv
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 2, Bell states, p.47; Lesson 3, 3.1 Circuits, pp.67–70"
+    loc: "Lesson 2, Bell states, p.47; Unitary operations, pp.60–61; Lesson 3, 3.1 Circuits, pp.67–70; Orthogonal and orthonormal sets, p.77; Lesson 12, Superdense coding, p.358"
     checked: original
-    note: "출처 p.47 은 네 벡터를 기준 기저의 두 항씩으로 적는다. 이 항목은 같은 네 벡터를 파울리 작용소로 정하고 (2)에서 그 꼴을 얻는다. pp.67–70 은 아다마르 작용소와 CNOT 으로 된 회로가 기준 기저를 벨 상태로 옮기는 것을 계산하고, 하나에서 부호가 붙는 것을 적는다. (5)에서 a = b = 1 일 때의 부호이다. 출처는 큐비트의 순서를 오른쪽부터 세어 제어하는 큐비트가 오른쪽에 있고, 이 항목은 왼쪽에 둔다."
+    note: "출처 p.47 은 네 벡터를 기준 기저의 두 항씩으로 적는다. 이 항목은 파울리 작용소로 네 벡터를 정하고 (2)에서 그런 꼴을 얻는다. 출처의 ϕ⁺, ϕ⁻, ψ⁺ 는 차례로 β₀₀, β₀₁, β₁₀ 과 같고, 출처의 ψ⁻ 는 적힌 대로 견주면 −β₁₁ 이다. p.47 은 |00⟩ 을 두 벨 상태의 일차결합으로 적는다. 반례 '얽힌 상태벡터의 일차결합이 곱 상태벡터일 수 있음'의 식이다. p.60 은 CNOT 이 유니터리 연산의 텐서곱으로 쓰이지 않는다고, p.61 은 CNOT 이 (1)의 (ii)의 꼴이라고 적는다. p.77 은 벨 기저를 정규직교 기저의 예로 든다. (3)과 이어진다. pp.67–70 은 아다마르 작용소와 CNOT 으로 된 회로가 기준 기저를 벨 상태로 옮기는 것을 계산하고, 하나에서 부호가 붙는 것을 적는다. (5)에서 a = b = 1 일 때의 부호이다. 출처는 큐비트의 순서를 오른쪽부터 세어 제어하는 큐비트가 오른쪽에 있고, 이 항목은 왼쪽에 둔다. p.358 은 네 벨 상태의 한쪽 축소 상태가 모두 같다고 적는다. 첫째 확인 질문과 이어진다."
   - ref: de-wolf-quantum-computing
     loc: "1.3절 Qubits and quantum memory, p.8; 1.4절 Elementary gates, pp.9–10; 1장 연습문제 14, 15, p.12; 17장 연습문제 1, 3, p.151"
     checked: original
     note: "p.8 의 EPR 쌍이 (a, b) = (0, 0)일 때의 벡터이고, pp.9–10 에 CNOT 의 정의와 행렬이 있다. p.12 의 연습문제는 한쪽에 쓴 파울리 작용소로 얻는 네 벡터가 정규직교임과, CNOT 과 아다마르 작용소를 쓴 뒤의 측정을 묻는다. 이 항목의 (3), (5), (6)에 해당한다. p.151 의 연습문제는 작용소를 다른 쪽의 전치로 옮기는 식과 켤레를 함께 쓴 유니터리 작용소가 이 벡터를 그대로 둔다는 것을 묻는다. (4)의 (i)에 해당한다."
+  - ref: lomonaco-rosetta-stone
+    loc: "10.5절, p.53; 12절 Quantum teleportation, p.58"
+    checked: original
+    note: "p.53 은 (|0⟩ − |1⟩)/√2 와 |0⟩ 의 텐서곱에 CNOT 을 써서 (|00⟩ − |11⟩)/√2 를 얻는다. (5)의 첫 식에서 a = 0, b = 1 인 경우이다. p.58 은 벨 기저의 네 벡터를 적는다. 넷은 차례로 β₁₁, β₁₀, β₀₁, β₀₀ 이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

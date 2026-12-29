@@ -11,13 +11,13 @@ requires: [quantum-register, rank-one-operators, quantum-state-vector, projectiv
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 2, Tensor products of matrices, pp.41–42; Independent operations (continued), pp.42–43; Quantum states, pp.43–44; Tensor products of quantum state vectors, p.45"
+    loc: "Lesson 2, Independence and tensor products for three or more systems, p.33; Tensor products of matrices, pp.41–42; Independent operations (continued), pp.42–43; Quantum states, pp.43–44; Tensor products of quantum state vectors, p.45; Entangled states, p.46; Partial measurements for three or more systems, pp.53–54; Independent unitary operations, pp.58–60; The swap operation, pp.60–61; Lesson 3, Non-orthogonal states cannot be perfectly discriminated, p.91"
     checked: original
-    note: "출처는 두 행렬의 텐서곱을 성분의 곱으로 정하고, 벡터의 텐서곱에서의 값으로 정해지는 하나뿐인 행렬이라고 적는다. (2)의 (i)과 같은 말이다. 곱을 보존한다는 것과 노름이 곱이라는 것도 있다. 출처는 셋 이상의 텐서곱을 성분의 곱으로 적으며, 이 항목은 묶는 방법 사이의 전단사를 따로 정해 증명한다. 증명은 이 항목의 기호로 새로 썼다."
+    note: "출처는 두 행렬의 텐서곱을 성분의 곱으로 정하고, 벡터의 텐서곱에서의 값으로 정해지는 하나뿐인 행렬이라고 적는다. (2)의 (i)과 같은 말이다. 곱을 보존한다는 것과 노름이 곱이라는 것도 있다. 출처는 셋 이상의 텐서곱을 성분의 곱으로 적고 두 인자의 텐서곱을 되풀이하여 정해도 된다고 적는다(p.33, p.42). 이 항목은 묶는 방법 사이의 전단사를 따로 정해 증명한다. 증명은 이 항목의 기호로 새로 썼다. p.46 은 성분의 값을 견주어 두 벡터의 텐서곱이 아닌 상태를 보인다. 반례 '두 벡터의 텐서곱으로 쓸 수 없는 상태벡터'와 같은 발상이다. p.54 는 자리의 이름을 붙여 텐서곱의 순서를 바꾸어 계산한다. (6)의 (ii)와 이어진다. pp.58–60 은 텐서곱의 켤레전치, 유니터리 행렬들의 텐서곱이 유니터리라는 것, 한 시스템에만 쓴 연산을 항등행렬과의 텐서곱으로 적는 것을 다룬다. (2)의 (iv), (v)와 예시 '두 큐비트의 한 자리에만 쓴 작용소'에 해당한다. pp.60–61 의 맞바꿈 연산은 두 시스템의 고전 상태의 집합이 같을 때의 (6)의 (i)이다. p.91 은 텐서곱의 내적이 내적의 곱이라고 적는다. (1)의 (iii)이다."
   - ref: de-wolf-quantum-computing
-    loc: "1.2.1절, p.3; 부록 A.6 Tensor products, pp.196–197; A.7, p.197"
+    loc: "1.2.1절, p.3; 1.3절 Qubits and quantum memory, p.7; 1장 연습문제 8, p.11; 부록 A.6 Tensor products, pp.196–197; A.7, p.197; A.10, p.198"
     checked: original
-    note: "p.3 은 두 정규직교 기저의 텐서곱이 합친 공간을 생성한다고 적는다. (1)의 (ii), (iv)와 이어진다. 부록 A.6 은 크로네커 곱의 성질을 증명 없이 늘어놓고, A.7 에 텐서곱의 대각합이 대각합의 곱이라는 식이 있다."
+    note: "p.3 은 두 정규직교 기저의 텐서곱이 합친 공간을 생성한다고 적는다. (1)의 (ii), (iv)와 이어진다. 부록 A.6 은 크로네커 곱의 성질을 증명 없이 늘어놓고, A.7 에 텐서곱의 대각합이 대각합의 곱이라는 식이 있다. p.7 은 n 큐비트의 기준 벡터의 내적을 자리마다의 내적의 곱으로 적는다. (7)의 (iii)의 특별한 경우이다. 1장 연습문제 8 은 EPR 쌍이 두 큐비트의 텐서곱이 아님을 보이라고 한다. 반례 '두 벡터의 텐서곱으로 쓸 수 없는 상태벡터'와 같은 발상이다. A.10 은 |v⟩⟨v| 와 |w⟩⟨w| 의 텐서곱을 v ⊗ w 로 된 같은 꼴로 적는다. (2)의 (iv)의 마지막 식의 특별한 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

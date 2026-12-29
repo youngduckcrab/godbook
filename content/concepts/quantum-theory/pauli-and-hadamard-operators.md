@@ -11,13 +11,17 @@ requires: [quantum-register, rank-one-operators, matrices-and-linear-maps-over-a
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 1, Examples of unitary operations on qubits, pp.19–22; Lesson 14, Properties of Pauli matrices, p.402"
+    loc: "Lesson 1, Examples of unitary operations on qubits, pp.19–22; Lesson 3, Irrelevance of global phases, pp.86–87; Lesson 14, Properties of Pauli matrices, p.402"
     checked: original
-    note: "pp.19–20 은 파울리 행렬, 아다마르 행렬, 위상 연산 S, T 를 행렬로 정하고, X 와 Z 의 기준 벡터에서의 값을 적는다. p.402 는 파울리 행렬이 유니터리이고 에르미트이며 서로 다른 둘이 반교환한다는 것과 곱셈 규칙 XY = iZ, YZ = iX, ZX = iY 를 적는다. (1), (2)와 같은 내용이다."
+    note: "pp.19–20 은 파울리 행렬, 아다마르 행렬, 위상 연산 S, T 를 행렬로 정하고, X 와 Z 의 기준 벡터에서의 값을 적는다. p.402 는 파울리 행렬이 유니터리이고 에르미트이며 항등행렬이 아닌 서로 다른 둘이 반교환한다는 것과 곱셈 규칙 XY = iZ, YZ = iX, ZX = iY 를 적는다. (1), (2)와 같은 내용이다. p.21 과 pp.86–87 은 기준 측정의 확률이 같은 |+⟩ 와 |−⟩ 를 아다마르 행렬을 쓴 뒤의 기준 측정으로 구별한다. 예시 '기준 측정에 보이지 않던 부호를 보이게 하기'와 같은 계산이다."
   - ref: de-wolf-quantum-computing
-    loc: "부록 A.9, p.198; 1.4절 Elementary gates, p.9; 1장 연습문제 3, p.11"
+    loc: "부록 A.9, p.198; 1.4절 Elementary gates, p.9; 1장 연습문제 3, p.11; 17.3절 Magic square game, p.149; 20.2절 Clifford circuits, Figure 20.1, p.174"
     checked: original
-    note: "부록 A.9 는 Y = iXZ, 서로 다른 두 파울리 행렬의 곱의 대각합이 0 이라는 것, 네 행렬이 정규화한 내적에 관하여 정규직교여서 모든 2 × 2 행렬이 그 일차결합이라는 것, 에르미트 행렬이면 계수가 실수라는 것을 적는다. (4)와 같은 내용이다. 이 항목은 네 작용소가 생성한다는 것을 차원을 세지 않고 식으로 보인다. p.9 는 위상 게이트와 T 게이트, 아다마르 변환을 정한다. 1장 연습문제 3 은 HXH = Z 를 보이라고 한다. (3)의 한 식이다."
+    note: "부록 A.9 는 Y = iXZ, 서로 다른 두 파울리 행렬의 곱의 대각합이 0 이라는 것, 네 행렬이 정규화한 내적에 관하여 정규직교여서 모든 2 × 2 행렬이 그 일차결합이라는 것, 에르미트 행렬이면 계수가 실수라는 것을 적는다. (4)와 같은 내용이다. 이 항목은 네 작용소가 생성한다는 것을 차원을 세지 않고 식으로 보인다. p.9 는 위상 게이트와 T 게이트, 아다마르 변환을 정한다. 1장 연습문제 3 은 HXH = Z 를 보이라고 한다. (3)의 한 식이다. p.149 는 X = iZY, Y = iXZ, Z = iYX 를 적는다. (2)와 같은 내용이다. Figure 20.1 은 아다마르 행렬로 감쌀 때 X 와 Z 가 서로 바뀌고 Y 가 −Y 가 된다고 적는다. (3)의 세 식이다."
+  - ref: gottesman-quantum-error-correction
+    loc: "2.1절, Table 1, pp.3–4"
+    checked: original
+    note: "Table 1 은 I, X, Y, Z 를 행렬과 기준 벡터에서의 값으로 정하고 Y = iXZ 라고 적는다. p.3 은 X, Y, Z 가 둘씩 반교환한다고, p.4 는 네 행렬이 2 × 2 행렬의 공간을 생성한다고 적는다. (2), (4)와 이어진다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

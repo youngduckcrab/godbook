@@ -11,17 +11,17 @@ requires: [pauli-and-hadamard-operators, quantum-register, rank-one-operators, q
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 14, Hermitian matrix observables, pp.404–405; Measurements from Pauli operations, pp.405–406"
+    loc: "Lesson 7, Spectral theorem, Example 1, p.187; Lesson 11, Qubit tomography using Pauli measurements, pp.345–346; Lesson 14, Hermitian matrix observables, pp.404–405; Measurements from Pauli operations, pp.405–406"
     checked: original
-    note: "출처는 에르미트 행렬을 관측량이라 할 때 서로 다른 고윳값을 결과로, 고유공간으로의 사영을 측정으로 삼는다고 정하고, 스펙트럼 정리에서 그 표현이 고윳값의 순서를 빼면 하나뿐이라고 적는다. (1)의 (i), (ii)와 같은 내용이다. pp.405–406 은 파울리 행렬이 정하는 측정의 결과가 +1 과 −1 이라고 적는다. (3)과 이어진다."
+    note: "출처는 에르미트 행렬을 관측량이라 할 때 서로 다른 고윳값을 결과로, 고유공간으로의 사영을 측정으로 삼는다고 정하고, 스펙트럼 정리에서 그 표현이 고윳값의 순서를 빼면 하나뿐이라고 적는다. (1)의 (i), (ii)와 같은 내용이다. pp.405–406 은 파울리 행렬이 정하는 측정의 결과가 +1 과 −1 이라고 적는다. (3)과 이어진다. p.187 은 I 를 기준 기저의 사영의 합과 |+⟩, |−⟩ 의 사영의 합으로 두 가지로 적는다. 반례 '같은 계수를 묶지 않으면 표현이 하나가 아닌 경우'와 같은 예이다. p.346 은 밀도행렬 ρ 에서 파울리 행렬을 잰 기댓값을 두 확률의 차이와 대각합으로 적는다. (2)의 기댓값과 이어진다."
   - ref: de-wolf-quantum-computing
-    loc: "1.2.2절 Measurement, Observables, p.5"
+    loc: "1.2.2절 Measurement, Observables, p.5; 17.3절 Magic square game, 각주 6, p.149"
     checked: original
-    note: "출처는 서로 다른 실수 결과를 갖는 사영 측정을 행렬 하나로 적은 것을 관측량이라 하고, 결과의 기댓값을 관측량과 φφ^* 의 합성의 대각합으로 구한다. (2)의 기댓값과 같은 수이다."
+    note: "출처는 서로 다른 실수 결과를 갖는 사영 측정을 행렬 하나로 적은 것을 관측량이라 하고, 결과의 기댓값을 관측량과 φφ^* 의 합성의 대각합으로 구한다. (2)의 기댓값과 같은 수이다. p.5 는 관측량과 에르미트 행렬이 서로 대응한다고 적고 파울리 행렬을 고윳값이 ±1 인 예로 든다. 각주 6 은 결과가 ±1 인 관측량을 합이 항등행렬인 두 사영의 차이로 쓴다. (3)의 (ii), (iii)과 이어진다."
   - ref: lomonaco-rosetta-stone
-    loc: "4.8절, p.18"
+    loc: "4.4절 Observables, p.13; 4.7절 Expected values, pp.17–18; 4.8절, p.18"
     checked: original
-    note: "출처는 관측량의 불확정성을 측정한 고윳값의 표준편차로 정하고, A 에서 기댓값을 뺀 것의 제곱의 기댓값의 제곱근으로 적는다. (2)의 분산은 그 제곱이다."
+    note: "4.4절은 자기수반 작용소를 관측량이라 하고 고윳값이 실수라고 적는다. 4.7절은 측정값의 평균을 ⟨α|A|α⟩ 로 정하고 고윳값과 확률의 곱의 합과 같음을 계산한다. (2)의 첫 두 식이다. 4.8절은 관측량의 불확정성을 측정한 고윳값의 표준편차로 정하고, A 에서 기댓값을 뺀 것의 제곱의 기댓값의 제곱근으로 적는다. (2)의 분산은 그 제곱이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,13 @@ requires: [quantum-register, rank-one-operators, quantum-state-vector, projectiv
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 2, Partial measurements, pp.49–52; Lesson 3, Projective measurements, p.82"
+    loc: "Lesson 2, Partial measurements, pp.49–52; Partial measurements for three or more systems, pp.53–56; Lesson 3, Projective measurements, p.82; Lesson 9, Reduced states and the partial trace, pp.279–280"
     checked: original
-    note: "출처는 벡터를 첫째 자리의 기준 기저로 나누어 한쪽을 잰 확률과 측정 뒤의 상태를 정한다. (1)의 (ii)에서 기준 기저를 쓴 경우이다. p.50 은 한쪽의 결과의 확률이 다른 쪽을 쟀는지에 달려 있지 않아야 한다고 적는다. (2)의 (iii)과 이어진다. p.82 는 한 시스템의 사영 측정을 항등행렬과의 텐서곱으로 쓴다. (3)과 (4)의 증명은 새로 썼다."
+    note: "출처는 벡터를 첫째 자리의 기준 기저로 나누어 한쪽을 잰 확률과 측정 뒤의 상태를 정한다. (1)의 (ii)에서 기준 기저를 쓴 경우이다. p.50 은 한쪽의 결과의 확률이 다른 쪽을 쟀는지에 달려 있지 않아야 한다고 적는다. (2)의 (iii)과 이어진다. p.82 는 한 시스템의 사영 측정을 항등행렬과의 텐서곱으로 쓴다. 이 항목은 (3)의 (ii)를 두 쪽을 함께 잰 확률의 합으로, (4)의 (i)을 내적을 두 자리에서 펼쳐 증명한다. pp.51–52 는 두 큐비트의 상태를 첫째 자리나 둘째 자리에 따라 나누어 한쪽을 잰 확률과 상태를 구한다. 예시 '두 큐비트에서 첫째만 재기'와 같은 방법이다. pp.53–56 은 셋 이상의 시스템을 재는 것과 재지 않는 것의 두 무리로 나누어 둘인 경우로 돌린다. pp.279–280 은 벨 상태에서 한쪽을 쟀는지가 다른 쪽의 상태에 영향을 주지 않는다고 설명한다. (3)의 (ii)와 이어진다."
   - ref: de-wolf-quantum-computing
-    loc: "1.2.2절 Observables, p.5"
+    loc: "1.2.2절 Observables, p.5; 1.3절 Qubits and quantum memory, p.8; 17.1절 Quantum non-locality, p.145; 17장 연습문제 2, p.151"
     checked: original
-    note: "출처는 두 부분으로 된 상태의 첫째 부분에 대한 관측량을 항등행렬과의 텐서곱으로 적는다. 이 항목은 사영 측정에서 같은 꼴을 쓴다."
+    note: "p.5 는 두 부분으로 된 상태의 첫째 부분에 대한 관측량을 항등행렬과의 텐서곱으로 적는다. 이 항목은 사영 측정에서 같은 꼴을 쓴다. p.8 은 첫째 큐비트나 앞의 n 큐비트만 재는 것을 사영과 항등행렬의 텐서곱으로 적고 확률과 측정 뒤의 상태를 예로 보인다. (1)의 (ii)에 해당한다. p.145 는 한쪽이 쟀는지에 따라 다른 쪽에서 보이는 차이가 없다고 적는다. (3)의 (ii)와 이어진다. 17장 연습문제 2 는 EPR 쌍의 두 큐비트를 모두 X 로 잴 때 한쪽의 결과가 고르고 두 결과가 늘 같음을 보이라고 한다. 둘째 확인 질문은 같은 발상을 부호가 다른 상태벡터에 쓴 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

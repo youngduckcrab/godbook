@@ -10,13 +10,17 @@ summary: "벨 상태벡터를 나누어 가진 두 사람 가운데 한 사람�
 requires: [quantum-register, rank-one-operators, quantum-state-vector, projective-measurement, pauli-and-hadamard-operators, joint-register, vector-operator-correspondence, partial-measurement-of-a-joint-register, bell-basis, integers-modulo-n, trace-of-linear-map-over-a-field, complex-adjoint-map]
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 4, 4.2 Superdense coding, pp.104–107"
+    loc: "Lesson 4, 4.2 Superdense coding, pp.104–107; Lesson 12, Superdense coding, p.358"
     checked: original
-    note: "p.105 에 두 비트에 따라 Z 와 X 를 차례로 쓰고 큐비트를 보낸 뒤 CNOT, 아다마르 작용소, 기준 측정을 쓰는 방법이 있고, pp.106–107 이 네 벨 상태마다 결과를 확인한다. 비트가 둘 다 1 일 때 붙는 부호도 적혀 있다. 이 항목의 (1)과 (2)이다. 출처는 큐비트의 순서를 오른쪽부터 센다. p.105 는 얽힌 상태를 나눠 갖지 않으면 큐비트 하나로 한 비트보다 많이 보낼 수 없다는 홀레보의 정리를 증명 없이 말한다. 이 항목은 그 정리를 쓰지 않는다."
+    note: "p.105 에 두 비트에 따라 Z 와 X 를 차례로 쓰고 큐비트를 보낸 뒤 CNOT, 아다마르 작용소, 기준 측정을 쓰는 방법이 있고, pp.106–107 이 네 벨 상태마다 결과를 확인한다. 비트가 둘 다 1 일 때 붙는 부호도 적혀 있다. 이 항목의 (1)과 (2)이다. 출처는 큐비트의 순서를 오른쪽부터 센다. p.105 는 얽힌 상태를 나눠 갖지 않으면 큐비트 하나로 한 비트보다 많이 보낼 수 없다는 홀레보의 정리를 증명 없이 말한다. 이 항목은 그 정리를 쓰지 않고, 반례 '얽혀 있지 않은 상태벡터로 시작하기'에서 네 경우를 확률 1 로 가려낼 수 없다는 것만 보인다. p.358 은 네 벨 상태의 한쪽 축소 상태가 같다는 것에서 한쪽의 유니터리 연산으로 서로 옮길 수 있음을 얻는다."
   - ref: de-wolf-quantum-computing
     loc: "1장 연습문제 14, 15, p.12"
     checked: original
-    note: "연습문제 14 는 X 와 Z 를 쓰는 순서가 이 항목과 반대인 같은 방법을 단계로 나누어 묻는다. 연습문제 15 는 한쪽 큐비트에 파울리 작용소를 써서 얻는 네 벡터가 정규직교라는 것과 받는 쪽의 사영 측정을 묻는다. 15 의 (a)에 있는 대각합의 식은 이 항목의 (3)에 쓰는 식과 같은 종류이다."
+    note: "연습문제 14 는 얽힘이 없으면 큐비트 하나로 많아야 한 비트를 알릴 수 있다고 적고, X 와 Z 를 쓰는 순서가 이 항목과 반대인 같은 방법을 단계로 나누어 묻는다. 연습문제 15 는 한쪽 큐비트에 파울리 작용소를 써서 얻는 네 벡터가 정규직교라는 것과 받는 쪽의 사영 측정을 묻는다. 15 의 (a)에 있는 대각합의 식은 이 항목의 (3)에 쓰는 식과 같은 종류이다."
+  - ref: sqir-verified-quantum-algorithms
+    loc: "examples/Superdense.v:24 (superdense_correct)"
+    checked: original
+    note: "출처의 회로는 벨 상태를 만들고, 한 큐비트에 X 와 Z 를 차례로 쓰고, CNOT 과 아다마르 작용소를 쓴다. 정리는 그 결과가 두 비트의 기준 벡터와 같다는 것이다. (2)에 해당하고, 쓰는 순서가 이 항목과 반대여서 부호가 붙지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

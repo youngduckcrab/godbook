@@ -11,13 +11,13 @@ requires: [quantum-register, rank-one-operators, quantum-state-vector, joint-reg
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 12, 12.1 Purifications, Schmidt decompositions, pp.353–356"
+    loc: "Lesson 12, 12.1 Purifications, Schmidt decompositions, pp.352–356"
     checked: original
-    note: "출처는 분해를 확률의 제곱근과 두 정규직교 집합으로 쓰고, 한쪽 부분대각합의 스펙트럼 분해에서 시작해 증명한다. 이 항목은 부분대각합 대신 벡터가 정하는 작용소 Ψ 로 같은 길을 간다. 두 부분대각합의 자리에 ΨΨ^* 와 Ψ^TΨ̄ 가 온다. 계수가 순서만 빼고 정해진다는 것은 p.353 에, 한쪽 고유벡터를 고르면 다른 쪽이 정해진다는 것, 두 쪽의 0 아닌 고윳값이 같다는 것은 p.356 에 있다. (2)의 고유공간의 차원을 세는 증명과 (4)의 진술의 꼴은 새로 썼다."
+    note: "출처는 분해를 확률의 제곱근과 두 정규직교 집합으로 쓰고, 한쪽 부분대각합의 스펙트럼 분해에서 시작해 증명한다. 이 항목은 부분대각합 대신 벡터가 정하는 작용소 Ψ 로 같은 길을 간다. 두 부분대각합의 자리에 ΨΨ^* 와 Ψ^TΨ̄ 가 온다. 계수가 순서만 빼고 정해진다는 것은 p.353 에, 한쪽 고유벡터를 고르면 다른 쪽이 정해진다는 것, 두 쪽의 0 아닌 고윳값이 같다는 것은 p.356 에 있다. 한쪽의 고유벡터를 골라 다른 쪽의 벡터를 얻는 출처의 단계가 (4)에 해당한다. p.353 은 계수가 정해진다는 것을 증명 없이 적고, 이 항목의 (2)는 ΨΨ^* 의 고유공간의 차원을 세어 증명한다."
   - ref: de-wolf-quantum-computing
-    loc: "18.3절 Reduced density matrices and the Schmidt decomposition, pp.158–159, 식 (18.1)"
+    loc: "18.3절 Reduced density matrices and the Schmidt decomposition, pp.158–159, 식 (18.1); 18장 연습문제 3, p.161"
     checked: original
-    note: "출처는 두 쪽의 차원이 같은 순수 상태에서 분해를 쓴다. p.158 은 계수가 겹칠 때 분해가 하나가 아닌 예를 든다. 이 항목의 반례 '계수가 겹치면 벡터 열이 하나로 정해지지 않음'은 같은 발상을 복소수 성분의 기저로 보인 것이다."
+    note: "출처는 두 부분으로 된 모든 순수 상태에 분해가 있다고 적고, 한쪽의 국소 밀도행렬의 스펙트럼 분해에서 시작해 보인다(pp.158–159). 계수와 그 개수가 하나로 정해진다는 것은 p.158 에 적혀 있다. p.158 은 계수가 겹칠 때 분해가 하나가 아닌 예를 든다. 이 항목의 반례 '계수가 겹치면 벡터 열이 하나로 정해지지 않음'은 같은 발상을 복소수 성분의 기저로 보인 것이다. 연습문제 3 은 차원이 2 와 3 인 두 쪽의 상태에서 분해를 구하게 한다. 예시 '두 큐비트에서 계산하기'와 같은 종류의 계산이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

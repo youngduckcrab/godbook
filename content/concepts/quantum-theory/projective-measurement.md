@@ -11,13 +11,17 @@ requires: [quantum-state-vector, rank-one-operators, quantum-register, sum-over-
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 3, Projection matrices, pp.79–80; Projective measurements, pp.81–82; Irrelevance of global phases, pp.85–86"
+    loc: "Lesson 3, Projection matrices, pp.79–80; Projective measurements, pp.81–82; Irrelevance of global phases, pp.85–86; Lesson 9, 9.1 Density matrix basics, p.262; Lesson 14, Measurements from Pauli operations, p.406"
     checked: original
-    note: "출처는 더해서 항등행렬이 되는 사영 행렬의 모임을 사영 측정이라 하고, 결과의 확률을 사영한 벡터의 노름의 제곱으로, 측정 뒤의 상태를 그 벡터를 정규화한 것으로 정한다. 기준 측정이 그 특수한 경우라고 적는다. (4)의 (i)과 같은 말이다. pp.85–86 은 전역 위상만 다른 두 상태가 유니터리 연산 뒤의 기준 측정에서 같은 확률을 준다는 것을 보인다. (5)의 한 방향과 이어진다."
+    note: "출처는 더해서 항등행렬이 되는 사영 행렬의 모임을 사영 측정이라 하고, 결과의 확률을 사영한 벡터의 노름의 제곱으로, 측정 뒤의 상태를 그 벡터를 정규화한 것으로 정한다. 기준 측정이 그 특수한 경우라고 적는다. (4)의 (i)과 같은 말이다. pp.85–86 은 전역 위상만 다른 두 상태가 유니터리 연산 뒤의 기준 측정에서 같은 확률을 준다는 것을 보인다. (5)의 한 방향과 이어진다. p.262 는 두 상태가 모든 측정에서 같은 결과의 통계를 주는 것과 밀도행렬이 같은 것이 같다고 적는다. (5)와 이어진다. p.406 은 Z ⊗ Z 를 재는 측정의 두 사영을 |00⟩, |11⟩ 과 |01⟩, |10⟩ 으로 나누어 적는다. 예시 '두 큐비트에서 두 값의 합을 재기'와 같은 측정이다."
   - ref: de-wolf-quantum-computing
-    loc: "1.2.2절 Measurement, pp.4–5"
+    loc: "1.2.2절 Measurement, pp.4–5; 1장 연습문제 10, p.11"
     checked: original
-    note: "출처는 사영의 합이 항등행렬이면 사영끼리 직교한다고 적는다. (1)의 첫 식과 같은 내용이고, 이 항목은 그것을 노름의 계산으로 증명한다. p.5 에는 정규직교 기저로 재는 것과, 기준이 되는 상태를 두 무리로 나누어 재는 측정이 있다. (4)의 (i), (ii)와 겹친다."
+    note: "출처는 사영의 합이 항등행렬이면 사영끼리 직교한다고 적는다. (1)의 첫 식과 같은 내용이고, 이 항목은 그것을 노름의 계산으로 증명한다. p.5 에는 정규직교 기저로 재는 것과, 기준이 되는 상태를 두 무리로 나누어 재는 측정이 있다. (4)의 (i), (ii)와 겹친다. 1장 연습문제 10 은 두 큐비트의 기준 벡터에서 두 비트의 합을 법 2 로 재는 사영 측정을 묻는다. 예시 '두 큐비트에서 두 값의 합을 재기'의 측정이다."
+  - ref: lomonaco-rosetta-stone
+    loc: "4.5절 Quantum measurement – General principles, p.15"
+    checked: original
+    note: "출처는 고윳값이 겹치지 않는 관측량을 잴 때의 확률과 측정 뒤의 상태를 정하고, 같은 측정을 되풀이하면 확률 1 로 같은 값이 나오고 상태가 그대로라고 적는다. (4)의 (i), (3)과 이어진다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

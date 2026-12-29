@@ -11,13 +11,13 @@ requires: [quantum-register, rank-one-operators, quantum-state-vector, projectiv
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 4, 4.3 The CHSH game, Nonlocal games, pp.107–109; Limitations of classical strategies, pp.110–111"
+    loc: "Lesson 4, 4.3 The CHSH game, Nonlocal games, pp.107–109; Limitations of classical strategies, pp.110–111; CHSH game strategy, pp.111–112"
     checked: original
-    note: "pp.107–109 는 질문의 쌍의 확률과 이기는 규칙으로 놀이를 정하고, 질문을 받은 뒤에는 서로 연락할 수 없다고 한다. pp.110–111 은 CHSH 놀이에서 결정적 전략을 질문의 함수로 정하고, 확률적 전략은 결정적 전략을 무작위로 고르는 것이므로 평균이 최댓값을 넘지 않는다고 적는다. 이 항목의 (2)는 그 말을 모든 놀이에서 증명한 것이다. 출처는 양자 전략을 CHSH 놀이의 예로 보여 준다. 이 항목은 모든 놀이에 쓸 꼴로 상태벡터와 사영 측정으로 정의한다."
+    note: "pp.107–109 는 질문의 쌍의 확률과 이기는 규칙으로 놀이를 정하고, 질문을 받은 뒤에는 서로 연락할 수 없다고 한다. pp.110–111 은 CHSH 놀이에서 결정적 전략을 질문의 함수로 정하고, 확률적 전략은 결정적 전략을 무작위로 고르는 것이므로 평균이 최댓값을 넘지 않는다고 적는다. 이 항목의 (2)는 그 말을 모든 놀이에서 증명한 것이다. 출처는 양자 전략을 CHSH 놀이의 예로 보여 준다(pp.111–112). 이 항목은 모든 놀이에 쓸 꼴로 상태벡터와 사영 측정으로 정의한다."
   - ref: de-wolf-quantum-computing
-    loc: "17.1절 Quantum non-locality, p.146; 17.2절 CHSH: Clauser-Horne-Shimony-Holt, p.147; 17장 연습문제 7, p.152"
+    loc: "1.2.2절 Observables, p.5; 17.1절 Quantum non-locality, p.146; 17.2절 CHSH: Clauser-Horne-Shimony-Holt, p.147; 17장 연습문제 2, p.151, 7, p.152"
     checked: original
-    note: "p.146 은 입력을 받아 연락 없이 출력을 내는 두 사람의 상황을 고전적인 경우와 얽힌 상태를 나눠 가진 경우로 나누어 말한다. p.147 은 확률적 전략을 결정적 전략 위의 확률분포로 본다. 연습문제 7 은 결과가 ±1 인 관측량으로 답을 내게 하고 두 답의 곱의 기댓값을 A ⊗ B 의 기댓값으로 쓰게 한다. 이 항목의 (4)의 (iii)에 해당한다."
+    note: "p.146 은 입력을 받아 연락 없이 출력을 내는 두 사람의 상황을 고전적인 경우와 얽힌 상태를 나눠 가진 경우로 나누어 말한다. p.147 은 확률적 전략을 결정적 전략 위의 확률분포로 본다. 연습문제 7 은 결과가 ±1 인 관측량으로 답을 내게 하고 두 답의 곱의 기댓값을 A ⊗ B 의 기댓값으로 쓰게 한다. 이 항목의 (4)의 (iii)에 해당한다. p.5 는 두 부분을 따로 잰 결과의 곱과 A ⊗ B 를 잰 결과의 통계가 같다고 적는다. (4)의 (iii)의 첫 식과 이어진다. 17장 연습문제 2 는 EPR 쌍의 두 큐비트를 모두 X 로 잴 때 결과가 늘 같음을 보이라고 한다. 예시 '벨 상태벡터를 나누어 가진 양자 전략'에서 두 질문이 모두 1 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

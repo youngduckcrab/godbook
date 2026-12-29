@@ -11,13 +11,17 @@ requires: [quantum-register, quantum-state-vector, joint-register, vector-operat
 proof: full
 sources:
   - ref: watrous-quantum-information
-    loc: "Lesson 2, Entangled states, pp.46–47; Lesson 12, 12.1 Purifications, Unitary equivalence of purifications, pp.356–357"
+    loc: "Lesson 2, Tensor products of quantum state vectors, p.45; Entangled states, pp.46–47; Lesson 12, 12.1 Purifications, Unitary equivalence of purifications, pp.356–358"
     checked: original
-    note: "출처 pp.46–47 은 곱인 상태를 텐서곱으로 정하고 곱이 아닌 상태를 얽힌 상태라 한다. pp.356–357 은 한쪽의 부분대각합이 같은 두 상태를 슈미트 분해로 견주어 다른 쪽의 유니터리 사상으로 옮긴다. (3)의 (ii)는 같은 방법을 양쪽 유니터리 사상에 쓴 것이다. (1)의 (마)와 (2)의 증명, 예시와 반례는 새로 썼다."
+    note: "출처는 p.45 에서 텐서곱으로 쓰인 상태를 곱 상태라 하고, p.46 에서 곱이 아닌 상태를 얽힌 상태라 한다. pp.356–358 은 한쪽의 부분대각합이 같은 두 상태를 슈미트 분해로 견주어 다른 쪽의 유니터리 사상으로 옮긴다. (3)의 (ii)는 같은 방법을 양쪽 유니터리 사상에 쓴 것이다. p.46 은 (|00⟩ + |11⟩)/√2 가 곱이 아님을 성분의 곱을 견주어 보인다. (1)의 (마)는 성분의 곱으로 판정하는 이 발상을 모든 상태벡터에 쓴 것이다. p.47 은 항이 넷인 곱 상태를 두 인자로 나누어 보인다. 반례 '항이 여럿이라고 얽힌 것은 아님'과 같은 발상이다."
   - ref: de-wolf-quantum-computing
-    loc: "1.3절 Qubits and quantum memory, p.8; 18장 연습문제 2, p.161"
+    loc: "1.3절 Qubits and quantum memory, p.8; 1장 연습문제 8, p.11; 18.4절, p.160; 18장 연습문제 2, 4, p.161"
     checked: original
-    note: "p.8 은 두 부분으로 된 상태가 텐서곱으로 쓰이지 않을 때 얽혔다고 정한다. p.161 의 연습문제 2 는 슈미트 계수의 개수로 얽힘을 판정하게 한다. (1)의 (다)에 해당한다."
+    note: "p.8 은 두 부분으로 된 상태가 텐서곱으로 쓰이지 않을 때 얽혔다고 정한다. 18장 연습문제 2 의 (c)는 얽힌 것과 슈미트 계수의 개수가 1 보다 큰 것이 같음을 보이라고 한다. (1)의 (다)에 해당한다. (a)는 네 항의 계수가 모두 같은 두 큐비트의 상태에서 그 개수를 묻는다. 반례 '항이 여럿이라고 얽힌 것은 아님'과 같은 발상이다. 1장 연습문제 8 은 EPR 쌍이 얽혀 있음을 보이라고 한다. p.160 은 한쪽의 국소 밀도행렬이 같은 두 상태를 슈미트 분해로 견주어 다른 쪽의 유니터리 사상으로 옮긴다. 18장 연습문제 4 도 한쪽의 밀도행렬이 같은 순수 상태들을 다룬다. (3)의 (ii)와 이어진다."
+  - ref: lomonaco-rosetta-stone
+    loc: "7.3절, p.34; 7.4절 Definition of quantum entanglement, p.35"
+    checked: original
+    note: "7.4절은 n 개의 시스템을 합친 상태가 각 시스템의 상태의 텐서곱으로 쓰이지 않을 때 얽혔다고 정한다. 이 항목은 둘로 나눈 경우를 다룬다. 7.3절은 텐서곱인 두 큐비트의 상태에 CNOT 을 써서 얽힌 상태를 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
