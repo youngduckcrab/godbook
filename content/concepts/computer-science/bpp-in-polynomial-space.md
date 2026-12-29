@@ -10,17 +10,17 @@ summary: 동전 단어를 하나씩 모두 시험하며 수용하는 것의 개�
 requires: [randomized-polynomial-time, error-reduction-for-bpp, iteration-in-bounded-space, space-complexity-classes, exponential-time, polynomial-size-circuits, adleman-theorem, halting-problem, polynomial-time-function, closure-of-polynomial-time-functions, basic-polynomial-time-functions, polynomial-time-binary-arithmetic, time-and-space-of-a-turing-machine, bernoulli-inequality, order-properties-of-reals]
 sources:
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:33128–33143 (BPP ⊆ PSPACE), 33263–33266 (연습문제)"
+    loc: "theory-of-computation-notes.tex:33128–33143 (BPP ⊆ PSPACE), 33212–33217, 33263–33266 (연습문제)"
     checked: original
-    note: "동전 단어를 모두 돌며 수용하는 것의 개수를 세고 절반과 견준다. 증명의 길이 같다. 이 항목은 되풀이와 계수기에 드는 칸을 앞 항목의 진술로 어림하고, 개수를 임의의 분수와 견주는 (2)를 따로 진술한다. 반례 '시험한 답을 모두 적어 두면'은 되풀이 사이에 무엇이 남아 있어야 하는지를 묻는 출처의 연습문제와 같은 내용이다."
+    note: "동전 단어를 모두 돌며 수용하는 것의 개수를 세고 절반과 견준다. 증명의 길이 같다. 이 항목은 되풀이와 계수기에 드는 칸을 앞 항목의 진술로 어림하고, 개수를 임의의 분수와 견주는 (2)를 따로 진술한다. 반례 '시험한 답을 모두 적어 두면'은 되풀이 사이에 무엇이 남아 있어야 하는지를 묻는 출처의 연습문제(33263 줄)와 같은 내용이다. 예시 '동전 단어 여덟 개를 차례로 시험하기'는 동전 세 번의 여덟 갈래 가운데 다섯이 수용해 오류 1/3 의 조건에 맞지 않는 연습문제(33212 줄)와 같은 발상이다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Complexity/Classes/Counting/Space.lean:53 (PP_subset_PSPACE); Complexity/Computability/Complexity/Classes/PP.lean:112 (BPP_subset_PP)"
     checked: original
     note: "수용하는 단어의 정확한 개수를 이진 표기로 다항 공간에 얻고 두 배를 2 의 거듭제곱과 견준다. (2)의 둘째 언어를 분수 1/2 로 쓴 것과 같은 증명이다. 출처는 절반을 넘는지만 묻는 모임을 정의해 두 포함 관계를 잇지만, 이 항목은 그 모임을 정의하지 않는다."
   - ref: barak-introduction-tcs
-    loc: "lec_17_model_rand.md:285–302 (#BPPscenariosfig, #BPPEXP), 718"
+    loc: "lec_17_model_rand.md:264–266, 285–302 (#BPPscenariosfig, #BPPEXP), 718–719; lec_11_running_time.md:831–850 (#Ppolyuncomputable)"
     checked: original
-    note: "BPP ⊆ EXP 를 모든 동전을 늘어놓아 보인다고 설명하고 증명은 독자에게 맡긴다. BPP = EXP 일 가능성도 배제되지 않았다고 적는다. BPP 밖에도 다항식 크기의 회로를 갖는 함수가 있다는 말이 있다."
+    note: "BPP ⊆ EXP 를 모든 동전을 늘어놓아 보인다고 설명하고 증명은 독자에게 맡긴다. BPP = EXP 일 가능성도 배제되지 않았다고 적는다. BPP 밖에도 다항식 크기의 회로를 갖는 함수가 있다는 말이 있다. (4)의 U 는 정지 문제를 단어의 길이로 옮긴 #Ppolyuncomputable 의 함수 UH 와 같은 발상이다."
 proof: full
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"

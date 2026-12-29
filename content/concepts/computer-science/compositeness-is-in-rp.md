@@ -10,9 +10,9 @@ summary: 홀수 n 의 이진 표기와 길이가 같은 동전 단어를 밑으�
 requires: [randomized-polynomial-time, error-reduction-for-bpp, polynomial-time-function, closure-of-polynomial-time-functions, basic-polynomial-time-functions, polynomial-time-list-operations, polynomial-time-binary-arithmetic, time-and-space-of-a-turing-machine, class-np, strong-probable-prime, miller-rabin-bound, integers-modulo-n, residues-modulo-n, congruence-modulo-n, greatest-common-divisor, disjoint-union-count, prime-number, prime-power-divisors, well-ordering-principle, carmichael-number, carmichael-number-examples]
 sources:
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:32980 (Miller–Rabin one-sided error), 32998–33038 (합성수 판정이 RP 에 속함), 33040 (PRIMES is in P)"
+    loc: "theory-of-computation-notes.tex:32959–32972 (15 와 13 의 페르마 판정), 32974–32978 (카마이클 수), 32980 (Miller–Rabin one-sided error), 32998–33038 (합성수 판정이 RP 에 속함), 33040 (PRIMES is in P), 33233–33237 (연습문제)"
     checked: original
-    note: "합성수를 걸러 내는 밑이 절반 이상이라는 정리를 증명의 줄거리와 함께 적고, 그것으로 합성수의 언어가 RP 에, 소수의 언어가 coRP 와 BPP 에 속한다고 설명한다. 출처는 밑을 1 이상 n − 1 이하에서 고르게 고른다. 이 항목은 동전 단어를 이진 표기로 읽어 밑으로 삼으므로 범위를 벗어난 단어가 있고, 그래서 비율이 3/8 이다. 소수의 언어가 P 에 속한다는 것은 출처도 증명하지 않고 적는다."
+    note: "합성수를 걸러 내는 밑이 절반 이상이라는 정리를 증명의 줄거리와 함께 적고, 그것으로 합성수의 언어가 RP 에, 소수의 언어가 coRP 와 BPP 에 속한다고 설명한다. 출처는 밑을 1 이상 n − 1 이하에서 고르게 고른다. 이 항목은 동전 단어를 이진 표기로 읽어 밑으로 삼으므로 범위를 벗어난 단어가 있고, 그래서 비율이 3/8 이다. 소수의 언어가 P 에 속한다는 것은 출처도 증명하지 않고 적는다. 반례 '페르마 판정으로 바꾸면'의 561 은 출처가 페르마 판정의 약점을 보이는 수와 같다. 예시 '몇 번 되풀이하면 될까'는 밑을 여러 번 골라 놓칠 확률을 줄이는 33029 줄의 설명과 연습문제(33233 줄)와 같은 발상이다. 확인 질문 'n = 15 에서 한 번의 판정으로 걸러 낼 확률은 얼마일까요?'의 15 는 32959 줄의 예에도 나오는데, 출처는 밑 2 의 페르마 판정을 쓴다."
   - ref: barak-introduction-tcs
     loc: "lec_10_efficient_alg.md:467–480 (Primality testing)"
     checked: original

@@ -10,17 +10,17 @@ summary: 무작위 판정의 오류를 입력의 개수보다도 작게 줄이�
 requires: [randomized-polynomial-time, error-reduction-for-bpp, polynomial-size-circuits, polynomial-time-function, closure-of-polynomial-time-functions, basic-polynomial-time-functions, polynomial-time-binary-arithmetic, polynomial-time-reduction, np-complete-language, time-and-space-of-a-turing-machine, formal-language, uniform-distribution, properties-of-probability, sum-over-a-finite-set, power-of-a-real-number, order-properties-of-reals, well-ordering-principle]
 sources:
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:33145–33166 (Adleman), 33274–33281 (Find the bug)"
+    loc: "theory-of-computation-notes.tex:33145–33165 (Adleman), 33167–33172 (합의 어림에 대한 설명), 33274–33279 (Find the bug)"
     checked: original
     note: "오류를 줄인 뒤 틀리는 동전 단어를 입력마다 모아 합의 어림을 쓰고, 모든 입력에서 맞는 동전 단어를 회로에 박아 넣는다. 이 항목의 증명도 같은 길이다. 출처는 오류를 1/2^n 보다 작게 하고, 이 항목은 맞는 동전 단어가 절반 이상이 되게 줄인 뒤 회로를 직접 만드는 대신 조언의 꼴로 마친다. 반례 '오류가 4분의 1 이면 모자랄 수 있다'는 연습문제 Find the bug 와 같은 물음, 곧 오류를 줄이지 않으면 어디가 막히는지를 다룬다."
   - ref: barak-introduction-tcs
-    loc: "lec_17_model_rand.md:314–352 (#rnandthm), 362–370 (Derandomization), 389–397 (#nodet)"
+    loc: "lec_17_model_rand.md:314–352 (#rnandthm), 362–367 (Derandomization), 389–397 (#nodet)"
     checked: original
-    note: "오류를 0.1/2^n 까지 줄인 뒤 같은 어림으로 증명하고, 길이마다 다른 동전 단어를 쓰므로 BPP = P 인지에는 답이 되지 않는다고 설명한다. 반례 '오류가 4분의 1 이면 모자랄 수 있다'의 관계는 #nodet(원문에서 주석으로 가려 둔 보조정리)의, 입력의 앞부분이 동전 단어와 같을 때만 틀리는 알고리즘과 같은 발상이다."
+    note: "오류를 0.1/2^n 이하로 줄인 뒤 같은 어림으로 증명하고, 길이마다 다른 동전 단어를 쓰므로 BPP = P 인지에는 답이 되지 않는다고 설명한다. 반례 '오류가 4분의 1 이면 모자랄 수 있다'의 관계는 #nodet(원문에서 주석으로 가려 둔 보조정리)의, 입력의 앞부분이 동전 단어와 같을 때만 틀리는 알고리즘과 같은 발상이다."
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Circuit/Boolean/PolynomialTime.lean:172 (BPP_subset_PPolyOn), 194 (RP_subset_PPolyOn), 215 (coRP_subset_PPolyOn); Complexity/Computability/Circuit/Boolean/BoundedError.lean:197 (PPoly.of_boundedError), 230 (PPoly.of_oneSidedError); Complexity/Computability/Circuit/Boolean/SeedFixing.lean:57 (Circuit.exists_seed_forall)"
+    loc: "Complexity/Computability/Circuit/Boolean/PolynomialTime.lean:172 (BPP_subset_PPolyOn), 194 (RP_subset_PPolyOn), 215 (coRP_subset_PPolyOn); Complexity/Computability/Circuit/Boolean/BoundedError.lean:197 (PPoly.of_boundedError), 230 (PPoly.of_oneSidedError); Complexity/Computability/Circuit/Boolean/SeedFixing.lean:57 (Circuit.exists_seed_forall); Complexity/Foundations/Combinatorics/MajorityVote.lean:109 (exists_forall_lt_card_filter_mem)"
     checked: original
-    note: "입력마다 틀리는 동전 단어의 비율이 1/2^n 보다 작으면 모든 입력에서 맞는 동전 단어가 있다는 것을 따로 진술한다. 이 항목의 (1)과 같은 어림이다. 한쪽 오류에는 동전 단어 n + 1 개를 묶어 쓴다. 확인 질문 '한쪽에서만 틀리는 판정이면 몇 번 되풀이하면 될까요?'의 횟수가 이것과 같다."
+    note: "입력마다 틀리는 동전 단어의 비율이 1/2^n 보다 작으면 모든 입력에서 맞는 동전 단어가 있다는 것을 따로 진술한다. 이 항목의 (1)과 같은 어림이다. 한쪽 오류에는 동전 단어 n + 1 개를 묶어 쓴다. 확인 질문 '한쪽에서만 틀리는 판정이면 몇 번 되풀이하면 될까요?'의 횟수가 이것과 같다. 양쪽 오류에는 12(n + 1) 개를 묶어 다수결을 하며, 예시 '길이 10 에서 필요한 되풀이'의 132 번이 n = 10 일 때의 이 수이다."
 proof: full
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"

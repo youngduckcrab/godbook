@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Oracle/Diagonal.lean 도 Classes 폴더 아래에 있다. 출처는 물음의 개수가 적은 프로그램의 가산 모임에 대한 일반 정리를 먼저 증명하고, 단계마다 길이와 넣을 단어를 선택으로 고른다. 이 항목은 식으로 늘어놓은 기계의 열을 쓰고, 단계마다 조건을 만족하는 가장 작은 것을 잡는다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:31913 (Baker–Gill–Solovay), 31993–32036 (가르는 신탁의 증명)"
+    loc: "theory-of-computation-notes.tex:31913 (Baker–Gill–Solovay), 31993–32036 (가르는 신탁의 증명), 32103–32145 (한 단계를 따라가는 예), 32221–32242 (단계마다 만드는 방법), 32289–32304 (연습문제)"
     checked: original
-    note: "출처의 정리는 P^A 와 NP^A 가 같은 신탁 A 도 함께 말한다. 이 항목은 다른 신탁 B 만 다룬다. 출처는 기계 M_i 의 시간이 n^i 라고 두고, NP^B 를 비결정적 신탁 기계로 정의한다."
+    note: "출처의 정리는 P^A 와 NP^A 가 같은 신탁 A 도 함께 말한다. 이 항목은 다른 신탁 B 만 다룬다. 출처는 기계 M_i 의 시간이 n^i 라고 두고, NP^B 를 비결정적 신탁 기계로 정의한다. 출처의 언어 L_B 는 이 항목의 U_B 와 같다. 예시 '한 단계를 따라가기'는 32103 줄의 예와 같은 발상이고, 확인 질문 '기계가 수용한 단계에서 길이가 그 단계의 n 인 단어를 하나 넣어 두면 어떻게 될까요?'는 기계가 수용한 단계에서 단어를 넣을지를 묻는 연습문제(32294 줄)와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

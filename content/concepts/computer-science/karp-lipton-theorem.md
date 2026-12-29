@@ -14,6 +14,10 @@ sources:
     loc: "Complexity/Computability/Complexity/Classes/PH/KarpLipton.lean:148 (PiP_two_subset_SigmaP_two_of_SAT), 196 (PiP_two_eq_SigmaP_two_of_SAT), 207 (PH_eq_SigmaP_two_of_SAT), 215 (PH_eq_SigmaP_two_of_NP_subset_PPoly), 406 (NP_subset_PPolyOn_iff_SAT); Complexity/Computability/Complexity/Classes/NP/SelfReduction.lean:242 (verifier_search)"
     checked: original
     note: "증명의 뼈대가 같다. 출처는 회로들을 같은 길이로 채워 이어 붙인 단어를 추측하고, 이 항목은 다항식 크기의 회로와 P/poly 의 (3)의 조언들을 구분 글자로 끝맺은 목록을 추측한다. 출처는 모든 부호화에 대한 말로 진술하고, 이 항목은 0과 1 위의 언어에 대한 말로 진술한다. 출처는 같은 가정에서 다항 위계의 모든 단이 다항식 크기의 회로를 갖는다는 것도 증명한다(399행 PH_subset_PPolyOn_of_NP_subset_PPoly)."
+  - ref: barak-introduction-tcs
+    loc: "lec_13_Cook_Levin.md:520 (#npcinclusionfig 의 그림 설명); lec_14_PvsNP.md:384–393 (Application: self improving algorithm for 3SAT); lec_11_running_time.md:1033 (Bibliographical notes)"
+    checked: original
+    note: "NP 완전 문제 하나가 P/poly 에 속하면 NP 가 P/poly 에 포함된다는 (1)의 내용을 그림 설명에서 증명 없이 말한다. lec_14 는 3SAT 을 푸는 작은 회로가 있는지를 회로에 대한 있다로 시작하는 한정 기호의 문장으로 적는데, (3)의 증명에서 SAT 의 조언을 먼저 추측하는 것과 같은 발상이다. lec_11 은 P/poly 를 조언으로 보는 것이 카프와 립턴에게서 왔다고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

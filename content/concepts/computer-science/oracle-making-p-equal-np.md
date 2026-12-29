@@ -11,13 +11,13 @@ requires: [oracle-turing-machine, iteration-in-bounded-space, space-complexity-c
 proof: full
 sources:
   - ref: complexitylib-lean
-    loc: "Complexity/Computability/Complexity/Classes/Oracle/Collapse.lean:62 (PSPACE_subset_PWithOracle), 67 (PWithOracle_eq_PSPACE), 72 (NPWithOracle_eq_PSPACE), 79 (PWithOracle_eq_NPWithOracle), 86 (PWithOracle_image_TQBF_eq_NPWithOracle); Oracle/Space.lean:85 (mem_PSPACE_of_isVerifier), 124 (PWithOracle_subset_PSPACE), 132 (NPWithOracle_subset_PSPACE)"
+    loc: "Complexity/Computability/Complexity/Classes/Oracle/Collapse.lean:62 (PSPACE_subset_PWithOracle), 67 (PWithOracle_eq_PSPACE), 72 (NPWithOracle_eq_PSPACE), 79 (PWithOracle_eq_NPWithOracle), 86 (PWithOracle_image_TQBF_eq_NPWithOracle); Oracle/Space.lean:85 (mem_PSPACE_of_isVerifier), 106 (ComputableInPolyTimeWithOracle.exists_computableInO), 124 (PWithOracle_subset_PSPACE), 132 (NPWithOracle_subset_PSPACE); Space/Closure.lean:158 (setOf_exists_mem_PSPACE)"
     checked: original
-    note: "Oracle/Space.lean 도 Classes 폴더 아래에 있다. 모든 PSPACE 완전 언어에 대해 진술하고, 증명서를 다항 공간 안에서 모두 확인하는 길이 이 항목과 같다. 출처는 신탁을 0 과 1 의 단어의 집합으로 두고 신탁 기계의 명령을 하나씩 흉내 낸다. 이 항목은 아무 입력 알파벳 위의 신탁을 허용하고, 신탁 되풀이의 한 걸음을 다항 공간 걸음으로 바꾼다."
+    note: "Oracle/Space.lean 과 Space/Closure.lean 도 Classes 폴더 아래에 있다. 모든 PSPACE 완전 언어에 대해 진술하고, 증명서를 다항 공간 안에서 모두 확인하는 길이 이 항목과 같다. 다만 출처는 증명서의 후보를 늘어놓는 일을 두 걸음 안의 도달 가능성으로 바꾸어 새비치의 알고리즘을 깊이 1 로 쓰고(Space/Closure.lean:158), 이 항목은 증명서를 차례로 보는 되풀이를 쓴다. 출처는 신탁을 0 과 1 의 단어의 집합으로 두고 신탁 기계의 명령을 하나씩 흉내 낸다. 이 항목은 아무 입력 알파벳 위의 신탁을 허용하고, 신탁 되풀이의 한 걸음을 다항 공간 걸음으로 바꾼다."
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:31913 (Baker–Gill–Solovay), 31955–31977 (같아지는 신탁의 증명), 32059–32102 (물음 하나를 따라가는 예)"
+    loc: "theory-of-computation-notes.tex:31913 (Baker–Gill–Solovay), 31955–31977 (같아지는 신탁의 증명), 32059–32101 (물음 하나를 따라가는 예), 32283–32287, 32317–32323 (연습문제)"
     checked: original
-    note: "출처의 정리는 P^B 와 NP^B 가 다른 신탁 B 도 함께 말한다. 이 항목은 같아지는 쪽만 다룬다. 출처는 비결정적 다항 공간을 거쳐 새비치의 정리를 쓰고, 이 항목은 증명서를 차례로 모두 보아 새비치의 정리를 쓰지 않는다. 예시 '많은 물음을 물음 하나로'는 출처의 예와 같은 발상이다."
+    note: "출처의 정리는 P^B 와 NP^B 가 다른 신탁 B 도 함께 말한다. 이 항목은 같아지는 쪽만 다룬다. 출처는 비결정적 다항 공간을 거쳐 새비치의 정리를 쓰고, 이 항목은 증명서를 차례로 모두 보아 새비치의 정리를 쓰지 않는다. 예시 '많은 물음을 물음 하나로'는 출처의 예와 같은 발상이다. 반례 '신탁이 다항 공간 밖에 있으면'은 신탁이 PSPACE 에 속하지 않을 때 포함 관계의 사슬이 어디에서 끊어지는지를 묻는 연습문제(32317 줄)와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

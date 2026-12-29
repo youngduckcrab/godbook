@@ -11,13 +11,13 @@ requires: [time-hierarchy-theorem, code-of-a-turing-machine, clocked-universal-f
 proof: full
 sources:
   - ref: cutesurtr-theory-of-computation-notes
-    loc: "theory-of-computation-notes.tex:31378 (Space hierarchy), 31473 (따름정리), 31514 (NL 과 PSPACE), 33718–33736 (증명된 분리와 열린 물음)"
+    loc: "theory-of-computation-notes.tex:31378 (Space hierarchy), 31473 (따름정리), 31485–31512 (SPACE(n) 과 SPACE(n²) 의 예), 31514 (NL 과 PSPACE), 31749–31752, 31766–31768 (연습문제), 33703–33737 (증명된 분리와 열린 물음)"
     checked: original
-    note: "출처는 f 와 o(f) 를 가르는 더 정밀한 꼴을 말한다. 정해진 칸을 넘는 것과 끝나지 않는 것을 나누어 막고, 뒤의 것을 걸음 수의 계수기로 막는 짜임이 같다. 출처의 계수기는 n·2^f(n) 까지 세고, 이 항목은 배치의 부호의 길이로 정한 자리수의 계수기를 쓴다. NL ≠ PSPACE 를 새비치의 정리와 함께 끌어내는 길도 같다. 확인 질문의 DSPACE(n) 과 DSPACE(n²) 은 출처의 31485 줄의 예에서도 다룬다."
+    note: "출처는 f 와 o(f) 를 가르는 더 정밀한 꼴을 말한다. 정해진 칸을 넘는 것과 끝나지 않는 것을 나누어 막고, 뒤의 것을 걸음 수의 계수기로 막는 짜임이 같다. 출처의 계수기는 n·2^f(n) 까지 세고, 이 항목은 배치의 부호의 길이로 정한 자리수의 계수기를 쓴다. NL ≠ PSPACE 를 새비치의 정리와 함께 끌어내는 길도 같다. 확인 질문의 DSPACE(n) 과 DSPACE(n²) 은 출처의 31485 줄의 예에서도 다룬다. 반례 '계수기를 떼면'은 걸음 수의 계수기가 정해진 칸 안에서 끝나지 않는 계산을 막는다는 31397–31400 줄의 설명과 같은 내용이다."
   - ref: valentin-berechenbarkeit-und-komplexitaet
     loc: "02_komplexitaet.tex:537 (Platzhierarchiesatz), 544 (증명), 589 (따름정리)"
     checked: original
-    note: "출처의 정리는 s₂ 가 공간 구성 가능하고 s₂ ∉ O(s₁) 이라는 가정에서 DSPACE(s₂) 가 DSPACE(s₁) 에 들어 있지 않다는 것이다. (1)에서 부등식을 얼마든지 긴 어떤 길이에서만 요구하는 것이 이 가정과 같은 꼴이다. 출처는 부호 앞에 0 을 붙여 늘이고, 이 항목은 뒤에 붙인다."
+    note: "출처의 정리는 s₂ 가 공간 구성 가능하고 s₂ ∈ Ω(log n), s₂ ∉ O(s₁) 이라는 가정에서 DSPACE(s₂) 가 DSPACE(s₁) 에 들어 있지 않다는 것이다. (1)에서 부등식을 얼마든지 긴 어떤 길이에서만 요구하는 것이 이 가정과 같은 꼴이다. 출처는 부호 앞에 0 을 붙여 늘이고, 이 항목은 뒤에 붙인다."
   - ref: complexitylib-lean
     loc: "Complexity/Computability/Complexity/Classes/Hierarchy/Space.lean:100 (spaceDiagonal), 175 (setOf_spaceDiagonal_mem_DSPACE), 228 (setOf_spaceDiagonal_notMem_DSPACE), 330 (L_ssubset_PSPACE), 344 (DSPACE_pow_ssubset_DSPACE_pow_succ)"
     checked: original
