@@ -11,9 +11,17 @@ requires: [set, subset, finite-set, number-of-elements-is-unique, latin-square, 
 proof: full
 sources:
   - ref: ward-thirty-six-officers
-    loc: "Introduction p.1; Step Three pp.4–6"
+    loc: "Introduction pp.1–2; Step Three pp.4–6"
     checked: original
-    note: "p.1 은 문제와 그 역사이고 역사와 맥락 절의 근거이다. 출처는 스물네 점의 표를 적은 뒤, 제한이 같은 한 행과 한 열이 이루는 십자 모양의 다섯 칸을 채울 수 없음을 보인다. 이 항목도 이 길을 따르며, 표의 번호와 배치가 달라 행 4 와 열 3 의 다섯 칸이 된다."
+    note: "p.1 은 문제와 그 역사이고 역사와 맥락 절의 근거이다. p.2 의 첫 문단은 서른여섯 장교 문제의 답이 있는 것이 (6, 4)-그물이 있는 것과 같다고 적는다. 출처는 스물네 점의 표를 적은 뒤, 제한이 같은 한 행과 한 열이 이루는 십자 모양의 다섯 칸을 채울 수 없음을 보인다. 이 항목도 이 길을 따르며, 표의 번호와 배치가 달라 행 4 와 열 3 의 다섯 칸이 된다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "4.3 Latin Squares, Example 4.3.6 pp.78–79, Definition 4.3.8 뒤의 문단 p.79, Example 4.3.10 p.80"
+    checked: original
+    note: "p.79 는 위수 6 인 직교하는 두 방진이 없다는 것을 타리가 모든 경우를 살펴 보였다고 적고, 연도를 1901년으로 적는다(Ward 의 글은 1900년으로 적는다). 위수 2 와 6 만 빠진다는 것도 적는다. (2)와 (3)이다. 예시 '장교 아홉 명'의 표는 Example 4.3.10 의 겹친 표의 숫자에 1 을 더한 것이고, 반례 '위수 6인 방진 하나'의 덧셈표는 Example 4.3.6 이다."
+  - ref: potapov-perfect-combinatorial-structures
+    loc: "17.3절, Remark 17.2 p.178; 17.4절, Theorem 17.2 뒤의 문단 p.181"
+    checked: original
+    note: "p.181 은 위수 2 와 6 인 직교하는 두 방진이 없다고 증명 없이 적고, Remark 17.2 는 그 밖의 위수에는 있다고 적는다. (2)와 (3)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

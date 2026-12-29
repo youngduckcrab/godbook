@@ -11,13 +11,21 @@ requires: [set, subset, cartesian-product, function, function-composition, inver
 proof: full
 sources:
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "4.3 Latin Squares, Definition 4.3.8 p.79, Exercises 4.3 의 5 p.82"
+    loc: "4.3 Latin Squares, Definition 4.3.8 p.79, Example 4.3.10 p.80, Exercises 4.3 의 5 p.82"
     checked: original
-    note: "Definition 4.3.8 은 두 라틴 방진 A, B 를 겹쳐 순서쌍을 적은 표가 n² 개의 순서쌍을 모두 가지면 직교한다고 정한다. 이 항목의 정의와 같은 조건이고((1)), 이 항목은 두 방진의 기호의 집합이 달라도 되게 쓴다."
+    note: "Definition 4.3.8 은 두 라틴 방진 A, B 를 겹쳐 순서쌍을 적은 표가 n² 개의 순서쌍을 모두 가지면 직교한다고 정한다. 이 항목의 정의와 같은 조건이고((1)), 이 항목은 두 방진의 기호의 집합이 달라도 되게 쓴다. Example 4.3.10 은 위수 3 인 i + j 와 2i + j 의 표를 겹친 것이고, 예시 '위수 3의 배열'의 두 방진과 기호의 이름만 다르다. 연습문제 5 는 위수 2 인 직교하는 두 방진이 없음을 보이는 문제이고, 반례 '위수 2의 두 방진'의 내용이다."
   - ref: potapov-perfect-combinatorial-structures
-    loc: "17.1절의 MDS 부호의 정의와 Proposition 17.1 p.172; 17.3절 p.175; Proposition 17.4 의 증명의 첫 문장 p.176; 17.5절의 첫 두 문단 p.183"
+    loc: "17.1절의 MDS 부호의 정의와 Proposition 17.1 p.172; Proposition 17.2 p.173; 17.3절 p.175; Proposition 17.4 의 증명의 첫 문장 p.176; 17.5절의 첫 두 문단 p.183"
     checked: original
-    note: "출처의 MDS 부호는 정한 개수의 좌표를 어떻게 고르고 그 값을 어떻게 정해도 원소가 꼭 하나인 집합이고, 이 항목의 직교 배열은 정하는 좌표가 둘인 경우이다. p.175 는 그런 집합을 앞의 좌표로 나머지 좌표를 나타낸 연립방정식의 해집합으로 적고 그 함수들이 직교한다고 부른다. (2)의 내용이다. Proposition 17.1 의 (b)는 개수로 하는 판정이고 (3)의 (ii)에 해당한다. p.176 은 기호의 이름을 바꾸어도 직교한다는 것을 증명 없이 적는다. p.183 은 직교하는 라틴 방진이 있는 것이 횡단으로 나누어지는 것과 같다고 적는다. (6)이다."
+    note: "출처의 MDS 부호는 정한 개수의 좌표를 어떻게 고르고 그 값을 어떻게 정해도 원소가 꼭 하나인 집합이고, 이 항목의 직교 배열은 정하는 좌표가 둘인 경우이다. p.175 는 그런 집합을 앞의 좌표로 나머지 좌표를 나타낸 연립방정식의 해집합으로 적고 그 함수들이 직교한다고 부른다. (2)의 내용이다. Proposition 17.1 의 (b)는 개수로 하는 판정이고 (3)의 (ii)에 해당한다. Proposition 17.2 의 (b)는 좌표를 지운 것도 MDS 부호라는 것을 담고 있고 (3)의 (iii)에 해당한다. p.175 는 직교하는 함수들의 일부도 직교한다는 것((4)의 끝부분)과, 두 라틴 방진의 순서쌍이 모두 다르면 직교한다는 정의((1)의 (i))를 적는다. p.176 은 기호의 이름을 바꾸어도 직교한다는 것을 증명 없이 적는다. p.183 은 직교하는 라틴 방진이 있는 것이 횡단으로 나누어지는 것과 같다고 적는다. (6)이다."
+  - ref: afp-design-theory
+    loc: "Latin_Square.thy:11–25 의 설명; latin_square, Latin_Square.thy:90–93"
+    checked: original
+    note: "라틴 방진을 좌표가 셋인 직교 배열로 보고, 그 배열의 어느 두 줄에도 모든 짝이 한 번씩 나온다는 것으로 라틴 방진을 정한다. (2)에서 s = 1 인 경우이다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "부록 A, Definition A.0.5, Example A.0.3 p.A-6"
+    checked: original
+    note: "Definition A.0.5 는 두 배열의 순서쌍의 목록에 모든 짝이 한 번씩 나오면 직교한다고 하고, 두 개씩 직교하는 라틴 방진의 모임을 정한다. 이 항목의 정의와 같다. Example A.0.3 의 위수 3 인 두 방진은 예시 '위수 3의 배열'의 x − y 와 x + y 의 표에서 기호에 1 을 더한 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

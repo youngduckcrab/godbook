@@ -11,17 +11,21 @@ proof: full
 requires: [set, subset, set-operations, function, injective-surjective-bijective, finite-set, number-of-elements-is-unique, subset-of-finite-set, disjoint-union-count, mathematical-induction, even-and-odd, prime-number, well-ordering-principle, integer-cancellation, binomial-coefficient, number-of-subsets-of-given-size, double-counting, finite-projective-plane, block-design, fisher-inequality, complementary-design]
 sources:
   - ref: huber-coding-theory-algebraic-combinatorics
-    loc: "1.3.1절, Definition 1.2, p.5; p.6; Lemma 1.1, p.10; Lemma 1.2, 1.3, Theorem 1.3, p.11"
+    loc: "1.3.1절, Definition 1.2, p.5; p.6; Lemma 1.1, p.10; Lemma 1.2, 1.3, Theorem 1.3, p.11; Example 1.7, p.9"
     checked: original
-    note: "Definition 1.2 는 t ≤ k ≤ v 인 양의 정수에 대하여 정하고 되풀이되는 블록을 허용하지 않으며, t < k < v 이면 non-trivial 이라 한다. 이 항목은 k < v 를 정의에 넣고 t = k 는 허용한다. Lemma 1.1 이 (2)의 식이고 두 가지로 세기로 얻는다는 말만 있다. Lemma 1.3 은 (2)에서 나오는 나눗셈의 조건이다. p.6 은 한 점을 담은 블록에서 그 점을 뺀 (t − 1)-(v − 1, k − 1, λ) 설계를 그 점에서의 derived design 이라 하고, λ = 1 인 것을 Steiner t-design 또는 Steiner system 이라 한다. Theorem 1.3 은 (2)의 (iv)의 b ≥ v 이다. 확인 질문의 3-(10, 4, 1)은 p.9 에 이름이 나온다."
+    note: "Definition 1.2 는 t ≤ k ≤ v 인 양의 정수에 대하여 정하고 되풀이되는 블록을 허용하지 않으며, t < k < v 이면 non-trivial 이라 한다. 이 항목은 k < v 를 정의에 넣고 t = k 는 허용한다. Lemma 1.1 이 (2)의 식이고 두 가지로 세기로 얻는다는 말만 있다. Lemma 1.3 은 (2)에서 나오는 나눗셈의 조건이다. p.6 은 한 점을 담은 블록에서 그 점을 뺀 (t − 1)-(v − 1, k − 1, λ) 설계를 그 점에서의 derived design 이라 하고, λ = 1 인 것을 Steiner t-design 또는 Steiner system 이라 한다. Theorem 1.3 은 (2)의 (iv)의 b ≥ v 이다. Lemma 1.2 의 (b)는 (2)의 (i)에서 s = 0 인 경우이다. p.9 의 Example 1.7 은 2-(9, 3, 1) 설계를 한 점씩 늘려 가는 첫 단계로 3-(10, 4, 1) 설계를 적는다. 슈타이너계 S(3, 4, 10)을 묻는 확인 질문은 같은 두 설계를 거꾸로 잇는다."
   - ref: potapov-perfect-combinatorial-structures
-    loc: "18.1절, p.189–190; Proposition 18.5, 18.6, p.192; 18.3절, p.195; 18.5절 Problems, 151"
+    loc: "18.1절, p.189–190; Proposition 18.5, 18.6, p.192; p.194; 18.3절, p.195; 18.5절 Problems, 151, p.200"
     checked: original
-    note: "Proposition 18.5 가 (3)이다. Proposition 18.6 은 (2)의 수가 정수라는 것이고, 블록과 t-부분집합 사이의 이분그래프의 변을 세고 (3)을 되풀이하는 방법으로 증명한다. 이 항목은 s개의 점을 고정하고 한 번에 센다. p.190 은 λ = 1 인 설계를 S(t, k, n)으로 쓰고, Steiner system 이라는 이름은 t = k − 1 인 경우에 쓴다. 이 항목은 모든 t 에 쓴다. p.195 는 사영평면이 S(2, k + 1, k² + k + 1)이라고 적는다."
+    note: "Proposition 18.5 가 (3)이다. Proposition 18.6 은 (2)의 수가 정수라는 것이고, 블록과 t-부분집합 사이의 이분그래프의 변을 세고 (3)을 되풀이하는 방법으로 증명한다. 이 항목은 s개의 점을 고정하고 한 번에 센다. p.190 은 λ = 1 인 설계를 S(t, k, n)으로 쓰고 t = k − 1 인 것을 Steiner system 이라 부르는데, p.194 는 S(2, k, n)도 Steiner system 이라 부른다. 이 항목은 모든 t 에 이 이름을 쓴다. 문제 151 은 t-설계가 더 작은 i 에서 i-설계라는 것을 지표의 식과 함께 묻고, (2)의 (i)과 (iii)에 해당한다. p.195 는 사영평면이 S(2, k + 1, k² + k + 1)이라고 적는다."
   - ref: afp-design-theory
     loc: "locale t_design, Block_Designs.thy:397; locale steiner_system, Block_Designs.thy:460; block_multiplicity, Block_Designs.thy:465. bibdI, BIBD.thy:124"
     checked: original
     note: "t_design 은 k < v 와 t ≤ k 를 가정하고 블록의 모임을 중복집합으로 둔다. 이 항목의 가정과 같다. bibdI 가 (1)의 t = 2 인 경우이고, block_multiplicity 가 (5)에서 블록이 서로 다르다는 부분이다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "2.1절 Design theory, t-design 의 정의, p.30; Lemma 2.1.1, p.31; Lemma 2.1.2 와 Example 2.1.2, p.32"
+    checked: original
+    note: "Lemma 2.1.2 가 (2)의 (i)이고, 고른 i개의 점을 담은 t-부분집합과 블록의 쌍을 두 가지로 세는 증명도 이 항목과 같다. i = 0 이면 블록의 개수, i = 1 이면 한 점을 담은 블록의 개수라고 적는다. Example 2.1.2 는 이 수들이 정수라는 조건으로 3-(v, 6, 1) 설계의 v 를 좁히는데, 슈타이너계 S(4, 5, 13)을 묻는 확인 질문과 같은 방법이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

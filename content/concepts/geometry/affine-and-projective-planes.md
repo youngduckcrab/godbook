@@ -11,13 +11,21 @@ proof: full
 requires: [set-operations, number-of-elements-is-unique, disjoint-union-count, injective-surjective-bijective, function, cartesian-product, prime-number, field, finite-projective-plane, finite-projective-plane-examples, projective-plane-over-a-field, lines-in-the-projective-plane, finite-affine-plane]
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "18.3절 Symmetric Designs and Projective Planes, Example 18.2 뒤의 문단, p.195–196"
+    loc: "18.3절 Symmetric Designs and Projective Planes, Example 18.2 와 그 뒤의 문단, p.195–196; Remark 18.3, p.197; 18.1절, Example 18.1, p.189"
     checked: original
-    note: "사영평면에서 직선 하나와 그 점을 모두 빼면 같은 위수의 아핀평면이 되고, 평행한 직선들에 같은 점을 하나씩 더하고 더한 점 전체를 새 직선으로 하면 사영평면이 된다고 적는다. (1)과 (2)이고, 출처는 증명을 적지 않는다."
+    note: "사영평면에서 직선 하나와 그 점을 모두 빼면 같은 위수의 아핀평면이 되고, 평행한 직선들에 같은 점을 하나씩 더하고 더한 점 전체를 새 직선으로 하면 사영평면이 된다고 적는다. (1)과 (2)이고, 출처는 증명을 적지 않는다. Remark 18.3 은 위수 6, 14, 21, 22 의 사영평면이 없다는 것이다. (4)의 (iii)에 해당한다. Example 18.1 의 블록 13개는 {1, 2, 4, 10} 을 법 13 으로 옮긴 것들이고, 예시 '위수가 3인 사영평면에서 직선 빼기'의 평면과 번호만 다르다."
   - ref: huber-coding-theory-algebraic-combinatorics
     loc: "1.3.1절, Remark 1.1, p.8"
     checked: original
     note: "위수가 소수의 거듭제곱이면 아핀평면과 사영평면이 모두 있다고 적고, 브루크–라이저 정리를 사영평면의 위수에 대해 적는다. (4)의 (ii)와 (iii)에 관련된다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "부록 A, Example A.0.2 와 그 뒤 pp.A-3–A-4; 2.2절, Corollary 2.2.3 과 Example 2.2.1, p.41"
+    checked: original
+    note: "평행류마다 점을 하나씩 더하고 더한 점을 모두 지나는 직선을 하나 더해 사영평면을 만들고, 거꾸로 직선 하나와 그 점을 빼서 아핀평면을 얻는다. (1)과 (2)이고, 점과 직선의 행렬로 적는다. Example A.0.2 는 위수 2 인 아핀평면이 일곱 점의 사영평면에 들어 있는 것을 무한원직선과 함께 적는다. 예시 '점이 네 개인 평면에 세 점 더하기'와 같은 평면이다. p.41 은 6, 14, 21, 22 가 사영평면의 위수가 아니라는 것을 두 제곱수의 합으로 얻는다. (4)의 (iii)이다."
+  - ref: browne-dougherty-o-cathain-segre-theorem
+    loc: "머리말의 Definition 1 뒤의 두 문단, p.2"
+    checked: original
+    note: "2차원 벡터공간에 무한원점을 더해 사영평면을 만들 수 있고, 평행한 직선들이 무한원점 하나에서 만나며 무한원점이 모두 한 직선에 있다고 적는다. (2)와 (5)이고, 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

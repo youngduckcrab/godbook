@@ -11,9 +11,17 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: ward-thirty-six-officers
-    loc: "Introduction p.1 의 마지막 문단과 p.2 의 첫 문단; Step One, Lemma 1 과 증명 p.2"
+    loc: "Introduction p.1 의 마지막 문단과 p.2 의 첫 문단; Step One, Lemma 1 과 증명 p.2; 식 (1)과 그 뒤의 문단 p.3"
     checked: original
-    note: "그물의 정의와, 서른여섯 장교 문제의 답이 (6, 4)-그물과 같다는 것이 p.1–2 에 있다. 출처의 정의는 직선이 점을 n 개씩 갖는다고 두고, 이 항목은 그것을 (1)에서 이끌어 낸다. Lemma 1 은 (6, 4)-그물의 이진 부호의 차원이 20 이하라는 것으로 (3)에서 n = 6, g = 4 인 경우이다. 출처는 묶음마다 하나씩 고른 네 직선의 그람 행렬이 가역이라는 것을 쓰고, 이 항목은 생성하는 원소의 개수만 쓴다."
+    note: "그물의 정의와, 서른여섯 장교 문제의 답이 (6, 4)-그물과 같다는 것이 p.1–2 에 있다. 출처의 정의는 직선이 점을 n 개씩 갖는다고 두고, 이 항목은 그것을 (1)에서 이끌어 낸다. Lemma 1 은 (6, 4)-그물의 이진 부호의 차원이 20 이하라는 것으로 (3)에서 n = 6, g = 4 인 경우이다. 출처는 묶음마다 하나씩 고른 네 직선의 그람 행렬이 가역이라는 것을 쓰고, 이 항목은 생성하는 원소의 개수만 쓴다. p.3 의 식 (1)은 두 묶음의 직선을 모두 더하면 0 이라는 것으로 확인 질문 '묶음 두 개의 직선을 모두 모은 집합은 왜 짝수 직선 집합일까요?'의 내용이고, 이 관계들뿐이면 차원이 21 이상이어야 한다고 적는다. (4)의 개수는 이 비교를 짝수 직선 집합의 개수로 적은 것이다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "부록 A, Definition A.0.3, Proposition A.0.2 와 증명 pp.A-4–A-5; Theorem A.0.1 과 증명 pp.A-7–A-8"
+    checked: original
+    note: "묶음이 r 개(r ≥ 3)인 위수 n 인 그물을, 다른 묶음의 두 직선이 한 점에서 만나고 점마다 묶음마다 직선이 하나이며 점이 n 개인 직선이 있다는 공리로 정한다. 직선마다 점이 n 개이고 묶음마다 직선이 n 개이며 점이 n² 개라는 것을 증명한다. (1)이다. Theorem A.0.1 은 이런 그물이 있는 것이 서로 직교하는 라틴 방진 r − 2 개가 있는 것과 같다는 것으로 (2)이고, 점과 직선의 0, 1 행렬을 순열행렬로 나누어 증명한다."
+  - ref: potapov-perfect-combinatorial-structures
+    loc: "17.4절, Proposition 17.8 의 증명 pp.181–182"
+    checked: original
+    note: "부호의 원소를 점으로, 한 좌표의 값을 정한 부분집합을 직선으로 삼는다. 묶음이 n + 1 개인 경우이고, (2)의 (ii)의 방법이 이것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

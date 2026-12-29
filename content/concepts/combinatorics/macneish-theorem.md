@@ -11,13 +11,17 @@ requires: [set, cartesian-product, function, finite-set, sum-over-a-finite-set, 
 proof: full
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "17.3절, Theorem 17.1 (MacNeish) 과 증명 p.177; 17.4절, Proposition 17.7 과 증명, Corollary 17.4 p.179"
+    loc: "17.3절, Theorem 17.1 (MacNeish) 과 증명 p.177; 17.4절, Proposition 17.7 과 증명, Corollary 17.4 p.179; Lemma 17.2 와 증명 pp.180–181"
     checked: original
-    note: "Theorem 17.1 은 같은 거리의 두 MDS 부호를 좌표마다 짝지은 것이 다시 MDS 부호라는 것이고, 거리가 좌표의 개수보다 하나 작은 경우가 (1)이다. 출처는 원소의 개수와 두 원소의 거리로 증명하고, 이 항목은 두 좌표의 값을 정하면 원소가 하나라는 것을 바로 확인한다. Proposition 17.7 이 (3)이고 Corollary 17.4 가 (4)이다."
+    note: "Theorem 17.1 은 같은 거리의 두 MDS 부호를 좌표마다 짝지은 것이 다시 MDS 부호라는 것이고, 거리가 좌표의 개수보다 하나 작은 경우가 (1)이다. 출처는 원소의 개수와 두 원소의 거리로 증명하고, 이 항목은 두 좌표의 값을 정하면 원소가 하나라는 것을 바로 확인한다. Proposition 17.7 이 (3)이고 Corollary 17.4 가 (4)이다. Lemma 17.2 의 증명은 약수가 모두 5 이상인 위수에 서로 직교하는 네 방진이 있다는 것을 Proposition 17.7 에서 얻어 쓴다. (5)이다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "4.3 Latin Squares, 곱 A × B 의 정의 pp.80–81, Theorem 4.3.11, 4.3.12 와 증명 p.81, 위수 4k 의 구성 p.82"
     checked: original
-    note: "출처는 작은 방진의 칸마다 다른 방진의 사본을 넣어 곱을 만들고, 두 방진씩 직교하면 곱도 직교한다는 것을 증명한다. (2)의 s = 2 인 경우이다. 위수 4k 는 2 의 거듭제곱과 홀수의 곱으로 나누고, 위수 4 와 8 의 직교하는 두 방진을 표로 적어 되풀이해 곱한다. 이 항목은 2 의 거듭제곱에서도 유한체의 방진을 쓴다."
+    note: "출처는 작은 방진의 칸마다 다른 방진의 사본을 넣어 곱을 만들고, 두 방진씩 직교하면 곱도 직교한다는 것을 증명한다. (2)의 s = 2 인 경우이다. 위수 4k 는 2 의 거듭제곱과 홀수의 곱으로 나누고, 위수 4 와 8 의 직교하는 두 방진을 표로 적어 되풀이해 곱한다. 이 항목은 2 의 거듭제곱에서도 유한체의 방진을 쓴다. p.81 은 위수 4 와 3 인 방진의 곱을 위수 12 인 표로 적는다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "부록 A, Theorem A.0.1 뒤의 문단 p.A-8, N(n) 의 목록 p.A-9"
+    checked: original
+    note: "서로 직교하는 라틴 방진의 최대 개수를 N(n) 으로 쓰고, N(nm) 이 N(n) 과 N(m) 의 작은 쪽 이상이라고 적는다. (2)이다. 오일러가 홀수인 위수와 4 의 배수인 위수에서 직교하는 두 방진을 얻었다는 것도 적는다. (4)이다. 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

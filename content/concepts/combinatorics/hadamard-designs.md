@@ -11,9 +11,17 @@ requires: [set, subset, set-operations, function, injective-surjective-bijective
 proof: full
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "18.4절 Proposition 18.12 와 그 증명, 그 뒤의 문단, p.199"
+    loc: "18.4절 Proposition 18.12 와 그 증명, 그 뒤의 문단, p.199. 18.5절 Problems, 158, p.200"
     checked: original
-    note: "Proposition 18.12 와 그 뒤의 문단이 (1)의 두 방향이다. 출처의 m 은 이 항목의 m − 1 이고, 출처는 행을 블록으로 한다. 이 항목은 열을 블록으로 하고 m ≥ 2 인 까닭을 밝힌다. (2)와 (3)은 이 항목에서 적었다. (2)는 아다마르 행렬의 세 열이 같은 부호를 갖는 행의 개수에서 바로 나온다."
+    note: "Proposition 18.12 와 그 뒤의 문단이 (1)의 두 방향이다. 출처의 m 은 이 항목의 m − 1 이고, 출처는 행을 블록으로 한다. 이 항목은 열을 블록으로 하고 m ≥ 2 인 까닭을 밝힌다. 문제 158 은 아다마르 행렬의 행과 거기에 −1 을 곱한 행을 함께 모아 직교 배열을 얻으라는 것이고, (2)가 한 행에서 두 부호의 블록을 모두 잡는 것과 같은 발상이다. (2)의 증명은 아다마르 행렬의 세 열이 같은 부호를 갖는 행의 개수에서 나온다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.1절, Example 1.5, p.9. 1.3.2절, Example 1.9, 1.10, p.12"
+    checked: original
+    note: "Example 1.5 와 1.9 의 3-(8, 4, 1) 설계는 예시 '위수 8'에서 (2)로 얻는 설계와 매개변수가 같다. Example 1.10 은 2-(11, 5, 2) 설계를 Hadamard 의 이름을 붙여 부르고, 예시 '위수 12'의 매개변수와 같다."
+  - ref: nica-spectral-graph-theory
+    loc: "Theorem 6.14, p. 35–36; 두 족의 매개변수와 Proposition 6.16, p. 36"
+    checked: original
+    note: "Theorem 6.14 의 이분그래프의 매개변수가 (3)의 (ii)의 대칭 설계의 것이고, p. 36 의 I_n(2)의 매개변수 (2ⁿ − 1, 2ⁿ⁻¹ − 1, 2ⁿ⁻² − 1)이 (3)의 (i)의 것이다. 출처는 유한체에서 바로 만들고, 이 항목은 아다마르 행렬에서 (1)로 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

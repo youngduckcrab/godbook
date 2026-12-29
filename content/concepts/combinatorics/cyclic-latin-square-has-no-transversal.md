@@ -11,13 +11,13 @@ requires: [set, cartesian-product, function, injective-surjective-bijective, mat
 proof: full
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "17.5절, 첫 두 문단과 Proposition 17.10 과 증명 p.183"
+    loc: "17.5절, 첫 두 문단과 Proposition 17.10 과 증명 p.183; Remark 17.3 p.184; Theorem 17.2 뒤의 문단 p.181"
     checked: original
-    note: "Proposition 17.10 은 q 와 변수의 개수 n 이 짝수일 때 법 q 의 합으로 정한 라틴 초입방체에 횡단이 없다는 것이고, 변수가 둘이면 (2)의 첫 문장이다. 증명은 횡단의 좌표의 합을 두 방법으로 세는 것으로 (1)과 같은 생각이다. 이 항목은 유한 아벨군의 연산표에 대하여 먼저 쓴다."
+    note: "Proposition 17.10 은 q 와 변수의 개수 n 이 짝수일 때 법 q 의 합으로 정한 라틴 초입방체에 횡단이 없다는 것이고, 변수가 둘이면 (2)의 첫 문장이다. 증명은 횡단의 좌표의 합을 두 방법으로 세는 것으로 (1)과 같은 생각이다. 이 항목은 유한 아벨군의 연산표에 대하여 먼저 쓴다. Remark 17.3 은 유한군의 연산표에 횡단이 있는 것이 실로우 2-부분군이 자명하거나 순환군이 아닐 때와 같다는 정리를 증명 없이 적는다. (1), (2)와 확인 질문의 거꾸로 방향에 관련된다. p.181 은 위수 2 인 직교하는 두 방진이 없다고 적는다. (4)의 둘째 부분이다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "4.3 Latin Squares, Theorem 4.3.9 와 증명 pp.79–80"
+    loc: "4.3 Latin Squares, Theorem 4.3.9 와 증명 pp.79–80, 위수 4 의 두 방진 p.82, Exercises 4.3 의 5 p.82"
     checked: original
-    note: "n 이 홀수일 때 법 n 의 덧셈표 i + j 와 2i + j 의 표가 직교함을 보인다. 이 항목의 (3)은 덧셈표와 y − x 의 표를 쓰고, 그 기호마다의 칸을 횡단으로 적는다."
+    note: "n 이 홀수일 때 법 n 의 덧셈표 i + j 와 2i + j 의 표가 직교함을 보인다. 이 항목의 (3)은 덧셈표와 y − x 의 표를 쓰고, 그 기호마다의 칸을 횡단으로 적는다. p.82 의 위수 4 인 첫 방진은 반례 '횡단이 있는 위수 4의 방진'의 표와 같고, 그것과 직교하는 방진이 함께 적혀 있다. 연습문제 5 는 (4)의 둘째 부분이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -13,15 +13,19 @@ sources:
   - ref: huber-coding-theory-algebraic-combinatorics
     loc: "1.3.1절 Introduction to finite projective planes and combinatorial designs, Definition 1.1, 1.2, p.5; p.6; Example 1.3, p.8; Lemma 1.1, p.10; Lemma 1.2, 1.3, p.11. 1.7절 Exercises 의 (8)의 풀이, p.26"
     checked: original
-    note: "Definition 1.2 는 t-(v, k, λ) design 을 점의 k-부분집합의 집합으로 정하고 되풀이되는 블록을 허용하지 않는다. t = 2 이고 k < v 인 것이 이 항목에서 블록이 서로 다른 경우이다. 이 항목은 블록을 첨수가 붙은 족으로 두고, 집합으로 준 것과의 관계를 (7)에 적는다. Lemma 1.2 의 (a)와 (c)가 (1), (2)의 등식이고, 두 가지로 세기로 얻는다는 말만 Lemma 1.1 앞에 있다. (3)의 k < v 이면 λ < r 라는 것은 1.7절 Exercises 의 (8)의 풀이(p.26)가 r = λ 이면 v = k 라는 꼴로 쓴다. (8)에 해당하는 사영평면의 매개변수는 Definition 1.1 과 Example 1.3(p.8)에 있다."
+    note: "Definition 1.2 는 t-(v, k, λ) design 을 점의 k-부분집합의 집합으로 정하고 되풀이되는 블록을 허용하지 않는다. t = 2 이고 k < v 인 것이 이 항목에서 블록이 서로 다른 경우이다. 이 항목은 블록을 첨수가 붙은 족으로 두고, 집합으로 준 것과의 관계를 (7)에 적는다. Lemma 1.2 의 (a)와 (c)가 (1), (2)의 등식이고, 두 가지로 세기로 얻는다는 말만 Lemma 1.1 앞에 있다. (2)의 둘째 등식은 Lemma 1.2 의 (b)에 t = 2 를 넣은 것이다. (3)의 k < v 이면 λ < r 라는 것은 1.7절 Exercises 의 (8)의 풀이(p.26)가 r = λ 이면 v = k 라는 꼴로 쓴다. (8)에 해당하는 사영평면의 매개변수는 Definition 1.1 과 Example 1.3(p.8)에 있다."
   - ref: afp-design-theory
-    loc: "locale bibd, BIBD.thy:14; r_constant, BIBD.thy:103; necessary_condition_two, BIBD.thy:171; index_lt_replication, BIBD.thy:199. locale incomplete_design, Block_Designs.thy:113; index_1_imp_mult_1, Block_Designs.thy:196"
+    loc: "locale bibd, BIBD.thy:14; r_constant, BIBD.thy:103; necessary_condition_two, BIBD.thy:171; index_lt_replication, BIBD.thy:199; block_num_gt_rep, BIBD.thy:216; multiple_bibd, BIBD.thy:297. locale incomplete_design, Block_Designs.thy:113; index_1_imp_mult_1, Block_Designs.thy:196"
     checked: original
-    note: "블록의 모임을 중복집합으로 두므로 되풀이되는 블록을 허용하고, k < v 를 가정한다. 이 항목의 조건과 같은 범위이다. r_constant 와 necessary_condition_two 가 (1), (2)의 등식, index_lt_replication 이 (3)의 λ < r, index_1_imp_mult_1 이 (5)에서 블록이 서로 다르다는 부분에 해당한다."
+    note: "블록의 모임을 중복집합으로 두므로 되풀이되는 블록을 허용하고, k < v 를 가정한다. 이 항목의 조건과 같은 범위이다. r_constant 와 necessary_condition_two 가 (1), (2)의 등식, index_lt_replication 이 (3)의 λ < r, block_num_gt_rep 이 (3)의 r < b, index_1_imp_mult_1 이 (5)에서 블록이 서로 다르다는 부분에 해당한다. multiple_bibd 는 모든 블록을 n번씩 되풀이하면 지표가 n배인 설계가 된다는 것이고, 예시 '되풀이되는 블록'과 같은 발상이다."
   - ref: potapov-perfect-combinatorial-structures
     loc: "18.1절, p.189; Proposition 18.6, p.192; 18.3절, p.195"
     checked: original
     note: "p.189 는 블록을 k-부분집합의 collection 이라 하고 되풀이에 관하여 말하지 않는다. Proposition 18.6 의 증명은 블록과 t-부분집합 사이의 이분그래프의 변을 두 가지로 세는 것이고, 이 항목의 (1), (2)와 같은 셈이다. p.195 는 사영평면이 S(2, k + 1, k² + k + 1)이라고 적는다. (8)에 해당한다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "2.1절 Design theory, Definition 2.1.1, p.30; 사영평면의 매개변수와 Lemma 2.1.1, p.31; Lemma 2.1.2 와 그 뒤의 두 식, p.32"
+    checked: original
+    note: "점과 블록과 결합관계로 정하므로 점의 집합이 같은 블록이 둘 있어도 된다. k ∈ {v − 1, v}이거나 k ≤ 1 인 것은 trivial 이라 부른다. p.32 의 bk = rv 와 λ(v − 1) = r(k − 1)이 (2)의 첫째 등식과 (1)이다. 고른 점을 담은 t-부분집합과 블록의 쌍을 두 가지로 세어 증명한다. p.31 은 위수 n 인 사영평면이 2-(n² + n + 1, n + 1, 1) 설계를 준다고 적는다. (8)의 한 방향이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

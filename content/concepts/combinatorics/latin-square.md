@@ -11,13 +11,21 @@ requires: [set, subset, cartesian-product, function, function-composition, inver
 proof: full
 sources:
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "4.3 Latin Squares, Definition 4.3.1, Example 4.3.2 p.76, Example 4.3.3–4.3.4 pp.77–78, Definition 4.3.5 과 그 뒤의 표와 문단 p.78, Example 4.3.6 pp.78–79, Exercises 4.3 의 1, 2 p.82"
+    loc: "4.3 Latin Squares, Definition 4.3.1, Example 4.3.2 p.76, Example 4.3.3–4.3.4 pp.77–78, Definition 4.3.5 과 그 뒤의 표와 문단 p.78, Example 4.3.6 pp.78–79, Theorem 4.3.9 의 증명 p.80, Exercises 4.3 의 1, 2 p.82, 9 p.83"
     checked: original
-    note: "Definition 4.3.1 은 n × n 격자의 칸을 기호 n 개로 채워 각 기호가 행마다 한 번, 열마다 한 번 나오게 한 것을 위수 n 인 라틴 방진이라 한다. 이 항목은 행과 열과 기호의 집합을 따로 둔 함수로 쓴다. Example 4.3.3, 4.3.4 와 Definition 4.3.5 는 행과 열과 기호를 각각 바꾸어 얻는 방진을 isotopic 이라 하는데, (4)에서 X′ = X, Y′ = Y, S′ = S 인 경우이다. p.78 은 유한군의 곱셈표가 라틴 방진이라고 적고 법 n 의 덧셈표를 예로 든다. (5)에 해당한다. p.78 의 표에는 위수 1 인 라틴 방진이 1 개, 위수 2 인 것이 2 개로 적혀 있고 (6)과 맞는다."
+    note: "Definition 4.3.1 은 n × n 격자의 칸을 기호 n 개로 채워 각 기호가 행마다 한 번, 열마다 한 번 나오게 한 것을 위수 n 인 라틴 방진이라 한다. 이 항목은 행과 열과 기호의 집합을 따로 둔 함수로 쓴다. Example 4.3.3, 4.3.4 와 Definition 4.3.5 는 행과 열과 기호를 각각 바꾸어 얻는 방진을 isotopic 이라 하는데, (4)에서 X′ = X, Y′ = Y, S′ = S 인 경우이다. p.78 은 유한군의 곱셈표가 라틴 방진이라고 적고 법 n 의 덧셈표를 예로 든다. (5)에 해당한다. p.78 의 표에는 위수 1 인 라틴 방진이 1 개, 위수 2 인 것이 2 개로 적혀 있고 (6)과 맞는다. 연습문제 9 는 라틴 방진의 전치도 라틴 방진이라는 것을 쓴다. (3)의 (i)이다. p.80 은 n 이 홀수일 때 2i + j 의 표가 라틴 방진임을 보인다. 확인 질문의 [2]x + y 는 같은 식을 n = 6 에서 쓴 것이다."
   - ref: potapov-perfect-combinatorial-structures
-    loc: "16.1절 Latin Squares, 첫 문단과 Example 16.1 p.157, 준군의 정의와 Proposition 16.1, 순열 τ₀, τ₁, τ₂ 와 역연산의 두 문단 p.158"
+    loc: "16.1절 Latin Squares, 첫 문단과 Example 16.1 p.157, 준군의 정의와 Proposition 16.1, Proposition 16.2, 순열 τ₀, τ₁, τ₂ 와 역연산의 두 문단 p.158"
     checked: original
-    note: "p.158 은 방정식 x∘a = b 와 a∘x = b 의 해가 하나뿐인 이항연산을 준군이라 하고, Proposition 16.1 은 표가 라틴 방진인 것이 준군의 연산표인 것과 같다고 적는다. 같은 쪽은 τ₀(τ₁(x)∘τ₂(y)) 도 준군의 연산이라는 것((4))과, 한 변수에 관한 역연산도 준군의 연산이라는 것((3)의 (ii)에 해당한다)을 증명 없이 적는다."
+    note: "p.158 은 방정식 x∘a = b 와 a∘x = b 의 해가 하나뿐인 이항연산을 준군이라 하고, Proposition 16.1 은 표가 라틴 방진인 것이 준군의 연산표인 것과 같다고 적는다. 같은 쪽은 τ₀(τ₁(x)∘τ₂(y)) 도 준군의 연산이라는 것((4))과, 한 변수에 관한 역연산도 준군의 연산이라는 것((3)의 (ii)에 해당한다)을 증명 없이 적는다. Proposition 16.2 는 연산이 결합법칙을 만족하는 준군이 군이라는 것이다. 예시 '뺄셈의 표'는 결합법칙이 성립하지 않는 준군이다."
+  - ref: afp-design-theory
+    loc: "partial_latin_square, Latin_Square.thy:75; latin_square, Latin_Square.thy:90–93; partial_latin_square_full, Latin_Square.thy:168"
+    checked: original
+    note: "latin_square 는 (행, 열, 기호)의 세 짝의 집합에서 어느 한 자리를 지워도 나머지 두 자리의 모든 짝이 한 번씩 나온다는 조건으로 정한다. 두 자리가 행과 기호일 때가 (i), 열과 기호일 때가 (ii)이고, 행과 열일 때는 칸마다 기호가 하나라는 것이다. partial_latin_square_full 은 겹치는 기호가 없는 부분 라틴 방진의 칸 n² 개가 모두 차 있는 것이 라틴 방진인 것과 같다는 것으로 (2)에 해당한다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "부록 A, Definition A.0.4 와 그 뒤의 문장, p.A-6"
+    checked: original
+    note: "기호 1, …, n 을 n × n 배열에 적어 행마다 열마다 각 기호가 한 번씩 나오게 한 것을 위수 n 인 라틴 방진이라 하고, 행과 열이 모두 기호의 순열이라고 적는다. 이 항목이 (i), (ii)를 전단사로 바꾸어 적은 것과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

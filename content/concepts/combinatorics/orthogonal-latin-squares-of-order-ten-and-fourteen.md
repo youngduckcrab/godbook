@@ -14,6 +14,10 @@ sources:
     loc: "17.4절, Theorem 17.2 의 진술과 증명 p.181"
     checked: original
     note: "출처의 정리는 위수 10 과 14 를 빼고 진술하고, 이 두 위수에서는 컴퓨터로 직교하는 두 방진을 만들었다고 적는다. 이 항목은 처음 열을 적고 차를 세어 확인한다."
+  - ref: ward-thirty-six-officers
+    loc: "Introduction p.1"
+    checked: original
+    note: "파커가 1959년에 10 을 포함한 무한히 많은 위수에서 직교하는 두 방진이 있음을 보였다고 적는다. (2)의 위수 10 에 관한 역사이고 구성은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

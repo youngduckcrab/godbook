@@ -14,6 +14,10 @@ sources:
     loc: "18.4절 Hadamard Matrices, Proposition 18.10 과 Example 18.3, p.198. 크로네커 곱의 정의와 곱셈 법칙은 5.1절, p.43"
     checked: original
     note: "Proposition 18.10 이 (1)이고 증명이 같다. 출처는 절댓값이 1 인 복소수를 성분으로 하는 행렬에서 말한다. 크로네커 곱의 행과 열을 출처는 번호의 쌍으로 나타내고, 이 항목은 쌍을 한 줄로 세우는 순서까지 정한 가군 강의의 정의를 쓴다. Example 18.3 의 8 × 8 행렬은 이 항목의 k = 3 인 행렬과 성분마다 같다. 출처는 2의 거듭제곱인 위수의 행렬을 지표의 값을 성분으로 하는 행렬로 정하고(p.197), 이 항목은 크로네커 곱으로 정한 뒤 (3)에서 그 부호의 식을 귀납법으로 증명한다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "4.3절 Tensor-like constructions for Hadamard matrices, Proposition 4.3.1, p.82"
+    checked: original
+    note: "1의 거듭제곱근을 성분으로 하는 행렬에서 (1)의 첫 문장에 해당하는 명제를 Sylvester 의 것으로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

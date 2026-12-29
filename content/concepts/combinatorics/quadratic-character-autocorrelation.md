@@ -11,9 +11,9 @@ requires: [even-and-odd, division-theorem, injective-surjective-bijective, finit
 proof: full
 sources:
   - ref: nica-spectral-graph-theory
-    loc: "6절 Squares in finite fields, Corollary 6.2 와 Lemma 6.4, p. 29"
+    loc: "6절 Squares in finite fields, Corollary 6.2 와 Lemma 6.4, p. 29; Theorem 6.14 의 증명, p. 35–36"
     checked: original
-    note: "출처도 q 가 홀수인 아무 유한체에서 말한다. Corollary 6.2 가 (1)이다. Lemma 6.4 는 a + b = c 인 쌍에 걸친 σ(a)σ(b) 의 합이 c ≠ 0 이면 −σ(−1), c = 0 이면 σ(−1)(q − 1) 이라는 것이고, a 를 −x 로, b 를 x + c 로 놓으면 (2)가 된다. 0 이 아닌 a 마다 제곱을 떼어 내고 a 의 역원으로 바꾸어 더하는 길도 출처의 것이다. 출처는 먼저 c = 1 로 옮긴 뒤 계산하고, 이 항목은 옮기지 않고 계산한다. (3)은 (2)에서 바로 센 것이다."
+    note: "출처도 q 가 홀수인 아무 유한체에서 말한다. Corollary 6.2 가 (1)이다. Lemma 6.4 는 a + b = c 인 쌍에 걸친 σ(a)σ(b) 의 합이 c ≠ 0 이면 −σ(−1), c = 0 이면 σ(−1)(q − 1) 이라는 것이고, a 를 −x 로, b 를 x + c 로 놓으면 (2)가 된다. 0 이 아닌 a 마다 제곱을 떼어 내고 a 의 역원으로 바꾸어 더하는 길도 출처의 것이다. 출처는 먼저 c = 1 로 옮긴 뒤 계산하고, 이 항목은 옮기지 않고 계산한다. (3)의 마지막 문장의 개수는 Theorem 6.14 의 증명에 있다. 출처는 x² − y² = v − w 의 해의 개수로 세고, 이 항목은 (2)의 합에서 네 가지 부호의 경우를 한꺼번에 센다."
   - ref: huber-coding-theory-algebraic-combinatorics
     loc: "1.3.4절 The Assmus-Mattson Theorem and analogues, 제곱 판정값 χ 의 정의, p.15"
     checked: original

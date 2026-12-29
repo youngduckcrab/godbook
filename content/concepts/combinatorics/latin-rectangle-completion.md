@@ -11,17 +11,17 @@ requires: [set, subset, set-operations, cartesian-product, function, image-and-p
 proof: full
 sources:
   - ref: afp-design-theory
-    loc: "이름 없는 theorem, Latin_Square.thy:361 과 증명 Latin_Square.thy:365–530; latin_rect 의 정의 Latin_Square.thy:108–113"
+    loc: "이름 없는 theorem, Latin_Square.thy:361 과 증명 Latin_Square.thy:365–531; partial_latin_square 의 정의 Latin_Square.thy:75; latin_rect 의 정의 Latin_Square.thy:108–113"
     checked: original
-    note: "출처의 정리는 행이 n − m 개 채워진 라틴 직사각형을 포함하는 위수 n 인 라틴 방진이 있다는 것으로 (2)와 같은 내용이다. 증명도 빈 행의 개수에 관한 귀납이고, 열마다 그 열에 나오지 않은 수의 집합을 놓고 홀의 정리로 다음 행을 얻는다. 이 항목은 홀 조건을 직접 세는 대신 열과 기호의 이분 그래프가 정칙이라는 것과 정칙 이분 그래프의 완전 매칭을 쓴다. 출처의 latin_rect 의 두 전단사 조건은 이 항목의 (i), (ii)와 같은 내용을 행·열과 기호·행의 쌍으로 적은 것이다."
+    note: "출처의 정리는 행이 n − m 개 채워진 라틴 직사각형을 포함하는 위수 n 인 라틴 방진이 있다는 것으로 (2)와 같은 내용이다. 증명도 빈 행의 개수에 관한 귀납이고, 열마다 그 열에 나오지 않은 수의 집합을 놓고 홀의 정리로 다음 행을 얻는다. 이 항목은 홀 조건을 직접 세는 대신 열과 기호의 이분 그래프가 정칙이라는 것과 정칙 이분 그래프의 완전 매칭을 쓴다. 출처의 latin_rect 는 m ≤ n 이고 partial_latin_square 이며, 행·열의 쌍과 기호·행의 쌍이 각각 한 번씩 나온다는 것이다. 두 쌍의 조건이 이 항목의 (i)에 해당하고, (ii)는 열·기호의 쌍이 겹치지 않는다는 partial_latin_square 의 조건에서 온다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "4.3 Latin Squares, Example 4.3.7 p.79, Exercises 4.3 의 4 p.82"
+    loc: "4.3 Latin Squares, Example 4.3.7 p.79, Exercises 4.3 의 4 p.82; 4.1절의 연습문제 2 p.73"
     checked: original
-    note: "Example 4.3.7 은 첫 행을 적고, 열마다 아직 쓰지 않은 수의 집합을 놓아 그 대표계(sdr)로 다음 행을 채우는 일을 되풀이하여 라틴 방진을 만든다. (1)의 방법이다. 대표계가 있다는 것은 연습문제 4 로 둔다."
+    note: "Example 4.3.7 은 첫 행을 적고, 열마다 아직 쓰지 않은 수의 집합을 놓아 그 대표계(sdr)로 다음 행을 채우는 일을 되풀이하여 라틴 방진을 만든다. (1)의 방법이다. 대표계가 있다는 것은 둘째 행에서는 4.1절의 연습문제로, 그 뒤의 행에서는 4.3절의 연습문제 4 로 둔다."
   - ref: potapov-perfect-combinatorial-structures
-    loc: "16.2절, Theorem 16.2 (Ryser) 와 증명 p.160"
+    loc: "16.2절, Theorem 16.2 (Ryser) 와 증명 pp.160–161, Corollary 16.1 p.161"
     checked: original
-    note: "Theorem 16.2 는 m₁ × m₂ 라틴 직사각형이 위수 q 인 라틴 방진으로 늘어나는 것이 각 기호가 m₁ + m₂ − q 번 이상 나올 때와 같다는 정리이다. 이 항목은 열이 모두 있는 m₂ = q 인 경우이고, 출처는 이때 조건이 저절로 성립한다고 적고 0 과 1 의 행렬의 1 들을 색칠하는 정리로 증명한다."
+    note: "Theorem 16.2 는 m₁ × m₂ 라틴 직사각형이 위수 q 인 라틴 방진으로 늘어나는 것이 각 기호가 m₁ + m₂ − q 번 이상 나올 때와 같다는 정리이다. 이 항목은 열이 모두 있는 m₂ = q 인 경우이고, 출처는 이때 조건이 저절로 성립한다고 적고 0 과 1 의 행렬의 1 들을 색칠하는 정리로 증명한다. Corollary 16.1 은 m₁ × q 라틴 직사각형이 라틴 방진으로 늘어난다는 것으로 (2)이다. 반례 '열이 모자란 직사각형'은 m₁ = m₂ = 2, q = 3 이고 기호 3 이 한 번도 나오지 않아 Theorem 16.2 의 조건이 깨지는 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,9 @@ requires: [set, subset, finite-set, number-of-elements-is-unique, injective-surj
 proof: full
 sources:
   - ref: ward-thirty-six-officers
-    loc: "Step Two p.4 의 둘째 문단부터 Step Three p.5 의 첫 표까지"
+    loc: "Step Two p.4 의 둘째 문단부터 Step Three p.5 의 둘째 표까지"
     checked: original
-    note: "묶음마다 두 직선인 관계에서 나머지 직선이 그 여덟 직선을 만나는 모양을 정하고, 이름을 바꾸어 한 가지로 만든 뒤 스물네 점을 적는다. 출처는 나머지 직선을 부호의 열로 나타내고, 이 항목은 나머지 직선마다 두 값의 함수를 하나 두어 뒤집힘을 센다. 번호의 배치는 출처의 표와 다르다."
+    note: "묶음마다 두 직선인 관계에서 나머지 직선이 그 여덟 직선을 만나는 모양을 정하고, 이름을 바꾸어 한 가지로 만든 뒤 스물네 점을 적는다. p.5 의 첫 표는 그 점들을 부호로, 둘째 표는 두 기호의 짝으로 적은 것이고, 둘째 표가 이 항목의 표에 해당한다. 출처는 나머지 직선을 부호의 열로 나타내고, 이 항목은 나머지 직선마다 두 값의 함수를 하나 두어 뒤집힘을 센다. 번호의 배치는 출처의 표와 다르다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

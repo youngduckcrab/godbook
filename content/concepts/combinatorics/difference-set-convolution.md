@@ -17,7 +17,7 @@ sources:
   - ref: kolsch-abelian-difference-sets
     loc: "1절, Theorem 1, p.2"
     checked: original
-    note: "소수 승수 정리의 진술이다. 출처는 증명을 적지 않는다. (3)과 (4)는 그 정리를 증명하려고 이 항목에 적은 표준적인 사실이다."
+    note: "소수 승수 정리의 진술이다. 출처는 증명을 적지 않는다. (3)과 (4)는 이 사이트에서 그 정리를 증명할 때 쓰려고 이 항목에서 증명한 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

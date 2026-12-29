@@ -18,6 +18,10 @@ sources:
     loc: "18.3절, p.195–196"
     checked: original
     note: "사영평면에서 직선 하나와 그 위의 점을 모두 빼면 같은 위수의 affine plane 이 되고, 그것이 S(2, k, k²)이라고 적는다. (4)에 해당한다. 유도 설계와 잔여 설계라는 이름은 이 절에 없다."
+  - ref: huber-coding-theory-algebraic-combinatorics
+    loc: "1.3.1절, p.6; Example 1.4, p.8. 1.3.2절, Example 1.8, p.12"
+    checked: original
+    note: "p.6 의 derived design 은 한 점을 담은 블록에서 그 점을 뺀 것이어서, 블록 하나와의 교집합을 잡는 (1)과 뜻이 다르다. Example 1.4 의 아핀공간의 점과 직선의 설계는 차원이 2 이면 (4)와 매개변수가 같다. Example 1.8 의 2-(7, 4, 2) 설계는 예시 '점이 일곱 개인 대칭 설계'가 자르는 설계와 매개변수가 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

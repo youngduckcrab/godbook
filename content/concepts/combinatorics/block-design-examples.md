@@ -11,13 +11,21 @@ proof: full
 requires: [set, subset, set-operations, cartesian-product, finite-set, number-of-elements-is-unique, disjoint-union-count, even-and-odd, prime-number, well-ordering-principle, integers-modulo-n, ring-examples, matrix-over-a-ring, number-of-functions, binomial-coefficient, number-of-subsets-of-given-size, finite-projective-plane, block-design, fisher-inequality, complementary-design, t-design, symmetric-design, residual-and-derived-design]
 sources:
   - ref: huber-coding-theory-algebraic-combinatorics
-    loc: "1.3.1절, Example 1.1, 1.2, p.7; Example 1.5, 1.6, p.9. 1.3.2절, Example 1.8, 1.9, 1.10, p.12. 1.7절 Exercises 의 (1)과 그 풀이, p.25"
+    loc: "1.3.1절, Example 1.1, 1.2, p.7; Example 1.4, p.8; Example 1.5, 1.6, p.9. 1.3.2절, Example 1.8, 1.9, 1.10, p.12. 1.7절 Exercises 의 (1)과 그 풀이, p.25"
     checked: original
-    note: "(2)의 파노 평면이 Example 1.1 이고, 출처의 블록은 1부터 7까지의 점으로 적혀 있어 이 항목의 것에서 점의 번호를 1씩 늘린 것과 같다. 여설계 2-(7, 4, 2)는 p.12 의 Example 1.8 에 있다. (3)에서 d = 2 인 설계는 Example 1.2 와 매개변수가 같다. 출처는 3 × 3 배열의 직선으로 적고, 이 항목은 합이 0 인 세 점으로 적는다. (4)에서 d = 3 인 설계의 매개변수는 정육면체의 꼭짓점으로 만든 Example 1.5 와 같고, 거기에는 면, 마주 보는 두 모서리, 정사면체라는 블록의 세 종류가 적혀 있다. 원소가 둘인 체 위의 아핀공간의 점과 평면으로 읽은 일반적인 꼴이 Example 1.6 이다. p.12 의 Example 1.9 는 같은 매개변수의 설계를 길이 8인 확장 해밍 부호에서 얻는다. 블록이 14개라는 것은 연습문제 (1)이 묻는다. (5)의 매개변수의 설계는 Example 1.10 에 이름만 나온다."
+    note: "(2)의 파노 평면이 Example 1.1 이고, 출처의 블록은 1부터 7까지의 점으로 적혀 있어 이 항목의 것에서 점의 번호를 1씩 늘린 것과 같다. 여설계 2-(7, 4, 2)는 p.12 의 Example 1.8 에 있다. (3)에서 d = 2 인 설계는 Example 1.2 와 매개변수가 같다. 출처는 3 × 3 배열의 직선으로 적고, 이 항목은 합이 0 인 세 점으로 적는다. Example 1.4 에서 원소가 셋인 체를 잡으면 (3)의 일반적인 d 의 매개변수이다. (4)에서 d = 3 인 설계의 매개변수는 정육면체의 꼭짓점으로 만든 Example 1.5 와 같고, 거기에는 면, 마주 보는 두 모서리, 정사면체라는 블록의 세 종류가 적혀 있다. 원소가 둘인 체 위의 아핀공간의 점과 평면으로 읽은 일반적인 꼴이 Example 1.6 이다. p.12 의 Example 1.9 는 같은 매개변수의 설계를 길이 8인 확장 해밍 부호에서 얻는다. 블록이 14개라는 것은 연습문제 (1)이 묻는다. (5)의 매개변수의 설계는 Example 1.10 에 이름만 나온다."
   - ref: potapov-perfect-combinatorial-structures
-    loc: "18.3절, Example 18.2, p.195; Proposition 18.6 과 그 앞의 말, p.192"
+    loc: "18.1절, Example 18.1, p.189; 18.3절, Example 18.2, p.195; Proposition 18.6 과 그 앞의 말, p.192. 20.1절, Corollary 20.1, p.211; 20.2절, p.214"
     checked: original
-    note: "Example 18.2 의 Fano plane 은 (2)의 파노 평면과 매개변수가 같고 점의 번호를 붙인 방법이 다르다. p.192 는 원소가 둘인 체 위의 0 이 아닌 세 벡터 x, y, x + y 로 슈타이너 삼중계를 만들고, 이것은 예시 '정육면체의 꼭짓점'에서 점 000 을 뺀 설계와 같은 발상이다. Proposition 18.6 의 정수 조건을 (7)의 매개변수는 모두 만족한다."
+    note: "Example 18.1 의 2-(13, 4, 1) 설계는 블록 하나를 1씩 옮긴 열세 블록이고, (2), (5)와 같은 방법이다. p.214 는 어느 두 꼭짓점이든 공통 이웃의 수가 같은 강한 정칙 그래프의 인접행렬의 행이 대칭 설계를 준다고 적는데, (6)이 그 한 경우이다. Corollary 20.1 에서 n = 4 로 두면 (6)과 매개변수가 같다. Example 18.2 의 Fano plane 은 (2)의 파노 평면과 매개변수가 같고 점의 번호를 붙인 방법이 다르다. p.192 는 원소가 둘인 체 위의 0 이 아닌 세 벡터 x, y, x + y 로 슈타이너 삼중계를 만들고, 이것은 예시 '정육면체의 꼭짓점'에서 점 000 을 뺀 설계와 같은 발상이다. Proposition 18.6 의 정수 조건을 (7)의 매개변수는 모두 만족한다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "2.1절 Design theory, Example 2.1.1, p.30–31"
+    checked: original
+    note: "원소가 둘인 체 위의 0 이 아닌 벡터 일곱 개와 세 벡터 x, y, x + y 로 파노 평면을 만든다. 매개변수는 (2)의 것이고, 만드는 방법은 예시 '정육면체의 꼭짓점'에서 점 000 을 뺀 설계의 것이다."
+  - ref: nica-spectral-graph-theory
+    loc: "Example 3.15, p. 19; Example 4.4, 4.5, p. 21"
+    checked: original
+    note: "Example 3.15 의 집합 {1, 2, 4}는 (2)의 블록 F_1 이고, 0 이 아닌 원소가 두 원소의 차로 한 번씩 나온다고 적는다. (6)의 B_x 는 Example 4.4 의 그래프에서 n = 4 로 둔 것의 이웃의 집합이고, Example 4.5 는 이 그래프의 두 공통 이웃 수가 모두 2 라고 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

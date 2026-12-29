@@ -19,13 +19,17 @@ sources:
     checked: original
     note: "출처의 행렬도 행이 점이고 열이 블록이다. transpose_N_mult_diag 와 transpose_N_mult_off_diag 가 (3)의 (i)의 대각성분과 나머지 성분이다. bibd_exists 는 0, 1 행렬이 NNᵀ 의 식과 열의 합의 조건을 만족하면 설계의 결합행렬이라는 것이고 (4)에 해당한다. 이 항목은 대각성분에 관한 가정을 '어떤 유리수 a'로 두고 그것이 r − λ 라는 것을 결론에 적는다."
   - ref: potapov-perfect-combinatorial-structures
-    loc: "18.3절, Proposition 18.8 의 증명, p.196; 18.5절 Problems, 157"
+    loc: "18.3절, Proposition 18.8 의 증명, p.196; 18.5절 Problems, 157, p.200"
     checked: original
     note: "p.196 의 행렬은 블록의 개수가 v 인 설계의 것이고 행이 점, 열이 블록이다. 문제 157 은 MMᵀ = λ(J + (n − k)/(k − 1) I)를 보이라는 것이다. r − λ = λ(v − k)/(k − 1)이므로 (3)의 (i)과 같은 식이다."
   - ref: gnilke-et-al-quadratic-form-invariants
-    loc: "1절, p.1–2"
+    loc: "1절, p.1"
     checked: original
     note: "블록마다 점이 k개이고 두 점을 함께 담은 블록이 λ개이면 MᵀM = (k − λ)I + λJ 라고 적는다. 행이 블록이고 열이 점인 행렬이며, 대각성분이 k 이므로 r = k 인 경우의 식이다. 이 항목은 r 와 k 를 구별해 r − λ 로 적는다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "2.1절 Design theory, 결합행렬의 정의와 곱의 성분, p.30; Theorem 2.1.1 의 증명, p.33"
+    checked: original
+    note: "행이 점이고 열이 블록인 행렬이다. 두 순서의 결합행렬이 치환행렬 P, Q 로 PAQ = A′ 이 된다는 것이 (6)이고, AAᵀ 의 성분이 두 점을 함께 담은 블록의 개수라는 것이 (1)의 앞부분이다. p.33 의 NNᵀ = (r − λ)I + λJ 가 (3)의 (i)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

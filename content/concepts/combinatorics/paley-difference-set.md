@@ -13,11 +13,11 @@ sources:
   - ref: kolsch-abelian-difference-sets
     loc: "1절, 알려진 차이집합의 족의 목록, p.1"
     checked: original
-    note: "Paley 의 족으로 매개변수 (v, (v − 1)/2, (v − 3)/4), v = q ≡ 3 (mod 4) 를 적는다. 집합이 0 이 아닌 제곱 전체라는 것과 증명은 1쪽에 적혀 있지 않고, 이 항목에서 적었다."
+    note: "Paley 의 족으로 매개변수 (v, (v − 1)/2, (v − 3)/4), v = q ≡ 3 (mod 4) 를 적는다. 목록에는 매개변수만 있고 집합과 증명은 적지 않는다. (2)의 매개변수에서 v = q 로 둔 것이다."
   - ref: nica-spectral-graph-theory
-    loc: "6절 Squares in finite fields, Lemma 6.4, p. 29"
+    loc: "6절 Squares in finite fields, Lemma 6.4, p. 29; bi-Paley graph 의 정의와 Theorem 6.14, p. 35–36"
     checked: original
-    note: "차의 개수를 세는 데 쓰는 제곱 판정값의 합의 근거이다."
+    note: "Lemma 6.4 는 차의 개수를 세는 데 쓰는 제곱 판정값의 합의 근거이다. p. 35 는 q 를 4로 나눈 나머지가 3일 때 0 이 아닌 제곱의 집합으로 이분그래프를 만들고, Theorem 6.14 는 색이 같은 두 꼭짓점의 공통 이웃이 (q − 3)/4개임을 보인다. 공통 이웃의 수는 두 제곱의 차로 쓰는 방법의 수이므로 (1)의 (i)이고, 그래프로 적은 (3)의 앞부분이다. 출처는 x² − y² 이 정해진 값인 쌍을 세어 증명한다. q = 3 은 출처도 뺀다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -18,6 +18,10 @@ sources:
     loc: "18.3절, Theorem 18.2 와 그 뒤의 말, p.196–197"
     checked: original
     note: "같은 진술을 증명 없이 적는다. 방정식은 z² = (k − λ)x² + (−1)^{(v−1)/2}λy² 의 꼴이다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "2.2절 The Bruck-Ryser-Chowla Theorem, Proposition 2.2.1 과 그 증명, p.33–34; Theorem 2.2.1 과 그 증명, p.34–35; Remark 2.2.1, p.35; Theorem 2.2.3, p.39; Corollary 2.2.3, p.41"
+    checked: original
+    note: "결합행렬에 행과 열을 하나씩 덧붙여 이차형식 ⟨1, …, 1, nλ⟩와 ⟨n, …, n, λ⟩의 동치를 얻는다. 이 항목도 행과 열을 하나씩 덧붙이지만 덧붙인 성분의 부호가 다르다. 출처는 그 뒤에 판별식과 하세–민코프스키 불변량을 비교해 v 가 홀수일 때 힐베르트 기호의 조건을 얻고, Remark 2.2.1 에서 방정식의 해가 있다는 꼴로 옮긴다. 이 항목은 비트의 소거 정리를 쓴다. 예시 '사영평면의 경우'는 Corollary 2.2.3 과 같은 경우를 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

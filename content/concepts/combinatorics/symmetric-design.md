@@ -15,13 +15,21 @@ sources:
     checked: original
     note: "점과 블록의 개수가 같은 2-design 을 square design 이라 하고, 관습으로 symmetric design 이라 부르지만 이 말이 설계에 대칭성이 있다는 뜻은 아니라고 적는다. p.11 은 v = b 이면 r = k 라고 적는다. (1)의 일부이다."
   - ref: potapov-perfect-combinatorial-structures
-    loc: "18.3절, Proposition 18.8 과 그 뒤의 말, p.196; 20.5절 Problems, 164, 165"
+    loc: "18.3절, Proposition 18.8 과 그 뒤의 말, p.196; 20.2절, p.214; 20.5절 Problems, 164, 165, p.223"
     checked: original
-    note: "Proposition 18.8 이 (5)이다. 출처는 결합행렬의 1 과 0 을 두 수 a, b 로 바꾸어 직교행렬을 만들고 그 전치도 직교행렬이라는 것으로 증명한다. 이 항목은 a, b 를 쓰지 않고 유리수 행렬 N 의 역행렬로 NᵀN 을 구한다. 문제 165 는 블록을 행으로 한 행렬로 (5)를 다시 묻고, 문제 164 는 강한 정칙 그래프의 인접행렬에서 대칭 설계를 얻으라고 묻는다. 블록의 개수가 점의 개수와 같은 2-설계를 symmetric 이라 부른다."
+    note: "Proposition 18.8 이 (5)이다. 출처는 결합행렬의 1 과 0 을 두 수 a, b 로 바꾸어 직교행렬을 만들고 그 전치도 직교행렬이라는 것으로 증명한다. 이 항목은 a, b 를 쓰지 않고 유리수 행렬 N 의 역행렬로 NᵀN 을 구한다. 문제 165 는 블록을 행으로 한 행렬로 (5)를 다시 묻고, 문제 164 는 강한 정칙 그래프의 인접행렬에서 대칭 설계를 얻으라고 묻는다. p.214 는 이웃한 두 꼭짓점과 이웃하지 않은 두 꼭짓점의 공통 이웃 수가 같은 강한 정칙 그래프에서 그 답을 적는다. 블록의 개수가 점의 개수와 같은 2-설계를 symmetric 이라 부른다."
   - ref: afp-design-theory
-    loc: "locale symmetric_bibd, BIBD.thy:459; symmetric_condition_2, BIBD.thy:466; symmetric_bibdII, BIBD.thy:506; sym_block_intersections_index, BIBD.thy:805; sym_block_mult_one, BIBD.thy:823; general_fishers_inequality, Fishers_Inequality.thy:230"
+    loc: "locale symmetric_bibd, BIBD.thy:459; rep_value_sym, BIBD.thy:463; symmetric_condition_2, BIBD.thy:466; symmetric_bibdII, BIBD.thy:506; sym_block_intersections_index, BIBD.thy:805; sym_block_mult_one, BIBD.thy:823; general_fishers_inequality, Fishers_Inequality.thy:230. dual_blocks, Dual_Systems.thy:20; dual_incidence_mat_eq_trans, Dual_Systems.thy:97"
     checked: original
-    note: "블록의 개수가 점의 개수와 같은 것으로 정한다. symmetric_condition_2 와 symmetric_bibdII 가 (1)의 (가)와 (다)가 같다는 것이고, sym_block_intersections_index 가 (4)이다. 출처는 한 블록과 나머지 블록의 교집합의 크기의 합과 제곱의 합을 세어 증명하고, 이 항목은 행렬로 증명한다. sym_block_mult_one 은 블록이 되풀이되지 않는다는 것이다. general_fishers_inequality 는 교집합의 크기가 일정한 서로 다른 블록의 모임에서 b ≤ v 라는 것이고, (7)의 증명은 이 부등식을 2-설계에서 유리수 행렬로 보인 뒤 피셔 부등식과 합친다."
+    note: "블록의 개수가 점의 개수와 같은 것으로 정한다. rep_value_sym 은 (1)의 (가)에서 (나)를 얻는 것이다. symmetric_condition_2 와 symmetric_bibdII 가 (1)의 (가)와 (다)가 같다는 것이고, sym_block_intersections_index 가 (4)이다. 출처는 한 블록과 나머지 블록의 교집합의 크기의 합과 제곱의 합을 세어 증명하고, 이 항목은 행렬로 증명한다. sym_block_mult_one 은 블록이 되풀이되지 않는다는 것이다. general_fishers_inequality 는 교집합의 크기가 일정한 서로 다른 블록의 모임에서 b ≤ v 라는 것이고, (7)의 증명은 이 부등식을 2-설계에서 유리수 행렬로 보인 뒤 피셔 부등식과 합친다. dual_incidence_mat_eq_trans 는 점과 블록을 맞바꾼 것의 결합행렬이 전치라는 것으로 (5)의 마지막 부분이다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "2.1절 Design theory, Theorem 2.1.2 와 그 앞의 정의, p.33"
+    checked: original
+    note: "v = b 인 2-설계를 symmetric 이라 부르고, Theorem 2.1.2 는 그 결합행렬이 전치와 교환된다는 것을 다른 책을 인용해 증명 없이 적는다. (3)의 NNᵀ = NᵀN 이다. 정리에 인쇄된 식의 오른쪽은 (k − λ)I + J 로 λ 가 빠져 있고, p.34 에서 쓰는 식은 (k − λ)I + λJ 로 이 항목과 같다."
+  - ref: nica-spectral-graph-theory
+    loc: "design graph 의 정의와 매개변수의 식, p. 22"
+    checked: original
+    note: "색이 같은 두 꼭짓점의 공통 이웃의 수가 언제나 같은 정칙 이분그래프를 design graph 라 부른다. 점과 블록을 꼭짓점으로 하면 대칭 설계에서 (4)와 (5)가 말하는 성질이다. c(m − 1) = d(d − 1)이 (1)의 (다)이고, 길이가 2 인 길을 두 가지로 세어 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

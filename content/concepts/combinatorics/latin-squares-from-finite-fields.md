@@ -11,9 +11,17 @@ requires: [set, cartesian-product, function, ring, field, prime-number, prime-po
 proof: full
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "17.4절, Proposition 17.6, Corollary 17.3 과 증명 p.178"
+    loc: "17.4절, Proposition 17.6, Corollary 17.3 과 증명 p.178; 17.3절, Example 17.2 p.175, Proposition 17.4 p.176"
     checked: original
-    note: "Proposition 17.6 은 아벨군의 순열 π₁, …, π_k 의 두 개씩의 차가 다시 순열이면 x + π_i(y) 들이 직교한다는 것이고, Corollary 17.3 은 유한체에서 π_i(x) = ix 로 두어 q ≠ 2 인 소수의 거듭제곱 q 에 q − 1 개를 얻는다. 이 항목은 행과 열의 역할이 바뀐 ax + y 를 쓰고 일차방정식을 바로 푼다. (1)과 (2)는 q = 2 일 때도 성립하며 그때는 방진 하나이다."
+    note: "Proposition 17.6 은 아벨군의 순열 π₁, …, π_k 의 두 개씩의 차가 다시 순열이면 x + π_i(y) 들이 직교한다는 것이고, Corollary 17.3 은 유한체에서 π_i(x) = ix 로 두어 q ≠ 2 인 소수의 거듭제곱 q 에 q − 1 개를 얻는다. 이 항목은 행과 열의 역할이 바뀐 ax + y 를 쓰고 일차방정식을 바로 푼다. (1)과 (2)는 q = 2 일 때도 성립하며 그때는 방진 하나이다. (2)의 상한 q − 1 은 Proposition 17.4 이다. Example 17.2 는 위수 4 인 서로 직교하는 세 방진의 표이다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "4.3 Latin Squares, Theorem 4.3.9 와 증명 pp.79–80, 위수 4 의 두 방진 p.82, Exercises 4.3 의 6 p.82"
+    checked: original
+    note: "Theorem 4.3.9 의 두 방진 i + j 와 2i + j 는 n 이 홀수인 소수일 때 이 항목의 L_1, L_2 이다. p.82 의 위수 4 인 두 방진은 예시 '위수 4의 세 방진'의 앞의 둘에서 0, 1, ω, ω′ 을 1, 2, 3, 4 로 적은 것과 같다. 연습문제 6 은 위수 5 인 직교하는 두 방진을 적는 문제이다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "부록 A, Example A.0.3 p.A-6; N(n) 의 목록 p.A-9; Example A.0.4 뒤의 위수 4 인 세 방진 p.A-10"
+    checked: original
+    note: "p.A-9 의 목록에 q 가 소수의 거듭제곱이면 N(q) = q − 1 이라는 것이 있다. (2)이고, 증명은 적지 않는다. p.A-10 의 위수 4 인 세 방진은 예시 '위수 4의 세 방진'에서 0, 1, ω, ω′ 을 1, 2, 3, 4 로 적은 것이고 둘째와 셋째의 차례가 바뀌어 있다. Example A.0.3 은 위수 5 인 서로 직교하는 네 방진도 표로 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

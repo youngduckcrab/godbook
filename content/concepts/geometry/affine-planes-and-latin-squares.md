@@ -14,6 +14,18 @@ sources:
     loc: "17.4절, Proposition 17.8과 그 증명, p.181–182; 18.3절, Remark 18.3, p.197"
     checked: original
     note: "Proposition 17.8 은 위수 k 인 아핀평면이 좌표가 k + 1 개이고 거리가 k 인 MDS 부호, 곧 서로 직교하는 라틴 방진 k − 1 개와 대응한다는 명제이다. 출처의 그 부호는 이 항목의 좌표가 n + 1 개인 직교 배열과 같은 것이다. 증명은 부호의 원소를 점으로, 한 좌표의 값을 정한 부분집합을 직선으로 삼고, 거꾸로 평행류마다 직선에 번호를 붙여 점을 번호의 열로 적는다. (1)과 (2)의 방법이 이것이다. 출처는 번호를 쓰고 이 항목은 직선 자체를 기호로 쓴다. (3)은 두 방법이 서로 되돌린다는 것을 따로 적은 것이다. Remark 18.3 은 위수 14, 21, 22 의 사영평면이 없다는 것을 브루크–라이저–촐라 정리에서, 위수 6 의 사영평면이 없다는 것을 위수 6 인 직교하는 라틴 방진 두 개가 없다는 것에서 얻는다. (5)의 (ii)의 증명은 위수 6 에 대해 이 방법도 함께 적는다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "부록 A, p.A-5 의 아핀평면과 그물, Theorem A.0.1 과 증명 pp.A-7–A-8, Example A.0.4 pp.A-9–A-10"
+    checked: original
+    note: "위수 n 인 아핀평면이 묶음이 n + 1 개인 그물과 같고, 위수 n 인 아핀평면과 사영평면이 있는 것이 서로 직교하는 라틴 방진 n − 1 개가 있는 것과 같다는 정리이다. (4)이다. 증명은 점과 직선의 행렬을 순열행렬로 나누어 방진을 읽고, 거꾸로 방진의 행을 순열행렬로 바꾼다. (1)과 (2)이고, 이 항목은 직선과 칸으로 바로 적는다. Example A.0.4 의 위수 3 인 그물과 두 방진은 예시 '위수 3의 두 방진에서 평면으로'의 방진의 기호에 1 을 더한 것이다."
+  - ref: ward-thirty-six-officers
+    loc: "No affine plane of order 6, pp.6–7"
+    checked: original
+    note: "위수 6 인 아핀평면이 있으면 평행류 네 개가 (6, 4)-그물이 되므로 그런 평면이 없다고 적고, 이어 평행사변형의 대각선으로 따로 증명한다. 앞의 것이 (5)의 (ii)에서 위수 6 을 다루는 둘째 방법에 해당한다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "4.3 Latin Squares, Example 4.3.10 p.80"
+    checked: original
+    note: "위수 3 인 i + j 와 2i + j 의 두 방진이다. 예시 '위수 3의 두 방진에서 평면으로'의 L₁, L₂ 와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -18,6 +18,14 @@ sources:
     loc: "5장, Theorem 5.11의 증명, p.27; Exercise 5.12와 그 뒤의 Notes, p.28"
     checked: original
     note: "Theorem 5.11 의 증명은 체 F 의 확대체 K 에서 원점을 지나는 직선을 순환군 K*/F* 의 원소로 보고, 대각합이 0 인 원소로 만든 부분집합 하나로 점과 초평면의 관계를 적는다. (1)과 (4)의 관점이고, 대각합이 0 인 원소 전체는 (2)의 W 의 한 경우이다. Exercise 5.12 는 1 부터 q² + q + 1 까지의 수 가운데 두 수의 차가 두 수를 정하는 q + 1 개를 찾는 문제이고, Notes 는 그것이 싱어의 정리에서 왔다고 적는다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "5.1절, Definition 5.1.4, p.119; Theorem 5.1.10, p.120"
+    checked: original
+    note: "위수가 n² + n + 1 이고 점 위에서 추이적인 자기동형사상이 있는 위수 n 인 사영평면을 cyclic 이라 하고, 소수의 거듭제곱 q 마다 위수 q 인 데자르그 평면이 cyclic 이라는 것을 싱어의 정리로 적는다. (5)의 (ii)를 자기동형사상으로 적은 것이고, 증명은 적지 않는다."
+  - ref: potapov-perfect-combinatorial-structures
+    loc: "18.1절, Example 18.1, p.189"
+    checked: original
+    note: "2-(13, 4, 1) 설계의 블록 13개의 표이다. {1, 2, 4, 10} 을 법 13 으로 옮긴 것들이고, 이것은 (6)의 (ii)의 {0, 1, 3, 9} 에 1 을 더한 것이므로 예시 '열세 눈금의 시계'의 직선과 번호만 다르다. 출처는 차이집합으로 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "p.6 은 블록을 모두 여집합으로 바꾼 것을 complementary design 이라 하고 매개변수는 적지 않는다. p.12 의 Example 1.8 은 점이 일곱 개인 평면의 여설계가 2-(7, 4, 2) 설계라고 적는데, 확인 질문의 식에서 n = 2 인 경우이다."
   - ref: afp-design-theory
-    loc: "complement_bibd, BIBD.thy:282. complement_incomplete, Block_Designs.thy:134; complement_rep_number, Block_Designs.thy:370"
+    loc: "comp_params_index_pair, BIBD.thy:245; complement_bibd, BIBD.thy:282. complement_incomplete, Block_Designs.thy:134; complement_rep_number, Block_Designs.thy:370"
     checked: original
-    note: "complement_bibd 는 k ≤ v − 2 를 가정하고 지표가 b + λ − 2r 인 설계라는 것으로, (3)에 해당한다. complement_rep_number 가 (3)의 한 점을 담은 블록의 개수이다."
+    note: "comp_params_index_pair 는 두 점을 모두 피하는 블록을 전체에서 빼서 세는 것으로 (1)이다. complement_bibd 는 k ≤ v − 2 를 가정하고 지표가 b + λ − 2r 인 설계라는 것으로, (3)에 해당한다. complement_rep_number 가 (3)의 한 점을 담은 블록의 개수이다."
   - ref: potapov-perfect-combinatorial-structures
-    loc: "18.5절 Problems, 152"
+    loc: "18.5절 Problems, 152, p.200"
     checked: original
     note: "2-(n, k, λ) 설계에서 2-(n, n − k, λ′) 설계를 얻으라는 문제이고, λ′ 의 식의 첫 항이 b, 둘째 항이 2r 이므로 (3)의 b − 2r + λ 와 같다. n − k ≥ 2 라는 조건은 적혀 있지 않다."
+  - ref: gnilke-et-al-quadratic-form-invariants
+    loc: "Corollary 38 뒤의 문단, p.21"
+    checked: original
+    note: "(91, 81, 72) 설계를 위수 9 인 사영평면의 여설계라고 적는다. 사영평면의 여설계를 묻는 확인 질문에서 n = 9 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

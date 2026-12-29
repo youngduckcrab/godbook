@@ -11,13 +11,21 @@ requires: [prime-number, even-and-odd, divisibility, well-ordering-principle, or
 proof: full
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "17.4절, Lemma 17.2 pp.180–181, Theorem 17.2 (Bose, Shrikhande and Parker) 와 증명 p.181"
+    loc: "17.4절, Lemma 17.2 pp.180–181, Theorem 17.2 (Bose, Shrikhande and Parker) 와 증명 p.181; 17.3절, Remark 17.2 p.178"
     checked: original
-    note: "출처의 정리는 위수 2, 6, 10, 14 를 뺀 모든 위수에 직교하는 두 방진이 있다는 것이고, 10 과 14 는 컴퓨터로 만들었다고 적는다. 출처는 4 로 나눈 나머지가 1 인 위수의 서로 직교하는 세 방진과 11, 3, 7 을 더하는 분해를 쓴다. 이 항목은 2 로도 3 으로도 나누어떨어지지 않는 m 으로 n = 3m + u 를 쓰고, n = 30 에서만 m = 9 를 쓴다."
+    note: "출처의 정리는 위수 2, 6, 10, 14 를 뺀 모든 위수에 직교하는 두 방진이 있다는 것이고, 10 과 14 는 컴퓨터로 만들었다고 적는다. 출처는 4 로 나눈 나머지가 1 인 위수의 서로 직교하는 세 방진과 11, 3, 7 을 더하는 분해를 쓴다. 이 항목은 2 로도 3 으로도 나누어떨어지지 않는 m 으로 n = 3m + u 를 쓰고, n = 30 에서만 m = 9 를 쓴다. 22 = 3·7 + 1 과 26 = 3·7 + 5 는 출처의 분해와 같고, 38 은 출처가 7·5 + 3 으로, 이 항목이 3·11 + 5 로 나눈다. Remark 17.2 는 2 와 6 이 아닌 모든 위수에 직교하는 두 방진이 있다고 적는다. (1)이다."
   - ref: ward-thirty-six-officers
     loc: "Introduction p.1"
     checked: original
     note: "오일러의 추측과 그 뒤의 경과를 적은 문단이다. 역사와 맥락 절의 근거이다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "4.3 Latin Squares, Definition 4.3.8 뒤의 문단 p.79"
+    checked: original
+    note: "위수 2 와 6 을 뺀 모든 위수에 직교하는 두 방진이 있다는 것이 1959년에 밝혀졌다고 적는다. (1)이고 증명은 적지 않는다. 오일러의 추측은 위수 6 에 대해서만 적는다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "부록 A, Theorem A.0.1 뒤의 문단 p.A-8, N(n) 의 목록 p.A-9"
+    checked: original
+    note: "오일러가 4m + 2 꼴의 모든 위수에서 직교하는 두 방진이 없다고 추측했고, 보스와 슈리칸데가 위수 22 에서, 이어 파커와 함께 10 이상인 모든 위수에서 추측이 거짓임을 보였다고 적는다. (2)이다. 목록에는 n 이 1, 2, 6 이 아니면 N(n) > 1 이라는 것이 있다. (1)이다. 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

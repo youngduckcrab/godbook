@@ -11,9 +11,9 @@ proof: full
 requires: [set, subset, finite-set, number-of-elements-is-unique, injective-surjective-bijective, even-and-odd, prime-number, well-ordering-principle, congruence-modulo-n, congruence-arithmetic, greatest-common-divisor, bezout-identity, fermats-little-theorem, inverse-modulo-n, group-of-units-modulo-n, integers-modulo-n, matrix-over-a-ring, indicator-function, group, number-groups, power-in-a-group, laws-of-exponents, order-divides-group-order, sum-over-a-finite-set-in-an-abelian-group, function-space-on-a-finite-set, parseval-and-convolution-on-finite-abelian-group, difference-set, development-of-a-difference-set, difference-set-convolution]
 sources:
   - ref: kolsch-abelian-difference-sets
-    loc: "1절, 승수의 정의와 Theorem 1, p.2"
+    loc: "1절, 승수의 정의와 Theorem 1, p.2. Theorem 13 의 증명, p.8; Lemma 15 의 증명, p.9"
     checked: original
-    note: "승수의 정의와 (4)의 진술이다. 출처는 정리를 증명 없이 적고, 이 이름(First Multiplier Theorem)을 쓴다. 증명은 차이집합과 합성곱 항목의 등식으로 한 것이다."
+    note: "승수의 정의와 (4)의 진술이다. 출처는 정리를 증명 없이 적고, 이 이름(First Multiplier Theorem)을 쓴다. 증명은 차이집합과 합성곱 항목의 등식으로 한 것이다. (1)에서 승수의 거듭제곱이 승수라는 것은 Lemma 15 의 증명이, (2)에서 여집합의 승수가 같다는 것은 Theorem 13 의 증명이 근거를 적지 않고 쓴다. (37, 9, 2)를 묻는 확인 질문의 승수 7 은 p.2 의 예와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

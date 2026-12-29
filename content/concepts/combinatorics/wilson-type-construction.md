@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, cartesian-product, function, finite-set,
 proof: full
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "17.4절, Lemma 17.1 과 증명 pp.179–180"
+    loc: "17.4절, Lemma 17.1 과 증명 pp.179–180; Theorem 17.2 의 증명 p.181"
     checked: original
-    note: "출처의 보조정리는 위수 k₁, k₁ + 1, k₃ 의 직교하는 두 방진과 위수 k₂ 의 서로 직교하는 세 방진에서 위수 k₁k₂ + k₃ 의 두 방진을 얻는다. 이 항목은 k₁ = 3 인 경우이다. 출처는 방진의 함수를 경우마다 식으로 적고, 이 항목은 직교 배열의 원소마다 작은 배열을 놓은 뒤 개수와 두 좌표의 짝으로 확인한다."
+    note: "출처의 보조정리는 위수 k₁, k₁ + 1, k₃ 의 직교하는 두 방진과 위수 k₂ 의 서로 직교하는 세 방진에서 위수 k₁k₂ + k₃ 의 두 방진을 얻는다. 이 항목은 k₁ = 3 인 경우이다. 출처는 방진의 함수를 경우마다 식으로 적고, 이 항목은 직교 배열의 원소마다 작은 배열을 놓은 뒤 개수와 두 좌표의 짝으로 확인한다. Theorem 17.2 의 증명은 k₁ = 3 으로 두고 이 보조정리를 쓴다. 확인 질문의 18 = 3·5 + 3 은 거기의 k = 3(4t + 1) + 3 에서 t = 1 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

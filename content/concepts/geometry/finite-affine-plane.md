@@ -11,13 +11,17 @@ proof: full
 requires: [set, subset, set-operations, finite-set, number-of-elements-is-unique, subset-of-finite-set, disjoint-union-count, injective-surjective-bijective, image-of-finite-set, well-ordering-principle, integer-cancellation, equivalence-relation, equivalence-class, equivalence-classes-form-a-partition, counting-by-fibres, double-counting, field, finite-projective-plane, block-design]
 sources:
   - ref: potapov-perfect-combinatorial-structures
-    loc: "17절, Proposition 17.8 앞의 문단, p.181; 18.3절 Symmetric Designs and Projective Planes, p.196"
+    loc: "17.4절, Proposition 17.8 앞의 문단, p.181; 18.3절 Symmetric Designs and Projective Planes, p.196"
     checked: original
     note: "p.181 은 아핀평면을 세 공리로 정한다. 두 점을 지나는 직선은 하나이고, 직선 밖의 점을 지나 그 직선과 만나지 않는 직선은 하나이고, 어느 셋도 한 직선에 있지 않은 네 점이 있다는 것이다. 그리고 유한하면 직선마다 점의 개수 k 가 같고 평행한 직선 k 개씩 k + 1 개의 묶음으로 나뉘며 점이 k² 개라는 것을 증명 없이 적는다. 이 항목은 개수를 정의로 삼고 둘째와 셋째 공리를 (3)과 (6)으로 증명한다. p.196 은 위수 k 인 아핀평면을 설계 S(2, k, k²) 로 볼 수 있다고 적는다. (1)이다."
   - ref: huber-coding-theory-algebraic-combinatorics
     loc: "1.3.1절, Example 1.2, p.7–8; Example 1.4, p.8"
     checked: original
-    note: "Example 1.2 는 점이 아홉 개이고 블록이 열두 개인 위수 3 인 아핀평면이고, Example 1.4 는 𝔽_q 위의 2차원 벡터공간의 점과 직선이 위수 q 인 아핀평면이라는 것이다. (5)이다. '점이 아홉 개인 평면'은 (5)의 식에서 얻은 것이고, Example 1.2 의 평면과 매개변수가 같다."
+    note: "Example 1.2 는 점이 아홉 개이고 블록이 열두 개인 위수 3 인 아핀평면이고, Example 1.4 는 𝔽_q 위의 2차원 벡터공간의 점과 직선이 위수 q 인 아핀평면이라는 것이다. (5)이다. '점이 아홉 개인 평면'은 (5)의 식에서 얻은 것이고, Example 1.2 의 평면과 매개변수가 같다. Example 1.2 는 2-(9, 3, 1) 설계가 동형을 빼면 하나라고 적는다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "부록 A, Definition A.0.1 p.A-1, 평행류의 문단과 Example A.0.1 p.A-2, 그물과의 관계 p.A-5"
+    checked: original
+    note: "두 점을 지나는 직선이 하나이고, 직선 밖의 점을 지나 그 직선과 만나지 않는 직선이 하나이며, 한 직선에 있지 않은 세 점이 있다는 공리로 아핀평면을 정한다. 위수 n 이면 직선이 n + 1 개의 평행류로 나뉜다고 적고((4)), Example A.0.1 은 유한체 위의 ax + by = c 꼴의 직선으로 위수 q 인 평면을 얻는다((5)). 위수 2 인 평면의 여섯 직선도 적혀 있고 예시 '점이 네 개인 평면'과 이름만 다르다. 서로 다른 평행류의 두 직선이 한 점에서 만난다는 것은 p.A-5 에 있다((2))."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

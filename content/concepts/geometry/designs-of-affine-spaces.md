@@ -11,7 +11,7 @@ proof: full
 requires: [set-operations, number-of-elements-is-unique, subset-of-finite-set, injective-surjective-bijective, image-of-finite-set, power-set, prime-number, well-ordering-principle, integer-cancellation, counting-by-fibres, field, vector-space-over-a-field, span-and-independence-over-a-field, dimension-over-a-field, basis-extension-over-a-field, order-of-a-finite-field, number-of-subspaces-over-finite-field, block-design, t-design, finite-affine-plane, designs-of-projective-spaces]
 sources:
   - ref: huber-coding-theory-algebraic-combinatorics
-    loc: "1.3.1절, Example 1.4, p.8; Example 1.5와 Example 1.6, p.9"
+    loc: "1.3.1절, Example 1.4, p.8; Example 1.5와 Example 1.6, p.9; 1.7절, 연습문제 (1)과 그 풀이, p.25"
     checked: original
     note: "Example 1.4 는 점과 직선의 2-(q^d, q, 1) 설계와, 2차원이면 위수 q 인 아핀평면이라는 것이다. (3)의 (i)과 (4)이다. Example 1.6 은 𝔽₂ 위에서 점과 평면이 3-(2^d, 4, 1) 설계이고 더 큰 차원의 부분공간도 3-설계를 준다는 것이다. (5)이다. 두 예는 더 큰 차원의 부분공간에 대해서는 2-설계, 3-설계가 된다고만 적고, (2)와 (3)의 (ii), (5)의 (iii)은 매개변수까지 구한 것이다. '정육면체의 꼭짓점 여덟 개'의 설계는 Example 1.5 의 것이고, 세 종류의 블록이 6, 6, 2 개라는 것도 거기에 나온다. 블록이 모두 14개라는 것은 1.7절의 연습문제 (1)에도 있다. 이 항목은 그 블록을 벡터의 합이 0 이라는 조건으로 다시 적는다."
 status: reviewed

@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "Theorem 1.3 은 t ≥ 2 이고 t < k < v 인 t-(v, k, λ) design 에서 b ≥ v 라는 것이다. 이 항목은 t = 2 인 경우를 k = 2 와 되풀이되는 블록까지 허용해 적는다. (8)의 풀이는 AAᵗ 의 행렬식이 rk(r − λ)^(v−1) 이어서 0 이 아니라는 것과 계수의 비교로 증명한다. 이 항목은 행렬식을 구하지 않고 제곱의 합의 등식으로 Nᵀu = 0 이면 u = 0 임을 보인다. r = λ 이면 v = k 라는 것을 쓰는 자리는 같다. p.11 은 v = b 이면 r = k 라고 덧붙인다. (2)의 일부이다."
   - ref: afp-design-theory
-    loc: "Fishers_Inequality_BIBD, Fishers_Inequality.thy:161; determinant_inc_mat_square, Fishers_Inequality.thy:119"
+    loc: "Fishers_Inequality_BIBD, Fishers_Inequality.thy:161; determinant_inc_mat_square, Fishers_Inequality.thy:119. rep_value_sym, BIBD.thy:463; symmetric_condition_2, BIBD.thy:466; symmetric_bibdII, BIBD.thy:506"
     checked: original
-    note: "NNᵀ 의 행렬식이 (r + λ(v − 1))(r − λ)^(v−1) 이라는 것을 보이고, 행렬식이 0 이 아니면 행의 개수가 열의 개수 이하라는 것으로 v ≤ b 를 얻는다. 블록의 모임이 중복집합이므로 되풀이되는 블록을 허용하는 것이 이 항목과 같다."
+    note: "NNᵀ 의 행렬식이 (r + λ(v − 1))(r − λ)^(v−1) 이라는 것을 보이고, 행렬식이 0 이 아니면 행의 개수가 열의 개수 이하라는 것으로 v ≤ b 를 얻는다. 블록의 모임이 중복집합이므로 되풀이되는 블록을 허용하는 것이 이 항목과 같다. rep_value_sym 은 b = v 이면 r = k 라는 것으로 (2)의 등호에, symmetric_condition_2 와 symmetric_bibdII 는 (3)의 등호에 해당한다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "2.1절 Design theory, Theorem 2.1.1, p.32 와 그 증명, p.33"
+    checked: original
+    note: "k < v 에서 r > λ 를 얻고, J 의 고윳값으로 NNᵀ 의 행렬식이 rk(r − λ)^(v−1) > 0 임을 보여 b ≥ v 를 얻는다. (2)의 부등식이다. k = v − 1 과 k ≤ 1 인 경우는 trivial 이라 하여 뺀다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

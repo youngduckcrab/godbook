@@ -14,6 +14,10 @@ sources:
     loc: "18.4절 Hadamard Matrices, 정의 p.197, 행과 열의 순서와 부호 바꾸기와 정규형 p.198–199, 위수의 조건과 추측 p.199–200"
     checked: original
     note: "정의가 같다. 출처는 절댓값이 1 인 복소수를 성분으로 하는 더 넓은 정의도 두지만 이 항목은 성분이 1 이나 −1 인 것만 다룬다. (3)의 정규형은 출처가 normalized 라 부르는 것이다. 출처는 위수의 조건을 정규형의 처음 세 행에서 네 가지 부호 쌍의 개수를 미지수로 하는 연립방정식을 풀어 얻는다. 이 항목은 정규형으로 바꾸지 않고 아무 세 행에서 곱 (1 + αx)(1 + βy) 를 더해 같은 개수를 센다. (1)에서 행의 직교가 열의 직교를 준다는 단계는 정사각행렬의 한쪽 역이 양쪽 역이라는 것으로 채웠다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "4.1절 Hadamard matrices, p.78; 4.2절, Definition 4.2.2, p.79"
+    checked: original
+    note: "p.78 은 성분이 1 이나 −1 이고 HHᵀ = nI 인 것을 real Hadamard matrix 라 부른다. 이 항목의 정의와 같다. Definition 4.2.2 는 행과 열의 순서를 바꾸고 1의 거듭제곱근을 곱하는 것을 동치로 정하는데, 1 과 −1 만 곱하면 (2)의 바꾸기이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

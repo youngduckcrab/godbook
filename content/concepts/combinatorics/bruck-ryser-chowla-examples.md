@@ -13,11 +13,15 @@ sources:
   - ref: gnilke-et-al-quadratic-form-invariants
     loc: "4.2절, Theorem 33, Remark 34, p.19. 4.1절 끝, p.18"
     checked: original
-    note: "Remark 34 는 방정식의 해를 직접 찾는 것보다 힐베르트 기호를 계산하는 쪽이 쉽다고 적는다. (1)은 한 소수에서 해가 없음을 힐베르트 기호 없이 보이는 방법이다. p.18 은 위수 6 인 사영평면이 막힌다고 적고, (4)의 (43, 7, 1)이 그 매개변수이다."
+    note: "Remark 34 는 방정식의 해를 직접 찾는 것보다 힐베르트 기호를 계산하는 쪽이 쉽다고 적는다. (1)은 한 소수에서 해가 없음을 힐베르트 기호 없이 보이는 방법이다. p.18 은 막히는 사영평면의 위수로 6, 14, 21, 22, 30 을 든다. (4)의 (43, 7, 1)이 위수 6, 둘째 확인 질문이 위수 14 인 경우이다."
   - ref: potapov-perfect-combinatorial-structures
     loc: "18.3절, Theorem 18.2 뒤의 말과 Remark 18.3, p.197"
     checked: original
     note: "이 정리가 산술 조건은 만족하지만 없는 설계의 매개변수를 끝없이 준다고 증명 없이 적는다. (3)이 그런 매개변수의 한 가지이다. Remark 18.3 은 위수 14 인 사영평면이 이 정리로 막힌다고 적고, 둘째 확인 질문이 그 경우이다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "2.2절 The Bruck-Ryser-Chowla Theorem, Example 2.2.1 과 그 뒤의 목록, p.41"
+    checked: original
+    note: "위수 6 인 사영평면이 없다는 것을 6 이 두 제곱수의 합이 아니라는 것으로 보인다. (4)의 (43, 7, 1)과 같은 매개변수이고, 이 항목은 (1)의 방법에서 p = 3 을 쓴다. 뒤의 목록에 위수 14 도 있고, 둘째 확인 질문이 그 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

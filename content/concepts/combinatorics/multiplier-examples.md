@@ -13,7 +13,15 @@ sources:
   - ref: kolsch-abelian-difference-sets
     loc: "1절, p.1–2"
     checked: original
-    note: "p.2 는 Hall 과 Ryser 가 승수 7 로 순환군의 (37, 9, 2) 차이집합을 만들었다고 적고, 승수로 없음을 보인 예로 (352, 27, 2)를 든다. (1)의 (v)가 앞의 것과 같은 매개변수이다. p.1 은 Singer 가 소수의 거듭제곱 q 마다 순환군의 (q² + q + 1, q + 1, 1) 차이집합을 얻었다고 적고, (1)의 (i)–(iii)은 q = 2, 3, 4 의 매개변수이다. 집합과 계산은 이 항목에서 한 것이다."
+    note: "p.2 는 Hall 과 Ryser 가 승수 7 로 순환군의 (37, 9, 2) 차이집합을 만들었다고 적고, 승수로 없음을 보인 예로 (352, 27, 2)를 든다. (1)의 (v)가 앞의 것과 같은 매개변수이다. p.1 은 Singer 가 소수의 거듭제곱 q 마다 순환군의 (q² + q + 1, q + 1, 1) 차이집합을 얻었다고 적고, (1)의 (i)–(iii)은 q = 2, 3, 4 의 매개변수이다. (1)의 (iv)는 p.1 의 목록에 있는 Paley 의 족에서 v = 11 인 경우이다. 궤도를 합쳐 집합을 찾는 계산은 이 항목에서 했다."
+  - ref: nica-spectral-graph-theory
+    loc: "Example 3.15, p. 19"
+    checked: original
+    note: "법 7의 정수의 집합 {1, 2, 4}에서 0 이 아닌 원소가 두 원소의 차로 한 번씩 나온다고 적는다. (1)의 (i)의 집합과 같다."
+  - ref: potapov-perfect-combinatorial-structures
+    loc: "18.1절, Example 18.1, p.189"
+    checked: original
+    note: "2-(13, 4, 1) 설계를 {2, 3, 5, 11}을 1씩 옮긴 블록 열세 개로 적는다. (1)의 (ii)와 매개변수가 같은 차이집합의 전개이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

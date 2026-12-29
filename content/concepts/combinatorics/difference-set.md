@@ -18,6 +18,10 @@ sources:
     loc: "20.1절, 정의와 Proposition 20.1, p.211; Corollary 20.1, p.211; p.212. 20.6절 Problems, 163, p.223"
     checked: original
     note: "정의에 1 < k < v − 1 이라는 조건은 붙어 있지 않다. p.212 는 옮긴 두 특성함수가 함께 1 이 되는 점이 λ개라고 적고, 이것이 (1)에서 D 가 차이집합인 경우이다. 문제 163 이 (4)이다. 예시 '여섯 점의 차이집합'의 매개변수는 Corollary 20.1 에서 n = 4 로 둔 것과 같다."
+  - ref: nica-spectral-graph-theory
+    loc: "Example 3.15, p. 19"
+    checked: original
+    note: "법 7의 정수의 집합 {1, 2, 4}에서 0 이 아닌 원소가 두 원소의 차로 한 번씩 나온다고 적는다. 예시 '일곱 자리의 시계판'의 집합과 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

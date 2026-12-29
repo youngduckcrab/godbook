@@ -18,6 +18,10 @@ sources:
     loc: "4.3 Latin Squares, Exercises 4.3 의 5 p.82"
     checked: original
     note: "위수 2 인 직교하는 라틴 방진이 없음을 보이라는 연습문제이다. (3)의 첫 문장이다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "부록 A, Proposition A.0.2 의 (iv)와 증명 pp.A-4–A-5; Theorem A.0.1 p.A-7; N(n) 의 목록 p.A-9"
+    checked: original
+    note: "묶음이 r 개인 위수 n 인 그물에서 n = 1 이거나 r ≤ n + 1 이라는 것을, 한 묶음의 두 직선 ℓ₀, ℓ₁ 을 잡고 ℓ₀ 의 한 점을 지나는 다른 묶음의 직선 r − 1 개가 ℓ₁ 과 만나는 점을 세어 보인다. 그물과 직교 배열의 대응(Theorem A.0.1)으로 (1)이 된다. p.A-9 의 목록에는 N(n) ≤ n − 1 이 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

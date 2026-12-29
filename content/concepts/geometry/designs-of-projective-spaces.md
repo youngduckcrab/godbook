@@ -14,6 +14,18 @@ sources:
     loc: "1.3.1절, Example 1.3, p.8; 1.7절, 연습문제 (2)와 그 풀이, p.25"
     checked: original
     note: "3차원 이상인 벡터공간의 1차원 부분공간을 점, 2차원 부분공간을 블록으로 하는 2-((q^d − 1)/(q − 1), q + 1, 1) 설계와, 3차원일 때 위수 q 인 사영평면이라는 것이 나온다. (4)와 (6)이다. 출처의 d 는 벡터공간의 차원이어서 이 항목의 d 보다 1 이 크다. Example 1.3 은 더 큰 차원의 부분공간도 2-설계를 준다고만 적는다. (3)은 그 증명이다. 점과 초평면의 매개변수는 연습문제 (2)의 풀이에 있고, 거기서는 개수를 세거나 일반선형군의 추이성을 써서 얻는다고 적는다. (5)이다."
+  - ref: nica-spectral-graph-theory
+    loc: "5장, Proposition 5.6, p.25; Corollary 5.7, p.26; Theorem 5.9와 증명, Example 5.10, p.27"
+    checked: original
+    note: "Proposition 5.6 과 Corollary 5.7 은 k차원 부분공간의 개수와, 주어진 부분공간을 포함하는 부분공간의 개수를 q-이항계수로 적는다. (2)와 (3)의 λ 를 식으로 적은 것이다. Theorem 5.9 는 점과 초평면의 관계에서 점의 개수, 초평면의 점의 개수, 두 초평면이 함께 갖는 점의 개수를 구한다. (5)이다. 출처의 n 은 벡터공간의 차원이어서 이 항목의 d 보다 1 이 크다. Example 5.10 은 n = 3 인 경우로 (6)에 해당한다."
+  - ref: nunez-ponasso-maximal-determinant-matrices
+    loc: "2.1절, Example 2.1.1 과 그 뒤의 문단, pp.30–31; 부록 A, Example A.0.2, p.A-3"
+    checked: original
+    note: "𝔽_q 위의 3차원 벡터공간의 1차원과 2차원 부분공간이 2-(q² + q + 1, q + 1, 1) 설계이고 위수 q 인 사영평면이라고 적는다. (6)이다. q = 2 이면 0 이 아닌 벡터를 점으로, {x, y, x + y} 를 직선으로 적는데, 예시 '열다섯 점의 두 설계'의 직선은 한 차원 높은 공간에서 같은 꼴이다."
+  - ref: potapov-perfect-combinatorial-structures
+    loc: "18.2절, Proposition 18.5 앞의 문단, p.192"
+    checked: original
+    note: "해밍 부호의 무게 3 인 원소가 이루는 슈타이너 삼중계를, 0 이 아닌 이진 벡터의 {x, y, x ⊕ y} 전체로 적는다. q = 2 일 때 (4)의 점과 직선의 설계이고, 예시 '열다섯 점의 두 설계'의 직선이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
