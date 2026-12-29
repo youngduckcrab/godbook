@@ -8,8 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, set-theory-size-order-choice, abstract-algebra, analysis-intro, topology-intro, linear-algebra, group-actions-and-sylow, polynomials-fields-and-galois, representation-theory-of-finite-groups, group-theory-2, combinatorics-and-graphs, ring-theory-2, graph-theory-2, representation-theory-2, groebner-bases, analytic-number-theory-intro, ramsey-and-probabilistic-method, game-theory-intro]
 status: in-progress
 planned_units:
-  - 매트로이드의 예와 탐욕 알고리즘
-  - 쌍대, 마이너, 교집합
   - 기하 순서격자와 특성다항식
   - 터트 다항식과 채색다항식
 ---
