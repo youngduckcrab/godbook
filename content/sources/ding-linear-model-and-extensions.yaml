@@ -1,0 +1,10 @@
+type: book
+authors: [Peng Ding]
+title: Linear Model and Extensions
+edition: arXiv v2 (2025년 6월 19일)
+year: 2025
+url: https://arxiv.org/abs/2401.00649v2
+arxiv: "2401.00649"
+access: open
+license: CC BY 4.0
+note: "arXiv 의 v2 PDF(433쪽, sha256 8a4fa4c4c5d318504aa0cc0de7db9f5463033f7d89ef0e8540bb979bcd9aefb0)를 기준으로 삼는다. 쪽수는 책에 인쇄된 쪽 번호이고 본문에서 PDF 파일의 쪽 번호는 여기에 24를 더한 값이다. 정리·보조정리·명제의 번호는 종류마다, 장마다 따로 매겨진다."

@@ -1,0 +1,11 @@
+type: paper
+authors: [Shreyas Singh, Zhuo Zhang, AJ Hildebrand]
+title: "An Elementary Characterization of the Gauss–Kuzmin Measure in the Theory of Continued Fractions"
+journal: "Integers 25"
+edition: arXiv:2511.01992
+year: 2025
+url: https://arxiv.org/abs/2511.01992
+arxiv: "2511.01992"
+access: open
+license: CC BY 4.0 (arXiv 초록 쪽의 라이선스 표시)
+note: "연분수의 기본 구간과 가우스–쿠즈민 측도의 식을 쓴다. PDF 32쪽. PDF 의 sha256 e5eb9ba11d36d0f2fb365f47d0b7daf867eb44eb4005c5064f1fbd47592beff7."

@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — 에르고딕 이론, 집합대수, 준가법 수열의 파일들"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 쪽 번호가 없으므로 loc 는 정리 이름과 '<파일>.lean:<줄>'로 적는다. Mathlib/ 아래의 파일과 sha256: Dynamics/Ergodic/MeasurePreserving.lean 5982aeacebdcfb499771ea61191c6c9d78e889379b5e80ea14b511e0b267cd63, Dynamics/Ergodic/Ergodic.lean 49a6c810ebba24f950378eeb53578f4ffcc47eceb5a0a14fd551ad2f3ef7ac58, Dynamics/Ergodic/Conservative.lean 8681fb14f242dbd5a2ab1355c87f231cdba7e18f91a28b7bc51dfe50029be3d5, Dynamics/Ergodic/AddCircle.lean c2db3f71d2801b3f2a2e36e1931eb41d0bccf8fa708d44b029825327d0b82c69, Dynamics/Ergodic/AddCircleAdd.lean 3fffc2beb655f42fa0fe2a63bfeb583b3a118f8e520fc45ba004410efeca42e5, Analysis/InnerProductSpace/MeanErgodic.lean 238674e97ae785a088d78376032ccee0bbb946c9e6eb410594021a60b99ea345, Analysis/Subadditive.lean 1b62f9d1b86f017951020bdc30934e51f799e55042eb341158cea85d7855395f, MeasureTheory/SetAlgebra.lean aa01beb5159c9dc7b008383c671443e2f93dd5eb026f37d26a0b3b0849312119, MeasureTheory/Measure/AddContent.lean fe22334fa3cc4cf6db3cb19370a1e9bf3c938d6419a181b2363f28b05cfb4a34, Topology/Compactness/CompactSystem.lean a8f7e9c46b6085c2ec1617c18c14254e82157a047b67ad2f339d00d8ea777108, MeasureTheory/Constructions/ProjectiveFamilyContent.lean 8a058d1e0474526a7fd56b2fc658158c80ae36483fa91a3e615ab8910ba390b4, Probability/ProductMeasure.lean bf25fe4e6a1fa8322cfd8ca8bcfab24343b7099782d3df3452b964f681bba970."

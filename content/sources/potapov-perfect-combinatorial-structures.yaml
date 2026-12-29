@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Vladimir N. Potapov]
+title: "Perfect Combinatorial Structures in Coding Theory and Cryptography"
+edition: "arXiv:2609.09225v2"
+year: 2026
+url: https://arxiv.org/abs/2609.09225
+arxiv: "2609.09225"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "238쪽. 인쇄 쪽과 PDF 쪽이 같다. Creative Commons 라이선스가 아니므로 이 사이트는 내용을 옮겨 싣지 않고 진술과 증명의 위치를 인용하는 데만 쓴다. 이 사이트가 쓰는 것은 16–17장(라틴 방진과 직교하는 라틴 방진, 157–186쪽), 18장(t-설계, 슈타이너계, 대칭 설계, 아다마르 행렬, 189–200쪽), 19.4절의 이진 골레이 부호(210쪽), 20장의 차이집합과 강한 정칙 그래프(211–214쪽, 20.6절의 문제 223쪽)이다. 브루크–라이저–촐라 정리(Theorem 18.2)는 진술만 있고, 위수 10과 14인 직교하는 라틴 방진은 컴퓨터로 찾았다고만 적는다. 받은 PDF 의 sha256 의 처음 16자: 5a3a1a4bf0d95126."

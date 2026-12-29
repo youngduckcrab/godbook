@@ -1,0 +1,9 @@
+type: web
+authors: [optsuite/optlib 의 저자들]
+title: "Optlib — Optlib/Convex/Subgradient.lean, Optlib/Convex/FiniteDimensionalConvexFunctionsLocallyLipschitz.lean, Optlib/Optimality/Weak_Duality.lean, Optlib/Optimality/Constrained_Problem.lean"
+edition: "GitHub 저장소 optsuite/optlib 의 main 가지에 있는 Lean 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/optsuite/optlib
+access: open
+license: Apache License 2.0 (저장소의 LICENSE 와 각 파일 머리의 허락 문구)
+note: "Lean 4 로 쓴 최적화의 형식 증명이다. README 는 이 저장소가 더는 관리되지 않고 optpku/ReasLib 로 옮겨 갔다고 적는다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. 받은 묶음 파일의 sha256 은 95badee21d54be74bce8e5a562ff35e2d3bf1b29c371e4a3ba948784c108d33d 이다. 파일 머리의 저자: Convex/Subgradient.lean 은 Wanyi He, Chenyi Li, Convex/FiniteDimensionalConvexFunctionsLocallyLipschitz.lean 은 Zichen Wang."

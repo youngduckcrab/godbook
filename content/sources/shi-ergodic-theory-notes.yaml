@@ -1,0 +1,8 @@
+type: lecture-notes
+authors: [Ronggang Shi, afsd]
+title: "Ergodic Theory"
+edition: "강의를 받아 적은 노트. GitHub 저장소 afsdfsadasd/ergodic2023 의 커밋 c80ebbaeec0661ff40253c1af470d4eed6784cad (2023-06-10)"
+year: 2023
+url: https://github.com/afsdfsadasd/ergodic2023
+access: open
+note: "Ronggang Shi 의 강의를 afsd 가 받아 적은 노트이다(표지의 표시). 저장소에서 라이선스 문구를 찾지 못했다. 증명은 짧거나 없는 곳이 많아 진술과 순서를 가리키는 데 쓴다. PDF 28쪽이고 인쇄 쪽 = PDF 쪽 − 1(PDF 17쪽 끝의 인쇄 쪽 16 으로 확인). PDF 의 sha256 b23a436f74293a22e67933140bd80cca6ff482f8a668e1c8dc61eea8cf1623a8."

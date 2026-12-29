@@ -14,6 +14,11 @@ const ROOT = path.join(__dirname, '..', 'content', 'concepts');
   for (const dir of fs.readdirSync(ROOT)) {
     for (const f of fs.readdirSync(path.join(ROOT, dir))) if (f.endsWith('.md')) ids.push(f.replace(/\.md$/, ''));
   }
+  // ONLY=파일 을 주면 그 파일에 한 줄에 하나씩 적힌 id 만 연다(전체를 통과한 뒤 바뀐 항목만 다시 볼 때).
+  if (process.env.ONLY) {
+    const only = new Set(fs.readFileSync(process.env.ONLY, 'utf8').split(/\s+/).filter(Boolean));
+    ids.splice(0, ids.length, ...ids.filter((i) => only.has(i)));
+  }
   const browser = await chromium.launch();
   const problems = [];
   // 탭 여럿이 목록을 나눠 연다(JOBS 로 개수를 바꾼다).

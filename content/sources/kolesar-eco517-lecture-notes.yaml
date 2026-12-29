@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Michal Kolesár]
+title: "ECO 517 강의록 (Princeton University)"
+edition: 2026년 가을 학기
+year: 2026
+url: https://github.com/kolesarm/517
+access: open
+license: "표시 없음 (저장소에 LICENSE 파일이 없다)"
+note: "저장소의 강의별 PDF 파일(eco517_l1.pdf 부터 eco517_l11.pdf)을 기준으로 삼는다. 쪽수는 강의마다 1부터 매긴 인쇄 쪽 번호이고 PDF 파일의 쪽 번호와 같다. 정리·보조정리의 번호도 강의마다 따로 매겨진다. sha256: 4강 6f724c0da9d9c672212f49bc5b232ae0a3b01815f224c5232708752b2faa5efa, 5강 409da5c240d2c69798ccac013db24107d1856846e5929d778246e435ee07bd75, 9강 e53c74d4c241b0c738338885728e9ba4742b867bb905eff25a6a484ee4f25cff."

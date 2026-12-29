@@ -1,0 +1,9 @@
+type: paper
+authors: [Eric Benhamou, Valentin Melot]
+title: Seven proofs of the Pearson Chi-squared independence test and its graphical interpretation
+year: 2018
+url: https://arxiv.org/abs/1808.09171v3
+arxiv: "1808.09171"
+access: open
+license: arXiv nonexclusive-distrib 1.0
+note: "arXiv 의 v3 PDF(2018년 9월 3일, 21쪽, sha256 a4b63108ab2e65ab414a479dfd57ad6c3a62eb6914927b0ebd36b68849bd463b)를 기준으로 삼는다. 쪽수는 문서에 인쇄된 쪽 번호이고 PDF 파일의 쪽 번호는 여기에 1을 더한 값이다. 다차원 중심극한정리는 증명 없이 인용한다."

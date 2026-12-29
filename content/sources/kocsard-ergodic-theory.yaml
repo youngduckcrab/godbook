@@ -1,0 +1,8 @@
+type: lecture-notes
+authors: [Alejandro Kocsard]
+title: "Lecture Notes on Ergodic Theory"
+edition: "2026-10-20 자 원고. GitHub 저장소 kocsard/ergodic-lecture-notes 의 커밋 e0ea5fea073bfdf4bd321b01eabb06142a5342db"
+year: 2026
+url: https://github.com/kocsard/ergodic-lecture-notes
+access: open
+note: "공개 저장소에 저자가 올린 LaTeX 원본과 main.pdf 이다. 저장소와 원본에서 라이선스 문구를 찾지 못했다. 진술과 증명의 길을 가리키는 데만 쓴다. PDF 60쪽이고 인쇄 쪽 = PDF 쪽(p.12, 20, 33, 45 의 쪽 끝 번호로 확인). main.pdf 의 sha256 a6908c378713c86603e57ec229ccc0dc94c1ca708683155f098918bd4465259b."

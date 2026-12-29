@@ -1,0 +1,9 @@
+type: web
+authors: [Chelsea Edmonds, Lawrence C. Paulson, Alexander Bentkamp]
+title: "Combinatorial Design Theory; Fisher's Inequality; Latin Square (Archive of Formal Proofs)"
+edition: "GitHub 저장소 isabelle-prover/mirror-afp-devel 의 커밋 96b57e4af6b68c04d67d832e70bb5a2ff9944fea 의 thys/Design_Theory, thys/Fishers_Inequality, thys/Latin_Square (2026-12-29 에 raw.githubusercontent.com 에서 받음)"
+year: 2022
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: "BSD (metadata/entries 의 세 toml 파일의 license)"
+note: "Isabelle/HOL 형식 증명이다. 세 항목은 차례로 2021, 2022, 2015년에 올라왔다. 블록은 중복집합(multiset)이라 같은 블록이 되풀이될 수 있다. loc 은 '<정리 이름>, <파일>.thy:<줄>' 꼴로 적는다. 받은 파일의 sha256 의 처음 16자: BIBD.thy 33cd84ad13bb360a, Block_Designs.thy e42312d944def239, Resolvable_Designs.thy a91a8fc8e9e570d8, Fishers_Inequality.thy 5ac94c2284ba17a4, Incidence_Matrices.thy 9f269679e8e5bcb6, Latin_Square.thy b092c484b4e01cda."
