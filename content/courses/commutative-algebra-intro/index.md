@@ -5,11 +5,8 @@ summary: 가환환과 그 위의 가군을 다루는 강의이다. 극대 조건
 level: undergrad
 order: 70
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, field-theory-2, ring-theory-2, modules-over-euclidean-domains, groebner-bases, set-theory-size-order-choice, number-fields, p-adic-numbers, plane-algebraic-curves, quadratic-number-fields, analysis-intro, mathematical-logic-intro, discrete-probability, complex-linear-algebra, representation-theory-of-finite-groups, simplicial-homology, complex-numbers, combinatorics-and-graphs, ordinary-differential-equations, transcendental-numbers]
-status: in-progress
-planned_units:
-  - 유한 길이와 주 아이디얼 정리
-  - 이산 값매김환과 데데킨트 정역
+requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, ring-theory-2, modules-over-euclidean-domains, groebner-bases, set-theory-size-order-choice, number-fields, p-adic-numbers, plane-algebraic-curves, quadratic-number-fields, analysis-intro, mathematical-logic-intro, discrete-probability, complex-linear-algebra, representation-theory-of-finite-groups, simplicial-homology, complex-numbers, combinatorics-and-graphs, ordinary-differential-equations, transcendental-numbers, group-actions-and-sylow, group-theory-3]
+status: complete
 ---
 
 정수의 환 $\mathbb{Z}$와 다항식환 $\mathbb{C}[X, Y]$는 겉모습이 다릅니다. 한쪽의 원소는 수이고 다른 쪽의 원소는 식입니다. 그런데 정수를 소수의 거듭제곱의 곱으로 나누는 일과, 다항식의 공통 영점을 더 나뉘지 않는 조각으로 나누는 일은 같은 말로 적을 수 있습니다. 둘 다 가환환의 아이디얼을 소 아이디얼과 관계된 것으로 나누는 일입니다. 가환대수는 이렇게 수와 도형에서 온 환을 한꺼번에 다루는 말과 정리를 줍니다.
