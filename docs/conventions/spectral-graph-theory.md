@@ -40,8 +40,8 @@
 | 문턱에서 나누기 | $S_t$, $q_t$, $s$, $\mathcal{T}$ | `spectral-partitioning` 안. q_t 는 자른 무게를 작은 쪽의 크기로 나눈 것 |
 | 둘째부터의 고윳값의 크기 | $\sigma(V, c)$, $\sigma(G)$ | `expander-mixing-lemma`. max(λ^↓_2, −λ^↓_n). **d-정칙 회로망에만**(\|V\| ≥ 2) 정한다. 치환 σ, 생성한 σ-대수 σ(𝒞), 약수의 합 σ₁ 과 다르다. 괄호를 생략한 σ 는 항목 안에서만 |
 | 머무는 걷기 | $A_k(x)$, $\beta$, $\rho$ | `walks-staying-in-a-set` 안. β = \|S\|/n, ρ = β + (σ/d)(1 − β) |
-| 유한 푸리에 변환 | $\mathsf{DF}f$, $\operatorname{ex}_n$ | `finite-fourier-transform-on-zn-squared`. **ℤ_n × ℤ_n 위의 복소숫값 함수에만** 정한다. 앞에 1/n 을 붙이지 않는다. ex_n([k]) = ω_n^k. 푸리에 변환 𝖥f, 푸리에 계수 f̂(n) 과 다르다 |
-| 가장 가까운 정수까지의 거리 | $\delta_{\mathbb{Z}}(t)$, $\gamma(u, v)$, $W$, $R$ | `cosine-inequality-for-shears`. δ_ℤ 밖의 셋은 그 항목의 이름 |
+| 유한 푸리에 변환 | $\mathsf{DF}f$, $\operatorname{ex}_n$ | `finite-fourier-transform-on-zn-squared`. **ℤ_n × ℤ_n 위의 복소숫값 함수에만** 정한다. 앞에 1/n 을 붙이지 않는다. ex_n([k]) = ω_n^k. 푸리에 변환 𝖥f, 푸리에 계수 f̂(n) 과 다르다. 아무 유한 아벨군 위의 것은 덧셈 조합론의 f̂(`fourier-transform-on-finite-abelian-group`)이다 |
+| 가장 가까운 정수까지의 거리 | $\delta_{\mathbb{Z}}(t)$, $\gamma(u, v)$, $W$, $R$ | `cosine-inequality-for-shears`. δ_ℤ 밖의 셋은 그 항목의 이름. 덧셈 조합론의 `bohr-set` 이 같은 기호 δ_ℤ 를 같은 뜻으로 쓴다 |
 | 마굴리스–가버–갈릴 회로망과 그 그래프 | $\mathsf{mgg}_n$, $\mathsf{Mg}_n$ | `margulis-gabber-galil-expander`(8-정칙 회로망의 전도도, 고리가 있다), `explicit-expander-family`(n ≥ 2, 고리와 겹침을 버린 그래프. 정칙이 아니고 차수는 2 이상 8 이하) |
 | 섀넌 용량 | $\Theta(G)$ | `shannon-capacity-of-a-graph`. **늘 그래프 인자와 함께.** 채널 용량 Cap(W) 와 다른 수이고, 채널의 말로는 ln Θ 이다((7)). 계산 가능성의 Θ_Γ, 모듈러 형식의 𝚯 와 다르다 |
 | 로바스 수 | $\vartheta(G)$ | `lovasz-theta-bound`. 늘 그래프 인자와 함께. 체비쇼프 함수 ϑ(x), 각 형식 ϑ, 단위 사원수의 ϑ 와 글자가 같다 |

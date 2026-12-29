@@ -20,7 +20,7 @@
 | 이진 자리와 반복 제곱 | $r$, $k_i$, $\varepsilon_i$, $s$ | `power-by-repeated-squaring-in-a-ring`. r, k_i, ε_i 는 `double-and-add` 의 것(2^r ≤ k < 2^{r+1}), s 는 (나)의 이름으로 맨 위 자리 ε_r 을 뺀 ε_0, …, ε_{r−1} 가운데 1 인 것의 개수이다. 곱셈은 정확히 r + s 번 |
 | 법 n 에서의 해의 집합 | $X_n(k, c)$ | `square-roots-modulo-n`. 0 ≤ x ≤ n − 1 이고 x^k ≡ c (mod n) 인 **정수** x 의 집합. 확률변수 X_n 이 아니다 |
 | 페르마 판정을 통과하는 밑의 군 | $F(n)$ | `fermat-liars-subgroup`. U(n) 의 **동치류**의 집합이고 언제나 부분군이다. 피보나치 수 F_n, 체 F, 포클링턴 판정의 F, 회로망의 F(o) 와 다르다 |
-| 오일러 판정을 통과하는 밑의 군 | $E(n)$ | `euler-liars-subgroup`. n 은 3 이상인 홀수. 타원곡선의 E, 확대체 E 와 다르다 |
+| 오일러 판정을 통과하는 밑의 군 | $E(n)$ | `euler-liars-subgroup`. n 은 3 이상인 홀수. 타원곡선의 E, 확대체 E 와 다르다. 유클리드 군 E(n)(`euclidean-group`), `erdos-ginzburg-ziv-theorem` 의 증명 속 명제 E(n) 과도 다르다 |
 | 강한 판정을 통과하는 밑의 집합 | $B(n)$ | `strong-probable-prime` (1). **부분군이 아닐 수 있다**(B(65), `miller-rabin-examples` (4)). B(n) ⊆ E(n) ⊆ F(n) |
 | n − 1 = 2^k m | $k$, $m$ | 3단원. m 은 홀수, k ≥ 1. 오일러 판정에서는 n = 2m + 1 이라 m 의 뜻이 다르다 |
 | 강한 판정의 밑을 가두는 군 | $D_u(n)$, $l$, $N_i$, $\varphi_i$ | `miller-rabin-bound`. u 는 홀수인 자연수, l 은 모든 i 에서 2^l 이 p_i − 1 을 나누는 가장 큰 정수. 이면체군 D_n, 회로망의 D_r(o) 와 다르다 |

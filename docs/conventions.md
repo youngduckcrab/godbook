@@ -109,6 +109,9 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 군론 3: 반직곱과 정규열 | [`group-theory-3.md`](conventions/group-theory-3.md) |
 | 조르당 곡선 정리와 평면의 위상 | [`plane-topology.md`](conventions/plane-topology.md) |
 | 유클리드 평면기하 | [`euclidean-geometry.md`](conventions/euclidean-geometry.md) |
+| 평면과 공간의 대칭 | [`symmetry-of-plane-and-space.md`](conventions/symmetry-of-plane-and-space.md) |
+| 덧셈 조합론 | [`additive-combinatorics-intro.md`](conventions/additive-combinatorics-intro.md) |
+| 변분법 입문 | [`calculus-of-variations-intro.md`](conventions/calculus-of-variations-intro.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 

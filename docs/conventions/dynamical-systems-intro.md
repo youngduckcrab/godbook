@@ -23,9 +23,9 @@
 | 라살의 집합 | $K$, $Z$, $M$ | `lasalle-invariance-principle`. K 는 콤팩트인 앞쪽 불변집합, Z = {x ∈ K : V_f(x) = 0}, M 은 Z 의 부분집합인 불변집합 가운데 가장 큰 것 |
 | 평형점에서의 선형화 | $A = [Df(p)]$, $q$ | `linearization-at-an-equilibrium`. **선형화**는 방정식 y′ = Ay 이고(행렬 A 가 아니다), **나머지** q(y) = f(p + y) − Ay. 텐서곱의 선형화(별칭)와 다르다 |
 | 평면 선형계의 자료 | $h$, $B$ | `planar-linear-systems-normal-forms`. h = ½ tr A, B = A − hI₂. 근의 갈래는 B² 와 판별식 tr² − 4det 로 가른다 |
-| 평면의 해밀턴계 | $f = (\partial_2 H, -\partial_1 H)$ | `hamiltonian-system-in-the-plane`. H 는 **해밀토니안**. **다음 항목 `periodic-solutions-around-a-minimum` 의 f = (−G′(x₂), F′(x₁)) 은 부호가 반대**이고(H = F(x₁) + G(x₂) 의 해밀턴계의 −1 배) 도는 방향이 거꾸로이다. 해밀턴 사이클(그래프), 케일리–해밀턴과 관계없다 |
+| 평면의 해밀턴계 | $f = (\partial_2 H, -\partial_1 H)$ | `hamiltonian-system-in-the-plane`. H 는 **해밀토니안**. **다음 항목 `periodic-solutions-around-a-minimum` 의 f = (−G′(x₂), F′(x₁)) 은 부호가 반대**이고(H = F(x₁) + G(x₂) 의 해밀턴계의 −1 배) 도는 방향이 거꾸로이다. 해밀턴 사이클(그래프), 케일리–해밀턴과 관계없다. 변분법 입문 `hamiltonian-and-canonical-equations` 의 H(x, y, z)는 라그랑지언에서 만들고 부호는 이 항목의 해밀턴계와 같다 |
 | 준위집합을 도는 해 | $S_c$, $\kappa$, $\Theta$ | `periodic-solutions-around-a-minimum` 안. S_c 는 H = c 인 점의 집합, Θ 는 도는 각의 함수. κ 는 곡률, 지수적 감소의 상수와 다르다 |
-| 뉴턴 방정식의 퍼텐셜과 에너지 | $W$, $E$ | `newtonian-equation-and-energy`. y″ = −W′(y), E(x) = ½x₂² + W(x₁). 마찰 계수는 k. **W 와 E 의 다른 쓰임**: `lotka-volterra-with-limited-growth` 의 W = αh_a(x₁) + x₂ 는 퍼텐셜이 아니라 랴푸노프 함수이고, `lotka-volterra-system` (7)의 E 는 양의 상수(A, B, C, E 가운데 하나)이다. 파동방정식의 에너지 𝔈, 디리클레 에너지 𝔍 와 다르다 |
+| 뉴턴 방정식의 퍼텐셜과 에너지 | $W$, $E$ | `newtonian-equation-and-energy`. y″ = −W′(y), E(x) = ½x₂² + W(x₁). 마찰 계수는 k. **W 와 E 의 다른 쓰임**: `lotka-volterra-with-limited-growth` 의 W = αh_a(x₁) + x₂ 는 퍼텐셜이 아니라 랴푸노프 함수이고, `lotka-volterra-system` (7)의 E 는 양의 상수(A, B, C, E 가운데 하나)이다. 파동방정식의 에너지 𝔈, 디리클레 에너지 𝔍 와 다르다. 변분법 입문의 `least-action-for-newtonian-motion` 은 여기와 같이 y″ = −W′(y) 이고, `boundary-value-problems-by-minimization` 의 W 는 y″ = W_y 로 부호가 반대이다 |
 | 로트카–볼테라 방정식 | $D$, $h_a$, $L$, $\alpha$, $\lambda$, $\mu$ | `lotka-volterra-system`. **제1사분면** D 는 두 성분이 **모두 양수**인 점의 집합(축을 뺀다). h_a(s) = s − a − a ln(s/a), L = αh₁(x₁) + h₁(x₂). λ, μ 는 `lotka-volterra-with-limited-growth` 의 계수이고 고윳값이 아니다 |
 | 함수의 반복 | $f^n$, $f^0 = i_X$ | `iterates-of-a-map`. **f : X → X 의 f^n 은 합성을 되풀이한 것**이고 값의 거듭제곱은 f(x)^n 으로 쓴다. 다항함수·실함수의 f^k 가 곱인 강의(선형대수 2 등), 도함수 f^{(k)} 와 구별한다. 전단사이면 치환·대칭군의 거듭제곱과 같다((6)) |
 | 역상의 반복 | $f^{-n}(U)$ | `topological-transitivity`. {x : f^n(x) ∈ U}. f 가 전단사가 아니어도 쓴다 |
@@ -51,7 +51,7 @@
 - **주기의 두 말**: **주기**는 φ_x(t + T) = φ_x(t) 나 f^n(x) = x 인 양수로, 가장 작다는 뜻이 없다. **"주기 n인 점"은 가장 작은 주기가 n 인 점**이다(`periodic-point-of-a-map`). `interval-covering-lemma` (6)이 주는 점은 f^n(x) = x 일 뿐이고 "주기 n인 점"이라 하지 않는다. **주기해**는 평형점(상수 해)을 뺀다. 푸리에 급수의 2π-주기함수, 연분수의 주기, 곡선의 L-주기와 구별한다.
 - **구간 사상**(`iterates-of-a-map`)은 구간에서 자신으로 가는 연속함수이다. **끌어당기는·밀어내는** 고정점과 주기 궤도, **곱셈인자**(`attracting-periodic-orbits` (2))는 미분가능한 f 에서 쓴다. 곱셈인자는 (f^n)′(p) 이고 배수나 중복도가 아니다.
 - **안정**·**점근 안정**은 평형점에만 쓴다. 함수의 고정점에는 "끌어당긴다"를 쓴다. 안정 매칭, 진화적으로 안정한 전략, 안정자, 수치해석 입문의 절대 안정·A-안정(방법에 대한 말)과 다르다.
-- **제일적분**(`derivative-along-solutions`)은 g_f = 0 인 연속미분가능한 함수이고 상수함수도 든다. 적분과 관계없는 이름이다.
+- **제일적분**(`derivative-along-solutions`)은 g_f = 0 인 연속미분가능한 함수이고 상수함수도 든다. 적분과 관계없는 이름이다. 별칭 "보존량"은 변분법 입문 `noether-theorem` 에서도 쓴다. 그쪽은 극값곡선을 따라 상수인 식이고 x 가 들어 있어도 된다.
 - **랴푸노프 함수**·**강한 랴푸노프 함수**(`lyapunov-stability-theorem`)는 중심극한정리의 **랴푸노프 조건**·랴푸노프의 중심극한정리(`lyapunov-central-limit-theorem`)와 이름만 같다. "랴푸노프의 안정 정리"처럼 끝까지 적는다.
 - **그래디언트계**(`gradient-system`)는 x′ = −grad V(x) 이다. 부호가 음이다. 켤레기울기 방법과 관계없다.
 - **평형점의 종류**(`planar-equilibrium-types`)는 근이 아니라 대각합과 행렬식으로 정한다: **안장형** det < 0, **마디형** 0 < det 이고 4det ≤ tr², **나선형** tr ≠ 0 이고 tr² < 4det. tr = 0 이고 det > 0 이면 **"선형화가 중심형"**이라 하고, 방정식 자체가 선형일 때만 **중심형 평형점**이라 한다. det = 0 이면 종류를 말하지 않는다. 행렬 게임의 안장점, 함수의 안장점, 보간의 마디, 군의 중심과 다르다.
