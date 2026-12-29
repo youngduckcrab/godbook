@@ -15,7 +15,7 @@
 | ℝ 위의 부분공간 | (기호 없음) | 같은 항목 (6): O 를 품고 덧셈과 **실수** 배에 닫힌 부분집합. F = ℂ 여도 실수 배만 요구한다. 모두 닫힌집합이다 |
 | 복소 행렬을 실행렬로 | $\mathsf{R}_{m,n}(C)$, $\mathsf{R}_n$, $\mathsf{J}_n$ | `realification-of-complex-matrices`: 𝖱_{m,n}(C) = (Re C, −Im C; Im C, Re C) ∈ M_{2m×2n}(ℝ), 𝖩_n = 𝖱_n(iI_n) = (O, −I_n; I_n, O). 노름은 √2배((3)). 상은 𝖩_n 과 교환하는 행렬 전체((2)). **글씨는 \mathsf 이다** — 가군 강의의 기본행렬 R_{k,j}(c), 이 강의의 평면 회전 R_{u,v}(θ), 조르당 블록 J_p(λ), 곡선의 직각 회전 J 와 다르다 |
 | 닫힌 행렬군 | (기호 없음) | `closed-matrix-group`: **GL_n(F) 에서** 닫힌 GL_n(F) 의 부분군. "F 위의 n × n"을 붙인다. 출처의 matrix Lie group 에 해당하지만 "리 군"이라 부르지 않는다. GL_n(F) 는 가군 강의 `invertible-matrix-over-a-domain` 의 것 |
-| 특수선형군 | $SL_n(F)$ | `special-linear-group`. 기울인 글자. GL_n(F) 와 같은 글씨이다 |
+| 특수선형군 | $SL_n(F)$ | `special-linear-group`. 기울인 글자. GL_n(F) 와 같은 글씨이다. F 는 ℝ 이나 ℂ. 군론 3 이 n = 2 일 때만 아무 체로 넓힌다(`special-linear-group-of-degree-two`, ℝ·ℂ 이면 같은 군) |
 | 직교군과 회전군 | $\operatorname{O}(n)$, $\operatorname{SO}(n)$, $D$ | `rotation-group`. **늘 (n) 을 붙이는 바로 선 글자**이고 영행렬 O 와 다르다. SO(n) 이 **회전군**(특수직교군), 원소가 **회전행렬**. D = diag(−1, 1, …, 1)(n = 1 이면 (−1))는 (2)와 2단원이 쓰는 이름. SO(2) ≅ 𝕋 는 동형으로만 잇는다((4)) |
 | 유니터리 군 | $\operatorname{U}(n)$, $\operatorname{SU}(n)$ | `special-unitary-group`. **바로 선 U(n) 은 유니터리 군이고, 기울인 U(n) 은 법 n 의 단원군이다**(추상대수 `group-of-units-modulo-n`, 정수론 2, 체론 2, 디리클레 정리). SU(n) 의 괄호 안은 늘 자연수이다 — 집합론 기초의 SU(C)(엄격한 상계의 집합)는 괄호 안이 집합이다. SU(2) 의 원소는 (α, β; −β̄, ᾱ), \|α\|² + \|β\|² = 1 꼴((4)) |
 | 예로 든 군 | $\operatorname{Heis}$, $H_a$, $P_\sigma$ | `matrix-group-examples`: 하이젠베르크 군 Heis ⊆ GL_3(ℝ), H_a = {diag(exp(it), exp(iat)) : t ∈ ℝ} ⊆ GL_2(ℂ)(a 가 유리수일 때만 닫힌 행렬군 (5)), 아핀 군과 유클리드 군, 치환행렬 P_σ(k 번째 열이 e_{σ(k)}, 선형대수 3 `orthogonal-maps-examples` (3)과 같다). H_a 는 정지 관계 H, 단위벡터에 대한 반사 H_u, 호몰로지 H_n 과 다르다 |

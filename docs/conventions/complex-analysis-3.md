@@ -21,7 +21,7 @@
 
 | 뜻 | 표기 | 비고 |
 |---|---|---|
-| 단위 원판, 자기동형군 | $\mathbb{D}$, $\operatorname{Bih}(G)$ | `biholomorphic-function`. 𝔻 = B(0, 1), **열린 원판만**. Bih(G) 는 G 의 쌍정칙 자기동형 전체의 군. 푸리에 급수의 디리클레 핵 D_N 과 다르다 |
+| 단위 원판, 자기동형군 | $\mathbb{D}$, $\operatorname{Bih}(G)$ | `biholomorphic-function`. 𝔻 = B(0, 1), **열린 원판만**. Bih(G) 는 G 의 쌍정칙 자기동형 전체의 군. 푸리에 급수의 디리클레 핵 D_N 과 다르다. Aut 은 체(다항식환과 체)와 군(군론 3)의 자기동형군에만 쓴다 |
 | 두 복소수 사이의 각, 방향의 비 | $\angle(v, w)$, $\operatorname{dir}(v, w) = \overline{v}w/(\lvert v\rvert\lvert w\rvert)$ | `holomorphic-functions-preserve-angles`. 각에는 방향이 없고 dir 에는 있다 |
 | 띠, 부채꼴 | $\operatorname{Strip}(\alpha, \beta)$, $\operatorname{Sect}(\alpha, \beta)$ | `elementary-biholomorphic-maps`. α < Im z < β 와 r exp(iθ)(α < θ < β). 0 은 부채꼴에 들지 않는다 |
 | 쾨베 함수, 돌린 것 | $\mathsf{k}(z) = z/(1 - z)^2$, $\mathsf{k}_\lambda(z) = z/(1 - \lambda z)^2$ | `elementary-biholomorphic-maps` (5), `bieberbach-second-coefficient`. \|λ\| = 1, 𝗄₁ = 𝗄 |
