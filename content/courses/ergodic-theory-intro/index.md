@@ -6,7 +6,7 @@ level: undergrad
 order: 81
 track: 해석
 requires: [abstract-algebra, language-of-math, number-theory-intro, linear-algebra, analysis-intro, riemann-integral, topology-intro, combinatorics-and-graphs, lebesgue-integration, series-and-power-series, topology-2, number-theory-3, dynamical-systems-intro, discrete-probability, linear-algebra-2, markov-chains, complex-numbers, metric-spaces-and-completeness, polynomials-fields-and-galois, modules-over-euclidean-domains, linear-algebra-3, complex-linear-algebra, hilbert-spaces-intro, improper-integrals, information-theory-intro, convexity-and-linear-programming, mathematical-logic-intro, fourier-series, transcendental-numbers]
-status: in-progress
+status: complete
 ---
 
 원 위의 점을 일정한 각도만큼 계속 돌리거나, 소수 전개의 첫 자리를 하나씩 지워 나간다고 해 봅시다. 이때 점이 정해진 구간에 머무는 시간의 비율은 얼마일까요? 돌리는 각도가 한 바퀴의 무리수 배이면 답은 구간의 길이이고, 어디서 출발해도 같습니다. 첫 자리를 지우는 쪽에서는 거의 모든 출발점에서 답이 구간의 길이이지만, 그렇지 않은 출발점도 있습니다. 이 강의는 이 "거의 모든"이 무슨 뜻인지를 정하고, 언제 시간 평균이 공간 평균과 같아지는지를 증명합니다.
