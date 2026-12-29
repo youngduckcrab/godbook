@@ -1,0 +1,10 @@
+type: paper
+authors: [Peter Hazard]
+title: "Quadratic Irrationals, Closed Geodesics on the Modular Surface and Dynamical Zeta Functions"
+edition: "arXiv:1805.01429v1 (2018년 5월 3일)"
+year: 2018
+url: https://arxiv.org/abs/1805.01429
+arxiv: "1805.01429"
+access: open
+license: arXiv 의 비독점 배포 허락 (열린 라이선스가 아니다)
+note: "열린 라이선스가 아니므로 문장과 예를 옮기지 않는다. 부록 A(pp.23–24)가 버코프 정리로 레비의 정리를 끌어낸다. 부록의 (A.7), (A.10), (A.11)은 부호가 (1.2)(p.1)와 맞지 않는다: 0 과 1 사이에서 log x 는 음수인데 (A.7)은 그 적분을 양수로 적고, (A.10)은 1 이상인 수 q_n 의 n제곱근의 극한을 1 보다 작은 수로 적는다. 그래서 값은 (1.2)의 것을 쓴다. PDF 25쪽이고 인쇄 쪽 = PDF 쪽. PDF 의 sha256 cdee90646dd550f36c97a46247bd462946401fcf232127731b8b5971db93d441."
