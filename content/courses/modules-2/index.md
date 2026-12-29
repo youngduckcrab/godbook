@@ -8,7 +8,6 @@ track: 대수
 requires: [combinatorics-and-graphs, polynomials-fields-and-galois, representation-theory-of-finite-groups, field-theory-2, group-actions-and-sylow, riemann-integral, knot-theory-intro, linear-algebra-2, language-of-math, number-theory-intro, abstract-algebra, linear-algebra-4, complex-linear-algebra, ring-theory-2, modules-over-euclidean-domains, simplicial-homology, representation-theory-2, category-theory-intro, commutative-algebra-intro, groebner-bases, complex-numbers, analysis-intro, quadratic-number-fields, linear-algebra, differential-forms-and-stokes]
 status: in-progress
 planned_units:
-  - 외거듭제곱과 행렬식
   - Tor 와 Ext 의 입문
 ---
 
