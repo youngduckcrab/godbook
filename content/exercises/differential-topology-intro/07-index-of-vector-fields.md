@@ -50,39 +50,58 @@ $D = C(0_{\mathbb{R}^n}, 1)$로 쓴다. $1$은 영점을 떼어 놓는 반지름
 3. $Dv(0_{\mathbb{R}^n})$은 대각 성분이 $a_i = 1$이면 $c_i$, $a_i \ge 2$이면 $0$인 대각행렬이 주는 선형사상이다. 따라서 비퇴화인 것은 정확히 $a_1 = \cdots = a_n = 1$일 때이다. 1에 의해 $a_1 = 3$이고 $a_2 = \cdots = a_n = 1$이면 퇴화한 영점인데 지표가 $1$이나 $-1$이다. 지표가 $1$이나 $-1$이라는 것에서 비퇴화를 끌어낼 수 없다.
 :::
 
-:::exercise[대각행렬이 구면에 주는 접벡터장]
-$n$이 자연수이고 $\lambda_1 < \lambda_2 < \cdots < \lambda_{n+1}$이 실수라 하자. $x \in \mathbb{R}^{n+1}$에 대하여 $Fx = (\lambda_1x_1, \dots, \lambda_{n+1}x_{n+1})$로 두고, $x \in \mathbb{S}^n$에서
+:::exercise[행렬이 구면에 주는 접벡터장]
+$n$이 자연수이고 $A$가 $(n + 1) \times (n + 1)$ 실행렬이라 하자. $A$는 대칭이 아니어도 된다. $x \in \mathbb{S}^n$에서
 $$
-v(x) = Fx - \langle Fx, x \rangle x
+v(x) = Ax - \langle Ax, x \rangle x
 $$
-로 정한다.
+로 정한다. $p_A(t) = \det(A - tI_{n+1})$은 $A$의 특성다항식이다.
 
-1. $v$는 $\mathbb{S}^n$ 위의 매끄러운 접벡터장이고 영점은 $e_1, -e_1, \dots, e_{n+1}, -e_{n+1}$임을 보여라.
-2. 영점이 모두 비퇴화임을 보이고 지표를 구하라.
-3. 지표의 합을 직접 구하고 $I(\mathbb{S}^n)$과 견주어라.
-4. $n = 2$이고 $\lambda_1 = \lambda_2 < \lambda_3$이면 무엇이 달라지는가?
+1. $v$는 $\mathbb{S}^n$ 위의 매끄러운 접벡터장이고, 영점은 $A$의 길이가 $1$인 고유벡터임을 보여라.
+2. $p \in \mathbb{S}^n$이고 $Ap = \lambda p$이면 $\det d_pv = -p_A'(\lambda)$임을 보여라. $p$가 비퇴화 영점일 조건과 그때의 지표를 $p_A'(\lambda)$로 적어라.
+3. $n = 2$이고 $Ax = (-x_2,\ x_1,\ cx_3)$일 때($c$는 실수) 영점과 지표를 모두 구하고 지표의 합을 $I(\mathbb{S}^2)$와 견주어라.
+4. $n = 1$이고 $Ax = (x_2, 0)$일 때 영점과 지표를 모두 구하라. 이 영점은 비퇴화인가?
 :::
 
 :::solution
-1. $T_x\mathbb{S}^n$은 $x$와 직교하는 벡터 전체이고([[smooth-manifold-examples|다양체인 것과 아닌 것]]의 (1)), $v(x)$는 $Fx$의 $T_x\mathbb{S}^n$으로의 직교사영이다. [[tangent-vector-field-on-a-manifold|다양체 위의 매끄러운 접벡터장]]의 (7)에 의해 $v$는 매끄러운 접벡터장이다. $v(x) = 0$이면 $\mu = \langle Fx, x \rangle$에 대하여 모든 $i$에서 $\lambda_ix_i = \mu x_i$이다. $\lambda_i$가 서로 다르므로 $x_i \ne 0$인 $i$는 하나뿐이고 $x = \pm e_i$이다. 거꾸로 $F(\pm e_i) = \lambda_i(\pm e_i)$이므로 $\pm e_i$는 영점이다.
+1. $T_x\mathbb{S}^n$은 $x$와 직교하는 벡터 전체이고([[smooth-manifold-examples|다양체인 것과 아닌 것]]의 (1)), $v(x)$는 $Ax$의 $T_x\mathbb{S}^n$으로의 직교사영이다. [[tangent-vector-field-on-a-manifold|다양체 위의 매끄러운 접벡터장]]의 (7)에 의해 $v$는 매끄러운 접벡터장이다. $v(x) = 0$이면 $Ax = \langle Ax, x \rangle x$이므로 $x$는 고유벡터이다. 거꾸로 $\lVert x \rVert = 1$이고 $Ax = \lambda x$이면 $\langle Ax, x \rangle = \lambda$이므로 $v(x) = 0$이다.
 
-2. $p$가 $e_i$나 $-e_i$이고 $h \in T_p\mathbb{S}^n$이라 하자. $v$의 식은 $\mathbb{R}^{n+1}$ 전체에서 매끄러우므로 그것을 미분하면
+2. $h \in T_p\mathbb{S}^n$이라 하자. $v$의 식은 $\mathbb{R}^{n+1}$ 전체에서 매끄러우므로 그것을 미분하면
    $$
    \begin{aligned}
-   d_pv(h) = {}&Fh - \langle Fh, p \rangle p \\
-   &- \langle Fp, h \rangle p \\
-   &- \langle Fp, p \rangle h
+   d_pv(h) = {}&Ah - \langle Ah, p \rangle p \\
+   &- \langle Ap, h \rangle p \\
+   &- \langle Ap, p \rangle h
    \end{aligned}
    $$
-   이다. $Fp = \lambda_ip$, $\langle p, h \rangle = 0$이고 $\langle Fh, p \rangle = \langle h, Fp \rangle = 0$이므로 $d_pv(h) = Fh - \lambda_ih$이다. $j \ne i$인 $e_j$들은 $T_p\mathbb{S}^n$의 기저이고 $d_pv(e_j) = (\lambda_j - \lambda_i)e_j$이다. 따라서 $\det d_pv$는 $j \ne i$인 $j$에 대한 $\lambda_j - \lambda_i$의 곱이고 $0$이 아니다. 음수인 인수는 $j < i$인 $i - 1$개이므로 접벡터장의 (3)의 (iii)에 의해 $p$는 비퇴화 영점이고 지표는 $(-1)^{i-1}$이다.
-
-3. 합은
+   이다. $\langle Ap, h \rangle = \lambda\langle p, h \rangle = 0$이고 $\langle Ap, p \rangle = \lambda$이므로
    $$
-   2\bigl(1 - 1 + 1 - \cdots + (-1)^n\bigr)
+   d_pv(h) = \bigl(Ah - \langle Ah, p \rangle p\bigr) - \lambda h
    $$
-   이고 괄호 안의 항은 $n + 1$개이다. $n$이 짝수이면 $2$, 홀수이면 $0$이다. [[index-sums-of-manifolds|지표합의 계산]]의 (1)의 $I(\mathbb{S}^n) = 1 + (-1)^n$과 같고, [[poincare-hopf-theorem|푸앵카레–호프 정리]]의 (2)와 맞는다.
+   이다. [[orthonormal-basis-exists|정규직교 기저의 존재와 확장]]의 (2)에 의해 $p, b_1, \dots, b_n$이 $\mathbb{R}^{n+1}$의 정규직교 기저인 $b_1, \dots, b_n \in T_p\mathbb{S}^n$이 있다. $Ap = \lambda p$이므로 이 기저에서 $A$의 행렬은
+   $$
+   \begin{pmatrix} \lambda & C \\ O & B \end{pmatrix}
+   $$
+   꼴이고, $B$는 $b_1, \dots, b_n$에서 $h$를 $Ah - \langle Ah, p \rangle p$로 보내는 사상의 행렬이다. 따라서 $\det d_pv = \det(B - \lambda I_n)$이다. 닮은 행렬의 행렬식은 같으므로 [[block-triangular-determinant|블록 삼각행렬의 행렬식]]의 (2)에 의해 모든 실수 $t$에서
+   $$
+   p_A(t) = (\lambda - t)\det(B - tI_n)
+   $$
+   이고, $t = \lambda$에서 미분하면 $p_A'(\lambda) = -\det(B - \lambda I_n) = -\det d_pv$이다.
 
-4. $\lambda_1 = \lambda_2$이면 $x_3 = 0$인 모든 $x \in \mathbb{S}^2$에서 $Fx = \lambda_1x$이므로 적도 전체가 영점이다. 적도의 점은 고립 영점이 아니어서 지표를 말할 수 없다. 나머지 영점은 $e_3$과 $-e_3$이다. $\lambda_i$가 서로 다르다는 가정은 1에서 영점을 유한 개로 만드는 데 쓰였다.
+   접벡터장의 (3)의 (iii)에 의해 $p$가 비퇴화 영점인 것은 정확히 $p_A'(\lambda) \ne 0$일 때, 곧 $\lambda$가 $p_A$의 단순근일 때이고, 지표는 $-p_A'(\lambda)$의 부호이다.
+
+3. $p_A(t) = (t^2 + 1)(c - t)$이므로 실수인 고윳값은 $c$뿐이다. $Ax = cx$이면 $-x_2 = cx_1$, $x_1 = cx_2$에서 $(c^2 + 1)x_2 = 0$이므로 $x_1 = x_2 = 0$이고, 영점은 $e_3$과 $-e_3$이다. $p_A'(c) = -(c^2 + 1) < 0$이므로 두 지표는 모두 $1$이고 합은 $2$이다. [[index-sums-of-manifolds|지표합의 계산]]의 (1)의 $I(\mathbb{S}^2) = 2$와 같고 [[poincare-hopf-theorem|푸앵카레–호프 정리]]의 (2)와 맞는다. $c$의 부호는 상관없다.
+
+4. $p_A(t) = t^2$이고 고유벡터는 $e_1$의 실수배이므로 영점은 $e_1$과 $-e_1$이다. $p_A'(0) = 0$이므로 비퇴화가 아니다. $\psi(te_1) = (\cos t, \sin t)$를 짧은 열린구간으로 제한한 국소 매개화로 읽자. $\psi$의 도함수는 $(-\sin t, \cos t)$이고
+   $$
+   \begin{aligned}
+   &v(\psi(te_1)) \\
+   &\quad = (\sin t - \cos^2 t\sin t, \\
+   &\qquad -\cos t\sin^2 t) \\
+   &\quad = -\sin^2 t \cdot (-\sin t, \cos t)
+   \end{aligned}
+   $$
+   이므로 옮긴 벡터장은 $te_1$을 $-\sin^2 t\,e_1$로 보낸다. 영점 $t = 0$과 $t = \pi$의 양쪽에서 부호가 모두 음이므로 [[index-of-an-isolated-zero|고립 영점의 지표]]의 (6)의 (ii)에 의해 두 지표는 모두 $0$이다. 합 $0$은 $I(\mathbb{S}^1) = 0$과 같다.
 :::
 
 :::exercise[영점이 하나뿐인 구면의 접벡터장]
@@ -249,7 +268,7 @@ $n \ge 2$가 짝수이고 $v$가 $\mathbb{S}^n$ 위의 매끄러운 접벡터장
    $$
    이고 $j_1 + \cdots + j_l = 1$이다. 합이 홀수이므로 홀수인 $j_i$가 있다.
 
-   영점이 모두 비퇴화이면 $j_i$는 모두 $1$이나 $-1$이다. 홀수인 정수 $l$개를 더한 합의 짝홀은 $l$의 짝홀과 같으므로 $l$은 홀수이고, 영점의 개수 $2l$을 $4$로 나눈 나머지는 $2$이다. (앞의 연습문제에서 대각행렬이 $\mathbb{S}^2$에 준 접벡터장은 (가)를 만족하고 영점이 $6$개였다.)
+   영점이 모두 비퇴화이면 $j_i$는 모두 $1$이나 $-1$이다. 홀수인 정수 $l$개를 더한 합의 짝홀은 $l$의 짝홀과 같으므로 $l$은 홀수이고, 영점의 개수 $2l$을 $4$로 나눈 나머지는 $2$이다. (앞의 연습문제에서 행렬 $A$가 $\mathbb{S}^2$에 준 접벡터장은 (가)를 만족한다. $A = \operatorname{diag}(1, 2, 3)$이면 영점이 $6$개이고, $Ax = (-x_2, x_1, cx_3)$이면 $2$개이다.)
 
 3. $n = 1$이고 $v(x) = (-x_2, x_1)$이면 $v(-x) = -v(x)$이고 영점은 $0$개로 유한하지만, 지표가 홀수인 영점은 없다.
 
