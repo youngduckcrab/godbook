@@ -7,8 +7,6 @@ order: 90
 track: 대수
 requires: [complex-numbers, model-theory-intro, language-of-math, number-theory-intro, abstract-algebra, linear-algebra, linear-algebra-3, polynomials-fields-and-galois, ring-theory-2, complex-linear-algebra, modules-over-euclidean-domains, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-2, modules-2, noncommutative-algebra-intro, lie-algebras-and-root-systems, simplicial-homology]
 status: in-progress
-planned_units:
-  - "가브리엘 정리"
 ---
 
 선형사상 하나는 기저를 잘 잡으면 $1$과 $0$만으로 된 행렬로 적을 수 있습니다. 선형사상이 둘이면 어떨까요? 한 공간에서 다른 공간으로 가는 사상 둘을 한꺼번에 간단하게 만들 수 있을까요? 한 공간 안에 부분공간이 셋이나 넷 놓여 있으면, 그 놓인 모양은 몇 가지일까요? 이런 물음은 모두 점과 화살표의 그림으로 적힙니다. 점의 자리에 벡터공간을, 화살표의 자리에 선형사상을 놓습니다. 그림을 **퀴버**, 그 위에 놓은 것을 퀴버의 **표현**이라 합니다.
