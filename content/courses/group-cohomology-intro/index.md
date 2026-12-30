@@ -5,10 +5,9 @@ summary: 군이 덧셈을 지키며 작용하는 아벨군에서 코호몰로지
 level: undergrad
 order: 87
 track: 대수
-requires: [complex-linear-algebra, matrix-groups-and-lie-algebras, field-theory-2, group-theory-3, modules-2, simplicial-homology, polynomials-fields-and-galois, noncommutative-algebra-intro, modules-over-euclidean-domains, representation-theory-of-finite-groups, group-actions-and-sylow, abstract-algebra, group-theory-2, complex-numbers, combinatorics-and-graphs, language-of-math, number-theory-intro, set-theory-size-order-choice, free-groups-and-covering-spaces, quadratic-number-fields, dirichlet-theorem, ring-theory-2]
+requires: [number-theory-2, complex-linear-algebra, matrix-groups-and-lie-algebras, field-theory-2, group-theory-3, modules-2, simplicial-homology, polynomials-fields-and-galois, noncommutative-algebra-intro, modules-over-euclidean-domains, representation-theory-of-finite-groups, group-actions-and-sylow, abstract-algebra, group-theory-2, complex-numbers, combinatorics-and-graphs, language-of-math, number-theory-intro, set-theory-size-order-choice, free-groups-and-covering-spaces, quadratic-number-fields, dirichlet-theorem, ring-theory-2]
 status: in-progress
 planned_units:
-  - "제한, 여제한, 팽창"
   - "유한군에 쓰기"
 ---
 
@@ -20,4 +19,4 @@ planned_units:
 
 내용은 Lean 수학 라이브러리의 군 코호몰로지 파일들(출처 항목 `mathlib4-group-cohomology`), Uzu Lim 의 *Cohomology of p-adic fields and Local class field theory*(출처 항목 `lim-cohomology-of-p-adic-fields`), Sumana Hatui 와 Pooja Singla 의 *An Introduction to Projective Representations of Groups*(출처 항목 `hatui-singla-projective-representations`), 그리고 유체론의 공개된 형식 증명(출처 항목 `class-field-theory-lean`)을 함께 봅니다. 출처와 진술이나 증명이 다른 곳은 각 항목의 출처 메모에 적습니다.
 
-이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)를 쓰지 않습니다. 그래서 전사인 준동형의 원상을 무한히 많이 골라야 하는 자리에서는 군이나 가군이 유한하다고 가정하거나, 원상을 고르는 함수가 주어졌다고 가정합니다. 군 호몰로지와 음의 차수의 테이트 코호몰로지, 컵곱, 스펙트럼 열, 무한 갈루아 확대의 코호몰로지는 다루지 않습니다.
+이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)를 쓰지 않습니다. 그래서 전사인 준동형의 원상을 무한히 많이 골라야 하는 자리에서는 군이나 가군이 유한하다고 가정하거나, 원상을 고르는 함수가 주어졌다고 가정합니다. 군 호몰로지와 −1차보다 낮은 차수의 테이트 코호몰로지, 컵곱, 스펙트럼 열, 무한 갈루아 확대의 코호몰로지는 다루지 않습니다.
