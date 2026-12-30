@@ -11,9 +11,9 @@ requires: [tangent-vector-field-on-a-manifold, degree-over-a-point-of-a-compact-
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "Theorem 14.4 와 그 증명, p. 239–240; Proposition 14.8 과 그 증명, Corollary 14.9, p. 244"
+    loc: "Theorem 14.4 와 그 증명, p. 239–240; §14.4, p. 240–241; §14.6, p. 242–243; Proposition 14.8 과 그 증명, Corollary 14.9, p. 244"
     checked: original
-    note: "출처는 접다발의 자기 교차수로 특성수 χ(X) 를 정하고, 고립된 영점만 갖는 접벡터장의 지표의 합이 χ(X) 임을 비퇴화 영점만 갖는 가까운 단면으로 바꾸어 증명한다. Proposition 14.8 의 증명은 관 근방 위의 벡터장 w(z) = (z − p(z)) + v(p(z)) 를 두고 그 영점이 v 의 영점과 같으며 비퇴화이고 부호를 지킨다고 적는다. Corollary 14.9 는 χ(X) 가 관 근방의 경계의 가우스 사상의 차수라는 것이다. 이 항목은 자기 교차수를 쓰지 않고 관 근방 위의 차수를 정의로 삼아, 같은 벡터장 w 로 바로 지표의 합과 잇는다."
+    note: "출처는 접다발의 자기 교차수로 특성수 χ(X) 를 정하고, 고립된 영점만 갖는 접벡터장의 지표의 합이 χ(X) 임을 비퇴화 영점만 갖는 가까운 단면으로 바꾸어 증명한다. Proposition 14.8 의 증명은 관 근방 위의 벡터장 w(z) = (z − p(z)) + v(p(z)) 를 두고 그 영점이 v 의 영점과 같으며 비퇴화이고 부호를 지킨다고 적는다. Corollary 14.9 는 χ(X) 가 관 근방의 경계의 가우스 사상의 차수라는 것이다. 이 항목은 자기 교차수를 쓰지 않고 관 근방 위의 차수를 정의로 삼아, 같은 벡터장 w 로 바로 지표의 합과 잇는다. 방향을 줄 수 없는 다양체에서는 출처가 두 겹 덮개의 특성수의 반으로 정하고(§14.4), 이 항목은 처음부터 방향을 쓰지 않는다. §14.6 은 경계에서 바깥쪽을 향하는 벡터장의 지표의 합이 벡터장에 따르지 않는다고 적는다. (6)은 유클리드 공간과 차원이 같은 다양체에서 이것을 말한다."
   - ref: allcock-shivkumar-differential-topology
     loc: "Theorem 2.8.2, p. 38; 그 증명과 뒤 문단, p. 39"
     checked: original

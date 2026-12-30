@@ -11,9 +11,9 @@ requires: [smooth-manifold-in-rn, manifold-with-boundary, preimage-in-a-manifold
 proof: full
 sources:
   - ref: allcock-shivkumar-differential-topology
-    loc: "§2.5, Lemma 2.5.3, p. 28–29"
+    loc: "§2.5, Lemma 2.5.3, p. 28–29; §2.7, Definition 2.7.10 뒤의 문단들, p. 37–38"
     checked: original
-    note: "(3)의 증명에 쓰는 사실, 곧 콤팩트 다양체 전체로 늘어나는 사상의 경계에서의 법 2 교차수가 0 이라는 것은 출처의 이 보조정리에 해당한다. 감음수라는 말과 (1)–(4)의 진술은 이 절에 없다. 이 항목은 역상의 점마다 작은 공을 파낸 다양체에 그 사실을 쓴다."
+    note: "(3)의 증명에 쓰는 사실, 곧 콤팩트 다양체 전체로 늘어나는 사상의 경계에서의 법 2 교차수가 0 이라는 것은 출처의 이 보조정리에 해당한다. 감음수라는 말과 (1)–(4)의 진술은 이 절에 없다. p. 37–38 은 고정점마다 작은 공을 파낸 다양체의 경계 전체에서 차수가 0 이라는 것으로, 큰 구면에서의 차수가 작은 구면에서의 차수의 합이라는 것을 정수 계수로 보인다. (3)의 증명은 고정점 대신 역상의 점에서 작은 공을 파내고 법 2 로 세는 같은 방법이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -11,9 +11,13 @@ requires: [oriented-manifold, smooth-manifold-in-rn, compact-space, connected-sp
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "§12.2, Proposition 12.2, p. 216; §12.5, p. 218"
+    loc: "§12.2, Proposition 12.2, p. 216; §12.5, p. 218; §14.7, Corollary 14.10 과 §14.8, p. 245"
     checked: original
-    note: "Proposition 12.2 는 유클리드 공간의 콤팩트 연결 초곡면이 콤팩트한 부분다양체의 경계라는 것을 말하고, (2)는 이것에서 방향을 얻는다. p. 218 은 정칙값의 역상의 점의 부호를 더한 것이 정수 계수의 차수라고 적는다. (3)은 이 셈을 원환면에서 한 것이다."
+    note: "Proposition 12.2 는 유클리드 공간의 콤팩트 연결 초곡면이 콤팩트한 부분다양체의 경계라는 것을 말하고, (2)는 이것에서 방향을 얻는다. p. 218 은 정칙값의 역상의 점의 부호를 더한 것이 정수 계수의 차수라고 적는다. (3)은 이 셈을 원환면에서 한 것이다. p. 245 는 방향이 있는 초곡면의 특성수가 가우스 사상의 차수의 두 배이고 S¹ × S¹ 의 특성수가 0 이라고 적으므로, 원환면에서 (3)과 같은 값이 나온다."
+  - ref: allcock-shivkumar-differential-topology
+    loc: "2.4절 Tubular Neighborhood Theorem 의 첫머리, p. 26"
+    checked: original
+    note: "뫼비우스 띠의 가운데 곡선을 따라가면 곡선을 가로지르는 선분의 방향이 뒤집힌다고 적는다. (1)의 증명이 쓰는 현상과 같다. 출처에서는 관 근방이 전체로는 곱이 아닐 수 있다는 예이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

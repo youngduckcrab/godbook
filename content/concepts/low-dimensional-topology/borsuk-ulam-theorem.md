@@ -11,13 +11,13 @@ requires: [unit-sphere-in-rn, odd-maps-have-odd-winding-number, continuous-map, 
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "§12.7, Proposition 12.10 and Corollary 12.11, p. 223–224"
+    loc: "§12.7, Proposition 12.10 and Corollary 12.11, p. 223–225"
     checked: original
-    note: "Corollary 12.11 이 (2)이고, 출처는 대척점에서의 값의 차를 노름으로 나누어 차원이 하나 낮은 구면으로의 홀함수가 없다는 Proposition 12.10 에서 이끌어 낸다. (3)에서 l = k − 1 인 경우가 Proposition 12.10 이다. 출처는 이 명제를 코보디즘 환으로 증명하고, 이 항목은 홀함수의 법 2 감음수가 1 이라는 것에서 (1)을 먼저 얻는다."
+    note: "Corollary 12.11 이 (2)이고, 출처는 대척점에서의 값의 차를 노름으로 나누어 차원이 하나 낮은 구면으로의 홀함수가 없다는 Proposition 12.10 에서 이끌어 낸다. (3)에서 l = k − 1 인 경우가 Proposition 12.10 이다. 출처는 이 명제를 n = 1 이면 연결성으로, n = 2 이면 기본군으로, n > 2 이면 코보디즘 환으로 증명하고, 이 항목은 홀함수의 법 2 감음수가 1 이라는 것에서 (1)을 먼저 얻는다."
   - ref: carbery-brouwer-borsuk-ulam
-    loc: "§2, p. 2–4"
+    loc: "§2, p. 2–8"
     checked: original
-    note: "출처는 (2)를 진술하고, 매끄러운 함수의 경우로 돌린 다음 값의 차를 노름으로 나누어 홀함수의 문제로 바꾸고 스토크스 정리와 차원 줄이기로 증명한다. 이 항목도 홀함수로 바꾸고 매끄러운 경우로 돌리지만, 순서가 반대이고 근사를 부분수열 대신 최솟값보다 작은 오차로 한 번만 한다. 매끄러운 경우의 증명은 다르다."
+    note: "출처는 (2)를 진술하고, 매끄러운 함수의 경우로 돌린 다음 값의 차를 노름으로 나누어 홀함수의 문제로 바꾸고 n = 2 와 n = 3 은 스토크스 정리로, n ≥ 4 는 차원 줄이기로 증명한다. 이 항목도 홀함수로 바꾸고 매끄러운 경우로 돌리지만, 순서가 반대이고 근사를 부분수열 대신 최솟값보다 작은 오차로 한 번만 한다. 매끄러운 경우의 증명은 다르다. 예시 'k = 1 일 때'처럼 출처도 n = 1 이면 사잇값 정리에서 바로 나온다고 적는다(p. 2)."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30
