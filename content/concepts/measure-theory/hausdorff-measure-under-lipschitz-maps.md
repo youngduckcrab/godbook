@@ -11,13 +11,17 @@ requires: [injective-surjective-bijective, inverse-function, image-and-preimage,
 proof: full
 sources:
   - ref: semmes-hausdorff-measure
-    loc: "17절 (17.1)–(17.4) (p.17), 19절 (19.1)–(19.3) (p.18), 40절 (40.6)–(40.8) (p.37)"
+    loc: "17절 (17.1)–(17.4) (p.17), 19절 (19.1)–(19.3) (p.18), 40절 (40.1), (40.6)–(40.8) (p.36–37)"
     checked: original
-    note: "출처 17절은 k-립시츠 사상에서 (17.2)로 지름을 누르고 (17.3), (17.4)를 얻는다. 40절은 차수가 a 인 립시츠 사상에서 (40.6)–(40.8)을 적는다. (1)과 (2)는 (40.6)–(40.8)과 같은 부등식이고, 출처의 지수 aα 와 α 를 s 와 s/α 로 바꾸어 적었다. (3)은 (19.2), (19.3)의 두 상수를 따로 둔 것이다."
+    note: "출처 17절은 k-립시츠 사상에서 (17.2)로 지름을 누르고 (17.3), (17.4)를 얻는다. 40절은 (40.1)로 정한 차수가 a 인 립시츠 사상에서 (40.6)–(40.8)을 적는다. (1)은 (40.6)–(40.8)과 같은 부등식이고, 출처의 지수 aα 와 α 를 s 와 s/α 로 바꾸어 적었다. (2)는 (17.4)와 그 아래 문장이다. (3)은 (19.2), (19.3)의 두 상수를 따로 둔 것이다."
   - ref: nechba-hausdorff-measure-introduction
     loc: "3.2절 Proposition 3 (p.17), Proposition 5 (p.19), Proposition 6 (p.20); 3.4절 Proposition 8 ii) (p.22–23)"
     checked: original
     note: "Proposition 6 은 립시츠 사상에서의 부등식, Proposition 5 는 닮음에서의 등식, Proposition 3 은 평행이동과 양의 배율이다. (4)는 Proposition 5 와 Proposition 8 ii), (5)의 (i)과 (ii)는 Proposition 3 의 내용이다. 이 항목은 닮음을 집합 E 위에서만 정해진 사상으로 두고, (4)를 (3)에서 얻는다."
+  - ref: michelucci-hausdorff-examples
+    loc: "Lemma 2.5 (p.4), 2절의 마지막 문단 (p.6)"
+    checked: original
+    note: "양수배와 등거리 변환에서 하우스도르프 차원이 변하지 않는다고 증명 없이 적는다. (5)의 (ii)와 (4)의 차원에 관한 부분이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -17,6 +17,10 @@ sources:
     loc: "5.3절 (p.15)"
     checked: original
     note: "출처는 민코프스키 차원이 ℝ³ 의 집합의 δ-근방의 부피가 0 으로 가는 빠르기를 잰다고 설명한다. 이 항목은 부피 대신 덮개 수로 정한다."
+  - ref: michelucci-hausdorff-examples
+    loc: "3.2절 Step 1 (p.7)"
+    checked: original
+    note: "정사각형을 크기가 같은 작은 정사각형 N² 개로 덮고 그 지름을 대각선으로 재어 하우스도르프 차원을 위에서 누른다. 예시 '단위 정사각형의 차원을 직접 세기'의 위쪽 어림이 같은 덮개를 쓴다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

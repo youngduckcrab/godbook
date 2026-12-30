@@ -18,6 +18,14 @@ sources:
     loc: "Definition 3.4 (p.10), Theorem 3.7 (p.10–11)"
     checked: original
     note: "주소 사상과, 그것이 연속이고 글자를 앞에 붙이는 일을 사상으로 바꾼다는 것을 진술한다. 이 항목의 (1)–(3)은 그 위에서 이 사이트의 도구로 증명했다."
+  - ref: semmes-hausdorff-measure
+    loc: "20절의 마지막 문단 (p.19)"
+    checked: original
+    note: "글자가 유한 개이고 둘 이상인 열의 공간이 칸토어의 삼분 집합과 위상동형이라고 적는다. 글자가 둘이면 예시 '칸토어의 삼분 집합'에 (1)의 (i)을 쓴 것과 같다."
+  - ref: nechba-hausdorff-measure-introduction
+    loc: "4절, 성질 ii) (p.25–26)"
+    checked: original
+    note: "칸토어의 삼분 집합이 비가산임을, 주어진 수열의 점을 하나씩 피하는 구간의 감소열로 증명한다. (2)의 비가산이라는 결론의 한 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

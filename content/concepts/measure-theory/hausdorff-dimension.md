@@ -10,17 +10,17 @@ summary: "하우스도르프 측도가 무한대에서 0 으로 바뀌는 지수
 requires: [number-of-elements-is-unique, archimedean-property, real-power, natural-logarithm, power-of-a-real-number, countably-infinite-set, rationals-are-countable, strings-over-countable-alphabet-are-countable, metric-space, compact-space, diameter, closed-interval-is-compact, euclidean-metric-on-rn, closed-box-in-rn, partition-of-a-box, cantor-set-is-null, sequence-of-sets, extended-nonnegative-reals, series-in-extended-nonnegative-reals, hausdorff-measure, hausdorff-measure-of-unions, hausdorff-measure-of-compact-sets]
 sources:
   - ref: nechba-hausdorff-measure-introduction
-    loc: "3.3절 Proposition 7 (p.20–21), Definition 5 (p.21); 3.4절 Proposition 8 i) (p.22–23), Theorem 3 (p.23), Proposition 9 (p.23–24)"
+    loc: "3.3절 Proposition 7 (p.20–21), Definition 5 (p.21); 3.4절 Proposition 8 i) (p.22–23), Theorem 3 (p.23), Proposition 9 (p.23–24); 4절 Theorem 4 의 증명 a) (p.26)"
     checked: original
-    note: "출처 Definition 5 는 ℝⁿ 의 부분집합 A 의 차원을 sup{s ≥ 0 : H^s(A) = +∞} 이자 inf{s ≥ 0 : H^s(A) = 0} 으로 정한다. 이 항목은 하한 쪽을 정의로 삼고 거리공간 전체에서 정했다. 하한으로 정하면 공집합의 차원은 0 이다. (1)은 Proposition 7 ii), (3)의 (i)은 Proposition 8 i), (5)는 Theorem 3 이다. Proposition 9 는 ℝⁿ 의 임의의 집합열의 합집합에서 차원이 상한과 같다고 한다. 이 항목의 (4)는 유한 개의 집합, 콤팩트 집합열, 덮개의 족이 함수로 주어진 집합열로 좁힌 것이다."
+    note: "출처 Definition 5 는 ℝⁿ 의 부분집합 A 의 차원을 sup{s ≥ 0 : H^s(A) = +∞} 이자 inf{s ≥ 0 : H^s(A) = 0} 으로 정한다. 이 항목은 하한 쪽을 정의로 삼고 거리공간 전체에서 정했다. 하한으로 정하면 공집합의 차원은 0 이다. (1)은 Proposition 7 ii), (3)의 (i)은 Proposition 8 i), (5)는 Theorem 3 이다. Proposition 9 는 ℝⁿ 의 임의의 집합열의 합집합에서 차원이 상한과 같다고 한다. 이 항목의 (4)는 유한 개의 집합, 콤팩트 집합열, 덮개의 족이 함수로 주어진 집합열로 좁힌 것이다. 예시 '칸토어의 삼분 집합의 차원을 위에서 누르기'의 계산은 Theorem 4 의 증명 a)와 같다."
   - ref: semmes-hausdorff-measure
     loc: "15절 (15.1)–(15.4)와 그 앞뒤 문단 (p.16)"
     checked: original
     note: "출처는 거리공간의 집합의 차원을 H^α 가 +∞ 인 α 의 상한 또는 H^β 가 0 인 β 의 하한으로 정한다. (3)의 (i)은 (15.1), (4)는 (15.2)를 좁힌 것, (2)의 (i)은 (15.4)이다. 출처의 (15.2)는 모든 집합열에 대한 것이다."
   - ref: michelucci-hausdorff-examples
-    loc: "3.1절 Step 1 (p.6–7), 3.2절 (12) (p.7), 3.3절 Step 1 (p.10)"
+    loc: "Lemma 2.3 의 2, Definition 2.4 (p.4), 3.1절 Step 1 (p.6–7), 3.2절 (12) (p.7), 3.3절 Step 1 (p.10)"
     checked: original
-    note: "덮개의 지름의 거듭제곱의 합이 0 으로 가면 차원이 그 지수 이하라는 방법과, 정사각형을 N² 개의 작은 정사각형으로 덮는 계산, 칸토어의 삼분 집합을 2^n 개의 구간으로 덮는 계산을 견주어 보았다. (3)의 (ii)의 증명은 정사각형의 계산을 ℝⁿ 의 상자로 한 것이다."
+    note: "Definition 2.4 는 차원을 이 항목과 같은 하한으로 정하고 그것이 상한과 같다고 적는다. Lemma 2.3 의 2 는 s > n 이면 ℝⁿ 의 집합의 H^s 가 0 이라는 것이고, (3)의 (ii)의 증명에서 얻는 사실이다. 3절은 덮개의 지름의 거듭제곱의 합이 0 으로 가면 차원이 그 지수 이하라는 방법을 정사각형을 덮는 N² 개의 작은 정사각형과 칸토어의 삼분 집합을 덮는 2^n 개의 구간에 쓴다. (3)의 (ii)의 증명은 정사각형의 계산을 ℝⁿ 의 상자로 한 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

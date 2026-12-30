@@ -17,11 +17,15 @@ sources:
   - ref: barnsley-vince-chaos-game
     loc: "Definition 2, Lemma 2 (p.6)"
     checked: original
-    note: "Definition 2 는 끌개를, 허친슨 연산자로 변하지 않고 자신을 담는 어떤 열린집합의 모든 콤팩트 부분집합을 끌어당기는 콤팩트 집합으로 정의한다. 축소 사상만으로 된 계에서는 (2)에 의해 이 항목의 끌개가 공간 전체를 그런 열린집합으로 삼아 이 정의를 만족한다. Lemma 2 는 감소열이 교집합으로 수렴한다는 것이고 (4)의 증명에 쓴다."
+    note: "Definition 2 는 끌개를, 허친슨 연산자로 변하지 않고 자신을 담는 어떤 열린집합의 공집합이 아닌 모든 콤팩트 부분집합을 끌어당기는, 공집합이 아닌 콤팩트 집합으로 정의한다. 축소 사상만으로 된 계에서는 (2)에 의해 이 항목의 끌개가 공간 전체를 그런 열린집합으로 삼아 이 정의를 만족한다. Lemma 2 는 콤팩트 집합의 감소열이 교집합으로 수렴한다는 것이다. (4)의 증명은 이것과 같은 진술인 하우스도르프 거리의 완비성 항목의 (2)를 쓴다."
   - ref: shmerkin-projections-of-fractals
     loc: "2절 (p.2)"
     checked: original
     note: "2절은 유클리드 공간의 축소사상계의 끌개를 (1)의 성질로 소개하고, 같은 길이의 낱말마다의 합성으로 이루어진 계가 같은 끌개를 갖는다는 것((7))을 적는다. 증명은 적지 않는다."
+  - ref: michelucci-hausdorff-examples
+    loc: "Definition 3.3 (p.11)"
+    checked: original
+    note: "축소사상계의 허친슨 연산자로 변하지 않는 공집합이 아닌 콤팩트 집합이 하나뿐이라고 적고 그것을 끌개라 부른다. (1)의 내용이고, 증명은 적지 않는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

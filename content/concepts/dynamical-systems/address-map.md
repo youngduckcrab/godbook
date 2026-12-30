@@ -11,9 +11,9 @@ requires: [iterated-function-system, space-of-infinite-sequences-of-letters, shi
 proof: full
 sources:
   - ref: lesniak-snigireva-strobin-ifs-manual
-    loc: "Definition 3.4 (p.10), Remark 3.5 (p.10), Theorem 3.7 (i), (iii), (iv) (p.10–11)"
+    loc: "Definition 3.4 (p.10), Remark 3.5 (p.10), Theorem 3.7 (i), (iii), (iv)와 (v)의 증명 (p.10–11)"
     checked: original
-    note: "출처는 coding map 이라 부르고, 글자를 앞에 붙이는 일과 사상을 적용하는 일이 맞바뀌는 연속 사상으로 정의한다. Remark 3.5 는 address map 이라는 이름도 쓰인다고 적는다. Theorem 3.7 은 위상적인 축소 조건 아래에서 콤팩트 집합의 감소열의 교집합이 한 점이라는 것으로 이 사상을 만든다. 이 항목은 완비 거리공간의 축소 사상에서 코시 수열의 극한으로 만들고, (1)과 (3)의 오차를 수로 적는다. 증명은 이 사이트의 도구로 썼다."
+    note: "출처는 coding map 이라 부르고, 글자를 앞에 붙이는 일과 사상을 적용하는 일이 맞바뀌는 연속 사상으로 정의한다. Remark 3.5 는 address map 이라는 이름도 쓰인다고 적는다. Theorem 3.7 은 위상적인 축소 조건 아래에서 콤팩트 집합의 감소열의 교집합이 한 점이라는 것으로 이 사상을 만든다. (v)의 증명은 낱말 하나를 끝없이 되풀이한 열의 점이 그 낱말의 합성의 고정점이라는 것을 보이고, 이것은 (4)와 같다. 이 항목은 완비 거리공간의 축소 사상에서 코시 수열의 극한으로 만들고, (1)과 (3)의 오차를 수로 적는다. 증명은 이 사이트의 도구로 썼다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

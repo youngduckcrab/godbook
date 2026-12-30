@@ -10,13 +10,17 @@ summary: "거리공간의 집합을 지름이 작은 집합들의 열로 덮고 
 requires: [set, subset, function, number-of-elements-is-unique, finite-set, adding-or-removing-an-element, well-ordering-principle, subset-of-finite-set, image-of-finite-set, sum-over-a-finite-set, order-properties-of-reals, real-power, geometric-sequence-limit, maximum-of-finite-set, countably-infinite-set, rationals-are-countable, metric-space, metric-space-examples, compact-metric-closed-and-bounded, diameter, closed-set, interior-and-closure, sequence-of-sets, extended-nonnegative-reals, series-in-extended-nonnegative-reals]
 sources:
   - ref: nechba-hausdorff-measure-introduction
-    loc: "3.1절 앞의 정의 문단과 Definition 4, Remark 2 (p.15); 3.2절 Proposition 4 i) (p.18); 3.3절 Proposition 7 i) (p.20–21)"
+    loc: "3.1절의 정의 문단과 Definition 4, Remark 2 (p.15); 3.2절 Proposition 4 와 그 증명 (p.18–19); 3.3절 Proposition 7 i) (p.20–21)"
     checked: original
-    note: "출처는 지름이 ε 이하인 집합들로 된 가산 덮개 전체에서 지름의 s제곱의 합의 하한 H^s_ε(A) 를 잡고 ε → 0 의 극한을 H^s(A) 로 정하며, 덮는 집합의 지름은 ε 이하이고 정규화 상수를 곱하지 않는다. 이 항목도 같다. 출처는 정의 앞에서 s > 0 이라 두고 Proposition 4 i)에서 H^0 을 쓴다. 이 항목은 덮개를 집합열로 두고, 공집합인 항과 s = 0 인 경우의 값을 지름값으로 정했다. (2)의 (i)은 출처 Remark 2, (4)의 (ii)는 Proposition 7 i), (5)는 Proposition 4 i)의 내용이다. 출처의 극한은 이 항목의 상한과 같다((2))."
+    note: "출처는 지름이 ε 이하인 집합들로 된 가산 덮개 전체에서 지름의 s제곱의 합의 하한 H^s_ε(A) 를 잡고 ε → 0 의 극한을 H^s(A) 로 정하며, 덮는 집합의 지름은 ε 이하이고 정규화 상수를 곱하지 않는다. 이 항목도 같다. 출처는 정의 앞에서 s > 0 이라 두고 Proposition 4 i)에서 H^0 을 쓴다. 이 항목은 덮개를 집합열로 두고, 공집합인 항과 s = 0 인 경우의 값을 지름값으로 정했다. (2)의 (i)은 출처 Remark 2, (4)의 (ii)는 Proposition 7 i), (5)는 Proposition 4 i)의 내용이다. 출처의 극한은 이 항목의 상한과 같고((2)), 출처도 Remark 2 에서 그렇게 적는다. 예시 '단위 구간을 고르게 덮기'의 s = 1 인 계산은 Proposition 4 ii)의 증명의 앞부분과 같다."
   - ref: semmes-hausdorff-measure
-    loc: "2절 (2.4) 앞의 s = 0 의 약속 (p.5), 3절 (3.1)–(3.4) (p.5–6), 10절 (10.7) 아래 문단 (p.11–12), 11절 (11.1)–(11.16) (p.12–14)"
+    loc: "2절 (2.4) 앞의 s = 0 의 약속 (p.5), 3절 (3.1)–(3.4) (p.5–6), 7절 (7.5) 아래 문단 (p.8), 10절 (10.7) 아래 문단과 (10.9) 아래 문단 (p.11–12), 11절 (11.1)–(11.16) (p.12–14)"
     checked: original
-    note: "출처는 공집합이면 (diam E)^0 = 0, 공집합이 아니고 유계이면 (diam E)^0 = 1 로 약속하고(p.5), 이 항목의 지름값의 약속은 이것과 같다. 출처는 10절에서 지름이 δ 보다 작은 집합으로 덮고 이 항목은 δ 이하인 집합으로 덮는다. δ 에 관한 상한을 잡으면 같은 값이 된다. (3)은 출처 (11.5), (4)의 (i)과 (ii)는 (11.16)과 그 아래 문단, (5)는 11절에서 H^0 이 셈측도와 같다고 적은 문장, (6)의 (iii)은 3절과 11절에서 닫힌집합 덮개로 줄여도 같다고 적은 것, (7)은 10절에서 한 δ 에서 0 이면 모든 δ 에서 0 이라고 적은 것과 (11.11)에 해당한다."
+    note: "출처는 공집합이면 (diam E)^0 = 0, 공집합이 아니고 유계이면 (diam E)^0 = 1 로 약속하고(p.5), 이 항목의 지름값의 약속은 이것과 같다. 출처는 10절에서 지름이 δ 보다 작은 집합으로 덮고 이 항목은 δ 이하인 집합으로 덮는다. δ 에 관한 상한을 잡으면 같은 값이 된다. (3)은 출처 (11.5), (4)는 (11.16)과 그 아래 문단, (5)는 11절에서 H^0 이 셈측도와 같다고 적은 문장, (6)의 (iii)은 3절, 7절, 10절에서 닫힌집합 덮개로 줄여도 같다고 적은 것, (7)은 10절에서 한 δ 에서 0 이면 모든 δ 에서 0 이라고 적은 것과 (11.11)에 해당한다."
+  - ref: michelucci-hausdorff-examples
+    loc: "Definition 2.2 (p.3), Definition 2.3, Lemma 2.3 의 1 (p.4), Definition A.1 (p.13–14)"
+    checked: original
+    note: "Definition 2.2 와 2.3 은 ℝⁿ 의 집합을 지름이 δ 이하인 집합들로 덮어 합의 하한을 잡고 δ → 0 의 극한으로 측도를 정한다. 이 항목의 정의와 같은 방법이다. Lemma 2.3 의 1 은 (4)의 (ii)와 (iii)이고 증명은 적지 않는다. Definition A.1 은 지름의 절반의 s제곱에 상수 α(s)를 곱해 더하는 정의이고, 이 항목은 그런 상수를 곱하지 않는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

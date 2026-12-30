@@ -10,13 +10,17 @@ summary: 완비 거리공간의 축소 사상 유한 개를 축소사상계라 �
 requires: [contraction-mapping, complete-metric-space, hausdorff-distance, probability-on-infinite-sequences, iterates-of-a-map, open-ball, finite-product-of-reals, lipschitz-map]
 sources:
   - ref: lesniak-snigireva-strobin-ifs-manual
-    loc: "Definition 1.3 (p.3), Lemma 2.17 (p.7)"
+    loc: "Definition 1.3 (p.3), Definition 2.2 (iii)와 그 아래의 예 (p.4), Definition 2.12 (p.6), Lemma 2.17 (p.7)"
     checked: original
-    note: "Definition 1.3 은 위상공간이나 거리공간의 사상 유한 개를 모두 축소사상계(iterated function system)라 하고 축소 사상이라는 조건을 두지 않는다. 이 항목은 완비 거리공간의 축소 사상만 다루고 축소 상수를 함께 정해 둔다. 허친슨 연산자의 정의는 같다. Lemma 2.17 은 립시츠 상수를 곱하는 것보다 넓은 방식으로 거리를 줄이는 사상에서 (1)과 같은 결론을 보인다. (1)은 그 특별한 경우이고 증명의 방법도 같다."
+    note: "Definition 1.3 은 위상공간이나 거리공간의 사상 유한 개를 모두 축소사상계(iterated function system)라 하고 축소 사상이라는 조건을 두지 않는다. 이 항목은 완비 거리공간의 축소 사상만 다루고 축소 상수를 함께 정해 둔다. 허친슨 연산자의 정의는 같다. 축소 사상만으로 된 계를 Definition 2.12 는 Banach contractive 라 부른다. p.4 는 서로 다른 두 점의 거리를 줄이지만 고정점이 없는 사상으로 [0, ∞) 의 x + e^{−x} 를 들고, 반례 '거리를 줄이지만 축소 상수가 없는 사상'은 같은 현상을 다른 식으로 보인다. Lemma 2.17 은 립시츠 상수를 곱하는 것보다 넓은 방식으로 거리를 줄이는 사상에서 (1)과 같은 결론을 보인다. (1)은 그 특별한 경우이고 증명의 방법도 같다."
   - ref: barnsley-vince-chaos-game
     loc: "Definition 1 (p.3), Theorem 1 (iii) (p.5), F^k 의 정의 (p.6)"
     checked: original
-    note: "Definition 1 은 연속 사상들의 집합으로 정의한다. Theorem 1 (iii)은 사상이 모두 축소 사상이면 허친슨 연산자가 하우스도르프 거리로 축소 사상이라는 것이고, 증명은 다른 문헌에 맡긴다. 연산자를 k 번 되풀이한 것이 길이 k 인 낱말의 합성의 상들의 합집합이라는 (2)의 식을 p.6 에 적는다."
+    note: "Definition 1 은 완비 거리공간과 그 위의 연속 사상 유한 개를 묶은 것으로 정의하고, 축소 사상이라는 조건을 두지 않는다. Theorem 1 (iii)은 사상이 모두 축소 사상이면 허친슨 연산자가 하우스도르프 거리로 축소 사상이라는 것이고, 증명은 다른 문헌에 맡긴다. 연산자를 k 번 되풀이한 것이 길이 k 인 낱말의 합성의 상들의 합집합이라는 (2)의 식을 p.6 에 적는다."
+  - ref: michelucci-hausdorff-examples
+    loc: "Definition 3.1 (p.8–9), Definition 3.3 (p.11)"
+    checked: original
+    note: "Definition 3.3 은 완비 거리공간의 축소 사상 유한 개를 축소사상계라 하고 축소비를 0 이상 1 미만으로 둔다. 이 항목의 정의와 같다. 예시 '구간을 둘로 줄이는 두 사상'에서 [0, 1] 에 연산자를 되풀이한 집합은 Definition 3.1 이 칸토어 집합을 만드는 단계의 집합과 같다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

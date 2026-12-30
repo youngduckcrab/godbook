@@ -11,9 +11,9 @@ requires: [hausdorff-distance, cauchy-sequence-in-metric-space, complete-metric-
 proof: full
 sources:
   - ref: barnsley-vince-chaos-game
-    loc: "2절, 닫힌 공이 콤팩트인 공간 (p.4), Theorem 1 (i), (ii) (p.5), Lemma 2 (p.6)"
+    loc: "2절, 닫힌 공이 콤팩트인 공간 (p.4), Theorem 1 (i), (ii) (p.5), Lemma 2 (p.6), Theorem 2 (p.6–8)"
     checked: original
-    note: "Theorem 1 (i)은 완비 거리공간의 공집합이 아닌 콤팩트 집합 전체가 하우스도르프 거리로 완비라는 것이고 증명은 다른 문헌에 맡긴다. 이 항목의 (1)과 (3)은 닫힌 공이 모두 콤팩트인 거리공간(출처가 proper 라 부르는 것)에서만 진술한다. Lemma 2 는 감소열이 교집합으로 수렴한다는 것으로 (2)와 같고, 역시 증명은 다른 문헌에 맡긴다. 이 항목의 증명은 칸토어 교집합 정리로 썼다. (4)의 증명도 이 사이트의 도구로 썼다."
+    note: "Theorem 1 (i)은 완비 거리공간의 공집합이 아닌 콤팩트 집합 전체가 하우스도르프 거리로 완비라는 것이고 증명은 다른 문헌에 맡긴다. Theorem 1 (ii)는 공간이 콤팩트이면 그 콤팩트 집합 전체도 콤팩트라는 것이다. 이 항목의 (1)과 (3)은 닫힌 공이 모두 콤팩트인 거리공간(출처가 proper 라 부르는 것)에서만 진술한다. Lemma 2 는 감소열이 교집합으로 수렴한다는 것으로 (2)와 같고, 역시 증명은 다른 문헌에 맡긴다. Theorem 2 는 끌개를 꼬리의 합집합의 폐포들의 교집합으로 적으며, (1)의 극한의 식과 같은 꼴이다. 이 항목의 증명은 칸토어 교집합 정리로 썼다. (4)의 증명도 이 사이트의 도구로 썼다."
   - ref: lesniak-snigireva-strobin-ifs-manual
     loc: "9.3절, Theorem 9.2 (b) (p.38)"
     checked: original

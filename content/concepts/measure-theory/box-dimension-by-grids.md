@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 평면의 집합 U 를 변의 길이가 U 의 지름의 두 배 이하인 이진 정사각형 네 개로 덮는다. 이 항목의 (1)의 오른쪽 부등식은 이 생각을 ℝⁿ 의 격자 정육면체에 써서, 덮개의 집합마다 만나는 정육면체를 세는 것이다. (2)–(6)의 진술과 증명은 이 사이트에서 썼다."
   - ref: david-weierstrass-box-dimension
-    loc: "2절 Corollary 2.2 의 증명 (p.7)"
+    loc: "2절 Corollary 2.2 의 증명 (p.7–8)"
     checked: original
     note: "출처는 변의 길이가 L_m 이하인 정사각형으로 덮는 개수로 상자 차원을 읽고, 구간을 길이 L_m 인 조각으로 나눈 격자의 정사각형을 센다. 격자로 세어도 차원이 같다는 것이 이 항목의 (4)이다."
 status: reviewed

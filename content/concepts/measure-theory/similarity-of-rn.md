@@ -10,13 +10,13 @@ summary: 두 점 사이의 거리를 언제나 같은 양수 배로 바꾸는 �
 requires: [euclidean-metric-on-rn, jordan-measurable-set, orthogonal-matrix, diameter, injective-surjective-bijective, similarity-of-the-plane, attractor-of-an-iterated-function-system, iterated-function-system, isometry-of-inner-product-space, matrix-of-a-linear-map, matrix-vector-product, volume-under-linear-map, complex-plane-as-metric-space, rn-identifications-and-concatenation, convergence-and-completeness-of-rn, convergence-of-complex-sequences]
 sources:
   - ref: michelucci-hausdorff-examples
-    loc: "Definition 3.2, 3.3 (p.11), Definition 3.4 (p.12)"
+    loc: "Definition 3.2, 3.3 (p.11), Definition 3.4 (p.12), 3.5절 (p.12–13)"
     checked: original
-    note: "Definition 3.2 는 닮음사상을 닮음비가 1 보다 작은 것으로 한정한다. 이 항목은 모든 양수의 닮음비를 허용하고, 자기닮음 집합을 정할 때만 1 보다 작다고 한다. Definition 3.4 는 자기닮음 집합을 그런 사상 유한 개의 상의 합집합과 같아지는 콤팩트 집합으로 정하고, 이 항목의 뜻과 같다."
+    note: "Definition 3.2 는 닮음사상을 닮음비가 1 보다 작은 것으로 한정한다. 이 항목은 모든 양수의 닮음비를 허용하고, 자기닮음 집합을 정할 때만 1 보다 작다고 한다. Definition 3.4 는 자기닮음 집합을 그런 사상 유한 개의 상의 합집합과 같아지는 콤팩트 집합으로 정하고, 이 항목의 뜻과 같다. 3.5절은 단위 정사각형을 닮음비가 1/2 인 닮음사상 네 개의 자기닮음 집합으로 본다. 예시 '선분도 자기닮음 집합이다'는 선분에서 같은 일을 한다."
   - ref: shmerkin-projections-of-fractals
-    loc: "2절 (p.2)"
+    loc: "2절 (p.2), 4절 Lemma 4.2 의 증명 (p.8)"
     checked: original
-    note: "2절은 닮음사상들로 이루어진 축소사상계의 끌개를 자기닮음 집합이라 부른다. 성질의 증명은 이 사이트의 도구로 썼다."
+    note: "2절은 닮음사상들로 이루어진 축소사상계의 끌개를 자기닮음 집합이라 부른다. Lemma 4.2 의 증명은 평면의 닮음사상을 비, 반사나 항등, 회전, 평행이동으로 나누어 적고, 이것은 (1)의 식에서 n = 2 이고 r < 1 인 경우이다. 성질의 증명은 이 사이트의 도구로 썼다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

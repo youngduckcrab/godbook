@@ -10,13 +10,13 @@ summary: 거리공간의 공집합이 아닌 두 콤팩트 집합 사이의 하�
 requires: [metric-space, topology-examples, compact-space, distance-to-a-set, lipschitz-map, diameter, extreme-value-theorem-for-compact-spaces, continuity-in-metric-spaces, continuous-image-of-compact, compact-metric-closed-and-bounded]
 sources:
   - ref: barnsley-vince-chaos-game
-    loc: "2절, 하우스도르프 거리의 정의 (p.4)"
+    loc: "2절, 하우스도르프 거리의 정의 (p.4), Lemma 1 의 증명 마지막 줄 (p.5)"
     checked: original
-    note: "출처는 집합의 열린 r-근방으로 정의한다. 곧 두 콤팩트 집합이 서로 상대의 r-근방에 들게 하는 양수 r 전체의 하한을 거리로 삼는다. 이 항목은 점과 집합 사이의 거리의 최댓값으로 정의한다. 두 값은 같다. 실수 r > 0 이 이 항목의 거리보다 크면 두 집합은 서로 상대의 열린 r-근방에 들고, 그 근방에 들면 (1)에 의해 이 항목의 거리는 r 이하이다. 출처는 이것이 거리라는 사실의 증명을 적지 않는다. (2)–(7)의 증명은 이 사이트의 도구로 썼다."
+    note: "출처는 집합의 열린 r-근방으로 정의한다. 곧 두 콤팩트 집합이 서로 상대의 r-근방에 들게 하는 양수 r 전체의 하한을 거리로 삼는다. 이 항목은 점과 집합 사이의 거리의 최댓값으로 정의한다. 두 값은 같다. 실수 r > 0 이 이 항목의 거리보다 크면 두 집합은 서로 상대의 열린 r-근방에 들고, 그 근방에 들면 (1)에 의해 이 항목의 거리는 r 이하이다. 출처는 이것이 거리라는 사실의 증명을 적지 않는다. Lemma 1 의 증명은 사상마다의 상의 합집합 사이의 거리가 상마다의 거리의 최댓값 이하라는 것을 쓰고, 이것은 (3)과 같은 꼴이다. (2)–(7)의 증명은 이 사이트의 도구로 썼다."
   - ref: lesniak-snigireva-strobin-ifs-manual
-    loc: "Lemma 2.17 의 증명 (p.7), 9.3절의 하우스도르프 거리 (p.38)"
+    loc: "Lemma 2.17 의 증명 (p.7), 9.3절의 하우스도르프 거리와 Proposition 9.1, Theorem 9.2 (a) (p.38)"
     checked: original
-    note: "9.3절은 한 집합의 점에서 다른 집합까지의 거리의 상한 둘 가운데 큰 것으로 정의한다. 콤팩트 집합에서는 상한이 최댓값이므로 이 항목의 정의와 같다. Lemma 2.17 의 증명은 (4)와 같은 어림을 립시츠 사상보다 넓은 사상에서 하고, 유한 개의 합집합에 관한 (3)은 알려진 성질로 쓴다."
+    note: "9.3절은 한 집합의 점에서 다른 집합까지의 거리의 상한 둘 가운데 큰 것으로 정의한다. 콤팩트 집합에서는 상한이 최댓값이므로 이 항목의 정의와 같다. Proposition 9.1 은 그 값이 열린 r-근방으로 정한 하한과 같다는 것을, Theorem 9.2 (a)는 (2)를 증명 없이 적는다. Lemma 2.17 의 증명은 (4)와 같은 어림을 립시츠 사상보다 넓은 사상에서 하고, 유한 개의 합집합에 관한 (3)은 알려진 성질로 쓴다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

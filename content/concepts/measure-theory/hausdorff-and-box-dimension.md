@@ -11,13 +11,21 @@ requires: [well-ordering-principle, archimedean-property, geometric-sequence-lim
 proof: full
 sources:
   - ref: allaart-kawamura-takagi
-    loc: "6절 Theorem 6.10 (p.28)"
+    loc: "6.3절 Theorem 6.10 (p.28)"
     checked: original
     note: "출처는 다카기 함수의 등위집합의 상자 차원이 1/2 이하이고, 따라서 하우스도르프 차원도 1/2 이하라고 이어 적는다. (2)의 (ii)가 거기에 쓰인 부등식이다. (1)–(4)의 증명은 이 사이트의 정의로 썼다."
   - ref: michelucci-hausdorff-examples
     loc: "3.1절 Step 1 (p.6–7), 3.3절 Step 1 (14)–(17) (p.10)"
     checked: original
     note: "출처는 덮개의 지름의 s제곱의 합이 0 으로 가는 덮개의 열을 찾아 하우스도르프 차원을 위에서 누른다. 칸토어의 삼분 집합에서 지름이 같은 2^n 개의 구간을 쓰는 (14)가 (1)의 계산과 같은 꼴이다."
+  - ref: nechba-hausdorff-measure-introduction
+    loc: "3.4절 Theorem 3 (p.23)"
+    checked: original
+    note: "ℝⁿ 의 가산 부분집합의 하우스도르프 차원이 0 임을 증명한다. (4)의 두 집합의 하우스도르프 차원이 0 인 것이 그 경우이다."
+  - ref: semmes-hausdorff-measure
+    loc: "8절 (8.9) (p.9), (8.11)–(8.13) (p.10)"
+    checked: original
+    note: "구간의 유리수 전체를 유한 덮개로 재면 구간의 길이가 나오고 가산 덮개로 재면 0 이라는 것을 적는다. (4)의 (ii)는 같은 집합에서 두 차원이 다르다는 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30
