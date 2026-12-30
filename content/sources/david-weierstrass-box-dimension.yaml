@@ -1,0 +1,10 @@
+type: paper
+authors: [Claire David]
+title: "Bypassing dynamical systems : A simple way to get the box-counting dimension of the graph of the Weierstrass function"
+edition: "arXiv:1711.10349v2"
+year: 2018
+url: https://arxiv.org/abs/1711.10349
+arxiv: "1711.10349"
+access: open
+license: arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)
+note: "15쪽. 인쇄 쪽 = PDF 쪽. 함수의 정의(2–3쪽), Theorem 2.1 과 Corollary 2.2(7쪽)를 쓴다. sha256: fc277eb2369f6532238edb49a629a0ec6dfe5cb5f267b3a994ecadbf127e9574"

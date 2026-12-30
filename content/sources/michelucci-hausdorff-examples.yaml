@@ -1,0 +1,10 @@
+type: paper
+authors: [Umberto Michelucci]
+title: "Hausdorff Measure and Dimension with Examples"
+edition: "arXiv:2511.14804v1"
+year: 2025
+url: https://arxiv.org/abs/2511.14804
+arxiv: "2511.14804"
+access: open
+license: CC BY-NC-ND 4.0
+note: "14쪽. 인쇄 쪽 = PDF 쪽. 3.1절의 질량 분포 원리의 진술(7쪽), Definition 3.2–3.6 과 Theorem 3.1(11–12쪽)을 쓴다. 두 정리의 증명은 이 글에 없다. sha256: 499931d8c58a334991b625b92534a32d70861d2b1b330a4bceae8f372aa58a26"

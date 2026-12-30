@@ -1,0 +1,10 @@
+type: paper
+authors: [Jonathan Hickman]
+title: "The Kakeya Conjecture: where does it come from and why is it important?"
+edition: "arXiv:2512.09842v1"
+year: 2025
+url: https://arxiv.org/abs/2512.09842
+arxiv: "2512.09842"
+access: open
+license: CC BY 4.0
+note: "20쪽. 인쇄 쪽 = PDF 쪽. Definition 1.1(1쪽), Theorem 1.2(3쪽), 5절(14–15쪽)을 쓴다. sha256: 9b144270f41c8d11d2adc55ca35b0641adf638d5371ec395601564341ae396be"

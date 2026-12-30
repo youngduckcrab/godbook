@@ -1,0 +1,10 @@
+type: paper
+authors: [Pieter C. Allaart, Kiko Kawamura]
+title: "The Takagi function: a survey"
+edition: "arXiv:1110.1691v2"
+year: 2011
+url: https://arxiv.org/abs/1110.1691
+arxiv: "1110.1691"
+access: open
+license: arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)
+note: "52쪽. 인쇄 쪽 = PDF 쪽. Theorem 2.1(8쪽)과 그래프의 차원(3쪽, 11쪽)을 쓴다. sha256: 9f74ac668f389fb01b85972fa0c922856444597a6862f9397b58903241a53454"
