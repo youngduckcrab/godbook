@@ -128,6 +128,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 격자와 수의 기하 | [`geometry-of-numbers-intro.md`](conventions/geometry-of-numbers-intro.md) |
 | 비가환환과 반단순 대수 입문 | [`noncommutative-algebra-intro.md`](conventions/noncommutative-algebra-intro.md) |
 | 확률과정 입문 | [`stochastic-processes-intro.md`](conventions/stochastic-processes-intro.md) |
+| 대수기하 입문 | [`algebraic-varieties-intro.md`](conventions/algebraic-varieties-intro.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 

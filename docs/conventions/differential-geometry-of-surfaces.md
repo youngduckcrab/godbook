@@ -22,6 +22,7 @@
 | 전체 측지 곡률, 국소 가우스–보네 | $\operatorname{tgc}^{\mathbf{x}}[c]$, $\beta_1, \dots, \beta_4$ | 8단원. `geodesic-curvature-in-orthogonal-parametrization`: 직교 매개화의 틀 𝐮_1, 𝐮_2, 각 θ, σ ∈ {1, −1}(그 항목 안의 이름). `total-geodesic-curvature`: **전체 측지 곡률** tgc^𝐱[c] = ∫_a^b κ_g^𝐱[c]. `local-gauss-bonnet-for-coordinate-rectangles`: 좌표 직사각형의 **네 변** β_1, …, β_4(β_5 = β_1), 가우스–보네 공식 |
 
 - 매듭 이론 입문의 T_q, T_n(다이어그램의 이름)은 접평면 T_p𝐱 와 다르다.
+- 대수기하 입문의 접공간 T_pX(`tangent-space-of-a-variety`)와 삼차곡면의 접평면 𝕋_p 는 다양체의 점에 붙고 아무 닫힌 체 위에서 정한다. 그 강의의 "매끄럽다"는 미분가능성이 아니라 접공간의 차원에 관한 말이다.
 
 ## 용어
 
