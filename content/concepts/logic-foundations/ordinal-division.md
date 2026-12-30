@@ -11,9 +11,13 @@ summary: "0 이 아닌 서수 β 로 서수 α 를 나누어 α = βκ + ρ, ρ 
 requires: [ordinal-multiplication, ordinal-addition, laws-of-ordinal-addition, self-pairing-set, successor-limit-and-supremum-of-ordinals, finite-ordinals-and-omega, division-theorem]
 sources:
   - ref: mathlib4-set-theory
-    loc: "div, lt_mul_iff_div_lt, lt_mul_succ_div, div_add_mod, mod_lt, natCast_div, natCast_mod, isSuccPrelimit_iff_omega0_dvd, SetTheory/Ordinal/Arithmetic.lean:548, 563, 566, 725, 728, 817, 829, 1063"
+    loc: "div, lt_mul_iff_div_lt, lt_mul_succ_div, mod, mod_def, div_add_mod, mod_lt, natCast_div, natCast_mod, isSuccPrelimit_iff_omega0_dvd, SetTheory/Ordinal/Arithmetic.lean:548, 563, 566, 707, 710, 725, 728, 817, 829, 1063"
     checked: original
     note: "출처는 b · q ≤ a 인 q 전체의 상한을 몫으로, a 에서 b · (a / b) 를 왼쪽에서 뺀 것을 나머지로 정한다. 이 항목은 곱 앞에 선 서수들의 꼴에서 몫과 나머지를 함께 얻고, 상한이라는 것을 (2)로 증명한다. (3)은 lt_mul_iff_div_lt, (5)의 둘째 문장은 isSuccPrelimit_iff_omega0_dvd 와 같은 내용이다."
+  - ref: open-logic-project-text
+    loc: "Using Ordinal Addition 절, ordinfinitycharacter 의 증명, content/set-theory/ord-arithmetic/using-addition.tex:88–91"
+    checked: original
+    note: "출처는 무한한 서수를 극한 서수와 나머지의 합으로 적고 나머지를 가장 작게 잡는다. (5)와 견줄 수 있다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

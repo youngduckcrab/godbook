@@ -19,9 +19,17 @@ sources:
     checked: original
     note: "출처는 a 가 무한이고 n 이 자연수일 때 a 의 n 제곱이 a 라고 적는다. 출처의 자연수는 0 을 포함하는데 n = 0 이면 a⁰ = 1 이어서 그 등식이 성립하지 않는다. (6)의 첫 부분은 1 이상인 n 에서 말한다."
   - ref: mathlib4-set-theory
-    loc: "add_eq_max, add_lt_of_lt, mul_lt_of_lt, mul_eq_max_of_aleph0_le_left, mk_list_eq_mk, mk_finset_of_infinite, mk_sdiff_eq_left, SetTheory/Cardinal/Arithmetic.lean:110, 122, 249, 281, 734, 772, 850"
+    loc: "add_eq_max, add_lt_of_lt, mul_lt_of_lt, mul_eq_max_of_aleph0_le_left, mk_list_eq_mk, mk_finset_of_infinite, mk_sdiff_eq_left, SetTheory/Cardinal/Arithmetic.lean:249, 281, 110, 122, 734, 772, 850"
     checked: original
     note: "출처의 정리는 무한집합 모두에 대하여 말한다. 여기서는 정렬할 수 있다는 가정을 진술에 두었다. 차례로 (1), (4), (4), (2), (6), (7), (5)에 대응한다."
+  - ref: stacks-project-sets
+    loc: "Cardinality 절(태그 000D), sets.tex:164–170"
+    checked: original
+    note: "출처는 두 무한 기수의 합과 곱이 모두 둘 가운데 큰 쪽이라고 증명 없이 적는다. (3)에서 두 집합이 모두 무한한 경우이다."
+  - ref: open-logic-project-text
+    loc: "Pairing Functions and Codes 절의 연습문제, content/sets-functions-relations/size-of-sets/pairing.tex:86–89"
+    checked: original
+    note: "출처는 가산 무한집합의 유한 부분집합 전체가 가산임을 보이라고 한다. (7)에서 W 가 가산 무한인 경우이고, 예시 '자연수의 유한 부분집합'과 겹친다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

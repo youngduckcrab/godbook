@@ -11,7 +11,7 @@ summary: "정렬할 수 있는 집합 W 보다 H(W) 가 크고 그 사이의 크
 requires: [order-type-in-a-hartogs-set, initial-ordinals, comparing-cardinalities, equal-cardinality, well-ordered-set, nested-hartogs-sets, countably-infinite-set, finite-ordinals-and-omega, comparison-of-well-ordered-sets, consequences-of-cantor-bernstein, comparability-of-well-orderable-sets, hartogs-theorem, successor-limit-and-supremum-of-ordinals, injections-and-surjections-compared, countable-ordinals, normal-functions-on-well-ordered-sets]
 sources:
   - ref: open-logic-project-text
-    loc: "Hartogs' Lemma 의 진술과 증명, content/set-theory/choice/hartogs.tex:12–45"
+    loc: "Comparability and Hartogs' Lemma 절, HartogsLemma 와 그 증명, content/set-theory/choice/hartogs.tex:12–45"
     checked: original
     note: "출처는 집합 A 마다 A 로 단사로 들어가지 못하는 서수가 있음을, A 의 부분집합 위의 정렬들의 순서형을 모아 증명한다. (1)이 정렬할 수 있는 W 에서의 그 결과이다."
   - ref: open-logic-project-text

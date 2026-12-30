@@ -13,11 +13,11 @@ sources:
   - ref: open-logic-project-text
     loc: "Ordinal Multiplication 절, 곱의 정의, ordtimeslessiswo, ordtimesrecursion, ordinalmultiplicationisnice 와 그 뒤의 명제, content/set-theory/ord-arithmetic/multiplication.tex:21–92"
     checked: original
-    note: "출처는 α × β 에 둘째 성분을 먼저 보는 순서를 주고, 이 항목은 β 쪽을 첫째 성분에 두고 사전식 순서를 준다. 두 순서는 성분을 맞바꾸는 함수로 순서동형이므로 같은 곱을 정한다. 재귀식과 다섯 성질의 증명은 출처에서 연습문제이다."
+    note: "출처는 α × β 에 둘째 성분을 먼저 보는 순서를 주고, 이 항목은 β 쪽을 첫째 성분에 두고 사전식 순서를 준다. 두 순서는 성분을 맞바꾸는 함수로 순서동형이므로 같은 곱을 정한다. 재귀식과 다섯 성질의 증명은 출처에서 연습문제이다. 뒤의 명제(85–92)는 2 · ω = ω < ω · 2 이고 (9)에 해당한다."
   - ref: mathlib4-set-theory
-    loc: "monoid, type_prod_lex, lift_mul, mul_eq_zero', leftDistribClass, mul_succ, isNormal_mul_right, isSuccLimit_mul_right, isSuccLimit_mul_left, SetTheory/Ordinal/Arithmetic.lean:369, 380, 402, 390, 413, 417, 469, 490, 500; natCast_mul, SetTheory/Ordinal/Arithmetic.lean:805"
+    loc: "monoid, type_prod_lex, lift_mul, mul_eq_zero', leftDistribClass, mul_succ, isNormal_mul_right, isSuccLimit_mul_right, isSuccLimit_mul_left, SetTheory/Ordinal/Arithmetic.lean:369, 380, 402, 390, 413, 417, 469, 490, 500; natCast_mul, SetTheory/Ordinal/Arithmetic.lean:805; natCast_mul_omega0, SetTheory/Ordinal/Principal.lean:322"
     checked: original
-    note: "출처도 b × a 의 사전식 순서의 순서형을 a · b 로 정한다. (5), (6), (8), (10)이 차례로 leftDistribClass, monoid 의 mul_assoc, isNormal_mul_right 와 두 isSuccLimit_mul, lift_mul 에 해당한다."
+    note: "출처도 b × a 의 사전식 순서의 순서형을 a · b 로 정한다. (3)은 mul_eq_zero', (9)는 natCast_mul 과 natCast_mul_omega0 에 해당한다. (5), (6), (8), (10)이 차례로 leftDistribClass, monoid 의 mul_assoc, isNormal_mul_right 와 두 isSuccLimit_mul, lift_mul 에 해당한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

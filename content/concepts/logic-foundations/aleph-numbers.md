@@ -11,17 +11,21 @@ summary: "X 의 무한 기수를 작은 것부터 서수로 번호 매긴 것이
 requires: [order-type-in-a-hartogs-set, initial-ordinals, next-cardinal-after-a-well-orderable-set, successor-limit-and-supremum-of-ordinals, finite-ordinals-and-omega, nested-hartogs-sets, countably-infinite-set, normal-functions-on-well-ordered-sets, comparison-of-well-ordered-sets, order-preserving-map, subset-of-finite-set, strictly-order-preserving-maps-on-well-ordered-sets, countable-ordinals]
 sources:
   - ref: open-logic-project-text
-    loc: "The Continuum Hypothesis 절의 알레프의 정의와 이어지는 명제, content/set-theory/card-arithmetic/ch.tex:18–60"
+    loc: "The Continuum Hypothesis 절의 알레프의 정의와 이어지는 두 명제, content/set-theory/card-arithmetic/ch.tex:18–81"
     checked: original
-    note: "출처는 모든 서수 위의 초한 재귀로 알레프를 정한다. ω 에서 시작해 다음 번호에서는 다음 기수, 극한 번호에서는 합집합을 잡는다. 여기서는 H(X) 안의 무한 기수에 순서형으로 번호를 매기는 것을 정의로 하고, 출처의 세 규칙을 (3), (4), (5)로 증명한다."
+    note: "출처는 모든 서수 위의 초한 재귀로 알레프를 정한다. ω 에서 시작해 다음 번호에서는 다음 기수, 극한 번호에서는 합집합을 잡는다. 여기서는 H(X) 안의 무한 기수에 순서형으로 번호를 매기는 것을 정의로 하고, 출처의 세 규칙을 (3), (4), (5)로 증명한다. 둘째 명제(64–81)는 무한 기수마다 ℵ_γ 인 γ 가 하나뿐이라는 것이고 (1)에 해당한다."
   - ref: mathlib4-set-theory
     loc: "le_omega_self, omega_zero, isNormal_omega, range_omega, succ_aleph, isNormal_aleph, aleph_limit, range_aleph, lt_aleph_one_iff, SetTheory/Cardinal/Aleph.lean:236–260, 446, 462–465, 507, 528"
     checked: original
-    note: "출처도 무한한 초기 서수를 순서대로 세는 함수로 ω_o 를 정한다. 번호가 기수보다 크지 않다는 것, 0 번이 ω 라는 것, 정규함수라는 것, 다음 번호가 다음 기수라는 것이 차례로 (6), (3), (5), (4)에 대응한다."
+    note: "출처도 무한한 초기 서수를 순서대로 세는 함수로 ω_o 를 정한다. 번호가 기수보다 크지 않다는 것, 0 번이 ω 라는 것, 정규함수라는 것, 다음 번호가 다음 기수라는 것이 차례로 (6), (3), (5), (4)에 대응한다. range_omega 와 range_aleph 는 (1)에, lt_aleph_one_iff 는 (7)의 (i)에 대응한다."
   - ref: stacks-project-sets
     loc: "Cardinality 절(태그 000D), sets.tex:155–162"
     checked: original
     note: "출처는 첫 무한 기수 ω 를 ℵ₀ 로 쓰고, ℵ₁ 을 ℵ₀ 의 다음 기수로 정하며 ℵ₁ = ω₁ 이라고 적는다. (7)의 (i)이 그 등식에 대응한다."
+  - ref: open-logic-project-text
+    loc: "ℵ-Fixed Points 절, alephfixed 와 그 증명, content/set-theory/card-arithmetic/fix.tex:13–46"
+    checked: original
+    note: "출처는 κ = ℵ_κ 인 기수 κ 가 있음을 알레프를 되풀이한 값들의 합집합으로 증명한다. (6)의 α 와 ℵ_α 의 비교에서 등호가 성립하는 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

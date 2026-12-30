@@ -11,9 +11,13 @@ summary: "ω 의 거듭제곱보다 작은 두 서수의 합은 다시 그 거�
 requires: [self-pairing-set, order-type-in-a-hartogs-set, finite-ordinals-and-omega, ordinal-addition, laws-of-ordinal-addition, ordinal-multiplication, ordinal-exponentiation, laws-of-ordinal-exponentiation]
 sources:
   - ref: mathlib4-set-theory
-    loc: "isPrincipal_add_iff_add_left_eq_self, isPrincipal_add_omega0_opow, add_omega0_opow, add_of_omega0_opow_le, isPrincipal_add_iff_zero_or_omega0_opow, SetTheory/Ordinal/Principal.lean:170, 210, 220, 223, 234"
+    loc: "isPrincipal_add_iff_add_left_eq_self, isPrincipal_add_omega0_opow, add_omega0_opow, add_of_omega0_opow_le, isPrincipal_add_iff_zero_or_omega0_opow, SetTheory/Ordinal/Principal.lean:170, 210, 220, 223, 234; omega0_opow_mul_nat_lt, SetTheory/Ordinal/Exponential.lean:495"
     checked: original
-    note: "출처는 연산에 닫힌 서수를 principal 이라 부르고 0 도 여기에 넣는다. 이 항목의 (1)은 isPrincipal_add_omega0_opow 에, (2)는 add_of_omega0_opow_le 와 add_omega0_opow 에, (3)은 나머지 둘에 해당한다. 이 항목은 (1)을 두 서수를 가장 큰 ω 의 거듭제곱의 유한 배로 눌러서 증명하고, 지수에 대한 귀납법을 쓰지 않는다."
+    note: "출처는 연산에 닫힌 서수를 principal 이라 부르고 0 도 여기에 넣는다. 이 항목의 (1)은 isPrincipal_add_omega0_opow 에, (2)는 add_of_omega0_opow_le 와 add_omega0_opow 에, (3)은 isPrincipal_add_iff_add_left_eq_self 와 isPrincipal_add_iff_zero_or_omega0_opow 에, (4)는 omega0_opow_mul_nat_lt 에 해당한다. 출처도 (1)을 서수를 더 작은 지수의 ω 의 거듭제곱의 유한 배로 눌러서 증명한다(210–218)."
+  - ref: open-logic-project-text
+    loc: "ℵ-Fixed Points 절, stagesize 의 증명, content/set-theory/card-arithmetic/fix.tex:111–123"
+    checked: original
+    note: "출처는 ω + ω · ω = ω · ω 를 분배법칙으로 얻고, ω · ω ≤ α 이면 ω + α = α 라고 적는다. (2)의 보기이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

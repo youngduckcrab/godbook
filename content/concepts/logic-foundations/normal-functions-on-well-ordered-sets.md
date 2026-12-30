@@ -11,9 +11,9 @@ summary: "정렬집합 사이의 함수가 엄격하게 순서를 지키고 극�
 requires: [well-ordered-set, bounds-in-a-partially-ordered-set, order-preserving-map, nested-hartogs-sets, strictly-order-preserving-maps-on-well-ordered-sets, transfinite-induction, finite-ordinals-and-omega, well-orders-of-products-and-sums]
 sources:
   - ref: mathlib4-set-theory
-    loc: "IsNormal, map_isSuccLimit, leftOrdContinuous, InitialSeg.isNormal, comp, of_succ_lt, exists_map_le_lt_map_succ_of_exists_ge, Order/IsNormal.lean:18–45, 71, 81, 98, 113, 223, 254"
+    loc: "IsNormal, map_isSuccLimit, leftOrdContinuous, InitialSeg.isNormal, comp, of_succ_lt, exists_map_le_lt_map_succ_of_exists_ge, exists_map_le_lt_map_succ, Order/IsNormal.lean:18–45, 71, 81, 98, 113, 223, 254, 270"
     checked: original
-    note: "정의는 출처의 IsNormal 과 같다. 출처는 순서를 엄격하게 지킨다는 것에서 F(a) 가 앞의 값들의 상계라는 것이 따라 나오므로 가장 작다는 쪽만 조건으로 두고, 이 항목은 상한이라고 적는다. (1)은 of_succ_lt, (2)는 leftOrdContinuous, (3)은 map_isSuccLimit, (4)는 comp 와 InitialSeg.isNormal, (6)은 exists_map_le_lt_map_succ_of_exists_ge 에 해당한다. 출처의 마지막 정리는 정의역에 최대 원소가 없다고 두고 값이 v 이상인 자리를 요구하며, 이 항목은 최대 원소가 있어도 되게 하는 대신 값이 v 보다 큰 자리를 요구한다. (1)의 증명은 출처와 같이 다음 원소와 극한 원소로 나누지만 귀납 대신 가장 작은 반례를 쓴다."
+    note: "정의는 출처의 IsNormal 과 같다. 출처는 순서를 엄격하게 지킨다는 것에서 F(a) 가 앞의 값들의 상계라는 것이 따라 나오므로 가장 작다는 쪽만 조건으로 두고, 이 항목은 상한이라고 적는다. (1)은 of_succ_lt, (2)는 leftOrdContinuous, (3)은 map_isSuccLimit, (4)는 comp 와 InitialSeg.isNormal, (6)은 exists_map_le_lt_map_succ_of_exists_ge 에 해당한다. (5)는 exists_map_le_lt_map_succ 의 증명이 쓰는 StrictMono.le_apply 와 같은 내용이다(272). exists_map_le_lt_map_succ_of_exists_ge 는 정의역에 최대 원소가 없다고 두고 값이 v 이상인 자리를 요구하며, 이 항목은 최대 원소가 있어도 되게 하는 대신 값이 v 보다 큰 자리를 요구한다. (1)의 증명은 출처와 같이 다음 원소와 극한 원소로 나누지만 귀납 대신 가장 작은 반례를 쓴다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

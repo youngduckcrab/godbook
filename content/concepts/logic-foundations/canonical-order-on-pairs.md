@@ -17,7 +17,7 @@ sources:
   - ref: mathlib4-set-theory
     loc: "mul_eq_self 의 증명, SetTheory/Cardinal/Arithmetic.lean:41–67"
     checked: original
-    note: "출처는 (x, y) 를 (max x y, x, y) 로 보내 삼중 사전식 곱에 넣는다. (1)의 증명의 단사와 같은 것이다."
+    note: "출처는 (x, y) 를 (max x y, x, y) 로 보내 삼중 사전식 곱에 넣는다. (1)의 증명의 단사와 같은 것이다. 앞에 오는 쌍들이 작은 집합의 제곱 안에 든다는 (2)의 생각도 이 증명에 있다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

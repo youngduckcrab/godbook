@@ -13,11 +13,11 @@ sources:
   - ref: open-logic-project-text
     loc: "Ordinal Exponentiation 절, finfun 의 정의, ordexporecursion 과 절 끝의 문제, content/set-theory/ord-arithmetic/exponentiation.tex:11–57"
     checked: original
-    note: "출처는 유한 개의 자리에서만 0 이 아닌 함수의 순서형이라는 정의를 소개하고(11–19) 재귀식을 정의로 삼으며(35–41), 두 정의가 같다는 것을 연습문제로 둔다(52–57). 출처의 finfun(α, β) 는 α 에서 β 로 가는 함수를 모은 것이고, 이 항목은 지수 쪽에서 밑 쪽으로 가는 함수를 쓴다. 출처의 극한 서수에서의 식을 밑이 0 일 때도 쓰면 0 의 ω 제곱이 1 이 되지만, 이 항목의 정의에서는 0 이다. 그래서 (5)의 (ii)에 밑이 0 이 아니라는 조건을 둔다."
+    note: "출처는 유한 개의 자리에서만 0 이 아닌 함수의 순서형이라는 정의를 소개하고(11–19) 재귀식을 정의로 삼으며(35–41), 두 정의가 같다는 것을 연습문제로 둔다(52–57). 출처의 finfun(α, β) 는 α 에서 β 로 가는 함수를 모은 것이고, 이 항목은 지수 쪽에서 밑 쪽으로 가는 함수를 쓴다. 출처의 극한 서수에서의 식을 밑이 0 일 때도 쓰면 0 의 ω 제곱이 1 이 되지만, 이 항목의 정의에서는 0 이다. 그래서 (5)의 (ii)에 밑이 0 이 아니라는 조건을 둔다. 출처는 재귀식 뒤에 2 의 ω 제곱이 ω 라는 것과 ω 의 제곱이 ω · ω 라는 것을 적으며(43–50), (6)과 겹친다."
   - ref: mathlib4-set-theory
-    loc: "instPow, zero_opow, opow_zero, opow_add_one, opow_limit, opow_one, one_opow, opow_le_opow_right, SetTheory/Ordinal/Exponential.lean:34, 51, 55, 61, 71, 87, 91, 182"
+    loc: "instPow, zero_opow, opow_zero, opow_add_one, opow_limit, opow_one, one_opow, opow_le_opow_right, SetTheory/Ordinal/Exponential.lean:34, 51, 55, 61, 71, 87, 91, 182; opow_natCast, SetTheory/Ordinal/Exponential.lean:120; natCast_opow_omega0, SetTheory/Ordinal/Principal.lean:461"
     checked: original
-    note: "출처는 밑이 0 인 경우를 따로 두고 나머지를 재귀식으로 정한다. 밑이 0 일 때의 값은 이 항목과 같다. (3)의 둘째 문장이 opow_le_opow_right 에, (4)와 (5)가 나머지 정리들에 해당한다. 이 항목은 (1)을 시작 마디에 대한 초한 귀납법으로 증명한다."
+    note: "출처는 밑이 0 인 경우를 따로 두고 나머지를 재귀식으로 정한다. 밑이 0 일 때의 값은 이 항목과 같다. (3)의 둘째 문장이 opow_le_opow_right 에, (4)와 (5)가 나머지 정리들에 해당한다. (6)은 opow_natCast 와 natCast_opow_omega0 과 견줄 수 있다. 이 항목은 (1)을 시작 마디에 대한 초한 귀납법으로 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

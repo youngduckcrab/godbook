@@ -18,6 +18,14 @@ sources:
     loc: "mk_iUnion_le, SetTheory/Cardinal/Basic.lean:753"
     checked: original
     note: "출처는 합집합의 크기를 첨자의 크기와 집합들의 크기의 상한의 곱으로 누른다. (1)과 견줄 수 있다."
+  - ref: open-logic-project-text
+    loc: "Countable Choice 절, content/set-theory/choice/countablechoice.tex:87–119"
+    checked: original
+    note: "출처는 가산집합 가산 개의 합집합이 가산이라는 정리를 가산 선택으로 증명하고, 선택 없이는 그렇지 않을 수 있다고 적는다. (5)와 둘째 확인 질문은 이 정리를 한 정렬집합의 부분집합들에 대하여 가산 선택 없이 어디까지 말할 수 있는지를 다룬다."
+  - ref: stacks-project-sets
+    loc: "Cofinality 절(태그 000E), proposition-exist-ordinals-large-cofinality 의 증명, sets.tex:231–236"
+    checked: original
+    note: "출처의 증명은 크기가 κ 이하인 서수들을 κ 개 이하로 모은 합집합의 크기를 κ ⊗ κ 로 누른다. (3)과 견줄 수 있다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

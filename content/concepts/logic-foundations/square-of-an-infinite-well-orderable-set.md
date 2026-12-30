@@ -18,6 +18,10 @@ sources:
     loc: "mul_eq_self, SetTheory/Cardinal/Arithmetic.lean:41–67"
     checked: original
     note: "출처도 정준 순서의 앞부분이 작은 집합의 제곱 안에 든다는 것과 귀납법으로 c · c = c 를 증명하고, 앞부분이 유한한 경우를 따로 다룬다."
+  - ref: stacks-project-sets
+    loc: "Cardinality 절(태그 000D), sets.tex:166–170"
+    checked: original
+    note: "출처는 무한 기수 κ, λ 의 곱이 둘 가운데 큰 쪽이라고 증명 없이 적는다. 두 기수가 같은 경우가 (2)이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

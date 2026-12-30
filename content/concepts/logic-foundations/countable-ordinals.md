@@ -22,6 +22,10 @@ sources:
     loc: "The General Idea of an Ordinal 절, content/set-theory/ordinals/idea.tex:19–62"
     checked: original
     note: "예시 '자연수 위의 관계로 적은 가산 서수'의 뒤의 두 정렬은 출처의 보기와 같은 발상이다. 출처는 0 부터 시작하는 자연수에서 0 을 맨 뒤로 보낸 순서와 짝수 뒤에 홀수를 둔 순서를 든다."
+  - ref: open-logic-project-text
+    loc: "An Alternative Pairing Function 절, content/sets-functions-relations/size-of-sets/pairing-alt.tex:48–80"
+    checked: original
+    note: "출처는 자연수의 순서쌍 (n, m) 을 2^n (2m+1) 번째에 두어, 양의 정수를 2 로 나누어지는 횟수에 따라 행으로 나눈 표를 그린다. 2 로 나누어지는 횟수로 자연수를 세운 둘째 예시의 줄과 같은 나눔이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

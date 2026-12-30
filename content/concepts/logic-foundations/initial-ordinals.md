@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "출처의 유한 서수가 기수라는 따름정리, ω 가 기수라는 따름정리, 무한 기수가 극한 서수라는 따름정리, ω 가 유일한 가산 무한 기수라는 따름정리, 기수들의 합집합이 기수라는 명제가 (5), (6), (8)에 대응한다. 출처는 상한을 합집합으로 적는다."
   - ref: mathlib4-set-theory
-    loc: "IsInitial, IsInitial.card_le_card, IsInitial.card_lt_card, isInitial_natCast, isInitial_omega0, SetTheory/Cardinal/Aleph.lean:58–82, 91"
+    loc: "IsInitial, IsInitial.card_le_card, IsInitial.card_lt_card, isInitial_ord, isInitial_natCast, isInitial_omega0, isInitial_add_one, SetTheory/Cardinal/Aleph.lean:58–82, 91, 94"
     checked: original
-    note: "출처는 크기가 같은 서수 가운데 가장 작은 것을 초기 서수라 부른다. (2)의 판정과 같은 조건이고, 두 정리 card_le_card 와 card_lt_card 가 (4)에 대응한다."
+    note: "출처는 크기가 같은 서수 가운데 가장 작은 것을 초기 서수라 부른다. (2)의 판정과 같은 조건이고, 두 정리 card_le_card 와 card_lt_card 가 (4)에 대응한다. 유한 서수와 ω 가 초기 서수라는 것은 (5)에, o + 1 이 초기 서수인 것은 o 가 유한할 때뿐이라는 isInitial_add_one 은 (6)과 반례 '다음 서수가 기수가 아닌 경우'에 대응한다."
+  - ref: stacks-project-sets
+    loc: "Cardinality 절(태그 000D), sets.tex:149–155, 174–176"
+    checked: original
+    note: "출처도 집합과 전단사가 있는 가장 작은 서수를 그 집합의 기수로 정하고, 기수들의 집합의 상한이 기수라고 증명 없이 적는다. (1)과 (8)에 대응한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 네 성질을 적고 결합법칙을 초한 귀납법으로 증명하며 나머지를 연습문제로 둔다. 이 항목의 (1), (2), (3)의 첫 문장이 그 네 성질이다. 이 항목은 (1)을 세 정렬집합을 이어 붙인 두 모양 사이의 순서동형사상으로 증명한다."
   - ref: mathlib4-set-theory
-    loc: "instAddLeftStrictMono, add_sub_cancel_of_le, isNormal_add_right, isSuccLimit_add, SetTheory/Ordinal/Arithmetic.lean:95, 265, 350, 354; natCast_add_omega0, SetTheory/Ordinal/Arithmetic.lean:1039"
+    loc: "instAddLeftStrictMono, add_sub_cancel_of_le, isNormal_add_right, isSuccLimit_add, SetTheory/Ordinal/Arithmetic.lean:95, 265, 350, 354; natCast_add_omega0, natCast_add_of_omega0_le, one_add_of_omega0_le, SetTheory/Ordinal/Arithmetic.lean:1039, 1054, 1058"
     checked: original
-    note: "(4)의 γ 는 출처의 뺄셈 b − a 이고 add_sub_cancel_of_le 에 해당한다. (5)는 isNormal_add_right 와 isSuccLimit_add, (7)의 첫 문장에서 α = ω 인 경우는 natCast_add_omega0 이다."
+    note: "(4)의 γ 는 출처의 뺄셈 b − a 이고 add_sub_cancel_of_le 에 해당한다. (5)는 isNormal_add_right 와 isSuccLimit_add, (7)의 첫 문장은 natCast_add_of_omega0_le 이고 α = ω 인 경우가 natCast_add_omega0 이다."
+  - ref: open-logic-project-text
+    loc: "Using Ordinal Addition 절, ordinfinitycharacter, content/set-theory/ord-arithmetic/using-addition.tex:68–99"
+    checked: original
+    note: "출처는 ω ≤ α 인 것과 1 + α = α 인 것이 같다는 것을, α 를 극한 서수 β 와 γ 의 합으로 나누어 증명한다. (7)에서 왼쪽에 1 을 더한 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

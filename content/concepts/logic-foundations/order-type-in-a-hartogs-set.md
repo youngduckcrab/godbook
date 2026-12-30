@@ -22,6 +22,10 @@ sources:
     loc: "Ordinals 절(태그 05N1), sets.tex:85–115"
     checked: original
     note: "보통의 정의를 견주는 데 썼다. 출처의 서수는 추이적이고 ∈ 로 정렬된 집합이고(89–92), 정렬집합의 순서형은 그것과 순서동형인 하나뿐인 서수이다(113–115). 이 항목의 0 은 출처의 가장 작은 서수 ∅ 에 해당한다."
+  - ref: open-logic-project-text
+    loc: "The General Idea of an Ordinal 절, content/set-theory/ordinals/idea.tex:19–39"
+    checked: original
+    note: "출처는 0 부터 시작하는 자연수에서 0 만 맨 뒤로 보내, 같은 원소를 다르게 세운 줄이 ω+1 꼴이 되는 보기를 든다. 둘째 확인 질문의 보기와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -13,7 +13,7 @@ sources:
   - ref: mathlib4-set-theory
     loc: "isNormal_opow, opow_lt_opow_iff_right, isSuccLimit_opow, isSuccLimit_opow_left, opow_le_opow_left, left_le_opow, right_le_opow, opow_add, opow_mul, log, lt_opow_succ_log_self, opow_log_le_self, div_opow_log_pos, div_opow_log_lt, SetTheory/Ordinal/Exponential.lean:125, 133, 171, 174, 188, 202, 216, 223, 251, 292, 378, 384, 468, 474"
     checked: original
-    note: "출처는 opow_add 와 opow_mul 을 지수에 대한 초한 귀납법으로 증명하고, 이 항목의 (1)과 (2)는 유한한 받침을 갖는 함수 전체 사이의 순서동형사상으로 증명한다. (3)은 isNormal_opow 와 opow_lt_opow_iff_right 에, (5)의 β 는 출처의 log 에 해당한다."
+    note: "출처는 opow_add 와 opow_mul 을 지수에 대한 초한 귀납법으로 증명하고, 이 항목의 (1)과 (2)는 유한한 받침을 갖는 함수 전체 사이의 순서동형사상으로 증명한다. (3)은 isNormal_opow 와 opow_lt_opow_iff_right 에, (4)는 isSuccLimit_opow_left, opow_le_opow_left, left_le_opow 에, (5)의 β 는 출처의 log 에, (5)의 κ 의 범위는 div_opow_log_pos 와 div_opow_log_lt 에 해당한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

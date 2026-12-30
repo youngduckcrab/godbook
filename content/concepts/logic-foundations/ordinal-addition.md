@@ -13,11 +13,15 @@ sources:
   - ref: open-logic-project-text
     loc: "Ordinal Addition 절, defdissum, defordplus, ordsumlessiswo, ordadditionrecursion, ordsumnotcommute, content/set-theory/ord-arithmetic/addition.tex:25–116, 184–193"
     checked: original
-    note: "출처의 서수는 폰 노이만 서수이고, 서로소 합에 둘째 성분을 먼저 보는 순서를 주어 그 순서형을 합으로 정한다. 이 항목은 X 의 서수 앞에 선 서수들의 집합을 이어 붙이고, 그 순서형이 X 의 서수로 정해지도록 X 를 짝지을 수 있는 집합으로 둔다. (4)의 둘째 문장, (5), (6)이 출처의 명제에 해당한다. 출처는 극한 서수에서의 식을 엄격한 상계의 최솟값으로 적고 이 항목은 상한으로 적는다."
+    note: "출처의 서수는 폰 노이만 서수이고, 서로소 합에 둘째 성분을 먼저 보는 순서를 주어 그 순서형을 합으로 정한다. 이 항목은 X 의 서수 앞에 선 서수들의 집합을 이어 붙이고, 그 순서형이 X 의 서수로 정해지도록 X 를 짝지을 수 있는 집합으로 둔다. (4)의 α + 0 = α 와 둘째 문장, (5), (6)이 출처의 명제에 해당하고, ordsumnotcommute 의 1 + ω = ω 는 반례 '앞에 더하면 커지지 않을 수 있다'와도 겹친다. 출처는 극한 서수에서의 식을 엄격한 상계의 최솟값으로 적고 이 항목은 상한으로 적는다."
   - ref: mathlib4-set-theory
-    loc: "add, type_sum_lex, SetTheory/Ordinal/Basic.lean:801, 820; lift_add, SetTheory/Ordinal/Arithmetic.lean:61"
+    loc: "add, type_sum_lex, SetTheory/Ordinal/Basic.lean:801, 820; lift_add, one_add_omega0, SetTheory/Ordinal/Arithmetic.lean:61, 1046"
     checked: original
-    note: "출처도 이어 붙인 순서의 순서형을 합으로 정한다. (1)은 type_sum_lex, (7)은 lift_add 에 해당한다."
+    note: "출처도 이어 붙인 순서의 순서형을 합으로 정한다. (1)은 type_sum_lex, (6)은 one_add_omega0, (7)은 lift_add 에 해당한다."
+  - ref: open-logic-project-text
+    loc: "The General Idea of an Ordinal 절, content/set-theory/ordinals/idea.tex:41–62"
+    checked: original
+    note: "출처는 짝수를 모두 앞에, 홀수를 모두 뒤에 둔 자연수의 순서를 ω+ω 꼴의 줄로 든다. 예시 '짝수 뒤에 홀수를 세운 줄'과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

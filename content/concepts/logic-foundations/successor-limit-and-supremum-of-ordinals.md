@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 α 의 다음 서수를 α ∪ {α} 로, 극한 서수를 공집합도 다음 서수도 아닌 서수로 정한다(11–17). 이 항목은 다음 서수를 H(X) 에서의 다음 원소로 정하고, 두 정의가 맞는다는 것은 (1)의 H(X)_{≺α+1} = H(X)_{≺α} ∪ {α} 와 (2)에 해당한다. 출처의 'least strict upper bound'(65–99)는 엄격한 상계 가운데 가장 작은 것이고, 각주(70–76)는 최대 원소가 있으면 그것이 보통의 상한과 다르다고 적는다. 이 항목의 sup 는 엄격하지 않은 보통의 상한이다."
   - ref: stacks-project-sets
-    loc: "Ordinals 절(태그 05N1), sets.tex:91–100, 109–112"
+    loc: "Ordinals 절(태그 05N1), sets.tex:91–102, 109–112"
     checked: original
     note: "출처는 서수의 집합의 상한을 합집합으로 정하고 그것이 모든 원소보다 크거나 같은 가장 작은 서수라고 적는다(109–112). 극한 서수 α 가 α 보다 작은 서수들의 합집합이라는 것(97–102)은 (3)의 (iv)에 해당한다."
   - ref: mathlib4-set-theory
     loc: "succ_le_iff', NoMaxOrder 인스턴스, type_lt_mem_range_succ_iff, isSuccPrelimit_type_lt_iff, SetTheory/Ordinal/Basic.lean:874, 881, 912, 931; zero_or_succ_or_isSuccLimit, SetTheory/Ordinal/Arithmetic.lean:145"
     checked: original
     note: "(5)는 type_lt_mem_range_succ_iff 와 isSuccPrelimit_type_lt_iff 에, (2)의 세 갈래는 zero_or_succ_or_isSuccLimit 에 해당한다. 출처에서는 한 우주의 서수에 최대 원소가 없고(881), 이 항목의 (4)는 집합 X 의 서수에 최대 원소가 있는지를 X 가 유한한지로 가른다."
+  - ref: open-logic-project-text
+    loc: "The General Idea of an Ordinal 절, content/set-theory/ordinals/idea.tex:19–62"
+    checked: original
+    note: "출처는 0 부터 시작하는 자연수에서 0 을 맨 뒤로 보낸 순서와 짝수 뒤에 홀수를 둔 순서를 든다. 예시 '자연수 위의 세 정렬'의 뒤의 두 정렬과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

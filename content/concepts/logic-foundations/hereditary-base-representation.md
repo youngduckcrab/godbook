@@ -13,11 +13,11 @@ sources:
   - ref: rathjen-goodstein-revisited
     loc: "2절 Cantor normal forms, 식 (2), Definition 2.1, p.5; Lemma 2.2 (ii), Lemma 2.3, p.6"
     checked: original
-    note: "출처는 표현을 기호의 열로 보고 밑을 모든 곳에서 바꾸는 것으로 정하며, 성질은 자명하거나 앞 보조정리에서 나온다고만 적는다. 이 항목은 두 함수를 재귀로 정하고 성질을 증명한다. 출처의 S 는 m > 0 에서 정하고 이 항목은 0 에서의 값을 0 으로 둔다. (4)의 순증가는 Lemma 2.3 (iv)이다."
+    note: "출처는 표현을 기호의 열로 보고 밑을 모든 곳에서 바꾸는 것으로 정하며, 성질은 자명하거나 앞 보조정리에서 나온다고만 적는다. 이 항목은 두 함수를 재귀로 정하고 성질을 증명한다. 출처의 S 는 m > 0 에서 정하고 이 항목은 0 에서의 값을 0 으로 둔다. (4)의 순증가는 Lemma 2.3 (iv)이다. p.5 의 T₃(34) = T₄(265) = ω^ω + ω · 2 + 1 은 (5)의 등식의 보기이다."
   - ref: afp-ordinals-goodstein-hydra
     loc: "encode, less_imp_encode_less, decode, decode_encode, encode_decode_exp_0, Goodstein_Sequence.thy:92, 197, 318, 486, 510"
     checked: original
-    note: "출처는 밑으로 나눈 나머지를 낮은 자리부터 떼어 내는 재귀로 서수를 만들고, 거꾸로 가는 함수를 따로 둔다. 이 항목은 가장 높은 자리부터 떼어 낸다."
+    note: "출처는 밑으로 나눈 나머지를 낮은 자리부터 떼어 내는 재귀로 서수를 만들고, 거꾸로 가는 함수를 따로 둔다. 이 항목은 가장 높은 자리부터 떼어 낸다. less_imp_encode_less 가 (4)에, decode_encode 와 encode_decode_exp_0 이 (5)에 해당한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

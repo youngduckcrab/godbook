@@ -11,7 +11,7 @@ summary: "모든 정렬집합 W 가 H(W) 보다 짧다는 것에서 모든 정�
 requires: [well-orders-on-subsets, hartogs-theorem, order-type-in-a-hartogs-set, comparison-of-well-ordered-sets, nested-hartogs-sets, order-preserving-map, initial-segments-of-well-ordered-sets, finite-ordinals-and-omega]
 sources:
   - ref: open-logic-project-text
-    loc: "Basic Properties of the Ordinals 절, Theorem buraliforti 와 그 증명, 뒤따르는 역사 서술, content/set-theory/ordinals/basic.tex:146–166"
+    loc: "Basic Properties of the Ordinals 절, Theorem buraliforti 와 그 증명, 뒤따르는 역사 서술, content/set-theory/ordinals/basic.tex:146–167"
     checked: original
     note: "출처는 'There is no set of all the ordinals' 를 진술하고, 그런 집합이 있으면 그것도 서수여서 자기 자신의 원소가 된다는 모순으로 증명한다. (2)는 서수의 집합 대신 가장 긴 정렬집합으로 말한 꼴이고, 증명은 H(L) 이 L 보다 길다는 것을 쓴다. 역사와 맥락 절의 근거도 이 자리이다."
   - ref: stacks-project-sets

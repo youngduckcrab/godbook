@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 무한 기수에 대하여 2 ≤ a ≤ b 인 경우와 b < a ≤ 2^b 인 경우를 나누어 a^b = 2^b 을 보인다. (3)은 두 경우를 합치고, 무한 기수라는 가정을 |B × B| ≤ |B| 로 바꾼 것이다. 부등식의 사슬은 출처의 것과 같다. (4)는 simplecardexpo 의 둘째 등식이다."
   - ref: mathlib4-set-theory
-    loc: "power_self_eq, power_eq_two_power, SetTheory/Cardinal/Arithmetic.lean:576, 592"
+    loc: "power_self_eq, power_eq_two_power, SetTheory/Cardinal/Arithmetic.lean:576, 592; power_mul, SetTheory/Cardinal/Order.lean:237; aleph0_power_aleph0, continuum_power_aleph0, SetTheory/Cardinal/Continuum.lean:164, 172"
     checked: original
-    note: "출처는 무한 기수 c 에서 c^c = 2^c 이라는 것과, 2 ≤ c₂ ≤ c₁ 이고 c₁ 이 무한이면 c₂^c₁ = 2^c₁ 이라는 것을 보인다. (5)에 대응한다."
+    note: "출처는 무한 기수 c 에서 c^c = 2^c 이라는 것과, 2 ≤ c₂ ≤ c₁ 이고 c₁ 이 무한이면 c₂^c₁ = 2^c₁ 이라는 것을 보인다. (5)에 대응한다. power_mul 은 (4)에, 뒤의 두 정리는 (6)의 ℕ 에서 ℕ 과 ℝ 로 가는 함수의 집합에 대응한다."
+  - ref: open-logic-project-text
+    loc: "Defining the Basic Operations 절, lem:SizePowerset2Exp, cantorcor, continuumis2aleph0, content/set-theory/card-arithmetic/opps.tex:113–149, 160–173"
+    checked: original
+    note: "출처는 부분집합을 특성함수로 바꾸어 멱집합의 크기를 2 의 거듭제곱으로 적고, 기수 a 가 2^a 보다 작다는 것과 실수 전체의 크기가 2^ω 라는 것을 끌어낸다. (3)과 (6)의 바탕이 되는 사실이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

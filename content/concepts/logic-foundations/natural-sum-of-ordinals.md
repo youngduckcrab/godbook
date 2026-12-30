@@ -11,9 +11,9 @@ summary: "두 서수의 칸토어 표준형에서 같은 지수의 계수를 더
 requires: [cantor-normal-form, comparison-of-cantor-normal-forms, self-pairing-set, order-type-in-a-hartogs-set, nested-hartogs-sets, finite-ordinals-and-omega, ordinal-addition, ordinal-multiplication, ordinal-exponentiation, normal-functions-on-well-ordered-sets, finite-set, subset-of-finite-set, number-of-elements-is-unique, sum-over-a-finite-set, mathematical-induction]
 sources:
   - ref: afp-ordinals-goodstein-hydra
-    loc: "zero_hmultiset, plus_hmultiset, HMSet_plus, hmsetmset_plus, Hereditary_Multiset.thy:127, 141, 152, 158"
+    loc: "zero_hmultiset, plus_hmultiset, HMSet_plus, hmsetmset_plus, Hereditary_Multiset.thy:127, 141, 152, 158; cancel_comm_monoid_add, ordered_cancel_comm_monoid_add, ordered_ab_semigroup_add_imp_le 인스턴스, Hereditary_Multiset.thy:124–150, 186–191"
     checked: original
-    note: "출처는 ε₀ 보다 작은 서수를 유전적인 중복집합으로 나타내고 그 합을 중복집합의 합으로 정한다. 중복집합의 합은 같은 원소의 개수를 더하는 것이므로, 표준형의 같은 지수의 계수를 더하는 이 항목의 정의에 대응한다. 이 항목은 X 의 모든 서수에서 정하고, 성질은 계수 함수의 비교로 증명한다."
+    note: "출처는 ε₀ 보다 작은 서수를 유전적인 중복집합으로 나타내고 그 합을 중복집합의 합으로 정한다. 중복집합의 합은 같은 원소의 개수를 더하는 것이므로, 표준형의 같은 지수의 계수를 더하는 이 항목의 정의에 대응한다. 교환법칙, 결합법칙, 소거와 순서를 지킨다는 것은 세 인스턴스로 적혀 있고 (1), (2)와 겹친다. 이 항목은 X 의 모든 서수에서 정하고, 성질은 계수 함수의 비교로 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

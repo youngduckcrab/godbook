@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 첫 극한 서수가 ω 이고 그것이 첫 무한 서수이기도 하다고 적는다. (3)의 (ii)에 해당한다."
   - ref: open-logic-project-text
-    loc: "Infinity 절, 무한 공리와 defnomega, content/set-theory/z/infinity-again.tex:40–61; 유한·무한 기수를 나누는 절, generalinfinitycharacter 와 그 뒤의 정의, content/set-theory/cardinals/classing.tex:39–66"
+    loc: "Infinity 절, 무한 공리와 defnomega, content/set-theory/z/infinity-again.tex:40–61; Finite, Enumerable, Nonenumerable 절, generalinfinitycharacter 와 그 뒤의 정의, content/set-theory/cardinals/classing.tex:39–68"
     checked: original
-    note: "출처의 ω 는 무한 공리가 주는 집합 안에서 ∅ 과 s(x) = x ∪ {x} 로 닫힌 가장 작은 집합이고, 그 원소를 자연수라 부른다(54–61). 이 항목은 이미 있는 ℕ 의 순서형을 ω 로 정한다. 출처는 집합이 무한하다는 것의 여러 말이 같다는 것을 정렬 정리를 받아들인 위에서 증명하고(39–51), 정렬 정리가 없으면 유한하지도 데데킨트 무한하지도 않은 집합이 있을 수 있다고 적는다(classing.tex:61–66). (4)의 (ii)는 그런 집합의 서수가 어떤 모양인지를 말한 것이다."
+    note: "출처의 ω 는 무한 공리가 주는 집합 안에서 ∅ 과 s(x) = x ∪ {x} 로 닫힌 가장 작은 집합이고, 그 원소를 자연수라 부른다(54–61). 이 항목은 이미 있는 ℕ 의 순서형을 ω 로 정한다. 출처는 집합이 무한하다는 것의 여러 말이 같다는 것을 정렬 정리를 받아들인 위에서 증명하고(39–52), 정렬 정리가 없으면 유한하지도 데데킨트 무한하지도 않은 집합이 있을 수 있다고 적는다(classing.tex:63–68). (4)의 (ii)는 그런 집합의 서수가 어떤 모양인지를 말한 것이다."
   - ref: mathlib4-set-theory
     loc: "omega0, type_nat_lt, SetTheory/Ordinal/Basic.lean:771, 779; natCast_lt_of_isSuccLimit, lt_omega0, SetTheory/Ordinal/Arithmetic.lean:139, 983"
     checked: original
     note: "출처도 ω 를 ℕ 의 순서형으로 정한다. (3)의 (i)은 lt_omega0, (3)의 (ii)의 첫 문장은 natCast_lt_of_isSuccLimit 과 같은 내용이다."
+  - ref: open-logic-project-text
+    loc: "Using Ordinal Addition 절, ordinfinitycharacter, content/set-theory/ord-arithmetic/using-addition.tex:68–114; The General Idea of an Ordinal 절, content/set-theory/ordinals/idea.tex:19–39"
+    checked: original
+    note: "앞의 보조정리는 서수가 자연수가 아니라는 것, ω 이상이라는 것, 데데킨트 무한이라는 것 등 다섯 조건이 같다는 것이다. (3)의 (ii)와 견줄 수 있다. 뒤의 것은 자연수에서 0 을 맨 뒤로 보낸 순서이고, 반례 '순서를 바꾼 자연수의 집합'과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

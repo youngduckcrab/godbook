@@ -11,9 +11,13 @@ summary: "ℕ 과 X × X 가 X 로 단사로 들어가는 집합 X 를 짝지을
 requires: [comparing-cardinalities, equal-cardinality, properties-of-cardinality-comparison, cantor-bernstein-theorem, cardinality-of-products-and-function-sets, recursion-theorem, finite-set, number-of-elements-is-unique, number-of-functions, pairing-of-natural-numbers, reals-and-power-set-of-naturals, mathematical-induction]
 sources:
   - ref: mathlib4-set-theory
-    loc: "mul_eq_self, aleph0_mul_eq, mk_list_eq_mk, SetTheory/Cardinal/Arithmetic.lean:42, 87, 734"
+    loc: "mul_eq_self, aleph0_mul_eq, mk_list_eq_mk, SetTheory/Cardinal/Arithmetic.lean:42, 87, 734; continuum_mul_self, SetTheory/Cardinal/Continuum.lean:132"
     checked: original
-    note: "출처는 선택 공리를 써서 모든 무한 기수 c 에서 c · c = c 를 증명하고(42), 거기서 무한한 α 의 원소의 유한한 목록 전체가 α 와 크기가 같다는 것을 얻는다(734). 이 항목은 |X × X| ≤ |X| 를 가정으로 두어 선택 공리를 쓰지 않는다. (2)는 mk_list_eq_mk 에 해당하고, 출처는 길이마다의 크기를 더해서, 이 항목은 유한열마다 부호를 재귀로 정해서 증명한다. 짝지을 수 있는 집합이라는 이름은 이 사이트에서 붙였다."
+    note: "출처는 선택 공리를 써서 모든 무한 기수 c 에서 c · c = c 를 증명하고(42), 거기서 무한한 α 의 원소의 유한한 목록 전체가 α 와 크기가 같다는 것을 얻는다(734). 이 항목은 |X × X| ≤ |X| 를 가정으로 두어 선택 공리를 쓰지 않는다. (5)의 𝒫(ℕ) 과 ℝ 은 continuum_mul_self 에 해당한다. (2)는 mk_list_eq_mk 에 해당하고, 출처는 길이마다의 크기를 더해서, 이 항목은 유한열마다 부호를 재귀로 정해서 증명한다. 짝지을 수 있는 집합이라는 이름은 이 사이트에서 붙였다."
+  - ref: open-logic-project-text
+    loc: "Pairing Functions and Codes 절과 An Alternative Pairing Function 절, content/sets-functions-relations/size-of-sets/pairing.tex:47–64; pairing-alt.tex:70–92"
+    checked: original
+    note: "출처는 A × B 에서 자연수로 가는 단사를 pairing function 이라 부르고, 자연수의 순서쌍 (n, m) 을 2^n (2m+1) 번째에 두는 보기를 든다. (5)의 ℕ 에 해당하고, 예시 '자연수의 유한열의 부호'의 π 는 1 부터 세는 자연수로 적은 같은 함수이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30
