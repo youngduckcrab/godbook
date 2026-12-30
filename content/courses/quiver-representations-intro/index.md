@@ -5,13 +5,11 @@ summary: 점과 화살표로 된 그림의 점마다 벡터공간을, 화살표�
 level: undergrad
 order: 90
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, complex-linear-algebra, modules-over-euclidean-domains, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-2, modules-2, noncommutative-algebra-intro]
+requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algebra, linear-algebra-3, polynomials-fields-and-galois, ring-theory-2, complex-linear-algebra, modules-over-euclidean-domains, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-2, modules-2, noncommutative-algebra-intro, lie-algebras-and-root-systems]
 status: in-progress
 planned_units:
-  - "경로 대수"
   - "직기약 표현과 크룰–슈미트 정리"
   - "사영·단사 표현과 Ext"
-  - "티츠 형식과 근"
   - "반사 함자"
   - "가브리엘 정리"
   - "크로네커 퀴버와 바코드"
