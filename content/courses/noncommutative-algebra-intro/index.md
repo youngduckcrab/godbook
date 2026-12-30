@@ -7,7 +7,6 @@ order: 83
 track: 대수
 requires: [quadratic-forms-and-hasse-minkowski, p-adic-numbers, number-theory-2, group-actions-and-sylow, field-theory-2, group-theory-2, complex-numbers, linear-algebra-3, ordinary-differential-equations, analytic-number-theory-intro, commutative-algebra-intro, set-theory-size-order-choice, representation-theory-of-finite-groups, language-of-math, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, linear-algebra-4, complex-linear-algebra, ring-theory-2, modules-over-euclidean-domains, matrix-groups-and-lie-algebras, model-theory-intro, modules-2]
 status: complete
-planned_units: []
 ---
 
 행렬의 환과 사원수의 환은 곱셈이 가환이 아닙니다. 이런 환은 얼마나 여러 가지일까요? 모든 비가환환을 늘어놓을 수는 없지만, 환을 자신 위의 가군으로 보았을 때 더 나눌 수 없는 조각들의 합이 된다면 답이 있습니다. 그런 환은 나눗셈환을 성분으로 하는 행렬환 몇 개의 직곱입니다. 이것이 아르틴–웨더번 정리이고, 이 강의는 이 정리를 증명한 다음 남는 두 물음을 다룹니다. 그렇게 나누어지지 않는 환에서는 무엇이 방해하는가, 그리고 나눗셈환에는 어떤 것이 있는가 하는 물음입니다.
