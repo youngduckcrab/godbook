@@ -1,7 +1,7 @@
 ---
 title: 이름 있는 추상화
 title_en: Named Abstraction
-aliases: [변수를 묶는 추상화, 변수에 대한 대입, 람다 x 점 M, 항등 조합자, 조합자 K, 조합자 S, named abstraction, substitution for a variable, abstraction over a variable, combinator K, combinator S]
+aliases: [변수를 묶는 추상화, 변수에 대한 대입, 람다 x 점 M, 항등 결합자, 결합자 K, 결합자 S, named abstraction, substitution for a variable, abstraction over a variable, combinator K, combinator S]
 kind: definition
 field: logic-foundations
 msc: ["03B40"]

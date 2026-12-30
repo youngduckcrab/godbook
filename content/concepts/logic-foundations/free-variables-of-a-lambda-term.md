@@ -1,7 +1,7 @@
 ---
 title: 람다 항의 자유 변수
 title_en: Free Variables of a Lambda Term
-aliases: [람다 항에 자유롭게 나오는 변수, 닫힌 람다 항, 조합자, free variable of a lambda term, closed lambda term, combinator]
+aliases: [람다 항에 자유롭게 나오는 변수, 닫힌 람다 항, 결합자, free variable of a lambda term, closed lambda term, combinator, 조합자]
 kind: definition
 field: logic-foundations
 msc: ["03B40"]
@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 이름 있는 항에서 FV(x) = {x}, FV(MN) = FV(M) ∪ FV(N), FV(λx.M) = FV(M) \\ {x} 로 정한다. 이 항목은 드브라윈 항에서 번호의 집합으로 정하므로 추상화의 경우가 다르다."
   - ref: open-logic-project-text
-    loc: "Free Variables 절, Definition def:fv, 닫힌 항과 조합자의 정의, Lemma lem:fv, content/lambda-calculus/syntax/free-variables.tex:55–106; Substitution 절, Theorem thm:notinfv, thm:infv, content/lambda-calculus/syntax/substitution.tex:63–66, 95–98"
+    loc: "Free Variables 절, Definition def:fv, 닫힌 항과 결합자의 정의, Lemma lem:fv, content/lambda-calculus/syntax/free-variables.tex:55–106; Substitution 절, Theorem thm:notinfv, thm:infv, content/lambda-calculus/syntax/substitution.tex:63–66, 95–98"
     checked: original
-    note: "출처의 lem:fv 는 자유 변수의 집합이 추상화와 적용의 경우에 어떻게 계산되는지를 말하고 증명을 연습문제로 둔다. 닫힌 항을 조합자라고도 부른다. thm:notinfv 와 thm:infv 는 이름 있는 변수에 항을 넣은 결과의 자유 변수를 계산하며, (3)은 드브라윈 항에서 그에 해당하는 사실이다."
+    note: "출처의 lem:fv 는 자유 변수의 집합이 추상화와 적용의 경우에 어떻게 계산되는지를 말하고 증명을 연습문제로 둔다. 닫힌 항을 결합자라고도 부른다. thm:notinfv 와 thm:infv 는 이름 있는 변수에 항을 넣은 결과의 자유 변수를 계산하며, (3)은 드브라윈 항에서 그에 해당하는 사실이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 출처 메모의 증명 순서와 다른 항목과 겹치는 별칭을 고쳤다."
 updated: 2026-12-30
