@@ -58,7 +58,7 @@
 - 유클리드 평면기하(`euclidean-geometry.md`)의 **몰리의 삼등분선 정리**(`morley-theorem`)는 이 강의가 싣지 않은 몰리 정리(범주성)와 다르다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 확장 공리 Ext_{m,n} 과 그 강의의 Ext_ε(N)(`first-ext-module`)은 다르다. 큰 ⋀ 은 이 강의에서 "모두 그리고", 그 강의에서 외거듭제곱이다.
 - 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: 그 강의의 **유형**(책의 type)은 람다 항에 붙이는 논리식이고 이 강의의 **타입**과 다르다. 두 낱말을 바꾸어 쓰지 않는다. 크립키 모형(`kripke-model`)의 ⊩ 는 구조에서의 참 ⊨ 이 아니다.
-- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **초등 확대**(`elementary-function-on-a-region`)와 초등함수의 "초등"은 대수적 원소·로그·지수를 유한 번 붙인다는 뜻이고, 이 강의의 초등 부분구조·초등 동치·초등 사슬(elementary)과 관계없다. 초등 부분구조를 거꾸로 말할 때 "초등 확대"라 쓰지 않는다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **초등 확대**(`elementary-function-on-a-region`)와 초등함수의 "초등"은 대수적 원소·로그·지수를 유한 번 붙인다는 뜻이고, 이 강의의 초등 부분구조·초등 동치·초등 사슬(elementary)과 관계없다. 이 강의의 출처 메모 몇 곳에 나오는 "초등 확대"(elementary extension)는 초등 부분구조를 거꾸로 말한 것이다.
 
 ## 증명되어 번호로 인용하는 것
 

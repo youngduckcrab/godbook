@@ -50,6 +50,7 @@
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 j_{X,Y} : H(X) → H(Y)(`nested-hartogs-sets`)는 서수를 옮기는 함수이고 여기의 영으로 넓히기 j_{Y,X} 와 다르다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 코사슬 복합체를 C(G, A)_p = C^{−p}(G, A) 로 보아 여기의 사슬 복합체의 언어로 쓴다(`group-cochain-complex` (3)). 그래서 Hⁿ = H_{−n} 이고, 연결 준동형 δⁿ 은 여기의 번호로 −n 에서의 것이다. 그 H_{−n} 은 군 호몰로지가 아니다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **지표합** I(M)(`poincare-hopf-theorem`)은 접벡터장으로 정한 수이고, 이 강의의 오일러 지표와 같다는 일반 정리는 없다. 사슬 사상 f_# 와 원소의 개수 #A 는 글자만 같다.
+- 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: 여과의 **지속 호몰로지**(`persistent-homology-of-a-filtration`)는 포함이 체 계수 호몰로지에 주는 사상의 열이고 그 강의에 있다.
 
 ## 증명되어 번호로 인용하는 것
 

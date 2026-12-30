@@ -27,6 +27,7 @@
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 u ⊗ v 와 A ⊗ B 는 ℂ^{X×Y} 의 원소와 그 위의 작용소이다. 이 강의의 텐서곱과는 `joint-register` (3)의 동형사상으로 잇는다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 그 강의의 M ⊗_R N, Sym²_R(M), ⋀²_R M 은 몫가군이고 이 강의의 V ⊗ W 는 쌍선형 범함수의 공간, Sym²V 와 ∧²V 는 V ⊗ V 의 부분공간이다. 잇는 진술은 `tensor-product-of-free-modules` (6), `symmetric-algebra-of-a-module` (8), `exterior-power-of-a-module` (8)에 있다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 쌍대유도 Coind_H^G(B)(`shapiro-lemma`)는 f(hx) = hf(x) 인 함수에 오른쪽에서 옮기는 작용을 준 것이고, 유도 표현 Ind_H^G W 는 f(xh) = σ(h)⁻¹f(x) 인 함수에 왼쪽에서 옮기는 작용을 준 것이다. 정규 p-여부분군에 관한 번사이드의 정리는 여기의 p^a q^b 정리와 다르다.
+- 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: 그 강의의 **쌍대표현**(`dual-quiver-representation`)은 반대 퀴버의 표현이고 여기의 쌍대 표현은 같은 군의 표현이다.
 
 ## 증명되어 번호로 인용하는 것
 
