@@ -14,6 +14,14 @@ sources:
     loc: "4.2절, 식 (4.11), (4.12)와 앞뒤의 문단 (p.76); 4.3절, 식 (4.22)와 뒤의 문단 (p.80); 3.1.3 소절의 진자의 위상 그림 설명 (p.64)"
     checked: original
     note: "출처는 퍼텐셜 에너지의 최소에 정지한 해가 안정한 평형 상태에 해당한다고 적고(p.76), 진자에서는 위상 그림으로 맨 아래 자리의 안정과 맨 위 자리의 불안정을 설명한다(p.64). 이 항목은 안정을 상미분방정식의 뜻으로 정하고 에너지의 보존만으로 증명하며, 극소가 엄격하지 않을 때와 자유도가 하나일 때와 다양체에 매인 운동까지 진술을 넓힌다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "6.7절 Newton's equation in one dimension, Theorem 6.16과 그 앞뒤의 문단 (p.204)"
+    checked: original
+    note: "출처는 변수가 하나일 때 에너지를 리아푸노프 함수로 써서 퍼텐셜 에너지의 극소가 안정임을 적고, 점근 안정일 수 없다는 것은 까닭을 묻는 말로 남긴다. Theorem 6.16은 극소라고만 적는다. 이 항목은 (2)의 (i)에서 엄격한 극소를 가정하고, (5)의 (i)에서 엄격하지 않은 극소가 불안정한 예를 든다."
+  - ref: trench-differential-equations-bvp
+    loc: "4.4절 Autonomous Second Order Equations, Stability and Instability Conditions 소절, book/chapters/04/4.4.tex:356–383; Exercise 4.4.23, 4.4.tex:744–778"
+    checked: original
+    note: "변수가 하나일 때 평형 자리의 양쪽 가까이에서 힘이 늘 평형 자리를 향하면 안정임을 에너지의 식으로 보이는 문제이다. 이 조건이면 (4)의 두 부등식이 성립한다. (4)는 힘의 부호가 거듭 바뀌는 경우까지 정하는 판정이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산과 수치 적분)와 지휘자의 확인을 거침"
 updated: 2026-12-30

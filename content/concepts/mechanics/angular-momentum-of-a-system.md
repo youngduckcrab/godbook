@@ -11,9 +11,13 @@ requires: [momentum-and-center-of-mass, newton-equation-of-motion, cross-product
 proof: full
 sources:
   - ref: brauner-analytical-mechanics
-    loc: "1.2.2 소절, 식 (1.28)과 그 앞뒤의 설명 (p.30); 1.3절, Example 1.3에 이어지는 예와 그 아래의 설명 (p.38); 2.1절, 식 (2.5), (2.6) (p.43)"
+    loc: "1.2.2 소절, 식 (1.28)과 그 앞뒤의 설명 (p.30); 1.3절, Example 1.3에 이어지는 예와 그 아래의 설명 (p.38); 2.1절, 식 (2.5)와 2.1.1 소절, 식 (2.6) (p.43)"
     checked: original
     note: "출처는 각운동량을 질량중심의 몫과 질량중심에 대한 몫으로 나누는 식 (1.28)을 적고, 외력이 없고 내력이 거리에만 따라 달라지면 각운동량이 보존된다고 증명 없이 말한다. 이 항목은 (1.28)을 (2)로 증명하고, 두 몫이 저마다 만족하는 식 (4)와 기준점을 바꾸는 식 (3)을 더하며, 보존의 조건을 내력의 방향에 대한 것(1)과 회전 불변에 대한 것(5)으로 나누어 증명한다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "8.3절 Hamiltonian mechanics, 연습문제 8.13 (p.242)"
+    checked: original
+    note: "거리에만 따라 달라지는 퍼텐셜에서 움직이는 질점 하나의 각운동량이 보존됨을 보이라는 문제이다. (5)의 (ii)에서 n = 1인 경우에 든다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 출처 메모 두 곳과 각속도의 이름, 설명 글의 일반 문장을 고쳤다."
 updated: 2026-12-30

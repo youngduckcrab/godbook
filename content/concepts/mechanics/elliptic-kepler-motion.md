@@ -14,6 +14,14 @@ sources:
     loc: "2.2.2 소절, 식 (2.27)–(2.36) (pp.50–53)"
     checked: original
     note: "출처는 쓸고 간 넓이로 주기의 식을 얻고, 타원과 바깥 원의 그림에서 이심근점이각과 케플러 방정식을 얻는다. 이 항목은 이심근점이각으로 적은 곡선이 방정식을 만족한다는 것을 직접 미분해 확인하고, 해의 유일성으로 다른 해가 없음을 보인다. 주기의 식은 이 곡선에서 읽고, 넓이의 식은 그 결과로 얻는다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "8.5절 The Kepler problem, 식 (8.97)과 케플러의 세 법칙 (p.249)"
+    checked: original
+    note: "출처는 가장 작은 거리에서 가장 큰 거리까지 시각을 거리로 적분해 주기를 얻는다. 이 값은 (4)의 주기의 식에 질량을 남겨 둔 것이다."
+  - ref: trench-differential-equations-bvp
+    loc: "6.4절 Motion Under a Central Force, Exercise 6.4.1, book/chapters/06/6.4.tex:250–270"
+    checked: original
+    note: "타원의 넓이와 Theorem 6.4.1에서 주기를 구하는 문제이다. 이 항목은 거꾸로 주기를 먼저 얻고 (5)의 넓이를 읽는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 수치 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

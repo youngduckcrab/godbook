@@ -14,6 +14,10 @@ sources:
     loc: "문제 2.8 (p.56)과 그 풀이 (p.242)"
     checked: original
     note: "출처의 문제는 고르게 퍼진 먼지구름이 스스로 끌려 모이는 시간을 묻고, 풀이는 직선 운동을 이심률이 1 인 타원의 절반으로 보아 케플러 제3법칙에서 (5)와 같은 식을 얻는다. 이 항목은 직선 운동의 식을 미분해 확인하고 거기에서 시간을 읽는다."
+  - ref: trench-differential-equations-bvp
+    loc: "4.3절 Elementary Mechanics, Escape Velocity 소절, book/chapters/04/4.3.tex:364–464; Exercise 4.3.20, 4.3.tex:644–651"
+    checked: original
+    note: "출처는 지구 중심에서의 거리의 제곱에 반비례하는 중력을 받아 곧장 올라가는 물체에서 속도를 높이의 함수로 풀어, 경계의 빠르기 이상이면 계속 올라가고 그보다 작으면 가장 높은 곳에 이른 뒤 떨어짐을 보인다. 예시 '달아나는 빠르기'와 같은 계산이다. Exercise 4.3.20은 떨어지지 않는 경우에 높이가 한없이 커짐을 보이는 문제이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 수치 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

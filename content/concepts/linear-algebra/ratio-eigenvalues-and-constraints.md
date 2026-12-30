@@ -13,7 +13,7 @@ sources:
   - ref: treil-linear-algebra-done-wrong
     loc: "7장 4절 Positive definite forms. Minimax characterization of eigenvalues and the Sylvester’s criterion of positivity, Theorem 4.3 (Minimax characterization of eigenvalues), pp.211–212 와 Corollary 4.4 (Intertwining of eigenvalues), pp.212–213"
     checked: original
-    note: "출처는 이차형식 하나와 보통의 길이에 대한 최대최소와, 마지막 행과 열을 지운 행렬의 끼임을 다룬다. 이 항목의 M = I 인 경우이고, 끼임은 그 가운데 m = n − 1 이고 부분공간이 마지막 좌표가 0 인 벡터 전체일 때이다. 이 항목은 양의 정부호인 M 으로 잰 비에서 진술하고, M 의 제곱근으로 변수를 바꾸어 보통의 경우로 옮긴다."
+    note: "출처는 이차형식 하나와 보통의 길이에 대한 최대최소와, 마지막 행과 열을 지운 행렬의 끼임을 다룬다. 이 항목의 M = I 인 경우이고, 끼임은 그 가운데 m = n − 1 이고 부분공간이 마지막 좌표가 0 인 벡터 전체일 때이다. 이 항목은 양의 정부호인 M 으로 잰 비에서 진술하고, M 의 제곱근으로 변수를 바꾸어 보통의 경우로 옮긴다. 출처는 고윳값을 큰 것부터 세고 이 항목은 작은 것부터 센다."
   - ref: brauner-analytical-mechanics
     loc: "4.3.1절 Normal Modes, 식 (4.25)–(4.29), p.81"
     checked: original

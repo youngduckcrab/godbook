@@ -14,6 +14,14 @@ sources:
     loc: "2.1.1 소절, 식 (2.7)–(2.12) (pp.43–45)"
     checked: original
     note: "출처는 거리의 방정식과 유효 퍼텐셜, 에너지의 식을 적고 그림으로 운동을 나눈다. 이 항목은 거리의 방정식의 해에서 운동을 되찾는 것과 최대 해의 정의역이 같다는 것을 더해 적고, 원운동의 안정성은 한 변수의 뉴턴 방정식의 정리를 써서 증명한다. 출처의 예는 만유인력과 조화진동자의 퍼텐셜이고, 이 항목의 (5)는 거듭제곱 꼴의 퍼텐셜이다."
+  - ref: chua-variational-principles
+    loc: "Hamilton's principle 절, The Lagrangian 소절의 중심력의 예 (원고 1055–1095행)"
+    checked: original
+    note: "출처는 운동이 평면에서 일어난다는 것을 쓰고 극좌표의 오일러–라그랑주 방정식에서 거리의 방정식과 유효 퍼텐셜을 얻는다. (1)의 거리의 방정식과 같고, 질량을 남겨 두었다."
+  - ref: trench-differential-equations-bvp
+    loc: "6.4절 Motion Under a Central Force, Exercise 6.4.6, book/chapters/06/6.4.tex:330–345"
+    checked: original
+    note: "거리의 세제곱에 반비례하는 힘을 받는 운동의 자취를 각운동량의 제곱이 힘의 상수보다 작을 때, 같을 때, 클 때로 나누어 구하는 문제이다. (5)의 (ii)와 같은 힘이고, 출처의 k 는 이 항목의 k 의 두 배이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 수치 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30
