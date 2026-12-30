@@ -1,10 +1,12 @@
 ---
 title: 유한군에 쓰기
-summary: 두 순환군의 직곱의 중심 확대를 세 값으로 모두 구하고, 위수가 소수의 세제곱인 군들이 그 안에 어떻게 나타나는지 센다. 이어 복소수의 곱셈군을 계수로 하는 2차 코호몰로지를 슈어 곱셈자로 정의하고, 사영 표현과 슈어 덮개를 그것으로 설명한다.
-concepts: [second-cohomology-of-a-product-of-two-cyclic-groups, extensions-of-order-p-cubed, schur-multiplier, projective-representation, schur-multiplier-with-two-generators, schur-cover]
+summary: 위수가 서로소인 확대가 갈라지는 까닭과, 갈라지는지를 실로우 부분군에서 알 수 있다는 가쉬츠의 정리를 코호몰로지로 보인다. 다음으로 두 순환군의 직곱의 중심 확대를 세 값으로 모두 구하고, 위수가 소수의 세제곱인 군들이 그 안에 어떻게 나타나는지 센다. 이어 복소수의 곱셈군을 계수로 하는 2차 코호몰로지를 슈어 곱셈자로 정의하고, 사영 표현과 슈어 덮개를 그것으로 설명한다.
+concepts: [coprime-cohomology-and-splitting, gaschutz-splitting-theorem, second-cohomology-of-a-product-of-two-cyclic-groups, extensions-of-order-p-cubed, schur-multiplier, projective-representation, schur-multiplier-with-two-generators, schur-cover]
 ---
 
-코호몰로지로 유한군을 실제로 계산해 봅니다. 첫 계산은 [[second-cohomology-of-a-product-of-two-cyclic-groups|두 순환군의 직곱의 2차 코호몰로지]]입니다. 두 생성원의 원상을 골라 거듭제곱 둘과 교환자 하나를 재면 중심 확대가 동치까지 정해지고, 세 값에서 인자계를 되찾는 식도 있습니다. 순환군 하나일 때와 달라지는 것은 교환자의 값이 생긴다는 점입니다.
+코호몰로지로 유한군을 실제로 다루어 봅니다. 먼저 확대가 언제 갈라지는지 봅니다. [[coprime-cohomology-and-splitting|위수가 서로소인 확대의 갈라짐]]의 결론은 군론에서 대표계의 차이로 이미 얻은 것입니다. 여기서는 그 까닭을 봅니다. 두 위수가 서로소이면 $1$차와 $2$차 코호몰로지가 모두 사라지고, $2$차가 없어서 갈라지며 $1$차가 없어서 여부분군이 모두 켤레입니다. 앞에서 쓴 대표계의 차이도 교차 준동형이었다는 것을 확인합니다. 서로소가 아닐 때 쓸 수 있는 것이 [[gaschutz-splitting-theorem|가쉬츠의 정리]]입니다. 아벨군인 정규 $p$-부분군이 여부분군을 갖는지는 실로우 $p$-부분군 하나만 보면 알 수 있습니다. 이런 확대의 류는 실로우 부분군으로 제한해도 잃는 것이 없기 때문입니다.
+
+갈라지지 않는 확대까지 모두 세려면 코호몰로지 군을 계산해야 합니다. 첫 계산은 [[second-cohomology-of-a-product-of-two-cyclic-groups|두 순환군의 직곱의 2차 코호몰로지]]입니다. 두 생성원의 원상을 골라 거듭제곱 둘과 교환자 하나를 재면 중심 확대가 동치까지 정해지고, 세 값에서 인자계를 되찾는 식도 있습니다. 순환군 하나일 때와 달라지는 것은 교환자의 값이 생긴다는 점입니다.
 
 이 결과를 소수 $p$에 대한 $\mathbb{Z}_p \times \mathbb{Z}_p$와 핵 $\mathbb{Z}_p$에 쓰면 [[extensions-of-order-p-cubed|ℤ_p × ℤ_p 의 ℤ_p 에 의한 중심 확대]]를 모두 얻습니다. 류는 $p^3$개이지만 가운데 군은 네 가지뿐입니다. 세 값을 읽어 어느 군인지 바로 알 수 있고, 군마다 류가 몇 개인지도 셀 수 있습니다. $p = 2$일 때와 $p$가 홀수일 때 표의 모양이 다른 까닭은 $p$제곱을 계산할 때 $p = 2$에서만 교환자가 남기 때문입니다.
 

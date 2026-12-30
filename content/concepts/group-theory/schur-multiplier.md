@@ -7,7 +7,7 @@ field: group-theory
 msc: ["20J06", "20C25"]
 level: undergrad
 summary: 유한군이 0 이 아닌 복소수의 곱셈군에 자명하게 작용할 때의 2차 코호몰로지를 슈어 곱셈자라 한다. 류마다 1 의 거듭제곱근만을 값으로 갖는 코사이클이 있고, 그래서 슈어 곱셈자는 유한군이다. 순환군에서는 원소가 하나뿐이다.
-requires: [group, complex-field, g-module, cohomology-groups-of-a-group, low-degree-cocycles, roots-of-unity, order-of-an-element, cyclic-subgroup, group-isomorphism, group-order-annihilates-cohomology, nth-roots-of-complex-numbers, choice-function, number-of-functions, image-of-finite-set, extensions-of-a-finite-cyclic-group, induced-maps-in-group-cohomology, second-cohomology-of-a-product-of-two-cyclic-groups]
+requires: [group, complex-field, g-module, cohomology-groups-of-a-group, low-degree-cocycles, roots-of-unity, order-of-an-element, cyclic-subgroup, group-isomorphism, group-order-annihilates-cohomology, nth-roots-of-complex-numbers, choice-function, number-of-functions, image-of-finite-set, extensions-of-a-finite-cyclic-group, induced-maps-in-group-cohomology, second-cohomology-of-a-product-of-two-cyclic-groups, prime-number, sylow-subgroup, restriction-and-inflation, restriction-to-sylow-subgroups]
 proof: full
 sources:
   - ref: hatui-singla-projective-representations
@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 H²(G, ℂ^×) 를 G 의 Schur multiplier 라 부른다. (1), (2), (3)은 Theorem 3.1.2 의 (1), (3), (4)에 해당한다. (4)를 출처는 순환군의 사영 표현의 스칼라를 고쳐 표현으로 만드는 방법으로 보이고, 이 항목은 순환군의 2차 코호몰로지의 계산으로 보인다."
 status: reviewed
-review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
+review_note: "2026-12-30 자기 검토와 지휘자의 확인. 실로우 부분군으로의 제한 (6)을 더하고 다시 확인했다. 독립 검토 없음"
 updated: 2026-12-30
 added: 2026-12-30
 ---
@@ -47,6 +47,14 @@ $$
 3. (유한군) $H^2(G, \mathbb{C}^{\times})$는 유한 아벨군이다.
 4. (순환군) $G$가 [[cyclic-subgroup|순환군]]이면 $H^2(G, \mathbb{C}^{\times}) = \{1\}$이다.
 5. (동형인 군) $\varphi : G' \to G$가 유한군 사이의 [[group-isomorphism|동형사상]]이면, $[f]$를 $(x, y)$에서의 값이 $f(\varphi(x), \varphi(y))$인 코사이클의 류로 보내는 함수는 $H^2(G, \mathbb{C}^{\times})$에서 $H^2(G', \mathbb{C}^{\times})$로의 동형사상이다.
+6. (실로우 부분군) $p$가 [[prime-number|소수]]이고 $P$가 $G$의 [[sylow-subgroup|실로우 p-부분군]]이라 하자. [[restriction-and-inflation|제한 사상]] $\operatorname{res}_P^G : H^2(G, \mathbb{C}^{\times}) \to H^2(P, \mathbb{C}^{\times})$는 $H^2(G, \mathbb{C}^{\times})$의 부분군
+   $$
+   \begin{aligned}
+   \{&\xi \in H^2(G, \mathbb{C}^{\times}) : \\
+   &\ \xi^{p^k} = 1 \text{인 } k \ge 0 \text{이 있다}\}
+   \end{aligned}
+   $$
+   위에서 단사이다. 여기서 $k$는 정수이다.
 :::
 
 :::english
@@ -76,6 +84,14 @@ When an entry in additive notation is cited, its $0$, $a + b$, $-a$, $q \cdot a$
 3. (Finiteness) $H^2(G, \mathbb{C}^{\times})$ is a finite abelian group.
 4. (Cyclic groups) If $G$ is cyclic, then $H^2(G, \mathbb{C}^{\times}) = \{1\}$.
 5. (Isomorphic groups) If $\varphi : G' \to G$ is an isomorphism of finite groups, then sending $[f]$ to the class of the cocycle whose value at $(x, y)$ is $f(\varphi(x), \varphi(y))$ is an isomorphism from $H^2(G, \mathbb{C}^{\times})$ to $H^2(G', \mathbb{C}^{\times})$.
+6. (Sylow subgroups) Let $p$ be a prime number and $P$ a Sylow $p$-subgroup of $G$. The restriction map $\operatorname{res}_P^G : H^2(G, \mathbb{C}^{\times}) \to H^2(P, \mathbb{C}^{\times})$ is injective on the subgroup
+   $$
+   \begin{aligned}
+   \{&\xi \in H^2(G, \mathbb{C}^{\times}) : \\
+   &\ \xi^{p^k} = 1 \text{ for some } k \ge 0\}
+   \end{aligned}
+   $$
+   of $H^2(G, \mathbb{C}^{\times})$. Here $k$ is an integer.
 :::
 
 ## 직관
@@ -110,6 +126,8 @@ $t = f_1(e, e) \in \mu_n$이라 하고 $f(x, y) = f_1(x, y)\,t^{-1}$로 두자. 
 **(4)** $n = |G|$라 하자. [[extensions-of-a-finite-cyclic-group|유한 순환군의 확대]]의 (6)을 곱 표기로 읽으면 $H^2(G, \mathbb{C}^{\times})$는 $\mathbb{C}^{\times}$를 $\{z^n : z \in \mathbb{C}^{\times}\}$로 나눈 몫군과 동형이다. 복소수의 n제곱근의 (3)에 의해 이 부분군은 $\mathbb{C}^{\times}$ 전체이다.
 
 **(5)** 작용이 자명하므로 $(\varphi, i_{\mathbb{C}^{\times}})$는 [[induced-maps-in-group-cohomology|군 코호몰로지의 유도 사상]]의 맞는 쌍이고, 두 함수가 모두 전단사이므로 그 항목의 (4)이다.
+
+**(6)** [[restriction-to-sylow-subgroups|실로우 부분군으로의 제한]]의 (1)을 $n = 2$, $A = \mathbb{C}^{\times}$에 쓰고 곱 표기로 읽은 것이다. $\mathbb{C}^{\times}$는 유한집합이 아니지만 그 항목은 계수가 유한집합일 것을 요구하지 않는다.
 :::
 
 ## 예시와 반례
