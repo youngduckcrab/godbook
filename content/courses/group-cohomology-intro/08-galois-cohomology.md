@@ -1,7 +1,7 @@
 ---
 title: 갈루아 코호몰로지
-summary: 체의 자기동형의 유한군이 체의 곱셈군과 덧셈군에 작용할 때의 코호몰로지를 다룬다. 자기동형의 독립성에서 힐베르트의 정리 90 을 곱셈과 덧셈의 두 꼴로 증명하고, n제곱근을 붙인 확대를 쿠머 대응으로 분류한다.
-concepts: [independence-of-field-automorphisms, hilbert-theorem-90, additive-hilbert-theorem-90, cyclic-kummer-extensions, kummer-correspondence]
+summary: 체의 자기동형의 유한군이 체의 곱셈군과 덧셈군에 작용할 때의 코호몰로지를 다룬다. 자기동형의 독립성에서 힐베르트의 정리 90 을 곱셈과 덧셈의 두 꼴로 증명하고, n제곱근을 붙인 확대를 쿠머 대응으로 분류한다. 2-코사이클로 교차곱 대수를 만들어, 곱셈군의 2차 코호몰로지가 브라우어 군의 부분군임을 증명한다.
+concepts: [independence-of-field-automorphisms, hilbert-theorem-90, additive-hilbert-theorem-90, cyclic-kummer-extensions, kummer-correspondence, crossed-product-algebra, crossed-products-and-factor-sets, relative-brauer-group-as-second-cohomology, cyclic-algebras]
 ---
 
 이 단원의 군은 체 $L$의 자기동형으로 이루어진 유한군 $G$이고, 가군은 $L$의 덧셈군과 곱셈군 $L^{\times}$입니다. $G$의 모든 원소가 고정하는 원소의 체를 $k$로 씁니다. [[independence-of-field-automorphisms|체의 자기동형의 독립성과 고정체 위의 차수]]에서 이 설정을 정하고, 서로 다른 자기동형은 $L$ 위에서 일차독립이라는 것을 증명합니다. $k$ 위에서 $L$의 차수가 $|G|$라는 것과 대각합이 $1$인 원소가 있다는 것이 여기서 나오고, 뒤의 두 정리는 여기에 기댑니다.
@@ -9,3 +9,7 @@ concepts: [independence-of-field-automorphisms, hilbert-theorem-90, additive-hil
 [[hilbert-theorem-90|힐베르트의 정리 90]]은 $H^1(G, L^{\times})$의 원소가 하나뿐이라는 정리입니다. 2단원에서 순환군의 $H^1$을 노름의 핵으로 적었으므로, 순환군에서는 노름이 $1$인 원소가 모두 $\sigma(y)/y$ 꼴이라는 말이 됩니다. $x^2 + y^2 = 1$의 유리수 해를 모두 구하는 데 바로 쓸 수 있습니다. [[additive-hilbert-theorem-90|덧셈군의 힐베르트의 정리 90]]은 덧셈군에서는 $1$차부터 모든 차수의 코호몰로지가 사라진다고 말합니다. $|G|$로 나누는 평균 대신 대각합이 $1$인 원소를 무게로 쓰므로 표수가 $|G|$를 나누어도 됩니다.
 
 두 정리는 체의 확대를 구체적인 방정식으로 적는 데 쓰입니다. [[cyclic-kummer-extensions|순환 쿠머 확대]]에서는 $k$에 위수가 $n$인 $1$의 거듭제곱근이 있을 때, $G$가 위수 $n$의 순환군인 확대는 한 원소의 $n$제곱근을 붙인 것임을 봅니다. [[kummer-correspondence|쿠머 대응]]은 $n$제곱근을 여러 개 붙이는 경우를 다룹니다. 이런 확대는 $k^{\times}/(k^{\times})^n$의 유한 부분군과 대응하고, 자기동형군은 그 부분군에서 $1$의 $n$제곱근의 군으로 가는 준동형 전체의 군입니다. $k$의 표수가 $n$을 나누면 $k$에 위수가 $n$인 원소가 없으므로 이 방법을 쓸 수 없는데, 차수와 표수가 같은 소수 $p$인 경우는 덧셈군의 정리가 $X^p - X - a$의 꼴로 답을 줍니다.
+
+$1$차가 사라진다면 $L^{\times}$의 $2$차 코호몰로지는 무엇을 재고 있을까요? 답은 대수입니다. [[crossed-product-algebra|교차곱 대수]]는 $2$-코사이클 $f$로 만든, $L$과 $G$를 함께 담은 비가환 대수입니다. 곱셈의 결합법칙이 $2$-코사이클 조건과 같은 말이고, 만들어진 것은 언제나 $k$ 위의 중심 단순 대수입니다. [[crossed-products-and-factor-sets|교차곱과 인자계]]에서는 두 교차곱이 동형인 것이 코호몰로지류가 같은 것임을, 그리고 $L$을 알맞은 크기로 포함하는 중심 단순 대수가 모두 교차곱임을 스콜렘–뇌터 정리로 증명합니다. $2$차 코호몰로지로 군의 확대를 가려낸 3단원과 같은 방식이고, 단면을 고르던 자리에 $L$을 $\sigma$로 움직이는 원소를 고릅니다.
+
+[[relative-brauer-group-as-second-cohomology|2차 코호몰로지와 브라우어 군]]은 이 대응이 곱셈까지 지킨다는 정리입니다. 코사이클의 곱이 대수의 텐서곱에 대응하므로, $H^2(G, L^{\times})$은 $L$이 분해하는 대수의 류로 이루어진 브라우어 군의 부분군과 같습니다. 따라서 그런 류는 모두 $|G|$제곱하면 $1$입니다. [[cyclic-algebras|순환 대수]]에서 $G$를 순환군으로 잡으면 이 군은 $k^{\times}$을 노름의 상으로 나눈 군이 됩니다. $a$가 노름인지 묻는 것과 대수가 행렬환인지 묻는 것이 같은 물음이 되고, 사원수 대수가 행렬환일 조건이 그 특별한 경우로 다시 나옵니다. 유한체에서는 힐베르트의 정리 90과 5단원의 원소 세기로 노름이 전사임을 얻습니다.
