@@ -7,7 +7,7 @@ field: low-dimensional-topology
 msc: ["57R25", "55M25", "53A07"]
 level: undergrad
 summary: "ℝⁿ 안의 콤팩트 초곡면의 점을 그 점의 단위 법벡터로 보내는 사상을 가우스 사상이라 한다. 초곡면의 차원이 짝수이면 지표합은 가우스 사상의 차수의 두 배이고, 홀수이면 0 이다. 한 방향 a 를 접공간에 사영한 접벡터장의 영점이 법벡터가 a 이거나 −a 인 점이라는 것에서 나온다."
-requires: [oriented-manifold, brouwer-degree, poincare-hopf-theorem, tangent-vector-field-on-a-manifold, compact-space, unit-sphere-in-rn, boundary-orientation, sphere-is-simply-connected, smooth-manifold-examples, determinant-and-trace-of-linear-map, orientation-of-a-vector-space, differentiation-rules-in-rn, sard-theorem-for-manifolds, regular-value-of-a-smooth-map, brouwer-degree-examples]
+requires: [oriented-manifold, brouwer-degree, poincare-hopf-theorem, tangent-vector-field-on-a-manifold, compact-space, unit-sphere-in-rn, boundary-orientation, sphere-is-simply-connected, smooth-manifold-examples, determinant-and-trace-of-linear-map, orientation-of-a-vector-space, differentiation-rules-in-rn, sard-theorem-for-manifolds, regular-value-of-a-smooth-map, brouwer-degree-examples, components-of-a-manifold, jordan-brouwer-separation-theorem]
 proof: full
 sources:
   - ref: benedetti-differential-topology
@@ -132,5 +132,5 @@ $n = 2$이고 $M = \mathbb{S}^1$이라 합시다. 바깥쪽 법벡터 $\nu(x) = 
 :::
 
 :::check[$\mathbb{R}^3$ 안의 콤팩트 곡면 $M$의 지표합이 $3$일 수 있는가?]
-없습니다. (4)의 (i)에 의해 $I(M)$은 짝수입니다. 콤팩트 곡면에는 늘 연속 단위 법벡터장이 있으므로 이 결론에는 $\nu$에 대한 가정이 필요하지 않습니다.
+없습니다. (4)의 (i)에 의해 $I(M)$은 짝수입니다. 이 결론에는 $\nu$가 주어졌다는 가정이 필요하지 않습니다. $M$의 연결 성분은 유한 개이고 각각 $M$에서 열린집합인 콤팩트 연결 곡면이며([[components-of-a-manifold|다양체의 연결 성분]]의 (2)와 (3)), 성분마다 바깥쪽 단위 법벡터가 매끄럽게 정해지므로([[jordan-brouwer-separation-theorem|매끄러운 초곡면의 조르당–브라우어 분리 정리]]의 (4)) 이것들을 합치면 $M$의 연속 단위 법벡터장이 됩니다.
 :::

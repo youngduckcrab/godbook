@@ -7,8 +7,6 @@ order: 88
 track: 해석
 requires: [linear-algebra-4, language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, topology-intro, topology-2, metric-spaces-and-completeness, riemann-integral, series-and-power-series, improper-integrals, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, ordinary-differential-equations, combinatorics-and-graphs, lebesgue-integration, homotopy-and-fundamental-group, differential-geometry-of-curves, differential-geometry-of-surfaces, simplicial-homology, simplicial-homology-2, matrix-groups-and-lie-algebras, convexity-and-linear-programming]
 status: in-progress
-planned_units:
-  - 모스 함수
 ---
 
 곡선과 곡면에서는 미분으로 모양을 재었습니다. 미분위상은 미분을 쓰되 길이나 굽은 정도는 묻지 않고, 매끄럽게 구부려도 변하지 않는 것만 묻습니다. 원을 원으로 매끄럽게 옮길 때 역상의 점의 개수에서 변하지 않는 것이 무엇인지, 구면에 $0$이 되지 않는 접벡터장이 있는지 같은 물음이 그런 것입니다.
