@@ -33,6 +33,7 @@
 - 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: e 의 연분수의 세 적분 A_n, B_n, C_n(`integrals-for-continued-fraction-of-e`)의 A_n 은 교대군이 아니라 실수이고, 그 항목과 인용하는 곳에서만 쓴다. "G와 함께 움직인다"(함수의 성질)는 G-불변(부분집합의 성질)과 다르다.
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)과 겹치는 것: 순환형을 수의 분할 λ(σ)로 적고 켤레류의 크기를 z_λ 로 센다(`partitions-and-cycle-types`, `conjugacy-class-size-in-symmetric-group`). 행 안정자 R_t·열 안정자 C_t 는 작용의 안정자이기도 하고, **대합**은 그 강의에서 항등치환을 넣는다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **안정자 부호**(`stabilizer-code`)의 S 는 파울리 군의 부분군이고 작용의 안정자 G_x 의 표기를 쓰지 않는다. 그 강의의 N(S) 는 S 의 원소 모두와 교환하는 원소 전체이고, 정규화 부분군과 같다는 것은 `stabilizer-code-error-correction` (1)에 있다. supp(E) 는 비트열의 자리의 집합이다.
+- 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: **여부분군의 켤레류**(`crossed-homomorphisms-and-complements`)는 부분군들의 집합 {xKx⁻¹} 이고 원소의 켤레류 cl(a) 와 다르다. G 가 가군 A 에 작용할 때의 불변원은 A^G 로 쓰고, g_* 는 부분군의 켤레 H → gHg⁻¹ 이 코호몰로지에 주는 사상이다.
 
 ## 증명되어 번호로 인용하는 것
 

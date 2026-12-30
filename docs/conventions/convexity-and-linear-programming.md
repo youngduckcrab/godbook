@@ -41,6 +41,7 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: **다포체**(`polytope`)는 공집합이 아닌 유계 다면체이고, 그 강의에서는 차원이 0 인 면을 **꼭짓점**이라 하며 극점과 같다(`faces-by-active-inequalities` (5)). 등호의 번호 I(x) 를 집합에 대한 I(X) 로 넓혔다. 다포체의 면의 이론과 극쌍대는 이제 그 강의에 있다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **놀이**(`two-player-game-strategies`)는 두 사람이 한편이고 성공 확률이 하나인 것이라 행렬 게임(`matrix-game`)이 아니다.
 - 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: **최소최대 추정량**(`bayes-and-minimax-estimators`)은 최대 위험이 가장 작은 추정량이고, 행렬 게임의 최소최대 정리를 쓰지 않는다.
+- 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: **강한 분리 조건**(`strongly-separated-attractors`)은 끌개의 조각들이 서로소라는 것이고 볼록집합의 엄격한 분리(`strict-separation-theorem`. 별칭 "강한 분리")와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

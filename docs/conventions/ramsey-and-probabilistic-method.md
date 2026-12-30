@@ -65,6 +65,7 @@
 - 유클리드 평면기하(`euclidean-geometry.md`)와 겹치는 것: 그 강의의 **볼록 사각형**(`convex-quadrilateral`)은 순서 있는 네 점이고 차례로 도는 방향이 같다는 조건이 있다. 이 강의의 **볼록 위치**는 순서 없는 집합의 말이다. **닮은 복사** p + λS 는 회전을 넣지 않으므로 평면의 닮음사상의 상과 다르다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 격자점은 두 강의에서 같은 뜻(ℤ^d 의 점)이다. **볼록다각형**(`polytopes-in-the-plane`)은 2차원 다포체이고 볼록 위치에 있는 점의 집합이 아니다. 벽을 피하는 점(`point-in-general-position`)은 일반 위치의 점의 집합과 다르다.
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 안정집합, 서로 인접한 꼭짓점의 집합, 여그래프는 이 강의의 것을 그대로 쓴다. 그 강의의 유향그래프는 토너먼트가 아니어도 되고 고리와 양쪽 화살표를 허락한다.
+- 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 **완전집합**(`bernstein-set`)은 고립점이 없고 공집합이 아닌 닫힌집합이다. `infinite-ramsey-theorem` 의 j_X 는 그 강의의 j_{X,Y} 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

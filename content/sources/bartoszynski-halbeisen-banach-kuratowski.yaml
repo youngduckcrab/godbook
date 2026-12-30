@@ -1,0 +1,9 @@
+type: paper
+authors: [Tomek Bartoszyński, Lorenz Halbeisen]
+title: "On a theorem of Banach and Kuratowski and K-Lusin sets"
+edition: "arXiv:math/0107165v1 (2001-07-23)"
+year: 2001
+url: https://arxiv.org/abs/math/0107165
+access: open
+license: "arXiv assumed-1991-2003 (arXiv 의 배포 허락 표시)"
+note: "인쇄 쪽 = PDF 쪽. 이 사이트는 서문(p.1–2)의 서술, 곧 모든 부분집합에서 정해지고 한 점에서 0 인 유한 측도에 관한 바나흐–쿠라토프스키의 문제와 울람의 정리만 쓴다. K-루진 집합과 무모순성 결과는 다루지 않는다. sha256: 14e762de2eff11c21cc26f0c8a6367907497f064fc6e6cfbbe67f26899fb417f."

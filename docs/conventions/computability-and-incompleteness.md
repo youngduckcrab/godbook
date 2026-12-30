@@ -36,6 +36,7 @@
 - 게임이론 입문(`game-theory-intro.md`)의 협조 게임 w 를 책들이 **특성함수**라 부르지만 이 강의의 특성함수 χ_R, χ_A 와 다르다. Uni(A)(봉우리가 하나인 선호)와 보편 함수 Univ_k 도 다르다.
 - 오토마타와 형식언어(`automata-and-formal-languages.md`)의 "계산 기록"은 계수기 기계의 배치를 이어 적은 단어이고 T 관계의 기록(수)과 다르다. 부분 재귀 함수를 계수기 기계로 계산하는 것은 그 강의 `counter-machines-compute-partial-recursive-functions` 에 있다.
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 부분 재귀 함수가 튜링 기계로 계산되는 부분함수와 같다는 것은 그 강의 `turing-machines-and-partial-recursive-functions` (2)에서 증명된다. "계산 가능"의 정의는 그대로 재귀 함수이다. 언어의 모임 𝖯 는 산세리프이고 부분 재귀 함수의 모임 \operatorname{P} 와 다르다. 그 강의의 **증명서**는 계산 가능 열거 집합의 증인과 다르다.
+- 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 pred_E(x)(`well-founded-relation`)는 E-앞 원소의 집합이고 여기의 pred 는 앞 수 함수이다. **정상집합**(`stationary-set`)은 정지 집합과 관계없다.
 
 ## 증명되어 번호로 인용하는 것
 

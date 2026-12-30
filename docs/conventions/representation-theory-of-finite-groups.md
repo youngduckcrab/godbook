@@ -46,6 +46,7 @@
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)과 겹치는 것: **슈어 다항식**(`schur-polynomial`)은 슈어 보조정리와 다르다. 준동형 φ 로 표현을 끌어올리는 것을 그 강의는 φ^*V 로 쓴다. "영 부분군"·"영 그림"의 영은 사람 이름(Young)이고 영표현·영공간과 다르다. ⟨v, w⟩(M^α 의 불변 내적)과 류함수 내적 ⟨f₁, f₂⟩_G 를 아래첨자로 가른다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **얽힌 상태벡터**(entangled)는 얽힘 사상(intertwining map)과 관계가 없고, 밀도작용소 ρ 는 표현이 아니다.
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 Av_n f, Av_n^U f, Av_∞ f(`measure-preserving-map`, `averages-of-a-contraction`, `birkhoff-theorem-for-simple-functions`)는 반복 T^k 나 U^k 에 걸친 시간 평균과 그 극한이고, 군의 원소 전체에 걸친 평균 Av(T)(`averaging-over-a-group`)와 다르다. 그쪽에는 늘 아래 첨자가 있다.
+- 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: **사영 표현**(`projective-representation`)은 스칼라배까지만 준동형이라 표현이 아닐 수 있고, **사영 동치**는 표현의 동치보다 약하다. **슈어 곱셈자**·**슈어 덮개**는 슈어 보조정리와 다른 것이다.
 
 ## 증명되어 번호로 인용하는 것
 

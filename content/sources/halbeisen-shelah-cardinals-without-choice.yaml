@@ -1,0 +1,9 @@
+type: paper
+authors: [Lorenz Halbeisen, Saharon Shelah]
+title: "Relations between some cardinals in the absence of the Axiom of Choice"
+edition: "arXiv:math/0010268v1 (2000-10-27)"
+year: 2000
+url: https://arxiv.org/abs/math/0010268
+access: open
+license: "arXiv 의 1991–2003 년 제출물에 대한 가정 허락(assumed-1991-2003)"
+note: "인쇄 쪽 = PDF 쪽(2쪽부터 쪽 번호가 있다). 이 사이트는 4절(p.5–6)만 쓴다. 선택 공리와 동치인 기수의 관계들을 타르스키의 1924년 결과로 적고, m + ℵ(m) = m · ℵ(m) 이면 m < ℵ(m) 이라는 관계로 선택 공리를 끌어내는 길을 적는다. sha256: 8a2b2b1f6661b3253fcd7b4a06c2dbb7237ae5fb8afdf2caa5b05a43fdd8a6d9."

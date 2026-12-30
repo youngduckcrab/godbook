@@ -1,0 +1,10 @@
+type: paper
+authors: [Jeffrey C. Lagarias]
+title: "The Takagi Function and Its Properties"
+edition: "arXiv:1112.4205v2"
+year: 2012
+url: https://arxiv.org/abs/1112.4205
+arxiv: "1112.4205"
+access: open
+license: arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)
+note: "32쪽. 인쇄 쪽 = PDF 쪽. 1절의 정의(1쪽), Theorem 8.1(15쪽), 11절(19–20쪽)을 쓴다. sha256: 31ae99005d7bc888e6ee5aea85537eb413ba5ca5fbdb9d4346fc72bae7ef8851"

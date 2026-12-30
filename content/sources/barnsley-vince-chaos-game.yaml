@@ -1,0 +1,10 @@
+type: paper
+authors: [Michael F. Barnsley, Andrew Vince]
+title: "The Chaos Game on a General Iterated Function System"
+edition: "arXiv:1005.0322v1"
+year: 2010
+url: https://arxiv.org/abs/1005.0322
+arxiv: "1005.0322"
+access: open
+license: arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)
+note: "18쪽. 인쇄 쪽 = PDF 쪽. 2절의 하우스도르프 거리와 끌개(4–6쪽), Theorem 3과 그 증명(10–13쪽)을 쓴다. sha256: 46b38bc7a30d7eed911b30888d31b15456c7f84c23a842a72d486d2e6910f9b5"

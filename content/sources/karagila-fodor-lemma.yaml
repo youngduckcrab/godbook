@@ -1,0 +1,9 @@
+type: paper
+authors: [Asaf Karagila]
+title: "Fodor's lemma can fail everywhere"
+edition: "arXiv:1610.03985v3 (2017-05-31)"
+year: 2017
+url: https://arxiv.org/abs/1610.03985
+access: open
+license: "arXiv nonexclusive-distrib 1.0 (arXiv 의 배포 허락 표시)"
+note: "10쪽. 인쇄 쪽 = PDF 쪽. 3절(p.3–4)이 선택 공리 없이 포도르 보조정리를 따진다. Theorem 3.1(p.3): 닫힌 비유계 집합의 열이 주어지면 교집합과 대각 교집합이 닫힌 비유계이다. Definition 3.2 와 Theorem 3.3(p.3–4): 포도르의 성질과 필터의 완비성·대각 교집합에 대한 닫힘의 동치. Theorem 3.4(p.4): AC_µ 가정에서 성립. 위치는 번호와 쪽으로 적는다. sha256: 21fd27991a697701e1e95d3e18459009690329244b16406836220815bc6af473."

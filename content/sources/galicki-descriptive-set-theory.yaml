@@ -1,0 +1,9 @@
+type: paper
+authors: [Alex Galicki]
+title: "Aspects of Classical Descriptive Set Theory"
+edition: "arXiv:1308.6318v1 (2013-08-28)"
+year: 2013
+url: https://arxiv.org/abs/1308.6318
+access: open
+license: "arXiv nonexclusive-distrib 1.0 (arXiv 의 배포 허락 표시)"
+note: "인쇄 쪽 = PDF 쪽. 이 사이트는 1절의 베른슈타인 집합의 정의와 구성(p.5), 르베그 가측이 아니라는 Example 1.2.15 만 쓴다. 출처는 선택 공리를 쓴다. sha256: 09c7711017d34f3a07e1eff2a6c50929fc4d87b1287c51c89f3d04385bf82d43."

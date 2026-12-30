@@ -1,0 +1,9 @@
+type: web
+authors: [The Mathematical Components team]
+title: "Mathematical Components — solvable/finmodule.v"
+edition: "GitHub 저장소 math-comp/math-comp 의 커밋 ea0caae248525bf8a0f7be9d96fc46c9469cea08 의 Rocq(Coq) 원본"
+year: 2026
+url: https://github.com/math-comp/math-comp
+access: open
+license: "CeCILL-B (파일 머리의 허락 문구)"
+note: "아벨군인 정규부분군을 가군으로 보는 형식 증명의 원본 파일이다. 가쉬츠의 정리와 이행 준동형이 있다. 파일 머리에는 저작권자가 Microsoft Corporation and Inria 로 적혀 있다. 같은 커밋의 다른 두 파일은 출처 항목 mathcomp-solvable 에 있다. 쪽 번호가 없으므로 위치는 '정리 이름, 파일 이름:줄'로 적는다. sha256: finmodule.v cd9e52d196238d299c11b95f021246d263211e07abee7008216117e2ab6f63ae."

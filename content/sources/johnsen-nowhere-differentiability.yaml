@@ -1,0 +1,10 @@
+type: paper
+authors: [Jon Johnsen]
+title: "Simple proofs of nowhere-differentiability for Weierstrass's function and cases of slow growth"
+edition: "arXiv:1610.06354v1"
+year: 2016
+url: https://arxiv.org/abs/1610.06354
+arxiv: "1610.06354"
+access: open
+license: arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)
+note: "16쪽. 인쇄 쪽 = PDF 쪽. 1절의 하디의 정리(1쪽)와 그 증명(3–4쪽)을 쓴다. sha256: 8095ba1060def3687076591002017f1b6d83b26812bf8c6829143a736b04ca87"

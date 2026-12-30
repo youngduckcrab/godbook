@@ -45,6 +45,7 @@
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)과 겹치는 것: 그 강의의 7단원이 이 강의의 대칭다항식과 𝔢_k 를 쓴다(s_{(1ⁿ)} = 𝔢_n). 지수 벡터와 합성열은 같은 자료이고, |λ| 는 항의 합이다. ν ≺ λ(가로 띠를 줄인 기호)는 단항식 순서가 아니다. 게임이론 입문(`game-theory-intro.md`)의 𝐮_T 는 𝐮_k 와 다르다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: P_J 는 그 강의에서 J 의 부등식이 모두 등호인 점 전체이다(`faces-by-active-inequalities`). supp λ 는 극점의 집합, supp s 는 ℤ^N 의 부분집합이다.
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 그 강의의 단어의 **사전순**(`polynomial-size-circuits`)은 길이가 짧은 것을 먼저 놓고, 이 강의의 사전식 순서는 길이가 같은 지수 벡터의 것이다.
+- 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 그 강의의 A^↑·A^↓(`dimension-shifting`)는 가군이고 지수 집합의 S^↑ 와 글자만 같다.
 
 ## 증명되어 번호로 인용하는 것
 

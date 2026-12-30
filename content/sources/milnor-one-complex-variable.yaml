@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [John Milnor]
+title: "Dynamics in one complex variable: introductory lectures"
+edition: "arXiv:math/9201272v1"
+year: 1990
+url: https://arxiv.org/abs/math/9201272
+arxiv: "math/9201272"
+access: open
+license: arXiv 에 라이선스 표시 없이 공개 (assumed 1991-2003)
+note: "130쪽. 절마다 쪽 번호를 새로 매긴다(3-3, 17-1 꼴). PDF 쪽과 절 안의 쪽을 함께 적는다. 3절(PDF 16–21쪽), 17절(PDF 86–88쪽), 부록 F(PDF 116쪽)를 쓴다. sha256: b144fb52b70a69956615166907639790587f0b5e63541fbf438e7d8244722ad5"

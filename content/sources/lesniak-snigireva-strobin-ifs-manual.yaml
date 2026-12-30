@@ -1,0 +1,10 @@
+type: paper
+authors: [Krzysztof Leśniak, Nina Snigireva, Filip Strobin]
+title: "Weakly contractive iterated function systems and beyond: A manual"
+edition: "arXiv:2004.11057v1"
+year: 2020
+url: https://arxiv.org/abs/2004.11057
+arxiv: "2004.11057"
+access: open
+license: arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0)
+note: "48쪽. 인쇄 쪽 = PDF 쪽. Definition 1.3(3쪽), Theorem 2.13(6쪽), Theorem 3.7(10–11쪽), 5절(18–20쪽)을 쓴다. sha256: 5eea8ac2bea4f1517d4f8aee0aa7f74507f80b71a2892b5e6633164805f40281"

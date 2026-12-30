@@ -1,0 +1,9 @@
+type: web
+authors: [Jasmin Christian Blanchette, Mathias Fleury, Dmitriy Traytel]
+title: "Archive of Formal Proofs — Nested_Multisets_Ordinals"
+edition: "GitHub 저장소 isabelle-prover/mirror-afp-devel 의 master 가지에 있는 Isabelle 원본 (2026-12-30 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2016
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: "BSD License (항목의 메타데이터)"
+note: "이사벨의 형식 증명이다. 항목의 날짜는 2016-11-12(metadata/entries/Nested_Multisets_Ordinals.toml)이고 Goodstein_Sequence.thy 의 머리에는 2017 이 적혀 있다. ε₀ 보다 작은 서수를 유전적인 중복집합으로 나타낸다. Goodstein_Sequence.thy 는 굿스타인 수열이 0 에 닿는다는 것(goodsteins_theorem, 563줄)을, Hydra_Battle.thy 는 언제나 가장 왼쪽 머리를 자르는 히드라 싸움이 끝난다는 것을 증명한다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. sha256: Goodstein_Sequence.thy c363b0117068670f2458ffdc483892df32ff0c3f3ff6f642647a63088064f08b, Hydra_Battle.thy c4a39ecdba4ac8c84dbf7b3eb4bdd8736905d72a1c79d237d1e41d186284b449, Hereditary_Multiset.thy d6f501f12babfd62206d16d1475aca5cc75334bc91da3c6f8b09862a695cd020, Syntactic_Ordinal.thy 85562189f81a0f0bc2f06966ec3e7a6bbce16a18e9e1e61c1266e39c01ec046c."
