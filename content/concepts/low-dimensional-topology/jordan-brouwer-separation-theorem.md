@@ -14,6 +14,10 @@ sources:
     loc: "§12.2, Proposition 12.2, p. 216"
     checked: original
     note: "Proposition 12.2 의 (2)가 유클리드 공간의 경우이고, 여집합의 성분이 둘이라는 것과 그 가운데 하나의 폐포가 콤팩트이며 그 경계가 초곡면이라는 것을 말한다. 이 항목의 (1)과, D ∪ M 이 경계가 M 인 콤팩트 다양체라는 (3)의 마지막 문장에 해당한다. 출처는 이것을 구면 안의 초곡면에 대한 (1)에서 이끌어 내고, (1)은 초곡면을 한 번만 가로지르는 닫힌 곡선이 있을 수 없다는 것과 관 근방으로 증명한다. 이 항목은 보르디즘과 관 근방을 쓰지 않고, 펴는 미분동형으로 성분이 많아야 둘임을, 법 2 감음수로 적어도 둘임을 보인다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "8 Definitions, D Proper, closed, and open surfaces, 8.1 Claim, p.78, surfaces-def.tex:82–87; Appendix A Preliminaries, Jordan's theorem, A.12 Theorem, p.177, prelim.tex:253–258"
+    checked: original
+    note: "8.1 은 공간 안의 경계 없는 고유 곡면(콤팩트인 것을 포함한다)의 여집합의 연결 성분이 정확히 둘이라는 것이고, 매끄러움을 가정하지 않으며 증명은 싣지 않고 알렉산더 쌍대성을 가리킨다. A.12 는 평면의 단순 닫힌 곡선에 대한 조르당 정리이다. (1)은 매끄러운 콤팩트 초곡면일 때 이것을 모든 차원에서 말한 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

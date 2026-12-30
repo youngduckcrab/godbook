@@ -30,6 +30,7 @@
 - 미분형식과 스토크스 정리의 이름과 구별: 면 벡터 N^c_i(`parametrized-region`)는 제2 기본 형식의 성분 N_𝐱 와 다르다. 가우스–보네의 ∫_T K dA 의 dA 는 √(EG) 를 곱하라는 줄임이고, 그 강의의 면적분 ∫_c f dA(`surface-integral-of-a-function`)는 2-입방체 위의 정의이다(넓이는 (9)에서 Area(𝐱; T) 와 일치한다). 그 강의의 구면 입방체 s_{p,r} 과 원환면 입방체 w_{R,r} 은 매개변수가 (경도, 위도), (경도, 단면의 각) 순서라 이 강의의 예 (4)(8)과 순서가 반대이고 외적의 방향도 반대이다.
 - 유클리드 평면기하(`euclidean-geometry.md`)의 각 ∠_O(A, B) 는 ϖ 로 옮기면 `angle-and-orthogonal-parametrization` 이 정한 두 벡터 사이의 각과 같다(`plane-geometry-and-other-courses` (4)). 삼각형의 **넓이** S 는 매개 곡면의 넓이 Area(𝐱; S) 와 다른 정의이다.
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 **가우스 변환** G(`gauss-transformation`. 1/x 의 소수 부분)와 **가우스 확률** γ(`gauss-measure-on-digit-sequences`)는 이 강의의 가우스 사상, 가우스 곡률과 다르다. 영어로는 가우스 변환도 Gauss map 이라 불린다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 그 강의의 **정칙값·정칙점**(`regular-value-of-a-smooth-map`)은 미분이 전사라는 뜻이고 정칙 매개 곡면(단사)과 다르다. 접공간 T_pM(`tangent-space-of-a-manifold`)은 점에 붙고, 국소 매개화의 접평면 T_u𝛙 와 같다(그 (7)). **가우스 사상** ν : M → 𝕊^{n−1}(`gauss-map-degree-and-index-sum`)은 초곡면 위에서, 이 강의의 것은 매개변수의 집합에서 정의된다. 원숭이 안장은 두 강의에 다 나온다(`morse-function-examples` (6)).
 
 ## 증명되어 번호로 인용하는 것
 

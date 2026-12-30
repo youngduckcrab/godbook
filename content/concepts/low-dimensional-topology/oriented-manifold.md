@@ -18,6 +18,14 @@ sources:
     loc: "Definition 2.6.1 과 그 뒤 (p.29–30)"
     checked: original
     note: "출처는 방향을 접공간의 방향을 매끄럽게 고른 것으로 정하고, 0차원에서는 부호 + 또는 − 로 한다. 부분다양체와 법다발, 역상의 방향을 벡터공간의 방향의 규칙으로 준다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "9 First-order structure, F Normal vector and orientation, p.88–89, first-order.tex:311–361"
+    checked: original
+    note: "출처는 공간 안의 곡면의 방향을 연속인 단위 법벡터장을 고르는 것으로 정하고, 방향을 줄 수 있는 곡면의 방향이 ν 와 −ν 둘이라고 적는다. 이 항목은 방향을 접공간의 방향으로 정하고, (6)에서 두 뜻이 같다는 것을 보인다."
+  - ref: martelli-geometric-topology
+    loc: "1.1.1 Differentiable manifolds, Definition 1.1.4, p.9"
+    checked: original
+    note: "좌표 변환의 미분의 행렬식이 모두 양수인 좌표계의 모임을 갖춘 다양체를 방향이 있는 다양체라 한다. (2)의 (iii)은 접공간의 방향을 매개화로 판정하는 것으로, 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

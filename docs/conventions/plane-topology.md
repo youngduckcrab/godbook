@@ -59,6 +59,7 @@
 - **꼭짓점**: 6·7단원의 꼭짓점은 그래프의 것이고 꺾은선의 q_j 는 "꺾은선 호의 꼭짓점 열"로 적는다. 곡선의 꼭짓점(네 꼭짓점 정리)과 다르다.
 - **조르당**: 조르당 곡선 정리와 조르당 가측(5단원이 둘을 함께 쓴다), 선형대수 4 의 조르당 표준형은 이름만 같다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: `euler-formula-for-drawings` 는 평면의 그림의 것이고, 다포체의 오일러 관계(`euler-relation-for-polytopes`)는 그림을 쓰지 않고 따로 증명한다. 벡터가 꼭짓점을 "가른다"는 값이 모두 다르다는 뜻이다(`linear-functions-separating-vertices`).
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 그 강의의 **안쪽 영역** D·**바깥쪽 영역** E(`jordan-brouwer-separation-theorem`)는 매끄러운 초곡면의 여집합의 두 성분이다(모든 n ≥ 2). ins(𝒥) 는 ℂ 의 연속인 조르당 곡선의 것이다. **안쪽 벡터·바깥쪽 벡터**(`manifold-with-boundary`)는 경계점의 접벡터의 말이다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -76,6 +76,7 @@
 - **세그레 사상**(`segre-embedding-and-products`)은 오벌에 관한 세그레의 정리(`segre-theorem`)와 관계없다. **사영공간**: 블록 설계의 PG(d, q)(`designs-of-projective-spaces`)와는 `projective-space-over-a-field` (2)가 잇는다. **좌표조각**은 미분다양체의 좌표근방이 아니다.
 - **좌표함수**: 하멜 기저의 좌표함수 ξ_b(`hamel-basis`, `set-theory-2.md`)는 벡터의 b 의 계수를 읽는 함수이고 좌표환의 원소가 아니다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: **사영 표현**·**사영 동치**(`projective-representation`)는 군의 표현에 관한 말이고 사영공간의 사영변환이나 사영다양체의 동형과 다르다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 그 강의의 **다양체**는 ℝᴺ 안의 매끄러운 다양체(`smooth-manifold-in-rn`)이고, **매끄럽다**는 무한 번 미분가능하다는 뜻이다. 접공간 T_pM(`tangent-space-of-a-manifold`)은 곡선의 속도의 집합, 미분 d_pf 는 그 위의 사상이다. **매장**(`immersions-and-embeddings`)과 닫힌 매장, 지표합 I(M) 과 아이디얼 I 도 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

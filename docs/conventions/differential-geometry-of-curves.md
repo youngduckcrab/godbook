@@ -48,6 +48,7 @@
 - 게임이론 입문(`game-theory-intro.md`)의 **게임의 높이 함수**(`finite-position-game`)는 w 방향 높이 함수 h_w 와 다르다. 비용 κ_i(s) 도 곡률이 아니다.
 - 조르당 곡선 정리와 평면의 위상(`plane-topology.md`)과 겹치는 것: 이 강의의 곡선은 함수이고 그 강의의 **단순 닫힌 곡선** 𝒥 는 점의 집합이다(단순 L-주기 곡선의 상은 `simple-closed-curve` (5)). A_L(γ) 과 안쪽의 넓이는 `green-theorem-inside-a-simple-closed-curve` (4), 안쪽의 넓이로 쓴 등주 부등식은 `isoperimetric-inequality-for-regions`, 회전 지수가 1 이면 안쪽이 J𝐭_γ 쪽에 있다는 것은 `rotation-index-and-inside` 에 있다. 횡단 선분에서 잰 높이 h(z) 는 w 방향 높이 함수 h_w 와 다르다.
 - 유클리드 평면기하(`euclidean-geometry.md`)와 겹치는 것: 세 점의 **부호 있는 넓이** sa(A, B, C) 는 주기 곡선의 A_L(γ) 와 다른 정의이다. **평면의 등거리사상**은 ϖ 로 옮기면 ℝ² 의 강체 운동이다(`plane-geometry-and-other-courses` (5)). 원의 **접선**은 그 강의에서 정확히 한 점에서 만나는 직선이고 접벡터로 정하지 않는다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 정칙 곡선은 미분이 0 이 아니라는(단사) 뜻이고 그 강의의 정칙값(전사)과 다르다. **단위 속력 국소 매개화**(`unit-speed-curves-in-a-one-manifold`)는 매끄럽고 1차원 다양체의 열린집합을 상으로 갖는 단위 속력 곡선이다. **방향을 지킨다**는 그 강의에서 접공간의 방향에 관한 말이다.
 
 ## 증명되어 번호로 인용하는 것
 

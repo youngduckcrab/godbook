@@ -63,6 +63,7 @@
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 φ^*V 는 준동형 φ 로 끌어올린 표현이고 형식의 당김 φ^*ω 와 다르다.
 - 유량 형식 fl_a, fl_F 와 수치해석 입문(`numerical-analysis-intro.md`)의 반올림 산술 𝖿𝗅_+, 𝖿𝗅_×, 𝖿𝗅_÷ 는 다르다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 그 강의의 **교대 사상**은 아무 가군으로 가는 것이고 외거듭제곱 ⋀^k ℝⁿ 의 원소는 함수가 아니다. Alt^k(ℝⁿ) 과는 `exterior-power-of-a-module` (7)로, dx_I 와는 `exterior-powers-of-a-free-module` (7)로 잇는다. 가환환 위의 코시–비네 공식은 `cauchy-binet-over-a-commutative-ring` (2)이다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 그 강의의 **방향**(`oriented-manifold`)과 **경계의 방향**(`boundary-orientation`, 바깥쪽 벡터를 앞에)은 다양체의 것이다. 이 강의의 방향을 지킨다·뒤집는다는 매개변수를 바꾸는 φ 의 행렬식의 부호이고 입방체의 ∂ 는 사슬이다. 두 약속을 잇는 진술은 없다.
 
 ## 증명되어 번호로 인용하는 것
 

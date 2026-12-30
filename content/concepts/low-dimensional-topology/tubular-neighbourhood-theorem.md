@@ -18,6 +18,10 @@ sources:
     loc: "Theorem 2.4.1, p. 26–27"
     checked: original
     note: "같은 정리를 부분다양체에 대해 진술하고, 법벡터의 집합이 다양체라는 것을 p. 26 에서 설명한다. p. 27 의 증명에는 'This is mostly a sketch.' 라는 여백의 말이 있다. 출처는 콤팩트를 가정하지 않고, 영벡터가 있는 곳의 어떤 근방에서 합이 미분동형이라고 말한다. 이 항목은 콤팩트를 가정하고 모든 점에서 같은 반지름을 얻는다."
+  - ref: martelli-geometric-topology
+    loc: "1.1.10 Tubular neighbourhood, Theorem 1.1.11, p.12"
+    checked: original
+    note: "법다발에서 부분다양체의 열린 근방으로 가며 영벡터의 자리를 그대로 두는 미분동형으로 관 근방을 정하고, 닫힌 부분다양체에는 관 근방이 있으며 움직임을 허락하면 하나뿐이라고 증명 없이 적는다. (4)는 유클리드 공간 안의 콤팩트 다양체에서 이 존재를 말한 것이고, 근방을 거리로 정한다. 하나뿐이라는 것은 이 항목에서 다루지 않는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

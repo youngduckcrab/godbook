@@ -18,6 +18,10 @@ sources:
     loc: "Theorem 2.8.2, p. 38; 그 증명과 뒤 문단, p. 39"
     checked: original
     note: "출처의 정리는 콤팩트이고 방향을 줄 수 있는 다양체에 대한 것이고, 접벡터장의 흐름과 레프셰츠 수로 증명한다. 대각선의 관 근방을 쓰는 다른 관점도 적는다. 이 항목은 방향을 가정하지 않고 흐름을 쓰지 않는다."
+  - ref: martelli-geometric-topology
+    loc: "1.7.2 Euler characteristic, Theorem 1.7.4, p.38"
+    checked: original
+    note: "닫힌 다양체에 영점이 없는 벡터장이 있는 것은 정확히 오일러 지표가 0 일 때라고 증명 없이 적는다. 출처의 오일러 지표는 세포의 개수의 교대합이다. (4)는 이 가운데 영점이 없는 벡터장이 있으면 지표합이 0 이라는 쪽을, 오일러 지표 대신 I(M) 으로 말한 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

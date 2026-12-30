@@ -18,6 +18,10 @@ sources:
     loc: "2.4절 Tubular Neighborhood Theorem 의 첫머리, p. 26"
     checked: original
     note: "뫼비우스 띠의 가운데 곡선을 따라가면 곡선을 가로지르는 선분의 방향이 뒤집힌다고 적는다. (1)의 증명이 쓰는 현상과 같다. 출처에서는 관 근방이 전체로는 곱이 아닐 수 있다는 예이다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "9 First-order structure, F Normal vector and orientation, 9.12 Observation 과 그 앞뒤, p.88–89, first-order.tex:330–361"
+    checked: original
+    note: "뫼비우스 띠의 가운데 곡선을 따라 법벡터를 연속으로 고를 수 없으므로 방향을 줄 수 없다고 적고((1)), 공간 안의 경계 없는 고유 곡면은 여집합의 한 성분을 향하는 법벡터를 골라 방향을 줄 수 있다고 적는다((2)의 (i)). 뫼비우스 띠가 그런 곡면에 들 수 없다는 것도 여기서 끌어낸다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30
