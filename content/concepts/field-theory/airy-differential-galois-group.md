@@ -11,9 +11,9 @@ requires: [differential-galois-group, picard-vessiot-extension, picard-vessiot-e
 proof: full
 sources:
   - ref: acosta-humanez-blazquez-sanz-rational-potentials
-    loc: "Theorem 6, p.14–15"
+    loc: "2.2절, p.14 의 첫 문단, Theorem 6, p.14–15"
     checked: original
-    note: "계수가 다항식이고 리우빌 해가 없으면 군이 SL(2, ℂ) 라는 결론이 같다. 출처는 코바시치의 알고리즘에서 이 결론을 얻는다. 여기서는 군의 리 대수가 복소 부분공간이라는 것과 군이 어떤 직선도 유한 개의 직선으로만 옮기지 않는다는 것으로 리 대수의 차원을 3 으로 정한다."
+    note: "계수가 다항식이고 리우빌 해가 없으면 군이 SL(2, ℂ) 라는 결론이 같다. 출처는 홀수 차수에서 리우빌 해가 없다는 코바시치의 지적으로부터 군이 SL(2, ℂ) 라고 적고, 짝수 차수는 코바시치의 알고리즘으로 다룬다. 여기서는 군의 리 대수가 복소 부분공간이라는 것과 군이 어떤 직선도 유한 개의 직선으로만 옮기지 않는다는 것으로 리 대수의 차원을 3 으로 정한다."
   - ref: singer-differential-galois
     loc: "1.4절, Example 1.4.4, p.28; Example 1.4.11, p.30–31; Examples 1.4.31 (2), p.38"
     checked: original

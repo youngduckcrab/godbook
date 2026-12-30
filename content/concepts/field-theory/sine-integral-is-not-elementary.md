@@ -14,6 +14,10 @@ sources:
     loc: "3.2절 The Polynomial Part, Exponential extension, 식 (2), p. 10"
     checked: original
     note: "출처의 계수 비교를 지수의 일차항과 음의 일차항에 쓴다. 그렇게 얻은 방정식에 유리함수인 해가 없다는 것은 극의 위수로 여기서 증명한다."
+  - ref: barket-england-gerhard-elementary-integrable
+    loc: "1절, Fig. 1, p. 3"
+    checked: original
+    note: "출처는 x sin(x) 의 적분을 컴퓨터 대수 프로그램의 출력을 견주는 예로 쓴다. 반례 'x 로 나누지 않고 곱할 때'의 첫째 함수와 같다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산으로 미분 확인)와 지휘자의 확인을 거침"
 updated: 2026-12-30

@@ -14,6 +14,10 @@ sources:
     loc: "2.3.3.1절, Lemma 2.4 와 Theorem 2.5, p. 10"
     checked: original
     note: "출처는 함수로 된 미분체에 기약 다항식의 근을 붙인 체가 미분에 닫혀 있고 미분체의 동형사상이 근을 붙인 체로 하나로 늘어난다는 것을 일반의 기약 다항식에서 말한다. 이 항목은 X² − P 의 경우를 a + bw 의 꼴로 직접 계산하고, 상수체와 실수 구간에서의 부호를 덧붙인다."
+  - ref: kumbhakar-srinivasan-liouville-theorem
+    loc: "3절, Lemma 3.1 의 증명, p. 6"
+    checked: original
+    note: "출처는 미분체의 이차 확대에서 켤레의 합(tr)과 곱(nr)이 바탕이 되는 체에 속하고 합이 미분과 교환한다는 것을 쓴다. (4)의 x + σ(x) 와 xσ(x) 가 그것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산과 수치 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

@@ -11,9 +11,9 @@ requires: [integrals-of-rational-function-times-exponential, exponential-of-a-ra
 proof: full
 sources:
   - ref: jaoui-kirby-integration-in-finite-terms
-    loc: "5.1절 The problem of integration in finite terms, Example 5.4, p. 37–38"
+    loc: "1.2절, p. 3; 5.1절 The problem of integration in finite terms, Example 5.4, p. 37–38"
     checked: original
-    note: "출처는 오차함수를 통계에서 나오는 고전적인 예로 들고, 초등함수보다 넓은 함수족에도 속하지 않는다고 적는다(exponentially transcendental). 이 항목은 초등함수가 아니라는 것만 유리함수의 방정식의 차수를 비교해 증명한다."
+    note: "출처는 오차함수가 초등함수가 아니라는 것이 리우빌의 일 뒤로 알려져 있다고 적는다(p. 3). p. 37–38 에서는 통계에서 나오는 고전적인 예로 들고, 초등함수보다 넓은 함수족에도 속하지 않는다고 적는다(exponentially transcendental). 이 항목은 초등함수가 아니라는 것만 유리함수의 방정식의 차수를 비교해 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산으로 미분 확인)와 지휘자의 확인을 거침"
 updated: 2026-12-30

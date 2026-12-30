@@ -11,13 +11,13 @@ requires: [integrals-with-a-square-root, square-root-field-of-a-polynomial, expa
 proof: full
 sources:
   - ref: jaoui-kirby-integration-in-finite-terms
-    loc: "1절, 식 (2), p. 3; 5.1절, Example 5.4, p. 37"
+    loc: "1.1절, 식 (2), p. 3; 5.1절, Example 5.4, p. 37"
     checked: original
-    note: "출처는 4a³ + 27b² ≠ 0 일 때 삼차식의 제곱근의 역수의 적분이 초등적이 아님을 리우빌이 보였다고 적고, p. 37 에서 더 넓은 함수의 모임에 대해서도 4a³ + 27b² = 0 이 조건이라는 것을 Ritt 의 책을 인용해 적는다. 이 항목은 초등함수에 대해서만, 국소 전개와 다항식 b 의 차수로 증명한다."
+    note: "출처는 4a³ + 27b² ≠ 0 일 때 삼차식의 제곱근의 역수의 적분이 초등적이 아님을 리우빌이 보였다고 적고, p. 37 에서 더 넓은 함수의 모임에 대해서도 4a³ + 27b² = 0 이 조건이라는 것을 Ritt 의 책을 인용해 적는다. 같은 예의 체비쇼프 적분 ∫ z^p(1 − z)^q dz 는 p, q, p + q 가운데 하나가 정수일 때만 그 모임에 속하며, z = −x⁴ 이나 z = x⁴ 으로 바꾸면 (4)의 (i), (ii)와 예시 '분자가 1 이 아닌 경우'의 적분이 된다. 이 항목은 초등함수에 대해서만, 국소 전개와 다항식 b 의 차수로 증명한다."
   - ref: jaoui-kirby-integration-in-finite-terms
     loc: "5.2절, Corollary 5.7 의 증명, p. 40"
     checked: original
-    note: "출처는 진자의 방정식을 풀 때 나오는 적분을 르장드르의 제1종 타원적분이라 부른다. (4)의 (iii)은 상수배와 변수의 눈금을 정리한 꼴이다."
+    note: "출처는 진자의 방정식을 풀 때 나오는 적분을 르장드르의 제1종 타원적분이라 부르고, 그것이 초등적일 필요충분조건이 (ω² − h₀)/(2ω²) 가 0 이나 1 인 것(식 (25))임을 리우빌이 보였다고 적는다. (4)의 (iii)은 1/k² 이 이 값인 경우를 상수배로 정리한 꼴이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산과 수치 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

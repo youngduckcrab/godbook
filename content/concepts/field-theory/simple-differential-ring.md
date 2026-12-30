@@ -11,7 +11,7 @@ requires: [derivation-of-a-ring, differential-constants, differential-homomorphi
 proof: full
 sources:
   - ref: dyckerhoff-inverse-differential-galois
-    loc: "2절 Basic Picard-Vessiot theory, Lemma 2.2, p.5"
+    loc: "2절 Basic Picard-Vessiot theory, ∂-simple 의 정의, p.4; Lemma 2.2, p.5"
     checked: original
     note: "(1)의 진술이다. 출처는 영인자가 멱영이라는 것을 국소화의 핵으로 보인 뒤 근기를 다룬다. 이 항목은 멱영원이 없다는 것을 먼저 얻고 소멸자가 미분 아이디얼이라는 것을 식으로 보인다."
   - ref: singer-differential-galois

@@ -14,6 +14,10 @@ sources:
     loc: "2절 Basic Picard-Vessiot theory, Theorem 2.8, Corollary 2.9, pp.7–8"
     checked: original
     note: "출처는 아무 체 위의 유리함수체에서 정칙점의 완비화, 곧 형식적 멱급수로 해를 만든다. 이 항목은 상수체가 복소수체인 경우에 원판 위의 정칙함수로 해를 만들고, 상수체가 늘지 않는 것을 유리형 함수의 상수가 상수함수뿐이라는 것에서 얻는다."
+  - ref: singer-differential-galois
+    loc: "1.3절, Examples 1.3.3, p.11"
+    checked: original
+    note: "출처의 1)의 Case 1 과 2)는 예시 '제곱근이 나오는 방정식'과 'y' = y 의 피카르–베시오 확대'의 방정식을 포함한다. 출처는 미분환의 몫으로 확대를 만들고, 이 항목은 원판 위의 해로 만든다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(줄 단위 재독, 인용 번호 대조, 경계값 대입)와 지휘자의 확인을 거침"
 updated: 2026-12-30

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 켤레를 쓰는 논법은 피적분함수가 밑체에 속할 때의 것이다. 이 항목의 Q/w 는 밑체에 속하지 않고 켤레가 −Q/w 이므로 평균을 내지 않고 a + bw 의 두 부분을 비교하며, 로그는 국소 전개의 유수로 없앤다."
   - ref: jaoui-kirby-integration-in-finite-terms
-    loc: "5.1절, Example 5.4, p. 37"
+    loc: "5.1절, Example 5.4, p. 37; 5.2절, Corollary 5.7 의 증명, p. 40"
     checked: original
-    note: "출처는 삼차식의 제곱근의 역수가 유한한 꼴로 적분될 조건을 Ritt 의 책을 인용해 적는다. 이 항목은 그런 결론을 내는 데 쓸 판정을 다항식 b 에 관한 식으로 증명한다."
+    note: "출처는 삼차식의 제곱근의 역수의 적분이 초등함수보다 넓은 함수족에 속할(exponentially algebraic) 조건을 Ritt 의 책을 인용해 적고, p. 40 에서 타원적분이 초등적인 것과 그 함수족에 속하는 것이 같다는 정리(Theorem A)를 쓴다. 이 항목은 그런 결론을 내는 데 쓸 판정을 다항식 b 에 관한 식으로 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산과 수치 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

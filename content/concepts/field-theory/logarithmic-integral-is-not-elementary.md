@@ -14,6 +14,10 @@ sources:
     loc: "2.1절 Deep Learning For Symbolic Mathematics, Definition 1 뒤의 문단, p. 4"
     checked: original
     note: "출처는 1/log x 를 초등적으로 적분되지 않는 식의 예로 들고 그 적분을 보통 li(x) 로 적는다고 한다. 증명은 하지 않는다. 이 항목은 로그를 변수로 보았을 때의 극에서 유수에 해당하는 계수를 비교해 증명한다."
+  - ref: kumbhakar-srinivasan-liouville-theorem
+    loc: "1절, p. 1–2"
+    checked: original
+    note: "출처는 초등적이지 않은 원소를 붙이는 확대의 예로 오차함수, 폴리로그 적분과 함께 로그 적분을 든다. 초등적이 아니라는 증명은 하지 않는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산으로 미분 확인)와 지휘자의 확인을 거침"
 updated: 2026-12-30

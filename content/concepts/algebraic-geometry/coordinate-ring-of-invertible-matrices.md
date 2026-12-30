@@ -11,9 +11,9 @@ requires: [field, subfield, polynomial-ring-in-several-variables, substitution-i
 proof: full
 sources:
   - ref: singer-differential-galois
-    loc: "1.3절, Definition 1.3.2 앞의 환 S, p.10; Definition 1.3.5, p.12; Example 1.3.13 의 2), p.15"
+    loc: "1.3절, Definition 1.3.2 앞의 환 S, p.10; Definition 1.3.5, p.12; 자리스키 위상, p.14; Example 1.3.11, p.14; Examples 1.3.13 의 2), p.15"
     checked: original
-    note: "출처는 다항식환에 행렬식의 역원을 붙인 환 S 를 쓰고, 다항식들의 영점집합인 부분군을 linear algebraic group 이라 부른다. 이 항목은 그런 부분군을 자리스키 닫힌 부분군이라 부른다. (2)의 계수체를 넓히는 셈과 (6)의 영점정리는 뒤에 쓸 꼴로 따로 적고 증명한다."
+    note: "출처는 다항식환에 행렬식의 역원을 붙인 환 S 를 쓰고, 다항식들의 영점집합인 부분군을 linear algebraic group 이라 부른다. 이 항목은 그런 부분군을 자리스키 닫힌 부분군이라 부른다. (5)의 (v)는 출처가 Example 1.3.11 에서 ℂ* 의 닫힌 부분집합이 유한하다고 적은 사실이다. (2)의 계수체를 넓히는 셈과 (6)의 영점정리는 뒤에 쓸 꼴로 따로 적고 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(줄 단위 재독, 인용 번호 대조, 경계값 대입)와 지휘자의 확인을 거침"
 updated: 2026-12-30

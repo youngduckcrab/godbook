@@ -11,9 +11,13 @@ requires: [differential-galois-correspondence, differential-galois-group, picard
 proof: full
 sources:
   - ref: singer-differential-galois
-    loc: "1.3절, Theorem 1.3.9, pp.13–14"
+    loc: "1.3절, Theorem 1.3.9 의 2), p.14"
     checked: original
     note: "출처의 정리는 정규부분군에 대응하는 중간 미분체가 다시 어떤 방정식의 피카르–베시오 확대라는 것까지 말하고 증명을 다른 책의 1.3장에 맡긴다. 이 항목은 그 부분을 진술에 넣지 않고, 중간 미분체의 미분 자기동형이 모두 늘어난다는 것과 그 고정체를 유일성 정리로 증명한다."
+  - ref: dyckerhoff-inverse-differential-galois
+    loc: "4절 The Galois Correspondence, Proposition 4.3, p.13–14; Theorem 4.4 의 (2), p.15"
+    checked: original
+    note: "닫힌 정규부분군 H 의 고정체가 군이 G/H 인 피카르–베시오 확대라는 진술과 증명이다. 군이 G/H 라는 부분이 (3)에 해당한다. 출처는 군이 작용하는 스킴의 몫과 힐베르트의 정리 90 을 쓴다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(줄 단위 재독, 인용 번호 대조, 경계값 대입)와 지휘자의 확인을 거침"
 updated: 2026-12-30

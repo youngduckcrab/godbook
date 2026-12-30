@@ -11,13 +11,17 @@ requires: [derivation-of-a-ring, differential-constants, differential-homomorphi
 proof: full
 sources:
   - ref: singer-differential-galois
-    loc: "1.3절, Definition 1.3.4, p.11; σ(Z) = Zm_σ 의 문단, Definition 1.3.5, Proposition 1.3.6, p.12"
+    loc: "1.3절, Definition 1.3.4, p.11; σ(Z) = Zm_σ 의 문단, Definition 1.3.5, Proposition 1.3.6, p.12; Examples 1.3.7 의 1), p.12–13"
     checked: original
-    note: "정의와 (1), (2)의 (i), (3)이다. 출처는 닫힌 부분군이라는 것을 차수를 제한한 다항식의 유한차원 공간이 보존되는 조건으로 보인다. 이 항목은 관계 아이디얼을 상수 계수의 다항식으로 생성되는 아이디얼로 옮겨서 보이고, 같은 계산에서 (2)의 (ii)를 얻는다."
+    note: "정의와 (1), (2)의 (i), (3)이다. 출처는 닫힌 부분군이라는 것을 차수를 제한한 다항식의 유한차원 공간이 보존되는 조건으로 보인다. 이 항목은 관계 아이디얼을 상수 계수의 다항식으로 생성되는 아이디얼로 옮겨서 보이고, 같은 계산에서 (2)의 (ii)를 얻는다. 예시 '제곱근의 군'은 출처의 1) Case 1 에서 α = 1/2 인 경우이다."
   - ref: dyckerhoff-inverse-differential-galois
-    loc: "2절 Basic Picard-Vessiot theory, Theorem 2.8, pp.7–8"
+    loc: "2절 Basic Picard-Vessiot theory, Corollary 2.11, pp.8–9; Corollary 2.12, p.9"
     checked: original
     note: "출처는 해가 생성하는 환의 자기동형의 군을 군 스킴으로 나타낸다. 이 항목은 상수체가 대수적으로 닫힌 경우에 점의 집합만 다룬다."
+  - ref: acosta-humanez-blazquez-sanz-rational-potentials
+    loc: "1.1절 Picard-Vessiot theory, Definition 2, Theorem 1, p.4–5"
+    checked: original
+    note: "출처는 ℂ(x) 위의 이계 방정식에서 군을 정의하고, GL(2, ℂ) 의 대수적 부분군이라는 것과 ξ″ = rξ 의 군이 SL(2, ℂ) 에 포함된다는 것을 증명 없이 적는다. 뒤엣것이 (5)와 예시 '행렬식이 상수인 경우'이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(줄 단위 재독, 인용 번호 대조, 경계값 대입)와 지휘자의 확인을 거침"
 updated: 2026-12-30

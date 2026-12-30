@@ -14,6 +14,10 @@ sources:
     loc: "2절, Proposition 2.5, p. 6"
     checked: original
     note: "출처의 명제는 붙인 원소가 초월적이고 상수체가 같다는 것을 가정으로 둔다. 이 항목은 유리함수의 지수와 로그를 붙일 때 그 가정이 성립한다는 것을 유수로 확인한다."
+  - ref: singer-differential-galois
+    loc: "1.3절, Examples 1.3.3, p.11"
+    checked: original
+    note: "출처의 2)는 Y′ = Y 에서 0 아닌 진 미분 아이디얼이 없다는 것을 말하며, (2)의 g = z 인 경우에 해당한다. 1)의 Case 1 은 반례 'g 가 유리함수가 아닐 때'와 같은 종류의 방정식 Y′ = (α/x)Y 를 α 가 유리수일 때 다룬다. 출처는 최고차항을 비교하고 유리함수의 로그 미분의 꼴을 쓰며, 이 항목은 (1)을 유수로 얻는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산으로 미분 확인)와 지휘자의 확인을 거침"
 updated: 2026-12-30

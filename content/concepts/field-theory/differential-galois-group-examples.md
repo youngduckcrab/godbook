@@ -11,9 +11,13 @@ requires: [differential-galois-group, differential-galois-correspondence, fixed-
 proof: full
 sources:
   - ref: singer-differential-galois
-    loc: "1.3절, Example 1.3.3, p.11; Example 1.3.7, pp.12–13; Example 1.3.11, p.14"
+    loc: "1.3절, Examples 1.3.3, p.11; Examples 1.3.7, pp.12–13; Example 1.3.11, p.14"
     checked: original
-    note: "일계 방정식의 군이 곱셈군의 닫힌 부분군이라는 것과, 거듭제곱 함수와 로그, 지수함수의 방정식이 출처의 예와 같은 종류이다. 이 항목은 바닥 체를 일반으로 두어 (1)과 (3)으로 적고, 유리함수체에서의 조건을 0 에서의 값과 차수로 증명한다."
+    note: "일계 방정식의 군이 곱셈군의 닫힌 부분군이라는 것과, y′ = (α/z)y 와 y′ = y 의 군이 출처의 예와 같다. 이 항목은 바닥 체를 일반으로 두어 (1)과 (3)으로 적고, 유리함수체에서의 조건을 0 에서의 값과 차수로 증명한다."
+  - ref: khovanskii-comments-on-ritt
+    loc: "2.3.1절, p.9"
+    checked: original
+    note: "출처는 함수로 된 미분체에 그 체에 속하지 않는 적분을 붙인 확대의 군이 언제나 복소수의 덧셈군과 동형이라고 증명 없이 적는다. (3)의 (ii)에서 상수체가 복소수체인 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(줄 단위 재독, 인용 번호 대조, 경계값 대입)와 지휘자의 확인을 거침"
 updated: 2026-12-30

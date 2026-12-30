@@ -11,9 +11,9 @@ requires: [liouvillian-extension, riccati-equation-and-liouvillian-solutions, de
 proof: full
 sources:
   - ref: acosta-humanez-blazquez-sanz-rational-potentials
-    loc: "Theorem 6, p.14–15"
+    loc: "1.1절, p.5; 2.2절, p.14 의 첫 문단, Theorem 6, p.14–15"
     checked: original
-    note: "출처의 정리는 계수가 다항식인 이계 방정식을 짝수 차수의 특별한 경우와 나머지로 나누며, 차수가 홀수인 경우는 리우빌 해가 없는 쪽에 들어간다. 출처는 코바시치의 알고리즘으로 이 결과를 얻고, 여기서는 리카티 방정식의 유리함수 해의 무한대에서의 차수를 세어 얻는다."
+    note: "출처의 정리는 계수가 다항식인 이계 방정식을 짝수 차수의 특별한 경우와 나머지로 나누며, 차수가 홀수인 경우는 리우빌 해가 없는 쪽에 들어간다. 출처는 홀수 차수의 경우를 코바시치가 지적한 사실로 적고 짝수 차수의 경우를 코바시치의 알고리즘으로 다룬다. p.5 에서는 에어리 함수를 리우빌 함수가 아닌 특수함수의 예로 든다. 여기서는 리카티 방정식의 유리함수 해의 무한대에서의 차수를 세어 얻는다."
   - ref: singer-differential-galois
     loc: "1.4절, Example 1.4.4, p.28; 1.5절, Proposition 1.5.9, p.44–45"
     checked: original

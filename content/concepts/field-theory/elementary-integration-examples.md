@@ -13,9 +13,9 @@ sources:
   - ref: barket-england-gerhard-elementary-integrable
     loc: "3.2절 The Polynomial Part, Logarithmic extension, 식 (1), p. 9"
     checked: original
-    note: "출처는 로그의 다항식을 적분하면 로그에 관한 차수가 하나까지 올라갈 수 있고 맨 위의 계수가 상수라고 적는다. (1)은 로그의 일차식에서 그 계수를 비교하고, 결과를 유수의 조건으로 바꾼 것이다."
+    note: "출처는 로그의 다항식을 적분하면 로그에 관한 차수가 하나까지 올라갈 수 있고 그 맨 위의 계수를 바탕이 되는 체에서 찾는다고 적는다. (1)은 로그의 일차식에서 계수를 비교해 맨 위의 계수가 상수임을 얻고, 결과를 유수의 조건으로 바꾼 것이다."
   - ref: kumbhakar-srinivasan-liouville-theorem
-    loc: "1절, p. 2 첫 문단"
+    loc: "1절, p. 1–2"
     checked: original
     note: "출처는 오차함수, 로그 적분, 폴리로그 적분을 초등적이지 않은 원소를 붙이는 확대의 예로 든다. (2)는 그 가운데 다이로그에 해당하는 적분이 초등적이지 않다는 것을 증명한다."
 status: reviewed

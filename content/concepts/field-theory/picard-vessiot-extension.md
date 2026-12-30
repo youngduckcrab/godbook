@@ -18,6 +18,10 @@ sources:
     loc: "1.3절, Definition 1.3.2 와 그 뒤의 문단, pp.10–11"
     checked: original
     note: "출처는 단순한 미분환을 먼저 정의하고 그 분수체를 PV-field 라 한다. 상수체가 대수적으로 닫혀 있으면 그것이 기본해 행렬의 성분으로 생성되고 상수체가 같다는 조건과 같은 말이라고 적고, 증명은 다른 책을 가리킨다."
+  - ref: acosta-humanez-blazquez-sanz-rational-potentials
+    loc: "1.1절 Picard-Vessiot theory, p.4"
+    checked: original
+    note: "출처는 ℂ(x) 위의 이계 방정식에서 해의 기본계 y₁, y₂ 와 그 미분을 붙인 체를 쓴다. (4)의 n = 2 인 경우의 꼴이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(줄 단위 재독, 인용 번호 대조, 경계값 대입)와 지휘자의 확인을 거침"
 updated: 2026-12-30

@@ -11,13 +11,13 @@ requires: [differential-galois-group, solution-ring-is-simple, existence-of-pica
 proof: full
 sources:
   - ref: singer-differential-galois
-    loc: "1.3절, Theorem 1.3.9, pp.13–14"
+    loc: "1.3절, Theorem 1.3.9, pp.13–14; Corollary 1.3.10, p.14"
     checked: original
-    note: "출처의 대응 정리 가운데 군 전체의 고정체가 바닥 체라는 부분이 (3)이다. 출처는 증명을 다른 책의 1.3장에 맡긴다. 이 항목은 체의 매장으로 원소를 움직인 뒤 (2)의 매장을 관계 아이디얼의 거듭제곱 조건에 대입해 증명한다."
+    note: "출처의 Corollary 1.3.10 의 1)이 (3)이다. 같은 따름정리의 3)은 항등성분의 고정체가 바닥 체의 대수적 폐포라는 것이고, 이 항목의 (4)는 대수적인 원소를 유한한 궤도로 알아본다. 출처는 증명을 다른 책의 1.3장에 맡긴다. 이 항목은 체의 매장으로 원소를 움직인 뒤 (2)의 매장을 관계 아이디얼의 거듭제곱 조건에 대입해 증명한다."
   - ref: dyckerhoff-inverse-differential-galois
-    loc: "2절 Basic Picard-Vessiot theory, Corollary 2.9, p.8"
+    loc: "4절 The Galois Correspondence, Lemma 4.1, Proposition 4.2, p.13"
     checked: original
-    note: "군 스킴의 불변원이 바닥 체라는 진술이고 텐서곱으로 증명한다. (3)은 상수체가 대수적으로 닫힌 경우의 점에 대한 진술이다."
+    note: "닫힌 부분군 H 의 불변원이 바닥 체인 것은 정확히 H 가 군 전체일 때라는 진술이고, 군이 작용하는 스킴의 몫으로 증명한다. (3)은 상수체가 대수적으로 닫힌 경우의 점에 대한 진술이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(줄 단위 재독, 인용 번호 대조, 경계값 대입)와 지휘자의 확인을 거침"
 updated: 2026-12-30

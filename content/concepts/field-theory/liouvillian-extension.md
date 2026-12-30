@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "탑의 세 가지 단계가 같다. 출처는 방정식의 피카르–베시오 확대가 탑의 마지막 체에 포함될 때 방정식 전체가 풀린다고 하고, 여기서는 0 이 아닌 해 하나가 리우빌 확대에 있는지를 묻는다."
   - ref: khovanskii-comments-on-ritt
-    loc: "2.2.2.3절 Extensions by generalized quadratures, Definition 2.2, p.4; 2.4.1절, p.14–15"
+    loc: "2.2.2.3절 Extensions by generalized quadratures, Definition 2.2, p.4; 2.4.1절, Theorem 2.12 뒤의 문단, p.15"
     checked: original
     note: "출처의 이름은 일반화된 구적에 의한 확대이고, 탑의 마지막 체에 포함되는 체도 그렇게 부른다. 여기서는 탑의 마지막 체 자신을 리우빌 확대라 한다. 일계 선형 방정식이 언제나 구적으로 풀린다는 것은 출처가 Theorem 2.12 의 뒤에서 증명 없이 적은 사실이고, 여기서는 (4)로 증명한다."
+  - ref: kumbhakar-srinivasan-liouville-theorem
+    loc: "1절, p. 1"
+    checked: original
+    note: "출처의 liouvillian 원소와 확대의 정의가 (가), (나), (다)의 탑과 같다."
+  - ref: acosta-humanez-blazquez-sanz-rational-potentials
+    loc: "1.1절 Picard-Vessiot theory, Definition 3, Definition 4, p.5"
+    checked: original
+    note: "이계 방정식의 해가 리우빌 해라는 말을 같은 세 가지 단계의 탑으로 정의한다. 출처의 정의는 해 하나에 관한 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

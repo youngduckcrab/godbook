@@ -11,7 +11,7 @@ requires: [square-root-field-of-a-polynomial, derivation-of-a-ring, derivations-
 proof: full
 sources:
   - ref: khovanskii-comments-on-ritt
-    loc: "2.4절, Theorem 2.15 와 그 뒤의 설명, p. 18–19"
+    loc: "2.4.3절, Theorem 2.15 와 그 뒤의 설명, p. 18–19"
     checked: original
     note: "출처는 일반의 대수적인 원소가 무한대에서 분수 지수의 급수로 전개된다는 정리를 증명 없이 적는다. 이 항목은 제곱근 하나의 경우에 유한한 점까지 모두, 지수가 정수가 되도록 변수를 바꾼 전개를 정칙 제곱근으로 직접 만들고 차수와 유수를 덧붙인다."
 status: reviewed

@@ -11,7 +11,7 @@ requires: [liouvillian-extension, riccati-equation-and-liouvillian-solutions, de
 proof: full
 sources:
   - ref: acosta-humanez-blazquez-sanz-rational-potentials
-    loc: "Remark 8, p.15"
+    loc: "2.2절, Remark 8, p.15"
     checked: original
     note: "(1)의 판정이 같다. 출처는 일반의 이차식을 치환으로 이 꼴로 바꾸고 코바시치의 알고리즘으로 판정하며, 해를 에르미트 다항식과 지수함수의 곱으로 적고 양자역학의 조화 진동자를 든다. 여기서는 리카티 방정식의 유리함수 해를 부분분수로 풀고, 다항식 인자를 계수의 점화식으로 만든다."
 status: reviewed

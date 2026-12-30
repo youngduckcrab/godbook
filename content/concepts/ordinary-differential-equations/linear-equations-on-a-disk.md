@@ -14,6 +14,14 @@ sources:
     loc: "2절 Basic Picard-Vessiot theory, Theorem 2.8 의 증명, 식 (2), pp.7–8"
     checked: original
     note: "출처는 형식적 멱급수의 환에서 같은 꼴의 점화식 (2)로 기본해 행렬을 만들고, 수렴은 다루지 않는 자리이다. 이 항목은 계수가 복소평면의 원판에서 정칙인 경우에 그 점화식의 해가 같은 원판에서 수렴한다는 것을 계수의 어림으로 증명한다."
+  - ref: khovanskii-comments-on-ritt
+    loc: "2.2.3절, p.5"
+    checked: original
+    note: "출처는 선형 미분방정식의 해의 싹이 계수의 극을 지나지 않는 길을 따라 해석적으로 연장된다는 것을 증명 없이 적는다. (3)과 (4)의 (ii)는 길 대신 원판에서 이 사실을 말한다."
+  - ref: singer-differential-galois
+    loc: "1.4절, Example 1.4.4 (Airy Equation), p.28"
+    checked: original
+    note: "예시 'y'' = zy 의 계수'의 방정식이다. 출처는 무한대에서의 형식적인 해를 다루고, 이 항목은 0 을 중심으로 한 멱급수를 다룬다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(줄 단위 재독, 인용 번호 대조, 경계값 대입)와 지휘자의 확인을 거침"
 updated: 2026-12-30

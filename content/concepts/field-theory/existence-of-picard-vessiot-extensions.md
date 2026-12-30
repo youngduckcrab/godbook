@@ -11,9 +11,9 @@ requires: [derivation-of-a-ring, differential-constants, differential-homomorphi
 proof: full
 sources:
   - ref: singer-differential-galois
-    loc: "1.3절, Definition 1.3.2 앞의 구성, p.10"
+    loc: "1.3절, Definition 1.3.2 앞의 구성, p.10; Examples 1.3.3 의 2), p.11"
     checked: original
-    note: "출처는 환 S 에 Y′ = AY 로 미분을 주고 극대 미분 아이디얼로 나눈 몫을 만든다. 이 항목은 그 구성을 따르고, 극대 미분 아이디얼이 있는 까닭으로 다항식환의 극대 조건을 쓴다."
+    note: "출처는 환 S 에 Y′ = AY 로 미분을 주고 극대 미분 아이디얼로 나눈 몫을 만든다. 이 항목은 그 구성을 따르고, 극대 미분 아이디얼이 있는 까닭으로 다항식환의 극대 조건을 쓴다. 예시 '관계를 넣지 않아도 되는 경우'는 출처가 ℂ(x) 위에서 다룬 Y′ = Y 를 상수체 ℂ 위에서 본 것이다."
   - ref: dyckerhoff-inverse-differential-galois
     loc: "2절 Basic Picard-Vessiot theory, Theorem 2.3, p.5"
     checked: original

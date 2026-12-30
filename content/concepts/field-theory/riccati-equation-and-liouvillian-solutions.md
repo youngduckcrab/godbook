@@ -18,6 +18,10 @@ sources:
     loc: "1.5절, Proposition 1.5.9, p.44–45"
     checked: original
     note: "출처의 (i)과 (iii)이 같다는 것이 이계 방정식에서 (2)에 해당한다. 출처는 미분 갈루아 군과 리–콜친 정리를 거친 개요를 주고, 여기서는 군을 쓰지 않는다."
+  - ref: acosta-humanez-blazquez-sanz-rational-potentials
+    loc: "1.1절 Picard-Vessiot theory, 식 (2), p.4; Theorem 2 뒤의 문단, p.5"
+    checked: original
+    note: "출처는 v = ξ′/ξ 로 ξ″ = rξ 를 리카티 방정식으로 옮긴다((1)). 또 리우빌 해가 있는 것은 리카티 방정식의 해가 유리함수이거나 차수가 2, 4, 6, 12 인 다항식의 근일 때라는 코바시치의 결과를 적는다. (2)는 차수를 정하지 않고 대수적인 해가 있다는 것까지 말한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

@@ -11,13 +11,13 @@ requires: [differential-galois-group, fixed-field-of-the-differential-galois-gro
 proof: full
 sources:
   - ref: singer-differential-galois
-    loc: "1.3절, Theorem 1.3.9, pp.13–14; Corollary 1.3.10, p.14"
+    loc: "1.3절, Theorem 1.3.9, pp.13–14; Corollary 1.3.10, Example 1.3.11, p.14"
     checked: original
-    note: "(1)의 대응과 (2)의 폐포에 관한 진술이다. 출처는 증명을 다른 책의 1.3장에 맡긴다. 이 항목은 고정체의 원소를 계수로 갖는 항이 가장 적은 다항식을 잡는 논법으로 증명한다."
+    note: "(1)의 대응과 (2)의 폐포에 관한 진술이다. 출처는 증명을 다른 책의 1.3장에 맡긴다. 이 항목은 고정체의 원소를 계수로 갖는 항이 가장 적은 다항식을 잡는 논법으로 증명한다. 예시 '지수함수의 중간 미분체'와 같은 모양의 대응을 출처는 Example 1.3.11 에서 x^α 를 붙인 체로 적는다."
   - ref: dyckerhoff-inverse-differential-galois
-    loc: "2절 Basic Picard-Vessiot theory, Proposition 2.10, p.8"
+    loc: "4절 The Galois Correspondence, Theorem 4.4, p.14–15; 5.2절, p.15"
     checked: original
-    note: "(1)의 대응을 군 스킴의 말로 적은 것과 견주어 보았다."
+    note: "(1)의 대응을 상수체가 대수적으로 닫히지 않은 경우까지 군 스킴의 닫힌 부분군으로 적은 정리이다. 출처는 군이 작용하는 스킴의 몫으로 증명한다. 5.2절은 y′ = y 의 해를 붙인 체에서 위수 3 인 군 스킴에 y³ 을 붙인 체가 대응하는 예이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(줄 단위 재독, 인용 번호 대조, 경계값 대입)와 지휘자의 확인을 거침"
 updated: 2026-12-30

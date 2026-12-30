@@ -17,7 +17,7 @@ sources:
   - ref: jaoui-kirby-integration-in-finite-terms
     loc: "5.1절 The problem of integration in finite terms, p. 36"
     checked: original
-    note: "출처는 같은 꼴의 적분을 초등적인지 판정하기 어려운 예로 들며, 상수 계수가 0 인지 모르는 경우와 로그의 가지를 정하지 않은 경우의 어려움을 말한다. 이 항목은 계수가 주어진 복소수인 유리함수이고 정의역을 정한 경우를 다룬다."
+    note: "출처는 같은 꼴의 적분을 초등적인지 판정하기 어려운 예로 들며, 계수가 e 와 π 의 다항식이어서 0 인지 알 수 없는 경우와 ln(e^z) − z 처럼 로그의 가지에 따라 달라지는 경우의 어려움을 말한다. 이 항목은 계수가 주어진 복소수인 유리함수이고 정의역을 정한 경우를 다룬다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산으로 미분 확인)와 지휘자의 확인을 거침"
 updated: 2026-12-30

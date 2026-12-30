@@ -11,7 +11,7 @@ requires: [extension-of-a-discrete-valuation-ring, discrete-valuation-ring, orde
 proof: full
 sources:
   - ref: khovanskii-comments-on-ritt
-    loc: "2.4.1절, p.15 (Theorem 2.13 뒤의 설명과 각주 2); 2.4절, p.14–17"
+    loc: "2.4.1절, p.15 (Theorem 2.13 뒤의 설명과 각주 2), p.15–16 (퓌죄 급수를 쓰는 논법의 소개)"
     checked: original
     note: "출처는 로젠리히트의 증명이 표수 0 의 추상적인 미분체에 통하고 값매김 이론을 쓴다고 소개하고, 자신은 값매김 대신 무한대에서의 퓌죄 급수 전개를 쓴다. 이 항목은 값매김 쪽의 길을 가며, 미분이 값매김을 낮추지 않는다는 것을 (2)로 적고 최솟값에 관한 논법으로 증명한다."
 status: reviewed
