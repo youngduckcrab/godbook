@@ -61,6 +61,7 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: ℝⁿ 의 격자 𝔏 는 부분군이고, 그 강의의 **격자점**은 ℤ^d 의 점, **격자 다포체**는 극점이 모두 격자점인 다포체이다.
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 Cl(f)(`closure-points-and-fixed-points`)는 함수의 닫힌 점의 집합이고 아이디얼 류군 Cl_K 와 다르다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: Nm_G, Tr_G 는 자기동형의 유한군 G 에 걸친 곱과 합이고 여기의 노름·대각합은 매장으로 정한 것이다. h(A)(`herbrand-quotient`)는 에르브랑 몫이고 류수가 아니다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **매장**(`immersions-and-embeddings`)은 상으로의 위상동형사상인 잠김이고 수체의 매장과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

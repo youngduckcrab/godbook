@@ -76,6 +76,7 @@
 - 블록 설계와 유한기하(`block-designs-and-finite-geometry.md`)와 겹치는 것: **페일리 차이집합**(`paley-difference-set`)은 q ≡ 3 (mod 4)이고 페일리 그래프는 q ≡ 1 (mod 4)이다. 그 강의의 n 은 k − λ, k 는 블록의 크기이고 강한 정칙 그래프의 n, k 와 다르다. 설계와 직교 배열에서 얻는 강한 정칙 그래프는 `strongly-regular-graphs-from-designs` 에 있다.
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 **섞임**(`mixing-map`)과 **약한 섞임**(`weakly-mixing-map`)은 확률을 보존하는 변환의 성질이고 섞임 보조정리와 관계없다.
 - 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: δ_ℤ 는 그 강의의 `takagi-function` 이 다시 정한 같은 함수(가장 가까운 정수까지의 거리)이다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **지표합** I(M)(`poincare-hopf-theorem`)은 벡터장의 지표(index)의 합이고, `spectra-of-abelian-cayley-graphs` 의 지표합은 지표(character)의 값의 합이다.
 
 ## 증명되어 번호로 인용하는 것
 

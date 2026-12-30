@@ -71,6 +71,7 @@
 - **조각마다 C¹ 의 앞선 정의**: 곡선은 `piecewise-continuously-differentiable-curve`(같다는 것은 `piecewise-c1-function` (13)), 분할이 붙은 실함수는 벡터 미적분 `simple-regions-in-the-plane` 에 있다. 푸리에 급수의 "조각마다 연속미분가능"은 제목의 말이다. 새 항목은 `piecewise-c1-function` 을 인용한다.
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 **정상**(stationary. `stationary-measure-on-sequences`)은 일관된 함수의 성질 p(u) = Σ_a p(au) 이고, 곧 시프트가 확률을 보존한다는 말이다. 이 강의의 정상·비정상과 다르다.
 - 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: **바이어슈트라스 함수** W(`weierstrass-function`)는 코사인 급수이고 바이어슈트라스의 초과함수와 다르다. 이진 에너지 합 𝓔_t(μ)(`dyadic-energy-bound`)도 초과함수 𝓔_L 이 아니다. 콤팩트 집합의 공간 𝒦(X)(`hausdorff-distance`)는 `hanging-chain` 의 𝒦 와 글자만 같다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **모스 지수**(`nondegenerate-critical-point`)는 다양체 위의 함수의 헤세 행렬의 음의 관성지수이다. 범함수의 모스 지표는 이 사이트에 없다.
 
 ## 증명되어 번호로 인용하는 것
 

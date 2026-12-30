@@ -34,6 +34,7 @@
 - 미분형식과 스토크스 정리의 이름과 구별: **리우빌 정리**는 정함수에 관한 것만 가리킨다. ℝ³ 의 유계 조화함수가 상수라는 것(`maximum-principle-in-r3` (4))은 그 이름으로 부르지 않는다. 편미분방정식 입문의 `liouville-theorem-for-harmonic-functions` 는 "조화함수의 리우빌 정리"로 부른다. 복소해석 3 의 `schwarz-lemma` 는 코시–슈바르츠 부등식과 다르다.
 - 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: **리우빌의 근사 정리**(`liouville-approximation-theorem`. 대수적 수와 분수의 거리)와 리우빌 수는 리우빌 정리(`liouville-theorem`)와 다르다. 다항식의 f^{(j)} 는 거기서 되풀이한 형식적 도함수이다(`hermite-sum`).
 - 대수기하 입문(`algebraic-varieties-intro.md`)의 **정칙함수**(`regular-functions-on-quasi-projective-varieties`)는 점마다 분수로 적히는 함수이고 복소 미분가능한 함수라는 말이 아니다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **고립 영점**(`index-of-an-isolated-zero`)은 매끄러운 벡터장의 것이고 `zeros-of-holomorphic-functions` 의 고립된 영점은 정칙함수의 것이다. 정칙값·정칙점은 정칙함수와 관계없다.
 
 ## 증명되어 번호로 인용하는 것
 

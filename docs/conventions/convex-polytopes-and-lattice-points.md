@@ -107,6 +107,7 @@
 - **마방진**: 대각선의 합과 성분이 서로 다르다는 조건을 묻지 않는다. 이중확률행렬(`birkhoff-von-neumann-theorem`)은 합이 1 인 실수 행렬이다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 Op(ψ)(`vector-operator-correspondence`)는 벡터에 대응하는 작용소이고 순서다항식 Op_Q 가 아니다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 다포체의 **단면**과 그 강의의 짧은 완전열의 단면(`split-exact-sequence`)은 다르다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 집합의 단면 A_t(`slices-of-content-zero`)는 첫째 좌표를 t 로 정해 뗀 ℝ^q 의 집합이고, 다포체의 단면(초평면과의 교집합)과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

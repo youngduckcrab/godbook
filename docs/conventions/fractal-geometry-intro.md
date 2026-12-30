@@ -67,6 +67,7 @@
 - **마스트랜드의 사영 정리**는 끝까지 적는다. "사영 정리"는 힐베르트 공간의 두 항목(`closest-point-in-a-hilbert-space`, `orthogonal-decomposition-of-a-hilbert-space`)의 별칭에 있다.
 - **격자 정육면체·격자 집합**의 격자는 바둑판이고, 격자와 수의 기하의 격자 𝔏 나 순서격자가 아니다.
 - **심장형**은 M₁ 을 부르는 말이고 정의된 이름은 M₁ 이다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 법 2 감음수 W₂(f, z)(`mod-2-winding-number`)는 바이어슈트라스 함수 W 와 글자만 비슷하다. 멈춤 낱말 W_δ 도 다르다. 그 강의의 π(`tangent-fields-with-nondegenerate-zeros`)와 `koch-curve` 의 π 는 둘 다 원주율이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

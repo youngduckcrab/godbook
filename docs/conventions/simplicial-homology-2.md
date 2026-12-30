@@ -35,6 +35,7 @@
 - **스퍼너**: 램지 강의의 스퍼너 정리(`sperner-theorem`)는 반사슬의 크기에 관한 것이고 스퍼너 보조정리가 아니다. 보조정리는 여전히 이 사이트에 없다(`ramsey-and-probabilistic-method.md`).
 - 브라우어 고정점 정리를 아무 콤팩트 볼록집합으로 옮긴 꼴은 게임이론 입문(`game-theory-intro.md`)의 `brouwer-for-compact-convex-sets` 이다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 십자다면체 모양 복합체 Oct_n 은 번호의 복합체이고, **교차다포체** O_d(`polytope-face-examples` (3))는 점들의 볼록 껍질이다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **브라우어 차수**(`brouwer-degree`)는 정칙값의 역상을 부호를 붙여 센 것이고 이 강의의 **사상도**와 정의가 다르다. 둘이 같다는 진술은 없다. 별칭 "Brouwer degree"는 두 항목에 다 있다. 짝수 차원 구면의 접벡터장과 고정점의 정리는 `brouwer-degree-applications` 에 다른 증명이 있다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -80,6 +80,7 @@
 - **노름과 대각합**: Nm_G, Tr_G 는 군의 원소에 걸친 곱과 합이다. 수체의 노름·대각합(`norm-and-trace-in-a-number-field`), 대수의 축소 노름, 노름공간의 노름과 정의가 다르다. **h(A)** 는 류수가 아니다.
 - **당김**: 당긴 확대 E ×_Q Q′ 는 섬유곱의 뜻이고, 작용의 당김 φ^*A 는 작용만 바꾼다.
 - **μ_n**: 복소수의 μ_n(`complex-numbers.md`)은 μ_n(ℂ) 이다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: π_f(`morse-functions-exist`)는 법벡터의 집합 E(M) 에서 ℝᴺ 으로 가는 사상이고, `extension-from-a-factor-set` 의 π_f 와 글자만 같다. E(M) 도 확대 E(f) 가 아니다. 단면 A_t, h_t 는 전사의 단면이 아니다.
 
 ## 번호로 인용하기 좋은 사실
 

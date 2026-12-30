@@ -27,6 +27,7 @@
 - 자유군과 피복 공간의 이름과 구별: 거듭제곱 사상 q_n 은 그 강의도 그대로 쓰고(`number-of-sheets` (4)), 융합곱의 q_A, q_B 와 궤도공간의 q 는 다른 함수다. 그 강의의 섬유의 점 옮기기 y·a 는 들어올림 대응 φ_y(a) 이다. 항목 안의 이름 𝒞 와 그 강의의 부분군의 켤레류 𝒞(H) 는 다르다. Λ_p 는 여기의 Λ 로 옮긴 부분군 Λ(P_y) 이다.
 - **글자 W 의 다른 뜻**: 감는 수 W(γ, a), 정보이론의 채널 W(a, b), 램지 강의의 판데르바르던 수 \operatorname{W}(r, k) 는 서로 다르다(`information-theory-intro.md`, `ramsey-and-probabilistic-method.md`).
 - 조르당 곡선 정리와 평면의 위상(`plane-topology.md`)과 겹치는 것: 그 강의의 **연속 로그**(`continuous-logarithm`)는 `winding-number` (3)의 것을 아무 위상공간 위의 함수로 넓힌 것이다. 감는 수 W(γ, a) 는 그대로 쓰고 닫힌 경로열과 그 유한 열의 W(Γ, a), W(𝚪, a) 로 넓힌다. 부채꼴 W(z; r, u, u′), W_𝔰(d, r) 은 감는 수가 아니다.
+- 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 매끄러운 호모토피(`smooth-homotopy`)는 **시각이 앞**(te₁ ⌢ x)이고 `homotopy-of-maps` 는 시각이 뒤이다. 별칭 "보르수크–울람 정리"가 `odd-maps-of-circle` 과 `borsuk-ulam-theorem`(모든 차원)에 다 있다. 이 강의의 것은 "1차원 보르수크–울람 정리"라고 적는다. **법 2 감음수** W₂(f, z)(`mod-2-winding-number`)는 0 이나 1 이고 감는 수 W(γ, a) 와 잇는 진술이 없다.
 
 ## 증명되어 번호로 인용하는 것
 
