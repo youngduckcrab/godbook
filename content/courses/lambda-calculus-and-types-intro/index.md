@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, number-theory-intro, analysis-intro, combinatorics-and-graphs, discrete-probability, mathematical-logic-intro]
 status: in-progress
 planned_units:
-  - 머리 축약과 표준화
   - 수와 함수
   - 결정 불가능성
   - 조합 논리
