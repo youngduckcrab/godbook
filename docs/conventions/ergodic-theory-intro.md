@@ -81,6 +81,7 @@
 
 ## 다른 강의와 겹치는 이름과 기호
 
+- 강의 확률과정 입문(`stochastic-processes-intro.md`)은 무한 열의 공간을 가산 시각의 경로 공간 𝒞_{T,S} 로 넓힌다(`path-space-over-countable-times` (7)). 여기의 **정상**은 일관된 함수의 성질이고 그 강의의 정상분포와의 관계는 `stationary-distribution` (4)(ii)이다. 그 강의의 **평균 귀환 시각** m_i 는 상태의 것이고, 이동 sh_m 은 여기의 shift 와 첫 글자의 번호가 다르다.
 - **동역학계 입문**(`dynamical-systems-intro.md`): 낱말, [w], shift, rot_α, e(t), 법 1로 등분포, f-불변을 그대로 쓴다. 그 강의는 낱말을 w 로 쓰고 여기서는 u, v 로 쓴다. b진 낱말(`normal-number`)의 글자는 0 부터이고 무한 열의 글자는 1 부터이다.
 - **마르코프 연쇄**(`markov-chains.md`): 에르고딕 연쇄, 정칙 연쇄, w, P 를 그대로 쓴다. 성분은 P_{i,j}(그 강의는 p_{i,j}), 무한 열의 첫 글자의 번호는 1(그 강의의 시각은 0 부터)이다. 그 강의의 V_y 는 방문 횟수, 여기의 V_N 은 집합이다.
 - **이산 확률**(`discrete-probability.md`): 분포 ρ 는 확률 질량 함수이다. 약한 큰 수의 법칙은 n 마다 다른 확률공간 위의 것이고, `strong-law-of-large-numbers` 는 무한 열의 집합대수 확률공간 하나 위의 것이다. `no-infinite-independent-family-on-discrete-space` 와 어긋나지 않는다(이산 확률공간이 아니다).

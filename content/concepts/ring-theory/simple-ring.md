@@ -13,15 +13,23 @@ sources:
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/SimpleModule/WedderburnArtin.lean:45, :61, :80; Mathlib/RingTheory/SimpleRing/Basic.lean:51, :58"
     checked: original
-    note: "단순환에서 반단순환, 아르틴 환, 극소 왼쪽 아이디얼이 있다는 것이 서로 같다는 것, 단순하고 아르틴인 것이 반단순이고 한 종류의 단순가군으로 되어 있다는 것과 같다는 것, 단순가군이 서로 동형이라는 것, 단순환에서 나가는 준동형이 단사이거나 0 = 1 인 환으로 간다는 것이다. 출처는 극소 왼쪽 아이디얼의 등형 성분이 전체라는 것으로 증명하고, 이 항목은 1 을 극소 왼쪽 아이디얼의 원소와 환의 원소의 곱의 합으로 적어 증명한다."
+    note: "단순환에서 반단순환, 아르틴 환, 극소 왼쪽 아이디얼이 있다는 것이 서로 같다는 것, 단순하고 아르틴인 것이 반단순이고 한 종류의 단순가군으로 되어 있다는 것과 같다는 것, 단순가군이 서로 동형이라는 것, 단순환에서 나가는 준동형이 단사이거나 0 = 1 인 환으로 간다는 것이다(SimpleRing/Basic.lean:58). 출처는 극소 왼쪽 아이디얼의 등형 성분이 전체라는 것으로 증명하고, 이 항목은 1 을 극소 왼쪽 아이디얼의 원소와 환의 원소의 곱의 합으로 적어 증명한다. SimpleRing/Basic.lean:51 은 나눗셈환이 단순환이라는 것이다."
   - ref: stacks-project-brauer
-    loc: "Tag 074E (1)–(5)"
+    loc: "Tag 074E (1)–(5), brauer.tex:280–318; Tag 0747, brauer.tex:140–159; Tag 074A, brauer.tex:192–206"
     checked: original
-    note: "체 위의 유한차원 단순 대수에서 단순가군이 하나뿐이라는 것, 가군이 차원으로 정해진다는 것, A 가 단순가군의 자기준동형환 L 위의 자기준동형환이라는 것, 중심이 같다는 것, 두 차원의 곱이 단순가군의 차원의 제곱이라는 것이다. (3)에 해당한다. 출처의 가군은 오른쪽 가군이고, 증명은 행렬환 위의 가군과 성분의 환 위의 가군의 범주 동치를 쓴다."
+    note: "체 위의 유한차원 단순 대수에서 단순가군이 하나뿐이라는 것, 가군이 차원으로 정해진다는 것, A 가 단순가군의 자기준동형환 L 위의 자기준동형환이라는 것, 중심이 같다는 것, 두 차원의 곱이 단순가군의 차원의 제곱이라는 것이다. (3)에 해당한다. 출처의 가군은 오른쪽 가군이고, 증명은 행렬환 위의 가군과 성분의 환 위의 가군의 범주 동치를 쓴다. Tag 0747 은 (3)의 (i)에 해당한다. Tag 074A 는 유한차원 단순 대수의 중심이 바탕 체의 유한 확대체라는 것이고, (4)는 중심이 체라는 것을 모든 단순환에서 직접 보인다."
   - ref: bresar-wedderburn-artin
-    loc: "Lemma 2.12, Example 2.13, Lemma 2.14, p.5; Theorem 3.1, p.7"
+    loc: "2.1절의 단순환의 정의, Examples 2.1, p.2; Remark 2.2, p.2–3; Lemma 2.12, Example 2.13, Lemma 2.14, p.5; Theorem 3.1, p.7"
     checked: original
-    note: "출처는 왼쪽 아르틴 환에 극소 왼쪽 아이디얼이 있다는 것과, 왼쪽 아르틴 환이 소환이면 나눗셈환 위의 행렬환이라는 것을(단순환은 소환이다) 멱등원으로 증명한다. (1)의 (다)에서 (가)로 가는 다른 증명이다."
+    note: "출처는 왼쪽 아르틴 환에 극소 왼쪽 아이디얼이 있다는 것과, 왼쪽 아르틴 환이 소환이면 나눗셈환 위의 행렬환이라는 것을(단순환은 소환이다) 멱등원으로 증명한다. (1)의 (다)에서 (가)로 가는 다른 증명이다. 확인 질문 '단순환과 단순가군의 \"단순\"은 같은 조건인가?'의 답은 Examples 2.1 과 Remark 2.2 에서 나눗셈환과 행렬환의 왼쪽 아이디얼에 관해 적은 것과 같다."
+  - ref: coquand-lombardi-neuwirth-central-simple-algebras
+    loc: "Basic definitions, p.4; Theorem 2.3 과 그 아래의 설명, p.6–7"
+    checked: original
+    note: "출처는 단순하고 가환인 유한차원 대수가 바탕 체의 유한 확대체라고 적으며, (4)의 마지막 문장에 해당한다. Theorem 2.3 은 멱등원을 나누어 (3)의 (i)을 얻는 다른 증명이다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "1.4 Ideals, p.10"
+    checked: original
+    note: "출처는 양쪽 아이디얼이 0 과 A 뿐인 대수를 단순하다고 한다. 이 항목의 단순 대수와 같은 조건이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

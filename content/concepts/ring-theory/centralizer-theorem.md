@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 단순 A-가군 M 과 L = End_A(M) 을 잡고 B 의 중심화를 M 위의 B ⊗ L^op-자기준동형 전체로 보아 차원을 센다. (1), (2)의 증명은 이것을 왼쪽 가군으로 옮긴 것이다. 출처의 (3)은 C 의 중심화가 B 라는 것이고, Lemma 074U 가 (4)의 뒷문장이다."
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
-    loc: "Theorem 3.7, p.8"
+    loc: "Theorem 3.6, Theorem 3.7, p.8"
     checked: original
-    note: "출처는 중심 단순 부분대수 B 에 대하여 A 가 B 와 그 중심화의 텐서곱이라는 것을 말한다. 이때 A 는 중심 단순 대수라고 가정하지 않는다."
+    note: "Theorem 3.7 은 중심 단순 부분대수 B 에 대하여 A 가 B 와 그 중심화의 텐서곱이라는 것을 말한다. 이때 A 는 중심 단순 대수라고 가정하지 않는다. Theorem 3.6 은 B 가 행렬대수 M_q(F) 인 경우이고, A 가 중심화 위의 행렬환 M_q(C) 가 된다고 적는다. 첫째 확인 질문은 이 정리에서 A = M₆(k), q = 2 인 경우이다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "3.10절, Problem 3.23 (a)–(c), p.44"
+    checked: original
+    note: "출처는 SU(2) 의 2차원 표현을 실 4차원 표현으로 볼 때 그 자기준동형 전체가 사원수의 환이라는 것을 보이라고 한다. 예시 가운데 4 × 4 실행렬 안의 사원수를 다루는 것과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 오른쪽 가군으로 쓰고, 단순 A-가군 M 과 L = End_A(M) 에 대하여 M 위의 두 B ⊗ L^op-가군 구조를 견주어 f(b) = xg(b)x⁻¹ 인 x 를 얻는다. (1)의 증명은 이것을 왼쪽 가군으로 옮긴 것이고, 그러면 반대환 없이 B ⊗ L 이 된다. 이 항목은 g(b) = uf(b)u⁻¹ 로 쓰므로 u 는 출처의 x⁻¹ 의 자리에 있다. Lemma 074R 이 (2)의 첫 문장이다."
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
-    loc: "Theorem 3.3, p.7"
+    loc: "Proposition 1.4, p.5; Theorem 3.3, p.7; Remark 3.5, p.8"
     checked: original
-    note: "출처는 중심 단순 대수의 자기동형이 내부적이라는 것을, 행렬대수가 되는 확대에서 증명하고 내려오는 방법으로 보인다. (2)의 첫 문장과 같은 진술이고 증명은 다르다."
+    note: "출처는 중심 단순 대수의 자기동형이 내부적이라는 것을, 행렬대수가 되는 확대에서 증명하고 내려오는 방법으로 보인다. (2)의 첫 문장과 같은 진술이고 증명은 다르다. Remark 3.5 는 A ⊗ A^op 가 행렬대수라는 것을 써서 자기동형을 행렬대수로 늘리는 다른 증명이다. Proposition 1.4 는 행렬대수의 자기동형군이 PGL_q(F) 라는 것으로, (2)의 끝에서 행렬대수를 다룬 것에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

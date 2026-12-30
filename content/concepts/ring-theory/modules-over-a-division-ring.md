@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "단순가군의 자기준동형환이 나눗셈환이라는 것이다. 나눗셈환 위의 가군은 이렇게 단순가군을 자기준동형환 위의 가군으로 볼 때 나온다."
   - ref: stacks-project-brauer
-    loc: "Tag 074E"
+    loc: "Tag 074E (5), brauer.tex:280–318; 정의 definition-skew-field 아래의 문단, brauer.tex:52–56"
     checked: original
-    note: "출처는 단순가군 M 의 자기준동형환 L 위에서 M 의 차원을 쓰고, 체 위의 차원 사이의 등식 [A : k][L : k] = dim_k(M)² 을 적는다. (4)의 (ii)는 이런 계산에 쓰는 차원의 곱셈 공식이다."
+    note: "출처는 단순가군 M 의 자기준동형환 L 에 대하여 A 가 M 의 L 위의 자기준동형환이라는 것과, 체 위의 차원 사이의 등식 [A : k][L : k] = dim_k(M)² 을 적는다. (4)의 (ii)는 이런 계산에 쓰는 차원의 곱셈 공식이다. 출처는 나눗셈환 위의 모든 가군이 자유 가군이라는 것을 초른의 보조정리로 말하고, 이 항목은 유한생성인 가군만 다룬다."
+  - ref: bresar-wedderburn-artin
+    loc: "Examples 2.5 (b), p.3"
+    checked: original
+    note: "출처는 나눗셈환 위의 벡터공간에 기저가 있고 모든 기저의 크기가 같다는 것을 증명을 생략하고 적는다. (1)은 유한생성인 경우에 이것을 증명한 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

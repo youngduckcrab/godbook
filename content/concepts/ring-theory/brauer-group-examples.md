@@ -14,6 +14,18 @@ sources:
     loc: "Lemma 074M, brauer.tex:449–461"
     checked: original
     note: "Lemma 074M 이 (1)이다. 출처는 중심 나눗셈대수의 원소가 생성하는 부분환이 체라는 것에서 바로 증명한다."
+  - ref: coquand-lombardi-neuwirth-central-simple-algebras
+    loc: "Lemma 3.1, p.7"
+    checked: original
+    note: "대수적으로 닫힌 체 위의 중심 단순 대수가 행렬대수라는 것으로, (1)에 해당한다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "7.1절 Quaternion Algebras and Brauer group, Remark 7.8, p.85; 7.4절 Classifying invariants over local and global fields, Lemma 7.30 의 증명, p.94"
+    checked: original
+    note: "Remark 7.8 은 유한체를 중심으로 하는 나눗셈대수가 그 체뿐이라는 것을 웨더번의 정리로 적는다. (2)와 같은 내용이다. Lemma 7.30 의 증명은 실수체 위의 사원수 나눗셈대수가 ℍ 뿐이라고 적는다. (3)의 (i)과 관련된다."
+  - ref: bresar-shulman-frobenius-theorem
+    loc: "2절, Theorem 2.1, p.3"
+    checked: original
+    note: "프로베니우스 정리이다. (3)의 (i)에서 실수 위의 중심 나눗셈대수를 모두 찾는 데 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

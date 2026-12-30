@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처의 보조정리는 중심 단순 대수의 스칼라를 확대해도 중심 단순 대수라는 것이다. 이 항목은 그 앞에 필요한 스칼라 확대의 계산을 따로 모은 것이다."
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
-    loc: "1절의 Basic definitions, p.3–4; Corollary 3.9, p.8"
+    loc: "1절의 Basic definitions, p.3–4; Corollary 3.9, Remark 3.12, p.8"
     checked: original
-    note: "출처는 A 의 구조상수를 그대로 두고 계수만 B 로 바꾼 대수로 B ⊗ A 를 설명한다. (1)의 (i)이 여기에 해당한다. Corollary 3.9 의 K 는 F 를 품는 체이고, 이 항목에서는 체 사이의 준동형 η 를 쓴다."
+    note: "출처는 A 의 구조상수를 그대로 두고 계수만 B 로 바꾼 대수로 B ⊗ A 를 설명한다. (1)의 (i)이 여기에 해당한다. Corollary 3.9 의 K 는 F 를 품는 체이고, 이 항목에서는 체 사이의 준동형 η 를 쓴다. 반례 '체를 확대하면 체가 아닐 수 있다'에서 0 이 되는 곱의 한 인수는 Remark 3.12 의 원소 x ⊗ 1 − 1 ⊗ x 와 같은 발상이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "7.1절 Quaternion Algebras and Brauer group, Remark 7.5 c), p.84–85"
+    checked: original
+    note: "출처는 사원수 나눗셈대수를 이차 확대체 위의 2 × 2 행렬환 안에 넣는다. 예시 '사원수를 복소수로 확대하기'에서 𝐇 가 복소 행렬의 환에 들어 있는 것은 그 가운데 (−1, −1) 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

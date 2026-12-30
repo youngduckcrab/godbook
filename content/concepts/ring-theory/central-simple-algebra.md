@@ -11,17 +11,21 @@ requires: [field, center-and-opposite-ring, simple-ring, division-ring, matrix-r
 proof: full
 sources:
   - ref: stacks-project-brauer
-    loc: "Lemma 074B, brauer.tex:208–243; Lemma 074C, brauer.tex:245–257; Lemma 074F, brauer.tex:320–335; Lemma 074H, brauer.tex:347–356"
+    loc: "Lemma 074B, brauer.tex:208–243; Lemma 074C, brauer.tex:245–257; Lemma 074F, brauer.tex:320–335; Lemma 074G, brauer.tex:337–345; Lemma 074H, brauer.tex:347–356"
     checked: original
-    note: "출처는 항의 수가 가장 적은 텐서를 잡아 단순성을 증명하고, 양쪽 아이디얼의 꼴과 텐서곱, 스칼라 확대를 차례로 얻는다. (3)의 증명은 같은 방법이다."
+    note: "출처는 항의 수가 가장 적은 텐서를 잡아 단순성을 증명하고, 양쪽 아이디얼의 꼴과 텐서곱, 스칼라 확대를 차례로 얻는다. (3)의 증명은 같은 방법이다. Lemma 074G 는 중심 단순 대수 둘의 텐서곱이 중심 단순 대수라는 것으로, (4)의 (iii)에 해당한다."
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
     loc: "Basic examples, p.4; Corollary 3.10, Corollary 3.11, Remark 3.12, p.8"
     checked: original
-    note: "출처의 대수는 유한 기저를 갖는 것이다. Remark 3.12 는 바탕 체보다 큰 유한 확대체 K 에서 K ⊗ K 가 단순하지 않다는 것이고, 이 항목의 반례는 그 가운데 K = ℂ 인 경우를 계산한 것이다."
+    note: "출처의 대수는 유한 기저를 갖는 것이다. Remark 3.12 는 바탕 체보다 큰 유한 확대체 K 에서 K ⊗ K 가 단순하지 않다는 것이고, 반례 '단순 대수끼리의 텐서곱은 단순하지 않을 수 있다'는 그 가운데 K = ℂ 인 경우를 계산한 것이다. 둘째 확인 질문에서 0 이 되는 곱의 한 인수도 Remark 3.12 의 원소 x ⊗ 1 − 1 ⊗ x 와 같은 꼴이다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/Algebra/Central/Defs.lean:67; Mathlib/Algebra/Central/TensorProduct.lean:41, :51, :63, :68, :75, :81; Mathlib/Algebra/Central/Matrix.lean:20, :30"
     checked: original
     note: "출처는 중심이 바탕 환뿐이라는 조건(central)을 단순성, 유한차원과 떼어 따로 정의하고, 텐서곱과 행렬환의 중심을 다룬다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "2.5절, Example 2.14 의 2번, p.27"
+    checked: original
+    note: "출처는 위삼각행렬의 대수의 근기가 대각성분이 0 인 위삼각행렬 전체라는 것을 적는다. 반례 '중심이 바탕 체뿐이어도 단순환이 아닐 수 있다'와 같은 대상이다. 그 반례의 양쪽 아이디얼은 n = 2 일 때의 이 근기이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

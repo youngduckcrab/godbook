@@ -11,9 +11,9 @@ requires: [division-ring, center-and-opposite-ring, minimal-polynomial-in-a-fini
 proof: full
 sources:
   - ref: bresar-shulman-frobenius-theorem
-    loc: "2절, Theorem 2.1, p.3"
+    loc: "2절, 첫머리의 글, p.2, Theorem 2.1, p.3; 3절, Theorem 3.4 의 증명, p.5"
     checked: original
-    note: "출처는 제곱이 −1 인 원소 a 와 1, a 의 일차결합이 아닌 b 에 대하여, x 를 ax + xa 로 보내는 사상이 1, a, b 가 생성하는 3차원 공간에서 실수인 고윳값을 갖는다는 것으로 a 와 반교환하는 원소를 찾는다. 이 항목은 제곱이 0 이하의 실수인 원소들의 부분공간에 내적을 주고 직교하는 원소를 차례로 찾는다. 유한차원이라는 가정을 '대수적'으로 바꾸어도 된다는 것은 출처의 증명 바로 뒤에 적혀 있다."
+    note: "출처는 제곱이 −1 인 원소 a 와 1, a 의 일차결합이 아닌 b 에 대하여, x 를 ax + xa 로 보내는 사상이 1, a, b 가 생성하는 3차원 공간에서 실수인 고윳값을 갖는다는 것으로 a 와 반교환하는 원소를 찾는다. 이 항목은 제곱이 0 이하의 실수인 원소들의 부분공간에 내적을 주고 직교하는 원소를 차례로 찾는다. 유한차원이라는 가정을 모든 원소가 대수적(algebraic)이라는 가정으로 바꾸어도 된다는 것은 출처의 증명 바로 뒤에 적혀 있다. 첫째 확인 질문의 논법은 p.2 에서 홀수 차원의 나눗셈대수가 1차원뿐임을 보이는 것과 같다. 예시의 M₄(ℝ) 안의 나눗셈환은 Theorem 3.4 의 증명에서 ℍ 가 정칙 표현으로 M₄(ℝ) 에 들어간다고 한 것과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

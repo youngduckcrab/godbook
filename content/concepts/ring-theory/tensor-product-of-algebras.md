@@ -18,6 +18,10 @@ sources:
     loc: "Lemma 0749, brauer.tex:177–190; Lemma 074A, brauer.tex:192–206"
     checked: original
     note: "0749 는 텐서곱의 중심화가 중심화의 텐서곱이라는 것이고, 074A 는 중심에 관한 것이다. (7)은 이것을 유한차원 대수에서만 진술하고 기저로 증명한다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "2.10절 Representations of tensor products, 첫머리의 글과 Exercise, Remark 2.27, p.31"
+    checked: original
+    note: "출처는 A ⊗ B 의 곱셈을 식으로 적는다. (5)의 (ii)의 동형은 바로 뒤의 Exercise 이다. Remark 2.27 은 A = B = C(x) 일 때 A ⊗ B 가 체가 아니라고 적는다. 둘째 확인 질문의 끝에서 체끼리의 텐서곱이 나눗셈환이 아닐 수 있다고 한 것과 같은 결론이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

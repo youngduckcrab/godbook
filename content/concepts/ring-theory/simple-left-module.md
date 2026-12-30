@@ -11,17 +11,17 @@ requires: [ring, left-module, homomorphism-of-left-modules, direct-sum-of-left-m
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 1.12, p.8; Proposition 1.16, p.8–9; Corollary 1.17, Corollary 1.18, p.9"
+    loc: "Definition 1.12, p.8; Proposition 1.16, p.8–9; Corollary 1.17 과 그 아래의 Remark, Corollary 1.18, Example 1.19 의 2, p.9; Problem 1.25 (a), (b), p.11"
     checked: original
-    note: "출처는 아무 체 위의 대수의 기약 표현에서 슈어 보조정리를 증명하고, 대수적으로 닫힌 체 위의 유한차원 기약 표현에서 자기준동형이 스칼라배라는 것과 가환 대수의 유한차원 기약 표현이 1차원이라는 것을 이끌어 낸다. 스칼라배라는 것은 고윳값이 있다는 것으로 증명하고, (4)의 (iii)은 자기준동형환이 유한차원 나눗셈대수라는 것으로 증명한다."
+    note: "출처는 아무 체 위의 대수의 기약 표현에서 슈어 보조정리를 증명하고, 대수적으로 닫힌 체 위의 유한차원 기약 표현에서 자기준동형이 스칼라배라는 것과 가환 대수의 유한차원 기약 표현이 1차원이라는 것을 이끌어 낸다. 스칼라배라는 것은 고윳값이 있다는 것으로 증명하고, (4)의 (iii)은 자기준동형환이 유한차원 나눗셈대수라는 것으로 증명한다. Problem 1.25 의 (a)는 기약 표현이라는 것이 0 이 아닌 모든 벡터가 표현을 생성한다는 것과 같다는 것이고 (1)이다. Remark 의 실수체 위의 복소수는 예시 '자기준동형환이 바탕 체보다 클 때'와 같은 대상이다. Example 1.19 의 2 는 k[x] 의 1차원 표현들이 서로 동형이 아니라는 것이며, 확인 질문 '$k[X]$-가군으로서 $k[X]/(X - a)k[X]$와 $k[X]/(X - b)k[X]$는 언제 동형인가?'의 답과 같다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Theorem 2.6 과 그 아래 Exercise, p.24–25"
+    loc: "Theorem 2.6 과 그 아래 Exercise, p.24–25; Theorem 2.12 의 증명, p.26"
     checked: original
-    note: "출처의 연습문제는 대수의 직합의 기약 표현이 한 인자의 기약 표현에서 나온다는 것을 묻는다. (6)은 이것을 단위원을 갖는 환의 직곱에서 적은 것이다."
+    note: "출처의 연습문제는 대수의 직합의 기약 표현이 한 인자의 기약 표현에서 나온다는 것을 묻는다. (6)은 이것을 단위원을 갖는 환의 직곱에서 적은 것이다. Theorem 2.12 의 증명은 유한차원 대수의 기약 표현이 유한차원이라는 것을 V = Av 로 보이며, (4)의 (i)과 같은 논법이다. 기약 표현의 종류가 유한 개라는 것도 이 정리에 있고 (2)의 (iii)에 해당한다."
   - ref: stacks-project-brauer
-    loc: "Tag 0746"
+    loc: "Tag 0746, lemma-simple-module, brauer.tex:119–138"
     checked: original
-    note: "출처는 체 위의 유한차원 대수에서 단순가군의 존재와, 단순가군의 0 이 아닌 준동형과 자기준동형환에 관한 사실을 적는다. 출처의 가군은 오른쪽 가군이다."
+    note: "출처는 체 위의 유한차원 대수에서 단순가군이 있다는 것, 0 이 아닌 가군이 단순 부분가군을 갖는다는 것, 단순가군이 유한차원이라는 것, 그 자기준동형환이 나눗셈환이라는 것을 적는다. 뒤의 둘이 (4)의 (i)과 (3)의 (iii)에 해당한다. 출처의 가군은 오른쪽 가군이다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/SimpleModule/Basic.lean:167, :502, :522"
     checked: original

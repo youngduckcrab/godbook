@@ -10,21 +10,21 @@ summary: 곱셈이 가환이 아닌 환에서 왼쪽 아이디얼과 오른쪽 �
 requires: [ring, field, subring, ideal, ring-homomorphism, subgroup, direct-product-of-rings, tensor-algebra, dimension-over-a-field, quotient-ring, modules-vector-spaces-and-abelian-groups, ring-examples]
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "1.4 Ideals, p.10; 1.3 Representations, Problem 1.21, Problem 1.22, p.10"
+    loc: "1.4 Ideals, p.10; 1.5 Quotients, p.11; 1.3 Representations, Problem 1.21, Problem 1.22, p.10"
     checked: original
-    note: "출처는 체 위의 결합 대수에서 왼쪽, 오른쪽, 양쪽 아이디얼을 정의하고(1.4절), 연습문제 1.21 에서 중심을, 1.22 에서 순서를 바꾼 곱을 갖는 대수를 쓴다. 이 항목은 왼쪽·오른쪽 아이디얼과 중심, 반대환을 단위원을 갖는 환에서 정의한다."
+    note: "출처는 체 위의 결합 대수에서 왼쪽, 오른쪽, 양쪽 아이디얼을 정의하고(1.4절), 연습문제 1.21 에서 중심을, 1.22 에서 순서를 바꾼 곱을 갖는 대수를 쓴다. 이 항목은 왼쪽·오른쪽 아이디얼과 중심, 반대환을 단위원을 갖는 환에서 정의한다. 1.4절은 오른쪽 아이디얼이 대수 A^op 의 정칙 표현의 부분표현과 같다고 적으며, (3)의 (iii)이 이것이다. 1.5절은 양쪽 아이디얼에 대한 몫 A/I 가 다시 대수임을 보이며, (6)의 (iv)가 이것이다."
   - ref: stacks-project-brauer
-    loc: "Noncommutative algebras 절의 첫 문단과 정의 definition-opposite, brauer.tex:33–39, 77–82"
+    loc: "Noncommutative algebras 절의 첫 문단과 정의 definition-opposite, 중심화의 정의, brauer.tex:32–37, 73–78, 169–175"
     checked: original
-    note: "출처의 대수는 k 를 중심으로 보내는 환 준동형이 주어진 환이고, 곱의 순서를 뒤집은 대수를 'opposite algebra' 라 한다. (6)의 구조 사상과 반대대수가 이것이다. 출처의 대수는 영환일 수 있고, 이 항목의 k-대수는 1 ≠ 0 이다."
+    note: "출처의 대수는 k 를 중심으로 보내는 환 준동형이 주어진 환이고, 곱의 순서를 뒤집은 대수를 'opposite algebra' 라 한다. (6)의 구조 사상과 반대대수가 이것이다. 출처의 대수는 영환일 수 있고, 이 항목의 k-대수는 1 ≠ 0 이다. 부분대수의 중심화가 k-대수라는 것도 적으며, (6)의 (ii)에 해당한다."
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
-    loc: "Lemma 1.1 앞의 중심화와 Basic definitions, p.3–4"
+    loc: "Lemma 1.1 앞의 중심화와 Basic definitions, p.3–4; Lemma 2.2, p.6"
     checked: original
-    note: "출처는 부분대수가 1 을 품는다고 약속하고 중심화가 부분대수라고 적는다. (1)의 (i)과 (6)의 (ii)에서 증명을 적었다."
+    note: "출처는 부분대수가 1 을 품는다고 약속하고 중심화가 부분대수라고 적는다. (1)의 (i)과 (6)의 (ii)에서 증명을 적었다. Lemma 2.2 의 증명은 eAe 를 x = exe 인 원소 전체로 적고, 진술은 e 가 그 단위원이며 eAe 가 A 의 부분대수는 아니라고 적는다. (4)와 반례 '부분환 $eRe$가 $R$의 단위원을 품지 않을 수 있다'가 이것이다."
   - ref: bresar-wedderburn-artin
-    loc: "Lemma 2.12, p.5"
+    loc: "2절의 한쪽 아이디얼의 정의, p.2; 2.4절의 멱등원의 정의와 Lemma 2.10 앞의 문장, Example 2.11, p.4"
     checked: original
-    note: "멱등원 e 에 대한 환 eRe 가 나오는 자리이다. (4)는 eRe 를 ex = x = xe 인 원소 전체로도 적고 단위원이 e 임을 보인다."
+    note: "출처는 멱등원 e 에 대하여 eRe 가 단위원 e 를 갖는 환이라고 증명 없이 적는다. (4)는 eRe 를 ex = x = xe 인 원소 전체로도 적고 단위원이 e 임을 보인다. 예시 '$2 \\times 2$ 행렬환의 왼쪽 아이디얼과 오른쪽 아이디얼'의 L 은 Example 2.11 의 한 열 말고는 0 인 행렬 전체와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

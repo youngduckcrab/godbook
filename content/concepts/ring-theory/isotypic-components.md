@@ -11,7 +11,7 @@ requires: [ring, left-module, homomorphism-of-left-modules, direct-sum-of-left-m
 proof: full
 sources:
   - ref: mathlib4-noncommutative-algebra
-    loc: "Mathlib/RingTheory/SimpleModule/Isotypic.lean:176, :311, :471"
+    loc: "Mathlib/RingTheory/SimpleModule/Isotypic.lean:176, :319, :471"
     checked: original
     note: "출처는 S 와 동형인 부분가군 전체의 합을 등형 성분으로 정의하고, 준동형이 등형 성분을 등형 성분으로 보낸다는 것과 자기준동형으로 보존되는 부분가군이 등형 성분 몇 개의 합이라는 것을 증명한다. 이 항목은 반단순가군에서만 정의하고, 원소마다 유한 개의 합으로 적는다."
   - ref: mathlib4-noncommutative-algebra
@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "유한생성 반단순가군의 자기준동형환이 단순 부분가군의 자기준동형환 위의 행렬환의 직곱과 동형이라는 정리이다. (3)과 같은 내용이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Proposition 2.2, p.23"
+    loc: "Proposition 2.2 와 그 앞의 Remark, p.23; Proposition 2.16 의 증명, p.27"
     checked: original
-    note: "출처는 서로 동형이 아닌 기약 표현을 여러 번 더한 표현의 부분표현이 종류마다 나뉜다는 것을 증명한다. (1)의 (iii)에 해당한다."
+    note: "출처는 서로 동형이 아닌 기약 표현을 여러 번 더한 표현의 부분표현이 종류마다 나뉜다는 것을 증명한다. (1)의 (iii)에 해당한다. Remark 는 반단순 표현을 기약 표현의 종류 X 마다의 Hom_A(X, V) ⊗ X 의 직합으로 적으며, 그 한 항이 등형 성분이다. Proposition 2.16 의 증명은 정칙 표현의 자기준동형 대수를 종류마다의 행렬대수의 직합으로 적고, (3)에서 자기준동형환이 체인 경우이다."
+  - ref: stacks-project-brauer
+    loc: "Tag 074E (6), brauer.tex:280–318"
+    checked: original
+    note: "체 위의 유한차원 단순 대수의 유한차원 가군에서 자기준동형환이 단순가군의 자기준동형환 위의 행렬대수라는 것이다. (3)에서 단순가군이 한 종류인 경우이다. 출처의 가군은 오른쪽 가군이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,9 @@ requires: [field, group-algebra, center-and-opposite-ring, conjugacy-class, sums
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.1절, Theorem 3.1 (ii), p.33; 3.2절, Theorem 3.5, Corollary 3.6, p.34"
+    loc: "3.1절, Theorem 3.1 (ii), p.33; 3.2절, Theorem 3.5, Corollary 3.6, p.34; 3.3절의 3번, pp.35–36; 3.5절, Theorem 3.8 과 증명, p.37, 그 뒤의 Exercise, p.38; 4.4절, Proposition 4.17 의 증명, p.51"
     checked: original
-    note: "출처의 Theorem 3.1 (ii) 가 이 항목의 (3)의 동형이고 Corollary 3.6 이 (2)의 개수이다. 출처는 지표가 류함수의 공간의 기저라는 것으로 개수를 센다. 이 항목은 류합이 중심의 기저라는 것과 반단순환의 중심의 차원으로 센다. (3)의 동형과 (4)는 이 사이트의 지표 이론의 항목을 인용해 이 항목에서 증명한다."
+    note: "출처의 Theorem 3.1 (ii) 가 이 항목의 (3)의 동형이고 Corollary 3.6 이 (2)의 개수이다. 출처는 지표가 류함수의 공간의 기저라는 것으로 개수를 센다. 이 항목은 류합이 중심의 기저라는 것과 반단순환의 중심의 차원으로 센다. 류합이 중심에 든다는 것은 Proposition 4.17 의 증명에 있다. p.38 의 Exercise 의 ψ_i 가 (4)의 e_χ 이고, 출처는 그것이 기약 표현마다 항등이나 0 으로 작용한다는 것과 서로 곱하면 0 인 멱등원이라는 것을 문제로 낸다. 예시 '자명한 지표의 멱등원'의 원소는 Theorem 3.8 의 증명에 나오는 P 이고, 예시 '직교 관계를 다시 읽기'의 결론은 기약 지표에 대한 Theorem 3.8 이다. 둘째 확인 질문의 계산은 3.3절의 3번이 사원수군의 기약 표현의 차원을 구하는 것과 같다. (3)의 동형과 (4)는 이 사이트의 지표 이론의 항목을 인용해 이 항목에서 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

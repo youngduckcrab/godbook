@@ -14,6 +14,10 @@ sources:
     loc: "Theorem 074Q, brauer.tex:483–508; Theorem 074T, brauer.tex:528–564"
     checked: original
     note: "이 항목은 출처의 두 정리, 곧 스콜렘–뇌터 정리와 중심화 정리를 행렬대수에 쓴 것이다."
+  - ref: bresar-shulman-frobenius-theorem
+    loc: "3절, Theorem 3.1 과 증명, p.4; Theorem 3.4 와 증명, pp.4–5"
+    checked: original
+    note: "Theorem 3.1 은 유한차원 실 대수에 제곱이 −1 인 원소가 있을 조건이다. 행렬대수 Mₙ(ℝ) 에서는 n 이 짝수라는 것이고, 증명이 고르는 원소는 2 × 2 회전 행렬을 대각선에 늘어놓은 것이다. 제곱이 −I 인 실행렬을 다루는 예시와 같은 대상이다. Theorem 3.4 는 ℍ 가 들어갈 조건이고, 증명은 ℍ 가 정칙 표현으로 M₄(ℝ) 에 들어간다는 것을 쓴다. 사원수를 4 × 4 실행렬로 옮기는 예시와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

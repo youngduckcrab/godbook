@@ -11,9 +11,9 @@ requires: [field, group-algebra, characteristic-of-a-ring, semisimple-module, se
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.1절, Theorem 3.1, p.33, Proposition 3.2, pp.33–34"
+    loc: "3.1절, Theorem 3.1, p.33, Proposition 3.2, pp.33–34, Example 3.3, p.34; 3.2절, Corollary 3.6 뒤의 Exercise 의 힌트, p.35; 2.5절, Corollary 2.13, p.26, Proposition 2.16, p.27; 3.6절, Remark 3.13, p.39"
     checked: original
-    note: "출처는 사영을 군에 대해 평균하여 불변인 여공간을 만드는 것으로 반단순성을 증명하고, 역은 슈어 보조정리로 자명 표현이 군대수에 들어오고 나가는 사상을 견주어 증명한다. 이 항목은 앞 방향을 대각합 형식으로, 역을 멱영 아이디얼로 증명하고, 평균은 (2)의 (ii)에 따로 적는다. (3)의 (ii)의 여가군이 없다는 증명은 출처의 역의 증명에 나오는 두 사상과 같은 원소를 쓴다."
+    note: "출처는 사영을 군에 대해 평균하여 불변인 여공간을 만드는 것으로 반단순성을 증명하고, 역은 슈어 보조정리로 자명 표현이 군대수에 들어오고 나가는 사상을 견주어 증명한다. 이 항목은 앞 방향을 대각합 형식으로, 역을 멱영 아이디얼로 증명하고, 평균은 (2)의 (ii)에 따로 적는다. (3)의 (ii)의 여가군이 없다는 증명은 출처의 역의 증명에 나오는 두 사상과 같은 원소를 쓴다. (3)의 (i)의 N² = 0 은 p.35 의 힌트에 있다. (4)의 부등식과 등호 조건은 Corollary 2.13 과 Proposition 2.16 이 유한차원 대수에 대하여 적은 것을 군대수에 쓴 것에 해당한다. 반례 '표수가 위수를 나누면 불변인 여공간이 없을 수 있다'의 군은 Example 3.3 에서 p = 2 인 경우이다. 반례 '군이 유한하다는 가정을 빼면 불변인 여공간이 없을 수 있다'의 표현은 Remark 3.13 이 G = ℤ 에서 직합으로 나뉘지 않지만 기약이 아닌 표현이 있다고 한 것의 한 예이다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RepresentationTheory/Maschke.lean:144 (exists_leftInverse_of_injective), Maschke.lean:163 (exists_isCompl)"
     checked: original

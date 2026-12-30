@@ -11,9 +11,9 @@ requires: [field, center-and-opposite-ring, minimal-polynomial-in-a-finite-dimen
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "2.5절, Definition 2.9, Proposition 2.11, p.26; Definition 2.15, p.27"
+    loc: "2.5절, Definition 2.9, Proposition 2.11, p.26; Definition 2.15, p.27; Corollary 3.6 다음의 Exercise, p.35"
     checked: original
-    note: "근기가 가장 큰 멱영 아이디얼이고 근기가 0 인 유한차원 대수를 반단순이라 한다는 것이 이 항목의 바탕이다. 대각합 형식으로 쓴 판정과 그 증명은 이 바탕 위에서 이 항목에서 쓴 것이다."
+    note: "근기가 가장 큰 멱영 아이디얼이고 근기가 0 인 유한차원 대수를 반단순이라 한다는 것이 이 항목의 바탕이다. p.35 의 Exercise 의 힌트는 제곱이 0 인 원소의 대각합이 모든 유한차원 표현에서 0 이라는 것을 쓰며, (3)의 (i)에서 제곱이 0 인 경우이다. 이 항목은 이런 사실을 왼쪽 곱하기에 써서 대각합 형식의 판정을 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

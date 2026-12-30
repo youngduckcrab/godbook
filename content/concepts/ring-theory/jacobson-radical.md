@@ -12,11 +12,11 @@ sources:
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/Jacobson/Radical.lean:46, :131, :133, :136; Mathlib/RingTheory/Jacobson/Ideal.lean:96, :291"
     checked: original
-    note: "출처는 근기를 극대 왼쪽 아이디얼 전체의 교집합으로 정의하고, x 가 근기에 속하는 것이 모든 y 에서 zyx + z = 1 인 z 가 있다는 것과 같다고 진술한다. 이 항목은 그 원소의 조건을 정의로 삼고, 극대 왼쪽 아이디얼을 쓰지 않고 (1)–(4)를 증명한다. 두 정의를 잇는 정리는 환에 조건을 두어 다른 항목에서 진술한다."
+    note: "출처는 근기를 극대 왼쪽 아이디얼 전체의 교집합으로 정의하고, x 가 근기에 속하는 것이 모든 y 에서 zyx + z = 1 인 z 가 있다는 것과 같다고 진술한다. 이 항목은 그 원소의 조건을 정의로 삼고, 극대 왼쪽 아이디얼을 쓰지 않고 (1)–(4)를 증명한다. 두 정의를 잇는 정리는 환에 조건을 두어 다른 항목에서 진술한다. Ideal.lean:291 은 가환환에서만 말하는 것으로, 모든 y 에서 xy + 1 이 가역원이라는 조건이며 (5)의 (i)에 해당한다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "2.5절, Definition 2.9, Proposition 2.10, p.26"
+    loc: "2.5절, Definition 2.9, Proposition 2.10, Proposition 2.11 (i), p.26"
     checked: original
-    note: "출처는 유한차원 대수에서만, 모든 기약 표현에서 0 으로 작용하는 원소의 집합으로 근기를 정의한다. 양쪽 아이디얼이라는 것이 (1)이다."
+    note: "출처는 유한차원 대수에서만, 모든 기약 표현에서 0 으로 작용하는 원소의 집합으로 근기를 정의한다. 양쪽 아이디얼이라는 것이 (1)이다. Proposition 2.11 의 (i)은 멱영인 양쪽 아이디얼이 근기에 포함된다는 것이고 (4)의 둘째 문장에 해당한다. 출처는 단순가군에 작용하는 것으로 증명하고, 이 항목은 1 − x 의 역원을 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

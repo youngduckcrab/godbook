@@ -11,13 +11,13 @@ requires: [ring, left-module, homomorphism-of-left-modules, center-and-opposite-
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 1.14, p.8"
+    loc: "Definition 1.14, p.8; Theorem 2.6 아래의 Exercise, p.25"
     checked: original
-    note: "출처는 대수의 두 표현의 직합을 V_1 ⊕ V_2 위의 작용 ρ(a)(v_1 ⊕ v_2) = ρ_1(a)v_1 ⊕ ρ_2(a)v_2 로 정의한다. (1)은 유한 개의 직합으로 적었다."
+    note: "출처는 대수의 두 표현의 직합을 V_1 ⊕ V_2 위의 작용 a(v_1 ⊕ v_2) = av_1 ⊕ av_2 로 정의한다. (1)은 유한 개의 직합으로 적었다. Exercise 는 대수의 직합 위의 표현 V 를 인자마다의 단위원으로 1_i V 로 나누고, 거꾸로 인자마다의 표현에서 직합의 표현을 만든다. (5)가 이것이다."
   - ref: bresar-wedderburn-artin
-    loc: "Theorem 3.1 의 증명, p.7"
+    loc: "Examples 2.8 (c), Example 2.11, p.4; Theorem 3.1 의 증명, p.7"
     checked: original
-    note: "출처는 증명의 끝에서 서로 곱하면 0 이고 합이 1 인 멱등원 e_1, …, e_n 을 얻는다. (4)는 이런 멱등원의 열과 환의 왼쪽 아이디얼로의 내부 직합이 같은 것임을 보인다."
+    note: "출처는 증명의 끝에서 서로 곱하면 0 이고 합이 1 인 멱등원 e_1, …, e_n 을 얻는다. (4)는 이런 멱등원의 열과 환의 왼쪽 아이디얼로의 내부 직합이 같은 것임을 보인다. 예시 '$M_{2 \\times 2}(k)$를 열로 나누기'의 멱등원은 Examples 2.8 (c)의 것이고, 두 조각은 Example 2.11 의 왼쪽 아이디얼과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

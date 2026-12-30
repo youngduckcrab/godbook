@@ -11,9 +11,9 @@ requires: [field, matrix-ring-over-a-ring, direct-product-of-rings, subring, pol
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "2.5절, Example 2.14, p.27"
+    loc: "2.5절, Example 2.14, p.27; Example 3.3, p.34"
     checked: original
-    note: "출처의 1 은 k[x]/(xⁿ) 의 근기가 (x) 라는 것이고 (2)에서 f = Xⁿ 인 경우이다. 출처의 2 는 위삼각행렬의 대수의 근기와 기약 표현이고 (1)에 해당한다. 출처는 확인을 독자에게 맡기고, 이 항목은 증명을 적는다."
+    note: "출처의 1 은 k[x]/(xⁿ) 의 근기가 (x) 라는 것이고 (2)에서 f = Xⁿ 인 경우이다. 출처의 2 는 위삼각행렬의 대수의 근기와 기약 표현이고 (1)에 해당한다. 출처는 확인을 독자에게 맡기고, 이 항목은 증명을 적는다. Example 3.3 은 표수가 p 일 때 x^p − 1 = (x − 1)^p 이어서 위수가 p 인 순환군의 군대수가 반단순이 아니라는 것이며, 확인 질문 '$\\mathbb{R}[X]/(X^4 - 1)\\mathbb{R}[X]$는 반단순환인가?'의 둘째 부분과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

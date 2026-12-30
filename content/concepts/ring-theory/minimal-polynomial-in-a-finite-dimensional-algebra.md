@@ -11,17 +11,21 @@ requires: [field, center-and-opposite-ring, division-ring, polynomial-ring, degr
 proof: full
 sources:
   - ref: bresar-shulman-frobenius-theorem
-    loc: "2절(Frobenius' Theorem)의 앞부분, p.2"
+    loc: "2절(Frobenius' Theorem)의 앞부분, p.2; Theorem 2.1 의 증명, p.3"
     checked: original
-    note: "출처는 실수체 위의 유한차원 대수의 모든 원소가 대수적이라는 것, 곧 f(a) = 0 인 영이 아닌 다항식 f 가 있다는 것을 증명 없이 적는다. 이 항목은 왼쪽 곱하기 L_a 의 최소다항식을 써서 최소다항식을 정하고 (2)–(5)를 증명했다."
+    note: "출처는 실수체 위의 유한차원 대수의 모든 원소가 대수적이라는 것, 곧 f(a) = 0 인 영이 아닌 다항식 f 가 있다는 것을 증명 없이 적는다. 이 항목은 왼쪽 곱하기 L_a 의 최소다항식을 써서 최소다항식을 정하고 (2)–(5)를 증명했다. Theorem 2.1 의 증명은 실 나눗셈대수의 원소가 차수 2 의 관계식을 만족한다는 것에서 시작하며, 예시 '사원수의 최소다항식'의 식이 그런 관계식이다."
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
-    loc: "Basic definitions 의 L_a, R_a 에 관한 항목, p.4"
+    loc: "Basic definitions 의 L_a, R_a 에 관한 항목, p.4; Lemma 1.3, p.5; Lemma 3.1, p.7"
     checked: original
-    note: "출처는 L_a x = ax 로 정한 사상이 A 를 End_F(A) 에 넣는다고 적는다. (1)의 (i)이 이것이다."
+    note: "출처는 L_a x = ax 로 정한 사상이 A 를 End_F(A) 에 넣는다고 적는다. (1)의 (i)이 이것이다. Lemma 1.3 은 왼쪽 정칙, 오른쪽 역원, 가역이 유한차원 대수에서 같다는 것이고 (4)의 (i)에 해당한다. Lemma 3.1 의 증명은 대수적으로 닫힌 체에서 원소의 최소다항식을 일차식으로 나누어 가역이 아닌 원소를 얻으며, (5)의 (ii)와 같은 발상이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "Corollary 1.17, p.9"
     checked: original
     note: "출처는 대수적으로 닫힌 체 위의 유한차원 기약 표현의 자기준동형이 스칼라라는 것을 고윳값으로 증명한다. (5)의 (ii)는 나눗셈대수에 관한 같은 종류의 문장이고, 여기서는 최소다항식의 차수로 증명했다."
+  - ref: stacks-project-brauer
+    loc: "Tag 074M, lemma-brauer-algebraically-closed 의 증명, brauer.tex:449–461"
+    checked: original
+    note: "출처는 대수적으로 닫힌 체 k 위의 유한차원 중심 나눗셈대수 K 의 원소 x 마다 k[x] 가 체이므로 k 와 같다고 하여 K = k 를 얻는다. (5)의 (ii)와 같은 논법이다. 이 항목은 중심에 관한 가정을 두지 않는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

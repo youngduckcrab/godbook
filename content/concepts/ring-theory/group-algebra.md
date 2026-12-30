@@ -10,9 +10,9 @@ summary: 유한군 위의 함수 공간에 합성곱을 곱셈으로 주어 군�
 requires: [group, field, center-and-opposite-ring, function-space-on-a-finite-set, sum-over-a-finite-set-in-an-abelian-group, general-linear-group-of-a-vector-space, group-homomorphism, left-module, homomorphism-of-left-modules, representation-of-a-group, subrepresentation, intertwining-map, composition-series-of-a-left-module, irreducible-representation, permutation-representation, cyclic-subgroup, minimal-polynomial-in-a-finite-dimensional-algebra, sums-over-a-finite-group]
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Example 1.6 의 5번, p.7; Example 1.19 의 3번, p.10; 3장의 첫머리, p.33"
+    loc: "Example 1.6 의 5번, Definition 1.7 뒤의 글, p.7; Example 1.19 의 3번, p.10; 3장의 첫머리, p.33; 3.1절, Proposition 3.2 의 증명, p.34; 3.2절, Corollary 3.6 뒤의 Exercise 의 힌트, p.35"
     checked: original
-    note: "출처는 군의 원소를 기저로 하는 대수로 군대수를 소개하고, 그 표현이 군의 표현과 같은 것이라고 적는다. 이 항목은 군이 유한일 때만 다루고, 이미 있는 유한집합 위의 함수 공간에 합성곱을 주어 만든다. 증강 사상, 반대환과의 동형, 순환군의 경우는 이 항목에서 증명을 붙여 정리한 것이다."
+    note: "출처는 군의 원소를 기저로 하는 대수로 군대수를 소개하고, 그 표현이 군의 표현과 같은 것이라고 적는다. 이 항목은 군이 유한일 때만 다루고, 이미 있는 유한집합 위의 함수 공간에 합성곱을 주어 만든다. 군대수가 가환인 것이 군이 가환일 때와 같다는 (1)의 (iii)은 Definition 1.7 뒤에 증명 없이 적혀 있다. (6)의 ε 과 N 은 Proposition 3.2 의 증명에 나오는 두 준동형 ε 과 Λ 의 값 Λ(1) 이고, 거기에 ε(N) = |G| 가 있다. 위수가 체에서 0 일 때 N² = 0 이라는 것은 p.35 의 힌트에 있다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
