@@ -31,6 +31,7 @@
 - 유클리드 평면기하(`euclidean-geometry.md`)의 각 ∠_O(A, B) 는 ϖ 로 옮기면 `angle-and-orthogonal-parametrization` 이 정한 두 벡터 사이의 각과 같다(`plane-geometry-and-other-courses` (4)). 삼각형의 **넓이** S 는 매개 곡면의 넓이 Area(𝐱; S) 와 다른 정의이다.
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 **가우스 변환** G(`gauss-transformation`. 1/x 의 소수 부분)와 **가우스 확률** γ(`gauss-measure-on-digit-sequences`)는 이 강의의 가우스 사상, 가우스 곡률과 다르다. 영어로는 가우스 변환도 Gauss map 이라 불린다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 그 강의의 **정칙값·정칙점**(`regular-value-of-a-smooth-map`)은 미분이 전사라는 뜻이고 정칙 매개 곡면(단사)과 다르다. 접공간 T_pM(`tangent-space-of-a-manifold`)은 점에 붙고, 국소 매개화의 접평면 T_u𝛙 와 같다(그 (7)). **가우스 사상** ν : M → 𝕊^{n−1}(`gauss-map-degree-and-index-sum`)은 초곡면 위에서, 이 강의의 것은 매개변수의 집합에서 정의된다. 원숭이 안장은 두 강의에 다 나온다(`morse-function-examples` (6)).
+- 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 쌍곡선 운동의 **꺾인 각**(`parabolic-and-hyperbolic-kepler-motion` (4))은 처음과 끝의 방향 사이의 각이고 꼭짓점의 꺾인 각이 아니다. **다르부 좌표**(`darboux-theorem`)는 다르부 틀(`darboux-frame`)과 관계없다. 곡면에 힘 없이 매인 운동이 측지선이라는 것은 `constrained-motion` (5)이다.
 
 ## 증명되어 번호로 인용하는 것
 

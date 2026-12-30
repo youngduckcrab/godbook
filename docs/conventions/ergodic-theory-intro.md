@@ -65,6 +65,7 @@
 - **상관**은 수 μ(A ∩ T^{-k}(B)) 이다. 상관계수 Corr(X, Y), "상관없다", 게임의 상관 균형과 다르다. 확률의 곱을 빼지 않은 것이다.
 - **T-불변**은 T(A) ⊆ A 이다(`iterates-of-a-map`). 문헌의 불변집합 T⁻¹(A) = A 는 말로 줄이지 않고 **늘 식으로 적는다**.
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 T_b(`hereditary-base-representation`)는 정수를 서수로 보내는 함수이고 여기의 b배 사상 T_b 와 다르다.
+- 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의의 **되돌아오는 점**(`recurrence-in-bounded-invariant-sets`)은 유클리드 공간의 부피를 보존하는 사상에서 처음 자리에 가까이 돌아오는 것이고, 여기의 `poincare-recurrence-theorem` 은 보측계에서 집합으로 돌아오는 것이다.
 - **정상**(stationary)은 일관된 함수의 성질이다. 변분법의 정상(`lagrange-multiplier-rule`), 정상 진동, 정상상태, 정규와 다르다. 마르코프 연쇄 강의는 stationary distribution 을 "고정 확률벡터"라 한다.
 - **귀환 시각**은 점마다의 ret_A(x), **평균 귀환 시각**은 A 위의 평균 1/μ(A)(`kac-lemma`)이다. 마르코프 연쇄의 **평균 귀환 시간** ρ_j 와 값이 이어진다(`markov-shift-ergodicity` (4)(i)).
 - **정규수**, **b진 정규**, **b진 단순 정규**(`normal-number`)는 정규부분군, 정규분포, 정규형과 관계없다. 음수와 1 이상인 수에도 정하며 정수 부분은 상관없다((4)).

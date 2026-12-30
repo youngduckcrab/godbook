@@ -59,6 +59,7 @@
 - 유클리드 평면기하(`euclidean-geometry.md`)의 원의 **접선**(정확히 한 점에서 만나는 직선)과 이 강의의 곡선의 접선(편도함수의 식)은 정의가 다르다. 그 강의는 데자르그·파포스·파스칼의 정리를 다시 싣지 않고, `inversion-examples` (5)의 **파푸스**의 원들은 이 강의의 파포스 정리와 다른 것이다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: S_d 는 그 강의에서 점집합 {±e_i} 이거나 대칭군이고, C_A 는 단체 A 의 반열린 뿔이다(`half-open-decomposition` (6)).
 - 블록 설계와 유한기하(`block-designs-and-finite-geometry.md`)와 겹치는 것: 그 강의의 **접선**(`arc-in-a-projective-plane`)은 아크와 한 점에서만 만나는 직선이고, 이차곡선이 오벌일 때 이 강의의 접선과 같다(`conics-are-ovals` (3)). 그 강의의 **무한원직선**(`affine-and-projective-planes`)은 평행류마다 더한 점의 집합이다. **실베스터의 아다마르 행렬**은 실베스터 행렬과 다르다.
+- 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의의 이차곡선 𝒞(𝐞, p)(`focal-conic`)는 초점까지의 거리로 정한 평면의 점집합이고, 쌍곡선은 한 가지만이다. 여기의 타원·포물선·쌍곡선(`classification-of-conics`)은 이차식으로 정한다.
 
 ## 증명되어 번호로 인용하는 것
 

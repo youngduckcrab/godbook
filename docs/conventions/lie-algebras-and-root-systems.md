@@ -114,3 +114,4 @@
 - 네 출처(Etingof, Geck 둘, Hall)는 모두 열린 라이선스가 아니다. 문장과 예를 옮기지 않는다.
 - **비가환환 입문**(`noncommutative-algebra-intro.md`)과 겹치는 이름: 반단순, 근기, 멱영, 대각합 형식, 미분, 중심화는 환과 대수의 말로도 쓴다. 리 대수의 것인지 환의 것인지 적는다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **환의 미분**(`derivation-of-a-ring`)은 가환환의 곱에 대한 곱의 법칙이고 여기의 미분 Der(L)(`derivation-of-a-lie-algebra`)은 괄호에 대한 것이다. "미분"만 쓰지 않고 앞말을 붙인다.
+- 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의의 **심플렉틱 행렬**(`symplectic-matrix`)은 실행렬이고 군의 기호를 두지 않는다. 푸아송 괄호가 리 대수를 이룬다는 것은 `poisson-bracket` (7)이다.
