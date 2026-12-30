@@ -5,15 +5,12 @@ summary: 집합 X 의 부분집합 위의 정렬의 순서형을 X 의 서수로
 level: undergrad
 order: 86
 track: 기초
-requires: [language-of-math, analysis-intro, lebesgue-integration, discrete-probability, set-theory-size-order-choice]
+requires: [language-of-math, analysis-intro, combinatorics-and-graphs, number-theory-intro, abstract-algebra, lebesgue-integration, discrete-probability, set-theory-size-order-choice]
 status: in-progress
 planned_units:
-  - 서수의 연산
   - 칸토어 표준형과 굿스타인 정리
-  - 기수와 알레프
   - 공종도와 쾨니그 정리
   - 닫힌 비유계 집합과 정상집합
-  - 정초 관계와 추이적 집합
   - "정렬이 있으면: 선택과 실수"
 ---
 
