@@ -10,7 +10,7 @@ summary: 닫힌 순수한 람다 항에 처치 숫자들을 적용한 것이 함
 requires: [church-numerals, lambda-term, free-variables-of-a-lambda-term, named-abstraction, beta-reduction, beta-normal-form, church-rosser-theorem, partial-functions-of-several-variables, primitive-recursive-function]
 sources:
   - ref: open-logic-project-text
-    loc: "Introduction 절, content/lambda-calculus/lambda-definability/introduction.tex:42–77; Primitive Recursive Functions are λ-definable 절, content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex:16–55; Partial Recursive Functions are λ-definable 절, content/lambda-calculus/lambda-definability/partial-recursive-functions.tex:19–29"
+    loc: "Introduction 절, content/lambda-calculus/lambda-definability/introduction.tex:42–77; Primitive Recursive Functions are λ-definable 절, content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex:16–55; Partial Recursive Functions are λ-definable 절, content/lambda-calculus/lambda-definability/partial-recursive-functions.tex:19–29; λ-definable Arithmetical Functions 절, content/lambda-calculus/introduction/lambda-definability.tex:29–39"
     checked: original
     note: "출처의 정의(61–71행)는 값이 있으면 그 처치 숫자로 베타 축약되고 없으면 정규형이 없다는 것이다. 이 항목은 닫힌 순수한 항으로 한정하고 k = 0 을 넣었으며 베타 동치로 적었다. (1)에 의해 두 조건은 같다. (4)와 (5)의 기본 함수는 출처의 두 보조정리이고, 합성의 확인은 출처의 연습문제이다. 출처의 영함수의 항은 1자리의 것이고 이 사이트의 영함수는 0자리이다. 반례 '버려지는 인수' 는 출처가 정의역이 전체가 아닌 함수의 합성에서 드는 예(24–29행)와 같은 발상이다."
   - ref: selinger-lambda-calculus

@@ -18,6 +18,10 @@ sources:
     loc: "β-reduction 절, digress 환경의 글, content/lambda-calculus/syntax/beta.tex:88–98"
     checked: original
     note: "출처는 이 순서를 natural strategy 라 부르고, 어떤 순서로든 정규형에 닿는 항은 이 순서로도 닿는다는 (3)을 증명 없이 말한다."
+  - ref: plfa
+    loc: "Untyped 장, Evaluation 절, src/plfa/part2/Untyped.lagda.md:577–590"
+    checked: original
+    note: "출처는 이 순서를 normal order reduction, leftmost outermost reduction 이라 부르고, (3)에 해당하는 성질을 증명 없이 말한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 작은 항 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

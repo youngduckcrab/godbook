@@ -20,7 +20,7 @@ sources:
   - ref: cslib-lean
     loc: "Cslib/Foundations/Relation/Defs.lean:58–97, Diamond, Confluent, Commute, LocallyConfluent, StronglyCommute; Cslib/Foundations/Relation/Confluence.lean:98, SemiCommute.to_commute, 154, confluent_iff_churchRosser, 169, Diamond.to_confluent, 180, ChurchRosser.normal_eqvGen_reflTransGen, 186, ChurchRosser.normal_eq, 280, StronglyCommute.to_commute, 308, Commute.join_confluent"
     checked: original
-    note: "합류, 다이아몬드 성질, 국소 합류, 두 관계의 교환의 정의가 같다. (11)의 조건은 출처의 StronglyCommute 이다."
+    note: "합류, 다이아몬드 성질, 국소 합류, 두 관계의 교환의 정의가 같다. (11)의 조건은 출처의 StronglyCommute 이고 결론은 StronglyCommute.to_commute 이다. (6)의 둘째 문장, (9), (10), (12)는 차례로 Diamond.to_confluent, confluent_iff_churchRosser, ChurchRosser 의 두 정리, Commute.join_confluent 에 해당한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관과 반례의 제목, 출처의 쪽수를 고쳤다."
 updated: 2026-12-30

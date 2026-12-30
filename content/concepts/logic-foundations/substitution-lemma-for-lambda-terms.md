@@ -13,15 +13,15 @@ sources:
   - ref: selinger-lambda-calculus
     loc: "2.3절 Substitution, 붙잡힘의 예와 대입의 정의, 그 뒤의 설명, p.15–16"
     checked: original
-    note: "출처는 이름 있는 항에서 대입을 여섯 경우로 정의한다. 묶는 변수가 넣는 항에 자유롭게 나오면 새 변수로 이름을 바꾸며, 새 변수의 선택 때문에 알파 동치까지만 정해진다고 설명한다. 이 항목에서는 대입이 이미 정해져 있고 그 경우들을 (1)–(4)로 증명한다."
+    note: "출처는 이름 있는 항에서 대입을 여섯 경우로 정의한다. 묶는 변수가 넣는 항에 자유롭게 나오면 새 변수로 이름을 바꾸며, 새 변수의 선택 때문에 알파 동치까지만 정해진다고 설명한다. 이 항목에서는 대입이 이미 정해져 있고 그 경우들을 (1)–(4)로 증명한다. 예시 '이름을 바꾸고 넣기' 는 출처가 붙잡힘을 설명하는 (λx.yx)[λz.xz/y] (p.16)와 같은 발상이다."
   - ref: open-logic-project-text
-    loc: "Substitution 절의 정의와 정리들, content/lambda-calculus/syntax/substitution.tex:21–179; α-Conversion 절, content/lambda-calculus/syntax/alpha.tex:225–283"
+    loc: "Substitution 절의 정의와 정리들, content/lambda-calculus/syntax/substitution.tex:21–177; α-Conversion 절, content/lambda-calculus/syntax/alpha.tex:225–280"
     checked: original
-    note: "출처의 대입은 묶는 변수가 넣는 항에 자유롭게 나오지 않을 때만 정의되는 부분 연산이고, 자유 변수가 아닌 자리에 넣으면 변하지 않는다는 것과 대입한 항의 자유 변수를 증명한다. (3), (7)에 해당한다."
+    note: "출처의 대입은 묶는 변수가 넣는 항에 자유롭게 나오지 않을 때만 정의되는 부분 연산이고, 알파 동치인 항으로 바꾸면 언제나 정의된다는 것을 alpha.tex 의 정리로 적는다. 대입한 항의 자유 변수를 계산하는 두 정리(63–66행, 95–98행)가 (7)에 해당하고, y 가 M 에 자유롭게 나오지 않으면 M[y/x][x/y] = M 이라는 정리(147–150행)는 (5)에서 N 이 x 인 경우이다. 증명의 일부는 연습문제로 둔다. 반례 '붙잡힘' 은 출처의 (λy.x)[y/x] (42–51행)와 이름만 다르다."
   - ref: plfa
     loc: "Substitution 장, Introduction 절의 대입 보조정리, src/plfa/part2/Substitution.lagda.md:11–37; 정리 substitution, 974"
     checked: original
-    note: "출처는 이름을 쓴 꼴 M[x:=N][y:=L] = M[y:=L][x:=N[y:=L]] (x 는 L 에 자유롭게 나오지 않는다)를 먼저 적고, 드브라윈 항에서 그에 해당하는 등식을 증명한다. (6)은 이름을 쓴 꼴을 대입의 합성으로 증명한 것이다."
+    note: "출처는 이름을 쓴 꼴 M[x:=N][y:=L] = M[y:=L][x:=N[y:=L]] 를 변수에 대한 조건을 적지 않고 먼저 든 다음, 드브라윈 항에서 그에 해당하는 등식을 증명한다. (6)은 이름을 쓴 꼴을 대입의 합성으로 증명한 것이고, x 와 y 가 다르고 x 가 L 에 자유롭게 나오지 않는다는 조건을 붙였다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 출처 메모의 증명 순서와 다른 항목과 겹치는 별칭을 고쳤다."
 updated: 2026-12-30

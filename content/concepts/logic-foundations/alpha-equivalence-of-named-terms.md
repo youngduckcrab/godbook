@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처의 M{y/x} 는 x 가 자유롭게 나오든 묶여 나오든 묶는 자리이든 모두 y 로 바꾼다. 이 항목의 P{m/n} 은 자유롭게 나오는 것만 바꾼다. 알파 동치를 가장 작은 합동관계로 정하는 것과, 새 이름이 항에 나오지 않는다는 조건은 출처와 같다. 출처는 알파 동치인 항을 같은 것으로 보기로 약속하고, 드브라윈 항과의 대응은 다루지 않는다."
   - ref: open-logic-project-text
-    loc: "α-Conversion 절, content/lambda-calculus/syntax/alpha.tex:40–283; The De Bruijn Index 절, content/lambda-calculus/syntax/de-bruijn.tex:40–80"
+    loc: "α-Conversion 절, content/lambda-calculus/syntax/alpha.tex:18–197; The De Bruijn Index 절, content/lambda-calculus/syntax/de-bruijn.tex:40–80"
     checked: original
-    note: "출처는 묶는 변수 하나를 바꾸는 한 단계의 되풀이로 알파 동치를 정한다. 알파 동치인 두 항이 같은 드브라윈 항으로 옮겨진다는 것과 두 옮김이 알파 동치까지 서로 거꾸로라는 것을 증명 없이 적는다. (4), (5)가 그에 해당한다."
+    note: "출처는 묶는 변수 하나를 바꾸는 한 단계의 되풀이로 알파 동치를 정하고, 그것이 동치관계임을 증명한다. 드브라윈 항으로 옮기는 함수와 거꾸로 옮기는 함수를 정한 뒤, 한 단계로 이어진 두 항이 같은 드브라윈 항으로 옮겨진다는 것을 증명 없이 적는다. 이것은 (4)의 한 방향이다. 예시 '두 이름을 맞바꾸기' 의 두 항은 출처의 연습문제(103–110행)의 첫 쌍이고, 반례 '자유 변수의 이름은 바꿀 수 없다' 는 출처의 λx.fx 와 λx.gx (97–100행)와 같은 발상이다."
   - ref: cslib-lean
-    loc: "Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean:56–150 (fv, rename, AlphaEquiv, Subst)"
+    loc: "Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean:56, fv; 82, rename; 111, AlphaEquiv; 127, Subst"
     checked: original
     note: "출처의 AlphaEquiv 는 두 추상화의 묶는 변수를 어느 쪽에도 나오지 않는 같은 새 변수로 바꾼 것끼리 동치이면 동치라는 규칙을 쓴다. (4)의 증명에서 새 변수를 잡는 방법이 이 규칙과 비슷하다."
 status: reviewed

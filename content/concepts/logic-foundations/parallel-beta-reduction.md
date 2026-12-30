@@ -10,16 +10,17 @@ summary: 람다 항에 처음부터 있던 베타 레덱스 가운데 원하는 
 requires: [beta-reduction, confluence-of-a-relation, lambda-term, renaming-and-simultaneous-substitution, composition-of-substitutions, free-variables-of-a-lambda-term, named-abstraction, closure-under-operations, strong-induction]
 sources:
   - ref: selinger-lambda-calculus
-    loc: "4.4절 Proof of the Church-Rosser Theorem, 나란한 축약의 정의, p.32, Lemma 4.6, p.32–33, Lemma 4.7, p.34"
+    loc: "4.4절 Proof of the Church-Rosser Theorem, 나란한 축약의 정의, p.32, Lemma 4.6, p.32–33, Lemma 4.7, p.34, Exercise 14, p.37"
     checked: original
-    note: "출처의 관계는 베타와 에타를 함께 다루어 규칙이 하나 더 있다. 이 항목은 베타만 다룬다. (4)에 해당하는 Lemma 4.7 은 이름 있는 변수 하나에 넣는 대입에 대한 것이다."
+    note: "출처의 관계는 베타와 에타를 함께 다루어 규칙이 하나 더 있다. 이 항목은 베타만 다룬다. (2)는 출처의 연습문제 14 이고 (3)은 Lemma 4.6 의 베타 부분이다. (4)에 해당하는 Lemma 4.7 은 이름 있는 변수 하나에 넣는 대입에 대한 것이다."
   - ref: plfa
-    loc: "Confluence 장, Parallel Reduction 절과 Substitution lemma for parallel reduction 절, src/plfa/part2/Confluence.lagda.md:73–115, 161, 191, 235, 257–346, 408"
+    loc: "Confluence 장, Parallel Reduction 절, Equivalence between parallel reduction and reduction 절, Substitution lemma for parallel reduction 절, src/plfa/part2/Confluence.lagda.md:73–118, 153–240, 244–413"
     checked: original
-    note: "출처의 _⇛_ 가 이 항목의 관계이고 상수는 없다. (3)의 두 포함은 beta-par, par-betas 이고 (4)는 subst-par 이다. 출처는 나란한 축약의 유도에 대한 귀납법으로 증명하고, 이 항목은 항의 길이에 대한 귀납법으로 증명한다."
+    note: "출처의 _⇛_ 가 이 항목의 관계이고 상수는 없다. (2)는 par-refl(115), (3)은 beta-par(161), par-betas(191), pars-betas(235), (4)는 subst-par(346)와 sub-par(408)이다. 출처는 나란한 축약의 유도에 대한 귀납법으로 증명하고, 이 항목은 항의 길이에 대한 귀납법으로 증명한다."
   - ref: open-logic-project-text
-    loc: "Parallel β-reduction 절, 첫 Definition, content/lambda-calculus/church-rosser/parallel-beta-reduction.tex:16"
+    loc: "Parallel β-reduction 절, 첫 Definition, Theorem thm:refl, Lemma lem:comp, content/lambda-calculus/church-rosser/parallel-beta-reduction.tex:16–49, 74–104; β-reduction 절, content/lambda-calculus/church-rosser/beta-reduction.tex:13–25"
     checked: original
+    note: "thm:refl 이 (2), lem:comp 가 (4)를 이름 있는 변수 하나에 넣는 대입으로 적은 것이고, beta-reduction.tex 의 보조정리들이 (3)이다. thm:refl 의 증명과 lem:comp 의 증명의 일부는 연습문제로 둔다. 반례 '두 번에 갈 수 있지만 한 번에는 갈 수 없는 항' 의 항은 출처의 (λf.fx)(λy.y) (32–37행)를 드브라윈 지표로 적은 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관과 반례의 제목, 출처의 쪽수를 고쳤다."
 updated: 2026-12-30

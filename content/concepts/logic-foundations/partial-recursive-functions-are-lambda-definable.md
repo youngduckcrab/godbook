@@ -11,9 +11,9 @@ requires: [lambda-definable-function, primitive-recursive-functions-are-lambda-d
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Minimization 절, content/lambda-calculus/lambda-definability/minimization.tex:19–56; Partial Recursive Functions are λ-definable 절, content/lambda-calculus/lambda-definability/partial-recursive-functions.tex:19–40; Computable Functions are λ-definable 절, content/lambda-calculus/introduction/computable-lambda.tex:12–28"
+    loc: "Minimization 절, content/lambda-calculus/lambda-definability/minimization.tex:19–56; Partial Recursive Functions are λ-definable 절, content/lambda-calculus/lambda-definability/partial-recursive-functions.tex:19–40; Computable Functions are λ-definable 절, content/lambda-calculus/introduction/computable-lambda.tex:12–28; The λ-definable Functions are Closed under Minimization 절, content/lambda-calculus/introduction/minimization.tex:12–67"
     checked: original
-    note: "출처의 찾는 항(32–36행)은 이 항목의 H 와 거의 같은 꼴이고, 시험할 함수의 항도 인수로 넘기는 것이 다르다. 출처의 최소화의 증명은 찾는 수가 있는 정칙인 경우를 다룬다. 부분 재귀 함수 전체에 대한 정리는 증명 없이 적으며, 합성의 안쪽 값이 없을 때 생기는 문제를 설명한다. 클리니 표준형을 쓰는 길은 셋째로 적은 절에 있다. 이 항목은 그 길로 가고, 찾는 수가 없을 때 정규형이 없다는 것을 머리 축약으로 증명한다."
+    note: "출처의 찾는 항(32–36행)은 이 항목의 H 와 거의 같은 꼴이고, 시험할 함수의 항도 인수로 넘기는 것이 다르다. 출처의 최소화의 증명은 찾는 수가 있는 정칙인 경우를 다룬다. 부분 재귀 함수 전체에 대한 정리는 증명 없이 적으며, 합성의 안쪽 값이 없을 때 생기는 문제를 설명한다. 클리니 표준형을 쓰는 길은 셋째로 적은 절에 있다. 이 항목은 그 길로 가고, 찾는 수가 없을 때 정규형이 없다는 것을 머리 축약으로 증명한다. 넷째로 적은 절도 고정점 항으로 찾는 항을 만들고, 값이 없으면 정규형이 없다는 것을 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 프로그램으로 축약과 유형 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

@@ -10,13 +10,13 @@ summary: 람다 항의 바깥을 가리키는 변수마다 새 번호를 주는 
 requires: [lambda-term, function-composition, string-of-symbols]
 sources:
   - ref: plfa
-    loc: "DeBruijn 장, Renaming 절(ext, rename), src/plfa/part2/DeBruijn.lagda.md:538–640; Simultaneous Substitution 절(exts, subst), 648–720; Single substitution 절(_[_]), 728–760"
+    loc: "DeBruijn 장, Renaming 절(ext, rename), src/plfa/part2/DeBruijn.lagda.md:538–640; Simultaneous Substitution 절(exts, subst), 648–720; Single substitution 절(_[_]), 728–760; Untyped 장, Renaming, Simultaneous substitution, Single substitution 절, src/plfa/part2/Untyped.lagda.md:232–305"
     checked: original
-    note: "출처의 ext, rename, exts, subst, _[_] 이 이 항목의 ξ↑, ren, σ↑, sub, M[N] 이다. 출처의 항은 유형과 맥락이 붙어 있고 이름 바꾸기와 대입은 그 맥락의 변수에서만 정의된다. 이 항목은 유형 없는 항에서 모든 수에 정의된 함수를 쓰고, 상수의 경우를 더 둔다."
+    note: "출처의 ext, rename, exts, subst, _[_] 이 이 항목의 ξ↑, ren, σ↑, sub, M[N] 이다. 출처의 항은 유형과 맥락이 붙어 있고 이름 바꾸기와 대입은 그 맥락의 변수에서만 정의된다. DeBruijn 장의 언어에는 자연수와 고정점의 항이 더 있고, Untyped 장은 변수, 추상화, 적용만 있는 항에서 같은 함수들을 다시 정한다. 이 항목은 유형 없는 항에 상수를 더 두고 모든 수에 정의된 함수를 쓴다. 예시 '한 칸 밀기와 추상화' 는 DeBruijn 장의 rename S_ M₀ 의 예(618–628행)와 같은 발상이다."
   - ref: open-logic-project-text
-    loc: "The De Bruijn Index 절, content/lambda-calculus/syntax/de-bruijn.tex:14–38"
+    loc: "The De Bruijn Index 절, content/lambda-calculus/syntax/de-bruijn.tex:14–73"
     checked: original
-    note: "출처는 드브라윈 항을 정하고 이름 있는 항과 서로 옮기는 함수를 준다. 드브라윈 항의 대입은 다루지 않는다."
+    note: "출처는 드브라윈 항을 정하고 이름 있는 항과 서로 옮기는 함수를 준다. 출처의 대입은 이름 있는 항의 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 출처 메모의 증명 순서와 다른 항목과 겹치는 별칭을 고쳤다."
 updated: 2026-12-30

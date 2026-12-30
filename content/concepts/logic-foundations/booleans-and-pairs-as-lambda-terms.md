@@ -10,13 +10,13 @@ summary: 두 인수 가운데 하나를 고르는 항으로 참과 거짓을, �
 requires: [church-numerals, lambda-term, renaming-and-simultaneous-substitution, composition-of-substitutions, free-variables-of-a-lambda-term, named-abstraction, beta-reduction, beta-normal-form, church-rosser-theorem, head-reduction-of-lambda-terms, basic-primitive-recursive-functions, mathematical-induction]
 sources:
   - ref: selinger-lambda-calculus
-    loc: "3.1절 Booleans, p.19–20; 3.2절 Natural numbers, p.21; 3.4절 Other data types: pairs, tuples, lists, trees, etc., p.25"
+    loc: "3.1절 Booleans, p.19–20, Exercise 5, p.19; 3.2절 Natural numbers, p.21; 3.4절 Other data types: pairs, tuples, lists, trees, etc., p.25"
     checked: original
-    note: "출처의 T, F 와 짝, 두 사영 π₁, π₂, 그리고 iszero = λnxy.n(λz.y)x(p.21)는 이 항목의 𝖳, 𝖥, 짝, 𝖿𝗌𝗍, 𝗌𝗇𝖽, 𝖹 와 같은 항이다. 출처는 iszero 를 참·거짓을 값으로 갖는 함수를 나타내는 항으로 소개하고, 앞의 수를 주는 항을 찾는 것은 연습문제 7 의 (d)이다. 0̄ 과 𝖥 가 같은 항이라는 주의는 p.20 에 있다."
+    note: "출처의 T, F 와 짝, 두 사영 π₁, π₂, 그리고 iszero = λnxy.n(λz.y)x(p.21)는 이 항목의 𝖳, 𝖥, 짝, 𝖿𝗌𝗍, 𝗌𝗇𝖽, 𝖹 와 같은 항이다. 출처는 iszero 를 참·거짓을 값으로 갖는 함수를 나타내는 항으로 소개하고, 앞의 수를 주는 항을 찾는 것은 연습문제 7 의 (d)이다. 0̄ 과 𝖥 가 같은 항이라는 주의는 p.20 에 있다. 예시 '참·거짓을 뒤집는 항' 은 출처의 연습문제 5 의 not 과 같은 물음이다."
   - ref: open-logic-project-text
-    loc: "Truth Values and Relations 절, content/lambda-calculus/lambda-definability/truth-values.tex:12–53; Pairs and Predecessor 절, content/lambda-calculus/lambda-definability/pairs.tex:12–52"
+    loc: "Truth Values and Relations 절, content/lambda-calculus/lambda-definability/truth-values.tex:12–54; Pairs and Predecessor 절, content/lambda-calculus/lambda-definability/pairs.tex:12–52; λ-definable Functions are Closed under Primitive Recursion 절, content/lambda-calculus/introduction/primitive-recursion.tex:47–67"
     checked: original
-    note: "출처의 Pred 는 (앞의 수, 지금의 수)의 짝을 거듭 바꾸고 첫째 성분을 읽는다. 이 항목의 𝗉𝗋𝖾𝖽 는 두 성분의 순서를 바꾸어 (지금의 수, 앞의 수)로 하고 둘째 성분을 읽는다. 두 사영이 맞는지의 확인은 출처의 연습문제이다. 예시 '참·거짓을 뒤집는 항' 과 '잘린 뺄셈의 항' 의 항은 출처의 Not(truth-values.tex 의 52행), Sub(pairs.tex 의 51행)와 같다."
+    note: "출처의 Pred 는 (앞의 수, 지금의 수)의 짝을 거듭 바꾸고 첫째 성분을 읽는다. 이 항목의 𝗉𝗋𝖾𝖽 는 두 성분의 순서를 바꾸어 (지금의 수, 앞의 수)로 하고 둘째 성분을 읽는다. 두 사영이 맞는지의 확인은 출처의 연습문제이다. 예시 '참·거짓을 뒤집는 항' 과 '잘린 뺄셈의 항' 의 항은 출처의 Not(truth-values.tex 의 52행), Sub(pairs.tex 의 51행)와 같다. 셋째로 적은 절의 D(x, y, z) = z(K(y))x 는 𝖹 와 같은 방법으로 숫자가 0 인지에 따라 두 항 가운데 하나를 고른다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 프로그램으로 축약과 유형 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

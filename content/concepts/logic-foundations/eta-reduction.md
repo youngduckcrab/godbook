@@ -12,10 +12,11 @@ sources:
   - ref: selinger-lambda-calculus
     loc: "4.1절 Extensionality, p.26–27; 4.2절, Corollary 4.5, p.29"
     checked: original
-    note: "출처는 규칙 (ext)와 (η)를 두고 둘이 같은 동치를 준다는 것을 보인다. (6)이 그것이다. 'λx.yx 와 y 는 베타 동치가 아니다'는 Corollary 4.5 의 예와 같은 꼴이다. 출처는 이름 있는 항을 쓰고, 이 항목은 드브라윈 항의 규칙으로 정한 뒤 (5)에서 이름을 쓴 꼴을 얻는다."
+    note: "출처는 규칙 (ext)와 (η)를 두고 둘이 같은 동치를 준다는 것을 보인다. (6)이 그것이다. 'λx.yx 와 y 는 베타 동치가 아니다'는 Corollary 4.5 의 예와 같은 꼴이다. (7)이 그 예를 드브라윈 항으로 적은 것이다. 출처는 이름 있는 항을 쓰고, 이 항목은 드브라윈 항의 규칙으로 정한 뒤 (5)에서 이름을 쓴 꼴을 얻는다."
   - ref: open-logic-project-text
-    loc: "η-conversion 절, 에타 축약의 Definition 들과 외연성의 Definition, 둘이 같다는 정리, content/lambda-calculus/syntax/eta.tex:18–50, 65"
+    loc: "η-conversion 절, 에타 축약의 Definition 들과 외연성의 Definition, 둘이 같다는 정리, content/lambda-calculus/syntax/eta.tex:18–56, 65–67"
     checked: original
+    note: "출처는 에타 축약을 적용과 추상화에 맞는 가장 작은 관계로 정한다. 에타 규칙을 더한 동치와 외연성 규칙을 더한 동치가 같다는 정리가 (6)에 해당한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관과 반례의 제목, 출처의 쪽수를 고쳤다."
 updated: 2026-12-30

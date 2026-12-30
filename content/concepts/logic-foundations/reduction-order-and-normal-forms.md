@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처 p.17 은 인수를 버리는 함수 (λx.y)((λz.zz)(λw.w)) 로 걸음의 수가 순서에 따라 다름을 보인다. (3)이 같은 발상이다. (5)의 항은 출처 p.18 의 예에서 첫 걸음을 간 항과 같다. (1)은 출처 p.72 의 둘째 예 (λx.y)Ω 와 같은 발상이다."
   - ref: open-logic-project-text
-    loc: "β-reduction 절, 예의 목록의 둘째 예, content/lambda-calculus/syntax/beta.tex:62–68"
+    loc: "β-reduction 절, 예의 목록의 둘째 예, content/lambda-calculus/syntax/beta.tex:61–66"
     checked: original
     note: "출처의 예 (λx.xxy)(λx.xxy) 는 (5)와 같이 줄일수록 길어지는 항이다."
 status: reviewed

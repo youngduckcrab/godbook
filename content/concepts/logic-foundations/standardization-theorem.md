@@ -13,7 +13,11 @@ sources:
   - ref: cslib-lean
     loc: "Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/StandardReduction.lean:283, Standard.abs_inv; :298, Standard.abs_subst; :308, Standard.trans_step; :330, Standard.trans_redex; :349, Standard.standardization; :355, Standard.iff_redex"
     checked: original
-    note: "본문의 동치는 출처의 iff_redex 이다. 레덱스를 줄이는 걸음을 표준 축약 뒤에 잇는 것이 핵심인 점은 같다. 출처는 그것(trans_step)을 표준 축약의 유도에 대한 귀납법으로 보이고, 이 항목은 표준 축약의 정의가 달라서 가운데 항에 대한 귀납법으로 보인다. (4)는 이 정리에 처치–로서 정리를 더해 얻은 것이다."
+    note: "본문의 동치는 출처의 iff_redex 이고, (1)은 abs_inv 를 이 동치와 합친 것에 해당한다. 레덱스를 줄이는 걸음을 표준 축약 뒤에 잇는 것이 핵심인 점은 같다. 출처는 그것(trans_step)을 표준 축약의 유도에 대한 귀납법으로 보이고, 이 항목은 표준 축약의 정의가 달라서 가운데 항에 대한 귀납법으로 보인다. (4)는 이 정리에 처치–로서 정리를 더해 얻은 것이다."
+  - ref: plfa
+    loc: "BigStep 장, Beta reduction to a lambda implies big-step evaluation 절, src/plfa/part2/BigStep.lagda.md:383–408"
+    checked: original
+    note: "출처는 플롯킨의 글을 소개하며 표준화 정리와, 추상화로 베타 축약되는 항은 머리 축약으로도 어떤 추상화에 닿는다는 따름정리를 증명 없이 적는다. (1)에서 이 따름정리가 나온다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 작은 항 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(1)은 Theorem 3.1 과 그 증명의 항이고, 걸음의 수를 머리 축약으로 센 것이 다르다. (2)와 (3)은 출처의 연습문제 11 의 (a)와 (b)의 물음이다. (4)는 출처가 계승 함수로 설명하는 방정식 풀기(p.22–23)를 일반 항으로 적은 것이고, 예시 '계승을 되부르기로 적기' 는 그 계승 함수이다. 직관에서 x + 1 을 드는 것은 출처의 연습문제 10 과 같은 물음이다."
   - ref: open-logic-project-text
-    loc: "Fixpoints 절, content/lambda-calculus/lambda-definability/fixpoints.tex:61–174"
+    loc: "Fixpoints 절, content/lambda-calculus/lambda-definability/fixpoints.tex:13–174; Fixed-Point Combinators 절, content/lambda-calculus/introduction/fixed-point-combinator.tex:12–38"
     checked: original
-    note: "출처는 이 항목의 Θ 를 Y 라 부르고(65–71행), 이 항목의 𝖸 를 처치의 것으로 소개하며 𝖸g 가 g(𝖸g) 로 축약되지는 않는다고 말한다(157–174행). 이 항목의 (3)은 g 가 변수인 경우의 증명이다. 재귀 방정식은 139–155행에 있다."
+    note: "출처는 이 항목의 Θ 를 Y 라 부르고(65–71행), 이 항목의 𝖸 를 처치의 것으로 소개하며 𝖸g 가 g(𝖸g) 로 축약되지는 않는다고 말한다(157–174행). 이 항목의 (3)은 g 가 변수인 경우의 증명이다. 재귀 방정식은 139–155행에 있다. 예시 '계승을 되부르기로 적기' 는 출처의 계승(13–59행, 109–137행)과 같은 함수이고, 첫 확인 질문은 출처가 드는 끝없는 축약의 열(89–107행)을 다룬다. 둘째로 적은 절은 𝖸 를 커리의 것, Θ 를 튜링의 것이라 부른다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 프로그램으로 축약과 유형 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

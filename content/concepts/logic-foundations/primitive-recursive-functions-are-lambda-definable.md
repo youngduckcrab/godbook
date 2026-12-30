@@ -11,9 +11,9 @@ requires: [lambda-definable-function, booleans-and-pairs-as-lambda-terms, church
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Primitive Recursive Functions are λ-definable 절, content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex:57–143"
+    loc: "Primitive Recursive Functions are λ-definable 절, content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex:57–143; λ-definable Functions are Closed under Primitive Recursion 절, content/lambda-calculus/introduction/primitive-recursion.tex:74–141"
     checked: original
-    note: "(1)의 항과 증명의 길은 출처의 셋째 보조정리(57–138행)와 같다. 출처는 매개변수가 하나인 경우를 적고, 이 항목은 k ≥ 0 인 모든 k 에서 적는다. (2)는 141–143행의 명제이다."
+    note: "(1)의 항과 증명의 길은 출처의 셋째 보조정리(57–138행)와 같다. 출처는 매개변수가 하나인 경우를 적고, 이 항목은 k ≥ 0 인 모든 k 에서 적는다. (2)는 141–143행의 명제이다. 둘째로 적은 절은 짝을 숫자로 고르는 다른 항으로 만들고 같은 길로 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 프로그램으로 축약과 유형 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

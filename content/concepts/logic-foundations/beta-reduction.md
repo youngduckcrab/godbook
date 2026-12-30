@@ -12,15 +12,15 @@ sources:
   - ref: selinger-lambda-calculus
     loc: "2.4절 Introduction to β-reduction, p.17–18; 2.5절 Formal definitions of β-reduction and β-equivalence, p.18"
     checked: original
-    note: "출처는 규칙 (β), (cong1), (cong2), (ξ)로 닫힌 가장 작은 관계로 한 걸음을 정하고, 여러 걸음과 베타 동치를 그것을 포함하는 가장 작은 반사적·추이적 관계와 동치관계로 정한다. 이 항목은 이름 있는 항의 M[N/x] 대신 드브라윈 항의 M[N] 을 쓰고, 출처의 꼴은 (8)이다. 'Ω 에서 나가는 걸음'의 항은 출처 p.18 에도 정규형에 닿지 않는 항의 예로 나온다."
+    note: "출처는 규칙 (β), (cong1), (cong2), (ξ)로 닫힌 가장 작은 관계로 한 걸음을 정하고, 여러 걸음과 베타 동치를 그것을 포함하는 가장 작은 반사적·추이적 관계와 동치관계로 정한다. 이 항목은 이름 있는 항의 M[N/x] 대신 드브라윈 항의 M[N] 을 쓰고, 출처의 꼴은 (8)이다. 'Ω 에서 나가는 걸음'의 항은 출처 p.18 에도 정규형에 닿지 않는 항의 예로 나온다. 예시 '두 순서로 줄이기' 는 출처가 한 항을 두 순서로 줄여 보이는 예(p.17)와 같은 발상이다."
   - ref: open-logic-project-text
-    loc: "β-reduction 절, Definition defn:betacontr, defn:betared, 예의 목록, β-equivalence 의 Definition, content/lambda-calculus/syntax/beta.tex:17–25, 32–36, 53–82, 100–112"
+    loc: "β-reduction 절, Definition defn:betacontr, defn:betared, 예의 목록, β-equivalence 의 Definition, content/lambda-calculus/syntax/beta.tex:17–25, 32–36, 53–82, 100–112; α-Conversion 절, compatible 의 Definition, content/lambda-calculus/syntax/alpha.tex:29–37"
     checked: original
-    note: "출처는 적용과 추상화에 맞는 관계를 compatible relation 이라 부르고, 베타 동치를 일곱 규칙으로 닫힌 관계로 정한다. (2)의 마지막 문장이 그 정의와 이 항목의 정의가 같다는 것이다. 'Ω 에서 나가는 걸음'의 두 항은 출처의 셋째 예, 둘째 예와 같다."
+    note: "출처는 적용과 추상화에 맞는 관계를 compatible relation 이라 부르고, 베타 동치를 일곱 규칙으로 닫힌 관계로 정한다. (2)의 마지막 문장이 그 정의와 이 항목의 정의가 같다는 것이다. 'Ω 에서 나가는 걸음'의 두 항은 출처의 셋째 예, 둘째 예와 같다. 예시 '두 순서로 줄이기' 는 출처의 넷째 예와 같은 발상이다."
   - ref: plfa
-    loc: "Confluence 장, Introduction 절, src/plfa/part2/Confluence.lagda.md:41–47"
+    loc: "Confluence 장, Introduction 절, src/plfa/part2/Confluence.lagda.md:40–48"
     checked: original
-    note: "출처는 (λx. x x)((λx. x) a) 로 베타 축약에 다이아몬드 성질이 없음을 보인다. 반례 '한 걸음씩으로는 다시 만나지 못하는 갈림'은 같은 결론을 인수가 버려지는 항으로 보인 것이다."
+    note: "출처는 (λx. x x)((λx. x) a) 로 베타 축약에 다이아몬드 성질이 없음을 보인다. 반례 '한 걸음씩으로는 다시 만나지 못하는 갈림'은 같은 결론을 인수가 버려지는 항으로 보인 것이다. 반례 '인수가 한 걸음 줄어도 넣은 결과는 여러 걸음이 필요하다' 는 출처의 이 예와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관과 반례의 제목, 출처의 쪽수를 고쳤다."
 updated: 2026-12-30

@@ -11,16 +11,21 @@ requires: [complete-development, parallel-beta-reduction, beta-reduction, conflu
 proof: full
 sources:
   - ref: selinger-lambda-calculus
-    loc: "4.2절 Statement of the Church-Rosser Theorem, and some consequences, 정리와 Corollary 4.1–4.5, p.28–29; 4.4절 끝의 증명, p.36"
+    loc: "4.2절 Statement of the Church-Rosser Theorem, and some consequences, 정리와 Corollary 4.1–4.3, p.28–29; 4.4절 끝의 증명, p.36"
     checked: original
-    note: "출처는 베타 축약과 베타–에타 축약에 대해 함께 적고 증명은 베타–에타의 경우에 하며, 베타의 경우는 연습문제 17(p.37)로 둔다. (1), (2)는 Corollary 4.1–4.4 의 베타 부분이다."
+    note: "출처는 베타 축약과 베타–에타 축약에 대해 함께 적고 증명은 베타–에타의 경우에 하며, 베타의 경우는 연습문제 17(p.37)로 둔다. (1)은 Corollary 4.1, (2)는 Corollary 4.2 와 4.3 의 베타 부분이다."
   - ref: plfa
-    loc: "Confluence 장, Proof of confluence for beta reduction 절, src/plfa/part2/Confluence.lagda.md:548–610"
+    loc: "Confluence 장, Proof of confluence for parallel reduction 절(strip, par-confluence), src/plfa/part2/Confluence.lagda.md:522–598; Proof of confluence for reduction 절(confluence), 599–620"
     checked: original
     note: "출처도 나란한 축약의 다이아몬드 성질에서 띠를 거쳐 합류를 얻는다."
   - ref: open-logic-project-text
-    loc: "β-reduction 절, content/lambda-calculus/church-rosser/beta-reduction.tex:13–70"
+    loc: "β-reduction 절, content/lambda-calculus/church-rosser/beta-reduction.tex:13–76; The Church–Rosser Property 절, content/lambda-calculus/introduction/church-rosser.tex:12–38"
     checked: original
+    note: "첫째 절은 나란한 축약의 다이아몬드 성질을 추이적 닫힘으로 옮겨 합류를 증명한다. 둘째 절은 합류를 증명 없이 적고 정규형이 하나뿐이라는 것을 끌어내며, 공통의 항으로 가는 것을 베타 동치의 정의로 삼는다. (1)이 그 정의와 이 사이트의 정의가 같다는 것이다."
+  - ref: cslib-lean
+    loc: "Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean:116, reflTransGen_parallel_fullBeta; :147, parallel_diamond; :215, confluent_fullBeta"
+    checked: original
+    note: "confluent_fullBeta 가 본문의 첫 문장과 같은 진술이다. 나란한 축약의 다이아몬드 성질을 거치는 것은 같다. 출처는 자유 변수에만 이름을 쓰는 항에서 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관과 반례의 제목, 출처의 쪽수를 고쳤다."
 updated: 2026-12-30

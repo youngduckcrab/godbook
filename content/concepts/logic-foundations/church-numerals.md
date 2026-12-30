@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "출처는 fⁿx 와 숫자 n̄ = λfx.fⁿx, 항 succ, add, mult 를 정하고 succ n̄ 의 계산을 보인다. 𝗌𝗎𝖼, 𝖺𝖽𝖽, 𝗆𝗎𝗅 은 이 세 항과 같다. 덧셈과 곱셈의 확인은 연습문제 6 의 (b), (c)이고, 거듭제곱의 항을 찾는 것은 연습문제 7 의 (c)이다."
   - ref: open-logic-project-text
-    loc: "Introduction 절, content/lambda-calculus/lambda-definability/introduction.tex:27–40; λ-definable Arithmetical Functions 절, content/lambda-calculus/lambda-definability/arithmetical-functions.tex:12–142"
+    loc: "Introduction 절, content/lambda-calculus/lambda-definability/introduction.tex:27–40; λ-definable Arithmetical Functions 절, content/lambda-calculus/lambda-definability/arithmetical-functions.tex:12–142; λ-definable Arithmetical Functions 절, content/lambda-calculus/introduction/lambda-definability.tex:18–27"
     checked: original
     note: "𝗌𝗎𝖼 과 𝖺𝖽𝖽 는 출처의 Succ, Add 와 같은 항이고, 𝗆𝗎𝗅 은 출처가 Mult 를 에타 축약으로 줄인 항이다(108–115행). 출처는 거듭제곱의 항이 에타 축약 없이는 지수 0 에서 맞지 않는다고 말하고(134–142행), 이 항목의 (4)는 그것을 증명한다. 예시 '숫자를 다른 항에 거듭 쓰기' 와 반례 '지수가 0 인 거듭제곱의 항' 의 고친 항은 출처의 둘째 덧셈 항(66행), 둘째 거듭제곱 항(121행)과 같은 발상이고, 둘째 확인 질문은 출처의 연습문제(48–54행)와 같은 물음이다."
 status: reviewed

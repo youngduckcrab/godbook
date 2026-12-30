@@ -10,9 +10,9 @@ summary: 변수 x 와 항 M 에서, x 가 나오는 자리를 새 λ 에 묶고 
 requires: [free-variables-of-a-lambda-term, composition-of-substitutions, renaming-and-simultaneous-substitution, lambda-term, strong-induction, set-operations]
 sources:
   - ref: open-logic-project-text
-    loc: "The De Bruijn Index 절, 이름 있는 항을 드브라윈 항으로 옮기는 F_Γ 와 거꾸로 옮기는 G_Γ, content/lambda-calculus/syntax/de-bruijn.tex:40–80"
+    loc: "The De Bruijn Index 절, 이름 있는 항을 드브라윈 항으로 옮기는 F_Γ 와 거꾸로 옮기는 G_Γ, content/lambda-calculus/syntax/de-bruijn.tex:40–80; Terms as α-Equivalence Classes 절, content/lambda-calculus/syntax/term-revisited.tex:29–38"
     checked: original
-    note: "출처는 변수의 목록 Γ 를 들고 항 전체를 옮기는 두 함수를 정하고, 알파 동치인 항이 같은 드브라윈 항으로 옮겨진다는 것 등을 증명 없이 적는다. 이 항목은 목록을 쓰지 않고 λx.M 을 드브라윈 항 사이의 연산으로 정하며, (4)의 P[x] 가 G_Γ 의 추상화 경우에서 새 변수를 고르는 것에 해당한다."
+    note: "출처는 변수의 목록 Γ 를 들고 항 전체를 옮기는 두 함수를 정하고, 묶는 변수 하나를 바꾼 두 항이 같은 드브라윈 항으로 옮겨진다는 것을 증명 없이 적는다. 이 항목은 목록을 쓰지 않고 λx.M 을 드브라윈 항 사이의 연산으로 정하며, (4)의 P[x] 가 G_Γ 의 추상화 경우에서 새 변수를 고르는 것에 해당한다. 둘째로 적은 절은 λx.N 을 알파 동치류 사이의 연산으로 정한다."
   - ref: selinger-lambda-calculus
     loc: "2.1절 Convention(괄호와 여러 겹 추상화), p.12–13; 2.4절 Convention(알파 동치인 항을 같은 것으로 보는 약속), p.17"
     checked: original

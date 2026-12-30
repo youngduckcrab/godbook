@@ -11,9 +11,9 @@ requires: [lambda-definable-function, partial-recursive-functions-are-lambda-def
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "λ-definable Functions are Recursive 절, content/lambda-calculus/lambda-definability/lambda-definable-recursive.tex:12–44; λ-definable Functions are Computable 절, content/lambda-calculus/introduction/lambda-computable.tex:12–38; Partial Recursive Functions are λ-definable 절, content/lambda-calculus/lambda-definability/partial-recursive-functions.tex:38–40; Truth Values and Relations 절, content/lambda-calculus/lambda-definability/truth-values.tex:24–33"
+    loc: "λ-definable Functions are Recursive 절, content/lambda-calculus/lambda-definability/lambda-definable-recursive.tex:12–44; λ-definable Functions are Computable 절, content/lambda-calculus/introduction/lambda-computable.tex:12–38; Partial Recursive Functions are λ-definable 절, content/lambda-calculus/lambda-definability/partial-recursive-functions.tex:38–40; Truth Values and Relations 절, content/lambda-calculus/lambda-definability/truth-values.tex:24–33; λ-definable Arithmetical Functions 절, content/lambda-calculus/introduction/lambda-definability.tex:41–45"
     checked: original
-    note: "출처는 λ-정의 가능한 부분함수가 부분 재귀 함수라는 쪽의 증명을 개요로 적는다. 첫째 절은 정규형의 괴델 수를 주는 부분 재귀 함수를 거치고, 둘째 절은 처치 숫자로 끝나는 축약의 열을 찾는다. 이 항목은 첫째 길에 가깝고, 가장 왼쪽 축약을 되풀이하며 처치 숫자의 부호를 기다린다. (4)의 조건은 출처가 관계의 λ-정의에서 쓰는 참과 거짓의 항을 1̄ 과 0̄ 으로 바꾼 것이다."
+    note: "출처는 λ-정의 가능한 부분함수가 부분 재귀 함수라는 쪽의 증명을 개요로 적는다. 첫째 절은 정규형의 괴델 수를 주는 부분 재귀 함수를 거치고, 둘째 절은 처치 숫자로 끝나는 축약의 열을 찾는다. 이 항목은 첫째 길에 가깝고, 가장 왼쪽 축약을 되풀이하며 처치 숫자의 부호를 기다린다. (4)의 조건은 출처가 관계의 λ-정의에서 쓰는 참과 거짓의 항을 1̄ 과 0̄ 으로 바꾼 것이다. 마지막에 적은 곳은 (2)의 첫 문장에 해당하는 정리의 진술이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 프로그램으로 축약과 유형 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

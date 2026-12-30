@@ -12,11 +12,11 @@ sources:
   - ref: selinger-lambda-calculus
     loc: "2.1절 Syntax, 첫 두 Definition 과 그 뒤의 문단, p.11–12, Convention, p.12–13"
     checked: original
-    note: "출처는 변수, (MN), (λx.M) 으로 닫힌 가장 작은 기호열의 집합으로 항을 정하고, 괄호가 있어 모든 항이 변수, 적용, 추상화 가운데 정확히 한 꼴로 나뉜다고 적는다. 이 항목은 괄호 대신 적용 기호 @ 를 앞에 쓰고, 묶는 변수의 이름을 적지 않으며, 상수를 더 둔다."
+    note: "출처는 변수, (MN), (λx.M) 으로 닫힌 가장 작은 기호열의 집합으로 항을 정하고, 괄호가 있어 모든 항이 변수, 적용, 추상화 가운데 정확히 한 꼴로 나뉜다고 적는다. 이 항목은 괄호 대신 적용 기호 @ 를 앞에 쓰고, 묶는 변수의 이름을 적지 않으며, 상수를 더 둔다. 첫 확인 질문의 항은 출처가 항의 예로 드는 (λf.(λx.(f (f x)))) (p.12)를 드브라윈 지표로 적은 것이다."
   - ref: open-logic-project-text
-    loc: "Terms 절, Definition defn:term, content/lambda-calculus/syntax/terms.tex:17–27; Unique Readability 절, Proposition prop:unq 와 그 앞의 보조정리들, content/lambda-calculus/syntax/unique-readability.tex:19–98; The De Bruijn Index 절, 첫 Definition, content/lambda-calculus/syntax/de-bruijn.tex:31–38"
+    loc: "Terms 절, Definition defn:term, content/lambda-calculus/syntax/terms.tex:17–27; Unique Readability 절, Proposition prop:unq 와 그 앞의 보조정리들, content/lambda-calculus/syntax/unique-readability.tex:18–96; The De Bruijn Index 절, 첫 Definition, content/lambda-calculus/syntax/de-bruijn.tex:31–38; The Syntax of the Lambda Calculus 절, content/lambda-calculus/introduction/syntax.tex:12–28"
     checked: original
-    note: "de-bruijn.tex 의 정의는 자연수, PQ, λN 으로 드브라윈 항을 정한다. 이 항목의 정의가 그것에 상수를 더한 것이다. 유일한 읽기의 증명은 다르다. 출처는 이름 있는 항에서 괄호를 보고 증명하고, 항의 진앞부분은 항이 아니라는 보조정리를 연습문제로 둔다. 이 항목은 기호마다 준 무게로 증명한다."
+    note: "de-bruijn.tex 의 정의는 자연수, PQ, λN 으로 드브라윈 항을 정한다. 이 항목의 정의가 그것에 상수를 더한 것이다. introduction/syntax.tex 는 이름 있는 항을 상수까지 넣어 정하고 상수가 없는 체계를 pure 라 부른다. 유일한 읽기의 증명은 다르다. 출처는 이름 있는 항에서 괄호를 보고 증명하고, 항의 진앞부분은 항이 아니라는 보조정리를 연습문제로 둔다. 이 항목은 기호마다 준 무게로 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 출처 메모의 증명 순서와 다른 항목과 겹치는 별칭을 고쳤다."
 updated: 2026-12-30

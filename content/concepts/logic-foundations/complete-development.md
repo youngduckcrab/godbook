@@ -11,16 +11,17 @@ requires: [parallel-beta-reduction, beta-reduction, confluence-of-a-relation, la
 proof: full
 sources:
   - ref: selinger-lambda-calculus
-    loc: "4.4절, M* 의 정의, p.35, Lemma 4.8, p.35–36, Lemma 4.9, p.36"
+    loc: "4.4절, M* 의 정의, p.35, Lemma 4.8, p.35–36, Lemma 4.9, p.36, Exercise 15, p.37"
     checked: original
-    note: "출처의 M* 와 두 보조정리는 베타와 에타를 함께 다룬다. 이 항목은 베타만 다루어 에타 레덱스의 경우가 없다. 크기에 대한 귀납법으로 증명하는 것은 같다."
+    note: "출처의 M* 와 두 보조정리는 베타와 에타를 함께 다룬다. 이 항목은 베타만 다루어 에타 레덱스의 경우가 없다. 크기에 대한 귀납법으로 증명하는 것은 같다. (3)의 M ▷ M* 는 출처의 연습문제 15 이다."
   - ref: plfa
     loc: "Confluence 장, Parallel reduction satisfies the diamond property 절, src/plfa/part2/Confluence.lagda.md:443, 450, 503"
     checked: original
     note: "출처의 _⁺ 가 이 항목의 M* 이고, (1)은 par-triangle, (2)는 par-diamond 이다. 출처는 나란한 축약의 유도에 대한 귀납법으로 증명한다."
   - ref: open-logic-project-text
-    loc: "Parallel β-reduction 절, complete development 의 Definition 과 그 뒤의 보조정리와 정리, content/lambda-calculus/church-rosser/parallel-beta-reduction.tex:51, 106, 147"
+    loc: "Parallel β-reduction 절, complete development 의 Definition, Lemma lem:cont, Theorem thm:cr, content/lambda-calculus/church-rosser/parallel-beta-reduction.tex:51–67, 106–149"
     checked: original
+    note: "lem:cont 가 (1), thm:cr 이 (2)이다. 출처는 lem:cont 를 나란한 축약의 유도에 대한 귀납법으로 증명하고 일부를 연습문제로 둔다. 예시 '왼쪽이 적용일 때' 는 출처의 (λf.fx)(λy.y) 의 예(63–67행)처럼 줄인 뒤에 새 레덱스가 남는 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관과 반례의 제목, 출처의 쪽수를 고쳤다."
 updated: 2026-12-30

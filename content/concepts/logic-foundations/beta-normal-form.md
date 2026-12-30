@@ -11,12 +11,13 @@ requires: [church-rosser-theorem, beta-reduction, confluence-of-a-relation, lamb
 proof: full
 sources:
   - ref: selinger-lambda-calculus
-    loc: "2.4절 Introduction to β-reduction, p.17–18; 4.2절, Corollary 4.2–4.4, p.28–29"
+    loc: "2.4절 Introduction to β-reduction, p.17–18; 4.2절, Corollary 4.2–4.4, p.28–29; 7.1절 Definitions, p.71–72"
     checked: original
-    note: "출처는 베타 레덱스가 없는 항을 정규형이라 하고, 정규형에 닿지 않는 항의 예로 이 항목의 Ω 를 든다. (4)의 첫 문장은 Corollary 4.4 의 베타 부분이다."
+    note: "출처는 베타 레덱스가 없는 항을 정규형이라 하고, 정규형에 닿지 않는 항의 예로 이 항목의 Ω 를 든다. (4)의 첫 문장은 Corollary 4.4 의 베타 부분이다. (6)은 출처의 (λx.y)Ω (p.72의 둘째 예)처럼 정규형도 있고 끝없는 축약도 있는 항이다."
   - ref: open-logic-project-text
-    loc: "β-reduction 절, 정규형의 Definition, content/lambda-calculus/syntax/beta.tex:44"
+    loc: "β-reduction 절, 정규형의 Definition, content/lambda-calculus/syntax/beta.tex:44–51"
     checked: original
+    note: "출처의 정의는 더 베타 축약할 수 없는 항이라는 것으로, 이 항목의 정의와 같다. 정규형이 하나뿐이라는 것은 뒤에서 본다고 적는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관과 반례의 제목, 출처의 쪽수를 고쳤다."
 updated: 2026-12-30

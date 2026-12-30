@@ -11,9 +11,9 @@ requires: [renaming-and-simultaneous-substitution, lambda-term, function-composi
 proof: full
 sources:
   - ref: plfa
-    loc: "Substitution 장, src/plfa/part2/Substitution.lagda.md, 정리 rename-subst-ren(448), sub-id(574), compose-rename(655), commute-subst-rename(677), sub-sub(777), rename-subst(813), subst-commute(900), rename-subst-commute(940)"
+    loc: "Substitution 장, src/plfa/part2/Substitution.lagda.md, 정리 rename-subst-ren(448), sub-id(574), compose-rename(655), commute-subst-rename(677), sub-sub(777), rename-subst(813), subst-zero-exts-cons(860), subst-commute(900), rename-subst-commute(940)"
     checked: original
-    note: "(1)–(6)은 출처의 rename-subst-ren, sub-id, compose-rename, rename-subst, commute-subst-rename, sub-sub, subst-commute, rename-subst-commute 에 대응한다. 이름 바꾸기끼리의 합성에서 시작해 대입 뒤의 이름 바꾸기를 거쳐 대입끼리의 합성을 증명하는 것은 출처와 같다. 다만 (3)을 출처는 대입끼리의 합성에서 끌어내고, 이 항목은 그보다 먼저 귀납법으로 증명해 (5)에 쓴다. 출처는 유형과 맥락이 붙은 항에서 증명하고 함수의 외연성을 공리로 가정하지만, 이 항목에서 함수의 같음은 모든 수에서 값이 같다는 것이다."
+    note: "(1)–(6)은 출처의 rename-subst-ren, sub-id, compose-rename, rename-subst, commute-subst-rename, sub-sub, subst-commute, rename-subst-commute 에 대응하고, (7)의 첫 등식은 subst-zero-exts-cons 를 항에 적용한 꼴이다. 이름 바꾸기끼리의 합성에서 시작해 대입 뒤의 이름 바꾸기를 거쳐 대입끼리의 합성을 증명하는 것은 출처와 같다. 다만 (3)을 출처는 대입끼리의 합성에서 끌어내고, 이 항목은 그보다 먼저 귀납법으로 증명해 (5)에 쓴다. 출처는 유형과 맥락이 붙은 항에서 증명하고 함수의 외연성을 공리로 가정하지만(57행), 이 항목에서 함수의 같음은 모든 수에서 값이 같다는 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 출처 메모의 증명 순서와 다른 항목과 겹치는 별칭을 고쳤다."
 updated: 2026-12-30

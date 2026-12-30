@@ -13,11 +13,15 @@ sources:
   - ref: selinger-lambda-calculus
     loc: "4.2절, 정리와 Corollary 4.1–4.4, p.28–29; 4.4절 Proof of the Church-Rosser Theorem, p.32–36"
     checked: original
-    note: "진술 (3), (4)의 베타–에타 부분이 출처의 정리와 따름정리이다. 출처는 베타와 에타를 함께 다루는 나란한 축약의 다이아몬드 성질로 증명하고, 이 항목은 베타의 합류, 에타의 합류, 둘의 교환을 따로 보여 합친다."
+    note: "(3)은 출처의 정리와 Corollary 4.1, (4)는 Corollary 4.2 와 4.3 의 베타–에타 부분이다. 출처는 베타와 에타를 함께 다루는 나란한 축약의 다이아몬드 성질로 증명하고, 이 항목은 베타의 합류, 에타의 합류, 둘의 교환을 따로 보여 합친다."
   - ref: cslib-lean
     loc: "Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean:41, stronglyCommute_eta_beta, 99, confluent_beta_eta; FullEtaConfluence.lean:38, stronglyConfluent_eta"
     checked: original
-    note: "(1)은 stronglyCommute_eta_beta, (3)은 confluent_beta_eta 와 같은 진술이고, 교환으로 합치는 길도 같다. 출처는 자유 변수에만 이름을 쓰는 항에서 증명한다."
+    note: "(1)은 stronglyCommute_eta_beta, (3)은 confluent_beta_eta 와 같은 진술이고, (2)의 첫 문장은 stronglyConfluent_eta 의 증명이 보이는 것이며, 교환으로 합치는 길도 같다. 출처는 자유 변수에만 이름을 쓰는 항에서 증명한다."
+  - ref: open-logic-project-text
+    loc: "Parallel βη-reduction 절, content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex:13–100; βη-reduction 절, Theorem thm:cr, content/lambda-calculus/church-rosser/beta-eta-reduction.tex:13–56"
+    checked: original
+    note: "출처는 베타와 에타를 함께 다루는 나란한 축약과 그것으로 한꺼번에 줄인 항을 정하고, 나란한 축약의 다이아몬드 성질에서 (3)의 첫 문장을 얻는다. 이 항목은 두 축약의 교환으로 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관과 반례의 제목, 출처의 쪽수를 고쳤다."
 updated: 2026-12-30
