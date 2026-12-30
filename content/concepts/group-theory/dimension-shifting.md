@@ -11,13 +11,13 @@ requires: [group, g-module, coinduced-module-of-functions, long-exact-sequence-i
 proof: full
 sources:
   - ref: class-field-theory-lean
-    loc: "Functors/UpDown.lean:8–30 (머리말), 63–89 (up, upSES, shortExact_upSES), 109–128 (δ_up_zero_epi, δ_up_isIso, δUpIso, δUpNatIso), 134–151 (epi_δ_up_zero_res, isIso_δ_up_res, δUpResIso), 180–186 (exact_δUpRes), 198–222 (down, downSES, shortExact_downSES), 267–281 (isIso_δ_down, isIso_δ_down_res, δDownIso, δDownResIso)"
+    loc: "Functors/UpDown.lean:8–30 (머리말), 62–89 (up, upSES, shortExact_upSES), 109–128 (δ_up_zero_epi, δ_up_isIso, δUpIso, δUpNatIso), 134–151 (epi_δ_up_zero_res, isIso_δ_up_res, δUpResIso), 160–168 (δUpRes), 180–186 (exact_δUpRes), 198–222 (down, downSES, shortExact_downSES), 267–281 (isIso_δ_down, isIso_δ_down_res, δDownIso, δDownResIso)"
     checked: original
-    note: "A↑ 는 출처의 up M, A↓ 는 출처의 down M 에 해당한다. (2)와 (5), (6)의 연결 준동형이 동형이라는 것이 출처에 있다. 다른 점은 다음과 같다. 출처는 A 를 상수함수로 넣고 이 항목은 a 를 x 에서의 값이 xa 인 함수로 넣는다. 출처의 down 은 유한 받침 함수의 가군에서 값을 더하는 사상의 핵이고, 이 항목은 유한군에서 M_G(A) 의 사상 p 의 핵으로 적는다. 단면 s 의 식, (3)의 역의 식, 군을 함께 바꾸는 (4)는 이 사이트가 계산한 것이다. (5)는 왼쪽 대표계가 있다는 것을 가정으로 둔다. (6)의 H¹(G, A↓) 의 식은 긴 완전열에서 이끌어 낸 것이다."
+    note: "A↑ 는 출처의 up M, A↓ 는 출처의 down M 에 해당한다. (2)와 (5), (6)의 연결 준동형이 동형이라는 것이 출처에 있다. 다른 점은 다음과 같다. 출처는 A 를 상수함수로 넣고 이 항목은 a 를 x 에서의 값이 xa 인 함수로 넣는다. 출처의 down 은 유한 받침 함수의 가군에서 값을 더하는 사상의 핵이고, 이 항목은 유한군에서 M_G(A) 의 사상 p 의 핵으로 적는다. 이 항목은 단면 s 의 식과 (3)의 역의 식을 코사슬로 적는다. (4)는 A↑ 를 만드는 군까지 G′ 으로 바꾸는 꼴이다. 출처의 δUpRes 는 G 로 만든 up M 을 군 준동형으로 제한한 채 M 에 대한 자연성을 적는다. (5)는 왼쪽 대표계가 있다는 것을 가정으로 둔다. (6)의 H¹(G, A↓) 의 식은 긴 완전열에서 이끌어 낸 것이다."
   - ref: lim-cohomology-of-p-adic-fields
-    loc: "2.2절, Proposition 2.6 의 증명 p.17"
+    loc: "2.2절, Proposition 2.6 의 증명 p.17, Proposition 2.8 의 증명 p.18"
     checked: original
-    note: "출처는 유한군의 테이트 코호몰로지에서 유도 사상을 정할 때 증강 아이디얼 I_G 와의 텐서곱으로 만든 짧은 완전열로 차수를 옮긴다. 이 항목의 (6)과 같은 방향의 이동이고, 이 항목은 텐서곱을 쓰지 않는다."
+    note: "출처는 유한군의 테이트 코호몰로지에서 유도 사상을 정할 때 증강 아이디얼 I_G 와의 텐서곱으로 만든 짧은 완전열로 차수를 옮긴다. 이 항목의 (6)과 같은 방향의 이동이고, 이 항목은 텐서곱을 쓰지 않는다. Proposition 2.8 의 증명은 0 → M → ℤ[G] ⊗ M → J_G ⊗ M → 0 에서 r차와 r − 1차를 잇고 r 에 대한 귀납법을 쓴다. (2)와 같은 방향의 이동이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

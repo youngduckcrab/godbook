@@ -11,9 +11,9 @@ requires: [group, g-module, extension-with-abelian-kernel, commutator, commutato
 proof: full
 sources:
   - ref: hatui-singla-projective-representations
-    loc: "3.2절, Example 3.2.4 pp.16–17"
+    loc: "3.2절, Example 3.2.4 pp.16–18; 6.1절, Example 6.1.5 pp.25–26"
     checked: original
-    note: "출처는 ℤ/pℤ 위의 하이젠베르크 군을 ℤ/pℤ × ℤ/pℤ 의 중심 확대로 보고, 생성원의 교환자 z = [y, x] 와 단면 μ(aⁱbʲ) = xⁱyʲ 에서 μ(aⁱbʲ)μ(aᵏbˡ)μ(aⁱ⁺ᵏbʲ⁺ˡ)⁻¹ = zʲᵏ 을 얻는다. 예시 '하이젠베르크 군'은 체 F 위의 같은 군에서 (3)을 계산한 것이다. 이 항목은 아벨군의 중심 확대 일반을 다룬다."
+    note: "출처는 ℤ/pℤ 위의 하이젠베르크 군을 ℤ/pℤ × ℤ/pℤ 의 중심 확대로 보고, 생성원의 교환자 z = [y, x] 와 단면 μ(aⁱbʲ) = xⁱyʲ 에서 μ(aⁱbʲ)μ(aᵏbˡ)μ(aⁱ⁺ᵏbʲ⁺ˡ)⁻¹ = zʲᵏ 을 얻는다. 예시 '하이젠베르크 군'은 체 F 위의 같은 군에서 (3)을 계산한 것이다. Example 6.1.5 는 원소가 여덟인 이면체군을 중심으로 나누어 ℤ/2ℤ × ℤ/2ℤ 의 중심 확대로 본다. 반례 '교환자 쌍이 같은 서로 다른 류'의 두 확대 가운데 하나와 같은 대상이다. 이 항목은 아벨군의 중심 확대 일반을 다룬다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

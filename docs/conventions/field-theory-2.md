@@ -32,6 +32,7 @@
 - 미분형식과 스토크스 정리의 이름과 구별: **입방체 배적**의 입방체는 정육면체이고, 그 강의의 **k-입방체**(`cube-in-rn`)는 상자에서 ℝⁿ 으로 가는 사상이다.
 - 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: **ι(ℚ) 위의 켤레**(`field-of-algebraic-numbers`)는 아무 대수적 수의 ι(ℚ) 위의 최소다항식의 근 전체이다. 이 강의의 "F 위의 켤레"는 갈루아 확대의 원시원 γ 에만 쓴다. 원적 문제는 그 강의의 `squaring-the-circle` 이 이 강의의 Con 으로 진술한다.
 - 유클리드 평면기하(`euclidean-geometry.md`)는 `lines-and-circles-through-points` 의 직선과 원을 그대로 쓴다. 이 강의는 각의 크기를 정의하지 않고 "작도할 수 있는 각"을 실수 θ 로 말한다. 그 강의에는 각 ∠_O(A, B) 가 있다(`angle-in-the-plane`).
+- 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: μ_n(E)(`cyclic-kummer-extensions`)는 체 E 안의 xⁿ = 1 인 원소 전체이고, k 가 위수 n 인 원소를 가질 때 쓴다. (k^×)ⁿ 은 n제곱의 부분군이다.
 
 ## 증명되어 번호로 인용하는 것
 

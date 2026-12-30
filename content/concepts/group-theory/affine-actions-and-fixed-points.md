@@ -10,7 +10,7 @@ summary: G-가군에서 원소를 움직인 다음 교차 준동형의 값을 �
 requires: [group, g-module, crossed-homomorphism, cohomology-groups-of-a-group, group-action, stabilizer-and-fixed-points, invariants-and-norm-map, group-basic-properties, sum-over-a-finite-set-in-an-abelian-group]
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Homological/GroupCohomology/LowDegree.lean:499–500 (IsCocycle₁), 550 (IsCoboundary₁)"
+    loc: "RepresentationTheory/Homological/GroupCohomology/LowDegree.lean:499 (IsCocycle₁), 550 (IsCoboundary₁)"
     checked: original
     note: "출처의 두 정의는 (1)과 (2)에 나오는 조건 f(gh) = g f(h) + f(g) 와 gx − x = f(g) 이다. 이 항목은 이 두 조건을 집합 A 위의 작용과 고정점의 말로 옮기고 직접 계산해 증명한다."
 proof: full

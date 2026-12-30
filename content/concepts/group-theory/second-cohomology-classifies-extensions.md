@@ -11,17 +11,21 @@ requires: [group, g-module, extension-with-abelian-kernel, factor-set-of-an-exte
 proof: full
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "GroupTheory/GroupExtension/Defs.lean:42–53; RepresentationTheory/Homological/GroupCohomology/LowDegree.lean:48–51"
+    loc: "GroupTheory/GroupExtension/Defs.lean:42–52 (머리말의 할 일 목록); RepresentationTheory/Homological/GroupCohomology/LowDegree.lean:48–51 (머리말의 할 일 목록)"
     checked: original
-    note: "두 파일의 머리말은 확대의 동치류와 groupCohomology.H2 사이의 일대일 대응을 앞으로 할 일(TODO)의 목록에 적는다. (1)과 (2)가 그 진술에 해당한다."
+    note: "Defs.lean 의 머리말은 핵이 아벨군일 때 확대의 동치류와 groupCohomology.H2 사이에 전단사가 있다는 것을 앞으로 할 일(TODO)로 적고, LowDegree.lean 의 머리말은 H2 와 군의 확대의 관계를 할 일로만 적는다. (1)과 (2)가 앞의 진술에 해당한다."
   - ref: mathlib4-group-cohomology
-    loc: "GroupTheory/GroupExtension/Basic.lean:151–175 (semidirectProductToGroupExtensionEquiv)"
+    loc: "GroupTheory/GroupExtension/Basic.lean:150–174 (semidirectProductToGroupExtensionEquiv)"
     checked: original
     note: "갈라짐이 주어진 확대가 반직곱의 확대와 동치라는 것이다. (3)의 (ii)와 (iii)의 관계이다."
   - ref: hatui-singla-projective-representations
-    loc: "Theorem 3.1.3 의 증명 p.14"
+    loc: "3.1절, Theorem 3.1.3 의 증명 p.14, Theorem 3.1.4 의 증명 p.15"
     checked: original
     note: "코사이클에 대응하는 중심 확대를 쓰는 곳이다. (2)에서 작용이 자명한 경우이다."
+  - ref: chen-brauer-group-of-rational-numbers
+    loc: "4.1절, Theorem 4.1.10 p.22"
+    checked: original
+    note: "출처는 두 factor set 으로 만든 crossed product 가 동형인 것이 두 factor set 이 coboundary 만큼 다를 때임을 보인다. 군의 확대가 아니라 대수에 대한 진술이고, (1)과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

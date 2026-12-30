@@ -11,13 +11,13 @@ requires: [group, g-module, extension-with-abelian-kernel, group-cochain-complex
 proof: full
 sources:
   - ref: hatui-singla-projective-representations
-    loc: "1절, Definition 1.0.4 와 그 다음 문장 p.3; 1.1.3소절 p.6; Lemma 3.0.3 의 증명 p.12"
+    loc: "1절, Definition 1.0.4 와 그 다음 문장 p.3; 1.1.3소절 p.6; 3절 첫머리 p.11, Lemma 3.0.3 의 증명 p.12; 3.2절, Theorem 3.2.1 의 증명 p.15"
     checked: original
-    note: "출처의 Definition 1.0.4 는 값이 체의 곱셈군에 있고 작용이 자명한 정규화된 2-코사이클을 정의하고 'The 2-cocycles are classically called factor sets or multipliers.' 라고 적는다. 1.1.3소절과 Lemma 3.0.3 의 증명은 중심 확대의 단면 μ 에서 μ(x)μ(y)μ(xy)⁻¹ 을 만든다. (1)의 f_s 이다. 1.1.3소절은 지표 χ 를 합성한 류가 단면에 상관없다고 적는다. 이 항목은 작용이 자명하지 않은 경우까지 다룬다."
+    note: "출처의 Definition 1.0.4 는 값이 체의 곱셈군에 있고 작용이 자명한 정규화된 2-코사이클을 정의하고 'The 2-cocycles are classically called factor sets or multipliers.' 라고 적는다. 1.1.3소절과 3절 첫머리, Lemma 3.0.3 의 증명은 중심 확대의 단면 μ 에서 μ(x)μ(y)μ(xy)⁻¹ 을 만든다. (1)의 f_s 이다. 1.1.3소절은 지표 χ 를 합성한 류가 단면에 상관없다고 적는다. Theorem 3.2.1 의 증명은 중심 확대에서 (a₁s(g₁))(a₂s(g₂)) = (a₁a₂c(g₁, g₂))s(g₁g₂) 를 적는다. 작용이 자명할 때의 (2)이다. 이 항목은 작용이 자명하지 않은 경우까지 다룬다."
   - ref: chen-brauer-group-of-rational-numbers
-    loc: "4.1절, Definition 4.1.5 p.20"
+    loc: "4.1절, Definition 4.1.5 p.20, Definition 4.1.9 p.22"
     checked: original
-    note: "출처는 체의 갈루아 확대의 군 G 와 G-가군 L^× 에서 같은 등식을 만족하는 함수를 factor set 또는 cocycle 이라 부른다."
+    note: "출처는 체의 갈루아 확대의 군 G 와 G-가군 L^× 에서 같은 등식을 만족하는 함수를 factor set 또는 cocycle 이라 부르고, μ_σ σ(μ_τ) μ_στ⁻¹ 꼴의 것을 coboundary 라 한다. (3)에서 두 단면의 인자계의 차이가 이 꼴이다."
   - ref: mathlib4-group-cohomology
     loc: "GroupTheory/GroupExtension/Basic.lean:50–53 (mul_inv_mem_range_inl), 60–63 (exists_eq_inl_mul), 70–73 (mul_mul_mul_inv_mem_range_inl), 80–84 (exists_mul_eq_inl_mul_mul)"
     checked: original

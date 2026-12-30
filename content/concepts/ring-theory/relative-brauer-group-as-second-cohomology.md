@@ -10,9 +10,9 @@ summary: 교차곱 대수의 텐서곱은 두 코사이클의 곱이 정하는 �
 requires: [independence-of-field-automorphisms, crossed-product-algebra, cohomology-groups-of-a-group, brauer-group, base-change-and-splitting, tensor-product-of-algebras, matrix-ring-over-a-ring, crossed-products-and-factor-sets, group-order-annihilates-cohomology, brauer-group-examples, quaternion]
 sources:
   - ref: chen-brauer-group-of-rational-numbers
-    loc: "Lemma 4.1.11, Corollary 4.1.12, pp.22–24"
+    loc: "Lemma 4.1.11, Corollary 4.1.12, pp.22–24; Lemma 3.2.4, Corollary 3.2.5, p.17"
     checked: original
-    note: "출처의 Lemma 4.1.11 이 (1), Corollary 4.1.12 가 (2)이다. 출처는 정규 기저 정리와 퍼스 분해를 다른 책에서 가져와 멱등원을 얻고 자기준동형환으로 행렬환을 알아본다. 이 항목은 멱등원을 L ⊗ L 과 함수의 환의 동형으로 얻고, 1 ⊗ v_τ 로 행렬단위를 직접 적는다. a ↦ (a ⊗ 1)p, u_σ ↦ (u_σ ⊗ v_σ)p 로 정하는 준동형은 출처와 같다. (3)은 (2)와 유한군의 위수가 코호몰로지를 없앤다는 것에서 여기서 이끌어 낸다."
+    note: "출처의 Lemma 4.1.11 이 (1), Corollary 4.1.12 가 (2)이다. 출처는 정규 기저 정리와 퍼스 분해를 다른 책에서 가져와 멱등원을 얻고 자기준동형환으로 행렬환을 알아본다. 이 항목은 멱등원을 L ⊗ L 과 함수의 환의 동형으로 얻고, 1 ⊗ v_τ 로 행렬단위를 직접 적는다. a ↦ (a ⊗ 1)p, u_σ ↦ (u_σ ⊗ v_σ)p 로 정하는 준동형은 출처와 같다. 이 항목은 (3)을 (2)와 유한군의 위수가 코호몰로지를 없앤다는 것에서 이끌어 낸다. 예시 '실수와 복소수'의 브라우어 군과, 사원수 둘의 텐서곱이 4 × 4 행렬환이라는 것은 출처의 Corollary 3.2.5 와 Lemma 3.2.4 이다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"

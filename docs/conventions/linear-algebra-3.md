@@ -40,6 +40,7 @@
 - 수치해석 입문(`numerical-analysis-intro.md`)은 γ_A 를 **스펙트럼 노름**이라 부르고, 노름 N 이 유도하는 행렬 노름을 늘 아래첨자를 붙여 ‖A‖_N 으로 쓴다. 스펙트럼 반지름 spr(A) 는 γ_A 와 다르고 대칭행렬에서만 늘 같다. ‖x‖_A = √⟨Ax, x⟩ 도 거기의 기호이다.
 - 유클리드 평면기하(`euclidean-geometry.md`)의 **평면의 등거리사상**은 ℂ 위에서 거리를 보존하는 함수(평행이동도 든다)이고 이 강의의 등거리 사상(`isometry-of-inner-product-space`)을 평면에서 다시 정한 것이다. **반사** Ref_ℓ 은 원점을 지나지 않는 직선에 대한 것도 있다. 내적의 기호 대신 dot(z, w) 를 쓴다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 √A 와 양의 준정부호는 ℂ^X 위의 작용소의 것이다(`positive-semidefinite-complex-operator`). 이 강의의 것은 실수 전용이다. 특잇값 분해에 해당하는 것은 `schmidt-decomposition` 이다.
+- 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 그 강의의 P_σf(`periodicity-of-cyclic-group-cohomology`)는 코사슬의 차수를 2 올린 것이고 치환행렬 P_σ 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

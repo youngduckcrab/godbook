@@ -11,13 +11,13 @@ requires: [group, g-module, induced-maps-in-group-cohomology, extension-with-abe
 proof: full
 sources:
   - ref: hatui-singla-projective-representations
-    loc: "1.1절 1.1.1–1.1.3소절 p.6"
+    loc: "1.1절 1.1.1–1.1.3소절 p.6; 3.1절, Theorem 3.1.4 의 증명 p.15"
     checked: original
-    note: "출처는 제한과 팽창을 코사이클의 식으로, 중심 확대의 전이(transgression) 사상을 χ(μ(x)μ(y)μ(xy)⁻¹) 의 류로 정의한다. (3)의 류는 부분군으로의 제한이고, (2)에서 Q′ → Q 가 몫군으로의 표준 준동형이면 류는 팽창이며, (4)에서 A 가 자명한 가군이고 u 가 지표이면 류는 전이 사상의 값이다."
+    note: "출처는 제한과 팽창을 코사이클의 식으로, 중심 확대의 전이(transgression) 사상을 χ(μ(x)μ(y)μ(xy)⁻¹) 의 류로 정의한다. (3)의 류는 부분군으로의 제한이고, (2)에서 Q′ → Q 가 몫군으로의 표준 준동형이면 류는 팽창이며, (4)에서 A 가 자명한 가군이고 u 가 지표이면 류는 전이 사상의 값이다. Theorem 3.1.4 의 증명은 계수의 포함 함수가 H² 에 유도하는 준동형을 쓰는데, 이것은 (4)의 u_* 의 특별한 경우이다."
   - ref: stacks-project-homology
-    loc: "Extensions 절(Section 010I), homology.tex:1321–1374 (당기기와 밀기), 1376–1396 (합)"
+    loc: "Extensions 절(Section 010I), homology.tex:1321–1374 (당기기와 밀기), 1376–1411 (합과 Lemma lemma-baer-sum)"
     checked: original
-    note: "출처는 아벨 범주의 확대를 당기고 밀며, 두 확대의 직합을 합 사상을 따라 밀고 대각 사상을 따라 당긴 것을 두 확대의 합으로 정한다. (2), (4), (5)는 가운데가 아벨군이 아닐 수도 있는 군의 확대에서 같은 구성을 적은 것이다."
+    note: "출처는 아벨 범주의 확대를 당기고 밀며, 두 확대의 직합을 합 사상을 따라 밀고 대각 사상을 따라 당긴 것을 두 확대의 합(Baer sum)으로 정하며, 이것이 Ext(B, A) 에 가환군의 연산을 준다는 보조정리를 증명 없이 적는다. (2), (4), (5)는 가운데가 아벨군이 아닐 수도 있는 군의 확대에서 같은 구성을 적은 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

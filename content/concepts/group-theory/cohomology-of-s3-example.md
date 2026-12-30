@@ -13,7 +13,7 @@ sources:
   - ref: class-field-theory-lean
     loc: "Functors/Corestriction.lean:341 (injects_to_sylowCoh); Functors/InflationRestriction.lean:121 (inflation_restriction_mono), 143 (inflation_restriction_exact)"
     checked: original
-    note: "출처는 이 항목의 계산에 쓴 두 정리의 자리이다. 계산은 이 강의의 앞 항목들로 새로 적었다."
+    note: "실로우 부분군으로의 제한이 단사라는 정리와 팽창과 제한의 완전열이 출처의 이 자리에 있다. 이 항목은 두 정리를 S₃ 과 그 부분군에 써서 계산한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

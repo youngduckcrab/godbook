@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "출처의 연습문제는 Q 가 K 에 자기동형으로 작용할 때 K ⋊ Q 에서 K 의 여부분군 전체와 Z¹(Q, K) 사이에 전단사가 있음을 보이라는 것이다. (1)의 셋째 주장이다. 이 항목은 아벨군 A 에서 증명을 적고 켤레인 조건을 더한다."
   - ref: mathlib4-group-cohomology
-    loc: "GroupTheory/GroupExtension/Defs.lean:317–320 (IsConj); GroupTheory/GroupExtension/Basic.lean:204–216 (setoid, ConjClasses)"
+    loc: "GroupTheory/GroupExtension/Defs.lean:315–320 (IsConj), 46–49 (머리말의 할 일 목록); GroupTheory/GroupExtension/Basic.lean:203–216 (setoid, ConjClasses)"
     checked: original
-    note: "출처는 확대의 두 갈라짐이 N 의 원소로 켤레라는 관계와 그 동치류의 집합을 정의한다. (2)의 (ii)를 갈라짐으로 말한 것이다."
+    note: "출처는 확대의 두 갈라짐이 N 의 원소로 켤레라는 관계와 그 동치류의 집합을 정의한다. (2)의 (ii)를 갈라짐으로 말한 것이다. Defs.lean 의 머리말은 N 이 아벨군일 때 반직곱의 확대의 갈라짐의 N-켤레류와 H¹ 사이에 전단사가 있다는 것을 앞으로 할 일(TODO)로 적는다. (3)이 이 진술에 해당한다."
+  - ref: vendramin-blurbs
+    loc: "The Schur–Zassenhaus theorem 의 정규부분군이 아벨군인 경우의 정리와 증명, schur_zassenhaus.tex:433–490"
+    checked: original
+    note: "출처는 유한군의 정규부분군 N 이 아벨군이고 위수가 지표와 서로소이면 N 의 여부분군이 모두 켤레임을 보인다. 여부분군의 켤레류의 수를 묻는 마지막 확인 질문과 같은 내용이다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"

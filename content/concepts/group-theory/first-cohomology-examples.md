@@ -12,11 +12,15 @@ sources:
   - ref: lim-cohomology-of-p-adic-fields
     loc: "2.4절, Proposition 2.14 의 증명 p.21"
     checked: original
-    note: "출처는 유한군 G 가 ℤ 에 자명하게 작용하면 1-코사이클이 군 준동형이고 G 의 원소의 위수가 유한하므로 H¹(G, ℤ) = 0 이라고 적는다. (4)의 마지막 문장의 특별한 경우이다."
+    note: "출처는 유한군 G 가 ℤ 에 자명하게 작용하면 1-코사이클이 군 준동형이고 G 의 원소의 위수가 유한하므로 H¹(G, ℤ) = 0 이라고 적는다. (4)의 마지막 문장의 특별한 경우이다. 같은 증명의 앞부분은 유한군이 ℚ 에 자명하게 작용할 때 테이트 코호몰로지가 모두 0 이라는 것을 보이는데, 마지막 확인 질문은 그 1차의 경우와 같다."
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Homological/GroupCohomology/LowDegree.lean:999–1005 (H1IsoOfIsTrivial)"
+    loc: "RepresentationTheory/Homological/GroupCohomology/LowDegree.lean:999–1004 (H1IsoOfIsTrivial)"
     checked: original
     note: "출처는 작용이 자명한 표현에서 H¹ 이 군 준동형 G → A 의 군과 동형임을 적는다. (4)의 첫 주장이다."
+  - ref: lim-cohomology-of-p-adic-fields
+    loc: "1.1절, Definition 1.1 p.6; 2.4절, Corollary 2.1 p.20"
+    checked: original
+    note: "출처는 원소가 하나인 부분군에서 쌍대유도한 가군의 코호몰로지가 0 이라고 적는다. (5)의 M 은 ℤ_n 에서 A 로의 함수의 가군이므로, (5)는 그것의 유한 순환군과 1차의 경우와 같은 발상이다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"

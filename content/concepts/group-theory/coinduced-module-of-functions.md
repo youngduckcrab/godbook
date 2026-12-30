@@ -11,13 +11,13 @@ requires: [group, g-module, invariants-and-norm-map, group-cochain-complex, coho
 proof: full
 sources:
   - ref: class-field-theory-lean
-    loc: "IndCoind/Finite.lean:134–137 (coind₁AsPi), 157 (coind₁AsPi_apply), 163–199 (coind₁', coind₁'_lequiv_coind₁, coind₁'_ι), 378–451 (coind₁_quotientToInvariants_iso); IndCoind/TrivialCohomology.lean:64–65 (resCoind₁AsPiLinearEquiv), 82–84 (resCoind₁AsPiIso), 96–104 (trivialCohomology_coind₁AsPi)"
+    loc: "IndCoind/Finite.lean:133–137 (coind₁AsPi), 157 (coind₁AsPi_apply), 159–199 (coind₁', coind₁'_lequiv_coind₁, coind₁'_ι), 237–252 (ind₁'_π, ind₁'_π_comm, ind₁'_π_surjective), 378–452 (coind₁_quotientToInvariants_iso); IndCoind/TrivialCohomology.lean:64–65 (resCoind₁AsPiLinearEquiv), 82–84 (resCoind₁AsPiIso), 96–104 (trivialCohomology_coind₁AsPi)"
     checked: original
-    note: "M_G(A) 의 작용 (gf)(x) = f(xg) 는 출처의 coind₁AsPi 와 같다. 출처는 A 가 표현일 때 작용이 (gf)(x) = g f(xg) 인 coind₁' 을 따로 두고 A 를 상수함수로 넣으며, f 를 x 에서의 값이 x f(x) 인 함수로 보내는 동형으로 둘을 잇는다. 이 항목의 ι 는 그 상수함수의 넣기를 이 동형으로 옮긴 것이다. 출처는 부분군으로 제한한 것까지 코호몰로지가 사라진다는 것을 잉여류의 대표를 고르고 샤피로 보조정리를 써서 보인다. 이 항목의 (3)은 식으로 적은 호모토피로 직접 보이고, (4)는 대표계가 있다는 것을 가정으로 둔다. (3)의 식은 이 사이트가 계산한 것이다. (5)는 출처의 coind₁_quotientToInvariants_iso 를 정규부분군의 몫군에 대하여 적은 것이다. (7)의 p 는 출처가 유한 받침 함수의 가군에서 값을 모두 더하는 것에 해당하는 사상을, 유한군의 M_G(A) 에서 적은 것이다."
+    note: "M_G(A) 의 작용 (gf)(x) = f(xg) 는 출처의 coind₁AsPi 와 같다. 출처는 A 가 표현일 때 작용이 (gf)(x) = g f(xg) 인 coind₁' 을 따로 두고 A 를 상수함수로 넣으며, f 를 x 에서의 값이 x f(x) 인 함수로 보내는 동형으로 둘을 잇는다. 이 항목의 ι 는 그 상수함수의 넣기를 이 동형으로 옮긴 것이다. 출처는 부분군으로 제한한 것까지 코호몰로지가 사라진다는 것을 잉여류의 대표를 고르고 샤피로 보조정리를 써서 보인다. 이 항목의 (3)은 식으로 적은 호모토피로 직접 보이고, (4)는 대표계가 있다는 것을 가정으로 둔다. (5)는 출처의 coind₁_quotientToInvariants_iso 를 정규부분군의 몫군에 대하여 적은 것이다. (7)의 p 는 출처의 ind₁'_π, 곧 유한 받침 함수의 값을 모두 더하는 사상에 해당하는 것을 유한군의 M_G(A) 에서 적은 것이다."
   - ref: lim-cohomology-of-p-adic-fields
-    loc: "1.1절, Definition 1.1 p.6; 2.4절, Corollary 2.1 p.20"
+    loc: "1.1절, Definition 1.1 p.6; 2.1절, Proposition 2.3 의 증명 p.14; 2.4절, Corollary 2.1 p.20"
     checked: original
-    note: "출처는 쌍대유도 가군을 부분군의 군환 위의 준동형의 가군으로 정의한다. 부분군이 자명한 경우 ℤ[G] 에서 M 으로의 ℤ-준동형은 G 에서 M 으로의 함수와 같고, 이것이 M_G(M) 이다. Corollary 2.1 은 그 코호몰로지가 0 이라고 차수의 범위를 밝히지 않고 적는다. (2)에 의해 0차에서는 그렇지 않으므로 이 항목은 n ≥ 1 로 적는다."
+    note: "출처는 쌍대유도 가군을 부분군의 군환 위의 준동형의 가군으로 정의한다. 부분군이 자명한 경우 ℤ[G] 에서 M 으로의 ℤ-준동형은 G 에서 M 으로의 함수와 같고, 이것이 M_G(M) 이다. Proposition 2.3 의 증명은 원소 h 를 맨 앞에 끼워 넣는 호모토피로 분해가 완전함을 보인다. (3)의 h^n 이 첫 변수의 자리에 x 를 넣는 것과 같은 발상이다. Corollary 2.1 은 그 코호몰로지가 0 이라고 차수의 범위를 밝히지 않고 적는다. (2)에 의해 0차에서는 그렇지 않으므로 이 항목은 n ≥ 1 로 적는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

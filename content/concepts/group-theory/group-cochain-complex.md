@@ -10,13 +10,13 @@ summary: 군 G 와 G-가군 A 에 대하여 G 의 원소 n 개의 열에 A 의 �
 requires: [group, g-module, finite-product-in-a-group, power-in-a-group, finite-sums-in-a-ring, direct-sum-of-modules, modules-vector-spaces-and-abelian-groups, chain-complex, boundary-of-boundary-is-zero, number-of-functions, module-homomorphism]
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Homological/GroupCohomology/Basic.lean:85–99 (d), 119–124 (inhomogeneousCochains), 136–138 (d_comp_d)"
+    loc: "RepresentationTheory/Homological/GroupCohomology/Basic.lean:85–96 (d), 100–106 (d_eq), 119–125 (inhomogeneousCochains), 136–138 (d_comp_d); RepresentationTheory/Homological/GroupCohomology/LowDegree.lean:96–100, 123–127, 133–142 (d₀₁, d₁₂, d₂₃)"
     checked: original
     note: "출처의 d 는 이 항목의 식과 같은 꼴로, 가운데 합과 끝항을 j 가 0 부터 n 까지인 한 합에 부호 (−1)^(j+1) 로 묶어 적는다. 출처는 계수를 가환환 k 위의 선형 표현으로 두고 번호가 자연수인 코사슬 복합체를 만든다. 이 항목은 아벨군을 계수로 하고, 음의 번호에 영가군을 놓아 정수로 번호를 붙인 사슬 복합체로 본다. 출처는 이어서 두 번 하면 0 이라는 것을 막대 분해와의 동형으로 얻고, 이 항목의 (2)는 항을 짝지어 바로 증명한다."
   - ref: lim-cohomology-of-p-adic-fields
     loc: "2.1절, 분해 C_•(G, M) 의 정의 p.12; 비동차 코사슬을 말하는 문단 p.14"
     checked: original
-    note: "p.12 의 d_r 의 식에 있는 부호 (−1)^k, (−1)^r 이 이 항목의 식의 부호와 같다. p.14 는 r-코사슬을 함수 G^r → M 으로 볼 수 있다고 적는다. 그 쪽의 코사이클 조건 식에는 가운데 합의 부호 (−1)^k 이 적혀 있지 않으므로 이 항목은 p.12 의 부호를 따른다."
+    note: "p.12 의 d_r 의 식에 있는 부호 (−1)^k, (−1)^r 이 이 항목의 식의 부호와 같다. p.14 는 r-코사슬을 함수 G^r → M 으로 볼 수 있다고 적는다. 그 쪽의 코사이클 조건 식은 변수를 g₀, …, gₙ 의 n + 1개로 두면서 가운데 합에 부호를 적지 않고 그 합의 항에 g₀ 이 나오지 않으며 끝항의 부호를 (−1)ⁿ 으로 적어, p.12 의 식과 맞지 않는다. 이 항목은 p.12 의 식을 따른다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

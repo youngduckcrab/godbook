@@ -11,11 +11,11 @@ requires: [g-module, invariants-and-norm-map, cohomology-groups-of-a-group, coin
 proof: full
 sources:
   - ref: lim-cohomology-of-p-adic-fields
-    loc: "2.1절, Definition 2.2 와 그 뒤의 그림과 완전열 pp.15–16"
+    loc: "2.1절, Definition 2.2 와 그 뒤의 그림과 완전열 pp.15–16; 2.4절, Proposition 2.14 p.21"
     checked: original
-    note: "출처는 모든 정수 차수의 테이트 코호몰로지 군을 정의하고 0차와 −1차를 이 항목의 두 몫으로 적는다. 뱀 보조정리를 노름이 주는 사상에 써서 −1차에서 0차로 가는 사상을 얻고, 0차에서 1차로 가는 사상이 잘 정의되는 것을 그림에서 확인하는 것도 출처와 같다. 출처는 노름을 G-여불변 몫 위의 사상으로 적고 군 호몰로지까지 이어진 완전열을 만든다. 이 항목은 군 호몰로지를 쓰지 않고, 아홉 군의 완전열만 원소로 증명한다."
+    note: "출처는 모든 정수 차수의 테이트 코호몰로지 군을 정의하고 0차와 −1차를 이 항목의 두 몫으로 적는다. 뱀 보조정리를 노름이 주는 사상에 써서 −1차에서 0차로 가는 사상을 얻고, 0차에서 1차로 가는 사상이 잘 정의되는 것을 그림에서 확인하는 것도 출처와 같다. 출처는 노름을 G-여불변 몫 위의 사상으로 적고 군 호몰로지까지 이어진 완전열을 만든다. 이 항목은 군 호몰로지를 쓰지 않고, 아홉 군의 완전열만 원소로 증명한다. 자명한 작용에서 정수의 0차가 ℤ/|G|ℤ 이고 유리수의 군이 0 이라는 것은 출처의 Proposition 2.14 에도 있다. 예시와 확인 질문에서 계산하는 값이다."
   - ref: class-field-theory-lean
-    loc: "TateCohomology.lean:128 (zeroIso), 163 (negOneIso), 184 (zeroIsoOfIsTrivial), 200 (negOneIsoOfIsTrivial); FiniteCyclic/ExplicitTate.lean:100 (tateHNeg1LinearEquivH1)"
+    loc: "TateCohomology.lean:128 (zeroIso), 163 (negOneIso), 184 (zeroIsoOfIsTrivial), 200 (negOneIsoOfIsTrivial), 212 (zeroTrivialInt); FiniteCyclic/ExplicitTate.lean:100 (tateHNeg1LinearEquivH1)"
     checked: original
     note: "출처는 테이트 복합체의 0차와 −1차 코호몰로지가 이 항목의 두 몫과 동형임을 보이고, 자명한 가군에서의 꼴 (3)의 (ii)도 적는다. 유한 순환군에서 −1차와 1차가 동형이라는 것은 출처에서는 주기성의 한 경우이고, 이 항목의 (4)는 교차 준동형의 생성원에서의 값으로 적는다."
 status: reviewed

@@ -10,9 +10,13 @@ summary: 순환군의 교차 준동형은 생성원에서의 값으로 정해진
 requires: [cyclic-subgroup, g-module, invariants-and-norm-map, crossed-homomorphism, cohomology-groups-of-a-group, subgroup-generated-by-a-subset, first-isomorphism-theorem, finite-sums-in-a-ring, order-of-cyclic-subgroup, crossed-homomorphisms-and-complements, induced-maps-in-group-cohomology]
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Homological/GroupCohomology/FiniteCyclic.lean:108–118 (groupCohomologyIsoOdd)"
+    loc: "RepresentationTheory/Homological/GroupCohomology/FiniteCyclic.lean:108–117 (groupCohomologyIsoOdd)"
     checked: original
     note: "출처는 g 로 생성되는 유한 순환군에서 홀수 i 마다 Hⁱ(G, A) 가 짧은 복합체 A → A → A(앞은 ρ(g) − 1, 뒤는 노름)의 호몰로지와 동형임을 주기적인 사영 분해로 보인다. i = 1 인 경우가 (1)이다. 이 항목은 교차 준동형의 생성원에서의 값으로 바로 증명한다."
+  - ref: lim-cohomology-of-p-adic-fields
+    loc: "2.1절, Definition 2.2 p.15; 2.4절, Proposition 2.15 p.22"
+    checked: original
+    note: "출처는 유한군의 −1차 테이트 코호몰로지를 노름 사상의 핵을 I_G M 으로 나눈 것으로 정하고, 유한 순환군의 테이트 코호몰로지가 차수를 2 만큼 옮겨도 같다는 것을 보인다. 둘을 −1차와 1차에 쓰면 (1)의 동형을 얻는다. 이 항목은 테이트 코호몰로지를 쓰지 않는다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"

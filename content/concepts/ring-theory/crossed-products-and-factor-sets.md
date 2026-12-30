@@ -10,9 +10,9 @@ summary: 두 교차곱 대수가 동형인 것은 정확히 두 2-코사이클�
 requires: [independence-of-field-automorphisms, crossed-product-algebra, cohomology-groups-of-a-group, central-simple-algebra, splitting-by-a-finite-extension, center-and-opposite-ring, low-degree-cocycles, skolem-noether-theorem, maximal-subfields, quaternion]
 sources:
   - ref: chen-brauer-group-of-rational-numbers
-    loc: "Corollary 4.1.8, p.21; Theorem 4.1.10, p.22"
+    loc: "Corollary 4.1.8, p.21; Theorem 4.1.10, p.22; Theorem 3.2.3 의 증명, p.17"
     checked: original
-    note: "출처의 Theorem 4.1.10 이 (1)이고 증명이 같다. Corollary 4.1.8 은 갈루아 확대 L 이 분해하는 중심 나눗셈대수 D 가 어떤 교차곱과 브라우어 동치라는 것이며, 그 증명의 뒷부분에서 스콜렘–뇌터 정리로 u_σ 를 얻는다. (2)는 그 부분을 L 을 포함하고 차수가 [L : k] 인 중심 단순 대수의 말로 적은 것이다. 출처는 u_στ = γ u_σu_τ 로 쓰지만 이 항목은 교차곱의 곱셈과 맞게 v_σv_τ = f v_στ 로 쓴다. (3)은 여기서 직접 계산해 증명한다."
+    note: "출처의 Theorem 4.1.10 이 (1)이고 증명이 같다. Corollary 4.1.8 은 갈루아 확대 L 이 분해하는 중심 나눗셈대수 D 가 어떤 교차곱과 브라우어 동치라는 것이며, 그 증명의 뒷부분에서 스콜렘–뇌터 정리로 u_σ 를 얻는다. (2)는 그 부분을 L 을 포함하고 차수가 [L : k] 인 중심 단순 대수의 말로 적은 것이다. 출처는 u_στ = γ u_σu_τ 로 쓰지만 이 항목은 교차곱의 곱셈과 맞게 v_σv_τ = f v_στ 로 쓴다. 예시 '부호를 양수로 바꾸기'에서 u_σ 에 스칼라를 곱해 제곱을 −1 로 맞추는 것은 출처가 Theorem 3.2.3 의 증명에서 j 를 고치는 것과 같다. 이 항목은 (3)을 u_σ 의 역원으로 직접 계산해 증명한다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"

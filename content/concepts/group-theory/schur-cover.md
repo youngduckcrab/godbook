@@ -11,9 +11,9 @@ requires: [group, g-module, extension-with-abelian-kernel, schur-multiplier, pro
 proof: full
 sources:
   - ref: hatui-singla-projective-representations
-    loc: "1.1.3 Transgression map p.6; 3절, Definition 3.0.1, Remark 3.0.2, Lemma 3.0.3 p.12, Theorem 3.0.4 pp.12–13; 3.1절, Theorem 3.1.4 와 그 증명 pp.14–15; 3.2절, Example 3.2.4 pp.16–17; 6.1절, Example 6.1.5 pp.25–26"
+    loc: "1.1.3, 1.1.4 p.6; 3절, Definition 3.0.1, Remark 3.0.2, Lemma 3.0.3 p.12, Theorem 3.0.4 pp.12–13; 3.1절, Theorem 3.1.3 p.14, Theorem 3.1.4 와 그 증명 pp.14–15; 3.2절, Example 3.2.4 pp.16–17; 6.1절, Example 6.1.5 pp.25–26"
     checked: original
-    note: "출처는 모든 사영 표현이 사영 동치까지 보아 올라가고 |G^*| = |G||H²(G, F^×)| 인 유한 중심 확대를 representation group 또는 Schur cover 라 정의한다. 이 항목은 Tra 가 동형사상인 것으로 정의하며, ℂ 위에서 두 정의가 같다는 것은 (1)과 개수에서 나온다. (3)의 판정은 출처의 Theorem 3.0.4 에 해당한다. (4)의 구성은 Theorem 3.1.4 와 같이 H² 를 순환군의 직곱으로 나누어 인자계를 성분마다 적는 것이다. (5)에서 D₄ 가 ℤ/2ℤ × ℤ/2ℤ 의 덮개라는 것은 출처의 Example 6.1.5 에 있다. 출처는 그 군을 위수를 써서 D₈ 로 적는다. ℤ/pℤ 위의 하이젠베르크 군이 ℤ/pℤ × ℤ/pℤ 의 덮개라는 것은 Example 3.2.4 에 있다."
+    note: "출처는 모든 사영 표현이 사영 동치까지 보아 올라가고 |G^*| = |G||H²(G, F^×)| 인 유한 중심 확대를 representation group 또는 Schur cover 라 정의한다. 이 항목은 Tra 가 동형사상인 것으로 정의하며, ℂ 위에서 두 정의가 같다는 것은 (1)과 개수에서 나온다. (1)은 Lemma 3.0.3 이고, (2)에서 (i)과 (ii)가 같다는 것은 1.1.4 의 완전열의 한 자리이다. (3)의 판정은 출처의 Theorem 3.0.4 에 해당한다. (4)의 구성은 Theorem 3.1.4 와 같이 H² 를 순환군의 직곱으로 나누어 인자계를 성분마다 적는 것이다. Theorem 3.1.3 은 같은 존재를 Z² 안에서 B² 의 여부분군을 잡아 보인다. (5)에서 D₄ 가 ℤ/2ℤ × ℤ/2ℤ 의 덮개라는 것은 출처의 Example 6.1.5 에 있다. 출처는 그 군을 위수를 써서 D₈ 로 적는다. ℤ/pℤ 위의 하이젠베르크 군이 ℤ/pℤ × ℤ/pℤ 의 덮개라는 것은 Example 3.2.4 에 있다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

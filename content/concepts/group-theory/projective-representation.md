@@ -11,9 +11,9 @@ requires: [group, representation-of-a-group, general-linear-group-of-a-vector-sp
 proof: full
 sources:
   - ref: hatui-singla-projective-representations
-    loc: "1절, Definition 1.0.1, Example 1.0.3, Definition 1.0.4, Definition 1.0.5 p.3, Lemma 1.0.8, Lemma 1.0.9 p.4; 2절, 꼬인 군대수의 정의와 Lemma 2.0.1 p.8"
+    loc: "1절, Definition 1.0.1, Example 1.0.3, Definition 1.0.4, Definition 1.0.5 p.3, Lemma 1.0.8, Lemma 1.0.9 p.4, Remark 1.0.10 pp.4–5; 2절, 꼬인 군대수의 정의와 Lemma 2.0.1 p.8; 2.1절, Definition 2.1.2 p.9"
     checked: original
-    note: "출처는 임의의 체 위의 유한차원 벡터공간에서 정의하고 정의에서 ρ(1) = Id_V 를 요구한다. 이 항목은 ℂ 위에서 정의하고 그 조건을 빼며, 코사이클이 정규화된 것과 그 조건이 같다는 것을 (1)로 적는다. 사영 동치의 정의에서도 출처는 스칼라 함수가 1 에서 1 일 것을 요구한다. (5)의 사상은 출처의 꼬인 군대수의 곱 u_x u_y = α(x, y)u_{xy} 에서 왼쪽에 u_x 를 곱하는 것과 같다. '원소가 넷인 군의 2차원 사영 표현'은 Example 1.0.3 과 같은 군과 차원의 예이다."
+    note: "출처는 임의의 체 위의 유한차원 벡터공간에서 정의하고 정의에서 ρ(1) = Id_V 를 요구한다. 이 항목은 ℂ 위에서 정의하고 그 조건을 빼며, 코사이클이 정규화된 것과 그 조건이 같다는 것을 (1)로 적는다. 사영 동치의 정의에서도 출처는 스칼라 함수가 1 에서 1 일 것을 요구한다. (5)의 사영 표현은 출처의 Definition 2.1.2 의 α-regular representation 이고, 꼬인 군대수의 곱 u_x u_y = α(x, y)u_{xy} 에서 왼쪽에 u_x 를 곱하는 것이다. 순환군에 대한 확인 질문은 Remark 1.0.10 과 그 증명이다. '원소가 넷인 군의 2차원 사영 표현'은 Example 1.0.3 과 같은 군과 차원의 예이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

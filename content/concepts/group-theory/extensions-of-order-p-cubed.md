@@ -11,9 +11,9 @@ requires: [prime-number, g-module, second-cohomology-of-a-product-of-two-cyclic-
 proof: full
 sources:
   - ref: hatui-singla-projective-representations
-    loc: "3.2절, Example 3.2.4 pp.16–17"
+    loc: "3.2절, Example 3.2.4 pp.16–17; 6.1절, Example 6.1.5 pp.25–26"
     checked: original
-    note: "출처는 ℤ/pℤ 위의 하이젠베르크 군을 ℤ/pℤ × ℤ/pℤ 의 중심 확대로 놓고 그 인자계를 계산한다. 그 단면의 인자계는 생성원의 교환자의 거듭제곱뿐이므로, 이 항목의 세 값으로는 두 거듭제곱의 값이 0 인 류이다. 이 항목은 나머지 류도 다룬다."
+    note: "출처는 ℤ/pℤ 위의 하이젠베르크 군을 ℤ/pℤ × ℤ/pℤ 의 중심 확대로 놓고 그 인자계를 계산한다. 그 단면의 인자계는 생성원의 교환자의 거듭제곱뿐이므로, 이 항목의 세 값으로는 두 거듭제곱의 값이 0 인 류이다. 이 군의 중심과 교환자 부분군이 같다는 것도 적혀 있고, (3)의 한 경우이다. Example 6.1.5 는 위수가 8 인 이면체군을 ℤ/2ℤ × ℤ/2ℤ 의 중심 확대로 놓으며, (5)의 표의 D₄ 에 해당한다. 이 항목은 나머지 류도 다룬다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

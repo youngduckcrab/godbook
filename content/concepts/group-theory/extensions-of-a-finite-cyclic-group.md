@@ -11,13 +11,25 @@ requires: [cyclic-subgroup, g-module, invariants-and-norm-map, extension-with-ab
 proof: full
 sources:
   - ref: chen-brauer-group-of-rational-numbers
-    loc: "4.2절, Definition 4.2.2 와 그 다음 문단 p.26, Theorem 4.2.5 pp.27–28"
+    loc: "4.2절, Definition 4.2.2 와 그 다음 문단 p.26, Theorem 4.2.5 와 그 증명 pp.27–28"
     checked: original
-    note: "출처는 순환 확대 L/k 의 군과 가군 L^× 에서 (1)의 γ_c 와 같은 꼴의 factor set 을 쓰고, u = u_σ 의 거듭제곱을 새 기저로 삼아 uⁿ = r 을 얻으며, k^×/N(L^×) ≅ H²(G, L^×) 를 증명한다. (2)와 (4)는 일반의 가군과 군의 확대에서 말한 것이다. 출처의 증명은 코경계의 식을 직접 풀고, 이 항목은 갈라짐과 생성원의 원상을 쓴다."
+    note: "출처는 순환 확대 L/k 의 군과 가군 L^× 에서 (1)의 γ_c 와 같은 꼴의 factor set 을 쓰고, u = u_σ 의 거듭제곱을 새 기저로 삼아 uⁿ = r 을 얻는다. Theorem 4.2.5 는 k^×/N(L^×) ≅ Br(L/k) 이고, 그 증명에서 k^×/N(L^×) ≅ H²(G, L^×) 를 보인다. (2)와 (4)는 일반의 가군과 군의 확대에서 말한 것이다. 출처의 증명은 코경계의 식을 직접 풀고, 이 항목은 갈라짐과 생성원의 원상을 쓴다."
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Homological/GroupCohomology/FiniteCyclic.lean:76–86 (groupCohomologyIsoEven), 95–101 (groupCohomologyπEven_eq_zero_iff)"
+    loc: "RepresentationTheory/Homological/GroupCohomology/FiniteCyclic.lean:76–86 (groupCohomologyIsoEven), 95–100 (groupCohomologyπEven_eq_zero_iff)"
     checked: original
     note: "유한 순환군의 0 이 아닌 짝수 차수의 코호몰로지가 노름 사상과 ρ(g) − 1 로 만든 짧은 복합체의 호몰로지와 동형이라는 것이다. 차수 2 에서 (4)이다. 출처는 주기적인 분해를 쓴다."
+  - ref: lim-cohomology-of-p-adic-fields
+    loc: "2.1절, Definition 2.2 p.15; 2.4절, Proposition 2.15 p.22"
+    checked: original
+    note: "출처는 유한군의 0차 테이트 코호몰로지를 M^G/Nm_G(M) 으로 정하고, 유한 순환군의 테이트 코호몰로지가 차수를 2 만큼 옮겨도 같다는 것을 보인다. 둘을 0차와 2차에 쓰면 (4)의 동형을 얻는다."
+  - ref: hatui-singla-projective-representations
+    loc: "1절, Remark 1.0.10 과 그 증명 pp.4–5"
+    checked: original
+    note: "출처는 유한 순환군에서 H²(G, ℂ^×) = 1 임을 ρ(g)ⁿ 이 스칼라라는 것과 그 n제곱근을 골라 보인다. (6)을 A = ℂ^× 에 쓴 것과 같은 결론이고, 생성원의 n제곱을 보는 것은 (2), (3)과 같은 발상이다."
+  - ref: class-field-theory-lean
+    loc: "FiniteCyclic/UpDown.lean:492–499 (evenTrivialInt)"
+    checked: original
+    note: "원소가 N개인 순환군이 ℤ 에 자명하게 작용할 때 0 이 아닌 짝수 차수의 코호몰로지가 ℤ/Nℤ 와 동형이라는 것이다. 예시 '계수가 정수인 경우'의 앞부분은 차수가 2 인 경우와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

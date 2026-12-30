@@ -10,11 +10,11 @@ summary: G-가군의 짧은 완전열에서 불변원의 군을 취하면 오른
 requires: [group, g-module, invariants-and-norm-map, cohomology-groups-of-a-group, crossed-homomorphism, induced-maps-in-group-cohomology, exact-sequence-of-modules, first-isomorphism-theorem]
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean:130–155 (mem_cocycles₁_of_comp_eq_d₀₁, δ₀_apply)"
+    loc: "RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean:74–86 (mapShortComplex₁_exact, mapShortComplex₂_exact, mapShortComplex₃_exact), 130–154 (mem_cocycles₁_of_comp_eq_d₀₁, δ₀_apply), 190–195 (δ_naturality)"
     checked: original
-    note: "출처는 짧은 완전열 0 → X₁ → X₂ → X₃ → 0 에서 y 가 불변원 z 의 원상이고 f ∘ x = d(y) 이면 x 가 1-코사이클이고 연결 사상이 z 를 x 의 류로 보낸다는 것을 적는다. (1)과 같은 식이다. 출처는 이것을 코사슬 복합체의 긴 완전열에서 얻고, 이 항목은 0차와 1차만을 원소로 직접 다룬다."
+    note: "출처는 짧은 완전열 0 → X₁ → X₂ → X₃ → 0 에서 y 가 불변원 z 의 원상이고 f ∘ x = d(y) 이면 x 가 1-코사이클이고 연결 사상이 z 를 x 의 류로 보낸다는 것을 적는다. (1)과 같은 식이다. 앞의 세 보조정리는 긴 완전열의 완전성이고 (2)는 그 처음 부분이다. δ_naturality 는 (4)에서 군을 바꾸지 않는 경우이다. 출처는 이것을 코사슬 복합체의 긴 완전열에서 얻고, 이 항목은 0차와 1차만을 원소로 직접 다룬다."
   - ref: lim-cohomology-of-p-adic-fields
-    loc: "2절 Cohomology, 짧은 완전열 뒤의 문단 p.11"
+    loc: "2.1절 첫머리, 짧은 완전열과 그 뒤의 문단 p.11"
     checked: original
     note: "출처는 0 → A → B → C → 0 에서 불변원의 군과 H¹ 을 거쳐 H²(G, A) 로 이어지는 완전열을 적고, H¹(G, A) = 0 이면 불변원의 열이 완전하다고 말한다. 이 항목의 (2)와 (3)은 H¹(G, C) 까지이다."
 proof: full

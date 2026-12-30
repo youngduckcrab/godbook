@@ -11,11 +11,11 @@ requires: [group, subgroup, left-coset, lagrange-theorem, schreier-transversal, 
 proof: full
 sources:
   - ref: lim-cohomology-of-p-adic-fields
-    loc: "2.2절 p.17, Proposition 2.7 p.18"
+    loc: "2.2절 p.17, Proposition 2.7 p.18; 3.2절 p.27"
     checked: original
-    note: "출처는 Cor 를 샤피로 보조정리의 동형과, 사상 f ↦ Σ g_k f(g_k^{-1}) 이 유도하는 사상의 합성으로 정한다. 이 항목의 정의와 같다. Cor ∘ Res = [G : H] 를 출처는 사영 분해 위의 준동형으로 계산하고, 이 항목은 샤피로 보조정리의 (6)과 p ∘ j = [G : H] 로 얻는다. (3)의 (ii)의 1-코사이클의 식과 (5), (6)의 증명은 이 항목에서 적었다."
+    note: "출처는 Cor 를 샤피로 보조정리의 동형과, 사상 f ↦ Σ g_k f(g_k^{-1}) 이 유도하는 사상의 합성으로 정한다. 이 항목의 정의와 같다. Cor ∘ Res = [G : H] 를 출처는 사영 분해 위의 준동형으로 계산하고, 이 항목은 샤피로 보조정리의 (6)과 p ∘ j = [G : H] 로 얻는다. 이 항목은 1-코사이클의 식 (3)의 (ii)와 (5), (6)도 이 정의에서 증명한다. 예시 '노름 사상'의 등식은 출처가 p.27 에서 정규부분군 H 에 대하여 Nm_G 를 Nm_H 와 Nm_{G/H} 의 합성으로 쓰는 것과 같다."
   - ref: class-field-theory-lean
-    loc: "Functors/Corestriction.lean:116 (cores₀_obj), 138 (cores₀), 198 (cores_obj), 290 (cores_res)"
+    loc: "Functors/Corestriction.lean:116 (cores₀_obj), 138 (cores₀), 198 (cores_obj), 276 (commSqₙ), 290 (cores_res)"
     checked: original
     note: "출처는 여제한을 0차에서 잉여류에 대한 합으로 정한 다음 차원 이동의 귀납으로 모든 차수에 정한다. cores_res 는 제한한 뒤 여제한한 것이 지표를 곱한 것이라는 진술이고 이 항목의 (2)이다. 이 항목은 정의를 달리하므로 증명도 다르다. 0차의 값은 (3)의 (i)에서 같고, (5)에 의해 연결 준동형과 어울린다."
 status: reviewed

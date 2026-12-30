@@ -10,9 +10,17 @@ summary: G-가군 A 에서 모든 원소가 고정하는 원소의 부분군과,
 requires: [group, g-module, subgroup-generated-by-a-subset, sum-over-a-finite-set-in-an-abelian-group, stabilizer-and-fixed-points, cyclic-subgroup, normal-subgroup, group-algebra, fixed-field, group-basic-properties, order-of-cyclic-subgroup, finite-sums-in-a-ring, homomorphism-through-a-quotient, complex-conjugate]
 sources:
   - ref: lim-cohomology-of-p-adic-fields
-    loc: "2절 Cohomology, Definition 2.1 뒤의 문단 p.11; 2.1절, Definition 2.2 p.15"
+    loc: "2절 Cohomology, Definition 2.1 뒤의 문단 p.11; 2.1절, 첫머리의 완전열 p.11, Definition 2.2 p.15; 2.4절, Proposition 2.17 의 증명 p.23"
     checked: original
-    note: "출처 p.11 은 M^G 를 모든 g 가 고정하는 원소의 집합, M_G 를 M/I_G M 으로 정하고 각각 G 가 고정하는 극대 부분가군, 극대 몫가군이라고 적는다. (1)의 (i)과 (2)의 (ii)이다. 출처의 I_G 는 ℤ[G] 의 아이디얼이고, 이 항목은 I_G A 를 ga − a 가 생성하는 부분군으로 바로 정한다. p.15 의 Definition 2.2 는 Nm_G : M → M 을 g · a 의 합으로 정하고 이것이 M_G 에서 M^G 로 가는 사상을 유도한다고 적는다. (3)의 (ii)가 그 까닭이다. p.11 은 짧은 완전열에서 불변원의 열을 H¹ 로 잇는 긴 완전열도 적는데, 이 항목의 (5)는 그 가운데 불변원의 부분만 다룬다."
+    note: "출처 p.11 은 M^G 를 모든 g 가 고정하는 원소의 집합, M_G 를 M/I_G M 으로 정하고 각각 G 가 고정하는 극대 부분가군, 극대 몫가군이라고 적는다. (1)의 (i)과 (2)의 (ii)이다. 출처의 I_G 는 ℤ[G] 의 아이디얼이고, 이 항목은 I_G A 를 ga − a 가 생성하는 부분군으로 바로 정한다. p.15 의 Definition 2.2 는 Nm_G : M → M 을 g · a 의 합으로 정하고 이것이 M_G 에서 M^G 로 가는 사상을 유도한다고 적는다. (3)의 (ii)가 그 까닭이다. 2.1절 첫머리(p.11)는 짧은 완전열에서 불변원의 열을 H¹ 로 잇는 긴 완전열도 적는데, 이 항목의 (5)는 그 가운데 불변원의 부분만 다룬다. Proposition 2.17 의 증명은 σ 로 생성되는 유한 순환군에서 M^G, M_G 를 σ − 1 의 핵과 여핵으로 놓은 완전열을 쓴다. (4)와 같은 내용이다."
+  - ref: mathlib4-group-cohomology
+    loc: "RepresentationTheory/Homological/GroupCohomology/FiniteCyclic.lean:69–74 (groupCohomologyIso₀)"
+    checked: original
+    note: "g 로 생성되는 유한 순환군의 0차 코호몰로지가 ρ(g) − 1 의 핵과 동형이라는 것이다. (4)의 첫 등식에서 G 가 유한군인 경우에 해당한다."
+  - ref: chen-brauer-group-of-rational-numbers
+    loc: "4.2절, Definition 4.2.3 p.26, Lemma 4.2.4 의 (iv) p.27"
+    checked: original
+    note: "출처는 갈루아 확대 L/k 에서 체의 노름이 σ(a) 를 모두 곱한 것과 같다고 적는다. 예시 '켤레복소수를 취하는 작용'의 곱셈군 쪽의 노름 사상과 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

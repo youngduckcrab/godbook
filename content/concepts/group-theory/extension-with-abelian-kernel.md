@@ -10,9 +10,9 @@ summary: 핵이 아벨군인 군의 확대에서는 켤레 작용이 몫군의 �
 requires: [group, function, number-groups, group-homomorphism, homomorphism-kernel-and-image, group-isomorphism, split-extension, g-module, subgroup-examples, normal-subgroup, canonical-homomorphism, semidirect-product, choice-function, index-two-subgroup-is-normal, recognizing-dihedral-group, quaternion-group]
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "GroupTheory/GroupExtension/Defs.lean:74–84 (GroupExtension), 137–150 (conjAct, inl_conjAct_comm), 152–160 (Equiv), 196–203, 219–235 (symm, trans, refl), 239–245 (Section), 269–272 (Splitting); GroupTheory/GroupExtension/Basic.lean:38–43 (surjInvRightHom), 96–103 (equivComp), 111–135 (ofMonoidHom)"
+    loc: "GroupTheory/GroupExtension/Defs.lean:72–84 (GroupExtension), 136–150 (conjAct, inl_conjAct_comm), 152–160 (Equiv), 197–202, 217–235 (symm, trans, refl), 239–245 (Section), 269–271 (Splitting); GroupTheory/GroupExtension/Basic.lean:38–42 (surjInvRightHom), 95–101 (equivComp), 110–138 (ofMonoidHom)"
     checked: original
-    note: "출처의 GroupExtension N E G 는 핵 N 이 아벨군일 것을 요구하지 않고, conjAct 는 E 가 N 에 켤레로 작용하는 준동형 E → Aut(N) 이다. 이 항목은 핵이 아벨군일 때 그 작용이 몫군 Q 로 내려온다는 것에서 시작한다. 출처의 Equiv 는 두 그림을 맞바꾸게 하는 동형사상으로 정의되고, 그런 준동형이면 충분하다는 것이 ofMonoidHom 이다. (3)의 (i)이다. Section 은 준동형일 것을 요구하지 않는 오른쪽 역함수이고 이 항목의 단면과 같다. 출처의 surjInvRightHom 은 전사인 준동형의 오른쪽 역함수를 선택 공리로 잡는다. 이 항목은 Q 가 유한군일 때만 단면이 있다고 말한다."
+    note: "출처의 GroupExtension N E G 는 핵 N 이 아벨군일 것을 요구하지 않고, conjAct 는 E 가 N 에 켤레로 작용하는 준동형 E → Aut(N) 이다. 이 항목은 핵이 아벨군일 때 그 작용이 몫군 Q 로 내려온다는 것에서 시작한다. 출처의 Equiv 는 두 그림을 맞바꾸게 하는 동형사상으로 정의되고, 그런 준동형이면 충분하다는 것이 ofMonoidHom 이다. (3)의 (i)이다. Section 은 준동형일 것을 요구하지 않는 오른쪽 역함수이고 이 항목의 단면과 같다. 출처의 surjInvRightHom 은 전사인 준동형의 오른쪽 역함수를 선택 공리로 잡는다. 이 항목은 Q 가 유한군이면 단면이 있다는 것을 보이고, Q 가 무한군이면 단면을 주어진 것으로 둔다."
   - ref: hatui-singla-projective-representations
     loc: "3절 첫머리 p.11 (중심 확대와 μ(1) = 1 인 단면 μ)"
     checked: original

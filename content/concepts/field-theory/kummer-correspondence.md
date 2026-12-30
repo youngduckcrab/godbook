@@ -10,9 +10,9 @@ summary: 위수가 n 인 1 의 거듭제곱근을 포함하는 체 k 위에서, 
 requires: [cyclic-kummer-extensions, field, independence-of-field-automorphisms, group-homomorphism, splitting-field, roots-of-unity, dual-group-of-finite-abelian-group, hilbert-theorem-90, low-degree-cocycles, separable-polynomial, automorphism-group-of-extension, galois-group-examples]
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "FieldTheory/KummerExtension.lean:17–38 (파일 머리), 422–426 (autEquivRootsOfUnity)"
+    loc: "FieldTheory/KummerExtension.lean:17–38 (파일 머리), 422–425 (autEquivRootsOfUnity), 439 (autEquivRootsOfUnity_smul)"
     checked: original
-    note: "출처는 원소 a 하나의 n제곱근을 붙인 체의 자기동형군을 σ ↦ σ(α)/α 로 1 의 n제곱근의 군과 견준다. 이 항목의 κ 는 같은 식을 L 안에서 n제곱인 k 의 원소 모두에 쓴 것이다. (1)은 힐베르트의 정리 90 으로, (2)와 (3)은 준동형의 개수를 세어 여기서 증명한다."
+    note: "출처는 원소 a 하나의 n제곱근을 붙인 체의 자기동형군을 σ ↦ σ(α)/α 로 1 의 n제곱근의 군과 견준다. 이 항목의 κ 는 같은 식을 L 안에서 n제곱인 k 의 원소 모두에 쓴 것이다. 이 항목은 (1)을 힐베르트의 정리 90 으로, (2)와 (3)을 준동형의 개수를 세어 증명한다."
   - ref: lim-cohomology-of-p-adic-fields
     loc: "Proposition 2.12, pp.20–21"
     checked: original

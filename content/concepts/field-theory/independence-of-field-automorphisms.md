@@ -12,11 +12,15 @@ sources:
   - ref: mathlib4-group-cohomology
     loc: "FieldTheory/Fixed.lean:260 (rank_le_card), 304–311 (linearIndependent_toLinearMap), 341–348 (finrank_eq_card), 367–371 (toAlgAut_bijective)"
     checked: original
-    note: "출처는 유한군 G 가 체 F 에 충실하게 작용할 때 [F : F^G] = |G| 이고 G 가 F^G 를 고정하는 자기동형 전체와 같음을 적는다. (2)의 (i)이다. 부등식 ≤ 과 대수 준동형의 일차독립을 견주는 줄거리가 같다. 이 항목은 (1)을 귀납법으로 직접 증명하고, (2)의 (ii)와 (iii), (3), (5)를 이 사이트의 항목들로 증명한다."
+    note: "출처는 유한군 G 가 체 F 에 충실하게 작용할 때 [F : F^G] = |G| 이고 G 가 F^G 를 고정하는 자기동형 전체와 같음을 적는다. (2)의 (i)이다. 부등식 ≤ 과 대수 준동형의 일차독립을 견주는 줄거리가 같다. (1)은 출처가 308 줄에서 인용하는 linearIndependent_monoidHom 에 들어 있고, 이 항목은 귀납법으로 직접 증명한다."
   - ref: chen-brauer-group-of-rational-numbers
     loc: "Lemma 4.1.11 의 증명, p.23"
     checked: original
-    note: "출처는 L ⊗ L 이 1차원인 L ⊗ L-가군 |G| 개의 직합으로 갈라진다는 것을 다른 책을 가리키며 쓴다. (4)는 이 분해를 환의 동형사상으로 적은 것이고, 증명은 (1)과 연립일차방정식으로 여기서 한다."
+    note: "출처는 L ⊗ L 이 1차원인 L ⊗ L-가군 |G| 개의 직합으로 갈라진다는 것을 다른 책을 가리키며 쓴다. (4)는 이 분해를 환의 동형사상으로 적은 것이고, 이 항목은 (1)과 연립일차방정식으로 증명한다."
+  - ref: lim-cohomology-of-p-adic-fields
+    loc: "3.3절 p.29"
+    checked: original
+    note: "출처는 유한체의 확대 ℓ/k 에서 대각합 ℓ → k 가 전사라는 것을 정규 기저 정리와 주기성으로 보인다. (3)에서 L 이 유한집합인 경우이다. 이 항목은 유한체로 한정하지 않는다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"

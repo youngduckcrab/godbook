@@ -11,9 +11,9 @@ requires: [greatest-common-divisor, number-groups, external-direct-product, g-mo
 proof: full
 sources:
   - ref: hatui-singla-projective-representations
-    loc: "3.2절, Example 3.2.4 pp.16–17"
+    loc: "1절, Theorem 1.0.12 p.5; 3.2절, Example 3.2.4 pp.16–17"
     checked: original
-    note: "출처는 ℤ/pℤ × ℤ/pℤ 의 중심 확대인 하이젠베르크 군에서 단면 μ(aⁱbʲ) = xⁱyʲ 의 인자계를 생성원의 교환자의 거듭제곱 zʲᵏ 으로 계산한다. 이 항목의 (2)는 같은 꼴의 단면을 두 유한 순환군의 직곱의 모든 중심 확대에 쓴 것이고, 거듭제곱이 항등원이 아닐 때 생기는 두 항이 더 있다. 교환자를 출처는 z = [y, x] 로, 이 항목은 xyx⁻¹y⁻¹ 로 잡으므로 부호가 반대이다."
+    note: "출처는 ℤ/pℤ × ℤ/pℤ 의 중심 확대인 하이젠베르크 군에서 단면 μ(aⁱbʲ) = xⁱyʲ 의 인자계를 생성원의 교환자의 거듭제곱 zʲᵏ 으로 계산한다. 이 항목의 (2)는 같은 꼴의 단면을 두 유한 순환군의 직곱의 모든 중심 확대에 쓴 것이고, 거듭제곱이 항등원이 아닐 때 생기는 두 항이 더 있다. 교환자를 출처는 z = [y, x] 로, 이 항목은 xyx⁻¹y⁻¹ 로 잡으므로 부호가 반대이다. 계수가 ℂ^× 일 때의 (4)는 출처가 증명 없이 적은 Theorem 1.0.12 의 직접곱의 공식에서 두 인자가 유한 순환군인 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

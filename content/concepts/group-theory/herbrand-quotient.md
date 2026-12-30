@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "정의의 방향(0차를 1차로 나눈다)과 (4)의 진술이 출처와 같다. 출처는 0차부터 1차까지의 여섯 군의 양 끝에 핵과 여핵을 붙인 완전열에서 원소의 개수를 번갈아 곱하고, 이 항목은 여섯 군을 고리로 이은 완전열에서 상의 원소의 개수로 센다."
   - ref: class-field-theory-lean
-    loc: "FiniteCyclic/HerbrandQuotient/Defs.lean:47, 58; FiniteCyclic/HerbrandQuotient/SES.lean:36 (herbrandSixTermSequence), 114 (herbrandSixTermSequence_exactAt), 132–169, 171 (herbrandQuotient_eq_of_shortExact)"
+    loc: "FiniteCyclic/HerbrandQuotient/Defs.lean:47, 58, 68 (herbrandQuotient_eq_zero); FiniteCyclic/HerbrandQuotient/SES.lean:36 (herbrandSixTermSequence), 114 (herbrandSixTermSequence_exactAt), 132–169, 171 (herbrandQuotient_eq_of_shortExact)"
     checked: original
     note: "출처는 두 군 가운데 하나라도 무한하면 몫을 0 으로 정하고, 이 항목은 그때 정하지 않는다. 고리의 여섯 군으로 출처는 2차와 1차 코호몰로지 군을 쓰고 이 항목은 0차 테이트 코호몰로지 군과 1차 코호몰로지 군을 쓴다. 여섯 상의 원소의 개수를 견주는 계산은 출처와 같다."
 status: reviewed

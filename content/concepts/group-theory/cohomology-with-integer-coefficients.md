@@ -11,9 +11,13 @@ requires: [rational-numbers-field, quotient-group, g-module, cohomology-groups-o
 proof: full
 sources:
   - ref: lim-cohomology-of-p-adic-fields
-    loc: "2.4절, Proposition 2.14 p.21–22"
+    loc: "2.4절, Proposition 2.14 pp.21–22"
     checked: original
-    note: "출처는 유한군의 테이트 코호몰로지로 적는다. 1차부터는 보통의 코호몰로지와 같으므로 (1), (2)와 (4)의 동형이 출처에 있다. 출처는 (1)을 원소가 하나인 부분군으로의 제한과 여제한으로 보이고, 이 항목은 유한군의 위수가 코호몰로지를 없앤다는 정리로 보인다. (3)은 출처가 1차에서 쓰는 짧은 완전열을 모든 n ≥ 1 에 쓴 것이다. 코사이클 x_χ 의 식과 (5), (6)은 이 사이트가 적은 것이다. 출처의 0차 테이트 코호몰로지는 이 항목에서 다루지 않는다."
+    note: "출처는 유한군의 테이트 코호몰로지로 적는다. 1차부터는 보통의 코호몰로지와 같으므로 (1), (2)와 (4)의 동형이 출처에 있다. 출처는 (1)을 원소가 하나인 부분군으로의 제한과 여제한으로 보이고, 이 항목은 유한군의 위수가 코호몰로지를 없앤다는 정리로 보인다. (3)은 출처가 1차에서 쓰는 짧은 완전열을 모든 n ≥ 1 에 쓴 것이다. 이 항목은 연결 준동형의 값을 코사이클 x_χ 로 적고, 그것으로 (5)와 (6)을 이끌어 낸다. 출처의 0차 테이트 코호몰로지는 이 항목에서 다루지 않는다."
+  - ref: class-field-theory-lean
+    loc: "FiniteCyclic/UpDown.lean:492–499 (evenTrivialInt)"
+    checked: original
+    note: "원소가 N개인 순환군이 ℤ 에 자명하게 작용할 때 0 이 아닌 짝수 차수의 코호몰로지가 ℤ/Nℤ 와 동형이라는 것이다. 순환군의 H²(G, ℤ) 를 묻는 첫째 확인 질문은 차수가 2 인 경우와 같다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

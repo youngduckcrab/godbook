@@ -11,9 +11,9 @@ requires: [cyclic-subgroup, g-module, coinduced-module-of-functions, dimension-s
 proof: full
 sources:
   - ref: class-field-theory-lean
-    loc: "FiniteCyclic/UpDown.lean:63 (map₁), 82 (map₁_ker), 221 (map₁_comp_compLeft), 356 (exact_periodSeq₁), 371 (exact_periodSeq₂), 384 (upIsoDown)"
+    loc: "FiniteCyclic/UpDown.lean:63 (map₁), 82 (map₁_ker), 145–219 (map₂_range), 221 (map₁_comp_compLeft), 356 (exact_periodSeq₁), 371 (exact_periodSeq₂), 384 (upIsoDown); IndCoind/Finite.lean:163, 196"
     checked: original
-    note: "출처의 map₁ 은 함수 f 를 x 에서의 값이 f(x) − f(σ⁻¹x) 인 함수로 보낸다. 출처는 함수의 가군에 (gf)(x) = g f(xg) 인 작용을 주고 A 의 원소를 상수함수로 넣는다. 이 항목은 작용이 (gf)(x) = f(xg) 이고 a 를 x 에서의 값이 xa 인 함수로 넣으므로 둘째 항에 σ 가 붙는다. 출처도 풀이를 유한 합으로 적으며, 이 항목은 e 에서의 값이 0 인 풀이를 고른다. (4)는 출처의 upIsoDown 이다."
+    note: "출처의 map₁ 은 함수 f 를 x 에서의 값이 f(x) − f(σ⁻¹x) 인 함수로 보낸다. 출처는 함수의 가군에 (gf)(x) = g f(xg) 인 작용을 주고 A 의 원소를 상수함수로 넣는다. 이 항목은 작용이 (gf)(x) = f(xg) 이고 a 를 x 에서의 값이 xa 인 함수로 넣으므로 둘째 항에 σ 가 붙는다. 출처도 map₂_range 의 증명에서 풀이를 유한 합으로 적으며, 이 항목은 e 에서의 값이 0 인 풀이를 고른다. (4)는 출처의 upIsoDown 이다."
   - ref: lim-cohomology-of-p-adic-fields
     loc: "2.4절, Proposition 2.15 의 증명 p.22"
     checked: original

@@ -11,7 +11,7 @@ requires: [group, subgroup, order-of-an-element, prime-number, prime-factorizati
 proof: full
 sources:
   - ref: class-field-theory-lean
-    loc: "Functors/Corestriction.lean:305 (torsion_of_finite), 329, 341 (injects_to_sylowCoh), 369 (groupCohomology_Sylow)"
+    loc: "Functors/Corestriction.lean:305 (torsion_of_finite_of_neZero), 329 (pTorsion_eq_sylowTorsion), 341 (injects_to_sylowCoh), 369 (groupCohomology_Sylow)"
     checked: original
     note: "출처는 제한한 뒤 여제한하면 지표를 곱한 것이 된다는 등식으로, p 의 거듭제곱을 곱해 0 이 되는 0 이 아닌 류를 실로우 p-부분군에 제한하면 0 이 아님을 보인다. 이 항목의 (1)이다."
   - ref: lim-cohomology-of-p-adic-fields

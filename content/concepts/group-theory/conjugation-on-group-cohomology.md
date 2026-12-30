@@ -13,7 +13,7 @@ sources:
   - ref: mathlib4-group-cohomology
     loc: "RepresentationTheory/Homological/GroupCohomology/Functoriality.lean:49–59 (cochainsMap), 155–162 (map_id, map_comp)"
     checked: original
-    note: "이 자리에서 쓴 것은 맞는 쌍이 유도하는 사상과 그 합성이다. 그것을 켤레와 원소의 작용으로 만든 맞는 쌍에 쓴 (1)–(3)과, 차원 이동으로 (5)를 보이는 증명은 이 항목에서 적었다."
+    note: "이 자리에서 쓴 것은 맞는 쌍이 유도하는 사상과 그 합성이다. 이 항목은 그것을 켤레와 원소의 작용으로 만든 맞는 쌍에 써서 (1)–(3)을 얻고, (5)는 차원 이동으로 증명한다."
   - ref: lim-cohomology-of-p-adic-fields
     loc: "2.2절, Proposition 2.6 p.17"
     checked: original

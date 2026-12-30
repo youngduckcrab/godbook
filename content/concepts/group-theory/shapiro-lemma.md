@@ -11,11 +11,11 @@ requires: [group, subgroup, g-module, coinduced-module-of-functions, induced-map
 proof: full
 sources:
   - ref: lim-cohomology-of-p-adic-fields
-    loc: "1.1절, Definition 1.1 p.6; 2.4절, Proposition 2.10 p.19–20"
+    loc: "1.1절, Definition 1.1 p.6; 2.4절, Proposition 2.10 pp.19–20"
     checked: original
-    note: "출처는 쌍대유도 가군을 ℤ[G] 에서 M 으로의 ℤ[H]-준동형의 가군으로 정의하고, 이것은 이 항목의 조건 f(hx) = h f(x) 를 만족하는 함수의 가군과 같은 것이다. 출처의 증명은 ℤ[G] 의 사영 분해를 ℤ[H] 의 사영 분해로도 보고 수반 관계를 쓰므로 부분군에 조건이 없다. 이 항목은 사영 분해를 쓰지 않고 차원 이동으로 증명하며, 그 대신 왼쪽 대표계가 있다고 가정한다. 또 동형을 주는 사상이 부분군으로의 제한과 e 에서의 값이라는 것을 진술에 적는다. 차원 이동에 의한 증명은 이 사이트가 적은 것이다."
+    note: "출처는 쌍대유도 가군을 ℤ[G] 에서 M 으로의 ℤ[H]-준동형의 가군으로 정의하고, 이것은 이 항목의 조건 f(hx) = h f(x) 를 만족하는 함수의 가군과 같은 것이다. 출처의 증명은 ℤ[G] 의 사영 분해를 ℤ[H] 의 사영 분해로도 보고 수반 관계를 쓰므로 부분군에 조건이 없다. 이 항목은 사영 분해를 쓰지 않고 차원 이동으로 증명하며, 그 대신 왼쪽 대표계가 있다고 가정한다. 또 동형을 주는 사상이 부분군으로의 제한과 e 에서의 값이라는 것을 진술에 적는다."
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Coinduced.lean:59–63 (coindV), 81–91 (coind, coe_coind_apply), 144–157 (PreservesEpimorphisms); RepresentationTheory/Homological/GroupCohomology/Shapiro.lean:14–22 (머리말), 47–63 (linearYonedaObjResProjectiveResolutionIso, coindIso)"
+    loc: "RepresentationTheory/Coinduced.lean:58–63 (coindV), 80–89 (coind), 144–160 (PreservesEpimorphisms); RepresentationTheory/Homological/GroupCohomology/Shapiro.lean:14–22 (머리말), 47–63 (linearYonedaObjResProjectiveResolutionIso, coindIso)"
     checked: original
     note: "coindV 의 조건과 작용은 이 항목의 것과 같다. coindIso 는 사영 분해로 만든 동형이다. 출처는 쌍대유도가 전사를 전사로 보낸다는 것을 잉여류의 대표와 원상을 골라 증명하고, 이 항목의 (4)의 (ii)는 왼쪽 대표계와 단면이 주어졌다고 가정하여 쌍대유도한 단면을 식으로 적는다."
 status: reviewed

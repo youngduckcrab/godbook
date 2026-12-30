@@ -18,6 +18,10 @@ sources:
     loc: "RepresentationTheory/Homological/GroupCohomology/Functoriality.lean:363 (HInfRes)"
     checked: original
     note: "출처는 정규부분군 S 에 대하여 0 이 아닌 차수에서 팽창과 제한을 이어 붙인 열을 정의하고, 그 합성이 0 이라는 것을 정의 안에서 보인다. 이 항목의 (4)이다."
+  - ref: class-field-theory-lean
+    loc: "Functors/Restriction.lean:167 (rest_δ_naturality); Functors/Inflation.lean:132 (infl_δ_naturality)"
+    checked: original
+    note: "제한과 팽창이 긴 완전열의 연결 준동형과 바뀐다는 진술이고, 이 항목의 (5)이다. 팽창에서 불변원의 열도 짧은 완전열이라고 가정하는 것도 같다. 출처는 코사슬 복합체의 짧은 완전열 사이의 사상에서 이것을 얻는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

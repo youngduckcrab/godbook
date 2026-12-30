@@ -10,9 +10,9 @@ summary: 위수가 n 인 1 의 거듭제곱근을 포함하는 체 위에서, �
 requires: [field, order-of-an-element, splitting-field, algebraic-element-and-minimal-polynomial, independence-of-field-automorphisms, characteristic-of-a-ring, cyclic-subgroup, irreducible-polynomial, automorphisms-permute-roots, frobenius-map, hilbert-theorem-90, separable-polynomial]
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "FieldTheory/KummerExtension.lean:422 (autEquivRootsOfUnity), 455 (autEquivZmod), 508 (exists_root_adjoin_eq_top_of_isCyclic), 583–594 (isCyclic_tfae)"
+    loc: "FieldTheory/KummerExtension.lean:155 (irreducible_X_pow_sub_C_iff_of_odd), 422 (autEquivRootsOfUnity), 439 (autEquivRootsOfUnity_smul), 455 (autEquivZmod), 508 (exists_root_adjoin_eq_top_of_isCyclic), 587–593 (isCyclic_tfae)"
     checked: original
-    note: "출처는 K 가 위수 n 인 1 의 거듭제곱근을 포함할 때, 차수가 n 인 확대가 순환 확대인 것, 기약인 Xⁿ − a 의 분해체인 것, αⁿ ∈ K 인 α 로 생성되는 것이 같음을 적고, Xⁿ − a 가 기약일 때 자기동형군을 σ(α)/α 로 1 의 n제곱근의 군과 견준다. (2)와, (3)에서 m = n 인 경우이다. 이 항목은 (2)를 힐베르트의 정리 90 으로 증명하고, (3)에서는 기약이라는 가정 없이 a 의 류의 위수 m 으로 적어 직접 계산해 증명한다."
+    note: "출처는 K 가 위수 n 인 1 의 거듭제곱근을 포함할 때, 차수가 n 인 확대가 순환 확대인 것, 기약인 Xⁿ − a 의 분해체인 것, αⁿ ∈ K 인 α 로 생성되는 것이 같음을 적고, Xⁿ − a 가 기약일 때 자기동형군을 σ(α)/α 로 1 의 n제곱근의 군과 견준다. (2)와, (3)에서 m = n 인 경우이다. 출처는 (2)의 α 를 σ 의 고윳값 ζ 의 고유벡터로 얻고, 이 항목은 힐베르트의 정리 90 으로 얻는다. (3)에서 이 항목은 기약이라는 가정 없이 a 의 류의 위수 m 으로 적는다. 155 줄은 1 의 거듭제곱근에 관한 가정 없이 홀수 n 에서 Xⁿ − a 가 기약일 조건을 적은 것이고, (4)와 견줄 수 있다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"

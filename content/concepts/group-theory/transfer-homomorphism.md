@@ -11,13 +11,17 @@ requires: [group, subgroup, lagrange-theorem, schreier-transversal, sum-over-a-f
 proof: full
 sources:
   - ref: vendramin-transfer
-    loc: "Lemma, transfer.tex:51–62; Theorem, transfer.tex:88–101; Definition, transfer.tex:113; Lemma, transfer.tex:179–192; Proposition, transfer.tex:335"
+    loc: "Lemma, transfer.tex:51–70; Theorem, transfer.tex:88–109; Definition, transfer.tex:113–123; Lemma, transfer.tex:179–227; Exercise [Gauss' lemma], transfer.tex:249–273; Proposition, transfer.tex:335–355; Exercise, transfer.tex:359–367"
     checked: original
-    note: "출처의 이행 준동형은 왼쪽 대표계 R 에 대한 d(R, gR) = ∏ α(r^{-1}s) 이고(α 는 H → H/[H,H]), rH = sH 인 쌍에 대해 곱한다. s = gt 이면 r = rep(gt) 이므로 이 항목의 식과 같다. (1)을 출처는 d 의 성질로 보이고 이 항목은 대표를 직접 옮겨 보인다. (2)는 출처에서 치환의 순환마디로 적은 것과 같은 식이다. (3)의 끝 문장은 출처에서 H = Z(G) 인 Proposition 과, 중심에 포함된 부분군에 대한 연습문제로 나온다."
+    note: "출처의 이행 준동형은 왼쪽 대표계 R 에 대한 d(R, gR) = ∏ α(r^{-1}s) 이고(α 는 H → H/[H,H]), rH = sH 인 쌍에 대해 곱한다. s = gt 이면 r = rep(gt) 이므로 이 항목의 식과 같다. (1)을 출처는 d 의 성질로 보이고 이 항목은 대표를 직접 옮겨 보인다. (2)는 출처에서 치환의 순환마디로 적은 것과 같은 식이다. (3)의 끝 문장은 출처에서 H = Z(G) 인 Proposition 과, 중심에 포함된 부분군에 대한 연습문제로 나온다. 예시 '소수를 법으로 하는 곱셈군과 부호'는 출처의 Gauss' lemma 연습문제와 같은 군, 같은 대표계의 계산이다."
   - ref: mathlib4-group-cohomology
     loc: "GroupTheory/Transfer.lean:46 (diff), 146 (transfer), 159 (transfer_eq_prod_quotient_orbitRel_zpowers_quot), 204 (transfer_eq_pow), 222 (transfer_center_eq_pow)"
     checked: original
     note: "출처는 H 에서 아벨군으로 가는 준동형 ϕ 마다 이행을 정의한다. ϕ 를 H 에서 H/⟨Comm(H)⟩ 로의 표준 준동형으로 잡은 것이 이 항목의 V 이다. (3)의 조건은 transfer_eq_pow 의 가정과 같은 꼴이다."
+  - ref: mathcomp-finmodule
+    loc: "transfer, finmodule.v:436, transferM, finmodule.v:439, transfer_indep, finmodule.v:452, transfer_cycle_expansion, finmodule.v:534"
+    checked: original
+    note: "출처는 유한군 G 의 부분군 H 에서 상이 아벨군인 준동형 α 마다 오른쪽 잉여류의 대표로 이행을 정의한다. transferM 과 transfer_indep 가 이 항목의 (1)에, ⟨g⟩ 의 궤도마다 인자를 하나씩 곱하는 transfer_cycle_expansion 이 (2)에 해당한다. 이 항목은 왼쪽 잉여류를 쓰고, G 가 무한군이어도 H 의 지표가 유한하면 된다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

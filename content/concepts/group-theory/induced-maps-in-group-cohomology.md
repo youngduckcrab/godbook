@@ -11,13 +11,17 @@ requires: [group, g-module, group-cochain-complex, cohomology-groups-of-a-group,
 proof: full
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Homological/GroupCohomology/Functoriality.lean:49–59 (cochainsMap), 62–76 (cochainsMap_id, cochainsMap_comp), 155–162 (map_id, map_comp), 173–179 (map_eq_zero), 184–196 (mapIso)"
+    loc: "RepresentationTheory/Homological/GroupCohomology/Functoriality.lean:48–59 (cochainsMap), 61–76 (cochainsMap_id, cochainsMap_comp), 154–162 (map_id, map_comp), 170–179 (map_eq_zero), 181–196 (mapIso)"
     checked: original
     note: "출처의 cochainsMap 은 군 준동형 f : G → H 와 표현의 사상 φ : Res(f)(A) → B 에 대하여 x : Hⁿ → A 를 g 에서의 값이 φ(x(f ∘ g)) 인 함수로 보낸다. 이 항목의 (φ, u) 와 같고 글자가 다르다. (2)와 (4)에 해당하는 것이 map_id, map_comp, mapIso 이다. map_eq_zero 는 자명한 준동형이 0 이 아닌 차수에서 유도하는 사상이 0 이라는 것으로, 첫째 확인 질문의 내용이다."
   - ref: lim-cohomology-of-p-adic-fields
     loc: "2.2절 Restriction, Inflation, Corestriction, Proposition 2.6 과 그 뒤 p.17"
     checked: original
     note: "출처는 α : G′ → G 와 β : M → M′ 이 β(α(g′) · m) = g′ · β(m) 을 만족할 때 코사슬 ϕ 를 β ∘ ϕ ∘ αⁿ 으로 보내는 사상이 코경계 사상과 교환된다고 적고, 확인은 적지 않는다. (1)이 그 확인이다. 출처는 이 사상을 테이트 코호몰로지의 모든 차수로 넓히고 그것으로 제한과 팽창을 정하는데, 이 항목은 테이트 코호몰로지를 다루지 않는다."
+  - ref: hatui-singla-projective-representations
+    loc: "1.1절 1.1.1, 1.1.2소절 p.6"
+    checked: original
+    note: "출처는 2차 코호몰로지에서 제한 사상을 코사이클을 부분군의 원소에만 제한한 것으로, 팽창 사상을 β(g₁N, g₂N) 으로 정한다. 앞의 것은 예시 '부분군의 원소에만 제한하기'의 n = 2 인 경우와 같고, 뒤의 것은 (6)을 몫군으로의 표준 준동형에 쓴 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -79,6 +79,7 @@
 - **닮음**: 유클리드 평면기하의 닮음사상은 ℂ 위의 것이고, 행렬의 닮음은 S⁻¹AS 이다. 여기의 닮음 켤레는 c > 0, Q ∈ O(2) 인 x ↦ cQx + s 에 의한 켤레이다.
 - **반사**: 근계의 s_α(`root-system`)와 선형대수 3 의 H_u 는 원점을 지나는 거울만 다룬다. Mir_W 의 W 는 원점을 지나지 않아도 된다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 여기의 면은 그 강의의 **패싯**, 노출면은 진면이다(`face-of-a-polytope` (5)). 쌍대 K^\* 는 중심이 0 일 때 극쌍대 K^△ 의 양수배이다(`face-lattice-examples` (3)). 다섯 유형을 개수만으로 얻는 것은 `combinatorially-regular-polytopes` 이다.
+- 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 그 강의의 A^↑·A^↓(`dimension-shifting`)는 G-가군 A 로 만든 가군이고 회전군의 A^↑·K^↑ 와 글자만 같다.
 
 ## 증명되어 번호로 인용하는 것
 

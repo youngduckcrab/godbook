@@ -11,9 +11,13 @@ requires: [cyclic-subgroup, g-module, invariants-and-norm-map, cohomology-groups
 proof: full
 sources:
   - ref: class-field-theory-lean
-    loc: "Functors/UpDown.lean:63–89 (up, upSES, shortExact_upSES), 116–122 (δ_up_isIso, δUpIso)"
+    loc: "Functors/UpDown.lean:62–89 (up, upSES, shortExact_upSES), 116–122 (δ_up_isIso, δUpIso)"
     checked: original
-    note: "이 항목은 출처의 차원 이동을 무한 순환군에 쓴 것이다. (2)의 방정식의 풀이와 그것으로 2차부터의 소멸을 이끌어 내는 증명은 이 사이트가 적은 것이다. 출처의 up M 은 이 사이트의 차원 이동의 A↑ 에 해당한다."
+    note: "이 항목은 출처의 차원 이동을 무한 순환군에 쓴 것이다. (2)의 방정식을 풀어 A↑ 의 1차 코호몰로지가 0 임을 보이고, 차원 이동으로 2차부터의 소멸을 이끌어 낸다. 출처의 up M 은 이 사이트의 차원 이동의 A↑ 에 해당한다."
+  - ref: lim-cohomology-of-p-adic-fields
+    loc: "2.4절, Proposition 2.17 의 증명 p.23"
+    checked: original
+    note: "출처는 σ 로 생성되는 유한 순환군에서 0 → M^G → M → M → M_G → 0(가운데는 σ − 1)이 완전하다고 적는다. 이 완전열은 무한 순환군에서도 같고, (1)은 그 양 끝이 H⁰ 과 H¹ 이라는 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

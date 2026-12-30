@@ -34,6 +34,7 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 회전계의 면과 다포체의 면은 다른 말이다. 3차원 다포체의 V − E + F = 2(`counts-for-three-dimensional-polytopes`)는 회전계의 오일러 공식에서 끌어온 것이 아니다.
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: **방향이 있는 해밀턴 사이클**(`directed-hamiltonian-cycle-problem`)은 유향그래프의 것이고 길이 2 도 된다. 그래프의 해밀턴 사이클은 이 강의의 정의를 그대로 쓴다(`hamiltonian-cycle-problem`).
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 **쾨니그 정리**(`konig-theorem-on-cardinals`)는 기수의 부등식이고 매칭의 `konig-matching-theorem` 과 다른 정리이다.
+- 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: I_GA(`invariants-and-norm-map`)는 ga − a 가 생성하는 부분군이고 고립된 꼭짓점의 집합 I_G(`rotation-system`)와 글자만 같다. 여기서 G 는 군이다.
 
 ## 증명되어 번호로 인용하는 것
 

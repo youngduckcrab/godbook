@@ -10,9 +10,13 @@ summary: 자기동형군이 순환군인 체의 교차곱은 체에 원소 하�
 requires: [independence-of-field-automorphisms, cyclic-subgroup, invariants-and-norm-map, crossed-product-algebra, brauer-group, base-change-and-splitting, extensions-of-a-finite-cyclic-group, division-ring, quaternion-algebra, finite-set, relative-brauer-group-as-second-cohomology, central-simple-algebra, splitting-by-a-finite-extension, cyclic-kummer-extensions, galois-group-of-finite-field, hilbert-theorem-90, herbrand-quotient-of-finite-modules, finite-field-examples, galois-group-of-cyclotomic-field, splitting-criterion-for-quaternion-algebras]
 sources:
   - ref: chen-brauer-group-of-rational-numbers
-    loc: "Definition 4.2.2, p.26; Theorem 4.2.5, pp.27–28"
+    loc: "Definition 4.2.2 와 그 뒤의 계산, p.26; Lemma 4.2.4, p.27; Theorem 4.2.5, pp.27–28; Lemma 5.5.6, p.38; Lemma 6.1, p.44"
     checked: original
-    note: "출처의 정의와 Theorem 4.2.5 가 이 항목의 정의와 (2)의 동형사상이다. 출처는 노름이 아닌 r 에 대한 코사이클이 코경계가 아니라는 것을 짧게 적고, 이 항목은 유한 순환군의 확대에서 얻은 H² 의 동형사상을 쓴다. 출처의 Lemma 4.2.4 (iv)는 갈루아 확대에서 체의 노름이 자기동형의 값의 곱이라는 것이다. (3)–(6)은 (1)과 (2)로 여기서 증명한다."
+    note: "출처의 정의와 Theorem 4.2.5 가 이 항목의 정의와 (2)의 동형사상이다. 출처는 노름이 아닌 r 에 대한 코사이클이 코경계가 아니라는 것을 짧게 적고, 이 항목은 유한 순환군의 확대에서 얻은 H² 의 동형사상을 쓴다. 출처의 Lemma 4.2.4 (iv)는 갈루아 확대에서 체의 노름이 자기동형의 값의 곱이라는 것이다. (1)의 (i)의 관계 ux = σ(x)u, uⁿ = a 는 출처의 p.26 의 계산에 있다. (6)에서 G 가 순환군이라는 것은 Lemma 5.5.6 에, 노름이 전사라는 것은 Lemma 6.1 에 해당하며, 출처는 노름의 핵의 원소를 세어 보인다."
+  - ref: lim-cohomology-of-p-adic-fields
+    loc: "3.3절 p.29"
+    checked: original
+    note: "출처는 유한체의 확대에서 노름 ℓ^× → k^× 가 전사라는 것을 힐베르트의 정리 90 과 유한 가군의 에르브랑 몫이 1 이라는 것으로 보인다. (6)의 노름에 관한 주장이다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"

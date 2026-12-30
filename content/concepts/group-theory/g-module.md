@@ -12,7 +12,15 @@ sources:
   - ref: lim-cohomology-of-p-adic-fields
     loc: "2절 Cohomology, Definition 2.1 p.11"
     checked: original
-    note: "출처는 군 G 위의 가군을 ℤ[G] 위의 가군으로 정의하고, 다시 말하면 g · (a + b) = g · a + g · b 와 gh · a = g · (h · a) 를 만족하는 작용 G × M → M 이라고 적는다. 이 항목은 ℤ[G] 를 쓰지 않고 뒤의 말을 정의로 삼으며, 항등원이 a 를 고정한다는 조건은 작용의 정의에 들어 있다. (1)–(8)의 진술과 증명은 이 항목이 군의 작용과 몫군에 관한 앞 강의의 사실로 적은 것이다."
+    note: "출처는 군 G 위의 가군을 ℤ[G] 위의 가군으로 정의하고, 다시 말하면 g · (a + b) = g · a + g · b 와 gh · a = g · (h · a) 를 만족하는 작용 G × M → M 이라고 적는다. 이 항목은 ℤ[G] 를 쓰지 않고 뒤의 말을 정의로 삼으며, 항등원이 a 를 고정한다는 조건은 작용의 정의에 들어 있다. (1)–(8)의 증명은 군의 작용과 몫군에 관한 앞 강의의 사실만 쓴다."
+  - ref: lim-cohomology-of-p-adic-fields
+    loc: "2.4절, Proposition 2.11 뒤의 문단 p.20"
+    checked: original
+    note: "출처는 갈루아 확대 L/K 의 군 G 와 M = L 또는 M = L^× 인 경우의 H^r(G, M) 을 자주 살핀다고 적는다. (8)의 (ii)의 두 G-가군과 같은 것이다. (8)의 (ii)는 G 를 체의 자기동형군의 부분군으로 둔다."
+  - ref: vendramin-blurbs
+    loc: "The Schur–Zassenhaus theorem 의 자기동형으로 작용한다는 것의 정의와 그 예, schur_zassenhaus.tex:237–247"
+    checked: original
+    note: "출처는 군 Q 가 군 K 에 자기동형으로 작용하는 것을 정의하고, G 가 정규부분군 K 에 켤레로 작용하는 것을 예로 든다. (8)의 (i)은 정규부분군이 아벨군일 때 이 켤레 작용이 몫군의 작용으로 내려온 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

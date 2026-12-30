@@ -10,9 +10,9 @@ summary: 군 G 에서 G-가군 A 로 가는 함수 가운데 곱을 작용이 �
 requires: [group, g-module, cohomology-groups-of-a-group, invariants-and-norm-map, low-degree-cocycles, subgroup, left-coset, subgroup-generated-by-a-subset, stabilizer-and-fixed-points, normal-subgroup, first-isomorphism-theorem]
 sources:
   - ref: vendramin-blurbs
-    loc: "The Schur–Zassenhaus theorem 의 1-cocycle 의 정의, 연습문제 (xca:1cocycle), Lemma (lem:1cocycle), schur_zassenhaus.tex:249–312"
+    loc: "The Schur–Zassenhaus theorem 의 1-cocycle 의 정의와 그 뒤의 예, 연습문제 (xca:1cocycle), Lemma (lem:1cocycle), schur_zassenhaus.tex:249–317"
     checked: original
-    note: "출처는 군 Q 가 자기동형으로 작용하는 군 K(아벨군이 아니어도 된다)에 대하여 φ(xy) = φ(x)(x · φ(y)) 인 함수를 1-cocycle 이라 한다. 연습문제는 φ(1) = 1, 역원에서의 값, 값이 1 인 원소 전체가 부분군이라는 것이고, Lemma 는 G 가 정규부분군 N 에 켤레로 작용할 때 φ(x) = φ(y) 인 것이 xK = yK 와 같다는 것이다. 이 항목의 (1)의 앞부분과 (2)이며, 이 항목은 아벨군 계수에서만 덧셈 표기로 적는다."
+    note: "출처는 군 Q 가 자기동형으로 작용하는 군 K(아벨군이 아니어도 된다)에 대하여 φ(xy) = φ(x)(x · φ(y)) 인 함수를 1-cocycle 이라 한다. 예는 k 를 정하고 x 를 [k, x] = kxk⁻¹x⁻¹ 로 보내는 함수가 1-cocycle 이라는 것으로, 덧셈 표기로 쓰면 주 교차 준동형이다. 연습문제는 φ(1) = 1, 역원에서의 값, 값이 1 인 원소 전체가 부분군이라는 것이고, Lemma 는 G 가 정규부분군 N 에 켤레로 작용할 때 φ(x) = φ(y) 인 것이 xK = yK 와 같다는 것이다. 이 항목의 (1)의 앞부분과 (2)이며, 이 항목은 아벨군 계수에서만 덧셈 표기로 적는다."
   - ref: lim-cohomology-of-p-adic-fields
     loc: "2.1절, 비동차 코사슬을 말하는 문단 p.14"
     checked: original

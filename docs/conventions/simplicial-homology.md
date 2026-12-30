@@ -48,6 +48,7 @@
 - 가군 2(`modules-2.md`)와 겹치는 것: 긴 완전열의 연결 준동형 δ_p 와 그 강의의 뱀 준동형 δ(`snake-lemma`), δ_ε(`six-term-sequence-for-tor`)는 다르다. 계수를 바꾸는 보편 계수 정리는 `universal-coefficient-theorem` 에 있다.
 - 대수기하 입문(`algebraic-varieties-intro.md`)과 겹치는 것: 그 강의의 **원뿔** Cone(X)(`homogeneous-coordinate-ring`)는 사영공간의 점이 나타내는 직선들의 합집합이고 복합체의 뿔 Cone_w(K) 와 다르다.
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 j_{X,Y} : H(X) → H(Y)(`nested-hartogs-sets`)는 서수를 옮기는 함수이고 여기의 영으로 넓히기 j_{Y,X} 와 다르다.
+- 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 코사슬 복합체를 C(G, A)_p = C^{−p}(G, A) 로 보아 여기의 사슬 복합체의 언어로 쓴다(`group-cochain-complex` (3)). 그래서 Hⁿ = H_{−n} 이고, 연결 준동형 δⁿ 은 여기의 번호로 −n 에서의 것이다. 그 H_{−n} 은 군 호몰로지가 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

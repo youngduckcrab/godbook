@@ -11,13 +11,21 @@ requires: [group, g-module, group-cochain-complex, cohomology-groups-of-a-group,
 proof: full
 sources:
   - ref: hatui-singla-projective-representations
-    loc: "3.1절, Theorem 3.1.2 (1)과 그 증명 p.13"
+    loc: "3.1절, Theorem 3.1.2 와 (1)의 증명 p.13, (4)의 증명 p.14"
     checked: original
     note: "출처는 G 가 유한군이고 계수가 자명한 작용의 ℂ^× 이며 n = 2 인 경우에, H² 의 모든 원소의 위수가 |G| 를 나눈다는 것을 마지막 변수에 대한 곱으로 증명한다. 이 항목의 (1), (2)는 같은 방법을 모든 G-가군과 모든 n ≥ 1 로 넓힌 것이고, 부호 (−1)ⁿ 을 계산해 적는다. 출처의 (4)는 H²(G, ℂ^×) 가 유한하다는 것인데, ℂ^× 는 유한생성이 아니므로 이 항목의 (4)에 들어가지 않는다."
   - ref: class-field-theory-lean
     loc: "Functors/Corestriction.lean:304–312 (torsion_of_finite_of_neZero)"
     checked: original
     note: "출처의 보조정리는 n 이 0 이 아닐 때 |G| 가 Hⁿ(G, M) 의 모든 원소를 0 으로 만든다는 것이다. (2)와 같은 진술이다. 출처는 원소가 하나인 부분군으로 제한한 다음 여제한한 것이 |G|배라는 것으로 증명하고, 이 항목은 코사이클을 더해 바로 증명한다."
+  - ref: lim-cohomology-of-p-adic-fields
+    loc: "2.2절, Proposition 2.7 p.18; 2.4절, Proposition 2.14 의 증명 p.21"
+    checked: original
+    note: "출처는 지표가 유한한 부분군으로 제한한 다음 여제한한 것이 지표를 곱한 것과 같다는 것을 적고, 그것을 원소가 하나인 부분군에 써서 유한군의 ℚ 계수 테이트 코호몰로지가 모두 0 이라는 것을 얻는다. (2)와, (3)에서 |G|배가 전단사라는 것을 쓰는 방식이 같다."
+  - ref: vendramin-blurbs
+    loc: "The Schur–Zassenhaus theorem 의 정규부분군이 아벨군인 경우의 정리와 증명, schur_zassenhaus.tex:433–490"
+    checked: original
+    note: "출처는 유한군의 정규부분군 N 이 아벨군이고 위수가 지표와 서로소이면 N 의 여부분군이 있고 모두 켤레라는 것을 1-cocycle 로 증명한다. 켤레라는 부분은 (3)의 (i)에서 n = 1 인 경우를 군 안의 말로 한 것에 해당한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -13,7 +13,7 @@ sources:
   - ref: hatui-singla-projective-representations
     loc: "1절, Example 1.0.3 p.3, Theorem 1.0.12 와 1.0.13 p.5; 3.2절, Example 3.2.4 pp.16–18"
     checked: original
-    note: "출처의 Theorem 1.0.12, 1.0.13 은 직접곱의 H² 의 공식을 증명 없이 적은 것이다. (3)의 사영 표현은 m = n = 2 이고 교환 상수가 −1 일 때 Example 1.0.3 과 같은 군, 같은 차원의 것이다. m = n = p 가 소수일 때 출처의 Example 3.2.4 는 하이젠베르크 군의 유도 표현에서 p차원 사영 표현을 얻고, 이 항목은 두 사상을 바로 적어 확인한다."
+    note: "출처의 Theorem 1.0.12 는 직접곱의 H² 의 공식을, Theorem 1.0.13 은 유한 아벨 p-군의 H² 의 공식을 증명 없이 적은 것이다. (3)의 사영 표현은 m = n = 2 이고 교환 상수가 −1 일 때 Example 1.0.3 과 같은 군, 같은 차원의 것이다. m = n = p 가 소수일 때 출처의 Example 3.2.4 는 하이젠베르크 군의 p차원 표현을 유도 표현으로 얻고 기저를 옮기는 X 와 대각인 Y 로도 적은 다음 ℤ/pℤ × ℤ/pℤ 의 사영 표현으로 내린다. 이 항목의 X, Y 도 같은 꼴이고, 하이젠베르크 군을 거치지 않고 사영 표현임을 확인한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

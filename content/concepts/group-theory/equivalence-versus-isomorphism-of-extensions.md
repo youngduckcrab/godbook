@@ -11,9 +11,9 @@ requires: [group, g-module, extension-with-abelian-kernel, factor-set-of-an-exte
 proof: full
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "GroupTheory/GroupExtension/Defs.lean:152–160 (Equiv); RepresentationTheory/Homological/GroupCohomology/Functoriality.lean:48–59"
+    loc: "GroupTheory/GroupExtension/Defs.lean:152–160 (Equiv); RepresentationTheory/Homological/GroupCohomology/Functoriality.lean:48–59 (cochainsMap), 181–196 (mapIso)"
     checked: original
-    note: "출처의 Equiv 는 양 끝의 군에서 항등함수인 동형사상이다. (2)는 양 끝에서 자기동형 β, φ 를 허락한 것이다. 둘째 파일의 맞는 쌍에 대한 코사슬의 사상을 (φ⁻¹, β) 에 쓴 것이 (1)의 작용이다."
+    note: "출처의 Equiv 는 양 끝의 군에서 항등함수인 동형사상이다. (2)는 양 끝에서 자기동형 β, φ 를 허락한 것이다. 둘째 파일의 맞는 쌍에 대한 코사슬의 사상을 (φ⁻¹, β) 에 쓴 것이 (1)의 작용이다. mapIso 는 군의 동형과 가군의 동형이 코호몰로지의 동형을 준다는 것이고, (1)의 끝 문장에 해당한다."
   - ref: stacks-project-homology
     loc: "Extensions 절(Section 010I), Definition 010J, homology.tex:1262–1291"
     checked: original

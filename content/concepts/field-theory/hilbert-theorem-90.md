@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 무한할 수 있는 갈루아 확대 L/K 와 닫힌 부분군 H 에 대하여 H¹(H, L^×) = 0 을 적고, 유한한 경우를 자기동형의 일차독립으로 b = Σ φ(σ)σ(a) ≠ 0 을 잡아 증명한다. (1)은 유한한 경우이고 증명이 같다."
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Homological/GroupCohomology/Hilbert90.lean:63, 82–99 (isMulCoboundary₁_of_isMulCocycle₁_of_aut_to_units), 132–157 (exists_div_of_norm_eq_one)"
+    loc: "RepresentationTheory/Homological/GroupCohomology/Hilbert90.lean:63 (aux_ne_zero), 82–99 (isMulCoboundary₁_of_isMulCocycle₁_of_aut_to_units), 132–157 (exists_div_of_norm_eq_one)"
     checked: original
-    note: "출처는 (1)과 (2)의 첫 주장을 적는다. (2)를 출처는 노름이 1 인 x 를 y/g(y) 로 적고, 이 항목은 σ(y)/y 로 적는다. y 를 역원으로 바꾸면 같다. (3)은 (2)를 유리수체에 i 를 붙인 체에 써서 여기서 계산한다."
+    note: "출처는 (1)과 (2)의 첫 주장을 적는다. (2)를 출처는 노름이 1 인 x 를 y/g(y) 로 적고, 이 항목은 σ(y)/y 로 적는다. y 를 역원으로 바꾸면 같다. (3)은 (2)를 유리수체에 i 를 붙인 체에 쓴 것이다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"

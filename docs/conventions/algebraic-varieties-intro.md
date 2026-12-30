@@ -75,6 +75,7 @@
 - **D(f), 𝓘_d, S_d, σ, 𝒪, Gr**: D(f) 는 격자와 수의 기하의 판별식 D(f) = 4ac − b² 와, 𝓘_d 는 이차 수체의 𝓘_d 와, S_d 는 대칭군과, σ 는 치환과, 𝒪(X) 는 정수환 𝒪_K·궤도 𝒪(x) 와, Gr(r, n) 은 작용소의 그래프 Gr(T)(힐베르트 공간)와 글자만 같다.
 - **세그레 사상**(`segre-embedding-and-products`)은 오벌에 관한 세그레의 정리(`segre-theorem`)와 관계없다. **사영공간**: 블록 설계의 PG(d, q)(`designs-of-projective-spaces`)와는 `projective-space-over-a-field` (2)가 잇는다. **좌표조각**은 미분다양체의 좌표근방이 아니다.
 - **좌표함수**: 하멜 기저의 좌표함수 ξ_b(`hamel-basis`, `set-theory-2.md`)는 벡터의 b 의 계수를 읽는 함수이고 좌표환의 원소가 아니다.
+- 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: **사영 표현**·**사영 동치**(`projective-representation`)는 군의 표현에 관한 말이고 사영공간의 사영변환이나 사영다양체의 동형과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

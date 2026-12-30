@@ -10,7 +10,7 @@ summary: 코경계 사상의 핵의 원소를 n-코사이클, 바로 앞 코경�
 requires: [group, g-module, group-cochain-complex, chain-complex, invariants-and-norm-map, quotient-module, subset-of-finite-set, image-of-finite-set, chain-map-and-induced-map]
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Homological/GroupCohomology/Basic.lean:181–182 (groupCohomology), 213–225 (원소가 하나인 군)"
+    loc: "RepresentationTheory/Homological/GroupCohomology/Basic.lean:181–182 (groupCohomology), 213–224 (원소가 하나인 군)"
     checked: original
     note: "출처는 군 코호몰로지를 비동차 코사슬 복합체의 호몰로지로 정의한다. 이 항목의 정의와 같다. (3)의 앞부분에 해당하는 것을 출처는 Ext 와의 동형과 사영성으로 얻고, 이 항목은 코경계 사상을 직접 계산한다."
   - ref: mathlib4-group-cohomology
@@ -21,6 +21,10 @@ sources:
     loc: "2.1절 p.11–12"
     checked: original
     note: "출처는 H^n(G, M) 을 Ext 로 보고, 사영 분해로 계산한다. 이 항목과 출발점이 다르다."
+  - ref: lim-cohomology-of-p-adic-fields
+    loc: "2.4절, Proposition 2.14 와 그 증명 p.21"
+    checked: original
+    note: "출처는 유한군이 ℤ 에 자명하게 작용하면 H¹(G, ℤ) = 0 임을 1-코사이클이 군 준동형이라는 것에서 얻는다. 예시 '원소가 둘인 군과 정수'의 자명한 작용의 계산과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -11,9 +11,13 @@ requires: [group, g-module, cohomology-groups-of-a-group, extension-with-abelian
 proof: full
 sources:
   - ref: vendramin-blurbs
-    loc: "The Schur–Zassenhaus theorem 의 The Schur--Zassenhaus theorem 절, 1-cocycle 의 정의, schur_zassenhaus.tex:249–258, Exercise (xca:1cocycle), schur_zassenhaus.tex:276–284, Lemma (lem:d), schur_zassenhaus.tex:319–351, Theorem [Schur--Zassenhaus] (thm:SchurZassenhaus:abeliano), schur_zassenhaus.tex:433–490"
+    loc: "The Schur–Zassenhaus theorem 의 The Schur--Zassenhaus theorem 절, 1-cocycle 의 정의, schur_zassenhaus.tex:249–258, Exercise (xca:1cocycle), schur_zassenhaus.tex:276–284, Lemma (lem:d), schur_zassenhaus.tex:319–351, Exercise (xca:complementos), schur_zassenhaus.tex:359–364, Theorem [Schur--Zassenhaus] (thm:SchurZassenhaus:abeliano), schur_zassenhaus.tex:433–490"
     checked: original
-    note: "(2)와 (3)을 군 안의 말로 옮긴 것이 출처의 정리이다. 출처는 θ(g) = d(gT, T) 가 1-cocycle 이고 N 위에서 지표 제곱이라는 것을 보인 다음 그 핵이 여부분군임을 직접 보인다. (4)의 (i)의 계산은 출처의 것과 같고, 곱의 순서만 다르다. 이 항목은 (2)와 (3)을 θ 를 쓰지 않고 H² 와 H¹ 이 사라진다는 것에서 얻는다. (4)의 (ii)–(v)의 증명은 이 항목에서 적었다."
+    note: "(2)와 (3)을 군 안의 말로 옮긴 것이 출처의 정리이다. 출처는 θ(g) = d(gT, T) 가 1-cocycle 이고 N 위에서 지표 제곱이라는 것을 보인 다음 그 핵이 여부분군임을 직접 보인다. (4)의 (i)의 계산은 출처의 것과 같고, 곱의 순서만 다르다. 이 항목은 (2)와 (3)을 θ 를 쓰지 않고 H² 와 H¹ 이 사라진다는 것에서 얻는다. (4)의 (v)에서 핵이 여부분군이라는 것도 출처의 증명에 있고, 이 항목은 그 핵을 인자계로 만든 갈라짐의 상으로 적는다. 확인 질문에서 여부분군의 개수를 교차 준동형으로 세는 것은 출처의 연습문제의 전단사이다."
+  - ref: vendramin-transfer
+    loc: "Exercise, transfer.tex:359–367, Proposition, transfer.tex:369–406"
+    checked: original
+    note: "중심에 포함되고 지표가 n 인 부분군으로 가는 이행 준동형이 g 를 gⁿ 으로 보낸다는 것이 이 항목의 (4)의 (iii)의 뒤의 등식이다. 이어지는 Proposition 은 지표가 부분군의 위수와 서로소이면 그 핵이 여부분군이라는 것이고, (4)의 (v)에서 핵이 중심에 포함되는 경우에 해당한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -11,13 +11,13 @@ requires: [group, cartesian-product, g-module, low-degree-cocycles, extension-wi
 proof: full
 sources:
   - ref: hatui-singla-projective-representations
-    loc: "Theorem 3.1.3 의 증명 p.14"
+    loc: "3.1절, Theorem 3.1.3 의 증명 p.14, Theorem 3.1.4 의 증명 p.15; 3.2절, Theorem 3.2.1 의 증명 p.15"
     checked: original
-    note: "출처는 A 값의 2-코사이클 α 를 만든 뒤 'the central extension corresponding to the cocycle α' 를 잡아 쓴다. (3)에서 작용이 자명한 경우가 그 확대이다."
+    note: "출처는 A 값의 2-코사이클 α 를 만든 뒤 'the central extension corresponding to the cocycle α' 를 잡아 쓴다. (3)에서 작용이 자명한 경우가 그 확대이다. Theorem 3.1.4 의 증명도 류에 대응하는 중심 확대를 같은 방식으로 쓴다. Theorem 3.2.1 의 증명에 나오는 두 원소 a₁s(g₁), a₂s(g₂) 의 곱의 식은 작용이 자명할 때 이 항목의 연산과 같다."
   - ref: chen-brauer-group-of-rational-numbers
-    loc: "4.1절, Definition 4.1.5 와 Definition 4.1.6 p.20"
+    loc: "4.1절, Definition 4.1.5, Definition 4.1.6 과 그 뒤의 Remark p.20"
     checked: original
-    note: "출처는 factor set γ 로 기호 u_σ 들의 L-계수 일차결합 전체에 곱을 주어 crossed product 라는 대수를 만든다. 이 항목은 같은 등식으로 대수가 아니라 군을 만든다."
+    note: "출처는 factor set γ 로 기호 u_σ 들의 L-계수 일차결합 전체에 곱을 주어 crossed product 라는 대수를 만들고, 이 대수가 결합법칙을 만족하는 것은 factor set 의 정의에서 나온다고 적는다. (1)과 같은 발상이다. 이 항목은 같은 등식으로 대수가 아니라 군을 만든다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

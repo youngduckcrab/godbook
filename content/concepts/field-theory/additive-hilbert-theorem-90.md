@@ -12,7 +12,7 @@ sources:
   - ref: lim-cohomology-of-p-adic-fields
     loc: "Proposition 2.13, p.21"
     checked: original
-    note: "출처는 유한 갈루아 확대 L/K 와 r > 0 에 대하여 H^r(Gal(L/K), L) = 0 을 정규 기저 정리로 증명한다. (1)의 첫 주장이다. 이 항목은 정규 기저 정리를 쓰지 않고 대각합이 1 인 원소로 코사슬 h 를 직접 적어 증명한다. (2)와 (3)은 (1)에서 여기서 이끌어 낸다."
+    note: "출처는 유한 갈루아 확대 L/K 와 r > 0 에 대하여 H^r(Gal(L/K), L) = 0 을 정규 기저 정리로 증명한다. (1)의 첫 주장이다. 이 항목은 정규 기저 정리를 쓰지 않고 대각합이 1 인 원소로 코사슬 h 를 직접 적어 증명한다. 이 항목은 (2)와 (3)도 (1)에서 이끌어 낸다."
   - ref: mathlib4-group-cohomology
     loc: "RepresentationTheory/Homological/GroupCohomology/Hilbert90.lean:47–48 (파일 머리의 TODO)"
     checked: original

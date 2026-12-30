@@ -13,15 +13,15 @@ sources:
   - ref: lim-cohomology-of-p-adic-fields
     loc: "2.2절, Proposition 2.8 p.18"
     checked: original
-    note: "출처는 1차를 코사이클로 직접 보이고 차원 이동으로 귀납한다. 이 항목도 같은 줄거리이다. 출처는 지표에 관한 조건 없이 진술하고, 이 항목은 (2)에서 지표가 유한하다고 가정한다. 그 가정은 N-가군으로 본 함수의 가군의 코호몰로지가 0 이라는 것과, 몫군에 대한 긴 완전열의 들어올림 조건에 쓴다. 불변원의 열이 완전하다는 것과 연결 준동형과 팽창이 바뀐다는 것은 이 항목에서 적었다."
+    note: "출처는 1차를 코사이클로 직접 보이고 차원 이동으로 귀납한다. 이 항목도 같은 줄거리이다. 출처는 지표에 관한 조건 없이 진술하고, 이 항목은 (2)에서 지표가 유한하다고 가정한다. 그 가정은 N-가군으로 본 함수의 가군의 코호몰로지가 0 이라는 것과, 몫군에 대한 긴 완전열의 들어올림 조건에 쓴다. 귀납 단계에 필요한 두 사실, 곧 불변원의 열이 완전하다는 것과 연결 준동형이 팽창과 바뀐다는 것을 이 항목은 따로 확인한다. 둘 다 아래의 class-field-theory-lean 에 보조정리로 있다."
   - ref: class-field-theory-lean
-    loc: "Functors/InflationRestriction.lean:44 (quotientToInvariantsFunctor'_shortExact_ofShortExact), 89 (IsoNext), 121 (inflation_restriction_mono), 143 (inflation_restriction_exact)"
+    loc: "Functors/InflationRestriction.lean:44 (quotientToInvariantsFunctor'_shortExact_ofShortExact), 89 (IsoNext), 121 (inflation_restriction_mono), 143 (inflation_restriction_exact); Functors/Inflation.lean:132 (infl_δ_naturality)"
     checked: original
-    note: "출처도 H¹(N, A) = 0 에서 N-불변원의 짧은 완전열을 얻고 차원 이동으로 귀납한다. (2)의 증명의 줄거리가 이것과 같다."
+    note: "출처도 H¹(N, A) = 0 에서 N-불변원의 짧은 완전열을 얻고 차원 이동으로 귀납한다. (2)의 증명의 줄거리가 이것과 같다. 출처의 진술에는 지표에 관한 조건이 없다."
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Homological/GroupCohomology/Functoriality.lean:389 (H1InfRes_exact)"
+    loc: "RepresentationTheory/Homological/GroupCohomology/Functoriality.lean:376 (팽창의 단사성), 389 (H1InfRes_exact)"
     checked: original
-    note: "(1)의 가운데 자리의 완전성이다."
+    note: "(1)의 팽창 사상이 단사라는 것과 가운데 자리의 완전성이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

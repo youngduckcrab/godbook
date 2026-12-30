@@ -13,11 +13,15 @@ sources:
   - ref: mathlib4-group-cohomology
     loc: "RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean:46–55 (map_cochainsFunctor_shortExact), 74–86 (mapShortComplex₁_exact, mapShortComplex₂_exact, mapShortComplex₃_exact), 90–92 (δ), 96–104 (epi_δ_of_isZero, mono_δ_of_isZero, isIso_δ_of_isZero), 116–128 (δ_apply), 138–154 (δ₀_apply), 164–180 (δ₁_apply), 190–195 (δ_naturality)"
     checked: original
-    note: "출처는 가환환 k 위의 표현의 짧은 완전열에서 코사슬 복합체의 짧은 완전열을 얻고 일반 이론으로 연결 준동형을 만든다. (1)의 (iii), (2), (3), (4), (6)의 (ii)가 여기에 있고, 연결 준동형의 식의 부호도 같다. 다른 점은 셋이다. 출처는 표현이 전사이면 코사슬에서도 전사라는 것을 조건 없이 쓰고, 이 항목은 원상을 고르는 자리를 들어올림 조건 (가), (나), (다)로 드러내어 가정으로 둔다. 출처의 δ_naturality 는 군을 바꾸지 않는 사상에 대한 것이고, (5)는 군 준동형까지 함께 바꾸는 꼴로 이 사이트가 넓힌 것이다. 출처는 k-가군에 대하여, 이 항목은 아벨군에 대하여 적는다."
+    note: "출처는 가환환 k 위의 표현의 짧은 완전열에서 코사슬 복합체의 짧은 완전열을 얻고 일반 이론으로 연결 준동형을 만든다. (1)의 (iii), (2), (3), (4), (6)의 (ii)가 여기에 있고, 연결 준동형의 식의 부호도 같다. 다른 점은 다음과 같다. 출처는 표현이 전사이면 코사슬에서도 전사라는 것을 조건 없이 쓰고, 이 항목은 원상을 고르는 자리를 들어올림 조건 (가), (나), (다)로 드러내어 가정으로 둔다. 출처의 δ_naturality 는 군을 바꾸지 않는 사상에 대한 것이고, (5)는 군 준동형까지 함께 바꾸는 꼴이다. 출처는 k-가군에 대하여, 이 항목은 아벨군에 대하여 적는다."
   - ref: lim-cohomology-of-p-adic-fields
     loc: "2.1절, Proposition 2.4 p.14"
     checked: original
     note: "출처는 사영 분해로 정의한 코호몰로지에서 연결 준동형이 코사이클의 들어올림에 d 를 한 것으로 주어진다고 적는다. (2)와 같은 모양의 식이다. 출처의 들어올림은 사영 가군에서 나가는 준동형의 것이고, 이 항목의 것은 함수의 것이다."
+  - ref: class-field-theory-lean
+    loc: "Functors/Restriction.lean:167–170 (rest_δ_naturality)"
+    checked: original
+    note: "군 준동형 φ : H → G 로 군을 바꾸는 사상이 연결 준동형과 교환된다는 것이다. (7)의 끝의 등식과 같은 진술이고, (5)에서 α, β, γ 가 항등함수인 경우이다. 출처는 들어올림에 관한 가정을 적지 않는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

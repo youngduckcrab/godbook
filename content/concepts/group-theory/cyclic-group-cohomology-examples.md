@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(2)는 출처의 두 진술이다. 출처의 홀수 차수의 진술은 꼬임이 없는 자명한 가군에 대한 것이다. (1)은 출처의 자명한 가군의 0차와 −1차의 꼴을 주기성으로 옮긴 것이다."
   - ref: lim-cohomology-of-p-adic-fields
-    loc: "2.4절, Proposition 2.14, Proposition 2.15 pp.21–22"
+    loc: "2.4절, Proposition 2.14, Proposition 2.15 pp.21–22; 3.3절 p.28"
     checked: original
-    note: "(5)는 출처의 2차 정수 계수 코호몰로지와 ℚ/ℤ 계수 1차 코호몰로지를 잇는 연결 준동형을 한 차수 올려 쓴 계산이다. 출처의 Proposition 2.15 는 순환군만 다룬다."
+    note: "(5)는 출처의 2차 정수 계수 코호몰로지와 ℚ/ℤ 계수 1차 코호몰로지를 잇는 연결 준동형을 한 차수 올려 쓴 계산이다. 출처의 Proposition 2.15 는 순환군만 다룬다. 예시 '유리수를 정수로 나눈 계수'의 1차는 출처가 p.28 에서 Hom(G, ℚ/ℤ) 를 생성원에서의 값으로 (1/n)ℤ/ℤ 와 같게 보는 것과 같다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

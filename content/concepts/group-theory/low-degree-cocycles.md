@@ -11,13 +11,25 @@ requires: [group, g-module, group-cochain-complex, cohomology-groups-of-a-group,
 proof: full
 sources:
   - ref: mathlib4-group-cohomology
-    loc: "RepresentationTheory/Homological/GroupCohomology/LowDegree.lean:96–100, 123–127, 133–141 (d₀₁, d₁₂, d₂₃), 499–504 (IsCocycle₁, IsCocycle₂), 512–538 (항등원과 역원에서의 값), 550–555 (IsCoboundary₁, IsCoboundary₂), 631–636, 683–688 (곱 표기의 조건), 999–1005 (H1IsoOfIsTrivial)"
+    loc: "RepresentationTheory/Homological/GroupCohomology/LowDegree.lean:96–100, 123–127, 133–142 (d₀₁, d₁₂, d₂₃), 499–504 (IsCocycle₁, IsCocycle₂), 512–538 (항등원과 역원에서의 값), 550–555 (IsCoboundary₁, IsCoboundary₂), 631–636, 683–688 (곱 표기의 조건), 999–1004 (H1IsoOfIsTrivial)"
     checked: original
     note: "출처의 두 코사이클 조건은 이 항목의 (1), (2)의 등식과 항의 순서만 다르다. map_one_of_isCocycle₁, map_one_fst_of_isCocycle₂, map_one_snd_of_isCocycle₂ 와 역원에 관한 두 정리가 (1)과 (2)의 뒷부분이다. H1IsoOfIsTrivial 은 작용이 자명한 표현에서 H¹ 이 군 준동형 G → A 의 군과 동형이라는 것이다. (4)이다. 곱 표기의 조건은 (5)와 같다."
   - ref: lim-cohomology-of-p-adic-fields
     loc: "2.1절, 비동차 코사슬을 말하는 문단 p.14"
     checked: original
     note: "출처는 1-코사이클의 조건 ϕ(gh) = gϕ(h) + ϕ(g) 를 적고 'behaving like a homomorphism, but not quite' 라고 덧붙인다. 반례 '준동형이 아닌 1-코사이클'이 이것의 예이다."
+  - ref: hatui-singla-projective-representations
+    loc: "1절, Definition 1.0.4 p.3, Definition 1.0.7 p.4"
+    checked: original
+    note: "출처는 값이 체의 곱셈군에 있고 작용이 자명한 경우에 α(x, 1) = α(1, x) = 1 까지 넣어 2-코사이클을 정의하고, 2-코경계를 μ(1) = 1 인 함수 μ 로 만든다. 이 항목의 정규화된 2-코사이클과, (3)의 (iii)에서 c(e) = 0 인 함수 c 로 만든 2-코경계에 해당한다."
+  - ref: lim-cohomology-of-p-adic-fields
+    loc: "2.4절, Proposition 2.14 의 증명 p.21"
+    checked: original
+    note: "출처는 유한군이 ℤ 에 자명하게 작용할 때 1-코사이클이 군 준동형이고 값이 0 뿐이라고 적는다. 예시 '유한군과 자명한 정수'와 같은 내용이다."
+  - ref: mathlib4-group-cohomology
+    loc: "RepresentationTheory/Homological/GroupCohomology/FiniteCyclic.lean:76–86 (groupCohomologyIsoEven)"
+    checked: original
+    note: "유한 순환군의 0 이 아닌 짝수 차수의 코호몰로지를 노름 사상과 ρ(g) − 1 로 적은 것이다. 예시 '원소가 둘인 군의 2차 코호몰로지'는 원소가 둘이고 차수가 2 인 경우와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

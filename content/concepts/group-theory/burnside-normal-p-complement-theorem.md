@@ -14,6 +14,10 @@ sources:
     loc: "GroupTheory/Transfer.lean:254 (transferSylow_eq_pow_aux), 265 (transferSylow_eq_pow), 281 (ker_transferSylow_isComplement'), 292 (not_dvd_card_ker_transferSylow), 314 (normalizer_le_centralizer), 345 (isComplement')"
     checked: original
     note: "출처의 가정은 N(P) ≤ C(P) 이고, P ≤ N(P) 이므로 이 항목의 가정 P ⊆ Z(N_G(P)) 와 같다. 이행 준동형이 P 에서 지표를 거듭제곱하는 함수이고 그 핵이 P 의 여부분군이라는 줄거리가 이 항목의 (3)과 같다. 두 켤레 원소에 관한 (2)는 출처에서 다른 파일의 보조정리를 인용하는 부분이고, 이 항목은 실로우 제2 정리로 증명한다. (4)는 출처의 IsCyclic 이름공간의 두 정리이다."
+  - ref: vendramin-transfer
+    loc: "Proposition, transfer.tex:369–406"
+    checked: original
+    note: "출처는 유한군 G 의 중심에 포함된 부분군 H 의 지표가 |H| 와 서로소이면 G = N × H 인 정규부분군 N 이 있음을, 이행 준동형이 H 에서 지표를 거듭제곱하는 전단사이고 그 핵이 N 이라는 것으로 보인다. (3)의 마지막 단계와 같은 논법이고, 이 항목은 P 가 G 의 중심이 아니라 N_G(P) 의 중심에 들어 있는 경우를 다룬다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

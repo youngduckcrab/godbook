@@ -11,9 +11,9 @@ requires: [group, complex-field, g-module, cohomology-groups-of-a-group, low-deg
 proof: full
 sources:
   - ref: hatui-singla-projective-representations
-    loc: "1절, Definition 1.0.7 과 그 앞뒤 p.4, Remark 1.0.10 pp.4–5; 3.1절, Theorem 3.1.2 와 그 증명 pp.13–14"
+    loc: "1절, Definition 1.0.7 과 그 앞뒤 p.4, Remark 1.0.10 pp.4–5; 3.1절, Theorem 3.1.2 와 그 증명 pp.13–14; 3.2절, Example 3.2.4 p.16"
     checked: original
-    note: "출처는 H²(G, ℂ^×) 를 G 의 Schur multiplier 라 부른다. (1), (2), (3)은 Theorem 3.1.2 의 (1), (3), (4)에 해당한다. (4)를 출처는 순환군의 사영 표현의 스칼라를 고쳐 표현으로 만드는 방법으로 보이고, 이 항목은 순환군의 2차 코호몰로지의 계산으로 보인다."
+    note: "출처는 H²(G, ℂ^×) 를 G 의 Schur multiplier 라 부른다. (1), (2), (3)은 Theorem 3.1.2 의 (1), (3), (4)에 해당한다. (4)를 출처는 순환군의 사영 표현의 스칼라를 고쳐 표현으로 만드는 방법으로 보이고, 이 항목은 순환군의 2차 코호몰로지의 계산으로 보인다. 예시 '슈어 곱셈자가 자명하지 않은 가장 작은 군'의 슈어 곱셈자는 Example 3.2.4 의 ℤ/pℤ × ℤ/pℤ 에서 p = 2 인 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 실로우 부분군으로의 제한 (6)을 더하고 다시 확인했다. 독립 검토 없음"
 updated: 2026-12-30
