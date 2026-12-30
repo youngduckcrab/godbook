@@ -7,9 +7,7 @@ order: 89
 track: 해석
 requires: [convexity-and-linear-programming, plane-topology, multivariable-analysis, number-theory-3, riemann-integral, analysis-intro, ergodic-theory-intro, dynamical-systems-intro, linear-algebra-2, language-of-math, abstract-algebra, combinatorics-and-graphs, number-theory-intro, linear-algebra, multivariable-analysis-2, linear-algebra-3, improper-integrals, lebesgue-integration, mathematical-logic-intro, topology-2, complex-numbers, complex-analysis, polynomials-fields-and-galois, complex-analysis-3, complex-analysis-2, prime-number-theorem, hilbert-spaces-intro, topology-intro, metric-spaces-and-completeness, euclidean-geometry, series-and-power-series]
 status: in-progress
-planned_units:
-  - 자기닮음 집합의 차원
-  - 줄리아 집합과 망델브로 집합
+planned_units: []
 ---
 
 선분을 반으로 줄인 것은 $2$개를 모아야 처음 것이 되고, 정사각형을 반으로 줄인 것은 $4 = 2^2$개를 모아야 합니다. 지수 $1$과 $2$가 차원입니다. 그런데 닫힌구간 $[0, 1]$에서 가운데 삼분의 일을 빼고, 남은 두 구간에서 다시 가운데 삼분의 일을 빼는 일을 끝없이 되풀이하면, 남은 집합은 자신을 $\frac13$로 줄인 것 $2$개로 이루어집니다. $2 = 3^s$인 $s$는 $1$보다 작은 수 $\frac{\ln 2}{\ln 3}$입니다. 이 수를 이 집합의 차원이라고 불러도 될까요? 이 강의는 이런 집합을 만드는 방법과, 정수가 아닐 수 있는 차원을 재는 방법을 다룹니다.
