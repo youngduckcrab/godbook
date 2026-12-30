@@ -13,7 +13,7 @@ sources:
   - ref: allaart-kawamura-takagi
     loc: "6.3절 Theorem 6.10 (p.28)"
     checked: original
-    note: "출처는 다카기 함수의 등위집합의 상자 차원이 1/2 이하이고, 따라서 하우스도르프 차원도 1/2 이하라고 이어 적는다. (2)의 (ii)가 거기에 쓰인 부등식이다. (1)–(4)의 증명은 이 사이트의 정의로 썼다."
+    note: "출처는 타카기 함수의 등위집합의 상자 차원이 1/2 이하이고, 따라서 하우스도르프 차원도 1/2 이하라고 이어 적는다. (2)의 (ii)가 거기에 쓰인 부등식이다. (1)–(4)의 증명은 이 사이트의 정의로 썼다."
   - ref: michelucci-hausdorff-examples
     loc: "3.1절 Step 1 (p.6–7), 3.3절 Step 1 (14)–(17) (p.10)"
     checked: original
