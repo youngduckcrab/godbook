@@ -10,17 +10,21 @@ summary: 자리와 운동량을 함께 변수로 삼는 1계 연립 방정식인
 requires: [legendre-transform-in-several-variables, natural-lagrangian, open-set-in-metric-space, k-times-continuously-differentiable, rules-for-k-times-continuously-differentiable-maps, matrix, interval, vector-fields-and-forms, hessian-matrix, self-adjoint-map, jacobian-matrix, trace, realification-of-complex-matrices, equilibrium-and-stability, continuously-differentiable-maps-are-locally-lipschitz, derivative-along-solutions, star-shaped-open-set-in-rn, curl-free-vector-field, potential-of-a-vector-field, poincare-lemma, chain-rule-along-a-curve, cross-product, hamiltonian-system-in-the-plane, finite-sum-of-reals, newton-equation-of-motion, open-ball]
 sources:
   - ref: brauner-analytical-mechanics
-    loc: "3.1.1 소절, 식 (3.5), p.59; 3.1.3 소절, p.63; 문제 3.3, 3.5, pp.71–72"
+    loc: "3.1.1 소절, 식 (3.3)과 3.1.2 소절, 식 (3.5), p.59; Example 3.3, p.61; 3.1.3 소절, p.63; 3.2절, 식 (3.18), p.65; 문제 3.3, 3.5, pp.71–72"
     checked: original
-    note: "출처는 자리와 운동량의 작용의 정류점으로 해밀턴 방정식을 이끌어낸다. 이 항목은 방정식을 정의로 두고 라그랑주 방정식과 같은 해를 갖는다는 것을 (2)에서 증명한다. 자유도가 1 일 때 두 함수가 해밀턴 방정식의 오른쪽이 될 필요조건을 문제 3.3이 묻고, (5)는 자유도가 여럿일 때 충분조건까지 다룬다. 전자기장 속의 하전 입자의 해밀토니안은 문제 3.5의 것이고, (6)은 시각에 의존하지 않는 경우이다."
+    note: "출처는 자리와 운동량의 작용의 정류점으로 해밀턴 방정식을 이끌어낸다. 이 항목은 방정식을 정의로 두고 라그랑주 방정식과 같은 해를 갖는다는 것을 (2)에서 증명한다. 자유도가 1 일 때 두 함수가 해밀턴 방정식의 오른쪽이 될 필요조건을 문제 3.3이 묻고, (5)는 자유도가 여럿일 때 충분조건까지 다룬다. 전자기장 속의 하전 입자의 해밀토니안은 문제 3.5의 것이고, (6)은 시각에 의존하지 않는 경우이다. (1)의 (ii)는 식 (3.18)과 같다. 예시 '조화진동자'는 Example 3.3과 같은 대상이다."
   - ref: dunajski-integrable-systems
     loc: "1.1절, 식 (1.1.2), pp.5–6"
     checked: original
     note: "출처는 시각에도 의존하는 해밀토니안으로 방정식을 적는다. 이 항목의 '시각에 의존하는 경우'와 같다."
   - ref: cannas-symplectic-geometry
-    loc: "5.1절, Definition 5.1, p.59; 5.4절, Theorem 5.10, p.69"
+    loc: "5.1절, Definition 5.1, p.59, Definition 5.2와 그 뒤의 문단, p.60; 5.4절, Theorem 5.10, p.69"
     checked: original
-    note: "출처의 해밀턴 벡터장은 다양체 위의 심플렉틱 형식으로 정의한 것이다. (2)는 출처의 Theorem 5.10에 해당한다."
+    note: "출처의 해밀턴 벡터장은 다양체 위의 심플렉틱 형식으로 정의한 것이다. (2)는 출처의 Theorem 5.10에 해당한다. 출처는 심플렉틱 형식을 보존하는 벡터장이 축약 가능한 열린집합에서는 해밀턴 벡터장이라 하고, 전체에서는 그렇지 않은 예로 토러스의 벡터장을 든다. (5)는 별 모양인 집합에서의 같은 판정이고, 반례 '별 모양이 아닌 집합'은 토러스의 예와 같은 발상이다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "8.3절 Hamiltonian mechanics, 식 (8.43)–(8.47), pp.239–240; Theorem 8.10 앞의 문단, p.241"
+    checked: original
+    note: "출처는 해밀턴 방정식을 행렬 J 로 묶어 (8.46)으로 적고, 해를 따라 해밀토니안이 일정함을 (8.47)에서 계산하며, 해밀턴 벡터장의 발산이 0 이라고 적는다. (1)과 (3)의 내용이다. 출처는 운동량을 앞에, 자리를 뒤에 놓는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

@@ -11,13 +11,21 @@ requires: [poisson-bracket, hamiltonian-system-in-phase-space, k-times-continuou
 proof: full
 sources:
   - ref: brauner-analytical-mechanics
-    loc: "6.2.4 소절, 식 (6.44), (6.45), Example 6.11, pp.119–120; 문제 6.7, pp.122–123"
+    loc: "3.2.1 소절, p.65; 6.2.4 소절, 식 (6.44), (6.45), Example 6.11, pp.119–120; 문제 6.7, p.122과 부록의 풀이, 식 (A.155), (A.156), p.258"
     checked: original
-    note: "(1)–(3)과 (5)는 출처가 다루는 내용이다. 출처는 제일적분이 만드는 흐름이 정준변환이라는 것도 함께 적는데, 이 항목에는 넣지 않았다. 등방 진동자의 예의 보존량은 문제 6.7의 것이다."
+    note: "(1)–(3)과 (5)는 출처가 다루는 내용이다. 출처는 제일적분이 만드는 흐름이 정준변환이라는 것도 함께 적는데, 이 항목에는 넣지 않았다. 3.2.1 소절은 (5)를 좌표 하나가 해밀토니안에 나타나지 않는 경우로 적는다. 예시 '등방 진동자'의 보존량은 문제 6.7의 것이고, 보존량끼리의 괄호에서 각운동량이 나온다는 것은 풀이의 식 (A.156)에 해당한다."
   - ref: dunajski-integrable-systems
     loc: "1.1절, Definition 1.1.1과 그 뒤의 문단, pp.6–7"
     checked: original
     note: "출처는 해를 따라 일정한 함수를 제일적분이라 하고, 제일적분 둘의 괄호가 0 이 아니면 다시 제일적분이라고 적는다. 괄호가 0 이어도 상수함수이므로 이 항목의 뜻으로는 제일적분이다."
+  - ref: cannas-symplectic-geometry
+    loc: "5.5절, Proposition 5.12, p.70; 5.6절, Theorem 5.18, p.75"
+    checked: original
+    note: "Proposition 5.12는 (1)을 심플렉틱 다양체에서 진술한 것이다. 출처가 뇌터의 정리라 부르는 Theorem 5.18은 군의 작용의 모멘트 사상에 대한 것이고, (3)은 변수가 하나인 흐름에서의 같은 관계이다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "8.3절 Hamiltonian mechanics, 식 (8.50), Theorem 8.9, 식 (8.52), pp.240–241"
+    checked: original
+    note: "출처는 괄호가 0 인 것으로 제일적분을 말하고, 자리의 흐름이 라그랑지언을 보존할 때 운동량과 벡터장의 곱이 일정하다는 뇌터의 정리를 증명한다. (4)는 벡터장이 선형인 경우를, (5)는 상수인 경우를 해밀토니안 쪽에서 다룬 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

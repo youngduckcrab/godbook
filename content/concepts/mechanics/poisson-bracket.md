@@ -22,6 +22,10 @@ sources:
     loc: "5.1절, Proposition 5.3, Definition 5.4, Definition 5.5, p.60"
     checked: original
     note: "출처는 심플렉틱 다양체 위의 매끄러운 함수에서 같은 부호로 괄호를 정하고, (6)의 등식을 다양체의 리 미분으로 얻는다. 이 항목은 헤세 행렬의 대칭으로 (6)을 먼저 보이고 거기에서 (5)를 얻는다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "8.3절 Hamiltonian mechanics, 식 (8.48), (8.49), p.240; 연습문제 8.10, p.242"
+    checked: original
+    note: "출처의 괄호는 이 항목의 괄호와 부호가 반대이고, 그래서 해를 따른 변화율 (8.48)에서 해밀토니안이 앞에 놓인다. 쌍선형, 반대칭, 야코비 항등식, 곱의 규칙은 연습문제 8.10으로 둔다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

@@ -11,7 +11,7 @@ requires: [interval, standard-inner-product, norm-in-inner-product-space, cross-
 proof: full
 sources:
   - ref: brauner-analytical-mechanics
-    loc: "7.2절 Dynamics of a Rigid Body, 식 (7.10)–(7.13), pp.127–128; 7.2.2 소절 Lagrangian of a Rigid Body, 식 (7.20)–(7.24), pp.130–131; 7.2.3 소절의 식 (7.32), (7.33), pp.132–133"
+    loc: "7.2.1 소절 Kinetic Energy and Tensor of Inertia, 식 (7.10)–(7.13), p.127; 7.2.2 소절 Lagrangian of a Rigid Body, 식 (7.20)–(7.24), pp.130–131; 7.2.3 소절의 식 (7.32), (7.33), pp.132–133"
     checked: original
     note: "출처는 회전행렬의 성분을 좌표로 삼고 직교성을 라그랑주 승수로 넣은 라그랑지언에서 행렬 꼴의 운동방정식 (7.24)를 얻는다. 이 항목은 라그랑지언을 쓰지 않는다. 물체의 거리를 바꾸지 않는 속도 모두에 대하여 남는 힘이 하는 일이 0 이라는 조건을 정의로 삼고, 그것이 질량중심의 방정식과 각운동량의 방정식 둘과 같음을 보인다. 운동에너지를 각속도의 이차형식으로 적는 것은 식 (7.13)이고, 각운동량이 관성행렬과 각속도의 곱이라는 것은 출처에서는 정의 (7.32)이다. 출처의 물체는 밀도로 주어지고 이 항목의 물체는 유한 개의 질점이다."
 status: reviewed

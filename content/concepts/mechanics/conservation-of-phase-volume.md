@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 해밀턴 방정식에서 자리–운동량 공간의 부피가 보존된다는 것이 나온다고 증명 없이 적는다."
   - ref: zubelevich-integral-invariants
-    loc: "4절, 리우빌 공식, p.8; 7절, Corollary 2, 식 (23), p.13"
+    loc: "4절, 리우빌 공식, p.8; 7절 Integral Invariants of the Hamilton Equations, Corollary 2, 식 (23), p.13"
     checked: original
     note: "출처는 해밀턴계의 흐름이 심플렉틱 형식을 보존한다는 것에서 부피의 보존을 얻는다. 이 항목은 발산과 리우빌 공식으로 증명한다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "8.2절, Lemma 8.8, 식 (8.28), pp.236–237; 8.3절, Theorem 8.10, p.241"
+    checked: original
+    note: "Lemma 8.8은 유계인 열린집합의 부피가 변하는 빠르기를 발산의 적분으로 적고, 리우빌 공식과 변수 바꾸기로 증명한다. (1), (2)와 같은 길이다. Theorem 8.10은 발산이 0 이라는 것에서 얻는 (3)이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

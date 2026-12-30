@@ -10,7 +10,7 @@ summary: 질량을 가진 유한 개의 점이 원점 둘레로 도는 데 얼�
 requires: [real-number-arithmetic, order-properties-of-reals, finite-sum-of-reals, finite-sum-of-vectors, square-root-exists, standard-basis, subspace, linear-combination-and-span, matrix, matrix-vector-product, matrix-product, transpose, diagonalizable, eigenvalue-and-eigenvector, standard-inner-product, norm-in-inner-product-space, orthonormal-basis, orthogonal-matrix, self-adjoint-map, spectral-theorem, quadratic-form, positive-definite-matrix, sylvester-law-of-inertia, cross-product, rotation-about-an-axis, angular-velocity]
 sources:
   - ref: brauner-analytical-mechanics
-    loc: "7.2.1절 Kinetic Energy and Tensor of Inertia, 식 (7.13)–(7.15), Example 7.3 과 그 뒤의 문단, pp.127–128"
+    loc: "7.2.1 소절 Kinetic Energy and Tensor of Inertia, 식 (7.13)–(7.15), Example 7.3 과 그 뒤의 문단, pp.127–128"
     checked: original
     note: "출처는 밀도에 대한 적분으로 관성 텐서를 정의하고, 준정부호라는 것과 주관성모멘트, 주축을 설명한다. 이 항목은 질점 유한 개의 합으로 정의하며, 양의 정부호가 될 조건을 직선으로 적는다. 출처는 물체가 세 방향 모두로 크기를 가지면 양의 정부호라고 적는데, 원점을 지나는 한 직선에 모두 있지만 않으면 한 평면에 있는 질점들도 양의 정부호이다."
   - ref: rosu-classical-mechanics

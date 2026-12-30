@@ -11,7 +11,7 @@ requires: [standard-inner-product, norm-in-inner-product-space, standard-basis, 
 proof: full
 sources:
   - ref: rosu-classical-mechanics
-    loc: "3장 The Rigid Body, 고정점이 있는 대칭 팽이의 보존량과 유효 퍼텐셜, 식 (84)–(90), pp.50–51"
+    loc: "3.10절 Symmetrical top with a fixed point, 식 (84)–(90), pp.50–51"
     checked: original
     note: "출처의 이 대목은 보존량과 기울기의 방정식까지 적고 안정성은 논하지 않는다. (2)의 랴푸노프 함수는 출처의 보존량 (84), (85)와 에너지에 해당하는 양을 섞어 만든 것이고, (3)은 기울기의 방정식 (90)에 해당하는 식을 써서 넘어지는 운동을 찾은 것이다."
 status: reviewed

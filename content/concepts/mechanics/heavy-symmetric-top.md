@@ -11,7 +11,7 @@ requires: [standard-inner-product, norm-in-inner-product-space, cross-product, s
 proof: full
 sources:
   - ref: rosu-classical-mechanics
-    loc: "3장 The Rigid Body, 고정점이 있는 대칭 팽이의 라그랑지언과 보존량, 식 (80)–(90), pp.49–51"
+    loc: "3.10절 Symmetrical top with a fixed point, 식 (80)–(90), pp.49–51"
     checked: original
     note: "출처는 고정점을 원점으로 삼아 오일러 각으로 라그랑지언 (83)을 적고, 순환 좌표 둘의 운동량 (84), (85)와 에너지에서 기울기의 방정식을 유효 퍼텐셜 (89)로 얻는다. 이 항목은 오일러 각을 쓰지 않고 대칭축과 수직 방향을 물체에서 본 벡터로 적는다. 그래서 축이 수직인 자세에서도 방정식과 보존량이 뜻을 갖는다. 출처의 운동량 (84), (85)는 이 항목의 a 와 b 이고, 식 (87)은 (4)의 세차의 빠르기이다. (3)은 (89), (90)의 관계를 기울기의 코사인으로 적은 것이다. 출처는 적분 (90)에서 멈추므로 (5), (6)은 다루는 범위가 다르다."
 status: reviewed

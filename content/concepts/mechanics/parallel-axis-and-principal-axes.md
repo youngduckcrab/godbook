@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, finite-sum-of-real
 proof: full
 sources:
   - ref: brauner-analytical-mechanics
-    loc: "7.2.1절 Kinetic Energy and Tensor of Inertia, 식 (7.16)–(7.18)과 Example 7.4, pp.128–130"
+    loc: "7.2.1 소절 Kinetic Energy and Tensor of Inertia, 식 (7.16)–(7.18)과 Example 7.4, 7.5, pp.128–130"
     checked: original
-    note: "출처는 밀도에 대한 적분에서 일차항이 질량중심의 정의에 의해 사라진다는 것으로 식 (7.17)을 얻고, 축에 관한 식 (7.18)을 평행축(슈타이너) 정리라 한다. 이 항목은 질점 유한 개의 합으로 같은 계산을 한다. 대칭이 주축을 정한다는 것은 출처에서 공과 원기둥의 예로 설명되어 있고, 이 항목은 (4), (5)에서 질점계를 자신으로 옮기는 회전에 대하여 진술하고 증명한다."
+    note: "출처는 밀도에 대한 적분에서 일차항이 질량중심의 정의에 의해 사라진다는 것으로 식 (7.17)을 얻고, 축에 관한 식 (7.18)을 평행축(슈타이너) 정리라 한다. 이 항목은 질점 유한 개의 합으로 같은 계산을 한다. 대칭이 주축을 정한다는 것은 출처에서 공과 원기둥의 예로 설명되어 있고, 이 항목은 (4), (5)에서 질점계를 자신으로 옮기는 회전에 대하여 진술하고 증명한다. Example 7.5는 고른 막대에 수직인 축을 가운데에서 끝으로 옮길 때의 관성모멘트를 견주고, 예시 '막대 위의 두 질점'은 막대를 양 끝의 질점 둘로 바꾼 같은 발상이다."
   - ref: rosu-classical-mechanics
     loc: "3.6절 The theorem of parallel axes, 식 (34)–(38)과 뒤의 예, pp.40–41"
     checked: original
