@@ -11,13 +11,17 @@ requires: [smooth-manifold-in-rn, tangent-space-of-a-manifold, derivative-of-a-m
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "Lemma 2.7, p. 44; Lemma 2.10, p. 46"
+    loc: "Lemma 2.7, p. 44; Lemma 2.10, p. 46; Proposition 2.12 (1), p. 49"
     checked: original
-    note: "출처의 Lemma 2.7 은 미분이 점마다 전사인 사상의 역상이 m − n차원 다양체라는 것이고, 유클리드 공간의 열린집합 위의 사상에 대한 꼴이다. 접공간이 핵이라는 것은 Lemma 2.10 에 있다. 이 항목은 다양체 사이의 사상과 정칙값으로 쓰고, m = n 과 m < n, n = 0 의 경우를 따로 적는다."
+    note: "출처의 Lemma 2.7 은 미분이 점마다 전사인 사상의 역상이 m − n차원 다양체라는 것이고, 유클리드 공간의 열린집합 위의 사상에 대한 꼴이다. 접공간이 핵이라는 것은 Lemma 2.10 에 있다. 다양체 사이의 전사이고 미분이 점마다 전사인 사상에 대한 꼴은 Proposition 2.12 (1)이다. 이 항목은 미분이 전사라는 것을 역상의 점에서만 요구하는 정칙값으로 쓰고, m = n 과 m < n, n = 0 의 경우를 따로 적는다."
   - ref: allcock-shivkumar-differential-topology
     loc: "Theorem 1.2.1, p. 5"
     checked: original
     note: "미분이 전사인 점 x 의 근방에서 f⁻¹(f(x)) 가 다양체라는 정리이다. 이 항목의 (4)는 이 점마다의 꼴을 모은 것이다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "1 Definitions, E Implicitly defined curves, p.14, curves.tex:225–240"
+    checked: original
+    note: "평면의 함수의 정칙값 0 의 영점 집합이 연결이면 매끄러운 곡선이라는 것을 음함수 정리로 말하고, 조건이 필요조건은 아니라는 예로 f(x, y) = y² 을 든다. 반례 '임계값의 역상은 다양체일 수도 아닐 수도 있다'의 둘째 함수와 두 좌표를 바꾸면 같다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

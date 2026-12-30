@@ -11,9 +11,9 @@ requires: [preimage-examples, sard-theorem-examples, regular-value-of-a-smooth-m
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "9.4절 Compact 1-manifolds, Proposition 9.14 (p.188)"
+    loc: "9.4절 Compact 1-manifolds, Proposition 9.14 (p.188); Proposition 2.25 (p.63)"
     checked: original
-    note: "콤팩트 연결 1차원 다양체의 분류가 있는 곳이다. 이 항목의 두 예와 계산은 그 분류를 눈으로 확인하려고 이 사이트에서 만든 것이다."
+    note: "콤팩트 연결 1차원 다양체의 분류가 있는 곳이다. (1)의 (i), (ii)의 원과 (2)의 (i)의 호가 그 분류의 두 경우이다. 정의역에 경계가 있을 때 사상과 경계로의 제한에 모두 조건을 두는 것은 Proposition 2.25 에 있고, 반례 '경계로 제한한 사상의 정칙값도 확인해야 한다'가 그 조건을 다룬다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

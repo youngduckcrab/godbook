@@ -14,6 +14,10 @@ sources:
     loc: "p. 2"
     checked: original
     note: "출처는 연속인 사상에 대한 주장을 매끄러운 사상에 대한 주장으로 바꾸는 데 근사를 쓴다. 이 항목의 진술과 증명은 매끄러운 단위분할로 쓴 것이고, 홀사상은 F(x) 와 −F(−x) 의 평균으로 얻는다."
+  - ref: benedetti-differential-topology
+    loc: "Theorem 1.7, p. 28; Proposition 5.15, p. 108"
+    checked: original
+    note: "Theorem 1.7 은 다항식 사상이 콤팩트 집합 위의 근사의 뜻으로 C^k 사상 가운데 조밀하다는 스톤–바이어슈트라스 정리의 진술이고, 증명은 다른 문헌을 가리킨다. Proposition 5.15 는 콤팩트 다양체 사이의 C^r 사상(r ≥ 0)을 매끄러운 사상으로 근사하며, 다항식 사상으로 근사한 뒤 관 근방의 사영으로 과녁에 되돌린다. 예시 '구면으로 가는 사상으로 고치기'가 과녁이 구면일 때의 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

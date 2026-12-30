@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "임계점, 임계값, 정칙값의 정의가 있는 곳이다. 이 항목은 그 정의로 네 가지 사상의 임계점과 임계값을 계산한다."
   - ref: allcock-shivkumar-differential-topology
-    loc: "1.5절, Theorem 1.5.1 옆의 메모 (p.14)"
+    loc: "1.5절, Theorem 1.5.1 옆의 메모 (p.14); Remark 2.7.9 옆의 메모 (p.36)"
     checked: original
-    note: "상수 사상 M → ℝ 에서 임계값은 하나이고 M 의 모든 점이 임계점이라는 말이 있다. (2)가 같은 사상을 다룬다."
+    note: "상수 사상 M → ℝ 에서 임계값은 하나이고 M 의 모든 점이 임계점이라는 말이 있다. (2)가 같은 사상을 다룬다. 종수 g 인 곡면의 높이 함수의 임계점이 꼭대기 하나, 바닥 하나, 안장 2g 개라는 p. 36 의 옆의 메모는 g = 1 일 때 (4)의 (i)의 임계점 네 개와 같은 그림이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

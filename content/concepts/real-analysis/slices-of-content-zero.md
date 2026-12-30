@@ -13,7 +13,7 @@ sources:
   - ref: benedetti-differential-topology
     loc: "5.10절, 사실 (vi) (p.115)"
     checked: original
-    note: "Benedetti 는 사드의 정리 앞에 해석학에서 가져오는 사실을 증명 없이 늘어놓고, 그 (vi)에 'Fubini property'라는 이름으로 ℝ^h × ℝ^k 의 열린집합 U 의 부분집합 X 의 단면이 모두 negligible 이면 X 가 negligible 이라고 적는다. X 에 붙은 다른 조건은 없다. 이 항목은 첫째 좌표 하나로 자르는 경우(h = 1)만 다루고, X 를 콤팩트 집합으로 두며, negligible(르베그 측도 0) 대신 유한 개의 상자로 덮는 '부피가 0'을 쓴다. 증명은 이 사이트의 도구로 짠 것이다."
+    note: "Benedetti 는 사드의 정리 앞에 해석학에서 가져오는 사실을 증명 없이 적고, 그 (vi)에 'Fubini property'라는 이름으로 ℝ^h × ℝ^k 의 열린집합 U 의 부분집합 X 의 단면이 모두 negligible 이면 X 가 negligible 이라고 적는다. X 에 붙은 다른 조건은 없다. 이 항목은 첫째 좌표 하나로 자르는 경우(h = 1)만 다루고, X 를 콤팩트 집합으로 두며, negligible(르베그 측도 0) 대신 유한 개의 상자로 덮는 '부피가 0'을 쓴다. 증명은 이 사이트의 도구로 짠 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

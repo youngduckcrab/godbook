@@ -11,9 +11,9 @@ requires: [manifold-with-boundary, smooth-manifold-in-rn, smooth-map-on-a-subset
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "p. 115; Lemma 2.7, p. 44"
+    loc: "p. 115; Lemma 2.7, p. 44; Proposition 5.14, p. 107–108; 12.5 Degree, p. 218–219"
     checked: original
-    note: "출처 p. 115 에는 정칙값의 정의와 콤팩트일 때 임계값의 집합이 콤팩트라는 것이, Lemma 2.7 에는 역상의 차원이 있다. 이 항목의 (2)와 (3)은 역함수 정리와 콤팩트성으로 쓴 것이고, 정의역에 경계가 있는 경우를 함께 다룬다."
+    note: "출처 p. 115 에는 정칙값의 정의와 콤팩트일 때 임계값의 집합이 콤팩트라는 것이, Lemma 2.7 에는 역상의 차원이 있다. 이 항목의 (2)와 (3)은 역함수 정리와 콤팩트성으로 쓴 것이고, 정의역에 경계가 있는 경우를 함께 다룬다. 콤팩트 다양체 사이의 사상의 정칙값의 역상이 유한집합이라는 말은 차수의 정의(12.5절, p. 218)에 있다. 콤팩트 다양체에서 연결인 다양체로 가는 전사이고 미분이 점마다 전사인 사상이 다발이라는 Proposition 5.14 는, 차원이 같으면 역상의 개수가 일정하다는 확인 질문의 결론을 준다. 예시 '원을 k번 감는 사상'은 p. 219 에서 차수가 r 인 사상 z ↦ zʳ 로 나온다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

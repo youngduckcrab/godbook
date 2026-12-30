@@ -11,7 +11,7 @@ requires: [euclidean-metric-on-rn, k-times-continuously-differentiable, total-de
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "5.10절, Theorem 5.27, Corollary 5.28 과 'Easy special cases' (p.115), Theorem 5.29 와 그 앞뒤의 글 (p.116)"
+    loc: "5.10절, Theorem 5.27, Corollary 5.28 과 'Easy special cases' (p.115–116), Theorem 5.29 와 그 앞뒤의 글 (p.116)"
     checked: original
     note: "Benedetti 는 매끄러운 다양체 사이의 매끄러운 사상에 대해 임계점의 상이 negligible 이라고 진술하고(Theorem 5.27), 증명은 싣지 않고 다른 책을 가리킨다. 여집합이 조밀하다는 것은 Corollary 5.28 이다. 이 항목은 ℝⁿ 의 열린집합에서 ℝᵖ 로 가는 사상만 다루고, 콤팩트 부분집합마다 상이 부피 0 이라는 꼴 (1)을 앞에 둔다. 'negligible'은 르베그 측도 0 이고, 이 항목은 그 대신 상자열로 정한 'ℝᵖ 의 영집합'을 쓴다. (4)의 경우를 Benedetti 는 f 를 M × ℝ^(n−m) 의 사상으로 늘려 따로 보이고, 이 항목은 (1), (2)에서 끌어낸다. 증명은 널리 알려진 증명의 길(편도함수가 어느 차수까지 0 인지로 점을 나누는 것)을 이 사이트의 도구에 맞게 고쳐 쓴 것이다."
   - ref: allcock-shivkumar-differential-topology

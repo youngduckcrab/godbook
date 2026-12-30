@@ -11,9 +11,13 @@ requires: [smooth-map-on-a-subset, smooth-manifold-in-rn, local-parametrization-
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "Lemma 2.10, p. 46"
+    loc: "Lemma 2.10, p. 46; Theorem 1.2, p. 24; Proposition 2.12 (4), p. 49"
     checked: original
-    note: "출처는 국소 매개화와 국소 연장으로 미분을 정하고 연쇄법칙을 적는다. 이 항목은 곡선의 속도를 옮기는 식으로 정하고 연장에 무관함을 거기서 얻는다. (5)의 다양체의 역함수 정리, (6), (8)의 증명은 매개화로 ℝᵐ 의 열린집합의 정리로 옮겨 쓴 것이다."
+    note: "출처는 국소 매개화와 국소 연장으로 미분을 정하고 연쇄법칙을 적는다. 이 항목은 곡선의 속도를 옮기는 식으로 정하고 연장에 무관함을 거기서 얻는다. (5)의 다양체의 역함수 정리, (6), (8)의 증명은 매개화로 ℝᵐ 의 열린집합의 정리로 옮겨 쓴 것이다. 유클리드 공간에서의 역함수 정리는 Theorem 1.2 이고, 잠김이면서 미분이 점마다 전사인 사상이 국소 미분동형이라는 Proposition 2.12 (4)가 (5)에 해당한다."
+  - ref: allcock-shivkumar-differential-topology
+    loc: "Definition 1.4.4, p. 10"
+    checked: original
+    note: "출처는 실숫값 함수 f 의 미분을 점을 지나는 곡선 γ 에 f ∘ γ 의 미분계수를 주는 선형함수로 정한다. 이 항목의 (8)의 미분과 같은 꼴이고, (1)은 다양체로 가는 사상에 같은 식을 쓴 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

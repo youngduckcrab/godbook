@@ -11,9 +11,13 @@ requires: [smooth-map-on-a-subset, smooth-manifold-in-rn, total-derivative, rn-i
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "2.1, p. 41–43 (Lemma 2.3, Lemma 2.4); Corollary 1.3, Corollary 1.4, p. 24–25"
+    loc: "2장 첫머리의 국소 매개화의 정의, p. 41; 2.1, p. 42–43 (Lemma 2.3, Lemma 2.4); Corollary 1.3, Corollary 1.4, p. 24–25; Example 2.9, p. 44–45; Proposition 2.13, p. 49–50"
     checked: original
-    note: "출처는 Lemma 2.4 에서 전미분이 단사이고 상 위로의 위상동형사상인 사상의 상이 다양체라는 것을, Corollary 1.3 과 1.4 에서 전미분이 단사이거나 전사인 사상의 국소 꼴을 준다. 이 항목은 이것들을 펴는 미분동형과 같다는 한 정리로 묶고, m = 0 과 m = N 의 경우를 따로 적으며, 역함수 정리를 한 번만 써서 모든 k 에 통하는 열린집합을 잡는다."
+    note: "출처는 Lemma 2.4 에서 전미분이 단사이고 상 위로의 위상동형사상인 사상의 상이 다양체라는 것을, Corollary 1.3 과 1.4 에서 전미분이 단사이거나 전사인 사상의 국소 꼴을 준다. 이 항목은 이것들을 펴는 미분동형과 같다는 한 정리로 묶고, m = 0 과 m = N 의 경우를 따로 적으며, 역함수 정리를 한 번만 써서 모든 k 에 통하는 열린집합을 잡는다. 다양체가 점마다 좌표 몇 개를 변수로 하는 그래프라는 것((1)의 (iii))은 출처의 Proposition 2.13 (Monge charts) 이고, 출처는 접공간의 사영이 동형인 좌표를 골라 증명한다. (4)의 좌표 바꾸기는 p. 42 에 있다. 예시 '원을 보는 세 가지 길'은 Example 2.9 가 구면을 극사영, 그래프, 방정식으로 보는 것과 같은 발상이다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "1 Definitions, E Implicitly defined curves, p.14, curves.tex:225–240, Exercise 1.8, curves.tex:267–272"
+    checked: original
+    note: "출처는 0 이 f 의 정칙값이라는 조건이 충분조건일 뿐이라며 f(x, y) = y² 의 영점 집합이 x축이라는 예를 든다. 반례 '방정식의 전미분이 전사가 아니어도 다양체일 수 있다'와 두 좌표를 바꾸면 같은 예이다. Exercise 1.8 은 y² = x³ 이 매끄러운 곡선인지 묻고, 반례 '전미분이 0 이 되는 매개화'가 같은 집합을 다룬다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

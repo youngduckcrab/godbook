@@ -11,13 +11,13 @@ requires: [smooth-map-on-a-subset, euclidean-metric-on-rn, open-ball, heine-bore
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "1.12 Bump functions and partitions of unity, p. 35–36"
+    loc: "1.12 Bump functions and partitions of unity, p. 35–36; 5.2 Spaces of maps with compact source manifold, p. 100"
     checked: original
-    note: "출처는 같은 함수 e^{−1/x} 에서 시작해 두 개의 곱을 적분하고 나누어 범프 함수를 만들고, 콤팩트 집합의 단위분할은 범프 함수들의 합으로 나누어 만든다. 이 항목은 적분 없이 두 값의 몫으로 범프 함수를 정하고, 단위분할은 α_j = β_j(1 − β_1)…(1 − β_{j−1}) 로 만들어 합으로 나누지 않는다. 0 에서 모든 계의 도함수가 0 이라는 것을 출처는 확인하라고만 하고, 이 항목은 귀납법으로 증명한다."
+    note: "출처는 같은 함수 e^{−1/x} 에서 시작해 두 개의 곱을 적분하고 나누어 범프 함수를 만들고, 콤팩트 집합의 단위분할은 범프 함수들의 합으로 나누어 만든다. 이 항목은 적분 없이 두 값의 몫으로 범프 함수를 정하고, 단위분할은 α_j = β_j(1 − β_1)…(1 − β_{j−1}) 로 만들어 합으로 나누지 않는다. 출처는 이 함수가 매끄럽고 0 에서 모든 계의 도함수가 0 이라는 것을 확인된다고만 적고, 이 항목은 귀납법으로 증명한다. (4)의 q = 1 인 경우는 출처의 콤팩트 집합에서의 범프 함수(p. 36)와 같은 것이다. (5)와 같이 콤팩트인 다양체 위의 매끄러운 사상을 단위분할로 공간 전체까지 늘리는 것은 5.2절(p. 100)에 있다. 0 에서 모든 도함수가 0 이지만 0 의 근방에서 상수가 아니라는 말(p. 35)은 '테일러 다항식이 알아채지 못하는 함수'와 같은 내용이다."
   - ref: allcock-shivkumar-differential-topology
-    loc: "Definition 2.2.1, p. 20"
+    loc: "Definition 2.2.1 과 그 뒤의 존재 증명, p. 20"
     checked: original
-    note: "열린 덮개에 딸린 단위분할의 정의가 있다. 이 항목의 (4)는 콤팩트 집합과 유한 개의 열린집합으로 좁힌 것이다."
+    note: "열린 덮개에 딸린 단위분할의 정의가 있다. 이 항목의 (4)는 콤팩트 집합과 유한 개의 열린집합으로 좁힌 것이다. 출처의 존재 증명은 범프 함수들을 그 합으로 나눈다. e^{−1/x²} 의 테일러 전개가 영함수라는 옆의 메모는 '테일러 다항식이 알아채지 못하는 함수'와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

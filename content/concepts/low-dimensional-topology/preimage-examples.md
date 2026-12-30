@@ -11,9 +11,17 @@ requires: [smooth-manifold-in-rn, tangent-space-of-a-manifold, matrix-space-metr
 proof: full
 sources:
   - ref: allcock-shivkumar-differential-topology
-    loc: "1.2, p. 5–6"
+    loc: "Theorem 1.2.1 다음의 O(n) 문단과 옆의 메모, p. 5–6"
     checked: original
-    note: "출처는 직교군을 g 에 gᵀMg 를 주는 사상의 역상으로 보고 단위행렬에서의 미분 ε + εᵀ 가 대칭행렬 전체로 전사임을 보인 뒤, 다른 점은 군의 곱셈으로 옮긴다. 이 항목의 (1)은 같은 사상을 쓰고 모든 점에서 H = AY/2 로 직접 푼다."
+    note: "출처는 직교군을 g 에 gᵀMg 를 주는 사상의 역상으로 보고 단위행렬에서의 미분 ε + εᵀ 가 대칭행렬 전체로 전사임을 보인 뒤, 다른 점은 군의 곱셈으로 옮긴다. 이 항목의 (1)은 같은 사상을 쓰고 모든 점에서 H = AY/2 로 직접 푼다. SL_n(ℝ) 이 행렬식에 이 정리를 써서 매끄러운 다양체가 된다는 것은 옆의 메모에 언급만 있다."
+  - ref: benedetti-differential-topology
+    loc: "3.1 Stiefel manifolds, p. 69–70"
+    checked: original
+    note: "출처는 열이 정규직교인 n × k 행렬의 집합을 A 에 ᵗAA 를 주는 사상의 단위행렬의 역상으로 보아 콤팩트 다양체임을 보이고, k = n 인 경우로 직교군과 그 차원 n² − n(n + 1)/2 를 얻는다. 한 점 J 에서 B = JC/2 로 미분이 전사임을 보이고 다른 점은 직교군의 작용으로 옮긴다. (1)의 H = AY/2 는 같은 식을 모든 점에서 쓴 것이다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "8 Definitions, E Implicitly defined surfaces, 8.3 Exercise, p.78, surfaces-def.tex:113–116; F Local parametrizations, 8.9 Exercise, p.80, surfaces-def.tex:225–228; Semisolutions 8.3, p.193, sol-new.tex:1150–1162"
+    checked: original
+    note: "8.3 은 x² + y² − z² = ℓ 이 매끄러운 곡면인 ℓ 을 묻는 문제이고 예시 '쌍곡면과 원뿔'과 같은 함수를 다룬다. 풀이도 임계점이 원점뿐이라는 것에서 시작한다. 8.9 는 축과 만나지 않는 매끄러운 단순 닫힌 평면곡선의 회전면이 매끄러운 곡면임을 보이라는 문제이고, (3)의 원환면은 곡선이 원인 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

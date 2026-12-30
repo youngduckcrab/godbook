@@ -11,13 +11,17 @@ requires: [smooth-map-on-a-subset, smooth-manifold-in-rn, local-parametrization-
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "Corollary 1.3, p. 24; Lemma 2.4, Example 2.5, p. 43"
+    loc: "Corollary 1.3, p. 24–25; Lemma 2.4, Example 2.5, p. 43; 2.3, Proposition 2.12, p. 49; Lemma 5.2, p. 100–101"
     checked: original
-    note: "출처는 유클리드 공간의 열린집합에서 잠김의 국소 꼴을 Corollary 1.3 으로, 단사인 잠김이 상 위로의 위상동형사상이면 상이 다양체라는 것을 Lemma 2.4 로 준다. 이 항목의 (1), (2)는 이것을 다양체 사이의 사상으로 쓴 것이다. 단사인 잠김이 매장이 아닌 예로 출처는 Example 2.5 에서 원환면을 무리수 기울기로 감는 직선을 들고, 이 항목의 (4)는 평면 곡선을 든다."
+    note: "출처는 유클리드 공간의 열린집합에서 잠김의 국소 꼴을 Corollary 1.3 으로, 단사인 잠김이 상 위로의 위상동형사상이면 상이 다양체라는 것을 Lemma 2.4 로 준다. 다양체 사이의 사상의 잠김과 매장은 2.3절에서 정하는데, 출처의 매장은 상 위로의 미분동형인 사상이고 Proposition 2.12 (3)이 이것을 잠김이면서 상 위로의 위상동형사상인 것과 같다고 한다. 이 항목은 뒤의 것을 정의로 삼고 앞의 것을 (2)로 얻는다. 매장의 상이 다양체라는 것은 출처의 Proposition 2.12 (2)이고, 이 항목의 (3)은 출처의 Lemma 5.2 에 해당한다. 단사인 잠김이 매장이 아닌 예로 출처는 Example 2.5 에서 원환면을 무리수 기울기로 감는 직선을 들고, 이 항목의 (4)는 평면 곡선을 든다."
   - ref: allcock-shivkumar-differential-topology
     loc: "Proposition 1.3.1, p. 6; Theorem 1.4.1, p. 8"
     checked: original
     note: "Proposition 1.3.1 이 잠김의 국소 꼴이다. 출처는 콤팩트 다양체를 유클리드 공간에 매장하는 정리의 증명에서 콤팩트이면 단사인 잠김이 상 위로의 위상동형사상이라는 것을 쓴다. 이 항목의 (3)에 해당한다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "1 Definitions, B Simple curves, Exercise 1.2 (b), p.11, curves.tex:76–78; Semisolutions 1.2, p.185, sol-new.tex:18"
+    checked: original
+    note: "열린구간에서 평면으로 가는 연속인 단사로서 상이 단순곡선이 아닌 것을 찾으라는 연습문제이고, 풀이는 숫자 8 이나 9 의 꼴을 든다. (4)는 한 끝이 곡선의 다른 점에 한없이 가까워지는 같은 발상의 예이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

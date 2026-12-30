@@ -11,13 +11,13 @@ requires: [closed-one-manifold-is-a-circle, one-manifold-with-boundary-is-an-int
 proof: full
 sources:
   - ref: allcock-shivkumar-differential-topology
-    loc: "Corollary 2.3.7 의 증명, p. 23. Lemma 2.6.2 와 그 앞 문단, p. 31"
+    loc: "Corollary 2.3.7 의 증명, p. 23. Proposition 2.5.2, Lemma 2.5.3 과 옆의 메모, p. 28–29. Lemma 2.6.2 와 그 앞 문단, p. 31"
     checked: original
-    note: "출처는 분류에서 경계점이 하나뿐인 다양체는 없다는 것을 끌어내 쓰고(p. 23), 향이 있는 콤팩트 1차원 다양체의 경계의 부호의 합이 0 이라는 것을 보조정리로 적는다(p. 31). (5)가 앞의 것이고, (4)는 향을 쓰지 않고 짝끼리 값의 부호가 반대라는 가정만으로 적은 것이다. (3)의 짝은 그 가정을 적으려고 둔 것이다."
+    note: "출처는 분류에서 경계점이 하나뿐인 다양체는 없다는 것을 끌어내 쓰고(p. 23), 방향이 있는 콤팩트 1차원 다양체의 경계의 부호의 합이 0 이라는 것을 보조정리로 적는다(p. 31). (5)가 앞의 것이고, (4)는 방향을 쓰지 않고 짝끼리 값의 부호가 반대라는 가정만으로 적은 것이다. (3)의 짝은 그 가정을 적으려고 둔 것이다. 콤팩트 1차원 다양체의 경계점이 짝수 개라는 (2)는 p. 28 의 옆의 메모와 Proposition 2.5.2, Lemma 2.5.3 의 증명에서 쓰인다."
   - ref: benedetti-differential-topology
-    loc: "9.4절 Compact 1-manifolds, Proposition 9.14 (p.188)"
+    loc: "9.4절 Compact 1-manifolds, Proposition 9.14 (p.188); 16장, Theorem 16.5 뒤의 글 (p.272)"
     checked: original
-    note: "출처는 연결이라고 가정해도 된다고 적고 연결인 경우의 분류만 진술한다. (1)은 그것을 연결 성분마다 쓴 것이다."
+    note: "출처는 연결이라고 가정해도 된다고 적고 연결인 경우의 분류만 진술한다. (1)은 그것을 연결 성분마다 쓴 것이다. p.272 는 이 분류에서, 0차원 다양체가 콤팩트 다양체의 경계인 것은 정확히 점이 짝수 개일 때라는 것을 끌어낸다. 그 한쪽이 (2)이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

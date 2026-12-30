@@ -11,9 +11,9 @@ requires: [smooth-map-on-a-subset, euclidean-metric-on-rn, subspace-topology, su
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "Definition 2.1, p. 41; Lemma 2.3, p. 43"
+    loc: "Definition 2.1, p. 41; 2.1, p. 41–42; Lemma 2.3, p. 43; 2.10, p. 62"
     checked: original
-    note: "출처의 정의는 점마다 M 에서 열린 근방이 ℝᵏ 의 열린집합과 미분동형이라는 것이고, Lemma 2.3 이 둘레의 공간까지 펴는 미분동형을 준다. 이 항목은 Lemma 2.3 의 꼴을 정의로 삼는다. 그래서 m = 0 에서 ℝ⁰ 을 쓰지 않는다. 0차원 다양체가 고립점의 집합이고 콤팩트이면 유한하다는 것, 열린집합, 곱은 출처 p. 41–42 의 예이다."
+    note: "출처의 정의는 점마다 M 에서 열린 근방이 ℝᵏ 의 열린집합과 미분동형이라는 것이고, Lemma 2.3 이 둘레의 공간까지 펴는 미분동형을 준다. 이 항목은 Lemma 2.3 의 꼴을 정의로 삼는다. 그래서 m = 0 에서 ℝ⁰ 을 쓰지 않는다. 0차원 다양체가 고립점의 집합이고 콤팩트이면 유한하다는 것, 열린집합, 곱은 출처 p. 41–42 의 예이다. 다양체의 열린 부분집합이 같은 차원의 다양체라는 것((2))도 p. 42 에 있고, 공집합을 모든 차원의 다양체로 보는 약속은 p. 62 에 있다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

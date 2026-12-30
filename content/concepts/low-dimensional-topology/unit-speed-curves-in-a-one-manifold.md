@@ -13,11 +13,11 @@ sources:
   - ref: allcock-shivkumar-differential-topology
     loc: "Theorem 2.3.6, p. 23"
     checked: original
-    note: "출처는 콤팩트 연결 1차원 다양체의 분류를 모스 함수로 증명하는 줄거리만 적는다. 이 항목은 같은 분류를 단위 속력 곡선으로 증명하기 위한 준비이고, (1)–(7)의 진술과 증명은 이 사이트의 도구로 짠 것이다."
+    note: "출처는 콤팩트 연결 1차원 다양체의 분류를 모스 함수로 증명하는 줄거리만 적는다. 이 항목은 같은 분류를 단위 속력 곡선으로 증명하기 위한 준비이고, (4)–(7)의 증명은 이 사이트의 도구로 짠 것이다."
   - ref: petrunin-curves-and-surfaces
     loc: "2 Length, D Arc-length parametrization, Proposition 2.11, p.19–20, length-new.tex:216–273"
     checked: original
-    note: "출처는 매끄러운 정칙 곡선을 호의 길이로 다시 매기면 매끄러운 단위 속력 곡선이 된다고 진술한다. (2)는 이것을 국소 매개화에 쓴다."
+    note: "출처는 매끄러운 정칙 곡선을 호의 길이로 다시 매기면 매끄러운 단위 속력 곡선이 된다는 것을 역함수 정리로 증명한다. (2)는 이것을 국소 매개화에 쓴다. 출처는 이어서 호의 길이 매개화들이 부호와 더하는 상수만큼만 다르다고 적고(p.20), (3)이 그 꼴이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -14,6 +14,10 @@ sources:
     loc: "Lemma 2.10, p. 46"
     checked: original
     note: "출처는 국소 매개화 ψ 의 전미분의 상으로 접공간을 정하고 매개화에 무관함을 보인다. 이 항목은 M 안의 곡선의 속도 전체로 정하고 매개화의 상이라는 것은 (2)로 증명한다. (3)의 핵으로 쓰는 식은 출처의 같은 보조정리에 있다. (4)의 차원의 유일성은 접공간의 차원으로 증명한다. 출처는 p. 42 에서 열린집합의 차원 불변성으로 말한다."
+  - ref: allcock-shivkumar-differential-topology
+    loc: "Tangent Spaces, p. 7; Tangent Vectors, Redux 와 Definition 1.4.2, p. 9"
+    checked: original
+    note: "출처는 접공간을 차트로 정한 뒤(p. 7), 점을 지나는 매끄러운 곡선들의 동치류로 다시 정한다(p. 9). 곡선의 속도로 정하는 이 항목의 길과 같은 발상이다. 출처의 다양체는 추상 다양체이므로 두 곡선이 같은 접벡터를 준다는 것을 매끄러운 함수와의 합성의 미분계수로 말하고, 이 항목은 ℝᴺ 안의 속도 벡터를 그대로 쓴다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

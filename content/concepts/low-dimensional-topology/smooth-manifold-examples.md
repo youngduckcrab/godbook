@@ -11,9 +11,13 @@ requires: [smooth-manifold-in-rn, tangent-space-of-a-manifold, smooth-map-on-a-s
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "2.1, p. 41–42; Example 2.9, p. 44–45; Lemma 2.10, p. 46"
+    loc: "2.1, p. 41–42; Example 2.9, p. 44–45; Lemma 2.10, p. 46; Example 2.11, p. 47"
     checked: original
-    note: "출처는 구면이 다양체라는 것을 극사영, 그래프, 정칙값의 역상의 세 가지로 보인다. 이 항목의 (1)은 방정식으로 잘라 내는 길이다. 그래프, 부분공간, 곱은 출처 p. 42 의 예이고 그래프의 접공간은 Lemma 2.10 에 있다. (5)의 세 집합이 다양체가 아니라는 증명은 접공간의 차원과 곡선의 속도로 쓴 것이다."
+    note: "출처는 구면이 다양체라는 것을 극사영, 그래프, 정칙값의 역상의 세 가지로 보인다. 이 항목의 (1)은 방정식으로 잘라 내는 길이다. 그래프, 부분공간, 곱은 출처 p. 42 의 예이고 그래프의 접공간은 Lemma 2.10 에 있다. (5)의 세 집합이 다양체가 아니라는 증명은 접공간의 차원과 곡선의 속도로 쓴 것이다. (1)의 접공간의 식은 출처의 Example 2.11 에 접다발의 꼴로 있고, 확인은 독자에게 맡긴다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "1 Definitions, E Implicitly defined curves, Exercise 1.8, p.14, curves.tex:267–272; 8 Definitions, E Implicitly defined surfaces, 8.3 Exercise, p.78, surfaces-def.tex:113–116; Semisolutions 8.3, p.193, sol-new.tex:1150–1162"
+    checked: original
+    note: "Exercise 1.8 은 y² = x³ 으로 주어진 집합이 단순곡선인지, 매끄러운 곡선인지 묻는다. (5)의 (ii)와 같은 집합이다. 8.3 은 x² + y² − z² = ℓ 이 매끄러운 곡면인 ℓ 을 묻고, 풀이는 ℓ = 0 일 때의 원뿔((5)의 (iii))이 원점의 근방에서 어느 좌표로도 그래프가 아니라는 것으로 답한다. 이 항목은 원점의 접공간으로 보인다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

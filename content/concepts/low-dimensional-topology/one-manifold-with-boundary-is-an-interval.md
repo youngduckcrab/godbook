@@ -17,7 +17,11 @@ sources:
   - ref: allcock-shivkumar-differential-topology
     loc: "Theorem 2.3.6, p. 23"
     checked: original
-    note: "출처는 경계가 있을 수도 있는 콤팩트 연결 매끄러운 다양체가 S¹ 이나 [0, 1] 과 미분동형이라고 적고(차원이 1 이라는 말은 진술에 빠져 있다), 모스 함수로 하는 증명의 줄거리만 둔다."
+    note: "출처는 경계가 있을 수도 있는 콤팩트 연결 매끄러운 다양체가 S¹ 이나 [0, 1] 과 미분동형이라고 적는다. 진술은 차원을 밝히지 않지만 모스 함수로 하는 증명의 줄거리는 1차원인 경우의 것이다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "1 Definitions, B Simple curves, Definition 1.1 과 그 뒤 문단, p.11, curves.tex:49–62; D Smooth curves, Exercise 1.5, p.13, curves.tex:177–194"
+    checked: original
+    note: "거리공간의 연결 부분집합으로서 점마다 구간과 위상동형인 근방을 갖는 것은 구간이나 원과 위상동형이라고 진술하고, 증명은 Gale 의 글을 가리킨다. Exercise 1.5 는 두 반직선이 직각으로 만나는 곡선이 매끄러운 매개화를 갖지만 정칙인 것은 갖지 않음을 보이라는 문제이고, 반례 '꺾인 길은 다양체가 아니다'와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

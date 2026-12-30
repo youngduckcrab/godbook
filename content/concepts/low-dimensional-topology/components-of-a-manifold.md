@@ -11,9 +11,9 @@ requires: [manifold-with-boundary, connected-component, path-component, subspace
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "Lemma 2.2, p. 42–43"
+    loc: "Lemma 2.2, p. 42–43; 2장 첫머리, p. 41; Remark 2.20, p. 61"
     checked: original
-    note: "출처는 다양체가 연결인 것과 경로연결인 것이 같고 성분이 같은 차원의 다양체라고 적는다. 이 항목은 경계가 있는 경우까지 쓰고, 콤팩트일 때와 0차원일 때를 더한다."
+    note: "출처는 다양체가 연결인 것과 경로연결인 것이 같고 성분이 같은 차원의 다양체라고 적는다. 이 항목은 경계가 있는 경우까지 쓰고, 콤팩트일 때와 0차원일 때를 함께 적는다. 0차원 다양체가 고립점의 집합이고 콤팩트이면 유한하다는 것은 p. 41 에, 연결인 0차원 다양체가 한 점이라는 것은 p. 61 에 있다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

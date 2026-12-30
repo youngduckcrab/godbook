@@ -14,6 +14,14 @@ sources:
     loc: "Corollary 2.3.7–2.3.9, p. 23"
     checked: original
     note: "세 따름정리가 (1), (2), (3)에 대응하고 증명의 줄기도 같다. 출처의 2.3.7 은 경계가 공집합이 아니라는 가정을 적지 않는다. (2)에서 출처는 f(x) 에서 x 로 가는 반직선이 경계와 만나는 점을 잡고 매끄러움은 분명하다고 적으며, 이 항목은 그 점을 식으로 적어 매끄러움을 확인한다. (3)에서 출처는 바이어슈트라스 정리로 다항식 근사를 잡고 상을 줄이는 줄거리만 적고, 이 항목은 매끄러운 근사와 1 + ε 으로 나누기로 자세히 적는다."
+  - ref: benedetti-differential-topology
+    loc: "10.5절, Proposition 10.8 (p.197); 12.1절, Theorem 12.1 (p.215)"
+    checked: original
+    note: "Proposition 10.8 은 콤팩트 연결 다양체 X 를 경계로 하는 W 에서 X 로 가는, X 위에서 항등사상인 매끄러운 사상이 없다는 것을 보인다. 한 점의 역상이 1차원 다양체이고 그 끈의 다른 끝이 갈 곳이 없다는 증명은 (1)과 같은 발상이고, 출처는 정칙값을 고르는 대신 횡단성 정리로 사상을 고친다. Theorem 12.1 은 (3)과 같은 진술이고, f(x) 에서 x 를 지나는 반직선으로 구면으로 가는 사상을 만들어 Proposition 10.8 에 어긋남을 보인다."
+  - ref: carbery-brouwer-borsuk-ulam
+    loc: "1. Brouwer fixed point theorem, p. 1"
+    checked: original
+    note: "브라우어 고정점 정리를 f(x) 에서 x 를 지나 구면에 닿는 점을 잡아 수축사상이 없다는 것으로 바꾸는 길은 (2)와 같다. 출처는 수축사상이 없다는 것을 스토크스 정리로 보이고, 이 항목은 1차원 역상의 경계점을 센다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

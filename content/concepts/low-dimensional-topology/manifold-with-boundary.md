@@ -11,9 +11,9 @@ requires: [smooth-map-on-a-subset, smooth-manifold-in-rn, regular-value-of-a-smo
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "Definition 2.21, Lemma 2.22, Lemma 2.23, p. 61–62"
+    loc: "Definition 2.21, Lemma 2.22, Lemma 2.23, p. 61; 2.10, p. 62; Lemma 2.26, Example 2.27, p. 64–65"
     checked: original
-    note: "출처는 반쪽 공간 {x_m ≥ 0} 의 열린집합과 미분동형인 근방으로 정하고, 경계가 근방에 무관하고 m − 1차원 다양체라는 것을 Lemma 2.23 에, 미분이 전사인 함수의 {f ≥ 0} 이 경계가 있는 다양체라는 것을 Lemma 2.22 에 둔다. 이 항목은 첫째 좌표를 쓰고 둘레의 공간까지 펴는 미분동형으로 정한다. 경계점이 펴기에 무관하다는 (1)의 증명은 출발 속도로 한다."
+    note: "출처는 반쪽 공간 {x_m ≥ 0} 의 열린집합과 미분동형인 근방으로 정하고, 경계가 근방에 무관하고 m − 1차원 다양체라는 것을 Lemma 2.23 에, 미분이 전사인 함수의 {f ≥ 0} 이 경계가 있는 다양체라는 것을 Lemma 2.22 에 둔다. 이 항목은 첫째 좌표를 쓰고 둘레의 공간까지 펴는 미분동형으로 정한다. 경계점이 펴기에 무관하다는 (1)의 증명은 출발 속도로 한다. 경계가 없는 다양체와의 곱((9)의 (iv))은 Lemma 2.26 이고, 두 구간의 곱인 정사각형이 꼭짓점에서 경계가 있는 다양체가 아니라는 Example 2.27 은 반례 '정사각형의 꼭짓점'과 같은 예이다. 바깥쪽 법벡터는 경계의 방향을 정하는 데 쓰인다(p. 62)."
   - ref: allcock-shivkumar-differential-topology
     loc: "2.3, p. 21–22 (Example 2.3.1, Example 2.3.2, Proposition 2.3.3)"
     checked: original
