@@ -11,9 +11,9 @@ requires: [ring, left-module, modules-vector-spaces-and-abelian-groups, module-h
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 1.13, p.8"
+    loc: "Definition 1.13 과 그 아래의 설명, p.8; Problem 1.22, p.10; Problem 1.25 (b), p.11"
     checked: original
-    note: "출처는 대수의 두 표현 사이의 준동형을 작용과 교환되는 선형사상으로 정의하고 그 공간을 Hom_A(V_1, V_2) 로 쓴다. (8)의 (ii)에 의해 이 항목의 ModHom_R 과 같다. 출처는 체 위의 대수에서 쓰고, 이 항목은 단위원을 갖는 환에서 쓴다."
+    note: "출처는 대수의 두 표현 사이의 준동형을 작용과 교환되는 선형사상으로 정의하고 그 공간을 Hom_A(V_1, V_2) 로 쓴다. (8)의 (ii)에 의해 이 항목의 ModHom_R 과 같다. 출처는 체 위의 대수에서 쓰고, 이 항목은 단위원을 갖는 환에서 쓴다. 정의 아래에는 동형인 준동형의 역함수도 준동형이라는 것이 적혀 있으며 (1)의 (ii)에 들어 있다. Problem 1.25 의 (b)는 한 원소로 생성되는 표현이 왼쪽 아이디얼 I 에 대한 A/I 와 동형인 표현이라는 것이고 (6)의 (ii)이다. Problem 1.22 의 End_A(A) = A^op 는 (6)의 (i)에서 M = R 인 경우이며, 확인 질문 '$R$의 원소 $a$를 왼쪽에서 곱하는 함수 $R \\to R$은 언제 $R$-준동형인가?'도 이 사실을 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

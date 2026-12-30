@@ -10,13 +10,17 @@ summary: 자신 위의 왼쪽 가군으로 보았을 때 반단순가군인 환�
 requires: [ring, left-module, homomorphism-of-left-modules, direct-sum-of-left-modules, composition-series-of-a-left-module, simple-left-module, semisimple-module, isotypic-components, center-and-opposite-ring, direct-product-of-rings, division-ring, matrix-ring-over-a-ring]
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 2.15, Proposition 2.16, p.27"
+    loc: "Example 2.14 의 2, Definition 2.15, Proposition 2.16, p.27"
     checked: original
-    note: "출처는 유한차원 대수에서 근기가 0 인 것을 반단순이라 하고, 이것이 자신의 표현으로서 기약 표현의 직합인 것, 모든 유한차원 표현이 기약 표현의 직합인 것과 같음을 증명한다. 이 항목은 단위원을 갖는 환에서 왼쪽 가군 R 이 반단순가군이라는 조건을 정의로 삼는다."
+    note: "출처는 유한차원 대수에서 근기가 0 인 것을 반단순이라 하고, 이것이 자신의 표현으로서 기약 표현의 직합인 것, 모든 유한차원 표현이 기약 표현의 직합인 것과 같음을 증명한다. 이 항목은 단위원을 갖는 환에서 왼쪽 가군 R 이 반단순가군이라는 조건을 정의로 삼는다. 반례 '반단순환의 부분환은 반단순환이 아닐 수 있다'의 위삼각행렬의 환은 Example 2.14 의 2 에서 크기가 2 인 경우이고, 출처는 그 근기를 구한다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/SimpleModule/Basic.lean:75, :428, :449, :462, :470"
     checked: original
     note: "반단순환의 정의, 그 위의 모든 가군이 반단순가군이라는 것, 두 반단순환의 직곱, 전사 환 준동형의 상, 왼쪽 아이디얼이 멱등원으로 생성된다는 것이다. (1)과 (3)에 해당한다. 출처는 영환도 반단순환으로 본다."
+  - ref: bresar-wedderburn-artin
+    loc: "2.5절의 극소 왼쪽 아이디얼의 정의, Example 2.11, p.4; Example 2.13, p.5"
+    checked: original
+    note: "출처의 극소 왼쪽 아이디얼의 정의가 이 항목의 것과 같다. 반례 '정역은 반단순환이 아닐 수 있다'는 Example 2.13 과 같은 대상이고, 2nZ 가 nZ 보다 작다는 까닭도 같다. 반례 '반단순환의 부분환은 반단순환이 아닐 수 있다'에서 행렬환을 나누는 두 왼쪽 아이디얼은 Example 2.11 의 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,17 @@ requires: [ring, simple-ring, semisimple-ring, artin-wedderburn-theorem, uniquen
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Proposition 2.16, p.27"
+    loc: "Example 2.14 의 2, Proposition 2.16, p.27; Theorem 3.8 아래의 Exercise, p.38"
     checked: original
-    note: "출처는 대수적으로 닫힌 체 위의 유한차원 대수에서 반단순인 것과 차원의 제곱의 합이 대수의 차원과 같은 것이 서로 같음을 근기를 써서 증명한다. (4)의 (ii)에 해당하고, 이 항목은 근기 대신 번사이드 정리의 전사 준동형을 써서 증명한다."
+    note: "출처는 대수적으로 닫힌 체 위의 유한차원 대수에서 반단순인 것과 차원의 제곱의 합이 대수의 차원과 같은 것이 서로 같음을 근기를 써서 증명한다. (4)의 (ii)에 해당하고, 이 항목은 근기 대신 번사이드 정리의 전사 준동형을 써서 증명한다. p.38 의 Exercise 는 복소 군대수에서 기약 표현 하나에는 항등으로, 나머지에는 0 으로 작용하는 서로 직교하는 멱등원을 만들게 한다. (2)의 c_i 와 같은 구실을 하는 원소이다. 확인 질문 '위삼각 $2 \\times 2$ 행렬의 대수는 (4)의 (ii)로 보면 반단순환인가?'의 대수와 단순가군은 Example 2.14 의 2 에서 크기가 2 인 경우이다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/SimpleModule/WedderburnArtin.lean:225"
     checked: original
     note: "반단순환이 나눗셈환 위의 행렬환의 직곱과 동형이라는 것이다. 이 항목은 이 분해에서 양쪽 아이디얼과 중심을 읽는다."
+  - ref: stacks-project-brauer
+    loc: "Tag 074A, brauer.tex:192–206; Tag 074D (3), brauer.tex:259–278"
+    checked: original
+    note: "출처는 유한차원 단순 대수의 중심이 바탕 체의 유한 확대체라는 것과 행렬환의 중심이 성분의 환의 중심이라는 것을 적는다. (2)의 (i)에서 인자 하나의 중심에 관한 부분이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

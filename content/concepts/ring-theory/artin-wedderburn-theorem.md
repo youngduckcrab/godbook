@@ -11,9 +11,9 @@ requires: [ring, semisimple-ring, matrix-rings-over-division-rings, isotypic-com
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Proposition 2.16, p.27"
+    loc: "Example 2.14 의 1, Proposition 2.16, p.27"
     checked: original
-    note: "출처는 대수적으로 닫힌 체 위의 유한차원 대수에서 자신의 표현이 기약 표현의 직합이면 행렬대수의 직합과 동형이라는 것을 A 의 자기준동형환이 반대환이라는 것으로 증명한다. (1)과 (2)의 증명은 그 줄거리를 단위원을 갖는 환에서 쓴 것이고, 자기준동형환이 체가 아니라 나눗셈환이므로 반대환을 취한 것이 남는다."
+    note: "출처는 대수적으로 닫힌 체 위의 유한차원 대수에서 자신의 표현이 기약 표현의 직합이면 행렬대수의 직합과 동형이라는 것을 A 의 자기준동형환이 반대환이라는 것으로 증명한다. (1)과 (2)의 증명은 그 줄거리를 단위원을 갖는 환에서 쓴 것이고, 자기준동형환이 체가 아니라 나눗셈환이므로 반대환을 취한 것이 남는다. 반례 '유한차원 대수가 행렬환의 직곱이 아닐 수 있다'의 대수는 Example 2.14 의 1 에서 n = 2 인 k[x]/(x²) 과 동형이다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/SimpleModule/WedderburnArtin.lean:203, :225, :247"
     checked: original
@@ -22,6 +22,18 @@ sources:
     loc: "Theorem 1.1, p.1; Theorem 3.1, p.7"
     checked: original
     note: "출처는 단순 왼쪽 아르틴 환의 경우를 가군을 쓰지 않고 서로 직교하는 멱등원을 하나씩 찾아 증명한다. 이 항목의 증명과 다른 증명이다."
+  - ref: stacks-project-brauer
+    loc: "Tag 0747, theorem-wedderburn, brauer.tex:140–159"
+    checked: original
+    note: "출처는 체 위의 유한차원 단순 대수가 나눗셈환 위의 행렬대수라는 것을, 단순 부분가군 M 을 잡고 A 가 M 의 이중 자기준동형환이라는 보조정리(Tag 0745)를 써서 증명한다. (1)에서 인자가 하나인 경우이고 증명은 다르다."
+  - ref: coquand-lombardi-neuwirth-central-simple-algebras
+    loc: "Theorem 2.3, p.6"
+    checked: original
+    note: "출처는 유한차원 단순 대수에 0 이 아닌 가역이 아닌 원소가 있으면 크기가 2 이상인 행렬대수라는 것을 멱등원을 잘게 나누어 증명하고, 되풀이하여 나눗셈대수 위의 행렬대수를 얻는다. (1)에서 인자가 하나인 경우의 다른 증명이다."
+  - ref: bresar-shulman-frobenius-theorem
+    loc: "Theorem 3.1 의 증명에 나오는 (iv)에서 (i)로 가는 부분, p.4"
+    checked: original
+    note: "출처는 유한차원 실 반단순 대수가 실수, 복소수, 사원수 위의 행렬대수의 직곱이라는 것을 다른 책을 인용하여 쓴다. 예시 '실수 위의 $4$차원 반단순 대수'의 대수들이 이런 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

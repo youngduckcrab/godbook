@@ -11,13 +11,21 @@ requires: [ring, center-and-opposite-ring, division-ring, matrix-ring-over-a-rin
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "2.5절, Theorem 2.12, p.26"
+    loc: "2.5절, Theorem 2.12, p.26; 7.2절, Proposition 7.3, p.106–107"
     checked: original
-    note: "유한차원 대수를 근기로 나눈 몫이 기약 표현의 자기준동형 대수의 직합이라는 정리이다. (3)은 이것을 왼쪽 유한 길이인 환으로 넓힌 꼴이고, 여기서는 아르틴–웨더번 정리에서 얻는다."
+    note: "유한차원 대수를 근기로 나눈 몫이 기약 표현의 자기준동형 대수의 직합이라는 정리이다. (3)은 이것을 왼쪽 유한 길이인 환으로 넓힌 꼴이고, 여기서는 아르틴–웨더번 정리에서 얻는다. Proposition 7.3 은 멱영 아이디얼에 대한 몫환의 멱등원이 올라간다는 것과, 올린 것이 1 + I 의 원소에 의한 켤레를 빼면 하나라는 것이다. 앞부분이 (4)이다. 출처는 I² = 0 인 경우를 먼저 풀고 귀납하며, 이 항목은 식 하나를 되풀이한다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/Artinian/Module.lean:644"
     checked: original
-    note: "근기가 멱영이고 근기로 나눈 몫환이 반단순환이라는 성질이다. (1)–(4)의 바탕이 된다. (4)의 증명은 다항식 3a² − 2a³ 을 되풀이해 쓰는 계산이고 이 항목에서 쓴 것이다."
+    note: "근기가 멱영이고 근기로 나눈 몫환이 반단순환이라는 성질이다. (1)–(3)의 바탕이 되고, (4)를 근기에 쓸 수 있게 한다."
+  - ref: bresar-shulman-frobenius-theorem
+    loc: "4절 앞부분, p.6; Example 4.10, p.10"
+    checked: original
+    note: "Example 4.10 은 b 를 3b² − 2b³ 으로 바꾸면 b² − b 가 그 제곱의 배수로 바뀐다는 계산을 되풀이하여 멱등원을 올린다. (4)의 증명과 같은 식이고 같은 논법이다. 출처는 모든 원소가 멱영인 아이디얼에서 말한다. 4절 앞부분에는 다항식환을 X² − X 로 나눈 몫의 멱등원 X + I 가 올라가지 않는다는 예가 있으며, 반례 '멱영이 아닌 아이디얼에서는 멱등원이 올라가지 않을 수 있다'와 같은 발상이다."
+  - ref: coquand-lombardi-neuwirth-central-simple-algebras
+    loc: "Lemma 1.3, p.5"
+    checked: original
+    note: "유한차원 대수에서 오른쪽 역원을 갖는 원소가 가역이라는 것을 곱하는 사상의 단사와 전사로 증명한다. (5)는 차원 대신 길이를 세는 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

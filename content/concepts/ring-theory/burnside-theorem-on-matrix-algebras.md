@@ -11,9 +11,9 @@ requires: [left-module, direct-sum-of-left-modules, endomorphism-ring-of-a-left-
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Theorem 2.5, p.24; Theorem 2.12, Corollary 2.13, p.26"
+    loc: "Corollary 1.17 아래의 Remark, p.9; Theorem 2.5, p.24; Theorem 2.12, Corollary 2.13, p.26; Example 2.14 의 2, p.27"
     checked: original
-    note: "출처는 대수적으로 닫힌 체 위의 유한차원 기약 표현 하나와 서로 동형이 아닌 여러 개에서 대수가 선형사상 전체로 전사라는 것을 증명하고, 차원의 제곱의 합이 대수의 차원 이하라는 것을 이끌어 낸다. 출처는 표현의 직합의 부분표현의 꼴을 써서 증명하고, (1)과 (2)의 (i)은 자기준동형환을 셈한 다음 밀도 정리의 (3)을 써서 증명한다."
+    note: "출처는 대수적으로 닫힌 체 위의 유한차원 기약 표현 하나와 서로 동형이 아닌 여러 개에서 대수가 선형사상 전체로 전사라는 것을 증명하고, 차원의 제곱의 합이 대수의 차원 이하라는 것을 이끌어 낸다. 출처는 표현의 직합의 부분표현의 꼴을 써서 증명하고, (1)과 (2)의 (i)은 자기준동형환을 셈한 다음 밀도 정리의 (3)을 써서 증명한다. (4)의 대수가 작용하는 평면은 Remark 의 실수체 위의 복소수와 같은 대상이다. 예시 '위삼각행렬의 대수'는 Example 2.14 의 2 에서 크기가 2 인 경우이다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/SimpleModule/Basic.lean:576"
     checked: original

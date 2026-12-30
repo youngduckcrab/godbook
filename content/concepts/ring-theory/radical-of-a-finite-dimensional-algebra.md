@@ -11,9 +11,13 @@ requires: [field, center-and-opposite-ring, division-ring, matrix-ring-over-a-ri
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "2.5절, Definition 2.9, Proposition 2.10, 2.11, Theorem 2.12, Corollary 2.13, p.26; Definition 2.15, Proposition 2.16, p.27"
+    loc: "2.5절, Definition 2.9, Proposition 2.10, 2.11, Theorem 2.12, Corollary 2.13, p.26; Example 2.14 의 2, Definition 2.15, Proposition 2.16, p.27"
     checked: original
-    note: "출처는 모든 기약 표현에 0 으로 작용하는 원소의 집합으로 근기를 정의하고, 그것이 가장 큰 멱영 아이디얼이라는 것, 근기로 나눈 몫의 구조, 차원의 제곱의 합에 관한 부등식, 반단순이라는 조건의 여러 꼴을 증명한다. (1)–(4)에 해당한다. 출처는 바탕 체를 대수적으로 닫힌 체로 두고, 이 항목은 (4) 말고는 임의의 체에서 진술한다. (1)의 J 의 거듭제곱의 차원이 하나씩 줄어든다는 논증은 나카야마 보조정리로 쓴 것이고, 출처는 정칙 표현의 조성열을 쓴다."
+    note: "출처는 모든 기약 표현에 0 으로 작용하는 원소의 집합으로 근기를 정의하고, 그것이 가장 큰 멱영 아이디얼이라는 것, 근기로 나눈 몫의 구조, 차원의 제곱의 합에 관한 부등식, 반단순이라는 조건의 여러 꼴을 증명한다. (1)–(4)에 해당한다. 출처는 바탕 체를 대수적으로 닫힌 체로 두고, 이 항목은 (4) 말고는 임의의 체에서 진술한다. (1)의 J 의 거듭제곱의 차원이 하나 이상씩 줄어든다는 논증은 나카야마 보조정리로 쓴 것이고, 출처는 정칙 표현의 조성열을 쓴다. 예시 '$2 \\times 2$ 위삼각행렬의 대수'는 Example 2.14 의 2 에서 크기가 2 인 경우이다."
+  - ref: bresar-shulman-frobenius-theorem
+    loc: "3절 앞부분의 기호, p.3"
+    checked: original
+    note: "출처는 유한차원 대수의 근기를 하나뿐인 극대 멱영 아이디얼로 설명한다. (1)의 (ii)의 마지막 문장에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

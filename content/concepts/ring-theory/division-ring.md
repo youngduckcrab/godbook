@@ -10,17 +10,21 @@ summary: 0 이 아닌 모든 원소가 가역원인 환을 나눗셈환이라 �
 requires: [ring, field, center-and-opposite-ring, quaternion, ring-homomorphism, tensor-algebra, linear-maps-over-a-field, basis-extension-over-a-field, degree-of-a-polynomial]
 sources:
   - ref: bresar-wedderburn-artin
-    loc: "2절 앞부분의 역원과 나눗셈환의 정의, p.1–2; Example 2.1 (a), p.2; Remark 2.2, p.2"
+    loc: "2절 앞부분의 역원과 나눗셈환의 정의, p.1–2; Examples 2.1 (a), (b), p.2; Remark 2.2, p.2–3; Lemma 2.12 의 증명, p.5"
     checked: original
-    note: "출처는 왼쪽 역원과 오른쪽 역원이 모두 있으면 같다는 것을 적고, 사원수를 가환이 아닌 나눗셈환의 예로 든다. Example 2.1 (a)는 나눗셈환의 왼쪽 아이디얼이 자명한 것뿐이라는 것이고, Remark 2.2 는 왼쪽 역원이 없는 a 가 R 과 다른 왼쪽 아이디얼 Ra 를 준다는 것이다. (6)은 이 둘을 합친 것이다."
+    note: "출처는 왼쪽 역원과 오른쪽 역원이 모두 있으면 같다는 것을 적고, 사원수를 가환이 아닌 나눗셈환의 예로 든다. Examples 2.1 (a)는 나눗셈환의 왼쪽 아이디얼이 자명한 것뿐이라는 것이고, Remark 2.2 는 왼쪽 역원이 없는 a 가 R 과 다른 왼쪽 아이디얼 Ra 를 주고, 그래서 0 이 아닌 진왼쪽 아이디얼이 없는 환은 나눗셈환뿐이라는 것이다. (6)이 이 두 가지이다. Lemma 2.12 의 증명은 환 eRe 의 0 이 아닌 원소마다 왼쪽 역원이 있다는 것에서 모두 가역원임을 이끌어 내며, (2)의 (ii)와 같은 논법이다. 반례 '양쪽 아이디얼이 둘뿐이어도 나눗셈환이 아닐 수 있다'의 환은 Examples 2.1 (b)의 행렬환이고, 행렬단위를 양쪽에 곱하는 계산도 같다."
   - ref: stacks-project-brauer
-    loc: "Noncommutative algebras 절의 정의 definition-skew-field, brauer.tex:48–53"
+    loc: "Noncommutative algebras 절의 정의 definition-skew-field, brauer.tex:45–50"
     checked: original
     note: "출처는 같은 대상을 'skew field' 라 부르고 1 ≠ 0 을 정의에 적는다."
   - ref: bresar-shulman-frobenius-theorem
     loc: "1절 끝의 약속과 2절 앞부분, p.2"
     checked: original
     note: "출처는 1 을 갖는 결합 대수를 다루고, 2절에서 범위를 실수체 위의 유한차원 대수로 좁히며, 사원수 대수를 4차원 실 나눗셈대수로 든다. (5)가 이것이다. (4)는 아무 체 위의 유한차원 대수에서 증명한다."
+  - ref: coquand-lombardi-neuwirth-central-simple-algebras
+    loc: "Lemma 1.3, p.5"
+    checked: original
+    note: "출처는 유한차원 대수에서 왼쪽 정칙인 것, 오른쪽 역원을 갖는 것, 가역인 것이 서로 같다는 것을 원소를 곱하는 선형사상의 단사와 전사로 증명한다. (4)와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

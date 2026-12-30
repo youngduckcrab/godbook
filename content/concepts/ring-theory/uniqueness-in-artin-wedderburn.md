@@ -18,6 +18,14 @@ sources:
     loc: "Theorem 2.6, p.24–25"
     checked: original
     note: "출처는 체 위의 행렬대수의 직합의 기약 표현이 열벡터의 공간뿐이라는 것을 증명한다. (1)은 그것을 나눗셈환 위의 행렬환의 직곱에서 말하고, 직곱 위의 단순가군과 나눗셈환 위의 행렬환의 단순가군을 합쳐 증명한다."
+  - ref: stacks-project-brauer
+    loc: "Tag 074K, lemma-similar 의 증명, brauer.tex:390–414"
+    checked: original
+    note: "출처는 중심 나눗셈대수 위의 두 행렬대수가 동형이면 단순가군의 자기준동형환이 같으므로 나눗셈대수가 동형이라고 증명한다. (2)에서 인자가 하나인 경우이고, 자기준동형환으로 나눗셈환을 되찾는 방법이 같다."
+  - ref: coquand-lombardi-neuwirth-central-simple-algebras
+    loc: "Basic examples, p.4"
+    checked: original
+    note: "반례 '성분의 환이 나눗셈환이 아니면 크기가 정해지지 않을 수 있다'의 동형은 출처가 적는 행렬의 행렬에 관한 동형에서 두 크기가 모두 2 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

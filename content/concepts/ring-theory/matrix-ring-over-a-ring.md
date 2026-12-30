@@ -10,9 +10,9 @@ summary: 성분이 가환이 아닌 환에 속하는 정사각행렬의 환을 �
 requires: [ring, finite-sums-in-a-ring, center-and-opposite-ring, cartesian-product, matrix-over-a-ring, matrix-product-over-a-ring, rearranging-finite-sums-in-a-ring, finite-preimages-lemma, quotient-ring, first-isomorphism-theorem-for-rings, division-theorem, direct-product-of-rings, division-ring]
 sources:
   - ref: bresar-wedderburn-artin
-    loc: "Examples 2.1 (b), p.2; 2.6절의 행렬단위의 정의와 Lemma 2.17, p.5–6"
+    loc: "Examples 2.1 (b), p.2; Example 2.4, p.3; Example 2.11, p.4; 2.6절의 행렬단위의 정의와 Lemma 2.17, p.5–6"
     checked: original
-    note: "Examples 2.1 (b)의 식 E_ij A E_kl = a_jk E_il 이 (2)의 (ii)와 (4)의 바탕이다. Lemma 2.17 은 행렬단위 e_ij 를 갖는 환이 e_11 R e_11 위의 행렬환과 동형이라는 것이다. (7)은 행렬단위의 중심화 위의 행렬환으로도 적는다."
+    note: "Examples 2.1 (b)의 식 E_ij A E_kl = a_jk E_il 이 (2)의 (ii)와 (4)의 바탕이다. Lemma 2.17 은 행렬단위 e_ij 를 갖는 환이 e_11 R e_11 위의 행렬환과 동형이라는 것이다. (7)은 행렬단위의 중심화 위의 행렬환으로도 적는다. Example 2.4 는 체 위의 행렬환의 차원이 n² 이라는 것이고 (8)에 해당한다. 반례 '왼쪽 아이디얼에는 (4)의 (ii)가 성립하지 않을 수 있다'의 왼쪽 아이디얼은 Example 2.11 의 것과 같은 대상이다."
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
     loc: "Lemma 1.1, p.3; Basic examples, p.4"
     checked: original
@@ -21,6 +21,14 @@ sources:
     loc: "Mathlib/LinearAlgebra/Matrix/Ideal.lean:274, 324, 346; Mathlib/Algebra/Central/Matrix.lean:20"
     checked: original
     note: "Ideal.lean 은 양쪽 아이디얼과 행렬환의 양쪽 아이디얼 사이의 순서를 보존하는 전단사를 주고, Central/Matrix.lean 은 행렬 대수의 중심을 다룬다. (4)의 (ii), (3)과 견주었다."
+  - ref: stacks-project-brauer
+    loc: "Tag 074D, lemma-matrix-algebras, brauer.tex:259–278"
+    checked: original
+    note: "출처는 가환이 아닐 수 있는 환 R 위의 행렬환에서 양쪽 아이디얼이 R 의 양쪽 아이디얼에서 나온다는 것과 중심이 R 의 중심과 같다는 것을 적는다. (4)의 (ii)와 (3)에 해당한다. 중심에 관한 것은 증명을 적지 않고 분명하다고만 한다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "Theorem 2.6 의 증명, p.24"
+    checked: original
+    note: "출처는 체 위의 행렬대수가 전치로 자신의 반대 대수와 동형이라는 것을 (BC)^T = C^T B^T 로 보인다. (5)에서 성분의 환이 체인 경우이고, 확인 질문 '$R$이 가환환이면 (5)는 무엇을 말하는가?'와 같은 내용이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

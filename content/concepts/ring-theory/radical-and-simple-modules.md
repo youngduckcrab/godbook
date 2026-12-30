@@ -13,11 +13,15 @@ sources:
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/Jacobson/Radical.lean:133, :141, :197, :206; Mathlib/RingTheory/Jacobson/Semiprimary.lean:36, :44"
     checked: original
-    note: "근기와 극대 왼쪽 아이디얼의 관계, 나카야마 보조정리, 반단순환의 근기가 0 이라는 것, 근기가 반단순가군을 소멸시킨다는 것이다. 출처는 근기를 극대 왼쪽 아이디얼의 교집합으로 정의하므로 (3)의 (ii)의 첫 등식이 정의이다. 이 항목은 원소로 정한 근기에서 시작하므로 그 등식을 극대 조건 아래에서 증명한다. 나카야마 보조정리의 증명도 다르다. 여기서는 생성원의 개수가 가장 적은 경우를 본다."
+    note: "근기와 극대 왼쪽 아이디얼의 관계, 나카야마 보조정리, 반단순환의 근기가 0 이라는 것, 근기가 반단순가군을 소멸시킨다는 것이다. 출처는 근기를 극대 왼쪽 아이디얼의 교집합으로 정의하므로 (3)의 (ii)의 첫째 조건과 둘째 조건이 같다는 것이 정의이다. 이 항목은 원소로 정한 근기에서 시작하므로 그것을 극대 조건 아래에서 증명한다. 나카야마 보조정리의 증명도 다르다. 여기서는 생성원의 개수가 가장 적은 경우를 본다."
   - ref: etingof-introduction-to-representation-theory
     loc: "2.5절, Definition 2.9, p.26"
     checked: original
-    note: "출처는 유한차원 대수에서 모든 기약 표현에 0 으로 작용하는 원소의 집합을 근기로 정의한다. (3)의 (ii)의 둘째 조건이다."
+    note: "출처는 유한차원 대수에서 모든 기약 표현에 0 으로 작용하는 원소의 집합을 근기로 정의한다. (3)의 (ii)의 셋째 조건이다."
+  - ref: bresar-wedderburn-artin
+    loc: "Example 2.13, p.5"
+    checked: original
+    note: "반례 '근기가 $0$이어도 반단순환이 아닐 수 있다'의 환은 출처가 극소 왼쪽 아이디얼이 없는 예로 드는 정수환이다. 이 항목은 멱등원이 모자란다는 것으로 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

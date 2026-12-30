@@ -13,7 +13,7 @@ sources:
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/Jacobson/Radical.lean:148, :152, :163, :177; Mathlib/RingTheory/Jacobson/Ideal.lean:437"
     checked: original
-    note: "전사 준동형에 의한 근기의 상, 근기에 포함되는 아이디얼로 나눈 몫환의 근기, 근기로 나눈 환의 근기가 0 이라는 것, 근기에 포함되는 아이디얼로 나누어도 가역원인지가 그대로 읽힌다는 것이다. (1)과 (2)에 해당한다. 출처는 극대 왼쪽 아이디얼의 교집합으로 증명하고 이 항목은 원소로 증명한다."
+    note: "전사 준동형에 의한 근기의 상, 근기에 포함되는 아이디얼로 나눈 몫환의 근기, 근기로 나눈 환의 근기가 0 이라는 것, 근기에 포함되는 아이디얼로 나누어도 가역원인지가 그대로 읽힌다는 것이다. 마지막 것(Ideal.lean:437)은 가환환에서만 말한다. (1)과 (2)에 해당한다. 출처는 극대 왼쪽 아이디얼의 교집합으로 증명하고 이 항목은 원소로 증명한다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/LinearAlgebra/Matrix/Ideal.lean:99, :118, :377, :393"
     checked: original

@@ -11,13 +11,17 @@ requires: [ring, left-module, homomorphism-of-left-modules, direct-sum-of-left-m
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Theorem 2.18, p.28"
+    loc: "Lemma 2.8, p.25; Theorem 2.18 과 그 아래의 길이의 정의, p.28–29"
     checked: original
-    note: "출처는 체 위의 대수의 유한차원 표현에서 조르당–횔더 정리를 차원에 관한 귀납으로 증명하고, 두 열의 첫 항을 견준다. (2)는 아무 환 위의 조성열이 있는 가군에서 조성열의 길이에 관한 귀납으로 증명하고, 두 열의 끝 바로 앞 항을 견준다."
+    note: "출처는 체 위의 대수의 유한차원 표현에서 조르당–횔더 정리를 두 가지로 증명한다. 첫째는 표수가 0 일 때 지표를 쓰는 것이고, 둘째는 차원에 관한 귀납으로 두 열의 첫 항을 견주는 것이다. (2)는 아무 환 위의 조성열이 있는 가군에서 조성열의 길이에 관한 귀납으로 증명하고, 두 열의 끝 바로 앞 항을 견준다. Lemma 2.8 은 유한차원 표현에 조성열이 있다는 것이고 (5)에 해당한다. 출처는 이 정리로 표현의 길이를 정하고, 길이가 부분표현의 열의 최대 길이라는 것을 적는다. (3)의 (ii)에 해당한다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/SimpleModule/Basic.lean:62"
     checked: original
     note: "단순가군을 부분가군의 격자가 단순인 가군, 곧 부분가군이 꼭 둘인 가군으로 정의한다. 이 항목의 정의와 같은 뜻이다."
+  - ref: bresar-wedderburn-artin
+    loc: "Examples 2.5 (c), p.3; Example 2.13, p.5"
+    checked: original
+    note: "출처는 정수환이 왼쪽 아르틴 환이 아니라는 것과 극소 왼쪽 아이디얼을 갖지 않는다는 것을 적고, 뒤의 것은 2nZ 가 nZ 보다 작다는 것으로 보인다. 반례 '극대 조건만으로는 유한 길이가 아닐 수 있다'와 같은 대상이고 까닭도 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

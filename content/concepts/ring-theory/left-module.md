@@ -10,9 +10,9 @@ summary: 가환이 아니어도 되는 환 위의 왼쪽 가군을 정의하고,
 requires: [ring, center-and-opposite-ring, finite-sums-in-a-ring, group, module, modules-vector-spaces-and-abelian-groups, group-homomorphism, sum-and-intersection-of-submodules, product-of-ideals, tensor-algebra, vector-space-over-a-field, matrices-and-linear-maps-over-a-field, finite-preimages-lemma, quotient-ring, matrix-product-over-a-ring, cyclic-module-and-annihilator]
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "1.3 Representations, Definition 1.9, p.7; Example 1.10, Definition 1.11, p.8; 1.4 Ideals, p.10"
+    loc: "1.3 Representations, Definition 1.9 와 그다음의 오른쪽 가군, p.7; Example 1.10, Definition 1.11, p.8; 1.4 Ideals, p.10; 1.5 Quotients, p.11; Theorem 2.6 의 증명, p.24"
     checked: original
-    note: "출처는 대수 A 의 표현을 벡터공간 V 와 준동형 A → End V 로 정의하고 이것을 왼쪽 A-가군이라고도 부른다. (10)의 (ii)가 이 대응이다. 1.4절은 왼쪽 아이디얼이 정칙 표현의 부분표현과 같다고 적는다. (4)가 이것이다. 출처는 체 위의 대수에서 쓰고, 이 항목은 단위원을 갖는 환에서 정의한다."
+    note: "출처는 대수 A 의 표현을 벡터공간 V 와 준동형 A → End V 로 정의하고 이것을 왼쪽 A-가군이라고도 부른다. (10)의 (ii)가 이 대응이다. 1.4절은 왼쪽 아이디얼이 정칙 표현의 부분표현과 같다고 적는다. (4)가 이것이다. 출처는 체 위의 대수에서 쓰고, 이 항목은 단위원을 갖는 환에서 정의한다. 1.4절은 오른쪽 아이디얼이 A^op 의 정칙 표현의 부분표현이라는 것도 적으며, 확인 질문 '$R$의 오른쪽 아이디얼은 어떤 가군의 부분가군인가?'의 답과 같다. 1.5절의 몫표현 V/W 는 (5)의 몫가군이다. 예시 '행렬환이 열벡터에 작용하는 가군'은 Theorem 2.6 의 열벡터의 표현에서 크기가 2 인 경우이다."
   - ref: bresar-wedderburn-artin
     loc: "2절의 왼쪽 아이디얼과 RS, IJ 의 정의, p.2"
     checked: original

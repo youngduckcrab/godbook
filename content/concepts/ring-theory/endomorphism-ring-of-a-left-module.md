@@ -11,9 +11,9 @@ requires: [ring, left-module, homomorphism-of-left-modules, direct-sum-of-left-m
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Problem 1.22, p.10"
+    loc: "Problem 1.22, p.10; Proposition 2.16 의 증명, p.27"
     checked: original
-    note: "출처의 연습문제는 정칙 표현의 자기준동형 대수가 곱의 순서를 바꾼 대수와 같다는 것을 묻는다. (2)가 이것을 단위원을 갖는 환에서 증명한 것이다."
+    note: "출처의 연습문제는 정칙 표현의 자기준동형 대수가 곱의 순서를 바꾼 대수와 같다는 것을 묻는다. (2)가 이것을 단위원을 갖는 환에서 증명한 것이다. Proposition 2.16 의 증명은 서로 동형이 아닌 기약 표현의 직합의 자기준동형 대수를 행렬대수의 직합으로 적는다. (4)와 (5)를 이어 쓴 것에 해당한다."
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
     loc: "Basic definitions 의 L_a, R_a 에 관한 항목과 그다음 항목, p.4"
     checked: original
@@ -21,7 +21,11 @@ sources:
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/SimpleModule/WedderburnArtin.lean:151"
     checked: original
-    note: "반단순가군의 자기준동형환이 단순가군의 자기준동형환 위의 행렬환의 직곱이라는 정리이다. 직합의 자기준동형환을 행렬환과 직곱으로 바꾸는 단계가 이 항목의 (4), (5)에 해당한다."
+    note: "유한생성 반단순가군의 자기준동형환이 단순가군의 자기준동형환 위의 행렬환의 직곱이라는 정리이다. 직합의 자기준동형환을 행렬환과 직곱으로 바꾸는 단계가 이 항목의 (4), (5)에 해당한다."
+  - ref: bresar-wedderburn-artin
+    loc: "Example 2.11, p.4"
+    checked: original
+    note: "출처는 나눗셈환 D 위의 행렬환 R 에서 E_ii R E_ii 가 D 와 동형이라고 적는다. 예시 '$M_{2 \\times 2}(k)$-가군 $k^2$의 자기준동형환'에서 쓰는 환이 이것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

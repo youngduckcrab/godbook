@@ -11,17 +11,17 @@ requires: [ring, division-ring, matrix-ring-over-a-ring, center-and-opposite-rin
 proof: full
 sources:
   - ref: bresar-wedderburn-artin
-    loc: "2.1절, p.2; Example 2.11, p.4"
+    loc: "Examples 2.1 (b), p.2; Remark 2.2, Examples 2.5 (b), p.3; Example 2.11, p.4"
     checked: original
-    note: "출처는 나눗셈환 위의 행렬환의 양쪽 아이디얼이 둘뿐이라는 것을 행렬단위의 곱으로 증명하고, 한 열 말고는 0 인 행렬 전체가 극소 왼쪽 아이디얼이라는 것을 쉬운 연습문제라고 적는다. (1)과 (3)에 해당한다."
+    note: "출처는 나눗셈환 위의 행렬환의 양쪽 아이디얼이 둘뿐이라는 것을 행렬단위의 곱으로 증명하고, 한 열 말고는 0 인 행렬 전체가 극소 왼쪽 아이디얼이라는 것을 쉬운 연습문제라고 적는다. (1)과 (3)에 해당한다. Remark 2.2 는 n ≥ 2 이면 이 환에 0 도 전체도 아닌 왼쪽 아이디얼이 있다는 것을, Examples 2.5 (b)는 이 환이 왼쪽 아르틴 환이라는 것을 적는다. 이 항목은 길이가 n 이라는 것까지 보인다."
   - ref: stacks-project-brauer
-    loc: "Tag 074E (4)"
+    loc: "Tag 074E (4), brauer.tex:280–318; Tag 074D, brauer.tex:259–278; Tag 074K, lemma-similar 의 증명, brauer.tex:390–414"
     checked: original
-    note: "체 위의 유한차원 나눗셈대수 K 위의 행렬대수에서 K^n 이 단순가군이고 그 자기준동형환이 K 라는 것이다. 출처의 가군은 오른쪽 가군이라 반대환이 나오지 않는다. (2)는 왼쪽 가군에서 D^op 이다."
+    note: "체 위의 유한차원 나눗셈대수 K 위의 행렬대수에서 K^n 이 단순가군이고 그 자기준동형환이 K 라는 것이다. 출처의 가군은 오른쪽 가군이라 반대환이 나오지 않는다. (2)는 왼쪽 가군에서 D^op 이다. Tag 074D 는 행렬환의 양쪽 아이디얼과 중심에 관한 것이고 (3)에 해당한다. Tag 074K 의 증명은 두 행렬대수가 동형이면 단순가군의 자기준동형환을 견주어 나눗셈대수가 동형임을 보이며, (6)에서 나눗셈환을 되찾는 방법과 같다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Theorem 2.6, p.24–25"
+    loc: "2.1절의 Example, p.23; Theorem 2.6 과 그 아래의 Exercise, p.24–25"
     checked: original
-    note: "출처는 체 위의 행렬대수의 직합의 기약 표현이 열벡터의 공간뿐이라는 것을 쌍대 표현을 써서 증명한다. (1)은 나눗셈환 위에서 행렬환을 열로 나누어 증명한다."
+    note: "출처는 체 위의 행렬대수의 직합의 기약 표현이 열벡터의 공간뿐이라는 것을 쌍대 표현을 써서 증명한다. (1)은 나눗셈환 위에서 행렬환을 열로 나누어 증명한다. 2.1절의 Example 은 행렬대수를 기저의 상으로 읽어 열의 표현 n 개의 직합으로 나누는 것이고, Exercise 의 (b)는 행렬단위로 쌍대 표현 없이 증명하는 길이다. 앞의 것이 (1)의 (ii)에서 D 가 체인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29
