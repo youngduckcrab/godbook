@@ -5,7 +5,7 @@ summary: 변수와 적용과 추상화만으로 된 람다 항에서 대입과 �
 level: undergrad
 order: 92
 track: 기초
-requires: [language-of-math, number-theory-intro, analysis-intro, combinatorics-and-graphs, discrete-probability, mathematical-logic-intro]
+requires: [set-theory-size-order-choice, abstract-algebra, language-of-math, number-theory-intro, analysis-intro, combinatorics-and-graphs, discrete-probability, mathematical-logic-intro]
 status: in-progress
 planned_units:
   - 수와 함수
