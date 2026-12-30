@@ -1,0 +1,10 @@
+type: paper
+authors: [Sumana Hatui, Pooja Singla]
+title: "An Introduction to Projective Representations of Groups"
+edition: "arXiv:2612.36774v1 (2026-12-22)"
+year: 2026
+url: https://arxiv.org/abs/2612.36774
+arxiv: "2612.36774"
+access: open
+license: CC BY 4.0
+note: "29쪽. 인쇄 쪽 = PDF 쪽. 유한군의 사영 표현, 꼬인 군대수, 슈어 곱셈자, 표현군(슈어 덮개)을 다룬다. Theorem 1.0.12, 1.0.13, 2.2.4, 3.1.5 등은 증명 없이 다른 문헌을 가리킨다. sha256(PDF): 3c831e191cdb4813031f4c3c5f6d885789cd3f436132b4a1331f08747dd3eb1a."

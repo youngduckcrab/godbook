@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Leandro Vendramin]
+title: "Blurbs — The transfer map"
+edition: "GitHub 저장소 vendramin/blurbs 의 커밋 11f2210b53dbefbc47756839232fedd14c9182e4 의 LaTeX 원본 transfer.tex"
+year: 2026
+url: https://github.com/vendramin/blurbs
+access: open
+license: CC BY 4.0
+note: "같은 저장소의 다른 여섯 편은 vendramin-blurbs 로 등록되어 있다. 위치는 '정리의 이름이나 종류, transfer.tex:줄'로 적는다(LaTeX 원본에는 인쇄된 정리 번호가 없다). sha256: 4d3331cd4c55eb6d46081322ba273fdaf4e8db9c44ec448797617521299fae7e."

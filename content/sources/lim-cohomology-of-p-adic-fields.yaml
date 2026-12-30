@@ -1,0 +1,10 @@
+type: paper
+authors: [Uzu Lim]
+title: "Cohomology of p-adic fields and Local class field theory"
+edition: "arXiv:2405.15748v1 (2024-05-24)"
+year: 2024
+url: https://arxiv.org/abs/2405.15748
+arxiv: "2405.15748"
+access: open
+license: arXiv.org perpetual, non-exclusive license
+note: "37쪽. 인쇄 쪽 = PDF 쪽(본문). 2절(pp.11–23)이 군 코호몰로지의 요약이다. 사영 분해로 정의하므로 비동차 코사슬로 정의하는 이 사이트와 출발점이 다르다. p.14 의 코사슬 조건 식은 합의 부호 (−1)^k 이 빠져 있다. sha256(PDF): 864f3d42ae9fcb4579ab34526e2ecebfc6a68102195e661e8e46ec777778d2dc."

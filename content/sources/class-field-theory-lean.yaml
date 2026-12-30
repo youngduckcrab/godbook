@@ -1,0 +1,9 @@
+type: web
+authors: [Kevin Buzzard, Aaron Liu, Yunzhou Xie]
+title: "ClassFieldTheory — ClassFieldTheory/Cohomology 의 파일들 (군 코호몰로지의 여제한, 차원 이동, 순환군, 에르브랑 몫)"
+edition: "GitHub 저장소 kbuzzard/ClassFieldTheory 의 커밋 f11a56b6c915addc6bab9f831cfca67c286e017e (2026-11-26) 의 Lean 원본"
+year: 2026
+url: https://github.com/kbuzzard/ClassFieldTheory
+access: open
+license: Apache License 2.0 (저장소의 LICENSE)
+note: "유체론을 Lean 4 로 형식화하는 공동 작업의 저장소이다. 저자 칸은 Functors/Corestriction.lean 의 머리에 적힌 이름이고, 다른 파일에는 다른 기여자가 있을 수 있다. 쪽 번호가 없으므로 위치는 ClassFieldTheory/Cohomology/ 를 뺀 경로와 줄로 적는다. 진술과 증명의 줄거리만 인용한다. sha256: FiniteCyclic/UpDown.lean 2755554a4b2017513baabf30d2692cdff07e300e3e5fc80ee645acbd9b79459d, FiniteCyclic/ExplicitTate.lean 8d1c0b8fe42be717e0a6cf90ba9593abaac551f4b2ae40f3afbaa3f1042584ba, FiniteCyclic/HerbrandQuotient/Defs.lean 2f6771a5e8c5bb5ffedb1428beca74ff0fb26129f1ae4ecb12a0661c65fbe1ce, FiniteCyclic/HerbrandQuotient/Finite.lean d31ae53b6d58b30a33842787bb5b7e2f96444399bd636ca32aad21d9256a702d, FiniteCyclic/HerbrandQuotient/SES.lean 83aff8019ba60f4ea018a0f89a18ec83a5553ef54a8fafad8dad097aef6e82fa, FiniteCyclic/HerbrandQuotient/Trivial.lean ef99a16aba2851af936b360bb6ef943d1884f6977801112ba4f514d74e31e42c, Functors/Corestriction.lean 3692807dea1e47033729c44dd6c2158cdf5ca77806d44025610baba469d0b496, Functors/InflationRestriction.lean f5c17f7c27e9a0567b609d22992fba2291ef87564ed8b0c37355193ee911daf7, Functors/UpDown.lean 4cb803d742f23ce8de53e103a5a3ea43ca699b43f195a4faae75a016624bf10e, Functors/Restriction.lean 948b92279f30c5cf2f67ed6debc51f200452d166cfe5307122c0abd0d126bc28, Functors/Inflation.lean da7525c8ffb644e28411a5747fd84d73e380a79cfe18b084f7b8bfe7c4832eb9, IndCoind/Finite.lean 049cb7e99ff20f622a875134d6d879b412557d7a5fd56d0c7dba486682091552, IndCoind/TrivialCohomology.lean 3c0733f03c8d0f2a0c6d0c46ab32c5aa1c5af7135ea2de2313ed7a13e755e277."
