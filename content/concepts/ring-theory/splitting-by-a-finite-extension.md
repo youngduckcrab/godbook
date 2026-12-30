@@ -18,6 +18,10 @@ sources:
     loc: "1절의 Basic definitions, p.4; Lemma 3.1, Theorem and Definition 3.2, p.7"
     checked: original
     note: "Lemma 3.1 은 대수적으로 닫힌 체 위의 경우이고, 3.2 는 모닉 다항식의 근을 차례로 더한 가환 대수 K 위에서 A 가 행렬대수가 된다는 것과 차수의 정의를 담는다. 출처의 K 는 체가 아니어도 되고, 이 항목의 K 는 체이다. (2)의 차수가 출처의 차수(degree)이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "7.1절 Quaternion Algebras and Brauer group, Remark 7.5 c), p.84–85"
+    checked: original
+    note: "출처는 제곱이 a 인 순사원수를 써서 사원수 나눗셈대수를 이차 확대체 위의 2 × 2 행렬환에 넣는다. 예시 '사원수를 분해하는 체'의 ℍ 와 복소수체는 그 가운데 a = b = −1 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

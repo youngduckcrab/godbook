@@ -13,7 +13,11 @@ sources:
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/RingTheory/LittleWedderburn.lean:73, :149 (center_eq_top), :173 (littleWedderburn), :180 (Finite.isDomain_to_isField)"
     checked: original
-    note: "형식 증명은 원소의 개수에 관한 귀납법으로 중심화가 모두 체인 경우로 줄인 다음, 류 방정식과 원분다항식의 값이 q − 1 보다 크다는 것으로 모순을 얻는다. 이 항목은 류 방정식과 원분다항식을 쓰는 점이 같고, 중심화 위의 차원을 나눗셈환 위의 가군으로 세므로 귀납법을 쓰지 않는다. (2)의 첫 문장은 180 줄의 정리이다."
+    note: "형식 증명은 원소의 개수에 관한 귀납법으로 자신과 다른 부분환이 모두 가환인 경우로 줄인 다음, 류 방정식과 원분다항식의 값이 q − 1 보다 크다는 것으로 모순을 얻는다. 이 항목은 류 방정식과 원분다항식을 쓰는 점이 같고, 중심화 위의 차원을 나눗셈환 위의 가군으로 세므로 귀납법을 쓰지 않는다. (2)의 첫 문장은 180 줄의 정리이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "7.1절 Quaternion Algebras and Brauer group, Remark 7.8, p.85"
+    checked: original
+    note: "출처는 유한체를 중심으로 하는 나눗셈대수가 그 체뿐이라는 것을 웨더번의 정리라고 부르며 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

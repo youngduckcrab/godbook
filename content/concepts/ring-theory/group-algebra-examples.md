@@ -11,9 +11,9 @@ requires: [field, group-algebra, matrix-ring-over-a-ring, direct-product-of-ring
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.1절, Theorem 3.1 (ii), p.33"
+    loc: "3.1절, Theorem 3.1 (ii), p.33; 3.3절의 2번, 3번, pp.35–36; 4.1절, Problem 4.1 (a), Example 4.2, p.47"
     checked: original
-    note: "출처의 정리는 표수가 군의 위수를 나누지 않을 때 군대수가 기약 표현마다 하나씩 있는 조각으로 나뉜다는 것이다. 이 항목의 예들은 그 분해를 바탕 체가 유리수체, 실수체일 때와 표수가 위수를 나눌 때에 직접 구한 것이고, 계산은 이 항목에서 했다."
+    note: "출처의 정리는 표수가 군의 위수를 나누지 않을 때 군대수가 기약 표현마다 하나씩 있는 조각으로 나뉜다는 것이다. 이 항목의 예들은 그 분해를 바탕 체가 유리수체, 실수체일 때와 표수가 위수를 나눌 때에 직접 구한 것이다. 3.3절의 2번과 3번은 S₃ 과 Q₈ 의 복소 기약 표현을 모두 구한다. (2)의 (ii)와 (3)의 복소수체의 경우와 같은 대상이다. Example 4.2 는 Q₈ 의 2차원 표현이 사원수형이라고 적고, Problem 4.1 (a)는 사원수형인 표현의 실 자기준동형환이 ℍ 라는 것을 보이라고 한다. (3)의 실수체의 경우에 ℍ 가 나오는 것과 관련된다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

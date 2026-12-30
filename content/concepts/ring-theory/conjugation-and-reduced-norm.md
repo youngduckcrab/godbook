@@ -18,6 +18,10 @@ sources:
     loc: "5절 Constructive rereading of a proof by Becher, Some results about quaternion algebras, p.12"
     checked: original
     note: "켤레 q^I 와 노름 N(q), 곱셈성, 가역인 조건, 순사원수의 세 가지 특징이 증명 없이 적혀 있다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "3.10절, Problem 3.23 (c), (d), p.44"
+    checked: original
+    note: "출처는 실수 위의 사원수에서 켤레가 곱의 순서를 바꾼다는 것과 네 제곱의 합인 노름이 곱셈적이라는 것을 보이라고 한다. (3)의 (iii)과 (2)의 (ii)에서 a = b = −1 인 경우이고, 예시 '네 제곱의 합의 곱'과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

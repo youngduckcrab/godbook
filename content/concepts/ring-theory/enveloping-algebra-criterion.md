@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 중심 단순 대수 A 에서 A ⊗ A^op 가 행렬대수와 동형이라는 것을, 단순환에서 나가는 준동형이 단사라는 것과 차원으로 증명한다. (1)의 (가)에서 (나)로 가는 증명이 이것과 같다."
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
-    loc: "1절의 Basic definitions, p.4; Theorem 3.4, p.7; Proposition 3.8, Corollary 3.9, Corollary 3.11, p.8"
+    loc: "1절의 Basic definitions, p.4; 2절의 첫머리, p.6; Theorem 3.4, p.7; Proposition 3.8, Corollary 3.9, Corollary 3.11, Remark 3.12, p.8"
     checked: original
-    note: "Theorem 3.4 는 A ⊗ A^op 가 행렬대수라는 것을 행렬대수로 분해되는 확대로 올려 증명한다. Proposition 3.8 은 텐서곱이 중심 단순 대수이면 두 인자도 그렇다는 것이고, Corollary 3.9 는 체를 확대해도 중심 단순 대수라는 성질이 같다는 것이다. (2)는 출처처럼 행렬식 하나가 0 이 아니라는 조건을 옮겨 증명한다."
+    note: "Theorem 3.4 는 A ⊗ A^op 가 행렬대수라는 것을 행렬대수로 분해되는 확대로 올려 증명한다. Proposition 3.8 은 텐서곱이 중심 단순 대수이면 두 인자도 그렇다는 것이고, Corollary 3.9 는 체를 확대해도 중심 단순 대수라는 성질이 같다는 것이다. (2)는 출처처럼 행렬식 하나가 0 이 아니라는 조건을 옮겨 증명한다. 2절의 첫머리는 스칼라를 알맞게 확대하면 행렬대수가 된다는 것이 중심 단순 대수라는 것과 같다고 적는다. 둘째 확인 질문과 같은 결론이다. ℂ 를 ℝ 위의 대수로 보는 반례는 Remark 3.12 에서 K = ℂ, F = ℝ 인 경우와 같은 대상이다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/Algebra/Azumaya/Basic.lean:41, :75, :87"
     checked: original
     note: "출처는 가환환 위에서 A ⊗ A^op 에서 A 의 자기준동형환으로 가는 준동형이 전단사인 대수(Azumaya 대수)를 다룬다. 이 항목은 체 위의 유한차원 대수만 다룬다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "2.5절, Example 2.14 의 2번, p.27"
+    checked: original
+    note: "출처는 위삼각행렬의 대수의 기약 표현과 근기를 구한다. 반례 '위삼각행렬의 대수'와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

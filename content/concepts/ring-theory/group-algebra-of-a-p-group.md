@@ -11,9 +11,9 @@ requires: [prime-number, p-group, field, characteristic-of-a-ring, group-algebra
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "3.1절, Example 3.3, Problem 3.4, p.34"
+    loc: "3.1절, Example 3.3, Problem 3.4, p.34; 2.5절, Example 2.14 의 1번, p.27"
     checked: original
-    note: "출처의 Problem 3.4 는 표수 p 에서 위수가 p 의 거듭제곱인 군의 기약 표현이 모두 자명하다는 것을 보이라는 문제이고, 이 항목의 (2)에 해당한다. Example 3.3 은 원소가 p 개인 순환군의 경우를 다항식 x^p − 1 의 인수분해로 설명한다. 고정점의 개수를 세는 증명과 근기, 가역원, 멱영의 지수는 이 항목에서 쓴 것이다."
+    note: "출처의 Problem 3.4 는 표수 p 에서 위수가 p 의 거듭제곱인 군의 기약 표현이 모두 자명하다는 것을 보이라는 문제이고, 이 항목의 (2)에 해당한다. Example 3.3 은 원소가 p 개인 순환군의 경우를 다항식 x^p − 1 의 인수분해로 설명한다. Example 2.14 의 1번은 k[x]/(xⁿ) 의 기약 표현이 하나뿐이고 근기가 (x) 라는 것이다. G 가 (5)의 순환군이면 k[G] 는 x = g − e 로 둔 이런 대수이고 n = |G| 이다. 이 경우의 (2), (3)과 같은 내용이다. 이 항목은 (1)을 고정점의 개수를 세어 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

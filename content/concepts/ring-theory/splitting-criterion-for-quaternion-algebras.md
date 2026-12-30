@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(1)의 (가), (다), (마)가 같다는 것과 (3)의 (ii)의 진술이 있다. 출처는 힐베르트 기호 대신 원뿔곡선 ax² + by² − z² = 0 의 유리점으로 말하고, a 가 제곱이 아닐 때 a = c² − d²b 라는 조건도 적는다. 이 항목의 (바)는 a 와 b 의 자리를 바꾼 조건이고 a 가 제곱일 때도 쓴다. 출처에는 증명이 없다."
   - ref: schulze-pillot-quadratic-forms
-    loc: "7.1절 Quaternion Algebras and Brauer group, Lemma 7.7, Remark 7.8, p.85; Lemma 7.12 c), p.86"
+    loc: "7.1절 Quaternion Algebras and Brauer group, Lemma 7.7, Remark 7.8, p.85; Lemma 7.12 c), d), p.86"
     checked: original
-    note: "노름 형식이 등방인 것이 행렬대수인 것과 같다는 것, 유한체 위에서는 행렬대수뿐이라는 것, (3)의 같은 대수들이 있다. 출처는 나눗셈대수가 아닌 것이 비등방이 아닌 것과 같다는 것을 노름의 곱셈성에서 얻는다."
+    note: "노름 형식이 등방인 것이 행렬대수인 것과 같다는 것, 유한체 위에서는 행렬대수뿐이라는 것, (3)의 같은 대수들이 있다. 출처는 나눗셈대수가 아닌 것이 비등방이 아닌 것과 같다는 것을 노름의 곱셈성에서 얻는다. 둘째 확인 질문에서 (a, a) 를 (a, −1) 로 바꾸는 것은 Lemma 7.12 의 d)와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

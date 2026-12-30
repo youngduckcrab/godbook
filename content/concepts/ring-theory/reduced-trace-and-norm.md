@@ -11,9 +11,13 @@ requires: [field, central-simple-algebra, ring-homomorphism, splitting-by-a-fini
 proof: full
 sources:
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
-    loc: "Proposition 1.4, p.5; Proposition and Definition 3.13, p.8–9; Lemma 3.14, p.9"
+    loc: "Proposition 1.4, p.5; Proposition and Definition 3.13, p.8–9; Lemma 3.14, p.9; 5절의 Some results about quaternion algebras, p.12"
     checked: original
-    note: "출처는 왼쪽 곱하기의 특성다항식이 n제곱이 되는 다항식을 축소 특성다항식으로 정하고, 확대한 행렬대수에서 잡은 특성다항식의 계수가 처음 체에 속한다는 것을 강평탄 하강으로 증명한다. 축소 대각합과 축소 노름은 그 계수이다. 이 항목은 값을 K 의 원소로만 다루고, 값이 k 에서 온다는 것은 진술에 넣지 않는다. 행렬대수의 자기동형이 켤레라는 것을 출처는 행렬단위로 보이고, (1)의 증명은 단순가군이 하나뿐이라는 것으로 보인다."
+    note: "출처는 원소를 곱하는 선형사상의 특성다항식이 어떤 다항식의 n제곱과 같다는 것을 보이고 그 다항식을 축소 특성다항식이라 하며, 확대한 행렬대수에서 잡은 특성다항식의 계수가 처음 체에 속한다는 것을 강평탄 하강으로 증명한다. 축소 대각합과 축소 노름은 그 계수이다. 이 항목은 값을 K 의 원소로만 다루고, 값이 k 에서 온다는 것은 진술에 넣지 않는다. 행렬대수의 자기동형이 켤레라는 것을 출처는 행렬단위로 보이고, (1)의 증명은 단순가군이 하나뿐이라는 것으로 보인다. p.12 의 사원수 대수의 노름 N(q)에서 a = b = −1 인 것이 예시 '사원수의 축소 노름'의 식이다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "7.1절 Quaternion Algebras and Brauer group, Remark 7.5, p.84–85"
+    checked: original
+    note: "출처는 사원수의 노름과 대각합이 축소 노름, 축소 대각합이고 2 × 2 행렬대수에서는 행렬식과 행렬의 대각합이라고 적는다. 예시 '사원수의 축소 노름', '행렬대수'와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

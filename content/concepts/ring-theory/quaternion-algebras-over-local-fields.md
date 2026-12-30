@@ -11,9 +11,9 @@ requires: [prime-number, p-adic-numbers, quaternion-algebra, conjugation-and-red
 proof: full
 sources:
   - ref: schulze-pillot-quadratic-forms
-    loc: "7.4절 Classifying invariants over local and global fields, Lemma 7.30 과 증명, Remark 7.31, Theorem 7.32, p.93–94"
+    loc: "7.4절 Classifying invariants over local and global fields, Lemma 7.30 과 증명, Remark 7.31, Theorem 7.32, p.93–94; 5장, Theorem 5.31, p.71–72"
     checked: original
-    note: "(1), (2)와 (4)에 해당한다. 출처는 표수가 2 가 아닌 국소체에서 사원수 대수의 류가 만드는 브라우어 군의 부분군이 ±1 과 동형이고 류가 힐베르트 기호로 간다고 적는다. 출처는 4차원 비등방 이차형식이 하나뿐이라는 것에서 나눗셈대수가 하나뿐이라는 것을 얻고, 이 항목은 하세 불변량에 의한 분류(출처의 Theorem 7.32 와 같은 정리)로 두 가지를 함께 얻는다. 이 항목은 실수체와 p진수체만 다룬다."
+    note: "(1), (2)와 (4)에 해당한다. 출처는 표수가 2 가 아닌 국소체에서 사원수 대수의 류가 만드는 브라우어 군의 부분군이 ±1 과 동형이고 류가 힐베르트 기호로 간다고 적는다. 출처는 4차원 비등방 이차형식이 하나뿐이라는 것(Theorem 5.31)에서 나눗셈대수가 하나뿐이라는 것을 얻고, 이 항목은 하세 불변량에 의한 분류(출처의 Theorem 7.32 와 같은 정리)로 두 가지를 함께 얻는다. 이 항목은 실수체와 p진수체만 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

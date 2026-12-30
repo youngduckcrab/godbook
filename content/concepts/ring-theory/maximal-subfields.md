@@ -18,6 +18,10 @@ sources:
     loc: "Lemma 5.3, p.12"
     checked: original
     note: "출처는 4차원 중심 대수의 k 밖의 원소가 2차원 가환 부분대수를 생성한다는 것을 차원의 나누어떨어짐으로 얻는다. (3)의 (iii)에서 차수가 2 인 경우와 맞닿아 있다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "7.1절 Quaternion Algebras and Brauer group, Remark 7.5 c), p.84–85"
+    checked: original
+    note: "출처는 사원수 나눗셈대수를 이차 확대체 위의 행렬환에 넣는 두 행렬을 적는다. 예시 가운데 𝐇 의 분해를 행렬로 보는 것의 두 행렬은 거기에서 a = b = −1 로 둔 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

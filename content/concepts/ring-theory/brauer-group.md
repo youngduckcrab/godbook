@@ -17,11 +17,15 @@ sources:
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
     loc: "Definition 4.1, Lemma 4.2, Theorem 4.3, Corollary 4.4, p.10"
     checked: original
-    note: "Definition 4.1 이 브라우어 동치이고, Lemma 4.2 와 그 뒤의 글이 텐서곱으로 군이 된다는 것이다. Corollary 4.4 의 2 의 (a), (b), (c)가 (4)의 (i), (ii), (iii)에 해당하고, 출처는 2 의 증명을 독자에게 맡긴다."
+    note: "Definition 4.1 이 브라우어 동치이고, Lemma 4.2 와 그 뒤의 글이 텐서곱으로 군이 된다는 것이다. Corollary 4.4 의 2 의 (a), (b), (c)가 (4)의 (i), (ii), (iii)에 해당하고, 출처는 2 의 증명을 독자에게 맡긴다. 둘째 확인 질문은 Theorem 4.3 앞의 글에 있는 소거 규칙과 Corollary 4.4 의 2 의 (b)를 이은 것과 같다. Corollary 4.4 의 1 은 M_m(A) 와 M_n(B) 가 동형일 때 A 와 B 를 같은 대수 위의 행렬환으로 쓰는 것이고, 첫째 확인 질문과 관련된다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/Algebra/BrauerGroup/Defs.lean:44, :60, :66, :70, :76, :86, :97, :103"
     checked: original
     note: "출처는 중심 단순 대수의 묶음 CSA 위의 브라우어 동치가 동치관계라는 것을 증명하고 그 몫으로 BrauerGroup 을 정의한다. 텐서곱으로 군이 된다는 것의 증명은 파일 머리의 할 일 목록(:24)에 있다."
+  - ref: schulze-pillot-quadratic-forms
+    loc: "7.1절 Quaternion Algebras and Brauer group, Remark 7.5 뒤의 글, Lemma 7.6 과 증명, p.85"
+    checked: original
+    note: "출처는 A ⊗ M_r(F) 와 B ⊗ M_s(F) 가 동형이라는 관계로 브라우어 군을 정의하고, 류마다 나눗셈대수가 하나씩 있다고 적는다. Lemma 7.6 은 사원수 나눗셈대수의 류의 위수가 2 라는 것이고, 켤레로 반대환과 동형임을 얻는 증명도 예시 '사원수의 류'와 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

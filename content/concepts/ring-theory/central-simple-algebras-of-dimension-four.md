@@ -13,7 +13,7 @@ sources:
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
     loc: "5절 Constructive rereading of a proof by Becher, Some results about quaternion algebras, Lemma 5.3 과 증명, p.12"
     checked: original
-    note: "(1)의 나눗셈대수인 경우의 증명은 출처의 길이다. 출처는 x 로 켤레를 취하는 사상의 고윳값 −1 의 고유벡터로 y 를 얻는다. 출처의 진술은 \"A central F-algebra A of dimension 4\" 이고, 출처는 p.4 의 용어로 central 을 중심이 F 라는 뜻으로 쓴다. 이 항목은 단순하다는 가정을 적는다. 단순하지 않으면 진술이 거짓이라는 것은 반례 '중심이 바탕 체뿐이어도 단순하지 않으면 사원수 대수가 아니다' 에 있다. 출처의 증명은 x² = a 인 x 의 역원을 쓰는데 행렬대수에서는 a = 0 인 x 가 나올 수 있으므로, 이 항목은 행렬대수를 먼저 떼어 놓는다."
+    note: "(1)의 나눗셈대수인 경우의 증명은 출처의 길이다. 출처는 x 로 켤레를 취하는 사상의 고윳값 −1 의 고유벡터로 y 를 얻는다. 출처의 진술은 \"A central F-algebra A of dimension 4\" 이고, 출처는 p.4 의 용어로 central 을 중심이 F 라는 뜻으로 쓴다. 이 항목은 단순하다는 가정을 적는다. 단순하지 않은 대수의 예는 반례 '중심이 바탕 체뿐이어도 단순하지 않으면 사원수 대수가 아니다'에 있다. 출처의 증명은 x² = a 인 x 의 역원을 쓰는데 행렬대수에서는 a = 0 인 x 가 나올 수 있으므로, 이 항목은 행렬대수를 먼저 떼어 놓는다."
   - ref: schulze-pillot-quadratic-forms
     loc: "7.1절 Quaternion Algebras and Brauer group, Theorem 7.2 a), p.83–84"
     checked: original

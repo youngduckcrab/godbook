@@ -13,7 +13,7 @@ sources:
   - ref: schulze-pillot-quadratic-forms
     loc: "7.1절 Quaternion Algebras and Brauer group, Lemma 7.6, p.85; Lemma 7.13 과 증명, p.86"
     checked: original
-    note: "(1)은 Lemma 7.13 이고, 텐서곱 안에서 서로 교환하는 두 사원수 대수를 찾는 증명의 길도 같다. 출처의 둘째 대수는 (c, −ac²) 로 적혀 있고, 이 항목에서 계산한 것은 J′² = −a²c 이므로 Quat(c, −a²c) 이다. (2)의 앞부분은 Lemma 7.6 의 증명에 있다. 출처는 브라우어 군의 등식으로 적고, 이 항목은 (1)과 (2)에서 대수의 동형으로 적은 다음 (3)에서 브라우어 군의 등식으로 옮긴다."
+    note: "(1)은 Lemma 7.13 이고, 텐서곱 안에서 서로 교환하는 두 사원수 대수를 찾는 증명의 길도 같다. 출처의 둘째 대수는 (c, −ac²) 로 적혀 있다. 출처의 표준기저로 계산하면 그 대수를 만드는 두 원소 1 ⊗ f₂ 와 e₁ ⊗ f₃ 의 제곱은 c 와 a·(−ac) = −a²c 이므로, 이 항목은 Quat(c, −a²c) 로 적는다. (2)의 앞부분은 Lemma 7.6 의 증명에 있다. 출처는 브라우어 군의 등식으로 적고, 이 항목은 (1)과 (2)에서 대수의 동형으로 적은 다음 (3)에서 브라우어 군의 등식으로 옮긴다."
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
     loc: "5절 Constructive rereading of a proof by Becher, Some results about quaternion algebras, Theorem 5.2 (5)–(6), p.12; Lemma 5.9 의 각주 16, p.14"
     checked: original

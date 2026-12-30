@@ -13,11 +13,11 @@ sources:
   - ref: schulze-pillot-quadratic-forms
     loc: "7.1절 Quaternion Algebras and Brauer group, Definition 7.1, Theorem 7.2, p.83–84; Definition 7.4, Remark 7.5, p.84–85; Lemma 7.12, p.86"
     checked: original
-    note: "출처는 4차원 중심 단순 대수를 사원수 대수라 하고, 두 원소로 만든 기저가 있다는 것을 정리로 증명한다. 이 항목은 기저와 곱셈표가 있는 대수를 사원수 대수라 하고, 두 정의가 같다는 것은 이 항목의 진술에 넣지 않는다. 있다는 것을 출처는 곱셈표를 적고 직접 계산하면 된다고 말하며, 이 항목은 가환환 위의 2×2 행렬 안에서 찾는다. 그 행렬은 Remark 7.5 의 c)에서 출처가 나눗셈대수를 이차 확대체 위의 행렬환에 넣는 것과 같은 발상이고, 여기서는 a 가 제곱일 때도 쓰려고 체 대신 다항식환의 몫환을 쓴다. (4)의 같은 대수들은 Lemma 7.12 의 a)–c)에 있고 출처는 노름 형식으로 보인다."
+    note: "출처는 4차원 중심 단순 대수를 사원수 대수라 하고, 두 원소로 만든 기저가 있다는 것을 정리로 증명한다. 이 항목은 기저와 곱셈표가 있는 대수를 사원수 대수라 하고, 두 정의가 같다는 것은 이 항목의 진술에 넣지 않는다. 있다는 것을 출처는 곱셈표를 적고 직접 계산하면 된다고 말하며, 이 항목은 가환환 위의 2×2 행렬 안에서 찾는다. 그 행렬은 Remark 7.5 의 c)에서 출처가 나눗셈대수를 이차 확대체 위의 행렬환에 넣는 것과 같은 발상이고, 여기서는 a 가 제곱일 때도 쓰려고 체 대신 다항식환의 몫환을 쓴다. (4)의 같은 대수들 가운데 (b, a), 제곱을 곱한 것, (1, a) 는 Lemma 7.12 의 a)–c)에 있고 출처는 노름 형식으로 보인다. 예시 '행렬대수를 보는 두 방법'에서 제곱이 단위행렬인 두 행렬은 Theorem 7.2 의 증명이 행렬대수에서 고르는 것과 같다."
   - ref: coquand-lombardi-neuwirth-central-simple-algebras
     loc: "5절 Constructive rereading of a proof by Becher, Some results about quaternion algebras, Theorem 5.2 (1)–(3), p.12"
     checked: original
-    note: "기저와 곱셈표로 정하는 방식과 (4)의 진술이다. 출처의 네 번째 기저 γ 는 이 항목의 l 이고, 출처는 중심 단순 대수라는 것과 Theorem 5.2 를 증명 없이 적는다."
+    note: "기저와 곱셈표로 정하는 방식과 (4)의 진술이다. 출처의 네 번째 기저 γ 는 이 항목의 l 이고, 출처는 중심 단순 대수라는 것과 Theorem 5.2 를 증명 없이 적는다. 첫째 확인 질문의 동형은 Theorem 5.2 의 (2)에 있다."
   - ref: mathlib4-noncommutative-algebra
     loc: "Mathlib/Algebra/QuaternionBasis.lean:42, 114, 125, 142, 180"
     checked: original
