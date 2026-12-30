@@ -9,7 +9,6 @@ requires: [convexity-and-linear-programming, plane-topology, multivariable-analy
 status: in-progress
 planned_units:
   - 자기닮음 집합의 차원
-  - 그래프, 사영, 가케야 집합
   - 줄리아 집합과 망델브로 집합
 ---
 
