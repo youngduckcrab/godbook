@@ -6,14 +6,14 @@ kind: theorem
 field: ring-theory
 msc: ["16G20"]
 level: undergrad
-summary: 싱크에서의 반사 함자가 두 표현 사이의 사상의 공간에 만드는 선형사상은 유한차원 표현에서 언제나 전사이고, 핵은 그 꼭짓점에만 놓인 사상들이다. 처음 표현에 그 꼭짓점의 단순표현이 떨어져 나오지 않으면 동형이다. 소스에서는 도착하는 표현의 조건으로 바뀐다. 그래서 반사를 되풀이해 단순표현에 이르는 직기약 표현의 자기준동형은 상수배뿐이다.
-requires: [field, basis-extension-over-a-field, dual-space, homomorphism-of-left-modules, quiver, representation-of-a-quiver, reflections-on-dimension-vectors, sinks-sources-and-admissible-orderings, indecomposable-module, reflection-functor, reflection-functors-and-indecomposables]
+summary: 싱크에서의 반사 함자가 두 표현 사이의 사상의 공간에 만드는 선형사상은 유한차원 표현에서 언제나 전사이고, 핵은 그 꼭짓점에만 놓인 사상들이다. 처음 표현에 그 꼭짓점의 단순표현이 떨어져 나오지 않으면 동형이다. 소스에서는 도착하는 표현의 조건으로 바뀐다. 그래서 반사를 되풀이해 단순표현에 이르는 직기약 표현의 자기준동형은 상수배뿐이다. 확대의 공간의 차원은 사상의 공간과 반대쪽 표현의 조건으로 보존된다.
+requires: [field, first-extension-space-of-representations, euler-form-as-hom-minus-ext, tits-form-of-a-quiver, basis-extension-over-a-field, dual-space, homomorphism-of-left-modules, quiver, representation-of-a-quiver, reflections-on-dimension-vectors, sinks-sources-and-admissible-orderings, indecomposable-module, reflection-functor, reflection-functors-and-indecomposables]
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
     loc: "Lemma 7.3.1, p.23"
     checked: original
-    note: "출처는 싱크 i 와 S(i) 가 아닌 두 직기약 표현 X, Y 에서 S_i^+ 가 Hom(X, Y) 와 그 부분공간 Rad^n(X, Y), 몫공간 Irr(X, Y) 의 동형을 준다는 것을 보인다. 사상의 부분은 S_i^- S_i^+ X 와 X 를, S_i^- S_i^+ Y 와 Y 를 같은 것으로 보고 S_i^- 를 역으로 써서 얻는다. 이 항목은 사상의 공간만 다루고, 직기약이라는 가정 없이 싱크 i 에 놓을 선형사상을 직접 만들어 증명한다. 필요한 가정이 한쪽 표현에만 있다는 것과 가정이 없을 때의 핵을 함께 적는다."
+    note: "출처는 싱크 i 와 S(i) 가 아닌 두 직기약 표현 X, Y 에서 S_i^+ 가 Hom(X, Y) 와 그 부분공간 Rad^n(X, Y), 몫공간 Irr(X, Y) 의 동형을 준다는 것을 보인다. 사상의 부분은 S_i^- S_i^+ X 와 X 를, S_i^- S_i^+ Y 와 Y 를 같은 것으로 보고 S_i^- 를 역으로 써서 얻는다. 이 항목은 직기약이라는 가정 없이 싱크 i 에 놓을 선형사상을 직접 만들어 증명한다. 필요한 가정이 한쪽 표현에만 있다는 것과 가정이 없을 때의 핵을 함께 적는다. (6)은 (1), (2)의 핵의 차원과 오일러 형식의 계산으로 얻는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 무작위 표현의 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30
@@ -21,7 +21,7 @@ added: 2026-12-30
 ---
 
 :::statement
-$F$는 [[field|체]]이고 $Q$는 [[quiver|퀴버]]이다. 표현, 사상, 벡터공간 $\operatorname{Hom}_Q(V, W)$, $\operatorname{End}_Q(V)$, $\mathsf{S}_i$는 [[representation-of-a-quiver|퀴버의 표현과 사상]]의 것이고, 싱크, 소스, $\sigma_iQ$는 [[reflections-on-dimension-vectors|차원벡터의 반사]]의 것이다. $\xi_{V,i}$, $\zeta_{V,i}$, $\mathcal{R}_i^+$, $\mathcal{R}_i^-$는 [[reflection-functor|반사 함자]]의 것이다. 직기약 표현은 [[indecomposable-module|직기약가군과 직기약 표현]]의 것, 싱크의 열과 소스의 열, $Q^{[t]}$는 [[sinks-sources-and-admissible-orderings|퀴버의 허용 순서]]의 것, $V^{[t]}$와 $x^{[t]}$는 [[reflection-functors-and-indecomposables|반사 함자와 직기약 표현]]의 (3)의 것이다. $V$, $W$는 $Q$의 표현이고, 유한차원이 아니어도 될 때에는 그렇게 적는다.
+$F$는 [[field|체]]이고 $Q$는 [[quiver|퀴버]]이다. 표현, 사상, 벡터공간 $\operatorname{Hom}_Q(V, W)$, $\operatorname{End}_Q(V)$, $\mathsf{S}_i$는 [[representation-of-a-quiver|퀴버의 표현과 사상]]의 것이고, 싱크, 소스, $\sigma_iQ$는 [[reflections-on-dimension-vectors|차원벡터의 반사]]의 것이다. $\xi_{V,i}$, $\zeta_{V,i}$, $\mathcal{R}_i^+$, $\mathcal{R}_i^-$는 [[reflection-functor|반사 함자]]의 것이다. 직기약 표현은 [[indecomposable-module|직기약가군과 직기약 표현]]의 것, 싱크의 열과 소스의 열, $Q^{[t]}$는 [[sinks-sources-and-admissible-orderings|퀴버의 허용 순서]]의 것, $V^{[t]}$와 $x^{[t]}$는 [[reflection-functors-and-indecomposables|반사 함자와 직기약 표현]]의 (3)의 것이다. $V$, $W$는 $Q$의 표현이고, 유한차원이 아니어도 될 때에는 그렇게 적는다. (6)의 $\operatorname{Ext}^1_Q(V, W)$는 [[first-extension-space-of-representations|퀴버의 표현의 확대와 Ext¹]]의 것이다.
 
 1. (싱크) $i$가 $Q$의 싱크이고
    $$
@@ -65,10 +65,32 @@ $F$는 [[field|체]]이고 $Q$는 [[quiver|퀴버]]이다. 표현, 사상, 벡�
    - (i) $j_1, \dots, j_T$가 $Q$의 싱크의 열이고 $V$가 직기약 표현이며 $V^{[T]} \ne 0$이면, $f$에 $\mathcal{R}_{j_1}^+, \dots, \mathcal{R}_{j_T}^+$를 차례로 쓰는 함수는 동형사상 $\operatorname{Hom}_Q(V, W) \to \operatorname{Hom}_{Q^{[T]}}(V^{[T]}, W^{[T]})$이다. $W$는 직기약 표현이 아니어도 된다.
    - (ii) $j_1, \dots, j_T$가 $Q$의 소스의 열이고 $W$가 직기약 표현이며 $W^{[T]} \ne 0$이면, $f$에 $\mathcal{R}_{j_1}^-, \dots, \mathcal{R}_{j_T}^-$를 차례로 쓰는 함수는 동형사상 $\operatorname{Hom}_Q(V, W) \to \operatorname{Hom}_{Q^{[T]}}(V^{[T]}, W^{[T]})$이다. $V$는 직기약 표현이 아니어도 된다.
 5. (단순표현에 이르는 표현) $j_1, \dots, j_T$가 $Q$의 싱크의 열이거나 소스의 열이고, $V$가 유한차원인 직기약 표현이며 $V^{[T]} = 0$이면 $\operatorname{End}_Q(V) = \{c\,1_V : c \in F\}$이다.
+6. (확대의 공간의 차원) $V$, $W$가 유한차원 표현이라 하자.
+   - (i) $i$가 $Q$의 싱크이고 $V' = \mathcal{R}_i^+V$, $W' = \mathcal{R}_i^+W$이면
+     $$
+     \begin{aligned}
+     &\dim_F \operatorname{Ext}^1_Q(V, W) \\
+     &= \dim_F \operatorname{Ext}^1_{\sigma_iQ}(V', W') \\
+     &\quad + \dim_F(W_i/\operatorname{Ran} \xi_{W,i}) \\
+     &\qquad \cdot \dim_F V'_i
+     \end{aligned}
+     $$
+     이다. 따라서 $\xi_{W,i}$가 전사이면 $\operatorname{Ext}^1_Q(V, W)$와 $\operatorname{Ext}^1_{\sigma_iQ}(V', W')$의 차원이 같다. $V$에는 가정이 없다.
+   - (ii) $i$가 $Q$의 소스이고 $V' = \mathcal{R}_i^-V$, $W' = \mathcal{R}_i^-W$이면
+     $$
+     \begin{aligned}
+     &\dim_F \operatorname{Ext}^1_Q(V, W) \\
+     &= \dim_F \operatorname{Ext}^1_{\sigma_iQ}(V', W') \\
+     &\quad + \dim_F \operatorname{Ker} \zeta_{V,i} \\
+     &\qquad \cdot \dim_F W'_i
+     \end{aligned}
+     $$
+     이다. 따라서 $\zeta_{V,i}$가 단사이면 $\operatorname{Ext}^1_Q(V, W)$와 $\operatorname{Ext}^1_{\sigma_iQ}(V', W')$의 차원이 같다. $W$에는 가정이 없다.
+   - (iii) $i$가 싱크이고 $\xi_{V,i}$, $\xi_{W,i}$가 전사이거나, $i$가 소스이고 $\zeta_{V,i}$, $\zeta_{W,i}$가 단사이면, $\operatorname{Hom}$과 $\operatorname{Ext}^1$의 차원이 모두 보존된다.
 :::
 
 :::english
-$F$ is a field and $Q$ is a quiver. Representations, morphisms, the vector spaces $\operatorname{Hom}_Q(V, W)$, $\operatorname{End}_Q(V)$ and $\mathsf{S}_i$ are those of the item on representations of a quiver; sinks, sources and $\sigma_iQ$ are those of the item on reflections on dimension vectors. $\xi_{V,i}$, $\zeta_{V,i}$, $\mathcal{R}_i^+$ and $\mathcal{R}_i^-$ are those of the item on reflection functors. Indecomposable representations are those of the item on indecomposable modules and representations; sink sequences, source sequences and $Q^{[t]}$ are those of the item on admissible orderings; $V^{[t]}$ and $x^{[t]}$ are those of (3) of the item on reflection functors and indecomposable representations. $V$ and $W$ are representations of $Q$; it is stated where they need not be finite-dimensional.
+$F$ is a field and $Q$ is a quiver. Representations, morphisms, the vector spaces $\operatorname{Hom}_Q(V, W)$, $\operatorname{End}_Q(V)$ and $\mathsf{S}_i$ are those of the item on representations of a quiver; sinks, sources and $\sigma_iQ$ are those of the item on reflections on dimension vectors. $\xi_{V,i}$, $\zeta_{V,i}$, $\mathcal{R}_i^+$ and $\mathcal{R}_i^-$ are those of the item on reflection functors. Indecomposable representations are those of the item on indecomposable modules and representations; sink sequences, source sequences and $Q^{[t]}$ are those of the item on admissible orderings; $V^{[t]}$ and $x^{[t]}$ are those of (3) of the item on reflection functors and indecomposable representations. $V$ and $W$ are representations of $Q$; it is stated where they need not be finite-dimensional. The space $\operatorname{Ext}^1_Q(V, W)$ in (6) is that of the item on extensions of representations.
 
 1. (Sink) Let $i$ be a sink of $Q$ and let
    $$
@@ -110,6 +132,28 @@ $F$ is a field and $Q$ is a quiver. Representations, morphisms, the vector space
    - (i) If $j_1, \dots, j_T$ is a sink sequence of $Q$, $V$ is indecomposable and $V^{[T]} \ne 0$, then applying $\mathcal{R}_{j_1}^+, \dots, \mathcal{R}_{j_T}^+$ in turn to $f$ is an isomorphism $\operatorname{Hom}_Q(V, W) \to \operatorname{Hom}_{Q^{[T]}}(V^{[T]}, W^{[T]})$. $W$ need not be indecomposable.
    - (ii) If $j_1, \dots, j_T$ is a source sequence of $Q$, $W$ is indecomposable and $W^{[T]} \ne 0$, then applying $\mathcal{R}_{j_1}^-, \dots, \mathcal{R}_{j_T}^-$ in turn to $f$ is an isomorphism $\operatorname{Hom}_Q(V, W) \to \operatorname{Hom}_{Q^{[T]}}(V^{[T]}, W^{[T]})$. $V$ need not be indecomposable.
 5. (Representations that reach a simple one) If $j_1, \dots, j_T$ is a sink sequence or a source sequence of $Q$, $V$ is a finite-dimensional indecomposable representation and $V^{[T]} = 0$, then $\operatorname{End}_Q(V) = \{c\,1_V : c \in F\}$.
+6. (Dimension of the extension space) Let $V$ and $W$ be finite-dimensional representations.
+   - (i) If $i$ is a sink of $Q$, $V' = \mathcal{R}_i^+V$ and $W' = \mathcal{R}_i^+W$, then
+     $$
+     \begin{aligned}
+     &\dim_F \operatorname{Ext}^1_Q(V, W) \\
+     &= \dim_F \operatorname{Ext}^1_{\sigma_iQ}(V', W') \\
+     &\quad + \dim_F(W_i/\operatorname{Ran} \xi_{W,i}) \\
+     &\qquad \cdot \dim_F V'_i.
+     \end{aligned}
+     $$
+     Hence if $\xi_{W,i}$ is surjective, $\operatorname{Ext}^1_Q(V, W)$ and $\operatorname{Ext}^1_{\sigma_iQ}(V', W')$ have the same dimension. Nothing is assumed about $V$.
+   - (ii) If $i$ is a source of $Q$, $V' = \mathcal{R}_i^-V$ and $W' = \mathcal{R}_i^-W$, then
+     $$
+     \begin{aligned}
+     &\dim_F \operatorname{Ext}^1_Q(V, W) \\
+     &= \dim_F \operatorname{Ext}^1_{\sigma_iQ}(V', W') \\
+     &\quad + \dim_F \operatorname{Ker} \zeta_{V,i} \\
+     &\qquad \cdot \dim_F W'_i.
+     \end{aligned}
+     $$
+     Hence if $\zeta_{V,i}$ is injective, $\operatorname{Ext}^1_Q(V, W)$ and $\operatorname{Ext}^1_{\sigma_iQ}(V', W')$ have the same dimension. Nothing is assumed about $W$.
+   - (iii) If $i$ is a sink and $\xi_{V,i}$, $\xi_{W,i}$ are surjective, or $i$ is a source and $\zeta_{V,i}$, $\zeta_{W,i}$ are injective, then the dimensions of both $\operatorname{Hom}$ and $\operatorname{Ext}^1$ are preserved.
 :::
 
 ## 직관
@@ -119,6 +163,8 @@ $V$에서 $W$로 가는 사상은 꼭짓점마다 선형사상을 하나씩 갖�
 반대로 다른 성분들만 보고 $f_i$를 만들려면, 같은 $v$를 다르게 적었을 때 같은 값이 나와야 합니다. 그 차이는 들어오는 벡터들 사이의 관계식이고, 관계식을 관계식으로 보낸다는 것이 바로 반사한 쪽에서 사상이라는 조건입니다. 반사는 "$f_i$가 잘 정해진다"는 조건을 "$i$에서도 사상이다"라는 조건으로 바꾸어 적습니다.
 
 $V_i$에 닿지 않는 부분이 있으면 그 부분에서 $f_i$는 아무렇게나 정할 수 있습니다. 이 자유가 (1)의 핵입니다. 소스에서는 조건이 $V$가 아니라 $W$ 쪽에 있습니다. $f_i(v)$는 나가는 화살표를 따라간 뒤의 값들로 정해져야 하고, $W_i$에서 나가는 사상들이 함께 단사이면 하나로 정해집니다.
+
+$\operatorname{Ext}^1$의 차원은 조건이 놓이는 쪽이 바뀝니다. 싱크 $i$의 단순표현 $\mathsf{S}_i$는 부분으로 붙을 수는 있어도 몫으로는 갈라지지 않게 붙을 수 없습니다. 그래서 $V$에 $\mathsf{S}_i$가 들어 있는 것은 확대에 영향을 주지 않고, $W$에 들어 있는 $\mathsf{S}_i$가 사라지면 그만큼의 확대도 사라집니다.
 
 ## 증명
 
@@ -171,6 +217,39 @@ $$
 (ii) $1 \le t \le T$이면 같은 항목의 (3)의 (i)과 (1)을 $W$에 써서 $\zeta_{W^{[t-1]},j_t}$는 단사이다. (2)의 (ii)를 $Q^{[t-1]}$, $V^{[t-1]}$, $W^{[t-1]}$에 쓰고 $T$개를 합성한다.
 
 **(5)의 증명.** 반사 함자와 직기약 표현의 (3)의 (i)에 의해 $V^{[t-1]} \cong \mathsf{S}_{j_t}$인 $t$가 있다. 가장 작은 것을 $t$라 하자. $1 \le u \le t - 1$이면 같은 (3)의 (i)을 $T = t - 1$에 써서 $V^{[u-1]}$은 $\mathsf{S}_{j_u}$와 동형이 아닌 직기약 표현이고, 그 항목의 (1)에 의해 (3)을 $Q^{[u-1]}$과 $V^{[u-1]}$에 쓸 수 있다. 그러므로 $\operatorname{End}_Q(V)$는 $\operatorname{End}_{Q^{[t-1]}}(V^{[t-1]})$과 $F$ 위의 벡터공간으로 동형이다. $V^{[t-1]} \cong \mathsf{S}_{j_t}$이고, $\mathsf{S}_{j_t}$의 자기준동형은 $1$차원 공간 $F$의 선형사상이므로 이 공간은 $1$차원이다. $1_V \ne 0$이므로 $\operatorname{End}_Q(V)$의 원소는 $c\,1_V$뿐이다.
+
+**(6)의 증명.** $x = \underline{\dim}\,V$, $y = \underline{\dim}\,W$라 하자. [[euler-form-as-hom-minus-ext|Hom 과 Ext¹ 의 차원의 차]]의 (1)의 오른쪽은 [[tits-form-of-a-quiver|오일러 형식과 티츠 형식]]의 $\langle x, y \rangle_Q$이므로, $Q$와 $\sigma_iQ$에서
+$$
+\begin{aligned}
+&\dim_F \operatorname{Ext}^1_Q(V, W) \\
+&= \dim_F \operatorname{Hom}_Q(V, W) - \langle x, y \rangle_Q
+\end{aligned}
+$$
+와 $V'$, $W'$에 대한 같은 식이 성립한다. $\langle \cdot, \cdot \rangle_{\sigma_iQ}$를 $\langle \cdot, \cdot \rangle'$으로 쓴다. 아래에서 "반사의 (3), (4)"는 [[reflections-on-dimension-vectors|차원벡터의 반사]]의 (3)의 (ii)와 (4)이다. $s_i(e_i) = -e_i$이고 $\langle s_i(x), s_i(y) \rangle' = \langle x, y \rangle_Q$이다.
+
+(i) $m = \dim_F(V_i/\operatorname{Ran} \xi_{V,i})$, $l = \dim_F(W_i/\operatorname{Ran} \xi_{W,i})$라 하자. 반사 함자의 (3)에 의해 $\underline{\dim}\,V' = s_i(x) + m\,e_i$, $\underline{\dim}\,W' = s_i(y) + l\,e_i$이다. $i$는 $Q$의 싱크이고 $\sigma_iQ$의 소스이므로, 반사의 (3), (4)에 의해 $\langle e_i, s_i(y) \rangle' = -\langle e_i, y \rangle_Q = -y_i$이고, 모든 $z$에서 $\langle z, e_i \rangle' = z_i$이다. 형식은 쌍선형이므로
+$$
+\begin{aligned}
+&\langle \underline{\dim}\,V', \underline{\dim}\,W' \rangle' \\
+&= \langle s_i(x), s_i(y) \rangle' + m\langle e_i, s_i(y) \rangle' \\
+&\quad + l\,\langle \underline{\dim}\,V', e_i \rangle' \\
+&= \langle x, y \rangle_Q - m\,y_i + l \dim_F V'_i
+\end{aligned}
+$$
+이다. (1)의 (iii)에 의해 $\dim_F \operatorname{Hom}_{\sigma_iQ}(V', W') = \dim_F \operatorname{Hom}_Q(V, W) - m\,y_i$이다. 둘을 빼면 $m\,y_i$가 지워지고 $\dim_F \operatorname{Ext}^1_{\sigma_iQ}(V', W') = \dim_F \operatorname{Ext}^1_Q(V, W) - l \dim_F V'_i$이다.
+
+(ii) $m = \dim_F \operatorname{Ker} \zeta_{V,i}$, $l = \dim_F \operatorname{Ker} \zeta_{W,i}$라 하면 $\underline{\dim}\,V' = s_i(x) + m\,e_i$, $\underline{\dim}\,W' = s_i(y) + l\,e_i$이다. $i$는 $Q$의 소스이고 $\sigma_iQ$의 싱크이므로 $\langle s_i(x), e_i \rangle' = -\langle x, e_i \rangle_Q = -x_i$이고, 모든 $z$에서 $\langle e_i, z \rangle' = z_i$이다. 따라서
+$$
+\begin{aligned}
+&\langle \underline{\dim}\,V', \underline{\dim}\,W' \rangle' \\
+&= \langle s_i(x), s_i(y) \rangle' + l\,\langle s_i(x), e_i \rangle' \\
+&\quad + m\langle e_i, \underline{\dim}\,W' \rangle' \\
+&= \langle x, y \rangle_Q - l\,x_i + m \dim_F W'_i
+\end{aligned}
+$$
+이다. (2)의 (iii)에 의해 $\dim_F \operatorname{Hom}_{\sigma_iQ}(V', W') = \dim_F \operatorname{Hom}_Q(V, W) - l\,x_i$이므로, 빼면 (ii)의 식이다.
+
+(iii) $\operatorname{Hom}$은 (1)의 (ii)와 (2)의 (ii), $\operatorname{Ext}^1$은 (i)과 (ii)이다.
 :::
 
 ## 예시와 반례
@@ -185,6 +264,12 @@ $1 \to 2$에서 $P = (F \to F,\ i_F)$이고 $W = \mathsf{S}_2$라 합시다. $\x
 
 :::counterexample[출발하는 표현에 단순표현이 떨어져 나올 때]
 $1 \to 2$에서 $V = \mathsf{S}_2$이고 $W = P$라 합시다. $1$을 $W_2$의 $c$로 보내는 사상이 $c \in F$마다 있으므로 $\operatorname{Hom}_Q(\mathsf{S}_2, P)$는 $1$차원입니다. 그러나 $\mathcal{R}_2^+\mathsf{S}_2 = 0$이므로 반사한 뒤의 사상의 공간은 $\{0\}$입니다. (1)의 (iii)의 핵의 차원은 $1 \cdot 1 = 1$입니다. (1)의 (ii)에서 가정을 $\xi_{V,i}$가 아니라 $\xi_{W,i}$가 전사라는 것으로 바꾸면 거짓이 됩니다. 이 예에서 $\xi_{P,2}$는 전사입니다.
+:::
+
+:::counterexample[도착하는 표현의 단순표현과 함께 사라지는 확대]
+$1 \to 2$에서 $V = \mathsf{S}_1$, $W = \mathsf{S}_2$라 합시다. [[first-extension-space-of-representations|퀴버의 표현의 확대와 Ext¹]]의 (7)에 의해 $\operatorname{Ext}^1_Q(\mathsf{S}_1, \mathsf{S}_2)$는 $1$차원입니다. 그러나 $\mathcal{R}_2^+\mathsf{S}_2 = 0$이므로 반사한 뒤에는 $\{0\}$입니다. $\xi_{V,2}$는 $V_2 = \{0\}$이라 전사인데 $\xi_{W,2}$는 전사가 아닙니다. $\mathcal{R}_2^+\mathsf{S}_1$은 $2$에서 $1$차원이므로 (6)의 (i)의 끝 항은 $1 \cdot 1 = 1$이고 식이 맞습니다.
+
+거꾸로 $V = \mathsf{S}_2$, $W = \mathsf{S}_1$이면 $\operatorname{Ext}^1_Q(\mathsf{S}_2, \mathsf{S}_1) = \{0\}$이고 반사한 뒤에도 $\{0\}$입니다. 출발하는 표현에 $\mathsf{S}_2$가 있는 것은 $\operatorname{Ext}^1$의 차원을 바꾸지 않습니다.
 :::
 
 ## 확인 질문
