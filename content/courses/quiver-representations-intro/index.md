@@ -5,7 +5,7 @@ summary: 점과 화살표로 된 그림의 점마다 벡터공간을, 화살표�
 level: undergrad
 order: 90
 track: 대수
-requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algebra, linear-algebra-3, polynomials-fields-and-galois, ring-theory-2, complex-linear-algebra, modules-over-euclidean-domains, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-2, modules-2, noncommutative-algebra-intro, lie-algebras-and-root-systems]
+requires: [complex-numbers, model-theory-intro, language-of-math, number-theory-intro, abstract-algebra, linear-algebra, linear-algebra-3, polynomials-fields-and-galois, ring-theory-2, complex-linear-algebra, modules-over-euclidean-domains, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-2, modules-2, noncommutative-algebra-intro, lie-algebras-and-root-systems]
 status: in-progress
 planned_units:
   - "가브리엘 정리"
