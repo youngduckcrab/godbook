@@ -5,10 +5,9 @@ summary: 유한 개의 질점의 운동을 뉴턴 방정식의 해로 정의하�
 level: undergrad
 order: 93
 track: 해석
-requires: [linear-algebra-2, spectral-graph-theory, language-of-math, series-and-power-series, complex-numbers, linear-algebra-4, complex-linear-algebra, linear-algebra, analysis-intro, topology-intro, linear-algebra-3, riemann-integral, polynomials-fields-and-galois, improper-integrals, multivariable-analysis, multivariable-analysis-2, ordinary-differential-equations, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces, matrix-groups-and-lie-algebras, differential-forms-and-stokes, dynamical-systems-intro, calculus-of-variations-intro, differential-topology-intro]
+requires: [linear-algebra-2, spectral-graph-theory, language-of-math, series-and-power-series, complex-numbers, linear-algebra-4, complex-linear-algebra, linear-algebra, analysis-intro, topology-intro, linear-algebra-3, riemann-integral, polynomials-fields-and-galois, improper-integrals, multivariable-analysis, multivariable-analysis-2, ordinary-differential-equations, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces, matrix-groups-and-lie-algebras, differential-forms-and-stokes, dynamical-systems-intro, calculus-of-variations-intro, differential-topology-intro, metric-spaces-and-completeness, lebesgue-integration]
 status: in-progress
 planned_units:
-  - 해밀턴 역학과 푸아송 괄호
   - 정준변환과 심플렉틱 기하
   - 적분가능계
 ---
