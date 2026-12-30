@@ -11,13 +11,13 @@ requires: [field, integral-domain, ideal, maximal-and-prime-ideals, divisibility
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Affine varieties 장, Prime ideals correspond to irreducible affine varieties 절의 정리 Prime ⟺ irreducible 과 증명 (tex/alg-geom/affine-var.tex:372–386), Maximal ideals 절 (457–515); Affine varieties as ringed spaces 장, A few harder problems to think about 절의 둘째 문제 (a) (tex/alg-geom/zariski.tex:551–557)"
+    loc: "Affine varieties 장, Prime ideals correspond to irreducible affine varieties 절의 정리 Prime ⟺ irreducible 과 증명 (tex/alg-geom/affine-var.tex:372–385), 같은 절의 두 축의 예 (355–360)과 포물선과 한 점의 예 (438–441), Maximal ideals 절 (457–514), Hilbert's Nullstellensatz 의 진술 (193–205); Affine varieties as ringed spaces 장, A few harder problems to think about 절의 둘째 문제 (a) (tex/alg-geom/zariski.tex:552–561)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. 출처의 정리는 근기 아이디얼 I 와 공집합이 아닌 V(I) 에 대하여 I 가 소 아이디얼인 것과 V(I) 가 기약인 것이 같다고 하고, 한쪽 방향을 증명하고 다른 쪽은 비슷하다고 적는다. 이 항목의 (3)은 아무 체와 아무 부분집합 W 에 대하여 Van(W) 로 쓴다. Maximal ideals 절은 (4)를 적으면서, 극대 아이디얼이 모두 이 꼴이라는 영점정리의 증명은 다른 문헌으로 넘긴다. 둘째 문제 (a)는 대수적 집합에 줄어드는 닫힌집합의 무한 사슬이 없음을 보이라는 것으로 (1)의 극소 조건과 짝이 되는 말이다."
+    note: "출처의 바탕 체는 복소수체이다. 출처의 정리는 근기 아이디얼 I 와 공집합이 아닌 V(I) 에 대하여 I 가 소 아이디얼인 것과 V(I) 가 기약인 것이 같다고 하고, 한쪽 방향을 증명하고 다른 쪽은 비슷하다고 적는다. 이 항목의 (3)은 아무 체와 아무 부분집합 W 에 대하여 Van(W) 로 쓴다. Maximal ideals 절은 (4)를 적으면서, 극대 아이디얼이 모두 이 꼴이라는 영점정리의 증명은 다른 문헌으로 넘긴다. 둘째 문제 (a)는 대수적 집합에 줄어드는 닫힌집합의 무한 사슬이 없음을 보이라는 것으로 (1)의 극소 조건과 짝이 되는 말이다. (2)는 193–205줄의 영점정리를 전단사로 적은 것이다. 예 '포물선과 점 하나'는 출처의 포물선과 한 점의 예와 같은 꼴이고, 예 '두 직선과 겹친 인수'의 두 직선은 출처의 두 축의 예에 있다. 확인 질문 '대수적으로 닫힌 체 k 에서 k¹ 의 기약인 대수적 집합은 무엇인가?'의 답은 출처의 𝔸¹ 의 예 (346–354)에 있다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "2절 끝의 문단 (Exercise 1 앞, p.7), 3절 Theorem 3.2 와 Remark 3.3 (p.8)"
+    loc: "2절 Theorem 2.5 (p.5), Corollary 2.6 (p.6), 끝의 문단 (Exercise 1 앞, p.7), 3절 Theorem 3.2 와 Remark 3.3 (p.8), Exercise 1 (p.13)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. 2절 끝의 문단이 닫힌집합과 근기 아이디얼의 전단사((2))를 영점정리의 따름으로 적는다. Remark 3.3 은 기약 성분으로의 분해가 rad I 를 극소 소 아이디얼의 교집합으로 쓰는 것에 해당한다고 하고 증명은 다른 문헌으로 넘긴다. 이 항목의 (5)가 그것이다."
+    note: "출처의 바탕 체는 복소수체이다. 2절 끝의 문단이 닫힌집합과 근기 아이디얼의 전단사((2))를 영점정리의 따름으로 적는다. Remark 3.3 은 기약 성분으로의 분해가 rad I 를 극소 소 아이디얼의 교집합으로 쓰는 것에 해당한다고 하고 증명은 다른 문헌으로 넘긴다. 이 항목의 (5)가 그것이다. Theorem 2.5 는 (4)의 극대 아이디얼의 꼴이고, Corollary 2.6 은 (2)의 마지막 문장이다. 3절 Exercise 1 은 진아이디얼 I 에 대하여 Z(I) 가 기약인 것과 I 가 소 아이디얼인 것이 같음을 보이라고 한다. 이 항목의 (3)은 I 자리에 rad I 를 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

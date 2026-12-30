@@ -10,13 +10,13 @@ summary: 다항식의 공통 영점으로 나타나는 집합을 닫힌집합으
 requires: [family-of-sets, de-morgan-laws-sets, finite-set, function, image-and-preimage, field, ideal, ideal-generated-by-finitely-many-elements, polynomial-ring-in-several-variables, substitution-in-several-variables, properties-of-polynomial-rings-in-several-variables, algebraic-set, vanishing-ideal, maximal-condition-on-submodules, hilbert-basis-theorem-for-the-maximal-condition, topological-space, topology-examples, closed-set, neighborhood, interior-and-closure, basis-of-a-given-topology, subspace-topology, hausdorff-space, compact-space, continuous-map, continuity-criteria, number-of-functions]
 sources:
   - ref: borisov-adventures-algebraic-geometry
-    loc: "2절 Algebraic subsets of Cⁿ and Hilbert's Nullstellensatz, Z(S) 의 성질의 목록과 Definition 2.4 및 그 뒤 문단 (p.5), Exercise 2 (p.7)"
+    loc: "2절 Algebraic subsets of Cⁿ and Hilbert's Nullstellensatz, Z(S) 의 성질의 목록과 Examples 와 Definition 2.4 및 그 뒤 문단 (p.5), Exercise 2 (p.7)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. Definition 2.4 는 Z(I) 꼴의 집합을 닫힌집합으로 하여 위상을 정하고, 그 뒤 문단이 유한 합집합과 임의의 교집합도 이 꼴이라는 것을 까닭으로 든다. 이 항목의 (1)이다. n = 1 에서 닫힌 진부분집합이 정확히 유한집합이라는 것((5))과 하우스도르프가 아니라는 것((6))도 그 문단에 있다. Exercise 2 는 Z(I(V)) 가 V 의 폐포임을 보이라는 문제이고 (2)가 그것이다."
+    note: "출처의 바탕 체는 복소수체이다. Definition 2.4 는 Z(I) 꼴의 집합을 닫힌집합으로 하여 위상을 정하고, 그 뒤 문단이 유한 합집합과 임의의 교집합도 이 꼴이라는 것을 까닭으로 든다. 이 항목의 (1)이다. n = 1 에서 닫힌 진부분집합이 정확히 유한집합이라는 것((5))과 하우스도르프가 아니라는 것((6))도 그 문단에 있다. Exercise 2 는 Z(I(V)) 가 V 의 폐포임을 보이라는 문제이고 (2)가 그것이다. (2)의 앞 문장의 바탕이 되는, 한 점이 일차식 n 개의 공통 영점이라는 것은 p.5 의 Examples 에 있다."
   - ref: chen-napkin
-    loc: "Affine varieties as ringed spaces 장: The Zariski topology on 𝔸ⁿ 절의 정의와 𝔸¹ 의 예 (tex/alg-geom/zariski.tex:62–96), The Zariski topology on affine varieties 절의 정의와 예, 명제 (199–240), A few harder problems to think about 절의 첫째와 둘째 문제 (546–562)"
+    loc: "Affine varieties as ringed spaces 장: The Zariski topology on 𝔸ⁿ 절의 정의와 𝔸¹ 의 예 (tex/alg-geom/zariski.tex:63–94), The Zariski topology on affine varieties 절의 정의와 예, 명제와 바로 뒤의 물음 (199–244), A few harder problems to think about 절의 첫째와 둘째 문제 (547–562); Affine varieties 장, 𝔸¹ 의 다양체와 합집합, 교집합의 정리 (tex/alg-geom/affine-var.tex:250–284)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. 출처는 대수적 집합 V 안에서 D(f) 를 정하고 distinguished open set 이라 부른다. D(fg) = D(f) ∩ D(g) 는 그 명제에 있고, 𝔸ⁿ 이 하우스도르프가 아니라는 것과 대수적 집합이 콤팩트라는 것은 증명 없이 문제로 낸다. '원점을 뺀 평면'은 출처의 D(x) ∪ D(y) 의 예이다. 이 항목은 콤팩트를 kⁿ 의 모든 부분집합에 대하여 보인다."
+    note: "출처의 바탕 체는 복소수체이다. 출처는 대수적 집합 V 안에서 D(f) 를 정하고 distinguished open set 이라 부른다. D(fg) = D(f) ∩ D(g) 는 그 명제에 있고, 𝔸ⁿ 이 하우스도르프가 아니라는 것과 대수적 집합이 콤팩트라는 것은 증명 없이 문제로 낸다. '원점을 뺀 평면'은 출처의 D(x) ∪ D(y) 의 예이다. 이 항목은 콤팩트를 kⁿ 의 모든 부분집합에 대하여 보인다. 확인 질문 'k² 에서 D(X) ∩ D(Y) 를 주열린집합 하나로 쓰면?'은 그 명제 뒤의 물음과 같다. (1)의 합집합과 교집합은 Affine varieties 장의 정리이고, 출처는 증명을 독자에게 맡긴다. 같은 장은 {0, 1, 2, …} 이 𝔸¹ 의 affine variety 가 아니라고 적는데, 예 '정수점의 폐포'가 같은 생각이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

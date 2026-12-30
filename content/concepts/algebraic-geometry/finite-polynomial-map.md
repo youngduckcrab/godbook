@@ -11,7 +11,7 @@ requires: [function, injective-surjective-bijective, finite-set, field, subring,
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Lemma 05DR (algebra.tex:7838–7860), Lemma 00GQ (algebra.tex:7741 이하), Lemma 00OY (algebra.tex:28043–28075)"
+    loc: "Lemma 05DR (algebra.tex:7838–7857), Lemma 00GQ (algebra.tex:7741–7769), Lemma 00OY (algebra.tex:28042–28072)"
     checked: original
     note: "출처는 환의 스펙트럼으로 말한다. 05DR 은 유한 확대에서 소 아이디얼 위의 섬유가 유한하다는 것, 00GQ 는 정수적 확대에서 소 아이디얼마다 그 위에 소 아이디얼이 있다는 것, 00OY 는 체 위의 유한생성 대수의 뇌터 정규화이다. 이 항목은 이 사실들을 대수적 집합의 점으로 옮겨 말한다. (1)은 좌표가 만족하는 모닉 방정식의 근을 세는 증명이다."
 status: reviewed

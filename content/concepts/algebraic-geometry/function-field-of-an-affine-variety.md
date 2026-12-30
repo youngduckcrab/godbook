@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "Definition 3.5 는 기약인 Z(I) 의 몫환 ℂ[x₁, …, x_n]/I 의 분수체를 field of rational functions 라 부른다. 이 항목은 몫환 대신 좌표환으로 쓰고 아무 체에서 말한다. 정의역과 값에 관한 (1)–(6)의 증명은 분수체와 좌표환의 성질에서 직접 썼다."
   - ref: chen-napkin
-    loc: "Affine varieties as ringed spaces 장: rational function 의 정의와 regular function 의 정의 (tex/alg-geom/zariski.tex:341–362)"
+    loc: "Affine varieties as ringed spaces 장: rational function 의 정의와 regular function 의 정의, 그 앞의 물음 (tex/alg-geom/zariski.tex:341–357)"
     checked: original
-    note: "출처는 복소수체 위에서 열린집합 U 위의 유리함수를 U 에서 분모가 0 이 아닌 몫 f/g 로 정한다. 이 항목의 유리함수는 분수체의 원소이고, 값을 갖는 점은 정의역으로 따로 정한다."
+    note: "출처는 복소수체 위에서 열린집합 U 위의 유리함수를 U 에서 분모가 0 이 아닌 몫 f/g 로 정한다. 이 항목의 유리함수는 분수체의 원소이고, 값을 갖는 점은 정의역으로 따로 정한다. 341줄 앞의 물음 (325–329)은 f/g 가 정해지는 점의 집합에 관한 것이고 (1)의 정의역이 열린집합이라는 것과 관련된다."
+  - ref: alecci-graffeo-stokes-classical-algebraic-geometry
+    loc: "1.2절 Definition 1.13 (p.5), Remark 1.17 (p.6)"
+    checked: original
+    note: "출처는 복소수체 위의 기약인 준사영 다양체 X 에서 𝔸¹ 로 가는 유리사상을 유리함수라 하고, 그 전체 ℂ(X) 가 환이며 X 가 기약이므로 체라고 적는다. 이 항목은 좌표환의 분수체로 정하고 값을 갖는 점을 나중에 정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

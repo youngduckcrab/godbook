@@ -11,13 +11,13 @@ requires: [finite-set, field, integral-domain, subring, ring-homomorphism, ideal
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Affine varieties 장: Affine varieties 절의 예 (tex/alg-geom/affine-var.tex:30–55), Prime ideals correspond to irreducible affine varieties 절의 두 축의 예 (355–360), Maximal ideals 절 (457–499); Affine varieties as ringed spaces 장, The Zariski topology on 𝔸ⁿ 절의 𝔸¹ 의 예 (tex/alg-geom/zariski.tex:70–96)"
+    loc: "Affine varieties 장: Affine varieties 절의 예 (tex/alg-geom/affine-var.tex:42–55), 𝔸¹ 의 다양체 (250–265), Prime ideals correspond to irreducible affine varieties 절의 두 축의 예 (355–360), Maximal ideals 절 (457–501); Affine varieties as ringed spaces 장, The Zariski topology on 𝔸ⁿ 절의 𝔸¹ 의 예 (tex/alg-geom/zariski.tex:70–94); Morphisms of varieties 장 끝의 문제 (tex/alg-geom/quasi-proj.tex:430–436)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. (2)의 두 직선이 기약이 아니라는 것과 (5)의 근거가 되는 𝔸¹ 의 닫힌집합은 출처의 예에 있다. (6)의 (i)은 Maximal ideals 절의 끝에서 드는 ℝ[x] 의 극대 아이디얼 (x²+1) 이다."
+    note: "출처의 바탕 체는 복소수체이다. (2)의 두 직선이 기약이 아니라는 것과 (5)의 근거가 되는 𝔸¹ 의 닫힌집합은 출처의 예에 있다. (6)의 (i)은 Maximal ideals 절의 끝에서 드는 ℝ[x] 의 극대 아이디얼 (x²+1) 이다. (4)의 곡선과 t 를 (t², t³) 으로 보내는 사상은 Morphisms of varieties 장 끝의 문제에 있다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "2절 첫머리의 예의 목록 (p.4), Exercise 3 (p.7), 3절 Definition 3.1 뒤의 예 (p.7), 사영 대수적 집합의 예의 목록의 Twisted cubic (p.13)"
+    loc: "2절 첫머리의 예의 목록 (p.4), Exercise 3 (p.7), 3절 Definition 3.1 뒤의 예 (p.7), 사영 대수적 집합의 예의 목록의 Twisted cubic (p.13), 각주 12.1 (p.53)"
     checked: original
-    note: "(4)의 x² = y³ 이 목록에 있다(이 항목은 두 부정원의 자리를 바꾸어 Y² = X³ 으로 쓴다). (1)의 곡선은 출처가 사영공간에서 식 셋으로 적는 Twisted cubic 의 아핀 부분이다. Definition 3.1 뒤에서 (2)의 분해를 든다. Exercise 3 은 영점정리의 여러 꼴이 실수체에서 깨지는 예를 찾으라는 문제이고, (6)이 그런 예이다."
+    note: "(4)의 x² = y³ 이 목록에 있다(이 항목은 두 부정원의 자리를 바꾸어 Y² = X³ 으로 쓴다). (1)의 곡선은 출처가 사영공간에서 식 셋으로 적는 Twisted cubic 의 아핀 부분이다. Definition 3.1 뒤에서 (2)의 분해를 든다. Exercise 3 은 영점정리의 여러 꼴이 실수체에서 깨지는 예를 찾으라는 문제이고, (6)이 그런 예이다. 각주 12.1 은 t 를 (t², t³) 으로 보내는 사상이 단사이지만 복소다양체의 매장이 아니라고 적는다. (4)의 매개화와 같은 사상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

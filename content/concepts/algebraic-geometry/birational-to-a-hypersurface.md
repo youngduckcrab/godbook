@@ -11,9 +11,13 @@ requires: [function, injective-surjective-bijective, field, integral-domain, sub
 proof: full
 sources:
   - ref: stacks-project-algebra
-    loc: "Lemma 00OY (algebra.tex:28043–28075)"
+    loc: "Lemma 00OY (algebra.tex:28042–28072)"
     checked: original
-    note: "00OY 는 체 위의 유한생성 대수의 뇌터 정규화이고, 정규화의 길이가 대수의 차원이라는 것을 함께 말한다. 이 항목의 증명의 첫 단계에 쓰는 사실이다. 정리의 진술과, 원시원으로 정규화에 원소 하나를 더하는 나머지 단계는 이 강의와 체론의 앞 항목들로 구성했다."
+    note: "00OY 는 체 위의 유한생성 대수의 뇌터 정규화이고, 정규화의 길이가 대수의 차원이라는 것을 함께 말한다. 이 항목의 증명의 첫 단계에 쓰는 사실이다. 원시원으로 정규화에 원소 하나를 더하는 나머지 단계는 이 강의와 체론의 앞 항목들로 구성했다."
+  - ref: bodnar-hauser-schicho-villamayor-plain-varieties
+    loc: "2절, Proposition 2.1 의 증명 (p.2)"
+    checked: original
+    note: "출처는 다양체가 초곡면과 쌍유리 동치라는 것을 원시원 정리의 내용으로 적고, 매끄러운 점의 둘레에서는 국소적인 동형까지 얻는다는 더 강한 진술을 일반적인 위치의 사영으로 증명한다. 이 항목은 표수 0 에서 앞의 것만 말하고, 사영 대신 뇌터 정규화와 원시원으로 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

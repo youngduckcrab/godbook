@@ -10,13 +10,13 @@ summary: 좌표가 모두 다항함수인 두 대수적 집합 사이의 함수�
 requires: [function, injective-surjective-bijective, inverse-function, field, ring-homomorphism, ideal, maximal-and-prime-ideals, algebraically-closed-field, polynomial-ring-in-several-variables, substitution-in-several-variables, algebraic-set, vanishing-ideal, finitely-generated-algebra, continuous-map, homeomorphism, zariski-topology, coordinate-ring-of-an-algebraic-set]
 sources:
   - ref: chen-napkin
-    loc: "Morphisms of varieties 장: Pulling back 절의 당김과 사상의 정의 (tex/alg-geom/quasi-proj.tex:55–72), 아핀 다양체의 사상은 다항식으로 주어진다는 정리와 증명 (161–187)"
+    loc: "Morphisms of varieties 장: Pulling back 절의 당김과 사상의 정의 (tex/alg-geom/quasi-proj.tex:55–78), 아핀 다양체의 사상은 다항식으로 주어진다는 정리와 증명 (161–185), The hyperbola effect 절의 쌍곡선의 예 (357–371), 장 끝의 문제 (430–436)"
     checked: original
-    note: "출처는 복소수체 위에서 사상을 '정칙함수의 당김이 정칙함수인 연속함수'로 정하고, 아핀 다양체 사이의 사상이 다항식 P₁, …, P_n 으로 주어진다는 것을 정리로 증명한다. 이 항목은 그 정리의 결론을 다항사상의 정의로 삼고 아무 체에서 말한다. 좌표함수를 당겨서 사상의 좌표를 얻는 출처의 방법을 (2)의 증명에서 쓴다. 출처는 당김을 f♯ 로 쓴다."
+    note: "출처는 복소수체 위에서 사상을, 정칙함수의 당김이 정칙함수인 연속함수로 정하고, 아핀 다양체 사이의 사상이 다항식 P₁, …, P_n 으로 주어진다는 것을 정리로 증명한다. 이 항목은 그 정리의 결론을 다항사상의 정의로 삼고 아무 체에서 말한다. 좌표함수를 당겨서 사상의 좌표를 얻는 출처의 방법을 (2)의 증명에서 쓴다. 출처는 당김을 f♯ 로 쓴다. 반례 '전단사인 다항사상이 동형사상이 아닌 경우'의 사상은 장 끝의 문제의 것이고, 반례 '다항사상의 상이 닫혀 있지 않은 경우'의 쌍곡선은 The hyperbola effect 절의 예와 같은 도형이다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "3절 Remark 3.8 (p.11)"
+    loc: "3절 Remark 3.8 (p.11), 12절 각주 12.1 (p.53)"
     checked: original
-    note: "Remark 3.8 은 Z(I) ⊆ ℂⁿ 과 Z(J) ⊆ ℂᵐ 이 동형인 것과 두 몫환 ℂ[x₁, …, x_n]/I, ℂ[x₁, …, x_m]/J 가 동형인 것이 같은 말이라고 증명 없이 적는다. 이 항목의 (4)이다."
+    note: "Remark 3.8 은 Z(I) ⊆ ℂⁿ 과 Z(J) ⊆ ℂᵐ 이 동형인 것과 두 몫환 ℂ[x₁, …, x_n]/I, ℂ[x₁, …, x_m]/J 가 동형인 것이 같은 말이라고 증명 없이 적는다. 이 항목의 (4)이다. 각주 12.1 은 t 를 (t², t³) 으로 보내는 사상이 단사이지만 복소다양체의 매장이 아니라고 적는다. 반례 '전단사인 다항사상이 동형사상이 아닌 경우'와 같은 사상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

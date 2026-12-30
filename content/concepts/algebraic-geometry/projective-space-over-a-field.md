@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "출처는 ℂ 위에서 좌표를 x_0 부터 번호 매기고, 원점을 지나는 직선의 집합으로도 볼 수 있다고 적는다. U_i 를 'standard affine charts' 라 부르고, U_i 와 𝔸ⁿ 사이의 전단사를 주는 일은 연습문제로 둔다. 이 항목은 아무 체 위에서 좌표를 1 부터 번호 매기고, 그 전단사를 (3)에 적어 증명한다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "3절, Definition 3.7 과 그 뒤의 문단 (p.10)"
+    loc: "3절, Definition 3.7 과 그 뒤의 문단 (p.10), ℂPⁿ 을 나누는 문단 (p.12)"
     checked: original
-    note: "출처는 ℂ 위에서 0 이 아닌 n + 1 개의 수의 열을 상수배로 묶어 정하고, U_i 의 점을 i째 좌표가 1 이 되게 꼭 한 가지로 맞출 수 있다고 적는다. (3)의 (i)이 그것이다."
+    note: "출처는 ℂ 위에서 0 이 아닌 n + 1 개의 수의 열을 상수배로 묶어 정하고, U_i 의 점을 i째 좌표가 1 이 되게 꼭 한 가지로 맞출 수 있다고 적는다. (3)의 (i)이 그것이다. p.12 의 ℂPⁿ = ℂⁿ ⊔ ℂPⁿ⁻¹ 은 (3)의 (iii)에 해당한다."
+  - ref: goel-patil-verma-nullstellensaetze
+    loc: "§4.2, 사영공간의 정의 (p.28)"
+    checked: original
+    note: "출처는 아무 체 K 위에서 0 이 아닌 K 의 원소 n + 1 개의 열을 상수배로 묶어 n차원 사영공간을 정한다. 이 항목의 정의와 같고, 출처의 좌표의 번호는 0 부터이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -10,7 +10,7 @@ summary: 공집합이 아니고 더 작은 두 닫힌집합의 합집합이 되�
 requires: [family-of-sets, mathematical-induction, function, image-and-preimage, topological-space, topology-examples, closed-set, neighborhood, interior-and-closure, dense-subset, closure-by-neighborhoods, subspace-topology, hausdorff-space, continuous-map, homeomorphism, connected-space]
 sources:
   - ref: stacks-project-topology
-    loc: "절 Irreducible components, Definition 004V 와 그 뒤 문장, topology.tex:854–866; Lemma 0379, topology.tex:868–884; Lemma 004W 의 (1), topology.tex:885–902; example-Hausdorff, topology.tex:1102–1111"
+    loc: "절 Irreducible components, Definition 004V 와 그 뒤 문장, topology.tex:854–866; Lemma 0379, topology.tex:868–883; Lemma 004W 의 (1), topology.tex:885–904; example-Hausdorff, topology.tex:1103–1112"
     checked: original
     note: "정의는 Definition 004V 의 (1)이고 출처도 공집합을 기약으로 치지 않는다. (5)는 Lemma 0379, (3)의 폐포에 대한 문장은 Lemma 004W 의 (1)이다. (7)의 연결에 대한 문장은 Definition 004V 바로 뒤에, 하우스도르프 공간의 기약 부분집합이 한 점 집합이라는 (7)의 (iii)은 example-Hausdorff 에 증명 없이 있다. 출처의 증명은 닫힌집합으로 쓰고, 이 항목은 (2)의 (c)를 써서 열린집합으로 쓴다."
   - ref: borisov-adventures-algebraic-geometry
@@ -18,9 +18,13 @@ sources:
     checked: original
     note: "출처는 공집합이 아닌 대수적 집합 Z(I) 에 대하여, 더 작은 두 닫힌집합의 합집합이면 reducible, 아니면 irreducible 이라 한다. 이 항목은 같은 조건을 위상공간에 쓴다. 연결이 아닌 대수적 집합은 기약이 아니고 그 역은 성립하지 않는다는 말도 그 뒤에 있다."
   - ref: chen-napkin
-    loc: "Affine varieties 장, Prime ideals correspond to irreducible affine varieties 절의 정의와 𝔸¹ 의 예 (tex/alg-geom/affine-var.tex:337–353)"
+    loc: "Affine varieties 장, Prime ideals correspond to irreducible affine varieties 절의 정의와 𝔸¹ 의 예 (tex/alg-geom/affine-var.tex:337–354)"
     checked: original
-    note: "출처는 공집합도 기약인 것으로 센다(349줄). 이 항목은 공집합을 기약에서 뺀다."
+    note: "출처는 공집합도 기약인 것으로 센다(349줄). 이 항목은 공집합을 기약에서 뺀다. 출처의 예는 𝔸¹ 에서 기약인 것이 한 점과 𝔸¹ 전체(와 공집합)뿐이라는 것이다. 𝔸¹ 의 위상은 여유한 위상이고, 예 '무한집합 위의 여유한 위상'이 이것과 관련된다."
+  - ref: alecci-graffeo-stokes-classical-algebraic-geometry
+    loc: "1.1절 Definition 1.3 (p.3), 1.2절 Remark 1.18 (p.6)"
+    checked: original
+    note: "출처는 복소수체 위의 준사영 다양체에서, 만나지 않는 두 열린집합이 없다는 것으로 기약을 정하고, 기약인 다양체의 공집합이 아닌 열린집합이 조밀하다고 적는다. (1)의 (b)와 (c)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

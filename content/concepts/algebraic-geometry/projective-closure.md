@@ -11,9 +11,9 @@ requires: [finite-set, field, integral-domain, ideal, ideal-generated-by-finitel
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Projective varieties 장, projective variety 의 예: 원뿔곡선을 세 좌표조각에서 보기 (tex/alg-geom/proj-var.tex:162–182), As ringed spaces 절의 위상의 정의 (265–273)"
+    loc: "Projective varieties 장, projective variety 의 예: 원뿔곡선을 세 좌표조각에서 보기 (tex/alg-geom/proj-var.tex:162–182), As ringed spaces 절의 위상의 정의 (265–273); Morphisms of varieties 장, 포물선의 예와 그림, 명제 (tex/alg-geom/quasi-proj.tex:279–315)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. 인용한 곳은 이 정리의 배경이다. 사영공간의 도형을 좌표조각에서 보는 예와, 폐포를 정하는 자리스키 위상의 정의가 있다. (1)–(5)의 증명은 이 사이트의 항목들로 적었다."
+    note: "출처의 바탕 체는 복소수체이다. 사영공간의 도형을 좌표조각에서 보는 예와, 폐포를 정하는 자리스키 위상의 정의가 있다. (1)–(5)의 증명은 이 사이트의 항목들로 적었다. Morphisms of varieties 장은 포물선 y = x² 을 zy = x² 의 조각 D(z) 와 같게 놓고 그림에 더해지는 점 (0:1:0) 을 표시한다. 예 '포물선과 쌍곡선의 끝점'의 포물선과 같다. 그 뒤의 명제는 아핀 다양체가 모두 사영 다양체의 열린집합과 동형이라고 적는다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "3절의 예의 목록, 사영공간 안의 비틀린 삼차곡선 (p.13)"
     checked: original

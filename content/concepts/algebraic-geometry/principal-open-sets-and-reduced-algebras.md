@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, field, integral-domain, rin
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Morphisms of varieties 장, The hyperbola effect 절: 𝔸¹ 에서 원점을 뺀 것과 쌍곡선의 예, 정리 Distinguished open subsets of affines are affine (tex/alg-geom/quasi-proj.tex:340–415)"
+    loc: "Morphisms of varieties 장, The hyperbola effect 절: 𝔸¹ 에서 원점을 뺀 것과 쌍곡선의 예, 정리 Distinguished open subsets of affines are affine (tex/alg-geom/quasi-proj.tex:341–417); Affine varieties 장, ℂ[ε]/(ε²) 의 예 (tex/alg-geom/affine-var.tex:541–554)"
     checked: original
-    note: "출처는 복소수체 위에서 D(f) 가 𝔸ⁿ⁺¹ 의 𝕍(f₁, …, f_m, y·f − 1) 과 동형이라는 정리를 증명 없이 적고 이것을 hyperbola effect 라 부른다. 이 항목의 V_f 는 출처의 W 이다. 출처의 동형은 준사영 다양체의 동형이고, 이 항목은 위상동형과 좌표환으로 말한다. 증명은 분수환을 알아보는 판정으로 썼다."
+    note: "출처는 복소수체 위에서 D(f) 가 𝔸ⁿ⁺¹ 의 𝕍(f₁, …, f_m, y·f − 1) 과 동형이라는 정리를 증명 없이 적고 이것을 hyperbola effect 라 부른다. 이 항목의 V_f 는 출처의 W 이다. 출처의 동형은 준사영 다양체의 동형이고, 이 항목은 위상동형과 좌표환으로 말한다. 증명은 분수환을 알아보는 판정으로 썼다. 예 '원점을 뺀 직선'은 출처의 𝔸¹ 에서 원점을 뺀 것과 쌍곡선의 예이다. Affine varieties 장은 멱영원이 있는 환의 보기로 ℂ[ε]/(ε²) 을 드는데, 반례 '멱영원이 있는 대수는 좌표환이 아니다'가 이것과 관련된다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

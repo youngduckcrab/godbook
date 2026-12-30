@@ -10,13 +10,13 @@ summary: 공집합이 아닌 대수적 집합 V 에서 다항식의 값으로 �
 requires: [function, injective-surjective-bijective, adding-or-removing-an-element, finite-set, field, integral-domain, ring-homomorphism, ideal, quotient-ring, first-isomorphism-theorem-for-rings, correspondence-theorem-for-rings, maximal-and-prime-ideals, ideals-of-a-quotient-ring, algebraically-closed-field, dimension-over-a-field, polynomial-ring-in-several-variables, substitution-in-several-variables, algebraic-set, vanishing-ideal, number-of-zeros-bound, radical-of-an-ideal, minimal-prime-ideals, maximal-condition-on-submodules, finitely-generated-algebra, weak-nullstellensatz-over-an-arbitrary-field, strong-nullstellensatz-over-an-arbitrary-field, interior-and-closure, subspace-topology, continuous-map, subspace-and-continuity, zariski-topology, irreducible-topological-space, irreducible-components-of-a-space, irreducible-algebraic-sets]
 sources:
   - ref: chen-napkin
-    loc: "Affine varieties as ringed spaces 장: Coordinate rings 절의 정의, 좌표함수에 대한 주의, 포물선의 예, 정리와 증명 (tex/alg-geom/zariski.tex:257–307), The Zariski topology on affine varieties 절의 D(f) 의 정의 (199–205)"
+    loc: "Affine varieties as ringed spaces 장: Coordinate rings 절의 정의, 좌표함수에 대한 주의, 포물선의 예, 정리와 증명 (tex/alg-geom/zariski.tex:257–305), The Zariski topology on affine varieties 절의 D(f) 의 정의 (199–205), 정칙함수의 정리 뒤의 문장 (431–434)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. 정의와 (1)은 출처의 정의와 정리이고, 증명도 제한하는 사상의 핵을 구하는 출처의 것이다. 출처는 V = V(I), I 는 근기 아이디얼로 두고 ℂ[V] ≅ ℂ[x₁, …, x_n]/I 라고 적는다. 이 항목은 I 대신 Van(V) 로 써서 아무 체에서 말한다. '포물선의 좌표환'은 출처가 드는 예와 같은 포물선이다."
+    note: "출처의 바탕 체는 복소수체이다. 정의와 (1)은 출처의 정의와 정리이고, 증명도 제한하는 사상의 핵을 구하는 출처의 것이다. 출처는 V = V(I), I 는 근기 아이디얼로 두고 ℂ[V] ≅ ℂ[x₁, …, x_n]/I 라고 적는다. 이 항목은 I 대신 Van(V) 로 써서 아무 체에서 말한다. '포물선의 좌표환'은 출처가 드는 예와 같은 포물선이다. 431–434줄은 ℂ 를 ℝ 로 바꾸면 분모가 0 이 되지 않는 1/(x²+1) 이 있다고 적는다. 반례 '실수 위에서 가역원이 아닌 함수'와 같은 생각이다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "2절, Corollary 2.6 뒤의 문단 (p.6), Exercise 1 앞의 문단 (p.7); 3절 Definition 3.4 (p.9)"
     checked: original
-    note: "출처는 복소수체 위에서 몫환 ℂ[x₁, …, x_n]/I 를 쓴다. Definition 3.4 는 Z(I) 가 기약일 때 이 몫환의 분수체를 쓴다. p.6 의 문단은 Z(I) 의 점이 그 몫환의 극대 아이디얼과 하나씩 짝지어진다고 적는다. 이 항목의 (5)의 (iii)에 해당한다."
+    note: "출처는 복소수체 위에서 몫환 ℂ[x₁, …, x_n]/I 를 쓴다. Definition 3.4 는 Z(I) 가 기약일 때 이 몫환의 분수체를 쓴다. p.6 의 문단은 Z(I) 의 점이 그 몫환의 극대 아이디얼과 하나씩 짝지어진다고 적는다. 이 항목의 (5)의 (iii)에 해당한다. p.7 의 문단은 ℂⁿ 의 닫힌집합과 근기 아이디얼이 하나씩 짝지어진다고 적는다. V = ℂⁿ 일 때의 (5)이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -499,3 +499,4 @@
 | `voight-quaternion-rings-arbitrary-base` | Voight, *Characterizing quaternion rings over an arbitrary base*, arXiv:0904.4310v5(2011). **arXiv 의 비독점 배포 허락이고 Creative Commons 가 아니다** — 문장과 예를 옮기지 않는다 | 인쇄 쪽 = PDF 쪽(20쪽). (3.2)(p.9)의 삼변수 이차형식의 판별식만 쓴다. 대수기하 입문의 1개 항목(`discriminant-of-a-ternary-quadratic-form`) |
 
 역사 서술은 문장마다 출처 원문에서 읽은 것만 "○○는 ~라고 적는다" 꼴로 쓴다. 번역어에 주의한다(transfinite 는 "초한").
+| `bodnar-hauser-schicho-villamayor-plain-varieties` | Bodnár·Hauser·Schicho·Villamayor, *Plain Varieties*, arXiv:0810.2379v1(2008). **arXiv 의 비독점 배포 허락이고 Creative Commons 가 아니다** — 문장과 예를 옮기지 않는다 | 인쇄 쪽 = PDF 쪽(7쪽). Proposition 2.1 의 증명(p.2)에서 초곡면과의 쌍유리 동치를 적는 문장만 쓴다. 대수기하 입문의 1개 항목(`birational-to-a-hypersurface`) |

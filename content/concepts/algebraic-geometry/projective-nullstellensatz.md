@@ -18,6 +18,10 @@ sources:
     loc: "§4.2, Theorem 4.6 과 Theorem 4.7 (p.29)"
     checked: original
     note: "출처의 두 정리는 대수적으로 닫힌 체 위의 standard graded algebra 의 말로 적혀 있다. Theorem 4.6 은 차수가 양수인 동차 원소의 개수가 projective dimension 이하이면 공통 영점이 있다는 것이고, Theorem 4.7 은 정역일 때 모든 점에서 0 인 동차 원소는 0 이라는 것이다. 여기서는 공통 영점이 없을 조건과 소멸 아이디얼을 다항식환의 동차 아이디얼로 적고, 증명은 Napkin 의 줄거리를 따른다."
+  - ref: borisov-adventures-algebraic-geometry
+    loc: "3절, irrelevant ideal 에 관한 문장 (p.13)"
+    checked: original
+    note: "출처는 복소수체 위에서 상수항이 없는 다항식의 아이디얼의 공통 영점이 공집합이라고 적는다. (1)에서 I 가 S_+ 인 경우이고, (3)에서 S_+ 를 빼는 까닭이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

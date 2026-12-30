@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, field, integral-domain, rin
 proof: full
 sources:
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
-    loc: "1.2절 Definition 1.13, Remark 1.14, Definition 1.15 (p.5)"
+    loc: "1.2절 Definition 1.13, Remark 1.14, Definition 1.15 (p.5), 당김의 식 (1.1) (p.6), Definition 1.23 과 Theorem 1.25 (p.7)"
     checked: original
-    note: "출처는 복소수체 위의 준사영 다양체에서 유리사상을 더 큰 열린집합으로 넓힐 수 없는 사상과 그 정의역의 쌍으로 정하고, 상이 조밀한 유리사상의 합성과 쌍유리 사상을 정한다. 이 항목은 아핀인 경우에 유리사상을 유리함수의 열로 정한다. 정의역은 좌표들의 정의역의 교집합이다. 증명은 유리함수체의 성질에서 직접 썼다."
+    note: "출처는 복소수체 위의 준사영 다양체에서 유리사상을 더 큰 열린집합으로 넓힐 수 없는 사상과 그 정의역의 쌍으로 정하고, 상이 조밀한 유리사상의 합성과 쌍유리 사상을 정한다. 이 항목은 아핀인 경우에 유리사상을 유리함수의 열로 정한다. 정의역은 좌표들의 정의역의 교집합이다. 증명은 유리함수체의 성질에서 직접 썼다. 식 (1.1)은 상이 조밀한 사상이 유리함수체의 준동형을 준다는 것으로 (2)의 한 방향이다. Theorem 1.25 는 쌍유리 동치와 유리함수체의 동형이 같은 말이라는 것이고 증명은 다른 문헌으로 넘긴다. Definition 1.23 은 사영공간과 쌍유리 동치인 다양체를 rational 이라 부른다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "15절 Definition 15.3, Remark 15.4 (p.67)"
     checked: original
