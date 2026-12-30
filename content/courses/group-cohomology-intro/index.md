@@ -5,7 +5,7 @@ summary: 군이 덧셈을 지키며 작용하는 아벨군에서 코호몰로지
 level: undergrad
 order: 87
 track: 대수
-requires: [matrix-groups-and-lie-algebras, field-theory-2, group-theory-3, modules-2, simplicial-homology, polynomials-fields-and-galois, noncommutative-algebra-intro, modules-over-euclidean-domains, representation-theory-of-finite-groups, group-actions-and-sylow, abstract-algebra, group-theory-2, complex-numbers, combinatorics-and-graphs, language-of-math, number-theory-intro, set-theory-size-order-choice, free-groups-and-covering-spaces, quadratic-number-fields, dirichlet-theorem, ring-theory-2]
+requires: [complex-linear-algebra, matrix-groups-and-lie-algebras, field-theory-2, group-theory-3, modules-2, simplicial-homology, polynomials-fields-and-galois, noncommutative-algebra-intro, modules-over-euclidean-domains, representation-theory-of-finite-groups, group-actions-and-sylow, abstract-algebra, group-theory-2, complex-numbers, combinatorics-and-graphs, language-of-math, number-theory-intro, set-theory-size-order-choice, free-groups-and-covering-spaces, quadratic-number-fields, dirichlet-theorem, ring-theory-2]
 status: in-progress
 planned_units:
   - "제한, 여제한, 팽창"
