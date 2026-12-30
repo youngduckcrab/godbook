@@ -11,13 +11,17 @@ requires: [nondegenerate-critical-point, tangent-vector-field-on-a-manifold, der
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "Theorem 5.35, p. 118; Lemma 5.37 과 Theorem 5.35 의 증명, p. 119–120; 그래디언트, p. 22, p. 56"
+    loc: "Lemma 5.34, Theorem 5.35, p. 118; Corollary 5.36, p. 119; Lemma 5.37 과 Theorem 5.35 의 증명, p. 119–120; Theorem 5.39, p. 121; 그래디언트, p. 22, p. 56"
     checked: original
-    note: "출처의 Theorem 5.35 는 콤팩트 다양체 위의 함수에 일차함수를 더해 모스 함수가 되는 일차함수 전체가 조밀한 열린집합이라는 것이다. 증명은 유클리드 공간의 공에서 미분을 값으로 갖는 사상에 사드 정리를 쓴 뒤(Lemma 5.37) 유한 개의 그래프 매개화로 옮긴다. 이 항목은 좌표로 나누지 않고 법벡터의 집합 위의 사상 하나에 사드 정리를 한 번 쓴다. 접그래디언트는 출처 p. 56 의 그래디언트에서 리만 계량을 ℝᴺ 의 내적의 제한으로 잡은 것이다."
+    note: "출처의 Theorem 5.35 는 콤팩트 다양체 위의 함수에 일차함수를 더해 모스 함수가 되는 일차함수 전체가 조밀한 열린집합이라는 것이다. 증명은 유클리드 공간의 공에서 미분을 값으로 갖는 사상에 사드 정리를 쓴 뒤(Lemma 5.37) 유한 개의 그래프 매개화로 옮긴다. 이 항목은 좌표로 나누지 않고 법벡터의 집합 위의 사상 하나에 사드 정리를 한 번 쓴다. 출처에서 이 방법은 한 점까지의 거리의 제곱이 모스 함수가 되는 점이 조밀하다는 Theorem 5.39 의 증명 줄거리에 나온다. 거기서는 점과 법벡터를 더하는 사상의 정칙값을 쓴다. 콤팩트일 때 모스 함수 전체가 열린집합이라는 Lemma 5.34 는 (5)의 (i)에, f = 0 인 경우를 따로 적은 Corollary 5.36 (1)은 (4)의 끝에 해당한다. 접그래디언트는 출처 p. 56 의 그래디언트에서 리만 계량을 ℝᴺ 의 내적의 제한으로 잡은 것이다."
   - ref: allcock-shivkumar-differential-topology
     loc: "Lemma 2.1.3, p. 18; 그 증명, p. 19"
     checked: original
     note: "Lemma 2.1.3 은 더해서 모스 함수가 되지 않는 일차함수 전체가 측도 0 이라는 것이고, 콤팩트를 가정하지 않는다. 열린집합에서는 편도함수를 성분으로 갖는 사상의 정칙값을 쓰고, 일반의 경우는 좌표로 덮어 옮긴다. 예 '세제곱 함수를 기울이기'는 출처 p. 18 의 예와 같은 함수이다."
+  - ref: martelli-geometric-topology
+    loc: "9.2.4 Alexander theorem, Lemma 9.2.9 와 증명, p.275"
+    checked: original
+    note: "공간 안의 닫힌 곡면을 아주 조금 돌리면 높이 함수가 모스 함수가 된다는 것을, 가우스 사상의 정칙값이 조밀하다는 사드 정리로 보인다. 돌리는 대신 높이를 재는 방향을 바꾸는 것으로 보면 f = 0 인 (4)를 곡면에서 말한 것이고, 출처는 길이가 1 인 방향만 쓴다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

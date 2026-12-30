@@ -17,7 +17,7 @@ sources:
   - ref: allcock-shivkumar-differential-topology
     loc: "Lemma 2.1.2, p. 17"
     checked: original
-    note: "같은 정리의 진술이 있고 증명은 적혀 있지 않다. 출처는 더하는 제곱을 앞에, 빼는 제곱을 뒤에 쓴다."
+    note: "같은 정리의 진술이 있고 증명은 적혀 있지 않다. 출처는 더하는 제곱을 앞에, 빼는 제곱을 뒤에 쓴다. 출처는 이 정리를 비퇴화 임계점이 꼭대기, 바닥, 안장 가운데 하나에 해당한다는 말로 풀고, 직관의 마지막 문단이 같은 내용이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

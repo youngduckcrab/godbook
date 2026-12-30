@@ -14,6 +14,10 @@ sources:
     loc: "§2.5, Theorem 2.14, p. 51; §1.15, Proposition 1.18 and Theorem 1.19, p. 39–40"
     checked: original
     note: "Theorem 2.14 는 연결 다양체의 두 점을 옮기는, 콤팩트 집합 밖에서 멈춘 미분동형의 움직임이 있다고 말하고, 증명은 유클리드 공간의 연결 열린집합에 대한 Theorem 1.19 의 것이 그대로 넘어간다고 적는다. Proposition 1.18 은 유클리드 공간의 한 점을 다른 점으로 옮기되 두 점을 품는 공 밖은 움직이지 않게 하며, 범프 함수로 자른 벡터장의 흐름을 쓴다. Theorem 1.19 는 이것을 써서, 옮길 수 있다는 관계의 동치류가 열려 있다는 것을 보인다. 이 항목은 Theorem 1.19 의 논법을 따르되, 작은 공 안의 움직임을 흐름 대신 x + tβ(x)v 라는 식으로 적고 바나흐 고정점 정리로 전단사임을 보인다. 예시 '직선에서 점 옮기기'의 평행이동은 Proposition 1.18 의 증명이 시작하는 x + tv 의 1차원 경우이다."
+  - ref: martelli-geometric-topology
+    loc: "1.1.9 Isotopy and ambient isotopy, Theorem 1.1.10, p.12"
+    checked: original
+    note: "콤팩트 다양체의 두 매장이 매장들로 이어지면 과녁 전체의 미분동형의 움직임으로도 이어진다는 정리를 증명 없이 적는다. 콤팩트 다양체를 한 점으로 두면, 연결인 다양체의 두 점은 곡선으로 이어지므로 (1)의 (i)과 (ii)가 나온다. 콤팩트 집합 밖을 움직이지 않는다는 (iii)은 출처의 진술에 없다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

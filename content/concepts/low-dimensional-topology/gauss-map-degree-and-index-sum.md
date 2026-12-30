@@ -14,6 +14,14 @@ sources:
     loc: "§14.7, Corollary 14.9 와 14.10, p. 244–245"
     checked: original
     note: "출처의 Corollary 14.10 은 'Let X be an oriented hypersurface of' ℝᵏ 로 시작하고 χ(X) = 2 deg(g_X) 라고 적으며, 관 근방의 경계가 방향이 반대인 X 두 벌이라는 것에서 얻는다. 14장은 다양체가 콤팩트이고 연결이며 방향이 있다고 가정하지만 차원에 대한 조건은 적지 않는다. X 의 차원이 홀수이면 χ(X) = 0 이지만 가우스 사상의 차수는 0 이 아닐 수 있다. 반례 '평면의 원에서는 두 배의 식이 틀린다'가 그런 경우이다. (3)은 두 경우를 함께 적은 식이다. 이 항목의 증명은 관 근방의 경계 대신 한 방향 a 의 사영으로 얻은 접벡터장의 영점을 센다."
+  - ref: petrunin-curves-and-surfaces
+    loc: "9 First-order structure, F Normal vector and orientation, p.88, first-order.tex:311–321; 10 Curvatures, D Shape operator, p.94, surfaces-curvature.tex:185–216"
+    checked: original
+    note: "공간 안의 방향이 있는 곡면의 단위 법벡터장을 구면으로 가는 사상으로 보아 가우스 사상이라 하고(p.88), 곡면의 접평면과 그 상에서의 구면의 접평면이 같은 부분공간이므로 그 미분을 접평면에서 자기 자신으로 가는 선형사상으로 본다(p.94). (1)의 앞부분과 같은 내용이다."
+  - ref: martelli-geometric-topology
+    loc: "9.2.4 Alexander theorem, Exercise 9.2.8, Lemma 9.2.9, p.275"
+    checked: original
+    note: "공간 안의 닫힌 곡면 위의 높이 함수의 임계점이 비퇴화인 것은 정확히 가우스 사상의 정칙점일 때임을 보이라는 연습문제이다. 이어지는 증명은 높이의 방향 v 에 대해 가우스 사상의 v 의 역상을 임계점의 집합으로 쓴다. (2)는 높이 함수 대신 그 방향의 사영으로 얻은 접벡터장의 영점으로 같은 것을 말하고, a 와 −a 의 역상을 모두 센다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

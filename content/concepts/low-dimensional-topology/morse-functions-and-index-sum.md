@@ -11,9 +11,9 @@ requires: [nondegenerate-critical-point, morse-functions-exist, tangent-vector-f
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "§14.1, p. 237; Corollary 14.1, p. 238"
+    loc: "§14.1, p. 237; Corollary 14.1, p. 238; Definition 5.33 뒤의 문단, p. 118"
     checked: original
-    note: "출처는 모스 함수의 적응 그래디언트장(§9.1)의 영점이 비퇴화이고 모스 지수가 q 인 임계점에서 부호가 (−1)^q 이라는 것에서 오일러–푸앵카레 특성수가 그 합과 같다고 하며, 확인은 모스 좌표로 하면 쉽다고 적는다. 이 항목은 ℝᴺ 의 내적으로 정한 접그래디언트를 쓰고, 모스 보조정리 없이 매개화로 옮긴 식을 미분해 (1)을 보인다. (5)의 홀수 차원의 논법은 Corollary 14.1 의 1 − f 를 −f 로 바꾼 것이다. 출처의 χ 자리에 이 항목은 지표합 I(M)을 쓴다."
+    note: "출처는 모스 함수의 적응 그래디언트장(§9.1)의 영점이 비퇴화이고 모스 지수가 q 인 임계점에서 부호가 (−1)^q 이라는 것에서 오일러–푸앵카레 특성수가 그 합과 같다고 하며, 확인은 모스 좌표로 하면 쉽다고 적는다. 이 항목은 ℝᴺ 의 내적으로 정한 접그래디언트를 쓰고, 모스 보조정리 없이 매개화로 옮긴 식을 미분해 (1)을 보인다. (5)의 홀수 차원의 논법은 Corollary 14.1 의 1 − f 를 −f 로 바꾼 것이다. 출처의 χ 자리에 이 항목은 지표합 I(M)을 쓴다. 모스 함수에 지수가 0 인 최소점과 지수가 m 인 최대점이 있다는 p. 118 의 말은 (3)의 (ii)와 같다."
   - ref: allcock-shivkumar-differential-topology
     loc: "p. 36 의 여백 메모"
     checked: original

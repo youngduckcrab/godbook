@@ -13,7 +13,7 @@ sources:
   - ref: benedetti-differential-topology
     loc: "Theorem 1.9, Remarks 1.10, p. 29–30; p. 31–32"
     checked: original
-    note: "Theorem 1.9 는 0 을 품는 볼록 열린집합에서 f(0) = 0 인 사상을 나누고, Remarks 1.10 (1)은 0 에 대해 별 모양이면 충분하다고 적는다. 이 항목의 (2)는 기준점을 p 로, 값을 실수로 적은 것이다. 매개변수에 대한 적분이 매끄럽다는 것을 출처는 'It is a basic property of elementary integration' 이라 하고 넘어가며, 이 항목은 (1)로 증명한다. (3)은 출처 p. 32 의 꼴 f(x) = xᵗG(x)x 이다. 출처는 임계점에서 나눗셈을 두 번 하고, 이 항목은 무게 1 − t 를 곱한 적분 하나로 얻는다."
+    note: "Theorem 1.9 는 0 을 품는 볼록 열린집합에서 f(0) = 0 인 사상을 나누고, Remarks 1.10 (1)은 0 에 대해 별 모양이면 충분하다고 적는다. 이 항목의 (2)는 기준점을 p 로, 값을 실수로 적은 것이다. 매개변수에 대한 적분이 매끄럽다는 것을 출처는 'It is a basic property of elementary integration' 이라 하고 넘어가며, 이 항목은 (1)로 증명한다. (3)은 출처 p. 32 의 꼴 f(x) = xᵗG(x)x 이다. 출처는 임계점에서 나눗셈을 두 번 하고, 이 항목은 무게 1 − t 를 곱한 적분 하나로 얻는다. Remarks 1.10 (2)는 변수가 하나일 때 f(x) = xg(x), 곧 좌표가 f 를 나눈다는 말로 이 정리를 읽는다. 직관의 첫 문단과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30
