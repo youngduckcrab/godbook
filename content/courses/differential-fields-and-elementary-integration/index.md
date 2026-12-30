@@ -6,8 +6,7 @@ level: undergrad
 order: 91
 track: 대수
 requires: [abstract-algebra, polynomials-fields-and-galois, ring-theory-2, groebner-bases, commutative-algebra-intro, plane-algebraic-curves, model-theory-intro, complex-linear-algebra, representation-theory-of-finite-groups, ordinary-differential-equations, linear-algebra-4, primality-and-factoring, field-theory-2, complex-numbers, differential-geometry-of-surfaces, analysis-intro, riemann-integral, language-of-math, topology-intro, series-and-power-series, complex-analysis, complex-analysis-2, complex-analysis-3, modules-over-euclidean-domains, number-theory-intro, modules-2, matrix-groups-and-lie-algebras, group-actions-and-sylow, stirling-and-de-moivre-laplace, prime-number-theorem, elliptic-curves-intro, vector-calculus]
-status: in-progress
-planned_units: []
+status: complete
 ---
 
 $e^{-x^2}$의 부정적분은 분명히 있습니다. 연속함수이므로 끝점을 움직이는 정적분으로 쓰면 됩니다. 그런데 그것을 다항식, 지수함수, 로그, 거듭제곱근으로 된 식 하나로 적을 수는 없다고 합니다. "아직 못 찾았다"가 아니라 "없다"는 것을 어떻게 증명할까요? 가능한 식은 무한히 많으므로 하나씩 해 볼 수는 없습니다.
