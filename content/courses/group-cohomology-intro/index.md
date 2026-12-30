@@ -5,11 +5,10 @@ summary: 군이 덧셈을 지키며 작용하는 아벨군에서 코호몰로지
 level: undergrad
 order: 87
 track: 대수
-requires: [group-theory-3, modules-2, simplicial-homology, polynomials-fields-and-galois, noncommutative-algebra-intro, modules-over-euclidean-domains, representation-theory-of-finite-groups, group-actions-and-sylow, abstract-algebra, group-theory-2, complex-numbers, combinatorics-and-graphs, language-of-math, number-theory-intro]
+requires: [group-theory-3, modules-2, simplicial-homology, polynomials-fields-and-galois, noncommutative-algebra-intro, modules-over-euclidean-domains, representation-theory-of-finite-groups, group-actions-and-sylow, abstract-algebra, group-theory-2, complex-numbers, combinatorics-and-graphs, language-of-math, number-theory-intro, set-theory-size-order-choice, free-groups-and-covering-spaces]
 status: in-progress
 planned_units:
   - "H² 와 군의 확대"
-  - "긴 완전열과 차원 이동"
   - "유한 순환군"
   - "제한, 여제한, 팽창"
   - "유한군에 쓰기"
