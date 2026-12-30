@@ -5,7 +5,7 @@ summary: 유클리드 공간 안의 매끄러운 다양체를 정의하고, 정�
 level: undergrad
 order: 88
 track: 해석
-requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, topology-intro, topology-2, metric-spaces-and-completeness, riemann-integral, series-and-power-series, improper-integrals, complex-numbers, multivariable-analysis, multivariable-analysis-2, ordinary-differential-equations, combinatorics-and-graphs, lebesgue-integration, homotopy-and-fundamental-group, differential-geometry-of-curves, differential-geometry-of-surfaces, simplicial-homology-2, matrix-groups-and-lie-algebras]
+requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, topology-intro, topology-2, metric-spaces-and-completeness, riemann-integral, series-and-power-series, improper-integrals, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, ordinary-differential-equations, combinatorics-and-graphs, lebesgue-integration, homotopy-and-fundamental-group, differential-geometry-of-curves, differential-geometry-of-surfaces, simplicial-homology-2, matrix-groups-and-lie-algebras]
 status: in-progress
 planned_units:
   - 1차원 다양체의 분류
