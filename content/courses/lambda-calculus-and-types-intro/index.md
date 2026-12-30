@@ -5,13 +5,10 @@ summary: 변수와 적용과 추상화만으로 된 람다 항에서 대입과 �
 level: undergrad
 order: 92
 track: 기초
-requires: [set-theory-size-order-choice, abstract-algebra, language-of-math, number-theory-intro, analysis-intro, combinatorics-and-graphs, discrete-probability, mathematical-logic-intro]
+requires: [set-theory-size-order-choice, abstract-algebra, language-of-math, number-theory-intro, analysis-intro, combinatorics-and-graphs, discrete-probability, mathematical-logic-intro, computability-and-incompleteness]
 status: in-progress
 planned_units:
-  - 수와 함수
   - 결정 불가능성
-  - 직관주의 명제 논리와 커리–하워드 대응
-  - 크립키 모형
 ---
 
 식 $x + 1$과 함수 "$x$를 $x + 1$로 보내는 것"은 다릅니다. 람다 계산은 뒤의 것을 $\lambda x.\, x + 1$처럼 적는 표기에서 출발합니다. 그런데 표기만 남기고 수와 덧셈을 버려도 계산이 남습니다. 변수, 함수에 인수를 주는 적용, 식을 함수로 바꾸는 추상화 셋만으로 항을 만들고, $(\lambda x.M)N$을 "$M$의 $x$ 자리에 $N$을 넣은 것"으로 바꾸는 규칙 하나만 둡니다. 이 강의는 이 규칙 하나가 하는 일을 다룹니다.
