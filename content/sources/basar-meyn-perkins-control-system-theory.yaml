@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Tamer Başar, Sean P. Meyn, William R. Perkins]
+title: "Lecture Notes on Control System Theory and Design"
+edition: arXiv:2007.01367v2
+year: 2024
+url: https://arxiv.org/abs/2007.01367
+arxiv: "2007.01367"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "제어계의 이론과 설계의 강의록이다. 안정성, 제어가능성, 관측가능성, 최소 실현, 되먹임, 관측기, 동적 계획법과 리카티 방정식, 최소 원리를 본다. 문장과 예를 옮기지 않는다. PDF(238쪽, sha256 403c179a11429eb51d7ff41d3383356e6d59ecc6bb5748f929bd3544fff8b895)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 = 인쇄 쪽 + 13 이다."

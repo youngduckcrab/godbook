@@ -1,0 +1,10 @@
+type: paper
+authors: [Mihály Petreczky, Laurent Bako, Jan H. van Schuppen]
+title: "Realization theory of discrete-time linear switched systems"
+edition: arXiv:1103.1343v2
+year: 2012
+url: https://arxiv.org/abs/1103.1343
+arxiv: "1103.1343"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "전환이 있는 이산시간 선형계의 실현 이론을 다룬 논문이다. 앞부분에 정리된 선형계의 한켈 행렬과 실현의 정리만 본다. 문장을 옮기지 않는다. PDF(26쪽, sha256 3f1ddcd7280aeafd2e068600d8a3d8c84842b6722a4687123f97958d533a1134)를 기준으로 삼고, 쪽수는 PDF 쪽 번호이다."

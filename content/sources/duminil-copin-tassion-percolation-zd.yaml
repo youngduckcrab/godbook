@@ -1,0 +1,10 @@
+type: paper
+authors: [Hugo Duminil-Copin, Vincent Tassion]
+title: "A new proof of the sharpness of the phase transition for Bernoulli percolation on Zd"
+edition: arXiv:1502.03051v1
+year: 2015
+url: https://arxiv.org/abs/1502.03051
+arxiv: "1502.03051"
+access: open
+license: arXiv.org perpetual, non-exclusive license (재배포를 허락하는 라이선스는 아니다)
+note: "유한집합의 양 φ_p(S) 로 임계점 아래의 지수 감소와 임계점 위의 평균장 하한을 증명하는 짧은 글이다. 러소 공식은 다른 책을 인용하고 증명하지 않는다. PDF 6쪽이고 인쇄 쪽 = PDF 쪽(sha256 addd81ba90c02368ea064a67ac638e0e813fd38addedb8e652cd176bef3a7b27)."

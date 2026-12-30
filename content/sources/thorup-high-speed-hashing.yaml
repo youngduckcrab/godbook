@@ -1,0 +1,10 @@
+type: paper
+authors: [Mikkel Thorup]
+title: "High Speed Hashing for Integers and Strings"
+edition: "arXiv:1504.06804v9"
+year: 2015
+url: https://arxiv.org/abs/1504.06804
+arxiv: "1504.06804"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "arXiv 의 PDF 는 22쪽이고 인쇄된 쪽 = PDF 쪽 이다. loc 은 '<번호나 절>, p. <쪽>' 꼴로 적는다. 보편 해시와 강한 보편 해시의 정의, 소수를 법으로 하는 일차식의 해시(2절, 3절)를 쓴다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-30 에 확인한 PDF 의 sha256 은 1280e39c9b68b78d5cad4acb00ed075b85468abd34d1b0d6ed81519784cdb3c7 이다."
