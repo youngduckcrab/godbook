@@ -1,0 +1,10 @@
+type: paper
+authors: [Michael F. Singer]
+title: "Introduction to the Galois Theory of Linear Differential Equations"
+edition: "arXiv:0712.4124v2"
+year: 2008
+url: https://arxiv.org/abs/0712.4124
+arxiv: "0712.4124"
+access: open
+license: "arXiv 초록 쪽에 1991–2003 년에 올린 논문의 추정 허락(assumed-1991-2003)으로 적혀 있다. 열린 라이선스가 아니다"
+note: "PDF 는 83쪽이고 인쇄된 쪽 = PDF 쪽 이다. 강의록이며 피카르–베시오 환의 존재와 유일성(10–11쪽), 기본정리(13–14쪽)는 증명 없이 다른 책을 가리킨다. 미분 갈루아 군이 대수적 군이라는 것(12쪽), 론스키안 판정(8쪽)은 증명이 있다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-30 에 받은 PDF 의 sha256 은 36dbff78cc7983f519f5e1186cd6738a84c68745df52e9f34692cd35c78a153f 이다."

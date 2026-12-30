@@ -85,6 +85,7 @@
 - **직접법**(6단원, 연립일차방정식)은 변분법의 직접법(변분법 입문 `existence-of-minimizers` 의 별칭)과 다르다.
 - 유클리드 평면기하(`euclidean-geometry.md`)와 겹치는 것: **헤론의 방법**(제곱근의 반복, `root-finding-examples` (1))과 **헤론의 공식**(삼각형의 넓이, `herons-formula`)은 다르다. **사다리꼴**의 넷째 뜻은 그 강의의 도형이다(`parallel-lines-and-ratios` (5)).
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 여기의 격자점은 t_k 이고 그 강의의 격자점은 ℤ^d 의 점이다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **에르미트 환원**(`hermite-reduction`)은 유리함수를 미분과 단순한 분모로 가르는 것이고 에르미트 보간(`hermite-interpolation`)과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

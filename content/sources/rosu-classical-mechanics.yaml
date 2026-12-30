@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Haret C. Rosu]
+title: "Classical Mechanics"
+edition: arXiv:physics/9909035v1
+year: 1999
+url: https://arxiv.org/abs/physics/9909035
+arxiv: "physics/9909035"
+access: open
+license: arXiv 의 옛 배포 허락 (assumed-1991-2003). 본문에 저작권 표시가 있고 Creative Commons 가 아니다
+note: "문장과 그림을 옮기지 않고 위치만 인용한다. 물리학 강의 노트이고 조건을 적지 않는 계산이 많다. 평행축 정리(3.6절, p.40–41)와 고정점이 있는 대칭 팽이(p.50–51)에만 쓴다. PDF(131쪽, sha256 d7247f9f3d865f97a2f83837ec993a91c48e8948111661ecaba6035d543b21d3)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

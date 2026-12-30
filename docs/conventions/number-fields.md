@@ -62,6 +62,8 @@
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 Cl(f)(`closure-points-and-fixed-points`)는 함수의 닫힌 점의 집합이고 아이디얼 류군 Cl_K 와 다르다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: Nm_G, Tr_G 는 자기동형의 유한군 G 에 걸친 곱과 합이고 여기의 노름·대각합은 매장으로 정한 것이다. h(A)(`herbrand-quotient`)는 에르브랑 몫이고 류수가 아니다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **매장**(`immersions-and-embeddings`)은 상으로의 위상동형사상인 잠김이고 수체의 매장과 다르다.
+- 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: 그 강의의 **유형**(`simply-typed-lambda-terms`)은 람다 항의 것이고 매장의 유형 (r, s) 와 다르다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **분기 지수** e(`extension-of-a-discrete-valuation-ring` (3))는 이산 값매김환 하나를 유한 확대로 늘일 때 값매김이 몇 배가 되는지이다. 이 강의의 e_P 와 잇는 진술은 없다.
 
 ## 증명되어 번호로 인용하는 것
 

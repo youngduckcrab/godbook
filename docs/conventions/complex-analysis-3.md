@@ -68,6 +68,7 @@
   - 호모토피와 기본군 강의의 원 위에 연속 제곱근이 없다는 것과 이 강의의 `holomorphic-logarithm-and-roots` (7)은 비슷한 말이고 정의역과 증명이 다르다.
 - 유클리드 평면기하(`euclidean-geometry.md`)의 **원에 대한 반전** Inv_{M,R} 은 ℂ − {M} 위의 함수이고 켤레를 거친 뫼비우스 변환이다(`plane-geometry-and-other-courses` (6)). 그 강의는 확장된 복소평면을 두지 않으므로 직선과 원을 따로 적는다. 이 강의의 "ℙ¹(ℂ) 의 원"은 둘을 함께 부르는 말이다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 슈바르츠–픽 정리와 격자다각형의 **픽의 정리**(`pick-theorem`)는 다른 정리이다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 비어 있지 않은 영역 G 위의 유리형 함수 전체가 체이고 미분체라는 것과 그 기호 Mer(G)는 `field-of-meromorphic-functions` 에 있다. 거기서 "z 에서 정칙"은 z 가 극이 아니라는 뜻이다. 계수가 정칙인 다항식의 정칙인 근은 `holomorphic-roots-of-polynomials` 에 있다.
 
 ## 증명되어 번호로 인용하는 것
 

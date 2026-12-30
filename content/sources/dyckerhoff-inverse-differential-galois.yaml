@@ -1,0 +1,10 @@
+type: paper
+authors: [Tobias Dyckerhoff]
+title: "The inverse problem of differential Galois theory over the field R(z)"
+edition: "arXiv:0802.2897v1"
+year: 2008
+url: https://arxiv.org/abs/0802.2897
+arxiv: "0802.2897"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "PDF 는 22쪽이고 인쇄된 쪽 = PDF 쪽 이다. 2절(4–10쪽)이 피카르–베시오 환의 정의, 단순환이 정역이라는 것, 텐서곱의 구조, 유일성, 토서 정리를 증명과 함께 다룬다. 상수체가 대수적으로 닫혔을 때의 존재(Theorem 2.3)는 다른 책을 가리킨다. 텐서곱의 기저를 고르는 증명은 이 사이트에서 유한 개의 원소만 쓰는 논법으로 바꾼다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-30 에 받은 PDF 의 sha256 은 02f80a624b852fa5cc3e127b07e2352cb0e46bf7e6cff12fa3aa6c1f6687876d 이다."

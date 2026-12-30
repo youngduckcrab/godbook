@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Oleg Zubelevich]
+title: "Lecture Notes in Integral Invariants and Hamiltonian Systems"
+edition: arXiv:2507.02878v10
+year: 2025
+url: https://arxiv.org/abs/2507.02878
+arxiv: "2507.02878"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "문장을 옮기지 않고 위치만 인용한다. 심플렉틱 형식을 dp∧dq 로 쓰므로 이 사이트의 dq∧dp 와 부호가 반대이다. 다르부 정리(Theorem 9, p.10–11)의 증명은 리 미분과 카르탕의 공식을 쓴다. PDF(30쪽, sha256 71cebad819ab5adb28eb2433466b5339a8cf76745a92b17d1a9e2a0b0afef1e0)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

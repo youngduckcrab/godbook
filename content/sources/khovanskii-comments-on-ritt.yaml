@@ -1,0 +1,10 @@
+type: paper
+authors: [Askold Khovanskii]
+title: "Comments on J. F. Ritt's book \"Integration in Finite Terms\""
+edition: "arXiv:1908.02048v1"
+year: 2019
+url: https://arxiv.org/abs/1908.02048
+arxiv: "1908.02048"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "PDF 는 52쪽이고 인쇄된 쪽 = PDF 쪽 이다. 리우빌 정리의 귀납 증명(9쪽), 유한 확대에서의 아벨의 논법(10쪽), 일반화된 리카티 방정식과 로젠리히트의 정리(16–24쪽)를 다룬다. 상수체를 언제나 ℂ 로 두고, 로젠리히트의 정리의 증명은 증명하지 않은 일반화된 뉴턴 정리(Theorem 2.15)와 퓌죄 급수를 쓴다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-30 에 받은 PDF 의 sha256 은 6c13f218e9550e848630c7fd227375d66a1d05b32980e996418c35e989051be3 이다."

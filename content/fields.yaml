@@ -32,3 +32,4 @@ calculus-of-variations: { title: 변분법, title_en: Calculus of variations, ms
 computer-science: { title: 이론 전산학, title_en: Computer science, msc: "68" }
 quantum-theory: { title: 양자 이론, title_en: Quantum theory, msc: "81" }
 statistics: { title: 통계학, title_en: Statistics, msc: "62" }
+mechanics: { title: 역학, title_en: Mechanics of particles and systems, msc: "70" }

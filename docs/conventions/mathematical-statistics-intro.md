@@ -117,6 +117,7 @@
 - **잔차**는 수치해석 입문의 잔차 b − Ay 와 부호가 같다. **적합도**는 "적합도 검정"으로만 쓴다.
 - **근사 신뢰구간** CI_n(`asymptotic-confidence-interval`)은 극한에서만 1 − α 이고, 이 강의의 정확한 신뢰구간은 n 마다 꼭 1 − α 이다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 그 강의의 **임계값**(`regular-value-of-a-smooth-map`)은 임계점에서의 사상의 값이고 검정의 임계값과 다르다.
+- 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: **글리벤코의 정리**(`glivenko-theorem-for-propositional-logic`)는 고전 논리와 직관주의 논리를 잇는 정리이고 글리벤코–칸텔리 정리와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

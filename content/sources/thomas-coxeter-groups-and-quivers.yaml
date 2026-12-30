@@ -1,0 +1,10 @@
+type: paper
+authors: [Hugh Thomas]
+title: "Coxeter groups and quiver representations"
+edition: "arXiv:1803.04044v1 (2018-03-11)"
+year: 2018
+url: https://arxiv.org/abs/1803.04044
+arxiv: "1803.04044"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "퀴버의 표현과 콕세터 군의 관계를 다룬 개관이다. 이 사이트는 1절(오일러–링겔 형식과 Hom, Ext 의 차원, 단순 반사, 실근, 유한 표현형), 2절의 Theorem 2.1, 3절(반사 함자)의 정의와 진술, 예만 쓴다. 체는 아무 체이고 퀴버에 방향 있는 순환이 없다고 둔다. 내용을 옮겨 싣지 않는다. PDF 13쪽(sha256 c0909595f82c42e23089bb00475ef85afe15d04e831bd69cc126b76a02b83fde), 인쇄 쪽 = PDF 쪽."

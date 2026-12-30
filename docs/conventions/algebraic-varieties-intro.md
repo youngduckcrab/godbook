@@ -77,6 +77,7 @@
 - **좌표함수**: 하멜 기저의 좌표함수 ξ_b(`hamel-basis`, `set-theory-2.md`)는 벡터의 b 의 계수를 읽는 함수이고 좌표환의 원소가 아니다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: **사영 표현**·**사영 동치**(`projective-representation`)는 군의 표현에 관한 말이고 사영공간의 사영변환이나 사영다양체의 동형과 다르다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 그 강의의 **다양체**는 ℝᴺ 안의 매끄러운 다양체(`smooth-manifold-in-rn`)이고, **매끄럽다**는 무한 번 미분가능하다는 뜻이다. 접공간 T_pM(`tangent-space-of-a-manifold`)은 곡선의 속도의 집합, 미분 d_pf 는 그 위의 사상이다. **매장**(`immersions-and-embeddings`)과 닫힌 매장, 지표합 I(M) 과 아이디얼 I 도 다르다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **자리스키 닫힌 부분집합·자리스키 폐포**(`coordinate-ring-of-invertible-matrices`)는 kⁿ 이 아니라 GL_n(k) 안에서 잡고 𝐙_GL(S)로 쓴다. 그 좌표환 k[X, D⁻¹] 의 X 는 부정원의 행렬이고 다양체가 아니다. **유리함수체** K(t)(`derivations-on-a-rational-function-field`)는 다양체의 k(V)와 별칭이 겹친다.
 
 ## 증명되어 번호로 인용하는 것
 

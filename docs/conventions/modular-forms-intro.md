@@ -69,6 +69,7 @@
 - **라마누잔의 이름이 붙은 것 셋**: 라마누잔 τ 함수, 라마누잔의 항등식(미분, 5단원), 라마누잔의 합동식(법 691, 7단원).
 - **절대합가능**은 이산 확률(실숫값)과 이 강의(복소수값)에 있고, 실숫값에서 같은 뜻이다(`absolutely-summable-complex-function` (1)(ii)). 푸리에 변환 강의의 "양쪽으로 절대수렴한다"와도 ℤ 위에서 같은 말이다((8)(i)).
 - 철자: 립시츠 공식, 들리뉴, 페터슨 내적, 헤케, 아이젠슈타인. 다항식의 아이젠슈타인 판정법(다항식환과 체)은 같은 사람의 이름이 붙은 다른 것이다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 유리함수의 차수 ord_p, ord_α(`order-at-an-irreducible-polynomial`)와 국소 전개의 차수 ord_φ(`expansions-of-a-square-root-field`)는 음수일 수 있고 0 에는 정하지 않는다. 이 강의의 ord_∞, ord_z, ord_𝒪 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

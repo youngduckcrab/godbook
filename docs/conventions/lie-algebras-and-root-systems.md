@@ -78,6 +78,7 @@
 - **도형**은 그래프에 **겹수**(1, 2, 3)와 **화살표**(긴 근 → 짧은 근, 겹수 2 이상에만)를 붙인 것이고 평면도형이 아니다. 변은 하나이고 겹수는 거기 붙은 수이다. **부분도형**은 유도 부분그래프에서 겹수와 화살표를 그대로 둔 것. **허용열**(`admissible-unit-vectors`)은 변분법의 허용함수와 상관없다.
 - **번호**(표의 약속): B, C, D 의 단순근의 번호는 **Geck 강의록과 반대**, F₄ 는 **Etingof 와 반대**이고 E, F₄, G₂ 는 Geck 의 Table 4 와 같다. 긴 단순근은 B_ℓ 에서 α₁, …, α_{ℓ−1}, C_ℓ 에서 α_ℓ, F₄ 에서 α₁, α₂, G₂ 에서 α₁. 범위는 A(ℓ ≥ 1), B(ℓ ≥ 2), C(ℓ ≥ 3), D(ℓ ≥ 4)라 이름이 겹치지 않는다. **Φ(C₂) 는 B₂형, Φ(D₃) 은 A₃형, Φ(D₂) 는 A₁ × A₁형**이다.
 - **L 의 근계, L 의 딘킨 도형, L 의 형**은 `conjugacy-of-maximal-toral-subalgebras` 뒤에만 쓴다. 그 앞에서는 "𝔱 에 관한 L 의 근계"라 한다. "형"은 평면과 공간의 대칭의 회전극의 형과 다르다.
+- 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: 그 강의의 **Q 의 근**·**양근**(`positive-roots-as-vectors-with-tits-form-one`)은 ℤ^{Q₀} 의 벡터이고 `tits-form-of-dynkin-quivers` 의 φ 가 근계의 원소로 옮긴다. **딘킨 퀴버**는 A, D, E 형뿐이고 화살표는 긴 근과 짧은 근을 나타내지 않는다. m_ij 는 화살표의 수이다.
 
 ## 증명되어 번호로 인용하는 것
 
@@ -112,3 +113,4 @@
 - Etingof 의 root system 은 축소 조건이 없고(그쪽의 reduced 가 여기의 근계), 쌍대근을 쌍대공간에 두며, 토랄 부분대수의 정의에 가환을 넣는다. Geck 은 토랄이라는 이름을 쓰지 않는다. Hall 의 so(n; ℂ) 는 여기의 𝔬(I_n) 이다.
 - 네 출처(Etingof, Geck 둘, Hall)는 모두 열린 라이선스가 아니다. 문장과 예를 옮기지 않는다.
 - **비가환환 입문**(`noncommutative-algebra-intro.md`)과 겹치는 이름: 반단순, 근기, 멱영, 대각합 형식, 미분, 중심화는 환과 대수의 말로도 쓴다. 리 대수의 것인지 환의 것인지 적는다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **환의 미분**(`derivation-of-a-ring`)은 가환환의 곱에 대한 곱의 법칙이고 여기의 미분 Der(L)(`derivation-of-a-lie-algebra`)은 괄호에 대한 것이다. "미분"만 쓰지 않고 앞말을 붙인다.

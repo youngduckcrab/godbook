@@ -96,6 +96,7 @@
 - **형, 유형**: 평면과 공간의 대칭의 회전극의 **형**, 정다면체의 **유형** {p, q} 와 콕세터 그래프의 형은 다른 말이다. 유형 {p, q} 와 {q, p} 는 콕세터 그래프로는 같다(`symmetries-of-regular-polyhedra-as-coxeter-groups` (2)).
 - **len**: 기호열의 길이, 바일 군의 길이, 가군의 길이 len_R M 과 같은 이름이다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 브루하트 순서의 **올림 성질**과 그 강의의 준동형의 **올림**(`finitely-generated-projective-module`)은 다르다.
+- 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: 그 강의의 s_i(`reflections-on-dimension-vectors`)는 ℤ^{Q₀} 위의 사상이고 σ_iQ 는 화살표를 뒤집은 퀴버라 기하 표현의 σ_i 가 아니다. m_ij 는 화살표의 수이고 m(i, j) 가 아니다. **콕세터 변환**과 **콕세터 함자**(`coxeter-functors`)는 그 강의에 있다.
 
 ## 증명되어 번호로 인용하는 것
 

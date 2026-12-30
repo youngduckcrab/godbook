@@ -1,0 +1,9 @@
+type: web
+authors: [Philip Wadler, Wen Kokke, Jeremy G. Siek]
+title: "Programming Language Foundations in Agda"
+edition: "GitHub 저장소 plfa/plfa.github.io, 커밋 e5cf3cfc81b95c09e3a648aee5012722ad80f116 (2026-11-24)"
+year: 2026
+url: https://plfa.github.io/
+access: open
+license: "CC BY 4.0 (저장소의 LICENSE)"
+note: "드브라윈 지표로 쓴 람다 항의 이름 바꾸기와 동시 대입의 법칙(Substitution), 나란한 축약과 처치–로서 정리(Confluence)를 Agda 로 증명한다. 쪽 번호가 없으므로 위치는 'Substitution, <절 제목>, src/plfa/part2/Substitution.lagda.md:<줄>, <정리 이름>' 꼴로 적는다. 지표가 문맥의 범위 안에 있는 항만 다룬다. sha256: Substitution.lagda.md df3b8ba757a833dd3218e11dc6c206088e203db40ee88839797d108d3ed76a8b, Confluence.lagda.md ee711b3e6d9b675c7206ddb1217b29539f04c67979cefa3a8664dae105ef1be5"

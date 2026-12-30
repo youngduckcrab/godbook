@@ -1,0 +1,11 @@
+type: paper
+authors: [Govind S. Krishnaswami, Himalaya Senapati]
+title: "An introduction to the classical three-body problem: From periodic solutions to instabilities and chaos"
+journal: "Resonance 24(1), 87–114"
+edition: arXiv:1901.07289v1
+year: 2019
+url: https://arxiv.org/abs/1901.07289
+arxiv: "1901.07289"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "문장과 그림을 옮기지 않고 위치만 인용한다. 라그랑주–야코비 항등식(Box 12, p.21)에만 쓴다. 증명은 척도 변환의 푸아송 괄호로 한 줄이다. PDF(22쪽, sha256 0ad04929d0f3fd3de14d6f958f52393b17d92126915da40eae0ada7bf6834fa9)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

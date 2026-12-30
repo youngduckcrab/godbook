@@ -65,6 +65,7 @@
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 N(S) 는 이 강의의 C_G(H)(`centralizer-of-a-subgroup`)에 해당하는 것을 파울리 군에서 따로 정한 것이다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 피팅 부분군 Fit(G) 와 그 강의의 **피팅 아이디얼** Fitt_j(M)(`fitting-ideals`)은 다르다. 군의 확대가 갈라지면 반직곱이고, 가군의 확대(`extensions-of-modules`)가 갈라지면 직합이다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 그 강의의 **단면**은 함수이고 **갈라짐**은 여기와 같이 준동형인 단면이 있는 것이다. 두 대표계의 차이 d(S, T) 를 그대로 쓰며(θ_S(g) = d(gS, S)) 코경계 사상 dⁿ 과 다르다. **정규 p-여부분군**(`burnside-normal-p-complement-theorem`)은 정규부분군이고 실로우 p-부분군이 그 여부분군이다. 번사이드의 이름이 붙은 정리가 하나 더 있다.
+- 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: **피팅 분해**(`fitting-lemma-for-modules`)는 피팅 부분군과 이름만 같다. 크룰–슈미트 정리(`krull-schmidt-theorem`)는 가군의 것이고 군의 것이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -1,0 +1,10 @@
+type: paper
+authors: [Rémi Jaoui, Jonathan Kirby]
+title: "Integration in finite terms and exponentially algebraic functions"
+edition: "arXiv:2510.26248v1"
+year: 2025
+url: https://arxiv.org/abs/2510.26248
+arxiv: "2510.26248"
+access: open
+license: "CC BY 4.0 (arXiv 초록 쪽의 표시)"
+note: "PDF 는 48쪽이고 인쇄된 쪽 = PDF 쪽 이다. 초등적이지 않은 적분의 예(타원적분, 체비쇼프, 오차함수, 프레넬 적분, 37쪽)와 가지의 문제에 관한 설명(36쪽)을 인용한다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-30 에 받은 PDF 의 sha256 은 d1ce410c05dc6ad986b193319a7b5da4537b4b9cbafadf2d6d9577b9957a148f 이다."

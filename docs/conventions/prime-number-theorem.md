@@ -27,6 +27,8 @@
 ## 용어
 
 - 소수 정리의 용어: **국소적으로 고르게 수렴한다**(`locally-uniform-convergence`), **원판마다 누르는 조건**(`series-of-holomorphic-functions`), **오른쪽 반평면**(`right-half-plane`), 양의 실수의 복소 **제곱**·**밑**·**지수**(`complex-power-of-a-positive-real`), **디리클레 급수**(`dirichlet-series`), **리만 제타 함수**(`riemann-zeta-function`), ζ 의 **로그 도함수**(`logarithmic-derivative-of-zeta`), **N 이하인 소수 p 에 걸친 1 − p^{−s} 의 곱**·**오일러 곱**(`riemann-zeta-euler-product`), **T 에서 잘린 라플라스 변환**(`truncated-laplace-transform`), **뉴먼의 핵**(`newman-kernel`), **뉴먼의 경로열**(`newman-contour`), **세 비**(`equivalent-forms-of-prime-number-theorem`), **n번째 소수**(`sequence-of-primes`), **로그 적분**(`logarithmic-integral`). 이름만 붙인 정리: **정칙함수열의 바이어슈트라스 정리**(`weierstrass-convergence-theorem`), **3-4-1 부등식**(`three-four-one-inequality`), **뉴먼의 타우버 정리**(`newman-tauberian-theorem`), **소수 정리**(`prime-number-theorem` (1)). "체비쇼프의 조건부 정리"(해석적 정수론 입문)는 소수 정리가 아니다. "해석적 연속"은 쓰지 않고 "제타 함수의 연장", "넓힌 제타 함수"라 한다.
+- 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: **뉴먼 보조정리**(`newmans-lemma-for-terminating-relations`)는 관계의 합류에 관한 다른 뉴먼의 정리이다. 이 강의의 뉴먼의 핵·경로·타우버 정리와 관계없다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 로그 적분 Li 를 2 보다 큰 수의 어느 열린구간으로 제한해도 초등함수가 아니라는 것은 `logarithmic-integral-is-not-elementary` (4)에 있다.
 
 ## 증명되어 번호로 인용하는 것
 
