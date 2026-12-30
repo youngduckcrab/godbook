@@ -4,7 +4,7 @@
 
 ## 강의 전체에서 지킨 것
 
-마르코프 연쇄 강의 전체에서 지킨 것: **받아들이는 사실을 새로 두지 않았고 선택 공리(가산 선택 포함)를 쓰지 않았다.** 상태는 유한집합 {1, …, r} 뿐이고, 분포는 1 × r 행렬(행벡터), 행렬열의 수렴은 성분마다의 수렴이다. 확률공간은 유한 시각의 **n단계 경로 공간**과 **첫 도달 경로 공간**(가산집합 𝒲_r 의 부분집합 위)만 두고 무한 경로 공간을 두지 않는다 — 하나의 이산 확률공간 위에 모든 시각의 연쇄가 없는 예를 `no-chain-for-all-times` 로 진술했다. P 는 늘 전이행렬이므로 확률에는 언제나 공간을 밝히는 첨자를 붙인다(P_m, P_{u,n}, P_i^A). 큰 수의 법칙은 n 마다 다른 공간 위에서 진술했다. 빌리는 강의: 수학의 언어, 정수론 입문, 해석학 입문, 선형대수, 선형대수 2, 선형대수 4, 리만 적분, 급수와 멱급수, 조합론과 그래프 이론, 이산 확률, 르베그 적분과 측도론(짝짓기 함수), 다항식환과 체(이항계수). 출처는 Grinstead–Snell 11장(11.1–11.5절)이고 두 항목이 Hefferon 을 함께 쓴다. 공통 지시는 스크래치패드의 mkv-writer-protocol.md, 결정은 mkv-decisions.md, 출처 요약은 sources/markov.md 와 markov-u3-8.md.
+마르코프 연쇄 강의 전체에서 지킨 것: **받아들이는 사실을 새로 두지 않았고 선택 공리(가산 선택 포함)를 쓰지 않았다.** 상태는 유한집합 {1, …, r} 뿐이고, 분포는 1 × r 행렬(행벡터), 행렬열의 수렴은 성분마다의 수렴이다. 확률공간은 유한 시각의 **n단계 경로 공간**과 **첫 도달 경로 공간**(가산집합 𝒲_r 의 부분집합 위)만 두고 무한 경로 공간을 두지 않는다 — 하나의 이산 확률공간 위에 모든 시각의 연쇄가 없는 예를 `no-chain-for-all-times` 로 진술했다. P 는 늘 전이행렬이므로 확률에는 언제나 공간을 밝히는 첨자를 붙인다(P_m, P_{u,n}, P_i^A). 큰 수의 법칙은 n 마다 다른 공간 위에서 진술했다. 빌리는 강의: 수학의 언어, 정수론 입문, 해석학 입문, 선형대수, 선형대수 2, 선형대수 4, 리만 적분, 급수와 멱급수, 조합론과 그래프 이론, 이산 확률, 르베그 적분과 측도론(짝짓기 함수), 다항식환과 체(이항계수). 출처는 Grinstead–Snell 11장(11.1–11.5절)이고 두 항목이 Hefferon 을 함께 쓴다. 공통 지시는 스크래치패드의 mkv-writer-protocol.md, 결정은 mkv-decisions.md, 출처 요약은 sources/markov.md 와 markov-u3-8.md. 가산 상태와 무한 시각의 연쇄는 강의 확률과정 입문(`stochastic-processes-intro.md`)에 있고, 에르고딕 연쇄 = 기약, 고정 확률벡터 = 정상분포, ρ_j = m_j 이다. 여기의 V_y 는 시각 0 부터 A 에 닿기 전까지 세고 그 강의의 V_j 는 시각 0 을 세지 않는다.
 
 ## 표기
 
@@ -34,7 +34,6 @@
 | 마르코프 연쇄의 항목 안의 이름 | $D$, $E$, $H$, $B$, $A$, $Y$, $N_i$, $g_i$, $A_E$, $B_F$, $Y_s$, $\hat{Y}$, $Z_k$, $x_\omega$, $F$, $G$, $H$, $w_z$, $\rho$, $M$, $d$, $D_L$, $\lambda$ | 여러 항목이 이름으로 인용하는 예 행렬: `examples-of-transition-matrices` 의 오즈의 날씨 P, 술 취한 사람의 걸음 D(5 × 5), 에렌페스트 E(= E_4); `examples-of-ergodic-chains` 의 양 끝에서 되돌아오는 걸음 B, 미로 속의 쥐 H(이웃의 집합 N_i, 개수 g_i), 원 위의 걸음 A(r ≥ 3, p). 그 항목 안에서만 쓰는 것: `examples-of-markov-chains` 의 하버드–예일–다트머스 H, `examples-of-regular-chains` (5)의 A(출처 11.3절 연습문제 19), `examples-of-ergodic-chains` 의 3-순환 Y, `markov-property` 의 A_E, B_F, Y_s, Ŷ, `no-chain-for-all-times` 의 Z_k, `finite-sequences-are-countable` 의 x_ω, `boundary-value-problem-for-absorbing-chains` 의 열 F, G, H, `gamblers-ruin` 의 M, p, q, ρ = q/p, w_z, `examples-of-mean-passage-times` 의 d, `first-hitting-path-space` 의 D_L. 이웃의 집합 N_i 는 조합론 강의가 N_G 대신 Γ_G 를 쓰기로 한 것과 어긋나 보이지만 그래프 항목이 아니라 예 안의 이름이다 |
 
 - 랜덤워크와 전기회로망의 Pa_n(x) 는 이웃으로 이어진 n걸음 경로만의 집합이고 여기의 Ω_n 은 n단계 경로(상태의 열) 전체이다. 유한한 회로망에서 두 확률의 관계는 그 강의 `path-space-of-a-network` (7)이 진술한다. 되돌아오는 회로망의 뜻은 `recurrent-network`, 첫 도달 경로 공간과의 일치는 그 (5)에 있다.
-- 랜덤워크와 전기회로망의 Pa_n(x) 는 이웃으로 이어진 n걸음 경로만의 집합이고 여기의 Ω_n 은 모든 열의 집합이다. 두 확률이 같다는 것은 그 강의 `path-space-of-a-network` (7)이 진술한다. 되돌아오는 회로망의 뜻은 `recurrent-network`, 첫 도달 경로 공간과의 일치는 그 (5)에 있다.
 
 ## 용어
 
