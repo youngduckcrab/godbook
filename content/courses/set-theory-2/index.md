@@ -6,7 +6,7 @@ level: undergrad
 order: 86
 track: 기초
 requires: [linear-algebra, language-of-math, analysis-intro, combinatorics-and-graphs, topology-intro, model-theory-intro, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, lebesgue-integration, discrete-probability, set-theory-size-order-choice]
-status: in-progress
+status: complete
 ---
 
 집합론 기초 강의는 정렬집합을 비교하는 법을 세우고, 집합 $X$마다 $X$로 단사로 들어가지 못하는 정렬집합 $H(X)$를 만들었습니다. 이 강의는 그 $H(X)$에서 시작합니다. $H(X)$의 원소는 $X$의 부분집합 위의 정렬을 순서동형인 것끼리 묶은 것이고, 이것을 **$X$의 서수**라고 부릅니다. 유한집합의 원소를 세는 일을 무한한 줄로 넓힌 것이 서수입니다.
