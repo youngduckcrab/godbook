@@ -99,7 +99,7 @@ $(\mathbb{N}, \le)$에는 극한 원소가 없으므로 $\mathbb{N}$에서 $\mat
 :::
 
 :::example[유한 서수만 한 칸 미는 함수]
-유한 서수와 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. 유한 서수와 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. 유한 서수와 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. 유한 서수와 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. 유한 서수와 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. $H(\mathbb{N})$에서 $H(\mathbb{N})$으로 가는 함수를, 유한 서수 $n$에서는 $F(n) = n + 1$, $\omega \preceq \alpha$이면 $F(\alpha) = \alpha$로 정합니다. $F$는 엄격하게 순서를 지킵니다. 극한 서수 $\omega$에서 $\sup\{n + 1 : n \ge 0\} = \omega = F(\omega)$이고, $\omega$보다 큰 극한 서수 $\alpha$에서도 앞의 값들의 상한이 $\alpha$이므로 $F$는 정규함수입니다. $F(0) = 1$이라 $F$는 항등함수가 아니지만, (5)의 부등식 $\alpha \preceq F(\alpha)$에서 등호가 성립하는 $\alpha$가 비가산으로 많습니다.
+유한 서수와 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. $H(\mathbb{N})$에서 $H(\mathbb{N})$으로 가는 함수를, 유한 서수 $n$에서는 $F(n) = n + 1$, $\omega \preceq \alpha$이면 $F(\alpha) = \alpha$로 정합니다. $F$는 엄격하게 순서를 지킵니다. 극한 서수 $\omega$에서 $\sup\{n + 1 : n \ge 0\} = \omega = F(\omega)$이고, $\omega$보다 큰 극한 서수 $\alpha$에서도 앞의 값들의 상한이 $\alpha$이므로 $F$는 정규함수입니다. $F(0) = 1$이라 $F$는 항등함수가 아니지만, (5)의 부등식 $\alpha \preceq F(\alpha)$에서 등호가 성립하는 $\alpha$가 비가산으로 많습니다.
 :::
 
 :::counterexample[다음 서수를 대응시키는 함수]

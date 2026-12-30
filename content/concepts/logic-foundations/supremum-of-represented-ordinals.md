@@ -84,7 +84,7 @@ $$
 ## 예시와 반례
 
 :::example[유한 서수들의 상한]
-유한 서수 $n$과 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. 유한 서수 $n$과 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. 유한 서수 $n$과 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. 유한 서수 $n$과 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. 유한 서수 $n$과 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. $I = X = \mathbb{N}$이고 $p(n)$을 $\{1, \dots, n\}$에 보통의 순서를 준 것이라 합시다. $[p(n)] = n$이고 상한은 $\omega$입니다. (1)의 줄 $U_p$는 $(1,1)$, $(2,1), (2,2)$, $(3,1), (3,2), (3,3)$, …을 차례로 이은 것입니다. 이 줄에서는 어느 원소 앞에도 원소가 유한 개만 있고 전체는 무한하므로 $\operatorname{ot}_{\mathbb{N}}(U_p) = \omega$입니다. 이 경우에는 (1)이 준 상계가 상한과 같습니다.
+유한 서수 $n$과 $\omega$는 [[finite-ordinals-and-omega|유한 서수와 ω]]의 것입니다. $I = X = \mathbb{N}$이고 $p(n)$을 $\{1, \dots, n\}$에 보통의 순서를 준 것이라 합시다. $[p(n)] = n$이고 상한은 $\omega$입니다. (1)의 줄 $U_p$는 $(1,1)$, $(2,1), (2,2)$, $(3,1), (3,2), (3,3)$, …을 차례로 이은 것입니다. 이 줄에서는 어느 원소 앞에도 원소가 유한 개만 있고 전체는 무한하므로 $\operatorname{ot}_{\mathbb{N}}(U_p) = \omega$입니다. 이 경우에는 (1)이 준 상계가 상한과 같습니다.
 :::
 
 :::example[상계가 상한보다 큰 경우]
