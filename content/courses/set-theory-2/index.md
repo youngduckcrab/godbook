@@ -9,7 +9,6 @@ requires: [language-of-math, analysis-intro, combinatorics-and-graphs, topology-
 status: in-progress
 planned_units:
   - 칸토어 표준형과 굿스타인 정리
-  - 공종도와 쾨니그 정리
   - 닫힌 비유계 집합과 정상집합
   - "정렬이 있으면: 선택과 실수"
 ---
