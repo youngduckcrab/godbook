@@ -6,9 +6,7 @@ level: undergrad
 order: 82
 track: 대수
 requires: [coding-theory, representation-theory-2, group-actions-and-sylow, riemann-integral, representation-theory-of-finite-groups, partitions-and-q-series, modules-2, complex-linear-algebra, modules-over-euclidean-domains, plane-algebraic-curves, block-designs-and-finite-geometry, quadratic-number-fields, language-of-math, number-theory-intro, set-theory-size-order-choice, topology-intro, abstract-algebra, polynomials-fields-and-galois, combinatorics-and-graphs, ring-theory-2, groebner-bases, model-theory-intro, commutative-algebra-intro, field-theory-2]
-status: in-progress
-planned_units:
-  - 그라스만 다양체와 삼차곡면의 직선
+status: complete
 ---
 
 원은 $X^2 + Y^2 = 1$의 해를 모은 것이고, 구면과 포물선도 그렇습니다. 식을 몇 개 적으면 도형이 하나 생깁니다. 대수기하는 이 도형을 그 위에서 다항식으로 적히는 함수를 통해 연구합니다. 그림을 그릴 수 없는 차원이나 거리가 없는 체에서도, 함수의 환은 계산할 수 있기 때문입니다. 도형이 한 조각인지, 두 도형이 같은 모양인지, 점마다 몇 방향으로 움직일 수 있는지를 모두 환에 대한 물음으로 바꾸어 답합니다.
