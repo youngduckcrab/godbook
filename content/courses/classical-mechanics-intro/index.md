@@ -6,8 +6,7 @@ level: undergrad
 order: 93
 track: 해석
 requires: [linear-algebra-2, spectral-graph-theory, language-of-math, series-and-power-series, complex-numbers, linear-algebra-4, complex-linear-algebra, linear-algebra, analysis-intro, topology-intro, linear-algebra-3, riemann-integral, polynomials-fields-and-galois, improper-integrals, multivariable-analysis, multivariable-analysis-2, ordinary-differential-equations, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces, matrix-groups-and-lie-algebras, differential-forms-and-stokes, dynamical-systems-intro, calculus-of-variations-intro, differential-topology-intro, metric-spaces-and-completeness, lebesgue-integration, topology-2, group-actions-and-sylow, modules-over-euclidean-domains, number-fields, geometry-of-numbers-intro, homotopy-and-fundamental-group]
-status: in-progress
-planned_units: []
+status: complete
 ---
 
 고전역학은 힘이 주어졌을 때 물체가 어떻게 움직이는지를 다룹니다. 이 강의는 그 수학을 다룹니다. 질량은 양수, 자리는 $\mathbb{R}^3$의 점, 힘은 자리와 속도의 함수이고, 운동은 뉴턴 방정식의 해입니다. 뉴턴의 법칙이나 물체가 강체라는 가정은 정의의 조건으로 들어갑니다. 그래서 "각운동량이 보존된다", "궤도는 타원이다"는 관찰이 아니라 방정식에서 증명하는 정리입니다.
