@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — 완전집합과 벡터공간의 기저의 파일들 (Mathlib/Topology/Perfect.lean 등)"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-30 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: "Apache License 2.0 (각 파일 머리의 허락 문구)"
+note: "Lean 4 의 형식 증명 원본이다. 선택 공리를 자유롭게 쓴다. 쪽 번호가 없으므로 위치는 정리 이름과 줄(<파일>.lean:<줄>)로 적고, 이름이 같은 파일이 있으므로 폴더까지 적는다. sha256(Mathlib/ 아래의 경로): Topology/Perfect.lean f3ef507a2bd05baef1d7e69a307aca9445854560e6caf1164e5b5c0246019834, Topology/MetricSpace/Perfect.lean e286a40d02720a6a0c8eec42d33f141133cf89f188d0b0c5a7d9554b869aaaf8, LinearAlgebra/Basis/VectorSpace.lean 912729fbf606de8602f0cd5c66bd11eeeafa2e0cb2c95f648402241db78ea36f, Topology/Instances/RealVectorSpace.lean c2038b8eab06df58ae88590ef9ccb1931f5a0c66733377a739c2a1b966f363b3."

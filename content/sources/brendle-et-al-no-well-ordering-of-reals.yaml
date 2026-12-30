@@ -1,0 +1,9 @@
+type: paper
+authors: [Jörg Brendle, Fabiana Castiblanco, Ralf Schindler, Liuzhen Wu, Liang Yu]
+title: "A model with everything except for a well-ordering of the reals"
+edition: "arXiv:1809.10420v1 (2018-09-27)"
+year: 2018
+url: https://arxiv.org/abs/1809.10420
+access: open
+license: "arXiv nonexclusive-distrib 1.0 (arXiv 의 배포 허락 표시)"
+note: "인쇄 쪽 = PDF 쪽. 이 사이트는 서문과 2절(p.1–2)의 정의(베른슈타인 집합, 하멜 기저)와 역사 서술, 실수를 정렬할 수 없는 모형에 관한 서술만 쓴다. 모형의 구성은 다루지 않는다. sha256: 51fa4bc44f96d4e2fc4b671446b59be37cfea644e750decc0afcee0743fd9eba."

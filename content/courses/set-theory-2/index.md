@@ -5,10 +5,8 @@ summary: 집합 X 의 부분집합 위의 정렬의 순서형을 X 의 서수로
 level: undergrad
 order: 86
 track: 기초
-requires: [language-of-math, analysis-intro, combinatorics-and-graphs, topology-intro, model-theory-intro, number-theory-intro, abstract-algebra, lebesgue-integration, discrete-probability, set-theory-size-order-choice]
+requires: [linear-algebra, language-of-math, analysis-intro, combinatorics-and-graphs, topology-intro, model-theory-intro, number-theory-intro, abstract-algebra, polynomials-fields-and-galois, lebesgue-integration, discrete-probability, set-theory-size-order-choice]
 status: in-progress
-planned_units:
-  - "정렬이 있으면: 선택과 실수"
 ---
 
 집합론 기초 강의는 정렬집합을 비교하는 법을 세우고, 집합 $X$마다 $X$로 단사로 들어가지 못하는 정렬집합 $H(X)$를 만들었습니다. 이 강의는 그 $H(X)$에서 시작합니다. $H(X)$의 원소는 $X$의 부분집합 위의 정렬을 순서동형인 것끼리 묶은 것이고, 이것을 **$X$의 서수**라고 부릅니다. 유한집합의 원소를 세는 일을 무한한 줄로 넓힌 것이 서수입니다.
@@ -24,4 +22,4 @@ planned_units:
 
 내용은 Open Logic Project 의 *The Open Logic Text*(출처 항목 `open-logic-project-text`)의 집합론 부분, Stacks project 의 집합론 장(출처 항목 `stacks-project-sets`), Lean 의 수학 라이브러리 mathlib 의 서수와 기수 부분(출처 항목 `mathlib4-set-theory`)을 바탕으로 합니다. 출처의 서수와 이 강의의 서수가 다르므로 증명은 대개 이 강의의 틀로 다시 썼고, 다른 곳은 각 항목의 출처 메모에 적습니다.
 
-집합론 기초 강의의 정렬집합과 하르톡스 정리까지를 배웠다고 가정합니다. 자연수와 유한집합, 귀납법은 수학의 언어의 것을, 재귀 정리는 해석학 입문의 것을, 자연수의 짝짓기 함수는 르베그 적분과 측도론 강의의 것을, 가산집합의 합집합은 이산 확률 강의의 것을 씁니다.
+집합론 기초 강의의 정렬집합과 하르톡스 정리까지를 배웠다고 가정합니다. 자연수와 유한집합, 귀납법은 수학의 언어의 것을, 재귀 정리는 해석학 입문의 것을, 자연수의 짝짓기 함수는 르베그 적분과 측도론 강의의 것을, 가산집합의 합집합은 이산 확률 강의의 것을, 체 위의 벡터공간은 다항식환과 체 강의의 것을 씁니다.

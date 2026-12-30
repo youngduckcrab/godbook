@@ -31,7 +31,7 @@ $S \subseteq W$라 하고 $f : S \to W$를 모든 $s \in S$에서 $f(s) \prec s$
 
 1. (피하는 집합의 족이 있으면) 함수 $C : W \to \mathscr{P}(W)$가 있어 모든 $a \in W$에서 $C_a$가 닫힌 비유계 집합이고 $f^{-1}(\{a\}) \cap C_a = \emptyset$이면, $S$는 정상집합이 아니다.
 2. (비유계인 역상) $S$가 정상집합이면 $f^{-1}(\{a\})$가 비유계인 $a \in W$가 있다. 이때 $|f^{-1}(\{a\})| = |W|$이다. 여기에는 선택함수에 관한 가정이 없다.
-3. (포도르의 보조정리) $W$의 닫힌 비유계 집합 전체의 집합에 선택함수가 있고 $S$가 정상집합이면, $f^{-1}(\{a\})$가 정상집합인 $a \in W$가 있다. 곧 $f$는 $S$에 포함되는 어떤 정상집합 위에서 상수이다. $\mathscr{P}(W)$를 정렬할 수 있으면 그런 선택함수가 있다.
+3. (포도르의 보조정리) $W$의 닫힌 비유계 집합 전체의 집합에 선택함수가 있고(곧 닫힌 비유계 집합들의 공집합이 아닌 모임마다 그 모임에 드는 닫힌 비유계 집합 하나를 주는 함수가 있고) $S$가 정상집합이면, $f^{-1}(\{a\})$가 정상집합인 $a \in W$가 있다. 곧 $f$는 $S$에 포함되는 어떤 정상집합 위에서 상수이다. $\mathscr{P}(W)$를 정렬할 수 있으면 그런 선택함수가 있다.
 :::
 
 :::english
@@ -41,7 +41,7 @@ Let $S \subseteq W$ and let $f : S \to W$ be a function with $f(s) \prec s$ for 
 
 1. (If there is a family of avoiding sets) If there is a function $C : W \to \mathscr{P}(W)$ such that $C_a$ is a closed unbounded set with $f^{-1}(\{a\}) \cap C_a = \emptyset$ for every $a \in W$, then $S$ is not stationary.
 2. (An unbounded preimage) If $S$ is stationary, there is $a \in W$ such that $f^{-1}(\{a\})$ is unbounded. In this case $|f^{-1}(\{a\})| = |W|$. No assumption on choice functions is made here.
-3. (Fodor's lemma) If the set of all closed unbounded sets of $W$ has a choice function and $S$ is stationary, there is $a \in W$ such that $f^{-1}(\{a\})$ is stationary. That is, $f$ is constant on some stationary set contained in $S$. If $\mathscr{P}(W)$ is well-orderable, there is such a choice function.
+3. (Fodor's lemma) If the set of all closed unbounded sets of $W$ has a choice function (that is, a function assigning to every nonempty collection of closed unbounded sets one closed unbounded set belonging to that collection) and $S$ is stationary, there is $a \in W$ such that $f^{-1}(\{a\})$ is stationary. That is, $f$ is constant on some stationary set contained in $S$. If $\mathscr{P}(W)$ is well-orderable, there is such a choice function.
 :::
 
 ## 직관
