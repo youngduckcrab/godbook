@@ -1,0 +1,9 @@
+type: web
+authors: [Pedro Sánchez Terraf]
+title: "Archive of Formal Proofs — Delta_System_Lemma"
+edition: "GitHub 저장소 isabelle-prover/mirror-afp-devel 의 master 가지에 있는 Isabelle 원본 (2026-12-30 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2020
+url: https://github.com/isabelle-prover/mirror-afp-devel
+access: open
+license: "BSD License (항목의 메타데이터)"
+note: "Isabelle/ZF 의 형식 증명이다. 항목의 제목은 Cofinality and the Delta System Lemma, 날짜는 2020-12-27(metadata/entries/Delta_System_Lemma.toml). 필요한 곳에서 선택 공리를 쓴다(초록). Cofinality.thy 는 공종도, Konig.thy 는 다음 기수의 정칙성(cf_csucc, 11줄)과 쾨니그 정리(konigs_theorem, 77줄), Delta_System.thy 는 크기가 ℵ₁ 인 유한집합족의 델타계 보조정리(delta_system_Aleph1, 19줄)를 증명한다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. sha256: Cofinality.thy 4c145cefb805bf05f635f3321d1ea21e8ebc031eed59bf1553ee21e07f769d4e, Konig.thy de28738fc22b05fc720866f115bf17acf4d65a16a705e2332adb29791c8dd364, Cardinal_Library.thy 2edd174e00d28209bd209af1fde645fd6143dbf7ea9811e404475e6450c6006b, Delta_System.thy 30dc52d71035e0ca71e3518c61ddb9c84ad7a8a03817de0bde71e7aa9897e3c2."

@@ -1,0 +1,9 @@
+type: book
+authors: [The Stacks project authors]
+title: "The Stacks project, Chapter 'Set Theory'"
+edition: "GitHub 저장소 stacks/stacks-project 의 master 가지에 있는 LaTeX 원본 sets.tex (2026-12-30 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2025
+url: https://github.com/stacks/stacks-project
+access: open
+license: "GNU Free Documentation License 1.2 이상 (원본 introduction.tex 의 허락 문구, 저장소의 COPYING)"
+note: "여러 사람이 함께 쓰는 공개 교재이다. 허락 문구와 year 는 이미 등록된 stacks-project-topology 와 같다. 서수·V_α·기수·공종도를 짧게 적은 장이다. ZFC 위에서 말하며 선택을 쓰는 곳을 따로 밝히지 않는다. 쪽 번호가 없으므로 위치는 절 제목, 원본의 라벨과 Stacks 태그(저장소의 tags/tags 파일), 줄(sets.tex:<줄>)로 적는다. 예: Section 'Cofinality' 000E, Lemma lemma-map-from-set-lifts 05N2, Proposition proposition-exist-ordinals-large-cofinality 05N3. sha256: sets.tex 9bcc55e7f11cf36b0665ae549d5ba76be6a0edd00f7fca36a567e367099603f9."
