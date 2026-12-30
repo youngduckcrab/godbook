@@ -11,9 +11,17 @@ requires: [generating-function-of-a-canonical-transformation, canonical-transfor
 proof: full
 sources:
   - ref: zubelevich-integral-invariants
-    loc: "11.2절, Definition 5, p.22; 완전적분으로 방정식을 푸는 문단과 변수분리, p.23"
+    loc: "11.2절, Remark 4, Definition 5, p.22; 완전적분으로 방정식을 푸는 문단과 변수분리, p.23"
     checked: original
-    note: "출처는 완전적분을 새 해밀토니안이 0 인 정준변환의 생성함수로 보고, 그러면 해가 닫힌 꼴로 나온다고 적는다. (1)의 증명은 이 생각을 따르되, 정준변환이 전체에서 정의되지 않아도 되는 '점변환과 생성함수'의 (6)을 쓴다."
+    note: "출처는 완전적분을 새 해밀토니안이 0 인 정준변환의 생성함수로 보고, 그러면 해가 닫힌 꼴로 나온다고 적는다. (1)의 증명은 이 생각을 따르되, 정준변환이 전체에서 정의되지 않아도 되는 '점변환과 생성함수'의 (6)을 쓴다. p.23 은 매개변수를 새 자리로 보아도 되고 새 운동량으로 보아도 된다고 적는데, 예시 '자유 입자의 두 완전적분'이 두 경우를 하나씩 보인다. (5)의 식과, 예시 '평면의 중심력'이 쓰는 변수분리의 꼴도 p.23 에 있다."
+  - ref: dunajski-integrable-systems
+    loc: "1.2절, p.8"
+    checked: original
+    note: "출처는 새 해밀토니안이 새 운동량만의 함수가 되는 정준변환을 찾으면 새 운동량은 일정하고 새 자리는 시각의 일차식이라고 적는다. (5)의 (ii)와 같은 사실이다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "8.4절, 식 (8.72)–(8.74), pp.244–245"
+    checked: original
+    note: "출처는 자유도가 1 인 진동에서 운동량을 자리로 적분해, 새 해밀토니안이 새 운동량만의 함수가 되는 생성함수를 만든다. (5)에서 n = 1 인 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호·수치 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

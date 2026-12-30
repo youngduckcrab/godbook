@@ -10,13 +10,21 @@ summary: 자유도가 n 인 해밀턴계가 서로 푸아송 괄호가 0 이고 
 requires: [commuting-hamiltonian-flows, hamiltonian-system-in-phase-space, poisson-bracket, first-integrals-and-hamiltonian-symmetry, symplectic-matrix, hamiltonian-flow-is-canonical, derivative-along-solutions, invariant-set-of-an-autonomous-system, preimage-of-a-regular-value, regular-value-of-a-smooth-map, smooth-manifold-in-rn, tangent-space-of-a-manifold, smooth-map-on-a-subset, open-set-in-metric-space, linear-independence, dense-subset, orthogonal-complement, dimension-of-subspace, linear-combination-and-span, basis, rank-and-nullity, standard-inner-product, angular-momentum-brackets, zero-derivative-on-connected-open-set, invertible-matrix, open-ball]
 sources:
   - ref: cannas-symplectic-geometry
-    loc: "5.5절, Definition 5.13, p.70"
+    loc: "5.5절, Definition 5.13 과 그 앞뒤의 문단, p.70; Theorem 5.14 의 앞 문단, p.71"
     checked: original
-    note: "출처는 f₁ = H 인 경우를 정의로 삼는다. 여기서는 H 와 모든 f_i 의 괄호가 0 이면 되도록 하고, f₁ = H 는 그 한 경우이다. 독립은 출처와 같이 조밀한 부분집합의 모든 점에서의 일차독립이다."
+    note: "출처는 f₁ = H 인 경우를 정의로 삼는다. 여기서는 H 와 모든 f_i 의 괄호가 0 이면 되도록 하고, f₁ = H 는 그 한 경우이다. 독립은 출처와 같이 조밀한 부분집합의 모든 점에서의 일차독립이다. 독립인 교환하는 보존량이 차원의 절반을 넘지 못한다는 것((1)), 2차원의 경우((5)), 자유도가 2 일 때 교환성이 저절로 성립한다는 것(확인 질문 '자유도가 2 인 문제에서 H 와 다른 보존량 G 를 하나 찾았다. 더 확인할 것은 무엇인가?')은 p.70 에, 준위집합의 접공간에서 형식이 0 이라는 것((2))은 p.71 에 있다."
   - ref: dunajski-integrable-systems
-    loc: "1.2절, Definition 1.2.1, p.8"
+    loc: "1.2절, Definition 1.2.1, p.8; 진동자와 케플러 문제의 예, pp.13–14"
     checked: original
-    note: "출처는 기울기가 모든 점에서 일차독립일 것을 요구한다. 이 요구로는 원점을 품은 조화 진동자가 빠진다."
+    note: "출처는 기울기가 모든 점에서 일차독립일 것을 요구한다. 이 요구로는 원점을 품은 조화 진동자가 빠진다. 출처는 p.13 에서 자유도가 1 이고 시각에 의존하지 않는 해밀턴계는 모두 적분가능하다고 적는다. (5)는 여기에 조건을 붙인 것이다. p.14 의 케플러 문제는 예시 '평면의 중심력'에서 퍼텐셜을 하나 정한 경우이다."
+  - ref: brauner-analytical-mechanics
+    loc: "6.2.4 소절, Example 6.12, pp.120–121; 문제 6.4, p.122"
+    checked: original
+    note: "출처는 중심력에서 각운동량의 세 성분이 보존된다는 것을 괄호로 보이고, 문제 6.4 에서 성분끼리의 괄호를 묻는다. 반례 '보존량이 둘 있어도 괄호가 0 이 아니면'의 사실이다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "8.4절, pp.245–246; 8.5절, 식 (8.89), Theorem 8.12, p.248"
+    checked: original
+    note: "출처는 함수로서 독립이고 서로 괄호가 0 인 보존량이 n 개 있는 계를 완전 적분가능계라 하고, 진동자 n 개를 예로 든다(예시 '진동자 n개'). Theorem 8.12 는 각운동량의 성분끼리는 괄호가 0 이 아니어서 그 크기의 제곱과 한 성분을 고르는데, 반례 '보존량이 둘 있어도 괄호가 0 이 아니면'의 선택과 같다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인(독립 검토 없음). 정칙점·콤팩트 조건이 빠진 설명 문장과 각운동량이 음수일 때 틀린 문장을 고쳤다."
 updated: 2026-12-30

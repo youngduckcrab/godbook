@@ -11,13 +11,13 @@ requires: [hamiltonian-flow-is-canonical, first-integrals-and-hamiltonian-symmet
 proof: full
 sources:
   - ref: dunajski-integrable-systems
-    loc: "부록 A, pp.86–87"
+    loc: "4.2절, p.63; 부록 A, pp.86–87"
     checked: original
-    note: "출처는 해밀턴 벡터장의 교환자가 0 이라는 것에서 흐름의 교환을 얻는다. 여기서는 한 흐름이 다른 해밀턴 벡터장을 그 자신으로 옮긴다는 것에서 얻고, 해가 있는 시각의 범위를 진술에 적는다."
+    note: "출처는 해밀턴 벡터장의 교환자가 0 이라는 것에서 흐름의 교환을 얻는다. 여기서는 한 흐름이 다른 해밀턴 벡터장을 그 자신으로 옮긴다는 것에서 얻고, 해가 있는 시각의 범위를 진술에 적는다. p.63 은 두 흐름을 두 차례로 합성한 값의 차를 두 시각으로 미분하면 벡터장의 교환자가 된다고 적는다. 흐름의 교환에서 교환자로 가는 (4)의 방향이다."
   - ref: cannas-symplectic-geometry
-    loc: "5.5절, Theorem 5.14, p.71"
+    loc: "5.5절, Proposition 5.12, p.70; Theorem 5.14 와 그 앞의 문단, p.71"
     checked: original
-    note: "출처는 흐름들이 완비라는 가정 아래 준위집합의 성분을 ℝⁿ 이 추이적으로 작용하는 공간으로 본다. (5)는 콤팩트 불변집합에서 그 작용을 만든다."
+    note: "출처는 흐름들이 완비라는 가정 아래 준위집합의 성분을 ℝⁿ 이 추이적으로 작용하는 공간으로 본다. (5)는 콤팩트 불변집합에서 그 작용을 만든다. (1)은 Proposition 5.12 이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인(독립 검토 없음). 정칙점·콤팩트 조건이 빠진 설명 문장과 각운동량이 음수일 때 틀린 문장을 고쳤다."
 updated: 2026-12-30

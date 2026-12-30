@@ -11,9 +11,13 @@ requires: [compact-level-sets-are-tori, completely-integrable-system, commuting-
 proof: full
 sources:
   - ref: dunajski-integrable-systems
-    loc: "1.2절, Theorem 1.2.2 의 식 (1.2.4), p.9; p.13"
+    loc: "1.2절, Theorem 1.2.2 의 식 (1.2.4), p.9; 식 (1.2.7)과 그 뒤의 문단, p.13; 케플러 문제의 예, p.16"
     checked: original
-    note: "출처는 각이 일정한 빠르기로 변한다는 것을 작용–각 좌표에서 얻는다. 여기서는 작용–각 좌표를 만들기 전에 원환면 하나 위에서 증명한다. 출처는 n = 2 일 때 궤도가 닫히거나 조밀하다고 증명 없이 적는다."
+    note: "출처는 각이 일정한 빠르기로 변한다는 것을 작용–각 좌표에서 얻는다. 여기서는 작용–각 좌표를 만들기 전에 원환면 하나 위에서 증명한다. 출처는 n = 2 일 때 궤도가 닫히거나 조밀하다고 증명 없이 적는다. p.16 은 케플러 문제에서 두 진동수의 비가 유리수라서 궤도가 닫힌다고 적는데, (3)의 한 경우이다."
+  - ref: cannas-symplectic-geometry
+    loc: "5.5절, Theorem 5.14 의 (a), p.71"
+    checked: original
+    note: "출처는 작용 좌표를 쓰지 않고, 준위집합의 성분 위에 보존량들의 흐름이 모두 일차식이 되는 각 좌표가 있다고 적는다. (1)에서 H 가 보존량의 하나인 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인(독립 검토 없음). 정칙점·콤팩트 조건이 빠진 설명 문장과 각운동량이 음수일 때 틀린 문장을 고쳤다."
 updated: 2026-12-30
