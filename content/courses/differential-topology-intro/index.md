@@ -8,7 +8,6 @@ track: 해석
 requires: [linear-algebra-4, language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, topology-intro, topology-2, metric-spaces-and-completeness, riemann-integral, series-and-power-series, improper-integrals, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, ordinary-differential-equations, combinatorics-and-graphs, lebesgue-integration, homotopy-and-fundamental-group, differential-geometry-of-curves, differential-geometry-of-surfaces, simplicial-homology-2, matrix-groups-and-lie-algebras]
 status: in-progress
 planned_units:
-  - 초곡면, 방향과 브라우어 차수
   - 벡터장의 지표와 푸앵카레–호프 정리
   - 모스 함수
 ---
