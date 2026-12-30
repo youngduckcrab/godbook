@@ -11,17 +11,21 @@ requires: [canonical-transformation, symplectic-matrix, hamiltonian-system-in-ph
 proof: full
 sources:
   - ref: brauner-analytical-mechanics
-    loc: "6.2.3 소절, 식 (6.39)–(6.40), Example 6.10, pp.118–120"
+    loc: "6.2.3 소절, 식 (6.39)–(6.43), Example 6.10, pp.118–119"
     checked: original
-    note: "출처는 해밀턴 흐름이 심플렉틱 형식을 보존한다고 적고 그 계산을 싣지 않는다. 여기서는 변분방정식으로 야코비 행렬의 조건을 직접 미분해 보인다."
+    note: "출처는 해밀턴 흐름이 심플렉틱 형식을 보존한다고 적고 그 계산을 싣지 않는다. 여기서는 변분방정식으로 야코비 행렬의 조건을 직접 미분해 보인다. Example 6.10 의 회전은 예시 '이차식의 흐름'에서 n = 1, K = −I₂ 인 경우이다."
   - ref: zubelevich-integral-invariants
     loc: "Theorem 14, Corollary 2, 식 (23), p.13; 11.1절, Definition 3과 그 뒤의 문단, p.20"
     checked: original
     note: "출처는 시각에 의존하는 해밀토니안의 두 시각 사이의 해 사상이 심플렉틱 형식을 보존한다는 것을 적분불변량의 정리에서 끌어내고, p.20 에서 이것을 시각에 의존하는 정준변환의 예로 든다. (5)가 이 사실이다."
   - ref: cannas-symplectic-geometry
-    loc: "5.1절 Symplectic and Hamiltonian Vector Fields, p.59"
+    loc: "5.1절 Symplectic and Hamiltonian Vector Fields, Definition 5.1, p.59; Definition 5.2 와 그 뒤의 문단, p.60"
     checked: original
-    note: "출처는 다양체 위에서 해밀턴 벡터장의 흐름이 형식을 보존한다는 것을 리 미분으로 보인다. (4)는 심플렉틱 벡터장과 해밀턴 벡터장의 관계를 별 모양 열린집합에서 말한 것이다."
+    note: "출처는 다양체 위에서 해밀턴 벡터장의 흐름이 형식을 보존한다는 것을 리 미분으로 보인다. (4)는 심플렉틱 벡터장과 해밀턴 벡터장의 관계를 별 모양 열린집합에서 말한 것이다. 출처가 p.60 에서 드는 토러스 위의 벡터장은 심플렉틱이지만 해밀턴 벡터장이 아닌 예로, 반례 '별 모양이 아니면 해밀토니안이 없을 수 있다'와 같은 발상이다."
+  - ref: nicacio-williamson-theorem
+    loc: "III절 A, 식 (26)–(29), p.5"
+    checked: original
+    note: "출처는 이차 해밀토니안의 흐름을 행렬 지수로 적고 그 행렬이 심플렉틱임을 계산한다. 예시 '이차식의 흐름'이 이 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호·수치 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

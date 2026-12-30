@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "출처도 두 형식을 직선으로 잇고 푸앵카레 보조정리로 얻은 1-형식에서 벡터장을 정한다. 출처는 흐름을 따른 형식의 변화율을 카르탕 공식으로 계산한다. 여기서는 두 벡터를 변분방정식으로 옮기며 직접 계산한다."
   - ref: cannas-symplectic-geometry
-    loc: "1.2절, 구면의 예, p.7; 1.4절 Moser's Trick, pp.10–12; Theorem 1.9과 그 뒤의 문단, p.13"
+    loc: "1.2절, 구면의 예, p.7; 1.4절 Moser's Trick, pp.10–12; 1.5절, Theorem 1.8, p.12; Theorem 1.9 와 그 뒤의 문단, p.13"
     checked: original
     note: "출처는 다양체 위에서 콤팩트 부분다양체의 둘레에 대한 상대 모저 정리를 거쳐 증명한다. 예시 '구면의 넓이'의 좌표는 출처 p.7 에, '한 점에서 퇴화하면'의 형식은 출처 p.13 에 있다. 출처는 2차원의 경우를 1-형식의 국소 꼴로 따로 증명하고, 예시 '평면에서는 적분 하나로 된다'는 적분으로 좌표를 적는다."
+  - ref: brauner-analytical-mechanics
+    loc: "6.2.1 소절, Example 6.5 의 뒤와 Example 6.6, pp.113–114"
+    checked: original
+    note: "출처는 다르부 정리를 증명 없이 적고, 구면에서 cos θ 와 경도의 상수배를 다르부 좌표로 든다. 예시 '구면의 넓이'와 같은 좌표이다. 출처는 구면 전체에서 정의된 다르부 좌표는 없다는 것도 적는다."
+  - ref: dunajski-integrable-systems
+    loc: "1.3절, p.18"
+    checked: original
+    note: "출처는 정리를 적고, 괄호가 1 인 함수의 짝을 하나씩 찾아 차원에 대한 귀납으로 좌표를 만드는 증명의 줄거리를 준다. 이 항목의 증명과 다른 길이다. 구면의 좌표 −cos θ, φ 는 예시 '구면의 넓이'의 좌표와 순서와 부호만 다르다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 기호·수치 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

@@ -64,6 +64,7 @@
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **매장**(`immersions-and-embeddings`)은 상으로의 위상동형사상인 잠김이고 수체의 매장과 다르다.
 - 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: 그 강의의 **유형**(`simply-typed-lambda-terms`)은 람다 항의 것이고 매장의 유형 (r, s) 와 다르다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **분기 지수** e(`extension-of-a-discrete-valuation-ring` (3))는 이산 값매김환 하나를 유한 확대로 늘일 때 값매김이 몇 배가 되는지이다. 이 강의의 e_P 와 잇는 진술은 없다.
+- 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 관성행렬 𝖨(`inertia-matrix`)는 관성군 𝖨_P 와 글꼴이 같다.
 
 ## 증명되어 번호로 인용하는 것
 

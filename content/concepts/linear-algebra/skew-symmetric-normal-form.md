@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: cannas-symplectic-geometry
-    loc: "1.1절 Symplectic Linear Algebra 와 각주 3, p.5"
+    loc: "1.1절 Symplectic Linear Algebra 와 각주 3, p.5; 3.1절, Proposition 3.1 의 증명, pp.29–30"
     checked: original
-    note: "출처는 반대칭 쌍선형 형식에 표준 기저가 있음을, Ω(e₁, f₁) = 1 인 두 벡터를 고르고 그 둘이 생성하는 평면의 나머지로 넘어가는 그람–슈미트 꼴의 절차로 보인다. 기저가 정규직교일 필요는 없다. 이 항목은 표준내적을 함께 써서 정규직교 기저를 먼저 얻고((1)), 길이를 바꾸어 심플렉틱 기저를 얻는다((5))."
+    note: "출처는 반대칭 쌍선형 형식에 표준 기저가 있음을, Ω(e₁, f₁) = 1 인 두 벡터를 고르고 그 둘이 생성하는 평면의 나머지로 넘어가는 그람–슈미트 꼴의 절차로 보인다. 기저가 정규직교일 필요는 없다. 이 항목은 표준내적을 함께 써서 정규직교 기저를 먼저 얻고((1)), 길이를 바꾸어 심플렉틱 기저를 얻는다((5)). 출처의 Proposition 3.1 의 증명은 내적으로 형식을 반대칭사상 A 로 바꾸고 대칭인 AAᵗ 를 대각화하는데, 이 항목의 증명이 제곱에서 시작하는 것과 같은 발상이다."
   - ref: nicacio-williamson-theorem
     loc: "II절의 Outline of the Proof, p.4; 보충 자료 SM1절, 식 (SM-13), (SM-14), (SM-17), Supplementary Material-1–2"
     checked: original
-    note: "출처의 Outline of the Proof 는 (4)의 표준꼴을 다른 문헌의 따름정리로 인용한다. 보충 자료는 반대칭행렬의 제곱이 대칭행렬이고 그 고윳값이 −μ² 꼴로 둘씩 짝을 이룬다는 것을 쓴다. 이 항목의 증명도 제곱의 고유벡터에서 시작하며, 짝이 되는 벡터를 식으로 적고 차원에 대한 귀납법으로 마친다."
+    note: "출처의 Outline of the Proof 는 (4)의 표준꼴을 다른 문헌의 따름정리로 인용한다. 보충 자료는 반대칭행렬의 제곱이 대칭행렬이고 그 고윳값이 −μ² 꼴로 둘씩 짝을 이룬다는 것을 쓴다. 이 항목의 증명도 제곱의 고유벡터에서 시작하며, 짝이 되는 벡터를 식으로 적고 차원에 대한 귀납법으로 마친다. p.4 는 가역인 경우의 고윳값이 ±iω_j 라는 것도 적는다((3))."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 영벡터·영행렬에서 거짓이던 설명 문장과 출처 메모를 고쳤다."
 updated: 2026-12-30

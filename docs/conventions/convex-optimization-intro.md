@@ -105,6 +105,7 @@
 - **G**: 5단원의 G_h 는 사상, 6단원의 G 는 부분기울기의 길이의 상계, (K4)의 G 는 벡터, 8단원의 G 는 그래프이다.
 - 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: 우도비 통계량 Λ(`likelihood-ratio-test`)는 라그랑지언이 아니고, 공통 조건부 밀도 κ 는 승수가 아니다. **켤레족**(`conjugate-priors`)은 켤레함수와 관계없다. 정규화 함수 K(η) 는 정의역 K 가 아니다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **비퇴화**(`nondegenerate-critical-point`)는 임계점에서 헤세 행렬이 가역이라는 것이고 양의 정부호를 요구하지 않는다. 자기일치 함수의 비퇴화와 다르다.
+- 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의의 **라그랑지언** ℒ(`natural-lagrangian`)은 자리와 속도의 함수이고 제약의 라그랑지언이 아니다. **구속 승수**(`constraint-force-and-existence`)는 부호의 조건이 없다.
 
 ## 증명되어 번호로 인용하는 것
 

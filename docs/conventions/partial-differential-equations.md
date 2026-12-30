@@ -69,6 +69,7 @@
 - 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: 탈출 속도 함수 grn_c(`escape-rate-function`)의 별칭에 "그린 함수"가 있다. 변수가 하나이고 이 강의의 그린 함수 𝔊 와 다르다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: grad_y 는 변수 y 에 대한 그래디언트이고, **접그래디언트** grad_M f(`morse-functions-exist`)의 아래첨자는 다양체이다. 반평면의 반사점 x\* 와 경계점의 짝 p\*(`boundary-points-of-a-one-manifold`)는 다르다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 리우빌의 이름이 붙은 것이 더 있다: **초등적분에 관한 리우빌 정리**(`liouville-theorem-on-elementary-integrals`), **리우빌 해**(`liouvillian-extension`). 조화함수의 것과 관계없다.
+- 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: **푸아송 괄호**(`poisson-bracket`)는 푸아송 방정식·푸아송 핵과 관계없다. **해밀턴–야코비 방정식**(`complete-integral-in-several-variables`)은 완전적분으로만 다루고 편미분방정식의 해의 이론은 없다.
 
 ## 증명되어 번호로 인용하는 것
 

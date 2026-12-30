@@ -36,6 +36,7 @@
 - 대수기하 입문(`algebraic-varieties-intro.md`)의 **정칙함수**(`regular-functions-on-quasi-projective-varieties`)는 점마다 분수로 적히는 함수이고 복소 미분가능한 함수라는 말이 아니다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **고립 영점**(`index-of-an-isolated-zero`)은 매끄러운 벡터장의 것이고 `zeros-of-holomorphic-functions` 의 고립된 영점은 정칙함수의 것이다. 정칙값·정칙점은 정칙함수와 관계없다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **초등적분에 관한 리우빌 정리**(`liouville-theorem-on-elementary-integrals`)는 줄여서 "리우빌 정리"라 하지 않는다. 그 이름은 정함수에 관한 `liouville-theorem` 의 것이다.
+- 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: **리우빌의 부피 정리**(`conservation-of-phase-volume`)는 유계인 정함수의 리우빌 정리와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

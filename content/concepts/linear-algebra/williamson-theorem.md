@@ -11,9 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, square-root-exists
 proof: full
 sources:
   - ref: nicacio-williamson-theorem
-    loc: "II절의 Theorem, 식 (15)–(18), 그 아래의 말들과 Outline of the Proof, p.4; 보충 자료 SM1절, 식 (SM-13)–(SM-17), Supplementary Material-1–2; 보충 자료 SM3절, Supplementary Material-2–3"
+    loc: "I절의 A starting example, 식 (1)–(7), pp.1–2; II절의 Theorem, 식 (15)–(18), 그 아래의 말들과 Outline of the Proof, p.4; III절 A, 식 (32)–(39), pp.5–6; 보충 자료 SM1절, 식 (SM-13)–(SM-17), Supplementary Material-1–2; 보충 자료 SM3절, Supplementary Material-2–3"
     checked: original
-    note: "출처는 SMSᵀ = Λ 꼴로 진술하므로 출처의 S 의 전치가 이 항목의 S 이다. 출처의 식 (17)은 S 를 양의 정부호 제곱근과 직교행렬의 곱으로 적고, 그 직교행렬이 만족할 식 (18)을 준다. 이 항목은 출처의 Outline of the Proof 처럼 그 직교행렬을 반대칭행렬의 표준꼴에서 얻는다. 보충 자료의 증명은 반대칭행렬의 제곱을 대각화하는 데서 시작한다. (4)는 보충 자료 SM3절이 라그랑주 쪽과 해밀턴 쪽의 진동수를 견주는 것과 같은 사실이고, 여기서는 두 이차형식의 동시 대각화로 S 를 적어 보인다."
+    note: "출처는 SMSᵀ = Λ 꼴로 진술하므로 출처의 S 의 전치가 이 항목의 S 이다. 출처의 식 (17)은 S 를 양의 정부호 제곱근과 직교행렬의 곱으로 적고, 그 직교행렬이 만족할 식 (18)을 준다. 이 항목은 출처의 Outline of the Proof 처럼 그 직교행렬을 반대칭행렬의 표준꼴에서 얻는다. 보충 자료의 증명은 반대칭행렬의 제곱을 대각화하는 데서 시작한다. (4)는 보충 자료 SM3절이 라그랑주 쪽과 해밀턴 쪽의 진동수를 견주는 것과 같은 사실이고, 여기서는 두 이차형식의 동시 대각화로 S 를 적어 보인다. (3)의 진동은 출처의 식 (39)이다. 예시 '$n = 1$일 때의 심플렉틱 고윳값'의 식과, 확인 질문 '$S'$이 심플렉틱이면 $V$와 $S'^T V S'$의 심플렉틱 고윳값은 같은가?'의 답의 앞부분은 p.4 의 말들에 있다. 출처의 첫 예는 자유도가 1 인 이차 해밀토니안이 ab > 0 이면 진동수가 √(ab) 인 진동자가 된다고 하며, 반례 '부정부호인 경우'는 ab < 0 인 쪽에 해당한다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "8.4절, 식 (8.76)–(8.80), pp.245–246"
+    checked: original
+    note: "출처는 퍼텐셜의 극소점 둘레를 이차식으로 근사한 조화 진동자를, 직교행렬로 만든 심플렉틱 변환으로 서로 독립인 진동자들로 나눈다. (4)와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 영벡터·영행렬에서 거짓이던 설명 문장과 출처 메모를 고쳤다."
 updated: 2026-12-30
