@@ -8,7 +8,6 @@ track: 해석
 requires: [multivariable-analysis, number-theory-3, riemann-integral, analysis-intro, ergodic-theory-intro, dynamical-systems-intro, linear-algebra-2, language-of-math, abstract-algebra, combinatorics-and-graphs, number-theory-intro, linear-algebra, multivariable-analysis-2, linear-algebra-3, improper-integrals, lebesgue-integration, mathematical-logic-intro, topology-2, complex-numbers, complex-analysis, polynomials-fields-and-galois, complex-analysis-3, complex-analysis-2, prime-number-theorem, hilbert-spaces-intro, topology-intro, metric-spaces-and-completeness, euclidean-geometry, series-and-power-series]
 status: in-progress
 planned_units:
-  - 상자 차원
   - "아래에서 재기: 질량 분포"
   - 자기닮음 집합의 차원
   - 그래프, 사영, 가케야 집합

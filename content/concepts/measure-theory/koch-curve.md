@@ -13,7 +13,7 @@ sources:
   - ref: shmerkin-projections-of-fractals
     loc: "2절 (p.2)"
     checked: original
-    note: "2절의 자기닮음 집합의 정의를 네 닮음사상에 쓴다. 코흐 곡선의 네 사상의 식과 (1)–(4)의 증명은 이 사이트의 도구로 썼다."
+    note: "2절의 자기닮음 집합의 정의를 네 닮음사상에 쓴다. 코흐 곡선의 네 사상의 식과 (1)–(5)의 증명은 이 사이트의 도구로 썼다."
   - ref: lesniak-snigireva-strobin-ifs-manual
     loc: "Theorem 2.13 (p.6), Theorem 3.7 (p.10–11)"
     checked: original
@@ -60,6 +60,11 @@ $$
    |\gamma(s) - \gamma(t)| \le 6 |s - t|^{\alpha}
    $$
    이다. 따라서 $\gamma$는 연속이다. 또 모든 자연수 $n$에서 $|\gamma(4^{-n}) - \gamma(0)| = (4^{-n})^{\alpha}$이다.
+5. (삼각형 안의 네 조각) $0$, $1$, $p_2$를 꼭짓점으로 하는 [[closed-triangle|닫힌 삼각형]]을 $V$라 하자. 모든 $i \in S$에서 $f_i(V) \subseteq V$이고, $K \subseteq V$이다. $i, j \in S$이고 $|i - j| \ge 2$이면 $f_i(V) \cap f_j(V) = \emptyset$이고, $i = 1, 2, 3$에서
+   $$
+   f_i(V) \cap f_{i+1}(V) = \{p_i\}
+   $$
+   이다.
 :::
 
 :::english
@@ -96,6 +101,10 @@ $\operatorname{adr}$ is the address map, $\operatorname{hdist}$ the Hausdorff di
    |\gamma(s) - \gamma(t)| \le 6 |s - t|^{\alpha}.
    $$
    Hence $\gamma$ is continuous. Moreover $|\gamma(4^{-n}) - \gamma(0)| = (4^{-n})^{\alpha}$ for every natural number $n$.
+5. (Four pieces inside a triangle) Let $V$ be the closed triangle with vertices $0$, $1$, $p_2$. Then $f_i(V) \subseteq V$ for every $i \in S$, and $K \subseteq V$. If $i, j \in S$ and $|i - j| \ge 2$, then $f_i(V) \cap f_j(V) = \emptyset$, and for $i = 1, 2, 3$,
+   $$
+   f_i(V) \cap f_{i+1}(V) = \{p_i\}.
+   $$
 :::
 
 ## 직관
@@ -158,7 +167,7 @@ $$
 $$
 이다. $f_u$는 $z$를 $az + b$로 보내는 사상의 합성이라 같은 꼴이므로 선분 $P_0$을 $f_u(0)$과 $f_u(1)$을 잇는 선분으로 보낸다. $f_u$의 닮음비가 $3^{-n}$이므로 이 선분의 길이는 $3^{-n}$이다. [[iterated-function-system]]의 (2)에 의해 $P_n$은 길이 $n$인 낱말 $u$마다의 $f_u(P_0)$의 합집합이고, $u$가 모두 변하면 $j$는 $0$부터 $4^n - 1$까지의 정수를 모두 한 번씩 취한다. 따라서 $P_n$은 진술의 꺾은선이고 길이는 $4^n \cdot 3^{-n}$이다. 거리의 부등식은 [[attractor-of-an-iterated-function-system]]의 (2)이다.
 
-**삼각형 안에 가두기.** $0$, $1$, $p_2$를 꼭짓점으로 하는 [[closed-triangle|닫힌 삼각형]]을 $V$라 하자. $f_i$는 $z$를 $az + b$로 보내는 꼴이므로 무게 꼴 $\lambda_1 \cdot 0 + \lambda_2 \cdot 1 + \lambda_3 p_2$를 같은 무게의 꼴로 보내고, $f_i(V)$는 $f_i(0)$, $f_i(1)$, $f_i(p_2)$를 꼭짓점으로 하는 닫힌 삼각형이다. $\omega p_2 = \frac{\sqrt3}{3} i$이고 $\overline{\omega} p_2 = \frac12 - \frac{\sqrt3}{6} i$이므로
+**5의 증명.** 삼각형 $V$ 안에 조각들을 가둔다. 이 증명은 (3)과 (4)를 쓰지 않는다. $f_i$는 $z$를 $az + b$로 보내는 꼴이므로 무게 꼴 $\lambda_1 \cdot 0 + \lambda_2 \cdot 1 + \lambda_3 p_2$를 같은 무게의 꼴로 보내고, $f_i(V)$는 $f_i(0)$, $f_i(1)$, $f_i(p_2)$를 꼭짓점으로 하는 닫힌 삼각형이다. $\omega p_2 = \frac{\sqrt3}{3} i$이고 $\overline{\omega} p_2 = \frac12 - \frac{\sqrt3}{6} i$이므로
 $$
 \begin{aligned}
 f_1(p_2) &= \frac16 + \frac{\sqrt3}{18} i = \frac13 p_2, \\
@@ -182,13 +191,13 @@ f_4(V) &: \quad \tfrac23,\ 1,\ \tfrac56
 $$
 따라서 $i < j$이고 $f_i(V) \cap f_j(V) \ne \emptyset$이면 $j = i + 1$이고, 교집합의 점의 실수부는 차례로 $\frac13$, $\frac12$, $\frac23$이다. $f_1(V)$에서 실수부가 $\frac13$인 점은 $p_1$뿐이고, $f_2(V)$에서 실수부가 $\frac12$인 점은 $p_2$뿐이며, $f_4(V)$에서 실수부가 $\frac23$인 점은 $p_3$뿐이다. 그러므로 $f_i(V) \cap f_{i+1}(V) = \{p_i\}$이다.
 
-**3의 증명.** 먼저 $\operatorname{adr}(x) = 1$이면 $x = \bar4$이다. $\operatorname{adr}(x) \in f_{x_1}(V)$이고 실수부가 $1$인 점은 $f_4(V)$에만 있으므로 $x_1 = 4$이고, 첫 글자를 지운 열 $x'$에 대하여 $f_4(\operatorname{adr}(x')) = 1$이므로 $\operatorname{adr}(x') = 1$이다. 이 논법을 되풀이하면 모든 글자가 $4$이다. 실수부가 $0$인 점은 $f_1(V)$에만 있으므로 같은 방법으로 $\operatorname{adr}(x) = 0$이면 $x = \bar1$이다.
+**3의 증명.** 먼저 $\operatorname{adr}(x) = 1$이면 $x = \bar4$이다. (5)에 의해 $K \subseteq V$이므로 $\operatorname{adr}(x) \in f_{x_1}(V)$이다. (5)의 증명에서 구한 꼭짓점의 실수부를 보면 실수부가 $1$인 점은 $f_4(V)$에만 있으므로 $x_1 = 4$이고, 첫 글자를 지운 열 $x'$에 대하여 $f_4(\operatorname{adr}(x')) = 1$이므로 $\operatorname{adr}(x') = 1$이다. 이 논법을 되풀이하면 모든 글자가 $4$이다. 실수부가 $0$인 점은 $f_1(V)$에만 있으므로 같은 방법으로 $\operatorname{adr}(x) = 0$이면 $x = \bar1$이다.
 
-$\operatorname{adr}(x) = \operatorname{adr}(y)$이고 $x \ne y$라 하자. 처음으로 다른 자리까지의 공통인 낱말을 $w$라 하고 $x = w i x'$, $y = w j y'$이며 $i < j$라 해도 된다. $f_w$는 단사이므로 $f_i(\operatorname{adr}(x')) = f_j(\operatorname{adr}(y'))$이다. 이 점은 $f_i(V) \cap f_j(V)$에 속하므로 $j = i + 1$이고 이 점은 $p_i = f_i(1) = f_{i+1}(0)$이다. $f_i$와 $f_{i+1}$이 단사이므로 $\operatorname{adr}(x') = 1$, $\operatorname{adr}(y') = 0$이고, 위에서 보인 것에 의해 $x' = \bar4$, $y' = \bar1$이다. [[digit-sets-as-attractors|자릿수로 정한 집합]]의 (5)에 의해 $\pi(x) = \pi(y)$이다.
+$\operatorname{adr}(x) = \operatorname{adr}(y)$이고 $x \ne y$라 하자. 처음으로 다른 자리까지의 공통인 낱말을 $w$라 하고 $x = w i x'$, $y = w j y'$이며 $i < j$라 해도 된다. $f_w$는 단사이므로 $f_i(\operatorname{adr}(x')) = f_j(\operatorname{adr}(y'))$이다. 이 점은 $f_i(V) \cap f_j(V)$에 속하므로 (5)에 의해 $j = i + 1$이고 이 점은 $p_i = f_i(1) = f_{i+1}(0)$이다. $f_i$와 $f_{i+1}$이 단사이므로 $\operatorname{adr}(x') = 1$, $\operatorname{adr}(y') = 0$이고, 위에서 보인 것에 의해 $x' = \bar4$, $y' = \bar1$이다. [[digit-sets-as-attractors|자릿수로 정한 집합]]의 (5)에 의해 $\pi(x) = \pi(y)$이다.
 
 이제 $\gamma(s) = \gamma(t)$이고 $s = \pi(x)$, $t = \pi(y)$이면 $\operatorname{adr}(x) = \operatorname{adr}(y)$이므로 $s = t$이다. 곧 $\gamma$는 단사이다. (4)에 의해 $\gamma$는 연속이고 $[0, 1]$은 콤팩트이므로 [[continuous-image-of-compact|콤팩트 공간의 연속 상]]의 (3)의 (ii)에 의해 $\gamma$는 $K$로의 위상동형사상이다.
 
-**4의 증명.** 이 증명은 (3)을 쓰지 않는다. $V$의 세 꼭짓점 사이의 거리는 $1$, $\frac{1}{\sqrt3}$, $\frac{1}{\sqrt3}$이다. $w$를 고정하면 $V$의 점 $z = \lambda_1 \cdot 0 + \lambda_2 \cdot 1 + \lambda_3 p_2$에서 $|z - w|$는 세 꼭짓점과 $w$ 사이의 거리 가운데 가장 큰 것 이하이다. 이것을 두 번 쓰면 $V$의 두 점 사이의 거리는 $1$ 이하이다. 따라서 $K \subseteq V$의 두 점 사이의 거리도 $1$ 이하이고, 길이 $n$인 낱말 $u$에서 $\gamma(I_u) = f_u(K)$의 두 점 사이의 거리는 $3^{-n}$ 이하이다.
+**4의 증명.** 이 증명은 (3)을 쓰지 않는다. $V$는 (5)의 삼각형이다. $V$의 세 꼭짓점 사이의 거리는 $1$, $\frac{1}{\sqrt3}$, $\frac{1}{\sqrt3}$이다. $w$를 고정하면 $V$의 점 $z = \lambda_1 \cdot 0 + \lambda_2 \cdot 1 + \lambda_3 p_2$에서 $|z - w|$는 세 꼭짓점과 $w$ 사이의 거리 가운데 가장 큰 것 이하이다. 이것을 두 번 쓰면 $V$의 두 점 사이의 거리는 $1$ 이하이다. (5)에 의해 $K \subseteq V$이므로 $K$의 두 점 사이의 거리도 $1$ 이하이고, 길이 $n$인 낱말 $u$에서 $\gamma(I_u) = f_u(K)$의 두 점 사이의 거리는 $3^{-n}$ 이하이다.
 
 $s < t$라 하자. $\left(4^{-n}\right)$은 $n = 0$일 때 $1$이고 $0$으로 수렴하므로 $4^{-n-1} < t - s \le 4^{-n}$인 정수 $n \ge 0$이 있다. $t - s \le 4^{-n}$이므로 $s$와 $t$는 단계 $n$의 한 구간에 함께 들거나, 끝점을 공유하는 이웃한 두 구간에 하나씩 든다. 뒤의 경우에는 공유하는 끝점을 거쳐 가면 되므로 어느 경우에나 $|\gamma(s) - \gamma(t)| \le 2 \cdot 3^{-n}$이다. [[real-power|실수 거듭제곱]]의 (3)과 (4)에 의해 $4^{\alpha} = 3$이고 $\left(4^{-k}\right)^{\alpha} = 3^{-k}$이다. 같은 항목의 (6)의 (ii)에 의해
 $$
