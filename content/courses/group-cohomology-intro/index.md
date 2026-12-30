@@ -8,7 +8,6 @@ track: 대수
 requires: [group-theory-3, modules-2, simplicial-homology, polynomials-fields-and-galois, noncommutative-algebra-intro, modules-over-euclidean-domains, representation-theory-of-finite-groups, group-actions-and-sylow, abstract-algebra, group-theory-2, complex-numbers, combinatorics-and-graphs, language-of-math, number-theory-intro]
 status: in-progress
 planned_units:
-  - "교차 준동형과 H¹"
   - "H² 와 군의 확대"
   - "긴 완전열과 차원 이동"
   - "유한 순환군"
