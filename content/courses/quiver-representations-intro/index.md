@@ -8,9 +8,6 @@ track: 대수
 requires: [language-of-math, number-theory-intro, abstract-algebra, linear-algebra, linear-algebra-3, polynomials-fields-and-galois, ring-theory-2, complex-linear-algebra, modules-over-euclidean-domains, combinatorics-and-graphs, representation-theory-of-finite-groups, representation-theory-2, modules-2, noncommutative-algebra-intro, lie-algebras-and-root-systems]
 status: in-progress
 planned_units:
-  - "직기약 표현과 크룰–슈미트 정리"
-  - "사영·단사 표현과 Ext"
-  - "반사 함자"
   - "가브리엘 정리"
   - "크로네커 퀴버와 바코드"
 ---
