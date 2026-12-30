@@ -81,6 +81,7 @@
 - **당김**: 당긴 확대 E ×_Q Q′ 는 섬유곱의 뜻이고, 작용의 당김 φ^*A 는 작용만 바꾼다.
 - **μ_n**: 복소수의 μ_n(`complex-numbers.md`)은 μ_n(ℂ) 이다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: π_f(`morse-functions-exist`)는 법벡터의 집합 E(M) 에서 ℝᴺ 으로 가는 사상이고, `extension-from-a-factor-set` 의 π_f 와 글자만 같다. E(M) 도 확대 E(f) 가 아니다. 단면 A_t, h_t 는 전사의 단면이 아니다.
+- 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: **테이트 집합**(`tait-reducibility-sets`)의 테이트(Tait)는 테이트 코호몰로지 군의 테이트(Tate)와 다른 사람이다. 축약 높이 h(M)(`strongly-normalizing-term`)은 에르브랑 몫 h(A) 가 아니다.
 
 ## 번호로 인용하기 좋은 사실
 

@@ -68,6 +68,7 @@
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 일반 측정과 크라우스 족은 이 강의의 채널 W 가 아니고, 그 강의는 "채널"이라는 말을 쓰지 않는다.
 - 가군 2(`modules-2.md`)와 겹치는 것: Ext_n(u) 는 기호열의 집합이고 그 강의의 Ext_ε(N), Ext¹_R(M, N)(`first-ext-module`)은 가군에 관한 것이다.
 - 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: 피셔 정보량 I(θ)(`fisher-information`)는 정보량 −ln p(a) 도 상호정보량 I(X; Y) 도 아니다. **우도**(`maximum-likelihood-estimator`)는 이 강의의 최대 우도 복호와 말을 맞춘 것이고, 네이만–피어슨 꼴의 문턱은 문턱 복호의 문턱과 따로 정한 말이다.
+- 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: 그 강의의 **유형**(`simply-typed-lambda-terms`)은 람다 항에 붙이는 명제 논리식이고 기호열의 유형 t_x 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

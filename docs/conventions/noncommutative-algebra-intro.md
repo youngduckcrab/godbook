@@ -79,6 +79,7 @@
 - **스칼라 확대** A_K 는 `extension-of-scalars` 의 K ⊗_k A 에 곱셈을 준 것이다. A_K, X_K 꼴의 첨자는 다른 분야에서 다른 뜻으로 쓴다. **대수의 텐서곱**은 둘 다 가환이면 `tensor-product-of-commutative-algebras` 와 같다.
 - **글자만 같은 것**: I_G(그래프 이론 2 의 고립된 꼭짓점의 집합), N(노름), M_S(가환대수 입문의 M_P, 게임이론 입문의 M_P), λ(부호 이론의 λ_n, 분수환의 λ_S), k[G] 와 k[X], k[a].
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: I_GA(`invariants-and-norm-map`)는 가군의 부분군이고 여기의 증강 아이디얼 I_G 와는 그 항목의 (7)이 잇는다. 그 강의의 노름 Nm_G 는 군의 원소에 걸친 합(곱 표기에서는 곱)이고 축소 노름이 아니다. 확대의 류 [E] 는 H² 의 원소이고 브라우어 군의 류 [A] 와 글자만 같다. **교차곱**·**순환 대수**(`cyclic-algebras` (4)가 사원수 대수와 잇는다)와 Ker Br(η) 는 그 강의에 있다. 번사이드의 이름이 붙은 정리가 하나 더 있다(`burnside-normal-p-complement-theorem`).
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **단순 미분환**(`simple-differential-ring`)은 미분 아이디얼이 {0} 과 전체뿐인 가환환이고 여기의 단순환과 다르다. **환의 미분**(`derivation-of-a-ring`)은 가환환에서만 정했다.
 
 ## 번호로 인용할 만한 사실
 

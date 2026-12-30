@@ -52,6 +52,7 @@
 - 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: 형식적 도함수를 되풀이한 f^{(j)} 는 그 강의의 `hermite-sum` 이 정한다(f^{(1)} = f′). ℂ 의 대수적 원소에 관한 말 "대수적 수"(ι(ℚ) 위에서 대수적인 복소수)도 그 강의의 `algebraic-number` 의 것이다.
 - **프로베니우스 지표 공식**(대칭군의 표현론(`representation-theory-of-symmetric-groups.md`))은 프로베니우스 사상과 다르다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 확대체와 유한 확대는 그 강의의 가군의 **확대**(`extensions-of-modules`)와 다르다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **중간 미분체**와 **미분 갈루아 대응**(`differential-galois-correspondence`)은 미분 부분체와 자리스키 닫힌 부분군의 대응이다. 중간체와 부분군이 모두 대응하는 `fundamental-theorem-of-galois-theory` 와 다르다. K(t)(`derivations-on-a-rational-function-field`)는 t 가 대수적이든 초월적이든 쓴다.
 
 ## 증명되어 번호로 인용하는 것
 

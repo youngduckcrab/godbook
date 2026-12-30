@@ -22,6 +22,7 @@
 ## 용어
 
 - 정수론 2 의 용어: **법 n 에서 x 의 위수**(`order-modulo-n`), **법 n 의 원시근**(`primitive-root-modulo-n`), **홀수인 소수**(2 가 아닌 소수. `moduli-with-primitive-roots` 진술에서 정의하고 뒤 단원도 같은 뜻으로 쓴다), **밑이 g 인 x 의 이산로그**(`discrete-logarithm`), **법 n 의 k제곱 잉여**(gcd(a, n) = 1 이고 x^k ≡ a (mod n) 인 정수 x 가 있는 정수 a. `power-residue-criterion` 이 원시근 g 가 있는 법에서 정의하고 판정한다), **법 p 의 이차잉여**·**이차비잉여**(`quadratic-residue`. p ∤ a 인 정수에만 쓰고 p ∣ a 인 a 는 어느 쪽도 아니다. 정의는 모든 소수 p 에서 하지만 p = 2 이면 이차비잉여가 없으므로((7)) 르장드르 기호와 그 뒤의 정리는 홀수인 소수에서만 쓴다), **르장드르 기호**(`legendre-symbol`), **오일러 판정법**(`euler-criterion` (2), 기호로는 `legendre-symbol` (3)), **가우스 보조정리**(`gauss-lemma-for-quadratic-residues` (4)), **가우스 합**(`gauss-sum`), **이차 상호법칙**(`quadratic-reciprocity` (3)), **야코비 기호**(`jacobi-symbol`), **야코비 기호의 상호법칙**(`jacobi-reciprocity` (5)). "**4x + 1 꼴의 소수는 무한히 많다**"는 `prime-divisors-of-quadratic-values` (4)(주어진 소수 p_1, …, p_k 어느 것과도 다르고 4 로 나눈 나머지가 1 인 소수가 있다)를 뜻하고, 정수론 입문 `primes-of-form-4x-minus-1` 의 "4x − 1 꼴의 소수는 무한히 많다"와 나란한 꼴이다. 두 항목 모두 그런 소수 전체의 집합이 무한집합이라고는 주장하지 않고, p_1, …, p_k 는 서로 달라도 같아도 되며 4 로 나눈 나머지에 대한 조건도 없다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: ord_p(f)(`order-at-an-irreducible-polynomial`)의 p 는 모닉 기약 **다항식**이고 값은 p 의 지수(차수)이다. 법 n 의 위수 ord_n(x)와 글자만 같다.
 
 ## 증명되어 번호로 인용하는 것
 

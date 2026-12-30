@@ -130,6 +130,7 @@
 - **게임이론 입문**: 0 이상인 정수 사이의 ⊕ 는 님 합(`nim-addition`)이고, 0/1 단어 사이의 ⊕ 는 여기의 것이다. list_c 와 list(`nash-existence-theorem`)는 다르다. R^{maj} 의 maj 와 다수결 maj 도 다르다.
 - **범주론 입문**: 당김의 모양을 정하는 범주 𝖯(`pullback`)와 글자가 같다.
 - **수리논리 입문**: 할당과 만족은 그대로 쓴다. 논리식의 부호 ⟨A⟩ 는 단어이고 기호열 ⟨p_n⟩(`propositional-formula`)과 다르다. **번호**는 변수의 번호이다. QBF 의 한정 기호는 명제 변수에 걸리고 1차 논리의 것이 아니다.
+- **람다 계산과 유형론 입문**(`lambda-calculus-and-types-intro.md`): run_k(`lambda-definable-functions-are-partial-recursive`)와 항 𝗌𝗍𝖾𝗉(`booleans-and-pairs-as-lambda-terms`)은 `clocked-universal-function` 의 run, step 과 다르다. 출처 `coq-library-complexity` 의 "람다 계산 L"은 그 강의의 베타 축약 그대로가 아니다.
 - **매듭 이론 입문**: 삼색 칠하기(`tricoloring-examples`)는 변의 폭스 색칠이고 3COL 은 꼭짓점의 색칠이다.
 - **힐베르트 공간·동역학계 입문**: "S 를 u 로 민 것"은 밀기 작용소(`operators-on-sequence-spaces`)나 밀기 사상(`shift-map`)이 아니라 r ⊕ u ∈ S 인 r 의 집합이다.
 - **그뢰브너 기저·무리수와 초월수**: 사전식 순서 ⪯_lex 는 길이가 정해진 지수 벡터나 복소수의 것이다. 여기의 사전순은 길이를 먼저 본다.

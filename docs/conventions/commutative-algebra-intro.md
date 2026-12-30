@@ -68,6 +68,7 @@
 - **p의 지수**: p진수 입문의 "x 에서 p의 지수"가 ℤ̂_p 의 값매김이다(`rings-of-integers-are-dedekind` (3)).
 - **볼록다포체와 격자점 세기**(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 그 강의의 **높이**는 ℝ^{n+1} 의 점의 마지막 좌표이다(`lattice-polytope-and-counting-function` (4)). 소 아이디얼의 높이와 관계없다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 가환환의 확대, 그 강의의 가군의 **확대**(`extensions-of-modules`)와 **스칼라의 확대**(`extension-of-scalars`)는 서로 다르다. 그 강의의 **R-대수**(`tensor-algebra`)는 가환이 아니어도 된다. S 는 그 강의에서 대개 환이고 `tensor-product-and-fractions` 에서만 곱셈에 닫힌 집합이다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 표수 0 인 체의 이산 값매김환을 유한 확대로 늘이는 것과 **분기 지수** e(`extension-of-a-discrete-valuation-ring`)가 그 강의에 있다. 거기의 W 는 늘인 값매김환, w 는 그 값매김이다. **극대 미분 아이디얼**(`simple-differential-ring`)은 극대 아이디얼이 아닐 수 있다.
 
 ## 증명되어 번호로 인용하는 것
 

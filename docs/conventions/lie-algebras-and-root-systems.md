@@ -112,3 +112,4 @@
 - Etingof 의 root system 은 축소 조건이 없고(그쪽의 reduced 가 여기의 근계), 쌍대근을 쌍대공간에 두며, 토랄 부분대수의 정의에 가환을 넣는다. Geck 은 토랄이라는 이름을 쓰지 않는다. Hall 의 so(n; ℂ) 는 여기의 𝔬(I_n) 이다.
 - 네 출처(Etingof, Geck 둘, Hall)는 모두 열린 라이선스가 아니다. 문장과 예를 옮기지 않는다.
 - **비가환환 입문**(`noncommutative-algebra-intro.md`)과 겹치는 이름: 반단순, 근기, 멱영, 대각합 형식, 미분, 중심화는 환과 대수의 말로도 쓴다. 리 대수의 것인지 환의 것인지 적는다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **환의 미분**(`derivation-of-a-ring`)은 가환환의 곱에 대한 곱의 법칙이고 여기의 미분 Der(L)(`derivation-of-a-lie-algebra`)은 괄호에 대한 것이다. "미분"만 쓰지 않고 앞말을 붙인다.

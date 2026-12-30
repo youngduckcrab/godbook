@@ -68,6 +68,7 @@
 - **해를 "거슬러 간다"**는 두 뜻이다: 버거스 방정식에서 특성직선을 따라 초기선으로 가는 것(`burgers-equation` (1))과 열방정식에서 뒤의 온도로 앞의 온도를 구하는 것(`heat-equation-on-an-interval-examples` (3)–(5)).
 - 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: 탈출 속도 함수 grn_c(`escape-rate-function`)의 별칭에 "그린 함수"가 있다. 변수가 하나이고 이 강의의 그린 함수 𝔊 와 다르다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: grad_y 는 변수 y 에 대한 그래디언트이고, **접그래디언트** grad_M f(`morse-functions-exist`)의 아래첨자는 다양체이다. 반평면의 반사점 x\* 와 경계점의 짝 p\*(`boundary-points-of-a-one-manifold`)는 다르다.
+- 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 리우빌의 이름이 붙은 것이 더 있다: **초등적분에 관한 리우빌 정리**(`liouville-theorem-on-elementary-integrals`), **리우빌 해**(`liouvillian-extension`). 조화함수의 것과 관계없다.
 
 ## 증명되어 번호로 인용하는 것
 

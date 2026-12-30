@@ -44,6 +44,7 @@
 - 자유군과 피복 공간의 **낱말**은 알파벳 S × {1, −1} 위의 기호열이다(`word-and-reduced-word`). 기호열의 이어 붙이기를 여기서는 st 로도 줄이지만 그 강의에서는 uv 가 자유군의 곱이므로 늘 u ⌢ v 로 쓴다. 그 강의의 X ∨ Y 는 논리 기호가 아니고, 군의 집합 Γ(`orbit-space-examples`)는 논리식의 집합이 아니다.
 - **정보이론 입문·램지 강의와 겹치는 낱말**: 정보이론의 알파벳은 공집합이 아닌 유한집합이고 글자의 열은 이 강의의 기호열을 그대로 쓴다(len, ⌢, ε). 램지 강의의 "유한 색칠의 콤팩트성"(`compactness-for-finite-colorings`)은 이 강의의 콤팩트성 정리를 쓰지 않는 다른 정리이다(`information-theory-intro.md`, `ramsey-and-probabilistic-method.md`).
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 할당, 만족가능, 항진식은 이 강의의 것을 그대로 쓴다. **CNF**(`cnf-formula`)는 논리식이 아니라 절의 유한한 열이고 논리식으로 읽는 법이 그 항목의 (5)이다. 논리식의 부호 ⟨A⟩(`satisfiability-of-propositional-formulas`)는 단어이고 기호열 ⟨p_n⟩ 과 다르다. QBF 의 한정 기호는 명제 변수에 걸린다.
+- 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: 그 강의의 람다 항도 알파벳 Σ = ℤ × ℤ 위의 기호열이고 첫 성분 6–9 를 쓴다(`lambda-term`, `alpha-equivalence-of-named-terms`). **유형 맥락**은 기호열이고 판단의 맥락은 유한집합이다. 람다 항의 FV(M) 은 **수의 집합**이고, 람다 항의 sub_σ 는 `uniform-substitution` 의 것과 다르며 닫히지 않은 항도 넣는다. 직관주의 도출은 ⊢_i(`intuitionistic-natural-deduction`)이고 ⊢ 는 그대로 고전 논리의 것이다. 직관주의의 진리 보조정리(`finite-kripke-completeness` (1))는 `truth-lemma-propositional` 과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 
