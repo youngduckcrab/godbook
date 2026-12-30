@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "(3)의 결론은 Theorem 5.7.1 을 소수에 읽은 것의 한쪽이다. 출처의 증명은 연분수의 Lemma 5.7.5 로 0 < b² + c² < 2p 이고 p 가 b² + c² 을 나누는 b, c 를 얻는다. 이 항목은 같은 부등식을 원판에 쓴 민코프스키 정리로 얻고, p 의 배수이면서 0 과 2p 사이에 있는 수는 p 뿐이라는 마지막 단계는 출처와 같다."
   - ref: wright-theory-of-algebraic-numbers
-    loc: "17장 Structure of the Group of Units in a Number Ring, Theorem 104 (p.112)"
+    loc: "17장 Structure of the Group of Units in a Number Ring, Theorem 104 (p.112), 증명 pp.115–117"
     checked: original
-    note: "(1)이 Theorem 104 이다. 출처는 이것을 수의 기하학에 있는 민코프스키의 고전적인 정리라고 소개하고 증명 없이 적은 뒤, 가역원군을 다루는 Lemma 103 의 증명에 쓴다. 이 항목은 격자와 닫힌 상자에 볼록체 정리를 써서 증명한다."
+    note: "(1)이 Theorem 104 이다. 출처는 이것을 수의 기하학에 있는 민코프스키의 고전적인 정리라고 소개하고, 가역원군을 다루는 Lemma 103 의 증명에 쓴 뒤 pp.115–117 에서 증명한다. 출처는 평행다면체를 정수점만큼 옮긴 것들의 부피를 큰 정육면체와 견주고, 등호인 경우는 조금 키운 평행다면체의 극한으로 얻는다. 이 항목은 격자와 닫힌 상자에 볼록체 정리를 써서 증명한다."
   - ref: chen-napkin
     loc: "Minkowski bound and class groups 장, 장 끝의 문제, alg-NT/classgrp.tex:1162–1174"
     checked: original

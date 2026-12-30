@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Gordan Žitković]
+title: "Lecture notes for \"Introduction to Stochastic Processes\""
+edition: "GitHub 저장소 gordanz/stochastic-book 의 master 가지의 R Markdown 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/gordanz/stochastic-book
+access: open
+license: "CC0 1.0 (저장소의 LICENSE)"
+note: "쪽 번호가 없으므로 위치는 'source/<파일>.Rmd:<줄>'로 적는다. year 는 받은 해이다. sha256: 05-Markov-chains.Rmd b350e2283aaeaf65b6bc29819bee5f7f41cdcefc6248f8356ce9d56b39e7354a, 06-Classification.Rmd 2b23ede2d784ae04dae140bc6d3a29ced7ba2344bfafecb10493e425801e4e8d, 08-Stationary-Distributions.Rmd d48065ec30ea6be14aa7ad4a7e70acea51b4393cb8497c6ac3cea1cf49a14b77, 09-Poisson-Processes.Rmd 244f6609e10d659f297c4ed7586ec139030d06c799f9dc65ed88931af446ceec."

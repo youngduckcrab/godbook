@@ -1,0 +1,9 @@
+type: paper
+authors: [David de Laat, Frank Vallentin]
+title: "A Breakthrough in Sphere Packing: The Search for Magic Functions"
+edition: "arXiv:1607.02111v1 (2016년 7월 7일)"
+year: 2016
+url: https://arxiv.org/abs/1607.02111
+access: open
+license: arXiv.org perpetual, non-exclusive license 1.0 (초록 쪽의 license 링크)
+note: "18쪽. 인쇄 쪽과 PDF 쪽이 같다. 2.1절 쌍대 격자·유니모듈러 격자·짝수 격자(3쪽), 2.2절 길이 8 의 부호에서 만든 E_8(4–5쪽), 2.4절 세타 급수와 모듈러 형식(6–8쪽). 짝수 유니모듈러 격자의 차원이 8 의 배수라는 것은 증명 없이 말하거나 푸아송 합 공식으로 설명한다. 이 사이트가 2026-12-29 에 받은 PDF 의 sha256 은 5aeacae87739b9370802e8ec7e03abe86aa451bddce771644c37bc821b450d7b 이다."

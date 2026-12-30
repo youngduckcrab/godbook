@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Matthew Lorig]
+title: "An Introduction to Applied Probability and Stochastic Processes: Open Lecture Notes"
+edition: "arXiv:2611.10948v1"
+year: 2026
+url: https://arxiv.org/abs/2611.10948
+arxiv: "2611.10948"
+access: open
+license: CC BY-SA 4.0
+note: "PDF 320쪽. 쪽수는 인쇄 쪽이고 PDF 쪽에서 10 을 뺀 값이다. 문서 앞머리와 arXiv 쪽이 모두 CC BY-SA 4.0 이라 적는다. σ-대수 위의 확률을 쓴다. Theorem 2.4.5(선택적 멈춤)와 Theorem 4.2.8(귀환 확률의 극한)은 증명하지 않는다고 밝힌다. PDF 의 sha256 은 96df9161b6b2574ecff27ad3b8756f2e523bd15b05bb3872e4a2806d415c8bb7 이다."

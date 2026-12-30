@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Romain Abraham, Jean-François Delmas]
+title: "An introduction to Galton-Watson trees and their local limits"
+edition: "arXiv:1506.05571v3"
+year: 2015
+url: https://arxiv.org/abs/1506.05571
+arxiv: "1506.05571"
+access: open
+license: arXiv.org perpetual, non-exclusive license 1.0
+note: "PDF 34쪽. 인쇄 쪽과 PDF 쪽이 같다. year 는 첫 판의 해이다. 나무의 공간 위의 확률을 쓴다. PDF 의 sha256 은 baed7c2d30e68691f7c42de8a1e74df34fed6e058d4fbf63c1206cc1e73d9fee 이다."

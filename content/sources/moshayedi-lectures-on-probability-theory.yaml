@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Nima Moshayedi]
+title: Lectures on Probability Theory
+edition: "arXiv:2010.16280v1"
+year: 2020
+url: https://arxiv.org/abs/2010.16280
+arxiv: "2010.16280"
+access: open
+license: arXiv.org perpetual, non-exclusive license 1.0
+note: "PDF 175쪽. 인쇄 쪽과 PDF 쪽이 같다. 정리 번호는 장마다 절부터 다시 매기므로(예: 4장의 Theorem 4.3 과 5장의 Theorem 4.8) 쪽수를 함께 적는다. 측도론 위에서 쓴 강의록이다. PDF 의 sha256 은 a4811a78083161a64930d6c9061fa0cb54fa7135d15f6fd3bfa443c875d77d8f 이다."

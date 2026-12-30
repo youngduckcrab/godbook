@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Probability/Martingale/Upcrossing.lean, Martingale/Convergence.lean, Martingale/OptionalStopping.lean, Moments/SubGaussian.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 유한 시각의 마팅게일의 파일은 출처 항목 mathlib4-ballot-and-martingales 에 있다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. Martingale 폴더의 세 파일의 저자는 Kexing Ying, SubGaussian.lean 의 저자는 Rémy Degenne 이다. sha256: Upcrossing.lean 65e5fe15f209f4cffe767ede27953391e8b9d6d42fb2aee1974848e924cb5798, Convergence.lean 1e1cb4d61b756a75086383e356d42361ebb3c7bd9a205e4aa56fc8edbc019c3c, OptionalStopping.lean bda9d738038da6e156a6ad16d79f77060bcd8d19091ef7b58688990d8c17d365, SubGaussian.lean 462e88f956515971f5fc7733217c76b329902edf11b32829d2f3f372b3466ed9."

@@ -1,0 +1,148 @@
+---
+title: 대수적 집합의 곱
+title_en: Products of Algebraic Sets
+aliases: [대수적 집합의 곱, 기약인 집합의 곱, 대수적 집합의 대각선, 대수적 집합의 곱사상, 곱의 좌표환, product of affine varieties, product of irreducible algebraic sets, diagonal, product map, equalizer of polynomial maps]
+kind: theorem
+field: algebraic-geometry
+msc: ["14A10"]
+level: undergrad
+summary: 두 대수적 집합의 곱집합은 대수적 집합이고, 그 소멸 아이디얼은 두 집합의 소멸 아이디얼이 생성한다. 기약인 두 집합의 곱은 기약이다. 곱에 준 자리스키 위상에서는 대각선이 닫혀 있고, 무한집합에서 이 위상은 곱위상과 다르다.
+requires: [function, injective-surjective-bijective, cartesian-product, finite-set, field, ideal, vector-space-over-a-field, span-and-independence-over-a-field, polynomial-ring-in-several-variables, algebraic-set, vanishing-ideal, finitely-generated-algebra, integral-element-over-a-ring, interior-and-closure, product-topology, subspace-topology, zariski-topology, irreducible-topological-space, irreducible-components-of-a-space, irreducible-algebraic-sets, coordinate-ring-of-an-algebraic-set, polynomial-map-between-algebraic-sets, dominant-maps-and-closed-embeddings, finite-polynomial-map]
+proof: full
+sources:
+  - ref: stacks-project-algebra
+    loc: "Lemma 00I7 (algebra.tex:11112–11150)"
+    checked: original
+    note: "출처는 분리적으로 닫힌 체 k 위에서 극소 소 아이디얼이 하나뿐인 두 k-대수의 텐서곱도 극소 소 아이디얼이 하나뿐이라는 것을 증명한다. 대수적으로 닫힌 체 위의 좌표환에 쓰면 이 항목의 (3)에 해당한다. 출처의 증명도 한쪽의 극대 아이디얼마다 섬유가 기약이라는 것을 쓴다. 이 항목은 텐서곱을 쓰지 않고 점의 집합에서 아무 체로 증명한다. (1), (2), (4)–(7)의 증명은 다항식과 소멸 아이디얼의 정의에서 직접 썼다."
+status: reviewed
+review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
+updated: 2026-12-29
+added: 2026-12-29
+---
+
+:::statement
+$k$가 [[field|체]]이고 $n, m \ge 0$이며 $V \subseteq k^n$과 $W \subseteq k^m$이 공집합이 아닌 [[algebraic-set|대수적 집합]]이라 하자. $k^n \times k^m$의 원소 $(v, w)$를 $v$ 뒤에 $w$를 이어 적은 $k^{n+m}$의 점으로 보고 $V \times W \subseteq k^{n+m}$으로 본다. $k$ 위의 $n + m$변수 [[polynomial-ring-in-several-variables|다항식환]]의 부정원을 $X_1, \dots, X_n, Y_1, \dots, Y_m$으로 쓰고 이 환을 $P$라 하자. $k[X_1, \dots, X_n]$과 $k[Y_1, \dots, Y_m]$은 $P$의 부분환으로 본다. 소멸 아이디얼은 [[vanishing-ideal|점집합의 소멸 아이디얼]], 좌표환은 [[coordinate-ring-of-an-algebraic-set|좌표환]], 다항사상은 [[polynomial-map-between-algebraic-sets|다항사상과 좌표환의 당김]]의 것이다. 위상은 다른 말이 없으면 [[zariski-topology|자리스키 위상]]의 부분공간 위상이다.
+
+다음이 성립한다.
+
+1. (곱의 방정식) $V \times W$는 $k^{n+m}$의 대수적 집합이고, $\operatorname{Van}(V \times W)$는 $\operatorname{Van}(V) \cup \operatorname{Van}(W)$의 원소들이 생성하는 $P$의 아이디얼이다. 곧 $\operatorname{Van}(V \times W)$의 원소는 정확히 $\sum_{i=1}^{r} u_i f_i$($r \ge 0$, $u_i \in \operatorname{Van}(V) \cup \operatorname{Van}(W)$, $f_i \in P$) 꼴인 다항식이다.
+2. (곱의 좌표환) $k[V \times W]$의 원소는 정확히, $r \ge 0$, $g_1, \dots, g_r \in k[V]$, $h_1, \dots, h_r \in k[W]$에 대하여 $(v, w)$에서의 값이
+   $$
+   \sum_{i=1}^{r} g_i(v)\, h_i(w)
+   $$
+   인 함수이다. $h_1, \dots, h_r$이 $k$ 위에서 [[span-and-independence-over-a-field|일차독립]]이고 이 함수가 $0$이면 $g_1 = \cdots = g_r = 0$이다.
+3. (기약) $V \times W$가 [[irreducible-topological-space|기약]]인 것은 정확히 $V$와 $W$가 모두 기약일 때이다.
+4. (사영과 두 사상의 짝) $(v, w)$를 $v$로, $w$로 보내는 사영 $V \times W \to V$와 $V \times W \to W$는 다항사상이다. $U$가 공집합이 아닌 대수적 집합이고 $\varphi : U \to V$, $\psi : U \to W$가 함수이면, $u$를 $(\varphi(u), \psi(u))$로 보내는 함수 $U \to V \times W$가 다항사상인 것은 정확히 $\varphi$와 $\psi$가 모두 다항사상일 때이다. $w \in W$이면 $v$를 $(v, w)$로 보내는 함수 $V \to V \times \{w\}$는 동형사상이다.
+5. (곱위상과의 비교) $V \times W$의 [[product-topology|곱위상]]에서 열린집합은 자리스키 위상에서도 열린집합이다. $V$가 무한집합이고 $W = V$이면 $V \times V$의 자리스키 위상은 곱위상과 다르다.
+6. (대각선)
+   - (i) $\Delta_V = \{(v, v) : v \in V\}$는 $V \times V$의 닫힌집합이고, $v$를 $(v, v)$로 보내는 함수 $V \to V \times V$는 상이 $\Delta_V$인 [[dominant-maps-and-closed-embeddings|닫힌 매장]]이다.
+   - (ii) $U$가 공집합이 아닌 대수적 집합이고 $\varphi, \psi : U \to V$가 다항사상이면 $\{u \in U : \varphi(u) = \psi(u)\}$는 $U$의 닫힌집합이다. 따라서 $U$의 조밀한 부분집합에서 $\varphi$와 $\psi$의 값이 같으면 $\varphi = \psi$이다.
+   - (iii) $V' \subseteq k^n$도 공집합이 아닌 대수적 집합이고 $V \cap V' \ne \emptyset$이면, $v$를 $(v, v)$로 보내는 함수는 $V \cap V'$에서 $(V \times V') \cap \Delta_{k^n}$으로의 동형사상이다.
+7. (곱사상) $\varphi : V \to V_1$과 $\psi : W \to W_1$이 다항사상이면, $(v, w)$를 $(\varphi(v), \psi(w))$로 보내는 함수 $\varphi \times \psi : V \times W \to V_1 \times W_1$은 다항사상이다. $\varphi$와 $\psi$가 모두 [[finite-polynomial-map|유한]]하면 $\varphi \times \psi$도 유한하다.
+:::
+
+:::english
+Let $k$ be a field, let $n, m \ge 0$, and let $V \subseteq k^n$ and $W \subseteq k^m$ be nonempty algebraic sets. We regard an element $(v, w)$ of $k^n \times k^m$ as the point of $k^{n+m}$ obtained by writing $w$ after $v$, so that $V \times W \subseteq k^{n+m}$. We write $X_1, \dots, X_n, Y_1, \dots, Y_m$ for the indeterminates of the polynomial ring over $k$ in $n + m$ variables and call this ring $P$. We regard $k[X_1, \dots, X_n]$ and $k[Y_1, \dots, Y_m]$ as subrings of $P$. Vanishing ideals, coordinate rings and polynomial maps are those of the respective items. Unless stated otherwise, the topology is the subspace topology of the Zariski topology.
+
+The following hold.
+
+1. (Equations of the product) $V \times W$ is an algebraic set in $k^{n+m}$, and $\operatorname{Van}(V \times W)$ is the ideal of $P$ generated by the elements of $\operatorname{Van}(V) \cup \operatorname{Van}(W)$. That is, the elements of $\operatorname{Van}(V \times W)$ are exactly the polynomials of the form $\sum_{i=1}^{r} u_i f_i$ with $r \ge 0$, $u_i \in \operatorname{Van}(V) \cup \operatorname{Van}(W)$ and $f_i \in P$.
+2. (The coordinate ring of the product) The elements of $k[V \times W]$ are exactly the functions whose value at $(v, w)$ is
+   $$
+   \sum_{i=1}^{r} g_i(v)\, h_i(w)
+   $$
+   for some $r \ge 0$, $g_1, \dots, g_r \in k[V]$ and $h_1, \dots, h_r \in k[W]$. If $h_1, \dots, h_r$ are linearly independent over $k$ and this function is $0$, then $g_1 = \cdots = g_r = 0$.
+3. (Irreducibility) $V \times W$ is irreducible if and only if both $V$ and $W$ are irreducible.
+4. (Projections and pairs of maps) The projections $V \times W \to V$ and $V \times W \to W$ sending $(v, w)$ to $v$ and to $w$ are polynomial maps. If $U$ is a nonempty algebraic set and $\varphi : U \to V$, $\psi : U \to W$ are functions, then the function $U \to V \times W$ sending $u$ to $(\varphi(u), \psi(u))$ is a polynomial map if and only if both $\varphi$ and $\psi$ are polynomial maps. If $w \in W$, then the function $V \to V \times \{w\}$ sending $v$ to $(v, w)$ is an isomorphism.
+5. (Comparison with the product topology) Every open set of the product topology on $V \times W$ is open in the Zariski topology. If $V$ is infinite and $W = V$, then the Zariski topology on $V \times V$ is different from the product topology.
+6. (The diagonal)
+   - (i) $\Delta_V = \{(v, v) : v \in V\}$ is closed in $V \times V$, and the function $V \to V \times V$ sending $v$ to $(v, v)$ is a closed embedding with image $\Delta_V$.
+   - (ii) If $U$ is a nonempty algebraic set and $\varphi, \psi : U \to V$ are polynomial maps, then $\{u \in U : \varphi(u) = \psi(u)\}$ is closed in $U$. Hence if $\varphi$ and $\psi$ have the same values on a dense subset of $U$, then $\varphi = \psi$.
+   - (iii) If $V' \subseteq k^n$ is also a nonempty algebraic set and $V \cap V' \ne \emptyset$, then the function sending $v$ to $(v, v)$ is an isomorphism from $V \cap V'$ to $(V \times V') \cap \Delta_{k^n}$.
+7. (Product maps) If $\varphi : V \to V_1$ and $\psi : W \to W_1$ are polynomial maps, then the function $\varphi \times \psi : V \times W \to V_1 \times W_1$ sending $(v, w)$ to $(\varphi(v), \psi(w))$ is a polynomial map. If $\varphi$ and $\psi$ are both finite, then $\varphi \times \psi$ is finite.
+:::
+
+## 직관
+
+두 사람이 각자의 지도에서 자리를 하나씩 고르면 한 쌍의 자리가 정해집니다. 이 쌍 전체가 곱 $V \times W$입니다. 첫째 사람이 지켜야 할 규칙과 둘째 사람이 지켜야 할 규칙은 따로따로이고, 쌍이 지켜야 할 새 규칙은 없습니다. (1)은 이 당연해 보이는 말이 다항식에서도 맞다는 것입니다.
+
+그런데 쌍을 보는 눈은 달라집니다. 둘이 같은 자리에 서 있는지를 묻는 규칙 $X = Y$는 두 사람을 함께 보아야 물을 수 있습니다. 곱위상은 각자의 열린집합만으로 만든 직사각형으로 사물을 보므로 이 규칙을 알아보지 못합니다. 자리스키 위상은 두 변수를 섞은 다항식을 모두 쓰므로 대각선이 닫힌집합이 됩니다. (5)와 (6)이 이 차이입니다.
+
+(3)은 한 사람을 세워 두고 다른 사람만 움직여 보는 논법입니다. $V \times W$를 두 닫힌집합으로 덮으면, $v$를 고정한 줄 $\{v\} \times W$는 기약이므로 한쪽에 통째로 들어갑니다. 어느 쪽에 들어가는지로 $V$의 점을 나누면 $V$도 두 닫힌집합으로 덮입니다.
+
+## 증명
+
+:::idea
+(1)은 $V \times W$에서 $0$인 다항식을 $\sum g_i h_i$ 꼴로 가장 짧게 적으면 $h_i$들이 $W$ 위에서 일차독립이 된다는 것을 쓴다. (3)은 한 좌표를 고정한 줄이 기약이라는 것을 쓴다. (6)은 대각선이 다항식 $X_i - Y_i$의 공통 영점이라는 사실이다.
+:::
+
+:::hint
+(3) $V \times W = Z_1 \cup Z_2$이고 두 집합이 닫혀 있다고 합시다. $V_1 = \{v \in V : \{v\} \times W \subseteq Z_1\}$은 왜 닫힌집합인가요? $w$를 하나 고정하면 $\{v \in V : (v, w) \in Z_1\}$은 어떤 집합인가요?
+:::
+
+:::proof
+**1의 증명.** $(v, w) \in V \times W$인 것은 $\operatorname{Van}(V)$의 원소가 모두 $v$에서, $\operatorname{Van}(W)$의 원소가 모두 $w$에서 $0$이라는 말이다([[vanishing-ideal|점집합의 소멸 아이디얼]]의 (3)). 따라서 $V \times W = \mathbf{Z}(\operatorname{Van}(V) \cup \operatorname{Van}(W))$는 대수적 집합이다. 진술에 적은 꼴인 다항식 전체를 $J$라 하면 $J$는 $P$의 아이디얼이고 $J \subseteq \operatorname{Van}(V \times W)$이다.
+
+$f \in \operatorname{Van}(V \times W)$라 하자. $f$는 단항식의 일차결합이므로 $g_i \in k[X_1, \dots, X_n]$, $h_i \in k[Y_1, \dots, Y_m]$이 있어 $f = \sum_{i=1}^{r} g_i h_i$로 쓸 수 있다. 이제
+$$
+f - \sum_{i=1}^{r} g_i h_i \in J
+$$
+인 이런 표시 가운데 $r$이 가장 작은 것을 잡는다. $r = 0$이면 $f \in J$이다. $r \ge 1$이라 하고 모순을 보이자. 먼저 $h_1|_W, \dots, h_r|_W$는 $k$ 위에서 일차독립이다. 그렇지 않으면 번호를 바꾸어 $h_r - \sum_{i=1}^{r-1} c_i h_i \in \operatorname{Van}(W)$인 $c_1, \dots, c_{r-1} \in k$가 있고
+$$
+\begin{aligned}
+&\sum_{i=1}^{r} g_i h_i - \sum_{i=1}^{r-1} (g_i + c_i g_r) h_i \\
+&\quad = g_r\Bigl(h_r - \sum_{i=1}^{r-1} c_i h_i\Bigr) \in J
+\end{aligned}
+$$
+이므로 $r$보다 짧은 표시가 있게 된다. $J$의 원소와 $f$는 모두 $V \times W$에서 $0$이므로, $v \in V$를 고정하면 모든 $w \in W$에서 $\sum_{i=1}^{r} g_i(v) h_i(w) = 0$이다. 일차독립이므로 $g_1(v) = \cdots = g_r(v) = 0$이다. $v$는 아무 점이므로 $g_i \in \operatorname{Van}(V)$이고 $\sum_{i=1}^{r} g_i h_i \in J$, 따라서 $f \in J$이다. 그러면 $r = 0$인 표시가 있으므로 $r$이 가장 작다는 것에 어긋난다.
+
+**2의 증명.** $P$의 원소는 $\sum_{i=1}^{r} g_i h_i$($g_i \in k[X_1, \dots, X_n]$, $h_i \in k[Y_1, \dots, Y_m]$) 꼴이고 거꾸로 이런 식은 $P$의 원소이므로 첫 문장이 나온다. 둘째 문장은 $v \in V$를 고정하여 $h_1, \dots, h_r$의 일차결합 $\sum_{i=1}^{r} g_i(v) h_i$가 $k[W]$에서 $0$임을 쓰면 된다.
+
+**4의 증명.** 다항사상인지는 좌표마다 본다. 사영의 좌표는 $V \times W$의 좌표함수이다. $u$에 $(\varphi(u), \psi(u))$를 대응시키는 함수의 좌표는 $\varphi$의 좌표와 $\psi$의 좌표를 이어 적은 것이므로 둘째 문장이 성립한다. $v$를 $(v, w)$로 보내는 함수의 좌표는 $V$의 좌표함수와 상수이고, 그 역함수는 사영을 $V \times \{w\}$로 제한한 것이다. $V \times \{w\}$는 (1)에 의해 대수적 집합이다.
+
+**3의 증명.** $V \times W$가 기약이면 $V$와 $W$는 연속인 사영의 상이므로 기약이다([[irreducible-topological-space|기약인 위상공간]]의 (5)). 거꾸로 $V$와 $W$가 기약이고 $V \times W = Z_1 \cup Z_2$, $Z_1$과 $Z_2$가 닫힌집합이라 하자. $j = 1, 2$에 대하여
+$$
+V_j = \{v \in V : \{v\} \times W \subseteq Z_j\}
+$$
+라 하자. $w \in W$를 고정하면 $\{v \in V : (v, w) \in Z_j\}$는 $v$를 $(v, w)$로 보내는 다항사상 $V \to V \times W$에 의한 $Z_j$의 역상이므로 닫힌집합이다. $V_j$는 모든 $w \in W$에 대한 이런 집합의 교집합이므로 닫힌집합이다. $v \in V$이면 $\{v\} \times W$는 (4)와 같은 까닭으로 $W$와 동형이므로 기약이고, 두 닫힌집합 $Z_1$, $Z_2$의 합집합에 들어가므로 그 가운데 하나에 포함된다(기약인 위상공간의 (2)). 따라서 $V = V_1 \cup V_2$이다. $V$가 기약이므로 $V = V_1$이거나 $V = V_2$이고, 그러면 $V \times W = Z_1$이거나 $V \times W = Z_2$이다. $V \times W \ne \emptyset$이므로 $V \times W$는 기약이다.
+
+**5의 증명.** $A$가 $V$의, $B$가 $W$의 열린집합이면 $A \times B$는 두 사영에 의한 $A$와 $B$의 역상의 교집합이므로 자리스키 위상에서 열려 있다. 곱위상의 열린집합은 이런 집합들의 합집합이다([[product-topology|곱위상]]의 (3)).
+
+$V$가 무한집합이라 하자. $V$는 유한 개의 기약 성분의 합집합이므로([[irreducible-algebraic-sets|기약인 대수적 집합과 소 아이디얼]]의 (1), [[irreducible-components-of-a-space|위상공간의 기약 성분]]의 (2)) 무한집합인 기약 성분 $T$가 있다. 서로 다른 두 점 $p, q \in T$를 잡자. (6)의 (i)에 의해 $(V \times V) - \Delta_V$는 자리스키 위상에서 열려 있고 $(p, q)$를 원소로 갖는다. 이것이 곱위상에서도 열려 있다면 $p \in A$, $q \in B$, $(A \times B) \cap \Delta_V = \emptyset$인 $V$의 열린집합 $A$, $B$가 있고(곱위상의 (3)), $A \cap B = \emptyset$이다. 그런데 $A$와 $B$는 모두 기약인 $T$와 만나므로 $A \cap B \cap T \ne \emptyset$이어야 한다(기약인 위상공간의 (2)). 모순이다.
+
+**6의 증명.** (i) $\Delta_V$는 $V \times V$에서 $n$개의 다항식 $X_i - Y_i$가 모두 $0$인 점의 집합이므로 닫혀 있다. $v$를 $(v, v)$로 보내는 함수는 (4)에 의해 다항사상이고, $V$에서 $\Delta_V$로의 함수로 보면 그 역함수는 첫째 사영의 제한이므로 동형사상이다.
+
+(ii) 주어진 집합은 $\varphi$와 $\psi$의 $i$번째 좌표의 차 $\varphi_i - \psi_i \in k[U]$들의 공통 영점이므로 닫혀 있다. 조밀한 부분집합을 품는 닫힌집합은 $U$이다.
+
+(iii) $(v, v')$이 $V \times V'$과 $\Delta_{k^n}$에 모두 속하는 것은 $v = v' \in V \cap V'$이라는 말이다. $k^n$을 $V$로 하여 (i)의 동형사상 $k^n \to \Delta_{k^n}$과 그 역함수를 두 닫힌집합 $V \cap V'$과 $(V \times V') \cap \Delta_{k^n}$으로 제한하면 서로 역인 다항사상이다([[polynomial-map-between-algebraic-sets|다항사상과 좌표환의 당김]]의 (6)).
+
+**7의 증명.** $\varphi \times \psi$의 좌표는 $\varphi$의 좌표와 첫째 사영의 합성, $\psi$의 좌표와 둘째 사영의 합성이므로 $k[V \times W]$에 속한다. 두 사상이 유한하다고 하고 $R = (\varphi \times \psi)^*(k[V_1 \times W_1])$이라 하자. 첫째 사영 $V \times W \to V$의 당김을 $\alpha : k[V] \to k[V \times W]$라 하자. $a \in k[V_1]$이면 $\alpha(\varphi^*(a))$는 $(v, w)$에서의 값이 $a(\varphi(v))$인 함수이고, 이것은 첫째 사영 $V_1 \times W_1 \to V_1$에 의한 $a$의 당김을 다시 $\varphi \times \psi$로 당긴 것이므로 $R$에 속한다. $V$의 좌표함수 $x_i$는 $\varphi^*(k[V_1])$ 위에서 정수적이므로 $\alpha(x_i)$는 $R$ 위에서 정수적이다([[integral-element-over-a-ring|환 위에서 정수적인 원소]]의 (6)). $W$의 좌표함수도 같다. $k[V \times W]$는 이 $n + m$개의 원소로 생성되므로 $R$의 정수적 확대이다(그 항목의 (3)의 (ii)).
+:::
+
+## 예시와 반례
+
+:::example[두 포물선의 곱]
+$k$가 무한집합이고 $V = W = \mathbf{Z}(X_2 - X_1^2) \subseteq k^2$이라 합시다. $V \times W \subseteq k^4$의 소멸 아이디얼은 $X_2 - X_1^2$과 $Y_2 - Y_1^2$이 생성합니다. $V$와 $W$가 모두 $k^1$과 동형이므로 $V \times W$는 평면 $k^2$과 동형이고, 동형사상은 $(s, t)$를 $(s, s^2, t, t^2)$으로 보냅니다.
+:::
+
+:::example[교집합을 곱과 대각선으로 보기]
+$k = \mathbb{C}$이고 $V = \mathbf{Z}(Y - X^2)$, $V' = \mathbf{Z}(Y - 1)$이면 $V \cap V' = \{(1, 1), (-1, 1)\}$입니다. (6)의 (iii)에 따라 이것은 $k^4$에서 $V \times V'$의 점 가운데 앞의 두 좌표와 뒤의 두 좌표가 같은 점의 집합과 짝지어집니다. 두 도형의 교집합을 구하는 문제가 도형 하나를 일차식들로 자르는 문제로 바뀝니다.
+:::
+
+:::counterexample[곱에서 닫혀 있지만 곱위상에서 닫혀 있지 않은 곡선]
+$k$가 무한집합이면 쌍곡선 $H = \mathbf{Z}(XY - 1) \subseteq k^2$은 자리스키 위상에서 닫혀 있습니다. $k^1$의 공집합이 아닌 열린집합은 유한 개의 점만 빠진 집합이므로, 곱위상에서 원점을 품는 열린집합은 $A \times B$($A$, $B$는 $0$을 품고 유한 개의 점만 빠진 집합)를 포함합니다. $a \in A$이고 $a^{-1} \in B$인 $a \ne 0$이 있으므로 이 집합은 $H$와 만납니다. 따라서 원점은 곱위상에서 $H$의 폐포에 속합니다.
+:::
+
+:::counterexample[한쪽이 기약이 아닌 곱]
+$k$가 무한집합이고 $V = \{0, 1\} \subseteq k^1$, $W = k^1$이면 $V \times W$는 만나지 않는 두 직선이고 기약이 아닙니다. $W$가 기약이어도 $V$가 기약이 아니면 곱은 기약이 아닙니다.
+:::
+
+## 확인 질문
+
+:::check[kⁿ 의 두 점 집합 V 와 kᵐ 의 세 점 집합 W 에서 k[V × W] 의 차원은?]
+$6$입니다. $V \times W$는 점이 $6$개인 유한집합이고, 유한집합의 좌표환의 차원은 점의 개수입니다.
+:::
+
+:::check[두 다항사상이 기약인 U 의 공집합이 아닌 열린집합에서 같으면 U 전체에서 같은가?]
+같습니다. 기약인 공간에서 공집합이 아닌 열린집합은 조밀하므로 (6)의 (ii)를 쓰면 됩니다.
+:::

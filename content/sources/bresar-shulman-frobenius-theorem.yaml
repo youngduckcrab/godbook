@@ -1,0 +1,10 @@
+type: paper
+authors: [Matej Brešar, Victor S. Shulman]
+title: "On, Around, and Beyond Frobenius' Theorem on Division Algebras"
+edition: "arXiv:1912.07846 v1"
+year: 2019
+url: https://arxiv.org/abs/1912.07846
+arxiv: "1912.07846"
+access: open
+license: "arXiv 비독점 배포 허락(arXiv nonexclusive-distrib 1.0. 열린 라이선스가 아니다)"
+note: "실수체 위의 유한차원 나눗셈대수에 관한 프로베니우스 정리의 짧은 증명과 그 둘레의 결과를 담은 글이다. arXiv 의 v1 PDF(12쪽, sha256 f4eaefd2035cd1ee3e2bbc6b6825b7ff984f037bc21243c43f371b155f0ccb47)를 2026-12-29 에 받아 기준으로 삼는다. loc 는 '<정리 번호>, p.<쪽>' 으로 적는다."

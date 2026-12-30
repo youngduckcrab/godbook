@@ -1,0 +1,9 @@
+type: web
+authors: ["Johannes Hölzl", "Tobias Nipkow", "Ata Keskin", "Emin Karayel", "Yong Kiam Tan"]
+title: "Markov Models; Doob's Upcrossing Inequality and Martingale Convergence Theorem; Concentration Inequalities (Archive of Formal Proofs)"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-afp-devel 의 master 가지, thys/Markov_Models, thys/Doob_Convergence, thys/Concentration_Inequalities (2026-12-29 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: "https://github.com/isabelle-prover/mirror-afp-devel"
+access: open
+license: "BSD (metadata/entries 의 각 toml 파일의 license = bsd)"
+note: "Isabelle/HOL 로 쓴 형식 증명의 원본 셋이다. toml 의 날짜는 차례로 2012-01-03, 2024-02-15, 2023-11-13 이고 year 는 받은 해이다. 저자는 toml 의 성을 따랐다. 쪽 번호가 없으므로 위치는 '<파일>.thy:<줄>'로 적는다. sha256: Classifying_Markov_Chain_States.thy 09ccfe62ee3eaf4dd3b9c113cb5ebcbde5be49e0aa9f75d818315ec97abdde80, Continuous_Time_Markov_Chain.thy 8e4a9bc37357dc6f4151c4296e4393aa5fd0b29b24fe77eb3582f1617a254bdf, Doob_Convergence.thy 322bd07e01718b7678b5e95ac93a0ba19ea37523697390d8f5b6a9743f420ebd, Upcrossing.thy 59d349fef177237c90ac0b0ad05588babf2dd684a90b0f8d47bdbeee54e9f70d, McDiarmid_Inequality.thy a69c61af8e014a8ab6dc8b43f6f606b62599bb8e8ec7d7de517b7257a936e776."
