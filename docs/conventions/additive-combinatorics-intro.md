@@ -77,6 +77,7 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: nX 는 {nx : x ∈ X} 이고 덧셈집합 X^{+n} 이 아니다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 𝖥_N 은 상수가 N^{-1/2} 이고 지수의 부호가 + 이다. 이 강의의 f̂ 와의 관계는 `quantum-fourier-transform` (4), 아다마르 변환과의 관계는 `hadamard-transform-on-qubits` (6)에 있다. **안정자 부호**는 집합의 안정자 Stab(A) 와 다르다.
 - 블록 설계와 유한기하(`block-designs-and-finite-geometry.md`)와 겹치는 것: 그 강의의 **차이집합**(`difference-set`)은 0 이 아닌 원소마다 차로 나오는 횟수가 같은 부분집합이고 차집합도 A + (−B) 도 아니다. 그 강의의 mD 는 {m·d : d ∈ D} 이고 거듭 덧셈집합 A^{+m} 이 아니다. 그 강의의 브루크–라이저–촐라 정리의 "촐라"와 이 강의의 Chowla 도 잇지 않는다. 합성곱 f∗g 와 χ_A 는 이 강의의 것을 그대로 쓴다.
+- 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: δ_ℤ 는 그 강의의 `takagi-function` 이 다시 정한 같은 함수이다. **이진 에너지 합** 𝓔_t(μ)(`dyadic-energy-bound`)는 덧셈 에너지 E₊ 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

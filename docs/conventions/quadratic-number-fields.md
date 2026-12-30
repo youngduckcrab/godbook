@@ -39,6 +39,7 @@
 - 대칭군의 표현론(`representation-theory-of-symmetric-groups.md`)의 𝓔_1, …, 𝓔_11 은 S_6 의 켤레류이고 표준 정수 기저 𝓔_d 와 다르다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 판별식 Δ_d 와 표준 단체 Δ_d(`ehrhart-examples` (2))는 글자까지 같다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 아이디얼의 동치 I ∼ J 는 그 강의의 `projective-ideals` (4)에 의해 가군으로 I ≅ J 라는 것과 같다. 그 강의의 **가역 아이디얼**은 IJ 가 0 이 아닌 주 아이디얼이 되는 J 가 있다는 뜻이다.
+- 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 Cl(f)(`closure-points-and-fixed-points`)는 함수의 닫힌 점의 집합이고 아이디얼 류군 Cl_d 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

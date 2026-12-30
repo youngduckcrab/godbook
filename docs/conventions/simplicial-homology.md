@@ -47,6 +47,7 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: `euler-poincare-formula` 는 복합체의 베티 수, `euler-relation-for-polytopes` 는 다포체의 면의 수에 관한 것이다. 단체 분할 𝒦_ω 의 원소는 극점의 집합이고 ∅ 는 들지 않는다. 무게중심 좌표 함수 β_{A,v} 는 아핀 껍질 전체에서 정하므로 음수일 수 있다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 긴 완전열의 연결 준동형 δ_p 와 그 강의의 뱀 준동형 δ(`snake-lemma`), δ_ε(`six-term-sequence-for-tor`)는 다르다. 계수를 바꾸는 보편 계수 정리는 `universal-coefficient-theorem` 에 있다.
 - 대수기하 입문(`algebraic-varieties-intro.md`)과 겹치는 것: 그 강의의 **원뿔** Cone(X)(`homogeneous-coordinate-ring`)는 사영공간의 점이 나타내는 직선들의 합집합이고 복합체의 뿔 Cone_w(K) 와 다르다.
+- 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 j_{X,Y} : H(X) → H(Y)(`nested-hartogs-sets`)는 서수를 옮기는 함수이고 여기의 영으로 넓히기 j_{Y,X} 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

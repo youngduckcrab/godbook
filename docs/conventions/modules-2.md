@@ -114,6 +114,7 @@
 - **양자 정보와 양자 계산 입문**: `joint-register` 의 A ⊗ B 는 ℂ^{X×Y} 위의 작용소이고 번호를 매기지 않는다. 이 강의의 크로네커 곱은 번호의 순서까지 정한 행렬이다.
 - **이차 수체**: 류군(`ideal-class-group`)의 "aI = bJ 인 관계"와 `projective-ideals` (4)의 "I ≅ I′" 은 정역의 0 이 아닌 아이디얼에서 같은 조건이다. **가역 아이디얼**은 이 강의에서 IJ 가 주 아이디얼이 된다는 뜻이고 분수 아이디얼을 쓰지 않는다.
 - **집합론 기초, 볼록다포체**: 전사의 **단면**(`section-of-a-surjection`)은 함수일 뿐이고 이 강의의 단면은 준동형이다. 다포체의 단면(`sections-of-a-polytope`)은 초평면과의 교집합이다. 부분함수의 **확장**(`extension-order-on-partial-functions`)과 티체의 확장(`tietze-extension-in-metric-spaces`)도 준동형의 확장과 다르다.
+- **집합론 2**(`set-theory-2.md`): 정수의 b진 표현의 "밑을 바꾸는 함수"(`hereditary-base-representation`)는 밑 바꾸기(`extension-of-scalars`)와 다르다.
 - **반사군과 콕세터 군**: 브루하트 순서의 **올림 성질**(`bruhat-lifting-property`)과 피복의 들어올림(`homotopy-lifting`)은 사영 가군의 올림과 다르다.
 
 이 강의 안에서 겹치는 글자:

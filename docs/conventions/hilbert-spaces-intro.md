@@ -64,6 +64,7 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 자르기 a_F 와 면의 에르하르트 다항식의 최고차계수 a_F(`second-ehrhart-coefficient`)는 글자가 같다.
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 작용소는 유한차원 ℂ^X 사이의 선형사상이고 작용소 노름을 쓰지 않는다. 유니터리 사상의 뜻(전사가 아니어도 된다)은 같다.
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: "S 를 u 로 민 것"(`sipser-lautemann-theorem`)은 0/1 단어의 집합을 옮긴 것이고 밀기 작용소와 다르다.
+- 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: **마스트랜드의 사영 정리**(`projections-of-compact-plane-sets`)는 평면집합을 직선에 사영한 것의 차원에 관한 것이고 이 강의의 사영 정리와 다르다. 그 강의의 p_θ 는 ℝ 로 가는 함수라 직교사영 작용소가 아니다.
 
 ## 증명되어 번호로 인용하는 것
 
