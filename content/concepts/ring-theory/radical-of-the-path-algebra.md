@@ -12,7 +12,11 @@ sources:
   - ref: krause-quivers-reflection-functors
     loc: "11.1 The radical, Lemma 11.1.1, p.35–36"
     checked: original
-    note: "출처는 대수가 아니라 표현의 근기를 다룬다. Rad X 는 i 에서 끝나는 화살표의 상의 합이고 rad X 는 극대 부분표현 전체의 교집합이며, Lemma 11.1.1 은 rad X ⊆ Rad X 이고 어떤 n ≥ 1 에서 Radⁿ X = 0 이면 같다는 것이다. 그 뒤의 글은 방향 있는 순환이 있으면 Rad X = X 이고 rad X = 0 인 단순표현 X 가 있다고 적는다. 이 항목의 (2)는 이것에 해당하는 경로 대수의 진술이고, 증명은 꼭짓점의 계수를 읽는 준동형과 멱영인 아이디얼로 한다."
+    note: "출처는 대수가 아니라 표현의 근기를 다룬다. Rad X 는 i 에서 끝나는 화살표의 상의 합이고 rad X 는 극대 부분표현 전체의 교집합이며, Lemma 11.1.1 은 rad X ⊆ Rad X 이고 어떤 n ≥ 1 에서 Radⁿ X = 0 이면 같다는 것이다. 그 뒤의 글은 방향 있는 순환이 있으면 Rad X = X 이고 rad X = 0 인 단순표현 X 가 있다고 적는다. 이 항목의 (2)는 이것에 해당하는 경로 대수의 진술이고, 증명은 꼭짓점의 계수를 읽는 준동형과 멱영인 아이디얼로 한다. 같은 곳에서 비순환 퀴버의 가장 긴 경로의 길이가 n 이면 Radⁿ⁺¹ X = 0 이라고 적는다. (2)의 (ii)는 꼭짓점의 개수를 지수로 쓴다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "Definition 2.9, p.26; Example 2.14 의 2, p.27"
+    checked: original
+    note: "위삼각행렬의 대수의 기약표현이 대각성분을 읽는 1차원 표현들이고 근기가 대각성분이 모두 0 인 위삼각행렬 전체라고 적는다. 예시 '한 방향인 한 줄'은 이것을 경로 대수의 화살표 아이디얼로 적은 것이다. 출처의 근기는 모든 기약표현에서 0 으로 작용하는 원소의 집합이다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 거짓이던 직관 문장 하나와 너무 넓던 단원 글의 문장들을 좁혔다."

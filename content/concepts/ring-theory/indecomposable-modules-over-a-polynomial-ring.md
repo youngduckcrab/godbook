@@ -11,9 +11,9 @@ requires: [function, field, algebraically-closed-field, ring, integral-domain, i
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "9.2 Jordan quiver representations 와 Theorem 9.2.1, p.29"
+    loc: "Example 2.2.3, p.6; Proposition 5.3.2 의 증명, p.19; 9.2 Jordan quiver representations 와 Theorem 9.2.1, p.29, Lemma 9.2.2, Lemma 9.2.3 (1), p.30"
     checked: original
-    note: "바탕 체가 대수적으로 닫혀 있다고 놓고, 고리 퀴버의 유한차원 직기약 표현이 크기 p ≥ 1 과 고윳값 λ 로 정해지는 조르당 블록임을 조르당 표준형으로 적는다. 증명은 적지 않는다. 이 항목은 체에 가정을 두지 않고 기본 인자로 (1)을 증명한 뒤, 대수적으로 닫힌 체의 경우를 (4)의 (iii)으로 얻는다."
+    note: "9.2 는 바탕 체가 대수적으로 닫혀 있다고 놓고, 고리 퀴버의 유한차원 직기약 표현이 크기 p ≥ 1 과 고윳값 λ 로 정해지는 조르당 블록임을 조르당 표준형으로 적는다. 그 정리의 증명은 적지 않는다. 이 항목은 체에 가정을 두지 않고 기본 인자로 (1)을 증명한 뒤, 대수적으로 닫힌 체의 경우를 (4)의 (iii)으로 얻는다. Lemma 9.2.2 는 조르당 블록 하나가 주는 표현의 부분표현이 포함 관계로 한 줄을 이룬다는 것이고, 반례 '단순하지 않은 직기약 표현'의 부분가군이 그 하나이다. Lemma 9.2.3 (1)은 고윳값이 같은 두 블록 사이의 사상의 공간의 기저를 적고, (4)의 (ii)는 두 블록이 같은 경우를 행렬의 다항식으로 적은 것이다. Proposition 5.3.2 의 증명에는 고윳값이 0 인 블록이 주는 표현의 자기준동형환이 k[t]/(t^p) 라는 것이 있고, (2)는 이것을 아무 다항식의 몫에 대해 적는다. Example 2.2.3 은 크로네커 퀴버의 무한차원 표현으로서 자기준동형환이 k[t] 인 것을 들어, 직기약이지만 자기준동형환이 국소환이 아니라고 한다. (7)은 가군 F[X] 에서 같은 자기준동형환을 얻는다."
   - ref: etingof-introduction-to-representation-theory
     loc: "Example 1.19 의 2, p.9"
     checked: original

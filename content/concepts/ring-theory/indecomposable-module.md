@@ -10,13 +10,13 @@ summary: 영가군이 아니고 영가군이 아닌 두 부분가군의 내부 �
 requires: [set, subset, field, matrices-and-linear-maps-over-a-field, strong-induction, ring, left-module, homomorphism-of-left-modules, direct-sum-of-left-modules, composition-series-of-a-left-module, quiver, representation-of-a-quiver, subrepresentation-and-quotient-representation, direct-sum-of-quiver-representations, dual-quiver-representation, extension-by-zero-from-a-subquiver, path-algebra, representations-as-modules-over-the-path-algebra, simple-representations-of-a-quiver]
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "2.1 Direct sums, p.5; Proposition 2.2.2 의 증명, p.6"
+    loc: "2.1 Direct sums, p.5; Proposition 2.2.2 의 증명, p.6; Theorem 2.4.1 의 증명, p.7"
     checked: original
-    note: "퀴버의 표현 X 가 0 이 아니고 X = X₁ ⊕ X₂ 이면 X₁ = 0 이거나 X₂ = 0 일 때 indecomposable 이라 한다. 이 항목은 같은 말을 환 위의 왼쪽 가군에 대해 적고 표현의 경우를 함께 적었다. 멱등인 자기준동형으로 적은 (1)의 (다)는 Proposition 2.2.2 의 증명이 직합 분해에서 멱등원을 얻고 멱등원의 핵과 상으로 표현을 나누는 것과 같은 계산이다."
+    note: "퀴버의 표현 X 가 0 이 아니고 X = X₁ ⊕ X₂ 이면 X₁ = 0 이거나 X₂ = 0 일 때 indecomposable 이라 한다. 이 항목은 같은 말을 환 위의 왼쪽 가군에 대해 적고 표현의 경우를 함께 적었다. Proposition 2.2.2 의 증명은 직합 분해에서 상이 X_i 인 멱등원을 얻는다. 이것이 (1)의 (다)에서 (가)로 가는 쪽이고, 멱등원의 핵과 상으로 나누는 반대쪽은 그 증명에 나오지 않는다. (3)의 (ii)는 Theorem 2.4.1 의 증명 첫 문장이 차원에 관한 귀납법으로 얻는 분해이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 1.15, p.8"
+    loc: "Definition 1.15 와 그 뒤의 글, p.8; Example 1.19 의 1, 2, p.9–10; Example 5.8, p.81; Example 5.9 의 2, p.82–83"
     checked: original
-    note: "대수의 0 이 아닌 표현이 0 이 아닌 두 표현의 직합과 동형이 아닐 때 indecomposable 이라 한다. 이것은 (1)의 (나)의 꼴이다. 이 항목은 부분가군의 내부 직합으로 정의하고 (1)에서 두 말이 같음을 보인다."
+    note: "대수의 0 이 아닌 표현이 0 이 아닌 두 표현의 직합과 동형이 아닐 때 indecomposable 이라 한다. 이것은 (1)의 (나)의 꼴이다. 이 항목은 부분가군의 내부 직합으로 정의하고 (1)에서 두 말이 같음을 보인다. 그 뒤의 글은 기약표현이 직기약이라는 (4)를 분명하다고 적는다. Example 1.19 의 1 은 예시 '벡터공간'의 내용이고, 2 는 다항식환의 조르당 블록이 직기약이지만 기약이 아닐 수 있다는 것으로 (7)의 (ii)의 표현이 여기에 든다. Example 5.8 의 직기약 표현 셋 가운데 두 꼭짓점의 차원이 모두 1 인 것이 (7)의 (i)의 표현이다. Example 5.9 의 2 에는 두 화살표가 가운데로 모이는 한 줄에서 세 공간이 모두 1차원이고 사상이 동형사상인 직기약 표현이 나온다. 직기약가군의 부분가군과 몫가군을 묻는 확인 질문이 이 표현을 쓴다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 작은 행렬의 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

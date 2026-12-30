@@ -16,7 +16,7 @@ sources:
   - ref: etingof-introduction-to-representation-theory
     loc: "2.9 Problems, Problem 2.21, p.30"
     checked: original
-    note: "Ext¹ 을 1-코사이클의 몫으로 정하는 문제이다. 이 항목의 Ext¹ 의 정의와 견주는 데 쓴다."
+    note: "대수의 표현의 Ext¹ 을 1-코사이클의 공간을 코바운더리의 공간으로 나눈 것으로 정하고 확대와 잇는 문제이다. 이 항목의 Ext¹ 은 화살표마다의 선형사상의 공간을 나눈 것이다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 무작위 표현의 계산)와 지휘자의 확인을 거침"

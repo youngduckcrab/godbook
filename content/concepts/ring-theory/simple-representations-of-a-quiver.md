@@ -10,13 +10,13 @@ summary: 부분표현이 0과 자기 자신뿐인 영이 아닌 표현이 단순
 requires: [field, principal-ideal-domain, irreducible-polynomial, irreducible-polynomial-and-maximal-ideal, basis-of-quotient-of-polynomial-ring, module-of-a-linear-map, homomorphism-of-left-modules, composition-series-of-a-left-module, simple-left-module, quiver, representation-of-a-quiver, subrepresentation-and-quotient-representation, path-in-a-quiver, path-algebra, representations-as-modules-over-the-path-algebra, path-algebra-examples]
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "1.6 Simple representations, p.3–4, Lemma 1.6.1, Example 1.6.2, p.4"
+    loc: "1.6 Simple representations, p.3–4, Lemma 1.6.1, Example 1.6.2, p.4; 6.3, p.20–21; 11.1, p.36"
     checked: original
-    note: "단순표현의 정의와 S(i), 비순환이면 단순표현이 어떤 S(i) 와 동형이고 그 i 가 하나뿐이라는 것, 방향 있는 순환이 있으면 단순표현이 더 있다는 것이 여기에 있다. 출처는 뒤의 둘을 Lemma 1.6.1 뒤의 글에서 짧게 적는다. Example 1.6.2 는 고리 퀴버의 유한차원 단순표현이 모닉 기약 다항식으로 매개된다는 것을 동반행렬 꼴의 사상으로 적고 증명은 적지 않는다. 이 항목의 (4)의 (ii)는 다항식환의 몫으로 적는다."
+    note: "단순표현의 정의와 S(i), 비순환이면 단순표현이 어떤 S(i) 와 동형이고 그 i 가 하나뿐이라는 것, 방향 있는 순환이 있으면 단순표현이 더 있다는 것이 여기에 있다. 출처는 뒤의 둘을 Lemma 1.6.1 뒤의 글에서 짧게 적는다. Example 1.6.2 는 고리 퀴버의 유한차원 단순표현이 모닉 기약 다항식으로 매개된다는 것을 동반행렬 꼴의 사상으로 적고 증명은 적지 않는다. 이 항목의 (4)의 (ii)는 다항식환의 몫으로 적는다. 6.3 은 부분표현의 열로 표현의 길이를 정하고 그것이 꼭짓점의 차원의 합과 같다고 적는다. (3)의 (ii)는 이것을 멱영표현에 대해 적은 것이다. 11.1 은 방향 있는 순환이 있으면 화살표의 상의 합이 전체인 단순표현이 있다고 증명 없이 적고, (4)의 (i)은 이런 단순표현이 있음을 증명한다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Problem 2.23, p.30"
+    loc: "Problem 2.23, p.30; Problem 5.39 (a), p.96–97"
     checked: original
-    note: "방향 있는 순환이 없는 퀴버의 경로 대수의 기약표현을 모두 찾으라는 문제이다. 같은 문제의 나머지는 그들 사이의 Ext¹ 과 2차원 표현의 분류이고 이 항목은 다루지 않는다. 풀이는 없다."
+    note: "Problem 2.23 은 방향 있는 순환이 없는 퀴버의 경로 대수의 기약표현을 모두 찾으라는 문제이다. 같은 문제의 나머지는 그들 사이의 Ext¹ 과 2차원 표현의 분류이고 이 항목은 다루지 않는다. 풀이는 없다. Problem 5.39 (a)는 복소수체 위에서, 길이 2 인 순환 퀴버의 한 화살표에 조르당 블록을, 다른 화살표에 항등사상을 놓은 표현을 든다. 예시 '두 점을 도는 순환'은 블록의 크기가 1 인 경우이고, 그것이 단순표현인지와 길이를 본다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 거짓이던 직관 문장 하나와 너무 넓던 단원 글의 문장들을 좁혔다."

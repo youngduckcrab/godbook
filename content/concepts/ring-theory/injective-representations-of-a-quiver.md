@@ -16,7 +16,7 @@ sources:
   - ref: etingof-introduction-to-representation-theory
     loc: "Problem 5.41 (a), p.97"
     checked: original
-    note: "들어오는 화살표가 없는 꼭짓점의 1차원 표현을 둘째 자리에 둔 Ext¹ 이 모두 0 임을 보이라는 문제이다. 이 항목의 (1)의 (iii)에서는 그런 꼭짓점의 단순표현이 단사표현이라는 것으로 나온다. 풀이는 없다."
+    note: "딘킨 퀴버에서, 들어오는 화살표가 없는 꼭짓점의 1차원 표현을 둘째 자리에 둔 Ext¹ 이 모두 0 임을 보이라는 문제이다. 이 항목은 모든 비순환 퀴버를 다루고, (1)의 (iii)에서는 그런 꼭짓점의 단순표현이 단사표현이라는 것으로 나온다. 풀이는 없다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 무작위 표현의 계산)와 지휘자의 확인을 거침"

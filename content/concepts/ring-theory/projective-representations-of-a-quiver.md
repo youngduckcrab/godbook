@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "1.7 이 P(i), Hom(P(i), X) 와 X_i 의 동형, 둘씩 동형이 아니라는 것, 비순환일 때의 유한차원과 End, 전사에 대한 올림을 다룬다. 출처는 k 위의 자유 벡터공간으로 P(i) 를 적고, 이 항목은 경로 대수의 왼쪽 아이디얼이 주는 표현으로 적는다. 하나뿐인 극대 부분표현은 Lemma 7.1.1 에 있고, 부분표현이 P(i) 와 같은 것은 길이 0 인 경로를 품을 때라는 증명도 거기에 있다. Remark 1.7.4 는 올림의 성질을 아무 표현에서 말하고, 이 항목의 정의는 유한차원 표현 사이의 전사만 본다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "7.1 Projective modules, Theorem 7.1, Definition 7.2, p.106; 7.3 Projective covers, Theorem 7.6, p.107"
+    loc: "1.2 Algebras, p.7; 7절의 머리말, p.106; 7.1 Projective modules, Theorem 7.1, Definition 7.2, p.106; 7.3 Projective covers, Theorem 7.6, p.107"
     checked: original
-    note: "대수 위의 사영 가군의 네 조건과, 유한차원 대수의 직기약 유한생성 사영 가군이 단순가군과 하나씩 맞는다는 것이 있다. 출처는 책 전체에서 체가 대수적으로 닫혔다고 두고, 근기로 나눈 몫의 멱등원을 올려 증명한다. 이 항목의 (5)는 아무 체에서, 꼭짓점의 사영표현을 직합인자로 하나씩 떼어 내어 증명한다."
+    note: "대수 위의 사영 가군의 네 조건과, 유한차원 대수의 직기약 유한생성 사영 가군이 단순가군과 하나씩 맞는다는 것이 있다. 출처는 따로 말하지 않으면 체가 대수적으로 닫혔다고 두고(p.7) 7절의 머리말에서도 그렇게 두며, 근기로 나눈 몫의 멱등원을 올려 증명한다. Theorem 7.6 의 (i)은 사영 가군 P_i 를 dim Hom(P_i, M_j) 가 i = j 이면 1, 아니면 0 이라는 것으로 정하고, (2)의 (iv)가 꼭짓점의 사영표현과 단순표현에서 같은 값을 준다. 이 항목의 (5)는 아무 체에서, 꼭짓점의 사영표현을 직합인자로 하나씩 떼어 내어 증명한다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 무작위 표현의 계산)와 지휘자의 확인을 거침"

@@ -11,13 +11,17 @@ requires: [set, function, injective-surjective-bijective, mathematical-induction
 proof: full
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Theorem 2.19 와 그 증명, p.29; 2.8 끝의 Exercise, p.29, Remark, p.30"
+    loc: "Theorem 2.19 와 그 증명, p.29; 2.8 끝의 Exercise, p.29, Remark, p.30; Example 5.8, p.81"
     checked: original
-    note: "대수의 유한차원 표현에 대해 증명한다. 항등사상을 θ_s = p₁ i'_s p'_s i₁ 들의 합으로 적고 하나가 동형사상임을 얻은 뒤, 나머지 조각끼리의 사상 h 가 단사임을 보이고 차원이 같다는 것으로 동형사상이라 한다. 이 항목은 유한 길이인 가군으로 적고, 한 조각을 바꿔 넣어도 내부 직합이라는 (1)을 먼저 보인 뒤 몫가군을 견주어 나머지끼리의 동형을 얻는다. Exercise 는 주기가 1 인 연속함수의 환 위에서 A ⊕ A ≅ M ⊕ M 이지만 A 와 M 이 동형이 아닌 직기약 가군을 들고, Remark 는 무한차원에서는 정리가 성립하지 않을 수 있으나 유한 길이에서는 성립한다고 적는다. (5)는 정수를 계수로 하는 다른 환에서 같은 모양의 예를 든다."
+    note: "대수의 유한차원 표현에 대해 증명한다. 항등사상을 θ_s = p₁ i'_s p'_s i₁ 들의 합으로 적고 하나가 동형사상임을 얻은 뒤, 나머지 조각끼리의 사상 h 가 단사임을 보이고 차원이 같다는 것으로 동형사상이라 한다. 이 항목은 유한 길이인 가군으로 적고, 한 조각을 바꿔 넣어도 내부 직합이라는 (1)을 먼저 보인 뒤 몫가군을 견주어 나머지끼리의 동형을 얻는다. Exercise 는 주기가 1 인 연속함수의 환 위에서 A ⊕ A ≅ M ⊕ M 이지만 A 와 M 이 동형이 아닌 직기약 가군을 들고, Remark 는 무한차원에서는 정리가 성립하지 않을 수 있으나 유한 길이에서는 성립한다고 적는다. (5)는 정수를 계수로 하는 다른 환에서 같은 모양의 예를 든다. 예시 '화살표 하나의 표현의 세 수'는 Example 5.8 의 분해에서 세 조각의 개수를 읽은 것이다."
   - ref: krause-quivers-reflection-functors
     loc: "Theorem 2.4.1, p.7"
     checked: original
     note: "퀴버의 유한차원 표현에 대해, 직기약 표현 Y 가 나타나는 횟수를 dim Hom(X, Y) − dim Rad(X, Y) 를 dim Hom(Y, Y) − dim Rad(Y, Y) 로 나눈 값으로 적어 분해와 무관함을 보인다. 이 항목의 증명은 근기를 쓰지 않고 한 조각씩 바꾸는 방법이어서 이것과 다르다."
+  - ref: carlsson-de-silva-zigzag-persistence
+    loc: "2.2 Decompositions of zigzag modules, Proposition 2.2, p.6"
+    checked: original
+    note: "한 줄 퀴버의 표현에 해당하는 지그재그 가군에 대해 직기약인 것으로의 분해가 순서와 동형을 빼고 하나라고 적는다. 증명은 가군에 대한 Lang 의 책의 정리의 증명이 그대로 통한다는 말로 대신한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 작은 행렬의 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

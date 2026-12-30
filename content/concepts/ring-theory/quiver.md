@@ -10,13 +10,13 @@ summary: 퀴버는 유한 개의 꼭짓점과 그 사이의 유한 개의 화살
 requires: [set, subset, set-operations, function, function-composition, inverse-function, injective-surjective-bijective, bijective-iff-inverse-is-a-function, composition-preserves-injectivity-and-surjectivity, finite-set, number-of-elements-is-unique, subset-of-finite-set, image-of-finite-set, number-of-functions, graph, graph-isomorphism, subgraph, walk-and-path-in-a-graph, components-of-a-graph]
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "1.1 Quivers, p.2; 1.4, p.3; 1.5, p.3; 4.1 Finite graphs 와 Remark 4.1.1, p.13"
+    loc: "1.1 Quivers, p.2; 1.4, p.3; 1.5, p.3; 4절의 머리말, p.12; 4.1 Finite graphs 와 Remark 4.1.1, p.13"
     checked: original
-    note: "출처는 퀴버를 유한 유향 그래프, 곧 유한집합 Q_0, Q_1 과 두 함수 s, t : Q_1 → Q_0 의 네 쌍으로 정의한다. 이 항목은 Q_0 이 공집합이 아니라는 조건을 더했다. 반대 퀴버는 1.5 의 것이다. 1.4 는 고리 하나인 퀴버, 크로네커 퀴버, 부분공간 퀴버를 든다. 4.1 은 두 꼭짓점을 잇는 변의 개수 d_ij 와 고리의 개수 d_ii 를 갖는 유한 그래프를 쓰고, Remark 4.1.1 은 화살표의 방향을 잊은 이런 그래프를 퀴버의 underlying graph 라 부른다. 이 항목의 이음 그래프는 고리를 버리고 겹화살표를 변 하나로 센 것이므로, 겹화살표나 고리가 있으면 그것과 다르다."
+    note: "출처는 퀴버를 유한 유향 그래프, 곧 유한집합 Q_0, Q_1 과 두 함수 s, t : Q_1 → Q_0 의 네 쌍으로 정의한다. 이 항목은 Q_0 이 공집합이 아니라는 조건을 더했다. 반대 퀴버는 1.5 의 것이다. 1.4 는 고리 하나인 퀴버, 크로네커 퀴버, 부분공간 퀴버를 든다. 4.1 은 두 꼭짓점을 잇는 변의 개수 d_ij 와 고리의 개수 d_ii 를 갖는 유한 그래프를 쓰고, 4절의 머리말은 퀴버에서 화살표의 방향을 잊으면 이런 그래프가 된다고 적고, Remark 4.1.1 은 그것을 퀴버의 underlying graph 라 부른다. 이 항목의 이음 그래프는 고리를 버리고 겹화살표를 변 하나로 센 것이므로, 겹화살표나 고리가 있으면 그것과 다르다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 1.28, p.13"
+    loc: "Definition 1.28, p.13; Example 5.9, p.81"
     checked: original
-    note: "출처는 퀴버를 유향 그래프로 정의하고 자기 자신으로 가는 화살표와 두 꼭짓점 사이의 여러 화살표를 허락한다."
+    note: "출처는 퀴버를 유향 그래프로 정의하고 자기 자신으로 가는 화살표와 두 꼭짓점 사이의 여러 화살표를 허락한다. Example 5.9 는 꼭짓점이 셋인 한 줄의 방향을 두 가지로 나누어 든다. 예시 '꼭짓점이 셋인 한 줄 퀴버의 방향'은 같은 줄의 네 방향을 모두 적고 어느 것끼리 동형인지 말한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 직합의 셋째 관계식과 유한차원 조건, 쌍대의 직합 사상을 보완했다."
 updated: 2026-12-30

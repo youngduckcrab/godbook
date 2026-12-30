@@ -11,13 +11,17 @@ requires: [set, function, inverse-function, field, vector-space-over-a-field, di
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "2.1 Direct sums 와 Lemma 2.1.1, p.5; Proposition 2.2.2 의 증명, p.6"
+    loc: "2.1 Direct sums 와 Lemma 2.1.1, p.5; Proposition 2.2.2 의 증명, p.6; 2.4, Theorem 2.4.1 뒤의 글, p.7; Appendix A. Exact sequences, p.41"
     checked: original
-    note: "출처는 표현 X 와 사상 ι_i : X_i → X, π_i : X → X_i 로서 ι_i π_i 의 합이 항등사상이고 모든 i 에서 π_i ι_i 가 항등사상인 것을 직합이라 하고, 부분표현의 족으로 적은 조건 (2.1.1)이 꼭짓점마다 확인된다고 적는다. 이 항목은 꼭짓점마다의 직합을 정의로 삼는다. 출처의 두 관계식에는 i ≠ j 일 때 π_j ι_i = 0 이라는 것이 없다. 이 조건은 두 관계식에서 따라 나오지 않을 수 있고, 반례 '셋째 관계식을 빼면 직합이 아닐 수 있다'가 그것이다. 그래서 (2)의 (iv)에는 이 조건을 넣었다. Lemma 2.1.1 은 Hom 이 직합으로 나뉜다는 것이고 (4)가 이것을 두 쪽 모두에 쓴 것이다. Proposition 2.2.2 의 증명은 직합 분해에서 상이 X_i 인 멱등원 ε_i 를 얻는다."
+    note: "출처는 표현 X 와 사상 ι_i : X_i → X, π_i : X → X_i 로서 ι_i π_i 의 합이 항등사상이고 모든 i 에서 π_i ι_i 가 항등사상인 것을 직합이라 하고, 부분표현의 족으로 적은 조건 (2.1.1)이 꼭짓점마다 확인된다고 적는다. 이 항목은 꼭짓점마다의 직합을 정의로 삼는다. 출처의 두 관계식에는 i ≠ j 일 때 π_j ι_i = 0 이라는 것이 없다. 이 조건은 두 관계식에서 따라 나오지 않을 수 있고, 반례 '셋째 관계식을 빼면 직합이 아닐 수 있다'가 그것이다. 그래서 (2)의 (iv)에는 이 조건을 넣었다. Lemma 2.1.1 은 Hom 이 직합으로 나뉜다는 것이고 (4)가 이것을 두 쪽 모두에 쓴 것이다. Proposition 2.2.2 의 증명은 직합 분해에서 상이 X_i 인 멱등원 ε_i 를 얻는다. Theorem 2.4.1 뒤의 글은 직기약 표현들의 직합 사이의 사상을 행렬 (φ_ij) 로 적는다. (4)는 조각이 직기약이라는 가정 없이 같은 일을 하고 합성의 식을 더한다. Appendix A 는 단사 쪽에 왼쪽 역이 있는 것과 전사 쪽에 오른쪽 역이 있는 것을 같은 조건으로 적고 이때 완전열이 split exact 라 한다. 이것이 (6)의 (iii)의 처음 두 조건이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 1.36, p.14"
+    loc: "Definition 1.36, p.14; Example 5.8, p.81"
     checked: original
-    note: "두 표현의 직합을 (V_i ⊕ W_i, x_h ⊕ y_h) 로 정의한다. 이 항목은 유한 개의 직합으로 적었다."
+    note: "두 표현의 직합을 (V_i ⊕ W_i, x_h ⊕ y_h) 로 정의한다. 이 항목은 유한 개의 직합으로 적었다. 예시 '화살표 하나의 표현을 나누기'는 Example 5.8 과 같은 분해이다. 출처는 핵의 여공간과 상의 여공간을 잡아 나누고, 이 항목은 기저로 적는다."
+  - ref: carlsson-de-silva-zigzag-persistence
+    loc: "2.1 Zigzag modules, 2.2 Decompositions of zigzag modules, Example 2.1, p.5; Remark, p.6"
+    checked: original
+    note: "출처는 한 줄 퀴버의 표현에 해당하는 지그재그 가군에서, 꼭짓점마다 직합인 두 부분가군으로 직합을 정의하고 이어 바깥 직합도 적는다. Example 2.1 은 항등함수 F → F 에서 (0, F) 꼴의 부분가군이 직합인자가 아니라는 것이고, 반례 '부분표현이 직합인자는 아닐 수 있다'와 같은 예이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 직합의 셋째 관계식과 유한차원 조건, 쌍대의 직합 사상을 보완했다."
 updated: 2026-12-30

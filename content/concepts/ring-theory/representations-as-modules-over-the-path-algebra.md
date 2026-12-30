@@ -13,6 +13,10 @@ sources:
     loc: "Problem 1.33 뒤의 본문, p.14"
     checked: original
     note: "출처는 경로 대수의 표현 V 에서 꼭짓점의 공간을 p_i V 로, 화살표의 사상을 그 화살표가 작용하는 연산자로 정하고, 거꾸로 퀴버의 표현에서 직합 ⊕V_i 위에 p_i 를 사영으로, 경로를 화살표의 사상의 합성으로 작용하게 한다. 두 대응이 서로 역이라는 것은 분명하다고 적고, 동형류 사이의 전단사를 결론으로 적는다. (1)–(3)이 이 내용이다. 이 항목은 동형류의 집합을 말하지 않고 두 동형사상을 적는다. 출처의 기호 p_i 는 이 항목의 ε_i 이다."
+  - ref: krause-quivers-reflection-functors
+    loc: "1.7 Projective and injective representations, p.4"
+    checked: original
+    note: "출처는 경로 대수를 쓰지 않고, 꼭짓점 j 의 공간이 i 에서 j 로 가는 경로를 기저로 하는 표현 P(i) 를 바로 정의한다. 예시 '경로 대수 자신이 주는 표현'의 표현이 이것이다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 거짓이던 직관 문장 하나와 너무 넓던 단원 글의 문장들을 좁혔다."

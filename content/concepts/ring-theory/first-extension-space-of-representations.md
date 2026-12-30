@@ -10,17 +10,17 @@ summary: 두 유한차원 표현 V, W의 꼭짓점마다의 선형사상 묶음�
 requires: [field, quiver, representation-of-a-quiver, subrepresentation-and-quotient-representation, direct-sum-of-quiver-representations, dual-quiver-representation, matrices-and-linear-maps-over-a-field, quotient-module, dual-space, direct-sum-of-left-modules, rank-nullity-over-a-field, dual-map, path-algebra-examples, extensions-of-modules, representations-as-modules-over-the-path-algebra]
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "2.9 Problems, Problem 2.21, Problem 2.23, p.30"
+    loc: "2.9 Problems, Problem 2.21, Problem 2.22 (a), Problem 2.23, p.30"
     checked: original
-    note: "Problem 2.21 은 아무 대수의 표현 W 의 V 에 의한 확대를 블록 삼각행렬로 적고, 대수의 원소마다 선형사상을 정하는 1-코사이클의 공간을 코바운더리의 공간으로 나눈 것을 Ext¹ 로 정하며, 확대의 분류를 문제로 묻는다. 풀이는 없다. 이 항목은 대수의 원소마다가 아니라 화살표마다 선형사상을 정하므로 코사이클의 조건이 없고, 몫만 남는다. 출처의 Ext¹(W, V) 도 여기와 같이 첫째 자리가 몫, 둘째 자리가 부분이다. Problem 2.23 은 비순환 퀴버의 기약표현 사이의 Ext¹ 을 구하라는 문제이고, 이 항목의 (7)은 비순환이 아닌 퀴버의 꼭짓점의 단순표현도 다룬다."
+    note: "Problem 2.21 은 아무 대수의 표현 W 의 V 에 의한 확대를 블록 삼각행렬로 적고, 대수의 원소마다 선형사상을 정하는 1-코사이클의 공간을 코바운더리의 공간으로 나눈 것을 Ext¹ 로 정하며, 확대의 분류를 문제로 묻는다. 세 문제 모두 풀이는 없다. 이 항목은 대수의 원소마다가 아니라 화살표마다 선형사상을 정하므로 코사이클의 조건이 없고, 몫만 남는다. 출처의 Ext¹(W, V) 도 여기와 같이 첫째 자리가 몫, 둘째 자리가 부분이다. Problem 2.21 의 (d)는 W 와 V 가 유한차원 기약표현이면 두 확대의 가운데 표현이 동형인 것과 두 류가 비례하는 것이 같다는 것, Ext¹ 이 0 인 것과 모든 확대가 자명한 것이 같다는 것을 보이라고 한다. 뒤의 것이 (5)에 해당하고, 예시 '화살표 하나의 두 단순표현'과 반례 '가운데 표현이 같아도 동치가 아닐 수 있다'는 앞의 것이 나타나는 경우이다. Problem 2.22 의 (a)는 다항식환의 1차원 표현 사이의 Ext¹ 을 구하라는 문제이고, 변수가 하나이면 예시 '고리 퀴버'에서 두 표현이 1차원인 경우이다. Problem 2.23 은 비순환 퀴버의 기약표현 사이의 Ext¹ 을 구하라는 문제이고, 이 항목의 (7)은 비순환이 아닌 퀴버의 꼭짓점의 단순표현도 다룬다."
   - ref: thomas-coxeter-groups-and-quivers
     loc: "1.1 The Euler-Ringel form, p.2"
     checked: original
     note: "꼭짓점의 단순표현 사이의 Ext¹ 의 차원이 화살표의 개수라고 증명 없이 적는다."
   - ref: krause-quivers-reflection-functors
-    loc: "Appendix A. Exact sequences, p.41"
+    loc: "Lemma 9.2.3 (2), p.30; Appendix A. Exact sequences, p.41"
     checked: original
-    note: "출처는 Ext 를 공간으로 정하지 않고, 모든 확대가 갈라진다는 것을 Ext(Z, X) = 0 이라는 글자로 적는다. 이 항목의 (5)에 의해 두 말은 유한차원 표현에서 같은 뜻이다."
+    note: "출처는 Ext 를 공간으로 정하지 않고, 모든 확대가 갈라진다는 것을 Ext(Z, X) = 0 이라는 글자로 적는다. 이 항목의 (5)에 의해 두 말은 유한차원 표현에서 같은 뜻이다. Lemma 9.2.3 (2)는 고윳값이 다른 두 조르당 블록이 주는 고리 퀴버의 표현 사이에서 이 말이 성립한다는 것이고, 예시 '고리 퀴버'의 끝은 두 블록의 크기가 1 인 경우이다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 무작위 표현의 계산)와 지휘자의 확인을 거침"

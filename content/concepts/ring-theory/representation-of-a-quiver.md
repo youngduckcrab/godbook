@@ -10,13 +10,13 @@ summary: 퀴버의 표현은 꼭짓점마다 벡터공간을, 화살표마다 �
 requires: [set, function, function-composition, number-groups, ring, field, vector-space-over-a-field, basis-over-a-field, dimension-over-a-field, linear-maps-over-a-field, matrix-over-a-ring, matrices-and-linear-maps-over-a-field, matrix-in-bases-over-a-field, invertible-matrix-over-a-field, dual-space, tensor-algebra, direct-sum-of-modules, direct-sum-of-left-modules, modules-vector-spaces-and-abelian-groups, sum-over-a-finite-set-in-an-abelian-group, quiver]
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "1.2 Representations, p.2; 1.3 The category of representations, p.2–3; 1.6 Simple representations, p.3, Lemma 1.6.1, p.4"
+    loc: "1.2 Representations, p.2; 1.3 The category of representations, p.2–3; 1.4 Some special quivers, p.3; 1.6 Simple representations, p.3, Lemma 1.6.1, p.4; 9.3, p.31"
     checked: original
-    note: "표현과 사상, 합성, 항등사상은 1.2, 사상의 덧셈과 스칼라배, 차원벡터는 1.3 의 것이다. 출처는 꼭짓점마다 동형사상인 사상을 동형사상이라 하고, 이 항목도 그렇게 정한 뒤 (2)에서 양쪽 역이 있는 것과 같음을 보인다. S(i) 는 1.6 의 것이고 이 항목의 𝖲_i 이다. Lemma 1.6.1 의 증명은 i 에서 시작하는 모든 화살표가 0 일 때 Hom(S(i), X) 가 X_i 와 동형이라는 것이다. (6)의 (iii)은 0 이 아닌 화살표도 있는 경우까지 적은 것이다. 출처는 표현 전체의 범주를 두지만 이 항목은 범주를 만들지 않고 표현과 사상에 관한 진술만 한다."
+    note: "표현과 사상, 합성, 항등사상은 1.2, 사상의 덧셈과 스칼라배, 차원벡터는 1.3 의 것이다. 출처는 꼭짓점마다 동형사상인 사상을 동형사상이라 하고, 이 항목도 그렇게 정한 뒤 (2)에서 양쪽 역이 있는 것과 같음을 보인다. S(i) 는 1.6 의 것이고 이 항목의 𝖲_i 이다. Lemma 1.6.1 의 증명은 i 에서 시작하는 모든 화살표가 0 일 때 Hom(S(i), X) 가 X_i 와 동형이라는 것이다. (6)의 (iii)은 0 이 아닌 화살표도 있는 경우까지 적은 것이다. 출처는 표현 전체의 범주를 두지만 이 항목은 범주를 만들지 않고 표현과 사상에 관한 진술만 한다. 예시 '고리 퀴버의 표현은 선형변환 하나'는 1.4 에도 있다. 9.3 은 크로네커 퀴버의 표현 R_{p,λ} 를 사영직선의 점 λ 로 매기고, 그 가운데 p = 1 인 것이 두 꼭짓점의 차원이 1 이고 두 사상이 함께 0 은 아닌 표현이다. 크로네커 퀴버의 차원벡터 (1, 1) 을 묻는 확인 질문은 여기에 두 사상이 모두 0 인 표현을 더해 센다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 1.30, p.13; Definition 1.37, p.14"
+    loc: "Definition 1.30, p.13; Definition 1.37, p.14; Problem 5.4 (a)의 Hint, p.80; Example 5.8, p.81"
     checked: original
-    note: "Definition 1.30 은 표현을, Definition 1.37 은 표현 사이의 준동형을 꼭짓점마다의 사상 φ_i 의 묶음으로서 모든 화살표와 맞물리는 것으로 정의한다."
+    note: "Definition 1.30 은 표현을, Definition 1.37 은 표현 사이의 준동형을 꼭짓점마다의 사상 φ_i 의 묶음으로서 모든 화살표와 맞물리는 것으로 정의한다. Problem 5.4 의 힌트는 차원을 정해 둔 표현 전체의 공간에 꼭짓점마다의 일반선형군의 곱이 작용한다고 보고, (5)의 (ii)는 그 작용으로 옮겨지는 것을 행렬의 식으로 적은 것이다. Example 5.8 은 화살표 하나의 표현을 다루고, 차원벡터가 (1, 1) 이며 사상이 동형사상인 표현이 거기에 나온다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 직합의 셋째 관계식과 유한차원 조건, 쌍대의 직합 사상을 보완했다."
 updated: 2026-12-30

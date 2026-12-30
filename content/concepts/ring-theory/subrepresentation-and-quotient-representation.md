@@ -11,9 +11,9 @@ requires: [set, function, field, vector-space-over-a-field, dimension-over-a-fie
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "1.3 The category of representations, p.2–3; 1.6 Simple representations, Lemma 1.6.1, p.3–4"
+    loc: "1.3 The category of representations, p.2–3; 1.6 의 Lemma 1.6.1, p.4; 6.3, p.20–21; Lemma 9.2.2, p.30; Appendix A. Exact sequences, p.40"
     checked: original
-    note: "출처는 부분표현과 사상의 핵을 정의하고 여핵과 상은 같은 방식으로 꼭짓점마다 정한다고 적는다. 여핵이 0 인 것과 전사, 핵이 0 인 것과 단사가 같다는 것도 거기에 있다. 출처의 부분표현의 정의는 이미 표현인 X 가 Y 의 꼭짓점마다의 부분공간이고 화살표의 값이 같다는 것이고, 이 항목은 부분공간의 묶음이 화살표로 닫혀 있다는 것으로 적었다. Lemma 1.6.1 은 X_i 가 0 이 아니고 i 에서 시작하는 모든 화살표가 0 이면 S(i) 가 X 의 부분표현이라는 것이고, (6)의 (i)은 벡터 하나하나에 대한 조건으로 적은 것이다."
+    note: "출처는 부분표현과 사상의 핵을 정의하고 여핵과 상은 같은 방식으로 꼭짓점마다 정한다고 적는다. 여핵이 0 인 것과 전사, 핵이 0 인 것과 단사가 같다는 것도 거기에 있다. 출처의 부분표현의 정의는 이미 표현인 X 가 Y 의 꼭짓점마다의 부분공간이고 화살표의 값이 같다는 것이고, 이 항목은 부분공간의 묶음이 화살표로 닫혀 있다는 것으로 적었다. Lemma 1.6.1 은 X_i 가 0 이 아니고 i 에서 시작하는 모든 화살표가 0 이면 S(i) 가 X 의 부분표현이라는 것이고, (6)의 (i)은 그 화살표들이 V_i 의 부분공간 N 에서만 0 이면 된다는 것으로 적었다. 완전열의 정의는 Appendix A 의 것과 같다. 6.3 은 표현의 길이가 부분표현의 길이와 몫의 길이의 합이고 꼭짓점의 차원의 합과 같다고 적는다. (5)의 (i)은 꼭짓점마다의 차원으로 적은 것이다. Lemma 9.2.2 는 조르당 블록 하나가 주는 고리 퀴버의 표현에서 부분표현이 포함 관계로 한 줄을 이룬다는 것이고, 예시 '고리 퀴버의 부분표현은 불변 부분공간'은 크기가 2 이고 고윳값이 0 인 경우이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "Definition 1.35, p.14"
     checked: original

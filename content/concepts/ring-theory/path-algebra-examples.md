@@ -10,13 +10,13 @@ summary: 화살표가 없는 퀴버의 경로 대수는 체의 직곱이고, 고
 requires: [field, matrices-and-linear-maps-over-a-field, polynomial-ring, direct-product-of-rings, matrix-ring-over-a-ring, invariant-subspace-over-a-field, module-of-a-linear-map, jacobson-radical-examples, quiver, representation-of-a-quiver, subrepresentation-and-quotient-representation, path-algebra, representations-as-modules-over-the-path-algebra]
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "1.4 Some special quivers, p.3"
+    loc: "1.4 Some special quivers, p.3; 9.3 Kronecker quiver representations, p.31, Lemma 9.3.3 의 증명, p.32"
     checked: original
-    note: "출처는 고리 퀴버의 표현이 한 공간의 자기준동형이고 분류가 조르당 블록으로 적힌다는 것, 크로네커 퀴버의 표현이 동시에 켤레를 취하는 것을 빼고 본 선형사상의 쌍이라는 것을 적는다. (2)와 (4)의 표현에 관한 부분이 이것이다. 경로 대수를 구하는 부분은 이 항목이 경로를 세어 계산한 것이다."
+    note: "출처는 고리 퀴버의 표현이 한 공간의 자기준동형이고 분류가 조르당 블록으로 적힌다는 것, 크로네커 퀴버의 표현이 동시에 켤레를 취하는 것을 빼고 본 선형사상의 쌍이라는 것을 적는다. (2)와 (4)의 표현에 관한 부분이 이것이다. 경로 대수를 구하는 부분은 이 항목이 경로를 세어 계산한 것이다. 9.3 은 크로네커 퀴버의 표현 R_{p,λ} 를 사영직선의 점 λ 로 매긴다. 예시 '크로네커 퀴버의 1차원 문제'의 직선들이 p = 1 인 경우의 λ 에 해당한다. Lemma 9.3.3 의 증명은 한 사상이 전단사이면 그것을 항등사상으로 놓을 수 있다고 하고, 크로네커 퀴버에서 한 사상이 동형사상인 경우를 묻는 확인 질문의 답이 같은 방법이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 1.31, p.13"
+    loc: "Example 1.10 의 4, p.8; Definition 1.31, p.13; Problem 1.38 (b), (d), p.14–15; Example 2.14 의 2, p.27"
     checked: original
-    note: "경로 대수의 정의만 여기에서 가져온다."
+    note: "경로 대수의 정의는 Definition 1.31 의 것이다. Example 1.10 의 4 는 자유 대수의 표현이 한 공간 위의 아무 선형사상들의 모임이라는 것이고, 생성원이 둘이면 (5)의 (ii)의 앞부분이다. Problem 1.38 은 낱말의 길이로 등급을 준 자유 대수와 경로의 길이로 등급을 준 경로 대수의 차원의 생성함수를 묻는다. (5)의 (i)에서 센 경로의 개수가 생성원이 둘인 경우의 계수이다. Example 2.14 의 2 는 위삼각행렬의 대수를 다루지만 거기서는 퀴버와 잇지 않는다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 거짓이던 직관 문장 하나와 너무 넓던 단원 글의 문장들을 좁혔다."

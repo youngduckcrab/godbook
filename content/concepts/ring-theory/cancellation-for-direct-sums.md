@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 분해의 유일성을 증명하고, 유한차원 표현의 분류가 직기약 표현의 분류로 줄어든다고 적는다. 이 항목은 그 유일성에서 따라 나오는 것을 직합 중복도의 셈으로 적은 것이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Theorem 2.19, p.29; 2.8 끝의 Exercise, p.29"
+    loc: "Theorem 2.19, p.29; 2.8 끝의 Exercise, p.29; Example 5.8, p.81"
     checked: original
-    note: "Theorem 2.19 는 유한차원 표현의 분해의 유일성이다. Exercise 의 A ⊕ A ≅ M ⊕ M 이고 A ≇ M 인 가군은 유한 길이가 아닐 때 (3)이 성립하지 않을 수 있음을 보여 주는 예이기도 하다."
+    note: "Theorem 2.19 는 유한차원 표현의 분해의 유일성이다. Exercise 의 A ⊕ A ≅ M ⊕ M 이고 A ≇ M 인 가군은 유한 길이가 아닐 때 (3)이 성립하지 않을 수 있음을 보여 주는 예이기도 하다. 예시 '화살표 하나의 표현의 직합인자'가 쓰는 세 가지 직기약 표현은 Example 5.8 에 있다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 작은 행렬의 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

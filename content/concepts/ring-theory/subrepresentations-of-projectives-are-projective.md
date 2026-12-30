@@ -10,13 +10,13 @@ summary: 유한차원 표현이 사영표현인 것은 그 표현을 첫째 자�
 requires: [field, quiver, representation-of-a-quiver, subrepresentation-and-quotient-representation, direct-sum-of-quiver-representations, path-in-a-quiver, projective-representations-of-a-quiver, injective-representations-of-a-quiver, first-extension-space-of-representations, sum-over-a-finite-set-in-an-abelian-group, indecomposable-module, six-term-exact-sequence-of-ext, strong-induction, simple-representations-of-a-quiver, dual-quiver-representation, euler-form-as-hom-minus-ext]
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "7.1 Irreducible morphisms between indecomposable projectives, Lemma 7.1.1, p.21; 7.4 Reflection functors and exact sequences, Lemma 7.4.2 의 식 (7.4.1), p.25"
+    loc: "Lemma 4.4.1 (2), p.15–16, Lemma 4.4.2 (1), p.16; 7.1 Irreducible morphisms between indecomposable projectives, Lemma 7.1.1, p.21; 7.4 Reflection functors and exact sequences, Lemma 7.4.2 의 식 (7.4.1), p.25"
     checked: original
-    note: "화살표를 뒤에 이어 붙이는 사상 P(j) → P(i) 와 그것이 단사라는 것, 상을 모두 모으면 하나뿐인 극대 부분표현이 된다는 것, S(i) 로 끝나는 완전열 (7.4.1) 이 있다. (4)의 (i)이 이 완전열이다. 이 항목은 단사표현의 완전열을 쌍대로 얻고, 사영표현의 부분표현에 관한 문장은 Ext¹ 의 여섯 항 완전열에서 얻는다."
+    note: "화살표 α : i → j 를 먼저 지나게 하여 j 에서 시작하는 경로를 i 에서 시작하는 경로로 바꾸는 사상 P(j) → P(i) 와 그것이 단사라는 것, 상을 모두 모으면 하나뿐인 극대 부분표현이 된다는 것, S(i) 로 끝나는 완전열 (7.4.1) 이 있다. (4)의 (i)이 이 완전열이다. 이 항목은 단사표현의 완전열을 쌍대로 얻고, 사영표현의 부분표현에 관한 문장은 Ext¹ 의 여섯 항 완전열에서 얻는다. Lemma 4.4.1 의 (2)의 증명은 단위벡터 e_i 를 P(i) 의 차원벡터에서 i 에서 나가는 화살표의 끝점의 P 의 차원벡터를 모두 뺀 것으로, 또 I(i) 에 대해서도 같은 꼴로 적는다. 이것은 (4)의 (i)과 (ii)의 완전열을 차원벡터로 읽은 식이다. Lemma 4.4.2 의 (1)은 (6)의 (i)과 같은 식이고 단위벡터마다 확인하면 된다고 적는다. 이 항목은 Hom 과 Ext¹ 의 차원으로 얻는다."
   - ref: etingof-introduction-to-representation-theory
     loc: "7.1 Projective modules, Theorem 7.1, p.106; Problem 5.41 (a), p.97"
     checked: original
-    note: "Theorem 7.1 은 아무 대수에서 사영 가군의 네 조건이 같음을 보인다. 이 항목의 (1)은 유한차원 표현끼리만 견준 것이고 Ext¹ 의 조건을 더한다. Problem 5.41 (a)는 나가는 화살표가 없는 꼭짓점의 1차원 표현을 첫째 자리에, 들어오는 화살표가 없는 꼭짓점의 것을 둘째 자리에 둔 Ext¹ 이 0 임을 보이라는 문제이다."
+    note: "Theorem 7.1 은 아무 대수에서 사영 가군의 네 조건이 같음을 보인다. 이 항목의 (1)은 유한차원 표현끼리만 견준 것이고 Ext¹ 의 조건을 더한다. Problem 5.41 (a)는 딘킨 퀴버에서, 나가는 화살표가 없는 꼭짓점의 1차원 표현을 첫째 자리에, 들어오는 화살표가 없는 꼭짓점의 것을 둘째 자리에 둔 Ext¹ 이 0 임을 보이라는 문제이다."
 proof: full
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 무작위 표현의 계산)와 지휘자의 확인을 거침"
