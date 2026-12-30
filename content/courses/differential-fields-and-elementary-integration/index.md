@@ -8,7 +8,6 @@ track: 대수
 requires: [abstract-algebra, polynomials-fields-and-galois, ring-theory-2, groebner-bases, commutative-algebra-intro, plane-algebraic-curves, model-theory-intro, complex-linear-algebra, representation-theory-of-finite-groups, ordinary-differential-equations, linear-algebra-4, primality-and-factoring, field-theory-2, complex-numbers, differential-geometry-of-surfaces, analysis-intro, riemann-integral, language-of-math, topology-intro, series-and-power-series, complex-analysis, complex-analysis-2, complex-analysis-3, modules-over-euclidean-domains, number-theory-intro, modules-2, matrix-groups-and-lie-algebras, group-actions-and-sylow]
 status: in-progress
 planned_units:
-  - 초등적분에 관한 리우빌 정리
   - 초등함수로 적분되지 않는 함수
   - 제곱근이 든 적분
   - 리우빌 해와 에어리 방정식
