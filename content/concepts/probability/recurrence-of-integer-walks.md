@@ -13,15 +13,19 @@ sources:
   - ref: moshayedi-lectures-on-probability-theory
     loc: "5장 3절, Example 3.4 (p.134), Theorem 3.11 (p.136–137), Example 3.12 (p.137)"
     checked: original
-    note: "Theorem 3.11 은 걸음이 서로 독립이고 분포가 같으며 평균 m 이 있는 정수 위의 걷기가 m ≠ 0 이면 되돌아오지 않고 m = 0 이면 되돌아온다는 것을 큰 수의 법칙으로 증명한다. (2)의 판정은 걸음이 1 이거나 −1 인 경우이고 m = 2a − 1 이다. 이 항목은 닿을 확률을 이차방정식으로 직접 구해 같은 결론과 확률의 값을 함께 얻는다. Example 3.4 는 좌표마다 한꺼번에 한 칸씩 움직이는 걷기를 다루는데 (5)의 격자의 걷기와는 다른 걷기이고, 시각 2k 에 원점에 있을 확률이 (1/(πk)) 의 d/2 제곱처럼 줄어든다는 식에서 d ≥ 2 이면 되돌아오지 않는다고 적는다. 그 식으로는 d = 2 일 때 합이 무한하므로 d ≥ 3 이라야 맞는다. 예시 '두 칸씩 가는 걷기' 는 Example 3.12 의 것이다."
+    note: "Theorem 3.11 은 걸음이 서로 독립이고 분포가 같으며 평균 m 이 있는 정수 위의 걷기가 m ≠ 0 이면 되돌아오지 않고 m = 0 이면 되돌아온다는 것을 큰 수의 법칙으로 증명한다. (2)의 판정은 걸음이 1 이거나 −1 인 경우이고 m = 2a − 1 이다. 이 항목은 닿을 확률을 이차방정식으로 직접 구해 같은 결론과 확률의 값을 함께 얻는다. Example 3.4 는 좌표마다 한꺼번에 한 칸씩 움직이는 걷기를 다루는데 (5)의 격자의 걷기와는 다른 걷기이고, 시각 2k 에 원점에 있을 확률이 (1/(πk)) 의 d/2 제곱처럼 줄어든다는 식에서 d ≥ 2 이면 되돌아오지 않는다고 적는다. 그 식의 합은 d = 2 이면 발산하고 d ≥ 3 이면 수렴한다. 예시 '두 칸씩 가는 걷기' 는 Example 3.12 의 것이다."
   - ref: zitkovic-introduction-to-stochastic-processes
-    loc: "source/06-Classification.Rmd:828–852 (Random walks)"
+    loc: "source/06-Classification.Rmd:828–854 (Random walks)"
     checked: original
     note: "출처는 0 < p < 1 인 걷기의 모든 상태가 한 류이고 p ≠ 1/2 이면 되돌아오지 않으며 p = 1/2 이면 되돌아오지만 기다리는 시간의 평균이 무한하다고, 앞 장의 결과를 가리키며 설명한다. (2)와 (3)이다."
   - ref: berglund-processus-aleatoires
-    loc: "2.3절, Corollaire 2.3.4 (p.39–40)"
+    loc: "2.3절, Corollaire 2.3.4 (p.39–40); 2.4절, Théorème 2.4.6 (p.44); 2.6절, Exercice 2.1 (p.47)"
     checked: original
-    note: "Z^d 위의 대칭인 걷기가 d = 1, 2 이면 되돌아오고 d ≥ 3 이면 되돌아오지 않는다는 것이다. 출처는 원점에 있을 확률을 어림해 급수로 판정하고, 이 항목의 (5)는 앞의 강의에서 증명한 폴리아 정리를 옮긴다."
+    note: "Z^d 위의 대칭인 걷기가 d = 1, 2 이면 되돌아오고 d ≥ 3 이면 되돌아오지 않는다는 것이다. 출처는 원점에 있을 확률을 어림해 급수로 판정하고, 이 항목의 (5)는 앞의 강의에서 증명한 폴리아 정리를 옮긴다. Théorème 2.4.6 은 d = 1, 2 인 대칭 걷기가 영으로 되돌아온다는 것이고, Exercice 2.1 은 d = 1 에서 i ≠ 0 인 점에 처음 닿는 시각의 분포를 구해 그 기댓값이 무한함을 끌어내게 한다. d = 1 인 경우가 (3)과 대응한다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "12.1절 Random Walks in Euclidean Space, Example 12.1 (pp.475–476), Example 12.2 (pp.476–478)"
+    checked: original
+    note: "Example 12.1 은 정수 위의 공정한 걷기가 원점으로 돌아올 확률이 1 이라는 것을 처음 돌아오는 시각의 생성함수로 구한다. (2)에서 a = 1/2 인 경우이다. Example 12.2 는 같은 물음을 여러 차원의 걷기로 넓혀 평면에서는 1, 공간에서는 1 보다 작다는 것을 말한다. (5)와 대응한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

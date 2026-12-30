@@ -17,7 +17,7 @@ sources:
   - ref: grinstead-snell-introduction-to-probability
     loc: "6.3절, Example 6.29 (pp.275–277)"
     checked: original
-    note: "식 N = λT 를 'Little’s law for queues'라 부르고 증명은 다른 책을 가리킨다('We will not prove it here'). 줄의 길이의 평균에서 이 식으로 M/M/1 의 머문 시간의 평균을 구한다."
+    note: "식 N = λT 를 'Little’s law for queues'라 부르고 증명은 다른 책을 가리킨다('We will not prove it here'). 그 앞에서는 손님이 들어올 때 앞에 N 명이 있고 나갈 때 뒤에 λT 명이 있을 것이라는 어림으로 식을 설명한다. 줄의 길이의 평균에서 이 식으로 M/M/1 의 머문 시간의 평균을 구한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

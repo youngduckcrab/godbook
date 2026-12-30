@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 n세대의 i번째 구성원의 자손의 수를 X_{n,i} 로 두고 Z_0 = 1, Z_{n+1} = X_{n,1} + ⋯ + X_{n,Z_n} 으로 정한다. 이 항목은 자손 분포의 거듭 합성곱을 전이확률로 하는 연쇄로 정하고, 출처의 식으로 정한 열이 그 연쇄라는 것을 (3)으로 증명한다."
   - ref: abraham-delmas-galton-watson-trees
-    loc: "2장 머리, 식 (1) (p.3), 2.2.1절 Definition 2.2 (p.6)"
+    loc: "2장 머리, 식 (1) (p.3), 2.2.1절 Definition 2.2 (p.6), 2.2.2절의 특별한 경우 (p.6)"
     checked: original
-    note: "식 (1)이 (3)의 꼴이고, Definition 2.2 의 'branching property' 는 첫 자손들에서 시작하는 가지들이 서로 독립이고 처음 나무와 같은 분포라는 나무의 성질이다. (4)는 나무를 쓰지 않고 세대의 크기의 분포에 대해 말한 것이다."
+    note: "식 (1)이 (3)의 꼴이고, Definition 2.2 의 'branching property' 는 첫 자손들에서 시작하는 가지들이 서로 독립이고 처음 나무와 같은 분포라는 나무의 성질이다. (4)는 나무를 쓰지 않고 세대의 크기의 분포에 대해 말한 것이다. 2.2.2절은 p(0) = 0, p(0) = 1, p(1) = 1, p(0) + p(1) = 1 인 경우를 나무의 말로 나누어 적는다. (6)은 이런 특별한 자손 분포를 세대의 크기의 말로 적은 것이다."
   - ref: grinstead-snell-introduction-to-probability
     loc: "10.2절, 'Problem of Extinction' 과 Example 10.8 (p.378)"
     checked: original

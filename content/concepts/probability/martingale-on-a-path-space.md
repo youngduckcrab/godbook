@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 늘어나는 시그마대수의 열과 조건부 기댓값으로 마팅게일(Definition 1.3)과 하방·상방 마팅게일(Definition 2.1)을 정한다. 이 항목은 시각 n 까지의 좌표만 역사로 쓰고, 조건부 기댓값 대신 [u] 위의 기댓값을 비교한다. (4)는 Corollary 2.5 에 해당한다. 출처는 Proposition 2.4 의 볼록함수에서 끌어내고, 이 항목은 양의 부분을 직접 견주고 절댓값과 제곱은 유한 시각의 결과를 옮긴다. (7)의 합은 Example 1.4 를 평균이 0 이 아닌 경우로 고친 것이다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "6.7절, Definition 6.7.1 (p.93), Example 6.7.3 (p.94), Theorem 6.7.5 의 증명 (p.95–96)"
+    loc: "2.4절 Example 2.4.7 (p.33), 6.7절, Definition 6.7.1 (p.93), Example 6.7.3 (p.94), Theorem 6.7.5 의 증명 (p.95–96)"
     checked: original
-    note: "Example 6.7.3 은 Pψ = ψ 이면 ψ(X_n) 이 마팅게일이라는 것이고, (6)은 이것을 시각마다 다른 함수와 부등식까지 넓힌 것이다. (5)의 등식은 Theorem 6.7.5 의 증명 안에서 쓰인다."
+    note: "Example 6.7.3 은 Pψ = ψ 이면 ψ(X_n) 이 마팅게일이라는 것이고, (6)은 이것을 시각마다 다른 함수와 부등식까지 넓힌 것이다. (5)의 등식은 Theorem 6.7.5 의 증명 안에서 쓰인다. 예시 '두 배씩 거는 내기'는 Example 2.4.7 의 X_{n+1} = 2B_{n+1}X_n 과 같은 대상이다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "6.1절, Example 6.15 (p.241), Example 6.16 (p.241–242)"
+    checked: original
+    note: "출처는 다음 판 뒤의 조건부 기댓값이 지금 가진 돈과 같은 내기를 공정하다고 하고 martingale 이라고도 부른다. 예시 '공정한 걷기와 그 제곱'의 걷기와, 반례 '확률을 바꾸면 달라지는 성질'에서 앞면의 확률이 1/2 보다 작은 경우가 Example 6.15 에 있다. Example 6.16 은 사고파는 규칙을 정해 두어도 기댓값이 유리해지지 않는다는 이야기이고, (3)의 (ii)와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

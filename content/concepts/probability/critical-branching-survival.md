@@ -13,9 +13,9 @@ sources:
   - ref: grinstead-snell-introduction-to-probability
     loc: "10.2절, Exercise 8 (p.393)"
     checked: original
-    note: "자손의 수가 j 일 확률이 1/2^{j+1} 인 경우에 n번째 세대의 분포, 정확히 n번째에 멸종할 확률 1/n(n+1), 멸종까지의 평균이 무한함을 묻는 문제이다. 예시 '등비수열로 줄어드는 자손 분포'가 이 경우이고, (4)는 분산이 유한한 경우로 넓힌 것이다. (1)–(4)의 일반적인 증명은 이 항목에서 썼다."
+    note: "자손의 수가 j 일 확률이 1/2^{j+1} 인 경우에 n번째 세대의 분포, 정확히 n번째에 멸종할 확률 1/n(n+1), 멸종까지의 평균이 무한함을 묻는 문제이다. 예시 '등비수열로 줄어드는 자손 분포'가 이 경우이고, 정확히 n번째에 멸종할 확률도 이 예시의 끝에 있다. 출처의 문제는 이 분포 하나를 다루고, 이 항목은 분산이 유한한 임계의 자손 분포를 다룬다."
   - ref: abraham-delmas-galton-watson-trees
-    loc: "2.2.2절, 임계의 정의와 Corollary 2.5 (p.6–7)"
+    loc: "2.2.1절 끝의 임계의 정의 (p.6), 2.2.2절 Corollary 2.5 (p.7)"
     checked: original
     note: "평균이 1 인 자손 분포를 critical 이라 부르고, p(1) < 1 이면 거의 확실히 멸종한다고 적는다. 이 항목이 쓰는 이름과 출발점이다."
 status: reviewed

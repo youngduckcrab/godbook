@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 0 이상인 정수 위에서 확률 p 로 한 칸 올라가고 확률 q 로 원점으로 돌아가는 연쇄의 전이행렬을 적는다. (4)는 올라갈 확률이 지금 상태에 따라 달라도 되게 한 것이다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "5장 1절, Example 1.7 (p.129)"
+    loc: "5장 1절, Example 1.7, 1.8, 1.9 (p.129)"
     checked: original
-    note: "출처 Example 1.7 은 서로 독립이고 분포가 μ 로 같은 확률변수의 열이 전이행렬 Q(x, y) = μ(y) 의 마르코프 연쇄라는 것이다. (2)가 이것이다."
+    note: "출처 Example 1.7 은 서로 독립이고 분포가 μ 로 같은 확률변수의 열이 전이행렬 Q(x, y) = μ(y) 의 마르코프 연쇄라는 것이다. (2)가 이것이다. Example 1.8 은 ℤ^d 에서 서로 독립이고 분포가 같은 걸음을 더한 연쇄이고, d = 1 이고 걸음이 ±1 이면 (3)이다. Example 1.9 는 이웃한 꼭짓점을 같은 확률로 고르는 그래프 위의 걷기이고, (5)에서 변의 전도도가 모두 1 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

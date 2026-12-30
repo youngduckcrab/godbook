@@ -11,9 +11,9 @@ requires: [path-space-over-countable-times, expectation-on-a-path-space, events-
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 4절, 첫 문단의 셈 (p.108), Theorem 4.3, Corollary 4.4 (p.109), Example 4.5 (p.110)"
+    loc: "2장 7.2절, Proposition 7.10 (p.52–53), 4장 4절, 첫 문단의 셈 (p.108), Theorem 4.3, Corollary 4.4 (p.109), Example 4.5 (p.110)"
     checked: original
-    note: "Theorem 4.3 은 절댓값의 평균이 유계인 하방 마팅게일의 거의 확실한 수렴이고, 4절 첫 문단에 이 조건이 양의 부분의 평균이 유계라는 것과 같다는 셈이 있다. Corollary 4.4 는 0 이상인 상방 마팅게일의 경우이다. (1)과 (2)가 각각 이것에 해당한다. 출처는 상향 교차 부등식에서 극한이 확장된 실수로 있다는 것을 얻고 파투의 보조정리로 유한함을 보인다. 이 항목은 경로가 ±∞ 로 발산하는 사건의 확률을 유한한 시각의 확률로 눌러 따로 0 임을 보인다. Corollary 4.4 의 증명에는 평균에서도(L¹) 수렴한다고 적혀 있으나, 바로 뒤의 Example 4.5 가 그렇지 않은 예이다. 예시의 1 에서 출발해 0 에서 멈추는 걷기가 이 Example 4.5 이다."
+    note: "Theorem 4.3 은 절댓값의 평균이 유계인 하방 마팅게일의 거의 확실한 수렴이고, 4절 첫 문단에 이 조건이 양의 부분의 평균이 유계라는 것과 같다는 셈이 있다. Corollary 4.4 는 0 이상인 상방 마팅게일의 경우이다. (1)과 (2)가 각각 이것에 해당한다. 출처는 상향 교차 부등식에서 극한이 확장된 실수로 있다는 것을 얻고 파투의 보조정리로 유한함을 보인다. 이 항목은 경로가 ±∞ 로 발산하는 사건의 확률을 유한한 시각의 확률로 눌러 따로 0 임을 보인다. Corollary 4.4 의 진술은 거의 확실한 수렴만 말하고, 그 증명에는 평균에서도(L¹) 수렴한다고 인쇄되어 있다. 바로 뒤의 Example 4.5 는 0 이상인 마팅게일이 평균에서는 수렴하지 않는 예이다. 예시 '0 에 닿으면 멈추는 걷기'가 이 Example 4.5 이다. Proposition 7.10 은 공정한 걷기의 상한이 ∞, 하한이 −∞ 라는 것이고, 반례 '수렴하지 않는 마팅게일'과 같은 대상이다."
   - ref: mathlib4-martingales-and-concentration
     loc: "Convergence.lean:182, Convergence.lean:189, Convergence.lean:207"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "Doob_Convergence.thy:16"
     checked: original
     note: "양의 부분의 평균이 유계인 하방 마팅게일이 거의 확실히 적분가능한 극한으로 수렴한다는 형식화된 진술이다."
+  - ref: lorig-applied-probability-and-stochastic-processes
+    loc: "2.4절 Example 2.4.6 (p.32–33), Example 2.4.7 (p.33), 6.7절 Example 6.7.6 (p.97)"
+    checked: original
+    note: "Example 6.7.6 은 값이 0 과 N 사이인 마팅게일이 0 이나 N 에서 끝나고 N 에서 끝날 확률이 처음 값을 N 으로 나눈 것이라는 것이다. 예시 '두 벽 사이에서 끝나는 내기'와 같은 발상이고, 이 예시의 걷기는 Example 2.4.6 의 걷기이다. 둘째 확인 질문의 두 배가 되거나 0 이 되는 마팅게일은 Example 2.4.7 의 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

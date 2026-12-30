@@ -11,9 +11,9 @@ requires: [discrete-probability-space, expectation, linearity-of-expectation, ma
 proof: full
 sources:
   - ref: mathlib4-martingales-and-concentration
-    loc: "SubGaussian.lean:924"
+    loc: "SubGaussian.lean:905, SubGaussian.lean:924"
     checked: original
-    note: "정리 measure_sum_ge_le_of_hasCondSubgaussianMGF 는 증분의 지수의 조건부 평균이 정규분포의 것으로 눌린다는 가정에서 합의 한쪽 꼬리를 어림한다. 증분이 유계이면 이 가정이 성립하므로 (2)의 첫 부등식은 그 특수한 경우이다. 이 항목의 증명은 유계인 증분에서 바로 시작하며 이 사이트에서 적었다. 최댓값의 부등식은 선택적 멈춤 정리의 멈춘 과정으로 얻는다."
+    note: "정리 measure_sum_ge_le_of_hasCondSubgaussianMGF 는 증분의 지수의 조건부 평균이 정규분포의 것으로 눌린다는 가정에서 합의 한쪽 꼬리를 어림한다. 증분이 유계이면 이 가정이 성립하므로 (2)의 첫 부등식은 그 특수한 경우이다. 출처는 905행의 보조정리로 합의 지수의 평균을 어림한 뒤 꼬리로 옮긴다. 이 항목은 유계인 증분에서 바로 시작한다. 최댓값의 부등식은 선택적 멈춤 정리의 멈춘 과정으로 얻는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -18,6 +18,10 @@ sources:
     loc: "11.3절 Ergodic Markov Chains, Theorem 11.12 (Law of Large Numbers for Ergodic Markov Chains) (p.439)"
     checked: original
     note: "출처는 유한 에르고딕 연쇄에서 머문 비율이 w_j 에서 ε 넘게 벗어날 확률이 0 으로 간다는 약한 꼴을 증명 없이 적는다. (1)은 거의 확실한 수렴이고 상태의 수에 조건이 없다."
+  - ref: berglund-processus-aleatoires
+    loc: "1.4절, Théorème 1.4.13 (p.20–21)"
+    checked: original
+    note: "출처는 상태가 유한 개인 기약 연쇄에서 어떤 처음 분포에서든 머문 횟수의 평균의 기댓값이 π_j 로 수렴한다는 것을 행렬 계산으로 증명한다. (1)은 기댓값이 아니라 거의 확실한 수렴이다. 이 정리는 주기에 조건을 두지 않으며, 예시 '번갈아 가는 두 상태의 시간 평균'도 그 범위에 든다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

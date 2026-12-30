@@ -11,17 +11,17 @@ requires: [arrival-times-of-a-poisson-process, poisson-process, path-space-over-
 proof: full
 sources:
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "5.1절 The Poisson process, Definition 5.1.4 (p.67), Theorem 5.1.5 (p.67), 그 뒤의 memorylessness property (p.68)"
+    loc: "5.1절 The Poisson process, Definition 5.1.4 (p.67), Theorem 5.1.5 (p.67), 그 뒤의 memoryless property (p.68)"
     checked: original
     note: "Definition 5.1.4 가 이웃한 도착 시각의 차를 도착 간격으로 정한다. Theorem 5.1.5 는 간격이 독립인 지수분포라고 놓고 횟수의 분포를 구하며, 뒤이어 지수분포의 무기억성을 적는다. (5)는 거꾸로 포아송 과정에서 출발해 간격의 분포를 구한다. 지수분포는 밀도가 아니라 꼬리의 확률로 정한다."
   - ref: berglund-processus-aleatoires
-    loc: "5.2절 Construction par les temps d'attente, Théorème 5.2.1과 그 증명 (p.79)"
+    loc: "5.2절 Construction par les temps d'attente, Théorème 5.2.1과 그 증명 (p.79), 식 (5.2.7) (pp.79–80)"
     checked: original
-    note: "Théorème 5.2.1 이 (5)의 정리이다. 출처는 도착 시각들이 서로 떨어진 짧은 구간에 하나씩 들 확률을 구해 결합밀도를 얻고 변수를 바꾼다. 이 항목은 밀도를 쓰지 않고, 폭 2^{-m} 인 칸 가운데 도착이 있는 칸 사이의 간격이 독립인 기하분포를 따른다는 것에서 극한으로 얻는다."
+    note: "Théorème 5.2.1 이 (5)의 정리이다. 출처는 도착 시각들이 서로 만나지 않는 구간에 하나씩 들 확률을 구해 결합밀도를 얻고 변수를 바꾼다. 이 항목은 밀도를 쓰지 않고, 폭 2^{-m} 인 칸 가운데 도착이 있는 칸 사이의 간격이 독립인 기하분포를 따른다는 것에서 극한으로 얻는다. (5.2.7)은 지수분포의 무기억성이다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "5.2절, 지수밀도와 무기억성 (pp.205–206)"
+    loc: "5.2절, 지수밀도와 무기억성 (pp.205–207); 4.2절, Example 4.20 (pp.163–164)"
     checked: original
-    note: "지수밀도를 정하고 지수밀도와 기하분포가 무기억성을 함께 갖는다는 것을 적는다."
+    note: "지수밀도를 정하고 지수밀도와 기하분포가 무기억성을 함께 갖는다는 것을 적는다. Example 4.20 은 방사성 물질의 방출을 기다리는 시간으로 무기억성을 셈한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

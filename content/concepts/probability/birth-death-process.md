@@ -11,13 +11,13 @@ requires: [stationary-distribution-in-continuous-time, uniformized-transition-se
 proof: full
 sources:
   - ref: berglund-processus-aleatoires
-    loc: "6.3절, Exemple 6.3.8 (p.91), 7.2절, Exemple 7.2.2 (pp.99–100), Exemple 7.2.3 (pp.100–101)"
+    loc: "6.3절, Exemple 6.3.8 (p.91), 7.2절, Exemple 7.2.2 (pp.99–100), Exemple 7.2.3 (pp.100–101), 7.4절, Exercice 7.2 (p.105)"
     checked: original
-    note: "Exemple 6.3.8 은 상태가 0 부터 N 까지인 출생–사망 과정의 정상분포를 상세 균형으로 구한다((5)). Exemple 7.2.2 와 7.2.3 이 (6)의 두 대기행렬이고, 바쁜 창구의 수의 평균이 λ/μ 인 것은 (7.2.14)–(7.2.16)이다. 출처는 λ/μ 가 s 이상일 때 정상분포가 없다고 적고, 되돌아오는지는 말하지 않는다."
+    note: "Exemple 6.3.8 은 상태가 0 부터 N 까지인 출생–사망 과정의 정상분포를 상세 균형으로 구한다((5)). Exemple 7.2.2 와 7.2.3 이 (6)의 두 대기행렬이고, 바쁜 창구의 수의 평균이 λ/μ 인 것은 (7.2.14)–(7.2.16)이다. 출처는 λ/μ 가 s 이상일 때 정상분포가 없다고 적고, 이 예들에서 되돌아오는지는 말하지 않는다. 예시 '의자가 둘인 이발소'는 Exercice 7.2 의 미용실과 비율과 자리의 수가 같다."
   - ref: lorig-applied-probability-and-stochastic-processes
     loc: "5.2절, Example 5.2.9 (p.74)"
     checked: original
-    note: "0 이상의 정수 위의 출생–사망 과정에서 균형 방정식을 차례로 풀어 (2)의 정상분포와 그것이 있을 조건을 적는다. (3)의 되돌아옴의 판정은 이 예에서 다루지 않는다."
+    note: "0 이상의 정수 위의 출생–사망 과정에서 (2)의 정상분포와 그것이 있을 조건을 적고, 균형 방정식에 바로 넣어 확인할 수 있다고 말한다. (3)의 되돌아옴의 판정은 이 예에서 다루지 않는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

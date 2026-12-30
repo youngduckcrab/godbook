@@ -11,13 +11,13 @@ requires: [galton-watson-process, generating-function-of-a-generation, markov-ch
 proof: full
 sources:
   - ref: abraham-delmas-galton-watson-trees
-    loc: "2.2.2절, 멸종 사건과 특별한 경우, Remark 2.4 (p.6), Corollary 2.5 앞의 계산 (p.7)"
+    loc: "2.2.2절, 멸종 사건과 특별한 경우, Remark 2.4 (p.6), Corollary 2.5 앞의 계산, Lemma 2.6 (p.7)"
     checked: original
-    note: "출처는 나무의 분기 성질로 멸종 확률이 g(r) = r 의 [0, 1] 안의 해임을 보이고, Remark 2.4 에서 q = 0 인 것이 p(0) = 0 일 때뿐임을 적는다. 이 항목은 n세대까지 빌 확률 f_n(0) 의 극한으로 가장 작은 해임을 증명한다."
+    note: "출처는 나무의 분기 성질로 멸종 확률이 g(r) = r 의 [0, 1] 안의 해임을 보이고, Remark 2.4 에서 q = 0 인 것이 p(0) = 0 일 때뿐임을 적는다. Lemma 2.6 은 평균이 1 보다 큰 경우에 멸종 확률이 가장 작은 해 q 라는 것을, 멸종을 조건으로 한 나무의 분포로 증명한다. 이 항목은 n세대까지 빌 확률 f_n(0) 의 극한으로 가장 작은 해임을 증명한다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "10.2절, 식 (10.1)–(10.3) (p.379), Theorem 10.2 (p.380), 이차식의 계산 (p.381)"
+    loc: "10.2절, 식 (10.1)–(10.3) (p.379), Theorem 10.2 (p.380), 이차식의 계산 (p.381), Example 10.8 (p.378), Example 10.11 (p.384–385), Exercise 1 (p.392)"
     checked: original
-    note: "출처는 n세대까지 죽어 없어질 확률 d_n 이 늘어나 극한 d 를 갖고 d = h(d) 라고 한 뒤, 그 극한이 가장 작은 해임을 그래프로 설명한다. 예시 '자손이 두 명을 넘지 않는 집안'의 두 해 1 과 p_0/p_2 는 출처 p.381 의 계산이다."
+    note: "출처는 n세대까지 죽어 없어질 확률 d_n 이 늘어나 극한 d 를 갖고 d = h(d) 라고 한 뒤, 그 극한이 가장 작은 해임을 그래프로 설명한다. 예시 '자손이 두 명을 넘지 않는 집안'의 두 해 1 과 p_0/p_2 는 출처 p.381 의 계산이다. 출처는 p.379 에서 왓슨이 1 을 유일한 해로 여긴 것이 잘못이었다고 설명하고, 반례 '$f(s) = s$를 풀기만 하면 되는 것은 아니다'의 둘째 분포가 그런 경우이다. 이 반례의 첫 분포 1/2, 1/4, 1/4 은 Example 10.8 과 Exercise 1 (a)의 분포이다. Exercise 1 의 (d)와 (e)는 예시 '등비수열로 줄어드는 자손 분포'에서 r = 1/2, r = 2/3 인 경우이고, Example 10.11 은 이보다 넓은 기하급수 꼴의 분포를 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

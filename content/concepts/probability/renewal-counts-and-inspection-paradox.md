@@ -11,9 +11,9 @@ requires: [integer-renewal-theorem, independent-coordinates-and-transfer, almost
 proof: full
 sources:
   - ref: berglund-processus-aleatoires
-    loc: "7.3절, Théorème 7.3.2 (p.103)"
+    loc: "7.3절, Théorème 7.3.2 (p.103); 5.3절의 5번 (pp.80–81); 5.4절, Exercice 5.6 (p.82)"
     checked: original
-    note: "출처는 간격의 평균이 1/µ 인 갱신 과정에서 세는 함수 N_t 에 대해 거의 확실히 N_t/t → µ 이고 E(N_t)/t → µ 라는 것을 적고 큰 수의 강법칙에서 나온다고만 말한다. (1)은 간격이 자연수인 경우를 평균이 무한할 때까지 넣어 증명한 것이다. 출처의 µ 는 이 항목의 1/μ 이다."
+    note: "출처는 간격의 평균이 1/µ 인 갱신 과정에서 세는 함수 N_t 에 대해 거의 확실히 N_t/t → µ 이고 E(N_t)/t → µ 라는 것을 적고 큰 수의 강법칙에서 나온다고만 말한다. (1)은 간격이 자연수인 경우를 평균이 무한할 때까지 넣어 증명한 것이다. 출처의 µ 는 이 항목의 1/μ 이다. 5.3절의 5번은 수명이 우연인 기계를 갈아 끼우는 시각을 갱신 과정의 예로 들며, 예시 '부품을 언제 갈까'와 소재가 같다. Exercice 5.6 (Le paradoxe de l'autobus)은 버스가 포아송 과정으로 올 때 다음 버스를 기다리는 시간의 평균을 버스 사이의 평균과 견주게 하는 문제이고, 예시 '기억이 없는 버스'와 같은 현상이다."
   - ref: grinstead-snell-introduction-to-probability
     loc: "4.2절 Continuous Conditional Probability, bus paradox (p.164)"
     checked: original

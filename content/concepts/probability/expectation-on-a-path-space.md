@@ -11,9 +11,13 @@ requires: [path-space-over-countable-times, integral-on-a-set-algebra, simple-fu
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "2장 1절 General definitions, Remark 1.4 (p.26)"
+    loc: "2장 1절 General definitions, Definition 1.3, Remark 1.4 (p.26)"
     checked: original
     note: "출처는 확률공간 위의 기댓값을 확률측도에 대한 적분으로 정하고, 값이 가산 개인 확률변수의 기댓값이 값과 그 값을 가질 확률의 곱의 합이라는 것을 적는다. (1)은 유한한 시각의 상태만으로 정해지는 함수에서 그것에 해당한다. 이 항목의 적분은 집합대수 위의 급수 표현으로 정한 것이고, (5)는 함수마다 급수 표현을 따로 고르지 않으려고 표현들을 하나의 족으로 다루는 방법을 모은 것이다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "6.1절, Example 6.2 (p.226–227), Example 6.3 (p.227)"
+    checked: original
+    note: "공정한 동전을 앞면이 나올 때까지 던진 횟수의 기댓값이 2 이고, n번 만에 끝나면 2ⁿ 달러를 받는 내기의 기댓값의 급수는 발산한다. 반례 '한 시각만 보는데 기댓값이 무한한 함수'의 두 함수가 이것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

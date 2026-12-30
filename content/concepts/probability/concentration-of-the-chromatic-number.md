@@ -13,7 +13,7 @@ sources:
   - ref: afp-markov-chains-and-martingales
     loc: "McDiarmid_Inequality.thy:732"
     checked: original
-    note: "증명에 쓰는 맥디아미드 부등식의 진술이다. 그래프에 쓰는 부분, 곧 변 전체를 꼭짓점마다 나누어 묶는 것과 채색수가 하나 이하로 변한다는 것은 이 사이트에서 적었다."
+    note: "증명에 쓰는 맥디아미드 부등식의 진술이다. 출처의 진술은 독립인 확률변수와 좌표 하나의 변화가 c_i 이하인 함수에 대한 것이다. 이 항목은 변 전체를 꼭짓점마다 나누어 묶은 것을 그 확률변수로, 채색수를 그 함수로 두고 c_i = 1 로 쓴다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

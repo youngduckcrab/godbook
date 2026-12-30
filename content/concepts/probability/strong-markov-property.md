@@ -13,11 +13,11 @@ sources:
   - ref: moshayedi-lectures-on-probability-theory
     loc: "5장 2절, Remark 2.9 (p.132), Theorem 2.10 (p.132), Corollary 2.11 (p.133)"
     checked: original
-    note: "Theorem 2.10 은 멈춤 시각 T 와 0 이상인 가측함수 F, G 에 대하여 T 가 유한한 곳에서 F 와 T 뒤의 경로의 함수 G 의 곱의 기댓값을 적은 것이고, T = n 인 곳마다 마르코프 성질을 쓰고 n 에 걸쳐 더해 증명한다. (3)의 증명도 이 길이다. 이 항목은 F 를 시각 τ 까지로 정해지는 집합의 지시함수로 두고, 멈춘 자리의 상태 j 를 먼저 정한다. 증명의 식 가운데 'E_n[1_{T=n} E_{X_n}[G]]' 의 첫 기호는 출발점 x 의 기댓값이어야 앞뒤가 맞는다. Corollary 2.11 은 멈춘 자리가 거의 확실히 한 점이면 그 뒤의 경로가 앞과 독립이라는 것이고 (3)의 (iv)에 해당한다. (4)는 이것을 되풀이한 것이다."
+    note: "Theorem 2.10 은 멈춤 시각 T 와 0 이상인 가측함수 F, G 에 대하여 T 가 유한한 곳에서 F 와 T 뒤의 경로의 함수 G 의 곱의 기댓값을 적은 것이고, T = n 인 곳마다 마르코프 성질을 쓰고 n 에 걸쳐 더해 증명한다. (3)의 증명도 이 길이다. 이 항목은 F 를 시각 τ 까지로 정해지는 집합의 지시함수로 두고, 멈춘 자리의 상태 j 를 먼저 정한다. 증명의 식 가운데 'E_n[1_{T=n} E_{X_n}[G]]'  는 출발점 x 의 기댓값과 F 를 넣어 E_x[1_{T=n} F E_{X_n}[G]] 로 읽는다. Corollary 2.11 은 멈춘 자리가 거의 확실히 한 점이면 그 뒤의 경로가 앞과 독립이라는 것이고 (3)의 (iv)에 해당한다. (4)는 이것을 되풀이한 것이다."
   - ref: zitkovic-introduction-to-stochastic-processes
-    loc: "source/06-Classification.Rmd:310 (방문 시각 T_j(n)의 정의), source/06-Classification.Rmd:383–404 (Return Theorem 의 증명)"
+    loc: "source/06-Classification.Rmd:310–318 (방문 시각 T_j(n)의 정의), source/06-Classification.Rmd:361–366 (강한 마르코프 성질), source/06-Classification.Rmd:385–404 (Return Theorem 의 증명)"
     checked: original
-    note: "출처는 상태 j 를 첫째, 둘째, 셋째로 찾는 시각을 차례로 정하고, 강한 마르코프 성질이 과거를 지워 돌아올 때마다 과정이 처음부터 새로 시작한다고 설명한다. (1)의 (iv)가 그 시각들이고, (4)가 그 설명에 해당하는 등식이다."
+    note: "출처는 상태 j 를 첫째, 둘째, 셋째로 찾는 시각을 차례로 정하고, 강한 마르코프 성질이 과거를 지워 돌아올 때마다 과정이 처음부터 새로 시작한다고 설명한다. 강한 마르코프 성질 자체는 증명하지 않고 쓴다고 적는다. (1)의 (iv)가 그 시각들이고, (4)가 그 설명에 해당하는 등식이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

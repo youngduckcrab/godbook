@@ -13,11 +13,11 @@ sources:
   - ref: moshayedi-lectures-on-probability-theory
     loc: "5장 3절, Proposition 3.1 (p.133)"
     checked: original
-    note: "출처는 N_x 를 시각 0 부터 센 횟수로 두고, 강한 마르코프 성질로 P_x[N_x ≥ k] = P_x[H_x < ∞]^{k−1} 을 얻어 되돌아올 확률이 1 이면 횟수가 거의 확실히 무한, 1 보다 작으면 거의 확실히 유한이라는 것을 증명한다. 출처의 횟수는 이 항목의 V_x 에 1 을 더한 것이다. 되돌아오지 않는 경우의 기댓값을 출처는 1/P_x[H_x < ∞] 로 적는데, 바로 앞의 등비급수의 합은 1/(1 − P_x[H_x < ∞]) 이고 이것이 맞다. (3)의 (ii)에서 i = j 로 두고 1 을 더하면 이 값이 된다."
+    note: "출처는 N_x 를 시각 0 부터 센 횟수로 두고, 강한 마르코프 성질로 P_x[N_x ≥ k] = P_x[H_x < ∞]^{k−1} 을 얻어 되돌아올 확률이 1 이면 횟수가 거의 확실히 무한, 1 보다 작으면 거의 확실히 유한이라는 것을 증명한다. 출처의 횟수는 이 항목의 V_x 에 1 을 더한 것이다. 되돌아오지 않는 경우의 기댓값을 출처는 1/P_x[H_x < ∞] 로 적는데, 바로 앞의 등비급수의 합은 1/(1 − P_x[H_x < ∞]) 이다. (3)의 (ii)에서 i = j 로 두고 1 을 더한 값은 뒤의 것이다."
   - ref: zitkovic-introduction-to-stochastic-processes
-    loc: "source/06-Classification.Rmd:368 (Return Theorem), source/06-Classification.Rmd:444 (Recurrence Criterion)"
+    loc: "source/06-Classification.Rmd:368 (Return Theorem), source/06-Classification.Rmd:444 (Recurrence Criterion), source/06-Classification.Rmd:861–878 (Gambler's ruin), source/06-Classification.Rmd:880–892 (Deterministically monotone Markov chain)"
     checked: original
-    note: "Return Theorem 은 i 에서 출발한 연쇄가 i 로 무한히 자주 돌아오거나, 돌아온 횟수가 기하분포를 따른다는 것이고, (1)과 (2)에서 i = j 인 경우이다. 출처는 첫째 경우와 둘째 경우의 증명을 강한 마르코프 성질에 기대어 말로 설명한다. 뒤의 정리의 증명은 횟수의 기댓값이 n 단계 뒤에 제자리에 있을 확률의 합이라는 것을 쓰면서 기댓값과 무한 합의 차례를 바꾸는 것은 엄밀하게 증명하지 않았다고 적는다. (3)의 (i)이 그 등식이다."
+    note: "Return Theorem 은 i 에서 출발한 연쇄가 i 로 무한히 자주 돌아오거나, 돌아온 횟수가 기하분포를 따른다는 것이고, (1)과 (2)에서 i = j 인 경우이다. 출처는 첫째 경우와 둘째 경우의 증명을 강한 마르코프 성질에 기대어 말로 설명한다. 뒤의 정리의 증명은 횟수의 기댓값이 n 단계 뒤에 제자리에 있을 확률의 합이라는 것을 쓰면서 기댓값과 무한 합의 차례를 바꾸는 것은 엄밀하게 증명하지 않았다고 적는다. (3)의 (i)이 그 등식이다. 예시 '두 끝에서 멈추는 걷기'는 Gambler's ruin 에서 a = 2 이고 이길 확률이 1/2 인 경우이고, 반례 '무한집합은 떠나지 않을 수 있다'의 연쇄는 Deterministically monotone Markov chain 과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

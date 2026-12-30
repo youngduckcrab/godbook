@@ -13,11 +13,19 @@ sources:
   - ref: moshayedi-lectures-on-probability-theory
     loc: "4장 2절, Proposition 2.9 (p.103), Exercise 2.12 (iii) (p.104), 1절, Example 1.4 (p.95–96)"
     checked: original
-    note: "출처에는 멈춤 시각의 평균이 유한하고 증분이 유계인 경우의 선택적 멈춤이 연습문제로 있고, 증명은 적혀 있지 않다. 이 항목의 (1)은 증분이 독립이고 분포가 같은 합에서 유계라는 조건을 평균이 있다는 조건으로 바꾼 등식이다. 증명은 항마다 기댓값을 셈하는 방법으로 이 사이트에서 적었고, (2)는 멈춘 과정(Proposition 2.9)의 증분의 직교를 쓴다."
+    note: "출처에는 멈춤 시각의 평균이 유한하고 증분이 유계인 경우의 선택적 멈춤이 연습문제로 있고, 증명은 적혀 있지 않다. 이 항목의 (1)은 증분이 독립이고 분포가 같은 합에서 유계라는 조건을 평균이 있다는 조건으로 바꾼 등식이다. (2)는 멈춘 과정(Proposition 2.9)의 증분의 직교를 쓴다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "2.4절, Theorem 2.4.3 (p.31), Example 2.4.6 (p.32)"
+    loc: "2.4절, Theorem 2.4.3 (p.31), Example 2.4.6 (p.32–33)"
     checked: original
-    note: "멈춘 과정이 마팅게일이라는 것과, 대칭인 걷기가 두 벽 가운데 하나에 처음 닿는 시각의 예이다. 예시의 걷기와 견주어 볼 수 있다."
+    note: "멈춘 과정이 마팅게일이라는 것과, 대칭인 걷기가 두 벽 가운데 하나에 처음 닿는 시각의 예이다. 둘째 확인 질문이 같은 걷기를 다룬다. 출처는 어느 벽에 먼저 닿는지의 확률을 구하고, 이 항목은 닿는 시각의 평균을 구한다."
+  - ref: zitkovic-introduction-to-stochastic-processes
+    loc: "source/04-more-random-walks.Rmd:716 (Wald's identity and Gambler's ruin), source/04-more-random-walks.Rmd:729, source/04-more-random-walks.Rmd:804, source/04-more-random-walks.Rmd:826, source/04-more-random-walks.Rmd:884, source/04-more-random-walks.Rmd:896"
+    checked: original
+    note: "729행의 정리가 (1)이다. 증명은 합의 각 항에 아직 멈추지 않았다는 지시함수를 곱해 기댓값을 셈하고 꼬리 확률의 합으로 𝔼(τ) 를 얻는다. 합과 기댓값의 순서를 바꾸는 까닭은 적지 않는다. (1)의 증명도 같은 분해를 쓴다. 896행의 둘째 등식은 Var(X_τ) = 𝔼(τ)σ² 로 적혀 있고 출처는 증명을 생략한다. (2)는 S_τ − μτ 의 제곱의 평균에 대한 등식이고, μ = 0 이면 둘이 같다. 804행의 멈춤 시각이 아닌 예는 반례 '뒷일을 보고 멈추는 규칙'과 같은 발상이고, 826행의 도박꾼의 파산은 둘째 확인 질문의 걷기이며, 884행의 문제는 반례 '평균이 유한하지 않은 기다림'과 같은 대상이다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "10.1절, Example 10.7 Heads or Tails (p.372–374)"
+    checked: original
+    note: "동전 내기에서 처음으로 1 만큼 앞서는 시각의 평균을 생성함수의 도함수로 구해, p > q 이면 1/(p − q) 이고 p = q 이면 무한함을 보인다. 앞의 것은 예시 '기울어진 걷기가 처음 k 에 닿는 시간'에서 k = 1 인 경우이고, 뒤의 것은 반례 '평균이 유한하지 않은 기다림'이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

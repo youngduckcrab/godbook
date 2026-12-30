@@ -11,13 +11,17 @@ requires: [discrete-probability-space, expectation, linearity-of-expectation, ma
 proof: full
 sources:
   - ref: mathlib4-martingales-and-concentration
-    loc: "SubGaussian.lean:786, SubGaussian.lean:838"
+    loc: "SubGaussian.lean:779, SubGaussian.lean:838"
     checked: original
-    note: "838 은 회프딩 보조정리이고 (1)과 같은 상수를 준다. 출처는 지수로 무게를 바꾼 확률에서의 분산을 어림하고, 이 항목은 같은 계산을 두 끝점의 값만으로 적은 함수의 도함수로 한다. 786 은 지수의 평균이 눌리는 독립인 확률변수의 합의 꼬리이며, 보조정리와 합치면 (3)의 첫 부등식이 된다."
+    note: "838 은 회프딩 보조정리이고 (1)과 같은 상수를 준다. 출처는 지수로 무게를 바꾼 확률에서의 분산을 어림하고, 이 항목은 같은 계산을 두 끝점의 값만으로 적은 함수의 도함수로 한다. 779 는 지수의 평균이 눌리는 독립인 확률변수의 합의 꼬리이며, 보조정리와 합치면 (3)의 첫 부등식이 된다."
   - ref: afp-markov-chains-and-martingales
-    loc: "McDiarmid_Inequality.thy:32"
+    loc: "McDiarmid_Inequality.thy:32, McDiarmid_Inequality.thy:93"
     checked: original
-    note: "평균이 0 이고 거의 확실히 구간 [a, b] 에 드는 확률변수에 대한 회프딩 보조정리의 진술이다. 출처의 진술은 l > 0 인 경우이고 (1)은 모든 실수 s 에서 적었다."
+    note: "평균이 0 이고 거의 확실히 구간 [a, b] 에 드는 확률변수에 대한 회프딩 보조정리의 진술이다. 이 진술은 l > 0 인 경우이고, 93행의 보조정리는 l 의 부호를 가정하지 않고 구간의 폭 c 로 적은 것이다. (1)도 모든 실수 s 에서 적는다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "9.1절, Example 9.4 (p.333–335)"
+    checked: original
+    note: "여론조사에서 오차 3% 의 95% 신뢰구간을 얻는 표본의 크기를 정규근사로 구해 n ≥ 1111 을 얻고 1200 명을 예로 든다. 예시 '여론조사의 표본 크기'는 같은 물음을 회프딩 부등식으로 푼 것이고, 근사를 쓰지 않는 대신 더 큰 n 을 준다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

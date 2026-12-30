@@ -11,13 +11,13 @@ requires: [martingale-on-a-path-space, expectation-on-a-path-space, path-space-o
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 4절, Lemma 4.1, Lemma 4.2 (p.108)"
+    loc: "4장 4절, Lemma 4.1 (p.108–109), Lemma 4.2 (p.108)"
     checked: original
     note: "Lemma 4.1 은 상방 마팅게일의 상향 교차 부등식이고 (2)의 (ii)에 해당한다. 출처는 횟수를 멈춤 시각의 열로 정한다. 이 항목은 0 과 1 의 두 상태를 오가는 규칙으로 정하고, 출처의 정의처럼 차례로 고른 시각으로 세는 것과 같다는 것을 (1)의 (i)에서 보인다. Lemma 4.2 는 (3)이다."
   - ref: mathlib4-martingales-and-concentration
     loc: "Upcrossing.lean:415, Upcrossing.lean:682"
     checked: original
-    note: "415 는 상향 교차의 횟수의 정의이고 682 는 하방 마팅게일의 부등식 (b − a)·𝔼[U] ≤ 𝔼[(f_N − a)⁺] 이다. 출처의 증명처럼 값을 양의 부분으로 바꾸어 교차하지 않는 동안의 증분을 버린다. 이 항목의 (2)의 (i)에는 처음 시각의 항이 남아 있다."
+    note: "415 는 상향 교차의 횟수의 정의이고 682 는 하방 마팅게일의 부등식 (b − a)·𝔼[U] ≤ 𝔼[(f_N − a)⁺] 이다. 증명은 값을 양의 부분으로 바꾸어 교차하지 않는 동안의 증분을 버린다. 이 항목의 (2)의 (i)에는 처음 시각의 항이 남아 있다."
   - ref: afp-markov-chains-and-martingales
     loc: "Upcrossing.thy:444"
     checked: original
