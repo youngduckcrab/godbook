@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 함수로 된 미분체의 대수적 확대에서 켤레들의 평균을 취한다. 이 항목은 표수가 0 인 미분체와 그 유한 확대에서 진술하고, 유한 확대를 담는 분해체의 자기동형군으로 평균을 낸다."
   - ref: mathlib4-differential-fields
-    loc: "Mathlib/FieldTheory/Differential/Liouville.lean, 108–195행, isLiouville_of_finiteDimensional(196행)"
+    loc: "Mathlib/FieldTheory/Differential/Liouville.lean:116–190 (isLiouville_of_finiteDimensional_galois), 192–207 (isLiouville_of_finiteDimensional)"
     checked: original
     note: "갈루아 확대에서 자기동형군에 걸쳐 평균을 내고 일반의 유한 확대를 그 안에 넣는 순서가 같다."
+  - ref: kumbhakar-srinivasan-liouville-theorem
+    loc: "3절, Lemma 3.1의 증명, p. 6"
+    checked: original
+    note: "출처는 이차 확대에서 로그 미분의 일차결합에 대각합을 취해 로그 안의 원소를 노름으로, v 를 대각합으로 바꾼다. 이 항목의 (1)은 같은 계산을 임의의 유한 확대에서 하고, 예시의 제곱근이 든 식을 평균 내기는 이차 확대의 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 증명 순서의 순환 확인)와 지휘자의 확인을 거침"
 updated: 2026-12-30

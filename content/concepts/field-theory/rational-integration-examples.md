@@ -13,7 +13,7 @@ sources:
   - ref: chen-kauers-koutschan-creative-telescoping
     loc: "1.2절 Rational Integration: Ostrogradsky–Hermite reduction, Examples 3–4 와 Example 6, pp. 11–13"
     checked: original
-    note: "출처는 에르미트 환원과 로트슈타인–트레거 종결식의 계산을 다른 유리함수로 보인다. 이 항목의 유리함수와 계산은 따로 고른 것이고, 유수가 작은 체에 속하지 않으면 그 체의 계수로는 쓸 수 없다는 것까지 증명한다."
+    note: "출처는 에르미트 환원과 로트슈타인–트레거 종결식의 계산을 다른 유리함수로 보인다. Example 4 와 Example 6 의 1 의 1/(x³ + x) 는 분모의 근 가운데 허수가 있어도 유수가 유리수인 경우로 (1)과 같은 발상이고, Example 6 의 2 의 1/(x² − 2) 는 유수가 무리수인 경우로 (2)와 같은 발상이다. 이 항목은 유수가 작은 체에 속하지 않으면 그 체의 계수로는 쓸 수 없다는 것까지 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 표수와 p∤p' 의 가정이 빠졌던 직관을 고치고 유일성 증명의 끝 경우를 보충했다."
 updated: 2026-12-30

@@ -14,6 +14,10 @@ sources:
     loc: "2.2.3절 Functional differential fields and their extensions, p.5"
     checked: original
     note: "출처는 리만 곡면을 덮는 리만 곡면으로 옮겨 가면 함수의 체에 대수방정식의 근을 붙일 수 있다고 설명한다. 이 항목의 (3)은 덮는 곡면 대신 작은 원판으로 옮기고, 근이 정칙이라는 것을 (1)에서 루셰 정리로 증명한다."
+  - ref: lebl-guide-complex-analysis
+    loc: "2.2절 Exercise 2.2.20, p.37; 5.4절 Exercise 5.4.6, p.138"
+    checked: original
+    note: "Exercise 5.4.6 의 b)는 계수가 실변수의 연속함수인 다항식의 단순근을 연속으로 따라갈 수 있음을 보이라는 문제이다. (1)은 계수가 복소변수의 정칙함수인 경우이고 근이 정칙임과 도함수의 식까지 얻는다. 반례에 쓰는, 0 을 뺀 평면에 연속인 제곱근이 없다는 것은 Exercise 2.2.20 의 b)이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 계산과 인용 번호를 다시 대조하고, 앞 단원에 있는 아크탄젠트의 정의가 겹치지 않게 고쳤다."
 updated: 2026-12-30

@@ -11,9 +11,9 @@ requires: [field, derivations-on-a-rational-function-field, polynomial-ring, deg
 proof: full
 sources:
   - ref: chen-kauers-koutschan-creative-telescoping
-    loc: "1.2절 Rational Integration: Ostrogradsky–Hermite reduction, pp. 9–10"
+    loc: "1.2절 Rational Integration: Ostrogradsky–Hermite reduction, pp. 9–10, 12"
     checked: original
-    note: "출처는 표수가 0 인 체 위에서, 분모를 서로소인 다항식의 곱으로 쓴 것에 맞추어 분해가 있다는 것을 증명 없이 적는다. 이 항목은 체의 표수를 가정하지 않고, 분자를 기약 다항식의 거듭제곱마다 다시 나눈 꼴로 진술하며, 존재와 유일성을 증명한다."
+    note: "출처는 표수가 0 인 체 위에서, 분모를 서로소인 다항식의 곱으로 쓴 것에 맞추어 분해가 있다는 것을 증명 없이 적는다. 이 항목은 체의 표수를 가정하지 않고, 분자를 기약 다항식의 거듭제곱마다 다시 나눈 꼴로 진술하며, 존재와 유일성을 증명한다. (3)의 계수의 식은 출처가 p. 12 에서 제곱 인수가 없는 분모의 근마다 적는 식과 같다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 표수와 p∤p' 의 가정이 빠졌던 직관을 고치고 유일성 증명의 끝 경우를 보충했다."
 updated: 2026-12-30

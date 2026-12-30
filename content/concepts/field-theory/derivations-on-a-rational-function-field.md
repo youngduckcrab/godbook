@@ -11,11 +11,11 @@ requires: [derivation-of-a-ring, derivation-on-a-field-of-fractions, subfield, e
 proof: full
 sources:
   - ref: khovanskii-comments-on-ritt
-    loc: "2.2.2.1절 Abstract differential fields, p.4"
+    loc: "2.2.2.1절 Abstract differential fields; 2.2.2.2절 Generalized elementary extensions; 2.2.2.3절 Extensions by generalized quadratures, p.4"
     checked: original
     note: "출처는 미분체에 원소를 붙여 얻는 가장 작은 미분체를 정하고, 지수, 로그, 적분을 붙이는 확대를 다룬다. (4)는 그 확대를 실제로 만드는 데 쓰는 존재와 유일성이다."
   - ref: mathlib4-differential-fields
-    loc: "Mathlib/RingTheory/Derivation/MapCoeffs.lean:130–154 (implicitDeriv, implicitDeriv_C, implicitDeriv_X, deriv_aeval_eq_implicitDeriv)"
+    loc: "Mathlib/RingTheory/Derivation/MapCoeffs.lean:130–150 (implicitDeriv, implicitDeriv_C, implicitDeriv_X, deriv_aeval_eq_implicitDeriv)"
     checked: original
     note: "한 변수의 다항식환에서 부정원의 미분을 정해 만든 미분이다. (4)는 여러 변수로 하고 분수체까지 늘인다."
 status: reviewed

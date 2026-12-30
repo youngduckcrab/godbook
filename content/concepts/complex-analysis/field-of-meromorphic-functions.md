@@ -14,6 +14,14 @@ sources:
     loc: "2.2.3절 Functional differential fields and their extensions, p.5"
     checked: original
     note: "출처는 리만 구의 연결 영역 위의 유리형 함수 전체가 체이고 좌표함수에 관한 미분을 갖는다는 것을 전제로 쓴다. 이 항목은 복소평면의 영역으로 좁히고, 체의 성질과 미분의 법칙을 극 밖의 점마다 계산해 증명한다."
+  - ref: singer-differential-galois
+    loc: "1.2절 What is a Linear Differential Equation?, Examples 1.2.2 의 5), p.3"
+    checked: original
+    note: "출처는 여러 복소변수의 연결된 열린집합 위의 유리형 함수의 체를 편미분을 갖는 미분체의 예로 증명 없이 든다. 이 항목은 변수가 하나인 경우를 증명한다."
+  - ref: lebl-guide-complex-analysis
+    loc: "2.4절 Exercise 2.4.13, p.50; 8.2절 Corollary 8.2.8, Remark 8.2.9, p.207"
+    checked: original
+    note: "출처는 영역 위의 유리형 함수 전체를 정칙함수의 환의 분수체로 보고 바이어슈트라스 곱 정리로 설명한다. 이 항목은 분수체를 거치지 않고 체의 성질을 직접 확인한다. 반례의 떨어진 두 원판의 합집합은 Exercise 2.4.13 의 b)와 Remark 8.2.9 에서 연결이 아닌 열린집합 위에 영인자가 있다는 것과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 계산과 인용 번호를 다시 대조하고, 앞 단원에 있는 아크탄젠트의 정의가 겹치지 않게 고쳤다."
 updated: 2026-12-30

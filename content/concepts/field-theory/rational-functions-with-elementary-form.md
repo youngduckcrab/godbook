@@ -11,9 +11,9 @@ requires: [field, characteristic-of-a-ring, subfield, extension-field, derivatio
 proof: full
 sources:
   - ref: chen-kauers-koutschan-creative-telescoping
-    loc: "1.2절 Rational Integration: Ostrogradsky–Hermite reduction, 로그 부분을 유수로 쓰는 문단, p. 12"
+    loc: "1.2절 Rational Integration: Ostrogradsky–Hermite reduction, 로그 부분을 유수로 쓰는 문단과 Example 4, pp. 12–13"
     checked: original
-    note: "출처는 제곱 인수가 없는 분모의 근마다 부분분수의 계수를 a(β)/b′(β) 로 적고 로그 부분의 계수로 삼는다. 이 항목은 분모가 분해되는 유한 확대에서 같은 식을 증명하고, 유수를 분모에 제곱 인수가 있는 유리함수에도 정하여 미분의 유수가 0 이고 로그 미분의 유수가 차수임을 증명한다."
+    note: "출처는 제곱 인수가 없는 분모의 근마다 부분분수의 계수를 a(β)/b′(β) 로 적고 로그 부분의 계수로 삼는다. 이 항목은 분모가 분해되는 유한 확대에서 같은 식을 증명하고, 유수를 분모에 제곱 인수가 있는 유리함수에도 정하여 미분의 유수가 0 이고 로그 미분의 유수가 차수임을 증명한다. 예시의 같은 유리함수의 두 꼴은 Example 4 에서 켤레인 두 근의 로그를 하나로 묶는 것과 같은 발상이다."
   - ref: kumbhakar-srinivasan-liouville-theorem
     loc: "2절, Propositions 2.4–2.5, p. 6"
     checked: original

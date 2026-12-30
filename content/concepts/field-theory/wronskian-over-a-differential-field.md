@@ -11,9 +11,9 @@ requires: [derivation-of-a-ring, differential-constants, span-and-independence-o
 proof: full
 sources:
   - ref: singer-differential-galois
-    loc: "1.2절 What is a Linear Differential Equation?, Definition 1.2.4, pp.3–4; Lemma 1.2.11, p.8; Corollary 1.2.12, p.8"
+    loc: "1.2절 What is a Linear Differential Equation?, Definition 1.2.4, pp.3–4; Lemma 1.2.11, p.8; Corollary 1.2.12, p.8; Definition 1.2.13, p.9"
     checked: original
-    note: "(3)은 Lemma 1.2.11 과 Corollary 1.2.12 의 (1), (5)는 Corollary 1.2.12 의 (2)와 (3)이다. (3)의 증명은 출처와 같은 방법이다. (5)의 (i)은 출처가 행들의 관계에서 방정식을 얻는 것과 달리, 원소의 개수에 대한 귀납법으로 열들의 관계의 계수가 상수라는 것을 보인다."
+    note: "(3)은 Lemma 1.2.11 과 Corollary 1.2.12 의 (1), (5)는 Corollary 1.2.12 의 (2)와 (3)이다. (4)의 기본해 행렬은 Definition 1.2.13 의 것이고, 열이 해 공간의 기저라는 것은 출처가 그 정의 뒤에 증명 없이 적는다. (3)의 증명은 출처와 같은 방법이다. (5)의 (i)은 출처가 행들의 관계에서 방정식을 얻는 것과 달리, 원소의 개수에 대한 귀납법으로 열들의 관계의 계수가 상수라는 것을 보인다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 표수와 0 이 아니라는 가정이 빠진 설명 문장, 출처의 쪽수를 고쳤다."
 updated: 2026-12-30

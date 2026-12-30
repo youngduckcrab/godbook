@@ -14,6 +14,10 @@ sources:
     loc: "2.2.5절 Generalized elementary functions, Definition 2.6, p.7"
     checked: original
     note: "출처는 기본 함수의 목록과 연산의 목록으로 복소변수의 여러 값 함수를 정하고, 연산에 미분과 대수방정식의 풀이를 넣는다. 여기서는 구간에서 정의된 실함수로 바꾸고, 연산은 사칙연산과 합성만 두며, 대수방정식의 풀이 가운데 거듭제곱근만 넣는다."
+  - ref: lebl-basic-analysis-2
+    loc: "11.4절 11.4.4소절 Exercises, Exercise 11.4.11 (p.168)"
+    checked: original
+    note: "출처의 연습문제는 열린구간 (−π/2, π/2) 에서 사인이 순증가임을 보여 역함수 arcsin 이 있다고 한다. (3)의 아크사인은 닫힌구간 [−1, 1] 에서 아크코사인으로 정한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 계산과 인용 번호를 다시 대조하고, 앞 단원에 있는 아크탄젠트의 정의가 겹치지 않게 고쳤다."
 updated: 2026-12-30

@@ -13,11 +13,15 @@ sources:
   - ref: kumbhakar-srinivasan-liouville-theorem
     loc: "2절, Proposition 2.5, p. 6"
     checked: original
-    note: "출처는 상수체가 같고 t 가 초월적이며 t′ 이나 t′/t 가 밑체에 속한다는 가정을 이 명제에서 둔다. 이 항목은 그 가정에 로그형, 지수형이라는 이름을 붙이고, 그런 원소를 붙인 체의 다항식이 미분할 때 어떻게 변하는지를 따로 증명한다. 두 이름은 출처의 말이 아니다."
+    note: "출처는 상수체가 같고 t 가 초월적이며 t′ 이나 t′/t 가 밑체에 속한다는 가정을 이 명제에서 둔다. 이 항목은 그 가정에 로그형, 지수형이라는 이름을 붙이고, 그런 원소를 붙인 체의 다항식이 미분할 때 어떻게 변하는지를 따로 증명한다."
   - ref: barket-england-gerhard-elementary-integrable
-    loc: "3절 The Risch Algorithm, p. 7; 3.2절 The Polynomial Part, p. 9"
+    loc: "3절 The Risch Algorithm, p. 7; 3.2절 The Polynomial Part, pp. 9–10"
     checked: original
-    note: "출처는 초등 확대를 만드는 원소를 logarithmic, exponential, algebraic 으로 나누고, 로그를 붙인 체의 다항식의 적분의 꼴을 증명 없이 적은 뒤 계수를 비교해 구한다고 한다. (1)과 (2)는 그 계수 비교에 쓰는 식이다."
+    note: "출처는 초등 확대를 만드는 원소를 logarithmic, exponential, algebraic 으로 나누고, 로그를 붙인 체의 다항식과 지수를 붙인 체의 음의 거듭제곱까지 든 합에 대해 적분의 꼴을 증명 없이 적은 뒤 계수를 비교해 구한다고 한다. (1)과 (2)는 그 계수 비교에 쓰는 식이다. 출처의 logarithmic 과 exponential 은 밑체의 원소 u 의 로그와 지수이고, 이 항목의 로그형과 지수형은 t′ 이나 t′/t 가 밑체에 속하는 초월적인 원소 모두이다."
+  - ref: khovanskii-comments-on-ritt
+    loc: "2.2.2.3절, Definition 2.3, p.4; 2.4.5–2.4.6절의 각주 3 과 4, pp.20–21"
+    checked: original
+    note: "출처의 Definition 2.3 은 t′ 이나 t′/t 가 밑체에 속하고 t 가 초월적인 확대를 다룬다. 각주 3 은 밑체에 속하지 않는 적분이 초월적이라는 것, 각주 4 는 적분의 지수가 대수적이면 그 거듭제곱 가운데 밑체의 원소가 있다는 것을 적고 증명은 다른 문헌에 맡긴다. (3)의 (i)과 (ii)는 이것을 새 상수가 없다는 조건과 함께 적고 최소다항식을 미분해 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 증명 순서의 순환 확인)와 지휘자의 확인을 거침"
 updated: 2026-12-30

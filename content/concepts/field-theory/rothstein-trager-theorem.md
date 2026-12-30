@@ -11,11 +11,11 @@ requires: [field, characteristic-of-a-ring, extension-field, subfield, derivatio
 proof: full
 sources:
   - ref: chen-kauers-koutschan-creative-telescoping
-    loc: "1.2절 Rational Integration: Ostrogradsky–Hermite reduction, 로트슈타인–트레거 종결식의 정의와 Theorem 5, pp. 12–13"
+    loc: "1.2절 Rational Integration: Ostrogradsky–Hermite reduction, 로트슈타인–트레거 종결식의 정의, Example 4, Theorem 5, Example 6, pp. 12–13"
     checked: original
-    note: "출처는 종결식을 정의하고 Theorem 5 의 증명을 다른 문헌에 맡긴다. Theorem 5 는 대수적 폐포에서의 종결식의 근에 걸친 합으로 로그 부분을 적는다. 이 항목은 종결식을 근의 곱으로 써서 그 식을 증명하고, 대수적 폐포 대신 종결식이 분해되는 체를 쓰며, 더 작은 체에서는 그런 꼴이 없다는 방향을 (3)으로 함께 증명한다."
+    note: "출처는 종결식을 정의하고 Theorem 5 의 증명을 다른 문헌에 맡긴다. Theorem 5 는 대수적 폐포에서의 종결식의 근에 걸친 합으로 로그 부분을 적는다. 이 항목은 종결식을 근의 곱으로 써서 그 식을 증명하고, 대수적 폐포 대신 종결식이 분해되는 체를 쓰며, 더 작은 체에서는 그런 꼴이 없다는 방향을 (3)으로 함께 증명한다. 예시의 근은 무리수이지만 유수는 유리수인 경우는 Example 4 와 Example 6 의 1 의 1/(x³ + x) 와 같은 발상이고 유리함수가 다르다."
   - ref: barket-england-gerhard-elementary-integrable
-    loc: "Definition 3 과 Theorem 3, pp. 8–9"
+    loc: "3.1절 The Rational Part, Definition 3 과 Theorem 3, pp. 8–9"
     checked: original
     note: "출처의 Theorem 3 은 같은 종결식의 근이 모두 상수인지로 초등함수로 적분되는지를 판정하는 정리를 인용한다. 이 항목은 유리함수체의 경우이고, 그때 종결식의 근은 언제나 상수체의 유한 확대에 있다."
 status: reviewed

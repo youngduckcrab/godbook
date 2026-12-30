@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 분모의 제곱 인수가 없는 분해에 맞추어 지수를 하나씩 줄이고, Lemma 1 에서 남은 유리함수가 유리함수의 미분이면 0 이라는 것을 분모의 근에서 증명한다. 이 항목은 기약 다항식마다 지수를 줄이고, 근 대신 기약 다항식에서의 차수로 같은 것을 증명한다. (2)의 유일성과 (4)의 분모는 같은 차수 계산에서 얻는다."
   - ref: barket-england-gerhard-elementary-integrable
-    loc: "Theorem 2 (Hermite Reduction), p. 8"
+    loc: "3.1절 The Rational Part, Theorem 2 (Hermite Reduction), p. 8"
     checked: original
     note: "출처는 분모의 거듭제곱을 하나 낮추는 식을 더 일반적인 변수에 대하여 적는다. 이 항목의 증명에 나오는 식은 변수의 미분이 1 인 경우의 것이다."
 status: reviewed

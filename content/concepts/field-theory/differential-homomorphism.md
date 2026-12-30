@@ -11,9 +11,9 @@ requires: [derivation-of-a-ring, differential-constants, subfield, extension-fie
 proof: full
 sources:
   - ref: dyckerhoff-inverse-differential-galois
-    loc: "2절 Basic Picard-Vessiot theory, Lemma 2.2, p.5"
+    loc: "2절 Basic Picard-Vessiot theory, p.3; Lemma 2.2, p.5"
     checked: original
-    note: "출처는 근기가 미분에 닫힌 아이디얼이라는 것을 Lemma 2.2 의 증명 안에서 다룬다. (5)는 근기에 대한 부분만 떼어, 유리수를 품은 미분환의 아무 미분 아이디얼에 대해 원소의 식으로 증명한다."
+    note: "출처는 p.3 에서 미분과 교환하는 환의 사상을 정하고, 근기가 미분에 닫힌 아이디얼이라는 것을 Lemma 2.2 의 증명 안에서 다룬다. (5)는 근기에 대한 부분만 떼어, 유리수를 품은 미분환의 아무 미분 아이디얼에 대해 원소의 식으로 증명한다."
   - ref: khovanskii-comments-on-ritt
     loc: "2.2.2.1절 Abstract differential fields, p.4"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "Mathlib/RingTheory/Derivation/DifferentialRing.lean:46–60 (DifferentialAlgebra), 80–86 (Differential.equiv)"
     checked: original
     note: "DifferentialAlgebra 는 작은 환에서 큰 환으로 가는 사상이 미분과 교환한다는 조건이고, Differential.equiv 는 환 동형사상으로 미분을 옮긴다."
+  - ref: singer-differential-galois
+    loc: "1.3절 Basic Galois Theory and Applications, Definition 1.3.2, Examples 1.3.3, pp.10–11"
+    checked: original
+    note: "출처는 피카르–베시오 환을 만들 때 다항식환에 행렬식의 역원을 붙인 미분환을 미분에 닫힌 극대 아이디얼로 나눈다. 예시의 몫으로 지수함수의 관계 넣기도 미분에 닫힌 아이디얼로 나누는 같은 발상이고, 여기서는 변수의 역원을 관계식으로 넣는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 표수와 0 이 아니라는 가정이 빠진 설명 문장, 출처의 쪽수를 고쳤다."
 updated: 2026-12-30

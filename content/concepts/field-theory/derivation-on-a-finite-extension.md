@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 유한 확대를 원소 하나로 생성하고(Field.exists_primitive_element) 다항식환의 몫으로 옮겨 미분을 만든다. 이 항목은 원소를 하나씩 붙이는 탑을 따라 만들고, 몫환을 거치지 않고 최소다항식의 배수에서 값이 0 이라는 것을 직접 본다. (3)은 algHom_deriv 를 밑체가 옮겨지는 경우까지 넓힌 것이다."
   - ref: singer-differential-galois
-    loc: "1.2절 What is a Linear Differential Equation?, pp.2–3"
+    loc: "1.2절 What is a Linear Differential Equation?, p.2"
     checked: original
-    note: "출처는 이 절에서 다루는 체의 표수를 0 으로 둔다. 이 항목의 표수의 가정도 같다."
+    note: "출처는 글 전체에서 다루는 체의 표수를 0 으로 둔다. 이 항목의 표수의 가정도 같다."
+  - ref: khovanskii-comments-on-ritt
+    loc: "2.3.3.1절, Lemma 2.4 와 Theorem 2.5, p.10"
+    checked: original
+    note: "출처는 함수로 된 미분체 K 에 다항식의 근 z 를 붙인 K(z) 가 미분에 닫혀 있다는 것을 근의 등식을 미분해 보이고, 미분체의 동형이 K(z) 로 유일하게 늘어난다는 것은 같은 논법으로 얻는다고 적는다. (2)의 (i)이 그 계산이고, (3)은 대응하는 등식을 미분해 비교한다. 이 항목은 표수가 0 인 미분체에서 진술하고, 확대에 미분이 있다는 것(1)도 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 표수와 0 이 아니라는 가정이 빠진 설명 문장, 출처의 쪽수를 고쳤다."
 updated: 2026-12-30

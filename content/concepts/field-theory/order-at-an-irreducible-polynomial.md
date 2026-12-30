@@ -17,7 +17,7 @@ sources:
   - ref: kumbhakar-srinivasan-liouville-theorem
     loc: "2절, Proposition 2.5, p. 6"
     checked: original
-    note: "출처는 초월 원소를 붙인 미분체에서 로그 미분의 합이 다항식일 조건을 인용한다. 이 항목의 (4)는 그런 조건을 기약 다항식마다 따질 때 쓰는 식이다."
+    note: "출처는 상수체를 늘리지 않고 초월 원소 t 를 붙인 미분체에서, 로그 미분의 일차결합과 v′ 의 합이 t 의 다항식일 때 v 와 로그 안의 원소가 어떤 꼴인지를 진술하고 증명은 Rosenlicht 의 논문(Ros68)을 인용한다. 이 항목의 (3)과 (4)는 그런 합의 극을 기약 다항식마다 따질 때 쓰는 식이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 표수와 p∤p' 의 가정이 빠졌던 직관을 고치고 유일성 증명의 끝 경우를 보충했다."
 updated: 2026-12-30

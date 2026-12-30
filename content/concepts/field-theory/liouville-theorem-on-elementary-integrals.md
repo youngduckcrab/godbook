@@ -22,6 +22,10 @@ sources:
     loc: "Mathlib/FieldTheory/Differential/Liouville.lean, IsLiouville(45행), IsLiouville.trans(56행), isLiouville_of_finiteDimensional(196행)"
     checked: original
     note: "출처는 확대마다 리우빌 정리의 결론이 성립한다는 성질을 정의하고, 그 성질이 확대를 이을 때 보존되는 것을 상수가 늘지 않는다는 가정에서, 유한 확대가 그 성질을 갖는 것을 따로 증명한다."
+  - ref: barket-england-gerhard-elementary-integrable
+    loc: "3절 The Risch Algorithm, Theorem 1, p. 7"
+    checked: original
+    note: "출처는 초등 확대에서 적분되는 원소의 적분이 밑체의 원소와 로그의 일차결합의 합이라는 정리를 다른 책에서 증명 없이 인용하고, 진술에 상수체가 같다는 가정을 적지 않는다. 이 항목은 상수체에 대한 가정을 진술에 두고 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 증명 순서의 순환 확인)와 지휘자의 확인을 거침"
 updated: 2026-12-30

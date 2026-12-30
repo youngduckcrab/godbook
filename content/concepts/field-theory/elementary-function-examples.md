@@ -14,6 +14,14 @@ sources:
     loc: "5.1절 The problem of integration in finite terms, p.36"
     checked: original
     note: "출처는 로그의 가지를 어떻게 고르는지에 따라 답이 달라지는 적분을 하나 든다. 이 항목은 가지의 문제를 제곱근, 로그, 절댓값에서 정의역을 정해 다룬다."
+  - ref: khovanskii-comments-on-ritt
+    loc: "2.2.5절 Generalized elementary functions, Lemma 2.3, p.7"
+    checked: original
+    note: "출처는 역삼각함수와 거듭제곱을 포함한 기본 초등함수를 지수와 로그로 적을 수 있다는 것을 진술하고 증명을 다른 문헌에 맡긴다. (2)와 (3)은 아크탄젠트와 거듭제곱근에서 그 식과 식이 성립하는 영역을 함께 적는다."
+  - ref: lebl-guide-complex-analysis
+    loc: "2.2절 Exercise 2.2.20, p.37"
+    checked: original
+    note: "(3)에서 n = 2 인 경우의 겹침이다. 출처의 연습문제는 0 을 원소로 갖지 않는 원판에 정칙인 제곱근이 있고 0 을 뺀 평면에는 연속인 제곱근이 없음을 보이라고 한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 계산과 인용 번호를 다시 대조하고, 앞 단원에 있는 아크탄젠트의 정의가 겹치지 않게 고쳤다."
 updated: 2026-12-30

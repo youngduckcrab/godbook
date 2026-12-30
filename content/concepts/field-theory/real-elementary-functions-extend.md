@@ -11,7 +11,7 @@ requires: [continuity-of-complex-operations, real-elementary-function, elementar
 proof: full
 sources:
   - ref: khovanskii-comments-on-ritt
-    loc: "2.2.4절, pp.5–7; 2.2.5절 Generalized elementary functions, Lemma 2.3, p.7"
+    loc: "2.2.4절 Classes of functions and operations on multivalued functions, pp.6–7; 2.2.5절 Generalized elementary functions, Lemma 2.3, p.7"
     checked: original
     note: "Lemma 2.3 은 기본 초등함수를 지수와 로그로 적을 수 있다는 것이고 출처는 증명을 다른 문헌에 미룬다. 출처는 여러 값 함수의 연산을 해석접속으로 정한다. 이 항목은 실함수에서 출발해 구간을 줄여 가며 한 값 함수만 쓰고, 단계마다의 확장을 주 로그로 직접 적는다."
 status: reviewed
