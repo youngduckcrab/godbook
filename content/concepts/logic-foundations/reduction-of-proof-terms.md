@@ -13,11 +13,11 @@ sources:
   - ref: selinger-lambda-calculus
     loc: "6.6절 Reductions in the simply-typed lambda calculus, p.62–63(Theorem 6.1); 6.8절 Reduction as proof simplification, p.64–65"
     checked: original
-    note: "출처는 짝의 두 축약과 베타 축약을 증명의 단순화로 읽고, 에타 꼴의 축약도 함께 다룬다. 묶은 변수가 여러 번 쓰이면 베타 축약 뒤의 증명이 더 길어질 수 있다고 적는다. Theorem 6.1 은 짝이 있는 계산의 주어 축약이고, 몇 경우를 보인 뒤 나머지를 연습으로 남긴다. 이 항목은 짝과 합과 부정을 상수로 두므로 축약도 상수가 머리인 항의 축약이고, 에타 꼴은 다루지 않는다."
+    note: "출처는 짝의 두 축약과 베타 축약을 증명의 단순화로 읽고, 에타 꼴의 축약도 함께 다룬다. 묶은 변수가 여러 번 쓰이면 베타 축약 뒤의 증명이 더 길어질 수 있다고 적는다. Theorem 6.1 은 짝이 있는 계산의 주어 축약이고, 베타 축약의 경우를 보인 뒤 나머지를 연습으로 남긴다. 이 항목은 짝과 합과 부정을 상수로 두므로 축약도 상수가 머리인 항의 축약이고, 에타 꼴은 다루지 않는다."
   - ref: open-logic-project-text
     loc: "Reduction 절, content/proof-theory/propositions-as-types/reduction.tex:11–181; Type Preservation 절, content/proof-theory/propositions-as-types/type-preservation.tex:11–96"
     checked: original
-    note: "출처는 논리곱, 논리합, 조건문의 돌아가는 길을 없애는 축약과, 논리합 제거 뒤의 제거를 안으로 옮기는 치환 변환(permutation conversion)을 정하고 유형이 지켜진다는 것을 보인다. 이 항목은 치환 변환을 넣지 않았다. 논리합의 축약의 결과를 출처는 대입으로, 이 항목은 적용으로 적는다. 뒤에 베타 축약 한 걸음을 더하면 대입이 된다."
+    note: "출처는 논리곱, 논리합, 조건문의 돌아가는 길을 없애는 축약과, 논리합 제거 뒤의 제거를 안으로 옮기는 치환 변환(permutation conversion)을 정하고 유형이 지켜진다는 것을 보인다. 이 항목은 치환 변환을 넣지 않았다. '베타–델타 정규형에도 돌아가는 길이 남을 수 있다'의 항은 치환 변환이 줄이는 꼴이다. 논리합의 축약의 결과를 출처는 대입으로, 이 항목은 적용으로 적는다. 뒤에 베타 축약 한 걸음을 더하면 대입이 된다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 프로그램으로 축약과 유형 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

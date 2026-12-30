@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 쌍과 단위 유형이 있는 계산에서 두 정리를 진술하고 증명은 다른 책에 맡긴다. 이 항목의 계산에는 쌍이 없고 상수가 있다."
   - ref: cslib-lean
-    loc: "Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/StrongNorm.lean:76–121"
+    loc: "Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/StrongNorm.lean:94–120"
     checked: original
     note: "soundness 가 (2), strong_norm 이 (3)에 해당한다. 출처는 추상화의 경우를 레덱스를 바꾸기 전으로 돌아가는 닫힘 조건으로 처리하고, 이 항목은 그 자리에 축약 높이의 합에 대한 귀납법으로 증명한 (1)을 쓴다."
+  - ref: open-logic-project-text
+    loc: "Normalization 절, 정규형에 닿는다는 정리와 그 증명, content/proof-theory/propositions-as-types/normalization.tex:127–157; 강정규화와 정규형의 유일성에 관한 문단, 171–195"
+    checked: original
+    note: "출처는 증명 항이 모두 정규형에 닿는다는 것을 레덱스의 계수(cut rank)에 대한 귀납법으로 증명하고, 어느 길로 축약해도 끝난다는 강정규화는 증명 없이 설명한다. 이 항목은 강정규화를 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 작은 항 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

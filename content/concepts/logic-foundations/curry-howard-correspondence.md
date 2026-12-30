@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 도출에서 항으로, 항에서 도출로 가는 두 번역을 주고 그것이 알파 동치를 빼면 서로 역이라고 적는다. 항에서 도출로 가는 쪽은 규칙을 하나씩 옮긴다고만 하고 자세한 것을 생략한다. 이 항목은 맥락이 집합인 판단을 쓰므로 도출과 항의 일대일 대응이 아니라 도출된다는 것과 항이 있다는 것의 동치를 증명한다. 출처는 짝, 성분, 두 끼워 넣기, 경우 나누기, 거짓에서 나오는 항을 새로운 꼴의 항으로 두고 ¬A 를 A → ⊥ 의 줄임말로 쓰지만, 여기서는 이것들을 상수로 두고 부정에도 상수 둘을 준다. 도출의 규칙과 항의 규칙을 짝짓는 길은 출처와 같다."
   - ref: open-logic-project-text
-    loc: "Proof Terms 절, content/proof-theory/propositions-as-types/proof-terms.tex:11–120; Types 절, content/proof-theory/propositions-as-types/types.tex:19–58; Converting Derivations to Proof Terms 절, content/proof-theory/propositions-as-types/proofs-to-terms.tex:22–36; Introduction 절의 대응표, content/proof-theory/propositions-as-types/introduction.tex:116–136"
+    loc: "Proof Terms 절, content/proof-theory/propositions-as-types/proof-terms.tex:11–120; Types 절, content/proof-theory/propositions-as-types/types.tex:19–58; Converting Derivations to Proof Terms 절, content/proof-theory/propositions-as-types/proofs-to-terms.tex:22–36; Recovering Derivations from Proof Terms 절, content/proof-theory/propositions-as-types/terms-to-proofs.tex:11–94; Introduction 절의 대응표, content/proof-theory/propositions-as-types/introduction.tex:116–136"
     checked: original
     note: "출처의 맥락은 변수와 논리식의 쌍의 집합이고, 추상화가 묶는 변수에 유형을 적어 항마다 유형이 하나뿐이게 한다. 이 항목은 항에 유형을 적지 않으므로 한 항이 여러 유형을 갖는다."
+  - ref: plfa
+    loc: "Negation 장, Excluded middle is irrefutable 절(em-irrefutable), src/plfa/part1/Negation.lagda.md:306–357; Connectives 장, Implication is function 절(currying), src/plfa/part1/Connectives.lagda.md:664–689"
+    checked: original
+    note: "'배중률의 이중부정의 증명 항'은 em-irrefutable 의 항과 같은 짜임이고, 출처는 부정이 A → ⊥ 여서 부정의 상수가 없다. '인수를 하나로 묶기와 풀기'의 두 항은 currying 의 두 함수와 같다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 프로그램으로 축약과 유형 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

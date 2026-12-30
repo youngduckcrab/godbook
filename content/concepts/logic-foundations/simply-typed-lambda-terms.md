@@ -14,9 +14,17 @@ sources:
     checked: original
     note: "출처의 유형은 기본 유형에서 →, ×, 1 로 만들고, 항은 묶는 변수에 유형을 적은 λx^A.M 과 쌍, 사영, ∗ 를 갖는다. 이 항목은 명제 논리식을 유형으로 쓰고, 항에 유형을 적지 않으며, 쌍 대신 유형을 정해 줄 수 있는 상수를 둔다. 출처의 맥락은 서로 다른 변수에 유형을 붙인 열이고 순서를 바꾸어도 된다고 하며, 이 항목의 맥락은 n 번째 자리가 변수 v_n 의 유형인 기호열이다."
   - ref: cslib-lean
-    loc: "Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/Basic.lean:38–63"
+    loc: "Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/Basic.lean:38–62"
     checked: original
     note: "Ty 가 유형, Typing 이 유형 규칙이다. 이 출처도 항에 유형을 적지 않는다. 규칙은 var, abs, app 셋이고, 유형은 기본 유형과 화살표로 만든다."
+  - ref: open-logic-project-text
+    loc: "Types 절, Definition 과 그 앞뒤, content/proof-theory/propositions-as-types/types.tex:19–86"
+    checked: original
+    note: "출처는 자연연역의 증명 항에 맥락에 대한 유형을 재귀로 정하고, 추상화가 묶는 변수에 유형을 적어 항마다 유형이 많아야 하나이게 한다. 유형이 논리식이라는 것은 이 항목과 같다. 쌍, 사영, 끼워 넣기, 경우 나누기, 거짓에서 나오는 항은 출처에서 따로 있는 꼴의 항이다."
+  - ref: plfa
+    loc: "Lambda 장, Syntax of types 절, src/plfa/part2/Lambda.lagda.md:958–980; Typing judgment 절, 1135–1201"
+    checked: original
+    note: "출처의 유형은 자연수의 유형과 화살표로 만들고, 항에 유형을 적지 않는다. 변수, 추상화, 적용의 규칙은 이 항목의 것과 같고, 자연수와 고정점의 규칙이 더 있다. 맥락은 이름에 유형을 붙여 늘어놓은 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 작은 항 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

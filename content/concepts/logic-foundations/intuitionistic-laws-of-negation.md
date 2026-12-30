@@ -18,6 +18,10 @@ sources:
     loc: "6.11절 Classical logic vs. intuitionistic logic, p.69 의 A ∨ ¬A 의 도출"
     checked: original
     note: "출처는 귀류법의 규칙을 더한 체계에서 A ∨ ¬A 를 도출하는데, 마지막 걸음 전까지가 ¬(A ∨ ¬A) 에서 ⊥ 을 얻는 도출이다. (8)의 증명은 ¬(A ∨ ¬A) 에서 ¬A 와 ¬¬A 를 (5)(i)로 한꺼번에 얻는다."
+  - ref: plfa
+    loc: "Negation 장, Negation 절(¬¬-intro, ¬¬¬-elim, contraposition), src/plfa/part1/Negation.lagda.md:77–138; Exercise ⊎-dual-×, 241–260; Excluded middle is irrefutable 절(em-irrefutable), 306–357"
+    checked: original
+    note: "출처는 부정을 A → ⊥ 로 두고 항으로 증명한다. ¬¬-intro, ¬¬¬-elim, contraposition, em-irrefutable 이 (2)(i), (2)(ii), (3)(ii), (8)이다. Exercise ⊎-dual-× 의 앞 물음은 (5)의 두 방향이고, 뒤 물음은 ¬(A × B) 와 (¬A) ⊎ (¬B) 사이의 더 약한 관계를 묻는데 (6)(i)이 그 한 방향이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 직관의 까닭에 빠진 경우, 출처의 줄 번호를 고쳤다."
 updated: 2026-12-30

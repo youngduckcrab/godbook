@@ -13,7 +13,7 @@ sources:
   - ref: selinger-lambda-calculus
     loc: "5.2절 Combinatory completeness, Theorem 5.1 의 증명, p.41–42; 5.3절, Remark 5.3, p.42; 5.4절 The failure of soundness for combinatory algebras, Example 5.8, p.44"
     checked: original
-    note: "출처는 조합 대수의 원소를 계수로 하는 다항식에서 같은 연산을 정하고 등식으로 적는다. 출처는 적용에서 x 가 나오는지와 관계없이 늘 s 를 쓰고, 이 항목은 x 가 나오지 않는 조합항을 통째로 𝐊에 맡긴다. (6)의 두 조합항은 Example 5.8 의 것이다. '두 변수를 묶기'는 5.2절의 Example 5.2 (d)(p.41)의 sii 를 쓴다."
+    note: "출처는 조합 대수의 원소를 계수로 하는 다항식에서 같은 연산을 정하고 등식으로 적는다. 출처는 적용에서 x 가 나오는지와 관계없이 늘 s 를 쓰고, 이 항목은 x 가 나오지 않는 조합항을 통째로 𝐊에 맡긴다. (6)의 두 조합항은 Example 5.8 의 것이다. '두 변수를 묶기'는 5.2절의 Example 5.2 (d)(p.41)의 sii 를 쓴다. (2)에 해당하는 등식은 Remark 5.3 에 있다."
   - ref: cslib-lean
     loc: "Cslib/Languages/CombinatoryLogic/Basic.lean:72–82, Polynomial.elimVar; 91, elimVar_correct; 121, toSKI; 127, toSKI_correct"
     checked: original

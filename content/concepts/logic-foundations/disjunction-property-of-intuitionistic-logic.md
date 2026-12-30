@@ -11,9 +11,9 @@ requires: [intuitionistic-natural-deduction, intuitionistic-laws-of-negation, cl
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "The Completeness Theorem 절(intuitionistic logic)의 둘째 연습문제, content/intuitionistic-logic/soundness-completeness/completeness-thm.tex:36–41"
+    loc: "The Completeness Theorem 절(intuitionistic logic)의 둘째 연습문제, content/intuitionistic-logic/soundness-completeness/completeness-thm.tex:36–41; Soundness of Natural Deduction 절의 둘째 연습문제, content/intuitionistic-logic/soundness-completeness/soundness-nd.tex:143–151; Intuitionistic Logic 절(beyond first-order logic)의 마지막 문단, content/first-order-logic/beyond/intuitionistic-logic.tex:220–222"
     checked: original
-    note: "(1)은 출처의 연습문제이다. 출처는 완전성 정리를 쓰라고 하며, A 가 참이 아닌 모형과 B 가 참이 아닌 모형으로 새 모형을 만들라는 실마리를 준다. 이 항목의 증명은 모형을 쓰지 않고, 논리식마다 0 이나 1 을 정하는 재귀와 도출에 대한 귀납으로 한다."
+    note: "(1)은 출처의 연습문제이다. 출처는 완전성 정리를 쓰라고 하며, A 가 참이 아닌 모형과 B 가 참이 아닌 모형으로 새 모형을 만들라는 실마리를 준다. 이 항목의 증명은 모형을 쓰지 않고, 논리식마다 0 이나 1 을 정하는 재귀와 도출에 대한 귀납으로 한다. soundness-nd.tex 의 연습문제는 (¬¬A → A) → (A ∨ ¬A) 가 도출되지 않음을 보이라는 것을 담고 있고, (3)이 A = ¬p 인 경우로 그것을 준다. 확인 질문의 (p₁ → p₂) ∨ (p₂ → p₁)도 그 연습문제의 첫째 식이다. '드 모르간의 법칙 하나가 도출되지 않는 까닭'의 식은 beyond/intuitionistic-logic.tex 가 크립키 모형으로 반례를 찾아 보라고 하는 식이다."
   - ref: selinger-lambda-calculus
     loc: "6.11절 Classical logic vs. intuitionistic logic, p.68–69(A ∨ ¬A 의 도출이 없다는 설명), p.70(Exercise 32)"
     checked: original

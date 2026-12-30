@@ -11,9 +11,9 @@ requires: [kripke-model, soundness-for-kripke-models, prime-sets-of-formulas, in
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "The Truth Lemma 절(intuitionistic logic), content/intuitionistic-logic/soundness-completeness/truth-lemma.tex:16–70; The Completeness Theorem 절, content/intuitionistic-logic/soundness-completeness/completeness-thm.tex:13–28; Decidability 절의 유한한 모형에 관한 정리의 진술, content/intuitionistic-logic/soundness-completeness/decidability.tex:19–21"
+    loc: "The Canonical Model 절(intuitionistic logic), content/intuitionistic-logic/soundness-completeness/canonical-model.tex:13–57; The Truth Lemma 절, content/intuitionistic-logic/soundness-completeness/truth-lemma.tex:16–70; The Completeness Theorem 절, content/intuitionistic-logic/soundness-completeness/completeness-thm.tex:13–28; Decidability 절의 유한한 모형에 관한 정리의 진술, content/intuitionistic-logic/soundness-completeness/decidability.tex:19–21"
     checked: original
-    note: "출처는 양의 정수의 유한열을 세계로 하고 열마다 prime 인 집합을 붙인 무한한 모형을 쓰며, 진리 보조정리의 부정의 경우를 연습으로 남긴다. 이 항목은 Φ-세계 자신을 세계로, 포함을 순서로 삼아 모형이 처음부터 유한하고, 부정의 경우도 적었다. 출처의 유한한 모형에 관한 정리에서는 진술만 견주었고, 출처의 증명은 따르지 않았다. 출처의 완전성 정리는 가정의 집합이 무한해도 되고, 이 항목은 유한한 경우만 다룬다."
+    note: "출처는 자연수의 유한열을 세계로 하고 열마다 prime 인 집합을 붙인 무한한 모형을 쓰며, 진리 보조정리의 부정의 경우를 연습으로 남긴다. 이 항목은 Φ-세계 자신을 세계로, 포함을 순서로 삼아 모형이 처음부터 유한하고, 부정의 경우도 적었다. 출처의 유한한 모형에 관한 정리에서는 진술만 견주었고, 출처의 증명은 따르지 않았다. 출처의 완전성 정리는 가정의 집합이 무한해도 되고, 이 항목은 유한한 경우만 다룬다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 직관의 까닭에 빠진 경우, 출처의 줄 번호를 고쳤다."
 updated: 2026-12-30

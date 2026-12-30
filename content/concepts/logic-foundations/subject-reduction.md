@@ -22,6 +22,10 @@ sources:
     loc: "Type Preservation 절, Proposition 과 그 증명, content/proof-theory/propositions-as-types/type-preservation.tex:24–96"
     checked: original
     note: "출처는 자연연역의 증명 항에 대해 진술하고, 유도 안의 부분 유도를 바꾸어 증명한다. 이 항목은 항에 대한 귀납법과 되읽기로 증명한다."
+  - ref: plfa
+    loc: "Properties 장, Preservation 절, src/plfa/part2/Properties.lagda.md:770–846; Exercise subject_expansion, 1308–1321"
+    checked: original
+    note: "preserve 는 빈 맥락에서 유형을 갖는 항의 한 걸음에 대한 것으로, 대입 보조정리를 써서 유형 판단에 대한 귀납으로 증명한다. 출처의 축약은 인수가 값일 때만 베타 걸음을 하고 추상화 안으로 들어가지 않는다. Exercise subject_expansion 은 축약한 뒤의 유형을 앞의 항이 갖지 않는 예를 찾으라는 것으로 (4)와 같은 물음이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 작은 항 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

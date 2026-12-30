@@ -11,9 +11,9 @@ requires: [combinatory-term-and-weak-reduction, weak-reduction-is-confluent, bra
 proof: full
 sources:
   - ref: selinger-lambda-calculus
-    loc: "5.4절 The failure of soundness for combinatory algebras, Example 5.8, p.43–45; 5.5절 Lambda algebras, 번역의 Definition 과 Lemma 5.10, 5.11, Exercise 21, p.46"
+    loc: "5.4절 The failure of soundness for combinatory algebras, Example 5.8, p.43–45; 5.5절 Lambda algebras, 번역의 Definition 과 Lemma 5.10, 5.11, Exercise 21, p.46; 5.2절 Combinatory completeness, Example 5.2 (d), p.41"
     checked: original
-    note: "출처는 이름 있는 람다 항을 알파 동치로 묶어 쓰고 번역을 추상화에 대한 재귀로 적는다. 이 항목의 람다 항은 드브라윈 항이므로 그런 함수가 있다는 것을 (1)에서 보인다. (4)는 Lemma 5.10 이고 출처는 베타 동치로 적으며 증명을 Exercise 21 로 둔다. (6)의 둘째 부분은 Example 5.8 의 두 항을 쓴다. 출처의 괄호 추상화는 적용에서 늘 s 를 쓰므로 번역의 결과가 이 항목의 것과 다를 수 있다."
+    note: "출처는 이름 있는 람다 항을 알파 동치로 묶어 쓰고 번역을 추상화에 대한 재귀로 적는다. 이 항목의 람다 항은 드브라윈 항이므로 그런 함수가 있다는 것을 (1)에서 보인다. (4)는 Lemma 5.10 이고 출처는 베타 동치로 적으며 증명을 Exercise 21 로 둔다. (6)의 둘째 부분은 Example 5.8 의 두 항을 쓴다. 출처의 괄호 추상화는 적용에서 늘 s 를 쓰므로 번역의 결과가 이 항목의 것과 다를 수 있다. '스스로에게 적용하는 항의 번역'의 𝐒𝐈𝐈는 Example 5.2 (d)의 sii 이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 작은 조합항과 순수한 항 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

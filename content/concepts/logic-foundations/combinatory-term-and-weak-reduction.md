@@ -10,13 +10,13 @@ summary: 변수와 두 상수 𝐒, 𝐊를 적용만으로 이은 항이 조합
 requires: [lambda-term, renaming-and-simultaneous-substitution, free-variables-of-a-lambda-term, named-abstraction, confluence-of-a-relation, closure-under-operations, relation, equivalence-relation]
 sources:
   - ref: selinger-lambda-calculus
-    loc: "5.3절 Combinatory algebras, Example 5.6 과 Exercise 20, p.43"
+    loc: "5.3절 Combinatory algebras, Example 5.6 과 Exercise 20, p.43; 5.2절 Combinatory completeness, Example 5.2, p.41"
     checked: original
-    note: "출처는 변수와 S, K 에서 적용으로 만든 항의 집합 C 와 그 위의 한 걸음 축약을 정한다. 이 항목은 그것을 람다 항의 집합 안에서 상수 둘만 허락하고 추상화를 뺀 부분집합으로 정한다. 출처는 이 축약을 아래 글자 c 로, 이 항목은 w 로 쓴다. 𝐈 = 𝐒𝐊𝐊는 5.2절 Example 5.2 (a)(p.41)의 i = skk 와 같다."
+    note: "출처는 변수와 S, K 에서 적용으로 만든 항의 집합 C 와 그 위의 한 걸음 축약을 정한다. 이 항목은 그것을 람다 항의 집합 안에서 상수 둘만 허락하고 추상화를 뺀 부분집합으로 정한다. 출처는 이 축약을 아래 글자 c 로, 이 항목은 w 로 쓴다. 𝐈 = 𝐒𝐊𝐊는 5.2절 Example 5.2 (a)(p.41)의 i = skk 와 같다. '제자리로 돌아오는 조합항'의 𝐒𝐈𝐈는 같은 Example 의 (d) sii 이고, '𝐒𝐊 는 두 인수를 받아야 𝐊𝐈 와 같은 일을 한다'의 𝐊𝐈는 (c) ki 이다."
   - ref: cslib-lean
-    loc: "Cslib/Languages/CombinatoryLogic/Defs.lean:44–53, SKI; 같은 파일:78–88, Red"
+    loc: "Cslib/Languages/CombinatoryLogic/Defs.lean:44–53, SKI; 같은 파일:78–88, Red; Cslib/Languages/CombinatoryLogic/Basic.lean:161–166, R; 203–209, Del"
     checked: original
-    note: "출처의 항에는 변수가 없고 I 가 셋째 상수이며, I 를 줄이는 규칙이 따로 있다."
+    note: "출처의 항에는 변수가 없고 I 가 셋째 상수이며, I 를 줄이는 규칙이 따로 있다. R 은 x 와 y 를 받아 yx 로 가는 항으로 '두 인수의 순서를 바꾸는 조합항'과 같은 일을 하고, Del 은 x 를 받아 xx 로 가는 항으로 '제자리로 돌아오는 조합항'의 W 와 같은 일을 한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 작은 조합항과 순수한 항 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

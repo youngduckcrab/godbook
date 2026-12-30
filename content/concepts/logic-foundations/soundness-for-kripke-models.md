@@ -11,9 +11,9 @@ requires: [kripke-model, intuitionistic-natural-deduction, propositional-formula
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Soundness of Natural Deduction 절(intuitionistic logic), 건전성 정리와 증명, content/intuitionistic-logic/soundness-completeness/soundness-nd.tex:18–134, 연습문제, 같은 파일:136–151; The Completeness Theorem 절의 셋째 연습문제, content/intuitionistic-logic/soundness-completeness/completeness-thm.tex:43–46"
+    loc: "Soundness of Natural Deduction 절(intuitionistic logic), 건전성 정리와 증명, content/intuitionistic-logic/soundness-completeness/soundness-nd.tex:18–134, 연습문제, 같은 파일:136–151; The Completeness Theorem 절의 셋째 연습문제, content/intuitionistic-logic/soundness-completeness/completeness-thm.tex:43–46; Intuitionistic Logic 절(beyond first-order logic)의 마지막 문단, content/first-order-logic/beyond/intuitionistic-logic.tex:220–222"
     checked: original
-    note: "출처는 귀납의 각 경우를 도출의 마지막 규칙으로 나누고, ¬I 와 ¬E 의 경우를 연습으로 남긴다. 이 항목은 아홉 꼴을 모두 적었다. (3)(vii)은 출처의 연습문제의 첫째 식이다. (4)(ii)는 순서가 선형인 모형에 관한 출처의 연습문제이다."
+    note: "출처는 귀납의 각 경우를 도출의 마지막 규칙으로 나누고, ¬I 와 ¬E 의 경우를 연습으로 남긴다. 이 항목은 아홉 꼴을 모두 적었다. (3)(vii)은 출처의 연습문제의 첫째 식이고, (3)(viii)은 beyond/intuitionistic-logic.tex 가 반례가 되는 모형을 만들어 보라고 하는 식이다. (4)(ii)는 순서가 선형인 모형에 관한 출처의 연습문제이다."
   - ref: selinger-lambda-calculus
     loc: "6.11절 Classical logic vs. intuitionistic logic, p.68–70(배중률, 귀류법, 퍼스의 법칙이 직관주의로 도출되지 않는다는 서술)"
     checked: original

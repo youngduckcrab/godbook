@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "출처는 강정규화 정리를 진술하고 증명은 다른 책에 맡긴다. 이 항목의 집합은 그 증명을 위한 준비이다."
   - ref: cslib-lean
-    loc: "Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/StrongNorm.lean:32–73"
+    loc: "Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/StrongNorm.lean:32–70; Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/StrongNorm.lean:75–84, Neutral"
     checked: original
     note: "semanticMap 이 이 항목의 집합과 같은 재귀로 정한 것이다. 출처가 그 집합에 대해 증명하는 성질(Saturated)은 다르다. 출처의 중립 항은 변수가 강정규화하는 인수를 받은 항이고, 닫힘은 레덱스를 바꾼 항에서 바꾸기 전의 항으로 가는 조건으로 적는다. 이 항목의 중립 항은 추상화가 아닌 항이고, 한 걸음 간 항이 모두 드는지로 적는다."
 status: reviewed

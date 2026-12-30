@@ -12,11 +12,11 @@ sources:
   - ref: selinger-lambda-calculus
     loc: "7.1절 Definitions, p.71–72"
     checked: original
-    note: "출처는 끝없는 축약의 열이 없는 항을 강정규화하는 항이라 하고, 정규형에 닿는 항을 약정규화하는 항이라 한다. 이 항목은 열의 길이에 상한이 있다는 것으로 정의하고, (6)과 (7)의 (i)에서 베타 축약에서는 두 정의가 같다는 것을 증명한다."
+    note: "출처는 끝없는 축약의 열이 없는 항을 강정규화하는 항이라 하고, 정규형에 닿는 항을 약정규화하는 항이라 한다. 이 항목은 열의 길이에 상한이 있다는 것으로 정의하고, (6)과 (7)의 (i)에서 베타 축약에서는 두 정의가 같다는 것을 증명한다. p.72 의 예 가운데 Ω 와 (λx.y)Ω 가 (7)의 (vii)에 해당하고, 정규형이 모두 강정규화한다는 것은 (3)의 일부이다."
   - ref: cslib-lean
-    loc: "Cslib/Foundations/Relation/Defs.lean:116; Cslib/Foundations/Relation/Termination.lean:31–78; Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/StrongNorm.lean:33–106"
+    loc: "Cslib/Foundations/Relation/Defs.lean:114–120; Cslib/Foundations/Relation/Termination.lean:31–78; Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/StrongNorm.lean:33–116"
     checked: original
-    note: "출처의 SN 은 모든 다음 원소가 SN 이면 SN 이라는 귀납적 정의이다. 이 항목의 (2)는 갈래가 유한할 때 그 조건을 증명한다. sn_app_left, sn_app_right, sn_abs 가 (7)의 (iii)–(v)의 부분이다."
+    note: "출처의 SN 은 모든 다음 원소가 SN 이면 SN 이라는 귀납적 정의이다. 이 항목의 (2)는 갈래가 유한할 때 그 조건을 증명한다. Termination.lean 의 SN.of_rel 이 (1)의 앞부분, SN.normalizable 이 (3)의 둘째 문장, SN.iff_isEmpty_chain 은 출처의 SN 이 끝없는 열이 없다는 것과 같다는 진술로 (6)에 대응한다. StrongNorm.lean 의 sn_app_left 와 sn_app_right 는 (7)의 (iv)의 앞부분, sn_neutral 은 (vi)에서 머리가 변수일 때의 한 방향이고, sn_abs 는 M 에 N 을 넣은 항이 강정규화하면 λM 도 강정규화한다는 것으로 (v)와 (iii)을 이은 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 작은 항 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

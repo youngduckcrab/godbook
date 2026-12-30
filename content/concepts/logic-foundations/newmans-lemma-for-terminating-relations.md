@@ -11,13 +11,17 @@ requires: [confluence-of-a-relation, strongly-normalizing-term, relation, string
 proof: full
 sources:
   - ref: cslib-lean
-    loc: "Cslib/Foundations/Relation/Confluence.lean:248–265"
+    loc: "Cslib/Foundations/Relation/Confluence.lean:248–265; 같은 파일:215–217, 235–237, 241–243; Cslib/Foundations/Relation/Defs.lean:118–120"
     checked: original
-    note: "terminating_toConfluent 가 (2)의 한 방향이다. 출처는 교환하는 두 관계에 대한 진술을 먼저 증명하고 두 관계를 같게 두며, 정초 관계에 대한 귀납법을 쓴다. 이 항목은 축약 높이에 대한 귀납법을 쓰고, 한 원소에 대한 진술 (1)을 먼저 증명한다. 출처의 끝난다는 정의는 걸음을 거꾸로 본 관계가 정초라는 것이다."
+    note: "terminating_toConfluent 가 (2)의 한 방향이고, Confluent.to_locallyConfluent 가 거꾸로 방향이다. 215–217행과 235–237행은 합류와 정규형이 하나라는 것을 잇는 진술로 (3)의 첫 문장에 해당한다. 출처는 교환하는 두 관계에 대한 진술을 먼저 증명하고 두 관계를 같게 두며, 정초 관계에 대한 귀납법을 쓴다. 이 항목은 축약 높이에 대한 귀납법을 쓰고, 한 원소에 대한 진술 (1)을 먼저 증명한다. 출처의 끝난다는 정의는 걸음을 거꾸로 본 관계가 정초라는 것이다."
   - ref: open-logic-project-text
-    loc: "Normalization 절, Newman's Lemma, content/proof-theory/propositions-as-types/normalization.tex:224–251"
+    loc: "Normalization 절, Newman's Lemma, content/proof-theory/propositions-as-types/normalization.tex:224–251; 같은 절의 합류와 정규형에 관한 문단, 같은 파일:180–195"
     checked: original
     note: "출처는 서로 다른 두 정규형을 갖는 항에서 그런 항으로 끝없이 갈 수 있다는 모순으로 증명한다. 이 항목의 증명은 직접 만나는 원소를 만든다."
+  - ref: selinger-lambda-calculus
+    loc: "4.3절 Preliminary remarks on the proof of the Church-Rosser Theorem, Figure 2, p.30–31"
+    checked: original
+    note: "출처는 한 걸음씩 갈라진 두 항이 다시 만난다는 성질 (b)가 합류 (a)를 주지 않는다고 적고, 끝없이 내려가는 그림으로 그런 관계를 보인다. '끝나지 않으면 국소 합류해도 합류하지 않을 수 있다'와 같은 사실이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 작은 항 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

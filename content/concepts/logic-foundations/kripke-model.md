@@ -10,9 +10,9 @@ summary: "부분순서로 이어진 세계들과, 세계마다 어떤 명제 변
 requires: [propositional-formula, recursion-on-propositional-formulas, partial-order, power-set, subset, truth-assignment, intuitionistic-natural-deduction]
 sources:
   - ref: open-logic-project-text
-    loc: "Relational models 절(intuitionistic logic), 모형과 세계에서의 참의 정의, content/intuitionistic-logic/semantics/relational-models.tex:20–52, 연습문제와 단조성 명제, 같은 파일:54–70; Semantic Notions 절, content/intuitionistic-logic/semantics/semantic-notions.tex:13–20(귀결), 42–59(제한)"
+    loc: "Relational models 절(intuitionistic logic), 모형과 세계에서의 참의 정의, content/intuitionistic-logic/semantics/relational-models.tex:20–52, 연습문제와 단조성 명제, 같은 파일:54–70; Semantic Notions 절, content/intuitionistic-logic/semantics/semantic-notions.tex:13–20(귀결), 42–59(제한); Propositions 절, content/intuitionistic-logic/semantics/propositions.tex:13–50; Intuitionistic Logic 절(beyond first-order logic)의 크립키 모형, content/first-order-logic/beyond/intuitionistic-logic.tex:200–219"
     checked: original
-    note: "출처는 참을 논리식에 대한 귀납적 정의로 적는다. 이 항목은 논리식마다 그 논리식이 참인 세계의 집합을 재귀로 정하고, 그 집합에 든다는 것을 참이라고 정했다. (2)는 출처의 단조성 명제, (4)(i)은 출처의 연습문제이고 출처는 둘의 증명을 연습으로 남긴다. (5)는 출처가 세계 하나의 위쪽 전체로 제한하는 것을 위로 닫힌 부분집합으로 제한하는 것으로 넓혀 적었다. 출처는 순서를 R 로 쓴다."
+    note: "출처는 참을 논리식에 대한 귀납적 정의로 적는다. 논리식이 참인 세계의 집합은 Propositions 절에서 따로 재귀로 정하고, 세계에서 참인 것과 그 집합에 드는 것이 같다는 것을 연습으로 남긴다. 이 항목은 같은 재귀로 집합을 먼저 정하고, 그 집합에 든다는 것을 참이라고 정했다. beyond/intuitionistic-logic.tex 의 모형은 순서에 가장 작은 원소가 있을 것을 요구한다. (2)는 출처의 단조성 명제, (4)(i)은 출처의 연습문제이고 출처는 둘의 증명을 연습으로 남긴다. (5)는 출처가 세계 하나의 위쪽 전체로 제한하는 것을 위로 닫힌 부분집합으로 제한하는 것으로 넓혀 적었다. 출처는 순서를 R 로 쓴다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 직관의 까닭에 빠진 경우, 출처의 줄 번호를 고쳤다."
 updated: 2026-12-30

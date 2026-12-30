@@ -12,11 +12,15 @@ sources:
   - ref: open-logic-project-text
     loc: "Natural Deduction 절(intuitionistic logic), 첫 문단과 규칙들, content/intuitionistic-logic/introduction/natural-deduction.tex:13–163; 같은 절의 명제와 그 증명(직관주의로 도출되면 고전 논리에서도 도출된다), 같은 파일:236–246"
     checked: original
-    note: "출처는 첫 문장에서 고전 귀류 규칙이 없는 자연연역을 직관주의 논리의 표준적인 도출 체계라고 적고, 도출을 나무로 둔다. 이 항목은 판단의 집합을 규칙으로 닫는 꼴로 적었다. 출처는 부정을 A → ⊥ 의 줄임말로 보고 부정의 두 규칙을 '있었다면 이런 꼴'이라며 보이지만(natural-deduction.tex:144–163), 이 항목은 부정이 따로 있는 연결사이므로 두 규칙을 규칙으로 둔다. (1)은 출처의 236–246행의 명제이고, 출처의 까닭(직관주의의 규칙은 모두 고전 자연연역의 규칙이다)과 같다."
+    note: "출처는 첫 문장에서 고전 귀류 규칙이 없는 자연연역을 직관주의 논리의 표준적인 도출 체계라고 적고, 도출을 나무로 둔다. 이 항목은 판단의 집합을 규칙으로 닫는 꼴로 적었다. 출처는 부정을 A → ⊥ 의 줄임말로 보고 부정의 규칙은 꼭 필요하지 않다고 적은 뒤 두 규칙의 꼴을 보이지만(natural-deduction.tex:144–163), 이 항목은 부정이 따로 있는 연결사이므로 두 규칙을 규칙으로 둔다. (1)은 출처의 236–246행의 명제이고, 출처의 까닭(직관주의의 규칙은 모두 고전 자연연역의 규칙이다)과 같다."
   - ref: selinger-lambda-calculus
-    loc: "6.3절 Propositional intuitionistic logic, p.56–58(∧, →, ⊤ 의 규칙); 6.10절 Disjunction and sum types, p.66–67(∨, ⊥ 의 규칙); 6.11절 Classical logic vs. intuitionistic logic, p.68–69(고전 논리와 다른 점)"
+    loc: "6.3절 Propositional intuitionistic logic, p.56–58(∧, →, ⊤ 의 규칙); 6.10절 Disjunction and sum types, p.66(∨, ⊥ 의 규칙); 6.11절 Classical logic vs. intuitionistic logic, p.68–69(고전 논리와 다른 점)"
     checked: original
     note: "출처는 가정마다 이름을 붙이고, ⊤ 를 따로 있는 논리식으로 두며, 부정을 A → ⊥ 의 줄임말로 쓴다. 이 항목의 맥락은 이름 없는 논리식의 유한집합이고 ⊤ 는 ¬⊥ 의 줄임말이다. 출처는 6.11절에서 고전 논리와 다른 점이 귀류법의 규칙이 없고 A ∨ ¬A 를 공리로 두지 않는 것이라고 적는다."
+  - ref: cslib-lean
+    loc: "Cslib/Logics/Propositional/NaturalDeduction/Basic.lean:93–119, Derivation; 210–245, 약화; 305–312, 자르기; 370–392, 대입"
+    checked: original
+    note: "출처의 도출은 논리식의 유한집합과 논리식에 대한 귀납적 유형이고 직관주의의 규칙만 두며, 고전 논리는 공리를 더해 얻는다. 부정은 A → ⊥ 의 줄임말이다. 약화, 자르기, 원자 논리식에 논리식을 넣는 대입을 도출에 대해 증명하는 것이 이 항목의 (3)과 (7)에 해당한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 직관의 까닭에 빠진 경우, 출처의 줄 번호를 고쳤다."
 updated: 2026-12-30

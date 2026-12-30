@@ -14,6 +14,10 @@ sources:
     loc: "Lindenbaum's Lemma 절(intuitionistic logic) 끝의 연습문제, content/intuitionistic-logic/soundness-completeness/lindenbaum.tex:136–140; Intuitionistic Logic 절(beyond first-order logic)의 이중부정 번역과 두 정리, content/first-order-logic/beyond/intuitionistic-logic.tex:135–179"
     checked: original
     note: "lindenbaum.tex 의 연습문제는 Γ 에서 ⊥ 이 직관주의로 도출되지 않으면 Γ 를 모두 참으로 하는 할당이 있음을 보이라는 것으로, (3)의 한 방향을 만족가능으로 적은 것이다. beyond/intuitionistic-logic.tex 는 논리식 안의 원자 논리식, ∨, ∃ 자리마다 이중부정을 붙이는 번역 A^N 을 정하고, Γ 에서 A 가 고전 논리로 도출되면 Γ^N 에서 A^N 이 직관주의로 도출된다고 증명 없이 진술한다. 이 항목의 (1)은 맨 앞에만 이중부정을 붙이고 가정은 그대로 두는 명제 논리의 꼴이다. 출처는 콜모고로프와 글리벤코가 명제 논리에서 이런 번역을 가지고 있었다고 적는다."
+  - ref: plfa
+    loc: "Negation 장, Intuitive and Classical logic 절, src/plfa/part1/Negation.lagda.md:286–295"
+    checked: original
+    note: "출처는 배중률을 공리로 더하면 두 논리가 같아진다는 것과, 콜모고로프가 고전 논리의 정리인 것과 번역이 직관주의 논리의 정리인 것이 같아지는 이중부정 번역을 주었다는 것을 역사로 적는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 직관의 까닭에 빠진 경우, 출처의 줄 번호를 고쳤다."
 updated: 2026-12-30

@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "출처는 p.53 에서 항의 꼴마다 유형 규칙이 정확히 하나라고 적고 λx.xx 가 유형을 갖지 않는다고 하며, 그 증명은 연습문제로 둔다. 유형의 대입은 Theorem 6.1 의 증명이 가리키는 보조정리이다. 예시의 λλ(v_1(v_1v_0)) 은 출처가 p.53 에서 유도를 적는 항 λx.λy.x(xy) 이다."
   - ref: cslib-lean
-    loc: "Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/Basic.lean:70–121"
+    loc: "Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/Basic.lean:70–125"
     checked: original
     note: "perm, weaken, subst_aux, preservation_open 이 이 항목의 (2)와 (3)에 해당한다. 출처의 맥락은 이름에 유형을 붙인 목록이어서 순서 바꾸기와 약화를 따로 증명하고, 이 항목은 이름 바꾸기 하나로 묶어 증명한다."
+  - ref: open-logic-project-text
+    loc: "Types 절의 자기 적용에 관한 문단, content/proof-theory/propositions-as-types/types.tex:78–86"
+    checked: original
+    note: "출처는 λx.xx 가 유형을 갖지 않는 까닭을, 앞의 x 의 유형 A → B 의 진부분논리식이 A 여서 둘이 같을 수 없다는 것으로 설명한다. (5)에 해당한다."
+  - ref: plfa
+    loc: "Properties 장, Renaming 절(rename), src/plfa/part2/Properties.lagda.md:387–447; Substitution 절(subst), 547–591; Lambda 장, Non-examples 절, src/plfa/part2/Lambda.lagda.md:1377–1400"
+    checked: original
+    note: "rename 은 변수의 유형을 지키는 바꾸기가 유형 판단을 옮긴다는 것으로 (2)의 한 방향이고, subst 는 닫힌 항을 넣는 경우의 대입 보조정리로 (3)에 해당한다. Non-examples 절은 λx.xx 가 빈 맥락에서 유형을 갖지 않는다는 것을 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 작은 항 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

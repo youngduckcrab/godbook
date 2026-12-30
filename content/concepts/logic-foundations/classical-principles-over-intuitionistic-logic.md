@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 귀류법의 규칙, A ∨ ¬A, 퍼스의 법칙을 직관주의 논리에 더한 체계가 모두 고전 논리와 같다고 요약한다. 이 항목은 체계에 공리를 더하는 대신 그 꼴의 논리식 전체를 가정의 집합에 더하는 것으로 적었다. (2)의 (a)에서 (b)로 가는 증명의 ⊥C 의 경우가 출처 p.69 의 둘째 도출이고, (1)(iii)이 p.70 의 도출을 이중부정 제거의 꼴로 적은 것이다. 출처의 Exercise 32 는 귀류법의 규칙으로 퍼스의 법칙을 증명하라는 것이고, (1)(iv)는 그 도출에서 귀류법의 규칙이 쓰이는 곳을 ¬¬A → A 하나로 줄인 것이다."
   - ref: cslib-lean
-    loc: "Cslib/Logics/Propositional/NaturalDeduction/Lemmas.lean:61–73(lem, peirce), 90–101(instIsClassicalLEM, instIsClassicalPeirce)"
+    loc: "Cslib/Logics/Propositional/NaturalDeduction/Lemmas.lean:60–73(lem, peirce), 90–102(instIsClassicalLEM, instIsClassicalPeirce)"
     checked: original
     note: "출처는 이중부정 제거가 있는 이론에서 배중률과 퍼스의 법칙을 도출하고, 배중률이나 퍼스의 법칙을 공리로 둔 이론에서 이중부정 제거를 도출한다. (1)의 네 도출과 같은 방향들이다."
   - ref: open-logic-project-text
     loc: "Intuitionistic Logic 절(beyond first-order logic), 공리꼴의 동등성에 관한 정리와 그 뒤의 문장, content/first-order-logic/beyond/intuitionistic-logic.tex:114–126"
     checked: original
     note: "출처는 직관주의로 (¬A → ⊥) → A, A ∨ ¬A, ¬¬A → A 의 공리꼴이 동등하다고 진술하고 증명은 연습으로 남긴다. (1)(i)(ii)가 뒤의 두 꼴 사이의 도출이다."
+  - ref: plfa
+    loc: "Negation 장, Exercise Classical, src/plfa/part1/Negation.lagda.md:399–413"
+    checked: original
+    note: "출처의 연습문제는 배중률, 이중부정 제거, 퍼스의 법칙과 다른 두 원리를 모든 A, B 에 대한 진술로 두고 어느 하나가 나머지를 모두 준다는 것을 보이라고 한다. (2)의 (b), (c), (d)가 앞의 셋에 해당한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 직관의 까닭에 빠진 경우, 출처의 줄 번호를 고쳤다."
 updated: 2026-12-30

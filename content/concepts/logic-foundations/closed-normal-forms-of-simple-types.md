@@ -11,9 +11,13 @@ requires: [simply-typed-lambda-terms, generation-and-substitution-for-typing, su
 proof: full
 sources:
   - ref: selinger-lambda-calculus
-    loc: "6.1절, p.53; 6.2절 Connections to propositional logic, p.54; 7.2절, p.72"
+    loc: "6.1절, p.53; 6.2절 Connections to propositional logic, p.54; 7.2절, p.72; 6.11절 Classical logic vs. intuitionistic logic, Exercise 32, p.70; 8.8절, Proposition 8.8, 8.9, p.83–84"
     checked: original
-    note: "출처는 p.53 에서 λx.xx 가 유형을 갖지 않는다고 하고, p.54 에서 일곱 유형에 대해 닫힌 항이 있는지를 묻고 항을 적거나 찾을 수 없다고 적는다. 그 가운데 A → A → A 의 두 항은 이 항목의 (4)에서 C 가 화살표가 아닌 유형일 때의 것이다. p.72 는 Ω 가 유형을 갖지 않는 것이 우연이 아니라고 적고 두 정규화 정리를 진술한다."
+    note: "출처는 p.53 에서 λx.xx 가 유형을 갖지 않는다고 하고, p.54 에서 일곱 유형에 대해 닫힌 항이 있는지를 묻고 항을 적거나 찾을 수 없다고 적는다. 그 가운데 A → A → A 의 두 항은 이 항목의 (4)에서 C 가 화살표가 아닌 유형일 때의 것이다. p.72 는 Ω 가 유형을 갖지 않는 것이 우연이 아니라고 적고 두 정규화 정리를 진술한다. '화살표가 겹친 유형에 닫힌 항이 없다는 것을 확인하기'의 유형은 Exercise 32 의 퍼스의 법칙이다. Proposition 8.8 과 8.9 는 유형 변수를 묶는 체계(System F)에서 bool 과 nat 의 닫힌 항을 긴 정규형으로 구하는 것으로, 머리 변수를 차례로 고르는 길이 (4)와 (5)의 것과 같다. 출처는 βη 동치로 견주므로 (5)의 𝖨 와 λλF₁ 을 나누지 않는다."
+  - ref: open-logic-project-text
+    loc: "Types 절, 자기 적용과 ⊥ 에 관한 문단, content/proof-theory/propositions-as-types/types.tex:78–101"
+    checked: original
+    note: "출처는 λx.xx 가 유형을 갖지 않는다는 것과, 자연연역이 무모순이므로 유형이 ⊥ 인 닫힌 증명 항이 없다는 것을 적는다. 뒤의 것은 (3)의 ⊥ 의 경우에 해당하고, 이 항목은 정규형의 꼴에서 얻는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 작은 항 전수 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30
