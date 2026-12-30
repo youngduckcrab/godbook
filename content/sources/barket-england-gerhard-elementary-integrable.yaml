@@ -1,0 +1,10 @@
+type: paper
+authors: [Rashid Barket, Matthew England, Jürgen Gerhard]
+title: "Generating Elementary Integrable Expressions"
+edition: "arXiv:2306.15572v1"
+year: 2023
+url: https://arxiv.org/abs/2306.15572
+arxiv: "2306.15572"
+access: open
+license: "CC BY 4.0 (arXiv 초록 쪽의 표시)"
+note: "PDF 는 18쪽이고 인쇄된 쪽 = PDF 쪽 이다. 리우빌 정리, 초월 확대에서의 에르미트 환원과 로트슈타인–트레거 방법의 진술(7–9쪽)이 있고 증명은 다른 문헌을 가리킨다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 이 사이트는 문장과 예를 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 2026-12-30 에 받은 PDF 의 sha256 은 b9472eeb9cca4da18b10618f3a91a4101b6d12ff212dc33bb6dd9ef774b7729e 이다."

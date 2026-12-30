@@ -1,0 +1,10 @@
+type: paper
+authors: [F. Nicacio]
+title: "Williamson theorem in classical, quantum, and statistical physics"
+edition: arXiv:2106.11965v2
+year: 2021
+url: https://arxiv.org/abs/2106.11965
+arxiv: "2106.11965"
+access: open
+license: CC BY 4.0
+note: "본문은 두 단으로 짜여 있고 뒤에 보충 자료가 붙어 있다. 정리와 증명의 줄거리는 p.4(식 (15)–(18))이다. 이 글은 S M Sᵀ = Λ 로 쓰고 이 사이트는 SᵀMS 로 쓰므로 옮길 때 전치를 바꾼다. PDF(22쪽, sha256 ca0971ef8209401b363284405a35ba2f30a85d1570659b67a429151099107e26)를 기준으로 삼고, 쪽수는 본문에 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

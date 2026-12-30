@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Tomáš Brauner]
+title: "Analytical Mechanics and Field Theory"
+edition: arXiv:2503.16568v1
+year: 2025
+url: https://arxiv.org/abs/2503.16568
+arxiv: "2503.16568"
+access: open
+license: CC BY-NC-ND 4.0
+note: "변경 금지 조건이 있으므로 문장과 그림을 옮기거나 번역하지 않고 위치만 인용한다. 물리학 강의 노트라 정리와 증명의 꼴이 아니고 미분가능성, 해의 존재 구간, 충돌 같은 조건을 적지 않는다. 야코비 항등식(p.118)과 흐름이 정준변환이라는 것의 증명은 생략한다고 적혀 있다. PDF(313쪽, sha256 e44a3236908773943d7645e0169482ffc38424f1d437deb58d658cd0eab94135)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 인쇄 쪽 = PDF 쪽 − 12 이다. (4.41)의 η₂ = x₃√m 은 η₃ 의 잘못으로 읽힌다."

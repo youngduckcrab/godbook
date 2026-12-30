@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Maciej Dunajski]
+title: "Integrable systems"
+edition: arXiv:2601.04077v1
+year: 2026
+url: https://arxiv.org/abs/2601.04077
+arxiv: "2601.04077"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "문장과 그림을 옮기지 않고 위치만 인용한다. 1장이 유한차원 해밀턴계의 적분가능성이다. 아르놀트–리우빌 정리(Theorem 1.2.2, p.9)의 증명은 p.9–13 과 부록 A(p.86–87)에 나뉘어 있고, 원환면의 순환 곡선이 상수에 따라 매끄럽게 움직인다는 것은 증명하지 않고 어려운 단계라고 각주에 적는다(p.11). 부록 A 의 증명은 고정군 Γ 를 유한 부분군이라고 적지만 이산 부분군이어야 한다. PDF(90쪽, sha256 5f458d91be8be6a13b4479e7f7268c957fb799bba785815bb5e1a118d285c7c8)를 기준으로 삼고, 쪽수는 쪽 아래에 인쇄된 번호이며 인쇄 쪽 = PDF 쪽 − 1 이다."

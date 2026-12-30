@@ -1,0 +1,9 @@
+type: web
+authors: [Chris Henson, David Wegmann, Elimia (Sehun Kim), Fabrizio Montesi, Haoxuan Yin, Chris Anto Fröschl, Maximiliano Onofre Martínez, Yijun Leng, Thomas Waring, Jesse Alama]
+title: "CSLib: The Lean library for Computer Science (leanprover/cslib)"
+edition: "GitHub 저장소, 커밋 7bd014c3103a415f912e34115e3ca4faf79ba952 (2026-12-29)"
+year: 2026
+url: https://github.com/leanprover/cslib
+access: open
+license: "Apache License 2.0 (저장소의 LICENSE)"
+note: "람다 계산(Cslib/Languages/LambdaCalculus), 결합 논리(Cslib/Languages/CombinatoryLogic), 명제 논리의 자연연역(Cslib/Logics/Propositional)의 형식 증명이다. 저자는 이 세 폴더의 파일 머리말에 나오는 이름이고 라이브러리 전체의 저자는 더 있을 수 있다. 쪽 번호가 없으므로 위치는 <파일>:<줄> 과 정리 이름으로 적는다. 묶인 변수는 지표로, 자유변수는 이름으로 쓴다(locally nameless). 형식 증명을 옮기지 않고 진술과 증명의 길을 가리키는 데만 쓴다. sha256: StandardReduction.lean 2b16efc889ff00ab68e31f4692018610d150a2a0b325016db48dee9e42120a1e, LeftmostReduction.lean d9aaa36ab155b36e185d3c98b85bbeec6fa2b5956de603e17c6efd6b671e4ec6, FullBetaEtaConfluence.lean 3abcf14d1eb9bdcc9c1a10f14eaefd5471fee345cec5a4bc59becc89580b40ff"
