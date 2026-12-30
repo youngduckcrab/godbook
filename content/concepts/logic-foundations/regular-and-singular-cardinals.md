@@ -17,7 +17,7 @@ sources:
   - ref: afp-cofinality-delta-system
     loc: "ordertype_in_cf_imp_not_cofinal, cf_idemp, regular_is_Card, InfCard_cf, cf_nat, Cofinality.thy:351, 977, 1008, 1044, 1137"
     checked: original
-    note: "공종도와 같은 서수가 기수라는 정리가 (1)의 (d)에, 공종도의 공종도가 자기 자신이라는 정리가 (5)에, ω 의 공종도가 (4)에 대응한다."
+    note: "공종도와 같은 서수가 기수라는 정리가 (1)의 (d)에, 공종도의 공종도가 자기 자신이라는 정리가 (5)에, ω 의 공종도가 (4)에 대응한다. ordertype_in_cf_imp_not_cofinal 은 순서형이 공종도보다 작은 부분집합이 공종이 아니라는 정리이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

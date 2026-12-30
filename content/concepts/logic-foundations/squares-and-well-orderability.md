@@ -13,11 +13,15 @@ sources:
   - ref: halbeisen-shelah-cardinals-without-choice
     loc: "Proposition 4.1 (2)와 Proposition 4.2 의 증명, p.5–6"
     checked: original
-    note: "출처는 '모든 무한 기수 m 에서 m = m²' 이 선택 공리와 동치라는 것을 타르스키가 1924년에 증명한 것으로 적고 증명은 다른 문헌으로 넘긴다. Proposition 4.2 의 증명에는 m + ℵ(m) = m · ℵ(m) 이면 m < ℵ(m) 이라는 타르스키의 관계를 m + ℵ(m) 의 제곱에 쓰는 길이 있다. (1)이 그 관계에 해당하고, (3)의 증명이 그 길이다. (1)의 증명은 이 사이트가 썼다."
+    note: "출처는 모든 무한 기수 m 에서 m = m² 이라는 문장이 선택 공리와 동치라는 것을 타르스키가 1924년에 증명한 것으로 적고 증명은 다른 문헌으로 넘긴다. Proposition 4.2 의 증명에는 m + ℵ(m) = m · ℵ(m) 이면 m < ℵ(m) 이라는 타르스키의 관계를 m + ℵ(m) 의 제곱에 쓰는 길이 있다. (1)이 그 관계에 해당하고, (3)의 증명이 그 길이다. (1)의 증명은 이 사이트가 썼다."
   - ref: open-logic-project-text
-    loc: "Hartogs' Lemma 와 비교 가능성 정리, content/set-theory/choice/hartogs.tex:12–70"
+    loc: "Hartogs' Lemma 와 비교 가능성 정리, content/set-theory/choice/hartogs.tex:12–74"
     checked: original
     note: "출처는 모든 두 집합의 크기를 비교할 수 있다는 것에서, A 로 단사로 들어가지 못하는 서수를 A 와 견주어 A 의 정렬을 얻는다. (1)의 증명도 하르톡스 정리를 같은 자리에서 쓴다."
+  - ref: mathlib4-set-theory
+    loc: "mul_eq_self, SetTheory/Cardinal/Arithmetic.lean:42"
+    checked: original
+    note: "모든 무한 기수 c 에서 c · c = c 라는 정리이다. 출처는 선택 공리를 쓰며, 크기가 c 인 집합의 가장 짧은 정렬을 잡아 증명한다. (3)의 (가)에서 (나)로 가는 방향에 대응한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

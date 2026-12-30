@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처의 공종 부분집합의 정의와 같고, 공종도도 출처처럼 공종 부분집합의 순서형 가운데 가장 작은 서수로 정했다. 출처는 서수의 공종도만 정한다. 여기서는 정렬집합 W 의 공종도를 집합 X 의 서수로 정하고 X 를 바꾸어도 같다는 것을 (5)로 증명했다."
   - ref: afp-cofinality-delta-system
-    loc: "cf 의 정의와 cf_succ, cf_zero_iff, cf_eq_one_iff, ordertype_in_cf_imp_not_cofinal, Limit_cf, Cofinality.thy:181, 249, 297, 317, 351, 1024"
+    loc: "cf 의 정의와 cf_succ, cf_zero_iff, cf_eq_one_iff, ordertype_in_cf_imp_not_cofinal, Limit_cf, cf_nat, Cofinality.thy:181, 249, 297, 317, 351, 1024, 1137"
     checked: original
-    note: "출처도 공종 부분집합의 순서형의 최소로 공종도를 정한다. 공종도가 0, 1 인 경우와 극한 서수의 공종도가 극한 서수라는 정리가 (6)에 대응한다."
+    note: "출처도 공종 부분집합의 순서형의 최소로 공종도를 정한다. 공종도가 0, 1 인 경우와 극한 서수의 공종도가 극한 서수라는 정리가 (6)에, 순서형이 공종도보다 작은 부분집합은 공종이 아니라는 정리(ordertype_in_cf_imp_not_cofinal)가 (3)에 대응한다. 예시 '$\\omega$와 $\\omega + 1$'은 출처의 cf_nat 과 cf_succ 와 같은 대상이다."
   - ref: mathlib4-set-theory
-    loc: "cof, cof_eq_zero_iff, cof_eq_one_iff, aleph0_le_cof, OrderIso.cof_congr, SetTheory/Cardinal/Cofinality/Basic.lean:34, 58, 74, 151, 179"
+    loc: "cof, cof_eq_zero_iff, cof_eq_one_iff, aleph0_le_cof, OrderIso.cof_congr, SetTheory/Cardinal/Cofinality/Basic.lean:34, 58, 74, 151, 179; cof_add_one, cof_omega0, SetTheory/Cardinal/Cofinality/Ordinal.lean:103, 130"
     checked: original
-    note: "출처는 공종도를 공종 부분집합의 크기의 최소, 곧 기수로 정한다. (4)와 (6)이 출처의 정리들에 대응한다."
+    note: "출처는 공종도를 공종 부분집합의 크기의 최소, 곧 기수로 정한다. (4)와 (6)이 앞의 정리들에 대응한다. 예시 '$\\omega$와 $\\omega + 1$'은 cof_omega0, cof_add_one 과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

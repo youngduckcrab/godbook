@@ -11,13 +11,13 @@ summary: "자리마다 A_i 가 B_i 보다 작으면 A_i 를 모두 모은 것이
 requires: [well-ordered-set, cofinality-by-cofinal-functions, cofinality, order-type-in-a-hartogs-set, initial-ordinals, number-of-functions, comparing-cardinalities, well-order-gives-choice-function, section-of-a-surjection, cantor-bernstein-theorem, cantors-theorem, sizes-of-function-sets-between-infinite-sets]
 sources:
   - ref: mathlib4-set-theory
-    loc: "sum_lt_prod, SetTheory/Cardinal/Order.lean:544–560; lt_power_cof_ord, SetTheory/Cardinal/Cofinality/Ordinal.lean:405"
+    loc: "cantor, sum_lt_prod, SetTheory/Cardinal/Order.lean:324, 544–560; lt_power_cof_ord, SetTheory/Cardinal/Cofinality/Ordinal.lean:405"
     checked: original
-    note: "출처의 증명도 합에서 곱으로의 전사를 가정하고 자리마다 빠진 값을 모아 모순을 얻는다. 출처는 빠진 값을 선택으로 고르고, 여기서는 B_i 를 한 정렬집합의 부분집합으로 두어 빠진 값 가운데 가장 작은 것을 쓴다. lt_power_cof_ord 가 (4)의 마지막 문장에 대응한다."
+    note: "출처는 기수의 부등식을 증명하므로 곱에서 합으로의 단사를 가정하고, 거기서 얻은 합에서 곱으로의 전사에서 자리마다 빠진 값을 모아 모순을 얻는다. 여기의 (1)은 이 뒷부분을 전사에 관한 정리로 따로 적은 것이다. 출처는 빠진 값을 선택으로 고르고, 여기서는 B_i 를 한 정렬집합의 부분집합으로 두어 빠진 값 가운데 가장 작은 것을 쓴다. lt_power_cof_ord 가 (4)의 마지막 문장에 대응한다. 예시 '칸토어 정리'는 출처의 cantor 와 같은 대상이다."
   - ref: afp-cofinality-delta-system
     loc: "konigs_theorem, Konig.thy:77–152"
     checked: original
-    note: "출처는 무한 기수 κ, ν 에서 κ 의 공종도가 ν 이하이면 κ 가 κ 의 ν 제곱보다 작다는 꼴로 증명하고, 빠진 값 가운데 가장 작은 것을 잡는다. (4)에 대응한다."
+    note: "출처는 무한 기수 κ, ν 에서 κ 의 공종도가 ν 이하이면 κ 가 κ 의 ν 제곱보다 작다는 꼴로 증명한다. κ 의 ν 제곱이 κ 이하라고 가정해 κ 에서 함수 전체로의 전사를 얻고, 빠진 값 가운데 가장 작은 것을 잡는다. (4)에 대응한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

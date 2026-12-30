@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 선택 공리를 써서 모든 다음 기수가 정칙임을 증명한다. 여기서는 선택 공리 대신 앞부분의 단사의 족이나 멱집합의 정렬을 가정으로 두었다."
   - ref: stacks-project-sets
-    loc: "Proposition proposition-exist-ordinals-large-cofinality(태그 05N3), sets.tex:216–239"
+    loc: "Proposition proposition-exist-ordinals-large-cofinality(태그 05N3), sets.tex:216–238"
     checked: original
-    note: "출처는 κ 보다 큰 가장 작은 기수의 공종도가 κ 보다 크다는 것을, 공종 부분집합 S 위의 합집합의 크기를 |S| 와 κ 의 곱으로 눌러 증명한다. (1)의 증명의 계산이 이것이다. 출처는 이 누르기에 드는 단사의 족을 따로 말하지 않는다."
+    note: "출처의 명제는 기수 κ 마다 공종도가 κ 보다 큰 서수가 있다는 것이다. κ 가 유한하면 ω 를 쓰고, 무한하면 크기가 κ 보다 큰 가장 작은 서수 α 의 공종도가 κ 보다 크다는 것을, 공종 부분집합 S 위의 합집합의 크기를 |S| 와 κ 의 곱으로 눌러 증명한다. (1)의 증명의 계산이 이것이다. 여기서는 이 누르기에 드는 단사의 족을 가정으로 드러냈다."
   - ref: mathlib4-set-theory
-    loc: "isRegular_succ, isRegular_aleph_add_one, SetTheory/Cardinal/Regular.lean:86, 124"
+    loc: "isRegular_succ, Ordinal.iSup_lt_omega_one, Ordinal.exists_lt_cof, isRegular_aleph_add_one, SetTheory/Cardinal/Regular.lean:86, 107, 112, 124"
     checked: original
-    note: "출처의 정리는 모든 무한 기수에 대하여 말한다. 여기서는 정렬에 관한 가정을 진술에 두었다."
+    note: "출처의 정리는 모든 무한 기수에 대하여 말한다. 여기서는 정렬에 관한 가정을 진술에 두었다. iSup_lt_omega_one 은 가산 서수를 가산 개 모은 상한이 가산이라는 정리이고, (4)의 마지막 문장과 예시 '가산 서수의 열'이 이것과 같은 대상이다."
   - ref: karagila-fodor-lemma
     loc: "서문과 Theorem 3.5 의 증명, p.1, p.4"
     checked: original

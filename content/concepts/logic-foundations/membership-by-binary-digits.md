@@ -13,7 +13,7 @@ sources:
   - ref: cameron-random-graph
     loc: "1.2 Some constructions 절, Theorem 2 와 그 증명, 그 다음 문단, p.3"
     checked: original
-    note: "출처는 집합론의 가산 모형에서 한쪽이 다른 쪽의 원소일 때 잇는 그래프가 라도 그래프라는 것을 증명하고, 그 증명에 공집합, 짝, 합집합, 기초의 공리만 쓰이며 무한 공리는 필요 없다고 적은 뒤, 유한집합을 2 의 거듭제곱의 합으로 부호화해 그래프를 적는다. 이 항목의 관계는 그 부호를 거꾸로 읽은 것이다."
+    note: "출처는 집합론의 가산 모형에서 한쪽이 다른 쪽의 원소일 때 잇는 그래프가 라도 그래프라는 것을 증명하고, 그 증명에 공집합, 짝, 합집합, 기초의 공리만 쓰이며 무한 공리는 필요 없다고 적은 뒤, 유한집합을 2 의 거듭제곱의 합으로 부호화해 그래프를 적는다. 이 부호가 이 항목의 N(A) 이고, 이 항목의 관계는 그 부호를 거꾸로 읽은 것이다."
   - ref: zambella-creche-model-theory
     loc: "Some relational structures 장, Random graphs 절, Exercise ex_RGnonfiniteaxiom, relational.tex:336–341"
     checked: original

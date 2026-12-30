@@ -13,17 +13,17 @@ sources:
   - ref: mathlib4-set-theory
     loc: "vonNeumann 부터 vonNeumann_of_isSuccPrelimit 까지, SetTheory/ZFC/VonNeumann.lean:38–126"
     checked: original
-    note: "출처는 모든 서수에 대하여 V_o 를 앞 단계들의 멱집합의 합집합으로 정한다. 이 항목은 추이적 집합 M 을 정하고 M 의 원소만 모으며, 차례를 정렬집합 W 의 원소로 매긴다. (1)의 식은 mem_vonNeumann' 에, (4)의 (i)과 (iii)은 mem_vonNeumann 과 subset_vonNeumann 에 대응한다."
+    note: "출처는 모든 서수에 대하여 V_o 를 앞 단계들의 멱집합의 합집합으로 정한다. 이 항목은 추이적 집합 M 을 정하고 M 의 원소만 모으며, 차례를 정렬집합 W 의 원소로 매긴다. (1)의 식은 mem_vonNeumann' 에, (4)의 (i)과 (ii)는 mem_vonNeumann(76)에, (iii)은 subset_vonNeumann(61)에 대응한다. (2)의 (i), (iii), (iv)는 vonNeumann_zero, vonNeumann_add_one, vonNeumann_of_isSuccPrelimit 에, (ii)는 isTransitive_vonNeumann(50)과 vonNeumann_subset_of_le(58)에 대응한다."
   - ref: open-logic-project-text
-    loc: "The Transfinite Recursion Theorem(s), content/set-theory/spine/recursion.tex:14–128; Basic Properties of Stages, content/set-theory/spine/stagesbasics.tex:10–77; Rank, content/set-theory/spine/rank.tex:13–50; Foundation, content/set-theory/spine/foundation.tex:59–94"
+    loc: "Defining the Stages as the V_αs, defValphas, content/set-theory/spine/idea.tex:16–24; The Transfinite Recursion Theorem(s), content/set-theory/spine/recursion.tex:14–128; Basic Properties of Stages, content/set-theory/spine/stagesbasics.tex:10–77; Rank, content/set-theory/spine/rank.tex:13–50; Foundation, content/set-theory/spine/foundation.tex:59–94; Rank, zfminusregularityfoundation, content/set-theory/spine/rank.tex:119–126"
     checked: original
-    note: "출처는 V_α 를 모든 서수에 대하여 정하고, 재귀의 정당화에 치환 공리를 쓴다. 이 항목은 값이 𝒫(M) 안에 있도록 하여 이미 증명한 초한 재귀 정리만 쓴다. (2)는 Valphabasicprops 에, (4)의 (iii)은 rank 의 정의에 대응한다."
+    note: "출처는 V_α 를 모든 서수에 대하여 정하고, 재귀의 정당화에 치환 공리를 쓴다. 이 항목은 값이 𝒫(M) 안에 있도록 하여 이미 증명한 초한 재귀 정리만 쓴다. (2)의 (i), (iii), (iv)는 V_α 의 정의(defValphas)의 세 식에, (ii)는 Valphabasicprops 에, (4)의 (ii)의 앞 문장은 valphalowerrank 에, (4)의 (iii)은 rank 의 정의에 대응한다. 기초의 공리에서 모든 집합이 어떤 단계의 부분집합이라는 것(foundation.tex)과 그 역에 해당하는 명제(zfminusregularityfoundation)가 (5)에 대응한다."
   - ref: stacks-project-sets
     loc: "The hierarchy of sets, 태그 000B, sets.tex:117–143"
     checked: original
-    note: "출처는 V_α 를 0, 다음 서수, 극한 서수로 나누어 정의한다. 이 항목의 (2)가 그 세 식의 M 안에서의 꼴이다. 출처의 rank 는 S 가 V_{α+1} 의 원소인 가장 작은 α 이다."
+    note: "출처는 V_α 를 0, 다음 서수, 극한 서수로 나누어 정의한다. 이 항목의 (2)가 그 세 식의 M 안에서의 꼴이다. 모든 집합이 어떤 V_α 의 원소라는 것이 기초의 공리와 동치라는 말은 (5)에 대응한다. 출처의 rank 는 S 가 V_{α+1} 의 원소인 가장 작은 α 이다."
   - ref: open-logic-project-text
-    loc: "The Tarski–Scott Trick, content/set-theory/choice/tarskiscott.tex:34–72"
+    loc: "The Tarski–Scott Trick, content/set-theory/choice/tarskiscott.tex:33–72"
     checked: original
     note: "글의 스콧의 요령 문단의 근거이다."
 status: reviewed

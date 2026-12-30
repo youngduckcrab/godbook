@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 공종 함수가 정의역의 부분집합 위의 엄격하게 증가하는 함수를 거쳐 분해된다는 보조정리(cofinal_fun_factorization, 649)로 cf_le_domain_cofinal_fun 을 얻는다. (1)은 앞의 값보다 모두 큰 값이 나오는 자리의 집합 R 을 바로 잡아 증명한 것이다."
   - ref: stacks-project-sets
-    loc: "Cofinality 절(태그 000E), sets.tex:187–190"
+    loc: "Cofinality 절(태그 000E), sets.tex:188–190"
     checked: original
     note: "출처는 공종도가 언제나 기수이고, 공종도를 공종 부분집합의 크기의 최소로 정해도 된다고 증명 없이 적는다. (4)가 그 문장에 대응한다."
   - ref: mathlib4-set-theory
-    loc: "cof_congr_of_strictMono, cof_eq_of_isCofinal, cof_eq_aleph0, SetTheory/Cardinal/Cofinality/Basic.lean:129, 133, 155; cof_ord_cof, iSup_lt_of_lt_cof, SetTheory/Cardinal/Cofinality/Ordinal.lean:167, 264"
+    loc: "cof_congr_of_strictMono, cof_eq_of_isCofinal, cof_eq_aleph0, SetTheory/Cardinal/Cofinality/Basic.lean:129, 133, 155; cof_ord_cof, iSup_lt_of_lt_cof, cof_eq_aleph0_of_isSuccLimit, SetTheory/Cardinal/Cofinality/Ordinal.lean:167, 264, 123"
     checked: original
-    note: "차례로 (5), (3), (7)의 마지막 문장, (3)의 둘째 문장, (6)에 대응한다."
+    note: "차례로 (5), (3), (7)의 마지막 문장, (3)의 둘째 문장, (6)에 대응한다. 예시 '가산인 극한 서수'는 ω₁ 보다 작은 극한 서수의 공종도가 ℵ₀ 이라는 출처의 cof_eq_aleph0_of_isSuccLimit 와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

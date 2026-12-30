@@ -11,13 +11,13 @@ summary: "공집합에서 멱집합을 n 번 되풀이한 집합 Vₙ 을 정수
 requires: [recursion-theorem, set, subset, power-set, function, set-operations, relation, finite-set, number-of-elements-is-unique, number-of-functions, subset-of-finite-set, adding-or-removing-an-element, mathematical-induction, family-of-sets, well-ordered-set, chain-and-initial-segment, comparison-of-well-ordered-sets, order-type-in-a-hartogs-set, nested-hartogs-sets, finite-ordinals-and-omega, well-founded-relation, height-function-of-a-well-founded-relation, von-neumann-ordinals, cumulative-hierarchy-in-a-transitive-set]
 sources:
   - ref: open-logic-project-text
-    loc: "Basic Properties of Stages, Valphabasicprops, Valphanotref, content/set-theory/spine/stagesbasics.tex:13–69; Rank, valphalowerrank, ordsetrankalpha, content/set-theory/spine/rank.tex:28–39, 90–110; Infinity, content/set-theory/z/infinity-again.tex:14–26"
+    loc: "Basic Properties of Stages, Valphabasicprops, Valphanotref, content/set-theory/spine/stagesbasics.tex:13–69; Rank, valphalowerrank, ordsetrankalpha, content/set-theory/spine/rank.tex:28–39, 90–110; Infinity, content/set-theory/z/infinity-again.tex:14–26; The Cumulative-Iterative Approach, content/set-theory/story/cumulative-approach.tex:21–36"
     checked: original
-    note: "출처는 모든 서수에 대한 단계를 말하고, 이 항목은 0 이상인 정수 n 에 대한 단계만 하나씩 만든다. 폰 노이만 서수에 관한 (4)는 ordsetrankalpha 와 valphalowerrank 를 이은 것에 대응한다. infinity-again 은 처음 다섯 폰 노이만 서수를 적고 n 이라 이름 붙인 것이 원소를 n 개 가지며 직관적으로 n 번째 단계에 만들어진다고 말한다."
+    note: "출처는 모든 서수에 대한 단계를 말하고, 이 항목은 0 이상인 정수 n 에 대한 단계만 하나씩 만든다. 폰 노이만 서수에 관한 (4)는 ordsetrankalpha 와 valphalowerrank 를 이은 것에 대응한다. infinity-again 은 처음 다섯 폰 노이만 서수를 적고 n 이라 이름 붙인 것이 원소를 n 개 가지며 직관적으로 n 번째 단계에 만들어진다고 말한다. cumulative-approach 는 단계 0, 1, 2, 3 에서 쓸 수 있는 집합이 0, 1, 2, 4 개라고 세며, 이것이 (3)의 처음 네 값이다. 확인 문제 '$V_n \\in V_n$인 $n$이 있는가?'는 Valphanotref 와 같은 대상이다."
   - ref: mathlib4-set-theory
-    loc: "vonNeumann_zero, vonNeumann_add_one, toZFSet_subset_vonNeumann, card_vonNeumann, SetTheory/ZFC/VonNeumann.lean:117–145"
+    loc: "vonNeumann_zero, vonNeumann_add_one, toZFSet_subset_vonNeumann, card_vonNeumann, SetTheory/ZFC/VonNeumann.lean:117, 121, 131, 138"
     checked: original
-    note: "V_0 과 V_{o+1} 의 식과 단계의 크기를 증명한 곳이다. 이 항목의 (3)은 유한한 경우의 개수를 직접 센 것이다."
+    note: "V_0 과 V_{o+1} 의 식, 서수 o 를 집합으로 본 것이 V_o 의 부분집합이라는 것, 단계의 크기를 증명한 곳이다. 이 항목의 (3)은 유한한 경우의 개수를 직접 센 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -11,17 +11,17 @@ summary: "실수의 공집합 아닌 닫힌집합 가운데 고립점이 없는 
 requires: [open-set-in-metric-space, metric-space-examples, cluster-point-in-a-space, standard-topology-on-reals, comparing-cardinalities, equal-cardinality, well-ordered-set, neighborhood, open-and-closed-sets-of-reals, rationals-are-dense, rationals-are-countable, operations-on-countable-sets, injections-and-surjections-compared, recursion-theorem, power-of-a-real-number, geometric-sequence-limit, limit-of-sum-and-product, least-upper-bound-property, number-of-functions, reals-and-power-set-of-naturals, cantor-bernstein-theorem, cluster-point, order-type-in-a-hartogs-set, initial-ordinals, transfinite-recursion-theorem, chain-and-initial-segment, sums-and-finite-sequences-of-infinite-cardinals, section-of-a-surjection, well-order-gives-choice-function, consequences-of-cantor-bernstein, cantor-set-is-null]
 sources:
   - ref: galicki-descriptive-set-theory
-    loc: "1절 Bernstein sets, p.5; Definition 1.3.1 과 Example 1.2.15, p.9"
+    loc: "1절 Bernstein sets, p.5; Definition 1.3.1 과 Example 1.2.15, p.9; Proposition 1.3.2, p.10"
     checked: original
-    note: "출처는 비가산 닫힌집합마다 만나고 포함하지는 않는 집합을 베른슈타인 집합으로 정하고, 비가산 닫힌집합 전체를 실수의 크기의 서수로 번호 매겨 점을 두 개씩 고르는 초한 재귀로 만든다. 여기서는 비가산 닫힌집합 대신 완전집합으로 정했고, 고르는 점을 실수의 정렬의 최소 원소로 정했다. 출처의 그 자리는 비가산 닫힌집합의 크기와 그 전체의 크기를 증명 없이 쓴다. 완전집합의 정의는 출처의 Definition 1.3.1 과 같다."
+    note: "출처는 비가산 닫힌집합마다 만나고 포함하지는 않는 집합을 베른슈타인 집합으로 정하고, 비가산 닫힌집합 전체를 실수의 크기의 서수로 번호 매겨 점을 두 개씩 고르는 초한 재귀로 만든다. 여기서는 비가산 닫힌집합 대신 완전집합으로 정했고, 고르는 점을 실수의 정렬의 최소 원소로 정했다. p.5 는 비가산 닫힌집합의 크기와 그 전체의 크기를 증명 없이 쓰고, Proposition 1.3.2 는 완전집합의 크기가 연속체와 같다는 것을 증명 없이 적는다. (1)이 뒤의 것이고 (2)가 전체의 크기이다. 완전집합의 정의는 출처의 Definition 1.3.1 과 같다."
   - ref: mathlib4-perfect-sets-and-bases
     loc: "Perfect.splitting, Topology/Perfect.lean:171; Perfect.small_diam_splitting, Perfect.exists_nat_bool_injection, Topology/MetricSpace/Perfect.lean:61, 78"
     checked: original
     note: "출처는 완비 거리공간의 공집합 아닌 완전집합에 0과 1의 무한 열 전체를 단사로 넣는다. 완전집합을 작은 두 완전집합으로 거듭 쪼개는 길이고, 쪼개는 두 집합은 선택 공리로 고른다. (1)은 실수에서 같은 길을 유리수 끝점의 구간으로 따라가며, 구간의 쌍을 번호로 정해 선택을 쓰지 않는다. 출처의 완전집합은 공집합이어도 된다."
   - ref: brendle-et-al-no-well-ordering-of-reals
-    loc: "1절 p.1, Definition 2.1 (iv) p.2"
+    loc: "1절 p.1; Definition 2.1 (iv), p.2; Theorem 2.6, p.2–3"
     checked: original
-    note: "출처의 정의는 비가산인 A 에 대하여 이 항목의 것과 같은 조건을 말한다. 출처는 F. Bernstein 이 1908년에 이런 집합을 만들었고 ℝ 의 정렬이 있다고 가정하면 얻을 수 있다고 적는다. 역사와 맥락의 근거이다."
+    note: "출처의 정의는 비가산인 A 에 대하여 이 항목의 것과 같은 조건을 말한다. 출처는 F. Bernstein 이 1908년에 이런 집합을 만들었고 ℝ 의 정렬이 있다고 가정하면 얻을 수 있다고 적는다. 역사와 맥락의 근거이다. 출처의 Theorem 2.6 은 완전집합 전체에 번호를 매겨 초한 재귀로 점을 고르는 방법으로 베른슈타인 집합이면서 하멜 기저인 집합을 만든다. (4)의 증명과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

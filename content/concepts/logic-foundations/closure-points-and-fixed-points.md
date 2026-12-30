@@ -11,9 +11,9 @@ summary: "비가산인 정칙 정렬집합 위의 함수에 대하여, 앞의 �
 requires: [closed-unbounded-set, normal-functions-on-well-ordered-sets, regular-and-singular-cardinals, well-ordered-set, number-of-functions, sums-and-finite-sequences-of-infinite-cardinals, intersections-of-closed-unbounded-sets, laws-of-ordinal-addition]
 sources:
   - ref: mathlib4-set-theory
-    loc: "IsNormal.isClub_fixedPoints, SetTheory/Cardinal/Cofinality/Club.lean:240; IsNormal.iSup_iterate_mem_fixedPoints, Order/IsNormal.lean:153"
+    loc: "IsNormal.isClub_fixedPoints, SetTheory/Cardinal/Cofinality/Club.lean:240; IsNormal.iSup_iterate_mem_fixedPoints, Order/IsNormal.lean:153; not_bddAbove_fp_family, not_bddAbove_fp, add_eq_right_iff_mul_omega0_le, SetTheory/Ordinal/FixedPoint.lean:120, 319, 386; IsPrincipal, isCofinal_setOfPred_isPrincipal, isPrincipal_add_omega0, isPrincipal_add_iff_zero_or_omega0_opow, SetTheory/Ordinal/Principal.lean:57, 119, 202, 234"
     checked: original
-    note: "출처는 정규함수의 고정점 전체가 닫힌 비유계 집합임을, 함수를 되풀이한 열의 상한이 고정점이라는 것으로 증명한다. (3)에 대응한다. 여기서는 닫힌 점을 거쳐 증명했다."
+    note: "출처는 정규함수의 고정점 전체가 닫힌 비유계 집합임을, 함수를 되풀이한 열의 상한이 고정점이라는 것으로 증명한다. (3)에 대응한다. 여기서는 닫힌 점을 거쳐 증명했다. FixedPoint.lean 의 앞의 두 정리는 모든 서수의 모임에서 정규함수의 족에 공통인 고정점과 정규함수 하나의 고정점이 위로 유계가 아니라는 것으로, (4)와 (3)의 비유계 부분에 대응한다. Principal.lean 은 이항연산에 닫힌 서수를 IsPrincipal 로 정하고 그런 서수가 끝없이 있음을 보인다. (1)의 n = 2 인 경우의 비유계 부분이 이것이다. 예시 '$\\omega + \\alpha = \\alpha$인 서수'는 add_eq_right_iff_mul_omega0_le 와, 예시 '덧셈에 닫힌 자리'는 isPrincipal_add_omega0, isPrincipal_add_iff_zero_or_omega0_opow 와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

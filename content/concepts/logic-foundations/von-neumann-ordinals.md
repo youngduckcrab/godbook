@@ -11,17 +11,21 @@ summary: "원소가 모두 자기의 부분집합인 집합을 추이적 집합�
 requires: [set, subset, power-set, set-operations, relation, function, image-and-preimage, family-of-sets, finite-set, number-of-elements-is-unique, subset-of-finite-set, adding-or-removing-an-element, mathematical-induction, partial-order, bounds-in-a-partially-ordered-set, chain-and-initial-segment, order-preserving-map, well-ordered-set, well-founded-relation, extensional-well-founded-relation, order-type-in-a-hartogs-set]
 sources:
   - ref: open-logic-project-text
-    loc: "Von Neumann's Construction of the Ordinals, content/set-theory/ordinals/vn.tex:26–44; Basic Properties of the Ordinals, ordmemberord 부터 probunionordinalsordinal 까지, content/set-theory/ordinals/basic.tex:13–209"
+    loc: "Von Neumann's Construction of the Ordinals, content/set-theory/ordinals/vn.tex:26–44; Basic Properties of the Ordinals, ordmemberord 부터 probunionordinalsordinal 까지, content/set-theory/ordinals/basic.tex:13–209; Successor and Limit Ordinals, content/set-theory/ordinals/opps.tex:11–39"
     checked: original
-    note: "(2)는 ordmemberord, (3)은 ordtrichotomy 와 ordinalsaresubsets, (4)는 ordisoidentity, (5)의 (iv)는 corordtransitiveord, (7)은 buraliforti 에 대응한다. (5)의 (iii)은 출처에 연습문제로 있다. 출처는 집합만을 대상으로 다루므로 원소가 집합이라는 조건을 적지 않지만, 이 항목은 정의에 적는다. 이 항목의 (3)의 증명은 교집합을 보는 방법으로 출처의 증명과 다르고, 합집합은 어떤 집합의 집합족인 경우만 말한다."
+    note: "(2)는 ordmemberord, (3)은 ordtrichotomy 와 ordinalsaresubsets, (4)는 ordisoidentity, (5)의 (iv)는 corordtransitiveord, (7)은 buraliforti 에 대응한다. (5)의 (iii)의 앞부분은 출처에 연습문제(probunionordinalsordinal)로 있고, (5)의 (ii)는 opps.tex 의 다음 서수에 관한 명제에 대응한다. 예시 '처음 네 개'는 vn.tex 이 처음에 적는 서수들과 같은 대상이다. 출처는 집합만을 대상으로 다루므로 원소가 집합이라는 조건을 적지 않지만, 이 항목은 정의에 적는다. 이 항목의 (3)의 증명은 교집합을 보는 방법으로 출처의 증명과 다르고, 합집합은 어떤 집합의 집합족인 경우만 말한다."
   - ref: open-logic-project-text
     loc: "Ordinals as Order-Types, thmOrdinalRepresentation, content/set-theory/ordinals/ordtype.tex:10–43"
     checked: original
     note: "모든 정렬집합이 폰 노이만 서수 하나와 순서동형이라는 정리이다. 출처는 치환 공리를 써서 증명하고, 이 항목은 이 정리를 진술하지 않는다."
   - ref: mathlib4-set-theory
-    loc: "IsTransitive, IsOrdinal 과 그 성질, SetTheory/ZFC/Ordinal.lean:43–260"
+    loc: "IsTransitive, IsOrdinal 과 그 성질, SetTheory/ZFC/Ordinal.lean:43–260; isOrdinal_notCMem_univ, SetTheory/ZFC/Ordinal.lean:401"
     checked: original
-    note: "출처의 집합에서는 소속 관계가 늘 정초이므로 IsOrdinal 은 추이성만 요구하고, 정렬과 같다는 것을 isOrdinal_iff_isWellOrder 로 증명한다. 이 항목은 소속 관계가 정초라고 가정하지 않으므로 정렬 순서라는 조건을 정의에 둔다."
+    note: "출처의 집합에서는 소속 관계가 늘 정초이므로 IsOrdinal 은 추이성만 요구하고, 정렬과 같다는 것을 isOrdinal_iff_isWellOrder 로 증명한다. 이 항목은 소속 관계가 정초라고 가정하지 않으므로 정렬 순서라는 조건을 정의에 둔다. IsTransitive 의 inter(56), sUnion'(68), powerset(86)이 (1)의 (ii)에, subset_iff_eq_or_mem(158)과 mem_trichotomous(203)가 (3)의 (iii)과 (ii)에, isOrdinal_iff_forall_mem_isOrdinal(152)이 (5)의 (iv)에, isOrdinal_empty(254)와 isOrdinal_succ(257)가 (5)의 (i)과 (ii)에, isOrdinal_notCMem_univ 가 (7)에 대응한다."
+  - ref: stacks-project-sets
+    loc: "Ordinals 절(태그 05N1), sets.tex:85–115"
+    checked: original
+    note: "출처도 추이적이고 소속 관계로 정렬되는 집합을 서수라 정한다. 다음 서수가 서수라는 것, 서수의 집합의 합집합이 그 상한이라는 것, 서수 전체가 집합이 아니라는 것을 증명 없이 적으며, 이것이 (5)의 (ii), (iii)과 (7)에 대응한다. 정렬집합마다 순서동형인 서수가 하나뿐이라는 말의 하나뿐이라는 부분이 (4)의 마지막 문장이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

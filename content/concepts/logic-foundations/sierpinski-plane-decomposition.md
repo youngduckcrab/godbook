@@ -11,9 +11,9 @@ summary: "ℝ 을 정렬할 수 있다고 가정하면, 가산 서수 전체와 
 requires: [continuum-hypothesis, countably-infinite-set, cartesian-product, set-operations, well-ordered-set, comparing-cardinalities, countable-ordinals, countable-ordinals-and-the-reals, operations-on-countable-sets, unions-of-subsets-of-a-well-ordered-set, cantor-bernstein-theorem]
 sources:
   - ref: tornquist-weiss-ch-equivalents
-    loc: "1절, p.1"
+    loc: "1절, p.1; Theorem 3.1 과 그 증명, p.6"
     checked: original
-    note: "출처는 CH 가 평면을 'each horizontal section of A is countable, and each vertical section of B is countable' 인 두 집합 A, B 의 합집합으로 쓸 수 있다는 것과 동치임을 시에르핀스키의 결과로 적고, 이런 동치에서 CH 로부터의 방향은 대개 앞부분이 가산인 실수의 정렬을 쓴다고 설명한다. 증명은 출처에 없고 여기의 증명은 이 사이트가 썼다. 선택 공리를 받아들이지 않으므로 ℝ 의 정렬을 (2)의 가정에 드러냈다."
+    note: "출처는 CH 가 평면을 'each horizontal section of A is countable, and each vertical section of B is countable' 인 두 집합 A, B 의 합집합으로 쓸 수 있다는 것과 동치임을 시에르핀스키의 결과로 적고, 이런 동치에서 CH 로부터의 방향은 대개 앞부분이 가산인 실수의 정렬을 쓴다고 설명한다. p.1 은 이 동치를 증명 없이 적는다. Theorem 3.1 은 Σ¹₂ 집합에 관한 짝이고, 그 증명의 (2)에서 (3)으로 가는 부분은 앞부분이 가산인 순서 < 에서 두 집합을 {(x, y) : y < x} 와 {(x, y) : x ≤ y} 로 잡는다. (1)의 구성과 같은 방법이다. (2)의 증명은 이 사이트가 썼다. 선택 공리를 받아들이지 않으므로 ℝ 의 정렬을 (2)의 가정에 드러냈다."
   - ref: mathlib4-set-theory
     loc: "exists_rel_mk_fibers_lt, SetTheory/Cardinal/Arithmetic.lean:380–384"
     checked: original

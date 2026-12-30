@@ -11,9 +11,9 @@ summary: "비가산인 정칙 정렬집합으로 번호 붙은 유한집합의 �
 requires: [closed-unbounded-set, regular-and-singular-cardinals, well-ordered-set, finite-set, order-type-in-a-hartogs-set, comparing-cardinalities, adding-or-removing-an-element, closure-points-and-fixed-points, regularity-of-the-next-cardinal, countable-ordinals, next-cardinal-after-a-well-orderable-set]
 sources:
   - ref: afp-cofinality-delta-system
-    loc: "delta_system_Aleph1, delta_system_uncountable, Delta_System.thy:19–214, 216–230"
+    loc: "delta_system_Aleph1, delta_system_uncountable, Delta_System.thy:19–214, 216–228"
     checked: original
-    note: "출처는 크기가 ℵ₁ 인 유한집합의 모임을 다룬다. 원소의 개수를 고정하고, 많은 집합에 드는 점이 있으면 빼고 없으면 서로소인 집합을 차례로 고르는 뼈대가 (2)의 증명과 같다. 출처는 선택 공리를 쓴다. 번호가 정렬집합 W 의 원소이고 전체 집합 Y 에 가정이 없는 꼴로 넓히고, 둘째 경우에 닫힌 점으로 번호를 정해 고르는 자리를 없앤 것은 이 항목에서 한 일이다."
+    note: "앞의 정리는 유한집합 ℵ₁ 개의 모임을, 뒤의 정리는 유한집합의 비가산 모임을 다루고 둘 다 크기가 ℵ₁ 인 델타계를 얻는다. (3)이 이 정리들에 대응한다. 원소의 개수를 고정하고, 많은 집합에 드는 점이 있으면 빼고 없으면 서로소인 집합을 차례로 고르는 뼈대가 (2)의 증명과 같다. 출처는 선택 공리를 쓴다. 번호가 정렬집합 W 의 원소이고 전체 집합 Y 에 가정이 없는 꼴로 넓히고, 둘째 경우에 닫힌 점으로 번호를 정해 고르는 자리를 없앤 것은 이 항목에서 한 일이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

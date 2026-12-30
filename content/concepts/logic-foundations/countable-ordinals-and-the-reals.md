@@ -13,11 +13,15 @@ sources:
   - ref: open-logic-project-text
     loc: "Hartogs' Lemma 의 증명, content/set-theory/choice/hartogs.tex:16–45"
     checked: original
-    note: "출처는 A 의 부분집합 B 와 B 위의 정렬 R 의 쌍 전체의 집합 C 를 만들고, 치환 공리로 그 순서형 전체의 집합 α 를 얻는다. (1)의 함수는 쌍 (B, R) 에 순서형을 짝짓는 이 대응을 R 만의 함수로 적은 것이다. 출처의 그 절은 실수를 말하지 않는다."
+    note: "출처는 A 의 부분집합 B 와 B 위의 정렬 R 의 쌍 전체의 집합 C 를 만들고, 치환 공리로 그 순서형 전체의 집합 α 를 얻는다. (1)의 함수는 쌍 (B, R) 에 순서형을 짝짓는 이 대응을 R 만의 함수로 적은 것이다."
   - ref: afp-cofinality-delta-system
     loc: "cf_csucc, Konig.thy:11–61"
     checked: original
     note: "출처는 선택 공리를 써서 다음 기수가 정칙임을 증명한다. (4)의 정칙성은 이 사이트의 앞 항목에서 ℝ 의 정렬을 가정해 얻은 것을 다시 적은 것이다."
+  - ref: mathlib4-set-theory
+    loc: "aleph_one_le_continuum, SetTheory/Cardinal/Continuum.lean:83"
+    checked: original
+    note: "ℵ₁ 이 연속체의 크기 이하라는 정리이다. 출처는 ℵ₀ 이 연속체보다 작다는 것에서 바로 얻는다. 여기서는 기수를 늘 비교할 수 있다고 하지 않으므로, 같은 부등식을 (3)과 (4)에서 단사의 족이나 ℝ 의 정렬을 가정하고 얻는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

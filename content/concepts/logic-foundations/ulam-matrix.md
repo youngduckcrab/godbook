@@ -13,11 +13,15 @@ sources:
   - ref: mathlib4-set-theory
     loc: "isStationary_iUnion_iff, SetTheory/Cardinal/Cofinality/Club.lean:390; card_iUnion_lt_iff_forall_of_isRegular, SetTheory/Cardinal/Regular.lean:160"
     checked: original
-    note: "증명이 쓰는 두 사실이다. 앞의 것은 정상이 아닌 집합을 적게 모은 합집합이 정상이 아니라는 것으로 (4)의 (나)에, 뒤의 것은 정칙 기수보다 작은 집합을 적게 모은 합집합이 작다는 것으로 (3)에 쓰인다. 출처에서는 둘 다 선택을 쓴다. 표의 정의와 (1)–(4)의 증명은 이 항목에서 적은 것이고, 울람 행렬이라는 이름은 이 출처에 나오지 않는다."
+    note: "증명이 쓰는 두 사실이다. 앞의 것은 정상이 아닌 집합을 적게 모은 합집합이 정상이 아니라는 것으로 (4)의 (나)에, 뒤의 것은 정칙 기수보다 작은 집합을 적게 모은 합집합이 작다는 것으로 (3)에 쓰인다. 출처에서는 둘 다 선택을 쓴다. 표의 정의와 (1)–(4)의 증명은 이 항목에서 적은 것이다."
   - ref: afp-cofinality-delta-system
     loc: "cf_csucc, Konig.thy:11–61"
     checked: original
-    note: "다음 기수가 정칙이라는 정리이다. H(K) 가 정칙이라는 사실에 대응한다. 울람 행렬이라는 이름은 이 출처에 나오지 않는다."
+    note: "다음 기수가 정칙이라는 정리이다. H(K) 가 정칙이라는 사실에 대응한다."
+  - ref: inamdar-rinot-was-ulam-right
+    loc: "5절 첫머리, p.23"
+    checked: original
+    note: "출처는 울람이 모든 다음 기수 κ = θ⁺ 에 울람 행렬이 있음을 증명했다고 적는다. 출처의 울람 행렬은 θ⁺ 의 부분집합의 표 ⟨U_{η,τ} | η < θ, τ < θ⁺⟩ 로서, 행 η 마다 칸들이 둘씩 서로소이고 열 τ 마다 칸들의 합집합에서 빠진 원소가 θ 개 이하인 것이다. 두 조건이 (1)과 (2)에 대응한다. 여기서는 단사의 족이 주는 표 하나를 울람 행렬이라 불렀다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

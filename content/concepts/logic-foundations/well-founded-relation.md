@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 정초 관계의 귀납과 재귀를 이미 있는 것으로 쓴다. 이 항목은 정초를 극소 원소가 있다는 조건으로 정하고 귀납과 재귀를 그 조건에서 증명한다."
   - ref: open-logic-project-text
-    loc: "Foundation, 추이적 폐포와 lem:TransitiveWellFounded, content/set-theory/spine/foundation.tex:38–86; The Transfinite Recursion Theorem(s), Bounded Recursion 의 증명, content/set-theory/spine/recursion.tex:18–49; Well-Orderings, propwoinduction, content/set-theory/ordinals/wo.tex:47–59"
+    loc: "Foundation, 추이적 폐포와 lem:TransitiveWellFounded, content/set-theory/spine/foundation.tex:38–86; The Transfinite Recursion Theorem(s), Bounded Recursion 의 증명, content/set-theory/spine/recursion.tex:18–49; Well-Orderings, propwoinduction, content/set-theory/ordinals/wo.tex:47–59; Rank, ∈-Induction Scheme, content/set-theory/spine/rank.tex:53–69; Basic Properties of the Ordinals, content/set-theory/ordinals/basic.tex:175–182"
     checked: original
-    note: "출처는 소속 관계와 정렬에 대하여 귀납과 재귀를 말하고, 이 항목은 집합 위의 임의의 관계에 대하여 말한다. (2)의 증명은 출처의 근사 함수를 이어 붙이는 방법을 따르되, 값이 들 집합 Y 를 미리 정해 두어 근사 함수 전체가 이미 있는 집합의 부분집합이 되게 했고, 치환 공리를 쓰지 않는다. 근사 함수의 정의역을 시작 마디 대신 관계에 닫힌 부분집합으로 두어 추이적 폐포도 쓰지 않는다. (1)의 증명은 정렬에 대한 출처의 증명과 같은 방법이다."
+    note: "출처는 소속 관계와 정렬에 대하여 귀납과 재귀를 말하고, 이 항목은 집합 위의 임의의 관계에 대하여 말한다. (2)의 증명은 출처의 근사 함수를 이어 붙이는 방법을 따르되, 값이 들 집합 Y 를 미리 정해 두어 근사 함수 전체가 이미 있는 집합의 부분집합이 되게 했고, 치환 공리를 쓰지 않는다. 근사 함수의 정의역을 시작 마디 대신 관계에 닫힌 부분집합으로 두어 추이적 폐포도 쓰지 않는다. (1)의 증명은 정렬에 대한 출처의 증명과 같은 방법이다. 출처의 ∈-Induction Scheme 은 (1)의 귀납을 모든 집합의 소속 관계에 대하여 말한 것이고, 서수의 순감소하는 열이 유한하다는 명제는 (3)의 (ii)에 대응한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

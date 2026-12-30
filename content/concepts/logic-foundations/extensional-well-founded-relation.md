@@ -11,9 +11,9 @@ summary: "앞 원소의 집합이 같으면 같은 원소인 관계를 외연적
 requires: [set, subset, relation, function, set-operations, image-and-preimage, injective-surjective-bijective, inverse-function, function-composition, family-of-sets, adding-or-removing-an-element, extension-order-on-partial-functions, chain-and-initial-segment, order-preserving-map, well-ordered-set, well-founded-relation]
 sources:
   - ref: open-logic-project-text
-    loc: "Order-Isomorphisms, ordisounique, lemordsegments, thm:woalwayscomparable, content/set-theory/ordinals/iso.tex:39–58, 116–137, 138–162"
+    loc: "Order-Isomorphisms, ordisounique, wellordnotinitial, lemordsegments, thm:woalwayscomparable, content/set-theory/ordinals/iso.tex:39–58, 72–90, 116–136, 138–162"
     checked: original
-    note: "출처는 정렬집합 사이의 동형사상이 많아야 하나라는 것(ordisounique)과 두 정렬의 시작 마디를 짝지어 비교하는 것(thm:woalwayscomparable)을 증명한다. 이 항목은 같은 생각을 외연적인 정초 관계로 넓혀 새로 쓴 것이다. 시작 마디의 구실은 관계에 닫힌 부분집합이 하고, 두 원소의 비교 가능성 대신 외연성을 쓴다."
+    note: "출처는 정렬집합 사이의 동형사상이 많아야 하나라는 것(ordisounique)과 두 정렬의 시작 마디를 짝지어 비교하는 것(thm:woalwayscomparable)을 증명한다. 정렬집합이 자기의 진부분인 시작 마디와 동형이 아니라는 wellordnotinitial 은 (1)의 (iii)의 둘째 문장에 대응한다. 이 항목은 같은 생각을 외연적인 정초 관계로 넓혀 새로 쓴 것이다. 시작 마디의 구실은 관계에 닫힌 부분집합이 하고, 두 원소의 비교 가능성 대신 외연성을 쓴다."
   - ref: open-logic-project-text
     loc: "Extensionality, content/set-theory/story/extensionality.tex:11–29"
     checked: original

@@ -18,6 +18,10 @@ sources:
     loc: "1절, p.1"
     checked: original
     note: "출처는 'CH, in the strong form according to which R may be well-ordered in order type ω1' 이라고 적어 실수를 정렬하는 꼴을 강한 꼴로 구별한다. (CHω) 가 이 꼴이고, (4)가 그 말을 이 사이트의 기호로 옮긴 것이다."
+  - ref: tornquist-weiss-ch-equivalents
+    loc: "1절, p.1"
+    checked: original
+    note: "출처는 CH 에서 나오는 방향의 증명이 실수를 순서형 ω₁ 로 정렬하고 앞부분이 모두 가산이라는 것을 쓴다고 설명한다. (4)의 정렬이 이것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -13,11 +13,11 @@ sources:
   - ref: mathlib4-set-theory
     loc: "WellFounded.rank, rank_eq, rank_lt_of_rel, mem_range_rank_of_le, WellFoundedLT.rank_strictMono, rank_eq_typein, SetTheory/Ordinal/Rank.lean:69–98"
     checked: original
-    note: "출처의 rank 는 앞 원소들의 rank 에 1 을 더한 서수들의 상한이고 값은 모든 서수의 모임에 든다. 이 항목은 값을 𝒫(X) 의 서수로 잡고, 앞 원소들의 높이보다 큰 가장 작은 서수로 정한다. rank_lt_of_rel, mem_range_rank_of_le, rank_eq_typein 이 각각 (2)의 첫 문장, (3), (5)의 (iii)에 대응한다. 값이 모두 𝒫(X) 의 서수 안에서 정해진다는 것은 하르톡스 정리를 써서 이 항목에서 따로 증명했다."
+    note: "출처도 rank 를 앞 원소들의 rank 보다 큰 가장 작은 서수라고 설명하고, 식으로는 앞 원소들의 rank 에 1 을 더한 서수들의 상한으로 적는다(rank_eq). 출처의 값은 모든 서수의 모임에 들고, 이 항목은 값을 𝒫(X) 의 서수로 잡는다. rank_lt_of_rel, mem_range_rank_of_le, rank_eq_typein 이 각각 (2)의 첫 문장, (3), (5)의 (iii)에 대응한다. 값이 모두 𝒫(X) 의 서수 안에서 정해진다는 것은 하르톡스 정리를 써서 이 항목에서 따로 증명했다."
   - ref: open-logic-project-text
     loc: "Rank, defnsetrank 부터 ordsetrankalpha 까지, content/set-theory/spine/rank.tex:13–110"
     checked: original
-    note: "출처는 집합의 rank 를 누적 위계의 단계로 정하고, 원소들의 rank 보다 큰 가장 작은 서수라는 것을 ranksupstrict 에서 증명한다. 이 항목은 그 성질을 정의로 삼아 임의의 정초 관계에 쓴다. 정렬집합과의 비교인 (4)는 이 항목에서 적은 것이다."
+    note: "출처는 집합의 rank 를 누적 위계의 단계로 정하고, 원소들의 rank 보다 큰 가장 작은 서수라는 것을 ranksupstrict 에서 증명한다. 원소의 rank 가 더 작다는 rankmemberslower 는 (2)의 첫 문장에 대응한다. 이 항목은 그 성질을 정의로 삼아 임의의 정초 관계에 쓴다. 정렬집합과의 비교인 (4)는 이 항목에서 적은 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30
