@@ -5,7 +5,7 @@ summary: 집합 X 의 부분집합 위의 정렬의 순서형을 X 의 서수로
 level: undergrad
 order: 86
 track: 기초
-requires: [language-of-math, analysis-intro, combinatorics-and-graphs, number-theory-intro, abstract-algebra, lebesgue-integration, discrete-probability, set-theory-size-order-choice]
+requires: [language-of-math, analysis-intro, combinatorics-and-graphs, topology-intro, model-theory-intro, number-theory-intro, abstract-algebra, lebesgue-integration, discrete-probability, set-theory-size-order-choice]
 status: in-progress
 planned_units:
   - 칸토어 표준형과 굿스타인 정리
