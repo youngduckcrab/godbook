@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(5)는 출처가 라이스 정리라 부르는 두 정리를 람다 항으로 옮긴 것이다. 출처의 항은 상수 S, K, I 와 적용만으로 된 조합항이고, 판정하는 항의 값은 참과 거짓의 항으로 축약되는 것으로 적는다. 이 항목은 베타 동치로 적는다. 두 답을 바꾸어 주는 항의 고정점을 잡는 증명의 길은 같다."
   - ref: open-logic-project-text
-    loc: "The Fixed-Point Theorem 절, content/computability/computability-theory/fixed-point-thm.tex:104–149; Rice's Theorem 절, content/computability/computability-theory/rice-theorem.tex:23–107"
+    loc: "The Fixed-Point Theorem 절, content/computability/computability-theory/fixed-point-thm.tex:104–149; Rice's Theorem 절, content/computability/computability-theory/rice-theorem.tex:23–107; Sentences Provable and Refutable in Q are Computably Inseparable 절, content/incompleteness/theories-computability/inseparability.tex:15–20"
     checked: original
-    note: "출처의 두 정리는 부분 계산 가능 함수의 지표에 관한 것이다. (1)은 첫째 정리의 증명에서 지표를 람다 항의 부호로 바꾼 꼴이고, 출처의 diag 자리에 n 을 ap(n, ch(n)) 으로 보내는 함수가 온다. (4)는 둘째 정리에서 같은 부분함수를 계산하는 지표들의 자리에 베타 동치인 항들의 부호를 둔 꼴이다. 출처는 정지 집합을 옮겨 증명하고, 이 항목은 (1)을 쓴다. 예시 '자기 부호를 계산하는 항' 은 출처가 첫째 절에서 드는 자기 자신을 찍는 프로그램(fixed-point-thm.tex:152–179)과 같은 발상이고, 반례 '베타 동치에 닫혀 있지 않은 집합' 은 출처가 둘째 절에서 프로그램의 생김새에 관한 물음과 하는 일에 관한 물음을 나누는 설명(rice-theorem.tex:37–51)과 같은 발상이다."
+    note: "첫째와 둘째 자리의 두 정리는 부분 계산 가능 함수의 지표에 관한 것이다. (1)은 첫째 정리의 증명에서 지표를 람다 항의 부호로 바꾼 꼴이고, 출처의 diag 자리에 n 을 ap(n, ch(n)) 으로 보내는 함수가 온다. (4)는 둘째 정리에서 같은 부분함수를 계산하는 지표들의 자리에 베타 동치인 항들의 부호를 둔 꼴이다. 출처는 정지 집합을 옮겨 증명하고, 이 항목은 (1)을 쓴다. 셋째 자리는 두 집합이 결정가능 집합으로 분리되지 않는다는 말의 정의이고, (3)의 말과 같은 뜻이다. 예시 '자기 부호를 계산하는 항' 은 출처가 첫째 절에서 드는 자기 자신을 찍는 프로그램(fixed-point-thm.tex:152–179)과 같은 발상이고, 반례 '베타 동치에 닫혀 있지 않은 집합' 은 출처가 둘째 절에서 프로그램의 생김새에 관한 물음과 하는 일에 관한 물음을 나누는 설명(rice-theorem.tex:37–51)과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 계산 확인)와 지휘자의 확인을 거침"
 updated: 2026-12-30

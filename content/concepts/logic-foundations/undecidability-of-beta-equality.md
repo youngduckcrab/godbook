@@ -13,7 +13,7 @@ sources:
   - ref: cslib-lean
     loc: "Cslib/Languages/CombinatoryLogic/Evaluation.lean:281, rice; Cslib/Languages/CombinatoryLogic/Evaluation.lean:312, rice'"
     checked: original
-    note: "(6)은 스콧–커리 정리의 (5)를 거쳐 출처의 이 정리를 쓴 것이다. 출처는 조합항에서 참과 거짓으로 답하는 항에 대해 진술한다."
+    note: "(6)은 출처의 이 정리를 람다 항으로 옮긴 스콧–커리 정리의 (5)를 쓴다. 출처는 조합항에서 참과 거짓으로 답하는 항에 대해 진술한다."
   - ref: open-logic-project-text
     loc: "Rice's Theorem 절, content/computability/computability-theory/rice-theorem.tex:111–124; λ-definable Functions are Computable 절, content/lambda-calculus/introduction/lambda-computable.tex:12–38"
     checked: original
