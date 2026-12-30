@@ -115,7 +115,7 @@ $$
 
 **6.** 유리형 함수의 체의 (4)에 의해 $\operatorname{Mer}(G)$의 부분체 $\mathbb{C}(z)$는 $z' = 1$이고 $\mathbb{C}$의 원소가 상수인 유리함수체이다. $g$는 $X^2 - P$의 근이므로 $\mathbb{C}(z)$ 위에서 대수적이다. 영역 위의 초등함수의 (5)의 (i)에 의해 $\mathbb{C}(z)(g)$는 $\operatorname{Mer}(G)$의 미분 부분체이고 $\mathbb{C}(z)$의 초등 확대이므로, 그 원소는 모두 $G$ 위의 초등함수이다. $g^2 = P$이므로 이것은 $P$의 제곱근을 붙인 체이다.
 
-[[simply-connected-regions-examples|단일연결 영역의 예]]의 (1)에 의해 $B(a, r)$는 단일연결 영역이므로, $P$가 거기서 값 $0$을 갖지 않으면 [[holomorphic-logarithm-and-roots|정칙 로그와 정칙 거듭제곱근]]의 (5)에 의해 $g$가 있다.
+[[simply-connected-regions-examples|단일연결 영역의 예]]의 (1)에 의해 $B(a, r)$는 단일연결 영역이므로, $P$가 거기서 값 $0$을 갖지 않으면 [[holomorphic-logarithm-and-roots|정칙 로그와 정칙 n제곱근]]의 (5)에 의해 $g$가 있다.
 
 **7.** $P(\iota(c)) \ne 0$이고 $P$가 정하는 함수는 연속이므로, $(c - r, c + r) \subseteq I$이고 $B(\iota(c), r)$에서 $P$가 값 $0$을 갖지 않는 $r > 0$이 있다. (6)의 $g$를 $B(\iota(c), r)$에서 잡자. [[polynomials-and-polynomial-functions|다항식과 다항함수]]의 (3)의 (v)에 의해 $x \in (c - r, c + r)$이면 $P(\iota(x))$는 실수 $P(x)$를 옮긴 것이고 $P(x) > 0$이다. $g(\iota(x))^2 = \iota(P(x)) = \iota\bigl(\sqrt{P(x)}\bigr)^2$이므로 $g(\iota(x))$는 $\iota\bigl(\sqrt{P(x)}\bigr)$이거나 $-\iota\bigl(\sqrt{P(x)}\bigr)$이다. 따라서 $x$에서의 값이 $g(\iota(x))$의 실수부인 함수는 $(c - r, c + r)$에서 연속이고 값 $0$을 갖지 않는다. [[intermediate-value-theorem|사잇값 정리]]에 의해 이 함수의 부호는 일정하다. 부호가 양이면 $g$가, 음이면 $-g$가 구하는 함수이다.
 :::

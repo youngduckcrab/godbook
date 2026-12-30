@@ -137,7 +137,7 @@ $U = B(0, 1) \cup B(3, 1)$은 열린집합이지만 영역이 아닙니다. $f$�
 :::
 
 :::counterexample[제한은 단사이지만 전사가 아닐 수 있다]
-$G = \mathbb{C}$이고 $G_1 = B(1, 1)$이라 합시다. $G_1$의 점의 실수부는 양수이므로 [[principal-logarithm|로그의 주요 분지]] $\operatorname{Log}$는 $G_1$에서 정칙이고 $\operatorname{Mer}(G_1)$의 원소입니다. $\operatorname{Log} = f|_{G_1}$인 $f \in \operatorname{Mer}(\mathbb{C})$가 있다면, 제한이 단사인 미분 준동형이므로 $f' = \dfrac{1}{z}$입니다. 그런데 (2)에 의해 $f'$의 극의 위수는 모두 $2$ 이상이고, $\dfrac{1}{z}$은 $0$에서 위수 $1$인 극을 갖습니다. 따라서 그런 $f$는 없습니다.
+$G = \mathbb{C}$이고 $G_1 = B(1, 1)$이라 합시다. $G_1$의 점의 실수부는 양수이므로 [[principal-logarithm|주 로그]] $\operatorname{Log}$는 $G_1$에서 정칙이고 $\operatorname{Mer}(G_1)$의 원소입니다. $\operatorname{Log} = f|_{G_1}$인 $f \in \operatorname{Mer}(\mathbb{C})$가 있다면, 제한이 단사인 미분 준동형이므로 $f' = \dfrac{1}{z}$입니다. 그런데 (2)에 의해 $f'$의 극의 위수는 모두 $2$ 이상이고, $\dfrac{1}{z}$은 $0$에서 위수 $1$인 극을 갖습니다. 따라서 그런 $f$는 없습니다.
 :::
 
 ## 확인 질문

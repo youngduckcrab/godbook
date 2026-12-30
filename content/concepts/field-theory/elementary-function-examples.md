@@ -123,7 +123,7 @@ $$
 
 **3의 증명.** $\Omega$와 $-\Omega = \{-z : z \in \Omega\}$는 각각 $1$과 $-1$에 대해 별 모양인 열린집합이므로(주 로그 (1)의 (iii)) 영역이다. $i$는 둘 모두의 원소이고 합집합은 $\mathbb{C} - \{0\}$이므로, [[union-of-connected-sets|연결집합의 합집합과 폐포]]의 (2)에 의해 $\mathbb{C} - \{0\}$은 영역이다.
 
-$f \in \operatorname{Mer}(\mathbb{C} - \{0\})$이 $f^n = z$를 만족한다고 하자. $a$가 $f$의 극이면 $a$는 $1/f$의 영점이다([[meromorphic-function|유리형 함수]]의 (5)의 (ii)). 그러면 $1/f^n = (1/f)^n$의 $a$에서의 값은 $0$인데, 이 함수는 $1/z$이고 $a$에서의 값이 $1/a \ne 0$이므로 모순이다. 따라서 $f$는 $\mathbb{C} - \{0\}$에서 정칙이고 연속이며 모든 점에서 $f(z)^n = z$이다. [[holomorphic-logarithm-and-roots|정칙 로그와 정칙 거듭제곱근]]의 (7)의 (ii)에 의해 그런 함수는 없다.
+$f \in \operatorname{Mer}(\mathbb{C} - \{0\})$이 $f^n = z$를 만족한다고 하자. $a$가 $f$의 극이면 $a$는 $1/f$의 영점이다([[meromorphic-function|유리형 함수]]의 (5)의 (ii)). 그러면 $1/f^n = (1/f)^n$의 $a$에서의 값은 $0$인데, 이 함수는 $1/z$이고 $a$에서의 값이 $1/a \ne 0$이므로 모순이다. 따라서 $f$는 $\mathbb{C} - \{0\}$에서 정칙이고 연속이며 모든 점에서 $f(z)^n = z$이다. [[holomorphic-logarithm-and-roots|정칙 로그와 정칙 n제곱근]]의 (7)의 (ii)에 의해 그런 함수는 없다.
 
 $\operatorname{Log}$는 $\Omega$ 위의 좌표함수의 정칙 로그이므로 초등 (2)의 (ii)에 의해 $\Omega$ 위의 초등함수이다. $\tfrac{1}{n}\operatorname{Log}$도 그렇고, 초등 (2)의 (i)에 의해 $f = \exp \circ \bigl(\tfrac{1}{n}\operatorname{Log}\bigr)$도 그렇다. [[addition-law-of-complex-exponential|복소 지수함수의 덧셈 법칙]]의 (3)과 주 로그 (3)에 의해 $f(z)^n = \exp(\operatorname{Log} z) = z$이다.
 

@@ -25,7 +25,7 @@ added: 2026-12-30
 ---
 
 :::statement
-미분체, 미분 부분체, 미분 확대체는 [[derivation-of-a-ring|환의 미분]], 원소를 붙인 체 $K(t)$는 [[derivations-on-a-rational-function-field|유리함수체의 미분]], 대수적은 [[algebraic-element-and-minimal-polynomial|대수적 원소와 최소다항식]]의 것이다. 영역은 [[zero-derivative-on-a-region|영역과 도함수가 0 인 함수]]의 것이고, 미분체 $\operatorname{Mer}(G)$, 좌표함수 $z$, 미분 부분체 $\mathbb{C}(z)$, 제한 $f|_{G_1}$은 [[field-of-meromorphic-functions|유리형 함수의 체]]의 것이다. 정칙 로그는 [[holomorphic-logarithm-and-roots|정칙 로그와 정칙 거듭제곱근]], $\exp$는 [[complex-exponential-function|복소 지수함수]]이다.
+미분체, 미분 부분체, 미분 확대체는 [[derivation-of-a-ring|환의 미분]], 원소를 붙인 체 $K(t)$는 [[derivations-on-a-rational-function-field|유리함수체의 미분]], 대수적은 [[algebraic-element-and-minimal-polynomial|대수적 원소와 최소다항식]]의 것이다. 영역은 [[zero-derivative-on-a-region|영역과 도함수가 0 인 함수]]의 것이고, 미분체 $\operatorname{Mer}(G)$, 좌표함수 $z$, 미분 부분체 $\mathbb{C}(z)$, 제한 $f|_{G_1}$은 [[field-of-meromorphic-functions|유리형 함수의 체]]의 것이다. 정칙 로그는 [[holomorphic-logarithm-and-roots|정칙 로그와 정칙 n제곱근]], $\exp$는 [[complex-exponential-function|복소 지수함수]]이다.
 
 **초등 확대.** $K$가 [[characteristic-of-a-ring|표수]] $0$인 미분체이고 $L$이 $K$의 미분 확대체라 하자. $L$이 $K$의 **초등 확대**(elementary extension)인 것은 정확히, 정수 $n \ge 0$과 $L$의 부분체의 열
 $$
@@ -145,7 +145,7 @@ $L_1$과 $L_2$가 $\mathbb{C}(z)$의 초등 확대이면 $L_1$의 탑의 원소�
 
 (i) $g = \exp \circ f$는 $G$ 위의 정칙함수이고 값 $0$을 갖지 않는다. 연쇄법칙([[complex-derivative-rules|복소 미분의 법칙]]의 (5))과 [[derivative-of-complex-exponential|복소 지수함수의 미분]]의 (1)에 의해 $g' = f'g$, 곧 $\dfrac{g'}{g} = f'$이므로 (iv)의 둘째 경우이다.
 
-(ii) 정칙 로그와 정칙 거듭제곱근의 (1)의 (i)에 의해 $\ell' = \dfrac{f'}{f}$이다. $f$는 값 $0$을 갖지 않고 $G$가 비어 있지 않으므로 $f \ne 0$이다. (iv)의 첫 경우이다.
+(ii) 정칙 로그와 정칙 n제곱근의 (1)의 (i)에 의해 $\ell' = \dfrac{f'}{f}$이다. $f$는 값 $0$을 갖지 않고 $G$가 비어 있지 않으므로 $f \ne 0$이다. (iv)의 첫 경우이다.
 
 **3의 증명.** $f \in L$인 $\mathbb{C}(z)_G$의 초등 확대 $L \subseteq \operatorname{Mer}(G)$를 잡는다. [[field-of-meromorphic-functions|유리형 함수의 체]]의 (3)에 의해 제한 $\varphi : \operatorname{Mer}(G) \to \operatorname{Mer}(G_1)$은 미분 준동형이고, (4)에 의해 $\varphi(\mathbb{C}(z)_G) = \mathbb{C}(z)_{G_1}$이다. (5)의 (iv)에 의해 $\varphi(L)$은 $\mathbb{C}(z)_{G_1}$의 초등 확대이고 $f|_{G_1} \in \varphi(L)$이다.
 
@@ -169,7 +169,7 @@ $\dfrac{\exp(iz) + \exp(-iz)}{2}$와 $\dfrac{\exp(iz) - \exp(-iz)}{2i}$는 $\mat
 :::
 
 :::counterexample[초등함수의 원시함수가 같은 영역에 있다는 보장은 없다]
-$\dfrac{1}{z}$은 $\mathbb{C} - \{0\}$ 위의 초등함수입니다. 그러나 $g' = \dfrac{1}{z}$인 $g \in \operatorname{Mer}(\mathbb{C} - \{0\})$은 없습니다. $\dfrac{1}{z}$이 $\mathbb{C} - \{0\}$에서 극을 갖지 않으므로 그런 $g$는 정칙이고 $\dfrac{1}{z}$의 복소 원시함수입니다. 그러면 [[holomorphic-logarithm-and-roots|정칙 로그와 정칙 거듭제곱근]]의 (1)의 (ii)에 의해 $g$에 상수를 더한 것이 좌표함수의 정칙 로그가 되는데, 같은 항목의 (7)의 (i)에 의해 $\mathbb{C} - \{0\}$에는 그런 로그가 없습니다. 원판 $B(1, 1)$로 옮기면 [[principal-logarithm|로그의 주요 분지]]를 제한한 것이 그런 $g$이고 초등함수입니다.
+$\dfrac{1}{z}$은 $\mathbb{C} - \{0\}$ 위의 초등함수입니다. 그러나 $g' = \dfrac{1}{z}$인 $g \in \operatorname{Mer}(\mathbb{C} - \{0\})$은 없습니다. $\dfrac{1}{z}$이 $\mathbb{C} - \{0\}$에서 극을 갖지 않으므로 그런 $g$는 정칙이고 $\dfrac{1}{z}$의 복소 원시함수입니다. 그러면 [[holomorphic-logarithm-and-roots|정칙 로그와 정칙 n제곱근]]의 (1)의 (ii)에 의해 $g$에 상수를 더한 것이 좌표함수의 정칙 로그가 되는데, 같은 항목의 (7)의 (i)에 의해 $\mathbb{C} - \{0\}$에는 그런 로그가 없습니다. 원판 $B(1, 1)$로 옮기면 [[principal-logarithm|주 로그]]를 제한한 것이 그런 $g$이고 초등함수입니다.
 :::
 
 :::counterexample[추상적인 초등 확대에는 새 상수가 생길 수 있다]

@@ -132,7 +132,7 @@ $F$의 극은 $B(0, r)$ 안에 집적점을 갖지 않으므로([[meromorphic-fu
 - (다) $\zeta = s^{-1}$, $h = P^\infty(s)$, $\eta = s^{-m}$.
 - (라) $\zeta = s^{-2}$, $h = P^\infty(s^2)$, $\eta = s^{-d}$.
 
-$h$는 정칙이고 $h(0)$은 차례로 $P(\alpha)$, $P_1(\alpha)$, $P^\infty(0)$, $P^\infty(0)$이므로 $0$이 아니다. $h$가 값 $0$을 갖지 않는 $B(0, r)$를 잡으면, [[simply-connected-regions-examples|단일연결 영역의 예]]의 (1)과 [[holomorphic-logarithm-and-roots|정칙 로그와 정칙 거듭제곱근]]의 (5)에 의해 $g^2 = h$인 정칙함수 $g$가 있다. $P$에 $\zeta$를 넣은 $P(\zeta)$는 (가) $h$, (나) $s^2h$, (다) $s^{-2m}h$, (라) $s^{-2d}h$이므로 모두 $(\eta g)^2$이다.
+$h$는 정칙이고 $h(0)$은 차례로 $P(\alpha)$, $P_1(\alpha)$, $P^\infty(0)$, $P^\infty(0)$이므로 $0$이 아니다. $h$가 값 $0$을 갖지 않는 $B(0, r)$를 잡으면, [[simply-connected-regions-examples|단일연결 영역의 예]]의 (1)과 [[holomorphic-logarithm-and-roots|정칙 로그와 정칙 n제곱근]]의 (5)에 의해 $g^2 = h$인 정칙함수 $g$가 있다. $P$에 $\zeta$를 넣은 $P(\zeta)$는 (가) $h$, (나) $s^2h$, (다) $s^{-2m}h$, (라) $s^{-2d}h$이므로 모두 $(\eta g)^2$이다.
 
 $\zeta$는 상수함수가 아니고 $\mathbb{C}$는 대수적으로 닫혀 있으므로 [[algebraically-closed-field|대수적으로 닫힌 체]]의 (2)의 (ii)에 의해 $\zeta$는 $\mathbb{C}$ 위에서 초월적이다. 따라서 $\mathbb{C}(\zeta) \subseteq \operatorname{Mer}(B(0, r))$는 $\zeta$의 유리함수체이고, [[derivations-on-a-rational-function-field|유리함수체의 미분]]의 (3)의 (ii)에 의해 $\mathbb{C}$의 원소를 고정하고 $z$를 $\zeta$로 보내는 환 준동형 $\theta : \mathbb{C}(z) \to \operatorname{Mer}(B(0, r))$가 있다. $\theta(P) = P(\zeta) = (\eta g)^2$이므로 다항식의 제곱근을 붙인 체의 (2)의 (ii)에 의해 $\theta$를 늘이고 $w$를 $\eta g$로 보내는 $\varphi$가 있다. 이것이 국소 전개이다.
 
