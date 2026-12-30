@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, topology-intro, topology-2, metric-spaces-and-completeness, riemann-integral, series-and-power-series, improper-integrals, complex-numbers, multivariable-analysis, multivariable-analysis-2, ordinary-differential-equations, combinatorics-and-graphs, lebesgue-integration, homotopy-and-fundamental-group, differential-geometry-of-curves, differential-geometry-of-surfaces, simplicial-homology-2, matrix-groups-and-lie-algebras]
 status: in-progress
 planned_units:
-  - 사드 정리
   - 1차원 다양체의 분류
   - 법 2 차수와 보르수크–울람 정리
   - 초곡면, 방향과 브라우어 차수
