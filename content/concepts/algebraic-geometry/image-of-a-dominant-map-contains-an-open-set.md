@@ -14,6 +14,10 @@ sources:
     loc: "절 Noether normalization, Lemma 07NA, algebra.tex:28143–28179; 절 More on images, Lemma 00FH, algebra.tex:5776–5821"
     checked: original
     note: "07NA 는 정역 R 위의 단사인 유한생성 대수 S 가, R 의 0 이 아닌 원소를 하나 가역으로 만들면 다항식환 R[y_1, …, y_d] 의 유한 확대가 된다는 것이다. 증명은 분수체 위에서 뇌터 정규화를 하고 분모를 없앤다. (1)은 이 결과를 다양체의 말로 적은 것이고 같은 방법으로 증명한다. 00FH 는 스펙트럼 사이의 사상에서 구성가능집합의 상이, 상에 속하는 점의 폐포의 조밀한 열린집합을 포함한다는 것이며, 셰발레 정리를 써서 증명한다. (2)와 (3)은 다양체에서 이에 해당하는 말이고 (1)에서 얻는다."
+  - ref: alecci-graffeo-stokes-classical-algebraic-geometry
+    loc: "1.2절, Example 1.28 (p.10)"
+    checked: original
+    note: "출처는 한 점의 부풀리기를 좌표조각에서 (U, V) 를 (V, UV) 로 보내는 사상으로 적는다. '평면을 접는 사상에서 b 고르기'의 사상은 여기서 변수의 순서만 바꾼 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

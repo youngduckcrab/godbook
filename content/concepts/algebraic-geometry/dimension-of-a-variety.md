@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "출처는 아무 위상공간에서 기약인 닫힌집합의 사슬의 길이의 상한을 차원이라 하고, 공집합의 차원을 −∞ 로 둔다. 이 항목은 준사영 다양체에서만 정하고 공집합의 차원은 정하지 않는다. 출처가 점 x 에서의 차원으로 정하는 수는 x 를 품는 열린집합의 차원의 최솟값이다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "3장, Definition 3.4 와 그 뒤의 문단 (p.9)"
+    loc: "3절, Definition 3.4 와 그 뒤의 문단 (p.9)"
     checked: original
     note: "출처의 바탕 체는 복소수체이고, 기약인 대수적 집합의 차원을 좌표환의 분수체의 초월차수로 정한다. 이 항목은 사슬로 정하고, (5)의 둘째 문장이 두 정의를 잇는다. 출처는 ℂⁿ 의 차원이 n 이고 기약인 부분다양체의 사슬을 차원마다 하나씩 있는 사슬로 늘릴 수 있다고 증명 없이 적는다. (6)의 (i)이 뒤의 것에 해당한다."
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry

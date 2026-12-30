@@ -10,13 +10,13 @@ summary: 연속이고 정칙함수를 정칙함수로 당기는 함수를 준사
 requires: [function, injective-surjective-bijective, field, invertible-matrix-over-a-field, algebraically-closed-field, polynomial-ring-in-several-variables, total-degree-and-homogeneous-polynomials, basis-over-a-field, basis-extension-over-a-field, algebraic-set, vanishing-ideal, finitely-generated-algebra, closed-set, subspace-topology, continuous-map, continuity-criteria, homeomorphism, subspace-and-continuity, zariski-topology, irreducible-topological-space, coordinate-ring-of-an-algebraic-set, polynomial-map-between-algebraic-sets, principal-open-sets-and-reduced-algebras, projective-space-over-a-field, projective-algebraic-set, regular-functions-on-quasi-projective-varieties]
 sources:
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
-    loc: "1.1절, Definition 1.7 (p.3), Remark 1.8, Remark 1.9 (p.4)"
+    loc: "1.1절, Notation 1.5, Definition 1.7 (p.3), Remark 1.8, Remark 1.9 (p.4)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. Definition 1.7 은 연속이고 열린집합 위의 정칙함수를 정칙함수로 당기는 함수를 morphism 이라 하고, 이 항목의 정의는 이것이다. Remark 1.8 은 isomorphism 을 서로 역인 두 morphism 으로 정한다. Remark 1.9 는 X 에 공통 영점이 없는 같은 차수의 동차다항식 m + 1 개가 morphism 을 정한다고 증명 없이 적는다. 이것은 (3)의 (다)에서 (가)로 가는 방향의 한 경우이다."
+    note: "출처의 바탕 체는 복소수체이다. Definition 1.7 은 연속이고 열린집합 위의 정칙함수를 정칙함수로 당기는 함수를 morphism 이라 하고, 이 항목의 정의는 이것이다. Remark 1.8 은 isomorphism 을 서로 역인 두 morphism 으로 정한다. Remark 1.9 는 X 에 공통 영점이 없는 같은 차수의 동차다항식 m + 1 개가 morphism 을 정한다고 증명 없이 적는다. 이것은 (3)의 (다)에서 (가)로 가는 방향의 한 경우이다. Notation 1.5 는 표준 좌표조각을 아핀공간과 같은 것으로 보는 식을 적는다. (4)의 (i)이 이것을 동형사상으로 적는다."
   - ref: chen-napkin
-    loc: "Morphisms of varieties 장: morphism 의 정의 (tex/alg-geom/quasi-proj.tex:65–70), 아핀 다양체 사이의 사상 (161–170), 원뿔곡선에서 사영직선으로 가는 사상 (203–220, 234–240), 사영 다양체 사이의 사상 (222–233), D(f) 가 아핀이라는 정리 (404–415)"
+    loc: "Morphisms of varieties 장: morphism 의 정의 (tex/alg-geom/quasi-proj.tex:65–70), 아핀 다양체 사이의 사상 (161–171), 원뿔곡선에서 사영직선으로 가는 사상 (203–220, 234–240), 사영 다양체 사이의 사상 (222–233), 포물선의 예 (279–292), 원점을 뺀 직선의 예 (357–369), D(f) 가 아핀이라는 정리 (404–415)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. 161–170 은 아핀 다양체 사이의 사상이 다항식으로 적힌다는 정리이고 (2)의 뒷부분에 해당한다. 222–233 은 사영 다양체 사이의 사상이 점마다 그 둘레에서 같은 차수의 동차다항식으로 적힌다는 정리이고 (3)에 해당한다. 203–220 의 예는 𝐕(xy − z²) 에서 ℂℙ¹ 으로 가는 사상이며 식 하나로 적히지 않는 보기로 나온다. (6)은 좌표의 순서만 다른 같은 곡선에서 같은 식을 쓴다. 404–415 는 D(f) 가 한 차원 높은 아핀공간의 대수적 집합과 동형이라는 정리이고 (5)의 (i)에 해당한다."
+    note: "출처의 바탕 체는 복소수체이다. 161–171 은 아핀 다양체 사이의 사상이 다항식으로 적힌다는 정리이고 (2)의 뒷부분에 해당한다. 222–233 은 사영 다양체 사이의 사상이 점마다 그 둘레에서 같은 차수의 동차다항식으로 적힌다는 정리이고 (3)에 해당한다. 203–220 의 예는 𝐕(xy − z²) 에서 ℂℙ¹ 으로 가는 사상이며 식 하나로 적히지 않는 보기로 나온다. (6)은 좌표의 순서만 다른 같은 곡선에서 같은 식을 쓴다. 404–415 는 D(f) 가 한 차원 높은 아핀공간의 대수적 집합과 동형이라는 정리이고 (5)의 (i)에 해당한다. '식 하나로는 모자란 사상'은 203–220 의 예와 같은 현상을, '포물선과 원뿔곡선'은 279–292 의 예와 같은 두 곡선을, '원점을 뺀 직선과 쌍곡선'은 357–369 의 예를 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,9 +11,9 @@ requires: [algebraically-closed-field, polynomial-ring-in-several-variables, tot
 proof: full
 sources:
   - ref: kollar-rational-and-nonrational-varieties
-    loc: "1.6 (p.5)"
+    loc: "1.3 끝의 문단 (p.4), 1.6 (p.5)"
     checked: original
-    note: "출처는 짝수 차원의 매끄러운 삼차 초곡면이 만나지 않는 두 선형공간을 품으면 유리적임을, 두 점을 잇는 직선의 셋째 교점을 보내는 사상으로 보인다. 이 항목은 곡면의 경우에 그 사상과 역사상을 식으로 적고, 두 열린집합 사이의 동형사상임을 대입으로 확인한다."
+    note: "출처는 짝수 차원의 매끄러운 삼차 초곡면이 만나지 않는 두 선형공간을 품으면 유리적임을, 두 점을 잇는 직선의 셋째 교점을 보내는 사상으로 보인다. 이 항목은 곡면의 경우에 그 사상과 역사상을 식으로 적고, 두 열린집합 사이의 동형사상임을 대입으로 확인한다. p.4 는 대수적으로 닫힌 체 위의 매끄러운 삼차곡면이 사영평면을 여섯 점에서 부풀린 것과 동형이므로 유리적이라고 다른 책을 인용해 적는다. (3)과 같은 결론이다."
   - ref: mckean-rational-lines-cubic-surfaces
     loc: "Lemma 2.8 의 증명 (p.8)"
     checked: original

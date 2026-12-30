@@ -11,9 +11,9 @@ requires: [algebraically-closed-field, grassmannian-and-pluecker-embedding, proj
 proof: full
 sources:
   - ref: smirnov-grassmannians-flag-varieties
-    loc: "2.1절 (p.6, 차원), 2.2절 Proposition 2.6 (진술 p.7, 증명 p.8), Corollary 2.8 (p.8)"
+    loc: "2.1절 (p.6, 군의 작용과 차원), 2.2절 Proposition 2.6 (진술 p.7, 증명 p.8), Corollary 2.8 (p.8), Example 2.11 (p.9)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. 출처는 상이 닫혀 있다는 것을, 외거듭제곱의 원소 ω 와의 쐐기곱이 정하는 선형사상의 계수에 관한 조건으로 증명하고 한 단계를 독자에게 맡긴다. 이 항목의 (1)은 좌표로 적은 방정식을 쓴다. Corollary 2.8 의 증명은 줄인 행렬의 성분을 플뤼커 좌표로 적으므로 (2)와 같은 생각이고, 기약이라는 것은 일반선형군의 상이라는 데서 얻는다. 이 항목은 조각을 이어 붙인다."
+    note: "출처의 바탕 체는 복소수체이다. 출처는 상이 닫혀 있다는 것을, 외거듭제곱의 원소 ω 와의 쐐기곱이 정하는 선형사상의 계수에 관한 조건으로 증명하고 한 단계를 독자에게 맡긴다. 이 항목의 (1)은 좌표로 적은 방정식을 쓴다. Corollary 2.8 의 증명은 줄인 행렬의 성분을 플뤼커 좌표로 적으므로 (2)와 같은 생각이고, 기약이라는 것은 일반선형군의 상이라는 데서 얻는다. 이 항목은 조각을 이어 붙인다. (5)의 마지막 문장은 일반선형군의 작용이 추이적이라는 p.6 의 문장이다. Example 2.11 은 'Gr(2, 4)의 방정식 하나'에서 얻는 식을 적는다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "24절, 좌표조각 (p.109–110)"
     checked: original

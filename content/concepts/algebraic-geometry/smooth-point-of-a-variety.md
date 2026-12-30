@@ -11,9 +11,9 @@ requires: [field, algebraically-closed-field, characteristic-of-a-ring, frobeniu
 proof: full
 sources:
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
-    loc: "1.2절, Definition 1.20 과 그 뒤의 문단 (p.7)"
+    loc: "1.1절, Definition 1.1 뒤의 표기 (p.3). 1.2절, Definition 1.20 과 그 뒤의 문단 (p.7)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. 출처는 기약인 X = V(f_1, …, f_s) ⊂ ℙⁿ 의 점을 좌표조각에서 야코비 행렬의 계수가 n − dim X 일 때 매끄럽다고 정한다. 이 항목은 접공간의 차원으로 정하고, 이 판정은 (2)가 된다. 출처의 정의에는 f_1, …, f_s 가 소멸 아이디얼을 생성한다는 조건이 적혀 있지 않다. (2)의 (ii)는 그 조건을 두고, (2)의 (i)은 조건 없이 한쪽 방향만 말한다. 출처는 기약이 아닌 X 에서 두 성분 이상에 든 점을 특이점으로 정한다. 이 항목은 기약이 아니어도 접공간의 차원과 점에서의 차원을 견준다."
+    note: "출처의 바탕 체는 복소수체이다. 출처는 기약인 X = V(f_1, …, f_s) ⊂ ℙⁿ 의 점을 좌표조각에서 야코비 행렬의 계수가 n − dim X 일 때 매끄럽다고 정한다. 이 항목은 접공간의 차원으로 정하고, 이 판정은 (2)가 된다. 출처는 p.3 에서 X = V(f_1, …, f_s) 라는 표기를 소멸 아이디얼 I(X) 의 생성원이 f_1, …, f_s 일 때 쓴다고 정하고, 이 정의에서도 그 표기를 쓴다. (2)의 (ii)가 이 경우이고, (2)의 (i)은 생성한다는 조건 없이 한쪽 방향만 말한다. 출처는 기약이 아닌 X 에서 두 성분 이상에 든 점을 특이점으로 정한다. 이 항목은 기약이 아니어도 접공간의 차원과 점에서의 차원을 견준다."
   - ref: stacks-project-algebra
     loc: "절 Dimension, 부등식과 Definition 00KU (algebra.tex:14606–14631)"
     checked: original

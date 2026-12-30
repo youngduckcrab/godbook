@@ -13,11 +13,15 @@ sources:
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
     loc: "1.1절, Remark 1.9 (p.4)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. Remark 1.9 는 X 에 공통 영점이 없는 같은 차수의 동차다항식들이 morphism 을 정한다고 적는다. ν_d 는 d 차 단항식 전체에 이것을 쓴 것이다. 매장의 이름은 고전 용어를 따랐다."
+    note: "출처의 바탕 체는 복소수체이다. Remark 1.9 는 X 에 공통 영점이 없는 같은 차수의 동차다항식들이 morphism 을 정한다고 적는다. ν_d 는 d 차 단항식 전체에 이것을 쓴 것이다."
   - ref: chen-napkin
     loc: "Morphisms of varieties 장: 원뿔곡선과 사영직선의 동형의 예 (tex/alg-geom/quasi-proj.tex:234–240)"
     checked: original
     note: "출처는 (s:t) 를 (s²:t²:st) 로 보내는 ℂℙ¹ → 𝐕(xy − z²) 가 동형사상이라고 적는다. (5)의 d = 2 인 경우가 좌표의 순서만 다른 이 예이다."
+  - ref: borisov-adventures-algebraic-geometry
+    loc: "3절의 예의 목록 (p.13), 7절, (7.2) (p.28)"
+    checked: original
+    note: "출처의 바탕 체는 복소수체이다. (7.2)는 (y₀ : y₁) 를 (y₀² : y₀y₁ : y₁²) 으로 보내는 사상이고, 출처는 이것을 Veronese embedding 의 가장 단순한 경우라고 부른다. (5)의 d = 2 인 경우이다. p.13 은 비틀린 삼차곡선을 '관계식 하나를 빠뜨린 삼차곡선'에 적은 것과 같은 세 식으로 정하고 ℂℙ¹ 과 동형이라고 증명 없이 적는다. (5)의 d = 3 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

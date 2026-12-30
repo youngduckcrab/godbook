@@ -11,15 +11,15 @@ requires: [field, field-of-fractions, algebraically-closed-field, characteristic
 proof: full
 sources:
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
-    loc: "1.2절, Proposition 1.21, Remark 1.22 (p.7)"
+    loc: "1.2절, Proposition 1.21, Remark 1.22 (p.7), Example 1.28 (p.9)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. Remark 1.22 의 앞부분은 매끄러운 사영곡선에서 나가는 유리사상이 정칙사상이라는 것이고, Proposition 1.21(정의되지 않는 점의 집합의 여차원이 2 이상)의 결과로 적는다. (2)가 이것을 한 점에서 적고, 국소환의 값매김으로 증명한다."
+    note: "출처의 바탕 체는 복소수체이다. Remark 1.22 의 앞부분은 매끄러운 사영곡선에서 나가는 유리사상이 정칙사상이라는 것이고, Proposition 1.21(정의되지 않는 점의 집합의 여차원이 2 이상)의 결과로 적는다. (2)가 이것을 한 점에서 적고, 국소환의 값매김으로 증명한다. '차원이 2 이면 확장되지 않는다'의 사상은 Example 1.28 (p.9)의 사영이다."
   - ref: stacks-project-algebra
     loc: "절 Around Krull-Akizuki, Lemma 00PD, algebra.tex:29121–29137"
     checked: original
     note: "이산 값매김환인 것과 크룰 차원이 1 인 regular local ring 인 것이 같다는 것을 포함하는 동치이다. (1)의 (i)이 그 동치를 곡선의 점의 국소환에 쓴 것이다."
   - ref: borisov-adventures-algebraic-geometry
-    loc: "15.2절의 결과 목록, dim = 1 인 항목 (p.68), 10.1절의 E 가 매끄럽다는 확인 (p.42)"
+    loc: "15절의 결과 목록, dim = 1 인 항목 (p.68), 10절의 E 가 매끄럽다는 확인 (p.42)"
     checked: original
     note: "출처의 바탕 체는 복소수체이다. p.68 은 1차원인 매끄러운 사영 다양체 둘이 쌍유리 동치인 것과 동형인 것이 같다고 증명 없이 적는다. (3)이 이것이다. p.42 는 서로 다른 세 수 α_1, α_2, α_3 으로 정한 삼차곡선이 매끄럽다는 것을 무한원점과 나머지 점으로 나누어 확인한다. (5)의 (i)의 증명도 같은 순서이고, 세 수가 0, 1, λ 인 경우이다."
 status: reviewed

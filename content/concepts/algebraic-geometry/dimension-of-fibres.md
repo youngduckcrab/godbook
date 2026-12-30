@@ -14,6 +14,10 @@ sources:
     loc: "절 The dimension formula, Lemma 02IJ, algebra.tex:27537–27614; 절 Dimension of fibres, Definition 00QD, Lemma 00QH, algebra.tex:31158–31345"
     checked: original
     note: "02IJ 는 뇌터 정역의 유한생성 확대에서 위와 아래의 소 아이디얼의 높이를 초월차수의 차로 견주는 부등식이고, 바탕이 보편적으로 사슬 조건을 만족하면 등식이다. 00QD 는 올의 점에서의 차원을 상대 차원으로 정하고, 00QH 는 그 수가 n 이하인 점의 근방에서도 n 이하임을 보인다. 이 항목의 (1)과 (2)는 다양체에서 같은 주제를 다루지만 이 보조정리들을 쓰지 않고, 식의 개수와 차원, 곱 위에 유한하게 놓기로 증명한다."
+  - ref: alecci-graffeo-stokes-classical-algebraic-geometry
+    loc: "1.2절, Example 1.28 (p.10)"
+    checked: original
+    note: "출처는 한 점의 부풀리기를 좌표조각에서 (U, V) 를 (V, UV) 로 보내는 사상으로 적고, 예외곡선의 식을 V = 0 으로 적는다. (5)의 사상은 변수의 순서만 다르고, 예외곡선은 원점 위의 올이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

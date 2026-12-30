@@ -11,9 +11,13 @@ requires: [function, cartesian-product, injective-surjective-bijective, finite-s
 proof: full
 sources:
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
-    loc: "1.1절, Example 1.10 (p.4), Example 1.12 (p.5)"
+    loc: "1.1절, Example 1.10, Remark 1.11 (p.4), Example 1.12 (p.5). 1.2절, Example 1.28 (p.9–10)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이고 좌표의 번호는 0 부터이다. Example 1.10 은 ℙⁿ × ℙᵐ 이 랭크가 1 이하인 행렬의 집합과 동형이라는 것과, z_{ij} ≠ 0 인 곳에서 역을 행과 열로 적는 식을 증명 없이 적는다. (1)의 두 사실이 여기에 있다. Example 1.12 는 ℙ³ 의 이차곡면 z₀z₃ − z₁z₂ = 0 이 ℙ¹ × ℙ¹ 과 동형이라는 예이고 (7)의 첫 문장에 해당한다. 출처는 곱의 구조를 세그레 매장으로 준다고 Remark 1.11 에 적는다."
+    note: "출처의 바탕 체는 복소수체이고 좌표의 번호는 0 부터이다. Example 1.10 은 ℙⁿ × ℙᵐ 이 랭크가 1 이하인 행렬의 집합과 동형이라는 것과, z_{ij} ≠ 0 인 곳에서 역을 행과 열로 적는 식을 증명 없이 적는다. (1)의 두 사실이 여기에 있다. Example 1.12 는 ℙ³ 의 이차곡면 z₀z₃ − z₁z₂ = 0 이 ℙ¹ × ℙ¹ 과 동형이라는 예이고 (7)의 첫 문장에 해당한다. 출처는 곱의 구조를 세그레 매장으로 준다고 Remark 1.11 에 적는다. Example 1.28 은 ℙ² × ℙ¹ 에서 x₀y₁ − x₁y₀ = 0 이 정하는 집합을 한 점의 부풀리기로 적고 (1.3), (1.4)에서 두 좌표조각의 식을 준다. '직선과 평면을 짝지은 닫힌집합'은 그 가운데 아핀평면 위의 부분이다."
+  - ref: borisov-adventures-algebraic-geometry
+    loc: "3절의 예의 목록 (p.13), 7절, (7.3)과 그 뒤 (p.28–29)"
+    checked: original
+    note: "출처의 바탕 체는 복소수체이다. p.13 은 x₀x₃ − x₁x₂ = 0 이 ℂℙ¹ × ℂℙ¹ 과 동형이라고 적고, (7.3)은 (1, 1)차 쌍동차다항식 넷으로 그 사상을 준다. p.29 는 이차곡면의 두 직선족을 말하고 일반적인 ℂℙᵐ × ℂℙⁿ 의 매장을 Segre embedding 이라 부른다. (7)이 이 이차곡면을 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

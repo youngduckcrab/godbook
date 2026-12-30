@@ -14,6 +14,10 @@ sources:
     loc: "1.2절, Definition 1.20 (p.7)"
     checked: original
     note: "출처의 바탕 체는 복소수체이다. 이 항목의 계산은 출처가 매끄러운 점의 정의로 삼는 야코비 행렬의 계수를 쓴다. 다루는 도형은 이 강의의 앞 항목들에 나온 것이다."
+  - ref: kollar-rational-and-nonrational-varieties
+    loc: "Exercise 9 의 (1) (p.10)과 그 풀이 (p.50)"
+    checked: original
+    note: "출처는 랭크가 t 이하인 m × n 행렬 전체의 특이점이 랭크가 t 보다 작은 행렬 전체임을 소행렬식의 야코비 행렬로 보이고, 그런 점의 접공간의 차원이 mn 이라고 적는다. (1)의 (ii)는 m = n = 2, t = 1 인 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

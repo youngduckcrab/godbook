@@ -7,4 +7,4 @@ url: https://arxiv.org/abs/alg-geom/9707013
 arxiv: "alg-geom/9707013"
 access: open
 license: arXiv 가 배포할 수 있는 문서 (1991–2003년 제출분에 arXiv 가 붙인 표시. 문서 안에는 라이선스 표시가 없다)
-note: "János Kollár 의 강의를 Karen E. Smith 가 정리하고 Joel Rosenberg 가 부록을 쓴 강의록이다. 이 사이트가 쓰는 곳은 첫 강의의 유리 다양체의 정의(1.1)와 이차초곡면(1.3), 만나지 않는 두 직선을 품는 삼차곡면(1.6)이다. 내용을 옮겨 싣지 않고 정의와 정리의 진술, 증명의 줄거리를 인용하는 데만 쓴다. PDF(63쪽, sha256 583f5d3fb5455c3f0e2be579bf1298b5783e9df30aaad15e4d5de2041ccc054d)를 기준으로 삼고, 인쇄 쪽 = PDF 쪽이다."
+note: "János Kollár 의 강의를 Karen E. Smith 가 정리하고 Joel Rosenberg 가 부록을 쓴 강의록이다. 이 사이트가 쓰는 곳은 첫 강의의 유리 다양체의 정의(1.1)와 이차초곡면(1.3), 만나지 않는 두 직선을 품는 삼차곡면(1.6), 에카르트 점(1.8.1), 그리고 Exercise 9, 10, 13 의 풀이이다. 내용을 옮겨 싣지 않고 정의와 정리의 진술, 증명의 줄거리를 인용하는 데만 쓴다. PDF(63쪽, sha256 583f5d3fb5455c3f0e2be579bf1298b5783e9df30aaad15e4d5de2041ccc054d)를 기준으로 삼고, 인쇄 쪽 = PDF 쪽이다."

@@ -10,13 +10,13 @@ summary: 사영공간의 닫힌집합과 열린집합의 교집합을 준사영 
 requires: [function, finite-set, equivalence-relation, field, maximal-condition-on-submodules, radical-of-an-ideal, algebraically-closed-field, polynomial-ring-in-several-variables, total-degree-and-homogeneous-polynomials, algebraic-set, finitely-generated-algebra, ring-of-fractions, universal-property-of-the-ring-of-fractions, ideals-of-a-ring-of-fractions, local-ring, topological-space, closed-set, subspace-topology, continuity-criteria, homeomorphism, compact-space, zariski-topology, irreducible-topological-space, irreducible-components-of-a-space, coordinate-ring-of-an-algebraic-set, principal-open-sets-and-reduced-algebras, function-field-of-an-affine-variety, regular-functions-on-open-subsets, projective-space-over-a-field, projective-algebraic-set]
 sources:
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
-    loc: "1.1절, Definition 1.3, Definition 1.6 (p.3)"
+    loc: "1.1절, Definition 1.3, Remark 1.4, Definition 1.6 (p.3)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. Definition 1.3 은 사영 다양체와 열린집합의 교집합을 quasi-projective variety 라 하고 기약을 요구하지 않는다. Definition 1.6 은 점마다 열린 근방에서 차수가 같은 두 동차다항식의 비인 함수를 regular function 이라 한다. 이 항목의 두 정의는 이것을 대수적으로 닫힌 체로 옮긴 것이다. 출처는 정칙함수 전체를 ℂ[X] 로 적고, 여기서는 𝒪(X) 로 적는다."
+    note: "출처의 바탕 체는 복소수체이다. Definition 1.3 은 사영 다양체와 열린집합의 교집합을 quasi-projective variety 라 하고, 기약을 요구하지 않는다는 것은 Remark 1.4 에 적는다. Definition 1.6 은 점마다 열린 근방에서 차수가 같은 두 동차다항식의 비인 함수를 regular function 이라 한다. 이 항목의 두 정의는 이것을 대수적으로 닫힌 체로 옮긴 것이다. 출처는 정칙함수 전체를 ℂ[X] 로 적고, 여기서는 𝒪(X) 로 적는다."
   - ref: chen-napkin
-    loc: "Projective varieties 장: As ringed spaces 절의 정칙함수의 정의 (tex/alg-geom/proj-var.tex:320–328). Morphisms of varieties 장: quasi-projective variety 의 정의 (tex/alg-geom/quasi-proj.tex:269–275)"
+    loc: "Affine varieties as ringed spaces 장: 정칙함수의 예 (tex/alg-geom/zariski.tex:372–405), D(g) 위의 정칙함수의 정리 (tex/alg-geom/zariski.tex:413–434). Projective varieties 장: As ringed spaces 절의 정칙함수의 정의 (tex/alg-geom/proj-var.tex:320–328), 두 점의 예와 사영직선의 예 (tex/alg-geom/proj-var.tex:365–370, 383–398). Morphisms of varieties 장: quasi-projective variety 의 정의 (tex/alg-geom/quasi-proj.tex:269–275)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. 정칙함수는 사영 다양체의 열린집합에서 점마다 분수로 적히는 함수로 정하고, quasi-projective variety 는 사영 다양체의 열린집합으로 정한다. (1)의 (i)에서 보듯 이것은 닫힌집합과 열린집합의 교집합이라는 말과 같다."
+    note: "출처의 바탕 체는 복소수체이다. 정칙함수는 사영 다양체의 열린집합에서 점마다 분수로 적히는 함수로 정하고, quasi-projective variety 는 사영 다양체의 열린집합으로 정한다. (1)의 (i)에서 보듯 이것은 닫힌집합과 열린집합의 교집합이라는 말과 같다. zariski.tex 의 아핀 다양체의 정리는 (5)에 해당하고, 바로 뒤에서 ℝ 위의 1/(x² + 1) 을 반례로 든다. 확인 질문 '분모가 T² + 1 인 분수 1/(T² + 1) 은 직선 전체에서 정칙함수를 정하는가?'가 같은 함수를 다룬다. 같은 장의 𝕍(ab − cd) 에서 a/d 와 c/b 로 적는 함수는 예시 '두 분수로 적는 정칙함수'와 좌표의 이름만 다르고, 원점을 뺀 직선의 1/x 은 확인 질문 '원점을 뺀 직선 위의 정칙함수는 어떤 꼴인가?'에 나온다. proj-var.tex 의 두 예는 '상수가 아닌 정칙함수가 있는 두 점'과 '사영직선에서 한 점을 뺀 곳'에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

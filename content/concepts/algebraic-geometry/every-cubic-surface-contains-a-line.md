@@ -13,7 +13,15 @@ sources:
   - ref: borisov-adventures-algebraic-geometry
     loc: "26절 Exercise 2 (p.121)"
     checked: original
-    note: "출처는 복소수체 위의 삼차곡면에 있는 직선의 개수로 27 이 기대된다는 것을 끌어내게 하고, 매끄러우면 실제로 27 개라고 적는다. 이 항목은 직선이 적어도 하나 있다는 것만 다루며, 매끄러움을 가정하지 않고 아무 표수에서 보인다. 증명은 이 항목이 쓴 것이다."
+    note: "출처는 복소수체 위의 삼차곡면에 있는 직선의 개수로 27 이 기대된다는 것을 끌어내게 하고, 매끄러우면 실제로 27 개라고 적는다. 이 항목은 직선이 적어도 하나 있다는 것만 다루며, 매끄러움을 가정하지 않고 아무 표수에서 보인다."
+  - ref: kollar-rational-and-nonrational-varieties
+    loc: "Exercise 10 의 풀이의 뒷부분 (p.53), Exercise 13 의 풀이 (p.55–56)"
+    checked: original
+    note: "출처의 Exercise 10 은 ℙⁿ 의 n차 초곡면의 점마다 그 점을 지나는 원뿔곡선이 있음을 보인다. 짝 전체와 초곡면 전체의 차원이 같다는 것과, 올 하나가 0차원이면 사영이 전사라는 것을 쓴다. 이 항목도 직선과 삼차곡면의 짝 전체를 곡면 쪽으로 사영한 상이 전체임을 보인다. 올의 차원 대신, 상이 닫혀 있다는 것과 한 점에서의 야코비 행렬로 얻은 조밀함을 쓴다. Exercise 13 의 풀이는 세제곱의 합을 둘씩 묶어 직선을 찾으며, '식을 묶어서 찾는 직선'의 방법이다."
+  - ref: mckean-rational-lines-cubic-surfaces
+    loc: "Theorem 1.1 (p.1)"
+    checked: original
+    note: "출처는 ℚ 위의 매끄러운 삼차곡면에서 ℚ 위의 직선의 수로 0 도 나온다는 세그레의 정리를 인용한다. '유리수체 위에서는 직선이 없는 삼차곡면이 있다'는 매끄럽지 않은 곡면으로 같은 현상을 보인다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

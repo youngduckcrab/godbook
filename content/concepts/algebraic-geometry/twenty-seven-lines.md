@@ -11,9 +11,13 @@ requires: [algebraically-closed-field, polynomial-ring-in-several-variables, tot
 proof: full
 sources:
   - ref: mckean-rational-lines-cubic-surfaces
-    loc: "Lemma 3.1 (p.9), Lemma 2.8 의 증명 (p.8)"
+    loc: "1절의 첫 문단 (p.1), Lemma 3.1 (p.9), Lemma 2.8 의 증명 (p.8)"
     checked: original
-    note: "Lemma 3.1 이 (4)이고, 출처는 고전적인 사실이라며 증명을 적지 않는다. (5)는 Lemma 2.8 의 증명에 있고, 직선마다 있는 다섯 평면을 차례로 보는 방법이 이 항목과 같다."
+    note: "Lemma 3.1 이 (4)이고, 출처는 고전적인 사실이라며 증명을 적지 않는다. (5)는 Lemma 2.8 의 증명에 있고, 직선마다 있는 다섯 평면을 차례로 보는 방법이 이 항목과 같다. p.1 은 ℝ 위의 매끄러운 삼차곡면의 실직선이 3, 7, 15, 27 개 가운데 하나라는 슐레플리의 결과를 적는다. '실수체 위에서는 직선이 27개보다 적을 수 있다'의 곡면은 3 개인 경우이다."
+  - ref: kollar-rational-and-nonrational-varieties
+    loc: "Exercise 13 의 풀이 (p.55–56)"
+    checked: original
+    note: "출처는 계수를 붙인 세제곱의 합의 27개 직선을 둘씩 묶는 세 방법으로 찾는다. '세제곱의 합에서 직선 하나와 만나는 열 직선'은 계수가 모두 1 인 경우의 이 목록에서 센다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "20절 (p.93), 26절 Exercise 2 (p.121)"
     checked: original
