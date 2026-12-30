@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 연결 그래프가 딘킨 도형도 유클리드 도형도 아닐 때 유클리드 부분그래프를 찾는 것이 어렵지 않다고만 적는다. 이 항목은 고리와 겹친 변이 없는 그래프에서 이것의 대우에 해당하는 분류를 증명한다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Problem 5.3 (c)–(f), p.78–80"
+    loc: "Problem 5.3 (c)–(f), p.79–80"
     checked: original
     note: "출처는 사이클, 차수가 4 인 꼭짓점, 차수가 3 인 두 꼭짓점, 가지가 셋인 세 나무를 차례로 배제한 뒤 남는 도형을 구하게 하는 연습문제이다. 배제하는 차례가 이 항목의 증명과 같다. 출처는 금지된 도형의 행렬식이 0 이라는 것을 쓰고, 이 항목은 유클리드 그래프를 부분그래프로 직접 찾는다."
 status: reviewed

@@ -11,13 +11,17 @@ requires: [field, quiver, representation-of-a-quiver, reflections-on-dimension-v
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "Lemma 3.3.3, Remark 3.3.4, Theorem 3.3.5, p.10"
+    loc: "Lemma 3.3.3, Remark 3.3.4, Theorem 3.3.5, p.10; Proposition 3.5.2, p.12; Theorem 5.1.1 의 증명, p.17"
     checked: original
-    note: "Lemma 3.3.3 은 직기약 표현 X 에서 X 가 S(i) 와 동형이 아니라는 것을 포함한 일곱 조건이 동치라는 것이고, Theorem 3.3.5 는 S(i) 가 아닌 직기약 표현의 동형류 사이의 일대일 대응이다. (1)과 (2)의 (i)이 이것이다. 출처는 Lemma 3.3.3 을 싱크에 대해 적고 소스의 경우는 Remark 3.3.4 에서 같은 것이 있다고 적는다. 이 항목은 두 경우를 한 목록으로 적는다."
+    note: "Lemma 3.3.3 은 직기약 표현 X 에서 X 가 S(i) 와 동형이 아니라는 것을 포함한 일곱 조건이 동치라는 것이고, Theorem 3.3.5 는 S(i) 가 아닌 직기약 표현의 동형류 사이의 일대일 대응이다. (1)과 (2)의 (i)이 이것이다. 출처는 Lemma 3.3.3 을 싱크에 대해 적고 소스의 경우는 Remark 3.3.4 에서 같은 것이 있다고 적는다. 이 항목은 두 경우를 한 목록으로 적는다. Proposition 3.5.2 는 preprojective 이거나 preinjective 인 직기약 표현이 차원벡터로 정해진다는 것이고, Theorem 5.1.1 의 증명은 딘킨 퀴버에서 단순표현에 이르는 반사의 열을 잡는다. (3)이 두 곳의 논법을 싱크의 열이나 소스의 열 하나에 대해 적은 것이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Proposition 5.30, p.92; Theorem 5.34, Corollary 5.35, Corollary 5.36, p.95"
+    loc: "Proposition 5.30, p.92; Theorem 5.34, Corollary 5.35, Corollary 5.36, p.95; Corollary 5.37, p.96; Example 5.8, p.81"
     checked: original
-    note: "Proposition 5.30 은 직기약 표현의 반사가 0 이거나 직기약이라는 것이다. 출처는 가브리엘 정리를 증명하면서 싱크를 차례로 따라가 단순표현에 이르는 것과, 차원벡터가 같은 직기약 표현이 동형이라는 것을 보인다. (3)은 그 논법을 딘킨이라는 가정 없이 유한한 싱크의 열이나 소스의 열에 대한 진술로 적은 것이다."
+    note: "Proposition 5.30 은 직기약 표현의 반사가 0 이거나 직기약이라는 것이다. 출처는 가브리엘 정리를 증명하면서 싱크를 차례로 따라가 단순표현에 이르는 것과, 차원벡터가 같은 직기약 표현이 동형이라는 것을 보인다. (3)은 그 논법을 딘킨이라는 가정 없이 유한한 싱크의 열이나 소스의 열에 대한 진술로 적은 것이다. Corollary 5.37 은 단순표현에서 반사를 되짚어 양근을 차원벡터로 갖는 직기약 표현을 만든다. 예시 '화살표가 하나인 퀴버의 세 표현'의 세 표현은 Example 5.8 이 구하는 것이다."
+  - ref: thomas-coxeter-groups-and-quivers
+    loc: "3 Reflection functors, Example 3.1, p.6"
+    checked: original
+    note: "출처는 꼭짓점 셋을 이은 A_3 형 퀴버의 직기약 표현 여섯 개가 가운데 싱크의 반사 함자로 어디에 가는지를 표로 적는다. 예시 '화살표가 하나인 퀴버의 세 표현'의 표와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 무작위 표현의 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

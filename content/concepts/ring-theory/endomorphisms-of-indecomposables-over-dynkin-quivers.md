@@ -30,6 +30,10 @@ sources:
     loc: "7.3절, Proposition 7.3.3, p.24; 5.1절, Remark 5.1.2, p.17; 5.3절, Proposition 5.3.2, p.19"
     checked: original
     note: "Proposition 7.3.3 은 preprojective 이거나 preinjective 인 직기약 표현의 자기준동형환이 체 k 라는 것이고, Remark 5.1.2 에 의해 딘킨 퀴버의 직기약 표현이 모두 여기에 든다. (1)의 앞부분이 이것이다. (4)의 표현은 Proposition 5.3.2 의 X(p) 에서 p = 2 인 것이다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "5.2절, Example 5.8, p.81"
+    checked: original
+    note: "출처는 선형사상 하나를 핵, 상과 그 여공간으로 나누어 화살표가 하나인 퀴버의 표현을 세 직기약 표현의 직합으로 적는다. 예시 '선형사상 하나와 계수'와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체에서의 전수 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

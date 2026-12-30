@@ -11,9 +11,9 @@ requires: [field, quiver, representation-of-a-quiver, interval-representations, 
 proof: full
 sources:
   - ref: carlsson-de-silva-zigzag-persistence
-    loc: "1.2절, p.2; Definition 2.6, Remark, p.7; Proposition 2.8, Caution 2.9, p.8"
+    loc: "1.2절, p.2; Definition 2.6, Remark, p.7; Proposition 2.8, p.8; Caution 2.9, Example 2.10, p.8–9; Example 3.4, p.11; Example 3.16, Theorem 3.19, p.15; Theorem 5.3, p.24"
     checked: original
-    note: "출처는 바코드를 양 끝을 포함하는 정수 구간의 중복집합으로 정하고, 보통의 표기에서는 $[b, d]$ 대신 반열린구간 $[b, d + 1)$을 쓴다고 적는다. Proposition 2.8 은 구간 $[p, q]$를 포함하는 막대의 수가 $V_p \\to V_q$의 계수라는 것이고, 이 항목의 (1)이다. Caution 2.9 는 방향이 섞이면 이것이 그대로 성립하지 않는다는 경고이다. (2)의 식은 (1)에서 뺄셈으로 얻는다."
+    note: "출처는 바코드를 양 끝을 포함하는 정수 구간의 중복집합으로 정하고, 보통의 표기에서는 $[b, d]$ 대신 반열린구간 $[b, d + 1)$을 쓴다고 적는다. Proposition 2.8 은 $V_p \\to V_q$가 $0$이 아니라는 것과, $V$를 $[p, q]$로 제한한 것이 $\\mathbb{I}(p, q)$와 동형인 직합인자를 갖는다는 것을 포함한 네 조건이 같다는 것이다. (1)은 이것을 직합인자의 개수와 계수의 등식으로 적은 꼴이다. Caution 2.9 는 방향이 섞이면 $\\mathbb{I}(p, q)$와 동형인 부분가군이 있어도 그런 직합인자는 없을 수 있다는 것이고, Example 2.10 이 그 예이다. 반례 '화살표의 방향이 섞이면 사상의 계수가 표현을 정하지 못하는 경우'의 $V$는 Example 2.10 과 같은 두 구간의 직합을 화살표의 방향이 반대인 퀴버에서 본 것이다. (2)의 식은 (1)에서 뺄셈으로 얻는다. Theorem 5.3 은 한 꼭짓점의 공간에 놓인 두 여과의 교집합의 차원 넷을 더하고 빼서 그 꼭짓점을 포함하는 구간의 중복도를 세며, 방향이 섞인 경우에도 쓰는 식이다. Example 3.4 는 예시 '길이가 1이나 2일 때'의 $n = 2$에서 상과 그 몫을 다룬다. 확인 질문 '모든 사상이 단사인 지속성 가군의 막대는 어떤 모양일까요?'의 답은 화살표가 모두 앞으로 갈 때의 Theorem 3.19 이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체에서의 전수 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

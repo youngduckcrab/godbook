@@ -24,13 +24,17 @@ requires:
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "5.3절, Corollary 5.3.3, p.19; 5.1절, Theorem 5.1.1, p.17"
+    loc: "5.3절, Corollary 5.3.3, p.19; 5.1절, Theorem 5.1.1, p.17; 10절 머리말, p.33"
     checked: original
-    note: "Corollary 5.3.3 은 연결 퀴버의 직기약 표현의 동형류가 유한 개인 것은 정확히 바탕 그래프가 딘킨 도형일 때라는 것이고, (1)의 (가)와 (나)가 같다는 것을 연결 퀴버에서 말한 것이다. 증명의 길도 같다. (2)는 연결 성분마다 Theorem 5.1.1 을 쓴 것이다."
+    note: "Corollary 5.3.3 은 연결 퀴버의 직기약 표현의 동형류가 유한 개인 것은 정확히 바탕 그래프가 딘킨 도형일 때라는 것이고, (1)의 (가)와 (나)가 같다는 것을 연결 퀴버에서 말한 것이다. 증명의 길도 같다. (2)는 연결 성분마다 Theorem 5.1.1 을 쓴 것이다. 예시 '부분공간 퀴버는 셋까지만'의 n ≤ 3 과 n = 4 의 경우는 10절 머리말에 적혀 있다. 확인 질문 '유한 표현형인 퀴버의 부분 퀴버도 유한 표현형일까요?'에서 표현을 영으로 늘리는 것은 Corollary 5.3.3 의 증명의 방법이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "1절, Theorem 1.2, p.6; 5.1절, Problem 5.4, p.80"
+    loc: "1.1절, Theorem 1.2, p.6; 5.1절, Problem 5.4, p.80"
     checked: original
     note: "Theorem 1.2 는 유한형이라는 성질이 화살표의 방향에 상관없다는 것과 연결된 경우의 그래프의 목록이다. Problem 5.4 는 유한형이면 딘킨이라는 방향을 차원의 비교로 보이는 문제이고, 이 항목은 그 방법 대신 끝없는 열을 직접 만든 앞 정리를 쓴다."
+  - ref: thomas-coxeter-groups-and-quivers
+    loc: "1.3 Finite versus infinite, Theorem 1.3, p.4–5"
+    checked: original
+    note: "출처는 연결이라는 가정 없이, 유한 표현형인 것과 유한 개의 딘킨 퀴버로 이루어진 것이 같다고 적는다. (1)의 (가)와 (나)가 이것이다. 출처는 퀴버에 방향 있는 순환이 없다고 두며, 바일 군이 유한군이라는 것을 동치인 조건으로 함께 적는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체에서의 전수 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

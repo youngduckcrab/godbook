@@ -11,13 +11,17 @@ requires: [field, rank-nullity-over-a-field, sum-over-a-finite-set-in-an-abelian
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "3.3 Reflection functors, (1), (2), p.9; Lemma 3.3.1, Lemma 3.3.2 의 (1), (3), (4), p.10"
+    loc: "3.3 Reflection functors, (1), (2), p.9; Lemma 3.3.1, Lemma 3.3.2 의 (1), (3), (4), p.10; Theorem 3.3.5, p.10; Lemma 7.4.1, p.24"
     checked: original
-    note: "두 함자의 정의는 출처의 것이다. 출처는 함자를 S_i^+, S_i^- 로 쓰고, 싱크로 들어오는 사상을 모은 사상과 소스에서 나가는 사상을 모은 사상을 둘 다 ξ 로 쓴다. Lemma 3.3.1 은 함자라는 것, Lemma 3.3.2 의 (1)은 직합을 보존한다는 것이다. Lemma 3.3.2 의 (3), (4)는 ξ 가 전사이거나 단사일 때의 차원벡터의 식이고, 이 항목의 (3)은 그런 가정 없이 어긋나는 항까지 적는다. 출처는 소스의 함자를 쌍대로 만든다고 적는다. (5)는 그 쌍대를 반대 퀴버의 쌍대표현으로 적은 것이다."
+    note: "두 함자의 정의는 출처의 것이다. 출처는 함자를 S_i^+, S_i^- 로 쓰고, 싱크로 들어오는 사상을 모은 사상과 소스에서 나가는 사상을 모은 사상을 둘 다 ξ 로 쓴다. Lemma 3.3.1 은 함자라는 것, Lemma 3.3.2 의 (1)은 직합을 보존한다는 것이다. Lemma 3.3.2 의 (3), (4)는 ξ 가 전사이거나 단사일 때의 차원벡터의 식이고, 이 항목의 (3)은 그런 가정 없이 어긋나는 항까지 적는다. 출처는 소스의 함자를 쌍대로 만든다고 적는다. (5)는 그 쌍대를 반대 퀴버의 쌍대표현으로 적은 것이다. Theorem 3.3.5 는 S(i) 가 두 함자로 사라진다고 적는다. (4)와 확인 질문 '영 사상이 아닌 사상이 반사 함자로 영 사상이 될 수 있을까요?'에 나오는 표현이 이것이다. Lemma 7.4.1 은 짧은 완전열에 싱크의 함자를 쓰면 오른쪽 끝에 S(i) 의 복사본들의 직합이 하나 더 붙은 완전열이 된다는 것이고, 반례 '전사인 사상을 전사로 보내지 못하는 경우'가 그 끝 항이 영이 아닌 경우이다."
   - ref: etingof-introduction-to-representation-theory
     loc: "Definition 5.26, Definition 5.27, p.90; Proposition 5.31, p.93"
     checked: original
     note: "출처는 같은 두 함자를 F_i^+, F_i^- 로 쓰고 핵과 여핵으로 정의한다. Proposition 5.31 의 증명이 핵의 차원을 세어 차원벡터의 식을 얻는다. (3)의 증명과 같은 계산이다."
+  - ref: thomas-coxeter-groups-and-quivers
+    loc: "3 Reflection functors, p.5–7"
+    checked: original
+    note: "출처는 싱크의 함자를 핵으로 정의하고 사상을 보내는 규칙을 두 완전열의 그림으로 설명하며, 소스의 함자는 쌍대로 여핵을 써서 정한다. Proposition 3.1 의 (3)은 싱크의 함자가 왼쪽 완전이고 소스의 함자가 오른쪽 완전이라는 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 무작위 표현의 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

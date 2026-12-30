@@ -11,13 +11,13 @@ requires: [quiver, representation-of-a-quiver, path-in-a-quiver, tits-form-of-a-
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "4.2 Dynkin and Euclidean diagrams, Theorem 4.2.1 과 증명, p.14"
+    loc: "4.2 The classification, Theorem 4.2.1 과 증명, p.14; 10절 머리말, p.33"
     checked: original
-    note: "출처의 Theorem 4.2.1 (1)은 연결 그래프가 딘킨 도형인 것과 형식이 양의 정부호인 것이 같다고 말한다. 유클리드 부분그래프의 δ 로 값이 양수가 아닌 벡터를 만드는 것은 이 항목의 (4)와 같다. 딘킨 도형에서 양의 정부호라는 것을 출처는 유클리드 도형에서 꼭짓점 하나를 지운 것으로 보아 얻고, 이 항목은 근계의 내적으로 옮겨 얻는다."
+    note: "출처의 Theorem 4.2.1 (1)은 연결 그래프가 딘킨 도형인 것과 형식이 양의 정부호인 것이 같다고 말한다. 유클리드 부분그래프의 δ 로 값이 양수가 아닌 벡터를 만드는 것은 이 항목의 (4)와 같다. 딘킨 도형에서 양의 정부호라는 것을 출처는 유클리드 도형에서 꼭짓점 하나를 지운 것으로 보아 얻고, 이 항목은 근계의 내적으로 옮겨 얻는다. 예시 '부분공간 퀴버'의 n ≤ 3 과 n = 4 의 경우는 10절 머리말에 적혀 있다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Problem 5.3, p.78–80; Definition 5.13, p.87"
+    loc: "Problem 5.3, p.78–80; Problem 5.4 (b), p.80; Definition 5.13, p.87"
     checked: original
-    note: "출처는 연결 그래프의 이웃 행렬 R 로 만든 2I − R 가 양의 정부호인 것을 딘킨 도형의 정의로 삼고, 그런 도형이 A, D, E 의 것뿐임을 문제로 낸다. 이 항목은 표로 정의하고 양의 정부호성을 증명하므로 정의와 정리의 자리가 출처와 바뀌어 있다. Definition 5.13 의 근은 이 형식의 값이 2 인 0 아닌 정수 벡터이고, 티츠 형식으로는 값이 1 인 벡터이다."
+    note: "출처는 연결 그래프의 이웃 행렬 R 로 만든 2I − R 가 양의 정부호인 것을 딘킨 도형의 정의로 삼고, 그런 도형이 A, D, E 의 것뿐임을 문제로 낸다. 이 항목은 표로 정의하고 양의 정부호성을 증명하므로 정의와 정리의 자리가 출처와 바뀌어 있다. Definition 5.13 의 근은 이 형식의 값이 2 인 0 아닌 정수 벡터이고, 티츠 형식으로는 값이 1 인 벡터이다. Problem 5.4 (b)는 유리수 좌표에서의 값으로부터 형식이 양의 정부호라는 것을 얻게 하는 문제이고, 확인 질문 '티츠 형식이 0이 아닌 정수 벡터에서 양수이면, 실수 벡터에서도 양수일까요?'가 같은 물음이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관·확인 질문과 출처 메모의 부정확한 문장을 고쳤다."
 updated: 2026-12-30

@@ -11,7 +11,7 @@ requires: [field, matrix-over-a-ring, matrix-product-over-a-ring, invertible-mat
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "9.3절, Theorem 9.3.1, p.31"
+    loc: "9.3절, Theorem 9.3.1, p.31; 1.4절, p.3"
     checked: original
     note: "출처는 크로네커 퀴버의 표현이 두 공간 사이의 선형사상의 쌍이라고 하고 그 직기약 표현의 목록을 적는다. 이 항목은 그 목록을 행렬의 말로 옮긴 것이다. 출처의 목록은 대수적으로 닫힌 체에서 조르당 블록으로 적혀 있고, 이 항목은 아무 체에서나 쓰도록 동반행렬로 적는다."
 status: reviewed

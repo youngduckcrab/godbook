@@ -11,9 +11,9 @@ requires: [field, quiver, representation-of-a-quiver, matrices-and-linear-maps-o
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "9.3절, p.31"
+    loc: "9.3절, p.31; Lemma 9.3.2, p.32; 7.3절, Proposition 7.3.3, p.24"
     checked: original
-    note: "출처는 대수적으로 닫힌 체에서 표현 $P_r$, $I_r$, $R_{p,\\lambda}$를 적고, 콕세터 함자를 되풀이한 것과의 관계를 Theorem 5.3.1 로 돌린다. $P_r$, $I_r$은 이 항목의 $\\mathsf{L}_r$, $\\mathsf{L}_r^{*}$이다. $R_{p,\\lambda}$는 $\\lambda = (1 : \\lambda_1)$이면 이 항목의 $\\mathsf{R}(T_{J_p(\\lambda_1)})$이고, $\\lambda = (0 : 1)$이면 $\\mathsf{R}_{\\infty,p}$이다. 이 항목은 아무 체에서나 쓰도록 조르당 블록 대신 다항식 $X$를 곱하는 사상을 쓴다. (1)의 자기준동형은 행렬의 성분으로 직접 계산하고, (4)의 거듭제곱의 식은 귀납법으로 보인다."
+    note: "출처는 대수적으로 닫힌 체에서 표현 $P_r$, $I_r$, $R_{p,\\lambda}$를 적고, 콕세터 함자를 되풀이한 것과의 관계를 Theorem 5.3.1 로 돌린다. $P_r$, $I_r$은 이 항목의 $\\mathsf{L}_r$, $\\mathsf{L}_r^{*}$이다. $R_{p,\\lambda}$는 $\\lambda = (1 : \\lambda_1)$이면 이 항목의 $\\mathsf{R}(T_{J_p(\\lambda_1)})$이고, $\\lambda = (0 : 1)$이면 $\\mathsf{R}_{\\infty,p}$이다. 이 항목은 아무 체에서나 쓰도록 조르당 블록 대신 다항식 $X$를 곱하는 사상을 쓴다. (1)의 자기준동형은 행렬의 성분으로 직접 계산하고, (4)의 거듭제곱의 식은 귀납법으로 보인다. Proposition 7.3.3 은 preprojective 이거나 preinjective 인 직기약 표현의 자기준동형환이 $k$라는 것이고 $P_r$, $I_r$이 여기에 든다. Lemma 9.3.2 의 (1)은 $R_{p,\\lambda}$에서 $R_{q,\\lambda}$로의 사상의 공간의 기저가 $\\min(p, q)$개라는 것이고, 반례 '자기준동형이 상수배뿐이지는 않은 직기약 표현'의 $\\mathsf{R}_{\\infty,2}$는 $p = q = 2$인 경우이다. 예시 '차원벡터가 (1, 1)인 표현'의 직기약 표현은 $R_{1,\\lambda}$이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체에서의 전수 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

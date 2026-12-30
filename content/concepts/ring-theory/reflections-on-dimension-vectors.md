@@ -11,13 +11,17 @@ requires: [quiver, representation-of-a-quiver, tits-form-of-a-quiver, inverse-fu
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "3.1 Orientations, p.8; 3.2 The Euler form, p.8"
+    loc: "3.1 Orientations, p.8; 3.2 The Euler form, p.8; 4.4 The Coxeter transformation, Lemma 4.4.2, Lemma 4.4.3, p.16"
     checked: original
-    note: "3.1 은 싱크와 소스, 한 꼭짓점에 붙은 화살표를 모두 뒤집은 퀴버를 정의한다. 3.2 는 고리가 없는 꼭짓점의 반사를 (x, e_i) 를 (e_i, e_i) 로 나눈 식으로 정의하고, 두 번 하면 항등이고 대칭 형식을 보존한다는 것을 쉽게 확인된다고만 적는다. 고리가 없으면 (e_i, e_i) = 2 이므로 이 항목의 식과 같다. 싱크나 소스에서 오일러 형식이 보존된다는 (3)의 (ii)는 이 항목이 직접 계산한다."
+    note: "3.1 은 싱크와 소스, 한 꼭짓점에 붙은 화살표를 모두 뒤집은 퀴버를 정의한다. 3.2 는 고리가 없는 퀴버에서 꼭짓점의 반사를 (x, e_i) 를 (e_i, e_i) 로 나눈 식으로 정의하고, 두 번 하면 항등이고 대칭 형식을 보존한다는 것을 쉽게 확인된다고만 적는다. 고리가 없으면 (e_i, e_i) = 2 이므로 이 항목의 식과 같다. Lemma 4.4.2 의 (2)는 허용 순서를 따라 모든 꼭짓점에서 반사한 콕세터 변환이 오일러 형식을 보존한다는 것이고, (3)의 (ii)는 그것을 꼭짓점 하나의 반사마다 적은 꼴이다. Lemma 4.4.3 의 증명은 반사에 움직이지 않는 것과 (x, e_i) = 0 인 것이 같다는 (2)의 (iii)을 쓴다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 5.24, p.90; Proposition 5.31 의 증명, p.93"
+    loc: "Definition 5.20, Remark 5.21, p.89; Definition 5.24, Definition 5.25, p.90; Proposition 5.31 의 증명, p.93"
     checked: original
-    note: "출처는 싱크와 소스를 같은 뜻으로 정의한다. Proposition 5.31 의 증명에 싱크에서 새 좌표가 들어오는 화살표의 시작점의 값의 합에서 원래 좌표를 뺀 것이라는 계산이 나온다. (1)의 싱크의 식과 같다."
+    note: "Definition 5.20 은 딘킨 도형에서 양근마다 반사를 정의하고 단순근의 반사를 s_i 로 쓰며, Remark 5.21 은 그것이 α 를 −α 로 보내고 B 를 보존한다고 적는다. Definition 5.24 는 싱크와 소스를, Definition 5.25 는 싱크나 소스의 화살표를 모두 뒤집은 퀴버를 이 항목과 같은 뜻으로 정의한다. Proposition 5.31 의 증명에 싱크에서 새 좌표가 들어오는 화살표의 시작점의 값의 합에서 원래 좌표를 뺀 것이라는 계산이 나온다. (1)의 싱크의 식과 같다."
+  - ref: thomas-coxeter-groups-and-quivers
+    loc: "1.2 The Weyl group associated to Q, p.2–3; 3 Reflection functors, p.5"
+    checked: original
+    note: "1.2 는 (β, β) 가 0 이 아닌 벡터 β 의 반사를 정의하고, 단위벡터의 반사를 s_i 로 쓰며, 대칭 형식이 보존된다는 것과 두 번 하면 항등이라는 것을 적는다. 3절은 싱크와 소스, 거기 붙은 화살표를 모두 뒤집은 퀴버를 정의한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관·확인 질문과 출처 메모의 부정확한 문장을 고쳤다."
 updated: 2026-12-30

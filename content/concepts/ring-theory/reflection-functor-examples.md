@@ -10,13 +10,13 @@ summary: 차원벡터 하나가 주어졌을 때 싱크를 따라 차원벡터�
 requires: [field, quiver, representation-of-a-quiver, reflections-on-dimension-vectors, coxeter-transformation-of-a-dynkin-quiver, tits-form-of-dynkin-quivers, positive-roots-as-vectors-with-tits-form-one, sinks-sources-and-admissible-orderings, indecomposable-module, reflection-functor, reflection-functors-and-indecomposables, reflection-functors-preserve-hom]
 sources:
   - ref: etingof-introduction-to-representation-theory
-    loc: "Example 5.38, p.96"
+    loc: "Example 5.38, p.96; Corollary 5.37 의 증명, p.96"
     checked: original
-    note: "출처는 D₄ 퀴버에서 차원벡터 (1, 1, 1, 2) 인 직기약 표현을 단순표현에 반사 함자를 차례로 써서 만든다. 예시 '한 점으로 모이는 세 직선'이 같은 차원벡터를 다룬다."
+    note: "출처는 D₄ 퀴버에서 차원벡터 (1, 1, 1, 2) 인 직기약 표현을 단순표현에 반사 함자를 차례로 써서 만든다. 예시 '한 점으로 모이는 세 직선'이 같은 차원벡터를 다룬다. Corollary 5.37 의 증명은 양근에서 단순근까지 반사로 내려간 뒤 단순표현에서 반사 함자로 되짚어 올라간다. 이 항목의 방법이 이것이다."
   - ref: krause-quivers-reflection-functors
-    loc: "3.3 Reflection functors, (2), p.9; Lemma 3.3.3, p.10"
+    loc: "3.3 Reflection functors, (2), p.9; Lemma 3.3.3, p.10; 9.3 Kronecker quiver representations, p.31"
     checked: original
-    note: "소스의 반사 함자를 여핵으로 정한 것과 직기약 표현에서 차원벡터가 반사로 옮겨진다는 것이다. 이 방법의 한 걸음이 이 둘이다."
+    note: "소스의 반사 함자를 여핵으로 정한 것과 직기약 표현에서 차원벡터가 반사로 옮겨진다는 것이다. 이 방법의 한 걸음이 이 둘이다. 예시 '크로네커 퀴버의 차원벡터가 2, 3 인 표현'은 9.3 의 P_2 와 동형이고, 반례 '끝나지 않는 계산'의 차원벡터 (1, 1) 인 표현은 R_{1,λ} 이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 무작위 표현의 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

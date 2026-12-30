@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 두 사상 S_i^- S_i^+ X → X, X → S_i^+ S_i^- X 를 정의하고, Lemma 3.3.2 의 (2)에서 X 가 첫째 사상의 상에 해당하는 것과 그 여핵의 직합이며, 둘째 사상의 핵과 S_i^+ S_i^- X 의 직합이라는 것을 보인다. 그 다음 문단이 여핵과 핵이 S(i) 의 직합이라고 적는다. 출처는 싱크 쪽만 증명하고 소스 쪽은 비슷하다고 적는다. 이 항목은 두 쪽을 모두 적고, 조건들이 서로 같다는 것을 (4)와 (5)로 모았다. 출처의 Lemma 3.3.3 은 직기약 표현에 대한 비슷한 목록이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Proposition 5.28 의 증명, p.91; Proposition 5.29, p.91"
+    loc: "Proposition 5.28 의 증명, p.91; Proposition 5.29, p.91–92; Example 5.38, p.96"
     checked: original
-    note: "Proposition 5.28 의 증명은 상의 여공간을 잡아 표현을 둘로 나눈다. (3)의 증명과 같은 방법이다. Proposition 5.29 는 사상이 전사이거나 단사일 때 두 함자의 합성이 V 를 돌려준다는 것이고, 출처는 첫째 진술만, 그것도 꼭짓점 i 의 공간이 같다는 것만 확인한다고 밝힌다. 이 항목은 화살표의 사상까지 확인한다."
+    note: "Proposition 5.28 의 증명은 상의 여공간을 잡아 표현을 둘로 나눈다. (3)의 증명과 같은 방법이다. Proposition 5.29 는 사상이 전사이거나 단사일 때 두 함자의 합성이 V 를 돌려준다는 것이고, 출처는 첫째 진술만, 그것도 꼭짓점 i 의 공간이 같다는 것만 확인한다고 밝힌다. 이 항목은 화살표의 사상까지 확인한다. 예시 '차원만 세어 판정하기'의 차원벡터 (1, 1, 1, 2) 는 Example 5.38 이 만드는 표현의 차원벡터이다."
+  - ref: thomas-coxeter-groups-and-quivers
+    loc: "3 Reflection functors, Proposition 3.1 의 (4), (5), p.7–8"
+    checked: original
+    note: "출처는 R_i^- R_i^+ V 가 V 의 직기약인 직합인자 가운데 S_i 와 동형이 아닌 것들의 직합과 동형이라는 것과, 싱크의 함자의 상이 S_i' 을 직합인자로 갖지 않는 표현 전체라는 것을 적는다. (4)와 확인 질문 '싱크에서 반사하고, 되돌리고, 다시 반사하면 처음 반사한 것과 같을까요?'가 같은 내용을 다룬다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 무작위 표현의 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

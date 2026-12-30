@@ -10,11 +10,11 @@ summary: 사이클 모양의 한 계열, 양 끝이 두 갈래로 갈라진 나�
 requires: [quiver, representation-of-a-quiver, tits-form-of-a-quiver, reflections-on-dimension-vectors, graph, graph-isomorphism, components-of-a-graph, cycle-in-a-graph, tree, characterizations-of-trees, classification-of-connected-dynkin-diagrams, sum-over-a-finite-set-in-an-abelian-group]
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "4.2 Dynkin and Euclidean diagrams 와 Theorem 4.2.1 의 증명, p.14"
+    loc: "4.2 The classification 과 Theorem 4.2.1 의 증명, p.14; Proposition 4.3.1, p.15; 10절 머리말, p.33"
     checked: original
-    note: "출처는 유클리드 도형을 그림으로 주고 꼭짓점에 δ 의 값을 적는다. 이름의 아래 숫자가 꼭짓점의 개수보다 하나 작은 것도 같다. 출처의 첫 계열은 고리 하나인 도형과 두 꼭짓점을 변 둘로 이은 도형도 포함하지만, 이 항목은 그래프만 다루므로 꼭짓점이 셋 이상인 사이클에서 시작한다. 꼭짓점의 번호는 딘킨 도형의 표에 맞추어 붙였다. 출처는 δ 가 형식의 근기에 속한다는 것을 살펴보면 된다고 하고 확인할 식만 적는다. 그 식이 (1)이다."
+    note: "출처는 유클리드 도형을 그림으로 주고 꼭짓점에 δ 의 값을 적는다. 이름의 아래 숫자가 꼭짓점의 개수보다 하나 작은 것도 같다. 출처의 첫 계열은 고리 하나인 도형과 두 꼭짓점을 변 둘로 이은 도형도 포함하지만, 이 항목은 그래프만 다루므로 꼭짓점이 셋 이상인 사이클에서 시작한다. 예시 '그래프가 아닌 두 경우'가 출처의 그 두 도형이다. 꼭짓점의 번호는 딘킨 도형의 표에 맞추어 붙였다. 출처는 δ 가 형식의 근기에 속한다는 것을 살펴보면 된다고 하고 확인할 식만 적는다. 그 식이 (1)이다. Proposition 4.3.1 의 (2)는 근기의 벡터를 더해도 형식의 값이 그대로라는 계산이고, (2)의 (i)의 끝부분과 확인 질문 '이웃의 합이 자기 수의 두 배인 벡터는 δ 하나뿐일까요?'가 같은 내용이다. 같은 자리(4.2)의 Step 1 은 근기가 δ 의 정수배 전체라는 것까지 보이고, Step 2 는 유클리드 도형에서 꼭짓점 하나를 지우면 딘킨 도형이 된다는 것을 쓴다. 확인 질문 '유클리드 그래프에서 잎 하나를 지우면 여전히 이런 벡터가 있을까요?'와 같은 발상이다. 예시 '가운데 하나에 넷이 붙은 나무'는 10절 머리말의 n-부분공간 퀴버에서 n = 4 인 경우의 바탕 그래프이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Problem 5.3 (c)–(e)와 (g), p.78–80"
+    loc: "Problem 5.3 (c)–(e)와 (g), p.79–80"
     checked: original
     note: "출처는 사이클, 양 끝이 두 갈래로 갈라진 나무, 가지가 셋인 나무 셋에서 행렬식이 0 이 됨을 보이게 한다. 그림의 꼭짓점에 적힌 수는 δ 의 값과 같다. (g)는 아핀 딘킨 도형이 바로 이 도형들임을 보이는 문제이다."
 status: reviewed

@@ -10,13 +10,17 @@ summary: 퀴버의 꼭짓점마다 정수를 하나씩 놓은 벡터에 대하�
 requires: [quiver, representation-of-a-quiver, number-of-elements-is-unique, sum-over-a-finite-set-in-an-abelian-group]
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "3.2 The Euler form, p.8; 4.1 Finite graphs 와 Remark 4.1.1, p.13"
+    loc: "3.2 The Euler form, p.8; 4.1 Finite graphs 와 Remark 4.1.1, p.13; 4.2 The classification, p.14; Proposition 4.3.1 의 증명, p.15"
     checked: original
-    note: "3.2 는 오일러 형식과 대칭 형식을 이 항목과 같은 식으로 정의한다. 4.1 은 유한 그래프의 변과 고리의 개수로 대칭 형식의 단위벡터에서의 값과 이차형식 q 의 식을 정하고, q(x) 가 (x, x) 의 절반이라고 적는다. Remark 4.1.1 은 퀴버의 대칭 형식이 바탕이 되는 그래프의 형식과 같다고 적는다. (2)의 (ii)는 여기서 읽을 수 있는 내용이다. 이 항목은 q 를 오일러 형식의 값으로 정하고, 단위벡터에서의 값은 (3)에서 증명한다."
+    note: "3.2 는 오일러 형식과 대칭 형식을 이 항목과 같은 식으로 정의한다. 4.1 은 유한 그래프의 변과 고리의 개수로 대칭 형식의 단위벡터에서의 값과 이차형식 q 의 식을 정하고, q(x) 가 (x, x) 의 절반이라고 적는다. Remark 4.1.1 은 퀴버의 대칭 형식이 바탕이 되는 그래프의 형식과 같다고 적는다. (2)의 (ii)는 여기서 읽을 수 있는 내용이다. 이 항목은 q 를 오일러 형식의 값으로 정하고, 단위벡터에서의 값은 (3)에서 증명한다. 4.3 의 Proposition 4.3.1 의 증명은 벡터를 받침이 서로소인 두 음이 아닌 벡터로 나누고 그 둘의 대칭 형식의 값이 0 이하라는 것을 쓴다. (4)의 (i)이 이것이다. 예시 '고리 퀴버와 크로네커 퀴버'의 두 퀴버는 4.2 의 유클리드 도형의 첫 계열에서 꼭짓점이 하나와 둘인 것이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Problem 5.4, p.80"
+    loc: "Problem 5.4 (a), p.80; Definition 5.11, Lemma 5.12, p.87"
     checked: original
-    note: "출처는 바탕 그래프의 변의 개수로 이차형식을 직접 정의한다. 고리가 없는 퀴버에서 이 항목의 티츠 형식과 같다."
+    note: "Problem 5.4 는 b_ij 를 i 에서 j 로 가는 화살표의 개수라고 적고, 이차형식을 좌표의 제곱의 합에서 모든 i, j 에 걸친 b_ij x_i x_j 의 합의 절반을 뺀 것으로 정의한다. b_ij 를 방향을 잊은 변의 개수로 읽으면 고리가 없는 퀴버에서 이 항목의 티츠 형식과 같다. (a)의 힌트는 일반선형군의 곱이 표현의 공간에 작용할 때의 궤도를 써서 이 값이 양수임을 보이게 한다. Definition 5.11 은 딘킨 도형의 이웃 행렬 R 에서 2I − R 로 쌍선형 형식 B 를 정하고, Lemma 5.12 는 B(x, x) 가 짝수라는 것이다. (1)의 (ii)에서 (x, x) 가 티츠 형식의 값의 두 배인 것과 같은 내용이다."
+  - ref: thomas-coxeter-groups-and-quivers
+    loc: "1.1 The Euler-Ringel form, p.2"
+    checked: original
+    note: "출처는 오일러–링겔 형식을 Hom 과 Ext¹ 의 차원의 차로 정하고 단순표현의 직합에서 계산해 이 항목의 오일러 형식의 식을 얻는다. 이어서 이 형식이 대칭이 아니라는 것과, 두 차례를 더해 대칭 형식을 만드는 것을 적는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관·확인 질문과 출처 메모의 부정확한 문장을 고쳤다."
 updated: 2026-12-30

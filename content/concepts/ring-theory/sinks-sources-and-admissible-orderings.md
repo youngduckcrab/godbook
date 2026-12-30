@@ -13,9 +13,9 @@ sources:
   - ref: krause-quivers-reflection-functors
     loc: "3.1 Orientations, Lemma 3.1.1, p.8"
     checked: original
-    note: "출처는 i_p 가 앞의 꼭짓점들에서 차례로 뒤집은 퀴버의 싱크일 때 순서를 admissible 이라 하고, 그때 한 바퀴를 돌면 Q 로 돌아온다고 적는다. Lemma 3.1.1 은 허용 순서가 있는 것과 방향 있는 순환이 없는 것이 같다는 것이고, 출처의 증명은 한쪽 방향을 꼭짓점의 개수에 대한 귀납으로 보인다. 이 항목은 허용 순서가 되는 조건을 화살표마다의 앞뒤로 먼저 적고((2)의 (i)), 두 방향을 모두 경로의 항목의 나열에서 얻는다. 싱크의 열과 소스의 열은 이 항목이 붙인 이름이다."
+    note: "출처는 i_p 가 앞의 꼭짓점들에서 차례로 뒤집은 퀴버의 싱크일 때 순서를 admissible 이라 하고, 그때 한 바퀴를 돌면 Q 로 돌아온다고 적는다. Lemma 3.1.1 은 허용 순서가 있는 것과 방향 있는 순환이 없는 것이 같다는 것이고, 출처의 증명은 한쪽 방향을 꼭짓점의 개수에 대한 귀납으로 보인다. 이 항목은 허용 순서가 되는 조건을 화살표마다의 앞뒤로 먼저 적고((2)의 (i)), 두 방향을 모두 경로의 항목의 나열에서 얻는다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 5.25, p.90; 5.8 Proof of Gabriel's theorem 의 첫 두 문단, p.94"
+    loc: "Definition 5.25, p.90; 5.8 Proof of Gabriel's theorem 의 처음부터 Theorem 5.34 앞까지, p.94"
     checked: original
     note: "출처는 싱크에 가장 큰 번호를 주고 그것을 지운 퀴버에서 되풀이해 번호를 매기고, 번호가 큰 꼭짓점부터 뒤집으면 화살표마다 두 번 뒤집혀 처음의 퀴버로 돌아온다고 적는다. (1)의 (i)과 (3)의 되풀이가 이것이다."
 status: reviewed

@@ -26,9 +26,9 @@ requires:
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "5.3절, Theorem 5.3.1, p.18–19; Proposition 5.3.2 와 Corollary 5.3.3 의 증명, p.19; 5.2절, p.18; 7.3절, Proposition 7.3.3, p.24"
+    loc: "5.3절, Theorem 5.3.1, p.18–19; Proposition 5.3.2 와 Corollary 5.3.3 의 증명, p.19; 5.2절, p.18; 7.3절, Proposition 7.3.3, p.24; 4.3절, Proposition 4.3.1, p.15; 9.3절, p.31"
     checked: original
-    note: "Theorem 5.3.1 은 비순환 유클리드 퀴버의 preprojective 와 preinjective 인 직기약 표현이 꼭짓점마다 가산 개씩의 열을 이룬다는 것까지 진술한다. 이 항목은 싱크 하나에서 시작하는 열 하나만 만든다. 사라지지 않는다는 것을 재는 값은 출처 5.2절의 결함(defect)과 부호까지 견주면 같은 것이고, 출처의 결함은 이 항목의 값에 음의 부호를 붙인 것이다. Proposition 5.3.2 는 Ã_n 의 경우, Corollary 5.3.3 은 부분 퀴버의 표현을 영으로 늘리는 방법이다. M_k 의 자기준동형이 상수배뿐이라는 것은 Proposition 7.3.3 에 있다."
+    note: "Theorem 5.3.1 은 비순환 유클리드 퀴버의 preprojective 와 preinjective 인 직기약 표현이 꼭짓점마다 가산 개씩의 열을 이룬다는 것까지 진술한다. 이 항목은 싱크 하나에서 시작하는 열 하나만 만든다. 사라지지 않는다는 것을 재는 값은 출처 5.2절의 결함(defect)과 부호까지 견주면 같은 것이고, 출처의 결함은 이 항목의 값에 음의 부호를 붙인 것이다. Proposition 5.3.2 는 Ã_n 의 경우, Corollary 5.3.3 은 부분 퀴버의 표현을 영으로 늘리는 방법이다. M_k 의 자기준동형이 상수배뿐이라는 것은 Proposition 7.3.3 에 있다. 예시 '단순 퀴버가 아닌 크로네커 퀴버에 (1)을 쓰기'의 표현은 9.3절의 P_{2k} 이다. 확인 질문 '$M_k$ 의 차원벡터는 모두 티츠 형식의 값이 1 인데, 유클리드 퀴버에는 그런 양의 벡터가 유한 개가 아니라는 뜻일까요?'에서 δ 를 더해도 값이 그대로인 것은 Proposition 4.3.1 의 (2)이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체에서의 전수 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

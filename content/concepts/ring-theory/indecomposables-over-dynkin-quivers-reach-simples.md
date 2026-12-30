@@ -21,13 +21,13 @@ requires:
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "5.1절, Theorem 5.1.1 의 증명과 Remark 5.1.2, p.17; 4.4절, Lemma 4.4.4, p.16"
+    loc: "5.1절, Theorem 5.1.1 의 증명과 Remark 5.1.2, p.17; 4.4절, Lemma 4.4.4, p.16; 3.5절, Proposition 3.5.2, p.12"
     checked: original
-    note: "출처는 이 내용을 따로 진술하지 않고 가브리엘 정리의 증명 앞부분에서 보인다. 허용 순서의 반사를 되풀이해 차원벡터가 처음으로 양이 아니게 되는 가장 짧은 식을 잡고, 그 직전의 표현이 단순표현이라는 것과 되짚은 식을 얻는다. (1)–(3)이 이것이다. Remark 5.1.2 는 이 증명에서 모든 직기약 표현이 preprojective 이면서 preinjective 라는 것이 나온다고 적는다. (4)의 걸음 수의 한계는 콕세터 변환의 유한한 위수로 적은 것이다."
+    note: "출처는 단순표현에 이르는 것을 가브리엘 정리(Theorem 5.1.1)의 증명 앞부분에서 보인다. 허용 순서의 반사를 되풀이해 차원벡터가 처음으로 양이 아니게 되는 가장 짧은 식을 잡고, 그 직전의 표현이 단순표현이라는 것과 되짚은 식을 얻는다. (1)–(3)이 이것이다. Remark 5.1.2 는 이 증명에서 모든 직기약 표현이 preprojective 이면서 preinjective 라는 것이 나온다고 적는다. (4)의 걸음 수의 한계는 콕세터 변환의 유한한 위수로 적은 것이다. Proposition 3.5.2 는 preprojective 이거나 preinjective 인 직기약 표현이 차원벡터로 정해진다는 것이다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Theorem 5.34 와 Corollary 5.36, p.95"
+    loc: "Theorem 5.34 와 Corollary 5.36, p.95; 체의 약속은 1.2절, p.7"
     checked: original
-    note: "Theorem 5.34 는 싱크를 따라 반사한 차원벡터가 언젠가 단순근이 된다는 것이고, Corollary 5.36 은 차원벡터가 같은 직기약 표현이 동형이라는 것이다. 출처는 표현의 체를 따로 밝히지 않은 채 같은 논법을 쓴다."
+    note: "Theorem 5.34 는 싱크를 따라 반사한 차원벡터가 언젠가 단순근이 된다는 것이고, Corollary 5.36 은 차원벡터가 같은 직기약 표현이 동형이라는 것이다. 출처는 1.2절에서 따로 말하지 않으면 체가 대수적으로 닫혀 있다고 정해 두었고, 이 항목은 아무 체에서나 같은 논법을 쓴다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체에서의 전수 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

@@ -11,9 +11,13 @@ requires: [field, first-extension-space-of-representations, euler-form-as-hom-mi
 proof: full
 sources:
   - ref: krause-quivers-reflection-functors
-    loc: "Lemma 7.3.1, p.23"
+    loc: "Lemma 7.3.1, p.23; Proposition 7.3.3, p.24; 9.3 Kronecker quiver representations, p.31"
     checked: original
-    note: "출처는 싱크 i 와 S(i) 가 아닌 두 직기약 표현 X, Y 에서 S_i^+ 가 Hom(X, Y) 와 그 부분공간 Rad^n(X, Y), 몫공간 Irr(X, Y) 의 동형을 준다는 것을 보인다. 사상의 부분은 S_i^- S_i^+ X 와 X 를, S_i^- S_i^+ Y 와 Y 를 같은 것으로 보고 S_i^- 를 역으로 써서 얻는다. 이 항목은 직기약이라는 가정 없이 싱크 i 에 놓을 선형사상을 직접 만들어 증명한다. 필요한 가정이 한쪽 표현에만 있다는 것과 가정이 없을 때의 핵을 함께 적는다. (6)은 (1), (2)의 핵의 차원과 오일러 형식의 계산으로 얻는다."
+    note: "출처는 싱크 i 와 S(i) 가 아닌 두 직기약 표현 X, Y 에서 S_i^+ 가 Hom(X, Y) 와 그 부분공간 Rad^n(X, Y), 몫공간 Irr(X, Y) 의 동형을 준다는 것을 보인다. 사상의 부분은 S_i^- S_i^+ X 와 X 를, S_i^- S_i^+ Y 와 Y 를 같은 것으로 보고 S_i^- 를 역으로 써서 얻는다. 이 항목은 직기약이라는 가정 없이 싱크 i 에 놓을 선형사상을 직접 만들어 증명한다. 필요한 가정이 한쪽 표현에만 있다는 것과 가정이 없을 때의 핵을 함께 적는다. (6)은 (1), (2)의 핵의 차원과 오일러 형식의 계산으로 얻는다. Proposition 7.3.3 은 preprojective 이거나 preinjective 인 직기약 표현의 자기준동형환이 k 라는 것이고, (5)는 단순표현에 이르는 직기약 표현에 대한 같은 결론이다. 예시 '크로네커 퀴버에서 자기준동형 세기'의 표현은 9.3 의 P_1 이다."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "Problem 5.41 (a), p.97"
+    checked: original
+    note: "딘킨 퀴버에서 i 가 소스이면 Ext¹(V, V_{α_i}) 가, 싱크이면 Ext¹(V_{α_i}, V) 가 영공간임을 보이는 문제이다. V_{α_i} 는 꼭짓점 i 의 단순표현이다. 반례 '도착하는 표현의 단순표현과 함께 사라지는 확대'의 둘째 문단에서 Ext¹(S_2, S_1) 이 영공간인 것이 싱크의 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체 위 무작위 표현의 계산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

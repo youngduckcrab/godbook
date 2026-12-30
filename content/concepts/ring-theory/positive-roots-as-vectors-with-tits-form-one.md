@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 티츠 형식의 값이 1 이하인 0 아닌 정수 벡터를 근이라 부르며 유클리드 도형도 함께 다룬다. 딘킨 도형에서는 값이 양수이므로 값이 1 인 벡터라는 이 항목의 뜻과 같다. (2)의 증명은 Proposition 4.3.1 처럼 양의 부분과 음의 부분으로 나눈다. Lemma 4.3.2 는 단위벡터가 아닌 양근의 반사가 양근이라는 것이다. Remark 5.1.3 은 딘킨 도형의 근이 단위벡터를 반사로 옮긴 것이라고 적는다. 이 항목은 리 대수의 근계의 근과 짝짓는 (1)을 더해 개수를 얻는다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Definition 5.13, p.87; Lemma 5.16, p.87–88; Example 5.19, p.88–89"
+    loc: "Definition 5.13, p.87; Lemma 5.16, p.87–88; Example 5.19, p.88–89; Example 5.38, p.96; Problem 5.40 (d), p.97"
     checked: original
-    note: "Lemma 5.16 은 좌표의 부호가 섞이지 않는다는 (2)와 같은 내용이며, 부호가 다른 두 꼭짓점 사이의 변에서 그래프를 둘로 끊어 증명한다. Example 5.19 는 A 계열의 양근을 적고 D 와 E 계열의 양근의 개수를 사실로 적는다. (5)의 수와 같다."
+    note: "Lemma 5.16 은 좌표의 부호가 섞이지 않는다는 (2)와 같은 내용이며, 부호가 다른 두 꼭짓점 사이의 변에서 그래프를 둘로 끊어 증명한다. Example 5.19 는 A 계열의 양근을 적고 D 와 E 계열의 양근의 개수를 사실로 적는다. (5)의 수와 같다. Problem 5.40 (d)는 E_6, E_7, E_8 의 근이 72, 126, 240 개임을 세는 문제이고, 이 수는 (5)의 수의 두 배이다. 예시 '좌표에 2가 나오는 양근'의 벡터는 Example 5.38 에서 반사 함자로 만드는 표현의 차원벡터이다."
+  - ref: thomas-coxeter-groups-and-quivers
+    loc: "1.2 The Weyl group associated to Q, 실근의 정의와 Example 1.2, p.3"
+    checked: original
+    note: "출처는 단위벡터를 단순 반사들의 곱으로 옮긴 벡터를 실근이라 한다. (4)의 (ii)는 딘킨 퀴버의 양근이 모두 이런 벡터라는 것이다. Example 1.2 는 A_n 의 양의 실근이 e_i + e_{i+1} + … + e_j 라는 것이고, 예시 '한 줄 퀴버의 양근'과 같은 대상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 경계 경우에 거짓이던 직관·확인 질문과 출처 메모의 부정확한 문장을 고쳤다."
 updated: 2026-12-30

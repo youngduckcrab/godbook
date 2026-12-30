@@ -30,9 +30,13 @@ sources:
     checked: original
     note: "출처의 진술은 X 에 dim X 를 대응시키는 것이 직기약 표현의 동형류와 양근 사이의 일대일 대응이고 따라서 직기약 표현이 유한 개라는 것이다. (1), (2)와 (3)의 앞부분이 이것이고, 증명의 짜임도 같다. (3)의 개수는 근의 개수에서, (4)와 (5)는 (2)와 크룰–슈미트 정리에서 나온다."
   - ref: etingof-introduction-to-representation-theory
-    loc: "Theorem 5.23, p.89; Corollary 5.35, Corollary 5.36, p.95; Corollary 5.37, p.96; 양근의 개수는 Example 5.19, p.88–89"
+    loc: "Theorem 5.23, p.89; Corollary 5.35, Corollary 5.36, p.95; Corollary 5.37, p.96; 양근의 개수는 Example 5.19, p.88–89; Example 5.9, p.81–83; Example 5.10, p.83–86; 체의 약속은 1.2절, p.7"
     checked: original
-    note: "Theorem 5.23 이 같은 진술이고, 세 따름정리가 차례로 차원벡터가 양근이라는 것, 유일성, 존재이다. 출처의 양근은 B(x, x) = 2 인 벡터이고 B 는 대칭 형식이므로 티츠 형식의 값이 1 이라는 말과 같다. 출처는 D_N, E_6, E_7, E_8 의 양근의 개수를 증명 없이 사실로 적는다."
+    note: "Theorem 5.23 이 같은 진술이고, 세 따름정리가 차례로 차원벡터가 양근이라는 것, 유일성, 존재이다. 출처의 양근은 B(x, x) = 2 인 벡터이고 B 는 대칭 형식이므로 티츠 형식의 값이 1 이라는 말과 같다. 출처는 D_N, E_6, E_7, E_8 의 양근의 개수를 증명 없이 사실로 적는다. 출처는 1.2절에서 따로 말하지 않으면 체가 대수적으로 닫혀 있다고 정해 두었고, 이 항목은 아무 체에서나 진술한다. 예시 '꼭짓점 셋을 한 줄로 이은 퀴버의 여섯 표현'의 두 방향은 Example 5.9 가 공간을 직접 쪼개어 여섯 표현을 구하는 두 방향이다. Example 5.10 은 D_4 의 한 방향에서 같은 방법으로 12개를 구한다."
+  - ref: thomas-coxeter-groups-and-quivers
+    loc: "1.3 Finite versus infinite, Theorem 1.3, p.4–5; 2 Real and imaginary roots, Theorem 2.1, p.5"
+    checked: original
+    note: "Theorem 2.1 은 양의 실근마다 그것을 차원벡터로 갖는 직기약 표현이 하나뿐이라는 것이고, 출처는 유한 표현형이면 이 표현들이 직기약 표현의 전부라고 적는다. 체는 아무 체이다. 출처는 두 정리의 증명을 다른 문헌으로 돌린다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체에서의 전수 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30

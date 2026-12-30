@@ -11,13 +11,21 @@ requires: [field, quiver, representation-of-a-quiver, subrepresentation-and-quot
 proof: full
 sources:
   - ref: carlsson-de-silva-zigzag-persistence
-    loc: "Definition 2.3, Proposition 2.4, p.6; Theorem 2.5, Definition 2.6, p.7"
+    loc: "Definition 2.3, p.6; Proposition 2.4, p.6–7; Theorem 2.5, Definition 2.6, p.7; 4.1절, Theorem 4.1, p.17"
     checked: original
-    note: "출처는 한 줄 퀴버의 유한차원 표현을 방향의 형 $\\tau$를 붙여 $\\tau$-가군이라 하고, 구간 가군 $\\mathbb{I}(b, d)$를 이 항목의 $\\mathsf{M}_{[b,d]}$로 정한다. Theorem 2.5 가 (3)이고, 가브리엘 정리를 인용한 뒤 논문의 뒷부분에서 따로 증명한다. 이 항목은 차원벡터를 콕세터 변환으로 되풀이해 반사하는 방법으로 증명한다."
+    note: "출처는 한 줄 퀴버의 유한차원 표현을 방향의 형 $\\tau$를 붙여 $\\tau$-가군이라 하고, 구간 가군 $\\mathbb{I}(b, d)$를 이 항목의 $\\mathsf{M}_{[b,d]}$로 정한다. Proposition 2.4 는 구간 가군이 직기약이라는 것이다. Theorem 2.5 가 (3)이고, 출처는 가브리엘 정리를 인용한 뒤 4.1절에서 구간마다의 중복도까지 적은 Theorem 4.1 로 따로 증명한다. Definition 2.6 의 중복집합이 표현으로 정해진다는 것이 (4)이다. 이 항목은 차원벡터를 콕세터 변환으로 되풀이해 반사하는 방법으로 증명한다."
   - ref: ringel-quivers-of-type-a
     loc: "Theorem, pp.1–2"
     checked: original
-    note: "출처는 유한차원이라는 가정 없이, 기저를 늘리는 일만으로 모든 표현이 구간 표현의 직합임을 보인다. 이 항목은 유한차원 표현만 다룬다. (5)는 출처가 증명 뒤에 따름으로 적은 것이고, 두 여과를 화살표가 한 꼭짓점으로 모이는 퀴버의 표현으로 보는 방법이 같다."
+    note: "출처는 유한차원이라는 가정 없이, 기저를 늘리는 일만으로 모든 표현이 구간 표현의 직합임을 보인다. 이 항목은 유한차원 표현만 다룬다. (5)는 출처가 증명 뒤에 따름으로 적은 것이고, 두 여과를 화살표가 한 꼭짓점으로 모이는 퀴버의 표현으로 보는 방법이 같다. 예시 '평면의 두 직선'은 출처가 꼭짓점이 셋인 경우의 첫째 방향에서 다루는 두 부분공간의 배치이다(p.2)."
+  - ref: etingof-introduction-to-representation-theory
+    loc: "5.2절, Example 5.7, p.81; Example 5.9, p.81–83; 5.3절, Example 5.10, p.86"
+    checked: original
+    note: "Example 5.9 는 꼭짓점이 셋인 한 줄 퀴버의 두 방향에서 직기약 표현 여섯 개를 직접 구한다. 예시 '꼭짓점이 3개일 때'와 같은 대상이다. Example 5.7 은 확인 질문 '$n = 1$이면 정리는 무엇을 말할까요?'의 경우이다. 반례 '세 열에 함께 맞는 기저'의 세 직선은 Example 5.10 의 마지막 조각이다."
+  - ref: thomas-coxeter-groups-and-quivers
+    loc: "1.2 The Weyl group associated to Q, Example 1.2, p.3"
+    checked: original
+    note: "A_n 의 양의 실근이 e_i + e_{i+1} + … + e_j 라는 것을 적는다. (2)와 같다."
 status: reviewed
 review_note: "2026-12-30 자기 검토(경계값 대입, 인용 번호 대조, 유한체에서의 전수 검산)와 지휘자의 확인을 거침"
 updated: 2026-12-30
