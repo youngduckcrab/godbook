@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, in
 proof: full
 sources:
   - ref: david-weierstrass-box-dimension
-    loc: "Notation 1.2 (p.2), 1절의 정의와 Property 2.1 (p.3)"
+    loc: "머리말의 어림 (p.2), Notation 1.2 (p.2), 1절의 정의와 Property 2.1, Proposition 1.1 (p.3)"
     checked: original
-    note: "출처는 0 < λ < 1, λN_b > 1 이고 N_b 가 자연수일 때 이 함수를 정한다. 이 항목의 b 가 출처의 N_b 이다. (2)–(5)의 증명은 이 사이트의 도구로 썼다."
+    note: "출처는 0 < λ < 1, λN_b > 1 이고 N_b 가 자연수일 때 이 함수를 정한다. 이 항목의 b 가 출처의 N_b 이다. (2)–(5)의 증명은 이 사이트의 도구로 썼다. (2)는 출처가 머리말에서 두 점의 값의 차를 |x₁ − x₂| 의 2 − D_W 제곱의 상수배로 위에서 누르는 어림에 해당한다. 이 항목의 α 가 2 − D_W 이다. 그래프가 자신의 작은 상들의 합집합이라는 Proposition 1.1 은 (1)의 둘째 식에서 m = 1 인 경우를 그래프로 적은 것이다."
   - ref: johnsen-nowhere-differentiability
     loc: "Theorem 1.1 (p.1), 그 증명 (p.4)"
     checked: original
-    note: "출처는 1916년 하디의 정리, 곧 b ≥ a > 1 인 실수 a, b 에 대하여 a 의 거듭제곱으로 나눈 cos(b^j t) 의 합이 미분가능한 점을 갖지 않는다는 것을 적고 증명한다. 출처의 증명은 푸리에 변환을 쓴다. 이 항목은 이 정리를 증명하지 않으며, (5)는 구간마다의 결론이다."
+    note: "출처는 1916년 하디의 정리, 곧 b ≥ a > 1 인 실수 a, b 에 대하여 a 의 거듭제곱으로 나눈 cos(b^j t) 의 합과 sin(b^j t) 의 합이 모두 미분가능한 점을 갖지 않는다는 것을 적고 증명한다. 출처의 증명은 푸리에 변환을 쓴다. 이 항목은 이 정리를 증명하지 않으며, (5)는 구간마다의 결론이다. 출처는 이 정리 바로 뒤에서 b ≥ a 라는 조건을 더 줄일 수 없다고 하고 도함수의 급수가 고르게 수렴하는 경우를 든다. 반례 '높이가 빨리 줄면 립시츠이다'가 그 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

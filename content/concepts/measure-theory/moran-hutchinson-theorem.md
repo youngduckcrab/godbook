@@ -11,13 +11,13 @@ requires: [open-set-condition, similarity-exponent, iterated-function-system, at
 proof: full
 sources:
   - ref: michelucci-hausdorff-examples
-    loc: "Theorem 3.1 (p.12)"
+    loc: "Theorem 3.1 (p.12), 3.5절 (p.12–13)"
     checked: original
-    note: "출처의 진술은 열린집합 조건을 만족하는 닮음사상들의 자기닮음 집합에서 하우스도르프 차원이 similarity dimension 과 같다는 것이고, 증명은 허친슨의 1981년 논문을 보라고 한다. 이 항목은 상자 차원도 같다는 것과 측도의 두 부등식을 함께 적고, 증명은 이 사이트의 도구로 새로 썼다."
+    note: "출처의 진술은 열린집합 조건을 만족하는 닮음사상들의 자기닮음 집합에서 하우스도르프 차원이 similarity dimension 과 같다는 것이고, 증명은 허친슨의 1981년 논문을 보라고 한다. 이 항목은 상자 차원도 같다는 것과 측도의 두 부등식을 함께 적고, 증명은 이 사이트의 도구로 새로 썼다. 예시 '정사각형으로 확인하기'는 출처의 3.5절이 같은 정리로 다루는 정사각형이다."
   - ref: shmerkin-projections-of-fractals
     loc: "2절 (p.2)"
     checked: original
-    note: "출처는 길이가 같은 낱말의 조각들로 덮으면 하우스도르프 차원이 similarity dimension 이하임을 쉽게 확인할 수 있고, 열린집합 조건이 성립하면 두 차원이 같다는 것이 잘 알려져 있다고 적는다. 증명은 적지 않는다. (1)은 길이 대신 조각의 크기로 끊은 낱말로 덮는다."
+    note: "출처는 길이가 같은 낱말의 조각들로 덮으면 하우스도르프 차원이 similarity dimension 이하임을 쉽게 확인할 수 있고, 열린집합 조건이 성립하면 두 차원이 같다는 것이 잘 알려져 있다고 적는다. 증명은 적지 않는다. (1)은 길이 대신 조각의 크기로 끊은 낱말로 덮는다. 반례 '같은 사상 둘'은 출처가 같은 쪽의 (2)에서 말하는 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

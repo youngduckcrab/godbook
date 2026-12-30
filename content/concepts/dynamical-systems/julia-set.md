@@ -10,13 +10,13 @@ summary: "z²+c 의 채워진 줄리아 집합의 경계를 줄리아 집합이�
 requires: [filled-julia-set, complex-number, complex-field, modulus-of-complex-number, complex-plane-as-metric-space, interior-and-closure, boundary, compact-space, iterates-of-a-map, periodic-point-of-a-map, complex-derivative, finite-products-in-a-commutative-ring, locally-bounded-family, montel-theorem, attracting-periodic-orbits, boundary-closure-and-cluster-points, complex-derivative-rules, closed-subset-of-compact, zero-derivative-on-a-region, connected-space, open-mapping-theorem, nth-roots-of-complex-numbers, cantor-intersection-theorem, bernoulli-inequality, archimedean-property, holomorphic-derivatives-and-cauchy-estimates, geometric-sequence-limit, mathematical-induction, monotone-convergence-theorem]
 sources:
   - ref: milnor-one-complex-variable
-    loc: "§3 의 줄리아 집합의 정의, squaring map 의 예, 3.1 Lemma (PDF p.16, 절 안의 쪽 3-1); §3 의 multiplier 의 정의와 3.3 Theorem (PDF p.19, 절 안의 쪽 3-4); §17, 17.1 Lemma (PDF p.86, 절 안의 쪽 17-1); §5 Example 2: the Interval (PDF p.29)"
+    loc: "§3 의 줄리아 집합의 정의, squaring map 의 예, 3.1 Lemma (PDF p.16, 절 안의 쪽 3-1); §3 의 multiplier 의 정의와 3.3 Theorem (PDF p.19, 절 안의 쪽 3-4); 3.4 Lemma, 3.5 Lemma (PDF p.20, 절 안의 쪽 3-5); §17, 17.1 Lemma (PDF p.86, 절 안의 쪽 17-1); §5 Example 2: the Interval (PDF p.29, 절 안의 쪽 5-1)"
     checked: original
-    note: "출처는 리만 곡면 사이의 정칙인 사상의 반복이 어느 점의 근방에서도 정규족이 아닌 점 전체를 Julia set 으로 정하고, 다항함수에서는 그것이 filled Julia set 의 경계와 같다는 것을 17.1 에서 보인다. 이 항목은 거꾸로 경계를 정의로 삼는다. 출처의 정규족은 무한대로 고르게 가는 열도 허락하고, 이 사이트의 정규족은 복소수 값의 함수로 수렴하는 열만 허락한다. 그래서 (2)는 채워진 줄리아 집합 안의 점에서만 두 말을 잇는다. 역상과 상으로 자기 자신에 옮겨진다는 것은 출처 3.1 이고, 끌어당기는 주기 궤도와 밀어내는 주기 궤도의 자리는 출처 3.3 에 해당한다. 출처는 밀어내는 쪽을 미분계수가 한없이 커진다는 것으로 보이고, (5)의 (iii)의 증명도 같은 생각을 코시 부등식으로 쓴다. 곱셈인자의 절댓값이 1 인 고정점의 반례는 출처 §3 의 3.4 Lemma (PDF p.20) 가 말하는 parabolic 인 점의 한 경우이다."
+    note: "출처는 리만 곡면에서 자신으로 가는 정칙인 사상에 대하여, 반복들이 정규족이 되는 근방을 하나도 갖지 않는 점 전체를 Julia set 으로 정하고, 다항함수에서는 그것이 filled Julia set 의 경계와 같다는 것을 17.1 에서 보인다. 이 항목은 거꾸로 경계를 정의로 삼는다. 출처의 정규족은 무한대로 고르게 가는 열도 허락하고, 이 사이트의 정규족은 복소수 값의 함수로 수렴하는 열만 허락한다. 그래서 (2)는 채워진 줄리아 집합 안의 점에서만 두 말을 잇는다. 역상과 상으로 자기 자신에 옮겨진다는 것은 출처 3.1 이고, 끌어당기는 주기 궤도와 밀어내는 주기 궤도의 자리는 출처 3.3 에 해당한다. 출처는 밀어내는 쪽을 미분계수가 한없이 커진다는 것으로 보이고, (5)의 (iii)의 증명도 같은 생각을 코시 부등식으로 쓴다. 곱셈인자의 절댓값이 1 인 고정점의 반례는 출처의 3.4 Lemma 가 말하는 parabolic 인 점의 한 경우이다. 줄리아 집합이 공집합이 아니라는 것은 출처의 3.5 이다."
   - ref: fornaess-complex-dynamics
-    loc: "1장, 줄리아 집합의 정의 (p.5), Theorem 1.9 (pp.5–6), Theorem 1.12 (p.6)"
+    loc: "1장, Exercise 1.6 (p.4), 줄리아 집합의 정의 (p.5), Theorem 1.9 (pp.5–6), Theorem 1.12 (p.6)"
     checked: original
-    note: "출처는 차수가 2 이상인 다항함수의 줄리아 집합을 정규족으로 정하고, 공집합이 아니라는 것(Theorem 1.9)과 completely invariant 하다는 것(Theorem 1.12)을 증명한다. (1)의 진술과 같은 내용이고, 증명은 경계의 정의에서 출발하므로 다르다."
+    note: "출처는 차수가 2 이상인 다항함수의 줄리아 집합을 정규족으로 정하고, 공집합이 아니라는 것(Theorem 1.9)과 completely invariant 하다는 것(Theorem 1.12)을 증명한다. (1)의 진술과 같은 내용이고, 증명은 경계의 정의에서 출발하므로 다르다. 예시 '$f_c$의 고정점의 곱셈인자'의 계산은 출처의 Exercise 1.6 이 시키는 것이다. 그 문제는 c 가 1/4 이 아니면 밀어내는 고정점이 언제나 있다는 것도 보이라고 한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -11,9 +11,9 @@ requires: [moran-hutchinson-theorem, open-set-condition, similarity-exponent, si
 proof: full
 sources:
   - ref: shmerkin-projections-of-fractals
-    loc: "2절 (p.2–3)"
+    loc: "2절 (p.2–3), Lemma 4.2 와 그 증명의 첫 문단 (p.8), 5.2절 (p.10)"
     checked: original
-    note: "출처는 하우스도르프 차원이 similarity dimension 보다 작아지게 하는 두 까닭으로 similarity dimension 이 공간의 차원보다 큰 것과 F^k 의 두 사상이 같은 것을 들고, 뒤의 것을 exact overlap 이라 부른다. 출처는 길이가 같은 두 낱말을 견주고, 이 항목은 길이가 달라도 되게 적은 뒤 증명에서 길이가 같은 경우로 바꾼다. 수직선에서 까닭이 이 둘뿐인지는 출처에서 추측으로 적는다. 이 항목은 그 물음을 다루지 않는다. (1)–(4)의 증명은 이 사이트의 도구로 썼다."
+    note: "출처는 하우스도르프 차원이 similarity dimension 보다 작아지게 하는 두 까닭으로 similarity dimension 이 공간의 차원보다 큰 것과 F^k 의 두 사상이 같은 것을 들고, 뒤의 것을 exact overlap 이라 부른다. 출처는 길이가 같은 두 낱말을 견주고, 이 항목은 길이가 달라도 되게 적은 뒤 증명에서 길이가 같은 경우로 바꾼다. 수직선에서 까닭이 이 둘뿐인지는 출처에서 추측으로 적는다. 이 항목은 그 물음을 다루지 않는다. (1)–(4)의 증명은 이 사이트의 도구로 썼다. (2)는 출처의 Lemma 4.2 의 증명이 첫머리에서 줄거리로 적는 사실, 곧 자기닮음 집합의 차원을 안에 든 강한 분리 조건을 만족하는 자기닮음 집합의 차원으로 얼마든지 가깝게 어림할 수 있다는 것과 같은 생각이다. 출처는 서로소인 공을 많이 잡고 공마다 그 안에 드는 조각을 고른다. 예시 '3진법에서 숫자 0, 1, 3 을 쓰기'의 세 사상은 출처의 5.2절에 나오는 x/3, (x+1)/3, (x+u)/3 에서 u = 3 인 경우이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

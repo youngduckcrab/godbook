@@ -10,9 +10,9 @@ summary: "z²+c 를 0 에서 시작해 되풀이할 때 값이 유계로 남는 
 requires: [filled-julia-set, complex-number, complex-field, complex-conjugate, modulus-of-complex-number, complex-plane-as-metric-space, compact-space, connected-space, zero-derivative-on-a-region, iterates-of-a-map, complex-derivative-rules, complex-derivative, compact-subsets-of-complex-plane, continuous-image-of-connected, maximum-modulus-principle, mathematical-induction, complex-triangle-inequality, archimedean-property, square-root-exists, interior-and-closure]
 sources:
   - ref: milnor-one-complex-variable
-    loc: "Appendix F (PDF p.116, 절 안의 쪽 F-1)"
+    loc: "Appendix F (PDF p.116, 절 안의 쪽 F-1); Appendix G 의 첫 부분 (PDF p.119, 절 안의 쪽 G-1)"
     checked: original
-    note: "출처는 이차다항식을 z²+c 의 꼴로 두고, 채워진 줄리아 집합이 임계점 0 을 원소로 갖는 c 전체의 집합을 M 으로 쓴다. Mandelbrot set 이라는 이름은 두아디와 허버드가 붙였다고 적고, M 이 콤팩트이며 M 과 그 여집합이 연결이라는 것을 두 사람의 결과로 증명 없이 적는다. 이 항목은 그 가운데 콤팩트와 여집합의 연결을 증명하고, M 자신의 연결은 증명하지 않는다. (1), (2), (4), (5)의 증명은 이 사이트의 도구로 썼다."
+    note: "출처는 이차다항식을 z²+c 의 꼴로 두고, 채워진 줄리아 집합이 임계점 0 을 원소로 갖는 c 전체의 집합을 M 으로 쓴다. Mandelbrot set 이라는 이름은 두아디와 허버드가 붙였다고 적고, M 이 콤팩트이며 M 과 그 여집합이 연결이라는 것을 두 사람의 결과로 증명 없이 적는다. 이 항목은 그 가운데 콤팩트와 여집합의 연결을 증명하고, M 자신의 연결은 증명하지 않는다. (1), (2), (4), (5)의 증명은 이 사이트의 도구로 썼다. Appendix G 는 임계점의 궤도를 정한 횟수만큼 따라가며 큰 원판을 벗어나는지 보아 M 을 그리는 방법과, 궤도가 고정점 가까이를 천천히 지나면 줄리아 집합의 그림이 틀리게 나온다는 것을 적는다. 예시 '(1)로 판정하는 계산'이 같은 방법과 같은 어려움을 M 에서 보인 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

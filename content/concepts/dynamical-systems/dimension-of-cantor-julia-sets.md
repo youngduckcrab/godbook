@@ -14,6 +14,10 @@ sources:
     loc: "§17, 17.3 Theorem 의 마지막 문장 (PDF p.87, 절 안의 쪽 17-2)"
     checked: original
     note: "출처는 임계점이 채워진 줄리아 집합 밖에 있으면 줄리아 집합의 연결 성분이 비가산 개라고 한다. 이 항목은 z²+c 에서 |c| 가 큰 경우에 그 집합의 크기를 잰다. 차원에 관한 (1)–(4)의 진술과 증명은 이 사이트에서 썼다."
+  - ref: milnor-one-complex-variable
+    loc: "§3, Problem 3-5 (PDF p.21, 절 안의 쪽 3-6)"
+    checked: original
+    note: "예시 '$c = -6$의 줄리아 집합의 차원'의 집합이 이 문제의 집합이다. 문제는 그 집합이 [−3, −√3] 과 [√3, 3] 의 합집합에 든다는 것을 보이라고 하고 차원은 묻지 않는다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

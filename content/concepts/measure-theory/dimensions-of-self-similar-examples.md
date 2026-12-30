@@ -14,6 +14,10 @@ sources:
     loc: "3.5절과 3.6절, 식 (28), (30), (31) (p.12–13)"
     checked: original
     note: "출처는 정사각형을 반으로 줄인 네 조각으로 보아 차원 2 를, 칸토어 집합에서 ln 2/ln 3 을 얻는다. 둘 다 이 항목의 (1)의 특별한 경우이다. 이 항목은 자릿수로 정한 집합 전체로 넓혀 적고 증명은 이 사이트의 항목을 인용해 썼다."
+  - ref: shmerkin-projections-of-fractals
+    loc: "5.2절 (p.10–11), Figure 1 (p.10)"
+    checked: original
+    note: "출처는 평면에서 비가 1/3 인 세 사상으로 만든 one-dimensional Sierpiński gasket 이 강한 분리 조건을 만족하고 하우스도르프 차원이 1 이라고 적고, x + uy 로 옮긴 상을 u 마다 살핀다. (4)의 네 귀 집합은 비가 1/4 인 네 사상으로 만든 같은 종류의 집합이고, (iii)은 u = 2 인 상이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

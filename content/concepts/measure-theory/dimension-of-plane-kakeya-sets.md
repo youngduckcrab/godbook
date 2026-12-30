@@ -11,9 +11,9 @@ requires: [set, subset, finite-set, finite-sum-of-reals, sum-over-a-finite-set, 
 proof: full
 sources:
   - ref: babichenko-kakeya-hunter
-    loc: "Proposition 6.4 (p.15–16)"
+    loc: "1절 (p.2), Proposition 1.5 (p.3), Proposition 6.4 와 그 증명 (p.15–17)"
     checked: original
-    note: "출처는 가케야 집합의 ε-근방의 부피가 작은 ε 에서 1/(2 log(1/ε)) 이상임을 증명한다. 방향이 고르게 놓인 선분을 직사각형으로 부풀리고, 두 직사각형의 교집합의 넓이를 사이의 각의 사인으로 누른 뒤 코시–슈바르츠 부등식을 쓴다. 이 항목의 증명은 이 줄거리를 따르고, 결론을 근방의 부피 대신 만나는 이진 정사각형의 개수로 적는다. 상수는 이 항목의 것이다."
+    note: "출처는 가케야 집합의 ε-근방의 부피가 작은 ε 에서 1/(2 log(1/ε)) 이상임을 증명한다. 방향이 고르게 놓인 선분을 직사각형으로 부풀리고, 두 직사각형의 교집합의 넓이를 사이의 각의 사인으로 누른 뒤 코시–슈바르츠 부등식을 쓴다. 이 항목의 증명은 이 줄거리를 따르고, 결론을 근방의 부피 대신 만나는 이진 정사각형의 개수로 적는다. 상수는 이 항목의 것이다. 출처의 1절은 평면의 가케야 집합의 하우스도르프 차원과 민코프스키 차원이 모두 2 라는 것을 데이비스의 결과로 적는다."
   - ref: hickman-kakeya-conjecture
     loc: "5.1절 (p.14)"
     checked: original

@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, in
 proof: full
 sources:
   - ref: lagarias-takagi-function
-    loc: "(1.1) (p.1), Theorem 3.3 (p.6), Theorem 4.1 (p.7), Theorem 8.1 (p.15)"
+    loc: "(1.1) (p.1), Theorem 3.2 (p.5–6), Theorem 3.3 (p.6), Theorem 4.1 (p.7), 5절 (p.9), Theorem 8.1 (p.15)"
     checked: original
-    note: "출처는 이 함수를 τ 로 쓰고 구간 [0, 1] 에서 다룬다. 이 항목은 모든 실수에서 정한다. 출처의 Theorem 8.1 은 0 ≤ x ≤ x + h ≤ 1 에서 두 값의 차가 2h·log₂(1/h) 이하라고 적는데, 이 부등식은 h 가 1 에 가까우면 성립하지 않는다. x = 0, h = 0.9 이면 두 값의 차는 0.3667 이고 2h·log₂(1/h) 는 0.2736 이다. 이 항목의 (5)는 h·(log₂(1/h) + 2) 로 누른다."
+    note: "출처는 이 함수를 τ 로 쓰고 구간 [0, 1] 에서 다룬다. 이 항목은 모든 실수에서 정한다. 출처의 Theorem 8.1 은 0 ≤ x ≤ x + h ≤ 1 에서 두 값의 차가 2h·log₂(1/h) 이하라고 적는데, 이 부등식은 h 가 1 에 가까우면 성립하지 않는다. x = 0, h = 0.9 이면 두 값의 차는 0.3667 이고 2h·log₂(1/h) 는 0.2736 이다. 이 항목의 (5)는 h·(log₂(1/h) + 2) 로 누른다. (3)은 Theorem 3.3 의 (1)과 (3)에, 예시 '가장 큰 값'은 이웃한 두 항씩 묶는 Theorem 3.2 의 증명에 해당한다. 예시 '0 의 오른쪽에서 커지는 기울기'의 값은 Theorem 8.1 바로 뒤에 있다. 반례 '2 의 거듭제곱 대신 4 의 거듭제곱으로 나누기'는 출처의 5절이 텐트 함수의 반복으로 적는 x(1 − x)의 식과 같은 종류이다."
   - ref: allaart-kawamura-takagi
     loc: "2.1절, Theorem 2.1 (p.8)"
     checked: original

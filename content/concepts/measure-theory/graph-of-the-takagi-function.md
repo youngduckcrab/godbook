@@ -11,11 +11,11 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, in
 proof: full
 sources:
   - ref: lagarias-takagi-function
-    loc: "11절, Theorem 11.2 (p.19)"
+    loc: "11절, Theorem 11.2 (p.19–20), Theorem 11.4 (p.20)"
     checked: original
-    note: "출처는 그래프의 하우스도르프 차원이 1 이라는 정리를 몰딘과 윌리엄스의 1986년 논문의 것으로 적고 증명은 그 논문에 맡긴다. 이 항목의 증명은 타카기 함수의 값의 차의 어림과 모눈 세기로 이 사이트에서 쓴 것이다. 출처의 Theorem 11.4 (p.20)는 이 그래프의 길이가 무한이라는 것이고, 이 항목은 그것을 다루지 않는다."
+    note: "출처는 그래프의 하우스도르프 차원이 1 이라는 정리를 몰딘과 윌리엄스의 1986년 논문의 것으로 적고 증명은 그 논문에 맡긴다. 이 항목의 증명은 타카기 함수의 값의 차의 어림과 모눈 세기로 이 사이트에서 쓴 것이다. 출처의 Theorem 11.4 는 이 그래프의 길이가 무한이라는 것이고, 이 항목은 그것을 다루지 않는다."
   - ref: allaart-kawamura-takagi
-    loc: "1절 (p.3)"
+    loc: "1절 (p.3), 2절의 끝부분 (p.11)"
     checked: original
     note: "출처는 연구사를 적으면서, h 만큼 떨어진 두 점의 값의 차가 h·log(1/|h|) 의 상수배로 눌리고 그 결과 그래프의 하우스도르프 차원이 1 이라고 적는다. (3)의 증명도 이런 어림에서 출발한다."
 status: reviewed

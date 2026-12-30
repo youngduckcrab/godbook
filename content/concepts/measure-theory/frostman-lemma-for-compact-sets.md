@@ -11,13 +11,13 @@ requires: [set, subset, function, finite-set, number-of-elements-is-unique, sum-
 proof: full
 sources:
   - ref: lima-moreira-marstrand
-    loc: "2.2절의 Definition 2.4 와 성질 (4) (p.3–4), Lemma 3.1 (p.4)"
+    loc: "2.2절의 성질 (4)와 Definition 2.4, Lemma 3.1 (모두 p.4)"
     checked: original
     note: "출처의 Lemma 3.1 은 평면의 보렐집합 K 에 대하여, 공 안의 측도가 반지름의 거듭제곱으로 눌리는 부분집합이 있다고 적고 증명은 적지 않는다. 덮개를 이진 정사각형의 덮개로 바꾸는 방법은 2.2절에 있다. 이 항목은 콤팩트 집합과 이진 질량으로 진술을 바꾸었고, 이진 함량을 쓰는 (1)–(4)의 증명은 이 사이트에서 썼다."
   - ref: david-weierstrass-box-dimension
     loc: "머리말 (p.2)"
     checked: original
-    note: "출처는 그래프의 하우스도르프 차원을 구하는 앞선 연구가 프로스트만 보조정리를 쓴다고 이름만 적는다."
+    note: "출처는 그래프의 차원을 구하는 앞선 연구의 한 방법이 프로스트만 보조정리를 쓴다고 이름만 적는다. 그 방법은 처음에 하우스도르프 차원을 구하려고 만든 것이라고 한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

@@ -18,6 +18,10 @@ sources:
     loc: "2.2절의 성질 (4) (p.4), 3절 앞부분 (p.4–5)"
     checked: original
     note: "출처는 이진 정사각형으로 된 덮개와 코시–슈바르츠 부등식으로 사영의 길이를 아래에서 누른다. 이 항목은 같은 부등식을 덮개의 원소마다의 질량에 쓴다."
+  - ref: shmerkin-projections-of-fractals
+    loc: "3.1절의 식 (3.1)과 그 아래 (p.5)"
+    checked: original
+    note: "출처는 반지름 r 인 공의 측도의 (q − 1)제곱을 그 측도로 적분한 것으로 L^q 차원을 정하고, q > 1 이면 그것이 측도의 아래 차원 이하라고 적는다. 증명은 다른 문헌에 맡긴다. q = 2 인 적분에서 공을 이진 정육면체로 바꾼 것이 e_k(μ)이다. 출처는 q = 2 인 차원을 correlation dimension 이라 부른다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

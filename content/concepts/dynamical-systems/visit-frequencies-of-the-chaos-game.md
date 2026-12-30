@@ -11,9 +11,9 @@ requires: [chaos-game, natural-probability-on-an-attractor, bernoulli-shift-is-m
 proof: full
 sources:
   - ref: lesniak-snigireva-strobin-ifs-manual
-    loc: "Definition 1.5, Remark 1.6 (p.3), 5절의 식 (9) (p.19)"
+    loc: "Definition 1.5, Remark 1.6 (p.3), 5절의 Definition 5.1, Example 5.2 (p.18–19)와 식 (9) (p.19)"
     checked: original
-    note: "무게를 준 축소사상계와 그 바뀌지 않는 측도, 번호의 열이 이끄는 궤도의 정의를 견주었다. 식 (9)의 궤도가 이 항목의 점들의 수열이다. (1)–(3)의 증명은 이 사이트의 도구로 썼다."
+    note: "무게를 준 축소사상계와 그 바뀌지 않는 측도, 번호의 열이 이끄는 궤도의 정의를 견주었다. 식 (9)의 궤도가 이 항목의 점들의 수열이다. (1)–(3)의 증명은 이 사이트의 도구로 썼다. 출처의 5절은 모든 낱말이 나오는 열을 disjunctive 라 하고, 낱말을 짧은 것부터 늘어놓은 Champernowne sequence 를 예로 들며 그 열이 Borel normal 이라고 적는다. 확인 질문 '모든 낱말이 나오면 충분한가'는 이런 열에 글자를 끼워 넣어 낱말의 비율을 바꾼 것이다."
   - ref: barnsley-vince-chaos-game
     loc: "1절 (p.3)"
     checked: original

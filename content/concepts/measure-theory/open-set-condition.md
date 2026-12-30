@@ -10,13 +10,13 @@ summary: "닮음사상들이 어떤 유계인 열린집합을 그 안의 서로�
 requires: [similarity-of-rn, iterated-function-system, attractor-of-an-iterated-function-system, similarity-exponent, strongly-separated-attractors, digit-sets-as-attractors, sierpinski-triangle, koch-curve, rn-identifications-and-concatenation, complex-plane-as-metric-space, box-dimension, covering-number-at-a-scale, hausdorff-measure, hausdorff-dimension, hausdorff-measure-under-lipschitz-maps, probability-on-infinite-sequences, interior-and-closure, homeomorphism, open-set-in-metric-space, open-ball, compact-space, heine-borel-in-rn, compact-metric-closed-and-bounded, distance-to-a-set, diameter, closed-box-in-rn, jordan-measurable-set, jordan-measurable-set-operations, set-of-content-zero, operator-norm, euclidean-metric-on-rn, geometric-sequence-limit]
 sources:
   - ref: shmerkin-projections-of-fractals
-    loc: "2절 (p.2)"
+    loc: "2절 (p.2), 4절의 strong separation condition 의 정의 (p.8)"
     checked: original
-    note: "출처는 공집합이 아닌 열린집합 O 가 있어 모든 i 에서 f_i(O) 가 O 에 포함되고 f_i(O) 들이 서로소인 것을 open set condition 이라 한다. 유계라는 말은 적지 않는다. 이 항목은 유계를 함께 요구한다. 출처는 이 조건이 조각의 겹침을 어떤 뜻에서 무시할 만하게 한다고 말로 적는다. (4)의 개수가 그 말을 수로 쓴 것이고, 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 공집합이 아닌 열린집합 O 가 있어 모든 i 에서 f_i(O) 가 O 에 포함되고 f_i(O) 들이 서로소인 것을 open set condition 이라 한다. 유계라는 말은 적지 않는다. 이 항목은 유계를 함께 요구한다. 출처는 이 조건이 조각의 겹침을 어떤 뜻에서 무시할 만하게 한다고 말로 적는다. (4)의 개수가 그 말을 수로 쓴 것이고, 진술과 증명은 이 사이트에서 썼다. 반례 '같은 사상이 두 번 나오는 경우'와 '지수가 공간의 차원보다 큰 경우'는 출처가 하우스도르프 차원이 similarity dimension 보다 작아지는 까닭으로 드는 (2)와 (1)의 경우이다. 강한 분리 조건이 이 조건보다 강하다는 (6)의 말은 출처의 p.8 에 증명 없이 적혀 있다."
   - ref: michelucci-hausdorff-examples
     loc: "Definition 3.6 (p.12), 3.5절과 3.6절 (p.12–13)"
     checked: original
-    note: "정의는 유계를 포함해 이 항목의 것과 같다. 출처는 정사각형과 칸토어 집합에서 열린 정사각형 (0, 1) × (0, 1) 과 열린구간 (0, 1) 로 조건을 확인한다. (8)의 첫 줄이 이것을 자릿수로 정한 집합 전체로 넓힌 것이다."
+    note: "정의는 유계를 포함해 이 항목의 것과 같다. 출처는 정사각형과 칸토어 집합에서 열린 정사각형 (0, 1) × (0, 1) 과 열린구간 (0, 1) 로 조건을 확인한다. (8)의 (i)이 이것을 자릿수로 정한 집합 전체로 넓힌 것이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

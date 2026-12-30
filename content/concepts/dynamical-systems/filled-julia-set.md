@@ -10,9 +10,9 @@ summary: "복소수 z 에 z²+c 를 되풀이해 적용할 때 값이 유계로 
 requires: [complex-number, complex-field, complex-conjugate, modulus-of-complex-number, power-of-a-complex-number, complex-plane-as-metric-space, interior-and-closure, compact-space, connected-space, zero-derivative-on-a-region, iterates-of-a-map, periodic-point-of-a-map, complex-derivative-rules, complex-triangle-inequality, bernoulli-inequality, archimedean-property, compact-subsets-of-complex-plane, nth-roots-of-complex-numbers, fundamental-theorem-of-algebra, addition-law-of-complex-exponential, complex-exponential-is-onto, derivative-of-complex-exponential, continuous-image-of-connected, maximum-modulus-principle, geometric-sequence-limit, mathematical-induction, continuity-of-complex-operations, square-root-exists, natural-logarithm, open-set-in-metric-space]
 sources:
   - ref: milnor-one-complex-variable
-    loc: "§17 The Filled Julia Set, 첫 문단과 Definition, 17.1 Lemma (PDF p.86, 절 안의 쪽 17-1); §5 Example 2: the Interval (PDF p.29)"
+    loc: "§17 The Filled Julia Set, 첫 문단과 Definition, 17.1 Lemma (PDF p.86, 절 안의 쪽 17-1); §5 Example 2: the Interval (PDF p.29, 절 안의 쪽 5-1); §3 의 Figure 1c (PDF p.18, 절 안의 쪽 3-3), Problem 3-5 (PDF p.21, 절 안의 쪽 3-6)"
     checked: original
-    note: "출처는 차수가 2 이상인 다항함수 f 에 대하여 궤도가 유계인 점 전체의 집합을 filled Julia set 이라 하고 K(f)로 쓴다. 이 항목은 f 가 z²+c 인 경우이고 기호에 c 를 드러낸다. 17.1 은 K(f)가 콤팩트이고, 줄리아 집합의 여집합의 유계인 연결 성분을 모두 포함한다는 것을 최대 절댓값 원리로 보인다. (6)의 증명도 같은 원리를 쓰며, 연결 성분을 나누는 대신 여집합의 분리가 없다는 것을 바로 보인다. (7)의 c = −2 는 출처 §5 의 Example 2 이다. 출처는 두 증명을 적고, 이 항목은 w + 1/w 로 바꾸어 놓는 둘째 증명을 따른다."
+    note: "출처는 차수가 2 이상인 다항함수 f 에 대하여 궤도가 유계인 점 전체의 집합을 filled Julia set 이라 하고 K(f)로 쓴다. 이 항목은 f 가 z²+c 인 경우이고 기호에 c 를 드러낸다. 17.1 은 K(f)가 콤팩트이고, 줄리아 집합의 여집합의 유계인 연결 성분을 모두 포함한다는 것을 최대 절댓값 원리로 보인다. (6)의 증명도 같은 원리를 쓰며, 연결 성분을 나누는 대신 여집합의 분리가 없다는 것을 바로 보인다. (7)의 c = −2 는 출처 §5 의 Example 2 이다. 출처는 두 증명을 적고, 이 항목은 w + 1/w 로 바꾸어 놓는 둘째 증명을 따른다. 예시 '$c = i$일 때 $0$의 궤도'의 함수는 출처의 Figure 1c 가 줄리아 집합을 그린 z²+i 이고, 참고 '$|c|$가 클 때 (1)의 조건'의 z²−6 은 Problem 3-5 의 함수이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30
