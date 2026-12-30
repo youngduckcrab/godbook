@@ -1,0 +1,8 @@
+type: lecture-notes
+authors: [Daniel Allcock, Abhishek Shivkumar]
+title: "Differential Topology (Spring 2023)"
+edition: "GitHub 저장소 ultravioletcatastrophe/difftopnotes, 커밋 666ba00c41db8600f190bfe5de9c7d6bfaa58e72"
+year: 2023
+url: https://github.com/ultravioletcatastrophe/difftopnotes
+access: open
+note: "Daniel Allcock 의 강의를 Abhishek Shivkumar 가 받아 적은 노트이다. PDF 는 60쪽이고 인쇄된 쪽 = PDF 쪽 이다. loc 은 '<번호>, p. <쪽>' 꼴로 적는다. 라이선스 표시가 없다(문서와 저장소에서 찾지 못했다). 여러 증명이 줄거리만 있고 여백의 주석이 본문과 섞여 추출된다. 사드 정리(Theorem 1.5.1)와 모스 보조정리(Lemma 2.1.2)는 증명하지 않는다. 이 사이트는 문장과 그림을 옮겨 싣지 않고 진술과 증명의 길을 인용하는 데만 쓴다. 받은 PDF 의 sha256 은 ed99beddfbd1296b3ce97757cbd654648793a972a399e71d572df29f30f9dd60 이다."
