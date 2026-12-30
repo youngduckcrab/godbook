@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, analysis-intro, combinatorics-and-graphs, topology-intro, model-theory-intro, number-theory-intro, abstract-algebra, lebesgue-integration, discrete-probability, set-theory-size-order-choice]
 status: in-progress
 planned_units:
-  - 닫힌 비유계 집합과 정상집합
   - "정렬이 있으면: 선택과 실수"
 ---
 
