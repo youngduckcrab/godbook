@@ -11,9 +11,9 @@ requires: [family-of-sets, finite-set, well-ordering-principle, mathematical-ind
 proof: full
 sources:
   - ref: stacks-project-topology
-    loc: "절 Irreducible components, Definition 004V 의 (2), topology.tex:854–863; Lemma 004W, topology.tex:885–921; Lemma 0G2Y, topology.tex:924–950; 절 Noetherian topological spaces, Definition 0051, topology.tex:1243–1250; Lemma 0052, topology.tex:1252–1301; Lemma 0053, topology.tex:1327–1352; 절 Quasi-compact spaces and maps, Lemma 04ZA, topology.tex:1930–1957"
+    loc: "절 Irreducible components, Definition 004V 의 (2), topology.tex:854–863; Lemma 004W, topology.tex:885–922; Lemma 0G2Y, topology.tex:924–946; 절 Noetherian topological spaces, Definition 0051, topology.tex:1243–1250; Lemma 0052, topology.tex:1252–1301; Lemma 0053, topology.tex:1327–1350; 절 Quasi-compact spaces and maps, Lemma 04ZA, topology.tex:1931–1952; Lemma 02I4 의 증명, topology.tex:1503–1519"
     checked: original
-    note: "출처는 줄어드는 닫힌집합의 사슬이 멈춘다는 조건으로 Noetherian 을 정의하고, 이 항목은 공집합이 아닌 집합족마다 극소 원소가 있다는 조건을 쓴다. 기약 성분의 정의는 Definition 004V 의 (2)와 같다. (1)과 (2)의 유한 개라는 것은 Lemma 0052 의 (1)과 (2)이고, 그 (3)은 기약 성분마다 공집합이 아닌 열린집합을 포함한다는 것으로 (4)에 들어 있다. (3)은 Lemma 0G2Y, (6)은 Lemma 04ZA, (7)은 Lemma 0053 에 해당한다. Lemma 0G2Y 는 어느 X_i 도 나머지의 합집합에 포함되지 않는다고 가정하고, 이 항목은 둘씩 포함하지 않는다고 가정한다. 기약인 닫힌집합에서는 두 가정이 같다. Lemma 004W 는 아무 공간에서나 기약 부분집합이 기약 성분에 포함됨을 극대인 사슬을 잡아 보이고, 이 항목의 (3)은 유한 집합족 𝒞 가 있을 때만 말하므로 사슬을 쓰지 않는다. Lemma 04ZA 와 0053 의 증명은 줄어드는 닫힌집합의 열로 논하고, 이 항목은 극소 원소를 잡는다."
+    note: "출처는 줄어드는 닫힌집합의 사슬이 멈춘다는 조건으로 Noetherian 을 정의하고, 이 항목은 공집합이 아닌 집합족마다 극소 원소가 있다는 조건을 쓴다. 기약 성분의 정의는 Definition 004V 의 (2)와 같다. (1)과 (2)의 유한 개라는 것은 Lemma 0052 의 (1)과 (2)이고, 그 (3)은 기약 성분마다 공집합이 아닌 열린집합을 포함한다는 것으로 (4)에 들어 있다. (3)은 Lemma 0G2Y, (6)은 Lemma 04ZA, (7)은 Lemma 0053 에 해당한다. Lemma 0G2Y 는 어느 X_i 도 나머지의 합집합에 포함되지 않는다고 가정하고, 이 항목은 둘씩 포함하지 않는다고 가정한다. 기약인 닫힌집합에서는 두 가정이 같다. Lemma 004W 는 아무 공간에서나 기약 부분집합이 기약 성분에 포함됨을 극대인 사슬을 잡아 보이고, 이 항목의 (3)은 유한 집합족 𝒞 가 있을 때만 말하므로 사슬을 쓰지 않는다. Lemma 04ZA 와 0053 의 증명은 줄어드는 닫힌집합의 열로 논하고, 이 항목은 극소 원소를 잡는다. Lemma 02I4 의 증명은 열린집합 U 의 기약인 닫힌집합과, U 와 만나는 X 의 기약인 닫힌집합이 폐포를 잡아 하나씩 짝지어진다고 적는다. (5)는 그 가운데 극대인 것에 관한 말이다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "3절 Irreducible components. Dimension theory. Projective spaces. Algebraic varieties, Theorem 3.2 와 증명 (p.8)"
     checked: original

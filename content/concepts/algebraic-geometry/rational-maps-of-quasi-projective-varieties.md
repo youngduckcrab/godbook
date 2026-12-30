@@ -11,9 +11,9 @@ requires: [function, equivalence-relation, field, field-of-fractions, ring-homom
 proof: full
 sources:
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
-    loc: "1.2절, Definition 1.13 – Remark 1.18 (p.5–6)"
+    loc: "1.2절, Definition 1.13 – Remark 1.18 (p.5–6), Definition 1.23 – Theorem 1.25 (p.7), Example 1.31 (p.11)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. Definition 1.13 은 유리사상을 더 큰 열린집합으로 넓힐 수 없는 morphism 과 그 열린집합의 쌍으로 정하고, Y = 𝔸¹ 인 경우를 유리함수라 한다. 이 항목은 모든 쌍의 동치류로 정하고 넓힐 수 없는 쌍이 하나 있음을 (2)와 (4)에서 보인다. Remark 1.14 는 상이 조밀할 때의 합성, Remark 1.16 은 동차다항식의 열이 정하는 유리사상, Remark 1.17 은 유리함수 전체가 체라는 것, Remark 1.18 은 열린집합의 유리함수체가 같다는 것과 당김을 적는다."
+    note: "출처의 바탕 체는 복소수체이다. Definition 1.13 은 유리사상을 더 큰 열린집합으로 넓힐 수 없는 morphism 과 그 열린집합의 쌍으로 정하고, Y = 𝔸¹ 인 경우를 유리함수라 한다. 이 항목은 모든 쌍의 동치류로 정하고 넓힐 수 없는 쌍이 하나 있음을 (2)와 (4)에서 보인다. Remark 1.14 는 상이 조밀할 때의 합성, Definition 1.15 는 역이 있는 유리사상을 birational 이라 하는 것((5)의 (a)), Remark 1.16 은 동차다항식의 열이 정하는 유리사상, Remark 1.17 은 유리함수 전체가 체라는 것, Remark 1.18 은 열린집합의 유리함수체가 같다는 것과 당김을 적는다. Theorem 1.25 는 유리함수체가 동형인 것과 쌍유리 동치인 것이 같다고 적고 증명은 다른 책을 인용한다. (5)의 (a)와 (b)의 동치이다. Example 1.31 은 ℙ² 과 ℙ¹ × ℙ¹ 사이의 쌍유리 사상과 그 역을 식으로 준다. (6)의 (ii)의 n = m = 1 인 경우이다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "3절, Remark 3.9 (p.11). 15절, Definition 15.3, Remark 15.4 (p.67)"
     checked: original

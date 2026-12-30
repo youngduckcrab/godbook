@@ -11,13 +11,21 @@ requires: [path-space-over-countable-times, expectation-on-a-path-space, events-
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 1절, Definition 1.8 (p.97), 2절, Proposition 2.9 (p.103), Corollary 2.11, Exercise 2.12 (p.104)"
+    loc: "4장 1절, Definition 1.8, Proposition 1.10 (p.97), 2절, Proposition 2.9 (p.103), Corollary 2.11, Exercise 2.12 (p.104)"
     checked: original
-    note: "Proposition 2.9 는 멈춘 과정이 마팅게일(하방, 상방)이라는 것이고 (2)에 해당한다. (3)의 세 조건은 Exercise 2.12 의 세 경우에 해당한다. 출처는 상방 마팅게일의 부등식을 연습문제로 두고 증명을 적지 않는다. 이 항목은 (b)를 X 대신 멈춘 과정이 유계인 것으로, (c)를 증분이 유계인 것 대신 증분의 평균이 유계인 것으로 약하게 했다."
+    note: "Proposition 1.10 은 멈춤 시각의 성질을 모은 것이고 (1)과 겹친다. Proposition 2.9 는 멈춘 과정이 마팅게일(하방, 상방)이라는 것이고 (2)에 해당한다. (3)의 세 조건은 Exercise 2.12 의 세 경우에 해당한다. 출처는 상방 마팅게일의 부등식을 연습문제로 두고 증명을 적지 않는다. 이 항목은 (b)를 X 대신 멈춘 과정이 유계인 것으로, (c)를 증분이 유계인 것 대신 증분의 평균이 유계인 것으로 약하게 했다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "2.4절, Definition 2.4.1 과 그 뒤의 이산 시각의 정의 (p.30), Theorem 2.4.3 (p.31), Theorem 2.4.5, Example 2.4.6 (p.32)"
+    loc: "2.4절, Definition 2.4.1 과 그 뒤의 이산 시각의 정의 (p.30), Theorem 2.4.3 (p.31), Theorem 2.4.5 (p.32), Example 2.4.6 (p.32–33), Example 2.4.7 (p.33)"
     checked: original
-    note: "값이 무한일 수 있는 멈춤 시각의 정의와 멈춘 과정, 선택적 멈춤을 적고 두 정리의 증명은 생략한다. Theorem 2.4.5 의 조건은 균등적분가능성이고, 이 항목의 조건과 다르다. 예시의 두 벽 사이의 걷기는 Example 2.4.6 의 소재이다."
+    note: "값이 무한일 수 있는 멈춤 시각의 정의와 멈춘 과정, 선택적 멈춤을 적고 두 정리의 증명은 생략한다. Theorem 2.4.5 의 조건은 균등적분가능성이고, 이 항목의 조건과 다르다. 예시 '두 벽 사이의 걷기'는 Example 2.4.6 과 같은 걷기이다. 반례 '거의 확실히 멈추지만 등식이 깨지는 0 이상인 마팅게일'은 Example 2.4.7 의 마팅게일과 그것이 처음 0 이 되는 시각이다."
+  - ref: zitkovic-introduction-to-stochastic-processes
+    loc: "source/04-more-random-walks.Rmd:509 (Stopping times), source/04-more-random-walks.Rmd:735, source/04-more-random-walks.Rmd:826, source/04-more-random-walks.Rmd:884"
+    checked: original
+    note: "멈춤 시각을 정하고, 정해진 시간 안에서 최댓값에 처음 이르는 시각이 멈춤 시각이 아님을 보인다. 확인 질문 '처음 $10$번 가운데 마지막으로 앞면이 나온 시각(없으면 $0$)은 멈춤 시각인가?'가 같은 발상이다. 826행의 도박꾼의 파산은 예시 '두 벽 사이의 걷기'와, 884행의 1 에 처음 닿는 시각의 평균이 무한하다는 문제는 반례 '하나를 딸 때까지 계속하기'와 같은 대상이다. 출처는 뒤의 둘을 왈드 등식으로 푼다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "10.1절, Example 10.7 Heads or Tails (p.372–374)"
+    checked: original
+    note: "동전 내기에서 처음으로 1 만큼 앞서는 시각의 분포를 생성함수로 구한다. 반례 '하나를 딸 때까지 계속하기'는 p = 1/2 인 경우와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

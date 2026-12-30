@@ -11,13 +11,13 @@ requires: [path-space-over-countable-times, expectation-on-a-path-space, events-
 proof: full
 sources:
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "6.7절, Theorem 6.7.4 (p.94–95), Theorem 6.7.5 (p.95–96)"
+    loc: "2.4절 Example 2.4.7 (p.33), 6.7절, Theorem 6.7.4 (p.94–95), Theorem 6.7.5 (p.95–96)"
     checked: original
-    note: "Theorem 6.7.5 는 제곱의 평균이 유계인 마팅게일이 거의 확실히, 또 제곱의 평균에서 수렴한다는 것이다. 출처는 최대 부등식(Theorem 6.7.4)으로 경로가 거의 확실히 코시 수열임을 보이고 파투의 보조정리로 제곱의 평균의 수렴을 얻는다. 이 항목은 거의 확실한 수렴을 앞의 수렴 정리에서 가져오고, 제곱의 평균은 제곱들이 평균에서 코시라는 것으로 보인다."
+    note: "Theorem 6.7.5 는 제곱의 평균이 유계인 마팅게일이 거의 확실히, 또 제곱의 평균에서 수렴한다는 것이다. 출처는 최대 부등식(Theorem 6.7.4)으로 경로가 거의 확실히 코시 수열임을 보이고 파투의 보조정리로 제곱의 평균의 수렴을 얻는다. 이 항목은 거의 확실한 수렴을 앞의 수렴 정리에서 가져오고, 제곱의 평균은 제곱들이 평균에서 코시라는 것으로 보인다. 반례 '수렴하지만 제곱의 평균이 유계가 아닌 마팅게일'은 Example 2.4.7 의 마팅게일이다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 3절, Theorem 3.5, Remark 3.6 (p.106–107)"
+    loc: "4장 3절, Theorem 3.5, Remark 3.6 (p.106–107), Corollary 3.7 (p.107), 8.2절 Martingales bounded in L2 and random series, Theorem 8.10, 8.11, Example 8.12 (p.121–123)"
     checked: original
-    note: "Remark 3.6 에 E[max X_k²] ≤ 4 E[X_n²] 이 있다. 출처는 p 제곱의 부등식을 최대 부등식과 적분으로 증명하고 p = 2 로 둔다. (2)의 (i)은 경로 하나에서 성립하는 부등식을 먼저 보이고 기댓값을 셈하는 다른 증명이며, 오른쪽에 처음 값의 항이 하나 더 있다."
+    note: "Remark 3.6 에 E[max X_k²] ≤ 4 E[X_n²] 이 있다. 출처는 p 제곱의 부등식을 최대 부등식과 적분으로 증명하고 p = 2 로 둔다. (2)의 (i)은 경로 하나에서 성립하는 부등식을 먼저 보이고 기댓값을 셈하는 다른 증명이며, 오른쪽에 처음 값의 항이 하나 더 있다. Corollary 3.7 은 모든 시각에 걸친 상한의 부등식이고 (2)의 (ii)에 해당한다. Theorem 8.10 은 제곱의 평균이 유계인 것과 증분의 제곱의 평균의 합이 유한한 것이 같고, 그때 거의 확실히, 또 제곱의 평균에서 수렴한다는 것이며 (1)에 해당한다. Theorem 8.11 의 (i)이 (3)이다. Example 8.12 는 동전으로 부호를 정한 급수 Σ a_n ξ_n 이 거의 확실히 수렴하는 것과 Σ a_n² < ∞ 가 같다는 것이다. 예시 '부호를 동전으로 정한 조화급수'는 a_n = 1/n, 반례 '제곱의 평균이 유계가 아니면 수렴하지 않는 걷기'는 a_n = 1 인 경우이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,13 +11,13 @@ requires: [function, finite-set, field, algebraically-closed-field, polynomial-r
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Projective varieties 장: Only constant regular functions on projective space 정리와 그 뒤의 예 (tex/alg-geom/proj-var.tex:357–370). Morphisms of varieties 장: 장 끝의 문제 (tex/alg-geom/quasi-proj.tex:447–461)"
+    loc: "Projective varieties 장: Only constant regular functions on projective space 정리와 그 뒤의 예 (tex/alg-geom/proj-var.tex:357–370), 사영직선의 정칙함수의 예 (tex/alg-geom/proj-var.tex:383–398). Morphisms of varieties 장: 장 끝의 문제 (tex/alg-geom/quasi-proj.tex:447–461)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. 357–364 는 기약인 사영 다양체 위의 정칙함수가 상수뿐이라는 정리이고, 출처는 증명을 생략한다고 적는다. (3)이 이것을 대수적으로 닫힌 체에서 증명한다. 그 뒤의 예는 두 점의 합집합으로 기약이라는 조건이 필요함을 보이고, 이 항목의 두 점의 반례와 같은 생각이다. 447–461 의 문제는 아핀 다양체와 기약인 사영 다양체가 동형이면 둘 다 한 점임을 보이라고 하고, 풀이에서 정칙함수의 환을 비교한다. (4)가 이 결과를 담는다."
+    note: "출처의 바탕 체는 복소수체이다. 357–364 는 기약인 사영 다양체 위의 정칙함수가 상수뿐이라는 정리이고, 출처는 증명을 생략한다고 적는다. (3)이 이것을 대수적으로 닫힌 체에서 증명한다. 그 뒤의 예는 두 점의 합집합으로 기약이라는 조건이 필요함을 보이고, 이 항목의 두 점의 반례와 같은 생각이다. 447–461 의 문제는 아핀 다양체와 기약인 사영 다양체가 동형이면 둘 다 한 점임을 보이라고 하고, 풀이에서 정칙함수의 환을 비교한다. (4)가 이 결과를 담는다. 383–398 의 예는 ℂℙ¹ 전체의 정칙함수가 상수뿐이라고 적는다. '사영공간의 정칙함수'의 n = 1 인 경우이다."
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
     loc: "1.1절, Remark 1.8 (p.4)"
     checked: original
-    note: "출처는 X 가 사영 다양체이면 정칙함수의 환이 ℂ 와 동형이라고 증명 없이 적는다. 출처의 사영 다양체는 기약이라고 가정하지 않은 것이므로 이 문장에는 조건이 더 필요하다. 두 점으로 된 집합에는 상수가 아닌 정칙함수가 있다. (3)은 기약인 경우와 아닌 경우를 나누어 적는다."
+    note: "출처는 X 가 사영 다양체이면 정칙함수의 환이 ℂ 와 동형이라고 증명 없이 적는다. 출처의 정의(Definition 1.3, Remark 1.4, p.3)에서 사영 다양체는 기약이 아닐 수 있다. 두 점으로 된 집합에는 상수가 아닌 정칙함수가 있다. (3)은 기약인 경우와 아닌 경우를 나누어 적는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

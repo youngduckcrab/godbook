@@ -11,13 +11,13 @@ requires: [galton-watson-process, generating-function-of-a-generation, mean-and-
 proof: full
 sources:
   - ref: abraham-delmas-galton-watson-trees
-    loc: "2.2.2절, Remark 2.4 (p.6), Corollary 2.5 (p.7)"
+    loc: "2.2.2절, 특별한 경우와 Remark 2.4 (p.6), Corollary 2.5 (p.7)"
     checked: original
-    note: "출처는 p(0) + p(1) < 1 이면 g 가 순볼록이어서 g(r) = r 의 해가 [0, 1] 에 둘 이하라는 것과 g′(1) 로 나눈다. Corollary 2.5 는 임계일 때 p(1) < 1 을 함께 가정한다. 이 항목은 볼록성과 도함수 대신 (1 − f(s))/(1 − s) 의 단조성을 쓴다."
+    note: "출처는 p(0) + p(1) < 1 이면 g 가 순볼록이어서 g(r) = r 의 해가 [0, 1] 에 둘 이하라는 것과 g′(1) 로 나눈다. Corollary 2.5 는 임계일 때 p(1) < 1 을 함께 가정하고, p(1) = 1 이면 멸종 확률이 0 이라는 것은 p.6 의 특별한 경우에 있다. 이것이 (3)이다. 이 항목은 볼록성과 도함수 대신 (1 − f(s))/(1 − s) 의 단조성을 쓴다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "10.2절, Theorem 10.2 와 그 앞의 설명 (p.379–380), 표 10.1 과 p_0/p_2 의 계산 (p.381)"
+    loc: "10.2절, Theorem 10.2 와 그 앞의 설명 (p.379–380), p_0/p_2 의 계산 (p.381), 표 10.1 (p.382)"
     checked: original
-    note: "출처의 정리는 m ≤ 1 이면 d = 1, m > 1 이면 d < 1 이라는 것이고, 두 그래프가 많아야 두 점에서 만난다는 그림으로 설명한다. p_1 = 1 이면 두 그래프가 겹치고 m = 1 이지만 d = 0 이므로 이 항목은 그 경우를 (3)으로 떼어 놓았다."
+    note: "출처의 정리는 m ≤ 1 이면 d = 1, m > 1 이면 d < 1 이라는 것이고, 두 그래프가 많아야 두 점에서 만난다는 그림으로 설명한다. p_1 = 1 이면 두 그래프가 겹치고 m = 1 이지만 d = 0 이므로 이 항목은 그 경우를 (3)으로 떼어 놓았다. 자손이 두 명을 넘지 않을 때 평균을 1 과 견주는 것이 p_0 과 p_2 를 견주는 것과 같다는 예시 '두 가지 자손 분포'의 셈은 출처 p.381 의 계산이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

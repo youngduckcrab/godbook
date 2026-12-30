@@ -17,7 +17,7 @@ sources:
   - ref: lorig-applied-probability-and-stochastic-processes
     loc: "5.2절, Definition 5.2.2, Theorem 5.2.3 (p.69), Definition 5.2.4 (pp.69–70), Example 5.2.6 (p.71)"
     checked: original
-    note: "Theorem 5.2.3 이 (2)의 세 성질이고, Definition 5.2.4 는 (3)과 같은 꼴의 작은 시간의 어림을 생성행렬의 뜻으로 삼는다. 출처는 그 대목의 유도를 'purely formal (i.e., not rigorous)'라 적는다. 이 항목의 (3)은 정의가 아니라 증명한 어림이다."
+    note: "Theorem 5.2.3 이 (2)의 세 성질이고, Definition 5.2.4 는 (3)과 같은 꼴의 작은 시간의 어림을 생성행렬의 뜻으로 삼는다. 출처는 그 대목의 유도를 'purely formal (i.e., not rigorous)'라 적는다. 이 항목의 (3)은 정의가 아니라 증명한 어림이다. Example 5.2.6 은 (5)의 (i)과 같은 두 상태의 연쇄를 생성행렬의 고유벡터 분해로 계산한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

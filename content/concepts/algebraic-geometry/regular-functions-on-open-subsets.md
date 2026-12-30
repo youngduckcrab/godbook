@@ -11,9 +11,9 @@ requires: [function, field, integral-domain, subring, ideal, maximal-and-prime-i
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Affine varieties as ringed spaces 장: regular function 의 정의 (tex/alg-geom/zariski.tex:352–362), 예 Requiring local representations (tex/alg-geom/zariski.tex:385–404), Regular functions on distinguished open sets 절의 정리와 증명과 예 (tex/alg-geom/zariski.tex:421–497)"
+    loc: "Affine varieties as ringed spaces 장: regular function 의 정의 (tex/alg-geom/zariski.tex:349–357), 예 Requiring local representations (tex/alg-geom/zariski.tex:385–405), Regular functions on distinguished open sets 절의 정리와 증명과 예 (tex/alg-geom/zariski.tex:421–498), 장 끝의 문제 Punctured Plane (tex/alg-geom/zariski.tex:564–570)"
     checked: original
-    note: "출처는 복소수체 위에서 정칙함수를 '점마다 그 둘레에서 몫 f_p/g_p 로 적히는 함수'로 정하고, D(g) 위의 정칙함수가 f/gᵏ 꼴임을 증명한다. 이 항목의 (6)이 두 정의가 기약인 경우에 같다는 것이고, (2)가 그 정리이다. 출처의 증명은 점마다 분수를 잡아 영점정리를 쓴다. 이 항목은 분모 아이디얼에 영점정리를 한 번 쓴다. (5)의 유리함수는 출처의 예 Requiring local representations 의 것이다(출처는 ab = cd 로 쓴다)."
+    note: "출처는 복소수체 위에서 정칙함수를, 점마다 그 둘레에서 몫 f_p/g_p 로 적히는 함수로 정하고, D(g) 위의 정칙함수가 f/gᵏ 꼴임을 증명한다. 이 항목의 (6)이 두 정의가 기약인 경우에 같다는 것이고, (2)가 그 정리이다. 출처의 증명은 점마다 분수를 잡아 영점정리를 쓴다. 이 항목은 분모 아이디얼에 영점정리를 한 번 쓴다. (5)의 유리함수는 출처의 예 Requiring local representations 의 것이다(출처는 ab = cd 로 쓴다). (4)의 n = 2 인 경우는 문제 Punctured Plane 이 계산하라는 것이다. 반례 '실수 위에서는 (1)이 성립하지 않는다'의 함수 1/(x²+1) 은 정리 뒤의 문장 (431–434)에 있다. 예 '직선에서 두 점을 뺀 열린집합'과 반례 '직선에서 한 점을 빼면 정칙인 함수가 늘어난다'는 출처의 𝔸¹ 의 예 (373–383)와 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

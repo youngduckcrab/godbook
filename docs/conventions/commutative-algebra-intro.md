@@ -89,8 +89,8 @@
 
 ## 다루지 않은 것과 조심할 것
 
-- 강의에 없는 것: 내려가기 정리, 체 위의 유한생성 정역에서 ht P + kdim R/P = kdim R 과 극대 아이디얼의 높이, 정칙 국소환, 힐베르트 다항식, 완비화, 소 아이디얼 전체의 위상(Spec), 텐서곱으로 본 분수가군, 야콥슨 근기(비가환환 입문의 `jacobson-radical` 에 있다), 초월 기저, 일반 값매김환, 분수 아이디얼, 극소 조건만으로 환이 유한 길이라는 것.
-- **ht P + kdim R/P 는 kdim R 이하**라고만 쓴다(`height-of-a-prime-ideal` (4)(ii)). 등호는 기약 다항식의 fP(`dimension-of-a-hypersurface` (2)(i))처럼 증명한 경우에만 쓴다. "식 하나로 자르면 크룰 차원이 많아야 하나 준다"는 일반의 환에서 거짓이다: V 가 ℤ 의 2ℤ 에서의 분수환이고 x = 2X − 1 이면 V[X] 의 크룰 차원은 2 인데 V[X]/(x) ≅ ℚ 이다(`krull-principal-ideal-theorem` 의 예).
+- 강의에 없는 것: 내려가기 정리, 정칙 국소환, 힐베르트 다항식, 완비화, 소 아이디얼 전체의 위상(Spec. kⁿ 의 자리스키 위상은 대수기하 입문 `zariski-topology` 에 있다), 텐서곱으로 본 분수가군, 야콥슨 근기(비가환환 입문의 `jacobson-radical` 에 있다), 초월 기저, 일반 값매김환, 분수 아이디얼, 극소 조건만으로 환이 유한 길이라는 것.
+- **ht P + kdim R/P 는 kdim R 이하**라고만 쓴다(`height-of-a-prime-ideal` (4)(ii)). 등호는 기약 다항식의 fP(`dimension-of-a-hypersurface` (2)(i))처럼 증명한 경우에만 쓴다. **R 이 체 위의 유한생성 정역이면 등호이다**: 대수기하 입문 `height-and-dimension-in-affine-domains` (1)(극대 아이디얼의 높이는 (2)), 원소 하나 위의 극소 소 아이디얼은 `minimal-primes-over-an-element-of-an-affine-domain` (2). 정역이 아니면 `height-and-dimension-in-affine-domains` (4)를 본다. "식 하나로 자르면 크룰 차원이 많아야 하나 준다"는 일반의 환에서 거짓이다: V 가 ℤ 의 2ℤ 에서의 분수환이고 x = 2X − 1 이면 V[X] 의 크룰 차원은 2 인데 V[X]/(x) ≅ ℚ 이다(`krull-principal-ideal-theorem` 의 예).
 - 극대 아이디얼의 역상이 극대라는 것은 체 위의 유한생성 대수로 가는 준동형에서만이다(`zariski-lemma` (3)(4)).
 - rad J 가 **극대** 아이디얼의 교집합이라는 것은 체 위의 유한생성 대수에서만이고, **소** 아이디얼의 교집합이라는 것은 극대 조건을 갖는 모든 환에서이다.
 - "정수적 확대이면 유한 확대"라고 쓰지 않는다. 유한 확대이려면 유한 개의 정수적인 원소로 생성되어야 한다(`integral-element-over-a-ring` (3)(iii)).

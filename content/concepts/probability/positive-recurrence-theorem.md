@@ -11,17 +11,21 @@ requires: [stationary-distribution, excursion-measure, recurrent-and-transient-s
 proof: full
 sources:
   - ref: berglund-processus-aleatoires
-    loc: "2.4절 Distributions stationnaires, Théorème 2.4.3 (p.43–44), Définition 2.4.4, Exemple 2.4.5, Théorème 2.4.6 (p.44)"
+    loc: "2.4절 Distributions stationnaires, Théorème 2.4.3 (p.43–44), Définition 2.4.4, Exemple 2.4.5, Théorème 2.4.6 (p.44); 2.6절, Exercice 2.2 (p.47–48)"
     checked: original
-    note: "Théorème 2.4.3 이 (1)과 (2)의 식이고, 증명도 소풍의 측도와 그 유일성으로 한다. 출처의 1 ⇒ 3 은 되돌아오는 연쇄에 대한 Proposition 2.4.2 를 바로 쓰는데, 이 항목은 정상분포가 있으면 되돌아온다는 것을 먼저 증명한다. Exemple 2.4.5 는 격자 위의 걷기에 정상분포가 없다는 것을 유일성과 평행이동으로 보이고, (6)의 (i)은 정상측도의 합이 무한하다는 것으로 보인다."
+    note: "Théorème 2.4.3 이 (1)과 (2)의 식이고, 증명도 소풍의 측도와 그 유일성으로 한다. 출처의 1 ⇒ 3 은 되돌아오는 연쇄에 대한 Proposition 2.4.2 를 바로 쓰는데, 이 항목은 정상분포가 있으면 되돌아온다는 것을 먼저 증명한다. Exemple 2.4.5 는 격자 위의 걷기에 정상분포가 없다는 것을 유일성과 평행이동으로 보이고, (6)의 (i)은 정상측도의 합이 무한하다는 것으로 보인다. Théorème 2.4.6 은 d = 1, 2 인 대칭 걷기가 영으로 되돌아온다는 것이다. 예시 '성공의 이어짐의 정상분포'에서 올라갈 확률이 모두 같은 경우는 정상분포를 구하는 Exercice 2.2 의 연쇄이다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "4.4절 Stationary distributions and the limit theorem, Theorem 4.4.3, Example 4.4.4 (p.59)"
+    loc: "4.4절 Stationary distributions and the limit theorem, Theorem 4.4.3 (p.59), Example 4.4.4 (pp.59–60)"
     checked: original
-    note: "Theorem 4.4.3 은 (1)과 (2)의 진술을 증명 없이 적는다. 출처의 non-null persistent 가 이 사이트의 '양으로 되돌아온다'이다. Example 4.4.4 는 (6)의 (ii)의 연쇄이다."
+    note: "Theorem 4.4.3 은 (1)과 (2)의 진술을 증명 없이 적는다. 출처의 non-null persistent 가 이 사이트의 '양으로 되돌아온다'이다. Example 4.4.4 는 (6)의 (ii)와 예시 '막힌 걷기의 문턱'의 연쇄이다. 출처는 p < q 이면 정상분포와 평균 귀환 시각을 구하고, p > q 이면 되돌아오지 않는다고 적으며, p = q 이면 영으로 되돌아온다고 적고 확인이 필요하다는 말을 덧붙인다."
   - ref: moshayedi-lectures-on-probability-theory
     loc: "5장 4절 Invariant measures, Corollary 4.11, Remark 4.12 (p.140)"
     checked: original
     note: "출처는 기약이고 되돌아오는 연쇄를 정상측도의 합이 유한한 경우와 무한한 경우로 나누어 앞의 것을 positive recurrent 라 하고, 앞의 경우에 E_x[H_x] = 1/µ(x) 임을 증명한다. (3)은 되돌아온다는 가정을 빼고 적은 것이다."
+  - ref: zitkovic-introduction-to-stochastic-processes
+    loc: "source/08-Stationary-Distributions.Rmd:317–359 (표준 분해와 정상분포), source/08-Stationary-Distributions.Rmd:393–408 (Kac's theorem)"
+    checked: original
+    note: "Kac's theorem 은 유한 기약 연쇄에 정상분포가 하나뿐이라는 것과 그 식이고, 출처는 증명을 생략한다고 적는다. (5)와 (2)에 해당한다. 앞의 자리에서는 유한 연쇄의 정상분포가 되돌아오지 않는 상태에서 0 이고 되돌아오는 류마다의 정상분포로 이루어진다는 것을 증명하며, (4)와 대응한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

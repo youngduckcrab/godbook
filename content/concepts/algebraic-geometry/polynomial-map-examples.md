@@ -11,9 +11,13 @@ requires: [function, injective-surjective-bijective, finite-set, field, ring-hom
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Morphisms of varieties 장: The hyperbola effect 절의 쌍곡선의 예 (tex/alg-geom/quasi-proj.tex:357–370), 장 끝의 문제 (tex/alg-geom/quasi-proj.tex:429–435)"
+    loc: "Morphisms of varieties 장: The hyperbola effect 절의 쌍곡선의 예 (tex/alg-geom/quasi-proj.tex:357–371), 장 끝의 문제 (tex/alg-geom/quasi-proj.tex:430–436)"
     checked: original
-    note: "장 끝의 문제는 복소수체 위에서 t 를 (t², t³) 으로 보내는 𝔸¹ → 𝕍(y² − x³) 이 다양체의 사상이지만 동형사상이 아님을 보이라고 한다. 이 항목의 (1)이 그 답을 담는다. (3)의 쌍곡선은 The hyperbola effect 절의 예와 같은 도형이고, 출처는 원점을 뺀 직선과의 동형을 말하는 데 쓴다. 증명은 이 강의의 앞 항목에서 새로 썼다."
+    note: "장 끝의 문제는 복소수체 위에서 t 를 (t², t³) 으로 보내는 𝔸¹ → 𝕍(y² − x³) 이 다양체의 사상이지만 동형사상이 아님을 보이라고 한다. 이 항목의 (1)이 그 답을 담는다. (3)의 쌍곡선은 The hyperbola effect 절의 예와 같은 도형이고, 출처는 원점을 뺀 직선과의 동형을 말하는 데 쓴다. 증명은 이 강의의 앞 항목들로 썼다."
+  - ref: borisov-adventures-algebraic-geometry
+    loc: "12절 각주 12.1 (p.53), 3절의 예의 목록의 Twisted cubic (p.13)"
+    checked: original
+    note: "출처의 바탕 체는 복소수체이다. 각주 12.1 은 t 를 (t², t³) 으로 보내는 사상이 단사이지만 복소다양체의 매장이 아니라고 적는다. (1)의 사상이다. p.13 은 사영공간의 비틀린 삼차곡선이 ℂP¹ 과 동형이라고 증명 없이 적고, (5)는 아핀 부분이 k¹ 과 동형임을 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -11,17 +11,21 @@ requires: [markov-chain-on-countable-states, communicating-classes, examples-of-
 proof: full
 sources:
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "4.4절 Stationary distributions and the limit theorem, Definition 4.4.1, Example 4.4.2 (p.58), Example 4.4.4 (p.59)"
+    loc: "4.4절 Stationary distributions and the limit theorem, Definition 4.4.1, Example 4.4.2 (p.58), Example 4.4.4 (pp.59–60); 4.5절, Definition 4.5.4, Theorem 4.5.5 (p.61); 4.2절, Example 4.2.10 (p.56)"
     checked: original
-    note: "출처는 π = πP 이고 합이 1 인 행벡터를 stationary 또는 invariant distribution 이라 하고, 거기서 출발하면 모든 시각의 분포가 π 라는 것을 셈한다. Example 4.4.2 는 '상태가 둘인 연쇄'의 셈이고, Example 4.4.4 는 (5)의 (ii)의 연쇄에서 π = πP 를 풀어 π(n) = (p/q)^n π(0) 을 얻는다. (5)의 (ii)는 같은 것을 상세 균형으로 얻는다."
+    note: "출처는 π = πP 이고 합이 1 인 행벡터를 stationary 또는 invariant distribution 이라 하고, 거기서 출발하면 모든 시각의 분포가 π 라는 것을 셈한다. Example 4.4.2 는 '상태가 둘인 연쇄'의 셈이고, Example 4.4.4 는 (5)의 (ii)의 연쇄에서 π = πP 를 풀어 π(n) = (p/q)^n π(0) 을 얻는다. (5)의 (ii)는 같은 것을 상세 균형으로 얻는다. Definition 4.5.4 가 상세 균형이고, Theorem 4.5.5 는 상세 균형을 이루는 분포가 정상분포라는 것으로 (3)의 (i)에 해당한다. 반례 '상세 균형을 이루지 않는 정상분포'의 연쇄는 Example 4.2.10 의 세 상태를 도는 연쇄와 같은 대상이다."
   - ref: moshayedi-lectures-on-probability-theory
     loc: "5장 4절 Invariant measures, Definition 4.1, 4.1 Interpretation, Example 4.2 (p.137), Definition 4.3, Proposition 4.4, Remark 4.5, Example 4.6 (p.138)"
     checked: original
-    note: "출처는 0 이 아니고 값이 유한한 측도로서 µQ = µ 인 것을 invariant measure 라 하고, µ(x)Q(x, y) = µ(y)Q(y, x) 이면 reversible 이라 한다. (2)의 등식은 4.1 Interpretation 의 E_µ[F ∘ Θ_1] = E_µ[F], (3)의 (i)은 Proposition 4.4, (4)의 (iii)은 Example 4.6 을 전도도가 있는 회로망으로 넓힌 것이다."
+    note: "출처는 0 이 아니고 값이 유한한 측도로서 µQ = µ 인 것을 invariant measure 라 하고, µ(x)Q(x, y) = µ(y)Q(y, x) 이면 reversible 이라 한다. (2)의 등식은 4.1 Interpretation 의 E_µ[F ∘ Θ_1] = E_µ[F], (3)의 (i)은 Proposition 4.4, (4)의 (iii)은 Example 4.6 을 전도도가 있는 회로망으로 넓힌 것이다. Example 4.2 는 격자 위의 걷기에서 셈측도가 정상측도라는 것이고, Remark 4.5 는 정상이지만 reversible 이 아닌 측도가 있다는 것을 말한다."
   - ref: berglund-processus-aleatoires
     loc: "2.4절 Distributions stationnaires, Définition 2.4.1 (p.42), Exemple 2.4.5 (p.44)"
     checked: original
     note: "출처는 distribution stationnaire 와 mesure invariante 를 이 항목과 같이 나눈다. Exemple 2.4.5 는 격자 위의 걷기에서 모든 점에 같은 값을 주는 측도가 정상측도라는 것을 적는다."
+  - ref: zitkovic-introduction-to-stochastic-processes
+    loc: "source/08-Stationary-Distributions.Rmd:113–151 (정상분포), source/08-Stationary-Distributions.Rmd:290–309 (정상분포가 여럿이거나 없는 예)"
+    checked: original
+    note: "출처는 정상분포에서 출발하면 모든 시각의 분포가 같다는 것과 π = πP 가 같은 조건임을 다룬다. 반례 '정상분포가 여럿인 연쇄'는 둘째 자리의 P = I 인 예와, '정상측도가 없는 연쇄'는 이어지는 Deterministically Monotone Markov chain 의 예와 같은 연쇄이다. 출처는 뒤의 연쇄에 정상분포가 없다는 것을 상태를 1 부터 세어 보인다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

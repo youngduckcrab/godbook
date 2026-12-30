@@ -11,15 +11,15 @@ requires: [stationary-distribution, markov-chain-on-countable-states, strong-mar
 proof: full
 sources:
   - ref: berglund-processus-aleatoires
-    loc: "2.4절 Distributions stationnaires, 식 (2.4.2), Proposition 2.4.2 (p.42–43)"
+    loc: "2.4절 Distributions stationnaires, 식 (2.4.2), Proposition 2.4.2 (p.42–43); 2.6절, Exercice 2.2 (p.47–48)"
     checked: original
-    note: "출처는 기약이고 되돌아오는 연쇄에서 γ^(k)_i = E^k(Σ_{n=1}^{τ_k} 1{X_n = i}) 를 두고, k 에서 1 이고 정상측도이며 값이 0 과 ∞ 사이이고 k 에서 1 인 정상측도로는 하나뿐이라는 네 가지를 증명한다. 합을 n = 1 부터 τ_k 까지 잡지만 되돌아오는 경우에 이 항목의 γ_k 와 같다. (3)의 부등식은 출처의 (2.4.8)에 해당한다. 이 항목은 기약이나 되돌아온다는 가정이 필요한 곳을 나누어 적고 (3)과 (4)를 λp ≤ λ 인 함수까지 넓힌다."
+    note: "출처는 기약이고 되돌아오는 연쇄에서 γ^(k)_i = E^k(Σ_{n=1}^{τ_k} 1{X_n = i}) 를 두고, k 에서 1 이고 정상측도이며 값이 0 과 ∞ 사이이고 k 에서 1 인 정상측도로는 하나뿐이라는 네 가지를 증명한다. 합을 n = 1 부터 τ_k 까지 잡지만 되돌아오는 경우에 이 항목의 γ_k 와 같다. (3)의 부등식은 출처의 (2.4.8)에 해당한다. 이 항목은 기약이나 되돌아온다는 가정이 필요한 곳을 나누어 적고 (3)과 (4)를 λp ≤ λ 인 함수까지 넓힌다. 예시 '성공의 이어짐'에서 올라갈 확률이 모두 같은 경우는 Exercice 2.2 의 연쇄이다."
   - ref: moshayedi-lectures-on-probability-theory
     loc: "5장 4절 Invariant measures, Theorem 4.8 (p.138–139), Theorem 4.10 (p.139)"
     checked: original
     note: "출처의 Theorem 4.8 은 되돌아오는 x 에서 한 바퀴 동안의 방문 횟수의 평균이 정상측도이고 x 와 같은 류에서만 양수라는 것, Theorem 4.10 은 기약이고 되돌아오는 연쇄의 정상측도가 상수배를 빼고 하나라는 것이다. (2), (1)의 (ii), (4)에 해당한다."
   - ref: zitkovic-introduction-to-stochastic-processes
-    loc: "source/08-Stationary-Distributions.Rmd:392–408 (Stationary distributions for finite irreducible chains and Kac's lemma)"
+    loc: "source/08-Stationary-Distributions.Rmd:393–408 (Stationary distributions for finite irreducible chains and Kac's lemma)"
     checked: original
     note: "출처는 유한 기약 연쇄에서 정상분포를 두 번의 방문 사이에 j 를 찾는 횟수의 평균 ν_ij 와 돌아오는 시간의 평균 m_i 의 비로 적고 증명은 생략한다. ν_ij 가 이 항목의 γ_i(j)이다."
 status: reviewed

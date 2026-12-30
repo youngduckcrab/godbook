@@ -11,9 +11,9 @@ requires: [function, integral-domain, algebraically-closed-field, polynomial-rin
 proof: full
 sources:
   - ref: chen-napkin
-    loc: "Morphisms of varieties 장: 장 끝의 두 문제 (tex/alg-geom/quasi-proj.tex:438–445, 463–479)"
+    loc: "Morphisms of varieties 장: 장 끝의 두 문제 (tex/alg-geom/quasi-proj.tex:438–445, 463–497), 원점을 뺀 직선의 예 (tex/alg-geom/quasi-proj.tex:357–369)"
     checked: original
-    note: "438–445 의 문제는 사영 다양체가 아핀 다양체와 동형인 열린 근방을 갖는다는 것을 표준 좌표조각으로 보이라고 한다. (2)는 이것을 준사영 다양체에서 위상의 기저와 유한 덮개로 적은 것이다. 463–479 의 문제는 복소평면에서 원점을 뺀 것이 어느 아핀 다양체와도 동형이 아님을 보이라고 한다. (4)는 이것을 대수적으로 닫힌 체와 n ≥ 2 인 모든 n 으로 옮긴 것이다."
+    note: "438–445 의 문제는 사영 다양체가 아핀 다양체와 동형인 열린 근방을 갖는다는 것을 표준 좌표조각으로 보이라고 한다. (2)는 이것을 준사영 다양체에서 위상의 기저와 유한 덮개로 적은 것이다. 463–497 의 문제와 풀이는 복소평면에서 원점을 뺀 것이 어느 아핀 다양체와도 동형이 아님을 보이라고 한다. (4)는 이것을 대수적으로 닫힌 체와 n ≥ 2 인 모든 n 으로 옮긴 것이다. '원점을 뺀 직선'의 아핀이라는 사실은 357–369 의 예에 있다."
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
     loc: "1.2절, Remark 1.14 의 끝 문장 (p.5)"
     checked: original

@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 상태로 돌아올 확률의 등식 (2.3.3)을 갱신 방정식이라 부른다. 이 항목은 거꾸로 등식 u_n = Σ f(k) u_{n−k} 에서 시작해 그것을 첫 귀환 등식으로 갖는 연쇄를 만들고, Théorème 2.5.1 에 해당하는 수렴 정리를 쓴다. 증명은 이 항목에서 쓴 것이다."
   - ref: grinstead-snell-introduction-to-probability
-    loc: "12.1절 Random Walks in Euclidean Space, Theorem 12.2 (p.473)"
+    loc: "12.1절 Random Walks in Euclidean Space, Theorem 12.2 (p.473); 11.3절의 연습문제 17 (p.444)"
     checked: original
-    note: "출처는 정수 위의 걷기에서 같은 꼴의 등식 u_{2n} = f_0 u_{2n} + … + f_{2n} u_0 를 처음 돌아온 시각으로 나누어 얻는다. (1)에서 첫 간격으로 나누는 셈과 같은 발상이다."
+    note: "출처는 정수 위의 걷기에서 같은 꼴의 등식 u_{2n} = f_0 u_{2n} + … + f_{2n} u_0 를 처음 돌아온 시각으로 나누어 얻는다. (1)에서 첫 간격으로 나누는 셈과 같은 발상이다. 11.3절의 연습문제 17 은 주사위를 이어 던진 눈의 합이 7 로 나누어떨어지는 비율의 극한을 묻고, 예시 '주사위의 눈을 이어 더하기'와 소재가 같다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

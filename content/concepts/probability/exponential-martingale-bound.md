@@ -13,11 +13,15 @@ sources:
   - ref: lorig-applied-probability-and-stochastic-processes
     loc: "2장 연습문제 2.5 (p.34), 부록 A 의 풀이 (p.253–254)"
     checked: original
-    note: "걸음이 ±1 인 걷기의 위치를 지수로 하는 r 의 거듭제곱이 마팅게일인 r 를 찾는 연습문제이고, 풀이의 답은 r = 1 과 r = (1 − p)/p 이다. (2)의 증명에 쓰는 마팅게일이 이것이다. 걷기의 최댓값에 관한 진술은 이 연습문제에 없다."
+    note: "걸음이 ±1 인 걷기의 위치를 지수로 하는 r 의 거듭제곱이 마팅게일인 r 를 찾는 연습문제이고, 풀이의 답은 r = 1 과 r = (1 − p)/p 이다. (2)의 증명에 쓰는 마팅게일이 이것이다."
   - ref: moshayedi-lectures-on-probability-theory
     loc: "4장 4절, Corollary 4.4 (p.109)"
     checked: original
     note: "0 이상인 상방 마팅게일의 거의 확실한 수렴이다. (2)의 증명은 이 정리의 유계인 경우와 정숫값인 경우를 마팅게일 수렴 정리 항목에서 인용한다."
+  - ref: grinstead-snell-introduction-to-probability
+    loc: "10.1절, Example 10.7 Heads or Tails (p.372–374), 12.2절, Infinitely Rich Adversaries 와 드무아브르의 설명 (p.489–490), Exercise 9 (p.492)"
+    checked: original
+    note: "돈이 끝없이 많은 상대와 내기할 때 z 에서 시작해 파산할 확률이 q < p 이면 (q/p)^z 이고 그렇지 않으면 1 이라는 것이 12.2절에 있다. (2)는 여기서 p 와 q 의 자리를 바꾸어 위쪽으로 k 만큼 오를 확률로 읽은 것이다. 출처는 두 벽이 있는 경우의 공식에서 한 벽을 무한히 멀리 보내 얻는다. Exercise 9 는 가진 돈이 a 일 때의 값을 (q/p)^a 로 두면 공정한 내기가 된다는 것을 묻고, (2)의 증명에 쓰는 마팅게일이 이것이다. Example 10.7 은 (2)에서 k = 1 인 경우의 확률을 생성함수로 구한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

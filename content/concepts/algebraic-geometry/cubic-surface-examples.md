@@ -11,9 +11,9 @@ requires: [algebraically-closed-field, characteristic-of-a-ring, polynomial-ring
 proof: full
 sources:
   - ref: kollar-rational-and-nonrational-varieties
-    loc: "Exercise 13 의 풀이 (pp.55–56)"
+    loc: "Exercise 13 의 풀이 (p.55–56), Exercise 10 의 풀이의 끝 (p.53)"
     checked: original
-    note: "출처는 네 부정원의 세제곱에 계수를 붙여 더한 곡면의 식을 둘씩 묶어 일차식의 곱 둘의 합으로 쓰고 직선을 찾는다. (1)은 계수가 모두 1 인 경우이다. 이 항목은 표수를 밝히고, 적은 직선이 서로 다르다는 것과 이것이 전부라는 것을 스물일곱 직선의 정리로 확인한다."
+    note: "출처는 네 부정원의 세제곱에 계수를 붙여 더한 곡면의 식을 둘씩 묶어 일차식의 곱 둘의 합으로 쓰고 직선을 찾는다. (1)은 계수가 모두 1 인 경우이다. 이 항목은 표수를 밝히고, 적은 직선이 서로 다르다는 것과 이것이 전부라는 것을 스물일곱 직선의 정리로 확인한다. (3)의 곡면은 p.53 의 X₀ⁿ − X₁X₂⋯X_n 에서 n = 3 인 것과 부호와 부정원의 이름만 다르다. 출처는 그 초곡면에서 점 [1 : 1 : ⋯ : 1] 을 지나는 원뿔곡선이 유한 개임을 독자에게 맡긴다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

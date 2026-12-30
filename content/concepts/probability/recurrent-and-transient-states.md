@@ -13,11 +13,11 @@ sources:
   - ref: lorig-applied-probability-and-stochastic-processes
     loc: "4.2절, Definition 4.2.1, 4.2.2 (p.53), Theorem 4.2.3 (p.54), Corollary 4.2.4, 4.2.5, Definition 4.2.6, 4.2.7 (p.55)"
     checked: original
-    note: "출처는 되돌아오는 상태를 persistent 또는 recurrent, 아닌 것을 transient 라 하고, 첫 도달 시각의 질량 함수 f_ij(n)과 p_n(i, j)의 생성함수 사이의 등식을 얻은 뒤 아벨의 정리로 s 를 1 로 보내 급수 판정을 증명한다. 그 등식의 계수를 견준 것이 (2)이고, 이 항목은 생성함수 대신 유한 합의 부등식과 0 이상인 항의 합으로 (3)과 (4)를 증명한다. (5)는 Corollary 4.2.5 이다. 평균 귀환 시각은 출처에서 기댓값 E[τ_j | X_0 = j] 이고 transient 이면 무한이라고 적는다. 이 항목은 꼬리의 확률의 합으로 정하고 (6)에서 그 뜻을 증명한다. null 과 positive 의 구별은 Definition 4.2.7 의 것이다."
+    note: "출처는 되돌아오는 상태를 persistent 또는 recurrent, 아닌 것을 transient 라 하고, 첫 도달 시각으로 나누어 p_n(i, j)를 f_ij(k)와 p_{n−k}(j, j)의 곱의 합으로 적고, 거기서 생성함수 사이의 등식을 얻은 뒤 아벨의 정리로 s 를 1 로 보내 급수 판정을 증명한다. 증명의 첫 등식이 (2)이고, 이 항목은 생성함수 대신 유한 합의 부등식과 0 이상인 항의 합으로 (3)과 (4)를 증명한다. (5)는 Corollary 4.2.5 이다. 평균 귀환 시각은 출처에서 기댓값 E[τ_j | X_0 = j] 이고 transient 이면 무한이라고 적는다. 이 항목은 꼬리의 확률의 합으로 정하고 (6)에서 그 뜻을 증명한다. null 과 positive 의 구별은 Definition 4.2.7 의 것이다. 예시 '성공의 이어짐'에서 올라갈 확률이 모두 같은 경우는 Example 4.1.7 (p.53)의 연쇄이다."
   - ref: berglund-processus-aleatoires
-    loc: "2.3절, Définition 2.3.1 (p.37), Proposition 2.3.2 (p.38), Théorème 2.3.3 (p.38–39)"
+    loc: "2.3절, Définition 2.3.1 (p.37), Proposition 2.3.2 (p.38), Théorème 2.3.3 (p.38–39), Corollaire 2.3.4 (p.39–40); 2.4절, Définition 2.4.4 (p.44); 2.6절, Exercice 2.2 (p.47–48)"
     checked: original
-    note: "Proposition 2.3.2 는 (2)의 등식이고 출처는 renouvellement(갱신) 방정식이라 부른다. Théorème 2.3.3 은 되돌아오는 것과 제자리에 있을 확률의 합이 무한한 것의 동치이다. 되돌아오면 무한하다는 쪽은 S = 1 + S 에서, 거꾸로는 멱급수에서 s 를 1 로 보내 얻는다. (3)의 앞부분은 출처와 같은 셈이고, 뒤쪽은 유한 합의 부등식으로 바꾸었다."
+    note: "Proposition 2.3.2 는 (2)의 등식이고 출처는 renouvellement(갱신) 방정식이라 부른다. Théorème 2.3.3 은 되돌아오는 것과 제자리에 있을 확률의 합이 무한한 것의 동치이다. 되돌아오면 무한하다는 쪽은 S = 1 + S 에서, 거꾸로는 멱급수에서 s 를 1 로 보내 얻는다. (3)의 앞부분은 출처와 같은 셈이고, 뒤쪽은 유한 합의 부등식으로 바꾸었다. 양으로, 영으로 되돌아오는 상태의 구별은 Définition 2.4.4 에 있다. 예시 '성공의 이어짐'에서 올라갈 확률이 모두 같은 경우는 0 으로 처음 돌아오는 시각의 분포와 0 이 양으로 되돌아온다는 것을 묻는 Exercice 2.2 의 연쇄이다. 반례 '(5)의 역'의 공정한 걷기는 Corollaire 2.3.4 에서 d = 1 인 경우와 같은 대상이다."
   - ref: moshayedi-lectures-on-probability-theory
     loc: "5장 3절, Definition 3.2, Proposition 3.3 (p.133–134)"
     checked: original
@@ -26,6 +26,10 @@ sources:
     loc: "Markov_Models/Classifying_Markov_Chain_States.thy:389 (p_eq_sum_p_f), Markov_Models/Classifying_Markov_Chain_States.thy:595 (recurrent_iff_G_infinite)"
     checked: original
     note: "앞의 보조정리는 (2)의 등식을 처음 닿는 시각을 0 부터 세는 꼴로 적은 것이고, 뒤의 보조정리는 (4)이다."
+  - ref: zitkovic-introduction-to-stochastic-processes
+    loc: "source/06-Classification.Rmd:303–345 (Transience and recurrence), source/06-Classification.Rmd:443–446 (Recurrence Criterion)"
+    checked: original
+    note: "출처는 첫 방문 시각으로 recurrent, positive recurrent, null recurrent, transient 를 정한다. Recurrence Criterion 이 (4)이고, 출처는 Return Theorem 과 횟수의 기댓값으로 증명한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

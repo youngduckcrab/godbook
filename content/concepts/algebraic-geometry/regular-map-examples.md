@@ -11,13 +11,21 @@ requires: [function, injective-surjective-bijective, field, algebraically-closed
 proof: full
 sources:
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
-    loc: "1.2절, Example 1.19 (p.6). 1.3절, Example 1.27 (p.8–9), Example 1.32 (p.12)"
+    loc: "1.2절, Example 1.27 (p.8–9), Example 1.28 (p.9), Example 1.31 (p.11), Example 1.32 (p.12)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. Example 1.27 은 만나지 않는 두 사영 부분공간 H, K 에 대하여 K 를 중심으로 하는 H 로의 사영을 정하고 정의되지 않는 점 전체가 K 라고 적는다. (2)는 K 가 한 점인 경우이고, n = 1 이면 정의역이 전체라는 것을 따로 적는다. Example 1.32 는 ℙⁿ 의 표준 크레모나 변환이 자기 자신의 역이라는 것과 정의되지 않는 점의 집합을 증명 없이 적는다. (4)는 n = 2 인 경우이다."
+    note: "출처의 바탕 체는 복소수체이다. Example 1.27 은 만나지 않는 두 사영 부분공간 H, K 에 대하여 K 를 중심으로 하는 H 로의 사영을 정하고 정의되지 않는 점 전체가 K 라고 적는다. (2)는 K 가 한 점인 경우이고, n = 1 이면 정의역이 전체라는 것을 따로 적는다. Example 1.28 은 n = 2 인 (2)이다. Example 1.32 는 ℙⁿ 의 표준 크레모나 변환이 자기 자신의 역이라는 것을 두 번 합성한 식에서 공통인수를 지워 보이고, 정의되지 않는 점의 집합은 증명 없이 적는다. (4)는 n = 2 인 경우이다. 출처는 이 변환이 좌표초평면을 좌표점으로 보낸다는 것도 적으며, '크레모나 변환이 직선을 점으로 보낸다'가 이것이다."
   - ref: chen-napkin
-    loc: "Morphisms of varieties 장: 점 하나를 뺀 직선과 쌍곡선의 예 (tex/alg-geom/quasi-proj.tex:357–369), t 를 (t², t³) 으로 보내는 사상에 관한 문제 (tex/alg-geom/quasi-proj.tex:430–436)"
+    loc: "Morphisms of varieties 장: 점 하나를 뺀 직선과 쌍곡선의 예 (tex/alg-geom/quasi-proj.tex:357–369), 점 셋을 뺀 직선의 예 (tex/alg-geom/quasi-proj.tex:394–397), t 를 (t², t³) 으로 보내는 사상에 관한 문제 (tex/alg-geom/quasi-proj.tex:430–436)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이다. 357–369 는 직선에서 점 하나를 뺀 것이 쌍곡선과 동형임을 보인다. (5)의 r = 1 인 경우이다. 430–436 의 문제는 t 를 (t², t³) 으로 보내는 𝔸¹ → 𝕍(y² − x³) 이 morphism 이지만 isomorphism 이 아님을 보이라고 한다. (6)은 이 곡선을 사영평면에 놓고 다룬다."
+    note: "출처의 바탕 체는 복소수체이다. 357–369 는 직선에서 점 하나를 뺀 것이 쌍곡선과 동형임을 보인다. (5)의 r = 1 인 경우이다. 430–436 의 문제는 t 를 (t², t³) 으로 보내는 𝔸¹ → 𝕍(y² − x³) 이 morphism 이지만 isomorphism 이 아님을 보이라고 한다. (6)은 이 곡선을 사영평면에 놓고 다룬다. 394–397 은 직선에서 점 셋을 뺀 것을 같은 방법으로 다루며, (5)의 r = 3 인 경우이다."
+  - ref: kollar-rational-and-nonrational-varieties
+    loc: "1.3 (p.4)"
+    checked: original
+    note: "출처는 유리점이 있는 매끄러운 이차 초곡면을 그 점에서 초평면으로 사영하면 쌍유리임을 보인다. (3)의 ρ 는 이차곡면 Q 를 점 [0 : 0 : 0 : 1] 에서 사영한 것이고, 이 항목은 역과 두 정의역을 식으로 적는다."
+  - ref: borisov-adventures-algebraic-geometry
+    loc: "7절, (7.2)와 그 뒤의 문장 (p.28), 15절 Exercise 2 (p.69)"
+    checked: original
+    note: "출처의 바탕 체는 복소수체이다. p.28 은 매끄러운 이차곡선이 모두 x₀x₂ − x₁² = 0 과 동형이고 ℂℙ¹ 로 매개화됨을 이차형식의 랭크로 설명한다. (1)은 표수에 조건을 두지 않는다. Exercise 2 는 (4)의 크레모나 변환의 그래프의 폐포를 다룬다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

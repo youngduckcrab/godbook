@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처의 i → j 는 어떤 n ≥ 1 에서 p_n(i, j) > 0 이라는 것이고, 이 항목은 앞의 강의의 약속대로 n ≥ 0 으로 둔다. 두 약속은 i = j 일 때에만 다르다. 출처는 Theorem 4.3.2 의 세 가지 가운데 되돌아오는지가 류의 성질이라는 첫째만 증명하고, 상태공간의 분해(Theorem 4.3.4)는 증명 없이 적는다. 그것이 (4)의 (i)과 (iii)이다. Lemma 4.3.5 는 상태가 유한 개이면 되돌아오는 상태가 있고 되돌아오는 상태는 모두 양으로 되돌아온다는 것이다. 앞부분의 증명은 (5)와 같다. 뒷부분을 출처는 증명하지 않은 Theorem 4.2.8 에 기대어 얻고, 이 항목은 유한한 에르고딕 연쇄에서 평균 귀환 시간이 실수라는 것으로 얻는다."
   - ref: zitkovic-introduction-to-stochastic-processes
-    loc: "source/06-Classification.Rmd:184–300 (Classes), source/06-Classification.Rmd:653–690 (Class properties), source/06-Classification.Rmd:721–821 (The Canonical Decomposition)"
+    loc: "source/06-Classification.Rmd:184–300 (Classes), source/06-Classification.Rmd:653–694 (Class properties), source/06-Classification.Rmd:721–821 (The Canonical Decomposition), source/06-Classification.Rmd:861–874 (Gambler's ruin)"
     checked: original
-    note: "출처는 류와 닫힌 집합을 정하고, 닫힌 것이 한 걸음의 전이확률로 판정된다는 것, 되돌아오는지가 류의 성질이라는 것, 되돌아오는 류는 닫혀 있다는 것, 상태가 유한 개이면 류가 되돌아오는 것과 닫힌 것이 같다는 것을 풀이가 있는 연습문제로 증명한다. (2)의 (i), (4), (5)에 해당한다."
+    note: "출처는 류와 닫힌 집합을 정하고, 닫힌 것이 한 걸음의 전이확률로 판정된다는 것, 되돌아오는지가 류의 성질이라는 것, 되돌아오는 류는 닫혀 있다는 것, 상태가 유한 개이면 류가 되돌아오는 것과 닫힌 것이 같다는 것을 풀이가 있는 연습문제로 증명한다. (2)의 (i), (4), (5)에 해당한다. 두 끝만 흡수 상태이고 나머지 상태가 닫히지 않은 한 류를 이루는 Gambler's ruin 은 예시 '흡수 연쇄'에 드는 연쇄이다."
   - ref: moshayedi-lectures-on-probability-theory
     loc: "5장 3절, Lemma 3.5 (p.134–135), Remark 3.6, Theorem 3.7, Definition 3.8 (p.135)"
     checked: original
-    note: "Lemma 3.5 는 되돌아오는 x 에서 y 로 갈 수 있으면 y 도 되돌아오고 y 에서 x 에 닿을 확률이 1 이라는 것이다. 출처는 x 를 떠나 y 에 닿은 뒤 x 로 돌아오지 않는 사건을 강한 마르코프 성질로 셈한다. (3)은 y 로 가는 경로 하나를 정해 정해진 시각의 마르코프 성질로 셈한다. 증명 가운데 'Q_{n1}(x, y) ≥ 0' 은 부등호가 > 이어야 뒤의 결론이 나온다. Theorem 3.7 은 되돌아오는 상태들이 갈 수 있는 관계로 나뉜다는 것이다."
+    note: "Lemma 3.5 는 되돌아오는 x 에서 y 로 갈 수 있으면 y 도 되돌아오고 y 에서 x 에 닿을 확률이 1 이라는 것이다. 출처는 x 를 떠나 y 에 닿은 뒤 x 로 돌아오지 않는 사건을 강한 마르코프 성질로 셈한다. (3)은 y 로 가는 경로 하나를 정해 정해진 시각의 마르코프 성질로 셈한다. 증명 가운데 'Q_{n1}(x, y) ≥ 0' 이라 적은 곳에서 뒤의 결론은 이 수가 양수라는 것을 쓴다. Theorem 3.7 은 되돌아오는 상태들이 갈 수 있는 관계로 나뉜다는 것이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

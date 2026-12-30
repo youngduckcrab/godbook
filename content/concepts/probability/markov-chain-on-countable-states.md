@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 상태가 가산 개인 이산 시각의 마르코프 과정을 마르코프 연쇄라 하고, 조건부 확률로 한 단계 전이행렬 p(i, j) 와 n 단계 전이행렬 p_n(i, j) 를 정한다. Theorem 4.1.4 는 채프먼–콜모고로프 등식, Lemma 4.1.5 는 시각 n 의 분포가 처음 분포와 전이행렬의 곱이라는 것이다. 이 항목은 p 를 먼저 두고 p_n 을 식으로 정한 다음 그것이 확률 P_i(X_n = j) 와 같다는 것을 증명한다. 조건이 되는 사건의 확률이 0 인 경우를 따로 다루지 않아도 되도록 조건부 확률 대신 곱의 꼴로 적는다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "5장 2절 The Canonical Markov chain, Theorem 2.3 (p.131), Remark 2.4, 2.5, 2.6 (p.131), Theorem 2.7 (p.131–132)"
+    loc: "5장 1절, Definition 1.1 (p.127), Proposition 1.4 (p.127–128), 2절 The Canonical Markov chain, Theorem 2.3 (p.131), Remark 2.4, 2.5, 2.6 (p.131), Theorem 2.7 (p.131–132)"
     checked: original
-    note: "Theorem 2.3 은 상태의 무한 열의 공간 위에 좌표의 열이 연쇄가 되는 확률측도가 하나 있다는 것이고, Remark 2.5 는 처음 상태로 나눈 합, Theorem 2.7 은 이동을 쓴 마르코프 성질이다. (4)의 (i)과 (iv)는 Theorem 2.7 에서 앞쪽 함수를 시각 m 까지로 정해지는 집합의 지시함수로 둔 것에 해당한다. 출처는 단조류 정리로 넓히고, 이 항목은 급수 표현으로 넓힌다. (7)은 Remark 2.6 에 해당한다."
+    note: "Proposition 1.4 는 경로의 확률이 처음 분포와 전이행렬의 값들의 곱이라는 것이 마르코프 연쇄와 같은 조건임을 보인다. 이 항목은 이 곱의 꼴로 연쇄의 확률을 정한다. Theorem 2.3 은 상태의 무한 열의 공간 위에 좌표의 열이 연쇄가 되는 확률측도가 하나 있다는 것이고, Remark 2.5 는 처음 상태로 나눈 합, Theorem 2.7 은 이동을 쓴 마르코프 성질이다. (4)의 (i)과 (iv)는 Theorem 2.7 에서 앞쪽 함수를 시각 m 까지로 정해지는 집합의 지시함수로 둔 것에 해당한다. 출처는 단조류 정리로 넓히고, 이 항목은 급수 표현으로 넓힌다. (7)은 Remark 2.6 에 해당한다."
+  - ref: zitkovic-introduction-to-stochastic-processes
+    loc: "source/05-Markov-chains.Rmd:6 (The Markov property), source/05-Markov-chains.Rmd:296 (Deterministic functions of Markov chains do not need to be Markov chains), source/05-Markov-chains.Rmd:417 (Chapman-Kolmogorov equations)"
+    checked: original
+    note: "경로의 확률을 처음 분포와 전이확률의 곱으로 적고(60–76행), 채프먼–콜모고로프 등식을 설명한다. 뒤의 것이 (2)이다. 296행의 소절은 걷기 X_n 을 3 으로 나눈 몫이 마르코프 연쇄가 아님을 보인다. 반례 '두 번의 결과를 더한 과정'은 다른 열의 함수가 마르코프 연쇄가 아니라는 같은 발상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

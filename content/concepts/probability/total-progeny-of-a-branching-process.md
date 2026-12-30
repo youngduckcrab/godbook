@@ -11,9 +11,9 @@ requires: [galton-watson-process, mean-and-variance-of-a-generation, extinction-
 proof: full
 sources:
   - ref: abraham-delmas-galton-watson-trees
-    loc: "3.3.5절, Lemma 3.22 (p.24)"
+    loc: "3.3.5절 (p.23–24), Lemma 3.22 (p.24)"
     checked: original
-    note: "출처는 (3)의 공식을 'Dwass formula' 라는 이름으로 적고 증명은 M. Dwass 의 논문으로 돌린다. 이 항목의 증명은 자손 수의 열과 돌림으로 여기서 썼다."
+    note: "출처는 (3)의 공식을 'Dwass formula' 라는 이름으로 적고 증명은 M. Dwass 의 논문으로 돌린다. 이 항목은 자손 수의 열과 돌림으로 증명한다."
   - ref: grinstead-snell-introduction-to-probability
     loc: "10.2절, Exercise 7 (p.393)"
     checked: original

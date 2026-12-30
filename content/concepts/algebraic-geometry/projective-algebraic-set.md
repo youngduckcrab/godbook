@@ -10,17 +10,21 @@ summary: 동차다항식의 공통 영점으로 나타나는 집합을 닫힌집
 requires: [family-of-sets, de-morgan-laws-sets, finite-set, field, integral-domain, ideal, ideal-generated-by-finitely-many-elements, product-of-ideals, maximal-and-prime-ideals, radical-of-an-ideal, polynomial-ring-in-several-variables, substitution-in-several-variables, properties-of-polynomial-rings-in-several-variables, polynomials-vanishing-everywhere-in-several-variables, total-degree-and-homogeneous-polynomials, maximal-condition-on-submodules, hilbert-basis-theorem-for-the-maximal-condition, algebraic-set, vanishing-ideal, basis-over-a-field, basis-extension-over-a-field, matrices-and-linear-maps-over-a-field, plane-algebraic-curve, topological-space, closed-set, interior-and-closure, dense-subset, subspace-topology, compact-space, continuous-map, continuity-criteria, homeomorphism, zariski-topology, irreducible-topological-space, irreducible-components-of-a-space, projective-space-over-a-field, homogeneous-ideal]
 sources:
   - ref: chen-napkin
-    loc: "Projective varieties 장: 영점의 정의와 projective variety 의 정의 (tex/alg-geom/proj-var.tex:136–160), Homogeneous ideals 절의 정의와 연습문제 (195–202), 교집합과 합집합에 관한 문장 (253–255), As ringed spaces 절의 위상의 정의 (265–273)"
+    loc: "Projective varieties 장: 영점의 정의와 projective variety 의 정의 (tex/alg-geom/proj-var.tex:134–160), 원뿔곡선을 세 좌표조각에서 보는 예 (162–182), Homogeneous ideals 절의 정의와 연습문제 (195–202), 교집합과 합집합에 관한 문장 (253–255), As ringed spaces 절의 위상의 정의 (265–273)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이고 좌표의 번호는 0 부터이다. 출처는 동차 아이디얼 I 에서 모든 f ∈ I 가 0 이라는 조건이 점마다 잘 정해진다는 것을 연습문제로 두고, 교집합과 합집합의 성질은 아핀일 때와 글자 그대로 같다고 적는다. (1)과 (2)가 그것을 아무 체 위에서 적고 증명한 것이다."
+    note: "출처의 바탕 체는 복소수체이고 좌표의 번호는 0 부터이다. 출처는 동차 아이디얼 I 에서 모든 f ∈ I 가 0 이라는 조건이 점마다 잘 정해진다는 것을 연습문제로 두고, 교집합과 합집합의 성질은 아핀일 때와 글자 그대로 같다고 적는다. (1)과 (2)가 그것을 아무 체 위에서 적고 증명한 것이다. 예 '쌍곡선과 포물선이 한 도형이 되는 곳'은 좌표조각마다 다른 곡선이 보인다는 점에서 출처의 원뿔곡선의 예와 같은 생각이다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "3절, 동차 아이디얼의 정의 뒤의 문장 (p.12)"
     checked: original
     note: "출처의 바탕 체는 복소수체이다. 출처는 V 위에서 0 인 다항식의 동차 아이디얼 I(V) 와 Z(J) 를 정하고, Z(J) 를 닫힌집합으로 하여 자리스키 위상을 정한다. 이 항목의 소멸 아이디얼은 동차 부분이 모두 0 이 되는 다항식의 집합으로 정하고, 무한체에서는 출처의 뜻과 같다는 것을 (3)의 (ii)에 적는다."
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
-    loc: "1절, Definition 1.1 (p.2), 그 뒤의 위상의 정의와 Remark 1.4, Notation 1.5 (p.3)"
+    loc: "1.1절, Definition 1.1 (p.2), 그 뒤의 위상의 정의와 Remark 1.4, Notation 1.5 (p.3)"
     checked: original
     note: "출처의 바탕 체는 복소수체이다. 출처는 소멸 아이디얼의 공통 영점과 같은 집합을 projective variety 라 하고, 이 말에 기약을 넣지 않는다고 적는다."
+  - ref: goel-patil-verma-nullstellensaetze
+    loc: "§4.2, projective algebraic set 의 정의 (p.28)"
+    checked: original
+    note: "출처는 아무 체 K 위에서 동차 아이디얼의 동차 원소가 모두 0 이 되는 점의 집합을 projective algebraic set 이라 하고, 유한 개의 동차다항식으로 적는다. 이 항목의 정의와 (1)의 (ii)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

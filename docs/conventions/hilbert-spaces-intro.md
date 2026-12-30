@@ -41,7 +41,7 @@
 | 볼테라 작용소 | $\mathsf{V}^{C}$, $\mathsf{V}$ | `integral-operator-examples`. a 에서 x 까지의 적분. 연속인 적분핵으로는 나오지 않는다((1)(ii)) |
 | 디리클레 문제 | $C_{\mathrm{Dir}}([a, b], \mathbb{K})$, $\mathsf{A}_q f = -f'' + qf$, $h_a$, $h_b$, $G_q$ | `green-function-of-a-dirichlet-problem`. q 는 실숫값 연속함수. **"𝖠_q 가 디리클레 조건에서 단사"일 때만 G_q 가 있다**. 편미분방정식 입문의 "디리클레 문제"(라플라스 방정식, 열방정식)와 다른 것이고, 그 강의의 그린 함수 𝔊(`green-function-of-a-disc`)는 lap 의 것이라 **부호 관례가 반대**이다(안에서 음수) |
 | 스투름–리우빌 | $E_\lambda$, $\lambda_n$, $e_n$, $v_\mu$ | `sturm-liouville-eigenfunction-expansion`. λ_n 은 순증가, e_n 은 ‖e_n‖ = 1, e_n′(a) > 0. 스펙트럼 정리의 λ_k(크기순으로 0 에 간다), 수열공간의 e_n 과 다르다 |
-| 그래프 | $\operatorname{Gr}(T)$ | `closed-graph-theorem`. 그래프 이론의 그래프와 다른 말이다 |
+| 그래프 | $\operatorname{Gr}(T)$ | `closed-graph-theorem`. 그래프 이론의 그래프와 다른 말이다. 대수기하 입문의 그라스만 다양체 Gr(r, n) 과 글자가 같다 |
 
 - 랜덤워크와 전기회로망의 𝖬_n, 𝖠(x), 𝖴_{2m} 과 매듭 이론 입문의 𝖬_D 는 여기의 𝖬_a, 𝖠_q, 𝖴_E 와 글자가 같고 다른 대상이다.
 - 항목 안에서만 쓰는 이름: 𝗉[α](`weakly-convergent-subsequence`), C_{2π}, L_N, Λ_N(`continuous-function-with-divergent-fourier-series`), m, M(`spectrum-of-a-self-adjoint-operator`. ⟨Tx, x⟩ 의 단위벡터에서의 하한과 상한), D = λi_H − K(`fredholm-alternative`), c = ‖T‖_op(`eigenvalue-of-a-compact-self-adjoint-operator`), h_a, h_b.

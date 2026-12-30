@@ -11,9 +11,9 @@ requires: [poisson-process, arrival-times-of-a-poisson-process, path-space-over-
 proof: full
 sources:
   - ref: berglund-processus-aleatoires
-    loc: "5.1절 Construction par la fonction de comptage, Définition 5.1.1 (p.76), Théorème 5.1.3과 그 증명 (pp.77–78)"
+    loc: "5.1절 Construction par la fonction de comptage, Définition 5.1.1 (p.76), Théorème 5.1.3과 그 증명 (pp.77–78); 5.3절의 1번 (p.80)"
     checked: original
-    note: "출처는 서로소인 구간의 독립, 길이에만 달린 분포, 유한한 기댓값, 양의 확률로 일어난다는 것, 두 번 이상 일어날 확률이 길이보다 빨리 작아진다는 것을 가정해 포아송분포를 얻는다. 이 항목은 기댓값에 관한 가정을 두지 않고, 비율을 한 단위 시간에 아무 일도 일어나지 않을 확률의 로그로 정한다. 증명은 출처와 같이 시간을 칸으로 나누지만, 이항분포의 극한을 계산하는 대신 이미 만든 포아송 과정에 같은 칸 나누기를 한 것과 견준다."
+    note: "출처는 서로소인 구간의 독립, 길이에만 달린 분포, 유한한 기댓값, 양의 확률로 일어난다는 것, 두 번 이상 일어날 확률이 길이보다 빨리 작아진다는 것을 가정해 포아송분포를 얻는다. 이 항목은 기댓값에 관한 가정을 두지 않고, 비율을 한 단위 시간에 아무 일도 일어나지 않을 확률의 로그로 정한다. 증명은 출처와 같이 시간을 칸으로 나누지만, 이항분포의 극한을 계산하는 대신 이미 만든 포아송 과정에 같은 칸 나누기를 한 것과 견준다. 5.3절의 1번은 비율이 시간에 따라 변하는 포아송 과정이고, 반례 '(b)가 빠지면'의 과정이 그 한 예이다."
   - ref: lorig-applied-probability-and-stochastic-processes
     loc: "5.1절 The Poisson process, Definition 5.1.2 (pp.65–66), Theorem 5.1.3과 그 증명 (p.66); 5.4절 Exercise 5.4, 5.5 (p.81)"
     checked: original

@@ -11,13 +11,13 @@ requires: [expectation-on-a-path-space, events-with-determined-probability, path
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "2장 1절의 단조 수렴·파투·지배 수렴 (p.26–27), 부록 B, Theorem 1.8 (p.163), Theorem 1.16 (p.166), Theorem 3.1 (p.169)"
+    loc: "2장 1절의 단조 수렴·파투·지배 수렴 (p.26–27), 부록 B, Theorem 1.8 (p.163), Theorem 1.16 (p.166), Theorem 3.1 (p.169–170)"
     checked: original
     note: "출처는 확률공간의 확률변수열에 대하여 단조 수렴, 파투의 보조정리, 지배 수렴을 적고, 측도공간의 적분에 대한 증명을 부록 B 에 둔다. 지배 수렴은 파투의 보조정리를 2g − |f − f_n| 에 써서 증명한다. 이 항목은 지배 수렴을 뒤의 흔들림의 상한 W_n 에 단조 수렴을 써서 얻고, 파투의 부등식은 뒤의 하한에 단조 수렴을 써서 얻는다. 단조 수렴에서는 𝔼(Y_n) 이 위로 유계라고 가정한다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "6장, Theorem 6.3.5 (p.89), Theorem 6.8.6 (p.99)"
+    loc: "2.4절 Example 2.4.7 (p.33), 6.1절 Example 6.1.1 (p.83–84), 6.3절 Theorem 6.3.1, Theorem 6.3.5 (p.89), 6.8절 Example 6.8.1 (p.97–98), Theorem 6.8.6 (p.99)"
     checked: original
-    note: "Theorem 6.3.5 는 지배 수렴 정리이고 출처는 증명을 싣지 않는다. Theorem 6.8.6 은 확률수렴하는 유계인 확률변수열이 평균에서 수렴한다는 것이다. (5)의 (ii)는 확률수렴 대신 거의 확실한 수렴을 가정한 것이다."
+    note: "Theorem 6.3.5 는 지배 수렴 정리이고 출처는 증명을 싣지 않는다. Theorem 6.8.6 은 확률수렴하는 유계인 확률변수열이 평균에서 수렴한다는 것이다. (5)의 (ii)는 확률수렴 대신 거의 확실한 수렴을 가정한 것이다. Theorem 6.3.1 에는 거의 확실한 수렴에서 확률수렴이 나온다는 것이 있고, (2)의 확률수렴이 이것에 해당한다. 반례 '두 배씩 거는 내기'는 Example 6.1.1 의 가진 돈을 모두 거는 내기에서 p = 1/2 인 경우, 그리고 Example 2.4.7 의 마팅게일과 같은 대상이다. Example 6.8.1 은 구간 [0, 1/n] 위에서 n 인 함수로 평균과 극한이 바뀌지 않는 것을 보이는 같은 발상의 예이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

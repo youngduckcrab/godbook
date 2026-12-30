@@ -10,9 +10,13 @@ summary: "경로 공간에서 유한한 시각만으로는 정해지지 않는 �
 requires: [path-space-over-countable-times, expectation-on-a-path-space, integral-on-a-set-algebra, null-sets-for-a-set-algebra, simple-functions-on-a-set-algebra, indicator-function, sequence-of-sets, operations-on-countable-sets, geometric-series, well-ordering-principle, limits-preserve-inequalities]
 sources:
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "1장, 끝없이 던진 동전의 예와 Definition 1.3.3 (p.5–6)"
+    loc: "1.3.2절 Infinite sequence of coin tosses 와 Definition 1.3.3 (p.4–6), 6.4절 Theorem 6.4.2 (p.89–90), 6.5절 Definition 6.5.1 (p.90), 6.6절 Lemma 6.6.1 (p.91–92)"
     checked: original
-    note: "출처는 끝없이 던진 동전의 공간에서 유한 번의 결과로 정해지지 않는 집합의 확률을 σ-대수로 넓힌 확률측도로 정하고, 확률이 1 인 사건이 거의 확실히 일어난다고 한다(Definition 1.3.3). 이 항목은 σ-대수로 넓히지 않고, 지시함수가 적분가능한 집합에만 그 적분을 확률로 준다. (1)의 (ii)가 두 말의 관계이다. 반례 '가산이 아닌 합집합'은 출처가 p.6 에서 던진 결과 하나하나의 확률 0 을 더해 가산이 아닌 가법성이 깨지는 것을 보이는 것과 같은 발상이다."
+    note: "출처는 끝없이 던진 동전의 공간에서 유한 번의 결과로 정해지지 않는 집합의 확률을 σ-대수로 넓힌 확률측도로 정하고, 확률이 1 인 사건이 거의 확실히 일어난다고 한다(Definition 1.3.3). 이 항목은 σ-대수로 넓히지 않고, 지시함수가 적분가능한 집합에만 그 적분을 확률로 준다. (1)의 (ii)가 두 말의 관계이다. 반례 '가산이 아닌 합집합'은 출처가 p.6 에서 던진 결과 하나하나의 확률 0 을 더해 가산이 아닌 가법성이 깨지는 것을 보이는 것과 같은 발상이다. Theorem 6.4.2 는 확률의 연속성이고 (3)의 (ii)에 해당한다. Lemma 6.6.1 은 보렐–칸텔리 보조정리이다. 앞부분 (6.9)가 (4)의 (iii)에 해당하고, 뒷부분 (6.10)은 서로 독립인 사건들의 확률의 합이 무한하면 끝없이 많이 일어날 확률이 1 이라는 것이다. 예시 '끝없이 여러 번 나오는 앞면'과 반례 '확률의 합이 무한한 사건열'은 (6.10)이 말하는 경우이고, 이 항목은 확률을 바로 셈한다."
+  - ref: moshayedi-lectures-on-probability-theory
+    loc: "2장 5.3절, Lemma 5.24 (p.45–46)"
+    checked: original
+    note: "보렐–칸텔리 보조정리이다. 확률의 합이 유한한 경우가 (4)의 (iii)에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

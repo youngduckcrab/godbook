@@ -11,9 +11,9 @@ requires: [poisson-process, arrival-times-of-a-poisson-process, path-space-over-
 proof: full
 sources:
   - ref: berglund-processus-aleatoires
-    loc: "5.4절 Exercices, Exercice 5.1–5.4 (pp.81–82)"
+    loc: "5.4절 Exercices, Exercice 5.1–5.4 (p.81)"
     checked: original
-    note: "횟수를 알 때 도착이 어디에 놓이는지를 묻는 물음들이 들어 있다. 예시 '한 시간에 세 명이 왔을 때'와 '두 명일 때 첫 손님의 시각'은 두 명이 왔을 때 처음 이십 분에 둘 다, 또는 하나라도 왔을 확률을 묻는 Exercice 5.1 과 같은 발상이다. 이 항목은 여러 구간의 도착 수와 도착 시각 모두의 조건부 확률을 일반의 꼴로 구한다. 조건부 확률은 이 사이트의 틀에서 확률이 정해지는 사건의 확률의 비로 정한다."
+    note: "횟수를 알 때 도착이 어디에 놓이는지를 묻는 물음들이 들어 있다. 예시 '한 시간에 세 명이 왔을 때'와 '두 명일 때 첫 손님의 시각'은 두 명이 왔을 때 처음 이십 분에 둘 다, 또는 하나라도 왔을 확률을 묻는 Exercice 5.1 과 같은 발상이다. Exercice 5.2 의 3번과 4번, 5.3 의 3번, 5.4 의 3번과 4번도 횟수를 알 때의 조건부 확률을 묻는다. 이 항목은 여러 구간의 도착 수와 도착 시각 모두의 조건부 확률을 일반의 꼴로 구한다. 조건부 확률은 이 사이트의 틀에서 확률이 정해지는 사건의 확률의 비로 정한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

@@ -19,13 +19,13 @@ sources:
     checked: original
     note: "형식 증명의 원본이다. 앞의 것은 주기 1 인 닫힌 류의 정상분포와 n단계 전이확률의 차의 합이 0 으로 간다는 것, 뒤의 것은 상태마다의 수렴이다. (1)에 해당한다. 형식 증명을 옮기지 않았다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "4.2절, Theorem 4.2.8 (p.55–56)"
+    loc: "4.2절, Theorem 4.2.8 (p.55–56); 4.4절, Example 4.4.4 (pp.59–60)"
     checked: original
-    note: "출처는 되돌아오는 상태 j 가 null 인 것은 정확히 p_n(j, j) → 0 일 때이고 이때 모든 i 에서 p_n(i, j) → 0 이라는 것을 적고 증명하지 않는다. (2)와 (5)의 (i)이 이 내용을 담는다. 이 항목의 증명은 마지막으로 j 에 있던 시각으로 나누는 것과 (1)의 결합을 함께 쓴다."
+    note: "출처는 되돌아오는 상태 j 가 null 인 것은 정확히 p_n(j, j) → 0 일 때이고 이때 모든 i 에서 p_n(i, j) → 0 이라는 것을 적고 증명하지 않는다. (2)와 (5)의 (i)이 이 내용을 담는다. 이 항목의 증명은 마지막으로 j 에 있던 시각으로 나누는 것과 (1)의 결합을 함께 쓴다. 예시 '막힌 걷기'의 연쇄와 정상분포는 Example 4.4.4 의 것이다."
   - ref: zitkovic-introduction-to-stochastic-processes
-    loc: "source/08-Stationary-Distributions.Rmd:644–740 (Limiting distributions)"
+    loc: "source/08-Stationary-Distributions.Rmd:644–755 (Limiting distributions)"
     checked: original
-    note: "출처는 유한 연쇄에서 극한 분포가 있으면 정상분포라는 것을 보이고, 두 상태를 번갈아 가는 연쇄로 주기 때문에 극한이 없는 경우를 보인 뒤 수렴 정리를 증명 없이 적는다. '번갈아 가는 두 상태'가 그 예이다."
+    note: "출처는 유한 연쇄에서 극한 분포가 있으면 정상분포라는 것을 보이고, 두 상태를 번갈아 가는 연쇄로 주기 때문에 극한이 없는 경우를 보인 뒤 수렴 정리를 증명 없이 적는다. '번갈아 가는 두 상태'가 그 예이다. 반례 '극한이 출발점에 따라 달라지는 연쇄'는 움직이지 않는 두 상태로 극한이 출발점에 달리는 것을 보인 출처의 둘째 예와 같은 발상이고, 예시 '상태가 둘인 연쇄의 수렴'은 정리 뒤의 두 상태 연쇄의 예와 같은 대상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

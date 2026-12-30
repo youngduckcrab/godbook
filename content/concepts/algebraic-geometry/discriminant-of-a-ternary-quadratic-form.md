@@ -11,9 +11,9 @@ requires: [field, ring, integral-domain, ring-basic-properties, laws-of-exponent
 proof: full
 sources:
   - ref: voight-quaternion-rings-arbitrary-base
-    loc: "3절, (3.2) (p.9)"
+    loc: "1절, (1.12) (p.6). 3절, (3.2) (p.9)"
     checked: original
-    note: "출처는 가환환 위의 이차형식 ax² + by² + cz² + uyz + vxz + wxy 의 판별식을 (3.2)의 식으로 정하고 'half-discriminant' 라고도 부른다. a = A, b = C, c = G, u = E, v = D, w = B 로 두면 이 항목의 Δ(q) 이다. 이 항목은 출처에서 이 정의만 가져왔고, (1)–(5)의 증명은 이 항목이 쓴 것이다."
+    note: "출처는 가환환 위의 이차형식 ax² + by² + cz² + uyz + vxz + wxy 의 판별식을 (3.2)의 식으로 정하고 '(half-)discriminant' 라고 적는다. 이차형식은 (1.12)의 꼴이다. a = A, b = C, c = G, u = E, v = D, w = B 로 두면 이 항목의 Δ(q) 이다. 이 항목은 출처에서 이 정의만 가져왔고, (1)–(5)는 직접 증명한다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30

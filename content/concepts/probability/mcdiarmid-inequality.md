@@ -11,9 +11,9 @@ requires: [function, discrete-probability-space, expectation, linearity-of-expec
 proof: full
 sources:
   - ref: afp-markov-chains-and-martingales
-    loc: "McDiarmid_Inequality.thy:732"
+    loc: "McDiarmid_Inequality.thy:270, McDiarmid_Inequality.thy:732"
     checked: original
-    note: "정리 mc_diarmid_inequality_classic 은 독립인 확률변수의 유한한 족과 하나의 좌표만 다른 두 점에서 값이 c_i 이하로 변하는 함수에 대한 한쪽 부등식이고, (1)의 첫 부등식과 상수가 같다. 이 항목은 이산 확률공간에서 적었으므로 함수의 가측성을 가정하지 않는다. 증명은 평균을 하나씩 다시 셈하는 마팅게일을 만들어 회프딩 부등식의 (2)에 넣는 것으로 이 사이트에서 적었다."
+    note: "732행의 보조정리 mc_diarmid_inequality_classic 은 독립인 확률변수의 유한한 족과 하나의 좌표만 다른 두 점에서 값이 c_i 이하로 변하는 함수에 대한 한쪽 부등식이고, (1)의 첫 부등식과 상수가 같다. 이 항목은 이산 확률공간에서 적었으므로 함수의 가측성을 가정하지 않는다. 270행의 보조정리 mc_diarmid_inequality_aux 의 증명은 뒤쪽 좌표를 적분해 없앤 함수들의 이웃한 차를 만들고, 차마다 회프딩 보조정리를 써서 지수의 평균을 어림한다. 이 항목도 평균을 하나씩 다시 셈하는 같은 발상을 쓰고, 그것을 마팅게일로 적어 회프딩 부등식의 (2)에 넣는다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

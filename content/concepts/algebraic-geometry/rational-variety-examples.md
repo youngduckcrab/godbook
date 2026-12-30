@@ -11,11 +11,11 @@ requires: [function, injective-surjective-bijective, field, algebraically-closed
 proof: full
 sources:
   - ref: kollar-rational-and-nonrational-varieties
-    loc: "1절 1.5 Singular cubics (p.5)"
+    loc: "1절 1.3 Quadrics (p.4), 1.5 Singular cubics (p.5)"
     checked: original
-    note: "출처는 특이점이 있는 기약 삼차 초곡면이 뿔이 아니면 유리 다양체임을, 특이점에서 나가는 직선이 초곡면과 한 점에서 더 만난다는 사영으로 보인다. (2)와 (3)의 (ii)는 평면에서 같은 직선들을 y/x 로 적은 것이다. 이차곡선에도 같은 식을 쓴다."
+    note: "출처는 특이점이 있는 기약 삼차 초곡면이 뿔이 아니면 유리 다양체임을, 특이점에서 나가는 직선이 초곡면과 한 점에서 더 만난다는 사영으로 보인다. (2)와 (3)의 (ii)는 평면에서 같은 직선들을 y/x 로 적은 것이다. 1.3 은 매끄러운 이차 초곡면을 그 위의 한 점에서 사영하여 유리 다양체임을 보인다. (3)의 (i)이 평면에서 같은 사영을 쓴다."
   - ref: alecci-graffeo-stokes-classical-algebraic-geometry
-    loc: "1.3절 Example 1.32 (p.12)"
+    loc: "1.2절 Example 1.32 (p.12)"
     checked: original
     note: "출처는 사영공간의 표준 크레모나 변환을 다룬다. (5)는 이것을 마지막 사영좌표가 1 인 점에서 적은 것이다."
 status: reviewed

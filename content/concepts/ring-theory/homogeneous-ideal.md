@@ -10,9 +10,9 @@ summary: 다항식을 원소로 가지면 그 동차 부분도 모두 원소로 
 requires: [set, finite-set, function, strong-induction, field, integral-domain, ideal, ideal-generated-by-finitely-many-elements, quotient-ring, maximal-and-prime-ideals, product-of-ideals, radical-of-an-ideal, exponent-vectors, polynomial-ring-in-several-variables, properties-of-polynomial-rings-in-several-variables, substitution-in-several-variables, total-degree-and-homogeneous-polynomials, polynomials-vanishing-everywhere-in-several-variables, maximal-condition-on-submodules, finitely-generated-algebra, minimal-prime-ideals, span-and-independence-over-a-field, basis-over-a-field, dimension-over-a-field, linear-maps-over-a-field, rank-nullity-over-a-field, binomial-coefficient, number-of-multisets, quotient-by-two-coprime-forms]
 sources:
   - ref: chen-napkin
-    loc: "Projective varieties 장, Graded rings 절, tex/alg-geom/proj-var.tex:48–84"
+    loc: "Projective varieties 장, Graded rings 절, tex/alg-geom/proj-var.tex:24–27, 48–84"
     checked: original
-    note: "출처는 ℂ 위의 다항식환에서, 유한 개의 동차다항식이 생성하는 아이디얼을 동차 아이디얼이라 정하고, 아이디얼이 차수마다의 조각의 합이라는 정의도 쓰인다고 적는다. 이 항목은 아무 체 위에서 동차 부분에 닫혀 있다는 것으로 정하고 (2)에서 두 뜻이 같음을 보인다. (3)은 출처의 remark 이고, (6)은 등급환의 몫에 관한 보조정리를 다항식환에서 적은 것이다. 출처는 'we omit their proofs here' 라고 적고 증명을 싣지 않는다. 예 '차수마다 세어 보기'의 아이디얼은 출처의 예이다."
+    note: "출처는 ℂ 위의 다항식환에서, 유한 개의 동차다항식이 생성하는 아이디얼을 동차 아이디얼이라 정하고, 아이디얼이 차수마다의 조각의 합이라는 정의도 쓰인다고 적는다. 이 항목은 아무 체 위에서 동차 부분에 닫혀 있다는 것으로 정하고 (2)에서 두 뜻이 같음을 보인다. (3)은 출처의 remark 이고, (6)은 등급환의 몫에 관한 보조정리를 다항식환에서 적은 것이다. 출처는 'we omit their proofs here' 라고 적고 증명을 싣지 않는다. 예 '차수마다 세어 보기'의 아이디얼은 출처의 예이다. 24–27줄은 차수가 양수인 동차 원소가 생성하는 아이디얼을 irrelevant ideal 이라 부르고, 다항식환에서는 (5)의 S_+ 이다."
   - ref: borisov-adventures-algebraic-geometry
     loc: "3절의 끝부분, 동차 아이디얼의 정의와 상수항이 없는 다항식의 아이디얼 (p.12–13)"
     checked: original
@@ -20,7 +20,7 @@ sources:
   - ref: stacks-project-algebra
     loc: "절 Proj of a graded ring(태그 00JM), algebra.tex:13376–13387; Lemma 00JT, algebra.tex:13657–13674; Lemma 00JU, algebra.tex:13676–13690"
     checked: original
-    note: "출처는 일반의 등급환에서 다룬다. 13384–13387 은 동차 아이디얼이 소 아이디얼인지 동차 원소만으로 알아볼 수 있다는 것을 증명 없이 적은 것이고 (4)의 (i)이 그것이다. (4)의 (ii)와 (iii)은 두 보조정리를 다항식환에서 적은 것이다. (iii)에서 출처는 S/I 로 옮겨 첫째 주장을 쓰고, 이 항목은 옮기지 않고 바로 보인다."
+    note: "출처는 일반의 등급환에서 다룬다. 13384–13387 은 동차 아이디얼이 소 아이디얼인지 동차 원소만으로 알아볼 수 있다는 것을 증명 없이 적은 것이고 (4)의 (i)이 그것이다. (4)의 (ii)와 (iii)은 두 보조정리를 다항식환에서 적은 것이다. (iii)에서 출처는 S/I 로 옮겨 첫째 주장을 쓰고, 이 항목은 옮기지 않고 바로 보인다. 13376–13384 는 동차 아이디얼의 뜻을 서로 같은 조건으로 적고, (2)가 다항식환에서 그것에 해당한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

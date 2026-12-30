@@ -10,9 +10,9 @@ summary: 사영공간의 점집합에 그 점들의 직선을 모두 모은 원�
 requires: [finite-set, field, integral-domain, ideal, ideal-generated-by-finitely-many-elements, maximal-and-prime-ideals, quotient-ring, first-isomorphism-theorem-for-rings, finitely-generated-algebra, ring-of-fractions, polynomial-ring-in-several-variables, substitution-in-several-variables, polynomials-vanishing-everywhere-in-several-variables, total-degree-and-homogeneous-polynomials, algebraic-set, vanishing-ideal, dimension-over-a-field, span-and-independence-over-a-field, homeomorphism, continuity-criteria, irreducible-topological-space, irreducible-components-of-a-space, irreducible-algebraic-sets, coordinate-ring-of-an-algebraic-set, parametrization-of-a-conic, projective-space-over-a-field, homogeneous-ideal, projective-algebraic-set]
 sources:
   - ref: chen-napkin
-    loc: "Projective varieties 장: 원뿔곡선과 원뿔의 예 (tex/alg-geom/proj-var.tex:162–187), As ringed spaces 절의 homogeneous coordinate ring 의 정의와 그 뒤의 주의 (282–293)"
+    loc: "Projective varieties 장: 원뿔곡선과 원뿔의 예 (tex/alg-geom/proj-var.tex:162–187), As ringed spaces 절의 homogeneous coordinate ring 의 정의와 그 뒤의 주의 (282–293), D(g) 위의 정칙함수의 정리와 ℙ¹, ℙ² 의 예 (338–350, 383–411); Morphisms of varieties 장, 원뿔곡선과 ℂP¹ 의 동형 (tex/alg-geom/quasi-proj.tex:234–240)"
     checked: original
-    note: "출처의 바탕 체는 복소수체이고, 동차 좌표환은 ℂ[V] 로 적는다. 여기서는 아핀 좌표환 k[V] 와 구별하려고 S(X) 로 적는다. 출처의 주의는 동차 좌표환의 원소가 V 위의 함수가 아니라 원뿔 위의 함수라는 것이고, (2)의 (ii)가 그 말을 증명한 것이다."
+    note: "출처의 바탕 체는 복소수체이고, 동차 좌표환은 ℂ[V] 로 적는다. 여기서는 아핀 좌표환 k[V] 와 구별하려고 S(X) 로 적는다. 출처의 주의는 동차 좌표환의 원소가 V 위의 함수가 아니라 원뿔 위의 함수라는 것이고, (2)의 (ii)가 그 말을 증명한 것이다. 정칙함수의 정리는 D(g) 위의 정칙함수를 차수가 같은 동차식의 몫 f/gʳ 으로 적는다. (4)의 부분환이 g = x_i 일 때의 이 꼴이다. (5)의 사상은 출처가 xy = z² 으로 적은 원뿔곡선과 ℂP¹ 의 동형과 좌표의 차례만 다르다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

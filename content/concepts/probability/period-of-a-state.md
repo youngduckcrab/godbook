@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 d(i) = gcd{n : p_n(i, i) > 0} 으로 정하고 1 이면 aperiodic 이라 한다. Example 4.2.10 은 '한 방향으로 도는 세 상태'의 연쇄이다. Theorem 4.3.2 의 셋째 줄이 (2)인데 출처의 증명은 첫째 줄만 다룬다."
   - ref: zitkovic-introduction-to-stochastic-processes
-    loc: "source/06-Classification.Rmd:128–132 (주기의 정의), 698–717 (주기가 류의 성질이라는 연습문제와 풀이)"
+    loc: "source/06-Classification.Rmd:129–132 (주기의 정의), source/06-Classification.Rmd:696–719 (주기가 류의 성질이라는 연습문제와 풀이), source/06-Classification.Rmd:856–859 (걷기의 주기), source/06-Classification.Rmd:891–892 (Deterministically monotone Markov chain 의 주기)"
     checked: original
-    note: "출처는 돌아올 수 있는 시각의 집합을 return set R(i) 라 하고, 그것이 공집합이면 d(i) = 1 로 정한다. 이 항목은 그 경우에 주기를 정하지 않는다. (2)의 증명은 출처의 풀이와 같은 길이다."
+    note: "출처는 돌아올 수 있는 시각의 집합을 return set R(i) 라 하고, 그것이 공집합이면 d(i) = 1 로 정한다. 이 항목은 그 경우에 주기를 정하지 않는다. (2)의 증명은 출처의 풀이와 같은 길이다. 예시 '회로망 위의 걷기'에 나오는 정수 위의 걷기의 주기 2 는 셋째 자리에 있고, 반례 '주기가 정해지지 않는 상태'의 연쇄는 넷째 자리의 연쇄와 같은 대상이다."
   - ref: berglund-processus-aleatoires
-    loc: "2.5절 Convergence vers la distribution stationnaire, Théorème 2.5.1 의 증명의 둘째와 셋째 항 (p.45)"
+    loc: "2.3절, Définition 2.3.5, Remarque 2.3.6 (p.41); 2.5절 Convergence vers la distribution stationnaire, Théorème 2.5.1 의 증명의 둘째와 셋째 항 (p.45)"
     checked: original
-    note: "출처는 주기 1 인 상태에서 어떤 때부터 모든 시각에 돌아올 수 있다는 것을, 서로소인 두 시각이 있는 경우에 베주의 정리로 자세히 쓰고 나머지 경우는 쉽게 맞출 수 있다고 적는다. (1)은 원소들의 차 가운데 가장 작은 양수를 써서 두 경우를 나누지 않는다. (3)의 (iii)은 출처의 셋째 항이다."
+    note: "출처는 주기 1 인 상태에서 어떤 때부터 모든 시각에 돌아올 수 있다는 것을, 서로소인 두 시각이 있는 경우에 베주의 정리로 자세히 쓰고 나머지 경우는 쉽게 맞출 수 있다고 적는다. (1)은 원소들의 차 가운데 가장 작은 양수를 써서 두 경우를 나누지 않는다. (3)의 (iii)은 출처의 셋째 항이다. Définition 2.3.5 가 주기의 정의이고, 그 뒤에서 주기가 류마다 같다는 것을 증명 없이 적는다. Remarque 2.3.6 은 어떤 n 에서 n단계 전이확률이 모두 양수인 연쇄의 주기가 1 이라는 것이다."
   - ref: afp-markov-chains-and-martingales
     loc: "Classifying_Markov_Chain_States.thy:9 (eventually_mult_Gcd), 1737 (period_eq), 1821 (eventually_periodic)"
     checked: original

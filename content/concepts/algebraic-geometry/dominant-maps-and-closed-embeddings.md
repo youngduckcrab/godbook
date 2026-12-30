@@ -14,6 +14,10 @@ sources:
     loc: "1.1절 Remark 1.8 뒤의 문단 (p.4)"
     checked: original
     note: "출처는 복소수체 위에서 사상 φ : X → Y 의 상이 Y 에서 조밀할 때 φ 를 dominant 라 부른다. 이 항목의 '상이 조밀한 다항사상'은 이 말을 아핀인 경우에 쓴 것이다. 진술 (1)–(5)의 증명은 좌표환과 당김의 정의에서 직접 썼다."
+  - ref: chen-napkin
+    loc: "Morphisms of varieties 장 끝의 문제 (tex/alg-geom/quasi-proj.tex:430–436)"
+    checked: original
+    note: "출처는 복소수체 위에서 t 를 (t², t³) 으로 보내는 𝔸¹ → 𝕍(y² − x³) 이 동형사상이 아님을 보이라고 한다. 반례 '단사이고 상이 닫혀 있지만 닫힌 매장이 아닌 사상'이 같은 사상이다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-29

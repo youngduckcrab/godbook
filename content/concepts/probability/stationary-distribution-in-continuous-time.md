@@ -13,11 +13,11 @@ sources:
   - ref: berglund-processus-aleatoires
     loc: "6.3절, Définition 6.3.1, Théorème 6.3.2 (pp.89–90), Exemple 6.3.3, Exemple 6.3.4, Exemple 6.3.5, Théorème 6.3.6 (pp.90–91), Théorème 6.3.7 (p.91)"
     checked: original
-    note: "(1)은 Théorème 6.3.2 와 Exemple 6.3.3, (3)의 앞부분은 Théorème 6.3.7 과 대응한다. (5)의 점마다의 수렴은 Théorème 6.3.6 의 (6.3.11)이고, 출처는 이 정리를 'Nous admettrons ce résultat'라 하며 증명하지 않는다. 이 항목은 균등화한 연쇄의 수렴에서 전변동의 수렴을 증명한다. 같은 정리의 시간 평균 (6.3.12)는 적분으로 말하고, (6)은 같은 간격의 시각에서 센 비율로 말한다."
+    note: "(1)은 Théorème 6.3.2 와 Exemple 6.3.3, (3)의 앞부분은 Théorème 6.3.7 과 대응한다. (5)의 점마다의 수렴은 Théorème 6.3.6 의 (6.3.11)이고, 출처는 이 정리를 'Nous admettrons ce résultat'라 하며 증명하지 않는다. 이 항목은 균등화한 연쇄의 수렴에서 전변동의 수렴을 증명한다. 같은 정리의 시간 평균 (6.3.12)는 적분으로 말하고, (6)은 같은 간격의 시각에서 센 비율로 말한다. 예시 '전등의 정상분포'는 Exemple 6.3.5 와 같은 두 상태의 연쇄이다."
   - ref: lorig-applied-probability-and-stochastic-processes
     loc: "5.2절, Theorem 5.2.7 (p.73), Example 5.2.8 (pp.73–74), 식 (5.13) (p.74), 5.3절, Theorem 5.3.5 (p.77)"
     checked: original
-    note: "Theorem 5.2.7 은 상태가 유한할 때 (1)의 (i)과 (iii)이 같음을 행렬의 지수함수로 보인다. (5.13)은 모든 두 상태 사이의 전이확률이 어떤 시각에 양수일 때를 기약이라 한다."
+    note: "Theorem 5.2.7 은 상태가 유한할 때 (1)의 (i)과 (iii)이 같음을 행렬의 지수함수로 보인다. (5.13)은 모든 두 상태 사이의 전이확률이 어떤 시각에 양수일 때를 기약이라 한다. Theorem 5.3.5 는 상세 균형을 이루는 분포가 정상분포라는 것이고 (3)과 대응한다. 예시 '전등의 정상분포'는 Example 5.2.8 과 같은 두 상태의 연쇄이다."
 status: reviewed
 review_note: "2026-12-30 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-30
