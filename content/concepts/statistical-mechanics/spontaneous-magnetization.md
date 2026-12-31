@@ -10,9 +10,9 @@ summary: 플러스 경계 조건의 상자를 끝없이 키웠을 때 가운데 
 requires: [infinite-volume-spin-correlations, lattice-ising-model, ising-model-on-a-finite-graph, ising-chain-correlations, griffiths-second-inequality, hyperbolic-tangent-and-inverses, examples-of-networks, limit-of-sequence, limits-preserve-inequalities, upper-bound-and-supremum, one-sided-limit, derivative-and-monotonicity]
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.1.2 소절, 성질 (MAG)와 임계 역온도의 정의 (p.5), Exercise 1 (p.5)"
+    loc: "1.1.2 소절, 성질 (MAG)와 임계 역온도의 정의 (p.5), Exercise 1 (p.5); 1.3.1 소절, Corollary 1.7 (p.12); 1.3.2 소절, Corollary 1.9와 그 뒤의 정의 (p.14)"
     checked: original
-    note: "출처는 플러스 경계 조건의 극한에서 원점의 스핀의 기댓값을 자화로 두고 외부장을 두지 않는다. Exercise 1은 1차원에서 임계 역온도가 무한대임을 보이라는 문제이다. 이 항목은 외부장이 있는 경우의 두 자화를 함께 정하고, 1차원에서는 유한한 상자의 값을 식으로 구한다."
+    note: "출처는 플러스 경계 조건의 극한에서 원점의 스핀의 기댓값을 자화로 두고 외부장을 두지 않는다. 자화가 역온도에 대하여 줄지 않는다는 것은 유한 그래프에서 Corollary 1.7이다. Exercise 1은 1차원에서 임계 역온도가 무한대임을 보이라는 문제이다. 이 항목은 외부장이 있는 경우의 두 자화를 함께 정하고, 1차원에서는 유한한 상자의 값을 식으로 구한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

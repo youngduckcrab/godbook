@@ -10,9 +10,9 @@ summary: 격자의 유한한 영역에 이징 모형을 놓고, 바깥 스핀의
 requires: [examples-of-networks, graph, subgraph, ising-model-on-a-finite-graph, finite-gibbs-distribution, griffiths-first-inequality, griffiths-second-inequality, fkg-inequality, holley-inequality, ising-boundary-monotonicity, sum-over-a-finite-set, number-of-functions, finite-set, number-of-elements-is-unique, natural-logarithm, laws-of-exponential-function, hyperbolic-tangent-and-inverses, hyperbolic-cosine-and-sine, absolute-value]
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.1.1 소절, 식 (1.1)과 경계 조건의 정의 (p.3)"
+    loc: "1.1.1 소절, 식 (1.1)과 경계 조건의 정의 (p.3); 4.3절, Exercise 39 (p.49)"
     checked: original
-    note: "출처는 유한 그래프의 안쪽 경계에 놓인 스핀의 값을 고정하는 것으로 경계 조건을 정하고 외부장을 두지 않는다. 이 항목은 영역 바로 바깥의 스핀을 고정하고, 바깥 스핀에 값 0 을 허락해 자유 경계 조건을 같은 틀에 넣으며, 외부장을 더한다. 플러스와 마이너스 경계 조건에서는 영역을 한 겹 줄여 읽으면 같은 것이다."
+    note: "출처는 유한 그래프의 안쪽 경계에 놓인 스핀의 값을 고정하는 것으로 경계 조건을 정하고, 1.1.1 소절에서는 외부장을 두지 않는다. 외부장이 있는 해밀토니안은 Exercise 39에 나온다. 이 항목은 영역 바로 바깥의 스핀을 고정하고, 바깥 스핀에 값 0 을 허락해 자유 경계 조건을 같은 틀에 넣으며, 외부장을 더한다. 플러스와 마이너스 경계 조건에서는 영역을 한 겹 줄여 읽으면 같은 것이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

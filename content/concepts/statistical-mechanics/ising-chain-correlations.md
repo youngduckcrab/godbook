@@ -11,9 +11,9 @@ requires: [set, function, injective-surjective-bijective, order-properties-of-re
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.1.1 소절의 Exercise 1 (p.5)"
+    loc: "1.1.2 소절의 Exercise 1 (p.5)"
     checked: original
-    note: "출처의 연습문제는 정수 격자 위의 이징 모형에서 임계 역온도가 모두 무한대라는 것을 증명하라는 것이고 풀이는 싣지 않는다. (3)과 (4)가 그 내용을 유한한 줄의 식으로 적은 것이다. 이웃한 스핀의 곱으로 변수를 바꾸는 증명은 이 사이트에서 적었다."
+    note: "출처의 연습문제는 정수 격자 위의 이징 모형에서 임계 역온도가 모두 무한대라는 것을 증명하라는 것이고 풀이는 싣지 않는다. (3)과 (4)가 그 내용을 유한한 줄의 식으로 적은 것이다. 이 항목은 이웃한 스핀의 곱으로 변수를 바꾸어 증명한다."
   - ref: hohm-statistical-physics-notes
     loc: "3.3절의 식 (3.55)와 그 아래 문장 (p.24)"
     checked: original

@@ -11,9 +11,13 @@ requires: [set, function, finite-set, order-properties-of-reals, sum-over-a-fini
 proof: full
 sources:
   - ref: hohm-statistical-physics-notes
-    loc: "2.2절의 엔트로피 부분, 식 (2.24)–(2.25) (p.7), 부록 A.3 Shannon Entropy, 식 (A.31)–(A.34) (p.50)"
+    loc: "2.1절의 마지막 부분(열역학적 퍼텐셜), 식 (2.24)–(2.25) (p.7), 부록 A.3 Shannon Entropy, 식 (A.27)–(A.28) (p.49), 식 (A.31)–(A.34) (p.50)"
     checked: original
-    note: "출처의 2.2절은 볼츠만 분포의 엔트로피를 자유 에너지와 평균 에너지로 나타내고, 부록은 교차 엔트로피가 엔트로피 이상이며 등호는 두 분포가 같을 때뿐이라는 것을 적는다. 이 항목은 이 둘을 합쳐 모든 분포를 견주는 정리로 만들었다. (1)–(4)의 증명은 이 사이트에서 적었다. PDF의 쪽은 인쇄된 쪽보다 하나 크다."
+    note: "출처의 2.1절은 볼츠만 분포의 엔트로피를 자유 에너지와 평균 에너지로 나타내고, 부록은 교차 엔트로피가 엔트로피 이상이며 등호는 두 분포가 같을 때뿐이라는 것을 적는다. (1)의 상대 엔트로피가 이 둘의 차이다. '$\\beta = 0$이면 균등 분포의 엔트로피'의 부등식은 (A.27)–(A.28)이다. PDF의 쪽은 인쇄된 쪽보다 하나 크다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "1절, 식 (1.17)–(1.22) (pp.10–11); 7절, Proposition 7.7과 증명 (p.66); 10절, Proposition 10.3 (pp.96–97), Proposition 10.5와 증명 (p.97)"
+    checked: original
+    note: "(2)는 Proposition 10.3의 식 (10.30)이고, 출처는 그 증명을 Exercise 10.4로 남긴다. (4)의 앞 문장과, (3)에서 평균 에너지가 같은 분포를 견주는 경우는 Proposition 10.5이다. 출처도 에너지의 기댓값이 역온도에 대하여 순감소한다는 것과 두 극한에서 역온도를 찾고, 변분 원리로 엔트로피를 견준다. Proposition 7.7은 같은 내용을 기준 분포에 대한 상대 엔트로피로 적은 것이고, 그 증명은 (1)과 같이 상대 엔트로피가 0 이상이라는 것을 쓴다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -11,9 +11,9 @@ requires: [lattice-ising-model, ising-model-on-a-finite-graph, holley-inequality
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.3.2 소절, Proposition 1.8과 증명 (pp.13–14)"
+    loc: "1.3.2 소절, Proposition 1.8과 증명 (pp.13–14), Exercise 13과 Corollary 1.9 (p.14); 4.4절, Theorem 4.8의 증명 (p.49)"
     checked: original
-    note: "출처는 무작위 덩어리 모형에서 증가사건의 확률이 상자를 키울 때 단조라는 것으로 두 경계 조건의 극한 측도를 만든다. 이 항목은 같은 방법을 이징 모형의 플러스와 마이너스 경계 조건에 쓰고, 극한을 유한 개의 스핀으로 정해지는 함수의 기댓값으로 적는다."
+    note: "출처는 무작위 덩어리 모형에서 증가사건의 확률이 상자를 키울 때 단조라는 것으로 두 경계 조건의 극한 측도를 만들고, Corollary 1.9에서 포츠 모형으로 옮긴다. 이 항목은 같은 방법을 이징 모형의 플러스와 마이너스 경계 조건에 쓰고, 극한을 유한 개의 스핀으로 정해지는 함수의 기댓값으로 적는다. 플러스 경계 조건의 극한이 역온도에 대하여 오른쪽에서 연속이라는 것을 출처는 Theorem 4.8의 증명에서, 연속인 증가함수들의 하한이라는 까닭으로 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

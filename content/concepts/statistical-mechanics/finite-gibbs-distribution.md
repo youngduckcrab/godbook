@@ -10,9 +10,13 @@ summary: 유한집합 위의 에너지 함수와 역온도로 유한 깁스 분�
 requires: [set, function, cartesian-product, finite-set, number-of-elements-is-unique, real-number-arithmetic, order-properties-of-reals, natural-logarithm, laws-of-logarithm, exponential-function, laws-of-exponential-function, limits-of-exponential-logarithm-and-powers, limit-at-infinity, limit-laws-at-infinity, maximum-of-finite-set, sum-over-a-finite-set, discrete-probability-space, uniform-distribution, expectation, variance, entropy-of-a-finite-distribution]
 sources:
   - ref: hohm-statistical-physics-notes
-    loc: "2.1절 Boltzmann Distribution, 식 (2.2)–(2.5) (p.4), 식 (2.8)–(2.13) (p.5), 식 (2.14) (p.6)"
+    loc: "2.1절 Boltzmann Distribution, 식 (2.2)–(2.5) (p.4), 식 (2.8)–(2.12) (p.5), 식 (2.13)–(2.14) (p.6)"
     checked: original
-    note: "출처는 유한집합 X 위의 에너지 E(x)로 분포 (2.2)와 분배함수 (2.3)을 정한다. (3)은 (2.8), (4)의 앞부분은 (2.9)–(2.14)이고, 에너지의 최솟값을 빼고 나누는 증명도 출처와 같다. 이 항목은 에너지를 U로 쓰고 역온도가 음수인 경우도 함께 다룬다. (2), (5), (6)의 증명은 이 사이트에서 적었다. 쪽수는 인쇄된 쪽 번호이고 PDF의 쪽은 이보다 하나 크다."
+    note: "출처는 유한집합 X 위의 에너지 E(x)로 분포 (2.2)와 분배함수 (2.3)을 정한다. (3)은 (2.8), (4)의 앞부분은 (2.9)–(2.14)이고, 에너지의 최솟값을 빼고 나누는 증명도 출처와 같다. '에너지가 상수인 경우'의 균등 분포는 출처에서 (2.9) 아래에 적혀 있다. 출처는 역온도가 보통 양수라고 하고, 이 항목은 에너지를 U로 쓰고 음수인 역온도도 함께 다룬다. PDF의 쪽은 인쇄된 쪽보다 하나 크다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "1절, 식 (1.20)–(1.21) (p.10); 10절, 식 (10.23)–(10.25) (p.96), 식 (10.37) (p.97)"
+    checked: original
+    note: "10절은 유한한 격자의 배열 위에서 같은 분포를 정하고, 역온도가 0이면 균등 분포라는 것((3))과 역온도가 ∞, −∞ 로 갈 때 에너지의 기댓값이 최솟값과 최댓값으로 간다는 것을 적는다. 역온도는 실수 전체에서 다룬다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

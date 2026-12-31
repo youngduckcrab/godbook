@@ -11,9 +11,9 @@ requires: [infinite-volume-spin-correlations, spontaneous-magnetization, magneti
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.3.1 소절, 식 (1.10) (p.12); 1.3.2 소절, Proposition 1.8 (pp.13–14)"
+    loc: "1.3.1 소절, 식 (1.10) (p.12); 1.3.2 소절, Proposition 1.8 (pp.13–14); 1.3.3 소절, Theorem 1.12 (p.17)와 증명 (p.18)"
     checked: original
-    note: "출처의 두 결과는 무작위 덩어리 모형에서 모든 경계 조건이 두 극단 사이에 놓인다는 것과 두 극단의 극한이 있다는 것이다. 이 항목은 이징 모형에서 두 극단의 차를 스핀 하나의 기댓값의 차로 누르는 증명을 쓴다."
+    note: "출처의 앞의 두 결과는 무작위 덩어리 모형에서 모든 경계 조건이 두 극단 사이에 놓인다는 것과 두 극단의 극한이 있다는 것이다. Theorem 1.12의 증명은 두 극단에서 증가사건의 확률의 차를 변이 열릴 확률의 차의 합으로 눌러, 변의 밀도가 같으면 두 극한 측도가 같다는 것을 얻는다. 이 항목은 같은 발상을 이징 모형에 써서 두 극단의 차를 스핀 하나의 기댓값의 차로 누른다. 출처는 Theorem 1.12의 증명이 이징 모형에 대한 레보위츠와 마르틴뢰프의 논문에서 왔다고 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

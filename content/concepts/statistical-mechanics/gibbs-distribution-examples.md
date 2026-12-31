@@ -11,9 +11,9 @@ requires: [set, function, finite-set, number-of-elements-is-unique, order-proper
 proof: full
 sources:
   - ref: hohm-statistical-physics-notes
-    loc: "2.3절의 스핀 유리와 frustration 부분, 식 (2.62)–(2.65)와 그림 2의 설명 (p.13)"
+    loc: "2.4절 Spin-glass and Other Models의 스핀 유리와 frustration 부분, 식 (2.62)–(2.65)와 그림 2의 설명 (p.13)"
     checked: original
-    note: "출처는 상호작용의 부호가 섞이면 모든 변의 에너지를 한꺼번에 가장 작게 할 수 없는 경우가 있다는 것을 꼭짓점 넷인 정사각형으로 설명한다. (3)은 같은 현상을 세 점이 서로 이웃한 그래프에서 계산한 것이다. (1)–(4)의 식과 증명은 이 사이트에서 적었다. PDF의 쪽은 인쇄된 쪽보다 하나 크다."
+    note: "출처는 상호작용의 부호가 섞이면 모든 변의 에너지를 한꺼번에 가장 작게 할 수 없는 경우가 있다는 것을 꼭짓점 넷인 정사각형으로 설명한다. (3)은 같은 현상을 세 점이 서로 이웃한 그래프에서 계산한 것이다. PDF의 쪽은 인쇄된 쪽보다 하나 크다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

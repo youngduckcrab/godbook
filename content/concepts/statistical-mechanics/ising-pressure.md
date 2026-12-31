@@ -11,13 +11,17 @@ requires: [lattice-ising-model, ising-model-on-a-finite-graph, ising-chain-trans
 proof: full
 sources:
   - ref: hohm-statistical-physics-notes
-    loc: "2.2절 Thermodynamic Limit (pp.7–8), 식 (2.26) (p.7)"
+    loc: "2.2절 Thermodynamic Limit and Phase Transitions (pp.7–8), 식 (2.26) (p.7); 2.3절, 식 (2.38)–(2.40) (p.10)"
     checked: original
-    note: "출처는 점마다의 자유 에너지의 극한을 열역학적 극한이라 부르고 그 뜻을 설명한다."
+    note: "출처는 점마다의 자유 에너지의 극한을 열역학적 극한이라 부르고 그 뜻을 설명한다. 외부장이 0일 때 (5)의 값은 원 모양의 줄에서 구한 (2.38)–(2.40)과 같다."
   - ref: duminil-copin-ising-potts-lectures
-    loc: "Exercise 21 (p.19)"
+    loc: "1.3.3 소절, Exercise 21 (p.19)"
     checked: original
     note: "출처의 연습문제는 무작위 덩어리 모형에서 한 변의 길이가 두 배씩 커지는 상자를 써서 자유 에너지의 존재와 볼록성을 보이라는 것이다. 이 항목의 증명은 이징 모형에서 길이가 m인 상자로 길이가 N인 상자를 채우는 것이고, 두 상자의 값의 차를 직접 어림한다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "11절, Proposition 11.10과 증명 (pp.108–110)"
+    checked: original
+    note: "출처는 유한한 범위의 상호작용에서 압력의 극한이 있고 경계 조건에 따라 달라지지 않는다는 것을 적는다. 큰 상자를 작은 상자로 나누고 상자 사이의 상호작용을 겉넓이로 어림해 코시 수열임을 보이는 증명이고, (1)의 증명과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

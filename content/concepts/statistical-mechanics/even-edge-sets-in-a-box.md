@@ -11,9 +11,9 @@ requires: [graph, components-of-a-graph, degree-and-handshake-lemma, walk-and-pa
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "4.2절, Exercise 33 의 1, p.40"
+    loc: "4.2절, Exercise 33 의 1, p.40; Exercise 36 의 5, p.43"
     checked: original
-    note: "출처의 연습문제는 평면 그래프 G 의 짝수 부분그래프와, 바깥 면에 + 를 준 G* 위의 스핀 배열 사이의 대응을 보이라고 한다. (2)는 G 가 상자일 때의 그 대응을 면의 집합으로 적은 것이다. 출처는 증명을 싣지 않는다."
+    note: "출처의 Exercise 33 은 평면 그래프 G 의 짝수 부분그래프와, 바깥 면에 + 를 준 G* 위의 스핀 배열 사이의 대응을 보이라고 한다. (2)는 G 가 상자일 때의 그 대응을 면의 집합으로 적은 것이다. Exercise 36 의 5 는 짝수 부분그래프를 + 와 − 의 경계로 읽는다. 출처는 증명을 싣지 않는다."
   - ref: bonati-peierls-argument
     loc: "2절, 윤곽을 그리는 순서 (i)–(iii)과 그 아래의 세 사실, p.4"
     checked: original

@@ -13,7 +13,7 @@ sources:
   - ref: duminil-copin-ising-potts-lectures
     loc: "4.2절, Exercise 33 (Kramers-Wannier duality), p.40; Proposition 4.2, p.39"
     checked: original
-    note: "출처의 연습문제는 짝수 부분그래프와 쌍대 그래프의 스핀 배열을 짝짓고, 두 전개가 상수배를 빼고 같아지는 β* 를 찾으라고 한다. (2)는 상자에서 그 상수까지 적은 답이다. (3)과 (4)의 극한과 미분에 관한 부분은 이 사이트에서 적었다."
+    note: "출처의 연습문제는 짝수 부분그래프와 쌍대 그래프의 스핀 배열을 짝짓고, 두 전개가 상수배를 빼고 같아지는 β* 를 찾으라고 한다. (2)는 상자에서 그 상수까지 적은 답이고, (3)과 (4)는 이것을 상자를 키운 극한으로 옮긴다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

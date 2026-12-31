@@ -10,17 +10,17 @@ summary: 유한 그래프의 꼭짓점마다 1이나 −1인 스핀을 놓고, �
 requires: [set, set-operations, function, injective-surjective-bijective, adding-or-removing-an-element, finite-set, number-of-elements-is-unique, order-properties-of-reals, power-of-a-real-number, graph, subgraph, number-of-functions, sum-over-a-finite-set, product-over-a-finite-set-in-a-commutative-ring, product-of-finite-sums, laws-of-exponential-function, exponential-function, limits-of-exponential-logarithm-and-powers, limit-at-infinity, limit-laws-at-infinity, limit-of-sequence, limit-of-sum-and-product, sequences-and-continuity, hyperbolic-cosine-and-sine, hyperbolic-tangent-and-inverses, discrete-probability-space, conditional-probability, entropy-of-a-finite-distribution, expectation, linearity-of-expectation, finite-gibbs-distribution, log-partition-function]
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.1.1 소절 Definition of ferromagnetic lattice spin models, 식 (1.1) (p.3), 소절의 이어진 부분의 Ising model (p.4)"
+    loc: "1.1.1 소절 Definition of ferromagnetic lattice spin models, 식 (1.1) (p.3), 소절의 이어진 부분의 Ising model (p.4); 4.2절, Exercise 35 (p.43); 4.3절, Exercise 39 (p.49)"
     checked: original
-    note: "출처는 격자의 유한 부분그래프 위에서 해밀토니안을 이웃한 스핀의 곱의 합에 음의 부호를 붙인 것으로 정하고, 역온도를 곱한 지수로 확률을 정한다. 외부장은 이 정의에 없고 상호작용은 모든 변에서 같다. 이 항목은 아무 유한 그래프에서 변마다의 상호작용과 꼭짓점마다의 외부장을 두고, 역온도를 이 수들 안에 넣는다."
+    note: "출처의 1.1.1 소절은 격자의 유한 부분그래프 위에서 해밀토니안을 이웃한 스핀의 곱의 합에 음의 부호를 붙인 것으로 정하고, 역온도를 곱한 지수로 확률을 정한다. 외부장은 이 정의에 없고 상호작용은 모든 변에서 같다. 두 점마다 다른 상호작용은 Exercise 35에, 외부장이 있는 해밀토니안은 Exercise 39에 나온다. 이 항목은 아무 유한 그래프에서 변마다의 상호작용과 꼭짓점마다의 외부장을 두고, 역온도를 이 수들 안에 넣는다."
   - ref: levin-luczak-peres-curie-weiss
     loc: "1.1절, 식 (1.2) (p.1), 식 (1.3) (p.2)"
     checked: original
     note: "(2)는 외부장이 없고 상호작용이 모두 같을 때의 식 (1.3)이다. 출처는 이 확률을 글라우버 동역학의 한 걸음에서 새 스핀이 1이 될 확률로 적는다. 출처는 지수함수의 비로 쓰고 이 항목은 쌍곡탄젠트로 쓴다."
   - ref: hohm-statistical-physics-notes
-    loc: "2.3절 Ising Model, 식 (2.28)–(2.29) (p.8), 식 (2.30) (p.9)"
+    loc: "2.3절 Ising Model, 식 (2.28)–(2.29) (p.8), 식 (2.30) (p.9); 2.4절, 식 (2.73) (p.14)"
     checked: original
-    note: "출처는 상자 모양 격자에서 상호작용 J와 외부장 B가 모두 상수인 에너지 (2.30)을 쓴다. 출처에서는 역온도가 외부장에도 곱해진다. 이 항목의 외부장은 이미 역온도를 곱한 수이다."
+    note: "출처는 상자 모양 격자에서 상호작용 J와 외부장 B가 모두 상수인 에너지 (2.30)을 쓴다. 출처에서는 역온도가 외부장에도 곱해진다. 이 항목의 외부장은 이미 역온도를 곱한 수이다. (7)에 있는 스핀의 곱을 모든 배열에서 더한 값은 (2.73)에 해당한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -11,9 +11,9 @@ requires: [ising-model-on-a-finite-graph, holley-inequality, fkg-inequality, fou
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "4.1절의 끝, Exercise 32 (p.39); 1.3.1 소절, Theorem 1.6의 (CBC), (MON)과 식 (1.10) (pp.11–12)"
+    loc: "4.1절의 끝, Exercise 32 (p.39); 1.3.1 소절, Theorem 1.6의 (CBC), (MON)과 식 (1.10) (pp.11–12); 1.3.2 소절, Proposition 1.8의 증명 (p.14); 1.3.3 소절, Theorem 1.12의 증명 (p.18)"
     checked: original
-    note: "Exercise 32 는 이징 모형이 스핀 배열의 순서에 대하여 (CBC)와 (FKG)를 만족함을 보이라는 문제이다. 증명은 출처에 적혀 있지 않다. (CBC), (MON), (1.10)은 무작위 덩어리 모형에 대한 것이고, (3)은 (1.10)을 이징 모형으로 옮긴 꼴이다. 바깥 스핀에 값 0 을 허락하는 것, (4)와 (5)는 이 항목이 붙인 것이다."
+    note: "Exercise 32 는 이징 모형이 스핀 배열의 순서에 대하여 (CBC)와 (FKG)를 만족함을 보이라는 문제이다. 증명은 출처에 적혀 있지 않다. (CBC), (MON), (1.10)은 무작위 덩어리 모형에 대한 것이고, (3)은 (1.10)을 이징 모형으로 옮긴 꼴이다. 영역을 키우는 (4)의 비교는 Proposition 1.8의 증명에서 영역 마르코프 성질과 (CBC)를 함께 쓰는 단계에, 기댓값의 차를 자리마다의 차의 합으로 누르는 (5)는 Theorem 1.12의 증명에서 증가사건의 확률의 차를 변마다의 차의 합으로 누르는 단계에 대응한다. 이 항목은 바깥 스핀에 값 0 도 허락한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

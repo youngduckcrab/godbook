@@ -11,9 +11,9 @@ requires: [lattice-ising-model, infinite-volume-spin-correlations, spontaneous-m
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "4.2절, 식 (4.3), p.40; 1.1.2절의 지수 감소의 정의 (EXP_β)와 Exercise 1, p.5"
+    loc: "4.2절, 식 (4.3), p.40; 1.1.2 소절의 지수 감소의 정의 (EXP_β)와 Exercise 1, p.5"
     checked: original
-    note: "출처는 고온 전개로 상관을 짝수 부분그래프의 비로 적고 (4.3), β 가 작을 때의 지수 감소를 이 비에서 끌어내지는 않는다. 분자의 변 집합에서 경로 하나를 떼어 내는 아래의 증명은 이 사이트에서 적었다. d = 1 일 때 자발 자화가 없다는 것은 출처의 Exercise 1 에도 있다."
+    note: "출처는 고온 전개로 상관을 짝수 부분그래프의 비로 적는다 (4.3). 이 항목은 그 비의 분자에 있는 변 집합에서 경로 하나를 떼어 내어 상관을 어림하고, (2)는 β 가 작을 때 (EXP_β)가 성립한다는 것이다. 출처는 β < β_c 인 모든 β 에서의 지수 감소를 2장에서 무작위 덩어리 모형으로 다룬다. d = 1 일 때 자발 자화가 없다는 것은 출처의 Exercise 1 에도 있다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

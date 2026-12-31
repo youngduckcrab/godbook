@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 분배격자 위의 값이 0 이상인 함수와, 값이 0 이상인 증가함수 둘에 대하여 (1)의 첫 부등식을 증명한다. 네 함수 정리에 넣는 함수의 선택이 이 항목과 같다."
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.3.1 소절, Theorem 1.6의 (FKG)와 증명 (p.12), Exercise 11의 2번 (p.13)"
+    loc: "1.3.1 소절, Theorem 1.6 (p.11), 그 가운데 (FKG)와 증명 (p.12), Exercise 11의 2번 (p.13)"
     checked: original
     note: "Theorem 1.6은 무작위 덩어리 모형에서 증가사건 둘의 부등식을 증명한다. 조건부 확률과 처음 확률을 한 자리의 조건으로 비교하는 증명이라 이 항목과 다르다. Exercise 11의 2번은 (3)의 조건에서 증가사건의 부등식을 얻으라는 문제이다."
+  - ref: bollobas-riordan-harris-kesten
+    loc: "2절, Lemma 1과 그 아래의 문단 (p.3)"
+    checked: original
+    note: "출처의 Lemma 1은 자리마다 독립인 확률에서 증가사건 둘의 부등식이고, 해리스의 결과라고 적는다. (4)의 분포에 (2)의 (i)을 쓴 것이다. 출처는 자리의 개수에 대한 귀납으로 증명하며, 감소사건 둘의 경우와 증가사건과 감소사건의 경우도 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

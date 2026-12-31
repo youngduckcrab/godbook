@@ -11,9 +11,9 @@ requires: [spontaneous-magnetization, uniqueness-from-equal-magnetizations, high
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.1.2절, 성질 (MAG_β)와 임계 매개변수의 정의, p.5"
+    loc: "1.1.2 소절, 성질 (MAG_β)와 임계 매개변수의 정의, p.5; 1.3.2 소절, Corollary 1.9 뒤의 β_c 의 정의, p.14"
     checked: original
-    note: "출처는 자발 자화가 양수인 β > 0 의 하한을 β_c^mag 으로 쓰고 임계 역온도라 부르며 β_c 로 줄인다. 여기서는 자발 자화가 0인 β 의 상한으로 정하는데, 자발 자화가 단조이므로 같은 수이다. 출처는 이산 스핀의 모형에서 d ≥ 2 이면 β_c 가 유한할 것으로 기대한다고 이 절에서 증명 없이 적는다. (2)의 두 어림은 앞의 두 정리에서 얻는다."
+    note: "출처의 1.1.2 소절은 자발 자화가 양수인 β > 0 의 하한을 β_c^mag 으로 쓰고 임계 역온도라 부르며 β_c 로 줄인다. 1.3.2 소절은 β_c 를 자발 자화가 양수인 β 의 하한이자 자발 자화가 0인 β 의 상한으로 적는다. 여기서는 이 상한으로 정한다. 출처는 이산 스핀의 모형에서 d ≥ 2 이면 β_c 가 유한할 것으로 기대한다고 1.1.2 소절에서 증명 없이 적는다. (2)의 두 어림은 앞의 두 정리에서 얻는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

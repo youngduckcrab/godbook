@@ -11,9 +11,9 @@ requires: [set-operations, power-set, number-of-functions, finite-set, adding-or
 proof: full
 sources:
   - ref: mathlib4-four-functions
-    loc: "보조정리 ineq (FourFunctions.lean:74), collapse_modular (FourFunctions.lean:151), four_functions_theorem_aux (FourFunctions.lean:291), four_functions_theorem (FourFunctions.lean:305), four_functions_theorem_univ (FourFunctions.lean:348)"
+    loc: "보조정리 ineq (FourFunctions.lean:74), collapse_modular (FourFunctions.lean:151), Finset.four_functions_theorem (FourFunctions.lean:267), four_functions_theorem_aux (FourFunctions.lean:291), four_functions_theorem (FourFunctions.lean:305), Finset.le_card_infs_mul_card_sups (FourFunctions.lean:340), four_functions_theorem_univ (FourFunctions.lean:348)"
     checked: original
-    note: "출처는 분배격자의 유한 부분집합 두 개 위의 합으로 진술하고, 멱집합의 경우로 돌린 다음 원소 하나씩 귀납한다. 이 항목은 멱집합 전체의 합만 다루고(출처의 four_functions_theorem_univ 에 해당), 원소 하나인 경우의 부등식과 원소를 하나 줄이는 귀납은 출처와 같은 방법이다. (3)은 (2)를 두 값의 배열로 옮긴 것이다."
+    note: "출처는 분배격자의 유한 부분집합 두 개 위의 합으로 진술하고, 멱집합의 경우로 돌린 다음 원소 하나씩 귀납한다. 이 항목은 멱집합 전체의 합만 다루고(출처의 four_functions_theorem_univ 에 해당), 원소 하나인 경우의 부등식과 원소를 하나 줄이는 귀납은 출처와 같은 방법이다. (3)은 (2)를 두 값의 배열로 옮긴 것이다. '집합족의 크기'의 부등식은 출처의 Finset.le_card_infs_mul_card_sups 이고, 출처는 이것을 Daykin inequality라 부른다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

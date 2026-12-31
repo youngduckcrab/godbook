@@ -11,9 +11,13 @@ requires: [function, real-valued-function, finite-set, order-properties-of-reals
 proof: full
 sources:
   - ref: hohm-statistical-physics-notes
-    loc: "2.2절의 자유 에너지 부분, 식 (2.20)–(2.24) (p.7)"
+    loc: "2.1절의 마지막 부분(열역학적 퍼텐셜), 식 (2.20)–(2.24) (p.7)"
     checked: original
-    note: "출처는 분배함수의 로그를 역온도로 미분하면 에너지의 기댓값의 부호를 바꾼 것이 된다는 것을 적는다. (5)의 첫 등식이 이것이다. 이 항목은 일반의 양의 가중치와 함수 X로 진술하고, 둘째 도함수와 볼록성, 다른 함수의 기댓값의 도함수를 더했다. 증명은 이 사이트에서 적었다. PDF의 쪽은 인쇄된 쪽보다 하나 크다."
+    note: "출처는 분배함수의 로그를 역온도로 미분하면 에너지의 기댓값의 부호를 바꾼 것이 된다는 것을 (2.23)에서 적는다. (5)의 첫 등식이 이것이다. 이 항목은 일반의 양의 가중치와 함수 X로 진술한다. PDF의 쪽은 인쇄된 쪽보다 하나 크다."
+  - ref: landsman-okinawa-lectures-on-entropy
+    loc: "10절, Proposition 10.5의 증명, 식 (10.36) (p.97)"
+    checked: original
+    note: "출처는 유한한 격자의 분배함수의 로그를 역온도로 두 번 미분해 에너지의 기댓값의 부호를 바꾼 것과 에너지의 분산을 얻고, 에너지가 상수가 아니면 기댓값이 역온도에 대하여 순감소한다고 적는다. (5)가 이것이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

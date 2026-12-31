@@ -11,9 +11,13 @@ requires: [ising-pressure, spontaneous-magnetization, infinite-volume-spin-corre
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "Exercise 21의 4번 (p.19)"
+    loc: "1.3.3 소절, Exercise 21의 4번 (p.19)"
     checked: original
     note: "출처의 연습문제는 무작위 덩어리 모형의 자유 에너지의 한쪽 미분계수를 두 경계 조건의 변의 밀도와 잇는 것이다. 이 항목은 이징 모형의 압력을 외부장으로 미분한 경우이고, 스핀 뒤집기의 대칭을 써서 위와 아래의 어림을 한 번에 얻는다."
+  - ref: bonati-peierls-argument
+    loc: "1절, 식 (3)과 그 아래의 문단 (p.3)"
+    checked: original
+    note: "출처는 자발 자화를, 상자를 먼저 키운 다음 외부장을 양수 쪽에서 0으로 보낸 자화의 극한으로 정하고, 음수 쪽에서 보내면 부호가 바뀐다고 적는다. (4)는 이 극한이 플러스 경계 조건의 자화와 같다는 것이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

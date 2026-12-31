@@ -11,9 +11,9 @@ requires: [griffiths-first-inequality, ising-model-on-a-finite-graph, graph, sub
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.3.1 소절, Exercise 8 (p.13); 4.2절, 식 (G2)와 그 아래의 문단 (p.42)"
+    loc: "1.3.1 소절, Corollary 1.7 (p.12), Exercise 8 (p.13); 4.2절, 식 (G2)와 그 아래의 문단 (p.42)"
     checked: original
-    note: "출처는 외부장이 없고 모든 변의 상호작용이 같은 이징 모형에서 (1)의 부등식을 적는다. Exercise 8 은 무작위 덩어리 모형과의 결합으로 증명하라는 문제이고, 4.2절은 전류의 교환 보조정리로 증명한다. 이 항목의 증명은 배열 둘을 곱해 첫째 부등식으로 돌리는 것이라 두 증명과 다르고, 진술은 아무 꼭짓점 집합의 모임에 준 상호작용으로 넓힌 것이다."
+    note: "출처는 외부장이 없고 모든 변의 상호작용이 같은 이징 모형에서 (1)의 부등식을 적는다. Exercise 8 은 무작위 덩어리 모형과의 결합으로 증명하라는 문제이고, 4.2절은 전류의 교환 보조정리로 증명한다. 이 항목의 증명은 배열 둘을 곱해 첫째 부등식으로 돌리는 것이라 두 증명과 다르고, 진술은 아무 꼭짓점 집합의 모임에 준 상호작용으로 넓힌 것이다. 두 스핀의 곱의 기댓값이 역온도에 대하여 줄지 않는다는 Corollary 1.7은 (2)의 특수한 경우이고, 출처는 무작위 덩어리 모형의 단조성에서 얻는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31
