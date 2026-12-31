@@ -13,19 +13,23 @@ sources:
   - ref: richter-gebert-sturmfels-theobald-first-steps
     loc: "3 절, Proposition 3.5, p.11"
     checked: original
-    note: "출처는 열대 초곡면이 지수들의 볼록 껍질의 정칙 분할과 쌍대이고 대응하는 칸이 수직이라고 적는다. 이 항목은 분할을 최솟값을 주는 지수의 볼록 껍질로 정하고, 덮는다는 것은 선형계획법의 쌍대성으로, 면에서 만난다는 것은 두 점의 차가 정하는 초평면으로 보인다."
+    note: "출처는 평면의 열대 곡선이 지수들의 볼록 껍질의 정칙 분할과 쌍대이고 대응하는 변이 수직이라고 적는다. 이 항목은 분할을 최솟값을 주는 지수의 볼록 껍질로 정하고, 덮는다는 것은 선형계획법의 쌍대성으로, 면에서 만난다는 것은 두 점의 차가 정하는 초평면으로 보인다."
   - ref: maclagan-introduction-to-tropical-geometry
     loc: "3 절, p.7"
     checked: original
     note: "출처는 지수에 계수의 높이를 준 점들의 볼록 껍질의 아래쪽 면을 내려 정칙 분할을 정한다. 이 항목의 정의는 높이를 쓰지 않고 최솟값을 주는 지수로 적는다."
   - ref: gathmann-tropical-algebraic-geometry
-    loc: "p.7–8"
+    loc: "1.4 절, p.6–8"
     checked: original
-    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 평면 곡선의 경우를 다루고, 분할을 Newton subdivision 이라 부른다."
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 평면 곡선의 경우를 다루고, 분할을 Newton subdivision 이라 부른다(p.7)."
   - ref: brugalle-et-al-tropical-geometry
-    loc: "2.2 절, Proposition 2.5, p.8"
+    loc: "2.2 절, p.7–8, Proposition 2.5, p.8"
     checked: original
-    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 평면 곡선의 꼭짓점, 변, 영역과 분할의 다각형, 변, 꼭짓점의 대응을 적는다."
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 평면 곡선의 경우에 점마다 최댓값을 주는 지수의 볼록 껍질로 분할의 조각을 정한다. 이 항목의 정의와 같은 꼴이다. Proposition 2.5 는 조각들이 뉴턴 다각형을 덮는다는 것과 차원, 수직, 포함 관계와 면을 적는다."
+  - ref: speyer-sturmfels-tropical-mathematics
+    loc: "3 절 Curves, p.7"
+    checked: original
+    note: "출처는 계수를 높이로 준 점들의 볼록 껍질의 아래쪽 면을 내려 평면의 경우의 분할을 정한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

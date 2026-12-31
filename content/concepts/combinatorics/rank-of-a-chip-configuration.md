@@ -10,9 +10,13 @@ summary: 칩 배치의 랭크는 어디에서 칩을 몇 개까지 빼앗겨도 
 requires: [set, function, finite-set, well-ordering-principle, prime-number, mathematical-induction, sum-over-a-finite-set, chip-configuration-on-a-network, linear-equivalence-of-chip-configurations, reduced-chip-configurations]
 sources:
   - ref: baker-norine-riemann-roch
-    loc: "1.6절 (p.7), Remark 1.10 (p.7), 2절 Lemma 2.1 과 그 앞 (p.9)"
+    loc: "1.6절 (p.7), Remark 1.10 (p.7), Remark 1.13 (ii) (p.7–8), 2절 Lemma 2.1 과 그 앞 (p.9)"
     checked: original
-    note: "출처는 배치의 빚이 없는 동치류의 원소 전체를 선형계라 하고 랭크를 그 dimension 이라 부른다. 여기서는 랭크라 부른다. (3)은 Lemma 2.1 이고, 출처의 증명은 칩을 늘어놓아 둘로 나눈다. (2)의 칩의 수가 음수이거나 0 인 경우는 출처가 쉽게 보인다고 적은 것이다. 출처는 정수 s ≥ 0 마다 랭크가 s 이상일 조건을 적어 랭크를 정하는데, 이 조건을 만족하는 s 가 끊이지 않고 이어진다는 것을 (1)에서 증명했다. (5)는 줄인 배치로 다시 적은 것이다."
+    note: "출처는 배치의 빚이 없는 동치류의 원소 전체를 선형계라 하고 랭크를 그 dimension 이라 부른다. 여기서는 랭크라 부른다. (3)은 Lemma 2.1 이고, 출처의 증명은 칩을 늘어놓아 둘로 나눈다. (2)의 칩의 수가 음수이거나 0 인 경우는 출처가 쉽게 보인다고 적은 것이다. 출처는 정수 s ≥ 0 마다 랭크가 s 이상일 조건을 적어 랭크를 정하는데, 이 조건을 만족하는 s 가 끊이지 않고 이어진다는 것을 (1)에서 증명했다. (5)는 줄인 배치로 다시 적은 것이다. Remark 1.13 (ii)는 칩이 두 개이고 랭크가 0 인 배치를 든다. 반례 '칩이 있어도 랭크가 0 인 배치'와 같은 생각이다."
+  - ref: perkinson-perlman-wilmes-sandpiles
+    loc: "7.1절 (p.29–30)"
+    checked: original
+    note: "출처는 같은 랭크를 방향이 없는 그래프에서 정의한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

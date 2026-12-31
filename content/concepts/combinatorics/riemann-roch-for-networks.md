@@ -11,9 +11,9 @@ requires: [function, injective-surjective-bijective, finite-set, maximum-of-fini
 proof: full
 sources:
   - ref: baker-norine-riemann-roch
-    loc: "Theorem 1.12 (p.7), 2절 Lemma 2.6 (p.10), Theorem 2.2 의 증명의 뒷부분 (p.11), 3.2절의 증명 (p.15–16)"
+    loc: "Theorem 1.12 (p.7), Remark 1.13 (ii) (p.7–8), 2절 Lemma 2.6 (p.10), Theorem 2.2 의 증명의 뒷부분 (p.11), 3.2절의 증명 (p.15–16)"
     checked: original
-    note: "출처는 자유 아벨군 위의 동치관계에서 이 등식이 성립할 필요충분조건(Theorem 2.2)을 먼저 증명하고 그래프에서 조건을 확인한다. 여기서는 필요충분조건을 진술하지 않고, 두 최솟값을 견주는 계산만 순서가 주는 배치에 바로 썼다. 출처의 등식에서 r(D) 를 rk ξ, K 를 K_G 로 적는다."
+    note: "출처는 자유 아벨군 위의 동치관계에서 이 등식이 성립할 필요충분조건(Theorem 2.2)을 먼저 증명하고 그래프에서 조건을 확인한다. 여기서는 필요충분조건을 진술하지 않고, 두 최솟값을 견주는 계산만 순서가 주는 배치에 바로 썼다. 출처의 등식에서 r(D) 를 rk ξ, K 를 K_G 로 적는다. Remark 1.13 (ii)는 r(D) = 0 과 |D| 의 원소가 하나뿐이라는 것이 서로 다르다는 예를 든다. 반례 '랭크를 빚 없는 배치의 개수로 바꾼 식'과 같은 생각이다."
   - ref: perkinson-perlman-wilmes-sandpiles
     loc: "7.1절, Theorem 7.1 (p.29–30)"
     checked: original

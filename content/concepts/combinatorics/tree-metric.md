@@ -14,9 +14,17 @@ sources:
     checked: original
     note: "출처의 tree metric 은 잎이 정확히 n 개이고 잎마다 이름표가 하나씩 붙은 나무로 정한다. 이 항목은 이름표를 아무 꼭짓점에나, 한 꼭짓점에 여럿도 붙일 수 있게 하고, 네 점 조건을 겹치는 원소에도 요구한다."
   - ref: pachter-speyer-subtree-weights
-    loc: "1절 Introduction, Tree-Metric Theorem, p.1–2"
+    loc: "1절 Introduction, Tree-Metric Theorem, p.1–2, 2절, p.3"
     checked: original
-    note: "네 원소가 서로 다르지 않아도 되는 꼴의 네 점 조건의 출처이다."
+    note: "네 원소가 서로 다르지 않아도 되는 꼴의 네 점 조건의 출처이다. p.3 은 네 잎을 잇는 부분나무를 다섯 경로로 나누며, 예시 '네 이름표가 붙은 나무'와 같은 모양이다."
+  - ref: pachter-sturmfels-phylogenomics
+    loc: "7절 Phylogenetic Combinatorics, p.27–28, 식 (15), p.29"
+    checked: original
+    note: "출처는 변의 길이가 0 이상인 나무가 주는 거리와 네 점 조건을 적는다. 식 (15)는 세 원소의 거리에서 갈림길까지의 길이를 구하는 식으로, 이 항목의 밑점에서 본 곱과 같은 꼴이다."
+  - ref: develin-sturmfels-tropical-convexity
+    loc: "5절, p.17"
+    checked: original
+    note: "출처는 나무 거리의 정의와 네 점 조건을 함께 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

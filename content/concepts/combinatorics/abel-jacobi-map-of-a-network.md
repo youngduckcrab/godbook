@@ -11,9 +11,9 @@ requires: [set, set-operations, function, injective-surjective-bijective, finite
 proof: full
 sources:
   - ref: baker-norine-riemann-roch
-    loc: "1.4절, Theorem 1.7, 1.8 (p.5–6), 4절 Lemma 4.1, 4.1절 (p.17), 4.3절 (p.18)"
+    loc: "1.4절, Theorem 1.7, 1.8 (p.5–6), 4절 Lemma 4.1, 4.1절 (p.17), 4.3절 (p.18), 4.4절 Lemma 4.6 (p.19–20)"
     checked: original
-    note: "(3)은 Theorem 1.7, (4)는 Theorem 1.8 이다. 출처의 그래프는 겹친 변을 허락하므로 Theorem 1.8 은 (2)와 같은 내용이고, 여기서는 이 사이트의 변 연결도가 겹친 변이 없는 그래프의 것이라 (2)와 (4)로 나누었다. 출처는 단사라는 쪽을 줄인 배치로 증명한다. 여기서는 발사한 횟수가 가장 큰 점들의 칩을 세어 바로 보였다. 출처는 (3)을 리만–로흐 정리에서 이끌어 내며, 여기서도 그렇다."
+    note: "(1)은 Lemma 4.1, (3)은 Theorem 1.7, (4)는 Theorem 1.8 이다. 출처의 그래프는 겹친 변을 허락하므로 Theorem 1.8 은 (2)와 같은 내용이고, 여기서는 이 사이트의 변 연결도가 겹친 변이 없는 그래프의 것이라 (2)와 (4)로 나누었다. 출처는 단사라는 쪽을 줄인 배치로 증명한다. 여기서는 발사한 횟수가 가장 큰 점들의 칩을 세어 바로 보였다. 출처는 (3)을 리만–로흐 정리에서 이끌어 내며, 여기서도 그렇다. Lemma 4.6 은 사이클에 들지 않는 변으로 이어진 두 점의 칩이 동치라는 것으로, 예시 '단사도 전사도 아닌 경우'에서 다리의 양 끝을 견주는 것과 같다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -11,13 +11,17 @@ requires: [set, set-operations, function, injective-surjective-bijective, finite
 proof: full
 sources:
   - ref: baker-shokrieh-chip-firing
-    loc: "5.1절과 Algorithm 1 (p.11–12)"
+    loc: "5.1절과 Algorithm 1 (p.11–12), 5.3절과 Algorithm 4 (p.14–16)"
     checked: original
-    note: "출처의 알고리즘은 한 번에 한 점씩 태우고, 태울 점이 여럿이면 아무 점이나 고른다. 여기서는 고르지 않도록 태울 수 있는 점을 한 번에 모두 태운다. 불이 변을 따라 번진다는 그림은 출처의 것이다. 출처는 알고리즘이 옳다는 것을 말로 설명한다. (2)와 (3)의 증명, 남은 점들의 집합이 발사할 수 있는 모임 가운데 가장 크다는 것은 이 사이트에서 적었다."
+    note: "출처의 알고리즘은 한 번에 한 점씩 태우고, 태울 점이 여럿이면 아무 점이나 고른다. 여기서는 고르지 않도록 태울 수 있는 점을 한 번에 모두 태운다. 불이 변을 따라 번진다는 그림은 출처의 것이다. 출처는 알고리즘이 옳다는 것을 말로 설명한다. 5.3절은 타지 않은 점들을 한꺼번에 발사해도 q 밖에 빚이 생기지 않는다는 것((3)의 뒷부분)과, 이것을 되풀이하면 유한 번 만에 줄인 배치에 이른다는 것을 적는다. (2)와 (3)의 증명은 이 사이트에서 적었다."
   - ref: baker-norine-riemann-roch
     loc: "3.2절, Theorem 3.3 의 증명 (p.15)"
     checked: original
     note: "(4)의 순서는 이 증명이 줄인 배치에서 점을 하나씩 늘어놓는 방법과 같다. 출처는 조건을 만족하는 점을 하나씩 고르고, 여기서는 타는 단계와 정해 둔 번호로 순서를 정한다."
+  - ref: perkinson-perlman-wilmes-sandpiles
+    loc: "2.4절, Theorem 2.28 앞의 문단 (p.9)"
+    checked: original
+    note: "출처는 같은 이름의 알고리즘을 recurrent 배치를 판정하는 꼴로 적는다. sink 를 발사한 뒤 안정될 때까지 점마다 정확히 한 번씩 발사하는지를 본다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

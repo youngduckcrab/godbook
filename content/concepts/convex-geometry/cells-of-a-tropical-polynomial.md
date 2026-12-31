@@ -13,11 +13,15 @@ sources:
   - ref: richter-gebert-sturmfels-theobald-first-steps
     loc: "3 절, Proposition 3.5, p.11"
     checked: original
-    note: "출처는 열대 초곡면이 정칙 분할과 쌍대이고 대응하는 칸이 서로 수직이라고 적는다. 이 항목은 그 가운데 공간을 나누는 칸의 쪽을 떼어, 칸을 최솟값을 주는 지수의 집합으로 정하고 차원의 등식을 보인다."
+    note: "출처는 평면의 열대 곡선이 정칙 분할과 쌍대이고 대응하는 변이 서로 수직이라고 적는다. 같은 쪽의 계산법은 이 항목의 칸을 정하는 것과 같은 꼴의 일차부등식을 푼다. 이 항목은 그 가운데 공간을 나누는 칸의 쪽을 떼어, 칸을 최솟값을 주는 지수의 집합으로 정하고 변수의 개수에 상관없이 차원의 등식을 보인다."
   - ref: maclagan-introduction-to-tropical-geometry
     loc: "3 절, Definition 3.1, 3.3, p.6 과 Definition 3.4, p.7"
     checked: original
     note: "출처는 다면체로 이루어진 복합체의 말로 적는다. 이 항목은 그 말을 쓰지 않고, 두 칸의 교집합이 공집합이 아니면 칸이라는 것을 (3)에서 보인다."
+  - ref: brugalle-et-al-tropical-geometry
+    loc: "2.2 절, Example 2.4, p.7–8, Proposition 2.5, p.8"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 출처는 평면의 경우에 칸과 분할의 조각의 차원의 합이 2 이고 둘이 수직이며 포함 관계가 뒤집힌다는 것을 적는다. Example 2.4 는 열대 직선이 나누는 칸을 모두 적은 것으로, 예시 '열대 직선이 나누는 일곱 칸'과 같다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

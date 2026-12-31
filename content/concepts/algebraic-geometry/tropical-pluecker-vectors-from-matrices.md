@@ -11,9 +11,13 @@ requires: [field, complex-field, rational-numbers-field, finite-set, well-orderi
 proof: full
 sources:
   - ref: speyer-sturmfels-tropical-grassmannian
-    loc: "3절, Theorem 3.4, p.6; 4절, Theorem 3.4 의 증명, p.10"
+    loc: "3절, 플뤼커 아이디얼, p.5, Theorem 3.4, p.6; 4절, Theorem 3.4 의 증명, p.10–12"
     checked: original
-    note: "출처는 플뤼커 관계가 만드는 아이디얼의 열대 다양체로 이 대응을 말한다. 이 항목은 아이디얼을 쓰지 않고 행렬의 열만으로 말하고, 거꾸로의 방향은 열을 하나씩 만드는 방법으로 증명한다."
+    note: "출처는 행렬의 소행렬식 사이의 관계가 만드는 플뤼커 아이디얼의 열대 다양체로 이 대응을 말한다. 이 항목은 아이디얼을 쓰지 않고 행렬의 열만으로 말하고, 거꾸로의 방향은 열을 하나씩 만드는 방법으로 증명한다."
+  - ref: richter-gebert-sturmfels-theobald-first-steps
+    loc: "2 절, Example 2.8, 식 (3), p.7"
+    checked: original
+    note: "출처는 공간의 열대 직선을 정하는 계수 여섯 개가 만족하는 세 항의 플뤼커 관계를 적고, 그 계수의 차수로 넘어간다. 이 항목의 (1)이 쓰는 관계와 같다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

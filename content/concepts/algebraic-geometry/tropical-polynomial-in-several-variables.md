@@ -16,7 +16,19 @@ sources:
   - ref: richter-gebert-sturmfels-theobald-first-steps
     loc: "3 절, 식 (4), (5)와 Remark 3.1, p.8"
     checked: original
-    note: "출처는 열대 다항식을 최솟값으로 적은 식을 쓴다. 이 항목은 지수의 유한집합과 그 위의 계수로 다항식을 적는다."
+    note: "출처는 열대 다항식을 단항식의 유한한 열대 합으로 적고, Remark 3.1 에서 그것을 유한 개의 일차함수의 최솟값인, 조각마다 일차이고 오목한 함수로 읽는다. 이 항목은 지수의 유한집합과 그 위의 계수로 다항식을 적는다."
+  - ref: maclagan-introduction-to-tropical-geometry
+    loc: "1 절, Example 1.2 의 둘째 식, p.2"
+    checked: original
+    note: "예시 '두 변수 일차식'의 min{x, y, 0} 을 출처도 예로 든다."
+  - ref: brugalle-et-al-tropical-geometry
+    loc: "2.1 절, p.6"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 출처는 두 변수의 경우에 지수의 유한집합과 그 위의 계수로 다항식을 적는다. 이 항목의 적는 법과 같다."
+  - ref: speyer-sturmfels-tropical-grassmannian
+    loc: "1 절, 식 (1), p.1–2"
+    checked: original
+    note: "출처도 지수의 유한집합과 원소마다의 실수 계수로 열대 다항식을 적고 최솟값으로 읽는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -11,13 +11,17 @@ requires: [valuation-on-a-field, tropicalization-of-a-polynomial, valuations-of-
 proof: full
 sources:
   - ref: einsiedler-kapranov-lind-amoebas
-    loc: "2.1 절, Theorem 2.1.1, p.3 과 그 증명, p.4–5"
+    loc: "2.1 절, Theorem 2.1.1, p.3 과 그 증명(Lemma 2.1.4 포함), p.4–5"
     checked: original
-    note: "출처는 계수가 대수적으로 닫힌 체에 있고 값매김이 자명하지 않은 경우를 다루며, 지수가 음수인 로랑 다항식을 쓰고 값매김의 상의 폐포와 견준다. 이 항목은 폐포를 쓰지 않고 좌표가 값군에 드는 점끼리 견주며, 자명한 값매김도 넣는다. 변수마다 한 변수의 거듭제곱을 대입해 한 변수 다항식의 근의 값매김으로 끝내는 것은 출처와 같다. 거듭제곱의 지수는 출처에서는 최솟값을 주는 지수 가운데 변으로 이어진 것끼리만 가르게 고르고, 이 항목에서는 모든 지수를 가르게 고른다."
+    note: "출처는 계수가 자명하지 않은 값매김에 대해 완비인 체에 있고 영점은 그 체의 대수적 폐포에서 잡는 경우를 다루며, 지수가 음수인 로랑 다항식을 쓰고 값매김의 상의 폐포와 견준다. 이 항목은 대수적으로 닫힌 체에서 시작하고, 폐포를 쓰지 않고 좌표가 값군에 드는 점끼리 견주며, 자명한 값매김도 넣는다. 영점의 값매김이 열대 초곡면에 든다는 쉬운 방향은 Lemma 2.1.4 이다. 변수마다 한 변수의 거듭제곱을 대입해 한 변수 다항식의 근의 값매김으로 끝내는 것은 출처와 같다. 거듭제곱의 지수는 출처에서는 최솟값을 주는 지수 가운데 변으로 이어진 것끼리만 가르게 고르고, 이 항목에서는 모든 지수를 가르게 고른다."
   - ref: maclagan-introduction-to-tropical-geometry
-    loc: "4 절, Theorem 4.1, p.8, Example 4.2, p.8"
+    loc: "4 절, Theorem 4.1 과 Example 4.2, p.8, Example 4.3 다음 문단, p.9"
     checked: original
-    note: "출처는 초곡면이 아닌 다양체까지 넣은 기본정리를 적고 초곡면의 경우를 Kapranov 의 것으로 돌린다. 이 항목은 다항식 하나의 경우만 다룬다."
+    note: "출처는 초곡면이 아닌 다양체까지 넣은 기본정리를 적고 초곡면의 경우를 Kapranov 의 것으로 돌린다. 이 항목은 다항식 하나의 경우만 다룬다. Example 4.2 는 퓌죄 급수 위의 직선에서 정리를 확인하는 것으로, 예시 '퓌죄 급수 위의 직선'과 같은 생각이다."
+  - ref: gathmann-tropical-algebraic-geometry
+    loc: "1.3 절, p.4"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 출처는 퓌죄 급수의 체 위의 평면 곡선에서 가장 작은 값매김이 두 번 나와야 한다는 쉬운 방향을 설명하고, 거꾸로의 포함을 Kapranov 의 정리로 인용한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

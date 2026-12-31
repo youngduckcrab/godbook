@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 야코비 군이 유한 아벨군이고 위수가 생성나무의 개수라는 것을 행렬-나무 정리의 따름이라고만 적고 증명하지 않는다. 겹친 변이 있을 때 출처의 생성나무의 개수는 여기의 무게의 합과 같다."
   - ref: perkinson-perlman-wilmes-sandpiles
-    loc: "Definition 2.17, Theorem 2.18, Example 2.19, Corollary 2.20 (p.7)"
+    loc: "Theorem 2.5 (p.5), Definition 2.17, Theorem 2.18, Example 2.19, Corollary 2.20 (p.7)"
     checked: original
-    note: "출처의 critical group 은 줄인 라플라스 행렬의 여핵이고, (1)은 그것과 야코비 군이 같은 군임을 말한다. (2)는 Corollary 2.20 의 방향이 없는 경우이다. 출처는 행렬-나무 정리에서 바로 이끌어 낸다. Example 2.19 는 방향이 있는 그래프에서 스미스 표준형으로 군을 구한다."
+    note: "출처의 critical group 은 줄인 라플라스 행렬의 여핵이고, (1)은 그것과 야코비 군이 같은 군임을 말한다. (2)는 Corollary 2.20 의 방향이 없는 경우이다. 출처는 행렬-나무 정리(Theorem 2.5)에서 바로 이끌어 낸다. Example 2.19 는 방향이 있는 그래프에서 스미스 표준형으로 군을 구한다."
   - ref: baker-shokrieh-chip-firing
     loc: "6.1절, Theorem 6.1, 6.2 와 증명 (p.18–19)"
     checked: original
-    note: "출처는 생성나무의 개수가 야코비 군의 위수와 같다는 꼴로 행렬-나무 정리를 적고, 줄인 배치와 생성나무 사이의 전단사로 증명한다. 여기서는 행렬식으로 위수를 구하고 줄인 배치의 개수를 따름으로 얻는다."
+    note: "출처는 생성나무의 개수가 야코비 군의 위수와 같다는 꼴로 행렬-나무 정리를 적고, 줄인 배치와 생성나무 사이의 전단사로 증명한다. 출처는 야코비 군의 위수가 줄인 라플라스 행렬의 행렬식의 절댓값이라는 것도 적는다(p.19). 여기서는 이 행렬식으로 위수를 구하고 줄인 배치의 개수를 따름으로 얻는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

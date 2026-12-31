@@ -10,13 +10,17 @@ summary: 발사를 되풀이해 서로 옮겨 갈 수 있는 칩 배치를 동�
 requires: [set, function, function-composition, injective-surjective-bijective, inverse-function, equivalence-relation, maximum-of-finite-set, sum-over-a-finite-set, group, number-groups, subgroup, left-coset, quotient-group, group-homomorphism, homomorphism-kernel-and-image, group-isomorphism, first-isomorphism-theorem, weighted-network, chip-configuration-on-a-network]
 sources:
   - ref: baker-norine-riemann-roch
-    loc: "1.3절, 식 (1.3), (1.5) (p.4), 1.6절 (p.6–7), 4.2절 Lemma 4.3 (p.17–18)"
+    loc: "1.3절, 식 (1.3), (1.5) (p.4), 1.6절 (p.6–7), Remark 1.13 (ii) (p.8), 4.2절 Lemma 4.3 (p.17–18)"
     checked: original
-    note: "동치와 야코비 군의 정의는 출처의 것과 같다. (2)는 Lemma 4.3 이며, 출처는 발사와 거두기를 섞은 움직임으로 진술한다. 여기서는 상수를 더해 발사만으로도 된다는 것을 덧붙였다. '빚을 없앨 수 있다'는 출처의 |D| ≠ ∅ 를 말로 적은 것이다."
+    note: "동치와 야코비 군의 정의는 출처의 것과 같다. (2)는 Lemma 4.3 이며, 출처는 발사와 거두기를 섞은 움직임으로 진술한다. 여기서는 상수를 더해 발사만으로도 된다는 것을 덧붙였다. Remark 1.13 (ii)는 두 점을 변 m개로 이은 그래프에서 표준 배치와 동치인 배치를 모두 적는다. 예시 '두 점과 변 여섯 개'와 같은 생각이다. '빚을 없앨 수 있다'는 출처의 |D| ≠ ∅ 를 말로 적은 것이다."
   - ref: perkinson-perlman-wilmes-sandpiles
-    loc: "Definition 2.17 (p.7)"
+    loc: "Definition 2.17 (p.7), 7절 (p.29)"
     checked: original
-    note: "출처의 critical group 은 한 점의 좌표를 뺀 정수 격자를 줄인 라플라스 격자로 나눈 군이다. 여기의 야코비 군과 동형이라는 것은 이 강의에서 야코비 군의 위수를 셀 때 보인다."
+    note: "출처의 critical group 은 한 점의 좌표를 뺀 정수 격자를 줄인 라플라스 격자로 나눈 군이다. 7절은 모든 점의 칩을 세는 배치의 동치를 주고받기로 말한다. 여기의 야코비 군과 동형이라는 것은 이 강의에서 야코비 군의 위수를 셀 때 보인다."
+  - ref: baker-shokrieh-chip-firing
+    loc: "2절 (p.4), 4.1절 (p.6–7)"
+    checked: original
+    note: "출처는 Prin(G)와 Jac(G)를 같은 방법으로 정하고, 동치를 칩을 주고받는 움직임으로 옮겨 갈 수 있다는 말로 읽는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

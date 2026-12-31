@@ -10,17 +10,17 @@ summary: 전도도가 정수인 유한한 연결 회로망의 점마다 정수 �
 requires: [set, set-operations, function, finite-set, even-and-odd, prime-number, well-ordering-principle, real-number-arithmetic, maximum-of-finite-set, sum-over-a-finite-set, indicator-function, group, number-groups, group-homomorphism, homomorphism-kernel-and-image, weighted-network, harmonic-function-on-a-network]
 sources:
   - ref: baker-norine-riemann-roch
-    loc: "1.2–1.3절 (p.2–4), 1.5절 (p.6), Lemma 4.3 의 증명 (p.17–18)"
+    loc: "1.2–1.3절 (p.2–4), 1.5절 (p.6), Remark 1.13 (ii) (p.8), Lemma 4.3 의 증명 (p.17–18)"
     checked: original
-    note: "출처의 그래프는 겹친 변을 허락하고 고리가 없는 유한한 연결 그래프이다. 여기서는 두 점 사이의 변의 수를 전도도로 적어 이 사이트의 회로망으로 옮겼고, 점이 둘 이상이라는 조건을 더했다. 출처의 divisor 를 칩 배치, effective 를 빚이 없다로 적는다. 라플라스 연산은 1.3절의 것과 같다. (4)는 Lemma 4.3 의 증명이 괄호 안에서 말하는, 움직임의 순서가 상관없다는 것이다. '정수 회로망'은 이 강의에서만 쓰는 이름이다."
+    note: "출처의 그래프는 겹친 변을 허락하고 고리가 없는 유한한 연결 그래프이다. 여기서는 두 점 사이의 변의 수를 전도도로 적어 이 사이트의 회로망으로 옮겼고, 점이 둘 이상이라는 조건을 더했다. 출처의 divisor 를 칩 배치, effective 를 빚이 없다로 적는다. 라플라스 연산은 1.3절의 것과 같다. (4)는 Lemma 4.3 의 증명이 괄호 안에서 말하는, 움직임의 순서가 상관없다는 것이다. Remark 1.13 (ii)의 두 점을 변 m개로 이은 그래프에서 칩이 m개씩 옮겨 간다는 식은 예시 '두 점과 변 여러 개'의 것이다. '정수 회로망'은 이 강의에서만 쓰는 이름이다."
   - ref: baker-shokrieh-chip-firing
     loc: "2절 (p.3–4), 3.4절 Lemma 3.7, Corollary 3.8 (p.6), 4.1절 (p.6–7)"
     checked: original
     note: "(3)의 부등식은 Lemma 3.7 (a)이고, 상수가 아닌 함수에 관한 말은 Corollary 3.8 의 최대 원리이다. 증명도 같은 길이다."
   - ref: perkinson-perlman-wilmes-sandpiles
-    loc: "Notation 2.3, Definition 2.4 (p.4), Definition 2.7 과 그 뒤 (p.5)"
+    loc: "Notation 2.3, Definition 2.4 (p.4), Definition 2.7 과 그 뒤 (p.5), 7절 (p.29)"
     checked: original
-    note: "출처의 모래 더미는 한 점(sink)에 떨어진 모래를 세지 않고, 방향이 있는 그래프를 다룬다. 여기서는 모든 점의 칩을 센다."
+    note: "출처의 모래 더미는 한 점(sink)에 떨어진 모래를 세지 않고, 방향이 있는 그래프를 다룬다. 여기서는 모든 점의 칩을 센다. 모든 점의 칩을 세는 divisor 는 출처의 7절에 나온다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "정의와 (3)은 출처의 것이다. 출처의 증명은 빚의 합과 층마다의 칩의 합을 사전식 순서로 가장 크게 하는 배치를 잡는다. (3)의 존재는 둘째 부분을 따르되, 층의 합을 하나씩 차례로 가장 크게 하는 것으로 풀어 최댓값이 있는 까닭을 적었다. (2)를 위해 출처는 점을 한 줄로 늘어놓고 끝에서부터 앞에 있는 이웃이 칩을 내주게 하는 방법을 예로 든다(p.12). 여기서는 거리마다 발사의 횟수를 식으로 정해 한 번에 적었다. 유일성의 논증은 출처의 것과 같다."
   - ref: baker-shokrieh-chip-firing
-    loc: "4.3절, Definition (p.9), Lemma 4.10, Lemma 4.11 (p.9–10), Corollary 4.13 (p.10)"
+    loc: "4.3절, Definition (p.9), Lemma 4.10, Lemma 4.11 (p.9–10), Corollary 4.13 (p.10), 6.3절 (2) (p.21)"
     checked: original
-    note: "출처는 존재를 에너지를 가장 작게 하는 배치로 보인다. (4)의 증명에 나오는, 발사의 횟수가 q 에서 가장 크다는 것은 Lemma 4.11 (a)와 같은 말이다. 출처의 각주 5 는 이 배치가 G-parking function, superstable configuration 과 본질에서 같다고 적는다."
+    note: "Lemma 4.10 은 (2)이고, 점을 한 줄로 늘어놓고 끝에서부터 빚을 없애는 방법으로 증명한다. 출처는 존재를 에너지를 가장 작게 하는 배치로 보인다. (4)의 증명에 나오는, 발사의 횟수가 q 에서 가장 크다는 것은 Lemma 4.11 (a)와 같은 말이다. 6.3절 (2)는 줄인 배치로 빚을 없앨 수 있는지를 판정하며 (4)에 해당한다. 출처의 각주 5 는 이 배치가 G-parking function, superstable configuration 과 본질에서 같다고 적는다."
+  - ref: perkinson-perlman-wilmes-sandpiles
+    loc: "2.3절, Definition 2.23, 2.24 와 그 앞의 예 (p.8)"
+    checked: original
+    note: "출처의 superstable 배치는 한 점(sink)의 칩을 세지 않고, 발사의 횟수를 자연수로 여러 번까지 허락해 정한다. 두 점이 혼자서는 발사하지 못하지만 함께는 발사하는 출처의 예는 예시 '혼자서는 못 하지만 함께는 되는 발사'와 같다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

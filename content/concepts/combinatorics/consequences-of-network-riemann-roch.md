@@ -13,7 +13,7 @@ sources:
   - ref: baker-norine-riemann-roch
     loc: "Theorem 1.9 (p.6), Remark 1.13 (p.7–8), Remark 2.4 (p.9–10), 3.3절 Corollary 3.5 (p.16), 4.1절 (p.17)"
     checked: original
-    note: "(1)은 Remark 2.4 의 r(K) = g − 1, (2)는 Theorem 1.9, (4)는 Corollary 3.5 이다. 출처의 클리퍼드 정리는 D 와 K − D 의 빚을 둘 다 없앨 수 있을 때의 것이고, 여기서는 칩의 수가 0 이상 2g 이하인 모든 배치로 적었다. (6)의 표준 칩 배치의 랭크는 Remark 1.13 의 첫 예이다."
+    note: "(1)은 Remark 2.4 의 r(K) = g − 1, (2)는 Theorem 1.9, (4)는 Corollary 3.5 이다. 출처의 클리퍼드 정리는 D 에 빚이 없고 K − D 의 빚을 없앨 수 있을 때의 것이고, 여기서는 칩의 수가 0 이상 2g 이하인 모든 배치로 적었다. Corollary 3.5 다음 문단은 K − D 의 빚을 없앨 수 없으면 랭크가 칩의 수로 정해진다고 적으며, (3)은 그 특별한 경우이다. (6)의 표준 칩 배치의 랭크는 Remark 1.13 의 첫 예이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

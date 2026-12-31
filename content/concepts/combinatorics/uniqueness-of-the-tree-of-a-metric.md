@@ -11,13 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, finite-set, well-o
 proof: full
 sources:
   - ref: pachter-speyer-subtree-weights
-    loc: "1절 Introduction, Tree-Metric Theorem 의 마지막 문장, p.2"
+    loc: "1절 Introduction, Tree-Metric Theorem 의 마지막 문장, p.2, 2절의 Theorem, p.3"
     checked: original
-    note: "출처는 나무가 하나뿐이라고만 적고, 정리 전체를 다른 문헌에서 인용한다. 줄인 이름표 나무라는 말과 차수의 조건, 증명은 이 사이트에서 적은 것이다. 차수가 2 인 이름 없는 꼭짓점을 허락하면 유일하지 않다."
+    note: "출처의 1절은 나무가 하나뿐이라고만 적고, 정리 전체를 다른 문헌에서 인용한다. 2절의 Theorem 은 세 개 이상의 잎이 만드는 부분나무의 무게로 나무를 되찾는 것이며, 차수가 2 인 꼭짓점이 없다고 가정한다. 이 항목은 이름표가 없는 꼭짓점의 차수가 3 이상이라는 조건을 쓰고, 증명은 이 사이트에서 적었다. 차수가 2 인 이름 없는 꼭짓점을 허락하면 유일하지 않다."
   - ref: pachter-sturmfels-phylogenomics
     loc: "7절 Phylogenetic Combinatorics, Theorem 13 뒤의 문단, p.28"
     checked: original
     note: "(3)의 변의 개수 2n − 3 의 출처이다. 출처는 꼭짓점의 차수가 1 또는 3 인 나무에서 변이 정확히 2n − 3 개라고 적는다."
+  - ref: speyer-sturmfels-tropical-grassmannian
+    loc: "4절, p.8, Theorem 3.4 의 증명, p.10"
+    checked: original
+    note: "출처는 잎에만 이름표가 붙고 안쪽 꼭짓점의 이웃이 셋 이상인 나무(semi-labeled tree)를 쓰며, 네 점 조건을 만족하는 벡터에서 그런 나무가 하나로 되찾아진다고 적는다. 안쪽 꼭짓점의 조건이 이 항목의 줄인 이름표 나무와 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

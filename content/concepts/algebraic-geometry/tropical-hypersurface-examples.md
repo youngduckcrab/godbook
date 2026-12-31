@@ -17,11 +17,19 @@ sources:
   - ref: speyer-sturmfels-tropical-mathematics
     loc: "3 절, p.7"
     checked: original
-    note: "출처는 직선이 한 점에서 나가는 세 반직선이라는 것과, 부등식 세 개를 만족하는 일반적인 이차식의 분할이 삼각형 네 개라는 것을 적는다. (2)의 계수는 이 사이트가 고른 것이고 그 부등식 세 개를 만족한다."
+    note: "출처는 직선이 한 점에서 나가는 세 반직선이라는 것과, 부등식 세 개를 만족하는 일반적인 이차식의 분할이 삼각형 네 개이고 안쪽의 변이 셋이라는 것을 적는다. (2)의 계수는 그 부등식 세 개를 만족한다."
   - ref: richter-gebert-sturmfels-theobald-first-steps
-    loc: "3 절, Proposition 3.5 다음 문단, p.11"
+    loc: "3 절, Example 3.4, p.9–10, Proposition 3.5 다음 문단, p.11"
     checked: original
-    note: "출처는 계수가 일반적이면 분할이 삼각형 분할이라고 적는다. (3)은 계수가 특별해서 그렇지 않은 경우이다."
+    note: "출처는 계수가 일반적이면 분할이 삼각형 분할이라고 적는다. (3)은 계수가 특별해서 그렇지 않은 경우이다. Example 3.4 는 열대 이차곡선을 계수에 따라 나눈다. (2)는 반직선에 놓이지 않은 꼭짓점이 하나 있는 경우 d 에 들고, 그 경우의 부등식 하나가 등식이 되면 두 직선의 합집합이라고 출처는 적는다."
+  - ref: brugalle-et-al-tropical-geometry
+    loc: "2.1 절, Example 2.1, p.6, Figure 2, p.7, 2.2 절, Example 2.4, p.7–8, Figure 3, p.8"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 열대 직선의 칸과 쌍대 분할은 (1)의 것이다. 그림 2 와 3 은 열대 이차곡선 두 개와 그 분할을 그린다."
+  - ref: gathmann-tropical-algebraic-geometry
+    loc: "1.4 절, p.6, 2.2 절의 끝, p.10–11"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 출처는 상수항이 없는 경우에 볼록 껍질의 꼭짓점이 아닌 지수를 빼도 곡선이 그대로라고 적는다. (5)와 같은 생각이다. p.10–11 은 분할의 평행사변형이 두 선분이 엇갈리는 점에 대응한다고 적으며, (3)의 t = 0 인 경우가 그런 모양이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

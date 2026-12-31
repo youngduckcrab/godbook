@@ -22,6 +22,14 @@ sources:
     loc: "1절 Introduction, Tree-Metric Theorem, p.1–2"
     checked: original
     note: "겹치는 원소를 허락하는 진술의 출처이다."
+  - ref: develin-sturmfels-tropical-convexity
+    loc: "5절, Theorem 28, p.17"
+    checked: original
+    note: "출처는 나무 거리라는 것과 네 점 조건이 같다는 것을 정리의 (1)과 (5)로 넣고 Buneman 과 Zaretsky 의 것으로 돌린다."
+  - ref: speyer-sturmfels-tropical-grassmannian
+    loc: "4절, 식 (6), p.9"
+    checked: original
+    note: "출처는 네 점 조건을 문헌에서 인용하고, 나무를 되찾는 방법으로 Additive Linkage Algorithm 을 든다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -11,17 +11,25 @@ requires: [tropical-polynomial-in-several-variables, tropical-polynomial-in-one-
 proof: full
 sources:
   - ref: maclagan-introduction-to-tropical-geometry
-    loc: "1 절, Definition 1.3, p.2"
+    loc: "1 절, Definition 1.3 과 Example 1.4, p.2, Figure 2, p.3"
     checked: original
-    note: "출처는 최솟값이 적어도 두 번 나오는 점의 집합으로 정한다. (1)은 이 정의를 함수의 성질로 바꾸어 읽는 것이다."
+    note: "출처는 함수가 미분가능하지 않은 점의 집합으로 정하고, 그것이 최솟값이 적어도 두 번 나오는 점의 집합이라고 이어 적는다. 이 항목은 둘째 말을 정의로 삼는다. Example 1.4 의 열대 직선은 예시 '평면의 열대 직선'의 것이다."
   - ref: speyer-sturmfels-tropical-mathematics
-    loc: "3 절 Curves, p.6"
+    loc: "3 절 Curves, p.6–7"
     checked: original
-    note: "출처는 두 번 이상 최솟값이 나온다는 것과 함수가 일차가 아니라는 것이 같다고 적고, 한 변수이면 근의 집합이라고 적는다. (1)과 (5)에 해당한다."
+    note: "출처는 두 번 이상 최솟값이 나온다는 것과 함수가 일차가 아니라는 것이 같다고 적고, 한 변수이면 근의 집합이라고 적는다. (1)과 (5)에 해당한다. p.7 은 열대 직선이 한 점에서 나가는 세 반직선이라고 적는다."
   - ref: richter-gebert-sturmfels-theobald-first-steps
     loc: "3 절, p.8"
     checked: original
-    note: "출처는 열대 초곡면을 함수가 일차가 아닌 점의 집합으로 정한다."
+    note: "출처는 열대 초곡면을 함수가 일차가 아닌 점의 집합으로 정하고, 같은 말로 최솟값이 둘 이상의 일차함수에서 나오는 점의 집합이라고 적는다."
+  - ref: gathmann-tropical-algebraic-geometry
+    loc: "2.1 절, p.9"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 출처는 두 열대 다항식의 곱의 열대 곡선이 두 곡선의 합집합이라는 것을 평면의 경우에 적는다. 예시 '두 일차식의 곱'과 같은 생각이다."
+  - ref: brugalle-et-al-tropical-geometry
+    loc: "2.1 절과 Example 2.1, p.6"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 출처는 서로 다른 두 지수가 같은 값을 주는 점의 집합으로 평면의 경우를 정하고, 세 반직선으로 된 열대 직선을 예로 든다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

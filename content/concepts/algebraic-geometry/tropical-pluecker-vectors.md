@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 거리 D 가 나무 거리인 것과 −D 가 열대 그라스만의 점인 것이 같다고 적는다. 이 항목의 (2)는 거리가 아닌 벡터도 다루려고 원소마다 상수를 더하는 것을 허락한 꼴이다."
   - ref: speyer-sturmfels-tropical-grassmannian
-    loc: "3절, Theorem 3.4, p.6; 4절, Theorem 3.4 의 증명, p.10"
+    loc: "3절, φ 의 정의와 Example 3.2, Theorem 3.4, p.6; 4절, B_σ 와 Theorem 4.2, p.9–10, Theorem 3.4 의 증명, p.10–12"
     checked: original
-    note: "세 항으로 된 플뤼커 관계와 네 점 조건을 잇는 출처이다. 출처가 말하는 열대 그라스만의 복합체 구조는 이 항목에서 다루지 않는다."
+    note: "세 항으로 된 플뤼커 관계와 네 점 조건을 잇는 출처이다. φ 의 상을 더하는 것은 원소마다 상수를 더하는 것이고, B_σ 는 −w 가 나무가 주는 거리인 벡터에 φ 의 상을 더한 집합이다. (2)와 같은 꼴이다. 출처가 말하는 열대 그라스만의 복합체 구조는 이 항목에서 다루지 않는다."
+  - ref: pachter-sturmfels-phylogenomics
+    loc: "7절 Phylogenetic Combinatorics, p.31"
+    checked: original
+    note: "출처는 나무 거리 전체의 공간이 열대 그라스만 Gr_{2,n} 이라고 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31
