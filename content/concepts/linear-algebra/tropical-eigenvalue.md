@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, finite-set, maximu
 proof: full
 sources:
   - ref: akian-bapat-gaubert-min-plus
-    loc: "2.1절 Min-plus spectral theorem, Theorem 2.1 과 식 (2), p.4, 식 (3), p.5"
+    loc: "2.1절 Min-plus spectral theorem, 첫 문단과 Theorem 2.1, 식 (2), p.4, 식 (3)과 그 다음 문단, p.5"
     checked: original
-    note: "출처는 G(A) 가 강하게 연결된 행렬을 irreducible 이라 하고, 그런 행렬의 고윳값이 하나뿐이며 식 (2), (3) 의 값이라는 것을 책 [BCOQ92, Th. 3.23] 을 가리키며 적는다. 고윳값이 실수일 때로 한정한 정의와 (1)–(5)의 증명은 이 사이트에서 적은 것이다."
+    note: "출처는 G(A) 가 강하게 연결된 행렬을 irreducible 이라 하고, 그런 행렬의 고윳값이 하나뿐이며 식 (2), (3) 의 값이라는 것을 책 [BCOQ92, Th. 3.23] 을 가리키며 적는다. 임계 순환과 임계 꼭짓점의 정의는 식 (3) 다음 문단에 있다. 고윳값이 실수일 때로 한정한 정의와 (1)–(5)의 증명은 이 사이트에서 적은 것이다."
   - ref: sturmfels-tran-tropical-eigenvectors
     loc: "1절 Introduction 의 식 (1), p.1; 2절 Tropical Eigenvalues and Eigenvectors, p.2"
     checked: original
-    note: "출처는 최댓값(max) 규약이고 성분이 모두 실수인 행렬만 다룬다. 그래서 고윳값이 순환 평균의 최댓값이다. 성분의 부호를 모두 바꾸면 이 항목의 꼴이 된다."
+    note: "출처는 최댓값(max) 규약이고 성분이 모두 실수인 행렬만 다룬다. 그래서 고윳값이 순환 평균의 최댓값이다. 행렬과 벡터의 성분의 부호를 모두 바꾸면 이 항목의 꼴이 된다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

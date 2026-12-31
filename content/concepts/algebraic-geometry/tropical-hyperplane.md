@@ -11,13 +11,13 @@ requires: [real-number-arithmetic, order-properties-of-reals, matrix, minor-matr
 proof: full
 sources:
   - ref: richter-gebert-sturmfels-theobald-first-steps
-    loc: "5절 Solving linear equations using Cramer's rule, Theorem 5.3 과 그 앞의 식 (11), (12), p.18"
+    loc: "5절 Solving linear equations using Cramer's rule, Theorem 5.3 과 그 앞의 식 (11), (12), p.18; 2절, Example 2.4, p.5; 7절 Incidence Theorems and Tropical Cinderella, stable join 의 정의, p.26"
     checked: original
-    note: "출처는 k × n 행렬의 행들이 정하는 k 개의 열대 초평면의 교집합 (12) 안에, 열대 k × k 소행렬식으로 쓴 안정한 교집합 (11) 이 들어 있다는 것을 보인다. k = n − 1 이면 (11) 은 소행렬식을 좌표로 하는 한 점이고, 점과 계수의 역할을 바꾸면((1)의 (ii)) 이 항목의 (2)가 된다. 이 항목은 두 행이 같은 행렬의 최소 치환이 짝을 이룬다는 것으로 바로 증명한다. 안정하다는 것과 유일성은 다루지 않는다."
+    note: "출처는 k × n 행렬의 행들이 정하는 k 개의 열대 초평면의 교집합 (12) 안에, 열대 k × k 소행렬식으로 쓴 안정한 교집합 (11) 이 들어 있다는 것을 보인다. k = n − 1 이면 (11) 은 소행렬식을 좌표로 하는 한 점이고, 점과 계수의 역할을 바꾸면((1)의 (ii)) 이 항목의 (2)가 된다. 이 항목은 두 행이 같은 행렬의 최소 치환이 짝을 이룬다는 것으로 바로 증명한다. 안정하다는 것과 유일성은 다루지 않는다. 평면의 열대 직선이 한 점에서 나가는 세 반직선이라는 (3)의 (i)은 Example 2.4 이고, (3)의 (ii)의 세 계수는 p.26 에서 열대 외적으로 정한 두 점의 stable join 의 계수와 같다. 반례 '두 점을 지나는 열대 직선이 여럿인 예'는 두 점을 지나는 열대 직선이 무한히 많을 수 있고 그때에도 정해진 하나를 고른다는 p.26 의 설명과 같은 발상이다."
   - ref: speyer-sturmfels-tropical-mathematics
-    loc: "5절 Tropical Linear Spaces, 첫 문단, p.11"
+    loc: "5절 Linear Spaces, 첫 문단, p.11; 3절 Curves, 직선의 예, p.7, Fact 4, p.7–8"
     checked: original
-    note: "열대 초평면의 정의의 출처이다."
+    note: "열대 초평면의 정의의 출처이다. p.7 은 평면의 직선이 점 (c − a, c − b) 에서 북쪽, 동쪽, 남서쪽으로 나가는 세 반직선이라고 적으며, (3)의 (i)과 같다. Fact 4 는 일반적인 위치의 두 점을 지나는 직선이 하나뿐이라고 증명 없이 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

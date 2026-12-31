@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "출처는 퓌죄 급수체를 로랑 급수체의 합집합으로 소개하고 값매김을 가장 낮은 지수로 정한다. 체가 된다는 것은 증명하지 않는다. 기호 ℂ{{t}}는 출처의 것이다."
   - ref: markwig-generalised-puiseux-series
-    loc: "Definition 1 (c), Definition 3, Remark 4 (pp.3–5)"
+    loc: "첫머리의 ℂ{{t}}의 소개 (p.1), Definition 1 (c) (p.3), Definition 3 (p.4), Remark 4 (pp.4–5)"
     checked: original
-    note: "출처는 실수 지수를 허락하고 지수의 집합이 유한하거나 무한대로 가는 증가 수열인 더 큰 체를 다룬다. 급수를 받침이 제한된 함수로 정하고 합과 곱을 함수로 적는 방식은 출처를 따르되, 정의역을 ℚ 로 하고 분모가 한 수로 묶이는 것만 허락했다. 출처가 자명하다고 적는 체의 공리는 형식적 멱급수환으로 옮겨 증명했다."
+    note: "출처는 실수 지수를 허락하고 지수의 집합이 유한하거나 무한대로 가는 증가 수열인 더 큰 체를 다룬다. 급수를 받침이 제한된 함수로 정하고 합과 곱을 함수로 적는 방식은 출처를 따르되, 정의역을 ℚ 로 하고 분모가 한 수로 묶이는 것만 허락했다. 합과 곱이 다시 그런 급수이고 체를 이룬다는 것을 출처는 분명하다고만 적으며, 이 항목은 체의 공리를 형식적 멱급수환으로 옮겨 증명한다."
+  - ref: gathmann-tropical-algebraic-geometry
+    loc: "1.2절 Tropical curves via varieties over the field of Puiseux series (p.3)"
+    checked: original
+    note: "출처는 지수의 집합이 아래로 유계이고 분모가 유한 개인 급수로 퓌죄 급수를 정하고, 가장 작은 지수를 값매김이라 한다. 이 항목의 정의와 같은 조건이다. 체라는 것은 증명 없이 쓴다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

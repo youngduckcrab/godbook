@@ -10,17 +10,21 @@ summary: 한 변수 열대 다항식은 기울기가 음이 아닌 정수인 일
 requires: [tropical-semiring, maximum-of-finite-set, order-properties-of-reals, absolute-value, sumset, number-groups, continuous-function, convex-function]
 sources:
   - ref: speyer-sturmfels-tropical-mathematics
-    loc: "2 절 Polynomials, p.3–6"
+    loc: "2 절 Polynomials, p.3–6, 3 절 Curves 의 첫 문단, p.6"
     checked: original
-    note: "출처는 열대 다항식을 유한 개의 정수 계수 일차함수의 최솟값으로 보고, 연속이고 조각마다 일차이며 오목하다고 적는다. 근은 일차인 조각이 바뀌는 자리라고 말하고, 중복도는 기본정리에서 인수의 개수로 나타낸다. 이 항목은 최솟값을 주는 항의 집합으로 근과 중복도를 정하고, 그것이 함수만으로 정해진다는 것을 (3)에서 보인다."
+    note: "출처는 열대 다항식을 유한 개의 정수 계수 일차함수의 최솟값으로 보고, 연속이고 조각마다 일차이며 오목하다고 적는다. 삼차식에서 일차가 아니게 되는 자리를 그래프의 근이라 부르고, 3 절에서 최솟값이 두 번 이상 나오는 점의 집합을 정한 뒤 변수가 하나이면 그것이 근의 집합이라고 적는다. 중복도라는 말은 쓰지 않고, 겹친 근은 (x ⊕ 1)² 과 같은 인수분해로 나타난다. 반례 '계수가 다른데 함수로서 같은 두 다항식'은 p.6 의 이차식 x² ⊕ 17 ⊙ x ⊕ 2 의 예와 같은 발상이다. 이 항목은 최솟값을 주는 항의 집합으로 근과 중복도를 정하고, 그것이 함수만으로 정해진다는 것을 (3)에서 보인다."
   - ref: brugalle-et-al-tropical-geometry
-    loc: "1.3 절, Definition 1.1, p.4"
+    loc: "1.3 절, Definition 1.1 과 그 앞 문단, Example 1.3, p.4"
     checked: original
-    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 두 항이 함께 최댓값을 주는 점을 근으로, 그런 두 항의 차수의 차 가운데 가장 큰 것을 위수로 정한다. 출처는 무한대도 근으로 세고, 이 항목은 실수인 근만 센다."
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 두 항이 함께 최댓값을 주는 점을 근으로, 그런 두 항의 차수의 차 가운데 가장 큰 것을 위수로 정한다. 앞 문단에서 그래프가 꺾이는 점과 같고 위수가 양쪽 기울기의 차라고 적는다. (3)에 해당한다. 반례 '계수가 다른데 함수로서 같은 두 다항식'의 두 함수는 Example 1.3 의 0 + x² 과 (0 + x)² 의 부호를 바꾼 것에 해당한다. 출처는 무한대도 근으로 세고, 이 항목은 실수인 근만 센다."
   - ref: grigg-manwaring-tropical-algebra
-    loc: "2 절, p.2"
+    loc: "2 절, p.2, 4 절, Definition 4.1 과 그 앞 문단, p.7"
     checked: original
-    note: "출처는 계수와 변수를 유리수로 두고, 모든 점에서 값이 같은 두 다항식을 functionally equivalent 라 하여 다항식과 함수를 구별한다."
+    note: "출처는 계수와 변수를 유리수로 두고, 모든 점에서 값이 같은 두 다항식을 functionally equivalent 라 하여 다항식과 함수를 구별하고, 가운데 계수만 다른 두 이차식을 예로 든다. 4 절에서는 값이 무한대가 되는 점으로는 근을 정할 수 없다고 말한 뒤, 두 항 이상이 최솟값을 주는 점의 집합을 tropical zero locus 라 한다."
+  - ref: maclagan-introduction-to-tropical-geometry
+    loc: "1 절, Example 1.2 (1), Definition 1.3, Example 1.4, p.2"
+    checked: original
+    note: "출처는 최솟값이 두 번 이상 나오는 점의 집합을 변수가 n 개인 열대 다항식에 대해 정하고, 그것이 미분할 수 없는 점의 집합이라고 적는다. 예시 '이차 다항식 하나'는 근이 1, 2, 4 인 삼차식을 다룬 Example 1.2 (1), Example 1.4 와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

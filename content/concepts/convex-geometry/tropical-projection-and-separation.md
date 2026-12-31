@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, maximum-of-finite-
 proof: full
 sources:
   - ref: develin-sturmfels-tropical-convexity
-    loc: "2절, Proposition 5, p.4; 3절, Proposition 9 와 그 증명, p.5–6"
+    loc: "2절, Proposition 5, p.4; 3절, 점의 type 의 정의와 Example 8, Proposition 9 와 그 증명, p.5–6"
     checked: original
-    note: "(3)이 Proposition 5, (4)가 Proposition 9 이고 (1)의 사영은 그 증명의 식 (4)이다. 출처의 분리 초평면은 한 점을 가운데에 두고 작은 양수만큼 옮긴 것이고, 이 항목은 옮기지 않고 부등호가 엄격한 반공간을 쓴다."
+    note: "(3)이 Proposition 5, (4)가 Proposition 9 이고 (1)의 사영은 그 증명의 식 (4)이다. (2)의 조건은 출처의 말로 x 의 type 의 성분이 모두 공집합이 아니라는 것이다. 예시 '껍질에 드는지 판정하기'는 평면의 세 점에 대한 type 을 구한 Example 8 과 같은 발상이다. 출처의 분리 초평면은 한 점을 가운데에 두고 작은 양수만큼 옮긴 것이고, 이 항목은 옮기지 않고 부등호가 엄격한 반공간을 쓴다. 반례 '등호를 허락한 반공간에는 x 도 들어가는 예'에서 작은 양수만큼 옮기는 것이 출처의 식 (5)와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

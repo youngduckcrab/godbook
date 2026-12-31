@@ -10,9 +10,9 @@ summary: 두 점의 모든 열대 결합을 품는 집합이 열대 볼록집합
 requires: [real-number-arithmetic, order-properties-of-reals, maximum-of-finite-set, mathematical-induction, tropical-semiring, tropical-hyperplane]
 sources:
   - ref: develin-sturmfels-tropical-convexity
-    loc: "1절 Introduction, 식 (1)과 그 앞의 두 문단, p.1; 2절, Theorem 2, p.2, Proposition 3, p.3, Proposition 4, p.4, Proposition 6, p.4–5"
+    loc: "1절 Introduction, 식 (1)과 그 앞뒤, p.1; 2절, Theorem 2, p.2–3, Proposition 3, p.3, Proposition 4, p.4, Proposition 6, p.4–5, Corollary 7 뒤의 문단, p.5"
     checked: original
-    note: "정의와 (1)–(3), (5)의 출처이다. 출처의 Proposition 6 은 열대 초평면이 열대 볼록이라는 것이고, 이 항목의 (4)는 반공간을 먼저 보이고 초평면을 반공간의 교집합으로 얻는다. 출처는 정의에 모든 실수 a, b 를 허락하고 이 항목도 그렇게 한다."
+    note: "정의와 (1)–(3), (5)의 출처이다. 출처의 Proposition 6 은 열대 초평면이 열대 볼록이라는 것이고, 이 항목의 (4)는 반공간을 먼저 보이고 초평면을 반공간의 교집합으로 얻는다. 출처는 Corollary 7 뒤에서 열대 초평면이 공간을 n 개의 볼록한 뿔로 나누고 그 하나하나가 열대 볼록이라고 증명 없이 적는다. 출처는 정의에 모든 실수 a, b 를 허락하고 이 항목도 그렇게 한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

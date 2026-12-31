@@ -11,9 +11,9 @@ requires: [valuation-on-a-field, tropicalization-of-a-polynomial, tropical-polyn
 proof: full
 sources:
   - ref: maclagan-introduction-to-tropical-geometry
-    loc: "2절 Tropical varieties, Example 2.1 (p.3–4), Definition 2.2 (p.4)"
+    loc: "2절 Tropical varieties, Example 2.1 (p.3–4), Definition 2.2와 Example 2.3 (p.4)"
     checked: original
-    note: "두 값매김의 예와 열대화의 정의는 출처의 것이다. 다항식과 행렬의 예는 이 사이트에서 만들었다."
+    note: "두 값매김의 예와 열대화의 정의는 출처의 것이다. (1)–(3)처럼 유리수 계수 다항식을 2진 값매김으로 열대화하는 것은 Example 2.3 과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

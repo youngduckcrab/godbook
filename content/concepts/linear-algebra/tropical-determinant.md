@@ -10,13 +10,13 @@ summary: 정사각 실수 행렬에서 행마다 열을 하나씩 겹치지 않�
 requires: [real-number-arithmetic, order-properties-of-reals, matrix, transpose, minor-matrix, symmetric-group, order-of-symmetric-group, maximum-of-finite-set, finite-sum-of-reals, sum-over-a-finite-set, birkhoff-von-neumann-theorem, tropical-semiring]
 sources:
   - ref: richter-gebert-sturmfels-theobald-first-steps
-    loc: "5절 Solving linear equations using Cramer's rule, p.17"
+    loc: "5절 Solving linear equations using Cramer's rule, p.17; 6절 Quadratic curves through four given points, Theorem 6.3 의 증명, p.25"
     checked: original
-    note: "열대 행렬식과 열대 특이의 정의, 배정 문제와의 관계의 출처이다. (2)와 (3)은 이 사이트에서 뒤의 증명에 쓰려고 적은 것이다."
+    note: "열대 행렬식과 열대 특이의 정의, 배정 문제와의 관계의 출처이다. 출처는 성분에 +∞ 도 허락하고, 이 항목은 실수만 다룬다. (3)은 출처가 Theorem 6.3 의 증명에서 증명 없이 쓰는 열대 라플라스 전개(tropical Laplace expansion)를 어느 행에서나 되는 진술로 적고 증명한 것이다."
   - ref: develin-santos-sturmfels-tropical-rank
-    loc: "1절 Introduction, Definition 1.3, p.1"
+    loc: "1절 Introduction, Definition 1.3, p.1, 마지막 문단, p.2–3"
     checked: original
-    note: "출처도 최솟값이 둘 이상의 치환에서 나올 때 정사각 행렬이 tropically singular 라고 정한다."
+    note: "출처도 최솟값이 둘 이상의 치환에서 나올 때 정사각 행렬이 tropically singular 라고 정한다. 전치하거나 행과 열에 상수를 열대로 곱해도 열대 랭크가 변하지 않는다는 것을 쉽게 확인된다고만 적는데, (2)의 (iv)와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

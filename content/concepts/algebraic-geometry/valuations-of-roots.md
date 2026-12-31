@@ -11,13 +11,21 @@ requires: [tropicalization-of-a-polynomial, valuation-on-a-field, tropical-semir
 proof: full
 sources:
   - ref: einsiedler-kapranov-lind-amoebas
-    loc: "2.1절, Example 2.1.3 (p.4)"
+    loc: "2.1절, Theorem 2.1.1 (p.3), Example 2.1.3 (p.4)"
     checked: original
-    note: "출처는 근의 값매김이 뉴턴 다각형의 변의 기울기에 음의 부호를 붙인 것이라고 적고 다른 책을 가리킨다. 이 항목은 중복도까지 넣은 진술을 열대화의 곱의 성질로 증명한다."
+    note: "출처는 근의 값매김이 뉴턴 다각형의 변의 기울기에 음의 부호를 붙인 것이라고 적고 다른 책을 가리킨다. 변수가 하나인 Theorem 2.1.1 이 이 사실이고, (3)의 집합의 등식에 해당한다. 이 항목은 중복도까지 넣은 진술을 열대화의 곱의 성질로 증명한다."
   - ref: maclagan-introduction-to-tropical-geometry
     loc: "2절 Tropical varieties, Definition 2.2 (p.4)"
     checked: original
     note: "열대화의 정의."
+  - ref: akian-bapat-gaubert-min-plus
+    loc: "2.2절, Lemma 2.11 (p.8), 3.2절, Theorem 3.1과 그 뒤의 설명 (p.13)"
+    checked: original
+    note: "Lemma 2.11 은 열대 근이 주어진 수들인 것을 계수의 부등식과 근이 갈리는 자리의 등식으로 나타내며, (4)의 열대 다항식 쪽 꼴이다. Theorem 3.1 은 계수가 작은 매개변수의 거듭제곱처럼 움직이는 다항식의 근의 지수가 열대 근이라는 것이고, 이 항목의 값매김 대신 점근식을 다룬다."
+  - ref: brugalle-et-al-tropical-geometry
+    loc: "1.4절 Relation to classical algebra, Theorem 1.4 (p.5–6)"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 매개변수를 갖는 복소 다항식의 근의 로그가 열대 근으로 수렴하고 열대 근의 위수가 그리로 가는 근의 개수라고 증명 없이 적는다. (2)와 같은 내용을 극한으로 적은 것이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

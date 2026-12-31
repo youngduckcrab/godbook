@@ -13,11 +13,11 @@ sources:
   - ref: akian-bapat-gaubert-min-plus
     loc: "2.1절 Min-plus spectral theorem, Theorem 2.3, p.5, Proposition 2.5, p.6"
     checked: original
-    note: "(2)가 Theorem 2.3 의 앞 문장이고 (1)의 등식이 Proposition 2.5 이다. 출처는 두 정리의 증명을 다른 문헌을 가리켜 대신한다. 출처의 Theorem 2.3 은 임계 류마다 하나씩 고른 열이 가장 작은 생성 집합이라는 것까지 말하는데, 이 항목은 (3)만 보인다."
+    note: "(2)가 Theorem 2.3 의 앞 문장이고 (1)의 등식이 Proposition 2.5 이다. 출처는 두 정리의 증명을 다른 문헌을 가리켜 대신한다. 출처의 Theorem 2.3 은 임계 류마다 하나씩 고른 열이 극소인 생성 집합이라는 것까지 말하는데, 이 항목은 (3)만 보인다."
   - ref: sturmfels-tran-tropical-eigenvectors
-    loc: "2절 Tropical Eigenvalues and Eigenvectors, 식 (3)과 (4), p.2"
+    loc: "2절 Tropical Eigenvalues and Eigenvectors, 식 (3)과 (4), p.2, 식 (5)와 그 앞, p.3"
     checked: original
-    note: "(4)는 식 (3)의 선형계획 문제를 최솟값(min) 규약으로 옮긴 것이다. 출처는 이것을 알려진 사실로 적고 강한 쌍대성으로 순환 평균과 잇는다. 이 항목은 순환을 따라 더하는 것으로 바로 보인다."
+    note: "출처는 최댓값(max) 규약이고 부호를 바꾸어 읽는다. (4)는 식 (3)의 선형계획 문제를 최솟값(min) 규약으로 옮긴 것이다. 출처는 이것을 알려진 사실로 적고 강한 쌍대성으로 순환 평균과 잇는다. 이 항목은 순환을 따라 더하는 것으로 바로 보인다. 예시 '임계 순환이 둘인 행렬'과 '임계 순환이 하나인 행렬'은 고유벡터가 상수 차이를 빼고 하나뿐인 것이 임계 순환들의 합집합이 연결된 것과 같다는 p.3 의 사실과 같은 발상이다. 고유벡터를 임계 꼭짓점까지 가는 경로의 무게로 적는 것은 식 (5)이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

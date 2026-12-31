@@ -13,19 +13,19 @@ sources:
   - ref: grigg-manwaring-tropical-algebra
     loc: "4 절, Fundamental Theorem 과 식 (4), p.6–7, Definition 4.1 과 Theorem 4.2, p.7–8"
     checked: original
-    note: "출처는 계수와 변수를 유리수로 두고 순서가 있는 체로 넓힐 수 있다고 적는다. 증명은 최소 계수를 써서 이웃한 계수의 차를 근으로 하는 곱을 만들고 원래 다항식과 견주는 것이다. 이 항목은 최소 계수를 쓰지 않고, 근과 근 사이에서 두 함수의 기울기와 끝값이 같다는 것을 차례로 보인다."
+    note: "출처는 계수와 변수를 유리수로 두고 순서가 있는 체로 넓힐 수 있다고 적는다. 증명은 최소 계수를 써서 이웃한 계수의 차를 근으로 하는 곱을 만들고 원래 다항식과 견주는 것이다. 반례 '계수까지 같지는 않은 인수분해'는 1 절(p.2)의 x² ⊕ 4x ⊕ 6 과 (x ⊕ 3)² 의 예와 같은 발상이다. 이 항목은 최소 계수를 쓰지 않고, 근과 근 사이에서 두 함수의 기울기와 끝값이 같다는 것을 차례로 보인다."
   - ref: speyer-sturmfels-tropical-mathematics
     loc: "2 절, Fundamental Theorem of Tropical Algebra 와 그 앞뒤, p.5–6"
     checked: original
-    note: "출처는 모든 열대 다항식 함수가 열대 일차 함수의 곱으로 유일하게 쓰인다고 적고, 인수분해가 다항식이 아니라 함수에 대한 것임을 이차식의 예로 보인다."
+    note: "출처는 모든 열대 다항식 함수가 열대 일차 함수의 곱으로 유일하게 쓰인다고 적고, 인수분해가 다항식이 아니라 함수에 대한 것임을 이차식의 예로 보인다. 예시 '삼차 다항식의 인수분해'는 p.5 의 식 (3)과 같은 꼴이다."
   - ref: brugalle-et-al-tropical-geometry
-    loc: "1.3 절, Proposition 1.2, p.4"
+    loc: "1.3 절, Proposition 1.2 와 Example 1.3, p.4, 연습문제 1 의 (4), (5), p.6"
     checked: original
-    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 무한대도 근으로 세어 차수가 d 인 다항식의 근이 중복도까지 d 개라고 적고, 증명은 연습문제로 남긴다. 이 항목의 m 은 무한대인 근의 위수에 해당한다."
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 무한대도 근으로 세어 차수가 d 인 다항식의 근이 중복도까지 d 개라고 적고, 증명은 연습문제 1 의 (5)로 남긴다. 위수가 k 인 근이면 일차식의 k 제곱이 인수로 나온다는 것은 연습문제 1 의 (4)이다. 반례 '계수까지 같지는 않은 인수분해'는 Example 1.3 의 둘째 식과 같은 함수를 다룬다. 이 항목의 m 은 무한대인 근의 위수에 해당한다."
   - ref: akian-bapat-gaubert-min-plus
-    loc: "2.2 절, Theorem 2.9, p.7"
+    loc: "2.2 절, Theorem 2.9, p.7, Proposition 2.10, p.8"
     checked: original
-    note: "출처는 근이 함수의 꺾이는 점이고 중복도가 기울기의 변화량이라는 꼴로 적는다."
+    note: "Theorem 2.9 는 다항식 함수가 일차식의 곱으로 한 가지로 쓰인다는 것이고, Cuninghame-Green 과 Meijer 의 논문을 가리킨다. 출처는 그 인수에서 근과 중복도를 정하고, 근이 미분할 수 없는 점이며 중복도가 기울기의 변화량이라는 것을 Proposition 2.10 에 둔다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

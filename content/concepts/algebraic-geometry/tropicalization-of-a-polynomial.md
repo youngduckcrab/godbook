@@ -11,13 +11,17 @@ requires: [valuation-on-a-field, tropical-semiring, tropical-polynomial-in-one-v
 proof: full
 sources:
   - ref: maclagan-introduction-to-tropical-geometry
-    loc: "2절 Tropical varieties, Definition 2.2와 그 뒤의 설명 (p.4)"
+    loc: "2절 Tropical varieties, Definition 2.2와 Example 2.3, 그 뒤의 설명 (p.4)"
     checked: original
-    note: "정의는 출처의 것에서 변수가 하나이고 지수가 $0$ 이상인 경우이다. 출처는 단항식을 곱하는 경우의 (1)만 적는다. (1)의 일반적인 경우의 증명은 가우스 보조정리의 증명을 본떠 이 사이트에서 썼다."
+    note: "정의는 출처의 것에서 변수가 하나이고 지수가 $0$ 이상인 경우이다. 출처는 단항식을 곱하는 경우의 (1)만 적는다. (1)의 일반적인 경우의 증명은 가우스 보조정리의 증명을 본떠 이 사이트에서 썼다. 예시 '2진 값매김으로 본 이차식'은 변수가 둘인 이차식을 2진 값매김으로 열대화한 Example 2.3 과 같은 발상이다."
   - ref: einsiedler-kapranov-lind-amoebas
-    loc: "2.1절, Lemma 2.1.4의 증명 (p.4)"
+    loc: "2.1절, 식 (2.1.1) (p.3), Lemma 2.1.4의 증명과 식 (2.1.2) (p.4)"
     checked: original
-    note: "(2)의 증명은 출처의 이 증명을 변수가 하나인 경우에 적은 것이다."
+    note: "(2)의 증명은 출처의 이 증명을 변수가 하나인 경우에 적은 것이다. (4)처럼 변수를 상수배하여 열대 근의 자리를 옮기는 것은 식 (2.1.2)에서 쓴다."
+  - ref: gathmann-tropical-algebraic-geometry
+    loc: "1.3절 Tropical curves as varieties over the max-plus semiring (p.4–5)"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 변수가 둘인 다항식에서 항들의 값매김의 최소가 두 번 이상 나와야 서로 지워진다고 설명한다. (2)와 같은 논법이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

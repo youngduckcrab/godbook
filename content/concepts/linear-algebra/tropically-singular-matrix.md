@@ -13,7 +13,11 @@ sources:
   - ref: richter-gebert-sturmfels-theobald-first-steps
     loc: "5절 Solving linear equations using Cramer's rule, Lemma 5.1, p.17"
     checked: original
-    note: "출처의 Lemma 5.1 이 (i)과 (iii)의 동치이다. 출처는 유리함수체 위로 행렬을 들어 올려 증명한다. 이 항목의 증명은 그것을 쓰지 않고 퍼텐셜과 클레이니 별만 쓰는 다른 증명이다."
+    note: "출처의 Lemma 5.1 이 (i)과 (iii)의 동치이다. 출처는 성분에 +∞ 도 허락한다. 출처는 유리함수체 위로 행렬을 들어 올려 증명한다. 이 항목의 증명은 그것을 쓰지 않고 퍼텐셜과 클레이니 별만 쓰는 다른 증명이다."
+  - ref: develin-santos-sturmfels-tropical-rank
+    loc: "2절 The Barvinok rank, 식 (2) 뒤의 예와 Figure 1, p.3"
+    checked: original
+    note: "예시 '행이 모두 놓이는 열대 초평면 찾기'는 열대 특이인 3 × 3 행렬의 세 열이 놓이는 열대 직선의 식을 적은 출처의 예와 같은 발상이다. 행렬은 다르다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

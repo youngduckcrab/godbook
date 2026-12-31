@@ -10,13 +10,13 @@ summary: 성분이 실수이거나 ∞ 인 행렬의 열대 합과 열대 곱을
 requires: [real-number-arithmetic, function, matrix, finite-set, mathematical-induction, recursion-theorem, codes-of-graphs-and-reachability, tropical-semiring]
 sources:
   - ref: akian-bapat-gaubert-min-plus
-    loc: "2절 Preliminaries 의 첫 문단, p.4 (행렬의 곱), 2.1절 Min-plus spectral theorem 의 첫 문단, p.4 (행렬의 그래프)"
+    loc: "2절 Preliminaries 의 둘째 문단, p.4 (행렬의 곱), 2.1절 Min-plus spectral theorem 의 첫 문단, p.4 (행렬의 그래프)"
     checked: original
     note: "출처는 최소합 반환의 영원을 𝟘 = +∞, 단위원을 𝟙 = 0 으로 쓰고, 성분이 𝟘 이 아닌 자리에 호를 둔 유향그래프를 G(A) 라 한다. 이 항목의 𝖣(A) 가 그것이다. (1)–(5)의 법칙은 출처가 익숙한 대수의 약속을 쓴다고만 적고 넘어간 것을 하나씩 적고 증명한 것이다."
   - ref: develin-sturmfels-tropical-convexity
     loc: "1절 Introduction, p.1"
     checked: original
-    note: "실수 벡터의 열대 합과 열대 스칼라배의 정의이다. 출처는 성분을 실수로만 두고, 이 항목은 ∞ 도 허락한다."
+    note: "실수 벡터의 열대 합과 열대 스칼라배의 정의이다. 분배법칙과 결합법칙이 성립한다고 증명 없이 적는다. 출처는 성분을 실수로만 두고, 이 항목은 ∞ 도 허락한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

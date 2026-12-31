@@ -13,11 +13,11 @@ sources:
   - ref: grigg-manwaring-tropical-algebra
     loc: "Definition 2.1, p.2, Lemma 2.2, p.3, 3 절, Definition 3.1 과 Lemma 3.2, 3.3 과 식 (1), p.3–5, Lemma 3.4, p.5–6"
     checked: original
-    note: "출처는 계수를 줄이면 함수가 달라지는 계수를 least coefficient 라 하고, 식 (1)로 최소 계수 다항식을 만들며, 이웃한 계수의 차가 늘어선다는 판정을 Lemma 3.4 에 둔다. 이 항목은 최소 계수를 F(x) − ix 의 최댓값으로 정한다. 식 (1)에서 가운데 계수를 따로 적은 부분은 이 항목의 (3)에서 두 지수가 같은 경우에 들어 있다."
+    note: "출처는 계수를 줄이면 함수가 달라지는 계수를 least coefficient 라 하고, 식 (1)로 최소 계수 다항식을 만들며, 이웃한 계수의 차가 늘어선다는 판정을 Lemma 3.4 에 둔다. (1)의 (i)에 해당하는, 최소 계수인 것과 그 항이 어느 점에서 최솟값을 주는 것이 같다는 판정은 Lemma 2.2 이다. 이 항목은 최소 계수를 F(x) − ix 의 최댓값으로 정한다. 식 (1)에서 가운데 계수를 따로 적은 부분은 이 항목의 (3)에서 두 지수가 같은 경우에 들어 있다."
   - ref: akian-bapat-gaubert-min-plus
-    loc: "2.2 절, Proposition 2.7 과 Theorem 2.8, p.7"
+    loc: "2.2 절, Proposition 2.7 과 Theorem 2.8, p.7, Proposition 2.10, p.8, Figure 1 과 그 설명, p.9"
     checked: original
-    note: "출처는 최소 계수에 해당하는 수를 함수에서 한 항을 뺀 것의 상한으로 적는다. 이 항목은 상한이 어느 점에서 나오는지도 보인다."
+    note: "출처는 최소 계수에 해당하는 수를 함수에서 지수와 변수의 곱을 뺀 것의 상한으로 적고, 그것이 같은 함수를 주는 다항식 가운데 가장 작은 것이며 계수를 볼록하게 만든 것의 값이라고 적는다. 이 항목은 상한이 어느 점에서 나오는지도 보인다. (2)의 차의 식은 Theorem 2.8 의 식 (6)이고, 근이 볼록한 꺾은선의 기울기의 부호를 바꾼 것이며 중복도가 그 기울기인 구간의 길이라는 (4)는 Proposition 2.10 이다. 예시 '뉴턴 다각형의 기울기'는 삼차식 하나의 꺾은선과 그래프를 나란히 그린 Figure 1 과 같은 발상이다."
   - ref: einsiedler-kapranov-lind-amoebas
     loc: "Example 2.1.3, p.4"
     checked: original

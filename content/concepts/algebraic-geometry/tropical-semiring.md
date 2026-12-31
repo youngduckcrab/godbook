@@ -12,15 +12,19 @@ sources:
   - ref: speyer-sturmfels-tropical-mathematics
     loc: "1 절 Arithmetic, p.1–3"
     checked: original
-    note: "출처는 실수 전체와 무한대를 합한 집합에 최솟값과 덧셈을 주어 tropical semiring 이라 하고, 교환법칙과 분배법칙과 두 항등원을 예와 함께 적는다. (4)의 (iii)을 출처는 p.3 에서 'Freshman’s Dream' 이라 부르고 3 제곱에서 확인한다. 한국어 이름 열대 반환은 이 사이트가 정한 것이다. 무한대와의 대소와 계산, 빈 합과 빈 곱의 약속을 진술에 모두 적은 것은 뒤에서 인용하기 위해서이다."
+    note: "출처는 실수 전체와 무한대를 합한 집합에 최솟값과 덧셈을 주어 tropical semiring 이라 하고, 교환법칙과 분배법칙과 두 항등원을 예와 함께 적는다. (4)의 (iii)을 출처는 p.3 에서 'Freshman’s Dream' 이라 부르고 3 제곱에서 확인한다. 곱셈의 항등원의 식은 p.2 에 x ⊙ 0 = 0 으로 인쇄되어 있고, 이 항목은 (1)의 (iii)에서 x ⊙ 0 = x 로 적는다. 예시 '열대 이항정리'는 p.3 의 열대 파스칼 삼각형과 3 제곱의 전개와 같은 발상이고, 확인 질문 '$4 \\oplus x = 6$인 $x \\in \\mathbb{R}_\\infty$가 있습니까? $4 \\odot x = 6$은 어떻습니까?'의 앞 물음은 p.2 의 3 ⊕ x = 10 에 해가 없다는 것과 같은 발상이다. 한국어 이름 열대 반환은 이 사이트가 정한 것이다. 무한대와의 대소와 계산, 빈 합과 빈 곱의 약속을 진술에 모두 적은 것은 뒤에서 인용하기 위해서이다."
   - ref: maclagan-introduction-to-tropical-geometry
+    loc: "1 절, Definition 1.1 과 그 다음 두 문단, Example 1.2 뒤의 문단, p.2"
+    checked: original
+    note: "출처는 곱셈을 ⊗ 로 쓴다. 덧셈의 역원을 뺀 환의 공리가 모두 성립하므로 semiring 이라 한다고 적고, 합의 거듭제곱에 관한 (4)의 (iii)도 'Freshman’s dream' 이라는 이름으로 적는다. x ⊕ 2 = 5 에 해가 없다는 것을 들어 다항식의 방정식을 푸는 뜻을 새로 정해야 한다고 말한다."
+  - ref: brugalle-et-al-tropical-geometry
+    loc: "1.1 절 Tropical semi-field, p.3, 연습문제 1 의 (1), p.6"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 덧셈의 역원을 뺀 체의 공리가 모두 성립하므로 semi-field 라 부르고, 덧셈이 멱등이어서 원소를 더 넣어도 뺄셈을 만들 수 없다고 적는다. 멱등이면 왜 덧셈의 역원이 있을 수 없는지는 연습문제 1 의 (1)로 묻는다. (2)와 같은 발상이다. (4)의 (iii)은 계산의 보기 가운데 하나로 적혀 있다."
+  - ref: grigg-manwaring-tropical-algebra
     loc: "1 절, Definition 1.1 과 그 다음 문단, p.2"
     checked: original
-    note: "출처는 곱셈을 ⊗ 로 쓴다. 덧셈의 역원을 뺀 환의 공리가 모두 성립하므로 semiring 이라 한다고 적고, 합의 거듭제곱에 관한 (4)의 (iii)도 적는다."
-  - ref: brugalle-et-al-tropical-geometry
-    loc: "1.1 절 Tropical semi-field, p.3"
-    checked: original
-    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 0 이 아닌 수에 곱셈의 역원이 있으므로 semi-field 라 부르고, 덧셈이 멱등이어서 원소를 더 넣어도 뺄셈을 만들 수 없다는 것을 연습문제 1 의 (1)로 묻는다."
+    note: "출처는 유리수에 무한대를 더한 집합에서 같은 연산을 정하고, 덧셈의 역원은 없지만 a 의 곱셈의 역원은 보통의 −a 라고 적는다. (3)에 해당한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

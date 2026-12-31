@@ -11,17 +11,21 @@ requires: [tropical-polynomial-in-one-variable, fundamental-theorem-of-tropical-
 proof: full
 sources:
   - ref: speyer-sturmfels-tropical-mathematics
-    loc: "2 절, 식 (3)과 그 앞뒤, p.5, 이차식의 인수분해 예, p.6"
+    loc: "2 절, 식 (1)–(3)과 그 앞뒤, p.5, 이차식의 인수분해 예, p.6"
     checked: original
-    note: "출처는 삼차식에서 이웃한 계수의 차가 차례로 늘어설 때 그 차가 세 근이라고 적는다. 이 항목의 (2)는 이것을 모든 차수에서 필요충분조건으로 적은 것이고, (3)의 수는 이 사이트가 고른 것이다."
+    note: "출처는 삼차식에서 이웃한 계수의 차가 차례로 늘어설 때 그 차가 세 근이라고 적는다. 이 항목의 (2)는 이것을 모든 차수에서 필요충분조건으로 적은 것이고. (4)는 p.6 의 이차식처럼 가운데 항이 최솟값을 주지 않는 경우이다."
   - ref: maclagan-introduction-to-tropical-geometry
-    loc: "1 절, Example 1.5, p.3"
+    loc: "1 절, Example 1.2 (1)과 Example 1.4, p.2, Example 1.5, p.3"
     checked: original
-    note: "출처는 이차식의 근의 공식의 열대 꼴을 두 경우로 나누어 적는다."
+    note: "출처는 이차식의 근의 공식의 열대 꼴을 두 경우로 나누어 적는다. (1)에 해당한다. (3)은 근이 1, 2, 4 인 삼차식을 다룬 Example 1.2 (1), Example 1.4 와 같은 발상이다."
   - ref: grigg-manwaring-tropical-algebra
     loc: "3 절, Lemma 3.4, p.5–6"
     checked: original
     note: "출처는 이웃한 계수의 차가 줄지 않고 늘어서는 것과 모든 계수가 최소 계수인 것이 같다고 적는다. (2)에 해당한다."
+  - ref: brugalle-et-al-tropical-geometry
+    loc: "1.3 절, Definition 1.1 뒤의 예와 Example 1.3, p.4, 연습문제 1 의 (3)과 (6), p.6"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. (1)의 이차식의 근을 구하는 것은 연습문제 1 의 (6)이고, (5)는 0 + x² 의 근이 위수 2 인 0 이라는 예와 같은 발상이며, (6)은 단항식 x 의 근이 무한대뿐이라는 연습문제 1 의 (3)과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

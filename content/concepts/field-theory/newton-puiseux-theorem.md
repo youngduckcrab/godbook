@@ -11,13 +11,17 @@ requires: [puiseux-series-field, valuation-on-a-field, lifting-coprime-factoriza
 proof: full
 sources:
   - ref: markwig-generalised-puiseux-series
-    loc: "Theorem 6과 그 증명 (pp.5–12)"
+    loc: "Theorem 6과 그 증명 (pp.5–12), Remark 9 (b) (p.12)"
     checked: original
-    note: "출처는 실수 지수를 허락한 더 큰 체가 대수적으로 닫혀 있음을, 바이어슈트라스 준비 정리로 다항식을 줄인 뒤 근의 항을 하나씩 구해 가는 방법으로 증명한다. 이 항목은 지수가 유리수이고 분모가 묶인 체에서, $Y^{n-1}$의 계수를 없앤 다항식의 변수를 늘이고 서로소인 분해를 들어 올리는 다른 증명을 쓴다."
+    note: "출처는 실수 지수를 허락한 더 큰 체가 대수적으로 닫혀 있음을, 바이어슈트라스 준비 정리로 다항식을 줄인 뒤 근의 항을 하나씩 구해 가는 방법으로 증명한다. 이 항목은 지수가 유리수이고 분모가 묶인 체에서, $Y^{n-1}$의 계수를 없앤 다항식의 변수를 늘이고 서로소인 분해를 들어 올리는 다른 증명을 쓴다. 반례 '표수가 양수이면 증명의 첫 걸음이 막히는 예'는 계수체의 표수가 양수이면 정리가 성립하지 않는다는 Remark 9 (b)와 같은 발상이다."
   - ref: maclagan-introduction-to-tropical-geometry
     loc: "2절 Tropical varieties, Example 2.1 (2) (p.4)"
     checked: original
     note: "출처는 퓌죄 급수체가 로랑 급수체의 대수적 폐포라고 증명 없이 적는다. 이 항목은 대수적으로 닫혀 있다는 것만 증명한다."
+  - ref: einsiedler-kapranov-lind-amoebas
+    loc: "1.2절, Examples 1.2.2 (b) (p.2–3)"
+    checked: original
+    note: "출처는 계수체가 대수적으로 닫혀 있고 표수가 0 이면 퓌죄 급수체가 대수적으로 닫혀 있다고 다른 문헌을 가리켜 적는다. 표수가 p 이면 x^p − x = t^{−1} 이 근을 갖지 않는다고 적는데, 반례 '표수가 양수이면 증명의 첫 걸음이 막히는 예'와 같은 주제이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

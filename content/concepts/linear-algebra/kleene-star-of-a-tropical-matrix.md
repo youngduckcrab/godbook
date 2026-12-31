@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, finite-set, mathem
 proof: full
 sources:
   - ref: akian-bapat-gaubert-min-plus
-    loc: "2.1절 Min-plus spectral theorem, 식 (3) 뒤의 클레이니 별의 정의와 Proposition 2.2, p.5"
+    loc: "2.1절 Min-plus spectral theorem, 식 (3) 뒤의 클레이니 별의 정의와 Proposition 2.2, p.5, Proposition 2.6 의 증명, p.6"
     checked: original
-    note: "출처는 모든 거듭제곱의 하한으로 A* 를 정하고, 최소 순환 평균이 0 이상이면 A* 가 n − 1 제곱까지의 합과 같다는 것을 책 [BCOQ92, Th. 3.20] 을 가리키며 적는다. 이 항목은 순환의 무게가 0 이상일 때만 n − 1 제곱까지의 합으로 A* 를 정하고 (1)에서 두 정의가 같다는 것을 증명한다. (3)의 가장 큰 해와 유일성의 증명은 이 사이트에서 적은 것이다."
+    note: "출처는 모든 거듭제곱의 하한으로 A* 를 정하고, 최소 순환 평균이 0 이상이면 A* 가 n − 1 제곱까지의 합과 같다는 것을 책 [BCOQ92, Th. 3.20] 을 가리키며 적는다. A* 의 성분이 모두 −∞ 보다 큰 것이 최소 순환 평균이 0 이상인 것과 같다고도 적으며, (4)가 그 한쪽에 해당한다. (1)처럼 A* 의 성분을 무게가 가장 작은 경로로 읽는 것은 Proposition 2.6 의 증명에 나온다. 이 항목은 순환의 무게가 0 이상일 때만 n − 1 제곱까지의 합으로 A* 를 정하고 (1)에서 두 정의가 같다는 것을 증명한다. (3)의 가장 큰 해와 유일성의 증명은 이 사이트에서 적은 것이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

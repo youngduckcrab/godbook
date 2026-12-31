@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, convex-set, tropic
 proof: full
 sources:
   - ref: develin-sturmfels-tropical-convexity
-    loc: "2절의 첫 문단, p.2"
+    loc: "2절의 첫 문단과 Figure 1, p.2; Theorem 2 와 그 증명, p.2–3"
     checked: original
-    note: "(1, 1, 1) 방향으로 옮긴 점들을 같은 점으로 보고 평면에 그리는 방법의 출처이다. 출처는 첫째 좌표를 0 으로 맞추고 이 항목은 셋째 좌표를 0 으로 맞춘다. 이 항목의 행렬과 점은 이 사이트에서 고른 것이다."
+    note: "(1, 1, 1) 방향으로 옮긴 점들을 같은 점으로 보고 평면에 그리는 방법의 출처이다. 출처는 첫째 좌표를 0 으로 맞추고 이 항목은 셋째 좌표를 0 으로 맞춘다. (3)은 세 점의 껍질을 그린 Figure 1 의 오른쪽 그림과 같은 발상이다. (5)는 보통의 초평면이 대부분 열대 볼록이 아니라는 p.3 의 말의 예이고, 확인 질문 '(5)에서 $x_1 + x_2 = 2x_3$ 대신 $x_1 = x_2$로 두면 열대 볼록집합인가?'는 두 좌표의 차가 일정한 초평면은 열대 볼록이라는 Theorem 2 의 특별한 경우이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31
