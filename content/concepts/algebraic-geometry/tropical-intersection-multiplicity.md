@@ -10,17 +10,17 @@ summary: 두 평면 열대 곡선이 한 점에서 만나는 정도를, 그 점�
 requires: [tropical-polynomial-in-several-variables, tropical-hypersurface, tropical-plane-curve, mixed-area, polytope, polytopes-in-the-plane, face-of-a-polytope, convex-hull-of-a-set, direction-space-of-a-convex-set, lattice-points-on-a-segment, determinant, standard-inner-product, norm-in-inner-product-space, sumset, jordan-measurable-set]
 sources:
   - ref: gathmann-tropical-algebraic-geometry
-    loc: "2.3절 Bézout's theorem (pp.11–12)"
+    loc: "2.3절 Bézout's theorem (pp.11–13)"
     checked: original
-    note: "출처는 최댓값 규약을 쓰고, 매끄러운 두 곡선이 마디가 아닌 점에서 만날 때 두 곡선의 합집합의 분할에 나타나는 평행사변형의 넓이로 중복도를 정한 뒤, 무게와 원시 벡터로 적은 식을 증명 없이 적는다. 이 항목은 마디에서 만나는 경우까지 한 정의로 다루려고 혼합 넓이를 쓰고, 평행사변형이 나타난다는 것을 증명한다."
+    note: "출처는 최댓값 규약을 쓰고, 매끄러운 두 곡선이 마디가 아닌 점에서 만날 때 두 곡선의 합집합의 분할에 나타나는 평행사변형의 넓이로 중복도를 정한 뒤, 무게와 원시 벡터로 적은 식을 증명 없이 적는다. 이 항목은 마디에서 만나는 경우까지 한 정의로 다루려고 혼합 넓이를 쓰고, 평행사변형이 나타난다는 것을 증명한다. p.13 은 직선 $x_2 = 0$과 $x_2 = nx_1$의 중복도가 $n$임을 두 방법으로 확인한다. 예시 '방향의 행렬식이 2 인 교점'과 같은 생각이다."
   - ref: richter-gebert-sturmfels-theobald-first-steps
-    loc: "4절 Bézout's Theorem, Theorem 4.2 앞의 정의 (pp.13–14)"
+    loc: "4절 Bézout's Theorem, Theorem 4.2 앞의 정의 (pp.13–14), 횡단이 아닌 경우 (p.15)"
     checked: original
-    note: "출처는 평행하지 않은 두 선분의 교점에서 중복도를 두 무게와 방향의 행렬식으로 정한다. 사영평면의 세 좌표로 적은 $3 \\times 3$ 행렬식이 (3)의 (ii)의 $2 \\times 2$ 행렬식에 해당한다."
+    note: "출처는 평행하지 않은 두 선분의 교점에서 중복도를 두 무게와 방향의 행렬식으로 정한다. 사영평면의 세 좌표로 적은 $3 \\times 3$ 행렬식이 (3)의 (ii)의 $2 \\times 2$ 행렬식에 해당한다. 횡단이 아닌 교점의 중복도는 곡선을 조금 흔들어 횡단으로 만든 뒤의 합으로 정한다."
   - ref: brugalle-et-al-tropical-geometry
-    loc: "Proposition 2.13과 그 뒤의 정의 (pp.11–12)"
+    loc: "Proposition 2.13과 그 뒤의 정의 (pp.11–12), 6.2절 Example 6.6 (p.53)"
     checked: original
-    note: "출처는 최댓값 규약을 쓰고, 마디가 아닌 점에서 평행하지 않게 만날 때 중복도를 그 점에 쌍대인 다각형의 넓이로 정한다."
+    note: "출처는 최댓값 규약을 쓰고, 마디가 아닌 점에서 평행하지 않게 만날 때 중복도를 그 점으로 모이는 복소 곡선의 교점의 수로 정하며, Proposition 2.13은 그 수가 그 점에 쌍대인 다각형의 넓이와 같다는 것이다. Example 6.6은 한 점에서 나가는 반직선들로 된 두 곡선의 원점에서의 중복도가 두 뉴턴 다각형의 mixed volume 이라고 적는다. 이 항목의 정의와 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

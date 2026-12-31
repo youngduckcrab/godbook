@@ -11,9 +11,9 @@ requires: [tropical-intersection-multiplicity, tropical-bezout-theorem, tropical
 proof: full
 sources:
   - ref: richter-gebert-sturmfels-theobald-first-steps
-    loc: "4절 Bézout's Theorem, Theorem 4.3과 Corollary 4.4 (pp.15–16)"
+    loc: "4절 Bézout's Theorem, Figure 11과 그 설명 (p.14), Theorem 4.3과 Corollary 4.4 (pp.15–16), Figure 13, 14 (pp.16–17)"
     checked: original
-    note: "출처는 두 곡선을 흔든 교점들의 극한이 흔드는 방법에 따르지 않는다는 것으로 안정 교차를 정하고, 증명은 베주 정리의 증명에서 나온다고만 적는다. 이 항목은 한 곡선을 평행이동하는 경우만 다루고, 극한 대신 중복도가 양수인 점들을 먼저 정해 둔 뒤 그 가까이의 교점을 센다."
+    note: "출처는 두 곡선을 흔든 교점들의 극한이 흔드는 방법에 따르지 않는다는 것으로 안정 교차를 정하고, 증명은 베주 정리의 증명에서 나온다고만 적는다. 이 항목은 한 곡선을 평행이동하는 경우만 다루고, 극한 대신 중복도가 양수인 점들을 먼저 정해 둔 뒤 그 가까이의 교점을 센다. Figure 11은 직선과 이차곡선이 한 점에서 만나는 것을 흔들어 두 점으로 가르는 그림으로, 예시 '중복도 2 가 갈라지는 두 가지 방법'과 같은 생각이다. 자기 자신과의 안정 교차가 꼭짓점 전체라는 것은 확인 질문 'F 와 자기 자신의 안정 교점은 어디일까요?'의 답이다."
   - ref: gathmann-tropical-algebraic-geometry
     loc: "2.3절 Bézout's theorem (pp.12–13)"
     checked: original

@@ -11,9 +11,17 @@ requires: [tropical-hyperplane, tropical-determinant, tropical-polynomial-in-sev
 proof: full
 sources:
   - ref: richter-gebert-sturmfels-theobald-first-steps
-    loc: "5절 Solving linear equations using Cramer's rule, Corollary 5.6 (p.20)과 그 뒤의 설명 (p.21); 4절 Figure 13의 설명 (p.16)"
+    loc: "5절 Solving linear equations using Cramer's rule, Lemma 5.5, Corollary 5.6 (p.20)과 그 뒤의 설명 (p.21); 4절 Figure 11 (p.14), Figure 13의 설명 (p.16); 2절 Example 2.4 (p.5); 3절 Lemma 3.7 의 증명 (p.12)"
     checked: original
-    note: "(4)에서 $d = 2$인 경우의 존재가 출처의 Corollary 5.6의 첫 문장이다. 출처는 유일할 조건도 적지만 이 항목은 존재만 다룬다. (3)의 두 상황은 출처의 그림에 그려진 것과 같은 종류이고 수는 이 사이트에서 골랐다."
+    note: "(4)에서 $d = 2$인 경우의 존재가 출처의 Corollary 5.6의 첫 문장이다. 점마다 지수들의 값을 한 줄로 적은 행렬에 열대 크라머 공식을 쓰는 방법도 출처의 것이다. 출처는 유일할 조건도 적지만 이 항목은 존재만 다룬다. 같은 점을 다섯 번 고르면 그 점이 꼭짓점인 두 겹의 직선이 나온다는 것은 p.21에 있고, 예시 '같은 점을 다섯 번 고르면'과 같다. (3)의 두 상황은 Figure 11, 13에 그려진 것과 같은 종류이다. Example 2.4 는 일반적인 두 직선이 한 점에서 만난다고 적고, Lemma 3.7 의 증명은 (2)처럼 반직선을 따라 겹치는 두 직선을 든다."
+  - ref: brugalle-et-al-tropical-geometry
+    loc: "2.4절, Example 2.14 (p.12), Figure 8 (p.13)"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 출처는 열대 직선이 이차곡선과 중복도가 1 인 두 점에서 만나는 그림과 중복도가 2 인 한 점에서 만나는 그림을 든다. (3)의 두 상황과 같은 종류이다."
+  - ref: speyer-sturmfels-tropical-mathematics
+    loc: "3절, Fact 4 (p.7–8)"
+    checked: original
+    note: "출처는 일반적인 두 점을 지나는 직선과 일반적인 다섯 점을 지나는 이차곡선이 하나씩 있다고 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

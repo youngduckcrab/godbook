@@ -11,13 +11,21 @@ requires: [tropical-intersection-multiplicity, mixed-area, dual-subdivision, tro
 proof: full
 sources:
   - ref: gathmann-tropical-algebraic-geometry
-    loc: "2.3절 Bézout's theorem (pp.11–12)"
+    loc: "2.3절 Bézout's theorem (pp.11–13)"
     checked: original
     note: "출처는 최댓값 규약을 쓰고, 두 곡선이 매끄럽고 마디가 아닌 유한 개의 점에서 만난다고 가정하여 큰 삼각형의 넓이에서 두 삼각형의 넓이를 뺀다. 가정이 필요 없다는 것과 다른 볼록다포체로 넓히는 것은 말로만 적는다. 이 항목은 같은 생각을 아무 가정 없이, 모든 지수 집합에 대하여 증명한다."
   - ref: richter-gebert-sturmfels-theobald-first-steps
-    loc: "4절 Bézout's Theorem, Theorem 4.2와 그 증명 (pp.14–15)"
+    loc: "4절 Bézout's Theorem, Theorem 4.2와 그 증명 (pp.14–15), Figure 14와 그 설명 (pp.16–17)"
     checked: original
-    note: "출처의 증명은 한 곡선을 움직여 가며 중복도의 합이 바뀌지 않음을 균형 조건으로 보이는 다른 방법이다."
+    note: "출처의 증명은 한 곡선을 움직여 가며 중복도의 합이 바뀌지 않음을 균형 조건으로 보이는 다른 방법이다. (1)에 해당하는 열대 Bernstein 정리는 p.15에 증명 없이 적혀 있다. pp.16–17은 곡선이 자기 자신과 만나는 안정 교차가 마디 전체라고 적으며, (4)에 해당한다."
+  - ref: brugalle-et-al-tropical-geometry
+    loc: "2.4절 Exercises 2 의 (4) (p.13)"
+    checked: original
+    note: "출처는 두 곡선이 마디가 아닌 점에서만 만날 때의 (1)을 tropical Bernstein Theorem 이라 부르고 연습문제로 둔다."
+  - ref: speyer-sturmfels-tropical-mathematics
+    loc: "3절, Fact 4 (p.7)"
+    checked: original
+    note: "출처는 일반적인 두 직선은 한 점, 직선과 이차곡선은 두 점, 두 이차곡선은 네 점에서 만난다고 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

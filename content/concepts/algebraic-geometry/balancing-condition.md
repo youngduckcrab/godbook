@@ -15,17 +15,21 @@ sources:
     checked: original
     note: "(2)는 식 (10)이다. 출처는 다각형의 모서리들이 무게를 곱한 방향을 90도 돌린 것이고 볼록다각형의 모서리의 합이 0 이라는 말로 설명한다. (1)은 그 설명을 증명으로 적은 것이다. 출처의 Theorem 3.6 은 이 조건이 열대 곡선을 특징짓는다는 역도 말하지만, 여기서는 다루지 않는다."
   - ref: brugalle-et-al-tropical-geometry
-    loc: "2.3절, Proposition 2.8 (p.8–9)"
+    loc: "2.3절, Proposition 2.8 (p.8–9), Theorem 2.9 (p.9)"
     checked: original
-    note: "같은 등식이다. 출처는 최댓값을 쓴다."
+    note: "같은 등식이다. 출처는 최댓값을 쓴다. Theorem 2.9 는 균형 조건을 만족하는 그래프가 열대 곡선이라는 역이다."
   - ref: gathmann-tropical-algebraic-geometry
-    loc: "1.4절 (p.6)"
+    loc: "1.4절, Figure 4 (p.5–6)"
     checked: original
-    note: "출처는 꼭짓점을 시계 방향으로 늘어놓고 바깥 법선의 합이 0 임을 적는다. 여기서는 꼭짓점의 차례를 쓰지 않고 삼각형을 떼어 내는 귀납법으로 보였다."
+    note: "출처는 최댓값을 쓴다. 꼭짓점을 시계 방향으로 늘어놓고 바깥 법선의 합이 0 임을 적는다. 여기서는 꼭짓점의 차례를 쓰지 않고 삼각형을 떼어 내는 귀납법으로 보였다. Figure 4 의 마디는 변이 넷이고 하나의 무게가 2 여서, 예시 '무게를 곱해야 맞는 합'과 '네 갈래 마디'와 같은 생각이다."
   - ref: speyer-sturmfels-tropical-mathematics
     loc: "3절 (p.6–7)"
     checked: original
     note: "출처는 이것을 zero tension condition 이라 부르고, 변마다 첫 격자 벡터를 더한다고 적어 무게를 말하지 않는다. 무게가 모두 1 일 때 여기의 것과 같다."
+  - ref: maclagan-introduction-to-tropical-geometry
+    loc: "4 절, Definition 4.5 와 그 다음 문단, Example 4.6 (p.10)"
+    checked: original
+    note: "출처는 무게가 있는 다면체 복합체에 대해 같은 조건을 정의하고, 무게가 3, 3, 1, 1 인 네 반직선에서 확인한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

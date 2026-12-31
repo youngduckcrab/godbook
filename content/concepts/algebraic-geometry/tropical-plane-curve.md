@@ -11,7 +11,7 @@ requires: [set, function, injective-surjective-bijective, finite-set, standard-i
 proof: full
 sources:
   - ref: richter-gebert-sturmfels-theobald-first-steps
-    loc: "3절, Proposition 3.5 와 그 앞 (p.11), 4절 직전의 multiplicity (p.12)"
+    loc: "3절, Proposition 3.5 와 그 앞 (p.11), Figure 10 다음의 multiplicity (p.12)"
     checked: original
     note: "출처는 사영평면의 곡선으로 적고, 선분이 정칙 분할의 안쪽 변에서, 반직선이 둘레의 변에서 나온다는 것과 짝을 이루는 변이 수직이라는 것을 계산 절차에서 읽어 낸다. 무게는 출처의 multiplicity 이고 정의가 같다. 여기서는 쌍대 분할의 성질에서 증명했다."
   - ref: brugalle-et-al-tropical-geometry
@@ -22,6 +22,10 @@ sources:
     loc: "3절, Fact 3 (p.6–7)"
     checked: original
     note: "출처는 평면의 열대 곡선이 유계인 변과 유계가 아닌 변을 갖는 유한 그래프라고 적는다."
+  - ref: gathmann-tropical-algebraic-geometry
+    loc: "1.4절 (p.5–7)"
+    checked: original
+    note: "출처는 최댓값 규약이고 부호를 바꾸어 읽는다. 출처는 분할의 변이 곡선의 변에, 2차원 조각이 꼭짓점에 대응한다고 적고, 변의 무게를 조각의 모서리에 수직인 벡터가 원시 벡터의 몇 배인지로 정한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31
