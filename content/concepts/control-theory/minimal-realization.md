@@ -11,13 +11,13 @@ requires: [impulse-response-and-markov-parameters, transfer-function, kalman-dec
 proof: full
 sources:
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "6.5절 State space models and their transfer functions, Theorem 6.5와 그 증명, pp.113–114"
+    loc: "6.5절 State space models and their transfer functions, Theorem 6.5와 그 증명과 뒤의 예, pp.113–114; 6.7절 Exercise 6.7.1, p.118"
     checked: original
-    note: "출처의 Theorem 6.5가 이 항목의 (1)이다. 출처는 고윳값이 서로 다른 경우만 증명하고 일반적인 경우는 다른 책을 가리킨다. 이 항목은 마르코프 매개변수를 늘어놓은 행렬의 계수로 모든 경우를 증명한다."
+    note: "출처의 Theorem 6.5가 이 항목의 (1)이다. 출처는 고윳값이 서로 다른 경우만 증명하고 일반적인 경우는 다른 책을 가리킨다. 이 항목은 마르코프 매개변수를 늘어놓은 행렬의 계수로 모든 경우를 증명한다. 예시의 전달함수는 Exercise 6.7.1의 것이고, p.114에는 분모가 $s^2 + 6s + 5$인 같은 모양의 예가 있다."
   - ref: petreczky-bako-van-schuppen-switched-realization
-    loc: "2절, Theorem 1, p.4"
+    loc: "2절, Theorem 1, p.4; 4절 Theorem 3, p.7; 7절 Theorem 3의 증명, p.21"
     checked: original
-    note: "이산시간의 계에서 (1)과 (2)에 해당하는 정리를 다른 문헌을 인용해 증명 없이 적는다. 처음 상태까지 함께 다루므로 도달가능하다는 조건이 이 항목의 제어가능보다 약하다."
+    note: "2절의 Theorem 1은 이산시간의 계에서 (1), (2)와 모든 실현을 최소 실현으로 바꿀 수 있다는 것을 적으며, 그 자리에서는 다른 문헌을 인용하고 증명하지 않는다. 여러 계를 번갈아 쓰는 경우의 Theorem 3은 7절에서 형식적 멱급수의 표현에 대한 정리(Theorem 7, 다른 문헌을 인용)로 옮겨 증명한다. 처음 상태까지 함께 다루므로 도달가능하다는 조건이 이 항목의 제어가능보다 약하다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -17,7 +17,11 @@ sources:
   - ref: petreczky-bako-van-schuppen-switched-realization
     loc: "2절, p.4"
     checked: original
-    note: "출처는 이산시간의 계를 다루고, 처음 상태에서 나온 몫 $CA^kx_0$과 입력에서 나온 몫 $CA^kB$를 나란히 붙인 행렬을 마르코프 매개변수라 한다. 이 항목은 뒤의 몫만 그렇게 부른다."
+    note: "출처는 이산시간의 계를 다루고, 처음 상태에서 나온 몫 $CA^kx_0$과 입력에서 나온 몫 $CA^kB$를 나란히 붙인 행렬을 마르코프 매개변수라 한다. 이 항목은 뒤의 몫만 그렇게 부른다. 계가 주어진 입출력 관계를 실현하는 것이 이 두 몫이 맞는 것과 같다는 것을 증명 없이 적는다. (3)에서 (i)과 (iii)이 같다는 것에 해당한다."
+  - ref: oymak-ozay-lti-identification
+    loc: "2절 Problem Setup, p.2"
+    checked: original
+    note: "이산시간의 계에서 첫 마르코프 매개변수를 D로, 나머지를 $CA^iB$로 정한다. 이 항목에는 D가 없으므로 출처의 둘째 것이 $h_0$이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

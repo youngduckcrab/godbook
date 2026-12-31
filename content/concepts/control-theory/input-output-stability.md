@@ -11,9 +11,9 @@ requires: [impulse-response-and-markov-parameters, minimal-realization, poles-of
 proof: full
 sources:
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "4.7절 Input-output stability, pp.82–83"
+    loc: "4장 머리의 예, p.66; 4.7절 Input-output stability, pp.82–83; 6.7절 Exercise 6.7.3, p.118"
     checked: original
-    note: "출처는 모든 성분의 극의 실수부가 음수인 것과 같다는 (3)의 판정과, 점근 안정이면 입출력 안정이지만 역은 성립하지 않는다는 것을 증명 없이 적는다. 이 항목의 증명은 이 사이트에서 썼다."
+    note: "출처는 모든 성분의 극의 실수부가 음수인 것과 같다는 (3)의 판정과, 점근 안정이면 입출력 안정이라는 것을 증명 없이 적는다. 역이 성립하지 않는 까닭으로는 극과 영점이 지워질 수 있다는 것을 들고, p.66에 고윳값이 −1과 2이고 전달함수가 $1/(s + 1)$인 예가 있다. 최소 실현이 입출력 안정하면 점근 안정하다는 것, 곧 (2)의 (iii)에서 (i)로 가는 방향은 Exercise 6.7.3의 문제이다. 이 항목의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

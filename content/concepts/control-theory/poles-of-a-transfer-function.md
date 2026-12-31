@@ -11,9 +11,9 @@ requires: [minimal-realization, transfer-function, impulse-response-and-markov-p
 proof: full
 sources:
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "6.5절 State space models and their transfer functions, Theorem 6.5의 증명과 뒤의 예, pp.113–114; 4.7절, p.83"
+    loc: "1.6절, p.14; 4.7절, p.83; 6.5절 State space models and their transfer functions, Theorem 6.5의 증명과 뒤의 예, pp.113–114; 6.7절 Exercise 6.7.3, p.118; 8.2절 Transfer function approach, p.151; 9.4절 Zeros and sensitivity, p.161"
     checked: original
-    note: "출처는 고윳값이 서로 다를 때 제어가능하고 관측가능한 것과 극이 지워지지 않는 것을 견준다. 이 항목의 (2)와 (3)은 고윳값이 겹치는 경우까지 다루고, 증명은 이 사이트에서 썼다."
+    note: "출처는 Theorem 6.5의 증명에서 고윳값이 서로 다를 때 제어가능하고 관측가능한 것과 극이 지워지지 않는 것을 견준다. p.151은 최소라는 것이 분자와 분모에 공통근이 없는 것과 같다는 (3)을 증명 없이 적는다. 출처는 p.14에서 분모의 근을, p.161에서 특성다항식의 근을 극이라 하므로 약분되는 근도 극에 들 수 있다. 이 항목은 값을 갖지 않는 점만 극이라 한다. 반례의 전달함수 $(X - 1)/((X + 1)(X - 1))$은 Exercise 6.7.3에 든 것이다. (2)와 (3)은 고윳값이 겹치는 경우까지 다루고, 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

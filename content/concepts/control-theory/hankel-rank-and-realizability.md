@@ -11,9 +11,13 @@ requires: [minimal-realization, impulse-response-and-markov-parameters, transfer
 proof: full
 sources:
   - ref: petreczky-bako-van-schuppen-switched-realization
-    loc: "2절, Theorem 2와 Procedure 1, p.4"
+    loc: "2절, Theorem 2와 Procedure 1, p.4; 5절 Theorem 5와 Procedure 5, pp.12–13; 7절 Theorem 5의 증명, pp.21–22"
     checked: original
-    note: "출처의 Theorem 2는 이산시간의 계에 대한 (1), (2)이고 다른 문헌을 인용해 증명 없이 적는다. Procedure 1은 무한 한켈 행렬의 열공간에서 실현을 만드는 방법을 적는다. 출처는 처음 상태까지 함께 다룬다. 이 항목은 같은 만들기를 써서 증명까지 적는다."
+    note: "2절의 Theorem 2는 이산시간의 계에서 (1)의 (i)과 (ii)가 같다는 것과 (2)에 해당하고, 그 자리에서는 다른 문헌을 인용하고 증명하지 않는다. Procedure 1은 무한 한켈 행렬의 열공간에서 실현을 만드는 방법을 적는다. 여러 계를 번갈아 쓰는 경우의 Theorem 5는 계가 하나이면 Theorem 2가 되며, 7절에서 형식적 멱급수의 표현에 대한 정리(Theorem 7, 다른 문헌을 인용)로 옮겨 증명한다. 출처는 처음 상태까지 함께 다룬다. 이 항목은 Procedure 1과 같은 만들기를 써서 바로 증명한다."
+  - ref: oymak-ozay-lti-identification
+    loc: "5절 Definition 5.1, p.7; 5.1절 System Identification Algorithm, p.8"
+    checked: original
+    note: "유한한 크기의 한켈 행렬을 정하고, 그것이 관측가능성 쪽의 행렬과 제어가능성 쪽의 행렬의 곱이라는 것을 적는다. (2)의 증명에서 쓰는 분해이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -11,9 +11,13 @@ requires: [argument-change-along-imaginary-axis, winding-number, transfer-functi
 proof: full
 sources:
   - ref: sasane-abstract-nyquist-criterion
-    loc: "1절 Introduction, p.1; 5.1절 The disk algebra, Corollary 5.2, p.7"
+    loc: "1절 Introduction, p.1; 4절 Theorem 4.1, pp.4–5; 5.1절 The disk algebra, Corollary 5.2, pp.6–7"
     checked: original
-    note: "출처는 여러 종류의 전달함수에 통하는 추상적인 판정을 증명하고, 원판 위의 함수에 대한 꼴을 Corollary 5.2로 적는다. 이 항목은 입력과 출력이 하나씩이고 허수축 위에 근이 없는 유리함수만 다루며, 증명은 일차인수마다 편각을 세는 것으로 이 사이트에서 썼다."
+    note: "출처는 여러 종류의 전달함수에 통하는 추상적인 판정을 Theorem 4.1로 증명하고, 원판 위의 함수에 대한 꼴을 Corollary 5.2로 적는다. 출처는 det(I − CP)의 곡선이 0을 감는 수를 세고, 이 항목은 L의 곡선이 −1을 감는 수를 센다. 이 항목은 입력과 출력이 하나씩이고 허수축 위에 근이 없는 유리함수만 다루며, 증명은 허수축을 따라 변하는 편각을 분자와 분모에서 견주는 것으로 이 사이트에서 썼다."
+  - ref: basar-meyn-perkins-control-system-theory
+    loc: "9.4절 Zeros and sensitivity, Figure 9.2, pp.160–161"
+    checked: original
+    note: "판정을 이름으로 인용해, 곡선이 −1을 세 번 감으므로 되먹임한 계가 점근 안정하다고 읽는 예를 든다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -11,9 +11,9 @@ requires: [controllable-decomposition, controller-canonical-form, companion-matr
 proof: full
 sources:
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "1.6절, p.13; 3.1절 LTI state space models, p.48; 6.6절 Realization of MIMO transfer functions, pp.114–117"
+    loc: "1.6절 Transfer Functions & State Space Models, pp.10–13; 3.1절 LTI state space models, p.48; 6.6절 Realization of MIMO transfer functions, pp.115–117; 7.5절 Exercise 7.5.6, p.137; 8.2절 Transfer function approach, p.151"
     checked: original
-    note: "출처는 라플라스 변환으로 전달함수를 정하고 표준형으로 실현을 만든다. 이 항목은 변환을 쓰지 않고 유리함수를 성분으로 갖는 행렬로 정한다. 출처의 입력이 출력에 바로 더해지는 항 D는 두지 않는다. (5)의 등식은 이 사이트에서 블록행렬의 행렬식으로 증명한다."
+    note: "출처는 라플라스 변환으로 전달함수를 정한다. 이 항목은 변환을 쓰지 않고 유리함수를 성분으로 갖는 행렬로 정한다. 출처의 입력이 출력에 바로 더해지는 항 D는 두지 않는다. (3)의 실현은 p.13의 제어가능 표준형과 같은 세 행렬이다. 입력과 출력이 둘씩인 경우에 출처는 부분분수로 차수 3의 실현을 만들고, (4)는 성분마다의 실현을 이어 붙인다. p.151은 제어기 G를 되먹임한 계의 분모를 다항식 a·d + b·n으로 적는데, G = 1이면 (5)의 다항식이다. Exercise 7.5.6은 출력을 되먹임한 계의 행렬 A − BHC를 다룬다. (5)의 등식은 이 사이트에서 블록행렬의 행렬식으로 증명한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

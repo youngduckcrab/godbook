@@ -11,13 +11,13 @@ requires: [hankel-rank-and-realizability, minimal-realization, impulse-response-
 proof: full
 sources:
   - ref: oymak-ozay-lti-identification
-    loc: "5.1절 System Identification Algorithm, pp.7–8"
+    loc: "5절 Algorithm 1과 5.1절 System Identification Algorithm, pp.7–8; 5.2절 Robustness of the Ho-Kalman Algorithm, pp.8–9"
     checked: original
-    note: "출처는 한켈 행렬의 특잇값 분해로 두 인수를 잡아 같은 세 행렬을 만들고, 잡음이 섞인 자료에서의 오차까지 다룬다. 이 항목은 두 인수를 아무렇게나 잡아도 되는 꼴로 적고, 잡음이 없는 경우만 증명한다."
+    note: "출처는 한켈 행렬의 특잇값 분해로 두 인수를 잡아 같은 세 행렬을 만든다. 크기가 차수 이상이면 계수가 차수와 같다는 (1)과, 잡음이 없으면 실현을 돌려준다는 것은 증명 없이 적고, 5.2절에서 잡음이 섞인 자료에서의 오차를 다룬다. 이 항목은 두 인수를 아무렇게나 잡아도 되는 꼴로 적고, 잡음이 없는 경우만 증명한다."
   - ref: petreczky-bako-van-schuppen-switched-realization
-    loc: "Algorithm 1과 Theorem 6, p.14"
+    loc: "5절 Algorithm 1과 Theorem 6, p.14; 7절 Theorem 6의 증명, pp.22–23"
     checked: original
-    note: "출처는 여러 계를 번갈아 쓰는 이산시간의 계에 대하여 같은 방법을 적는다. 행렬이 하나인 경우가 이 항목과 같은 생각이다."
+    note: "출처는 여러 계를 번갈아 쓰는 이산시간의 계에 대하여 같은 방법을 적는다. 계수가 맞는 두 인수를 아무렇게나 잡고, 특잇값 분해는 한 가지 방법으로 든다. 블록열이 하나 더 많은 한켈 행렬을 나누어 A를 뒤 인수만으로 구하는 점이 이 항목과 다르다."
   - ref: basar-meyn-perkins-control-system-theory
     loc: "6.6절 Realization of MIMO transfer functions, pp.114–117"
     checked: original
