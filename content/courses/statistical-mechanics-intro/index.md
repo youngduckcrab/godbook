@@ -5,10 +5,9 @@ summary: 유한집합 위의 깁스 분포에서 시작해 이징 모형과 스�
 level: undergrad
 order: 95
 track: 해석
-requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, improper-integrals, series-and-power-series, combinatorics-and-graphs, graph-theory-2, spectral-graph-theory, ramsey-and-probabilistic-method, discrete-probability, information-theory-intro, convexity-and-linear-programming, differential-geometry-of-surfaces, hyperbolic-geometry-intro, field-theory-2, transcendental-numbers, number-theory-intro, lebesgue-integration, random-walks-and-electric-networks, stochastic-processes-intro, polynomials-fields-and-galois, ergodic-theory-intro, complex-numbers, representation-theory-of-finite-groups]
+requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, improper-integrals, series-and-power-series, combinatorics-and-graphs, graph-theory-2, spectral-graph-theory, ramsey-and-probabilistic-method, discrete-probability, information-theory-intro, convexity-and-linear-programming, differential-geometry-of-surfaces, hyperbolic-geometry-intro, field-theory-2, transcendental-numbers, number-theory-intro, lebesgue-integration, random-walks-and-electric-networks, stochastic-processes-intro, polynomials-fields-and-galois, ergodic-theory-intro, complex-numbers, representation-theory-of-finite-groups, markov-chains, linear-algebra-4]
 status: in-progress
-planned_units:
-  - 무작위 덩어리 모형과 동역학
+planned_units: []
 ---
 
 자석을 달구면 어느 온도를 넘는 순간 자성이 사라집니다. 통계역학은 이런 급격한 변화를 아주 많은 작은 부품의 확률 모형으로 설명합니다. 부품 하나하나의 규칙은 온도에 따라 부드럽게 변하는데, 부품의 수를 끝없이 늘린 극한에서는 성질이 갑자기 바뀔 수 있습니다. 이 강의는 그런 일이 언제 일어나고 언제 일어나지 않는지를 두 모형에서 증명합니다.
