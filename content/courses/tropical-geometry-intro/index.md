@@ -9,7 +9,6 @@ requires: [group-actions-and-sylow, computational-complexity-intro, language-of-
 status: in-progress
 planned_units:
   - 평면 열대 곡선
-  - 나무 거리와 열대 그라스만
 ---
 
 수의 덧셈을 "둘 가운데 작은 쪽"으로, 곱셈을 "보통의 덧셈"으로 바꾸어 봅시다. 결합법칙과 교환법칙과 분배법칙은 그대로 남고, 뺄셈은 사라집니다. 이 계산에서 다항식은 일차함수 몇 개의 최솟값이 되고, 그 그래프는 꺾인 선이나 꺾인 면이 됩니다. 열대기하는 이렇게 얻는 도형을 다룹니다. 트로피컬 기하라고도 부르는 분야이고, 이 강의에서는 "열대"라는 말을 씁니다.
