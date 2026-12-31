@@ -11,9 +11,9 @@ requires: [local-controllability-by-linearization, equilibrium-and-stability, as
 proof: full
 sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "3.3.1 소절, Theorem 19, p.63"
+    loc: "3.3.1 소절, Theorem 18, p.62; Theorem 19 와 그 앞의 설명, Example 13, p.63"
     checked: original
-    note: "출처는 선형화가 칼만의 조건을 만족할 때의 (1)을 적는다. 이 항목은 선형화를 안정하게 만드는 행렬이 있다는 것만 가정한다. 제어의 값이 허용된 집합에 들도록 가까운 곳만 보아야 한다는 말은 출처의 같은 쪽에도 있다."
+    note: "출처는 A + BK 가 후르비츠 행렬이면 Theorem 18 에 의해 비선형 제어계가 국소적으로 안정화된다고 설명하고, 칼만의 조건이 성립하는 경우를 Theorem 19 로 적는다. (1)은 그 설명에 지수적으로 줄어드는 부등식을 더한 것이다. Theorem 18 은 실수부가 양수인 고윳값이 있으면 국소 점근 안정이 아니라는 것도 적으며, (2)는 이것을 되먹임을 넣은 방정식에 쓰는 것과 이어진다. Example 13 은 수레에 세운 거꾸로 선 진자를 선형 되먹임으로 안정하게 만든다. 제어의 값이 허용된 집합에 들도록 가까운 곳만 보아야 한다는 말은 출처의 같은 쪽에도 있다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

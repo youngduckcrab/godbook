@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "(1)에서 제어가능하면 특성다항식을 정할 수 있다는 쪽은 출처의 증명을 따른다. 거꾸로의 방향은 출처의 각주에 참이라고만 적혀 있다. Corollary 3은 고윳값을 모두 −1로 두어 안정하게 만드는 것이고, (2)는 이것을 줄어드는 빠르기에 대한 필요충분조건으로 넓힌 것이다."
   - ref: nguyen-control-theory-finite-dimensional
-    loc: "7절, Definition 7.3, Theorem 7.1 (p.27)"
+    loc: "7절, Definition 7.3, Theorem 7.1과 증명 (p.27–28)"
     checked: original
     note: "출처는 (1)의 두 방향을 모두 적고, 거꾸로의 방향은 제어할 수 없는 성분에 되먹임이 작용하지 못한다는 것으로 설명한다."
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "7.1절, Theorem 7.1과 식 (7.5) 뒤의 특성다항식 (p.125)"
+    loc: "7.1절, Theorem 7.1과 식 (7.5) 뒤의 특성다항식 (p.125), Exercise 7.5.7 (p.137)"
     checked: original
-    note: "Theorem 7.1은 고윳값을 켤레를 지키며 마음대로 둘 수 있을 조건으로 적혀 있고, 입력이 여럿인 경우는 참이라고만 한다. (3)의 인수분해는 출처가 식 (7.5) 뒤에서 말로 설명하는 것이다."
+    note: "Theorem 7.1은 고윳값을 켤레를 지키며 마음대로 둘 수 있을 조건으로 적혀 있고, 입력이 여럿인 경우는 참이라고만 한다. (3)의 인수분해는 출처가 식 (7.5) 뒤에서 말로 설명하는 것이다. 입력이 여럿일 때 이득이 하나가 아닐 수 있다는 것은 Exercise 7.5.7 의 주제이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -14,6 +14,10 @@ sources:
     loc: "1.1.1.2 소절 With control constraints, Proposition 2 와 그 증명 (p.12); 1.1.3 소절 Remark 11 (p.19)"
     checked: original
     note: "출처 Proposition 2(p.12)는 A 의 고윳값의 실수부가 모두 음수일 때를 다루고, 제어를 0 으로 두고 기다렸다가 원점 가까이에서 작은 제어를 쓴다. 이 항목의 (1)은 실수부가 0 인 고윳값을 허용한다. 이때는 기다리는 것으로 원점에 가까워지지 않으므로 받침 초평면과 고유벡터를 쓰는 다른 증명을 한다. 출처 Remark 11(p.19)은 시간을 정하지 않았을 때 도달집합의 합집합이 언제 ℝⁿ 전체인지를 어려운 물음이라고 적는다."
+  - ref: simic-geometric-control-theory
+    loc: "1절, Example 1.7 (p.3)"
+    checked: original
+    note: "출처는 x′ = αx + u, α > 0 이고 u 의 값이 [−1, 1]에 드는 계가 제어가능하지 않다는 예를 든다. 반례 '실수부가 양수인 고윳값이 있는 경우'는 α = 1 인 같은 계에서 원점으로 보낼 수 있는 점을 정확히 구한 것이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

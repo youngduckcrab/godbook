@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처는 상태 공간이 3차원이고 벡터장이 둘인 경우에 증명의 줄거리를 적는다. 이 항목의 증명은 흐름의 합성의 야코비 행렬의 계수를 가장 크게 하는 다른 길이다."
   - ref: simic-geometric-control-theory
-    loc: "2.2절, Definition 2.5, Theorem 2.6, Corollary 2.7, p.6"
+    loc: "2절, Definition 2.5, Theorem 2.6, Corollary 2.7, p.6"
     checked: original
     note: "출처는 다양체 위의 분포에 대한 진술로 적고 증명은 적지 않는다. 표류항이 없는 제어계의 제어가능성은 Corollary 2.7 이다."
   - ref: giannotti-spiro-zoppello-chow-rashevskii
-    loc: "3절, Theorem 3.3, p.7; 4절, pp.7–13"
+    loc: "3.2절, Theorem 3.3, p.7; 4절, pp.7–12"
     checked: original
     note: "출처의 4절은 거듭 취한 괄호마다 흐름을 합성한 사상을 만들어 증명한다. 이 항목은 접하는 벡터장의 괄호가 접한다는 것을 쓰고, 그런 사상을 만들지 않는다."
 status: reviewed

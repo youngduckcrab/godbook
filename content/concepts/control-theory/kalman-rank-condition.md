@@ -11,9 +11,9 @@ requires: [linear-control-system, reachable-set-and-controllability, rank-of-a-m
 proof: full
 sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "1.1.1절, Theorem 1 (p.8), Lemma 1과 그 증명 (p.9), Remark 4 (p.12)"
+    loc: "1.1.1절, Theorem 1 (p.8), Lemma 1과 그 증명 (p.9), Definition 4, Remark 4 (p.12)"
     checked: original
-    note: "출처는 제어를 끝 상태로 보내는 사상이 전사인 것과 계수 조건이 같다는 것을 전사가 아닐 때의 직교하는 벡터로 증명한다. 이 항목의 증명도 직교하는 벡터를 쓰되, 제어가능하지 않은 경우까지 담은 (1)의 등식을 먼저 얻고 (2)를 그 결과로 적는다. 예시 '힘으로 미는 용수철'은 Example 2 (p.10)의 첫째 문제에서 질량이 1이고 마찰이 없는 경우이다."
+    note: "출처는 제어를 끝 상태로 보내는 사상이 전사인 것과 계수 조건이 같다는 것을 전사가 아닐 때의 직교하는 벡터로 증명한다. 이 항목의 증명도 직교하는 벡터를 쓰되, 제어가능하지 않은 경우까지 담은 (1)의 등식을 먼저 얻고 (2)를 그 결과로 적는다. (3)의 첫 식은 Remark 4에 있다. 예시 '힘으로 미는 용수철'은 Example 2 (p.10)의 첫째 문제에서 질량이 1이고 마찰이 없는 경우이다."
   - ref: nguyen-control-theory-finite-dimensional
     loc: "2절, Theorem 2.1 (p.4), Proposition 2.2, Lemma 2.3, Remark 2.6 (p.9)"
     checked: original

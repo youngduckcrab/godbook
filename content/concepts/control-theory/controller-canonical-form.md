@@ -13,11 +13,11 @@ sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
     loc: "1.1.1절, Theorem 2와 증명 (p.13–14), 3.1.2절, Theorem 17의 증명에서 입력이 하나인 경우 (p.60), Remark 29 (p.61)"
     checked: original
-    note: "(1)의 존재와 (2)의 존재는 출처의 증명을 따른다. 출처도 기저가 있다면 마지막 벡터가 상수배를 빼고 B여야 한다고 적는다. 아커만 공식은 Remark 29에 이름만 나오고, (3)의 증명은 이 항목에서 썼다."
+    note: "(1)의 존재와 (2)의 존재는 출처의 증명을 따른다. 출처도 기저가 있다면 마지막 벡터가 상수배를 빼고 B여야 한다고 적는다. 아커만 공식은 Remark 29에 이름만 나온다."
   - ref: nguyen-control-theory-finite-dimensional
-    loc: "7절, Lemma 7.2 (p.25), Definition 7.2, Lemma 7.3, Proposition 7.1 (p.26)"
+    loc: "7절, Lemma 7.2 (p.25), Corollary 7.1, Definition 7.2, Lemma 7.3, Proposition 7.1 (p.26)"
     checked: original
-    note: "출처는 제어가능성 행렬을 좌표변환으로 써서 먼저 전치한 꼴의 표준형에 닿고, 특성다항식이 같은 두 제어가능한 쌍이 닮았다는 것으로 이 항목의 표준형을 얻는다."
+    note: "출처는 제어가능성 행렬을 좌표변환으로 써서 먼저 전치한 꼴의 표준형에 닿고, 특성다항식이 같은 두 제어가능한 쌍이 닮았다는 Corollary 7.1 로 이 항목의 표준형을 얻는다."
   - ref: basar-meyn-perkins-control-system-theory
     loc: "7.1절, 식 (7.4)와 그 앞뒤 (p.124)"
     checked: original

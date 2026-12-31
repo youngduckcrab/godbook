@@ -11,13 +11,13 @@ requires: [linear-control-system, reachable-set-and-controllability, controllabi
 proof: full
 sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "1.2.2 소절, Theorem 6, Remark 13, p.21"
+    loc: "1.2.1 소절, Theorem 6, Remark 13, p.21; Corollary 1, p.22; Example 6, pp.22–23"
     checked: original
-    note: "출처는 임의의 궤적을 따라 선형화하고 제어들의 공간에서 음함수 정리를 쓴다. 이 항목은 평형점에서만 선형화하고 유한 개의 매개변수를 가진 제어만 써서 ℝ²ⁿ 의 역함수 정리로 증명한다. 역이 성립하지 않는 예 x′ = u³ 은 Remark 13 에도 있다."
+    note: "출처는 임의의 궤적을 따라 선형화하고 제어들의 공간에서 음함수 정리를 쓰고, 평형점에서의 결과를 Corollary 1 로 얻는다. 이 항목의 정리는 Corollary 1 에 해당하며, 유한 개의 매개변수를 가진 제어만 써서 ℝ²ⁿ 의 역함수 정리로 증명한다. 역이 성립하지 않는 예 x′ = u³ 은 Remark 13 에도 있다. Example 6 은 수레에 세운 거꾸로 선 진자이다."
   - ref: nguyen-control-theory-finite-dimensional
-    loc: "8절, Theorem 8.1, p.29; 증명의 Solution 1, p.30"
+    loc: "8절, Example 8.1, Theorem 8.1, p.29; 증명의 Solution 1, pp.30–31; Corollary 8.1, p.32"
     checked: original
-    note: "출처는 궤적을 따라 선형화하고, 두 끝 상태의 변화에 대응하는 제어를 그람 행렬로 적은 뒤 역함수 정리를 쓴다. 이 항목의 증명도 같은 생각을 따르며, 매개변수로는 끝 상태 대신 제어의 식에 나오는 벡터를 쓴다."
+    note: "출처는 궤적을 따라 선형화하고, 두 끝 상태의 변화에 대응하는 제어를 그람 행렬로 적은 뒤 역함수 정리를 쓴다. 이 항목의 증명도 같은 생각을 따르며, 매개변수로는 끝 상태 대신 제어의 식에 나오는 벡터를 쓴다. 평형점에서의 결과는 Corollary 8.1 이다. 예시 '거꾸로 선 진자'의 A 와 B 는 Example 8.1 의 진자를 (π, 0)에서 선형화한 것과 같다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

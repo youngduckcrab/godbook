@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처는 같은 차례의 합성에 대한 전개를 증명 없이 적는데, 출처에 인쇄된 이차항의 계수는 t²/2 이다. 이 항목의 괄호는 출처와 같은 식으로 정했고, 증명과 첫 예시의 계산에서 나오는 계수는 t² 이다."
   - ref: simic-geometric-control-theory
-    loc: "2.1절, Theorem 2.2 와 그 위의 정의, p.5"
+    loc: "2절, Theorem 2.2 와 그 위의 정의, p.5; Example 2.8, p.7"
     checked: original
-    note: "출처는 두 흐름의 교환자를 괄호의 흐름을 t² 만큼 따라간 점과 견주고, 이차항의 계수는 이 항목과 같다. 출처의 Theorem 2.2 에는 증명이 붙어 있지 않다. 직관에서 네 변을 도는 시간과 벗어난 거리를 견준 것은 같은 쪽 Remark 와 같은 생각이다."
+    note: "출처는 두 흐름의 교환자를 괄호의 흐름을 t² 만큼 따라간 점과 견주고, 이차항의 계수는 이 항목과 같다. 출처의 Theorem 2.2 에는 증명이 붙어 있지 않다. 직관에서 네 변을 도는 시간과 벗어난 거리를 견준 것은 같은 쪽 Remark 와 같은 생각이다. Example 2.8 은 셋째 좌표를 다르게 잡은 모형에서 이 전개가 정확한 등식이 되는 것을 보인다."
   - ref: giannotti-spiro-zoppello-chow-rashevskii
-    loc: "4절, 식 (4.1), p.7"
+    loc: "4.1절, 식 (4.1), p.7"
     checked: original
     note: "출처는 네 흐름의 합성을 두 번 미분한 값의 절반이 괄호라는 식을 적는다. 합성하는 차례가 이 항목과 달라서 Y 를 거꾸로 따라가는 것이 맨 처음이다."
 status: reviewed

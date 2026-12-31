@@ -11,17 +11,17 @@ requires: [chow-rashevskii-theorem, brockett-necessary-condition, lie-bracket-of
 proof: full
 sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "1.2.3 소절, Example 9, p.28"
+    loc: "1.2.1 소절, Example 4, pp.21–22; 1.2.3 소절, Example 9, Remark 15, p.28"
     checked: original
-    note: "출처의 Heisenberg system 은 셋째 성분의 부호가 이 항목과 반대이고, 괄호도 그만큼 부호가 바뀐다. 출처는 괄호 조건에서 제어가능하다는 것까지 적는다."
+    note: "출처의 Heisenberg system 은 셋째 성분의 부호가 이 항목과 반대이고, 괄호도 그만큼 부호가 바뀐다. 출처는 괄호 조건에서 제어가능하다는 것까지 적는다. Remark 15 는 사인함수처럼 진동하는 제어로 괄호의 방향을 얻는다고 적는데, (1)의 (ii)가 그런 제어이다. Example 4 의 Reeds–Shepp 제어계는 (2)의 외바퀴에서 두 제어의 크기를 1 이하로 묶은 것이다."
   - ref: simic-geometric-control-theory
-    loc: "2.2절, Example 2.8, pp.6–7; Example 3.3, p.11"
+    loc: "2절, Example 2.8, pp.6–7; 3절, Example 3.3, pp.11–12"
     checked: original
-    note: "Example 2.8 은 둘째 벡터장이 (0, 1, x) 이고 첫째가 상수인 모형으로, (1)의 제어계와 셋째 좌표를 다르게 잡은 것이다."
+    note: "Example 2.8 은 둘째 벡터장이 (0, 1, x) 이고 첫째가 상수인 모형으로, (1)의 제어계와 셋째 좌표를 다르게 잡은 것이다. 출처는 원점에서 (0, 0, z)로 가는 데 네 구간에서 상수인 제어로 정사각형을 돈다. Example 3.3 의 외바퀴는 (2)의 두 벡터장과 같다."
   - ref: kvalheim-koditschek-feedback-stabilization
-    loc: "1절, 식 (2), p.2; 1.1 소절의 외바퀴 모형, p.3"
+    loc: "1절, 식 (2), p.2; 1.1 소절의 외바퀴 모형, p.3; 4절, Example 1, p.12"
     checked: original
-    note: "출처는 (1)의 제어계에서 닫힌 고리의 해가 하나로 정해지는 연속인 되먹임이 없다는 것을 브로킷의 정리의 귀결로 적는다. 외바퀴 모형은 방향을 원 위의 점으로 두는데, 이 항목은 각을 실수로 둔다."
+    note: "출처는 (1)의 제어계에서 닫힌 고리의 해가 하나로 정해지는 연속인 되먹임이 없다는 것을 브로킷의 정리의 귀결로 적고, Example 1 에서 (0, 0, ε) 꼴의 벡터가 제어계의 값이 아니라는 까닭을 든다. 외바퀴 모형은 방향을 원 위의 점으로 두는데, 이 항목은 각을 실수로 둔다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

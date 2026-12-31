@@ -11,9 +11,9 @@ requires: [state-feedback, luenberger-observer, separation-principle-for-observe
 proof: full
 sources:
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "7장 머리의 예의 끝과 이어지는 문단 (p.123), 7.1절, 식 (7.5) 뒤의 설명 (p.125)"
+    loc: "7장 머리의 예의 끝과 이어지는 문단 (p.123), 7.1절, 식 (7.5) 뒤의 설명 (p.125), 7.4절, Example 7.4.1 (p.132–133)"
     checked: original
-    note: "출처는 고윳값 하나가 −1로 고정된 예를 들어 제어할 수 없는 부분이 안정하면 충분함을 보이고, 정적인 출력 되먹임으로는 일반적으로 고윳값을 마음대로 둘 수 없다고 적는다. 이 항목의 계와 수는 따로 고른 것이다."
+    note: "출처는 고윳값 하나가 −1로 고정된 예를 들어 제어할 수 없는 부분이 안정하면 충분함을 보이고, 정적인 출력 되먹임으로는 일반적으로 고윳값을 마음대로 둘 수 없다고 적는다. Example 7.4.1 의 자석으로 띄운 공의 계는 (2)에서 g = 1 인 것과 같다. 출처는 거기에서 차원을 줄인 관측기로 속도를 추정하고, (2)는 상태 전체의 관측기를 쓴다."
   - ref: trelat-control-in-finite-and-infinite-dimension
     loc: "3.1.2절, Theorem 17의 증명에서 입력이 하나인 경우 (p.60)"
     checked: original

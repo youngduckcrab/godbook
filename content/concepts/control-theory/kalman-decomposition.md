@@ -11,9 +11,9 @@ requires: [matrix, kalman-rank-condition, observability-gramian, reachable-set-a
 proof: full
 sources:
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "6.4절 (p.111–112)"
+    loc: "6.4절 (p.111–112), 6.5절, Theorem 6.5와 그 증명 (p.113–114), 7장 머리의 식 (7.2) (p.121)"
     checked: original
-    note: "출처의 6.4절은 제어가능한 부분을 떼는 표준형과 관측가능한 부분을 떼는 표준형을 따로 적는다. 두 부분공간을 함께 써서 네 부분으로 나누는 (1)–(5)의 진술과 증명은 이 항목에서 썼다."
+    note: "출처의 6.4절은 제어가능한 부분을 떼는 표준형과 관측가능한 부분을 떼는 표준형을 따로 적는다. 두 부분공간을 함께 써서 네 부분으로 나누는 정리는 출처에 없다. 식 (7.2)의 예는 세 고윳값에 제어가능한지와 관측가능한지를 하나씩 붙여 적는다. Theorem 6.5 는 전달함수를 주는 계 가운데 차원이 가장 작은 것이 제어가능하고 관측가능한 계라는 것으로, (4)에서 남는 부분이 (3)의 조건을 만족하는 것과 이어진다."
   - ref: nguyen-control-theory-finite-dimensional
     loc: "2절, Lemma 2.4와 Remark 2.7 (p.10)"
     checked: original

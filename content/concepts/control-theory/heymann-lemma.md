@@ -14,6 +14,10 @@ sources:
     loc: "3.1.2절, Lemma 4와 증명 (p.60–61)"
     checked: original
     note: "증명은 출처의 것을 따른다. 출처의 진술은 By ≠ 0인 y가 하나 있다는 꼴이지만 증명은 이런 y를 아무것이나 잡고 시작하므로, 이 항목은 모든 y에 대한 말로 적었다. 단계마다 쓸 입력을 고를 때 출처는 있다고만 하고, 이 항목은 유한 개의 후보에서 처음 것을 고른다."
+  - ref: nguyen-control-theory-finite-dimensional
+    loc: "7절, Theorem 7.1의 증명 (p.27–28)"
+    checked: original
+    note: "출처는 극배치 정리의 증명 안에서 같은 구성을 쓴다. Bv ≠ 0인 v에서 시작해 앞의 벡터에 A를 곱한 것과의 차가 B의 열공간에 드는 일차독립인 벡터를 되도록 길게 잇고, 그 길이가 n임을 보인다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

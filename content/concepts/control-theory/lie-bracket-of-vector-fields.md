@@ -11,13 +11,13 @@ requires: [open-set-in-metric-space, smooth-map-on-a-subset, total-derivative, j
 proof: full
 sources:
   - ref: simic-geometric-control-theory
-    loc: "2.1절, Definition 2.1 과 그 아래의 식, p.5"
+    loc: "2절, Definition 2.1 과 그 아래의 식, p.5"
     checked: original
-    note: "출처는 다양체 위의 벡터장의 괄호를 함수를 미분하는 작용으로 정하고 좌표로 쓴 식을 그 아래에 적는다. 이 항목은 ℝⁿ 의 열린집합에서 좌표로 쓴 식을 정의로 삼고 함수에 대한 식을 (2)로 증명한다."
+    note: "출처는 다양체 위의 벡터장의 괄호를, X 의 흐름으로 옮긴 Y 를 시각 0 에서 미분한 것으로 정하고 좌표로 쓴 식을 그 아래에 적는다. 이 항목은 ℝⁿ 의 열린집합에서 좌표로 쓴 식을 정의로 삼고 함수에 대한 식을 (2)로 증명한다."
   - ref: trelat-control-in-finite-and-infinite-dimension
     loc: "1.2.3 소절, p.27"
     checked: original
-    note: "출처는 (2)의 식과 좌표로 쓴 식을 나란히 정의로 적는다. 괄호의 부호는 이 항목과 같다. (3)의 매개된 곡면에 대한 진술은 이 쪽에 없다."
+    note: "출처는 (2)의 식과 좌표로 쓴 식을 나란히 정의로 적는다. 괄호의 부호는 이 항목과 같다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

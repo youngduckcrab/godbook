@@ -11,9 +11,9 @@ requires: [lie-bracket-of-vector-fields, equilibrium-and-stability, derivative-a
 proof: full
 sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "3.3.2 소절, Theorem 22 와 그 증명, p.66"
+    loc: "3.3.2 소절, Theorem 22 와 그 증명, p.66; Remark 31, p.67; Example 20, p.68"
     checked: original
-    note: "출처의 진술과 같은 가정이고 증명의 길도 같다. 출처는 평형점을 일반의 점으로 두고 이 항목은 원점으로 둔다. 이 항목은 불변집합 안에서 되먹임의 값이 0이어서 해가 제어 없는 방정식의 해가 된다는 것을 따로 적는다."
+    note: "출처의 진술과 같은 가정이고 증명의 길도 같다. 출처는 평형점을 일반의 점으로 두고 이 항목은 원점으로 둔다. 이 항목은 불변집합 안에서 되먹임의 값이 0이어서 해가 제어 없는 방정식의 해가 된다는 것을 따로 적는다. 예시 '선형화로는 다룰 수 없는 제어계'의 제어계와 V 는 Example 20 의 것과 같다. 출처는 거기에서 제어의 크기를 1 이하로 묶고 되먹임의 값을 −1 과 1 사이로 자르며, 이런 되먹임도 된다는 것을 Remark 31 에 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -13,11 +13,11 @@ sources:
   - ref: nguyen-control-theory-finite-dimensional
     loc: "4절, Theorem 4.1 (p.16)"
     checked: original
-    note: "예를 판정하는 데 쓰는 계수 조건의 출처이다. (1)–(3)의 계산은 이 항목에서 했다."
+    note: "예를 판정하는 데 쓰는 계수 조건의 출처이다."
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "6.3절, Theorem 6.4 (p.111), 6.4절 (p.111–112)"
+    loc: "6.3절, Theorem 6.4 (p.111), 6.4절 (p.111–112), 6.5절, Theorem 6.5의 증명 (p.114)"
     checked: original
-    note: "(2)를 고유벡터로 설명할 때 쓰는 판정과, (3)에서 나누는 부분들의 표준형이 나오는 곳이다. (1)–(3)의 계는 이 항목에서 골랐다."
+    note: "(2)를 고유벡터로 설명할 때 쓰는 판정과, (3)에서 나누는 부분들의 표준형이 나오는 곳이다. 고윳값이 서로 다른 대각계에서 0인 행이나 열이 없는지로 제어가능성과 관측가능성을 판정하는 (3)의 마지막 문장은 Theorem 6.5의 증명 안에도 나온다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

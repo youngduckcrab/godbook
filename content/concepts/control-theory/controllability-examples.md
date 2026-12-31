@@ -13,11 +13,15 @@ sources:
   - ref: nguyen-control-theory-finite-dimensional
     loc: "2절, Exercise 2.1 (p.11), Example 2.1 (p.8)"
     checked: original
-    note: "Exercise 2.1 은 이 항목의 (2)와 같은 판정이고 풀이는 없다. 이 항목은 방데르몽드 행렬로 증명한다. Example 2.1 은 진자의 제어가능성을 계수 조건으로 보인다."
+    note: "Exercise 2.1 은 이 항목의 (2)와 같은 판정이고 풀이는 없다. 이 항목은 방데르몽드 행렬로 증명한다. Example 2.1 은 거꾸로 선 진자를 선형화한 계의 제어가능성을 계수 조건으로 보이는데, 그 방정식은 (4)의 둘째 식에서 g = 1 이고 입력의 부호를 바꾼 것이다."
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "1.1.1절, Example 1, 2 (p.9–10)"
+    loc: "1.1.1절, Example 1, 2 (p.9–10), 1.2.1절, Example 6 (p.22–23)"
     checked: original
-    note: "출처는 전기 회로와 용수철로 이은 물체들에서 계수 조건을 계산한다. 이 항목은 다른 계를 다루고 수치를 옮기지 않는다."
+    note: "출처는 전기 회로와 용수철로 이은 물체들에서 계수 조건을 계산한다. 출처의 두 물체는 서로 용수철로 이어져 있고, (3)의 두 물체는 이어져 있지 않고 같은 입력을 받는다. Example 6은 수레에 세운 막대의 비선형 방정식과 그 선형화를 다루는 것으로, (4)와 같은 장치이다."
+  - ref: basar-meyn-perkins-control-system-theory
+    loc: "5.4절, Theorem 5.5 (p.98–99), Exercise 7.5.12 (p.139–140)"
+    checked: original
+    note: "Theorem 5.5 는 고윳값이 서로 다른 계를 대각꼴로 바꾸어 입력 행렬에 0인 행이 없는지로 제어가능성을 판정하는 것으로, (2)에서 고윳값이 서로 다른 경우를 포함한다. Exercise 7.5.12 의 수레에 세운 막대는 (4)와 달리 막대의 각이 수레의 방정식에도 들어가며, 막대를 세우는 되먹임을 구하는 문제이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

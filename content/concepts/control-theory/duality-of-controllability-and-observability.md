@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 행렬이 시각에 따라 변하는 계의 쌍대를 다루며, 쌍대계의 행렬에 음의 부호를 붙인다. 상수 행렬의 계에서는 이 항목처럼 부호 없이 전치한 쌍을 비교한다. 6.4절에는 제어가능한 부분과 관측가능한 부분을 떼어 내는 두 표준형이 나온다."
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "1.2절, Remark 7 (p.15)"
+    loc: "1.1.2절, Remark 7 (p.15)"
     checked: original
-    note: "출처는 관측가능성을 책에서 전개하지 않는다고 밝히고, 이 쌍대성을 증명 없이 적는다."
+    note: "출처는 관측가능성을 책에서 전개하지 않는다고 밝히고, 이 쌍대성을 그 자리에서는 증명 없이 적으며 일반적인 진술은 5.2.2절의 Lemma 9로 미룬다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

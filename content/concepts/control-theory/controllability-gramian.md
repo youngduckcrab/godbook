@@ -11,7 +11,7 @@ requires: [linear-control-system, reachable-set-and-controllability, transpose, 
 proof: full
 sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "1.2절, Theorem 3, Remark 7 (p.15), Theorem 3의 증명과 Remark 9 (p.16)"
+    loc: "1.1.2절, Theorem 3, Remark 7 (p.15), Theorem 3의 증명과 Remark 9 (p.16)"
     checked: original
     note: "출처는 계수가 시각에 따라 변하는 계의 그람 행렬이 가역일 조건을 증명하고, Remark 9에서 상수계수의 꼴을 적는다. 이 항목은 상수계수만 다루고, 가역이 아닌 경우까지 포함해 열공간이 도달집합과 같다는 (2)를 증명한다."
   - ref: basar-meyn-perkins-control-system-theory

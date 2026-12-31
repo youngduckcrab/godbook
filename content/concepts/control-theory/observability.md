@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "출처의 정의도 두 처음 상태의 출력을 어떤 시각과 어떤 제어로 구별한다는 것이고, Proposition 4.1 에서 제어를 0으로 둔 조건으로 바꾼다. 출처는 출력이 달라지는 시각을 (0, T]에서 찾고 이 항목은 [0, T]의 출력 전체를 비교하는데, 출력의 차이가 연속이므로 두 뜻은 같다."
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "6장 머리, 식 (6.1), (6.2) (p.107)"
+    loc: "6장 머리, 식 (6.1), (6.2) (p.106–107)"
     checked: original
     note: "출처는 행렬이 시각에 따라 변하는 계에서, 입력과 출력을 아는 것으로 처음 상태가 정해지는 것을 관측가능의 뜻으로 삼고, 아는 입력의 몫을 출력에서 빼서 입력이 0인 경우로 줄인다. 출력에 입력이 바로 더해지는 항도 있다. 이 항목에는 그 항이 없다."
+  - ref: trelat-control-in-finite-and-infinite-dimension
+    loc: "1.1.2절, Remark 7 (p.15)"
+    checked: original
+    note: "출처는 행렬이 시각에 따라 변하는 계에서, [0, T]에서 본 출력을 주는 처음 상태가 하나뿐일 때 시간 T에 관측가능하다고 정의한다. 상수 행렬의 계에서는 이 항목의 정의와 같은 뜻이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31
