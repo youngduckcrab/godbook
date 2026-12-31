@@ -14,6 +14,10 @@ sources:
     loc: "§10.2 Hamilton-Jacobi-Bellman equations, 식 (10.4)와 principle of optimality (pp.168–169), §10.3 Theorem 10.2 (p.174)"
     checked: original
     note: "출처의 10장은 미분방정식 ẋ = f(x, u, t)와 적분으로 쓴 비용을 다룬다. 남은 비용의 최솟값을 앞의 구간과 뒤의 구간으로 나누는 식 (10.4)의 생각을 한 걸음씩 가는 계에 쓴 것이 이 항목의 (4)이다. 이산시간의 진술과 증명은 이 사이트에서 썼다."
+  - ref: masnadi-shirazi-kalman-filters
+    loc: "§6.3 Theorem 6.1 의 식 (7) (p.24)"
+    checked: original
+    note: "출처의 식 (7)은 칼만 여과기의 오차 공분산의 점화식이다. A, B, F 자리에 전치행렬 Φᵀ, Hᵀ 와 처음 공분산을 넣으면 이 항목의 S_k 의 점화식과 같은 꼴이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

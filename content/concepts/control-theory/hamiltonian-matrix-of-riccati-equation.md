@@ -11,9 +11,9 @@ requires: [algebraic-riccati-equation, finite-horizon-lqr, lyapunov-equation, po
 proof: full
 sources:
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "§10.4 The Hamiltonian matrix, Theorem 10.3 (p.175), Lemma 10.4 (p.175)와 그 증명 (p.176); §10.5, Theorem 10.5 (pp.180–181), Example 10.5.4 (pp.184–185)"
+    loc: "§10.4 The Hamiltonian matrix, Theorem 10.3 (p.175), Lemma 10.4 (p.175)와 그 증명 (p.176); §10.5, 식 (10.18) (p.180), Theorem 10.5 (pp.180–181), Example 10.5.2 (p.181), Example 10.5.4 (pp.184–185); §10.7 연습문제 10.7.2 (p.195); §11.4, 식 (11.14) (p.212)"
     checked: original
-    note: "(1)은 출처의 Lemma 10.4 를 특성다항식의 등식으로 적은 것이다. 출처 Theorem 10.5 는 닫힌 계의 고윳값이 H 의 고윳값 가운데 안정한 것이라고 진술하고, Example 10.5.4 는 안정한 고유벡터에서 P 를 구한다. (2)와 (3)은 이 내용을 고유벡터를 쓰지 않고 P 의 그래프로 적은 것이다."
+    note: "(1)은 출처의 Lemma 10.4 를 특성다항식의 등식으로 적은 것이다. 출처 Theorem 10.5 는 닫힌 계의 고윳값이 H 의 고윳값 가운데 안정한 것이라고 진술하고, Example 10.5.4 는 안정한 고유벡터에서 P 를 구한다. (2)와 (3)은 이 내용을 고유벡터를 쓰지 않고 P 의 그래프로 적은 것이다. 안정화가능하고 검출가능하면 H 의 고윳값 가운데 실수부가 0 인 것이 없다는 말은 p.176 에 있다. 직관에서 말하는 (x, p)′ = H(x, p)는 출처의 (11.14)이다. 예시 '이중 적분기'의 대수 리카티 방정식은 연습문제 10.7.2 의 것이고, '상태가 하나인 경우'에서 a = g = 1, q = 0 인 계는 Example 10.5.2 의 것이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

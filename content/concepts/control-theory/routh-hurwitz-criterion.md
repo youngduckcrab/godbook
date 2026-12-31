@@ -13,7 +13,7 @@ sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
     loc: "3.1.1절 Reminders on stability notions, Definition 6, Theorem 14–15, p.58"
     checked: original
-    note: "출처는 표를 만드는 규칙과 두 판정을 적고, 복소해석을 써서 증명할 수 있다고만 말한다. 출처는 최고차계수를 $a_0$으로 쓰므로 번호가 이 항목과 반대이다. 이 항목의 증명은 차수를 하나씩 줄이는 앞 항목을 되풀이한다."
+    note: "출처는 표를 만드는 규칙과 두 판정을 적고(Theorem 15가 (1), Theorem 14가 (2), Definition 6이 (3)에 해당한다), 복소해석을 써서 증명할 수 있다고만 말한다. 출처는 최고차계수를 $a_0$으로 쓰므로 번호가 이 항목과 반대이다. 이 항목의 증명은 차수를 하나씩 줄이는 앞 항목을 되풀이한다."
   - ref: holtz-hermite-biehler-routh-hurwitz
     loc: "2절, Theorem 2, pp.2–3"
     checked: original

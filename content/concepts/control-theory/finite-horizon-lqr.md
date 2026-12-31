@@ -13,11 +13,11 @@ sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
     loc: "2.3.2 소절 Linear quadratic theory, Theorem 11 (p.43), Theorem 12 (p.44)"
     checked: original
-    note: "출처 Theorem 12 의 E 는 이 항목의 −P 이고, 제어는 u = U⁻¹BᵀEx 로 적는다. 출처는 Theorem 11 에서 최적제어의 존재를 먼저 증명한 뒤 최대 원리를 쓴다. 이 항목은 '행렬 리카티 미분방정식'의 항등식으로 존재와 유일성과 최솟값을 한꺼번에 얻는다."
+    note: "출처 Theorem 12 의 E 는 이 항목의 −P 이고, 제어는 u = U⁻¹BᵀEx 로 적는다. 출처는 Theorem 11 에서 최적제어가 하나 있다고 적고 그 증명은 함수해석의 방법과 다른 문헌으로 돌린 뒤, 최대 원리를 써서 되먹임을 얻는다. 출처의 수반벡터 p 는 (3)의 p 와 부호가 반대이다. 이 항목은 '행렬 리카티 미분방정식'의 항등식으로 존재와 유일성과 최솟값을 한꺼번에 얻는다."
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "§10.3 A solution to the LQR problem, Theorem 10.2 (p.174)"
+    loc: "§10.3 A solution to the LQR problem, Theorem 10.2 (p.174); §10.2, 식 (10.4)와 principle of optimality (pp.168–169); §11.4 Application to LQR (pp.211–213)"
     checked: original
-    note: "출처의 최적 되먹임은 u = −R⁻¹BᵀP(t)x 로 이 항목과 같다."
+    note: "출처의 최적 되먹임은 u = −R⁻¹BᵀP(t)x 로 이 항목과 같다. 출처는 10장에서 해밀턴–야코비–벨만 방정식으로, §11.4 에서 최소 원리로 이 되먹임을 얻는다. §11.4 의 λ 가 (3)의 p 이고 같은 연립 방정식 (11.14)를 만족한다. (4)의 뒷부분은 출처가 principle of optimality 라 부르는 성질이다."
   - ref: nguyen-control-theory-finite-dimensional
     loc: "§9, Proposition 9.1 (p.33), Theorem 9.1 (p.36), Corollary 9.1 (p.39)"
     checked: original

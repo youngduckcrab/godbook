@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 Theorem 2도 후르비츠 다항식의 판정을 차수가 하나 낮은 다항식으로 옮기지만, 상수항 쪽에서 차수를 줄이고 에르미트–빌러 정리를 써서 증명한다. 이 항목은 최고차항 쪽에서 줄이고, 근의 개수가 어떻게 바뀌는지도 적는다. 증명은 허수축을 따라 변하는 편각을 비교하는 것으로 이 사이트에서 썼다."
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "3.1.1절 Reminders on stability notions, Definition 6, Theorem 14–15, p.58"
+    loc: "3.1.1절 Reminders on stability notions, Definition 6, Theorem 14–15, p.58, Remark 27, p.59"
     checked: original
-    note: "출처는 이 단계를 되풀이해 얻는 루스의 표와 판정을 증명 없이 적는다."
+    note: "출처는 이 단계를 되풀이해 얻는 루스의 표와 판정을 증명 없이 적는다. Remark 27은 최고차계수가 양수일 때 계수가 모두 0 이상인 것이 안정하기 위한 필요조건이지만 충분하지는 않다고 적고 z⁴ + z² + 1을 든다. (3)은 이 필요조건을 0이 아니라는 것까지 진술한 것이고, 반례 '계수가 모두 양수인데 후르비츠 다항식이 아닌 경우'는 출처의 예와 같은 발상이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

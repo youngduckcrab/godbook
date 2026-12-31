@@ -11,13 +11,13 @@ requires: [stabilizability-and-detectability, matrix-product-over-a-ring, stabil
 proof: full
 sources:
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "4.4절 Stability of linear state space models, 식 (4.7)과 Theorem 4.6, pp.77–78; 3.9절 연습문제 3.9.8, p.61"
+    loc: "4.4절 Stability of linear state space models, 식 (4.7)과 Theorem 4.6, pp.77–78, Example 4.4.1, pp.78–79; 4.8절 연습문제 4.8.6, p.86; 3.9절 연습문제 3.9.8, p.61"
     checked: original
-    note: "출처의 Theorem 4.6은 양의 정부호인 Q 하나에 양의 정부호인 해가 있는 것과 점근 안정이 같다는 것이고, 이 항목의 (4)에 해당한다. 적분으로 쓴 해와 미분해서 확인하는 증명도 거기에 있다. 충분성은 출처가 랴푸노프 함수로 보이고 이 항목은 고유벡터로 보인다. 연습문제 3.9.8은 전치를 바꾼 방정식의 적분 꼴의 해를 묻는다."
+    note: "출처의 Theorem 4.6은 양의 정부호인 Q 하나에 양의 정부호인 해가 있는 것과 점근 안정이 같다는 것이고, 이 항목의 (4)에 해당한다. 적분으로 쓴 해와 미분해서 확인하는 증명도 거기에 있다. 충분성은 출처가 랴푸노프 함수로 보이고 이 항목은 고유벡터로 보인다. 연습문제 3.9.8은 전치를 바꾼 방정식의 적분 꼴의 해를 묻는다. 예시 '두 변수의 랴푸노프 방정식 풀기'는 출처의 Example 4.4.1과 같은 발상이다. 둘 다 2 × 2 행렬에서 Q를 단위행렬로 두고 성분의 세 식을 풀어 소행렬식의 부호를 본다. 연습문제 4.8.6도 Q = I인 방정식으로 안정성을 살피게 한다."
   - ref: nguyen-control-theory-finite-dimensional
     loc: "5절 Stability, Lemma 5.1, pp.18–19; Theorem 5.2의 ii)와 그 증명, pp.19–21"
     checked: original
-    note: "(1), (2)에 해당하는 해의 존재와 유일성, 부호의 유전이 Theorem 5.2의 ii)이고, 대칭인 우변에 대하여 적혀 있다. 이 항목은 우변이 대칭이 아닌 경우와 두 행렬이 서로 다른 (3)까지 진술한다. 출처는 해를 Q, 우변을 −R로 쓴다."
+    note: "(1), (2)에 해당하는 해의 존재와 유일성, 부호의 유전이 Theorem 5.2의 ii)이고, 대칭인 우변에 대하여 적혀 있다. 이 항목은 우변이 대칭이 아닌 경우와 두 행렬이 서로 다른 (3)까지 진술한다. 출처는 해를 Q, 우변을 −R로 쓴다. (4)의 (iii)에서 (i)로 가는 방향은 Lemma 5.1이고, 출처는 이차형식이 지수함수의 빠르기로 줄어든다는 것으로 보인다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

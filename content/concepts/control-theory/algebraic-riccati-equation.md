@@ -11,13 +11,13 @@ requires: [matrix-riccati-differential-equation, finite-horizon-lqr, stabilizabi
 proof: full
 sources:
   - ref: nguyen-control-theory-finite-dimensional
-    loc: "§9, Theorem 9.2 (p.41)와 그 증명 (p.42)"
+    loc: "§9, Theorem 9.2 (p.41)와 그 증명 (pp.41–43), Proposition 9.2 (p.43)"
     checked: original
-    note: "출처는 R = I, Q = CᵀC 로 두고, 모든 처음 상태에서 비용이 유한한 제어가 있다고 가정한다. 이 항목은 그 대신 안정화가능하다고 가정한다. 안정화가능하면 출처의 가정이 성립한다. 유한 구간의 해가 구간의 길이에 따라 커지고 유계라는 것에서 극한을 얻는 길은 출처의 증명(p.42)과 같다. 출처의 제어는 제곱적분가능한 함수이고, 이 항목의 제어는 조각마다 연속이다."
+    note: "출처는 R = I, Q = CᵀC 로 두고, 모든 처음 상태에서 비용이 유한한 제어가 있다고 가정한다. 이 항목은 그 대신 안정화가능하다고 가정한다. 안정화가능하면 출처의 가정이 성립하고, 이것은 출처의 Proposition 9.2 이다. 유한 구간의 해가 구간의 길이에 따라 커지고 유계라는 것에서 극한을 얻는 길은 출처의 증명(p.42)과 같다. 출처의 제어는 제곱적분가능한 함수이고, 이 항목의 제어는 조각마다 연속이다."
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "§10.5 Infinite horizon regulator, Example 10.5.1 (p.178), 식 (10.24)와 Example 10.5.2 (p.181)"
+    loc: "§10.5 Infinite horizon regulator, pp.177–178, Example 10.5.1 (p.178), 식 (10.24)와 Example 10.5.2 (p.181), Theorem 10.6 (pp.183–184); §10.7 연습문제 10.7.4 (p.196)"
     checked: original
-    note: "유한 구간의 최솟값으로 무한 구간의 비용을 아래에서 누르는 방법은 출처의 pp.177–178 과 같다. '상태가 하나인 경우'에서 a = 1 이면 출처의 Example 10.5.1(p.178)의 P = 1 + √2 이다. 출처의 Example 10.5.2 는 '비용은 0 이지만 상태가 멀어지는 경우'와 같은 계 x′ = x + u, Q = 0 이다."
+    note: "유한 구간의 최솟값으로 무한 구간의 비용을 아래에서 누르는 방법은 출처의 pp.177–178 과 같다. '상태가 하나인 경우'에서 a = 1 이면 출처의 Example 10.5.1(p.178)의 P = 1 + √2 이다. 출처의 Example 10.5.2 는 '비용은 0 이지만 상태가 멀어지는 경우'와 같은 계 x′ = x + u, Q = 0 이다. 연습문제 10.7.4 는 x′ = ax + u 에 비용 x² + ru² 을 매긴 문제이고, '상태가 하나인 경우'는 그 r = 1 인 경우이다. 확인 질문의 R 를 100 으로 키우는 물음은 그 문제의 r → ∞ 인 경우와 같은 발상이다. 출처의 Theorem 10.6 의 (i)의 (c), (d)는 (3)의 최적제어와 (1)의 극한을 검출가능하다는 가정까지 두고 적은 것이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

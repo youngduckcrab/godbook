@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 행렬과 판정을 증명 없이 적는다. 출처는 최고차계수를 $a_0$으로 쓰고 행렬을 H라 부른다. 이 사이트에서는 H로 다른 행렬을 나타내므로 글자를 바꾸었다."
   - ref: holtz-hermite-biehler-routh-hurwitz
-    loc: "2절, Theorem 3–4와 그 증명, p.3"
+    loc: "2절, Theorem 3과 그 증명, p.3"
     checked: original
     note: "출처는 차수를 줄일 때 소행렬식이 한 수만큼 곱해지며 옮겨 간다는 것을 무한행렬의 분해로 보인다. 이 항목의 (1)은 같은 생각을 행 연산으로, 최고차항 쪽에서 줄이는 단계에 대하여 적은 것이다."
 status: reviewed

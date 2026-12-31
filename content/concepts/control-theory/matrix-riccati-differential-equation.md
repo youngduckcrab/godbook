@@ -17,11 +17,11 @@ sources:
   - ref: basar-meyn-perkins-control-system-theory
     loc: "§10.3 A solution to the LQR problem, 식 (10.12) (p.173), 식 (10.13), Theorem 10.2 (p.174)"
     checked: original
-    note: "방정식의 부호와 끝 시각의 조건이 이 항목과 같다."
+    note: "방정식의 부호와 끝 시각의 조건이 이 항목과 같다. 출처는 해가 하나 있다고 적고 그 증명은 싣지 않으며, 해가 대칭이라는 것은 전치한 행렬도 같은 방정식을 만족한다는 것으로 설명한다(p.174)."
   - ref: nguyen-control-theory-finite-dimensional
-    loc: "§9, Corollary 9.1 (p.39), Remark 9.3 (p.40)"
+    loc: "§9, Corollary 9.1 (p.39), Remark 9.3 (p.40), Theorem 9.2의 증명 (p.42)"
     checked: original
-    note: "출처는 R = I 이고 Q = CᵀC 인 경우를 다룬다."
+    note: "출처는 R = I 이고 Q = CᵀC 인 경우를 다룬다. 출처는 최소 비용으로 행렬 PT(t)를 먼저 정하고 그것이 방정식을 만족함을 보이며, 방정식만으로는 해가 [0, T]에서 있다는 것이 자명하지 않다고 적는다(Remark 9.3). (4)의 단조성은 끝의 벌점이 0일 때 최소 비용이 구간의 길이에 따라 커진다는 p.42의 문장과 같다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

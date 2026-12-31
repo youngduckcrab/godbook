@@ -11,13 +11,13 @@ requires: [lyapunov-equation, stabilizability-and-detectability, observability, 
 proof: full
 sources:
   - ref: nguyen-control-theory-finite-dimensional
-    loc: "5절 Stability, Theorem 5.2의 i)와 그 증명, pp.19–20"
+    loc: "5절 Stability, Theorem 5.2의 i)와 그 증명, pp.19–20; 10절 Stabilization via Gramian operators, 식 (10.1)–(10.2), p.44"
     checked: original
-    note: "출처는 (A, C)가 관측가능하고 우변이 −CᵀC인 방정식에 양의 준정부호인 해가 있으면 A가 안정하다고 적는다. 이 항목의 (3)의 한 방향이다. 출처는 순허수인 고윳값에서 주기해를 만들어 증명하고, 이 항목은 고유벡터에 이차형식을 넣는다. 이 항목의 (2)는 관측가능을 검출가능으로 약하게 한 것이다."
+    note: "출처는 (A, C)가 관측가능하고 우변이 −CᵀC인 방정식에 양의 준정부호인 해가 있으면 A가 안정하다고 적는다. 이 항목의 (3)의 한 방향이다. 출처는 순허수인 고윳값에서 주기해를 만들어 증명하고, 이 항목은 고유벡터에 이차형식을 넣는다. 이 항목의 (2)는 관측가능을 검출가능으로 약하게 한 것이다. 출처의 증명은 그 해가 양의 정부호라는 것도 관측가능성에서 얻는다(p.19). (5)의 적분과 같은 꼴의 적분이 10절에 있다. 출처는 A 자리에 −(A + λI)를 넣은 적분으로 행렬을 정하고 그것이 만족하는 방정식 (10.2)를 계산한다."
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "4.4절 Stability of linear state space models, 식 (4.7)과 Theorem 4.6, pp.77–78"
+    loc: "4.2절 Lyapunov's direct method, p.73; 4.4절 Stability of linear state space models, 식 (4.7)과 Theorem 4.6, pp.77–78"
     checked: original
-    note: "우변이 양의 정부호인 경우이다."
+    note: "4.4절은 우변이 양의 정부호인 경우이다. 예시 '속력에만 비례하는 마찰'은 4.2절의 판데르폴 진동자(p.73)와 같은 발상이다. 출처에서도 V = |x|²/2 의 도함수가 −(1 − x₁²)x₂² 이어서, 속력에 해당하는 x₂ 가 0 인 점에서는 줄어들지 않는다. 출처는 그다음에 함수를 고쳐 점근 안정을 보인다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

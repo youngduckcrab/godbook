@@ -11,9 +11,9 @@ requires: [quadratic-form-updates, discrete-time-lqr, quadratic-form, positive-d
 proof: full
 sources:
   - ref: masnadi-shirazi-kalman-filters
-    loc: "§6.1 Dynamic Model of a Random Process (p.23), §6.3 Theorem 6.1과 증명 (pp.24–25), §8 의 Prediction 과 Correction (pp.28–30)"
+    loc: "§6.1 Dynamic Model of a Random Process (p.23), §6.2 The Estimation Problem (p.24), §6.3 Theorem 6.1과 증명 (pp.24–25), §8 의 Prediction 과 Correction (pp.28–30), Summary (pp.30–31)"
     checked: original
-    note: "출처는 상태와 잡음을 확률변수로 두고 Theorem 6.1 을 최소분산 추정(직교사영)으로 증명한다. Theorem 6.1 의 식 (6), (7)은 한 걸음 앞의 예측 x̂k+1|k 와 Pk+1 의 점화식이고, 이 항목의 m_{k+1}, P_{k+1} 을 m_k, P_k 로 적은 식과 같다. 출처의 행렬 Φk, Hk, Qk, Rk 는 시각마다 다를 수 있고 이 항목은 A, C, Q, R 로 고정한다. 이 항목은 확률 없이 이차식의 합을 최소화하는 문제로 진술하고 증명한다."
+    note: "출처는 상태와 잡음을 확률변수로 두고 Theorem 6.1 을 최소분산 추정(직교사영)으로 증명한다. Theorem 6.1 의 식 (6), (7)은 한 걸음 앞의 예측 x̂k+1|k 와 Pk+1 의 점화식이고, 이 항목의 m_{k+1}, P_{k+1} 을 m_k, P_k 로 적은 식과 같다. 출처의 행렬 Φk, Hk, Qk, Rk 는 시각마다 다를 수 있고 이 항목은 A, C, Q, R 로 고정한다. 이 항목은 확률 없이 이차식의 합을 최소화하는 문제로 진술하고 증명한다. 갱신과 예측을 나누어 적은 꼴은 §8 의 Summary 에 있고, §8 은 같은 식을 정규분포의 조건부 분포로 다시 얻는다. (5)의 첫 식은 (7)이다. (4)처럼 지난 상태를 추정하는 일을 출처는 smoothing problem 이라 부르고 풀지는 않는다(p.24)."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

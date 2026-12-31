@@ -11,9 +11,9 @@ requires: [routh-hurwitz-criterion, hurwitz-determinants, routh-reduction, argum
 proof: full
 sources:
   - ref: trelat-control-in-finite-and-infinite-dimension
-    loc: "3.1.1절 Reminders on stability notions, Remark 27, p.59; 3.2절, pp.61–62"
+    loc: "3.1.1절 Reminders on stability notions, Remark 27, p.59; 3.1.2절 Remark 29, p.61; 3.2절 Stabilization of instationary linear systems, pp.61–62; 3.3.1절 Example 13, p.63"
     checked: original
-    note: "계수가 모두 0 이상인 것으로는 모자란다는 언급(다항식 z⁴ + z² + 1)과, 매 순간 안정하지만 해가 커지는 방정식의 예가 출처에 있다. 이 항목은 다른 다항식과 다른 행렬을 쓴다. (3)의 행렬은 돌아가는 좌표에서 상수계수가 되도록 이 사이트에서 만든 것이다."
+    note: "계수가 모두 0 이상인 것으로는 모자란다는 언급(다항식 z⁴ + z² + 1)과, 매 순간의 행렬이 안정하지만 0으로 가지 않는 해가 있는 방정식의 예가 출처에 있다. 이 항목은 다른 다항식과 다른 행렬을 쓴다. 출처의 해도 e^((a−1)t)(cos t, −sin t)로 돌면서 움직이고, (3)은 같은 발상이다. 되먹임의 계수가 만족할 조건을 루스나 후르비츠의 판정으로 정하는 (1)의 방법은 Remark 29에 적혀 있고, Example 13은 도립진자의 되먹임에 루스의 판정을 써서 네 부등식을 얻는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -11,13 +11,13 @@ requires: [algebraic-riccati-equation, stabilizability-and-detectability, observ
 proof: full
 sources:
   - ref: basar-meyn-perkins-control-system-theory
-    loc: "§10.5 Infinite horizon regulator, Theorem 10.6 (pp.183–184), Example 10.5.2 (p.181), Example 10.5.3 (pp.182–183), Example 10.5.5 (pp.185–186)"
+    loc: "§10.5 Infinite horizon regulator, Theorem 10.6 (pp.183–184), Example 10.5.2 (p.181), Example 10.5.3 (pp.182–183), Example 10.5.5 (pp.185–186); §10.7 연습문제 10.7.2, 10.7.3 (p.195)"
     checked: original
-    note: "(1)과 (2)는 출처 Theorem 10.6 의 (i)의 (a), (b)이고, (3)에서 관측가능하면 P 가 양의 정부호라는 것은 출처의 (ii)이다. 출처는 (3)의 까닭을 정리 앞의 문단(p.183)에서 설명하고, 관측할 수 없는 부분공간의 벡터에서 비용이 0 인 예(Example 10.5.3, pp.182–183)를 든다. '이중 적분기의 최적 되먹임'에서 성분마다 방정식을 푸는 방법은 출처의 Example 10.5.5(pp.185–186)와 같다. '검출가능하지 않은 경우'의 계는 출처의 Example 10.5.2 와 같은 x′ = x + u, Q = 0 이다."
+    note: "(1)과 (2)는 출처 Theorem 10.6 의 (i)의 (b), (a)이고, (3)에서 관측가능하면 P 가 양의 정부호라는 것은 출처의 (ii)이다. 출처는 이 정리를 증명 없이 적는다. 출처는 (3)의 까닭을 정리 앞의 문단(p.183)에서 설명하고, 관측할 수 없는 부분공간의 벡터에서 비용이 0 인 예(Example 10.5.3, pp.182–183)를 든다. '이중 적분기의 최적 되먹임'에서 성분마다 방정식을 푸는 방법은 출처의 Example 10.5.5(pp.185–186)와 같다. '검출가능하지 않은 경우'의 계는 출처의 Example 10.5.2 와 같은 x′ = x + u, Q = 0 이다. '이중 적분기의 최적 되먹임'의 q = 0 인 경우는 연습문제 10.7.2 의 방정식이고, 10.7.3 은 같은 계의 최소 비용을 묻는다. '안정하지만 양의 정부호가 아닌 경우'는 A 가 후르비츠 행렬이고 관측가능하지 않은 출처의 Example 10.5.3 과 같은 발상이다."
   - ref: nguyen-control-theory-finite-dimensional
-    loc: "§9, Theorem 9.2 (p.41)"
+    loc: "§9, Theorem 9.2 (p.41), Proposition 9.2의 증명 (p.43)"
     checked: original
-    note: "출처의 대수 리카티 방정식 (9.50)은 R = I 인 경우이다."
+    note: "출처의 대수 리카티 방정식 (9.50)은 R = I 인 경우이다. 출처의 Proposition 9.2 의 증명은 C = I 일 때 최적 되먹임을 넣은 계가 지수적으로 안정하다는 것을 비용이 유한하다는 데서 얻는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

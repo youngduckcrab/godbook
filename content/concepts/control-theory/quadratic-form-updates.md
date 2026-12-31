@@ -11,9 +11,9 @@ requires: [quadratic-form, positive-definite-matrix, inverse-matrix-properties, 
 proof: full
 sources:
   - ref: masnadi-shirazi-kalman-filters
-    loc: "§8 Kalman Filtering, Correction 부분의 등식 (p.29), Pk|k 와 x̂k|k 의 유도 (p.30), §5.3.1 Example on Updating the Estimate (pp.19–22)"
+    loc: "§8 Kalman Filtering, Correction 부분의 등식 (p.29), Pk|k 와 x̂k|k 의 유도 (p.30), §5.1 Corollary 5.1 (pp.14–15), Corollary 5.2 (pp.15–16), §5.3.1 Example on Updating the Estimate (pp.19–22)"
     checked: original
-    note: "p.29 의 등식은 이 항목 (2)에 해당하고, 기호는 출처의 Hk, Rk, Pk|k−1, zk 가 이 항목의 C, R, P, y 이다. 출처에 인쇄된 등식의 오른쪽에는 HkPk|k−1Hkᵀ 의 전치 기호와 Pk|k−1⁻¹ 의 −1 이 빠져 있다(같은 쪽 아래의 식에는 전치 기호가 있고, p.30 의 Pk|k⁻¹ 의 식에는 −1 이 있다). 출처는 증명 대신 'It can be shown that (See appendix D of [12])'라고 적는다. p.30 은 역행렬의 공식(출처의 matrix inversion lemma)으로 P⁺ 의 식을 얻고, §5.3.1 은 같은 갱신을 확률변수의 직교사영으로 유도한다. 이 항목의 증명은 행렬의 곱셈만으로 이 사이트에서 썼다."
+    note: "p.29 의 등식은 이 항목 (2)에 해당하고, 기호는 출처의 Hk, Rk, Pk|k−1, zk 가 이 항목의 C, R, P, y 이다. 출처에 인쇄된 등식의 오른쪽에는 HkPk|k−1Hkᵀ 의 전치 기호와 Pk|k−1⁻¹ 의 −1 이 빠져 있다(같은 쪽 아래의 식에는 전치 기호가 있고, p.30 의 Pk|k⁻¹ 의 식에는 −1 이 있다). 출처는 증명 대신 'It can be shown that (See appendix D of [12])'라고 적는다. p.30 은 역행렬의 공식(출처의 matrix inversion lemma)으로 P⁺ 의 식을 얻고, §5.3.1 은 같은 갱신을 확률변수의 직교사영으로 유도한다. (1)의 두 등식은 Corollary 5.1 과 5.2 의 두 가지 식이 같다는 것이고, 출처의 W, R, Q 가 이 항목의 C, P, R 이다. 출처도 Corollary 5.2 를 행렬의 곱셈으로 확인한다. 이 항목은 (1)을 행렬의 곱셈으로, (2)를 완전제곱으로 증명한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31
