@@ -137,6 +137,10 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 미분체와 초등함수로 적분하기 | [`differential-fields-and-elementary-integration.md`](conventions/differential-fields-and-elementary-integration.md) |
 | 퀴버의 표현론 입문 | [`quiver-representations-intro.md`](conventions/quiver-representations-intro.md) |
 | 고전역학의 수학 | [`classical-mechanics-intro.md`](conventions/classical-mechanics-intro.md) |
+| 통계역학과 스며들기 입문 | [`statistical-mechanics-intro.md`](conventions/statistical-mechanics-intro.md) |
+| 암호론 입문 | [`cryptography-intro.md`](conventions/cryptography-intro.md) |
+| 제어 이론 입문 | [`control-theory-intro.md`](conventions/control-theory-intro.md) |
+| 열대기하 입문 | [`tropical-geometry-intro.md`](conventions/tropical-geometry-intro.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 

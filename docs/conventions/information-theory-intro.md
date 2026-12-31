@@ -69,6 +69,7 @@
 - 가군 2(`modules-2.md`)와 겹치는 것: Ext_n(u) 는 기호열의 집합이고 그 강의의 Ext_ε(N), Ext¹_R(M, N)(`first-ext-module`)은 가군에 관한 것이다.
 - 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: 피셔 정보량 I(θ)(`fisher-information`)는 정보량 −ln p(a) 도 상호정보량 I(X; Y) 도 아니다. **우도**(`maximum-likelihood-estimator`)는 이 강의의 최대 우도 복호와 말을 맞춘 것이고, 네이만–피어슨 꼴의 문턱은 문턱 복호의 문턱과 따로 정한 말이다.
 - 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: 그 강의의 **유형**(`simply-typed-lambda-terms`)은 람다 항에 붙이는 명제 논리식이고 기호열의 유형 t_x 와 다르다.
+- (다른 강의와의 겹침) 이 강의의 엔트로피는 자연로그이고, 암호론 입문(`cryptography-intro.md`)의 최소 엔트로피는 밑이 2 이다. 통계역학과 스며들기 입문의 엔트로피는 이 강의의 것이다.
 
 ## 증명되어 번호로 인용하는 것
 
