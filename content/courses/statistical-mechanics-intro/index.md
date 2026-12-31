@@ -8,9 +8,7 @@ track: 해석
 requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, improper-integrals, series-and-power-series, combinatorics-and-graphs, graph-theory-2, spectral-graph-theory, ramsey-and-probabilistic-method, discrete-probability, information-theory-intro, convexity-and-linear-programming, differential-geometry-of-surfaces, hyperbolic-geometry-intro, field-theory-2, transcendental-numbers, number-theory-intro, lebesgue-integration, random-walks-and-electric-networks, stochastic-processes-intro, polynomials-fields-and-galois, ergodic-theory-intro]
 status: in-progress
 planned_units:
-  - 전개, 쌍대성, 페이얼스 논증
   - 퀴리–바이스 모형과 리–양 정리
-  - 베르누이 스며들기
   - 급격한 전이와 p_c = 1/2
   - 무작위 덩어리 모형과 동역학
 ---
