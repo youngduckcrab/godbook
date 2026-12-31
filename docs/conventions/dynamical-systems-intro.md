@@ -70,6 +70,7 @@
 - 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: 낱말, [u], shift 를 그대로 쓴다. **곱셈인자·끌어당긴다·밀어낸다**(`julia-set`)는 복소 도함수의 크기로 정한 f_c 의 것이고 이 강의의 구간 위의 것(`attracting-periodic-orbits`)과 서로 인용하지 않는다. 축소사상계의 **끌개**는 끌어당기는 주기 궤도가 아니다. 주소 사상 adr 는 열에서 점으로 가고 이 강의의 여정은 점에서 열로 간다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 그 강의의 **임계점**(`regular-value-of-a-smooth-map`)은 사상의 미분이 전사가 아닌 점이다. `equilibrium-and-stability` 의 영어 별칭 critical point(평형점)는 그 강의의 **영점**에 해당한다. **지표** ind_p(v)(`index-of-an-isolated-zero`)는 방정식의 안정성을 말하지 않는다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 해밀턴계의 부호는 같다(`hamiltonian-system-in-phase-space`, 여기의 `hamiltonian-system-in-the-plane` 은 n = 1). **선형화 방정식**은 그 강의의 `instability-of-a-potential-equilibrium` 에서 2계 방정식 𝖬y″ = −Ky 이고 여기의 x′ = Ax 꼴이 아니다. **평형 자리**(`lagrange-dirichlet-stability`)는 자리 q\* 이고 평형점은 상태 q\*⌢0 이다.
+- (다른 강의와의 겹침) 제어 이론 입문(`control-theory-intro.md`)의 랴푸노프 방정식 AᵀP + PA = −Q 는 이 강의의 랴푸노프 함수를 이차형식으로 만드는 것이다. 거기의 상태·제어·출력은 그 강의의 낱말이다.
 
 ## 증명되어 번호로 인용하는 것
 

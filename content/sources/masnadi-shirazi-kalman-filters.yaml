@@ -1,0 +1,10 @@
+type: paper
+authors: [Hamed Masnadi-Shirazi, Alireza Masnadi-Shirazi, Mohammad-Amir Dastgheib]
+title: "A Step by Step Mathematical Derivation and Tutorial on Kalman Filters"
+edition: arXiv:1910.03558v1
+year: 2019
+url: https://arxiv.org/abs/1910.03558
+arxiv: "1910.03558"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "칼만 여과의 점화식을 최소 분산 선형추정으로 이끌어 내는 해설이다. 문장을 옮기지 않는다. PDF(32쪽, sha256 fdbbdccdf8d19db0658bae2fddc8b52c848e1a55715a578e54418ab0f0c757ec)를 기준으로 삼고, 쪽수는 PDF 쪽 번호이다."

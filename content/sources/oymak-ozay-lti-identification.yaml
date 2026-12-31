@@ -1,0 +1,10 @@
+type: paper
+authors: [Samet Oymak, Necmiye Ozay]
+title: "Non-asymptotic Identification of LTI Systems from a Single Trajectory"
+edition: arXiv:1806.05722v2
+year: 2019
+url: https://arxiv.org/abs/1806.05722
+arxiv: "1806.05722"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "선형 시불변 계의 식별을 다룬 논문이다. 마르코프 매개변수로 만든 한켈 행렬과 호–칼만 알고리즘의 서술만 본다. 문장을 옮기지 않는다. PDF(29쪽, sha256 c47ec3afcbf77d914902ce9fee03b6fb8072b942c812c1e7feb18d6016f888f8)를 기준으로 삼고, 쪽수는 PDF 쪽 번호이다."

@@ -1,0 +1,10 @@
+type: paper
+authors: [Francesco Guerra]
+title: "Mathematical aspects of mean field spin glass theory"
+edition: arXiv:cond-mat/0410435v1
+year: 2004
+url: https://arxiv.org/abs/cond-mat/0410435
+arxiv: "cond-mat/0410435"
+access: open
+license: arXiv 가 옛 논문에 붙이는 기본 표시(assumed-1991-2003). 재배포를 허락하는 라이선스는 아니다
+note: "2절의 평균장 강자성 모형(퀴리–바이스 모형)의 자유 에너지 계산(4–7쪽)만 근거로 쓴다. PDF 17쪽이고 인쇄 쪽 = PDF 쪽(sha256 ab0ce675c249330360eb9a588d2ee4ea247499d26d1f54419b2958cbf2d9c404)."

@@ -1,0 +1,10 @@
+type: paper
+authors: [David A. Levin, Malwina J. Luczak, Yuval Peres]
+title: "Glauber dynamics for the mean-field Ising model: cut-off, critical power law, and metastability"
+edition: arXiv:0712.0790v2
+year: 2007
+url: https://arxiv.org/abs/0712.0790
+arxiv: "0712.0790"
+access: open
+license: arXiv 가 옛 논문에 붙이는 기본 표시(assumed-1991-2003). 재배포를 허락하는 라이선스는 아니다
+note: "이징 모형의 글라우버 동역학의 정의(2쪽), 단조 결합과 거리의 축소(5–6쪽)를 근거로 쓴다. 상호작용의 크기를 β/n 으로 둔다. PDF 40쪽이고 인쇄 쪽 = PDF 쪽(sha256 96d2e6a965255e717ebee7df310b4cc410bfac4fdd9a05e5ec116aae721f4a51)."

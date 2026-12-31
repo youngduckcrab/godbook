@@ -1,0 +1,10 @@
+type: paper
+authors: [Matthew D. Kvalheim, Daniel E. Koditschek]
+title: "Necessary conditions for feedback stabilization and safety"
+edition: arXiv:2106.00215v3
+year: 2022
+url: https://arxiv.org/abs/2106.00215
+arxiv: "2106.00215"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "되먹임 안정화의 필요조건을 다룬 논문이다. 브로킷 조건의 진술과 외바퀴의 예를 본다. 문장을 옮기지 않는다. PDF(32쪽, sha256 5f0e44d0934998d51a7c6cba7d8b4c2f55b0d88118f62773dbb855a8b45fe2fd)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

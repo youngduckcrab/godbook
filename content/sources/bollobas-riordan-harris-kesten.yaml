@@ -1,0 +1,10 @@
+type: paper
+authors: [Béla Bollobás, Oliver Riordan]
+title: "A short proof of the Harris–Kesten Theorem"
+edition: arXiv:math/0410359v3
+year: 2005
+url: https://arxiv.org/abs/math/0410359
+arxiv: "math/0410359"
+access: open
+license: arXiv 가 옛 논문에 붙이는 기본 표시(assumed-1991-2003). 재배포를 허락하는 라이선스는 아니다
+note: "ℤ² 의 스며들기의 직사각형 쌍대성(Lemma 3), 긴 직사각형을 건너는 확률의 하한(Lemma 6, Corollary 7), θ(1/2) = 0(Theorem 8)을 근거로 쓴다. 케스텐 정리의 증명은 다른 길(날카로운 문턱)이라 쓰지 않는다. PDF 17쪽이고 인쇄 쪽 = PDF 쪽(sha256 b171039a2d77dece89a6760749fa31d49843028614c4adf92b6fad21da90d8e8)."

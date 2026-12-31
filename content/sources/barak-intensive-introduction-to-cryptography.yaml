@@ -1,0 +1,9 @@
+type: book
+authors: [Boaz Barak]
+title: "An Intensive Introduction to Cryptography"
+edition: "GitHub 저장소 boazbk/crypto 의 markdown 원본, 커밋 21f8200a0e9e298a56b5a6ed656a88b93c05d702 (2021-11-17)"
+year: 2021
+url: https://github.com/boazbk/crypto
+access: open
+license: CC BY-NC-ND 4.0
+note: "문장과 그림을 옮기지 않는다. 쪽 번호가 없으므로 위치는 '<절 제목>, <파일>.md:<줄>, #<정리 표지>' 로 적는다. 안전성을 주로 다항 시간과 무시할 수 있는 함수로 적는다. 파일 이름의 앞부분과 sha256: lec_01 049624caa7e83ab41c3fb3d7a19631b48df6328082e62cb1ad7efff70cf938ab; lec_02 1308e839fed1895d90fefd1dc6414714cf4d23bb318b84c835a7c4490ef6a267; lec_03 e62ac3cc5fa03ccb5ffec424a4f8ac6fe11d2d595c43dc20ee0abd69f4a2b909; lec_04 3986b8d0795ce396c8dd125094d6ac43eb93012c4a64914b488b1494a0275387; lec_05 d6b5770d2489b54d1d0f87ea3e0fd2a015fae357b7752fefeeb6f5a9219ce3ce; lec_06 5698dabe07e743015d5fbafb7be1e645b0b8726d1a6e1d148591158c0d39be5f; lec_07 1b3b1da1239098ff1bba69b34b3053f212821c029715190954339e0c23fdfb37; lec_08 47d3038c4822fb27e6ea14eee87070aaa8f7edf7e041abf8868dd189b75266e0; lec_10 0e19070bf9503695d496cf11f37dfb81549935cefb644adb24d53521907c1173; lec_11 0fad472cc87d8b8b59c108a055ea3d7f154ed4d48e03cc32d0da6e611e3025f5; lec_13 51923d48b6f2a8395c976eb7d529391fb9869d9a59139955528c37d30d4597a7; lec_14 2d22cf3c3daed7cd775c5b41849784765bde0b7f7bac2e25f5c829a0fe6e4d9e"

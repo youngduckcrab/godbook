@@ -1,0 +1,10 @@
+type: paper
+authors: [Olga Holtz]
+title: "Hermite-Biehler, Routh-Hurwitz, and total positivity"
+edition: arXiv:math/0512591v1
+year: 2005
+url: https://arxiv.org/abs/math/0512591
+arxiv: "math/0512591"
+access: open
+license: arXiv 의 1991–2003 년 제출물에 붙는 추정 허락 표시 (assumed-1991-2003)
+note: "루스–후르비츠 판정의 짧은 증명을 실은 논문이다. 다항식의 계수를 낮은 차수부터 줄이는 단계와 후르비츠 행렬의 분해를 본다. 문장을 옮기지 않는다. PDF(4쪽, sha256 38b234adbff843c05b8b2a5d1a28c0a7f6a276ba60dc8e3999aef3869bcd2c79)를 기준으로 삼고, 쪽수는 PDF 쪽 번호이다."

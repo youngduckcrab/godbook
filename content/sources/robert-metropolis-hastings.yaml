@@ -1,0 +1,10 @@
+type: paper
+authors: [C. P. Robert]
+title: "The Metropolis–Hastings algorithm"
+edition: arXiv:1504.01896v3
+year: 2016
+url: https://arxiv.org/abs/1504.01896
+arxiv: "1504.01896"
+access: open
+license: arXiv.org perpetual, non-exclusive license (재배포를 허락하는 라이선스는 아니다)
+note: "메트로폴리스–헤이스팅스 알고리즘의 정의(Algorithm 1, 3–4쪽)만 근거로 쓴다. PDF 15쪽이고 인쇄 쪽 = PDF 쪽(sha256 272913621ff1a3825cf82b05125cd299e89610d1ff05f1777d3ad6071161973f)."

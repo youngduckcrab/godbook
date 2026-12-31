@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Slobodan N. Simić]
+title: "A short introduction to geometric control theory"
+edition: arXiv:2404.00059v1
+year: 2024
+url: https://arxiv.org/abs/2404.00059
+arxiv: "2404.00059"
+access: open
+license: CC BY 4.0
+note: "기하학적 제어 이론의 짧은 소개이다. 벡터장의 리 괄호, 흐름의 교환자, 초–라솁스키 정리의 진술, 하이젠베르크 예와 외바퀴의 예를 본다. PDF(12쪽, sha256 3746081e67311a44bffd26e08f9b7801a8e6e9676406dad5bd7c3d7a8e91374e)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

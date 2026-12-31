@@ -1,0 +1,10 @@
+type: paper
+authors: [Julius Borcea, Petter Brändén]
+title: "The Lee-Yang and Pólya-Schur programs. II. Theory of stable polynomials and applications"
+edition: arXiv:0809.3087v1
+year: 2008
+url: https://arxiv.org/abs/0809.3087
+arxiv: "0809.3087"
+access: open
+license: arXiv.org perpetual, non-exclusive license (재배포를 허락하는 라이선스는 아니다)
+note: "8절의 리–양 정리의 진술(Theorem 8.1, 8.4)과 아사노 축약(26쪽)을 근거로 쓴다. PDF 32쪽이고 인쇄 쪽 = PDF 쪽(sha256 5dce5e3c264aaa4ba61645a930e7d02cf6eabd00d4513d04ffa0e3028064df62)."

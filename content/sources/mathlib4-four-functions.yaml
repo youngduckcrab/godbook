@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Combinatorics/SetFamily/FourFunctions.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2026-12-30 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (파일 머리의 허락 문구)
+note: "네 함수 정리, 홀리 부등식, FKG 부등식의 형식 증명이다. 파일 머리에 저자가 Yaël Dillies 로 적혀 있다(sha256 736d5da424e6c925152cc440442f5384095dcf8cdb841b5346aa7a42ad67f9b2). 쪽 번호가 없으므로 loc 는 정리 이름과 줄(FourFunctions.lean:<줄>)로 적는다. 형식 증명을 옮기지 않고 진술과 증명의 줄거리를 인용하는 데만 쓴다."

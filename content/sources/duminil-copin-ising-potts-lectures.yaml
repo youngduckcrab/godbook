@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Hugo Duminil-Copin]
+title: "Lectures on the Ising and Potts models on the hypercubic lattice"
+edition: arXiv:1707.00520v1
+year: 2017
+url: https://arxiv.org/abs/1707.00520
+arxiv: "1707.00520"
+access: open
+license: arXiv.org perpetual, non-exclusive license (재배포를 허락하는 라이선스는 아니다)
+note: "무작위 덩어리 모형의 정의와 비교 부등식·에드워즈–소칼 결합(1장), ℤ² 의 스며들기의 자기쌍대성과 임계점(2장), 이징 모형의 고온 전개(4장)를 근거로 쓴다. 포츠 모형의 상호작용을 q/(q-1) 로 고르게 맞춘 표기를 쓰므로 β 의 뜻이 이 사이트와 다를 수 있다. PDF 102쪽이고 인쇄 쪽 = PDF 쪽(sha256 cc442344d0cc21c5d57163719b06dfaf1d243dee8731716bf89d21c593f98a5b)."

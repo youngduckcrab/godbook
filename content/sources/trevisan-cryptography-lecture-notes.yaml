@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Luca Trevisan]
+title: "Cryptography: Lecture Notes from CS276, Spring 2009"
+edition: "GitHub 저장소 lucatrevisan/lucatrevisan.github.io 의 books/crypto.pdf, 커밋 1faff663c578226c16975dd48e6ab87c5266ded0"
+year: 2011
+url: https://github.com/lucatrevisan/lucatrevisan.github.io/blob/master/books/crypto.pdf
+access: open
+license: CC BY-NC-ND 3.0
+note: "PDF 는 154쪽이고 인쇄된 쪽 = PDF 쪽 − 7 이다. loc 은 '<번호나 절>, p. <인쇄된 쪽>' 꼴로 적는다. 머리말의 날짜는 2011-05-19 이다. 안전성을 회로의 크기(또는 시간) t 와 이점 ε 으로 적는다. 머리말은 거의 다듬지 않은 강의 기록이라 틀린 곳이 있을 수 있다고, 또 선택 암호문 공격의 정의가 보통의 것보다 약하다고 밝힌다. 문장과 그림을 옮기지 않는다. sha256 은 a44b12e9e29ee72ddee4bef78a9d7dcfaa211e634d9f6c15609436f1381468cc 이다."
