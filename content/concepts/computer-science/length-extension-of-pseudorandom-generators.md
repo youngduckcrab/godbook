@@ -11,13 +11,13 @@ requires: [pseudorandom-generator, computational-indistinguishability, adversary
 proof: full
 sources:
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "#lengthextendprgthm 과 그 증명, lec_03_pseudorandom-generators.md:133–164"
+    loc: "#lengthextendprgthm 과 그 증명, lec_03_pseudorandom-generators.md:125–158"
     checked: original
     note: "출처는 같은 구성을 점근적인 꼴로 적고, 중간 단계 사이를 구별하는 공격자를 가정해 거꾸로 간다. 이 항목은 크기와 이점의 손실을 수로 적고, 이웃한 두 단계의 관계를 함수 씌우기와 독립인 단어 덧붙이기로 증명한다. 출처의 출력에는 마지막 상태가 들어 있지 않다."
   - ref: trevisan-cryptography-lecture-notes
-    loc: "Lemma 49 와 그 증명, p. 69–70"
+    loc: "Lemma 49 와 그 증명, p. 69–70; 10.1절의 Theorem 48 과 그 증명, p. 65–67"
     checked: original
-    note: "(3)에 해당한다. 출처는 다른 씨앗에서 생성기를 계산하는 데 드는 크기를 잃지만, 이 항목은 고정한 단어를 조언에 두므로 잃지 않는다."
+    note: "Lemma 49 가 (3)에 해당한다. 출처는 다른 씨앗에서 생성기를 계산하는 데 드는 크기를 잃지만, 이 항목은 고정한 단어를 조언에 두므로 잃지 않는다. Theorem 48 은 일방향 순열로 만든 생성기를 이어 쓰는 것이다. 마지막 상태까지 출력에 넣는 구성이 이 항목과 같고, 이점이 이은 횟수의 배가 되는 것도 (2)와 같다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

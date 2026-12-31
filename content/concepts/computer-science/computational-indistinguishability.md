@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "연산의 횟수가 T 이하인 함수로 정의하고, (1)의 삼각부등식, (4)의 되풀이, (5)의 맞히기 꼴을 이 순서와 다르게 다룬다. 출처는 되풀이할 때 고정한 단어를 넣는 데 드는 연산을 셈해 T 에서 10ℓn 을 빼지만, 이 항목은 고정한 단어를 조언에 두므로 크기가 줄지 않는다. 출처의 되풀이는 모든 조각의 길이와 ε 이 같은 경우이다."
   - ref: trevisan-cryptography-lecture-notes
-    loc: "Definition 4, p. 9; Lemma 13 의 증명, p. 14"
+    loc: "Definition 4, p. 9; Lemma 13, p. 13 과 그 증명, p. 14; 13.3절의 2번, p. 87–88"
     checked: original
-    note: "Definition 4 는 두 암호문의 분포에 대해 같은 부등식을 정의로 쓴다. Lemma 13 의 증명은 단어를 하나씩 바꾸는 혼성 논법이며, 고정한 메시지를 회로에 넣는 크기를 따로 센다."
+    note: "Definition 4 는 두 암호문의 분포에 대해 같은 부등식을 정의로 쓴다. Lemma 13 의 증명은 암호문을 하나씩 바꾸는 혼성 논법이며, 고정한 메시지를 회로에 넣는 크기를 따로 센다. 13.3절은 (5)의 맞히기 꼴이 Definition 4 의 부등식과 같다는 것과, 절댓값을 없애는 데 복잡도가 1 든다는 것을 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

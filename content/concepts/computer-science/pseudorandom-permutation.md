@@ -10,13 +10,13 @@ summary: 열쇠마다 순열이고, 물어볼 수만 있는 공격자에게 고�
 requires: [pseudorandom-function, adversary-with-queries, computational-indistinguishability, transcript-probability-bound, birthday-problem, symmetric-group, number-of-injections, uniform-distribution, exponential-function, laws-of-exponential-function, finite-product-of-reals, properties-of-probability, order-properties-of-reals]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "Definition 22 와 그 뒤의 문단, p. 27–28; 12.1절 Pseudorandom Permutations, p. 75–76; Lemma 55 와 그 증명, p. 80"
+    loc: "Definition 22 와 그 뒤의 문단, p. 27–28; 12.1절 Pseudorandom Permutations, p. 75–76; Lemma 55 와 그 증명, p. 80; 5.3.1절과 Exercise 5, p. 29"
     checked: original
-    note: "Definition 22 는 순열과 그 역에 모두 물을 수 있는 공격자로 정의한다. 이 항목에서는 그것을 강한 의사난수 순열이라 하고, 앞쪽으로만 묻는 약한 꼴을 의사난수 순열이라 한다. Lemma 55 는 양쪽으로 묻되 답을 아는 것은 다시 묻지 않는 공격자에게 무작위 단어로 답하는 것과 무작위 순열로 답하는 것을 견준다. (2)는 앞쪽으로만 묻는 모든 공격자에게 무작위 함수와 무작위 순열을 견준다."
+    note: "Definition 22 는 순열과 그 역에 모두 물을 수 있는 공격자로 정의한다. 이 항목에서는 그것을 강한 의사난수 순열이라 하고, 앞쪽으로만 묻는 약한 꼴을 의사난수 순열이라 한다. Lemma 55 는 양쪽으로 묻되 답을 아는 것은 다시 묻지 않는 공격자에게 무작위 단어로 답하는 것과 무작위 순열로 답하는 것을 견준다. (2)는 앞쪽으로만 묻는 모든 공격자에게 무작위 함수와 무작위 순열을 견준다. 반례 '값을 원문처럼 쓰면 같은 것이 드러난다'는 Exercise 5 의 뒤쪽 절반과 겹친다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Pseudorandom permutations / block ciphers, lec_05_prf-from-prg.md:175–193, #PRPdef"
+    loc: "Pseudorandom permutations / block ciphers, lec_05_prf-from-prg.md:175–193, #PRPdef; Encryption modes, lec_05_prf-from-prg.md:254"
     checked: original
-    note: "열쇠마다 순열이고 역을 쉽게 계산할 수 있는 의사난수 함수로 정의한다. 무작위 함수와 무작위 순열을 적은 질문으로 구별할 수 없다는 것을 말로 설명한다. (2)가 그 설명을 증명한다."
+    note: "열쇠마다 순열이고 역을 쉽게 계산할 수 있는 의사난수 함수로 정의한다. 무작위 함수와 무작위 순열을 적은 질문으로 구별할 수 없다는 것을 말로 설명한다. (2)가 그 설명을 증명한다. 순열의 값을 그대로 암호문으로 쓰면 안 된다는 것은 254줄에도 있다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

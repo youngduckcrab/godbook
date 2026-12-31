@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 1 < k ≤ n 인 (k, n)-문턱 체계를 말로 정의한다. 이 항목은 문턱을 t 로 쓰고 t = 1 도 허용하며, 비밀에 관해 아무것도 알 수 없다는 조건을 조각의 분포가 비밀에 관계없다는 것으로 적는다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_17_SFE.md:235–247, #secretsharinglem"
+    loc: "lec_17_SFE.md:234–247, #secretsharinglem"
     checked: original
-    note: "출처는 단어를 글자마다 더해 모두 모여야 되살아나게 나누는 방법을 적고, 하나를 뺀 나머지 조각의 분포에 관한 보조정리의 증명을 연습으로 남긴다. (2)는 이것을 아무 유한군으로 옮겨 증명한 것이다."
+    note: "출처는 단어를 글자마다 더해 모두 모여야 되살아나게 나누는 방법을 적고, 하나를 뺀 나머지 조각의 분포에 관한 보조정리의 증명을 연습으로 남긴다. (2)는 이것을 아무 유한군으로 옮겨 증명한 것이다. 반례 '글자를 잘라 나누기'는 열쇠의 글자를 반씩 나누어 주면 안전을 해칠 수 있다는 출처의 말과 겹친다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

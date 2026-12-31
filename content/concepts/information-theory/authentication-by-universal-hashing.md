@@ -11,9 +11,13 @@ requires: [symmetric-encryption-scheme, universal-hash-family, one-time-pad, uni
 proof: full
 sources:
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "(Simplified) GCM encryption, lec_06_CCA.md:231–262"
+    loc: "(Simplified) GCM encryption, lec_06_CCA.md:231–262; Example: The Wired Equivalence Privacy (WEP), lec_06_CCA.md:66–74"
     checked: original
-    note: "출처는 글에 보편 해시를 하고 거기에 의사난수를 더해 꼬리표로 쓰는 암호를 설명한다. (4)는 그 가운데 인증의 부분을 더하는 값이 정말로 고르고 독립인 경우로 옮긴 것이다. (1)–(3)과 (5)는 확률을 직접 세어 증명한다."
+    note: "출처는 글에 보편 해시를 하고 거기에 의사난수를 더해 꼬리표로 쓰는 암호를 설명한다. (4)는 그 가운데 인증의 부분을 더하는 값이 정말로 고르고 독립인 경우로 옮긴 것이다. (1)–(3)과 (5)는 확률을 직접 세어 증명한다. 반례 '감추는 열쇠로 인증이 되지는 않는다'는 WEP 의 예와 겹친다. 그 예는 암호문에 단어를 더해 받는 주소를 바꾸는 공격이다."
+  - ref: trevisan-cryptography-lecture-notes
+    loc: "5.1.1절, p. 27"
+    checked: original
+    note: "반례 '감추는 열쇠로 인증이 되지는 않는다'와 겹친다. 출처는 원문의 첫 블록을 아는 공격자가 암호문에 단어를 더해 보낸 사람의 주소를 바꾸는 예를 든다. 이 항목의 반례는 원문을 모르고 정한 자리의 글자를 뒤집는 경우이다."
   - ref: thorup-high-speed-hashing
     loc: "3절, p. 8; 5.3절, p. 19"
     checked: original

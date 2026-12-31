@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "역의 식과 한 번, 두 번 했을 때의 약점은 출처에 있다. 세 번의 공격은 출처가 풀이 없이 낸 연습문제이고, (4)의 공격과 확률의 계산은 이 항목이 쓴 것이다. 두 번의 공격에서 쓰는 질문도 출처와 같은 꼴이다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "#PRPfromPRF 의 증명, lec_05_prf-from-prg.md:195–213; #feistelrounds"
+    loc: "#PRPfromPRF 의 증명, lec_05_prf-from-prg.md:201–213; #feistelrounds, lec_05_prf-from-prg.md:227–228"
     checked: original
-    note: "한쪽 반을 그대로 두고 다른 쪽에 함숫값을 더하는 꼴로 적어 두 반을 맞바꾸지 않는다. #feistelrounds 는 한두 번으로는 모자란다는 것을 연습으로 남긴다."
+    note: "한쪽 반을 그대로 두고 다른 쪽에 함숫값을 더하는 꼴로 적어 두 반을 맞바꾸지 않는다. #feistelrounds 는 한두 번으로는 모자란다는 것을 연습으로 남기고, 뒤쪽 반을 고정하고 앞쪽 반을 바꾸는 질문을 귀띔한다. (3)의 질문이 그런 꼴이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -10,9 +10,9 @@ summary: 유한 개의 값을 갖는 두 무작위 원소의 분포가 다른 �
 requires: [symmetric-encryption-scheme, sum-over-a-finite-set, discrete-probability-space, random-variable-and-its-distribution, joint-distribution, independent-random-variables, conditional-probability, properties-of-probability, finite-product-of-reals, absolute-value, mathematical-induction]
 sources:
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_12_lattices.md:369–372, #Leftoverhashlem 의 증명의 Step 2"
+    loc: "lec_12_lattices.md:369–372, #Leftoverhashlem 의 증명의 Step 2; lec_18_SFE_part2.md:166–171, #productstatisticialdistlem"
     checked: original
-    note: "출처는 남은 해시 보조정리의 증명 안에서 두 분포의 통계적 차이를 확률의 차의 절댓값의 합의 반으로 적어 쓴다. 정의는 이것과 같다. (1)–(7)의 진술은 이 강의가 쓰는 꼴로 정리한 것이고 증명은 유한 합의 계산만 쓴다."
+    note: "출처는 남은 해시 보조정리의 증명 안에서 두 분포의 통계적 차이를 확률의 차의 절댓값의 합의 반으로 적어 쓴다. 정의는 이것과 같다. (4)는 #productstatisticialdistlem 과 겹친다. 그 보조정리는 1/2 을 곱하지 않은 합으로 모든 자리의 분포가 같은 경우를 적고, 증명은 혼성 논법의 연습으로 남긴다. (1)–(7)의 진술은 이 강의가 쓰는 꼴로 정리한 것이고 증명은 유한 합의 계산만 쓴다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

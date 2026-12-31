@@ -11,9 +11,9 @@ requires: [symmetric-encryption-scheme, perfect-secrecy, statistical-distance, s
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "Definition 4, p. 9; Definition 7, p. 10; Lemma 8, 9 와 그 증명, p. 11–12; 생성기로 만든 암호와 Lemma 16, p. 16–17"
+    loc: "Definition 4, p. 9; Definition 7 과 그 앞의 문단, p. 10; Lemma 8, 9 와 그 증명, p. 11–12; Exercise 3, p. 12; Definition 14 뒤의 문단, p. 16; 생성기로 만든 암호와 Lemma 16, p. 16–17"
     checked: original
-    note: "Definition 7 은 암호문을 보지 않고 거의 같은 확률로 맞히는 알고리즘이 있다는 꼴이고, Lemma 9 에서 그 알고리즘은 암호화를 한 번 계산한다. 이 항목은 원문에 관한 미리 아는 정보를 따로 두지 않고, 보지 않고 맞히는 확률을 f(M) 의 값 가운데 가장 큰 확률로 적는다. 견주는 데 드는 크기를 이 사이트의 회로로 다시 세었다."
+    note: "(1)은 Lemma 16, (2)는 Lemma 9, (3)은 Lemma 8 에 해당하고, (4)의 (i)은 p. 10 에 말로 적혀 있다. 예 '열쇠 128글자로 긴 글을'의 수는 p. 16 이 드는 값이고, 반례 '같은 열쇠를 두 번 쓰기'는 Exercise 3 의 한 경우이다. Definition 7 은 암호문을 보지 않고 거의 같은 확률로 맞히는 알고리즘이 있다는 꼴이고, Lemma 9 에서 그 알고리즘은 암호화를 한 번 계산한다. 이 항목은 원문에 관한 미리 아는 정보를 따로 두지 않고, 보지 않고 맞히는 확률을 f(M) 의 값 가운데 가장 큰 확률로 적는다. 견주는 데 드는 크기를 이 사이트의 회로로 다시 세었다."
   - ref: barak-intensive-introduction-to-cryptography
     loc: "Computational Security, lec_02_computational-security.md:97–166 (#compsecconcdef, #twotomanycomp)"
     checked: original

@@ -10,13 +10,13 @@ summary: 두 사람이 같은 열쇠로 원문을 암호문으로 바꾸고 되�
 requires: [finite-set, number-of-elements-is-unique, injective-surjective-bijective, sum-over-a-finite-set, discrete-probability-space, uniform-distribution, random-variable-and-its-distribution, joint-distribution, independent-random-variables, conditional-probability, law-of-total-probability, properties-of-probability, integers-modulo-n]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "Definition 1, p. 8"
+    loc: "Definition 1, p. 8; 1.2절, p. 3"
     checked: original
-    note: "출처는 길이가 정해진 0 과 1 의 단어를 다루고, 확률적 알고리즘 Enc, Dec 에 대하여 복호가 원문을 줄 확률이 1 이라는 것을 조건으로 둔다. 이 항목은 아무 유한집합에서 적고, 암호화의 난수를 함수의 변수로 드러내고, 복호에는 난수를 두지 않으며, 확률이 0 인 난수에서도 복호가 옳다고 요구한다. 열쇠의 분포가 균등하지 않아도 된다."
+    note: "출처는 길이가 정해진 0 과 1 의 단어를 다루고, 확률적 알고리즘 Enc, Dec 에 대하여 복호가 원문을 줄 확률이 1 이라는 것을 조건으로 둔다. 이 항목은 아무 유한집합에서 적고, 암호화의 난수를 함수의 변수로 드러내고, 복호에는 난수를 두지 않으며, 확률이 0 인 난수에서도 복호가 옳다고 요구한다. 열쇠의 분포가 균등하지 않아도 된다. 예 '글자를 미는 암호'의 식은 1.2절에 카이사르의 암호와 함께 나온다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Achieving perfect secrecy, lec_01_introduction.md:487–492, #onetimepad 의 증명; Adding probability into the picture, lec_01_introduction.md:576–586, #addingprobrem"
+    loc: "Defining encryptions, lec_01_introduction.md:119–126, #encryptiondef; Achieving perfect secrecy, lec_01_introduction.md:487–492, #onetimepad 의 증명; Adding probability into the picture, lec_01_introduction.md:576–586, #addingprobrem"
     checked: original
-    note: "출처의 첫 정의는 암호화와 복호가 난수를 쓰지 않는 함수인 경우이고, 뒤의 참고에서 난수를 쓰는 경우를 말한다. 이 항목의 (3)이 앞의 경우이다."
+    note: "출처의 첫 정의 #encryptiondef 는 암호화와 복호가 난수를 쓰지 않는 다항 시간 함수이고 암호문의 길이가 정해진 경우이며, 뒤의 참고 #addingprobrem 에서 난수를 쓰는 경우를 말한다. 이 항목의 (3)이 앞의 경우이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

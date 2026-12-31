@@ -10,13 +10,13 @@ summary: 씨앗을 고르게 뽑아 함수 하나를 고를 때, 서로 다른 �
 requires: [symmetric-encryption-scheme, uniform-distribution, random-variable-and-its-distribution, independent-random-variables, properties-of-probability, field, finite-integral-domain-is-a-field, existence-and-uniqueness-of-finite-fields, factor-theorem-for-polynomials, evaluation-homomorphism, integers-modulo-n, division-theorem, group, sum-over-a-finite-set, cauchy-schwarz-inequality, number-of-elements-is-unique, number-of-functions]
 sources:
   - ref: thorup-high-speed-hashing
-    loc: "2절, p. 2; 2.2절의 (1)–(2)와 그 증명, p. 4–5; 3절, p. 8; 3.2절의 (14), p. 11; 5.3절, p. 19"
+    loc: "2절과 Exercise 2.3, p. 2; 2.2절의 (1)–(2)와 그 증명, p. 4–5; 3절, p. 8; 3.2절의 (14), p. 11; 5.3절, p. 19"
     checked: original
-    note: "보편, 강한 보편, 소수로 나눈 나머지의 해시, 직선의 강한 보편성, 다항식 해시의 겹칠 확률이 출처에 있다. 출처는 소수 p 의 ℤ_p 위에서 적고 이 항목은 아무 유한체에서 적는다. (4)의 다항식에는 상수항이 없어 겹칠 확률 대신 차가 정해진 값일 확률을 어림할 수 있다. (5)에서 출처는 m > 1 일 때 1/m 보다 작다는 것까지 보인다."
+    note: "보편, 강한 보편, 소수로 나눈 나머지의 해시, 직선의 강한 보편성, 다항식 해시의 겹칠 확률이 출처에 있다. 출처는 소수 p 의 ℤ_p 위에서 적고 이 항목은 아무 유한체에서 적는다. (4)의 다항식에는 상수항이 없어 겹칠 확률 대신 차가 정해진 값일 확률을 어림할 수 있다. (5)에서 출처는 m > 1 일 때 1/m 보다 작다는 것까지 보인다. 반례 '보편이지만 강한 보편이 아닌 해시족'의 항등함수는 Exercise 2.3 에 있다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "(Simplified) GCM encryption, lec_06_CCA.md:236–246, #equnivhash"
+    loc: "(Simplified) GCM encryption, lec_06_CCA.md:236–246, #equnivhash; lec_12_lattices.md:352"
     checked: original
-    note: "출처가 universal 이라 부르는 것이 이 항목의 강한 보편이다. 이 항목은 다른 출처의 용어를 따른다."
+    note: "출처가 universal 이라 부르는 것이 이 항목의 강한 보편이다. lec_12 에서는 서로 다른 두 입력의 값이 겹칠 확률이 값의 개수의 역수 이하인 것을 universal 이라 하며, 이 항목의 보편이 이것이다. lec_06 의 각주는 겹칠 확률이 ε 이하인 것을 ε-almost universal 이라 한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

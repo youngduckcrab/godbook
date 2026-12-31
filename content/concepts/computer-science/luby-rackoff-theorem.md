@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 무작위로 답하는 가상의 응답자를 사이에 두고 두 번 견주며, 되풀이해 묻지 않는 공격자만 증명하고 나머지는 말로 처리한다. 이 항목은 대화 기록의 확률의 비를 균등한 무작위 순열과 바로 견주고 되풀이하는 질문도 다룬다. 출처의 Theorem 52 는 의사난수 함수로 만든 순열에 양쪽으로 묻는 경우까지 말한다. 이 항목의 (2)는 앞쪽으로만 묻는 경우이다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "#PRPfromPRF 와 그 증명, lec_05_prf-from-prg.md:195–221"
+    loc: "#PRPfromPRF 와 그 증명, lec_05_prf-from-prg.md:195–224"
     checked: original
-    note: "세 라운드로 앞쪽으로만 묻는 공격자를 다루고, 증명은 줄거리만 적는다. 이 항목은 네 라운드를 다룬다."
+    note: "세 라운드로 앞쪽으로만 묻는 공격자를 다루고, 무작위 함수와 견준다. 라운드 함수를 무작위 함수로 바꾼 뒤 가운데 값들이 겹칠 확률이 작다는 것을 보인다. 이 항목은 네 라운드를 다루고 무작위 순열과 바로 견준다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

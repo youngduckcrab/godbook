@@ -11,7 +11,7 @@ requires: [pseudorandom-generator, computational-indistinguishability, adversary
 proof: full
 sources:
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Non-constructive existence of pseudorandom generators, lec_03_pseudorandom-generators.md:536–600, #prgexist"
+    loc: "Non-constructive existence of pseudorandom generators, lec_03_pseudorandom-generators.md:536–591, #prgexist"
     checked: original
     note: "출처는 상수를 정하지 않고 씨앗의 길이가 로그의 어떤 상수 배보다 길면 된다고 적으며, 체르노프 부등식을 차가 정해진 꼴로 쓴다. 이 항목은 조건의 상수를 15 로 계산했고, 이 사이트의 곱셈 꼴 체르노프 부등식을 쓰므로 확률 p 가 ε 보다 작은 경우를 따로 다룬다."
 status: reviewed

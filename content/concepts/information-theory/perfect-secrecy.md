@@ -12,9 +12,9 @@ sources:
   - ref: trevisan-cryptography-lecture-notes
     loc: "Definition 3, p. 8; 1.3절, p. 5"
     checked: original
-    note: "정의는 출처와 같고, 출처의 열쇠는 단어의 집합에서 균등하다. 출처는 p. 5 에서 이 성질을 암호문이 원문과 독립이라는 말로 설명한다."
+    note: "정의는 출처와 같고, 출처의 열쇠는 단어의 집합에서 균등하다. 출처는 p. 5 에서 이 성질을 암호문이 원문과 독립이라는 말로 설명한다. 같은 쪽에 무작위 글자 하나를 더하는 암호와, 열쇠를 한 번만 쓸 수 있다는 말이 있다. 예 '한 글자를 미는 암호'와 반례 '같은 열쇠로 두 글자를 미는 암호'가 이것과 겹친다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Defining encryptions 뒤의 정의, lec_01_introduction.md:341–346, #perfectsecrecydef; lec_01_introduction.md:352–400, #twotomanythm; lec_01_introduction.md:412–445, #perfectsecrecyequiv, #perfectsecrecythm"
+    loc: "Perfect Secrecy, lec_01_introduction.md:341–346, #perfectsecrecydef; lec_01_introduction.md:352–400, #twotomanythm; lec_01_introduction.md:412–445, #perfectsecrecyequiv, #perfectsecrecythm"
     checked: original
     note: "출처는 원문의 집합에서 고르게 뽑은 원문을 맞힐 확률로 정의하고, 두 원문만 보는 조건, 분포가 같다는 조건, 아무 분포의 원문을 맞힐 확률의 조건이 모두 서로 같다고 적으며 일부는 증명을 줄인다. 이 항목의 (iv)와 (3)이 그 조건들에 해당한다. 증명은 분포가 같다는 조건에서 시작해 다시 적었다."
 status: reviewed

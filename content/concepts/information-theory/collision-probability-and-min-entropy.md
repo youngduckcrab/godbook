@@ -10,9 +10,9 @@ summary: 무작위 원소가 얼마나 맞히기 어려운지를 두 수로 잰�
 requires: [symmetric-encryption-scheme, random-variable-and-its-distribution, joint-distribution, independent-random-variables, uniform-distribution, sum-over-a-finite-set, properties-of-probability, entropy-of-a-finite-distribution, bounds-of-entropy, natural-logarithm, laws-of-logarithm, cauchy-schwarz-inequality, square-root-exists]
 sources:
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_08_hash_functions_part2.md:174–178, 199–208"
+    loc: "lec_08_hash_functions_part2.md:150–153, 175–178, 184, 199–208"
     checked: original
-    note: "출처는 최소 엔트로피를 정의하고 섀넌의 엔트로피보다 크지 않으며 균등한 분포에서 같다고 증명 없이 적는다. 충돌 확률은 다른 증명 안에서 두 표본이 같을 확률로 쓴다. (2)–(5)의 부등식과 등호의 조건은 정의에서 바로 증명한다."
+    note: "출처는 최소 엔트로피를 정의하고 섀넌의 엔트로피보다 크지 않으며 균등한 분포에서 같다고 증명 없이 적는다. 충돌 확률은 다른 증명 안에서 두 표본이 같을 확률로 쓰고, 값마다의 확률이 2^(−2n) 이하이면 충돌 확률도 그렇다는 것을 쓴다. 이것은 (2)의 가운데 부등식이다. 예 '글자가 모자란 열쇠'는 고른 단어의 글자 하나를 알면 엔트로피가 1 줄어든다는 150–153줄의 예와 겹친다. (2)–(5)의 부등식과 등호의 조건은 정의에서 바로 증명한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

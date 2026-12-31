@@ -10,9 +10,9 @@ summary: 짧은 열쇠로 정해지는 함수가, 값을 물어볼 수만 있는
 requires: [adversary-with-queries, computational-indistinguishability, pseudorandom-generator, boolean-circuit, uniform-distribution, number-of-functions, independent-random-variables, order-properties-of-reals]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "4.1절 Pseudorandom Functions 의 Definition 17, p. 21"
+    loc: "4.1절 Pseudorandom Functions 의 Definition 17, p. 21; Lemma 53 의 증명, p. 79"
     checked: original
-    note: "열쇠의 길이가 k 이고 입력과 출력의 길이가 m 인 함수로 정의한다. 이 항목은 입력과 출력의 길이를 따로 두고, 질문의 횟수를 크기와 나누어 적는다."
+    note: "열쇠의 길이가 k 이고 입력과 출력의 길이가 m 인 함수로 정의한다. 이 항목은 입력과 출력의 길이를 따로 두고, 질문의 횟수를 크기와 나누어 적는다. (2)의 방식은 Lemma 53 의 증명에서 무작위 함수를 흉내 내는 데 쓰인다."
   - ref: barak-intensive-introduction-to-cryptography
     loc: "#prfdef 와 #randfuncs, lec_04_pseudorandom-functions.md:26–57"
     checked: original

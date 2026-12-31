@@ -11,13 +11,13 @@ requires: [symmetric-encryption-scheme, statistical-distance, universal-hash-fam
 proof: full
 sources:
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_12_lattices.md:348–384, #Leftoverhashlem"
+    loc: "lec_12_lattices.md:348–382, #Leftoverhashlem; lec_08_hash_functions_part2.md:191–219, #randomextractorthm, #statextractorrem"
     checked: original
-    note: "출처는 보편 해시족과 최소 엔트로피로 진술하고, 충돌 확률을 구한 뒤 코시–슈바르츠 부등식을 쓴다. 이 항목의 증명도 같은 길이다. 이 항목은 δ-보편인 경우를 (1)로 두고 부등식을 거리의 상한으로 바로 적는다. (4)의 암호로 쓰는 꼴은 (3)과 통계적 거리의 성질에서 끌어낸 것이다."
+    note: "출처는 보편 해시족과 최소 엔트로피로 진술하고, 충돌 확률을 구한 뒤 코시–슈바르츠 부등식을 쓴다. 이 항목의 증명도 같은 길이다. 이 항목은 δ-보편인 경우를 (1)로 두고 부등식을 거리의 상한으로 바로 적는다. (4)의 암호로 쓰는 꼴은 (3)과 통계적 거리의 성질에서 끌어낸 것이다. 예 '일차 결합으로 뽑기'와 같은 꼴의 해시족을 lec_12 는 ℤ_q 위의 행렬로 쓴다. lec_08 은 무작위로 뽑은 함수에 대해 같은 계산을 하고, 서로 다른 두 입력의 값이 독립이라는 것만 썼다고 덧붙인다."
   - ref: tomamichel-schaffner-smith-renner-leftover-hashing
-    loc: "Lemma 1 과 그 앞의 문단, p. 1"
+    loc: "Lemma 1 과 그 앞의 문단, p. 1; I절의 C, p. 3"
     checked: original
-    note: "출처는 옆 정보가 있는 조건부 최소 엔트로피로 적은 고전적인 진술을 소개하고, δ-보편인 경우와 양자 정보가 옆에 있는 경우로 넓힌다. 이 항목은 옆 정보가 없는 고전적인 경우만 다룬다."
+    note: "출처는 옆 정보가 있는 조건부 최소 엔트로피로 적은 고전적인 진술을 소개하고, δ-보편인 경우와 양자 정보가 옆에 있는 경우로 넓힌다. (1)의 상한은 p. 3 에 있는 δ-보편인 고전적인 경우의 식에서 최소 엔트로피의 항을 충돌 확률로 바꾼 것이다. 이 항목은 옆 정보가 없는 고전적인 경우만 다룬다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

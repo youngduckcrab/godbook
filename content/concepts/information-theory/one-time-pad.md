@@ -13,7 +13,7 @@ sources:
   - ref: trevisan-cryptography-lecture-notes
     loc: "1.3절 Perfect Security and One-Time Pad, p. 5"
     checked: original
-    note: "출처는 유한한 글자 집합의 길이가 k 인 단어에 무작위 단어를 글자마다 더하는 암호가 완전 비밀이라고 적고, 한 열쇠를 한 번만 쓸 수 있다고 말한다. 이 항목은 아무 유한군에서 적고, 고른 원소를 곱하는 사실을 (1)로 따로 둔다. (3)과 (4)는 그 말을 진술로 적은 것이다."
+    note: "출처는 유한한 글자 집합의 길이가 k 인 단어에 무작위 단어를 글자마다 더하는 암호가 완전 비밀이라고 적고, 한 열쇠를 한 번만 쓸 수 있다고 말한다. 이 항목은 아무 유한군에서 적고, 고른 원소를 곱하는 사실을 (1)로 따로 둔다. (3)은 그 말을 진술로 적은 것이고, (4)는 열쇠의 분포가 균등하지 않은 경우를 따로 다룬 것이다."
   - ref: barak-intensive-introduction-to-cryptography
     loc: "Achieving perfect secrecy, lec_01_introduction.md:473–496, #onetimepad; Necessity of long keys, lec_01_introduction.md:528–536"
     checked: original

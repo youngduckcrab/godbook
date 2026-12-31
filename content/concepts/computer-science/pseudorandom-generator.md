@@ -10,13 +10,13 @@ summary: 짧은 씨앗을 긴 단어로 늘이면서, 정해진 크기의 회로
 requires: [adversary-with-queries, computational-indistinguishability, negligible-function, boolean-circuit, polynomial-time-function, uniform-distribution, random-variable-and-its-distribution, number-of-functions, pigeonhole-principle, order-properties-of-reals]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "3.1절 Pseudorandom Generators And One-Time Encryption 의 Definition 14, p. 15–16; Lemma 15 와 그 증명, p. 16"
+    loc: "3.1절 Pseudorandom Generators And One-Time Encryption 의 Definition 14, p. 15–16; Lemma 15 와 그 증명, Exercise 4, p. 16"
     checked: original
-    note: "Lemma 15 는 (2)의 방법으로, 이점이 2^{-k-1} 이면 출력이 씨앗보다 두 글자 이상 길 수 없다는 꼴이다. 이 항목은 출력의 처음 k+1 글자만 견주어 출력의 길이에 관계없는 크기로 적는다. (1)과 (3)의 크기는 이 항목이 계산했다."
+    note: "Lemma 15 는 (2)의 방법으로, 이점이 2^{-k-1} 이면 출력이 씨앗보다 두 글자 이상 길 수 없다는 꼴이다. 이 항목은 출력의 처음 k+1 글자만 견주어 출력의 길이에 관계없는 크기로 적는다. Exercise 4 는 크기를 이점으로 나눈 값이 m·2^k 의 상수 배 이하라는 것으로, (1)과 (2)의 공격을 함께 어림하는 꼴이다. 예 '한계에 수를 넣어 보기'의 씨앗의 길이 128, 크기 2^60, 이점 2^(−40)은 출처가 드는 값이다. (1)과 (3)의 크기는 이 항목이 계산했다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "#prgdefconcrete 와 #prgdef, lec_03_pseudorandom-generators.md:51–75"
+    loc: "#prgdefconcrete 와 #prgdef, lec_03_pseudorandom-generators.md:51–75; #breakprglem, lec_03_pseudorandom-generators.md:96–107; #cointossingphonerm, lec_03_pseudorandom-generators.md:280; Attempt 1: The linear checksum / linear feedback shift register (LFSR), lec_03_pseudorandom-generators.md:316–357"
     checked: original
-    note: "구체적인 정의와 점근적인 정의를 차례로 둔다. 구체적인 정의의 부등호는 < 이고, 이 항목은 ≤ 를 쓴다."
+    note: "구체적인 정의와 점근적인 정의를 차례로 둔다. 구체적인 정의의 부등호는 < 이고, 이 항목은 ≤ 를 쓴다. (1)의 방법은 #breakprglem 의 증명과 같고, 이 항목은 회로의 크기를 센다. (3)은 선형인 생성기를 연립일차방정식을 풀어 깨는 출처의 설명과 겹치며, 이 항목은 판별자의 크기를 적는다. (4)에서 정한 단어를 더하는 경우는 #cointossingphonerm 에 말로 적혀 있다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

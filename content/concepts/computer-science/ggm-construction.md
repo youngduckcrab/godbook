@@ -11,9 +11,9 @@ requires: [pseudorandom-function, pseudorandom-generator, length-extension-of-ps
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "11.2절 Construction of Pseudorandom Functions, p. 70–73, Theorem 51 과 그 증명"
+    loc: "11.2절 Construction of Pseudorandom Functions, p. 70–73, Theorem 51 과 그 증명; Exercise 13, p. 67"
     checked: original
-    note: "구성과 층마다 바꾸는 증명의 틀이 같다. 출처의 정리는 질문의 횟수를 공격자의 복잡도로 어림하고 입력의 길이가 씨앗의 길이와 같은 경우이며, 크기의 손실을 차수로만 적는다. 이 항목은 질문의 횟수를 따로 적고 상수를 계산했다. 나무 전체를 채우는 Theorem 50 은 다루지 않는다."
+    note: "구성과 층마다 바꾸는 증명의 틀이 같다. 출처의 정리는 질문의 횟수를 공격자의 복잡도로 어림하고 입력의 길이가 씨앗의 길이와 같은 경우이며, 크기의 손실을 차수로만 적는다. 이 항목은 질문의 횟수를 따로 적고 상수를 계산했다. 나무 전체를 채우는 Theorem 50 은 다루지 않는다. Exercise 13 은 두 층짜리 나무의 잎 넷을 이어 적은 것이 생성기라는 것이다."
   - ref: barak-intensive-introduction-to-cryptography
     loc: "#prfthm 과 그 증명, lec_05_prf-from-prg.md:17–88"
     checked: original

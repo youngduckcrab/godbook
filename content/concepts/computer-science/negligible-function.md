@@ -10,13 +10,13 @@ summary: 어떤 거듭제곱의 역수보다도 끝내 작아지는 함수를 �
 requires: [adversary-with-queries, boolean-circuit, polynomial-size-circuits, polynomial-time-function, closure-of-polynomial-time-functions, basic-polynomial-time-functions, time-and-space-of-a-turing-machine, power-of-a-real-number, real-power, natural-logarithm, laws-of-logarithm, order-properties-of-reals, archimedean-property, well-ordering-principle]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "Definition 5 와 그 앞뒤의 문단, p. 9; Definition 34 앞의 문단과 Definition 34, p. 52"
+    loc: "Definition 5 와 Definition 6, p. 9 와 그 뒤의 문단, p. 10; Definition 34 앞의 문단과 Definition 34, p. 52; 13.3절의 1번, p. 87"
     checked: original
-    note: "Definition 5 는 모든 다항식의 역수보다 끝내 크지 않은 함수로 정의하고, 이 항목도 그 뜻이다. Definition 34 앞의 문단에는 함수를 다항식으로 나눈 것이 0 으로 간다고 적혀 있어 말이 다르다. (3)의 두 정의가 같다는 것과 (4), (5)의 꼴은 이 항목이 적은 것이다."
+    note: "Definition 5 는 모든 다항식의 역수보다 끝내 크지 않은 함수로 정의하고, 이 항목도 그 뜻이다. Definition 34 앞의 문단에는 함수를 다항식으로 나눈 것이 0 으로 간다고 적혀 있고, p. 87 에는 다항식을 곱한 것이 0 으로 간다고 적혀 있다. Definition 5 와 같은 뜻인 것은 뒤의 것이다. Definition 6 은 다항식마다 무시할 수 있는 함수 하나로 모든 공격자의 이점을 어림하는 꼴이다. p. 10 은 확률이 무시할 수 있는 일은 일어날 때까지의 시도 횟수의 기댓값이 다항식보다 크다고 설명하며, 반례 '값이 0으로 가도 되풀이하면 살아난다'가 이 설명과 이어진다. (4), (5)는 이 항목이 증명한다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "The asymptotic approach, lec_02_computational-security.md:257 (#negligibledef), 265 (#negligible)"
+    loc: "The asymptotic approach, lec_02_computational-security.md:249–281, #negligibledef, #negligible, #asymptotic"
     checked: original
-    note: "값이 0 이상인 함수에 대해, 모든 다항식의 역수보다 끝내 작다는 것으로 정의한다. 다항식과 합성해도 무시할 수 있다는 것, 그리고 n 의 거듭제곱을 곱해도 0 으로 간다는 것과 같다는 것이 연습문제이다. (1)의 꼴과 증명은 이 항목이 쓴 것이다."
+    note: "값이 0 이상인 함수에 대해, 모든 다항식의 역수보다 끝내 작다는 것으로 정의한다. 다항식과 합성해도 무시할 수 있다는 것, 그리고 n 의 거듭제곱을 곱해도 0 으로 간다는 것과 같다는 것이 연습문제이다. (1)의 곱은 #asymptotic 에 증명 없이 식으로 적혀 있다. 출처의 안전성은 공격자마다 무시할 수 있는 함수가 있다는 꼴이고, (3)의 뒤쪽 조건이 이것에 해당한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31
