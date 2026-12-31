@@ -5,10 +5,9 @@ summary: 덧셈을 최솟값으로, 곱셈을 덧셈으로 바꾼 계산에서 �
 level: undergrad
 order: 94
 track: 대수
-requires: [group-actions-and-sylow, computational-complexity-intro, language-of-math, abstract-algebra, linear-algebra, linear-algebra-3, analysis-intro, topology-intro, riemann-integral, improper-integrals, multivariable-analysis, multivariable-analysis-2, combinatorics-and-graphs, convexity-and-linear-programming, convex-polytopes-and-lattice-points, additive-combinatorics-intro, number-theory-intro, linear-algebra-2, complex-linear-algebra, lebesgue-integration, group-theory-2, modules-over-euclidean-domains, graph-theory-2, random-walks-and-electric-networks, complex-numbers, polynomials-fields-and-galois, linear-algebra-4, representation-theory-of-finite-groups, commutative-algebra-intro, p-adic-numbers, elliptic-curves-intro, model-theory-intro]
+requires: [group-actions-and-sylow, computational-complexity-intro, language-of-math, abstract-algebra, linear-algebra, linear-algebra-3, analysis-intro, topology-intro, riemann-integral, improper-integrals, multivariable-analysis, multivariable-analysis-2, combinatorics-and-graphs, convexity-and-linear-programming, convex-polytopes-and-lattice-points, additive-combinatorics-intro, number-theory-intro, linear-algebra-2, complex-linear-algebra, lebesgue-integration, group-theory-2, modules-over-euclidean-domains, graph-theory-2, random-walks-and-electric-networks, complex-numbers, polynomials-fields-and-galois, linear-algebra-4, representation-theory-of-finite-groups, commutative-algebra-intro, p-adic-numbers, elliptic-curves-intro, model-theory-intro, groebner-bases]
 status: in-progress
 planned_units:
-  - 열대 초곡면과 정칙 분할
   - 평면 열대 곡선
   - 나무 거리와 열대 그라스만
 ---
