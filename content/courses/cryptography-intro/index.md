@@ -9,7 +9,6 @@ requires: [elliptic-curves-intro, analytic-number-theory-intro, language-of-math
 status: in-progress
 planned_units:
   - 여러 번 쓰는 대칭 암호와 인증
-  - 서명, 확약, 영지식
 ---
 
 암호론은 남이 엿듣거나 고칠 수 있는 길로 말을 주고받는 방법을 다룹니다. 이 강의는 그 수학을 다룹니다. 먼저 "안전하다"는 말을 정의합니다. 공격자가 무엇을 볼 수 있고 무엇을 물을 수 있는지, 얼마나 큰 계산을 할 수 있는지, 무엇을 해내면 이긴 것인지를 정하고, 이길 확률의 한계를 수로 적습니다. 그다음 한 도구가 안전하면 그것으로 만든 다른 도구도 안전하다는 것을 증명합니다.
