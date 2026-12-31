@@ -8,7 +8,6 @@ track: 기초
 requires: [elliptic-curves-intro, analytic-number-theory-intro, language-of-math, number-theory-intro, number-theory-2, abstract-algebra, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, group-actions-and-sylow, polynomials-fields-and-galois, combinatorics-and-graphs, ramsey-and-probabilistic-method, discrete-probability, coding-theory, information-theory-intro, computational-complexity-intro, primality-and-factoring]
 status: in-progress
 planned_units:
-  - 의사난수 함수와 순열
   - 여러 번 쓰는 대칭 암호와 인증
   - 서명, 확약, 영지식
 ---
