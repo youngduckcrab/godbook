@@ -8,8 +8,6 @@ track: 해석
 requires: [multivariable-analysis, analysis-intro, series-and-power-series, topology-intro, metric-spaces-and-completeness, improper-integrals, complex-numbers, polynomials-fields-and-galois, differential-fields-and-elementary-integration, riemann-integral, complex-analysis, modules-2, coding-theory, dynamical-systems-intro, differential-geometry-of-surfaces, multivariable-analysis-2, language-of-math, simplicial-homology-2, homotopy-and-fundamental-group, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, modules-over-euclidean-domains, matrix-groups-and-lie-algebras, ordinary-differential-equations, calculus-of-variations-intro, convexity-and-linear-programming, differential-topology-intro]
 status: in-progress
 planned_units:
-  - 관측가능성과 쌍대성
-  - 되먹임과 극배치
   - 안정성 판정
   - 전달함수와 상태공간 실현
   - 선형 이차 최적제어와 칼만 여과기
