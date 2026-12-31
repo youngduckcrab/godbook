@@ -11,13 +11,13 @@ requires: [symmetric-encryption-scheme, one-time-pad, graph-isomorphism-protocol
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "Definition 81, p. 133–134"
+    loc: "18.1절, p. 119–120; 20.1절, Definition 81, p. 133–134; Theorem 82, p. 134"
     checked: original
-    note: "출처는 증명자에게서 증거를 뽑아내는 것으로 안다는 말을 정의하고, 법 N 의 제곱근을 안다는 규약에 쓴다. 이산로그의 규약은 출처에 없다(schnorr, discrete log, special sound 로 책 전체를 찾았고 discrete log 는 다른 주제에서만 나온다). (3)은 이 정의의 뜻을 그래프 동형의 대화형 증명의 (3)으로 적은 것이다."
+    note: "출처는 증명자에게서 증거를 뽑아내는 것으로 안다는 말을 정의하고, 법 N 의 제곱근을 안다는 규약에 쓴다(Theorem 82). 한 첫말에 대한 두 답을 나누어 증거를 얻는 그 증명이 (2), (3)의 계산과 같은 방법이다. 일방향 함수의 값을 공개 열쇠로 하고 그 원상을 안다는 것을 보여 신원을 확인하는 쓰임은 p. 119–120 에 있다. (3)은 이 정의의 뜻을 그래프 동형의 대화형 증명의 (3)으로 적은 것이다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Parallel repetition and turning zero knowledge proofs to signatures, lec_14_zero_knowledge.md:441–450"
+    loc: "Parallel repetition and turning zero knowledge proofs to signatures, lec_14_zero_knowledge.md:442–450; 456"
     checked: original
-    note: "출처는 슈노어가 대화 없는 꼴로 바꾼 증명을 바탕으로 서명을 만들었다고 한 문장으로 말한다. 규약의 진술과 증명은 특별 건전성과 영지식의 정의에서 바로 계산한 것이다. 원래의 논문은 보지 못했다."
+    note: "출처는 슈노어가 대화 없는 꼴로 바꾼 증명을 바탕으로 서명을 만들었다고 한 문장으로 말한다. 규약의 진술과 증명은 특별 건전성과 영지식의 정의에서 바로 계산한 것이다. 원래의 논문은 보지 못했다. 증명자에게서 증거를 뽑아낼 수 있다는 성질을 proof of knowledge 라 부르며 456줄에서 설명한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

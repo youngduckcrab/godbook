@@ -10,13 +10,13 @@ summary: 누구에게나 알리는 열쇠로 암호화하고 혼자 간직하는
 requires: [function, discrete-probability-space, uniform-distribution, product-probability-space, random-variable-and-its-distribution, properties-of-probability, law-of-total-probability, triangle-inequality, boolean-circuit, adversary-with-queries]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "13.2절 Public Key Encryption, pp. 85–87, Definition 57 (p. 86), Exercise 15 (p. 87); 13.3절 Definitions of Security, pp. 87–88"
+    loc: "13.2절 Public Key Encryption, pp. 86–87, Definition 57 (p. 86), Exercise 15 (p. 87); 13.3절 Definitions of Security, pp. 87–88; 13.6절, p. 91; 14.2절, p. 96; 14.3절, p. 98"
     checked: original
-    note: "출처의 Definition 57 은 원문 두 개를 미리 정해 두고, 공개 열쇠를 받은 알고리즘이 두 암호문을 구별하는 확률의 차를 어림한다. 이 항목은 공개 열쇠를 본 다음에 원문을 고르게 한다. 출처는 13.3절에서 이 차이를 말로 다룬다. 출처는 여러 번 물을 때의 정의와 한 번에서 여러 번으로 가는 어림을 Exercise 15 로 남기고, 이 항목은 (1)로 증명한다."
+    note: "출처의 Definition 57 은 원문 두 개를 미리 정해 두고, 공개 열쇠를 받은 알고리즘이 두 암호문을 구별하는 확률의 차를 어림한다. 이 항목은 공개 열쇠를 본 다음에 원문을 고르게 한다. 출처는 13.3절에서 이 차이를 말로 다룬다. 출처는 여러 번 물을 때의 정의와 한 번에서 여러 번으로 가는 어림을 Exercise 15 로 남기고, 이 항목은 (1)로 증명한다. '곱셈 표기로 쓴 엘가말 암호'는 13.6절의 암호이다. 암호화가 결정적이면 안전하지 않다는 말은 RSA 를 두고 p. 96 에 있고, 긴 원문을 글자마다 따로 암호화한다는 말은 p. 98 에 있다."
   - ref: barak-intensive-introduction-to-cryptography
     loc: "Public Key Encryptions: Definition, lec_10_public_key_intro.md:100–142, #pubkeydef, #cpasecpubkeydef"
     checked: original
-    note: "출처도 공개 열쇠를 공격자에게 주고, 공격자가 두 원문을 고르게 한다. 출처는 맞힐 확률이 1/2 에 가깝다는 꼴로 적고, 이 항목은 두 경우의 확률의 차로 적는다."
+    note: "출처도 공개 열쇠를 공격자에게 주고, 공격자가 두 원문을 고르게 한다. 출처는 맞힐 확률이 1/2 에 가깝다는 꼴로 적고, 이 항목은 두 경우의 확률의 차로 적는다. 공개 열쇠가 있으므로 암호문을 묻는 응답자를 따로 주지 않아도 된다는 말(138–140줄)이 (1)의 까닭과 같다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

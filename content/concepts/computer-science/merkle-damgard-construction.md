@@ -11,13 +11,13 @@ requires: [collision-resistant-hash-function, one-way-function, adversary-with-q
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "8.2.2절, p. 47; Theorem 32, p. 47 과 그 증명, p. 48"
+    loc: "8.2.2절, p. 47; Theorem 32 와 그 증명, p. 47–48"
     checked: original
-    note: "길이를 마지막 블록으로 넣는 구성과, 길이가 다른 경우와 같은 경우로 나누는 증명이 같다. 이 항목은 길이가 같은 경우에 h 의 입력이 다른 가장 큰 번호를 잡고, 충돌을 찾는 회로의 게이트를 센다."
+    note: "길이를 마지막 블록으로 넣는 구성과(출처는 블록의 개수가 아니라 글자의 개수를 넣는다), 길이가 다른 경우와 같은 경우로 나누는 증명이 같다. 길이가 같은 경우에 출처는 중간값이 다른 가장 큰 번호를, 이 항목은 h 의 입력이 다른 가장 큰 번호를 잡는다. 이 항목은 충돌을 찾는 회로의 게이트를 센다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_07_hash_functions.md:266–290 (#merkledamgardcrhthm)"
+    loc: "lec_07_hash_functions.md:271–289 (#merkledamgardcrhthm)"
     checked: original
-    note: "끝에 블록의 개수를 넣지 않은 구성을 적고, 블록의 개수가 같은 두 메시지의 충돌에서 h 의 충돌을 얻는 정리를 증명한다. 첫 확인 질문이 이 경우이다."
+    note: "끝에 블록의 개수를 넣지 않은 구성을 적고, 블록의 개수가 같은 두 메시지의 충돌에서 h 의 충돌을 얻는 정리를 증명한다. '블록의 개수가 모두 같은 메시지만 쓰면 마지막 블록 $\\langle L \\rangle$이 없어도 되나요?'가 이 경우이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

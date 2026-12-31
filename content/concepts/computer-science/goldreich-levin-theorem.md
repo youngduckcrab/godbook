@@ -11,13 +11,13 @@ requires: [one-way-function, hard-core-predicate, adversary-with-queries, proper
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "9.4절, Theorem 39, p. 54; Theorem 40, p. 55; 9.5절, Lemma 44, p. 59; Lemma 45, p. 61; 9.6절, p. 62"
+    loc: "9.4절, Theorem 39, p. 54; Theorem 40, p. 55; 9.5절, Lemma 44, p. 59; Lemma 45, p. 61; 9.6절, p. 62; 10.1절, Theorem 46, p. 63"
     checked: original
-    note: "쌍마다 독립인 단어 u_J 와 다수결, 체비쇼프 부등식을 쓰는 뼈대가 같다. Lemma 44 의 알고리즘은 추측 2^t 가지를 모두 해 보고 후보의 목록을 내며, Theorem 39 는 그 목록에서 함숫값이 맞는 것을 고른다. 이 항목은 추측을 하나만 뽑는다. 그래서 성공 확률은 작아지지만 뽑은 단어와 추측이 모두 조언이 되어 회로의 크기를 간단히 셀 수 있다. (2)는 Theorem 40 뒤의 설명에 나오는, 이점이 가장 큰 경우의 이야기이다."
+    note: "쌍마다 독립인 단어 u_J 와 다수결, 체비쇼프 부등식을 쓰는 뼈대가 같다. Lemma 44 의 알고리즘은 추측 2^t 가지를 모두 해 보고 후보의 목록을 내며, Theorem 39 는 그 목록에서 함숫값이 맞는 것을 고른다. 이 항목은 추측을 하나만 뽑는다. 그래서 성공 확률은 작아지지만 뽑은 단어와 추측이 모두 조언이 되어 회로의 크기를 간단히 셀 수 있다. (4)와 같이 x, r 를 f(x), r 로 보내는 순열의 하드코어 비트로 적은 꼴은 Theorem 46 이다. (2)는 Theorem 40 뒤의 설명에 나오는, 이점이 가장 큰 경우의 이야기이다."
   - ref: barak-intensive-introduction-to-cryptography
     loc: "lec_11_concrete_pkc.md:363–430 (#HCBthm, #EpsilonAdv)"
     checked: original
-    note: "추측을 하나만 뽑는 증명이고, 무작위 알고리즘과 다항식으로 어림한다. 이 항목의 (3)은 이 증명의 단계를 따르면서 t 를 정하는 법, 게이트의 개수, 마지막 확률을 이 강의의 공격자에 맞추어 수로 적었다."
+    note: "추측을 하나만 뽑는 증명이고, 무작위 알고리즘과 다항식으로 어림한다. 이 항목의 (3)은 좋은 x 의 비율(#EpsilonAdv), 쌍마다 독립인 단어, 체비쇼프 부등식의 단계를 따른다. 출처도 추측할 글자의 개수를 정하고 마지막 확률의 아래 어림을 적으며, 이 항목은 여기에 게이트의 개수를 더하고 상수를 다시 셌다. '셋을 함께 보면 독립이 아니다'와 같은 까닭으로 체르노프 부등식 대신 체비쇼프 부등식을 쓴다는 각주가 391줄에 있다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

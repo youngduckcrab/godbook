@@ -10,13 +10,13 @@ summary: 열쇠를 나누어 가진 두 사람이 메시지에 꼬리표를 붙�
 requires: [symmetric-encryption-scheme, uniform-distribution, independent-random-variables, random-variable-and-its-distribution, properties-of-probability, boolean-circuit, adversary-with-queries, pseudorandom-function]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "6.1절 Message Authentication, pp. 31–32, Definition 23 (p. 31), Definition 24 (p. 32); 6.2절 Construction for Short Messages, pp. 32–33, Theorem 25 (p. 32); 6.3절의 Example 26, Example 27, Example 28 (p. 33)"
+    loc: "6.1절 Message Authentication, pp. 31–32, Definition 23 (p. 31), Definition 24 (p. 32); 6.2절 Construction for Short Messages, pp. 32–33, Theorem 25 (p. 32); 6.3절의 Example 26, Example 27, Example 28 (p. 33); 8.1.3절, p. 45"
     checked: original
-    note: "출처의 Definition 24 는 새 메시지의 위조만 위조로 본다. 이 항목의 '안전하다'가 이것이고, '강하게 안전하다'는 아래 문헌의 것이다. (3)은 출처의 Theorem 25 를 강한 꼴로, 상수를 적어 증명한 것이다. (4)의 첫 체계는 출처의 Example 26 이고, 둘째 체계와 두 공격은 이 항목이 든 것이다."
+    note: "출처의 Definition 24 는 새 메시지의 위조만 위조로 본다. 이 항목의 '안전하다'가 이것이고, '강하게 안전하다'는 아래 문헌의 것이다. (3)은 출처의 Theorem 25 를 강한 꼴로, 상수를 적어 증명한 것이다. (4)의 첫 체계는 출처의 Example 26 이고, 조각의 자리를 바꾸는 (i)의 공격도 거기에 말로 있다. '같은 메시지를 다시 보내기'는 p. 32 의 replay attack 이고, 시각을 넣어 막는다는 말도 같다. '안전하지만 강하게 안전하지는 않은 부호'처럼 꼬리표의 첫 글자를 확인하지 않는 부호가 8.1.3절에 나온다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Message authentication codes, lec_04_pseudorandom-functions.md:216–271, #MACdef, #strongunforgability, #MACfromPRFthm"
+    loc: "Message authentication codes, lec_04_pseudorandom-functions.md:216–268, #MACdef, #strongunforgability, #MACfromPRFthm"
     checked: original
-    note: "정의와 강한 위조 불가능성을 대조했다. (1)은 #strongunforgability 에 까닭만 묻고 적어 둔 사실이다. (2)는 #MACdef 뒤의 각주가 연습으로 남긴 사실로, 증명과 상수는 이 항목이 썼다."
+    note: "새 메시지의 위조만 막는 정의와, 이미 물은 메시지의 새 꼬리표까지 막는 더 강한 정의가 있다. (1)은 #strongunforgability 에 까닭만 묻고 적어 둔 사실이다. (2)는 #MACdef 뒤의 각주(233줄)가 연습으로 남긴, 확인하는 응답자를 더 주어도 정의의 힘이 달라지지 않는다는 사실을 강한 정의에서 수로 적은 것이다. (3)은 #MACfromPRFthm 의 증명과 같은 방법이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

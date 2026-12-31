@@ -10,13 +10,13 @@ summary: 열쇠를 공개해도 값이 같은 서로 다른 두 입력을 찾기
 requires: [one-way-function, adversary-with-queries, boolean-circuit, exponential-function, number-of-injections, universal-hash-family, pigeonhole-principle, birthday-problem, derivative-and-monotonicity, laws-of-exponential-function, existence-and-uniqueness-of-finite-fields]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "8.2.1절, Definition 31, p. 45; 생일 공격과 Exercise 9, p. 46"
+    loc: "8.2.1절, Definition 31, p. 45; 생일 공격과 Exercise 9, p. 45–46"
     checked: original
-    note: "정의가 같다. 생일 공격은 p. 46 에 있다. 이 항목은 값의 분포가 고르지 않아도 충돌이 더 잘 일어난다는 것을 (2)의 (i)로 증명하고, 공격자의 게이트를 센다."
+    note: "정의가 같다. 생일 공격은 p. 46 에 있다. 이 항목은 값의 분포가 고르지 않아도 충돌이 더 잘 일어난다는 것을 (2)의 (i)로 증명하고, 공격자의 게이트를 센다. (1)의 앞부분처럼 비둘기집 원리로 충돌이 늘 있다는 것과 '충돌이 있다는 것과 찾는다는 것'의 구별은 p. 45–46 에 있다. '쌍을 모두 견주지 않아도 된다'처럼 값을 정렬하는 방법도 p. 46 에 있다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_07_hash_functions.md:243–261 (#crhdef)"
+    loc: "lec_07_hash_functions.md:224–261 (#randomcrhlem, #crhdef, #crhvsprfrem)"
     checked: original
-    note: "열쇠가 공개된다는 점에서 의사난수 함수와 다르다는 설명과, 생일 공격의 크기가 출력의 길이의 절반에 달려 있다는 각주가 있다."
+    note: "열쇠가 공개된다는 점에서 의사난수 함수와 다르다는 설명과, 무작위 함수에서 질문 T 번으로 충돌을 찾을 확률이 T²/2^n 이하라는 보조정리(#randomcrhlem), 생일 공격의 크기가 출력의 길이의 절반에 달려 있다는 각주가 있다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

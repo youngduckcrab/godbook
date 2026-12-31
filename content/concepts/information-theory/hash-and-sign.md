@@ -11,9 +11,13 @@ requires: [digital-signature-scheme, collision-resistant-hash-function, adversar
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "15.2절, p. 103; Theorem 68 과 그 증명의 뼈대, p. 103"
+    loc: "15.2절, p. 102–103; Theorem 68 과 그 증명의 뼈대, p. 103; 16.1절 The Hash-and-Sign Scheme, p. 109–110"
     checked: original
-    note: "일회용 서명에 대한 정리이고 증명은 뼈대만 적혀 있다. 이 항목은 질문이 q 번인 경우를 크기까지 세어 증명한다. 두 경우로 나누는 방법이 같다. (3)은 거꾸로 가는 방향이다."
+    note: "일회용 서명에 대한 정리이고 증명은 뼈대만 적혀 있다. 이 항목은 질문이 q 번인 경우를 크기까지 세어 증명한다. 두 경우로 나누는 방법이 같다. (3)은 거꾸로 가는 방향이다. 일방향 함수와 충돌 저항 해시족으로 긴 메시지의 일회용 서명을 얻는다는 p. 103 의 끝 문장이 (2)의 내용이다. 16.1절은 무작위 함수로 본 해시값에 RSA 로 서명하는 체계를 같은 이름으로 부르고, 거기서는 충돌 저항이 아니라 무작위 함수의 가정으로 안전성을 증명한다."
+  - ref: barak-intensive-introduction-to-cryptography
+    loc: "lec_11_concrete_pkc.md:329–331 (#hashandsignrem)"
+    checked: original
+    note: "충돌 저항 해시 함수와 길이가 정해진 메시지의 서명으로 아무 길이의 메시지에 서명하는 같은 구성을 적는다. 증명은 없다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

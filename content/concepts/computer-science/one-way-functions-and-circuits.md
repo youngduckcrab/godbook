@@ -11,13 +11,13 @@ requires: [polynomial-time-function, time-and-space-of-a-turing-machine, class-n
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "9.1절, Definition 34, p. 52"
+    loc: "1.3절 끝, p. 6; 9.1절, Definition 34, p. 52"
     checked: original
-    note: "Definition 34 는 다항 시간 함수가 점근적으로 일방향이라는 것을 정의한다. 이 항목의 점근적 정의는 길이마다의 (s, ε)-일방향을 모아 적은 것이다. 정리와 증명은 이 사이트의 회로와 NP 의 항목으로 썼다."
+    note: "Definition 34 는 다항 시간 함수가 점근적으로 일방향이라는 것을 정의한다. 이 항목의 점근적 정의는 길이마다의 (s, ε)-일방향을 모아 적은 것이다. 정리와 증명은 이 사이트의 회로와 NP 의 항목으로 썼다. 일방향 함수가 있음을 증명하면 P ≠ NP 도 증명된다는 말이 p. 6 에 있고, (2)가 그 말을 이 강의의 정의로 적은 것이다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_02_computational-security.md:351–362 (#PNPcipherthm)"
+    loc: "lec_02_computational-security.md:338–349, 351–365 (#PNPcipherthm)"
     checked: original
-    note: "P = NP 이면 열쇠보다 긴 원문을 안전하게 암호화할 수 없다는 정리를 증명의 뼈대만 적는다. 이 항목은 같은 생각을 일방향 함수와 회로에 대하여 증명한다. P ≠ NP 가 증명되지 않았다는 말도 그 자리에 있다."
+    note: "P = NP 이면 열쇠보다 긴 원문을 안전하게 암호화할 수 없다는 정리를 증명의 뼈대만 적는다. 이 항목은 같은 생각을 일방향 함수와 회로에 대하여 증명한다. P ≠ NP 가 증명되지 않았다는 말도 그 자리에 있다. 정리의 앞에는 짧은 열쇠의 암호가 있다는 추측을 증명하면 P 와 NP 의 문제가 풀린다는 말이 있고, 그 추측을 일방향 함수의 존재와 잇는 각주가 있다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

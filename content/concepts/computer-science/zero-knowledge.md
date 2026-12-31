@@ -10,13 +10,13 @@ summary: 검증자가 대화에서 보는 것을 증거 없이 입력만으로 �
 requires: [symmetric-encryption-scheme, one-time-pad, statistical-distance, graph-isomorphism-protocol, interactive-proof, boolean-circuit, uniform-distribution, independent-random-variables, random-variable-and-its-distribution, conditional-probability, graph, graph-isomorphism, symmetric-group, mathematical-induction]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "Definition 75, Definition 76, p. 124–125; Theorem 77, p. 125–126; Theorem 78, p. 126–127"
+    loc: "18.3절, Definition 75, Definition 76, p. 124–125; 18.4절, Theorem 77, p. 125–126; Theorem 78, p. 126–127; 19.2절, Theorem 80, p. 132"
     checked: original
-    note: "출처의 모사기는 검증자의 도전이 맞을 때까지 되풀이하고 걸리는 시간의 평균을 잰다. 이 항목의 모사기는 한 번만 해 보고 맞지 않으면 중단하며, 중단하지 않았을 때의 분포가 정확히 같을 것을 요구한다. 되풀이하는 것은 (2)로 옮겨 통계적 거리로 적었다. (4)의 모사 방법은 출처와 같고, 회로의 크기는 이 항목에서 세었다. (3)은 출처의 이 절에 없는 것을 통계적 거리의 성질로 증명한 것이다."
+    note: "출처의 모사기는 검증자의 도전이 맞을 때까지 되풀이하고 걸리는 시간의 평균을 잰다. 이 항목의 모사기는 한 번만 해 보고 맞지 않으면 중단하며, 중단하지 않았을 때의 분포가 정확히 같을 것을 요구한다. 되풀이하는 것은 (2)로 옮겨 통계적 거리로 적었다. (4)의 모사 방법은 출처와 같고, 회로의 크기는 이 항목에서 세었다. '완전 영지식인 규약에서 같은 입력 $x$에 증거가 둘 있으면 검증자는 증명자가 어느 증거를 쓰는지 알아낼 수 있나요?'의 답은 p. 124 의 witness indistinguishability 이다. 이차잉여의 규약에서 같은 방법으로 모사하는 것이 Theorem 80 이다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_14_zero_knowledge.md:238–246, #zkpdef; 268–311, #zkqrthm"
+    loc: "lec_14_zero_knowledge.md:238–246, #zkpdef; 268–318, #zkqrthm; 444–447"
     checked: original
-    note: "출처는 검증자의 출력과 모사기의 출력을 계산으로 구별할 수 없다는 것으로 정의한다. 이 항목은 분포가 같다는 더 센 조건을 쓴다."
+    note: "출처는 검증자의 출력과 모사기의 출력을 계산으로 구별할 수 없다는 것으로 정의한다. 이 항목은 분포가 같다는 더 센 조건을 쓴다. 차례로 되풀이해도 영지식이 지켜진다는 정리는 313–318줄에 진술과 함께 연습으로 남아 있고, (3)이 그런 결과이다. 나란히 되풀이하면 영지식이 지켜지지 않을 수도 있다는 말(446줄)은 '나란히 할 때 커지는 중단 확률'과 이어진다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -10,17 +10,17 @@ summary: 정해 둔 유한 순환군에서 이산로그 문제, 두 거듭제곱
 requires: [group, power-in-a-group, laws-of-exponents, order-of-an-element, order-of-a-power, cyclic-subgroup, order-of-cyclic-subgroup, congruence-modulo-n, residues-modulo-n, discrete-logarithm-problem, double-and-add, group-of-units-modulo-n, discrete-probability-space, uniform-distribution, product-probability-space, random-variable-and-its-distribution, independent-random-variables, properties-of-probability, boolean-circuit, adversary-with-queries, computational-indistinguishability]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "13.4절 The Decision Diffie-Hellman Assumption, p. 89, Definition 58; 13.5절 Decision Diffie Hellman and Quadratic Residues, pp. 89–91"
+    loc: "13.4절 The Decision Diffie-Hellman Assumption, pp. 88–89, Definition 58 (p. 89); 13.5절 Decision Diffie Hellman and Quadratic Residues, pp. 89–91"
     checked: original
-    note: "출처의 Definition 58 은 순환군과 생성원과 원소의 개수를 분포로 고르고, 군과 생성원 하나를 정해 두어도 된다고 덧붙인다. 이 항목은 정해 두는 쪽을 쓴다. 출처는 셋째 원소가 이차잉여일 확률이 3/4 와 1/2 로 다르다는 것으로 구별하고, 이 항목의 (4)는 세 원소를 함께 보아 이점 1/2 을 얻는다. (1)–(3)은 출처의 이 두 절에 들어 있지 않다."
+    note: "출처의 Definition 58 은 순환군과 생성원과 원소의 개수를 분포로 고르고, 군과 생성원 하나를 정해 두어도 된다고 덧붙인다. 이 항목은 정해 두는 쪽을 쓴다. 출처는 셋째 원소가 이차잉여일 확률이 3/4 와 1/2 로 다르다는 것으로 구별하고, 이 항목의 (4)는 세 원소를 함께 보아 이점 1/2 을 얻는다. '$11$을 법으로 하는 곱셈군에서 공통값의 짝홀'의 p = 11 과 확률 3/4, 1/2 이 13.5절에 있고, '원소가 $5$개인 부분군'은 p. 90–91 의, p = 2q + 1 일 때의 이차잉여의 군이다. 결정 디피–헬먼 가정이 이산로그가 어렵다는 가정보다 조금 세다는 말은 p. 89 에 있다. (1)과 (2)를 이으면 그 말의 한쪽이 된다."
   - ref: smith-pre-and-post-quantum-diffie-hellman
     loc: "2절 Abstract groups and discrete logarithms, p. 4, Definition 1; 3절 Pre-quantum Diffie–Hellman, pp. 5–6, Definition 2 (p. 6)"
     checked: original
-    note: "출처는 이산로그 문제와 계산 디피–헬먼 문제를 문제의 이름으로만 정의하고, 이산로그의 무작위 자기 환원을 문장으로 설명하며, 이산로그를 풀면 계산 디피–헬먼 문제가 풀린다고 적는다(p. 6). 확률과 크기를 단 꼴은 이 항목이 적은 것이다."
+    note: "출처는 이산로그 문제와 계산 디피–헬먼 문제를 문제의 이름으로만 정의하고, 이산로그의 무작위 자기 환원을 (3)과 같은 방법으로 문장으로 설명하며(p. 4), 이산로그를 풀면 계산 디피–헬먼 문제가 풀린다고 적는다(p. 6). 이 항목은 (2)와 (3)에서 여기에 확률과 크기를 단다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Diffie-Hellman Encryption (aka El-Gamal), lec_10_public_key_intro.md:320–323, #ddhrem"
+    loc: "Diffie-Hellman Encryption (aka El-Gamal), lec_10_public_key_intro.md:249–263, #dhinseclem; 320–322, #ddhrem; 연습문제, 729–752, #quadresidueex2"
     checked: original
-    note: "결정 디피–헬먼 가정이 계산 디피–헬먼 가정을 준다는 것과, 원소가 짝수 개인 군에서는 결정 디피–헬먼 가정이 성립하지 않는다는 것을 증명 없이 적는다."
+    note: "결정 디피–헬먼 가정이 계산 디피–헬먼 가정을 준다는 것과, 원소가 짝수 개인 군에서는 결정 디피–헬먼 가정이 성립하지 않는다는 것을 증명 없이 적는다. 앞의 것이 (1), 뒤의 것이 (4)이다. (4)의 판별자가 쓰는, 위수의 절반을 지수로 올려 제곱인지 가리는 방법은 #quadresidueex2 에 증명이 있다. 이산로그를 풀면 이 암호가 깨진다는 #dhinseclem 은 (2)와 이어진다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

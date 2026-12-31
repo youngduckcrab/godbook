@@ -13,7 +13,11 @@ sources:
   - ref: trevisan-cryptography-lecture-notes
     loc: "13.6절 El Gamal Encryption, pp. 91–92, Theorem 59; 13.5절 Decision Diffie Hellman and Quadratic Residues, pp. 89–91"
     checked: original
-    note: "출처의 Theorem 59 는 미리 정한 두 원문에 대해 2ε 을 얻는다. 이 항목은 원문을 공개 열쇠를 본 다음에 고르는 공격자를 다루고, 여러 번 묻는 경우 (2)를 더한다. 크기의 손실은 출처에서 원문을 곱하는 시간 하나이고 이 항목도 곱셈 회로 하나이다. (3)과 (4)는 출처의 이 두 절의 정리로 나오지 않는다. (4)는 13.5절의 이차잉여를 쓰는 생각을 암호문에 적용한 것이다."
+    note: "출처의 Theorem 59 는 미리 정한 두 원문에 대해 2ε 을 얻는다. 이 항목은 원문을 공개 열쇠를 본 다음에 고르는 공격자를 다루고, 여러 번 묻는 경우 (2)를 더한다. 크기의 손실은 출처에서 원문을 곱하는 시간 하나이고 이 항목도 곱셈 회로 하나이다. (4)는 13.5절의 이차잉여를 쓰는 생각을 암호문에 적용한 것이다. '$11$을 법으로 하는 곱셈군 전체'의 군은 p. 90 의 예와 같고, '$23$을 법으로 하는 부분군에서 암호문 고치기'의 군은 p. 91 이 권하는, p = 2q + 1 일 때의 이차잉여의 군이다."
+  - ref: barak-intensive-introduction-to-cryptography
+    loc: "Diffie-Hellman Encryption (aka El-Gamal), lec_10_public_key_intro.md:241–247, 320–322, #ddhrem, 328–334, #DHKErem"
+    checked: original
+    note: "결정 디피–헬먼 가정을 쓰면 무작위 함수를 가정하지 않고도 안전성을 얻을 수 있다고 적는다. (1)이 그런 결과이다. 원소가 짝수 개인 군에서는 이 가정이 성립하지 않으므로 p = 2q + 1 일 때 이차잉여의 부분군을 쓰라는 말이 있고, (4)와 이어진다. 출처가 엘가말이라 부르는 암호는 공통값을 해시한 것을 가리개로 쓴다(241–247줄)."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

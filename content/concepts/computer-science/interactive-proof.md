@@ -10,13 +10,13 @@ summary: 동전을 던지는 검증자가 무엇이든 할 수 있는 증명자�
 requires: [symmetric-encryption-scheme, one-time-pad, uniform-distribution, independent-random-variables, random-variable-and-its-distribution, graph, graph-isomorphism, symmetric-group, function-composition, finite-set, mathematical-induction]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "18.2절, Theorem 72, p. 120–122; Definition 74, p. 124"
+    loc: "18.2절 The Graph Non-Isomorphism Protocol, p. 120–122, Theorem 72, p. 121–122; 18.3절, Definition 74, p. 124"
     checked: original
-    note: "그래프 비동형의 규약과 두 확률이 출처에 있다. 출처의 정의는 완전성 1, 건전성 1/2 인 경우이고 증명자가 증거를 받아 빨리 계산하는 것까지 넣는다. 이 항목은 두 확률을 문자로 두고 증명자의 계산은 묻지 않는다. 출처는 이 규약에서 검증자가 배우는 것이 없다고 말로 설명하고 증명은 하지 않는다고 적으며, 이 항목은 그 성질을 주장하지 않는다."
+    note: "그래프 비동형의 규약과 두 확률이 출처에 있다. 출처의 정의는 완전성 1, 건전성 1/2 인 경우이고 증명자가 증거를 받아 빨리 계산하는 것까지 넣는다. 이 항목은 두 확률을 문자로 두고 증명자의 계산은 묻지 않는다. 출처는 이 규약에서 검증자가 배우는 것이 없다고 말로 설명하고 증명은 하지 않는다고 적으며, 이 항목은 그 성질을 주장하지 않는다. 규약을 k 번 되풀이해 속을 확률을 2^{-k} 으로 줄인다는 말이 p. 122 와 p. 124 에 있고, (2)와 '스무 번 되풀이하기'가 이것이다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_14_zero_knowledge.md:172–179, #proofsystemdef"
+    loc: "lec_14_zero_knowledge.md:96–110, 124–161, 172–179, #proofsystemdef"
     checked: original
-    note: "출처는 두 확률을 0.9 와 0.1 로 잡고 검증자가 다항 시간에 계산할 것을 요구한다. 이 항목은 검증자의 규칙이 유한한 표로 주어진다고만 하고 걸리는 시간은 정의에 넣지 않는다."
+    note: "출처는 두 확률을 0.9 와 0.1 로 잡고 검증자가 다항 시간에 계산할 것을 요구한다. 이 항목은 검증자의 규칙이 유한한 표로 주어진다고만 하고 걸리는 시간은 정의에 넣지 않는다. 증명을 보여 주기만 하는 경우를 이차잉여의 제곱근으로 설명하는 곳은 (3)과, 이차잉여가 아님을 보이는 규약(139–161줄)은 (4)와 같은 생각이다. 그 규약에서도 검증자는 동전으로 고른 것을 섞어 보내고, 증명자가 동전을 맞히는지 본다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

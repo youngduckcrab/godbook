@@ -10,13 +10,13 @@ summary: 서로 다른 두 소수의 곱 N 을 법으로 e 제곱하는 함수�
 requires: [prime-number, greatest-common-divisor, inverse-modulo-n, congruence-modulo-n, residues-modulo-n, integers-modulo-n, group-of-units-modulo-n, group, power-in-a-group, laws-of-exponents, prime-power-divisors, chinese-remainder-theorem, euler-phi-function, euler-phi-is-multiplicative, squarefree-number, unique-kth-roots-modulo-n, power-map-on-squarefree-modulus, factoring-from-exponent-multiple, injective-surjective-bijective, discrete-probability-space, uniform-distribution, product-probability-space, random-variable-and-its-distribution, adversary-with-queries, one-way-function, pohlig-hellman-algorithm]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "14.2절 RSA, pp. 95–96; 14.3절 Trapdoor Permutations and Encryption, pp. 96–97, Definition 61 (p. 96)"
+    loc: "14.2절 RSA, pp. 95–96; 14.3절 Trapdoor Permutations and Encryption, pp. 96–97, Definition 61 (p. 96); 15.1절, pp. 100–101; 16.1절, p. 109"
     checked: original
-    note: "출처는 함수, 되돌리는 지수 d, 순열이라는 것을 싣고, 결정적이므로 그대로는 암호로 쓸 수 없다고 적는다. 출처는 서로 다른 두 소수의 곱을 N 으로 두고 증명을 중국인의 나머지 정리와 페르마의 작은 정리로 하는 계산이라고만 적는다. 이 항목은 소수에 2 도 허락하고 (3)의 뒷부분에서만 N 이 홀수라고 가정한다."
+    note: "출처는 함수, 되돌리는 지수 d, 순열이라는 것을 싣고, 결정적이므로 그대로는 암호로 쓸 수 없다고 적는다. 출처는 서로 다른 두 소수의 곱을 N 으로 두고 증명을 중국인의 나머지 정리와 페르마의 작은 정리로 하는 계산이라고만 적는다. 이 항목은 소수에 2 도 허락하고 (3)의 뒷부분에서만 N 이 홀수라고 가정한다. (2)를 서명에 쓰는 공격, 곧 두 서명의 곱이 곱의 서명이 되고 M 을 무작위 m₁ 과 M/m₁ 으로 나누어 서명을 얻는 공격이 p. 100–101 에 있다. 입력에 무작위 수를 곱해 바꾸는 (4)도 같은 성질을 쓴다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "The RSA and Rabin functions, lec_11_concrete_pkc.md:150–176, #RSAfuncdef, #RSAonetoonelem"
+    loc: "The RSA and Rabin functions, lec_11_concrete_pkc.md:151–177, #RSAfuncdef, #RSAonetoonelem, #plainrsarem"
     checked: original
-    note: "출처는 함수를 법 N 의 단원 위에서 정하고 단사라는 것을 보인다. RSA 함수를 되돌리는 일이 인수분해만큼 어렵다는 결과는 알려져 있지 않다고 적는다. 이 항목의 (4)–(6)과 그 증명은 이 사이트가 적은 것이다."
+    note: "출처는 함수를 법 N 의 단원 위에서 정하고 단사라는 것을 보인다. RSA 함수를 되돌리는 일이 인수분해만큼 어렵다는 결과는 알려져 있지 않다고 적는다. 결정적인 함수를 그대로 암호로 쓰면 안전하지 않다는 말은 #plainrsarem 에 있다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

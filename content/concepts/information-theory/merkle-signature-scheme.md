@@ -11,9 +11,9 @@ requires: [digital-signature-scheme, collision-resistant-hash-function, merkle-t
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "15.2절 끝, p. 104; 15.3절, p. 104–106, Theorem 69, p. 106"
+    loc: "15.2절 끝, p. 104; 15.3절, p. 104–107, Theorem 69, p. 106"
     checked: original
-    note: "일회용 서명 여러 개로 여러 번 서명하는 두 방법을 다룬다. 하나는 새 확인 열쇠에 차례로 서명하는 사슬이고, 하나는 마디마다 열쇠 쌍을 두고 자식의 확인 열쇠에 서명하는 나무이다. 이 항목은 다른 방법으로, 확인 열쇠들을 해시로 묶고 위쪽에서는 서명을 하지 않는다. 마디 하나의 일회용 서명을 추측해 위조로 바꾸는 생각은 Theorem 69 의 증명과 통한다."
+    note: "일회용 서명 여러 개로 여러 번 서명하는 두 방법을 다룬다. 하나는 새 확인 열쇠에 차례로 서명하는 사슬이고, 하나는 마디마다 열쇠 쌍을 두고 자식의 확인 열쇠에 서명하는 나무이다. 이 항목은 다른 방법으로, 확인 열쇠들을 해시로 묶고 위쪽에서는 서명을 하지 않는다. 마디 하나의 일회용 서명을 추측해 위조로 바꾸는 생각은 Theorem 69 의 증명과 통한다. 함께 보낸 확인 열쇠가 서명한 사람의 것임을 따로 보여야 한다는 말이 p. 105 에 있고, '나무를 쓰지 않고 확인 열쇠를 함께 보내기만 하면'이 그 까닭을 보이는 예이다."
   - ref: barak-intensive-introduction-to-cryptography
     loc: "lec_08_hash_functions_part2.md:80–107 (#merkletreefig)"
     checked: original

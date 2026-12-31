@@ -11,13 +11,13 @@ requires: [symmetric-encryption-scheme, uniform-distribution, independent-random
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "4.2절 Encryption Using Pseudorandom Functions, pp. 22–24, Theorem 18, Lemma 19 (p. 22)"
+    loc: "4.2절 Encryption Using Pseudorandom Functions, pp. 22–24, Theorem 18, Lemma 19 (p. 22); 4.3절의 Theorem 20 의 증명, pp. 25–26"
     checked: original
-    note: "출처는 구별할 두 원문을 미리 정한 정의에서 2ε + t·2^{-m} 의 어림을 얻는다(t 는 공격자의 복잡도, m 은 단어의 길이). 그 정의에서는 구별할 암호문의 단어가 다른 단어와 겹치는 것만 보면 된다. 이 항목은 질문마다 두 원문을 받으므로 모든 두 질문의 겹침을 본다. 증명의 큰 줄기는 출처와 같이 함수를 균등한 무작위 함수로 바꾸는 것이다. (2)는 이 항목이 더한 것이다."
+    note: "출처는 구별할 두 원문을 미리 정한 정의에서 2ε + t·2^{-m} 의 어림을 얻는다(t 는 공격자의 복잡도, m 은 단어의 길이). 그 정의에서는 구별할 암호문의 단어가 다른 단어와 겹치는 것만 보면 된다. 이 항목은 질문마다 두 원문을 받으므로 모든 두 질문의 겹침을 본다. 증명의 큰 줄기는 출처와 같이 함수를 균등한 무작위 함수로 바꾸는 것이다. 단어가 겹치면 공격자가 구별할 수 있다는 말은 Theorem 20 의 증명에 있고, (2)는 그 공격의 이점과 크기를 질문 두 번에서 센 것이다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Securely encrypting many messages - chosen plaintext security, lec_05_prf-from-prg.md:156–172, #cpafromprfthm"
+    loc: "Securely encrypting many messages - chosen plaintext security, lec_05_prf-from-prg.md:156–172, #cpafromprfthm; WEP, lec_06_CCA.md:57–81, 145, 281"
     checked: original
-    note: "같은 암호와 같은 줄기의 증명을 대조했다. 출처는 어림의 상수를 적지 않는다."
+    note: "같은 암호이고, 무작위 함수로 바꾼 뒤 난수가 겹치지 않으면 일회용 가리개와 같다는 증명의 줄기도 같다. 겹칠 확률은 T/2^n 이하라고 적고, 의사난수 함수로 돌아올 때의 손실은 수로 적지 않는다. '암호문의 글자를 뒤집기'와 같은 일이 lec_06_CCA.md 의 WEP 공격이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

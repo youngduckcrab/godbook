@@ -13,7 +13,11 @@ sources:
   - ref: trevisan-cryptography-lecture-notes
     loc: "4.3절 The Randomized Counter Mode, pp. 24–26, Theorem 20 (p. 25)"
     checked: original
-    note: "출처는 원문의 조각의 길이와 함수의 입력의 길이를 같게 두고, 구별할 두 원문을 미리 정한 정의에서 상수를 적지 않은 어림을 얻는다. 이 항목은 두 길이를 따로 두고, 질문마다 두 원문을 받는 정의에서 상수까지 적는다. 번호의 구간이 만날 확률 (1)을 따로 진술한다."
+    note: "출처는 원문의 조각의 길이와 함수의 입력의 길이를 같게 두고, 구별할 두 원문을 미리 정한 정의에서 O(ε + ct/2^m) 의 어림을 얻는다(c 는 조각의 수, t 는 공격자의 복잡도). 증명에서는 2(ε + ct/2^m) 까지 적는다. 이 항목은 두 길이를 따로 두고, 질문마다 두 원문을 받는 정의에서 상수까지 적는다. 번호의 구간 둘이 만날 확률 (2c − 1)/2^m 은 출처의 증명에도 있고(p. 26), (1)은 이것을 2c − 1 이 2^m 보다 큰 경우까지 적은 것이다."
+  - ref: barak-intensive-introduction-to-cryptography
+    loc: "counter (CTR) mode, lec_05_prf-from-prg.md:275–279; lec_06_CCA.md:272"
+    checked: original
+    note: "의사난수 순열로 같은 방식의 암호를 적고, 조각을 나란히 계산할 수 있다는 장점을 든다. 안전성의 증명은 적지 않는다. 번호는 IV + 1 부터 쓴다. lec_06_CCA.md:272 는 CBC 와 OFB 에서 암호문의 마지막 조각을 떼어 내기 쉽다고 말하며, 마지막 조각을 버리는 확인 질문이 이 암호에서의 같은 이야기이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

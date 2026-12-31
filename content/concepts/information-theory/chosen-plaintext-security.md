@@ -10,13 +10,13 @@ summary: 같은 열쇠로 여러 번 암호화할 때의 안전성을 정의한�
 requires: [symmetric-encryption-scheme, indistinguishable-encryption, uniform-distribution, independent-random-variables, random-variable-and-its-distribution, properties-of-probability, triangle-inequality, boolean-circuit, adversary-with-queries, computational-indistinguishability]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "2.2절 끝 Exercise 3 (p. 12); 2.3절 Security against Chosen Plaintext Attack, pp. 13–14, Definition 12, Lemma 13 (p. 13); 5.3.1절 ECB Mode (p. 29)"
+    loc: "2.2절 Security for Multiple Encryptions: Plain Version, p. 12, Definition 11, Exercise 3; 2.3절 Security against Chosen Plaintext Attack, pp. 13–14, Definition 12, Lemma 13 (p. 13); 5.3.1절 ECB Mode, Exercise 5 (p. 29)"
     checked: original
-    note: "출처의 Definition 12 는 구별할 두 원문을 미리 정해 두고, 공격자가 그 밖의 원문의 암호문을 물을 수 있게 한다. 이 항목은 두 원문을 답을 보며 고르게 하고, 질문마다 두 원문을 받는 꼴을 정의로 삼는다. 출처의 Lemma 13 은 미리 정한 원문의 열 두 개를 비교하고, 그 논법을 이 항목은 (3)에서 질문을 고르는 공격자에게 쓴다. Exercise 3 이 (4)이다. 5.3.1절의 ECB 는 조각 하나의 암호이고, 예의 두 조각짜리 암호는 이 항목이 든 것이다."
+    note: "출처의 Definition 12 는 구별할 두 원문을 미리 정해 두고, 공격자가 그 밖의 원문의 암호문을 물을 수 있게 한다. 이 항목은 두 원문을 답을 보며 고르게 하고, 질문마다 두 원문을 받는 꼴을 정의로 삼는다. 출처의 Lemma 13 은 미리 정한 원문의 열 두 개를 비교하고, 그 논법을 이 항목은 (3)에서 질문을 고르는 공격자에게 쓴다. Exercise 3 이 (4)이다. 5.3.1절의 ECB 는 조각 하나의 암호이고, 한 번은 구별되지 않지만 두 번은 안 된다는 것이 Exercise 5 이다. '한 번은 완전하지만 두 번은 안 되는 체계'도 같은 모양의 예이다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Securely encrypting many messages - chosen plaintext security, lec_05_prf-from-prg.md:90–150, #cpasecuredef, #CPAsecrandomthm"
+    loc: "Securely encrypting many messages - chosen plaintext security, lec_05_prf-from-prg.md:90–150, #cpasecuredef, #CPAsecrandomthm; ECB, lec_05_prf-from-prg.md:254–261; 연습문제, lec_06_CCA.md:317–328"
     checked: original
-    note: "출처의 정의는 구별할 질문이 한 번이고 앞뒤로 암호문을 물을 수 있는 꼴이며, 두 원문을 공격자가 고른다. (3)의 도전이 한 번인 꼴이 이것이다. 결정적인 암호화가 안전하지 않다는 것을 (4)와 같은 공격으로 보인다."
+    note: "출처의 정의는 구별할 질문이 한 번이고 앞뒤로 암호문을 물을 수 있는 꼴이며, 두 원문을 공격자가 고른다. (3)의 도전이 한 번인 꼴이 이것이다. 결정적인 암호화가 안전하지 않다는 것을 (4)와 같은 공격으로 보인다. 앞뒤로 묻는 단계를 빼면 한 번 쓰는 열쇠의 비밀이 된다는 설명(lec_05_prf-from-prg.md:135–136)이 (1)과 이어진다. '조각마다 같은 순열을 쓰는 암호'는 여기서 ECB 라 부르는 방식이고, 결정적이라는 약점과 그림의 윤곽이 암호문에 남는 예가 함께 있다. 일회용 가리개가 고른 원문 공격에 안전한지는 lec_06_CCA.md 의 연습문제가 묻는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

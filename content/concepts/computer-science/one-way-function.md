@@ -10,13 +10,13 @@ summary: 고르게 뽑은 입력의 함숫값을 받고 같은 값을 내는 입
 requires: [boolean-circuit, adversary-with-queries, random-variable-and-its-distribution, pseudorandom-generator, properties-of-probability, law-of-total-probability]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "9.1절, Definition 33, Example 35, Exercise 10, Definition 36, p. 52; Example 37, p. 53"
+    loc: "1.3절 끝, p. 6; 9.1절, Definition 33, Example 35, Exercise 10, Definition 36, p. 52; Example 37, p. 53"
     checked: original
-    note: "Definition 33 은 회로의 크기 또는 시간 t 로 같은 확률을 어림한다. 이 항목은 회로의 크기만 쓰고, 조언은 크기에 세지 않는다. Exercise 10 은 t 와 ε 의 비를 어림하는 문제이고, (1)은 두 끝의 공격을 따로 적은 것이다. Example 37 은 매개변수가 있는 함수 때문에 일방향 함수족이 필요하다고 말한다. 일방향 함수족의 정의는 그 말을 이 강의의 공격자로 적은 것이다."
+    note: "Definition 33 은 회로의 크기 또는 시간 t 로 같은 확률을 어림한다. 이 항목은 회로의 크기만 쓰고, 조언은 크기에 세지 않는다. Exercise 10 은 t 와 ε 의 비를 어림하는 문제이고, (1)은 두 끝의 공격을 따로 적은 것이다. Example 37 은 매개변수가 있는 함수 때문에 일방향 함수족이 필요하다고 말한다. 일방향 함수족의 정의는 그 말을 이 강의의 공격자로 적은 것이다. 일방향 함수가 없으면 거의 모든 암호 방식을 깰 수 있고, 있으면 대칭 열쇠 암호의 문제에 모두 해가 있다는 말이 p. 6 에 있다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_10_public_key_intro.md:58–60 (#owfdef), 62–85 (#privkeydef)"
+    loc: "lec_10_public_key_intro.md:58–60 (#owfdef), 62–85 (#privkeydef); lec_25_course_recap.md:40"
     checked: original
-    note: "다항 시간 공격자와 무시할 수 있는 확률로 정의한다. 일방향 함수가 있다는 것과 의사난수 생성기가 있다는 것이 서로 같다는 정리를 증명 없이 소개한다. 이 항목의 (2)는 그 가운데 생성기에서 일방향 함수로 가는 쪽을 한 함수에 대하여 수로 적은 것이다."
+    note: "다항 시간 공격자와 무시할 수 있는 확률로 정의한다. 일방향 함수가 있다는 것과 의사난수 생성기가 있다는 것이 서로 같다는 정리를 증명 없이 소개한다. 이 항목의 (2)는 그 가운데 생성기에서 일방향 함수로 가는 쪽을 한 함수에 대하여 수로 적은 것이다. 의사난수 생성기를 비롯한 여러 도구에 일방향 함수가 꼭 필요하다는 말은 lec_25_course_recap.md 에도 있다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

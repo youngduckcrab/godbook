@@ -13,11 +13,11 @@ sources:
   - ref: trevisan-cryptography-lecture-notes
     loc: "14.3절 Trapdoor Permutations and Encryption, pp. 96–98, Definition 61 (p. 96), Definition 62, Remark 63, Theorem 64 (p. 97)"
     checked: original
-    note: "출처는 뒷문이 있는 순열족과 하드코어 비트에 해당하는 것(trapdoor predicate)를 정의하고 같은 암호가 2ε 의 어림으로 안전하다는 것을 상수만큼의 손실로 증명한다. 이 항목은 손실을 게이트 5 개로 적고, 두 원문을 공개 열쇠를 본 다음에 고르게 하며, (2)의 여러 번 묻는 경우와 (3)의 거꾸로 방향을 더한다. 출처는 긴 원문을 글자마다 따로 암호화하면 된다고 말로 적는다."
+    note: "출처는 뒷문이 있는 순열족과 하드코어 비트에 해당하는 것(trapdoor predicate)을 정의하고 같은 암호가 2ε 의 어림으로 안전하다는 것을 상수만큼의 손실로 증명한다. 이 항목은 손실을 게이트 5 개로 적고, 두 원문을 공개 열쇠를 본 다음에 고르게 하며, (2)의 여러 번 묻는 경우와 (3)의 거꾸로 방향을 더한다. 출처는 긴 원문을 글자마다 따로 암호화하면 된다고 말로 적는다. 뒷문이 있는 순열에서 골드라이히–레빈 정리로 그런 비트를 얻는다는 말은 p. 97 에, 암호문을 짧게 하는 다른 구성을 가리키는 말은 p. 98 에 있다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Abstraction: trapdoor permutations, lec_11_concrete_pkc.md:178–222, #TDPdef"
+    loc: "Abstraction: trapdoor permutations, lec_11_concrete_pkc.md:180–224, #TDPdef, #TDPpkcthm; 280–281, #noromtdpthm; Hardcore bits and security without random oracles, 333–360, #HCPdef"
     checked: original
-    note: "뒷문이 있는 순열족의 정의를 대조했다."
+    note: "뒷문이 있는 순열족의 정의가 있고, 두 가지 암호를 적는다. 하나는 가리개로 무작위 함수로 본 해시값 H(x) 를 쓰고 그 안전성을 증명한다(#TDPpkcthm). 다른 하나는 하드코어 함수의 값을 가리개로 쓰는 것으로 이 항목의 암호와 같은 꼴이며, 안전성의 증명은 독자에게 남긴다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

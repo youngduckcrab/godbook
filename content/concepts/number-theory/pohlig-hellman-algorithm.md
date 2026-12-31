@@ -12,7 +12,7 @@ sources:
   - ref: smith-pre-and-post-quantum-diffie-hellman
     loc: "2절 Abstract groups and discrete logarithms, p. 4; 12절 The difficulty of exploiting subgroup structures, pp. 20–21, Algorithm 10 (p. 21)"
     checked: original
-    note: "출처는 이 절차를 Pohlig–Hellman–Silver 알고리즘이라 부르고, 위수 N 을 둘씩 서로소인 수의 거듭제곱의 곱으로 나눈 것을 입력으로 받는 Algorithm 10 으로 적으며 옳다는 증명은 싣지 않는다. 이 항목은 N 을 소수까지 분해한 경우만 다룬다. 출처의 절차는 답이 있는 입력을 받는다. 이 항목은 h 가 g 의 거듭제곱이 아닐 때 절차가 그것을 알아낸다는 것을 진술에 넣고 증명한다. 곱셈의 횟수 (라)도 이 항목이 세었다. 출처는 소수 위수인 문제의 개수가 다항식 정도라고만 적는다. 출처의 Algorithm 10 은 Line 10 에서 x_i 를 x_i N_i + y 로 갱신한다. 이 줄을 적힌 대로 따르면 자리가 뒤집힌다. 위수가 4 인 e 와 g = e 에서 N_1 = 2, e_1 = 2 로 해 보면 1 이 아니라 2 가 나온다. 이 항목은 아래 자리부터 더해 가고, 자리마다 늘 위수가 소수인 γ_i 를 밑으로 쓴다."
+    note: "출처는 이 절차를 Pohlig–Hellman–Silver 알고리즘이라 부르고, 위수 N 을 둘씩 서로소인 수의 거듭제곱의 곱으로 나눈 것을 입력으로 받는 Algorithm 10 으로 적으며 옳다는 증명은 싣지 않는다. 이 항목은 N 을 소수까지 분해한 경우만 다룬다. 출처의 절차는 답이 있는 입력을 받는다. 이 항목은 h 가 g 의 거듭제곱이 아닐 때 절차가 그것을 알아낸다는 것을 진술에 넣고 증명한다. 곱셈의 횟수 (라)도 이 항목이 세었다. 출처는 소수 위수인 문제의 개수가 다항식 정도라고만 적는다. 출처의 Algorithm 10 은 Line 10 에서 x_i 를 x_i N_i + y 로 갱신한다. 적힌 대로 위수가 4 인 e 와 g = e 에서 N_1 = 2, e_1 = 2 로 계산하면 1 이 아니라 2 가 나온다. 이 항목은 아래 자리부터 더해 가고, 자리마다 늘 위수가 소수인 γ_i 를 밑으로 쓴다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

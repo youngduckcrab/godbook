@@ -12,11 +12,11 @@ sources:
   - ref: trevisan-cryptography-lecture-notes
     loc: "20.3절, Definition 83, p. 135; Theorem 84, p. 136–137; Theorem 85, p. 137"
     checked: original
-    note: "Definition 83 은 묶음이 완전하고 감춤이 계산에 기대는 확약을 정의한다. 이 항목은 열쇠가 있는 경우와 묶음이 계산에 기대는 경우도 한 정의로 다룬다. (2)는 Theorem 84 의 구성이고 (3)은 Theorem 85 의 구성이다."
+    note: "Definition 83 은 묶음이 완전하고 감춤이 계산에 기대는 확약을 정의한다. 이 항목은 열쇠가 있는 경우와 묶음이 계산에 기대는 경우도 한 정의로 다룬다. (2)는 Theorem 84 의 구성이고 (3)은 Theorem 85 의 구성이다. 계산에 제한이 없는 상대에게 두 성질을 모두 지킬 수는 없다는 말이 p. 135 에 있고, (1)이 그것을 증명한다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_17_SFE.md:314–329 (#commitmentdef)"
+    loc: "lec_17_SFE.md:313–331 (#commitmentdef)"
     checked: original
-    note: "길이가 정해진 단어의 확약을 감춤과 묶음으로 정의하고, 감춤이 통계적이고 묶음이 계산에 기대는 확약도 있으며 둘 가운데 적어도 한쪽의 계산을 제한해야 한다고 말한다. (1)이 그 까닭이다."
+    note: "길이가 정해진 단어의 확약을 감춤과 묶음으로 정의하고, 감춤이 통계적이고 묶음이 계산에 기대는 확약도 있으며 둘 가운데 적어도 한쪽의 계산을 제한해야 한다고 말한다. (1)이 그 까닭이다. 확약을 봉한 봉투에 견주는 말도 여기 있다. 의사난수 생성기로 만든 한 글자의 확약(나오르)을 나란히 되풀이해 여러 글자를 확약한다는 말은 (3)과 같은 방법이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

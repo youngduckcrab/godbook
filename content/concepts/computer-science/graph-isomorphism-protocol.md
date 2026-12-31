@@ -11,9 +11,13 @@ requires: [symmetric-encryption-scheme, interactive-proof, uniform-distribution,
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "18.3절, Theorem 73 과 그 뒤의 설명, p. 122–124"
+    loc: "18.3절 The Graph Isomorphism Protocol, p. 122–124, Theorem 73, p. 123; 20.1절, Definition 81, Theorem 82, p. 133–134"
     checked: original
-    note: "규약과 두 확률이 출처에 있다. 출처의 그림은 첫말이 첫째 그래프를 옮긴 것이고 설명의 셋째 항목은 둘째 그래프를 옮긴 것이어서 서로 맞지 않는다. 이 항목은 G₁ 을 옮긴 것으로 통일하고 답을 그에 맞추었다. 특별 건전성을 따로 정의해 (1)–(3)을 일반 규약에서 적은 것은 이 항목의 정리 방식이다."
+    note: "규약과 두 확률이 출처에 있다. 출처의 그림은 첫말이 첫째 그래프를 옮긴 것이고 설명의 셋째 항목은 둘째 그래프를 옮긴 것이어서 서로 맞지 않는다. 이 항목은 둘째 그래프(출처의 G₂, 이 항목의 G₁)를 옮긴 것으로 통일하고 답을 그에 맞추었다. 특별 건전성을 따로 정의해 (1)–(3)을 일반 규약에서 적은 것은 이 항목의 정리 방식이다. 한 첫말에 대한 두 도전의 답에서 증거를 얻는 (3)의 생각은 이차잉여의 규약에 대한 Theorem 82 의 증명에 있다. 거기서는 증거를 얻을 때까지 되풀이하는 평균 시간을 적는다."
+  - ref: barak-intensive-introduction-to-cryptography
+    loc: "lec_14_zero_knowledge.md:204–221, 442–446, 456"
+    checked: original
+    note: "제곱근을 안다는 것을 보이는 세 걸음 규약(ZK-QR)이 같은 모양이다. 이차잉여가 아니면 두 도전 가운데 하나에는 답할 수 없다는 논법이 (1)과 같다. 나란히 되풀이해도 오류가 2^{-n} 으로 준다는 말은 (2)와, 증명자에게서 증거를 뽑아낼 수 있다는 말은 (3)과 이어지며 둘 다 증명은 없다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

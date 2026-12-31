@@ -11,9 +11,13 @@ requires: [prime-number, greatest-common-divisor, congruence-modulo-n, chinese-r
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "19.1절 The Quadratic Residuosity Problem, pp. 129–130; 14.3절 Trapdoor Permutations and Encryption, pp. 96–98"
+    loc: "13.2절, Definition 57, p. 86; 19.1절 The Quadratic Residuosity Problem, pp. 129–130; 14.3절 Trapdoor Permutations and Encryption, pp. 96–98"
     checked: original
-    note: "출처의 19.1절은 법 N 의 이차잉여와 네 제곱근, 이차잉여의 개수를 다루고 이것을 영지식 증명에 쓴다. 출처의 이 절들은 이차잉여로 만든 공개 열쇠 암호를 싣지 않는다. 암호의 안전성은 출처의 공개 열쇠 암호의 정의에 맞추어 이 항목이 증명했다."
+    note: "출처의 19.1절은 법 N 의 이차잉여와 네 제곱근, 이차잉여의 개수를 다루고 이것을 영지식 증명에 쓴다. (1)의 개수 (p − 1)(q − 1)/4 가 p. 130 에 있다. 법 N 에서 이차잉여인지 가리는 일이 인수분해를 모르면 어렵다고 믿는다는 말도 p. 130 에 있고, (3)의 가정이 그것이다. 한 글자를 가려 보내는 14.3절의 암호는 순열의 하드코어 비트를 쓰고, 이 항목의 암호는 이차잉여인지 아닌지로 글자를 나타낸다."
+  - ref: barak-intensive-introduction-to-cryptography
+    loc: "lec_10_public_key_intro.md:332; lec_14_zero_knowledge.md:139–161"
+    checked: original
+    note: "암호화가 확률적이어야 한다는 것을 골드와서와 미칼리가 보였다고 한 문장으로 적는다. lec_14_zero_knowledge.md 의, 이차잉여가 아님을 보이는 대화형 증명에서 검증자는 동전에 따라 s² 이나 x s² 을 보낸다. 이 항목의 암호화와 같은 셈이고, x 가 이차잉여이면 x s² 이 고른 이차잉여라는 말은 (2), (6)과 같은 까닭이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

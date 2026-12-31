@@ -11,9 +11,9 @@ requires: [prime-number, well-ordering-principle, division-theorem, greatest-com
 proof: full
 sources:
   - ref: smith-pre-and-post-quantum-diffie-hellman
-    loc: "2절 Abstract groups and discrete logarithms, p. 4"
+    loc: "2절 Abstract groups and discrete logarithms, p. 4; 11절 Vectorization and parallelization, pp. 19–20, Algorithm 9 (p. 19)"
     checked: original
-    note: "출처는 이산로그 문제를 군의 위수의 제곱근 정도의 연산으로 풀 수 있고 폴라드의 ρ 알고리즘은 적어 두는 양을 상수로 줄인다고 문장으로 적는다. 절차와 증명은 싣지 않는다. 이 항목의 (1)–(3)의 진술과 증명은 이 사이트가 적은 것이다. 이 항목의 확률은 지수를 서로 독립으로 고르게 고를 때의 것이고, 걷는 꼴 (3)에서는 옳다는 것과 걸음의 위 어림만 진술한다."
+    note: "출처는 이산로그 문제를 군의 위수의 제곱근 정도의 연산으로 풀 수 있고 폴라드의 ρ 알고리즘은 적어 두는 양을 상수로 줄인다고 문장으로 적는다. 11절은 아기 걸음 거인 걸음을 Algorithm 9 로 적는데, 이것은 표를 만들어 찾는 다른 방법이다. 폴라드의 방법은 군의 원소를 곱하는 옮기기만으로 걸음을 계산할 수 있다고 말로 설명한다(p. 19–20). (3)의 걸음은 옮기기 둘과 제곱으로 되어 있다. 이 항목의 확률은 지수를 서로 독립으로 고르게 고를 때의 것이고, 걷는 꼴 (3)에서는 옳다는 것과 걸음의 위 어림만 진술한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

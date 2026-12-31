@@ -11,13 +11,13 @@ requires: [symmetric-encryption-scheme, uniform-distribution, independent-random
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "7.2절, pp. 38–41, Theorem 30 (p. 39); 8.1절 Combining Encryption and Authentication, pp. 43–45"
+    loc: "7.2절 Combining MAC and Encryption, pp. 38–41, Theorem 30 (p. 39); 8.1절 Combining Encryption and Authentication, pp. 43–45"
     checked: original
-    note: "Theorem 30 의 어림은 3ε 이고 꼬리표의 부호는 새 메시지의 위조만 막는 것(Definition 24)을 가정한다. 이 항목은 앞에서 받은 암호문과 한 글자만 달라도 복호해 주는 공격을 쓰므로 강하게 안전한 부호를 가정하고, 두 가정의 ε 을 따로 둔다. 까닭은 (3)이다. 원문에 꼬리표를 붙여 암호화하는 차례가 깨지는 것은 출처의 8.1.3절에도 있다. 출처는 꼬리표의 한 글자를 확인하지 않는 부호를 쓰고, (2)는 암호문의 한 글자를 보지 않는 암호를 써서 부호가 무엇이든 깨지게 했다."
+    note: "Theorem 30 은 암호가 (t, ε)-안전하고 부호가 (t, ε/t)-안전할 때 3ε 의 어림을 얻는다. 꼬리표의 부호는 새 메시지의 위조만 막는 것(Definition 24)을 가정한다. 이 항목은 앞에서 받은 암호문과 한 글자만 달라도 복호해 주는 공격을 쓰므로 강하게 안전한 부호를 가정하고, 두 가정의 ε 을 따로 둔다. 까닭은 (3)이다. 원문에 꼬리표를 붙여 암호화하는 차례가 깨지는 것은 출처의 8.1.3절에도 있다. 출처는 꼬리표의 한 글자를 확인하지 않는 부호를 쓰고, (2)는 암호문의 한 글자를 보지 않는 암호를 써서 부호가 무엇이든 깨지게 했다. (3)의 부호가 8.1.3절의 부호와 같은 모양이다. '원문의 꼬리표를 암호문 옆에 그대로 붙이기'는 8.1.2절의 Encrypt-And-Authenticate 이고, 꼬리표가 결정적이면 두 번의 암호화에서 이미 안전하지 않다는 말이 거기 있다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Constructing CCA secure encryption, lec_06_CCA.md:182–230, #CCAfromCPAMACthm"
+    loc: "Constructing CCA secure encryption, lec_06_CCA.md:142–228, #CCAfromCPAMACthm"
     checked: original
-    note: "출처는 다시 계산해 확인하는 부호를 가정한다. 이때는 안전한 것과 강하게 안전한 것이 같다(메시지 인증 부호의 (1)). 증명의 생각, 곧 복호 질문이 쓸모없다는 것을 보이는 것은 같다."
+    note: "출처는 다시 계산해 확인하는 부호를 가정한다. 이때는 안전한 것과 강하게 안전한 것이 같다(메시지 인증 부호의 (1)). 증명의 생각, 곧 복호 질문이 쓸모없다는 것을 보이는 것은 같다. 출처의 증명도 몇 번째 복호 질문이 위조인지 추측하는 경우와 복호 질문에 모두 거절로 답하는 경우로 나뉜다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

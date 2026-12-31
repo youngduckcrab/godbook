@@ -13,11 +13,11 @@ sources:
   - ref: trevisan-cryptography-lecture-notes
     loc: "19.1절 The Quadratic Residuosity Problem, pp. 129–131, Theorem 79 (p. 130)"
     checked: original
-    note: "출처는 단원의 제곱이 제곱근을 넷 갖고 이차잉여가 (p − 1)(q − 1)/4 개라는 것을 중국인의 나머지 정리로 보이고, 제곱근을 찾는 알고리즘에서 N 을 인수분해하는 알고리즘을 만든다(Theorem 79). 출처의 이차잉여는 법 N 의 제곱인 단원이다. 이 항목은 소수가 아닌 법에서는 그 말을 쓰지 않고 집합 Q 로 쓴다. 출처는 실행 시간과 확률의 아래 어림을 적고, 이 항목은 단원에서 고를 때의 확률이 정확히 δ/2 라는 것을 적는다. (4), (5)의 p ≡ q ≡ 3 (mod 4) 인 경우는 출처의 이 정리에 들어 있지 않다. 출처는 인수분해를 알면 제곱근을 구할 수 있다고 문장으로만 적는다."
+    note: "출처는 단원의 제곱이 제곱근을 넷 갖고 이차잉여가 (p − 1)(q − 1)/4 개라는 것을 중국인의 나머지 정리로 보이고, 제곱근을 찾는 알고리즘에서 N 을 인수분해하는 알고리즘을 만든다(Theorem 79). 출처의 이차잉여는 법 N 의 제곱인 단원이다. 이 항목은 소수가 아닌 법에서는 그 말을 쓰지 않고 집합 Q 로 쓴다. 출처는 실행 시간과 확률의 아래 어림을 적고, 이 항목은 단원에서 고를 때의 확률이 정확히 δ/2 라는 것을 적는다. 출처는 인수분해를 알면 제곱근을 구할 수 있다고 문장으로 적고, (4)는 p ≡ q ≡ 3 (mod 4) 인 경우에 그 방법을 준다. 알고리즘의 답이 네 제곱근 가운데 어느 것을 골랐는지와 상관없다는 말이 p. 131 에 있고, '$u$를 고르게 고르지 않으면 인수가 나오지 않는 예'는 그 말이 필요한 까닭을 보인다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Chinese remainder theorem, lec_11_concrete_pkc.md:126–145, #squarerootfactthm; The RSA and Rabin functions, lec_11_concrete_pkc.md:155–161, #Rabinfuncdef"
+    loc: "Chinese remainder theorem, lec_11_concrete_pkc.md:126–145, #squarerootfactthm; The RSA and Rabin functions, lec_11_concrete_pkc.md:155–161, #Rabinfuncdef; B.B.S., lec_03_pseudorandom-generators.md:508–520"
     checked: original
-    note: "출처는 모든 입력에서 제곱근을 찾는 알고리즘으로 인수를 찾고, 일부 입력에서만 맞는 알고리즘으로도 된다고 이어 적는다. 라빈 함수라는 이름과 단원 위에서 제곱하는 함수라는 정의가 여기 있다."
+    note: "출처는 모든 입력에서 제곱근을 찾는 알고리즘으로 인수를 찾고, 일부 입력에서만 맞는 알고리즘으로도 된다고 이어 적는다. 라빈 함수라는 이름과 단원 위에서 제곱하는 함수라는 정의가 여기 있다. P, Q ≡ 3 (mod 4) 이면 네 제곱근 가운데 하나만 이차잉여이고 제곱이 이차잉여의 순열이라는 (5)의 내용은 lec_03_pseudorandom-generators.md 의 생성기 B.B.S. 를 설명하는 곳에 증명 없이 있다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

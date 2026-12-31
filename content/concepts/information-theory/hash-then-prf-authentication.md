@@ -11,13 +11,13 @@ requires: [existence-and-uniqueness-of-finite-fields, symmetric-encryption-schem
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "6.3절 Construction for Messages of Arbitrary Length, pp. 33–35, Theorem 29 (p. 34)"
+    loc: "6.3절 Construction for Messages of Arbitrary Length, pp. 33–35, Theorem 29 (p. 34); 7.1절 CBC-MAC, pp. 37–38; 8.3절 Hash Functions and Authentication, p. 49"
     checked: original
-    note: "긴 메시지의 인증을 다루는 부분으로 견주었다. 출처의 구성은 메시지를 m/4 글자 조각으로 나누어 조각마다 의사난수 함수를 부르는 다른 구성이고, 이 항목은 메시지마다 한 번만 부른다. 이 항목의 증명은 출처에서 옮긴 것이 아니다."
+    note: "긴 메시지의 인증을 다루는 부분이다. 6.3절의 구성은 메시지를 m/4 글자 조각으로 나누어 조각마다 의사난수 함수를 부르는 다른 구성이고, 이 항목은 메시지마다 한 번만 부른다. 의사난수 함수를 무작위 함수로 바꾸고 나쁜 겹침의 확률을 더하는 줄기는 Theorem 29 의 증명과 같고, 겹치는 것이 거기서는 난수 r 이고 여기서는 해시값이다. 꼬리표가 짧은 CBC-MAC 은 7.1절에 증명 없이 있다. 8.3절의 NMAC 은 메시지를 열쇠가 있는 해시로 줄인 뒤 다른 열쇠로 인증하므로 모양이 이 항목과 가깝고, 가정은 충돌 저항과, 길이가 정해진 메시지에서 해시 자체가 안전한 부호라는 것이다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "(Simplified) GCM encryption, lec_06_CCA.md:231–266"
+    loc: "(Simplified) GCM encryption, lec_06_CCA.md:231–263"
     checked: original
-    note: "보편 해시로 메시지를 줄여 인증에 쓰는 생각을 대조했다. 출처는 해시값에 함숫값을 더하는 꼴을 증명 없이 설명한다. 해시값을 의사난수 함수에 넣는 이 항목의 꼴과 그 증명은 이 사이트의 앞 항목들로 새로 짠 것이다."
+    note: "보편 해시로 암호문을 줄여 인증에 쓴다. 출처는 해시값에 의사난수 순열의 값을 더하고, 이 항목은 해시값을 의사난수 함수에 넣는다. 출처는 그 암호가 고른 암호문 공격에 안전하다는 증명을 연습으로 남긴다. 출처의 보편 해시는 두 값이 함께 고르다는 더 센 조건이고, 겹칠 확률만 어림하는 약한 조건은 각주(243줄)에 있다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

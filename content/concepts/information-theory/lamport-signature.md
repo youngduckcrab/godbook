@@ -11,9 +11,9 @@ requires: [digital-signature-scheme, one-way-function, adversary-with-queries]
 proof: full
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "15.2절, p. 101–102; Theorem 67, p. 102 와 그 증명"
+    loc: "15.2절, p. 101–103; Theorem 67, p. 102 와 그 증명"
     checked: original
-    note: "구성과, 받은 값을 공개된 표의 아무 자리에 놓는 증명의 뼈대가 같다. Theorem 67 은 표의 나머지 값을 계산하는 비용 때문에 크기를 O(rℓ) 만큼 줄인다. 이 항목의 공격자는 그 값들을 조언으로 가지므로 답을 고르는 게이트 ℓ 개만 든다."
+    note: "구성과, 받은 값을 공개된 표의 아무 자리에 놓는 증명의 뼈대가 같다. Theorem 67 은 표의 나머지 값을 계산하는 비용 때문에 크기를 O(rℓ) 만큼 줄인다. 이 항목의 공격자는 그 값들을 조언으로 가지므로 답을 고르는 게이트 ℓ 개만 든다. 서명이 ℓn 글자, 확인 열쇠가 2ℓn 글자라는 셈은 p. 102–103 에 있고, '열쇠가 메시지보다 길다'가 이 이야기이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

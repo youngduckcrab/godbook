@@ -10,13 +10,13 @@ summary: 공격자가 원문의 암호문을 물을 뿐 아니라 스스로 만�
 requires: [symmetric-encryption-scheme, uniform-distribution, independent-random-variables, random-variable-and-its-distribution, boolean-circuit, adversary-with-queries, computational-indistinguishability, pseudorandom-function, chosen-plaintext-security, encryption-from-a-pseudorandom-function, counter-mode-encryption]
 sources:
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "Chosen ciphertext security, lec_06_CCA.md:41–110, #CCAdef"
+    loc: "Example: The Wired Equivalence Privacy (WEP), lec_06_CCA.md:41–81; Chosen ciphertext security, lec_06_CCA.md:83–145, #CCAdef, #ccaweplem; 연습문제, lec_06_CCA.md:303–315"
     checked: original
-    note: "출처는 구별할 질문이 한 번이고, 그 뒤로 그 암호문의 복호만 묻지 못하게 한다. 이 항목은 질문마다 두 원문을 받고, 앞에서 받은 모든 암호문의 복호에 ⊥ 로 답한다. 암호문을 고쳐 엿듣는 실제 공격의 이야기(WEP)도 이 절에 있다."
+    note: "출처는 구별할 질문이 한 번이고, 그 뒤로 그 암호문의 복호만 묻지 못하게 한다. 이 항목은 질문마다 두 원문을 받고, 앞에서 받은 모든 암호문의 복호에 ⊥ 로 답한다. (2)의 암호가 이 공격에 안전하지 않다는 것은 145줄에 말로 있고 연습문제로도 묻는다. (3)의 까닭, 곧 받은 암호문의 복호를 허락하면 정의를 만족할 수 없다는 것은 120줄에 있다. 암호문을 고쳐 받는 곳의 주소를 바꾸는 WEP 의 공격은 '조각마다 가리개를 더하는 암호에서 바라는 자리 바꾸기'와 같은 방법이다."
   - ref: trevisan-cryptography-lecture-notes
-    loc: "Foreword 의 첫 문단; 7.2절 Combining MAC and Encryption 의 Theorem 30 앞뒤, pp. 38–39"
+    loc: "Foreword 의 첫 문단; Lecture 1 의 첫머리, p. 1; 7.2절 Combining MAC and Encryption 의 Theorem 30 앞뒤, pp. 38–39"
     checked: original
-    note: "출처는 머리말에서 자기가 쓰는 고른 암호문 공격의 정의가 표준의 정의보다 약하다고 밝힌다. 이 항목은 출처의 정의를 따르지 않는다."
+    note: "출처는 머리말에서 자기가 쓰는 고른 암호문 공격의 정의가 표준의 정의보다 약하다고 밝힌다. 이 항목은 표준의 정의처럼 공격자가 답을 보며 원문을 고르게 한다. p. 1 은 해독하려는 암호문 하나만 빼고 모든 암호문의 복호를 받을 수 있다고 말하고, p. 39 는 앞에서 받은 암호문의 원문은 공격자가 이미 안다고 말한다. 복호 질문에 답하지 않는 경우를 정한 이 항목의 규칙과 이어진다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

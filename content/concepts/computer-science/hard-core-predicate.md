@@ -12,9 +12,9 @@ sources:
   - ref: trevisan-cryptography-lecture-notes
     loc: "9.3절, Definition 38, Exercise 12, p. 54; 10.1절, Theorem 47 과 증명, p. 63–65; 20.3절, Theorem 84 의 증명, p. 136–137"
     checked: original
-    note: "Definition 38 은 순열에 대한 정의이고 이 항목은 아무 함수와 함수족에 대하여 정의한다. (1)의 (i)과 (ii)의 증명은 Theorem 47 과 Theorem 84 의 증명처럼 글자 하나를 추측해 넣고 판별자의 답을 보아 추측을 지키거나 뒤집는다. 이 항목은 추측한 글자를 조언으로 고정해 게이트를 한 개만 더 쓴다. (2)는 Exercise 12 의 내용으로, 그 문제는 순열에서 크기를 r 만큼만 줄여 적는다. 이 항목은 답을 확인하고 고르는 게이트까지 센다."
+    note: "Definition 38 은 순열에 대한 정의이고 이 항목은 아무 함수와 함수족에 대하여 정의한다. (1)의 (i)과 (ii)의 증명은 Theorem 47 과 Theorem 84 의 증명처럼 글자 하나를 추측해 넣고 판별자의 답을 보아 추측을 지키거나 뒤집는다. 이 항목은 추측한 글자를 조언으로 고정해 게이트를 한 개만 더 쓴다. (2)는 Exercise 12 의 내용으로, 그 문제는 순열에서 크기를 r 만큼만 줄여 적는다. 이 항목은 답을 확인하고 고르는 게이트까지 센다. (2)의 결론, 곧 계산할 수 있는 하드코어 비트가 있는 순열은 일방향이라는 문장이 p. 54 에 있다. '정해 둔 한 자리가 하드코어 비트라는 보장은 없다'와 달리, 지수함수 Exp 가 일방향이면 입력의 모든 자리가 하드코어라는 것도 p. 54 에 증명 없이 적혀 있다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_11_concrete_pkc.md:341–348"
+    loc: "lec_11_concrete_pkc.md:341–346 (#HCPdef)"
     checked: original
     note: "공개 열쇠 암호를 만들려고 하드코어 함수를 정의한다. 출력이 여러 글자인 함수를 다루고, 고르게 뽑은 단어와 구별할 수 없다는 꼴로 적는다. 한 글자일 때 이 꼴과 맞히는 꼴을 잇는 것이 (1)이다."
 status: reviewed

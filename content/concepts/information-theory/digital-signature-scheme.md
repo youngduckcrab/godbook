@@ -10,13 +10,13 @@ summary: 서명 열쇠를 가진 사람만 서명을 만들고 확인 열쇠를 
 requires: [adversary-with-queries, boolean-circuit, one-way-function]
 sources:
   - ref: trevisan-cryptography-lecture-notes
-    loc: "15.1절, Definition 65, p. 101; 15.2절, Definition 66, p. 101"
+    loc: "15.1절, pp. 99–101, Definition 65, p. 101; 15.2절, Definition 66, p. 101; 상태를 기억하는 서명, p. 104"
     checked: original
-    note: "공격자가 메시지를 골라 서명을 받는 시험으로 정의하고, 일회용 서명은 질문을 한 번으로 제한한 것이다. 이 항목은 질문의 횟수 q 를 매개변수로 적고, 몇 번째 서명인지에 따라 서명이 달라지는 것을 허용한다. 뒤의 머클 서명이 그런 체계이다."
+    note: "공격자가 메시지를 골라 서명을 받는 시험으로 정의하고, 일회용 서명은 질문을 한 번으로 제한한 것이다. 이 항목은 질문의 횟수 q 를 매개변수로 적고, 몇 번째 서명인지에 따라 서명이 달라지는 것을 허용한다. 뒤의 머클 서명이 그런 체계이고, 출처의 p. 104 에도 상태를 기억하는(stateful) 서명이 나온다."
   - ref: barak-intensive-introduction-to-cryptography
-    loc: "lec_10_public_key_intro.md:418–438 (#sigsdef)"
+    loc: "lec_10_public_key_intro.md:418–439 (#sigsdef, #strongunforgabilitysigrem)"
     checked: original
-    note: "같은 시험을 다항 시간 공격자로 정의한다. 이미 물은 메시지의 다른 서명은 위조로 치지 않는다는 설명과, 그것까지 막는 더 강한 정의가 있다는 말이 뒤따른다. 첫 예가 같은 이야기이다."
+    note: "같은 시험을 다항 시간 공격자로 정의한다. 이미 물은 메시지의 다른 서명은 위조로 치지 않는다는 설명과, 그것까지 막는 더 강한 정의가 있다는 말이 뒤따른다. '같은 메시지의 다른 서명'이 같은 이야기이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31
