@@ -7,8 +7,7 @@ order: 94
 track: 대수
 requires: [group-actions-and-sylow, computational-complexity-intro, language-of-math, abstract-algebra, linear-algebra, linear-algebra-3, analysis-intro, topology-intro, riemann-integral, improper-integrals, multivariable-analysis, multivariable-analysis-2, combinatorics-and-graphs, convexity-and-linear-programming, convex-polytopes-and-lattice-points, additive-combinatorics-intro, number-theory-intro, linear-algebra-2, complex-linear-algebra, lebesgue-integration, group-theory-2, modules-over-euclidean-domains, graph-theory-2, random-walks-and-electric-networks, complex-numbers, polynomials-fields-and-galois, linear-algebra-4, representation-theory-of-finite-groups, commutative-algebra-intro, p-adic-numbers, elliptic-curves-intro, model-theory-intro, groebner-bases]
 status: in-progress
-planned_units:
-  - 평면 열대 곡선
+planned_units: []
 ---
 
 수의 덧셈을 "둘 가운데 작은 쪽"으로, 곱셈을 "보통의 덧셈"으로 바꾸어 봅시다. 결합법칙과 교환법칙과 분배법칙은 그대로 남고, 뺄셈은 사라집니다. 이 계산에서 다항식은 일차함수 몇 개의 최솟값이 되고, 그 그래프는 꺾인 선이나 꺾인 면이 됩니다. 열대기하는 이렇게 얻는 도형을 다룹니다. 트로피컬 기하라고도 부르는 분야이고, 이 강의에서는 "열대"라는 말을 씁니다.
