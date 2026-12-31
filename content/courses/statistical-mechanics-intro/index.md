@@ -6,7 +6,7 @@ level: undergrad
 order: 95
 track: 해석
 requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, riemann-integral, improper-integrals, series-and-power-series, combinatorics-and-graphs, graph-theory-2, spectral-graph-theory, ramsey-and-probabilistic-method, discrete-probability, information-theory-intro, convexity-and-linear-programming, differential-geometry-of-surfaces, hyperbolic-geometry-intro, field-theory-2, transcendental-numbers, number-theory-intro, lebesgue-integration, random-walks-and-electric-networks, stochastic-processes-intro, polynomials-fields-and-galois, ergodic-theory-intro, complex-numbers, representation-theory-of-finite-groups, markov-chains, linear-algebra-4]
-status: in-progress
+status: complete
 planned_units: []
 ---
 

@@ -6,7 +6,7 @@ level: undergrad
 order: 97
 track: 해석
 requires: [multivariable-analysis, analysis-intro, series-and-power-series, topology-intro, metric-spaces-and-completeness, improper-integrals, complex-numbers, polynomials-fields-and-galois, differential-fields-and-elementary-integration, riemann-integral, complex-analysis, modules-2, coding-theory, dynamical-systems-intro, differential-geometry-of-surfaces, multivariable-analysis-2, language-of-math, simplicial-homology-2, homotopy-and-fundamental-group, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, modules-over-euclidean-domains, matrix-groups-and-lie-algebras, ordinary-differential-equations, calculus-of-variations-intro, convexity-and-linear-programming, differential-topology-intro, ring-theory-2]
-status: in-progress
+status: complete
 planned_units: []
 ---
 

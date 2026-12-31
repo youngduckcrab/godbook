@@ -6,7 +6,7 @@ level: undergrad
 order: 96
 track: 기초
 requires: [elliptic-curves-intro, analytic-number-theory-intro, language-of-math, number-theory-intro, number-theory-2, abstract-algebra, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, group-actions-and-sylow, polynomials-fields-and-galois, combinatorics-and-graphs, ramsey-and-probabilistic-method, discrete-probability, coding-theory, information-theory-intro, computational-complexity-intro, primality-and-factoring]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
