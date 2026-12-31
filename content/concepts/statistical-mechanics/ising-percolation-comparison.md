@@ -11,9 +11,9 @@ requires: [spontaneous-magnetization, lattice-ising-model, critical-inverse-temp
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.2.2절, Corollary 1.4의 식 (1.6), p.10; 1.3.1절, Theorem 1.6, pp.11–12"
+    loc: "1.2.2절, Corollary 1.4의 식 (1.6), p.10; 1.3.1절, Theorem 1.6, pp.11–12; 1.3.2절, Corollary 1.9, 식 (1.11), Exercise 14, p.14; 2.4절, Corollary 2.16, p.35"
     checked: original
-    note: "출처의 (1.6)은 가장자리의 스핀을 정한 모형의 자화를 무작위 덩어리 모형에서 가장자리와 이어질 확률로 적고, Theorem 1.6은 q ≥ 1 인 모형의 비교를 준다. 두 결과를 q = 2 에서 스며들기와의 비교로 묶은 (1)과, 거기서 임계점의 어림을 얻는 (2), (3)은 이 사이트에서 적었다."
+    note: "출처의 (1.6)은 가장자리의 스핀을 정한 모형의 자화를 무작위 덩어리 모형에서 가장자리와 이어질 확률로 적고, Theorem 1.6은 q ≥ 1 인 모형의 비교를 준다. Corollary 1.9와 (1.11)은 자발 자화와 임계 역온도를 무한한 격자의 무작위 덩어리 모형으로 적고, Exercise 14는 q 가 다른 모형을 비교해 스며들기에서 임계 확률이 양수라는 것을 끌어내게 한다. 여기서는 (1.6)과 Theorem 1.6 을 q = 2 에서 묶어 (1)을 얻고, 거기서 임계점의 어림 (2), (3)을 얻는다. 확인 질문 '평면 격자의 자기쌍대 역온도는 이 범위 안에 있는가?'의 역온도는 Corollary 2.16의 q = 2 인 경우의 값이고, 출처는 이것이 임계 역온도임을 증명한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

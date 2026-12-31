@@ -11,9 +11,9 @@ requires: [glauber-and-metropolis-chains, ising-model-on-a-finite-graph, stochas
 proof: full
 sources:
   - ref: levin-luczak-peres-curie-weiss
-    loc: "2.2절, Proposition 2.1, pp.5–6"
+    loc: "1.3절, p.3, 2.2절, Proposition 2.1, pp.5–6"
     checked: original
-    note: "출처는 퀴리–바이스 모형에서 두 연쇄를 함께 돌리는 단조 결합의 거리가 한 걸음에 평균 1 − (1 − n·tanh(β/n))/n 배 이하로 준다는 것을 보인다. 여기서는 임의의 유한 그래프와 외부장에서, 함수가 스핀 하나에 기대는 정도의 합이 같은 꼴의 비율로 준다는 것을 결합 없이 증명한다. tanh 의 차를 tanh|J| 로 묶는 부등식은 출처의 (2.6)과 같은 것이다."
+    note: "출처는 퀴리–바이스 모형에서 두 연쇄를 함께 돌리는 단조 결합의 거리가 한 걸음에 평균 1 − (1 − n·tanh(β/n))/n 배 이하로 준다는 것을 보인다. 여기서는 임의의 유한 그래프와 외부장에서, 함수가 스핀 하나에 기대는 정도의 합이 같은 꼴의 비율로 준다는 것을 결합 없이 증명한다. tanh 의 차를 tanh|J| 로 묶는 부등식은 출처의 (2.6)과 같은 것이다. 1.3절은 β < 1 이면 섞이는 시간이 n·ln n 의 상수배 이하라는 것을 앞선 결과로 인용한다. (3)과 (4)를 퀴리–바이스 모형에 쓴 것이 이에 해당한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

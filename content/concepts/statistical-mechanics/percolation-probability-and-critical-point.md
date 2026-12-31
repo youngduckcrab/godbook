@@ -18,6 +18,10 @@ sources:
     loc: "1절 Introduction, p.2"
     checked: original
     note: "평면 격자에서 θ(p) 가 늘어나는 함수이므로 임계 확률이 있다고 적는다. 출처는 임계 확률을 θ(p) > 0 인 p 의 하한으로 정하고 p_H 로 쓴다. θ(1) = 1 이므로 (3)에 의해 두 정의는 같은 수를 준다. 늘어난다는 것은 쉽게 알 수 있다고만 적혀 있고, 여기서는 변마다 세 상태를 주는 확률로 증명한다."
+  - ref: duminil-copin-ising-potts-lectures
+    loc: "1.3.1절, p.11 의 첫 문단"
+    checked: original
+    note: "출처는 변마다 [0, 1] 의 균등한 확률변수를 하나씩 두어 p 가 다른 두 베르누이 스며들기를 한 확률공간에 놓는다. (1)의 증명은 같은 발상을 상태가 셋인 확률로 쓴 것이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -14,6 +14,10 @@ sources:
     loc: "3절 Self-duality, Lemma 3 과 Corollary 4, p.5–6"
     checked: original
     note: "(1)이 Lemma 3, (2)가 Corollary 4 에 해당한다. 출처는 격자와 쌍대 격자 사이의 가운데 그래프를 따라가는 경로로 하나가 있음을 보이고, 함께 있지 않다는 것은 다각형 곡선의 감는 수로 보인다. 여기서는 왼쪽 변과 이어진 점의 집합의 경계에서 차수의 홀짝을 세어 앞의 것을 얻고, 뒤의 것은 짝수 변 집합의 항목에서 얻는다. 출처의 쌍대 격자는 반 칸 옮긴 자리에 있고, 여기서는 정수 좌표로 옮겨 적는다."
+  - ref: duminil-copin-ising-potts-lectures
+    loc: "2.1절, p.20, Figure 5, p.21"
+    checked: original
+    note: "출처는 가로 건너기가 없는 것이 쌍대 격자의 세로 건너기가 있는 것이라고 적고 증명하지 않는다. Figure 5 는 한쪽 변과 이어진 덩어리의 경계를 따라가는 쌍대 경로를 그린 것이고, (1)의 앞부분도 한쪽 변과 이어진 점의 집합의 경계를 쓴다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

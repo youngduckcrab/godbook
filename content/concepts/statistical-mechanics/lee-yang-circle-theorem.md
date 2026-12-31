@@ -11,13 +11,13 @@ requires: [set, function, finite-set, mathematical-induction, graph, sum-over-a-
 proof: full
 sources:
   - ref: borcea-branden-lee-yang-2
-    loc: "8.1절, Theorem 8.1 (p.22), Theorem 8.4 (p.24), 8.3절의 첫머리 (p.26)"
+    loc: "8절의 첫머리, Theorem 8.1 (p.22)과 그 증명 (p.23), 8.2절, Theorem 8.4 (p.24)와 Remark 8.2 (p.25), 8.3절의 첫머리 (p.26)"
     checked: original
-    note: "Theorem 8.1은 외부장이 꼭짓점마다 다른 복소수인 꼴로, 이 항목의 (4)의 뒷부분에 해당한다. Theorem 8.4는 절댓값이 1 이하인 에르미트 행렬의 성분으로 만든 다항식에 대한 것이고, 이 항목의 (1)과 (3)은 그 행렬의 성분이 실수이고 변이 아닌 자리가 1인 경우이다. 출처는 두 정리를 안정 다항식을 보존하는 변환으로 증명하고, 아사노 축약에 기대는 증명이 많다는 것을 8.3절에서 적는다. 이 항목은 아사노 축약으로 증명한다."
+    note: "Theorem 8.1은 외부장이 꼭짓점마다 다른 복소수인 꼴로, 이 항목의 (4)의 뒷부분에 해당한다. Theorem 8.4는 절댓값이 1 이하인 에르미트 행렬의 성분으로 만든 다항식에 대한 것이고, 이 항목의 (1)과 (3)은 그 행렬의 성분이 실수이고 변이 아닌 자리가 1인 경우이다. 출처는 두 정리를 안정 다항식을 보존하는 변환으로 증명하고, 아사노 축약에 기대는 증명이 많다는 것을 8.3절에서 적는다. 이 항목은 아사노 축약으로 증명한다. Remark 8.2는 이 항목의 변 하나의 다항식에 나머지 변수의 일차식을 곱한 것들을 계수끼리 곱해 묶는 Hinkkanen의 증명을 소개한다."
   - ref: ruelle-lee-yang
-    loc: "부록 A1. Lemma (p.12–13), A2. Proposition (p.13–14)"
+    loc: "0절 Introduction (p.2), 부록 A1. Lemma (p.12–13), A2. Proposition (p.13–14)"
     checked: original
-    note: "변의 다항식들을 축약으로 이어 붙이는 방법의 근거이다. 출처의 Proposition A2는 두 다항식의 변수를 짝지어 모두 축약하는 꼴이고, 이 항목은 변 하나를 더할 때마다 두 번 축약한다."
+    note: "0절은 변수마다 일차인 다항식의 모든 변수를 같게 두어 원 정리를 말한다. 부록은 변의 다항식들을 축약으로 이어 붙이는 방법의 근거이다. 출처의 Proposition A2는 두 다항식의 변수를 짝지어 모두 축약하는 꼴이고, 이 항목은 변 하나를 더할 때마다 두 번 축약한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

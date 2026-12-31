@@ -14,6 +14,10 @@ sources:
     loc: "2절 Preliminaries, Lemma 1 과 그 아래 두 문단, p.3"
     checked: original
     note: "출처의 보조정리는 유한집합의 부분집합족으로 적은 두 증가사건의 경우이고, 두 감소사건의 경우와 증가사건과 감소사건이 음의 상관을 갖는다는 것은 그 아래의 글에 있다. 증명은 귀납으로 아주 간단하다고만 적는다. 무한 개의 변으로 넓히는 것은 바로 된다고만 말하고 쓰지 않는다. 여기서는 (1)을 FKG 부등식에서 끌어내고, 넓히는 것을 (3)으로 증명한다."
+  - ref: duminil-copin-ising-potts-lectures
+    loc: "1.3.1절, Theorem 1.6 의 (FKG), p.12, 2.1절의 Proposition 2.1 의 증명, p.21, Exercise 22, p.22"
+    checked: original
+    note: "(1)의 증가사건의 경우는 (FKG)에서 q = 1 인 경우이다. (4)는 Exercise 22 의 제곱근 요령과 같은 부등식이고, 출처는 증명을 연습문제로 둔다. 예시 '네 방향 가운데 하나'는 상자의 네 변에 이 요령을 쓰는 Proposition 2.1 의 증명과 같은 발상이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

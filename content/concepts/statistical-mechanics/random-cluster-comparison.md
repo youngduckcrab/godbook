@@ -11,9 +11,9 @@ requires: [random-cluster-model, holley-inequality, fkg-inequality, bernoulli-pe
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.3.1절, Lemma 1.5, Theorem 1.6, pp.11–12"
+    loc: "1.3.1절, Lemma 1.5, Theorem 1.6, pp.11–12, Exercise 11, Exercise 12, p.13, 1.3.2절의 Exercise 14, p.14"
     checked: original
-    note: "출처의 (CBC), (MON), (FKG)가 여기의 (1), (2)이다. 출처는 Lemma 1.5를 연속 시간 마르코프 연쇄로 증명하고 거기에서 세 가지를 모두 얻는다. 여기서는 홀리 부등식과 FKG 부등식의 한 자리, 두 자리의 조건을 확인한다. q 에 대한 비교는 출처의 Exercise 12가 묻는 것이다."
+    note: "출처의 (CBC), (MON), (FKG)가 여기의 (1), (2)이다. 출처는 Lemma 1.5를 연속 시간 마르코프 연쇄로 증명하고 거기에서 세 가지를 모두 얻는다. 여기서는 홀리 부등식과 FKG 부등식의 한 자리, 두 자리의 조건을 확인한다. 이 두 조건은 Exercise 11이 다룬다. q 에 대한 비교는 출처의 Exercise 12와 Exercise 14가 묻는 것이다. 반례 'q 가 1 보다 작으면 FKG 부등식이 깨진다'에 대하여, 출처는 작은 그래프에서 계산해 보면 그렇다고 Theorem 1.6 다음에 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

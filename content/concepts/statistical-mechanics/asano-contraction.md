@@ -17,7 +17,7 @@ sources:
   - ref: borcea-branden-lee-yang-2
     loc: "8.3절, Lemma 8.8 (p.26)"
     checked: original
-    note: "출처는 변수가 여럿인 다항식의 축약을 안정 다항식의 이론으로 다룬다."
+    note: "Lemma 8.8이 (2)에 해당한다. 출처는 축약하는 두 변수에 대해서만 일차이면 되는 다항식을 다루고, 축약이 안정성을 보존한다는 것을 안정 다항식을 보존하는 선형변환의 정리(Theorem 3.2)로 증명한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

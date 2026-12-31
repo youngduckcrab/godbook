@@ -13,7 +13,15 @@ sources:
   - ref: duminil-copin-tassion-percolation-zd
     loc: "2.2절 Proof of Item 2, Lemma 2.1 의 증명의 첫 두 식, p.4"
     checked: original
-    note: "원점이 상자의 가장자리와 이어진다는 사건에 (2)와 (3)의 첫 식을 쓴다. 출처는 공식을 Grimmett 의 책에서 인용하고 증명하지 않는다. 결정적인 변의 정의는 출처와 같다. 여기서는 (4)를 먼저 증명하고 거기서 (2)를 얻는다."
+    note: "원점이 상자의 가장자리와 이어진다는 사건에 (2)와 (3)의 둘째 식을 쓴다. 출처는 공식을 Grimmett 의 책에서 인용하고 증명하지 않는다. 결정적인 변의 정의는 출처와 같다. 여기서는 (4)를 먼저 증명하고 거기서 (2)를 얻는다."
+  - ref: duminil-copin-ising-potts-lectures
+    loc: "2.2절, 식 (DF), p.24"
+    checked: original
+    note: "(4)가 이 식이다. 출처는 유한 개의 변에 달린 함수의 기댓값을 바로 미분하면 얻는다고 적고, 2.2.1절에서 결정적인 변의 공식 대신 이 식을 쓴다."
+  - ref: duminil-copin-sixty-years-percolation
+    loc: "3.1절, 식 (4), p.10"
+    checked: original
+    note: "(4)와 같은 식을 기댓값을 미분해 얻는다고 적고, 정사각형을 가로로 건너는 사건에 쓴다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

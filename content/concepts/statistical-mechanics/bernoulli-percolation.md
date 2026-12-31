@@ -17,6 +17,14 @@ sources:
     loc: "1절 Statement of the result 의 Notation, p.1"
     checked: original
     note: "상자 Λ_n 과 S 안에서 이어진다는 뜻의 기호가 여기에 있다. 출처는 Λ_n 에서 Λ_{n−1} 을 뺀 집합을 경계의 기호 ∂Λ_n 으로 쓴다. 이 사이트에서 ∂A 는 바깥 이웃의 집합이므로 S_n 으로 바꾸어 썼다. 출처는 d 가 2 이상일 때만 말하고 여기서는 d = 1 도 넣는다."
+  - ref: bollobas-riordan-harris-kesten
+    loc: "1절 Introduction, p.1"
+    checked: original
+    note: "평면 격자에서 변마다 독립으로 확률 p 로 여는 곱측도 P_p, 열린 경로, 점 v 의 열린 덩어리 C_v 를 같은 뜻으로 정한다."
+  - ref: duminil-copin-ising-potts-lectures
+    loc: "1.2절, p.6–7, 1.3.1절의 식 (1.8), p.10"
+    checked: original
+    note: "배열, 열린 변, 덩어리, 베르누이 스며들기를 같은 뜻으로 정한다. 증가사건의 정의가 (1.8)이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

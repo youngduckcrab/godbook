@@ -10,13 +10,13 @@ summary: 주어진 확률분포를 고정 분포로 갖는 마르코프 연쇄�
 requires: [ising-model-on-a-finite-graph, stochastic-matrix, power-of-linear-map, ergodic-and-regular-chains, accessible-states, examples-of-ergodic-chains, reversible-chain, fixed-vector-of-an-ergodic-chain, matrix-power-as-path-sum, entropy-of-a-finite-distribution]
 sources:
   - ref: levin-luczak-peres-curie-weiss
-    loc: "1.1절, 식 (1.3), p.2"
+    loc: "1.1절, 식 (1.3), p.2, 2.1절, 식 (2.1a), p.5"
     checked: original
-    note: "글라우버 연쇄의 정의이다. 출처는 모든 변의 상호작용이 같고 외부장이 없는 경우이고, 고른 꼭짓점의 새 스핀이 1 일 확률을 지수함수의 비로 적는다. 가역이라는 것은 쉽게 보인다고만 적는다."
+    note: "글라우버 연쇄의 정의이다. 출처는 모든 변의 상호작용이 같고 외부장이 없는 경우이고, 고른 꼭짓점의 새 스핀이 1 일 확률을 지수함수의 비로 적는다. 가역이라는 것은 쉽게 보인다고만 적는다. 완전그래프에서 이 확률을 쌍곡탄젠트로 쓴 것이 (2.1a)이다."
   - ref: robert-metropolis-hastings
-    loc: "2.2절, Algorithm 1, pp.3–4"
+    loc: "2.1절, p.2, 2.2절, Algorithm 1, pp.3–4"
     checked: original
-    note: "출처의 알고리즘은 밀도 위에서 정의되고 제안이 대칭이 아니어도 된다. 여기서는 유한집합 위에서 제안이 대칭인 경우만 다룬다. 출처는 연쇄가 기약이면 목표 밀도가 보존된다고 증명 없이 적는다."
+    note: "출처의 알고리즘은 밀도 위에서 정의되고 제안이 대칭이 아니어도 된다. 여기서는 유한집합 위에서 제안이 대칭인 경우만 다룬다. 출처는 연쇄가 기약이면 목표 밀도가 보존된다고 증명 없이 적는다. 확인 질문 '메트로폴리스 연쇄를 돌릴 때 분배함수를 몰라도 되는 까닭은 무엇인가?'는 목표 밀도를 상수배까지만 알면 된다는 2.1절의 말과 같은 내용이다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

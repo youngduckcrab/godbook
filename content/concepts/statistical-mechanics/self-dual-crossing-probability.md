@@ -17,7 +17,11 @@ sources:
   - ref: duminil-copin-tassion-percolation-zd
     loc: "Remark 6, p.3"
     checked: original
-    note: "평면 격자에서 p_c 가 1/2 이하라는 것이 임계점 아래의 지수 감소에서 나온다고 적는다. 출처는 까닭을 적지 않고, 여기서는 (2)와 견주어 증명한다."
+    note: "평면 격자에서 p_c 가 1/2 이하라는 것이 임계점 아래의 지수 감소에서 나온다고 적는다. 출처는 그 까닭을 더 적지 않는다."
+  - ref: duminil-copin-ising-potts-lectures
+    loc: "2.1절, 식 (2.1), p.20, Corollary 2.2 다음의 글, p.22–23"
+    checked: original
+    note: "(2)의 앞부분이 (2.1)이다. (3)의 증명도 출처의 것과 같다. 출처는 임계 확률보다 작은 p 에서 건너기의 확률을 한쪽 변의 점마다 멀리 이어질 확률을 더한 것으로 어림하고, 지수 감소에 의해 이 확률이 0 으로 간다는 것을 (2.1)과 견준다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

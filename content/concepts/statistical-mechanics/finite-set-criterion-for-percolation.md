@@ -14,6 +14,10 @@ sources:
     loc: "1절 Phase transition, p.2, 그리고 Remark 3 과 4, p.2–3"
     checked: original
     note: "φ_p(S) 와 p̃_c 의 정의가 출처의 것이다. 출처는 φ_p(S) 가 1 보다 작은 S 가 있는 p 의 집합이 [0, 1] 의 열린 부분집합이라 p̃_c 가 거기에 들지 않는다는 것과, 원점 하나로 된 집합에서 값이 2dp 라는 것을 비고로 적는다. 출처는 d 가 2 이상일 때만 말한다."
+  - ref: duminil-copin-ising-potts-lectures
+    loc: "2.2.1절, 식 (2.4), (2.5), p.24, Remark 2.6, 2.7, p.26"
+    checked: original
+    note: "같은 정의와 같은 두 비고가 있다. Remark 2.7 은 S 가 있는 p 의 집합이 [0, p_c) 라고 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

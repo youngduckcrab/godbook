@@ -14,6 +14,10 @@ sources:
     loc: "4절, Lemma 6 과 Corollary 7, p.7–8"
     checked: original
     note: "(1)이 Lemma 6 이고, 거울에 비춘 경로를 쓰는 증명의 뼈대도 같다. 출처는 경로가 만난다는 것과 왼쪽·오른쪽을 그림으로 읽고, 여기서는 앞 항목의 칸의 집합으로 적는다. (2)의 p = 1/2 인 경우는 Corollary 7 의 증명 안의 부등식이다. Corollary 7 은 가로가 2ρn, 세로가 2n 인 직사각형에서 ρ 에만 달린 양의 하한이 있다고 적고 값을 적지 않는다. (3)은 그 하한을 가로가 (2^k + 1)n 일 때 계산한 것이다."
+  - ref: duminil-copin-ising-potts-lectures
+    loc: "5.1.1절, Theorem 5.3, p.51, Proposition 5.4, p.52"
+    checked: original
+    note: "출처는 무작위 덩어리 모형의 임계점에서, 정사각형을 건널 확률로 가로가 세로의 두 배인 직사각형을 건널 확률의 하한을 얻고 이것을 늘인다. 가장 아래쪽과 가장 위쪽의 건너기를 비추어 쓰는 다른 증명이다. 이런 정리를 루소–시모어–웰시 꼴의 정리라 부른다고 적는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

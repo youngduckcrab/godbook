@@ -11,9 +11,9 @@ requires: [glauber-and-metropolis-chains, glauber-rapid-mixing, curie-weiss-mode
 proof: full
 sources:
   - ref: levin-luczak-peres-curie-weiss
-    loc: "1.3절, Theorem 3의 앞 문단, p.4"
+    loc: "1.3절, Theorem 2와 Theorem 3 사이의 글, p.4, 5절의 첫머리, pp.29–30"
     checked: original
-    note: "출처는 β > 1 일 때 섞이는 시간이 n 에 대하여 적어도 지수적이라는 것을 치거 부등식과 스핀의 평균의 분포로 볼 수 있다고 적고 증명은 적지 않는다. 여기서는 치거 부등식 대신, 스핀의 합이 음수인 쪽에서 시작한 연쇄가 밖으로 나갈 확률을 직접 어림한다."
+    note: "출처는 β > 1 일 때 섞이는 시간이 n 에 대하여 적어도 지수적이라는 것을 치거 부등식과 스핀의 평균의 분포로 볼 수 있다고 적는다. 5절의 첫머리는 스핀의 평균의 부호로 배열을 둘로 나누어 치거 상수가 n 에 대하여 지수적으로 작다는 것까지 적고, 자세한 증명은 다른 책으로 돌린다. 둘로 나누는 것은 여기의 A 와 같은 발상이다. 여기서는 치거 부등식 대신, 스핀의 합이 음수인 쪽에서 시작한 연쇄가 밖으로 나갈 확률을 직접 어림한다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

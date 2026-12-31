@@ -11,9 +11,13 @@ requires: [random-cluster-model, ising-model-on-a-finite-graph, ising-boundary-m
 proof: full
 sources:
   - ref: duminil-copin-ising-potts-lectures
-    loc: "1.2.2절, Proposition 1.2, Proposition 1.3, Corollary 1.4, pp.9–10"
+    loc: "1.1.1절의 Potts model, p.4, 1.2.2절, Proposition 1.2, Proposition 1.3, Exercise 5, p.9, Exercise 6, Corollary 1.4, p.10"
     checked: original
-    note: "출처는 포츠 모형의 스핀을 단체의 꼭짓점인 단위벡터로 두어 β = −((q−1)/q)·ln(1−p) 이고, 상관을 내적으로 적는다. 여기서는 색이 같은지만 보는 가중치를 써서 p = 1 − exp(−K) 이다. 출처는 Proposition 1.3의 증명을 Exercise 6으로 남긴다. (3)의 등식은 출처의 (1.5), (1.6)을 색이 같을 확률로 적은 것이다."
+    note: "출처는 포츠 모형의 스핀을 단체의 꼭짓점인 단위벡터로 두어 β = −((q−1)/q)·ln(1−p) 이고, 상관을 내적으로 적는다. 여기서는 색이 같은지만 보는 가중치를 써서 p = 1 − exp(−K) 이다. 출처는 Proposition 1.3의 증명을 Exercise 6으로 남긴다. (3)의 등식은 출처의 (1.5), (1.6)을 색이 같을 확률로 적은 것이다. (2)의 (ii)는 Exercise 5가 묻는 것이다. 확인 질문 '외부장이 0 이고 바깥이 자유로운 이징 모형에서 두 스핀의 상관이 0 이상인 까닭을 이 정리로 말하면?'의 답은 Corollary 1.4 다음의 글과 같은 발상이다."
+  - ref: duminil-copin-sixty-years-percolation
+    loc: "2.1절, p.7"
+    checked: original
+    note: "출처는 이 결합을 에드워즈–소칼 결합이라 부르고, 덩어리마다 색을 고르게 뽑으면 포츠 모형이 된다는 것을 말로 설명한다. 증명은 싣지 않는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

@@ -18,6 +18,10 @@ sources:
     loc: "1.1절, p.2 의 둘째 문단"
     checked: original
     note: "추이적인 무한 그래프에서 임계 확률보다 작은 p 에서는 무한한 연결 성분이 있을 확률이 0, 큰 p 에서는 1 이라고 적는다. 여기서는 격자에서만 말한다."
+  - ref: duminil-copin-ising-potts-lectures
+    loc: "1.3.3절, Theorem 1.10, Lemma 1.11 과 그 증명, p.15–16, Exercise 18, p.16"
+    checked: original
+    note: "출처는 무작위 덩어리 모형에서 평행이동에 불변인 사건의 확률이 0 이나 1 이라는 것을 보이고, 무한한 덩어리가 없다는 사건에 쓴다. 유한 개의 변으로 정해지는 사건으로 가까이 가서 확률과 그 제곱을 견주는 것(Exercise 18)은 (3)의 증명과 같은 발상이다. 무한한 덩어리가 하나뿐이라는 Theorem 1.10 의 결론은 여기서 다루지 않는다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31

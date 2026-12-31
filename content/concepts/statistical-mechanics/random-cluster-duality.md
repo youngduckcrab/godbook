@@ -13,7 +13,11 @@ sources:
   - ref: duminil-copin-ising-potts-lectures
     loc: "2.4절, Proposition 2.17, pp.35–36"
     checked: original
-    note: "출처는 평면 그래프의 오일러 공식을 덩어리와 면의 개수에 써서 (1)에 해당하는 등식을 얻는다. 여기서는 상자의 짝수 변 집합을 두 방법으로 세어 같은 등식을 얻으므로 평면 그래프의 오일러 공식을 쓰지 않는다. 출처는 더 일반적인 평면 경계 조건도 다룬다."
+    note: "출처는 평면 그래프의 오일러 공식을 덩어리와 면의 개수에 써서 (1)에 해당하는 등식을 얻는다. (2)와 (3)의 자기쌍대인 값도 이 명제에 있다. 여기서는 상자의 짝수 변 집합을 두 방법으로 세어 같은 등식을 얻으므로 평면 그래프의 오일러 공식을 쓰지 않는다. 출처는 더 일반적인 평면 경계 조건도 다룬다."
+  - ref: duminil-copin-sixty-years-percolation
+    loc: "4.1절의 FK percolation, p.13"
+    checked: original
+    note: "(2)의 p 와 p* 의 관계와 자기쌍대인 값을 적고, 증명에 오일러의 관계식이 쓰이며 그래프의 가장자리에서 경계 조건을 살펴야 한다고 덧붙인다."
 status: reviewed
 review_note: "2026-12-31 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2026-12-31
