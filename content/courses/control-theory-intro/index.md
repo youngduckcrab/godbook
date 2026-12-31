@@ -5,10 +5,9 @@ summary: 밖에서 넣는 입력으로 미분방정식의 해를 원하는 곳�
 level: undergrad
 order: 97
 track: 해석
-requires: [multivariable-analysis, analysis-intro, series-and-power-series, topology-intro, metric-spaces-and-completeness, improper-integrals, complex-numbers, polynomials-fields-and-galois, differential-fields-and-elementary-integration, riemann-integral, complex-analysis, modules-2, coding-theory, dynamical-systems-intro, differential-geometry-of-surfaces, multivariable-analysis-2, language-of-math, simplicial-homology-2, homotopy-and-fundamental-group, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, modules-over-euclidean-domains, matrix-groups-and-lie-algebras, ordinary-differential-equations, calculus-of-variations-intro, convexity-and-linear-programming, differential-topology-intro]
+requires: [multivariable-analysis, analysis-intro, series-and-power-series, topology-intro, metric-spaces-and-completeness, improper-integrals, complex-numbers, polynomials-fields-and-galois, differential-fields-and-elementary-integration, riemann-integral, complex-analysis, modules-2, coding-theory, dynamical-systems-intro, differential-geometry-of-surfaces, multivariable-analysis-2, language-of-math, simplicial-homology-2, homotopy-and-fundamental-group, linear-algebra, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, modules-over-euclidean-domains, matrix-groups-and-lie-algebras, ordinary-differential-equations, calculus-of-variations-intro, convexity-and-linear-programming, differential-topology-intro, ring-theory-2]
 status: in-progress
-planned_units:
-  - 전달함수와 상태공간 실현
+planned_units: []
 ---
 
 손바닥 위에 막대를 세우고 넘어지지 않게 하려면 손을 계속 움직여야 합니다. 막대의 운동은 미분방정식을 따르지만, 그 방정식에는 우리가 고르는 항이 하나 들어 있습니다. 손의 움직임입니다. 이렇게 밖에서 고를 수 있는 입력이 든 미분방정식을 제어계라 합니다. 미분방정식의 강의가 "처음 상태가 주어지면 어떻게 되는가"를 묻는다면, 이 강의는 "원하는 대로 되게 하려면 무엇을 넣어야 하는가"를 묻습니다.
