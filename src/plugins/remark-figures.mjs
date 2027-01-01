@@ -10,7 +10,9 @@ import { visit } from 'unist-util-visit';
 const DIR = path.join(process.cwd(), 'src/figures');
 export const FIGURE = /^:::figure\{name="([a-z0-9-]+)"/gm;
 /** 본문이 쓰는 그림들의 코드. 본문 캐시의 이름에 들어간다. */
-export const figureSources = (body) => [...body.matchAll(FIGURE)].map((m) => fs.readFileSync(path.join(DIR, `${m[1]}.mjs`), 'utf8') + fs.readFileSync('src/lib/fig.mjs', 'utf8'));
+// 그림이 함께 쓰는 도구(src/lib/fig*.mjs)가 바뀌어도 다시 그린다.
+const LIBS = () => fs.readdirSync('src/lib').filter((f) => /^fig.*\.mjs$/.test(f)).sort().map((f) => fs.readFileSync(`src/lib/${f}`, 'utf8')).join('');
+export const figureSources = (body) => [...body.matchAll(FIGURE)].map((m) => fs.readFileSync(path.join(DIR, `${m[1]}.mjs`), 'utf8') + LIBS());
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
 export async function figureHtml(name, alt) {

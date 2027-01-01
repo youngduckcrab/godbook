@@ -17,7 +17,7 @@ sources:
 status: reviewed
 added: 2026-12-16
 review_note: "2026-12-16 자기 검토와 지휘자의 확인. 틀린 출처 주장 하나와 loc 범위 셋을 고치고, 읽는 순서를 어기던 4단원 항목 의존을 뺌"
-updated: 2026-12-16
+updated: 2027-01-01
 ---
 
 :::statement
@@ -174,6 +174,10 @@ The following hold, where $\gamma : I \to \mathbb{R}^3$ is a $3$ times continuou
 곡선을 따라 움직이는 점에 서 있다고 생각해 봅시다. 앞을 가리키는 것이 단위 접벡터 $\mathbf{t}_\gamma$이고, 그 방향이 바뀌어 가는 쪽, 곧 곡선이 휘어 들어가는 안쪽을 가리키는 것이 주법벡터 $\mathbf{n}_\gamma$입니다. 이 둘에 수직인 셋째 방향을 외적으로 정한 것이 종법벡터 $\mathbf{b}_\gamma$입니다. 비유에서 "앞"은 $\mathbf{t}_\gamma$의 정의 $\gamma'/\lVert \gamma' \rVert$에, "휘어 들어가는 쪽"은 $\mathbf{t}_\gamma'$의 방향에 해당합니다. 곡선이 그 점에서 휘지 않으면(곡률이 $0$이면) 휘어 들어가는 쪽이 없어서 $\mathbf{n}_\gamma$를 정할 수 없습니다. 그래서 곡률이 늘 양수인 곡선에서만 프레네 틀을 둡니다.
 
 세 벡터는 점마다 양의 방향 정규직교 기저입니다((1)). $\mathbf{t}_\gamma$가 단위벡터라서 그 도함수가 $\mathbf{t}_\gamma$에 수직이므로 $\mathbf{n}_\gamma \perp \mathbf{t}_\gamma$이고, 외적이 두 정규직교 벡터를 양의 방향 기저로 채우기 때문입니다. 곡선을 거꾸로 지나면 앞이 뒤가 되어 $\mathbf{t}_\gamma$의 부호가 바뀌지만, 휘어 들어가는 쪽은 그대로이므로 $\mathbf{n}_\gamma$는 바뀌지 않고, 그래서 $\mathbf{b}_\gamma = \mathbf{t}_\gamma \times \mathbf{n}_\gamma$의 부호가 바뀝니다((5)). 거울에 비추면($\det Q = -1$) $\mathbf{t}_\gamma$와 $\mathbf{n}_\gamma$는 거울상으로 옮겨지지만, 거울상의 외적은 외적의 거울상과 부호가 반대이므로 $\mathbf{b}_\gamma$에는 $-Q$가 곱해집니다((6)).
+
+:::figure{name="frenet-frame" alt="나선 위의 한 점에서 나가는 세 화살. 파랑 t는 곡선을 따라 앞으로, 주황 n은 나선의 축 쪽으로 수평하게, 초록 b는 둘에 수직으로 향한다."}
+아래 첫 예시의 나선 $\mathfrak{h}(t) = (2\cos t,\ 2\sin t,\ t)$에서 $t$를 바꾸면 틀 $\mathbf{t}$, $\mathbf{n}$, $\mathbf{b}$가 함께 돕니다. $\varepsilon = -1$로 바꾸면 같은 점을 거꾸로 지나는 곡선의 틀이 되어, (5)대로 $\mathbf{t}$와 $\mathbf{b}$만 뒤집힙니다. 화살은 길이를 $1.6$배로 늘여 그렸습니다.
+:::
 
 ## 증명
 
