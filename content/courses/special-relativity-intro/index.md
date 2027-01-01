@@ -5,10 +5,9 @@ summary: 시간과 공간을 합친 벡터공간에 시간 쪽의 부호만 반�
 level: undergrad
 order: 99
 track: 대수
-requires: [abstract-algebra, analysis-intro, differential-geometry-of-surfaces, hyperbolic-geometry-intro, linear-algebra, linear-algebra-2, linear-algebra-3, matrix-groups-and-lie-algebras, modules-over-euclidean-domains, multivariable-analysis, topology-2, topology-intro]
+requires: [abstract-algebra, analysis-intro, differential-forms-and-stokes, differential-geometry-of-curves, differential-geometry-of-surfaces, group-theory-3, hyperbolic-geometry-intro, linear-algebra, linear-algebra-2, linear-algebra-3, matrix-groups-and-lie-algebras, modules-over-euclidean-domains, multivariable-analysis, multivariable-analysis-2, symmetry-of-plane-and-space, topology-2, topology-intro]
 status: in-progress
 planned_units:
-  - 로런츠 군
   - 관성 관찰자
   - SL(2, ℂ)와 천구
   - 세계선과 가속도
