@@ -11,7 +11,7 @@ requires: [set, function, matrix, real-number-arithmetic, order-properties-of-re
 proof: full
 sources:
   - ref: burger-migration-selection
-    loc: "2.2절 Evolutionary dynamics under selection, 식 (2.13)과 그 아래 문단들, p.11"
+    loc: "2.2절 Evolutionary dynamics under selection, 식 (2.13)과 그 아래 문단들, p.11, Theorem 2.2 의 9번, p.12"
     checked: original
     note: "(2.13)이 (1)의 부등식과 등호 조건이다. 출처는 증명을 적지 않고 Kingman(1961)의 증명과 Baum–Eagon(1967)의 부등식에서 나온다는 말을 인용한다. 이 항목은 직접 증명한다. 출처는 이어서 평균 적합도가 랴푸노프 함수라서 극한 순환이나 혼돈이 없다고 말한다. 이 항목은 그 가운데 (2)–(4)만 말하고, 모든 궤도가 수렴한다는 출처 Theorem 2.2 의 9번은 다루지 않는다."
   - ref: bratus-replicator-systems
@@ -22,6 +22,10 @@ sources:
     loc: "Patterns of natural selection 절 (selection.tex:427–473)"
     checked: original
     note: "출처는 다음 세대의 평균 적합도가 지금보다 작지 않다는 것을 피셔의 정리라는 이름으로 적고, 대립유전자가 둘인 경우의 모습을 그 뒤에서 나누어 설명한다."
+  - ref: coop-population-genetics
+    loc: "대립유전자가 둘일 때의 변화량의 식 (Chapters/One_locus_selection.tex:378–404)"
+    checked: original
+    note: "대립유전자가 둘일 때 빈도의 변화량을 평균 적합도의 도함수의 배수로 적고, 이 모형에서 선택은 평균 적합도를 늘리는 쪽으로 움직인다고 설명한다. (1)은 대립유전자가 몇 가지이든 평균 적합도가 한 번에 줄지 않는다는 부등식이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

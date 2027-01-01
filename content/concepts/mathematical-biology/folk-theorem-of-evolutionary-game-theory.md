@@ -11,9 +11,9 @@ summary: "복제자 방정식의 평형점과 대칭인 내시 균형의 관계�
 requires: [set, subset, real-number-arithmetic, real-order-axioms, order-properties-of-reals, finite-sum-of-reals, limit-at-infinity, matrix, matrix-vector-product, standard-basis, standard-inner-product, open-set-in-metric-space, open-ball, convex-set, matrix-game, symmetric-game-equilibrium, continuously-differentiable-map, equilibrium-and-stability, omega-limit-set, derivative-along-solutions, population-equation-in-product-form, replicator-equation]
 sources:
   - ref: bratus-replicator-systems
-    loc: "2.4절 Definition 2.4.1 (p.49), 1.2절 식 (1.12)와 (1.14) (p.10)"
+    loc: "2.4절 Definition 2.4.1 (p.49), 내시 균형에 관한 문단 (p.50), 1.2절 식 (1.12) (p.10)"
     checked: original
-    note: "출처의 식 (2.12)는 대칭인 내시 균형의 정의이고, 단체의 모든 u 에서 (u, Aū) 가 (ū, Aū) 이하라는 것이다. 이 항목의 (1)–(4)와 그 증명은 이 정의와 성장률이 곱해진 방정식의 성질에서 이 사이트가 썼다."
+    note: "출처의 식 (2.12)는 대칭인 내시 균형의 정의이고, 단체의 모든 u 에서 (u, Aū) 가 (ū, Aū) 이하라는 것이다. p.50 의 문단은 안쪽 평형점에서 식 (1.12)로 (2.12)가 등호로 성립해 내시 균형이 된다는 것을 Theorem 2.3.1 의 조건과 극값의 가정 아래에서 적는다. (1)에서 안쪽 점인 경우가 이것과 같은 계산이고, 그 가정은 쓰지 않는다. 이 항목은 (1)–(4)를 이 정의와 성장률이 곱해진 방정식의 성질에서 증명한다."
   - ref: hong-pego-lotka-volterra
     loc: "6절 Definition 6.1과 그 뒤의 문장 (p.22)"
     checked: original

@@ -11,17 +11,17 @@ summary: "여러 종류의 비율이 평균보다 높은 이득을 얻는 만큼
 requires: [set, subset, real-number-arithmetic, real-order-axioms, order-properties-of-reals, finite-sum-of-reals, derivative, derivative-rules, exponential-function, oriented-integral, limit-at-infinity, matrix, matrix-vector-product, standard-basis, standard-inner-product, compact-space, matrix-game, entropy-of-a-finite-distribution, continuously-differentiable-map, rules-for-k-times-continuously-differentiable-maps, continuously-differentiable-maps-are-locally-lipschitz, first-order-linear-equation, equilibrium-and-stability, autonomous-scalar-equation, flow-of-an-autonomous-system, invariant-set-of-an-autonomous-system, population-equation-in-product-form, weighted-am-gm-inequality]
 sources:
   - ref: bratus-replicator-systems
-    loc: "1.1절 식 (1.5)와 단체 S_n (p.4), 1.2절 식 (1.12) (p.10), 1.3절 Proposition 1.3.5와 그 증명 (pp.13–14)"
+    loc: "1.1절 식 (1.5)와 단체 S_n (p.4), 1.2절 독립 복제의 식 (1.6)과 그 계산 (pp.5–6), 식 (1.12) (p.10), 1.3절 Proposition 1.3.5와 그 증명 (pp.13–14)"
     checked: original
-    note: "출처는 비율의 벡터를 u 로 쓰고, 해가 단체에 머문다는 것을 증명 없이 적는다. 이 항목은 그것을 (1)에서 증명한다. 식 (1.12)는 모든 좌표가 양수인 평형점에서 Au 의 좌표가 모두 같다는 것이고 (3)의 (iii)에 해당한다. (4)의 도함수는 Proposition 1.3.5 의 증명에 있는 식이고, 이 항목은 거기에 적분 꼴을 더했다. Proposition 1.3.5 는 늘 이득이 낮은 종류의 비율이 0 으로 간다는 것이며, 예시에서 다룬다."
+    note: "출처는 비율의 벡터를 u 로 쓰고, 해가 단체에 머문다는 것을 증명 없이 적는다. 이 항목은 그것을 (1)에서 증명한다. 식 (1.12)는 모든 좌표가 양수인 평형점에서 Au 의 좌표가 모두 같다는 것이고 (3)의 (iii)에 해당한다. (4)의 도함수는 Proposition 1.3.5 의 증명에 있는 식이고, 이 항목은 거기에 적분 꼴을 더했다. Proposition 1.3.5 는 늘 이득이 낮은 종류의 비율이 0 으로 간다는 것이며, 예시 '늘 뒤지는 종류는 사라집니다'가 그것을 다룬다. 예시 '이득이 상대와 상관없을 때'는 1.2절의 독립 복제와 같은 대상이고, 출처도 두 비율의 비로 가장 큰 계수를 가진 종만 남는다는 것을 보인다(p.6)."
   - ref: baez-pollard-relative-entropy
     loc: "2절 식 (4) (p.4), 3절의 이득이 일차식인 경우 (p.5)"
     checked: original
     note: "출처는 일반적인 적합도에 대한 복제자 방정식을 먼저 세우고, 3절에서 적합도를 행렬로 정하는 경우로 좁힌다. 이 항목의 방정식은 뒤의 것이다."
   - ref: hong-pego-lotka-volterra
-    loc: "6절 식 (34) (p.21), 변환 (i) (p.22)"
+    loc: "6절 식 (34) (p.21), 변환 (i), (ii) (p.22)"
     checked: original
-    note: "출처의 첨자는 0 부터 시작한다. 변환 (i)은 행렬의 열마다 상수를 더해도 해가 같다는 것을 증명 없이 적은 것이고, (2)는 여기에 행렬의 실수배를 더한 것이다."
+    note: "출처의 첨자는 0 부터 시작한다. 변환 (i)은 행렬의 열마다 상수를 더해도 해가 같다는 것을 증명 없이 적은 것이다. 변환 (ii)는 행렬의 오른쪽에 대각성분이 양수인 대각행렬을 곱하는 것이며, 해의 시각이 바뀐다. (2)에서 행렬에 양수를 곱하는 것은 그 대각성분이 모두 같은 경우에 해당한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 경계에서 거짓이던 설명 문장과 적분 부등식의 인용을 고치고 예의 선형화를 계산으로 맞추었다. 지휘자가 진술·증명과 반례의 행렬을 다시 계산했다."
 updated: 2027-01-01

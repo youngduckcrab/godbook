@@ -11,9 +11,9 @@ summary: "종류마다 바로 앞 종류의 비율에 비례하는 이득을 얻
 requires: [set, subset, real-number-arithmetic, real-order-axioms, order-properties-of-reals, finite-sum-of-reals, derivative-and-monotonicity, natural-logarithm, limit-at-infinity, limits-of-monotone-functions, matrix, matrix-vector-product, standard-inner-product, closed-subset-of-compact, heine-borel-in-rn, matrix-game, rules-for-k-times-continuously-differentiable-maps, equilibrium-and-stability, invariant-set-of-an-autonomous-system, derivative-along-solutions, omega-limit-set, limit-set-in-a-compact-set, replicator-equation, time-averages-of-the-replicator-equation, average-lyapunov-function, permanence-criterion-for-replicator]
 sources:
   - ref: bratus-replicator-systems
-    loc: "1.2절 식 (1.8) (p.5)과 안쪽 평형점의 식 (p.8), 1.3절의 하이퍼사이클의 영속성 (pp.12–13)과 Corollary 1.3.3 (p.13)"
+    loc: "1.2절 식 (1.8) (p.5)과 안쪽 평형점의 식 (p.8), 좌표를 바꾼 식 (1.10)과 Proposition 1.2.1, 식 (1.11) (p.9), 1.3절의 하이퍼사이클의 영속성 (pp.12–13)과 Corollary 1.3.3 (p.13)"
     checked: original
-    note: "방정식과 안쪽 평형점의 식, 영속성, 시간 평균은 출처에 있다. 출처는 영속성을 계수가 모두 1 인 방정식으로 바꾸어 보이고, 이 항목은 계수를 그대로 두고 보인다. (4)의 단조로운 함수와 수렴의 증명은 이 사이트가 썼다."
+    note: "방정식과 안쪽 평형점의 식, 영속성, 시간 평균은 출처에 있다. 출처는 영속성을 계수가 모두 1 인 방정식으로 바꾸어 보이고, 이 항목은 계수를 그대로 두고 보인다. p.9 는 야코비 행렬의 고윳값을 구해 n = 2, 3 이면 안쪽 평형점이 점근 안정이라고 적는다. (4)는 그 두 경우에 모든 안쪽 해가 수렴한다는 것을 해를 따라 줄지 않는 함수로 보인다. 그 증명에 쓰는 w_i = k_{i+1}x_i 는 출처가 좌표를 바꿀 때 쓰는 양과 같다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

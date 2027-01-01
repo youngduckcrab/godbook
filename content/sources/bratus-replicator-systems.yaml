@@ -7,4 +7,4 @@ url: https://arxiv.org/abs/2604.05720
 arxiv: "2604.05720"
 access: open
 license: "CC BY 4.0 (arXiv 초록 쪽의 표시)"
-note: "PDF 103쪽. 쪽 번호는 인쇄된 번호이며 PDF 쪽 = 인쇄 쪽 + 1 이다. Theorem 1.3.2 의 증명은 개요뿐이고 본문이 다른 책을 가리킨다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 5bfe6971b92f39fa1620487eac5daaba24aba28f348092fe4e304c9f89c95f2c."
+note: "PDF 103쪽. 쪽 번호는 인쇄된 번호이며 PDF 쪽 = 인쇄 쪽 + 1 이다. Theorem 1.3.2 의 증명은 개요뿐이고 본문이 다른 논문을 가리킨다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 5bfe6971b92f39fa1620487eac5daaba24aba28f348092fe4e304c9f89c95f2c."

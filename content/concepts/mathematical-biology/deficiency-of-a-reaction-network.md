@@ -11,9 +11,9 @@ summary: "복합체의 개수에서 연결류의 개수와 반응 공간의 차�
 requires: [chemical-reaction-network, set, subset, function, finite-set, number-of-elements-is-unique, graph, walk-and-path-in-a-graph, components-of-a-graph, partition, function-space-on-a-finite-set, sum-over-a-finite-set-in-an-abelian-group, sum-over-a-finite-set, linear-map, linear-combination-and-span, kernel-and-range, subspace, dimension, dimension-of-subspace, rank-nullity-theorem, inner-product-space, standard-inner-product, riesz-representation-theorem, real-number-arithmetic, order-properties-of-reals]
 sources:
   - ref: baez-biamonte-stochastic-mechanics
-    loc: "20.2절 Y와 ∂ (p.203), Definition 50, 51 (p.204), 20.3절 Theorem 52 (p.205, 증명 pp.205–206), Lemma 53 (p.206), 20.6절 Problem 35, 36 의 답 (p.211), 23.2절 Lemma 61 (pp.236–237)"
+    loc: "1.1절의 토끼와 늑대의 반응망 (pp.10, 14), 18.4절 결손의 설명 (p.184), 20.2절 Y와 ∂ (p.203), Definition 50, 51 (p.204), 20.3절 Theorem 52 (p.205, 증명 pp.205–206), Lemma 53 (p.206), 20.6절 Problem 35, 36 의 답 (p.211), 23.2절 Lemma 61 (pp.236–237)"
     checked: original
-    note: "Definition 51 은 결손을 ∂의 상과 Y의 핵의 교집합의 차원으로 정하고, Theorem 52 가 그것이 복합체의 수에서 성분의 수와 반응 공간의 차원을 뺀 수임을 계수–퇴화차수로 보인다. 이 항목은 뒤의 수를 정의로 삼고 (2)에서 앞의 것과 같음을 보인다. Lemma 53 은 변을 하나씩 더하는 귀납으로 차원을 세고, 이 항목의 (1)은 연결류마다 합을 대응시키는 사상의 핵으로 센다. (4)는 Lemma 61 을 두 공간의 합 대신 함수의 값으로 적은 것이며, 직교 여공간 대신 리스 표현 정리로 증명했다. 반례 '종이 하나인 반응망'은 Problem 35 의 답의 반응망(결손 1)과 같은 종류이다."
+    note: "Definition 51 은 결손을 ∂의 상과 Y의 핵의 교집합의 차원으로 정하고, Theorem 52 가 그것이 복합체의 수에서 성분의 수와 반응 공간의 차원을 뺀 수임을 계수–퇴화차수로 보인다. 18.4절은 결손을 뒤의 수로 설명한다. 이 항목도 뒤의 수를 정의로 삼고 (2)에서 앞의 것과 같음을 보인다. Lemma 53 은 변을 하나씩 더하는 귀납으로 차원을 세고, 이 항목의 (1)은 연결류마다 합을 대응시키는 사상의 핵으로 센다. (4)는 Lemma 61 을 두 공간의 합 대신 함수의 값으로 적은 것이며, 직교 여공간 대신 리스 표현 정리로 증명했다. 반례 '종이 하나인 반응망'은 Problem 35 의 답의 반응망(결손 1)과 같은 종류이며, 출처도 같은 종의 배수를 더해 가면 결손이 계속 커진다고 말한다. 예시 '포식자와 먹이의 반응망'은 1.1절의 반응망과 같은 대상이다."
   - ref: yu-craciun-reaction-systems
     loc: "2.2절 Definition 2.7, Example 2.9, 2.10 (p.7)"
     checked: original

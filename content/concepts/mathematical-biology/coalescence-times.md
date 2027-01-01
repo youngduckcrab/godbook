@@ -13,7 +13,7 @@ sources:
   - ref: coop-population-genetics
     loc: "계통 i 개의 첫 병합까지의 시간과 그 연속시간 꼴 (Chapters/genetic_drift.tex:740–770), 공통 조상까지의 평균 시간 (같은 파일:811–834), 가지 길이의 합의 평균 (같은 파일:839–860)"
     checked: original
-    note: "출처는 유전자 2N 개의 집단에서 세대를 단위로 재어 평균 4N(1 − 1/n) 과 4N 을 곱한 1/i 의 합을 적는다. 이 항목의 시간은 집단의 크기로 나눈 것이므로 출처의 값을 2N 으로 나누면 (2)와 (3)의 평균이다."
+    note: "출처는 유전자 2N 개의 집단에서 세대를 단위로 재어 평균 4N(1 − 1/n) 과 1/i 의 합에 4N 을 곱한 값을 적는다. 이 항목의 시간은 집단의 크기로 나눈 것이므로 출처의 값을 2N 으로 나누면 (2)와 (3)의 평균이다. 반례 '표본을 두 배로 해도 시간이 두 배가 되지 않는 예'는 829–834줄과 857–859줄의 설명과 같은 발상이다. 출처는 표본이 커지면 공통 조상까지의 평균 시간이 4N 으로 다가가고, 가지 길이의 합의 평균은 아주 천천히 는다고 말한다."
   - ref: holsinger-population-genetics
     loc: "Mathematics of the coalescent: multiple alleles 절의 평균 시간 (coalescent.tex:225–254), A continuous time version of the coalescent 절 (같은 파일:273–306)"
     checked: original

@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "pp.32–33 은 조각 둘마다 비율 1 로 합쳐지는 연속시간 과정으로 n-병합 과정을 정한다. 이 항목은 합쳐지는 순간마다의 분할만 보고, 병합 경로 전체의 집합 위의 균등 확률공간으로 정한다. (2)의 (i)이 조각 둘이 고르게 골라진다는 말이다. p.40 의 식 (27)이 (3)의 식이다. 출처는 뿌리를 정한 조각들로 이루어진 분할의 수를 세어 증명하고, p.41 에서 귀납법으로도 증명할 수 있으며 Kingman 이 그 방법을 택했다고 말한다. 이 항목은 조각의 수에 대한 귀납법을 쓴다."
   - ref: coop-population-genetics
-    loc: "Simulating a coalescent genealogy 의 절차 (Chapters/genetic_drift.tex:783–800)"
+    loc: "Simulating a coalescent genealogy 의 절차 (Chapters/genetic_drift.tex:783–797)"
     checked: original
     note: "계통 i 개 가운데 둘을 고르게 골라 합치고 i 를 하나 줄이는 일을 하나가 남을 때까지 되풀이하는 절차를 적는다. 합치는 시각은 따로 뽑는다. 이 항목은 그 절차에서 시각을 뺀 것이다."
 status: reviewed

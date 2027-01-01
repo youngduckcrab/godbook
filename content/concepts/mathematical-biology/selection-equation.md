@@ -17,9 +17,9 @@ sources:
   - ref: holsinger-population-genetics
     loc: "Genotype and allele frequencies 절 (selection.tex:252–330), Selection acts on relative viability 절 (selection.tex:332–389), Marginal fitnesses 절 (selection.tex:391–425)"
     checked: original
-    note: "출처는 대립유전자가 둘일 때 생존 확률에서 p' 의 식을 끌어낸다."
+    note: "출처는 대립유전자가 둘일 때 생존 확률에서 p' 의 식을 끌어낸다. 적합도에 같은 양수를 곱해도 식이 같다는 것은 332–389줄, 주변 적합도로 적은 식은 391–425줄에 있다."
   - ref: coop-population-genetics
-    loc: "Haploid selection model 절 (One_locus_selection.tex:33–134), Diploid model 절 (One_locus_selection.tex:173–281)"
+    loc: "Haploid selection model 절 (One_locus_selection.tex:33–134), Diploid model 절 (One_locus_selection.tex:173–281), 주변 적합도 (같은 파일:339–365)"
     checked: original
     note: "반수체의 식과 그 해가 앞 절에, 살아남은 개체를 세어 p_{t+1} 의 식을 얻는 계산이 뒤 절에 있다. 두 절 모두 대립유전자가 둘이다."
 status: reviewed

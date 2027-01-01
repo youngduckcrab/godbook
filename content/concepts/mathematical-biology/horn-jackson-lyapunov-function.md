@@ -13,11 +13,15 @@ sources:
   - ref: yu-craciun-reaction-systems
     loc: "2.1절 Theorem 2.3 과 식 (8), Remark 2.4 (p.6), 4절 Global Attractor Conjecture (pp.11–12)"
     checked: original
-    note: "Theorem 2.3 의 평형점이 모두 복합체 균형이라는 것, 식 (8)이 랴푸노프 함수라는 것, 적합류 안에서 점근 안정이라는 것이 (2)와 (4)에 들어 있다. 식 (8)은 이 항목의 V 에서 상수 c₁ + ⋯ + c_m 을 뺀 것이다. 출처는 증명 없이 적고, 2절의 부등식은 이 사이트에서 직접 썼다. 모든 양의 해가 끌려가는지의 역사는 Remark 2.4 와 4절에 있다."
+    note: "Theorem 2.3 의 평형점이 모두 복합체 균형이라는 것, 식 (8)이 랴푸노프 함수라는 것, 적합류 안에서 점근 안정이라는 것이 (2)와 (4)에 들어 있다. 식 (8)은 이 항목의 V 에서 상수 c₁ + ⋯ + c_m 을 뺀 것이다. 출처는 증명 없이 적는다. 모든 양의 해가 끌려가는지의 역사는 Remark 2.4 와 4절에 있다. Remark 2.4 는 랴푸노프 함수가 있다는 것만으로는 전역 수렴이 나오지 않는다고 말하며, 예시 '$V$가 준다는 것만으로는 전역 수렴이 나오지 않는다'가 그것과 같은 발상이다."
   - ref: baez-biamonte-stochastic-mechanics
-    loc: "18.4절 Theorem 45, Conjecture 46 (pp.185–186)"
+    loc: "18.4절의 머리말 (p.183), Theorem 45, Conjecture 46 (pp.185–186)"
     checked: original
-    note: "Theorem 45 의 뒤 문장이 약가역이고 반응망의 결손이 0인 경우의 (4)이다. Conjecture 46 은 이 항목이 주장하지 않는 전역 수렴이다."
+    note: "Theorem 45 의 뒤 문장이 약가역이고 반응망의 결손이 0인 경우의 (4)이다. 그 글에는 결손의 조건이 나오지 않고, 그 절의 머리말(p.183)이 그 조건을 말한다. Conjecture 46 은 이 항목이 주장하지 않는 전역 수렴이다."
+  - ref: baez-pollard-relative-entropy
+    loc: "5절 Reaction Networks, 식 (21), (22) (p.16), 식 (23)과 그 계산 (p.17)"
+    checked: original
+    note: "식 (21)의 I(P, Q) 가 이 항목의 V 이고(P 가 x, Q 가 c), 식 (22)가 복합체 균형의 조건이다. 출처는 I 가 0 이상이고 P = Q 일 때만 0 이라는 것과, 해를 따라 커지지 않는다는 식 (23)을 Feinberg 의 증명으로 보인다. (2)의 부등식의 증명은 그것과 같다. 반응마다 (ln x − ln y)y ≤ x − y 를 쓰고 복합체마다 묶어 더한다. (2)는 여기에 등호가 성립하는 점을 더한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

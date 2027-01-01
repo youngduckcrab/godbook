@@ -13,11 +13,15 @@ sources:
   - ref: burger-migration-selection
     loc: "2.1절 The Hardy–Weinberg Law, pp.7–8, 식 (2.1), (2.2)"
     checked: original
-    note: "출처도 순서 있는 유전자형의 빈도 P_ij 를 쓰고, 이형접합 A_iA_j 의 빈도는 P_ij + P_ji = 2P_ij 라고 적는다. 대립유전자 빈도의 식과 P_ij' = p_ip_j 가 (2.1), (2.2)이다. 이 항목의 x_{i,j} 가 그 P_ij 이다."
+    note: "출처도 순서 있는 유전자형의 빈도 P_ij 를 쓰고, 이형접합 A_iA_j 의 빈도는 P_ij + P_ji = 2P_ij 라고 적는다. 대립유전자 빈도의 식과 P_ij' = p_ip_j 는 p.8 에 번호 없이 적혀 있다. (2.1)은 대립유전자 빈도가 변하지 않는다는 식 p_i' = p_i 이고, (2.2)는 하디–바인베르크 평형을 정하는 식 P_ij = p_ip_j 이다. 이 항목의 x_{i,j} 가 그 P_ij 이다."
   - ref: holsinger-population-genetics
-    loc: "Derivation of the Hardy-Weinberg principle 절 (hardy-weinberg.tex:81–214), The Hardy-Weinberg principle 절 (hardy-weinberg.tex:216–226)"
+    loc: "Derivation of the Hardy-Weinberg principle 절 (hardy-weinberg.tex:81–214), The Hardy-Weinberg principle 절 (hardy-weinberg.tex:216–226), Self-fertilization 절 (inbreeding.tex:86–198)"
     checked: original
-    note: "출처는 대립유전자가 둘일 때 교배표로 새 유전자형의 빈도를 계산한다. 출처의 x_12 는 순서를 가리지 않은 이형접합의 빈도라서 이 항목의 2x_{1,2} 이고, p = x_11 + x_12/2 는 이 항목의 p_1 = x_{1,1} + x_{1,2} 와 같다. 이 항목의 (1)은 대립유전자가 몇 가지이든 같은 계산을 확률공간으로 적은 것이다. 출처가 번호를 붙여 적은 여덟 가지 가정 가운데 몇 가지를 직관에서 말한다."
+    note: "출처는 대립유전자가 둘일 때 교배표로 새 유전자형의 빈도를 계산한다. 출처의 x_12 는 순서를 가리지 않은 이형접합의 빈도라서 이 항목의 2x_{1,2} 이고, p = x_11 + x_12/2 는 이 항목의 p_1 = x_{1,1} + x_{1,2} 와 같다. 이 항목의 (1)은 대립유전자가 몇 가지이든 같은 계산을 확률공간으로 적은 것이다. 출처가 번호를 붙여 적은 여덟 가지 가정 가운데 몇 가지를 직관에서 말한다. 반례 '부모를 끼리끼리 고르면 비율이 바로 잡히지 않는다'는 자가수정만 하는 집단에서 이형접합의 비율이 세대마다 절반이 되고 대립유전자 빈도는 그대로라는 출처의 계산(inbreeding.tex:146–166)과 같은 계산이다."
+  - ref: coop-population-genetics
+    loc: "Hardy–Weinberg proportions 소절 (Chapters/chapter-01.tex:207–242)"
+    checked: original
+    note: "대립유전자가 둘일 때 배우자 둘을 독립으로 뽑는 것으로 세 유전자형의 빈도 p^2, 2pq, q^2 을 얻는다. (1)의 모형은 부모를 고르고 그 부모의 대립유전자를 고르는 데까지 나누어 적은 것이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

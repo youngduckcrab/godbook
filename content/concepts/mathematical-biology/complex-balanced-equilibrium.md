@@ -11,9 +11,9 @@ summary: "모든 종의 양이 양수이고 복합체마다 들어오는 흐름�
 requires: [chemical-reaction-network, deficiency-of-a-reaction-network, kernel-of-a-weakly-reversible-network, set, function, function-space-on-a-finite-set, sum-over-a-finite-set-in-an-abelian-group, sum-over-a-finite-set, linear-map, kernel-and-range, standard-inner-product, orthogonal-complement, natural-logarithm, laws-of-logarithm, exponential-function, laws-of-exponential-function, components-of-a-graph, walk-and-path-in-a-graph, equilibrium-and-stability, order-properties-of-reals, real-number-arithmetic]
 sources:
   - ref: yu-craciun-reaction-systems
-    loc: "2.1절 Definition 2.1, 식 (7)과 그 뒤의 문장 (p.5), Theorem 2.3 (p.6), 2.2절 Theorem 2.8 (p.7), Remark 2.11 (p.7)"
+    loc: "2.1절 Definition 2.1, 식 (7)과 그 뒤의 문장 (p.5), Theorem 2.3 (p.6), 2.2절 Theorem 2.8, Example 2.10, Remark 2.11 (p.7)"
     checked: original
-    note: "복합체 균형의 정의는 식 (7)이다. 출처는 약가역이 아니면 그런 점이 없다는 것, 모든 비율상수에서 그런 점이 있는 것이 약가역이고 결손이 0인 것과 같다는 것, 그 전체가 로그로 옮기면 S의 직교 여공간을 옮긴 것이라는 것을 증명 없이 적는다. 이 항목은 둘째 것의 한 방향을 (3)으로 진술한다. (5)의 뒤 문장은 Remark 2.11 이다."
+    note: "복합체 균형의 정의는 식 (7)이다. 출처는 약가역이 아니면 그런 점이 없다는 것, 모든 비율상수에서 그런 점이 있는 것이 약가역이고 결손이 0인 것과 같다는 것, 그 전체가 로그로 옮기면 S의 직교 여공간을 옮긴 것이라는 것을 증명 없이 적는다. 이 항목은 둘째 것의 한 방향을 (3)으로 진술한다. (5)의 뒤 문장은 Remark 2.11 이다. 반례 '약가역이지만 균형점이 없는 비율상수'는 Example 2.10 과 같은 발상이다. 그 예는 결손이 1 인 가역 반응망이 비율상수에 따라 복합체 균형을 갖기도 하고, 불안정한 평형점과 극한 순환을 갖기도 한다고 말한다."
   - ref: baez-biamonte-stochastic-mechanics
     loc: "23.1절 방정식의 분해 (p.235), 23.2절 Theorem 60 (p.236), Lemma 61–64 (pp.236–239)"
     checked: original

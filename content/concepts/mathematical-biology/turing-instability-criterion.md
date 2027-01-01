@@ -11,9 +11,9 @@ summary: "특성다항식의 근의 실수부가 모두 음수인 2차 행렬에
 requires: [matrix, trace, determinant, eigenvalue-and-eigenvector, characteristic-polynomial, complex-number, complex-field, complex-roots-of-characteristic-polynomial, stability-of-planar-linear-systems, real-number-arithmetic, order-properties-of-reals, square-root-exists, interval]
 sources:
   - ref: krause-et-al-turing-systems
-    loc: "2절 식 (2.1)–(2.5)와 그 뒤의 조건 (pp.3–4)"
+    loc: "2절 (a) 식 (2.1)–(2.5)와 그 뒤의 조건 (pp.3–4), 2절 (b) 식 (2.6), (2.7)과 그 뒤의 문장 (p.6)"
     checked: original
-    note: "출처는 m개의 물질에서 같은 행렬을 만들고, 두 물질일 때 두 확산계수가 달라야 한다는 것과 부호에 관한 조건을 적으며 유도는 다른 책을 가리킨다. 이 항목은 두 물질만 다루고, 판정식과 등호의 경우, (4)의 경계값을 직접 계산했다."
+    note: "식 (2.5)의 λ 가 이 항목의 행렬 J − ρD 의 근이다. 출처는 두 물질일 때 두 확산계수가 달라야 한다는 것과 부호에 관한 조건을 적으며((3)에 해당한다), 넓은 영역에서는 불안정성이 생기는 매개변수의 범위가 부등식 네 개로 정해진다고 말하고 유도는 다른 책을 가리킨다. 물질이 m개인 경우는 p.6 에서 다룬다. 이 항목은 두 물질만 다루고, 판정식과 등호의 경우, (4)의 경계값을 직접 계산한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

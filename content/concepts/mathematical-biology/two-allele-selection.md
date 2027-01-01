@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 이형접합의 적합도가 사이에 있는 경우, 가장 작은 경우, 가장 큰 경우를 차례로 다루고, 뒤의 두 경우에 p̂ = s_2/(s_1 + s_2) 를 적는다(w_11 = 1 + s_1, w_22 = 1 + s_2 또는 1 − s_1, 1 − s_2, w_12 = 1). 이 항목의 p̂ 에 그 값을 넣으면 같은 식이 된다. 출처는 어디로 가는지를 평균 적합도의 그래프로 설명하고, 이 항목은 일차원 사상의 단조성으로 증명한다."
   - ref: coop-population-genetics
-    loc: "Heterozygote advantage 문단 (One_locus_selection.tex:655–694), Underdominance 문단 (One_locus_selection.tex:815–832)"
+    loc: "변화량의 식 (One_locus_selection.tex:335–376), Diploid directional selection 소절 (같은 파일:433–501), Heterozygote advantage 소절 (같은 파일:655–694), Underdominance 문단 (같은 파일:815–832)"
     checked: original
-    note: "두 문단에서 p_e = s_2/(s_1 + s_2) 를 구하고 안정한지를 말로 설명한다."
+    note: "Heterozygote advantage 소절에서 평형 빈도 p_e = s_2/(s_1 + s_2) 를 구하고, Underdominance 문단에서는 세 평형점의 안정성을 말로 설명한다. 433–480줄은 적합도를 1, 1 − sh, 1 − s 로 놓은 방향성 선택이며 (3)에 해당한다. 예시 '한쪽이 다른 쪽을 완전히 가리는 경우'는 h = 0, s = 1/2 인 경우이고, 499–501줄의 질문은 h = 0 일 때 A_1 이 정착에 다가가는 것이 더 느린 까닭을 묻는다."
   - ref: burger-migration-selection
     loc: "2.3절 Two alleles and the role of dominance, 식 (2.15), p.12, 식 (2.16)–(2.18)과 Figure 2.1, p.13"
     checked: original

@@ -6,4 +6,4 @@ year: 2023
 url: https://github.com/cooplab/popgen-notes
 access: open
 license: "CC BY 3.0 (저장소 README 의 표시)"
-note: "LaTeX 원본을 읽었다. 쪽 번호 대신 위치를 파일 이름:줄 로 적는다. 문장을 옮기지 않고 위치만 인용한다. sha256: Chapters/One_locus_selection.tex 9a1723c99948d77f8530c362e68f9d3675b49e914497b9f3f118789aa698c750, Chapters/Interaction_selection_mut_mig.tex 02aab0cbcae9c70bd937aaec12de2a656c349aefbdbcb992e66043d000261f80, Chapters/genetic_drift.tex 2bee4b49c825dec554703fd11d416f9bd9ffca765d1127478bddf24c44067c0b."
+note: "LaTeX 원본을 읽었다. 쪽 번호 대신 위치를 파일 이름:줄 로 적는다. 문장을 옮기지 않고 위치만 인용한다. sha256: Chapters/One_locus_selection.tex 9a1723c99948d77f8530c362e68f9d3675b49e914497b9f3f118789aa698c750, Chapters/Interaction_selection_mut_mig.tex 02aab0cbcae9c70bd937aaec12de2a656c349aefbdbcb992e66043d000261f80, Chapters/genetic_drift.tex 2bee4b49c825dec554703fd11d416f9bd9ffca765d1127478bddf24c44067c0b, Chapters/chapter-01.tex 09c6d56020fd4dd9c456c269b2cbdbd9b7ce8a0ab57af44b1da4b3eac5f446ac."

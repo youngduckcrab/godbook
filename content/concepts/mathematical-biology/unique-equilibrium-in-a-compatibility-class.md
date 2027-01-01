@@ -11,13 +11,13 @@ summary: "복합체 균형인 점이 하나라도 있으면, 양의 부분이 �
 requires: [chemical-reaction-network, deficiency-of-a-reaction-network, kernel-of-a-weakly-reversible-network, complex-balanced-equilibrium, set, subset, subspace, standard-inner-product, orthogonal-complement, exponential-function, laws-of-exponential-function, natural-logarithm, square-root-exists, order-properties-of-reals, absolute-value, derivative, derivative-rules, interior-extremum, continuity-of-maps-into-rn, closed-set-and-limits, compact-space, heine-borel-in-rn, equilibrium-and-stability]
 sources:
   - ref: yu-craciun-reaction-systems
-    loc: "2.1절 Theorem 2.3 (p.6), 2.2절 Theorem 2.8 (p.7)"
+    loc: "2.1절 Theorem 2.3 (p.6), 2.2절 Theorem 2.8, Example 2.9 (p.7)"
     checked: original
     note: "(2)는 Theorem 2.3 의 하나뿐이라는 부분이고 (3)은 Theorem 2.8 의 평형점에 관한 부분이다. 출처는 둘 다 증명 없이 적는다. 이 항목은 양의 부분이 공집합일 수 있다는 것을 진술에 밝혔다."
   - ref: baez-biamonte-stochastic-mechanics
-    loc: "18.4절 Theorem 45 (p.185)"
+    loc: "18.4절의 머리말 (p.183), Theorem 45 (p.185)"
     checked: original
-    note: "(3)의 평형점이 하나뿐이라는 부분을 적합류의 말로 적은 진술이다. (1)의 (i)의 어림과 (ii)의 증명은 이 사이트에서 직접 썼다."
+    note: "(3)의 평형점이 하나뿐이라는 부분을 적합류의 말로 적은 진술이다. Theorem 45 의 글에는 결손이 0 이라는 조건이 나오지 않지만, p.183 은 이 정리를 약가역이고 결손이 0 인 반응망의 것으로 소개한다. 이 항목은 (1)을 지수함수와 일차식의 차의 최솟값으로 직접 증명하고, 그것으로 (2)와 (3)을 얻는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

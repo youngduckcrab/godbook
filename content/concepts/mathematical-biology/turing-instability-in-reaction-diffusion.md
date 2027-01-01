@@ -11,9 +11,9 @@ summary: "반응만 있을 때 점근 안정인 평형점에 확산을 더한다
 requires: [turing-instability-criterion, chemical-reaction-network, deficiency-of-a-reaction-network, kernel-of-a-weakly-reversible-network, set, function, matrix, matrix-vector-product, matrix-in-bases, standard-inner-product, orthonormal-basis, eigenvalue-and-eigenvector, eigenvalue-iff-root, characteristic-polynomial, block-triangular-determinant, spectral-theorem, symmetric-weight-operators, ordered-eigenvalues, complex-number, complex-polynomial-function, growth-of-complex-polynomial, complex-roots-of-characteristic-polynomial, archimedean-property, square-root-exists, order-properties-of-reals, exponential-function, cosine-and-sine, definition-of-pi, derivatives-of-cosine-and-sine, derivative, derivative-rules, partial-derivative, partial-differential-equation, heat-equation-on-an-interval, separated-solutions-of-the-heat-equation, open-set-in-metric-space, continuity-of-maps-into-rn, continuously-differentiable-map, rules-for-k-times-continuously-differentiable-maps, continuously-differentiable-maps-are-locally-lipschitz, total-derivative, jacobian-matrix, properties-of-matrix-exponential, constant-coefficient-linear-system, eigenvalue-method, stability-of-linear-systems, equilibrium-and-stability, linearization-at-an-equilibrium, instability-by-linearization, asymptotic-stability-by-linearization]
 sources:
   - ref: krause-et-al-turing-systems
-    loc: "2절 식 (2.1)–(2.5) (pp.3–4), 식 (2.6)–(2.7)과 선형 이론의 한계에 관한 논의 (pp.5–6), 3절 (b) 식 (3.1) (pp.7–8)"
+    loc: "2절 (a) 식 (2.1)–(2.5) (pp.3–4)와 선형 이론의 한계에 관한 논의 (p.5), 2절 (b) 식 (2.6)–(2.7) (p.6), 3절 (b) 식 (3.1) (pp.7–8), Figure 1 의 설명 (p.8)"
     checked: original
-    note: "(1)은 출처의 계산을 한 차원 구간의 코사인 꼴 해로 적은 것이고, (2)는 식 (3.1)의 그래프 위의 방정식에서 물질이 둘인 경우이다. 출처는 고유벡터로 나누면 같은 관계식을 얻는다고 적는다. 길이 ℓ의 조건 (1)의 (v)와 (2)의 증명, 비선형 상미분방정식의 안정성에 관한 결론은 이 사이트에서 직접 썼다."
+    note: "(1)은 출처의 계산을 한 차원 구간의 코사인 꼴 해로 적은 것이고, (2)는 식 (3.1)의 그래프 위의 방정식에서 물질이 둘인 경우이다. 출처는 고유벡터로 나누면 같은 관계식을 얻는다고 적는다. 이 항목은 길이 ℓ의 조건 (1)의 (v)와 (2)를 직접 증명한다. 예시 '반응망에서 나온 예'의 반응식은 Figure 1 의 설명에 적힌 슈나켄베르크 방정식과 같은 꼴이고 상수는 다르다. 예시 '두 칸'은 p.7 이 말하는, 튜링이 다룬 고리 모양으로 이어진 칸들의 방정식과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01
