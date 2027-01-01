@@ -2,7 +2,7 @@
   --bg: #fbfaf7; --surface: #ffffff; --ink: #1d1f24; --muted: #646a76; --line: #e3e0d8;
   --accent: #2f5aa8; --accent-soft: #e9eff9; --ok: #2c7a4b; --ok-soft: #e6f3ea;
   --warn: #9a6a00; --warn-soft: #fbf1d9; --bad: #a33b3b; --bad-soft: #f8e6e6;
-  --state: #f3f0e7; --radius: 10px;
+  --state: #f3f0e7; --fig-1: #2f5aa8; --fig-2: #c8621b; --fig-3: #2c8a57; --radius: 10px;
   --font: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
@@ -10,6 +10,7 @@
     --bg: #15171b; --surface: #1c1f25; --ink: #e6e7ea; --muted: #9aa0ac; --line: #2c3038;
     --accent: #8fb2f0; --accent-soft: #212b3d; --ok: #7fc79a; --ok-soft: #1c2c23;
     --warn: #e0b85a; --warn-soft: #2e2716; --bad: #e59090; --bad-soft: #321d1d; --state: #20242b;
+    --fig-1: #5f8fe0; --fig-2: #d97a35; --fig-3: #3fa06c;
   }
 }
 * { box-sizing: border-box; }
@@ -94,6 +95,27 @@ a.wikilink.missing { color: var(--bad); text-decoration: underline dotted; }
 .filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
 .filters select, .filters input { font: inherit; font-size: .92rem; padding: 5px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
 .filters input { flex: 1 1 180px; }
+
+/* 그림 (src/figures, docs/figures.md). 너비 360 단위로 그리므로 휴대폰에서 거의 1:1 이다. */
+.fig { margin: 1.3em 0; padding: 10px 0 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.fig > svg { display: block; width: 100%; max-width: 480px; height: auto; margin: 0 auto; }
+.fig figcaption { padding: 8px 18px 0; color: var(--muted); font-size: .9rem; line-height: 1.6; max-width: 640px; margin: 0 auto; }
+.fig > svg path, .fig > svg circle, .fig > svg rect { fill: none; stroke-width: 1.6; stroke-linejoin: round; }
+.fig > svg text { font: 12.5px var(--font); fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+.fig > svg text.m { font: italic 15px KaTeX_Math, KaTeX_Main, "Times New Roman", serif; }
+.fig > svg text .sub { font-size: 11px; } .fig > svg text .up { font-family: KaTeX_Main, "Times New Roman", serif; font-style: normal; }
+.fig > svg .s0 { stroke: var(--ink); } .fig > svg .s1 { stroke: var(--fig-1); } .fig > svg .s2 { stroke: var(--fig-2); } .fig > svg .s3 { stroke: var(--fig-3); } .fig > svg .sm { stroke: var(--muted); stroke-width: 1; }
+.fig > svg .f0 { fill: var(--ink); fill-opacity: .12; } .fig > svg .f1 { fill: var(--fig-1); fill-opacity: .16; } .fig > svg .f2 { fill: var(--fig-2); fill-opacity: .22; } .fig > svg .f3 { fill: var(--fig-3); fill-opacity: .18; }
+.fig > svg .p0 { fill: var(--ink); } .fig > svg .p1 { fill: var(--fig-1); } .fig > svg .p2 { fill: var(--fig-2); } .fig > svg .p3 { fill: var(--fig-3); } .fig > svg .hole { fill: var(--surface); }
+.fig > svg .dot { stroke: var(--surface); stroke-width: 1.5; } .fig > svg .hole.s1 { stroke: var(--fig-1); }
+.fig > svg .thin { stroke-width: 1; } .fig > svg .thick { stroke-width: 2.6; } .fig > svg .hair { stroke-width: .6; } .fig > svg .dash { stroke-dasharray: 4 3; }
+.fig > svg .halo { stroke: var(--surface); stroke-width: 9; } /* 아래로 지나는 가닥을 끊어 보이게 한다 */
+.fig > svg .glide { stroke-dasharray: 9 3 2 3; } .fig > svg .strand { stroke-width: 4.5; } .fig > svg .none { stroke: none; } .fig > svg .pixels { stroke-width: 1.15; }
+.fig > svg text.num { fill: var(--surface); stroke: none; font-weight: 700; font-size: 12px; }
+.fig-controls { padding: 6px 18px 0; max-width: 516px; margin: 0 auto; }
+.fig-controls label { display: flex; align-items: center; gap: 10px; font-size: .9rem; min-height: 36px; }
+.fig-controls input { flex: 1; min-width: 0; height: 32px; accent-color: var(--fig-1); }
+.fig-controls output { min-width: 3.2em; text-align: right; font-variant-numeric: tabular-nums; }
 
 /* 연습문제로 바로 가는 링크가 머리글 아래에 제목을 보이게 한다 */
 #exercises { scroll-margin-top: 96px; }

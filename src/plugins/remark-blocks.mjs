@@ -7,6 +7,7 @@
 //   :::example / :::counterexample / :::remark[제목]
 //   :::check[질문]          확인 질문, 본문은 접힌 답
 //   :::exercise[제목] / :::solution   연습문제와 접힌 풀이
+//   :::figure{name="…" alt="…"}       그림과 캡션 (remark-figures.mjs 가 처리한다)
 import { visit } from 'unist-util-visit';
 
 const FOLDS = { idea: '핵심 아이디어', hint: '힌트', proof: '전체 증명', solution: '풀이' };
@@ -42,6 +43,7 @@ export function remarkBlocks() {
       if (node.type === 'heading') hint = 0;
       if (node.type !== 'containerDirective') return;
       const name = node.name;
+      if (name === 'figure') return; // remark-figures.mjs
       const label = takeLabel(node);
       node.data ??= {};
       if (name in FOLDS) {

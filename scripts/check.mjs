@@ -188,10 +188,18 @@ const hasFinal = (word) => {
 const AFTER_FINAL = ['으로', '은', '을', '과'];
 const AFTER_VOWEL = ['는', '를', '와', '가'];
 const UNDEFINED_SYMBOLS = ['\\iff', '\\Leftrightarrow', '\\mapsto', '\\subsetneq', '\\supsetneq', '\\implies', '\\sum'];
-const BLOCK_NAMES = new Set(['statement', 'english', 'idea', 'hint', 'proof', 'example', 'counterexample', 'remark', 'check', 'exercise', 'solution']);
+const BLOCK_NAMES = new Set(['statement', 'english', 'idea', 'hint', 'proof', 'example', 'counterexample', 'remark', 'check', 'exercise', 'solution', 'figure']);
 function lintBody(file, body, requires, self) {
   // src/plugins/remark-blocks.mjs 가 모르는 블록 이름(예: :::answer, :::hints)은 상자가 되지 않고, 안에 든 ::: 가 바깥 블록을 닫아 화면에 ":::" 가 남는다.
   for (const m of body.matchAll(/^:::([a-z]+)/gm)) if (!BLOCK_NAMES.has(m[1])) err(file, `알 수 없는 블록 :::${m[1]} (쓸 수 있는 것: ${[...BLOCK_NAMES].join(', ')})`);
+  // 그림(docs/figures.md): 그릴 모듈, alt, 캡션이 있어야 한다.
+  for (const m of body.matchAll(/^:::figure(.*)\n([\s\S]*?)\n:::\s*$/gm)) {
+    const at = m[1].match(/^\{name="([a-z0-9-]+)" alt="([^"$]+)"\}$/);
+    if (!at) err(file, `:::figure 는 {name="이름" alt="설명"} 꼴이어야 한다(alt 에는 $ 와 큰따옴표를 쓰지 않는다): ${m[1].slice(0, 60)}`);
+    else if (!fs.existsSync(path.join(ROOT, 'src/figures', `${at[1]}.mjs`))) err(file, `그림 src/figures/${at[1]}.mjs 가 없다`);
+    else if (!/[가-힣]/.test(at[2])) err(file, `그림 ${at[1]} 의 alt 가 한국어가 아니다`);
+    if (!/[가-힣]/.test(m[2])) err(file, ':::figure 에 캡션이 없다');
+  }
   // 번호 목록의 항목 안에 줄 수식($$)을 들여쓰지 않고 쓰면 목록이 거기서 끊겨 뒤 번호가 한 문단에 글자로 붙어 보인다.
   {
     const lines = body.split('\n');
