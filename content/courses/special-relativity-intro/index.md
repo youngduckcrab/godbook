@@ -5,15 +5,13 @@ summary: 시간과 공간을 합친 벡터공간에 시간 쪽의 부호만 반�
 level: undergrad
 order: 99
 track: 대수
-requires: [abstract-algebra, analysis-intro, differential-forms-and-stokes, differential-geometry-of-curves, differential-geometry-of-surfaces, group-theory-3, hyperbolic-geometry-intro, linear-algebra, linear-algebra-2, linear-algebra-3, matrix-groups-and-lie-algebras, modules-over-euclidean-domains, multivariable-analysis, multivariable-analysis-2, symmetry-of-plane-and-space, topology-2, topology-intro]
+requires: [ordinary-differential-equations, abstract-algebra, analysis-intro, complex-numbers, language-of-math, differential-forms-and-stokes, differential-geometry-of-curves, differential-geometry-of-surfaces, group-theory-3, hyperbolic-geometry-intro, linear-algebra, linear-algebra-2, linear-algebra-3, matrix-groups-and-lie-algebras, modules-over-euclidean-domains, multivariable-analysis, multivariable-analysis-2, symmetry-of-plane-and-space, topology-2, topology-intro, riemann-integral, series-and-power-series, set-theory-size-order-choice]
 status: in-progress
 planned_units:
-  - 관성 관찰자
   - SL(2, ℂ)와 천구
   - 세계선과 가속도
   - 입자와 충돌
   - 전자기장
-  - 인과 구조
 ---
 
 빛은 누가 재어도 같은 빠르기로 움직입니다. 이 한 문장을 받아들이면 움직이는 시계가 느리게 간다거나 움직이는 막대가 짧아진다는 말이 따라 나옵니다. 놀라운 말이지만 수학은 어렵지 않습니다. 시간과 공간을 묶은 벡터공간에 내적과 꼭 하나만 다른 형식을 주고, 내적공간에서 하던 일을 다시 하면 됩니다. 이 강의는 특수상대성이론을 그런 선형대수와 기하로 읽습니다.
