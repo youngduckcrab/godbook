@@ -72,6 +72,7 @@
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: **푸아송 괄호**(`poisson-bracket`)는 푸아송 방정식·푸아송 핵과 관계없다. **해밀턴–야코비 방정식**(`complete-integral-in-several-variables`)은 완전적분으로만 다루고 편미분방정식의 해의 이론은 없다.
 - 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: **베셀 함수의 푸아송 적분**(`poisson-integral-for-bessel-functions`)은 J_ν 의 적분 표시이고 원판의 푸아송 적분이 아니다. 원판의 고윳값 공간은 𝖵_λ(D)(`laplacian-eigenvalues-on-a-disc`)로 쓰고 정사각형의 것과 구별한다. 부호는 같이 −lap f = λf 이다.
 - 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **튜링 불안정성**(`turing-instability-in-reaction-diffusion`)은 선형화한 반응–확산 방정식의 코사인 꼴의 해와 칸으로 나눈 상미분방정식에서만 다룬다.
+- 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: 진공의 맥스웰 방정식의 해는 성분마다 공간 3차원의 파동방정식을 만족한다(`maxwell-equations` (4)). 거기의 lap 은 시각을 고정한 것이다.
 
 ## 증명되어 번호로 인용하는 것
 

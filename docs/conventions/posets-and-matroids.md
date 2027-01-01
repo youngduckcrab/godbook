@@ -105,6 +105,7 @@
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 정초 관계의 **높이**(`height-function-of-a-well-founded-relation`)는 0 부터 세는 서수이고 여기의 높이는 1 부터 세는 정수이다. 기수의 **쾨니그 정리**(`konig-theorem-on-cardinals`)는 매칭의 쾨니그의 정리와 다르다.
 - 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: 베타 **축약** 등은 항의 계산이고 매트로이드의 축약과 관계없다. 축약 **높이** h(M)(`strongly-normalizing-term`)은 가장 긴 열의 걸음 수로 0 부터이다.
 - 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: 𝒦_k(`coalescent-partition-chain`)는 조각이 k 개인 분할의 집합으로 Π_n 의 부분집합이다.
+- 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: 인과 순서 ⪯(`causal-order`)는 ℝ^{1+n} 의 부분순서이고 [x, y] 는 그 구간(닫힌 겹원뿔)이다. ≪ 는 시간 순서이고 ≺ 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 
