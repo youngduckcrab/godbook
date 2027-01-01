@@ -8,7 +8,6 @@ track: 해석
 requires: [analysis-intro, complex-numbers, topology-intro, topology-2, linear-algebra, linear-algebra-3, riemann-integral, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces, calculus-of-variations-intro, differential-topology-intro, hyperbolic-geometry-intro, simplicial-homology-2, ordinary-differential-equations, dynamical-systems-intro, control-theory-intro]
 status: in-progress
 planned_units:
-  - 측지선과 지수 사상
   - 완비성
   - 곡률
   - 부분다양체와 모형 공간
