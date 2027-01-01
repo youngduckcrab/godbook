@@ -14,6 +14,10 @@ sources:
     loc: "3.4.9 Real projective spaces, p.96"
     checked: original
     note: "출처는 구면을 대척 사상이 만드는 원소 둘인 군으로 나눈 몫으로 이 공간을 소개하고, 구면이 피복한다는 것에서 콤팩트와 기본군의 유한을 얻는다. 이 항목은 몫을 쓰지 않고 행렬의 공간 안에 다양체로 놓으며, 계량과 상수 1/2, 국소 역함수의 식, n = 1 인 경우를 직접 계산했다."
+  - ref: chua-riemannian-geometry
+    loc: "Synge's theorem 소소절의 예 (원고 1653–1655행)"
+    checked: original
+    note: "출처는 구면을 x와 −x를 같게 보아 나눈 2차원 사영공간이 콤팩트이고 단면곡률이 양수이지만 방향을 줄 수 없고 단일연결이 아니라는 것을 싱의 정리의 가정이 필요하다는 예로 들고, 차원이 홀수인 예로 3차원 사영공간을 든다. (4)는 그 곡률과 기본군을 모든 차원에서 증명한 것이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

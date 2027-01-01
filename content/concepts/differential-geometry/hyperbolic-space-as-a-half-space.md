@@ -11,13 +11,21 @@ requires: [isometry-of-riemannian-manifolds, hopf-rinow-theorem, riemannian-dist
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "2.1.8 The half-space model, p.53; 2.1.9 Geodesics in the conformal models, p.55; 2.1.10 Isometries of the conformal models, Proposition 2.1.27, p.56"
+    loc: "2.1.8 The half-space model, Proposition 2.1.22, p.53, Proposition 2.1.23, pp.54–55; 2.1.9 Geodesics in the conformal models, Proposition 2.1.24, p.55; 2.1.10 Isometries of the conformal models, Proposition 2.1.27, p.56"
     checked: original
     note: "출처는 상반공간을 원판 모형의 반전으로 얻고, 측지선이 세로 반직선과 바닥에 직교하는 반원이라는 것을 쌍곡면 모형의 부분공간에서 옮겨 온다. 이 항목은 상반공간의 계량에서 바로 출발해 세로 평면으로 (3)을 증명한다. (1)의 상수배와 반전의 계산은 출처의 Proposition 2.1.27 과 같다."
   - ref: martelli-geometric-topology
-    loc: "2.1.5 Lines, Proposition 2.1.12, pp.48–49, Corollary 2.1.13, Proposition 2.1.15, p.49; 2.4.1 Area and curvature, Corollary 2.4.2, p.68"
+    loc: "2.1.5 Lines, Proposition 2.1.12, pp.48–49, Corollary 2.1.13, Proposition 2.1.15, p.49; 2.4.1 Area and curvature, Corollary 2.4.2, pp.68–69"
     checked: original
     note: "출처는 쌍곡면 모형에서 측지선이 ℝ 전체에서 정의된다는 것으로 완비를 얻고, 거리의 쌍곡코사인을 로런츠 내적으로 적으며, 단면곡률 −1 을 원판의 넓이로 계산한다. 이 항목은 완비를 동차성에서 얻고, 거리를 측지선의 식에 두 시각을 넣어 계산하며, 곡률은 앞 단원의 계산을 인용한다."
+  - ref: bishop-riemannian-geometry
+    loc: "4.6 Induced semi-Riemannian metrics, Example 4.7, p.27; 4.7 Infinitesimal isometries–Killing fields 앞의 Remark 4.9, p.28"
+    checked: original
+    note: "출처는 쌍곡공간을 로런츠 내적을 준 공간의 이차초곡면의 한 조각으로 정하고, 등거리사상이 틀을 아무 틀로나 옮긴다는 것에서 음의 상수곡률이라고 말한다. 측지선이 원점을 지나는 평면과의 교선이라는 것은 교선을 고정하는 등거리사상으로 증명한다. 이 항목은 같은 공간을 상반공간으로 놓고 (3)과 (4)를 증명한다."
+  - ref: chua-riemannian-geometry
+    loc: "Completeness and the Hopf–Rinow theorem 소절의 예 (원고 1341–1347행)"
+    checked: original
+    note: "출처는 상반평면에 유클리드 계량을 주면 측지선이 끝없이 뻗지 못한다고 적는다. 반례 '같은 집합도 계량이 다르면 완비가 아닐 수 있습니다'는 이것을 모든 차원에서 적은 것이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

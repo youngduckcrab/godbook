@@ -11,15 +11,15 @@ requires: [smooth-manifold-in-rn, riemannian-metric, riemannian-metric-examples,
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "1.2.13 Totally geodesic submanifolds, p.23; 2.1.3 Subspaces, 2.1.4 Reflections, p.47–48; Proposition 12.4.1, p.383–384"
+    loc: "1.2.13 Totally geodesic submanifolds, p.23; 2.1.3 Subspaces, 2.1.4 Reflections, pp.47–48; 2.1.8 The half-space model, Proposition 2.1.22, p.53; Proposition 12.4.1, pp.383–384"
     checked: original
-    note: "출처는 (1)의 (나)로 정의하고, 접벡터마다 큰 다양체의 측지선이 잠시 머문다는 (다)와 같다는 것을 증명 없이 적는다. 이 항목은 제2 기본 형식이 0인 것으로 정의하고 셋이 같음을 증명한다. Proposition 12.4.1의 증명은 등거리인 반사가 고정하는 곡면이 전측지라는 것을 쓴다. (3)은 그 논법에 필요한 조건을 적어 증명한 것이다."
+    note: "출처는 (1)의 (나)로 정의하고, 접벡터마다 큰 다양체의 측지선이 잠시 머문다는 (다)와 같다는 것을 증명 없이 적는다. 이 항목은 제2 기본 형식이 0인 것으로 정의하고 셋이 같음을 증명한다. 2.1.3과 2.1.4는 구면과 쌍곡공간의 부분공간과 그것을 고정하는 반사를 다루며, (4)의 (ii)의 큰 구면과 사상이 여기에 든다. Proposition 2.1.22는 상반공간의 부분공간이 바닥에 직교하는 평면과 구면이라고 적고, (4)의 (iii)은 그 가운데 평면이다. Proposition 12.4.1의 증명은 등거리인 반사가 고정하는 곡면이 전측지라는 것을 쓴다. (3)은 그 논법에 필요한 조건을 적어 증명한 것이다."
   - ref: bishop-riemannian-geometry
     loc: "Remark 4.9 (Geodesics of quadric hypersurface), p.28"
     checked: original
     note: "출처는 이차초곡면과 원점을 지나는 평면의 교선을 고정하고 거기에 수직인 접벡터의 부호를 바꾸는 등거리사상이 있으므로 교선이 측지선이라고 증명한다. (3)은 이것을 높은 차원의 다양체로 옮긴 것이다."
   - ref: chua-riemannian-geometry
-    loc: "Definitions and basic properties 소절의 구면의 예 (원고 603–612행)"
+    loc: "Definitions and basic properties 소절의 구면의 예 (원고 603–611행)"
     checked: original
     note: "출처는 두 좌표를 고정하고 나머지의 부호를 바꾸는 등거리사상과 측지선의 유일성으로 구면의 측지선이 큰 원이라는 것을 보인다. (4)의 (ii)의 사상은 두 좌표 대신 부분공간을 고정한다."
 status: reviewed

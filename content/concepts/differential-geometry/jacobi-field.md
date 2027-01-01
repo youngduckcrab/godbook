@@ -11,13 +11,13 @@ requires: [riemannian-geodesic, covariant-derivative-along-a-map, riemann-curvat
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Jacobi fields 소절 (원고 810–950행, 984–1040행); Conjugate points 소소절의 명제 (원고 1742–1778행)"
+    loc: "Jacobi fields 소절 (원고 810–948행, 984–1040행); Conjugate points 소소절의 명제와 구면의 예 (원고 1742–1778행, 1785–1825행)"
     checked: original
-    note: "방정식과 (1), (2)의 주된 부분, (4), (5)가 있고, 증명도 평행한 정규직교 틀과 평행한 벡터장으로 만든 측지선의 족을 쓴다. 출처의 곡률은 이 사이트의 것과 부호가 반대여서 방정식의 둘째 항에서 야코비 장과 속도의 자리가 바뀌어 있지만 같은 방정식이다. 출처는 족의 편도함수를 벡터장으로 늘려 계산하고, 이 항목은 사상을 따른 공변미분으로 계산한다."
+    note: "방정식과 (1), (2)의 주된 부분, (4), (5)가 있고, 증명도 평행한 정규직교 틀과 평행한 벡터장으로 만든 측지선의 족을 쓴다. 출처의 곡률은 이 사이트의 것과 부호가 반대여서 방정식의 둘째 항에서 야코비 장과 속도의 자리가 바뀌어 있지만 같은 방정식이다. 출처는 족의 편도함수를 벡터장으로 늘려 계산하고, 이 항목은 사상을 따른 공변미분으로 계산한다. 예시 '구면의 경선'의 족과 야코비 장은 출처의 구면의 예와 같다."
   - ref: bishop-riemannian-geometry
-    loc: "5.3 Length and Energy, Definition 5.7, Proposition 5.8, p.33, Theorem 5.13, Example 5.17, p.34; 7.1 Second Variation, Lemma 7.5, p.47"
+    loc: "5.3 Length and Energy, Definition 5.7, Proposition 5.8, p.33, Theorem 5.13, Example 5.14, Example 5.17, p.34; 7.1 Second Variation, Lemma 7.5, p.47"
     checked: original
-    note: "출처는 야코비 장을 측지선들로 움직일 때의 변분장으로 정의하고 방정식을 정리로 둔다. 이 항목은 방정식으로 정의하고 두 뜻이 같다는 것을 (4)와 (5)로 둔다. (3)은 Lemma 7.5, (6)은 Example 5.17의 내용이다. 출처의 곡률도 이 사이트의 것과 부호가 반대이다."
+    note: "출처는 야코비 장을 측지선들로 움직일 때의 변분장으로 정의하고 방정식을 정리로 둔다. 이 항목은 방정식으로 정의하고 두 뜻이 같다는 것을 (4)와 (5)로 둔다. (3)은 Lemma 7.5, (6)은 Example 5.17의 내용이다. 예시 '평평한 공간'은 Example 5.14와 같다. 출처의 곡률도 이 사이트의 것과 부호가 반대이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

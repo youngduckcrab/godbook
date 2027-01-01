@@ -11,13 +11,17 @@ requires: [jacobi-field, riemannian-geodesic, sectional-curvature, smooth-manifo
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Conjugate points 소소절의 정의, 명제, 구면의 예 (원고 1733–1825행); Hadamard--Cartan theorem 소소절 (원고 2059–2085행)"
+    loc: "Conjugate points 소소절의 정의, 명제, 구면의 예 (원고 1733–1825행); Hadamard–Cartan theorem 소소절의 보조정리 (원고 2063–2080행)"
     checked: original
-    note: "정의와 (1)의 (ii)의 직교, (2)의 한 방향이 있다. (4)는 카르탕–아다마르 정리의 증명에서 야코비 장의 크기의 제곱이 볼록하다는 것으로 얻는다. 출처의 구면의 예는 북극의 켤레점을 (0, 1, 0)으로 적었지만 그 예의 야코비 장이 0이 되는 점은 (0, 0, −1)이다."
+    note: "정의와 (1)의 (ii)의 직교, (2)의 한 방향이 있다. (4)는 카르탕–아다마르 정리의 증명에 쓰는 보조정리이고, 출처는 야코비 장의 크기의 제곱이 볼록하다는 것으로 얻는다. 출처의 구면의 예는 북극의 켤레점을 (0, 1, 0)으로 적었지만 그 예의 야코비 장이 0이 되는 점은 (0, 0, −1)이다."
   - ref: bishop-riemannian-geometry
-    loc: "7. Conjugate Points, p.44; 7.1 Second Variation, Lemma 7.5, p.47"
+    loc: "7. Conjugate Points, p.44; 7.1 Second Variation, Lemma 7.5, p.47; 9.1 Hadamard manifolds, Theorem 9.1, pp.54–55"
     checked: original
-    note: "정의와 대칭, 지수 사상의 특이값과 같다는 설명이 p.44에 있다. 출처는 켤레점을 q ≠ p 인 점으로 말하고, 이 항목은 측지선이 같은 점을 다시 지날 수 있으므로 시각으로 말한다. (3)의 증명은 Lemma 7.5의 등식을 쓴다."
+    note: "정의와 대칭, 지수 사상의 특이값과 같다는 설명이 p.44에 있다. 출처는 켤레점을 q ≠ p 인 점으로 말하고, 이 항목은 측지선이 같은 점을 다시 지날 수 있으므로 시각으로 말한다. (3)의 증명은 Lemma 7.5의 등식을 쓴다. Theorem 9.1은 (4)의 첫 문장이고, 야코비 장의 크기의 제곱을 두 번 미분하여 증명한다."
+  - ref: mantegazza-oronzio-distance-functions
+    loc: "4. Applications, Proposition 4.4, pp.18–19"
+    checked: original
+    note: "(4)의 첫 문장과 같은 결론을 완비인 다양체에서 거리 구면의 모양 작용소의 가장 작은 고유값에 관한 미분부등식으로 증명한다. 가장 짧은 측지선이 아닌 경우는 다른 문헌에 맡긴다. 이 항목은 완비를 가정하지 않고 야코비 장으로 증명한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

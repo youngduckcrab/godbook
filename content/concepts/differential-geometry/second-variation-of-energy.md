@@ -11,13 +11,13 @@ requires: [first-variation-of-energy, covariant-derivative-along-a-map, riemann-
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Variations of arc length and energy 소절의 둘째 변분 공식 (원고 1563–1642행)"
+    loc: "Variations of arc length and energy 소절의 둘째 변분 공식 (원고 1563–1642행); Synge's theorem 소소절의 증명 (원고 1697–1723행); Bonnet–Myers diameter theorem 소소절의 증명 (원고 1970–1984행)"
     checked: original
-    note: "에너지와 길이의 둘째 변분 공식이 있다. 이 항목은 에너지의 것만 싣는다. 출처의 식은 네 자리 곡률로 적혀 있고 부호의 약속을 바꾸면 (2)의 식과 같다. 출처는 매끄러운 변분을 다루고, 이 항목은 조각마다 매끄러운 변분에서도 가운데 나누는 점의 항이 지워진다는 것을 보인다."
+    note: "에너지와 길이의 둘째 변분 공식이 있다. 이 항목은 에너지의 것만 싣는다. 출처의 식은 네 자리 곡률로 적혀 있고 부호의 약속을 바꾸면 (2)의 식과 같다. 출처는 매끄러운 변분을 다루고, 이 항목은 조각마다 매끄러운 변분에서도 가운데 나누는 점의 항이 지워진다는 것을 보인다. 싱의 정리의 증명은 닫힌 측지선을 따라 평행한 벡터장에서 끝의 항이 없는 식을 쓰며, (3)의 (iii)과 (6)이 이 경우이다. 보네–마이어스 정리의 증명에 나오는 sin(πt/L)와 평행한 벡터장의 곱은 예시 '구면의 호에서 부호가 바뀌는 길이'의 벡터장과 같은 꼴이다."
   - ref: bishop-riemannian-geometry
-    loc: "7.1 Second Variation, pp.45–47"
+    loc: "7.1 Second Variation, pp.45–47; Theorem 7.9, p.50; Theorem 9.3, p.55"
     checked: original
-    note: "끝점을 고정한 변분의 공식, 지표 형식, 야코비 장이 지표 형식을 0으로 만든다는 말이 있다. 출처의 에너지에는 1/2이 없어 앞에 2가 붙는다. 꺾인 점이 있는 변분장에 대해서는 출처가 그 점에서 변분장의 변분 방향 공변미분이 0이라는 조건을 두고, 그 점이 그리는 곡선이 측지선이면 충분하다고 적는다. (2)는 그 조건 없이 성립한다."
+    note: "끝점을 고정한 변분의 공식, 지표 형식, 야코비 장이 지표 형식을 0으로 만든다는 말이 있다. 출처의 에너지에는 1/2이 없어 앞에 2가 붙는다. 꺾인 점이 있는 변분장에 대해서는 출처가 그 점에서 변분장의 변분 방향 공변미분이 0이라는 조건을 두고, 그 점이 그리는 곡선이 측지선이면 충분하다고 적는다. (2)는 그 조건 없이 성립한다. Theorem 7.9의 증명은 닫힌 측지선을 따라 평행한 벡터장을, Theorem 9.3의 증명은 평행한 벡터장의 사인함수 배를 지표 형식에 넣으며, 둘 다 (6)의 경우이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

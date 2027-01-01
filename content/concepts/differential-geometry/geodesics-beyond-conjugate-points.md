@@ -11,13 +11,13 @@ requires: [conjugate-points-along-a-geodesic, second-variation-of-energy, covari
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Conjugate points 소소절의 마지막 정리 (원고 1846–1909행)"
+    loc: "Conjugate points 소소절의 마지막 정리와 그 앞의 설명 (원고 1826–1909행)"
     checked: original
-    note: "진술과 증명의 뼈대가 같다. 켤레 시각까지는 야코비 장이고 그 뒤는 0인 벡터장에 꺾인 점의 안쪽을 향하는 벡터장을 조금 더한다. 출처는 길이의 둘째 변분을 쓰고, 이 항목은 에너지의 둘째 변분을 쓴 뒤 길이와 에너지의 부등식으로 옮긴다. 가까운 곡선이라는 것을 거리로 잰 (2)의 꼴은 지수 변분의 식에서 얻는다."
+    note: "진술과 증명의 뼈대가 같다. 켤레 시각까지는 야코비 장이고 그 뒤는 0인 벡터장에 꺾인 점의 안쪽을 향하는 벡터장을 조금 더한다. 출처는 길이의 둘째 변분을 쓰고, 이 항목은 에너지의 둘째 변분을 쓴 뒤 길이와 에너지의 부등식으로 옮긴다. 가까운 곡선이라는 것을 거리로 잰 (2)의 꼴은 지수 변분의 식에서 얻는다. 정리 앞의 설명은 켤레점을 지난 구면의 측지선을 옆으로 조금 밀면 짧아진다고 적으며, 예시 '구면의 큰 원'과 같은 내용이다."
   - ref: bishop-riemannian-geometry
-    loc: "7. Conjugate Points, Theorem 7.3, p.46"
+    loc: "7. Conjugate Points, 7.1 Second Variation, Theorem 7.3, p.46, Theorem 7.4, pp.47–48"
     checked: original
-    note: "(3)의 첫 문장이 있다. 출처의 증명은 야코비 장으로 만든 꺾인 곡선의 모서리를 잘라 길이를 줄이는 양을 어림한다. 이 항목은 그 어림을 쓰지 않는다."
+    note: "(3)의 첫 문장이 있다. 출처는 먼저 야코비 장으로 만든 꺾인 곡선의 모서리를 잘라 길이를 줄이는 양을 어림하고, pp.47–48에서 다시 증명한다. 뒤의 증명은 켤레점까지는 야코비 장이고 그 뒤는 0인 벡터장을, 켤레점 둘레에서 다른 야코비 장으로 바꾸어 지표 형식을 음수로 만든다. 음수인 까닭은 Theorem 7.4의 기본 부등식이다. 이 항목은 어림과 기본 부등식을 쓰지 않고 꺾인 점의 안쪽을 향하는 벡터장을 더해 (1)을 얻는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

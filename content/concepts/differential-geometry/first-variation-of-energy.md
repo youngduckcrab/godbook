@@ -11,7 +11,7 @@ requires: [covariant-derivative-along-a-map, energy-of-a-curve, length-in-a-riem
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Variations of arc length and energy 소절 (원고 1490–1560행)"
+    loc: "Variations of arc length and energy 소절 (원고 1486–1560행)"
     checked: original
     note: "변분장에서 지수 사상으로 변분을 만드는 방법과 (2)의 식, (4), (5)에 해당하는 내용이 있다. 출처는 변분이 묻기가 아니어도 두 편도함수를 부분다양체 위의 벡터장처럼 다룬다고 가정하고 계산하며, 이 항목은 사상을 따른 공변미분으로 그 가정 없이 계산한다. 출처의 식은 매끄러운 곡선의 것이고, 이 항목은 꺾인 점의 항을 더해 적는다. 출처는 길이와의 비교에서 모든 곡선의 속력이 일정하다고 가정하지만 (5)는 처음 곡선의 속력만 일정하면 된다."
   - ref: bishop-riemannian-geometry

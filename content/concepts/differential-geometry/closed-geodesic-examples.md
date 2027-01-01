@@ -22,6 +22,10 @@ sources:
     loc: "Further properties of geodesics 소절의 토러스 예 (원고 1286–1290행)"
     checked: original
     note: "출처는 몫 ℝⁿ/ℤⁿ으로 정한 토러스에서 측지선이 직선에서 오고 두 점을 잇는 측지선이 무한히 많다는 것을 예로 든다. (1)은 같은 토러스를 ℝ⁴ 안의 다양체로 놓고 닫힌 측지선을 다룬다."
+  - ref: martelli-geometric-topology
+    loc: "3.4.8 Flat tori, p.95; 7.1.1 The Teichmüller space of the torus, Remark 7.1.4, p.192"
+    checked: original
+    note: "출처는 평면을 격자로 나눈 평평한 토러스에서 기본군의 자명하지 않은 원소마다 닫힌 측지선이 평행이동을 빼고 하나 있고, 그것이 단순한 것은 원소가 primitive일 때라고 증명 없이 적는다. (1)의 (iii)은 정사각형 격자의 경우를 길이와 함께 증명한 것이다. 평행이동한 것들은 반례 '가장 짧은 고리는 여럿일 수 있다'에, 단순하지 않은 것은 감는 쌍이 (2, 0)인 확인 질문에 나온다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

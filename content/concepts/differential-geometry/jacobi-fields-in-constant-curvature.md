@@ -11,13 +11,17 @@ requires: [jacobi-field, parallel-transport, sectional-curvature, exponential-ma
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Jacobi fields 소절의 상수곡률의 예 (원고 950–982행)"
+    loc: "Jacobi fields 소절의 상수곡률의 예 (원고 950–981행)"
     checked: original
     note: "속력이 1이고 속도와 직교하며 출발점에서 0인 야코비 장의 세 식이 있다. 출처는 차원이 3 이상인 경우로 적었지만 계산은 차원을 쓰지 않으며, 이 항목은 모든 차원에서 적는다. 처음 값이 0이 아닌 경우와 속력이 1이 아닌 경우도 함께 적는다. (3)은 이 식을 지수 사상의 미분으로 옮긴 것이다."
   - ref: bishop-riemannian-geometry
     loc: "5.3 Length and Energy, Example 5.14, Example 5.15, Example 5.16, p.34"
     checked: original
     note: "유클리드 공간, 반지름이 1인 구면, 쌍곡기하에서 야코비 방정식이 성분마다 어떤 방정식이 되는지 적혀 있다. 이 항목은 그 방정식들을 하나의 함수로 푼다."
+  - ref: mantegazza-oronzio-distance-functions
+    loc: "3. The distance function from a point, pp.14–16; 4. Applications, Proposition 4.1, pp.16–17"
+    checked: original
+    note: "(1)의 함수를 같은 기호로 정하고, 단면곡률이 k로 일정하면 계량이 극좌표에서 dr²와, 단위구면의 계량에 그 함수의 제곱을 곱한 것의 합이 된다는 것을 거리함수의 헤세 형식으로 증명한다. (3)은 같은 내용을 지수 사상의 미분으로 적고 야코비 장으로 증명한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

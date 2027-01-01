@@ -18,6 +18,10 @@ sources:
     loc: "Low dimensions 소소절 (원고 441–454행)"
     checked: original
     note: "출처는 2차원에서 가우스 곡률을 (LN − M²)/(EG − F²)로 적고, 곡률의 성분이 제2 기본 형식의 행렬식이라고 말한다. (4)의 (iii)이 이 경우이다. 출처의 리만 곡률은 이 사이트의 것과 부호가 반대이다."
+  - ref: martelli-geometric-topology
+    loc: "4.1.3 Cusps, pp.111–112"
+    checked: original
+    note: "출처는 상반공간을 평행이동의 군으로 나눈 첨점에서 높이가 일정한 경계가 평평하지만 전측지는 아니라고 적는다. 예시 '상반공간의 수평면'은 나누기 전의 수평면에서 두 사실을 가우스 방정식으로 맞추어 본다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

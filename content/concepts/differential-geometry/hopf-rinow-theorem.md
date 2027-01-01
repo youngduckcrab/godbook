@@ -11,17 +11,17 @@ requires: [riemannian-distance, exponential-map-of-a-riemannian-manifold, rieman
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Completeness and the Hopf–Rinow theorem 소절 (원고 1328–1445행)"
+    loc: "Completeness and the Hopf–Rinow theorem 소절 (원고 1334–1446행)"
     checked: original
     note: "(1)의 증명은 출처와 같다. 거리 구면에서 도착점에 가장 가까운 점을 잡고, 그쪽으로 뻗는 측지선 위에서 거리가 정확히 줄어드는 시각의 최댓값을 살핀다. 출처는 이은 곡선 위의 새 점이 처음 측지선 위의 어떤 시각의 점이라고만 적는데, 이 항목은 그 시각까지 정한다. (2)에서 완비이면 측지선이 끝없이 뻗는다는 부분은 다르다. 출처는 극한점에서 속도의 극한 방향으로 측지선을 이어 붙이고, 이 항목은 유한한 시각에 끝나는 측지선이 콤팩트 집합을 벗어난다는 것을 쓴다. 출처는 측지선이 모든 시각에서 정의되는 것을 측지적 완비라 부르고, 이 항목은 이 이름을 따로 두지 않는다."
   - ref: bishop-riemannian-geometry
-    loc: "Proposition 8.2, Theorem 8.3, p.52; Theorem 8.4, pp.52–53"
+    loc: "8 장 첫머리의 거리공간의 완비화에 관한 설명, p.51; Proposition 8.2, Theorem 8.3, p.52; Theorem 8.4, pp.52–53"
     checked: original
-    note: "출처는 국소 콤팩트이고 거리가 곡선의 길이로 정해지는 거리공간에서 같은 정리를 아르첼라–아스콜리 정리로 증명한다. 이 항목은 리만 다양체만 다루고 그 정리를 쓰지 않는다. 한 점에서 뻗는 측지선만 살펴도 된다는 조건 (b)는 출처가 드람의 개선이라고 소개하는 꼴이다."
+    note: "출처는 국소 콤팩트이고 거리가 곡선의 길이로 정해지는 거리공간에서 같은 정리를 아르첼라–아스콜리 정리로 증명한다. 이 항목은 리만 다양체만 다루고 그 정리를 쓰지 않는다. 한 점에서 뻗는 측지선만 살펴도 된다는 조건 (b)는 출처가 드람의 개선이라고 소개하는 꼴이다. p.51은 평면에서 점을 하나 빼면 완비가 아니게 된다고 적으며, 반례 '점을 뺀 평면'과 같은 대상이다."
   - ref: martelli-geometric-topology
-    loc: "1.2.4 Completeness, Theorem 1.2.8, p.18"
+    loc: "1.2.4 Completeness, Theorem 1.2.8, p.18; 2.1.5 Lines, Corollary 2.1.13, p.49"
     checked: original
-    note: "출처는 증명 없이 진술한다. 세 조건과, 완비이면 두 점이 가장 짧은 측지선으로 이어진다는 결론을 적는다. 한 점에서만 살피는 조건 (b)는 적지 않는다."
+    note: "Theorem 1.2.8은 증명 없이 적혀 있다. 세 조건과, 완비이면 두 점이 가장 짧은 측지선으로 이어진다는 결론을 적는다. 한 점에서만 살피는 조건 (b)는 적지 않는다. Corollary 2.1.13은 구면, 유클리드 공간, 쌍곡공간의 측지선이 모든 시각에서 정의된다는 것에서 완비를 얻는다. 예시 '유클리드 공간과 구면', '상반평면은 완비이다'와 같은 방법이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

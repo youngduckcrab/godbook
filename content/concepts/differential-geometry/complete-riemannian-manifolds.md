@@ -11,17 +11,17 @@ requires: [hopf-rinow-theorem, riemannian-distance, exponential-map-of-a-riemann
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "1.2.4 Completeness, pp.17–18"
+    loc: "1.2.4 Completeness, pp.17–18; 2.1.10 Isometries of the conformal models, Proposition 2.1.27, p.56; 4.1.3 Cusps, Remark 4.1.9, p.112"
     checked: original
-    note: "출처는 콤팩트이면 완비라는 것과, 점을 하나 빼면 완비가 아니라는 것을 증명 없이 적는다. 점을 뺀 나머지가 연결이라는 조건은 따로 적지 않는데, 이 사이트의 리만 거리는 연결일 때에만 정하므로 (6)은 그 조건을 둔다."
+    note: "출처는 콤팩트이면 완비라는 것과, 점을 하나 빼면 완비가 아니라는 것을 증명 없이 적는다. 점을 뺀 나머지가 연결이라는 조건은 따로 적지 않는데, 이 사이트의 리만 거리는 연결일 때에만 정하므로 (6)은 그 조건을 둔다. 출처는 ℝⁿ과 같은 콤팩트가 아닌 다양체가 완비인 계량과 완비가 아닌 계량을 모두 가질 수 있다는 것도 적으며, 반례 '길이를 줄이면 완비가 깨질 수 있다'가 그런 예이다. 예시 '여러 방법으로 본 상반공간'의 사상은 Proposition 2.1.27에 있다. Remark 4.1.9는 첨점과 점을 뺀 쌍곡평면이 미분동형이지만 하나만 완비라고 적으며, 반례 '미분동형이어도 완비는 다를 수 있다'와 같은 종류의 예이다."
   - ref: chua-riemannian-geometry
-    loc: "Completeness and the Hopf–Rinow theorem 소절 (원고 1337–1342행)"
+    loc: "Completeness and the Hopf–Rinow theorem 소절 (원고 1337–1347행)"
     checked: original
     note: "출처는 상반평면에 유클리드 계량을 주면 측지선이 끝없이 뻗지 못하지만, 미분동형인 평면에서는 뻗는다는 예를 든다. 이 항목의 첫 반례는 미분동형인 두 다양체의 완비가 다를 수 있다는 같은 내용을 원기둥과 점을 뺀 평면으로 보인다."
   - ref: chua-riemannian-geometry
-    loc: "The Cheeger–Gromoll splitting theorem 절 (원고 3582행)"
+    loc: "The Cheeger–Gromoll splitting theorem 절 (원고 3556–3562행, 3582행)"
     checked: original
-    note: "출처는 등거리사상으로 어느 점이든 어느 점으로나 옮길 수 있는 다양체(homogeneous)의 계량이 완비라고 증명 없이 적는다. (3)의 (ii)가 그 증명이다."
+    note: "출처는 등거리사상으로 어느 점이든 어느 점으로나 옮길 수 있는 다양체(homogeneous)의 계량이 완비라고 증명 없이 적는다. (3)의 (ii)가 그 증명이다. 앞의 줄은 예시 '회전포물면'과 같은 포물면을 들고, 모든 시각에서 가장 짧은 측지선이 거기에 없다는 것을 말한다."
   - ref: bishop-riemannian-geometry
     loc: "8 장 첫머리의 거리공간의 완비화에 관한 설명, p.51"
     checked: original

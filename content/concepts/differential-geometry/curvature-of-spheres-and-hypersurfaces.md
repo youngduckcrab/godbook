@@ -11,17 +11,21 @@ requires: [riemannian-metric-examples, riemann-curvature-tensor, sectional-curva
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "1.2.10 Constant sectional curvature, Example 1.2.16, p.21"
+    loc: "1.2.10 Constant sectional curvature, Example 1.2.16, Figure 1.4, p.21"
     checked: original
-    note: "출처는 반지름 R인 구면의 곡률이 1/R²로 일정하다고 증명 없이 적는다. (1)은 이것을 가우스 방정식으로 증명한 것이다."
+    note: "출처는 반지름 R인 구면의 곡률이 1/R²로 일정하다고 증명 없이 적는다. (1)은 이것을 가우스 방정식으로 증명한 것이다. 그림의 원기둥은 곡률이 0인 곡면의 예이고, 반례 '콤팩트라는 가정을 뺄 수 없다'와 같은 곡면이다."
   - ref: bishop-riemannian-geometry
-    loc: "5.3 Length and Energy, Example 5.15, p.34"
+    loc: "4.6 Induced semi-Riemannian metrics, Example 4.5, p.27; 5.3 Length and Energy, Example 5.15, p.34"
     checked: original
-    note: "출처는 야코비 방정식의 예로 단위구면의 곡률을 적는다. (1)에서 반지름을 1로 둔 값과 맞는다."
+    note: "Example 4.5는 반지름이 R인 구면의 등거리사상이 정규직교 틀을 아무 틀로나 옮긴다는 것에서 곡률이 일정하다는 것을 얻고, 값은 정하지 않는다. Example 5.15는 야코비 방정식의 예로 단위구면의 곡률을 적는다. (1)에서 반지름을 1로 둔 값과 맞는다."
   - ref: chua-riemannian-geometry
-    loc: "Sectional curvature 소소절 (원고 380–402행), Low dimensions 소소절 (원고 441–454행)"
+    loc: "Sectional curvature 소소절 (원고 380–402행), Other curvatures 소소절 (원고 432–439행), Low dimensions 소소절 (원고 441–454행), Bonnet–Myers diameter theorem 소소절의 구면의 예 (원고 1922–1935행)"
     checked: original
-    note: "(1)의 리만 곡률의 식과 견줄 상수곡률의 식이 앞에, (2)에서 차원이 2인 경우의 식이 뒤에 있다. 출처의 리만 곡률은 이 사이트의 것과 부호가 반대이다. (2)–(5)는 가우스 방정식으로 직접 계산했다."
+    note: "(1)의 리만 곡률의 식과 견줄 상수곡률의 식, 상수곡률일 때의 리치 곡률과 스칼라 곡률, (2)에서 차원이 2인 경우의 식이 차례로 있다. 구면의 예는 반지름이 r인 구면의 단면곡률이 1/r²이라는 것을 연습으로 둔다. 출처의 리만 곡률은 이 사이트의 것과 부호가 반대이다. 이 항목은 (2)–(5)를 가우스 방정식으로 계산한다."
+  - ref: mantegazza-oronzio-distance-functions
+    loc: "4. Applications, p.17"
+    checked: original
+    note: "보네–마이어스 정리의 상수가 가장 좋은 것임을 말하면서 반지름이 1/√k인 구면의 리치 곡률이 계량의 (n − 1)k배라고 증명 없이 적는다. (1)의 리치 곡률의 식과 맞는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

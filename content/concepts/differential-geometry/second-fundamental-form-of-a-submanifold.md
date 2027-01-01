@@ -11,9 +11,9 @@ requires: [riemannian-metric, riemannian-metric-examples, connection-on-a-manifo
 proof: full
 sources:
   - ref: bishop-riemannian-geometry
-    loc: "6.11 The Christoffel Symbols, Theorem 6.14, p.42–43; 9.2 Comparison Theorems, p.57"
+    loc: "6.11 The Christoffel Symbols, Theorem 6.14, pp.42–43, Corollary 6.15, p.43; 9.2 Comparison Theorems, p.57"
     checked: original
-    note: "앞의 정리는 이 항목의 증명이 쓰는 접성분을 다룬다. 57쪽은 기울기의 길이가 1인 함수의 등위 초곡면에서 단위 법벡터장을 공변미분한 것과의 내적을 second fundamental form 이라 부른다. 이 항목의 (3)에 의해 그것은 𝐁와 그 법벡터의 내적에 −1을 곱한 것이다. 이 항목의 증명은 국소 매개화를 따른 공변미분으로 적었다."
+    note: "Theorem 6.14는 이 항목의 증명이 쓰는 접성분을 다룬다. Corollary 6.15는 부분다양체의 곡선이 측지선인 것은 큰 다양체에서의 가속도가 부분다양체와 직교할 때라고 적으며, (2)를 곡선의 속도에 쓴 것과 같다. 57쪽은 기울기의 길이가 1인 함수의 등위 초곡면에서 단위 법벡터장을 공변미분한 것과의 내적을 second fundamental form 이라 부른다. 이 항목의 (3)에 의해 그것은 𝐁와 그 법벡터의 내적에 −1을 곱한 것이다. 이 항목의 증명은 국소 매개화를 따른 공변미분으로 적었다."
   - ref: mantegazza-oronzio-distance-functions
     loc: "2. Distance functions, p.4"
     checked: original

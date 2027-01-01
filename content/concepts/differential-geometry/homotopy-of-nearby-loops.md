@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 연속인 고리의 짧은 토막을 하나뿐인 가장 짧은 측지선으로 바꾸면 같은 호모토피류의 길이를 잴 수 있는 곡선이 된다는 것과, 밑점을 움직이는 자유 호모토피류가 기본군의 켤레류에 대응한다는 것을 증명 없이 적는다. (5)는 앞의 것에 증명을 붙인 것이다. 뒤의 것은 (2)의 (iii)의 식까지만 다룬다. 가까운 두 연속 경로의 호모토피 (1)과, 꺾인 측지선이 꼭짓점에 연속으로 따른다는 (4)는 출처가 아르첼라–아스콜리 정리로 하는 일을 대신하려고 둔 것이다."
   - ref: chua-riemannian-geometry
-    loc: "Synge's theorem 소절의 보조정리 (원고 1660–1694행)"
+    loc: "Synge's theorem 소소절의 보조정리 (원고 1660–1692행)"
     checked: original
     note: "출처는 콤팩트 다양체에서 고리의 토막을 짧은 측지선으로 바꾸는 단계를 쓰면서 호모토피류가 그대로라는 것을 따로 증명하지 않는다. (3)과 (5)가 그 단계의 증명이다."
+  - ref: martelli-geometric-topology
+    loc: "4.1.5 Closed geodesics in a hyperbolic manifold, Exercise 4.1.12, p.113"
+    checked: original
+    note: "출처는 경로연결 공간에서 기본군의 켤레류와 원에서 나가는 연속사상의 호모토피류가 일대일로 대응한다는 것을 연습문제로 두고, 단순한 닫힌 곡선이 상수 곡선과 호모토픽한 것은 기본군의 자명한 원소를 나타낼 때라는 것을 따름정리로 적는다. (2)의 (iii)이 그 대응의 한 부분이고, (iv)가 그 따름정리를 단순하다는 가정 없이 적은 것이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

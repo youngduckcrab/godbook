@@ -11,9 +11,9 @@ requires: [riemannian-geodesic, exponential-map-of-a-riemannian-manifold, jacobi
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Jacobi fields 소절의 따름정리 (원고 1042–1080행); Conjugate points 소소절의 명제 (원고 1742–1778행)"
+    loc: "Jacobi fields 소절의 따름정리 (원고 1042–1080행); Conjugate points 소소절의 명제와 구면의 예 (원고 1742–1778행, 1785–1825행)"
     checked: original
-    note: "(1)이 따름정리이고 증명의 측지선의 족도 같다. (2)의 한 방향은 켤레점이 지수 사상의 특이값이라는 명제의 증명에 있다. 이 항목은 지수 사상이 접공간 전체에서 정의된다고 가정하지 않고 정의역을 밝혀 적으며, (2)를 두 벡터공간 사이의 동형사상으로 적는다."
+    note: "(1)이 따름정리이고 증명의 측지선의 족도 같다. (2)의 한 방향은 켤레점이 지수 사상의 특이값이라는 명제의 증명에 있다. 이 항목은 지수 사상이 접공간 전체에서 정의된다고 가정하지 않고 정의역을 밝혀 적으며, (2)를 두 벡터공간 사이의 동형사상으로 적는다. 예시 '구면의 남극'의 야코비 장은 출처의 구면의 예와 같다."
   - ref: bishop-riemannian-geometry
     loc: "7. Conjugate Points, p.44"
     checked: original
