@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "출처는 라게르 다항식을 직교성과 0 에서의 값으로 정하고 식 (4.6)을 그 표현으로 적는다. 이 항목은 (4.6)을 정의로 삼고 직교를 증명한다. (3)의 두 식은 (4.7)과 그 앞의 식이고, 미분방정식도 같은 절에 있다. 출처는 이런 식을 4.5절의 방법(부분적분과 유일성)으로 얻고, 이 항목은 계수를 직접 비교한다. (7)은 예 8.6 의 최고차계수가 1 인 다항식의 점화식을 이 항목의 정규화로 옮긴 것에 해당한다. (1)의 공간은 이 사이트의 이상적분으로 쓰기 위해 둔 것이다."
   - ref: petronilho-orthogonal-polynomials
-    loc: "8장 3.2절 Laguerre functional, 식 (8.38), p.102; 5.3절 Explicit formula for Laguerre polynomials, 식 (8.66), (8.67), p.109–110"
+    loc: "8장 3.2절 Laguerre functional, 식 (8.38), p.102; 5.3절 Explicit formula for Laguerre polynomials, 식 (8.66), (8.67), p.109–110; 9장 연습문제 12, p.140"
     checked: original
-    note: "출처는 가중치의 적분이 수렴하는 까닭을 적은 뒤, 로드리그 공식에서 라이프니츠의 규칙으로 계수를 얻는다. 계수는 이항계수로 적혀 있고 이 항목의 올림 계승의 몫과 같다."
+    note: "출처는 가중치의 적분이 수렴하는 까닭을 적은 뒤, 로드리그 공식에서 라이프니츠의 규칙으로 계수를 얻는다. 계수는 이항계수로 적혀 있고 이 항목의 올림 계승의 몫과 같다. (8.67)은 (3)의 도함수의 식을 k 번 되풀이한 것에 해당한다. 9장 연습문제 12 는 라게르 다항식을 위의 매개변수가 −n, 아래의 매개변수가 α + 1 인 초기하급수로 쓰라고 한다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "4.2절, Problem 4.16 (Confluent hypergeometric equation), p.128–129"
+    checked: original
+    note: "(3)의 미분방정식은 출처의 방정식 zw″ + (c − z)w′ − aw = 0 에서 a = −n, c = α + 1 로 둔 것이다. 출처의 문제는 그 급수해를 프로베니우스 방법으로 얻으라고 한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 항등식을 기호 계산으로 확인하고 라게르 생성함수의 증명을 직접 증명으로 바꾸었다. 지휘자가 진술·증명과 예시의 값을 다시 계산했다."
 updated: 2027-01-01

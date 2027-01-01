@@ -11,9 +11,9 @@ requires: [complex-number, complex-field, complex-plane-as-metric-space, complex
 proof: full
 sources:
   - ref: petronilho-orthogonal-polynomials
-    loc: "9장 연습문제 11, p.140"
+    loc: "9장 연습문제 11, p.140; 8장 Remark 8.8, p.99"
     checked: original
-    note: "연습문제는 |x| < 1 에서 초기하급수가 이 방정식을 만족한다는 것을 보이라고 한다. (1)의 한 방향이다."
+    note: "연습문제는 |x| < 1 에서 초기하급수가 이 방정식을 만족한다는 것을 보이라고 한다. (1)의 한 방향이다. Remark 8.8 은 이 방정식을 매개변수 α, β, γ 로 적고 초기하함수가 그 해라고 소개한다."
   - ref: teschl-ode-dynamical-systems
     loc: "4.2절 The Frobenius method for second-order equations, Problem 4.15 (Hypergeometric equation), p.128"
     checked: original

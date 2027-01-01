@@ -17,7 +17,11 @@ sources:
   - ref: teschl-ode-dynamical-systems
     loc: "4.2절 The Frobenius method for second-order equations, Problem 4.15 (Hypergeometric equation), p.128"
     checked: original
-    note: "출처의 문제는 특이점마다의 해를 다룬다. 이 항목은 두 특이점의 해를 잇는 계수를 구한다."
+    note: "출처의 문제는 특이점을 모두 분류하고 0 에서의 두 해를 구하라고 한다. 이 항목은 0 에서의 해를 1 에서의 두 해로 잇는 계수를 구한다."
+  - ref: koornwinder-orthogonal-polynomials
+    loc: "4.1절 Jacobi polynomials, 야코비 다항식의 대칭 뒤의 식, p.7"
+    checked: original
+    note: "예시 '다항식을 $1$을 중심으로 다시 쓰기'의 식에서 c = α + 1, b = m + α + β + 1 로 둔 것이 출처의 식이다. 출처는 그것을 야코비 다항식의 대칭에서 얻고, 이 항목은 (3)에서 B = 0 인 경우로 얻는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

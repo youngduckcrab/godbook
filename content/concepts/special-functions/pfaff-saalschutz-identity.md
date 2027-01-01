@@ -11,9 +11,9 @@ requires: [complex-number, complex-finite-sum, factorial-from-zero, rising-facto
 proof: full
 sources:
   - ref: petronilho-orthogonal-polynomials
-    loc: "9장 4절 The Pfaff-Saalschütz, Dixon's, and Dougall's identities, 정리 9.14 와 그 증명, 식 (9.53), (9.54), p.132–133"
+    loc: "9장 4절 The Pfaff-Saalschütz, Dixon's, and Dougall's identities, 정리 9.14 와 그 증명, 식 (9.53), (9.54), p.132–133; 5절 Binomial sums, p.134–137"
     checked: original
-    note: "(2)가 (9.53), (1)이 그 증명에 나오는 (9.54)이고 증명의 길도 같다. 출처는 (2)의 왼쪽을 매개변수가 위에 셋, 아래에 둘인 초기하급수의 1 에서의 값으로 적는다. 이 항목은 그 기호를 정하지 않고 유한 합으로 적으며, 나누는 수가 0 이 아니라는 조건을 밝힌다."
+    note: "(2)가 (9.53), (1)이 그 증명에 나오는 (9.54)이고 증명의 길도 같다. 출처는 (2)의 왼쪽을 매개변수가 위에 셋, 아래에 둘인 초기하급수의 1 에서의 값으로 적는다. 이 항목은 그 기호를 정하지 않고 유한 합으로 적으며, 나누는 수가 0 이 아니라는 조건을 밝힌다. 예시 '이항계수의 제곱이 든 합'은 5절의 보기들처럼 이항계수가 든 합을 이런 항등식으로 계산하는 것이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 공식과 예시의 값을 25자리로 계산해 맞추고 경계에서 거짓이던 설명 문장 아홉을 고쳤다. 지휘자가 진술·증명의 계수 계산과 예시를 다시 확인했다."
 updated: 2027-01-01

@@ -11,9 +11,9 @@ requires: [complex-derivative, complex-number, complex-field, right-half-plane, 
 proof: full
 sources:
   - ref: mathlib4-special-functions
-    loc: "digamma_one, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean:79; digamma_one_half, Digamma.lean:82; digamma_nat_add_one, Digamma.lean:108; monotoneOn_digamma, Digamma.lean:247; digamma_le_log, Digamma.lean:263; log_le_digamma_add_one, Digamma.lean:265; eulerMascheroniConstant_eq_neg_deriv, Mathlib/NumberTheory/Harmonic/GammaDeriv.lean:90; eulerMascheroniConstant_eq_neg_integral_log, GammaDeriv.lean:95"
+    loc: "digamma_one, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean:79; digamma_one_half, Digamma.lean:82; digamma_nat_add_one, Digamma.lean:108; monotoneOn_digamma, Digamma.lean:247; digamma_le_log, Digamma.lean:263; log_le_digamma_add_one, Digamma.lean:265; abs_digamma_sub_log_le, Digamma.lean:269; tendsto_digamma_sub_log, Digamma.lean:272; eulerMascheroniConstant_eq_neg_deriv, Mathlib/NumberTheory/Harmonic/GammaDeriv.lean:90; eulerMascheroniConstant_eq_neg_integral_log, GammaDeriv.lean:95"
     checked: original
-    note: "앞의 셋이 (2)의 1, 1/2, n + 1 에서의 값이고, 다음 셋이 (4)의 단조와 두 부등식의 등호를 넣은 꼴이며, 뒤의 둘이 (3)이다. 출처도 (4)의 두 부등식을 평균값 정리로 증명한다. 이 항목은 디감마 함수가 순증가하는 것을 써서 등호 없는 부등식을 얻는다."
+    note: "앞의 셋이 (2)의 1, 1/2, n + 1 에서의 값이고, 다음 셋이 (4)의 단조와 두 부등식의 등호를 넣은 꼴이다. 그다음 둘은 양수 x 에서 ϝ(x) 와 로그의 차가 1/x 이하라는 것과 그 극한이 0 이라는 것으로, (4)의 부등식에서 나오고 예시 '$\\digamma(10)$의 어림'에서 쓰는 생각과 같다. 뒤의 둘이 (3)이다. 출처도 (4)의 두 부등식을 평균값 정리로 증명한다. 이 항목은 디감마 함수가 순증가하는 것을 써서 등호 없는 부등식을 얻는다."
   - ref: petronilho-orthogonal-polynomials
     loc: "9장 1절 The gamma and beta functions, 식 (9.5), p.116; 정리 9.2, p.118–119"
     checked: original

@@ -10,9 +10,9 @@ summary: "복소수 a 에서 시작해 1 씩 늘려 가며 n 개를 곱한 a(a +
 requires: [complex-number, complex-field, modulus-of-complex-number, complex-factor-theorem, complex-power-of-a-positive-real, factorial-from-zero, gamma-limit-product, extended-gamma-function, zeros-of-reciprocal-gamma, binomial-series, convergence-of-complex-sequences, limit-laws-for-complex-sequences, basic-limits, gamma-of-one-half]
 sources:
   - ref: petronilho-orthogonal-polynomials
-    loc: "9장 1절 The gamma and beta functions, 정의 9.1 과 식 (9.1), (9.4), p.115; 2절 Hypergeometric series, 식 (9.33), p.123; 9장 연습문제 3, p.138"
+    loc: "9장 1절 The gamma and beta functions, 정의 9.1 과 식 (9.1), (9.4), p.115; 2절 Hypergeometric series, 식 (9.33), p.123; 9장 연습문제 3, p.138; 4절, 정리 9.14 의 증명 가운데의 등식, p.133; 5절 Binomial sums, p.134"
     checked: original
-    note: "출처는 이 곱을 (a)_n 으로 쓴다. (9.4)가 (2)의 몫의 식이고, 출처는 그것을 점화식 Γ(z + 1) = zΓ(z) 에서 얻는다. (9.1)은 감마함수를 n! n^(z − 1)/(z)_n 의 극한으로 정의하는 식이다. 이 항목의 (6)은 길이가 n + 1 인 올림 계승으로 쓰고, 그 역수의 극한을 말한다. (9.33)은 두 올림 계승의 몫이 n 의 거듭제곱에 가까워진다는 것을 (9.1)에서 읽는다. (7)의 극한이 그것에 대응한다. 연습문제 3 의 도움말이 (4)에 해당하는 등식을 배가 공식의 증명에 쓴다."
+    note: "출처는 이 곱을 (a)_n 으로 쓴다. (9.4)가 (2)의 몫의 식이고, 출처는 그것을 점화식 Γ(z + 1) = zΓ(z) 에서 얻는다. (9.1)은 감마함수를 n! n^(z − 1)/(z)_n 의 극한으로 정의하는 식이다. 이 항목의 (6)은 길이가 n + 1 인 올림 계승으로 쓰고, 그 역수의 극한을 말한다. (9.33)은 두 올림 계승의 몫이 n 의 거듭제곱에 가까워진다는 것을 (9.1)에서 읽는다. (7)의 극한이 그것에 대응한다. 연습문제 3 의 도움말이 (4)에 해당하는 등식을 배가 공식의 증명에 쓴다. p.133 의 (−1)^j n!/(n − j)! = (−n)_j 가 (3)에, p.134 의 이항계수를 (−1)^n (−α)_n/n! 로 쓰는 식이 (5)에 대응한다."
   - ref: mathlib4-special-functions
     loc: "Complex.Gamma_add_nat_div_Gamma_eq, Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean:473"
     checked: original

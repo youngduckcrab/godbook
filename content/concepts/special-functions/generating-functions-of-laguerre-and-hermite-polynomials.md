@@ -14,6 +14,10 @@ sources:
     loc: "4.3절 Laguerre polynomials, 식 (4.6), p.9; 4.4절 Hermite polynomials, 식 (4.8), p.10"
     checked: original
     note: "출처의 이 두 식이 생성함수를 계산할 때 쓰는 계수이다. 이 항목은 계수의 식에서 시작해 생성함수를 계산한다. 에르미트 쪽은 두 지수급수의 코시 곱으로, 라게르 쪽은 이항급수와 합의 순서를 바꾸는 것으로 얻는다."
+  - ref: petronilho-orthogonal-polynomials
+    loc: "8장 5.4절 Explicit formula for Hermite polynomials, 식 (8.70), p.110"
+    checked: original
+    note: "확인 질문 '생성함수에서 읽는 0 에서의 값'의 값은 (8.70)을 이 항목의 정규화로 적은 것이다. 출처는 그것을 점화식에서 얻는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 항등식을 기호 계산으로 확인하고 라게르 생성함수의 증명을 직접 증명으로 바꾸었다. 지휘자가 진술·증명과 예시의 값을 다시 계산했다."
 updated: 2027-01-01

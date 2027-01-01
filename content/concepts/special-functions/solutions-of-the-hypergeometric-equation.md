@@ -11,9 +11,9 @@ requires: [real-power, higher-derivative, derivative-rules, linear-equation-of-o
 proof: full
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "4.2절 The Frobenius method for second-order equations, Problem 4.15 (Hypergeometric equation), p.128"
+    loc: "4.2절 The Frobenius method for second-order equations, Problem 4.15 (Hypergeometric equation), p.128–129; Problem 4.18 (Riemann equation), p.129–130"
     checked: original
-    note: "출처의 문제는 이 방정식의 특이점을 모두 분류하고, 프로베니우스 방법으로 초기하급수가 해임을 보이고, z^(1 − c) 를 곱한 둘째 해를 얻으라고 한 뒤, c 가 정수가 아니면 둘이 일차독립이라고 적는다. 풀이는 적혀 있지 않다. (1), (2)의 (i), (3)이 이것을 실수의 열린구간 (0, 1) 에서 쓴 것이다. 1 에서의 해와 (5)는 출처의 문제에 없고, 앞 항목들의 중심 옮기기와 유계인 해의 판정에서 얻는다."
+    note: "출처의 문제는 이 방정식의 특이점을 모두 분류하고, 프로베니우스 방법으로 초기하급수가 해임을 보이고, z^(1 − c) 를 곱한 둘째 해를 얻으라고 한 뒤, c 가 정수가 아니면 둘이 일차독립이라고 적는다. 풀이는 적혀 있지 않다. (1), (2)의 (i), (3)이 이것을 실수의 열린구간 (0, 1) 에서 쓴 것이다. 1 에서의 해와 (5)는 Problem 4.15 에 없고, 앞 항목들의 중심 옮기기와 유계인 해의 판정에서 얻는다. Problem 4.18 은 초기하 방정식을 특이점과 지수의 표로 적는데, 1 에서의 지수 0, c − a − b 가 (4)의 두 해의 지수이다."
   - ref: petronilho-orthogonal-polynomials
     loc: "9장 연습문제 11, p.140"
     checked: original

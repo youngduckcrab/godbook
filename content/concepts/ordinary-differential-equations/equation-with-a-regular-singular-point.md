@@ -14,13 +14,13 @@ sources:
     checked: original
     note: "출처는 복소 평면에서 u″ + p(z)u′ + q(z)u = 0 을 다루고 (4.30)에서 zp(z), z²q(z) 가 멱급수라고 둔다. 이 항목의 p, q 는 출처의 zp(z), z²q(z) 이고, 이 항목은 x > 0 인 실수에서만 다룬다. 결정다항식은 (4.36)의 왼쪽이고, (4)의 인수분해는 (4.38)에 해당한다. 오일러 방정식을 ζ = log(z) 로 바꾸어 상수계수 방정식 (4.24)로 만드는 것은 (5)의 (iii)의 증명에서 쓴 것과 같다. 출처의 해 z^{α₁}, z^{α₂} 는 복소수 지수의 거듭제곱이고, (5)의 (iii)은 이것을 실함수로 쓴 것이다."
   - ref: trench-differential-equations-bvp
-    loc: "Regular Singular Points: Euler Equations 절, Definition 7.4.1, Definition 7.4.2, Theorem 7.4.3과 그 증명, 이 판의 book/chapters/07/7.4.tex:23–39, 87–95, 175–227"
+    loc: "Regular Singular Points: Euler Equations 절, Definition 7.4.1, Definition 7.4.2, Theorem 7.4.3과 그 증명, Example 7.4.3, 연습문제 7.4.22, 7.4.23, 이 판의 book/chapters/07/7.4.tex:23–39, 66–71, 87–95, 175–227, 366–400"
     checked: original
-    note: "출처의 Definition 7.4.1 은 계수가 공통인수 없는 다항식 P₀, P₁, P₂ 이고 P₀(x₀) = 0 일 때, (x − x₀)²A(x)y″ + (x − x₀)B(x)y′ + C(x)y = 0, A(x₀) ≠ 0 꼴로 쓸 수 있으면 x₀ 을 regular singular point 라 한다. 이 항목은 A 로 나눈 꼴에서 B/A, C/A 대신 수렴하는 멱급수 p, q 를 둔다. (5)는 Theorem 7.4.3 에서 a = 1 로 둔 것이고, (iii)의 증명은 출처처럼 x = e^t 로 상수계수 방정식을 얻는다. 출처의 indicial polynomial 을 이 항목은 결정다항식이라 부른다."
+    note: "출처의 Definition 7.4.1 은 계수가 공통인수 없는 다항식 P₀, P₁, P₂ 이고 P₀(x₀) = 0 일 때, (x − x₀)²A(x)y″ + (x − x₀)B(x)y′ + C(x)y = 0, A(x₀) ≠ 0 꼴로 쓸 수 있으면 x₀ 을 regular singular point 라 한다. 이 항목은 A 로 나눈 꼴에서 B/A, C/A 대신 수렴하는 멱급수 p, q 를 둔다. (5)는 Theorem 7.4.3 에서 a = 1 로 둔 것이고, (iii)의 증명은 출처처럼 x = e^t 로 상수계수 방정식을 얻는다. 출처의 indicial polynomial 을 이 항목은 결정다항식이라 부른다. 반례 '$y$의 계수가 $x^{-4}$만큼 커지는 방정식'은 Example 7.4.3 의 x³y″ + xy′ + y = 0 처럼 확정 특이점이 아닌 점을 보이는 것이고, (6)의 중심 옮기기는 연습문제 7.4.22 와 7.4.23 이 t = x − x₀ 으로 묻는 것이다."
   - ref: lebl-diffyqs
     loc: "7.3.2소절 The method of Frobenius, 확정 특이점의 정의와 Example 7.3.3 (p.345); 7.3.1소절, indicial equation (p.344)"
     checked: original
-    note: "쪽수는 2026년 12월 11일의 6.12판 PDF 로 확인했다. 출처는 P(x₀) = 0 인 점 x₀ 에서 (x − x₀)Q(x)/P(x) 와 (x − x₀)²R(x)/P(x) 의 극한이 있으면 regular singular point 라 한다. 이 항목은 극한 대신 두 함수가 멱급수로 주어진다는 것을 가정한다. 출처(p.345)는 x₀ ≠ 0 이면 해의 x 를 모두 x − x₀ 으로 바꾸면 된다고 적고, (6)이 이것을 x₀ 의 왼쪽까지 포함해 적은 것이다."
+    note: "쪽수는 2026년 12월 11일의 6.12판 PDF 로 확인했다. 출처는 P(x₀) = 0 인 점 x₀ 에서 (x − x₀)Q(x)/P(x) 와 (x − x₀)²R(x)/P(x) 의 극한이 있으면 regular singular point 라 한다. 이 항목은 극한 대신 두 함수가 멱급수로 주어진다는 것을 가정한다. 출처(p.345)는 x₀ ≠ 0 이면 해의 x 를 모두 x − x₀ 으로 바꾸면 된다고 적고, (6)이 이것을 x₀ 의 왼쪽까지 포함해 적은 것이다. Example 7.3.3 의 뒷부분은 계수를 조금 바꾸면 확정 특이점이 아니게 되는 방정식이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 설명 글의 일반 문장 넷(새 계수의 크기, b_N 의 선택, 로그가 나오는 경우, 반례 제목)과 반례의 계산을 고쳤다. 지휘자가 진술·증명과 예시의 계산을 확인했다."
 updated: 2027-01-01

@@ -12,7 +12,7 @@ sources:
   - ref: mathlib4-special-functions
     loc: "Complex.digamma 의 정의, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean:71; digamma_one, Digamma.lean:79; digamma_apply_add_one, Digamma.lean:87; digamma_apply_add_nat, Digamma.lean:95; digamma_one_sub, Digamma.lean:117; digamma_two_mul, Digamma.lean:147; differentiableOn_digamma, Digamma.lean:334; summableLocallyUniformlyOn_gaussSeries, Digamma.lean:341; digamma_eq_gaussSeries (복소수 꼴), Digamma.lean:414"
     checked: original
-    note: "차례로 정의, 예시 'ϝ(2) 의 값'에 쓰는 ϝ(1) 의 값, (2)의 두 식, (4), (5), (1)의 정칙, (3)의 고른 수렴, (3)의 급수에 대응한다. 출처도 (4)와 (5)를 반사 공식과 배가 공식의 로그 도함수로 얻는다. 급수는 출처가 양의 실수에서 먼저 증명하고 일치 정리로 복소수에 옮긴다. 이 항목은 감마함수의 역수로 가는 정함수의 열을 미분해 복소수에서 바로 얻는다."
+    note: "차례로 정의, 예시 '$\\digamma(2)$의 값'에 쓰는 ϝ(1) 의 값, (2)의 두 식, (4), (5), (1)의 정칙, (3)의 고른 수렴, (3)의 급수에 대응한다. 출처도 (4)와 (5)를 반사 공식과 배가 공식의 로그 도함수로 얻는다. 급수는 출처가 양의 실수에서 먼저 증명하고 일치 정리로 복소수에 옮긴다. 이 항목은 감마함수의 역수로 가는 정함수의 열을 미분해 복소수에서 바로 얻는다."
   - ref: petronilho-orthogonal-polynomials
     loc: "9장 1절 The gamma and beta functions, 식 (9.2), p.115; 식 (9.5), p.116; 정리 9.1, p.116–117; 따름정리 9.4, p.119"
     checked: original

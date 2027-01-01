@@ -14,6 +14,14 @@ sources:
     loc: "4.1절 Jacobi polynomials, 식 (4.2)–(4.5), p.7; 3.1절의 5번과 6번 항목, p.4"
     checked: original
     note: "(1)의 첫 방정식은 식 (4.3)이고 (2)는 식 (4.2)이다. 출처는 (4.3)이 이동 연산자의 두 식 (4.4), (4.5)로 쪼개진다고 적으며, 이 항목은 그 두 식에 해당하는 야코비 다항식의 (3)을 합쳐 (1)을 얻는다. (3)은 최고차계수를 비교해 증명한다. (4)에 대하여 출처는 받침이 유계인 직교측도에서 다항식이 L² 에서 조밀하다는 일반 사실을 문헌을 가리키며 적고, 이 항목은 연속함수에 대하여 직교다항식의 수렴 정리를 쓴다."
+  - ref: petronilho-orthogonal-polynomials
+    loc: "9장 연습문제 12, p.140"
+    checked: original
+    note: "연습문제는 (2)의 초기하급수로 쓴 꼴을 보이라고 한다."
+  - ref: lebl-diffyqs
+    loc: "연습문제 7.2.6 (Chebyshev's equation of order p), p.341"
+    checked: original
+    note: "쪽수는 2026년 12월 11일의 6.12판 PDF 로 확인했다. 예시 '체비쇼프 다항식의 방정식과 초기하 꼴'의 방정식이다. 연습문제는 그것을 멱급수로 풀고 다항식인 해가 있는 p 를 찾으라고 한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

@@ -11,9 +11,13 @@ requires: [continuous-implies-integrable, complex-number, complex-field, modulus
 proof: full
 sources:
   - ref: petronilho-orthogonal-polynomials
-    loc: "9장 2절 Hypergeometric series, 식 (9.33), p.123"
+    loc: "9장 2절 Hypergeometric series, 식 (9.33), p.123; Remark 9.4 의 (ii), p.125"
     checked: original
-    note: "출처에서 온 것은 계수의 크기를 나타내는 (9.33)이다. (2)는 그것을 c = a + b 에서 쓴다. 로그로 커진다는 (1), (2)와 완전 타원적분에 관한 (3), (4)는 출처에 나오지 않는다."
+    note: "출처에서 온 것은 계수의 크기를 나타내는 (9.33)이다. (2)는 그것을 c = a + b 에서 쓴다. 로그로 커진다는 (1), (2)와 완전 타원적분에 관한 (3), (4)는 출처에 나오지 않는다. 예시 '$F(1, 1; 2; x)$'의 로그 식은 Remark 9.4 의 (ii)이다."
+  - ref: teschl-ode-dynamical-systems
+    loc: "4.2절, Problem 4.14 (Legendre polynomials), p.128; Problem 4.18 (Riemann equation)의 끝, p.130"
+    checked: original
+    note: "예시 '르장드르 방정식에서 정수가 나오는 까닭'과 같은 방정식을 다룬다. Problem 4.14 는 n 이 0 이상인 정수이면 다항식인 해가 있다는 것을 급수로 보이라고 하고, Problem 4.18 은 르장드르 방정식을 초기하 방정식으로 옮기는 변환을 찾으라고 한다. 이 예시는 거꾸로 유계인 해가 있으면 정수여야 한다는 것을 (2)에서 얻는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

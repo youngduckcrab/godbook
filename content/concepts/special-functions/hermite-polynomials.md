@@ -14,13 +14,17 @@ sources:
     checked: original
     note: "출처는 에르미트 다항식을 직교성과 최고차계수 2^n 으로 정하고 식 (4.8)을 그 표현으로 적는다. 이 항목은 (4.8)을 정의로 삼고 직교를 증명한다. (2)의 도함수와 미분방정식, (3)의 로드리그 공식은 출처와 같고, 출처처럼 (4.9)의 마지막 등식을 되풀이해 로드리그 공식을 얻는다. 정리 4.1 은 짝함수인 가중치의 직교다항식을 제곱한 변수의 직교다항식으로 쓸 수 있다는 것이고, (7)은 그 한 경우를 계수까지 맞추어 적은 것에 해당한다."
   - ref: petronilho-orthogonal-polynomials
-    loc: "8장 3.1절 Hermite functional, 식 (8.35), (8.36), p.101; 5.4절 Explicit formula for Hermite polynomials, 식 (8.68)–(8.72), p.110–111"
+    loc: "8장 3.1절 Hermite functional, 식 (8.35), (8.36), p.101; 5.4절 Explicit formula for Hermite polynomials, 식 (8.68)–(8.72), p.110–111; 9장 연습문제 12, p.140"
     checked: original
-    note: "출처는 최고차계수가 1 인 다항식의 점화식에서 0 에서의 값을 얻고 매클로린 공식으로 계수를 구한다. (8.72)가 이 항목의 정의식이다."
+    note: "출처는 최고차계수가 1 인 다항식의 점화식에서 0 에서의 값을 얻고 매클로린 공식으로 계수를 구한다. (8.72)가 이 항목의 정의식이다. 확인 질문 '0 에서의 값'은 (8.70)을 이 항목의 정규화로 적은 것이다. (8.68)은 (2)의 도함수의 식을 k 번 되풀이한 것이고, 9장 연습문제 12 는 초기하급수의 꼴을 묻는다."
   - ref: mathlib4-special-functions
-    loc: "Polynomial.hermite, hermite_add_two, Mathlib/RingTheory/Polynomial/Hermite/Basic.lean:49, 86; Polynomial.deriv_gaussian_eq_hermite_mul_gaussian, Mathlib/RingTheory/Polynomial/Hermite/Gaussian.lean:34"
+    loc: "Polynomial.hermite, hermite_add_two, coeff_hermite_explicit, Mathlib/RingTheory/Polynomial/Hermite/Basic.lean:49, 86, 161; Polynomial.deriv_gaussian_eq_hermite_mul_gaussian, Mathlib/RingTheory/Polynomial/Hermite/Gaussian.lean:34"
     checked: original
-    note: "출처의 다항식은 가중치 exp(−x²/2) 에 맞춘 확률론의 에르미트 다항식이고 최고차계수가 1 이다. 점화식과 로드리그 공식의 귀납 증명이 (2), (3)과 같은 꼴이며, 눈금을 바꾸는 식은 반례 '가중치의 눈금을 바꾸면 깨지는 직교'에 적었다."
+    note: "출처의 다항식은 가중치 exp(−x²/2) 에 맞춘 확률론의 에르미트 다항식이고 최고차계수가 1 이다. 점화식과 로드리그 공식의 귀납 증명이 (2), (3)과 같은 꼴이며, 눈금을 바꾸는 식은 반례 '가중치의 눈금을 바꾸면 깨지는 직교'에 적었다. coeff_hermite_explicit 는 계수를 직접 적은 식으로, 이 항목의 정의식에 대응한다."
+  - ref: lebl-diffyqs
+    loc: "7.2절 Series solutions of linear second-order ODEs, Example 7.2.3, p.338–340; 연습문제 2.1.10, p.83"
+    checked: original
+    note: "쪽수는 2026년 12월 11일의 6.12판 PDF 로 확인했다. 출처는 (2)의 미분방정식을 차수 n 인 에르미트 방정식이라 부르고, 멱급수로 풀어 다항식인 해를 얻는다. 연습문제 2.1.10 은 n = 2 인 경우이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 항등식을 기호 계산으로 확인하고 라게르 생성함수의 증명을 직접 증명으로 바꾸었다. 지휘자가 진술·증명과 예시의 값을 다시 계산했다."
 updated: 2027-01-01
