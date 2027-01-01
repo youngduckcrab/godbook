@@ -89,6 +89,7 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: D_r(o) 와 마방진의 다포체 D_r(`magic-square-counting`)은 다르다.
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 불 **회로**는 회로망과 관계없다. 언어의 모임 𝖫 은 첨자가 없고 여기의 𝖫_{2m} 과 다르다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: **되돌아오는 점**(`recurrence-in-bounded-invariant-sets`)은 사상의 반복에 관한 말이고 되돌아오는 회로망과 다르다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 그 강의의 **고리**(`homotopy-of-nearby-loops`)는 닫힌 연속 경로이고 회로망의 고리와 다르다.
 - (다른 강의와의 겹침) 열대기하 입문(`tropical-geometry-intro.md`)의 회로망의 칩 배치·야코비 군은 이 강의의 회로망과 라플라스 행렬을 쓰고, 통계역학과 스며들기 입문(`statistical-mechanics-intro.md`)의 스며들기는 변의 무게가 없는 격자의 것이다.
 
 ## 증명되어 번호로 인용하는 것

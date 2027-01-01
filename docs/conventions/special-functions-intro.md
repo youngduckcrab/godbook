@@ -44,6 +44,7 @@
 - **맥마흔 전개**는 베셀 영점의 식의 별칭일 뿐이다. 맥마흔의 공식은 평면 분할의 것이다. **왓슨 보조정리**와 골턴–왓슨 과정은 사람이 다르다.
 - **점근 전개·점근 안정**, **위상 함수·위상공간**, **보통점·정칙점**은 서로 관계없다. **K(k)** 와 핵 K, **P**(ℂ 의 부분집합)와 확률 P 도 다르다.
 - **평면파**: 여기서는 exp(ix⟨ξ, w⟩) 이다. 특수상대성이론의 수학(`special-relativity-intro.md`)의 평면파(`electromagnetic-potential-and-plane-waves`)는 시각이 드는 전자기장이다.
+- **접속 공식**(`hypergeometric-connection-formula`)은 두 점의 둘레의 해를 잇는 식이고 리만 기하 입문(`riemannian-geometry-intro.md`)의 **접속**(`connection-on-a-manifold`)과 다르다. 스투름 비교 정리는 여기의 것이고, 리만 기하의 비교 정리는 그 강의에 없다.
 
 ## 새로 있는 도구
 

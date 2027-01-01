@@ -95,6 +95,7 @@
 - **평탄 표시**, **표준 표시**, **첫째 꼬임곱**, **유한 자유 표시**, **확대**, 확대의 **동치**와 **류**.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 그 강의의 확대의 **단면**은 함수이고 여기의 단면(`split-exact-sequence`)은 준동형이다. E(f)(2-코사이클로 만든 군)와 여기의 E_f, 군의 **바에르 합**과 가군의 확대, **사영 표현**과 사영 가군은 서로 다르다. 연결 준동형 δⁿ 은 차수를 올린다.
 - 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: Ext¹_Q(V, W)(`first-extension-space-of-representations`)는 식으로 정해진 벡터공간이고, 표시를 골라 만드는 여기의 Ext¹_R(M, N)(`first-ext-module`)과 정의가 따로이다. **피팅 분해**(`fitting-lemma-for-modules`)는 피팅 아이디얼과 이름만 같다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: **평탄**한 계량은 리만 곡률이 0 이라는 뜻이고(`local-isometry-of-constant-curvature`) 평탄 가군·평탄 표시와 다르다.
 
 ## 다른 강의와 겹치는 이름과 기호
 

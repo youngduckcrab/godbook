@@ -57,6 +57,7 @@
 - 평면과 공간의 대칭(`symmetry-of-plane-and-space.md`)과 겹치는 것: 그 강의는 평면을 ℝ² 로 두고 강체 운동을 (A, b), 반사를 Mir_W 로 적는다. 여기의 trs, turn, Ref_ℓ 과는 `plane-isometries-in-matrix-form` 의 ϖ 로 잇는다. 그 강의의 **닮음 켤레**는 닮음사상에 의한 켤레이다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: **볼록 사각형**은 순서 있는 네 점이고 그 강의의 **볼록다각형**은 점의 집합이다. 방심 I_A 와 구점원의 H_A 는 그 강의에서 단체 A 의 반열린 조각의 기호이다(`half-open-decomposition`).
 - 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: `similarity-of-rn` 의 닮음사상은 ℂ 에서 `similarity-of-the-plane` 과 같다(그 항목의 (4)). `sierpinski-triangle` 의 λ_i(y) 는 `barycentric-coordinates-of-a-triangle` 과 같은 수를 ℝ² 에서 적은 것이다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 여기의 등거리사상은 거리를 보존하는 함수이고 그 강의의 **리만 등거리사상**(`isometry-of-riemannian-manifolds`)은 계량을 보존하는 미분동형이다. **평행하다**는 거기서 벡터장에 쓴다(`parallel-transport`).
 
 ## 증명되어 번호로 인용하는 것
 

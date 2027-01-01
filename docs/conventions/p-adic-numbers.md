@@ -64,6 +64,7 @@ p진수 입문 강의 전체에서 지킨 것: **받아들이는 사실을 새�
 - **이차 어림**은 `taylor-lemma-for-p-adic-polynomials` (1)의 등식이고 급수와 멱급수의 테일러 정리가 아니다.
 - 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: x_S 는 거기서 S ⊆ ℕ 가 정하는 리우빌 수(실수)이고(`liouville-numbers-are-equinumerous-with-reals`), 이 강의의 x_S(`p-adic-integers-are-uncountable`)는 p진 정수이다. "지수 μ 로 근사된다"의 지수는 p 의 지수가 아니다.
 - `hensel-lemma` 의 뉴턴 방법과 수치해석 입문(`numerical-analysis-intro.md`)의 **뉴턴 방법**(`newton-method`, 보통 절댓값)은 식이 같고 수렴의 근거가 다르다. 인용할 때 어느 것인지 적는다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 그 강의의 지수 사상 exp_p(`exponential-map-of-a-riemannian-manifold`)의 첨자 p 는 다양체의 점이고, p진 지수함수 exp_p 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 
