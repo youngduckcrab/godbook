@@ -15,13 +15,21 @@ sources:
     checked: original
     note: "사영평면, 3차원 사영공간, 평평한 토러스로 방향, 짝수 차원, 양의 곡률이라는 가정이 각각 필요하다고 적는다. 이 항목의 (4)는 앞의 두 예를 모든 짝수 차원과 3 이상의 모든 홀수 차원으로 넓히고, 홀수 차원에서 방향을 줄 수 있다는 것을 증명한다."
   - ref: chua-riemannian-geometry
-    loc: "보네–마이어스 정리의 증명 바로 다음 문장 (원고 2014행)"
+    loc: "Bonnet–Myers diameter theorem 소소절의 마지막 문장 (원고 2014행)"
     checked: original
     note: "리치 곡률이 양의 정부호라는 가정만으로는 모자란다는 것을 쉬운 연습으로 남긴다. (1)의 포물면은 그 답의 하나이다."
   - ref: bishop-riemannian-geometry
-    loc: "7.2 Loops and Closed Geodesics, Problem 7.10, p.50"
+    loc: "7.2 Loops and Closed Geodesics, Problem 7.10, Problem 7.11, p.50"
     checked: original
-    note: "짝수 차원이고 콤팩트이며 방향을 줄 수 없고 곡률이 양수이면 기본군의 원소가 둘이라는 것을 연습문제로 낸다. (4)의 짝수 차원의 예는 이것과 맞는다. 연습문제의 일반적인 진술은 이 항목에서 다루지 않는다."
+    note: "짝수 차원이고 콤팩트이며 방향을 줄 수 없고 곡률이 양수이면 기본군의 원소가 둘이라는 것을 연습문제로 낸다. 홀수 차원이고 콤팩트이며 곡률이 양수이면 방향을 줄 수 있다는 것도 연습문제로 낸다. (4)의 두 경우는 이것들과 맞는다. 연습문제의 일반적인 진술은 이 항목에서 다루지 않는다."
+  - ref: chua-riemannian-geometry
+    loc: "Introduction to Bochner's method 소절의 따름정리 (원고 2801–2834행); The Cheeger–Gromoll splitting theorem 절의 따름정리 (원고 3599–3616행)"
+    checked: original
+    note: "앞의 따름정리는 콤팩트이고 방향이 있는 다양체의 리치 곡률이 모든 점에서 양수이면 1차 드람 코호몰로지가 0이라는 것이다. 뒤의 따름정리는 콤팩트이고 리치 곡률이 0 이상이며 어느 한 점에서 양수이면 기본군이 유한하다는 것이어서 (2)보다 가정이 약하다. 출처는 이것을 분해 정리로 증명하고, 이 항목은 모든 점에서 양수라고 가정하여 콤팩트 집합 위의 최솟값과 앞 항목의 정리로 증명한다."
+  - ref: martelli-geometric-topology
+    loc: "3.4.9 Real projective spaces, Proposition 3.4.15, p.96"
+    checked: original
+    note: "사영공간을 구면을 대척 사상으로 나눈 몫으로 정하고, 짝수 차원에서 상수곡률 1을 갖는 완비 다양체가 구면과 사영공간뿐이라는 것을 증명한다. 증명에서 사영공간의 군은 방향을 뒤집는 사상이 만드는 것으로 나오며, (4)의 (i)과 맞는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

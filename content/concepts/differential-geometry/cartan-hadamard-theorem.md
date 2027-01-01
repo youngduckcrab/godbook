@@ -11,9 +11,9 @@ requires: [exponential-map-of-a-riemannian-manifold, conjugate-points-along-a-ge
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Hadamard–Cartan theorem 소소절 (원고 2016–2085행)"
+    loc: "Hadamard–Cartan theorem 소소절 (원고 2017–2085행)"
     checked: original
-    note: "K ≤ 0인 완비 다양체에서 지수 사상이 피복 사상이라는 것과 단일연결이면 ℝⁿ과 미분동형이라는 것이 있다. 켤레점이 없다는 것에서 계량을 끌어오고, 원점에서 나가는 직선이 측지선이므로 끌어온 계량이 완비라는 증명의 흐름이 같다. 피복 사상이라는 마지막 단계에 이 항목은 국소 등거리사상에 대한 앞 항목의 정리를 쓴다."
+    note: "K ≤ 0인 완비 다양체에서 지수 사상이 피복 사상이라는 것과 단일연결이면 ℝⁿ과 미분동형이라는 것이 있다. 켤레점이 없다는 것에서 계량을 끌어오고, 원점에서 나가는 직선이 측지선이므로 끌어온 계량이 완비라는 증명의 흐름이 같다. 완비 다양체에서 나가는 국소 등거리사상이 피복 사상이라는 사실로 끝맺는 것도 같다. 출처는 그것을 같은 소소절의 따름정리로 두고, 이 항목은 앞 항목의 정리를 쓴다."
   - ref: bishop-riemannian-geometry
     loc: "9.1 Hadamard manifolds, Theorem 9.2, p.55"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "Riemannian manifolds with nonpositive sectional curvature 절의 첫 문단, p.18"
     checked: original
     note: "보편 피복 공간이 ℝⁿ과 미분동형이라는 꼴로 적혀 있다."
+  - ref: martelli-geometric-topology
+    loc: "1.7.3 Aspherical cell-complexes, Theorem 1.7.9, p.39"
+    checked: original
+    note: "K ≤ 0인 완비 다양체의 보편 피복 공간이 ℝⁿ과 미분동형이라는 꼴로 적고, 지수 사상의 미분이 어디에서나 가역이고 지수 사상이 피복 사상이라는 증명의 개요를 붙인다. (2)와 (3)의 내용이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

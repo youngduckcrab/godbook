@@ -11,17 +11,17 @@ requires: [ricci-and-scalar-curvature, sectional-curvature, riemannian-geodesic,
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Bonnet–Myers diameter theorem 소소절의 마지막 정리와 증명 (원고 1951–2014행)"
+    loc: "Bonnet–Myers diameter theorem 소소절의 구면의 예 (원고 1922–1935행), 마지막 정리와 증명 (원고 1951–2013행)"
     checked: original
-    note: "(2)의 진술과 사인을 곱한 평행한 벡터장을 모두 더하는 증명이 같다. 출처는 길이의 둘째 변분을 쓰고 가장 짧은 측지선에서 그 값이 0 이상이라는 것에서 L ≤ πr 를 얻는다. 이 항목은 가장 짧다는 가정 없이 더 짧은 곡선이 있다는 (1)을 먼저 에너지의 둘째 변분으로 증명하고 거기에서 (2)를 얻는다. 출처의 증명 끝의 식에 나오는 (n−1)π²/L 은 (n−1)π²/L² 이어야 한다. 출처의 정리에는 기본군이 유한하다는 결론도 들어 있다."
+    note: "(2)의 진술과 사인을 곱한 평행한 벡터장을 모두 더하는 증명이 같다. 출처는 길이의 둘째 변분을 쓰고 가장 짧은 측지선에서 그 값이 0 이상이라는 것에서 L ≤ πr 를 얻는다. 이 항목은 가장 짧다는 가정 없이 더 짧은 곡선이 있다는 (1)을 먼저 에너지의 둘째 변분으로 증명하고 거기에서 (2)를 얻는다. 출처의 증명 끝의 식에 나오는 (n−1)π²/L 은 (n−1)π²/L² 이어야 한다. 출처의 정리에는 기본군이 유한하다는 결론도 들어 있다. 구면의 예는 반지름이 r인 구면에서 두 점 사이의 거리의 최댓값이 πr라고 증명 없이 적으며, (4)와 같은 내용이다."
   - ref: bishop-riemannian-geometry
     loc: "9.1 Hadamard manifolds, Theorem 9.3, pp.55–56"
     checked: original
     note: "r 대신 c = r⁻² 으로 적었다. 출처는 같은 벡터장으로 길이 πr 안에 켤레점이 있다는 것을 보인다. 이 항목은 켤레점을 쓰지 않는다. 출처는 차원이 2인 경우가 보네의 정리라고 적는다."
   - ref: mantegazza-oronzio-distance-functions
-    loc: "The Bonnet–Myers theorem and Synge's lemma 절, Theorem 4.2, p.17"
+    loc: "The Bonnet–Myers theorem and Synge's lemma 절, Theorem 4.2, p.17, Lemma 4.3, p.18"
     checked: original
-    note: "(2)와 (4)의 내용이 있다. 출처의 증명은 거리 함수의 등위면의 평균곡률에 대한 부등식을 쓰며, 이 항목의 증명과 다르다."
+    note: "(2)와 (4)의 내용이 있다. 출처의 증명은 거리 함수의 등위면의 평균곡률에 대한 부등식을 쓰며, 이 항목의 증명과 다르다. Lemma 4.3은 단면곡률이 양수 k 이상일 때의 같은 결론이고, (3)을 (2)에 쓴 것과 같다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

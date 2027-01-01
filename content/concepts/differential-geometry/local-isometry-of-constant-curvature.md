@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "상수곡률 k인 다양체의 모든 점에 모형 공간의 열린집합과 등거리인 근방이 있다는 진술이 같다. 출처는 거리함수의 헤세 형식으로 극좌표에서 계량의 성분이 만족하는 미분방정식을 풀고, 이 항목은 야코비 장으로 지수 사상의 미분을 계산한다. 이 항목의 (1)은 정규 공 밖에서도 쓸 수 있게 두 지수 사상이 정의된 곳이면 어디서나 성립하는 꼴로 적었다."
   - ref: chua-differential-geometry
-    loc: "Curvature 소절, 평탄한 계량의 정의와 정리 (원고 4049–4170행)"
+    loc: "Curvature 소절, 평탄한 계량의 정의와 정리 (원고 4049–4169행)"
     checked: original
     note: "평탄한 것과 국소적으로 ℝⁿ과 등거리인 것이 같다는 정리가 있다. 출처는 평행 운반으로 서로 가환인 정규직교 벡터장을 만들어 좌표를 얻는다. 이 항목은 k = 0인 경우로 얻는다."
   - ref: martelli-geometric-topology
-    loc: "1.2.10 Constant sectional curvature, p.21"
+    loc: "1.2.10 Constant sectional curvature, p.21; 2장의 첫 문단, p.45; 3.1.1 Hyperbolic, flat, and elliptic manifolds, Definition 3.1.1, p.73"
     checked: original
-    note: "상수곡률의 정의와, 유클리드 공간과 반지름이 R인 구면의 곡률의 값을 견주었다."
+    note: "p.21은 상수곡률의 정의와, 유클리드 공간과 반지름이 R인 구면의 곡률의 값을 적는다. p.45는 구면, 유클리드 공간, 쌍곡공간이 완비이고 단일연결이며 상수곡률을 갖는다고 적고, (3)이 그 내용이다. Definition 3.1.1은 쌍곡다양체와 평탄한 다양체와 타원다양체를 모형 공간의 열린집합과 등거리인 열린집합으로 덮이는 것으로 정하며, (4)는 그 조건이 상수곡률과 같다는 것이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

@@ -11,9 +11,9 @@ requires: [shortest-loop-in-a-homotopy-class, sectional-curvature, parallel-tran
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Synge's theorem 소소절 (원고 1647–1732행)"
+    loc: "Synge's theorem 소소절 (원고 1647–1724행)"
     checked: original
-    note: "진술과 증명의 뼈대가 같다. 출처는 수직 공간 위의 한 바퀴 평행 운반이 고윳값 1을 갖는다는 것을 연습으로 남기고 길이의 둘째 변분을 쓴다. 이 항목은 그 고윳값을 행렬식의 계산으로 증명하고 에너지의 둘째 변분을 쓴다. 출처는 가장 짧은 고리가 있다는 보조정리도 이 자리에서 증명한다."
+    note: "진술과 증명의 뼈대가 같다. 출처는 수직 공간 위의 한 바퀴 평행 운반이 고윳값 1을 갖는다는 것을 연습으로 남기고 길이의 둘째 변분을 쓴다. 이 항목은 그 고윳값을 행렬식의 계산으로 증명하고 에너지의 둘째 변분을 쓴다. 출처는 가장 짧은 고리가 있다는 보조정리도 이 자리에서 증명한다. 평평한 토러스로 곡률이 0이면 안 된다는 것을 보이는 것은 반례 '곡률이 0인 평면을 허용하면'과 같다."
   - ref: bishop-riemannian-geometry
     loc: "7.2 Loops and Closed Geodesics, Theorem 7.9, p.50"
     checked: original

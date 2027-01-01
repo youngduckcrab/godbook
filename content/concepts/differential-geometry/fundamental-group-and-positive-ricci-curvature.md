@@ -11,7 +11,7 @@ requires: [homotopy-of-nearby-loops, shortest-loop-in-a-homotopy-class, fundamen
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Bonnet–Myers diameter theorem 소소절의 마지막 정리와 증명의 마지막 문단 (원고 1951–2014행)"
+    loc: "Bonnet–Myers diameter theorem 소소절의 마지막 정리와 증명의 마지막 문단 (원고 1951–2013행)"
     checked: original
     note: "(3)의 결론이 있다. 출처는 보편 피복 공간에 계량을 끌어와 그것도 콤팩트라는 것을 보이고, 섬유가 콤팩트 공간의 닫힌 이산 부분집합이므로 유한하다고 한다. 이 항목은 보편 피복 공간을 쓰지 않고, 길이가 유계인 고리의 경로류가 유한 개라는 (1)과 짧은 대표가 있다는 (2)로 증명한다."
   - ref: mantegazza-oronzio-distance-functions

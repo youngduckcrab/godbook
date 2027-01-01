@@ -11,13 +11,13 @@ requires: [local-isometry-of-constant-curvature, sectional-curvature, hopf-rinow
 proof: full
 sources:
   - ref: martelli-geometric-topology
-    loc: "2장의 첫 문단, p.45; 3.1.1 Hyperbolic, flat, and elliptic manifolds, Theorem 3.1.2, pp.73–74"
+    loc: "2장의 첫 문단, p.45; 3.1.1 Hyperbolic, flat, and elliptic manifolds, Theorem 3.1.2, pp.73–74; 3.1.2 Complete hyperbolic manifolds, Proposition 3.1.3, Remark 3.1.5, pp.74–75"
     checked: original
-    note: "차원이 2 이상이면 곡률이 1, 0, −1인 완비 단일연결 다양체가 하나씩뿐이라는 진술이 p.45에 있다. Theorem 3.1.2는 완비 단일연결 쌍곡다양체가 쌍곡공간과 등거리라는 것을, 작은 등거리사상을 경로를 따라 이어 붙여 증명하고 평탄한 경우와 양의 경우에도 같은 증명이 통한다고 적는다. 이 항목은 반대쪽으로, 모형 공간에서 다양체로 가는 사상을 지수 사상으로 만든다."
+    note: "차원이 2 이상이면 곡률이 1, 0, −1인 완비 단일연결 다양체가 하나씩뿐이라는 진술이 p.45에 있다. Theorem 3.1.2는 완비 단일연결 쌍곡다양체가 쌍곡공간과 등거리라는 것을, 작은 등거리사상을 경로를 따라 이어 붙여 증명하고 평탄한 경우와 양의 경우에도 같은 증명이 통한다고 적는다. Proposition 3.1.3과 Remark 3.1.5는 단일연결이 아닌 완비 다양체를 모형 공간을 등거리사상의 군으로 나눈 몫으로 적으며, (1)의 피복에 해당한다. 이 항목은 반대쪽으로, 모형 공간에서 다양체로 가는 사상을 지수 사상으로 만든다."
   - ref: martelli-geometric-topology
-    loc: "3.4.9 Real projective spaces의 첫 문단, p.96"
+    loc: "3.4.9 Real projective spaces의 첫 문단과 Proposition 3.4.15, p.96"
     checked: original
-    note: "곡률이 1인 완비 다양체가 콤팩트이고 기본군이 유한하다는 것을, 콤팩트 다양체 사이의 피복의 장수가 유한하다는 것에서 얻는다. 이 항목은 유한하다는 것을 리치 곡률에 대한 정리에서 얻고 장수와 견준다."
+    note: "곡률이 1인 완비 다양체가 콤팩트이고 기본군이 유한하다는 것을, 콤팩트 다양체 사이의 피복의 장수가 유한하다는 것에서 얻는다. 이 항목은 유한하다는 것을 리치 곡률에 대한 정리에서 얻고 장수와 견준다. Proposition 3.4.15는 짝수 차원에서 그런 다양체가 구면과 사영공간뿐이라는 것을 직교행렬의 고윳값으로 증명한다. 예시 '짝수 차원이고 방향을 줄 수 있으면'은 방향을 줄 수 있는 경우를 싱의 정리로 얻는다."
   - ref: mantegazza-oronzio-distance-functions
     loc: "4절, Riemannian manifolds with constant sectional curvature의 첫 문단, p.16"
     checked: original

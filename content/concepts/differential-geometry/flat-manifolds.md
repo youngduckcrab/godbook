@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "ℝ²를 정수 격자로 나눈 평평한 토러스가 국소적으로 ℝ²와 등거리이지만 위상동형은 아니라는 예가 있다. 이 항목은 몫 대신 ℝ⁴ 안의 토러스를 쓰고, 두 공간이 다르다는 것을 단일연결로 가른다."
   - ref: martelli-geometric-topology
-    loc: "3.1.1 Hyperbolic, flat, and elliptic manifolds, pp.73–74; 3.4.8 Flat tori, p.95"
+    loc: "3.1.1 Hyperbolic, flat, and elliptic manifolds, pp.73–74; 3.4.8 Flat tori, pp.95–96; 3.5.5 Cone manifolds, pp.100–101"
     checked: original
-    note: "평탄한 다양체를 ℝⁿ의 열린집합과 등거리인 열린집합으로 덮이는 연결 다양체로 정의하고, 완비이고 단일연결이면 ℝⁿ과 등거리라고 적는다. (1)은 지수 사상으로 증명한다. 평평한 토러스는 ℝⁿ을 정수만큼의 평행이동으로 나눈 것으로 나온다."
+    note: "평탄한 다양체를 ℝⁿ의 열린집합과 등거리인 열린집합으로 덮이는 연결 다양체로 정의하고, 완비이고 단일연결이면 ℝⁿ과 등거리라고 적는다. (1)은 지수 사상으로 증명한다. 평평한 토러스는 ℝⁿ을 정수만큼의 평행이동으로 나눈 것으로 나오고, 원기둥은 평면을 평행이동 하나가 만드는 군으로 나눈 것으로 나온다. 3.5.5는 꼭짓점 둘레의 각이 2π가 아닌 점을 허용한 평탄한 다양체를 정하며, 예시 '부채꼴을 말아 만든 원뿔'의 꼭짓점이 그런 점이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01
