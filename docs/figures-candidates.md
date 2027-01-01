@@ -61,17 +61,17 @@
 | [x] | fourier-partial-sums | 푸리에 급수의 부분합 | fourier-series | 톱니 모양 함수와 부분합 N = 1, 2, 4, 8, 더해지는 사인 물결 | 조작으로 만듦 |
 | [x] | inscribed-angle-theorem | 원주각과 중심각 | euclidean-geometry | 한 현에 대한 원주각 셋과 중심각, 반대쪽 호의 경우 | 조작으로 만듦 |
 | [x] | addition-on-elliptic-curve | 타원곡선의 덧셈 | elliptic-curves-intro | y² = x³ − 2x + 2 꼴의 실곡선에서 두 점의 합, 배점, 서로 반대인 두 점의 세 경우 | 조작으로 만듦 |
-| [ ] | morley-theorem | 몰리의 삼등분선 정리 | euclidean-geometry | 각의 삼등분선 여섯 개와 가운데 정삼각형 | 조작: 꼭짓점을 끌어도 가운데 삼각형은 정삼각형이다 |
+| [x] | morley-theorem | 몰리의 삼등분선 정리 | euclidean-geometry | 각의 삼등분선 여섯 개와 가운데 정삼각형 | 조작으로 만듦 |
 | [x] | classification-of-frieze-groups | 띠무늬군의 분류 | symmetry-of-plane-and-space | 두 줄에 점을 찍은 일곱 띠무늬와 저마다의 대칭 표시 | 정적으로 만듦 |
 | [x] | regular-hyperbolic-tilings | 쌍곡 정다각형의 타일 깔기 | hyperbolic-geometry-intro | 원판 모형의 (n, k) = (5, 4), (7, 3), (4, 5) 타일 깔기 | 조작으로 만듦 |
 | [ ] | rotation-system | 다트와 회전계 | graph-theory-2 | 꼭짓점마다 변의 순환 순서를 화살표로 적은 K₄, 다음 변을 찾는 규칙 | 정적 |
 | [x] | classification-of-connected-dynkin-diagrams | 연결된 딘킨 도형의 분류 | lie-algebras-and-root-systems | A_n 부터 G₂ 까지의 딘킨 도형과 화살표 방향 | 조작으로 만듦 |
 | [x] | covering-relation-and-hasse-diagram | 바로 위에서 덮는 관계와 하세 도형 | posets-and-matroids | 12 의 약수, {1,2,3} 의 부분집합, N₅ 의 하세 도형 | 조작으로 만듦 |
 | [ ] | problem-of-apollonius | 아폴로니우스 문제 | euclidean-geometry | 떨어진 세 원과 그것에 접하는 여덟 원, 안팎으로 접하는 부호로 묶은 네 쌍 | 정적 |
-| [ ] | feuerbach-theorem | 포이어바흐 정리 | euclidean-geometry | 구점원과 내접원, 방접원 셋이 접하는 그림과 접점 네 개 | 정적 |
+| [x] | feuerbach-theorem | 포이어바흐 정리 | euclidean-geometry | 구점원과 내접원, 방접원 셋이 접하는 그림과 접점 네 개 | 조작으로 만듦 |
 | [x] | dirichlet-kernel | 디리클레 핵 | fourier-series | N = 3, 8 인 디리클레 핵의 그래프와 절댓값 아래의 넓이 | 조작으로 만듦 |
-| [ ] | euler-line | 무게중심과 수심, 오일러 직선 | euclidean-geometry | 외심, 무게중심, 수심이 놓인 직선과 1 : 2 의 비 | 조작: 꼭짓점을 끈다 |
-| [ ] | power-of-a-point | 점의 원에 대한 방멱 | euclidean-geometry | 원 안의 점과 밖의 점에서 그은 두 할선, 밖의 점에서 그은 접선의 길이 | 조작: 점과 할선을 돌려도 두 길이의 곱이 그대로이다 |
+| [x] | euler-line | 무게중심과 수심, 오일러 직선 | euclidean-geometry | 외심, 무게중심, 수심이 놓인 직선과 1 : 2 의 비 | 조작으로 만듦 |
+| [x] | power-of-a-point | 점의 원에 대한 방멱 | euclidean-geometry | 원 안의 점과 밖의 점에서 그은 두 할선, 밖의 점에서 그은 접선의 길이 | 조작으로 만듦 |
 | [ ] | torus-knots | 토러스 매듭 | knot-theory-intro | (2, 3), (2, 5), (3, 4) 토러스 매듭의 땋임 닫힘과 원환면 위의 그림 | 정적 |
 | [x] | tricoloring-examples | 세잎매듭은 자명하지 않다 | knot-theory-intro | 세잎매듭의 3-색칠과 교차점에서의 조건 2y = x + z | 조작으로 만듦 |
 | [ ] | unoriented-diagram-and-smoothing | 방향을 잊은 다이어그램과 풀기 | knot-theory-intro | 교차점 하나의 두 가지 풀기와 세잎매듭의 여덟 상태, 상태마다 원의 개수 | 정적 |
@@ -84,13 +84,13 @@
 | [ ] | gauss-curvature-and-local-shape | 가우스 곡률의 부호와 접평면 근처의 모양 | differential-geometry-of-surfaces | K > 0, K < 0, K = 0 인 점에서 곡면과 접평면의 위치 | 정적 |
 | [ ] | morse-functions-and-index-sum | 모스 함수의 임계점과 지표의 합 | differential-topology-intro | 세운 원환면 위의 높이함수, 임계점 네 개와 높이마다의 준위 곡선 | 조작: 높이를 올리며 아래쪽 집합이 바뀌는 것을 본다 |
 | [x] | index-of-an-isolated-zero | 고립 영점의 지표 | differential-topology-intro | 지표 1(샘, 소용돌이), −1(안장), 2(쌍극)인 벡터장과 원을 한 바퀴 돌 때의 벡터의 회전 | 조작으로 만듦 |
-| [ ] | simplex-method-examples | 심플렉스 방법의 예 | convexity-and-linear-programming | 두 변수 문제 셋의 가능 영역과 심플렉스 방법이 옮겨 가는 꼭짓점 | 정적 |
-| [ ] | pick-theorem | 픽의 정리 | convex-polytopes-and-lattice-points | 격자다각형 하나의 내부점과 경계점, 기본 삼각형 분할 | 조작: 꼭짓점을 격자점으로 끌면 세 수가 바뀐다 |
-| [ ] | desargues-theorem | 데자르그 정리 | plane-algebraic-curves | 한 점에서 본 두 삼각형과 대응변의 세 교점이 놓인 직선 | 조작: 꼭짓점을 끈다 |
-| [ ] | pascal-theorem | 파스칼 정리와 그 역 | plane-algebraic-curves | 타원에 내접한 육각형과 대변의 세 교점이 놓인 직선 | 조작: 타원 위의 점을 끈다 |
-| [ ] | group-law-on-a-plane-cubic | 삼차곡선 위의 군 | plane-algebraic-curves | 매끄러운 삼차곡선에서 현과 접선으로 더하기, 기준점이 무한원점이 아닌 경우 | 정적 |
-| [ ] | singular-point-examples | 특이점의 예 | plane-algebraic-curves | 마디 삼차곡선, 첨점 삼차곡선, 특이점이 셋인 사차곡선의 실수점과 접선 | 정적 |
-| [ ] | minkowski-convex-body-theorem | 민코프스키 볼록체 정리 | number-fields | 정수 격자 위의 원점 대칭 볼록집합, 절반으로 줄여 옮긴 것의 겹침 | 조작: 타원의 모양과 넓이를 바꿔 4 를 넘으면 격자점이 들어온다 |
+| [x] | simplex-method-examples | 심플렉스 방법의 예 | convexity-and-linear-programming | 두 변수 문제 셋의 가능 영역과 심플렉스 방법이 옮겨 가는 꼭짓점 | 조작으로 만듦 |
+| [x] | pick-theorem | 픽의 정리 | convex-polytopes-and-lattice-points | 격자다각형 하나의 내부점과 경계점, 기본 삼각형 분할 | 조작으로 만듦 |
+| [x] | desargues-theorem | 데자르그 정리 | plane-algebraic-curves | 한 점에서 본 두 삼각형과 대응변의 세 교점이 놓인 직선 | 조작으로 만듦 |
+| [x] | pascal-theorem | 파스칼 정리와 그 역 | plane-algebraic-curves | 타원에 내접한 육각형과 대변의 세 교점이 놓인 직선 | 조작으로 만듦 |
+| [x] | group-law-on-a-plane-cubic | 삼차곡선 위의 군 | plane-algebraic-curves | 매끄러운 삼차곡선에서 현과 접선으로 더하기, 기준점이 무한원점이 아닌 경우 | 조작으로 만듦 |
+| [x] | singular-point-examples | 특이점의 예 | plane-algebraic-curves | 마디 삼차곡선, 첨점 삼차곡선, 특이점이 셋인 사차곡선의 실수점과 접선 | 조작으로 만듦 |
+| [x] | minkowski-convex-body-theorem | 민코프스키 볼록체 정리 | number-fields | 정수 격자 위의 원점 대칭 볼록집합, 절반으로 줄여 옮긴 것의 겹침 | 조작으로 만듦 |
 | [ ] | partial-derivatives-without-differentiability | 방향 미분계수가 모두 있어도 미분가능하지 않은 예 | multivariable-analysis | x³/(x²+y²) 의 곡면과 원점에서 편도함수가 정하는 평면, 모든 방향의 접선이 평면을 이루지 않음 | 정적 |
 | [x] | newton-method | 뉴턴 방법 | numerical-analysis-intro | 볼록함수의 접선을 따라 근으로 가는 네 단계와 되풀이에 갇히는 출발점 | 조작으로 만듦 |
 | [x] | runge-phenomenon | 룽게 현상 | numerical-analysis-intro | 1/(1+25x²) 의 등간격 보간 5, 9, 13 차와 체비쇼프 마디 보간 | 조작으로 만듦 |
