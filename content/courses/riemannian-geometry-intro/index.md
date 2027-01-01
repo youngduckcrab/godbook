@@ -7,13 +7,12 @@ order: 101
 track: 해석
 requires: [language-of-math, analysis-intro, series-and-power-series, complex-numbers, topology-intro, metric-spaces-and-completeness, topology-2, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces, calculus-of-variations-intro, homotopy-and-fundamental-group, free-groups-and-covering-spaces, matrix-groups-and-lie-algebras, differential-topology-intro, hyperbolic-geometry-intro, simplicial-homology-2, ordinary-differential-equations, dynamical-systems-intro, control-theory-intro]
 status: in-progress
-planned_units:
-  - 곡률과 위상
+planned_units: []
 ---
 
 지구 표면의 두 도시 사이를 가장 짧게 가는 길은 어떻게 찾을까요? 지구를 뚫고 갈 수는 없으므로 공간의 곧은 선분은 답이 아닙니다. 곡면을 떠나지 않고 길이를 재려면 곡면의 점마다 속도의 크기를 재는 자가 있어야 합니다. 리만 기하는 이 자를 먼저 주고 시작합니다. 곡면이 공간 안에서 어떻게 휘어 있는지는 몰라도, 자만 있으면 거리와 가장 짧은 길과 곡률을 말할 수 있습니다. 곡면의 미분기하에서 본 빼어난 정리가 이런 기하가 가능하다는 첫 신호였습니다.
 
-첫 단원은 다양체의 접공간마다 내적을 주는 리만 계량을 정의하고, 곡선의 길이와 두 점 사이의 거리를 얻습니다. 둘째 단원은 벡터장을 벡터장 방향으로 미분하는 접속을 정하고, 계량과 어울리는 접속이 하나뿐임을 봅니다. 셋째 단원은 곧은 선의 구실을 하는 측지선과 그것으로 만든 좌표인 지수 사상을 다루고, 넷째 단원은 측지선을 끝없이 늘일 수 있다는 것과 거리공간으로서의 완비가 같다는 정리를 증명합니다. 다섯째 단원의 주제는 곡률이고, 여섯째 단원은 부분다양체의 곡률과 곡률이 상수인 모형을 계산합니다. 일곱째 단원은 이웃한 측지선이 벌어지는 모양과 길이의 변분을 조사합니다. 마지막 단원은 이것을 모아 곡률의 부호가 다양체 전체의 모양을 제한한다는 정리들을 증명합니다.
+첫 단원은 다양체의 접공간마다 내적을 주는 리만 계량을 정의하고, 곡선의 길이와 두 점 사이의 거리를 얻습니다. 둘째 단원은 벡터장을 벡터장 방향으로 미분하는 접속을 정하고, 계량과 어울리는 접속이 하나뿐임을 봅니다. 셋째 단원은 곧은 선의 구실을 하는 측지선과 그것으로 만든 좌표인 지수 사상을 다루고, 넷째 단원은 측지선을 끝없이 늘일 수 있다는 것과 거리공간으로서의 완비가 같다는 정리를 증명합니다. 다섯째 단원의 주제는 곡률이고, 여섯째 단원은 부분다양체의 곡률과 곡률이 상수인 모형을 계산합니다. 일곱째 단원은 이웃한 측지선이 벌어지는 모양과 길이의 변분을 조사합니다. 마지막 단원은 이것을 모아 곡률의 부호가 다양체 전체의 모양을 제한한다는 정리들을 증명하고, 곡률이 상수인 완비 연결 다양체를 구면과 유클리드 공간과 쌍곡공간이 덮는다는 것을 보입니다.
 
 다양체는 모두 $\mathbb{R}^N$의 부분집합입니다. 그러나 계량은 $\mathbb{R}^N$의 내적을 제한한 것일 필요가 없고 아무 매끄러운 계량이어도 됩니다. 다양체가 $\mathbb{R}^N$ 안에 있다는 것은 접공간과 매끄러운 사상을 구체적인 벡터와 함수로 적는 데에 씁니다. 차원은 늘 $1$ 이상이고, 합은 아인슈타인 규약 없이 $\sum$으로 적습니다.
 
