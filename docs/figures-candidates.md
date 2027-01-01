@@ -18,7 +18,7 @@
 - 옆 항목의 그림에서 증명의 한 단계만 다루는 것. 한 생각에 그림 하나를 두고, 그 생각이 가장 잘 드러나는 항목을 골랐다.
 - 가환 그림처럼 본문의 식으로 이미 적히는 것.
 
-**표의 강의 id** 는 그 항목이 처음 나오는 강의이다. 여러 강의가 함께 쓰는 항목도 한 번만 적었다. **정적/조작**: 기본은 정적이고, 무엇을 움직이면 더 배우는 것만 조작으로 적고 움직일 것을 붙였다.
+**표의 강의 id** 는 그 항목이 처음 나오는 강의이다. 여러 강의가 함께 쓰는 항목도 한 번만 적었다. **정적/조작**: 기본은 정적이고, 무엇을 움직이면 더 배우는 것만 조작으로 적고 움직일 것을 붙였다. **2027-01-01 뒤로는 "정적"이라고 적힌 것도 의미 있는 변수가 있으면 독자가 바꾸게 만든다(`docs/figures.md` 의 기준).**
 
 ## A. 그림 없이는 이해가 크게 어렵다 (82개)
 
@@ -26,8 +26,8 @@
 |---|---|---|---|---|---|
 | [x] | reidemeister-moves | 라이데마이스터 움직임 | knot-theory-intro | 세 가지 움직임의 전과 후를 가닥 그림으로 나란히 | 정적으로 만듦 |
 | [ ] | seventeen-wallpaper-groups | 벽지군은 열일곱 가지 | symmetry-of-plane-and-space | 열일곱 종류의 무늬를 작은 칸으로 늘어놓고 칸마다 격자, 회전 중심(2·3·4·6), 거울, 미끄럼 거울을 표시 | 정적 |
-| [x] | planar-equilibrium-types | 평면의 평형점의 종류 | dynamical-systems-intro | 고윳값 꼴마다의 위상 그림(결절, 안장, 초점, 중심, 퇴화)을 대각합·행렬식 평면 위에 배치 | 정적으로 만듦 |
-| [x] | mandelbrot-set | 망델브로 집합 | fractal-geometry-intro | c 평면에서 zₙ 의 절댓값이 2 를 넘을 때까지의 횟수로 칠한 그림, 실수축의 −2 와 1/4 표시 | 정적으로 만듦 |
+| [x] | planar-equilibrium-types | 평면의 평형점의 종류 | dynamical-systems-intro | 고윳값 꼴마다의 위상 그림(결절, 안장, 초점, 중심, 퇴화)을 대각합·행렬식 평면 위에 배치 | 조작으로 만듦 |
+| [x] | mandelbrot-set | 망델브로 집합 | fractal-geometry-intro | c 평면에서 zₙ 의 절댓값이 2 를 넘을 때까지의 횟수로 칠한 그림, 실수축의 −2 와 1/4 표시 | 조작으로 만듦 |
 | [x] | nine-point-circle | 구점원 | euclidean-geometry | 예각삼각형의 세 변의 중점, 세 수선의 발, 수심과 꼭짓점의 중점 세 개를 지나는 원과 그 중심 | 조작으로 만듦 |
 | [ ] | koch-curve | 코흐 곡선 | fractal-geometry-intro | 0단계부터 5단계까지의 꺾은선 | 조작: 단계 수를 바꾸며 길이 (4/3)ⁿ 을 함께 보인다 |
 | [ ] | tiling-by-a-reflection-polygon | 반사 다각형의 타일 깔기 | hyperbolic-geometry-intro | 각이 π/2, π/3, π/7 인 쌍곡 삼각형을 반사해 채운 원판, 낱말의 길이로 칠함 | 정적 |
@@ -51,7 +51,7 @@
 | [ ] | elementary-biholomorphic-maps | 기본 함수가 주는 쌍정칙 함수 | complex-analysis-3 | z², exp z, 1/z, 케일리 변환이 직교하는 모눈을 옮긴 모습, 전후 나란히 | 정적 |
 | [ ] | fundamental-domain-of-sl2z | SL₂(ℤ) 의 기본 영역 | modular-forms-intro | 기본 영역과 S, T 로 옮긴 조각 열 몇 개, 꼭짓점 i 와 ρ | 정적 |
 | [ ] | filled-julia-set | z²+c 의 채워진 줄리아 집합 | fractal-geometry-intro | c = 0, −1, −0.12+0.75i, i 쯤과 집합이 흩어지는 c 하나의 채운 줄리아 집합 | 정적 |
-| [x] | sierpinski-triangle | 시에르핀스키 삼각형 | fractal-geometry-intro | 세 사상을 0~6번 되풀이한 그림과 세 조각의 색 구분 | 정적으로 만듦 |
+| [x] | sierpinski-triangle | 시에르핀스키 삼각형 | fractal-geometry-intro | 세 사상을 0~6번 되풀이한 그림과 세 조각의 색 구분 | 조작으로 만듦 |
 | [ ] | poincare-bendixson-theorem | 푸앵카레–벤딕손 정리 | plane-topology | 평형점이 없는 띠에 갇힌 해가 주기해로 감겨 가는 모습과 횡단 선분의 도착점 | 정적 |
 | [ ] | examples-of-theorema-egregium | 빼어난 정리의 예 | differential-geometry-of-surfaces | 현수면이 나선면으로 휘는 다섯 단계와 그 위의 같은 좌표선 | 조작: 움직이는 것은 휘는 정도를 나타내는 각 |
 | [ ] | covering-map | 피복 사상 | homotopy-and-fundamental-group | 실수 직선의 나선이 원을 덮는 그림, 고르게 덮이는 호와 그 위의 조각들 | 정적 |
@@ -60,10 +60,10 @@
 | [ ] | lotka-volterra-system | 로트카–볼테라 방정식 | dynamical-systems-intro | 제1사분면의 닫힌 궤도들과 평형점, 시간에 따른 두 값의 그래프 | 정적 |
 | [ ] | fourier-partial-sums | 푸리에 급수의 부분합 | fourier-series | 톱니 모양 함수와 부분합 N = 1, 2, 4, 8, 더해지는 사인 물결 | 조작: 움직이는 것은 항의 수 N |
 | [x] | inscribed-angle-theorem | 원주각과 중심각 | euclidean-geometry | 한 현에 대한 원주각 셋과 중심각, 반대쪽 호의 경우 | 조작으로 만듦 |
-| [x] | addition-on-elliptic-curve | 타원곡선의 덧셈 | elliptic-curves-intro | y² = x³ − 2x + 2 꼴의 실곡선에서 두 점의 합, 배점, 서로 반대인 두 점의 세 경우 | 정적으로 만듦 |
+| [x] | addition-on-elliptic-curve | 타원곡선의 덧셈 | elliptic-curves-intro | y² = x³ − 2x + 2 꼴의 실곡선에서 두 점의 합, 배점, 서로 반대인 두 점의 세 경우 | 조작으로 만듦 |
 | [ ] | morley-theorem | 몰리의 삼등분선 정리 | euclidean-geometry | 각의 삼등분선 여섯 개와 가운데 정삼각형 | 조작: 꼭짓점을 끌어도 가운데 삼각형은 정삼각형이다 |
 | [x] | classification-of-frieze-groups | 띠무늬군의 분류 | symmetry-of-plane-and-space | 두 줄에 점을 찍은 일곱 띠무늬와 저마다의 대칭 표시 | 정적으로 만듦 |
-| [x] | regular-hyperbolic-tilings | 쌍곡 정다각형의 타일 깔기 | hyperbolic-geometry-intro | 원판 모형의 (n, k) = (5, 4), (7, 3), (4, 5) 타일 깔기 | 정적으로 만듦 |
+| [x] | regular-hyperbolic-tilings | 쌍곡 정다각형의 타일 깔기 | hyperbolic-geometry-intro | 원판 모형의 (n, k) = (5, 4), (7, 3), (4, 5) 타일 깔기 | 조작으로 만듦 |
 | [ ] | rotation-system | 다트와 회전계 | graph-theory-2 | 꼭짓점마다 변의 순환 순서를 화살표로 적은 K₄, 다음 변을 찾는 규칙 | 정적 |
 | [ ] | classification-of-connected-dynkin-diagrams | 연결된 딘킨 도형의 분류 | lie-algebras-and-root-systems | A_n 부터 G₂ 까지의 딘킨 도형과 화살표 방향 | 정적 |
 | [ ] | covering-relation-and-hasse-diagram | 바로 위에서 덮는 관계와 하세 도형 | posets-and-matroids | 12 의 약수, {1,2,3} 의 부분집합, N₅ 의 하세 도형 | 정적 |
@@ -73,10 +73,10 @@
 | [ ] | euler-line | 무게중심과 수심, 오일러 직선 | euclidean-geometry | 외심, 무게중심, 수심이 놓인 직선과 1 : 2 의 비 | 조작: 꼭짓점을 끈다 |
 | [ ] | power-of-a-point | 점의 원에 대한 방멱 | euclidean-geometry | 원 안의 점과 밖의 점에서 그은 두 할선, 밖의 점에서 그은 접선의 길이 | 조작: 점과 할선을 돌려도 두 길이의 곱이 그대로이다 |
 | [ ] | torus-knots | 토러스 매듭 | knot-theory-intro | (2, 3), (2, 5), (3, 4) 토러스 매듭의 땋임 닫힘과 원환면 위의 그림 | 정적 |
-| [x] | tricoloring-examples | 세잎매듭은 자명하지 않다 | knot-theory-intro | 세잎매듭의 3-색칠과 교차점에서의 조건 2y = x + z | 정적으로 만듦 |
+| [x] | tricoloring-examples | 세잎매듭은 자명하지 않다 | knot-theory-intro | 세잎매듭의 3-색칠과 교차점에서의 조건 2y = x + z | 조작으로 만듦 |
 | [ ] | unoriented-diagram-and-smoothing | 방향을 잊은 다이어그램과 풀기 | knot-theory-intro | 교차점 하나의 두 가지 풀기와 세잎매듭의 여덟 상태, 상태마다 원의 개수 | 정적 |
 | [ ] | planar-rotation-system | 평면 회전계 | graph-theory-2 | K₄ 의 평면 회전계와 면을 도는 걸음, 회전 하나를 뒤집어 면의 수가 줄어든 경우 | 정적 |
-| [x] | five-plane-lattice-types | 평면 격자의 다섯 유형 | symmetry-of-plane-and-space | 빗꼴, 직사각, 마름모, 정사각, 육각 격자의 점과 기저, 가장 짧은 벡터, 거울 | 정적으로 만듦 |
+| [x] | five-plane-lattice-types | 평면 격자의 다섯 유형 | symmetry-of-plane-and-space | 빗꼴, 직사각, 마름모, 정사각, 육각 격자의 점과 기저, 가장 짧은 벡터, 거울 | 조작으로 만듦 |
 | [ ] | brachistochrone | 최단강하선 | calculus-of-variations-intro | 두 점을 잇는 사이클로이드, 직선, 원호와 같은 시각의 구슬의 자리 | 조작: 시간을 움직여 세 구슬을 견준다 |
 | [ ] | minimal-surface-of-revolution | 최소 회전면 | calculus-of-variations-intro | 두 원 사이의 현수선 둘과 두 원판, 거리가 멀어지면 현수면이 사라지는 그림 | 조작: 움직이는 것은 두 원 사이의 거리 |
 | [ ] | kepler-orbits-and-hodograph | 케플러 문제의 자취와 속도의 원 | classical-mechanics-intro | 타원 궤도와 속도벡터의 끝이 그리는 원, 같은 시각의 점끼리 대응 | 조작: 움직이는 것은 궤도 위의 점 |

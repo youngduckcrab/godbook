@@ -1,28 +1,28 @@
-// 꼭짓점 0, 14, t + 12i 인 삼각형의 아홉 점과 구점원. t = 5 가 항목의 예시이다.
+// 꼭짓점 0, 14, t + hi 인 삼각형의 아홉 점과 구점원. t = 5, h = 12 가 항목의 예시이다.
 import { view, line, path, circle, dot, square, triangle, math, text, claim, near } from '../lib/fig.mjs';
-const points = (t) => {
-  const A = [0, 0]; const B = [14, 0]; const C = [t, 12];
+const points = (t, h) => {
+  const A = [0, 0]; const B = [14, 0]; const C = [t, h];
   const mid = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2];
   const foot = (p, a, b) => { const u = [b[0] - a[0], b[1] - a[1]]; const k = ((p[0] - a[0]) * u[0] + (p[1] - a[1]) * u[1]) / (u[0] ** 2 + u[1] ** 2); return [a[0] + k * u[0], a[1] + k * u[1]]; };
-  const H = [t, (t * (14 - t)) / 12];
-  const O = [7, (t * t - 14 * t + 144) / 24]; // |O - A| = |O - C|
+  const H = [t, (t * (14 - t)) / h];
+  const O = [7, (t * t - 14 * t + h * h) / (2 * h)]; // |O - A| = |O - C|
   return { A, B, C, H, O, N: mid(O, H), R: Math.hypot(...O),
     nine: [['M_A', mid(B, C)], ['M_B', mid(C, A)], ['M_C', mid(A, B)], ['F_A', foot(A, B, C)], ['F_B', foot(B, C, A)], ['F_C', foot(C, A, B)], ['H_A', mid(A, H)], ['H_B', mid(B, H)], ['H_C', mid(C, H)]] };
 };
 export default {
-  height: 352,
-  controls: [{ name: 't', label: '꼭짓점 C 옮기기', min: -2, max: 16, step: 0.5, value: 5 }],
+  height: 376,
+  controls: [{ name: 't', label: 'C의 가로 좌표 t', min: -2, max: 16, step: 0.5, value: 5 }, { name: 'h', label: 'C의 높이 h', min: 8, max: 13, step: 0.5, value: 12 }],
   check() {
-    for (let t = -2; t <= 16; t += 0.5) {
-      const { N, R, C, O, nine } = points(t);
+    for (let h = 8; h <= 13; h += 0.5) for (let t = -2; t <= 16; t += 0.5) {
+      const { N, R, C, O, nine } = points(t, h);
       claim(near(Math.hypot(C[0] - O[0], C[1] - O[1]), R), 'O 는 외심이다');
       for (const [name, p] of nine) claim(near(Math.hypot(p[0] - N[0], p[1] - N[1]), R / 2), `${name} 은 구점원 위에 있다 (t = ${t})`);
     }
-    claim(near(points(5).N[1], 63 / 16) && near(points(5).R, 65 / 8), '예시의 중심과 반지름');
+    claim(near(points(5, 12).N[1], 63 / 16) && near(points(5, 12).R, 65 / 8), '예시의 중심과 반지름');
   },
-  draw({ t }) {
-    const v = view({ x: [-3.4, 17.4], y: [-3.1, 13.6], top: 6 });
-    const { A, B, C, H, N, R, nine } = points(t);
+  draw({ t, h }) {
+    const v = view({ x: [-3.4, 17.4], y: [-4.6, 13.9], top: 6 });
+    const { A, B, C, H, N, R, nine } = points(t, h);
     const at = Object.fromEntries(nine);
     const far = (p, q) => (Math.hypot(p[0] - q[0], p[1] - q[1]));
     const alt = [[A, at.F_A], [B, at.F_B], [C, at.F_C]].map(([p, f]) => {
@@ -49,8 +49,8 @@ export default {
       + labels
       + math([v.X(A[0]) - 10, v.Y(A[1]) + 14], far(A, H) < 1e-9 ? 'A = H' : 'A') + math([v.X(B[0]) + 10, v.Y(B[1]) + 14], far(B, H) < 1e-9 ? 'B = H' : 'B') + math([v.X(C[0]), v.Y(C[1]) - 6], 'C')
       + (right ? '' : math([v.X(H[0]) - 10, v.Y(H[1]) + 16], 'H')) + math([v.X(N[0]) + 13, v.Y(N[1]) + 4], 'N')
-      + dot([32, 338], 'p1') + text([41, 342], '변의 중점', { 'text-anchor': 'start' })
-      + square([128, 338], 'p2') + text([137, 342], '수선의 발', { 'text-anchor': 'start' })
-      + triangle([222, 338], 'p3') + text([231, 342], 'H와 꼭짓점의 중점', { 'text-anchor': 'start' });
+      + dot([32, 362], 'p1') + text([41, 366], '변의 중점', { 'text-anchor': 'start' })
+      + square([128, 362], 'p2') + text([137, 366], '수선의 발', { 'text-anchor': 'start' })
+      + triangle([222, 362], 'p3') + text([231, 366], 'H와 꼭짓점의 중점', { 'text-anchor': 'start' });
   },
 };
