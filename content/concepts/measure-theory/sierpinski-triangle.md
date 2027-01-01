@@ -101,8 +101,8 @@ Each $f_i$ is a similarity with ratio $\frac12$. The self-similar set $K$ of the
 
 두 조각이 꼭짓점 하나에서 만나므로 끌개는 [[strongly-separated-attractors|강한 분리]]를 만족하지 않습니다. 그 만나는 점들이 조각들을 이어 주어 전체가 연결집합이 됩니다.
 
-:::figure{name="sierpinski-triangle" alt="위에는 단계 0부터 3까지의 삼각형이 있고, 단계마다 남은 삼각형의 가운데가 빠진다. 아래에는 단계 6의 그림이 꼭짓점 v1, v2, v3 쪽의 세 조각으로 나뉘어 서로 다른 색으로 칠해져 있다."}
-위는 정삼각형 $\Delta$에서 시작한 $\operatorname{Hut}_{\mathbf{f}}^n(\Delta)$입니다. 아래의 큰 그림은 $n = 6$인 단계로 $K$를 어림한 것이고, 세 조각 $f_1(K)$, $f_2(K)$, $f_3(K)$의 자리를 색으로 나누었습니다. 두 조각은 변의 중점 하나에서만 만납니다.
+:::figure{name="sierpinski-triangle" alt="정삼각형에서 가운데를 버리는 일을 다섯 번 되풀이한 그림. 작은 삼각형 243개가 남아 있고, 꼭짓점 v1, v2, v3 쪽의 세 조각이 서로 다른 색이다."}
+단계 $n$을 키우면 $\operatorname{Hut}_{\mathbf{f}}^n(\Delta)$가 $K$로 줄어드는 모습과 (2)의 넓이를 볼 수 있습니다. $v_3$을 옮겨 삼각형의 모양을 바꾸어도 넓이의 비율은 같습니다. 세 색은 $n \ge 1$일 때 $f_1$, $f_2$, $f_3$으로 옮긴 조각입니다.
 :::
 
 ## 증명

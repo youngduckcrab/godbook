@@ -26,28 +26,36 @@ function named() {
   return { hits, seq: seq.map((x) => ({ ...x, c: name.get(x.k) })) };
 }
 export default {
-  height: 318,
+  height: 352,
+  controls: [{ name: 'q', label: 'n (값은 ℤₙ의 원소)', min: 2, max: 9, step: 1, value: 3 }, { name: 'x', label: 'x', min: 0, max: 8, step: 1, value: 0 }, { name: 'd', label: 'd', min: 0, max: 8, step: 1, value: 1 }],
   check() {
     const { hits, seq } = named();
     claim(hits.length === 3 && seq.map((x) => `${x.o ? 'O' : 'U'}${x.c}${x.e > 0 ? '+' : '-'}`).join(' ') === 'O1+ U2+ O3+ U1+ O2+ U3+', '그림에서 읽은 코드가 오른손 세잎매듭의 코드이다');
+    // 교차점마다 아래로 드나드는 두 값의 합이 위 값의 두 배인 것은 정확히 3d ≡ 0 일 때이다
+    for (let q = 2; q <= 9; q++) for (let x = 0; x < 9; x++) for (let d = 0; d < 9; d++) { const [a, b, c] = [x, x + d, x - d]; claim([b + c - 2 * a, a + c - 2 * b, a + b - 2 * c].every((y) => y % q === 0) === ((3 * d) % q === 0), 'n-색칠인 조건'); }
   },
-  draw() {
+  draw({ q: N, x: x0, d: d0 }) {
+    const mod = (y) => ((y % N) + N) % N; const value = { 1: mod(x0), 3: mod(x0 + d0), 2: mod(x0 - d0) };
     const v = view({ x: [-3.15, 3.15], y: [-3.3, 2.65], left: 22, width: 316, top: 8 });
     const { seq } = named();
     // 아래 통과에서 다음 아래 통과까지가 한 가닥. 색은 항목의 표: 1o 를 지나는 가닥 x, 3o 는 x + d, 2o 는 x − d.
     const under = seq.filter((x) => !x.o); const gap = 0.05; let s = '';
-    const style = { 1: ['s1', 'x'], 3: ['s2', 'x + d'], 2: ['s3', 'x − d'] };
+    // 같은 값은 같은 색으로 칠한다.
+    const shade = {}; for (const c of [1, 3, 2]) shade[value[c]] ??= `s${Object.keys(shade).length + 1}`;
+    const style = { 1: 'x', 3: 'x + d', 2: 'x − d' };
     under.forEach((u, i) => {
       const a = u.t; let b = under[(i + 1) % 3].t; if (b < a) b += T;
-      const o = seq.find((x) => x.o && [x.t, x.t + T].some((t) => t > a && t < b)); const [c, label] = style[o.c];
+      const o = seq.find((x) => x.o && [x.t, x.t + T].some((t) => t > a && t < b)); const c = shade[value[o.c]];
       const at = (k) => v.P(P(a + gap + ((b - a - 2 * gap) * k) / 60));
       s += path(Array.from({ length: 61 }, (_, k) => at(k)), `${c} strand`);
       const m = 22; const t = a + gap + ((b - a - 2 * gap) * m) / 60; const [dx, dy] = V(t); s += arrow(at(m), [dx, -dy], `p${c[1]}`, 7.5);
       const q = at(30); const mid = [180, v.Y(0)]; const l = Math.hypot(q[0] - mid[0], q[1] - mid[1]);
-      s += math([q[0] + ((q[0] - mid[0]) / l) * -30, q[1] + ((q[1] - mid[1]) / l) * -22 + 4], label);
+      s += math([q[0] + ((q[0] - mid[0]) / l) * -30 + (o.c === 3 ? 16 : 0), q[1] + ((q[1] - mid[1]) / l) * -22 + 4], `${style[o.c]} = ${value[o.c]}`);
     });
     const ctr = v.P([0, 0]);
     for (const x of seq.filter((y) => y.o)) { const p = v.P(P(x.t)); const l = Math.hypot(p[0] - ctr[0], p[1] - ctr[1]); s += text([p[0] + ((p[0] - ctr[0]) / l) * 20, p[1] + ((p[1] - ctr[1]) / l) * 20 + 4], x.c); }
-    return s;
+    const good = (3 * d0) % N === 0; const same = new Set(Object.values(value)).size === 1;
+    return s + text([180, 320], `3d = ${3 * d0}은 ${N}의 배수${good ? '이다' : '가 아니다'}`.replace(/= (\d*[249])은/, '= $1는').replace(/= (\d*5)은/, '= $1는'))
+      + text([180, 342], !good ? `${N}-색칠이 아니다 (교차점 2, 3에서 어긋난다)` : same ? `자명한 ${N}-색칠이다` : `자명하지 않은 ${N}-색칠이다`);
   },
 };
