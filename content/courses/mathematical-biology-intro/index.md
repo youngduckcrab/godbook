@@ -5,13 +5,11 @@ summary: 생물의 수와 비율이 시간에 따라 바뀌는 모형을 수학�
 level: undergrad
 order: 100
 track: 해석
-requires: [language-of-math, linear-algebra, analysis-intro, riemann-integral, improper-integrals, ordinary-differential-equations, dynamical-systems-intro, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, series-and-power-series, multivariable-analysis, topology-intro, complex-numbers, numerical-analysis-intro, markov-chains, convexity-and-linear-programming, number-theory-intro, abstract-algebra, combinatorics-and-graphs, discrete-probability, polynomials-fields-and-galois, number-theory-3, mathematical-statistics-intro]
+requires: [language-of-math, linear-algebra, analysis-intro, riemann-integral, improper-integrals, ordinary-differential-equations, dynamical-systems-intro, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, series-and-power-series, multivariable-analysis, topology-intro, complex-numbers, numerical-analysis-intro, markov-chains, convexity-and-linear-programming, number-theory-intro, abstract-algebra, combinatorics-and-graphs, discrete-probability, polynomials-fields-and-galois, number-theory-3, mathematical-statistics-intro, multivariable-analysis-2, plane-topology, differential-geometry-of-surfaces]
 status: in-progress
 planned_units:
-  - 두 종의 상호작용
   - 전염병 모형
   - 진화 게임
-  - 집단유전학
   - 반응망과 튜링 불안정성
 ---
 
