@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "베셀 방정식의 해의 점근식을 둘째 항까지 적는 연습문제이다. 이 항목은 그 식에서 위상을 정한 것(베셀 함수의 점근 전개)을 영점에 넣어 (1)과 (3)을 얻는다. 영점의 번호를 맞추는 논법은 이 항목에서 스투름 비교와 영점의 엇갈림으로 따로 적는다."
   - ref: langowski-nowak-bessel-zeros
-    loc: "2.2절 Facts and formulas concerning the Bessel functions (p.2)"
+    loc: "1절 Introduction (p.1); 2.2절 Facts and formulas concerning the Bessel functions (p.2)"
     checked: original
-    note: "ν > −1 에서 양의 영점을 작은 것부터 세는 번호의 정의이다. 출처는 차수를 위 첨자로 적는다. 이 항목의 (2)–(4)의 범위와 번호가 이것과 같다."
+    note: "ν > −1 에서 양의 영점을 작은 것부터 세는 번호의 정의이다. 출처는 차수를 위 첨자로 적는다. 이 항목의 (2)의 첫 문장과 (3), (4)의 범위와 번호가 이것과 같다. p.1 은 차수가 −1/2 과 1/2 일 때의 영점 π(n − 1/2) 과 πn 을 적는데, 두 차수에서는 (3)의 어림이 등식이 된다. (2)의 증명은 차수 1/2 의 것을 쓴다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

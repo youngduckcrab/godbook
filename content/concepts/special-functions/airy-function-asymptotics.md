@@ -11,13 +11,25 @@ requires: [airy-function, exponential-function, real-power, square-root-exists, 
 proof: full
 sources:
   - ref: temme-uniform-asymptotic
-    loc: "4.2.1절 A few remarks on Airy-type expansions, 식 (4.28)과 그 뒤의 설명 (p.24)"
+    loc: "4.2.1절 A few remarks on Airy-type expansions, 식 (4.28)과 그 뒤의 설명 (p.24); Figure 2 (p.22)"
     checked: original
-    note: "에어리 함수가 음수 쪽에서 떨리고 양수 쪽에서 지수함수처럼 빨리 작아진다고 말로 적는다. 이 항목의 (1)과 (2)가 그 말을 부등식으로 적은 것이다. 전개의 계수와 오차의 부등식은 에어리 함수의 (3)의 적분에서 이 항목이 직접 구한다."
+    note: "에어리 함수가 음수 쪽에서 떨리고 양수 쪽에서 지수함수처럼 빨리 작아진다고 말로 적는다. 이 항목의 (1)과 (2)가 그 말을 부등식으로 적은 것이다. 전개의 계수와 오차의 부등식은 에어리 함수의 (3)의 적분에서 구한다."
   - ref: teschl-ode-dynamical-systems
     loc: "5.5절 Oscillation theory, Problem 5.31 (p.175)"
     checked: original
     note: "베셀 방정식의 해의 점근식이다. (2)는 차수가 1/3 과 −1/3 인 베셀 함수에서 위상을 정한 그 식을 더한 것이다."
+  - ref: singer-differential-galois
+    loc: "Example 1.4.4 (Airy Equation), p.28; Definition 1.4.12, Theorem 1.4.13, pp.31–32"
+    checked: original
+    note: "무한대에서 같은 방정식의 형식적인 해를 적는다. 두 해의 앞에 붙는 인수는 x^(−1/4) 과 지수함수의 ±(2/3)x^(3/2) 에서의 값이고, 에어리 함수는 (1)에 의해 음의 부호 쪽이다. 곱해지는 급수의 계수는 적지 않고 다른 문헌을 가리킨다. 어느 방향이든 그 방향을 품는 부채꼴에서 형식적인 해를 점근 전개로 갖는 해가 있다는 일반 정리는 증명 없이 적는다."
+  - ref: zakrzewski-zoladek-hypergeometric
+    loc: "2.2절, Example 2.5 (p.10); 2.3.3소절, Theorem 3, 식 (2.42)와 (2.43) (p.16)"
+    checked: original
+    note: "에어리 함수를 이루는 두 급수 u₁, u₂ 는 위쪽 매개변수가 없는 초기하함수이고, Theorem 3 은 그런 함수의 무한대에서의 첫째 항을 상수까지 적는다. 양수 쪽에서 이것은 u₁ 과 u₂ 가 저마다 커지는 모양이다. 에어리 함수에서는 그 커지는 항이 서로 지워지므로 (1)은 적분에서 따로 구한다."
+  - ref: lebl-diffyqs
+    loc: "7.2절, Example 7.2.2 (p.338), Figure 7.3 (p.339)"
+    checked: original
+    note: "0 에서의 값으로 정한 두 해가 음수 쪽에서는 떨리고 양수 쪽에서는 한없이 커진다고 증명 없이 적는다. 음수 쪽의 말은 (2), (4)와 같고, 양수 쪽에서는 에어리 함수가 이 두 해와 달리 작아진다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

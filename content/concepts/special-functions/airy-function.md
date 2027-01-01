@@ -10,13 +10,21 @@ summary: "방정식 y″ = xy 의 해 가운데 x 가 커질 때 0 으로 작아
 requires: [complex-number, complex-field, modulus-of-complex-number, complex-exponential-function, gamma-limit-product, bessel-function, real-power, square-root-exists, definition-of-pi, cosine-and-sine, complex-derivative, higher-derivative, linear-equation-of-order-n, solution-space-of-order-n-equation, wronskian, improper-integral-of-complex-valued-function, bessel-differential-equation, complex-derivative-rules, derivative-of-complex-exponential, primitive-and-path-integral, addition-law-of-complex-exponential, gamma-of-one-half, calculus-of-complex-valued-improper-integrals, partial-derivatives-of-improper-parameter-integrals, derivative-of-complex-valued-function, complex-valued-products-and-integration-by-parts, cauchy-criterion-for-improper-integrals, continuity-of-parameter-integral, p-integrals, oscillatory-integral-with-an-endpoint-singularity, trigonometric-values-and-pi-estimates, extended-gamma-function, euler-sine-product-and-reflection-formula, trigonometric-addition-formulas, intermediate-value-theorem]
 sources:
   - ref: zakrzewski-zoladek-hypergeometric
-    loc: "2절, Example 2.5, 식 (2.17)과 (2.18) (p.10)"
+    loc: "2.2절, Example 2.5, 식 (2.17)과 (2.18) (p.10); 4절, Theorem 6 의 증명 (p.31)"
     checked: original
-    note: "방정식, 급수로 쓴 두 해 u₁, u₂, 에어리 함수의 코사인 적분과 그것을 u₁, u₂ 로 쓴 식을 증명 없이 적는다. 출처는 적분을 먼저 놓는다. 이 항목은 급수를 정의로 삼고 적분 표시를 (4)에서 증명한다. 출처의 계수 (1/2π)·3^(−1/6)·Γ(1/3), (1/2π)·3^(1/6)·Γ(2/3) 은 반사 공식에 의해 이 항목의 3^(−2/3)·𝖦(2/3), 3^(−1/3)·𝖦(1/3) 과 같다."
+    note: "방정식을 오일러 연산자 t·d/dt 로 고쳐 써서 급수로 쓴 두 해 u₁, u₂ 를 얻고, 에어리 함수의 코사인 적분과 그것을 u₁, u₂ 로 쓴 식은 증명 없이 적는다. p.31 은 0 에서 두 해와 그 도함수의 값이 1, 0 과 0, 1 이라는 것을 쓴다. 출처는 적분을 먼저 놓는다. 이 항목은 급수를 정의로 삼고 적분 표시를 (4)에서 증명한다. 출처의 계수 (1/2π)·3^(−1/6)·Γ(1/3), (1/2π)·3^(1/6)·Γ(2/3) 은 반사 공식에 의해 이 항목의 3^(−2/3)·𝖦(2/3), 3^(−1/3)·𝖦(1/3) 과 같다. 변수에 1 의 세제곱근을 곱한 함수도 해라는 것(첫째 확인 질문)과, 두 해를 다른 문헌에서는 베셀 함수로 나타낸다는 것도 적는다."
   - ref: temme-uniform-asymptotic
-    loc: "4.2.1절 A few remarks on Airy-type expansions, 식 (4.28)과 그 뒤의 설명 (p.24)"
+    loc: "4.2.1절 A few remarks on Airy-type expansions, 식 (4.28)과 그 뒤의 설명 (p.24); Figure 2 (p.22)"
     checked: original
     note: "에어리 함수를 복소평면의 경로를 따른 적분으로 정하고, 방정식을 만족한다는 것, 실수에서 실숫값인 정함수라는 것, 음수 쪽에서 떨리고 양수 쪽에서 지수함수처럼 작아진다는 것, 차수가 1/3 과 −1/3 인 베셀 함수의 특별한 경우라는 것을 적는다. 출처의 적분에서 변수 t 를 −iw 로 바꾸고 경로를 실수축과 나란한 직선으로 잡으면 이 항목의 (3)의 적분이 된다."
+  - ref: lebl-diffyqs
+    loc: "7.2절 Series solutions of linear second-order ODEs, Example 7.2.2 (pp.337–339)"
+    checked: original
+    note: "같은 방정식을 0 에서의 멱급수로 푼다. 계수의 점화식에서 셋씩 건너뛰는 두 급수를 얻는데, 예시 '급수의 처음 항' 의 두 괄호가 그 두 급수이고 적은 계수도 같다. 출처는 두 급수로 일반해를 쓰고, 이 항목은 그 가운데 계수를 하나로 정한 해를 에어리 함수라 부른다."
+  - ref: trench-differential-equations-bvp
+    loc: "7.2절 Series Solutions Near an Ordinary Point I, 식 (7.2.3), 이 판의 book/chapters/07/7.2.tex:23–28; Exercise 7.2.32, 7.2.33, 7.2.tex:786–822, 825–830"
+    checked: original
+    note: "방정식의 모든 점이 정상점이라고 적고, 연습문제에서 이 방정식을 특별한 경우로 갖는 방정식의 일반해를 x^(3m) 과 x^(3m+1) 의 급수로 적게 한다. 계수에 나오는 2·5·8·… 과 4·7·10·… 은 이 항목의 급수에서 𝖦 의 값들의 비이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01
