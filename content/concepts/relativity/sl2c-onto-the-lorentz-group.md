@@ -21,7 +21,7 @@ sources:
   - ref: odonnell-visser-wigner-rotation
     loc: "5.1절 Explicit approach, 식 (51), p.19"
     checked: original
-    note: "출처는 부스트를 나타내는 행렬을 쌍곡코사인과 쌍곡사인에 신속도의 반을 넣은 꼴로 적는다. (1)의 둘째 식에 해당한다."
+    note: "출처는 부스트를 나타내는 행렬을 쌍곡코사인과 쌍곡사인에 신속도의 반을 넣은 꼴로 적는다. (1)에서 P(u)를 적은 첫 식에 해당한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

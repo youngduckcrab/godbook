@@ -11,9 +11,9 @@ requires: [hermitian-matrices-and-minkowski-space, minkowski-form, causal-vector
 proof: full
 sources:
   - ref: oblak-lorentz-celestial-sphere
-    loc: "2.3.2절 The isomorphism, 정리 (2.22)의 증명 가운데 식 (2.25)–(2.28), p.25; 핵의 계산과 Remark 의 식 (2.30), p.26"
+    loc: "2.3.2절 The isomorphism, 정리 (2.22)의 증명 가운데 식 (2.25)–(2.28), p.25; 핵의 계산과 Remark 의 식 (2.30), p.26; 2.3.3절, 식 (2.32), p.27"
     checked: original
-    note: "출처도 행렬 X 를 SXS† 로 보내는 것에서 준동형을 만들고, 핵은 X 에 단위행렬과 파울리 행렬을 넣어 구한다. 출처는 상이 연결된 로런츠 군에 든다는 것을 SL(2, ℂ)가 연결이라는 것에서 얻는다. 이 항목은 첫 성분이 양수라는 것을 NN* 의 대각합으로 바로 보인다. 출처의 행렬 X 는 축의 배치가 달라 (2.30)의 성분의 자리와 부호가 이 항목의 것과 다르다."
+    note: "출처도 행렬 X 를 SXS† 로 보내는 것에서 준동형을 만들고, 핵은 X 에 단위행렬과 파울리 행렬을 넣어 구한다. 출처는 상이 연결된 로런츠 군에 든다는 것을 SL(2, ℂ)가 연결이라는 것에서 얻는다. 이 항목은 첫 성분이 양수라는 것을 NN* 의 대각합으로 바로 보인다. 출처의 행렬 X 는 축의 배치가 달라 (2.30)의 성분의 자리와 부호가 이 항목의 것과 다르다. 예시 '대각행렬이 주는 부스트'는 (2.32)와 같은 대상이다."
   - ref: physlib-relativity
     loc: "Physlib/Relativity/SL2C/Basic.lean:159, 169, 209, 260, 266, 273; PhyslibAlpha/Relativity/SL2C/Basic.lean:103, 145"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: odonnell-visser-wigner-rotation
     loc: "5.1절 Explicit approach, 식 (50)–(52), p.19"
     checked: original
-    note: "출처는 4-벡터를 에르미트 행렬로 적고, 회전을 나타내는 행렬은 왼쪽에 R, 오른쪽에 그 역행렬을 곱하는 것으로 적는다. (5)에 해당한다."
+    note: "출처는 4-벡터를 에르미트 행렬로 적고, 회전을 나타내는 행렬은 왼쪽에 R, 오른쪽에 그 역행렬을 곱하는 것으로 적는다. (5)에 해당한다. 출처의 (52)에는 회전의 행렬의 사인 자리에 sinh 가 인쇄되어 있다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

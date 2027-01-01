@@ -12,15 +12,19 @@ sources:
   - ref: oblak-lorentz-celestial-sphere
     loc: "1.2.3절 Lorentz transformations, 식 (1.9)–(1.10)과 그 뒤의 Remark, p.8; 1.3절 Subgroups of the Lorentz group, 식 (1.14), p.9; 1.4.2절, p.12"
     checked: original
-    note: "출처는 간격의 제곱을 지키는 좌표 변환의 행렬이 ΛᵗηΛ = η 를 만족한다는 것을 끌어내고 그런 행렬 전체를 로런츠 군으로 정의한다. 기호는 O(3, 1) 이고 d 차원에서는 O(d−1, 1) 이다. 이 항목은 시간을 앞에 적어 O(1, n) 으로 쓴다. 행렬식이 1 이거나 −1 이라는 것과 회전이 들어 있다는 것은 p.9 에 있고, 부스트 때문에 콤팩트가 아닌 부분군이 들어 있다는 말은 p.12 에 있다."
+    note: "출처는 간격의 제곱을 지키는 좌표 변환의 행렬이 ΛᵗηΛ = η 를 만족한다는 것을 끌어내고 그런 행렬 전체를 로런츠 군으로 정의한다. 기호는 O(3, 1) 이고 d 차원에서는 O(d−1, 1) 이다. 이 항목은 시간을 앞에 적어 O(1, n) 으로 쓴다. 행렬식이 1 이거나 −1 이라는 것과 회전이 들어 있다는 것은 p.9 에 있고, 부스트 때문에 콤팩트가 아닌 부분군이 들어 있다는 말은 p.12 에 있다. 확인 질문 '로런츠 변환의 행도 유사정규직교 기저인가?'는 (1.10) 뒤의 Remark 와 같은 대상이다."
   - ref: giulini-rich-structure-minkowski
-    loc: "2.2절, Definition 2, p.5"
+    loc: "2.2절, Definition 2, p.5; 2.4절, 식 (14), p.10"
     checked: original
-    note: "출처는 로런츠 군의 원소를 g(f(v), f(w)) = g(v, w) 인 선형사상으로 말한다. (1)의 (나)에 해당한다."
+    note: "출처는 로런츠 군의 원소를 g(f(v), f(w)) = g(v, w) 인 선형사상으로 말한다. (1)의 (나)에 해당한다. 반례 '빛꼴 벡터를 빛꼴 벡터로 보내는 것만으로는 모자란다'는 (14)의 확대 변환과 같은 대상이다."
   - ref: physlib-relativity
     loc: "Physlib/Relativity/LorentzGroup/Basic.lean:48, 71, 106, 163, 179; Physlib/Relativity/LorentzGroup/Proper.lean:35"
     checked: original
     note: "Basic.lean:48 은 정의이고 106 은 그것이 ΛᵀηΛ = η 와 같다는 것, 71 은 전치행렬도 군에 든다는 것, 163 은 닫힌집합이라는 것, 179 는 역행렬의 식, Proper.lean:35 는 행렬식의 값에 관한 것이다. 형식의 부호가 반대여도 보존하는 행렬은 같다."
+  - ref: giulini-algebraic-geometric-structures-sr
+    loc: "4.1절 The Lorentz and the Galilei group, 식 (32), p.13"
+    checked: original
+    note: "반례 '행렬식이 1이어도 로런츠 변환이 아닐 수 있다'의 행렬은 (32)의 갈릴레이 변환에서 회전이 없는 경우와 같은 대상이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 행렬식이 1인 까닭의 근거와 경계에서 거짓이던 설명 문장 여섯을 고쳤다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

@@ -11,9 +11,9 @@ requires: [hermitian-matrices-and-minkowski-space, sl2c-to-lorentz-group, sl2c-o
 proof: full
 sources:
   - ref: oblak-lorentz-celestial-sphere
-    loc: "4.1절 Notion of celestial spheres, p.40–42; 4.2절 Lorentz transformations acting on celestial spheres, 식 (4.5), p.44, 식 (4.8)과 그 뒤의 Remark, p.46"
+    loc: "3.3.1절 Stereographic coordinates, 식 (3.17)–(3.20), p.35–36; 3.3.2절, 식 (3.23)–(3.25), p.38; 4.1절 Notion of celestial spheres, p.40–42; 4.2절 Lorentz transformations acting on celestial spheres, 식 (4.5), p.44, 식 (4.8)과 그 뒤의 Remark, p.46; 4.3절, p.47"
     checked: original
-    note: "출처의 천구는 관찰자가 바라볼 수 있는 방향 전체이고, 반지름을 한없이 키운 구면으로 정의한다. p.42 의 Remark 는 한 점을 지나는 과거 쪽 빛꼴 방향 전체로 정의하는 길도 있으며 그것이 복소 사영직선이라고 적는다. 이 항목은 뒤의 길을 미래 쪽 방향으로 쓴다. 바라보는 방향과 빛이 가는 방향은 서로 반대이고 그 관계를 (7)에 적는다. 출처는 (4.8)을 극한을 잡아 계산하여 얻고, 이 항목은 열 하나로 만든 에르미트 행렬에서 얻는다. (3)의 배율은 출처의 (4.5)의 함수 F 와 같은 꼴이다."
+    note: "출처의 천구는 관찰자가 바라볼 수 있는 방향 전체이고, 반지름을 한없이 키운 구면으로 정의한다. p.42 의 Remark 는 한 점을 지나는 과거 쪽 빛꼴 방향 전체로 정의하는 길도 있으며 그것이 복소 사영직선이라고 적는다. 이 항목은 뒤의 길을 미래 쪽 방향으로 쓴다. 바라보는 방향과 빛이 가는 방향은 서로 반대이고 그 관계를 (7)에 적는다. 출처는 (4.8)을 극한을 잡아 계산하여 얻고, 이 항목은 열 하나로 만든 에르미트 행렬에서 얻는다. (3)의 배율은 출처의 (4.5)의 함수 F 와 같은 꼴이다. (4)의 구면의 좌표는 출처의 입체사영 (3.17)과 (3.19)에 해당하고, 사영의 중심으로 삼는 점과 축의 자리가 다르다. 확인 질문 '회전은 천구에 무엇을 하는가?'는 p.47 의 첫 문단과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

@@ -11,13 +11,17 @@ requires: [minkowski-form, causal-vectors, cauchy-schwarz-inequality, triangle-i
 proof: full
 sources:
   - ref: giulini-rich-structure-minkowski
-    loc: "2.2절, 식 (3a)–(3c), p.6; 시간의 방향에 관한 문단, p.7; 3.2절, Lemma 9 와 식 (48)–(49), p.24–25"
+    loc: "2.2절, 식 (3a)–(3c), p.6; 시간의 방향에 관한 문단, p.7; 3.1절 Simultaneity, Lemma 9 와 식 (48)–(49), p.24–25"
     checked: original
-    note: "출처의 (3a)–(3c)는 두 벡터가 생성하는 부분공간의 종류에 따라 부등호의 방향을 적는다. Lemma 9 는 시공간의 차원이 2 보다 클 때, 영이 아닌 v 에 대하여 v 와 일차독립인 모든 w 에서 v²w² < (v·w)² 인 것이 v 가 시간꼴인 것과 같다고 한다. 이 항목의 (3)은 그 가운데 v 가 시간꼴이라는 쪽을 가정으로 두고 등호의 조건을 적은 것이며, 시공간의 차원이 2 인 경우에도 성립한다. 증명은 (49)처럼 y 를 x 의 실수배와 x 에 직교하는 벡터로 나눈다. 출처는 x 에 직교하는 벡터가 시간꼴도 빛꼴도 아니라는 것을 증명 없이 쓰고, 이 항목은 (1)과 (2)에서 성분으로 보인다. p.7 은 시간꼴 벡터 사이에서 v·w > 0 이 동치관계임을 적는데, 이 항목의 (1)의 (ii)가 그 내용을 시간 성분의 부호로 적은 것이다."
+    note: "출처의 (3a)–(3c)는 두 벡터가 생성하는 부분공간의 종류에 따라 부등호의 방향을 적는다. Lemma 9 는 시공간의 차원이 2 보다 클 때, 영이 아닌 v 에 대하여 v 와 일차독립인 모든 w 에서 v²w² < (v·w)² 인 것이 v 가 시간꼴인 것과 같다고 한다. 이 항목의 (3)은 그 가운데 v 가 시간꼴이라는 쪽을 가정으로 두고 등호의 조건을 적은 것이며, 시공간의 차원이 2 인 경우에도 성립한다. 증명은 (49)처럼 y 를 x 의 실수배와 x 에 직교하는 벡터로 나눈다. 출처는 x 에 직교하는 벡터가 시간꼴도 빛꼴도 아니라는 것을 증명 없이 쓰고, 이 항목은 (1)과 (2)에서 성분으로 보인다. p.7 은 시간꼴 벡터 사이에서 v·w > 0 이 동치관계임을 적는데, 이 항목의 (1)의 (ii)가 그 내용을 시간 성분의 부호로 적은 것이다. 반례 'x가 빛꼴이면 평행하지 않아도 등호가 성립할 수 있다'와 'x가 공간꼴이면 부등식이 거꾸로 성립할 수 있다'는 Lemma 9 의 증명(p.24)에서 v 가 빛꼴이거나 공간꼴일 때 부등식이 깨지는 w 를 고르는 부분과 같은 발상이다."
   - ref: physlib-relativity
     loc: "Physlib/Relativity/Causality/CausallyFollows.lean:106, 174; Physlib/Relativity/Causality/TimeLike.lean:128; Physlib/Relativity/Causality/LightLike.lean:90"
     checked: original
     note: "CausallyFollows.lean:106 과 174 는 원점의 인과 미래에 있는 두 벡터의 부등식과 등호 조건이고, 영벡터도 그 안에 든다. TimeLike.lean:128 은 시간꼴 벡터에 직교하는 영이 아닌 벡터에 관한 (2), LightLike.lean:90 은 두 빛꼴 벡터에 관한 (6)에 해당한다. 형식은 부호수가 (+,−,…,−) 이다."
+  - ref: jovanovic-affine-geometry-relativity
+    loc: "6절, Problem 15 (i), p.13"
+    checked: original
+    note: "출처는 시공간의 차원이 2 일 때, 평행하지 않고 미래 쪽을 향하는 시간꼴이나 빛꼴 벡터 둘의 엄격한 부등식을 문제로 둔다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 행렬식이 1인 까닭의 근거와 경계에서 거짓이던 설명 문장 여섯을 고쳤다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

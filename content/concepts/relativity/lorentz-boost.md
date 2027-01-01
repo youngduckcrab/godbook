@@ -12,11 +12,11 @@ sources:
   - ref: oblak-lorentz-celestial-sphere
     loc: "1.4.1절, 식 (1.17), p.11; 1.4.2절 Notion of rapidity, 식 (1.18)–(1.19), p.12"
     checked: original
-    note: "출처의 부스트는 한 시공간의 점의 좌표를 다른 관성계의 좌표로 바꾸는 행렬이고 첫째 공간 축 방향이며, 시간과 공간이 섞이는 성분의 부호가 음수이다. 이 항목의 L(χ, 𝐞) 는 시간 축을 u 로 보내는 행렬이므로 그 부호가 양수이고, 출처의 행렬은 𝐞 가 첫째 공간 축 방향일 때 이 항목의 L(−χ, 𝐞) 에 해당한다. 신속도와 그 덧셈은 출처 p.12 에 있다."
+    note: "출처의 부스트는 한 시공간의 점의 좌표를 다른 관성계의 좌표로 바꾸는 행렬이고 첫째 공간 축 방향이며, 시간과 공간이 섞이는 성분의 부호가 음수이다. 이 항목의 L(χ, 𝐞) 는 시간 축을 u 로 보내는 행렬이므로 그 부호가 양수이고, 출처의 행렬은 𝐞 가 첫째 공간 축 방향일 때 이 항목의 L(−χ, 𝐞) 에 해당한다. 신속도와 그 덧셈은 출처 p.12 에 있다. 예시 '좌표를 바꾸는 행렬로 읽기'는 (1.17)과 같은 대상이다."
   - ref: giulini-algebraic-geometric-structures-sr
-    loc: "4.2절 Polar decomposition, 식 (42)–(43), p.16; 식 (47)–(49), p.17"
+    loc: "4.2절 Polar decomposition, 식 (42)–(43), p.16; 식 (47)–(49), p.17; 4.4절 Composing boosts, p.21"
     checked: original
-    note: "출처의 (42)의 B 는 이 항목의 L_u 와 성분이 같고, (43)은 고윳값, (49)는 회전과의 관계 (6)이다. 출처는 공간의 차원이 3 일 때를 다룬다."
+    note: "출처의 (42)의 B 는 이 항목의 L_u 와 성분이 같고, (43)은 고윳값, (49)는 회전과의 관계 (7)이다. 출처는 공간의 차원이 3 일 때를 다룬다. 출처는 p.21 에서 부스트 전체가 부분군을 이루지 않는다고 적으며, 반례 '두 부스트의 곱은 부스트가 아닐 수 있다'와 같은 대상이다."
   - ref: physlib-relativity
     loc: "Physlib/Relativity/LorentzGroup/Boosts/Basic.lean:57, 89, 186, 223; Physlib/Relativity/LorentzGroup/Boosts/Generalized.lean:189"
     checked: original

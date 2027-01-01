@@ -11,9 +11,9 @@ requires: [minkowski-form, causal-vectors, quaternion, cross-product, standard-i
 proof: full
 sources:
   - ref: oblak-lorentz-celestial-sphere
-    loc: "2.3.2절 The isomorphism, 식 (2.23)–(2.24), p.25"
+    loc: "2.1.2절, 식 (2.5), p.19; 2.3.2절 The isomorphism, 식 (2.23)–(2.24), p.25"
     checked: original
-    note: "출처의 행렬 X 는 대각선에 x₀ + x₃, x₀ − x₃ 을 두고 대각선 밖에 −x₁ − ix₂, −x₁ + ix₂ 를 둔다. 이 항목은 축의 자리와 부호를 바꾸어 대각선에 x₀ + x₁, x₀ − x₁ 을 둔다. 그러면 사원수의 단위 i, j, k 와 곧바로 이어진다. 출처는 X 의 행렬식이 q 에 빼기 부호를 붙인 것임을 적는다."
+    note: "출처의 행렬 X 는 대각선에 x₀ + x₃, x₀ − x₃ 을 두고 대각선 밖에 −x₁ − ix₂, −x₁ + ix₂ 를 둔다. 이 항목은 축의 자리와 부호를 바꾸어 대각선에 x₀ + x₁, x₀ − x₁ 을 둔다. 그러면 사원수의 단위 i, j, k 와 곧바로 이어진다. 출처는 X 의 행렬식이 q 에 빼기 부호를 붙인 것임을 적는다. 예시 '세 축의 행렬'은 (2.5)의 파울리 행렬과 같은 대상이고 축의 자리와 부호가 다르다."
   - ref: physlib-relativity
     loc: "Physlib/Relativity/SL2C/Basic.lean:54, 69, 75"
     checked: original

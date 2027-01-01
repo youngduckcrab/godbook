@@ -11,9 +11,9 @@ requires: [minkowski-form, causal-vectors, reversed-cauchy-schwarz-inequality, p
 proof: full
 sources:
   - ref: oblak-lorentz-celestial-sphere
-    loc: "1.3절 Subgroups of the Lorentz group, 식 (1.11)–(1.13), p.9; 식 (1.15)–(1.16), p.10"
+    loc: "1.3절 Subgroups of the Lorentz group, 식 (1.11)–(1.13), p.9; 식 (1.15)–(1.16), p.10; 1.6절 끝의 Remark, p.17"
     checked: original
-    note: "출처는 (1.11)과 (1.12)에서 첫 성분의 절댓값이 1 이상임을 얻고, 첫 성분이 양수인 두 행렬의 곱의 첫 성분이 양수임을 (1.13)에서 코시–슈바르츠 부등식으로 계산한다. 이 항목은 같은 사실을 미래 벡터를 미래 벡터로 보낸다는 것에서 얻는다. 출처의 P 는 공간 좌표 셋의 부호를 모두 바꾼 diag(1, −1, −1, −1) 이다. 공간의 차원 n 이 짝수이면 이런 행렬의 행렬식은 1 이므로, 이 항목은 공간 좌표 하나의 부호만 바꾼 행렬을 쓴다."
+    note: "출처는 (1.11)과 (1.12)에서 첫 성분의 절댓값이 1 이상임을 얻고, 첫 성분이 양수인 두 행렬의 곱의 첫 성분이 양수임을 (1.13)에서 코시–슈바르츠 부등식으로 계산한다. 이 항목은 같은 사실을 미래 벡터를 미래 벡터로 보낸다는 것에서 얻는다. 출처의 P 는 공간 좌표 셋의 부호를 모두 바꾼 diag(1, −1, −1, −1) 이다. 공간의 차원 n 이 짝수이면 이런 행렬의 행렬식은 1 이므로, 이 항목은 공간 좌표 하나의 부호만 바꾼 행렬을 쓴다. 출처도 p.17 에서 시공간의 차원이 홀수이면 공간 좌표의 부호를 모두 바꾼 행렬의 행렬식이 1 이라는 것을 들어 다른 행렬을 P 로 잡는다. 예시 '공간의 차원이 2일 때 공간 좌표의 부호를 모두 바꾸면'과 같은 대상이다."
   - ref: physlib-relativity
     loc: "Physlib/Relativity/LorentzGroup/ToVector.lean:65; Physlib/Relativity/LorentzGroup/Orthochronous/Basic.lean:35, 44, 48, 54, 175, 200"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "2.2절, 시간의 방향에 관한 문단, p.7"
     checked: original
     note: "출처는 시간꼴 벡터의 시간의 방향이 둘이라는 것을 v·w > 0 이라는 동치관계의 두 동치류로 말한다. 로런츠 변환이 두 동치류를 통째로 지키거나 맞바꾼다는 것이 이 항목의 (2)에 해당한다."
+  - ref: jovanovic-affine-geometry-relativity
+    loc: "7.2절 Pseudo-Euclidean isometries, Proposition 21, p.17–18"
+    checked: original
+    note: "출처는 시공간의 차원이 2 일 때 형식을 지키는 행렬 전체가 네 조각으로 나뉜다는 것을 성분으로 보인다. 예시 '공간의 차원이 1일 때의 네 조각'과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 행렬식이 1인 까닭의 근거와 경계에서 거짓이던 설명 문장 여섯을 고쳤다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

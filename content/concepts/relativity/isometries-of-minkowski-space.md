@@ -11,13 +11,17 @@ requires: [minkowski-form, causal-vectors, pseudo-orthonormal-basis, lorentz-gro
 proof: full
 sources:
   - ref: giulini-rich-structure-minkowski
-    loc: "Definition 2, p.5; 2.3절, 식 (11), p.8; Theorem 1, p.8; 그 증명과 따름, p.9"
+    loc: "Definition 2, p.5; 2.3절, 식 (11), p.8; Theorem 1, p.8; 그 증명과 따름, p.9; 2.4절, 식 (14), p.10"
     checked: original
-    note: "출처의 Theorem 1(p.8)은 내적의 값을 지키는 전사 f 가 선형이라는 것이고, p.9에서 전단사인 등거리변환이 푸앵카레 변환임을 이끈다. 이 항목은 전사를 가정하지 않는다. 표준기저의 상이 유사정규직교이므로 기저라는 것을 써서 전사가 하던 일을 대신하며, 이 증명은 출처의 것이 아니다. 출처의 등거리변환은 전단사이고 차의 제곱을 지키는 함수이다. p.8에서 Theorem 1 바로 앞의 문장은 벡터마다 제곱을 지키기만 하면 선형이라고 적는데, 이 항목의 첫째 반례처럼 선형이 아닌 것이 있으므로 이 항목은 차의 조건을 쓴다."
+    note: "출처의 Theorem 1(p.8)은 내적의 값을 지키는 전사 f 가 선형이라는 것이고, p.9에서 전단사인 등거리변환이 푸앵카레 변환임을 이끈다. 이 항목은 전사를 가정하지 않는다. 표준기저의 상이 유사정규직교이므로 기저라는 것을 써서 전사가 하던 일을 대신하며, 이 증명은 출처의 것이 아니다. 출처의 등거리변환은 전단사이고 차의 제곱을 지키는 함수이다. p.8에서 Theorem 1 바로 앞의 문장은 벡터마다 제곱을 지키기만 하면 선형이라고 적는데, 이 항목의 첫째 반례처럼 선형이 아닌 것이 있으므로 이 항목은 차의 조건을 쓴다. 반례 '값이 0 인 쌍만 지키는 함수'는 (14)의 확대 변환과 같은 대상이다."
   - ref: giulini-algebraic-geometric-structures-sr
-    loc: "식 (29)–(31)과 그 뒤, p.13"
+    loc: "4.1절 The Lorentz and the Galilei group, 식 (29)–(31)과 그 뒤, p.13; 부록 A.4, Proposition 20, p.55"
     checked: original
-    note: "출처는 벡터와 행렬의 짝의 곱 (a, A)(a′, A′) = (a + Aa′, AA′)로 비균질 로런츠 군을 정하고 푸앵카레 군이라고도 부른다. 이 항목은 같은 곱을 행렬을 앞에 적은 짝으로 쓴다."
+    note: "출처는 벡터와 행렬의 짝의 곱 (a, A)(a′, A′) = (a + Aa′, AA′)로 비균질 로런츠 군을 정하고 푸앵카레 군이라고도 부른다. 이 항목은 같은 곱을 행렬을 앞에 적은 짝으로 쓴다. Proposition 20 은 형식의 값을 지키는 전단사가 선형이라는 것이고, 각주에서 증명이 전사만 쓴다고 적는다."
+  - ref: oblak-lorentz-celestial-sphere
+    loc: "1.2.3절 Lorentz transformations, 푸앵카레 군의 정의, p.8"
+    checked: original
+    note: "출처는 로런츠 변환과 평행이동의 짝의 곱을 (Λ, a)·(Λ′, a′) = (ΛΛ′, a + Λa′)로 적는다. 행렬을 앞에 두는 것까지 이 항목의 (3)과 같은 꼴이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 경계(n = 1, χ = 0, 단위행렬)를 넣어 설명 문장 여섯과 인용 번호 하나를 고쳤다. 지휘자가 진술·증명과 예시의 행렬을 다시 계산했다."
 updated: 2027-01-01

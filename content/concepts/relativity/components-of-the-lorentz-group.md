@@ -13,15 +13,19 @@ sources:
   - ref: oblak-lorentz-celestial-sphere
     loc: "1.6절 Connected components of the Lorentz group, 명제와 그 증명, p.16; 네 성분의 표와 그 뒤의 Remark, p.17"
     checked: original
-    note: "출처는 위상군에서 단위원의 성분이 정규부분군이고 성분 전체가 그 몫군과 같다는 명제를 먼저 보이고, 제한 로런츠 군이 연결이라는 것을 표준 분해 (1.24)에서 얻어 네 성분을 적는다. 출처의 연결 성분은 경로로 이어지는 점 전체이다. 이 항목은 제한 로런츠 군이 경로연결이라는 것을 부스트와 회전의 분해에서 얻고, 경로 성분과 연결 성분이 같다는 것을 네 조각이 열린집합이라는 것으로 보인다. p.17의 Remark 는 공간의 차원이 다를 때도 성분이 넷이라고 적는다."
+    note: "출처는 위상군에서 단위원의 성분이 정규부분군이고 성분 전체가 그 몫군과 같다는 명제를 먼저 보이고, 제한 로런츠 군이 연결이라는 것을 표준 분해 (1.24)에서 얻어 네 성분을 적는다. 출처의 연결 성분은 경로로 이어지는 점 전체이다. 이 항목은 제한 로런츠 군이 경로연결이라는 것을 부스트와 회전의 분해에서 얻고, 경로 성분과 연결 성분이 같다는 것을 네 조각이 열린집합이라는 것으로 보인다. p.17의 Remark 는 공간의 차원이 다를 때도 성분이 넷이라고 적는다. 반례 '전체 공간을 뒤집는 행렬이 늘 P 와 같은 조각에 드는 것은 아니다'는 이 Remark 와, 예시 '조각 하나를 더해 만든 부분군'은 p.17 에서 성분을 합쳐 얻는 부분군과 같은 대상이다."
   - ref: physlib-relativity
     loc: "Physlib/Relativity/LorentzGroup/Restricted/Connected.lean:61, 78, 90"
     checked: original
     note: "출처는 제한 로런츠 군이 경로연결이라는 것(61행), 단위원의 연결 성분이라는 것(78행), 두 변환이 같은 연결 성분에 드는 것이 행렬식과 시간 방향이 각각 같을 때라는 것(90행)을 보인다."
   - ref: giulini-algebraic-geometric-structures-sr
-    loc: "식 (28)과 그 앞뒤, p.13"
+    loc: "4.1절 The Lorentz and the Galilei group, 식 (28)과 그 앞뒤, p.13"
     checked: original
     note: "출처는 공간의 차원이 3 일 때 네 성분으로 나뉜다는 것을 증명 없이 적는다."
+  - ref: jovanovic-affine-geometry-relativity
+    loc: "7.2절 Pseudo-Euclidean isometries, Proposition 21 과 그 뒤, p.17–18"
+    checked: original
+    note: "출처는 시공간의 차원이 2 일 때 네 조각을 행렬로 적고 그것이 연결 성분이라고 적는다. 예시 '평면에서 본 네 조각'과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 경계(n = 1, χ = 0, 단위행렬)를 넣어 설명 문장 여섯과 인용 번호 하나를 고쳤다. 지휘자가 진술·증명과 예시의 행렬을 다시 계산했다."
 updated: 2027-01-01

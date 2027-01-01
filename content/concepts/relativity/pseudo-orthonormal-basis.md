@@ -18,6 +18,10 @@ sources:
     loc: "1.2.3절 Lorentz transformations, 식 (1.10) 뒤의 Remark, p.8"
     checked: original
     note: "출처는 이런 기저를 Lorentz basis 라 부르고, 로런츠 군의 행렬이라는 것이 그 행과 열이 로런츠 기저를 이루는 것과 같다고 증명 없이 적는다. 이 항목의 (2)는 그 가운데 열에 관한 것이다."
+  - ref: jovanovic-affine-geometry-relativity
+    loc: "6절, p.12"
+    checked: original
+    note: "출처는 시공간의 차원이 2 일 때 공간꼴 벡터 하나를 길이 1 로 맞추고 시간꼴 벡터에서 그 방향의 성분을 빼서 이런 기저를 만든다. 벡터를 차례로 직교하게 고치는 방법이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 행렬식이 1인 까닭의 근거와 경계에서 거짓이던 설명 문장 여섯을 고쳤다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

@@ -11,7 +11,7 @@ requires: [minkowski-form, causal-vectors, reversed-cauchy-schwarz-inequality, s
 proof: full
 sources:
   - ref: giulini-rich-structure-minkowski
-    loc: "2.2절, 부분공간의 종류와 식 (4), v^⊥ 에 관한 문장, p.6–7; 3.2절, Lemma 9 의 증명, p.24–25"
+    loc: "2.2절, 부분공간의 종류와 식 (4), v^⊥ 에 관한 문장, p.6–7; 3.1절 Simultaneity, Lemma 9 의 증명, p.24–25"
     checked: original
     note: "출처는 부분공간을 g 의 제한이 부정부호인지, 음의 준정부호이지만 음의 정부호가 아닌지, 음의 정부호인지로 나눈다. 글자 그대로 읽으면 시간꼴 벡터가 생성하는 직선에서는 제한이 양의 정부호이므로 어느 것도 아니게 된다. 이 항목은 들어 있는 벡터의 종류로 나누므로 이런 직선도 시간꼴 부분공간이다. 출처는 v 가 빛꼴이면 v ∈ v^⊥ 이고 v^⊥ 이 v 를 포함하는 하나뿐인 빛꼴 초평면이며, v 가 시간꼴이면 v^⊥ 은 공간꼴, 공간꼴이면 시간꼴이라고 증명 없이 적는다. 이것이 (4)이다."
 status: reviewed

@@ -12,7 +12,7 @@ sources:
   - ref: giulini-rich-structure-minkowski
     loc: "2.2절, 식 (1)–(2c), p.6; 시간의 방향과 식 (7a)–(7c), p.7; 미래 빛꼴 벡터의 합에 관한 문장, p.7–8"
     checked: original
-    note: "출처는 v² 이 양수, 0, 음수인 것을 timelike, lightlike, spacelike 라 하며 부호가 이 항목과 반대이다. 출처의 정의를 그대로 읽으면 영벡터는 lightlike 이지만 이 항목은 영벡터를 어느 종류에도 넣지 않는다. 출처는 기준이 되는 시간꼴 벡터 하나를 골라 미래를 정하고, 이 항목은 좌표의 시간 성분의 부호로 정한다. 출처 p.7–8 은 L± 의 두 벡터가 평행하지 않으면 그 합이 C± 에 든다고 증명 없이 적으며, 이것은 (4)에서 둘 다 빛꼴인 경우이다."
+    note: "출처는 v² 이 양수, 0, 음수인 것을 timelike, lightlike, spacelike 라 하며 부호가 이 항목과 반대이다. 출처의 정의를 그대로 읽으면 영벡터는 lightlike 이지만 이 항목은 영벡터를 어느 종류에도 넣지 않는다. 출처는 기준이 되는 시간꼴 벡터 하나를 골라 미래를 정하고, 이 항목은 좌표의 시간 성분의 부호로 정한다. 출처 p.7–8 은 L± 의 두 벡터가 평행하지 않으면 그 합이 C± 에 든다고 증명 없이 적으며, 이것은 (4)에서 둘 다 빛꼴인 경우이다. 출처 p.7 은 시간의 방향이 같은 시간꼴 벡터의 모임과 인과 벡터의 모임이 덧셈과 양수배에 닫혀 있다고도 증명 없이 적는다."
   - ref: oblak-lorentz-celestial-sphere
     loc: "1.2.2절 Invariance of the interval, p.6–7"
     checked: original

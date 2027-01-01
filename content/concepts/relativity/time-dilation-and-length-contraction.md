@@ -11,13 +11,17 @@ requires: [minkowski-form, subspaces-of-minkowski-space, inertial-observer, reve
 proof: full
 sources:
   - ref: zakamska-special-relativity
-    loc: "3.2절, 식 (3.6)–(3.7), p.25; p.26; 3.3절, 식 (3.11), p.27–28"
+    loc: "3.2절, 식 (3.6)–(3.7), p.25; p.26; 3.3절, 식 (3.11), p.27–29"
     checked: original
-    note: "출처는 기차와 철길로 설명하고 운동 방향과 나란한 길이와 수직인 길이를 다룬다. 두 쪽이 서로 상대의 시계를 같은 비율로 잰다는 것은 p.28 에 있다. 이 항목의 (3)과 (4)처럼 막대의 방향이 비스듬한 경우의 식은 내적으로 직접 계산한 것이다."
+    note: "출처는 기차와 철길로 설명하고 운동 방향과 나란한 길이와 수직인 길이를 다룬다. 두 쪽이 서로 상대의 시계를 같은 비율로 잰다는 것은 p.28–29 에 있다. 이 항목의 (3)과 (4)처럼 막대의 방향이 비스듬한 경우의 식은 내적으로 직접 계산한 것이다. 예시 '헛간에 들어가는 긴 막대'는 p.26 에서 줄어든 길이만큼 떨어진 두 표지 사이에 기차가 들어가는 순간을 두 쪽에서 견주는 것과 같은 발상이다."
   - ref: jovanovic-affine-geometry-relativity
     loc: "6절, p.14; Problem 18, p.15"
     checked: original
     note: "출처의 p.14 는 세계선 위의 두 점 사이의 고유 시간이 좌표의 시간 차보다 짧다는 식이다. Problem 18 은 평행한 두 시간꼴 직선에서 동시인 두 점의 거리를 견주는 문제이고, 길이를 이렇게 정하는 방법이 이 항목과 같다. 출처는 공간이 1차원인 경우이고 풀이는 독자에게 맡긴다."
+  - ref: oblak-lorentz-celestial-sphere
+    loc: "1.4.1절 Boosts, p.11–12"
+    checked: original
+    note: "출처는 움직이는 시계의 두 똑딱임 사이의 시간을 부스트의 행렬로 옮겨 로런츠 인자만큼 길어진다는 것을 얻는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

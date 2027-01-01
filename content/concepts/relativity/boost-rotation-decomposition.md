@@ -11,11 +11,11 @@ requires: [minkowski-form, causal-vectors, lorentz-group, orthochronous-lorentz-
 proof: full
 sources:
   - ref: giulini-algebraic-geometric-structures-sr
-    loc: "4.2절 Polar decomposition, Proposition 1–2, p.15; 식 (39)–(44), p.16; 식 (47)–(49)와 그 뒤, p.17"
+    loc: "4.2절 Polar decomposition, Proposition 1–2, p.15; 식 (39)–(44), p.16; 식 (47)–(49)와 그 뒤, p.17; 4.4절 Composing boosts, 식 (56)–(57), p.20, 그림 1, p.22"
     checked: original
-    note: "출처는 가역행렬의 극분해를 일반적으로 증명한 뒤, 공간의 차원이 3 일 때 제한 로런츠 변환의 두 인자를 성분으로 적고 곱해서 확인한다. 이 항목은 순서를 바꾸어 L_u⁻¹Λ 가 e₀ 을 고정한다는 것에서 분해를 먼저 얻고 극분해와 같다는 것을 나중에 보인다. 출처는 극분해가 한 가지라는 것과 순서를 바꾸면 회전은 그대로이고 부스트의 방향만 달라진다는 것을 p.17 에 적는다."
+    note: "출처는 가역행렬의 극분해를 일반적으로 증명한 뒤, 공간의 차원이 3 일 때 제한 로런츠 변환의 두 인자를 성분으로 적고 곱해서 확인한다. 이 항목은 순서를 바꾸어 L_u⁻¹Λ 가 e₀ 을 고정한다는 것에서 분해를 먼저 얻고 극분해와 같다는 것을 나중에 보인다. 출처는 극분해가 한 가지라는 것과 순서를 바꾸면 회전은 그대로이고 부스트의 방향만 달라진다는 것을 p.17 에 적는다. 예시 '방향이 다른 두 부스트의 곱을 분해하기'는 (57)과 수직인 두 속도를 그린 그림 1 과 같은 대상이다."
   - ref: oblak-lorentz-celestial-sphere
-    loc: "1.5절 Standard decomposition theorem, 식 (1.24)와 그 증명, p.14–15; 그 뒤의 Remark, p.16"
+    loc: "1.5절 Standard decomposition theorem, 식 (1.24)와 그 증명, p.14–15; 그 뒤의 Remark, p.16; 1.6절 Connected components of the Lorentz group, p.16–17"
     checked: original
     note: "출처의 정리는 회전 둘 사이에 첫째 축 방향의 부스트를 끼운 꼴 (1.24)이고 한 변환에 그런 분해가 여럿 있다고 적는다. 이 항목의 분해는 회전을 하나만 쓰고 한 가지뿐이다. 출처는 제한 로런츠 군이 연결이라는 것을 (1.24)에서 얻는다."
   - ref: physlib-relativity
