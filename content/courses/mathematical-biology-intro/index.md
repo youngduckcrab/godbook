@@ -5,12 +5,10 @@ summary: 생물의 수와 비율이 시간에 따라 바뀌는 모형을 수학�
 level: undergrad
 order: 100
 track: 해석
-requires: [language-of-math, linear-algebra, analysis-intro, riemann-integral, improper-integrals, ordinary-differential-equations, dynamical-systems-intro, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, series-and-power-series, multivariable-analysis, topology-intro, complex-numbers, numerical-analysis-intro, markov-chains, convexity-and-linear-programming, number-theory-intro, abstract-algebra, combinatorics-and-graphs, discrete-probability, polynomials-fields-and-galois, number-theory-3, mathematical-statistics-intro, multivariable-analysis-2, plane-topology, differential-geometry-of-surfaces]
+requires: [language-of-math, linear-algebra, analysis-intro, riemann-integral, improper-integrals, ordinary-differential-equations, dynamical-systems-intro, linear-algebra-2, linear-algebra-3, linear-algebra-4, complex-linear-algebra, series-and-power-series, multivariable-analysis, topology-intro, complex-numbers, numerical-analysis-intro, markov-chains, convexity-and-linear-programming, number-theory-intro, abstract-algebra, combinatorics-and-graphs, discrete-probability, polynomials-fields-and-galois, number-theory-3, mathematical-statistics-intro, multivariable-analysis-2, plane-topology, differential-geometry-of-surfaces, representation-theory-of-finite-groups, spectral-graph-theory, partial-differential-equations, information-theory-intro, game-theory-intro]
 status: in-progress
 planned_units:
   - 전염병 모형
-  - 진화 게임
-  - 반응망과 튜링 불안정성
 ---
 
 연못에 사는 물고기의 수, 어떤 유전자를 가진 개체의 비율, 그릇 속 물질의 농도는 모두 시간에 따라 바뀝니다. 지금의 상태에서 다음 상태가 어떻게 정해지는지를 식으로 적으면 수학의 문제가 됩니다. 수는 한없이 늘어날까요, 어떤 값에서 멈출까요, 오르내리기를 되풀이할까요? 이 강의는 생물학에서 나온 식들을 놓고 이런 물음에 증명으로 답합니다.
