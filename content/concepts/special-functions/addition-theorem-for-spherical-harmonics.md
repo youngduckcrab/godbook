@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "p 차원에서 같은 정리들이다. 출처는 한 축 둘레의 회전에 불변이고 축에서 값이 1 인 조화인 동차다항식으로 르장드르 다항식을 정의하므로 Theorem 4.11 은 그 정의의 유일성에서 나온다. 이 항목의 르장드르 다항식은 로드리그 공식으로 정한 것이어서, 핵이 내적의 다항식임을 보인 뒤 구간 위의 직교성으로 르장드르 다항식과 같음을 보인다. Lemma 4.14 는 (3), Proposition 4.15 의 둘째 식은 (2)의 평균이고 첫 식은 첫째 확인 질문이며, Proposition 4.16 은 (4)이다."
   - ref: dai-xu-spherical-harmonics
-    loc: "2절 Projection operators and Zonal harmonics, Definition 2.2 와 Lemma 2.3 p.6–7, Lemma 2.4 p.7, Lemma 2.5 p.7, Theorem 2.6 p.7–8, Corollary 2.7 p.8"
+    loc: "2절 Projection operators and Zonal harmonics, Definition 2.2 와 Lemma 2.3 p.6–7, Lemma 2.4 p.7, Lemma 2.5 p.7, Theorem 2.6 p.7–8, 식 (2.8)과 Corollary 2.7 p.8"
     checked: original
-    note: "d 차원에서 재생핵을 먼저 정하고 기저로 쓴 식, 사영의 식, 내적에만 의존한다는 것을 차례로 보인다. 핵이 직교행렬에 불변이라는 것을 재생핵의 유일성에서 얻는 점이 이 항목의 증명과 같다. Theorem 2.6 은 핵을 게겐바우어 다항식으로 쓰고, Theorem 1.8 의 내적으로 증명한다. Lemma 2.4 는 (6)이다."
+    note: "d 차원에서 재생핵을 먼저 정하고 기저로 쓴 식, 사영의 식, 내적에만 의존한다는 것을 차례로 보인다. 핵이 직교행렬에 불변이라는 것을 재생핵의 유일성에서 얻는 점이 이 항목의 증명과 같다. Theorem 2.6 은 핵을 게겐바우어 다항식으로 쓰고, Theorem 1.8 의 내적으로 증명한다. 식 (2.8)은 그것을 정규직교 기저로 쓴 덧셈 공식이다. Lemma 2.4 는 (6)이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 출처란을 원문과 다시 대조하고 반복 적분을 진술로 올렸다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

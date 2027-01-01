@@ -13,11 +13,15 @@ sources:
   - ref: teschl-ode-dynamical-systems
     loc: "4.2절, 식 (4.66) (p.123)"
     checked: original
-    note: "출발점인 베셀 함수의 급수가 있는 자리이다. 적분 표시의 증명은 출처에서 가져온 것이 아니다."
+    note: "출발점인 베셀 함수의 급수가 있는 자리이다. 이 항목은 이 급수의 계수를 베타 적분으로 바꾸어 적분 표시를 얻는다."
   - ref: petronilho-orthogonal-polynomials
     loc: "9장 1절 The gamma and beta functions, 정의 9.2 (p.118); 정리 9.2 (pp.118–119)"
     checked: original
     note: "증명에서 항마다 쓰는 베타 적분의 정의와 그것을 감마함수로 쓴 식의 출처이다."
+  - ref: zakrzewski-zoladek-hypergeometric
+    loc: "Example 2.4, 식 (2.16) (p.10)"
+    checked: original
+    note: "차수가 ν 인 베셀 함수의 다른 적분 표시이다. 가중치가 (1 − τ) 의 거듭제곱이고, 적분하는 함수에 유수가 들어 있다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

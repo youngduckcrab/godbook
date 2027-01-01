@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 p 변수에서 동차다항식을 Hₙ(tx) = tⁿHₙ(x) 로 정하고 오일러의 등식 (4.1)을 그 식을 미분하여 얻는다. 이 항목은 n차 단항함수의 일차결합으로 정하고 두 식을 성질 (5)로 증명한다. Proposition 4.2 와 Theorem 4.4 에 p = 3 을 넣으면 (1)과 (3)의 차원이다. 출처는 조화다항식의 차원을 한 변수의 거듭제곱으로 나누어 쓴 계수의 점화 관계로 센다. Proposition 4.7 의 증명에 (6)이 들어 있다."
   - ref: dai-xu-spherical-harmonics
-    loc: "1절 Space of spherical harmonics and orthogonal bases, Definition 1.1 p.2, Theorem 1.3 p.2–3, Corollary 1.4 p.3, Theorem 1.7 p.3, Theorem 1.8 p.3–4"
+    loc: "1절 Space of spherical harmonics and orthogonal bases, 동차다항식의 정의와 차원 p.2, Definition 1.1 p.2, Theorem 1.3 p.2–3, Corollary 1.4 p.3, Theorem 1.7 p.3, Theorem 1.8 p.3–4"
     checked: original
-    note: "d 변수에서 조화인 동차다항식의 공간을 정하고(Definition 1.1) 분해 (4)를 증명한다(Theorem 1.3). 출처의 증명은 차원의 부등식과 구면 위의 직교성을 쓴다. 이 항목의 증명은 Theorem 1.8 의 내적에 해당하는, 계수에 계승을 곱한 내적을 쓴다. (6)은 Theorem 1.7 의 첫 문장이다."
+    note: "동차다항식을 같은 차수의 단항식의 일차결합으로 정하고 그 공간의 차원을 단항식의 개수로 세는 것은 이 항목의 정의와 (1)에서 하는 것과 같다. d 변수에서 조화인 동차다항식의 공간을 정하고(Definition 1.1) 분해 (4)를 증명한다(Theorem 1.3). 출처의 증명은 차원의 부등식과 구면 위의 직교성을 쓴다. 이 항목의 증명은 Theorem 1.8 의 내적에 해당하는, 계수에 계승을 곱한 내적을 쓴다. (6)은 Theorem 1.7 의 첫 문장이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 출처의 절 번호와 빠진 조건을 고쳤다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

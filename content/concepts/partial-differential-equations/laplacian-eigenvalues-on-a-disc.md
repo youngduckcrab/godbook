@@ -11,9 +11,9 @@ requires: [euclidean-metric-on-rn, open-ball, second-partial-derivatives, vector
 proof: full
 sources:
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 2, Two dimensions, 2. Disk (p.17)"
+    loc: "Chapter 2, Two dimensions, 2. Disk (p.17); Spectral features in 2 dim 의 i (p.18); 1. Rectangle (pp.16–17)"
     checked: original
-    note: "반지름이 R 인 원판의 디리클레 고윳값과 고유함수를 극좌표의 변수분리로 적는다. 증명은 싣지 않는다. 출처는 차수가 1 이상인 고윳값의 중복도를 2 라고 적는데, 이 항목은 차원을 같은 값을 주는 짝 (m, k) 전체로 적는다. 짝이 하나뿐이면 출처의 말과 같다."
+    note: "반지름이 R 인 원판의 디리클레 고윳값과 고유함수를 극좌표의 변수분리로 적는다. 증명은 싣지 않는다. 출처는 차수가 1 이상인 고윳값의 중복도를 2 라고 적는데, 이 항목은 차원을 같은 값을 주는 짝 (m, k) 전체로 적는다. 짝이 하나뿐이면 출처의 말과 같다. 예시 '반지름이 $R$인 원판'의 배율은 p.18 의 첫 항목에, 예시 '정사각형과 견주기'에 쓰는 한 변이 π 인 정사각형의 고윳값은 p.17 에 있다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

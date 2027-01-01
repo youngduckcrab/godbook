@@ -18,13 +18,13 @@ sources:
     checked: original
     note: "스투름의 비교 정리와, 베셀 방정식의 해에 제곱근을 곱해 1계 항을 없애는 변환이다. 이 항목은 둘을 이어 영점의 간격을 얻는다. 출처의 연습문제는 그 변환으로 해의 점근식을 구한다."
   - ref: langowski-nowak-bessel-zeros
-    loc: "1절 Introduction (p.1)"
+    loc: "1절 Introduction (p.1); 2.2소절 (p.2); Proposition 5.1 의 증명 (p.9)"
     checked: original
-    note: "차수가 −1/2 과 1/2 일 때의 영점을 적는다. (3)의 (ii)의 등식이 이것이다."
+    note: "차수가 −1/2 과 1/2 일 때의 영점을 적는다. (3)의 (ii)의 등식이 이것이다. p.2 는 양의 영점이 무한히 많고 고립되어 있다고 적고, p.9 는 (2)의 (i)의 부등식을 영점의 제곱의 역수의 합에서 얻는다."
   - ref: laugesen-spectral-theory-pde
     loc: "Chapter 2, Two dimensions, 2. Disk (p.17)"
     checked: original
-    note: "차수가 0, 1, 2 인 함수의 그래프에서 처음 네 근을 2.40, 3.83, 5.13, 5.52 로 읽는다. (4)의 네 구간이 이 값들을 담는다. 출처는 넷째 수를 차수 1 의 둘째 근으로 인쇄했는데, (4)에 의해 차수 0 의 둘째 영점이다."
+    note: "차수가 0, 1, 2 인 함수의 그래프에서 처음 네 근을 2.40, 3.83, 5.13, 5.52 로 읽는다. (4)는 이 네 영점을 구간으로 가둔 것이다. 출처는 넷째 수를 차수 1 의 둘째 근으로 인쇄했는데, (4)에 의해 차수 0 의 둘째 영점이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

@@ -13,7 +13,7 @@ sources:
   - ref: frye-efthimiou-spherical-harmonics
     loc: "4.3절 Legendre Polynomials, Lemma 4.23 p.73–74, Theorem 4.24 p.74–75"
     checked: original
-    note: "(4)에서 쓰는 풍크–헤케 공식의 출처이다. (1)의 적분과 (3)의 전개의 증명은 이 출처에서 가져온 것이 아니다."
+    note: "(4)에서 쓰는 풍크–헤케 공식의 출처이다. 이 공식에 지수함수를 넣고 (1)을 쓰면 (4)이다."
   - ref: teschl-ode-dynamical-systems
     loc: "4.2절, 식 (4.66) (p.123)"
     checked: original

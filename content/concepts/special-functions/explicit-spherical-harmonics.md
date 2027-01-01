@@ -11,9 +11,9 @@ requires: [legendre-polynomials, legendre-equation-and-generating-function, harm
 proof: full
 sources:
   - ref: dai-xu-spherical-harmonics
-    loc: "5절 Spherical harmonics in spherical coordinates, Theorem 5.1 p.15–16; 6.2절 Spherical harmonics in three variables, 식 (6.5)–(6.7) p.17"
+    loc: "5절 Spherical harmonics in spherical coordinates, Theorem 5.1 p.15; 6.1절 Spherical harmonics in two variables p.16; 6.2절 Spherical harmonics in three variables, 식 (6.5)–(6.7) p.17"
     checked: original
-    note: "Theorem 5.1 은 d 차원의 정규직교 기저를 게겐바우어 다항식으로 쓰고, 6.2절은 d = 3 일 때를 적는다. 식 (6.5)가 (1)의 구면좌표 꼴(극에서 잰 각을 쓰고 상수배가 다르다), (6.6)이 (4)의 상수를 가진 복소지수 꼴, (6.7)이 (5)에 해당한다. (6.7)에는 둘째 인수의 켤레 표시가 인쇄되어 있지 않다. 출처는 직교성을 게겐바우어 다항식의 직교성에서 얻고, 이 항목은 르장드르 방정식에서 얻은 계수의 식으로 조화임을, 부분적분으로 제곱의 평균을 보인다."
+    note: "Theorem 5.1 은 d 차원의 정규직교 기저를 게겐바우어 다항식으로 쓰고, 6.1절은 (x₁ + ix₂)ⁿ 의 실수부와 허수부가 조화인 동차다항식임을 적으며, 6.2절은 d = 3 일 때를 적는다. 식 (6.5)가 (1)의 구면좌표 꼴(극에서 잰 각을 쓰고 상수배가 다르다), (6.6)이 (4)의 상수를 가진 복소지수 꼴, (6.7)이 (5)에 해당한다. (6.7)에는 둘째 인수의 켤레 표시가 인쇄되어 있지 않다. 출처는 직교성을 게겐바우어 다항식의 직교성에서 얻고, 이 항목은 르장드르 방정식에서 얻은 계수의 식으로 조화임을, 부분적분으로 제곱의 평균을 보인다."
   - ref: frye-efthimiou-spherical-harmonics
     loc: "1.1절 Separation of Variables, 2차원의 경우 p.4, 3차원의 경우 p.6–7"
     checked: original

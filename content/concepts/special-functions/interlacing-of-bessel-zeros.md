@@ -11,13 +11,17 @@ requires: [bessel-function, zeros-of-bessel-functions, sturm-comparison-theorem,
 proof: full
 sources:
   - ref: hill-bessel-zeros
-    loc: "1절 Introduction (p.1); 2절 Characterisation of zeros, Lemma 1 (p.2)"
+    loc: "1절 Introduction (p.1); 2절 Characterisation of zeros, Lemma 1 (p.2), Theorem 5 (pp.4–5)"
     checked: original
-    note: "차수가 −1 보다 클 때의 (2)를 서론에 적고, 점화식과 곡선의 교점으로 증명한다. 출처의 증명은 투란 부등식을 쓴다. 이 항목의 증명은 롤의 정리를 쓰며 출처의 것과 다르다."
+    note: "차수가 −1 보다 클 때의 (2)를 서론에 적고, 점화식과 곡선의 교점으로 증명한다. 출처의 증명은 투란 부등식을 쓴다. 이 항목의 증명은 롤의 정리를 쓰며 출처의 것과 다르다. Theorem 5 는 차수의 차가 4 이하인 함수들의 영점을 늘어놓고, 영점의 크기에 따라 순서가 달라지는 경우를 가른다. (4)와 그 오른쪽 부등식에 관한 반례가 이것과 겹친다."
   - ref: teschl-ode-dynamical-systems
     loc: "Problem 4.11 의 (i) (p.127)"
     checked: original
     note: "롤의 정리에 넣는 두 미분 공식이다."
+  - ref: langowski-nowak-bessel-zeros
+    loc: "Theorem 3.2 의 증명 (p.5), Proposition 5.1 (p.8)"
+    checked: original
+    note: "차수가 1 만큼 다른 두 함수의 양의 영점이 엇갈리고 겹치지 않는다는 것을 다른 책을 가리키며 쓴다. (1)의 (i)과 (2)의 첫 부등식에 해당한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

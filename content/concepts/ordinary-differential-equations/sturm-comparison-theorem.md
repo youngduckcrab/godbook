@@ -11,9 +11,13 @@ requires: [interval, real-valued-function, continuous-function, derivative, high
 proof: full
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "5.5절 Oscillation theory, Theorem 5.20 (Sturm)과 그 증명, pp.170–171, 식 (5.96), p.171; Problem 5.26, 5.27, p.174, Problem 5.30, p.175"
+    loc: "5.5절 Oscillation theory, Lemma 5.19, p.170, Theorem 5.20 (Sturm)과 그 증명, pp.170–171, 식 (5.96), p.171; Problem 5.26, 5.27, p.174, Problem 5.30, p.175"
     checked: original
     note: "출처의 Theorem 5.20 은 계수 p, q, r 이 있는 스투름–리우빌 방정식 둘을 견주고, 프뤼퍼 각의 단조성(Lemma 5.19)으로 증명한다. 이 항목은 p = 1 인 u″ + Pu = 0 과 v″ + Qv = 0 만 다루며, 출처의 λ₀r₀ − q₀ 와 λ₁r₁ − q₁ 이 P 와 Q 이다. 각을 쓰지 않고 u′v − uv′ 의 도함수가 (Q − P)uv 라는 것으로 증명한다. 그 도함수의 식은 출처 Problem 5.30 의 (5.111)에서 p₀ = p₁ 인 경우이다. (4)의 (ii), (iii)은 Problem 5.27 의 두 부등식에 등호가 성립하는 경우를 더한 것이고, (4)의 (iv)는 Problem 5.26 의 가정 q > 0 을 q ≥ 0 으로 넓힌 것이다. (5)는 출처 정리의 가정 가운데 한 끝에서 론스키안이 0 인 경우를, 그 끝에서 방정식이 정해지지 않아도 되도록 극한으로 적은 것이다."
+  - ref: bishop-riemannian-geometry
+    loc: "9.4 Comparisons for Scalar Riccati Equations, Theorem 9.9 (The Sturm Comparison Theorem), p.59"
+    checked: original
+    note: "j″ = −Hj 와 k″ = −Kk 의 0 에서 함께 0 인 두 해를 H ≥ K 일 때 견주어, j 의 다음 영점이 k 의 다음 영점보다 늦지 않다고 증명 없이 적는다. (2)에서 두 해가 왼쪽 끝의 영점을 함께 갖는 경우이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 예시의 수치와 매개변수 적분의 연속의 근거, 단원 글의 일반 문장을 고쳤다. 지휘자가 진술·증명을 읽고 수치 예를 다시 계산했다."
 updated: 2027-01-01

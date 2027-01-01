@@ -11,9 +11,9 @@ requires: [bessel-function, zeros-of-bessel-functions, orthogonality-of-bessel-f
 proof: full
 sources:
   - ref: langowski-nowak-bessel-zeros
-    loc: "2절, Theorem 2.1 (p.4); 1절, 식 (1) (p.1)"
+    loc: "2절, Theorem 2.1 (p.4); 1절, 식 (1) (p.1); 3절, Theorem 3.2 (p.5); 4절의 두 합 (p.6)"
     checked: original
-    note: "Theorem 2.1 은 차수가 −1 보다 클 때의 완비성을 증명 없이 적고 다른 문헌을 가리킨다. (1)은 차수가 0 이상일 때의 그 정리이다. 식 (1)은 (3)의 첫째 합이고, 출처는 지수를 다른 양의 짝수로 바꾼 합도 구할 수 있다고 적는다. 출처는 이 정리와 파스발 항등식에서 영점에 관한 등식을 얻으며, (3)의 증명도 파스발 항등식을 쓴다. 완비성의 증명은 이 출처에서 가져온 것이 아니다."
+    note: "Theorem 2.1 은 차수가 −1 보다 클 때의 완비성을 증명 없이 적고 다른 문헌을 가리킨다. (1)은 차수가 0 이상일 때의 그 정리이다. 식 (1)은 (3)의 첫째 합이고, 출처는 지수를 다른 양의 짝수로 바꾼 합도 구할 수 있다고 적는다. Theorem 3.2 는 이 정리와 파스발 항등식에서 영점에 관한 등식을 얻고, 4절은 거기서 (3)의 첫째 합과 둘째 합을 다시 얻는다. (3)의 증명도 파스발 항등식을 쓴다. 이 항목의 완비성은 그린 핵이 주는 콤팩트 작용소의 고유벡터로 보인다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

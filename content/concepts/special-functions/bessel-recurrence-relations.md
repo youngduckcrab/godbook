@@ -17,7 +17,19 @@ sources:
   - ref: mathlib4-special-functions
     loc: "Complex.two_mul_self_mul_besselJ, Mathlib/Analysis/SpecialFunctions/Bessel.lean:120; mul_deriv_besselJ_eq_besselJ_add_one, Bessel.lean:139; mul_deriv_besselJ_eq_besselJ_sub_one, Bessel.lean:158; two_mul_deriv_besselJ, Bessel.lean:163; two_mul_deriv_besselJ_int, Bessel.lean:171"
     checked: original
-    note: "(2)의 네 식과 (3)의 첫 식에 해당하는 정리가 복소수 차수에서 증명되어 있다. 정수 차수의 식을 양수 쪽에서 모든 복소수로 넓히는 데 일치 정리를 쓰는 것도 이 출처와 같다."
+    note: "(2)의 네 식에 해당하는 정리가 복소수 차수에서, (3)의 두 식에 해당하는 정리가 모든 복소수 변수에서 증명되어 있다. 출처는 (3)의 첫 식을 음의 실수와 0 을 뺀 평면에서 먼저 얻고 일치 정리로 모든 복소수에 넓힌다."
+  - ref: langowski-nowak-bessel-zeros
+    loc: "2.2소절, 식 (3)–(5)와 그 아래의 특별한 경우 (p.2)"
+    checked: original
+    note: "점화식과 (1)의 둘째 도함수, (4)의 차수 ±1/2 의 식을 증명 없이 적는다. 베셀 함수가 초등함수로 쓰이는 것은 정확히 차수가 반정수일 때라고도 적는다. (5)는 반정수 차수의 그 식이다."
+  - ref: hill-bessel-zeros
+    loc: "1절 Introduction, 식 (1) (p.2)"
+    checked: original
+    note: "(2)의 셋째 식과 넷째 식을 증명 없이 적는다. 넷째 식의 부호는 이 항목과 같다."
+  - ref: lebl-diffyqs
+    loc: "7.3.3소절 Bessel functions (p.349)"
+    checked: original
+    note: "쪽수는 6.12판 PDF 로 확인했다. J_0 의 도함수가 −J_1 이고, 일반으로 J_n 의 도함수를 이웃한 두 차수의 일차결합으로 쓸 수 있다고 적는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

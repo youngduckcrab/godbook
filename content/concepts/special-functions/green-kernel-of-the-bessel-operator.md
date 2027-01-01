@@ -17,7 +17,7 @@ sources:
   - ref: teschl-ode-dynamical-systems
     loc: "Problem 5.31 (p.175)"
     checked: original
-    note: "해에 제곱근을 곱해 1계 항을 없애는 변환이다. 적분핵의 구성과 (2), (3)의 증명은 이 출처에서 가져온 것이 아니다."
+    note: "해에 제곱근을 곱해 1계 항을 없애는 변환이다. 이 변환을 하면 베셀 방정식이 (가)에서 h 를 f 의 상수배로 둔 식이 된다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

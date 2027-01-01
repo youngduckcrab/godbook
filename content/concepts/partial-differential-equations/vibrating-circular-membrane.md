@@ -13,7 +13,7 @@ sources:
   - ref: laugesen-spectral-theory-pde
     loc: "Chapter 1, Example 1.2 — wave equation (p.13); Chapter 2, Two dimensions, 2. Disk (p.17)"
     checked: original
-    note: "p.13 은 파동방정식의 변수를 나누어 고윳값의 제곱근이 진동수라는 것을 적고, p.17 은 원판의 고유함수를 적는다. 둘을 합치면 (1)의 해이다. 출처는 해의 유일성과 마디를 이 자리에서 다루지 않는다."
+    note: "p.13 은 파동방정식의 변수를 나누어 고윳값의 제곱근이 진동수라는 것을 적고, p.17 은 원판의 고유함수를 적는다. 둘을 합치면 (1)의 해이다."
   - ref: lebl-diffyqs
     loc: "7.3.3소절 Bessel functions (p.350)"
     checked: original

@@ -11,13 +11,13 @@ requires: [integral-in-spherical-coordinates, areas-of-closed-surfaces, surface-
 proof: full
 sources:
   - ref: frye-efthimiou-spherical-harmonics
-    loc: "2.1절 Rotations in Rᵖ, Proposition 2.1 의 앞 p.11–12; 4.3절 Legendre Polynomials, Lemma 4.17 p.68"
+    loc: "2.1절 Rotations in Rᵖ, Proposition 2.1 의 앞 p.11–12; 4.2절, Lemma 4.9 의 증명 p.58; 4.3절 Legendre Polynomials, Lemma 4.17 p.68"
     checked: original
-    note: "Lemma 4.17 은 단위벡터 η 와의 내적에만 의존하는 함수의 구면 적분을 [−1, 1] 위의 적분으로 바꾸는 식이다. p = 3 으로 두면 무게 (1 − t²)^{(p−3)/2} 이 1 이 되고, 구면의 넓이 4π 로 나누면 (6)이다. 2.1절은 회전행렬이 내적을 보존하는 행렬임을 적는다."
+    note: "Lemma 4.17 은 단위벡터 η 와의 내적에만 의존하는 함수의 구면 적분을 [−1, 1] 위의 적분으로 바꾸는 식이다. p = 3 으로 두면 무게 (1 − t²)^{(p−3)/2} 이 1 이 되고, 구면의 넓이 4π 로 나누면 (6)이다. 2.1절은 회전행렬이 내적을 보존하는 행렬임을 적는다. Lemma 4.9 의 증명은 두 단위벡터를 내적을 그대로 둔 채 정해진 자리로 함께 옮기는 회전을 쓰는데, (4)의 (ii)가 그런 행렬이 있다는 말이다."
   - ref: dai-xu-spherical-harmonics
-    loc: "1절 Space of spherical harmonics and orthogonal bases, (1.1)과 (1.2) p.2, Theorem 1.7 의 증명 p.3"
+    loc: "1절 Space of spherical harmonics and orthogonal bases, (1.1)과 (1.2) p.2, Theorem 1.7 의 증명 p.3; 2절 Projection operators and Zonal harmonics, Lemma 2.5 의 증명 p.7; 6.2절 Spherical harmonics in three variables, 식 (6.4) p.17"
     checked: original
-    note: "(1.1)은 구면 적분을 구면의 넓이로 나눈 내적이고 d = 3 이면 (2)의 내적과 같다. Theorem 1.7 의 증명은 구면의 측도가 직교행렬의 작용에 불변이라는 것을 따로 증명하지 않고 쓴다. 이 항목은 그것을 (5)로 증명한다."
+    note: "(1.1)은 구면 적분을 구면의 넓이로 나눈 내적이고 d = 3 이면 (2)의 내적과 같다. Theorem 1.7 의 증명은 구면의 측도가 직교행렬의 작용에 불변이라는 것을 따로 증명하지 않고 쓴다. 이 항목은 그것을 (5)로 증명한다. Lemma 2.5 의 증명도 두 단위벡터를 함께 옮기는 회전을 쓴다. 식 (6.4)는 구면 적분을 두 각의 반복 적분으로 쓴 것이고, 극에서 잰 각을 쓰는 것이 (7)과 다르다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 출처란을 원문과 다시 대조하고 반복 적분을 진술로 올렸다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

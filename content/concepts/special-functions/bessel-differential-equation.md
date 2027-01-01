@@ -11,13 +11,21 @@ requires: [bessel-function, gamma-limit-product, euler-sine-product-and-reflecti
 proof: full
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "4.2절 The Frobenius method for second-order equations, 베셀 방정식의 보기, 식 (4.59)–(4.66) (pp.122–123); Problem 4.10 의 (ii) (p.127); Problem 5.31 (p.175)"
+    loc: "4.2절 The Frobenius method for second-order equations, 베셀 방정식의 보기, 식 (4.59)–(4.77) (pp.122–125); Problem 4.10 의 (ii) (p.127); Problem 5.31 (p.175)"
     checked: original
-    note: "출처는 방정식에 급수를 넣어 계수를 구하고 그 해의 상수배로 베셀 함수를 정한다. (2)의 론스키안은 Problem 4.10 의 (ii)이고, 거기 적힌 도움말(상수라는 것과 0 에서의 값)을 따라 증명했다. (4)에서 √x 를 곱하는 변환은 Problem 5.31 의 도움말과 견줄 수 있다. 이 항목은 급수의 도함수에 관한 등식으로 방정식을 확인하고, x² 의 계수 μ 를 실수로 넓혔다."
+    note: "출처는 방정식에 급수를 넣어 계수를 구하고 그 해의 상수배로 베셀 함수를 정한다. 차수가 0 이상인 정수일 때 로그가 든 둘째 해를 구하는 (4.67)–(4.77)은 반례 '정수 차수에서의 $\\operatorname{J}_n$과 $\\operatorname{J}_{-n}$'과 겹친다. (2)의 론스키안은 Problem 4.10 의 (ii)이고, 거기 적힌 도움말(상수라는 것과 0 에서의 값)을 따라 증명했다. (4)에서 √x 를 곱하는 변환은 Problem 5.31 의 도움말과 견줄 수 있다. 이 항목은 급수의 도함수에 관한 등식으로 방정식을 확인하고, x² 의 계수 μ 를 실수로 넓혔다."
   - ref: lebl-diffyqs
     loc: "5.1절, Example 5.1.1 (p.274); 7.3.3소절 Bessel functions (pp.347–349), Example 7.3.4 (pp.349–350)"
     checked: original
-    note: "쪽수는 6.12판 PDF 로 확인했다. 베셀 방정식의 결정방정식과 두 급수해를 적고, 차수가 정수가 아니면 J_p 와 J_{−p} 가 일차독립이라는 것을 증명 없이 적는다. (1)의 (xy′)′ 꼴은 Example 5.1.1 의 것이고, 변수를 λ배 해 J_0(λx) 를 얻는 것은 Example 7.3.4 와 같은 계산이다."
+    note: "쪽수는 6.12판 PDF 로 확인했다. 베셀 방정식의 결정방정식과 두 급수해를 적고, 차수가 정수가 아니면 J_p 와 J_{−p} 가 일차독립이라는 것을 증명 없이 적는다. 정수 차수의 둘째 해가 0 의 오른쪽에서 ±∞ 로 간다는 문장(p.349)은 (3)의 마지막 부분에 해당한다. (1)의 (xy′)′ 꼴은 Example 5.1.1 의 것이고, 변수를 λ배 해 J_0(λx) 를 얻는 것은 Example 7.3.4 와 같은 계산이다."
+  - ref: hill-bessel-zeros
+    loc: "1절 Introduction (p.1)"
+    checked: original
+    note: "베셀 함수를 0 으로 갈 때 유계로 남는 해로 소개한다. (3)이 그 말을 차수가 0 이상일 때 증명한 것이다."
+  - ref: langowski-nowak-bessel-zeros
+    loc: "2절, 식 (12) (p.4)"
+    checked: original
+    note: "√x 를 곱한 함수가 만족하는 미분 연산자를 적는다. (4)의 방정식의 왼쪽에서 부호를 바꾸고 μ 의 항을 뺀 것이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

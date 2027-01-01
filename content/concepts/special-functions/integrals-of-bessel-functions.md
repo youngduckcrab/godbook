@@ -13,7 +13,7 @@ sources:
   - ref: teschl-ode-dynamical-systems
     loc: "4.2절, 식 (4.66) (p.123); Problem 4.11 의 (i) (p.127)"
     checked: original
-    note: "(1)은 이 연습문제의 위쪽 부호의 도함수를 적분한 것이고 (3)은 이 급수에서 출발한다. (2)와 (3)의 증명은 출처에서 가져온 것이 아니다."
+    note: "(1)은 이 연습문제의 위쪽 부호의 도함수를 적분한 것이고 (3)은 이 급수를 항마다 적분한 것이다."
   - ref: mathlib4-special-functions
     loc: "Complex.besselJ 의 정의, Mathlib/Analysis/SpecialFunctions/Bessel.lean:52; mul_deriv_besselJ_eq_besselJ_sub_one, Bessel.lean:158"
     checked: original

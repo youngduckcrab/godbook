@@ -11,9 +11,9 @@ requires: [legendre-polynomials, orthogonal-polynomials, weight-function, polyno
 proof: full
 sources:
   - ref: frye-efthimiou-spherical-harmonics
-    loc: "4.3절 Legendre Polynomials, Proposition 4.20 p.70–71; 4.4절 Boundary Value Problems, Theorem 4.28 p.84"
+    loc: "4.3절 Legendre Polynomials, Proposition 4.15 p.64–65, Proposition 4.20 p.70–71, Theorem 4.22 p.72–73; 4.4절 Boundary Value Problems, Theorem 4.28 p.84"
     checked: original
-    note: "Proposition 4.20 은 p 차원의 르장드르 다항식이 만족하는 미분방정식이고, p = 3 으로 두면 (1)의 (ii)이다. 출처는 미분한 식을 르장드르 다항식의 일차결합으로 쓰고 부분적분을 두 번 하여 낮은 차수의 계수가 0 임을 보이며, 최고차항의 계산은 독자에게 맡긴다. (1)의 증명은 같은 길을 p = 3 에서 간 것이다. Theorem 4.28 은 다른 생성함수이다. 거기서는 계수에 구면조화함수의 차원이 곱해지고 오른쪽이 (1 − r²)/(1 − 2rt + r²)^{p/2} 이다."
+    note: "Proposition 4.20 은 p 차원의 르장드르 다항식이 만족하는 미분방정식이고, p = 3 으로 두면 (1)의 (ii)이다. 출처는 미분한 식을 르장드르 다항식의 일차결합으로 쓰고 부분적분을 두 번 하여 낮은 차수의 계수가 0 임을 보이며, 최고차항의 계산은 독자에게 맡긴다. (1)의 증명은 같은 길을 p = 3 에서 간 것이다. Theorem 4.22 의 증명은 그 방정식을 되풀이해 미분하면 차원과 차수만 바뀐 같은 꼴의 방정식이 된다는 것을 쓰며, p = 3 에서 이것을 식으로 적으면 (1)의 (iii)이다. Proposition 4.15 는 르장드르 다항식의 절댓값이 1 이하라는 것을 정규직교 기저로 쓴 식과 코시–슈바르츠 부등식으로 보이고, (3)은 코사인 꼴로 보인다. Theorem 4.28 은 다른 생성함수이다. 거기서는 계수에 구면조화함수의 차원이 곱해지고 오른쪽이 (1 − r²)/(1 − 2rt + r²)^{p/2} 이다."
   - ref: koornwinder-orthogonal-polynomials
     loc: "7절 The q-case, 게겐바우어 다항식의 생성함수 식 p.16"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "4.2절 The Frobenius method for second-order equations, Problem 4.14 p.128"
     checked: original
     note: "르장드르 방정식 (1)의 (ii)에 멱급수를 대입하여 다항식인 해가 있음을 보이라는 문제이다. 이 항목은 거꾸로 이미 정한 르장드르 다항식이 그 방정식을 만족함을 직교성으로 보인다."
+  - ref: temme-uniform-asymptotic
+    loc: "2.4절 Generating functions; Darboux's method, Example 2.3, 식 (2.17) p.9"
+    checked: original
+    note: "(2)의 생성함수를 −1 ≤ x ≤ 1, |w| < 1 에서 증명 없이 적는다. 출처는 이 식에서 차수가 클 때의 어림을 끌어낸다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 출처의 절 번호와 빠진 조건을 고쳤다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

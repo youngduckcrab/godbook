@@ -22,9 +22,9 @@ sources:
     checked: original
     note: "같은 급수를 적고, 거듭제곱과 감마함수를 앞으로 뺀 나머지를 초기하함수로 쓴다. 이 항목의 𝒞_ν 는 그 나머지를 Γ(ν + 1) 로 나누고 변수를 −z²/4 대신 w 로 쓴 것이다."
   - ref: mathlib4-special-functions
-    loc: "Complex.besselJ 의 정의, Mathlib/Analysis/SpecialFunctions/Bessel.lean:52; besselJ_int_neg, Bessel.lean:59; besselJ_neg_int, Bessel.lean:81; besselJ_zero, Bessel.lean:116"
+    loc: "Complex.besselJ 의 정의, Mathlib/Analysis/SpecialFunctions/Bessel.lean:52; besselJ_int_neg, Bessel.lean:59; besselJ_neg_int, Bessel.lean:81; analyticAt_besselJ_int, Bessel.lean:102; besselJ_zero, Bessel.lean:116"
     checked: original
-    note: "정의와 (3)의 (ii)–(iv)에 해당하는 정리의 형식 증명이 있다. 출처는 복소수의 거듭제곱을 써서 모든 복소수 차수와 변수에서 한꺼번에 정의하고 x = 0 에서의 값도 준다."
+    note: "정의, (3)의 (i) 가운데 정함수라는 것, (ii)–(iv)에 해당하는 정리의 형식 증명이 있다. 출처는 복소수의 거듭제곱을 써서 모든 복소수 차수와 변수에서 한꺼번에 정의하고 x = 0 에서의 값도 준다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

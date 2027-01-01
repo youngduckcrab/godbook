@@ -13,11 +13,15 @@ sources:
   - ref: mathlib4-special-functions
     loc: "Complex.besselJ 의 정의, Mathlib/Analysis/SpecialFunctions/Bessel.lean:52; 파일 머리말의 TODO 목록, Bessel.lean:36–41"
     checked: original
-    note: "정의는 이 항목이 쓰는 급수와 같다. 출처는 생성함수와 베셀 적분을 앞으로 할 일의 목록에 적는다. 이 항목의 증명은 출처에서 가져온 것이 아니다. 생성함수의 미분방정식을 정수 차수의 점화식에서 얻고, 나머지를 절대수렴하는 삼각급수의 푸리에 계수로 읽는다."
+    note: "정의는 이 항목이 쓰는 급수와 같다. 출처는 생성함수와 베셀 적분을 앞으로 할 일의 목록에 적는다. 이 항목의 증명은 생성함수의 미분방정식을 정수 차수의 점화식에서 얻고, 나머지를 절대수렴하는 삼각급수의 푸리에 계수로 읽는다."
   - ref: teschl-ode-dynamical-systems
     loc: "4.2절, 식 (4.66) (p.123); Problem 4.11 의 (iii) (p.127)"
     checked: original
     note: "증명에서 쓰는 급수와 도함수의 점화식이 있는 자리이다."
+  - ref: zakrzewski-zoladek-hypergeometric
+    loc: "2.1절, 식 (2.5)와 (2.6) (p.5)"
+    checked: original
+    note: "J_0(t) 를 b 의 함수 exp((t/2)(b − 1/b)) 를 b 로 나눈 것의 0 에서의 유수로 쓴다. (1)의 왼쪽에서 상수항을 읽은 것이고, 단위원 위의 적분으로 쓰면 (3)의 첫 식에서 n = 0 인 경우이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01
