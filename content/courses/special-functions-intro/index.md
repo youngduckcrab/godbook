@@ -8,7 +8,6 @@ track: 해석
 requires: [analysis-intro, analytic-number-theory-intro, combinatorics-and-graphs, complex-analysis, complex-numbers, convexity-and-linear-programming, differential-forms-and-stokes, fourier-series, fourier-transform-and-zeta, improper-integrals, language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, mathematical-statistics-intro, metric-spaces-and-completeness, multivariable-analysis, multivariable-analysis-2, numerical-analysis-intro, ordinary-differential-equations, prime-number-theorem, riemann-integral, series-and-power-series, stirling-and-de-moivre-laplace, topology-intro]
 status: in-progress
 planned_units:
-  - 고전 직교다항식
   - 베셀 함수
   - 베셀 함수의 영점과 푸리에–베셀 전개
   - 점근 전개
@@ -26,4 +25,4 @@ planned_units:
 
 복소해석(정칙함수, 일치 정리, 유수)과 푸리에 변환과 제타함수 강의의 복소 감마함수, 이상적분을 배웠다고 가정합니다. 내용은 Petronilho 의 강의록(출처 항목 `petronilho-orthogonal-polynomials`), Koornwinder 의 직교다항식 해설(`koornwinder-orthogonal-polynomials`), Frye–Efthimiou 의 구면조화함수 책(`frye-efthimiou-spherical-harmonics`), Teschl 의 상미분방정식 책(`teschl-ode-dynamical-systems`), 그리고 형식화된 증명의 모음 Mathlib 의 특수함수 부분(`mathlib4-special-functions`)을 중심으로 합니다. 진술이나 증명이 출처와 다른 곳은 각 항목의 출처 메모에 적습니다.
 
-증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택을 포함해)를 쓰지 않습니다. 다루지 않는 것은 타원함수와 세타 함수, 합류 초기하함수와 휘태커 함수, 차수가 정수인 둘째 종류의 베셀 함수의 자세한 이론, 마이어 G 함수, 르장드르 함수의 둘째 종류, q-초기하급수, 복소평면에서의 접속과 스토크스 현상, 차수와 변수가 함께 커지는 고른 점근 전개입니다.
+증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택을 포함해)를 쓰지 않습니다. 다루지 않는 것은 타원함수와 세타 함수, 합류 초기하함수와 휘태커 함수, 차수가 정수인 둘째 종류의 베셀 함수의 자세한 이론, 마이어 G 함수, 르장드르 함수의 둘째 종류, q-초기하급수, 초기하함수를 두 원판 $|z| < 1$, $|1 - z| < 1$의 교집합 밖으로 잇는 접속 공식과 스토크스 현상, 차수와 변수가 함께 커지는 고른 점근 전개입니다.
