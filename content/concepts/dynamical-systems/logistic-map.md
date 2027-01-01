@@ -1,7 +1,7 @@
 ---
 title: 로지스틱 사상
 title_en: The Logistic Map
-aliases: [로지스틱 함수의 반복, 로지스틱 방정식, logistic map, logistic equation, quadratic map]
+aliases: [로지스틱 함수의 반복, logistic map, quadratic map]
 kind: theorem
 field: dynamical-systems
 msc: ["37E05", "26A18", "39A10"]
