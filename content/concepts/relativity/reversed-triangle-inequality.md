@@ -21,11 +21,11 @@ sources:
   - ref: jovanovic-affine-geometry-relativity
     loc: "6절, Proposition 16 (Twin paradox), p.13"
     checked: original
-    note: "출처는 시공간의 차원이 2 일 때 한 직선에 있지 않은 세 점 A, B, C 에서 A 와 C 사이의 고유 시간이 B 를 거쳐 잰 합보다 크다고 진술한다. 이 항목의 (3)에서 등호가 빠지는 경우이다."
+    note: "출처는 시공간의 차원이 2 일 때 한 직선에 있지 않은 세 점 A, B, C 에서 A 와 C 사이의 고유시간이 B 를 거쳐 잰 합보다 크다고 진술한다. 이 항목의 (3)에서 등호가 빠지는 경우이다."
   - ref: zakamska-special-relativity
     loc: "4.3절 Interval and proper time, 쌍둥이 역설의 문단과 Problem 4.4, p.40–42"
     checked: original
-    note: "출처는 떠났다가 돌아온 사람의 고유 시간이 머문 사람의 것보다 짧다는 것을 세계선을 따라 적분하여 설명하고, Problem 4.4 에서 빛의 0.8 배로 다녀오는 경우를 계산한다. 예시 '갔다가 돌아오는 길'과 같은 대상이고 수는 다르다."
+    note: "출처는 떠났다가 돌아온 사람의 고유시간이 머문 사람의 것보다 짧다는 것을 세계선을 따라 적분하여 설명하고, Problem 4.4 에서 빛의 0.8 배로 다녀오는 경우를 계산한다. 예시 '갔다가 돌아오는 길'과 같은 대상이고 수는 다르다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 행렬식이 1인 까닭의 근거와 경계에서 거짓이던 설명 문장 여섯을 고쳤다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

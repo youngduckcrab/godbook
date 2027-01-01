@@ -6,7 +6,7 @@ level: undergrad
 order: 99
 track: 대수
 requires: [ordinary-differential-equations, abstract-algebra, analysis-intro, complex-numbers, language-of-math, differential-forms-and-stokes, differential-geometry-of-curves, differential-geometry-of-surfaces, group-theory-3, hyperbolic-geometry-intro, linear-algebra, linear-algebra-2, linear-algebra-3, matrix-groups-and-lie-algebras, modules-over-euclidean-domains, multivariable-analysis, multivariable-analysis-2, symmetry-of-plane-and-space, topology-2, topology-intro, riemann-integral, series-and-power-series, set-theory-size-order-choice, complex-linear-algebra, complex-analysis-3, homotopy-and-fundamental-group, group-theory-2, representation-theory-of-finite-groups, simplicial-homology-2, plane-algebraic-curves, vector-calculus, improper-integrals]
-status: in-progress
+status: complete
 planned_units: []
 ---
 

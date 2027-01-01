@@ -6,7 +6,7 @@ level: undergrad
 order: 101
 track: 해석
 requires: [language-of-math, analysis-intro, series-and-power-series, complex-numbers, topology-intro, metric-spaces-and-completeness, topology-2, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-geometry-of-curves, differential-geometry-of-surfaces, calculus-of-variations-intro, homotopy-and-fundamental-group, free-groups-and-covering-spaces, matrix-groups-and-lie-algebras, differential-topology-intro, hyperbolic-geometry-intro, simplicial-homology-2, ordinary-differential-equations, dynamical-systems-intro, control-theory-intro]
-status: in-progress
+status: complete
 planned_units: []
 ---
 

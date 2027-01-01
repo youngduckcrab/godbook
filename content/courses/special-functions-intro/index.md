@@ -6,7 +6,7 @@ level: undergrad
 order: 98
 track: 해석
 requires: [analysis-intro, analytic-number-theory-intro, combinatorics-and-graphs, complex-analysis, complex-numbers, convexity-and-linear-programming, differential-forms-and-stokes, fourier-series, fourier-transform-and-zeta, hilbert-spaces-intro, improper-integrals, language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, mathematical-statistics-intro, metric-spaces-and-completeness, multivariable-analysis, multivariable-analysis-2, numerical-analysis-intro, ordinary-differential-equations, partial-differential-equations, prime-number-theorem, riemann-integral, series-and-power-series, stirling-and-de-moivre-laplace, topology-intro]
-status: in-progress
+status: complete
 planned_units: []
 ---
 

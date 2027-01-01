@@ -17,7 +17,7 @@ sources:
   - ref: jovanovic-affine-geometry-relativity
     loc: "6절, p.14; Problem 18, p.15"
     checked: original
-    note: "출처의 p.14 는 세계선 위의 두 점 사이의 고유 시간이 좌표의 시간 차보다 짧다는 식이다. Problem 18 은 평행한 두 시간꼴 직선에서 동시인 두 점의 거리를 견주는 문제이고, 길이를 이렇게 정하는 방법이 이 항목과 같다. 출처는 공간이 1차원인 경우이고 풀이는 독자에게 맡긴다."
+    note: "출처의 p.14 는 세계선 위의 두 점 사이의 고유시간이 좌표의 시간 차보다 짧다는 식이다. Problem 18 은 평행한 두 시간꼴 직선에서 동시인 두 점의 거리를 견주는 문제이고, 길이를 이렇게 정하는 방법이 이 항목과 같다. 출처는 공간이 1차원인 경우이고 풀이는 독자에게 맡긴다."
   - ref: oblak-lorentz-celestial-sphere
     loc: "1.4.1절 Boosts, p.11–12"
     checked: original

@@ -16,7 +16,7 @@ sources:
   - ref: zakamska-special-relativity
     loc: "4.3절 Interval and proper time, 식 (4.1)–(4.2), p.39; 6.3절, 식 (6.8), p.53"
     checked: original
-    note: "출처의 (6.8)은 4-속도를 아주 가까운 두 점의 차를 고유 시간으로 나눈 것으로 정하고, 그 성분이 γc 와 γu 이다. 이 항목의 (4)에서 c = 1 로 둔 것이다. 출처의 간격 (4.1)은 부호가 이 항목의 q 와 반대이다."
+    note: "출처의 (6.8)은 4-속도를 아주 가까운 두 점의 차를 고유시간으로 나눈 것으로 정하고, 그 성분이 γc 와 γu 이다. 이 항목의 (4)에서 c = 1 로 둔 것이다. 출처의 간격 (4.1)은 부호가 이 항목의 q 와 반대이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01
