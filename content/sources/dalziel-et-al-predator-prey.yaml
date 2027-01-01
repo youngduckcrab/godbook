@@ -1,0 +1,10 @@
+type: paper
+authors: ["Ben Dalziel", "Enrique Thomann", "Jan Medlock", "Patrick De Leenheer"]
+title: "Global analysis of a predator-prey model with variable predator search rate"
+edition: "arXiv:1906.05960 v1"
+year: 2019
+url: https://arxiv.org/abs/1906.05960
+arxiv: "1906.05960"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0, arXiv 초록 쪽의 표시)"
+note: "PDF 25쪽. 쪽 번호는 PDF 쪽과 같다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 8b75df486d06368ae4aa7bfae48a3c67d76a1635b8d943d9530f32bc71e0cf87."

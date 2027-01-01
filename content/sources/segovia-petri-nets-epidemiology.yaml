@@ -1,0 +1,10 @@
+type: paper
+authors: ["Carlos Segovia"]
+title: "Petri nets in epidemiology"
+edition: "arXiv:2206.03269 v4"
+year: 2025
+url: https://arxiv.org/abs/2206.03269
+arxiv: "2206.03269"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0, arXiv 초록 쪽의 표시)"
+note: "PDF 38쪽. 쪽 번호는 PDF 쪽과 같다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 456004a1f799b6308daab8a8daaedf79a9518c7730a20994a74f46ba45b1fed9."

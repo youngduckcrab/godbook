@@ -1,0 +1,10 @@
+type: paper
+authors: ["Polly Y. Yu", "Gheorghe Craciun"]
+title: "Mathematical Analysis of Chemical Reaction Systems"
+edition: "arXiv:1805.10371 v1"
+year: 2018
+url: https://arxiv.org/abs/1805.10371
+arxiv: "1805.10371"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0, arXiv 초록 쪽의 표시)"
+note: "PDF 17쪽. 쪽 번호는 PDF 쪽과 같다. 정리에 증명이 없는 개관이다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 087c3303f891486c8056bd60bd540dc85bf1b862999249906199e8b57a6dc671."

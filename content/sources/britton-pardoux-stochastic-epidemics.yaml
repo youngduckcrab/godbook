@@ -1,0 +1,10 @@
+type: paper
+authors: ["Tom Britton", "Etienne Pardoux"]
+title: "Stochastic epidemics in a homogeneous community"
+edition: "arXiv:1808.05350 v3"
+year: 2020
+url: https://arxiv.org/abs/1808.05350
+arxiv: "1808.05350"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0, arXiv 초록 쪽의 표시)"
+note: "PDF 124쪽. 쪽 번호는 인쇄된 번호이며 PDF 쪽 = 인쇄 쪽 + 4 이다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 15cf73ec9ba1660c72692f094669e140f8ab92a924118b3b34baa6561f56b40e."

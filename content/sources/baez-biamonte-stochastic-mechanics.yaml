@@ -1,0 +1,10 @@
+type: paper
+authors: ["John C. Baez", "Jacob Biamonte"]
+title: "Quantum Techniques for Stochastic Mechanics"
+edition: "arXiv:1209.3632 v5"
+year: 2019
+url: https://arxiv.org/abs/1209.3632
+arxiv: "1209.3632"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0, arXiv 초록 쪽의 표시)"
+note: "PDF 268쪽. 쪽 번호는 PDF 쪽과 같다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): d2de1bf2e1e3a62469b7badfa1d36753c1a045bda84807c46cfdaf6754b0db92."

@@ -1,0 +1,10 @@
+type: paper
+authors: ["Phillipe Adda", "Derdei Bichara"]
+title: "Global stability for SIR and SIRS models with differential mortality"
+edition: "arXiv:1112.2662 v1"
+year: 2011
+url: https://arxiv.org/abs/1112.2662
+arxiv: "1112.2662"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0, arXiv 초록 쪽의 표시)"
+note: "PDF 5쪽. 쪽 번호는 PDF 쪽과 같다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 10b2d3faa01775b8c0f95c28df23dba58a1eb71ed6b42fc707002ffccbbb644c."
