@@ -90,7 +90,7 @@ $$
 $$
 이므로 결과는 초기하급수입니다.
 
-(2)와 (3)은 역함수의 이름을 쓰지 않고 적었습니다. $|x| < 1$일 때 (2)의 $\theta$는 [[integrals-of-real-rational-functions|아크탄젠트]] $\arctan x$이고, (3)의 $\theta$는 [[real-elementary-function|아크사인]] $\arcsin y$입니다. 그래서 책에는 $\arctan x = x\,F(\frac{1}{2}, 1; \frac{3}{2}; -x^2)$, $\arcsin y = y\,F(\frac{1}{2}, \frac{1}{2}; \frac{3}{2}; y^2)$으로 적혀 있습니다.
+(2)와 (3)은 역함수의 이름을 쓰지 않고 적었습니다. $|x| < 1$일 때 (2)의 $\theta$는 [[integrals-of-real-rational-functions|아크탄젠트]] $\arctan x$이고, (3)의 $\theta$는 [[real-elementary-function|아크사인]] $\arcsin y$입니다. 그래서 책에는, ${}_2F_1$의 첨자를 빼고 $F$로 쓰면, $\arctan x = x\,F(\frac{1}{2}, 1; \frac{3}{2}; -x^2)$, $\arcsin y = y\,F(\frac{1}{2}, \frac{1}{2}; \frac{3}{2}; y^2)$으로 적혀 있습니다. 아래의 확인 질문에서도 첨자를 빼고 씁니다.
 
 $K(k)$는 사정이 다릅니다. 피적분함수를 이항급수로 펴서 $\theta$에 대해 적분하면 사인의 거듭제곱의 적분이 계수에 한 번 더 들어와 $\frac{(1/2)^{\overline{n}}}{n!}$이 제곱이 됩니다. $k$가 $1$로 가면 $\theta = \frac{\pi}{2}$ 근처에서 분모가 $0$에 가까워져 적분이 커지고, 급수 쪽에서는 $c = a + b$인 경우가 되어 계수가 $\frac{1}{n}$의 상수배처럼 작아지므로 합이 커집니다.
 

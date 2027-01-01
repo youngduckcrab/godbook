@@ -245,7 +245,7 @@ A &= \Gamma\Bigl(\frac{3}{2}\Bigr)\,\Gamma\Bigl(-\frac{1}{2}\Bigr)\,\mathsf{G}\B
 B &= \Gamma\Bigl(\frac{3}{2}\Bigr)\,\Gamma\Bigl(\frac{1}{2}\Bigr) = \frac{\pi}{2}
 \end{aligned}
 $$
-입니다. $0 < \theta < \frac{\pi}{2}$이고 $x = (\sin\theta)^2$이면 [[hypergeometric-series-examples|초기하급수로 쓰는 함수들]]의 (3)과 오일러 변환에서 $F(1, 1; \frac{3}{2}; x) = \frac{\theta}{\sin\theta\cos\theta}$입니다. $1 - x = (\cos\theta)^2 = \bigl(\sin(\frac{\pi}{2} - \theta)\bigr)^2$이므로 (3)은
+입니다. 아래에서는 ${}_2F_1$의 첨자를 빼고 $F$로 씁니다. $0 < \theta < \frac{\pi}{2}$이고 $x = (\sin\theta)^2$이면 [[hypergeometric-series-examples|초기하급수로 쓰는 함수들]]의 (3)과 오일러 변환에서 $F(1, 1; \frac{3}{2}; x) = \frac{\theta}{\sin\theta\cos\theta}$입니다. $1 - x = (\cos\theta)^2 = \bigl(\sin(\frac{\pi}{2} - \theta)\bigr)^2$이므로 (3)은
 $$
 \begin{aligned}
 &\frac{\theta}{\sin\theta\cos\theta} \\
