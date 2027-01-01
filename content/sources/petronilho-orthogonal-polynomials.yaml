@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [José Carlos Soares Petronilho]
+title: "Orthogonal Polynomials and Special Functions"
+edition: arXiv:2111.06478v1
+year: 2021
+url: https://arxiv.org/abs/2111.06478
+arxiv: "2111.06478"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "arXiv 초록 쪽의 제목은 'A Short Course on Orthogonal Polynomials and Special Functions'이다. PDF 는 152쪽이고 인쇄 쪽 = PDF 쪽 − 5. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 정의와 증명의 길을 인용하는 데만 쓴다. 8장이 고전 직교다항식, 9장이 감마·베타 함수와 초기하급수이다. sha256 cdb852ca4fa804a7625cb63311b388aba6c7c91ae8e80aa7a48555705817d1ca."

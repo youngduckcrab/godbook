@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Shiqi Ma]
+title: "Lecture notes for pseudodifferential operators and microlocal analysis"
+edition: arXiv:2107.12839v1
+year: 2021
+url: https://arxiv.org/abs/2107.12839
+arxiv: "2107.12839"
+access: open
+license: CC BY 4.0
+note: "PDF 는 110쪽이고 인쇄 쪽 = PDF 쪽(31쪽에서 확인했다). 4장(31–33쪽)이 정지하지 않는 위상, 프레넬 적분, 이차 위상이다. sha256 6060e706867b7db22870df9ce3fbb3606db371724137e14e13e7b71232a0d93f."

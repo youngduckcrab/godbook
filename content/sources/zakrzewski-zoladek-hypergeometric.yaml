@@ -1,0 +1,10 @@
+type: paper
+authors: [Michał Zakrzewski, Henryk Żołądek]
+title: "Variations on hypergeometric functions"
+edition: arXiv:2501.08310v1
+year: 2025
+url: https://arxiv.org/abs/2501.08310
+arxiv: "2501.08310"
+access: open
+license: CC BY 4.0
+note: "PDF 는 45쪽이고 인쇄 쪽 = PDF 쪽. 보기 2.4(9–10쪽)가 베셀 함수의 급수, 보기 2.5(10쪽)가 에어리 방정식과 에어리 적분이며 둘 다 증명은 없다. sha256 f7bf3c3ff9141911182065f4cac11a1c63365f2b0b6b76c54a09f40ef7c67334."

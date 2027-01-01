@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Nadia L. Zakamska]
+title: "Theory of Special Relativity"
+edition: arXiv:1511.02121v4
+year: 2018
+url: https://arxiv.org/abs/1511.02121
+arxiv: "1511.02121"
+access: open
+license: "arXiv 비독점 배포 라이선스(nonexclusive-distrib 1.0). 열린 라이선스가 아니다"
+note: "존스홉킨스 대학교 2학년 물리 강의의 강의록(101쪽)이다. 이 사이트는 arXiv 에서 받은 v4 PDF 를 기준으로 삼고, 인쇄된 쪽 = PDF 쪽이다. 네 벡터의 곱의 부호수는 (+,−,−,−)이고 c 를 남겨 둔다. 정리 번호는 없고 절, 식 번호, Problem 번호로 적는다. 전자기장의 단위는 cgs 를 주로 쓴다."

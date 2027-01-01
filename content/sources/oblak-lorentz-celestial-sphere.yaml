@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Blagoje Oblak]
+title: "From the Lorentz Group to the Celestial Sphere"
+edition: arXiv:1508.00920v3
+year: 2018
+url: https://arxiv.org/abs/1508.00920
+arxiv: "1508.00920"
+access: open
+license: "arXiv 비독점 배포 라이선스(nonexclusive-distrib 1.0). 열린 라이선스가 아니다"
+note: "로런츠 군과 SL(2, C), 천구 위의 뫼비우스 변환을 다루는 강의록(55쪽)이다. 이 사이트는 arXiv 에서 받은 v3 PDF 를 기준으로 삼고, 인쇄된 쪽 = PDF 쪽이다. 부호수는 (−,+,+,+)이고 광속 c 를 남겨 둔다. 정리와 명제에는 번호가 없어 절과 쪽으로 적는다."

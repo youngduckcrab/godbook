@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Tom H. Koornwinder]
+title: "Orthogonal polynomials, a short introduction"
+edition: arXiv:1303.2825v2
+year: 2021
+url: https://arxiv.org/abs/1303.2825
+arxiv: "1303.2825"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "PDF 는 23쪽이고 인쇄 쪽 = PDF 쪽. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 정의와 증명의 길을 인용하는 데만 쓴다. 4절(7–11쪽)이 야코비·라게르·에르미트 다항식이다. 에르미트·라게르의 완비성은 증명하지 않는다. sha256 da053f442b267b94498404ed4fd6f237883d111f689bab1c2d97949449b0d6a3."

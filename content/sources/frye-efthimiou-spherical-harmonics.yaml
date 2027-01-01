@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Christopher Frye, Costas J. Efthimiou]
+title: "Spherical Harmonics in p Dimensions"
+edition: arXiv:1205.3548v1
+year: 2012
+url: https://arxiv.org/abs/1205.3548
+arxiv: "1205.3548"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "PDF 는 95쪽이고 인쇄 쪽 = PDF 쪽 − 8. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 정의와 증명의 길을 인용하는 데만 쓴다. p차원의 결과이며 이 사이트에서는 p = 3 으로 읽는다. 4장이 조화 동차다항식, 덧셈 정리, 르장드르 다항식, 완비성이다. sha256 000d8e4fa627f209768c962e0006ef46fa0524a5a1948adab545dc300ec19a2c."

@@ -1,0 +1,9 @@
+type: web
+authors: [The PhysLean contributors]
+title: "Physlib (PhysLean) — 특수상대성이론과 전자기학의 파일들 (Physlib/Relativity, Physlib/Electromagnetism 등)"
+edition: "GitHub 저장소 HEPLean/PhysLean 의 커밋 538ceb73d8cf65c5057f1028c3303b3f25de66a3 (2027-01-01)"
+year: 2027
+url: https://github.com/HEPLean/PhysLean
+access: open
+license: Apache License 2.0 (저장소의 LICENSE 와 각 파일 머리의 허락 문구)
+note: "Lean 4 로 물리의 수학을 형식화한 라이브러리이다. 쪽 번호가 없으므로 이 사이트의 loc 는 정리 이름과 줄(<파일>.lean:<줄>)로 적는다. 이 사이트는 형식 증명을 옮기지 않고, 진술과 이름, 증명의 길을 가리키는 데만 쓴다. 형식의 부호수는 (+,−,…,−)이고 시간 성분이 먼저이다. 연 파일과 sha256: Physlib/Relativity/Special/ProperTime.lean 5d4033328d2328b2805623d6bb72fc00957eeb6bed75471f484a760ef4607287, Physlib/Relativity/Causality/CausallyFollows.lean a05188bc0747e25ab4ff59495fed2507ff0c25cbd76d07ba45400f1bfa837218, Physlib/Relativity/SL2C/Cover.lean 34ab11dc41fa656b4c7ba2674ad4643ba1a55e3bbf67dd5bf8cd6cb685bea8f0, Physlib/Relativity/SL2C/Basic.lean 505666d53d44284bc06f90be9bbf7f81af543c11d9ddf2185527ed6a39c41537, Physlib/Relativity/LorentzGroup/Basic.lean 0b71fc14f1fec37690d00dea9eae573fba99b24bf40eb068b1989c5a40272833, Physlib/Relativity/LorentzGroup/Orthochronous/Basic.lean 0a2587ddf306c0981534069597a2ea88472f8d8219d2c0c27878c6ab2ca9ad11, Physlib/Relativity/LorentzGroup/Restricted/Connected.lean 3a9186c9a0ec8638bcd0c89aae92c50f78c0ab334b29439b6c79f8611b864799, Physlib/Electromagnetism/Kinematics/Boosts.lean 895b65be96c2de59b5f25c23c59a3dc032b3c0ceb9d018f740ae96f703d2c92b, Physlib/Relativity/Special/TwinParadox/Basic.lean cf977028954af8c4b95e9638bd38e09b1fffd4315f84ba12f58efa1c8b4ac5f7."
