@@ -37,6 +37,7 @@
 - 게임이론 입문(`game-theory-intro.md`)의 **퍼텐셜** Φ(`potential-game`)는 전략 프로필의 집합 위의 실함수이고, grad g = F 인 퍼텐셜과 다르다.
 - 동역학계 입문(`dynamical-systems-intro.md`)의 해밀턴계는 f = (∂₂H, −∂₁H) 이고 그래디언트계는 f = −grad V 이다. 뉴턴 방정식 y″ = −W′(y) 의 퍼텐셜 W 는 여기의 퍼텐셜(grad g = F)과 부호가 반대이다. 수치해석 입문(`numerical-analysis-intro.md`)의 꺾은선 함수는 실함수이다.
 - 조르당 곡선 정리와 평면의 위상(`plane-topology.md`)과 겹치는 것: 그 강의의 **감는 수로 쓴 그린 정리**(`green-theorem-with-winding-numbers`)와 **단순 닫힌 곡선의 안쪽의 그린 정리**(`green-theorem-inside-a-simple-closed-curve`)는 이 강의의 `green-theorem`(단순 영역)과 다른 항목이다. 이 강의의 경계 곡선열과 원 곡선이 반시계 방향으로 돈다는 것은 뒤 항목의 (8)이 증명한다. 이 강의의 **꺾은선**은 곡선열이고 그 강의의 **꺾은선의 상**·**꺾은선 호**는 점의 집합이다.
+- 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: 전자기장의 **퍼텐셜**(`electromagnetic-potential-and-plane-waves`)은 dA = F 인 1-형식이다. 그 시간 쪽의 φ 는 E = −grad φ − ∂_t𝐀 이므로 이 강의의 퍼텐셜(grad g = F)과 부호가 반대이다.
 
 ## 증명되어 번호로 인용하는 것
 

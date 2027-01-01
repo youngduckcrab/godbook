@@ -35,3 +35,6 @@ statistics: { title: 통계학, title_en: Statistics, msc: "62" }
 mechanics: { title: 역학, title_en: Mechanics of particles and systems, msc: "70" }
 statistical-mechanics: { title: 통계역학, title_en: "Statistical mechanics, structure of matter", msc: "82" }
 control-theory: { title: 제어 이론, title_en: "Systems theory; control", msc: "93" }
+special-functions: { title: 특수함수, title_en: Special functions, msc: "33" }
+mathematical-biology: { title: 수리생물학, title_en: Biology and other natural sciences, msc: "92" }
+relativity: { title: 상대성이론, title_en: Relativity and gravitational theory, msc: "83" }

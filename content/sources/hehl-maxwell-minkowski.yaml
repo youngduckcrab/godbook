@@ -1,0 +1,10 @@
+type: paper
+authors: [Friedrich W. Hehl]
+title: "Maxwell's equations in Minkowski's world: their premetric generalization and the electromagnetic energy-momentum tensor"
+edition: arXiv:0807.4249v1
+year: 2008
+url: https://arxiv.org/abs/0807.4249
+arxiv: "0807.4249"
+access: open
+license: "arXiv 비독점 배포 라이선스(nonexclusive-distrib 1.0). 열린 라이선스가 아니다"
+note: "맥스웰 방정식을 미분형식 dF = 0, dH = J 로 적는 논문(14쪽)이다. 이 사이트는 arXiv 에서 받은 v1 PDF 를 기준으로 삼고, 인쇄된 쪽 = PDF 쪽이다. 식 번호로 적는다."

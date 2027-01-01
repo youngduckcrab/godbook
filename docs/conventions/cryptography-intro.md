@@ -38,6 +38,7 @@
 - **기록**: 계산가능성의 클리니의 기록, 순열의 기록과 여기의 대화 기록은 다르다. **상태**: 공격자의 상태는 질문 사이에 나르는 단어이다. 양자 상태, 오토마톤의 상태, 제어계의 상태와 다르다.
 - **증거**와 **증명서**: 일반적인 증명 체계에서는 증거, NP 의 정의(`computational-complexity-intro.md`)에서는 증명서이다.
 - **하드코어 비트**(`hard-core-predicate`)와 통계역학의 하드코어 모형은 관계없다. **문턱**은 부호의 문턱 복호, 통계의 문턱과 다르다. **균등**은 매트로이드의 균등과 다르다.
+- **충돌**: 특수상대성이론의 수학(`special-relativity-intro.md`)의 충돌(`four-momentum`)은 합이 같은 4-운동량의 두 열이다.
 - **회로의 크기**는 `computational-complexity-intro.md` 의 불 회로의 것이다. 양자 회로와 그래프의 회로가 아니다.
 - 정보이론 입문(`information-theory-intro.md`): 그 강의의 엔트로피는 자연로그이고 여기의 최소 엔트로피는 밑이 2 이다(`collision-probability-and-min-entropy` (3)이 둘을 잇는다). 부호이론의 꼬리표는 없다.
 - 타원곡선 입문(`elliptic-curves-intro.md`): 이산로그 문제(`discrete-logarithm-problem`)를 거기서 링크한다. 디피–헬먼과 엘가말은 여기서는 임의의 유한 순환군의 것이다.

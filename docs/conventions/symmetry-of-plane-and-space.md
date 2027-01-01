@@ -80,6 +80,8 @@
 - **반사**: 근계의 s_α(`root-system`)와 선형대수 3 의 H_u 는 원점을 지나는 거울만 다룬다. Mir_W 의 W 는 원점을 지나지 않아도 된다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 여기의 면은 그 강의의 **패싯**, 노출면은 진면이다(`face-of-a-polytope` (5)). 쌍대 K^\* 는 중심이 0 일 때 극쌍대 K^△ 의 양수배이다(`face-lattice-examples` (3)). 다섯 유형을 개수만으로 얻는 것은 `combinatorially-regular-polytopes` 이다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 그 강의의 A^↑·A^↓(`dimension-shifting`)는 G-가군 A 로 만든 가군이고 회전군의 A^↑·K^↑ 와 글자만 같다.
+- 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: 민코프스키 공간의 **등거리변환**(`isometries-of-minkowski-space`)은 q 를 지키는 함수이고 강체 운동이 아니다. 로런츠 변환의 **표준 분해**(`standard-form-of-a-lorentz-transformation`)는 강체 운동의 표준 분해와 다르다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 여기의 등거리사상은 거리를 보존하는 함수이고 그 강의의 **리만 등거리사상**(`isometry-of-riemannian-manifolds`)은 계량을 보존하는 미분동형이다.
 
 ## 증명되어 번호로 인용하는 것
 

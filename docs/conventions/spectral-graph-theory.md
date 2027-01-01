@@ -77,6 +77,7 @@
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 **섞임**(`mixing-map`)과 **약한 섞임**(`weakly-mixing-map`)은 확률을 보존하는 변환의 성질이고 섞임 보조정리와 관계없다.
 - 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: δ_ℤ 는 그 강의의 `takagi-function` 이 다시 정한 같은 함수(가장 가까운 정수까지의 거리)이다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **지표합** I(M)(`poincare-hopf-theorem`)은 벡터장의 지표(index)의 합이고, `spectra-of-abelian-cayley-graphs` 의 지표합은 지표(character)의 값의 합이다.
+- 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: 대칭이 아닌 기약 비음행렬의 정리는 **페론–프로베니우스 정리**(`perron-frobenius-theorem`)이고 여기의 것은 대칭 무게의 페론 정리이다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Feng Dai, Yuan Xu]
+title: "Spherical Harmonics"
+edition: arXiv:1304.2585v1
+year: 2013
+url: https://arxiv.org/abs/1304.2585
+arxiv: "1304.2585"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "PDF 는 26쪽이고 인쇄 쪽 = PDF 쪽(1쪽에는 쪽 번호가 없다). Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 정의와 증명의 길을 인용하는 데만 쓴다. 적분은 구면의 넓이 ω_d 로 나눈 평균이다. sha256 bc0e7a16c9249d1d89e241b6169310fdf24e662f98d532653b54f04a01868a91."

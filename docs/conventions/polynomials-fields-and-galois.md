@@ -53,6 +53,7 @@
 - **프로베니우스 지표 공식**(대칭군의 표현론(`representation-theory-of-symmetric-groups.md`))은 프로베니우스 사상과 다르다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 확대체와 유한 확대는 그 강의의 가군의 **확대**(`extensions-of-modules`)와 다르다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **중간 미분체**와 **미분 갈루아 대응**(`differential-galois-correspondence`)은 미분 부분체와 자리스키 닫힌 부분군의 대응이다. 중간체와 부분군이 모두 대응하는 `fundamental-theorem-of-galois-theory` 와 다르다. K(t)(`derivations-on-a-rational-function-field`)는 t 가 대수적이든 초월적이든 쓴다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: `gauss-lemma-of-riemannian-geometry`(지수 사상의 가우스 보조정리)는 정수 계수 다항식의 `gauss-lemma` 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

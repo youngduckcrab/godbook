@@ -1,0 +1,10 @@
+type: paper
+authors: ["Andrew L. Krause", "Eamonn A. Gaffney", "Philip K. Maini", "Václav Klika"]
+title: "Modern Perspectives on Near-Equilibrium Analysis of Turing Systems"
+edition: "arXiv:2106.08375 v2"
+year: 2021
+url: https://arxiv.org/abs/2106.08375
+arxiv: "2106.08375"
+access: open
+license: "CC BY 4.0 (arXiv 초록 쪽의 표시)"
+note: "PDF 33쪽. 쪽 번호는 PDF 쪽과 같다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): aaf833c77089685c72a872e92ac3a67e9733fe11f0399d9274d452cd81799a59."

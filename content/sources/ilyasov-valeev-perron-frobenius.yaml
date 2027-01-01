@@ -1,0 +1,10 @@
+type: paper
+authors: ["Yavdat Il'yasov", "Nurmukhamet Valeev"]
+title: "A new proof of the Perron–Frobenius theorem: a variational approach"
+edition: "arXiv:2402.06458 v2"
+year: 2024
+url: https://arxiv.org/abs/2402.06458
+arxiv: "2402.06458"
+access: open
+license: "CC BY 4.0 (arXiv 초록 쪽의 표시)"
+note: "PDF 15쪽. 쪽 번호는 PDF 쪽과 같다. arXiv 초록 쪽의 제목에는 Frobeniuos 로 적혀 있다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): fdd79a180a88b9be8a6f98ff88bfe51340f993ac039d7df53564df5a2be5c3f5."

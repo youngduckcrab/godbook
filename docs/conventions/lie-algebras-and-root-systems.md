@@ -79,6 +79,7 @@
 - **번호**(표의 약속): B, C, D 의 단순근의 번호는 **Geck 강의록과 반대**, F₄ 는 **Etingof 와 반대**이고 E, F₄, G₂ 는 Geck 의 Table 4 와 같다. 긴 단순근은 B_ℓ 에서 α₁, …, α_{ℓ−1}, C_ℓ 에서 α_ℓ, F₄ 에서 α₁, α₂, G₂ 에서 α₁. 범위는 A(ℓ ≥ 1), B(ℓ ≥ 2), C(ℓ ≥ 3), D(ℓ ≥ 4)라 이름이 겹치지 않는다. **Φ(C₂) 는 B₂형, Φ(D₃) 은 A₃형, Φ(D₂) 는 A₁ × A₁형**이다.
 - **L 의 근계, L 의 딘킨 도형, L 의 형**은 `conjugacy-of-maximal-toral-subalgebras` 뒤에만 쓴다. 그 앞에서는 "𝔱 에 관한 L 의 근계"라 한다. "형"은 평면과 공간의 대칭의 회전극의 형과 다르다.
 - 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: 그 강의의 **Q 의 근**·**양근**(`positive-roots-as-vectors-with-tits-form-one`)은 ℤ^{Q₀} 의 벡터이고 `tits-form-of-dynkin-quivers` 의 φ 가 근계의 원소로 옮긴다. **딘킨 퀴버**는 A, D, E 형뿐이고 화살표는 긴 근과 짧은 근을 나타내지 않는다. m_ij 는 화살표의 수이다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 켤레 시각의 **겹수**(`conjugate-points-along-a-geodesic`)는 야코비 장의 공간의 차원이고 딘킨 도형의 변의 겹수와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

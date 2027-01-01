@@ -42,6 +42,7 @@
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 √A 와 양의 준정부호는 ℂ^X 위의 작용소의 것이다(`positive-semidefinite-complex-operator`). 이 강의의 것은 실수 전용이다. 특잇값 분해에 해당하는 것은 `schmidt-decomposition` 이다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 그 강의의 P_σf(`periodicity-of-cyclic-group-cohomology`)는 코사슬의 차수를 2 올린 것이고 치환행렬 P_σ 와 다르다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: **관성행렬**·관성모멘트(`inertia-matrix`)는 질점계의 것이고 관성지수와 다르다. **주축**은 그 고유벡터의 방향이다. 두 이차형식을 함께 대각화하는 것은 `simultaneous-diagonalization-of-two-quadratic-forms` 이다.
+- 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: ℝ^{1+n} 의 벡터와 부분공간에 붙인 ⊥, **반사** s_w(`lorentz-transformations-as-products-of-reflections`)는 표준내적이 아니라 η 에 대한 것이다.
 
 ## 증명되어 번호로 인용하는 것
 

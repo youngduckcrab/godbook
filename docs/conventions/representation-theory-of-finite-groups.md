@@ -48,6 +48,7 @@
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 Av_n f, Av_n^U f, Av_∞ f(`measure-preserving-map`, `averages-of-a-contraction`, `birkhoff-theorem-for-simple-functions`)는 반복 T^k 나 U^k 에 걸친 시간 평균과 그 극한이고, 군의 원소 전체에 걸친 평균 Av(T)(`averaging-over-a-group`)와 다르다. 그쪽에는 늘 아래 첨자가 있다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: **사영 표현**(`projective-representation`)은 스칼라배까지만 준동형이라 표현이 아닐 수 있고, **사영 동치**는 표현의 동치보다 약하다. **슈어 곱셈자**·**슈어 덮개**는 슈어 보조정리와 다른 것이다.
 - 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: 퀴버의 **표현**(`representation-of-a-quiver`)은 꼭짓점마다의 벡터공간과 화살표마다의 선형사상이고 군의 표현이 아니다. **직기약**과 기약이 다르고(완전가약성이 없다), **쌍대표현**은 반대 퀴버의 표현이다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: **단면곡률에 대한 슈어 정리**(`schur-theorem-on-sectional-curvature`)는 슈어 보조정리와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

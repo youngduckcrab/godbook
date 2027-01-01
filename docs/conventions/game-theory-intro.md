@@ -68,6 +68,7 @@
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **놀이**와 **전략**(`two-player-game-strategies`)은 두 사람이 한편인 것이고 전략형 게임이 아니다. **균형인 함수**(`deutsch-jozsa-algorithm`)는 값 0 과 1 을 같은 횟수로 갖는 함수이고 내시 균형이나 균형 모임과 관계가 없다.
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 그 강의의 r ⊕ u(`sipser-lautemann-theorem`)는 길이가 같은 0/1 **단어**를 자리마다 더한 것이고 님 합은 **정수** 사이의 것이다. R^{maj} 는 동전 단어의 토막에 대한 다수결이다.
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 **초가법**(`fekete-lemma`)은 실수열이 a_{m+n} ≥ a_m + a_n 을 만족한다는 말이고 초가법인 협조 게임과 다르다. **상관**(`ergodic-map`)은 상관 균형과 관계없다.
+- 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **복제자 방정식**의 이득 (Ax)_i 는 이 강의의 대칭 게임의 이득이고, 진화적으로 안정한 전략의 정의도 이 강의의 것이다. `replicator-equation` (5)의 α, β 는 `symmetric-game-equilibrium` (4)의 것과 부호가 반대이다. Ψ(`replicator-lotka-volterra-equivalence`)는 퍼텐셜이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

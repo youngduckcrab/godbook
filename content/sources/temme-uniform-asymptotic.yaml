@@ -1,0 +1,10 @@
+type: paper
+authors: [Nico M. Temme]
+title: "Uniform Asymptotic Methods for Integrals"
+edition: arXiv:1308.1547v1
+year: 2013
+url: https://arxiv.org/abs/1308.1547
+arxiv: "1308.1547"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "PDF 는 31쪽이고 인쇄 쪽 = PDF 쪽. Creative Commons 라이선스가 아니므로 내용을 옮겨 싣지 않고 정의와 증명의 길을 인용하는 데만 쓴다. 2절이 왓슨 보조정리와 라플라스 방법, 3절이 정지 위상, 4.2.1 절이 에어리 함수이다. 왓슨 보조정리는 증명을 생략하고 다른 책을 가리킨다. sha256 93d3557ce4824a823e1fe2b8a3ca1e34a780ad1db46654e9af0f219a81d419a4."

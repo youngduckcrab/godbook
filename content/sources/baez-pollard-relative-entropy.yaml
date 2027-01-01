@@ -1,0 +1,10 @@
+type: paper
+authors: ["John C. Baez", "Blake S. Pollard"]
+title: "Relative Entropy in Biological Systems"
+edition: "arXiv:1512.02742 v3"
+year: 2016
+url: https://arxiv.org/abs/1512.02742
+arxiv: "1512.02742"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0, arXiv 초록 쪽의 표시)"
+note: "PDF 20쪽. 쪽 번호는 PDF 쪽과 같다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): efe628f521fa10d8666e0add987ae9f70bde6d88a19ed541ead2cd9c60337cbf."

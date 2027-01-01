@@ -1,0 +1,10 @@
+type: paper
+authors: ["Reinhard Bürger"]
+title: "A Survey on Migration-Selection Models in Population Genetics"
+edition: "arXiv:1309.2576 v1"
+year: 2013
+url: https://arxiv.org/abs/1309.2576
+arxiv: "1309.2576"
+access: open
+license: "arXiv 비독점 배포 라이선스 (nonexclusive-distrib 1.0, arXiv 초록 쪽의 표시)"
+note: "PDF 103쪽. 쪽 번호는 PDF 쪽과 같다. 선택 방정식의 기본 정리들은 증명 없이 적혀 있다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 0bff1bc9ddbbaef31b216d2aae99d758aac7369ce057ffd19d40ba0f2dd1017b."

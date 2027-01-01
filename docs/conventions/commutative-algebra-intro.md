@@ -70,6 +70,7 @@
 - 가군 2(`modules-2.md`)와 겹치는 것: 가환환의 확대, 그 강의의 가군의 **확대**(`extensions-of-modules`)와 **스칼라의 확대**(`extension-of-scalars`)는 서로 다르다. 그 강의의 **R-대수**(`tensor-algebra`)는 가환이 아니어도 된다. S 는 그 강의에서 대개 환이고 `tensor-product-and-fractions` 에서만 곱셈에 닫힌 집합이다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 표수 0 인 체의 이산 값매김환을 유한 확대로 늘이는 것과 **분기 지수** e(`extension-of-a-discrete-valuation-ring`)가 그 강의에 있다. 거기의 W 는 늘인 값매김환, w 는 그 값매김이다. **극대 미분 아이디얼**(`simple-differential-ring`)은 극대 아이디얼이 아닐 수 있다.
 - 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: 그 강의의 **국소환**(`local-endomorphism-ring`)은 비가환환도 포함하고 가역원이 아닌 두 원소의 합으로 정한다. 크룰–슈미트 정리는 크룰 차원과 관계없다.
+- 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **영속적**(`average-lyapunov-function`)은 해가 경계에서 떨어져 있다는 말이고 극대 조건의 `permanence-of-the-maximal-condition` 과 관계없다.
 
 ## 증명되어 번호로 인용하는 것
 

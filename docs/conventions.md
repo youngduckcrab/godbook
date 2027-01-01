@@ -141,6 +141,10 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 암호론 입문 | [`cryptography-intro.md`](conventions/cryptography-intro.md) |
 | 제어 이론 입문 | [`control-theory-intro.md`](conventions/control-theory-intro.md) |
 | 열대기하 입문 | [`tropical-geometry-intro.md`](conventions/tropical-geometry-intro.md) |
+| 특수함수 입문 | [`special-functions-intro.md`](conventions/special-functions-intro.md) |
+| 수리생물학 입문 | [`mathematical-biology-intro.md`](conventions/mathematical-biology-intro.md) |
+| 특수상대성이론의 수학 | [`special-relativity-intro.md`](conventions/special-relativity-intro.md) |
+| 리만 기하 입문 | [`riemannian-geometry-intro.md`](conventions/riemannian-geometry-intro.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 

@@ -1,0 +1,10 @@
+type: paper
+authors: [Bartosz Langowski, Adam Nowak]
+title: "On new identities involving zeros of Bessel functions"
+edition: arXiv:2410.03957v2
+year: 2024
+url: https://arxiv.org/abs/2410.03957
+arxiv: "2410.03957"
+access: open
+license: CC BY 4.0
+note: "PDF 는 9쪽이고 인쇄 쪽 = PDF 쪽. 푸리에–베셀 계의 완비성은 정리 2.1 로 적고 증명은 다른 책에 맡긴다. 파스발 항등식에서 영점의 급수(레일리의 공식 포함)를 얻는다. sha256 df4bdb4fb09e4f7583a9729b1effc96717582e18f326f894d047b6a777e69d31."

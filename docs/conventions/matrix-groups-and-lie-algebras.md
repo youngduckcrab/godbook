@@ -56,6 +56,8 @@
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: vec(O(n)), vec(SL_n(ℝ)) 가 ℝ^{n²} 안의 다양체이고 단위행렬에서의 접공간이 vec(𝔰𝔬(n)), 대각합이 0 인 행렬이라는 것은 `preimage-examples` (1)(2)에 있다. 그 강의는 행렬의 집합을 늘 vec 으로 옮겨 말한다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: GL_n(ℂ) 의 **자리스키 닫힌 부분군**(`coordinate-ring-of-invertible-matrices`)은 닫힌 행렬군이고, 그 리 대수는 복소 부분공간이며 {O} 인 것은 유한군일 때이다(`airy-differential-galois-group` (1)). 거꾸로 닫힌 행렬군이 자리스키 닫힌 것은 아니다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의의 **𝕁_n 은 −𝖩_n** 이다(`symplectic-matrix`, `hamiltonian-system-in-phase-space`). 심플렉틱이면서 직교인 행렬이 유니터리 행렬을 실행렬로 옮긴 것이라는 것은 `symplectic-matrix` (8)이다. K_w 는 같은 뜻이다(외적의 행렬).
+- 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: Φ(N)(`sl2c-to-lorentz-group`)은 SL₂(ℂ) 에서 O⁺(1, 3) 으로 가는 준동형이고 SU(2) 에서 diag(1, Φ_rot(p)) 이다. 이 강의가 다루지 않은 로런츠 군 O(1, n) 과 그 리 대수가 거기에 있다. 𝒰_n 은 4-속도 전체이고 여기의 𝒰 가 아니다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: **지수 사상**(`exponential-map-of-a-riemannian-manifold`)은 측지선으로 정한 것이고 행렬 지수와 잇는 진술은 없다. 벡터장의 괄호 [X, Y] = DY·X − DX·Y 는 행렬의 리 괄호 XY − YX 와 따로 정의한다.
 
 ## 증명되어 번호로 인용하는 것
 

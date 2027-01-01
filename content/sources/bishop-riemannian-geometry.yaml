@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Richard L. Bishop]
+title: "Riemannian Geometry"
+edition: arXiv:1303.5390v2
+year: 2013
+url: https://arxiv.org/abs/1303.5390
+arxiv: "1303.5390"
+access: open
+license: arXiv nonexclusive-distrib 1.0
+note: "접속과 틀 다발로 쓴 리만 기하 강의 노트이다. arXiv 판 PDF(64쪽, sha256 661745181375a3fe6302d2e510ca8e628eed4ae24b3fa866745a43b292b2b1a8)를 기준으로 삼고, 인쇄 쪽 번호는 PDF 쪽 번호와 같다. 이 사이트의 loc 은 '<절 번호> <절 제목>, <번호 이름>, p.<쪽>' 꼴로 적는다. 재배포 허가가 없는 라이선스이므로 문장을 옮기지 않는다. 이 노트의 곡률은 R_XY = D_[X,Y] − D_X D_Y + D_Y D_X 이고 이 사이트의 것과 부호가 반대이다. 단면곡률의 부호는 같다. 에너지에 1/2 을 붙이지 않는다. 최단 곡선의 존재를 아르첼라–아스콜리 정리의 부분수열로 얻는다."

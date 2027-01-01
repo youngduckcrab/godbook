@@ -1,0 +1,9 @@
+type: web
+authors: ["The mathlib community"]
+title: "mathlib4 의 베타·감마·디감마 함수, 초기하함수, 베셀 함수, 에르미트 다항식 파일"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 afef47be2611d246de7d81b06cd06fab498d73d2"
+year: 2027
+url: "https://github.com/leanprover-community/mathlib4"
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 형식 증명의 원본이다. 이 사이트의 loc 는 '정리 이름, Mathlib/<파일>:<줄>'로 적는다. 에르미트 다항식은 확률론의 것(가중치 exp(-x²/2))이어서 이 사이트의 것과 눈금이 다르다. sha256(Mathlib/ 아래): Analysis/SpecialFunctions/Bessel.lean 75c30f12941c00777edccaf28db7227a9fcdf454e4512070251c7887e5f4964f, Analysis/SpecialFunctions/Gamma/Beta.lean 1e2bc26676ff22f317088c2826345786cbf3beb957748db6496110418db0bbd3, Analysis/SpecialFunctions/Gamma/BohrMollerup.lean 11700cb02734979264b3b258d9773240200842821ec2ab4ba086b012686dfdff, Analysis/SpecialFunctions/Gamma/Deriv.lean 9697108f91b353e2b5a08d22578038f0c45bc34ad3c115a8b158d512c11343a7, Analysis/SpecialFunctions/Gamma/Digamma.lean 7cfc54e1530a82a8bbb2c6796f65b337b1d729562dd325158e1186f9d1863793, NumberTheory/Harmonic/GammaDeriv.lean 36efd7892462ddbab147fc2a992a600d577232dd5ff923a4422b82c860a5e98e, Analysis/SpecialFunctions/OrdinaryHypergeometric.lean 1f5cce471ab791db0981ca31ac7a09504ae7fe508d9968d0ed5ac9ea0f657574, Analysis/SpecialFunctions/RegularizedHypergeometric.lean ecd7d07474a96f2155be4f439348eea1c9a18c1dfd8585414962a30f6b4b1c27, RingTheory/Polynomial/Hermite/Basic.lean 0178dd707745dabeebb8baf8edb776710d1ecb769cb7b3b3b0ed42580e9dafbd, RingTheory/Polynomial/Hermite/Gaussian.lean daf8a9b725207af7e7e028cacb2ec1ff254d37b2396e011ec9f781856a41eb60."

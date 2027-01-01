@@ -1,0 +1,10 @@
+type: paper
+authors: [Carlo Mantegazza, Francesca Oronzio]
+title: "Distance Functions, Curvature and Topology"
+edition: arXiv:2602.17629v3
+year: 2026
+url: https://arxiv.org/abs/2602.17629
+arxiv: "2602.17629"
+access: open
+license: arXiv nonexclusive-distrib 1.0
+note: "점까지의 거리함수의 헤세 형식으로 보네–마이어스 정리와 카르탕–아다마르 정리, 상수곡률 계량의 국소 꼴을 다시 증명하는 글이다. PDF(21쪽, sha256 ac6e6eb1f96568969673714478541b83029ebcddc58606bb2ff68714cb0cb754)를 기준으로 삼고 인쇄 쪽 번호는 PDF 쪽 번호와 같다. 재배포 허가가 없는 라이선스이므로 문장을 옮기지 않는다. 이 사이트는 2–4절의 약속과 진술과 상수를 견줄 때만 쓰고 증명은 따르지 않는다."

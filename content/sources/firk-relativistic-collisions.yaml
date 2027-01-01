@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Frank W. K. Firk]
+title: "Introduction to Relativistic Collisions"
+edition: arXiv:1011.1943v1
+year: 2010
+url: https://arxiv.org/abs/1011.1943
+arxiv: "1011.1943"
+access: open
+license: "arXiv 비독점 배포 라이선스(nonexclusive-distrib 1.0). 열린 라이선스가 아니다"
+note: "4-운동량의 보존으로 두 입자의 충돌을 계산하는 짧은 글(14쪽)이다. 이 사이트는 arXiv 에서 받은 v1 PDF 를 기준으로 삼고, 인쇄된 쪽 = PDF 쪽이다. 부호수는 (+,−,−,−)이고 c 를 남겨 둔다. 식 번호로 적는다."

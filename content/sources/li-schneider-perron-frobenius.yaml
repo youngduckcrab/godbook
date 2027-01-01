@@ -1,0 +1,10 @@
+type: paper
+authors: ["Chi-Kwong Li", "Hans Schneider"]
+title: "Applications of Perron-Frobenius Theory to Population Dynamics"
+edition: "arXiv:math/0109008 v1"
+year: 2001
+url: https://arxiv.org/abs/math/0109008
+arxiv: "math/0109008"
+access: open
+license: "arXiv 가 1991–2003 년 제출본에 붙인 추정 라이선스 (assumed-1991-2003, arXiv 초록 쪽의 표시)"
+note: "PDF 12쪽. 쪽 번호는 PDF 쪽과 같다. 페론–프로베니우스 정리(Theorem 2.1)는 증명 없이 적혀 있고, 순증식률과 성장률의 비교(Theorem 3.1)에는 증명이 있다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 73d7d6159defcde4b91c02b899d3964067eef9cd463529e96b83e3e7fc91c2b5."

@@ -80,6 +80,7 @@
 - **D_∞ 와 D**: 정보이론의 상대 엔트로피 \operatorname{D}(p‖q) 는 무한 이면체군 \operatorname{D}_∞ 와 같은 곧은 글자이지만 늘 두 분포를 붙여 쓴다(`information-theory-intro.md`).
 - 동역학계 입문(`dynamical-systems-intro.md`)의 **낱말**은 글자 1, …, N 의 유한한 열이고 줄이기와 역글자가 없다. 추이적도 거기서는 사상의 성질이다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 군의 **유한 표시**와 그 강의의 유한 표시 가군(`finitely-presented-module`)은 다른 정의이다. 생성나무 𝖳 와 텐서 거듭제곱 𝖳^k(M), 텐서 대수 𝖳(M) 은 글꼴이 같다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 계수 1 인 직교사영의 다양체 𝒫ⁿ(`projections-of-rank-one`)은 구면의 대척점을 붙인 것이지만 그 강의는 진술에서 실사영공간이라 부르지 않고, 여기의 궤도공간 ℝPⁿ(`orbit-space-examples` (3))과 잇는 진술도 없다. 완비 다양체에서 나가는 국소 등거리사상이 피복 사상이라는 것은 `local-isometry-is-a-covering` (1)이다.
 
 ## 증명되어 번호로 인용하는 것
 

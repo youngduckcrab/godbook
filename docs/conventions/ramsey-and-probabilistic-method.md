@@ -67,6 +67,7 @@
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 안정집합, 서로 인접한 꼭짓점의 집합, 여그래프는 이 강의의 것을 그대로 쓴다. 그 강의의 유향그래프는 토너먼트가 아니어도 되고 고리와 양쪽 화살표를 허락한다.
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 **완전집합**(`bernstein-set`)은 고립점이 없고 공집합이 아닌 닫힌집합이다. `infinite-ramsey-theorem` 의 j_X 는 그 강의의 j_{X,Y} 와 다르다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **다양체의 동질성**(`homogeneity-of-manifolds`)은 점을 옮기는 미분동형이 있다는 것이고 색칠의 동질과 다르다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: **단면곡률에 대한 슈어 정리**(`schur-theorem-on-sectional-curvature`)는 합에 관한 슈어 정리와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

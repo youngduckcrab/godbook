@@ -1,0 +1,9 @@
+type: web
+authors: ["Kent E. Holsinger"]
+title: "Lecture Notes in Population Genetics"
+edition: "GitHub 저장소 kholsinger/Lecture-Notes-in-Population-Genetics, 커밋 926a6e8457cd6a0d342eb63a7a554efce2c97c70 (2023-12-04)"
+year: 2023
+url: https://github.com/kholsinger/Lecture-Notes-in-Population-Genetics
+access: open
+license: "CC BY-SA 4.0 (저장소 README 의 표시)"
+note: "LaTeX 원본을 읽었다. 쪽 번호 대신 위치를 파일 이름:줄 로 적는다. 문장을 옮기지 않고 위치만 인용한다. sha256: hardy-weinberg.tex 41588fa93a7942b7154936d891201360c05db0046d9cb64b0b265cef266da5ac, selection.tex 43f230624ae952ae24f2249d8add16aa710abb344d47327d24abfc7bcdcdd088, drift.tex 49998ce4dc6e7a06b984b1209563de45d3971e1ce953a1dab4635712da7cd0a7, mutation-drift.tex 19770795674e8299e56c6dcbcea7332ed61e3ebf57e6a143c21b6033582cae39, coalescent.tex 218c15f85961080271402d7db48fc8f3c9ca37613e156906c192b8eeab9c561f, inbreeding.tex 4bedca396754eb05984b9d3fa421ae2d2052efb6d7adb86b511699b8ba4e809d, genetic-structure.tex 48b79c0ef6d65c0eb2c714ec6a26610ebec16dc07b619758f6c2ef8c9d31967d."

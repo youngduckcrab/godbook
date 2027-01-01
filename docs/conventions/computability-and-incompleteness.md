@@ -38,6 +38,7 @@
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 부분 재귀 함수가 튜링 기계로 계산되는 부분함수와 같다는 것은 그 강의 `turing-machines-and-partial-recursive-functions` (2)에서 증명된다. "계산 가능"의 정의는 그대로 재귀 함수이다. 언어의 모임 𝖯 는 산세리프이고 부분 재귀 함수의 모임 \operatorname{P} 와 다르다. 그 강의의 **증명서**는 계산 가능 열거 집합의 증인과 다르다.
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 pred_E(x)(`well-founded-relation`)는 E-앞 원소의 집합이고 여기의 pred 는 앞 수 함수이다. **정상집합**(`stationary-set`)은 정지 집합과 관계없다.
 - 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: λ-정의 가능한 부분함수가 부분 재귀 함수와 같다는 것은 그 강의 `lambda-definable-functions-are-partial-recursive` (2)에 있다. 결합자 𝖪(`named-abstraction`)는 정지 집합 K 와 글꼴만 다르다. "λ-정의한다"는 "Γ 가 함수를 표현한다"와, 스콧–커리 정리(`scott-curry-theorem`)는 라이스 정리와, 처치–로서 정리·처치 숫자는 처치의 정리와 다르다. #M(`codes-of-lambda-terms`)은 람다 항의 부호이고 괴델 수 ⌜·⌝ 가 아니다. 고정점 결합자 Θ 는 Θ_Γ 가 아니다.
+- 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **튜링 불안정성**(`turing-instability-criterion`)은 행렬의 짝의 성질이고 튜링 기계와 사람만 같다.
 
 ## 증명되어 번호로 인용하는 것
 

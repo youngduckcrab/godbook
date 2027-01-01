@@ -74,6 +74,8 @@
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **모스 지수**(`nondegenerate-critical-point`)는 다양체 위의 함수의 헤세 행렬의 음의 관성지수이다. 범함수의 모스 지표는 이 사이트에 없다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **리카티 방정식**(`riccati-equation-and-liouvillian-solutions`)은 미분체의 u′ + u² = r 꼴만 가리킨다. `jacobi-equation` 의 메모에 나오는 리카티 방정식은 실함수의 완전제곱을 만드는 것이고 진술에서 정의하지 않았다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의는 변수를 **(t, q, v, p)** 로 쓰고 이것이 여기의 (x, y, p, z) 이다. 그 강의의 p 는 운동량이고 여기의 p 는 기울기이다. **라그랑지언** ℒ(`natural-lagrangian`)은 처음 상태를 주고 푸는 방정식의 것이고, 극값곡선과의 관계는 그 (1)이다. **완전적분**(`complete-integral-in-several-variables`)은 미지함수가 여럿인 것이다. 그 강의의 **작용**(`action-angle-coordinates`)은 좌표의 이름이고 여기의 작용(적분)이 아니다. 매인 운동의 **구속 승수**(`constraint-force-and-existence`)는 시각의 함수이고 적분 제약의 승수는 수이다.
+- 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: \mathscr{Y}_n(`orthogonality-of-spherical-harmonics`)은 n차 구면조화함수의 공간이고 허용함수의 집합 \mathscr{Y} 가 아니다. 그 강의의 **정류점**(`stationary-phase`)은 위상 함수의 도함수가 0 인 점이다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 여기의 **켤레점**(`conjugate-point`)은 그래프인 극값곡선의 것이고, 그 강의의 것은 늘 "측지선을 따른 켤레점"(`conjugate-points-along-a-geodesic`)이라 한다. **야코비 방정식**·**둘째 변분**도 거기서는 리만 다양체의 측지선의 에너지에 대한 것이다(`jacobi-field`, `second-variation-of-energy`). 변분의 매개변수는 거기서 s 이다.
 
 ## 증명되어 번호로 인용하는 것
 
@@ -95,12 +97,12 @@
 
 ## 다루지 않은 것과 조심할 것
 
-- 다루지 않은 것: 절대연속함수의 범위의 토넬리 정리와 부분 정칙성, 점마다 거는 제약, 제약이 둘 이상인 적분 제약, 최적제어, 반지름이 다른 두 원의 회전면의 전역 비교, 그래프가 아닌 최단강하 곡선, 측지선의 국소 최단성, 모스 지표, 미지함수가 여럿일 때의 둘째 변분·켤레점·장(해밀토니안과 완전적분은 이제 고전역학의 수학 `legendre-transform-in-several-variables`, `complete-integral-in-several-variables` 에 있다), 변수가 여럿인 함수의 범함수(원판과 정사각형의 `dirichlet-principle` 만 있고 최소의 존재는 말하지 않는다).
+- 다루지 않은 것: 절대연속함수의 범위의 토넬리 정리와 부분 정칙성, 점마다 거는 제약, 제약이 둘 이상인 적분 제약, 최적제어, 반지름이 다른 두 원의 회전면의 전역 비교, 그래프가 아닌 최단강하 곡선, 측지선의 국소 최단성(이제 리만 기하 입문 `uniform-normal-radius` (4)에 있다), 모스 지표, 미지함수가 여럿일 때의 둘째 변분·켤레점·장(해밀토니안과 완전적분은 이제 고전역학의 수학 `legendre-transform-in-several-variables`, `complete-integral-in-several-variables` 에 있다), 변수가 여럿인 함수의 범함수(원판과 정사각형의 `dirichlet-principle` 만 있고 최소의 존재는 말하지 않는다).
 - **b 만 켤레점인 경우**는 둘째 변분만으로 정해지지 않는다(`second-variation-examples` (2)에 세 답이 있다). "켤레점이 없는 것과 약한 극소가 동치"라 쓰지 않는다.
 - **극값곡선 + L_pp > 0 만으로 강한 극소가 아니다.** 켤레점이 없다는 조건이 있어야 하고, 그 결론도 전역 최소가 아니다. 전역 최소는 볼록성, 비교 함수, 둘 다 없으면 따로 하는 증명으로 얻는다.
 - 바이어슈트라스 조건의 부호를 y₀ 의 기울기에서만 확인하고 충분조건 (2)를 쓰지 않는다. (2)는 y₀ 둘레의 모든 (x, u, r) 에서 묻는다.
 - 존재 정리는 Ω 가 a ≤ x ≤ b 의 모든 (u, q) 를 품을 때의 것이다. y > 0 인 회전면의 문제나 L = √(1 + p²) 꼴(초선형이 아니다)에는 쓸 수 없다.
-- 측지선에 대해 이 강의가 증명한 최단성은 에너지와 길이의 최소의 관계와 회전면의 경선뿐이다. "가까운 두 점 사이에서 가장 짧다"를 이 강의를 근거로 쓰지 않는다. 상반평면은 `shortest-curves-in-the-half-plane` 이다.
+- 측지선에 대해 이 강의가 증명한 최단성은 에너지와 길이의 최소의 관계와 회전면의 경선뿐이다. "가까운 두 점 사이에서 가장 짧다"를 이 강의를 근거로 쓰지 않는다(그것은 리만 기하 입문 `uniform-normal-radius` (4)이다). 상반평면은 `shortest-curves-in-the-half-plane` 이다.
 - 아르첼라–아스콜리는 닫힌구간의 실함수열의 것이다. 페아노 존재 정리는 아직 항목이 없다(필요하면 (3)과 (4)로 증명할 수 있는지 먼저 따진다).
 
 ## 출처의 잘못과 판에 따라 다른 것

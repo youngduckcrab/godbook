@@ -86,6 +86,7 @@
 - 블록 설계와 유한기하(`block-designs-and-finite-geometry.md`)와 겹치는 것: 그 강의의 **아다마르 행렬**(`hadamard-matrix`)은 성분이 1 이나 −1 이고 1/√2 을 곱하지 않는다. 𝖧𝖺𝖽_k 는 위수가 2^k 인 행렬이고 이 강의의 𝖧 와 다르다.
 - 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: 베타밀도 β_{a,b}(`gamma-and-beta-densities`)는 벨 기저 β_{ab} 가 아니고, 사전밀도 ρ(`conjugate-priors`)는 밀도작용소가 아니다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의의 **상태공간**(`newton-equation-of-motion`)은 Q⌢ℝᴺ 이고 여기의 ℂ^X 가 아니다. **푸아송 괄호** {F, G} 는 함수이다.
+- 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 파울리 군 𝒫_n 과 위첨자로 적는 𝒫ⁿ(`projections-of-rank-one`)은 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

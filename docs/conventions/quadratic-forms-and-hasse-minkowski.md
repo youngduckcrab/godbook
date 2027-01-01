@@ -57,6 +57,7 @@
 - **ℝ 에서 거짓인 것**: 4단원의 앞 항목은 K 를 ℝ 와 ℚ_p 에 걸쳐 두지만 다음은 **ℚ_p 에서만** 성립한다 — `values-of-binary-forms-over-p-adic-numbers` (3)(iii)(두 종류 이상을 나타낸다), `five-variables-over-p-adic-numbers` 전체, `isotropy-over-p-adic-numbers-by-invariants` (1)(v), (2), (3)(iv), (4), `classification-over-p-adic-numbers` (1), (2), `which-invariants-occur-over-p-adic-numbers` (2). ℝ 에서는 하세 불변량과 행렬식이 이차형식을 정하지 않는다(𝗊[1, 1, 1, 1] 과 𝗊[−1, −1, −1, −1]): 관성지수로 나눈다. ℝ 와 ℚ_p 를 함께 다루는 증명에서는 이 번호들을 ℚ_p 쪽에만 인용한다.
 - 무리수와 초월수(`transcendental-numbers.md`)와 겹치는 것: "힐베르트의 보조정리"(`hilbert-lemma-on-exponential-sums`)는 지수함수의 값의 합이 0 이 아니라는 것이고 힐베르트 기호와 상관없다.
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 K₀ 은 힌친 상수(`khinchin-constant`)라는 실수이고, 이 강의의 K₀ 은 모든 곳 가운데 하나이다.
+- 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: **빛꼴 벡터**(`causal-vectors`)는 민코프스키 형식의 등방 벡터이다. **민코프스키 형식**은 부호수가 (n, 1) 인 실수 위의 형식 하나이고 하세–민코프스키 정리와 관계없다.
 
 ## 증명되어 번호로 인용하는 것
 

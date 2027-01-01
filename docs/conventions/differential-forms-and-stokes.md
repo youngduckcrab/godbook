@@ -66,6 +66,8 @@
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 그 강의의 **방향**(`oriented-manifold`)과 **경계의 방향**(`boundary-orientation`, 바깥쪽 벡터를 앞에)은 다양체의 것이다. 이 강의의 방향을 지킨다·뒤집는다는 매개변수를 바꾸는 φ 의 행렬식의 부호이고 입방체의 ∂ 는 사슬이다. 두 약속을 잇는 진술은 없다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 그 강의의 미분 a′ 은 체와 환의 연산(`derivation-of-a-ring`)이고 외미분 d 와 다르다. 거기에는 미분형식이 없다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: **심플렉틱 형식** ω₀ = Σ dq_j ∧ dp_j(`symplectic-matrix`)는 이 강의의 2-형식이다. 비퇴화인 닫힌 2-형식을 좌표를 바꾸어 ω₀ 로 만드는 것은 `darboux-theorem` 이다.
+- 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: **구면 위의 평균** 𝗆(f)(`spherical-mean-and-rotations`)는 𝕊² 위의 함수의 것이고, 구면 평균 M_{u,p}(ρ) 와는 그 (3)이 잇는다.
+- 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: wk_a, fl_a 를 ℝ^{1+3} 으로 당긴 것도 같은 기호로 쓴다(`electromagnetic-field`). dx₁, …, dx₄ 대신 dt, dx₁, dx₂, dx₃ 이고, grad·div·curl·lap 은 시각을 고정한 것이다(`maxwell-equations`). 앞에 붙인 ⋆ 는 ℝ^{1+3} 의 2-형식에만 있다.
 
 ## 증명되어 번호로 인용하는 것
 

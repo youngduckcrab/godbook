@@ -36,6 +36,7 @@
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 **쾨니그 정리**(`konig-theorem-on-cardinals`)는 기수의 부등식이고 매칭의 `konig-matching-theorem` 과 다른 정리이다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: I_GA(`invariants-and-norm-map`)는 ga − a 가 생성하는 부분군이고 고립된 꼭짓점의 집합 I_G(`rotation-system`)와 글자만 같다. 여기서 G 는 군이다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 운동에너지의 **쾨니히 정리**(`momentum-and-center-of-mass` (3))는 매칭의 쾨니그 정리와 다르다.
+- 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **반응망의 결손**(`deficiency-of-a-reaction-network`)은 N − ℓ − s 이고 회전계의 결손 def(G, ρ) 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 
