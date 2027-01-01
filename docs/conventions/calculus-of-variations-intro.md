@@ -74,6 +74,7 @@
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **모스 지수**(`nondegenerate-critical-point`)는 다양체 위의 함수의 헤세 행렬의 음의 관성지수이다. 범함수의 모스 지표는 이 사이트에 없다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **리카티 방정식**(`riccati-equation-and-liouvillian-solutions`)은 미분체의 u′ + u² = r 꼴만 가리킨다. `jacobi-equation` 의 메모에 나오는 리카티 방정식은 실함수의 완전제곱을 만드는 것이고 진술에서 정의하지 않았다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의는 변수를 **(t, q, v, p)** 로 쓰고 이것이 여기의 (x, y, p, z) 이다. 그 강의의 p 는 운동량이고 여기의 p 는 기울기이다. **라그랑지언** ℒ(`natural-lagrangian`)은 처음 상태를 주고 푸는 방정식의 것이고, 극값곡선과의 관계는 그 (1)이다. **완전적분**(`complete-integral-in-several-variables`)은 미지함수가 여럿인 것이다. 그 강의의 **작용**(`action-angle-coordinates`)은 좌표의 이름이고 여기의 작용(적분)이 아니다. 매인 운동의 **구속 승수**(`constraint-force-and-existence`)는 시각의 함수이고 적분 제약의 승수는 수이다.
+- 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: \mathscr{Y}_n(`orthogonality-of-spherical-harmonics`)은 n차 구면조화함수의 공간이고 허용함수의 집합 \mathscr{Y} 가 아니다. 그 강의의 **정류점**(`stationary-phase`)은 위상 함수의 도함수가 0 인 점이다.
 
 ## 증명되어 번호로 인용하는 것
 

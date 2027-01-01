@@ -136,6 +136,7 @@
 - **`set-theory-2.md`**: 정렬집합의 **정상집합**(`stationary-set`)은 정상분포·정상측도와 관계없다.
 - **기약**은 다항식·표현의 기약과, **류**는 동치류의 하나이지만 아이디얼 류군·켤레류와, **주기**는 함수·궤도의 주기와, **균형 방정식**은 게임이론의 균형과 다르다. `recurrence-by-a-lyapunov-function` 의 h 는 동역학계의 랴푸노프 함수와 생각이 닮았을 뿐 정의가 다르다. 집중 부등식은 `chernoff-bound`(램지 이론과 확률론적 방법), `concentration-inequality-for-sums`(중심극한정리)에도 있다.
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 샤피로 보조정리의 동형 sh_Bⁿ(`shapiro-lemma`)은 경로의 이동 sh_m 과 다르다.
+- 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **출생–사망 연쇄**(`fixation-in-birth-death-chains`)는 이산시간의 흡수 연쇄이고 `birth-death-process` 는 연속시간이다.
 
 ## 증명되어 번호로 인용하는 것
 

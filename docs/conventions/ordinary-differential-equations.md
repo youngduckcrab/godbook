@@ -48,6 +48,7 @@
 - 동역학계 입문(`dynamical-systems-intro.md`)·수치해석 입문(`numerical-analysis-intro.md`)과 겹치는 것: f_g(`equilibrium-and-stability` (4)의 벡터장)와 동역학계의 g_f(해를 따른 g 의 도함수)는 아래첨자의 자리가 반대이다. 끝점 ω_{y₀} 와 ω-극한집합 ω_f(x) 는 다르다. 수치해석의 절대 안정·A-안정은 방법에 대한 말이고 평형점의 안정이 아니다. 비선형 방정식의 선형화에 의한 판정은 동역학계 3단원에 있다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 미분체 안의 **기본해 행렬**과 **론스키안** Wr(`wronskian-over-a-differential-field`)은 시각의 함수가 아니라 체의 원소로 된 것이다. `fundamental-matrix`, `wronskian` 과 식이 같고 대상이 다르며 별칭이 겹친다. 복소 변수의 것은 `linear-equations-on-a-disk` 에 있다. **리우빌 해**·**리우빌 확대**(`liouvillian-extension`)는 리우빌 공식과 관계없다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 강체의 **오일러 방정식**(`euler-rigid-body-equations`) 𝖨x′ = 𝖨x × x 는 여기의 코시–오일러 방정식(`order-n-linear-equation-examples`)과 다르다. 그 강의의 **상태공간**(`newton-equation-of-motion`)은 자리와 속도의 집합 Q⌢ℝᴺ 이다.
+- 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: **보통점**과 **확정 특이점**(`equation-with-a-regular-singular-point`)은 계수의 급수로 정한다. 코시–오일러 방정식은 그 항목의 (5)에 같은 이름의 특별한 경우로 나온다. 스투름 비교 정리는 `sturm-comparison-theorem` 이다.
 
 ## 증명되어 번호로 인용하는 것
 

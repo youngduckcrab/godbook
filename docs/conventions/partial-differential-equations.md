@@ -70,6 +70,8 @@
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: grad_y 는 변수 y 에 대한 그래디언트이고, **접그래디언트** grad_M f(`morse-functions-exist`)의 아래첨자는 다양체이다. 반평면의 반사점 x\* 와 경계점의 짝 p\*(`boundary-points-of-a-one-manifold`)는 다르다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 리우빌의 이름이 붙은 것이 더 있다: **초등적분에 관한 리우빌 정리**(`liouville-theorem-on-elementary-integrals`), **리우빌 해**(`liouvillian-extension`). 조화함수의 것과 관계없다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: **푸아송 괄호**(`poisson-bracket`)는 푸아송 방정식·푸아송 핵과 관계없다. **해밀턴–야코비 방정식**(`complete-integral-in-several-variables`)은 완전적분으로만 다루고 편미분방정식의 해의 이론은 없다.
+- 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: **베셀 함수의 푸아송 적분**(`poisson-integral-for-bessel-functions`)은 J_ν 의 적분 표시이고 원판의 푸아송 적분이 아니다. 원판의 고윳값 공간은 𝖵_λ(D)(`laplacian-eigenvalues-on-a-disc`)로 쓰고 정사각형의 것과 구별한다. 부호는 같이 −lap f = λf 이다.
+- 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **튜링 불안정성**(`turing-instability-in-reaction-diffusion`)은 선형화한 반응–확산 방정식의 코사인 꼴의 해와 칸으로 나눈 상미분방정식에서만 다룬다.
 
 ## 증명되어 번호로 인용하는 것
 

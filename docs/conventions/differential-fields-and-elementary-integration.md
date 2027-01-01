@@ -84,6 +84,7 @@
 - **로젠리히트의 보조정리**는 `logarithmic-derivatives-in-a-transcendental-extension`, **로젠리히트의 정리**는 `rosenlicht-theorem-on-liouvillian-solutions` 이다.
 - **사인 적분**은 Si 이다. 푸리에 계수를 주는 코사인·사인을 곱한 적분, 사인 급수와 다르다. **로그 적분** Li 는 `logarithmic-integral` 의 것을 그대로 쓴다.
 - **에르미트**: 에르미트 환원(여기), 에르미트 보간(`hermite-interpolation`), 에르미트 합(`hermite-sum`), 에르미트 행렬. `quadratic-potentials-with-liouvillian-solutions` 의 h 는 ε = −1 이면 에르미트 다항식의 상수배이다(이 이름은 해설에만 있고 정의한 것이 아니다).
+- 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: 에어리 방정식은 같은 식 y″ = zy 이고, 해 Ai 의 정의와 적분 표시는 그 강의의 `airy-function` 에 있다. 제1종 완전 타원적분 K(k)(`hypergeometric-series-examples`)의 변수는 모듈러스 k 이다.
 - **차수**: ord_p(다항식 p), ord_φ, 다항식의 deg, 확대의 [L : K]. 정수론의 ord_n 은 위수이고 모듈러 형식의 ord_∞·ord_z 는 또 다른 차수이다.
 - **유리함수체**: K(t)(추상적인 원소), Frac K[X](`hilbert-seventeenth-problem`), 다양체의 k(V)(`function-field-of-an-affine-variety`). 별칭이 겹치므로 링크할 때 id 를 확인한다. 별칭 "부분분수"도 `generating-function-of-linear-recurrence` 와 겹친다.
 - **닫힌 부분군**: 자리스키 닫힌 부분군은 다항식의 영점이고 닫힌 행렬군(`closed-matrix-group`)은 GL_n(F) 의 거리의 말이다. C = ℂ 이면 앞의 것이 뒤의 것이다. 거꾸로는 아니다. 𝐙_GL 은 kⁿ 의 𝐙 와 달리 GL_n(k) 안에서 잡는다.
