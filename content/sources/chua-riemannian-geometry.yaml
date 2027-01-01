@@ -1,0 +1,8 @@
+type: lecture-notes
+authors: [Dexter Chua]
+title: "Part III — Riemannian Geometry"
+edition: "github.com/dalcde/cam-notes, 커밋 0c1046b9244d84f65df513b14f22d26c51fd78b5"
+year: 2017
+url: https://github.com/dalcde/cam-notes/blob/0c1046b9244d84f65df513b14f22d26c51fd78b5/III_L/riemannian_geometry.tex
+access: open
+note: "A. G. Kovalev 의 케임브리지 대학교 강의(2017년 사순절 학기)를 학생이 받아 적어 공개한 노트의 LaTeX 원고이다. 저장소에서 라이선스 표시를 보지 못했으므로 문장과 예를 옮기지 않고 위치만 인용한다. 강의자가 승인한 글이 아니며 잘못은 받아 적은 사람의 것이라는 안내가 있다. 쪽수 대신 원고 파일의 줄 번호로 위치를 적는다(3648줄, sha256 9cb81ac94a35292285caaeaee50dbec5b24af776eda449e5819d85523b3bf268). 이 노트의 곡률은 R(X,Y) = ∇_[X,Y] − [∇_X,∇_Y] 이고 이 사이트의 것과 부호가 반대이다. 단면곡률의 부호는 같다. 이 사이트는 1–3장(줄 31–2085)만 쓴다."
