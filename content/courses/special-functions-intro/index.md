@@ -7,8 +7,7 @@ order: 98
 track: 해석
 requires: [analysis-intro, analytic-number-theory-intro, combinatorics-and-graphs, complex-analysis, complex-numbers, convexity-and-linear-programming, differential-forms-and-stokes, fourier-series, fourier-transform-and-zeta, hilbert-spaces-intro, improper-integrals, language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, mathematical-statistics-intro, metric-spaces-and-completeness, multivariable-analysis, multivariable-analysis-2, numerical-analysis-intro, ordinary-differential-equations, partial-differential-equations, prime-number-theorem, riemann-integral, series-and-power-series, stirling-and-de-moivre-laplace, topology-intro]
 status: in-progress
-planned_units:
-  - 점근 전개
+planned_units: []
 ---
 
 다항식, 지수함수, 로그, 삼각함수만으로는 적을 수 없는 답이 있습니다. 원판 모양 북의 떨림, 구면 위의 파동, 타원의 둘레가 그렇습니다. 그런데 이런 답은 아무렇게나 생긴 새 함수가 아니라 몇 안 되는 함수로 거듭 돌아옵니다. 이름이 붙고 성질이 잘 알려진 이 함수들을 특수함수라 부릅니다. 이 강의는 그 가운데 가장 자주 만나는 것들을 정의하고, 표에서 찾아 쓰는 공식들이 왜 성립하는지를 증명합니다.
