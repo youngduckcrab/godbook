@@ -9,7 +9,6 @@ requires: [ordinary-differential-equations, abstract-algebra, analysis-intro, co
 status: in-progress
 planned_units:
   - 세계선과 가속도
-  - 입자와 충돌
   - 전자기장
 ---
 
