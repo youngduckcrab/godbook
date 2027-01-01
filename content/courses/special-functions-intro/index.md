@@ -5,13 +5,12 @@ summary: 감마함수에서 출발해 베타 함수, 초기하급수, 고전 직
 level: undergrad
 order: 98
 track: 해석
-requires: [analysis-intro, analytic-number-theory-intro, combinatorics-and-graphs, complex-analysis, complex-numbers, convexity-and-linear-programming, differential-forms-and-stokes, fourier-series, fourier-transform-and-zeta, improper-integrals, language-of-math, linear-algebra, linear-algebra-3, mathematical-statistics-intro, metric-spaces-and-completeness, multivariable-analysis, multivariable-analysis-2, numerical-analysis-intro, ordinary-differential-equations, prime-number-theorem, riemann-integral, series-and-power-series, stirling-and-de-moivre-laplace, topology-intro]
+requires: [analysis-intro, analytic-number-theory-intro, combinatorics-and-graphs, complex-analysis, complex-numbers, convexity-and-linear-programming, differential-forms-and-stokes, fourier-series, fourier-transform-and-zeta, improper-integrals, language-of-math, linear-algebra, linear-algebra-2, linear-algebra-3, mathematical-statistics-intro, metric-spaces-and-completeness, multivariable-analysis, multivariable-analysis-2, numerical-analysis-intro, ordinary-differential-equations, prime-number-theorem, riemann-integral, series-and-power-series, stirling-and-de-moivre-laplace, topology-intro]
 status: in-progress
 planned_units:
   - 초기하급수
   - 특이점 근방의 급수해
   - 고전 직교다항식
-  - 르장드르 다항식과 구면조화함수
   - 베셀 함수
   - 베셀 함수의 영점과 푸리에–베셀 전개
   - 점근 전개
