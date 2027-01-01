@@ -1,0 +1,18 @@
+---
+// 조작하는 그림이 있는 쪽에만 넣는다. 손잡이를 움직이면 빌드 때와 같은 draw() 로 SVG 를 다시 그린다.
+---
+<script>
+  const modules = import.meta.glob('../figures/*.mjs');
+  document.querySelectorAll<HTMLElement>('figure.fig').forEach(async (figure) => {
+    const box = figure.querySelector<HTMLElement>('.fig-controls');
+    const svg = figure.querySelector('svg');
+    if (!box || !svg) return;
+    const fig = ((await modules[`../figures/${figure.dataset.fig}.mjs`]()) as any).default;
+    const inputs = [...box.querySelectorAll('input')];
+    box.hidden = false;
+    box.addEventListener('input', () => {
+      inputs.forEach((i, k) => { (i.nextElementSibling as HTMLOutputElement).value = i.value + (fig.controls[k].unit ?? ''); });
+      svg.innerHTML = fig.draw(Object.fromEntries(inputs.map((i) => [i.name, Number(i.value)])));
+    });
+  });
+</script>

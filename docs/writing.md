@@ -99,7 +99,7 @@ added: 2026-11-16        # 오늘 날짜
 :::
 ````
 
-쓸 수 있는 블록은 `statement`, `english`, `idea`, `hint`, `proof`, `example`, `counterexample`, `remark[제목]`, `check[질문]`, `exercise[제목]`, `solution`이 전부다. `example[제목]`처럼 제목을 붙일 수 있다.
+쓸 수 있는 블록은 `statement`, `english`, `idea`, `hint`, `proof`, `example`, `counterexample`, `remark[제목]`, `check[질문]`, `exercise[제목]`, `solution`, 그리고 그림을 넣는 `figure`(`docs/figures.md`)가 전부다. `example[제목]`처럼 제목을 붙일 수 있다.
 
 **`:::english` 블록** (모든 항목에 필수, `:::statement` 바로 다음):
 - 한국어 진술을 영어 수학 문헌의 표준 표현으로 옮긴 것이다. 내용이 한국어 진술과 정확히 같아야 한다. 더하지도 빼지도 않는다.

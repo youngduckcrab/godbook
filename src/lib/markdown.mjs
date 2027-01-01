@@ -12,6 +12,7 @@ import remarkMath from 'remark-math';
 import remarkDirective from 'remark-directive';
 import rehypeKatex from 'rehype-katex';
 import { remarkBlocks } from '../plugins/remark-blocks.mjs';
+import { figureSources, remarkFigures } from '../plugins/remark-figures.mjs';
 import { remarkWikiLinks } from '../plugins/remark-wikilinks.mjs';
 import { remarkDisplayMath } from '../plugins/remark-display-math.mjs';
 import { rehypeQuotesAroundMath } from '../plugins/rehype-quotes-around-math.mjs';
@@ -21,7 +22,7 @@ const escapeNoteAfterLink = (body) => body.replace(/(\[\[[a-z0-9-]+(?:\|[^\]]+)?
 
 export const CACHE = path.join(process.cwd(), '.cache/html');
 
-// The HTML depends on the body, the titles of the linked concepts, the base path, this file, the plugins and the packages.
+// The HTML depends on the body, the titles of the linked concepts, the code of its figures, the base path, this file, the plugins and the packages.
 let version;
 const codeVersion = () => {
   if (version) return version;
@@ -32,7 +33,7 @@ const codeVersion = () => {
 };
 export function cacheFile(body, { titles, base }) {
   const linked = [...body.matchAll(/\[\[([a-z0-9-]+)/g)].map((m) => [m[1], titles.get(m[1]) ?? null]);
-  return path.join(CACHE, crypto.createHash('sha256').update(JSON.stringify([codeVersion(), base, body.trim(), linked])).digest('hex') + '.gz');
+  return path.join(CACHE, crypto.createHash('sha256').update(JSON.stringify([codeVersion(), base, body.trim(), linked, ...figureSources(body)])).digest('hex') + '.gz');
 }
 
 let processor;
@@ -40,7 +41,7 @@ let processor;
 export async function renderBody(body, { titles, base }) {
   processor ??= createMarkdownProcessor({
     syntaxHighlight: false, // the content has no code blocks
-    remarkPlugins: [remarkMath, remarkDisplayMath, remarkDirective, remarkBlocks, [remarkWikiLinks, { base, titles }]],
+    remarkPlugins: [remarkMath, remarkDisplayMath, remarkDirective, remarkFigures, remarkBlocks, [remarkWikiLinks, { base, titles }]],
     rehypePlugins: [[rehypeKatex, { strict: false }], rehypeQuotesAroundMath],
   });
   return (await (await processor).render(escapeNoteAfterLink(body))).code;

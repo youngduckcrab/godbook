@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Markdown from '../../components/Markdown.astro';
+import FigureScript from '../../components/FigureScript.astro';
 import { loadAll, exerciseCounts, url, KIND, LEVEL, STATUS, CHECKED, FIELDS, prerequisiteOrder, unitSlug, unitNo } from '../../lib/site';
 export async function getStaticPaths() {
   const { concepts } = await loadAll();
@@ -56,6 +57,7 @@ const cite = (s) => `${s.authors.join(', ')}, ${s.title}${s.edition ? ` (${s.edi
   )}
 
   <article class="prose"><Markdown body={concept.body} /></article>
+  {concept.body.includes('\n:::figure{') && <FigureScript />}
 
   <p data-pagefind-ignore><button class="read" data-id={concept.id} aria-pressed="false">읽음으로 표시</button></p>
 
