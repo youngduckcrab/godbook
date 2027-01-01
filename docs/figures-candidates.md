@@ -25,22 +25,22 @@
 | 완료 | id | 제목 | 강의 | 그릴 것 | 정적/조작 |
 |---|---|---|---|---|---|
 | [x] | reidemeister-moves | 라이데마이스터 움직임 | knot-theory-intro | 세 가지 움직임의 전과 후를 가닥 그림으로 나란히 | 정적으로 만듦 |
-| [ ] | seventeen-wallpaper-groups | 벽지군은 열일곱 가지 | symmetry-of-plane-and-space | 열일곱 종류의 무늬를 작은 칸으로 늘어놓고 칸마다 격자, 회전 중심(2·3·4·6), 거울, 미끄럼 거울을 표시 | 정적 |
+| [x] | seventeen-wallpaper-groups | 벽지군은 열일곱 가지 | symmetry-of-plane-and-space | 열일곱 종류의 무늬를 작은 칸으로 늘어놓고 칸마다 격자, 회전 중심(2·3·4·6), 거울, 미끄럼 거울을 표시 | 정적으로 만듦 |
 | [x] | planar-equilibrium-types | 평면의 평형점의 종류 | dynamical-systems-intro | 고윳값 꼴마다의 위상 그림(결절, 안장, 초점, 중심, 퇴화)을 대각합·행렬식 평면 위에 배치 | 조작으로 만듦 |
 | [x] | mandelbrot-set | 망델브로 집합 | fractal-geometry-intro | c 평면에서 zₙ 의 절댓값이 2 를 넘을 때까지의 횟수로 칠한 그림, 실수축의 −2 와 1/4 표시 | 조작으로 만듦 |
 | [x] | nine-point-circle | 구점원 | euclidean-geometry | 예각삼각형의 세 변의 중점, 세 수선의 발, 수심과 꼭짓점의 중점 세 개를 지나는 원과 그 중심 | 조작으로 만듦 |
-| [ ] | koch-curve | 코흐 곡선 | fractal-geometry-intro | 0단계부터 5단계까지의 꺾은선 | 조작: 단계 수를 바꾸며 길이 (4/3)ⁿ 을 함께 보인다 |
-| [ ] | tiling-by-a-reflection-polygon | 반사 다각형의 타일 깔기 | hyperbolic-geometry-intro | 각이 π/2, π/3, π/7 인 쌍곡 삼각형을 반사해 채운 원판, 낱말의 길이로 칠함 | 정적 |
+| [x] | koch-curve | 코흐 곡선 | fractal-geometry-intro | 0단계부터 5단계까지의 꺾은선 | 조작으로 만듦 |
+| [x] | tiling-by-a-reflection-polygon | 반사 다각형의 타일 깔기 | hyperbolic-geometry-intro | 각이 π/2, π/3, π/7 인 쌍곡 삼각형을 반사해 채운 원판, 낱말의 길이로 칠함 | 조작으로 만듦 |
 | [x] | pendulum-equation | 진자의 방정식 | dynamical-systems-intro | 각과 각속도 평면의 에너지 준위선, 분리선, 도는 운동과 흔들리는 운동 | 조작으로 만듦 |
 | [ ] | link-diagram-examples | 다이어그램의 예 | knot-theory-intro | 오른손 세잎매듭, 8자 매듭, 호프 연환과 두 가상 연환을 교차점 번호와 함께(가상 교차점은 동그라미로 표시) | 정적 |
 | [x] | dirichlet-convergence-at-a-jump | 점프에서의 수렴 | fourier-series | 계단함수의 푸리에 부분합 N = 1, 5, 25 와 뜀의 가운데 값 | 조작으로 만듦 |
 | [x] | five-regular-polyhedra | 다섯 정다면체의 존재 | symmetry-of-plane-and-space | 정다면체 다섯과 꼭짓점·모서리·면의 수, (p, q) | 조작으로 만듦 |
 | [ ] | universal-covering | 보편 피복 | free-groups-and-covering-spaces | 두 원의 쐐기의 보편 피복인 4-정칙 나무를 가지 길이를 줄여 네 단계까지 | 정적 |
 | [ ] | coverings-of-wedge-of-two-circles | 두 원의 쐐기공간의 피복 | free-groups-and-covering-spaces | 두 원의 쐐기를 덮는 2겹·3겹 그래프 여섯, 변을 x 와 y 의 색과 방향으로 표시 | 정적 |
-| [ ] | disc-model-of-hyperbolic-distance | 원판 모형 | hyperbolic-geometry-intro | 원판 모형에서 간격이 같은 쌍곡 거리의 동심원과 직선 몇 개, 케일리 변환으로 옮긴 상반평면의 같은 그림 | 정적 |
-| [ ] | hyperbolic-line | 쌍곡 직선 | hyperbolic-geometry-intro | 상반평면의 세로 반직선과 실수축에 중심을 둔 반원들, 두 점을 지나는 하나뿐인 직선 | 조작: 두 점을 끌면 그 둘을 지나는 반원이 바뀐다 |
+| [x] | disc-model-of-hyperbolic-distance | 원판 모형 | hyperbolic-geometry-intro | 원판 모형에서 간격이 같은 쌍곡 거리의 동심원과 직선 몇 개, 케일리 변환으로 옮긴 상반평면의 같은 그림 | 조작으로 만듦 |
+| [x] | hyperbolic-line | 쌍곡 직선 | hyperbolic-geometry-intro | 상반평면의 세로 반직선과 실수축에 중심을 둔 반원들, 두 점을 지나는 하나뿐인 직선 | 조작으로 만듦 |
 | [x] | logistic-map | 로지스틱 사상 | dynamical-systems-intro | y = μx(1−x) 와 대각선 위의 거미줄 그림(μ = 0.8, 2.6, 3.2) | 조작으로 만듦 |
-| [ ] | inversion-of-lines-and-circles | 반전과 직선, 원 | euclidean-geometry | 중심을 지나지 않는 직선은 원으로, 지나는 원은 직선으로 가는 네 경우 | 조작: 직선이나 원을 반전의 중심 쪽으로 끌면 상이 원에서 직선으로 바뀐다 |
+| [x] | inversion-of-lines-and-circles | 반전과 직선, 원 | euclidean-geometry | 중심을 지나지 않는 직선은 원으로, 지나는 원은 직선으로 가는 네 경우 | 조작으로 만듦 |
 | [x] | steiner-chain | 두 원 사이에서 차례로 접하는 원 | euclidean-geometry | 동심원 사이의 원 여섯 개와 그것을 반전한 중심이 다른 두 원 사이의 사슬 | 조작으로 만듦 |
 | [x] | torus | 원환면 | topology-2 | 정사각형의 마주 보는 변을 붙이는 과정과 ℝ³ 의 회전 원환면 | 조작으로 만듦 |
 | [ ] | fundamental-groups-of-torus-and-klein-bottle | 원환면과 클라인 병의 기본군의 표시 | free-groups-and-covering-spaces | 변에 화살표와 글자를 붙인 정사각형 둘과 그 테두리 낱말 aba⁻¹b⁻¹, abab⁻¹ | 정적 |
@@ -48,9 +48,9 @@
 | [x] | tropical-plane-curve | 평면 열대 곡선의 마디와 변 | tropical-geometry-intro | 열대 직선, 이차곡선, 삼차곡선과 쌍대 분할 | 조작으로 만듦 |
 | [x] | root-system | 근계 | lie-algebras-and-root-systems | A₂, B₂, G₂ 와 A₁×A₁ 의 평면 그림 | 조작으로 만듦 |
 | [x] | stereographic-projection | 입체사영 | complex-analysis-3 | 구면과 복소평면, 북극에서 그은 직선 몇 개와 위선·경선의 상 | 조작으로 만듦 |
-| [ ] | elementary-biholomorphic-maps | 기본 함수가 주는 쌍정칙 함수 | complex-analysis-3 | z², exp z, 1/z, 케일리 변환이 직교하는 모눈을 옮긴 모습, 전후 나란히 | 정적 |
-| [ ] | fundamental-domain-of-sl2z | SL₂(ℤ) 의 기본 영역 | modular-forms-intro | 기본 영역과 S, T 로 옮긴 조각 열 몇 개, 꼭짓점 i 와 ρ | 정적 |
-| [ ] | filled-julia-set | z²+c 의 채워진 줄리아 집합 | fractal-geometry-intro | c = 0, −1, −0.12+0.75i, i 쯤과 집합이 흩어지는 c 하나의 채운 줄리아 집합 | 정적 |
+| [x] | elementary-biholomorphic-maps | 기본 함수가 주는 쌍정칙 함수 | complex-analysis-3 | z², exp z, 1/z, 케일리 변환이 직교하는 모눈을 옮긴 모습, 전후 나란히 | 조작으로 만듦 |
+| [x] | fundamental-domain-of-sl2z | SL₂(ℤ) 의 기본 영역 | modular-forms-intro | 기본 영역과 S, T 로 옮긴 조각 열 몇 개, 꼭짓점 i 와 ρ | 조작으로 만듦 |
+| [x] | filled-julia-set | z²+c 의 채워진 줄리아 집합 | fractal-geometry-intro | c = 0, −1, −0.12+0.75i, i 쯤과 집합이 흩어지는 c 하나의 채운 줄리아 집합 | 조작으로 만듦 |
 | [x] | sierpinski-triangle | 시에르핀스키 삼각형 | fractal-geometry-intro | 세 사상을 0~6번 되풀이한 그림과 세 조각의 색 구분 | 조작으로 만듦 |
 | [x] | poincare-bendixson-theorem | 푸앵카레–벤딕손 정리 | plane-topology | 평형점이 없는 띠에 갇힌 해가 주기해로 감겨 가는 모습과 횡단 선분의 도착점 | 조작으로 만듦 |
 | [x] | examples-of-theorema-egregium | 빼어난 정리의 예 | differential-geometry-of-surfaces | 현수면이 나선면으로 휘는 다섯 단계와 그 위의 같은 좌표선 | 조작으로 만듦 |
@@ -67,7 +67,7 @@
 | [ ] | rotation-system | 다트와 회전계 | graph-theory-2 | 꼭짓점마다 변의 순환 순서를 화살표로 적은 K₄, 다음 변을 찾는 규칙 | 정적 |
 | [x] | classification-of-connected-dynkin-diagrams | 연결된 딘킨 도형의 분류 | lie-algebras-and-root-systems | A_n 부터 G₂ 까지의 딘킨 도형과 화살표 방향 | 조작으로 만듦 |
 | [x] | covering-relation-and-hasse-diagram | 바로 위에서 덮는 관계와 하세 도형 | posets-and-matroids | 12 의 약수, {1,2,3} 의 부분집합, N₅ 의 하세 도형 | 조작으로 만듦 |
-| [ ] | problem-of-apollonius | 아폴로니우스 문제 | euclidean-geometry | 떨어진 세 원과 그것에 접하는 여덟 원, 안팎으로 접하는 부호로 묶은 네 쌍 | 정적 |
+| [x] | problem-of-apollonius | 아폴로니우스 문제 | euclidean-geometry | 떨어진 세 원과 그것에 접하는 여덟 원, 안팎으로 접하는 부호로 묶은 네 쌍 | 조작으로 만듦 |
 | [x] | feuerbach-theorem | 포이어바흐 정리 | euclidean-geometry | 구점원과 내접원, 방접원 셋이 접하는 그림과 접점 네 개 | 조작으로 만듦 |
 | [x] | dirichlet-kernel | 디리클레 핵 | fourier-series | N = 3, 8 인 디리클레 핵의 그래프와 절댓값 아래의 넓이 | 조작으로 만듦 |
 | [x] | euler-line | 무게중심과 수심, 오일러 직선 | euclidean-geometry | 외심, 무게중심, 수심이 놓인 직선과 1 : 2 의 비 | 조작으로 만듦 |
