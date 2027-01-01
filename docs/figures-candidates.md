@@ -45,8 +45,8 @@
 | [ ] | torus | 원환면 | topology-2 | 정사각형의 마주 보는 변을 붙이는 과정과 ℝ³ 의 회전 원환면 | 정적 |
 | [ ] | fundamental-groups-of-torus-and-klein-bottle | 원환면과 클라인 병의 기본군의 표시 | free-groups-and-covering-spaces | 변에 화살표와 글자를 붙인 정사각형 둘과 그 테두리 낱말 aba⁻¹b⁻¹, abab⁻¹ | 정적 |
 | [ ] | topologists-sine-curve | 위상수학자의 사인곡선 | topology-2 | sin(1/x) 의 그래프와 x = 0 위의 세로 선분, 원점 근처의 확대 | 정적 |
-| [ ] | tropical-plane-curve | 평면 열대 곡선의 마디와 변 | tropical-geometry-intro | 열대 직선, 이차곡선, 삼차곡선과 쌍대 분할 | 조작: 계수를 바꾸면 곡선과 분할이 함께 바뀐다 |
-| [ ] | root-system | 근계 | lie-algebras-and-root-systems | A₂, B₂, G₂ 와 A₁×A₁ 의 평면 그림 | 정적 |
+| [x] | tropical-plane-curve | 평면 열대 곡선의 마디와 변 | tropical-geometry-intro | 열대 직선, 이차곡선, 삼차곡선과 쌍대 분할 | 조작으로 만듦 |
+| [x] | root-system | 근계 | lie-algebras-and-root-systems | A₂, B₂, G₂ 와 A₁×A₁ 의 평면 그림 | 조작으로 만듦 |
 | [ ] | stereographic-projection | 입체사영 | complex-analysis-3 | 구면과 복소평면, 북극에서 그은 직선 몇 개와 위선·경선의 상 | 정적 |
 | [ ] | elementary-biholomorphic-maps | 기본 함수가 주는 쌍정칙 함수 | complex-analysis-3 | z², exp z, 1/z, 케일리 변환이 직교하는 모눈을 옮긴 모습, 전후 나란히 | 정적 |
 | [ ] | fundamental-domain-of-sl2z | SL₂(ℤ) 의 기본 영역 | modular-forms-intro | 기본 영역과 S, T 로 옮긴 조각 열 몇 개, 꼭짓점 i 와 ρ | 정적 |
@@ -65,8 +65,8 @@
 | [x] | classification-of-frieze-groups | 띠무늬군의 분류 | symmetry-of-plane-and-space | 두 줄에 점을 찍은 일곱 띠무늬와 저마다의 대칭 표시 | 정적으로 만듦 |
 | [x] | regular-hyperbolic-tilings | 쌍곡 정다각형의 타일 깔기 | hyperbolic-geometry-intro | 원판 모형의 (n, k) = (5, 4), (7, 3), (4, 5) 타일 깔기 | 조작으로 만듦 |
 | [ ] | rotation-system | 다트와 회전계 | graph-theory-2 | 꼭짓점마다 변의 순환 순서를 화살표로 적은 K₄, 다음 변을 찾는 규칙 | 정적 |
-| [ ] | classification-of-connected-dynkin-diagrams | 연결된 딘킨 도형의 분류 | lie-algebras-and-root-systems | A_n 부터 G₂ 까지의 딘킨 도형과 화살표 방향 | 정적 |
-| [ ] | covering-relation-and-hasse-diagram | 바로 위에서 덮는 관계와 하세 도형 | posets-and-matroids | 12 의 약수, {1,2,3} 의 부분집합, N₅ 의 하세 도형 | 정적 |
+| [x] | classification-of-connected-dynkin-diagrams | 연결된 딘킨 도형의 분류 | lie-algebras-and-root-systems | A_n 부터 G₂ 까지의 딘킨 도형과 화살표 방향 | 조작으로 만듦 |
+| [x] | covering-relation-and-hasse-diagram | 바로 위에서 덮는 관계와 하세 도형 | posets-and-matroids | 12 의 약수, {1,2,3} 의 부분집합, N₅ 의 하세 도형 | 조작으로 만듦 |
 | [ ] | problem-of-apollonius | 아폴로니우스 문제 | euclidean-geometry | 떨어진 세 원과 그것에 접하는 여덟 원, 안팎으로 접하는 부호로 묶은 네 쌍 | 정적 |
 | [ ] | feuerbach-theorem | 포이어바흐 정리 | euclidean-geometry | 구점원과 내접원, 방접원 셋이 접하는 그림과 접점 네 개 | 정적 |
 | [ ] | dirichlet-kernel | 디리클레 핵 | fourier-series | N = 3, 8 인 디리클레 핵의 그래프와 절댓값 아래의 넓이 | 조작: 움직이는 것은 N |
@@ -95,15 +95,15 @@
 | [ ] | newton-method | 뉴턴 방법 | numerical-analysis-intro | 볼록함수의 접선을 따라 근으로 가는 네 단계와 되풀이에 갇히는 출발점 | 조작: 움직이는 것은 출발점 |
 | [ ] | runge-phenomenon | 룽게 현상 | numerical-analysis-intro | 1/(1+25x²) 의 등간격 보간 5, 9, 13 차와 체비쇼프 마디 보간 | 조작: 움직이는 것은 마디의 수와 배치 |
 | [ ] | burgers-equation | 버거스 방정식의 초깃값 문제 | partial-differential-equations | 특성직선이 모이는 x-t 평면과 그래프가 가팔라져 서는 시각까지의 모습 | 조작: 움직이는 것은 시각 |
-| [ ] | franklin-involution | 프랭클린의 대합 | partitions-and-q-series | 분할의 가장 작은 부분과 오른쪽 비탈을 옮기는 두 경우와 옮길 수 없는 오각수 모양 | 정적 |
+| [x] | franklin-involution | 프랭클린의 대합 | partitions-and-q-series | 분할의 가장 작은 부분과 오른쪽 비탈을 옮기는 두 경우와 옮길 수 없는 오각수 모양 | 조작으로 만듦 |
 | [ ] | plane-partition | 평면 분할 | partitions-and-q-series | 칸 위에 쌓은 정육면체 더미와 같은 것을 나타내는 마름모 타일 그림 | 정적 |
-| [ ] | persistent-homology-of-a-filtration | 단체 복합체의 여과의 지속 호몰로지 | quiver-representations-intro | 꼭짓점과 삼각형을 더해 가는 복합체의 단계와 그 아래에 맞춰 놓은 바코드 | 조작: 단계를 넘기면 막대가 생기고 끝난다 |
-| [ ] | tropical-bezout-theorem | 열대 베주 정리 | tropical-geometry-intro | 열대 직선과 이차곡선이 두 점에서, 두 이차곡선이 네 점에서 만나는 그림과 점마다의 중복도 | 조작: 한 곡선을 끌어도 중복도의 합이 그대로이다 |
-| [ ] | kramers-wannier-duality | 크라머르스–바니어 쌍대성 | statistical-mechanics-intro | 격자와 쌍대 격자, 짝수 변 집합과 스핀을 가르는 등고선의 대응 | 정적 |
-| [ ] | rectangle-crossing-duality | 직사각형 건너기의 쌍대성 | statistical-mechanics-intro | 열린 변의 건너기가 없으면 쌍대 격자에 위아래 건너기가 있는 작은 직사각형의 예 | 정적 |
-| [ ] | bernoulli-percolation | 베르누이 스며들기 | statistical-mechanics-intro | p = 0.35, 0.5, 0.65 인 정사각 격자와 가장 큰 덩어리의 색 | 조작: 같은 난수에서 p 를 올리면 덩어리가 합쳐진다 |
-| [ ] | walk-reflection-principle | 걷기의 반사 원리 | random-walks-and-electric-networks | 걸음의 그래프를 처음 닿은 시각 뒤로 뒤집은 그림 | 정적 |
-| [ ] | row-insertion-into-tableau | 타블로에 넣기 | representation-theory-of-symmetric-groups | 타블로에 숫자 하나를 넣을 때 줄마다 밀려나는 칸의 단계 | 정적 |
+| [x] | persistent-homology-of-a-filtration | 단체 복합체의 여과의 지속 호몰로지 | quiver-representations-intro | 꼭짓점과 삼각형을 더해 가는 복합체의 단계와 그 아래에 맞춰 놓은 바코드 | 조작으로 만듦 |
+| [x] | tropical-bezout-theorem | 열대 베주 정리 | tropical-geometry-intro | 열대 직선과 이차곡선이 두 점에서, 두 이차곡선이 네 점에서 만나는 그림과 점마다의 중복도 | 조작으로 만듦 |
+| [x] | kramers-wannier-duality | 크라머르스–바니어 쌍대성 | statistical-mechanics-intro | 격자와 쌍대 격자, 짝수 변 집합과 스핀을 가르는 등고선의 대응 | 조작으로 만듦 |
+| [x] | rectangle-crossing-duality | 직사각형 건너기의 쌍대성 | statistical-mechanics-intro | 열린 변의 건너기가 없으면 쌍대 격자에 위아래 건너기가 있는 작은 직사각형의 예 | 조작으로 만듦 |
+| [x] | bernoulli-percolation | 베르누이 스며들기 | statistical-mechanics-intro | p = 0.35, 0.5, 0.65 인 정사각 격자와 가장 큰 덩어리의 색 | 조작으로 만듦 |
+| [x] | walk-reflection-principle | 걷기의 반사 원리 | random-walks-and-electric-networks | 걸음의 그래프를 처음 닿은 시각 뒤로 뒤집은 그림 | 조작으로 만듦 |
+| [x] | row-insertion-into-tableau | 타블로에 넣기 | representation-theory-of-symmetric-groups | 타블로에 숫자 하나를 넣을 때 줄마다 밀려나는 칸의 단계 | 조작으로 만듦 |
 | [ ] | barycentric-subdivision | 무게중심 세분 | simplicial-homology-2 | 삼각형의 한 번, 두 번 무게중심 세분과 작은 삼각형에 대응하는 면의 사슬 | 정적 |
 | [ ] | seven-vertex-torus-complex | 꼭짓점 일곱인 원환면 모양 복합체 | simplicial-homology | 정사각형에 펼친 꼭짓점 일곱 개의 원환면과 삼각형 14 개, 같은 이름의 꼭짓점 표시 | 정적 |
 
