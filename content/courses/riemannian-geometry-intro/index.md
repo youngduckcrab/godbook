@@ -9,7 +9,6 @@ requires: [language-of-math, analysis-intro, series-and-power-series, complex-nu
 status: in-progress
 planned_units:
   - 부분다양체와 모형 공간
-  - 야코비 장과 변분
   - 곡률과 위상
 ---
 
