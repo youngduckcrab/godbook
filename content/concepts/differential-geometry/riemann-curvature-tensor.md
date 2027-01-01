@@ -13,11 +13,19 @@ sources:
   - ref: chua-riemannian-geometry
     loc: "Riemann curvature 절 (원고 187–229행)"
     checked: original
-    note: "출처는 곡률을 2-형식으로 정의하고 R(X, Y) = ∇_[X,Y] − [∇_X, ∇_Y]임을 보인다. 이 항목의 R은 그것과 부호가 반대이다. 출처는 형식의 말로 점마다 정해짐을 얻고, 여기서는 세 자리에서 함수배가 빠져나온다는 것을 직접 계산한다."
+    note: "출처는 곡률을 2-형식으로 정의하고 R(X, Y) = ∇_[X,Y] − [∇_X, ∇_Y]라는 명제를 바로 계산하면 된다는 말과 함께 증명 없이 적는다. 이 항목의 R은 그것과 부호가 반대이다. 출처는 형식의 말로 점마다 정해짐을 얻고, 여기서는 세 자리에서 함수배가 빠져나온다는 것을 직접 계산한다."
   - ref: chua-differential-geometry
-    loc: "Curvature 소절 (원고 3919–4035행)"
+    loc: "Curvature 소절 (원고 3919–4047행)"
     checked: original
-    note: "출처의 보조정리는 벡터 다발의 접속의 곡률을 이 항목과 같은 부호의 식으로 나타낸다. 평행한 벡터장이 있는지를 묻는 동기도 이 소절에 있다."
+    note: "출처의 보조정리는 벡터 다발의 접속의 곡률을 이 항목과 같은 부호의 식으로 나타낸다. 평행한 벡터장이 있는지를 묻는 동기도 이 소절에 있다. 계량의 곡률을 레비치비타 접속의 곡률로 정의하는 것은 4041–4047행이다."
+  - ref: bishop-riemannian-geometry
+    loc: "3.11 Curvature, p.13"
+    checked: original
+    note: "출처는 R_XY = D_[X,Y] − D_X D_Y + D_Y D_X 로 정의하므로 이 항목의 R 과 부호가 반대이고, 부호를 반대로 정하는 저자도 있다고 적는다. 세 자리에서 함수배가 빠져나오므로 텐서장이라는 것은 계산 없이 적는다."
+  - ref: martelli-geometric-topology
+    loc: "1.2.7 Curvature, p.20"
+    checked: original
+    note: "출처는 크리스토펠 기호의 식으로 리만 텐서를 정의한다. 첨자의 순서를 맞추면 (2)의 식과 같고 부호도 같다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

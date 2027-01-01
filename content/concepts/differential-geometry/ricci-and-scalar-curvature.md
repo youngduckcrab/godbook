@@ -13,15 +13,15 @@ sources:
   - ref: chua-riemannian-geometry
     loc: "Other curvatures 소소절과 Low dimensions 소소절 (원고 404–456행)"
     checked: original
-    note: "출처는 v를 R_p(X, v)Y로 보내는 사상의 대각합으로 정의하고, R의 부호가 반대여서 값은 이 항목과 같다. 단위벡터 방향의 값을 n − 1로 나눈 것도 리치 곡률이라 부르지만 이 항목에서는 나누지 않는다. 2차원의 식과, 3차원에서 리치 곡률이 리만 곡률을 정한다는 말이 있다."
+    note: "출처는 v를 R_p(X, v)Y로 보내는 사상의 대각합으로 정의하고, R의 부호가 반대여서 값은 이 항목과 같다. 같은 기호 Ric 으로 이차형식을 쓸 때는 Ric_p(X, X)를 n − 1로 나누고, 이 항목에서는 나누지 않는다. 상수곡률일 때의 두 식((4)에 해당한다)이 증명 없이 있다. 2차원의 식과, 3차원에서 리치 곡률이 리만 곡률을 정한다는 말이 있다."
   - ref: bishop-riemannian-geometry
     loc: "6.6 The Ricci Tensor, p.38; 6.7 Ricci Curvature, 6.8 Scalar Curvature, p.39"
     checked: original
     note: "리치 곡률이 v를 품는 평면들의 단면곡률의 합이라는 것과 스칼라 곡률이 두 벡터씩 고른 평면의 단면곡률의 합의 두 배라는 것이 있다."
   - ref: martelli-geometric-topology
-    loc: "1.2.9 Sectional curvature, p.20–21"
+    loc: "1.2.7 Curvature, 1.2.8 Scalar curvature, p.20; 1.2.9 Sectional curvature, p.20–21"
     checked: original
-    note: "3차원에서 리치 곡률이 단면곡률을 정하고 4차원 이상에서는 그렇지 않다는 말이 증명 없이 있다. (5)의 (iii)은 앞부분을 식으로 쓴 것이다."
+    note: "출처는 리만 텐서의 첨자를 줄여 리치 텐서와 스칼라 곡률을 정의하고, 2차원에서 스칼라 곡률이 가우스 곡률의 2배라고 적는다((5)의 (ii)). 단위벡터 v 방향의 리치 곡률이 v를 품는 평면들의 단면곡률의 평균의 n − 1배라는 말과, 3차원에서 리치 곡률이 단면곡률을 정하고 4차원 이상에서는 그렇지 않다는 말이 증명 없이 있다. (5)의 (iii)은 앞부분을 식으로 쓴 것이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

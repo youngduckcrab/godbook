@@ -11,17 +11,21 @@ requires: [riemannian-metric, levi-civita-connection, connection-on-a-manifold, 
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Definitions and basic properties 소절 (원고 529–543행, 577–593행, 613–629행)"
+    loc: "Definitions and basic properties 소절 (원고 529–559행, 577–592행, 613–628행)"
     checked: original
-    note: "출처는 속도 벡터의 공변미분이 0인 곡선으로 측지선을 정의하고, 좌표의 방정식에서 초깃값으로 측지선이 정해진다는 것을 상미분방정식의 정리로 설명한다. 속력이 일정하다는 것의 증명에서는 속도를 곡선 근방의 벡터장으로 늘려 쓰고, 이 항목은 곡선을 따른 공변미분을 바로 쓴다. 시각을 상수배한 측지선의 공식은 연쇄법칙과 유일성으로 증명하는데, 그 진술에 적힌 초기 속도는 기준점과 같은 글자로 잘못 적혀 있다."
+    note: "출처는 속도 벡터의 공변미분이 0인 곡선으로 측지선을 정의하고, 좌표의 방정식에서 초깃값으로 측지선이 정해진다는 것을 상미분방정식의 정리로 설명한다. 속력이 일정하다는 것의 증명에서는 속도를 곡선 근방의 벡터장으로 늘려 쓰고, 이 항목은 곡선을 따른 공변미분을 바로 쓴다. 시각을 상수배한 측지선의 공식은 연쇄법칙과 유일성으로 증명한다. 그 진술의 초기 속도 자리에는 a 대신 기준점과 같은 글자 p 가 적혀 있고(614행), 증명은 초기 속도를 a 로 쓴다."
   - ref: chua-differential-geometry
-    loc: "Geodesics and parallel transport 소절 (원고 3695–3728행)"
+    loc: "Geodesics and parallel transport 소절 (원고 3695–3727행)"
     checked: original
     note: "출처는 일반적인 접속에 대해 측지선을 정의하고, 좌표의 방정식을 계산한 뒤 짧은 시각의 존재와 유일성을 적는다."
   - ref: martelli-geometric-topology
     loc: "Definition 1.2.5, p.16; Theorem 1.2.7, p.17"
     checked: original
     note: "출처는 속력이 일정하고 국소적으로 거리를 이루는 곡선을 측지선이라 정의하므로 이 항목의 정의와 출발점이 다르다. 한 점과 속도가 가장 긴 측지선을 하나 정한다는 것은 증명 없이 적는다."
+  - ref: bishop-riemannian-geometry
+    loc: "3.24 Geodesics, Theorem 3.8, p.18–19; Remark 3.23, p.22; 4.5 Isometries, p.25; Corollary 6.15, p.43"
+    checked: original
+    note: "Theorem 3.8 이 짧은 시각의 존재와 유일성, 열린구간에서 정의된 최대 측지선을 적고 벡터장에 대한 같은 정리에서 얻는다. 벡터장은 틀의 다발 위에 있고, 이 항목의 (3)은 접벡터의 집합 위의 벡터장을 쓴다. Remark 3.23 은 상수가 아닌 측지선을 다시 매겨 측지선이 되는 것은 일차 변환뿐이라고 적는다. (5)는 그 가운데 일차 변환이면 측지선이라는 쪽이다. 등거리사상이 측지선을 측지선으로 보낸다는 말은 p.25에, 부분다양체의 측지선을 가속도가 직교한다는 조건으로 적은 것은 Corollary 6.15에 있다. 뒤의 것에서 큰 다양체가 유클리드 공간인 경우가 (7)이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

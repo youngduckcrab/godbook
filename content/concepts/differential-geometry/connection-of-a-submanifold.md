@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 준리만 계량에서 제한한 계량이 퇴화하지 않는다고 가정하고, 접속의 공리와 두 성질을 확인하면 된다는 것과 맞춘 틀을 쓰는 계산을 적는다. (1)은 앞의 길을 따르고, 두 성질은 국소 매개화를 따른 공변미분으로 확인한다."
   - ref: chua-differential-geometry
-    loc: "Riemannian connections 소절 (원고 3898–3915행)"
+    loc: "Riemannian connections 소절 (원고 3901–3915행)"
     checked: original
     note: "ℝⁿ에 든 다양체의 예로 사영한 접속을 정의하고, 비틀림이 없고 계량과 맞는다는 확인은 연습으로 남긴다. (3)이 이 경우이다."
 status: reviewed

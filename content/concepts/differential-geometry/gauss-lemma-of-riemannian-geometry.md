@@ -11,9 +11,9 @@ requires: [exponential-map-of-a-riemannian-manifold, riemannian-metric, length-i
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Further properties of geodesics 소절 (원고 1090–1102행, 1139–1171행); Definitions and basic properties 소절의 측지 극좌표 꼴 (원고 701–806행)"
+    loc: "Further properties of geodesics 소절 (원고 1090–1137행, 1139–1170행); Definitions and basic properties 소절의 측지 극좌표 꼴 (원고 701–808행)"
     checked: original
-    note: "출처는 먼저 측지선이 주는 좌표에서 계량이 극좌표 꼴이라는 것을 증명하고, 뒤에서 (1)의 식을 야코비 장으로 증명한다. 이 항목은 야코비 장을 쓰지 않고 측지선의 족을 두 방향으로 미분해 (1)을 얻는다. (3)은 출처에서 원점에서 출발하는 곡선에 대해 증명한 길이의 부등식과 같은 방법으로 얻고, 출발점이 원점이 아닌 경우도 적는다."
+    note: "출처는 먼저 측지선이 주는 좌표에서 계량이 극좌표 꼴이라는 것을 증명하고 (1)의 식을 그 좌표 근방에서 따름정리로 적는다(802–808행). 뒤에서는 근방의 제한 없이 (1)의 식을 야코비 장으로 증명한다. 이 항목은 측지선의 족을 두 방향으로 미분해 정의역 전체에서 (1)을 얻는다. 미분의 순서를 바꾸고 속력이 일정하다는 것을 쓰는 점은 출처의 앞 증명(723–748행)과 같다. (3)은 출처에서 원점에서 출발하는 곡선에 대해 증명한 길이의 부등식과 같은 방법으로 얻고, 출발점이 원점이 아닌 경우도 적는다."
   - ref: bishop-riemannian-geometry
     loc: "Lemma 5.5, Proposition 5.10, p.33"
     checked: original

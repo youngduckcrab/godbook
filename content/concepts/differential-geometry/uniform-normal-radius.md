@@ -11,9 +11,9 @@ requires: [shortest-curves-in-a-normal-ball, exponential-map-of-a-riemannian-man
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Further properties of geodesics 소절 (원고 1230–1264행)"
+    loc: "Further properties of geodesics 소절 (원고 1230–1262행)"
     checked: original
-    note: "출처는 길이가 거리와 같고 속력이 일정한 곡선이 측지선이라는 것과, 측지선이 짧은 구간에서 가장 짧다는 것을 증명한다. 앞의 증명에서 출처는 점마다의 반지름을 상미분방정식의 정리로 연속이게 고를 수 있다고 짧게 말하고 넘어가는데, 이 항목은 (1)로 곡선의 상 전체에서 쓸 수 있는 반지름을 먼저 얻는다."
+    note: "출처는 길이가 거리와 같고 속력이 일정한 곡선이 측지선이라는 것과, 측지선이 짧은 구간에서 가장 짧다는 것을 증명한다. 앞의 증명에서 출처는 점마다의 반지름을 상미분방정식의 정리로 연속이게 고를 수 있다고 적고(1245행), 이 항목은 (1)로 곡선의 상 전체에서 쓸 수 있는 반지름을 먼저 얻는다."
   - ref: martelli-geometric-topology
     loc: "1.2.6 Injectivity radius, Proposition 1.2.12, p.19"
     checked: original

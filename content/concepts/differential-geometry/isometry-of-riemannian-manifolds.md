@@ -18,6 +18,14 @@ sources:
     loc: "1.2.11 Isometries, Definition 1.2.17, p.22; 1.2.12 Local isometries, p.22"
     checked: original
     note: "출처의 국소 등거리사상은 점마다 열린 근방이 있어 그 위에서 상으로 가는 등거리사상이 되는 사상이다. 이 항목은 차원이 같고 계량을 보존하는 사상으로 정의하고, 두 정의가 같다는 것을 (1)의 (ii)로 증명한다."
+  - ref: bishop-riemannian-geometry
+    loc: "4.5 Isometries, p.25; 4.6 Induced semi-Riemannian metrics, p.26"
+    checked: original
+    note: "출처는 준리만 다양체에서 계량을 보존하는 미분동형을 isometry 라 하고, 단사를 요구하지 않는 것을 isometric immersion 이라 하며 그 조건을 끌어온 계량이 처음 계량과 같다는 식으로 적는다. 잠김으로 끌어온 것이 리만 계량이라는 것은 p.26에 있다. (2)의 첫 문장의 한쪽과 (i)에 해당한다."
+  - ref: chua-differential-geometry
+    loc: "Curvature 소절 (원고 4054–4066행)"
+    checked: original
+    note: "계량을 보존하는 미분동형을 isometry 라 하고, 점마다 근방과 그 근방에서 열린집합으로 가는 isometry 가 있을 때 국소적으로 등거리라고 한다. 뒤의 것은 두 다양체의 관계로 정의되어 있고, 이 항목은 사상의 성질로 정의한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 길이 함수의 기호 충돌, 인용 번호 하나, 반례의 빠진 까닭을 고쳤다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 유클리드 공간의 측지선이 직선이라는 것을 좌표의 방정식에서 얻고, 구면의 측지선이 큰 원에 들어 있다는 것을 좌표의 부호를 바꾸는 등거리사상과 유일성으로 보인다. 이 항목은 구면의 측지선을 식으로 적어 가속도가 접공간과 직교한다는 것을 확인한다."
   - ref: martelli-geometric-topology
-    loc: "Example 1.2.6, p.17"
+    loc: "Example 1.2.6, p.17; 2.1.5 Lines, Proposition 2.1.12, p.48–49; 2.1.9 Geodesics in the conformal models, Proposition 2.1.24, p.55"
     checked: original
-    note: "출처는 유클리드 공간의 직선과 구면의 큰 원을 증명 없이 예로 든다."
+    note: "Example 1.2.6 은 유클리드 공간의 직선과 구면의 큰 원을 증명 없이 예로 든다. Proposition 2.1.12 는 단위구면과 유클리드 공간의 측지선을 식으로 적고, 쌍곡공간의 경우를 반사로 증명한 뒤 나머지는 비슷하다고 적는다. Proposition 2.1.24 는 상반공간에서 위로 곧게 오르는 측지선의 식이고 (3)의 (i)에 해당한다. 상반공간의 측지선이 수직인 반직선과 반원이라는 것은 같은 절에 있다."
+  - ref: bishop-riemannian-geometry
+    loc: "Example 4.5 에 이어지는 4.6절의 설명, p.27–28; Remark 4.9, p.28"
+    checked: original
+    note: "구면을 포함한 이차 초곡면의 측지선이 원점을 지나는 평면과의 교선이라는 것을 평면의 점을 고정하는 등거리사상으로 증명한다. 이 항목의 (2)는 식을 미분해 확인한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

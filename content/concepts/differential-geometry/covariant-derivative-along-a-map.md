@@ -11,13 +11,17 @@ requires: [connection-on-a-manifold, levi-civita-connection, riemannian-metric, 
 proof: full
 sources:
   - ref: chua-differential-geometry
-    loc: "Basic properties of connections 소절 (원고 3500–3522행, 3542–3557행); Riemannian connections 소절 (원고 3785–3806행)"
+    loc: "Basic properties of connections 소절 (원고 3503–3525행, 3543–3558행); Riemannian connections 소절 (원고 3784–3805행)"
     checked: original
-    note: "출처는 곡선을 따른 벡터장만 다루고, 조건 (나)와 연장에 대한 조건으로 공변미분이 정확히 하나 있다는 것을 국소 좌표의 식으로 증명한다. 유일성에서 범프 함수를 쓴다. (3)은 곡선의 경우에 계량과 맞는다는 것과 동치인 조건으로 적고 국소 좌표로 확인하라고 한다. 이 항목은 여러 변수의 사상까지 넓히고, 작은 조각들에 대한 규칙으로 진술해 범프 함수를 쓰지 않는다. 출처의 둘째 조건에는 시각이 t 대신 0으로 적힌 곳이 있다."
+    note: "출처는 곡선을 따른 벡터장만 다루고, 곱의 규칙(이 항목의 (가)에 있다)과 벡터장으로 연장될 때의 조건((다)에 해당한다)으로 공변미분이 정확히 하나 있다는 것을 국소 좌표의 식으로 증명한다. 유일성에서 범프 함수를 쓴다. (3)은 곡선의 경우에 계량과 맞는다는 것과 동치인 조건으로 적고 국소 좌표로 확인하라고 한다. 이 항목은 여러 변수의 사상까지 넓히고, 작은 조각들에 대한 규칙으로 진술해 범프 함수를 쓰지 않는다. 출처의 둘째 조건의 오른쪽에서는 곡선의 속도의 시각이 t 가 아니라 0 으로 적혀 있다(3521행)."
   - ref: bishop-riemannian-geometry
     loc: "3.8 The Induced Connection on a Curve, p.12; 5.3 Length and Energy, Remark 5.3, p.32"
     checked: original
     note: "출처는 곡선을 따라 평행한 기저로 성분을 적고 성분을 미분한 것으로 곡선을 따른 공변미분을 정의한다. 상수 곡선에서도 공변미분이 0이 아닐 수 있다는 것을 적는다. 비틀림이 없을 때 두 변수의 미분 순서를 바꾸는 식은 p.32에서 접속 형식의 말로 설명한다. 이 항목의 (4)는 좌표의 식으로 증명한다."
+  - ref: chua-riemannian-geometry
+    loc: "Definitions and basic properties 소절 (원고 484–513행)"
+    checked: original
+    note: "벡터 다발 안으로 들어올린 곡선을 미분하는 연산이 선형성, 곱의 규칙, 단면으로 연장될 때의 조건으로 정확히 하나 정해진다는 명제와 그 국소 좌표의 식이다. 증명은 국소 식이 조건을 만족하고 조건에서 그 식이 나온다는 말로 줄인다. 곡선의 경우의 (1), (2)에 해당한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 성립하지 않던 반례의 논법과 두 뜻으로 쓰인 기호를 고치고 크리스토펠 기호와 평행 운반의 식을 기호 계산으로 맞추었다. 지휘자가 진술·증명과 예의 계산을 다시 따라갔다."
 updated: 2027-01-01

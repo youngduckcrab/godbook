@@ -11,13 +11,21 @@ requires: [riemannian-metric, connection-on-a-manifold, lie-bracket-on-a-manifol
 proof: full
 sources:
   - ref: chua-differential-geometry
-    loc: "Riemannian connections 소절 (원고 3776–3783행, 3829–3899행)"
+    loc: "Riemannian connections 소절 (원고 3775–3782행, 3822–3899행)"
     checked: original
-    note: "출처는 계량과 맞는 접속과 비틀림을 정의하고, 존재와 유일성을 크리스토펠 기호의 식을 적은 뒤 확인하면 된다는 말로 증명한다. (1)은 확인해야 하는 두 조건을 좌표로 적은 것이고, 유일성은 코쥘 공식에서 얻는다."
+    note: "출처는 계량과 맞는 접속과 비틀림을 정의하고, 존재와 유일성을 크리스토펠 기호의 식을 적은 뒤 확인하면 된다는 말로 증명한다. (1)은 확인해야 하는 두 조건을 좌표로 적은 것이고, 유일성은 코쥘 공식에서 얻는다. (1)의 (i)은 출처의 3851–3863행에, (6)의 (i)의 유도 계량의 경우는 3889–3899행의 예에 있다."
   - ref: bishop-riemannian-geometry
     loc: "4.4 The Levi-Civita Connection, Theorem 4.1, p.24; 코쥘 공식, p.25"
     checked: original
     note: "출처는 준리만 계량까지 다루고 틀의 다발 위의 접속 형식으로 증명한다. 코쥘 공식은 p.25에 증명 없이 있고 마지막 두 항을 괄호의 순서를 바꾸어 더하기로 적는다. (3)의 식과 값이 같다."
+  - ref: chua-riemannian-geometry
+    loc: "Basics of Riemannian manifolds 절 (원고 134–163행)"
+    checked: original
+    note: "계량과 맞고 비틀림이 없는 단 하나의 접속으로 레비치비타 접속을 정의하고, 비틀림이 없다는 조건을 크리스토펠 기호의 대칭으로 적는다. 있고 하나뿐이라는 것은 정의의 문장에 들어 있고 증명은 그 자리에 없다."
+  - ref: martelli-geometric-topology
+    loc: "1.2.7 Curvature, p.19"
+    checked: original
+    note: "크리스토펠 기호를 계량의 성분과 그 도함수로 나타내는 (4)의 식을 증명 없이 적는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 성립하지 않던 반례의 논법과 두 뜻으로 쓰인 기호를 고치고 크리스토펠 기호와 평행 운반의 식을 기호 계산으로 맞추었다. 지휘자가 진술·증명과 예의 계산을 다시 따라갔다."
 updated: 2027-01-01

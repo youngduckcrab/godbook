@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "78–80행이 유클리드 계량을, 88행이 ℝᵏ 에 매장된 다양체에 표준내적을 제한해 얻는 계량을 든다. 94행은 끌어온 것이 퇴화하지 않으려면 잠김이라는 조건이 필요하다고 적는다. (1)과 (6)이 이에 해당한다."
   - ref: martelli-geometric-topology
-    loc: "1.2.1 Metric tensor, Example 1.2.2, Example 1.2.3, p.16; 1.2.10 Constant sectional curvature, Remark 1.2.15, p.21"
+    loc: "1.2.1 Metric tensor, Example 1.2.2, Example 1.2.3, p.16; 1.2.10 Constant sectional curvature, Remark 1.2.15, p.21; 2.1.8 The half-space model, Proposition 2.1.23, p.53–54"
     checked: original
-    note: "Example 1.2.2 가 유클리드 공간, Example 1.2.3 이 부분다양체로의 제한이고, Remark 1.2.15 가 계량에 양의 상수를 곱하는 것을 다룬다. (1), (5)가 이에 해당한다. 증명은 직접 썼다. (3)의 상반공간은 출처가 2.1.8절(p.53)에서 쌍곡공간의 모형으로 쓰는 것과 같은 집합이다."
+    note: "Example 1.2.2 가 유클리드 공간, Example 1.2.3 이 부분다양체로의 제한이고, Remark 1.2.15 가 계량에 양의 상수를 곱하는 것을 다룬다. (1), (5)가 이에 해당한다. 증명은 직접 썼다. (3)의 (iii)의 집합과 계량은 출처가 2.1.8절에서 쌍곡공간의 상반공간 모형으로 쓰는 것과 같고, 계량의 식은 Proposition 2.1.23 에 있다. 출처는 그 식을 원판 모형의 계량을 반전으로 옮겨 얻는다."
+  - ref: bishop-riemannian-geometry
+    loc: "2.2 Products, p.10; 4.6 Induced semi-Riemannian metrics, p.26"
+    checked: original
+    note: "2.2절이 두 인자의 계량으로 곱의 리만 계량을 만든다고 적는다. (4)에서 φ 가 상수 1 인 경우이다. 4.6절은 잠김으로 끌어온 계량이 리만 계량이라는 것을 적는다. (1)은 포함사상에 대한 이 말에 해당한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 길이 함수의 기호 충돌, 인용 번호 하나, 반례의 빠진 까닭을 고쳤다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

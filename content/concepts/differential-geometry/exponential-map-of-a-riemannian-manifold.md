@@ -11,13 +11,13 @@ requires: [riemannian-geodesic, riemannian-metric, tangent-bundle-of-a-manifold,
 proof: full
 sources:
   - ref: chua-riemannian-geometry
-    loc: "Definitions and basic properties 소절 (원고 630–664행)"
+    loc: "Definitions and basic properties 소절 (원고 630–665행)"
     checked: original
     note: "출처는 점 하나를 고정한 지수 사상을 정의하고, 원점 근방에서 정의되고 매끄럽다는 것을 상미분방정식의 정리로 말한 뒤, 원점에서의 미분이 항등사상이라는 것과 작은 공에서 미분동형이라는 것을 증명한다. (3)의 증명이 이것과 같다. 정의역 전체가 열려 있다는 (1)은 접벡터의 집합 위의 흐름으로 증명한다."
   - ref: bishop-riemannian-geometry
-    loc: "3.28 The Exponential Map of a Connection, Proposition 3.25, p.22"
+    loc: "3.28 The Exponential Map of a Connection, Proposition 3.25, p.22; 3.29 Normal Coordinates, p.22"
     checked: original
-    note: "출처는 정의역이 원점에 대하여 별 모양인 열린집합이고 지수 사상이 매끄럽다는 것을 증명 없이 적는다."
+    note: "출처는 정의역이 원점에 대하여 별 모양인 열린집합이고 지수 사상이 매끄럽다는 것을 증명 없이 적는다. 3.29절은 원점에서의 접사상을 항등사상으로 볼 수 있다는 것과 역함수 정리로 (3)에 해당하는 말을 한다."
   - ref: martelli-geometric-topology
     loc: "1.2.5 Exponential map, Definition 1.2.9, Theorem 1.2.10, p.18"
     checked: original

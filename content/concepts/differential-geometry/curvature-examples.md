@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "계산에 쓰는 단면곡률의 정의와 상수곡률의 식이 있다. 이 항목의 계량들은 크리스토펠 기호를 구해 리만 곡률의 좌표의 식에 넣어 직접 계산했다."
   - ref: bishop-riemannian-geometry
-    loc: "5.3 Length and Energy, Example 5.15, Example 5.16, p.34"
+    loc: "5.3 Length and Energy, Example 5.14, Example 5.15, Example 5.16, p.34"
     checked: original
     note: "출처는 야코비 방정식의 예로 단위구면의 곡률을 적고, 쌍곡기하에서는 부호가 반대라고 말한다. 이 항목의 (3)의 (i), (5)의 (i)의 값과 맞는다."
+  - ref: martelli-geometric-topology
+    loc: "1.2.10 Constant sectional curvature, Example 1.2.16, p.21; 2.4.1 Area and curvature, Corollary 2.4.2, p.68–69"
+    checked: original
+    note: "Example 1.2.16 은 유클리드 공간의 곡률이 0 이고 반지름이 R 인 구면의 곡률이 1/R² 이라고 증명 없이 적는다((5)의 (i)). Corollary 2.4.2 는 쌍곡공간의 단면곡률이 −1 이라는 것을 쌍곡원판의 넓이의 전개에서 얻고, (3)의 (i)은 같은 값을 상반공간의 크리스토펠 기호로 계산한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

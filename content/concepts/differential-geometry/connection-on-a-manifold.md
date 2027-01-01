@@ -11,9 +11,9 @@ requires: [smooth-manifold-in-rn, smooth-map-on-a-subset, tangent-space-of-a-man
 proof: full
 sources:
   - ref: chua-differential-geometry
-    loc: "Basic properties of connections 소절 (원고 3474–3498행, 3529–3541행)"
+    loc: "Basic properties of connections 소절 (원고 3474–3499행, 3529–3541행, 3568–3600행)"
     checked: original
-    note: "출처는 벡터 다발 위의 접속을 정의하고 접다발의 접속을 linear connection 이라 부른다. 벡터장이 다양체 전체에서 정해진 경우만 미분하므로 값이 한 점 가까이의 벡터장으로 정해진다는 것을 범프 함수로 증명한다(원고 3529–3541행). 이 항목은 접속을 모든 열린집합의 벡터장에 대한 규칙으로 정의하고 제한과 바꿀 수 있다는 (다)를 정의에 넣었으므로 범프 함수를 쓰지 않는다."
+    note: "출처는 벡터 다발 위의 접속을 정의하고 접다발의 접속을 linear connection 이라 부른다. 벡터장이 다양체 전체에서 정해진 경우만 미분하므로 값이 한 점 가까이의 벡터장으로 정해진다는 것을 범프 함수로 증명한다(원고 3529–3541행). 이 항목은 접속을 모든 열린집합의 벡터장에 대한 규칙으로 정의하고 제한과 바꿀 수 있다는 (다)를 정의에 넣었으므로 범프 함수를 쓰지 않는다. 3568–3600행은 두 접속의 차가 함수배를 그대로 내보내므로 점마다의 선형사상으로 정해진다는 것을 보인다. (4)에 해당한다."
   - ref: bishop-riemannian-geometry
     loc: "3.1 Covariant Derivatives, p.10–11; 3.2 Pointwise in X Property, 3.3 Localization, p.11; 3.7 An Affine Space, p.12"
     checked: original

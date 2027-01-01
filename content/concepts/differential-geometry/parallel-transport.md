@@ -11,13 +11,17 @@ requires: [smooth-manifold-in-rn, riemannian-metric, levi-civita-connection, cov
 proof: full
 sources:
   - ref: chua-differential-geometry
-    loc: "Geodesics and parallel transport 소절 (원고 3728–3768행); Riemannian connections 소절 (원고 3808–3819행)"
+    loc: "Geodesics and parallel transport 소절 (원고 3729–3768행); Riemannian connections 소절 (원고 3807–3818행)"
     checked: original
     note: "출처는 접속이 있는 다양체에서 평행한 벡터장이 하나씩 있다는 것을 선형 미분방정식과 곡선의 상이 콤팩트라는 것으로 증명하고 평행 운반 사상을 P로 쓴다. 평행한 두 벡터장의 내적이 상수이고 평행 운반이 등거리라는 것은 계량과 맞는 접속의 따름정리로 적는다. 이 항목은 레비치비타 접속만 다루고, 구간 전체로 늘리는 것을 구간의 연결성으로 증명한다."
   - ref: bishop-riemannian-geometry
-    loc: "3.5 Parallel Translation, Theorem 3.1, p.11; 3.8 The Induced Connection on a Curve, p.12; 4.1 Metric Connections, p.23"
+    loc: "3.5 Parallel Translation, Theorem 3.1, p.11; 3.8 The Induced Connection on a Curve, p.12; Remark 3.22, p.22; 4.1 Metric Connections, p.23"
     checked: original
-    note: "정리 3.1이 닫힌구간의 곡선에서 존재, 유일성, 선형성을 준다. 평행한 기저의 성분을 미분해 공변미분을 얻는 (3)의 식은 출처에서 곡선을 따른 공변미분의 정의이다. 출처는 평행 운반이 내적을 지키는 것을 계량과 맞는 접속의 정의로 삼는다."
+    note: "정리 3.1이 닫힌구간의 곡선에서 존재, 유일성, 선형성을 준다. 평행한 기저의 성분을 미분해 공변미분을 얻는 (3)의 식은 출처에서 곡선을 따른 공변미분의 정의이다. 출처는 평행 운반이 내적을 지키는 것을 계량과 맞는 접속의 정의로 삼는다. Remark 3.22 는 평행 운반이 매개화에 무관하다고 적고, (4)의 (i)이 이에 해당한다."
+  - ref: chua-riemannian-geometry
+    loc: "Definitions and basic properties 소절 (원고 515–527행)"
+    checked: original
+    note: "벡터 다발의 접속에서 공변미분이 0 인 들어올림이 처음 값마다 하나뿐이라는 것을 선형인 일계 미분방정식이라는 것에서 얻고, 그것으로 평행 운반을 정의한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 성립하지 않던 반례의 논법과 두 뜻으로 쓰인 기호를 고치고 크리스토펠 기호와 평행 운반의 식을 기호 계산으로 맞추었다. 지휘자가 진술·증명과 예의 계산을 다시 따라갔다."
 updated: 2027-01-01

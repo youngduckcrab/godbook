@@ -13,15 +13,15 @@ sources:
   - ref: chua-riemannian-geometry
     loc: "Sectional curvature 소소절 (원고 334–402행), Low dimensions 소소절 (원고 441–454행)"
     checked: original
-    note: "출처는 기저를 바꾸는 세 가지 변환에서 값이 같음을 보이고, 보조정리와 따름정리로 (3)의 두 명제를 증명한다. 출처의 R은 부호가 반대이고 K의 식에서 자리의 순서가 달라 K의 값은 이 항목과 같다. 2차원에서 가우스 곡률과 같다는 것은 출처에 확인하면 된다는 말로 있다."
+    note: "출처는 기저를 바꾸는 세 가지 변환에서 값이 같다고 적고, 보조정리와 따름정리로 (3)의 두 명제를 증명한다. 출처의 R은 부호가 반대이고 K의 식에서 자리의 순서가 달라 K의 값은 이 항목과 같다. 2차원에서 가우스 곡률과 같다는 것은 출처에 확인하면 된다는 말로 있다."
   - ref: bishop-riemannian-geometry
-    loc: "6.4 Sectional Curvature, 식 (7)–(9), p.37–38"
+    loc: "6.4 Sectional Curvature, 식 (7)–(9), Remark 6.6, p.37–38; Corollary 6.17, p.43"
     checked: original
-    note: "출처는 준리만 계량까지 다루며 분모가 0인 평면을 뺀다. 여기서는 리만 계량만 다루므로 모든 평면에서 정해진다."
+    note: "출처는 준리만 계량까지 다루며 분모가 0인 평면을 뺀다. 여기서는 리만 계량만 다루므로 모든 평면에서 정해진다. Corollary 6.17 은 단면곡률이 곡률 텐서를 정한다는 말이고 (2)에 해당한다. Remark 6.6 은 곡률의 성분이 모든 틀에서 같으면 단면곡률이 한 상수라는 것을 적는다."
   - ref: martelli-geometric-topology
-    loc: "1.2.10 Constant sectional curvature, Remark 1.2.15, p.21"
+    loc: "1.2.9 Sectional curvature, Definition 1.2.14, p.20–21; 1.2.10 Constant sectional curvature, Remark 1.2.15, p.21"
     checked: original
-    note: "계량을 λ배 하면 단면곡률이 1/λ배가 된다는 (4)의 (ii)와 같은 말이 증명 없이 있다."
+    note: "출처는 평면을 지수 사상으로 옮긴 곡면의 가우스 곡률로 단면곡률을 정의하므로 이 항목의 정의와 출발점이 다르다. 리만 텐서와 단면곡률이 서로를 정한다는 말과, 계량을 λ배 하면 단면곡률이 1/λ배가 된다는 (4)의 (ii)와 같은 말이 증명 없이 있다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01
