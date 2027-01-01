@@ -11,9 +11,9 @@ requires: [minkowski-form, reversed-cauchy-schwarz-inequality, subspaces-of-mink
 proof: full
 sources:
   - ref: firk-relativistic-collisions
-    loc: "3.1절, 식 (23)–(24), p.6–7"
+    loc: "3절, 식 (20)–(22), p.5; 3.1절, 식 (23)–(24), p.6–7"
     checked: original
-    note: "출처는 둘이 둘로 바뀌는 충돌의 일반식 (22)에 질량을 넣어 에너지의 차의 식 (24)를 얻는다. 이 항목의 (1)의 둘째 식과 같다. 이 항목은 나간 입자의 4-운동량을 넘겨 제곱하는 방법으로 계산하고, 나가는 방향마다 충돌이 하나씩 있다는 것과 되튄 입자의 운동량을 덧붙여 증명한다."
+    note: "출처는 둘이 둘로 바뀌는 충돌의 일반식 (20)–(22)에 질량을 넣어 에너지의 차의 식 (24)를 얻는다. 이 항목의 (1)의 둘째 식과 같다. 이 항목은 나간 입자의 4-운동량을 넘겨 제곱하는 방법으로 계산하고, 나가는 방향마다 충돌이 하나씩 있다는 것과 되튄 입자의 운동량을 덧붙여 증명한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

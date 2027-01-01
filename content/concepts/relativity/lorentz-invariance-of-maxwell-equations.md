@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 민코프스키가 쓴 꼴의 방정식이 푸앵카레 변환에서 모양을 지킨다고 적고 증명은 싣지 않는다. 형식으로 쓴 이 항목의 증명은 이 사이트에서 썼다."
   - ref: zakamska-special-relativity
-    loc: "9.3절, 식 (9.19), p.93"
+    loc: "1.2절, p.9–10; Problem 6.7, p.56–57; 9.3절, 식 (9.19), p.93"
     checked: original
-    note: "출처의 (9.19)가 이 항목의 (1)의 행렬 식이다. 출처의 Λ 는 움직이는 쪽의 좌표를 처음 좌표로 바꾸는 행렬이고, 이 항목의 f 의 선형 부분이 그 자리에 온다."
+    note: "출처의 (9.19)가 이 항목의 (1)의 행렬 식이다. 출처의 Λ 는 움직이는 쪽의 좌표를 처음 좌표로 바꾸는 행렬이고, 이 항목의 f 의 선형 부분이 그 자리에 온다. 반례 '갈릴레이 변환으로 당기면 해가 아닐 수 있다'는 빛의 빠르기를 들어 갈릴레이 변환이 전자기 법칙과 맞지 않는다고 하는 1.2절과, 예시 '고르게 퍼진 전하를 움직이는 이가 볼 때'는 전하 밀도의 변환을 구하는 Problem 6.7 과 같은 발상이다."
   - ref: physlib-relativity
     loc: "Physlib/Electromagnetism/Kinematics/FieldStrength.lean:194; Physlib/Electromagnetism/Dynamics/IsExtrema.lean:177"
     checked: original

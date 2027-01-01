@@ -10,9 +10,9 @@ summary: 전기장과 자기장은 따로 있는 두 벡터장이 아니라 시�
 requires: [minkowski-form, causal-vectors, subspaces-of-minkowski-space, pseudo-orthonormal-basis, lorentz-group, lorentz-boost, differential-form, pullback-of-a-form, pullback-of-an-alternating-form, forms-on-r3-and-cross-product, basis-of-alternating-forms, wedge-product-properties, alternating-form, rotation-about-an-axis, cross-product, trace, transpose, open-set-in-metric-space]
 sources:
   - ref: zakamska-special-relativity
-    loc: "9.2절, 식 (9.5), p.90; 식 (9.6)–(9.9), p.91; 식 (9.10)–(9.11), p.92"
+    loc: "9.1절, (b), p.89; 9.2절, 식 (9.5), p.90; 식 (9.6)–(9.9), p.91; 식 (9.10)–(9.11), p.92"
     checked: original
-    note: "출처는 로런츠 힘의 식에서 시작해 4-속도에 곱하는 행렬 (9.10)을 얻는다. 그 행렬이 이 항목의 F̂ 이다. 이 항목은 2-형식에서 시작해 행렬을 얻고, 힘의 법칙은 쓰지 않는다."
+    note: "출처는 로런츠 힘의 식에서 시작해 4-속도에 곱하는 행렬 (9.10)을 얻는다. 그 행렬이 이 항목의 F̂ 이다. 이 항목은 2-형식에서 시작해 행렬을 얻고, 힘의 법칙은 쓰지 않는다. 확인 질문 '어떤 이에게 전기장이 영벡터이면 다른 이에게도 그런가?'는 9.1절의 둘째 사고실험과 같은 발상이다."
   - ref: hehl-maxwell-minkowski
     loc: "1절, 식 (5), p.2"
     checked: original

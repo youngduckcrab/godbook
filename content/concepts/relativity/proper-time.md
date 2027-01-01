@@ -17,6 +17,14 @@ sources:
     loc: "Physlib/Relativity/Special/ProperTime.lean 72행(properTime), 95행(properTime_reparametrization)"
     checked: original
     note: "고유시간의 정의와 매개변수 바꾸기를 형식 증명으로 적은 것이다. 출처의 다시 매기기는 줄어들지 않는 C¹ 함수를 허용한다. 이 항목의 (3)은 다시 매긴 곡선도 시간꼴 세계선이 되도록 도함수가 양수인 것만 쓴다."
+  - ref: jovanovic-affine-geometry-relativity
+    loc: "6절, 두 사건 사이의 고유 시간의 정의, p.13; Remark 5, p.15"
+    checked: original
+    note: "출처는 시공간의 차원이 2 일 때 매끄러운 운동을 따라 흐른 고유시간을 (2)와 같은 적분으로 정하고, 그 값이 관성 기준틀에 따르지 않는다는 것을 증명 없이 적는다. 속력이 빛의 빠르기인 것도 허용한다. 반례 '빛을 따라가는 곡선은 고유시간으로 매길 수 없다'는 한 사건이 다른 사건의 빛원뿔 위에 있으면 둘 사이의 고유시간이 0 이라는 p.13 의 말과 같은 대상이다."
+  - ref: zakamska-special-relativity
+    loc: "4.3절, 식 (4.3)–(4.4), p.40; 세계선을 따라 하는 적분, p.41; Problem 4.4, p.42"
+    checked: original
+    note: "출처는 일정한 속도로 움직이는 입자의 고유시간이 관성 기준틀에 따르지 않는다는 것을 간격으로 보이고, p.41 에서 세계선을 따라 적분한다. 예시 '원을 도는 점'은 빠르기가 일정한 채 방향만 바뀌는 운동의 고유시간을 구하는 Problem 4.4 와 같은 발상이고 수는 다르다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

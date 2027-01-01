@@ -11,9 +11,9 @@ summary: 일정한 속도로 움직이는 이가 재는 전기장과 자기장�
 requires: [electromagnetic-field, maxwell-equations, lorentz-invariance-of-maxwell-equations, lorentz-group, lorentz-boost, boost-rotation-decomposition, rotation-group, cross-product, standard-inner-product, pullback-of-a-form, pullback-of-an-alternating-form, open-set-in-metric-space]
 sources:
   - ref: zakamska-special-relativity
-    loc: "9.3절, 식 (9.19), p.93; 식 (9.20)–(9.24), p.94; Problem 9.1, p.95"
+    loc: "9.1절, p.89; 9.3절, 식 (9.19), p.93; 식 (9.20)–(9.24), p.94; Problem 9.1 과 Problem 9.2, p.95"
     checked: original
-    note: "이 항목의 (2)가 출처의 (9.23)–(9.24)와 부호까지 같은 식이다. 출처는 첫째 축 방향의 부스트만 행렬의 곱으로 계산한다. 임의의 방향의 식 (1)은 이 항목에서 계산했다. Problem 9.1 은 한 축 방향의 자기장만 있는 장을 다른 축 방향으로 움직이며 보는 문제이고, 이 항목의 확인 질문 하나가 같은 종류의 계산이다."
+    note: "이 항목의 (2)가 출처의 (9.23)–(9.24)와 부호까지 같은 식이다. 출처는 첫째 축 방향의 부스트만 행렬의 곱으로 계산한다. 임의의 방향의 식 (1)은 이 항목에서 계산했다. Problem 9.1 은 한 축 방향의 자기장만 있는 장을 다른 축 방향으로 움직이며 보는 문제이고, 이 항목의 확인 질문 하나가 같은 종류의 계산이다. 9.1절은 한쪽 장만 있던 곳에 다른 쪽 장이 나타난다는 것을 사고실험으로 설명하고, Problem 9.2 는 (4)의 첫 식을 느린 속도에서 어림한다."
   - ref: physlib-relativity
     loc: "Physlib/Electromagnetism/Kinematics/Boosts.lean:71, 106, 142, 170"
     checked: original

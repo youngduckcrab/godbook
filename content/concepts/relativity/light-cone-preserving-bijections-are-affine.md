@@ -14,6 +14,10 @@ sources:
     loc: "2.4절, Theorem 4 와 그 앞뒤의 설명, p.11–12"
     checked: original
     note: "Theorem 4 는 세 관계 가운데 어느 것이든 두 방향으로 지키는 전단사가 로런츠 변환과 확대의 합성이라는 것이고, 이 정리는 셋째 관계(간격이 0)를 지키는 전단사가 아핀이라는 데까지를 떼어 적은 것이다. 출처는 Theorem 4 를 증명하지 않고 Alexandrov 와 Borchers, Hegerfeld 의 문헌을 가리킨다. 이 항목의 증명은 이 사이트가 쓴 것이며 그 문헌들의 증명과 견주어 보지 않았다. 출처는 이중원뿔만 지킨다고 할 때에는 'no such obvious continuity input' 이라고 적는다. 이 항목의 증명도 연속을 쓰지 않는다."
+  - ref: giulini-algebraic-geometric-structures-sr
+    loc: "5.2절, Theorem 5 와 그 앞의 설명, p.31"
+    checked: original
+    note: "같은 저자의 다른 글에 실린 같은 정리이고 번호가 다르다. 여기에서도 증명은 Alexandrov 와 Borchers, Hegerfeld 의 문헌에 맡긴다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

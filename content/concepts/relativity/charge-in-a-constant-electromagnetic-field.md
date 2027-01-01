@@ -11,13 +11,17 @@ summary: 장이 시각과 위치에 따라 변하지 않으면 전하의 4-속�
 requires: [electromagnetic-field, lorentz-force-equation, inertial-observer, matrix-exponential, electromagnetic-field-invariants, hermitian-matrices-and-minkowski-space, sl2c-to-lorentz-group, orthochronous-lorentz-group, special-linear-group, complex-exponential-function, uniformly-accelerated-motion, four-acceleration, lorentz-boost, proper-time, rotation-about-an-axis, causal-vectors, complex-matrix-exponential-laws, constant-coefficient-linear-system, lie-algebra-of-the-lorentz-group, lie-algebra-examples, cross-product, transformation-of-electric-and-magnetic-fields, reversed-cauchy-schwarz-inequality]
 sources:
   - ref: chin-constant-electromagnetic-field
-    loc: "2절, 식 (2.1)–(2.2), (2.9)–(2.13), p.2; 3절, 식 (3.1)–(3.9), p.3–4; 4절, 식 (4.1)–(4.8), p.4, 식 (4.13), p.5"
+    loc: "2절, 식 (2.1)–(2.2), (2.9)–(2.13), p.2; 3절, 식 (3.1)–(3.9), p.3–4; 4절, 식 (4.1)–(4.8), p.4, 식 (4.9)–(4.14), p.4–5"
     checked: original
-    note: "출처는 (2.9)–(2.13)에서 한쪽 장만 있는 경우를, 3절에서 두 장이 나란한 경우를, 4절에서 일반의 경우를 푼다. 출처의 길은 벡터에 작용하는 연산자의 지수를 더해 가는 것이고, 이 항목은 행렬의 지수와 2×2 복소 행렬을 쓴다. 출처는 전하가 음수인 입자의 식이라 부호가 반대이고, 복소수로 묶은 장도 E + iB 이다. 이 항목의 (2)는 출처의 (4.13)을 성분으로 풀지 않고 행렬의 꼴로 적은 것이다."
+    note: "출처는 (2.9)–(2.13)에서 한쪽 장만 있는 경우를, 3절에서 두 장이 나란한 경우를, 4절에서 일반의 경우를 푼다. 출처의 길은 4-속도에 작용하는 미분연산자의 지수를 서로 교환하는 두 복소 연산자의 지수의 곱으로 나누는 것이고, 이 항목은 행렬의 지수와 2×2 복소 행렬을 쓴다. 출처는 전하가 음수인 입자의 식이라 부호가 반대이고, 복소수로 묶은 장도 E + iB 이다. 이 항목의 (2)는 출처의 (4.13)–(4.14)를 성분으로 풀지 않고 행렬의 꼴로 적은 것이다."
   - ref: zakamska-special-relativity
     loc: "8.2절, Problem 8.3, p.83–85; Problem 8.4와 식 (8.19)–(8.20), p.85"
     checked: original
     note: "Problem 8.4 가 이 항목의 (4)에서 속도가 자기장과 직교하는 경우의 각진동수와 반지름이다. Problem 8.3 은 전기장에 수직으로 들어온 입자를 다루며, '전기장에 수직으로 들어가면 등가속도 운동이 아니다'가 같은 상황이다. 출처는 에너지와 운동량의 식으로 나중의 속도를 구하고, 이 항목은 고유가속도를 본다."
+  - ref: jacobson-aristotelian-electrodynamics
+    loc: "I절, p.1"
+    checked: original
+    note: "출처는 두 장이 직교하고 자기장이 더 크면 전기장이 사라지는 기준틀이 있고 거기에서 전하가 계속 가속되지 않는다고 증명 없이 적는다. (5)의 (i)에 해당한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

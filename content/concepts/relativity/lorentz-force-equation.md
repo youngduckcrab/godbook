@@ -11,17 +11,17 @@ summary: 전하가 전자기장에서 받는 힘의 법칙을 4-속도의 미분
 requires: [open-set-in-metric-space, electromagnetic-field, inertial-observer, proper-time, lorentz-boost, minkowski-form, interval, standard-inner-product, four-momentum, orthochronous-lorentz-group, four-acceleration, electromagnetic-field-invariants, curves-and-mean-value-inequality, intermediate-value-theorem, cross-product, rules-for-k-times-continuously-differentiable-maps, system-of-first-order-equations, continuously-differentiable-maps-are-locally-lipschitz, maximal-solution, global-existence-under-linear-growth, lorentz-invariance-of-maxwell-equations, transformation-of-electric-and-magnetic-fields]
 sources:
   - ref: zakamska-special-relativity
-    loc: "8.2절, 식 (8.11)–(8.12), p.82; 9.1절, 식 (9.1)–(9.2), p.89; 9.2절, 식 (9.5), p.90; 식 (9.10)–(9.11), p.92"
+    loc: "8.1절, 식 (8.2)–(8.5), p.80–81; 8.2절, 식 (8.6)–(8.7), p.81; 식 (8.11)–(8.12), p.82; Problem 8.2, p.83; 9.1절, 식 (9.1)–(9.2), p.89; 9.2절, 식 (9.5), p.90; 식 (9.10)–(9.11), p.92"
     checked: original
-    note: "출처의 (8.11)–(8.12)가 이 항목의 (2)의 두 식이고 (9.11)이 이 항목의 정의의 식이다. 출처는 힘의 법칙을 실험의 결과로 받아들인다. 이 항목도 정의로 둔다. 출처는 단위 두 벌(cgs, MKS)을 함께 적으며, 이 항목은 c = 1 로 쓴다."
+    note: "출처의 (8.11)–(8.12)가 이 항목의 (2)의 두 식이고 (9.11)이 이 항목의 정의의 식이다. 출처는 힘의 법칙을 실험의 결과로 받아들인다. 이 항목도 정의로 둔다. 출처는 단위 두 벌(cgs, MKS)을 함께 적으며, 이 항목은 c = 1 로 쓴다. 반례 '가속도는 힘과 나란하지 않을 수 있다'는 (8.4)와 그 뒤의 설명(p.81)과 같은 대상이고, (8.4)에 로런츠 힘을 넣으면 (2)의 (다)이다. 예시 '시간에 따라 변하지 않는 퍼텐셜과 에너지'는 퍼텐셜의 차로 나중의 에너지를 구하는 Problem 8.2 와 같은 발상이다. 확인 질문 '자기장만 있는 곳에서 입자의 빠르기는 어떻게 변하는가?'의 답은 자기장의 힘이 일을 하지 않는다는 p.82 의 말과 같다."
   - ref: chin-constant-electromagnetic-field
     loc: "1절, 식 (1.1), p.1"
     checked: original
     note: "출처의 (1.1)이 이 항목의 방정식이다. 전하가 음수인 입자에 대해 적혀 있다."
   - ref: physlib-relativity
-    loc: "PhyslibAlpha/Relativity/Special/ChargedParticle/EquationOfMotion.lean:99, 115, 123, 150"
+    loc: "PhyslibAlpha/Relativity/Special/ChargedParticle/EquationOfMotion.lean:99, 115, 123, 150, 156"
     checked: original
-    note: "출처는 위치와 운동량의 함수로 운동을 정의하고(IsRelativisticTrajectory), 속력이 빛의 빠르기보다 작은 것(99행)과 운동에너지의 변화율(115행, 123행), 로런츠 인자의 보존(150행)을 보인다. 이 항목은 고유시간으로 매긴 세계선으로 정의하고 (2)에서 시각으로 쓴 꼴과 맞춘다."
+    note: "출처는 위치와 운동량의 함수로 운동을 정의하고(IsRelativisticTrajectory), 속력이 빛의 빠르기보다 작은 것(99행)과 운동에너지의 변화율(115행, 123행), 자기장만 있을 때 로런츠 인자와 속력의 보존(150행, 156행)을 보인다. 이 항목은 고유시간으로 매긴 세계선으로 정의하고 (2)에서 시각으로 쓴 꼴과 맞춘다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

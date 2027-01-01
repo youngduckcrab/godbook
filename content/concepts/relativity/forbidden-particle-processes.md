@@ -11,9 +11,9 @@ requires: [minkowski-form, reversed-cauchy-schwarz-inequality, subspaces-of-mink
 proof: full
 sources:
   - ref: zakamska-special-relativity
-    loc: "Problem 7.1, p.68–69; Problem 7.2, 식 (7.5), p.70"
+    loc: "Problem 7.1, p.68–69; Problem 7.2, 식 (7.5), p.70; Problem 7.3 (c), p.71–72"
     checked: original
-    note: "출처는 두 과정을 문제로 두고 여러 방법으로 푼다. 이 항목의 (1)의 뒤 문장은 Problem 7.1 의 첫째 방법, (3)에서 질량이 같은 경우는 Problem 7.2 의 첫째 방법과 같은 계산이다. 출처는 광자의 에너지와 운동량을 성분으로 적어 곱이 0이 아님을 보이고, 이 항목은 역 코시–슈바르츠 부등식을 쓴다."
+    note: "출처는 두 과정을 문제로 두고 여러 방법으로 푼다. 이 항목의 (1)의 뒤 문장은 Problem 7.1 의 첫째 방법, (3)에서 질량이 같은 경우는 Problem 7.2 의 첫째 방법과 같은 계산이다. 출처는 광자의 에너지와 운동량을 성분으로 적어 곱이 0이 아님을 보이고, 이 항목은 역 코시–슈바르츠 부등식을 쓴다. Problem 7.3 (c)는 두 광자가 전자와 양전자로 바뀌는 데 필요한 에너지를 구한다. 반례 '광자가 둘이면 질량이 있는 입자를 낳을 수 있다'와 같은 대상이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

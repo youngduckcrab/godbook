@@ -17,6 +17,10 @@ sources:
     loc: "Physlib/Relativity/Causality/Basic.lean:107, 119; Physlib/Relativity/Causality/CausallyFollows.lean:151; PhyslibAlpha/Relativity/Causality/LightCone.lean:81, 94; PhyslibAlpha/Relativity/Poincare/Causality.lean:119, 127"
     checked: original
     note: "출처의 causallyFollows 는 같은 점을 넣은 인과 순서이다. CausallyFollows.lean:151 은 (2)의 추이성에 쓰는, 미래끼리의 합에 관한 보조정리이고, LightCone.lean:81 은 (1)의 첫째 판정, 94 는 반사성과 추이성이다. Causality.lean:119 와 127 은 (4)에서 시간 방향을 지키는 변환이 순서를 지키고 그렇지 않은 것이 뒤집는다는 부분이다. 출처의 부호수는 (+,−,…,−)이다."
+  - ref: giulini-algebraic-geometric-structures-sr
+    loc: "5.2절 Causality relations and the Lorentz group, 세 관계의 정의와 식 (98), p.30"
+    checked: original
+    note: "같은 저자의 다른 글에 실린 같은 정의와 설명이다. 셋째 관계가 추이적이지 않다는 것과 확대 변환이 세 관계를 지킨다는 것도 같다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

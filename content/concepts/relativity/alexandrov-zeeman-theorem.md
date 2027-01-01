@@ -13,11 +13,11 @@ sources:
   - ref: giulini-rich-structure-minkowski
     loc: "2.4절, Theorem 3, p.10 과 그 증명 자리의 설명, p.11; Theorem 4 와 그 뒤의 설명, p.11–12; 2.5절, Lemma 8 의 적용, p.15"
     checked: original
-    note: "(2)는 Theorem 3 에서 관계가 ≥ 이거나 > 인 경우이고, (1)은 Theorem 4 에서 관계가 (p−q)²=0 인 경우이다. 출처의 n 은 시간까지 센 차원이므로 출처의 n≥3 이 이 항목의 n≥2 이다. 출처는 두 정리를 증명하지 않고 문헌을 가리킨다. 이 항목의 증명은 이 사이트가 쓴 것이고, 마지막 단계인 비례 상수와 제곱근은 p.15 의 적용과 같다. Theorem 3 은 미래 빛꼴의 관계 하나를, Theorem 4 는 시간의 방향을 보지 않는 관계 둘((p−q)²≥0 과 (p−q)²>0)을 더 다루며 이 항목은 이것들을 싣지 않는다. '빛으로 이어짐만으로 얼마나 정해지는가'는 출처가 Theorem 4 뒤에 적은 물음을 따른다."
+    note: "(2)는 Theorem 3 에서 관계가 ≥ 이거나 > 인 경우이고, (1)은 Theorem 4 에서 관계가 (p−q)²=0 인 경우이다. 출처의 n 은 시간까지 센 차원이므로 출처의 n≥3 이 이 항목의 n≥2 이다. 출처는 두 정리를 증명하지 않고 문헌을 가리킨다. 이 항목의 증명은 이 사이트가 쓴 것이고, 마지막 단계인 비례 상수와 제곱근은 p.15 의 적용과 같다. Theorem 3 은 미래 빛꼴의 관계 하나를, Theorem 4 는 시간의 방향을 보지 않는 관계 둘((p−q)²≥0 과 (p−q)²>0)을 더 다루며 이 항목은 이것들을 싣지 않는다. '역사와 맥락'에 적은 물음은 출처가 Theorem 4 뒤에(p.12) 적은 것이다."
   - ref: giulini-algebraic-geometric-structures-sr
     loc: "5.2절 Causality relations and the Lorentz group, Theorem 4, p.30; Theorem 5, p.31"
     checked: original
-    note: "같은 저자의 다른 글에 실린 같은 두 정리이다. 번호가 다르다. 여기에도 증명은 없고 Alexandrov 와 Zeeman 이 서로 독립으로 증명했다고 적는다."
+    note: "같은 저자의 다른 글에 실린 같은 두 정리이다. 번호가 다르다. 여기에도 증명은 없다. Theorem 4 는 Alexandrov 와 Zeeman 이 서로 독립으로, Theorem 5 는 Alexandrov 와 뒤에 다른 방법으로 Borchers, Hegerfeld 가 보였다고 적는다. 반례 '공간이 1차원이면 거짓이다'는 p.30 에서 시공간의 차원이 2 일 때 드는 사상과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

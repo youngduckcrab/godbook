@@ -18,6 +18,10 @@ sources:
     loc: "Physlib/Relativity/Causality/Basic.lean:123; PhyslibAlpha/Relativity/Causality/LightCone.lean:136, 198, 232"
     checked: original
     note: "출처의 causalDiamond 가 이 항목의 닫힌 겹원뿔이다. LightCone.lean:136 은 원점의 인과적 미래가 닫힌집합이라는 것, 198 은 성분의 어림, 232 는 콤팩트 집합 둘 사이의 다이아몬드가 콤팩트라는 것이다. (1)의 첫째 부분은 두 집합이 저마다 한 점일 때이고, 닫혀 있고 유계라는 것을 보이는 길도 같다."
+  - ref: giulini-algebraic-geometric-structures-sr
+    loc: "5.2절, 식 (99)와 그 앞뒤의 설명, p.30–31"
+    checked: original
+    note: "같은 저자의 다른 글에 실린 같은 내용이다. 열린 다이아몬드가 보통 위상을 만든다는 것과 원뿔을 지키는 전단사가 위상동형사상이라는 것을 적는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

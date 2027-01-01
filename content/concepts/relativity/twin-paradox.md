@@ -11,17 +11,25 @@ requires: [minkowski-form, causal-vectors, reversed-cauchy-schwarz-inequality, s
 proof: full
 sources:
   - ref: jovanovic-affine-geometry-relativity
-    loc: "6절, Proposition 16, p.13"
+    loc: "6절, Proposition 16, p.13; Remark 5, p.15"
     checked: original
-    note: "출처의 명제는 공간이 1차원이고 세계선이 두 선분으로 꺾인 경우이며, 세 점이 한 직선에 있지 않을 때의 부등식이다. 이 항목의 (2)는 차원이 n 이고 세계선이 굽은 경우까지 넓힌 것이다."
+    note: "출처의 명제는 공간이 1차원이고 세계선이 두 선분으로 꺾인 경우이며, 세 점이 한 직선에 있지 않을 때의 부등식이다. 굽은 세계선의 경우는 Remark 5 에 증명 없이 적혀 있다. 이 항목의 (2)는 공간의 차원이 n 일 때를 등호의 조건까지 증명한다."
   - ref: physlib-relativity
-    loc: "Physlib/Relativity/Special/ProperTime.lean 195행(properTime_le_properTimeBetween), 314행(properTime_eq_properTimeBetween_iff)"
+    loc: "Physlib/Relativity/Special/ProperTime.lean 195행(properTime_le_properTimeBetween), 314행(properTime_eq_properTimeBetween_iff); Physlib/Relativity/Special/TwinParadox/Basic.lean 88행(ageGap_eq_zero_iff), 129행(ageGap_nonneg), 195행(example1_ageGap)"
     checked: original
-    note: "출처의 정리는 접벡터가 빛꼴이나 영벡터인 것도 허용하는 C¹ 곡선에 대한 것이고, 끝점의 차가 미래 시간꼴이라고 가정한다. 이 항목은 접벡터가 늘 시간꼴인 대신 꺾인 점을 허용하고, 끝점의 차가 미래 시간꼴이라는 것은 (1)에서 증명한다. 곧은 쪽의 4-속도와의 짝을 적분해 비교하는 증명의 길은 같다."
+    note: "출처의 정리는 접벡터가 빛꼴이나 영벡터인 것도 허용하는 C¹ 곡선에 대한 것이고, 끝점의 차가 미래 시간꼴이라고 가정한다. 이 항목은 접벡터가 늘 시간꼴인 대신 꺾인 점을 허용하고, 끝점의 차가 미래 시간꼴이라는 것은 (1)에서 증명한다. 곧은 쪽의 4-속도와의 짝을 적분해 비교하는 증명의 길은 같다. TwinParadox/Basic.lean 은 곧은 두 구간으로 다녀오는 경우를 따로 다루며, 195행의 예는 (4)에서 T = 15, v = 4/5 로 둔 것과 같은 수이다."
   - ref: minguzzi-differential-aging
-    loc: "I.A절, p.1–2"
+    loc: "I절, 코시–슈바르츠 부등식을 쓰는 문단, p.1; I.A절, p.1–2"
     checked: original
-    note: "두 구간에서 속력이 같은 왕복의 비 √(1 − v²)이 이 항목의 (4)이다. 출처는 그것을 가속도에 대한 식에서 얻고, 이 항목은 두 벡터의 합으로 얻는다."
+    note: "두 구간에서 속력이 같은 왕복의 비 √(1 − v²)이 이 항목의 (4)이다. 출처는 그것을 가속도에 대한 식에서 얻고, 이 항목은 두 벡터의 합으로 얻는다. p.1 에서는 공간이 1차원일 때 돌아온 쪽의 시간이 더 짧다는 것과 등호의 조건을 코시–슈바르츠 부등식으로 얻는데, 이것이 (2)의 한 경우이다."
+  - ref: zakamska-special-relativity
+    loc: "4.3절, 쌍둥이 역설의 문단, p.40–41; Problem 4.4, p.42"
+    checked: original
+    note: "출처는 머문 사람이 멈추어 있는 기준틀에서 두 적분을 견주어 다녀온 사람이 덜 늙는다는 것을 설명한다. (3)의 부등식과 같은 비교이다. 예시 '둥글게 돌아 제자리로'는 일정한 빠르기로 돌아다니다 오는 Problem 4.4 와 같은 발상이고 수는 다르다."
+  - ref: giulini-rich-structure-minkowski
+    loc: "2.2절, 식 (9)와 그 뒤의 문장, p.8"
+    checked: original
+    note: "출처는 시간의 방향이 같은 시간꼴 벡터의 거꾸로 된 삼각부등식과 등호의 조건을 적고, 이것이 쌍둥이 역설 뒤에 있는 기하라고 말한다. (2)에서 세계선이 한 번 꺾인 경우이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01
