@@ -10,9 +10,9 @@ summary: 성분이 모두 0 이상인 정사각행렬에서, 자리마다 그 �
 requires: [matrix, matrix-vector-product, transpose, power-of-linear-map, stochastic-matrix, componentwise-order-on-rn, matrix-power-as-path-sum, ergodic-and-regular-chains, order-properties-of-reals, linearity-and-order-of-finite-sums, mathematical-induction, standard-inner-product, well-ordering-principle, pigeonhole-principle, matrix-product-over-a-ring, accessible-states]
 sources:
   - ref: li-schneider-perron-frobenius
-    loc: "2절 Perron-Frobenius Theory and the Fundamental Theorem of Population Demography 의 첫 부분, p.3 (기약의 정의); Corollary 2.2 뒤의 문단, p.4 (원시의 정의와 거듭제곱으로 쓴 동치 조건); 5절의 마지막 예, p.11"
+    loc: "2절 Perron-Frobenius Theory and the Fundamental Theorem of Population Demography 의 첫 부분, p.3 (기약의 정의); Corollary 2.2 뒤의 문단, p.4 (원시의 정의와 거듭제곱으로 쓴 동치 조건); 5절의 2 × 2 행렬과 마지막 예, p.11"
     checked: original
-    note: "출처의 기약의 정의(p.3)는 'it is not the 1 × 1 zero matrix and it is not permutationally similar to a matrix of the form' 뒤에 왼쪽 아래 블록이 0 인 블록 위삼각 꼴을 적은 것이다. 이 항목은 거듭제곱의 성분으로 정의하고, 출처의 조건과 이어 주는 것이 (7)이다((7)의 집합 S 의 번호를 뒤로, 나머지 번호를 앞으로 모으면 출처의 꼴이 된다). 1 × 1 영행렬을 기약으로 치지 않는 것은 출처와 같다. 출처의 원시의 정의(p.4)는 'there is only one eigenvalue of P that attains the modulus ρ(P)' 이고, 바로 뒤에서 P^k 이 양인 k 가 있다는 것과 동치라고 다른 책을 인용해 적는다. 이 항목은 뒤의 조건을 정의로 삼았다. 0 이 아닌 성분의 자리에만 달려 있다는 (4)의 (iii)도 같은 문단에 있다. 5절의 마지막 예(p.11)는 기약이지만 원시가 아닌 5 × 5 행렬이다."
+    note: "출처의 기약의 정의(p.3)는 'it is not the 1 × 1 zero matrix and it is not permutationally similar to a matrix of the form' 뒤에 왼쪽 아래 블록이 0 인 블록 위삼각 꼴을 적은 것이다. 이 항목은 거듭제곱의 성분으로 정의하고, 출처의 조건과 이어 주는 것이 (7)이다((7)의 집합 S 의 번호를 뒤로, 나머지 번호를 앞으로 모으면 출처의 꼴이 된다). 1 × 1 영행렬을 기약으로 치지 않는 것은 출처와 같다. 출처의 원시의 정의(p.4)는 'there is only one eigenvalue of P that attains the modulus ρ(P)' 이고, 바로 뒤에서 P^k 이 양인 k 가 있다는 것과 동치라고 다른 책을 인용해 적는다. 이 항목은 뒤의 조건을 정의로 삼았다. 0 이 아닌 성분의 자리에만 달려 있다는 (4)의 (iii)도 같은 문단에 있다. 5절의 마지막 예(p.11)는 기약이지만 원시가 아닌 5 × 5 행렬이다. 같은 쪽의 기약이 아닌 2 × 2 행렬은 반례 '돌아오는 길이 없는 위삼각행렬' 의 B 의 전치행렬이다."
   - ref: baez-biamonte-stochastic-mechanics
     loc: "16.5절 From matrices to graphs, pp.160–161 (그래프 G_T, Definition 31, Definition 32); 16.6절의 2 × 2 행렬, p.161; 16.9절 Problem 25, p.165 와 그 답, pp.167–168"
     checked: original

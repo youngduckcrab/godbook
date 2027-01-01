@@ -11,9 +11,9 @@ requires: [leslie-matrix, irreducible-nonnegative-matrix, perron-frobenius-theor
 proof: full
 sources:
   - ref: li-schneider-perron-frobenius
-    loc: "2절의 Theorem 2.4, p.4; 그 뒤의 stable, stationary, growth rate 의 정의와 두 문단, p.5; 5절의 레슬리 모형, p.10"
+    loc: "2절의 Theorem 2.4, p.4; 그 뒤의 stable, stationary, growth rate 의 정의와 두 문단, p.5; 5절의 주기적인 극한을 말한 문단과 레슬리 모형, p.10"
     checked: original
-    note: "출처는 나이에 한정하지 않은 모형 x_k = P x_{k−1} 에서 말한다. P x = r x 인 양수 r 이 있는 벡터를 stable, P x = x 인 것을 stationary 라 하고, 이 말이 수학의 다른 곳의 안정과 맞지 않는다고 덧붙인다. 이 항목의 안정 나이 분포는 성분의 합이 1 인 stable 벡터이다. (4)는 Theorem 2.4 를 레슬리 행렬에 쓴 것이고, 원시라는 가정을 뺄 수 없다는 것은 출처도 p.5 에 적는다. 이 항목의 (5)는 그것을 나이 비율에 대하여 증명한 것이다."
+    note: "출처는 나이에 한정하지 않은 모형 x_k = P x_{k−1} 에서 말한다. P x = r x 인 양수 r 이 있는 벡터를 stable, P x = x 인 것을 stationary 라 하고, 이 말이 수학의 다른 곳의 안정과 맞지 않는다고 덧붙인다. 이 항목의 안정 나이 분포는 성분의 합이 1 인 stable 벡터이다. (4)는 Theorem 2.4 를 레슬리 행렬에 쓴 것이고, 원시라는 가정을 뺄 수 없다는 것은 출처도 p.5 에 적는다. 이 항목의 (5)는 그것을 나이 비율에 대하여 증명한 것이다. 반례 '세 걸음마다 되풀이되는 나이 비율' 은 출처가 5절(p.10)에서 기약 행렬의 모형에는 주기적인 뜻으로 안정한 개체군이 있다고 한 것에 해당하는 예이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 순재생산수의 등호 조건을 진술에 올리고 원시성 판정을 위수로 증명했다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

@@ -11,9 +11,9 @@ requires: [matrix, irreducible-nonnegative-matrix, perron-frobenius-theorem, spe
 proof: full
 sources:
   - ref: li-schneider-perron-frobenius
-    loc: "5절의 레슬리 모형을 다룬 문단과 식 (14), p.10; 2절의 Theorem 2.1, Theorem 2.3, pp.3–4"
+    loc: "5절의 레슬리 모형을 다룬 문단과 식 (14), p.10; 2절의 Theorem 2.1, Theorem 2.3, pp.3–4; Theorem 3.3, p.6; Theorem 4.4, p.8"
     checked: original
-    note: "출처는 T 를 대각선 바로 아래만 양수인 행렬(t_1, …, t_{n−1}), F 를 첫째 행에만 0 이 아닌 성분(f_1, …, f_n)이 있는 행렬로 두고 P = T + F 를 레슬리 행렬이라 한다. f_i 와 t_i 가 이 항목의 b_i 와 s_i 이고, 식 (14)의 q(s) 가 φ 이다. 출처는 f_n 이 0 이어서 기약이 아닌 경우도 함께 다루고, 이 항목은 b_n > 0 으로 둔다. 0 이 아닌 고윳값이 q(λ) = 1 을 만족한다는 것은 다른 책을 인용해 적고, q(r) = 1 은 더 일반적인 Theorem 4.4 에서 얻는다. 이 항목은 고유벡터를 차례로 푸는 계산으로 (2)를 증명한다. (4)는 출처의 Theorem 3.3 을 레슬리 행렬에 쓴 것에 해당한다."
+    note: "출처는 T 를 대각선 바로 아래만 양수인 행렬(t_1, …, t_{n−1}), F 를 첫째 행에만 0 이 아닌 성분(f_1, …, f_n)이 있는 행렬로 두고 P = T + F 를 레슬리 행렬이라 한다. f_i 와 t_i 가 이 항목의 b_i 와 s_i 이고, 식 (14)의 q(s) 가 φ 이다. 출처는 P 가 기약이 아닌 경우도 함께 말하고, 이 항목은 b_n > 0 으로 두어 기약인 경우만 다룬다. 0 이 아닌 고윳값이 q(λ) = 1 을 만족한다는 것은 다른 책을 인용해 적고, q(r) = 1 은 더 일반적인 Theorem 4.4 에서 얻는다. 이 항목은 고유벡터를 차례로 푸는 계산으로 (2)를 증명한다. (4)는 출처의 Theorem 3.3 을 레슬리 행렬에 쓴 것에 해당한다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 순재생산수의 등호 조건을 진술에 올리고 원시성 판정을 위수로 증명했다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

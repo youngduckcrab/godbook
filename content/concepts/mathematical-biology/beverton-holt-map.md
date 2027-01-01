@@ -10,9 +10,9 @@ summary: 분수식 사상 Rx/(1 + x/M) 의 모든 반복을 식으로 구한다.
 requires: [real-number-arithmetic, order-properties-of-reals, power-of-a-real-number, mathematical-induction, sequence, limit-of-sequence, iterates-of-a-map, exponential-function, logistic-growth-equation, continuity-of-sum-and-product, monotone-interval-maps, geometric-sequence-limit, squeeze-lemma, limit-of-sum-and-product, laws-of-exponential-function, real-power, maps-that-approach-a-fixed-point, attracting-and-repelling-fixed-points]
 sources:
   - ref: luis-rodrigues-discrete-population
-    loc: "4.2절 Generalized Beverton-Holt model, (4.2) (pp.11–12)"
+    loc: "4.2절 Generalized Beverton-Holt model, (4.2) (pp.11–13)"
     checked: original
-    note: "출처의 사상은 μx/(1 + (μ − 1)xᶜ) (μ > 1, 0 < c ≤ 2)이고, c = 1 인 것을 고전적인 베버턴–홀트 모형이라 부른다. 이 항목의 사상에서 R > 1 이고 (R − 1)M = 1 이면 출처의 c = 1, μ = R 인 경우이다. 출처는 h(x) = 1/x 이 이 사상을 포락한다는 것으로 고정점 1 이 양수인 모든 점을 끌어들인다고 적는다. 예시 '지수가 든 더 넓은 족'이 그 부등식을 계산하고 고정점에 다가가는 사상의 (4)를 쓴 것이다."
+    note: "출처의 사상은 μx/(1 + (μ − 1)xᶜ) (μ > 1, 0 < c ≤ 2)이고, c = 1 인 것을 고전적인 베버턴–홀트 모형이라 부른다. 이 항목의 사상에서 R > 1 이고 (R − 1)M = 1 이면 출처의 c = 1, μ = R 인 경우이다. 출처는 h(x) = 1/x 이 이 사상을 포락한다는 것으로 고정점 1 이 양수인 모든 점을 끌어들인다고 적는다. 예시 '지수가 든 더 넓은 족'이 그 부등식을 계산하고 고정점에 다가가는 사상의 (4)를 쓴 것이다. 출처는 c > 2 일 때의 국소 안정 조건 μ(c − 2) ≤ c 도 적는다(p.12). 반례 '지수가 2 보다 크면 수렴하지 않을 수 있다' 의 μ = 3, c = 4 는 이 조건을 만족하지 않는 경우이다."
   - ref: teschl-ode-dynamical-systems
     loc: "1.6절 Qualitative analysis of first-order periodic equations, (1.83) (p.30), (1.84) 와 그 증명 (p.31)"
     checked: original

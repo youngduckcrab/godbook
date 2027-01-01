@@ -11,9 +11,9 @@ summary: "인구를 아직 걸리지 않은 사람, 감염된 사람, 회복한 
 requires: [set, subset, real-number-arithmetic, real-order-axioms, order-properties-of-reals, interval, derivative, limit-at-infinity, upper-bound-and-supremum, continuity-of-maps-into-rn, compact-space, partial-derivative, equilibrium-and-stability, invariant-set-of-an-autonomous-system, derivative-along-solutions, derivative-and-monotonicity, exponential-function, natural-logarithm, rules-for-k-times-continuously-differentiable-maps, continuously-differentiable-maps-are-locally-lipschitz, population-equation-in-product-form, heine-borel-in-rn, limits-of-monotone-functions, omega-limit-set, first-order-linear-equation, intermediate-value-theorem, laws-of-logarithm]
 sources:
   - ref: britton-pardoux-stochastic-epidemics
-    loc: "1부 2.1절 식 (2.1.1) (p.22), 감염자의 증감과 문턱 (pp.22–23), 최종 규모 식의 유도 (p.24)"
+    loc: "1부 2.1절 식 (2.1.1) (p.22), 감염자의 증감과 문턱 (pp.22–23), 최종 규모 식의 유도 (p.24), 처음부터 면역인 비율이 있을 때의 문턱 (p.25)"
     checked: original
-    note: "출처의 λ 가 이 항목의 β 이고 R0 = λ/γ 가 𝓡 이다. 출처는 처음 값을 i(0) = ε, s(0) = 1 − ε, r(0) = 0 으로 두고, 이 항목은 합이 1 이고 성분이 0 이상인 모든 처음 값에서 말한다. 출처는 s 가 줄고 r 이 느는 것과 i 의 증감이 바뀌는 문턱을 식의 부호로 설명하고, s 의 식을 적분해 최종 규모의 식에 이른다. 이 항목의 (3)은 같은 적분을 쓰되, 극한이 있는 것을 단조와 유계에서, 그 극한에서 감염자가 0 인 것을 극한이 평형점이라는 데서 얻는다."
+    note: "출처의 λ 가 이 항목의 β 이고 R0 = λ/γ 가 𝓡 이다. 출처는 처음 값을 i(0) = ε, s(0) = 1 − ε, r(0) = 0 으로 두고, 이 항목은 합이 1 이고 성분이 0 이상인 모든 처음 값에서 말한다. 출처는 s 가 줄고 r 이 느는 것과 i 의 증감이 바뀌는 문턱을 식의 부호로 설명하고, s 의 식을 적분해 최종 규모의 식에 이른다. 이 항목의 (3)은 같은 적분을 쓰되, 극한이 있는 것을 단조와 유계에서, 그 극한에서 감염자가 0 인 것을 극한이 평형점이라는 데서 얻는다. 예시 '처음부터 회복한 사람이 많은 경우' 는 출처가 면역인 비율 v 가 R0(1 − v) ≤ 1 을 만족하면 유행이 일어나지 않는다고 한 것(p.25)과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

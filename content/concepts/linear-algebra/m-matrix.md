@@ -13,7 +13,7 @@ sources:
   - ref: segovia-petri-nets-epidemiology
     loc: "4.1절 Definition 27, Lemma 28, Proposition 29 의 증명 (p.26)"
     checked: original
-    note: "Definition 27 은 B 의 성분이 0 이상이고 s 가 B 의 스펙트럼 반지름 이상인 A = sI − B 를 M-matrix 라 한다. 등호를 허용하므로 역행렬이 없는 행렬도 들어간다. 이 항목의 (가)는 등호를 뺀 것이고 출처가 nonsingular M-matrix 라 부르는 것이다. Proposition 29 의 증명은 정칙 M-행렬과 같은 말인 조건 50개가 있는 책을 가리키고, 그 가운데 AD 의 행 합이 모두 양수인 양의 대각행렬 D 가 있다는 조건을 든다. D 의 대각성분을 x 로 적으면 이것이 이 항목의 (라)이다. 이 항목은 네 조건이 같은 말임을 페론 근의 비교와 노이만 급수로 증명한다."
+    note: "Definition 27 은 B 의 성분이 0 이상이고 s 가 B 의 스펙트럼 반지름 이상인 A = sI − B 를 M-matrix 라 한다. 등호를 허용하므로 역행렬이 없는 행렬도 들어간다. 이 항목의 (가)는 등호를 뺀 것이고 출처가 nonsingular M-matrix 라 부르는 것이다. Proposition 29 의 증명은 정칙 M-행렬과 같은 말인 조건 50개가 있는 책을 가리키고, 그 가운데 AD 의 행 합이 모두 양수인 양의 대각행렬 D 가 있다는 조건을 든다. D 의 대각성분을 x 로 적으면 이것이 이 항목의 (라)이다. 이 항목은 네 조건이 같은 말임을 페론 근의 비교와 노이만 급수로 증명한다. 반례 '경계에 있는 행렬' 은 Definition 27 에서 등호가 성립하는 행렬이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

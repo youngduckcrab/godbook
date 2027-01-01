@@ -21,6 +21,10 @@ sources:
     loc: "1.6절 Autonomous equations (pp.51–52)"
     checked: original
     note: "출처는 방정식을 x′ = kx(M − x) 로 쓴다. 출처의 kM 이 이 항목의 r, M 이 K 이다. 출처는 x′ = 0.1x(5 − x) 의 기울기장에서 평형점 둘과 해의 극한을 읽고, 음수에서 출발한 해가 모든 시각에 있지 않다는 것은 방정식을 풀어야 보인다고 적는다. (1)의 셋째 경우가 그 계산이다."
+  - ref: luis-rodrigues-discrete-population
+    loc: "4.5절 Quadratic model (p.15)"
+    checked: original
+    note: "반례 '한 걸음씩 세면 수렴하지 않을 수 있다' 의 규칙 x + rx(1 − x) 는 출처의 사상 x(1 + μ(1 − x)) 와 같다(출처의 μ 가 r). 출처는 0 < μ ≤ 2 일 때 1 이 전역 점근 안정이라고 적고, 반례는 r = 3 을 쓴다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 한 점 구간의 경우와 반복의 식의 꼴을 고치고 리커 사상의 수렴 진술을 강하게 했다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

@@ -11,9 +11,9 @@ summary: "로젠즈바이그–맥아더 모형에서 두 종이 함께 있는 �
 requires: [set, subset, real-number-arithmetic, real-order-axioms, order-properties-of-reals, derivative, derivative-and-monotonicity, natural-logarithm, real-power, limits-of-monotone-functions, continuity-of-maps-into-rn, open-set-in-metric-space, partial-derivative, rules-for-k-times-continuously-differentiable-maps, equilibrium-and-stability, flow-of-an-autonomous-system, orbit-of-an-autonomous-system, invariant-set-of-an-autonomous-system, omega-limit-set, limit-set-in-a-compact-set, derivative-along-solutions, lyapunov-stability-theorem, lasalle-invariance-principle, lotka-volterra-system, poincare-bendixson-theorem, generalized-poincare-bendixson-theorem, population-equation-in-product-form, rosenzweig-macarthur-model]
 sources:
   - ref: dalziel-et-al-predator-prey
-    loc: "4절 Theorem 5 (p.18)와 풍요의 역설 (p.19), 2절 Theorem 2 의 증명 (pp.7–8)"
+    loc: "4절 첫 문단 (p.17), Theorem 5 (p.18)와 풍요의 역설 (p.19), 2절 Theorem 2 의 증명 (pp.7–8)"
     checked: original
-    note: "Theorem 5 가 이 모형의 결과를 요약한다. N̄_max ≤ N* 이면 함께 있는 평형점이 전역 점근 안정이라는 것이 이 항목의 (2)이고, N* < N̄_max 이면 안정한 극한 순환이 하나뿐이며 평형점이 아닌 모든 해를 끌어당긴다고 적는다. 이 항목의 (3)은 그보다 약하다. 해마다 ω-극한집합이 주기해의 궤도라는 것만 증명하고 궤도가 하나뿐인지는 말하지 않는다. 출처는 Theorem 5 의 증명을 다른 문헌에 맡긴다. 이 항목의 증명은 이 사이트가 썼다. 출처는 비슷한 모형의 Theorem 2 에서 주기해가 없다는 것을 벤딕손–뒬락 판정법으로 보이고 푸앵카레–벤딕손 정리로 수렴을 얻는다. 이 항목은 (2)를 랴푸노프 함수로 보인다. 예시 '환경 수용력이 커질 때의 세 구간'은 19쪽의 풍요의 역설과 같은 발상이다."
+    note: "Theorem 5 가 이 모형의 결과를 K > 1/(sh), 곧 이 항목의 기호로 κ > 1 일 때에 요약한다. N̄_max ≤ N* 이면 함께 있는 평형점이 전역 점근 안정이라는 것이 이 항목의 (2)이고, N* < N̄_max 이면 안정한 극한 순환이 하나뿐이며 평형점이 아닌 모든 해를 끌어당긴다고 적는다. 이 항목의 (3)은 그보다 약하다. 해마다 ω-극한집합이 주기해의 궤도라는 것만 증명하고 궤도가 하나뿐인지는 말하지 않는다. 출처는 Theorem 5 의 증명을 다른 문헌에 맡긴다. 이 항목의 증명은 이 사이트가 썼다. 출처는 비슷한 모형의 Theorem 2 에서 주기해가 없다는 것을 벤딕손–뒬락 판정법으로 보이고 푸앵카레–벤딕손 정리로 수렴을 얻는다. 이 항목은 (2)를 랴푸노프 함수로 보인다. 예시 '환경 수용력이 커질 때의 세 구간'은 19쪽의 풍요의 역설과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 확인 질문과 직관의 빠진 가정을 고치고 평형점·유계 계산을 기호로 맞추었다. 지휘자가 대각합, 랴푸노프 함수의 도함수와 두 종의 판정을 다시 계산했다."
 updated: 2027-01-01

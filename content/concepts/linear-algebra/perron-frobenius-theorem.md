@@ -11,17 +11,21 @@ requires: [matrix, matrix-vector-product, transpose, standard-inner-product, com
 proof: full
 sources:
   - ref: li-schneider-perron-frobenius
-    loc: "2절의 Theorem 2.1 과 그 뒤의 문단, p.3; 5절의 빌란트의 특성화, p.9"
+    loc: "2절의 Theorem 2.1 과 그 뒤의 문단, p.3; 5절의 빌란트의 특성화, p.9, 2 × 2 행렬의 예, p.11"
     checked: original
-    note: "Theorem 2.1 의 (a)가 이 항목의 (1)–(3)이고 (b)가 (4)이다. (c)는 이 항목에 없고 페론 근의 비교 항목에 있다. 출처는 증명을 적지 않고 다른 책을 가리킨다. 이름 Perron root 는 2절(p.3)에서 기약이 아닌 비음행렬의 스펙트럼 반지름에도 쓰고, Perron vector 는 그 수에 속하는 0 이상인 왼쪽·오른쪽 고유벡터에 쓴다. 이 항목은 두 이름을 기약 비음행렬에만 정의한다. 5절(p.9)은 빌란트의 결과를 'ρ(A) = max{s : Ax ≥ sx, for some x ≥ 0, x ≠ 0}' 와 그 짝인 최솟값의 꼴로 증명 없이 적는다. (5)는 같은 내용을 x > 0 인 벡터의 비율로 쓴 것이다."
+    note: "Theorem 2.1 의 (a)가 이 항목의 (1)–(3)이고 (b)가 (4)이다. (c)는 이 항목에 없고 페론 근의 비교 항목에 있다. 출처는 증명을 적지 않고 다른 책을 가리킨다. 이름 Perron root 는 2절(p.3)에서 기약이 아닌 비음행렬의 스펙트럼 반지름에도 쓰고, Perron vector 는 그 수에 속하는 0 이상인 왼쪽·오른쪽 고유벡터에 쓴다. 이 항목은 두 이름을 기약 비음행렬에만 정의한다. 5절(p.9)은 빌란트의 결과를 'ρ(A) = max{s : Ax ≥ sx, for some x ≥ 0, x ≠ 0}' 와 그 짝인 최솟값의 꼴로 증명 없이 적는다. (5)는 같은 내용을 x > 0 인 벡터의 비율로 쓴 것이다. 5절의 기약이 아닌 2 × 2 행렬(p.11)은 반례 '기약이 아닌 세 행렬에서 깨진 결론' 의 B 의 전치행렬이다."
   - ref: ilyasov-valeev-perron-frobenius
-    loc: "1절 Introduction, 식 (1.1)과 Birkhoff–Varga 정리 a)–d), pp.1–2; 콜라츠–빌란트 공식, p.2"
+    loc: "1절 Introduction, 식 (1.1)과 Birkhoff–Varga 정리 a)–d), pp.1–2; 콜라츠–빌란트 공식, p.2; Theorem 1.3 과 Remark 1.2, p.6"
     checked: original
-    note: "출처의 정리는 대각선 밖의 성분이 0 이상인 기약 행렬(essentially positive matrix)에 대한 것이고 증명 없이 진술한다. a)가 (1)의 양의 고유벡터와 (3)에 해당하고, c)가 비음행렬일 때 그 고윳값이 스펙트럼 반지름이라는 것이다. 2쪽의 콜라츠–빌란트 공식은 (5)의 최댓값 쪽이다(비율 ⟨Au, e⟩/⟨u, e⟩ 를 표준기저의 벡터 e 에서 가장 작게 하고 u > 0 에서 가장 크게 한다)."
+    note: "출처의 정리는 대각선 밖의 성분이 0 이상인 기약 행렬(essentially positive matrix)에 대한 것이다. 1절은 이것을 이미 알려진 정리로 진술하고, Remark 1.2(p.6)는 출처의 Theorem 1.3 과 Corollary 1.2 에서 이 정리가 다시 나온다고 적는다. a)가 (1)의 양의 고유벡터와 (3)에 해당하고, c)가 비음행렬일 때 그 고윳값이 스펙트럼 반지름이라는 것이다. 2쪽의 콜라츠–빌란트 공식은 (5)의 최댓값 쪽이다(비율 ⟨Au, e⟩/⟨u, e⟩ 를 표준기저의 벡터 e 에서 가장 작게 하고 u > 0 에서 가장 크게 한다)."
   - ref: baez-biamonte-stochastic-mechanics
     loc: "16.6절 The Perron–Frobenius theorem, Theorem 33 과 그 뒤의 2 × 2 행렬, p.161; 16.5절 첫머리의 두 행렬, p.160"
     checked: original
     note: "Theorem 33 은 기약 비음행렬에 대하여 (1)의 오른쪽 고유벡터, 다른 고윳값의 절댓값이 r 이하라는 것, (2), (4)를 증명 없이 진술한다. 반례 '절댓값이 같은 고윳값이 또 있는 기약 비음행렬' 의 행렬은 Theorem 33 뒤에 나온 행렬과 같다. 반례 '기약이 아닌 세 행렬에서 깨진 결론' 의 단위행렬과, 1행이 (0, 1)이고 2행이 영벡터인 행렬은 16.5절(p.160)이 페론 정리의 결론이 깨지는 예로 든 두 행렬이다."
+  - ref: bratus-replicator-systems
+    loc: "1.5절 본문의 Theorem 1.5.1 앞 문단, p.24"
+    checked: original
+    note: "출처는 원시 비음행렬에 대하여 다른 고윳값의 절댓값보다 큰 지배 고윳값 λ > 0 이 있고, 그 대수적·기하적 중복도가 1 이며 성분이 모두 양수인 고유벡터가 있다는 것을 페론–프로베니우스 정리로 인용한다. 이 항목은 원시보다 넓은 기약 비음행렬에서 말하므로 다른 고윳값의 절댓값에 대한 결론은 r 이하까지이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 경계에서 거짓이던 설명 문장 다섯과 출처의 위치·대응 네 곳을 고쳤다. 지휘자가 진술·증명과 반례를 확인했다."
 updated: 2027-01-01

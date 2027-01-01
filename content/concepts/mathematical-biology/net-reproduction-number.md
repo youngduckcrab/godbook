@@ -11,9 +11,9 @@ requires: [matrix, stochastic-matrix, irreducible-nonnegative-matrix, spectral-r
 proof: full
 sources:
   - ref: li-schneider-perron-frobenius
-    loc: "1절의 모형과 Q, R0 의 정의, p.2; Theorem 3.1 과 그 증명, pp.5–6; Theorem 3.3, p.6; Proposition 4.1 과 Theorem 4.2, p.7; 5절의 레슬리 모형과 5 × 5 행렬의 예, pp.10–11"
+    loc: "1절의 모형과 Q, R0 의 정의, p.2; 2절의 마지막 문단, p.5; Theorem 3.1 과 그 증명, pp.5–6; Theorem 3.3, p.6; Proposition 4.1, Theorem 4.2, Theorem 4.3, p.7; 5절의 배율을 견준 문단, p.9, 레슬리 모형과 5 × 5 행렬의 예, pp.10–11"
     checked: original
-    note: "출처의 Q 가 이 항목의 G 이고, 출처는 그 스펙트럼 반지름을 net reproductive rate 라 부르며 net reproductive number, basic reproduction ratio 라는 이름도 적는다. 출처의 T 에는 열의 합이 1 이하라는 조건이 더 있지만 증명에 쓰지 않는다고 밝힌다. (2)와 (4)는 Theorem 3.1 과 Theorem 4.2 에 해당한다. 출처의 Theorem 3.1 은 R0 > 0 과 T ≠ O 를 가정하고 Q 의 0 이상인 왼쪽 고유벡터에서 출발하며, R0 > 0 은 다른 논문에서 가져온 Proposition 4.1 로 얻는다. 이 항목은 거꾸로 T + cF 의 스펙트럼 반지름이 1 이 되는 c 를 사잇값 정리로 먼저 찾아 R0 > 0 까지 함께 증명한다. 기약이 아닌 P 는 Theorem 3.3 이 다룬다. 반례 '세대의 행렬이 기약이 아닌 예' 는 Q 가 기약인 것이 정확히 F 의 모든 행에 양수가 있을 때라는 Theorem 4.2 의 마지막 문장과 맞고, 5절의 5 × 5 행렬도 그런 예이다. (5)에 대하여 출처(p.10)는 R0 가 Q 의 (1, 1) 성분이라고 하면서 'equals the sum of the elements of the first row of F' 라고도 적는데, 식 (14)에 s = 1 을 넣은 값은 생존율의 곱이 들어간 f_1 + f_2 t_1 + ⋯ 이고 이것이 (5)의 식이다."
+    note: "출처의 Q 가 이 항목의 G 이고, 출처는 그 스펙트럼 반지름을 net reproductive rate 라 부르며 net reproductive number, basic reproduction ratio 라는 이름도 적는다. 출처의 T 에는 열의 합이 1 이하라는 조건이 더 있지만 증명에 쓰지 않는다고 밝힌다. (2)와 (4)는 Theorem 3.1 과 Theorem 4.2 에 해당한다. 출처의 Theorem 3.1 은 R0 > 0 과 T ≠ O 를 가정하고 Q 의 0 이상인 왼쪽 고유벡터에서 출발하며, R0 > 0 은 다른 논문에서 가져온 Proposition 4.1 로 얻는다. 이 항목은 거꾸로 T + cF 의 스펙트럼 반지름이 1 이 되는 c 를 사잇값 정리로 먼저 찾아 R0 > 0 까지 함께 증명한다. 기약이 아닌 P 는 Theorem 3.3 이 다룬다. 반례 '세대의 행렬이 기약이 아닌 예' 는 Q 가 기약인 것이 정확히 F 의 모든 행에 양수가 있을 때라는 Theorem 4.2 의 마지막 문장과 맞고, 5절의 5 × 5 행렬도 그런 예이다. (5)에 대하여 출처(p.10)는 R0 가 Q 의 (1, 1) 성분이라고 하면서 'equals the sum of the elements of the first row of F' 라고도 적는데, 식 (14)에 s = 1 을 넣은 값은 생존율의 곱이 들어간 f_1 + f_2 t_1 + ⋯ 이고 이것이 (5)의 식이다. Theorem 4.3 은 기약이 아닌 P 에서 R0 가 0 일 수 있음을 다루고, 반례 '성장률을 1 로 만드는 배율이 없는 예' 가 그런 경우이다. 둘째 확인 질문은 출처가 T 와 F 를 함께 1/r 배 하는 것(p.5)과 F 만 1/R0 배 하는 것을 견주는 말(p.9)과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 순재생산수의 등호 조건을 진술에 올리고 원시성 판정을 위수로 증명했다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

@@ -11,9 +11,9 @@ summary: "서로의 한 개체당 성장률을 낮추는 두 종의 방정식에
 requires: [set, subset, real-number-arithmetic, real-order-axioms, order-properties-of-reals, interval, upper-bound-and-supremum, infimum-exists, derivative, derivative-and-monotonicity, intermediate-value-theorem, limit-at-infinity, limits-of-monotone-functions, continuity-of-maps-into-rn, open-set-in-metric-space, compact-space, heine-borel-in-rn, rules-for-k-times-continuously-differentiable-maps, continuously-differentiable-maps-are-locally-lipschitz, first-order-linear-equation, equilibrium-and-stability, flow-of-an-autonomous-system, orbit-of-an-autonomous-system, invariant-set-of-an-autonomous-system, omega-limit-set, lotka-volterra-system, population-equation-in-product-form]
 sources:
   - ref: teschl-ode-dynamical-systems
-    loc: "7.1절 식 (7.15)–(7.18), Theorem 7.4 와 그 증명 (pp.213–214), Problem 7.6 (p.215)"
+    loc: "7.1절 식 (7.15)–(7.18), Theorem 7.4 와 그 증명 (pp.213–214), Problem 7.6 (p.215), Theorem 7.1 (p.210)"
     checked: original
-    note: "방정식은 Problem 7.6 의 것이다. 출처의 문자로 x₁ = λx, x₂ = μy 라 하면 a = 1/μ, b = 1/λ, ρ = α 이다. 출처의 Theorem 7.4 는 서로 경쟁하거나 협력하는 일반 평면 방정식에서 모든 궤도가 평형점이나 경계점(∞ 포함)으로 수렴한다는 것이고, 정리 뒤에 성장에 한계가 있으면 모든 해가 평형점으로 수렴한다고 덧붙인다. (2)의 (i)은 출처 증명의 첫 단계이고, 변화율의 부호가 한번 정해지면 유지된다는 생각도 출처의 것이다. 출처는 협력하는 경우에 변화율이 0 이 되는 순간의 둘째 도함수를 보고, 이 항목은 경쟁하는 경우에 적분인자를 곱한 두 함수의 식으로 증명한다. 식 (7.18)의 엄격한 부등호는 두 축 위에서 성립하지 않으므로 축 위의 해는 따로 다룬다."
+    note: "방정식은 Problem 7.6 의 것이다. 출처의 문자로 x₁ = λx, x₂ = μy 라 하면 a = 1/μ, b = 1/λ, ρ = α 이다. 출처의 Theorem 7.4 는 서로 경쟁하거나 협력하는 일반 평면 방정식에서 모든 궤도가 평형점이나 경계점(∞ 포함)으로 수렴한다는 것이고, 정리 뒤에 성장에 한계가 있으면 모든 해가 평형점으로 수렴한다고 덧붙인다. (2)의 (i)은 출처 증명의 첫 단계이고, 변화율의 부호가 한번 정해지면 유지된다는 생각도 출처의 것이다. 출처는 협력하는 경우에 변화율이 0 이 되는 순간의 둘째 도함수를 보고, 이 항목은 경쟁하는 경우에 적분인자를 곱한 두 함수의 식으로 증명한다. 식 (7.18)의 엄격한 부등호는 두 축 위에서 성립하지 않으므로 축 위의 해는 따로 다룬다. 반례 '$b$가 음수인 경우' 가 쓰는 주기해는 출처의 Theorem 7.1 에 있다."
 status: reviewed
 review_note: "2027-01-01 자기 검토. 작성자가 경계에서 거짓이던 설명 문장과 빠진 유계 가정, 출처 메모 한 문장을 고쳤다. 지휘자가 진술·증명과 예시의 값을 확인했다."
 updated: 2027-01-01

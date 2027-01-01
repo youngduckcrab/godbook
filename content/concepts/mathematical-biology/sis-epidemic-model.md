@@ -13,7 +13,7 @@ sources:
   - ref: segovia-petri-nets-epidemiology
     loc: "2.1절 Example 5 와 Figure 3 (pp.5–6), Table 6 의 SIS 줄 (p.37)"
     checked: original
-    note: "출처의 α 가 이 항목의 γ 이다. 출처는 SIS 모형의 뜻과 그림을 적고, 해를 식으로 구할 수 있다는 말과 재생산수를 적는다. 해의 식과 수렴, 안정성은 이 사이트의 로지스틱 방정식과 같은 계산으로 얻는다."
+    note: "출처의 α 가 이 항목의 γ 이다. 출처는 SIS 모형의 뜻과 그림을 적고, 해를 식으로 구할 수 있다는 말과 재생산수 βS/α 를 적는다. 이 항목의 𝓡 은 S = 1 일 때의 값이다. 해의 식과 수렴, 안정성은 이 사이트의 로지스틱 방정식과 같은 계산으로 얻는다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01

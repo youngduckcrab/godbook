@@ -11,9 +11,9 @@ summary: "SIR 모형에서 감염이 끝났을 때 한 번이라도 걸린 비�
 requires: [set, subset, real-number-arithmetic, real-order-axioms, order-properties-of-reals, interval, derivative, chain-rule, one-sided-limit, limit-at-infinity, derivative-rules, sir-epidemic-model, exponential-function, natural-logarithm, derivative-and-monotonicity, laws-of-logarithm, intermediate-value-theorem]
 sources:
   - ref: britton-pardoux-stochastic-epidemics
-    loc: "1부 2.1절 식 (2.1.2)와 그 유도 (p.24), 식 (2.1.3)과 Exercise 2.1.1 (p.25), 3.3절 식 (3.3.2) (p.51)"
+    loc: "1부 2.1절 식 (2.1.2)와 그 유도, Figure 2.1.2 (p.24), 식 (2.1.3)과 Exercise 2.1.1 (p.25), 3.3절 식 (3.3.2) (p.51)"
     checked: original
-    note: "출처의 z 와 R0 가 이 항목의 z 와 𝓡 이다. (2.1.2)는 처음 감염된 비율 ε 을 작다고 보아 버린 식이고, 이 항목의 (3)이 ε 을 남긴 식과 그 극한을 따로 적는다. 해의 개수는 출처의 Exercise 2.1.1 과 3.3절의 (3.3.2) 아래에 있는 내용이다. 연습문제의 힌트는 f(z) = e^(−R0 z) + z − 1 의 모양을 보라는 것이고, 이 항목은 방정식을 𝓡 에 대하여 풀어 −ln(1 − z)/z 가 순증가임을 쓴다. 출처의 (2.1.3)은 처음부터 면역인 비율이 있는 꼴이고, 이 항목의 (1)에서 회복한 사람의 처음 비율이 0 이 아닌 경우에 해당한다."
+    note: "출처의 z 와 R0 가 이 항목의 z 와 𝓡 이다. (2.1.2)는 처음 감염된 비율 ε 을 작다고 보아 버린 식이고, 이 항목의 (3)이 ε 을 남긴 식과 그 극한을 따로 적는다. 해의 개수는 출처의 Exercise 2.1.1 과 3.3절의 (3.3.2) 아래에 있는 내용이다. 연습문제의 힌트는 f(z) = e^(−R0 z) + z − 1 의 모양을 보라는 것이고, 이 항목은 방정식을 𝓡 에 대하여 풀어 −ln(1 − z)/z 가 순증가임을 쓴다. 출처의 (2.1.3)은 처음부터 면역인 비율이 있는 꼴이고, 이 항목의 (1)에서 회복한 사람의 처음 비율이 0 이 아닌 경우에 해당한다. Figure 2.1.2 는 최종 규모를 R0 의 함수로 그린 것이고, 예시 '재생산수마다 본 최종 규모' 는 그 그래프의 값을 몇 곳에서 적은 것과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-01 자기 검토(docs/self-review.md)와 지휘자의 확인을 거쳤다. 독립 검토는 거치지 않았다."
 updated: 2027-01-01
