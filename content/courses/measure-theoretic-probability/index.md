@@ -10,7 +10,6 @@ status: in-progress
 planned_units:
   - 마팅게일과 멈춤 시각
   - 마팅게일의 수렴
-  - 측도의 구성
   - 응용
 ---
 
