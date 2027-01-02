@@ -1,0 +1,10 @@
+type: book
+authors: [Jeff Erickson]
+title: Algorithms
+edition: "1st paperback edition (2019년 6월 13일)"
+year: 2019
+isbn: "978-1-792-64483-2"
+url: http://jeffe.cs.illinois.edu/teaching/algorithms/
+access: open
+license: CC BY 4.0
+note: "쪽수는 인쇄 쪽이고 PDF 쪽보다 18 작다(인쇄 27쪽 = PDF 45쪽). O 표기, 이진 탐색, 힙, 이진 탐색 나무는 선수 지식으로 두고 정의하지 않는다."

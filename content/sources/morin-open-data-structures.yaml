@@ -1,0 +1,9 @@
+type: book
+authors: [Pat Morin]
+title: Open Data Structures
+edition: "Edition 0.1G — 저자의 공개 저장소의 LaTeX 원본(커밋 9d22c44906dda2017b2ef0c762025bee644b58aa)"
+year: 2019
+url: https://github.com/patmorin/ods
+access: open
+license: CC BY (판 번호 없이 Creative Commons Attribution 이라고만 적혀 있다)
+note: "연도는 쓴 커밋의 날짜(2019년 12월)이다. 원본에는 쪽 번호가 없으므로 위치는 '절 제목, latex/<파일>.tex:<줄>' 로 적는다(예: Merge-Sort, latex/sorting.tex:56–123)."

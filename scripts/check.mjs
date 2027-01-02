@@ -299,6 +299,38 @@ for (const c of concepts) {
   for (const [id, labs] of miss) warn(c.file, `${[...new Set(labs)].join(', ')} 를 쓰지만 그것을 정한 항목 ${id} 가 requires 에 없다`);
 }
 // 강의 소개 글의 낡은 안내: 작성 예정 단원이 없는데 "작성 예정"을 말한다.
+// 길잡이: 적힌 강의·단원·항목이 있는지, 꼭 볼 단원의 순서가 항목의 선행 관계와 맞는지 본다.
+const GUIDE_KEYS = new Set(['title', 'title_en', 'summary', 'stages', 'topics', 'gaps', 'updated']);
+const unitByRef = new Map(courses.flatMap((c) => c.units.map((u) => [`${c.id}/${u.slug.slice(0, 2)}`, u])));
+const refOfItem = new Map();
+for (const [ref, u] of unitByRef) for (const id of u.data?.concepts ?? []) if (!refOfItem.has(id)) refOfItem.set(id, ref);
+for (const f of walk(path.join(CONTENT, 'guides'), '.md')) {
+  const rel = path.relative(ROOT, f);
+  const { data, body } = readMd(f);
+  onlyKeys(rel, data, GUIDE_KEYS);
+  const has = (ref) => unitByRef.has(ref) || (err(rel, `단원 '${ref}' 이 없다 (강의 id/두 자리 번호)`), false);
+  const core = [];
+  for (const s of data?.stages ?? []) for (const c of s.courses ?? []) {
+    if (!courseIds.has(c.course)) err(rel, `강의 '${c.course}' 이 없다`);
+    for (const ref of [...(c.core ?? []), ...(c.more ?? [])]) if (has(ref) && !ref.startsWith(c.course + '/')) err(rel, `단원 '${ref}' 은 강의 '${c.course}' 의 단원이 아니다`);
+    core.push(...(c.core ?? []));
+  }
+  core.forEach((ref, i) => {
+    if (core.indexOf(ref) !== i) err(rel, `꼭 볼 단원 '${ref}' 을 두 번 적었다`);
+    for (const id of unitByRef.get(ref)?.data?.concepts ?? []) for (const r of ids.get(id)?.data?.requires ?? []) {
+      if (core.indexOf(refOfItem.get(r)) > i) err(rel, `'${ref}' 의 ${id} 는 뒤에 적은 '${refOfItem.get(r)}' 의 ${r} 를 쓴다`);
+    }
+  });
+  for (const t of data?.topics ?? []) {
+    for (const ref of t.units ?? []) has(ref);
+    for (const id of t.items ?? []) {
+      if (!ids.has(id)) err(rel, `주제 '${t.topic}' 의 항목 '${id}' 가 없다`);
+      else if (!(t.units ?? []).some((ref) => unitByRef.get(ref)?.data?.concepts?.includes(id))) err(rel, `주제 '${t.topic}' 의 항목 '${id}' 가 적힌 단원에 없다`);
+    }
+  }
+  for (const m of (body ?? '').matchAll(WIKILINK)) if (!ids.has(m[1])) err(rel, `링크 [[${m[1]}]] 의 대상이 없다`);
+}
+
 for (const course of courses) {
   if ((course.data?.planned_units ?? []).length === 0 && /작성 예정/.test(course.body ?? '')) warn(course.file ?? course.id, '작성 예정인 단원이 없는데 본문이 "작성 예정"을 말한다');
 }

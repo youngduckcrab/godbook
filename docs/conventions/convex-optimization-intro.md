@@ -110,6 +110,7 @@
 - 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 옵션의 **장벽**(`barrier-and-lookback-options`)은 주가가 닿는지를 보는 수이고 로그 장벽·자기일치 장벽과 관계없다. **최적**은 그 강의에서 멈춤 시각과 마지막 금액의 말이다.
 - 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: **장벽함수**(`boundary-continuity-by-barriers`)는 경계의 한 점에서 0 이 되어 해를 위에서 누르는 함수이고 로그 장벽과 관계없다.
 - 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: 그 강의의 **라그랑지언** Λ(t, v, w)(`lagrangian-of-a-state-equation`)에서 승수에 해당하는 것은 벡터 w 이다. 그 강의의 κ 는 승수가 아니라 전도율의 비나 벌칙의 크기이고, κ_z 는 로뱅 상수이다. `topological-optimality-condition` 은 작은 구멍에 대한 필요조건이고 일계 최적성 조건과 다르다.
+- 알고리즘 입문(`algorithms-intro.md`)과 겹치는 것: 화살표를 **완화한다**(`tentative-distance`)는 잠정 거리를 줄이는 일이고 문제의 완화가 아니다. 흐름 네트워크의 **절단**(`cut-in-a-flow-network`)은 s 를 품고 t 를 품지 않는 집합이다.
 
 ## 증명되어 번호로 인용하는 것
 

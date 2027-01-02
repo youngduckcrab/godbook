@@ -108,6 +108,7 @@
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 튜링 기계(`turing-machine`)와 다항 시간·공간 복잡도는 그 강의에 있다. 그 강의의 **배치**, **걸음**은 튜링 기계의 것이고, **계산표**(`computation-tableau`)는 계산 기록과 다르다. CNF 는 논리곱 표준형이고 촘스키 정규형이 아니다. ⇝_x 는 배치 사이의 관계이고 ε-이동의 ⇝ 와 다르다. 정규언어가 모두 𝖯 에 속한다는 것은 `basic-polynomial-time-functions` (6)이다. val 은 이 강의의 것을 그대로 쓴다.
 - 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: 자연모수 집합 𝒩(h, T)(`exponential-family`)는 ℝᵏ 의 부분집합이고 오토마톤이나 계수기 기계 𝒩 이 아니다.
 - 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: **베타 정규형**(`beta-normal-form`)은 촘스키 정규형과 관계없다. "파스의 법칙"은 퍼스의 법칙(`classical-principles-over-intuitionistic-logic`)의 별칭이고 파스 트리의 파스가 아니다.
+- 알고리즘 입문(`algorithms-intro.md`)과 겹치는 것: δ(s, v)는 최단 걸음의 무게이고 전이 함수가 아니다. ht(T)는 이진 나무의 높이(빈 나무는 −1)이다.
 
 ## 증명되어 번호로 인용하는 것
 

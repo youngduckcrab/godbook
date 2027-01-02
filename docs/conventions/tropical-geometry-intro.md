@@ -42,6 +42,7 @@
 - 볼록다면체와 격자점(`convex-polytopes-and-lattice-points.md`): 픽의 정리와 **정칙 단체 분할**은 그 강의의 것이다. 확률보행과 전기회로망: 회로망·전도도·라플라스 행렬은 그 강의의 것이고 K_G 와 채널·핵의 K 는 다르다.
 - 대수기하 입문(`algebraic-varieties-intro.md`): 플뤼커 관계식과 그라스만 다양체는 그 강의의 것이고, 여기의 열대 플뤼커 벡터는 세 항의 관계식만 본다.
 - 특수함수 입문(`special-functions-intro.md`): 진동하는 막의 **마디**는 늘 0 인 점이고 열대 곡선의 마디가 아니다.
+- 알고리즘 입문(`algorithms-intro.md`): 최단 걸음의 무게 δ(s, v)(`weighted-digraph-and-shortest-walks`)는 클레이니 별의 성분과 같은 생각이지만 정의가 따로이고, 도달하지 못하면 ∞ 로 두지 않고 정하지 않는다. val(f)는 흐름의 값이고 값매김이 아니다.
 
 ## 새로 있는 도구
 

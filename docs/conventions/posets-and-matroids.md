@@ -107,6 +107,7 @@
 - 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: 𝒦_k(`coalescent-partition-chain`)는 조각이 k 개인 분할의 집합으로 Π_n 의 부분집합이다.
 - 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: 인과 순서 ⪯(`causal-order`)는 ℝ^{1+n} 의 부분순서이고 [x, y] 는 그 구간(닫힌 겹원뿔)이다. ≪ 는 시간 순서이고 ≺ 와 다르다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 거기서 **고리**는 닫힌 연속 경로(`homotopy-of-nearby-loops`), **평행하다**는 공변미분이 0 인 벡터장(`parallel-transport`)에 쓴다. 매트로이드의 고리·평행한 원소와 다르다.
+- 관계의 폐포와 불 대수(`boolean-algebra-and-relations.md`)와 겹치는 것: **불 대수**(`boolean-algebra`)는 순서가 아니라 연산의 공리로 정하고 0 = 1 을 허락한다. 그 원자의 집합 At(B)는 At_L 과 같은 뜻이고, 관계의 폐포는 cl_M 과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 
