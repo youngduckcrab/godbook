@@ -5,11 +5,9 @@ summary: 차트로 정의한 매끄러운 다양체 위에서 접다발, 벡터�
 level: grad
 order: 108
 track: 해석
-requires: [algebraic-varieties-intro, analysis-intro, differential-topology-intro, discrete-probability, free-groups-and-covering-spaces, group-actions-and-sylow, homotopy-and-fundamental-group, language-of-math, lebesgue-integration, linear-algebra, linear-algebra-2, linear-algebra-3, matrix-groups-and-lie-algebras, multivariable-analysis, multivariable-analysis-2, number-theory-intro, representation-theory-2, riemann-integral, riemannian-geometry-intro, simplicial-homology-2, topology-2, topology-intro]
+requires: [mathematical-logic-intro, set-theory-size-order-choice, abstract-algebra, group-theory-2, modules-over-euclidean-domains, complex-linear-algebra, ordinary-differential-equations, number-fields, complex-numbers, number-theory-3, lie-algebras-and-root-systems, algebraic-varieties-intro, analysis-intro, differential-forms-and-stokes, differential-topology-intro, discrete-probability, free-groups-and-covering-spaces, group-actions-and-sylow, homotopy-and-fundamental-group, language-of-math, lebesgue-integration, linear-algebra, linear-algebra-2, linear-algebra-3, matrix-groups-and-lie-algebras, multivariable-analysis, multivariable-analysis-2, number-theory-intro, representation-theory-2, riemann-integral, riemannian-geometry-intro, simplicial-homology-2, topology-2, topology-intro]
 status: in-progress
 planned_units:
-  - 프로베니우스 정리와 리 군
-  - 다양체 위의 미분형식
   - 방향과 적분
   - 드람 코호몰로지
   - 쌍대와 차수
