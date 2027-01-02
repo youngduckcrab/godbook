@@ -10,9 +10,9 @@ summary: 점성이 작을 때 벽에 붙은 얇은 층의 속도를 어림하는
 requires: [incompressible-navier-stokes-equations, reynolds-number-and-scaling, open-set-in-metric-space, interval, chain-rule-for-total-derivative, iterated-integrals-on-a-box, fundamental-theorem-of-calculus-second-form, error-function-and-step-data]
 sources:
   - ref: maekawa-mazzucato-inviscid-limit
-    loc: "§3.4, 식 (3.18)–(3.21) (pp.23–24)"
+    loc: "§3.4, 식 (3.18)–(3.21) (pp.23–24), §3.2 의 첫 문단 (p.16), §3.3 (pp.22–23)"
     checked: original
-    note: "출처는 시각에 따르는 반평면의 흐름에서 벽에 수직인 좌표와 속도를 점성의 제곱근으로 늘여 형식적으로 대입하고, 압력이 바깥 흐름의 압력과 같다는 것과 베르누이 법칙을 적는다. 진술의 셋째 단계까지가 이것이다. (1)의 버린 항까지 적은 등식과 (2)의 나머지, (5), (6)의 증명은 이 사이트에서 썼다."
+    note: "출처는 시각에 따르는 반평면의 흐름에서 벽에 수직인 좌표와 속도를 점성의 제곱근으로 늘여 형식적으로 대입하고, 압력이 바깥 흐름의 압력과 같다는 것과 베르누이 법칙을 적는다. 벽의 점착 조건과 멀리서 바깥 속도로 가는 조건, 처음 속도도 식 (3.20)에 함께 적는다. 진술의 단계 1부터 단계 4까지가 이것이다. §3.2 는 흐름을 거스르는 압력의 기울기가 층 안의 흐름을 멈추고 뒤집어 층이 벽에서 떨어진다고 설명한다. 반례 '바깥 흐름이 느려지는 곳'이 같은 현상이다. §3.3 은 빨아들이는 벽의 경계층을 다루며, 예 '빨아들이는 벽'과 같은 상황이다. (1)의 버린 항까지 적은 등식과 (2)의 나머지, (3), (4)의 (i), (5)의 증명은 이 사이트에서 썼다."
   - ref: fazio-non-iterative-transformation
     loc: "§2, 식 (1)–(3) (pp.3–4), §2.1, 식 (4), (5) (p.4)"
     checked: original

@@ -11,9 +11,9 @@ proof: full
 requires: [derivative-and-monotonicity, prandtl-boundary-layer-equations, improper-integral, higher-order-equation-as-system, continuously-differentiable-maps-are-locally-lipschitz, maximal-solution, maximal-solution-leaves-compact-sets, uniqueness-on-an-interval, limits-of-monotone-functions, exponential-power-series]
 sources:
   - ref: fazio-non-iterative-transformation
-    loc: "§2.1, 식 (4), (5) (p.4), §3, 식 (6)–(16) (pp.5–7)"
+    loc: "1절 (p.2), §2.1, 식 (4), (5) (p.4), §3, 식 (6)–(17) (pp.5–7), §4, 식 (21), (24) (pp.8–9)"
     checked: original
-    note: "출처는 경계값 문제를 적고, 벽에서의 이계 도함수가 1 인 초깃값 문제를 풀어 크기를 바꾸는 퇴퍼의 방법으로 벽의 기울기를 계산한다. (2)의 식이 이것이다. 출처는 해가 정확히 하나라는 것을 바일이 증명했다고 적는다(p.2). (1), (3), (4)의 증명은 이 사이트에서 썼다."
+    note: "출처는 경계값 문제를 적고, 벽에서의 이계 도함수가 1 인 초깃값 문제를 풀어 크기를 바꾸는 퇴퍼의 방법으로 벽의 기울기를 계산한다. (2)의 식이 이것이다. 예 '수치 계산'의 벽의 기울기는 출처가 퇴퍼와 여러 저자의 값으로 적은 것(p.2)과 같은 수이다. 반례 '벽의 기울기를 잘못 쏘면'과 첫 확인 질문은 출처의 크기 바꾸기 (12), (14), (24)와 같은 계산이다. 출처는 해가 정확히 하나라는 것을 바일이 증명했다고 적는다(p.2). 이계 도함수가 양수라는 것도 바일의 결과로 인용한다(p.8). (1), (3), (4)의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

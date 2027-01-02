@@ -11,7 +11,7 @@ requires: [linear-finite-elements-on-triangles, saddle-point-problem-and-brezzi-
 proof: full
 sources:
   - ref: clason-finite-element-methods
-    loc: "9.2절, 정리 9.2 앞의 설명 (p.69)"
+    loc: "9.2절, 정리 9.2 의 앞과 뒤의 설명 (pp.69–70)"
     checked: original
     note: "출처는 이산 하한-상한 조건이 원래의 조건에서 저절로 나오지 않으며 두 어림 공간을 서로 맞추어 골라야 한다고 설명한다. 이 항목의 세 쌍에 대한 진술과 증명은 이 사이트에서 썼다."
   - ref: rosilho-de-souza-projection-methods
