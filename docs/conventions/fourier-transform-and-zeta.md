@@ -49,6 +49,7 @@
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 𝖥_N 은 ℂ^{ℤ_N} 위의 유니터리이고 이 강의의 𝖥 와 글꼴이 같다. 지수의 부호도 반대로 + 이다. 두 관측량의 **불확정성 부등식**(`uncertainty-for-observables`)은 `heisenberg-uncertainty-principle` 과 다른 진술이다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 세타 함수 𝖳(t) 와 그 강의의 텐서 대수 𝖳(M)(`tensor-algebra`)은 글꼴이 같다. 인자가 실수인지 가군인지로 가린다.
 - 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: P, Γ, 𝖦 는 이 강의의 것을 그대로 쓴다. **푸리에 변환** 𝖥 도 같은 것이고 에르미트 함수의 변환은 `hermite-functions` (4)에 있다. 그 강의의 P_n(t) 는 반정수 차수의 베셀 함수의 다항식이다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: 거기의 𝖥(`neumann-problem-in-weak-form` (4))는 원판에서 바깥으로 늘이는 사상이고 푸리에 변환이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

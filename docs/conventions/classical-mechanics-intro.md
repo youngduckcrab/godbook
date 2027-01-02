@@ -63,6 +63,7 @@
 - 제어 이론 입문(`control-theory-intro.md`)의 벡터장의 괄호는 이 강의와 같은 부호 DY·X − DX·Y 이다. 거기의 해밀턴 행렬은 리카티 방정식의 상수행렬이고 해밀토니안이 아니다.
 - 특수상대성이론의 수학(`special-relativity-intro.md`): **4-운동량** P 와 관찰자가 재는 운동량·에너지(`four-momentum`), **질량중심 관찰자**(`invariant-mass`)는 여기의 𝐏, E, 𝐜 와 다르다. 로런츠 힘의 방정식(`lorentz-force-equation`)은 뉴턴 방정식이 아니다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`): 접벡터의 집합(접다발) TM 과 다양체 위의 흐름은 그 강의에 있고(`tangent-bundle-of-a-manifold`, `flow-on-a-manifold`) 여접다발은 없다. 두 강의는 서로 인용하지 않는다. 그 강의의 **곡선의 에너지**(`energy-of-a-curve`)는 속력의 제곱의 적분의 반이고 역학적 에너지와 다르다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`): **경계 자취**(`slices-and-boundary-trace-on-a-box`)는 경계에서의 값이고 운동의 자취가 아니다. 거기의 𝖬_g 는 곱하는 작용소이고 질량 행렬 𝖬 가 아니다.
 
 ## 새로 있는 도구
 

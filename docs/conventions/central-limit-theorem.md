@@ -42,6 +42,7 @@
 - 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: **피어슨의 정리**의 Q_n, 글리벤코–칸텔리의 D_n 은 `studentized-central-limit-theorem` 의 Q_n, D_n 과 다르다. 그 강의의 **정확한 신뢰구간**(`quantiles-and-exact-confidence-intervals`)은 n 마다 확률이 꼭 1 − α 이고, 이 강의의 CI_n 은 극한에서만 그렇다. 여러 변수의 중심극한정리(`central-limit-theorem-in-several-variables`) (3)의 시험함수는 유계인 연속함수이면 된다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **이음 함수**가 둘이다. `smooth-bump-functions` (3)의 σ 는 무한 번 미분가능하고 a 에서 b 까지이다. 이 강의의 `smooth-transition-polynomial` 은 세 번 미분가능한 p 이다.
 - 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 최대예상손실 VaR_α(L)(`value-at-risk`)은 누적분포함수의 값이 α 이상이 되는 가장 작은 수이다. 이 강의의 **상위 α 분위수** z_α 는 오른쪽 꼬리가 α 인 수라서 α 를 재는 쪽이 반대이다. `binomial-parameters-and-log-price` 는 n 마다 걸음의 확률 p_n 이 달라지는 걷기의 극한이다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: 그 강의의 **시험함수**(`square-integrable-functions-on-an-open-set`)는 콤팩트 집합 밖에서 0 인 연속미분가능한 함수이고 분포수렴과 관계없다.
 
 ## 증명되어 번호로 인용하는 것
 

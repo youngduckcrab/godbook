@@ -91,6 +91,7 @@
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: **되돌아오는 점**(`recurrence-in-bounded-invariant-sets`)은 사상의 반복에 관한 말이고 되돌아오는 회로망과 다르다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 그 강의의 **고리**(`homotopy-of-nearby-loops`)는 닫힌 연속 경로이고 회로망의 고리와 다르다.
 - 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 유한 시각의 **상방 마팅게일**과 두브 분해는 `finite-supermartingale`, **최적 정지**는 `optimal-stopping-in-finite-time`, 오른쪽으로 갈 확률이 p 인 걷기의 반사 원리는 `weighted-reflection-principle` 에 있다. 역사의 자료와 멈춤 시각은 이 강의의 것을 그대로 쓴다. 그 강의의 시장의 전략과 이득은 `finite-martingale` (4)의 판돈을 자산마다 적은 꼴이다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: **디리클레 원리**(`dirichlet-principle-with-existence`)는 𝐇¹(Ω) 의 원소의 에너지에 관한 것이다.
 - (다른 강의와의 겹침) 열대기하 입문(`tropical-geometry-intro.md`)의 회로망의 칩 배치·야코비 군은 이 강의의 회로망과 라플라스 행렬을 쓰고, 통계역학과 스며들기 입문(`statistical-mechanics-intro.md`)의 스며들기는 변의 무게가 없는 격자의 것이다.
 
 ## 증명되어 번호로 인용하는 것

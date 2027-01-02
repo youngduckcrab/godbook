@@ -74,6 +74,7 @@
 - 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **튜링 불안정성**(`turing-instability-in-reaction-diffusion`)은 선형화한 반응–확산 방정식의 코사인 꼴의 해와 칸으로 나눈 상미분방정식에서만 다룬다.
 - 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: 진공의 맥스웰 방정식의 해는 성분마다 공간 3차원의 파동방정식을 만족한다(`maxwell-equations` (4)). 거기의 lap 은 시각을 고정한 것이다.
 - 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: **블랙–숄스 방정식**(`black-scholes-equation`)의 둘째 변수는 시각이 아니라 만기까지 남은 시간이고, 변수를 바꾸면 k = 1 인 열방정식이 된다. 그 강의의 Q̄, Q̄_T 는 t = 0(과 t = T)을 더한 집합의 이름이고 ℝ² 에서의 폐포가 아니다. 커지는 정도를 exp(b(ln s)²) 로 제한한 유일성은 `black-scholes-uniqueness` 에 있다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: 그 강의의 해는 함수가 아니라 𝐇¹₀(Ω) 의 원소이다. **디리클레 원리**의 최소가 있다는 것은 `dirichlet-principle-with-existence` 가 증명하고, 그 (4)가 여기의 `dirichlet-principle` 과 잇는다. 그 강의의 고유공간 E_λ(Ω), N_μ(Ω) 는 여기의 𝖵_λ, N_λ(정수의 순서쌍의 집합)와 다르고, **고유함수**는 열린집합 안에서만 매끄러우면 된다. **최대 원리**도 원소의 것(`weak-maximum-principle-for-weak-solutions`)이 따로 있다.
 
 ## 증명되어 번호로 인용하는 것
 

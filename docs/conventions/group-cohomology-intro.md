@@ -83,6 +83,7 @@
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: π_f(`morse-functions-exist`)는 법벡터의 집합 E(M) 에서 ℝᴺ 으로 가는 사상이고, `extension-from-a-factor-set` 의 π_f 와 글자만 같다. E(M) 도 확대 E(f) 가 아니다. 단면 A_t, h_t 는 전사의 단면이 아니다.
 - 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: **테이트 집합**(`tait-reducibility-sets`)의 테이트(Tait)는 테이트 코호몰로지 군의 테이트(Tate)와 다른 사람이다. 축약 높이 h(M)(`strongly-normalizing-term`)은 에르브랑 몫 h(A) 가 아니다.
 - 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: 그 강의의 **사영표현**(`projective-representations-of-a-quiver`, 붙여 쓴다)은 올림이 있는 퀴버의 표현이고 여기의 **사영 표현**(`projective-representation`)과 관계없다. 확대의 동치와 갈라짐(`first-extension-space-of-representations`)도 표현의 것이고 군의 확대의 것이 아니다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: 거기의 **res_V** 는 열린집합으로의 제한(`restriction-and-zero-extension-in-l2`)이고 부분군으로의 제한이 아니다. **단면**은 좌표 하나를 고정해 얻는 𝐋² 의 원소이다. 𝐇^k(Ω) 는 소볼레프 공간이고 코호몰로지가 아니다.
 
 ## 번호로 인용하기 좋은 사실
 

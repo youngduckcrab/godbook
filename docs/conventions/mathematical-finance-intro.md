@@ -129,6 +129,7 @@
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`): 상태를 **복제한다**(`no-cloning-theorem`)와 청구권을 복제한다는 다르다. 그 강의의 **놀이**는 두 사람이 한편인 것이고 켈리 기준의 놀이는 되풀이하는 내기이다.
 - 마르코프 연쇄(`markov-chains.md`): 연쇄의 상태는 시각마다 움직이지만 시장의 **상태** ω 는 처음부터 끝까지의 일 하나이다.
 - 거리공간과 완비성(`metric-spaces-and-completeness.md`): 완비 거리공간과 완비 시장은 이름만 같다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`): 매끄럽게 하는 핵 **ϱ_ε**(`mollification-in-l2`)은 위험측도 ϱ 가 아니다. **장벽함수**(`boundary-continuity-by-barriers`)는 옵션의 장벽과 관계없다.
 
 ## 증명되어 번호로 인용하는 것
 

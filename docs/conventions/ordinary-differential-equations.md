@@ -49,6 +49,7 @@
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 미분체 안의 **기본해 행렬**과 **론스키안** Wr(`wronskian-over-a-differential-field`)은 시각의 함수가 아니라 체의 원소로 된 것이다. `fundamental-matrix`, `wronskian` 과 식이 같고 대상이 다르며 별칭이 겹친다. 복소 변수의 것은 `linear-equations-on-a-disk` 에 있다. **리우빌 해**·**리우빌 확대**(`liouvillian-extension`)는 리우빌 공식과 관계없다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 강체의 **오일러 방정식**(`euler-rigid-body-equations`) 𝖨x′ = 𝖨x × x 는 여기의 코시–오일러 방정식(`order-n-linear-equation-examples`)과 다르다. 그 강의의 **상태공간**(`newton-equation-of-motion`)은 자리와 속도의 집합 Q⌢ℝᴺ 이다.
 - 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: **보통점**과 **확정 특이점**(`equation-with-a-regular-singular-point`)은 계수의 급수로 정한다. 코시–오일러 방정식은 그 항목의 (5)에 같은 이름의 특별한 경우로 나온다. 스투름 비교 정리는 `sturm-comparison-theorem` 이다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: **𝖣_j u**, **𝖣u** 는 𝐋² 의 원소의 약한 도함수(`weak-derivative`)이고 여기의 미분 사상 𝖣 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

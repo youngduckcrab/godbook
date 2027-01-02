@@ -76,6 +76,7 @@
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의는 변수를 **(t, q, v, p)** 로 쓰고 이것이 여기의 (x, y, p, z) 이다. 그 강의의 p 는 운동량이고 여기의 p 는 기울기이다. **라그랑지언** ℒ(`natural-lagrangian`)은 처음 상태를 주고 푸는 방정식의 것이고, 극값곡선과의 관계는 그 (1)이다. **완전적분**(`complete-integral-in-several-variables`)은 미지함수가 여럿인 것이다. 그 강의의 **작용**(`action-angle-coordinates`)은 좌표의 이름이고 여기의 작용(적분)이 아니다. 매인 운동의 **구속 승수**(`constraint-force-and-existence`)는 시각의 함수이고 적분 제약의 승수는 수이다.
 - 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: \mathscr{Y}_n(`orthogonality-of-spherical-harmonics`)은 n차 구면조화함수의 공간이고 허용함수의 집합 \mathscr{Y} 가 아니다. 그 강의의 **정류점**(`stationary-phase`)은 위상 함수의 도함수가 0 인 점이다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 여기의 **켤레점**(`conjugate-point`)은 그래프인 극값곡선의 것이고, 그 강의의 것은 늘 "측지선을 따른 켤레점"(`conjugate-points-along-a-geodesic`)이라 한다. **야코비 방정식**·**둘째 변분**도 거기서는 리만 다양체의 측지선의 에너지에 대한 것이다(`jacobi-field`, `second-variation-of-energy`). 변분의 매개변수는 거기서 s 이다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: **약한 도함수·약한 해**의 "약한"은 약한 극소와 관계없다. 경계값의 에너지 𝓔(g)(`boundary-values-of-finite-energy`)는 초과함수 𝓔_L 이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -29,6 +29,7 @@
 - 조르당 곡선 정리와 평면의 위상(`plane-topology.md`)과 겹치는 것: 그 강의의 **연속 로그**(`continuous-logarithm`)는 `winding-number` (3)의 것을 아무 위상공간 위의 함수로 넓힌 것이다. 감는 수 W(γ, a) 는 그대로 쓰고 닫힌 경로열과 그 유한 열의 W(Γ, a), W(𝚪, a) 로 넓힌다. 부채꼴 W(z; r, u, u′), W_𝔰(d, r) 은 감는 수가 아니다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 매끄러운 호모토피(`smooth-homotopy`)는 **시각이 앞**(te₁ ⌢ x)이고 `homotopy-of-maps` 는 시각이 뒤이다. 별칭 "보르수크–울람 정리"가 `odd-maps-of-circle` 과 `borsuk-ulam-theorem`(모든 차원)에 다 있다. 이 강의의 것은 "1차원 보르수크–울람 정리"라고 적는다. **법 2 감음수** W₂(f, z)(`mod-2-winding-number`)는 0 이나 1 이고 감는 수 W(γ, a) 와 잇는 진술이 없다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: **"고리"의 예외**. 이 사이트는 닫힌 연속 경로를 고리라 부르지 않지만, 그 강의만 `homotopy-of-nearby-loops` 에서 α(0) = α(1) 인 연속 경로를 **고리**라 정의해 쓴다(가장 짧은 고리, 측지선 고리). 뒤 강의가 이 말을 쓰려면 그 항목을 링크한다. **자유 호모토피**(끝점을 고정하지 않고 도중의 경로가 모두 닫혀 있는 것)도 그 항목에 있고, 경로 호모토피와 잇는 것은 그 (2)이다. 토러스의 고리의 **감는 쌍**(`closed-geodesic-examples` (1)(ii))은 감는 수와 다르다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: **경계 자취**(`slices-and-boundary-trace-on-a-box`)는 경계에서의 값을 읽는 사상이고 호모토피에서 x 의 자취와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 
