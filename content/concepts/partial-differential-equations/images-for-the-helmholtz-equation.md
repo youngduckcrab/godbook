@@ -24,12 +24,12 @@ $k > 0$이고 $\Phi_k$는 [[fundamental-solution-of-the-helmholtz-equation|헬�
 
 **헬름홀츠 방정식의 영상법**은 벽에 비친 점에 기본해를 하나 더 놓아 벽의 조건을 맞추는 다음 절차이다.
 
-- **쓸 수 있는 때.** 벽이 평면이고 부드럽거나 단단할 때. 영역은 반공간, 두 벽이 수직인 구석, 벌어진 각이 $\pi/m$인 쐐기처럼 [[method-of-images|영상법]]을 쓸 수 있는 것이다.
+- **쓸 수 있는 때.** 벽이 평면이고 부드럽거나 단단할 때. 영역은 반공간, 두 벽이 수직인 구석, 벌어진 각이 $\pi/m$인 쐐기처럼 [[method-of-images|영상법]]을 쓸 수 있는 것이다. 쐐기의 한 벽이 부드럽고 다른 벽이 단단하면 $m$이 짝수일 때에만 쓴다. 두 벽이 수직인 구석은 $m = 2$이므로 벽의 종류가 달라도 된다.
 - **첫째 단계.** 점원 $y$를 벽마다 반사하고, 새 점이 나오지 않을 때까지 되풀이한다.
 - **둘째 단계.** 영역 안에 있는 점이 $y$뿐인지 본다.
 - **셋째 단계.** 부드러운 벽에 반사할 때마다 $-1$을, 단단한 벽에 반사할 때마다 $1$을 곱하여 점마다 $\Phi_k$를 놓고 더한다.
 - **넷째 단계.** 점이 유한 개이면 합은 방사하는 해이다. 무한히 많으면 급수의 수렴을 따로 보아야 한다((5)).
-- **안 되는 때.** 임피던스 벽, 구면((4)), 휜 벽, 벌어진 각이 $\pi/m$이 아닌 쐐기.
+- **안 되는 때.** 임피던스 벽, 구면((4)), 휜 벽, 벌어진 각이 $\pi/m$이 아닌 쐐기, 벌어진 각이 $\pi/m$이고 $m$이 홀수이며 한 벽은 부드럽고 다른 벽은 단단한 쐐기. 마지막 경우에는 같은 점에 곱할 부호가 반사한 차례에 따라 달라진다.
 
 다음이 성립한다.
 
@@ -86,12 +86,12 @@ Let $k > 0$ and let $\Phi_k$ be the fundamental solution of the Helmholtz equati
 
 The **method of images for the Helmholtz equation** is the following procedure, which meets the condition at the wall by adding a fundamental solution at the mirror point.
 
-- **When it applies.** The walls are planes and are soft or hard. The domain is one where the method of images applies: a half-space, a corner with two perpendicular walls, a wedge of opening $\pi/m$.
+- **When it applies.** The walls are planes and are soft or hard. The domain is one where the method of images applies: a half-space, a corner with two perpendicular walls, a wedge of opening $\pi/m$. If one wall of the wedge is soft and the other is hard, it applies only for even $m$. A corner with two perpendicular walls is the case $m = 2$, so its walls may be of different kinds.
 - **First step.** Reflect the source $y$ in each wall, and repeat until no new points appear.
 - **Second step.** Check that $y$ is the only one of the points in the domain.
 - **Third step.** Multiply by $-1$ for each reflection in a soft wall and by $1$ for each reflection in a hard wall, put $\Phi_k$ at each point, and add.
 - **Fourth step.** If there are finitely many points the sum is outgoing. If there are infinitely many, convergence has to be examined separately (see (5)).
-- **When it fails.** Impedance walls, spheres (see (4)), curved walls, wedges whose opening is not $\pi/m$.
+- **When it fails.** Impedance walls, spheres (see (4)), curved walls, wedges whose opening is not $\pi/m$, and wedges of opening $\pi/m$ with $m$ odd, one wall soft and the other hard. In the last case the sign for one and the same point depends on the order of the reflections.
 
 The following hold.
 
