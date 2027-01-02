@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Matthew Lorig]
+title: "An Introduction to Financial Derivatives: Open Lecture Notes"
+edition: "arXiv:2611.01355v1"
+year: 2026
+url: https://arxiv.org/abs/2611.01355
+arxiv: "2611.01355"
+access: open
+license: CC BY-SA 4.0
+note: "PDF 226쪽. 쪽수는 인쇄 쪽이고 PDF 쪽에서 8 을 뺀 값이다. 머리말에서 엄밀함을 일부러 줄였다고 밝힌다. Theorem 4.1.2(첫째 기본정리), Theorem 4.2.2(둘째 기본정리), Theorem 4.2.5(초과복제 비용)는 진술과 설명만 싣는다. 5장부터는 브라운 운동과 이토 적분을 쓴다. PDF 의 sha256 은 49d8cd318c822708f3ae8ffd88f506c808622ae531c86465b844915e0b1b2cca 이다."

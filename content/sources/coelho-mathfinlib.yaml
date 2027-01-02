@@ -1,0 +1,9 @@
+type: web
+authors: [Raphael Coelho]
+title: "MathFinLib: A Formally Verified Library of Mathematical Finance in Lean 4"
+edition: "커밋 d3e38c603e10d079c1f6f53d51f34116cf25231a"
+year: 2027
+url: https://github.com/formal-applied-math/mathfinlib
+access: open
+license: Apache-2.0
+note: "린 4 로 쓴 형식 증명 모음이다. 위치는 이 커밋의 '파일 경로, 정리 이름, 줄'로 적는다. 측도론의 확률공간 위에서 진술한 정리가 많아, 유한한 상태의 진술과 가정이 다를 수 있다. CITATION.cff 의 판 번호는 4.0.0 이다."

@@ -42,6 +42,7 @@
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 **놀이**(`two-player-game-strategies`)는 두 사람이 한편이고 성공 확률이 하나인 것이라 행렬 게임(`matrix-game`)이 아니다.
 - 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: **최소최대 추정량**(`bayes-and-minimax-estimators`)은 최대 위험이 가장 작은 추정량이고, 행렬 게임의 최소최대 정리를 쓰지 않는다.
 - 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: **강한 분리 조건**(`strongly-separated-attractors`)은 끌개의 조각들이 서로소라는 것이고 볼록집합의 엄격한 분리(`strict-separation-theorem`. 별칭 "강한 분리")와 다르다.
+- 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: w 가 라벨이 붙은 점의 목록을 **분리한다**(`linear-classifier-and-margin`)는 모든 i 에서 y_i⟨w, x_i⟩ > 0 이라는 것으로, 초평면이 원점을 지나고 부등호가 엄격하다. `approximate-minimax-from-hedge` 는 이 강의의 행렬 게임의 값을 되풀이로 어림한다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -120,6 +120,7 @@
 - 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: **글리벤코의 정리**(`glivenko-theorem-for-propositional-logic`)는 고전 논리와 직관주의 논리를 잇는 정리이고 글리벤코–칸텔리 정리와 다르다.
 - 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: Beta(a, b) 는 그 강의 `complex-beta-function` 에서 실수부가 양수인 복소수까지 넓어지고, 양수에서는 이 강의의 것과 같다.
 - 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **적합도**(`selection-equation`, `moran-process`)는 자손을 남기는 정도이고 적합도 검정과 다르다.
+- 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: 그 강의의 **위험**(`supervised-learning-problem`)은 자료분포에서의 손실의 기댓값이고 베이즈 위험·최대 위험과 다르다. **가설**은 입력에서 라벨로 가는 함수, **베이즈 분류기**는 사전밀도를 쓰지 않는 분류기, **편향**(`bias-variance-decomposition`)은 평균 예측과 회귀함수의 차이다. 리지 추정량 b_g(`ridge-risk-with-fixed-design`)는 이 강의의 선형모형 위에 있다.
 
 ## 증명되어 번호로 인용하는 것
 

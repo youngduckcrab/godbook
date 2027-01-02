@@ -69,6 +69,7 @@
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 그 강의의 r ⊕ u(`sipser-lautemann-theorem`)는 길이가 같은 0/1 **단어**를 자리마다 더한 것이고 님 합은 **정수** 사이의 것이다. R^{maj} 는 동전 단어의 토막에 대한 다수결이다.
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 **초가법**(`fekete-lemma`)은 실수열이 a_{m+n} ≥ a_m + a_n 을 만족한다는 말이고 초가법인 협조 게임과 다르다. **상관**(`ergodic-map`)은 상관 균형과 관계없다.
 - 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **복제자 방정식**의 이득 (Ax)_i 는 이 강의의 대칭 게임의 이득이고, 진화적으로 안정한 전략의 정의도 이 강의의 것이다. `replicator-equation` (5)의 α, β 는 `symmetric-game-equilibrium` (4)의 것과 부호가 반대이다. Ψ(`replicator-lotka-volterra-equivalence`)는 퍼텐셜이 아니다.
+- 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: **투표 분류기**(`adaboost`)는 가중합의 부호이고 투표 규칙이 아니다. 그 강의의 정책(`stochastic-bandit-and-regret`)은 혼자 고르는 방법이고 전략이라 부르지 않는다.
 
 ## 증명되어 번호로 인용하는 것
 

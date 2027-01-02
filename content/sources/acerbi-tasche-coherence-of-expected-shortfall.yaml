@@ -1,0 +1,9 @@
+type: paper
+authors: [Carlo Acerbi, Dirk Tasche]
+title: On the coherence of Expected Shortfall
+edition: "arXiv:cond-mat/0104295v5"
+year: 2002
+url: https://arxiv.org/abs/cond-mat/0104295
+arxiv: "cond-mat/0104295"
+access: open
+note: "PDF 19쪽. 쪽수는 PDF 쪽이다. X 를 이익으로 두므로 손실은 -X 이고, 수준 α 는 나쁜 쪽 꼬리의 확률이다(손실에 수준 1-α 를 쓰는 글과 맞바꾼다). Proposition 3.1 이 기대부족액의 정합성, Proposition 4.2 가 최소화하는 식이다. arXiv 쪽의 이용 허락은 1991–2003년 제출분의 기본 허락이다. PDF 의 sha256 은 ee6e09d81619caac419bbacc568db17c8fcecc0b3cc4057b5baee653c9e1ecd1 이다."

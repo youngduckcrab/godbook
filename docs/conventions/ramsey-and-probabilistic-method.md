@@ -68,6 +68,7 @@
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 **완전집합**(`bernstein-set`)은 고립점이 없고 공집합이 아닌 닫힌집합이다. `infinite-ramsey-theorem` 의 j_X 는 그 강의의 j_{X,Y} 와 다르다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **다양체의 동질성**(`homogeneity-of-manifolds`)은 점을 옮기는 미분동형이 있다는 것이고 색칠의 동질과 다르다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: **단면곡률에 대한 슈어 정리**(`schur-theorem-on-sectional-curvature`)는 합에 관한 슈어 정리와 다르다.
+- 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: 그 강의의 **무늬**(`shattering-and-growth-function`)는 가설의 값을 늘어놓은 0/1 열이고 색칠의 무늬 (F, g) 와 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

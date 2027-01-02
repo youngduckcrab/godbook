@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Combinatorics/SetFamily/Shatter.lean, Analysis/InnerProductSpace/Reproducing/Basic.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 커밋 d398ba78e05ff0a74c79e701c563e6d7759ec818"
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. Shatter.lean 은 부서지는 집합의 개수로 집합족의 크기를 어림하는 부등식과 사우어–셸라흐 보조정리를, Reproducing/Basic.lean 은 재생핵 힐베르트 공간, 표현자 정리, 커널에서 공간을 만드는 것을 담고 있다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. Shatter.lean 의 저자는 Yaël Dillies, Basic.lean 의 저자는 Hampus Nyberg 와 Yaël Dillies 이다. sha256: Shatter.lean b73b59edd0f95feb9b7bc7cab3a1e2cea9b24fa748447875f0913e50f2fbec70, Basic.lean 4b5a41448df1d0d1d796de5fd12f5224b3a119d0b78c5f98d83708d8e5b5884e."

@@ -1,0 +1,8 @@
+type: lecture-notes
+authors: [Martin Haugh]
+title: "Foundations of Financial Engineering; Quantitative Risk Management: Lecture Notes"
+edition: "저장소 커밋 d3fd6c1d45af50025c42f95ca96550f8a1de223a"
+year: 2016
+url: https://github.com/martin-haugh/martin-haugh.github.io
+access: open
+note: "문서마다 파일이 다르고 쪽수를 1 부터 센다. 쪽수는 인쇄 쪽이고 PDF 쪽과 같다. 위치는 '파일 이름, 번호, 쪽'으로 적는다. files/FoundationsFE 의 MartingalePricingDiscreteModels.pdf(30쪽, sha256 ac3daf523debb460b5c52490a69e88ee668039695d23ba757ccbef4ed1b58b16), DeterministicCashFlows.pdf(16쪽, 2015년, bdd9ea37287d1eb3d3ada2124fc88c626c44caba340d62ec704660db0375e816), MeanVariance-CAPM.pdf(7쪽, e961c9e3fdffe7eeee964de3ecbe8f6db6af8ac593ffd78af8234baae6524714), for_swap_fut-options.pdf(16쪽, 6a3caf17b5eb58b25a68e5758bb1885d94d1d7ce4174b3f13319f2d442c5bd02), BlackScholes.pdf(12쪽, a84225df571d081f2eb2079d8e1160d51af50c72e4fd2c52f5073ac39d6884bb)와 files/QRM 의 RiskMeasures.pdf(9쪽, e9e6bf7bdf904c1b25d40cfd0d85bc8b7abf162445998a4fe15f3b596da173f0), AssetAlloc-and-RiskManagement.pdf(16쪽, 5a64fd44ae7561e71cdb30aa9ee5019fb0dd0303583d330c305157acf4c15b3a)를 쓴다. 뒤의 파일은 MeanVariance-CAPM.pdf 와 같은 내용을 담지만 식의 번호가 다르다. 문서에 이용 허락 표시가 없다. 저장소의 LICENSE 파일(MIT)은 Michael Rose 의 웹사이트 틀에 대한 것이다."

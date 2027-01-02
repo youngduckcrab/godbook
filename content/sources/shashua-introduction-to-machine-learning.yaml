@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Amnon Shashua]
+title: "Introduction to Machine Learning: Class Notes 67577"
+edition: arXiv:0904.3664v1
+year: 2009
+url: https://arxiv.org/abs/0904.3664
+arxiv: "0904.3664"
+access: open
+license: arXiv 비독점 배포 허가 (arXiv 초록 쪽의 라이선스 표시)
+note: "학습이론 입문에서 서포트 벡터 기계의 쌍대 문제(4장)와 표본을 두 번 뽑는 논법(9장)의 근거로 쓴다. 글을 옮기지 않고 진술과 증명의 길을 견주는 근거로만 쓴다. PDF 109쪽이고 본문의 인쇄 쪽 = PDF 쪽 − 4. PDF sha256 0778093a6348209350a576cedcd0e8648cd5827dae906338890657011592cbf1."

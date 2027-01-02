@@ -1,0 +1,10 @@
+type: paper
+authors: [Yuval Filmus, Steve Hanneke, Idan Mehalel, Shay Moran]
+title: "Optimal Prediction Using Expert Advice and Randomized Littlestone Dimension"
+edition: arXiv:2302.13849v4 (2025-12-17)
+year: 2025
+url: https://arxiv.org/abs/2302.13849
+arxiv: "2302.13849"
+access: open
+license: arXiv 비독점 배포 허가 (arXiv 초록 쪽의 라이선스 표시)
+note: "학습이론 입문에서 리틀스톤 차원, 부서지는 나무, 표준 최적 알고리즘(3.1절과 4절)의 근거로 쓴다. 정리 4.1 은 진술만 있고, 증명의 생각은 3.1절에 있다. 글을 옮기지 않고 진술과 증명의 길을 견주는 근거로만 쓴다. PDF 43쪽이고 인쇄 쪽 = PDF 쪽. PDF sha256 02ea2b07caedfa8a76a191ed9697fe33203d91f2c52edcd7b24a4f38825baf26."

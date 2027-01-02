@@ -1,0 +1,10 @@
+type: paper
+authors: ["Samuel Amstutz", "Peter Gangl"]
+title: "Toplogical derivative for nonlinear magnetostatic problem"
+edition: arXiv:1811.08715v1 (2018년 11월 21일)
+year: 2018
+url: https://arxiv.org/abs/1811.08715
+arxiv: "1811.08715"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "인쇄 쪽 = PDF 쪽. 제목의 철자(Toplogical)는 문서에 적힌 그대로이다. 표지의 날짜(2022년 3월 5일)는 컴파일한 날로 보여 연도는 arXiv 등록 연도로 적었다. 위상미분의 정의와, 디리클레 조건에서는 크기의 함수가 달라진다는 설명이 p.2 에 있다."

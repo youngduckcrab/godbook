@@ -1,0 +1,10 @@
+type: paper
+authors: ["Phillip Baumann", "Kevin Sturm"]
+title: "Adjoint based methods to compute higher order topological derivatives with an application to elasticity"
+edition: arXiv:2107.09426v1 (2021년 7월 20일)
+year: 2021
+url: https://arxiv.org/abs/2107.09426
+arxiv: "2107.09426"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "인쇄 쪽 = PDF 쪽. 수반 상태를 쓰는 세 방법(섭동된 수반, 평균 수반, 델푸르의 방법)을 추상적인 라그랑지언으로 견준 논문이다. 수반 방정식의 오른쪽에 음의 부호가 있어 이 사이트의 수반 상태와 부호가 반대이다."

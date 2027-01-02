@@ -1,0 +1,8 @@
+type: lecture-notes
+authors: [Percy Liang]
+title: "CS229T/STAT231: Statistical Learning Theory (Winter 2016)"
+edition: 2018-12-25 에 마지막으로 고친 판
+year: 2018
+url: https://raw.githubusercontent.com/percyliang/cs229t/master/lectures/notes.pdf
+access: open
+note: "학습이론 입문에서 위험과 경험위험, 유한 가설류, 라데마허 복잡도, VC 차원, 안정성, 커널의 주된 근거로 쓴다. 라이선스 표시를 찾지 못했다. 글을 옮기지 않고 진술과 증명의 길을 견주는 근거로만 쓴다. 예 12 의 안정성 상수 C²/(λn) 은 그 문서의 정의 15(한 자료를 바꾸는 안정성)에서는 성립하지 않는다(n = 1, λ = 2, x = 1 인 힌지 손실에서 차이가 1 이다). PDF 215쪽이고 인쇄 쪽 = PDF 쪽. PDF sha256 dc1c6ae4a1f71f04a0e639823a5c9e1001f1f7c2eff56d14247f372f0b9e99ef."
