@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Pavel Mnev]
+title: "Lecture Notes on Torsions"
+edition: "arXiv:1406.3705v1 (2014-06-14)"
+year: 2014
+url: https://arxiv.org/abs/1406.3705
+arxiv: "1406.3705"
+access: open
+license: "arXiv 비독점 배포 허가(열린 라이선스가 아니다)"
+note: "인쇄 쪽 = PDF 쪽(PDF 40쪽의 머리글이 40). 렌즈공간의 정의(정의 6.1, 37쪽)와 세포 분할·세포 사슬 복합체(6.2–6.3절, 39–40쪽)에 쓴다. 문장을 옮기지 않는다. PDF 의 sha256 은 7555be8a96d944d0eea2c1c838e46a2f3ecf3a7b2e84fe4537abfb0e1d9dc97d."
