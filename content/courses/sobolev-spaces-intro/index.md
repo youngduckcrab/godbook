@@ -6,7 +6,7 @@ level: undergrad
 order: 102
 track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, hilbert-spaces-intro, partial-differential-equations, mathematical-statistics-intro, special-functions-intro, combinatorics-and-graphs, lebesgue-integration, differential-geometry-of-surfaces, geometry-of-numbers-intro, polynomials-fields-and-galois, complex-linear-algebra, discrete-probability]
-status: in-progress
+status: complete
 planned_units: []
 ---
 
