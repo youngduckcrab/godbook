@@ -32,7 +32,7 @@ added: 2027-01-02
 다양체와 좌표 공은 [[abstract-smooth-manifold|매끄러운 다양체]]의 것이고, 매끄러운 사상과 국소 미분동형은 [[smooth-map-between-abstract-manifolds|다양체 사이의 매끄러운 사상]]의 것이다. $M$은 $m$차원 다양체이고 군 $\Gamma$가 $M$에 [[group-action|작용]]한다고 하자. $\gamma \in \Gamma$와 $O \subseteq M$에 대하여 $\gamma \cdot O = \{\gamma \cdot p : p \in O\}$로 쓰고, $e$는 $\Gamma$의 항등원이다. 모든 $\gamma \in \Gamma$에서 $p$를 $\gamma \cdot p$로 보내는 $\theta(\gamma) : M \to M$이 매끄러울 때 $\Gamma$가 $M$에 **미분동형으로 작용한다**고 한다. $\theta(\gamma^{-1})$이 역함수이므로 이때 $\theta(\gamma)$는 미분동형이다. 다음 두 조건을 생각한다.
 
 - (가) 작용이 [[covering-from-a-group-action|판을 가르는 작용]]이다. 곧 모든 $p \in M$에 대하여 $p \in O$이고 $e$가 아닌 모든 $\gamma$에서 $\gamma \cdot O \cap O = \emptyset$인 열린집합 $O$가 있다.
-- (나) 궤도가 서로 다른 모든 $p, q \in M$에 대하여 $p \in O$, $q \in O'$이고 모든 $\gamma$에서 $\gamma \cdot O \cap O' = \emptyset$인 열린집합 $O$, $O'$이 있다.
+- (나) 궤도가 서로 다른 모든 $p, p' \in M$에 대하여 $p \in O$, $p' \in O'$이고 모든 $\gamma$에서 $\gamma \cdot O \cap O' = \emptyset$인 열린집합 $O$, $O'$이 있다.
 
 궤도공간 $\Gamma \backslash M$에는 몫위상을 주고, $q : M \to \Gamma \backslash M$을 표준 몫사상이라 하자.
 
@@ -47,7 +47,7 @@ $\Gamma$가 $M$에 미분동형으로 작용한다고 하면 다음이 성립한
 :::
 
 :::english
-Let a group $\Gamma$ act on an $m$-manifold $M$ by diffeomorphisms, meaning that every $p \to \gamma \cdot p$ is smooth. Consider: (a) every $p$ has an open neighbourhood $O$ with $\gamma \cdot O \cap O = \emptyset$ for all $\gamma \ne e$; (b) points $p, q$ in different orbits have open neighbourhoods $O$, $O'$ with $\gamma \cdot O \cap O' = \emptyset$ for all $\gamma$. Let $q : M \to \Gamma \backslash M$ be the quotient map onto the orbit space.
+Let a group $\Gamma$ act on an $m$-manifold $M$ by diffeomorphisms, meaning that every $p \to \gamma \cdot p$ is smooth. Consider: (a) every $p$ has an open neighbourhood $O$ with $\gamma \cdot O \cap O = \emptyset$ for all $\gamma \ne e$; (b) points $p, p'$ in different orbits have open neighbourhoods $O$, $O'$ with $\gamma \cdot O \cap O' = \emptyset$ for all $\gamma$. Let $q : M \to \Gamma \backslash M$ be the quotient map onto the orbit space.
 
 1. (Quotient manifold) Under (a) and (b), $\Gamma \backslash M$ has exactly one smooth structure of dimension $m$ for which $q$ is a local diffeomorphism. With it $\Gamma \backslash M$ is the **quotient manifold**, and $q$ is a covering map.
 2. (Maps out of the quotient) Under (a) and (b), $F : \Gamma \backslash M \to N$ is smooth exactly when $F \circ q$ is smooth, and a smooth $\Gamma$-invariant $G : M \to N$ factors uniquely as $F \circ q$ with $F$ smooth.

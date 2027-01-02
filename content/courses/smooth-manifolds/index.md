@@ -8,7 +8,6 @@ track: 해석
 requires: [algebraic-varieties-intro, analysis-intro, differential-topology-intro, discrete-probability, free-groups-and-covering-spaces, group-actions-and-sylow, homotopy-and-fundamental-group, language-of-math, lebesgue-integration, linear-algebra, linear-algebra-2, linear-algebra-3, matrix-groups-and-lie-algebras, multivariable-analysis, multivariable-analysis-2, number-theory-intro, representation-theory-2, riemann-integral, riemannian-geometry-intro, simplicial-homology-2, topology-2, topology-intro]
 status: in-progress
 planned_units:
-  - 벡터장과 흐름
   - 프로베니우스 정리와 리 군
   - 다양체 위의 미분형식
   - 방향과 적분
