@@ -6,8 +6,8 @@ level: grad
 order: 115
 track: 해석
 requires: [fourier-series, discrete-probability, modular-forms-intro, complex-linear-algebra, polynomials-fields-and-galois, geometry-of-numbers-intro, differential-geometry-of-surfaces, calculus-of-variations-intro, language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, multivariable-analysis, multivariable-analysis-2, differential-forms-and-stokes, differential-topology-intro, ordinary-differential-equations, convexity-and-linear-programming, fourier-transform-and-zeta, stirling-and-de-moivre-laplace, random-walks-and-electric-networks, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations, heat-equation, vector-calculus, differential-geometry-of-curves, lebesgue-integration, simplicial-homology-2, schrodinger-equation]
-status: in-progress
-planned_units: [방법 고르기]
+status: complete
+planned_units: []
 ---
 
 꿀은 숟가락에서 천천히 늘어지며 흘러내리고, 수도꼭지를 세게 튼 물은 어지럽게 튑니다. 둘을 지배하는 법칙은 같습니다. 유체의 작은 조각마다 뉴턴의 운동 법칙을 적고, 이웃한 조각끼리 미끄러질 때 생기는 마찰을 더하고, 부피가 변하지 않는다는 조건을 붙이면 나비에–스토크스 방정식이 됩니다. 모르는 것은 자리와 시각마다의 속도 $u$와 압력 $p$입니다.
@@ -20,7 +20,9 @@ planned_units: [방법 고르기]
 
 공간의 점은 $x \in \mathbb{R}^n$이고 대개 $n$은 $2$나 $3$이며, 시각은 마지막 변수 $t$입니다. $\nu$는 동점성계수입니다. 다른 강의에서 바깥쪽 단위법벡터를 $\nu$로 적었으므로 여기서는 그것을 $\hat{n}$으로 적습니다. $|v|$는 $\mathbb{R}^n$의 벡터의 길이이고 $\lVert v \rVert$는 함수의 크기입니다. 첫 단원 뒤로는 밀도를 $1$로 둡니다.
 
-할 수 있는 것과 없는 것을 미리 적어 둡니다. 르레–호프 약한 해의 존재는 2차원과 3차원의 모든 유계 열린집합과 주기 상자에서 증명합니다. 유일성은 2차원에서 증명하고, 3차원에서는 둘 가운데 하나가 더 좋은 해일 때에만 증명합니다. 매끄러운 해의 이론은 주기 상자에서만 다룹니다. 벽이 있는 영역에서는 스토크스 방정식의 해가 경계까지 매끄럽다는 정리가 필요한데 이 강의는 그것을 증명하지 않고, 전체 공간도 따로 다루지 않습니다. 벽이 있는 영역의 시각에 따르는 약한 해에 대해서는 압력을 만들지 않습니다. 프란틀의 경계층 방정식은 형식 계산으로 이끌어 낼 뿐 해의 존재를 말하지 않고, 점성이 없는 오일러 방정식의 해는 있다고 가정할 때만 씁니다. 압축되는 유체, 난류의 통계 이론, 물의 겉면처럼 움직이는 경계, 3차원의 유한요소는 다루지 않습니다.
+할 수 있는 것과 없는 것을 미리 적어 둡니다. 르레–호프 약한 해의 존재는 2차원과 3차원의 모든 유계 열린집합과 주기 상자에서 증명합니다. 유일성은 2차원에서 증명하고, 3차원에서는 둘 가운데 하나가 더 좋은 해일 때에만 증명합니다. 3차원의 르레–호프 약한 해가 처음 속도와 힘만으로 정해지는지는 이 강의가 답하지 않습니다. 전체 공간 $\mathbb{R}^3$에서는 힘이 없을 때에도 처음 속도가 같은 르레–호프 약한 해가 무한히 많은 예가 있다는 컴퓨터 보조 증명이 프리프린트(Hou, Wang, Yang, arXiv:2509.25116)로 나와 있습니다. 이 사이트는 그 증명을 확인하지 않았고, 유일하다는 것도 유일하지 않다는 것도 증명하지 않습니다.
+
+매끄러운 해의 이론은 주기 상자에서만 다룹니다. 거기서 2차원의 해는 언제까지나 매끄럽다는 것을 증명하지만, 3차원에서는 처음 속도가 작을 때에만 증명합니다. 처음 속도가 클 때의 답은 풀리지 않은 문제입니다. 벽이 있는 영역에서는 스토크스 방정식의 해가 경계까지 매끄럽다는 정리가 필요한데 이 강의는 그것을 증명하지 않고, 전체 공간도 따로 다루지 않습니다. 벽이 있는 영역의 시각에 따르는 약한 해에 대해서는 압력을 만들지 않습니다. 프란틀의 경계층 방정식은 형식 계산으로 이끌어 낼 뿐 해의 존재를 말하지 않고, 점성이 없는 오일러 방정식의 해는 있다고 가정할 때만 씁니다. 수치 방법의 단원에서 계산한 흐름이 참해에 다가간다는 것을 증명하는 것은 스토크스 방정식의 크루제–라비아르 요소와 주기 상자의 투영법입니다. 정상해가 둘인 예에서 그것이 나타나는 속도의 크기와 같은 수는 계산한 값일 뿐 정리가 아닙니다. 압축되는 유체, 난류의 통계 이론, 물의 겉면처럼 움직이는 경계, 3차원의 유한요소는 다루지 않습니다.
 
 내용은 Thierry Schoeffel 의 유체역학 강의록(출처 항목 `schoeffel-fluid-mechanics`), Martin Bazant 의 한 방향 흐름에 관한 논문(`bazant-unidirectional-flows`), Yasunori Maekawa 와 Anna Mazzucato 의 점성이 사라지는 극한에 관한 글(`maekawa-mazzucato-inviscid-limit`)과 여러 강의록, 논문을 함께 봅니다. 출처와 진술이나 증명이 다른 곳은 각 항목의 출처 메모에 적습니다.
 
