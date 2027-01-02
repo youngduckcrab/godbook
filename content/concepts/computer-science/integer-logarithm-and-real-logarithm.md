@@ -13,11 +13,19 @@ sources:
   - ref: morin-open-data-structures
     loc: "Exponentials and Logarithms, latex/intro.tex:407–471"
     checked: original
-    note: "출처는 log_b k 를 b^x = k 인 x 로 정하고 밑 바꾸기 log_b k = log_a k / log_a b 를 적는다. 이 항목은 자연로그의 비로 정하며, 실수 거듭제곱의 정의에 의해 두 정의는 같은 수를 준다. 정수 로그와의 비교와 증명은 이 사이트가 적은 것이다."
+    note: "출처는 log_b k 를 b^x = k 인 x 로 정하고 밑 바꾸기 log_b k = log_a k / log_a b 를 적는다(461–466줄). 이 항목은 자연로그의 비로 정하며, 실수 거듭제곱의 정의에 의해 두 정의는 같은 수를 준다. (1)–(3)은 이 절에서 다루지 않는다."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "An Analysis of the Binary Search Algorithm, src/S84.xml:117"
+    loc: "An Analysis of the Binary Search Algorithm, src/S84.xml:117, 173–188; Review of Logarithms, src/S84.xml:119–169"
     checked: original
-    note: "출처는 2^{r−1} ≤ n < 2^r 인 r 을 ⌊log₂ n⌋ + 1 로도 적을 수 있다고 말한다. (1)의 첫 문장이 이것을 밑 b 에서 적은 것이다."
+    note: "출처는 2^{r−1} ≤ n < 2^r 인 r 을 ⌊log₂ n⌋ + 1 로도 적을 수 있다고 말하고, 세 변에 밑이 2 인 로그를 취해 이것을 보인다. (1)의 첫 문장이 이것을 밑 b 에서 적은 것이고 증명의 방법도 같다. 출처는 밑이 b 인 로그가 밑이 2 인 로그를 log₂ b 로 나눈 것이라는 정리를 증명하고 log₂ 10 의 어림값 3.32192 를 적는다. 예시 '밑을 바꾸면 상수배'의 비와 같은 수이다."
+  - ref: erickson-algorithms
+    loc: "1.7절 Recursion Trees, p.33"
+    checked: original
+    note: "재귀 나무의 잎의 수를 세며 r^{log_c n} = n^{log_c r} 을 적는다. (2)의 등식과 같다(출처의 r, c 가 이 항목의 a, b 이다)."
+  - ref: barak-introduction-tcs
+    loc: "Some rules of thumb for Big-O notation, lec_00_1_math_background.md:629"
+    checked: original
+    note: "양의 상수 a, ε 에 대해 (log n)^a = o(n^ε) 이라고 증명 없이 적는다. (3)은 a = 1 인 경우를 O 로 적은 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

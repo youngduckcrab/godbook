@@ -11,9 +11,9 @@ requires: [master-theorem, integer-logarithm-and-real-logarithm, asymptotic-nota
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "1.7절 Recursion Trees, p.32–33"
+    loc: "1.7절 Recursion Trees, p.32–33; 1.9절 Fast Multiplication, p.41; 9.7절 Funny Matrix Multiplication, p.317"
     checked: original
-    note: "출처는 나무의 잎의 수를 r^L = r^{log_c n} = n^{log_c r} 로 적고 셋째 경우의 답을 O(n^{log_c r}) 로 쓴다(출처의 r, c 가 이 항목의 a, b 이다). 세 경우를 d 와 log_b a 의 비교로 적은 (1)과 (3)은 이 사이트가 적은 것이다."
+    note: "출처는 나무의 잎의 수를 r^L = r^{log_c n} = n^{log_c r} 로 적고 셋째 경우의 답을 O(n^{log_c r}) 로 쓴다(출처의 r, c 가 이 항목의 a, b 이다). 세 경우를 d 와 log_b a 의 비교로 적은 (1)과 (3)은 이 사이트가 적은 것이다. 예시 '지수 $\\log_2 3$을 분수로 가두기'의 지수는 p.41 에서 1.58496 으로, 확인 질문의 log₂ 7 은 p.317 에서 2.807355 로 어림한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

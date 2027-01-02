@@ -11,9 +11,13 @@ requires: [function, algorithm-and-step-count, integer-logarithm, floor-function
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "1.4절 Mergesort 의 Analysis, p.28; 1.7절 Recursion Trees 의 Ignoring Floors and Ceilings Is Okay, Honest, p.34–35"
+    loc: "1.4절 Mergesort 의 Analysis, p.28; 1.6절 The Pattern, p.31; 1.7절 Recursion Trees 의 Ignoring Floors and Ceilings Is Okay, Honest, p.34–35"
     checked: original
-    note: "출처는 크기가 ⌈n/2⌉ 과 ⌊n/2⌋ 인 두 문제로 나누는 병합 정렬의 점화식을 적고, 함수의 변수를 옮겨 새 함수를 만드는 방법(domain transformation)으로 바닥과 천장을 없앤다. 이 항목은 그 대신 깊이마다 크기의 범위를 정수의 부등식으로 정해 바닥과 천장을 그대로 둔 채 다룬다. (1)–(5)의 진술과 증명은 이 사이트가 적은 것이다."
+    note: "출처는 크기가 ⌈n/2⌉ 과 ⌊n/2⌋ 인 두 문제로 나누는 병합 정렬의 점화식을 적고, 함수의 변수를 옮겨 새 함수를 만드는 방법(domain transformation)으로 바닥과 천장을 없앤다. 이 항목은 그 대신 깊이마다 크기의 범위를 정수의 부등식으로 정해 바닥과 천장을 그대로 둔 채 다룬다. (1)–(5)의 진술과 증명은 이 사이트가 적은 것이다. 나누고, 맡기고, 모으는 세 단계를 분할 정복이라 부르는 설명은 1.6절에 있다."
+  - ref: doerr-levasseur-applied-discrete-structures
+    loc: "An Analysis of the Binary Search Algorithm, src/S84.xml:46–117; Analysis of Bubble Sort and Merge Sort, src/S84.xml:262–289"
+    checked: original
+    note: "출처는 이진 탐색에서 T(n) = 1 + T(⌊n/2⌋) 을, 병합 정렬에서 T(n) = n + T(⌊n/2⌋) + T(⌈n/2⌉), T(1) = 0 을 바닥과 천장을 그대로 둔 채 적는다. 둘째 것은 예시 '열셋을 반씩 나누며 비용 더하기'의 점화식에서 처음 값만 다르다. 첫째 것은 T(20) 을 묻는 확인 질문에서 천장을 바닥으로 바꾼 점화식과 처음 값만 다르다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

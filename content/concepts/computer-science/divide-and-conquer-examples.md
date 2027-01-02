@@ -11,13 +11,21 @@ requires: [master-theorem, divide-and-conquer-recurrence, asymptotic-notation, i
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "1.7절 Recursion Trees, p.33–34; 1.8절 Linear-Time Selection, p.38–39; Exercises, Recursion Trees, p.49 (6–8번)"
+    loc: "1.7절 Recursion Trees, p.33–34; 1.8절 Linear-Time Selection, p.38–39; Exercises, Recursion Trees, p.49 (6–8번); 1.9절 Fast Multiplication, p.41; 1.10절 Exponentiation, p.43"
     checked: original
-    note: "(1)의 점화식들은 연습문제 6과 같은 꼴이고, (3)은 연습문제 8의 (m) M(n) = 2M(n/2) + O(n log n) 과 같은 꼴을 바닥과 천장으로 적은 것이다. (4)는 p.38 의 점화식 T(n) ≤ T(n/5) + T(7n/10) + O(n) 을 일반 비율로 적은 것이고, 출처는 깊이별 합이 등비수열로 줄어든다는 것으로 푼다. (3)과 (4)의 상수와 귀납법에 의한 증명은 이 사이트가 적은 것이다."
+    note: "(1)의 점화식들은 연습문제 6과 같은 꼴이고, 그 가운데 (v)는 연습문제 6의 H(n), (iii)은 p.33 의 병합 정렬, (iv)는 p.41 의 카라추바 곱셈의 점화식에 해당한다. p.43 의 거듭제곱 T(n) ≤ T(n/2) + 2 는 (i)과 같은 꼴이다. (3)은 연습문제 8의 (m) M(n) = 2M(n/2) + O(n log n) 과 같은 꼴을 바닥과 천장으로 적은 것이다. (4)는 p.38 의 점화식 T(n) ≤ T(n/5) + T(7n/10) + O(n) 을 일반 비율로 적은 것이고, 출처는 깊이별 합이 등비수열로 줄어든다는 것으로 푼다. p.39 는 마지막 항이 8n/5 일 때 같은 방법으로 상한 16n 을 얻는데, (4)의 상수에 c = 8/5 를 넣은 값과 같다. 예시 '오분의 일과 십분의 칠'은 p.38 의 점화식에서 마지막 항을 n 으로 둔 것이다. 크기의 합이 줄지 않는 p.33 과 p.39 의 T(n) ≤ T(n/3) + T(2n/3) + O(n) 은 반례 '크기의 합이 줄지 않으면 (4)의 결론이 깨지는 예'와 같은 발상이다. (3)의 상수와, (3)과 (4)의 귀납법에 의한 증명은 이 사이트가 적은 것이다."
   - ref: erickson-algorithms
     loc: "9.7절 Funny Matrix Multiplication, p.317"
     checked: original
-    note: "슈트라센의 방법에 관한 역사 서술의 근거이다."
+    note: "슈트라센의 방법에 관한 역사 서술의 근거이다. (1)의 (vi)의 작은 문제 일곱 개가 여기서 나오고, 출처는 실행 시간을 O(n^{lg 7}) 으로 적는다."
+  - ref: doerr-levasseur-applied-discrete-structures
+    loc: "An Analysis of the Binary Search Algorithm, src/S84.xml:46–117; Analysis of Bubble Sort and Merge Sort, src/S84.xml:262–289; 8.4절 연습문제 7번의 (b), src/S84.xml:449–468, 8번과 그 답, src/S84.xml:470–493; 5.1절, src/S51.xml:185–186"
+    checked: original
+    note: "이진 탐색의 T(n) = 1 + T(⌊n/2⌋) 은 (1)의 (i), 병합 정렬의 T(n) = n + T(⌊n/2⌋) + T(⌈n/2⌉) 은 (iii)의 점화식이고, 연습문제 7번의 (b)는 (ii)를 바닥으로 적은 꼴이다. 8번의 답은 합치기의 비교가 n − 1 번이라는 것을 넣은 점화식을 적는데, 나누는 시간 0.1 을 빼면 (2)와 같다. 5.1절은 행렬의 곱을 정의대로 구하면 곱셈이 n³ 번이라고 적고 슈트라센의 방법을 더 적은 연산의 예로 든다."
+  - ref: morin-open-data-structures
+    loc: "Merge-Sort, latex/sorting.tex:88–89, 120–169"
+    checked: original
+    note: "길이의 합이 n 인 두 목록을 합치는 비교가 많아야 n − 1 번이라는 것에서 병합 정렬의 비교가 많아야 n log n 번임을 n 에 대한 귀납법으로 보인다. (2)의 점화식에서 위쪽을 얻는 것과 같은 내용이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

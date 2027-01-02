@@ -12,7 +12,7 @@ sources:
   - ref: erickson-algorithms
     loc: "0.6절 Analyzing Algorithms, p.14–15"
     checked: original
-    note: "출처는 알고리즘이 맞는 답을 낸다는 것과 빠르다는 것을 모두 증명해야 한다고 적고, 시간은 정해 둔 명령이나 지점을 몇 번 지나는지로 잴 수 있다고 설명한다. 상태의 집합과 다음 상태의 함수로 적은 정의와 (1)–(5)의 진술과 증명은 이 사이트가 적은 것이다."
+    note: "출처는 알고리즘이 맞는 답을 낸다는 것과 빠르다는 것을 모두 증명해야 한다고 적고, 시간은 정해 둔 명령이나 지점을 몇 번 지나는지로 잴 수 있다고 설명한다. 상태의 집합과 다음 상태의 함수로 적은 정의와 (1)–(5)의 증명은 이 사이트가 적은 것이다."
   - ref: morin-open-data-structures
     loc: "The Model of Computation, latex/intro.tex:764–811"
     checked: original
@@ -21,6 +21,10 @@ sources:
     loc: "An Introduction to Complexity Theory 의 Operations, source/s_basics_complexity.ptx:62–66"
     checked: original
     note: "출처는 연산이라는 말을 일부러 엄밀하게 정하지 않고, 컴퓨터마다 다른 상수는 무시할 수 있는 차이로 둔다."
+  - ref: doerr-levasseur-applied-discrete-structures
+    loc: "부록 The Invariant Relation Theorem, src/App-Alg2.xml:51–66; 부록 An Introduction to Algorithms 의 Loops, src/App-Alg1.xml:70–73; 8.4절 연습문제 4번, src/S84.xml:419–433"
+    checked: original
+    note: "출처는 반복문에 들어가기 전에 참이고 한 번 돌 때마다 참으로 남는 관계를 invariant relation 이라 하고, 반복이 끝나면 그 관계가 끝난 뒤에도 참이라는 정리를 반복 횟수에 대한 귀납법으로 보인다. (2)를 반복문의 말로 적은 것이다. 반복문이 끝나지 않을 수도 있다는 주의는 반례 '처음 상태에 따라 멈추지 않는 알고리즘'과 같은 발상이다. 연습문제 4번의 점화식 T(0) = 0, T(n) = 1 + T(⌊n/2⌋) 은 예시 '크기에 대한 재귀로 이진 자릿수 세기'의 함수와 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

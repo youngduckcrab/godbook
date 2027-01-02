@@ -11,9 +11,13 @@ requires: [divide-and-conquer-recurrence, unrolling-divide-and-conquer, tower-of
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "1.7절 Recursion Trees, p.33 (Decreasing, Equal, Increasing 의 세 경우)"
+    loc: "1.7절 Recursion Trees, p.33 (Decreasing, Equal, Increasing 의 세 경우); Exercises, Recursion Trees, p.49 (6, 8번); 색인, p.436"
     checked: original
-    note: "출처는 깊이별 합이 줄 때, 같을 때, 늘 때로 나누어 O(f(n)), O(f(n) log n), O(n^{log_c r}) 를 적는다(출처의 r, c 가 이 항목의 a, b 이다). 본문에서는 마스터 정리라는 이름을 쓰지 않고, 색인에서 이 이름이 재귀 나무로 안내한다. 이 항목은 f 가 n^d (d 는 0 이상인 정수) 크기인 경우로 좁히고, 위쪽과 아래쪽을 모두, 바닥과 천장이 섞인 점화식에서 상수와 함께 증명한다. 예시의 점화식은 출처의 연습문제 6 (p.49)과 같은 꼴이다."
+    note: "출처는 깊이별 합이 줄 때, 같을 때, 늘 때로 나누어 O(f(n)), O(f(n) log n), O(n^{log_c r}) 를 적는다(출처의 r, c 가 이 항목의 a, b 이다). 본문에서는 마스터 정리라는 이름을 쓰지 않고, 색인에서 이 이름이 재귀 나무로 안내한다. 이 항목은 f 가 n^d (d 는 0 이상인 정수) 크기인 경우로 좁히고, 위쪽과 아래쪽을 모두, 바닥과 천장이 섞인 점화식에서 상수와 함께 증명한다. 예시의 점화식은 출처의 연습문제 6 (p.49)과 같은 꼴이다. 확인 질문의 점화식 T(n) = 4T(⌊n/2⌋) + n 은 그 연습문제의 H(n) 을 바닥으로 적은 것이다. 반례 '$f$가 $n^d$의 크기가 아닌 점화식'은 연습문제 8 의 (m) M(n) = 2M(n/2) + O(n log n) 과 같은 꼴이고, 예시 '두 배로 나누는 점화식의 상수'는 p.33 의 병합 정렬의 점화식을 바닥과 천장으로 적은 것이다."
+  - ref: barak-introduction-tcs
+    loc: "lec_00_1_math_background.md:1150–1153"
+    checked: original
+    note: "연습문제는 S_n ≤ 5S_{⌊n/5⌋} + 2n 인 수열이 S_n ≤ 100 n log n 을 만족한다는 것을 귀납법으로 보이게 한다. 부등식으로 주어진 점화식에서 위쪽만 얻는 (5)의 둘째 문장을 a = b = 5, d = 1 에서 적은 꼴이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

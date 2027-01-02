@@ -10,13 +10,17 @@ summary: 큰 정수에서 함수 f 가 함수 g 의 상수배를 넘지 않는 �
 requires: [set, set-operations, function, even-and-odd, equivalence-relation, prime-number, real-number-arithmetic, order-properties-of-reals, absolute-value, archimedean-property, power-of-a-real-number, bernoulli-inequality, sum-over-a-finite-set]
 sources:
   - ref: morin-open-data-structures
-    loc: "Asymptotic Notation, latex/intro.tex:517–600"
+    loc: "Asymptotic Notation, latex/intro.tex:517–640"
     checked: original
-    note: "출처는 O(f(n)) 을 c > 0 과 n₀ 이 있어 n ≥ n₀ 이면 g(n) ≤ c·f(n) 인 함수 g 의 집합으로 정한다. 이 항목의 O 와 같은 꼴이고 글자 f, g 의 구실이 반대이다. 함수의 정의역과 부호를 밝힌 것, 진술 (1)–(7)과 그 증명은 이 사이트가 적은 것이다. 출처가 든 예 5n log n + 8n − 200 처럼 작은 번호에서 음수인 함수도 다룰 수 있게 '결국 음이 아닌 함수'를 정했다. 출처는 같은 절에서 속한다는 것을 등호로 적는 습관을 설명한다."
+    note: "출처는 O(f(n)) 을 c > 0 과 n₀ 이 있어 n ≥ n₀ 이면 g(n) ≤ c·f(n) 인 함수 g 의 집합으로 정한다. 이 항목의 O 와 같은 꼴이고 글자 f, g 의 구실이 반대이다. 함수의 정의역과 부호를 밝힌 것과 (1)–(7)의 증명은 이 사이트가 적은 것이다. 출처가 든 예 5n log n + 8n − 200 처럼 작은 번호에서 음수인 함수도 다룰 수 있게 '결국 음이 아닌 함수'를 정했다. 출처는 같은 절에서 속한다는 것을 등호로 적는 습관을 설명하고, Bachmann 이 1894년에 이미 이 표기를 썼다고 적는다(587–589줄). 역사 절은 이 글을 따른다."
   - ref: keller-trotter-applied-combinatorics
     loc: "The Big \"Oh\" and Little \"Oh\" Notations, source/s_basics_big-oh.ptx:1–4"
     checked: original
     note: "출처는 양의 정수에서 정의된 실숫값 함수 f, g 에 대해 n > n₀ 이면 f(n) ≤ cg(n) 인 상수 c 와 정수 n₀ 이 있을 때 f = O(g) 라고 쓴다. 이 항목은 등호 대신 속한다는 말로 적는다."
+  - ref: barak-introduction-tcs
+    loc: "Asymptotics and Big-O notation, lec_00_1_math_background.md:575–629 (#bigohdef 는 594–600), 연습문제 lec_00_1_math_background.md:1174–1176"
+    checked: original
+    note: "출처는 값이 양수인 함수 F, G 에 대해 n > N₀ 이면 F(n) ≤ a·G(n) 인 자연수 a, N₀ 이 있을 때 F = O(G) 라 하고, Ω 와 Θ 를 이 항목과 같은 방식으로 O 에서 정한다. 등호가 뜻하는 것은 집합에 속한다는 것이라고 설명하며, F ∈ O(G) 로 적는 책도 있다고 알린다. 상수배를 무시해도 된다는 것, 두 함수의 합에서는 큰 쪽만 보면 된다는 것((2)), 다항식에서는 가장 큰 지수만 보면 된다는 것((5))을 증명 없이 적는다. 연습문제는 서로 상대의 O 에 속하지 않는 두 함수의 예를 묻는다((4))."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

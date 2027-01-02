@@ -11,9 +11,13 @@ requires: [divide-and-conquer-recurrence, master-theorem, algorithm-and-step-cou
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "1.9절 Fast Multiplication, p.40–42 (항등식과 FastMultiply 는 p.41)"
+    loc: "1.9절 Fast Multiplication, p.40–42 (항등식과 FastMultiply 는 p.41); 0.2절 Multiplication, p.3–4"
     checked: original
-    note: "항등식과 재귀는 출처의 것이다. 출처는 위쪽 절반의 길이도 ⌈n/2⌉ 로 보아 T(n) ≤ 3T(⌈n/2⌉) + O(n) 을 적고 O(n^{log_2 3}) 이라고 푼다. 이 항목은 위쪽 절반이 ⌊n/2⌋ 자리라는 것을 써서 K(n) = 2K(⌈n/2⌉) + K(⌊n/2⌋) 를 얻고, 두 차의 부호를 따로 떼어 음이 아닌 수만 곱한다. 횟수의 상한과 하한, 덧셈과 뺄셈을 세는 법과 그 상수는 이 사이트가 적은 것이다."
+    note: "항등식과 재귀는 출처의 것이다. 출처는 위쪽 절반의 길이도 ⌈n/2⌉ 로 보아 T(n) ≤ 3T(⌈n/2⌉) + O(n) 을 적고 O(n^{log_2 3}) 이라고 푼다. 이 항목은 위쪽 절반이 ⌊n/2⌋ 자리라는 것을 써서 K(n) = 2K(⌈n/2⌉) + K(⌊n/2⌋) 를 얻고, 두 차의 부호를 따로 떼어 음이 아닌 수만 곱한다. 횟수의 상한과 하한, 덧셈과 뺄셈을 세는 법과 그 상수는 이 사이트가 적은 것이다. 반례 '네 곱을 모두 구하면 이득이 없는 예'는 p.40 의 SplitMultiply 와 같은 방법이고, 출처도 이 방법이 x 의 각 자리와 y 의 각 자리를 모두 곱하는 것이라고 적는다. (3)의 자리마다 곱하는 방법은 0.2절의 격자 곱셈(lattice algorithm)의 식과 같다. 역사 절은 p.40–42 를 따른다."
+  - ref: barak-introduction-tcs
+    loc: "Extended example: Addition and Multiplication, lec_03a_computing_every_function.md:364–369, 연습문제 #eff-multiplication-ex, lec_03a_computing_every_function.md:858–859"
+    checked: original
+    note: "출처는 이진수의 곱을 학교에서 배우는 방법으로 n² 의 상수배 줄의 NAND 프로그램으로 계산할 수 있다고 적고, 카라추바의 방법을 쓰면 O(n^{log₂ 3}) 줄이면 된다고 증명 없이 적는다. 연습문제는 n^{1.9} 의 상수배 줄 이하인 프로그램을 만들게 한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
@@ -145,6 +149,10 @@ $$
 두 자리 수에서 네 번이 세 번이 된 것은 작은 절약입니다. 큰 차이는 되풀이에서 나옵니다. $2^k$자리의 수를 반으로 자르면 $2^{k-1}$자리의 곱 세 개가 되고, 그 하나하나가 다시 세 개가 됩니다. 한 번 반으로 자를 때마다 횟수가 $4$분의 $3$으로 줄어드는 셈이어서, $4^k$번이 $3^k$번이 됩니다.
 
 대신 덧셈과 뺄셈이 늘어납니다. 그래서 (4)에서 덧셈까지 셉니다. 나누고 모으는 일은 자릿수의 상수배이고, [[master-theorem|마스터 정리]]로 보면 $3 > 2^1$인 셋째 경우이므로 전체의 크기를 바꾸지 못합니다. 다만 상수가 커지므로, 자릿수가 적을 때도 이득이라는 말은 아닙니다.
+
+:::figure{name="karatsuba-multiplication" alt="자릿수 n이 1부터 16까지일 때 n²과 K(n)의 그래프. 점선인 n²은 256까지, 실선인 K(n)은 81까지 올라간다."}
+자리마다 곱할 때의 한 자리 곱셈 $n^2$번(파랑 점선)과 이 방법의 $K(n)$번(주황 실선)입니다. 막대로 정한 자릿수까지 그리며, 눈금은 그때마다 맞춥니다. $n$을 $2, 4, 8, \dots, 128$로 두 배씩 늘리면 $n^2$에 대한 $K(n)$의 비가 그때마다 $\tfrac34$배가 됩니다. 덧셈과 뺄셈은 세지 않은 횟수입니다.
+:::
 
 ## 증명
 

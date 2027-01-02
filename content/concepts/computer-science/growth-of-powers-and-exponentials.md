@@ -11,13 +11,21 @@ requires: [asymptotic-notation, integer-logarithm, prime-number, mathematical-in
 proof: full
 sources:
   - ref: morin-open-data-structures
-    loc: "Asymptotic Notation, latex/intro.tex:553–562; Factorials, latex/intro.tex:473–503"
+    loc: "Asymptotic Notation, latex/intro.tex:554–561; Factorials, latex/intro.tex:473–503; A Lower-Bound for Comparison-Based Sorting, latex/sorting.tex:375–392, 연습문제 latex/sorting.tex:766–768"
     checked: original
-    note: "출처는 상수 a, b, c > 0 에 대해 O(a) ⊂ O(log n) ⊂ O(n^b) ⊂ O(c^n) 이라고 증명 없이 적는다. 마지막 포함 관계에는 c > 1 이 필요하다. 반례 '밑이 1 인 지수함수'가 그 까닭을 보인다. 출처는 계승을 스털링 공식으로 어림하고, 이 항목의 (5)는 정수의 부등식으로 어림한다. 증명은 이 사이트가 적은 것이다."
+    note: "출처는 상수 a, b, c > 0 에 대해 O(a) ⊂ O(log n) ⊂ O(n^b) ⊂ O(c^n) 이라고 증명 없이 적는다. 마지막 포함 관계에는 c > 1 이 필요하다. 반례 '밑이 1 인 지수함수'가 그 까닭을 보인다. 출처는 계승을 스털링 공식으로 어림하고, 이 항목의 (5)는 정수의 부등식으로 어림한다. 출처는 정렬의 하한을 말하면서 log(n!) = n log n − O(n) 이라고 적고 그 증명을 연습문제로 둔다. 이것이 (5)를 실수 로그로 적은 것이다. 증명은 이 사이트가 적은 것이다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "The Big \"Oh\" and Little \"Oh\" Notations, source/s_basics_big-oh.ptx:6–16; 귀납법 장의 연습문제, source/s_induction_exercises.ptx:133–137"
+    loc: "The Big \"Oh\" and Little \"Oh\" Notations, source/s_basics_big-oh.ptx:6–16; 귀납법 장의 연습문제, source/s_induction_exercises.ptx:133–137, 219–226"
     checked: original
-    note: "출처는 견줄 기준이 되는 함수로 log n, n, n², 2ⁿ, n! 등을 늘어놓고, 모든 c > 1 에서 n^100 = o(cⁿ) 이라고 적는다. 연습문제는 n ≥ 4 에서 2ⁿ < n! 임을 묻는다. 이 항목의 (4)는 2ⁿ ≤ 2·n! 과 n·2ⁿ ≤ 4·n! 을 쓴다."
+    note: "출처는 견줄 기준이 되는 함수로 log n, n, n², 2ⁿ, n! 등을 늘어놓고, 모든 c > 1 에서 n^100 = o(cⁿ) 이라고 적는다. 연습문제는 n ≥ 4 에서 2ⁿ < n! 임을 묻는다. 이 항목의 (4)는 2ⁿ ≤ 2·n! 과 n·2ⁿ ≤ 4·n! 을 쓴다. 같은 장의 다른 연습문제는 연산 하나가 남은 가능성을 많아야 절반으로 줄인다는 것에서 2^t ≥ n! 을 얻어 정렬의 하한을 묻는다. 직관에서 (5)의 쓸모로 드는 이야기와 같은 발상이다."
+  - ref: barak-introduction-tcs
+    loc: "Some rules of thumb for Big-O notation, lec_00_1_math_background.md:617–629"
+    checked: original
+    note: "출처는 양의 상수 a, b 에 대해 n^a = O(n^b) 인 것은 정확히 a ≤ b 일 때라는 것((1)), n^a = o(2^{n^ε}) 이라는 것(ε = 1 이면 (2)의 c = 2 인 경우), 로그의 거듭제곱이 n 의 양의 거듭제곱보다 늘 작다는 것((3))을 증명 없이 적는다."
+  - ref: erickson-algorithms
+    loc: "1장 연습문제 24 의 (b), p.57"
+    checked: original
+    note: "n! 을 이진법으로 적을 때의 비트 수를 Θ 로 구하게 하고, 실마리로 (n/2)^{n/2} < n! < n^n 을 준다. 그 비트 수는 L(n!) + 1 이므로 (5)와 같은 물음이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
@@ -90,6 +98,10 @@ $n$이 $10$에서 $20$으로 두 배가 되는 동안 $n^2$은 네 배가 되지
 (3)은 (2)를 뒤집어 읽은 것입니다. $r = L(n)$으로 두면 $n$은 $2^r$ 이상이므로, $r^k$과 $n$을 견주는 일은 $r^k$과 $2^r$을 견주는 일이 됩니다.
 
 (5)는 정렬 문제에서 쓰입니다. $n$개를 늘어놓는 방법은 $n!$가지이고, "예"나 "아니요"로 답하는 질문은 어느 것이든, 두 답 가운데 하나에서는 남은 가능성이 절반 이상 남습니다. 그래서 $L(n!)$은 질문이 몇 번 필요한지를 재는 수가 됩니다.
+
+:::figure{name="growth-of-powers-and-exponentials" alt="가로는 1부터 20까지의 n, 세로는 한 눈금마다 열 배가 되는 축이다. 아래에서부터 L(n), n, nL(n), n의 제곱이 완만하게 놓이고 2의 n제곱, n 계승, n의 n제곱이 차례로 가파르다. 점선으로 그린 10 곱하기 n의 제곱은 2의 n제곱보다 위에서 시작하지만 n = 10부터는 아래에 있다."}
+(6)의 함수들입니다(늘 $1$인 함수는 맨 아래의 가로선입니다). 세로축은 한 눈금마다 열 배가 되므로, $n^2$에 상수 $C$를 곱하는 일은 곡선을 위로 옮기는 일입니다. 주황의 $2^n$과 파랑 점선의 $Cn^2$을 견주어 보십시오. $C$를 $100$까지 키워도 $2^n$이 앞지르는 곳이 조금 늦어질 뿐입니다. 함수는 자연수에서만 정의되고, 점을 이은 선은 보기 쉽게 그은 것입니다.
+:::
 
 ## 증명
 

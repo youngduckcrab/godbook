@@ -11,9 +11,9 @@ requires: [division-theorem, divisibility, prime-number, well-ordering-principle
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "An Analysis of the Binary Search Algorithm, src/S84.xml:37–117"
+    loc: "An Analysis of the Binary Search Algorithm, src/S84.xml:37–117; 로그의 성질로 다시 적은 글, src/S84.xml:173–198; 8.4절 연습문제 2번, src/S84.xml:392–404, 3번의 (c), src/S84.xml:408–417, 4번, src/S84.xml:419–433"
     checked: original
-    note: "출처는 자연수 n 마다 2^{r−1} ≤ n < 2^r 인 정수 r 이 있다고 적고, n 의 이진 표현의 자릿수가 r 이라는 것과 ⌊n/2⌋ 의 자릿수가 r − 1 이라는 것을 쓴다. 이 항목의 L(n) 은 그 r 보다 1 작다. 밑이 b 인 꼴과 (2)–(7)의 진술과 증명은 이 사이트가 적은 것이다."
+    note: "출처는 자연수 n 마다 2^{r−1} ≤ n < 2^r 인 정수 r 이 있다고 적고, n 의 이진 표현의 자릿수가 r 이라는 것과 ⌊n/2⌋ 의 자릿수가 r − 1 이라는 것을 쓴다. 이 항목의 L(n) 은 그 r 보다 1 작다. 그 r 을 밑이 2 인 로그로 적어 ⌊log₂ n⌋ + 1 = ⌊log₂ 2n⌋ 이라고도 적는데, 이것이 (2)의 첫 식의 b = 2 인 경우이다. 연습문제 2번은 (7)의 (iii)과 같은 등식이고, 4번의 답은 ⌊n/2⌋ 로 갈 때 r 이 1 준다는 것((2)의 둘째 식)을 쓴다. 3번의 (c)는 8 로 나누기를 되풀이한 횟수를 밑이 8 인 로그의 바닥으로 적는다. 밑이 일반 b 인 꼴과, (3), (4), (6)의 진술과 증명은 이 사이트가 적은 것이다."
   - ref: morin-open-data-structures
     loc: "Exponentials and Logarithms, latex/intro.tex:407–471"
     checked: original
@@ -130,6 +130,10 @@ The following hold, where $b \ge 2$, $m \ge 1$, $n \ge 1$ are integers.
 보통의 로그 대신 정수 로그를 쓰는 까닭은 셀 것이 정수이기 때문입니다. 거듭제곱과 부등식만 있으면 정의되고, 반올림의 오차를 따로 다룰 필요가 없습니다.
 
 (4)의 $c_b(n)$은 큰 쪽을 남길 때 필요한 횟수입니다. 종이 $5$장에서 큰 쪽을 남기면 $5, 3, 2, 1$로 세 번이고, 작은 쪽을 남기면 $5, 2, 1$로 두 번입니다. 두 수는 많아야 $1$ 차이 납니다.
+
+:::figure{name="integer-logarithm" alt="n에 밑이 2인 정수 로그를 대응시킨 계단 모양의 그래프. 계단의 폭이 오른쪽으로 갈수록 두 배씩 넓어진다. n = 100은 64부터 127까지인 높이 6의 계단 위에 있다."}
+$n$이 놓인 계단을 파랑으로 칠했습니다. 왼쪽 실선이 $b^r$, 오른쪽 점선이 $b^{r+1}$이고, $b^{r+1}$은 다음 계단의 첫 수이므로 이 계단에 들지 않습니다($b^{r+1}$이 그림 밖이면 점선이 없습니다). $n$을 움직여 계단이 바뀌는 곳을 찾고, $b$를 키워 계단의 수가 어떻게 줄어드는지 보십시오. 아래에는 (2)처럼 $b$로 나누어 바닥을 취하기를 되풀이한 수를 적었습니다.
+:::
 
 ## 증명
 

@@ -11,9 +11,9 @@ requires: [algorithm-and-step-count, asymptotic-notation, integer-logarithm, pri
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "Polynomials and Their Evaluation, src/S81.xml:42–78"
+    loc: "Polynomials and Their Evaluation, src/S81.xml:43–86; The Euclidean Algorithm, src/S114.xml:77–124; 부록 The Invariant Relation Theorem 의 연습문제 2번, src/App-Alg2.xml:86–107"
     checked: original
-    note: "출처는 삼차식을 정의대로 계산하면 곱셈이 5번이고(거듭제곱을 이어서 쓴다) 호너의 방법으로는 3번임을 예로 센다. 이 항목의 (2)는 거듭제곱을 항마다 처음부터 다시 곱하는 방법이어서 삼차식에서 6번이다. (3)은 출처의 호너의 방법을 상태로 적은 것이다."
+    note: "출처는 삼차식을 정의대로 계산하면 곱셈이 5번이고(거듭제곱을 이어서 쓴다) 호너의 방법으로는 3번임을 예로 센다. 이 항목의 (2)는 거듭제곱을 항마다 처음부터 다시 곱하는 방법이어서 삼차식에서 6번이다. (3)은 출처의 호너의 방법을 상태로 적은 것이다. 11.4절은 (a, b) 를 (b, r) 로 바꾸어 가는 호제법의 표를 (99, 53) 에서 적는데, 예시 '호제법을 $119$와 $45$에서'와 같은 방법이다. 몫이 늘 1 이면 가장 오래 걸린다는 것도 적는다. 부록의 연습문제 2번은 호제법을 반복문으로 적고 gcd(r0, r1) = gcd(a, b) 를 불변식으로 하여 맞다는 것을 보이게 한다. (4)와 같은 불변식이다."
   - ref: erickson-algorithms
     loc: "0.6절 Analyzing Algorithms, p.15; 1장 연습문제 25, p.57–58"
     checked: original

@@ -11,13 +11,13 @@ requires: [function, adding-or-removing-an-element, algorithm-and-step-count, ma
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "1.3절 Tower of Hanoi, p.24–26 (Figure 1.4 의 재귀와 T(n) 은 p.26)"
+    loc: "1.3절 Tower of Hanoi, p.24–26 (Figure 1.4 의 재귀와 T(n) 은 p.26); 1장 연습문제 1, p.44–45; 5.3절 Representations and Examples, p.194"
     checked: original
-    note: "재귀로 옮기는 방법과 식 T(0) = 0, T(n) = 2T(n − 1) + 1, T(n) = 2^n − 1 이 출처의 것이다. 상태를 함수로 적은 것, 하한 (3)과 유일성 (4)의 진술과 증명은 이 사이트가 적은 것이다. 출처의 5.3절(p.194)은 원판이 넷일 때의 상태를 꼭짓점으로 하는 그래프를 그림으로 보인다."
+    note: "재귀로 옮기는 방법과 식 T(0) = 0, T(n) = 2T(n − 1) + 1, T(n) = 2^n − 1 이 출처의 것이다. 상태를 함수로 적은 것, 하한 (3)과 유일성 (4)의 진술과 증명은 이 사이트가 적은 것이다. 출처의 5.3절(p.194)은 원판이 넷일 때의 상태를 꼭짓점으로 하는 그래프를 그림으로 보인다. 예시 '원판 예순네 개'의 횟수 2^64 − 1 과 1초에 하나씩 옮길 때의 약 5850억 년은 p.26 에 있고, 역사 절은 p.24 를 따른다. 연습문제 1 은 재귀가 아닌 네 방법이 재귀와 똑같은 차례로 원판을 옮긴다는 것을 보이게 한다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "Recurrence Equations 의 Exercises, source/s_recurrence_exercises.ptx:94–98; 활동지 source/worksheets/induction.ptx:105–117"
+    loc: "Recurrence Equations 의 Exercises, source/s_recurrence_exercises.ptx:94–98; 활동지 source/worksheets/induction.ptx:105–116; 읽기 문제 source/s_induction_proofs.ptx:154–216"
     checked: original
-    note: "출처는 가장 적은 이동 횟수를 구하는 문제로 낸다. 활동지의 풀이는 옮기는 방법에서 식 t(n) = 2t(n − 1) + 1 을 얻는다. 더 적게 옮길 수 없다는 쪽은 이 항목의 (3)이 증명한다."
+    note: "출처는 가장 적은 이동 횟수를 구하는 문제로 낸다. 활동지의 풀이는 옮기는 방법에서 식 t(n) = 2t(n − 1) + 1 을 얻고, 읽기 문제는 이 식에서 t(n) = 2^n − 1 임을 귀납법으로 보이게 한다((2)). 더 적게 옮길 수 없다는 쪽은 이 항목의 (3)이 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
@@ -82,6 +82,10 @@ The following hold, where $g$, $h$ are different pegs.
 같은 관찰이 하한도 줍니다. 방금 말한 것은 좋은 방법을 고른 이야기가 아니라 **어떤 방법이든** 겪는 일입니다. 큰 원판이 처음 움직이는 순간 나머지는 모두 한 기둥에 모여 있어야 하고, 마지막으로 움직인 직후에도 그렇습니다. 그 앞과 뒤에서 작은 원판들을 한 기둥에서 다른 기둥으로 통째로 옮겨야 합니다.
 
 이렇게 큰 문제의 답을 작은 문제의 답으로 적는 방법을 재귀라 합니다. 작은 문제가 어떻게 풀리는지 끝까지 따라가지 않아도, 작은 문제의 답이 맞다면 큰 문제의 답도 맞다는 것만 보이면 됩니다.
+
+:::figure{name="tower-of-hanoi" alt="세 기둥과 원판 세 개. 네 번째 이동을 마친 상태로, 원판 1과 2는 기둥 2에, 방금 기둥 1에서 옮긴 원판 3은 기둥 3에 있다. 아래에는 일곱 번의 이동을 나타내는 막대가 있고 가운데 막대가 가장 높다."}
+$\mathrm{hanoi}_n(1, 3)$을 처음부터 정한 횟수만큼 한 뒤의 상태입니다. 굵은 주황 원판이 방금 움직인 것이고, 점선은 그 원판이 있던 자리입니다. 아래의 막대는 이동을 차례로 늘어놓은 것이며 높이는 움직이는 원판의 번호입니다. 가장 높은 막대 하나의 양쪽에 원판 $n - 1$개를 옮기는 같은 모양이 하나씩 있는 것이 $H(n) = 2H(n-1) + 1$입니다. 이동한 횟수를 $2^n - 1$보다 크게 두면 끝난 상태를 보입니다.
+:::
 
 ## 증명
 
