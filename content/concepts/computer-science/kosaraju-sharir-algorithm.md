@@ -11,9 +11,9 @@ requires: [codes-of-graphs-and-reachability, algorithm-and-step-count, adjacency
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "6.6절 Strong Components in Linear Time, 소절 Kosaraju and Sharir's Algorithm, p.240–241 (Lemma 6.3 p.240, Figure 6.16 p.241)"
+    loc: "6.6절 Strong Components in Linear Time, p.239 (Figure 6.15); 소절 Kosaraju and Sharir's Algorithm, p.240–241 (Lemma 6.3 과 각주 4 p.240, Figure 6.16 p.241)"
     checked: original
-    note: "출처는 먼저 rev(G)를 깊이 우선 탐색하고 그 나온 때를 뒤집은 차례로 G 를 훑는다. 이 항목은 D 를 먼저, D^r 을 나중에 탐색한다. 두 유향그래프의 성분이 같으므로 어느 쪽을 먼저 해도 된다. 출처의 Lemma 6.3 은 나온 때가 가장 늦은 꼭짓점이 들어오는 화살표가 없는 성분에 속한다는 것이고, 들어간 때와 나온 때를 견주어 증명한다. 이 항목은 흰 경로 정리로 (1)을 증명하고, 남은 꼭짓점이 성분의 합집합이라는 것을 지키며 되풀이한다. 역사 서술은 p.240 을 따랐다."
+    note: "출처는 먼저 rev(G)를 깊이 우선 탐색하고 그 나온 때를 뒤집은 차례로 G 를 훑는다. 이 항목은 D 를 먼저, D^r 을 나중에 탐색한다. 두 유향그래프의 성분이 같으므로 어느 쪽을 먼저 해도 된다. 출처의 Lemma 6.3 은 나온 때가 가장 늦은 꼭짓점이 들어오는 화살표가 없는 성분에 속한다는 것이고, 들어간 때와 나온 때를 견주어 증명한다. 이 항목은 흰 경로 정리로 (1)을 증명하고, 남은 꼭짓점이 성분의 합집합이라는 것을 지키며 되풀이한다. 성분을 하나 찾아 지우는 일을 되풀이하는 틀은 Figure 6.15 에 있다. 출처는 나가는 화살표가 없는 성분부터 지우고, (2)는 들어오는 화살표가 없는 성분부터 지운다. 출처는 두 번째 단계를 'whatever-first traversal' 이라 적으며, 너비 우선으로 바꾸는 확인 질문의 답과 같다. 각주 4 는 rev(G)의 나온 때를 뒤집은 차례가 G 의 나온 차례와 같지 않다고 적고, 반례 '뒤집지 않고 가장 먼저 나온 꼭짓점부터 탐색하면 안 되는 예'와 이어진다. 역사 서술은 p.240 을 따랐다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

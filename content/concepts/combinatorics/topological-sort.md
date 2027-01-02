@@ -11,13 +11,13 @@ requires: [codes-of-graphs-and-reachability, adjacency-list, depth-first-search,
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "6.3절 Topological Sort, p.232 (들어오는 화살표가 없는 꼭짓점은 p.231)"
+    loc: "6.3절 Topological Sort, p.232–233 (Figure 6.9 p.233; 들어오는 화살표가 없는 꼭짓점은 6.2절, p.231)"
     checked: original
-    note: "출처는 모든 화살표 u→v 에서 u 가 v 앞에 오는 전체 순서로 위상 차례를 정하고, 순환이 있으면 없다는 것과 나온 때를 뒤집은 차례가 위상 차례라는 것을 적는다. 이 항목은 차례를 1, …, n 에서 꼭짓점 전체로 가는 전단사로 적는다."
+    note: "출처는 모든 화살표 u→v 에서 u 가 v 앞에 오는 전체 순서로 위상 차례를 정하고, 순환이 있으면 없다는 것과 나온 때를 뒤집은 차례가 위상 차례라는 것을 적는다. Figure 6.9 는 나올 때마다 배열을 뒤에서부터 채우는 알고리즘이다. 비순환 유향그래프에 들어오는 화살표가 없는 꼭짓점이 있다는 것은 p.231 에 증명 없이 적혀 있고, (3)의 마지막 문장에서 W = V 인 경우이다. 이 항목은 차례를 1, …, n 에서 꼭짓점 전체로 가는 전단사로 적는다."
   - ref: keller-trotter-applied-combinatorics
     loc: "Linear Extensions of Partially Ordered Sets, source/s_posets_sorting.ptx:2–53"
     checked: original
-    note: "유한한 부분순서집합의 선형 확장을 다룬다. 이 항목의 직관에 적은, 도달할 수 있다는 관계의 선형 확장이 위상 차례라는 말과 견줄 곳이다."
+    note: "유한한 부분순서집합의 선형 확장을 다루고, 선형 확장을 'topological sort' 라고도 부른다고 적는다. 유한한 부분순서집합에 언제나 선형 확장이 있는지를 독자에게 묻는다(34–40줄). 이 항목의 직관에 적은, 도달할 수 있다는 관계의 선형 확장이 위상 차례라는 말과 견줄 곳이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

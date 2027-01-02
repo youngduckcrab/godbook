@@ -11,13 +11,13 @@ requires: [sorting-problem, algorithm-and-step-count, integer-logarithm, finite-
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "1.5절 Quicksort, Correctness 와 Analysis, p.29–31"
+    loc: "1.5절 Quicksort, Correctness 와 Analysis, p.29–31; 1장 Recursion 의 Exercises, 10번 (a), p.50"
     checked: original
-    note: "출처는 축을 어느 원소로든 고를 수 있게 두고, 축을 마지막 자리로 보낸 뒤 배열 안에서 자리를 맞바꾸며 나눈다. 정당성은 나누기와 정렬에 귀납법을 차례로 쓰면 된다고 하고 나누기의 불변식만 적어 자세한 것을 독자에게 맡긴다. 점화식 T(n) = T(r − 1) + T(n − r) + O(n) 에서 가장 나쁜 경우가 O(n^2) 이고, 가장 적을 때는 다루지 않는다고 적는다. 이 항목은 축을 첫 원소로 정하고, 차례를 지키며 새 열 둘로 나누어 안정하게 만든다. 자리를 맞바꾸는 일은 다루지 않는다."
+    note: "출처는 축을 어느 원소로든 고를 수 있게 두고, 축을 마지막 자리로 보낸 뒤 배열 안에서 자리를 맞바꾸며 나눈다. 정당성은 나누기와 정렬에 귀납법을 차례로 쓰면 된다고 하고 나누기의 불변식만 적어 자세한 것을 독자에게 맡긴다. 점화식 T(n) = T(r − 1) + T(n − r) + O(n) 에서 가장 나쁜 경우가 O(n^2) 이고, 가장 적을 때는 다루지 않는다고 적는다. 이 항목은 축을 첫 원소로 정하고, 차례를 지키며 새 열 둘로 나누어 안정하게 만든다. 자리를 맞바꾸는 일은 다루지 않는다. 차례를 지키는 나누기는 10번 (a)에서 가정으로 나온다. 축을 첫 원소나 마지막 원소로 고르는 사람이 많다는 것은 p.30 에, 역사는 p.29 에 있다."
   - ref: morin-open-data-structures
-    loc: "Quicksort, latex/sorting.tex:171–236; Discussion and Exercises, latex/sorting.tex:713–730"
+    loc: "Quicksort, latex/sorting.tex:171–236, 265–270; Discussion and Exercises, latex/sorting.tex:713–730"
     checked: original
-    note: "출처는 축을 무작위로 고르고, 축보다 작은 것, 같은 것, 큰 것 셋으로 나눈다. 첫 원소를 축으로 쓰는 구현에서 비교가 n(n − 1)/2 번인 입력을 찾는 것, 값을 보지 않고 축을 고르는 모든 구현에 그런 입력이 있다는 것은 연습문제이다. 앞의 것이 이 항목의 (2)에서 등호가 성립하는 경우와 같다."
+    note: "출처는 축을 무작위로 고르고, 축보다 작은 것, 같은 것, 큰 것 셋으로 나눈다. 첫 원소를 축으로 쓰는 구현에서 비교가 n(n − 1)/2 번인 입력을 찾는 것, 값을 보지 않고 축을 고르는 모든 구현에 그런 입력이 있다는 것은 연습문제이다. 앞의 것이 이 항목의 (2)에서 등호가 성립하는 경우와 같다. 축과 같은 값은 한데 모여 작은 문제에 들어가지 않는다는 설명(265–270줄)은 반례 '값이 모두 같은 배열'의 세 갈래 나누기와 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

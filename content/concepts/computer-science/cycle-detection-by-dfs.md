@@ -13,11 +13,15 @@ sources:
   - ref: erickson-algorithms
     loc: "6.2절 Detecting Cycles, p.231"
     checked: original
-    note: "출처는 순환이 없는 유향그래프를 dag 라 부르고, post(u) < post(v) 인 화살표 (u, v) 가 있으면 v 에서 u 로 가는 경로가 있어 순환이 있다는 것과, 그래서 화살표를 하나씩 보면 O(V + E) 시간에 판정된다는 것을 적는다. 이 항목은 고리를 허용하므로 등호를 넣어 post(u) ≤ post(v) 로 적고, 순환을 닫힌 걸음에서 얻는 (1)을 따로 증명한다."
+    note: "출처는 순환이 없는 유향그래프를 dag 라 부르고, post(u) < post(v) 인 화살표 (u, v) 가 있으면 v 에서 u 로 가는 경로가 있어 순환이 있다는 것과, 그래서 화살표를 하나씩 보면 O(V + E) 시간에 판정된다는 것을 적는다. 이 항목은 고리를 허용하므로 등호를 넣어 post(u) ≤ post(v) 로 적고, 순환을 닫힌 걸음에서 얻는 (1)을 따로 증명한다. 같은 쪽의 Figure 6.7 은 번호를 견주는 대신, 들어갔지만 나오지 않은 꼭짓점으로 가는 화살표를 만나면 바로 순환이 있다고 답하는 알고리즘이다. 직관의 설명이 이것과 같다."
   - ref: morin-open-data-structures
-    loc: "Depth-First Search, latex/graphs.tex:451–463"
+    loc: "Depth-First Search, latex/graphs.tex:453–474"
     checked: original
     note: "순환에서 가장 먼저 회색이 된 꼭짓점으로 들어오는 순환의 화살표를 보면 그 꼭짓점이 아직 회색이라는 것으로 순환을 찾는다. (2)의 (i)에서 (ii)를 얻는 다른 길이다."
+  - ref: doerr-levasseur-applied-discrete-structures
+    loc: "Maximal Path Theorem, src/S93.xml:25–28"
+    checked: original
+    note: "길이가 n 보다 큰 경로에는 비둘기집 원리에 의해 되풀이되는 꼭짓점이 있고, 그 사이가 회로(circuit)라고 적는다. 길이가 n 이상인 걸음에서 순환을 얻는 (1)의 (i)과 같은 생각이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

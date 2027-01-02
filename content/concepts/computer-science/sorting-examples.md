@@ -11,9 +11,9 @@ requires: [sorting-problem, insertion-sort, merge-sort, quicksort, comparison-pr
 proof: full
 sources:
   - ref: morin-open-data-structures
-    loc: "Counting Sort, latex/sorting.tex:537–591; Discussion and Exercises, latex/sorting.tex:713–717"
+    loc: "Counting Sort and Radix Sort, latex/sorting.tex:521–591; Discussion and Exercises, latex/sorting.tex:702–706, 713–717"
     checked: original
-    note: "출처의 counting-sort 는 값이 0, …, k − 1 인 배열을 다루고, 값마다 개수를 센 표를 차례로 더한 뒤 배열을 뒤에서부터 훑으며 값을 놓는다. 걸리는 시간이 O(n + k) 라고 적고 안정하다고 말한다. 이 항목은 값을 1, …, k 로 하고, 값이 아니라 자리가 갈 곳을 적으며, 안정하게 정렬한다는 것을 증명한다. (1)과 (2)의 계산은 이 사이트가 한 것이다."
+    note: "출처의 counting-sort 는 값이 0, …, k − 1 인 배열을 다루고, 값마다 개수를 센 표를 차례로 더한 뒤 배열을 뒤에서부터 훑으며 값을 놓는다. 걸리는 시간이 O(n + k) 라고 적고 안정하다고 말한다. 이 항목은 값을 1, …, k 로 하고, 값이 아니라 자리가 갈 곳을 적으며, 안정하게 정렬한다는 것을 증명한다. (1)과 (2)의 계산은 이 사이트가 한 것이다. 첫 원소를 축으로 하는 퀵 정렬이 n(n − 1)/2 번 비교하는 입력을 찾는 연습문제(713–717줄)의 답이 (2)의 (i)과 (ii)에 있다. 비교 정렬의 하한을 피하는 까닭은 523–535줄에 있고 첫째 확인 질문의 답과 같다. 길이가 8 인 배열 하나에서 병합 정렬, 힙 정렬, 퀵 정렬을 해 보라는 연습문제(702–706줄)도 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

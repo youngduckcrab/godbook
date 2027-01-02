@@ -10,9 +10,13 @@ summary: 배열의 두 자리를 견준 답만 보고 다음에 견줄 두 자�
 requires: [sorting-problem, insertion-sort, merge-sort, quicksort, algorithm-and-step-count, integer-logarithm, finite-set, sum-over-a-finite-set, power-of-a-real-number, bernoulli-inequality, strong-induction]
 sources:
   - ref: morin-open-data-structures
-    loc: "A Lower-Bound for Comparison-Based Sorting, latex/sorting.tex:375–455; Discussion and Exercises, latex/sorting.tex:770–778"
+    loc: "A Lower-Bound for Comparison-Based Sorting, latex/sorting.tex:375–455; Counting Sort and Radix Sort, latex/sorting.tex:523–535; Discussion and Exercises, latex/sorting.tex:770–779"
     checked: original
-    note: "출처는 비교에 기초한 알고리즘을 비교 나무로 나타낸다. 안쪽 꼭짓점마다 견줄 두 자리의 번호가, 잎마다 순열이 적힌 이진 나무이다. 이 항목은 같은 것을 나무라는 말 없이 0 과 1 의 열의 집합으로 적고, 잎의 답으로 순열뿐 아니라 아무 것이나 허락한다. 출처의 연습문제는 잎이 k 개인 이진 나무의 높이가 log k 이상임을 묻고, 이것이 (2)의 (i)에 해당한다. (1)의 (ii)의 합과 (3)은 이 사이트가 적은 것이다."
+    note: "출처는 비교에 기초한 알고리즘을 비교 나무로 나타낸다. 안쪽 꼭짓점마다 견줄 두 자리의 번호가, 잎마다 순열이 적힌 이진 나무이다. 이 항목은 같은 것을 나무라는 말 없이 0 과 1 의 열의 집합으로 적고, 잎의 답으로 순열뿐 아니라 아무 것이나 허락한다. 출처의 연습문제는 잎이 k 개인 이진 나무의 높이가 log k 이상임을 묻고, 이것이 (2)의 (i)에 해당한다. 무작위로 고른 잎의 깊이의 기댓값이 log k 이상이라는 다음 연습문제는 (2)의 (ii)에 해당한다. 길이 3 을 정렬하는 비교 나무의 그림이 있어 예시 '길이 3을 정렬하는 비교 절차'와 견줄 수 있다. 값을 자리 번호로 쓰는 명령은 이진 나무로 나타낼 수 없다는 설명(523–535줄)은 반례 '비교 절차가 아닌 것: 값을 자리 번호로 쓰기'와 같은 생각이다. (1)의 (ii)의 합과 (3)은 이 사이트가 적은 것이다."
+  - ref: erickson-algorithms
+    loc: "1장 Recursion 의 Exercises, 18번과 Figure 1.21, p.53"
+    checked: original
+    note: "안쪽 꼭짓점에 두 자리의 비교를, 잎에 배열의 자리 번호를 적은 이진 나무를 'decision tree' 라 하고, 값이 세 개일 때와 다섯 개일 때의 가운데 값을 찾는 데 쓴다. 잎의 답이 순열이 아닌 예이고, 예시 '가장 작은 값의 자리를 찾는 비교 절차'와 같은 꼴이다. Figure 1.21 은 자리 1 과 2, 1 과 3, 2 와 3 의 차례로 비교하며, 예시 '길이 3을 정렬하는 비교 절차'의 물음의 차례와 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
@@ -71,7 +75,7 @@ Let $\mathcal{D}$ be a comparison procedure for arrays of length $n$.
 ## 증명
 
 :::idea
-첫 항가 $0$인 마디와 $1$인 마디로 나누면 비교 절차는 첫 물음 하나와 더 작은 비교 절차 둘이 된다.
+첫 항이 $0$인 마디와 $1$인 마디로 나누면 비교 절차는 첫 물음 하나와 더 작은 비교 절차 둘이 된다.
 :::
 
 :::hint

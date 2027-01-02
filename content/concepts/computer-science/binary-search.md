@@ -11,13 +11,17 @@ requires: [sorting-problem, algorithm-and-step-count, integer-logarithm, floor-f
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "Recursive Searching - The Binary Search, src/S81.xml:93–130; An Analysis of the Binary Search Algorithm, src/S84.xml:37–118; Exercises, src/S84.xml:419–430 (연습문제 4)"
+    loc: "Recursive Searching - The Binary Search, src/S81.xml:93–145; An Analysis of the Binary Search Algorithm, src/S84.xml:37–118; Exercises, src/S84.xml:419–433 (연습문제 4)"
     checked: original
-    note: "출처는 큰 값부터 놓인 목록에서 같은 방법을 재귀로 적고, 가장 오래 걸리는 시간이 T(0) = 0, T(n) = 1 + T(⌊n/2⌋) 을 따른다고 하여 2^{r−1} ≤ n < 2^r 일 때 T(n) = r 을 얻는다. 이 r 이 이 항목의 L(n) + 1 이다. 재귀식의 풀이를 귀납법으로 증명하는 것은 연습문제 4 이다. 이 항목은 커지는 차례로 놓인 배열에서 상태와 걸음으로 적고, 답이 맞다는 것을 불변식으로 증명하며, 횟수가 그만큼 되는 경우를 따로 적는다."
+    note: "출처는 큰 값부터 놓인 목록에서 같은 방법을 재귀로 적고(함께 실은 Sage 코드는 커지는 차례의 목록을 쓴다), 가장 오래 걸리는 시간이 T(0) = 0, T(n) = 1 + T(⌊n/2⌋) 을 따른다고 하여 2^{r−1} ≤ n < 2^r 일 때 T(n) = r 을 얻는다. 이 r 이 이 항목의 L(n) + 1 이다. 재귀식의 풀이를 귀납법으로 증명하는 것은 연습문제 4 이다. 이 항목은 커지는 차례로 놓인 배열에서 상태와 걸음으로 적고, 답이 맞다는 것을 불변식으로 증명하며, 횟수가 그만큼 되는 경우를 따로 적는다."
   - ref: erickson-algorithms
     loc: "Preface, p.ii; 1장 Recursion 의 Exercises, 31번과 33번, p.61–62"
     checked: original
     note: "출처는 이진 탐색을 독자가 아는 것으로 둔다. 31번은 커지는 차례로 놓인 서로 다른 정수의 배열에서 A[i] = i 인 자리를, 33번은 정렬된 뒤 몇 칸 돌려 놓은 배열에서 돌린 칸 수를 찾으라고 한다. 둘 다 (3)의 경계 찾기로 풀 수 있는 문제이다."
+  - ref: morin-open-data-structures
+    loc: "Exponentials and Logarithms, latex/intro.tex:433–440; Searching, latex/btree.tex:247–264 (findIt)"
+    checked: original
+    note: "로그를 설명하며, 가능한 답이 많아야 n + 1 개이면 이진 탐색의 비교가 ⌈log₂(n + 1)⌉ 번 이하라고 적는다. n ≥ 1 이면 이 수는 이 항목의 L(n) + 1 과 같다. findIt 은 정렬된 배열에서 찾는 값이 없을 때 그 값보다 큰 첫 자리를 이진 탐색으로 얻는다. (3)의 경계 찾기로 얻는 자리이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

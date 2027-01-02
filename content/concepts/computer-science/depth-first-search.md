@@ -11,13 +11,13 @@ requires: [codes-of-graphs-and-reachability, algorithm-and-step-count, adjacency
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "6장 머리와 6.1절 Preorder and Postorder, p.225–230 (Figure 6.2 p.227, Figure 6.3 p.228)"
+    loc: "6장 머리와 6.1절 Preorder and Postorder, p.225–230 (Figure 6.1 p.226, Figure 6.2 p.227, Figure 6.3 p.228)"
     checked: original
-    note: "출처는 재귀로 부르는 절차 DFS(v) 로 적고, 시계를 두어 들어갈 때 v.pre, 나올 때 v.post 를 적는다. 이 항목은 재귀를 풀어 쌓아 둔 열을 상태에 넣고, 시계 대신 들어가고 나온 일의 기록을 둔다. pre 와 post 의 값은 출처의 시계와 같다. v 가 쌓여 있는 때가 v.pre ≤ clock < v.post 일 때라는 것과 쌓여 있는 꼭짓점들이 유향그래프의 경로를 이룬다는 것은 출처 p.228 에 있다. 꼭짓점을 고르는 차례 ω 를 밖에서 주는 것은 출처의 6.6절에서 두 번째 탐색이 하는 일이다. 걸음 수를 정확히 세는 (1)은 이 항목의 상태에 맞춰 적었다."
+    note: "출처는 재귀로 부르는 절차 DFS(v) 로 적고, 시계를 두어 들어갈 때 v.pre, 나올 때 v.post 를 적는다. 이 항목은 재귀를 풀어 쌓아 둔 열을 상태에 넣고, 시계 대신 들어가고 나온 일의 기록을 둔다. pre 와 post 의 값은 출처의 시계와 같다. v 가 쌓여 있는 때가 v.pre ≤ clock < v.post 일 때라는 것과 쌓여 있는 꼭짓점들이 유향그래프의 경로를 이룬다는 것은 출처 p.228 에 있다. 꼭짓점을 고르는 차례 ω 를 밖에서 주는 것은 출처의 6.6절에서 두 번째 탐색이 하는 일이다. 들어간 차례가 변을 보는 차례와 꼭짓점을 고르는 차례에 따라 달라진다는 것도 p.228 에 있고, 예시 '고르는 차례를 바꾸면 숲이 바뀐다'가 그 예이다. 걸음 수를 정확히 세는 (1)은 이 항목의 상태에 맞춰 적었다."
   - ref: morin-open-data-structures
-    loc: "Depth-First Search, latex/graphs.tex:385–456"
+    loc: "Depth-First Search, latex/graphs.tex:385–444; Discussion and Exercises, latex/graphs.tex:590–597"
     checked: original
-    note: "꼭짓점을 흰색(아직 못 봄), 회색(들어가 있음), 검은색(나옴)으로 칠하는 꼴과, 쌓아 둔 열을 쓰는 꼴(dfs2)을 둘 다 적는다. dfs2 는 꼭짓점 하나를 꺼내고 이웃을 한꺼번에 넣으므로 이 항목의 상태와 다르다."
+    note: "꼭짓점을 흰색(아직 못 봄), 회색(들어가 있음), 검은색(나옴)으로 칠하는 꼴과, 쌓아 둔 열을 쓰는 꼴(dfs2)을 둘 다 적는다. dfs2 는 꼭짓점 하나를 꺼내고 이웃을 한꺼번에 넣으므로 이 항목의 상태와 다르다. 두 꼴이 꼭짓점을 다른 차례로 방문하는 예를 찾으라는 연습문제가 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

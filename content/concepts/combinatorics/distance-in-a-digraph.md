@@ -11,13 +11,17 @@ requires: [codes-of-graphs-and-reachability, adjacency-list, well-ordering-princ
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "8.4절 Unweighted Graphs: Breadth-First Search, p.278 (모든 변의 무게가 1 인 경우의 최단 경로), Theorem 8.2, p.281–282"
+    loc: "8.4절 Unweighted Graphs: Breadth-First Search, p.278 (모든 변의 무게가 1 인 경우의 최단 경로), Theorem 8.2, p.281–282; 8.3절 The Only SSSP Algorithm, p.276–277 (dist 와 ∞)"
     checked: original
-    note: "출처는 모든 변의 무게가 1 인 최단 경로의 길이로 거리를 다루고, 도달할 수 없는 꼭짓점의 거리를 ∞ 로 둔다. 이 항목은 거리를 걸음의 길이의 최솟값으로 따로 정하고, 도달할 수 없으면 정하지 않는다. 층과 가장 짧은 걸음의 성질을 너비 우선 탐색과 떼어 먼저 증명한다."
+    note: "출처는 모든 변의 무게가 1 인 최단 경로의 길이로 거리를 다루고, 알고리즘이 적는 값 dist 는 도달할 수 없는 꼭짓점에서 ∞ 로 남는다. 이 항목은 거리를 걸음의 길이의 최솟값으로 따로 정하고, 도달할 수 없으면 정하지 않는다. 층과 가장 짧은 걸음의 성질을 너비 우선 탐색과 떼어 먼저 증명한다."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "소절 Breadth-First Search, 알고리즘 Breadth-first Search, src/S93.xml:107–150"
+    loc: "소절 Breadth-First Search, 알고리즘 Breadth-first Search, src/S93.xml:125–157; Maximal Path Theorem, src/S93.xml:25–28; 소절 Graph Measurements, src/S93.xml:196–226"
     checked: original
-    note: "출처는 깊이 집합(depth sets) D_r 을 두고, 그 원소까지의 가장 짧은 경로의 길이가 r 이라고 적는다. (3)의 층이 그것이다."
+    note: "출처는 깊이 집합(depth sets) D_r 을 두고, 그 원소까지의 가장 짧은 경로의 길이가 r 이라고 적는다. (3)의 층이 그것이다. Graph Measurements 는 가장 짧은 경로의 변의 수를 거리 d(v, w) 로 쓰고, 그것이 깊이 집합의 번호와 같다고 적는다. Maximal Path Theorem 은 도달할 수 있으면 길이가 n 이하인 경로가 있다는 것을 비둘기집 원리로 보인다. (1)은 n − 1 이하이다."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "5.4 Bipartite Graphs, Definition 5.4.1, p.103"
+    checked: original
+    note: "그래프의 두 꼭짓점의 거리를 가장 짧은 걸음의 길이로 정하고, 걸음이 없으면 정하지 않는다. 이 항목은 같은 정의를 유향그래프에서 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,13 @@ requires: [codes-of-graphs-and-reachability, adjacency-list, cycle-detection-by-
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "6.5절 Strong Connectivity, p.237–238; 6장 Exercises 0(b)–(d), p.244"
+    loc: "6.5절 Strong Connectivity, p.237–238; 6.6절 Lemma 6.2 의 증명, p.238; 6장 Exercises 0(b)–(d), p.244"
     checked: original
-    note: "강한 연결 성분을 서로 도달할 수 있다는 동치관계의 동치류로 정하고, 성분을 점으로 줄인 유향그래프 scc(G)가 비순환이라고 적는다. 줄인 것이 비순환이라는 것, 뒤집은 것의 줄인 것이 줄인 것의 뒤집은 것이라는 것, 도달이 줄인 것에서도 같다는 것은 연습문제 0 의 (b), (c), (d)에서 증명하라고 한다. p.238 은 비순환인 것과 성분이 모두 한 꼭짓점인 것이 같다고 적는데, 이 사이트의 유향그래프는 고리를 허용하므로 (4)에는 고리가 없다는 조건을 더했다."
+    note: "강한 연결 성분을 서로 도달할 수 있다는 동치관계의 동치류로 정하고, 성분을 점으로 줄인 유향그래프 scc(G)가 비순환이라고 적는다. 줄인 것이 비순환이라는 것, 뒤집은 것의 줄인 것이 줄인 것의 뒤집은 것이라는 것, 도달이 줄인 것에서도 같다는 것은 연습문제 0 의 (b), (c), (d)에서 증명하라고 한다. (2)는 Lemma 6.2 의 증명의 첫 문단에 있다. 성분들을 위상 차례로 늘어놓을 수 있다는 것도 p.238 에 있고 직관에 적은 것과 같다. p.237 은 비순환인 것과 성분이 모두 한 꼭짓점인 것이 같다고 적는데, 이 사이트의 유향그래프는 고리를 허용하므로 (4)에는 고리가 없다는 조건을 더했다."
+  - ref: doerr-levasseur-applied-discrete-structures
+    loc: "Connectivity Terminology, src/S93.xml:19–23"
+    checked: original
+    note: "두 꼭짓점이 양쪽 방향으로 모두 경로로 이어지면 강하게 연결되었다고 하고, 무향 그래프에서는 강하게 연결된 것과 연결된 것이 같다고 적는다. (6)이 이것을 성분으로 적은 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

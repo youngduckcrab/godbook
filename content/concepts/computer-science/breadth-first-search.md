@@ -11,17 +11,21 @@ requires: [codes-of-graphs-and-reachability, algorithm-and-step-count, adjacency
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "8.4절 Unweighted Graphs: Breadth-First Search, p.278–282 (Lemma 8.1 p.280, Theorem 8.2 p.281)"
+    loc: "8.4절 Unweighted Graphs: Breadth-First Search, p.278–282 (Lemma 8.1 p.280, Theorem 8.2 p.281); 5.5절 Whatever-First Search, 소절 Queue: Breadth-First, p.202; 5장 Exercises 3(c), p.207"
     checked: original
-    note: "출처는 대기열에서 꼭짓점을 꺼내 나가는 화살표를 보는 것으로 적고, 증명을 위해 단계를 나누는 표지를 대기열에 넣는다. 이 항목은 꺼내는 대신 만난 꼭짓점의 열과 다음에 다룰 번호를 상태로 두고, 표지 없이 거리가 줄지 않는다는 불변식으로 증명한다. d(w(j)) ≤ j 를 걸음을 따라 귀납법으로 보이는 마지막 부분은 출처의 Theorem 8.2 의 증명과 같다. 역사 서술도 p.278 과 각주 4, 6 을 따랐다."
+    note: "출처는 대기열에서 꼭짓점을 꺼내 나가는 화살표를 보는 것으로 적고, 증명을 위해 단계를 나누는 표지를 대기열에 넣는다. 이 항목은 꺼내는 대신 만난 꼭짓점의 열과 다음에 다룰 번호를 상태로 두고, 표지 없이 거리가 줄지 않는다는 불변식으로 증명한다. d(w(j)) ≤ j 를 걸음을 따라 귀납법으로 보이는 마지막 부분은 출처의 Theorem 8.2 의 증명과 같다. 역사 서술도 p.278 과 각주 4, 6 을 따랐다. 무향 그래프에서 부모로 가는 변이 성분의 생성나무를 이루고 가장 짧은 경로를 담는다는 것은 p.202 에 있고 (5)의 (i)에 해당한다. 그래프가 이분 그래프인지 알아보는 알고리즘을 찾으라는 것은 연습문제 3(c)이다."
   - ref: morin-open-data-structures
-    loc: "Breadth-First Search, latex/graphs.tex:314–383"
+    loc: "Breadth-First Search, latex/graphs.tex:314–383; Discussion and Exercises, latex/graphs.tex:478–491"
     checked: original
-    note: "목록으로 적은 그래프에서 대기열로 탐색하고, 꼭짓점마다 한 번만 넣는다는 것에서 시간 O(n + m) 을 얻는다. 거리가 가까운 것부터 대기열에 들어간다는 것과, 넣어 준 꼭짓점을 거슬러 가면 가장 짧은 경로가 나온다는 것을 증명 없이 적는다."
+    note: "목록으로 적은 그래프에서 대기열로 탐색하고, 꼭짓점마다 한 번만 넣는다는 것에서 시간 O(n + m) 을 얻는다. 거리가 가까운 것부터 대기열에 들어간다는 것과, 넣어 준 꼭짓점을 거슬러 가면 가장 짧은 경로가 나온다는 것을 증명 없이 적는다. 478–491줄은 시작점에서 도달할 수 있는 꼭짓점과 거기서 나가는 화살표만 세어 시간을 다시 적는다. (1)의 합이 그렇게 센 것이다. 방문하는 차례가 인접 목록의 차례에 달려 있다는 말도 있다(333–335줄)."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "소절 Breadth-First Search, 알고리즘 Breadth-first Search, src/S93.xml:107–150"
+    loc: "소절 Breadth-First Search, 알고리즘 Breadth-first Search, src/S93.xml:125–166 (소절은 59줄부터)"
     checked: original
-    note: "층(depth sets)을 하나씩 만드는 꼴로 적는다."
+    note: "층(depth sets)을 하나씩 만드는 꼴로 적고, 도착할 꼭짓점을 찾으면 더 만들지 않고 멈춘다. 가장 짧은 경로가 여럿이면 어느 것이 나오는지는 변과 꼭짓점을 살피는 차례에 달려 있다고 적는다(162줄)."
+  - ref: guichard-combinatorics-and-graph-theory
+    loc: "5.4 Bipartite Graphs, Theorem 5.4.2 와 그 증명, p.103"
+    checked: original
+    note: "닫힌 걸음의 길이가 모두 짝수이면 이분 그래프라는 것을, 한 꼭짓점에서의 거리가 짝수인 것과 홀수인 것으로 나누어 증명한다. 거리의 홀짝이 같은 두 꼭짓점이 인접하면 길이가 홀수인 닫힌 걸음이 생긴다는 논법이다. (5)의 (ii)도 꼭짓점을 이렇게 둘로 나눈다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

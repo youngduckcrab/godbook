@@ -11,9 +11,9 @@ requires: [function, function-composition, injective-surjective-bijective, inver
 proof: full
 sources:
   - ref: morin-open-data-structures
-    loc: "Comparison-Based Sorting, latex/sorting.tex:37–54; Counting Sort, latex/sorting.tex:587–591 (안정한 정렬)"
+    loc: "Comparison-Based Sorting, latex/sorting.tex:37–54; Counting Sort, latex/sorting.tex:587–591 (안정한 정렬); Radix-Sort, latex/sorting.tex:593–629"
     checked: original
-    note: "출처는 배열의 원소를 줄지 않는 차례로 놓는 것을 정렬이라 하고, 원소에 대해 하는 일이 두 원소의 비교뿐인 알고리즘을 비교에 기초한 것이라 부른다. 같은 값의 차례를 지키는 정렬을 'stable' 이라 한다. 값 대신 자리의 번호를 옮기는 꼴로 적은 것, 자리의 순서, (1)과 (2)의 진술과 증명은 이 사이트가 적은 것이다."
+    note: "출처는 배열의 원소를 줄지 않는 차례로 놓는 것을 정렬이라 하고, 원소에 대해 하는 일이 두 원소의 비교뿐인 알고리즘을 비교에 기초한 것이라 부른다. 같은 값의 차례를 지키는 정렬을 'stable' 이라 한다. 값 대신 자리의 번호를 옮기는 꼴로 적은 것, 자리의 순서, (1)과 (2)의 진술과 증명은 이 사이트가 적은 것이다. 낮은 자리의 비트부터 안정한 정렬을 되풀이하는 것은 Radix-Sort 절에 있고, 예시 '안정한 정렬을 두 번 하기'와 같은 생각이다."
   - ref: keller-trotter-applied-combinatorics
     loc: "Sorting, source/s_induction_recursion.ptx:315–327"
     checked: original

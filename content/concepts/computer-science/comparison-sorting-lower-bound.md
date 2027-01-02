@@ -11,13 +11,13 @@ requires: [sorting-problem, comparison-procedure, merge-sort, quicksort, integer
 proof: full
 sources:
   - ref: morin-open-data-structures
-    loc: "A Lower-Bound for Comparison-Based Sorting, latex/sorting.tex:375–519; Discussion and Exercises, latex/sorting.tex:766–778"
+    loc: "A Lower-Bound for Comparison-Based Sorting, latex/sorting.tex:375–517; Counting Sort and Radix Sort, latex/sorting.tex:523–535; Discussion and Exercises, latex/sorting.tex:766–779"
     checked: original
-    note: "출처는 비교 나무의 잎이 n! 개 이상이어야 하므로 비교가 log(n!) 번 이상인 입력이 있다는 것을 증명하고, log(n!) = n log n − O(n) 은 연습문제로 둔다. 무작위로 고른 순열에서 비교 횟수의 기댓값도 log(n!) 이상이라는 것은, 잎이 k 개인 이진 나무에서 무작위로 고른 잎의 깊이의 기댓값이 log k 이상이라는 연습문제로 얻는다. 이 항목은 실수 로그 대신 정수 로그를 쓰고 평균의 한계를 비교 절차의 (2)의 (ii)에서 얻는다. 병합 정렬과의 차이를 적은 (1)의 (iii)과 (3)은 이 사이트가 적은 것이다."
+    note: "출처는 비교 나무의 잎이 n! 개 이상이어야 하므로 비교가 log(n!) 번 이상인 입력이 있다는 것을 증명하고, log(n!) = n log n − O(n) 은 연습문제로 둔다. 무작위로 고른 순열에서 비교 횟수의 기댓값도 log(n!) 이상이라는 것은, 잎이 k 개인 이진 나무에서 무작위로 고른 잎의 깊이의 기댓값이 log k 이상이라는 연습문제로 얻는다. 이 항목은 실수 로그 대신 정수 로그를 쓰고 평균의 한계를 비교 절차의 (2)의 (ii)에서 얻는다. 병합 정렬과의 차이를 적은 (1)의 (iii)과 (3)은 이 사이트가 적은 것이다. 값을 자리 번호로 쓰는 정렬은 이 한계에 걸리지 않는다는 설명(523–535줄)은 반례 '비교가 아닌 정보를 쓰면 한계가 사라진다'와 같은 생각이다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "Sorting, source/s_induction_recursion.ptx:315–381"
+    loc: "Sorting, source/s_induction_recursion.ptx:315–381; 귀납법 장의 연습문제, source/s_induction_exercises.ptx:219–226; Linear Extensions of Partially Ordered Sets, source/s_posets_sorting.ptx:41–52"
     checked: original
-    note: "출처는 병합 정렬이 가장 좋은 정렬 가운데 하나라고 적고, 그 증명은 연습문제라고 한다."
+    note: "출처는 병합 정렬이 가장 좋은 정렬 가운데 하나라고 적고, 그 증명은 연습문제라고 한다. 연습문제는 어떤 정렬 알고리즘이든 가장 나쁠 때 cn log n 걸음 이상 걸린다는 것을 보이라고 하고, t 번의 조작으로 정렬하려면 2^t ≥ n! 이어야 한다는 것과 스털링의 어림을 힌트로 준다. (1)과 같은 논법이다. s_posets_sorting 은 정렬을 물음으로 전체 순서를 알아내는 문제로 적고, 부분순서를 미리 아는 경우를 따로 묻는다. 나올 수 있는 순열이 n! 개보다 적은 경우의 확인 질문이 이런 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

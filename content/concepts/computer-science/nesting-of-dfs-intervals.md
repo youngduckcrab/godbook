@@ -13,9 +13,9 @@ sources:
   - ref: erickson-algorithms
     loc: "6.1절 Preorder and Postorder, p.228; 소절 Classifying Vertices and Edges, p.228–231 (Figure 6.4, p.229; Lemma 6.1, p.230–231)"
     checked: original
-    note: "두 구간이 서로소이거나 겹쳐 든다는 것은 p.228, 화살표의 네 가지와 post(u) < pre(v) 가 될 수 없다는 것은 p.229, (1)의 (ii)와 (3)은 Lemma 6.1 의 (a), (b), (d)가 같다는 것이다. 출처는 재귀 호출이 쌓이는 모습에서 구간의 성질을 읽는다. 이 항목은 앞 항목의 쌓아 둔 열의 진술에서 이끌어 낸다. (3)의 거꾸로 방향은 걸음에서 처음으로 자손이 아닌 꼭짓점을 잡는다는 점에서 출처의 증명과 같고, 출처가 나눈 두 경우를 (1)의 (i)로 한 번에 처리한다."
+    note: "두 구간이 서로소이거나 겹쳐 든다는 것은 p.228, 화살표의 네 가지와 post(u) < pre(v) 가 될 수 없다는 것은 p.229, (1)의 (ii)와 (3)은 Lemma 6.1 의 (a), (b), (d)가 같다는 것이다. 출처는 재귀 호출이 쌓이는 모습에서 구간의 성질을 읽는다. 이 항목은 앞 항목의 쌓아 둔 열의 진술에서 이끌어 낸다. (3)의 거꾸로 방향에서 출처는 걸음에서 처음으로 자손이 아닌 꼭짓점을 잡고 두 경우로 나눈다. 이 항목은 같은 걸음을 따라가며 꼭짓점이 모두 자손이라는 것을 귀납법으로 보인다. 화살표의 종류가 꼭짓점을 고르는 차례와 화살표를 보는 차례에 달려 있다는 말은 p.229 에 있고, 고르는 차례를 바꾸는 확인 질문과 같은 내용이다."
   - ref: morin-open-data-structures
-    loc: "Depth-First Search, latex/graphs.tex:443–449"
+    loc: "Depth-First Search, latex/graphs.tex:446–451"
     checked: original
     note: "i 가 회색이 될 때 흰 꼭짓점만 지나는 i 에서 j 로의 경로가 있으면 i 가 검은색이 되기 전에 j 가 회색, 검은색이 된다고 적고 귀류법으로 보일 수 있다고만 한다. (3)의 거꾸로 방향이다."
 status: reviewed

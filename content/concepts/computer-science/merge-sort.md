@@ -11,21 +11,21 @@ requires: [sorting-problem, algorithm-and-step-count, integer-logarithm, asympto
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "1.4절 Mergesort, Lemma 1.1, Theorem 1.2 와 Analysis, p.26–28"
+    loc: "1.4절 Mergesort, Lemma 1.1, Theorem 1.2 와 Analysis, p.26–28 (역사는 p.26 과 각주 5); 1.7절의 Figure 1.10, p.33"
     checked: original
-    note: "정당성을 병합과 정렬에 차례로 귀납법을 써서 보이는 길이 같다. 출처는 앞쪽에 ⌊n/2⌋ 개를 두고, A[i] < A[j] 일 때만 앞쪽 것을 꺼내므로 값이 같으면 뒤쪽 것이 먼저 나온다. 이 항목은 앞쪽에 ⌈n/2⌉ 개를 두고 값이 같으면 앞쪽 것을 꺼내어 안정하게 만든다. 출처는 실행 시간의 점화식 T(n) = T(⌈n/2⌉) + T(⌊n/2⌋) + O(n) 을 적고 O(n log n) 이라고 푼다."
+    note: "정당성을 병합과 정렬에 차례로 귀납법을 써서 보이는 길이 같다. 출처는 앞쪽에 ⌊n/2⌋ 개를 두고, A[i] < A[j] 일 때만 앞쪽 것을 꺼내므로 값이 같으면 뒤쪽 것이 먼저 나온다. 이 항목은 앞쪽에 ⌈n/2⌉ 개를 두고 값이 같으면 앞쪽 것을 꺼내어 안정하게 만든다. 출처는 실행 시간의 점화식 T(n) = T(⌈n/2⌉) + T(⌊n/2⌋) + O(n) 을 적고 O(n log n) 이라고 푼다. Figure 1.10 은 나눈 모습을 층마다 그린 나무이고, 직관에서 층마다 세는 것과 같은 그림이다. 역사 서술은 p.26 과 각주 5 를 따랐다."
   - ref: morin-open-data-structures
     loc: "Merge-Sort, latex/sorting.tex:56–169"
     checked: original
-    note: "출처는 병합의 비교가 n − 1 번 이하라고 적고, 비교가 모두 n log n 번 이하라는 것을 n 에 대한 귀납법으로 증명한다. (3)의 (ii)의 정확한 합과 그 횟수가 이루어지는 입력은 이 사이트가 적은 것이다."
+    note: "출처는 병합의 비교가 n − 1 번 이하라고 적고, 비교가 모두 n log n 번 이하라는 것을 n 에 대한 귀납법으로 증명한다. 그 앞에서는 나눈 층마다 드는 시간을 더해 O(n log n) 을 설명한다(91–118줄). (3)의 (ii)의 정확한 합과 그 횟수가 이루어지는 입력은 이 사이트가 적은 것이다."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "Analysis of Bubble Sort and Merge Sort, src/S84.xml:246–291"
+    loc: "Analysis of Bubble Sort and Merge Sort, src/S84.xml:246–303; Exercises, src/S84.xml:470–493 (연습문제 8)"
     checked: original
-    note: "출처는 병합에 n 만큼 든다고 보아 T(n) = n + T(⌊n/2⌋) + T(⌈n/2⌉), T(1) = 0 을 세우고 n = 2^r 에서 T(n) = r·2^r 을 얻는다. 이 항목은 병합의 비교를 많아야 n − 1 번으로 세므로 식의 n 자리에 n − 1 이 온다."
+    note: "출처는 병합에 n 만큼 든다고 보아 T(n) = n + T(⌊n/2⌋) + T(⌈n/2⌉), T(1) = 0 을 세우고 n = 2^r 에서 T(n) = r·2^r 을 얻는다. 이 항목은 병합의 비교를 많아야 n − 1 번으로 세므로 식의 n 자리에 n − 1 이 온다. 출처도 연습문제 8 의 답에서는 병합의 비교가 n − 1 번이면 된다고 보고 n − 1 을 쓰며, 나누는 데 드는 0.1 을 더한다."
   - ref: keller-trotter-applied-combinatorics
     loc: "Sorting, source/s_induction_recursion.ptx:315–381"
     checked: original
-    note: "출처는 앞쪽에 ⌈n/2⌉ 개, 뒤쪽에 ⌊n/2⌋ 개를 두고 나누며 이 항목도 그렇게 나눈다. 출처는 길이가 9 인 예를 들고 S(2n) ≤ 2S(n) + 2n 을 적는다."
+    note: "출처는 앞쪽에 ⌈n/2⌉ 개, 뒤쪽에 ⌊n/2⌋ 개를 두고 나누며 이 항목도 그렇게 나눈다. 출처는 길이가 9 인 예를 들고 S(2n) ≤ 2S(n) + 2n 을 적고, 여기서 S(n) < Cn log n 을 얻는다고 한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
