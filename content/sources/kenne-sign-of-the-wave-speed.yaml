@@ -1,0 +1,10 @@
+type: paper
+authors: ["Cyrille Kenne"]
+title: "Complete characterization of the sign of the wave speed in the symmetric Lotka-Volterra system under strong competition"
+edition: "arXiv:2608.16845 v1 (2026-08-17)"
+year: 2026
+url: https://arxiv.org/abs/2608.16845
+arxiv: "2608.16845"
+access: open
+license: "CC BY 4.0 (arXiv 초록 쪽의 표시)"
+note: "PDF 19쪽. 쪽 번호는 PDF 쪽과 같다. 식으로 적는 경쟁 진행파는 Proposition 5.1 이다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 65216f14ef5cc45709a9cecfff5a29dfcc6e24fae4dd48ecd435e5f6524cf9b2."

@@ -1,0 +1,10 @@
+type: paper
+authors: ["Ricardo Castillo", "Ricardo Freire", "Miguel Loayza"]
+title: "Global and nonglobal solutions for an abstract semilinear heat equation"
+edition: "arXiv:2610.04550 v2 (2026-12-07)"
+year: 2026
+url: https://arxiv.org/abs/2610.04550
+arxiv: "2610.04550"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 열린 라이선스가 아니다)"
+note: "PDF 66쪽. 쪽 번호는 PDF 쪽과 같다. 국소 존재와 폭발의 양자택일은 Proposition 3 이다. 그 증명은 시각의 열을 고르는데, 존재 시간이 크기에만 따른다는 말로 바꾸면 고를 필요가 없다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): c6ad8ab2c0b97003ca171ded9cdd77bab9a3a9259dde853166bbab79b7009172."
