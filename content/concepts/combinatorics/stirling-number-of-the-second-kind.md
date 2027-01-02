@@ -10,11 +10,11 @@ summary: 원소가 n 개인 집합을 비어 있지 않은 조각 k 개로 나�
 requires: [set, subset, set-operations, power-set, function, injective-surjective-bijective, image-and-preimage, inverse-function, mathematical-induction, finite-set, adding-or-removing-an-element, number-of-elements-is-unique, subset-of-finite-set, partition, partition-into-equal-blocks, disjoint-union-count, even-and-odd, prime-number, well-ordering-principle, prime-power-divisors, binomial-coefficient, number-of-functions, counting-by-fibres]
 sources:
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "1.8 Stirling numbers, Definition 1.8.1, p.39, 식 (1.8.1), p.40; 1.4 Bell numbers, Definition 1.4.1, Example 1.4.2, p.22, Exercises 1.4 의 4번, p.26"
+    loc: "1.8 Stirling numbers, Definition 1.8.1, p.39, 식 (1.8.1), p.40, 행렬의 예, p.42; 1.4 Bell numbers, Definition 1.4.1, Example 1.4.2, p.22, Exercises 1.4 의 4번, p.26"
     checked: original
-    note: "Definition 1.8.1 은 S(n, k)를 {1, 2, …, n} 을 정확히 k 개의 부분으로 나누는 분할의 수로 1 ≤ k ≤ n 에서 정하고, 중괄호 안에 n 과 k 를 위아래로 쓴 기호도 함께 적는다. 이 항목은 모든 정수 k 와 n = 0 에서도 같은 말로 정하고, {1, …, n} 대신 원소가 n 개인 아무 집합을 써도 같다는 것을 (1)로 증명한다. 식 (1.8.1)은 점화식을 n 과 n − 1 로 적은 꼴이고 Exercises 1.4 의 4번에서 보았다고 적는데, 그 연습문제는 점화식을 찾으라고 한다. 이 항목의 (3)의 증명은 직접 쓴 것이다. 예시 '원소가 넷인 집합을 둘로 나누기'와 확인 질문은 이 연습문제처럼 S(n, k)의 작은 값을 구하는 것이다. Definition 1.4.1 은 분할의 원소를 parts 라 부른다."
+    note: "Definition 1.8.1 은 S(n, k)를 {1, 2, …, n} 을 정확히 k 개의 부분으로 나누는 분할의 수로 1 ≤ k ≤ n 에서 정하고, 중괄호 안에 n 과 k 를 위아래로 쓴 기호도 함께 적는다. 이 항목은 모든 정수 k 와 n = 0 에서도 같은 말로 정하고, {1, …, n} 대신 원소가 n 개인 아무 집합을 써도 같다는 것을 (1)로 증명한다. 식 (1.8.1)은 점화식을 n 과 n − 1 로 적은 꼴이고 Exercises 1.4 의 4번에서 보았다고 적는데, 그 연습문제는 점화식을 찾고 다섯째 줄까지의 표를 적으라고 한다. 이 항목의 (3)은 새 원소가 혼자 조각을 이루는지에 따라 분할을 나누어 증명한다. 예시 '원소가 넷인 집합을 둘로 나누기'와 확인 질문은 이 연습문제처럼 S(n, k)의 작은 값을 구하는 것이다. p.42 의 행렬의 예에 n 이 5 이하인 값이 모두 나온다. Definition 1.4.1 은 분할의 원소를 parts 라 부른다."
   - ref: mathlib4-relations-boolean-algebras-stirling
-    loc: "Mathlib/Combinatorics/Enumerative/Stirling.lean:116–169 (stirlingSecond, stirlingSecond_succ_succ 146, stirlingSecond_eq_zero_of_lt 150, stirlingSecond_self 157, stirlingSecond_one_right 161, stirlingSecond_succ_self_left 166)"
+    loc: "Mathlib/Combinatorics/Enumerative/Stirling.lean:116–172 (stirlingSecond, stirlingSecond_succ_succ 146, stirlingSecond_eq_zero_of_lt 150, stirlingSecond_self 157, stirlingSecond_one_right 161, stirlingSecond_succ_self_left 166)"
     checked: original
     note: "출처는 stirlingSecond 를 점화식으로 정의하고 그것이 분할의 수라는 것은 설명 글로만 적는다. 이 항목은 거꾸로 분할의 수로 정의하고 점화식을 (3)으로 증명한다. 범위 밖의 0, 대각선의 1, k = 1 의 1, S(n + 1, n) = C(n + 1, 2)는 출처의 정리와 같은 사실이다."
 status: reviewed
@@ -126,6 +126,10 @@ In the proofs we use (Z1) of the entry on prime numbers, the accepted laws of in
 빈칸은 $k > n$인 자리이고 값이 $0$입니다. 예를 들어 $S(5, 3) = S(4, 2) + 3 \cdot S(4, 3) = 7 + 18 = 25$입니다.
 
 비슷한 이름과 헷갈리지 않아야 합니다. [[integer-partition|정수의 분할]]은 수를 수들의 합으로 쓰는 것이고 여기서 나누는 것은 집합입니다. $n!$의 크기를 어림하는 [[stirling-formula|스털링 공식]]도 이름만 같은 다른 이야기입니다. 조각을 더 잘게 나누는 순서로 분할 전체를 늘어놓은 것은 뒤의 강의 "부분순서집합과 매트로이드"의 [[partition-lattice|분할의 순서격자]]이고, 그곳에서 랭크가 $n - k$인 원소가 $S(n, k)$개입니다.
+
+:::figure{name="stirling-number-of-the-second-kind" alt="1부터 4까지를 조각 두 개로 나누는 분할 일곱 개. 위에는 4가 혼자 한 조각인 분할 하나가 있고, 아래에는 1, 2, 3을 둘로 나눈 분할 셋마다 화살표 오른쪽에 4를 두 조각 가운데 하나에 넣은 분할이 둘씩 있다."}
+$\{1, \dots, n\}$을 조각 $k$개로 나누는 분할을 모두 늘어놓았습니다. 이어 붙은 네모들이 분할 하나이고 네모 하나가 조각입니다. 주황은 $n$이 혼자인 조각, 파랑은 $n$이 다른 원소와 함께 든 조각입니다. 아래쪽의 한 줄은 $\{1, \dots, n - 1\}$의 분할 하나(화살표 왼쪽)에 $n$을 넣는 $k$가지 방법입니다. 위아래의 개수를 더한 것이 (3)의 점화식에서 $n$ 대신 $n - 1$을 쓴 것입니다.
+:::
 
 ## 증명
 

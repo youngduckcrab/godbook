@@ -10,11 +10,11 @@ summary: 원소가 n 개인 집합의 치환 가운데 궤도가 k 개인 것의
 requires: [set, subset, function, function-composition, injective-surjective-bijective, image-and-preimage, inverse-function, composition-preserves-injectivity-and-surjectivity, mathematical-induction, finite-set, adding-or-removing-an-element, number-of-elements-is-unique, subset-of-finite-set, even-and-odd, prime-number, well-ordering-principle, prime-power-divisors, factorial-from-zero, real-number-arithmetic, absolute-value, binomial-coefficient, symmetric-group, order-of-symmetric-group, orbits-of-a-permutation, cycle-permutation, transposition-changes-orbit-count, number-groups, finite-sums-in-a-ring, polynomial-ring, evaluation-homomorphism, sum-over-a-finite-set, counting-by-fibres, number-of-injections, number-of-subsets-of-given-size, falling-power-polynomial]
 sources:
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "1.8 Stirling numbers, Definition 1.8.2, p.39, Theorem 1.8.3, Corollary 1.8.4, p.40, Exercises 1.8 의 1–5번, p.42, 12번, p.43"
+    loc: "1.8 Stirling numbers, 순환에 관한 설명, Definition 1.8.2 와 그 뒤의 값, p.39, Theorem 1.8.3, Corollary 1.8.4 와 표, p.40, 행렬의 예와 Exercises 1.8 의 1–5번, p.42, 12번, p.43"
     checked: original
-    note: "Definition 1.8.2 는 s(n, k)를 [n] 의 치환 가운데 순환이 정확히 k 개인 것의 수에 (−1)^(n−k)를 곱한 것으로 정하고, 길이가 1 인 순환도 센다. 이 항목의 정의와 같으며, 이 항목은 순환 대신 궤도의 개수로 적는다(고정점 하나로 이루어진 궤도가 길이 1 인 순환에 해당한다). Theorem 1.8.3 은 부호 없는 수의 점화식을 n 이 혼자 순환을 이루는 경우와 아닌 경우로 나누어 증명하고, 뒤의 경우에는 n 을 순환의 원소 뒤에 끼워 넣는 자리가 n − 1 개라고 센다. 이 항목의 (3)은 같은 나눔을 새 원소의 상에 따라 하고, 끼워 넣기를 호환을 곱하는 것으로 바꾸어 궤도의 개수가 하나 바뀐다는 정리로 증명한다. 부호 있는 점화식은 Corollary 1.8.4 이고 그 증명은 12번 연습문제이다. 1번과 2번은 k = n − 1 과 k = 1 인 부호 없는 수의 간단한 식을, 3번은 부호 없는 수의 합을, 4번은 부호 있는 수의 합을 묻고, 5번은 내림 곱의 전개를 보이고 올림 곱에서 비슷한 등식을 찾으라고 한다. 이 항목의 (4), (5), (6)과 예시 '부호를 붙여 더한 합'이 이에 해당한다. 40쪽의 표 앞에 있는 'just as the Stirling numbers of the first kind do' 는 앞뒤의 내용으로 보아 제2종을 가리키는 말이다."
+    note: "Definition 1.8.2 는 s(n, k)를 [n] 의 치환 가운데 순환이 정확히 k 개인 것의 수에 (−1)^(n−k)를 곱한 것으로 정하고, 길이가 1 인 순환도 센다. 정의 앞의 글은 (1, 3, 5)(2, 4)(6)의 순환이 셋이고 그 가운데 하나가 길이 1 이라고 적는데, 반례 '고정점을 세지 않은 궤도의 개수'와 같은 발상이다. 이 항목의 정의는 출처의 것과 같으며, 이 항목은 순환 대신 궤도의 개수로 적는다(고정점 하나로 이루어진 궤도가 길이 1 인 순환에 해당한다). Theorem 1.8.3 은 부호 없는 수의 점화식을 n 이 혼자 순환을 이루는 경우와 아닌 경우로 나누어 증명하고, 뒤의 경우에는 n 을 순환의 원소 뒤에 끼워 넣는 자리가 n − 1 개라고 센다. 이 항목의 (3)은 같은 나눔을 새 원소의 상에 따라 하고, 끼워 넣기를 호환을 곱하는 것으로 바꾸어 궤도의 개수가 하나 바뀐다는 정리로 증명한다. 정의 뒤의 글은 n ≥ 1 에서 k = n, k > n, k = 1, k = 0 인 부호 없는 수의 값을 적는다((2)와 (5)의 앞부분). 부호 있는 점화식은 Corollary 1.8.4 이고 그 증명은 12번 연습문제이다. 1번과 2번은 k = n − 1 과 k = 1 인 부호 없는 수의 간단한 식을, 3번은 부호 없는 수의 합을, 4번은 부호 있는 수의 합을 묻고, 5번은 내림 곱의 전개를 보이고 올림 곱에서 비슷한 등식을 찾으라고 한다. 이 항목의 (4), (5), (6)과 예시 '부호를 붙여 더한 합'이 이에 해당한다. 부호 있는 수의 표는 p.42 의 행렬의 예에 나오는 것과 같은 수이다. 40쪽의 표 앞에 있는 'just as the Stirling numbers of the first kind do' 는 앞뒤의 내용으로 보아 제2종을 가리키는 말이다."
   - ref: mathlib4-relations-boolean-algebras-stirling
-    loc: "Mathlib/Combinatorics/Enumerative/Stirling.lean:53–112 (stirlingFirst, stirlingFirst_succ_succ 82, stirlingFirst_self 93, stirlingFirst_succ_self_left 97, stirlingFirst_one_right 104)"
+    loc: "Mathlib/Combinatorics/Enumerative/Stirling.lean:53–109 (stirlingFirst, stirlingFirst_succ_succ 82, stirlingFirst_self 93, stirlingFirst_succ_self_left 97, stirlingFirst_one_right 104)"
     checked: original
     note: "출처는 부호 없는 수를 점화식으로 정의하고, 그것이 치환의 수라는 것은 설명 글로만 적는다. 출처의 stirlingFirst n k 는 이 항목의 |s(n, k)|이다."
 status: reviewed
@@ -139,6 +139,10 @@ The sum in (4) is taken in the additive group $(\mathbb{Z}, +)$ (by (1) of the e
 | $5$ | $0$ | $24$ | $-50$ | $35$ | $-10$ | $1$ |
 
 꼭짓점 $n$개가 모두 이어진 그래프를 색 $m$가지로 올바르게 칠하는 방법은 내림 곱의 값 $m(m - 1) \cdots (m - n + 1)$이므로, 이 표의 한 줄은 뒤의 강의 "부분순서집합과 매트로이드"의 [[chromatic-polynomial|채색다항식]]이 완전그래프에서 갖는 계수이기도 합니다.
+
+:::figure{name="stirling-number-of-the-first-kind" alt="1부터 4까지의 치환 가운데 궤도가 두 개인 열한 개를 화살표로 그린 그림. 4의 상이 4인 줄에 두 개가 있고, 점선 아래에 4의 상이 1, 2, 3인 줄마다 세 개씩 있다."}
+$\{1, \dots, n\}$의 치환 $\sigma$ 가운데 궤도가 $k$개인 것을 모두 그렸습니다. 화살표는 $x$에서 $\sigma(x)$로 가고, 화살표로 이어진 한 덩어리가 궤도 하나입니다. 고정점은 자기에게 돌아오는 화살표이고 궤도 하나로 셉니다. $\sigma(n)$(주황 굵은 화살표의 끝)이 같은 것을 한 줄에 두었습니다. 점선 아래의 $n - 1$줄에는 모두 $|s(n - 1, k)|$개씩 있어서, (3)의 점화식에서 $n$ 대신 $n - 1$을 쓴 것이 보입니다.
+:::
 
 ## 증명
 

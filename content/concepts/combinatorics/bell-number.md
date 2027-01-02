@@ -11,13 +11,13 @@ requires: [set, subset, set-operations, cartesian-product, power-set, function, 
 proof: full
 sources:
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "1.4 Bell numbers, p.21–26 (정의와 Example 1.4.2, Theorem 1.4.3, p.22, Example 1.4.4, p.23, Exercises 1.4 의 1번과 4번, p.26)"
+    loc: "1.4 Bell numbers, p.21–26 (정의와 Example 1.4.2, Theorem 1.4.3, p.22, Example 1.4.4, p.23, Exercises 1.4 의 1번과 4번, p.26); 1.8 Stirling numbers, Exercises 1.8 의 7번, p.42"
     checked: original
-    note: "출처는 원소가 n 개인 집합의 분할의 수를 B_n 으로 쓰고 편의를 위해 B_0 = 1 로 둔다. 이 항목에서는 공집합의 분할이 공집합 하나이므로 Bell(0) = 1 이 정의에서 나온다. Theorem 1.4.3 은 n + 1 이 드는 조각의 크기가 k + 1 인 분할을 세어 C(n, k)B_{n−k} 의 합을 얻고 이항계수의 대칭으로 고쳐 쓴다. 이 항목의 (3)은 같은 나눔을 그 조각의 여집합으로 적어 처음부터 C(n, k)Bell(k)를 얻는다. 출처는 동치관계의 동치류가 분할을 이룬다고 적고(p.22), 분할마다 그것을 동치류로 갖는 동치관계가 하나뿐이라는 것을 1번 연습문제로 둔다. 이것이 (2)이다. 4번 연습문제는 n > 0 에서 B_n 이 S(n, k)의 합이라고 적는다. 예시 '점화식으로 다섯까지'는 Example 1.4.4 와 같은 계산을 한 칸 더 한 것이고, 예시 '원소가 셋인 집합의 분할과 동치관계'의 분할 다섯은 Example 1.4.2 와 같은 대상이다."
+    note: "출처는 원소가 n 개인 집합의 분할의 수를 B_n 으로 쓰고 편의를 위해 B_0 = 1 로 둔다. 이 항목에서는 공집합의 분할이 공집합 하나이므로 Bell(0) = 1 이 정의에서 나온다. Theorem 1.4.3 은 n + 1 이 드는 조각의 크기가 k + 1 인 분할을 세어 C(n, k)B_{n−k} 의 합을 얻고 이항계수의 대칭으로 고쳐 쓴다. 이 항목의 (3)은 같은 나눔을 그 조각의 여집합으로 적어 처음부터 C(n, k)Bell(k)를 얻는다. 출처는 동치관계의 동치류가 분할을 이룬다고 적고(p.22), 분할마다 그것을 동치류로 갖는 동치관계가 하나뿐이라는 것을 1번 연습문제로 둔다. 이것이 (2)이다. 4번 연습문제는 n > 0 에서 B_n 이 S(n, k)의 합이라고 적는다. 1.8절의 7번 연습문제는 S(n, k)를 C(n − 1, i)S(i, k − 1)의 합으로 적는 등식을 증명하라고 한다. 조각의 수를 정해 두고 (3)과 같은 나눔으로 세는 식이다. 예시 '점화식으로 다섯까지'는 Example 1.4.4 와 같은 계산을 한 칸 더 한 것이고, 예시 '원소가 셋인 집합의 분할과 동치관계'의 분할 다섯은 Example 1.4.2 와 같은 대상이다."
   - ref: mathlib4-relations-boolean-algebras-stirling
-    loc: "Mathlib/Combinatorics/Enumerative/Bell.lean:191–208 (Nat.bell, bell_succ, bell_succ')"
+    loc: "Mathlib/Combinatorics/Enumerative/Bell.lean:190–207 (Nat.bell, bell_succ, bell_succ')"
     checked: original
-    note: "출처는 C(n, i)와 번호 n − i 인 벨 수의 곱의 합으로 벨 수를 재귀적으로 정의한다. 파일 머리의 글은 이것이 정말 분할의 수라는 증명을 할 일로 남긴다."
+    note: "출처는 C(n, i)와 번호 n − i 인 벨 수의 곱의 합으로 벨 수를 재귀적으로 정의한다. 파일 머리의 글은 Nat.bell n 이 원소가 n 개인 집합의 분할의 수라고 적고, 할 일에 'Prove that it actually counts the number of partitions as indicated.' 를 둔다. 할 일의 괄호 안의 말은 조각의 크기까지 정한 수 Multiset.bell 에 관한 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

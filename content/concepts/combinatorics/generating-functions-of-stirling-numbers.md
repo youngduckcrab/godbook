@@ -11,9 +11,13 @@ requires: [mathematical-induction, strong-induction, ring, ring-examples, real-n
 proof: full
 sources:
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "3.2 Exponential Generating Functions, Exercises 3.2 의 5번, p.58; 1.4 Bell numbers, Theorem 1.4.3 의 식 (1.4.1), p.22"
+    loc: "3.2 Exponential Generating Functions, 지수 생성함수의 정의, p.57, Exercises 3.2 의 5번, p.58; 1.4 Bell numbers, Theorem 1.4.3 의 식 (1.4.1), p.22"
     checked: original
-    note: "5번 연습문제는 벨 수의 지수 생성함수 f(x)의 도함수를 점화식 (1.4.1)로 계산해 두 급수의 곱으로 쓰고, 그 미분방정식을 풀어 벨 수의 지수 생성함수를 구하라고 한다. 이 항목의 (3)은 그 곱의 등식을 도함수 없이 계수의 등식으로 적은 것이다. 출처의 f(x)는 실수 x 의 함수로서의 멱급수이고, 이 항목은 형식적 멱급수만 쓰므로 미분방정식을 풀지 않는다. (1), (2), (4)와 그 증명은 직접 쓴 것이다."
+    note: "57쪽은 x^n/n! 의 계수가 a_n 인 급수를 수열의 지수 생성함수라 한다. 5번 연습문제는 벨 수의 지수 생성함수 f(x)의 도함수를 점화식 (1.4.1)로 계산해 f(x)와 다른 급수 g(x)의 곱으로 쓸 수 있다고 적고, g(x)를 찾은 다음 미분방정식을 풀어 f(x)를 구하라고 한다. 이 항목의 (3)은 그 곱의 등식을 도함수 없이 계수의 등식으로 적은 것이다. 출처의 f(x)는 실수 x 의 함수로서의 멱급수이고, 이 항목은 형식적 멱급수만 쓰므로 미분방정식을 풀지 않는다. 이 항목은 (1)을 제2종 스털링 수의 점화식에서, (2)를 이항정리와 전사의 개수로 얻은 명시식에서 얻고, (4)는 (2)를 k 에 대해 더한 것이다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Exponential generating functions, source/s_genfunction_exponential.ptx:10–34, 82–108"
+    checked: original
+    note: "출처는 모든 항이 1 인 수열의 지수 생성함수를 E(x)로 쓰고 지수함수의 멱급수라고 적는다. 이 항목의 E 와 같은 계수이다. 82–108행의 예는 길이 n 인 0, 1, 2 의 열 가운데 0 과 1 이 모두 나오는 것을 세면서, 적어도 한 번 나오는 글자마다 e^x − 1 을 곱한다. (2)에서 비어 있지 않은 조각마다 E − 1 을 곱하는 것, 그리고 예시 '비어 있지 않은 두 조각'과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

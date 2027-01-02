@@ -13,7 +13,15 @@ sources:
   - ref: guichard-combinatorics-and-graph-theory
     loc: "2.1 The Inclusion-Exclusion Formula, Exercises 2.1 의 4번, p.48; 1.8 Stirling numbers, Exercises 1.8 의 6번, p.42"
     checked: original
-    note: "Exercises 2.1 의 4번은 n ≥ k ≥ 0 에서 S(n, k)가 (1/k!) Σ_{i=0}^{k} (−1)^{k−i} i^n C(k, i)라는 것을 포함배제로 증명하라고 하고, n = 0 을 따로 다루며 0^0 = 1 을 약속으로 쓰라고 한다. 이 항목의 (2)에서 첨자를 i = k − j 로 바꾸고 이항계수의 대칭을 쓴 꼴이다. 이 항목은 n < k 인 경우도 함께 다루고, 전사를 거쳐 얻는다. (1)과 (3)의 증명은 직접 쓴 것이다. (3)은 Exercises 1.8 의 6번의 다항식 등식에 자연수를 넣은 것과 같은 등식이다."
+    note: "Exercises 2.1 의 4번은 n ≥ k ≥ 0 에서 S(n, k)가 (1/k!) Σ_{i=0}^{k} (−1)^{k−i} i^n C(k, i)라는 것을 포함배제로 증명하라고 하고, n = 0 을 따로 다루며 0^0 = 1 을 약속으로 써도 된다고 한다. 이 항목의 (2)에서 첨자를 i = k − j 로 바꾸고 이항계수의 대칭을 쓴 꼴이다. 이 항목은 n < k 인 경우도 함께 다루고, 전사를 거쳐 얻는다. (3)은 Exercises 1.8 의 6번(n ≥ 1)의 등식에 0 이상인 정수를 넣은 것과 같은 등식이고, 이 항목은 함수를 치역에 따라 나누어 세어 얻는다."
+  - ref: keller-trotter-applied-combinatorics
+    loc: "Enumerating Surjections, source/s_inclusion-exclusion_surjections.ptx:3–47; 그 장의 Exercises, source/s_inclusion-exclusion_exercises.ptx:189"
+    checked: original
+    note: "출처는 [n]에서 [m]으로의 전사의 수를 S(n, m)으로 쓰고 포함배제로 식을 얻는다. 이 항목의 (2)의 오른쪽과 같은 식이며, 출처의 S(n, m)은 이 항목의 m! · S(n, m)에 해당하므로 기호의 뜻이 다르다. 예시 '공 다섯 개와 상자 셋'의 계산 243 − 96 + 3 − 0 = 150 은 출처가 n = 5, m = 3 에서 드는 계산과 같다. 189행의 연습문제는 일 아홉 가지를 다섯 사람에게 빠짐없이 나누어 맡기는 방법의 수를 묻는다. 직원을 부서에 배치하는 확인 질문과 같은 발상이다."
+  - ref: mathlib4-relations-boolean-algebras-stirling
+    loc: "Mathlib/Combinatorics/Enumerative/Stirling.lean:174–193 (pow_eq_sum_stirlingSecond_mul_descFactorial)"
+    checked: original
+    note: "0 이상인 정수의 거듭제곱을 제2종 스털링 수와 내림 곱 수의 곱의 합으로 적는 정리이다. (3)의 둘째 등식과 같은 등식이고, 출처는 지수에 대한 귀납법으로 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -13,9 +13,9 @@ sources:
   - ref: guichard-combinatorics-and-graph-theory
     loc: "1.8 Stirling numbers, Exercises 1.8 의 5번과 6번, p.42"
     checked: original
-    note: "5번은 k = 0 부터 n − 1 까지의 x − k 의 곱을 falling factorial, x + k 의 곱을 rising factorial 이라 부르고, 6번은 n ≥ 1 에서 S(n, k)를 계수로 하는 내림 곱의 합이 x^n 임을 보이라고 한다. 이 항목의 (3)이 그 등식이고 n = 0 도 포함한다. 증명은 직접 쓴 것이다. 출처는 x 의 식으로 쓰고, 이 항목은 다항식환 ℤ[X]의 원소로 쓴다."
+    note: "5번은 k = 0 부터 n − 1 까지의 x − k 의 곱을 falling factorial, x + k 의 곱을 rising factorial 이라 부르고, 6번은 n ≥ 1 에서 S(n, k)를 계수로 하는 내림 곱의 합이 x^n 임을 보이라고 한다. 이 항목의 (3)이 그 등식이고 n = 0 도 포함한다. 출처는 x 의 식으로 쓰고, 이 항목은 다항식환 ℤ[X]의 원소로 쓴다. 6번은 5번이 내림 곱을 x 의 거듭제곱으로, 6번이 x 의 거듭제곱을 내림 곱으로 나타내는 방법이라고 덧붙인다. 직관의 환산표와 같은 발상이다."
   - ref: mathlib4-relations-boolean-algebras-stirling
-    loc: "Mathlib/Combinatorics/Enumerative/Stirling.lean:174–194 (pow_eq_sum_stirlingSecond_mul_descFactorial)"
+    loc: "Mathlib/Combinatorics/Enumerative/Stirling.lean:174–193 (pow_eq_sum_stirlingSecond_mul_descFactorial)"
     checked: original
     note: "출처는 0 이상인 정수 n 의 거듭제곱 n^k 가 S(k, j)와 내림 곱 수의 곱의 합이라는 정수의 등식을 k 에 대한 귀납법으로 증명한다. 이 항목의 (3)의 증명도 지수에 대한 귀납법과 점화식을 쓰며, 수가 아니라 다항식의 등식이다."
 status: reviewed
