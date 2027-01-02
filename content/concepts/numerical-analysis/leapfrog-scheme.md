@@ -10,13 +10,13 @@ summary: "파동방정식의 두 이계도함수를 가운데 차분으로 바�
 requires: [absolute-value, cosine-and-sine, definition-of-pi, derivative, derivatives-of-cosine-and-sine, trigonometric-addition-formulas, inverse-cosine, higher-derivative, taylor-theorem, finite-sum-of-reals, real-function-space, subspace, dimension, inner-product-space, norm-in-inner-product-space, orthogonal-vectors, orthonormal-list, orthonormal-basis, cauchy-schwarz-inequality, triangle-inequality-for-norm, explicit-scheme-for-the-heat-equation, dalembert-formula, general-solution-of-the-wave-equation, vibrating-string]
 sources:
   - ref: langtangen-linge-finite-difference-computing
-    loc: "2.1.2–2.1.5절, 식 (2.10)–(2.16), p.113–116; 2.2.4절, p.122–124; 2.10.4절, p.191–192"
+    loc: "2.1.2–2.1.5절, 식 (2.10)–(2.16), p.113–116; 2.2.4절, p.122–124; 2.6.1–2.6.2절, 식 (2.35)–(2.38), p.150–151; 2.10.4절, p.191–192"
     checked: original
-    note: "차분식 (2.14)와 쿠란트 수 C = c∆t/∆x (2.15)가 이 항목의 것과 같다. 이 항목은 C 를 r 로 쓴다. (2.16)은 처음 속도가 0 일 때의 첫 걸음이다. 출처의 (2.16)은 오른쪽 둘째 항의 부호가 −½C² 로 찍혀 있는데, (2.13)과 (2.14)에서 얻는 부호는 +½C² 이다. p.191 은 C = 1 이면 수치해가 모든 격자점에서 정확하다는 것을 사인파의 진동수로 설명한다. (3)은 달랑베르 식으로 증명한다. 2.2.4절은 차분식을 정확히 만족하는 다항식 해를 만드는데, 확인 질문 '도약법이 정확히 재현하는 다항식'이 같은 발상이다."
+    note: "차분식 (2.14)와 쿠란트 수 C = c∆t/∆x (2.15)가 이 항목의 것과 같다. 이 항목은 C 를 r 로 쓴다. (2.16)은 처음 속도가 0 일 때의 첫 걸음이다. 출처의 (2.16)은 오른쪽 둘째 항의 부호가 −½C² 로 찍혀 있는데, (2.13)과 (2.14)에서 얻는 부호는 +½C² 이다. p.191 은 C = 1 이면 수치해가 모든 격자점에서 정확하다는 것을 사인파의 진동수로 설명한다. (3)은 달랑베르 식으로 증명한다. 2.2.4절은 차분식을 정확히 만족하는 다항식 해를 만드는데, 확인 질문 '도약법이 정확히 재현하는 다항식'이 같은 발상이다. 2.6.2절은 기울기가 0 인 끝에서 격자 밖의 값을 안쪽 값과 같게 두어 끝점의 차분식 (2.38)을 얻으며, (4)의 약속이 이것이다."
   - ref: dionne-numerical-analysis
-    loc: "Hyperbolic Equations, finite_diff.tex:1002-1111; Wave Equation 의 Algorithm 소절, finite_diff.tex:5074-5140"
+    loc: "Hyperbolic Equations, finite_diff.tex:1002-1116; Wave Equation 의 Algorithm 소절, finite_diff.tex:5074-5140"
     checked: original
-    note: "시각 −1 의 값을 처음 속도의 가운데 차분으로 없애는 첫 걸음과 차분식이 같다(1055-1111 행). 출처의 α 는 r² 이다. 안쪽 걸음의 어긋남을 4계 편도함수로 어림하는 것(5096-5131 행)은 (2)의 첫 부등식과 같다. 첫 걸음의 어긋남의 어림, (4)–(6)의 증명은 이 사이트에서 썼다."
+    note: "시각 −1 의 값을 처음 속도의 가운데 차분으로 없애는 첫 걸음과 차분식이 같다(1055-1116 행). 출처의 α 는 r² 이다. 안쪽 걸음의 어긋남을 4계 편도함수로 어림하는 것(5096-5131 행)은 (2)의 첫 부등식과 같다. 첫 걸음의 어긋남의 어림, (4)–(6)의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

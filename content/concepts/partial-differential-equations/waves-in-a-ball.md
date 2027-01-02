@@ -14,6 +14,10 @@ sources:
     loc: "Wave Equation in Rⁿ 장, Separation of Variables 절, Polar, Cylindrical and Spherical Coordinates 소절의 구면좌표, wave_equ_Rn.tex:1409–1445"
     checked: original
     note: "출처는 구면좌표에서 라플라시안의 식을 적는다. 거리에만 따르는 함수에서는 그 식의 앞 두 항만 남는다. 공 안의 문제의 진술과 증명은 이 사이트에서 썼다."
+  - ref: langtangen-linge-finite-difference-computing
+    loc: "2.14.6절 Spherical waves, 식 (2.148)–(2.150) (pp.225–226)"
+    checked: original
+    note: "거리에만 따르는 3차원 파동 u 에 r 을 곱한 v = ru 가 속도가 상수일 때 1차원 파동방정식 (2.150)을 만족하고, r = 0 에서 v = 0 이어야 한다고 적는다. (1)의 식이 기대는 환원이 이것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

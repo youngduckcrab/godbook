@@ -10,9 +10,9 @@ summary: 두 변수의 선형 쌍곡형 방정식에서, 초깃값을 준 직선
 requires: [goursat-problem, riemann-function, linear-change-of-variables-in-pde, bessel-function, fundamental-theorem-of-calculus-first-form, fundamental-theorem-of-calculus-second-form, continuity-of-parameter-integral, leibniz-integral-rule, derivative-and-monotonicity, exponential-function]
 sources:
   - ref: minucci-hyperbolic-equations-and-general-relativity
-    loc: "1.5절, 식 (1.64)–(1.74) (pp.21–23), (1.83) (p.25)"
+    loc: "1.5절, 방법의 설명 (p.20), 식 (1.64)–(1.74) (pp.21–23), (1.83) (p.25)"
     checked: original
-    note: "방법의 흐름(수반 방정식의 해를 곱하고, 초깃값을 준 곡선과 두 특성선으로 둘러싸인 곳에서 적분하고, 특성선 위의 모르는 항을 지운다)은 여기에서 왔다. 출처는 일반의 곡선을 쓰고, 이 항목은 직선 ξ = η 만 쓴다. 푼 예는 이 사이트에서 계산했다."
+    note: "방법의 흐름(수반 방정식의 해를 곱하고, 초깃값을 준 곡선과 두 특성선으로 둘러싸인 곳에서 적분하고, 특성선 위의 모르는 항을 지운다)은 여기에서 왔다. 출처는 일반의 곡선을 쓰고, 이 항목은 직선 ξ = η 만 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

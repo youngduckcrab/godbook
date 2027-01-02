@@ -11,9 +11,9 @@ requires: [semilinear-wave-equation-on-the-line, wave-equation-in-several-dimens
 proof: full
 sources:
   - ref: miao-zheng-nonlinear-wave-dynamics
-    loc: "1절, Definition 1.1 (p.2–3), 식 (1.6) (p.3), Definition 1.3 (p.3)"
+    loc: "1절, Definition 1.1 (p.2–3), 식 (1.6) (p.3), Definition 1.3 (p.3); 1.3절 Finite speed of propagation, Lemma 1.9 (pp.6–7)"
     checked: original
-    note: "출처는 일반의 차원에서 ∂_tt u − Δu = μ|u|^{p−1}u 의 고전적 해와 강한 해, 짧은 시간의 존재와 유일성의 뜻을 정의한다. 진술의 틀은 이 정의들에서 왔다. 3차원에서 지연 퍼텐셜과 이계 이하의 편도함수의 고른 노름으로 하는 (1)의 증명과 (2), (3)은 이 사이트에서 썼다."
+    note: "출처는 일반의 차원에서 ∂_tt u − Δu = μ|u|^{p−1}u 의 고전적 해와 강한 해, 짧은 시간의 존재와 유일성의 뜻을 정의한다. 진술의 틀은 이 정의들에서 왔다. Lemma 1.9 는 거듭제곱 꼴의 힘에서 공 안의 자료가 같은 두 해가 시간에 따라 줄어드는 공 안에서 같다는 것이고, 증명 없이 적혀 있다. (2)의 (i)과 같은 꼴이다. 3차원에서 지연 퍼텐셜과 이계 이하의 편도함수의 고른 노름으로 하는 (1)의 증명과 (2), (3)은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

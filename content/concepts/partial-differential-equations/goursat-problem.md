@@ -11,9 +11,9 @@ requires: [partial-differential-equation, continuous-function-on-a-rectangle, co
 proof: full
 sources:
   - ref: minucci-hyperbolic-equations-and-general-relativity
-    loc: "1.5절, 식 (1.60) (p.19)과 특성 초깃값 문제의 이름 (p.25); 7.4절 Goursat problem for the Riemann function, 식 (7.54)–(7.56) (pp.206–208)"
+    loc: "1.5절, 식 (1.60) (p.19)과 특성 초깃값 문제 (p.20, p.25); 7.4절 Goursat problem for the Riemann function, 식 (7.54)–(7.56) (pp.206–208)"
     checked: original
-    note: "방정식의 꼴과 문제의 이름이 여기에 있다. 7.4절은 리만 함수의 문제를 두 특성선 위의 자료를 준 일계 연립방정식으로 바꾸고, 해의 존재와 유일성은 증명 없이 정리로 인용한다. 이 항목의 증명은 이 사이트에서 썼다."
+    note: "방정식의 꼴과 문제의 이름이 여기에 있다. p.20 은 초깃값을 준 곡선이 두 특성선이 이루는 직각이 되면 두 조건을 줄 수 없고 두 특성선 위의 값만 준다고 말하며, 반례 '특성선 하나 위의 값만 준 문제'의 뒷부분이 이와 이어진다. 7.4절은 리만 함수의 문제를 두 특성선 위의 자료를 준 일계 연립방정식으로 바꾸고, 해의 존재와 유일성은 증명 없이 정리로 인용한다. 이 항목의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

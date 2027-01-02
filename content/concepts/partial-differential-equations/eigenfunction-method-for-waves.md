@@ -12,7 +12,11 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Wave Equation in Rⁿ 장, Separation of Variables 절, Polar, Cylindrical and Spherical Coordinates 소절의 원판 예, wave_equ_Rn.tex:1446–1632"
     checked: original
-    note: "반지름이 R 인 원판에서 자료가 중심까지의 거리에만 따르는 디리클레 문제를 J₀ 의 급수로 풀고 계수의 식을 적는다. (2)의 급수와 계수가 그것이고 이 사이트는 R = 1 로 둔다. 급수가 해라는 것의 증명, (1), (3)과 상자의 예는 이 사이트에서 썼다."
+    note: "반지름이 R 인 원판에서 자료가 중심까지의 거리에만 따르는 디리클레 문제를 J₀ 의 급수로 풀고 계수의 식을 적는다. (2)의 급수와 계수가 그것이고 이 사이트는 R = 1 로 둔다. 급수가 해라는 것의 증명은 이 사이트에서 썼다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "10.4절 The finite Fourier transform, 식 (357)–(380) (pp.147–150); 10.4.1절 Hyperbolic equations, 식 (381)–(388) (pp.151–152)"
+    checked: original
+    note: "해를 고유함수로 전개해 계수마다의 상미분방정식 (377)과 그 풀이 (379)를 얻는다. 경계값이 0 이고 밀도가 1 이면 (1)과 같은 식이다. 10.4.1절은 고유함수 하나에 sin ωt 를 곱한 외력의 해 (387)과, ω 가 그 고유진동수로 갈 때의 극한 (388)을 적고 공명이라 부른다. (3)은 외력이 코사인인 같은 계산이다. 출처는 급수의 수렴을 증명하지 않는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

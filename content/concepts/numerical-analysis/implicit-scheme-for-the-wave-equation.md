@@ -11,7 +11,7 @@ requires: [leapfrog-scheme, convergence-of-the-leapfrog-scheme, numerical-disper
 proof: full
 sources:
   - ref: langtangen-linge-finite-difference-computing
-    loc: "2.1.5절, 식 (2.13)–(2.14), p.115–116"
+    loc: "2.1.4–2.1.5절, 식 (2.13)–(2.14), p.114–116"
     checked: original
     note: "가운데 차분과 처음 속도를 다루는 방식의 출처이다. 이 항목의 차분법은 그 식에서 자리의 차분을 세 시각의 평균으로 바꾼 것이다. 진술의 틀은 열방정식의 음함수 차분법과 도약법의 것을 맞춘 것이고, 증명은 이 사이트에서 썼다."
 status: reviewed

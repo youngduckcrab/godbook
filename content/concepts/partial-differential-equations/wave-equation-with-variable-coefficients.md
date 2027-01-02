@@ -11,9 +11,9 @@ requires: [partial-differential-equation, symmetry-of-mixed-partial-derivatives,
 proof: full
 sources:
   - ref: langtangen-linge-finite-difference-computing
-    loc: "2.7.1절 The model PDE with a variable coefficient, 식 (2.42) (p.161); 2.7.7절 A more general PDE model with variable coefficients, 식 (2.58) (p.166)"
+    loc: "2.7.1절 The model PDE with a variable coefficient, 식 (2.42) (p.161); 2.7.7절 A more general PDE model with variable coefficients, 식 (2.58) (p.166); 2.14.1절 Waves on a string, 식 (2.124) (p.219)"
     checked: original
-    note: "방정식의 꼴은 두 식에서 왔다. 출처는 q(x) = c(x)² 로 두고 차분법을 세우며, 밀도 ϱ(x) 를 곱한 꼴은 밀도가 변하는 막대의 탄성파에서 나온다고 적는다. 이 항목은 0차항 −qu 를 더했고(출처의 q 가 아니다), 진술 (1)–(5)와 증명은 이 사이트에서 썼다."
+    note: "방정식의 꼴은 두 식에서 왔다. 출처는 q(x) = c(x)² 로 두고 차분법을 세우며, 밀도 ϱ(x) 를 곱한 꼴은 밀도가 변하는 막대의 탄성파에서 나온다고 적는다. (2.124)는 밀도가 자리마다 다르고 장력이 상수인 줄의 방정식이다. 이 항목은 0차항 −qu 를 더했고(출처의 q 가 아니다), 진술 (1)–(5)와 증명은 이 사이트에서 썼다."
   - ref: dionne-partial-differential-equations
     loc: "Wave Equation in Rⁿ 장, Uniqueness of the Solution 절, wave_equ_Rn.tex:85–245"
     checked: original

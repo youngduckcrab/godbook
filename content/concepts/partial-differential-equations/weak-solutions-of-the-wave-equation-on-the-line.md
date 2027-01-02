@@ -11,9 +11,9 @@ requires: [euclidean-metric-on-rn, general-solution-of-the-wave-equation, square
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in One-Dimension 장, D'Alembert Method 절, Over the Real Line 소절, wave_equ.tex:62–133"
+    loc: "Wave Equation in One-Dimension 장, D'Alembert Method 절, Over the Real Line 소절, wave_equ.tex:62–133; Over a Finite Interval 소절의 평행사변형의 등식, 326–338; Strong Solution of the Wave equation 절, 601–771"
     checked: original
-    note: "출처는 고전적 해의 일반해 F(x − ct) + G(x + ct) 를 얻는다. 이 항목은 F 와 G 가 연속이기만 한 경우이고, 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 고전적 해의 일반해 F(x − ct) + G(x + ct) 를 얻고, 그것에서 특성선으로 된 평행사변형의 네 꼭짓점의 등식을 얻는다. (1)의 (나)가 이 등식이다. Strong Solution 절은 시험함수에 수반 작용소를 쓴 적분이 0 이라는 것으로 해의 뜻을 넓히는데, 이 항목의 약한 해의 정의와 같은 꼴이다. 이 항목은 F 와 G 가 연속이기만 한 경우를 다루고, (가)가 (나), (다), (라)와 저마다 같은 말이라는 (1)–(3)의 증명은 이 사이트에서 썼다."
   - ref: langtangen-linge-finite-difference-computing
     loc: "2.3.6절 Running a case, 식 (2.33) (p.134)"
     checked: original

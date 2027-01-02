@@ -13,7 +13,7 @@ sources:
   - ref: langtangen-linge-finite-difference-computing
     loc: "2.10.3절, p.190–191"
     checked: original
-    note: "C > 1 이면 진동수가 복소수가 되어 진폭이 커지는 사인파가 있고, 반올림 오차 때문에 그런 성분이 섞인다고 설명한다. 이 항목은 양 끝이 0 인 격자에서 가장 잔 사인 벡터가 커지는 것을 실수의 쌍곡코사인으로 적는다. (2)와 (4)의 처음 모양과 그 증명은 이 사이트에서 썼다."
+    note: "C > 1 이면 진동수가 복소수가 되어 진폭이 커지는 사인파가 있고, 반올림 오차 때문에 그런 성분이 섞인다고 설명한다. 이 항목은 양 끝이 0 인 격자에서 가장 잔 사인 벡터가 커지는 것을 실수의 쌍곡코사인으로 적는다. (2)와 (4)의 증명은 이 사이트에서 썼다."
   - ref: dionne-numerical-analysis
     loc: "Wave Equation 의 Algorithm 소절, finite_diff.tex:5142-5240"
     checked: original

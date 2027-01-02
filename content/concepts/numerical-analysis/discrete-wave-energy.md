@@ -11,7 +11,7 @@ requires: [leapfrog-scheme, norm-in-inner-product-space, inner-product-space, tr
 proof: full
 sources:
   - ref: langtangen-linge-finite-difference-computing
-    loc: "2.1.5절, 식 (2.13)–(2.14), p.115–116"
+    loc: "2.1.4–2.1.5절, 식 (2.13)–(2.14), p.114–116"
     checked: original
     note: "차분식과 첫 걸음의 출처이다. 진술의 틀은 파동방정식의 에너지에서 미분을 차분으로 바꾼 것이고, 증명은 이 사이트에서 썼다."
 status: reviewed

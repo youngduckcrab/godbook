@@ -11,9 +11,9 @@ requires: [semilinear-wave-equation-on-the-line, finite-propagation-speed-of-wav
 proof: full
 sources:
   - ref: miao-zheng-nonlinear-wave-dynamics
-    loc: "1절, 식 (1.1)과 그 아래의 에너지 (p.2)"
+    loc: "1절, 식 (1.1)과 그 아래의 에너지 (p.2); 2절의 Remark 2.1 (pp.9–10); 5절 Nonlinear Klein-Gordon equation (p.40)"
     checked: original
-    note: "출처는 ∂_tt u − Δu = μ|u|^{p−1}u 에서 μ = −1 을 defocusing 이라 하고, 에너지 E(u)(t) = ½∫(|∇u|² + |∂_t u|²) − μ/(p+1)∫|u|^{p+1} 이 보존된다고 적는다. p = 3, μ = −1, c = 1 이면 (1)에서 V(s) = s⁴/4 로 둔 것이다. 1차원의 일반의 퍼텐셜에 대한 (1)–(4)와 그 증명은 이 사이트에서 썼다."
+    note: "출처는 ∂_tt u − Δu = μ|u|^{p−1}u 에서 μ = −1 을 defocusing 이라 하고, 에너지 E(u)(t) = ½∫(|∇u|² + |∂_t u|²) − μ/(p+1)∫|u|^{p+1} 이 보존된다고 적는다. p = 3, μ = −1, c = 1 이면 (1)에서 V(s) = s⁴/4 로 둔 것이다. 2절은 3차원에서 μ = −1 이고 1 < p < 5 이면 매끄러운 해가 모든 시각에 있다는 결과를 인용하고, Remark 2.1 에서 유한한 전파 속도로 콤팩트 받침의 자료로 줄인 뒤 국소 이론과 에너지 보존으로 해의 크기를 누르는 증명의 줄거리를 적는다. (2)도 에너지 보존으로 해의 크기를 눌러 유한한 시각에 끝나지 않는다는 것을 보이며, 크기는 1차원의 부등식으로 누른다. 5절은 질량항이 있는 방정식을 다루며, (3)의 (i)의 둘째 힘이 그런 꼴이다. 1차원의 일반의 퍼텐셜에 대한 (1)–(4)와 그 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

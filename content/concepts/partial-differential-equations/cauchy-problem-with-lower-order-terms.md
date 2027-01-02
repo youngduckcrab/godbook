@@ -14,6 +14,14 @@ sources:
     loc: "1.5절, 식 (1.60) (p.19), (1.74) (p.23), (1.83) (p.25)"
     checked: original
     note: "특성좌표로 적은 방정식과, 리만 함수로 초깃값 문제의 해를 적는 식이 여기에 있다. 공식 (3)은 그 식을 상수 계수에 쓴 것이다. 존재와 유일성의 증명과 (3)의 계산은 이 사이트에서 썼다."
+  - ref: langtangen-linge-finite-difference-computing
+    loc: "2.7.8절 Generalization: damping, 식 (2.61) (p.167)"
+    checked: original
+    note: "속도에 비례하는 항 b∂u/∂t 를 더한 감쇠 파동방정식과 그 뜻(공기 저항 따위로 줄의 진동이 잦아든다)이 있다. 예시 '마찰이 있는 줄'의 방정식에서 b = 2k 이다. 출처는 이 방정식의 차분식을 세운다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "7.6절 Stability theory, energy conservation and dispersion 의 끝 (pp.100–101)"
+    checked: original
+    note: "상수 계수의 낮은 차수의 항이 있는 두 방정식(Telegrapher’s equation, Klein-Gordon equation)에 지수함수 꼴의 파동을 넣어, 앞의 것은 소산형(dissipative), 뒤의 것은 진폭이 보존되는 분산형(dispersive)이라고 나눈다. 앞의 것은 예시 '마찰이 있는 줄'의 방정식이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

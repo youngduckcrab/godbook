@@ -13,7 +13,11 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Wave Equation in One-Dimension 장, Over a Finite Interval 소절, wave_equ.tex:303–387"
     checked: original
-    note: "출처는 양 끝의 값이 주어진 줄의 해를 평행사변형의 꼭짓점의 값으로 칸마다 구하고, 구석에서의 세 등식이 성립하면 해가 C² 라고 말한다. (2)는 그 조건이 필요충분임을 다른 방법으로 증명한 것이다. (1)의 합의 식과 (3), (4)는 이 사이트에서 썼다."
+    note: "출처는 양 끝의 값이 주어진 줄의 해를 평행사변형의 꼭짓점의 값으로 칸마다 구하고, 구석에서의 세 등식이 성립하면 해가 C² 라고 말한다. (2)는 그 조건이 필요충분임을 다른 방법으로 증명한 것이다. (1)의 합의 식, (3)과 (4)의 급수의 수렴은 이 사이트에서 증명했다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "10.4절, 식 (428)–(437) (pp.159–160)"
+    checked: original
+    note: "경계 조건을 만족하는 함수를 빼서 경계값이 0 인 문제로 바꾸는 방법을 일반의 방정식에 대해 적고, 양 끝의 값이 주어진 열방정식에서 일차함수로 이은 (434)를 뺀다. (4)는 이 길을 파동방정식에 쓴 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

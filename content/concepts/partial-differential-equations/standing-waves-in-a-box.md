@@ -13,7 +13,15 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Wave Equation in Rⁿ 장, Separation of Variables 절, Cartesian Coordinates 소절, wave_equ_Rn.tex:1228–1380"
     checked: original
-    note: "출처는 직사각형 막의 디리클레 문제를 변수분리로 풀어 진동수와 이중 사인 급수를 얻고, 북의 다른 배음은 대부분 가장 낮은 진동수의 정수배가 아니라고 말한다. 급수가 해라는 것의 증명, (2)의 충분조건, (3), (5), (6)은 이 사이트에서 썼다."
+    note: "출처는 직사각형 막의 디리클레 문제를 변수분리로 풀어 진동수와 이중 사인 급수를 얻고, 북의 다른 배음은 대부분 가장 낮은 진동수의 정수배가 아니라고 말한다. 출처의 예의 처음 모양은 (4x − x²)(2y − y²) 이고, 반례 '모서리에서 맞지 않는 처음 모양'의 처음 모양과 같은 꼴이다. n 차원의 급수가 해라는 것, (2), (3), (5), (6)의 증명은 이 사이트에서 썼다."
+  - ref: dionne-partial-differential-equations
+    loc: "Wave Equation in One-Dimension 장, Separation of variables 절의 정리와 비고, wave_equ.tex:784–947"
+    checked: original
+    note: "n = 1 인 경우이다. f 가 C³, g 가 C² 이고 양 끝에서 f = f″ = 0, g = 0 이면 사인 급수가 고전적 해라는 것을 계수의 제곱의 합으로 증명한다. (2)의 가정은 이보다 미분을 더 요구하고 n ≤ 3 을 다룬다. 비고는 줄의 배음의 진동수가 모두 가장 낮은 진동수의 정수배라고 말하며, (4)의 (i)이 이것이다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "10.2.1절 Vibrations of a string with fixed endpoints, 식 (297)–(309) (pp.133–136)"
+    checked: original
+    note: "양 끝을 붙잡은 줄의 정상파와 그 합, 마디가 있다. p.135 는 급수가 고전적 해가 되는 충분조건을 증명 없이 적는다. n = 1 인 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

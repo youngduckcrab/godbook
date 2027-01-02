@@ -13,7 +13,15 @@ sources:
   - ref: minucci-hyperbolic-equations-and-general-relativity
     loc: "1.2절 Characteristic Manifolds, 식 (1.30), (1.31) (pp.10–11); 1.3절 The Concept of Wavelike Propagation (pp.11–13); 2장, 식 (2.3), (2.4) (pp.39–40)"
     checked: original
-    note: "일계도함수까지 이어지고 이계도함수가 뛰는 두 해를 파동면에서 맞붙인다는 설정과, 파동면이 특성곡면이라는 주장이 여기에 있다. 출처는 그 까닭으로 특성곡면이 아니면 해의 유일성 정리를 쓸 수 있다는 것을 든다. 이 항목은 그 대신 도약의 꼴 (1)을 직접 계산하고, 증명과 (4), (5)는 이 사이트에서 썼다."
+    note: "일계도함수까지 이어지고 이계도함수가 뛰는 두 해를 파동면에서 맞붙인다는 설정과, 파동면이 특성곡면이라는 주장이 여기에 있다. 출처는 그 까닭으로 특성곡면이 아닌 곳에서는 적분의 유일성을 보장하는 정리를 쓸 수 없다고 적는다(원문은 'out of them it is not possible to apply the theorem that guarantees uniqueness of the integrals'). 이 항목은 그 대신 도약의 꼴 (1)을 직접 계산하고, 증명과 (4), (5)는 이 사이트에서 썼다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "7.4절 Characteristic curves, 식 (113), (114) (pp.82–84)"
+    checked: original
+    note: "두 변수의 이계 선형방정식에서 일계도함수까지 이어지고 이계도함수가 뛰는 곡선은 특성곡선이어야 한다는 것을, 곡선에 맞춘 좌표에서 방정식의 양쪽 극한을 빼서 얻는다. (2)와 같은 결론과 같은 계산이다. p.84 는 파동방정식에서 처음 자료의 특이성이 특성선을 따라 전해지고 사라지지 않는다고 말하며, 예시 '처음 모양의 꺾인 곡률'이 그런 해이다."
+  - ref: dionne-partial-differential-equations
+    loc: "Wave Equation in One-Dimension 장, Strong Solution of the Wave equation 절, wave_equ.tex:601–771"
+    checked: original
+    note: "시험함수로 뜻을 준 해가 특성선을 건너며 값이 뛸 때의 조건을 부분적분으로 구하고, 파동방정식에서는 그 도약이 특성선을 따라 상수라는 것을 얻는다. (4)는 이계도함수의 도약에 대한 같은 꼴의 결론이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

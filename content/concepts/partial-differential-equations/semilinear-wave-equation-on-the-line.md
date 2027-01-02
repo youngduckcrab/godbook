@@ -11,9 +11,9 @@ requires: [wave-equation-in-several-dimensions, finite-propagation-speed-of-wave
 proof: full
 sources:
   - ref: miao-zheng-nonlinear-wave-dynamics
-    loc: "1절, Definition 1.1 (p.2–3), 식 (1.6) (p.3), Definition 1.3 (p.3)"
+    loc: "1절, Definition 1.1 (p.2–3), 식 (1.6) (p.3), Definition 1.3 (p.3); 1.3절 Finite speed of propagation, Lemma 1.9 (pp.6–7)"
     checked: original
-    note: "출처는 전체 공간의 방정식 ∂_tt u − Δu = μ|u|^{p−1}u 에서 고전적 해를 두 번 연속미분가능한 해로, 강한 해를 뒤아멜의 식 (1.6)을 만족하는 함수로 정하고, 짧은 시간의 존재와 유일성을 Definition 1.3 으로 정의한다. 진술의 틀은 이 정의들에서 왔다. 공간이 한 차원이고 힘이 일반의 F(u) 인 (1)–(5)와 그 증명은 이 사이트에서 썼다."
+    note: "출처는 전체 공간의 방정식 ∂_tt u − Δu = μ|u|^{p−1}u 에서 고전적 해를 두 번 연속미분가능한 해로, 강한 해를 뒤아멜의 식 (1.6)을 만족하는 함수로 정하고, 짧은 시간의 존재와 유일성을 Definition 1.3 으로 정의한다. 진술의 틀은 이 정의들에서 왔다. Lemma 1.9 는 거듭제곱 꼴의 힘에서 공 안의 자료가 같은 두 해가 시간에 따라 줄어드는 공 안에서 같다는 것이고, 증명 없이 적혀 있다. (2)의 (i)과 같은 꼴이다. 공간이 한 차원이고 힘이 일반의 F(u) 인 (1)–(5)와 그 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

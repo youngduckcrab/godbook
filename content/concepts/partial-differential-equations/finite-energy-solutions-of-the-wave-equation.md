@@ -11,9 +11,13 @@ requires: [open-set-in-metric-space, l2-space-of-an-open-set, sobolev-space-h1-z
 proof: full
 sources:
   - ref: zuazua-exact-controllability-wave-equation
-    loc: "5.1절의 식 (5.3) (p.69), 5.2절 The Initial Value Problem, Theorem 5.1 (p.70–71)"
+    loc: "5.1절의 식 (5.2), (5.3) (p.69), 5.2절 The Initial Value Problem, Theorem 5.1 (p.70–71)"
     checked: original
     note: "출처는 경계가 C² 인 유계 영역에서 감쇠항 g(y′) 이 있는 파동방정식을 다루고, 해의 부류로 C([0, ∞); H¹₀(Ω)) ∩ C¹([0, ∞); L²(Ω)) 를 쓴다. 존재와 유일성은 문헌 [36] 을 인용하여 적는다. 이 항목의 해의 부류는 같은 꼴이고 감쇠항이 없다. 진술과 증명은 이 사이트에서 썼다."
+  - ref: dionne-partial-differential-equations
+    loc: "Wave Equation in Rⁿ 장, Separation of Variables 절, Cartesian Coordinates 소절의 예, wave_equ_Rn.tex:1246–1380"
+    checked: original
+    note: "가로 4, 세로 2 인 직사각형 막의 처음 모양을 (4x − x²)(2y − y²) 으로 두고 이중 사인 급수를 구한다. 예시 '모서리의 조건이 맞지 않는 자료'의 영역과 처음 모양이 이것이다. 출처의 처음 속도는 0 이 아니다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

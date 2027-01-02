@@ -11,9 +11,9 @@ requires: [wave-equation-with-variable-coefficients, travel-time-coordinates, ge
 proof: full
 sources:
   - ref: langtangen-linge-finite-difference-computing
-    loc: "2.7절 첫 문단과 그림 2.5 (p.160); 2.8.2절 (p.171)"
+    loc: "2.7절 첫 문단과 그림 2.5 (p.160); 2.8.2절 (pp.171–173); Exercise 2.9 (p.176)"
     checked: original
-    note: "속도가 다른 두 매질의 경계에서 파동이 반사된 것과 투과한 것으로 나뉜다는 설명과 수치 실험이 여기에 있다. 반사와 투과의 계수, 에너지, 일반 초깃값, 층에 대한 진술과 증명은 이 사이트에서 썼다."
+    note: "속도가 다른 두 매질의 경계에서 파동이 반사된 것과 투과한 것으로 나뉜다는 설명과 수치 실험이 여기에 있다. 2.8.2절의 프로그램과 그림 2.5 는 속도가 다른 구간을 가운데에 끼운 것이어서 (4)의 층과 같은 배치이다. Exercise 2.9 는 속도가 다른 두 매질을 지나는 파동을 계산하게 한다. 반사와 투과의 계수, 에너지, 일반 초깃값, 층에 대한 진술과 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
