@@ -11,9 +11,9 @@ requires: [separation-of-variables-for-laplace-equation, laplacian-eigenvalues-o
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "원기둥좌표의 라플라시안과 나뉜 해 laplace.tex:5727–5745, 원판의 고유함수와 베셀 함수 laplace.tex:5897–6060"
+    loc: "원기둥좌표의 라플라시안과 나뉜 해 laplace.tex:5726–5743, 원판의 고유함수와 베셀 함수 laplace.tex:5897–6062"
     checked: original
-    note: "출처에서 가져온 것은 원기둥좌표에서 변수를 나누는 것과 원판의 고유함수가 베셀 함수로 주어진다는 계산이다. 길이가 유한한 원기둥의 진술과 수렴의 증명, 옆면의 자료를 다루는 (4)와 그 어림은 이 항목에서 새로 적은 것이다."
+    note: "출처의 앞의 곳은 원기둥좌표의 라플라시안을 적고 z 에 기대지 않는 나뉜 해와 중심에서의 거리에만 기대는 해를 적는다. 뒤의 곳은 원판의 고유함수를 베셀 함수로 적는다. 이 항목은 길이가 유한한 원기둥에서 z 에도 기대는 나뉜 해를 쓰고, 그 급수의 수렴과 옆면의 자료를 다루는 (4)의 어림을 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

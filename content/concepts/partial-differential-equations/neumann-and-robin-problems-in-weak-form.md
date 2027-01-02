@@ -11,9 +11,17 @@ requires: [bounded-domain-with-smooth-boundary, surface-integral-on-a-smooth-bou
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "elliptic.tex 의 Neumann Problem 소절 (elliptic.tex:655–865), 예 eggNewmanBdr (elliptic.tex:2237–2330), 정리 ell_exist_th5 (elliptic.tex:3019–3045); laplace.tex 의 경계 조건의 종류 (laplace.tex:22–45)"
+    loc: "elliptic.tex 의 Neumann Problem 소절 (elliptic.tex:655–865), 예 eggNewmanBdr (elliptic.tex:2237–2356), 정리 ell_exist_th5 (elliptic.tex:3019–3045); laplace.tex 의 경계 조건의 종류 (laplace.tex:22–45)"
     checked: original
     note: "출처의 소절은 계수가 매끄러운 2차 작용소에 대하여 경계의 자료가 0 인 노이만 문제의 고전적 해와 약한 해의 관계를 다룬다. 이 항목은 라플라시안만 다루는 대신 경계의 자료와 경계의 계수를 넣었다. 로뱅 조건은 laplace.tex 에서 경계 조건의 하나로 소개된다. 출처의 정리 ell_exist_th5 는 노이만 고유벡터의 정규직교 기저와 매끄러움에 대한 것이고, 여기서는 매끄러움을 말하지 않는다."
+  - ref: clason-finite-element-methods
+    loc: "2.2절, pp.18–22 (약한 꼴 (2.6), (2.7)과 Theorem 2.8)"
+    checked: original
+    note: "경계의 자료가 있는 노이만 문제와 경계의 계수가 있는 로뱅 문제의 약한 꼴을 적고, 랙스–밀그램 정리로 해가 하나 있다는 것과 크기의 어림을 얻는다. 로뱅 문제는 영차항의 계수나 경계의 계수 가운데 하나가 양수로 아래에서 눌릴 때이다. 이 항목은 영차항이 없는 방정식을 다루므로 노이만 문제에 (1)의 조건이 붙고, (2)에서는 경계의 계수가 0 이 아니기만 하면 된다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "로뱅 문제의 약한 꼴과 고윳값 pp.36–38; 자연 경계 조건 p.43; Theorem 10.1, p.58"
+    checked: original
+    note: "경계의 계수가 상수인 로뱅 문제에서 고윳값의 열이 있고 무한히 커진다는 것을 얻으며, 계수가 양수이면 첫 고윳값이 양수이다. Theorem 10.1 은 최소최대 원리로 노이만, 로뱅, 디리클레 고윳값을 차례로 견준다. (3)의 (i), (iii), (iv)와 겹치고, 이 항목은 계수가 경계 위의 연속함수인 경우를 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

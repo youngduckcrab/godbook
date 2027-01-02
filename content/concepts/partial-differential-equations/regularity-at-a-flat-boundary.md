@@ -11,9 +11,9 @@ requires: [open-set-in-metric-space, interior-and-closure, l2-space-of-an-open-s
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Regularity at the Boundary 소절의 반공간에 대한 명제 (elliptic.tex:5322–5346)와 그 증명 (elliptic.tex:5348 아래), 그 앞의 준비 (elliptic.tex:5270–5318)"
+    loc: "Regularity at the Boundary 소절의 반공간에 대한 명제 (elliptic.tex:5322–5346)와 그 증명 (elliptic.tex:5348 아래), 그 앞의 준비 (elliptic.tex:5270–5318); 반공간 너머로 늘이기 (sobolev.tex:2492–2507), 폐포에서의 소볼레프 보조정리 (sobolev.tex:3334–3339)"
     checked: original
-    note: "출처는 계수가 매끄러운 2차의 작용소를 반공간과 공의 교집합에서 다루고, 경계에서 0 인 경우와 경계 조건이 없는 시험함수의 경우를 함께 진술하며, 모든 차수의 노름 부등식을 적는다. 접선 방향의 도함수를 먼저 얻고 수직 방향의 도함수는 그 뒤에 얻는 순서는 같다. 여기서는 바닥에서 0 인 경우만 다루고, (1)에서는 계수가 한 번 연속미분가능하다고만 가정하며, 노름 부등식은 (1)에만 적는다. 바닥까지 연속인 함수를 얻는 (3)은 바닥 너머로 늘여 안쪽의 정리를 쓰는 것으로 새로 적었다."
+    note: "출처는 계수가 매끄러운 2차의 작용소를 반공간과 공의 교집합에서 다루고, 경계에서 0 인 경우와 경계 조건이 없는 시험함수의 경우를 함께 진술하며, 모든 차수의 노름 부등식을 적는다. 접선 방향의 도함수를 먼저 얻고 수직 방향의 도함수는 그 뒤에 얻는 순서는 같다. 여기서는 바닥에서 0 인 경우만 다루고, (1)에서는 계수가 한 번 연속미분가능하다고만 가정하며, 노름 부등식은 (1)에만 적는다. (3)처럼 바닥 너머로 늘여 연속인 함수를 얻는 길은 sobolev.tex 에도 있다. 거기서는 뒤집은 값들을 섞어 반공간의 함수를 늘이고, 확장 성질이 있는 열린집합에서 폐포까지 연속이라는 것을 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

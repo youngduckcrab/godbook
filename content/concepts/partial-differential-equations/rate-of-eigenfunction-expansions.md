@@ -11,9 +11,9 @@ requires: [eigenfunction-expansion-for-the-poisson-equation, dirichlet-eigenvalu
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "직사각형의 고유값 문제 laplace.tex:5783–5895, 라플라시안의 고유함수의 기저 elliptic.tex:3094"
+    loc: "직사각형의 고유값 문제 laplace.tex:5779–5895, 고유벡터의 정규직교 기저 elliptic.tex:2592–2617, 라플라시안의 고윳값과 푸아송 방정식의 급수해 elliptic.tex:3094–3186"
     checked: original
-    note: "출처에서 가져온 것은 직사각형의 고유함수와 고윳값, 그리고 고유함수가 기저를 이룬다는 사실이다. 오차의 어림 (1)과 (2), 정사각형에서 오차를 셈한 (3), 홑급수와의 비교 (4)는 이 항목에서 새로 적은 것이다."
+    note: "출처에는 직사각형의 고유함수와 고윳값, 고유함수가 기저를 이룬다는 것, f 의 계수를 고윳값으로 나누어 해의 급수를 얻는 예(elliptic.tex:3173–3186)가 있다. 출처의 예는 급수가 수렴한다는 것까지 말하고, 이 항목은 끊은 오차의 크기를 (1)–(4)에서 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

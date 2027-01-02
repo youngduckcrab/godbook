@@ -11,9 +11,13 @@ requires: [bounded-domain-with-smooth-boundary, sobolev-space-h1, sobolev-space-
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Dense Subsets 절, 정리 DDRRnDWkp (sobolev.tex:758–765); 렐리히 정리 sob_rell_th (sobolev.tex:3411–3421)"
+    loc: "Dense Subsets 절, 선분 성질의 정의 (sobolev.tex:365–374), 정리 DDRRnDWkp (sobolev.tex:758–765); 렐리히 정리 sob_rell_th (sobolev.tex:3411–3420)"
     checked: original
     note: "출처의 첫 정리는 선분 성질을 갖는 열린집합과 모든 차수, 모든 자연수 지수에 대한 것이고, 둘째 정리는 확장 성질을 갖는 유계 열린집합에 대한 것이다. 이 항목은 경계가 매끄러운 유계 열린집합, 차수 1, 지수 2 만 다룬다. 출처는 경계를 조각으로 나누어 옮기지만 여기서는 정의함수의 그래디언트를 따르는 흐름 하나로 영역 전체를 민다. 콤팩트라는 것도 바깥으로 늘이는 작용소를 쓰지 않고 얇은 층의 부등식 (2)로 보였다."
+  - ref: fernandez-real-ros-oton-elliptic-regularity
+    loc: "1.1절의 (S2), p.4; (S6), p.5; Theorem 1.6, p.6"
+    checked: original
+    note: "유계 립시츠 영역에서 폐포까지 매끄러운 함수가 조밀하다는 것 (S6), 평균을 뺀 푸앵카레 부등식(Theorem 1.6), 그리고 콤팩트 포함 (S2)를 증명 없이 적는다. 차례로 (1), (4), (3)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

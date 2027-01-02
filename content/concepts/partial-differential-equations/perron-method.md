@@ -10,9 +10,9 @@ summary: "유계 열린집합의 경계에 연속함수가 주어졌을 때, 경
 requires: [open-set-in-metric-space, interior-and-closure, boundary, subharmonic-function, harmonic-function-in-rn, open-ball, harnack-inequality-in-rn, fundamental-solution-of-the-laplacian]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Perron's Method 절, laplace.tex:3676–3691, 상한의 정의 3816–3841, 최댓값의 보조정리 3843–3867, 조화라는 보조정리 3928–4048, 존재 정리 4237–4256"
+    loc: "Perron's Method 절, laplace.tex:3676–3690, 상한의 정의 3816–3841, 최댓값의 보조정리 3843–3867, 조화라는 보조정리 3928–4047, 존재 정리 4237–4255; 없앨 수 있는 특이점의 보조정리 potential.tex:305–405"
     checked: original
-    note: "출처의 클래스는 폐포에서 연속이고 경계에서 경계값 이하인 버금조화함수 전체이다. 이 항목은 영역 안에서만 정의되고 경계에 다가갈 때 경계값을 넘지 않는 버금조화함수까지 넣는다. 상한이 조화라는 증명에서 출처는 점마다 상한으로 가는 함수의 열을 골라 아르첼라–아스콜리 정리를 쓴다. 이 항목은 한 공에서 바꾼 함수들이 위로 향한 족이라는 것과 하르나크 부등식을 써서 열을 고르지 않는다."
+    note: "출처의 클래스는 폐포에서 연속이고 경계에서 경계값 이하인 버금조화함수 전체이다. 이 항목은 영역 안에서만 정의되고 경계에 다가갈 때 경계값을 넘지 않는 버금조화함수까지 넣는다. 상한이 조화라는 증명에서 출처는 점마다 상한으로 가는 함수의 열을 골라 아르첼라–아스콜리 정리를 쓴다. 이 항목은 한 공에서 바꾼 함수들이 위로 향한 족이라는 것과 하르나크 부등식을 써서 열을 고르지 않는다. (4)처럼 한 점을 뺀 공에서 기본해의 작은 배수와 견주는 생각은 potential.tex 의 보조정리의 증명에도 있다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
     loc: "1.2절의 Existence of solutions: comparison principle, pp.19–21"
     checked: original

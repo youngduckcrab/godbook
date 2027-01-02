@@ -10,9 +10,9 @@ summary: "격자점마다 가운데 값과 이웃 넷의 평균의 차로 라플
 requires: [order-properties-of-reals, absolute-value, maximum-of-finite-set, finite-sum-of-reals, matrix-vector-product, invertible-matrix, injective-iff-surjective-equal-dimension, self-adjoint-map, positive-definite-matrix, second-partial-derivatives, vector-fields-and-forms, maximum-principle-on-a-compact-set, reentrant-corner-example]
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Elliptic Equations, finite_diff.tex:693–868"
+    loc: "Elliptic Equations, finite_diff.tex:693–957; Dirichlet Equation 절의 최대 원리와 유일성, finite_diff.tex:4096–4219, 안정성, finite_diff.tex:4309–4405"
     checked: original
-    note: "출처는 방정식을 lap u = f 로 적고, 두 방향의 간격이 다를 수 있는 직사각형에서 같은 차분을 세운 뒤 미지수를 줄마다 늘어놓아 연립방정식의 행렬과 오른쪽 벡터를 적는다. 이 항목은 부호를 바꾸어 행렬이 양의 정부호가 되게 하고, 두 간격이 같은 경우만 다룬다. 이산 최대 원리와 안정성의 증명은 이 항목에서 적은 것이다."
+    note: "출처는 방정식을 lap u = f 로 적고, 두 방향의 간격이 다를 수 있는 직사각형에서 같은 차분을 세운 뒤 미지수를 줄마다 늘어놓아 연립방정식의 행렬과 오른쪽 벡터를 적는다. 이 항목은 부호를 바꾸어 행렬이 양의 정부호가 되게 하고, 두 간격이 같은 경우만 다룬다. (1)의 이산 최대 원리와 (3)의 유일성은 출처가 직사각형의 격자에서 증명한다. (2)에 해당하는 부등식도 출처에 있으며, 비교함수가 x²/2 이고 한 변의 길이가 a 일 때의 상수가 a²/2 이다. 단위 정사각형에서 이 항목의 상수는 1/8 이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

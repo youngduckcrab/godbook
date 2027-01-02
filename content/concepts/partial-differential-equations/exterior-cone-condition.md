@@ -11,11 +11,11 @@ requires: [open-set-in-metric-space, regular-boundary-point, subharmonic-functio
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Perron's Method 절, laplace.tex:4107–4135"
+    loc: "Perron's Method 절, laplace.tex:4107–4125"
     checked: original
     note: "출처는 경계가 C² 이 아니어도 장벽이 있는 예로 순볼록한 집합을 들고, 경계점을 지나는 초평면으로 일차함수의 장벽을 만든다. 이 항목의 장벽은 거리의 거듭제곱에 각의 지수함수를 곱한 것이고 볼록을 가정하지 않는다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "2.5절의 경계까지의 정칙성에 관한 설명, p.69; 4장의 Remark 4.19, p.114"
+    loc: "2.6절의 경계까지의 정칙성에 관한 설명, p.69; 4장의 Remark 4.19, p.114"
     checked: original
     note: "p.69 는 립시츠 영역에서 해가 영역의 립시츠 상수에 따르는 작은 지수로 경계까지 횔더 연속이라고 증명 없이 적는다. Remark 4.19 는 완전 비선형 방정식의 비교함수가 유계 립시츠 영역에도 있다고 증명 없이 적는다. 이 항목은 라플라시안에 대하여 경계점마다 장벽을 만들고, 고른 횔더 어림은 진술하지 않는다."
 status: reviewed

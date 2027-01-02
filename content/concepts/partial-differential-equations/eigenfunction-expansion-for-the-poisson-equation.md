@@ -10,9 +10,9 @@ summary: "유계 영역에서 오른쪽이 0 이 아닌 방정식 −lap u − �
 requires: [dirichlet-eigenvalues-of-a-bounded-open-set, eigenvalues-of-a-compactly-embedded-form, smoothness-of-eigenfunctions, min-max-and-domain-monotonicity, classical-and-weak-solutions, weak-solution-of-the-dirichlet-problem, laplacian-eigenvalues-on-a-disc, zeros-of-bessel-functions, green-function-of-a-bounded-domain, representation-by-green-functions, boundary-continuity-by-barriers, classical-solvability-of-the-poisson-problem, polar-coordinates-in-rn, extension-from-a-dense-subspace, space-of-bounded-functions-is-banach, termwise-partial-differentiation-of-series, square-integrable-functions-on-an-open-set, l2-space-of-an-open-set, sobolev-space-h1-zero, orthonormal-basis-of-a-hilbert-space, harmonic-function-in-rn, diameter, interior-and-closure, boundary]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "직사각형, 원판, 공의 고유값 문제 laplace.tex:5745–6338, 고유함수의 완비성과 라플라시안의 고윳값 elliptic.tex:2592, 3094"
+    loc: "직사각형, 원판, 공의 고유값 문제 laplace.tex:5745–6337, 고유벡터의 정규직교 기저 elliptic.tex:2592–2617, 라플라시안의 고윳값과 푸아송 방정식의 급수해 elliptic.tex:3094–3224"
     checked: original
-    note: "출처에서 가져온 것은 상자와 원판의 고유함수를 변수분리로 구하는 계산과, 고유함수가 기저를 이룬다는 것을 콤팩트 작용소로 보이는 생각이다. −lap u − μu = f 의 해를 계수로 나누어 적는 절차로 묶은 것, 안쪽에서 도함수까지 수렴한다는 (5), 경계까지 고르게 수렴한다는 (6)과 그 증명은 이 항목에서 새로 적은 것이다."
+    note: "출처는 상자와 원판의 고유함수를 변수분리로 구하고, 고유함수가 정규직교 기저를 이룬다는 것을 콤팩트 작용소로 보인다. elliptic.tex:3173–3186 의 예는 −Δu = f 의 해의 계수를 f 의 계수를 고윳값으로 나누어 얻으며, 이것이 (2)에서 μ = 0 인 경우이다. 바로 뒤의 예(elliptic.tex:3188–3224)는 그린 함수를 고유함수로 전개한다. 이 항목은 μ 가 있는 방정식과 공명 (4)를 함께 다루고, 안쪽에서 도함수까지 수렴한다는 (5)와 경계까지 고르게 수렴한다는 (6)을 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

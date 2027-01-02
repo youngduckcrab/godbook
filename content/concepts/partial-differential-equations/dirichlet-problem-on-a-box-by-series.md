@@ -11,9 +11,9 @@ requires: [separation-of-variables-for-laplace-equation, maximum-principle-on-a-
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "직사각형의 한 변과 네 변의 자료 laplace.tex:4267–5066"
+    loc: "직사각형의 한 변과 네 변의 자료 laplace.tex:4269–5064"
     checked: original
-    note: "출처에서 가져온 것은 평면의 직사각형에서 자료를 변마다 나누고 쌍곡사인과 사인의 곱을 더하는 계산이다. n차원의 진술, 나머지의 어림, 모서리에서 자료가 뛰는 경우의 (3)과 (4), 그리고 모든 증명은 이 항목에서 새로 적은 것이다."
+    note: "출처는 평면의 직사각형에서 자료를 변마다 나누고 쌍곡사인과 사인의 곱을 더해 해를 적으며, 급수의 수렴은 다루지 않는다. 꼭짓점의 값이 0 이 아니면 일차식과 xy 의 합으로 맞춘 뒤 나누며(laplace.tex:4987–5064), 반례 '모서리의 값을 일차식으로 이어 맞추기'가 이 방법을 다룬다. 이 항목은 같은 계산을 n차원 상자에서 진술하고, 나머지의 어림 (2)와 모서리에서 자료가 뛰는 경우의 (3), (4)를 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

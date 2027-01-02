@@ -11,13 +11,13 @@ requires: [five-point-scheme, error-of-the-five-point-scheme, iterative-methods-
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Elliptic Equations, finite_diff.tex:761–868; Relaxation Methods, solve_equ_B.tex:1279–1289"
+    loc: "Elliptic Equations, finite_diff.tex:761–957; Relaxation Methods, solve_equ_B.tex:1279–1289"
     checked: original
-    note: "앞의 곳은 5점 차분법의 연립방정식을 블록으로 나뉜 행렬로 적고 소거로 푸는 프로그램을 준다. 뒤의 곳은 삼중대각이고 양의 정부호인 행렬에서 이완 방법의 가장 좋은 매개변수의 식을 증명 없이 진술한다. 이 항목의 행렬은 N ≥ 3 이면 삼중대각이 아니고, 같은 꼴의 식을 고유벡터로 직접 증명한다."
+    note: "앞의 곳은 5점 차분법의 연립방정식을 블록으로 나뉜 행렬로 적고 매트랩의 linsolve 로 푸는 프로그램을 준다. 간격이 아주 작으면 단순한 소거법을 권하지 않는다고 적고, 다른 방법은 다루지 않는다. 뒤의 곳은 삼중대각이고 양의 정부호인 행렬에서 가우스–자이델 방법의 스펙트럼 반지름이 야코비 방법의 것의 제곱이라는 것과 이완 방법의 가장 좋은 매개변수의 식을 증명 없이 진술한다. 이 항목의 행렬은 N ≥ 3 이면 삼중대각이 아니고, (3)과 (4)에서 같은 꼴의 식을 고유벡터로 직접 증명한다."
   - ref: vaes-numerical-analysis
     loc: "Comparison between Jacobi and Gauss–Seidel for tridiagonal matrices, notes/mainmatter/linear_equations/linear_iterative.typ:422–527"
     checked: original
-    note: "삼중대각행렬에서 두 방법의 스펙트럼 반지름을 견준다. (3), (4)의 증명은 성분마다 알맞은 거듭제곱을 곱한다는 같은 발상을 평면의 격자에 쓴 것이다."
+    note: "삼중대각행렬에서 두 방법의 스펙트럼 반지름을 견준다. (3), (4)의 증명은 성분마다 알맞은 거듭제곱을 곱한다는 같은 발상을 평면의 격자에 쓴 것이다. 끝에서 대각선마다 값이 같은 삼중대각행렬의 고윳값을 코사인으로 적은 식을 증명 없이 적으며, (1)의 고윳값은 이런 식을 두 방향에서 더한 꼴이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

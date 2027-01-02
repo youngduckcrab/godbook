@@ -11,9 +11,9 @@ requires: [open-ball, hoelder-continuous-data-for-the-poisson-equation, newtonia
 proof: full
 sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "Theorem 2.14 (p. 36), Remark 2.15 (pp. 36–37), Corollary 2.16 (pp. 37–38), Corollary 2.17 (p. 38)"
+    loc: "2.2절의 Two counterexamples, p.34; Theorem 2.14 (p.36), Remark 2.15 (pp.36–37), Corollary 2.16 (pp.37–38), Corollary 2.17 (p.38)"
     checked: original
-    note: "출처는 반지름이 1 인 공과 1/2 인 공에서 진술하고, 비교 원리를 쓰는 증명 두 가지를 싣는다. 여기서는 출처가 방법 (1)로 이름만 적은 기본해의 적분 표현으로 증명한다. 반지름을 바꾸는 Remark 2.15 의 덮기 대신 일반의 반지름으로 진술했다. (4)는 식으로 적은 함수의 계산이다."
+    note: "출처는 반지름이 1 인 공과 1/2 인 공에서 진술하고, 비교 원리를 쓰는 증명 두 가지를 싣는다. 여기서는 출처가 방법 (1)로 이름만 적은 기본해의 적분 표현으로 증명한다. 반지름을 바꾸는 Remark 2.15 의 덮기 대신 일반의 반지름으로 진술했다. 지수가 정수이면 어림이 깨진다는 것도 출처가 p.34 에서 적는다. (4)의 (i)에서 쓰는 함수는 출처의 첫 반례 (x² − y²) log(x² + y²) 의 로그 안에 작은 수를 더해 매끄럽게 만든 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -10,9 +10,9 @@ summary: "상자나 원기둥이나 공처럼 좌표마다의 구간의 곱인 �
 requires: [maximum-principle-on-a-compact-set, poisson-kernel-of-a-ball, spherical-mean-in-rn, divergence-theorem-on-balls-in-rn, dirichlet-problem-on-a-rectangle, fourier-series-and-dirichlet-problem, fourier-cosine-and-sine-series, termwise-partial-differentiation-of-series, iterated-integrals-on-a-box, fundamental-theorem-of-calculus-second-form, zero-derivative-on-connected-open-set, continuous-on-compact-is-uniformly-continuous, harmonic-function-in-rn, absolutely-summable-scalar-function, orthogonal-projection, distance-to-a-set, hyperbolic-cosine-and-sine, natural-logarithm, vector-fields-and-forms, interior-and-closure, boundary, compact-space, norm-in-inner-product-space]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "변수분리의 절차 laplace.tex:4259–4266, 직사각형의 예 laplace.tex:4267–5066, 노이만 문제의 예 laplace.tex:5066–5303"
+    loc: "변수분리의 절차 laplace.tex:4259–4265, 직사각형의 예와 네 변으로 나누기 laplace.tex:4269–5064, 노이만 문제의 예 laplace.tex:5066–5303"
     checked: original
-    note: "출처에서 가져온 것은 절차와 노이만 문제의 예(변이 π 인 정사각형, 윗변의 자료 x − π/2)이다. 출처는 계산이 형식적이라고 밝히고 급수의 수렴은 다루지 않는다. 고른 근사로 하는 정당화 (1), 계수가 절대수렴할 때의 (3), 자료가 뛰는 문제의 (4)와 그 증명은 이 항목에서 새로 적은 것이다."
+    note: "출처는 계산이 형식적이라고 밝히고 급수의 수렴은 다루지 않는다. (2)에서 네 변의 자료를 변마다 나누고 일차식과 xy 의 합 ℓ 로 꼭짓점의 값을 맞추는 것은 출처의 설명(laplace.tex:4987–5064)과 같다. 예시 '노이만 자료'는 출처의 노이만 문제의 예(변이 π 인 정사각형, 윗변의 자료 x − π/2)이다. 이 항목은 고른 근사로 하는 정당화 (1), 계수의 합이 절대수렴할 때의 (3), 자료가 뛰는 문제의 (4)를 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,9 @@ requires: [rate-of-eigenfunction-expansions, eigenfunction-expansion-for-the-poi
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "직사각형의 고유값 문제와 고유함수 laplace.tex:5783–5895, 반사 원리 laplace.tex:3580–3605, 공의 디리클레 문제 laplace.tex:2430–3036"
+    loc: "직사각형의 고유값 문제와 고유함수 laplace.tex:5779–5895, 반사 원리 laplace.tex:3588–3674, 단위공의 그린 함수와 푸아송 핵, 존재 정리 laplace.tex:2430–2719, 일반의 공의 식과 증명 laplace.tex:2721–3031"
     checked: original
-    note: "출처에서 가져온 것은 직사각형의 고유함수, 평평한 경계에서 홀함수로 늘리는 반사 원리, 공의 푸아송 적분이다. 세 문제를 골라 여러 방법의 답을 나란히 놓고 같은 함수라는 것을 증명하는 (1)–(5)는 이 항목에서 다시 세운 것이다."
+    note: "출처에서 가져온 것은 직사각형의 고유함수, 평평한 경계에서 홀함수로 늘리는 반사 원리, 공의 푸아송 적분이다. 공의 푸아송 적분은 출처가 단위공에서 그린 함수를 구해 얻은 뒤 중심과 반지름을 바꾸어 일반의 공에서 적고 증명한다. 이 항목은 세 문제를 골라 여러 방법의 답을 나란히 놓고 같은 함수라는 것을 (1)–(5)에서 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

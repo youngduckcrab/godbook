@@ -11,9 +11,9 @@ requires: [linear-finite-elements-on-triangles, interpolation-error-on-triangles
 proof: full
 sources:
   - ref: clason-finite-element-methods
-    loc: "6 Error estimates for the finite element approximation, Theorem 6.1 (p.46), Theorem 6.2 (p.47); 3 Galerkin approach for elliptic problems, Lemma 3.4 와 증명 (pp.27–28); 2 Variational theory of elliptic PDEs, Theorem 2.10 (p.23)"
+    loc: "6 Error estimates for the finite element approximation, Theorem 6.1 (p.46), Theorem 6.2 (p.47); 3 Galerkin approach for elliptic problems, Lemma 3.4 와 증명 (pp.27–28); 2 Variational theory of elliptic PDEs, Theorem 2.10 (p.23); 1 Overview of the finite element method, 1.2–1.3 (pp.5–8)"
     checked: original
-    note: "출처는 해가 높은 차수의 소볼레프 공간에 든다고 가정하고 세아의 보조정리와 보간 오차로 H¹ 노름의 어림을 얻으며, 수반 문제의 해로 더 약한 노름의 오차를 어림하는 일반의 보조정리에서 L² 노름의 어림을 얻는다. 이 항목은 정사각형에서 해가 H² 에 든다는 것을 사인 급수로 먼저 증명하고, 상수를 적는다. 출처의 Theorem 2.10 은 볼록 다각형에서 해가 H² 에 든다는 것을 다른 책을 가리키며 진술한다."
+    note: "출처는 해가 높은 차수의 소볼레프 공간에 든다고 가정하고 세아의 보조정리와 보간 오차로 H¹ 노름의 어림을 얻으며, 수반 문제의 해로 더 약한 노름의 오차를 어림하는 일반의 보조정리에서 L² 노름의 어림을 얻는다. 이 항목은 정사각형에서 해가 H² 에 든다는 것을 사인 급수로 먼저 증명하고, 상수를 적는다. 출처의 Theorem 2.10 은 볼록 다각형에서 해가 H² 에 든다는 것을 다른 책을 가리키며 진술한다. 출처의 1장은 구간에서 같은 두 단계, 곧 가장 좋은 근사로 얻는 기울기의 오차와 쌍대 문제로 얻는 값의 오차를 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

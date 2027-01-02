@@ -10,9 +10,9 @@ summary: "다각형을 삼각형으로 나누고 조각마다 일차인 연속�
 requires: [five-point-scheme, linear-finite-elements-on-an-interval, interior-and-closure, boundary, open-set-in-metric-space, finite-sum-of-reals, maximum-of-finite-set, span-and-independence-over-a-field, l2-space-of-an-open-set, integral-on-an-open-set, restriction-and-zero-extension-in-l2, change-of-variables-on-open-sets, iterated-integrals-on-open-sets, weak-derivative, weak-derivatives-of-classical-functions, sobolev-space-h1-zero, vanishing-boundary-values-criterion, poincare-friedrichs-inequality, weak-solution-of-the-dirichlet-problem, inhomogeneous-boundary-values-in-h1, galerkin-method-and-cea-lemma, positive-definite-matrix, vector-fields-and-forms]
 sources:
   - ref: clason-finite-element-methods
-    loc: "4 Finite element spaces, Definition 4.1 (p.29), 4.1 의 삼각형 일차 라그랑주 요소 (p.32), Definition 4.9 (p.36), Theorem 4.11 (p.37); 1 Overview of the finite element method, 1.4 (pp.3–9)"
+    loc: "4 Finite element spaces, Definition 4.1 (p.29), 4.2절의 삼각형 일차 라그랑주 요소 (p.32), Definition 4.9 (p.36), Theorem 4.11 (p.37); 1 Overview of the finite element method, 1.2 (p.5), 1.3 (p.7), 1.4 (pp.8–9); Theorem 2.4 (pp.16–17)"
     checked: original
-    note: "출처는 조각의 모양과 함수 공간과 값을 읽는 방법의 셋을 묶어 유한요소를 정의하고, 삼각형 분할과 그 위의 공간이 소볼레프 공간에 드는 조건을 일반적으로 다룬다. 이 항목은 평면의 삼각형과 일차식만 다루고, 공간이 경계에서 0 인 소볼레프 공간에 든다는 것을 이 사이트의 판정으로 바로 보인다. 1.4 는 구간의 경우에 행렬을 조각마다 더해 만드는 것을 설명한다."
+    note: "출처는 조각의 모양과 함수 공간과 값을 읽는 방법의 셋을 묶어 유한요소를 정의하고, 삼각형 분할과 그 위의 공간이 소볼레프 공간에 드는 조건을 일반적으로 다룬다. 이 항목은 평면의 삼각형과 일차식만 다루고, 공간이 경계에서 0 인 소볼레프 공간에 든다는 것을 이 사이트의 판정으로 바로 보인다. 출처의 Theorem 2.4 는 조각마다 미분가능한 연속함수가 약한 도함수를 가진다는 것으로, (1)에서 쓰는 사실에 해당한다. 1장은 구간의 경우에 강성행렬이 양의 정부호라는 것(1.2), 꼭짓점 하나에서만 1 인 기저(1.3), 행렬을 조각마다 더해 만드는 것(1.4)을 설명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

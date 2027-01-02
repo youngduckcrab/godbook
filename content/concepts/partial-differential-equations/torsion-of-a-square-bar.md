@@ -11,9 +11,9 @@ requires: [rate-of-eigenfunction-expansions, weak-solution-of-the-dirichlet-prob
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "직사각형의 고유값 문제와 고유함수 laplace.tex:5783–5895"
+    loc: "직사각형의 고유값 문제와 고유함수 laplace.tex:5779–5895, 푸아송 방정식의 급수해 elliptic.tex:3173–3186"
     checked: original
-    note: "출처에서 가져온 것은 직사각형의 고유함수뿐이다. 비틀림의 모형은 이 항목의 첫머리에서 가정으로 적었고, 강성의 정의와 (1)–(5)의 계산과 증명은 이 항목에서 새로 적은 것이다."
+    note: "출처의 앞의 곳은 직사각형의 고유함수를 구하고, 뒤의 곳은 f 의 계수를 고윳값으로 나누어 −Δu = f 의 해를 적는다. (2)의 급수는 이 둘을 정사각형과 상수 f 에 쓴 것이다. 비틀림의 모형은 출처에서 가져온 것이 아니며, 이 항목의 첫머리에 가정으로 적었다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

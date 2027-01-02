@@ -11,13 +11,13 @@ requires: [method-of-images, conformal-mapping-method, exterior-cone-condition, 
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "변수분리를 쓸 수 있는 영역에 관한 말 laplace.tex:4259–4265, 페론의 방법과 퍼텐셜의 방법의 견줌 laplace.tex:3678–3690, 장벽 조건 laplace.tex:4054–4062"
+    loc: "변수분리를 쓸 수 있는 영역에 관한 말 laplace.tex:4259–4265, 페론의 방법과 퍼텐셜의 방법의 견줌 laplace.tex:3678–3688, 장벽 조건 laplace.tex:4054–4063, 없앨 수 있는 특이점의 보조정리 potential.tex:305–405"
     checked: original
-    note: "출처에서 가져온 것은 변수분리가 모양이 좋은 영역에만 쓰인다는 말, 페론의 방법이 존재만 주고 식은 주지 않는다는 말, 경계값을 맞추는 데 장벽이 쓰인다는 것이다. 방법마다 막히는 영역을 하나씩 들어 되는 방법과 짝지은 (1)–(7)은 이 강의의 앞 항목들을 모아 이 항목에서 다시 세운 것이다."
+    note: "출처에서 가져온 것은 변수분리가 모양이 좋은 영역에만 쓰인다는 말, 페론의 방법이 존재만 주고 식은 주지 않는다는 말, 경계값을 맞추는 데 장벽이 쓰인다는 것이다. (3)의 (i)에서 한 점의 값이 정해져 버리는 까닭은 potential.tex 의 보조정리와 같다. 기본해보다 느리게 커지는 조화함수는 그 점까지 조화로 이어진다. 이 항목은 방법마다 막히는 영역을 하나씩 들어 되는 방법과 짝짓는다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
     loc: "2.2절의 Two counterexamples, p.34"
     checked: original
-    note: "(5)의 자료의 바탕이 되는 둘째 반례가 있는 곳이다. 이 항목은 그 자료에도 약한 해가 있다는 것을 덧붙이고, 그 약한 해가 원점의 어떤 둘레에서도 두 번 연속미분가능하지 않다고 적는다."
+    note: "출처는 첫 반례 (x² − y²) log(x² + y²) 를 적은 뒤, 로그에 로그를 한 번 더 씌워 라플라시안은 연속이지만 이계 도함수는 유계가 아닌 함수로 고친다. (5)의 자료는 이 고친 함수를 n차원으로 옮긴 것의 라플라시안이다. 이 항목은 그 자료에도 약한 해가 있다는 것을 덧붙이고, 그 약한 해가 원점의 어떤 둘레에서도 두 번 연속미분가능하지 않다고 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

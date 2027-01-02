@@ -11,9 +11,9 @@ requires: [poisson-kernel-of-a-ball, separation-of-variables-for-laplace-equatio
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "공의 안 laplace.tex:5317–5450, 바깥 laplace.tex:5452–5494, 껍질 laplace.tex:5496–5724"
+    loc: "공의 안 laplace.tex:5317–5450, 바깥 laplace.tex:5452–5494, 껍질 laplace.tex:5496–5724, 구면조화함수의 급수로 적은 해 laplace.tex:3377–3492, 푸아송 핵의 전개 laplace.tex:3494–3578"
     checked: original
-    note: "출처에서 가져온 것은 축에 대칭인 자료를 르장드르 다항식으로 전개해 공의 안, 바깥, 껍질의 해를 적는 계산이다. 출처의 껍질 예(반지름 3 과 4)는 싣지 않고 반지름 1 과 2 인 예를 새로 만들었다. 축대칭이 아닌 자료의 진술, 수렴의 증명, 노이만 문제 (4)와 로뱅 문제 (5)는 이 항목에서 다시 세운 것이다."
+    note: "출처의 공의 안, 바깥, 껍질의 예는 축에 대칭인 자료를 르장드르 다항식으로 전개해 푼다. 예시 '껍질'은 출처의 반지름이 3 과 4 인 예(laplace.tex:5583–5724)와 같은 종류의 문제를 반지름 1 과 2 에서 푼 것이다. 축에 대칭이 아닌 자료는 출처의 앞 절에 있다. 구면에서 제곱적분가능한 자료를 구면조화함수로 전개한 급수가 안쪽의 더 작은 공에서 절대수렴하고 고르게 수렴한다는 것은 (1)과 겹치고, 푸아송 핵을 띠조화함수로 전개하는 것은 (6)과 겹친다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

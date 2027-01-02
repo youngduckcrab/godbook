@@ -11,9 +11,9 @@ requires: [five-point-scheme, explicit-scheme-for-the-heat-equation, higher-deri
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Elliptic Equations, finite_diff.tex:693–760"
+    loc: "Elliptic Equations, finite_diff.tex:693–760; Dirichlet Equation 절의 일관성, finite_diff.tex:4221–4307, 수렴, finite_diff.tex:4410–4483"
     checked: original
-    note: "출처는 lap u = f 를 간격이 Δx, Δy 인 직사각형에서 다루고, 테일러 정리로 두 방향의 이계 차분의 오차를 넷째 도함수와 간격의 제곱으로 적는다. 같은 계산이 (1)이다. (2)는 거기에 5점 차분법의 안정성을 더한 것이고, 그 증명은 이 강의의 것이다."
+    note: "출처는 lap u = f 를 간격이 Δx, Δy 인 직사각형에서 다루고, 테일러 정리로 두 방향의 이계 차분의 오차를 넷째 도함수와 간격의 제곱으로 적는다. 넷째 도함수가 H 이하이면 식의 오차가 H(Δx² + Δy²)/12 이하라는 출처의 부등식은 두 간격이 같을 때 (1)과 같다. 거기에 안정성을 더해 값의 오차를 얻는 (2)의 길도 출처에 있으며, 가로의 길이가 a 일 때의 한계가 a²H(Δx² + Δy²)/24 이다. 단위 정사각형에서 간격이 같으면 Hh²/12 이고, 이 항목은 더 작은 안정성의 상수를 써서 Mh²/48 을 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

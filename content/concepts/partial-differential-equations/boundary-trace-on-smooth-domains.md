@@ -11,9 +11,17 @@ requires: [bounded-domain-with-smooth-boundary, surface-integral-on-a-smooth-bou
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Trace Operators 절, 첫 명제와 증명 (sobolev.tex:3709–3775), 정리 TraceTjOmega (sobolev.tex:4378–4390), 정리 H0TraceOmega (sobolev.tex:4713–4719)"
+    loc: "Trace Operators 절, 첫 명제와 증명 (sobolev.tex:3708–3793), 정리 TraceTjOmega (sobolev.tex:4378–4390), 정리 H0TraceOmega (sobolev.tex:4713–4720)"
     checked: original
-    note: "출처의 첫 명제는 경계까지 연속미분가능한 함수에서 경계값의 크기를 누르는 부등식이고, 법선을 안쪽으로 늘인 벡터장에 발산 정리를 쓴다. 뒤의 정리는 차수가 분수인 경계 위의 소볼레프 공간으로 가는 전사인 자취 작용소를 세우고 핵을 밝힌다. 이 항목은 분수 차수를 쓰지 않고 값을 경계 위의 𝐋² 공간에서 잡으므로 (6)처럼 전사가 아니다. (4)의 증명은 차트로 나누지 않고 흐름으로 밀어서 새로 적었다."
+    note: "출처의 첫 명제는 경계까지 연속미분가능한 함수에서 경계값의 크기를 누르는 부등식이고, 법선을 안쪽으로 늘인 벡터장에 발산 정리를 쓴다. 뒤의 정리는 차수가 분수인 경계 위의 소볼레프 공간으로 가는 전사인 자취 작용소를 세우고 핵을 밝힌다. 이 항목은 분수 차수를 쓰지 않고 값을 경계 위의 𝐋² 공간에서 잡으므로 (6)처럼 전사가 아니다. (4)는 차트로 나누지 않고 흐름으로 밀어서 증명한다."
+  - ref: clason-finite-element-methods
+    loc: "Theorem 2.5, p.17"
+    checked: original
+    note: "자취 작용소가 경계 위의 적분가능한 함수의 공간으로 가는 유계 작용소라는 것과, 경계에서 0 인 소볼레프 공간이 자취가 0 인 함수의 공간이라는 것을 다른 책을 가리키며 증명 없이 적는다. (2)와 (4)에 해당한다."
+  - ref: fernandez-real-ros-oton-elliptic-regularity
+    loc: "1.1절의 (S5), (S7), p.5"
+    checked: original
+    note: "유계 립시츠 영역에서 자취 작용소가 연속이고 지수가 1 보다 크면 콤팩트라는 것 (S5)와, 경계에서 0 인 소볼레프 공간이 자취가 0 인 함수의 공간이라는 것 (S7)을 증명 없이 적는다. (2), (5)와 (4)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

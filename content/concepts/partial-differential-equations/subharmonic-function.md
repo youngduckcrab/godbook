@@ -10,13 +10,13 @@ summary: "점마다 작은 구면 위의 평균보다 값이 크지 않은 연�
 requires: [open-set-in-metric-space, open-ball, spherical-mean-in-rn, harmonic-function-in-rn, vector-fields-and-forms, interior-and-closure, boundary, zero-derivative-on-connected-open-set, volume-of-the-n-ball, uniform-convergence, convex-function, weighted-means-of-superharmonic-functions, poisson-kernel-of-a-ball, fundamental-solution-of-the-laplacian, divergence-theorem-on-balls-in-rn, heine-borel-in-rn, polar-coordinates-in-rn, uniform-limit-of-continuous-maps, slope-inequalities-for-convex-functions, pasting-lemma]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Maximum Principle 절의 정의와 명제, laplace.tex:417–480, 강한 최대 원리와 따름정리 482–549; Perron's Method 절의 바꾸기 정의와 보조정리, 3692–3868"
+    loc: "Maximum Principle 절의 정의 laplace.tex:417–429 와 명제 437–480, 강한 최대 원리와 따름정리 482–547; Perron's Method 절의 바꾸기 정의와 보조정리, laplace.tex:3692–3867"
     checked: original
     note: "출처도 버금조화함수를 연속함수로 정하고 점마다 어떤 반지름 아래의 구면 평균과 견준다. 두 번 연속미분가능한 함수의 판정, 공에서 바꾼 함수가 버금조화라는 것, 모든 공에서의 평균값 부등식, 버금조화이면서 초조화이면 조화라는 것, 유한 개의 최댓값이 출처에 있다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
     loc: "1.2절의 Definition 1.20 과 Proposition 1.21, 1.22, pp.19–20"
     checked: original
-    note: "출처의 정의는 점성해의 뜻이다. 두 번 연속미분가능한 v 가 u 이상이고 한 점에서 u 와 같으면 그 점에서 v 의 라플라시안이 0 이상이라는 조건이며, u 가 두 번 연속미분가능하면 아는 정의와 같다고 적는다. Proposition 1.21 은 두 버금조화함수의 최댓값이 버금조화라는 것이고, Proposition 1.22 는 유계인 영역의 비교 원리이다."
+    note: "출처의 정의는 점성해의 뜻이다. 두 번 연속미분가능한 v 가 u 이상이고 한 점에서 u 와 같으면 그 점에서 v 의 라플라시안이 0 이상이라는 조건이며, u 가 두 번 연속미분가능하면 아는 정의와 같다고 적는다. 두 번 연속미분가능하지 않은 버금조화함수의 예로 |x| 를 든다. 예시 '절댓값 |x₁| 을 단위공에서 바꾸기'의 함수와 같은 종류이다. Proposition 1.21 은 두 버금조화함수의 최댓값이 버금조화라는 것이며 증명은 독자에게 맡긴다. Proposition 1.22 는 유계인 영역에서 점성해의 뜻으로 −Δu ≥ 0 이고 경계에서 u ≥ 0 이면 안에서 u ≥ 0 이라는 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

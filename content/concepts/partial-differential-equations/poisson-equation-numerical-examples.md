@@ -13,7 +13,7 @@ sources:
   - ref: clason-finite-element-methods
     loc: "6 Error estimates for the finite element approximation, Theorem 6.1 (p.46), Theorem 6.2 (p.47); 2 Variational theory of elliptic PDEs, Theorem 2.10 과 그 뒤의 설명 (p.23)"
     checked: original
-    note: "출처의 두 정리는 해가 H² 이상에 들 때의 오차의 차수를 준다. 이 항목의 정사각형의 표는 그 차수와 맞고, L자 영역은 그 가정을 쓸 수 없는 경우이다. 출처는 Theorem 2.10 의 뒤에서 볼록하지 않은 다각형의 들어간 꼭짓점이 유한요소의 정확도를 떨어뜨린다고 말로 설명한다. 표의 수는 이 사이트가 직접 프로그램으로 셈한 것이다."
+    note: "출처의 두 정리는 해가 H² 이상에 들 때의 오차의 차수를 준다. 이 항목의 정사각형의 표는 그 차수와 맞고, L자 영역은 그 가정을 쓸 수 없는 경우이다. 출처는 Theorem 2.10 의 뒤에서 볼록하지 않은 다각형의 들어간 꼭짓점이 유한요소의 정확도를 떨어뜨린다고 말로 설명한다. 표의 수는 출처에서 옮긴 것이 아니라 이 사이트가 프로그램으로 셈한 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

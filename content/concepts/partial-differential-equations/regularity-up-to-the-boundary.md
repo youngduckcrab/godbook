@@ -11,13 +11,17 @@ requires: [bounded-domain-with-smooth-boundary, surface-integral-on-a-smooth-bou
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "정리 ell_regular (elliptic.tex:5241–5266)와 차트로 펴는 부분 (elliptic.tex:6110–6175), 따름정리 ell_fCi_uCi 와 그다음 따름정리 (elliptic.tex:6221–6252), 명제 ell_GreenF_prop (elliptic.tex:6259–6264)"
+    loc: "정리 ell_regular (elliptic.tex:5241–5264)와 차트로 펴는 부분 (elliptic.tex:6101–6219), 따름정리 ell_fCi_uCi 와 그다음 따름정리 (elliptic.tex:6221–6252), 명제 ell_GreenF_prop (elliptic.tex:6259–6265)"
     checked: original
     note: "출처의 정리는 경계가 유한 번 미분가능할 때까지 다루고 일반의 2차 타원형 작용소에 대하여 모든 차수의 노름 부등식을 적는다. 여기서는 경계가 매끄러운 경우의 라플라시안만 다루고, 노름 부등식은 (1)의 f 가 제곱적분가능한 경우에만 적는다. 고유벡터와 조화함수의 경계까지의 매끄러움은 출처의 따름정리와 명제이다."
   - ref: clason-finite-element-methods
-    loc: "Theorem 2.9, Theorem 2.10 (p. 23)"
+    loc: "Theorem 2.9, Theorem 2.10 과 그 뒤의 설명 (p.23)"
     checked: original
-    note: "Theorem 2.9 는 경계가 유한 번 미분가능한 영역에서 해가 두 차수 높은 공간에 든다는 것, Theorem 2.10 은 볼록 다각형과 평행육면체에서 f 가 제곱적분가능할 때의 것이며, 둘 다 다른 문헌을 가리키고 증명은 싣지 않는다. 이 항목은 경계가 매끄러운 경우만 증명하고 볼록 다각형에서의 결론은 쓰지 않는다."
+    note: "Theorem 2.9 는 경계가 유한 번 미분가능한 영역에서 해가 두 차수 높은 공간에 든다는 것, Theorem 2.10 은 볼록 다각형과 평행육면체에서 f 가 제곱적분가능할 때의 것이며, 둘 다 다른 문헌을 가리키고 증명은 싣지 않는다. 바로 뒤에서 볼록하지 않은 다각형에서는 들어간 꼭짓점 때문에 이런 정칙성을 얻을 수 없다고 말로 적으며, (5)의 (i)이 그 예이다. 이 항목은 경계가 매끄러운 경우만 증명하고 볼록 다각형에서의 결론은 쓰지 않는다."
+  - ref: fernandez-real-ros-oton-elliptic-regularity
+    loc: "2.6절의 Theorem 2.35, p.69"
+    checked: original
+    note: "경계까지의 정칙성을 횔더 공간에서 진술하고, 증명은 앞 절의 방법을 고쳐 쓰면 된다고 방향만 적는다. 이 항목은 소볼레프 공간에서 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,7 +11,7 @@ requires: [open-set-in-metric-space, integral-on-an-open-set, l2-space-of-an-ope
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "고르딩 부등식 ell_garding1 (elliptic.tex:1633–1650), 정리 ell_exist_th2 (elliptic.tex:1971–1994)와 그 증명 (elliptic.tex:1996 아래)"
+    loc: "고르딩 부등식 ell_garding1 (elliptic.tex:1633–1650), 정리 ell_exist_th2 (elliptic.tex:1971–1993)와 그 증명 (elliptic.tex:1995 아래)"
     checked: original
     note: "출처는 일반 차수의 강한 타원형 작용소를 다루고, 고르딩 부등식에서 주된 계수가 경계까지 연속이고 경계가 두 번 연속미분가능하다고 가정한다. 여기서는 2차의 발산 꼴이므로 계수가 유계이고 상자마다 적분가능하다는 것만으로 부등식이 곧바로 나오고 경계에 관한 가정도 없다. 두 핵의 차원이 같다는 것과 직교 조건은 출처의 정리와 같고, 낮은 차수의 항을 더해 강압적으로 만든 뒤 콤팩트 작용소의 정리를 쓰는 길도 같다. (4)와 (5)는 라플라시안의 경우와 일차항이 없는 경우에 앞의 번호를 적용한 것이다."
 status: reviewed

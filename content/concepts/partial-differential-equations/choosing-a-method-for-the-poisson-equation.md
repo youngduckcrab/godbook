@@ -10,9 +10,9 @@ summary: "라플라스 방정식이나 푸아송 방정식의 문제를 받았�
 requires: [dirichlet-problem-for-continuous-data, newtonian-potential-at-infinity, newtonian-potential-of-bounded-data, hoelder-continuous-data-for-the-poisson-equation, radial-poisson-equation, poisson-kernel-of-a-ball, green-function-of-the-half-space, method-of-images, images-in-a-slab, conformal-mapping-method, separation-of-variables-for-laplace-equation, dirichlet-problem-on-a-box-by-series, dirichlet-problem-in-a-cylinder, solid-harmonic-expansions, eigenfunction-expansion-for-the-poisson-equation, rate-of-eigenfunction-expansions, perron-method, exterior-cone-condition, exterior-dirichlet-problem, boundary-value-problems-for-the-laplacian, neumann-and-robin-problems-in-weak-form, weak-solution-of-the-dirichlet-problem, regularity-up-to-the-boundary, interior-schauder-estimate, five-point-scheme, error-of-the-five-point-scheme, linear-finite-elements-on-triangles, finite-element-error-for-the-poisson-equation, harmonic-function-in-rn, vector-fields-and-forms, open-set-in-metric-space, open-ball, interior-and-closure, boundary]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "변수분리를 쓸 수 있는 영역에 관한 말 laplace.tex:4259–4265, 페론의 방법과 퍼텐셜의 방법의 견줌 laplace.tex:3678–3690"
+    loc: "변수분리를 쓸 수 있는 영역에 관한 말 laplace.tex:4259–4265, 페론의 방법과 퍼텐셜의 방법의 견줌 laplace.tex:3678–3688"
     checked: original
-    note: "출처에서 가져온 것은 두 곳의 짧은 견줌이다. 변수분리는 직사각형이나 구처럼 모양이 좋은 영역에만 쓰이고, 페론의 방법은 더 일반의 경계에서 해가 있다는 것을 주지만 식은 주지 않는다. 이것을 앞 항목들의 가정과 함께 묻는 차례로 늘어놓은 절차와 (1), (2)는 이 항목에서 다시 세운 것이다."
+    note: "출처에서 가져온 것은 두 곳의 짧은 견줌이다. 변수분리는 직사각형이나 구처럼 모양이 좋은 영역에만 쓰이고, 페론의 방법은 더 일반의 경계에서 해가 있다는 것을 주지만 식은 주지 않는다. 이 항목은 이것을 앞 항목들의 가정과 함께 묻는 차례로 늘어놓고 (1), (2)로 정리한다."
   - ref: clason-finite-element-methods
     loc: "6 Error estimates for the finite element approximation, Theorem 6.1 (p.46), Theorem 6.2 (p.47)"
     checked: original

@@ -11,7 +11,7 @@ requires: [linear-finite-elements-on-triangles, l2-space-of-an-open-set, integra
 proof: full
 sources:
   - ref: clason-finite-element-methods
-    loc: "5 Polynomial interpolation in Sobolev spaces, Theorem 5.4 (p.41), Theorem 5.8 과 Theorem 5.9 (p.44)"
+    loc: "5 Polynomial interpolation in Sobolev spaces, Theorem 5.4 와 Theorem 5.5 (p.41), Theorem 5.8 과 Theorem 5.9 (p.44)"
     checked: original
     note: "출처는 브램블–힐베르트 보조정리로 기준 조각에서 오차를 누른 뒤 아핀 사상으로 옮겨, 지름과 안에 드는 원의 지름의 비가 유계인 분할에서 일반 차수의 어림을 얻는다. 상수는 값을 적지 않는다. 이 항목의 (2)는 그 가운데 k = 2, l = 1, p = 2 인 경우를 직각이등변삼각형에서 상수와 함께 다른 방법으로 증명한 것이다."
 status: reviewed

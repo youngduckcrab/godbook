@@ -11,9 +11,9 @@ requires: [compact-space, regular-boundary-point, harmonic-function-in-rn, volum
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Cylindrical and Spherical Coordinates 소절의 공 바깥의 예, laplace.tex:5452–5495; Layer Potentials 장의 무한대에서의 행동, potential.tex:305–607, 문제 (D2)의 유일성, potential.tex:615–627"
+    loc: "Cylindrical and Spherical Coordinates 소절의 공 바깥의 예, laplace.tex:5452–5494; Layer Potentials 장의 무한대에서의 행동, potential.tex:294–600, 문제 (D2)의 유일성, potential.tex:615–627"
     checked: original
-    note: "공 바깥의 예는 삼차원에서 축에 대칭인 경계값을 르장드르 급수로 푼다. potential.tex 는 경계가 C² 인 유계 열린집합의 바깥에서 켈빈 변환으로 무한대의 조건을 원점의 조건으로 옮긴다. n > 2 이면 0 으로 가는 것, n = 2 이면 로그보다 작은 것이 무한대에서 조화라는 것과 같다고 증명하고, 그런 해의 유일성을 얻는다. 이 항목은 켈빈 변환 대신 뉴턴 퍼텐셜의 무한대에서의 꼴을 쓴다."
+    note: "공 바깥의 예는 삼차원에서 축에 대칭인 경계값을 르장드르 급수로 푼다. potential.tex 는 경계가 C² 인 유계 열린집합의 바깥에서 켈빈 변환으로 무한대의 조건을 원점의 조건으로 옮긴다. n > 2 이면 0 으로 가는 것, n = 2 이면 로그보다 작은 것이 무한대에서 조화라는 것과 같다고 증명하고, 그런 해의 유일성을 얻는다. 무한대에서 조화인 함수의 지름 방향 미분계수의 크기도 어림하며(potential.tex:487–600), n > 2 일 때의 지수는 (2)의 둘째 부등식과 같다. 이 항목은 켈빈 변환 대신 뉴턴 퍼텐셜의 무한대에서의 꼴을 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

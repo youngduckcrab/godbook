@@ -11,9 +11,13 @@ requires: [open-set-in-metric-space, interior-and-closure, boundary, regular-bou
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Perron's Method 절의 존재 정리(label PerronExistTh), laplace.tex:4237–4256; 그린 함수의 존재(label laplace_GreenExist), 1261–1305"
+    loc: "Perron's Method 절의 존재 정리(label PerronExistTh), laplace.tex:4237–4255; 그린 함수의 존재(label laplace_GreenExist), laplace.tex:1261–1305"
     checked: original
     note: "존재 정리는 경계의 모든 점에 장벽이 있는 유계 열린집합에서 연속인 경계값마다 조화인 해가 하나 있다는 것이고, (1)의 한 방향에 해당한다. 그린 함수의 존재도 출처는 이 정리에서 끌어낸다."
+  - ref: fernandez-real-ros-oton-elliptic-regularity
+    loc: "1.2절의 Remark 1.11, p.13; Lemma 1.14, pp.15–16"
+    checked: original
+    note: "Lemma 1.14 는 유계인 f 와 g 에 대하여 약한 해의 크기를 f 와 g 의 크기로 누르며, (3)의 크기의 어림과 같은 꼴이다. Remark 1.11 은 어떤 경계값이 에너지가 유한한 함수의 경계 자취인지 묻고, 아주 불규칙한 경계값은 그렇지 않을 수 있다고 적는다. (5)가 그런 연속함수의 예이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

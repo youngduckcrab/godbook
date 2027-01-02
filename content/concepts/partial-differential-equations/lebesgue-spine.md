@@ -11,9 +11,9 @@ requires: [standard-basis, regular-boundary-point, perron-method, harmonic-funct
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Perron's Method 절의 Barrier Condition 과 존재 정리, laplace.tex:4054–4062, 4237–4256"
+    loc: "Perron's Method 절의 Barrier Condition 과 존재 정리, laplace.tex:4054–4063, 4237–4255"
     checked: original
-    note: "출처는 경계의 모든 점에 장벽이 있다는 가정 아래에서 디리클레 문제의 해가 있다는 것을 증명한다. 이 항목의 영역은 그 가정이 한 점에서 성립하지 않는 경우이다. '르베그의 가시'라는 이름은 등록된 출처에서 찾지 못했다."
+    note: "출처는 경계의 모든 점에 장벽이 있다는 가정 아래에서 디리클레 문제의 해가 있다는 것을 증명한다. 이 항목의 영역은 그 가정이 한 점에서 성립하지 않는 경우이다. '르베그의 가시'라는 이름은 이 책과 Fernández-Real–Ros-Oton 의 책에서 찾지 못했다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

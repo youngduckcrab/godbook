@@ -10,9 +10,13 @@ summary: "모든 연속인 경계값에서 페론 해가 경계점 p 에 다가�
 requires: [open-ball, boundary, subharmonic-function, perron-method, boundary-continuity-by-barriers, open-set-in-metric-space, fundamental-solution-of-the-laplacian]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Perron's Method 절의 Barrier Condition, laplace.tex:4054–4062, 바깥 공으로 만든 장벽 4065–4100, 순볼록한 집합의 장벽 4107–4135, 경계값의 보조정리 4139–4235"
+    loc: "Perron's Method 절의 Barrier Condition, laplace.tex:4054–4063, 바깥 공으로 만든 장벽 4065–4100, 순볼록한 집합의 장벽 4107–4125, 경계값의 보조정리 4139–4233; 없앨 수 있는 특이점의 보조정리 potential.tex:305–405"
     checked: original
-    note: "출처의 장벽은 폐포 전체에서 연속이고 안에서 버금조화이며 p 에서 0, 나머지 경계점에서 음수인 함수이다. 이 항목의 장벽은 부호가 반대이고, p 의 둘레에서만 정의되며, 경계의 다른 점에서 극한을 가지지 않아도 된다. 출처는 경계의 모든 점에 장벽이 있을 때 페론 해가 경계값을 맞춘다는 방향을 증명한다. 바깥 공의 장벽은 출처의 것과 같이 기본해의 차이며, 출처는 폐포와 한 점에서만 만나는 공을 쓰고 이 항목은 반지름을 반으로 줄인 공의 중심을 쓴다."
+    note: "출처의 장벽은 폐포 전체에서 연속이고 안에서 버금조화이며 p 에서 0, 나머지 경계점에서 음수인 함수이다. 이 항목의 장벽은 부호가 반대이고, p 의 둘레에서만 정의되며, 경계의 다른 점에서 극한을 가지지 않아도 된다. 출처는 경계의 모든 점에 장벽이 있을 때 페론 해가 경계값을 맞춘다는 방향을 증명한다. 바깥 공의 장벽은 출처의 것과 같이 기본해의 차이며, 출처는 폐포와 한 점에서만 만나는 공을 쓰고 이 항목은 반지름을 반으로 줄인 공의 중심을 쓴다. (6)에서 쓰는, 한 점의 둘레에서 유계인 조화함수가 그 점까지 조화로 이어진다는 것은 potential.tex 의 보조정리의 특별한 경우이다."
+  - ref: fernandez-real-ros-oton-elliptic-regularity
+    loc: "4.3절의 Corollary 4.18 과 그 증명, pp.113–114"
+    checked: original
+    note: "완전 비선형 방정식의 경계에서 쓰는 비교함수를 만든다. 순볼록한 영역에서는 경계점을 지나는 초평면으로, 경계가 C² 인 영역에서는 바깥에서 닿는 공의 중심에서 잰 거리의 지수함수의 차로 만든다. 뒤의 것은 (4)와 같은 바깥 공을 쓰지만 함수가 기본해가 아니다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
