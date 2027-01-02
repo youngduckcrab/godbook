@@ -11,13 +11,25 @@ summary: 방향을 준 닫힌 다양체에서 기본류와의 캡곱은 코호�
 requires: [module, topological-manifold, orientation-of-a-topological-manifold, singular-cohomology, cup-product, cap-product, module-of-homomorphisms, torsion-submodule, field, independence-and-basis-of-modules, torsion-free-finitely-generated-module-is-free, compact-manifold-is-a-retract-of-a-finite-complex, degree-of-a-sphere-map, local-degree, duality-for-compact-subsets, cech-cohomology-of-a-compact-subset, graded-commutativity-of-cup-product, universal-coefficient-theorem-for-cohomology, rank-of-free-module-over-a-domain, integer-matrix-inverse, singular-homology-and-path-components, determinant-and-invertibility, determinant-of-transpose, homotopy-invariance-of-singular-homology, singular-homology-of-sphere-maps, kunneth-examples, orbit-space-examples, homology-of-lens-spaces, homology-of-projective-spaces, finite-cw-complex, homotopy-equivalence]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "32 Cap product and “Čech” cohomology, p. 94, Theorem 32.2; 37 Covering spaces and Poincaré duality, p. 111, Theorem 37.5, Corollary 37.7; 38 Applications, pp. 113–114"
+    loc: "32 Cap product and “Čech” cohomology, p. 94, Theorem 32.2; 37 Covering spaces and Poincaré duality, p. 111, Theorem 37.5, Corollary 37.7; 38 Applications, pp. 113–114; 30절, Theorem 30.2, p. 86, Example 30.3, p. 87"
     checked: original
-    note: "(1)은 Corollary 37.7 이고, 상대 쌍대성에서 얻는 것도 출처와 같다. (2)와 (3)의 a ⊗ b 를 ⟨a ∪ b, [M]⟩ 으로 보내는 짝짓기는 pp. 113–114 의 것이다. 출처는 이것이 perfect pairing 이라고 적고, 이 항목은 두 쪽의 준동형이 동형사상이라는 말로 풀어 평가 준동형과 캡곱의 합성으로 증명한다. 평가 준동형이 동형사상이라는 데에는 닫힌 다양체가 유한 CW 복합체의 수축이라는 것을 쓴다."
+    note: "(1)은 Corollary 37.7 이고, 상대 쌍대성에서 얻는 것도 출처와 같다. (2)와 (3)의 a ⊗ b 를 ⟨a ∪ b, [M]⟩ 으로 보내는 짝짓기는 pp. 113–114 의 것이다. 출처는 이것이 perfect pairing 이라고 적고, 이 항목은 두 쪽의 준동형이 동형사상이라는 말로 풀어 평가 준동형과 캡곱의 합성으로 증명한다. 평가 준동형이 동형사상이라는 데에는 닫힌 다양체가 유한 CW 복합체의 수축이라는 것을 쓴다. Theorem 30.2 는 법 2 계수에서 기본류가 하나 있고 짝짓기가 perfect 라는 것으로 (2)에서 F = ℤ₂ 인 경우이고, Example 30.3 의 원환면은 예 '원환면의 컵곱'과 같은 대상이다."
   - ref: chen-napkin
-    loc: "Application of cohomology 장, tex/homology/cup-product.tex:24–50, 1002–1020"
+    loc: "Application of cohomology 장, tex/homology/cup-product.tex:24–50, 1003–1020"
     checked: original
-    note: "출처는 매끄러운 다양체로 진술하고 베티 수의 대칭과 실사영공간의 방향을 연습문제로 둔다. 이 항목은 위상다양체에서 (4)로 증명한다."
+    note: "출처는 매끄러운 다양체로 진술하고 베티 수의 대칭과 실사영공간의 방향을 연습문제로 둔다. 이 항목은 위상다양체에서 베티 수의 대칭을 (4)로 증명한다. 실사영공간의 방향은 '위상다양체의 방향과 기본류' 항목의 (7)에 있다."
+  - ref: martelli-geometric-topology
+    loc: "1.6.2. Dualities, pp.35–36, 1.6.3. Intersection form, pp.36–37; 9.1.1. Integral homology, Proposition 9.1.1, pp.269–270; 9.1.3. The boundary, Proposition 9.1.2 의 증명, p.270"
+    checked: original
+    note: "1.6.2 소절은 경계가 있을 수 있는 다양체의 쌍대성을 증명 없이 적고 경계가 없을 때를 푸앵카레 쌍대성이라 부른다. 1.6.3 소절은 그것에서 호몰로지의 교차형식을 얻는다. Proposition 9.1.1 은 방향 가능한 3차원 닫힌 다양체의 호몰로지를 기본군이 정한다는 것이고, 예 '3차원 닫힌 다양체의 호몰로지'와 같은 계산을 쓴다. Proposition 9.1.2 의 증명의 앞부분은 홀수 차원 닫힌 다양체의 오일러 지표가 0 이라는 (5)의 (i)이며, 방향이 없을 때 이중 덮개로 넘어간다."
+  - ref: sadun-differential-forms
+    loc: "6. Top cohomology, Poincare duality, and degree, 3절 Poincare duality, Theorem 3.1, pp.54–55, Corollary 3.2, p.55; 4절 Degrees of mappings, Theorem 4.1, p.56"
+    checked: original
+    note: "매끄러운 다양체의 드람 코호몰로지에서 적은 쌍대성이다. Corollary 3.2 는 콤팩트일 때 쐐기곱의 적분이 짝짓기라는 것으로 (2)에서 실수 계수인 경우와 같은 꼴이고, Theorem 3.1 의 증명은 줄거리만 적는다. Theorem 4.1 은 정칙값의 원상을 부호를 붙여 센 것이 차수라는 것으로 (6)의 (ii)와 같은 꼴이다."
+  - ref: benedetti-differential-topology
+    loc: "12.5. Degree, pp.218–219"
+    checked: original
+    note: "매끄러운 사상의 차수를 보르디즘 환으로 정하고 정칙값의 원상을 부호를 붙여 센다. 합성의 차수가 차수의 곱이라는 것과 호모토피 불변성은 (6)의 (i)과 같은 내용이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -14,6 +14,10 @@ sources:
     loc: "36 Fundamental class, p. 107, Claim 36.1; 18 Euler characteristic, and homology approximation, pp. 47–48, Theorem 18.3"
     checked: original
     note: "출처의 p. 107 은 콤팩트 다양체의 호몰로지가 주 아이디얼 정역 계수에서 유한생성임을 좋은 덮개를 가정하고 마이어–비토리스 완전열의 귀납으로 얻는다. 이 항목은 유클리드 정역 계수에서 (5)의 (i)을 좋은 덮개 없이 (3)과 (4)로 얻는다. 출처의 Theorem 18.3 은 유한 CW 복합체의 오일러 지표를 호몰로지로 적은 것이고, (5)의 (ii)는 이것을 닫힌 다양체로 옮긴다."
+  - ref: martelli-geometric-topology
+    loc: "Theorem 1.7.2, p.37"
+    checked: original
+    note: "콤팩트인 미분다양체가 유한 세포 복합체의 구조를 갖는다는 정리이다. 이 항목은 위상다양체에서 유한 CW 복합체의 수축이라는 것까지만 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -12,11 +12,15 @@ sources:
   - ref: miller-devalapurkar-algebraic-topology
     loc: "26 Coproducts, cohomology, Definition 26.3–Definition 26.8, pp. 75–76; 27 Ext and UCT, p. 80"
     checked: original
-    note: "출처의 코경계는 (df)(σ) = (−1)^{n+1} f(dσ) 이고 이 항목에는 부호가 없다. 핵과 상은 같으므로 코호몰로지 가군은 같다. 상대 코사슬을 부분공간으로 제한하는 준동형의 핵으로 정하는 것은 출처와 같다. 0차 코호몰로지(Lemma 26.6)와 평가(Kronecker pairing)는 절대 코호몰로지에 대하여 적혀 있다. 호모토피 불변성은 80쪽에서 사슬 호모토피의 쌍대로 설명한다."
+    note: "출처의 코경계는 (df)(σ) = (−1)^{n+1} f(dσ) 이고 이 항목에는 부호가 없다. 핵과 상은 같으므로 코호몰로지 가군은 같다. 상대 코사슬을 부분공간으로 제한하는 준동형의 핵으로 정하는 것은 출처와 같다. 0차 코호몰로지(Lemma 26.6)와 평가(Kronecker pairing)는 절대 코호몰로지에 대하여 적혀 있다. 호모토피 불변성은 80쪽에서 사슬 호모토피의 쌍대로 설명한다. 같은 쪽은 서로소인 합의 코호몰로지가 직곱이라는 것을 조각의 수에 제한 없이 적으며, (7)은 조각이 유한 개인 경우를 다룬다."
   - ref: chen-napkin
-    loc: "Singular cohomology 장, tex/homology/cohomology.tex:24–213; 같은 장 Relative cohomology groups 절, tex/homology/cohomology.tex:737–760"
+    loc: "Singular cohomology 장, tex/homology/cohomology.tex:24–210; 같은 장 Relative cohomology groups 절, tex/homology/cohomology.tex:737–760; Application of cohomology 장의 각 형식, tex/homology/cup-product.tex:101–107"
     checked: original
-    note: "출처의 코경계에는 이 항목처럼 부호가 없다. 출처는 상대 사슬 복합체에서 나가는 준동형으로 상대 코사슬을 정하고, 이 항목은 A 의 사슬에서 0 인 코사슬로 정한다. 둘이 같다는 것은 진술 앞의 정의에서 밝힌다."
+    note: "출처의 코경계에는 이 항목처럼 부호가 없다. 출처는 상대 사슬 복합체에서 나가는 준동형으로 상대 코사슬을 정하고, 이 항목은 A 의 사슬에서 0 인 코사슬로 정한다. 둘이 같다는 것은 진술 앞의 정의에서 밝힌다. 0차 코사이클이 경로 성분마다 상수인 함수라는 것(92–113행)은 (4)와, 경로 성분이 무한히 많을 때 0차 호몰로지는 직합이고 0차 코호몰로지는 직곱이라는 각주(114–135행)는 반례 '성분이 무한히 많을 때의 0차'와 겹친다. 원의 각 형식이 닫혀 있지만 완전하지 않다는 예는 예 '원을 도는 횟수를 재는 코사이클'과 같은 현상을 미분형식으로 적은 것이다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8.4 절, Definition 8.4.1, p.176, Definition 8.4.2, p.177"
+    checked: original
+    note: "코사슬을 사슬에서 평가한 값이 코호몰로지류와 호몰로지류에서 잘 정해진다는 것을 계산으로 보이고, 그것이 정하는 준동형을 Kronecker map 이라 부른다. (6)의 첫 문장과 (i)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -12,11 +12,15 @@ sources:
   - ref: miller-devalapurkar-algebraic-topology
     loc: "28 Products in cohomology, Construction 28.1–Proposition 28.3, pp. 81–83; 29 Cup product, continued, Definition 29.1, p. 83"
     checked: original
-    note: "출처는 두 공간의 코사슬의 교차곱을 먼저 정하고 대각사상으로 당겨 컵곱을 얻는다. 그 식에는 부호 (−1)^{pq} 가 붙는다. 이 항목은 컵곱을 부호 없이 바로 정하고, 교차곱을 두 사영으로 당긴 것의 컵곱으로 정한다. 출처의 코경계 부호에서는 이 부호를 붙여야 라이프니츠 규칙이 같은 꼴이 된다. 결합법칙과 단위원은 출처에 있고, 등급 대수의 정의는 Definition 29.1 이다."
+    note: "출처는 두 공간의 코사슬의 교차곱을 먼저 정하고 대각사상으로 당겨 컵곱을 얻는다. 그 식에는 부호 (−1)^{pq} 가 붙는다. 이 항목은 컵곱을 부호 없이 바로 정하고, 교차곱을 두 사영으로 당긴 것의 컵곱으로 정한다. 출처의 코경계 부호에서는 이 부호를 붙여야 라이프니츠 규칙이 같은 꼴이 된다. 결합법칙과 단위원은 출처에 있고, 등급 대수의 정의는 Definition 29.1 이다. 82쪽은 0차 코호몰로지가 경로 성분의 집합에서 계수환으로 가는 함수의 환이라고 적으며, (4)의 첫 문장과 같다."
   - ref: chen-napkin
-    loc: "Application of cohomology 장, tex/homology/cup-product.tex:280–430, 교차곱의 정의 tex/homology/cup-product.tex:916–934"
+    loc: "Application of cohomology 장, tex/homology/cup-product.tex:280–428, 대각사상과 교차곱 tex/homology/cup-product.tex:838–847, 교차곱의 정의 tex/homology/cup-product.tex:904–924"
     checked: original
-    note: "출처의 컵곱과 코경계는 이 항목의 것과 같고, 라이프니츠 규칙의 증명은 합을 직접 계산하라고만 적는다. 이 항목은 빠지는 꼭짓점의 번호를 셋으로 나누어 계산한다."
+    note: "출처의 컵곱과 코경계는 이 항목의 것과 같고, 라이프니츠 규칙의 증명은 합을 직접 계산하라고만 적는다. 이 항목은 빠지는 꼭짓점의 번호를 셋으로 나누어 계산한다. 322–348행의 원환면의 예는 정사각형을 두 삼각형으로 나누어 두 1차 코사이클의 컵곱의 값을 구하는 것으로, 예 '원환면에서 0이 아닌 컵곱'과 같은 대상이다. 교차곱을 두 사영으로 당긴 것의 컵곱으로 정하는 것은 이 항목과 같고, 838–847행은 교대형식의 쐐기곱을 교차곱과 대각사상으로 적는데 (6)의 (iii)과 같은 꼴이다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8.3 절, Definition 8.3.1, Theorem 8.3.1, Theorem 8.3.2, Theorem 8.3.3, p.174, Definition 8.3.2, p.175; 8.6 절, Theorem 8.6.2, pp.183–184"
+    checked: original
+    note: "컵곱의 식과 라이프니츠 규칙의 부호가 이 항목의 것과 같다. Theorem 8.3.1 은 (1)과 (2)의 코사슬에서의 등식을 적고 식에서 바로 증명할 수 있다고만 말한다. Theorem 8.3.2 와 Definition 8.3.2 는 (3)의 환이고, Theorem 8.3.3 은 (2)의 (iii)이며 증명도 같다. Theorem 8.6.2 는 (6)의 (iii)이다. 출처는 교차곱을 에일렌베르크–질버 사상으로 먼저 정하고 코사슬에서 같은 식을 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

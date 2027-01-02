@@ -11,13 +11,17 @@ requires: [integers-modulo-n, field, polynomial-ring, retraction, homotopy-of-ma
 proof: full
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "38 Applications 의 Example 38.8, p. 114"
+    loc: "38 Applications 의 Example 38.8, p. 114; 30절, p. 88"
     checked: original
-    note: "(1)의 환을 적은 곳이다. 출처는 푸앵카레 쌍대성으로 얻고, 이 항목은 이중 덮개의 완전열로 얻는다. 출처의 무한 차원 실사영공간은 다루지 않는다."
+    note: "(1)의 환을 적은 곳이다. 출처는 푸앵카레 쌍대성으로 얻고, 이 항목은 이중 덮개의 완전열로 얻는다. 출처의 무한 차원 실사영공간은 다루지 않는다. 88쪽은 ℝP² 의 법 2 교차형식이 0이 아니라고 적으며, 예 '이차원의 경우'와 겹친다."
   - ref: chen-napkin
-    loc: "Application of cohomology 장의 예 Cohomology ring of real and complex projective space, tex/homology/cup-product.tex:430–443, 연습문제 630–634, 장 끝의 문제 1022–1027"
+    loc: "Application of cohomology 장의 예 Cohomology ring of real and complex projective space, tex/homology/cup-product.tex:430–443, ℝP² 의 설명 449–492, 연습문제 630–634, 991–997, 장 끝의 문제 1022–1027; Singular cohomology 장 끝의 문제, tex/homology/cohomology.tex:793–804"
     checked: original
-    note: "(1)의 환을 증명 없이 적는다. (4)는 장 끝의 문제이고, 예 '이차원의 경우'는 630–634행의 연습문제이다. 출처의 힌트도 법 2 계수의 컵곱을 쓰라는 것이다."
+    note: "(1)의 환을 증명 없이 적는다. (4)는 장 끝의 문제이고, 예 '이차원의 경우'는 630–634행의 연습문제이다. 출처의 힌트도 법 2 계수의 컵곱을 쓰라는 것이다. 449–492행은 ℝP² 의 1차 류의 제곱이 0이 아님을 그림으로 설명한다. 991–997행은 ℝP³ 과 S¹ × S² 의 법 2 환을 견주는 연습문제이고, Singular cohomology 장의 문제는 실사영공간의 법 2 코호몰로지를 차수마다 구하는 것이다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8.3 절, Theorem 8.3.4, p.175; 11.3.1 소절, pp.249–250"
+    checked: original
+    note: "Theorem 8.3.4 는 (1)의 환과 무한 차원 실사영공간의 환을 적는다. 11.3.1 소절은 무한 차원 실사영공간에서 대각사상의 사슬 근사로 곱을 계산한다. 이 항목은 이중 덮개의 완전열로 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,13 +11,17 @@ requires: [module, integers-modulo-n, tensor-product-of-modules, singular-simple
 proof: full
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "28 Products in cohomology, p. 83; 29 Cup product, continued, pp. 83–85 (Proposition 29.2); 31 A plethora of products, Lemma 31.2, p. 91"
+    loc: "28 Products in cohomology, p. 83; 29 Cup product, continued, pp. 83–85 (Proposition 29.2); 30절, p. 88; 31 A plethora of products, Lemma 31.2, p. 91"
     checked: original
     note: "28절 끝은 (2)의 등식을 적고 비순환 모형으로 보이는 일을 숙제로 둔다. 84쪽은 두 공간의 자리를 바꾸는 사상과 알렉산더–휘트니 사상이 이루는 그림이 자연스러운 사슬 호모토피를 빼고 맞으면 된다고 적는다. 이 항목의 (1)은 그 호모토피를 식으로 쓴다. Proposition 29.2 는 (3)의 (ii)와 같은 내용이고, 출처는 대각사상을 나누어 증명한다. Lemma 31.2 는 (6)에서 차수가 맞는 경우이다. 출처의 코사슬 교차곱에는 부호가 붙어 있어 그 등식에도 부호가 있고, 이 항목의 교차곱에서는 부호가 없다. 88쪽은 법 2 계수에서 ℝP² 의 교차형식이 0이 아니라고 적는데, 이것은 (5)의 (iii)의 ℝP² 에 관한 말과 같은 대상이다."
   - ref: chen-napkin
-    loc: "Application of cohomology 장, Cup products 절, tex/homology/cup-product.tex:371–377, 원환면의 예 tex/homology/cup-product.tex:394–408, 실사영공간의 예 tex/homology/cup-product.tex:430–443"
+    loc: "Application of cohomology 장, Cup products 절, tex/homology/cup-product.tex:371–377, 원환면의 예 tex/homology/cup-product.tex:394–408, 실사영공간의 예 tex/homology/cup-product.tex:430–492"
     checked: original
-    note: "출처는 (2)의 등식을 명제로 적고 증명은 다른 책을 가리킨다. 부호를 붙여 교환되는 환을 anticommutative 라 부른다. 실사영공간의 예는 법 2 계수에서 1과 −1이 같으므로 부호가 보이지 않는다고 적으며, 이것은 (5)의 (iii)의 첫 문장과 같은 내용이다. 원환면의 예는 정수 계수에서 두 1차 생성원의 곱이 순서를 바꾸면 부호가 바뀐다고 적으며 반례 '등급을 잊은 교환법칙'과 같은 대상이다."
+    note: "출처는 (2)의 등식을 명제로 적고 증명은 다른 책을 가리킨다. 부호를 붙여 교환되는 환을 anticommutative 라 부른다. 실사영공간의 예는 법 2 계수에서 1과 −1이 같으므로 부호가 보이지 않는다고 적으며, 이것은 (5)의 (iii)의 첫 문장과 같은 내용이다. 이어서 ℝP² 의 1차 류의 제곱이 0이 아님을 정사각형 그림으로 설명하는 것은 (5)의 (iii)의 ℝP² 에 관한 말과 겹친다. 원환면의 예는 정수 계수에서 두 1차 생성원의 곱이 순서를 바꾸면 부호가 바뀐다고 적으며 반례 '등급을 잊은 교환법칙'과 같은 대상이다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8.6 절, Theorem 8.6.1, p.183, Theorem 8.6.3, Theorem 8.6.4, p.184"
+    checked: original
+    note: "Theorem 8.6.3 은 (2)이고, 교차곱의 자리 바꿈 등식(Theorem 8.6.1 의 1)을 대각사상으로 당겨 얻는다. 그 자리 바꿈 등식은 (3)의 (i), Theorem 8.6.4 는 (3)의 (ii)와 같으며 출처는 두 가지를 증명 없이 적는다. 이 항목은 순서를 바꾸어 (1)의 코사슬 등식에서 (2)를 먼저 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

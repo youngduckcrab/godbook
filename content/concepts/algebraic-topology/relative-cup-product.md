@@ -13,11 +13,11 @@ sources:
   - ref: miller-devalapurkar-algebraic-topology
     loc: "31 A plethora of products, p. 92"
     checked: original
-    note: "출처는 (X, A)의 류에 X 의 류를 곱하는 경우를 쌍 (X, A)에서 (X × X, X × A)로 가는 대각사상으로 정하고, 쌍의 긴 완전열이 H^*(X) 가군의 열이라고 적는다. 그 바탕이 되는 상대 교차곱은 숙제로 둔다. 이 항목은 코사슬에서 바로 정하고, 부분집합 둘을 다룬다."
+    note: "출처는 (X, A)의 류에 X 의 류를 곱하는 경우를 쌍 (X, A)에서 (X × X, X × A)로 가는 대각사상으로 정하고, 쌍의 긴 완전열이 H^*(X) 가군의 열이라고 적는다. 그 바탕이 되는 상대 교차곱은 숙제로 둔다. 상대 코호몰로지에는 단위원이 없고 H^*(X) 위의 가군이라고 적는 것은 확인 질문 '부분공간의 코호몰로지를 곱하는 가군'과 겹친다. 이 항목은 코사슬에서 바로 정하고, 부분집합 둘을 다룬다."
   - ref: chen-napkin
-    loc: "Application of cohomology 장, tex/homology/cup-product.tex:494–569"
+    loc: "Application of cohomology 장, tex/homology/cup-product.tex:494–567"
     checked: original
-    note: "출처는 두 부분집합이 같은 경우의 상대 컵곱을 한 문장으로 설명한다. 쐐기공간의 정리는 축약 코호몰로지 전체의 동형으로 적혀 있고 증명은 두 공간의 포함으로 사상을 정하는 데까지이다. 이 항목의 (4)의 (iii)은 그 가운데 다른 조각끼리의 곱이 0 이라는 부분이고, 밑점에 축약가능한 열린 근방이 있다는 가정을 둔다."
+    note: "출처는 두 부분집합이 같은 경우의 상대 컵곱을 한 문장으로 설명하고, 축약 코호몰로지에는 항등원이 없을 때가 많다고 적는다. 쐐기공간의 정리는 축약 코호몰로지 전체의 동형으로 적혀 있고 증명은 두 공간의 포함으로 사상을 정하는 데까지이다. 이 항목의 (4)의 (iii)은 그 가운데 다른 조각끼리의 곱이 0 이라는 부분이고, 밑점에 축약가능한 열린 근방이 있다는 가정을 둔다."
   - ref: srinivasan-category-of-metric-spaces
     loc: "3. Theorem 3.5, pp. 5–6"
     checked: original

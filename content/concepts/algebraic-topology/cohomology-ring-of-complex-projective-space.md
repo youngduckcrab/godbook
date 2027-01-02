@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Example 38.6 은 ℂP² 에서 x ∪ x 가 생성원이라는 것을 완전 짝짓기로 보이고 더 높은 차원으로 옮겨 간다. 이 항목의 (2)는 같은 생각을 n 에 대한 귀납법으로 모든 차수와 아무 계수환에서 적는다. Example 38.7 은 이것으로 S³ 에서 S² 로 가는 붙임 사상이 본질적임을 보인다. 출처는 그 사상이 영호모토픽이면 ℂP² 가 S² ∧ S⁴(출처의 기호)와 호모토피 동치가 된다는 것과 2차 류의 제곱을 견준다. 이 항목의 (4)는 그 대신 사상이 공으로 연장되면 ℂP^{n+1} 에서 ℂP^n 으로 가는 수축사상이 생긴다는 것으로 증명하고 모든 n ≥ 1 에서 말한다."
   - ref: chen-napkin
-    loc: "Application of cohomology 장, tex/homology/cup-product.tex:428–445, 866–990"
+    loc: "Application of cohomology 장, tex/homology/cup-product.tex:430–447, 587–616, 865–989"
     checked: original
-    note: "출처는 ℂP^n 의 코호몰로지 환을 증명 없이 적고, ℂP³ 과 S² × S⁴ 가 호모토피 동치가 아니라는 것을 2차 류의 제곱으로 보인다. 예시 '호몰로지가 같은 두 공간'이 이것이다."
+    note: "출처는 ℂP^n 의 코호몰로지 환을 증명 없이 적고, ℂP³ 과 S² × S⁴ 가 호모토피 동치가 아니라는 것을 2차 류의 제곱으로 보인다. 예시 '호몰로지가 같은 두 공간'이 이것이다. 587–616행은 같은 방법으로 ℂP² 와 S² ∨ S⁴ 를 구별한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

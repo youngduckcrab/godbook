@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 쌍의 긴 완전열을 상대 코사슬의 정의 바로 뒤에서 얻는다. 절제는 호몰로지의 절제와 보편 계수 정리에서 끌어내고, 마이어–비토리스 완전열은 진술만 적는다. 이 항목은 작은 사슬 정리의 사슬 사상 ρ 와 사슬 호모토피 D 를 코사슬에 합성한다. 연결 준동형을 적은 식의 부호는 코경계에 부호를 붙이지 않는 이 사이트의 약속을 따른다."
   - ref: chen-napkin
-    loc: "Singular cohomology 장, Relative cohomology groups 절, tex/homology/cohomology.tex:737–760"
+    loc: "Singular cohomology 장, Relative cohomology groups 절, tex/homology/cohomology.tex:737–772"
     checked: original
     note: "출처의 이 절은 상대 코호몰로지와 축약 코호몰로지의 정의를 적는다."
 status: reviewed

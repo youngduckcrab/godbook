@@ -11,7 +11,7 @@ summary: 위상다양체의 콤팩트 집합을 지운 쌍의 호몰로지는 �
 requires: [module, topological-manifold, compact-space, convex-set, relative-singular-homology, interior-and-closure, hausdorff-space, deformation-retraction, homotopy-invariance-of-singular-homology, heine-borel-in-rn, distance-to-a-set, euclidean-metric-on-rn, compact-subset-of-hausdorff-is-closed, singular-mayer-vietoris-sequence, excision-theorem]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "36 Fundamental class, Theorem 36.3, pp. 107–108; 35 Topological manifolds, Construction 35.9, pp. 105–106"
+    loc: "36 Fundamental class, Theorem 36.3, pp. 107–108; 35절(Finish off the proof of Ȟ^p excision, topological manifolds, fundamental classes), Construction 35.9, pp. 105–106"
     checked: original
     note: "출처의 Theorem 36.3 은 닫힌집합 A 를 지운 쌍에서 (4)와, n차 호몰로지가 콤팩트 받침을 갖는 단면의 가군과 동형이라는 것을 말한다. 이 항목의 (5)는 그 가운데 단사인 부분을 콤팩트 집합에서 말한 것이다. 출처의 증명은 공에서 확인하고 합집합으로 넘어가는 마이어–비토리스의 단계까지 적고, 나머지를 Bredon 의 책에 미룬다. (1)의 식, (2)와 (3), 아무 콤팩트 집합으로 가는 단계는 이 항목에서 채웠다. 출처가 더하는 가산 기저와 좋은 덮개의 가정은 쓰지 않는다."
 status: reviewed

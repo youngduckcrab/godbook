@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "Example 25.16 은 3차원 실사영공간 둘의 곱의 호몰로지를 체 계수와 정수 계수에서 표로 구한다. 정수 계수의 답은 (5)의 (ii)와 같고, 체 계수의 차원은 첫째 예에서 다시 구했다. 출처는 텐서곱의 표와 하나뿐인 꼬임 항을 적고 답을 모은다. 이 항목은 위수를 m 과 m′ 로 두어 렌즈공간에도 쓰이게 적었다. 18절은 구면에 세포 하나를 붙여 만든 공간을 무어 공간이라 부르고, 1차원이고 사상도가 2 인 경우가 2차원 실사영공간이라고 적는다."
   - ref: rubio-sergeraert-constructive-homological-algebra
-    loc: "8.2절, 사영평면 둘의 곱의 계산, p. 118"
+    loc: "8.2절, 사영평면 둘의 곱의 계산, pp. 118–119"
     checked: original
-    note: "출처는 사영평면 둘의 곱의 정수 계수 호몰로지를 퀴네트 공식으로 적고, 3차의 류가 꼬임 항에서만 온다고 말한다. (4)의 (iii)과 같다. (4)의 (ii)는 이 3차의 류를 사슬로 적은 것이다."
+    note: "출처는 사영평면 둘의 곱의 정수 계수 호몰로지를 퀴네트 공식으로 적고, 3차의 류가 꼬임 항에서만 온다고 말한다. (4)의 (iii), 반례 '두 인자에 없는 차수의 류'와 같은 대상이다. (4)의 (ii)는 이 3차의 류를 사슬로 적은 것이다."
   - ref: chen-napkin
-    loc: "Singular cohomology 장의 머리말, tex/homology/cohomology.tex:3–10; Application of cohomology 장, Künneth formula 절, tex/homology/cup-product.tex:866–989"
+    loc: "Singular cohomology 장의 머리말, tex/homology/cohomology.tex:3–10; Application of cohomology 장, Künneth formula 절, tex/homology/cup-product.tex:865–989"
     checked: original
     note: "3차원 복소사영공간과 2차원·4차원 구면의 곱이 모든 차수에서 호몰로지가 같다는 예를 이 책에서 가져왔다. (6)은 두 공간의 세포가 모두 짝수 차원이라는 것으로 임의의 가환환 계수에서 이것을 보인다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8.5 절, Example 8.5.1, p.180"
+    checked: original
+    note: "차원이 1 이상인 두 구면의 곱의 정수 계수 호몰로지를 구하는 예이다. (3)의 (i), (ii)와 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

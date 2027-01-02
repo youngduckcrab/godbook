@@ -17,7 +17,11 @@ sources:
   - ref: rubio-sergeraert-constructive-homological-algebra
     loc: "8.2절, 단체집합의 곱의 호몰로지를 구하는 공식, p. 118"
     checked: original
-    note: "출처는 정수 계수에서 두 공간의 곱의 호몰로지를 텐서곱의 직합과 첫째 꼬임곱의 직합을 더한 것으로 적고 다른 책을 인용하며, 이 직합 분해가 하나로 정해지지 않는다고 덧붙인다. 증명은 적지 않는다. 오른쪽의 첨자는 (1)의 (iii)과 같다."
+    note: "출처는 정수 계수에서 두 공간의 곱의 호몰로지를 텐서곱의 직합과 첫째 꼬임곱의 직합을 더한 것으로 적고 다른 책을 인용하며, 이 직합 분해가 표준적(canonical)이지 않다고 덧붙인다. 증명은 적지 않는다. 오른쪽의 첨자는 (1)의 (iii)과 같다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8.5 절, Theorem 8.5.2, p.179"
+    checked: original
+    note: "자유 아벨군의 사슬 복합체 둘에서 (1)의 완전열을 적고 증명은 다른 책을 가리킨다. 자연스러우며 갈라지지만 갈라짐은 자연스럽지 않다고 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

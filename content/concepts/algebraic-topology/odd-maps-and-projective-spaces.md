@@ -18,6 +18,10 @@ sources:
     loc: "Borsuk_odd_mapping_degree_step, Invariance_of_Domain.thy:10–14"
     checked: original
     note: "출처의 정리는 적도를 적도로 보내는 연속인 홀함수의 사상도와 그것을 적도로 제한한 것의 사상도의 차가 짝수라는 것이다. (2)와 가까운 진술이지만 증명의 길이 다르다. 이 항목은 적도를 보존한다고 가정하지 않고 전이 준동형을 쓴다."
+  - ref: benedetti-differential-topology
+    loc: "12.7. Borsuk-Ulam theorem, Proposition 12.10, Corollary 12.11, pp.223–225"
+    checked: original
+    note: "Proposition 12.10 은 n 차원 구면에서 n − 1 차원 구면으로 가는 연속인 홀사상이 없다는 것이고, Corollary 12.11 은 그것에서 얻는 보르수크–울람 정리이다. 비고 '낮은 차원의 구면으로 가는 홀함수'와 겹친다. 출처도 사영공간 사이에 유도된 사상을 보지만, 코호몰로지 환 대신 기본군과 보르디즘 류를 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
