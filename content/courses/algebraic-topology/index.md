@@ -6,9 +6,7 @@ level: grad
 order: 109
 track: 해석
 requires: [language-of-math, linear-algebra-2, differential-topology-intro, complex-analysis, differential-geometry-of-curves, complex-analysis-3, plane-topology, ring-theory-2, polynomials-fields-and-galois, complex-linear-algebra, abstract-algebra, analysis-intro, category-theory-intro, free-groups-and-covering-spaces, group-theory-2, homotopy-and-fundamental-group, modules-2, modules-over-euclidean-domains, multivariable-analysis, representation-theory-of-finite-groups, simplicial-homology, topology-2, topology-intro, simplicial-homology-2, metric-spaces-and-completeness, linear-algebra-3, matrix-groups-and-lie-algebras, complex-numbers, number-theory-intro, group-actions-and-sylow]
-status: in-progress
-planned_units:
-  - 코호몰로지 환의 계산과 쓰임
+status: complete
 ---
 
 차원이 다른 두 유클리드 공간의 열린집합은 위상동형일 수 있을까요? 두 구면의 곱과, 차원을 맞춘 세 구면을 한 점에서 붙인 공간은 호몰로지 가군이 같은데도 왜 서로 다른 공간일까요? 모든 점 둘레가 유클리드 공간처럼 생긴 콤팩트 공간에서는 왜 $p$차원의 정보와 $n - p$차원의 정보가 짝을 이룰까요? 이 강의는 공간에 가군과 환을 대응시켜 이런 물음에 답합니다.
