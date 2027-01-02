@@ -28,7 +28,7 @@ sources:
 status: reviewed
 added: 2026-12-22
 review_note: "2026-12-22 자기 검토와 지휘자의 확인. 독립 검토 없음"
-updated: 2026-12-22
+updated: 2027-01-02
 ---
 
 :::statement

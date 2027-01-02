@@ -25,7 +25,7 @@ sources:
 status: reviewed
 added: 2026-12-20
 review_note: "2026-12-20 자기 검토와 지휘자의 확인. 독립 검토 없음. 대각합 진술 (6)(7)과 차원 진술을 보완"
-updated: 2026-12-20
+updated: 2027-01-02
 ---
 
 :::statement
