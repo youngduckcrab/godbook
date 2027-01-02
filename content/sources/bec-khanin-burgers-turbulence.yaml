@@ -1,0 +1,10 @@
+type: paper
+authors: [Jérémie Bec, Konstantin Khanin]
+title: "Burgers Turbulence"
+edition: arXiv:0704.1611v1
+year: 2007
+url: https://arxiv.org/abs/0704.1611
+arxiv: "0704.1611"
+access: open
+license: arXiv 이 정한 허락 (assumed-1991-2003 으로 표시)
+note: "물리학의 개관 글이다. 콜–호프 변환, 점성이 사라지는 극한의 변분 원리, 충격파 자리를 정하는 등면적(맥스웰) 규칙을 설명하며 정리와 증명의 꼴로 쓰지 않는다. 식과 그림의 뜻을 견줄 때만 쓴다. PDF(49쪽, sha256 fa9ab8b2c75ac9c14bd37af80cf8c81d06819363e037013839a5c15b03c45624)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

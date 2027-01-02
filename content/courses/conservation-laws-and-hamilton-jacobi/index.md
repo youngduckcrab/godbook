@@ -7,7 +7,7 @@ order: 113
 track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, complex-linear-algebra, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, multivariable-analysis, multivariable-analysis-2, differential-topology-intro, lebesgue-integration, ordinary-differential-equations, convexity-and-linear-programming, convex-optimization-intro, calculus-of-variations-intro, control-theory-intro, mathematical-statistics-intro, partial-differential-equations, sobolev-spaces-intro, numerical-analysis-intro]
 status: in-progress
-planned_units: [호프–랙스와 랙스–올레이닉 공식, 점성과 점성해, 방법 고르기]
+planned_units: [점성과 점성해, 방법 고르기]
 ---
 
 신호등이 빨간불로 바뀌면 달려오던 차들이 차례로 멈춥니다. 멈춘 차와 달리는 차의 경계는 길을 거슬러 뒤로 움직입니다. 차는 앞으로만 가는데 경계는 뒤로 갑니다. 차의 밀도를 자리와 시각의 함수로 보고 차가 생기거나 없어지지 않는다는 사실만 적으면 1계 편미분방정식 하나를 얻고, 그 경계는 해가 끊기는 자리로 나타납니다. 해가 끊기는데 방정식을 만족한다는 말은 무슨 뜻일까요?
