@@ -8,7 +8,6 @@ track: 해석
 requires: [sobolev-spaces-intro, hilbert-spaces-intro, partial-differential-equations, calculus-of-variations-intro, differential-forms-and-stokes, differential-topology-intro, differential-geometry-of-surfaces, ordinary-differential-equations, vector-calculus, improper-integrals, complex-numbers, mathematical-statistics-intro, multivariable-analysis-2, multivariable-analysis, metric-spaces-and-completeness, topology-intro, riemann-integral, series-and-power-series, linear-algebra-3, linear-algebra-2, linear-algebra, analysis-intro]
 status: in-progress
 planned_units:
-  - 노이만 조건의 작은 구멍
   - 디리클레 조건의 작은 구멍
   - 쓰임
 ---
