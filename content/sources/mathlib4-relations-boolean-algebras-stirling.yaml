@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Logic/Relation.lean, Mathlib/Order/BooleanAlgebra 와 Atoms 의 파일들, Mathlib/Combinatorics/Enumerative/Stirling.lean, Bell.lean"
+edition: "GitHub 저장소 leanprover-community/mathlib4 의 master 가지에 있는 Lean 원본 (2027-01-02 에 받음, 커밋 번호는 확인하지 못함)"
+year: 2027
+url: https://github.com/leanprover-community/mathlib4
+access: open
+license: Apache License 2.0 (각 파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 같은 저장소의 다른 파일들은 다른 출처 항목으로 따로 등록되어 있다. 쪽 번호가 없으므로 위치는 '파일 이름:줄'로 적는다. sha256: Mathlib/Logic/Relation.lean 19062b35d03c042c8ef5fa6f063f732a656e1207386a83cfb2986a342b81cd10, Mathlib/Order/BooleanAlgebra/Defs.lean 5290cff56d1da3362ee5b076c21b793f6542e8cf063d9a49d8b89778ee9f1a0d, Mathlib/Order/BooleanAlgebra/Basic.lean 85f0fb01fb3a1c7d10fb1c50d34224388725ab5c9518e8937dcc8badd2a113e0, Mathlib/Order/Atoms.lean f15bf434f01e2c0ce6c8376f4e5151820ff514c34c0d8ecc58de5fb784a59afd, Mathlib/Order/Atoms/Finite.lean 69bf01cf2a6c8b5e8c50c81915ead9ab3db850f426e15eccd0e73847a4772b75, Mathlib/Combinatorics/Enumerative/Stirling.lean e2323342a2a1aea12957eec803358d5f0c744cd40c0d0187cc4e8e1388533f88, Mathlib/Combinatorics/Enumerative/Bell.lean ab9100f88aa95ff3cf3ba4f49e8ffe6dad61223512b8a99126aa83013d23338a."
