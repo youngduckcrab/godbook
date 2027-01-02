@@ -1,0 +1,10 @@
+type: paper
+authors: [Parasuram Venkatesh]
+title: "Front Tracking for Scalar Conservation Laws with Spatially Heterogeneous Flux"
+edition: arXiv:2508.01814v3
+year: 2025
+url: https://arxiv.org/abs/2508.01814
+arxiv: "2508.01814"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "유량이 자리에 따라 변하는 보존법칙의 파면 추적이다. 이 사이트의 항목은 유량이 미지함수만의 함수인 경우이므로, 충돌이 유한 번이라는 논증과 존재 증명의 얼개를 견줄 때 쓴다. PDF(19쪽, sha256 11ff90ee4a4ac3de1cef21e9596bac294dba8c68eaafde60d2c19656c761cae3)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."
