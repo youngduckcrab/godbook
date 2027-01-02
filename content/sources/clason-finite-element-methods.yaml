@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Christian Clason]
+title: Introduction to Finite Element Methods
+edition: arXiv:1709.08618v2 (2021년 8월 20일)
+year: 2021
+url: https://arxiv.org/abs/1709.08618
+arxiv: "1709.08618"
+access: open
+license: arXiv.org 비독점 배포 허락 (arXiv 의 표시. 문서 안에는 따로 허락 문구가 없다)
+note: "유한요소법의 강의록이다. 쪽수는 인쇄된 쪽 번호로 적으며, 1–3장에서는 인쇄 쪽 = PDF 쪽 − 3 이다. 2장의 소볼레프 공간의 성질은 대부분 다른 책을 가리키고 증명하지 않는다(정리 2.4 는 증명이 있다). 르베그 적분을 쓰므로 이 사이트의 항목과 가정이 다르다."
