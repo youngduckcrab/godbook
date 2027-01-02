@@ -7,7 +7,7 @@ order: 115
 track: 해석
 requires: [fourier-series, discrete-probability, modular-forms-intro, complex-linear-algebra, polynomials-fields-and-galois, geometry-of-numbers-intro, differential-geometry-of-surfaces, calculus-of-variations-intro, language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, multivariable-analysis, multivariable-analysis-2, differential-forms-and-stokes, differential-topology-intro, ordinary-differential-equations, convexity-and-linear-programming, fourier-transform-and-zeta, stirling-and-de-moivre-laplace, random-walks-and-electric-networks, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations, heat-equation, vector-calculus, differential-geometry-of-curves, lebesgue-integration, simplicial-homology-2, schrodinger-equation]
 status: in-progress
-planned_units: [강한 해와 매끄러움, 수치 방법, 방법 고르기]
+planned_units: [수치 방법, 방법 고르기]
 ---
 
 꿀은 숟가락에서 천천히 늘어지며 흘러내리고, 수도꼭지를 세게 튼 물은 어지럽게 튑니다. 둘을 지배하는 법칙은 같습니다. 유체의 작은 조각마다 뉴턴의 운동 법칙을 적고, 이웃한 조각끼리 미끄러질 때 생기는 마찰을 더하고, 부피가 변하지 않는다는 조건을 붙이면 나비에–스토크스 방정식이 됩니다. 모르는 것은 자리와 시각마다의 속도 $u$와 압력 $p$입니다.
