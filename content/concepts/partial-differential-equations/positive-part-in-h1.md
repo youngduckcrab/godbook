@@ -11,9 +11,9 @@ requires: [open-set-in-metric-space, lipschitz-functions-of-l2-elements, l2-spac
 proof: full
 sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.1절, 성질 (S9) (p.5)"
+    loc: "1.1 Preliminaries: Sobolev and Hölder spaces, 성질 (S9) (p.5)"
     checked: original
-    note: "출처는 u 가 W^{1,p} 에 들면 양의 부분과 음의 부분도 그렇고 기울기가 두 기울기의 차와 같다는 것을 증명 없이 성질로 적는다. 이 항목은 0 이하에서 0 인 연속미분가능한 함수를 합성해 극한을 잡는 방법으로 증명하고, 노름의 부등식과 (2), (3)을 더한다."
+    note: "출처는 u 가 W^{1,p} 에 들면 양의 부분과 음의 부분도 그렇고 기울기가 두 기울기의 차와 같다는 것을 증명 없이 성질로 적는다. 이 항목은 0 이하에서 0 인 연속미분가능한 함수를 합성해 극한을 잡는 방법으로 증명하고, 노름의 부등식과 (2)–(4)를 더한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

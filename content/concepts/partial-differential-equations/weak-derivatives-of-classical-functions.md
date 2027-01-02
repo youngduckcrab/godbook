@@ -11,11 +11,11 @@ requires: [weak-derivative, square-integrable-functions-on-an-open-set, l2-space
 proof: full
 sources:
   - ref: clason-finite-element-methods
-    loc: "2.1 Function spaces, Theorem 2.4 (pp.16–17)"
+    loc: "2.1 Function spaces, 약한 도함수의 예 (p.14), Theorem 2.4 (pp.16–17)"
     checked: original
-    note: "Theorem 2.4 는 유계인 립시츠 영역을 립시츠 영역 유한 개로 나눌 때, 연속이고 조각마다 연속미분가능한 함수가 약하게 미분가능하다는 것이다. 출처의 증명은 조각마다 경계항을 적고 서로 지운다. (2)는 나누는 자리에 대한 조건을 직선과 만나는 점의 개수로 바꾼 것이고, 증명도 직선마다 미적분의 기본정리를 쓰는 것으로 바꾸었다. (1), (3), (4), (5)와 증명은 새로 썼다."
+    note: "Theorem 2.4 는 유계인 립시츠 영역을 립시츠 영역 유한 개로 나눌 때, 연속이고 조각마다 연속미분가능한 함수가 약하게 미분가능하다는 것이다. 출처의 증명은 조각마다 경계항을 적고 서로 지운다. (2)는 나누는 자리에 대한 조건을 직선과 만나는 점의 개수로 바꾼 것이고, 증명도 직선마다 미적분의 기본정리를 쓰는 것으로 바꾸었다. 출처는 k번 연속미분가능한 함수의 약한 도함수가 보통의 도함수와 같다는 것과, |x| 의 약한 도함수가 부호 함수이고 부호 함수에는 약한 도함수가 없다는 것을 증명 없이 적는다. 앞의 것은 (1)의 (i)에, 뒤의 것은 (2)의 (i)과 (4)의 (ii)에서 n = 1 인 경우에 해당한다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.1 Sobolev and Hölder spaces (p.6)"
+    loc: "1.1 Preliminaries: Sobolev and Hölder spaces (p.6)"
     checked: original
     note: "출처는 유계가 아니면서 일계 도함수의 n제곱이 적분가능한 함수의 예로 로그의 로그를 든다. 한 점에서 유계가 아닌 함수도 약하게 미분가능할 수 있다는 (3)의 배경이다."
 status: reviewed

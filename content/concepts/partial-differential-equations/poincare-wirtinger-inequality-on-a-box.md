@@ -11,7 +11,7 @@ requires: [l2-space-of-an-open-set, weak-derivative, sobolev-space-h1, poincare-
 proof: full
 sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.1절, Theorem 1.6 의 첫째 부등식 (p.6)"
+    loc: "1.1 Preliminaries: Sobolev and Hölder spaces, Theorem 1.6 의 첫째 부등식 (p.6)"
     checked: original
     note: "출처는 유계 립시츠 영역과 1 ≤ p < ∞ 에서 영역만으로 정해지는 상수가 있다는 것을 증명 없이 적는다. 이 항목은 상자와 p = 2 만 다루고 상수를 변의 길이로 적는다. 한 변수에서는 평균이 0 인 함수의 원시함수에 푸앵카레–프리드릭스 부등식을 쓰고, 여러 변수에서는 좌표를 하나씩 평균한다."
 status: reviewed

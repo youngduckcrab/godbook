@@ -11,9 +11,9 @@ requires: [open-set-in-metric-space, interior-and-closure, boundary, square-inte
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "경계에서 0 인 연속함수에 관한 명제, sobolev.tex:4831–4900"
+    loc: "Trace Operators 절의 Appendix, 명제 sob_w0_trad2 (sobolev.tex:4831–4840)와 증명 (sobolev.tex:4842–5101)"
     checked: original
-    note: "출처의 명제는 경계가 매끄럽다는 조건 아래 연속인 𝐇¹ 의 함수가 𝐇¹₀ 에 드는 것과 경계에서 0 인 것이 같다는 것이다. (1)의 증명에서 작은 값을 0 으로 깎는 방법은 출처가 소개한 둘째 증명의 것이다. 이 항목의 (1)은 경계에 관한 조건 없이 한 방향만 진술한다."
+    note: "출처의 명제는 유계이고 경계가 고르게 C^k 급인 열린집합에서, k − 1 번까지의 도함수가 폐포까지 연속인 H^k 의 함수가 H^k₀ 에 드는 것과 그 도함수들이 경계에서 0 인 것이 같다는 것이다. k = 1 이면 연속인 H¹ 의 함수가 H¹₀ 에 드는 것과 경계에서 0 인 것이 같다. (1)의 증명에서 작은 값을 0 으로 깎는 방법은 출처가 소개한 둘째 증명의 것이다. 이 항목의 (1)은 경계에 관한 조건 없이 한 방향만 진술한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

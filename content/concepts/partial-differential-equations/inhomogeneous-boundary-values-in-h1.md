@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 경계가 립시츠인 영역에서 경계 자취로 경계값을 정하고, 그 자취를 갖는 원소가 있을 때 약한 해가 정확히 하나 있다는 것과 그것이 에너지를 최소로 한다는 것을 증명한다. 이 항목은 자취 대신 원소 g 를 주고, 차가 경계에서 0 이라는 조건을 쓴다. Remark 1.11 은 어떤 경계 함수가 자취로 나오는지를 증명 없이 적는다."
   - ref: dionne-partial-differential-equations
-    loc: "Existence and Uniqueness of Solutions 절, 비동차 경계 조건에 관한 주의 (elliptic.tex:2071–2111), 경계값이 g 인 보기 (elliptic.tex:2362–2460)"
+    loc: "Existence and Uniqueness of Solutions 절, 비동차 경계 조건에 관한 주의 (elliptic.tex:2071–2110), 경계값이 g 인 보기 (elliptic.tex:2362–2478)"
     checked: original
-    note: "주의는 경계값을 갖는 함수 g 를 빼서 경계값이 0 인 문제로 고치는 방법이고, 이 항목의 (1)의 증명과 같다. 보기는 g 와의 차가 경계에서 0 인 원소 전체의 볼록집합에서 해를 찾으며, 그 집합이 g 의 경계에서의 값에만 의존한다고 적는다."
+    note: "주의는 경계값을 갖는 함수 g 를 빼서 경계값이 0 인 문제로 고치는 방법이고, 이 항목의 (1)의 증명과 같다. 보기는 g 와의 차가 경계에서 0 인 원소 전체의 볼록집합에서 해를 찾으며, 그 집합이 g 의 경계에서의 값에만 의존한다고 적는다. 이것은 (2)의 (iii)에 해당한다. 해가 그 집합에서 에너지를 최소로 한다고 적은 것은 (3)에 해당한다."
   - ref: clason-finite-element-methods
     loc: "2.2 Weak solution of elliptic PDEs, Dirichlet conditions (p.19), Theorem 2.8 의 a) (p.22)"
     checked: original

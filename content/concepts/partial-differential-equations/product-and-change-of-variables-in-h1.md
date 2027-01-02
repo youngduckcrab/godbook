@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Theorem 2.2 는 도함수가 유계인 미분동형이 소볼레프 공간 사이의 유계인 전단사를 준다는 것이고 (2)에 해당한다. 출처는 증명을 다른 책에 미루고, 도함수의 연쇄법칙은 보통의 것에서 조밀성으로 얻을 수 있다고만 적는다."
   - ref: dionne-partial-differential-equations
-    loc: "Sobolev Spaces on Manifolds 절, 명제 sob_cv, sobolev.tex:2150"
+    loc: "Sobolev Spaces on Manifolds 절, 명제 sob_cv (sobolev.tex:2150–2175), W^{k,p} spaces 절의 Dense Subsets 소절, 명제 sob_T_dd_wkp (sobolev.tex:1153–1162)"
     checked: original
-    note: "명제 sob_cv 의 둘째 부분은 유계 열린집합 사이의 k번 연속미분가능한 미분동형에서, k번 이하의 편도함수가 모두 유계이면 W^{k,p} 사이의 동형이 된다는 것이다. 출처는 증명을 다른 책에 미룬다. 이 항목은 k = 1, p = 2 인 경우를 유계가 아닐 수도 있는 열린집합에서 말하고, 매끄럽게 한 함수를 변환한 뒤 극한을 취해 증명한다."
+    note: "명제 sob_cv 의 둘째 부분은 유계 열린집합 사이의 k번 연속미분가능한 미분동형에서, k번 이하의 편도함수가 모두 유계이면 W^{k,p} 사이의 동형이 된다는 것이다. 출처는 증명을 다른 책에 미룬다. 이 항목은 k = 1, p = 2 인 경우를 유계가 아닐 수도 있는 열린집합에서 말하고, 매끄럽게 한 함수를 변환한 뒤 극한을 취해 증명한다. 명제 sob_T_dd_wkp 는 매끄러운 시험함수를 곱하는 사상이 W^{k,p} 에서 유계라는 것이고, (1)은 k = 1, p = 2 인 경우를 유계인 연속미분가능한 함수로 넓힌 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

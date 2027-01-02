@@ -11,17 +11,21 @@ requires: [open-set-in-metric-space, l2-space-of-an-open-set, weak-derivative, s
 proof: full
 sources:
   - ref: clason-finite-element-methods
-    loc: "2장, Theorem 2.6 (p.17)"
+    loc: "2.1 Function spaces, Theorem 2.6 과 그 앞뒤의 문단 (pp.17–18)"
     checked: original
-    note: "출처는 유계 열린집합과 1 ≤ p < ∞ 에서 영역만으로 정해지는 상수가 있다는 꼴로 진술한다."
+    note: "출처는 유계 열린집합과 1 ≤ p < ∞ 에서 영역만으로 정해지는 상수가 있다는 꼴로 진술한다. 그래서 경계에서 0 인 함수의 공간에서는 도함수만의 노름이 전체 노름과 동치라고 적으며, 이것은 (3)에 해당한다. 경계의 일부에서만 0 이어도 부등식이 성립한다고도 적는다. 반례 '한쪽만 묶으면 상수가 달라진다'는 그 경우의 예이다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.1절, Theorem 1.6 (p.6)"
+    loc: "1.1 Preliminaries: Sobolev and Hölder spaces, Theorem 1.6 (p.6)"
     checked: original
     note: "출처의 둘째 부등식은 유계 립시츠 영역에서 오른쪽에 경계 위의 적분을 더한 꼴이고, 증명은 적지 않는다. 경계에서 0 이면 (1)과 같은 모양이 된다."
   - ref: dionne-partial-differential-equations
-    loc: "Poincaré's Inequality, sobolev.tex:3580–3620"
+    loc: "Imbedding 절의 In ℝⁿ 소절, Poincaré's Inequality (sobolev.tex:3580–3592), 뒤의 주의 (sobolev.tex:3594–3600)와 증명 (sobolev.tex:3602–3693)"
     checked: original
-    note: "출처도 두 평행한 초평면 사이에 든 열린집합에서 진술하며 유계를 가정하지 않는다. 이 항목의 증명은 도함수에서 코탄젠트의 배수를 뺀 것의 제곱을 적분하는 방법이고, 그래서 상수 d/π 를 얻는다."
+    note: "출처도 두 평행한 초평면 사이에 든 열린집합에서 진술하며 유계를 가정하지 않는다. 주의는 도함수만의 노름이 동치라는 것으로 (3)에 해당한다. 출처의 증명은 일계의 경우에 두 초평면 사이의 거리를 상수로 얻는다. 이 항목의 증명은 도함수에서 코탄젠트의 배수를 뺀 것의 제곱을 적분하는 방법이고, 그래서 상수 d/π 를 얻는다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "Chapter 2, One dimension (p.15), Chapter 5, Dirichlet Laplacian (p.35)"
+    checked: original
+    note: "출처는 유계 영역의 H¹₀ 에서 좌표를 곱해 부분적분하는 방법으로 (1)과 같은 모양의 부등식을 증명한다. 상수는 영역의 점의 크기의 최댓값으로 정해지는 수이다. 길이가 L 인 구간의 가장 작은 디리클레 고윳값이 (π/L)² 이고 고유함수가 사인 함수라는 것은 (4)에서 n = 1 인 경우에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

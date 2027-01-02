@@ -11,7 +11,7 @@ requires: [weak-solution-of-the-dirichlet-problem, classical-and-weak-solutions,
 proof: full
 sources:
   - ref: laurain-sturm-distributed-shape-derivative
-    loc: "5절, 식 (5.1), (5.2)와 (5.3)–(5.9) (p.16)"
+    loc: "5절, 식 (5.1), (5.2) (p.15)와 (5.3)–(5.9) (p.16)"
     checked: original
     note: "출처는 계수가 두 영역에서 서로 다른 방정식의 약한 꼴이, 영역과 자료가 매끄러울 때 각 조각의 방정식과 맞닿은 면의 조건 (5.9)와 같다고 그린의 공식을 들어 적고, 자세한 계산은 적지 않는다. 이 항목은 맞닿은 면이 원이거나 평면의 조각인 경우에 계산을 모두 적는다."
   - ref: ammari-kang-voltage-potential-expansions

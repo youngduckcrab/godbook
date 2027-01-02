@@ -11,9 +11,9 @@ requires: [square-integrable-functions-on-an-open-set, l2-space-of-an-open-set, 
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "The W₀^{k,p} spaces 절, 영 연장의 명제, sobolev.tex:1616"
+    loc: "The W₀^{k,p} spaces 절, 영 연장의 명제, sobolev.tex:1616–1634"
     checked: original
-    note: "출처는 르베그 적분가능한 함수를 쓰므로 함수의 제한과 0 으로 늘린 함수를 따로 증명할 것 없이 쓴다. 이 항목의 원소는 함수가 아니므로 두 작용소를 먼저 정해야 한다. 진술의 (1)–(7)과 증명은 이 강의의 정의에 맞추어 새로 썼다."
+    note: "출처는 르베그 적분가능한 함수를 쓰므로 함수의 제한과 0 으로 늘린 함수를 따로 증명할 것 없이 쓴다. 이 항목의 원소는 함수가 아니므로 두 작용소를 먼저 정해야 한다. 진술의 (1)–(7)과 증명은 이 강의의 정의에 맞추어 적었다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

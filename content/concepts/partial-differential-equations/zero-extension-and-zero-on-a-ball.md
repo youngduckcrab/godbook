@@ -11,9 +11,13 @@ requires: [open-set-in-metric-space, l2-space-of-an-open-set, restriction-and-ze
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "The W^{k,p}_0 spaces 절, 영 연장의 명제, sobolev.tex:1620–1638"
+    loc: "The W^{k,p}_0 spaces 절, 영 연장의 명제 sob_expand_WKP (sobolev.tex:1616–1634), 명제 sob_expand_WKP_Conv (sobolev.tex:1792–1806), Dense Subsets 절, 보조정리 sob_denselem1 (sobolev.tex:391–409)"
     checked: original
-    note: "출처의 명제는 영 연장의 약한 도함수가 약한 도함수의 영 연장이고 ℝⁿ 에서 W^{k,p} 에 든다는 것으로 (1)에 해당한다. (2)와 (3)은 원소를 한 점을 중심으로 조금 늘이거나 줄인 뒤 극한을 잡아 증명한다."
+    note: "앞의 명제는 영 연장의 약한 도함수가 약한 도함수의 영 연장이고 ℝⁿ 에서 W^{k,p} 에 든다는 것으로 (1)에 해당한다. (2)와 (3)은 원소를 한 점을 중심으로 조금 늘이거나 줄인 뒤 극한을 잡아 증명한다. 명제 sob_expand_WKP_Conv 는 (3)과 같은 판정을 경계에 관한 선분 조건을 만족하는 열린집합에서 말하고, 원소를 평행이동해 증명한다. 보조정리 sob_denselem1 은 콤팩트 집합 밖에서 0 인 원소를 0 으로 늘이는 것으로 (1)의 (ii)와 관련된다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "Chapter 10, Theorem 10.2 의 증명 (p.59)"
+    checked: original
+    note: "출처는 작은 영역의 H¹₀ 의 원소를 0 으로 늘이면 큰 영역의 H¹₀ 에 든다는 것을, 어림하는 시험함수를 0 으로 늘일 수 있다는 것에서 얻는다. (1)의 (i)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

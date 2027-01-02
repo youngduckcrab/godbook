@@ -17,7 +17,7 @@ sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
     loc: "1.2절, Definition 1.9 (p.11), Theorem 1.10 과 증명 (pp.12–13)"
     checked: original
-    note: "출처는 라플라스 방정식의 디리클레 문제에서 약한 해를 정의하고, 에너지를 작게 하는 수열에서 수렴하는 부분수열을 골라 존재를 증명한다. 이 항목의 (5)는 Definition 1.9 의 둘째 문단처럼 경계값을 정하지 않은 방정식의 뜻이다. 증명은 출처와 다르게 랙스–밀그램 정리로 한다."
+    note: "출처는 라플라스 방정식의 디리클레 문제에서 약한 해를 정의하고, 에너지를 작게 하는 수열에서 수렴하는 부분수열을 골라 존재를 증명한다. Definition 1.9 의 둘째 문단은 경계값을 정하지 않은 방정식의 약한 해를 정하며, 이 항목의 '약한 꼴로 만족한다'에 해당한다. 출처는 H¹₀ 의 모든 원소로 시험하고, 이 항목은 시험함수로 시험한 뒤 (1)에서 둘이 같다는 것을 보인다. 증명은 출처와 다르게 랙스–밀그램 정리로 한다."
   - ref: dionne-partial-differential-equations
     loc: "Existence and Uniqueness of Solutions 절, 해의 존재 정리와 증명 (elliptic.tex:1836–1892), Dirichlet Problem 절의 약한 해의 정의 (elliptic.tex:640–648)"
     checked: original

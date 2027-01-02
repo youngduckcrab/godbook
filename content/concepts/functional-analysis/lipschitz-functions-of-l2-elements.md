@@ -13,7 +13,11 @@ sources:
   - ref: clason-finite-element-methods
     loc: "2.1 Function spaces (p.13)"
     checked: original
-    note: "출처에는 Lᵖ 공간의 정의가 있고, 그 원소는 거의 모든 점에서 같은 함수의 모임이므로 합성과 부호는 점마다의 값으로 정해진다. 이 강의의 𝐋² 의 원소에는 점에서의 값이 없어서 그렇게 할 수 없다. 진술과 증명은 이 강의의 정의에 맞추어 새로 썼다."
+    note: "출처에는 Lᵖ 공간의 정의가 있고, 그 원소는 거의 모든 점에서 같은 함수의 모임이므로 합성과 부호는 점마다의 값으로 정해진다. 이 강의의 𝐋² 의 원소에는 점에서의 값이 없어서 그렇게 할 수 없다. 진술과 증명은 이 강의의 정의에 맞추어 적었다."
+  - ref: fernandez-real-ros-oton-elliptic-regularity
+    loc: "1.1 Preliminaries: Sobolev and Hölder spaces, 성질 (S9) (p.5), Proposition 1.13 의 증명 (p.15)"
+    checked: original
+    note: "출처는 W^{1,p} 의 함수에서 점마다의 값으로 u⁺ = max{u, 0}, u⁻ = max{−u, 0} 을 정하고 u = u⁺ − u⁻ 와 u⁺u⁻ = 0 을 쓴다. (3)의 앞의 두 줄에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

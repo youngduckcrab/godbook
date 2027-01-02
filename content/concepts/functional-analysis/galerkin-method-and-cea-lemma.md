@@ -11,13 +11,13 @@ requires: [normed-space, hilbert-space, lax-milgram-theorem, bounded-linear-oper
 proof: full
 sources:
   - ref: clason-finite-element-methods
-    loc: "3 Galerkin approach for elliptic problems, Theorem 3.1 (p.25), Lemma 3.2 와 식 (3.3), 증명 (p.26), Theorem 3.3 과 증명 (pp.26–27)"
+    loc: "3 Galerkin approach for elliptic problems, Theorem 3.1 (p.25), Lemma 3.2 와 식 (3.3), 증명 (p.26), Theorem 3.3 과 증명, 그 뒤의 문단 (pp.26–27)"
     checked: original
-    note: "출처의 방정식은 모든 v 에서 a(u, v) = F(v) 로, 미지의 u 가 첫째 자리에 있다. 이 항목은 랙스–밀그램 정리의 꼴에 맞추어 둘째 자리에 둔다. 출처는 a(v, v) ≥ c₁‖v‖² 를 가정하고, 이 항목의 (1), (2)는 |a(v, v)| ≥ c‖v‖² 만 쓴다. (1)은 Theorem 3.1 과 식 (3.3), (2)는 Lemma 3.2 이고 증명도 같은 길이다. Theorem 3.3 은 대칭인 경우 해가 이차식의 최솟값을 주는 벡터라는 것으로, (3)의 (iii)에 해당한다."
+    note: "출처의 방정식은 모든 v 에서 a(u, v) = F(v) 로, 미지의 u 가 첫째 자리에 있다. 이 항목은 랙스–밀그램 정리의 꼴에 맞추어 둘째 자리에 둔다. 출처는 a(v, v) ≥ c₁‖v‖² 를 가정하고, 이 항목의 (1), (2)는 |a(v, v)| ≥ c‖v‖² 만 쓴다. (1)은 Theorem 3.1 과 식 (3.3), (2)는 Lemma 3.2 이고 증명도 같은 길이다. Theorem 3.3 은 대칭인 경우 해가 이차식의 최솟값을 주는 벡터라는 것으로, (3)의 (iii)에 해당한다. 그 뒤의 문단은 이 경우 갤러킨 근사가 에너지 노름으로 가장 가까운 원소라고 적으며 (3)의 (i)에 해당한다."
   - ref: clason-finite-element-methods
     loc: "1.2 Ritz–Galerkin approximation (pp.4–5), 식 (1.1), (1.2) (p.5)"
     checked: original
-    note: "한 변수의 경계값 문제에서 유한차원 부분공간의 기저로 연립방정식 KU = F 를 세우고, KV = 0 이면 V = 0 임을 보여 풀 수 있음을 얻는다. 이 항목의 (5)를 일반의 형식에서 같은 방법으로 증명한다. 식 (1.2)는 대칭인 경우 형식이 정하는 노름으로 갤러킨 근사가 가장 가까운 벡터라는 것이고 (3)의 (i)에 해당한다."
+    note: "한 변수의 경계값 문제에서 유한차원 부분공간의 기저로 연립방정식 KU = F 를 세우고, KV = 0 이면 V = 0 임을 보여 풀 수 있음을 얻는다. 이 항목의 (5)를 일반의 형식에서 같은 방법으로 증명한다. 출처는 K 가 대칭인 양의 정부호 행렬이라고도 적으며, (5)의 마지막 문장에 해당한다. 식 (1.2)는 대칭인 경우 형식이 정하는 노름으로 갤러킨 근사가 가장 가까운 벡터라는 것이고 (3)의 (i)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

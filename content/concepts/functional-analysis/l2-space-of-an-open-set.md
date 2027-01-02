@@ -13,7 +13,7 @@ sources:
   - ref: clason-finite-element-methods
     loc: "2.1 Function spaces, Lebesgue spaces (p.13)"
     checked: original
-    note: "출처의 L²(Ω) 는 가측함수의 공간에서 거의 어디서나 같은 함수를 같은 것으로 본 것이고, 힐베르트 공간이라는 것은 증명 없이 적는다. 이 항목은 측도를 쓰지 않고 C_c(Ω) 의 완비화로 정하므로 정의가 다르다. 두 공간이 같다는 것은 진술하지 않는다. 진술의 (1)–(4)와 증명은 이 정의에 맞추어 새로 썼다."
+    note: "출처의 L²(Ω) 는 가측함수의 공간에서 거의 어디서나 같은 함수를 같은 것으로 본 것이고, 힐베르트 공간이라는 것은 증명 없이 적는다. 이 항목은 측도를 쓰지 않고 C_c(Ω) 의 완비화로 정하므로 정의가 다르다. 두 공간이 같다는 것은 진술하지 않는다. 진술의 (1)–(4)와 증명은 이 정의에 맞추어 적었다."
   - ref: arcozzi-functional-analysis
     loc: "2.1.2 L² as a Hilbert space (p.41)"
     checked: original

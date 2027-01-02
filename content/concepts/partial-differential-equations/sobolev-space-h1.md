@@ -11,13 +11,13 @@ requires: [weak-derivative, weak-derivatives-of-classical-functions, square-inte
 proof: full
 sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.1 Sobolev and Hölder spaces, (S1), (S3) (p.4)"
+    loc: "1.1 Preliminaries: Sobolev and Hölder spaces, (S1), (S3) (p.4)"
     checked: original
     note: "출처는 W^{1,p} 가 완비라는 것과 H¹ 이 이 내적으로 힐베르트 공간이라는 것을 증명 없이 적는다."
   - ref: dionne-partial-differential-equations
-    loc: "The W^{k,p} spaces 절, 첫 정리, sobolev.tex:52"
+    loc: "The W^{k,p} spaces 절, 첫 정리 (sobolev.tex:52–58)와 증명 (sobolev.tex:60–146), Dense Subsets 절, 명제 sobVsubsetU (sobolev.tex:1173–1182)"
     checked: original
-    note: "출처의 정리는 모든 차수에서 완비와 가분을 말한다. (1)은 k = 1, p = 2 인 경우이다. 원소를 그 도함수들과 나란히 적는 등거리 사상을 쓰는 것은 출처와 같고, 상이 닫혀 있다는 것은 시험함수마다의 일차식으로 보였다."
+    note: "출처의 정리는 모든 차수에서 완비와 가분을 말한다. (1)은 k = 1, p = 2 인 경우이다. 원소를 그 도함수들과 나란히 적는 등거리 사상을 쓰는 것은 출처와 같고, 상이 닫혀 있다는 것은 시험함수마다의 일차식으로 보였다. 명제 sobVsubsetU 는 (2)의 (i)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

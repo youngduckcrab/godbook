@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "출처는 라플라스 방정식에서 에너지를 작게 하는 수열의 수렴하는 부분수열로 최소인 원소를 찾고, 그것이 약한 해라는 것과 거꾸로 약한 해가 에너지를 최소로 한다는 것을 증명한다. 이 항목은 랙스–밀그램 정리로 얻은 약한 해에서 시작하므로 부분수열을 고르지 않는다."
   - ref: dionne-partial-differential-equations
-    loc: "Introduction to Variational Methods 절, 구간의 보기의 존재와 유일성 (elliptic.tex:156–211)"
+    loc: "Introduction to Variational Methods 절, 구간의 보기의 존재와 유일성 (elliptic.tex:163–213), 스텀–리우빌 방정식의 보기 (elliptic.tex:348–355), Existence and Uniqueness of Solutions 절, 경계값이 g 인 보기 (elliptic.tex:2453–2463)"
     checked: original
-    note: "구간의 방정식에서 약한 해가 에너지의 최솟값을 준다는 것을 디리클레 원리라고 부른다."
+    note: "구간의 방정식에서 약한 해가 에너지의 최솟값을 준다는 것을 디리클레 원리라고 부른다. 뒤의 두 보기는 계수가 변하는 구간의 방정식과 경계값이 g 인 문제에서 약한 해가 에너지의 최솟값을 준다고 적으며, (1)의 특별한 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

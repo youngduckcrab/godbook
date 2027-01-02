@@ -11,9 +11,9 @@ requires: [weak-solution-of-the-dirichlet-problem, galerkin-method-and-cea-lemma
 proof: full
 sources:
   - ref: clason-finite-element-methods
-    loc: "1 Overview of the finite element method, 1.1–1.3 (pp.3–8)"
+    loc: "1 Overview of the finite element method, 1.1–1.4 (pp.3–9)"
     checked: original
-    note: "출처는 왼쪽 끝에서 값이 0 이고 오른쪽 끝에서 도함수가 0 인 문제를 다루고, 조각마다 일차인 함수의 공간, 모자 함수의 기저, 두 노름의 오차의 어림을 차례로 얻는다. 나눈 점에서 값이 같은 꺾은선 함수와의 차이를 롤의 정리로 어림하므로, 이 항목의 h/π 자리에 h/√2 이 온다. 이 항목은 두 끝에서 값이 0 인 문제로 바꾸고 조각마다 푸앵카레–프리드릭스 부등식을 쓴다."
+    note: "출처는 왼쪽 끝에서 값이 0 이고 오른쪽 끝에서 도함수가 0 인 문제를 다루고, 조각마다 일차인 함수의 공간, 모자 함수의 기저, 두 노름의 오차의 어림을 차례로 얻는다. 나눈 점에서 값이 같은 꺾은선 함수와의 차이를 롤의 정리로 어림하므로, 이 항목의 h/π 자리에 h/√2 이 온다. 이 항목은 두 끝에서 값이 0 인 문제로 바꾸고 조각마다 푸앵카레–프리드릭스 부등식을 쓴다. 1.4 는 모자 함수로 만든 행렬이 삼중대각이고 조각마다 1/h_k 과 −1/h_k 을 더해 얻어진다는 것을 적으며, (1)의 연립방정식의 계수와 같다."
   - ref: clason-finite-element-methods
     loc: "3 Galerkin approach for elliptic problems, Lemma 3.4 와 증명 (pp.27–28)"
     checked: original

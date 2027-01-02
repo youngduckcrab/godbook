@@ -11,13 +11,13 @@ requires: [weak-solution-of-the-dirichlet-problem, inhomogeneous-boundary-values
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Introduction to Variational Methods 절, 구간의 보기 (elliptic.tex:53–259), Dirichlet Problem 절, 약한 꼴에서 고전적 해를 얻는 문단 (elliptic.tex:609–638), Existence and Uniqueness of Solutions 절, 경계값이 g 인 보기의 첫 부분 (elliptic.tex:2362–2408)"
+    loc: "Introduction to Variational Methods 절, 구간의 보기 (elliptic.tex:53–259)와 스텀–리우빌 방정식의 보기 (elliptic.tex:261–393), Dirichlet Problem 절, 약한 꼴에서 고전적 해를 얻는 문단 (elliptic.tex:608–638), Existence and Uniqueness of Solutions 절, 경계값이 g 인 보기의 첫 부분 (elliptic.tex:2362–2411)"
     checked: original
-    note: "출처는 폐포까지 두 번 연속미분가능한 함수에서 부분적분으로 고전적 해가 약한 해임을 보이고, 거꾸로는 시험함수의 조밀성으로 보인다. 구간에서는 정칙성 정리를 인용해 약한 해가 고전적 해임을 얻는다. 이 항목의 (1)은 폐포까지의 미분가능성 대신 폐포까지의 연속성과 오른쪽의 제곱적분가능성만 가정하며, 이 가정에서의 증명은 잘라낸 함수를 시험함수로 쓰는 다른 방법이다. (3)은 정칙성 정리 없이 약한 도함수의 적분으로 증명한다."
+    note: "출처는 폐포까지 두 번 연속미분가능한 함수에서 부분적분으로 고전적 해가 약한 해임을 보이고, 거꾸로는 시험함수의 조밀성으로 보인다. 구간에서는 정칙성 정리를 인용해 약한 해가 고전적 해임을 얻는다. 스텀–리우빌 방정식의 보기는 (3)에서 γ 가 연속미분가능하고 두 끝의 값이 0 인 경우에 해당한다. 이 항목의 (1)은 폐포까지의 미분가능성 대신 폐포까지의 연속성과 오른쪽의 제곱적분가능성만 가정하며, 이 가정에서의 증명은 잘라낸 함수를 시험함수로 쓰는 다른 방법이다. (3)은 정칙성 정리 없이 약한 도함수의 적분으로 증명한다."
   - ref: clason-finite-element-methods
     loc: "1.1 Variational form of elliptic PDEs (pp.3–4)"
     checked: original
-    note: "구간의 경계값 문제에서 해가 약한 꼴을 만족하는 것을 부분적분으로 보이고, 두 번 연속미분가능한 약한 해가 원래의 문제를 만족한다는 것을 증명 없이 적는다."
+    note: "구간의 경계값 문제에서 해가 약한 꼴을 만족하는 것을 부분적분으로 보이고, 두 번 연속미분가능한 약한 해가 원래의 문제를 만족한다는 것을 증명 없이 적는다. 불연속인 f 에서는 약한 해의 이계도함수가 불연속이어서 원래의 문제의 해가 아닐 수 있다고도 적으며, 예시 '오른쪽이 뛰는 경우'와 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

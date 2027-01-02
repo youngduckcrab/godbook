@@ -11,9 +11,13 @@ requires: [weak-derivative, weak-derivatives-of-classical-functions, sobolev-spa
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Sobolev Inequalities, In ℝ 절, 보조정리 sob_ftc (sobolev.tex:2952)와 정리 sob_ader (sobolev.tex:2987)"
+    loc: "Imbedding 절의 In ℝ 소절, 보조정리 sob_ftc (sobolev.tex:2952–2964)와 정리 sob_ader (sobolev.tex:2987–2996)"
     checked: original
     note: "출처의 정리는 유계가 아닐 수도 있는 구간과 일반 지수 p 에서, 원소가 거의 모든 점에서 연속함수와 같고 두 점에서의 값의 차가 약한 도함수의 적분이라고 말한다. (2)와 (3)은 유계 구간과 p = 2 인 경우이다. 출처의 보조정리는 적분의 순서를 바꾸어 증명하고, 이 항목은 콤팩트 집합 밖에서 0 인 연속함수에서 확인한 뒤 연속성으로 옮긴다."
+  - ref: clason-finite-element-methods
+    loc: "2.1 Function spaces, Theorem 2.3 (p.16)과 그 쓰임 (p.18)"
+    checked: original
+    note: "출처는 소볼레프 매장 정리를 증명 없이 적고, H¹((0,1)) 이 C([0,1]) 에 매장되므로 왼쪽 끝에서 값이 0 이라는 조건에 뜻이 있다고 적는다. (2)의 점에서의 값이 유계 범함수라는 것에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
