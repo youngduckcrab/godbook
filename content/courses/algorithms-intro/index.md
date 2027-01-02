@@ -5,12 +5,10 @@ summary: 함수의 크기를 견주는 O 표기와 걸음 수를 세는 법에�
 level: undergrad
 order: 125
 track: 기초
-requires: [language-of-math, number-theory-intro, number-theory-3, linear-algebra, analysis-intro, riemann-integral, combinatorics-and-graphs, set-theory-size-order-choice, abstract-algebra, series-and-power-series]
+requires: [language-of-math, number-theory-intro, number-theory-3, linear-algebra, analysis-intro, riemann-integral, combinatorics-and-graphs, graph-theory-2, set-theory-size-order-choice, abstract-algebra, series-and-power-series]
 status: in-progress
 planned_units:
   - 이진 나무와 힙
-  - 최단 경로와 가장 가벼운 생성나무
-  - 최대 흐름
 ---
 
 이름이 적힌 카드 천 장을 가나다순으로 늘어놓는다고 합시다. 가장 앞에 올 카드를 찾아 빼내는 일을 되풀이하면 카드를 견주는 횟수가 $499500$번입니다. 반으로 나누어 각각 늘어놓은 뒤 합치는 일을 되풀이하면 만 번이 안 됩니다. 카드는 같고 결과도 같은데 방법에 따라 일의 양이 이렇게 다릅니다. 이 강의는 그런 방법, 곧 알고리즘을 다룹니다.
