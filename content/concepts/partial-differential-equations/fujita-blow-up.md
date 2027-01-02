@@ -11,9 +11,13 @@ requires: [mild-solutions-of-reaction-diffusion-equations, regularity-and-limits
 proof: full
 sources:
   - ref: meglioli-punzo-semigroup-criteria
-    loc: "3절 Theorem 3.3, Remark 3.4 (p.14), 4절 Lemma 4.1 과 그 증명 (pp.18–19), 6.1절 Theorem 6.2 (p.24), Theorem 6.4 와 그 증명 (pp.25–26), ℝⁿ 의 경우 (pp.31–32)"
+    loc: "3절 Theorem 3.3, Remark 3.4 (p.14), 4절 Lemma 4.1 과 그 증명 (pp.18–19), 6.1절 Theorem 6.2 (p.24), Theorem 6.4 와 그 증명 (pp.25–26), ℝⁿ 의 경우인 Example 6.16 (pp.31–32)"
     checked: original
-    note: "출처는 거리측도공간의 열핵과 르베그 적분으로 적는다. 반응항이 거듭제곱일 때 Lemma 4.1 과 Theorem 3.3 이 (1)과 (4), Theorem 6.2 가 (2), Theorem 6.4 가 (3)에 맞대응한다. (1)에서 처음 값의 열흐름과 해를 잇는 한 변수 함수를 쓰는 것은 출처와 같고, 그 함수의 미분 대신 적분 부등식을 쓴다. 출처는 (3)에서 해의 적분이 유계라는 것과 그 적분이 로그만큼 커진다는 것을 견준다. 이 항목은 공간에 대한 적분을 거치지 않고 열핵 모양의 아래쪽 어림을 (1)에 넣는다. (1)–(5)의 증명은 이 사이트에서 썼다."
+    note: "출처는 거리측도공간의 열핵과 르베그 적분으로 적는다. 반응항이 거듭제곱일 때 Lemma 4.1 과 Theorem 3.3 이 (1)과 (4), Theorem 6.2 가 (2), Theorem 6.4 가 (3)에 맞대응한다. (1)에서 처음 값의 열흐름과 해를 잇는 한 변수 함수를 쓰는 것은 출처와 같고, 그 함수의 미분 대신 적분 부등식을 쓴다. 출처는 (3)에서 해의 적분이 유계라는 것과 그 적분이 로그만큼 커진다는 것을 견준다. 이 항목은 해의 적분을 재지 않고 해의 열핵 모양의 아래쪽 어림을 (1)에 넣는다. (1)–(5)의 증명은 이 사이트에서 썼다."
+  - ref: muratov-zhong-threshold-phenomena
+    loc: "1절, p.3"
+    checked: original
+    note: "일차원에서 후지타 지수가 3 이라는 것과, 반응항이 작은 u 에서 u^p 처럼 움직이고 p 가 3 이하이면 처음 값을 아무리 작게 줄여도 번진다는 것을 알려진 사실로 적는다. 출처의 해는 유계이므로 (2), (3)의 폭발이 아니라 번짐이지만 지수를 가르는 값이 같다. 예시 '꼭 후지타 지수일 때 한 점의 판정이 멈추는 곳'의 n = 1, p = 3 이 그 지수이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

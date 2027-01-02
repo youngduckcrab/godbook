@@ -11,9 +11,9 @@ requires: [sir-epidemic-model, final-size-equation, slope-equation-of-a-travelli
 proof: full
 sources:
   - ref: britton-pardoux-stochastic-epidemics
-    loc: "1부 2.1절 식 (2.1.1) (p.22), 식 (2.1.2) (p.24)"
+    loc: "1부 2.1절 식 (2.1.1) (p.22), 식 (2.1.2) (p.24), 식 (2.1.3)과 그 뒤의 문단, Exercise 2.1.1 (p.25)"
     checked: original
-    note: "출처에서 가져온 것은 공간을 두지 않은 SIR 방정식 (2.1.1)과 최종 규모의 식 (2.1.2)이다. 출처의 λ 가 이 항목의 β 이다. 감염된 쪽에 확산을 더한 방정식에 대한 (1)–(5)의 진술과 증명은 이 사이트에서 썼다."
+    note: "출처에서 가져온 것은 공간을 두지 않은 SIR 방정식 (2.1.1)과 최종 규모의 식 (2.1.2)이다. 출처의 λ 가 이 항목의 β 이다. Exercise 2.1.1 은 (2.1.2)의 양수인 해가 하나뿐임을 보이는 문제이다. p.25 는 백신으로 처음에 면역인 사람이 어떤 비율을 넘으면 유행이 없다고 적으며, 예시 '단위를 붙인 빠르기'에서 백신으로 s₀ 을 낮추는 것과 같은 발상이다. 감염된 쪽에 확산을 더한 방정식에 대한 (1)–(5)의 진술과 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,9 @@ requires: [competitive-lotka-volterra-classification, comparison-for-reaction-di
 proof: full
 sources:
   - ref: kenne-sign-of-the-wave-speed
-    loc: "1절 식 (1.1) (p.1), 식 (1.2)–(1.4) (p.2), Theorem 1.1 (p.3), 5절 Proposition 5.1 (p.15), Proposition 5.2와 그 뒤 (p.16)"
+    loc: "1절 식 (1.1) (p.1), 식 (1.2)–(1.4) (p.2), Theorem 1.1 (p.3), 3절 Theorem 3.1 (p.5), 5절 Proposition 5.1 (p.15), Proposition 5.2와 그 뒤 (p.16)"
     checked: original
-    note: "출처의 k 가 이 항목의 α 이고, 좌표 ξ = x − ct 와 양 끝의 상태, 빠르기의 부호의 뜻은 이 항목과 같다. Proposition 5.1 이 (3), Proposition 5.2 가 (4)이고, (5)의 논증은 출처가 Proposition 5.2 뒤에서 d = 1 일 때 빠르기가 0 이라고 한 것과 같다. 출처는 빠르기가 하나뿐이라는 것을 Theorem 3.1 (p.5)로 쓰고, 이 항목은 그것을 가정으로 둔다. 직관에서 말한 빠르기의 부호의 정리는 Theorem 1.1이다. (6)은 이 사이트에서 썼다."
+    note: "출처의 k 가 이 항목의 α 이고, 좌표 ξ = x − ct 와 양 끝의 상태, 빠르기의 부호의 뜻은 이 항목과 같다. Proposition 5.1 이 (3), Proposition 5.2 가 (4)이고, (5)의 논증은 출처가 Proposition 5.2 뒤에서 d = 1 일 때 빠르기가 0 이라고 한 것과 같다. 출처는 빠르기가 하나뿐이라는 것을 Theorem 3.1 로 쓰고, 이 항목은 그것을 가정으로 둔다. 직관에서 말한 빠르기의 부호의 정리는 Theorem 1.1이다. (6)은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

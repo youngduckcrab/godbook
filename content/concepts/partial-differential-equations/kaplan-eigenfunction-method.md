@@ -10,9 +10,9 @@ summary: 유계 영역에서 벽의 값이 0 인 방정식의 해가 유한한 �
 requires: [reaction-diffusion-on-bounded-domains, reaction-diffusion-equation, connected-space, boundary-continuity-by-barriers, dirichlet-eigenvalues-of-a-bounded-open-set, first-dirichlet-eigenfunction, bounds-for-dirichlet-eigenfunctions, dirichlet-heat-kernel-of-a-domain, slope-inequalities-for-convex-functions, iterated-integrals-on-open-sets, parameter-integrals-over-open-sets, improper-integral, maximal-solutions-of-reaction-diffusion-equations, reflection-method-for-reaction-diffusion, invariant-rectangles-for-reaction-diffusion-systems]
 sources:
   - ref: meglioli-punzo-semigroup-criteria
-    loc: "1절, Theorem 3.3을 소개하는 문단과 그 증명의 생각 (pp.2–3)"
+    loc: "1절, Theorem 3.3을 소개하는 문단과 그 증명의 생각 (pp.2–3), 3절 Remark 3.4 (p.14), 4절 Lemma 4.1 의 증명 (pp.18–19)"
     checked: original
-    note: "출처는 볼록하고 단조증가인 반응항에서, 처음 값을 열흐름으로 옮긴 것의 크기가 어떤 값 이상이면 폭발한다고 하고 볼록성에서 수 하나의 미분부등식을 끌어낸다. 이 항목은 열흐름 대신 첫째 고유함수로 평균을 낸다. 미분부등식을 적분해 시각의 상계를 얻는 생각은 같다. (1)–(5)의 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 볼록하고 단조증가인 반응항에서, 처음 값을 열흐름으로 옮긴 것의 크기가 어떤 값 이상이면 폭발한다고 하고 볼록성에서 수 하나의 미분부등식을 끌어낸다. 이 항목은 열흐름 대신 첫째 고유함수로 평균을 낸다. 미분부등식을 적분해 시각의 상계를 얻는 생각은 같고, 출처에서는 Lemma 4.1 의 증명이 그 적분을 한다. Remark 3.4 는 고정한 처음 값에 큰 수를 곱하면 폭발한다는 것이며 (3)과 같은 발상이다. (1)–(5)의 진술과 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
