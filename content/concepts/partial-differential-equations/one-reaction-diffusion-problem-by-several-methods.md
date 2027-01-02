@@ -11,13 +11,13 @@ requires: [reaction-diffusion-equation, reaction-diffusion-on-bounded-domains, m
 proof: full
 sources:
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 13, Stability of the zero steady state (p.71), Time maps and linearized stability (pp.74–75)"
+    loc: "Chapter 13, Steady states (p.69), Stability of the zero steady state (p.71), Time maps and linearized stability, Theorem 13.3 과 그 증명 (pp.74–77)"
     checked: original
-    note: "출처는 구간 (0, X) 에서 0 인 정상해가 (π/X)² < f′(0) 일 때 정확히 선형으로 불안정하다고 적는다. (1)과 (2)의 길이 π 가 f′(0) = 1 일 때의 이 문턱이다. 출처의 길이 함수는 왼쪽 끝의 기울기로 정상해를 나타내고, 이 항목은 최댓값으로 나타낸다."
+    note: "출처는 구간 (0, X) 에서 0 인 정상해가 (π/X)² < f′(0) 일 때 정확히 선형으로 불안정하다고 적는다. (1)과 (2)의 길이 π 가 f′(0) = 1 일 때의 이 문턱이다. 출처의 길이 함수는 왼쪽 끝의 기울기로 정상해를 나타내고, 이 항목은 최댓값으로 나타낸다. 출처의 Theorem 13.3 은 길이 함수가 기울기에 대하여 늘어나면 첫째 고윳값이 0 이상이라는 것이다. (4)는 길이 함수를 거치지 않고 고윳값이 양수임을 적분의 비로 보인다. p.69 에 X = π, f(y) = y 일 때의 정상해 sin x 가 있고, 반례 '길이가 꼭 문턱이면'의 선형 방정식에서 줄지 않는 해와 같은 대상이다."
   - ref: langtangen-linge-finite-difference-computing
-    loc: "5.6.3절 pp.464–467"
+    loc: "5.4.2절 Picard iteration 문단 (p.454), 5.6.3절 pp.464–467"
     checked: original
-    note: "출처는 공간이 없는 로지스틱 방정식을 u′ = u 와 u′ = −u² 으로 나누어 풀고, 오래 지난 뒤의 값이 큰 간격에서 20–30% 어긋난다고 적는다. (8)도 분할이 오래 지난 뒤의 값을 어긋나게 한다는 것이지만, 나누는 것은 확산과 반응이고 두 부분을 모두 정확히 푼다."
+    note: "출처는 공간이 없는 로지스틱 방정식을 u′ = u 와 u′ = −u² 으로 나누어 풀고, 오래 지난 뒤의 값이 큰 간격에서 20–30% 어긋난다고 적는다. (8)도 분할이 오래 지난 뒤의 값을 어긋나게 한다는 것이지만, 나누는 것은 확산과 반응이고 두 부분을 모두 정확히 푼다. 5.4.2절은 차분한 비선형 경계값 문제에서 앞 단계의 값을 넣고 선형 연립방정식을 되풀이해 푼다. (5)는 차분하기 전의 미분방정식에서 같은 생각을 쓰며, 양변에 V 를 더해 순서가 지켜지게 한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

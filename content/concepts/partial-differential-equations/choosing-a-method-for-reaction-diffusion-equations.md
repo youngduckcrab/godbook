@@ -12,11 +12,15 @@ sources:
   - ref: laugesen-spectral-theory-pde
     loc: "Chapter 13, Steady states, Linearized PDE (pp.69–70), Stability of the zero steady state (p.71), Time maps and linearized stability (pp.74–75)"
     checked: original
-    note: "출처는 구간의 정상해를 선형화한 작용소의 첫째 고윳값과 길이 함수로 살핀다. 표에서 구간의 정상해의 수와 안정성을 묻는 두 줄이 이 차례를 따른다. 출처의 길이 함수는 왼쪽 끝의 기울기의 함수이고, 이 사이트의 것은 최댓값의 함수이다. (1)–(3)의 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 구간의 정상해의 안정성을 선형화한 작용소의 첫째 고윳값의 부호로 정하고(p.70), 길이 함수가 늘어나는지 줄어드는지로 그 부호를 판정한다(p.75). 표에서 정상해의 안정성을 묻는 줄이 이 가운데 첫째 것에 해당한다. 표는 길이 함수를 안정성이 아니라 정상해의 수를 세는 데 쓴다. 출처의 길이 함수는 왼쪽 끝의 기울기의 함수이고, 이 사이트의 것은 최댓값의 함수이다. p.69 에 X = π, f(y) = y 일 때의 정상해 sin x 가 있고, 반례 '등호에서는 누르기가 듣지 않는다'와 같은 대상이다. (1)–(3)의 진술과 증명은 이 사이트에서 썼다."
   - ref: langtangen-linge-finite-difference-computing
     loc: "5.1.11절의 상자 'Explicit vs implicit treatment of nonlinear terms', p.435; 5.6.4절 pp.467–468"
     checked: original
     note: "p.435 는 반응항을 양함수로 다루면 대개 시각의 간격에 더 엄한 조건이 생긴다고 적는다. 5.6.4절은 확산을 θ-방법으로, 반응을 양함수 방법으로 나누어 푸는 차례를 적는다. 표의 수치 방법의 줄에서 견주는 두 길이다."
+  - ref: krause-et-al-turing-systems
+    loc: "2절 (a)의 끝, p.5"
+    checked: original
+    note: "선형 이론은 실수부가 양수인 물결이 처음에 자란다는 것까지 말해 주고 오랜 뒤의 모양은 예측하지 못한다고 적는다. 표에서 고른 상태가 무너져 무늬가 되는지를 묻는 줄의 막히는 곳에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

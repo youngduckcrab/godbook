@@ -13,15 +13,27 @@ sources:
   - ref: laugesen-spectral-theory-pde
     loc: "Chapter 13, Linearized PDE (pp.69–70), Stability of the zero steady state (p.71)"
     checked: original
-    note: "출처는 첫째 고윳값이 0 이상이면 선형화한 방정식의 해가 유계로 남으므로 정상해가 선형으로 안정하다고 부른다. (1)은 그 고윳값이 0 인 두 방정식으로, 원래 방정식에서는 이것만으로 안정한지 알 수 없다는 것을 보인다. 두 예와 증명은 이 사이트에서 골랐다."
+    note: "출처는 첫째 고윳값이 0 이상이면 선형화한 방정식의 해가 유계로 남으므로 정상해가 선형으로 안정하다고 부른다. (1)은 그 고윳값이 0 인 두 방정식으로, 원래 방정식에서는 이것만으로 안정한지 알 수 없다는 것을 보인다."
   - ref: garnier-giletti-hamel-roques-inside-dynamics
-    loc: "1절의 (A) Monostable 의 예와 pulled, pushed 의 정의 (pp.2–3)"
+    loc: "1절의 (A) Monostable 의 예와 pulled, pushed 의 정의 (pp.2–3), 2.1절 Remark 1 의 b) (p.7)"
     checked: original
-    note: "출처는 f(u) = u(1 − u)(1 + au) 를 단안정형의 예로 들고, 밀린 진행파의 빠르기는 앞쪽 끝의 움직임이 아니라 전체가 정한다고 설명한다. (2)는 a = 8 일 때를 계산한 것이다."
+    note: "출처는 f(u) = u(1 − u)(1 + au) 를 단안정형의 예로 들고, 밀린 진행파의 빠르기는 앞쪽 끝의 움직임이 아니라 전체가 정한다고 설명한다. Remark 1 의 b) 는 이 반응항의 가장 느린 빠르기가 0 ≤ a ≤ 2 이면 2, a > 2 이면 √(2/a) + √(a/2) 라고 문헌에서 인용하여 적는다. (2)의 5/2 는 a = 8 일 때의 값이고, 반례 '방법이 무너져도 결론은 맞을 수 있다'의 반응항은 a = 2 인 것이다."
   - ref: langtangen-linge-finite-difference-computing
-    loc: "5.1.11절의 상자 'Explicit vs implicit treatment of nonlinear terms', p.435; 5.6.3절 pp.466–467"
+    loc: "5.1.11절의 상자 'Explicit vs implicit treatment of nonlinear terms', p.435; 3.3.4절 식 (3.54)–(3.58), pp.280–281; 3.3.10절 p.288; 5.6.3절 pp.466–467"
     checked: original
-    note: "p.435 는 반응항을 양함수로 다루면 대개 시각의 간격에 더 엄한 조건이 생긴다고 적고, pp.466–467 은 로지스틱 방정식을 나누어 풀면 오래 지난 뒤의 값이 어긋난다고 적는다. (3)과 (10)이 같은 종류의 일이다. 구체적인 값과 증명은 이 사이트의 것이다."
+    note: "p.435 는 반응항을 양함수로 다루면 대개 시각의 간격에 더 엄한 조건이 생긴다고 적고, pp.466–467 은 로지스틱 방정식을 나누어 풀면 오래 지난 뒤의 값이 어긋난다고 적는다. (3)과 (10)이 같은 종류의 일이다. 3.3.4절은 반응이 없는 확산 방정식을 양함수로 풀 때 물결 하나에 곱해지는 수 1 − 4F sin²p 를 구하고, 시각의 간격이 자리의 간격의 제곱의 절반(확산계수가 1 일 때) 이하여야 한다는 조건을 얻는다. 3.3.10절은 격자에서 가장 짧은 물결에 걸음마다 1 − 4F 가 곱해진다고 적는다. (4)의 b_m 이 이 물결의 크기이고, 곱해지는 수에 반응에서 온 항이 더해진다."
+  - ref: krause-et-al-turing-systems
+    loc: "2절 (a)의 끝, p.5"
+    checked: original
+    note: "출처는 아임계인 경우에 고르지 않은 평형해가 균일한 평형점에서 갈라져 나오지 않고 떨어진 곳에 있으며, 선형 분석은 어떤 무늬가 나타날지를 거의 알려 주지 않는다고 적는다. (11)이 슈나켄베르크 모형에서 이 경우이다. 출처는 계산 없이 설명한다."
+  - ref: gambino-lupo-sammartino-schnakenberg
+    loc: "1절 (p.2), 2.1절 (pp.10–11)"
+    checked: original
+    note: "교차확산이 있는 슈나켄베르크 모형에서 튜링 분기가 아임계이면 무늬의 크기가 0 에서 자라지 않고 유한한 크기로 뛴다고 적고(p.2), 이력 현상을 계산으로 보인다(pp.10–11). (11)은 교차확산이 없는 일차원의 경우에, 문턱 바로 위에서 평형점 가까이에 작은 무늬가 없다는 것을 말한다."
+  - ref: muratov-zhong-threshold-phenomena
+    loc: "1절, p.3"
+    checked: original
+    note: "온 직선에서 처음 값을 한 매개변수로 키울 때 해의 운명이 갈리는 값을 묻는다. 예시 '폭발의 문턱은 어디인가'와 같은 물음이다. 출처가 가르는 것은 사라짐과 번짐이고, 예시가 가르는 것은 구간에서의 사라짐과 폭발이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
