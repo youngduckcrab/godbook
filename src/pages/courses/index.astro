@@ -1,11 +1,20 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { loadAll, url, LEVEL, COURSE_STATUS } from '../../lib/site';
 const { courses, sequence, unitsOf } = await loadAll();
+const guides = await getCollection('guides');
 ---
 <Base title="강의" search={false}>
   <h1>강의</h1>
   <p class="lead">항목을 읽는 순서대로 엮은 학습 경로입니다. 읽은 항목은 이 브라우저에 기록됩니다.</p>
+  {guides.map((g) => (
+    <div class="card">
+      <div class="badges"><span class="badge kind">길잡이</span></div>
+      <h3><a href={url(`/guides/${g.id}/`)}>{g.data.title}</a> <span class="en small">{g.data.title_en}</span></h3>
+      <p>{g.data.summary}</p>
+    </div>
+  ))}
   {courses.map((c) => {
     const ids = sequence(c.id).map((x) => x.id);
     return (

@@ -101,4 +101,34 @@ const exercises = defineCollection({
   }).strict(),
 });
 
-export const collections = { concepts, sources, courses, units, exercises };
+// 길잡이: 이미 있는 강의와 단원을 공부할 순서로 묶은 안내. 단원은 '강의 id/두 자리 번호'로 적고 링크는 쪽에서 만든다.
+const unitRef = z.string().regex(/^[a-z0-9-]+\/\d\d$/);
+const guides = defineCollection({
+  loader: markdown({ pattern: '*.md', base: './content/guides', generateId: ({ entry }) => base(entry) }),
+  schema: z.object({
+    title: z.string(),
+    title_en: z.string(),
+    summary: z.string(),
+    stages: z.array(z.object({
+      title: z.string(),
+      optional: z.boolean().default(false),
+      note: z.string().optional(),
+      courses: z.array(z.object({
+        course: z.string(),
+        why: z.string(),
+        core: z.array(unitRef).default([]),
+        more: z.array(unitRef).default([]),
+      }).strict()).min(1),
+    }).strict()).min(1),
+    topics: z.array(z.object({
+      topic: z.string(),
+      units: z.array(unitRef).min(1),
+      items: z.array(z.string()).default([]),
+      note: z.string().optional(),
+    }).strict()).min(1),
+    gaps: z.array(z.object({ topic: z.string(), note: z.string() }).strict()).default([]),
+    updated: z.coerce.date(),
+  }).strict(),
+});
+
+export const collections = { concepts, sources, courses, units, exercises, guides };

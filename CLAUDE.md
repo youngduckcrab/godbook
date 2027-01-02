@@ -56,6 +56,7 @@ content/
   courses/<강의>/index.md   강의 층. 강의 소개와 상태.
   courses/<강의>/NN-이름.md  단원. 읽을 항목의 순서(concepts)와 항목을 잇는 글.
   exercises/<강의>/NN-이름.md 단원별 연습문제 (단원 파일과 같은 이름).
+  guides/<id>.md            길잡이. 이미 있는 강의와 단원을 공부할 순서로 묶은 안내. 새 정의나 정리를 두지 않는다.
   fields.yaml               분야 목록 (MSC 2020 대분류).
 docs/                       역할별 지침과 이 사이트의 표기·약속.
 templates/                  새 파일을 만들 때 복사할 틀.

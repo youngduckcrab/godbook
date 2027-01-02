@@ -1,0 +1,74 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Markdown from '../../components/Markdown.astro';
+import { loadAll, url, unitSlug, unitNo } from '../../lib/site';
+export async function getStaticPaths() {
+  return (await getCollection('guides')).map((g) => ({ params: { guide: g.id }, props: { guide: g } }));
+}
+const { guide } = Astro.props;
+const { byId, courses, units } = await loadAll();
+const course = (id) => courses.find((c) => c.id === id);
+const unit = (ref) => units.find((u) => u.id.startsWith(ref + '-'));
+const unitUrl = (u) => url(`/courses/${u.id.split('/')[0]}/${unitSlug(u.id)}/`);
+const d = guide.data;
+const coreIds = [...new Set(d.stages.flatMap((s) => s.courses.flatMap((c) => c.core.flatMap((r) => unit(r).data.concepts))))];
+const coreCount = d.stages.reduce((n, s) => n + s.courses.reduce((m, c) => m + c.core.length, 0), 0);
+---
+<Base title={d.title} description={d.summary}>
+  <p class="small"><a href={url('/courses/')}>강의</a> › 길잡이</p>
+  <h1>{d.title} <span class="en">{d.title_en}</span></h1>
+  <p class="lead">{d.summary}</p>
+  <p class="small muted">꼭 볼 단원 {coreCount}개 · 항목 {coreIds.length}개</p>
+  <div><div class="progress" data-progress={coreIds.join(',')}><i></i></div><span class="small muted" data-progress-label></span></div>
+  <div class="prose"><Markdown body={guide.body} /></div>
+
+  <h2 id="order">공부하는 순서</h2>
+  {d.stages.map((s, i) => (
+    <section>
+      <h3>{i + 1}단계. {s.title} {s.optional && <span class="badge">선택</span>}</h3>
+      {s.note && <p>{s.note}</p>}
+      {s.courses.map((c) => (
+        <div class="card">
+          <h3><a href={url(`/courses/${c.course}/`)}>{course(c.course).data.title}</a></h3>
+          <p>{c.why}</p>
+          {[['꼭 볼 단원', c.core], ['더 볼 단원', c.more]].filter(([, refs]) => refs.length).map(([label, refs]) => (
+            <p class="small"><b>{label}</b>{' '}
+              {refs.map(unit).map((u, j) => <>{j > 0 && ' · '}<a href={unitUrl(u)}>{unitNo(u.id)}. {u.data.title}</a></>)}</p>
+          ))}
+        </div>
+      ))}
+    </section>
+  ))}
+
+  <h2 id="topics">주제로 찾기</h2>
+  <div class="prose">
+    <table>
+      <thead><tr><th>주제</th><th>단원</th><th>참고</th></tr></thead>
+      <tbody>
+        {d.topics.map((t) => (
+          <tr>
+            <td>{t.topic}</td>
+            <td>{t.units.map(unit).map((u, j) => <>{j > 0 && <br />}<a href={unitUrl(u)}>{course(u.id.split('/')[0]).data.title} {unitNo(u.id)}. {u.data.title}</a></>)}</td>
+            <td>{t.note}{t.note && t.items.length > 0 && ' '}{t.items.map((id, j) => <>{j > 0 && ', '}<a href={url(`/c/${id}/`)}>{byId.get(id).data.title}</a></>)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  {d.gaps.length > 0 && (
+    <>
+      <h2 id="gaps">아직 없는 것</h2>
+      <div class="prose"><ul>{d.gaps.map((g) => <li><b>{g.topic}.</b> {g.note}</li>)}</ul></div>
+    </>
+  )}
+  <p class="small muted">{d.updated.toISOString().slice(0, 10)}의 내용을 기준으로 만들었습니다.</p>
+</Base>
+
+<style>
+  td, th { text-align: left !important; vertical-align: top; }
+  td:first-child { min-width: 7em; }
+  td:nth-child(2) { min-width: 13em; }
+  td:nth-child(3) { min-width: 12em; }
+</style>
