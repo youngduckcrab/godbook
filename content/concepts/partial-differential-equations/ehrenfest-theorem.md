@@ -11,13 +11,17 @@ requires: [kato-rellich-theorem, unitary-group-of-a-self-adjoint-operator, multi
 proof: full
 sources:
   - ref: cohen-lecture-notes-in-quantum-mechanics
-    loc: "[10.1]–[10.3], pp. 51–53"
+    loc: "[10.1], [10.2], 식 (10.1), (10.2), (10.9)–(10.15), pp. 51–52"
     checked: original
-    note: "위치와 운동량의 평균이 만족하는 식을 견주었다. 출처는 교환자로 계산한다. 무게를 자른 함수로 정의역을 확인하는 증명과 (4)의 어림은 이 사이트에서 썼다."
+    note: "위치와 속도의 평균이 만족하는 식을 견주었다. 출처는 교환자로 계산하며 자기장이 있는 경우까지 적는다. 힘이 일정하면 평균이 고전역학의 식을 정확히 만족한다는 말(식 (10.15))은 (3)의 일차식인 경우와 예시 '고른 힘'에 해당한다. 무게를 자른 함수로 정의역을 확인하는 증명과 (4)의 어림은 이 사이트에서 썼다."
   - ref: komech-lectures-on-quantum-mechanics
-    loc: "§6.3, §6.4, pp. 50–52"
+    loc: "§6.3, §6.4, 식 (6.11), (6.17), (6.20), pp. 50–52"
     checked: original
-    note: "보존되는 양을 해의 미분으로 계산하는 방법을 견주었다."
+    note: "관측량의 평균을 이차형식 (6.17)로 정한다. 퍼텐셜이 한 좌표에 따라 바뀌지 않으면 그 방향의 운동량의 평균이 보존된다는 (6.11)은 (2)의 둘째 식에서 오른쪽이 0 인 경우이고, 출처는 라그랑지안의 대칭에 관한 일반 정리에서 얻는다."
+  - ref: rosu-elementary-quantum-mechanics
+    loc: "5장, Time evolution of the oscillator, 식 (80), (81), p. 98"
+    checked: original
+    note: "하이젠베르크 표현의 운동방정식으로 자리와 운동량의 연산자가 만족하는 식을 적는다. 평균을 취하면 (2)의 두 식이 된다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

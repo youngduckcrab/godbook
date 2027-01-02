@@ -11,13 +11,17 @@ requires: [hermite-functions, complex-l2-and-sobolev-spaces, multiplication-by-u
 proof: full
 sources:
   - ref: rosu-elementary-quantum-mechanics
-    loc: "5장 (pp.89–97), 식 (35)–(66)"
+    loc: "5장 (pp.89–103), 식 (9)–(79), (94)–(115)"
     checked: original
-    note: "출처는 상수 ħ, m, ω 를 둔 채로 합류 초기하함수의 급수를 끊어 에너지 (36)과 고유함수 (38)을 얻고, 이어서 사다리 연산자를 소개한다. 이 항목의 (2)의 완비성, (3)의 정의역, (4)의 증명은 이 사이트에서 썼다."
+    note: "출처는 상수 ħ, m, ω 를 둔 채로 합류 초기하함수의 급수를 끊어 에너지 (36)과 고유함수 (38)을 얻고(pp.91–93), 이어서 사다리 연산자 (39)–(66)을 소개하고 바닥 상태에서 들뜬상태 (79)를 쌓는다(pp.93–98). pp.100–103 은 3차원 조화진동자를 구면좌표로 풀어 에너지 (114)를 얻는데, 그 준위는 예시 '삼차원의 준위'의 것과 같고 이 항목의 (6)은 직교좌표의 곱으로 얻는다. 이 항목의 (2)의 완비성, (3)의 정의역, (4)의 증명은 이 사이트에서 썼다."
   - ref: laugesen-spectral-theory-pde
     loc: "Chapter 3 (pp.22–25)"
     checked: original
     note: "출처의 방정식은 −u″ + x²u = Eu 여서 고윳값이 이 항목의 두 배인 2k + 1 이다. 사다리 연산자는 pp.23–24, 여러 차원에서 곱으로 나누는 것은 p.25 에 있다."
+  - ref: moretti-foundations-of-quantum-mechanics
+    loc: "§2.1, 따름정리 43 (p.26), 예 44 (3) (p.28)"
+    checked: original
+    note: "급히 감소하는 함수를 정의역으로 하는 조화진동자의 작용소가 에르미트 함수의 기저를 고유벡터로 가지므로 본질적으로 자기수반이라고 적는다. 고윳값 ω(n + ½)은 이 항목의 (5)의 것이다. 기저라는 것의 증명은 다른 책으로 미룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

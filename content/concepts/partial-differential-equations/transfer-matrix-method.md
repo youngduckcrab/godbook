@@ -11,9 +11,9 @@ requires: [scattering-by-a-one-dimensional-potential, piecewise-c1-function, gro
 proof: full
 sources:
   - ref: cohen-lecture-notes-in-quantum-mechanics
-    loc: "[32.4], 식 (32.35)–(32.41)"
+    loc: "[32.4] (pp.163–164), 식 (32.35)–(32.41)과 [44.1] (p.215), 식 (44.1)–(44.4)"
     checked: original
-    note: "한 점에 모인 퍼텐셜의 전달행렬을 적고, 행렬의 블록에서 투과 진폭과 반사 진폭을 꺼낸다. 출처는 통로가 여럿인 경우를 블록 행렬로 다루고, 이 항목은 통로가 하나인 경우만 다룬다. (2)–(6)의 진술과 증명은 이 사이트에서 썼다."
+    note: "[32.4]는 한 점에 모인 퍼텐셜의 전달행렬을 적고, 행렬의 블록에서 투과 진폭과 반사 진폭을 꺼낸다. 출처는 통로가 여럿인 경우를 블록 행렬로 다루고, 이 항목은 통로가 하나인 경우만 다룬다. [44.1]은 같은 장벽 둘의 투과 계수를 오가는 길의 진폭을 모두 더한 기하급수로 구하며, 결과 (44.4)는 (3)의 식과 같은 꼴이다. 출처의 위상은 사인으로, 이 항목의 위상은 코사인으로 들어간다. 이 항목의 (3)은 행렬을 곱하여 증명한다. (2), (4)–(6)의 진술의 꼴과 증명은 이 사이트에서 썼다."
   - ref: rosu-elementary-quantum-mechanics
     loc: "2장, Rectangular barrier (pp.29–31), 식 (33)–(46)"
     checked: original

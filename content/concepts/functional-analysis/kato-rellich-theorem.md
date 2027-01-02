@@ -11,9 +11,13 @@ requires: [unbounded-self-adjoint-operators, hilbert-space, invertible-operators
 proof: full
 sources:
   - ref: simon-kato-work-on-quantum-mechanics
-    loc: "§7, 정리 7.3 과 설명, 증명의 1단계, pp. 61–62"
+    loc: "§7, 정리 7.3 과 Remark 2–4, pp. 61–62"
     checked: original
-    note: "출처는 상대 유계 (7.3)과 합의 자기수반성을 적고, ‖B(A ± iκ)⁻¹‖ < 1 과 노이만 급수로 증명한다. 상수가 1 일 때의 예 B = −A 도 설명 4 에 있다. (1)의 증명은 이 방법을 따르고, (2)와 (3)의 증명은 이 사이트에서 썼다."
+    note: "출처는 상대 유계 (7.7)과 합의 자기수반성을 적고, ‖B(A ± iκ)⁻¹‖ < 1 과 노이만 급수로 증명한다(식 (7.8)–(7.10)). 심에 관한 (2)도 정리 7.3 에 들어 있고, 두 그래프 노름이 동치라는 것으로 증명한다. 상수가 1 일 때의 예 B = −A 는 Remark 4 에 있다. (1)의 증명은 출처의 방법을 따르고, (2)와 (3)의 증명은 이 사이트에서 썼다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "17장, Example: selfadjointness for Schrödinger operators, pp. 105–106"
+    checked: original
+    note: "유계인 실수값 퍼텐셜을 더한 슈뢰딩거 작용소가 H² 에서 자기수반이라는 것을 수반의 정의역을 직접 구하여 증명한다. 예시 '유계인 퍼텐셜'과 같은 결과이고, 이 항목은 (5)에서 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

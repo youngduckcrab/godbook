@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "벽에서 파동함수가 0이라는 조건의 근거로만 쓴다. 영상으로 해를 만드는 (1)–(4)의 진술과 증명은 이 사이트에서 썼다."
   - ref: jakobsen-introduction-to-pdes
-    loc: "11.3.2절 The heat equation on a finite interval, 식 (739), (740)과 그 뒤의 문단 (p.209)"
+    loc: "11.3.2절 The heat equation on a finite interval, 식 (739), (740)과 그 뒤의 문단 (p.209); 11.2.1절 The heat equation on a semi-infinite interval, 식 (692)–(695) (pp.201–202)"
     checked: original
-    note: "열방정식에서 구간의 핵을 영상의 합과 사인 급수의 두 꼴로 적는다. (2)는 슈뢰딩거 방정식에서 이에 대응하는 등식을, 핵이 아니라 처음값이 C_c^∞ 인 해에 대하여 증명한 것이다. (3)이 그렇게 하는 까닭이다."
+    note: "열방정식에서 구간의 핵을 영상의 합과 사인 급수의 두 꼴로 적는다. (2)는 슈뢰딩거 방정식에서 이에 대응하는 등식을, 핵이 아니라 처음값이 C_c^∞ 인 해에 대하여 증명한 것이다. (3)이 그렇게 하는 까닭이다. 예시 '영상을 쓸까, 급수를 쓸까'는 출처가 같은 문단에서 시각이 작을 때와 클 때 어느 꼴이 나은지 견주는 것과 같은 발상이다. 11.2.1절의 핵 G(x − s, t) − G(x + s, t) 는 끝의 온도가 0 인 반직선의 것이고, n = 1 일 때 (1)의 q_− 의 핵과 같은 꼴이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

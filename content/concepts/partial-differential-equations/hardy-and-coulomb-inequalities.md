@@ -11,9 +11,9 @@ requires: [complex-l2-and-sobolev-spaces, multiplication-by-unbounded-functions-
 proof: full
 sources:
   - ref: simon-kato-work-on-quantum-mechanics
-    loc: "Section 7, 식 (7.26) (p.67), Proposition 7.7 (1) 의 (7.34) 와 Remark 2 (p.68)"
+    loc: "Section 7, 식 (7.19) (p.64), (7.26) (p.67), Proposition 7.7 (1) 의 (7.34) 와 Remark 2 (p.68), 부록의 식 (A.13) (p.182)"
     checked: original
-    note: "출처의 연산자에는 ½ 이 없어서, 이 항목의 (5)의 경계값 1/8 은 출처에서는 n = 3 일 때 1/4 이다. (7.26)은 반직선의 부등식이고 (7.34)는 여러 차원의 부등식이 가장 좋은 상수를 가졌다는 것이다. 증명과 (2), (3), (4)의 등호는 이 사이트에서 썼다."
+    note: "출처의 연산자에는 ½ 이 없어서, 이 항목의 (5)의 경계값 1/8 은 출처에서는 n = 3 일 때 1/4 이다. (7.26)은 (6)의 반직선의 부등식이고, (7.19)는 3차원, (7.34)는 여러 차원의 부등식이며 상수가 가장 좋다는 것은 Remark 2 에 있다. 차를 제곱의 적분으로 적는 (A.13)은 n = 3 일 때 (1)의 증명에 쓴 등식과 같다. (2), (3)과 (4)의 등호, 그리고 모든 함수로 넓히는 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

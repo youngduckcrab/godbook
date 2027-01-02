@@ -11,7 +11,7 @@ requires: [local-existence-for-the-nonlinear-schrodinger-equation, global-soluti
 proof: full
 sources:
   - ref: holmer-roudenko-blow-up-cubic-nls
-    loc: "2절, 일반적인 거듭제곱의 방정식과 질량 임계인 경우의 주, p.8–11"
+    loc: "2절, 식 (2.1), p.8; 주 2.4, p.10–11"
     checked: original
     note: "출처에서 가져온 것은 방정식과, 질량 임계인 거듭제곱에서는 바닥상태의 질량이 문턱이 된다는 배경이다. 변환의 식과 (1)–(4)의 계산은 이 사이트에서 썼다."
 status: reviewed

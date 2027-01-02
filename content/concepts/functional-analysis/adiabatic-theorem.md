@@ -11,9 +11,13 @@ requires: [unbounded-self-adjoint-operators, hilbert-space, space-of-bounded-ope
 proof: full
 sources:
   - ref: simon-kato-work-on-quantum-mechanics
-    loc: "§17, 정리 17.2, 17.3 과 증명, pp. 162–165"
+    loc: "§17, 정리 17.2, 17.3 과 증명, pp. 162–165; 베리 위상, p. 166"
     checked: original
-    note: "가토의 단열 진화 W′ = [P′, P]W 와 오차가 1/T 의 크기라는 결과를 여기에서 가져왔다. 고윳값을 따라가는 벡터의 오차를 한 번 적분하는 증명의 꼴과 (3)의 상수는 이 사이트에서 구했다."
+    note: "가토의 단열 진화 W′ = [P′, P]W 와 오차가 1/T 의 크기라는 결과를 여기에서 가져왔다. 출처의 증명도 줄인 분해 작용소를 써서 한 번 부분적분한다((17.34), p. 165). 오차를 T 와 간격으로 적은 (3)의 상수는 이 사이트에서 구했다. 예시 '한 바퀴 돌려도 남는 부호'는 닫힌 길을 따라 W 가 남기는 위상을 적은 p. 166 과 같은 발상이다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[21.2]–[21.5], pp. 104–107; [36.2], pp. 180–181"
+    checked: original
+    note: "시각마다의 고유벡터로 전개한 계수의 방정식에서, 변화가 느리고 이웃한 준위의 간격이 크면 전이를 무시할 수 있다는 조건 (21.14)를 일차의 어림으로 얻는 곳이다. [36.2]는 두 준위가 가장 가까워지는 간격과 속력으로 전이 확률을 적은 란다우–제너의 식 (36.12)를 다룬다. 반례 '준위가 만나면'은 그 해밀토니언에서 간격이 0 인 경우와 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

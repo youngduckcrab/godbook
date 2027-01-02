@@ -1,0 +1,26 @@
+// 예시의 묶음 x₀ = 0, p = 5, s = 1, V = 0. 위: 양 끝의 값이 0 인 구간 (−ℓ, ℓ). 아래: 주기 2ℓ 인 상자. 점선은 직선 위의 해.
+// 주기 상자는 진술 (6)의 합이고, 벽의 해는 (6)을 주기 4ℓ 과 끝 x = ℓ 에 대하여 홀로 되비춘 처음 상태에 쓴 것이다: Σ_m [u(x + 4mℓ) − u(2ℓ − x + 4mℓ)].
+import { view, line, path, math, text, clip, claim, near } from '../lib/fig.mjs';
+const PI = Math.PI; const p = 5; const num = (x, d = 3) => x.toFixed(d).replace(/^-(0\.?0*)$/, '$1').replace('-', '−');
+const u = (x, t) => { const m = 1 + t * t; const a = (x - p * t) ** 2 / 2; if (a / m > 40) return [0, 0]; const r = PI ** -0.25 * m ** -0.25 * Math.exp(-a / m); const h = -Math.atan(t) / 2 + (a * t) / m + p * x - (p * p * t) / 2; return [r * Math.cos(h), r * Math.sin(h)]; };
+const wall = (x, t, l) => { let a = 0; let b = 0; for (let m = -2; m <= 2; m++) { const y = u(x + 4 * m * l, t); const z = u(2 * l - x + 4 * m * l, t); a += y[0] - z[0]; b += y[1] - z[1]; } return [a, b]; }; const per = (x, t, l) => { let a = 0; let b = 0; for (let m = -3; m <= 3; m++) { const y = u(x + 2 * m * l, t); a += y[0]; b += y[1]; } return [a, b]; };
+const sums = (t, l) => { const N = 600; const h = (2 * l) / N; let q = 0; let w = 0; let r = 0; let mw = 0; let mr = 0; let nw = 0; for (let i = 0; i < N; i++) { const x = -l + (i + 0.5) * h; const f = u(x, t); const a = wall(x, t, l); const b = per(x, t, l); q += (f[0] ** 2 + f[1] ** 2) * h; w += ((a[0] - f[0]) ** 2 + (a[1] - f[1]) ** 2) * h; r += ((b[0] - f[0]) ** 2 + (b[1] - f[1]) ** 2) * h; nw += (a[0] ** 2 + a[1] ** 2) * h; mw += x * (a[0] ** 2 + a[1] ** 2) * h; mr += x * (b[0] ** 2 + b[1] ** 2) * h; } return { q, w: Math.sqrt(w), r: Math.sqrt(r), mw, mr, nw }; };
+export default {
+  height: 424,
+  controls: [{ name: 't', label: '시각 t', min: 0, max: 4, step: 0.1, value: 3 }, { name: 'l', label: '구간의 끝 ℓ', min: 6, max: 14, step: 1, value: 10 }],
+  check() {
+    // 다른 길: 구간의 사인함수와 주기 2ℓ 의 지수함수로 처음 상태를 펼쳐 위상을 돌린다
+    for (const [l, t] of [[6, 1.3], [6, 4], [10, 1.5], [10, 2], [10, 3], [14, 3.1]]) { const H = 0.02; const xs = []; for (let x = -l + H / 2; x < l; x += H) if (Math.abs(x) < 7) xs.push([x, ...u(x, 0)]); const at = [-0.8, -0.31, 0.27, 0.52, 0.93].map((r) => r * l); const a = at.map(() => [0, 0]); const b = at.map(() => [0, 0]);
+      const K = Math.ceil((22 * l) / PI); for (let n = 1; n <= K; n++) { const k = (n * PI) / (2 * l); if (Math.abs(k - p) > 7) continue; let c = 0; let d = 0; for (const [x, y, z] of xs) { const f = (Math.sin(k * (x + l)) * H) / l; c += y * f; d += z * f; } const e = (-k * k * t) / 2; const C = c * Math.cos(e) - d * Math.sin(e); const D = c * Math.sin(e) + d * Math.cos(e); at.forEach((x, i) => { const f = Math.sin(k * (x + l)); a[i][0] += C * f; a[i][1] += D * f; }); }
+      for (let n = -2; n <= (12 * l) / PI; n++) { const k = (n * PI) / l; let c = 0; let d = 0; for (const [x, y, z] of xs) { const C = Math.cos(k * x); const S = Math.sin(k * x); c += ((y * C + z * S) * H) / (2 * l); d += ((z * C - y * S) * H) / (2 * l); } const e = (-k * k * t) / 2; at.forEach((x, i) => { const C = Math.cos(k * x + e); const S = Math.sin(k * x + e); b[i][0] += c * C - d * S; b[i][1] += c * S + d * C; }); }
+      at.forEach((x, i) => { const y = wall(x, t, l); const z = per(x, t, l); claim(near(y[0], a[i][0], 1e-4) && near(y[1], a[i][1], 1e-4), `벽이 있는 해 (ℓ = ${l}, t = ${t}, x = ${x})`); claim(near(z[0], b[i][0], 1e-4) && near(z[1], b[i][1], 1e-4), `주기 상자의 해 (ℓ = ${l}, t = ${t}, x = ${x})`); }); }
+    for (const [t, q, w, m, r] of [[1, 1, 0.001, 5, 5], [1.5, 0.975, 0.158, 7.48, 7], [2, 0.5, 0.707, 8.73, 0], [3, 0.013, 0.994, 4.98, -4.75], [4, 0, 1, 0, 0]]) { const s = sums(t, 10); claim(near(s.q, q, 1e-3) && near(s.w, w, 2e-3) && near(s.mw, m, 0.011) && near(s.mr, r, 0.011) && near(s.nw, 1, 1e-6), `예시의 표 t = ${t}: ${JSON.stringify(s)}`); }
+  },
+  draw({ t, l }) {
+    const s = sums(t, l); const o = { 'text-anchor': 'start' }; const X0 = -15; const X1 = 25; const free = Array.from({ length: 401 }, (_, i) => X0 + i / 10); const N = Math.round(l * 36); const xs = Array.from({ length: N + 1 }, (_, i) => -l + (2 * l * i) / N); const sq = ([a, b]) => a * a + b * b; let g = '';
+    const panel = (top, f, name, hard) => { const v = view({ x: [X0, X1], y: [0, 1], left: 12, width: 336, top, ky: 112 }); const P = v.P; g += path([P([-l, 0]), ...xs.map((x) => P([x, sq(f(x, t, l))])), P([l, 0])], 'f1 none', true) + line(P([X0, 0]), P([X1, 0]), 'sm') + path(xs.map((x) => P([x, sq(f(x, t, l))])), 's1') + path(free.map((x) => P([x, sq(u(x, t))])), 's2 dash') + line(P([-l, 0]), P([-l, 1]), hard ? 's0 thick' : 's0 dash') + line(P([l, 0]), P([l, 1]), hard ? 's0 thick' : 's0 dash') + text([v.X(-l), v.Y(0) + 16], '−ℓ') + text([v.X(l), v.Y(0) + 16], 'ℓ') + text([v.X(0), v.Y(0) + 16], '0') + math([v.X(X1) - 4, v.Y(0) + 16], 'x') + text([v.X(l) + 7, v.Y(0.9)], name, o); };
+    panel(36, wall, '끝의 값이 0', true); panel(204, per, '주기 상자', false);
+    return g + line([14, 14], [34, 14], 's1') + text([39, 18], '계산한 |u|²', o) + line([136, 14], [156, 14], 's2 dash') + text([161, 18], '직선 위의 해의 |u|²', o)
+      + text([180, 364], `ℓ = ${l}, t = ${t.toFixed(1)}: 중심이 직선 위에서 pt = ${num(p * t, 1)}`) + text([180, 388], `직선 위의 해가 구간 안에 있을 확률 ${num(s.q)}`) + text([180, 412], `구간 안의 오차: 벽 ${num(s.w)}, 주기 상자 ${num(s.r)}`);
+  },
+};

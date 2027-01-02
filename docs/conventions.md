@@ -156,6 +156,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 라플라스 방정식과 푸아송 방정식 | [`laplace-and-poisson-equations.md`](conventions/laplace-and-poisson-equations.md) |
 | 열방정식 | [`heat-equation.md`](conventions/heat-equation.md) |
 | 파동방정식 | [`wave-equation.md`](conventions/wave-equation.md) |
+| 슈뢰딩거 방정식 | [`schrodinger-equation.md`](conventions/schrodinger-equation.md) |
 | 1계 방정식과 보존법칙 | [`conservation-laws-and-hamilton-jacobi.md`](conventions/conservation-laws-and-hamilton-jacobi.md) |
 | 알고리즘 입문 | [`algorithms-intro.md`](conventions/algorithms-intro.md) |
 | 관계의 폐포와 불 대수 | [`boolean-algebra-and-relations.md`](conventions/boolean-algebra-and-relations.md) |

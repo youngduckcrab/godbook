@@ -10,17 +10,17 @@ summary: 조밀한 부분공간에서만 정의된 작용소의 수반, 대칭, 
 requires: [hilbert-space, space-of-bounded-operators, self-adjoint-operator, hilbert-space-adjoint, dense-subset, orthogonal-decomposition-of-a-hilbert-space, extension-from-a-dense-subspace, spectrum-of-an-operator, spectrum-of-a-self-adjoint-operator, riesz-projection, unitary-groups-and-their-generators, orthonormal-basis-of-a-hilbert-space, fourier-basis-of-square-integral-completion, complex-l2-and-sobolev-spaces, sobolev-functions-on-an-interval, multiplication-by-unbounded-functions-in-l2, fourier-transform-on-l2-of-rn, sobolev-spaces-on-rn-by-fourier]
 sources:
   - ref: moretti-foundations-of-quantum-mechanics
-    loc: "§2.1–2.2, 정의 21, 27, 31, 명제 38, 예 44, pp. 20–27"
+    loc: "§2.1–2.2, 정의 21, 27, 31, 46, 비고 32, 명제 38, 따름정리 43, 예 44, pp. 20–28"
     checked: original
-    note: "수반, 닫힌 작용소, 대칭, 자기수반, 본질적으로 자기수반의 정의를 여기에서 가져왔다. 출처의 내적은 둘째 자리에 대하여 선형이다. 닫힘과 폐포를 수열 대신 ε 로 쓴 것과 번호 붙은 성질의 증명은 이 사이트의 것이다."
+    note: "수반, 닫힌 작용소, 대칭, 자기수반, 본질적으로 자기수반의 정의를 여기에서 가져왔다. 출처는 본질적으로 자기수반인 것을 수반작용소가 자기수반인 것으로 정하고, 대칭작용소에서 그것이 폐포가 자기수반인 것과 같다고 비고 32 (c)에 적는다(p.23). 출처의 내적은 둘째 자리에 대하여 선형이다. 따름정리 43 은 (10)과, 예 44 (1)의 자리의 작용소는 (6)의 (i)과 겹친다. 닫힘과 폐포를 수열 대신 ε 로 쓴 것과 번호 붙은 성질의 증명은 이 사이트의 것이다."
   - ref: laugesen-spectral-theory-pde
-    loc: "18장, 분해집합의 정의와 정리 18.2, 18.3, 18.5, pp. 107–111"
+    loc: "17장, 정리 17.3, 명제 17.4, 보조정리 17.6, pp. 101–106; 18장, 분해집합의 정의와 정리 18.2, 18.3, pp. 107–109"
     checked: original
-    note: "분해집합과 스펙트럼의 정의를 견주었다."
+    note: "분해집합과 스펙트럼의 정의를 견주었다. 수반이 닫혀 있다는 정리 17.3 과 명제 17.4 는 (1)에, 유계인 경우의 보조정리 17.6 은 (7)에, 스펙트럼이 실수라는 정리 18.2 는 (5)의 (i)에, 근사 고유벡터로 스펙트럼을 적는 정리 18.3 은 (5)의 (iii)에 해당한다."
   - ref: simon-kato-work-on-quantum-mechanics
-    loc: "§7, 정리 7.3 뒤의 설명과 증명, pp. 61–62"
+    loc: "§7, 정리 7.3 의 Remark 2, 3, p. 62"
     checked: original
-    note: "출처는 A ± iκ 의 상이 전체인지로 하는 자기수반성의 판정을 가토–렐리히 정리의 증명에 쓴다."
+    note: "A ± iκ 의 상이 전체인지로 하는 자기수반성의 판정을 폰 노이만의 것으로 적고 증명하며, 가토–렐리히 정리의 증명에 쓴다. 이 항목의 (3)의 (i)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,9 @@ requires: [hardy-and-coulomb-inequalities, central-potentials-and-the-radial-equ
 proof: full
 sources:
   - ref: rosu-elementary-quantum-mechanics
-    loc: "6. The hydrogen atom (pp.111–128), 식 (20)–(33) (pp.115–117), 에너지의 식은 p.124"
+    loc: "6. The hydrogen atom (pp.111–128), 식 (20)–(33) (pp.115–117), (55)–(64) (pp.124–126), 1장의 비리얼 정리 (pp.15–16)"
     checked: original
-    note: "출처는 상수를 둔 채로 구면좌표에서 변수를 나누어 세 상미분방정식을 얻는다."
+    note: "출처는 상수를 둔 채로 구면좌표에서 변수를 나누어 세 상미분방정식을 얻고, 에너지의 식 (55)와 라게르 다항식으로 적은 고유함수 (61), (64)를 적는다. 1장의 비리얼 정리는 교환자의 평균으로 얻은 것이고, 퍼텐셜이 거리의 −1 제곱에 비례하면 (4)의 등식이 된다."
   - ref: komech-lectures-on-quantum-mechanics
     loc: "Section 8, Theorem 8.1 (p.63), Section 8.3 (pp.66–67)"
     checked: original
@@ -21,7 +21,11 @@ sources:
   - ref: laugesen-spectral-theory-pde
     loc: "Chapter 3, hydrogen atom (pp.25–26)"
     checked: original
-    note: "출처의 방정식은 −Δu − (2/|x|)u = Eu 여서 에너지가 −1/n² 이다. 중복도 n² 과 고유함수 e^{−r/n}L(r)Y 의 꼴을 증명 없이 적고, p.26 에서 연속 스펙트럼을 언급한다."
+    note: "출처의 방정식은 −Δu − (2/|x|)u = Eu 여서 에너지가 −1/n² 이다. 중복도 n² 과 고유함수 e^{−r/n}L(r)Y 의 꼴을 증명 없이 적고, p.26 에서 연속 스펙트럼을 언급한다. p.25 에 적힌 n = 2 의 고유함수 e^{−r/2}(1 − r/2)는 예시 '$N = 2$인 상태 넷'의 첫째 함수와 같은 꼴이다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[47.3] (pp.237–238), 식 (47.12), (47.13)"
+    checked: original
+    note: "수소 원자의 에너지와 중복도를 적는다. 이 항목의 (2), (3)의 결과에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
@@ -90,6 +94,10 @@ In $\mathbb{R}^3$ let $Z > 0$, $V = -\frac Zr$, $q(u) = \frac12\lVert \mathsf{D}
 같은 간격으로 늘어선 조화진동자의 준위와 달리, 수소의 준위는 위로 갈수록 촘촘해지며 $0$에 모입니다. 멀리서 쿨롱 퍼텐셜이 아주 느리게 약해지므로 얼마든지 넓게 퍼진 상태도 묶일 수 있기 때문입니다. 에너지가 $0$을 넘으면 전자는 원자를 떠납니다. 그런 상태는 고유벡터의 합으로 적을 수 없습니다. (6)이 그것을 말합니다.
 
 중복도 $N^2$은 회전 대칭만으로 설명되는 것보다 큽니다. 회전 대칭은 $l$마다 $2l + 1$개의 상태를 묶어 줄 뿐인데, 쿨롱 퍼텐셜에서는 $l$이 다른 상태들까지 같은 에너지를 갖습니다. 퍼텐셜을 조금만 바꾸어도 이 우연한 겹침은 대개 깨집니다.
+
+:::figure{name="hydrogen-atom-energy-levels" alt="위 그림은 N이 2, l이 0인 상태에서 거리 r의 확률밀도이다. 원점 가까이에 작은 봉우리가 있고 r이 2인 곳에서 0이 된 뒤 큰 봉우리가 있다. 아래 그림은 에너지의 축으로, 준위가 에너지가 커질수록 촘촘해지며 0에 모인다."}
+$Z = 1$이고 상태가 $w_{N,l,m}$일 때 거리 $r$의 확률밀도입니다. $m$에는 상관없습니다. $N$을 키우면 준위가 $0$에 다가가고 전자가 훨씬 먼 곳까지 퍼집니다(가로 눈금이 $N$에 따라 달라집니다). 같은 $N$에서 $l$을 바꾸면 밀도의 모양은 달라지지만 에너지는 그대로입니다. 거리의 평균은 수치로 계산한 값입니다.
+:::
 
 ## 증명
 

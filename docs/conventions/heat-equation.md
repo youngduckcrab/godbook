@@ -128,7 +128,7 @@
 - `tychonoff-nonuniqueness-example` 의 상수는 함수 exp(−t^{−2}) 의 것이다. (1)의 어림의 8 과 1/2 를 최선이라고 적지 않는다.
 - `inhomogeneous-heat-equation-on-rn` 은 열원이 매끄럽거나 횔더 연속일 때이다. 연속이기만 한 열원의 고전적 해를 쓰지 않는다.
 - `convolution-on-rn` 의 f 와 g 는 자리를 마음대로 바꿀 수 없다. 앞이 절대적분가능하고 뒤가 연속이고 유계이다.
-- `fourier-inversion-on-rn` (3)은 함수와 변환이 모두 절대적분가능할 때이고, `plancherel-formula-on-rn` 은 조건 (P) 일 때이다. 𝐋²(ℝⁿ) 전체 위의 변환은 만들지 않았다.
+- `fourier-inversion-on-rn` (3)은 함수와 변환이 모두 절대적분가능할 때이고, `plancherel-formula-on-rn` 은 조건 (P) 일 때이다. 이 강의는 𝐋²(ℝⁿ) 전체 위의 변환을 만들지 않았다. 그것은 슈뢰딩거 방정식의 `fourier-transform-on-l2-of-rn` 에 있다.
 - 라플라스 변환의 유일성(`laplace-transform` (4))은 두 함수가 모두 연속인 시각에서만 값이 같다는 것이고 s 는 실수이다. 복소수의 반전 공식은 없다.
 - `image-method-for-the-heat-equation` 은 벽이 평면이고 조건이 디리클레나 노이만일 때이다. 로뱅 조건에는 영상 하나로 안 된다(`heat-methods-that-fail` (4)).
 - `robin-condition-on-a-half-line` 은 h > 0 이고 안쪽을 향한 미분의 꼴 ∂_1u(0, t) = h u(0, t) 이다. 바깥 법선으로 쓰면 ∂_νu + hu = 0 이다.

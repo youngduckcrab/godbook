@@ -11,9 +11,9 @@ requires: [continuous-on-compact-is-uniformly-continuous, mean-value-theorem, un
 proof: full
 sources:
   - ref: cohen-lecture-notes-in-quantum-mechanics
-    loc: "[27.2]–[27.4], pp. 132–134"
+    loc: "[27.2]–[27.4], 식 (27.10), (27.22)–(27.32), pp. 132–135"
     checked: original
-    note: "섭동의 거듭제곱으로 되풀이 적분한 급수의 꼴을 견주었다. 강한 연속성만 가정한 존재와 유일성, 나머지의 한계, 미분가능성의 증명은 이 사이트에서 썼다."
+    note: "섭동의 거듭제곱으로 되풀이 적분한 급수의 꼴을 견주었다. 시각에 따라 바뀌는 섭동까지 쓸 수 있는 식은 (27.32)이다(p.135). 강한 연속성만 가정한 존재와 유일성, 나머지의 한계, 미분가능성의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

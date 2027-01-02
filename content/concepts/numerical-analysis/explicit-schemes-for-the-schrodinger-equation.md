@@ -13,7 +13,7 @@ sources:
   - ref: dionne-numerical-analysis
     loc: "Multistep Methods 절의 예, init_value_probl.tex:6717-6784"
     checked: original
-    note: "오일러 방법에서는 |1 + hμ| < 1 인 원판이 나온다. 안정 다항식이 −λ² + 1 + 2hμλ 인 방법에서는 크기가 1 인 근이 나오는 hμ 가 허수축의 선분 {ri : −1 ≤ r ≤ 1} 이라고 계산한다. 이 다항식에 hμ = −ikμ 를 넣은 것이 (2)의 근의 방정식과 같다. 출처는 그 영역에 안쪽 점이 없다는 데서 멈춘다. 선분의 끝과 안을 가르는 (2)의 판정과 보존량은 이 사이트에서 썼다."
+    note: "오일러 방법에서는 |1 + hμ| < 1 인 원판이 나온다. 안정 다항식이 −λ² + 1 + 2hμλ 인 방법에서는 크기가 1 인 근이 나오는 hμ 가 허수축의 선분 {ri : −1 ≤ r ≤ 1} 이라고 계산한다. 이 다항식에 hμ = −ikμ 를 넣은 것이 (2)의 근의 방정식과 같다. 출처는 그래서 절대 안정 영역이 비어 있다고 적고, 앞의 예에서 이 방법이 수렴하지 않는 까닭으로 든다. 선분의 끝과 안을 가르는 (2)의 판정과 보존량은 이 사이트에서 썼다."
   - ref: langtangen-linge-finite-difference-computing
     loc: "1.7.1절 Forward-backward discretization, 식 (1.50)–(1.55), p.46–47"
     checked: original
@@ -21,7 +21,7 @@ sources:
   - ref: mennemann-juengel-pml-and-transparent-boundaries
     loc: "2.2절 Wave packets, p.13"
     checked: original
-    note: "고전적 룽게–쿠타 방법을 슈뢰딩거 방정식에 쓰면 조건부로만 안정하고 노름이 정확히 보존되지 않는다는 설명과, 걸음 십만 번 뒤의 노름의 어긋남을 잰 계산이 있다. (3)의 판정은 절대 안정 영역 항목의 계산으로 이 사이트에서 썼다."
+    note: "고전적 룽게–쿠타 방법을 슈뢰딩거 방정식에 쓰면 조건부로만 안정하고 노름이 정확히 보존되지 않는다는 설명과, 조화진동자에서 걸음 십만 번 뒤의 노름의 어긋남을 잰 계산이 있다. 안정하려면 시간의 걸음이 간격의 제곱의 상수배보다 작아야 한다는 것도 다른 논문에서 인용한다. (3)의 판정은 절대 안정 영역 항목의 계산으로 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

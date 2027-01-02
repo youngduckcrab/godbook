@@ -11,9 +11,17 @@ requires: [scattering-by-a-one-dimensional-potential, finite-square-well, comple
 proof: full
 sources:
   - ref: cohen-lecture-notes-in-quantum-mechanics
-    loc: "[30.3], 식 (30.9), (30.10)과 [39.2], 식 (39.12)–(39.15)"
+    loc: "[30.3] (p.144), 식 (30.9), (30.10)과 [39.2] (pp.189–190), 식 (39.12)–(39.15), (39.21)"
     checked: original
-    note: "출처는 퍼텐셜의 세기를 u 로 적고 반사 진폭 r 와 투과 진폭 t = 1 + r 를 적분방정식으로 구한다. u = −g, v = k 로 두면 (4)의 식이다. 출처의 [39.2]는 두 진폭에 음의 부호를 붙여 산란행렬을 적는다. (1)의 부등식과 (2), (5), (6)의 증명은 이 사이트에서 썼다."
+    note: "출처는 퍼텐셜의 세기를 u 로 적고 반사 진폭 r 와 투과 진폭 t = 1 + r 를 적분방정식으로 구한다. u = −g, v = k 로 두면 (4)의 식이다. 출처의 [39.2]는 두 진폭에 음의 부호를 붙여 산란행렬을 적고, 도함수가 뛰는 조건은 (39.21)에 있다. 점 퍼텐셜이 2차원 이상에서는 산란을 일으키지 않는다는 p.144 의 말은 반례 '평면과 공간의 한 점'과 관련된다. (1)의 부등식과 (2), (5), (6)의 증명은 이 사이트에서 썼다."
+  - ref: rosu-elementary-quantum-mechanics
+    loc: "2장, Problem 2.1 (pp.36–38), 식 (75)–(85)"
+    checked: original
+    note: "끌어당기는 점 퍼텐셜에서 도함수가 뛰는 조건으로 하나뿐인 묶인 상태와 반사 계수, 투과 계수를 구한다. 상수를 없애면 이 항목의 (3), (4)와 같다."
+  - ref: simon-kato-work-on-quantum-mechanics
+    loc: "Section 10, Example 10.9 (p.93), 식 (10.17), (10.18)"
+    checked: original
+    note: "−d²/dx² 에 점 퍼텐셜을 더한 것을 한 점의 값의 제곱을 더한 이차형식으로 정한다. 이 항목의 형식 a 와 같은 방법이고, 출처에는 ½ 이 없다. 아래로 유계라는 것은 (1)처럼 한 점의 값을 노름으로 누르는 부등식 (10.17)에서 나온다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

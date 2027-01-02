@@ -11,9 +11,13 @@ requires: [local-existence-for-the-nonlinear-schrodinger-equation, conservation-
 proof: full
 sources:
   - ref: holmer-roudenko-blow-up-cubic-nls
-    loc: "2절, p.8–12"
+    loc: "1절, 정리 1.1, p.2–3; 2절, p.8–11"
     checked: original
-    note: "출처는 보존되는 에너지와 가글리아르도–니런버그 부등식으로 미분의 노름을 누르는 방법(p.11–12)을 ℝᴺ 의 일반적인 거듭제곱에서 쓴다. 문턱은 바닥상태의 양으로 적는다. 이 항목의 (1)은 N = 1 에서 정확한 상수나 셀 수 있는 상수로 적은 것이고, (2)–(4)와 모든 증명은 이 사이트에서 썼다."
+    note: "출처는 보존되는 에너지와 가글리아르도–니런버그 부등식으로 미분의 노름을 누르는 방법(p.11)을 ℝᴺ 의 일반적인 거듭제곱에서 쓴다. 문턱은 바닥상태의 양으로 적는다. 주 2.4(p.10–11)는 질량 임계인 거듭제곱에서 문턱이 바닥상태의 질량이 된다고 적고, (1)의 (iii)은 N = 1 에서 그 경우이다. 이 항목의 (1)은 N = 1 에서 정확한 상수나 셀 수 있는 상수로 적은 것이고, (2)–(4)와 모든 증명은 이 사이트에서 썼다."
+  - ref: besse-et-al-energy-preserving-nls
+    loc: "3절, 주 3, p.6–7"
+    checked: original
+    note: "세제곱 방정식의 해가 모든 시각에 있는 두 경우, 곧 β > 0 이거나 β < 0 이고 처음값의 노름이 작은 경우를 다른 문헌에서 인용해 적는다. 이 항목의 κ 가 β 이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

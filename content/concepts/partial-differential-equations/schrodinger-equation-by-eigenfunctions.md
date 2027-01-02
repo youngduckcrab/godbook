@@ -11,9 +11,13 @@ requires: [unitary-groups-and-their-generators, complex-l2-and-sobolev-spaces, e
 proof: full
 sources:
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 4, Discrete spectral theorem, Hypotheses 와 Theorem 4.1 (pp.28–29); Chapter 5, Dirichlet Laplacian (pp.33–34)"
+    loc: "Chapter 1, Example 1.3 (p.13); Chapter 2, Two dimensions 2. Disk, (a) Dirichlet BC (p.17); Chapter 4, Discrete spectral theorem, Hypotheses 와 Theorem 4.1 (pp.28–29); Chapter 5, Dirichlet Laplacian (pp.33–34); Chapter 15, Spectral decomposition (p.88)"
     checked: original
-    note: "Theorem 4.1 은 콤팩트하게 들어가는 힐베르트 공간 위의 대칭이고 타원인 형식에 고유벡터의 정규직교 기저가 있다는 정리이고, 5장은 그것을 디리클레 라플라시안에 쓴다. 출처는 λ_j + 1 로 밀어서 형식을 양수로 만든다. 여기서는 유계 퍼텐셜까지 넣으려고 β + 1/2 만큼 민다. 출처의 작용소는 −Δ 이고 여기의 작용소는 −½Δ + V 이다. 시간에 따르는 부분 (2)–(5)의 증명은 이 사이트에서 썼다."
+    note: "Theorem 4.1 은 콤팩트하게 들어가는 힐베르트 공간 위의 대칭이고 타원인 형식에 고유벡터의 정규직교 기저가 있다는 정리이고, 5장은 그것을 디리클레 라플라시안에 쓴다. 출처는 λ_j + 1 로 밀어서 형식을 양수로 만든다. 여기서는 유계 퍼텐셜까지 넣으려고 β + 1/2 만큼 민다. 출처의 작용소는 −Δ 이고 여기의 작용소는 −½Δ + V 이다. 고유함수마다 위상을 곱해 더하는 해의 급수는 Example 1.3 에 형식적인 계산으로 있다. 예시 '원판에 갇힌 입자가 출렁이는 주기'는 2장의 원판과 같은 대상이고, 반례 '공간 전체에서는 고유함수가 하나도 없다'는 15장과 같은 대상이다. 시간에 따르는 부분 (2)–(5)의 증명은 이 사이트에서 썼다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[8.3] 절, 식 (8.12)–(8.17), p. 43"
+    checked: original
+    note: "해밀토니언의 고유상태로 처음 상태를 펼치고 저마다 위상을 곱해 더하는 식을 적는다. 단계 2와 단계 3이 이것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,13 @@ requires: [unitary-groups-and-their-generators, complex-l2-and-sobolev-spaces, o
 proof: full
 sources:
   - ref: cohen-lecture-notes-in-quantum-mechanics
-    loc: "[45.1] The Aharonov-Bohm geometry, 식 (45.1)–(45.5) (pp.219–220); [10.6] Definition of currents (p.55); [10.10]의 clean ring 문단 (p.57)"
+    loc: "[9.8] 절 (p.50); [10.6] Definition of currents (p.55); [10.10]의 clean ring 문단 (p.57); [45.1] The Aharonov-Bohm geometry, 식 (45.1)–(45.5) (pp.219–220); [45.2] 식 (45.15)와 그 뒤의 문단 (p.221)"
     checked: original
-    note: "출처는 둘레 L 인 고리에서 주기 조건을 두고 H = (1/2m)(p − eΦ/(cL))² 의 고윳값 (45.5)를 적는다. 함수에 위상을 곱해 일차항을 없애면 해밀토니언은 −½∂² 이 되고 대신 조건이 비틀린다. L = 2π, m = 1 이고 eΦ/c = −θ 일 때가 (2)이다. 흐름이 에너지를 자속으로 미분한 것이라는 (2)의 (iii)은 [10.6]의 정의와 맞는다. p.57 은 돌리기와 뒤집기의 대칭에서 준위가 둘씩 겹치는 까닭을 설명한다. (1)의 정의역 판정과 (3), (4)의 증명은 이 사이트에서 썼다."
+    note: "출처는 둘레 L 인 고리에서 주기 조건을 두고 H = (1/2m)(p − eΦ/(cL))² 의 고윳값 (45.5)를 적는다. 함수에 위상을 곱해 일차항을 없애면 해밀토니언은 −½∂² 이 되고 대신 조건이 비틀린다. L = 2π, m = 1 이고 eΦ/c = −θ 일 때가 (2)이다. 자속이 단위의 정수배만큼 바뀌면 스펙트럼이 되풀이된다는 p.219 의 말은 (1)의 (iii)에 해당한다. 흐름이 에너지를 자속으로 미분한 것이라는 (2)의 (iii)은 [10.6]의 정의와 맞는다. p.57 은 돌리기와 뒤집기의 대칭에서 준위가 둘씩 겹치는 까닭을 설명한다. 반례 '고리를 한 곳에서 막으면 자속은 아무 일도 하지 않는다'는 열린 사슬에서는 벡터 퍼텐셜을 없앨 수 있다는 [9.8]과 같은 발상이고, 투과율이 0 일 때 무한히 깊은 우물이 된다는 p.221 과 같은 대상이다. (1)의 정의역 판정과 (3), (4)의 증명은 이 사이트에서 썼다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "Chapter 2, One dimension 1. Circle (p.15)"
+    checked: original
+    note: "주기 조건을 둔 원의 고유함수 e^{ijx} 와 고윳값 j² 이 있다. θ = 0 인 경우이고, 출처의 고윳값은 −d²/dx² 의 것이므로 여기의 에너지의 두 배이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

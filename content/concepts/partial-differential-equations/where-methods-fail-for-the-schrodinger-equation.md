@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 −d²/dx² + x² + βx⁴ 의 바닥상태의 에너지를 β 의 급수로 적고, 수렴 반지름이 0이라고 말한다. β < 0이면 식이 자기수반작용소를 정하지 않는다는 것은 까닭을 짐작하게 하지만 증명은 아니라고 적고, 계수가 n! 의 크기로 자란다는 식 (3.3)은 다른 논문의 결과로 든다. 이 항목의 g 와 에너지는 β = 2g, 출처의 에너지의 반이다. (4)의 아래쪽 한계 |E_n| ≥ n!/4 와 그 증명은 이 사이트에서 썼다."
   - ref: rosu-elementary-quantum-mechanics
-    loc: "4장 (pp.79–80)"
+    loc: "4장 (pp.79–81)"
     checked: original
     note: "전환점에는 WKB 해가 없고, WKB 해가 전환점에서 발산한다고 적은 곳이다. (5)가 일차함수인 퍼텐셜에서 그것을 에어리 함수와 견준다."
   - ref: mennemann-juengel-pml-and-transparent-boundaries
     loc: "1절 Introduction (p.2)"
     checked: original
-    note: "경계를 잘못 다루면 강한 되비침이 생길 수 있다고 적은 곳이다. (7)의 아래쪽 한계는 이 사이트에서 계산했다."
+    note: "알맞지 않은 이산화는 경계에서 강한 되비침을 만들 수 있다고 적은 곳이다. (7)의 아래쪽 한계는 이 사이트에서 계산했다."
   - ref: holmer-roudenko-blow-up-cubic-nls
     loc: "1절 Introduction (pp.1–2)"
     checked: original

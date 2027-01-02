@@ -11,17 +11,17 @@ requires: [schrodinger-equation-by-eigenfunctions, eigenfunction-expansion-for-t
 proof: full
 sources:
   - ref: rosu-elementary-quantum-mechanics
-    loc: "2장 b. Well of infinite depth, 식 (69)–(74) (pp.35–36)"
+    loc: "2장 b. Well of infinite depth, 식 (69)–(74) (pp.35–36); Problem 2.3, 식 (99)–(114) (pp.43–44)"
     checked: original
-    note: "식 (73), (74)가 ℏ = m = 1, a = ℓ 일 때 (1)의 n = 1 인 경우이다. 출처는 방정식의 해 가운데 양 끝에서 0인 것을 찾는다. 그것이 모두라는 것, 곧 기저를 이룬다는 것은 여기서는 앞 항목의 결과에서 가져온다."
+    note: "식 (73), (74)가 ℏ = m = 1, a = ℓ 일 때 (1)의 n = 1 인 경우이다. 출처는 방정식의 해 가운데 양 끝에서 0인 것을 찾는다. 그것이 모두라는 것, 곧 기저를 이룬다는 것은 여기서는 앞 항목의 결과에서 가져온다. Problem 2.3 은 왼쪽 끝이 0 이 아닌 폭 2a 의 상자에서 같은 준위와 함수를 구한다."
   - ref: cohen-lecture-notes-in-quantum-mechanics
     loc: "[39.1] Hard walls, 식 (39.1)–(39.6) (pp.188–189); [10.5] Definition of generalized forces, 식 (10.30) (p.54)"
     checked: original
     note: "벽 밖의 퍼텐셜을 무한히 크게 하면 벽에서 0이라는 조건이 나온다는 설명이 [39.1]에 있고, 이 항목은 그 조건에서 시작한다. 벽을 dL 만큼 옮길 때 섭동의 대각 성분 (39.6)은 −π²n²/(mL³) 이고, 부호를 바꾸면 (5)의 힘이다. 힘을 −∂H/∂X 로 정하는 것은 식 (10.30)을 따른다."
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 2, 1. Rectangle, (a) Dirichlet BC (pp.16–17)"
+    loc: "Chapter 2, One dimension 2. Interval, (a) Dirichlet BC (p.15); Two dimensions 1. Rectangle, (a) Dirichlet BC (pp.16–17)"
     checked: original
-    note: "직사각형의 디리클레 고유함수와 고윳값이 있다. 출처의 고윳값은 −Δ 의 것이므로 여기의 에너지의 두 배이다."
+    note: "구간과 직사각형의 디리클레 고유함수와 고윳값이 있다. 출처의 고윳값은 −Δ 의 것이므로 여기의 에너지의 두 배이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,9 @@ requires: [quantum-harmonic-oscillator, hermite-functions, hermite-polynomials, 
 proof: full
 sources:
   - ref: cohen-lecture-notes-in-quantum-mechanics
-    loc: "[25.2] The Propagator for a free particle (p.118), 식 (25.6)–(25.7)"
+    loc: "[25.2] The Propagator for a free particle (p.118), 식 (25.6)–(25.7), [25.4] (pp.120–121)"
     checked: original
-    note: "출처는 질량과 진동수를 둔 채로 조화진동자의 전파핵 (25.7)을 적는다. 증명은 이 자리에 없다. sin 이 음수일 때 제곱근의 어느 값을 쓰는지는 이 항목의 (3)에서 따로 정했다. (1)–(6)의 증명은 이 사이트에서 썼다."
+    note: "출처는 질량과 진동수를 둔 채로 조화진동자의 전파핵 (25.7)을 적는다. 증명은 그 자리에 없고, 이차식인 해밀토니언에서 준고전 어림이 정확하다는 것과 그 방법으로 조화진동자의 식을 이끌어 낼 수 있다는 말이 p.121 에 있다. sin 이 음수일 때 제곱근의 어느 값을 쓰는지는 이 항목의 (3)에서 따로 정했다. (1)–(6)의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

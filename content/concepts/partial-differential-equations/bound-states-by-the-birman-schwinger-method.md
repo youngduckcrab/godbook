@@ -11,9 +11,9 @@ requires: [complex-l2-and-sobolev-spaces, sobolev-space-h1-zero, smooth-bump-fun
 proof: full
 sources:
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 16 (pp.93–100)"
+    loc: "Chapter 16 (pp.93–100), Chapter 9 (pp.51–53), 식 (9.1), (9.2)"
     checked: original
-    note: "출처는 퍼텐셜 −2 sech² 하나에서 음의 고윳값과 연속 스펙트럼을 다루며, 방정식에 ½ 이 없다. 이 항목의 비르만–슈윙거 작용소와 (1)–(7)의 진술과 증명은 이 출처를 따르지 않고 이 사이트에서 썼다. 내용은 널리 알려진 것이다."
+    note: "16장은 퍼텐셜 −2 sech² 하나에서 음의 고윳값과 연속 스펙트럼을 다루며, 방정식에 ½ 이 없다. 9장의 레일리 원리와 푸앵카레의 최소최대 공식은 이 항목의 (4), (5)와 같은 꼴인데, 출처는 고유벡터가 기저를 이루는 경우에 적고 이 항목은 음의 고윳값에만 쓴다. 비르만–슈윙거 작용소를 쓰는 (1)–(7)의 증명은 이 출처를 따르지 않고 이 사이트에서 썼다. 내용은 널리 알려진 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

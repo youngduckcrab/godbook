@@ -11,13 +11,13 @@ requires: [schrodinger-equation-and-probability-current, piecewise-c1-function, 
 proof: full
 sources:
   - ref: rosu-elementary-quantum-mechanics
-    loc: "2장, The step potential (pp.24–28), 식 (6)–(17), (23)–(32)"
+    loc: "2장, The step potential (pp.24–29), 식 (6)–(32)"
     checked: original
-    note: "(6)의 계단 퍼텐셜의 반사 진폭과 투과 계수를 이어 붙이는 조건으로 계산하고 R + T = 1 을 확인한다. 높이보다 낮은 에너지에서 R = 1 이라는 계산도 있다. 출처는 질량과 플랑크 상수를 남겨 두고, 이 항목은 둘을 없앤 방정식을 쓴다."
+    note: "(6)의 계단 퍼텐셜의 반사 진폭 (12)와 투과 진폭 (13)을 이어 붙이는 조건으로 계산하고, 반사 계수 (16)과 투과 계수 (17)에서 R + T = 1 을 확인한다(p.26). 두 계수를 확률흐름의 비로 얻는 계산은 p.27 에 있다. 높이보다 낮은 에너지에서 R = 1 이라는 계산과 계단 안으로 스며드는 파동(evanescent wave)은 pp.28–29 에 있다. 출처는 질량과 플랑크 상수를 남겨 두고, 이 항목은 둘을 없앤 방정식을 쓴다."
   - ref: cohen-lecture-notes-in-quantum-mechanics
-    loc: "[31.2], 식 (31.12)–(31.14)"
+    loc: "[31.2] (p.151), 식 (31.12)–(31.14)"
     checked: original
-    note: "들어오는 진폭과 나가는 진폭의 제곱의 합이 같다는 것과, 1차원에서 왼쪽에서 오른쪽으로의 투과가 오른쪽에서 왼쪽으로의 투과와 같다는 것을 말한다. (1)–(5)의 진술과 증명은 이 사이트에서 썼다."
+    note: "들어오는 진폭과 나가는 진폭의 제곱의 합이 같다는 것과, 1차원에서 왼쪽에서 오른쪽으로의 투과가 오른쪽에서 왼쪽으로의 투과와 같다는 것을 말한다. 이 항목의 (3), (4)와 같은 내용이다. 일반의 퍼텐셜에 대한 (1)–(5)의 진술의 꼴과 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

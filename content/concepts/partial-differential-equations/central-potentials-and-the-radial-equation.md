@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 일반의 차원 ν 에서 전개와 반지름 방향의 연산자를 증명 없이 적는다. ν = 3 을 넣고 ½ 을 곱하면 이 항목의 (1), (2)의 꼴이다."
   - ref: komech-lectures-on-quantum-mechanics
-    loc: "Section 8.1 (pp.63–65), Section 8.3, 식 (8.21)–(8.26) (p.66)"
+    loc: "Section 8.1 (pp.63–65), Section 8.2, 식 (8.13)–(8.18) (p.65), Section 8.3, 식 (8.21)–(8.26) (p.66)"
     checked: original
-    note: "출처는 변수분리의 보조정리 8.5 를 형식적인 증명(Formal Proof)으로 적고, 원점에서 지수가 음수인 해를 유한한 에너지의 조건으로 버린다. 이 항목의 (1)의 완비성과 (3), (4)의 증명은 이 사이트에서 썼다."
+    note: "출처는 변수분리의 보조정리 8.5 를 형식적인 증명(Formal Proof)으로 적고, 구면좌표의 라플라시안을 8.2 에서 계산하며, 원점에서 지수가 음수인 해를 유한한 에너지의 조건으로 버린다. 이 항목의 (1)의 완비성과 (3), (4)의 증명은 이 사이트에서 썼다."
   - ref: cohen-lecture-notes-in-quantum-mechanics
-    loc: "[33] Scattering in a spherical geometry (p.168)"
+    loc: "[33] Scattering in a spherical geometry (p.168), [47.1] (pp.236–237), 식 (47.1)–(47.8)"
     checked: original
-    note: "출처는 u(r) = rR(r) 로 놓으면 1차원 방정식이 되고 u(0) = 0 을 경계조건으로 쓴다고 적는다."
+    note: "출처는 u(r) = rR(r) 로 놓으면 1차원 방정식이 되고 u(0) = 0 을 경계조건으로 쓴다고 적는다. [47.1]은 원심 퍼텐셜을 더한 유효 퍼텐셜로 같은 방정식을 적는다."
+  - ref: rosu-elementary-quantum-mechanics
+    loc: "5장, The 3D HO (pp.100–103), 식 (101)–(115), 6장, Solution for the radial part (pp.124–125)"
+    checked: original
+    note: "두 곳에서 모두 거리를 곱한 함수로 바꾸어 반지름 방정식을 얻고, 원점에서 두 지수 l + 1 과 −l 가운데 앞의 것을 고른다. p.125 는 모든 l 에서 원점의 값이 0 이라고 적는다. 3차원 조화진동자의 풀이는 예시 '조화진동자를 거리로 풀기'의 함수를 포함한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
