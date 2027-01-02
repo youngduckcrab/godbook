@@ -1,0 +1,10 @@
+type: paper
+authors: [Paz Hashash]
+title: "L¹-Contraction Property of Entropy Solutions for Scalar Conservation Laws with Minimal Regularity Assumptions on the Flux"
+edition: arXiv:2405.14565v2
+year: 2024
+url: https://arxiv.org/abs/2405.14565
+arxiv: "2405.14565"
+access: open
+license: CC BY 4.0
+note: "유량이 자리에도 따르고 국소 립시츠이기만 한 경우의 변수 겹치기 증명을 자세히 적는다. 르베그 점을 쓰는 자리를 이 사이트에서는 평행이동의 연속으로 바꾼다. PDF(25쪽, sha256 b40ef20493b3f9302ed89b994aef6634b5ac0b1d287d01c21de4afc99e6a10f4)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."
