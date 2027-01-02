@@ -11,7 +11,7 @@ requires: [certainty-equivalent, higher-derivative, derivative, derivative-rules
 proof: full
 sources:
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Choice/Utility/RiskAversion.lean, absoluteRiskAversion 74행, relativeRiskAversion 78행, absoluteRiskAversion_affine 91행, absoluteRiskAversion_caraUtility 110행, absoluteRiskAversion_crraUtility 149행, relativeRiskAversion_crraUtility 163행, absoluteRiskAversion_log 170행"
+    loc: "MathFinLib/Choice/Utility/RiskAversion.lean, absoluteRiskAversion 74행, relativeRiskAversion 78행, absoluteRiskAversion_affine 91행, absoluteRiskAversion_caraUtility 110행, absoluteRiskAversion_crraUtility 149행, relativeRiskAversion_crraUtility 163행, absoluteRiskAversion_log 170행, relativeRiskAversion_log 178행"
     checked: original
     note: "두 위험회피도의 정의와, 아핀변환에서 바뀌지 않는다는 것, 지수·거듭제곱·로그 효용함수에서의 값이 있다. (2), (3), (4) 가운데 효용함수에서 위험회피도를 구하는 방향이 이것이다. 거꾸로의 방향과 (1)은 도함수의 비로 증명한다."
 status: reviewed

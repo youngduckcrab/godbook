@@ -11,13 +11,13 @@ requires: [multi-period-market, fundamental-theorem-multi-period, arbitrage-free
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MartingalePricingDiscreteModels.pdf, 2.3 의 Example 10 (An Incomplete Market) (p.17–18)"
+    loc: "MartingalePricingDiscreteModels.pdf, 3 Examples 의 Example 10 (An Incomplete Market) (p.17–18)"
     checked: original
     note: "출처의 예는 상태 아홉, 자산 셋인 두 시기의 나무이다. 마디마다 상태가격을 찾아 한 마디에서 찾을 수 없으므로 차익거래가 있다고 하고, 한 마디의 보수행렬의 계수가 4 보다 작으므로 완비가 아니라고 답한다. 이 항목의 나무는 다른 것이며 수도 다르다."
   - ref: lorig-introduction-to-financial-derivatives
-    loc: "4.2.1절 The trinomial model as an example (p.71–72), 4.2.3절 Example 4.2.6 (p.76)"
+    loc: "4.2.1절 The trinomial model as an example (p.71–72), 4.2.2절과 Example 4.2.3 (p.73–75), 4.2.3절 Example 4.2.6 (p.76–77)"
     checked: original
-    note: "출처는 한 시기의 세 갈래 모형에서 위험중립 확률이 매개변수 하나로 적히고 복제할 수 없는 옵션이 있음을 보인 뒤, 그 매개변수에 걸친 상한으로 초과복제 비용을 적는다. (1)과 (2)는 세 갈래가 둘째 시기의 한 역사에만 있는 나무에서 같은 일을 한다."
+    note: "출처는 한 시기의 세 갈래 모형에서 위험중립 확률이 매개변수 하나로 적히고 복제할 수 없는 옵션이 있음을 보인 뒤, 그 매개변수에 걸친 상한으로 초과복제 비용을 적는다. (1)과 (2)는 세 갈래가 둘째 시기의 한 역사에만 있는 나무에서 같은 일을 한다. 4.2.2절은 옵션 하나의 가격이 주어지면 매개변수가 정해지고 그 옵션을 더한 시장이 완비가 된다고 적는다. (3)과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

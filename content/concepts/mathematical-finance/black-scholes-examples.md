@@ -13,7 +13,7 @@ sources:
   - ref: lorig-introduction-to-financial-derivatives
     loc: "Section 6.4, 식 (6.18)–(6.20) (p.107)"
     checked: original
-    note: "출처의 식에 수를 넣은 것이다. (1)의 양쪽 어림과 (2)의 부등식은 이 사이트의 누적함수의 부분합으로 새로 계산했다."
+    note: "출처의 식에 수를 넣은 것이다. (1)의 양쪽 어림과 (2)의 부등식은 이 사이트의 누적함수의 부분합으로 구한다."
   - ref: haugh-foundations-of-financial-engineering
     loc: "for_swap_fut-options.pdf, 식 (15)와 그 뒤의 글 (p.16)"
     checked: original

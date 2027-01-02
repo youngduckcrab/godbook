@@ -14,6 +14,10 @@ sources:
     loc: "DeterministicCashFlows.pdf, 3.1 The Term Structure, Discount Factors and Present Values, Example 8, p.10; Example 9, Exercise 5, p.11"
     checked: original
     note: "출처의 Example 8 은 이표만 다른 두 채권에서 무이표채의 가격을 얻는다. Example 9 와 Exercise 5 는 현물이율이 나중에 평행하게만 움직인다고 하면 차익거래가 생기는 예로, 나중의 이율이 나타나는 점에서 이 항목의 시장과 다르다. 이 항목은 한 시기의 자산가격 기본정리를 시각을 상태로 읽어 쓴 것이다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Models/Rates/YieldCurve.lean, eq_stripDiscount_iff (130–131줄), existsUnique_discount_of_couponBonds (148–150줄)"
+    checked: original
+    note: "만기가 차례로 긴 채권들의 값을 모두 맞추는 수의 열이 하나뿐이라는 정리이며, (3)의 앞부분에 해당한다. 둘째 정리의 설명은 그 수의 부호에 대해서는 말하지 않는다고 적는다. (3)은 그 수가 모두 양수인 것을 차익거래가 없는 것과 잇는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

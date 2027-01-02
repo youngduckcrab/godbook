@@ -11,9 +11,9 @@ requires: [portfolio-mean-and-variance, efficient-frontier, positive-definite-ma
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MeanVariance-CAPM.pdf, 1.2 The Efficient Frontier with a Risk-free Asset, (2)–(4), Exercise 3, p.3"
+    loc: "MeanVariance-CAPM.pdf, 1.2 The Efficient Frontier with a Risk-free Asset, (3)–(5), Exercise 3, pp.2–3"
     checked: original
-    note: "출처의 (3)과 (4)가 이 항목의 (2)의 해와 최소분산이고, 접점 포트폴리오와 한 펀드 정리, 샤프 비율이 가장 큰 것이 접점 포트폴리오라는 말이 이어서 나온다. 출처는 접점 포트폴리오를 말할 때 무위험 수익이 최소분산 비중의 평균보다 작다고 둔다. 이 항목의 (3)은 그 조건을 ⟨𝖢⁻¹ν, 𝟏⟩ 의 부호로 적고 나머지 경우도 적는다."
+    note: "출처의 (4)와 (5)가 이 항목의 (2)의 해와 최소분산이고, 접점 포트폴리오와 한 펀드 정리, 샤프 비율이 가장 큰 것이 접점 포트폴리오라는 말이 이어서 나온다. 출처는 접점 포트폴리오를 말할 때 무위험 수익이 최소분산 비중의 평균보다 작다고 둔다. 이 항목의 (3)은 그 조건을 ⟨𝖢⁻¹ν, 𝟏⟩ 의 부호로 적고 나머지 경우도 적는다."
   - ref: coelho-mathfinlib
     loc: "MathFinLib/Choice/Portfolio/MarkowitzLagrangian.lean, isTangentPortfolioN_and_dotProduct_mulVec_le 483행, sharpe_le_of_covariance_proportional 640행"
     checked: original

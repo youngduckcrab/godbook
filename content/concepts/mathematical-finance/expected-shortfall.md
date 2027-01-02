@@ -17,11 +17,11 @@ sources:
   - ref: haugh-foundations-of-financial-engineering
     loc: "RiskMeasures.pdf, 1.2 Expected Shortfall, Definition 3, (3), (4), p.4"
     checked: original
-    note: "Definition 3 은 (4)의 적분 꼴을 정의로 둔다. 같은 쪽의 (3)은 최대예상손실의 평균이라는 것이고 (4)는 누적분포함수가 연속일 때 조건부 기댓값과 같다는 것이다."
+    note: "Definition 3 은 (4)의 적분 꼴을 정의로 둔다. 같은 쪽의 (3)은 최대예상손실의 평균이라는 것이고 (4)는 누적분포함수가 연속일 때 조건부 기댓값과 같다는 것이다. 기대부족액이 최대예상손실 이상이라는 것도 (3)에 이어 적는다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Risk/ExpectedShortfall.lean, rockafellarUryasev_valueAtRisk 154행, isLeast_rockafellarUryasev 173행, expectedShortfall_eq_acerbiTasche 234행, integral_le_expectedShortfall 322행"
+    loc: "MathFinLib/Risk/ExpectedShortfall.lean, rockafellarUryasev_valueAtRisk 154행, isLeast_rockafellarUryasev 173행, expectedShortfall_eq_acerbiTasche 234행, integral_le_expectedShortfall 322행; MathFinLib/Risk/ValueAtRisk.lean, valueAtRisk_le_expectedShortfall 183행; MathFinLib/Risk/DiscreteVaR.lean, finiteES_one_bond 424행, condTailMean_one_bond 464행"
     checked: original
-    note: "적분으로 정의한 기대부족액이 최솟값 꼴과 같다는 것, 그 최솟값이 최대예상손실에서 나온다는 것, (3)의 식, 평균 이상이라는 것을 적분가능한 손실에서 형식 증명으로 둔다."
+    note: "적분으로 정의한 기대부족액이 최솟값 꼴과 같다는 것, 그 최솟값이 최대예상손실에서 나온다는 것, (3)의 식, 평균 이상이라는 것을 적분가능한 손실에서 형식 증명으로 둔다. 424행과 464행은 채권 하나의 손실에서 기대부족액과, 최대예상손실 이상이라는 조건 아래의 평균이 다르다는 것을 수로 보이며, 반례 '최대예상손실 이상이라는 조건 아래의 평균과 다르다'와 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

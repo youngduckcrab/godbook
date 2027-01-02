@@ -13,7 +13,7 @@ sources:
   - ref: haugh-foundations-of-financial-engineering
     loc: "files/FoundationsFE/DeterministicCashFlows.pdf, 1.3절 Internal Rate of Return, Definition 5, 식 (1), Exercise 1 (p.2), 1.4절 Project Evaluation Criteria: NPV versus IRR (p.2–3)"
     checked: original
-    note: "Exercise 1 은 c_0 < 0 이고 k ≥ 1 에서 c_k ≥ 0 일 때 0 = c_0 + c_1 z + … + c_n z^n 의 양의 근이 하나뿐이고, 모든 c_k 의 합이 양수이면 내부수익률이 양수임을 보이라고 한다. 풀이는 싣지 않는다. (1)은 낼 돈이 처음 여러 시각에 걸쳐 있어도 되게 넓힌 것이고 (2)가 둘째 물음이다. 받을 돈이 모두 0 이면 양의 근이 없으므로 이 항목은 양수인 항이 있다고 가정한다. 출처는 일반적인 현금흐름에서 근이 없거나 하나이거나 n 개까지일 수 있다고 적는다. 1.4절은 현재가치가 가장 큰 것을 고르는 기준과 내부수익률이 가장 큰 것을 고르는 기준이 다른 답을 줄 수 있다고 말로 적는다."
+    note: "Exercise 1 은 c_0 < 0 이고 k ≥ 1 에서 c_k ≥ 0 일 때 0 = c_0 + c_1 z + … + c_n z^n 의 양의 근이 하나뿐이고, 모든 c_k 의 합이 양수이면 내부수익률이 양수임을 보이라고 한다. 풀이는 싣지 않는다. (1)은 낼 돈이 처음 여러 시각에 걸쳐 있어도 되게 넓힌 것이고 (2)가 둘째 물음이다. 받을 돈이 모두 0 이면 양의 근이 없으므로 이 항목은 양수인 항이 있다고 가정한다. 출처는 일반적인 현금흐름에서 근이 없거나 하나이거나 n 개까지일 수 있다고 적는다. 1.4절은 현재가치가 가장 큰 사업을 고르는 기준과 내부수익률이 가장 큰 사업을 고르는 기준을 견주고, 두 기준의 추천이 서로 다르더라도 조정할 수 있는 경우가 많다고 적는다(p.3)."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

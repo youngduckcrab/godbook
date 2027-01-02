@@ -11,9 +11,9 @@ requires: [real-number-arithmetic, order-properties-of-reals, matrix, matrix-vec
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MartingalePricingDiscreteModels.pdf, 1.1 Notation and Definitions, Definition 5, 6, p.3; Definition 8, p.4; 1.2 Pricing in Single-Period Models, Proposition 1, Theorem 2, p.5; Theorem 4, pp.6–7; Theorem 5, p.7"
+    loc: "MartingalePricingDiscreteModels.pdf, 1.1 Notation and Definitions, Definition 5, 6, p.3; Definition 8, p.4; 1.2 Pricing in Single-Period Models, Proposition 1, Exercise 3, Theorem 2, p.5; Theorem 4, pp.6–7; Theorem 5, p.7"
     checked: original
-    note: "출처의 Theorem 4 가 (1)이고, Theorem 2 와 식 (4)가 (3)의 대응이다. 출처는 보수가 늘 양수인 자산 하나를 기준자산으로 잡아 위험중립 확률을 정의하고(Definition 8), 이 항목은 기준을 포트폴리오로 넓혔다. (1)의 증명은 출처와 같이 보수행렬에 가격의 음수를 한 행으로 붙인 행렬을 쓴다. 출처의 Proposition 1 은 증명을 연습문제로 둔다(Exercise 2)."
+    note: "출처의 Theorem 4 가 (1)이고, Theorem 2 와 식 (4)가 (3)의 대응이다. 출처는 가격이 모든 시각에 양수인 자산 하나를 기준자산으로 잡아 위험중립 확률을 정의하고(Definition 8), 이 항목은 기준을 포트폴리오로 넓혔다. (1)의 증명은 출처와 같이 보수행렬에 가격의 음수를 한 행으로 붙인 행렬을 쓴다. 출처의 Proposition 1 은 증명을 연습문제로 둔다(Exercise 2). Exercise 3 은 확률이 모두 양수라는 조건을 빼면 Proposition 1 이 성립하지 않음을 확인하라고 한다. 반례 '$0$인 성분이 있는 해만 있는 시장'과 같은 발상이다."
   - ref: riedel-finance-without-probabilistic-prior
     loc: "2.2 The Fundamental Theorem, Definition 2.2, Theorem 2.3, p.6 (증명은 pp.6–8)"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "4.1 1st Fundamental Theorem of Asset Pricing, Theorem 4.1.2, p.68"
     checked: original
     note: "출처는 여러 시기의 일반적인 시장에 대해 진술만 적는다. 이 항목은 그 한 시기 유한한 경우이다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Pricing/FTAP/FTAPMultiState.lean, HasEMMMultiState (124줄부터), HasArbitrageMultiState (133줄부터), hasEMM_multi_iff_not_hasArbitrage (277–279줄)"
+    checked: original
+    note: "출처는 상태와 자산이 유한 개인 시장을 초과수익의 행렬로 적는다. 모든 자산의 초과수익의 평균이 0 이 되는 양수인 확률이 있는 것과, 초과수익이 모든 상태에서 0 이상이고 어떤 상태에서 양수인 포트폴리오가 없는 것이 같다고 증명한다. 무위험 자산이 있을 때의 (1)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

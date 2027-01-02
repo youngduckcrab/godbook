@@ -11,7 +11,7 @@ requires: [binomial-model, pricing-in-the-binomial-model, multi-period-market, f
 proof: full
 sources:
   - ref: lorig-introduction-to-financial-derivatives
-    loc: "3.3 Exercises, Exercise 3.11 (p.64–65)과 그 풀이 (p.177–178)"
+    loc: "3.3 Exercises, Exercise 3.11 (p.64–65)과 그 풀이 (p.176–178)"
     checked: original
     note: "출처는 두 시기의 모형에서 S_1 과 S_2 의 평균에 달린 콜의 가격과 복제를 경로마다 셈하게 하고, 그 값이 S_2 만으로 정해지지 않는 까닭을 묻는다. 이 항목은 상태를 늘려 거꾸로 셈하는 것을 일반으로 진술하고 증명한다. 첫 예는 u, d, R 가 이 연습문제와 같고, 처음 가격과 행사가격이 다르며 평균에 처음 가격도 넣는다. 반례는 연습문제의 (b)와 같은 발상이다."
 status: reviewed

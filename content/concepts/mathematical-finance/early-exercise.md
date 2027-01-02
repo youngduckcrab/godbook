@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처는 콜에서 할인한 보수가 하방 마팅게일임을 보이고, Remark 8 에서 볼록한 보수로 넓어지며 옌센 부등식을 쓴다고만 말한다. 이 항목은 볼록한 보수에서 증명하고 g(0) ≤ 0 이라는 조건을 진술에 넣는다. 출처의 Remark 8 은 이 조건을 적지 않는다."
   - ref: lorig-introduction-to-financial-derivatives
-    loc: "Theorem 2.11.1 과 그 증명 (p.33–34)"
+    loc: "Theorem 2.11.1 과 그 증명 (p.33–34); Exercise 3.6 (p.63), 풀이 (p.174)"
     checked: original
-    note: "출처는 콜의 가격의 아래쪽 경계로 증명하고, 같은 논법이 풋에는 통하지 않는다고 덧붙인다."
+    note: "출처는 콜의 가격의 아래쪽 경계로 증명하고, 같은 논법이 풋에는 통하지 않는다고 덧붙인다. Exercise 3.6 은 이자가 없는 한 시기의 이항 모형에서 볼록한 보수이면 기다리는 것이, 오목한 보수이면 바로 행사하는 것이 가장 큰 값을 준다는 문제이고, 볼록한 쪽은 (3)의 N = 1 인 경우와 같은 발상이다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Models/Binomial/AmericanParity.lean, americanPrice_call_sub_put_mem_Icc (86행)"
+    loc: "MathFinLib/Models/Binomial/AmericanParity.lean, americanPrice_call_sub_put_mem_Icc (86행); MertonAmericanCallTree.lean, bermudanCallPrice_eq_binomialPrice (271행), americanCallPrice_eq_binomialPrice (284행)"
     checked: original
-    note: "(4)의 두 부등식을 이항 모형에서 진술한다. 이 항목은 완비인 유한 시장에서, 자산 0 의 가격이 상태에 따라 달라도 되는 꼴로 쓴다."
+    note: "86행은 (4)의 두 부등식을, 284행은 이율이 0 이상일 때의 (2)를 이항 모형에서 진술한다. 271행은 행사할 수 있는 시각을 일부로 줄인 경우이다. 이 항목은 완비인 유한 시장에서, 자산 0 의 가격이 상태에 따라 달라도 되는 꼴로 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

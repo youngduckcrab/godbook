@@ -11,13 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, fi
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "for_swap_fut-options.pdf, 4 Introduction to Options, Definition 2, p.11; 4.1 절의 Put-Call Parity, 식 (7), pp.11–12"
+    loc: "for_swap_fut-options.pdf, 4 Introduction to Options, Definition 2, p.11; 4.1 절의 Put-Call Parity, 식 (7), pp.11–12; 식 (9), p.12"
     checked: original
-    note: "출처의 (7)이 (1)이다. 출처는 배당이 없는 주식의 유럽형 옵션에 대해 거래 전략의 현금흐름을 적어 증명한다. 이 항목은 한 시기의 유한 시장에서 보수벡터의 등식으로 증명한다. 출처의 할인은 이자율로 적고 이 항목은 채권의 보수 R 로 적는다."
+    note: "출처의 (7)이 (1)이다. 출처는 배당이 없는 주식의 유럽형 옵션에 대해 거래 전략의 현금흐름을 적어 증명한다. 이 항목은 한 시기의 유한 시장에서 보수벡터의 등식으로 증명한다. 출처는 할인 인자 d(t, T) 로 할인하고 이 항목은 채권의 보수 R 로 나눈다. 식 (9)는 (7)에서 얻는 콜 가격의 아래쪽 한계로, (2)의 콜의 아래쪽 한계에 해당한다."
   - ref: lorig-introduction-to-financial-derivatives
-    loc: "2.9절의 Theorem 2.9.1, 2.9.2, p.32; 2.10절의 Theorem 2.10.1, p.33; 2.12 Examples of arbitrage, Example 2.12.1, 2.12.2, p.34; 2.14 Exercises, Exercise 2.6, pp.40–41"
+    loc: "2.8 Factors that affect Call and Put Prices, p.31; 2.9절의 Theorem 2.9.1, 2.9.2, p.32; 2.10절의 Theorem 2.10.1, p.33; 2.12 Examples of arbitrage, Example 2.12.1, 2.12.2, p.34; 2.13절의 Example 2.13.4, p.38; 2.14 Exercises, Exercise 2.6, pp.40–41"
     checked: original
-    note: "출처의 Theorem 2.9.1 과 2.9.2 가 (2)의 위쪽과 아래쪽 한계이고 Theorem 2.10.1 이 (1)이다. Example 2.12.1 은 (3)의 왼쪽 부등식이 어긋날 때의 차익거래이고, Exercise 2.6 은 (4)의 콜의 경우를 묻는다. '콜과 풋의 가격 차이가 어긋난 시장'은 Example 2.12.2 와 같은 발상이고 수가 다르다. 출처는 연속복리의 이자율로 할인한다. 이 항목은 한 시기의 유한 시장에서 모두 보수의 부등식으로 증명한다."
+    note: "출처의 Theorem 2.9.1 과 2.9.2 가 (2)의 위쪽과 아래쪽 한계이고 Theorem 2.10.1 이 (1)이다. Example 2.12.1 은 (3)의 왼쪽 부등식이 어긋날 때의 차익거래이고, Exercise 2.6 은 (4)를 콜에 대해 (a)와 (b)로, 풋에 대해 (c)로 묻는다. 2.8절은 행사가격이 커지면 콜의 가격은 커지지 않고 풋의 가격은 작아지지 않는다고 적는다. Example 2.13.4 는 이자율이 0 이고 행사가격이 주식의 지금 가격일 때 콜과 풋의 가격의 차가 0 이라는 것을 쓴다. 확인 질문 '행사가격이 같은 콜과 풋의 가격이 같은 것은 언제입니까?'의 한 경우이다. '콜과 풋의 가격 차이가 어긋난 시장'은 Example 2.12.2 와 같은 발상이고 수가 다르다. 출처는 연속복리의 이자율로 할인한다. 이 항목은 한 시기의 유한 시장에서 모두 보수의 부등식으로 증명한다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Pricing/NoArbitrageDerivations.lean, putCall_parity_from_no_arbitrage (92–98줄); MathFinLib/Pricing/ConvexPricingFunctional.lean, callPrice_finiteState_convexOn_K (82–85줄)"
+    checked: original
+    note: "출처는 상태가 유한 개인 시장에서 가격을 상태가격으로 매긴 합으로 두고, 풋–콜 패리티와 콜 가격이 행사가격의 볼록함수라는 것을 증명한다. (1)과 콜에 관한 (4)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

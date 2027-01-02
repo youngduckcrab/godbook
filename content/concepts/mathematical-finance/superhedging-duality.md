@@ -11,13 +11,17 @@ requires: [real-number-arithmetic, order-properties-of-reals, upper-bound-and-su
 proof: full
 sources:
   - ref: riedel-finance-without-probabilistic-prior
-    loc: "3.2 Superhedging, Definition 3.3, Problem 3.4, p.11; Problem 3.5, p.12; Theorem 3.6, Corollary 3.7, p.13"
+    loc: "3.1 Claims and No Arbitrage Prices, Corollary 3.2, p.11; 3.2 Superhedging and Linear Programming, Definition 3.3, Problem 3.4, p.11; Problem 3.5, p.12; Theorem 3.6, Corollary 3.7, p.13"
     checked: original
-    note: "출처는 상태의 집합이 콤팩트 거리공간이고 보수가 연속인 시장에서 가장 싼 초과복제와 마팅게일 측도에 관한 쌍대 문제를 무한차원의 선형계획으로 다룬다. 이 항목은 상태가 유한 개인 경우를 유한한 선형계획의 강 쌍대성으로 증명한다. (3)은 출처의 Corollary 3.2(p.11)의 판정을 써서 가격의 집합을 구간으로 적은 것이다."
+    note: "출처는 상태의 집합이 콤팩트 거리공간이고 보수가 연속인 시장에서 가장 싼 초과복제와 마팅게일 측도에 관한 쌍대 문제를 무한차원의 선형계획으로 다룬다. 이 항목은 상태가 유한 개인 경우를 유한한 선형계획의 강 쌍대성으로 증명한다. (3)은 출처의 Corollary 3.2 의 판정을 써서 가격의 집합을 구간으로 적은 것이다. Corollary 3.7 은 가장 싼 초과복제의 값과 아래쪽의 값이 무차익 가격들의 상한과 하한이라는 것이고, 출처는 상한이 모든 열린집합에 양수를 주는 마팅게일 측도에서 나타나지 않는다고 적는다(p.10, p.13)."
   - ref: lorig-introduction-to-financial-derivatives
     loc: "4.2 2nd Fundamental Theorem of Asset Pricing, Definition 4.2.4, p.75; Theorem 4.2.5, p.76"
     checked: original
-    note: "출처는 초과복제 비용을 정의하고, 그것이 위험중립 확률들에 관한 할인한 보수의 평균의 상한과 같다는 Theorem 4.2.5 를 증명 없이 적는다. 이 항목은 유한한 시장에서 상한이 아니라 최댓값으로, 성분이 0 인 상태가격까지 넣어 적고 증명한다."
+    note: "출처는 초과복제 비용을 정의하고, 그것이 위험중립 확률들에 관한 할인한 보수의 평균의 상한과 같다는 Theorem 4.2.5 를 증명 없이 적는다. 이 항목은 유한한 시장에서 상한이 아니라 최댓값으로, 성분이 0 인 상태가격까지 넣어 적고 증명한다. 출처는 무차익 가격의 범위를 열린구간으로 적는다(p.76). 복제할 수 없을 때의 (3)에 해당한다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Risk/Superhedging.lean, superhedgingPrice_isLUB (255–256줄); MathFinLib/Pricing/SuperhedgingDuality.lean, emm_le_superReplication (108–111줄)"
+    checked: original
+    note: "출처는 상태가 유한 개인 시장을 초과수익으로 적고, 초과복제에 드는 돈의 하한이 성분이 0 이어도 되는 마팅게일 확률들에 관한 보수의 평균의 상한과 같다고 증명한다. 무위험 자산이 있을 때의 (1)에 해당한다. emm_le_superReplication 은 그 가운데 평균이 초과복제의 비용 이하라는 쪽이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

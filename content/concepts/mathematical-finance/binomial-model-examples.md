@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 세 시기의 모형에서 콜의 가격을 마디마다 거꾸로 셈해 그림으로 적고, 복제하는 전략은 질문으로 남긴다(p.15). 이 항목은 다른 수로 같은 계산을 하고 복제하는 전략까지 적는다."
   - ref: lorig-introduction-to-financial-derivatives
-    loc: "Example 3.2.2 (p.51–52); 11.1절 Parity Relations (p.150)"
+    loc: "Example 3.2.2 (p.51–52); 3.3 Exercises, Exercise 3.11 (p.64–65); 11.1절 Parity Relations (p.150)"
     checked: original
-    note: "Example 3.2.2 는 두 시기의 콜의 가격과 주식의 양을 마디마다 구한다. (1)이 같은 방법이다. (4)에서 넉인 청구권의 가격을 얻는 마지막 셈은 식 (11.1)을 쓴 것이다. (1)–(3)의 u, d, R 는 출처의 Exercise 3.11 (p.64)과 같고 처음 가격, 시기의 수, 보수가 다르다."
+    note: "Example 3.2.2 는 두 시기의 콜의 가격과 주식의 양을 마디마다 구한다. (1)이 같은 방법이다. (4)에서 넉인 청구권의 가격을 얻는 마지막 셈은 식 (11.1)을 쓴 것이다. (1)–(3)의 u, d, R 는 출처의 Exercise 3.11 과 같고 처음 가격, 시기의 수, 보수가 다르다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

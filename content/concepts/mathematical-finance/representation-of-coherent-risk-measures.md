@@ -11,13 +11,13 @@ requires: [coherent-risk-measure, matrix-game, standard-inner-product, standard-
 proof: full
 sources:
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Risk/AcceptanceSet.lean, representingSet 98–99행, coherentRisk_isLUB 107–152행, coherentRisk_of_isLUB_probabilityVectors 156행"
+    loc: "MathFinLib/Risk/AcceptanceSet.lean, representingSet 98–99행, coherentRisk_isLUB 107–152행, coherentRisk_of_isLUB_probabilityVectors 156행; MathFinLib/Risk/ScenarioGradient.lean, worstScenarios_nonempty 208행; MathFinLib/Risk/WorstCaseRisk.lean, representingSet_worstCase 91행"
     checked: original
-    note: "유한 상태에서 정합 위험측도가 확률벡터들의 기댓값의 상한이라는 것과 거꾸로 그런 상한이 정합 위험측도라는 것을 형식 증명으로 둔다. 출처의 집합은 수용 집합의 모든 손실에서 기댓값이 0 이하인 확률벡터 전체이고, 평행이동에 의해 이 항목의 𝒬_ϱ 와 같은 집합이다. 출처는 수용 집합과 거기 들지 않는 점을 분리하여 상한임을 보이고, 이 항목은 볼록함수의 부분기울기가 있다는 것에서 최댓값임을 보인다. 마지막 정리는 모든 상태의 확률이 양수인 기준 확률을 두고 확률 1 로 적은 단조를 얻는다."
+    note: "유한 상태에서 정합 위험측도가 확률벡터들의 기댓값의 상한이라는 것과 거꾸로 그런 상한이 정합 위험측도라는 것을 형식 증명으로 둔다. 출처의 집합은 수용 집합의 모든 손실에서 기댓값이 0 이하인 확률벡터 전체이고, 평행이동에 의해 이 항목의 𝒬_ϱ 와 같은 집합이다. 출처는 수용 집합과 거기 들지 않는 점을 분리하여 상한임을 보이고, 이 항목은 볼록함수의 부분기울기가 있다는 것에서 최댓값임을 보인다. 208행은 상한을 주는 확률벡터가 있다는 것이다. 예시 '최대 손실의 집합'은 91행과 같은 대상이다. 156행의 정리는 모든 상태의 확률이 양수인 기준 확률을 두고 확률 1 로 적은 단조를 얻는다."
   - ref: haugh-foundations-of-financial-engineering
-    loc: "RiskMeasures.pdf, 1 Coherent and Convex Measures of Risk, Definition 1, Remark 1, p.2"
+    loc: "RiskMeasures.pdf, 1 Coherent Measures of Risk, Definition 1, Remark 1, p.2"
     checked: original
-    note: "정합 위험측도의 정의와 볼록 위험측도의 대응이다."
+    note: "Definition 1 은 정합 위험측도의 정의이고 Remark 1 은 볼록 위험측도의 정의이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

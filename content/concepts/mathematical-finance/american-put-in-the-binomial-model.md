@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 세 시기의 이항 모형에서 미국형 풋의 가격을 거꾸로 셈해 표로 적고, 어떤 마디에서 일찍 행사하는 것이 최적임을 본다. 이 항목은 일반의 시기에서 가격 함수의 모양과 행사 경계를 증명한다. 출처의 수는 쓰지 않는다."
   - ref: lorig-introduction-to-financial-derivatives
-    loc: "Section 3.2.3, Example 3.2.4 (p.56–58)"
+    loc: "Section 3.2.3, 식 (3.13), Example 3.2.4 (p.56–57)"
     checked: original
     note: "출처도 이항 모형에서 미국형 옵션의 값을 거꾸로 셈하는 식을 쓰고 두 시기의 풋을 계산한다."
   - ref: coelho-mathfinlib
     loc: "MathFinLib/Models/Binomial/AmericanPutPremium.lean, americanPutPrice_eq_intrinsic_of_deep_in_the_money (166행)"
     checked: original
     note: "주식의 가격이 충분히 낮으면 미국형 풋의 가격이 바로 행사한 보수와 같다는 것을 진술한다. (4)는 그런 가격 전체가 (0, b_t] 꼴의 구간임을 보인다."
+  - ref: haugh-foundations-of-financial-engineering
+    loc: "for_swap_fut-options.pdf, Section 4.3 의 미국형 풋 (p.15)"
+    checked: original
+    note: "세 시기의 미국형 풋의 가격을 같은 꼴의 거꾸로 셈하는 식으로 계산한다. 바로 행사할 때의 보수를 K − S 로 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

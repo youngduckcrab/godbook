@@ -13,11 +13,15 @@ sources:
   - ref: haugh-foundations-of-financial-engineering
     loc: "for_swap_fut-options.pdf, 4.2 The 1-Period Binomial Model, Theorem 1, pp.12–13; 식 (10)–(12), p.13"
     checked: original
-    note: "출처의 Theorem 1 과 식 (10)–(12)가 (1)이다. 출처는 상태의 확률 p 와 1 − p 를 두고 차익거래가 없을 조건과 가격이 p 에 관계없다는 것을 설명한다. 이 항목은 확률을 두지 않는다. 증명은 한 시기의 자산가격 기본정리를 쓴다."
+    note: "출처의 Theorem 1 과 식 (10)–(12)가 (1)이다. 출처는 상태의 확률 p 와 1 − p 를 두고 차익거래가 없을 조건과 가격이 p 에 관계없다는 것을 설명한다. 이 항목은 확률을 두지 않는다. 증명은 한 시기의 자산가격 기본정리를 쓴다. 출처의 Theorem 1 의 증명은 R < d 일 때와 R > u 일 때의 차익거래를 적는다. 예시 '$R$이 $d$ 이하이거나 $u$ 이상인 두 상태의 시장'의 거래와 같다."
   - ref: lorig-introduction-to-financial-derivatives
-    loc: "4.2.1 The trinomial model as an example, pp.71–72; Example 4.2.3, pp.74–75; Example 4.2.6, pp.76–77"
+    loc: "4.2.1 The trinomial model as an example, pp.71–72; 4.2.2절과 Example 4.2.3, pp.73–75; Example 4.2.6, pp.76–77; 4.3 Exercises, Exercise 4.6, pp.83–85 (풀이는 pp.184–186)"
     checked: original
-    note: "출처의 Example 4.2.6 은 한 삼항 모형에서 콜의 무차익 가격의 범위를 수로 구하고 Example 4.2.3 은 콜의 가격이 주어졌을 때 위험중립 확률이 정해지는 것을 보인다. 이 항목의 (2)와 (3)은 가운데 배율이 1 이고 채권의 보수가 1 인 경우를 문자로 계산하고, 초과복제 포트폴리오와 차익거래를 식으로 적는다."
+    note: "출처의 Example 4.2.6 은 한 삼항 모형에서 콜의 무차익 가격의 범위를 수로 구하고 Example 4.2.3 은 콜의 가격이 주어졌을 때 위험중립 확률이 정해지는 것을 보인다. 이 항목의 (2)와 (3)은 가운데 배율이 1 이고 채권의 보수가 1 인 경우를 문자로 계산하고, 초과복제 포트폴리오와 차익거래를 식으로 적는다. 4.2.2절은 옵션 하나를 더하면 삼항 모형이 완비가 된다고 적는다. (3)이 그 경우이다. Exercise 4.6 은 u = 1.2, d = 0.7 인 같은 꼴의 시장에서 콜과 풋의 무차익 가격의 범위, 두 범위가 같은 까닭, 초과복제 비용, 콜의 가격이 주어진 뒤의 가격을 묻는다. (2), (3)과 확인 질문 '(2)의 시장에서 풋–콜 패리티는 콜의 가격을 정하지 못합니까?'와 같은 내용이고 수가 다르다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Models/Binomial/Model.lean, replicating_portfolio_cost (176–180줄); MathFinLib/Models/Binomial/ReplicatingUniqueness.lean, binomial_replicatingPortfolio_unique (71–75줄)"
+    checked: original
+    note: "출처는 현금의 배율을 exp(r) 로 적고, 두 상태의 보수를 맞추는 주식과 채권의 양이 하나뿐이라는 것과 그 비용이 위험중립 확률로 적은 가격과 같다는 것을 증명한다. (1)의 복제 포트폴리오와 가격이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

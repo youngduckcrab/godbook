@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 완비 시장에서 미국형 증권의 가격이 할인한 보수의 최적 정지의 값이라고 진술하고, 가격이 다르면 차익거래가 된다는 것을 말로 설명한 뒤 자세한 것을 연습문제로 남긴다. 두브 분해의 마팅게일 부분을 복제한다는 착상이 출처에 있다. 이 항목은 파는 쪽과 사는 쪽의 거래를 나누어 진술하고 증명한다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Models/Binomial/AmericanHedge.lean, americanPrice_isLeast_exerciseSuperhedge (194행)"
+    loc: "MathFinLib/Models/Binomial/AmericanHedge.lean, bermudanPrice_isLeast_exerciseSuperhedge (166행), americanPrice_isLeast_exerciseSuperhedge (194행); MathFinLib/Pricing/ExerciseSuperhedge.lean, exists_exerciseSuperhedge_of_isCompleteMarket (170행)"
     checked: original
-    note: "이항 모형에서 (1)에 해당하는 것을 진술한다. 이 항목은 완비인 유한 시장에서 증명한다."
+    note: "194행은 이항 모형의 미국형 풋에서, 166행은 이항 모형의 일반의 보수와 행사할 수 있는 시각의 집합에서 가격이 가장 싼 대비의 비용이라고 진술하며 (1)에 해당한다. 170행은 완비 시장에서 처음 만나는 시각까지 꺼내 쓰는 돈이 없는 대비가 있다는 것으로 (1)의 (i)에 해당한다. 출처의 대비는 도중에 돈을 꺼내 쓰는 것을 허용하고, 이 항목의 대비는 자기조달 거래 전략이다."
+  - ref: lorig-introduction-to-financial-derivatives
+    loc: "Section 3.2.3, 식 (3.14), (3.15), Example 3.2.5 (p.58–59)"
+    checked: original
+    note: "이항 모형에서 미국형 옵션을 판 사람의 거래를 적고, 가진 사람이 행사하지 않으면 판 사람에게 돈이 남는 것을 두 시기의 풋으로 계산한다. 예시 '두 시기의 풋'과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

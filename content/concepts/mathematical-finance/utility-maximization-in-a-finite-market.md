@@ -14,6 +14,10 @@ sources:
     loc: "MathFinLib/Choice/Utility/FiniteGainUtility.lean, marginalUtilityPricingVector 65행, isMaxOn_expectedUtility_iff_mem_pricingProbVectorsForGains 117행, strictConcaveOn_expectedUtility 139행, eq_of_isMaxOn_expectedUtility 154행; MathFinLib/Choice/Utility/FiniteLogUtility.lean, isMaxOn_logUtility_iff_mem_pricingProbVectorsForGains 83행, isMaxOn_logUtility_of_complete 146행"
     checked: original
     note: "117행이 (1)의 필요충분조건이고 154행이 유일함이다. 146행은 (3)의 W* = x p/q 이다. 출처는 직선 위의 도함수와 오목함수의 접선으로 증명하며 이 항목도 같은 길을 따른다. (2)는 일반의 효용함수에서 λ 를 사잇값 정리로 찾는다."
+  - ref: lorig-introduction-to-financial-derivatives
+    loc: "식 (4.10) (p.78), Example 4.2.8 (p.79–80)"
+    checked: original
+    note: "한 시기의 세 갈래 모형에서 지수 효용의 기댓값을 거래에 대하여 가장 크게 하는 것을 도함수가 0 인 조건으로 계산한다. 출처의 효용함수는 실수 전체에서 정해지고, 이 항목의 것은 양수에서 정해진다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

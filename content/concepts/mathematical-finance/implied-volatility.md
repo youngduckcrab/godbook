@@ -18,6 +18,10 @@ sources:
     loc: "BlackScholes.pdf, Section 2, 식 (14)와 그 뒤의 글 (p.3)"
     checked: original
     note: "출처는 식이 변동성의 연속인 증가함수라는 것을 까닭으로 들어 해가 하나라고 말하고, 차익거래가 없다는 가정을 각주에 적는다. 배당이 있는 식으로 쓴다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Models/BlackScholes/ImpliedVolExistence.lean, bsCallFormula_gt_intrinsic (112행), bsCallFormula_lt_S (126행), exists_impliedVol_of_lt (144행), existsUnique_bsCallFormula_eq (160행), impliedVol_eq_zero_iff_not_mem_Ioo (222행); ImpliedVolatility.lean, strictMonoOn_bsCallFormula_sigma (93행), impliedVol_put_eq_call (118행); BisectionIV.lean, impliedVol_bisection_converges (66행)"
+    checked: original
+    note: "콜에 대한 (1)의 두 경계와 (2), 그리고 (4)에 해당하는 것을 형식 증명으로 둔다. 변동성에 대한 순증가와 변동성이 0 에 가까워질 때와 한없이 커질 때의 극한을 쓰는 것이 이 항목과 같다. 예시 '구간을 좁혀 찾기'는 66행의 이분법과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

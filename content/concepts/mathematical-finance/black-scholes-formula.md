@@ -13,15 +13,15 @@ sources:
   - ref: lorig-introduction-to-financial-derivatives
     loc: "Section 6.4, 식 (6.18)–(6.20) (p.107)"
     checked: original
-    note: "출처는 연속시간의 모형에서 편미분방정식의 해로 두 식을 얻는다. 출처의 T − t 를 여기서는 남은 시간 하나로 쓴다. 이산 모형의 극한으로 얻는 것은 출처의 방법이 아니다."
+    note: "출처는 연속시간의 모형에서 편미분방정식의 해로 두 식을 얻는다. 출처의 T − t 를 여기서는 남은 시간 하나로 쓴다. 이 항목은 이항 모형의 가격의 극한으로 얻는다."
   - ref: haugh-foundations-of-financial-engineering
     loc: "BlackScholes.pdf, 식 (9) (p.2)"
     checked: original
     note: "출처도 편미분방정식의 해로 콜의 식을 적고, 풋의 식은 패리티에서 나온다고 말한다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Models/Binomial/CRRCharFun.lean, binomialPrice_put_tendsto_bs (467행), binomialPrice_call_tendsto_bs (497행)"
+    loc: "MathFinLib/Models/Binomial/CRRCharFun.lean, binomialPrice_put_tendsto_bs (467행), binomialPrice_call_tendsto_bs (497행); CRRClosedForm.lean, binomialPrice_put_tendsto_bs_closed (109행), binomialPrice_call_tendsto_bs_closed (126행); CRRDigital.lean, binomialPrice_cash_or_nothing_tendsto_bs (96행)"
     checked: original
-    note: "출처도 이항 모형의 가격의 극한으로 두 식을 얻는다. 출처는 분포의 수렴을 유계인 풋의 보수에 쓰고 콜은 패리티로 얻으며, 이 항목은 가격을 두 확률로 나누어 얻는다."
+    note: "출처도 이항 모형의 가격의 극한으로 두 식을 얻는다. 467행과 497행은 극한을 적분으로 적고, 109행과 126행이 Φ 로 적은 (2)의 꼴이다. 96행은 (3)의 첫째 극한이다. 출처는 분포의 수렴을 유계인 풋의 보수에 쓰고 콜은 패리티로 얻으며, 이 항목은 가격을 두 확률로 나누어 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,17 @@ requires: [multi-period-market, fundamental-theorem-multi-period, conditional-ex
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MartingalePricingDiscreteModels.pdf, 1.1 의 Definition 6 (p.3), Definition 8, Remark 2 (p.4), 1.2 의 Theorem 2 (p.5)"
+    loc: "MartingalePricingDiscreteModels.pdf, 1.1 의 Definition 6 (p.3), Definition 8, Remark 2 (p.4), 1.2 의 Theorem 2 (p.5), 2.3 의 끝 (p.13), 3 Examples 의 Example 9 의 Q4–Q7 (p.15–16)"
     checked: original
-    note: "출처는 모든 시각에 가격이 양수인 증권을 numeraire 라 하고, 위험중립 확률이 고른 numeraire 에 따라 달라진다고 적는다. 한 시기에서는 Theorem 2 가 상태가격에서 각 numeraire 의 확률을 만든다. 이 항목은 여러 시기에서 두 기준자산의 확률을 서로 바꾸는 식을 적고, 기준자산으로 증권 하나가 아니라 자기조달 거래 전략의 가치를 쓴다."
+    note: "출처는 모든 시각에 가격이 양수인 증권을 numeraire 라 하고, 위험중립 확률이 고른 numeraire 에 따라 달라진다고 적는다. 한 시기에서는 Theorem 2 가 상태가격에서 각 numeraire 의 확률을 만든다. 이 항목은 여러 시기에서 두 기준자산의 확률을 서로 바꾸는 식을 적고, 기준자산으로 증권 하나가 아니라 자기조달 거래 전략의 가치를 쓴다. p.13 은 가격이 늘 양수인 어떤 자산도 numeraire 가 될 수 있다고 적는다. Example 9 는 두 시기의 나무에서 현금을 기준으로 한 확률과 다른 증권을 기준으로 한 확률을 구하고, 둘째 확률로 다시 계산한 옵션의 가격이 상태가격으로 구한 것과 같음을 확인한다. 예시 '주식을 단위로 재기'와 같은 발상이다."
+  - ref: lorig-introduction-to-financial-derivatives
+    loc: "3.1.2절 (p.48), 3.2.2절 (p.55), 3.3 Exercises, Exercise 3.3 (p.61)"
+    checked: original
+    note: "출처는 이항 모형에서 채권 대신 주식을 numéraire 로 하여 가격을 구하는 두 단계를 적고, 값이 양수인 어떤 포트폴리오도 numéraire 가 될 수 있다고 적는다. Exercise 3.3 은 두 기준으로 한 시기의 옵션 가격을 각각 계산하게 하고, 두 식이 같아야 한다고 적는다. 예시 '주식을 단위로 재기'와 같은 발상이다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Pricing/Numeraire.lean, numeraireMeasure (116–118줄), changeOfNumeraire (195–199줄)"
+    checked: original
+    note: "출처는 마지막 시각의 두 기준자산의 비를 처음의 비로 나눈 것을 밀도로 하여 확률을 바꾸고, 두 확률로 적은 가격이 같음을 증명한다. (2)의 식과 시각 0 에서의 (3)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

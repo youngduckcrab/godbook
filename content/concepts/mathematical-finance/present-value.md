@@ -18,6 +18,10 @@ sources:
     loc: "2.5절 Present values of certain cash flows, Theorem 2.5.1 (p.27), Definition 2.5.2 와 Theorem 2.5.3 (p.28)"
     checked: original
     note: "출처는 이자율 r 의 연속복리로 정해진 돈의 현재가치가 e^{−r(T−t)} 을 곱한 것임을 차익거래가 없다는 가정에서 이끌어 낸다. 이 항목은 시장을 두지 않고 현재가치를 정의로 삼는다. (5)의 연속이율 y 가 출처의 r 에 해당한다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Models/Rates/PeriodicCompounding.lean, one_add_pow_mul_zcbPrice_log (76–77줄), one_add_mul_pow_le_inv_zcbPrice (86–87줄), tendsto_one_add_div_pow_inv_zcbPrice (95–96줄)"
+    checked: original
+    note: "출처는 이자율 r 의 연속복리로 할인한 값 exp(−rT) 를 써서, 한 시기에 y 를 n 번 붙인 것이 이율 log(1 + y) 의 연속복리와 같다는 것, (1 + rt)^n ≤ exp(nrt), (1 + rT/n)^n 이 exp(rT) 로 수렴한다는 것을 증명한다. 차례로 (5)의 (ii), (4)의 부등식, (4)의 극한에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

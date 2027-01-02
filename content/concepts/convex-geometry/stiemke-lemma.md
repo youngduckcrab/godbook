@@ -18,6 +18,10 @@ sources:
     loc: "MartingalePricingDiscreteModels.pdf, 1.2 Pricing in Single-Period Models, Theorem 3, p.5 (증명은 pp.5–6)"
     checked: original
     note: "출처의 Theorem 3 은 Ax ≥ 0 인 x 가 모두 Ax = 0 이면 Aᵀy = 0 이고 y > 0 인 y 가 있다는 것, 곧 (1)에서 (나)가 아니면 (가)라는 쪽이다. 출처는 성분마다 선형계획 문제를 하나씩 두고 그 쌍대 문제에서 얻은 벡터들을 더한다. 이 항목은 부등식을 하나로 모아 파르카스 보조정리를 한 번만 쓴다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Pricing/Duality/ConvexSeparation.lean, exists_pos_dual_of_disjoint_stdSimplex (52–55줄)"
+    checked: original
+    note: "성분이 0 이상이고 합이 1 인 벡터를 갖지 않는 부분공간에는 그것에 수직인 양의 벡터가 있다는 정리이다. (2)에서 (나)가 아니면 (가)라는 쪽에 해당한다. 출처는 볼록집합의 분리로 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 상방 마팅게일(supermartingale)의 정의를 따로 적지 않고 Theorem 15 의 진술과 증명에서 쓰며, (b)의 증명 끝(p.26)에서 상방 마팅게일의 두브 분해의 마팅게일 부분을 복제한다고 말한다. 이 항목은 두 낱말의 뜻과 분해를 유한한 공간에서 따로 진술하고 증명한다. 출처의 시각의 끝은 T 이고 이 항목은 N 이다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Probability/Discrete/DoobDecomposition.lean, doob_decomposition_unique (72–81행), doob_decomposition (88–97행), predictablePart_succ_ae_eq (104–110행), Supermartingale.ae_antitone_predictablePart (128–134행)"
+    loc: "MathFinLib/Probability/Discrete/DoobDecomposition.lean, doob_decomposition_unique (72–81행), doob_decomposition (88–101행), predictablePart_succ_ae_eq (104–110행), Supermartingale.ae_antitone_predictablePart (128–134행)"
     checked: original
     note: "출처는 측도론의 확률공간에서 U = M + A 로 쓰고 거의 어디서나 하나라고 진술하며, 상방 마팅게일의 A 가 늘지 않는다고 한다. 이 항목은 A 의 부호를 바꾸어 U = M − A 로 쓰므로 상방 마팅게일의 A 가 줄지 않는다. 확률이 모두 양수라고 가정하므로 등식은 모든 결과에서 성립한다."
 status: reviewed

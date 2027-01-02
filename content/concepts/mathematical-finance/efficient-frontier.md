@@ -11,9 +11,9 @@ requires: [portfolio-mean-and-variance, positive-definite-matrix, invertible-mat
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MeanVariance-CAPM.pdf, 1.1 The Efficient Frontier without a Risk-free Asset, (1), Exercise 1, Exercise 2, p.2"
+    loc: "MeanVariance-CAPM.pdf, 1.1 The Efficient Frontier without a Risk-free Asset, (2), Exercise 1, Exercise 2, p.2"
     checked: original
-    note: "문제 (1)의 최소화를 푸는 것이 Exercise 1 이고, 두 효율적 포트폴리오의 일차결합으로 나머지를 모두 얻는다는 것이 Exercise 2 이다. 출처는 풀이를 적지 않고 라그랑주 승수법을 쓰면 된다고 적는다. 이 항목은 후보를 적고 나머지 비중과의 차로 분산을 나누어 견준다. 출처는 평균이 최소분산 비중의 평균보다 큰 점들을 효율적 투자선이라 하며, 이 항목은 최소분산 비중도 넣는다."
+    note: "문제 (2)의 최소화를 푸는 것이 Exercise 1 이고, 두 효율적 포트폴리오의 일차결합으로 나머지를 모두 얻는다는 것이 Exercise 2 이다. 출처는 풀이를 적지 않고 라그랑주 승수법을 쓰면 된다고 적는다. 이 항목은 후보를 적고 나머지 비중과의 차로 분산을 나누어 견준다. 출처는 평균이 최소분산 비중의 평균보다 큰 점들을 효율적 투자선이라 하며, 이 항목은 최소분산 비중도 넣는다."
   - ref: coelho-mathfinlib
     loc: "MathFinLib/Choice/Portfolio/MarkowitzLagrangian.lean, isMin_iff_lagrangian_FOC 269행, exists_lagrangian_FOC 354행, isMin_iff_eq_two_fund 420행"
     checked: original

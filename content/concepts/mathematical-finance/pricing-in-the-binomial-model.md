@@ -13,11 +13,15 @@ sources:
   - ref: haugh-foundations-of-financial-engineering
     loc: "for_swap_fut-options.pdf, Derivative Security Pricing in the 1-Period Binomial Model, 식 (10)–(12) (p.13); 4.3 The Multi-Period Binomial Model (p.14–15); MartingalePricingDiscreteModels.pdf, 식 (11), Example 11 (p.20)"
     checked: original
-    note: "식 (10)–(12)가 한 시기일 때의 (1)이다. 4.3 절은 세 시기의 콜의 가격을 거꾸로 셈해 마디마다 적고, 같은 값을 마지막 가격의 위험중립 확률로도 얻는다. 식 (11)은 만기 전의 가격을 할인한 조건부 기댓값으로 적은 것이다. 이 항목은 일반의 시기 수에서 (1)을 증명하고 (3)을 (2)와 가격의 분포에서 끌어낸다."
+    note: "식 (10)–(12)가 한 시기일 때의 (1)이다. 4.3 절은 세 시기의 콜의 가격을 거꾸로 셈해 마디마다 적고, 같은 값을 마지막 가격의 위험중립 확률로도 얻는다. 식 (11)은 만기 전의 가격을 할인한 조건부 기댓값으로 적은 것이다. 이 항목은 일반의 시기 수에서 (1)을 증명하고 (3)을 (2)와 가격의 분포에서 끌어낸다. Example 11 은 세 시기의 콜의 가격을 두 가지로 얻을 수 있다고 적고, 거꾸로 셈한 표를 싣는다."
   - ref: lorig-introduction-to-financial-derivatives
-    loc: "3.2.1 Pricing European options by replication (p.50–52), Remark 3.2.1 (p.51); 3.2.2 Risk-neutral pricing of European options (p.52–54)"
+    loc: "3.2.1 Pricing European options by replication (p.50–52), Remark 3.2.1 (p.51); 3.2.2 Risk-neutral pricing of European options (p.52–56), Example 3.2.3 (p.55–56)"
     checked: original
-    note: "3.2.1 절은 보수가 마지막 주식 가격의 함수일 때 포트폴리오의 값과 주식의 양을 거꾸로 구하는 식을 적는다(p.51). (1)의 두 식을 그런 보수에 쓴 것이다. 출처의 1 + r, X_n, Δ_n 이 이 항목의 R, W_t, θ^1_{t+1} 에 해당한다. Remark 3.2.1 은 이 값들이 동전의 확률에 따라 달라지지 않는다고 적는다."
+    note: "3.2.1 절은 보수가 마지막 주식 가격의 함수일 때 포트폴리오의 값과 주식의 양을 거꾸로 구하는 식을 적는다(p.51). (1)의 두 식을 그런 보수에 쓴 것이다. 출처의 1 + r, X_n, Δ_n 이 이 항목의 R, W_t, θ^1_{t+1} 에 해당한다. Remark 3.2.1 은 이 값들이 동전의 확률에 따라 달라지지 않는다고 적는다. 3.2.2 절은 같은 값을 위험중립 확률의 조건부 기댓값으로 적고, 마지막 가격의 이항분포로 쓴 합을 적는다(p.54). (3)이 그것이다. Example 3.2.2(p.51–52)와 Example 3.2.3 은 두 시기의 콜의 가격을 복제와 위험중립 확률로 구한다. 예시 '두 시기의 콜'과 같은 발상이고 수가 다르다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Models/Binomial/Model.lean, binomialPrice_succ_eq_onePeriod (298–302줄); MathFinLib/Models/Binomial/PathMeasure.lean, binomialPrice_eq_sum (242–245줄); MathFinLib/Models/Binomial/MartingaleRepresentation.lean, binomialPrice_replication (120–125줄)"
+    checked: original
+    note: "출처는 마지막 가격의 함수인 보수의 가격을 거꾸로 셈하는 식으로 정하고, 그것이 오르내림의 열 2^N 개에 걸친 할인한 평균과 같다는 것과, 그 가격에서 시작해 보수를 복제하는 전략이 있다는 것을 증명한다. (2)와 (3)에 해당하며, (3)은 오른 횟수가 같은 열을 모아 적은 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

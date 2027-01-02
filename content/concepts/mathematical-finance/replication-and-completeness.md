@@ -11,17 +11,21 @@ requires: [real-number-arithmetic, order-properties-of-reals, absolute-value, ma
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MartingalePricingDiscreteModels.pdf, 1.1 Notation and Definitions, Definition 7, 9, p.4; 1.2 Pricing in Single-Period Models, Theorem 6, p.7; Theorem 7, p.8 (증명은 pp.8–9)"
+    loc: "MartingalePricingDiscreteModels.pdf, 1.1 Notation and Definitions, Definition 3, p.2; Remark 1, p.3; Definition 9, p.4; 1.2 Pricing in Single-Period Models, Theorem 6, Example 6, p.7; Example 7, pp.7–8; Theorem 7 과 증명, 그 뒤의 Remark, p.8"
     checked: original
-    note: "출처의 Theorem 6 이 (1)이고 Theorem 7 이 (5)이다. 출처의 Theorem 7 은 보수가 늘 양수인 자산이 있다고 가정하고 위험중립 확률로 적으며, 이 항목은 그런 자산을 가정하지 않고 상태가격 벡터로 적는다. 출처의 증명은 복제할 수 없는 청구권이 있을 때 위험중립 확률 하나를 조금 움직여 다른 하나를 만든다. 이 항목의 (4)도 같은 방법을 상태가격 벡터에 쓴다."
+    note: "출처의 Theorem 6 이 (1)이고 Theorem 7 이 (5)이다. 출처의 Theorem 7 은 가격이 늘 양수인 자산이 있다고 가정하고 위험중립 확률로 적으며, 이 항목은 그런 자산을 가정하지 않고 상태가격 벡터로 적는다. 출처의 증명은 복제할 수 없는 청구권이 있을 때 위험중립 확률 하나를 조금 움직여 다른 하나를 만든다. 이 항목의 (4)도 같은 방법을 상태가격 벡터에 쓴다. 증명 뒤의 Remark 는 이때 그 청구권의 값이 두 확률에서 다르다고 적는다. Remark 1 은 상태 하나에서만 1 을 주는 증권을 복제할 수 있으면 그 가격이 그 상태의 상태가격이라는 것으로, (5)의 끝과 같다. Example 6 은 상태가 넷이고 자산이 셋이라 완비가 아닌 시장, Example 7 은 거기에 자산 하나를 더한 완비 시장이다."
   - ref: riedel-finance-without-probabilistic-prior
-    loc: "3.1 No-Arbitrage Prices, Definition 3.1, Corollary 3.2, pp.10–11"
+    loc: "3.1 Claims and No Arbitrage Prices, Definition 3.1, Corollary 3.2, pp.10–11"
     checked: original
     note: "출처는 어떤 수를 청구권의 가격으로 하여 시장을 넓혔을 때 차익거래가 없으면 그 수를 청구권의 무차익 가격이라 한다. 이 항목은 복제할 수 있는 청구권에만 무차익 가격이라는 말을 쓴다."
   - ref: lorig-introduction-to-financial-derivatives
     loc: "4.2 2nd Fundamental Theorem of Asset Pricing, Definition 4.2.1, Theorem 4.2.2, p.72"
     checked: original
     note: "출처는 여러 시기의 일반적인 시장에 대해 완비 시장의 정의와 (5)에 해당하는 정리를 적는다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Pricing/AttainableClaims.lean, exists_isEMM_integral_lt_and_gt_of_not_isAttainableClaim (152–155줄), isAttainableClaim_iff_emmPrice_eq (192–195줄), attainableClaim_characterization (230–241줄)"
+    checked: original
+    note: "출처는 상태가 유한 개인 여러 시기의 시장에서 할인한 청구권을 다룬다. 첫째 정리는 복제할 수 없는 청구권의 위험중립 기댓값마다 그보다 작은 것과 큰 것이 있다는 것으로 (4)에, 나머지 둘은 복제할 수 있는 것과 모든 위험중립 기댓값이 같은 것이 서로 같은 말이라는 것을 담고 있어 (3)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

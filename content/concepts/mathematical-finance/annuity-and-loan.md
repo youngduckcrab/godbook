@@ -13,7 +13,7 @@ sources:
   - ref: haugh-foundations-of-financial-engineering
     loc: "files/FoundationsFE/DeterministicCashFlows.pdf, 2.1절 Annuities, Perpetuities and Amortization, Definition 6, 7, 식 (2)–(4) (p.5), 3.4절 Example 11 (p.12–13)"
     checked: original
-    note: "식 (3)이 (1)의 닫힌 식, 식 (2)가 (2)의 극한, 식 (4)가 (3)의 A 이다. Example 11 은 대출의 남은 원금 M(k) = (1 + r)M(k−1) − B 를 풀어 M(k) = M((1 + r)^n − (1 + r)^k)/((1 + r)^n − 1) 을 적고, k 번째에 갚는 원금이 B − rM(k−1) 이라고 적는다. 이 항목의 b_k 와 p_k 가 그것이다. 출처의 식은 r ≠ 0 일 때의 것이고, 이 항목은 a_n(i) 로 써서 이자율이 0 인 경우를 함께 다룬다. '세 번에 갚는 대출'과 같은 계산을 출처는 문자로 한다."
+    note: "식 (3)이 (1)의 닫힌 식, 식 (2)가 (2)의 극한, 식 (4)가 (3)의 A 이다. Example 11 은 대출의 남은 원금 M(k) = (1 + r)M(k−1) − B 를 풀어 M(k) = M((1 + r)^n − (1 + r)^k)/((1 + r)^n − 1) 을 적고, k 번째에 갚는 원금이 B − rM(k−1) 이라고 적는다. 이 항목의 b_k 와 p_k 가 그것이다. 출처의 식은 r ≠ 0 일 때의 것이고, 이 항목은 a_n(i) 로 써서 이자율이 0 인 경우를 함께 다룬다. '두 번에 갚는 대출'과 같은 계산을 출처는 문자로 한다."
   - ref: coelho-mathfinlib
     loc: "MathFinLib/Models/Rates/LoanAmortization.lean, levelPaymentBalance (121–123줄), levelPaymentBalance_eq_annuityValue (141–143줄), levelPaymentBalance_eq_zero (154–156줄); MathFinLib/Models/Rates/CouponBonds.lean, annuityValue_closed_form (61–65줄), annuityValue_succ_mul_exp_sub (87–88줄)"
     checked: original

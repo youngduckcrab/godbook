@@ -11,9 +11,9 @@ requires: [coherent-risk-measure, value-at-risk, expected-shortfall, dual-form-o
 proof: full
 sources:
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Risk/VaRSuperadditivity.lean, valueAtRisk_of_bernoulli 99행, valueAtRisk_sum_bernoulli_superadditive_iff 164행, valueAtRisk_sum_bernoulli_of_card_two 193행; MathFinLib/Risk/Superhedging.lean, isCoherentRiskMeasure_superhedgingPrice 288행"
+    loc: "MathFinLib/Risk/VaRSuperadditivity.lean, valueAtRisk_of_bernoulli 99행, valueAtRisk_sum_bernoulli_superadditive_iff 164행, valueAtRisk_sum_bernoulli_of_card_two 193행; MathFinLib/Risk/ExpectedShortfall.lean, expectedShortfall_eq_inv_mul_integral_of_nonneg 260행; MathFinLib/Risk/DiscreteVaR.lean, finiteVaR_one_bond 319행, finiteVaR_two_halves 380행, finiteVaR_subadditivity_fails 403행, finiteES_one_bond 424행; MathFinLib/Risk/Superhedging.lean, isCoherentRiskMeasure_superhedgingPrice 288행"
     checked: original
-    note: "99행은 (1)의 최대예상손실, 164행은 (2)의 둘째 문장이다. 288행은 여러 거래의 할인된 이득으로 적은 시장의 초과복제 가격이 정합 위험측도라는 것이며, 마팅게일 확률벡터들의 기댓값의 상한이라는 표현에서 얻는다. 이 항목의 (4)는 초과복제의 쌍대성 항목의 (4)에서 네 조건을 직접 확인한다."
+    note: "99행은 (1)의 최대예상손실, 164행은 (2)의 둘째 문장이고 193행은 사건이 둘인 경우이다. 260행은 드물게만 양수인 손실의 기대부족액이며 (1)에서 P(A) ≤ 1 − α 인 경우를 포함한다. DiscreteVaR.lean 은 부도 확률이 1/25 인 채권 하나와 반씩 나눈 서로 독립인 채권 둘을 수준 19/20 에서 견주며, (3)의 표와 같은 대상이다. 출처의 손실은 (3)의 것의 50배이다. 288행은 여러 거래의 할인된 이득으로 적은 시장의 초과복제 가격이 정합 위험측도라는 것이며, 마팅게일 확률벡터들의 기댓값의 상한이라는 표현에서 얻는다. 이 항목의 (4)는 초과복제의 쌍대성 항목의 (4)에서 네 조건을 직접 확인한다."
   - ref: haugh-foundations-of-financial-engineering
     loc: "RiskMeasures.pdf, 1.1 Value-at-Risk, Example 2, pp.2–3"
     checked: original

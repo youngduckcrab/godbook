@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "(1)이 Proposition 13 이다. 출처는 시기마다의 한 시기 모형에 자산가격 기본정리를 써서 오를 확률을 식 (10)으로 구하고, 그 값이 어느 마디에서나 같은 하나의 수이므로 차익거래가 없고 완비라고 적는다(p.20). 이 항목은 모든 시기의 시장의 마팅게일 조건을 역사마다 풀어 같은 식을 얻고, 그것으로 위험중립 확률이 하나뿐임과 걸음의 독립을 보인다. Theorem 1 은 한 시기일 때이다."
   - ref: lorig-introduction-to-financial-derivatives
-    loc: "3.2절 N-step binomial model, 식 (3.6) (p.49), p.50"
+    loc: "3.2절 N-step binomial model, 식 (3.6) (p.49), p.50; 3.2.2절 (p.52–54); 3.3 Exercises, Exercise 3.1 (p.61); 4.1절, Definition 4.1.1 뒤의 설명 (p.67–68)"
     checked: original
-    note: "출처의 1 + r 가 이 항목의 R 이다. 출처는 동전의 앞뒤로 된 열을 상태로 두고 0 < d < 1 + r < u 를 가정하며, 이 조건이 차익거래가 없음을 보장한다고 적는다(p.50). 현금의 처음 값은 B_0 이고 이 항목에서는 1 이다."
+    note: "출처의 1 + r 가 이 항목의 R 이다. 출처는 동전의 앞뒤로 된 열을 상태로 두고 0 < d < 1 + r < u 를 가정하며, 이 조건이 차익거래가 없음을 보장한다고 적는다(p.50). 현금의 처음 값은 B_0 이고 이 항목에서는 1 이다. 3.2.2절은 할인한 포트폴리오의 값이 마팅게일이라는 조건에서 오를 확률을 (1 + r − d)/(u − d) 로 얻는다. Exercise 3.1 은 1 + r 가 u 보다 크거나 d 보다 작은 한 시기의 모형에서 비용 없이 늘 이득을 내는 포트폴리오를 묻고, 4.1절은 d 보다 작은 경우의 차익거래를 적는다. (1)과 반례 '$R = d$이면 차익거래가 있다'와 같은 발상이며, 반례는 등호일 때이다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Models/Binomial/MultiPeriodFTAP.lean, noArbitrage_horizonSpot_iff (343–346줄), existsUnique_isEMM_horizonSpot (555–557줄), isCompleteMarket_horizonSpot (594–597줄)"
+    checked: original
+    note: "출처는 현금의 배율을 exp(r) 로 적고 동전을 독립으로 던지는 확률을 둔 여러 시기의 이항 모형에서, 차익거래가 없는 것이 d < exp(r) < u 와 같다는 것, 위험중립 확률이 독립인 동전 던지기 하나뿐이라는 것, 모든 청구권을 복제할 수 있다는 것을 증명한다. (1)과 (2)이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

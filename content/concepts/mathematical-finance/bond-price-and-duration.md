@@ -11,13 +11,13 @@ requires: [present-value, finite-sum-of-reals, exponential-function, convex-func
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "files/FoundationsFE/DeterministicCashFlows.pdf, 2.2절 Yield-to-Maturity, 식 (5) (p.5), 2.3절 Macauley Duration, 식 (6), Exercise 3 (p.6), 2.4절 Convexity, 식 (8), (9) (p.6), 2.5절 Immunization, 식 (10) (p.6–7), 2.6절 Example 6 (p.8), Remark 1 (p.9)"
+    loc: "files/FoundationsFE/DeterministicCashFlows.pdf, 2.2절 Yield-to-Maturity, 식 (5) (p.5), 2.3절 Macauley Duration, 식 (6), Exercise 3 (p.6), 2.4절 Convexity, 식 (8), (9) (p.6), 2.5절 Immunization, 식 (10) (p.6), 채권을 모은 것의 듀레이션 (p.7), 2.6절 Example 6 (p.8), Remark 1 (p.9)"
     checked: original
-    note: "출처는 한 해에 m 번 이자를 붙이는 이율 λ 로 가격을 쓰고, 듀레이션을 현재가치를 무게로 하는 지급 시각의 가중평균, 컨벡시티를 P''/P 로 정한다. 이 항목은 연속이율 y 를 쓰므로 P' = −DP 에 1 + λ/m 으로 나누는 인수가 없고, 컨벡시티가 t_k^2 의 가중평균이 된다. (6)이 이산 복리와의 관계이며 출처의 수정 듀레이션 D_M 에 해당한다. Exercise 3 은 지급이 한 번인 채권의 듀레이션을 묻는다. Example 6 은 빚이 하나이고 지급이 모두 0 이상이며 값과 듀레이션을 맞추면 지금의 이율에서 차의 이계도함수가 0 이상임을 보인다. 이 항목의 (5)는 이율 전체에서의 부등식이고, 증명은 (4)의 부등식에서 온다. Remark 1 은 이 결과가 금리의 평행 이동만 허락하는 모형에 차익거래가 있다는 말로 읽힌다고 적는다."
+    note: "출처는 한 해에 m 번 이자를 붙이는 이율 λ 로 가격을 쓰고, 듀레이션을 현재가치를 무게로 하는 지급 시각의 가중평균, 컨벡시티를 P''/P 로 정한다. 이 항목은 연속이율 y 를 쓰므로 P' = −DP 에 1 + λ/m 으로 나누는 인수가 없고, 컨벡시티가 t_k^2 의 가중평균이 된다. (6)이 이산 복리와의 관계이며 출처의 수정 듀레이션 D_M 에 해당한다. Exercise 3 은 지급이 한 번인 채권의 듀레이션을 묻는다. Example 6 은 빚이 하나이고 지급이 모두 0 이상이며 값과 듀레이션을 맞추면 지금의 이율에서 차의 이계도함수가 0 이상임을 보인다. 이 항목의 (5)는 이율 전체에서의 부등식이고, 증명은 (4)의 부등식에서 온다. Remark 1 은 이 결과가 금리의 평행 이동만 허락하는 모형에 차익거래가 있다는 말로 읽힌다고 적는다. p.5 는 가격이 λ 의 감소함수라는 것을, p.6 은 듀레이션이 0 이상이고 만기 이하라는 것을 적는다. (1)의 순감소와 (3)의 (i)에 해당한다. p.7 은 여러 증권을 모은 것의 듀레이션이 현재가치의 비를 무게로 한 가중평균이라고 적는다. 확인 질문 '채권 두 개를 합친 지급의 듀레이션은 두 듀레이션의 평균일까요?'와 같은 사실이다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Models/Rates/Immunization.lean, bondPortfolioValue (65–67줄), hasDerivAt_bondPortfolioValue_r (76–79줄), strictAnti_bondPortfolioValue (97–99줄); MathFinLib/Models/Rates/ConvexityImmunization.lean, hasDerivAt_deriv_bondPortfolioValue_r (107–109줄), bondPortfolio_surplus_isLocalMin (156–161줄)"
+    loc: "MathFinLib/Models/Rates/Immunization.lean, bondPortfolioValue (65–67줄), hasDerivAt_bondPortfolioValue_r (76–79줄), strictAnti_bondPortfolioValue (97–99줄); MathFinLib/Models/Rates/ConvexityImmunization.lean, hasDerivAt_deriv_bondPortfolioValue_r (107–109줄), bondPortfolio_surplus_isLocalMin (156–161줄); MathFinLib/Models/Rates/MacaulayModified.lean, modifiedNumerator_eq_macaulayNumerator_div (101–104줄)"
     checked: original
-    note: "출처는 연속이율의 가격을 지수함수의 합으로 두고 두 번 미분한다. (1)의 순감소와 (2)가 앞의 네 정리에 해당한다. bondPortfolio_surplus_isLocalMin 은 듀레이션이 같고 컨벡시티가 진짜로 클 때 차가 그 이율에서 극소라는 것이다. (5)는 빚이 한 번의 지급일 때의 모든 이율에서의 꼴이다."
+    note: "출처는 연속이율의 가격을 지수함수의 합으로 두고 두 번 미분한다. hasDerivAt 로 시작하는 두 정리가 (2)에, strictAnti_bondPortfolioValue 가 (1)의 순감소에 해당한다. bondPortfolio_surplus_isLocalMin 은 듀레이션이 같고 컨벡시티가 진짜로 클 때 차가 그 이율에서 극소라는 것이다. (5)는 빚이 한 번의 지급일 때의 모든 이율에서의 꼴이다. modifiedNumerator_eq_macaulayNumerator_div 는 정수 시각의 지급에서 이산 복리의 수정 듀레이션이 매콜리 듀레이션을 1 + y 로 나눈 것임을 분자끼리의 등식으로 적은 것으로, (6)에 나오는 인수 1/(1 + i) 와 같은 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

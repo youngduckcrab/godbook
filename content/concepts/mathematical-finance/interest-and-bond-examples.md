@@ -13,7 +13,7 @@ sources:
   - ref: haugh-foundations-of-financial-engineering
     loc: "files/FoundationsFE/DeterministicCashFlows.pdf, 2.2절 식 (5) 뒤의 설명 (p.5), 2.5절 Example 4 (p.7), 2.6절 Example 6 (p.8), 3.4절 Example 11 (p.12–13)"
     checked: original
-    note: "출처는 p.5 에서 이율이 C/F 이면 가격이 액면가와 같다고 적는다. (2)가 그것과 그 밖의 이율에서의 꼴이다. Example 4 는 7년 뒤의 빚을 채권 셋으로 값, 듀레이션, 컨벡시티를 모두 맞추어 덮는 계산을 한다. (4)는 빚 하나를 두 번의 지급으로 덮되 값과 듀레이션만 맞추고, 차를 완전제곱으로 적는다. Example 11 은 (1)과 같은 대출을 문자로 푼다."
+    note: "출처는 p.5 에서 이율이 C/F 이면 가격이 액면가와 같다고 적는다. (2)가 그것과 그 밖의 이율에서의 꼴이다. Example 4 는 7년 뒤의 빚을 채권 셋으로 값, 듀레이션, 컨벡시티를 모두 맞추어 덮는 계산을 한다. (4)는 빚 하나를 두 번의 지급으로 덮되 값과 듀레이션만 맞추고, 차를 완전제곱으로 적는다. Example 11 은 (1)과 같은 대출을 문자로 푼다. Example 6 은 빚 하나와 0 이상의 지급을 값과 듀레이션만 맞추어 놓고 차의 이계도함수가 0 이상임을 보이는 문제로, (4)와 같은 놓임이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

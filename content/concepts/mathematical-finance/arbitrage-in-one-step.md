@@ -11,9 +11,9 @@ requires: [multi-period-market, one-period-market, well-ordering-principle, fund
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MartingalePricingDiscreteModels.pdf, 2.1 의 Figure 1 뒤의 설명 (p.9), 2.2 의 Theorem 10 의 증명 (i) (p.12)"
+    loc: "MartingalePricingDiscreteModels.pdf, 2.1 의 Figure 1 뒤의 설명 (p.9), 2.2 의 Theorem 10 의 증명 (i) (p.12), 3 Examples 의 Example 10 의 Q1 (p.17)"
     checked: original
-    note: "출처는 여러 시기의 모형이 한 시기의 모형들로 이루어졌다고 적고, 여러 시기에 차익거래가 없으면 그 안의 어느 한 시기의 모형에도 차익거래가 없다는 것을 말로 적는다. 이것이 (1)의 한 방향이다. 다른 방향은 출처에서 위험중립 확률을 거쳐 나오고, 이 항목은 할인 이득이 처음으로 0 이상이면서 0 이 아니게 되는 시각을 잡아 직접 보인다."
+    note: "출처는 여러 시기의 모형이 한 시기의 모형들로 이루어졌다고 적고, 여러 시기에 차익거래가 없으면 그 안의 어느 한 시기의 모형에도 차익거래가 없다는 것을 말로 적는다. 이것이 (1)의 한 방향이다. 다른 방향은 출처에서 위험중립 확률을 거쳐 나오고, 이 항목은 할인 이득이 처음으로 0 이상이면서 0 이 아니게 되는 시각을 잡아 직접 보인다. Example 10 의 Q1 은 한 마디의 한 시기 시장에 차익거래가 있으므로 모형에 차익거래가 있다고 답한다. 예시 '한 역사에만 숨은 차익거래'와 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

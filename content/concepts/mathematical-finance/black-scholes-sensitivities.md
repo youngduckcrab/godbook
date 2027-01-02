@@ -11,9 +11,17 @@ requires: [pricing-in-the-binomial-model, black-scholes-formula, standard-normal
 proof: full
 sources:
   - ref: lorig-introduction-to-financial-derivatives
-    loc: "Section 6.4 (p.107–108), Chapter 7, Sections 7.1–7.3, 7.7 (p.116–117, 121)"
+    loc: "Section 6.4 (p.107–108), Chapter 7, Sections 7.1–7.3, 7.7 (p.116–117, 121), Exercise 7.1 (p.122)"
     checked: original
-    note: "출처는 델타, 감마, 세타, 베가를 포트폴리오의 값의 편도함수로 정의하고 콜의 값을 적으며, 계산 과정은 적지 않는다. 이 항목은 t 를 만기까지 남은 시간으로 쓰므로 출처의 세타(시각에 대한 편도함수)는 여기의 t 에 대한 편도함수의 부호를 바꾼 것이다. 출처는 이 수들을 그리스 글자로 쓰고, 이 항목은 편도함수의 기호만 쓴다."
+    note: "출처는 델타, 감마, 세타, 베가를 포트폴리오의 값의 편도함수로 정의하고 콜의 값을 적으며, 계산 과정은 적지 않는다. Exercise 7.1 이 이율이 0 일 때의 델타, 감마, 베가를 직접 계산하게 한다. 이 항목은 t 를 만기까지 남은 시간으로 쓰므로 출처의 세타(시각에 대한 편도함수)는 여기의 t 에 대한 편도함수의 부호를 바꾼 것이다. 출처는 이 수들을 그리스 글자로 쓰고, 이 항목은 편도함수의 기호만 쓴다."
+  - ref: haugh-foundations-of-financial-engineering
+    loc: "BlackScholes.pdf, Section 2, 식 (18) (p.5–6); Section 3 The Greeks (p.6–9)"
+    checked: original
+    note: "배당이 있는 식으로 콜의 델타, 감마, 베가, 세타를 적고, 콜과 풋의 감마와 베가가 같다는 것을 패리티에서 얻는다. 식 (18)은 행사가격에 대한 둘째 편도함수를 주식 가격의 밀도함수와 잇는다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Models/BlackScholes/PDE.lean, bs_identity (73행), hasDerivAt_bsCallFormula_S (344행), hasDerivAt_deriv_bsCallFormula_S (394행), hasDerivAt_bsCallFormula_tau (405행), hasDerivAt_bsCallFormula_sigma (491행), hasDerivAt_bsCallFormula_r (527행); PriceGreeks.lean, hasDerivAt_bsCallPrice_K (151행), hasDerivAt_bsPutPrice_K (166행), hasDerivAt_deriv_bsCallPrice_K (174행), hasDerivAt_deriv_bsPutPrice_K (185행); PutGreeks.lean (48–132행); GreekSigns.lean (97–225행)"
+    checked: original
+    note: "bs_identity 가 (1)이고, 나머지가 (2)와 (3)의 편도함수이다. GreekSigns.lean 은 (4)의 증가와 감소에 해당하는 부호를 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "출처는 시각 t 와 만기 T 로 방정식을 쓰고, x 를 (1/σ)(log s + (r − σ²/2)(T − t)) 로 두어 계수가 1/2 인 열방정식으로 바꾼다. 이 항목은 남은 시간 t 를 쓰고 log s + (r − σ²/2)t 와 σ²t/2 로 두어 계수가 1 인 열방정식으로 바꾸며, 대응이 양쪽으로 성립함을 적는다. 이것은 이 사이트의 열방정식의 정리를 그대로 쓰기 위한 것이다."
   - ref: haugh-foundations-of-financial-engineering
-    loc: "BlackScholes.pdf, 식 (8), (9)와 그 뒤의 글 (p.2)"
+    loc: "BlackScholes.pdf, 식 (8), (9)와 그 뒤의 글 (p.1–2)"
     checked: original
     note: "출처는 연속시간의 복제로 방정식 (8)을 얻고, 식 (9)를 편미분해 넣어 확인하라고 적는다. (1)이 그 확인이다. 이 항목은 방정식을 얻는 과정을 다루지 않는다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Models/BlackScholes/PDE.lean, bs_pde_holds (572행), forward_pde_holds (595행); PDEFromFeynmanKac.lean, bsCallFormula_eq_discount_feynmanU (144행)"
+    checked: original
+    note: "572행은 (1)의 C, 595행은 s − Ke^{−rt} 가 방정식의 해라는 것이다. 144행은 콜의 식을 로그가격으로 옮긴 열방정식의 해에 할인을 곱한 것으로 적으며 (3)의 변수의 바꿈에 해당한다."
+  - ref: lorig-introduction-to-financial-derivatives
+    loc: "Exercise 7.4 의 (a) (p.123)"
+    checked: original
+    note: "이율이 0 일 때 만기의 가격의 거듭제곱을 받는 계약의 값을 구하는 문제이다. 예시 '이율이 0 이고 보수가 제곱일 때'는 지수가 2 인 경우와 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

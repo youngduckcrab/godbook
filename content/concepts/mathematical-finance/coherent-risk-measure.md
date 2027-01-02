@@ -10,13 +10,13 @@ summary: 상태마다의 손실을 적은 벡터에 실수를 하나씩 정하�
 requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric-on-rn, standard-basis, componentwise-order-on-rn, matrix-game, maximum-of-finite-set, absolute-value, upper-bound-and-supremum, convex-function, convex-set, open-set-in-metric-space, discrete-probability-space, expectation]
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "RiskMeasures.pdf, 1 Coherent and Convex Measures of Risk, Axiom 1–3, p.1; Axiom 4, Definition 1, Remark 1, Axiom 5, p.2"
+    loc: "RiskMeasures.pdf, 1 Coherent Measures of Risk, Axiom 1–3, p.1; Axiom 4, Definition 1, Remark 1, Axiom 5, p.2"
     checked: original
-    note: "Axiom 1–4 는 평행이동, 준가법, 양의 동차, 단조이고 Definition 1 은 넷을 모두 만족하는 것을 정합이라 한다. 손실이 양수이면 나쁜 쪽인 부호를 쓴다. Remark 1 과 Axiom 5 는 준가법과 양의 동차가 볼록을 준다는 것과 볼록 위험측도를 적는다. 볼록을 주는 쪽이 이 항목의 (2)의 한 방향이다."
+    note: "Axiom 1–4 는 평행이동, 준가법, 양의 동차, 단조이고 Definition 1 은 넷을 모두 만족하는 것을 정합이라 한다. 손실이 양수이면 나쁜 쪽인 부호를 쓴다. Remark 1 은 준가법과 양의 동차를 볼록(Axiom 5)으로 바꾼 것을 볼록 위험측도라 한다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Risk/Coherent.lean, IsConvexRiskMeasure 81–84행, convexOn_of_const_mul_of_add_le 87–94행, IsCoherentRiskMeasure 102–108행, rho_zero 115–118행, convexOn_univ 143행; MathFinLib/Risk/AcceptanceSet.lean, acceptance_closed 67행, cone 78행, convex_acceptance 84행, nonpos_mem 90행, coherentRisk_of_isLUB_probabilityVectors 156행"
+    loc: "MathFinLib/Risk/Coherent.lean, IsConvexRiskMeasure 81–84행, convexOn_of_const_mul_of_add_le 87–94행, IsCoherentRiskMeasure 102–108행, rho_zero 115–118행, convexOn_univ 143행; MathFinLib/Risk/AcceptanceSet.lean, acceptance_closed 67행, cone 78행, convex_acceptance 84행, nonpos_mem 90행, coherentRisk_of_isLUB_probabilityVectors 156행; MathFinLib/Risk/WorstCaseRisk.lean, worstCase_isCoherent 66행"
     checked: original
-    note: "손실을 변수로 하여 같은 네 조건으로 정합 위험측도를 정의하고, 음이 아닌 상수배에 대한 동차를 쓴다. rho_zero 는 (1)의 (i)의 첫 식이고 이 항목과 같이 2배를 쓴다. AcceptanceSet.lean 은 유한 상태에서 수용 집합이 닫힌 볼록 뿔이고 0 이하인 손실을 모두 포함한다는 것, 곧 (3)의 (가), (나), (라)에 해당하는 것을 형식 증명으로 둔다. 닫힘은 유한 차원의 볼록함수의 연속에서 얻고, 이 항목은 (1)의 (iii)에서 얻는다. 156행의 정리는 확률벡터들의 기댓값의 상한이 정합 위험측도라는 것이며 (5)의 (i)과 (ii)를 포함한다."
+    note: "손실을 변수로 하여 같은 네 조건으로 정합 위험측도를 정의하고, 음이 아닌 상수배에 대한 동차를 쓴다. rho_zero 는 (1)의 (i)의 첫 식이고 이 항목과 같이 2배를 쓴다. AcceptanceSet.lean 은 유한 상태에서 수용 집합이 닫힌 볼록 뿔이고 0 이하인 손실을 모두 포함한다는 것, 곧 (3)의 (가), (나), (라)에 해당하는 것을 형식 증명으로 둔다. 닫힘은 유한 차원의 볼록함수의 연속에서 얻고, 이 항목은 (1)의 (iii)에서 얻는다. 156행의 정리는 확률벡터들의 기댓값의 상한이 정합 위험측도라는 것이며 (5)의 (i)과 (ii)를 포함한다. convexOn_of_const_mul_of_add_le 는 양의 동차와 준가법이 볼록을 준다는 것이고, worstCase_isCoherent 는 가장 큰 손실이 정합 위험측도라는 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

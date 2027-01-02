@@ -11,13 +11,13 @@ requires: [discrete-probability-space, properties-of-probability, random-variabl
 proof: full
 sources:
   - ref: miller-kelly-criterion
-    loc: "Lemma 3.1, p.8; Definition 3.2, Lemma 3.3, Theorem 3.4, p.9"
+    loc: "Lemma 3.1, p.8; Definition 3.2, Lemma 3.3, Theorem 3.4, p.9; Lemma 3.5, p.10; Remark 3.10, p.11; Theorem 4.1, pp.14–15"
     checked: original
-    note: "이기면 건 만큼 얻고 지면 건 만큼 잃는 놀이, 곧 b = 1 인 경우이다. Lemma 3.3 이 로그 증가의 평균의 식이고 Theorem 3.4 가 가장 큰 비율이다. 출처는 그 비율을 |p − q| 로 적지만 그 증명의 도함수에서 나오는 것은 p − q 이다(q = 1 − p). 이 항목은 비율을 0 이상으로 두므로 p < q 이면 0 이 된다."
+    note: "이기면 건 만큼 얻고 지면 건 만큼 잃는 놀이, 곧 b = 1 인 경우이다. Lemma 3.3 이 로그 증가의 평균의 식이고 Theorem 3.4 가 가장 큰 비율이다. 출처는 3 절의 첫머리에서 p > q 로 두고(q = 1 − p) 그 비율을 |p − q| 로 적으며, 그 증명의 도함수에서 나오는 것은 p − q 이다. 이 항목은 비율을 0 이상으로 두므로 p < q 이면 0 이 된다. Lemma 3.5 는 가장 큰 값을 섀넌 엔트로피로 적으며 (1)의 상대 엔트로피의 식에서 b = 1 인 경우이다. Remark 3.10 은 로그 증가의 평균의 부호에 따라 금액이 한없이 커지거나 0 으로 간다고 적고, (2)의 (ii)에 해당한다. Theorem 4.1 의 (2)는 비율이 커서 로그 증가의 평균이 음수이면 금액이 상방 마팅게일이라고 적는데, p > q 이고 비율이 양수이면 (2)의 (iii)에 의해 금액의 기댓값은 커진다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Choice/Performance/Kelly.lean, kellyGrowth_prod_n_periods 141행, kellyFraction_eq_zero_iff 167행, kellyFraction_pos_iff 177행; MathFinLib/Choice/Performance/KellyNumeraire.lean, kelly_log_le 166행, kellyGrowth_prod_n_periods_le 192행"
+    loc: "MathFinLib/Choice/Performance/Kelly.lean, kellyGrowth_prod_n_periods 141행, kellyFraction_eq_zero_iff 167행, kellyFraction_pos_iff 177행; MathFinLib/Choice/Performance/KellyNumeraire.lean, kellyDeflatedProb_win 95행, kellyDeflatedProb_lose 102행, kelly_log_le 166행, kellyGrowth_prod_n_periods_le 192행"
     checked: original
-    note: "일반의 b 에서 비율 (pb − (1 − p))/b 가 로그 증가의 평균을 가장 크게 한다는 것이 166행이고, 독립인 n 번의 로그 증가의 평균이 한 번의 n 배라는 것이 141행이다. 166행은 ln x ≤ x − 1 로 증명하고, 이 항목은 순볼록함수의 접선으로 증명한다."
+    note: "95행과 102행은 이길 확률과 질 확률을 그때의 금액의 배수로 나누면 (1)의 r̄ 의 두 성분이 된다는 것이다. 일반의 b 에서 비율 (pb − (1 − p))/b 가 로그 증가의 평균을 가장 크게 한다는 것이 166행이고, 독립인 n 번의 로그 증가의 평균이 한 번의 n 배라는 것이 141행이다. 166행은 ln x ≤ x − 1 로 증명하고, 이 항목은 순볼록함수의 접선으로 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

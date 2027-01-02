@@ -11,13 +11,13 @@ requires: [tangency-portfolio, portfolio-mean-and-variance, positive-definite-ma
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MeanVariance-CAPM.pdf, 1.5 The Capital Asset Pricing Model (CAPM), (5)–(7), pp.5–7"
+    loc: "MeanVariance-CAPM.pdf, 2 The Capital Asset Pricing Model (CAPM), (6)–(10), pp.6–7"
     checked: original
-    note: "(5)가 CAPM 의 등식이고 (6), (7)과 그 뒤의 계산이 그 증명이다. 출처는 시장 포트폴리오가 접점 포트폴리오라는 것에서, 자산 하나와 섞은 비중의 곡선이 직선에 접한다는 것으로 등식을 얻는다. 이 항목의 (1)은 등식과 방향의 조건이 같은 말임을 일차방정식으로 보인다."
+    note: "(6)이 CAPM 의 등식이고 (7)–(10)이 그 증명이다. 출처는 시장 포트폴리오가 접점 포트폴리오라는 것에서, 자산 하나와 섞은 비중의 곡선이 직선에 접한다는 것으로 등식을 얻는다. 이 항목의 (1)은 등식과 방향의 조건이 같은 말임을 일차방정식으로 보인다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Choice/Portfolio/CAPMEquilibrium.lean, isMaxOn_meanVariance_iff 163행, exists_meanVariance_clearing_iff 187행, meanVariance_equilibrium_iff 203행, capm_of_market_clearing 238행"
+    loc: "MathFinLib/Choice/Portfolio/CAPMEquilibrium.lean, CAPM_from_market_equilibrium 83행, isMaxOn_meanVariance_iff 163행, exists_meanVariance_clearing_iff 187행, meanVariance_equilibrium_iff 203행, capm_of_market_clearing 238행"
     checked: original
-    note: "163행은 (2), 187행과 203행은 (3)의 둘째 문장, 238행은 (3)의 첫 문장에 해당한다. 출처는 γ 의 역수를 위험 허용도로 쓴다."
+    note: "83행은 (1)에서 ν 가 𝖢z 와 비례하면 등식이 성립한다는 방향, 163행은 (2), 187행과 203행은 (3)의 둘째 문장, 238행은 (3)의 첫 문장에 해당한다. 출처는 γ 의 역수를 위험 허용도로 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

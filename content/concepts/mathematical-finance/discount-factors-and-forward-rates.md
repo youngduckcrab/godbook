@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 현물이율을 먼저 두고 할인 인자를 1/(1 + s_t/m)^{mt} 으로 정하며, 선도이율을 식 (17)로 적고 차익거래 논증으로 보이는 일을 Exercise 4 로 남긴다. 이 항목은 할인 인자를 먼저 두고 현물이율과 선도이율을 식으로 정한다. 이 항목의 f_k 는 시각 k − 1 에서 k 까지의 한 시기 이율로 출처의 짧은 선도이율 r^f_{k−1} 이고, (1)의 (ii)가 출처의 (1 + s_k)^k = (1 + r^f_0)…(1 + r^f_{k−1}) 이다. Example 8 은 이표만 다른 두 채권에서 무이표채의 가격을 얻고 Remark 2 는 그것으로 현물이율을 얻는다고 적는다. (5)는 만기가 차례로 긴 채권들에서 할인 인자를 얻는 것으로 같은 목적의 다른 계산이다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Models/Rates/YieldCurve.lean, bootstrap_solve (99–102줄), stripDiscount (119–122줄), eq_stripDiscount_iff (130–131줄)"
+    loc: "MathFinLib/Models/Rates/YieldCurve.lean, bootstrap_solve (99–102줄), stripDiscount (119–122줄), eq_stripDiscount_iff (130–131줄), existsUnique_discount_of_couponBonds (148–150줄); MathFinLib/Models/Rates/InterestRateSwap.lean, parSwapRate (66줄), payerSwapValue_eq_zero_iff (76–77줄)"
     checked: original
-    note: "eq_stripDiscount_iff 는 마지막 지급이 0 이 아닌 삼각형 꼴의 가격 등식에 해가 하나뿐이고 차례로 푼 것이라는 것으로 (5)와 같은 진술이다."
+    note: "eq_stripDiscount_iff 는 마지막 지급이 0 이 아닌 삼각형 꼴의 가격 등식에 해가 하나뿐이고 차례로 푼 것이라는 것으로 (5)와 같은 진술이다. existsUnique_discount_of_couponBonds 는 그것을 이표와 액면가로 된 채권에 쓴 것이다. parSwapRate 는 금리 스왑의 값을 0 으로 만드는 고정 이율을 (P_0 − P_n)/A 로 정한 것으로, P_0 = 1 이고 A 가 할인 인자의 합이면 (4)의 첫째 식과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

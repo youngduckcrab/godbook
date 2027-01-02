@@ -13,11 +13,11 @@ sources:
   - ref: lorig-introduction-to-financial-derivatives
     loc: "Chapter 11 Barrier Options (p.149–152), 식 (11.1) (p.150), Lemma 11.2.1 (p.150–151), Theorem 11.2.2 (p.151–152)"
     checked: original
-    note: "넉인과 넉아웃의 정의(p.149)와 (1)의 등식 (11.1)이 출처에 있다. 출처는 이자가 없는 블랙–숄스 모형에서, 시작 가격보다 낮은 장벽의 넉아웃 청구권을 마지막 가격만의 보수로 복제한다(Theorem 11.2.2). (3)과 (5)는 이항 모형에서 넉인의 가격을 그런 보수의 가격으로 적은 것으로, 이자가 있어도 된다. 이 항목은 시각 0 의 가격만 말하고 그 뒤의 복제는 다루지 않는다."
+    note: "넉인과 넉아웃의 정의(p.149)와 (1)의 등식 (11.1)이 출처에 있다. 출처는 이자가 없는 블랙–숄스 모형에서, 시작 가격보다 낮은 장벽의 넉아웃 청구권을 마지막 가격만의 보수로 복제한다(Theorem 11.2.2). (3)과 (5)는 이항 모형에서 넉인의 가격을 그런 보수의 가격으로 적은 것으로, 이자가 있어도 된다. 이 항목은 시각 0 의 가격만 말하고 그 뒤의 복제는 다루지 않는다. Example 11.2.3(p.152)은 낮은 장벽의 넉아웃 콜을 콜 하나와 풋으로 복제하며, 풋의 개수에 행사가격을 장벽으로 나눈 수가 나온다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Models/Binomial/BarrierReflection.lean, binomial_upAndIn_reflection (250줄), binomial_upAndOut_reflection (266줄), binomial_upAndOut_eq (283줄), binomial_maximal_distribution (308줄)"
+    loc: "MathFinLib/Models/Binomial/BarrierReflection.lean, binomial_upAndIn_reflection (250줄), binomial_upAndOut_reflection (266줄), binomial_upAndOut_eq (283줄), binomial_maximal_distribution (308줄); MathFinLib/Models/Binomial/BarrierMarket.lean, price_upAndIn_market (143–159줄); MathFinLib/Pricing/Parity.lean, value_upAndIn_add_upAndOut (211–218줄)"
     checked: original
-    note: "출처는 두 걸음의 확률이 같은 걷기에서 마지막 위치의 함수의 기댓값을 반사로 적으며 할인은 넣지 않는다. 이 항목의 (2)는 오를 확률이 아무 값이어도 되게 무게를 넣고 할인한 꼴이다."
+    note: "BarrierReflection.lean 은 두 걸음의 확률이 같은 걷기에서 마지막 위치의 함수의 기댓값을 반사로 적으며 할인은 넣지 않는다. 이 항목의 (2)는 오를 확률이 아무 값이어도 되게 무게를 넣고 할인한 꼴이다. price_upAndIn_market 은 d = 1/u 이고 위험중립 확률이 1/2 인 이항 모형의 넉인 가격을 할인까지 넣어 적은 것으로 (2)의 특별한 경우이다. value_upAndIn_add_upAndOut 은 (1)의 등식을 시각 0 에서 적은 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

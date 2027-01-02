@@ -11,13 +11,17 @@ requires: [multi-period-market, fundamental-theorem-multi-period, arbitrage-free
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MartingalePricingDiscreteModels.pdf, 2.1 의 Definition 17 (p.11), 2.2 의 Proposition 11, Exercise 8, Theorem 12 (p.12)"
+    loc: "MartingalePricingDiscreteModels.pdf, 2.1 의 Definition 17 (p.11), 2.2 의 Proposition 11, Exercise 8, Theorem 12 (p.12), 3 Examples 의 Example 9 의 Q2 (p.15)"
     checked: original
-    note: "Theorem 12 가 (1)의 (가)와 (다)이고, 출처는 Proposition 11 로 한 시기의 정리에 돌려 증명한다. Proposition 11 은 시장이 완비인 것과 그 안의 모든 한 시기의 모형이 완비인 것이 같다는 것이며 증명은 Exercise 8 로 남긴다. (2)가 그것이다."
+    note: "Theorem 12 가 (1)의 (가)와 (다)이고, 출처는 Proposition 11 로 한 시기의 정리에 돌려 증명한다. Proposition 11 은 시장이 완비인 것과 그 안의 모든 한 시기의 모형이 완비인 것이 같다는 것이며 증명은 Exercise 8 로 남긴다. (2)가 그것이다. Example 9 의 Q2 는 상태 아홉, 자산 셋인 두 시기의 나무가 완비임을, 위험중립 확률이 하나뿐이라는 것과 마디마다의 보수행렬의 계수로 답한다. (1)과 (2)의 판정을 쓴 것이다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Pricing/FTAP/FTAPComplete.lean, isCompleteMarket_of_unique (71–75줄), ftap_two (120–123줄)"
+    loc: "MathFinLib/Pricing/FTAP/FTAPComplete.lean, isCompleteMarket_of_unique (71–74줄), ftap_two (120–122줄)"
     checked: original
     note: "출처는 위험자산이 하나이고 마지막 시각에 모든 정보가 드러나는 시장에서 (1)의 (가)와 (다)가 같음을 증명한다. 위험중립 확률이 하나뿐이면 완비라는 방향을, 이득과 상수로 된 부분공간에 수직인 방향으로 확률을 조금 움직여 얻는 것이 이 항목이 쓰는 복제의 판정과 같다."
+  - ref: lorig-introduction-to-financial-derivatives
+    loc: "4.2절 2nd Fundamental Theorem of Asset Pricing, Definition 4.2.1, Theorem 4.2.2 (p.72)"
+    checked: original
+    note: "출처는 차익거래가 없는 시장에서 모든 파생상품을 복제할 수 있는 것을 완비라 하고, 그것이 위험중립 확률이 하나뿐인 것과 같다는 정리를 시장의 모형을 정하지 않고 증명 없이 적는다. (1)의 (가)와 (다)이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

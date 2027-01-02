@@ -13,7 +13,11 @@ sources:
   - ref: lorig-introduction-to-financial-derivatives
     loc: "4.2.3절 Answer 2: Super-hedging, Definition 4.2.4 (p.75), Theorem 4.2.5 (p.76)"
     checked: original
-    note: "Theorem 4.2.5 가 (1)에 해당한다. 출처는 증명하지 않고 뜻만 설명한다고 적으며, 값이 모두 양수인 위험중립 확률에 걸친 상한으로 적는다. 이 항목은 값이 0 이어도 되는 확률까지 넣어 최댓값으로 적고, (3)에서 양수인 것만의 값의 집합을 정한다. 출처는 무차익 가격의 범위를 양 끝이 하한과 상한인 구간으로 적는다. (3)에 의해 복제할 수 없을 때 양 끝은 들어가지 않는다."
+    note: "Theorem 4.2.5 가 (1)에 해당한다. 출처는 증명하지 않고 뜻만 설명한다고 적으며, 값이 모두 양수인 위험중립 확률에 걸친 상한으로 적는다. 이 항목은 값이 0 이어도 되는 확률까지 넣어 최댓값으로 적고, (3)에서 양수인 것만의 값의 집합을 정한다. 출처는 무차익 가격의 범위를 양 끝이 하한과 상한인 열린구간으로 적는다(p.76). (3)에 의해 복제할 수 없을 때 양 끝은 들어가지 않는다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Risk/DynamicSuperhedging.lean, dynamicSuperhedgingPrice_isLUB_martingale (100–106줄), exists_dynamicSuperhedge_at_price (202–206줄); MathFinLib/Pricing/FTAP/AttainabilityPrices.lean, emmPriceRange_eq_Ioo_of_not_predictablyReplicates (144–150줄)"
+    checked: original
+    note: "출처는 상태가 유한 개일 때 할인한 청구권의 초과복제에 드는 돈의 하한이 값이 0 이어도 되는 마팅게일 확률들에 관한 평균의 상한과 같고, 그 돈으로 초과복제하는 전략이 있다고 증명한다. (1)에 해당한다. 셋째 정리는 복제할 수 없는 청구권의 위험중립 기댓값 전체가 하한과 상한 사이의 열린구간이라는 것으로 (3)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -10,9 +10,13 @@ summary: 자산 여러 개의 수익을 비중을 곱해 더한 확률변수의 
 requires: [discrete-probability-space, random-variable-and-its-distribution, expectation, linearity-of-expectation, variance, covariance-and-correlation, standard-inner-product, matrix, matrix-vector-product, self-adjoint-map, positive-definite-matrix, matrix-game, one-period-market, sum-over-a-finite-set, finite-sum-of-reals]
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MeanVariance-CAPM.pdf, 1 Markowitz's Mean-Variance Analysis, p.1; 1.1 The Efficient Frontier without a Risk-free Asset, (1), p.2"
+    loc: "MeanVariance-CAPM.pdf, 1 Markowitz's Mean-Variance Analysis, p.1; 1.1 The Efficient Frontier without a Risk-free Asset, (1), p.1"
     checked: original
-    note: "비중의 합이 1 인 포트폴리오와, 평균과 분산이 같고 서로 상관없는 자산에서 비중이 모두 1/n 이면 분산이 1/n 배가 된다는 계산이 p.1 에 있다. (3)은 분산이 다르고 상관이 있는 경우로 넓힌 식이다. 출처는 1.1 절의 첫머리에서 수익이 다변량 정규분포를 따른다고 두며, 이 항목은 분산이 있다는 것만 쓴다."
+    note: "비중의 합이 1 인 포트폴리오와, 평균과 분산이 같고 서로 상관없는 자산에서 비중이 모두 1/n 이면 분산이 1/n 배가 된다는 계산이 p.1 에 있다. (3)은 분산이 다르고 상관이 있는 경우로 넓힌 식이다. 출처는 1.1 절의 (1)에서 수익이 다변량 정규분포를 따른다고 두며, 이 항목은 분산이 있다는 것만 쓴다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Choice/Portfolio/CovariancePSD.lean, dotProduct_mulVec_covariance_eq_variance 69행, variance_equal_weights_of_uncorrelated 79행, posSemidef_covariance 110행; MathFinLib/Choice/Portfolio/Equicorrelation.lean, dotProduct_mulVec_equicorrelation_equal_weights 154행"
+    checked: original
+    note: "69행은 (1)의 분산의 식이고 110행은 (2)의 첫 문장이다. 예시 '서로 상관없는 자산을 같은 비중으로 섞기'는 79행과 같은 대상이다. 154행은 분산이 모두 1 이고 상관계수가 모두 같은 경우의 (3)이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

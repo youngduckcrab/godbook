@@ -13,11 +13,11 @@ sources:
   - ref: haugh-foundations-of-financial-engineering
     loc: "BlackScholes.pdf, What the Volatility Surface Tells Us, 식 (18), pp.5–6"
     checked: original
-    note: "출처는 콜 가격의 이차 차분으로 위험중립 분포의 밀도를 근사하고 행사가격에 관한 두 번째 도함수로 극한을 적는다. 이 항목의 (2)는 주식의 보수가 유한 개의 값만 갖는 경우의 대응물이며 근사가 아니라 등식이다."
+    note: "출처는 콜 가격의 이차 차분으로 위험중립 분포의 밀도를 근사하고 행사가격에 관한 두 번째 도함수로 극한을 적는다. 이 항목의 (2)는 주식의 보수가 유한 개의 값만 갖는 경우의 대응물이며 근사가 아니라 등식이다. 식 (18)은 행사가격이 K 의 양옆인 콜을 하나씩 사고 K 인 콜을 둘 파는 나비꼴의 값에서 얻는다(p.5). 상태 하나에서만 양수를 주는 청구권을 콜로 만드는 이 항목의 직관과 같은 발상이다."
   - ref: lorig-introduction-to-financial-derivatives
-    loc: "2.13 Constructing Other Payoffs, Theorem 2.13.3, p.35 (증명은 p.37)"
+    loc: "2.13 Constructing Other Payoffs, Theorem 2.13.3, pp.35–36 (증명은 p.37); 식 (2.14), p.38"
     checked: original
-    note: "출처의 Theorem 2.13.3 은 두 볼록함수의 차인 보수를 채권, 주식, 콜과 풋의 적분으로 적는다. 이 항목의 (1)은 값이 유한 개일 때 콜만으로 적은 대응물이다."
+    note: "출처의 Theorem 2.13.3 은 두 볼록함수의 차인 보수를 상수, 행사가격 λ 인 콜과 풋의 차의 배수, 여러 행사가격의 풋과 콜의 적분의 합으로 적는다. 이 항목의 (1)은 값이 유한 개일 때 콜만으로 적은 대응물이다. 식 (2.14)는 그 보수의 가격을 채권과 콜과 풋의 가격으로 적은 것으로, (4)가 그 대응물이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

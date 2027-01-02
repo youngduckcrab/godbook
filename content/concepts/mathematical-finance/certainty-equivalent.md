@@ -10,9 +10,9 @@ summary: 순증가인 연속함수를 효용함수라 하고, 확률변수의 �
 requires: [discrete-probability-space, random-variable-and-its-distribution, expectation, linearity-of-expectation, jensen-inequality-for-expectation, inverse-of-strictly-monotone-function, convex-function, interval, continuous-function, derivative-and-monotonicity, natural-logarithm, laws-of-logarithm, exponential-function, real-power, finite-set]
 sources:
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Choice/Utility/CertaintyEquivalent.lean, certaintyEquivalent 72행, certaintyEquivalent_eq_of 77행, certaintyEquivalent_eq_of_expectedUtility 87행"
+    loc: "MathFinLib/Choice/Utility/CertaintyEquivalent.lean, certaintyEquivalent 72행, certaintyEquivalent_eq_of 77행, certaintyEquivalent_eq_of_expectedUtility 87행; MathFinLib/Risk/EntropicRisk.lean, certaintyEquivalent_caraUtility_eq_neg_entropicRisk 539행"
     checked: original
-    note: "출처는 기대효용 이상의 효용을 주는 상수들의 하한으로 정하고, 77행에서 순증가인 효용함수에 대하여 그것이 u(c) = E[u(X)] 의 해임을 보인다. 이 항목은 그 해로 정한다. 87행은 유한한 상태 공간의 경우이다."
+    note: "출처는 기대효용 이상의 효용을 주는 상수들의 하한으로 정하고, 77행에서 순증가인 효용함수에 대하여 그것이 u(c) = E[u(X)] 의 해임을 보인다. 이 항목은 그 해로 정한다. 87행은 유한한 상태 공간의 경우이다. 예시 '지수 효용'의 식은 539행과 같은 대상이다."
   - ref: lorig-introduction-to-financial-derivatives
     loc: "4.2.4 Answer 3: Indifference pricing, pp.77–78"
     checked: original

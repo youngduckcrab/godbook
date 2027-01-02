@@ -10,13 +10,17 @@ summary: 자산의 지금 가격과 상태마다의 보수를 벡터와 행렬�
 requires: [real-number-arithmetic, order-properties-of-reals, matrix, matrix-vector-product, standard-basis, standard-inner-product, rn-identifications-and-concatenation, componentwise-order-on-rn, polyhedron, discrete-probability-space]
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MartingalePricingDiscreteModels.pdf, 1.1 Notation and Definitions, Definition 3, p.2; Definition 4, p.3. for_swap_fut-options.pdf, 4.2 The 1-Period Binomial Model, Definition 4, 5, p.12"
+    loc: "MartingalePricingDiscreteModels.pdf, 1.1 Notation and Definitions, Linear Pricing, Definition 1, 3, p.2; Definition 4, p.3; 1.2 Pricing in Single-Period Models, Remark 3, p.5. for_swap_fut-options.pdf, 4.2 The 1-Period Binomial Model, Definition 4, 5, p.12"
     checked: original
-    note: "MartingalePricingDiscreteModels.pdf 의 Definition 4 는 차익거래를 두 종류로 나눈다. A 형은 비용이 음수이고 보수가 모든 상태에서 0 인 것, B 형은 비용이 0 이하이고 보수가 0 이상이면서 0 이 아닌 것이다. for_swap_fut-options.pdf 의 Definition 4 는 A 형을 비용이 음수이고 보수가 0 이상인 것으로 적는다. 이 항목의 차익거래는 뒤의 A 형과 B 형을 합친 것이다. 출처는 상태마다 실제 확률이 양수로 정해져 있다고 하고(p.1) 이 항목은 확률을 두지 않는다."
+    note: "MartingalePricingDiscreteModels.pdf 의 Definition 4 는 차익거래를 두 종류로 나눈다. A 형은 비용이 음수이고 보수가 모든 상태에서 0 인 것, B 형은 비용이 0 이하이고 보수가 0 이상이면서 0 이 아닌 것이다. for_swap_fut-options.pdf 의 Definition 4 는 A 형을 비용이 음수이고 보수가 0 이상인 것으로 적는다. 이 항목의 차익거래는 뒤의 A 형과 B 형을 합친 것이다. 출처는 상태마다 실제 확률이 양수로 정해져 있다고 하고(p.1) 이 항목은 확률을 두지 않는다. p.2 는 A 형의 차익거래가 없으면 가격이 보수에 관해 선형이라고 적는다. (2)의 (iii)과 같은 발상이다. Remark 3 은 실제 확률이 모든 상태에서 양수라는 것 말고는 거의 쓰이지 않는다고 적는다. 주의 '상태의 확률과 차익거래'와 같은 내용이다."
   - ref: riedel-finance-without-probabilistic-prior
-    loc: "2.1 The Topological Model of Finance, Definition 2.1, p.5"
+    loc: "2.1 The Topological Model of Finance, Definition 2.1, p.5; Theorem 2.4 앞의 설명, p.9"
     checked: original
-    note: "출처는 확률을 미리 정하지 않고, 비용이 0 이하이고 모든 상태에서 보수가 0 이상이며 어떤 상태에서 보수가 양수인 포트폴리오를 차익거래라 한다. 출처의 시장에는 가격과 보수가 1 인 자산이 들어 있다. 이 항목은 그런 자산을 가정하지 않으므로 비용이 음수이고 보수가 0 인 포트폴리오도 정의에 넣는다."
+    note: "출처는 확률을 미리 정하지 않고, 비용이 0 이하이고 모든 상태에서 보수가 0 이상이며 어떤 상태에서 보수가 양수인 포트폴리오를 차익거래라 한다. 출처의 시장에는 가격과 보수가 1 인 자산이 들어 있다. 이 항목은 그런 자산을 가정하지 않으므로 비용이 음수이고 보수가 0 인 포트폴리오도 정의에 넣는다. p.9 는 차익거래가 없으면 보수가 같은 두 포트폴리오의 값이 같다고 적는다. (2)의 (iii)이다."
+  - ref: lorig-introduction-to-financial-derivatives
+    loc: "2.9 Bounds for European options 의 첫머리, p.32; 2.14 Exercises, Exercise 2.4, p.40"
+    checked: original
+    note: "출처는 시각 T 의 값이 다른 포트폴리오의 값 이상인 포트폴리오는 그 전의 값도 그 이상이라는 것을 차익거래가 없다는 가정의 결론으로 적고 뒤의 논증에 쓴다. 이것이 (2)의 (i)이다. Exercise 2.4 는 이 대소가 어긋날 때 처음 비용이 0 인 거래 전략을 만들라고 한다. 남는 돈을 채권에 넣는 것이 (3)과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -18,6 +18,10 @@ sources:
     loc: "MathFinLib/Risk/ExpectedShortfall.lean, isLeast_rockafellarUryasev 173행"
     checked: original
     note: "기대부족액이 c 를 움직인 식의 최솟값이라는 정리이다. 이 항목의 증명이 쓰는 기대부족액의 (1)에 해당한다."
+  - ref: haugh-foundations-of-financial-engineering
+    loc: "AssetAlloc-and-RiskManagement.pdf, 4 의 Proposition 3, (28), p.14; 4.1 The Linear Programming Formulation, (29)–(33), Exercise 12, pp.14–15"
+    checked: original
+    note: "Proposition 3 은 보조 변수에 대한 최솟값이 기대부족액이라는 것이고, (28)은 비중과 보조 변수를 함께 움직이는 최소화이다. (30)–(33)은 표본마다 무게가 같은 경우의 선형계획 문제이며 이 항목의 문제와 같은 꼴이다. 그 문제가 옳은지 확인하는 것은 Exercise 12 로 남긴다. 이 항목은 상태의 확률이 서로 달라도 되는 꼴로 쓰고 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

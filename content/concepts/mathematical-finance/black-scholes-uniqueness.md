@@ -14,6 +14,10 @@ sources:
     loc: "Section 6.2, 식 (6.13)과 그 뒤의 문장 (p.105), Section 6.3, 식 (6.15)–(6.17) (p.106–107)"
     checked: original
     note: "출처는 기본해와의 적분으로 해를 쓰고, 그것이 하나뿐인 해라고 증명 없이 말하며, 보수나 해가 커지는 빠르기에 대한 조건을 적지 않는다. 이 항목은 열방정식의 초깃값 문제와 티호노프의 유일성 정리로 두 가지를 증명하고 조건을 진술에 넣는다."
+  - ref: lorig-introduction-to-financial-derivatives
+    loc: "Exercise 6.1 의 (a) (p.111), Exercise 6.6 (p.113), Exercise 6.9 의 (c) (p.114)"
+    checked: original
+    note: "앞의 두 문제는 만기의 가격의 거듭제곱을 받는 계약의 값을 구하며, 예시 '가격의 거듭제곱을 받는 계약'과 같은 대상이다. Exercise 6.9 의 (c)는 외국 돈의 계좌의 값의 로그를 받는 계약이고, 예시 '로그를 받는 계약'과 같은 꼴의 보수이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

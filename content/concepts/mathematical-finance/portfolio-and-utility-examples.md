@@ -11,13 +11,13 @@ requires: [efficient-frontier, tangency-portfolio, capm-equation, certainty-equi
 proof: full
 sources:
   - ref: haugh-foundations-of-financial-engineering
-    loc: "MeanVariance-CAPM.pdf, (1), Exercise 1, p.2; (3), (4), p.3; (5), p.6"
+    loc: "MeanVariance-CAPM.pdf, (2), Exercise 1, p.2; (4), (5), p.3; (6), p.6"
     checked: original
-    note: "(1)에 쓰는 식의 출처이다. 수는 이 항목에서 정했다."
+    note: "(1)에 쓰는 식의 출처이다."
   - ref: coelho-mathfinlib
     loc: "MathFinLib/Choice/Utility/RiskAversion.lean, crraUtility 86행; MathFinLib/Choice/Utility/FiniteLogUtility.lean, isMaxOn_logUtility_of_complete 146행"
     checked: original
-    note: "(2)의 효용함수와 (3)의 최적 금액의 식이다. 수는 이 항목에서 정했다."
+    note: "(2)의 효용함수와 (3)의 최적 금액의 식이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

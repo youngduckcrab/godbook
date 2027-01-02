@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "0 이상이고 (1 − α)⁻¹ 이하인 밀도들에서의 기댓값의 최댓값이라는 것, 최댓값을 주는 밀도의 꼴, 수준에 대한 단조를 일반 확률공간에서 형식 증명으로 둔다. 유한 상태에서 표현하는 집합이 (1)의 𝒬_α 라는 것은 representingSet_expectedShortfall 이다. 출처는 준가법을 최솟값 꼴에서 바로 보이고, 이 항목은 (1)과 표현 정리에서 얻는다."
   - ref: acerbi-tasche-coherence-of-expected-shortfall
-    loc: "Proposition 3.1, pp.5–6; (3.4)–(3.7), p.7; Proposition 3.4, p.7"
+    loc: "Proposition 3.1, pp.5–6; (3.4)–(3.7), p.7; Proposition 3.4, pp.7–8"
     checked: original
     note: "Proposition 3.1 은 기대부족액이 정합 위험측도라는 것이고 준가법은 부록의 계산으로 보인다. (3.4)–(3.7)은 경계의 값에서 일부만 세는 가중치를 정하며, 그것을 나쁜 쪽의 확률로 나눈 것이 (2)의 비 q_k/m_k 이다. Proposition 3.4 는 수준에 대한 단조이고, 출처의 α 는 이 항목의 1 − α 이므로 방향이 반대로 적혀 있다."
   - ref: haugh-foundations-of-financial-engineering
-    loc: "RiskMeasures.pdf, 1.2 Expected Shortfall, Theorem 2 와 증명, pp.4–5"
+    loc: "RiskMeasures.pdf, 1.2 Expected Shortfall, Theorem 2 와 증명, pp.4–5; AssetAlloc-and-RiskManagement.pdf, 4 의 Exercise 11 과 그 앞의 선형계획 문제, p.14"
     checked: original
-    note: "기대부족액이 정합 위험측도라는 정리이다. 출처의 준가법 증명은 순서통계량의 평균의 극한을 쓴다."
+    note: "기대부족액이 정합 위험측도라는 정리이다. 출처의 준가법 증명은 순서통계량의 평균의 극한을 쓴다. 둘째 파일의 선형계획 문제는 무게가 같은 표본의 기대부족액을 성분이 1/K 이하인 확률벡터에서의 최댓값으로 적으며, (1)에서 상태의 확률이 모두 같은 경우에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

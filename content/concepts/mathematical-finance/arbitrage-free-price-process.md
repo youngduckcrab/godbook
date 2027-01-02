@@ -18,6 +18,10 @@ sources:
     loc: "4.1절, Theorem 4.1.2 뒤의 식 (4.3) (p.69)"
     checked: original
     note: "출처는 식 (4.3)으로 값을 정하면 시장에 차익거래를 들이지 않는다고 말로 적는다. (3)은 이 방향과 그 역이다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Pricing/AttainableClaims.lean, isAttainableClaim_iff_emmPrice_eq (192–195줄)"
+    checked: original
+    note: "상태가 유한 개인 여러 시기의 시장에서, 할인한 청구권을 복제할 수 있는 것과 모든 위험중립 확률에서 그 평균이 같은 것이 서로 같은 말이라는 정리이다. (1)의 둘째 판정에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

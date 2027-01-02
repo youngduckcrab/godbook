@@ -12,15 +12,15 @@ sources:
   - ref: haugh-foundations-of-financial-engineering
     loc: "RiskMeasures.pdf, 1.1 Value-at-Risk, Definition 2, Example 2, pp.2–3; Remark 2, p.3"
     checked: original
-    note: "Definition 2 는 손실의 누적분포함수가 α 이상이 되는 x 의 하한으로 정의한다. 유한 표본공간에서는 그 하한이 최솟값이다. Example 2 는 서로 독립인 채권 100 개로 준가법이 깨지는 것을 보인다. 이 항목의 (5)는 상태가 셋인 다른 확률공간을 쓴다."
+    note: "Definition 2 는 손실의 누적분포함수가 α 이상이 되는 x 의 하한으로 정의한다. 유한 표본공간에서는 그 하한이 최솟값이다. Example 2 는 서로 독립인 채권 100 개로 준가법이 깨지는 것을 보이고, Remark 2 는 분포에만 달린 정합 위험측도에서는 그렇게 되지 않는다고 적는다. 이 항목의 (5)는 상태가 셋인 다른 확률공간을 쓴다."
   - ref: acerbi-tasche-coherence-of-expected-shortfall
     loc: "Definition 2.1, Definition 2.2, p.3; Example 5.4 와 Table 1, pp.13–14"
     checked: original
     note: "얻는 양 X 를 변수로 하고 α 를 나쁜 쪽의 확률로 쓴다. 출처의 수준 α 의 값은 손실 −X 의 수준 1 − α 의 아래쪽 분위수이므로, 이 항목의 α 와는 1 에서 뺀 관계이다. Definition 2.1 은 아래쪽 분위수와 위쪽 분위수를 나누어 정의한다. Example 5.4 는 확률이 p, p, 1 − 2p 인 세 상태에서 준가법이 깨지는 것을 보이며, 이 항목의 (5)는 p 를 수준에 따라 정한 같은 꼴의 확률공간이다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Risk/ValueAtRisk.lean, valueAtRisk_le_iff 97행, valueAtRisk_mono 114행, valueAtRisk_comp 122행, valueAtRisk_add_const 130행, valueAtRisk_const_mul 136행, valueAtRisk_mono_level 177행"
+    loc: "MathFinLib/Risk/ValueAtRisk.lean, valueAtRisk_le_iff 97행, valueAtRisk_mono 114행, valueAtRisk_comp 122행, valueAtRisk_add_const 130행, valueAtRisk_const_mul 136행, valueAtRisk_mono_level 177행; MathFinLib/Risk/DiscreteVaR.lean, finiteVaR 108행, finiteVaR_eq_value_min 197행, finiteVaR_comp 214행"
     checked: original
-    note: "일반 확률공간에서 (2), (3)의 (i), (ii), (iii), (4)에 해당하는 것을 형식 증명으로 둔다. valueAtRisk_comp 는 단조증가함수에 연속에 관한 가정을 두고, 이 항목은 유한 표본공간에서 그 가정 없이 보인다."
+    note: "일반 확률공간에서 (2), (3)의 (i), (ii), (iii), (4)에 해당하는 것을 형식 증명으로 둔다. valueAtRisk_comp 는 단조증가함수에 연속에 관한 가정을 두고, 이 항목은 유한 표본공간에서 그 가정 없이 보인다. DiscreteVaR.lean 은 유한한 상태의 경우를 따로 두며, 197행은 최대예상손실이 손실의 값 가운데 하나라는 것, 214행은 연속에 관한 가정이 없는 (3)의 (ii)이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

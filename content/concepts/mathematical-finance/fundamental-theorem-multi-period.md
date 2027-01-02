@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "Theorem 10 이 (2)이고 Proposition 8 이 (1)의 (가)에서 (다)로 가는 방향이다. 출처의 Theorem 10 의 증명은 마디마다의 한 시기 시장에 위험중립 확률을 얻어 곱한다. 이 항목의 증명은 모든 시기의 이득의 표를 한 시기의 시장 하나로 모아 확률을 한꺼번에 얻는다. Definition 18 은 나누는 자산을 번호 n 인 것으로 두며, 이 항목에서는 자산 0 이다."
   - ref: coelho-mathfinlib
-    loc: "MathFinLib/Pricing/FTAP/FTAPDiscrete.lean, exists_isEMM_of_pos_dual (234줄), ftap_discrete (302줄); MathFinLib/Pricing/FTAP/FTAPComplete.lean, IsEMM.sum_mul_eq_zero_of_mem_gainsSubspace (60–62줄)"
+    loc: "MathFinLib/Pricing/FTAP/FTAPDiscrete.lean, exists_isEMM_of_pos_dual (234줄), ftap_discrete (302줄); MathFinLib/Pricing/FTAP/FTAPComplete.lean, IsEMM.sum_mul_eq_zero_of_mem_gainsSubspace (60–61줄)"
     checked: original
     note: "출처는 표본공간이 유한하고 위험자산이 하나일 때, 이득의 부분공간을 0 이상인 벡터들의 단체와 분리해 얻은 양의 벡터를 정규화하여 확률을 만든다. 이득의 공간 전체를 한 번에 쓰는 것이 이 항목과 같고, 분리 대신 이 항목은 한 시기의 기본정리를 쓴다. 이 항목은 자산이 여러 개이다."
   - ref: lorig-introduction-to-financial-derivatives
