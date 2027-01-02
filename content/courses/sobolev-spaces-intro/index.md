@@ -5,9 +5,9 @@ summary: 미분할 수 없는 대상에도 통하는 약한 도함수를 정의�
 level: undergrad
 order: 102
 track: 해석
-requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, fourier-series, hilbert-spaces-intro, partial-differential-equations, calculus-of-variations-intro, mathematical-statistics-intro, special-functions-intro, combinatorics-and-graphs, lebesgue-integration, differential-geometry-of-surfaces, geometry-of-numbers-intro]
+requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, fourier-series, hilbert-spaces-intro, partial-differential-equations, calculus-of-variations-intro, mathematical-statistics-intro, special-functions-intro, combinatorics-and-graphs, lebesgue-integration, differential-geometry-of-surfaces, geometry-of-numbers-intro, polynomials-fields-and-galois]
 status: in-progress
-planned_units: [약한 해, 안쪽의 정칙성과 고전적 해, 콤팩트성과 고윳값, 경계 자취와 노이만 문제, 예와 한계]
+planned_units: [안쪽의 정칙성과 고전적 해, 콤팩트성과 고윳값, 경계 자취와 노이만 문제, 예와 한계]
 ---
 
 팽팽한 막을 테두리에 고정하고 가운데를 누르면 막은 에너지가 가장 작은 모양으로 멈춥니다. 편미분방정식 입문은 그런 모양이 있다면 푸아송 방정식을 만족한다는 것을 보였습니다. 그런데 에너지가 점점 작아지는 모양들을 늘어놓았을 때 그 끝에 정말 두 번 미분할 수 있는 함수가 있을까요? 극한을 잡으려면 빈 곳이 없는 공간이 있어야 하고, 두 번 미분가능한 함수들의 공간에는 빈 곳이 많습니다. 이 강의는 문제를 둘로 나눕니다. 먼저 공간을 넓혀 해가 반드시 있게 하고, 그다음에 그 해가 얼마나 매끄러운지를 묻습니다.
