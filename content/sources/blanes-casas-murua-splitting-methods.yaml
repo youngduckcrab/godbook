@@ -1,0 +1,10 @@
+type: paper
+authors: [Sergio Blanes, Fernando Casas, Ander Murua]
+title: "Splitting methods for differential equations"
+edition: arXiv:2401.01722v3 (2024년 5월 7일)
+year: 2024
+url: https://arxiv.org/abs/2401.01722
+arxiv: "2401.01722"
+access: open
+license: CC BY 4.0 (arXiv 쪽의 표시)
+note: "Acta Numerica (2024) 의 개관 논문이다. 1.6절과 6.3절이 슈뢰딩거 방정식이다. 오차 어림은 진술과 인용만 있고 증명은 없다. 인쇄 쪽 = PDF 쪽."

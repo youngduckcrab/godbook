@@ -1,0 +1,10 @@
+type: paper
+authors: [Christophe Besse, Stéphane Descombes, Guillaume Dujardin, Ingrid Lacroix-Violet]
+title: "Energy preserving methods for nonlinear Schrödinger equations"
+edition: arXiv:1812.04890v1 (2018년 12월 12일)
+year: 2018
+url: https://arxiv.org/abs/1812.04890
+arxiv: "1812.04890"
+access: open
+license: arXiv 비독점 배포 허락 (Creative Commons 가 아니다)
+note: "2절이 비선형 방정식의 크랭크–니컬슨 방법과 그 보존량(p.2–3)이다. 인쇄 쪽 = PDF 쪽. 문장을 옮겨 싣지 않는다."
