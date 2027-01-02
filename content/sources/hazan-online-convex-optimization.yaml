@@ -1,0 +1,10 @@
+type: book
+authors: [Elad Hazan]
+title: "Introduction to Online Convex Optimization"
+edition: arXiv:1909.05207v4 (2026-12-22)
+year: 2026
+url: https://arxiv.org/abs/1909.05207
+arxiv: "1909.05207"
+access: open
+license: arXiv 비독점 배포 허가 (arXiv 초록 쪽의 라이선스 표시)
+note: "학습이론 입문에서 전문가의 조언(1장), 온라인 경사하강법(3장), 공짜 점심은 없다는 정리와 표본 압축(9장), 부스팅(11장)의 근거로 쓴다. 글을 옮기지 않고 진술과 증명의 길을 견주는 근거로만 쓴다. PDF 269쪽이고 인쇄 쪽 = PDF 쪽 − 24. PDF sha256 4db75dad350575d0f2dc53155e085ff234d1ddaf8cee56d66e77fda25615b2e6."

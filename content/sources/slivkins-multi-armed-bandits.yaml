@@ -1,0 +1,10 @@
+type: book
+authors: [Aleksandrs Slivkins]
+title: "Introduction to Multi-Armed Bandits"
+edition: arXiv:1904.07272v8 (2024-04-03)
+year: 2024
+url: https://arxiv.org/abs/1904.07272
+arxiv: "1904.07272"
+access: open
+license: arXiv 비독점 배포 허가 (arXiv 초록 쪽의 라이선스 표시)
+note: "학습이론 입문에서 보상표, UCB, 밴딧의 하한(1·2장)의 근거로 쓴다. 글을 옮기지 않고 진술과 증명의 길을 견주는 근거로만 쓴다. PDF 188쪽이고 인쇄 쪽 = PDF 쪽 − 4. PDF sha256 af7dd519cdf22abcc4394749cbc64749b1b378cd98ca6d1a853dedd424a4660c."

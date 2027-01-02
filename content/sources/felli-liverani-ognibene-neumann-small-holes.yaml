@@ -1,0 +1,10 @@
+type: paper
+authors: ["Veronica Felli", "Lorenzo Liverani", "Roberto Ognibene"]
+title: "Quantitative spectral stability for the Neumann Laplacian in domains with small holes"
+edition: arXiv:2311.05999v3 (2025년 3월 4일)
+year: 2025
+url: https://arxiv.org/abs/2311.05999
+arxiv: "2311.05999"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "인쇄 쪽 = PDF 쪽. 작은 구멍에 노이만 조건을 둔 고윳값의 첫째 항을 구한 논문이다. 작용소가 -Δ + 1 이어서 고윳값이 1 만큼 밀려 있다."

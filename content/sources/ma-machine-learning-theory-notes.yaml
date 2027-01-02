@@ -1,0 +1,8 @@
+type: lecture-notes
+authors: [Tengyu Ma]
+title: "Lecture Notes for Machine Learning Theory (CS229M/STATS214)"
+edition: 2022-06-26 판
+year: 2022
+url: https://raw.githubusercontent.com/tengyuma/cs229m_notes/main/master.pdf
+access: open
+note: "학습이론 입문에서 라데마허 복잡도와 마진 한계(4·5장)의 근거로 쓴다. 라이선스 표시를 찾지 못했다. 글을 옮기지 않고 진술과 증명의 길을 견주는 근거로만 쓴다. 보조정리 5.3(탈라그랑)은 진술만 있고 증명이 없다. PDF 167쪽이고 인쇄 쪽 = PDF 쪽. PDF sha256 35acf185ca7f93eb8d1f79df2342e62b7f934cd3724bcbdf904e08b0e481305d."

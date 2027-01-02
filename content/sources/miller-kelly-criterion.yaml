@@ -1,0 +1,10 @@
+type: paper
+authors: [Steven D. Miller]
+title: "The Kelly criterion and utility function optimisation for stochastic binary games: submartingale and supermartingale regimes"
+edition: "arXiv:2502.16859v1"
+year: 2025
+url: https://arxiv.org/abs/2502.16859
+arxiv: "2502.16859"
+access: open
+license: CC BY 4.0
+note: "PDF 26쪽. 쪽수는 인쇄 쪽이고 PDF 쪽과 같다. 이기면 건 만큼 받는 내기만 다룬다. Theorem 3.4 는 최적 비율을 |p - q| 로 적지만 그 증명이 주는 값은 p - q 이고, p < q 이면 [0, 1) 위의 최댓값은 0 에서 나온다. PDF 의 sha256 은 0c0348efffd363af62178dc84659b482b1545df6b9fc028450111a1835f2e15e 이다."

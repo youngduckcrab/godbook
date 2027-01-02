@@ -1,0 +1,10 @@
+type: book
+authors: [Francesco Orabona]
+title: "Online Learning: A Modern Introduction Using Convex Optimization"
+edition: arXiv:1912.13213v10 (2026-06-21)
+year: 2026
+url: https://arxiv.org/abs/1912.13213
+arxiv: "1912.13213"
+access: open
+license: arXiv 비독점 배포 허가 (arXiv 초록 쪽의 라이선스 표시)
+note: "학습이론 입문에서 퍼셉트론(8장), 온라인 학습의 하한(5장), 온라인 학습을 통계적 학습으로 옮기기(3장), 확률적 밴딧(9장), 게임으로 본 부스팅(15.4절)의 근거로 쓴다. 글을 옮기지 않고 진술과 증명의 길을 견주는 근거로만 쓴다. PDF 328쪽이고 인쇄 쪽 = PDF 쪽 − 12. PDF sha256 cef4edfa97a6e063e53e9c532717c50aa156e5bc782ea49f969b3385011a1b17."

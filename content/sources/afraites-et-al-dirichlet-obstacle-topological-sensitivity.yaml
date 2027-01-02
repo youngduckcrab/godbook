@@ -1,0 +1,10 @@
+type: paper
+authors: ["L. Afraites", "A. Hadri", "M. Hrizi", "H. Kahlaoui", "J. F. T. Rabago"]
+title: "A CCBM-based topological sensitivity method for the detection and reconstruction of small Dirichlet obstacles in a scalar wave equation"
+edition: arXiv:2612.36980v1 (2026년 12월 19일)
+year: 2026
+url: https://arxiv.org/abs/2612.36980
+arxiv: "2612.36980"
+access: open
+license: CC BY 4.0
+note: "인쇄 쪽 = PDF 쪽. 표지에 적힌 날짜는 2026년 12월 23일이다. 2차원에서 디리클레 조건의 작은 장애물의 크기의 함수 1/|log ε| 과 첫째 항을 구한다. 복소수 값 문제를 다루므로 식에 켤레와 실수부가 있다."

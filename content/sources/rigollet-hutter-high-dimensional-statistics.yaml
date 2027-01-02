@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Philippe Rigollet, Jan-Christian Hütter]
+title: "High-Dimensional Statistics"
+edition: arXiv:2310.19244v1
+year: 2023
+url: https://arxiv.org/abs/2310.19244
+arxiv: "2310.19244"
+access: open
+license: CC BY 4.0 (arXiv 초록 쪽의 라이선스 표시)
+note: "학습이론 입문에서 두 가설을 견주어 하한을 얻는 방법(4장)과 최소제곱의 위험(2.2절)을 견주는 데 쓴다. PDF 168쪽이고 본문의 인쇄 쪽 = PDF 쪽 − 7. PDF sha256 99eea6e33a0463b75d1e0a73bb2988b2fe1090424e9306d8050e0679472a75ee."

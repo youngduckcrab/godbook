@@ -1,0 +1,9 @@
+type: paper
+authors: [Frank Riedel]
+title: Finance without Probabilistic Prior Assumptions
+edition: "arXiv:1107.1078v1"
+year: 2011
+url: https://arxiv.org/abs/1107.1078
+arxiv: "1107.1078"
+access: open
+note: "PDF 17쪽. 쪽수는 인쇄 쪽이고 PDF 쪽과 같다. 상태의 확률을 미리 정하지 않고 차익거래를 정의한다(Definition 2.1). 상태공간이 폴란드 공간이고 보수가 연속인 한 시기의 시장이며, 유한한 경우는 그 특별한 경우이다. 이용 허락은 arXiv 의 배포 허락뿐이다. PDF 의 sha256 은 97ec66b447120bc7925e967f137f7e3e53647ccf5d70dfba3e2c539b99928ecc 이다."

@@ -1,4 +1,4 @@
-# 분야 목록. id는 concepts의 폴더 이름과 field 값으로 쓴다. msc는 MSC 2020 대분류 코드.
+# 분야 목록. id는 concepts의 폴더 이름과 field 값으로 쓴다. msc는 MSC 2020 대분류 코드(수리금융만 그 아래 분류).
 logic-foundations: { title: 논리와 기초, title_en: Mathematical logic and foundations, msc: "03" }
 combinatorics: { title: 조합론, title_en: Combinatorics, msc: "05" }
 number-theory: { title: 정수론, title_en: Number theory, msc: "11" }
@@ -24,7 +24,7 @@ information-theory: { title: 정보 이론, title_en: "Information and communica
 convex-geometry: { title: 볼록기하, title_en: Convex and discrete geometry, msc: "52" }
 optimization: { title: 최적화, title_en: "Operations research, mathematical programming", msc: "90" }
 partial-differential-equations: { title: 편미분방정식, title_en: Partial differential equations, msc: "35" }
-game-theory: { title: 게임이론, title_en: "Game theory, economics, finance, and other social and behavioral sciences", msc: "91" }
+game-theory: { title: 게임이론, title_en: "Game theory, economics, and other social and behavioral sciences", msc: "91" }
 dynamical-systems: { title: 동역학계, title_en: Dynamical systems and ergodic theory, msc: "37" }
 numerical-analysis: { title: 수치해석, title_en: Numerical analysis, msc: "65" }
 low-dimensional-topology: { title: 저차원 위상, title_en: Manifolds and cell complexes, msc: "57" }
@@ -38,3 +38,4 @@ control-theory: { title: 제어 이론, title_en: "Systems theory; control", msc
 special-functions: { title: 특수함수, title_en: Special functions, msc: "33" }
 mathematical-biology: { title: 수리생물학, title_en: Biology and other natural sciences, msc: "92" }
 relativity: { title: 상대성이론, title_en: Relativity and gravitational theory, msc: "83" }
+mathematical-finance: { title: 수리금융, title_en: "Actuarial science and mathematical finance", msc: "91G" }

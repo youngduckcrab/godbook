@@ -1,0 +1,10 @@
+type: paper
+authors: [Robert E. Schapire]
+title: "Advances in Boosting (Invited Talk)"
+edition: arXiv:1301.0599v1 (UAI 2002 발표문)
+year: 2002
+url: https://arxiv.org/abs/1301.0599
+arxiv: "1301.0599"
+access: open
+license: arXiv 비독점 배포 허가 (arXiv 초록 쪽의 라이선스 표시)
+note: "학습이론 입문에서 에이다부스트와 그 훈련 오차의 한계(2·3절의 식 (1)–(5))의 근거로 쓴다. 글을 옮기지 않고 진술과 증명의 길을 견주는 근거로만 쓴다. 식 (2)의 증명은 한 줄로만 적혀 있다. PDF 7쪽이고 글자를 기계로 읽은 것이라 식이 깨져 있으므로 식은 PDF 그림으로 확인한다. 둘째 쪽의 인쇄 쪽이 447이다. PDF sha256 62ca65b770794405ba91f0a4bc0584dee09e66a101c42f2ba8e8cc0c8f65582c."
