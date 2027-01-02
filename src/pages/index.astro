@@ -1,8 +1,10 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import ConceptList from '../components/ConceptList.astro';
 import { loadAll, url, LEVEL, COURSE_STATUS } from '../lib/site';
 const { concepts, courses, sequence, unitsOf, sources } = await loadAll();
+const guides = await getCollection('guides');
 const recent = [...concepts].sort((a, b) => +b.data.added - +a.data.added || a.id.localeCompare(b.id)).slice(0, 8);
 const tracks = [...new Set(courses.map((c) => c.data.track))];
 const title = (id) => courses.find((c) => c.id === id)?.data.title ?? id;
@@ -14,6 +16,7 @@ const title = (id) => courses.find((c) => c.id === id)?.data.title ?? id;
 
   <h2>강의 로드맵</h2>
   <p class="muted small">위에서 아래로 갈수록 뒤에 배우는 내용입니다. "예정"인 강의는 아직 작성 전입니다.</p>
+  {guides.map((g) => <p>길잡이: <a href={url(`/guides/${g.id}/`)}>{g.data.title}</a> <span class="small muted">{g.data.summary}</span></p>)}
   {tracks.map((track) => (
     <>
       <h3>{track}</h3>
