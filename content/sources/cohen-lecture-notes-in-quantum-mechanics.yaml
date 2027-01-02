@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Doron Cohen]
+title: "Lecture Notes in Quantum Mechanics"
+edition: arXiv:quant-ph/0605180v6 (2018년 8월 29일)
+year: 2006
+url: https://arxiv.org/abs/quant-ph/0605180
+arxiv: "quant-ph/0605180"
+access: open
+license: arXiv 비독점 배포 허락 (Creative Commons 가 아니다)
+note: "물리학 강의록이다. 위치는 대괄호의 절 번호로 적는다. 10절 연속 방정식, 18절 시간에 따르는 섭동, 25절 전파자, 31–32절 S 행렬과 전달행렬, 39–40절 상자와 WKB. 인쇄 쪽 = PDF 쪽. year 는 arXiv 첫 등록 연도이다. 문장을 옮겨 싣지 않는다."
