@@ -1,0 +1,9 @@
+type: web
+authors: [The mathlib community]
+title: "mathlib4 — Mathlib/Probability 와 Mathlib/MeasureTheory 의 측도론적 확률 파일들"
+edition: "GitHub 저장소 leanprover-community/mathlib4, 커밋 3128ace93189209a0453dcb5c45561d9488aa199 (2027-01-02 에 받음)"
+year: 2027
+url: https://github.com/leanprover-community/mathlib4/tree/3128ace93189209a0453dcb5c45561d9488aa199
+access: open
+license: Apache License 2.0 (파일 머리의 허락 문구)
+note: "Lean 4 의 수학 라이브러리로, 형식 증명의 원본 파일이다. 쪽 번호가 없으므로 이 사이트의 loc 는 파일 이름과 줄(<파일>.lean:<줄>)로 적는다. 줄 번호는 위 커밋의 것이다. 쓰는 파일(Mathlib/ 아래): Probability/{StrongLaw, ConditionalExpectation, HasLawExists}, Probability/BorelCantelli, Probability/Independence/{Basic, ZeroOne}, Probability/Martingale/{Basic, BorelCantelli, Centering, Convergence, OptionalSampling, OptionalStopping}, Probability/CentralLimitTheorem, Probability/Kernel/Disintegration/{CDFToKernel, MeasurableStieltjes, Density}, MeasureTheory 의 PiSystem, OuterMeasure/{Caratheodory, OfFunction, OfAddContent}, Constructions/KolmogorovExtension, Function/{UniformIntegrable, FactorsThrough}, Function/ConditionalExpectation/{Basic, Unique, PullOut, CondJensen}, Integral/Prod, Measure/{Prod, LevyConvergence, Prokhorov, IntegralCharFun, Stieltjes, Decomposition/{RadonNikodym, Lebesgue}, CharacteristicFunction/{Basic, TaylorExpansion}}. 이 사이트는 형식 증명을 옮기지 않고, 진술과 증명의 길을 견주는 데만 쓴다. 등록된 다른 mathlib4 출처와는 파일과 커밋이 달라 따로 둔다."

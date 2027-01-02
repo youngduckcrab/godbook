@@ -10,7 +10,7 @@ const { courses, sequence, unitsOf } = await loadAll();
     const ids = sequence(c.id).map((x) => x.id);
     return (
       <div class="card">
-        <div class="badges"><span class={`badge ${c.data.status}`}>{COURSE_STATUS[c.data.status]}</span><span class="badge">{LEVEL[c.data.level]}</span><span class="badge">{c.data.track}</span></div>
+        <div class="badges"><span class={`badge ${c.data.status}`}>{COURSE_STATUS[c.data.status]}</span><span class={`badge level-${c.data.level}`}>{LEVEL[c.data.level]}</span><span class="badge">{c.data.track}</span></div>
         <h3>{c.data.status === 'planned' ? c.data.title : <a href={url(`/courses/${c.id}/`)}>{c.data.title}</a>} <span class="en small">{c.data.title_en}</span></h3>
         <p>{c.data.summary}</p>
         {ids.length > 0 && <><div class="progress" data-progress={ids.join(',')}><i></i></div><span class="small muted" data-progress-label></span></>}

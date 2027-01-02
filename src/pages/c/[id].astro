@@ -32,7 +32,7 @@ const cite = (s) => `${s.authors.join(', ')}, ${s.title}${s.edition ? ` (${s.edi
   <p class="small"><a href={url('/fields/')}>분야</a> › <a href={url(`/fields/${d.field}/`)}>{FIELDS[d.field]?.title}</a> ›</p>
   <h1>{d.title} <span class="en">{d.title_en}</span></h1>
   <div class="badges">
-    <span class="badge kind">{KIND[d.kind]}</span><span class="badge">{LEVEL[d.level]}</span>
+    <span class="badge kind">{KIND[d.kind]}</span><span class={`badge level-${d.level}`}>{LEVEL[d.level]}</span>
     <span class={`badge ${d.status}`} title={STATUS[d.status].desc}>{STATUS[d.status].label}</span>
     {d.aliases.length > 0 && <span class="muted">다른 이름: {d.aliases.join(', ')}</span>}
   </div>

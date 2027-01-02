@@ -1,0 +1,9 @@
+type: web
+authors: [Lawrence C. Paulson, John Harrison]
+title: "Isabelle/HOL — HOL-Homology (Simplices, Homology_Groups, Brouwer_Degree, Invariance_of_Domain)"
+edition: "GitHub 의 거울 저장소 isabelle-prover/mirror-isabelle 의 커밋 0617516a493ee9a644bde8d5fcce3030e21ee642 (2026-12-31), src/HOL/Homology"
+year: 2026
+url: https://github.com/isabelle-prover/mirror-isabelle
+access: open
+license: "BSD 꼴의 허락 문구 (저장소의 COPYRIGHT 파일)"
+note: "Isabelle/HOL 로 쓴 형식 증명의 원본이다. 네 파일의 머리에는 저자 표시가 없다. authors 는 같은 저장소의 평면 위상 파일들(출처 isabelle-hol-plane-topology)을 따라 적은 것이고 이 폴더에서 확인한 것이 아니다. 쪽 번호가 없으므로 loc 는 정리 이름과 '<파일>.thy:<줄>'로 적는다. 형식 증명을 옮기지 않고 진술과 이름, 증명의 길을 가리키는 데만 쓴다. sha256: Simplices.thy f55c5ed452bf4232911753aa5cd26647764297f626f902121f8029cb9426805f, Homology_Groups.thy ecfbd3ac09554d559cbc02ff6bf21090a15b8a31e7fbfed5777ab603d9e30534, Brouwer_Degree.thy 1832daeb229fea6d1766cc09228b86dbdc70e6a250945afb2548fc9ba8a7901f, Invariance_of_Domain.thy 4e708423a063622bc58f5d0463a2490129ce44f4a8e0e9fb8cbc134723cdfbf6."

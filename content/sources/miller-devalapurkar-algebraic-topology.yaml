@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Haynes Miller, Sanath Devalapurkar, John Ni]
+title: "Algebraic Topology"
+edition: "GitHub 저장소 sanathdevalapurkar/algtop-notes 의 커밋 3f5d3189e2082716a69fccc1711d02ed848552d2 (2018-03-09) 에 있는 main.pdf. 표지의 날짜는 February 22, 2018 (2027-01-02 에 받음)"
+year: 2018
+url: https://github.com/sanathdevalapurkar/algtop-notes
+access: open
+license: "MIT License (저장소의 LICENSE 파일, Copyright (c) 2017 Sanath)"
+note: "표지에 강의는 Haynes Miller, 정리는 Sanath Devalapurkar(강의를 받아 적은 TeX 원고에 바탕을 둠), 그림은 John Ni 라고 적혀 있다. 인쇄 쪽 = PDF 쪽 − 6. 이 사이트는 1부(18.905, 인쇄 3–114쪽)만 쓴다. loc 는 '절 번호와 정리 번호, 인쇄 쪽'으로 적는다. 코경계의 부호는 (df)(σ) = (−1)^{n+1} f(dσ), 공사슬의 교차곱의 부호는 (−1)^{pq} 여서 이 사이트의 것과 다르다. 여러 증명이 숙제나 다른 책으로 미뤄져 있고, 33–37절의 점집합 위상에 관한 자세한 부분은 생략되어 있다. main.pdf 의 sha256 은 80fd23ce4bec90c71f877568c956fa16ee9ee50d124863fe2312f2614de6b785."

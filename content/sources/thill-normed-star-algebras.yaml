@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Marco Thill]
+title: "Introduction to Normed *-Algebras and their Representations, 5th ed."
+edition: "arXiv:math/0701306v2 (2007-01-10)"
+year: 2007
+url: https://arxiv.org/abs/math/0701306
+arxiv: "math/0701306"
+access: open
+license: arXiv 비독점 배포 허락(arXiv 의 nonexclusive-distrib). 문장과 예를 옮기지 않고 사실과 위치만 가리킨다
+note: "PDF 211쪽. 인쇄 쪽 = PDF 쪽 − 6. 이 사이트는 바나흐 대수의 스펙트럼, 곱셈적 범함수와 겔판트 변환, C*-대수, 극분해를 진술과 증명의 길의 근거로 쓴다. 스톤–바이어슈트라스 정리와 알라오글루 정리는 증명 없이 다른 책을 가리킨다."
