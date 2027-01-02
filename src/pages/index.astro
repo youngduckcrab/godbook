@@ -23,7 +23,7 @@ const title = (id) => courses.find((c) => c.id === id)?.data.title ?? id;
           const total = unitsOf(c.id).length + c.data.planned_units.length;
           return (
             <div class="card">
-              <div class="badges"><span class={`badge ${c.data.status}`}>{COURSE_STATUS[c.data.status]}{c.data.status === 'in-progress' && ` · 단원 ${unitsOf(c.id).length}/${total}`}</span><span class="badge">{LEVEL[c.data.level]}</span></div>
+              <div class="badges"><span class={`badge ${c.data.status}`}>{COURSE_STATUS[c.data.status]}{c.data.status === 'in-progress' && ` · 단원 ${unitsOf(c.id).length}/${total}`}</span><span class={`badge level-${c.data.level}`}>{LEVEL[c.data.level]}</span></div>
               <h3>{c.data.status === 'planned' ? c.data.title : <a href={url(`/courses/${c.id}/`)}>{c.data.title}</a>}</h3>
               <p class="small muted">{c.data.summary}</p>
               {c.data.requires.length > 0 && <p class="small muted">먼저: {c.data.requires.map(title).join(', ')}</p>}
