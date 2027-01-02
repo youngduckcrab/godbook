@@ -8,7 +8,6 @@ track: 기초
 requires: [language-of-math, number-theory-intro, number-theory-3, linear-algebra, analysis-intro, riemann-integral, combinatorics-and-graphs, set-theory-size-order-choice, abstract-algebra, series-and-power-series]
 status: in-progress
 planned_units:
-  - 분할 정복과 마스터 정리
   - 이진 나무와 힙
   - 최단 경로와 가장 가벼운 생성나무
   - 최대 흐름
