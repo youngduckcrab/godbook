@@ -1,13 +1,13 @@
 ---
 title: 슈뢰딩거 방정식
 title_en: The Schrödinger Equation
-summary: 양자역학의 기본 방정식인 슈뢰딩거 방정식을 다룬다. 푸리에 변환과 전파핵, 고유함수 전개, 1차원 퍼텐셜의 산란과 속박, 조화진동자와 수소 원자, 섭동과 변분, 비선형 방정식과 솔리톤, 유한차분과 분할법을 저마다 언제 쓰고 어디서 막히는지와 함께 익히고, 해의 존재와 유일성과 보존되는 양을 증명하는 강의이다.
+summary: 양자역학의 기본 방정식인 슈뢰딩거 방정식을 다룬다. 푸리에 변환과 전파핵, 고유함수 전개, 1차원 퍼텐셜의 산란과 속박, 조화진동자와 수소 원자, 섭동과 변분, 비선형 방정식과 솔리톤, 유한차분과 분할 단계 방법을 저마다 언제 쓰고 어디서 막히는지와 함께 익히고, 해의 존재와 유일성과 보존되는 양을 증명하는 강의이다.
 level: grad
 order: 114
 track: 해석
 requires: [complex-analysis, fourier-series, symmetry-of-plane-and-space, discrete-probability, number-theory-3, language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, differential-geometry-of-surfaces, differential-fields-and-elementary-integration, ordinary-differential-equations, fourier-transform-and-zeta, geometry-of-numbers-intro, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, special-relativity-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations, heat-equation, wave-equation, complex-linear-algebra]
 status: in-progress
-planned_units: [1차원 퍼텐셜, 조화진동자와 수소 원자, 존재와 유일성, 근사 방법, 비선형 슈뢰딩거 방정식, 수치 방법, 방법 고르기]
+planned_units: [조화진동자와 수소 원자, 존재와 유일성, 근사 방법, 비선형 슈뢰딩거 방정식, 방법 고르기]
 ---
 
 공을 벽에 던지면 튀어나옵니다. 벽을 넘을 만큼 높이 던지지 않았다면 벽 너머에서 그 공을 찾을 일은 없습니다. 그런데 전자를 얇은 막에 쏘면 막을 넘을 에너지가 모자라도 일부가 반대편에서 나옵니다. 수소 원자가 내는 빛은 아무 색이나 띠지 않고 정해진 몇 가지 색만 띱니다. 이런 일들을 하나의 편미분방정식
@@ -28,7 +28,7 @@ $$
 - **존재와 유일성.** 유계가 아닌 퍼텐셜에서 방정식이 언제 하나뿐인 해를 갖는지 증명합니다.
 - **근사 방법.** 정확히 풀 수 없을 때 쓰는 변분, 섭동, 준고전 어림을 오차와 함께 다룹니다.
 - **비선형 슈뢰딩거 방정식.** 빛의 펄스나 물결의 묶음을 나타내는 방정식에서 해가 언제까지 있는지와 솔리톤을 봅니다.
-- **수치 방법.** 확률을 보존하는 차분법과 분할법의 안정성과 오차를 증명합니다.
+- **수치 방법.** 확률을 보존하는 차분법과 분할 단계 방법의 안정성과 오차를 증명합니다.
 - **방법 고르기.** 문제를 보고 방법을 고르는 기준을 모읍니다.
 
 **먼저 배울 것.** 푸리에 변환과 $\mathbf{L}^2$ 공간, 힐베르트 공간과 유계 작용소, 약한 도함수와 소볼레프 공간, 상미분방정식, 특수함수를 씁니다. 편미분방정식을 처음 만난다면 [[heat-equation-in-n-variables|열방정식]] 강의와 [[wave-equation-in-several-dimensions|파동방정식]] 강의를 먼저 보는 편이 좋습니다. 물리학을 배웠다고 가정하지 않습니다. 물리의 말은 나올 때마다 수학의 말로 바꾸어 적습니다.
