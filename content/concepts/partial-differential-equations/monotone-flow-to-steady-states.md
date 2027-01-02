@@ -10,9 +10,9 @@ summary: "정상 아랫해에서 출발한 해는 시각에 따라 늘어나고,
 requires: [reaction-diffusion-equation, comparison-on-space-time-regions, reaction-diffusion-on-bounded-domains, reflection-method-for-reaction-diffusion, regularity-and-limits-of-reaction-diffusion-solutions, maximal-solutions-of-reaction-diffusion-equations, spatially-homogeneous-solutions, boundary-continuity-by-barriers, dirichlet-eigenvalues-of-a-bounded-open-set, smoothness-of-eigenfunctions, bounds-for-dirichlet-eigenfunctions, positive-part-in-h1, lipschitz-functions-of-l2-elements, maximum-principle-for-elliptic-operators, classical-solvability-of-the-poisson-problem, integration-by-parts, heine-borel-in-rn, interior-and-closure, boundary, open-set-in-metric-space]
 sources:
   - ref: muratov-zhong-threshold-phenomena
-    loc: "Section 2, Proof of Proposition 2.1 (p.4)"
+    loc: "Section 2, Proof of Proposition 2.1 (p.4), Section 3, Lemma 3.3 의 증명 (p.12)"
     checked: original
-    note: "출처는 실수 전체 위의 문제에서 max{1, sup|φ|} 인 상수가 언제나 윗해라는 것을 해의 존재에 쓴다. 진술 (4)의 (i)과 같은 생각이다. 유계 영역과 상자의 진술 (1)–(4)와 그 증명은 이 사이트에서 썼다."
+    note: "출처는 실수 전체 위의 문제에서 max{1, sup|φ|} 인 상수가 언제나 윗해라는 것을 해의 존재에 쓴다. 진술 (4)의 (i)과 같은 생각이다. Lemma 3.3 의 증명은 구간에서 아랫해인 상수 θ* 로부터 출발하고 양 끝의 값이 θ* 인 해가 정상해로 고르게 간다는 것을 다른 문헌을 가리키며 쓴다. 진술 (1)의 (i)과 같은 발상이다. 유계 영역과 상자의 진술 (1)–(4)와 그 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

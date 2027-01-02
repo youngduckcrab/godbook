@@ -14,7 +14,7 @@ sources:
     checked: original
     note: "출처의 식 (6)은 질량작용의 반응항에 물질마다의 확산항을 더한 연립방정식이고, 식 (7)은 반응항이 일반의 두 함수 f, g 인 꼴이다. 출처는 확산하지 않는 물질에 확산계수 0 을 준다. 이 항목은 확산계수를 모두 양수로 두고, 물질의 수와 반응항을 일반으로 둔다. (1)의 장부와 방정식의 관계는 열전도의 모형 항목의 정리를 옮긴 것이고, (2)–(4)의 증명은 이 사이트에서 썼다."
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 13, Reaction–diffusion PDEs 와 식 (13.1) (p.68), Steady states 와 식 (13.2) (p.69)"
+    loc: "Chapter 13, Reaction–diffusion PDEs 와 식 (13.1), 그 뒤의 설명 (pp.68–69), Steady states 와 식 (13.2) (p.69)"
     checked: original
     note: "출처는 구간에서 확산계수가 1 이고 양 끝의 값이 0 인 방정식을 적고, u 를 온도나 농도로 읽으며, 퍼지는 항과 반응항이 서로 겨룬다고 설명한다. 정상해의 뜻은 이 항목과 같다."
 status: reviewed

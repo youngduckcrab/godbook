@@ -14,6 +14,10 @@ sources:
     loc: "2절 Proposition 3 과 그 증명 (pp.9–10)"
     checked: original
     note: "출처의 Proposition 3 은 일반 반군의 방정식에서 0 이상인 최대 해가 하나 있고, 그 끝이 유한하면 크기의 상한이 무한대로 간다는 것이다. 출처의 증명은 크기가 눌린 시각의 열에서 다시 출발한다. 이 항목의 (1), (2)는 ℝⁿ 의 연립방정식에 대한 같은 주장이고, 존재 시간이 크기만으로 정해진다는 것을 써서 시각 하나로 말한다. (3)–(5)의 진술과 증명은 이 사이트에서 썼다."
+  - ref: meglioli-punzo-semigroup-criteria
+    loc: "3절 Proposition 3.2 (p.13), Remark 3.4 (p.14)"
+    checked: original
+    note: "Proposition 3.2 는 열핵이 있는 공간에서 0 이상인 최대 해가 하나 있고 끝나는 시각이 유한하면 크기가 무한대로 간다는 것으로, (1), (2)와 같은 꼴이다. Remark 3.4 는 거듭제곱 반응항에서 폭발 시각을 위에서 누르는 조건을 적는다. 예시 '두 상수 사이에 놓인 처음 값'의 위쪽 한계는 이 조건에서 지수를 2 로 둔 것과 같은 수이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

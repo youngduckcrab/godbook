@@ -13,7 +13,15 @@ sources:
   - ref: li-quan-xu-strang-splitting-allen-cahn
     loc: "2절 2.1 The maximum principle, 식 (2.1)–(2.4) (pp.6–7)"
     checked: original
-    note: "(2)의 (ii)의 식은 출처의 식 (2.2)이다. 출처는 확산을 뺀 방정식을 한 걸음 푸는 데 이 식을 쓰고, 값의 크기가 처음의 크기와 1 가운데 큰 것을 넘지 않는다는 식 (2.4)를 얻는다. (1), (3)–(6)과 모든 증명은 이 사이트에서 썼다."
+    note: "(2)의 (ii)의 식은 출처의 식 (2.2)이다. 출처는 확산을 뺀 방정식을 한 걸음 푸는 데 이 식을 쓰고, 값의 크기가 처음의 크기와 1 가운데 큰 것을 넘지 않는다는 식 (2.4)를 얻는다. 예시 '앨런–칸 방정식의 값은 1 과 −1 쪽으로 눌린다'는 같은 식으로 해의 크기를 누른다. (1), (3)–(6)과 모든 증명은 이 사이트에서 썼다."
+  - ref: langtangen-linge-finite-difference-computing
+    loc: "5.6.3절 Example: Logistic growth (p.464)"
+    checked: original
+    note: "출처는 상수를 없앤 로지스틱 방정식에서 처음 값이 0.1 인 해를 적는다. (2)의 (i)에서 a = 0.1 로 둔 것과 같다."
+  - ref: meglioli-punzo-semigroup-criteria
+    loc: "3.1절 식 (3.2) (p.13), Theorem 3.3 과 Remark 3.4 (p.14)"
+    checked: original
+    note: "출처의 식 (3.2)의 J(a) 는 1/f 의 a 에서 ∞ 까지의 적분이고, f 가 거듭제곱이면 (2)의 (iii)의 T_a 와 같다. Theorem 3.3 은 확산만 시킨 처음 값의 크기를 이 시간에 넣어 폭발 시각을 위에서 누른다. (3)의 (ii)는 처음 값의 하한을 넣는 경우에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

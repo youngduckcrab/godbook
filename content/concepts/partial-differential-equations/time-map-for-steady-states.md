@@ -10,9 +10,9 @@ summary: "구간 위에서 양 끝이 0 인 양의 정상해를, 최댓값이 m 
 requires: [reaction-diffusion-equation, newtonian-equation-and-energy, uniqueness-on-an-interval, continuously-differentiable-maps-are-locally-lipschitz, higher-order-equation-as-system, derivative-and-monotonicity, intermediate-value-theorem, extreme-value-theorem, interior-extremum, derivative-of-inverse-function, derivative-limit-theorem, inverse-of-strictly-monotone-function, fundamental-theorem-of-calculus-first-form, fundamental-theorem-of-calculus-second-form, improper-integral, improper-and-riemann-integral, change-of-variables-in-improper-integrals, continuity-of-parameter-integral, leibniz-integral-rule, inverse-cosine, real-power]
 sources:
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 13, Time maps and linearized stability, Theorem 13.3 (pp.74–75)"
+    loc: "Chapter 13, Time maps and linearized stability, Theorem 13.3 과 그 증명 (pp.74–77)"
     checked: original
-    note: "출처는 왼쪽 끝의 기울기 s 로 정상해를 나타내고 처음으로 0 이 되는 점을 time map T(s) 라 하며, sT′(s) 의 부호로 선형화 안정성을 판정한다. 여기서는 최댓값 m 을 변수로 삼고, 안정성 대신 해의 수를 센다. 진술 (1)–(6)의 꼴과 증명은 이 사이트에서 썼다."
+    note: "출처는 왼쪽 끝의 기울기 s 로 정상해를 나타내고 처음으로 0 이 되는 점을 time map T(s) 라 하며, sT′(s) 의 부호로 선형화 안정성을 판정한다. 여기서는 최댓값 m 을 변수로 삼고, 안정성 대신 해의 수를 센다. 정상해가 구간의 가운데에 대해 대칭이라는 것 (p.76)과 에너지의 식 (13.6) (p.77)은 (1)의 (i)에 해당하고, p.75 의 왼쪽 그림의 방정식은 예시 '세제곱 반응항의 높은 해'의 것과 같다. 진술 (1)–(6)의 꼴과 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

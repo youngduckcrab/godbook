@@ -10,21 +10,25 @@ summary: "물질이나 종이 둘인 반응확산 방정식 여섯 가지, 곧 �
 requires: [reaction-diffusion-equation, mass-action-kinetics, chemical-reaction-network, competitive-lotka-volterra-classification, sir-epidemic-model, equilibrium-and-stability, jacobian-matrix, trace, determinant, asymptotic-stability-by-linearization, stability-of-planar-linear-systems, turing-instability-criterion, square-root-exists, real-number-arithmetic, order-properties-of-reals]
 sources:
   - ref: gambino-lupo-sammartino-schnakenberg
-    loc: "1절 식 (1.2) (pp.1–2), 2절 식 (2.1)과 식 (2.2) 뒤의 행렬 (p.3)"
+    loc: "1절 식 (1.2) (p.2), 2절 식 (2.1)과 식 (2.2) 뒤의 행렬 (p.3), 식 (2.4) (p.4)"
     checked: original
-    note: "(다)의 반응항, 양의 평형점 하나, 그 점에서의 야코비 행렬이 출처에 있다. 출처의 방정식은 한 물질의 기울기가 다른 물질을 움직이는 교차확산의 항을 더 가지고 있고, 이 항목은 그 항을 뺀다."
+    note: "(다)의 반응항, 양의 평형점 하나, 그 점에서의 야코비 행렬이 출처에 있다. 출처의 방정식은 한 물질의 기울기가 다른 물질을 움직이는 교차확산의 항을 더 가지고 있고, 이 항목은 그 항을 뺀다. 식 (2.4)의 임계값에서 교차확산의 계수를 0 으로 두면 예시 '슈나켄베르크 모형에서 무늬가 시작될 수 있는 확산계수의 비'의 비를 주는 식이 된다."
   - ref: dilao-reaction-diffusion-morphogenesis
     loc: "II장 C절 The Brusselator and the Ginzburg-Landau reaction-diffusion models, 반응 (18)과 식 (19)–(21), 그 뒤의 고정점과 안정의 조건 (p.9)"
     checked: original
-    note: "출처의 비율상수 k₁, …, k₄ 를 모두 1 로 둔 것이 (바)이다. 출처의 고정점과 안정이 바뀌는 값 B = 1 + A² 은 (1)의 (바), (3)의 (ii)와 맞는다. 계산은 이 사이트에서 다시 했다."
+    note: "출처의 비율상수 k₁, …, k₄ 를 모두 1 로 둔 것이 (바)이다. 출처의 고정점과 안정이 바뀌는 값 B = 1 + A² 은 (1)의 (바), (3)의 (ii)와 맞는다. 확인 질문 '브뤼셀레이터의 반응항을 내는 반응망을 적어 보라.'의 반응망은 출처의 반응 (18)에서 A, B 의 농도를 상수로 둔 것과 같다. 계산은 이 사이트에서 다시 했다."
   - ref: hansen-henningsson-peaceman-rachford
     loc: "6절 식 (6.4) (p.10)"
     checked: original
     note: "출처는 그레이–스콧 모형의 반응항을 두 상수 ℓ₁, ℓ₂ 로 적는다. 이 항목의 α₀ 가 ℓ₁, α₀ + β₀ 가 ℓ₂ 이다."
   - ref: krause-et-al-turing-systems
-    loc: "3절 (a) Figure 1 의 설명 (p.8)"
+    loc: "3절 Figure 1 의 설명 (p.8)"
     checked: original
     note: "출처는 (다)의 반응항에서 a = 0.01, b = 1.7 로 두고 u = 1.71, v = 0.58138 인 평형점에서 계산을 시작한다. (1)의 (다)의 식에 넣은 값과 같다."
+  - ref: kenne-sign-of-the-wave-speed
+    loc: "1절 식 (1.1) (p.1)"
+    checked: original
+    note: "출처의 경쟁 방정식은 (가)에서 ρ = 1 이고 a 와 b 가 같은 수 k 인 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

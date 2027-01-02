@@ -11,11 +11,11 @@ requires: [chemical-reaction-network, reaction-diffusion-equation, heat-equation
 proof: full
 sources:
   - ref: dilao-reaction-diffusion-morphogenesis
-    loc: "II장 A절 The mass action law and the Turing hypothesis, 식 (1) (p.3), 가정 i)–iii)과 식 (2)–(4) (p.4), 식 (5), (6) (p.5)"
+    loc: "II장 A절 The mass action law and the Turing hypothesis, 식 (1) (p.3), 가정 i)–iii)과 식 (2)–(4) (p.4), 식 (5), (6) (p.5), II장 B절 식 (13)–(15) (p.7), C절 식 (18)–(20) (p.9)"
     checked: original
-    note: "출처의 식 (2)가 질량작용 방정식이고, 식 (4), (5)는 계수행렬의 행 사이의 일차관계에서 나오는 보존 법칙을 상미분방정식에 대해 적는다. (3)의 (i)이 이것에 해당한다. 출처는 물질이 매체에 고르게 섞여 있고 밀도가 낮다는 것, 부피와 온도가 일정하다는 것, 분자가 서로 독립으로 움직인다는 것을 가정으로 든다. 확산이 있을 때의 (3)의 (ii), (iii)과 모든 증명은 이 사이트에서 썼다."
+    note: "출처의 식 (2)가 질량작용 방정식이고, 식 (4), (5)는 계수행렬의 행 사이의 일차관계에서 나오는 보존 법칙을 상미분방정식에 대해 적는다. (3)의 (i)이 이것에 해당한다. 튜링의 반응망 (13)과 브뤼셀레이터의 반응망 (18)에서 보존 법칙 (15), (20)을 적는 것이 그 보기이고, (18)의 반응 2X + Y → 3X 는 (4)의 (ii)의 마지막 반응과 같은 꼴이다. 출처는 물질이 매체에 고르게 섞여 있고 밀도가 낮다는 것, 부피와 온도가 일정하다는 것, 분자가 서로 독립으로 움직인다는 것을 가정으로 든다. 확산이 있을 때의 (3)의 (ii), (iii)과 모든 증명은 이 사이트에서 썼다."
   - ref: gambino-lupo-sammartino-schnakenberg
-    loc: "1절 식 (1.2) (pp.1–2)"
+    loc: "1절 식 (1.2) (p.2)"
     checked: original
     note: "(4)의 (ii)의 반응항은 출처의 식 (1.2)이고 슈나켄베르크 반응이라 불린다. 반응항을 내는 반응망은 이 사이트에서 적었다."
 status: reviewed

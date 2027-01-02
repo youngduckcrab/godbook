@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "1.2.3절은 시간과 양의 단위를 골라 진동의 방정식에서 상수를 없애고, 2.3.7절은 줄의 길이와 처음 모양의 크기를 단위로 삼아 파동방정식을 단위 없는 변수로 적는다. 이 항목의 단계와 같은 발상이다. 식 (5.1)은 상수를 이미 없앤 로지스틱 방정식이다. 반응확산 방정식에 쓴 (1)–(5)의 식과 증명은 이 사이트에서 썼다."
   - ref: gambino-lupo-sammartino-schnakenberg
-    loc: "1절 식 (1.1)과 그 뒤의 d, γ 의 설명 (pp.1–2)"
+    loc: "1절 식 (1.1)과 그 뒤의 d, γ 의 설명 (p.1)"
     checked: original
     note: "출처의 방정식에서 교차확산의 항을 빼면 두 확산계수의 비 d 와 양수 γ 가 남는 (4)의 꼴이다."
+  - ref: castillo-freire-loayza-abstract-semilinear-heat
+    loc: "1절 식 (2)와 그 뒤의 지수 q⋆ 의 설명 (pp.2–3)"
+    checked: original
+    note: "출처는 방정식 (2)에서 모든 양의 해가 폭발하는 지수와 그렇지 않은 지수를 가르는 수로 후지타 지수 1 + 2/N 을 소개한다. (5)에서 전체의 양이 그대로인 지수 1 + 2/n 과 같은 수이다. 출처의 이 자리는 크기 바꾸기를 쓰지 않는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

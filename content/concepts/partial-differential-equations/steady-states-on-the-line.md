@@ -11,9 +11,13 @@ proof: full
 requires: [reaction-diffusion-equation, types-of-scalar-reaction-terms, newtonian-equation-and-energy, uniqueness-on-an-interval, continuously-differentiable-maps-are-locally-lipschitz, higher-order-equation-as-system, intermediate-value-theorem, extreme-value-theorem, limits-of-monotone-functions, derivative-of-inverse-function, inverse-of-strictly-monotone-function, derivative-limit-theorem, hyperbolic-cosine-and-sine, hyperbolic-tangent-and-inverses, time-map-for-steady-states]
 sources:
   - ref: muratov-zhong-threshold-phenomena
-    loc: "Section 3, 식 (3.1)–(3.4)와 Proposition 3.1 (pp.9–10)"
+    loc: "Section 3, 식 (3.1)–(3.4) (p.9), Proposition 3.1 과 식 (3.5) (p.10)"
     checked: original
-    note: "출처는 쌍안정형 등의 반응항에서 실수 전체 위의 혹 모양의 정상해의 존재와 지수적으로 줄어드는 비율을 다룬다. 해의 분류 (1), 단조한 이음 (3)과 (4), 식 (2)의 (iv)와 (5)의 계산, 모든 증명은 이 사이트에서 썼다."
+    note: "출처는 쌍안정형 등의 반응항에서 실수 전체 위의 혹 모양의 정상해의 존재와 지수적으로 줄어드는 비율을 다룬다. 높이가 θ* 이고 평행이동을 빼면 하나라는 것과 0 에서의 미분계수가 음수일 때의 비율이 (2)의 (i), (ii)에 해당하며, θ* 가 여기의 m₀ 이다. 출처는 높이와 유일성을 다른 문헌에서 가져온다. 해의 분류 (1), 단조한 이음 (3)과 (4), 식 (2)의 (iv)와 (5)의 계산, 모든 증명은 이 사이트에서 썼다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "Chapter 13, Theorem 13.2 의 증명 뒤 Motivation for the choice of trial function (p.74)"
+    checked: original
+    note: "출처는 정상해의 방정식을 미분하여 정상해의 도함수가 선형화한 작용소의 값을 0 으로 만든다는 것을 적는다. (6)의 첫 문장과 같은 계산이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

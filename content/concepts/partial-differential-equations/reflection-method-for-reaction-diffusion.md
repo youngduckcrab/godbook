@@ -10,9 +10,13 @@ summary: "구간이나 상자의 반응확산 문제를, 벽마다 거울에 비
 requires: [mild-solutions-of-reaction-diffusion-equations, regularity-and-limits-of-reaction-diffusion-solutions, maximal-solutions-of-reaction-diffusion-equations, comparison-on-space-time-regions, reaction-diffusion-on-bounded-domains, reaction-diffusion-equation, heat-conduction-model, boundary-continuity-by-barriers, closed-box-in-rn, space-of-bounded-functions-is-banach, closed-subset-of-complete-space, banach-fixed-point-theorem, mean-value-theorem, fundamental-theorem-of-calculus-second-form, fundamental-theorem-of-calculus-first-form, continuous-on-compact-is-uniformly-continuous, extreme-value-theorem-for-compact-spaces, parameter-integrals-over-open-sets, iterated-integrals-on-open-sets, smooth-map-on-a-subset]
 sources:
   - ref: dilao-reaction-diffusion-morphogenesis
-    loc: "II.A, 식 (7)–(9) (PDF p.6)"
+    loc: "II장 A절 The mass action law and the Turing hypothesis, 식 (7), (8) (p.5), 식 (9) (p.6)"
     checked: original
-    note: "출처는 한 변이 S 인 입방체의 두 성분 방정식 (7)을 상수해 둘레에서 선형화한 (8)을 노이만 조건 아래에서 코사인의 곱의 급수 (9)로 푼다. 상자와 노이만 조건을 다루는 자리를 이 출처에서 보였다. 넓히는 방법과 (1)–(6)의 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 한 변이 S 인 입방체의 두 성분 방정식 (7)을 상수해 둘레에서 선형화한 (8)을 노이만 조건 아래에서 코사인의 곱의 급수 (9)로 푼다. (1)의 노이만 문제에서 물질이 둘이고 상자가 정육면체인 경우의 선형화이고, 출처의 코사인은 진동수가 2πn/S 꼴인 것뿐이다. 이 항목의 짝함수 연장은 주기가 변의 길이의 두 배이므로 πn/S 꼴도 모두 나온다. 넓히는 방법과 (1)–(6)의 진술과 증명은 이 사이트에서 썼다."
+  - ref: langtangen-linge-finite-difference-computing
+    loc: "2.6절 Generalization: reflecting boundaries 의 머리말 (p.149), 2.6.1절, 2.6.2절 (pp.150–151)"
+    checked: original
+    note: "출처는 파동방정식에서 값이 0 인 경계는 부호를 바꾸어 비추고 기울기가 0 인 경계는 부호를 지켜 거울처럼 비춘다고 설명하며, 노이만 경계의 바깥 격자점에 안쪽의 거울점의 값을 쓴다. 이 항목이 디리클레 벽에서 부호를 바꾸고 노이만 벽에서 그대로 두는 것과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
