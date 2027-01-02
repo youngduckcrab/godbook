@@ -7,7 +7,7 @@ order: 116
 track: 해석
 requires: [geometry-of-numbers-intro, language-of-math, analysis-intro, linear-algebra, topology-intro, linear-algebra-2, linear-algebra-3, riemann-integral, metric-spaces-and-completeness, series-and-power-series, complex-numbers, improper-integrals, combinatorics-and-graphs, multivariable-analysis, multivariable-analysis-2, ordinary-differential-equations, fourier-series, markov-chains, differential-geometry-of-surfaces, convexity-and-linear-programming, differential-forms-and-stokes, hilbert-spaces-intro, partial-differential-equations, dynamical-systems-intro, numerical-analysis-intro, hyperbolic-geometry-intro, calculus-of-variations-intro, mathematical-statistics-intro, differential-topology-intro, differential-fields-and-elementary-integration, special-functions-intro, mathematical-biology-intro, sobolev-spaces-intro, laplace-and-poisson-equations, heat-equation, wave-equation, conservation-laws-and-hamilton-jacobi]
 status: in-progress
-planned_units: ["아랫해와 윗해, 정상해", 안정성과 분기, 폭발, 연립과 무늬, 방법 고르기]
+planned_units: [방법 고르기]
 ---
 
 섬에 풀어 놓은 동물은 해마다 얼마나 멀리 퍼질까요? 불씨는 언제 꺼지고 언제 번질까요? 숲이 얼마나 남아 있어야 그 안의 새가 사라지지 않을까요? 모두 양이 퍼지는 일과 그 자리에서 늘거나 줄어드는 일이 함께 일어나는 문제입니다. 가장 단순한 꼴은
