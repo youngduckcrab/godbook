@@ -7,7 +7,7 @@ field: functional-analysis
 msc: ["47B15", "47A16"]
 level: grad
 summary: 벡터 하나에서 자기수반작용소의 다항식으로 얻는 벡터들이 공간을 채우면, 작용소는 스펙트럼 위의 연속함수에 변수를 곱하는 것과 유니터리 동형이고 연속함수 위의 양의 범함수 하나로 정해진다는 정리. 가분 힐베르트 공간은 그런 부분공간 가산 개의 직교합이다.
-requires: [normed-space, hilbert-space, self-adjoint-operator, continuous-functional-calculus-for-self-adjoint-operators, unitary-and-normal-operators, separable-normed-space, quotient-module, completion-of-an-inner-product-space, stone-weierstrass-theorem, extension-from-a-dense-subspace, orthogonal-decomposition-of-a-hilbert-space, spectral-theorem-for-compact-self-adjoint-operators]
+requires: [normed-space, hilbert-space, self-adjoint-operator, continuous-functional-calculus-for-self-adjoint-operators, unitary-and-normal-operators, separable-normed-space, quotient-module, completion-of-an-inner-product-space, stone-weierstrass-theorem, extension-from-a-dense-subspace, orthogonal-decomposition-of-a-hilbert-space, spectral-theorem-for-compact-self-adjoint-operators, invariant-positive-functional]
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
@@ -29,7 +29,7 @@ added: 2027-01-02
 
 **순환벡터.** $x \in H$에 대하여 $\{p(T)x : p \in \mathbb{K}[X]\}$의 폐포를 $H_x$로 쓰고 $x$가 만드는 **순환 부분공간**(cyclic subspace)이라 한다. $H_x = H$일 때 $x$를 $T$의 **순환벡터**(cyclic vector)라 한다.
 
-**양의 범함수.** $K$가 콤팩트 공간이고 $\ell : C(K, \mathbb{K}) \to \mathbb{K}$가 선형이며, 모든 점에서 $f \ge 0$인 $f$마다 $\ell(f)$가 $0$ 이상의 실수일 때 $\ell$을 **양의 범함수**라 한다.
+**양의 범함수.** $K$가 콤팩트 공간이고 $\ell : C(K, \mathbb{K}) \to \mathbb{K}$가 선형이며, 모든 점에서 $f \ge 0$인 $f$마다 $\ell(f)$가 $0$ 이상의 실수일 때 $\ell$을 **양의 범함수**라 한다. $\mathbb{K} = \mathbb{R}$이면 [[invariant-positive-functional|불변인 양의 범함수]]에서 정한 것과 같다.
 
 다음이 성립한다.
 

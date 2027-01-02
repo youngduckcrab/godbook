@@ -8,7 +8,6 @@ track: 해석
 requires: [language-of-math, linear-algebra-2, differential-topology-intro, complex-analysis, differential-geometry-of-curves, complex-analysis-3, plane-topology, ring-theory-2, polynomials-fields-and-galois, complex-linear-algebra, abstract-algebra, analysis-intro, category-theory-intro, free-groups-and-covering-spaces, group-theory-2, homotopy-and-fundamental-group, modules-2, modules-over-euclidean-domains, multivariable-analysis, representation-theory-of-finite-groups, simplicial-homology, topology-2, topology-intro, simplicial-homology-2, metric-spaces-and-completeness, linear-algebra-3, matrix-groups-and-lie-algebras, complex-numbers, number-theory-intro, group-actions-and-sylow]
 status: in-progress
 planned_units:
-  - 코호몰로지와 곱
   - 코호몰로지 환의 계산과 쓰임
   - 다양체와 쌍대성
 ---

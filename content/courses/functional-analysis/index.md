@@ -6,11 +6,7 @@ level: grad
 order: 106
 track: 해석
 requires: [modules-2, noncommutative-algebra-intro, abstract-algebra, model-theory-intro, lebesgue-integration, series-and-power-series, numerical-analysis-intro, riemann-integral, improper-integrals, complex-analysis, plane-topology, prime-number-theorem, complex-analysis-2, lie-algebras-and-root-systems, ordinary-differential-equations, fourier-series, language-of-math, analysis-intro, topology-intro, metric-spaces-and-completeness, complex-numbers, polynomials-fields-and-galois, linear-algebra-3, complex-linear-algebra, multivariable-analysis, convexity-and-linear-programming, modules-over-euclidean-domains, discrete-probability, topology-2, set-theory-size-order-choice, set-theory-2, ergodic-theory-intro, hilbert-spaces-intro, number-theory-intro, linear-algebra]
-status: in-progress
-planned_units:
-  - 콤팩트 작용소와 프레드홀름 작용소
-  - 바나흐 대수
-  - 스펙트럼 정리
+status: complete
 ---
 
 방정식 $Tx = y$가 풀리는지를 $x$를 구하지 않고 알 수 있을까요? 유한차원에서는 $y$가 $T$의 전치행렬의 핵과 직교하는지만 보면 됩니다. 무한차원에서도 같은 말을 하려면 벡터를 재는 범함수가 넉넉히 있어야 하고, 범함수들이 이루는 공간을 원래 공간만큼 잘 알아야 합니다. 이 강의는 공간과 그 쌍대공간을 나란히 놓고, 한쪽에서 어려운 물음을 다른 쪽으로 옮겨 푸는 방법을 다룹니다.
