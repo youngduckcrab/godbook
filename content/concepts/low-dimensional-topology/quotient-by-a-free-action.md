@@ -11,13 +11,13 @@ requires: [abstract-smooth-manifold, smooth-map-between-abstract-manifolds, real
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Quotient manifolds, 1-manifolds.tex:446–480"
+    loc: "Quotient manifolds, 1-manifolds.tex:446–480; Differentiable manifolds, 1-manifolds.tex:386–405"
     checked: original
-    note: "출처는 몫공간이 하우스도르프일 조건을 동치관계의 그래프가 닫혀 있다는 것으로 적고(465–475행) 증명을 생략하며, 군의 작용으로 나눈 다양체의 일반론은 강의에서 다루지 않는다고 적는다(477–480행). 이 항목은 이산적으로 움직이는 작용만 다루고, 좌표 공으로 차트를 만든다."
+    note: "출처는 몫공간이 하우스도르프일 조건을 동치관계의 그래프가 닫혀 있다는 것으로 적고(465–475행) 증명을 생략하며, 군의 작용으로 나눈 다양체의 일반론은 강의에서 다루지 않는다고 적는다(477–480행). 이 항목은 이산적으로 움직이는 작용만 다루고, 좌표 공으로 차트를 만든다. ℝ 을 ℤ 로 나눈 원은 386–405행의 예이다. 예시 '클라인 병과 뫼비우스 띠'의 뫼비우스 띠는 10-integration.tex:254–258 의 연습문제에서 ℝ × (−1, 1)의 몫으로 나온다."
   - ref: benedetti-differential-topology
     loc: "p. 127"
     checked: original
-    note: "출처는 자유롭고 콤팩트 집합마다 되돌아오는 원소가 유한 개인 작용을 가정하고, 몫이 하우스도르프이고 가산 기저를 갖는다는 것을 알려진 사실로 인용한 뒤 몫사상의 국소 역에 차트를 합성해 아틀라스를 얻는다. (1)의 차트도 그렇게 만들며, 하우스도르프라는 것은 (나)에서, 가산 개의 차트는 좌표 공에서 얻는다."
+    note: "출처는 자유롭고 콤팩트 집합마다 되돌아오는 원소가 유한 개인 작용을 가정하고, 몫이 하우스도르프이고 가산 기저를 갖는다는 것을 알려진 사실로 인용한 뒤 몫사상의 국소 역에 차트를 합성해 아틀라스를 얻는다. (1)의 차트도 그렇게 만들며, 하우스도르프라는 것은 (나)에서, 가산 개의 차트는 좌표 공에서 얻는다. 같은 쪽의 (2)는 실사영공간을 구면을 대척점 사상이 생성하는 군으로 나눈 몫으로 얻는다."
   - ref: alexandrino-bettiol-lie-groups
     loc: "Exercise 3.15, p. 48; Theorem 3.20 과 Remark 3.21, p. 49–50"
     checked: original

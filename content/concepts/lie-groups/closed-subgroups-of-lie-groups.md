@@ -11,9 +11,9 @@ requires: [exponential-map-of-a-lie-group, lie-group, manifold-from-charts, subm
 proof: full
 sources:
   - ref: alexandrino-bettiol-lie-groups
-    loc: "Theorem 1.45–Corollary 1.55, p. 20–23, Corollary 3.25, p. 51"
+    loc: "Theorem 1.45–Corollary 1.55, p. 20–23; Proposition 3.10, p. 47; Corollary 3.25, Proposition 3.28, Exercise 3.30, p. 51–52"
     checked: original
-    note: "닫힌 부분군 정리는 Theorem 1.45, 연속 준동형이 매끄럽다는 것은 Corollary 1.52 (p. 22), 중심은 Corollary 1.55 (p. 23), 몫은 Corollary 3.25 이다. 부분공간이라는 것과 여공간의 지수를 곱한 사상을 쓰는 것은 출처의 증명을 따른다. 출처가 수열을 골라 얻는 단계(Claim 1.49)는 단위구면의 열린 덮개로 바꾸었다. 출처는 몫을 고유하고 자유로운 작용의 정리에서 얻고, 이 항목은 차트를 직접 만든다."
+    note: "닫힌 부분군 정리는 Theorem 1.45, 연속 준동형이 매끄럽다는 것은 Corollary 1.52 (p. 22), 중심은 Corollary 1.55 (p. 23), 몫은 Corollary 3.25 이다. 리 대수의 후보를 exp(tv)로 정하고 여공간의 지수를 곱한 사상을 쓰는 것은 출처의 증명을 따른다. 그것이 부분공간이라는 것을 출처는 캠벨 공식에서, 이 항목은 합의 지수에서 얻는다. 출처가 수열을 골라 얻는 단계(Claim 1.49)는 단위구면의 열린 덮개로 바꾸었다. 출처는 몫을 고유하고 자유로운 작용의 정리에서 얻고, 이 항목은 차트를 직접 만든다. 안정자의 접공간은 Proposition 3.10 (p. 47)에 증명 없이 있고, 몫에서 궤도로 가는 사상은 Proposition 3.28 (p. 51–52)에서 단사 잠김으로 다룬다. 예시 '구면'은 Exercise 3.30 의 (i) (p. 52)에서 SO(n + 1)과 SO(n)으로 적은 것과 같은 대상이다."
   - ref: seri-analysis-on-manifolds
     loc: "Lie groups · The exponential map, 3b-liegroups.tex:121–135, 667–686"
     checked: original

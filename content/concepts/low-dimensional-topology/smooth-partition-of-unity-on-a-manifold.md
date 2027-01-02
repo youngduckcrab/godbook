@@ -11,17 +11,21 @@ requires: [compact-exhaustion-of-a-manifold, smooth-map-between-abstract-manifol
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Partitions of unity, 1-manifolds.tex:834–931"
+    loc: "Partitions of unity, 1-manifolds.tex:836–931"
     checked: original
     note: "(3)은 명제 836–844행이고, 출처는 이것을 단위분할의 존재에서 끌어낸다(926–931행). 단위분할의 존재 정리(921–924행)는 증명을 생략한다. (2)의 (ii)가 그 정리이며, 여기서는 번호 붙은 덮개로 진술한다."
   - ref: chua-differential-geometry
-    loc: "Bump functions and partitions of unity, dg.tex:646–684"
+    loc: "Bump functions and partitions of unity, dg.tex:640–684"
     checked: original
-    note: "출처의 정의는 점마다 0 이 아닌 함수가 유한 개라는 것만 요구한다(651행). 콤팩트한 다양체에서 범프 함수를 합으로 나누는 증명(667–682행)을 국소 유한한 덮개로 넓힌 것이 (2)의 증명이다."
+    note: "출처의 정의는 점마다 0 이 아닌 함수가 유한 개라는 것만 요구한다(651행). 콤팩트한 다양체에서 범프 함수를 합으로 나누는 증명(667–682행)을 국소 유한한 덮개로 넓힌 것이 (2)의 증명이다. 예시 '계량을 이어 붙이는 방식'은 640–661행에서 접공간의 내적을 이어 붙이는 것과 같은 방법이다."
   - ref: benedetti-differential-topology
     loc: "p. 36–37"
     checked: original
-    note: "유한한 덮개에 딸린 단위분할을 다룬다."
+    note: "유클리드 공간에서 범프 함수를 그 합으로 나눈다. p. 36 은 유한한 덮개, p. 37 의 Remark 1.15 는 열린집합의 아무 열린 덮개를 세분하는 국소 유한한 공의 덮개를 쓴다. p. 36 에는 예시 '계량을 이어 붙이는 방식'처럼 리만 계량을 이어 붙이는 식이 있다."
+  - ref: rossetti-differentiable-manifolds
+    loc: "Differentiable Manifolds.tex:2762–2764"
+    checked: original
+    note: "아무 열린 덮개에 딸린 매끄러운 단위분할이 있다는 정리의 진술이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

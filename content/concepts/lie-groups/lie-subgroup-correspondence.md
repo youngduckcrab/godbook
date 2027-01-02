@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "리 부분군의 정의는 111–113행이다. 부분 리 대수마다 연결인 리 부분군이 꼭 하나 있다는 정리는 383–385행에 진술만 있고 다른 책을 가리킨다."
   - ref: alexandrino-bettiol-lie-groups
-    loc: "Theorem 1.23, p. 10–11"
+    loc: "Corollary 1.21, Theorem 1.23, p. 10–11; Remark 1.36, p. 16; Exercise 1.54 의 힌트, p. 23"
     checked: original
-    note: "왼쪽 불변인 접분포의 잎을 쓰는 증명을 따른다. 출처가 인용만 하는 잎의 존재와 초기 성질은 이 단원의 앞 항목에서 증명한 것을 쓴다."
+    note: "왼쪽 불변인 접분포의 잎을 쓰는 증명을 따른다. 출처가 인용만 하는 잎의 존재와 초기 성질은 이 단원의 앞 항목에서 증명한 것을 쓴다. (2)의 (ii)에서 부분군의 지수사상이 제한이라는 것은 Remark 1.36 이고, 리 대수를 exp(tv)로 적은 식은 p. 23 의 힌트에 있다."
   - ref: chua-differential-geometry
-    loc: "Lie groups, dg.tex:1579–1587"
+    loc: "Lie groups, dg.tex:1579–1587; Submanifolds, dg.tex:746–748"
     checked: original
-    note: "정의와 대응의 진술만 있고 증명은 없다."
+    note: "정의와 대응의 진술만 있고 증명은 없다. 예시 '원환면의 연결인 리 부분군'의 무리수 기울기의 직선은 746–748행에 잠긴 부분다양체의 예로 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

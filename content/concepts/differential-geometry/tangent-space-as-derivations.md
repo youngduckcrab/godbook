@@ -11,13 +11,13 @@ requires: [abstract-smooth-manifold, smooth-map-between-abstract-manifolds, smoo
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Germs and derivations, 2-tangentbdl.tex:77–475"
+    loc: "Germs and derivations, 2-tangentbdl.tex:77–481"
     checked: original
-    note: "출처는 점 근방의 함수의 싹 위의 도함수로 접벡터를 정의한다(206행부터). 이 항목은 M 전체에서 매끄러운 함수 위의 도함수를 쓰고, 둘이 같다는 것은 (2)가 말한다. 상수에서 0 이라는 것은 187–201행, 차원은 317–323행, 편미분이 기저라는 것은 361–400행, 좌표 바꾸기는 402–420행이다. (5)는 465행부터의 연습문제에 있는 차트와 벡터의 쌍의 동치류를, 차트에 벡터를 주는 함수로 바꾸어 쓴 것이다."
+    note: "출처는 점 근방의 함수의 싹 위의 도함수로 접벡터를 정의한다(166–181행). 이 항목은 M 전체에서 매끄러운 함수 위의 도함수를 쓰고, 둘이 같다는 것은 (2)가 말한다. 출처에서는 223–272행의 명제가 이에 해당한다. 상수에서 0 이라는 것은 187–201행, 차원은 317–323행, 편미분이 기저라는 것은 361–400행, 좌표 바꾸기는 402–420행이다. (5)는 465행부터의 연습문제에 있는 차트와 벡터의 쌍의 동치류를, 차트에 벡터를 주는 함수로 바꾸어 쓴 것이다. 예시 '유클리드 공간의 열린집합'은 130–162행의 예에 있고, 예시 '좌표 접벡터는 좌표 하나로 정해지지 않는다'는 440–454행의 연습문제와 같은 발상이다. 최댓값에 관한 확인 질문은 3-submanifolds.tex:449–457 의 연습문제와 같은 사실이다."
   - ref: chua-differential-geometry
-    loc: "Smooth functions and derivatives, dg.tex:368–517"
+    loc: "Smooth functions and derivatives, dg.tex:368–517; Bump functions and partitions of unity, dg.tex:553–638"
     checked: original
-    note: "출처는 열린집합 U 위의 함수의 도함수로 정의하고 U 에 따르지 않는다는 것을 범프 함수로 보인다고 예고한다(375–387행). 기저의 증명(403–433행)은 테일러 정리의 이차항을 쓰고, 이 항목은 일차항을 한 번 나누는 보조정리를 쓴다."
+    note: "출처는 열린집합 U 위의 함수의 도함수로 정의하고 U 에 따르지 않는다는 것을 범프 함수로 보인다고 예고한다(375–387행). 그 보조정리는 629–638행이다. 기저의 증명(403–433행)은 테일러 정리의 이차항을 쓰고, 이 항목은 일차항을 한 번 나누는 보조정리를 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,13 +11,17 @@ requires: [submanifold-of-an-abstract-manifold, tangent-bundle-of-an-abstract-ma
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Embeddings, submersions and immersions, 3-submanifolds.tex:321–480"
+    loc: "Embeddings, submersions and immersions, 3-submanifolds.tex:321–498"
     checked: original
-    note: "(1)의 근거인 조각 차트와 부분다양체의 대응이 321–356행이고, 방정식으로 준 집합의 접공간이 463–479행이다."
+    note: "(1)의 근거인 조각 차트와 부분다양체의 대응이 321–356행이고, 방정식으로 준 집합의 접공간이 463–479행이다. 예시 '구면의 접공간'은 481–498행의 예와 연습문제에 있다."
   - ref: chua-differential-geometry
-    loc: "Submanifolds, dg.tex:683–729"
+    loc: "Submanifolds, dg.tex:688–727"
     checked: original
     note: "부분다양체의 정의와 부분다양체가 다양체라는 것을 증명한다."
+  - ref: benedetti-differential-topology
+    loc: "Remarks 6.2 의 (2), p. 126; p. 127"
+    checked: original
+    note: "유클리드 공간 안의 다양체가 추상 다양체이고, 그 사이의 매끄러운 사상과 미분동형이 추상 다양체의 정의에도 맞는다고 증명 없이 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

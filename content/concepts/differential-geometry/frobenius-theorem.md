@@ -11,9 +11,9 @@ requires: [distribution-on-a-manifold, straightening-vector-fields, commuting-fl
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Frobenius Theorem, appendices.tex:57–88"
+    loc: "Frobenius Theorem, appendices.tex:58–88"
     checked: original
-    note: "출처의 증명은 줄거리이다(69–75행). 좌표로 내린 사영과 관련된 국소 틀이 교환한다는 생각은 그것을 따르고, 괄호가 0 이라는 것은 좌표 함수에 직접 넣어 확인한다. 반례 '대합적이 아닌 평면장에서 한 바퀴 돌기'의 접분포는 77–82행의 연습문제의 것과 같다."
+    note: "정리는 58–60행이다. 적분다양체가 있으면 대합적이라는 쪽은 62–68행에서 증명하고, 거꾸로는 줄거리만 적는다(69–75행). 좌표로 내린 사영과 관련된 국소 틀이 교환한다는 생각은 그것을 따르고, 괄호가 0 이라는 것은 좌표 함수에 직접 넣어 확인한다. 반례 '대합적이 아닌 평면장에서 한 바퀴 돌기'의 접분포는 77–82행의 연습문제의 것과 같고, 예시 '포물면의 평평한 차트'의 접분포는 83–88행의 연습문제의 것과 같다."
   - ref: alexandrino-bettiol-lie-groups
     loc: "Theorem A.18, p. 115"
     checked: original
