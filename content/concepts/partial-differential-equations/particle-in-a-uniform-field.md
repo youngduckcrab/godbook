@@ -11,9 +11,17 @@ requires: [schrodinger-equation-and-probability-current, symmetries-of-the-schro
 proof: full
 sources:
   - ref: rosu-elementary-quantum-mechanics
-    loc: "문제 4.2, p. 87"
+    loc: "문제 4.2, pp. 87–88"
     checked: original
-    note: "출처는 y″ + xy = 0 의 준고전 어림을 다루면서 이 방정식이 고른 중력장과 전기장에서 나온다고 적는다. 가속하는 좌표계로 푸는 방법과 모든 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 y″ + xy = 0 의 준고전 어림을 다루면서 이 방정식이 고른 중력장과 전기장의 연구에 중요하다고 적는다. (3)의 방정식은 눈금을 바꾸고 옮기면 이것이 된다. 가속하는 좌표계로 푸는 방법과 증명은 이 사이트에서 썼다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[10.2] 절, 식 (10.9)–(10.15), p. 52"
+    checked: original
+    note: "위치와 속도의 기댓값의 변화율을 구하고, 장이 상수이면 기댓값이 고전 운동방정식을 정확히 따른다고 적는다. (2)의 평균에 해당한다."
+  - ref: simon-kato-work-on-quantum-mechanics
+    loc: "3절, Example 3.3 (pp.20–21)"
+    checked: original
+    note: "고른 전기장 속의 수소 원자를 다루며, 전기장이 0 이 아니면 원자핵의 전하가 0 인 경우를 포함해 스펙트럼이 실직선 전체이고 절대연속이라고 적는다. 전하가 0 인 경우가 n = 3 인 이 항목의 문제이고, (4)는 그때 고윳값이 없다는 것에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

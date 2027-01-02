@@ -11,13 +11,21 @@ requires: [complex-l2-and-sobolev-spaces, complex-valued-integrals-over-open-set
 proof: full
 sources:
   - ref: schoeffel-fluid-mechanics
-    loc: "Further Sobolev's theorems (pp.96–97)"
+    loc: "First Sobolev's inequalities 의 (ii)와 그 증명 (pp.90–95); Further Sobolev's theorems (pp.96–97)"
     checked: original
-    note: "출처는 전체 공간에서 가글리아르도–니런버그–소볼레프 부등식을 일반의 지수로, 상수의 값을 밝히지 않고 증명 없이 적는다. 그 지수의 관계식에 l = 1, j = k = 0, p = q = 2 를 넣고 r = 4, 6 으로 두면 (1)–(4)의 지수가 나온다. 출처가 함께 적은 범위 p ≤ r ≤ q 는 이 경우를 담지 않는다. 상수와 증명, (5)–(8)은 이 사이트에서 썼다."
+    note: "출처는 기울기의 L^p 노름으로 np/(n−p) 제곱의 적분을 누르는 부등식을 증명한다. n = 3, p = 2 이면 (4)의 여섯제곱 부등식과 지수가 같다. 좌표마다 선적분으로 |u| 를 누르고 횔더 부등식을 되풀이한 뒤 u 의 거듭제곱에 쓰는 길이며, 상수의 값은 밝히지 않는다. 예시 '지수는 늘이기가 정한다'는 출처가 p.91 에서 높이와 길이가 정해진 봉우리로 지수를 얻는 것과 같은 발상이다. pp.96–97 에는 가글리아르도–니런버그–소볼레프 부등식이 일반의 지수로 증명 없이 있다. 그 지수의 관계식에 l = 1, j = k = 0, p = q = 2 를 넣고 r = 4, 6 으로 두면 (1)의 p = 4, 6 과 (2)–(4)의 지수가 나온다. 출처가 함께 적은 범위 p ≤ r ≤ q 는 이 경우를 담지 않는다. 상수를 밝힌 증명과 (5)–(8)은 이 사이트에서 썼다."
   - ref: ozanski-pooley-leray-review
     loc: "3.3 Characterisation of singularities, 식 (3.21) 뒤의 설명 (p.33)"
     checked: original
     note: "출처는 3차원에서 여섯제곱의 적분을 기울기로 누르는 부등식을 가글리아르도–니런버그–소볼레프 부등식이라는 이름으로 증명 없이 쓴다. (4)의 첫 식에 해당한다."
+  - ref: holmer-roudenko-blow-up-cubic-nls
+    loc: "2절, 식 (2.2), (2.3)과 각주 9 (pp. 8–9)"
+    checked: original
+    note: "가글리아르도–니런버그 부등식을 바닥상태로 적은 최적의 상수와 함께 인용한다. p = 3 으로 두면 N = 2, 3 에서 (2)와 (3)의 마지막 식과 지수가 같다. 각주는 끝의 지수에서 이것이 소볼레프 매장이 된다고 적는다."
+  - ref: dionne-partial-differential-equations
+    loc: "Imbedding 절, In ℝⁿ 소절의 표, sobolev.tex:3038–3068"
+    checked: original
+    note: "ℝⁿ 에서 H^{1,p} 가 들어가는 L^q 의 지수를 증명 없이 표로 적는다. p = 2 일 때 n = 1 의 L^∞, n = 2 의 모든 q ≥ 2, n = 3 의 2 ≤ q ≤ 6 이 (1)–(4)의 지수를 담는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

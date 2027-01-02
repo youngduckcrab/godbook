@@ -11,9 +11,17 @@ requires: [hilbert-space, space-of-bounded-operators, bounded-linear-operator, s
 proof: full
 sources:
   - ref: moretti-foundations-of-quantum-mechanics
-    loc: "§3.6.2–3.6.3, 정의 139 와 정리 142, pp. 82–84"
+    loc: "3.6.3절, 정의 139 와 정리 142, Remark 143 (a), pp. 82–84; 3.6.4절, 식 (91), p. 85"
     checked: original
-    note: "출처는 강연속인 유니터리 군의 정의와 스톤 정리를 적고 증명은 다른 책에 맡긴다. 이 항목은 군에서 생성작용소로 가는 방향만 다루며, 생성작용소를 i(U(h)x − x)/h 의 극한으로 정하는 것은 출처의 정리 142 의 (b)와 같다. 번호 붙은 성질의 증명은 모두 이 사이트에서 썼다."
+    note: "출처는 강연속인 유니터리 군의 정의와 스톤 정리를 적고 증명은 다른 책에 맡긴다. 이 항목은 군에서 생성작용소로 가는 방향만 다루며, 생성작용소를 i(U(h)x − x)/h 의 극한으로 정하는 것은 출처의 정리 142 의 (b)와 같다. 정리 142 의 (c)와 식 (91)은 (1)의 (iii), Remark 143 의 (a)에서 유계인 경우는 (6)의 (i)에 해당한다. 번호 붙은 성질의 증명은 모두 이 사이트에서 썼다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[8.1]–[8.3] 절, pp. 42–43; [8.5]–[8.6] 절, 식 (8.24)–(8.31), pp. 44–45"
+    checked: original
+    note: "출처는 시간 변화의 작용소에서 해밀토니언을 생성작용소로 얻고, 고유상태에 위상만 곱해진다는 것과 고유상태의 합의 시간 변화를 적는다. 정의역은 따지지 않는다. 예시 '두 상태 사이를 오가는 군'은 출처가 식 (8.29)에서 얻는, 두 자리를 오가는 입자와 같은 대상이다."
+  - ref: simon-kato-work-on-quantum-mechanics
+    loc: "7절, 식 (7.8)과 그 앞의 등식 (p.62)"
+    checked: original
+    note: "닫힌 대칭 작용소 C 와 실수 κ 에 대하여 ‖(C+iκ)φ‖² = ‖Cφ‖² + κ²‖φ‖² 이라는 등식과, C ± iκ 가 전사인 것이 자기수반의 판정이라는 것을 쓴다. 등식은 κ = ±1 일 때 (3)의 첫 부분이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

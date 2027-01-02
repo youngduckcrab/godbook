@@ -13,11 +13,19 @@ sources:
   - ref: komech-lectures-on-quantum-mechanics
     loc: "7.2 절의 불확정성 원리, p. 56"
     checked: original
-    note: "출처는 위치와 운동량의 편차를 정하고 그 곱이 플랑크 상수의 크기라고만 적는다. 정의역을 밝힌 𝐋² 의 진술, 여러 변수의 꼴, 시간에 따른 분산의 법칙과 모든 증명은 이 사이트에서 썼다."
+    note: "출처는 위치와 운동량의 편차를 정하고 그 곱이 플랑크 상수의 크기라고만 적는다. 이 항목의 분산은 그 편차의 제곱이다."
   - ref: rosu-elementary-quantum-mechanics
-    loc: "문제 5.3, 식 (128), p. 106"
+    loc: "문제 5.3, 식 (128)–(136), pp. 106–108"
     checked: original
     note: "출처는 조화진동자의 고유함수에서 분산의 곱이 플랑크 상수의 제곱의 1/4 이상임을 계산한다. 부등식의 상수를 견주었다."
+  - ref: laugesen-harmonic-analysis
+    loc: "24장 Uncertainty principles, Theorem 24.4 (p.144), Example 24.5 와 식 (24.2) (p.145), Remark 24.6 의 1번–3번 (pp.145–146)"
+    checked: original
+    note: "출처는 두 작용소의 교환자에 대한 부등식을 정의역을 밝혀 증명하고, 위치와 운동량의 작용소에 써서 L²(ℝ) 의 불확정성 부등식을 얻는다. n = 1 인 (1)에 해당한다. Remark 24.6 은 등호가 가우스 함수일 때만 성립한다는 것, 부분적분으로 하는 증명, 여러 변수로 넓어진다는 것을 적는다. 시간에 따른 분산의 법칙 (3)과 이 항목의 증명은 이 사이트에서 썼다."
+  - ref: moretti-foundations-of-quantum-mechanics
+    loc: "1.5절, 식 (21), (22)와 Exercise 14 (p.16)"
+    checked: original
+    note: "급감소함수에서 위치와 운동량의 교환 관계를 적고, 그것과 코시–슈바르츠 부등식으로 불확정성 부등식을 증명한다. 급감소함수에서의 (1)이고, 내적의 허수부를 쓰는 길이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

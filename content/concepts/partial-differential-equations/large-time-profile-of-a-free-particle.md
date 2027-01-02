@@ -13,7 +13,15 @@ sources:
   - ref: cohen-lecture-notes-in-quantum-mechanics
     loc: "[25.2] 절, pp. 118–119"
     checked: original
-    note: "출처에서는 자유 입자의 핵만 확인했다. 핵의 지수를 펼쳐 오랜 뒤의 모양을 읽는 이 항목의 진술과 증명은 이 사이트에서 썼다."
+    note: "출처에는 이 항목이 쓰는 자유 입자의 핵이 있다. 핵의 지수를 펼쳐 오랜 뒤의 모양을 읽는 증명은 이 사이트에서 썼다."
+  - ref: komech-lectures-on-quantum-mechanics
+    loc: "정리 5.4 와 그 증명, pp. 44–45; 연습문제 5.7, p. 45"
+    checked: original
+    note: "출처는 클라인–고든 방정식의 파동묶음이 군속도로 움직이는 공 안에 모인다는 것을 정류위상으로 보이고, 자유 슈뢰딩거 방정식의 경우를 문제로 낸다. 운동량이 오랜 뒤의 자리를 정한다는 (3)과 같은 발상이다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "15장 Laplacian (free Schrödinger) on all of space, Spectral decomposition (p.88)"
+    checked: original
+    note: "공간 전체에서 −Δ 에 제곱적분가능한 고유함수가 없다는 것을 푸리에 변환으로 보인다. (5)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

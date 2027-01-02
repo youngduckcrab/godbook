@@ -11,15 +11,15 @@ requires: [complex-field, complex-conjugate, complex-exponential-function, stand
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "17장 Fourier transforms in L²(ℝ^d), Theorem 17.1 (p.97)과 그 증명 (p.98), Remark 17.3 (p.99)"
+    loc: "17장 Fourier transforms in L²(ℝ^d), Theorem 17.1 (p.97)과 그 증명, Example 17.2 (p.98), Remark 17.3 (p.99)"
     checked: original
-    note: "출처의 변환은 지수가 −iξx 이고 (2π)^{−d} 이 붙는다. 출처는 적분가능하고 제곱적분가능한 함수에서 시작해 L² 로 늘이고, 반전은 콤팩트 집합 밖에서 0인 매끄러운 함수에서 확인해 늘인다. 이 항목의 (1)은 급감소함수에서 시작한다. (2)의 (ii)는 Remark 17.3 이다. 이 항목의 증명은 르베그 측도를 쓰지 않도록 이 사이트에서 썼다."
+    note: "출처의 변환은 지수가 −iξx 이어서 내적의 등식과 역변환에 (2π)^{−d} 이 붙는다. 출처는 적분가능하고 제곱적분가능한 함수에서 시작해 L² 로 늘이고, 반전은 콤팩트 집합 밖에서 0인 매끄러운 함수에서 확인한 뒤 연속성으로 늘인다. 이 항목의 (1)은 급감소함수에서 시작한다. (2)의 (ii)는 Remark 17.3 이다. 예시 '지시함수의 변환'과 반례 '변환이 연속이 아닌 원소'는 Example 17.2 와 같은 대상이다. 이 항목의 증명은 르베그 측도를 쓰지 않도록 이 사이트에서 썼다."
   - ref: moretti-foundations-of-quantum-mechanics
     loc: "2장, Example 36 (pp.24–25), Example 44 (2)와 식 (31), (32) (p.27)"
     checked: original
     note: "출처는 슈바르츠 공간에서 정한 변환이 내적을 보존한다는 것과 조밀성으로 L² 의 유니터리 작용소로 늘어난다는 것을 말하고 확인은 연습으로 남긴다. 운동량 작용소를 변환 쪽의 좌표 곱셈으로 정하는 식 (31)이 이 항목의 (3)에 해당한다. 증명은 이 사이트에서 썼다."
   - ref: dionne-partial-differential-equations
-    loc: "Fourier Transforms 절, Theorem distr_plancherel, distributions.tex:1434–1449"
+    loc: "Fourier Transforms 절, Theorem distr_plancherel, distributions.tex:1434–1448"
     checked: original
     note: "출처는 L² 의 푸리에 변환이 힐베르트 공간의 동형이라는 것과, 적분가능하고 제곱적분가능한 함수에서는 적분으로 정한 변환과 같다는 것을 증명 없이 진술한다."
 status: reviewed

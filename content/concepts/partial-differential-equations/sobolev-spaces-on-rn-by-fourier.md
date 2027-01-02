@@ -13,11 +13,23 @@ sources:
   - ref: simon-kato-work-on-quantum-mechanics
     loc: "7절, 식 (7.4) (p.60), 식 (7.12)–(7.14) (pp.62–63)"
     checked: original
-    note: "출처는 −Δ 의 정의역을 (1+k²)φ̂ 가 제곱적분가능한 φ 전체로 적고, 3차원에서 코시–슈바르츠 부등식과 플랑셰렐 공식으로 φ̂ 의 적분을 눌러 φ 의 최댓값을 −Δφ 와 φ 의 노름으로 누른다. 이 항목의 (4)는 같은 계산을 실수 차수 s 와 차원 n 에서 한 것이다. 상수를 적고 연속함수로 읽는 부분을 포함한 증명은 이 사이트에서 썼다."
+    note: "출처는 −Δ 의 정의역을 (1+k²)φ̂ 가 제곱적분가능한 φ 전체로 적고, 3차원에서 코시–슈바르츠 부등식과 플랑셰렐 공식으로 φ̂ 의 적분을 눌러 φ 의 최댓값을 −Δφ 와 φ 의 노름으로 누른다. 이 항목의 (4)는 같은 계산을 실수 차수 s 와 차원 n 에서 한 것이다. 증명은 이 사이트에서 썼다."
   - ref: laugesen-spectral-theory-pde
     loc: "Domains and inverses of (unbounded) operators 절 (p.102)"
     checked: original
     note: "출처는 −Δ + 1 이 H² 에서 L² 로 가는 전단사라는 것을 푸리에 변환에 (1+4π²|ξ|²)^{−1} 을 곱해 설명하고 확인을 독자에게 남긴다. 변환의 약속이 이 사이트와 같다. 이 항목의 (2)의 (iii)에 해당하고, 증명은 이 사이트에서 썼다."
+  - ref: dionne-partial-differential-equations
+    loc: "The W^{k,p} spaces 절, Theorem sob_wk2_wk2 와 그 증명, sobolev.tex:153–285, Definition sob_2nd_wk2, sobolev.tex:290–300; Imbedding 절, Theorem sob_TheSobLemma 와 그 증명, sobolev.tex:3081–3159"
+    checked: original
+    note: "출처는 정수 차수에서 약한 도함수로 정한 노름과 (1+‖y‖²)^k 를 곱해 적분한 변환의 노름이 동치라는 것을 증명하고, 그 식으로 실수 차수의 공간을 정한다. 각각 (2)의 (i), (ii)와 이 항목의 정의에 해당한다. 변환의 지수에 2π 가 없어 여기의 1+4π²‖ξ‖² 이 출처에서는 1+‖y‖² 이다. Sobolev's Lemma 는 s > k + n/2 일 때의 매장이고 (4)의 (i), (iii)에 해당하며, 코시–슈바르츠 부등식으로 변환의 적분을 누르는 것이 같다."
+  - ref: schoeffel-fluid-mechanics
+    loc: "Further Sobolev's theorems (p.96)"
+    checked: original
+    note: "차수가 양수인 공간 사이의 보간 부등식을 증명 없이 적는다. (3)의 첫 식에 해당한다."
+  - ref: moretti-foundations-of-quantum-mechanics
+    loc: "1.5절, 식 (17)과 그 뒤의 문장 (p.14); 2.1절, 식 (31), (32) (p.27)"
+    checked: original
+    note: "ℝ 의 운동량 작용소의 정의역이 약한 도함수가 제곱적분가능한 함수 전체, 곧 H¹(ℝ) 라고 적고, 뒤에서 변환 쪽의 좌표 곱셈으로 다시 적는다. n = k = 1 인 (2)의 (i)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

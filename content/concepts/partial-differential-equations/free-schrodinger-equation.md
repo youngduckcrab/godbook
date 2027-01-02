@@ -17,7 +17,7 @@ sources:
   - ref: komech-lectures-on-quantum-mechanics
     loc: "연습문제 5.7, p. 45"
     checked: original
-    note: "자유 슈뢰딩거 방정식의 파동묶음을 푸리에 적분으로 적는 문제이다. 해의 꼴을 견주었다."
+    note: "자유 슈뢰딩거 방정식에서 운동량이 k* 둘레에 모인 파동묶음이 운동량 k* 인 비상대론적 자유 입자처럼 움직인다는 것을 보이게 하는 문제이다. 이 항목의 푸리에 쪽의 식이 그 출발점이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

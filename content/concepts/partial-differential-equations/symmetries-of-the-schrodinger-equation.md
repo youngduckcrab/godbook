@@ -11,9 +11,21 @@ requires: [schrodinger-equation-and-probability-current, complex-valued-integral
 proof: full
 sources:
   - ref: cohen-lecture-notes-in-quantum-mechanics
-    loc: "[17.2]–[17.4] 절, pp. 90–91; [17.6] 절, pp. 92–94"
+    loc: "[8.4] 절, 식 (8.19)–(8.20), p. 44; [9.3] 절, 식 (9.13)–(9.15), p. 47; [17.2]–[17.4] 절, pp. 90–91; [17.6]–[17.7] 절, pp. 92–94"
     checked: original
-    note: "출처는 평행이동, 게이지 변환, 일정한 속도로 움직이는 좌표계로의 변환, 시간 반전을 해밀토니언의 변환으로 적는다. 이 항목은 그것을 해에서 해로 가는 공식으로 바꾸어 적었고, 가속하는 좌표계의 공식 (6)과 모든 증명은 이 사이트에서 썼다."
+    note: "출처는 평행이동, 게이지 변환, 일정한 속도로 움직이는 좌표계로의 변환, 시간 반전을 해밀토니언의 변환으로 적는다. 이 항목은 그것을 해에서 해로 가는 공식으로 바꾸어 적었다. 확인 질문 '퍼텐셜에 상수 3을 더하면 확률밀도는 어떻게 바뀌는가?'는 식 (8.20)과 같은 대상이다. 속도가 시각에 따라 변하는 좌표계의 공식 (6)과 모든 증명은 이 사이트에서 썼다."
+  - ref: moretti-foundations-of-quantum-mechanics
+    loc: "3.6.1절, Example 130 (1)–(2) (p. 79); 3.6.4절, Remark 148 (d) (p. 87)"
+    checked: original
+    note: "3차원의 등거리변환이 파동함수에 유니터리 작용소로 작용한다는 것, 시간 반전이 켤레로 주어지고 시간 t 의 변화를 시간 −t 의 변화로 바꾼다는 것이 있다. 각각 (1)과 (4)에 해당한다."
+  - ref: holmer-roudenko-blow-up-cubic-nls
+    loc: "1절, 크기 바꾸기 (p. 2)"
+    checked: original
+    note: "출처는 세제곱 항이 있는 방정식의 해 u 에서 λu(λx, λ²t) 도 해라고 적는다. (3)에서 λ 를 1/λ 로 바꾸면 변수의 꼴이 같다. 앞에 곱한 λ 는 세제곱 항을 맞추는 것이고, 선형인 여기서는 (1)의 상수배로 곱할 수 있다."
+  - ref: mennemann-juengel-pml-and-transparent-boundaries
+    loc: "2.2 Wave packets, 조화진동자의 결맞는 상태의 식 (p. 13)"
+    checked: original
+    note: "예시 '흔들리는 조화진동자의 바닥상태'에서 n = 1 인 경우와 같은 해를 수치 계산의 기준으로 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

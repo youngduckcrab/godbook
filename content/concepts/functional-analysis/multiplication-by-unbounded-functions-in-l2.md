@@ -11,13 +11,17 @@ requires: [complex-conjugate, modulus-of-complex-number, real-power, weighted-am
 proof: full
 sources:
   - ref: moretti-foundations-of-quantum-mechanics
-    loc: "2장, 식 (15)와 (16) (p.14), Example 44 (1) (pp.26–27)"
+    loc: "1.5절, 식 (15)와 (16) (p.14); 2.1절, Example 44 (1) (pp.26–27)"
     checked: original
     note: "출처는 실직선의 위치 작용소와 ℝⁿ 의 m축 위치 작용소를 다룬다. 정의역은 x_mψ 가 제곱적분가능한 ψ 전체이고, 이 작용소가 자기수반이며 C₀^∞ 와 슈바르츠 공간이 core 라는 것을 말한다. 출처는 르베그 적분의 L² 에서 쓰고 일반 결과를 인용한다. 이 항목은 곱하는 함수를 상자마다 적분가능한 함수로 넓히고, 정의역을 시험함수와의 내적으로 정한다. 증명은 이 사이트에서 썼다."
   - ref: laugesen-spectral-theory-pde
-    loc: "Domains and inverses of (unbounded) operators 절 (p.102)"
+    loc: "17장 Selfadjoint operators, Domains and inverses of (unbounded) operators 절 (p.102)"
     checked: original
     note: "정의역이 공간 전체가 아닌 선형 작용소와 그 역작용소를 정하는 말과, −Δ + 1 의 역을 푸리에 변환 쪽의 곱셈으로 적는 예가 있다. (7)에서 1/g 를 곱해 거꾸로 가는 방법이 이 예와 같다. 증명은 이 사이트에서 썼다."
+  - ref: laugesen-harmonic-analysis
+    loc: "24장 Uncertainty principles, Example 24.5 (p.145)"
+    checked: original
+    note: "ℝ 의 위치 작용소를 xf 가 제곱적분가능한 f 전체에서 정하고 수반작용소가 자신과 같다고 적는다. n = 1 이고 g(x) = x 인 𝖬_g 와 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
