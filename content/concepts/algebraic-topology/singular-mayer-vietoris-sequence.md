@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 α 와 β 가 이 항목의 μ_p 와 ν_p 이고 부호도 같다. 출처도 작은 사슬의 짧은 완전열에서 얻는다. 연결 준동형의 값과 축약 호몰로지의 꼴은 이 정리에 적혀 있지 않다. 108쪽의 증명이 닫힌집합 A, B 의 여집합에 대한 (3)의 열을 'relative Mayer-Vietoris'라 부르며 유도 없이 쓴다."
   - ref: chen-napkin
-    loc: "The long exact sequence 장, The Mayer-Vietoris sequence 절, tex/homology/long-exact.tex:232–372"
+    loc: "The long exact sequence 장, Short exact sequences and four examples 절, tex/homology/long-exact.tex:55–98; The Mayer-Vietoris sequence 절, tex/homology/long-exact.tex:232–415"
     checked: original
-    note: "출처는 열린집합 둘인 경우를 축약 호몰로지의 꼴과 함께 적고, 연결 준동형을 그림으로 따라가는 법을 원에서 보인다. 예시 '원의 1-순환'은 그 계산(295–360 행)과 같은 나누기를 쓴다."
+    note: "출처는 열린집합 둘인 경우를 축약 호몰로지의 꼴과 함께 적고, 연결 준동형을 그림으로 따라가는 법을 원에서 보인다. 예시 '원의 1-순환'은 그 계산(285–363 행)과 같은 나누기를 쓴다. 확인 질문 '교집합이 비어 있지 않고 호몰로지가 사라질 때'의 논법은 원 두 개를 한 점에서 붙인 공간의 계산(372–415 행)에서 쓰는 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

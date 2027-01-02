@@ -11,13 +11,13 @@ summary: 다각형의 변을 낱말대로 짝지어 붙인 공간을 이차원 C
 requires: [module, finite-cw-complex, homology-of-skeleta, cellular-homology, cellular-boundary-formula, singular-homology-of-sphere-maps, degree-of-a-sphere-map, local-degree-computations, singular-homology-of-balls-and-spheres, quotient-map-and-quotient-space, equivalence-relation, circle-with-a-disk-attached, continuous-image-of-compact, path-connected-space, pasting-lemma, integers-modulo-n, quotient-module, direct-sum-of-modules, independence-and-basis-of-modules, finitely-generated-abelian-group, fundamental-theorem-of-finitely-generated-abelian-groups, unit-sphere-in-rn]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "18 Euler characteristic and homology approximation, pp. 48–49 (Proposition 18.5, p. 49)"
+    loc: "14 CW-complexes, p. 38; 18 Euler characteristic, and homology approximation, pp. 48–49 (Proposition 18.5, p. 49)"
     checked: original
-    note: "(5)의 계열이다. 출처는 아벨군 하나마다 무어 공간을 만들고 그것들을 한 점에서 이어 붙이며, 유한생성이 아닌 군도 다룬다. 이 항목은 유한생성인 경우만을 세포의 열로 한꺼번에 만든다."
+    note: "(5)는 Proposition 18.5 에서 군이 유한생성이고 유한 개인 경우이다. 출처는 아벨군 하나마다 무어 공간을 만들고 그것들을 한 점에서 이어 붙이며, 유한생성이 아닌 군도 다룬다. 이 항목은 세포의 열로 한꺼번에 만든다. 예시 '무어 공간'은 48–49쪽의 것이고, 예시 '정사각형 둘'의 첫 낱말로 만든 원환면은 38쪽에 있다."
   - ref: chen-napkin
-    loc: "Bonus: Cellular homology 장, The cellular boundary formula 절, tex/homology/cellular.tex:517–650; A few harder problems to think about 절, tex/homology/cellular.tex:674–691"
+    loc: "Bonus: Cellular homology 장, The cellular boundary formula 절, tex/homology/cellular.tex:517–649; A few harder problems to think about 절, tex/homology/cellular.tex:675–688"
     checked: original
-    note: "낱말로 정사각형의 변을 붙인 원환면과 클라인 병의 경계 사상을 글자를 세어 구하는 예(예시 '정사각형 둘'과 같은 낱말이다), 그리고 정해 준 호몰로지를 갖는 공간을 만드는 연습문제가 있다."
+    note: "낱말로 정사각형의 변을 붙인 원환면과 클라인 병의 경계 사상을 글자를 세어 구하는 예(예시 '정사각형 둘'과 같은 낱말이다), 그리고 (5)와 같이 정해 준 호몰로지를 갖는 공간을 만드는 연습문제 Moore spaces 가 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

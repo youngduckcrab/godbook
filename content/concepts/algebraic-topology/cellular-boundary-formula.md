@@ -11,13 +11,13 @@ summary: 세포 경계 사상의 행렬을 붙임 사상에서 읽는 공식을 
 requires: [module, finite-cw-complex, homology-of-skeleta, cellular-homology, singular-homology-of-sphere-maps, degree-of-a-sphere-map, relative-singular-homology, singular-homology-of-balls-and-spheres, singular-homology, singular-simplex-and-chain-complex, first-singular-homology-and-fundamental-group, path-homotopy, homotopy-invariance-of-singular-homology, continuous-path]
 sources:
   - ref: chen-napkin
-    loc: "Bonus: Cellular homology 장, The cellular boundary formula 절, tex/homology/cellular.tex:431–563"
+    loc: "Bonus: Cellular homology 장, The cellular boundary formula 절, tex/homology/cellular.tex:431–562"
     checked: original
     note: "출처는 (2)와 (3)을 증명 없이 진술하고 원환면에서 쓴다. 이 항목은 생성원의 부호를 맞춘 접기로 뭉개는 함수를 정해 증명한다. 예시 '원환면'은 출처의 'Cellular homology of a torus' 예와 같은 대상과 결과이다."
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "17 Real projective space, pp. 44–46"
+    loc: "16 Homology of CW-complexes, p. 43; 17 Real projective space, pp. 44–46"
     checked: original
-    note: "경계 사상을 붙임 사상과 뭉개는 사상의 합성으로 보는 설명이 사영공간의 계산 안에 있다."
+    note: "경계 사상을 붙임 사상과 뭉개는 사상의 합성으로 보는 설명이 사영공간의 계산 안에 있고, 46쪽 끝에서 일반적인 꼴로 다시 적는다. 43쪽은 붙임 사상의 상에서 X_{n−2}를 뭉개는 것으로 경계 사상을 끌어들인다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

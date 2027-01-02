@@ -11,15 +11,15 @@ summary: 점 하나를 뺀 쌍의 상대 호몰로지를 그 점에서의 국소
 requires: [module, relative-singular-homology, hausdorff-space, unit-sphere-in-rn, open-ball, singular-homology-of-balls-and-spheres, singular-homology-of-sphere-maps, excision-theorem, homeomorphism, sphere-is-simply-connected, homotopy-invariance-of-singular-homology, metric-space-is-hausdorff, cone-operator-on-convex-sets, realization-of-a-simplex-is-contractible, standard-inner-product]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "35 The fundamental class, Definition 35.4, p. 105; 10 Excision and applications, Corollary 10.6, p. 29"
+    loc: "35 Finish off the proof of Ȟ^p excision, topological manifolds, fundamental classes, Definition 35.4–Construction 35.9, pp. 105–106; 10 Excision and applications, Corollary 10.6, p. 29"
     checked: original
-    note: "출처는 국소 호몰로지를 모든 공간의 모든 점에서 정하고 유클리드 공간의 원점에서의 값을 적는다. 차원의 불변성은 두 유클리드 공간 전체에 대해서만 말하고, 한 점을 뺀 공간이 구면과 호모토피 동치라는 것으로 보인다."
+    note: "출처는 국소 호몰로지를 모든 공간의 모든 점에서 정하고 유클리드 공간의 원점과 다양체의 점에서의 값을 적는다. 105–106쪽은 점의 작은 열린 근방 V 에 대하여, V 를 뺀 쌍의 호몰로지가 V 의 모든 점에서의 국소 호몰로지와 동형이라는 것으로 점마다의 원소를 한꺼번에 다룬다. (3)이 유클리드 공간과 구면에서의 같은 생각이다. 차원의 불변성은 두 유클리드 공간 전체에 대해서만 말하고, 한 점을 뺀 공간이 구면과 호모토피 동치라는 것으로 보인다."
   - ref: chen-napkin
-    loc: "Excision and relative homology 장, Invariance of dimension 절, tex/homology/excision.tex:464–502"
+    loc: "Excision and relative homology 장, Invariance of dimension 절, tex/homology/excision.tex:464–501; A few harder problems to think about 절, tex/homology/excision.tex:529–538; The long exact sequence 장, A few harder problems to think about 절, tex/homology/long-exact.tex:704–715"
     checked: original
-    note: "(1)과 (4)의 증명이 출처의 것이다. 출처는 정수 계수로 쓰고 점이 닫힌집합이어야 한다는 가정을 적지 않는다. (2), (3)에서 생성원을 점마다 정하고 공과 뚜껑 위에서 한꺼번에 얻는 부분은 이 항목에서 더한 것이다. (5)와 예시의 반공간은 같은 장 끝의 문제(excision.tex:533–538)가 평면의 경우로 묻는다."
+    note: "(1)과 (4)의 증명이 출처의 것이다. 출처는 정수 계수로 쓰고 점이 닫힌집합이어야 한다는 가정을 적지 않는다. (2)의 유클리드 공간의 원점에서의 값은 long-exact.tex:704–715 의 문제이기도 하고, 다양체의 점에서의 값은 excision.tex:529–531 이 묻는다. (5)와 예시 '공의 안쪽 점과 경계점'의 반공간은 excision.tex:533–538 의 문제가 평면의 경우로 묻는다."
   - ref: isabelle-hol-homology
-    loc: "Invariance_of_Domain.thy:1171–1195"
+    loc: "Invariance_of_Domain.thy:1000 (invariance_of_dimension_closedin_Euclidean_space), 1171 (invariance_of_dimension_Euclidean_space)"
     checked: original
     note: "출처는 유클리드 공간 전체에 대하여 차원의 불변성을 말하고, 닫힌집합의 여집합의 호몰로지를 거쳐 증명한다."
 status: reviewed

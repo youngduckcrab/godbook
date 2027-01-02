@@ -11,11 +11,15 @@ summary: 십자다면체 모양 복합체의 순환을 옮겨 구면의 최고�
 requires: [module, singular-homology, relative-singular-homology, singular-homology-of-balls-and-spheres, singular-and-simplicial-homology-agree, cross-polytope-complex, degree-of-a-sphere-map, unit-sphere-in-rn, degree-of-circle-map, fundamental-group-of-circle, first-singular-homology-and-fundamental-group, homotopy-invariance-of-singular-homology, degree-of-reflections-and-antipodal-map, degree-examples]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "10 Excision and applications, Theorem 10.8 과 그 앞의 문단, p. 29"
+    loc: "10 Excision and applications, Theorem 10.8 과 그 앞의 문단, p. 29; 17 Real projective space, p. 45"
     checked: original
-    note: "출처는 사상도를 처음부터 정수 계수 특이 호몰로지의 자기 준동형이 곱하는 정수로 정한다. 이 사이트의 사상도는 단체 근사로 먼저 정해 두었으므로 (2)가 두 정의를 잇는다. 출처는 정리의 증명에서 원의 사상도를 감는 수라고 부르고, z 를 z^k 로 보내는 함수의 사상도가 k 라는 증명은 연습문제로 남긴다. (4)가 그 내용이다."
+    note: "출처는 사상도를 처음부터 정수 계수 특이 호몰로지의 자기 준동형이 곱하는 정수로 정한다. 이 사이트의 사상도는 단체 근사로 먼저 정해 두었으므로 (2)가 두 정의를 잇는다. 출처는 정리의 증명에서 원의 사상도를 감는 수라고 부르고, z 를 z^k 로 보내는 함수의 사상도가 k 라는 증명은 연습문제로 남긴다. (4)가 그 내용이다. 예시 '대척 사상'의 사상도는 45쪽에서 좌표마다의 반사를 이어 구한다."
+  - ref: chen-napkin
+    loc: "Bonus: Cellular homology 장, Degrees 절, tex/homology/cellular.tex:6–37"
+    checked: original
+    note: "출처도 사상도를 정수 계수 호몰로지의 자기 준동형이 곱하는 정수로 정한다. 예시 '대척 사상'과 '두 바퀴'의 사상도는 출처의 예 (c)와, 예 (a)에서 k = 2 인 경우이다. 반사의 사상도가 −1 이라는 예 (b)는 (3)의 (ii)와 이어진다."
   - ref: isabelle-hol-homology
-    loc: "Brouwer_Degree.thy:1277–1480"
+    loc: "Brouwer_Degree.thy:1277 (Brouwer_degree2), 1390 (Brouwer_degree2_homotopic), 1411 (Brouwer_degree2_compose), 1474 (Brouwer_degree2_homeomorphic_map), 1556 (Brouwer_degree2_reflection)"
     checked: original
     note: "출처도 사상도를 축약 호몰로지의 자기 준동형이 곱하는 정수로 정하고, 0차원 구면까지 함께 다룬다."
 status: reviewed

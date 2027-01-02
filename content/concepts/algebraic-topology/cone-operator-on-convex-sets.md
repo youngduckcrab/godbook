@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처는 ℝⁿ 의 별 모양 집합에서 같은 식으로 뿔을 만들고 경계의 식을 적는다. 이 항목은 한 점으로 줄어드는 호모토피가 주어진 공간으로 넓혀 적는다. 출처는 t₀ = 1 일 때에 대하여 'this isn’t defined, but it doesn’t matter since we are multiplying by 1 − t0'라고 적는다. 이 항목의 (1)은 몫사상으로 꼭짓점에서의 연속을 보인다."
   - ref: isabelle-hol-homology
-    loc: "Simplices.thy:1167–1399 (The cone construction on simplicial simplices), 1248 (simplicial_cone), 1316 (chain_boundary_simplicial_cone), 1370 (chain_map_simplicial_cone)"
+    loc: "Simplices.thy:1167–1397 (The cone construction on simplicial simplices), 1248 (simplicial_cone), 1316 (chain_boundary_simplicial_cone), 1370 (chain_map_simplicial_cone)"
     checked: original
     note: "출처의 뿔은 아핀 단체의 일차결합에서만 정의된다. 1316 행이 (2)를, 1370 행이 (5)를 아핀 단체에서 말한 것이다."
 status: reviewed

@@ -13,11 +13,11 @@ sources:
   - ref: miller-devalapurkar-algebraic-topology
     loc: "8 Relative homology, Example 8.8, p. 23; 10 Excision and applications, Proposition 10.4, Theorem 10.7, pp. 28–29"
     checked: original
-    note: "출처의 Proposition 10.4 가 (1), (2), (4)를 정수 계수로 함께 진술한다. 증명은 구면을 공의 경계를 뭉갠 몫공간으로 보는 귀납이고, 생성원에 대한 부분은 증명에 적혀 있지 않다. 이 항목은 몫공간 대신 두 점을 하나씩 뺀 구면의 마이어–비토리스 완전열을 쓰고, 생성원은 단체의 한 면만 남기는 절제로 (4)에서 증명한다. 예시 '공에서 경계 구면으로 가는 수축사상은 없다'는 Theorem 10.7 의 증명의 마지막 단계와 같은 비교이다."
+    note: "출처의 Proposition 10.4 가 (1), (2), (4)를 정수 계수로 함께 진술한다. 증명은 구면을 공의 경계를 뭉갠 몫공간으로 보는 귀납이고, 생성원에 대한 부분은 증명에 적혀 있지 않다. 이 항목은 몫공간 대신 두 점을 하나씩 뺀 구면의 마이어–비토리스 완전열을 쓰고, 생성원은 단체의 한 면만 남기는 절제로 (4)에서 증명한다. 예시 '공에서 경계 구면으로 가는 수축사상은 없다'는 Theorem 10.7 의 증명의 마지막 단계와 같은 비교이다. 예시 '구면의 축약하지 않은 호몰로지'는 Proposition 10.4 의 첫 식에 있다."
   - ref: chen-napkin
-    loc: "The long exact sequence 장, The Mayer-Vietoris sequence 절, Theorem [The homology groups of S^m], tex/homology/long-exact.tex:272–360"
+    loc: "The long exact sequence 장, The Mayer-Vietoris sequence 절, Theorem [The homology groups of S^m], tex/homology/long-exact.tex:272–363; Excision and relative homology 장, Some applications 절, tex/homology/excision.tex:418–462; Singular homology 장, A few harder problems to think about 절, tex/homology/singular.tex:850–862"
     checked: original
-    note: "출처도 구면을 두 열린집합으로 덮어 구한다."
+    note: "출처도 구면을 두 열린집합으로 덮어 구한다. 원의 경우만 적고 나머지는 독자에게 맡긴다. 418–462 행은 원판과 그 경계의 긴 완전열에서 구하는 다른 방법이다. 예시 '공에서 경계 구면으로 가는 수축사상은 없다'는 singular.tex:850–862 의 문제와 그 풀이이다."
   - ref: isabelle-hol-homology
     loc: "Brouwer_Degree.thy:757–1262"
     checked: original
