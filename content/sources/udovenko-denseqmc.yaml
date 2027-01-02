@@ -1,0 +1,10 @@
+type: paper
+authors: [Aleksei Udovenko]
+title: "DenseQMC: an efficient bit-slice implementation of the Quine-McCluskey algorithm"
+edition: "arXiv:2302.10083v1 (2023-02-20)"
+year: 2023
+url: https://arxiv.org/abs/2302.10083
+arxiv: "2302.10083"
+access: open
+license: CC BY 4.0 (arXiv 의 초록 쪽이 적는 허락)
+note: "14쪽. 쪽수는 PDF 쪽으로 적는다. 0, 1, ∗ 의 열로 곱항을 나타내고 함축항, 주항(prime implicant), 콰인–매클러스키 방법의 두 단계를 적는다. 이 글의 minterm 은 모든 곱항을 가리켜 이산수학 교재의 최소항과 뜻이 다르다. 카르노 맵은 다루지 않는다. PDF 의 sha256: 8d872ded26692257f18f2893c5dbee2067adbb6611ab55dc36170c4492093aa2."

@@ -6,10 +6,8 @@ level: undergrad
 order: 126
 track: 기초
 requires: [language-of-math, number-theory-intro, analysis-intro, abstract-algebra, set-theory-size-order-choice, combinatorics-and-graphs, mathematical-logic-intro]
-status: in-progress
-planned_units:
-  - 불 함수와 표준형
-  - 식과 회로의 간소화
+status: complete
+planned_units: []
 ---
 
 표에 바로 가는 배편만 적혀 있습니다. 갈아타서 갈 수 있는 곳은 어디까지일까요? 전등 하나에 스위치가 셋 달려 있고, 어떤 때 켜져야 하는지가 정해져 있습니다. 그대로 움직이는 회로를 만들 수 있을까요? 만들 수 있다면 부품을 얼마나 줄일 수 있을까요? 두 이야기는 달라 보이지만 재료가 같습니다. 있다와 없다, 켜짐과 꺼짐처럼 값이 둘뿐인 것을 정확하게 계산하는 일입니다.
@@ -26,4 +24,4 @@ planned_units:
 
 **다루지 않는 것.** 알고리즘의 실행 시간은 연산의 횟수를 세는 데까지만 봅니다. 무한 불 대수의 표현 정리, 순서 회로와 기억 소자, 전자 부품의 성질은 다루지 않습니다.
 
-**출처.** Alan Doerr와 Kenneth Levasseur의 공개 교재 Applied Discrete Structures를 바탕으로 하고, Open Logic Project의 글과 Lean의 mathlib에 있는 형식 증명을 함께 견주었습니다. 출처와 다르게 한 곳은 항목마다 출처 메모에 적습니다.
+**출처.** Alan Doerr와 Kenneth Levasseur의 공개 교재 Applied Discrete Structures를 바탕으로 하고, Open Logic Project의 글과 Lean의 mathlib에 있는 형식 증명을 함께 견주었습니다. 괄호 문자열은 Jeff Erickson의 Algorithms와 David Guichard의 An Introduction to Combinatorics and Graph Theory, 불 함수와 표준형은 Boaz Barak의 Introduction to Theoretical Computer Science, 식의 간소화는 Aleksei Udovenko의 글 DenseQMC도 보았습니다. 출처와 다르게 한 곳은 항목마다 출처 메모에 적습니다.
