@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "자른 면의 측도가 가측이라는 것(유한 측도에서 :70), 곱측도의 정의(:169), 자른 면의 적분으로 쓴 값(:226), 직사각형에서의 값(:234), σ-유한일 때의 유일성(:615), 순서 바꾸기(:708, :725)를 견주었다. 출처의 :96 은 σ-유한보다 넓은 s-유한 측도에서 가측성을 보인다. 이 항목은 σ-유한인 경우만 다룬다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Definition 4.6, Definition 4.8 (p.149); Lemma 5.8 (p.152)"
+    loc: "부록 A 4절 Definition 4.6, Definition 4.8 (p.149), 부록 A 5절 Lemma 5.8 (p.152), 부록 A 9절 Corollary 9.5 (p.158–159)"
     checked: original
-    note: "σ-유한과 곱 σ-대수의 정의를 견주었다. 출처의 σ-유한은 증가하는 집합열로 적혀 있고 이 항목의 정의도 그러하다. (3)은 출처 Lemma 5.8 과 같은 사실이다. 곱측도를 만드는 일은 mathlib4 쪽을 따랐다."
+    note: "σ-유한과 곱 σ-대수의 정의를 견주었다. 출처의 σ-유한은 증가하는 집합열로 적혀 있고 이 항목의 정의도 그러하다. (3)은 출처 Lemma 5.8 과 같은 사실이다. Corollary 9.5 는 유한 교집합에 닫힌 모임에서 같은 두 측도가 같다는 것으로, (4)의 (ii)의 유일성을 얻는 도구이다. 곱측도를 만드는 일은 mathlib4 쪽을 따랐다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

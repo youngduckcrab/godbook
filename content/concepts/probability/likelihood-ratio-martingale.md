@@ -13,11 +13,15 @@ sources:
   - ref: moshayedi-lectures-on-probability-theory
     loc: "3장 3절 Remark 3.1 (p.86), Theorem 3.2, Remark 3.3 (p.87)"
     checked: original
-    note: "절대연속, 서로 특이한 측도, 두 부분으로 나누는 정리의 출처이다. 출처의 증명은 힐베르트 공간의 표현 정리를 쓴다. 이 항목은 여과마다의 밀도가 주어진 확률 둘에서 같은 꼴의 분해를 마팅게일의 극한으로 얻으며, 그 증명은 이 사이트가 적은 것이다."
+    note: "절대연속, 서로 특이한 측도, 두 부분으로 나누는 정리의 출처이다. 출처의 증명은 힐베르트 공간의 표현 정리를 쓴다. 이 항목은 여과마다의 밀도가 주어진 확률 둘에서 같은 꼴의 분해를 마팅게일의 극한으로 얻는다. 증명은 두 확률의 평균에 대한 밀도가 유계인 마팅게일이라는 것을 쓴다."
   - ref: lorig-applied-probability-and-stochastic-processes
     loc: "1.7절 Theorem 1.7.1, Definition 1.7.2 (p.14), Definition 1.7.3 (p.15), 8.5절 Definition 8.5.1, Lemma 8.5.2 (p.136–137)"
     checked: original
     note: "밀도로 확률을 바꾸는 것과, 밀도의 조건부 기댓값으로 된 과정이 마팅게일이라는 것의 출처이다. 출처의 8.5절은 연속시간이고 마지막 시각의 밀도에서 출발한다. 이 항목은 이산 시각이고, 전체의 밀도가 있다는 것을 가정하지 않는다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Probability/Laws/SequentialVarianceTest.lean, measure_varianceTestTime_ne_top_le (134행)"
+    checked: original
+    note: "분산이 다른 두 정규분포의 독립인 관측에서, 밀도의 비의 곱이 옛 분포 아래에서 평균 1 인 마팅게일이므로 그 곱이 1/α 에 이를 확률이 α 이하라고 한다. 우도비가 1000 을 넘을 확률을 묻는 확인 질문은 이 어림을 일반 우도비에서 쓴 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

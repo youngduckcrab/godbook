@@ -11,9 +11,17 @@ requires: [probability-space, independence-of-sigma-algebras, law-of-a-random-va
 proof: full
 sources:
   - ref: panja-ricard-saha-noncommutative-iterated-logarithm
-    loc: "1절 (p.2), 4절 Theorem 4.4 와 그 증명 (p.14)"
+    loc: "1절 (p.2), 4절 Proposition 4.1 (p.13), Lemma 4.2, Lemma 4.3, Theorem 4.4 와 그 증명 (p.14)"
     checked: original
-    note: "1절은 독립이고 같은 분포를 가지며 평균이 0이고 분산이 있는 실수 열에 대한 하트먼–윈트너의 정리를 증명 없이 적는다. 함수 L 을 1과 반복로그의 큰 쪽으로 두는 것도 이곳과 같다. Theorem 4.4 는 비가환 확률에서의 위쪽 어림이고, 항을 크기에 따라 셋으로 잘라 마팅게일의 지수 부등식을 쓴다. 이 항목은 항을 둘로 자르고, 상수와 부분열을 정하는 계산과 증명은 이 사이트가 적은 것이다."
+    note: "1절은 독립이고 같은 분포를 가지며 평균이 0이고 분산이 있는 실수 열에 대한 하트먼–윈트너의 정리를 증명 없이 적는다. 함수 L 을 1과 반복로그의 큰 쪽으로 두는 것도 이곳과 같다. Theorem 4.4 는 비가환 확률에서의 위쪽 어림이고, 항을 크기에 따라 셋으로 잘라 마팅게일의 지수 부등식을 쓴다. 이 항목은 항을 둘로 자른다. 잘라 낸 부분은 Lemma 4.2 처럼 제곱의 합이 아니라 절댓값의 기댓값의 합으로 다루고, 작은 항에는 독립인 확률변수의 지수 부등식 (2)를 쓴다."
+  - ref: aistleitner-berkes-tichy-lacunary-sequences
+    loc: "5절 (p.16–17)"
+    checked: original
+    note: "출처는 중심화된 독립이고 같은 분포인 열에서, 유계와 같은 가정을 더하면 부분합을 √(2N log log N) 으로 나눈 것의 상극한이 거의 확실히 표준편차라고 증명 없이 적는다. 위쪽은 첫째 보렐–칸텔리 보조정리로 증명할 수 있고 아래쪽이 더 어렵다는 설명도 있다. (4)의 증명이 그 위쪽의 길이다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Probability/Brownian/IteratedLogarithm.lean, IsBrownianReal.ae_eventually_forall_le_lt_sqrt_log_log (159행)"
+    checked: original
+    note: "브라운 운동에서의 위쪽 어림이다. 시각을 등비수열로 잡고, 그때까지의 최댓값이 클 확률을 지수함수로 어림해 더한 뒤 첫째 보렐–칸텔리 보조정리를 쓴다. (4)의 증명과 같은 차례이다. 브라운 운동에는 정규분포의 꼬리와 반사 원리를 바로 쓸 수 있고, 이 항목은 항을 자르는 (3)과 지수 부등식 (2)로 그것을 대신한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

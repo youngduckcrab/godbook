@@ -13,7 +13,15 @@ sources:
   - ref: panja-ricard-saha-noncommutative-iterated-logarithm
     loc: "1절 (p.2)"
     checked: original
-    note: "독립이고 같은 분포를 가지며 평균이 0이고 분산이 있는 실수 열에서 정규화한 부분합의 상극한이 표준편차의 √2배라는 하트먼–윈트너의 정리를 증명 없이 적은 곳이다. 출처는 √2를 오른쪽에 두고, 이 항목은 경계의 수열 안에 넣는다. 출처의 본론은 비가환 확률의 위쪽 어림이다. 여기의 아래쪽 증명과 (1)은 이 사이트가 적은 것이다."
+    note: "독립이고 같은 분포를 가지며 평균이 0이고 분산이 있는 실수 열에서 정규화한 부분합의 상극한이 표준편차의 √2배라는 하트먼–윈트너의 정리를 증명 없이 적은 곳이다. 출처는 √2를 오른쪽에 두고, 이 항목은 경계의 수열 안에 넣는다. 출처의 본론은 비가환 확률의 위쪽 어림이다."
+  - ref: aistleitner-berkes-tichy-lacunary-sequences
+    loc: "5절 (p.16–17)"
+    checked: original
+    note: "출처는 중심화된 독립이고 같은 분포인 열에서, 유계와 같은 가정을 더하면 부분합을 √(2N log log N) 으로 나눈 것의 상극한이 거의 확실히 표준편차라고 증명 없이 적는다. 같은 몫이 분포로는 0 으로 가지만 거의 확실히 그러지는 않는다는 설명이 (4)이고, 아래쪽은 독립을 쓰는 둘째 보렐–칸텔리 보조정리로 증명한다는 설명이 (2)의 아래쪽의 길이다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Probability/Brownian/IteratedLogarithm.lean, IsPreBrownianReal.ae_frequently_sqrt_log_log_le_increment (263행), IsBrownianReal.ae_frequently_sqrt_log_log_lt (304행), IsBrownianReal.ae_limsup_div_sqrt_log_log (424행), IsBrownianReal.ae_liminf_div_sqrt_log_log (437행)"
+    checked: original
+    note: "브라운 운동에서 같은 상극한 1 과 하극한 −1 을 증명한다. 등비수열 시각 사이의 독립인 증분에 둘째 보렐–칸텔리 보조정리를 쓰고(263행) 앞부분을 위쪽 어림으로 막는(304행) 차례가 (2)의 증명과 같다. 증분이 클 확률의 아래쪽 어림을 출처는 정규분포의 꼬리에서 얻고, 이 항목은 중심극한정리로 얻은 (1)을 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

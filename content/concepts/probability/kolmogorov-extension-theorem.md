@@ -18,6 +18,10 @@ sources:
     loc: "1.3.2절 Infinite sequence of coin tosses (p.4–6)"
     checked: original
     note: "출처는 동전의 무한열에서 앞 몇 번의 결과로 정해지는 사건의 확률을 먼저 정하고, 그 사건들이 생성한 σ-대수로 확률을 넓히는 방법이 하나뿐이라고 적으며 확장정리에 맡긴다. (4)의 (c)의 분포는 앞면의 확률이 1/2 일 때의 같은 대상이다."
+  - ref: moshayedi-lectures-on-probability-theory
+    loc: "5장 2절 Proposition 2.1 (p.130), Theorem 2.3 (p.131)"
+    checked: original
+    note: "가산 상태의 마르코프 연쇄에서, 출처는 [0, 1) 위의 독립이고 고른 확률변수로 다음 상태를 차례로 정하고 그 열이 정하는 사상의 상으로 수열의 공간 위의 확률을 만든다. 유일성은 앞 몇 개의 좌표로 정해지는 집합에서 값이 같다는 것과 단조족 정리로 얻는다. (2)와 (3)은 조건부 분포함수와 왼쪽 역함수로 같은 길을 실숫값 열에 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

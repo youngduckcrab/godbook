@@ -11,9 +11,17 @@ requires: [probability-space, law-of-a-random-variable, kolmogorov-extension-the
 proof: full
 sources:
   - ref: potaptchik-roy-schrittesser-de-finetti
-    loc: "1절 Theorem 1.1 (p.1), 2절 Theorem 1.3 의 증명 (p.4–6)"
+    loc: "1절 Theorem 1.1 (p.1), Theorem 1.3 (p.3), 2절의 그 증명 (p.4–6)"
     checked: original
-    note: "Theorem 1.1 은 실수값 열에서 교환가능, 조건부 독립이고 같은 분포, 그런 열의 섞음이 같은 말이라는 정리를 증명 없이 적은 것이다. Theorem 1.3 의 증명은 평균의 곱을 번호의 쌍에 관한 합으로 펼치고 번호가 겹치는 항을 버리는데, 이 항목의 (1)의 증명이 그 생각을 따른다. 출처는 조건부 분포를 측도로 된 것으로 놓는다. 이 항목은 평균의 극한으로 만든 조건부 분포함수로 적고, 측도로 적는 꼴은 조건 (L)을 가정한 (5)에 따로 둔다."
+    note: "Theorem 1.1 은 실수값 열에서 교환가능, 조건부 독립이고 같은 분포, 그런 열의 섞음이 같은 말이라는 정리를 증명 없이 적은 것이다. Theorem 1.3 의 증명은 평균 m 개의 곱을 번호 m 개의 묶음에 관한 합으로 펼치고 번호가 겹치는 항을 버리는데, 이 항목의 (1)의 증명이 그 생각을 따른다. 출처는 조건부 분포를 측도로 된 것으로 놓는다. 이 항목은 평균의 극한으로 만든 조건부 분포함수로 적고, 측도로 적는 꼴은 조건 (L)을 가정한 (5)에 따로 둔다."
+  - ref: berestycki-coalescent
+    loc: "1.1절 Theorem 1.1 의 증명 (p.10–11), 1.3절 Theorem 1.5 의 증명 (p.18–19)"
+    checked: original
+    note: "출처는 실숫값의 무한한 교환가능 열에 무작위 확률측도가 있어 그것이 주어지면 독립이고 그 분포를 갖는다는 정리를 증명 없이 적고, 교환가능한 분할의 표현에 쓴다. p.18–19 는 폴리아 항아리에서 색의 극한 비율이 주어지면 색의 열이 그 비율을 앞면의 확률로 하는 독립인 동전 던지기라고 하며, 공이 하나씩일 때 극한이 고른 분포라고 적는다. 폴리아 항아리의 예시와 같은 대상이다."
+  - ref: aistleitner-berkes-tichy-lacunary-sequences
+    loc: "8절 (p.31–32)"
+    checked: original
+    note: "분포가 무작위 측도로 주어졌을 때 조건부로 독립이고 같은 분포를 갖는 열은 교환가능하다고 적는다. (4)의 (i)이 이 방향이다. 출처는 그런 열에서 중심극한정리와 반복로그의 법칙이 섞인 꼴로 성립한다는 것도 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

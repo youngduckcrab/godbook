@@ -11,13 +11,25 @@ requires: [law-of-a-random-variable, independence-of-sigma-algebras, measure-ext
 proof: full
 sources:
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "13.2.1절 Theorem 13.2.2 (p.229)"
+    loc: "13.2.1절 Theorem 13.2.2 (p.229), Example 13.2.3 (p.230)"
     checked: original
-    note: "출처는 F_X^{-1}(u) = inf{x : F(x) ≥ u} 로 두고 고른 U 에서 F_X^{-1}(U) 의 분포가 X 의 분포와 같다고 진술한다. (1)이 같은 사실이다. 출처의 증명은 'For simplicity' 로 F 가 순증가인 경우만 다룬다. 이 항목은 모든 분포함수에서 증명한다."
+    note: "출처는 F_X^{-1}(u) = inf{x : F(x) ≥ u} 로 두고 고른 U 에서 F_X^{-1}(U) 의 분포가 X 의 분포와 같다고 진술한다. (1)이 같은 사실이다. 출처의 증명은 'For simplicity' 로 F 가 순증가인 경우만 다룬다. 이 항목은 모든 분포함수에서 증명한다. Example 13.2.3 은 지수분포의 역함수를 구하는 예로, 확인 질문의 분포함수에서 비율이 일반인 경우이다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "Probability/HasLawExists.lean:31, :45"
     checked: original
     note: "출처는 주어진 분포를 갖는 독립인 확률변수의 족(:31)과 같은 분포의 족(:45)이 있다는 것을 무한 곱측도로 얻는다. (3)은 실수 위의 분포의 열만 다루고, 동전의 열 하나를 무한히 많은 열로 나누는 다른 길로 만든다."
+  - ref: guney-theory-of-statistics
+    loc: "2.1절 Definition 2.6 (p.9), 2.2절 Theorem 2.8, Lemma 2.12 (p.10), Theorem 2.13 (p.11), Example 2.22 (p.13)"
+    checked: original
+    note: "(1)의 동치가 Lemma 2.12 이고, 모든 분포함수에서 F⁻¹(U) 의 분포함수가 F 라는 것이 Theorem 2.13 이다. 하한이 그 집합에 든다는 것을 오른쪽 연속에서 얻는 길도 같다. Theorem 2.8 의 역은 (0, 1) 위의 르베그 측도에서 분포함수가 F 인 확률변수를 만든다. Example 2.22 는 지수분포의 역함수를 구한다."
+  - ref: moshayedi-lectures-on-probability-theory
+    loc: "5장 2절 Proposition 2.1 의 증명 (p.130)"
+    checked: original
+    note: "출처는 [0, 1) 위의 이진 전개의 숫자를 자연수의 쌍과 자연수 사이의 전단사로 나누어, 독립이고 고른 확률변수의 열을 만든다. (3)의 증명이 동전의 열을 나누는 길과 같다. 출처는 이 열로 가산 상태의 마르코프 연쇄를 만든다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Probability/Laws/Quantile.lean, quantile_le_iff (122행), hasLaw_quantile (211행), MathFinLib/Probability/Laws/QuantileConvergence.lean, tendsto_quantile_of_tendsto_probabilityMeasure (94행)"
+    checked: original
+    note: "122행은 (1)의 동치, 211행은 (0, 1) 위의 르베그 측도에서 분위수 함수의 분포가 주어진 분포라는 것이다. 94행은 분포가 약하게 수렴할 때 극한의 분위수 함수가 연속인 높이에서 분위수가 수렴한다는 것으로, (4)의 (i)의 첫 주장이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "약한 수렴의 정의는 출처 Definition 3.3.7 과 같고, 확률변수의 분포수렴을 분포함수의 수렴으로 정하는 것도 출처 Definition 3.4.1 과 같다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Definition 9.1 (pp.55–56), Remark 9.2 (p.56), Propositions 9.4–9.5 (pp.57–58), Proposition 9.6 (pp.58–59), Theorems 9.12–9.13 (p.60)"
+    loc: "2장 9절 Definition 9.1 (p.55–56), Remark 9.2 (p.56), Proposition 9.4, 9.5 (p.57–58), Consequences (p.58), Proposition 9.6 (p.58–59), Theorem 9.12 (p.60)"
     checked: original
-    note: "출처는 유계 연속함수의 적분의 수렴을 정의로 쓴다. (2)의 (a)와 (b)의 동치가 두 정의를 잇는다. 콤팩트 집합 밖에서 0인 연속함수만 보아도 된다는 것은 출처 Remark 9.2 의 (iv)와 Proposition 9.6 에 있다. 출처는 확률수렴이 분포수렴을 낳는다는 것(Proposition 9.4)을 거의 확실히 수렴하는 부분수열로 보이고, 이 항목은 분포함수의 부등식으로 보인다. 상수로의 수렴은 출처 Theorem 9.12 에 있다."
+    note: "출처는 유계 연속함수의 적분의 수렴을 정의로 쓴다. (2)의 (a)와 (b)의 동치가 두 정의를 잇는다. 출처는 실숫값일 때 분포수렴이 분포함수의 수렴과 같다는 것을 'One can show that' 이라며 증명 없이 적고(p.58), 그 자리에는 극한이 연속인 점이라는 조건이 적혀 있지 않다. 콤팩트 집합 밖에서 0인 연속함수만 보아도 된다는 것은 출처 Remark 9.2 의 (iv)와 Proposition 9.6 에 있다. 출처는 확률수렴이 분포수렴을 낳는다는 것(Proposition 9.4)을 거의 확실히 수렴하는 부분수열로 보이고, 이 항목은 분포함수의 부등식으로 보인다. 상수로의 수렴은 출처 Theorem 9.12 에 있다."
+  - ref: guney-theory-of-statistics
+    loc: "6.1절 Definition 6.1, Remark 6.2 (p.42), 6.2절 Lemma 6.5 (p.43), 6.4절 Proposition 6.15, Theorem 6.16 (p.47), Theorem 6.17 (p.48)"
+    checked: original
+    note: "정의가 같다. Lemma 6.5 는 (2)의 (a)와 (b)의 동치이고, 연속점으로 만든 격자와 사다리꼴 함수를 쓰는 길도 같다. Proposition 6.15 는 (5)이며 분포함수의 부등식을 쓴다. Theorem 6.16 은 (6)보다 넓은 슬러츠키의 정리로, 출처는 두 변수의 특성함수로 증명한다. Theorem 6.17 은 불연속점의 확률이 0 인 함수까지 다루며, 연속함수인 경우가 (7)이다. 상수 1/n 의 열로 연속점이라는 조건을 설명하는 것은 첫 예시와 같은 대상이다."
+  - ref: mathlib4-measure-theoretic-probability
+    loc: "MeasureTheory/Function/ConvergenceInDistribution.lean:128, 138, 178, 331"
+    checked: original
+    note: "극한의 분포가 하나라는 것(128행), 연속함수를 씌워도 분포수렴한다는 것(138행), 확률수렴하면 분포수렴한다는 것(178행), 상수로 확률수렴하는 열을 함께 연속함수에 넣는 슬러츠키의 정리(331행)이다. 출처는 위상공간의 값을 갖는 확률변수를 다루고, 이 항목은 실숫값 확률변수를 분포함수로 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

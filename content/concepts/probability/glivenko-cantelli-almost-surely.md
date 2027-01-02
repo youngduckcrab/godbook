@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 독립이고 같은 분포를 갖는 표본에서 거의 확실한 수렴을 진술하고, 분포함수가 j/k 이상이 되는 하한 점에서 값과 왼쪽 극한을 견준 뒤 강법칙을 쓴다. (3)의 증명의 길은 이것과 같다. 이 항목은 쌍마다 독립만 가정하고, 격자의 부등식을 경험분포가 아닌 단조증가 함수에 대해서도 (2)로 따로 적는다. 출처가 함께 적는 지수 꼴의 확률 부등식은 다루지 않는다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "2장 10절 Theorem 10.5 다음의 예 (iii) (p.64)"
+    loc: "2장 10절 Example 10.4 의 (iii) (p.64)"
     checked: original
     note: "출처는 점마다의 수렴을 강법칙으로 얻고, 고른 수렴은 Gliwenko-Cantelli 의 정리라는 이름으로 증명 없이 적는다."
   - ref: potaptchik-roy-schrittesser-de-finetti
     loc: "1절 (p.3)"
     checked: original
     note: "출처는 교환가능한 열의 경험분포의 수렴을 다룬다고 소개한다. 이 항목의 가정과 결론은 그것과 다르다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Probability/Laws/QuantileConvergence.lean, abs_sub_cdf_lt_of_quantile_grid (228행), tendstoUniformly_empiricalCDF_ae (302행)"
+    checked: original
+    note: "출처도 쌍마다 독립이고 같은 분포를 갖는 열에서, 분포함수가 연속이라는 가정 없이 고른 수렴을 보인다. 높이를 같은 간격으로 나눈 분위수의 점에서 빈도와 왼쪽 빈도를 견주는 부등식(228행)을 따로 두는 것도 (2)와 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

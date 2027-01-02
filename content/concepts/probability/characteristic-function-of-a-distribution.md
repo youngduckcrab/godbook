@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "정의는 출처와 같다. (3)의 (iii), (iv)는 출처 Theorem 3.3.2, (5)는 출처 Example 3.3.4 에서 평균이 0 인 경우이다. 출처 Theorem 3.3.5 는 기댓값과 미분의 순서를 바꾼 식으로 0 에서의 도함수를 구하고, 이 항목의 (4)는 그 바꿈을 지배 수렴 정리로 증명한다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Definition 4.1, Remarks 4.2–4.3, Lemma 4.5 (pp.37–38), Proposition 4.6, Remark 4.7 (p.38)"
+    loc: "2장 4절 Definition 4.1, Remark 4.2, 4.3, Lemma 4.5 (p.37–38), Proposition 4.6, Remark 4.7 (p.38), 2장 5.2.1절 (p.43–44)"
     checked: original
-    note: "출처는 ℝᵈ 값 확률변수에서 정의한다. 정규분포의 특성함수를 출처 Lemma 4.5 는 미분방정식으로 구하고, 이 항목은 앞 강의의 푸리에 변환을 쓴다."
+    note: "출처는 ℝᵈ 값 확률변수에서 정의한다. 정규분포의 특성함수를 출처 Lemma 4.5 는 미분방정식으로 구하고, 이 항목은 앞 강의의 푸리에 변환을 쓴다. 5.2.1절은 독립인 것과 묶은 특성함수가 각각의 특성함수의 곱인 것이 같다고 적으며, (3)의 (iv)는 그 가운데 합의 특성함수에 쓰는 쪽이다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "MeasureTheory/Measure/IntegralCharFun.lean:45, 95; MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean:149"
     checked: original
     note: "(6)은 출처 95행과 같은 종류의 부등식이다. 출처는 r < |x| 인 점의 측도를 −2/r 부터 2/r 까지의 적분으로 누르며, 이 항목의 글자로는 r 과 2/r 의 자리를 바꾼 것이다. 출처 149행은 기댓값 0, 분산 1 일 때의 둘째 차수까지의 전개이다."
+  - ref: guney-theory-of-statistics
+    loc: "6.1절 Definition 6.3, 6.2절 Proposition 6.4 (p.42–43), Theorem 6.7 의 증명 Step 1 (p.44), Proposition 6.8 (p.44–45), 6.3절 Theorem 6.11 의 증명 (a), (b) (p.46), 6.5절 Example 6.18 (p.48)"
+    checked: original
+    note: "Proposition 6.4 는 (3)에, Proposition 6.8 은 (4)에 해당하며 지배 수렴 정리를 쓰는 길도 같다. 출처는 적률이 k 차까지 있는 경우를 함께 다루고, 이 항목은 둘째 차수까지만 다룬다. (a)는 (2)의 (iv), (b)의 첫 부등식은 (2)의 (iii)이다. Step 1 은 (6)과 같은 부등식을 |X| 의 꼬리로 적은 것이다. Example 6.18 은 표준정규의 특성함수를 미분방정식으로 구한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

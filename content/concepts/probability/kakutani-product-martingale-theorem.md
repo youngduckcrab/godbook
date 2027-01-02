@@ -11,9 +11,13 @@ requires: [radon-nikodym-theorem, probability-space, law-of-a-random-variable, i
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 4절 Example 4.5 (p.110), 5절 Theorem 5.5 (p.111)"
+    loc: "4장 8.2절 Theorem 8.18 (p.124–125), 4장 5절 Theorem 5.5 (p.111–112), 4장 4절 Example 4.5 (p.110)"
     checked: original
-    note: "Theorem 5.5 는 이 항목의 증명이 제곱근의 마팅게일에 쓰는, p 제곱의 기댓값이 유계인 마팅게일의 수렴과 그 상한의 어림이다. Example 4.5 는 기댓값이 늘 1 이고 극한이 0 인 마팅게일의 예로, 곱이 아니라 멈춘 무작위 걸음이다. 가쿠타니의 정리의 진술과 여기 적은 증명의 차례는 이 책에서 옮긴 것이 아니라 이 사이트가 적은 것이다."
+    note: "Theorem 8.18 이 (2)의 정리이다. 독립이고 0 이상이며 평균이 1 인 확률변수의 곱에서, 극한의 기댓값이 1 인 것, L¹ 수렴, 고르게 적분가능한 것, 제곱근의 기댓값의 곱이 양수인 것, 1 에서 그 기댓값을 뺀 것의 합이 유한한 것이 서로 같다고 적고 증명은 'Exercise.' 로 남긴다. (2)의 (e), (d), (a), (b)가 여기에 있고, (c)와 (f)는 이 진술에 들어 있지 않다. 인쇄된 마지막 문장은 이 조건들이 성립하면 극한이 거의 확실히 0 이라고 하는데, 극한의 기댓값이 1 이라는 첫 조건과 함께 성립할 수 없다. 이 항목은 조건들이 성립하지 않을 때의 결론으로 적는다. Theorem 5.5 는 증명이 제곱근의 마팅게일에 쓰는 수렴 정리와 상한의 어림이다. Example 4.5 는 기댓값이 늘 1 이고 극한이 0 인 마팅게일로, 곱이 아니라 멈춘 무작위 걸음이다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Models/Binomial/Girsanov.lean, coinFlipMeasure_trim_equiv 와 그 설명 (218–225행)"
+    checked: original
+    note: "앞면의 확률이 p 와 q 인 두 동전 열의 분포가 처음 n 번의 결과 위에서는 서로 절대연속이라는 정리이다. 설명에는 p ≠ q 이면 무한열 전체에서는 강법칙에 의해 서로 특이하다는 것이 증명 없이 적혀 있다. 한쪽이 공정한 동전일 때 이것은 (4)에서 pₙ 이 n 에 따라 변하지 않는 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

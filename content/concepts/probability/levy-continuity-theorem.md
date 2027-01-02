@@ -11,17 +11,21 @@ requires: [characteristic-function-of-a-distribution, inversion-formula-for-char
 proof: full
 sources:
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "Theorem 3.3.8 (p.41)"
+    loc: "3.3절 Theorem 3.3.8 (p.41), 3.4절 Theorem 3.4.2 (p.42)"
     checked: original
-    note: "출처 Theorem 3.3.8 의 1은 (3)의 한 방향이고 2는 (2)이다. 출처는 그 자리에서 증명을 적지 않는다."
+    note: "출처 Theorem 3.3.8 의 1은 (3)의 한 방향이고 2는 (2)이다. 출처는 그 자리에서 증명을 적지 않는다. Theorem 3.4.2 는 이 정리로 평균이 기댓값으로 분포수렴한다는 것을 얻으며, 큰 수의 약한 법칙의 예시가 같은 대상이다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Theorem 9.7 (pp.59–60), Theorem 9.10 (p.60)"
+    loc: "2장 9절 Theorem 9.7 (p.59–60), Theorem 9.10 (p.60)"
     checked: original
     note: "출처 Theorem 9.7 은 극한의 측도가 주어진 경우로 (3)과 같고, 가우스 밀도와의 합성곱으로 증명한다. 출처 Theorem 9.10 은 0에서 연속인 극한만 주어진 경우로 (2)와 같으며 증명을 적지 않는다('No proof here.'). 이 항목은 둘을 한꺼번에, 먼 곳의 무게의 부등식과 헬리의 선택 정리로 증명한다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "MeasureTheory/Measure/LevyConvergence.lean:65, 214"
     checked: original
     note: "출처 65행은 특성함수의 점별 극한이 0에서 연속이면 꼬리가 고르게 작다는 것이고, 이 항목의 (2)의 증명의 앞부분과 같은 길이다. 214행은 (3)에 해당한다."
+  - ref: guney-theory-of-statistics
+    loc: "6.2절 Theorem 6.7 (p.44), 6.5절 Example 6.21 (p.48)"
+    checked: original
+    note: "(2)와 (3)이 이 정리이다. 꼬리의 부등식으로 꼬리가 고르게 작다는 것을 얻고, 헬리의 선택 정리와 유일성으로 부분수열의 극한이 모두 같다는 것을 보이는 차례도 같다. 약한 수렴에서 특성함수의 수렴이 유계인 구간에서 고르다는 (1)은 이 정리의 진술에 들어 있지 않다. Example 6.21 은 기댓값만 있을 때의 큰 수의 약한 법칙이고, 예시와 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
