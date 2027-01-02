@@ -11,9 +11,9 @@ requires: [disjoint-union-count, function, number-of-elements-is-unique, set, se
 proof: full
 sources:
   - ref: udovenko-denseqmc
-    loc: "1절 Introduction, 소절 The Quine-McCluskey method 의 두 단계, PDF 1–2쪽"
+    loc: "1절 Introduction, 소절 The Quine-McCluskey method 의 두 단계, PDF 1–2쪽; 다수결 함수의 식, PDF 1쪽"
     checked: original
-    note: "출처는 먼저 주항을 모두 찾고 그 가운데에서 고르는 두 단계를 적는다. 이 항목의 (1)–(4)와 그 증명은 이 사이트가 적은 것이다."
+    note: "출처는 먼저 주항을 모두 찾고 그 가운데에서 고르는 두 단계를 적는다. 이 항목의 (1)–(4)와 그 증명은 이 사이트가 적은 것이다. 예시 '다수결의 식을 한 항씩 바꾸기'가 마지막에 이르는 식은 출처가 1절에서 드는 다수결의 식과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

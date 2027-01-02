@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "NOT, AND, OR을 NAND로 만드는 (1)의 식과 XOR을 NAND 네 줄로 계산하는 (4)의 차례가 여기 있다. 출처는 XOR의 네 줄을 값을 모두 넣어 확인하라고 하고, 이 항목은 불 대수의 법칙으로 계산한다. NOR이 완전하다는 것은 출처의 연습문제이고, 이 항목은 쌍대 원리로 (1)에서 얻는다. 역사 절은 마지막의 Biographical notes를 따른다."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "13.7절, S137.xml:138"
+    loc: "13.7절, S137.xml:138; 3.3절 소절 A Universal Operation, S33.xml:106–123, 연습문제 8번과 그 답, S33.xml:231–257"
     checked: original
-    note: "XOR, NAND, NOR을 자주 쓰는 게이트로 소개하고 그 식을 적는다."
+    note: "XOR, NAND, NOR을 자주 쓰는 게이트로 소개하고 그 식을 적는다. 3.3절은 NAND와 진리표가 같은 연산을 Sheffer Stroke라 부르고, 연습문제 8번의 답은 부정, 논리곱, 논리합을 이 연산으로 적는다. (1)과 같은 방법이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

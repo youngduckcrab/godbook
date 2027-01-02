@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "NAND와 NOR이 저마다 완전하다는 것과, 부정한 값을 넣으면 값이 부정되는 연산들로는 모든 함수를 만들 수 없다는 것이 여기 있다. 나머지 2변수 함수는 완전하지 않은 연산의 집합에서 본 성질로 지운다."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "13.6절 연습문제 1번의 (a)와 (b)의 답, S136.xml:144–207"
+    loc: "13.6절 연습문제 1번의 (a)와 (b)의 답, S136.xml:144–203; 3.3절 소절 A Universal Operation, S33.xml:106–123, 연습문제 8번과 그 답, S33.xml:231–257"
     checked: original
-    note: "2변수 불 함수 16개와 그 값을 모두 적는다. 예시 '열여섯 함수를 모두 나누기'는 같은 16개를 나눈 것이다."
+    note: "2변수 불 함수 16개와 그 값을 모두 적는다. 예시 '열여섯 함수를 모두 나누기'는 같은 16개를 나눈 것이다. 3.3절은 NAND와 같은 연산인 Sheffer Stroke 하나로 나머지 연산을 모두 만들 수 있다고 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

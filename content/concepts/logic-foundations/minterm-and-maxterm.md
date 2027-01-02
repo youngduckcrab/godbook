@@ -11,11 +11,11 @@ requires: [set, function, finite-set, number-of-elements-is-unique, boolean-alge
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "13.6절 정의 Minterm과 그 뒤의 글, S136.xml:60–68"
+    loc: "13.6절 정의 Minterm과 그 뒤의 글, S136.xml:60–68; 4.3절 Minsets, 정의 Minset과 그 앞의 글, S43.xml:44–60, 정의 Compact Minset Notation, S43.xml:97–100; 4.4절 연습문제 4번과 그 답(정의 Maxset), S44.xml:53–63"
     checked: original
-    note: "출처는 yᵢ가 xᵢ이거나 그 여원인 y₁ ∧ … ∧ yₖ 꼴의 식을 최소항이라 하고, δᵢ = 1이면 xᵢ, δᵢ = 0이면 여원인 것을 대문자 M에 첨자 δ₁…δₖ를 붙여 쓴다. 이 항목은 그것을 소문자 m으로 쓰고 대문자 M은 최대항에 쓴다. 출처의 대문자 M은 이 항목의 m이므로 견줄 때 조심해야 한다. 출처는 최소항을 식으로, 이 항목은 그 식이 나타내는 함수로 정한다. 최소항이 2ᵏ개라는 것도 여기 있다. 예시 '3변수의 최소항과 최대항'의 최소항 쪽은 출처의 첨자 110의 보기와 같은 꼴이다."
+    note: "출처는 yᵢ가 xᵢ이거나 그 여원인 y₁ ∧ … ∧ yₖ 꼴의 식을 최소항이라 하고, δᵢ = 1이면 xᵢ, δᵢ = 0이면 여원인 것을 대문자 M에 첨자 δ₁…δₖ를 붙여 쓴다. 이 항목은 그것을 소문자 m으로 쓰고 대문자 M은 최대항에 쓴다. 출처의 대문자 M은 이 항목의 m이므로 견줄 때 조심해야 한다. 출처는 최소항을 식으로, 이 항목은 그 식이 나타내는 함수로 정한다. 최소항이 2ᵏ개라는 것도 여기 있다. 예시 '3변수의 최소항과 최대항'의 최소항 쪽은 출처의 첨자 110의 보기와 같은 꼴이다. 4.3절은 집합마다 자신이나 여집합을 골라 모두 교집합한 것을 minset이라 하고 minterm이라고도 부른다고 적으며, 첨자가 1이면 집합 자신, 0이면 여집합으로 읽는 기호를 쓴다. 4.4절 연습문제 4번은 그 쌍대인 합집합 꼴을 maxset으로 정하게 한다. 이것이 집합으로 적은 최대항이다. 최대항의 영어 maxterm은 출처에 나오지 않는다."
   - ref: barak-introduction-tcs
-    loc: "#circuit-univ-alt-thm의 증명 첫 단계, lec_03a_computing_every_function.md:679–697"
+    loc: "#circuit-univ-alt-thm의 증명 첫 단계, lec_03a_computing_every_function.md:680–692"
     checked: original
     note: "점 α에서만 1인 함수 δ_α를 (i번째 값이 αᵢ와 같다)들의 논리곱으로 적고, αᵢ가 0이면 부정을, 1이면 변수 자신을 쓴다. (2)의 앞부분에 해당한다."
   - ref: udovenko-denseqmc

@@ -11,13 +11,17 @@ requires: [function, set, set-operations, subset, boolean-algebra, laws-of-boole
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "13.7절 A Brief Introduction to Switching Theory and Logic Design, 예 Simplification of a circuit, S137.xml:148–174, 그다음 예, S137.xml:184–222, 연습문제 3번과 그 답, S137.xml:258–270, 연습문제 7번, S137.xml:334–342, 8번, S137.xml:343–351"
+    loc: "13.7절 A Brief Introduction to Switching Theory and Logic Design, 예 Simplification of a circuit, S137.xml:148–182, 그다음 예, S137.xml:184–224, 연습문제 3번과 그 답, S137.xml:258–271, 연습문제 7번, S137.xml:343–350, 8번, S137.xml:351–358; 3.2절의 다수결의 진리표, S32.xml:197–211"
     checked: original
-    note: "(1)은 첫째 예의 식이다. 출처는 분배법칙으로 풀어 계산하고, 이 항목은 흡수법칙으로 계산한다. (2)의 함수는 둘째 예의 표와 같고, 묶은 식은 연습문제 3번의 답과 같다. 이 항목은 그 함수의 최소식을 구해 묶은 식과 견준다. 연습문제 7번은 배타적 논리합을, 8번은 다수결 함수((3)의 c)를 AND, OR, NOT 으로 만들게 한다. 출처는 ∨, ∧ 와 여원을 +, · 와 윗줄로 쓴다."
+    note: "(1)은 첫째 예의 식이다. 출처는 분배법칙으로 풀어 계산하고, 이 항목은 흡수법칙으로 계산한다. (2)의 함수는 둘째 예의 표와 같고, 묶은 식은 연습문제 3번의 답과 같다. 이 항목은 그 함수의 최소식을 구해 묶은 식과 견준다. 연습문제 7번은 배타적 논리합을, 8번은 다수결 함수((3)의 c)를 AND, OR, NOT 으로 만들게 한다. 출처는 ∨, ∧ 와 여원을 +, · 와 윗줄로 쓴다. 3.2절은 (3)의 c 의 식과 같은 (p ∧ q) ∨ (q ∧ r) ∨ (r ∧ p) 의 진리표를 적는다."
   - ref: udovenko-denseqmc
     loc: "1절 Introduction, PDF 1쪽"
     checked: original
     note: "3비트 다수결 함수를 곱 세 개의 합으로 적은 식이 (3)의 (ii)의 최소식과 같다."
+  - ref: barak-introduction-tcs
+    loc: "#halffulladderex, lec_03a_computing_every_function.md:841–849, Extended example: Addition and Multiplication, lec_03a_computing_every_function.md:322–350; #xorthreebits, lec_03_computation.md:289–328, #majorityfunctionex, lec_03_computation.md:167–199; #logicalex, lec_00_1_math_background.md:1086–1090"
+    checked: original
+    note: "출처의 전가산기는 세 비트의 합을 올림과 합의 두 비트로 내는 함수이고 (3)의 c, s 와 같은 함수이다. 출처의 덧셈 프로그램은 자리마다 올림은 다수결로, 합은 XOR 두 번으로 구하여 다음 자리로 넘긴다. 예시 '두 자리 이진수 더하기'와 같은 방법이고, 출처도 두 자리 덧셈의 회로를 그림으로 보인다. XOR(XOR(a, b), c) 로 세 변수의 XOR 을 얻는 것은 (4)의 s 의 식과 같은 발상이고, 올라온 것이 없는 맨 아래 자리를 묻는 확인 질문은 출처의 반가산기와 같은 함수를 다룬다. 출처의 연습문제는 이 회로를 NAND 로 만들 때의 개수를 묻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

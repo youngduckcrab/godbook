@@ -11,13 +11,17 @@ requires: [set, subset, function, finite-set, number-of-elements-is-unique, addi
 proof: full
 sources:
   - ref: barak-introduction-tcs
-    loc: "#genstraight-lineprogs, lec_03_computation.md:1080–1088, #IZOcircuits, lec_03_computation.md:1095–1105, #ornotex, lec_03_computation.md:1148–1150; #circuit-univ-alt-thm과 그 증명, lec_03a_computing_every_function.md:660–708"
+    loc: "#genstraight-lineprogs, lec_03_computation.md:1080–1086, #IZOcircuits, lec_03_computation.md:1095–1104, #ornotex, lec_03_computation.md:1148–1150; #circuit-univ-alt-thm과 그 증명, lec_03a_computing_every_function.md:660–705"
     checked: original
     note: "출처는 정해진 연산만 쓰는 프로그램으로 NAND를 계산할 수 있으면 그 연산의 집합이 universal하다고 정의한다. 이 항목은 모든 불 함수를 만들 수 있다는 것을 정의로 삼고, 프로그램 대신 연산에 대한 닫힘으로 적는다. 출처도 변수 하나짜리 상수함수 ZERO와 ONE을 연산으로 세고, 입력이 없는 연산으로 두어도 된다고 각주에 적는다. {OR, NOT}이 완전하다는 것은 출처의 연습문제이다. {AND, OR, NOT}으로 모든 함수를 만드는 방법은 마지막 출처의 것과 같다."
   - ref: open-logic-project-text
     loc: "Structural Induction 절, content/methods/induction/structural-induction.tex:11–42; Inductive Definitions 절, Definition Nice terms와 그 뒤의 설명, content/methods/induction/inductive-definitions.tex:41–73"
     checked: original
     note: "규칙으로 만든 대상 전체에 대한 명제를 만든 규칙을 따라 증명하는 방법이다. (2)의 증명에 쓴다."
+  - ref: doerr-levasseur-applied-discrete-structures
+    loc: "3.3절, S33.xml:104"
+    checked: original
+    note: "출처는 명제를 만드는 연산에 조건문과 쌍조건문을 넣지 않은 까닭으로 둘 다 나머지 연산으로 적을 수 있다는 것을 들고, 논리합도 논리곱과 부정으로 적을 수 있어 없어도 된다고 적는다. 몇 개의 연산으로 나머지를 만드는 이 항목의 방법과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

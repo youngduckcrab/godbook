@@ -13,7 +13,7 @@ sources:
   - ref: barak-introduction-tcs
     loc: "Circuits with other gate sets, lec_03_computation.md:1107–1108, #andorex, lec_03_computation.md:1152–1156, #xorex, lec_03_computation.md:1159–1163, #majnotex, lec_03_computation.md:1165–1168, #majnotextwo, lec_03_computation.md:1171–1173"
     checked: original
-    note: "출처는 {AND, OR, 0, 1}로 만든 함수가 단조라는 것, {XOR, 0, 1}로 만든 함수가 아핀이라는 것, {MAJ, NOT}이 완전하지 않다는 것을 연습문제로 둔다. 마지막 것의 실마리로 (MAJ에 부정한 값들을 넣으면 값이 부정된다)와 f(0, …, 0) ≠ f(1, …, 1)을 든다. 이 항목은 이것들을 다섯 성질이 변수에서 시작해 연산으로 이어진다는 하나의 꼴로 묶고 증명한다. 반례 '저마다 불완전한 연산을 합치면'과 같은 발상인 {MAJ, NOT, 1}이 완전하다는 것도 출처의 연습문제이다."
+    note: "출처는 {AND, OR, 0, 1}로 만든 함수가 단조라는 것, {XOR, 0, 1}로 만든 함수가 아핀이라는 것, {MAJ, NOT}이 완전하지 않다는 것을 연습문제로 둔다. 마지막 것의 실마리로 (MAJ에 부정한 값들을 넣으면 값이 부정된다)와 f(0, …, 0) ≠ f(1, …, 1)을 든다. 이 항목은 이것들을 다섯 성질이 변수에서 시작해 연산으로 이어진다는 하나의 꼴로 묶고 증명한다. 반례 '저마다 불완전한 연산을 합치면'과 같은 발상인 {MAJ, NOT, 1}이 완전하다는 것도 출처의 연습문제이고(#majnotex), 확인 질문 '{MAJ, NOT} 에 ONE 을 더하면 완전할까요?'는 그 연습문제와 같은 물음이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

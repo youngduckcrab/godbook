@@ -13,7 +13,7 @@ sources:
   - ref: udovenko-denseqmc
     loc: "1절 Introduction, 소절 The Quine-McCluskey method, 둘째 단계, PDF 2쪽"
     checked: original
-    note: "출처는 주항 가운데에서 목적에 맞는 부분집합을 고르는 둘째 단계를 집합 덮기 문제로 적는다. 꼭 필요한 주항이라는 말은 영어의 essential prime implicant 를 옮긴 것이고, (1)–(5)와 그 증명은 이 사이트가 적은 것이다."
+    note: "출처는 주항 가운데에서 목적에 맞는 부분집합을 고르는 둘째 단계를 집합 덮기 문제로 적는다. 꼭 필요한 주항이라는 말은 영어의 essential prime implicant 를 옮긴 것이고 이 용어는 출처에 나오지 않는다. (1)–(5)와 그 증명은 이 사이트가 적은 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
