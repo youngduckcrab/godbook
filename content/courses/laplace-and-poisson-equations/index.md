@@ -5,8 +5,8 @@ summary: 정상 상태를 나타내는 타원형 방정식 두 개를 여러 차
 level: grad
 order: 110
 track: 해석
-requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-linear-algebra, polynomials-fields-and-galois, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, smooth-manifolds, hilbert-spaces-intro, functional-analysis, mathematical-statistics-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, complex-analysis, complex-analysis-2, complex-analysis-3, coxeter-groups, numerical-analysis-intro, topology-2, lebesgue-integration, geometry-of-numbers-intro, stirling-and-de-moivre-laplace]
-status: in-progress
+requires: [information-theory-intro, number-theory-3, riemannian-geometry-intro, coding-theory, symmetry-of-plane-and-space, combinatorics-and-graphs, differential-geometry-of-surfaces, plane-topology, fourier-series, language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-linear-algebra, polynomials-fields-and-galois, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, smooth-manifolds, hilbert-spaces-intro, functional-analysis, mathematical-statistics-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, complex-analysis, complex-analysis-2, complex-analysis-3, coxeter-groups, numerical-analysis-intro, topology-2, lebesgue-integration, geometry-of-numbers-intro, stirling-and-de-moivre-laplace]
+status: complete
 planned_units: []
 ---
 

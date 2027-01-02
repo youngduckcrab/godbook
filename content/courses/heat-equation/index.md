@@ -5,8 +5,8 @@ summary: "퍼짐을 나타내는 포물형 방정식인 열방정식을 여러 �
 level: grad
 order: 111
 track: 해석
-requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, ordinary-differential-equations, convexity-and-linear-programming, fourier-series, fourier-transform-and-zeta, stirling-and-de-moivre-laplace, discrete-probability, random-walks-and-electric-networks, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations]
-status: in-progress
+requires: [complex-linear-algebra, polynomials-fields-and-galois, geometry-of-numbers-intro, differential-geometry-of-surfaces, calculus-of-variations-intro, language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, multivariable-analysis, multivariable-analysis-2, differential-forms-and-stokes, differential-topology-intro, ordinary-differential-equations, convexity-and-linear-programming, fourier-transform-and-zeta, stirling-and-de-moivre-laplace, random-walks-and-electric-networks, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations]
+status: complete
 planned_units: []
 ---
 
