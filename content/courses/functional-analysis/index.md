@@ -8,7 +8,6 @@ track: 해석
 requires: [modules-2, noncommutative-algebra-intro, abstract-algebra, model-theory-intro, lebesgue-integration, series-and-power-series, numerical-analysis-intro, riemann-integral, improper-integrals, complex-analysis, plane-topology, prime-number-theorem, complex-analysis-2, lie-algebras-and-root-systems, ordinary-differential-equations, fourier-series, language-of-math, analysis-intro, topology-intro, metric-spaces-and-completeness, complex-numbers, polynomials-fields-and-galois, linear-algebra-3, complex-linear-algebra, multivariable-analysis, convexity-and-linear-programming, modules-over-euclidean-domains, discrete-probability, topology-2, set-theory-size-order-choice, set-theory-2, ergodic-theory-intro, hilbert-spaces-intro, number-theory-intro, linear-algebra]
 status: in-progress
 planned_units:
-  - 콤팩트 작용소와 프레드홀름 작용소
   - 바나흐 대수
   - 스펙트럼 정리
 ---
