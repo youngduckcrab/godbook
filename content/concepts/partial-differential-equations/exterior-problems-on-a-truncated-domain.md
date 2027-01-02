@@ -11,13 +11,17 @@ requires: [dirichlet-to-neumann-map-on-a-sphere, exterior-helmholtz-problem-for-
 proof: full
 sources:
   - ref: graessle-sauter-dtn-sphere
-    loc: "3.1절과 3.2절 pp.4–6 (구의 바깥 문제의 해와, 해의 바깥쪽 미분이 작용소의 값과 같다는 판정)"
+    loc: "1절 pp.1–2; 3.1절과 3.2절 pp.4–6 (구의 바깥 문제의 해와, 해의 바깥쪽 미분이 작용소의 값과 같다는 판정)"
     checked: original
-    note: "구면의 바깥에서 방사하는 해인 것을 구면 위의 등식으로 바꾸는 부분을 견주었다. 안쪽 영역의 약한 문제와 그 존재, 유일성, 바깥으로 잇기의 증명은 이 사이트에서 썼다."
+    note: "1절은 물체를 담은 공에서 문제를 잘라 내고 구면에 이 작용소의 조건을 주는 방법을 설명한다. 구면의 바깥에서 방사하는 해인 것을 구면 위의 등식으로 바꾸는 부분을 견주었다. 안쪽 영역의 약한 문제와 그 존재, 유일성, 바깥으로 잇기의 증명은 이 사이트에서 썼다."
   - ref: diwan-moiola-spence-coercive-formulations
     loc: "2.1절 Definition 2.2, 식 (2.2) p.2; 식 (2.5) p.3"
     checked: original
     note: "안쪽 임피던스 문제의 표준 변분 꼴과 파수를 드러낸 노름이다. 벽의 항과 자료의 항을 적는 꼴을 견주었다. 출처의 영역은 유계 영역이고 경계 전체에 임피던스 조건을 건다."
+  - ref: moiola-spence-acoustic-transmission
+    loc: "Remark 3.3 p.9"
+    checked: original
+    note: "영역을 자르고 방사 조건 대신 임피던스 조건 ∂u/∂n − iku = 0 을 주는 방법을 적는다. 반례 'DtN 대신 ik 를 쓰면 구면이 보인다'와 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

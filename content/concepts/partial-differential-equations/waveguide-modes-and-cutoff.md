@@ -11,9 +11,17 @@ requires: [time-harmonic-waves, energy-flux-of-time-harmonic-waves, separation-f
 proof: full
 sources:
   - ref: johnson-perfectly-matched-layers
-    loc: "5절 (p.13); 6절 (p.13)"
+    loc: "5절 (p.13); 6절 (pp.13–14)"
     checked: original
     note: "한 방향으로 바뀌지 않는 도파관의 밖으로 나가는 해가 단면의 함수와 나아가는 지수함수의 곱의 합으로 나뉜다는 것, 파수의 그 방향 성분이 순허수가 되면 지수로 잦아드는 해가 된다는 것을 설명으로 적는다. 정리와 증명의 꼴은 아니다. 띠에서의 진술과 증명은 모두 이 사이트에서 썼다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[31.1]–[31.2] 식 (31.6)–(31.7) p.150, (31.11) p.151, p.152"
+    checked: original
+    note: "양자역학의 이차원 도선에서 파동함수를 단면의 사인함수로 펼치고 모드마다의 파수를 적으며, 파수가 허수인 모드를 닫힌 채널 또는 소멸 모드라 부르고 멀리에서 보이지 않는다고 설명한다. 부드러운 벽의 (1)과 같은 대상이고, 출처는 설명으로 적는다."
+  - ref: mennemann-juengel-pml-and-transparent-boundaries
+    loc: "3.1절 식 (34)–(37) p.21"
+    checked: original
+    note: "양 벽에서 0 인 띠의 슈뢰딩거 방정식을 단면의 고유함수로 펼쳐 모드마다 일차원 방정식을 얻는다. (1)의 나누기와 같은 방법이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -10,9 +10,9 @@ summary: 파장이 물체보다 훨씬 짧을 때, 물체의 표면에서 파동
 requires: [bounded-domain-with-smooth-boundary, radiation-condition, boundary-integral-equation-method, rayleigh-sommerfeld-diffraction-formula, surface-integral-on-a-smooth-boundary, spherical-mean-and-rotations, analyticity-of-helmholtz-solutions, energy-flux-of-time-harmonic-waves, far-field-pattern]
 sources:
   - ref: mansuripur-scattering-tutorial
-    loc: "4절 p.5, 5절 p.6"
+    loc: "4절 p.5, 5절 p.6, 8절 식 (93) pp.21–22"
     checked: original
-    note: "가리개의 불투명한 곳에서 값과 수직 미분이 모두 0 이고 뚫린 곳에서는 가리개가 없을 때와 같다는 키르히호프의 짐작을 p.5 에 적고, p.6 에서 해석함수가 평면의 한 조각에서 두 값이 모두 0 이면 어디서나 0 이므로 이 짐작이 모순이라고 설명한다. (2)가 그것을 진술로 적은 것이다. 물체의 표면에 쓰는 꼴과 (1), (3), (4)는 이 사이트에서 썼다."
+    note: "가리개의 불투명한 곳에서 값과 수직 미분이 모두 0 이고 뚫린 곳에서는 가리개가 없을 때와 같다는 키르히호프의 짐작을 p.5 에 적고, p.6 에서 해석함수가 평면의 한 조각에서 두 값이 모두 0 이면 어디서나 0 이므로 이 짐작이 모순이라고 설명한다. (2)가 그것을 진술로 적은 것이다. 예시 '구멍 난 가리개의 세 가지 답'은 세 식 (23)–(25)의 결과가 거의 같다는 p.6 의 말과 같은 대상이다. (4)의 등식은 8절의 광학 정리에서 흡수가 없는 경우에 해당하며, 출처는 전자기장에서 적는다. 물체의 표면에 쓰는 꼴과 (1), (3), (4)의 진술의 꼴과 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

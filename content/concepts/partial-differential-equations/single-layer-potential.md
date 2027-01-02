@@ -18,6 +18,10 @@ sources:
     loc: "Layer Potentials 절의 Single Layer Potential 소절, 정의 potential.tex:2678–2688, 연속성 potential.tex:2764–2768"
     checked: original
     note: "출처는 k = 0 인 라플라스 방정식의 단일층 퍼텐셜을 다루며, 출처의 기본해는 이 항목의 Φ₀ 과 부호가 반대이다."
+  - ref: betcke-et-al-combined-potential-operators
+    loc: "2.6절 식 (2.30) p.13"
+    checked: original
+    note: "파수가 0 으로 갈 때 두 층의 작용소가 파수 0 의 것으로 수렴한다는 것을, 기본해의 차와 그 기울기의 어림으로 보인다. (4)의 핵의 차의 어림과 같은 발상이다. 출처의 작용소는 이 사이트의 것의 2 배이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

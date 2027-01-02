@@ -11,9 +11,13 @@ requires: [exterior-helmholtz-problem-for-a-ball, scattering-by-a-soft-sphere, s
 proof: full
 sources:
   - ref: moiola-spence-acoustic-transmission
-    loc: "2.1절 Definition 2.3, Remark 2.1 식 (2.3) pp.4–5"
+    loc: "2.2절 Definition 2.3 p.4, Remark 2.1 식 (2.3) pp.4–5, Definition 2.4 식 (2.5)–(2.6) p.5"
     checked: original
-    note: "안과 밖의 계수가 다른 물체의 투과 문제를 정의하고, 밀도가 다른 두 매질의 소리에서는 해와 밀도로 나눈 법선도함수가 이어진다는 것을 적는다. 공에서 푼 급수와 (1)–(4)의 진술과 증명은 이 사이트에서 썼다."
+    note: "안과 밖의 계수가 다른 물체의 투과 문제를 정의하고, 밀도가 다른 두 매질의 소리에서는 해와 밀도로 나눈 법선도함수가 이어진다는 것을 적는다. Definition 2.4 는 들어오는 파동이 있는 산란 문제이고 평면파를 그 예로 든다. 공에서 푼 급수와 (1)–(5)의 진술과 증명은 이 사이트에서 썼다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[32.1] 식 (32.2), (32.5)–(32.6) p.160; [33.6] 식 (33.34)–(33.38) pp.173–174"
+    checked: original
+    note: "양자역학의 공 모양 우물에서 안쪽 해의 로그도함수를 표면에서 맞추어 위상 이동을 얻는다. 밀도가 같은 경우의 (1)의 계수와 같은 방법이고, (4)의 P 는 ρ₁ = ρ₀ 이면 식 (32.5)의 cot(k_E R + δ₀) 이다. 출처의 경계 조건은 밀도가 같은 경우의 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

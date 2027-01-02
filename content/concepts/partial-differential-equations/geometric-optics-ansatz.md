@@ -12,7 +12,11 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "General First Order Partial Differential Equations 절의 예, characteristics.tex:1346–1397"
     checked: original
-    note: "두 변수에서 굴절률이 변하는 헬름홀츠 방정식에 진폭과 exp(ikφ) 의 곱을 넣고, k 가 크다는 것에서 φ 의 아이코날 방정식을 얻는다. 첫째 단계가 그것이다. 출처의 굴절률 n 의 제곱이 이 항목의 q 이다. 진폭의 방정식과 (1)–(5)는 이 사이트에서 썼다."
+    note: "두 변수에서 굴절률이 변하는 헬름홀츠 방정식에 진폭과 exp(ikφ) 의 곱을 넣고, k 가 크다는 것에서 φ 의 아이코날 방정식을 얻는다. 첫째 단계가 그것이다. 출처의 굴절률 n 의 제곱이 이 항목의 q 이다. 진폭의 방정식은 아래 출처의 것과 견주었고, (1)–(5)의 진술의 꼴과 증명은 이 사이트에서 썼다."
+  - ref: komech-lectures-on-quantum-mechanics
+    loc: "5.2절 식 (5.25), Theorem 5.10, 식 (5.27)–(5.32) pp.46–48"
+    checked: original
+    note: "시간이 있는 슈뢰딩거 방정식에서 해를 ħ 의 거듭제곱의 형식적 급수와 exp(iS/ħ) 의 곱으로 적고, 위상의 방정식과 진폭의 수송 방정식을 차례로 얻는다. 첫째 단계부터 넷째 단계까지와 같은 방법이며, 출처의 1/ħ 가 이 항목의 k 의 자리에 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

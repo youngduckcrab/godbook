@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "출처의 기본해는 이 항목의 Φ_k 와 부호가 반대이고 출처의 + 는 영역의 안쪽을 가리킨다. 둘을 모두 바꾸어 읽으면 점프의 식이 (3)과 같다. 출처는 횔더 공간의 밀도로 정리를 적고 문헌을 가리키며 증명하지 않는다. 이 항목은 연속인 밀도에서 경계값의 점프를 증명한다."
   - ref: dionne-partial-differential-equations
-    loc: "Layer Potentials 절의 Double Layer Potential 소절, 정의 potential.tex:1827–1841, 밀도 1 의 값 potential.tex:2022–2036, 점프 potential.tex:2496–2522"
+    loc: "Layer Potentials 절의 Double Layer Potential 소절, 정의 potential.tex:1827–1841, 밀도 1 의 값 potential.tex:2022–2036, 핵의 절댓값의 적분의 어림 potential.tex:2182–2190, 점프 potential.tex:2496–2522"
     checked: original
     note: "출처는 k = 0 인 경우를 다루고 기본해의 부호가 반대이다. 밀도 1 의 값으로 φ(z) 를 빼고 둘레와 먼 곳을 나누는 점프의 증명은 출처와 같은 생각이다. 곡면 가까이의 핵의 어림은 접하는 두 공과 거리의 식으로 다시 세운 것이고, k > 0 인 경우는 핵의 차로 옮긴다."
 status: reviewed

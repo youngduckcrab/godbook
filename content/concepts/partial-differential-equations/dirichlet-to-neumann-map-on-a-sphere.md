@@ -11,13 +11,17 @@ requires: [exterior-helmholtz-problem-for-a-ball, spherical-hankel-functions, ra
 proof: full
 sources:
   - ref: graessle-sauter-dtn-sphere
-    loc: "3.2절과 Theorem 3.4 p.6; 4.1절 식 (4.13) p.10, Theorem 4.1 pp.10–11; 식 (4.41)–(4.43) p.17"
+    loc: "3.2절과 Theorem 3.4 p.6; Corollary 3.6 식 (3.8) pp.7–8; 4.1절 식 (4.13) p.10; 4.2절 Theorem 4.1 pp.10–11; 4.4절 식 (4.41)–(4.43) p.17; 노름 식 (2.1) p.3"
     checked: original
-    note: "모든 차원 n ≥ 2 에서 작용소를 정의하고 계수를 로그도함수로 적으며, 유계, 실수부와 허수부의 부호, 파수가 0 으로 갈 때의 극한을 분수 차수 소볼레프 공간에서 증명한다. 출처의 파수 s 는 이 사이트의 −ik 이다. 이 항목은 그 공간 대신 성분의 가중합을 쓰고, 계수의 어림과 (3)의 경계 자취의 부등식과 콤팩트한 부분의 증명은 이 사이트에서 썼다."
+    note: "모든 차원 n ≥ 2 에서 작용소를 정의하고 계수를 로그도함수로 적으며, 유계, 실수부와 허수부의 부호, 파수가 0 으로 갈 때의 극한을 분수 차수 소볼레프 공간에서 증명한다. 출처의 파수 s 는 이 사이트의 −ik 이다. 식 (3.8)은 구면의 둘레에서 방정식을 만족하고 구면에서 이 작용소의 조건을 만족하는 함수의 경계 자취를, 파수를 드러낸 노름으로 어림한다. (3)은 그런 조건이 없는 함수를 다룬다. 이 항목은 분수 차수의 공간 대신 성분의 가중합을 쓰고, 계수의 어림과 (3)의 증명은 이 사이트에서 썼다."
   - ref: diwan-moiola-spence-coercive-formulations
     loc: "2.1.1절 식 (2.5) p.3"
     checked: original
     note: "기울기의 노름의 제곱과 k² 곱하기 함수의 노름의 제곱을 더한 가중 노름을 헬름홀츠 문제의 자연스러운 노름으로 쓴다. (3)의 (iii)의 노름이 그것이다."
+  - ref: moiola-spence-acoustic-transmission
+    loc: "Remark 3.3 p.9"
+    checked: original
+    note: "방사 조건을 어림하는 가장 간단한 경계 조건으로 ∂u/∂n − iku = 0 을 든다. 반례 'DtN 을 ik 로 바꾸면 같지 않다'는 이 조건과 작용소를 견준 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

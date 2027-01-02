@@ -11,9 +11,17 @@ requires: [exterior-helmholtz-problem-for-a-ball, scattering-by-a-soft-sphere, h
 proof: full
 sources:
   - ref: graessle-sauter-dtn-sphere
-    loc: "4.1절 식 (4.5)–(4.12) pp.9–10"
+    loc: "4.1절 식 (4.3)–(4.12) pp.9–10"
     checked: original
     note: "차원 n ≥ 2 의 공의 바깥에서 방사하는 해를 경계값의 계수로 펼친다. n = 2 이면 ν = 0 이고 이 항목의 (2)는 경계값이 평면파의 −1 배일 때이다. 출처는 순허수 파수까지 다루며 제2종 변형 베셀 함수로 적는다. (1)–(5)의 꼴과 급수의 수렴, 가는 원기둥의 극한의 증명은 이 사이트에서 썼다."
+  - ref: hyvonen-schatzle-inverse-born-scattering
+    loc: "3.1절 p.5"
+    checked: original
+    note: "평면에서 평면파 둘의 곱을 야코비–앙거 전개로 베셀 함수와 각의 지수함수의 이중급수로 적는다. (1)은 그 전개의 하나이며, 출처는 전개를 문헌을 가리키며 쓴다."
+  - ref: moiola-spence-acoustic-transmission
+    loc: "6.2절 pp.19–20"
+    checked: original
+    note: "평면의 단위원판에 투과 조건을 준 문제를 각의 푸리에 급수로 풀어 계수를 베셀 함수와 한켈 함수로 적는다. 나누어 푸는 방법은 (2)와 같고, 경계 조건은 이 항목과 다르다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

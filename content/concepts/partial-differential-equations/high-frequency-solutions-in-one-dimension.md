@@ -14,6 +14,14 @@ sources:
     loc: "General First Order Partial Differential Equations 절의 예, characteristics.tex:1346–1397"
     checked: original
     note: "두 변수에서 굴절률이 변하는 헬름홀츠 방정식을 적고 k 가 크다는 말의 뜻을 파장과 렌즈의 크기로 설명한다. 이 항목의 방정식은 그 한 변수의 꼴이고 출처의 n² 이 q 이다. 진술의 상수와 증명은 이 사이트에서 썼다."
+  - ref: rosu-elementary-quantum-mechanics
+    loc: "4장 식 (26)–(28) pp.79–80, 문제 4.2 pp.87–88"
+    checked: original
+    note: "일차원 슈뢰딩거 방정식의 WKB 해이다. 식 (27)이 (2)의 어림한 함수와 같은 꼴이다. 반례 '전환점까지 식을 그대로 쓰기'는 전환점에서 식이 성립하지 않는다는 pp.79–80 의 설명과 같은 발상이고, 문제 4.2 의 방정식 y″ + xy = 0 은 (5)의 방정식에서 k = 1 로 두고 x 의 부호를 바꾼 것이다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[40.1] 식 (40.1)–(40.3) p.193"
+    checked: original
+    note: "같은 꼴을 되비치는 파동을 무시하는 어림으로 얻고, 진폭의 제곱이 연속 방정식을 만족한다고 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

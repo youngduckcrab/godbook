@@ -10,9 +10,9 @@ summary: 공의 표면에서 값이나 바깥쪽 미분이 주어졌을 때 밖�
 requires: [spherical-hankel-functions, radiation-condition, far-field-pattern, helmholtz-representation-formula, fundamental-solution-of-the-helmholtz-equation, uniqueness-for-exterior-helmholtz-problems, rellich-lemma-for-the-helmholtz-equation, analyticity-of-helmholtz-solutions, separation-for-the-helmholtz-equation, helmholtz-equation-in-a-ball, orthogonality-of-spherical-harmonics, explicit-spherical-harmonics, completeness-of-spherical-harmonics, addition-theorem-for-spherical-harmonics, spherical-mean-in-rn, plane-wave-expansion, weierstrass-m-test, cauchy-schwarz-inequality]
 sources:
   - ref: graessle-sauter-dtn-sphere
-    loc: "3.1절 식 (3.1)–(3.3) pp.4–5; 4.1절 식 (4.3)–(4.12) pp.9–10"
+    loc: "3.1절 식 (3.1)–(3.3) pp.4–5, Proposition 3.2 p.5; 4.1절 식 (4.3)–(4.12) pp.9–10"
     checked: original
-    note: "공의 바깥에서 경계값이 주어진 문제의 해를 구면조화함수로 펼치고, 계수의 상미분방정식을 풀어 식 (4.12)의 비로 적는다. 출처는 모든 차원 n ≥ 2 와 실수부가 음이 아닌 파수 s 를 다루며 −Δu + s²u = 0 으로 적으므로 이 사이트의 k 는 s = −ik 이다. 경계값은 분수 차수 소볼레프 공간의 것이다. 연속인 경계값과 (1)–(8)의 진술과 증명은 이 사이트에서 썼다."
+    note: "공의 바깥에서 경계값이 주어진 문제의 해를 구면조화함수로 펼치고, 계수의 상미분방정식을 풀어 식 (4.12)의 비로 적는다. 출처는 모든 차원 n ≥ 2 와 실수부가 음이 아닌 파수 s 를 다루며 −Δu + s²u = 0 으로 적으므로 이 사이트의 k 는 s = −ik 이다. (1)의 급수는 식 (4.12)에 n = 3, s = −ik 를 넣은 것이고, 해가 하나뿐이라는 것은 Proposition 3.2 이다. 출처의 경계값은 분수 차수 소볼레프 공간의 것이다. 연속인 경계값에서 고르게 수렴한다는 (1)의 꼴과 (2)–(8)은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

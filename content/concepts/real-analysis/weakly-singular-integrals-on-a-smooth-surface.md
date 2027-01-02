@@ -11,7 +11,7 @@ requires: [surface-integral-on-a-smooth-boundary, bounded-domain-with-smooth-bou
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Layer Potentials 절의 Integral Operators 소절, 핵의 정의 potential.tex:1279–1302, 적분의 크기 potential.tex:1498–1509, 연속성 potential.tex:1611–1615, 콤팩트성 potential.tex:1543; 법벡터의 어림 potential.tex:1900–1904, 2985–2999"
+    loc: "Layer Potentials 절의 Integral Operators 소절, 핵의 정의 potential.tex:1279–1302, 적분의 크기 potential.tex:1498–1509, 연속성 potential.tex:1611–1615, 콤팩트성 potential.tex:1543–1547; 법벡터의 어림 potential.tex:1900–1904, 2985–2999"
     checked: original
     note: "출처는 경계가 C² 인 영역의 경계 위에서 거리의 −α 제곱만큼 커지는 핵을 다루고, 이 항목의 약한 특이 핵은 출처의 n = 3, α = 1 인 연속 핵에 해당한다. 출처는 르베그 적분을 쓰고 제곱적분가능한 함수의 공간에서 콤팩트성을 보인다. 이 항목은 연속함수의 경계 위의 적분만 쓰므로 적분을 잘라 낸 것의 극한으로 정했고, 콤팩트성은 연속함수의 공간에서 보인다. 넓이의 어림을 발산 정리로 얻는 증명과 (4)의 진술은 이 사이트에서 썼다."
 status: reviewed

@@ -12,11 +12,15 @@ sources:
   - ref: betcke-et-al-combined-potential-operators
     loc: "1절 pp.1–2, 식 (1.1)–(1.8)(간접 방정식과 직접 방정식); 2.7절 p.15(결합 상수의 선택)"
     checked: original
-    note: "출처의 작용소와 오른쪽은 이 항목의 것의 2 배이다. 출처는 결합 상수를 작은 k 를 빼고 k 에 비례하게 잡으라는 문헌의 권고를 정리하고, 삼차원에서 η = max(1/(2R₀), k) 를 그 예로 든다(출처의 R₀ 은 장애물의 크기이다). 이 항목은 경계요소의 수렴 속도를 다루지 않는다."
+    note: "출처의 작용소와 오른쪽은 이 항목의 것의 2 배이다. (1)의 (ii)의 셋째 방정식은 식 (1.8)을 2 로 나눈 것이다. 출처는 결합 상수를 작은 k 를 빼고 k 에 비례하게 잡으라는 문헌의 권고를 정리하고, 삼차원에서 η = max(1/(2R₀), k) 를 그 예로 든다(출처의 R₀ 은 경계의 점의 원점에서의 거리의 상한이다). 이 항목은 경계요소의 수렴 속도를 다루지 않는다."
   - ref: dalla-riva-luzzini-musolino-obstacle-scattering
     loc: "2절 정리 2.3 pp.7–8"
     checked: original
     note: "간접 방정식이 풀린다는 정리이다. 기본해의 부호가 이 항목과 반대이다."
+  - ref: diwan-moiola-spence-coercive-formulations
+    loc: "2절 p.2"
+    checked: original
+    note: "경계적분방정식은 미지수의 차원을 하나 줄이지만 계수가 자리마다 다르면 그대로 쓸 수 없다고 적는다. '쓸 수 있는 때'와 '안 되는 때'의 설명을 견주었다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
