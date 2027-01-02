@@ -1,0 +1,10 @@
+type: paper
+authors: [Tulsi Srinivasan]
+title: "The Lusternik-Schnirelmann Category of Metric Spaces"
+edition: "arXiv:1402.1875v2 (2014-04-18)"
+year: 2014
+url: https://arxiv.org/abs/1402.1875
+arxiv: "1402.1875"
+access: open
+license: "arXiv 비독점 배포 허가(열린 라이선스가 아니다)"
+note: "쪽수는 PDF 쪽이다. 컵 길이가 범주의 아래 한계라는 정리 3.5 와 그 증명의 상대 컵곱 논법(5–6쪽)에 쓴다. 그 논문은 아무 부분집합으로 덮고 체흐 코호몰로지를 쓴다. 문장을 옮기지 않는다. PDF 의 sha256 은 b8af2354d66cdcb14ddbc668b1731101b1571487dab16cc22131423eae38bde6."
