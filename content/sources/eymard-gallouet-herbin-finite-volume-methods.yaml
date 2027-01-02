@@ -1,0 +1,9 @@
+type: book
+authors: [Robert Eymard, Thierry Gallouët, Raphaèle Herbin]
+title: Finite Volume Methods
+edition: "Handbook of Numerical Analysis, Vol. VII (2000), 713–1020 쪽에 실린 글의 2019년 1월 고친 판. 저자의 GitHub 저장소 raphaeleh/raphaeleh.github.io 의 커밋 7539fd36311f8afdc3926244bc4b8d2da0cc5106, PUBLI/bookevol.pdf"
+year: 2019
+url: https://github.com/raphaeleh/raphaeleh.github.io/blob/7539fd36311f8afdc3926244bc4b8d2da0cc5106/PUBLI/bookevol.pdf
+access: open
+license: 허락 문구가 적혀 있지 않다. 저자가 자기 저장소에 공개한 판을 연결하기만 한다
+note: "5장(1차원 쌍곡형 방정식)과 6장의 유일성 부분을 쓴다. 해의 부류는 르베그 적분의 L∞ 이고, 수렴 증명은 약한 별 콤팩트성이나 헬리의 정리로 부분수열을 고른다. PDF(254쪽, sha256 ca82f25367c9ec82f89a3aa6878525c2142f2fb287fc53ad93a75ae4cd177b7f)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이다(인쇄 쪽 = PDF 쪽 − 1). 본문 안의 상호 참조가 적는 쪽수는 이 판의 쪽수와 맞지 않는 곳이 있다."

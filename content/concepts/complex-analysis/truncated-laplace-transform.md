@@ -1,7 +1,7 @@
 ---
 title: 잘린 라플라스 변환
 title_en: Truncated Laplace Transform
-aliases: [유한 구간 위의 라플라스 변환, 라플라스 변환, truncated Laplace transform, finite Laplace transform]
+aliases: [유한 구간 위의 라플라스 변환, truncated Laplace transform, finite Laplace transform]
 kind: definition
 field: complex-analysis
 msc: ["30", "44"]

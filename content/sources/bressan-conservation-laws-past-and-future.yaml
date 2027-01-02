@@ -1,0 +1,10 @@
+type: paper
+authors: [Alberto Bressan]
+title: "One Dimensional Hyperbolic Conservation Laws: Past and Future"
+edition: arXiv:2310.16707
+year: 2023
+url: https://arxiv.org/abs/2310.16707
+arxiv: "2310.16707"
+access: open
+license: CC0 1.0
+note: "1차원 보존법칙의 이론을 훑는 글이다. 약해와 충격파의 허용 조건, 근사 방법의 정의와 까닭을 적고, 정리 대부분은 다른 책을 가리키며 증명하지 않는다. 적분은 르베그 적분이다. PDF(38쪽, sha256 caf94aec698b3cf44bf63bc208165fdf2e0b9641b2dba5a4d2fe7cb04c043994)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."
