@@ -1,0 +1,10 @@
+type: paper
+authors: [Changxing Miao, Jiqiang Zheng]
+title: Dynamics of nonlinear wave equations
+edition: arXiv:1711.01172 (2017년 11월 2일)
+year: 2017
+url: https://arxiv.org/abs/1711.01172
+arxiv: "1711.01172"
+access: open
+license: arXiv 비독점 배포 허락 (Creative Commons 가 아니다)
+note: "PDF 78쪽, 인쇄 쪽 = PDF 쪽. 공간 차원을 d 로, 전파 연산자를 sin(t|∇|)/|∇| 로 쓴다. 하위헌스 원리는 Lemma 1.8(p.6), 음의 에너지에서의 폭발은 Proposition 4.4(p.34)이고 뒤의 것에는 그 자리에 증명이 없다. 초함수와 스트리카츠 부등식을 쓰므로 이 사이트는 결과의 꼴만 견주고 증명은 따로 쓴다. sha256 (PDF): 78d9dfc89c63865e28f23cdb272bb6405256555eda0d3c65d80c8e5282dac67d."

@@ -7,7 +7,7 @@ order: 112
 track: 해석
 requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, differential-geometry-of-surfaces, differential-fields-and-elementary-integration, ordinary-differential-equations, fourier-transform-and-zeta, geometry-of-numbers-intro, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, special-relativity-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations, heat-equation]
 status: in-progress
-planned_units: [3차원과 2차원의 초깃값 문제, 일반 차원과 비동차 방정식, 푸리에 방법과 분산, 영역과 경계, 약한 해와 반선형 방정식, 방법 고르기]
+planned_units: [일반 차원과 비동차 방정식, 영역과 경계, 약한 해와 반선형 방정식, 방법 고르기]
 ---
 
 손뼉을 한 번 치면 방 건너편에서는 잠시 뒤에 짧은 소리가 한 번 들립니다. 소리가 닿기 전에는 아무것도 들리지 않고, 지나간 뒤에는 벽에서 되돌아온 것 말고는 남는 소리가 없습니다. 그런데 연못에 돌을 던지면 첫 물결이 지나간 자리도 한동안 일렁입니다. 퍼지는 속력이 유한하다는 것은 어디서 나오고, 공간의 차원은 여기에 어떤 구실을 할까요?
