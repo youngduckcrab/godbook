@@ -155,6 +155,8 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 대수적 위상수학 | [`algebraic-topology.md`](conventions/algebraic-topology.md) |
 | 라플라스 방정식과 푸아송 방정식 | [`laplace-and-poisson-equations.md`](conventions/laplace-and-poisson-equations.md) |
 | 열방정식 | [`heat-equation.md`](conventions/heat-equation.md) |
+| 파동방정식 | [`wave-equation.md`](conventions/wave-equation.md) |
+| 1계 방정식과 보존법칙 | [`conservation-laws-and-hamilton-jacobi.md`](conventions/conservation-laws-and-hamilton-jacobi.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 
