@@ -11,13 +11,13 @@ requires: [wave-equation-in-odd-dimensions, wave-equation-in-even-dimensions, me
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Nonhomogeneous Wave Equations 절, 정리 Duhamel's Principle 은 wave_equ_Rn.tex:1168–1188, 증명은 1198–1224"
+    loc: "Wave Equation in Rⁿ 장, Nonhomogeneous Wave Equations 절, 초깃값과 외력을 나누는 것은 wave_equ_Rn.tex:1140–1165, 정리 Duhamel's Principle 은 1168–1188, 증명은 1198–1224"
     checked: original
-    note: "(1)의 틀과 계산은 출처의 것이다. 출처는 외력이 x 와 t 모두에 대하여 C^{[n/2]+1} 이라고 가정하고 해가 C² 이므로 적분과 미분을 바꿀 수 있다고 적는다. 이 사이트는 x 에 대한 도함수만 가정하고, 해가 출발 시각까지 세 변수에 대하여 연속인 편도함수를 갖는다는 것을 증명한다. (3)과 (4)는 이 사이트에서 썼다."
+    note: "(1)의 틀과 계산은 출처의 것이다. 출처는 외력이 x 와 t 모두에 대하여 C^{[n/2]+1} 이라고 가정하고 해가 C² 이므로 적분과 미분을 바꿀 수 있다고 적는다. 이 사이트는 x 에 대한 도함수만 가정하고, 해가 출발 시각까지 세 변수에 대하여 연속인 편도함수를 갖는다는 것을 증명한다. (2)에서 해를 외력이 없는 해와 초깃값이 0 인 해의 합으로 적는 것도 출처의 순서이다. (3)과 (4)의 증명은 이 사이트에서 썼다."
   - ref: jakobsen-introduction-to-pdes
-    loc: "10.3절 Inhomogenous equations - Duhamel's principle, 식 (329)–(335), pp.141–142"
+    loc: "10.3절 Inhomogenous equations - Duhamel's principle, 식 (329)–(335) (pp.141–142); 10.3.1절, 식 (336)–(343) (pp.142–143)"
     checked: original
-    note: "계수가 x 에 따르고 경계 조건이 있는 방정식까지 한꺼번에 형식적으로 계산한다. (3)은 그 계산이 통하는 조건을 적은 것이다."
+    note: "계수가 x 에 따르고 경계 조건이 있는 방정식까지 한꺼번에 형식적으로 계산한다. (3)은 그 계산이 통하는 조건을 적은 것이다. 10.3.1절은 n = 1 의 파동방정식에 써서 외력의 몫을 특성 삼각형 위의 적분으로 적는다. (4)의 (ii)에서 h 를 보는 영역과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

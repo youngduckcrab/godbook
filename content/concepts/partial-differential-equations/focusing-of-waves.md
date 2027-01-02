@@ -11,7 +11,7 @@ requires: [radial-waves, kirchhoff-formula-for-the-wave-equation, wave-equation-
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Higher Odd Dimensional Spaces 절, 자료의 조건은 wave_equ_Rn.tex:765–770, n = 3 의 식은 861–872"
+    loc: "Wave Equation in Rⁿ 장, Higher Odd Dimensional Spaces 절, 자료의 조건은 wave_equ_Rn.tex:765–770, n = 3 의 식은 862–871"
     checked: original
     note: "출처의 n = 3 의 공식은 처음 모양에 세 번 연속미분가능을 요구한다. 이 항목은 그 공식을 반지름만의 함수에 써서, 처음 모양의 크기로 해를 누를 수 없다는 것과 한 번 더 미분가능하다는 조건이 어디에서 쓰이는지를 본다. 진술과 증명은 이 사이트에서 썼다."
 status: reviewed

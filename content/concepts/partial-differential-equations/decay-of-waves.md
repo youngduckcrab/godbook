@@ -11,9 +11,17 @@ requires: [kirchhoff-formula-for-the-wave-equation, wave-equation-in-the-plane, 
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Higher Odd Dimensional Spaces 절의 n = 3 의 식 wave_equ_Rn.tex:861–872, Even Dimensional Space 절의 n = 2 의 식 1056–1066"
+    loc: "Wave Equation in Rⁿ 장, Higher Odd Dimensional Spaces 절의 n = 3 의 식 wave_equ_Rn.tex:862–871, Even Dimensional Space 절의 n = 2 의 식 1058–1067"
     checked: original
-    note: "어림에 쓰는 두 공식이 출처의 것이다. 크기의 어림 (1)–(3)과 그 차수를 더 좋게 할 수 없다는 (4), 그 증명은 이 사이트에서 썼다."
+    note: "어림에 쓰는 두 공식이 출처의 것이다. 크기의 어림 (1)–(3)과 그 차수를 더 좋게 할 수 없다는 (4)의 증명은 이 사이트에서 썼다."
+  - ref: miao-zheng-nonlinear-wave-dynamics
+    loc: "1.1절, Lemma 1.4, Lemma 1.5 (p.4)"
+    checked: original
+    note: "Lemma 1.4 는 d 차원에서 처음 속도의 몫을 절댓값의 q 제곱의 적분으로 잰 크기가 |t|^{−(d−1)(1/2−1/q)} 의 빠르기로 작아진다고 적고, q = ∞ 는 d 가 홀수일 때만 진술한다. Lemma 1.5 는 주파수를 한 범위로 잘랐을 때 가장 큰 값이 |t|^{−(d−1)/2} 의 빠르기로 작아진다는 것이다. 이 빠르기는 d = 3 과 d = 2 에서 (1)과 (2)의 빠르기와 같고, 어림에 쓰는 자료의 크기는 다르다."
+  - ref: langtangen-linge-finite-difference-computing
+    loc: "2.7.8절 Generalization: damping (p.167)"
+    checked: original
+    note: "2차원과 3차원에서는 에너지가 퍼지므로 보존 법칙 때문에 진폭이 작아져야 하고 1차원에서는 그렇지 않다고 말로 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,7 +11,7 @@ requires: [duhamel-principle-for-the-wave-equation, kirchhoff-formula-for-the-wa
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Nonhomogeneous Wave Equations 절, wave_equ_Rn.tex:1168–1224 (뒤아멜 원리), n = 3 의 식은 861–872"
+    loc: "Wave Equation in Rⁿ 장, Nonhomogeneous Wave Equations 절, wave_equ_Rn.tex:1168–1224 (뒤아멜 원리), n = 3 의 식은 862–871"
     checked: original
     note: "진술의 틀은 출처의 뒤아멜 원리에 n = 3 의 공식을 넣은 것이다. 거리만큼 늦은 시각의 꼴 (1), 크기 (2), 평면의 식 (3), 정지한 원천 (4)와 그 증명은 이 사이트에서 썼다."
 status: reviewed

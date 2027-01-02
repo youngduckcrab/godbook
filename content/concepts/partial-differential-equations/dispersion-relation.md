@@ -10,9 +10,9 @@ summary: 계수가 상수인 파동방정식에 지수함수를 넣어 주파수
 requires: [wave-equation-in-several-dimensions, standard-inner-product, norm-in-inner-product-space, complex-number, complex-exponential-function, derivative-of-complex-valued-function, trigonometric-addition-formulas, derivative-and-monotonicity]
 sources:
   - ref: jakobsen-introduction-to-pdes
-    loc: "7.6절, 식 (153)–(158) (p.100), 전신 방정식과 클라인–고르돈 방정식 (pp.100–101); 11.4절 (p.212, p.214), 식 (769), (770)"
+    loc: "7.6절, 식 (144), (147) (p.95), 식 (153)–(158) (p.100), 전신 방정식과 클라인–고르돈 방정식 (pp.100–101); 11.4절 (p.212, p.214), 식 (769), (770); 11.6절, 식 (792) (p.219)"
     checked: original
-    note: "출처는 n = 1 에서 파수 k 로 적으며 그 k 는 여기의 2πξ 이다. 출처는 ω 의 이계도함수가 0 이 아닌 것을 분산적이라 하고, 이 항목은 위상속도가 상수가 아닌 것을 분산적이라 한다. p.101 은 클라인–고르돈 방정식에서 이계도함수가 0 이라고 적고 분산적이라 하는데, p.100 의 식 (155)에 비추어 0 이 아니라고 적어야 맞는다. 여러 차원의 정의와 (1)–(5)의 증명은 이 사이트에서 썼다."
+    note: "출처는 n = 1 에서 파수 k 로 적으며 그 k 는 여기의 2πξ 이다. 출처는 ω 의 이계도함수가 0 이 아닌 것을 분산적이라 하고, 이 항목은 위상속도가 상수가 아닌 것을 분산적이라 한다. p.101 은 클라인–고르돈 방정식에서 이계도함수를 0 으로 적고 분산적이라 하지만, p.219 의 식 (792)는 같은 이계도함수가 양수라고 적는다. (5)는 뒤의 것과 같다. 전신 방정식에서 근의 실수부를 보는 p.101 의 계산은 μ = 0 인 (3)에 해당한다. 여러 차원의 정의와 (1)–(5)의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

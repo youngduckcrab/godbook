@@ -13,7 +13,11 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Wave Equation in Rⁿ 장, Uniqueness of the Solution 절, wave_equ_Rn.tex:85–245"
     checked: original
-    note: "출처는 외력이 없는 해에서 줄어드는 공 위의 에너지 E(t) 를 미분해 E′(t) ≤ 0 을 얻는다. 증명의 길은 같고, 공 위의 적분을 미분하는 계산은 출처의 메모(223–245행)에 해당한다. 출처는 t = s/√c 로 바꾸어 c = 1 로 만든다고 적지만, 그렇게 되는 치환은 t = s/c 이다. 이 항목은 c 를 없애지 않고 계산하며, 외력과 낮은 차수의 항이 있는 (3), (4)의 어림을 더했다."
+    note: "출처는 외력이 없는 해에서 줄어드는 공 위의 에너지 E(t) 를 미분해 E′(t) ≤ 0 을 얻는다. 증명의 길은 같고, 공 위의 적분을 미분하는 계산은 출처의 메모(223–245행)에 해당한다. 출처는 t = s/√c 로 바꾸어 c = 1 로 만든다고 적지만, c = 1 이 되게 하는 치환은 t = s/c 이다. 이 항목은 c 를 없애지 않고 계산하며, 외력과 낮은 차수의 항이 있는 (3), (4)의 어림을 더했다."
+  - ref: minucci-hyperbolic-equations-and-general-relativity
+    loc: "3.3.3절, 식 (3.76)–(3.93) (pp.74–77)"
+    checked: original
+    note: "전파 속도가 1 인 파동방정식에서, 위쪽을 자른 원뿔의 경계에 대한 적분으로 윗면의 에너지가 밑면의 에너지 이하라는 것 (3.80)을 얻고, 그것으로 u² 의 적분을 어림한다 (3.89). 앞의 것은 (2)에서 따라 나오는 부등식이고, 뒤의 것은 에너지에 u² 을 더해 어림하는 (4)와 견줄 수 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

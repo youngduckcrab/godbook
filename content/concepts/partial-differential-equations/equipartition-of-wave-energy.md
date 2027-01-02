@@ -11,9 +11,13 @@ requires: [wave-equation-in-several-dimensions, fourier-transform-on-rn, integra
 proof: full
 sources:
   - ref: zuazua-exact-controllability-wave-equation
-    loc: "식 (2.28) (p.16)"
+    loc: "2.3절, 식 (2.28) (p.16)"
     checked: original
-    note: "출처의 식은 유계인 영역에서 한 시간 구간에 걸쳐 적분한 두 에너지의 차를 구간의 두 끝의 값으로 적은 것이다. (4)의 시간 평균과 통하는 내용이고, 전체 공간에서 시각이 커질 때의 극한인 (2)와는 다른 진술이다. (1)–(4)의 증명은 이 사이트에서 썼다."
+    note: "출처는 이 식을 에너지의 등분배라 부른다. 그 식은 유계인 영역에서 한 시간 구간에 걸쳐 적분한 두 에너지의 차를 구간의 두 끝의 값으로 적은 것이다. (4)의 시간 평균과 통하는 내용이고, 전체 공간에서 시각이 커질 때의 극한인 (2)와는 다른 진술이다. (1)–(4)의 증명은 이 사이트에서 썼다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "10.2.1절 (pp.136–137)"
+    checked: original
+    note: "양 끝을 묶은 줄에서 운동 에너지와 퍼텐셜 에너지를 정상파마다 더하고, 정상파 하나의 에너지가 시각에 따르지 않는다는 것을 적는다. (4)의 해는 이런 정상파 하나이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

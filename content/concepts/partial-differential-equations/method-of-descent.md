@@ -10,9 +10,9 @@ summary: 공간의 차원이 높은 파동방정식의 공식에 몇 개의 변�
 requires: [kirchhoff-formula-for-the-wave-equation, wave-equation-in-several-dimensions, finite-propagation-speed-of-waves, spherical-mean-in-rn, dalembert-formula, rn-identifications-and-concatenation, rules-for-k-times-continuously-differentiable-maps, change-of-variables, fundamental-theorem-of-calculus-second-form, volume-of-the-n-ball, open-ball, interval, exponential-function]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Even Dimensional Space 절, wave_equ_Rn.tex:962–1055"
+    loc: "Wave Equation in Rⁿ 장, Even Dimensional Space 절, wave_equ_Rn.tex:962–1050"
     checked: original
-    note: "출처는 홀수 차원의 공식에서 짝수 차원의 공식을 얻는 데 이 방법을 쓴다. 절차는 그 증명의 순서이고, (1)의 외력이 있는 꼴, (2)의 달랑베르 공식, (3)의 클라인–고르돈 방정식은 이 사이트에서 썼다."
+    note: "출처는 홀수 차원의 공식에서 짝수 차원의 공식을 얻는 데 이 방법을 쓴다. 절차는 그 증명의 순서이고, 구면 위의 적분을 낮은 차원의 공 위의 적분으로 고치는 계산(1008–1039행)이 (4)에 해당한다. (1)의 외력이 있는 꼴, (2)의 달랑베르 공식, (3)의 클라인–고르돈 방정식은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

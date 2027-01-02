@@ -10,9 +10,9 @@ summary: 공간 전체의 3차원 파동방정식을 푸는 절차를 적는다.
 requires: [kirchhoff-formula-for-the-wave-equation, spherical-means-of-a-wave, radial-waves, wave-equation-in-several-dimensions, spherical-mean-in-rn, divergence-theorem-on-balls-in-rn, dalembert-formula, harmonic-function-in-rn, change-of-variables, standard-inner-product, norm-in-inner-product-space]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Higher Odd Dimensional Spaces 절, n = 3 의 직접 증명, wave_equ_Rn.tex:873–960"
+    loc: "Wave Equation in Rⁿ 장, Higher Odd Dimensional Spaces 절, n = 3 의 직접 증명, wave_equ_Rn.tex:873–960; 평균에서 해를 얻는 방법에 대한 메모는 668–679"
     checked: original
-    note: "절차의 1–4단계는 출처의 계산 순서이다. 출처는 일반 공식의 증명으로 적었고, 평균의 표 (1), 쓸 수 없는 때, 푼 예는 이 사이트에서 썼다."
+    note: "절차의 1–4단계는 출처의 계산 순서이다. 출처는 이 계산을 일반 공식의 증명으로 적는다. 668–679행은 평균의 방정식을 먼저 풀고 r 를 0 으로 보내면 해를 얻는다고 적는데, 1단계와 4단계의 생각이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

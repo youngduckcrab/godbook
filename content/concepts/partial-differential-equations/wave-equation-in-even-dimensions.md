@@ -11,9 +11,9 @@ requires: [wave-equation-in-odd-dimensions, method-of-descent, wave-equation-in-
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Even Dimensional Space 절, 정리는 wave_equ_Rn.tex:971–988, 증명은 990–1050, n = 2 의 식은 1056–1066"
+    loc: "Wave Equation in Rⁿ 장, Even Dimensional Space 절, 정리는 wave_equ_Rn.tex:971–988, 증명은 990–1050, n = 2 의 식은 1058–1067; Huygens Principle 절의 짝수 차원 부분은 1084–1098"
     checked: original
-    note: "공식, 자료의 조건 f ∈ C^{(n+4)/2}, g ∈ C^{(n+2)/2}, 한 차원 위에서 내려오는 방법은 출처의 것이다. 출처는 반구를 그래프로 보고 면적분을 공 위의 적분으로 고친다. 이 사이트는 그 일을 구면 위의 평균의 하강법에 맡긴다. (4)의 식과 극한은 이 사이트에서 썼다."
+    note: "공식, 자료의 조건 f ∈ C^{(n+4)/2}, g ∈ C^{(n+2)/2}, 한 차원 위에서 내려오는 방법은 출처의 것이다. 출처는 반구를 그래프로 보고 면적분을 공 위의 적분으로 고친다. 이 사이트는 그 일을 구면 위의 평균의 하강법에 맡긴다. Huygens Principle 절은 짝수 차원에서 파동이 지나간 뒤에도 공의 안쪽 자료가 값에 들어온다는 것을 말로 설명한다. 그것을 적은 (4)의 식과 극한은 이 사이트에서 썼다."
   - ref: miao-zheng-nonlinear-wave-dynamics
     loc: "1.3절, Lemma 1.8 의 (i)의 식 (1.17), p.6"
     checked: original

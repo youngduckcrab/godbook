@@ -11,9 +11,13 @@ requires: [wave-equation-in-several-dimensions, spherical-means-of-a-wave, finit
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Higher Odd Dimensional Spaces 절, 홀수 차원의 정리와 n = 3 의 식은 wave_equ_Rn.tex:765–872, n = 3 의 직접 증명은 873–960"
+    loc: "Wave Equation in Rⁿ 장, Higher Odd Dimensional Spaces 절, 홀수 차원의 정리는 wave_equ_Rn.tex:765–782, n = 3 의 식은 862–871, n = 3 의 직접 증명은 873–960"
     checked: original
     note: "공식은 출처의 n = 3 의 식이다. 출처의 직접 증명은 rM 에 달랑베르 공식을 쓰고 r 를 0 으로 보낸다. 이 사이트는 그 계산을 (4)에 쓰고, 공식이 정말 해라는 것은 t𝗆(φ(x + ctω)) 가 해라는 것을 직접 미분해 보인다. 크기의 어림 (3)과 끝 시각이 있는 해의 (4)는 이 사이트에서 썼다."
+  - ref: miao-zheng-nonlinear-wave-dynamics
+    loc: "1.3절, Lemma 1.8 의 (i)의 식 (1.16) (p.6)"
+    checked: original
+    note: "3차원에서 처음 속도의 몫을 구면 위의 적분에 1/(4πt) 를 곱한 꼴로 적는다. 전파 속도가 1 일 때 (1)의 g 의 몫과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

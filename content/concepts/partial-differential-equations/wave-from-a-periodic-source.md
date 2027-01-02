@@ -13,7 +13,11 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Wave Equation in Rⁿ 장, Nonhomogeneous Wave Equations 절, wave_equ_Rn.tex:1168–1224"
     checked: original
-    note: "진술의 틀은 출처의 뒤아멜 원리를 n = 3 에서 시각에 대하여 주기적인 외력에 쓴 것이다. 네 진술과 증명은 이 사이트에서 썼다."
+    note: "진술의 틀은 출처의 뒤아멜 원리를 n = 3 에서 시각에 대하여 주기적인 외력에 쓴 것이다. (1)–(4)의 증명은 이 사이트에서 썼다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "11.1.1절, 식 (587)–(596) (pp.185–187)"
+    checked: original
+    note: "n = 1 에서 시각에 대하여 주기적인 원천의 파동을 변수분리해 진폭의 상미분방정식을 얻고, 원천 바깥에서는 원천에서 멀어지는 파동만 있다는 조건으로 해를 하나 고른다. 진폭의 방정식은 (2)의 1차원 꼴이고, 나가는 파동은 (3)의 (i)과 견줄 수 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

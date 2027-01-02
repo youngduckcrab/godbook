@@ -15,9 +15,21 @@ sources:
     checked: original
     note: "출처는 압축성 유체의 식에서 작은 양끼리의 곱을 버려 식 (2.145), (2.146)을 얻고, 둘에서 속도를 없애 압력의 파동방정식 (2.147)을 얻는다. 그 두 식이 γp₀ = ϱ₀c² 로 쓴 이 항목의 음향계이고, 속도를 없애는 계산이 (1)의 (i)이다. 작은 항을 버리는 것은 증명이 아니라 모형을 정하는 일이므로 이 항목은 음향계를 정의로 두고 시작한다."
   - ref: langtangen-linge-finite-difference-computing
-    loc: "2.14.3절 Waves on a membrane, 식 (2.129) (p.221); 2.14.9절 Electromagnetic waves, 식 (2.168), (2.169) (p.231)"
+    loc: "2.14.3절 Waves on a membrane, 식 (2.129) (p.221); 2.14.4절, 식 (2.130)–(2.137) (pp.221–223); 2.14.9절 Electromagnetic waves, 식 (2.168), (2.169) (p.231)"
     checked: original
-    note: "막의 방정식을 출처는 응력과 운동 법칙에서 얻고, 이 항목의 (3)은 작용의 첫 변분으로 얻는다. 전자기장에서 출처는 회전을 한 번 더 취해 두 파동방정식을 얻는다. 이 항목의 (4)는 같은 결과를 이미 증명한 맥스웰 방정식 항목에서 가져온다."
+    note: "막의 방정식을 출처는 응력과 운동 법칙에서 얻고, 이 항목의 (3)은 작용의 첫 변분으로 얻는다. 2.14.4절은 지진파의 음향 모형으로, 압력의 기울기와 속도의 발산을 잇는 두 식에서 압력의 방정식을 얻는 계산이 (1)의 (i)과 같다. 전자기장에서 출처는 회전을 한 번 더 취해 두 파동방정식을 얻는다. 이 항목의 (4)는 같은 결과를 이미 증명한 맥스웰 방정식 항목에서 가져온다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "3.5절, 식 (40)과 그 아래 (p.19); 6.1절, 식 (63) (p.51)"
+    checked: original
+    note: "p.19 는 줄에서 속도 √(T/ρ) 의 방정식을 얻고, 막과 고체의 작은 진동도 2차원과 3차원의 파동방정식으로 이어진다고 적는다. p.51 은 전하와 전류가 없는 맥스웰 방정식에서 회전을 취해 전기장의 파동방정식을 얻는다. (4)의 전기장 부분과 같은 결과이다."
+  - ref: minucci-hyperbolic-equations-and-general-relativity
+    loc: "1.3절 The Concept of Wavelike Propagation (p.11)"
+    checked: original
+    note: "공기의 소리를 회전이 없고 열이 오가지 않는 운동으로 보고, 파동방정식을 만족하는 속도 퍼텐셜의 세 편도함수가 공기의 속도라고 적는다. (2)에서 v = grad φ 로 두는 것과 같다."
+  - ref: dionne-partial-differential-equations
+    loc: "머리말의 Wave equation 절, preface.tex:101–197"
+    checked: original
+    note: "줄의 방정식을 운동 법칙에서 얻고, 북의 막도 비슷하게 속도 √(T/ρ) 의 2차원 방정식을 만족한다고 적는다. (3)의 속도와 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,21 @@ requires: [energy-in-a-backward-cone, wave-equation-in-several-dimensions, domai
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Uniqueness of the Solution 절, 정리는 wave_equ_Rn.tex:91–110, 따름정리는 247–254"
+    loc: "Wave Equation in Rⁿ 장, Uniqueness of the Solution 절, 정리는 wave_equ_Rn.tex:91–108, 따름정리는 247–255"
     checked: original
     note: "출처의 정리는 외력이 없는 방정식에서 밑면의 초깃값이 0 이면 원뿔에서 해가 0 이라는 것이고, 따름정리는 ℝⁿ × ℝ 에서 초깃값이 같은 두 해가 같다는 것이다. (1)과 (2)는 그것을 낮은 차수의 항과 외력이 있는 방정식, 시각 구간의 끝이 있는 해로 넓힌 것이다. (3)–(5)의 증명은 이 사이트에서 썼다."
+  - ref: minucci-hyperbolic-equations-and-general-relativity
+    loc: "3.3.3절, Corollary 3.3.1, Corollary 3.3.2 (p.77)"
+    checked: original
+    note: "밑면에서 초깃값이 0 이면 자른 원뿔 안에서 해가 0 이라는 것과, 한 점의 값이 그 점을 꼭짓점으로 하는 특성 원뿔이 t = 0 에서 자르는 공 안의 초깃값으로 정해진다는 것이다. 외력이 없을 때의 (1)이다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "10.3.1절 (p.143); 11.1.2절 (p.189)"
+    checked: original
+    note: "p.143 은 n = 1 에서 의존 영역과 영향 영역을 정하고 영향 영역을 빛원뿔이라 부른다. p.189 는 열방정식에서 처음 온도가 구간 밖에서 0 이어도 t > 0 이면 해가 어디서나 0 이 아니라고 적으며, (5)의 (ii)의 열방정식 쪽과 견줄 수 있다."
+  - ref: miao-zheng-nonlinear-wave-dynamics
+    loc: "1.3절, Lemma 1.9 (pp.6–7)"
+    checked: original
+    note: "같은 이름의 성질을 비선형 항이 있는 방정식의 두 해에 대하여 적는다. 이 항목의 (1)은 일차식의 낮은 차수 항만 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

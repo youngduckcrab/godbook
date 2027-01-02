@@ -12,7 +12,15 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Wave Equation in Rⁿ 장, Uniqueness of the Solution 절, wave_equ_Rn.tex:85–221"
     checked: original
-    note: "출처는 전체 공간에서 줄어드는 공에 이 방법을 쓴다. 두 해의 차, 에너지의 미분, 발산 정리, 부호라는 순서는 출처의 증명에서 왔다. 고정된 영역과 네 가지 경계조건에 대한 (1)–(3)과 (4)의 예는 이 사이트에서 썼다."
+    note: "출처는 전체 공간에서 줄어드는 공에 이 방법을 쓴다. 두 해의 차, 에너지의 미분, 발산 정리, 부호라는 순서는 출처의 증명에서 왔다. 고정된 영역에서 쓴 (1)–(4)의 증명은 이 사이트에서 썼다."
+  - ref: zuazua-exact-controllability-wave-equation
+    loc: "1.1절, 식 (1.2)와 그 아래 (pp.1–2); 1.2.2절, 식 (1.23), (1.24) (pp.7–8)"
+    checked: original
+    note: "p.2 는 디리클레 조건에서 방정식에 시각 미분을 곱하고 부분적분해 에너지가 보존된다는 것을 얻는다. (2)의 (i)이다. p.8 은 경계 적분으로 적은 에너지의 도함수를 형식적으로 계산하고, 그것이 0 이하가 되도록 식 (1.24)의 경계조건을 고른다. (2)의 (iv)와 같은 꼴의 조건이고, 출처는 그것을 경계의 일부에 두고 나머지에서는 0 으로 둔다."
+  - ref: langtangen-linge-finite-difference-computing
+    loc: "Problem 2.12, 식 (2.69), (2.70) (p.177)"
+    checked: original
+    note: "1차원에서 오른쪽 끝의 조건 u_t + cu_x = 0 은 오른쪽으로 가는 파동을, 왼쪽 끝의 조건 u_t − cu_x = 0 은 왼쪽으로 가는 파동을 그대로 내보낸다고 적는다. (4)의 양 끝의 조건과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

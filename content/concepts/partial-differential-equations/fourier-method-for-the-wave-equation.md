@@ -10,9 +10,9 @@ summary: 공간 변수에 대해 푸리에 변환하면 계수가 상수인 파�
 requires: [wave-equation-in-several-dimensions, fourier-transform-on-rn, complex-valued-integrals-over-open-sets, finite-propagation-speed-of-waves, trigonometric-addition-formulas, fundamental-theorem-of-calculus-second-form, derivative-and-monotonicity, rapidly-decreasing-functions-on-rn, fourier-inversion-on-rn, fourier-representation-of-waves, radial-waves]
 sources:
   - ref: jakobsen-introduction-to-pdes
-    loc: "11.1.3절, 식 (618)–(624) (pp.190–191)"
+    loc: "11.1.3절, 식 (618)–(624) (pp.190–191); 11.4절, 식 (744)–(752) (pp.210–211)"
     checked: original
-    note: "변환하고, 상미분방정식을 풀고, 되돌리는 차례는 출처의 n = 1 의 계산과 같다. 출처의 변환은 지수에 2π 가 없다. 외력과 질량 항, 미분과 적분을 바꿀 조건을 적은 (1)과 (2), 푼 예의 (3)은 이 사이트에서 썼다."
+    note: "변환하고, 상미분방정식을 풀고, 되돌리는 차례는 출처의 n = 1 의 계산과 같다. 출처의 변환은 지수에 2π 가 없다. 11.4절은 질량 항이 있는 방정식을 같은 차례로 형식적으로 푼다. 외력이 있는 (1)의 답, 미분과 적분을 바꿀 조건을 적은 (2), (3)의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

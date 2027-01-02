@@ -13,7 +13,15 @@ sources:
   - ref: jakobsen-introduction-to-pdes
     loc: "7.6절의 전신 방정식 (pp.100–101)"
     checked: original
-    note: "출처는 n = 1 이고 b = 0 인 꼴 u_tt − γ²u_xx + 2λ̂u_t = 0 을 전신 방정식이라 하고, 지수함수를 넣어 근의 실수부가 0 이하라는 것을 보여 감쇠하는 파동방정식이라고도 부른다. 회로에서 나오는 일반 꼴과 (1)–(5)의 증명은 이 사이트에서 썼다."
+    note: "출처는 n = 1 이고 b = 0 인 꼴 u_tt − γ²u_xx + 2λ̂u_t = 0 을 전신 방정식이라 하고, 지수함수를 넣어 근의 실수부가 0 이하라는 것을 보여 감쇠하는 파동방정식이라고도 부른다. p.101 의 근의 식은 (5)의 근의 식과 같다. 회로에서 나오는 일반 꼴과 (1)–(5)의 증명은 이 사이트에서 썼다."
+  - ref: langtangen-linge-finite-difference-computing
+    loc: "2.7.8절, 식 (2.61) (p.167); Problem 2.32 (pp.243–244)"
+    checked: original
+    note: "감쇠 항 bu_t 를 더한 1차원 파동방정식이다. Problem 2.32 는 양 끝을 묶은 구간에서 변수를 분리해 e^{−bt/2} 이 곱해진 사인 급수를 얻게 한다. 이 지수함수가 (1)에서 일계 시간 미분을 없앨 때 나오는 것이다. 출처의 b 는 이 항목의 a + b 에 해당한다."
+  - ref: zuazua-exact-controllability-wave-equation
+    loc: "1.2절, 식 (1.11)–(1.21) (pp.5–6)"
+    checked: original
+    note: "유계인 영역의 디리클레 조건에서 감쇠 항 a(x)y′ 이 있으면 에너지가 줄고, a 가 어떤 양수 이상이면 지수함수로 줄어든다는 것을 보인다. 에너지를 미분하는 계산은 b = 0 인 (4)와 통한다. 이 항목의 공간은 전체 공간이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

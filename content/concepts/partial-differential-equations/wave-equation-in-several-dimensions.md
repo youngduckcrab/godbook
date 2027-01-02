@@ -10,13 +10,21 @@ summary: 공간 변수가 n 개인 파동방정식과 그 해를 정하고, 시�
 requires: [partial-differential-equation, linear-change-of-variables-in-pde, orthogonal-matrix, second-partial-derivatives, partial-derivative, symmetry-of-mixed-partial-derivatives, k-times-continuously-differentiable, vector-fields-and-forms, euclidean-metric-on-rn, open-set-in-metric-space, continuous-map, interval, derivative, derivative-rules, standard-inner-product, norm-in-inner-product-space, rn-identifications-and-concatenation, finite-sum-of-reals, fundamental-theorem-of-calculus-first-form, fundamental-theorem-of-calculus-second-form, continuous-on-compact-is-uniformly-continuous, cosine-and-sine, derivatives-of-cosine-and-sine, general-solution-of-the-wave-equation, energy-of-the-wave-equation]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, The Cauchy Problem 절, wave_equ_Rn.tex:3–83"
+    loc: "Wave Equation in Rⁿ 장, The Cauchy Problem 절, wave_equ_Rn.tex:3–83; Separation of Variables 절의 Cartesian Coordinates, 1228–1297"
     checked: original
-    note: "출처는 ℝⁿ × ℝ 에서 방정식과 초깃값을 적고, 시각을 뒤집는 사상과 연산자가 교환되므로 t ≥ 0 만 보면 된다고 적는다. 이 항목은 정의역을 열린집합으로 두고 오른쪽에 h 를 허락하며, 시각 구간의 끝에서 요구하는 것을 따로 정한다. 번호 붙은 성질의 증명은 이 사이트에서 썼다."
+    note: "출처는 ℝⁿ × ℝ 에서 방정식과 초깃값을 적고, 시각을 뒤집는 사상과 연산자가 교환되므로 t ≥ 0 만 보면 된다고 적는다. 이 항목은 정의역을 열린집합으로 두고 오른쪽에 h 를 허락하며, 시각 구간의 끝에서 요구하는 것을 따로 정한다. 1228–1297행은 직사각형에서 변수를 분리해 사인과 코사인의 곱과 cos(ckt), sin(ckt) 를 곱한 해를 적으며, (4)의 꼴의 해이다. 번호 붙은 성질의 증명은 이 사이트에서 썼다."
   - ref: langtangen-linge-finite-difference-computing
     loc: "2.10.5절 (p.194); 2.14.3절 Waves on a membrane (p.221)"
     checked: original
     note: "p.194 는 2차원에서 g(k_x x + k_y y − kct) 꼴의 함수를 적는다. (3)은 이것을 n 차원의 평면파로 적고, 해가 되는 정확한 조건을 더한 것이다. p.221 은 막의 진동에서 2차원 방정식을 얻는다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "7.5절의 평면파 (p.94); 10.2.1절 (pp.134–137)"
+    checked: original
+    note: "p.94 는 3차원 파동방정식에서 ω² = k₁² + k₂² + k₃² 인 평면파를 적는다. (3)의 조건과 견주었다. 10.2.1절은 양 끝을 묶은 줄의 정상파를 적고, p.137 에서 그것을 왼쪽과 오른쪽으로 가는 파동의 합으로 고쳐 쓴다."
+  - ref: miao-zheng-nonlinear-wave-dynamics
+    loc: "1절, 식 (1.1)과 대칭의 목록, 식 (1.3) (p.2)"
+    checked: original
+    note: "출처는 비선형 항이 있는 방정식의 대칭으로 시간과 공간의 평행이동과 두 변수를 같은 비율로 늘이는 크기 바꾸기를 적는다. 비선형 항이 없을 때의 그 둘이 (1)의 (ii)의 평행이동과 (iii)이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

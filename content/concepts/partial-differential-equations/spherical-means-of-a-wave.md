@@ -11,9 +11,9 @@ requires: [wave-equation-in-several-dimensions, spherical-mean-in-rn, divergence
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Higher Odd Dimensional Spaces 절, 구면 평균의 명제는 wave_equ_Rn.tex:575–625, 따름정리는 628–667; n = 3 에서 r 을 곱하는 것은 873–901"
+    loc: "Wave Equation in Rⁿ 장, Higher Odd Dimensional Spaces 절, 구면 평균의 정의와 성질은 wave_equ_Rn.tex:468–485, 명제는 575–625, 따름정리는 627–666, 그 뒤의 메모는 668–679; n = 3 에서 r 을 곱하는 것은 873–901"
     checked: original
-    note: "출처의 따름정리는 ℝⁿ × ℝ 에서 두 번 연속미분가능한 u 가 외력이 없는 방정식의 해인 것과 구면 평균이 (1)의 식을 만족하는 것이 같다고 말한다. (1)과 (2)는 이것을 공간의 열린집합과 시각 구간의 끝, 외력이 있는 방정식으로 넓힌 것이다. (3)은 출처의 873–901행의 계산이고, (4)의 계산과 2차원의 예는 이 사이트에서 썼다."
+    note: "출처의 따름정리는 ℝⁿ × ℝ 에서 두 번 연속미분가능한 u 가 외력이 없는 방정식의 해인 것과 구면 평균이 (1)의 식을 만족하는 것이 같다고 말한다. (1)과 (2)는 이것을 공간의 열린집합과 시각 구간의 끝, 외력이 있는 방정식으로 넓힌 것이다. (1)의 (i)에서 r 에 대한 짝함수라는 것과 r = 0 의 값은 468–485행에, (iii)의 초깃값은 668–679행에 있다. (3)은 출처의 873–901행의 계산이고, (4)의 계산은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

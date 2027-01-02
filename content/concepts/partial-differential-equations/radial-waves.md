@@ -13,7 +13,11 @@ sources:
   - ref: langtangen-linge-finite-difference-computing
     loc: "2.14.6절 Spherical waves, 식 (2.148)–(2.150), pp.225–226"
     checked: original
-    note: "출처는 전파 속도가 r 에 따라 변할 때까지 넣어, v = ru 가 한 변수의 파동방정식을 만족한다는 것과 r = 0 에서 v = 0 이어야 한다는 것을 적는다. (1)은 그 가운데 속도가 상수인 경우를 필요충분조건으로 적은 것이다. 원점에서의 매끄러움, (2)–(6)의 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 v = ru 로 바꾼 식을 적는다. 전파 속도가 r 에 따르면 v 에 비례하는 항이 하나 더 남고, 속도가 상수이면 v 는 한 변수의 파동방정식을 만족한다. 또 r = 0 에서 v = 0 이 필요하다고 적는다. (1)은 그 가운데 속도가 상수인 경우를 필요충분조건으로 적은 것이다. 원점에서의 매끄러움, (2)–(6)의 증명은 이 사이트에서 썼다."
+  - ref: dionne-partial-differential-equations
+    loc: "Wave Equation in Rⁿ 장, Laplace Operator 절, wave_equ_Rn.tex:378–405"
+    checked: original
+    note: "반지름만의 함수의 라플라시안이 이계도함수에 (n−1)/r 곱하기 일계도함수를 더한 것이라는 명제와 증명이다. (1)과 (6)에서 쓰는 식이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

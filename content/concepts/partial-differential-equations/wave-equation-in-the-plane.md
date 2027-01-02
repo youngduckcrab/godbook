@@ -11,9 +11,9 @@ requires: [kirchhoff-formula-for-the-wave-equation, method-of-descent, wave-equa
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Even Dimensional Space 절, 정리는 wave_equ_Rn.tex:971–990, n = 2 의 식은 1056–1066"
+    loc: "Wave Equation in Rⁿ 장, Even Dimensional Space 절, 정리는 wave_equ_Rn.tex:971–988, n = 2 의 식은 1058–1067"
     checked: original
-    note: "(1)은 출처의 n = 2 의 식이고, 키르히호프 공식에서 내려와 얻는 것도 출처의 방법이다. (2)의 변수 바꾸기, (3)의 크기와 끝 시각이 있는 해, (4)의 부호, 원점의 값의 계산은 이 사이트에서 썼다."
+    note: "(1)은 출처의 n = 2 의 식이고, 키르히호프 공식에서 내려와 얻는 것도 출처의 방법이다. (2)의 변수 바꾸기, (3)의 크기와 끝 시각이 있는 해, (4)의 부호는 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
