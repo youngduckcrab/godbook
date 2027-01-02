@@ -127,6 +127,10 @@ Let $\Omega \subseteq \mathbb{R}^n$ be a nonempty bounded open set with Dirichle
 
 버리는 대신 부드럽게 누르는 방법도 있습니다. 거꾸로 가는 방정식에 아주 작은 이중라플라시안 항을 더하면 배율이 $e^{(\lambda - \varepsilon\lambda^2)(T - t)}$이 되어 아무리 잔 물결도 정해진 배율을 넘지 못합니다. 이렇게 거꾸로 풀 수 있는 가까운 방정식으로 바꾸는 것을 **준가역법**(quasi-reversibility)이라 합니다.
 
+:::figure{name="regularized-backward-heat-problem" alt="위는 시각 0.05의 참인 온도와, 시각 0.5에 잰 온도에서 물결 네 개를 되돌려 얻은 곡선이 눈에 띄게 어긋난 모양. 아래는 물결마다 남을 수 있는 가장 큰 크기를 로그 눈금에 찍은 점들과 오차 δ의 가로선으로, 넷째 점부터 선 아래에 있다."}
+아래 예시의 $f(x) = \sin x + \frac{1}{2}\sin 3x$, $T = 0.5$, $M = 1.5$입니다. 잰 값의 오차는 $k \le 12$인 계수마다 크기 $\delta/\sqrt{12}$, 부호 $(-1)^k$로 정했습니다. 절차는 $Me^{-\lambda_kT}$이 $\delta$ 이상인 물결만 남깁니다. $K$를 그보다 키우면 되찾은 곡선이 크게 흔들리고, 시각 $t$가 $0$에 가까울수록 더 심합니다. 오차 $\delta$를 줄이면 남길 수 있는 물결이 늘어납니다.
+:::
+
 ## 왜 올바른가
 
 $g_k = \langle g^\delta, e_k \rangle$로 씁니다. $(e_k)$가 정규직교 기저이므로 벡터의 크기의 제곱은 계수의 제곱의 합입니다([[orthonormal-basis-of-a-hilbert-space|힐베르트 공간의 정규직교 기저]]의 (1)). 특히

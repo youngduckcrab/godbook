@@ -101,6 +101,10 @@ The following hold. Solutions of the heat equation are those of the case $n = 1$
 
 (2)의 어림은 멀리 있는 점이 얼마나 늦게 알아차리는지를 말합니다. 거리 $\delta$에서 온도는 $t$가 $\delta^2$보다 훨씬 작은 동안 $e^{-\delta^2/(4t)}$ 이하입니다. $0$은 아니지만 재기 어려울 만큼 작습니다.
 
+:::figure{name="error-function-and-step-data" alt="왼쪽은 0, 오른쪽은 1인 처음 온도와 시각 0.1의 S자 온도 곡선. 아래는 x–t 평면에서 원점으로 들어가는 포물선 길과 그 위의 점이고, 이 점의 온도가 위 곡선에 표시되어 있다."}
+(3)의 $u$입니다. 시각 $t$를 바꾸면 $S$자 곡선이 옆으로 늘거나 줄지만 $x = 0$에서의 값은 늘 $\frac{1}{2}$입니다. 아래의 길 $x = 2z\sqrt{t}$를 따라 $t$를 줄이면 점은 원점으로 가는데 온도는 $\frac{1}{2}\operatorname{erfc}(-z)$ 그대로입니다. $z$를 바꾸면 그 값이 달라집니다.
+:::
+
 ## 증명
 
 :::idea
