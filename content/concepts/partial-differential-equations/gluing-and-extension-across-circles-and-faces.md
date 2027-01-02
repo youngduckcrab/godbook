@@ -17,7 +17,11 @@ sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
     loc: "1.1절, (S2), (S4) (pp.4–5)"
     checked: original
-    note: "립시츠 영역에서 𝐇¹ 이 𝐋² 에 콤팩트하게 들어간다는 것을 증명 없이 적는다. (5)는 원판, 상자, 고리에서의 이 사실이다."
+    note: "𝐇¹ 이 𝐋² 에 콤팩트하게 들어간다는 것을 영역에 관한 조건을 따로 적지 않고 증명 없이 적는다. (5)는 원판, 상자, 고리에서의 이 사실이다."
+  - ref: clason-finite-element-methods
+    loc: "Theorem 2.3 (p.16)"
+    checked: original
+    note: "경계가 립시츠인 유계 열린집합에서 더 일반적인 지수로 콤팩트한 포함을 증명 없이 적는다. (5)는 지수가 2 이고 영역이 원판, 상자, 고리인 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

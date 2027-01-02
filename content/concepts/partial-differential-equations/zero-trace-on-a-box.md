@@ -18,6 +18,10 @@ sources:
     loc: "Theorem 2.5 뒤의 문단 (p.17)"
     checked: original
     note: "경계 자취가 0 이라는 조건으로 공간을 정하고, 시험함수가 그 공간에서 조밀하다고 적는다. 이 강의는 시험함수의 폐포로 공간을 정하므로 정의와 결론의 자리가 바뀌어 있다."
+  - ref: dionne-partial-differential-equations
+    loc: "Trace Operators 절의 명제 H0Trace (반공간), sobolev.tex:4570–4577; 정리 H0TraceOmega, sobolev.tex:4713–4720; 명제 sob_w0_trad2, sobolev.tex:4831–4840"
+    checked: original
+    note: "반공간과, 경계가 고르게 C^k 인 영역에서 H^k_0 이 k 번 미만의 법선 도함수의 경계 자취가 모두 0 인 원소 전체라는 것을 적는다. k = 1 인 경우가 (1)에 해당한다. 마지막 명제는 폐포까지 연속인 함수에서의 같은 판정으로, 확인 질문 '연속함수의 경우 (1)은 무엇을 뜻하는가?'와 같은 내용이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

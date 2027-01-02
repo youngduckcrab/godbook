@@ -11,9 +11,13 @@ requires: [open-set-in-metric-space, interior-and-closure, complete-metric-space
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Segment property 의 정의, sobolev.tex:364–388; 조밀성 정리, sobolev.tex:758–767; extension operator 의 정의, sobolev.tex:2440–2462"
+    loc: "Segment property 의 정의, sobolev.tex:365–374; 조밀성 정리, sobolev.tex:758–765; extension operator 의 정의, sobolev.tex:2436–2464"
     checked: original
     note: "출처는 segment property 를 만족하는 열린집합에서 ℝⁿ 의 시험함수의 제한이 W^{k,p} 에서 조밀하다는 정리와, 늘이는 작용소(extension operator)의 정의를 적는다. 이 항목은 그 성질이 없는 영역에서 두 결론이 무너지는 예이다. 진술과 증명은 이 강의의 상자의 단면으로 직접 썼다."
+  - ref: clason-finite-element-methods
+    loc: "Theorem 2.1 과 그 앞의 설명 (p.15)"
+    checked: original
+    note: "립시츠 영역에서 매끄러운 함수가 조밀하다는 정리를 증명 없이 적으면서, 아무 영역에서나 성립하는 성질은 아니라고 덧붙인다. (3)은 원판 전체에서 연속미분가능한 함수의 제한이 조밀하지 않은 영역의 예이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

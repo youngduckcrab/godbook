@@ -22,6 +22,10 @@ sources:
     loc: "Trace Operators 절, sobolev.tex:3708 의 명제"
     checked: original
     note: "경계가 C² 인 유계 열린집합에서 연속미분가능한 함수의 경계값의 노름을 𝐇¹ 노름으로 누른다. 이 항목의 (2)는 상자의 면에서 같은 일을 하되, 경계에 수직인 좌표로 한 번 적분하여 상수를 셈한다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "Chapter 5, Robin Laplacian, 식 (5.2) (p.36)"
+    checked: original
+    note: "립시츠 영역에서 경계 자취가 유계 작용소라는 것, 폐포까지 연속인 함수에서는 경계값과 같다는 것, 𝐇¹₀ 의 원소에서는 0 이라는 것을 다른 책을 인용하여 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

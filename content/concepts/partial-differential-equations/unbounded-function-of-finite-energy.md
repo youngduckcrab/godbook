@@ -13,7 +13,7 @@ sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
     loc: "1.1절, p = n 인 경우의 예 (p.6)"
     checked: original
-    note: "출처는 단위공에서 log log(1 + 1/|x|) 가 W^{1,n} 에 들면서 유계가 아니라는 것을 한 문장으로 적는다. 이 항목은 n = 2 에서 반지름이 1/e 인 원판의 log(log(1/|x|)) 로 바꾸어 경계값이 0 이 되게 하고 에너지를 셈한다. (2)와 (3)은 출처의 그 문장에 없는 내용이고 증명은 직접 썼다."
+    note: "출처는 단위공에서 log log(1 + 1/|x|) 가 W^{1,n} 에 들면서 유계가 아니라는 것을 한 문장으로 적는다. 이 항목은 n = 2 에서 반지름이 1/e 인 원판의 log(log(1/|x|)) 로 바꾸어 경계값이 0 이 되게 하고 에너지를 셈한다. (2)와 (3)의 진술과 증명은 이 강의의 도구로 적었다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

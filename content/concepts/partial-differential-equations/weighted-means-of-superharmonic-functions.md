@@ -11,13 +11,13 @@ requires: [norm-in-inner-product-space, euclidean-metric-on-rn, open-set-in-metr
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "라플라스방정식 장의 Maximum Principle 절, laplace.tex:416–429 (버금조화함수의 정의), laplace.tex:437–480 (라플라시안의 부호로 하는 판정), laplace.tex:482–527 (Maximum Principle)"
+    loc: "라플라스방정식 장의 Maximum Principle 절, laplace.tex:417–429 (버금조화함수의 정의), laplace.tex:437–480 (라플라시안의 부호로 하는 판정), laplace.tex:482–527 (Maximum Principle)"
     checked: original
     note: "출처는 구면 위의 평균으로 버금조화함수(subharmonic)를 정의하고, 두 번 연속미분가능한 함수에서는 그것이 라플라시안이 0 이상인 것과 같음을 보인 뒤, 폐포까지 연속이고 연결 열린집합에서 버금조화인 함수가 안에서 상한을 가지면 상수임을 증명한다. 이 항목은 부호를 바꾼 꼴을 진술하고, 구면 위의 평균 대신 매끄러운 무게 ϱ_ε 로 한 평균을 쓰며, 폐포에서의 연속을 가정하지 않는다. 값이 가장 큰 점의 집합이 열려 있고 닫혀 있음을 보이는 마지막 단계는 출처와 같다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.2절 A review on the Laplace equation, 식 (1.20) (p.17), Lemma 1.15 (Hopf Lemma, p.16)"
+    loc: "1.2절 A review on the Laplace equation, 식 (1.12) (p.10), 식 (1.20) (p.17), Lemma 1.15 (Hopf Lemma, p.16)"
     checked: original
-    note: "식 (1.20)은 약한 뜻으로 라플라시안이 0 이하인 함수의 공 위의 평균이 반지름에 대하여 늘어나지 않는다는 것이고 증명은 적지 않는다. (1)은 두 번 연속미분가능한 함수에서 무게를 ϱ_ε 로 바꾼 것이다. Lemma 1.15 는 0 이상인 조화함수가 경계까지의 거리의 상수배보다 크다는 것으로 경계 가까이의 정보까지 준다. (3)은 안쪽에서 양수라는 것만 말한다."
+    note: "식 (1.20)은 약한 뜻으로 라플라시안이 0 이하인 함수의 공 위의 평균이 반지름에 대하여 늘어나지 않는다는 것이고, 출처는 구면 위의 평균을 반지름으로 미분한 식 (1.12)에서 나온다고만 적는다. (1)은 두 번 연속미분가능한 함수에서 무게를 ϱ_ε 로 바꾼 것이다. Lemma 1.15 는 안쪽 공 조건(interior ball condition)을 만족하는 영역에서 양수인 조화함수가 경계까지의 거리의 상수배 이상이라는 것으로 경계 가까이의 정보까지 준다. (3)은 안쪽에서 양수라는 것만 말한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

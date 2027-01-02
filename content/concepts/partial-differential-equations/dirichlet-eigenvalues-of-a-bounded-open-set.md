@@ -22,6 +22,10 @@ sources:
     loc: "Existence and Uniqueness of Solutions 절, elliptic.tex:2592 의 정리"
     checked: original
     note: "경계가 C² 인 영역의 더 일반적인 타원형 작용소에서 고유벡터로 된 정규직교 기저가 있다는 것을 보인다. 이 항목은 라플라시안만 다루는 대신 경계에 관한 가정을 두지 않는다."
+  - ref: dionne-partial-differential-equations
+    loc: "Eigenvalue Problems for the Laplacian Operator 절의 직사각형 laplace.tex:5779–5895 와 원판 laplace.tex:5897–6062, 같은 제목의 (continued) 소절 elliptic.tex:3094–3165"
+    checked: original
+    note: "변수분리로 직사각형의 고윳값 (mπ/a)² + (nπ/b)² 과 원판의 고윳값(베셀 함수의 영점을 반지름으로 나눈 것의 제곱)을 찾고, 뒤의 소절에서 𝐇¹₀ 의 약한 꼴로 고윳값 문제를 다시 적어 서로 다른 고윳값의 고유함수가 직교한다는 것을 보인다. (5)의 (iii)과 (6)이 같은 고윳값이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

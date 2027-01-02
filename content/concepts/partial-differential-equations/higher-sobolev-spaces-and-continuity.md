@@ -11,9 +11,13 @@ requires: [open-set-in-metric-space, square-integrable-functions-on-an-open-set,
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "The W^{k,p} spaces 절의 정의 sob_1st_wkp 와 그 다음 정리, sobolev.tex:13–58; Localized Sobolev Spaces 소절의 정의, sobolev.tex:1367–1388; Imbedding 절의 Sobolev's Lemma, sobolev.tex:3081–3091"
+    loc: "The W^{k,p} spaces 절의 정의 sob_1st_wkp 와 그 다음 정리, sobolev.tex:14–58; Localized Sobolev Spaces 소절의 정의, sobolev.tex:1367–1388; Imbedding 절의 Sobolev's Lemma, sobolev.tex:3081–3091"
     checked: original
     note: "출처의 Sobolev's Lemma 는 ℝⁿ 전체에서 s > k + n/2 이면 k 번 연속미분가능하다는 더 강한 정리이고, 푸리에 변환으로 증명한다. 이 항목은 차수를 n + k 로 크게 잡는 대신 푸리에 변환 없이 부분적분과 코시–슈바르츠 부등식으로 증명한다. 국소적인 공간을 출처는 초함수로 정하고, 이 항목은 𝐋²(Ω) 의 원소 가운데서 정한다."
+  - ref: fernandez-real-ros-oton-elliptic-regularity
+    loc: "1.1절, Theorem 1.5 (p.6)"
+    checked: original
+    note: "지수 p 가 차원 n 보다 클 때 일차 소볼레프 공간의 원소가 연속이라는 것을 증명 없이 적는다. p = 2 이면 n = 1 인 경우만 여기에 들고, 이것이 (3)에서 n = 1, k = 0 인 경우이다. 이 항목은 p = 2 를 그대로 두고 차수를 올려 연속성을 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,9 @@ requires: [open-set-in-metric-space, connected-space, orthogonal-matrix, orthogo
 proof: full
 sources:
   - ref: laugesen-spectral-theory-pde
-    loc: "Restricted reverse monotonicity for Neumann spectrum, 반례 (p.59)와 Theorem 10.3 (p.60)"
+    loc: "Restricted reverse monotonicity for Neumann spectrum, 반례 (p.59, 그림은 p.60)와 Theorem 10.3 (p.60)"
     checked: original
-    note: "출처는 한 변의 길이가 1 인 정사각형에 긴 변의 길이가 √2(0.9) 인 직사각형을 넣은 예를 그림으로 보이고 둘째 고윳값 π² 과 π²/1.62 를 비교한다. 이 항목은 직사각형이 정사각형에 들어가는 조건을 두 변의 길이로 적고, 작은 정사각형과의 비교와 (3)을 더한다."
+    note: "출처는 한 변의 길이가 1 인 정사각형에 긴 변의 길이가 √2(0.9) 인 직사각형을 넣은 예를 그림으로 보이고 둘째 고윳값 π² 과 π²/1.62 를 비교한다. 이 항목은 직사각형이 정사각형에 들어가는 조건을 두 변의 길이로 적고, 작은 정사각형과의 비교와 (3)을 더한다. 예시 '선분 하나를 빼기'는 영역에서 초곡면을 빼면 노이만 고윳값이 내려간다는 Theorem 10.3 뒤의 설명에 해당하는 보기이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -14,6 +14,10 @@ sources:
     loc: "1.2절 A review on the Laplace equation, Corollary 1.12 (p.14), Theorem 1.18 (p.18)"
     checked: original
     note: "Corollary 1.12 의 식 (1.16)은 단위공에서 유계인 약한 뜻의 조화함수의 k 번까지의 편도함수를 반지름이 1/2 인 공에서 최댓값으로 누르는 어림이다. 이 항목의 (1)은 최댓값 대신 𝐋² 노름으로 누르고 (4)가 (1.16)에 해당한다. Theorem 1.18 은 ℝⁿ 전체에서 유계인 조화함수가 상수라는 것이고, 출처는 편도함수에 공 위의 평균값 성질과 발산 정리를 써서 증명한다. 이 항목은 무게 ϱ_r 를 미분해 얻은 어림 (1)로 둘을 함께 증명한다."
+  - ref: dionne-partial-differential-equations
+    loc: "Liouville's Theorem, laplace.tex:349–409"
+    checked: original
+    note: "ℝⁿ 전체에서 유계인 조화함수가 상수라는 (5)의 정리이다. 출처는 두 점을 중심으로 하고 반지름이 같은 공 위의 평균을 견주어, 두 공의 대칭차의 부피가 공의 부피에 비하여 작아진다는 것으로 증명한다. 이 항목은 유계일 때의 일계 편도함수의 어림 (4)를 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

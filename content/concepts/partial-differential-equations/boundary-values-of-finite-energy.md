@@ -14,6 +14,10 @@ sources:
     loc: "Remark 1.11 (p.13)"
     checked: original
     note: "립시츠 영역에서 경계 자취가 되는 조건을 경계 위의 이중적분이 유한하다는 것으로 적고 증명은 다른 책에 맡긴다. 이 항목은 원판에서 같은 물음에 푸리에 계수의 합으로 답한다. 이중적분과의 비교는 하지 않는다."
+  - ref: dionne-partial-differential-equations
+    loc: "Trace Operators 절의 정리 TraceT0, sobolev.tex:4000–4012"
+    checked: original
+    note: "반공간에서 경계 자취가 H^k 에서 H^{k−1/2} 로 가는 연속인 전사라는 정리이다. k = 1 인 경우가 (1)과 같은 물음에 대한 답이고, 경계값의 공간을 푸리에 변환의 무게로 정한다. 이 항목은 원판에서 푸리에 계수에 무게 n 을 준 합으로 정한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

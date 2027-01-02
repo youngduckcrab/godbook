@@ -11,13 +11,13 @@ requires: [open-set-in-metric-space, l2-space-of-an-open-set, sobolev-space-h1, 
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Neumann Problem 소절 (elliptic.tex:655–862), Existence and Uniqueness of Solutions 절, −lap u + u = f 의 노이만 문제의 보기 (elliptic.tex:2235–2300)"
+    loc: "Neumann Problem 소절 (elliptic.tex:655–865), Existence and Uniqueness of Solutions 절, −lap u + u = f 의 노이만 문제의 보기 (elliptic.tex:2237–2356)"
     checked: original
     note: "𝐇¹ 전체로 시험하는 약한 꼴을 세우고, 매끄러운 약한 해에서 경계조건을 얻으며, −lap u + u = f 의 존재를 강압성으로 보인다. 이 항목은 0 차 항이 없는 방정식의 풀림 조건을 고윳값의 정리에서 얻는다."
   - ref: clason-finite-element-methods
     loc: "2.2 Weak solution of elliptic PDEs, 식 (2.6) (p.20), Theorem 2.8 의 (b) (p.22)"
     checked: original
-    note: "경계의 자료 g 가 있는 노이만 문제의 약한 꼴과, 0 차 항의 계수가 양수일 때의 존재와 유일성을 적는다. 여기서는 g = 0 인 경우만 다룬다."
+    note: "경계의 자료 g 가 있는 노이만 문제의 약한 꼴과, 0 차 항의 계수가 일차 항의 계수로 정해지는 수보다 클 때의 존재와 유일성을 적는다. 여기서는 g = 0 인 경우만 다룬다."
   - ref: laugesen-spectral-theory-pde
     loc: "Chapter 6, Neumann boundary conditions (pp.42–43)"
     checked: original

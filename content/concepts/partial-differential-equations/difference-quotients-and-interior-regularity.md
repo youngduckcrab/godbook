@@ -11,13 +11,17 @@ requires: [open-set-in-metric-space, l2-space-of-an-open-set, restriction-and-ze
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "차분몫의 정의 elliptic.tex:3446–3485 (method of difference quotient), 차분몫의 수반 elliptic.tex:3489–3501, Local Regularity 소절의 Elliptic Regularity Theorem elliptic.tex:5078–5084 와 그 따름정리 elliptic.tex:5191–5198"
+    loc: "차분몫의 정의 elliptic.tex:3443–3482 (method of difference quotient), 차분몫의 수반 elliptic.tex:3484–3502, Local Regularity 소절의 Elliptic Regularity Theorem elliptic.tex:5078–5085 와 그 따름정리 elliptic.tex:5191–5197"
     checked: original
     note: "출처의 정리는 계수가 매끄러운 일반 차수의 타원형 작용소와 초함수 해에 대한 것이다. 이 항목은 차수가 2 이고 발산 꼴인 방정식의 𝐇¹ 해만 다루고, (3) 에서는 계수가 한 번 연속미분가능하다고만 가정한다. 증명은 잘라낸 해를 공간 전체로 옮긴 뒤 차분몫을 시험 원소로 쓰는 것으로 새로 적었다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.2절 A review on the Laplace equation, Corollary 1.12 (p.14)"
+    loc: "1.1절, (S8) (p.5); 1.2절 A review on the Laplace equation, Corollary 1.12 (p.14)"
     checked: original
-    note: "계수가 상수이고 오른쪽이 0 인 경우의 매끄러움이다. 비교를 위해 적는다."
+    note: "(S8)은 차분몫의 노름을 기울기의 노름으로 누르는 것과 그 역을 일반적인 지수로 증명 없이 적는다. 지수 2 인 경우가 (1)과 (2)이다. Corollary 1.12 는 계수가 상수이고 오른쪽이 0 인 경우의 매끄러움이다."
+  - ref: clason-finite-element-methods
+    loc: "Theorem 2.9 (p.23)"
+    checked: original
+    note: "경계와 계수가 충분히 매끄러우면 𝐇ᵏ 의 오른쪽에서 디리클레 문제의 해가 영역 전체에서 𝐇ᵏ⁺² 에 든다는 것을 증명 없이 적는다. (4)의 (i)은 경계에 관한 가정을 두지 않는 대신 안쪽에서만 말한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

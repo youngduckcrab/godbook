@@ -11,11 +11,11 @@ requires: [open-set-in-metric-space, square-integrable-functions-on-an-open-set,
 proof: full
 sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.2절 A review on the Laplace equation, Corollary 1.12 (p.14)"
+    loc: "1.2절 A review on the Laplace equation, Corollary 1.12 (p.14), 식 (1.17)과 그 뒤의 문단 (p.14)"
     checked: original
-    note: "Corollary 1.12 는 오른쪽이 0 인 경우로, 약한 뜻의 조화함수가 안에서 매끄럽다는 것이다. 이 항목은 방정식의 고전적 해 하나를 빼서 그 경우로 옮긴다."
+    note: "Corollary 1.12 는 오른쪽이 0 인 경우로, 약한 뜻의 조화함수가 안에서 매끄럽다는 것이다. 이 항목은 방정식의 고전적 해 하나를 빼서 그 경우로 옮긴다. 출처는 (1.17)의 기본해 Φ 와의 합성곱 w = Φ∗f 가 −lap w = f 를 만족한다는 것도 증명 없이 적는다. 평면의 증명에서 빼는 로그 퍼텐셜이 n = 2 일 때의 이 함수이다."
   - ref: dionne-partial-differential-equations
-    loc: "Local Regularity 소절의 Elliptic Regularity Theorem, elliptic.tex:5078–5084, 그리고 그 따름정리, elliptic.tex:5191–5198"
+    loc: "Local Regularity 소절의 Elliptic Regularity Theorem, elliptic.tex:5078–5085, 그리고 그 따름정리, elliptic.tex:5191–5197"
     checked: original
     note: "출처는 오른쪽이 매끄러운 열린집합에서 해가 매끄럽다는 것을 일반 타원형 작용소와 초함수 해에 대하여 진술한다. 이 항목은 라플라시안만 다루고, 평면에서는 오른쪽이 두 번 연속미분가능하다고만 가정한다. 평면의 증명에 로그 퍼텐셜을 쓴다."
 status: reviewed

@@ -11,7 +11,7 @@ requires: [boundary-continuity-by-barriers, interior-and-closure, boundary, open
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Barrier Condition 을 만족하는 영역의 예 laplace.tex:4065–4132, 경계값이 연속일 때의 존재 정리(label PerronExistTh) laplace.tex:4236–4245"
+    loc: "Barrier Condition 을 만족하는 영역의 예 laplace.tex:4065–4134, 경계값이 연속일 때의 존재 정리(label PerronExistTh) laplace.tex:4237–4245"
     checked: original
     note: "출처는 오른쪽이 0 이고 경계값이 연속함수일 때를 페론 방법으로 푼다. 이 항목은 약한 해에서 출발하므로 오른쪽이 0 이 아니어도 되지만, 경계값이 폐포의 둘레에서 두 번 연속미분가능한 함수에서 온다고 가정한다."
   - ref: fernandez-real-ros-oton-elliptic-regularity

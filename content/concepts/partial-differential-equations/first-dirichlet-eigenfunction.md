@@ -11,9 +11,9 @@ requires: [open-set-in-metric-space, connected-space, dirichlet-eigenvalues-of-a
 proof: full
 sources:
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 10, Theorem 10.2 (p.59), Theorem 10.4 의 증명 (p.61), Chapter 13, 첫째 고유함수가 양수라는 문단 (p.77)"
+    loc: "Chapter 10, Theorem 10.2 (p.59), Theorem 10.3 뒤의 설명 (p.60), Theorem 10.4 의 증명 (p.61), Chapter 13, 첫째 고유함수가 양수라는 문단 (p.77)"
     checked: original
-    note: "10장은 영역이 커지면 디리클레 고윳값이 커지지 않는다는 것을 증명하고, 첫째 디리클레 고유함수를 0 이상으로 잡을 수 있다는 것을 다른 책을 인용하여 쓴다. 13장은 한 변수의 혼합 경계조건에서 첫째 고유함수가 양수이고 양수인 고유함수가 그것뿐이라는 것을 다른 책을 인용하여 적는다. 이 항목의 (1)–(4)는 여러 변수의 디리클레 조건에서 절댓값과 강한 최소 원리로 증명한다."
+    note: "10장은 영역이 커지면 디리클레 고윳값이 커지지 않는다는 것을 증명하고, 디리클레 문제에 경계면을 더 넣으면 고윳값이 커진다고 설명하며, 첫째 디리클레 고유함수를 0 이상으로 잡을 수 있다는 것을 다른 책을 인용하여 쓴다. 13장은 한 변수의 혼합 경계조건에서 첫째 고유함수가 양수이고 양수인 고유함수가 그것뿐이라는 것을 다른 책을 인용하여 적는다. 이 항목의 (1)–(4)는 여러 변수의 디리클레 조건에서 절댓값과 강한 최소 원리로 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

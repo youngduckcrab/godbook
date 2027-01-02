@@ -18,6 +18,10 @@ sources:
     loc: "1.1절, (S5), (S6), (S7) (p.5)"
     checked: original
     note: "립시츠 영역에서 경계 자취의 존재, 경계까지 매끄러운 함수의 조밀성, 𝐇¹₀ 가 경계값이 0 인 원소 전체라는 것을 증명 없이 적는다. 원판과 고리에서의 이 세 사실이 (2), (1), (6)이다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "Chapter 5, Robin Laplacian, 식 (5.2) (p.36)"
+    checked: original
+    note: "립시츠 영역에서 경계 자취가 유계 작용소라는 것과 𝐇¹₀ 의 원소의 경계 자취가 0 이라는 것을 다른 책을 인용하여 적는다. 원판과 고리에서의 앞의 것이 (2)이고 뒤의 것이 (6)의 한쪽이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

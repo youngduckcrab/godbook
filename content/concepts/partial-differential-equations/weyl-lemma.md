@@ -14,6 +14,10 @@ sources:
     loc: "1.2절 A review on the Laplace equation, Corollary 1.12 (p.14), 식 (1.15) (p.13), 식 (1.19) (p.16)"
     checked: original
     note: "Corollary 1.12 는 𝐇¹ 의 원소가 약한 뜻으로 조화이면 안에서 매끄럽다는 것과 유계일 때의 어림이다. 출처는 공의 푸아송 핵으로 적은 표현 (1.15)를 쓴다. 이 항목은 𝐋² 의 원소에서 시작하고, 푸아송 핵을 쓰지 않고 매끄러운 무게 ϱ_ε 를 반지름으로 미분하는 등식 (1)로 증명한다. (4)의 등식은 공 위의 평균에 관한 식 (1.19)에서 무게를 ϱ_ε 로 바꾼 것이다."
+  - ref: dionne-partial-differential-equations
+    loc: "Mean Value Theorem 의 역 (label laplace_MVT_conv), laplace.tex:183–307; Elliptic Regularity Theorem 의 따름정리, elliptic.tex:5191–5197"
+    checked: original
+    note: "앞의 것은 반지름에만 따르는 매끄러운 무게로 평균하면 조화함수가 그대로 나온다는 것을 구면 위의 평균값 성질에서 보이고, 그 식으로 매끄러움을 얻는다. (4)와 같은 등식이다. 뒤의 것은 오른쪽이 매끄러우면 타원형 방정식의 초함수 해가 매끄럽다는 것으로, 라플라시안이고 오른쪽이 0 인 경우가 (3)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
