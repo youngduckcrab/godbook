@@ -10,7 +10,7 @@ summary: 편도함수에 대하여 일차가 아닌 1계 방정식에서는 위�
 requires: [standard-inner-product, euclidean-metric-on-rn, rn-identifications-and-concatenation, continuously-differentiable-map, second-partial-derivatives, open-set-in-metric-space, system-of-first-order-equations, interval, determinant, method-of-characteristics-for-quasilinear-equations, k-times-continuously-differentiable, chain-rule-along-a-curve, derivative-and-monotonicity, chain-rule-for-total-derivative, symmetry-of-mixed-partial-derivatives, determinant-and-invertibility, determinant-of-transpose, invertible-linear-maps, implicit-function-theorem, k-times-differentiable-implicit-function-theorem]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "General First Order Partial Differential Equations 절, characteristics.tex:679–1046; 같은 절의 비고, characteristics.tex:1262–1304"
+    loc: "General First Order Partial Differential Equations 절, characteristics.tex:679–1046; 같은 절의 비고 둘, characteristics.tex:1262–1304; 아이코날 방정식의 예, characteristics.tex:1399–1496; Solution Generated as Envelope 절의 예, characteristics.tex:1912–1988"
     checked: original
     note: "출처는 변수가 둘인 F(x,y,u,p,q) = 0 을 다룬다. x, y, u 의 식(740행부터)과 p, q 의 식(889행부터)을 차례로 얻고, 초기조건의 소절(975행부터)에서 p₀(s), q₀(s) 가 만족할 두 식을 적는다. 1012–1038행이 characteristic strip 의 정의이고, 1040–1046행은 두 식의 해가 없거나 하나이거나 여럿일 수 있다고 적는다. 1262–1293행은 한 점에서 해와 행렬식 조건이 있으면 음함수 정리로 가까운 점의 p₀(s), q₀(s) 를 얻는다고 적는다. (4)가 그것을 n 변수로 적은 것이다. 예시 '직선 위의 자료와 $\\lVert Du \\rVert = 1$'은 출처의 아이코날 방정식의 예(1458–1496행)가 자료의 기울기 크기로 해의 있고 없음을 가르는 것과 같은 발상이다. 예시 '$\\partial_1u\\,\\partial_2u = u$의 특성띠'의 방정식은 출처가 매개변수 둘인 해의 족으로 푸는 예(1912–1988행)의 것이다."
 status: reviewed

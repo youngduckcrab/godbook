@@ -11,9 +11,13 @@ requires: [entropy-solution, l1-contraction-for-entropy-solutions, integrable-fu
 proof: full
 sources:
   - ref: eymard-gallouet-herbin-finite-volume-methods
-    loc: "Lemma 21.5 (인쇄 p.144)"
+    loc: "Proposition 19.3 (인쇄 p.127), Lemma 21.5 (인쇄 p.144)"
     checked: original
-    note: "출처의 보조정리는 유한부피법으로 만든 근사해의 이웃한 값의 차의 합이 시각마다 늘지 않는다는 것이다. (3)은 해에 대한 같은 꼴의 어림이고, 증명은 이 사이트에서 썼다. (1), (2), (4), (5)의 증명도 이 사이트에서 썼다."
+    note: "Proposition 19.3 은 증명 없이, 엔트로피 해의 절댓값의 상한이 초깃값의 것 이하이고 초깃값이 유계변동이면 시각마다의 변동이 초깃값의 변동 이하라고 적는다. (1)의 (i)과 (3)의 (iii)이 이것에 해당한다. Lemma 21.5 는 유한부피법으로 만든 근사해의 이웃한 값의 차의 합이 시각마다 늘지 않는다는 것이다. (1)–(5)의 증명은 이 사이트에서 썼다."
+  - ref: dionne-partial-differential-equations
+    loc: "Asymptotic Behaviour 소절, shock_waves.tex:1481–1488"
+    checked: original
+    note: "출처는 주기가 있는 해의 한 주기의 적분이 시각에 따라 변하지 않는다고 적는다. (5)의 (i)의 둘째 식이 이것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

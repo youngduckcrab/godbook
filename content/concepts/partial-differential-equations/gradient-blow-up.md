@@ -11,13 +11,17 @@ requires: [conservation-law, burgers-equation, continuously-differentiable-map, 
 proof: full
 sources:
   - ref: eymard-gallouet-herbin-finite-volume-methods
-    loc: "Proposition 19.1, Remark 19.1 (인쇄 p.125)"
+    loc: "Definition 19.1 뒤의 문단, Proposition 19.1, Remark 19.1 (인쇄 p.125)"
     checked: original
-    note: "Remark 19.1 은 고전적 해가 곧은 특성직선 위에서 일정하다는 것이고, Proposition 19.1 은 유량함수의 도함수가 상수가 아니면 모든 시각에서 정해진 고전적 해가 없는 매끄러운 초깃값이 있다는 것이다. 존재 시각을 정확히 정하는 (1), (3), (4)와 증명은 편미분방정식 입문의 버거스 방정식의 정리에서 이 사이트가 이끌어 냈다."
+    note: "Remark 19.1 은 고전적 해가 곧은 특성직선 위에서 일정하다는 것이고, Proposition 19.1 은 유량함수의 도함수가 상수가 아니면 모든 시각에서 정해진 고전적 해가 없는 매끄러운 초깃값이 있다는 것이다. 예시 '유량함수가 일차식이면 폭발하지 않는다'의 해 f(x − at) 는 그 앞의 문단이 일차식인 유량함수에서 적은 고전적 해와 같다. 존재 시각을 정확히 정하는 (1), (3), (4)와 증명은 편미분방정식 입문의 버거스 방정식의 정리에서 이 사이트가 이끌어 냈다."
   - ref: bressan-conservation-laws-past-and-future
-    loc: "2.2 Weak solutions, 첫 문단 (p.2)과 Figure 1 (p.3)"
+    loc: "2.2 Weak solutions, 첫 문단과 Figure 1 (p.3)"
     checked: original
     note: "초깃값이 C¹ 이어도 해의 기울기가 유한한 시각에 한없이 커질 수 있고 그 뒤에는 불연속인 해를 찾아야 한다는 설명을 확인한 곳이다."
+  - ref: dionne-partial-differential-equations
+    loc: "Discontinuous Solutions 절, shock_waves.tex:64–158; Existence, Uniqueness and Asymptotic Behaviour of Solutions 절의 첫 문단, shock_waves.tex:537–540"
+    checked: original
+    note: "출처는 직선 x = g(h(s))y + s 위에서 해가 일정하다는 것을 특성방정식으로 얻고, s₁ < s₂ 이고 g(h(s₁)) > g(h(s₂)) 이면 두 직선이 만나 초깃값이 매끄러워도 고전적 해가 없다고 적는다. g∘h 가 연속이고 증가하면 고전적 해가 있다고 적는다. 출처의 g∘h 는 이 항목의 c 이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,11 +11,11 @@ requires: [entropy-solution, integrable-functions-continuous-in-time, mollificat
 proof: full
 sources:
   - ref: hashash-l1-contraction
-    loc: "Lemma 5.2 (p.12–15)"
+    loc: "Lemma 5.2 와 증명 (p.12–18)"
     checked: original
     note: "공간의 차원이 일반이고 유량함수가 위치에도 따르는 경우의 증명이다. 이 항목은 위치에 따르지 않는 일차원으로 줄였고, 거의 모든 점을 쓰는 극한을 평행이동한 함수의 적분의 어림으로 바꾸었다."
   - ref: eymard-gallouet-herbin-finite-volume-methods
-    loc: "Theorem 29.1 의 증명의 Step 1 (인쇄 p.185–189)"
+    loc: "Theorem 29.1 의 증명의 Step 1 (인쇄 p.185–188)"
     checked: original
     note: "값이 보조 변수에도 따르는 해에서 같은 방법을 쓴다. 이 항목의 (1)은 보조 변수가 없는 경우에 해당한다. (3)의 오차항의 증명은 이 사이트에서 썼다."
 status: reviewed

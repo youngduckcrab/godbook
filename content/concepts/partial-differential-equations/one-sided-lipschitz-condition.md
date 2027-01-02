@@ -13,7 +13,11 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "shock_waves.tex, Existence and Uniqueness (793–1459행)"
     checked: original
-    note: "출처는 이계도함수가 양수인 유량함수와 상수를 시각으로 나눈 꼴의 한쪽 조건에서 유일성을 쌍대 문제로 증명한다. 이 항목은 연속미분가능한 볼록함수와 시각마다 다른 상한으로 적고, 엔트로피 해라는 것을 보인 뒤 L¹ 축소에서 유일성을 얻는다. 이 증명은 이 사이트에서 썼다."
+    note: "출처는 이계도함수가 양수인 유량함수와 상수를 시각으로 나눈 꼴의 한쪽 조건에서 유일성을 쌍대 문제로 증명한다. 이 항목은 연속미분가능한 볼록함수와 시각마다 다른 상한으로 적고, 엔트로피 해라는 것을 보인 뒤 L¹ 축소에서 유일성을 얻는다. 예시 '희박파와 충격파'의 희박파와 반례 '팽창 충격파는 어떤 $C$로도 조건을 만족하지 않는다'의 함수는 출처의 예(548–607행)의 두 해이다. 이 증명은 이 사이트에서 썼다."
+  - ref: ketcheson-leveque-delrazo-riemann-problems
+    loc: "Traffic_flow.ipynb 칸 20–21"
+    checked: original
+    note: "예시 '교통 흐름'에서 막힌 줄이 풀릴 때의 밀도는 출처의 파란불의 예의 식 (1 − x/t)/2 이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

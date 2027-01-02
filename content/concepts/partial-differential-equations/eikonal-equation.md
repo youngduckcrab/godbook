@@ -11,9 +11,9 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "General First Order Partial Differential Equations 절의 예와 비고, characteristics.tex:1345–1585"
+    loc: "General First Order Partial Differential Equations 절의 예와 비고, characteristics.tex:1345–1585; Solution Generated as Envelope 절의 예, characteristics.tex:2099–2183"
     checked: original
-    note: "출처는 변수가 둘이고 굴절률 n 이 상수인 (∂φ/∂x)² + (∂φ/∂y)² = n² 을 특성띠로 푼다. 직선 (s, 2s) 위에서 값이 1 인 자료의 두 해(1399–1456행), 자료의 기울기가 커서 해가 없는 경우의 부등식(1458–1496행), 단위원에서 0 인 두 해 ±n(√(x²+y²) − 1) 과 안쪽으로 가는 파면이 원점에 닿는 시각(1500–1566행)이 있다. (3)은 단위원의 예를 반지름 ρ 의 구면과 n 변수로 적은 것이다."
+    note: "출처는 변수가 둘이고 굴절률 n 이 상수인 (∂φ/∂x)² + (∂φ/∂y)² = n² 을 특성띠로 푼다. 직선 (s, 2s) 위에서 값이 1 인 자료의 두 해(1399–1456행), 자료의 기울기가 커서 해가 없는 경우의 부등식(1458–1496행), 단위원에서 0 인 두 해 ±n(√(x²+y²) − 1) 과 안쪽으로 가는 파면이 원점에 닿는 시각(1500–1566행)이 있다. (3)은 단위원의 예를 반지름 ρ 의 구면과 n 변수로 적은 것이다. 2099–2183행은 단위원의 문제를 일차함수인 해의 족의 포락면으로 다시 푼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

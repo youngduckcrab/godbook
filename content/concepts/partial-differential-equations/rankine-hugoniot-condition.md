@@ -11,13 +11,17 @@ requires: [conservation-law, integrable-functions-continuous-in-time, weak-solut
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Rankine-Hugoniot 절, shock_waves.tex:285–411 (식은 395–411)"
+    loc: "Rankine-Hugoniot 절, shock_waves.tex:285–495 (식은 395–411); 존재와 유일성의 예, shock_waves.tex:548–607"
     checked: original
-    note: "출처는 불연속인 곡선 하나의 양쪽에서 부분적분하여 식을 이끌어 낸다. (2)의 계산의 뼈대는 같다. 이 항목은 곡선이 여럿 만나거나 끝나는 점을 허락하고, 편도함수가 곡선 가까이에서 유계라는 것을 가정하지 않도록 곡선에서 조금 물러난 곳에서 적분한 뒤 극한을 취한다. '비탈이 가팔라져 계단이 되기'의 초깃값은 출처의 예(shock_waves.tex:413–488)와 같은 것이다."
+    note: "출처는 불연속인 곡선 하나의 양쪽에서 부분적분하여 식을 이끌어 낸다. (2)의 계산의 뼈대는 같다. 이 항목은 곡선이 여럿 만나거나 끝나는 점을 허락하고, 편도함수가 곡선 가까이에서 유계라는 것을 가정하지 않도록 곡선에서 조금 물러난 곳에서 적분한 뒤 극한을 취한다. '비탈이 가팔라져 계단이 되기'의 초깃값은 출처의 예(shock_waves.tex:413–495)와 같은 것이다. 예시 '부채는 도약이 없는 두 곡선을 갖는다'의 함수는 548–607행의 예의 u₁ 이다."
   - ref: bressan-conservation-laws-past-and-future
-    loc: "2.2 Weak solutions, 식 (2.11), (2.12) (p.4)"
+    loc: "2.2 Weak solutions, 식 (2.11), (2.12) (p.4), Definition 2.3, Theorem 2.1 (p.5)"
     checked: original
-    note: "직선 하나를 따라 두 상수 사이에서 뛰는 함수에서, 연립까지 넣어 같은 식을 적은 곳이다."
+    note: "직선 하나를 따라 두 상수 사이에서 뛰는 함수에서, 연립까지 넣어 같은 식을 적은 곳이다. Theorem 2.1 은 근사적인 도약이 있는 점에서 유계인 약한 해가 같은 식을 만족한다고 적는다."
+  - ref: ketcheson-leveque-delrazo-riemann-problems
+    loc: "Traffic_flow.ipynb 칸 10–19"
+    checked: original
+    note: "예시 '막힌 길의 끝이 뒤로 움직인다'는 출처의 교통 정체의 예에서 왼쪽의 밀도를 1/4 로 둔 것이다. 출처는 오른쪽의 밀도가 1 일 때 충격파의 속도가 왼쪽의 밀도에 음의 부호를 붙인 것임을 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

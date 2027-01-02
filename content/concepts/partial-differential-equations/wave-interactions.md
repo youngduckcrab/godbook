@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 충격파 둘이 합쳐지는 것과 충격파가 희박파와 만나는 것을 그림으로 보이고 말로 설명한다. 절차와 성질 (가), (나), (다)의 식과 확인은 이 사이트에서 썼다."
   - ref: dionne-partial-differential-equations
-    loc: "shock_waves.tex, Rarefaction Waves 와 Shock Waves (612–792행)"
+    loc: "shock_waves.tex, Rarefaction Waves 와 Shock Waves (612–792행), Asymptotic Behaviour (1462–1479행)"
     checked: original
-    note: "1단계에서 쓰는 두 종류의 파와 충격파의 빠르기의 식을 견주었다."
+    note: "1단계에서 쓰는 두 종류의 파와 충격파의 빠르기의 식을 견주었다. Asymptotic Behaviour 의 정리는 유량함수의 이계도함수가 양수이고 초깃값이 유계 구간 밖에서 0 이면 해의 절댓값의 상한에 시각의 제곱근을 곱한 것이 상수로 수렴한다는 것을 증명 없이 적는다. (다)의 상한 √(2/t) 는 이것의 한 예이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

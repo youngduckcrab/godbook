@@ -11,11 +11,11 @@ requires: [open-set-in-metric-space, partial-derivative, continuously-differenti
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "장 첫머리, shock_waves.tex:3–58"
+    loc: "장 첫머리, shock_waves.tex:3–58; Rankine-Hugoniot 절의 예 eggNonEquiv, shock_waves.tex:504–535"
     checked: original
-    note: "출처는 관 속의 물질의 밀도와 유량으로 구간 안의 양의 변화를 적고 거기서 방정식을 이끌어 낸다. (1)은 이 유도를 두 방향의 진술로 적은 것이다."
+    note: "출처는 물을 채운 관 속의 물질의 농도와 유량으로 구간 안의 양의 변화를 적고 거기서 방정식을 이끌어 낸다. (1)은 이 유도를 두 방향의 진술로 적은 것이다. 반례 '해가 같다고 보존법칙이 같은 것은 아니다'는 출처의 eggNonEquiv 와 같은 발상이다. 출처는 버거스 방정식에 u 를 곱하고 v = u²/2 로 둔다."
   - ref: ketcheson-leveque-delrazo-riemann-problems
-    loc: "Traffic_flow 노트북, The LWR model 절, 칸 5–9; Shallow_water 노트북, 첫 절, 칸 1–2"
+    loc: "Traffic_flow 노트북, The LWR model 절, 칸 5–9; Shallow_water 노트북, 장 첫머리와 Hyperbolic structure 절, 칸 1–2"
     checked: original
     note: "(2)의 교통 흐름과 얕은 물의 식과 가정을 확인한 곳이다. 출처의 교통 흐름은 가장 큰 밀도와 가장 큰 속도를 1 로 둔 것이고, 여기서는 두 상수를 글자로 남겼다."
   - ref: bressan-conservation-laws-past-and-future

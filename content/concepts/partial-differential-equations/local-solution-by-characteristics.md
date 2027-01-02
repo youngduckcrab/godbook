@@ -11,9 +11,9 @@ requires: [characteristic-system-of-a-nonlinear-equation, open-set-in-metric-spa
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "General First Order Partial Differential Equations 절의 정리와 증명, characteristics.tex:1048–1255; 뒤따르는 비고, characteristics.tex:1257–1293; 예, characteristics.tex:1306–1343"
+    loc: "General First Order Partial Differential Equations 절의 정리와 증명, characteristics.tex:1048–1255; 뒤따르는 비고, characteristics.tex:1257–1293; 예, characteristics.tex:1306–1343, 1399–1456; Solution Generated as Envelope 절의 예, characteristics.tex:1912–1988"
     checked: original
-    note: "출처의 정리는 변수가 둘이고, 초기띠 p₀(s), q₀(s) 가 구간 전체에서 주어지며 행렬식이 모든 (t,s) 에서 0 이 아니라고 가정한다. 1262–1293행의 비고는 한 점에서만 가정해도 된다고 적는다. 이 항목은 처음부터 한 점에서만 가정하고 n 변수로 적는다. 실어 나른 p, q 가 해의 편도함수라는 것을 특성띠를 따른 일차 상미분방정식으로 보이는 것은 출처의 증명과 같은 발상이다. 1257–1260행은 p₀, q₀ 이 주어지면 해가 하나라고 적는다. (2)는 그 점의 기울기 하나만으로 하나가 정해진다고 적는다. 출처의 예는 (∂u/∂x)² + ∂u/∂y = 0, u(x,0) = x 이고, 예시 '이차식 자료에서 한 점으로 모이는 특성곡선'은 계수가 1/2 배인 방정식에 이차식 자료를 준 것이다."
+    note: "출처의 정리는 변수가 둘이고, 초기띠 p₀(s), q₀(s) 가 구간 전체에서 주어지며 행렬식이 모든 (t,s) 에서 0 이 아니라고 가정한다. 1262–1293행의 비고는 한 점에서만 가정해도 된다고 적는다. 이 항목은 처음부터 한 점에서만 가정하고 n 변수로 적는다. 실어 나른 p, q 가 해의 편도함수라는 것을 특성띠를 따른 일차 상미분방정식으로 보이는 것은 출처의 증명과 같은 발상이다. 1257–1260행은 p₀, q₀ 이 주어지면 해가 하나라고 적는다. (2)는 그 점의 기울기 하나만으로 하나가 정해진다고 적는다. 출처의 예는 (∂u/∂x)² + ∂u/∂y = 0, u(x,0) = x 이고, 예시 '이차식 자료에서 한 점으로 모이는 특성곡선'은 계수가 1/2 배인 방정식에 이차식 자료를 준 것이다. 예시 '기울기가 둘이면 해도 둘'은 출처가 직선 (s, 2s) 위의 자료에서 맞는 p₀, q₀ 이 둘이어서 아이코날 방정식의 해 둘을 얻는 것(1399–1456행)과 같은 발상이다. 예시 '처음부터 끝까지: $\\partial_1u\\,\\partial_2u = u$, $u(x_1, 0) = x_1^2$'의 방정식은 출처가 해의 족과 포락면으로 푸는 예(1912–1988행)의 것이고 자료가 다르다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

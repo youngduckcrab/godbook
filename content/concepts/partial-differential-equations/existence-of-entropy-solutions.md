@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 꺾은선 유량함수와 계단 초깃값의 해에서 헬리의 정리와 대각선 논법으로 수렴하는 부분수열을 골라 존재를 얻는다. 파면 추적 해의 극한을 쓴다는 얼개만 따랐다. 이 항목의 증명은 유량에 대한 안정성과 비교로 근사해 전체의 수렴과 극한의 적분가능성을 보이는 것이고 이 사이트에서 썼다. 전변동이 유한하다는 가정을 두지 않는다."
   - ref: eymard-gallouet-herbin-finite-volume-methods
-    loc: "21.5 절, Lemma 21.4 와 Corollary 21.1 (p.144–145), Theorem 29.1 (p.185–189)"
+    loc: "Theorem 19.1 (인쇄 p.126), 21.5 절, Lemma 21.4 와 Corollary 21.1 (p.144–145), Theorem 29.1 (p.185–189)"
     checked: original
-    note: "출처의 21.5 절은 초깃값이 유계변동일 때 유한부피법의 근사해에서 헬리의 정리의 따름(Lemma 21.4)으로 수렴하는 부분수열을 골라 존재를 얻는다. Theorem 29.1 은 더 약한 뜻의 해가 하나이고 그것이 엔트로피 해라는 것을 보인다. 이 항목의 증명은 두 길을 따르지 않는다."
+    note: "Theorem 19.1 은 연속미분가능한 유량함수와 L^∞ 에 드는 초깃값에서 엔트로피 해가 꼭 하나라는 진술이고, 출처는 증명의 내력을 적는다. 21.5 절은 초깃값이 유계변동일 때 유한부피법의 근사해에서 헬리의 정리의 따름(Lemma 21.4)으로 수렴하는 부분수열을 골라 존재를 얻는다. Theorem 29.1 은 더 약한 뜻의 해가 하나이고 그것이 엔트로피 해라는 것을 보인다. 이 항목의 증명은 두 길을 따르지 않는다."
+  - ref: dionne-partial-differential-equations
+    loc: "Existence and Uniqueness 소절, shock_waves.tex:800–836"
+    checked: original
+    note: "출처는 이계도함수가 양수인 유량함수에서 한쪽 조건을 만족하는 해의 존재와 유일성을 정리로 적고, 존재의 증명은 다른 책에 맡긴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

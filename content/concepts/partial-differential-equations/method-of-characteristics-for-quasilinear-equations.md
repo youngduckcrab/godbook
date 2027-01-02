@@ -10,9 +10,9 @@ summary: 편도함수에 대하여 일차이고 계수가 미지함수의 값에
 requires: [standard-inner-product, euclidean-metric-on-rn, rn-identifications-and-concatenation, continuously-differentiable-map, determinant, open-set-in-metric-space, system-of-first-order-equations, interval, differentiable-dependence-on-initial-values, k-times-differentiable-inverse-function-theorem, chain-rule-along-a-curve, determinant-of-transpose, inverse-function-theorem, maximal-solution]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Quasi-Linear First Order Partial Differential Equations 절, characteristics.tex:3–458; Lagrange Method 소절, characteristics.tex:460–551"
+    loc: "Quasi-Linear First Order Partial Differential Equations 절, characteristics.tex:3–458; Lagrange Method 소절, characteristics.tex:460–551; Solution Generated as Envelope 절의 예, characteristics.tex:2039–2097"
     checked: original
-    note: "출처는 변수가 둘인 방정식 a(x,y,u)∂u/∂x + b(x,y,u)∂u/∂y = c(x,y,u) 를 다룬다. 자료 곡선의 점마다 특성방정식을 풀고, 야코비 행렬식이 0 이 아닐 때 매개변수를 x, y 로 풀어 해의 그래프를 얻는다(100–154행). 이 항목은 변수의 개수를 n 으로 하고 같은 길을 절차로 적는다. 예 넷(362–458행)은 모두 이 절차로 푼 것이다. 라그랑주 방법의 소절은 특성곡선의 방향에 수직인 기울기 벡터장 둘로 일정한 함수 둘을 찾고, 예로 −y∂u/∂x + x∂u/∂y = 0, u(x,x) = e^x 를 푼다(517–551행). 반례 '한 특성곡선이 자료를 두 번 만나는 경우'의 방정식은 이 예의 왼쪽 변에 오른쪽 변 1 을 둔 것이다. 예시 '특성곡선이 유한한 $r$에서 끝나는 경우'의 오른쪽 변 u² 은 출처의 넷째 예(427–458행)에도 나온다."
+    note: "출처는 변수가 둘인 방정식 a(x,y,u)∂u/∂x + b(x,y,u)∂u/∂y = c(x,y,u) 를 다룬다. 자료 곡선의 점마다 특성방정식을 풀고, 야코비 행렬식이 0 이 아닐 때 매개변수를 x, y 로 풀어 해의 그래프를 얻는다(62–113행). 이 항목은 변수의 개수를 n 으로 하고 같은 길을 절차로 적는다. 예 넷(362–458행)은 모두 이 절차로 푼 것이다. 라그랑주 방법의 소절은 특성곡선의 방향에 수직인 기울기 벡터장 둘로 일정한 함수 둘을 찾고, 예로 −y∂u/∂x + x∂u/∂y = 0, u(x,x) = e^x 를 푼다(517–551행). 반례 '한 특성곡선이 자료를 두 번 만나는 경우'의 방정식은 이 예의 왼쪽 변에 오른쪽 변 1 을 둔 것이다. 예시 '특성곡선이 유한한 $r$에서 끝나는 경우'의 오른쪽 변 u² 은 출처의 넷째 예(427–458행)에도 나온다. 예시 '라그랑주 방법: 따라가며 변하지 않는 양 찾기'의 왼쪽 변은 출처가 오른쪽 변을 0 으로 두고 변수분리로 푸는 예(2039–2097행)의 것과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

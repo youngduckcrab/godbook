@@ -11,13 +11,13 @@ requires: [weak-solution-of-a-conservation-law, rankine-hugoniot-condition, nonu
 proof: full
 sources:
   - ref: bressan-conservation-laws-past-and-future
-    loc: "2.3 절, 식 (2.15)–(2.18) (p.5–8)"
+    loc: "2.3 절, 식 (2.15)–(2.18) (p.5–7)"
     checked: original
     note: "출처는 충격파의 중간에 값 하나를 끼워 넣어도 안정한지를 물어 (2.16)과, 그래프와 현의 위치로 적은 조건을 얻는다. 이 조건이 모든 상수에 대한 엔트로피 부등식과 같다는 (1)의 증명은 이 사이트에서 썼다."
   - ref: dionne-partial-differential-equations
-    loc: "shock_waves.tex, Lax Shock Condition (693–792행)"
+    loc: "shock_waves.tex, Shock Waves 소절의 Lax Shock Condition (693–792행), Existence and Uniqueness 소절 끝 (1432–1453행), Entropy Pairs 소절의 보조정리 (2925–2937행), 올레이닉 조건을 적은 문단 (3283–3302행)"
     checked: original
-    note: "출처는 랙스 조건을 순부등호로 적는다. 이 항목의 (3)은 등호를 허용한 꼴이다."
+    note: "출처는 랙스 조건을 순부등호로 적는다. 이 항목의 (3)은 등호를 허용한 꼴이다. 1432–1453행은 이계도함수가 양수인 유량함수에서 왼쪽 값이 더 크면 랙스 조건이 나온다는 것을 보인다. 2925–2937행의 보조정리는 엔트로피 짝 하나에 대한 부등식에서 불연속인 곡선 위의 부등식을 얻는다. (5)의 왼쪽은 그 부등식의 왼쪽에 s²/2 와 s³/3 을 넣은 것과 같다. 3283–3302행은 올레이닉 조건을 (2)의 두 기울기 부등식으로 적고, 그것이 랙스 조건을 함의하며 거꾸로는 일반적으로 참이 아니라고 적는다. 예시 '초깃값이 계단일 때의 두 약한 해'는 출처의 예(548–607행)와 같은 것이고, 출처도 716–724행에서 랙스 조건으로 희박파를 고른다."
   - ref: ketcheson-leveque-delrazo-riemann-problems
     loc: "Burgers.ipynb 칸 24–26, Traffic_flow.ipynb 칸 25–26"
     checked: original

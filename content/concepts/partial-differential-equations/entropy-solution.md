@@ -22,6 +22,10 @@ sources:
     loc: "Definition 4.3 (p.8), Lemma 4.5 (p.9)"
     checked: original
     note: "Lemma 4.5 는 두 번 연속미분가능한 볼록함수의 부등식에서 상수와의 차이의 부등식을 얻는다. (3)의 (ii)의 한 방향이 이것이다."
+  - ref: dionne-partial-differential-equations
+    loc: "Entropy Pairs 소절, shock_waves.tex:2835–2923"
+    checked: original
+    note: "출처는 연립방정식에서 D F = D E · D G 인 두 함수의 짝 (E, F) 를 entropy pair 라 하고, 그런 짝 하나에 대한 부등식을 만족하는 strong solution 을 entropy solution 이라 한다. 출처의 정의는 E 가 볼록하다는 조건을 적지 않는다. 고전적 해에서 부등식이 등식이 된다는 것은 (4)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

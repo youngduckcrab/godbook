@@ -11,7 +11,7 @@ requires: [euclidean-metric-on-rn, open-set-in-metric-space, compact-space, cont
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Dense Subsets 절, 보조정리 sob_denselem2 (sobolev.tex:538–569)"
+    loc: "Dense Subsets 소절, 보조정리 sob_denselem2 (sobolev.tex:538–569)"
     checked: original
     note: "출처는 함수를 0 으로 늘인 뒤 매끄러운 함수와 합성곱한 것이 폐포가 콤팩트인 열린집합에서 원래 함수로 수렴한다는 것을 소볼레프 공간에서 말한다. (2)의 (iii)은 도함수가 없고 차이를 절댓값의 적분으로 재는 경우이다. 리만 적분가능한 함수에 맞춘 진술과 (1)–(5)의 증명은 이 사이트에서 썼다."
 status: reviewed

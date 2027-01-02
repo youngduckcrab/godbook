@@ -11,9 +11,9 @@ requires: [conservation-law, burgers-equation, integrable-functions-continuous-i
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Rankine-Hugoniot 절의 예 eggNonEquiv, shock_waves.tex:490–527; 존재와 유일성의 예, shock_waves.tex:537–611"
+    loc: "Rankine-Hugoniot 절의 예 eggNonEquiv, shock_waves.tex:504–535; 존재와 유일성의 예, shock_waves.tex:537–611"
     checked: original
-    note: "(2)의 두 해와 (3)의 발상을 확인한 곳이다. 출처의 eggNonEquiv 는 버거스 방정식에 u 를 곱해 v = u²/2 의 보존법칙을 만들고 충격파의 속도가 다르다는 것을 보인다. 여기서는 v = u² 으로 두어 유량함수의 계수가 다르다."
+    note: "(2)의 두 해와 (3)의 발상을 확인한 곳이다. 출처의 eggNonEquiv 는 버거스 방정식에 u 를 곱해 v = u²/2 의 보존법칙을 만들고 충격파의 속도가 다르다는 것을 보인다. 여기서는 v = u² 으로 두어 유량함수의 계수가 다르다. 548–607행의 예는 (2)의 두 해 말고도 0 부터 r 까지는 희박파, r 에서 1 까지는 계단인 해의 족(0 ≤ r ≤ 1)을 적는다."
   - ref: ketcheson-leveque-delrazo-riemann-problems
     loc: "Burgers 노트북, An unphysical weak solution 절, 칸 22"
     checked: original

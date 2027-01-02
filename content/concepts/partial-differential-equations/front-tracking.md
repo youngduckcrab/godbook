@@ -13,9 +13,9 @@ sources:
   - ref: venkatesh-front-tracking
     loc: "2.2 절, Theorem 2.4 (p.9–11), Lemma 3.1 과 Definition 3 (p.11–12)"
     checked: original
-    note: "출처는 유량함수가 자리에도 기대는 방정식을 다루고, 볼록한 유량함수에서 충돌마다 파면 하나가 남아 충돌이 유한 번이라는 것과 조각마다 일차인 유량함수의 계단 모양 해를 말한다. 이 항목은 유량함수가 미지함수만의 꺾은선이고 볼록하지 않아도 되는 경우이다. 전변동과 파면의 개수를 함께 쓰는 (3)의 셈은 이 사이트에서 썼다."
+    note: "출처는 유량함수가 자리에도 기대는 방정식을 다루고, 볼록한 유량함수에서 충돌마다 파면 하나가 남아 충돌이 유한 번이라는 것과 조각마다 일차인 유량함수의 계단 모양 해를 말한다. Theorem 2.4 에는 전변동이 시각에 따라 늘지 않는다는 것도 들어 있고 (4)에 해당한다. 이 항목은 유량함수가 미지함수만의 꺾은선이고 볼록하지 않아도 되는 경우이다. 전변동과 파면의 개수를 함께 쓰는 (3)의 셈은 이 사이트에서 썼다."
   - ref: bressan-conservation-laws-past-and-future
-    loc: "3. Front tracking approximations (p.13–14)"
+    loc: "3 Approximation methods 절의 셋째 항목 Front tracking approximations (p.13–14)"
     checked: original
     note: "출처는 연립방정식의 파면 추적을 설명하고, 파면의 개수가 한없이 늘지 않게 하는 장치를 둔다."
 status: reviewed
