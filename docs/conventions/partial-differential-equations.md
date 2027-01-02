@@ -58,7 +58,7 @@
 - 동역학계 입문의 E_T(`omega-limit-set`, 뒤쪽 해의 자취)는 여기의 띠 E_T 와 다르다. 수치해석 입문의 **격자비** r, 간격 h(자리)와 k(시각), **이산 최대 원리**(`explicit-scheme-for-the-heat-equation` (2))는 차분법의 말이다.
 - **공명**·**정상 진동**·**진폭**(`forced-string-and-resonance`), **정상상태**·**열원**(`inhomogeneous-heat-equation-on-an-interval`), **영향**·**의존 구간**(`domain-of-dependence`), **줄의 해**(`vibrating-string` — 두 번 연속미분가능한 해만).
 - **같은 이름의 다른 정리**:
-  - **티호노프의 유일성 정리**(`tychonoff-uniqueness-theorem`, \|u\| ≤ Ae^{ax²} 인 열방정식의 해)는 곱공간의 티호노프 정리(이 사이트에 없다)와 다르다. 늘 "유일성 정리"까지 적는다.
+  - **티호노프의 유일성 정리**(`tychonoff-uniqueness-theorem`, \|u\| ≤ Ae^{ax²} 인 열방정식의 해)는 곱공간의 티호노프 정리(일반형은 이 사이트에 없고, 번호의 집합이 정렬집합인 꼴만 함수해석 `compactness-of-a-product-over-a-well-ordered-set` 에 있다)와 다르다. 늘 "유일성 정리"까지 적는다.
   - **조화함수의 리우빌 정리**(`liouville-theorem-for-harmonic-functions`)는 복소해석의 `liouville-theorem`(정함수), 리우빌의 근사 정리(초월수), 스투름–리우빌과 다르다.
   - **조화함수의 제거가능 특이점**(`removable-singularity-of-harmonic-functions`)은 복소해석 2 의 `riemann-removable-singularity-theorem` 과 다르고, 조건이 유계보다 약하다(\|u\| 가 ln(1/‖x − p‖) 보다 작게 커지기만 하면 된다).
   - **푸앵카레 부등식**(`poincare-inequality-on-a-square`)은 푸앵카레 보조정리(미분형식)와 다르다.

@@ -68,6 +68,7 @@
 - **흐름**: 정의역 𝒟_X 는 동역학계 입문의 𝒲_f(`flow-of-an-autonomous-system`)처럼 시각이 앞이다. 그 강의의 φ_x, I_x 가 여기의 θ_x, J_x 이다. 잇는 것은 `flow-on-a-manifold` (9).
 - **평탄**: 가군 2 의 평탄 가군·평탄 표시와 다르다. **완비**: 완비 통계량과 다르다. **겹수**: 딘킨 도형의 변의 겹수와 다르다. **접속**: 특수함수 입문의 접속 공식(connection formula)과 다르다. **평행**: 유클리드 평면기하의 평행한 직선, 매트로이드의 평행한 원소와 다르다.
 - **감는 쌍**은 토러스의 고리의 것이고 평면의 감는 수와 다르다.
+- **매끄러운 다양체**(`smooth-manifolds.md`): 차트로 정한 다양체의 리만 계량·부피형식 dV_g·발산은 `riemannian-volume-form` 에 있고 접속과 측지선은 없다. 접다발 TM 은 두 강의에 따로 있다(`tangent-bundle-of-a-manifold`, `tangent-bundle-of-an-abstract-manifold`). 그 강의의 **지수사상**은 리 군의 것(`exponential-map-of-a-lie-group`)이고 측지선의 지수 사상과 잇는 진술이 없다.
 
 ## 새로 있는 도구
 

@@ -128,6 +128,7 @@
 - **E**: 멱등행렬 E, 부분집합 E, 부분가군 E_k(M), 확대의 가운데 가군 E, 바에르 조건의 가군 E.
 - **N**: 가군과 클라인 병 모양 복합체(`universal-coefficient-examples` (2)). **π**: 표준 준동형 π_Q, π_k, 외대수의 π.
 - **ε**: 전사 R^m → M(`finitely-presented-module`)과 짧은 완전열의 이름(8단원).
+- **대수적 위상수학**(`algebraic-topology.md`): 유한 자유 표시로 정한 Tor 를 거기서도 쓴다. 코호몰로지의 보편 계수 정리는 `universal-coefficient-theorem-for-cohomology`, 퀴네트 정리는 `algebraic-kunneth-theorem` 이고 이 강의의 `universal-coefficient-theorem` 은 호몰로지의 것이다.
 
 ## 증명되어 번호로 인용하는 것
 

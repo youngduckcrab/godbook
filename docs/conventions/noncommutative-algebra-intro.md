@@ -81,6 +81,7 @@
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: I_GA(`invariants-and-norm-map`)는 가군의 부분군이고 여기의 증강 아이디얼 I_G 와는 그 항목의 (7)이 잇는다. 그 강의의 노름 Nm_G 는 군의 원소에 걸친 합(곱 표기에서는 곱)이고 축소 노름이 아니다. 확대의 류 [E] 는 H² 의 원소이고 브라우어 군의 류 [A] 와 글자만 같다. **교차곱**·**순환 대수**(`cyclic-algebras` (4)가 사원수 대수와 잇는다)와 Ker Br(η) 는 그 강의에 있다. 번사이드의 이름이 붙은 정리가 하나 더 있다(`burnside-normal-p-complement-theorem`).
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **단순 미분환**(`simple-differential-ring`)은 미분 아이디얼이 {0} 과 전체뿐인 가환환이고 여기의 단순환과 다르다. **환의 미분**(`derivation-of-a-ring`)은 가환환에서만 정했다.
 - 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: [M : S] 는 단순가군이 **조성열**에 나타나는 횟수이고, 그 강의의 mult_X(M)(`krull-schmidt-theorem`)은 직기약가군이 **직합**에 나타나는 횟수이다. M 이 반단순일 때가 아니면 mult_S(M) < [M : S] 일 수 있다.
+- **대수적 위상수학**(`algebraic-topology.md`)의 **교차곱** a × b(코호몰로지류)와 **호몰로지 교차곱**은 교차곱 대수(`crossed-product-algebra`)와 관계없다.
 
 ## 번호로 인용할 만한 사실
 

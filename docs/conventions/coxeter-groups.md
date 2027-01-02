@@ -97,6 +97,7 @@
 - **len**: 기호열의 길이, 바일 군의 길이, 가군의 길이 len_R M 과 같은 이름이다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 브루하트 순서의 **올림 성질**과 그 강의의 준동형의 **올림**(`finitely-generated-projective-module`)은 다르다.
 - 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: 그 강의의 s_i(`reflections-on-dimension-vectors`)는 ℤ^{Q₀} 위의 사상이고 σ_iQ 는 화살표를 뒤집은 퀴버라 기하 표현의 σ_i 가 아니다. m_ij 는 화살표의 수이고 m(i, j) 가 아니다. **콕세터 변환**과 **콕세터 함자**(`coxeter-functors`)는 그 강의에 있다.
+- **매끄러운 다양체**(`smooth-manifolds.md`)의 **푸앵카레 다항식**은 드람 코호몰로지의 차원을 계수로 하는 다항식이고 길이로 정하는 여기의 것과 이름만 같다.
 
 ## 증명되어 번호로 인용하는 것
 

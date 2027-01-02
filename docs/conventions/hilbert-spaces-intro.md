@@ -70,6 +70,7 @@
 - 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: 𝐋²(Ω)(`l2-space-of-an-open-set`)는 C_c(Ω) 의 완비화이고 𝐋²([a, b]) 와 다른 완비화이다. Ω = (a, b) 에서는 `sobolev-functions-on-an-interval` (1)이 둘을 잇는다. 미분동형 T 의 당김 **T^\*** 는 수반작용소가 아니다. 𝖬_g, 𝖬_A, 𝖬_{g(u)} 는 유계 함수를 곱하는 작용소이고 수열공간의 𝖬_a 와 다르다. 거기의 고윳값 λ_k(Ω), μ_k(Ω) 는 작은 것부터 세고 무한히 커진다.
 - 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: **수반 상태**(`adjoint-state`)는 a(v, q) = J(v) 를 만족하는 벡터이고 수반작용소가 아니다. 미지의 벡터가 첫째 자리에 있는 랙스–밀그램 정리는 그 강의의 `differentiable-family-of-weak-problems` (1)에 있다.
 - 함수해석(`functional-analysis.md`)과 겹치는 것: 그 강의는 𝓛(X, 𝕂) 를 X′, (T′ψ)(x) = ψ(Tx) 인 쌍대작용소를 **T′** 로 쓴다. 여기의 `self-adjoint-operator`, `hilbert-space-adjoint`, `compact-operator` 의 T′ 은 둘째 작용소이다. 표준 사상 J_X 는 완비화의 J 가 아니다. 고른 유계 원리·열린 사상·닫힌 그래프·한–바나흐 정리는 여기의 것이 가분, 그 강의의 `three-principles-of-banach-spaces`, `norm-preserving-extension-theorem` 이 정렬 가분인 공간의 것이다. 프레드홀름 양자택일은 여기가 힐베르트 공간, `fredholm-alternative-in-a-banach-space` 가 바나흐 공간의 것이다. 바나흐 공간의 작용소의 스펙트럼이 공집합이 아니라는 것은 `spectral-radius-in-a-banach-algebra` (1)에 있다. 𝖬(Z)(`invariant-positive-functional`)는 양의 범함수의 집합이고 곱셈 작용소가 아니다.
+- 측도론적 확률론(`measure-theoretic-probability.md`)과 겹치는 것: 분포함수의 **약한 수렴**(`weak-convergence-of-distribution-functions`)은 벡터의 약한 수렴과 다른 말이다. 그 강의의 𝓛²(P)(`lp-seminorm-on-a-probability-space`)는 함수의 집합이고 동치류를 잡지 않으므로 이 강의의 힐베르트 공간이 아니다. ⟨M⟩_n 은 예측가능한 이차변동이고 내적이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -79,6 +79,7 @@
 - 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: **약한 도함수·약한 해**의 "약한"은 약한 극소와 관계없다. 경계값의 에너지 𝓔(g)(`boundary-values-of-finite-energy`)는 초과함수 𝓔_L 이 아니다.
 - 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: 그 강의의 **라그랑지언** Λ(t, v, w)(`lagrangian-of-a-state-equation`)는 상태방정식을 제약으로 본 것이고, 적분하는 함수 L 이 아니다.
 - 함수해석(`functional-analysis.md`)과 겹치는 것: 여기의 사전식 최소점(`discrete-minimizers`)은 좌표가 유한 개이고, 그 강의의 것(`compactness-of-a-product-over-a-well-ordered-set` (2))은 좌표의 번호가 정렬집합이다.
+- 측도론적 확률론(`measure-theoretic-probability.md`)과 겹치는 것: 그 강의의 **절대연속**(`radon-nikodym-theorem`)은 측도 사이의 말이고 구간 위의 함수의 절대연속이 아니다. **토넬리의 정리**는 그 강의의 `tonelli-fubini-theorem` (1)이다.
 
 ## 증명되어 번호로 인용하는 것
 

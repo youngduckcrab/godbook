@@ -74,6 +74,7 @@
 - 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **로지스틱 방정식**(`logistic-growth-equation`)은 미분방정식이고 로지스틱 사상과 다르다. **M 안에서 안정**(`population-equation-in-product-form` (5))은 처음 점을 M 에서만 고르는 더 약한 말이다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 다양체 위의 벡터장의 흐름(`flow-on-a-manifold`)은 기호가 다르다. 여기의 φ_x, I_x, 𝒲_f 가 거기의 θ_x, J_x, 𝒟_X 이고 시각이 앞인 것은 같다. ℝⁿ 의 열린집합에서는 (9)에 의해 같은 것이다.
 - 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: **균등 안정**(`uniform-stability`)은 표본의 한 자리를 바꿔도 손실이 조금만 바뀐다는 학습 방법의 성질이고 평형점의 안정과 다르다.
+- 매끄러운 다양체(`smooth-manifolds.md`)와 겹치는 것: 추상 다양체 위의 **흐름** θ_t 는 `flow-on-an-abstract-manifold` 에 있다.
 
 ## 증명되어 번호로 인용하는 것
 

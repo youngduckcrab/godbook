@@ -154,7 +154,7 @@
 - `superhedging-duality` 는 차익거래가 없고 **Db > 0 인 포트폴리오가 있을 때**이다. 여러 시기의 것(`superhedging-in-several-periods`)에서는 자산 0 이 그 일을 하므로 차익거래가 없다는 가정뿐이다.
 - `fundamental-theorem-one-period` (1)의 상태가격은 합이 1 이 아니다. 확률로 바꾸는 (2)는 모든 상태에서 R 을 주는 비용 1 의 포트폴리오가 있을 때, (3)은 보수가 모두 양수인 포트폴리오가 있을 때이다.
 - `internal-rate-of-return` (1)은 부호가 한 번 바뀔 때만이다. 두 번 바뀌면 둘이거나 없을 수 있다((4)).
-- 두브 분해의 부호: 여기는 U = M − A 이다. 하방 마팅게일에 M + A 로 적는 문헌과 A 의 부호가 반대이다.
+- 두브 분해의 부호: 여기는 U = M − A 이다. 하방 마팅게일에 M + A 로 적는 문헌과 A 의 부호가 반대이다. 측도론적 확률론의 `doob-decomposition`(무한 시각)이 X = M + A 꼴이다.
 - `optimal-stopping-in-finite-time` 과 `snell-envelope` 를 확률이 0 인 점이 있는 공간이나 무한 시각에 쓰지 않는다.
 - `american-option-price` 는 완비 시장에서만이다. `early-exercise` 는 배당이 없고 S_t ≥ 0 일 때이며, (1)과 (2)는 자산 0 의 가격이 줄지 않을 때이다. 미국형 풋은 이자가 있으면 유럽형보다 비쌀 수 있다.
 - `barrier-and-lookback-options` 는 ud = 1 일 때의 식이다. 일반의 u, d 에서는 `path-dependent-claims` (1)로 셈한다.
@@ -164,3 +164,4 @@
 - `utility-maximization-in-a-finite-market` (1)은 최적인 것이 있다고 말하지 않는다. 있다는 것은 (2)의 가정에서이다.
 - `kelly-criterion` (2)(3)은 n 마다 다른 확률공간 위의 확률의 극한이다. 확률 1 로 수렴한다는 말이 아니다.
 - 위험측도의 부호와 수준: 문헌은 이득 X 에 ϱ(−X) 꼴로 적거나 작은 α 를 쓰기도 한다. 여기는 손실에 쓰고 α 가 1 에 가깝다. 기대부족액은 "VaR 를 넘는 손실의 조건부 평균"과 늘 같지는 않다(`expected-shortfall` (3)의 둘째 항).
+- 측도론적 확률론(`measure-theoretic-probability.md`)과 겹치는 것: 무한 시각의 **상방 마팅게일**은 `filtration-and-martingale`, 두브 분해는 `doob-decomposition` 이고 부호가 여기와 반대이다.
