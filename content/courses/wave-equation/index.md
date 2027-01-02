@@ -5,8 +5,8 @@ summary: 소리와 막과 빛의 퍼짐을 나타내는 쌍곡형 방정식인 �
 level: grad
 order: 112
 track: 해석
-requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, differential-geometry-of-surfaces, differential-fields-and-elementary-integration, ordinary-differential-equations, fourier-transform-and-zeta, geometry-of-numbers-intro, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, special-relativity-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations, heat-equation]
-status: in-progress
+requires: [complex-analysis, fourier-series, symmetry-of-plane-and-space, discrete-probability, number-theory-3, language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, differential-geometry-of-surfaces, differential-fields-and-elementary-integration, ordinary-differential-equations, fourier-transform-and-zeta, geometry-of-numbers-intro, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, special-relativity-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations, heat-equation]
+status: complete
 planned_units: []
 ---
 

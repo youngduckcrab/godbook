@@ -61,7 +61,7 @@
 - **에너지**의 쓰임: `geodesics-as-extremals` 의 ½∫‖(𝐱∘c)′‖²(적분값), `hamiltonian-examples` (3)의 E(한 시각의 값), 뉴턴 방정식의 E(`newtonian-equation-and-energy`), 디리클레 에너지 𝔍₀, 파동방정식의 𝔈, 회로망의 En, 덧셈 에너지. 혼자 쓰지 않는다. 작용과 에너지는 W 의 부호가 다르다.
 - **퍼텐셜의 부호**: `least-action-for-newtonian-motion` 은 L = ½p² − W(y), y″ = −W′(y) 이고 `boundary-value-problems-by-minimization` 은 **L = ½p² + W(x, y), y″ = W_y** 이다. 두 항목의 사실을 섞을 때는 W 를 −W 로 바꾼다. 길이의 조건도 앞은 W″ ≤ k², 뒤는 W_yy ≥ −k² 이다.
 - **장**은 늘 "극값곡선의 장"으로 처음 쓴다. 벡터장, 체(field)와 다르다. **장의 곡선**은 y′ = p(x, y) 의 해이고 저절로 극값곡선이다. 야코비장은 `conjugate-points-from-a-family` 의 별칭이다.
-- **완전적분**(`jacobi-complete-integral`)은 매개변수 α 가 든 해밀턴–야코비 방정식의 해의 족이고 S_yα ≠ 0 이다. 적분값도 완전 형식도 아니다. **해**는 고전적 해(C²)뿐이고 점성해를 다루지 않는다.
+- **완전적분**(`jacobi-complete-integral`)은 매개변수 α 가 든 해밀턴–야코비 방정식의 해의 족이고 S_yα ≠ 0 이다. 적분값도 완전 형식도 아니다. **해**는 고전적 해(C²)뿐이고 점성해를 다루지 않는다(점성해는 강의 "1계 방정식과 보존법칙"에 있다).
 - **고르게 유계·동등연속**(`arzela-ascoli-on-an-interval`)은 닫힌구간의 실함수의 **열**에 대해 정한다. δ 는 점에도 번호에도 따르지 않는다. 한 함수의 고른 연속, 복소함수족의 국소 유계(`locally-bounded-family`)와 구별한다. 중심극한정리 쪽의 "고르게 유계인 항"은 일상말이다.
 - **고르게 초선형**은 이 사이트가 옮긴 말이고 β 가 u 에 무관해야 한다. −½k²u² 이 붙으면 초선형이 아니다(`functionals-without-coercivity` (3)). **사전식 최소점**(`discrete-minimizers` (2))은 콤팩트 집합에서 첫 좌표부터 최소로 고른 점이고, 그뢰브너 기저의 사전식 순서 ⪯_lex 를 정의에 쓰지 않는다.
 - **직접법**은 `existence-of-minimizers` 의 별칭과 역사에만 나온다. 수치해석 입문 6단원의 직접법(연립일차방정식)과 다르다.
