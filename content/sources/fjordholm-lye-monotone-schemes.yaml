@@ -1,0 +1,10 @@
+type: paper
+authors: [Ulrik S. Fjordholm, Kjetil O. Lye]
+title: "Convergence rates of monotone schemes for conservation laws for data with unbounded total variation"
+edition: arXiv:2010.07642v1
+year: 2020
+url: https://arxiv.org/abs/2010.07642
+arxiv: "2010.07642"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "2절의 쿠즈네초프 보조정리와 단조 방법의 오차 어림만 쓴다. 보조정리 1 은 다른 논문을 가리키고 증명하지 않으며, 보조정리 2 의 증명은 적혀 있다. PDF(17쪽, sha256 31d4f272a1ae62c5d905cd7917dbfbf0533aded216c90ac9bb269b786f79a2ab)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."
