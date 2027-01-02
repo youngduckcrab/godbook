@@ -5,10 +5,9 @@ summary: 영역에 작은 구멍을 뚫으면 그 영역에서 푼 방정식과 
 level: undergrad
 order: 103
 track: 해석
-requires: [sobolev-spaces-intro, hilbert-spaces-intro, partial-differential-equations, calculus-of-variations-intro, differential-forms-and-stokes, differential-topology-intro, differential-geometry-of-surfaces, ordinary-differential-equations, vector-calculus, improper-integrals, complex-numbers, mathematical-statistics-intro, multivariable-analysis-2, multivariable-analysis, metric-spaces-and-completeness, topology-intro, riemann-integral, series-and-power-series, linear-algebra-3, linear-algebra-2, linear-algebra, analysis-intro]
+requires: [sobolev-spaces-intro, hilbert-spaces-intro, special-functions-intro, partial-differential-equations, calculus-of-variations-intro, differential-forms-and-stokes, differential-topology-intro, differential-geometry-of-surfaces, ordinary-differential-equations, vector-calculus, improper-integrals, complex-numbers, mathematical-statistics-intro, multivariable-analysis-2, multivariable-analysis, metric-spaces-and-completeness, topology-intro, riemann-integral, series-and-power-series, linear-algebra-3, linear-algebra-2, linear-algebra, analysis-intro]
 status: in-progress
-planned_units:
-  - 쓰임
+planned_units: []
 ---
 
 얇은 판에 구멍을 하나 뚫어 무게를 줄이려고 합니다. 어디에 뚫어야 판이 가장 덜 약해질까요? 자리마다 구멍을 뚫어 보고 그때마다 방정식을 새로 풀 수도 있지만, 자리가 많으면 할 일이 너무 많습니다. 위상미분은 구멍이 없는 판에서 방정식을 두 번만 풀고, 그 두 해로 모든 자리의 답을 한꺼번에 어림하는 방법입니다. 이름의 '위상'은 구멍을 뚫으면 영역의 위상, 곧 구멍의 수가 바뀐다는 데서 왔습니다. 구멍의 수를 다루는 대수위상이나 미분위상의 이론을 미리 알 필요는 없습니다. 미분위상 입문에서는 매끄러운 범프 함수를 빌려 씁니다.
