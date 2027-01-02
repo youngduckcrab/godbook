@@ -67,6 +67,8 @@ Let $T > 0$ and let $g : \mathbb{R} \to \mathbb{R}$ be locally Lipschitz: for ev
 
 상수에서 출발한 해는 공간을 볼 필요가 없습니다. $y' = g(y)$를 풀면 됩니다. 비교 원리는 이 간단한 해를 자로 삼게 해 줍니다. 처음 온도가 $y(0)$ 이상이면 뒤의 온도도 $y(t)$ 이상입니다. 다만 유계 영역에서는 옆 경계에서도 자와 견주어야 합니다. 겉면을 차게 해 두면 아래쪽 자는 쓸 수 없습니다.
 
+이 정리는 이미 있는 해를 견줄 뿐입니다. 해가 있다는 것은 뒤의 [[mild-solutions-of-reaction-diffusion-equations|적분방정식의 해]]가 증명합니다.
+
 ## 증명
 
 :::idea

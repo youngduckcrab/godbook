@@ -158,6 +158,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 파동방정식 | [`wave-equation.md`](conventions/wave-equation.md) |
 | 슈뢰딩거 방정식 | [`schrodinger-equation.md`](conventions/schrodinger-equation.md) |
 | 1계 방정식과 보존법칙 | [`conservation-laws-and-hamilton-jacobi.md`](conventions/conservation-laws-and-hamilton-jacobi.md) |
+| 반응확산 방정식 | [`reaction-diffusion-equations.md`](conventions/reaction-diffusion-equations.md) |
 | 알고리즘 입문 | [`algorithms-intro.md`](conventions/algorithms-intro.md) |
 | 관계의 폐포와 불 대수 | [`boolean-algebra-and-relations.md`](conventions/boolean-algebra-and-relations.md) |
 
