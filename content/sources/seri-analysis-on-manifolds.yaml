@@ -1,0 +1,9 @@
+type: lecture-notes
+authors: [Marcello Seri]
+title: "Analysis on Manifolds"
+edition: "GitHub 저장소 mseri/AoM 의 커밋 5ad8c6f6fbdcdcccddd87579965fc149e11fb06b (2026-12-11) 에 있는 LaTeX 원고"
+year: 2026
+url: https://github.com/mseri/AoM
+access: open
+license: CC BY-NC-SA 4.0 (저장소의 LICENSE)
+note: "저자가 LaTeX 원고를 공개한 다양체 강의록이다. PDF 를 컴파일하지 않았으므로 쪽 번호가 없고, loc 는 '<절 제목>, <파일>.tex:<줄>'로 적는다. 정리 번호는 컴파일해야 정해지므로 쓰지 않는다. 차트로 정의한 다양체에서 시작해 접공간, 부분다양체, 리 군, 벡터장, 미분형식, 드람 코호몰로지의 호모토피 불변, 적분과 스토크스 정리를 다루고 부록에 프로베니우스 정리가 있다. 단위분할의 존재, 닫힌 부분군 정리, 차트로 다양체를 만드는 보조정리는 진술만 있고 증명이 없거나 연습문제이며, 프로베니우스 정리의 증명은 줄거리이다. 마이어–비토리스 열과 콤팩트 받침 코호몰로지는 없다. 리 미분을 카르탕 공식으로 정의한다. 비영리·동일 조건 라이선스이므로 문장과 그림을 옮기지 않고 위치만 인용한다. sha256: 1-manifolds.tex 23998a34a4218fc866a49392daccebcc4fb3e8aa283f4ecfafdf7efe952c61e2, 2-tangentbdl.tex fb4fe94a0c121d9e7a5f757de6016d53377a2a06dc16ae35ddb2e14356676000, 3-submanifolds.tex 3165cc0eb06feecb306d1ae171a0fa53b735ef24f492b2cfef5b3536aecf6eb8, 3b-liegroups.tex cfaf7f9ea6f6a5f1f602c2afbecd63b9d9b7736b6e0468e935b645b1dacd010e, 4-vectorfields.tex dceb813746eee8a81d13a0a47e511ed7f07fc0f2129c51ef0f2f66b33ff88bf0, 8-differentialforms.tex 15f75ab192e5f1d5bdb0e32c2c4535377ec52bf6ab567f7b3cfe018cee66021f, 9-cohomology.tex dbfe047d15377a957e451d341fa4e7901fafdc7717048f3e7247f2d667e5b7ac, 10-integration.tex 2e939778499067fb8082c6a574b09df667790b84154e0e18169111bed5446abb, appendices.tex 63155a3318d5ccb9503976562ebf6c70ea3b57b2a7dadeec5ce887d709814ce4."
