@@ -5,13 +5,12 @@ summary: 확률공간을 측도공간으로 놓고 독립과 조건부 기댓값
 level: grad
 order: 107
 track: 해석
-requires: [language-of-math, analysis-intro, number-theory-intro, topology-intro, linear-algebra, linear-algebra-2, riemann-integral, improper-integrals, multivariable-analysis, combinatorics-and-graphs, convexity-and-linear-programming, discrete-probability, central-limit-theorem, lebesgue-integration, ergodic-theory-intro]
+requires: [language-of-math, analysis-intro, number-theory-intro, topology-intro, linear-algebra, linear-algebra-2, riemann-integral, improper-integrals, multivariable-analysis, combinatorics-and-graphs, convexity-and-linear-programming, discrete-probability, central-limit-theorem, lebesgue-integration, ergodic-theory-intro, series-and-power-series]
 status: in-progress
 planned_units:
   - 조건부 기댓값
   - 마팅게일과 멈춤 시각
   - 마팅게일의 수렴
-  - 독립인 항의 급수와 강법칙
   - 분포의 수렴과 특성함수
   - 측도의 구성
   - 응용
