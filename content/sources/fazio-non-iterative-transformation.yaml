@@ -1,0 +1,10 @@
+type: paper
+authors: [Riccardo Fazio]
+title: "The Non-Iterative Transformation Method"
+edition: "arXiv:2003.07730v1 (2020년 3월 14일)"
+year: 2020
+url: https://arxiv.org/abs/2003.07730
+arxiv: "2003.07730"
+access: open
+license: CC BY 4.0 (arXiv 초록 쪽의 표시)
+note: "블라시우스 문제를 퇴퍼의 변환으로 초깃값 문제로 바꾸는 글이다. PDF 24쪽, 인쇄 쪽 = PDF 쪽. 해의 존재와 유일성의 증명은 없다."
