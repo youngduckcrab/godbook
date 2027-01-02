@@ -11,9 +11,9 @@ requires: [finite-differences-for-the-helmholtz-equation, five-point-scheme, num
 proof: full
 sources:
   - ref: gander-zhang-helmholtz-finite-differences
-    loc: "1절, p.2; 보조정리 2, p.6"
+    loc: "1절, p.2; 보조정리 2, p.6; 4절 식 (40), p.25"
     checked: original
-    note: "출처의 1절은 이산 방정식을 만족하는 푸리에 모드의 파수를 방향의 함수로 보고 본래의 파수와의 차를 위상차(phase difference)라 하며, 이것을 재는 일을 분산 해석(dispersion analysis)이라 부른다. 식은 1차원에서만 계산한다. (1)의 방향에 따른 전개, (2)의 9점 식의 어림, (4)의 칸의 수는 이 사이트에서 계산하고 증명했다."
+    note: "출처의 1절은 이산 방정식을 만족하는 푸리에 모드의 파수를 방향의 함수로 보고 본래의 파수와의 차를 위상차(phase difference)라 하며, 이것을 재는 일을 분산 해석(dispersion analysis)이라 부른다. 식은 1차원에서만 계산한다. p.25 에서는 파수를 (2/h)sin(kh/2) 로 바꾸어 1차원의 이산 파수를 본래의 파수와 같게 한다. 반례 '축 방향에 맞춘 파수는 대각선에서 어긋난다'가 쓰는 파수가 이것이다. (1)의 방향에 따른 전개, (2)의 9점 식의 어림, (4)의 칸의 수는 이 사이트에서 계산하고 증명했다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

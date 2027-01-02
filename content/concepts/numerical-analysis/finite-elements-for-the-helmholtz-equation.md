@@ -10,7 +10,7 @@ summary: "헬름홀츠 방정식을 약한 꼴로 적어 조각마다 일차인 
 requires: [galerkin-method-for-garding-forms, pollution-effect, helmholtz-equation-on-an-interval, interior-helmholtz-problem-and-resonance, exterior-problems-on-a-truncated-domain, finite-element-error-for-the-poisson-equation, linear-finite-elements-on-triangles, linear-finite-elements-on-an-interval, dirichlet-eigenvalues-of-a-bounded-open-set, complex-l2-and-sobolev-spaces, sobolev-functions-on-an-interval, sobolev-space-h1-zero, poincare-friedrichs-inequality, vanishing-boundary-values-criterion, approximation-on-smooth-domains, complex-valued-products-and-integration-by-parts, rank-nullity-over-a-field, distance-to-a-set, weak-derivative, cauchy-schwarz-inequality]
 sources:
   - ref: diwan-moiola-spence-coercive-formulations
-    loc: "2.1절 식 (2.3)–(2.5), 2.1.1절, p.3; Remark 2.4와 Remark 2.5, p.4"
+    loc: "2.1절 정의 2.1과 정의 2.2, p.2; 식 (2.3)–(2.5), 2.1.1절, p.3; Remark 2.4와 Remark 2.5, p.4"
     checked: original
     note: "출처는 임피던스 경계 조건의 문제를 갤러킨 방법으로 푸는 연립방정식 (2.4)와 파수를 넣은 노름 (2.5)를 적는다. 일차 요소에서 hk² 이 충분히 작으면 준최적이라는 결과를 1차원은 Ihlenburg 와 Babuška, 2·3차원은 Melenk 의 것으로 인용하고, 상대 오차는 1차원에서 hk^{3/2} 을 작게 하면 눌린다고 적는다. 이 항목의 (1)의 (ii)는 1차원의 준최적성을 상수를 드러내어 적은 것이다. 진술의 상수와 증명은 이 사이트에서 썼다."
 status: reviewed

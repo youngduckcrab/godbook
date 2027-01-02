@@ -1,0 +1,10 @@
+type: paper
+authors: [Matthew A. Nethercote, Raphaël C. Assier, I. David Abrahams]
+title: "Analytical methods for perfect wedge diffraction: a review"
+edition: arXiv:1905.10562v1 (2019년 5월 25일)
+year: 2019
+url: https://arxiv.org/abs/1905.10562
+arxiv: "1905.10562"
+access: open
+license: arXiv.org 비독점 배포 허락 (arXiv 의 표시. 문서 안에는 따로 허락 문구가 없다)
+note: "벽의 값이 0 이거나 법선 미분이 0 인 쐐기에 평면파가 부딪히는 문제를 조머펠트–말류지네츠, 위너–호프, 콘토로비치–레베데프 방법 등으로 풀고 견주는 해설 논문이다. 쪽수는 인쇄된 쪽 번호로 적으며 인쇄 쪽 = PDF 쪽이다. 쐐기의 두 면은 각이 ±θ_w 인 반직선이고 반평면은 θ_w = π 인 경우이다."

@@ -11,9 +11,9 @@ requires: [scattering-amplitude-and-cross-sections, exterior-problems-on-a-trunc
 proof: full
 sources:
   - ref: hyvonen-schatzle-inverse-born-scattering
-    loc: "2.1절 p.7"
+    loc: "3.1절 주의 3.1의 (ii) p.7"
     checked: original
-    note: "평면의 보른 근사의 자료에서 (1)과 같은 꼴의 등식을 상반 관계라 부르고 잡음을 거르는 데 쓴다. 정확한 진폭에 대한 여기의 증명은 이 사이트에서 썼다."
+    note: "평면의 보른 근사의 자료에서 (1)과 같은 꼴의 등식을 상반 관계라 부르고 잡음을 거르는 데 쓴다. 예시 '잰 값을 걸러 내기'는 이것과 같은 발상이다. 정확한 진폭에 대한 여기의 증명은 이 사이트에서 썼다."
   - ref: liu-sun-zhang-generalized-rellich
     loc: "3절 식 (3.20) p.8"
     checked: original
