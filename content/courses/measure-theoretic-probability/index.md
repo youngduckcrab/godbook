@@ -8,8 +8,6 @@ track: 해석
 requires: [language-of-math, analysis-intro, number-theory-intro, topology-intro, linear-algebra, linear-algebra-2, riemann-integral, improper-integrals, multivariable-analysis, combinatorics-and-graphs, convexity-and-linear-programming, discrete-probability, central-limit-theorem, lebesgue-integration, ergodic-theory-intro, series-and-power-series, complex-numbers, metric-spaces-and-completeness, complex-analysis, fourier-series, stirling-and-de-moivre-laplace, hilbert-spaces-intro, fourier-transform-and-zeta, set-theory-size-order-choice, stochastic-processes-intro]
 status: in-progress
 planned_units:
-  - 마팅게일과 멈춤 시각
-  - 마팅게일의 수렴
   - 응용
 ---
 
