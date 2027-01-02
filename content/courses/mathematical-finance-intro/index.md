@@ -7,8 +7,7 @@ order: 105
 track: 해석
 requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, series-and-power-series, combinatorics-and-graphs, discrete-probability, convexity-and-linear-programming, random-walks-and-electric-networks, stochastic-processes-intro, stirling-and-de-moivre-laplace, central-limit-theorem, partial-differential-equations, information-theory-intro, convex-optimization-intro, multivariable-analysis, number-theory-intro, topology-intro, metric-spaces-and-completeness, abstract-algebra, improper-integrals, numerical-analysis-intro]
 status: in-progress
-planned_units:
-  - 포트폴리오와 효용
+planned_units: []
 ---
 
 내일의 주가에 따라 받는 돈이 달라지는 계약이 있습니다. 이 계약의 오늘 가격은 얼마여야 할까요? 주가가 오를 확률을 알아야 답할 수 있을 것 같지만, 먼저 물어볼 수 있는 것이 하나 더 있습니다. 이미 거래되는 자산을 섞어 똑같은 돈을 받게 만들 수 있다면, 그 섞은 것의 가격과 계약의 가격은 같아야 하지 않을까요? 두 가격이 다르면 싼 것을 사고 비싼 것을 팔아 아무 위험 없이 돈을 남길 수 있기 때문입니다. 이런 거래를 차익거래라 하고, 수리금융의 많은 정리는 차익거래가 없다는 가정 하나에서 나옵니다.
