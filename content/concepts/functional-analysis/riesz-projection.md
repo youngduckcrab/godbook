@@ -11,9 +11,17 @@ requires: [spectrum-of-an-operator, banach-algebra, holomorphic-functional-calcu
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "6.2.2 Holomorphic calculus, 식 (6.2.10) (p.147)과 Theorem 6.9 (i)–(iii) (p.148)"
+    loc: "6.2.2 Holomorphic calculus, 식 (6.2.10) (p.147)과 Theorem 6.9 (i)–(iii) (p.148); 4.4.3절의 Theorem 4.10 (p.109)"
     checked: original
-    note: "이 항목은 출처의 함수 계산에 스펙트럼의 한 조각에서 1, 나머지에서 0 인 함수를 넣은 것이다."
+    note: "이 항목은 출처의 함수 계산에 스펙트럼의 한 조각에서 1, 나머지에서 0 인 함수를 넣은 것이다. Theorem 4.10 은 L² 에서 처음부터 x 까지 적분하는 작용소의 스펙트럼이 {0} 이고 고윳값이 없다는 것이다. '고립된 점이지만 고윳값이 아닌 경우'는 같은 식의 작용소를 연속함수의 공간에서 쓴다."
+  - ref: waterstraat-fredholm-operators
+    loc: "1.3절의 리스 사영의 구성과 Theorem 1.3.4 (p.18), 그 뒤의 문단 (p.19); Lemma 2.2.6 (p.28)"
+    checked: original
+    note: "(1)의 (i), (ii)와 (2)에 해당하는 진술이 있고, p.19 에서 리스 사영이라는 이름을 붙인다. 상이 유한차원이면 고립점이 고윳값이라는 문단은 (4), 자기수반작용소에 대한 Lemma 2.2.6 은 (5)와 겹친다. 출처는 정의역이 부분공간인 닫힌 작용소를 다루고 Theorem 1.3.4 와 Lemma 2.2.6 의 증명을 다른 책에 맡긴다."
+  - ref: thill-normed-star-algebras
+    loc: "(35.8) (p.151)"
+    checked: original
+    note: "정규작용소의 스펙트럼의 고립점이 고윳값이라는 것을 사영값 측도로 보인다. 자기수반인 경우가 (5)와 겹친다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

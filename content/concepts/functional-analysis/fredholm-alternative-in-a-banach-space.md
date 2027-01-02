@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "λ 가 고윳값이거나 λi − K 가 가역이라는 것에 해당하는 형식 진술이다. 쌍대작용소는 그 파일에 나오지 않는다. (1)과 (2)는 이 강의의 닫힌 상 정리와 리스 이론에서 얻는다."
   - ref: arcozzi-functional-analysis
-    loc: "Corollary 4.2 (p.98)"
+    loc: "Corollary 4.2 (p.98), Theorem 4.8 (i) (pp.106–107), 4.4.3절의 Theorem 4.10 (p.109)"
     checked: original
-    note: "가분 힐베르트 공간에서의 양자택일이다. 풀리는 조건과 쌍대방정식은 그 따름정리에 들어 있지 않다."
+    note: "가분 힐베르트 공간에서의 양자택일이다. 풀리는 조건과 쌍대방정식은 그 따름정리에 들어 있지 않다. Theorem 4.8 의 (i)은 적분작용소가 콤팩트라는 것으로 (4)의 (i)과 겹친다. Theorem 4.10 은 처음부터 x 까지 적분하는 작용소에 0 이 아닌 고윳값이 없다는 것이고, '늘 한 가지로 풀리는 방정식'의 작용소는 그것을 두 번 합성한 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

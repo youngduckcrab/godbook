@@ -11,9 +11,9 @@ requires: [normed-space, complete-metric-space, totally-bounded, compact-space, 
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "4.1.2, 콤팩트 작용소의 정의 (p.94), Theorem 4.1 과 증명 (pp.94–95), Theorem 4.2 (p.95)"
+    loc: "4.1.2, 콤팩트 작용소의 정의 (p.94), Exercise 4.1 (p.94), Theorem 4.1 과 증명 (pp.94–95), Theorem 4.2 (p.95)"
     checked: original
-    note: "(4)의 근거이다. 출처는 단위 공의 상이 콤팩트인 것으로 콤팩트 작용소를 정하고, 공간은 바나흐 공간이며, 선택을 자유롭게 쓴다. Theorem 4.2 는 반사적인 공간에서의 역이고, 출처의 증명은 첫 문장의 중간에서 끊겨 있다. 이 항목은 부분수열로 모순을 얻는 출처의 논법 대신 유한 개의 범함수로 노름을 어림하고, 역에는 쌍대공간이 가분이라는 가정을 드러낸다."
+    note: "(4)의 근거이다. 출처는 단위 공의 상이 콤팩트인 것으로 콤팩트 작용소를 정하고, 공간은 바나흐 공간이다. Exercise 4.1 은 ℓ² 의 곱셈 작용소가 콤팩트인 것과 곱하는 수열이 0 으로 가는 것이 같다는 문제이고, '좌표를 줄이는 작용소'가 그 한 경우이다. Theorem 4.2 는 반사적인 공간에서의 역이고, 출처의 증명은 첫 문장의 중간에서 끊겨 있다. 이 항목은 부분수열로 모순을 얻는 출처의 논법 대신 유한 개의 범함수로 노름을 어림하고, 역에는 쌍대공간이 가분이라는 가정을 드러낸다."
   - ref: blackadar-farah-absoluteness-for-analysts
     loc: "2.2.5 (p.6)"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "isCompactOperator_iff_isCompact_closure_image_closedBall (Analysis/Normed/Operator/Compact/Basic.lean:192)"
     checked: original
     note: "(3)의 (ii)에 해당하는 형식 진술이다. 거기서는 영벡터의 어떤 근방의 상이 콤팩트 집합에 들어가는 것으로 콤팩트 작용소를 정한다."
+  - ref: blackadar-farah-karagila-hilbert-spaces
+    loc: "7.1.1–7.1.3 (p.32)"
+    checked: original
+    note: "콤팩트 작용소의 여러 정의가 선택 공리 없이는 서로 같지 않을 수 있다고 적고, 유계집합의 상이 완전유계라는 것을 정의로 삼는다. 힐베르트 공간에서만 다룬다. (2)와 (3)이 정렬 가분을 가정하는 까닭과 관계가 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

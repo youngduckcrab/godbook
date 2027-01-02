@@ -17,7 +17,15 @@ sources:
   - ref: karagila-zornian-functional-analysis
     loc: "3.4 An open problem: Banach limits, Definition 41 (pp.18–19)"
     checked: original
-    note: "바나흐 극한의 정의이다. 예에서 같은 증명을 유계 실수열의 공간에 쓴다."
+    note: "바나흐 극한의 정의이다. '바나흐 극한을 다시 얻기'에서 같은 증명을 유계 실수열의 공간에 쓴다."
+  - ref: blackadar-farah-absoluteness-for-analysts
+    loc: "2.2.4, 2.2.6 (pp.6–7)"
+    checked: original
+    note: "가분인 C*-대수의 상태공간이 약*위상에서 콤팩트 거리화 가능 공간이라는 보조정리이다. 대수가 가환이면 콤팩트 거리공간 위의 연속함수의 대수이고, 이때가 (2)의 가분인 경우의 복소수 꼴이다. 출처도 선택 공리를 쓰지 않는다."
+  - ref: thill-normed-star-algebras
+    loc: "(25.7) (p.97), (26.3) (p.100), (26.10), (26.11) (p.102)"
+    checked: original
+    note: "단위원이 있는 바나흐 *-대수의 양의 범함수가 연속이라는 것, 그 노름이 단위원에서의 값이라는 것, 상태를 포함하는 더 넓은 집합이 약*위상에서 콤팩트라는 것이다. 연속함수의 대수의 경우가 (2)와 겹친다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

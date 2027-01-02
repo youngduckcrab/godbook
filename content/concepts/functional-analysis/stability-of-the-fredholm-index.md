@@ -18,6 +18,10 @@ sources:
     loc: "Theorem 1.2.17, Theorem 1.2.18 (p.15)"
     checked: original
     note: "작은 섭동에서 핵의 차원과 상의 여차원이 늘지 않고 지표가 같다는 것과, 콤팩트한 섭동에서 지표가 같다는 것의 진술이다. 출처는 닫힌 작용소에 대하여 적고 증명은 다른 책에 맡긴다."
+  - ref: arcozzi-functional-analysis
+    loc: "Theorem 6.1 (2)와 그 뒤의 예 (pp.136–137)"
+    checked: original
+    note: "교환하는 두 원소의 곱이 가역이면 둘 다 가역이라는 것이다. (1)의 (iii)은 가역을 프레드홀름으로 바꾼 것이다. 교환하지 않으면 안 된다는 것을 출처는 두 밀기로 보이고, 이 항목은 '합성만 프레드홀름인 경우'에서 짝수 번째 좌표를 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

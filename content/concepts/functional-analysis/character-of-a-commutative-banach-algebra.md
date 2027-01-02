@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "(1), (3)–(6)에 해당한다. 출처의 대수에는 단위원이 없을 수 있다. 출처는 극대 아이디얼의 존재를 선택 공리에서 얻고, 이 항목은 정렬된 조밀한 집합을 따라 값을 차례로 정해서 얻는다."
   - ref: arcozzi-functional-analysis
-    loc: "6.4절의 Lemma 6.3, 6.4, Corollary 6.2, Lemma 6.5, Corollary 6.3 (p.154), Theorem 6.11, 6.12 (p.156), Theorem 6.13, 6.14 (pp.157–158), Theorem 6.15 (p.158)"
+    loc: "6.4절의 Lemma 6.3, 6.4, Corollary 6.2, Lemma 6.5, Corollary 6.3 (p.154), 6.4.2절 (p.155), Theorem 6.11 (p.156), 6.12 (pp.156–157), Theorem 6.13, 6.14 (pp.157–158), Theorem 6.15 (p.158)"
     checked: original
-    note: "Theorem 6.11은 (2)의 몫대수에 해당하고 완비성은 따로 말하지 않는다. Theorem 6.13–6.15가 (1), (4), (5), (6)에 해당한다."
+    note: "Theorem 6.11은 (2)의 몫대수에 해당하고 완비성은 따로 말하지 않는다. Theorem 6.13–6.15가 (1), (4), (5), (6)에 해당한다. 6.4.2절은 연속함수의 대수에서 한 점의 값을 다루고 '점에서의 값'과 같은 대상이다."
   - ref: blackadar-farah-absoluteness-for-analysts
     loc: "2.3.10 앞의 문단 (p.9), 3.1.1 (p.12)"
     checked: original

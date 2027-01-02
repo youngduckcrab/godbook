@@ -18,6 +18,10 @@ sources:
     loc: "Analysis/Convex/KreinMilman.lean:95 (closure_convexHull_extremePoints)"
     checked: original
     note: "(6)에서 쓰는 크레인–밀만 정리의 형식 증명이다."
+  - ref: acosta-babb-exploring-convexity
+    loc: "Definition 2 (p.2), Proposition 6 (p.3), p.3 의 평면의 예, Theorem 8, Example 9 (p.4)"
+    checked: original
+    note: "단위 구면에 선분이 없는 노름공간을 엄격 볼록이라 부른다. 내적공간과 1 < p < ∞ 인 Lᵖ 공간이 고르게 볼록하다는 진술이 (5)의 배경이고, Lᵖ 의 경우의 증명은 다른 책을 가리킨다. ℓ^∞ 가 엄격 볼록이 아니라는 Example 9 와, 평면에서 노름을 바꾸면 단위 공이 정사각형이 된다는 p.3 의 설명은 '평면에서 보는 세 공'과 같은 대상을 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

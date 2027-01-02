@@ -14,6 +14,14 @@ sources:
     loc: "isFredholm_tfae, isFredholm_iff_exists_isQuasiInverse, FredholmPackage.quasiInverse (Analysis/Normed/Operator/Fredholm/Basic.lean:350, 375, 208)"
     checked: original
     note: "프레드홀름인 것과 유한 계수의 오차로 역이 되는 작용소가 있는 것이 같다는 형식 진술과, 분해에서 그런 작용소를 만드는 정의이다. 준역이라는 이름은 거기의 quasi-inverse 를 옮긴 것이다. 그 진술의 오차는 유한 계수이고, 오차가 콤팩트 작용소인 (c)와 (d)는 이 강의의 리스 이론에서 얻는다."
+  - ref: waterstraat-fredholm-operators
+    loc: "Theorem 3.2.1 의 증명 (p.34)"
+    checked: original
+    note: "본질 스펙트럼이 작은 섭동에서 크게 늘지 않는다는 것을, 유계 작용소의 대수를 콤팩트 작용소의 아이디얼로 나눈 대수(칼킨 대수)로 옮겨 보인다. 이 대수에서 가역인 것을 작용소의 말로 쓴 것이 (2)의 (c)이다."
+  - ref: arcozzi-functional-analysis
+    loc: "6.1.1절의 밀기의 예 (p.136)"
+    checked: original
+    note: "ℓ²(ℕ) 의 두 밀기를 한쪽 순서로 합성하면 항등함수이고, 다른 순서로 합성하면 항등함수에서 첫 좌표의 사영을 뺀 것이라는 계산이다. '두 밀기는 서로의 준역이다'의 p = 2 인 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

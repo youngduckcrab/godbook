@@ -10,9 +10,9 @@ summary: 핵이 유한차원이고 상이 닫혀 있으며 상의 여차원이 �
 requires: [normed-space, banach-space, well-orderably-separable-space, space-of-bounded-operators, linear-maps-over-a-field, matrices-and-linear-maps-over-a-field, quotient-module, dimension-over-a-field, internal-direct-sum-of-submodules, complemented-subspace, compact-operator, adjoint-between-banach-spaces, hilbert-space, hilbert-space-adjoint, norms-on-finite-dimensional-spaces, rank-nullity-over-a-field, riesz-theory-of-compact-operators, closed-range-theorem, closed-sets-selection-theorem, three-principles-of-banach-spaces, separable-normed-space, orthogonal-decomposition-of-a-hilbert-space]
 sources:
   - ref: waterstraat-fredholm-operators
-    loc: "Definition 1.2.14 (p.14), Lemma 1.2.15 (p.15)"
+    loc: "Definition 1.2.14 (p.14), Lemma 1.2.15, Example 1.2.16 (p.15), Theorem 1.3.5 (p.19)"
     checked: original
-    note: "핵이 유한차원이고 상의 여차원이 유한하다는 정의와 지표, 상이 저절로 닫혀 있다는 것의 근거이다. 출처는 정의역이 부분공간인 닫힌 작용소를 다루고 닫힌 상을 정의에 넣지 않는다. 이 항목은 온 공간에서 정한 유계 작용소만 다루고, 공간에 가정이 없어도 쓸 수 있게 닫힌 상을 정의에 넣는다."
+    note: "핵이 유한차원이고 상의 여차원이 유한하다는 정의와 지표, 상이 저절로 닫혀 있다는 것의 근거이다. 출처는 정의역이 부분공간인 닫힌 작용소를 다루고 닫힌 상을 정의에 넣지 않는다. 이 항목은 온 공간에서 정한 유계 작용소만 다루고, 공간에 가정이 없어도 쓸 수 있게 닫힌 상을 정의에 넣는다. Example 1.2.16 은 연속함수를 미분하는 작용소의 지표가 1 이라는 계산이다. Theorem 1.3.5 는 분해작용소가 콤팩트인 닫힌 작용소에서 λ 를 뺀 것이 모두 지표가 0 인 프레드홀름 작용소라는 것으로, (3)과 가까운 진술이다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "ContinuousLinearMap.IsFredholm, IsFredholm.nonempty_fredholmPackage (Analysis/Normed/Operator/Fredholm/Basic.lean:123, 329)"
     checked: original

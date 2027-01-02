@@ -13,11 +13,11 @@ sources:
   - ref: thill-normed-star-algebras
     loc: "§14의 (14.3), (14.4) (pp.43–44), (14.12) (p.46), (14.15) (p.46), (14.21) (p.47), §15의 (15.11) (pp.51–52)"
     checked: original
-    note: "정의와 (1), (4)에 해당한다. 출처는 단위원이 없는 대수도 다루고 곱셈적 범함수가 충분히 많다는 것을 선택 공리에서 얻는다."
+    note: "정의와 (1), (4)에 해당한다. (15.11)의 증명도 (4)처럼 유한 개의 함수에 저마다의 켤레를 곱해서 더한다. 출처는 단위원이 없는 대수도 다루고 곱셈적 범함수가 충분히 많다는 것을 선택 공리에서 얻는다."
   - ref: arcozzi-functional-analysis
     loc: "6.4절의 Theorem 6.10 (p.155), Theorem 6.14 (pp.157–158), Theorem 6.15 (p.158), 6.4.5절 (p.159)"
     checked: original
-    note: "(1), (2)와 (4)에 해당한다. Theorem 6.10은 연속함수의 대수의 극대 아이디얼이 한 점에서 0 인 함수의 아이디얼이라는 것이고, 이 항목의 (4)와 같이 유한 개의 함수의 절댓값의 제곱을 더해서 증명한다."
+    note: "(1), (2)와 (4)에 해당한다. Theorem 6.10은 연속함수의 대수의 극대 아이디얼이 한 점에서 0 인 함수의 아이디얼이라는 것이고, 콤팩트성으로 고른 유한 개의 함수를 더해 영점이 없는 함수를 만들어 증명한다. 출처는 더하기 전에 저마다 잘라내는 함수를 곱하고, 이 항목의 (4)는 켤레를 곱한다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean:117 spectrum.gelfandTransform_eq"
     checked: original

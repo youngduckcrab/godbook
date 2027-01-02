@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "출처의 Theorem 56 은 선택 공리 아래에서 국소볼록공간의 공집합이 아닌 콤팩트 볼록집합에 극점이 있다는 진술이다. Theorem 57 과 Theorem 58 은 이 진술을 아무 가정 없이 모든 경우에 쓰면 바나흐–알라오글루 정리와 함께 선택 공리가 나온다는 것을 보인다. 이 항목은 점을 가르는 범함수의 집합을 정렬할 수 있다는 가정을 진술에 적고, 초른의 보조정리 대신 사전식 최소점을 쓴다."
   - ref: mathlib4-banach-spaces-and-algebras
-    loc: "Analysis/Convex/KreinMilman.lean:63 (IsCompact.extremePoints_nonempty)"
+    loc: "Analysis/Convex/KreinMilman.lean:63 (IsCompact.extremePoints_nonempty), Analysis/Convex/Extreme.lean:64 IsExtreme, :71 Set.extremePoints"
     checked: original
-    note: "극점의 존재의 형식 증명이다. 집합이 볼록이라고 가정하지 않고, 가장 작은 닫힌 극집합을 초른의 보조정리로 얻는다."
+    note: "극점의 존재의 형식 증명이다. 집합이 볼록이라고 가정하지 않고, 공집합이 아닌 닫힌 극집합 가운데 극소인 것을 초른의 보조정리로 얻는다. Extreme.lean 에 극집합과 극점의 형식 정의가 있다."
   - ref: bachir-krein-milman-ky-fan
-    loc: "1절 서론 (p.2)"
+    loc: "1절 서론 (p.2), Remark 4 (p.15)"
     checked: original
-    note: "극점의 정의와 크레인–밀만 정리의 진술이 있다."
+    note: "극점의 정의와 크레인–밀만 정리의 진술이 있다. Remark 4 는 국소볼록이 아닌 위상벡터공간에는 극점이 없는 공집합이 아닌 콤팩트 볼록집합이 있을 수 있다고 적고 로버츠의 논문을 가리킨다. 이 항목이 범함수가 점을 가른다고 가정하는 것과 관계가 있다."
   - ref: bachir-daniilidis-trace-convexity
     loc: "1절 Introduction (p.2)"
     checked: original

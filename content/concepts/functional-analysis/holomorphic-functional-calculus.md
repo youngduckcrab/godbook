@@ -11,7 +11,7 @@ requires: [banach-algebra, spectral-radius-in-a-banach-algebra, homology-form-of
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "6.2.2 Holomorphic calculus, 식 (6.2.10) (p.147), Theorem 6.9 (i)–(iv) (p.148, 증명 pp.148–150)"
+    loc: "6.2.2 Holomorphic calculus, 식 (6.2.8)–(6.2.10) (p.147), Theorem 6.9 (i)–(iv) (p.148, 증명 pp.148–150)"
     checked: original
     note: "(1)의 정의와 (2), (3)의 (ii), (4), (5)에 해당한다. 출처의 (ii)의 증명은 서로 안팎에 있는 두 고리와 분해 등식을 쓴다. 이 항목은 코시 공식으로 한 함수를 풀어 쓰고 적분의 순서를 바꾼다. (iii)과 (iv)의 증명의 뼈대는 출처와 같다."
   - ref: thill-normed-star-algebras
