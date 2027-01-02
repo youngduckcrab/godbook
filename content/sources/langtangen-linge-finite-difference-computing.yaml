@@ -1,0 +1,9 @@
+type: book
+authors: [Hans Petter Langtangen, Svein Linge]
+title: "Finite Difference Computing with PDEs - A Modern Software Approach"
+edition: "저자들이 공개한 PDF(fdm-book-4print.pdf, 2017년 8월 15일)"
+year: 2017
+url: https://github.com/hplgit/fdm-book
+access: open
+license: CC BY 4.0 (각 장 첫 쪽의 허락 문구)
+note: "GitHub 저장소 hplgit/fdm-book 의 doc/pub/book/pdf/fdm-book-4print.pdf. PDF 613쪽, 인쇄 쪽 = PDF 쪽 − 24. 확산방정식은 3장이다. 격자비를 F 로, 확산계수를 α 로 쓴다. 정리와 증명의 꼴이 아니라 설명과 실험의 꼴이므로 안정성과 오차의 증명은 이 사이트가 따로 쓴다."

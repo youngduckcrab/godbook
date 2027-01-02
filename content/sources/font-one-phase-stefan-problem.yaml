@@ -1,0 +1,10 @@
+type: paper
+authors: [F. Font]
+title: A one-phase Stefan problem with size-dependent thermal conductivity
+edition: arXiv:1801.02558v2 (2018년 3월 20일)
+year: 2018
+url: https://arxiv.org/abs/1801.02558
+arxiv: "1801.02558"
+access: open
+license: arXiv 비독점 배포 허락 (Creative Commons 가 아니다)
+note: "열전도율이 상수인 일상 스테판 문제의 노이만 해(식 (7), (8), PDF 4쪽)만 인용한다. 쪽수는 PDF 쪽으로 적는다."
