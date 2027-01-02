@@ -11,9 +11,13 @@ requires: [differential-form-on-a-manifold, exterior-derivative-on-a-manifold, d
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Frobenius Theorem, appendices.tex:52–95; Prelude to Lie Algebroids, appendices.tex:162–170"
+    loc: "Frobenius Theorem; Prelude to Lie Algebroids, appendices.tex:51–94, 162–169"
     checked: original
-    note: "출처의 프로베니우스 정리는 벡터장의 괄호로 적혀 있고, 이 항목은 그것을 1-형식의 말로 옮긴다. 접분포에서 0이 되는 1-형식들은 162–170행의 예에 소멸자로 나온다. 예시의 1-형식 dz − y dx가 정하는 접분포는 77–82행의 연습문제에 있는 표준 접촉분포와 같다."
+    note: "출처의 프로베니우스 정리는 벡터장의 괄호로 적혀 있고, 이 항목은 그것을 1-형식의 말로 옮긴다. 접분포에서 0이 되는 1-형식들은 162–169행의 예에 소멸자로 나온다. 예시 '대합적이지 않은 접분포'의 1-형식 dz − y dx가 정하는 접분포는 77–82행의 연습문제에 있는 표준 접촉분포와 같다. 83–88행의 연습문제의 힌트는 대합적인 접분포 위에서 미분이 0인 함수를 찾는 것으로, (3)과 같은 발상이다."
+  - ref: cannas-symplectic-geometry
+    loc: "1.5 Darboux and Moser Theorems, p.13"
+    checked: original
+    note: "곡면에서 0이 되지 않는 1-형식을 국소적으로 함수와 함수의 미분의 곱으로 적을 수 있다는 사실을 쓰는 곳이다. (4)의 2차원인 경우이고, 예시 '적분인자'가 그 보기이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

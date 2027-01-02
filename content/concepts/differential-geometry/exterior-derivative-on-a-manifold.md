@@ -11,13 +11,17 @@ requires: [differential-form-on-a-manifold, smooth-map-between-abstract-manifold
 proof: full
 sources:
   - ref: chua-differential-geometry
-    loc: "Exterior derivative, dg.tex:2172–2314, 2352–2385"
+    loc: "Differential forms, dg.tex:2163–2314, 2352–2385"
     checked: original
     note: "정리 2180–2209행, 증명 2250–2314행이다. 출처도 차트에서 식으로 정하고 범프 함수로 국소성을 얻어 유일성을 보인다. 당김과의 교환은 2352–2385행의 보조정리에 있다."
   - ref: seri-analysis-on-manifolds
-    loc: "Exterior derivative, 8-differentialforms.tex:387–507; Lie derivative, 8-differentialforms.tex:771–778"
+    loc: "Exterior derivative; Lie derivative, 8-differentialforms.tex:387–507, 771–778; Line integrals, 6-cotangentbdl.tex:512–526; Frobenius Theorem, appendices.tex:77–82"
     checked: original
-    note: "차트로 옮긴 정의 421–432행, 차트에 무관한 것 458–478행, 곱의 미분법과 d∘d = 0 487–507행이다. 일반의 매끄러운 사상에 대한 당김과의 교환은 480–485행의 연습문제이고, 1-형식의 불변 공식은 771–778행의 연습문제이다."
+    note: "차트로 옮긴 정의 421–432행, 미분동형의 당김과의 교환 436–456행, 차트에 무관한 것 458–478행, 곱의 미분법과 d∘d = 0 487–507행이다. 일반의 매끄러운 사상에 대한 당김과의 교환은 480–485행의 연습문제이고, 1-형식의 불변 공식은 771–778행의 연습문제이다. 예시 '각의 형식'은 6-cotangentbdl.tex:512–526행의 형식과 같은 대상이고, 예시 '불변 공식을 쓰는 곳'의 두 벡터장은 appendices.tex:77–82행의 연습문제에서 표준 접촉분포를 펴는 것과 같다."
+  - ref: sadun-differential-forms
+    loc: "2장 Stokes' Theorem, Exercise 7, p.16"
+    checked: original
+    note: "예시 '각의 형식'과 같은 형식이 닫혀 있고 완전하지 않다는 것을 묻는 연습문제이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -13,11 +13,15 @@ sources:
   - ref: sadun-differential-forms
     loc: "6장 Top cohomology, Poincare duality, and degree, 2절 Computing the top cohomology of compact manifolds, Theorem 2.1, p.52–53; 4절 Degrees of mappings, Theorem 4.1, p.56"
     checked: original
-    note: "(3)은 Theorem 2.1이다. 출처는 콤팩트한 경우에 범프 형식을 차트의 사슬을 따라 옮기고, 방향을 줄 수 없으면 사슬을 한 바퀴 돌려 부호를 뒤집는다. 이 항목의 (1)은 사슬 대신 연결성을, (2)는 방향 두 겹 피복을 쓴다. 적분으로 정한 차수와 역상을 센 차수의 일치는 Theorem 4.1이다."
+    note: "(3)은 Theorem 2.1이다. 출처는 콤팩트한 경우에 범프 형식을 차트의 사슬을 따라 옮기고, 방향을 줄 수 없으면 사슬을 한 바퀴 돌려 부호를 뒤집는다. 이 항목의 (1)은 사슬 대신 연결성을, (2)는 방향 두 겹 피복을 쓴다. 적분으로 정한 차수와 역상을 센 차수의 일치는 Theorem 4.1이고, 호모토픽인 사상의 차수가 같다는 (5)의 (iv)도 p.56에 있다."
   - ref: rossetti-differentiable-manifolds
-    loc: "Compactly Supported Cohomology, Differentiable Manifolds.tex:3444–3507, 3580–3619"
+    loc: "Compactly Supported Cohomology, Differentiable Manifolds.tex:3444–3619; Poincaré Duality, Differentiable Manifolds.tex:3623–3652"
     checked: original
-    note: "범프 형식과 그것을 사슬로 옮기는 논법은 3444–3469행, 최고 차수의 코호몰로지는 3480–3507행, 사상의 차수는 3580행부터이다."
+    note: "범프 형식과 그것을 사슬로 옮기는 논법은 3444–3469행, 최고 차수의 코호몰로지는 3480–3507행, 방향을 줄 수 없는 경우는 3528–3541행이다. 사상의 차수는 3580–3585행에서 정하고, 정칙값의 역상으로 세는 것은 3611–3619행이다. 콤팩트하지 않고 방향이 있는 경우의 (1)은 3548행에 사실로 적혀 있다. 예시 '원의 거듭제곱'은 3598–3605행의 예와 같은 대상이고, 예시 '구면에서 원환면으로'의 2차원인 경우는 3623–3652행의 예와 같은 대상이다."
+  - ref: benedetti-differential-topology
+    loc: "12.5, p. 218–219"
+    checked: original
+    note: "콤팩트한 다양체의 차수를 보르디즘으로 정하고 역상의 부호를 더한 것으로 푼다. 합성, 전사가 아닐 때, 호모토피에 관한 성질의 목록이 (5)와 겹치고, p. 219의 원의 거듭제곱은 예시 '원의 거듭제곱'과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

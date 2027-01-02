@@ -11,13 +11,17 @@ requires: [differential-form-on-a-manifold, exterior-derivative-on-a-manifold, i
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Lie derivative, 8-differentialforms.tex:656–786"
+    loc: "Lie derivative, 8-differentialforms.tex:656–786; Divergence with respect to a volume form, 10-integration.tex:637–656"
     checked: original
-    note: "출처는 668–674행에서 이 공식의 오른쪽을 리 미분의 정의로 삼고, 695–739행에서 흐름으로 당긴 것의 미분계수와 같음을 완비인 벡터장에 대하여 보인다. 둘이 같다는 내용은 (1)과 같다. 끼워 넣기와의 교환 공식은 780–786행의 연습문제이다."
+    note: "출처는 668–674행에서 이 공식의 오른쪽을 리 미분의 정의로 삼고, 695–739행에서 흐름으로 당긴 것의 미분계수와 같음을 완비인 벡터장에 대하여 보인다. 둘이 같다는 내용은 (1)과 같고, 완비가 아니어도 성립한다는 것은 695행의 각주에 있다. 끼워 넣기와의 교환 공식은 780–786행의 연습문제이다. 예시 '부피가 늘어나는 비율'은 10-integration.tex:637–656행의 차트에서 적은 발산의 식과 같은 계산이다."
   - ref: cannas-symplectic-geometry
-    loc: "1.4, p.11–12"
+    loc: "1.4 Moser's Trick, p.11–12; 5.1 Symplectic and Hamiltonian Vector Fields, p.60"
     checked: original
-    note: "모저의 방법에서 (3)의 꼴의 식을 쓰는 곳이다. 콤팩트한 다양체와 등위이동의 경우를 쓴다."
+    note: "모저의 방법에서 (3)의 꼴의 식을 쓰는 곳이다. 콤팩트한 다양체와 등위이동의 경우를 쓴다. p.60은 괄호로 끼워 넣는 것을 리 미분과 끼워 넣기의 교환자로 적은 식을 쓴다."
+  - ref: rossetti-differentiable-manifolds
+    loc: "Tangent Bundles, Flows of Vector Fields, Differentiable Manifolds.tex:1503"
+    checked: original
+    note: "유클리드 공간에서 (1)의 공식을 증명 없이 적은 곳이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

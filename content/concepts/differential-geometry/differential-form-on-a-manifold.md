@@ -11,13 +11,17 @@ requires: [abstract-smooth-manifold, smooth-map-between-abstract-manifolds, tang
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Differential forms, The exterior product, Differential forms on manifolds, 8-differentialforms.tex:10–375"
+    loc: "Differential forms; The exterior product; Differential forms on manifolds, 8-differentialforms.tex:10–375; Tensor bundles, 7-tensors.tex:334–419; Integrals on manifolds, 10-integration.tex:546–564"
     checked: original
-    note: "교대형식의 정의 12–25행, 쐐기곱 181–187행, 형식의 정의 266–274행, 당김 295–309행, 좌표 바꾸기의 행렬식 337–343행이다. 출처의 쐐기곱은 (k+h)!/(k!h!) 를 곱한 교대화이고, 1-형식의 곱이 행렬식이 되는 약속이므로 이 사이트의 쐐기곱과 계수가 같다. 출처는 다발 ΛᵏM 의 단면으로 형식을 정의하고, 이 항목은 다발을 만들지 않고 차트의 계수로 매끄러움을 정한다."
+    note: "교대형식의 정의 12–25행, 쐐기곱 181–187행, 형식의 정의 266–274행, 당김 295–309행, 좌표 바꾸기의 행렬식 337–343행이다. 출처의 쐐기곱은 (k+h)!/(k!h!) 를 곱한 교대화이고, 1-형식의 곱이 행렬식이 되는 약속이므로 이 사이트의 쐐기곱과 계수가 같다. 출처는 다발 ΛᵏM 의 단면으로 형식을 정의하고, 이 항목은 차트의 계수로 매끄러움을 정한다. 다발의 단면으로 텐서장을 정의하고 당기는 것은 7-tensors.tex 의 340–347, 368–371, 395–405행이다. 예시 '구면 위의 2-형식'은 10-integration.tex:546–564행의 구면의 부피형식에서 n = 2 인 것과 같은 대상이다."
   - ref: chua-differential-geometry
     loc: "Differential forms, dg.tex:2091–2161, 2341–2385"
     checked: original
     note: "정의 2096–2107행, 좌표 2108–2117행, 가장 높은 차수의 좌표 바꾸기 2146–2161행, 당김 2341–2350행, 당김의 성질 2352–2385행이다."
+  - ref: sadun-differential-forms
+    loc: "1장 Forms on Rn, 6절, Exercise 11, p.11; 2장 Stokes' Theorem, Exercise 8, p.16"
+    checked: original
+    note: "예시 '구면 위의 2-형식'의 형식을 구면에서 적분하는 연습문제와, 그것을 거리의 세제곱으로 나누어 원점을 뺀 공간의 닫힌 형식으로 만든 연습문제이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

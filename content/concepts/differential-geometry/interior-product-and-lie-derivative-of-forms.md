@@ -11,13 +11,17 @@ requires: [differential-form-on-a-manifold, exterior-derivative-on-a-manifold, v
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "The interior product, Differential forms on manifolds, Lie derivative, 8-differentialforms.tex:230–259, 377–385, 656–786"
+    loc: "The interior product; Differential forms on manifolds; Lie derivative, 8-differentialforms.tex:230–259, 377–385, 656–786"
     checked: original
-    note: "끼워 넣기의 정의 234–244행, 부호가 붙은 곱의 미분법 246–256행이다. 리 미분은 668–674행에서 끼워 넣기와 외미분으로 정의하고, 695–739행의 정리에서 흐름으로 당긴 것의 미분계수와 같음을 보인다. 이 항목은 순서를 바꾸어 흐름으로 정의한다. 형식에 벡터장을 넣은 함수의 리 미분은 760–763행의 식과 같은 꼴이다."
+    note: "끼워 넣기의 정의 234–244행, 부호가 붙은 곱의 미분법 246–256행이다. 리 미분은 668–674행에서 끼워 넣기와 외미분으로 정의하고, 695–739행의 정리에서 흐름으로 당긴 것의 미분계수와 같음을 보인다. 이 항목은 순서를 바꾸어 흐름으로 정의한다. 리 미분의 곱의 미분법은 682–687행의 연습문제이고, 1-형식에 벡터장을 넣은 함수의 리 미분은 760–763행에 있다."
   - ref: rossetti-differentiable-manifolds
-    loc: "ros.tex:1493–1498"
+    loc: "Differential Forms; Tangent Bundles, Flows of Vector Fields, Differentiable Manifolds.tex:1107–1160, 1493–1504"
     checked: original
-    note: "유클리드 공간에서 흐름으로 당긴 형식의 미분계수로 리 미분을 정의하는 곳이다. 위치만 적는다."
+    note: "유클리드 공간에서 끼워 넣기를 정의하고(1107–1116행), 곱의 미분법과 두 번 끼워 넣으면 0이라는 것을 적으며(1130–1160행), 흐름으로 당긴 형식의 미분계수로 리 미분을 정의한다(1493–1498행). 리 미분의 정의가 이 항목과 같은 꼴이다."
+  - ref: sadun-differential-forms
+    loc: "4장 Integration, 3절, p.31"
+    checked: original
+    note: "벡터를 첫 자리에 넣는 끼워 넣기의 정의와, 두 벡터를 차례로 넣을 때 순서를 바꾸면 부호가 바뀐다는 것이 있다. 이어지는 Exercise 5와 6은 끼워 넣기와 외미분을 합성해 계산하게 하고, 그 뒤의 글이 둘의 합을 리 미분이라고 부른다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

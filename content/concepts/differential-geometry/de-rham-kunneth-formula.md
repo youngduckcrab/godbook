@@ -13,7 +13,7 @@ sources:
   - ref: petrov-essence-of-de-rham
     loc: "3절, Theorem 3.4, p.14; 4절, The Künneth Formula, p.17"
     checked: original
-    note: "진술은 Theorem 3.4이고 증명은 다른 책을 가리킨다. 정리의 진술에는 덮개의 가정이 없고, p.17의 증명 길잡이에서 유한한 좋은 덮개를 가정한다. 이 항목은 그 가정을 진술에 넣고 증명을 적는다."
+    note: "진술은 Theorem 3.4이고 증명은 다른 책을 가리킨다. 정리의 진술에는 덮개의 가정이 없고, p.17의 증명 길잡이에서 유한한 좋은 덮개를 가정한다. 이 항목은 그 가정을 진술에 넣고 증명을 적는다. 예시 '원환면'은 p.14의 예와 같은 대상이다."
   - ref: sadun-differential-forms
     loc: "5장 De Rham Cohomology, 7절 Good covers and the Mayer-Vietoris argument, p.47"
     checked: original

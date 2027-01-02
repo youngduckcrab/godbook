@@ -11,17 +11,17 @@ requires: [abstract-smooth-manifold, smooth-map-between-abstract-manifolds, diff
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "5장 De Rham Cohomology, 6절 Using Mayer-Vietoris, p.44–46"
+    loc: "5장 De Rham Cohomology, 6절 Using Mayer-Vietoris, p.44–46; 1절, p.34"
     checked: original
-    note: "원과 구면을 아래쪽과 위쪽의 두 열린집합으로 나누어 계산하는 길이 (1)과 (2)에 해당한다. 출처는 구면에서 한 점을 뺀 것 대신 적도를 조금 넘는 두 모자를 쓴다. 2차원 원환면의 계산은 p.46의 Exercise 10이다."
+    note: "원과 구면을 아래쪽과 위쪽의 두 열린집합으로 나누어 계산하는 길이 (1)과 (2)에 해당한다. 출처는 구면에서 한 점을 뺀 것 대신 적도를 조금 넘는 두 모자를 쓴다. 원의 1차 코호몰로지를 연결 준동형의 상으로 얻는 것은 p.45이고 적분으로 보는 것은 p.34이며, (2)의 (ii), (iii)과 이어진다. 예시 '두 원의 곱'은 p.46의 Exercise 10과 같은 대상이다."
   - ref: chua-differential-geometry
-    loc: "de Rham cohomology, dg.tex:2697–2740"
+    loc: "Homological algebra and Mayer-Vietoris theorem, dg.tex:2697–2740"
     checked: original
     note: "원을 두 호로 나누어 마이어–비토리스 완전열로 계산한 예이다."
   - ref: seri-analysis-on-manifolds
-    loc: "De Rham cohomology, 9-cohomology.tex:283–302"
+    loc: "Poincaré lemma, 9-cohomology.tex:283–302"
     checked: original
-    note: "구면의 코호몰로지의 답을 적고 계산은 연습문제로 남긴 곳이다."
+    note: "구면의 코호몰로지의 답을 292–297행에 적고 계산은 299행의 연습문제로 남긴 곳이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

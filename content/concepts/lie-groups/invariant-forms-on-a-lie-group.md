@@ -11,9 +11,13 @@ requires: [lie-group, differential-form-on-a-manifold, exterior-derivative-on-a-
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "3b-liegroups.tex:20–30, 200–310; Lie derivative, 8-differentialforms.tex:771–778"
+    loc: "Lie groups; Lie algebras, 3b-liegroups.tex:17–29, 204–310; Lie derivative, 8-differentialforms.tex:771–778"
     checked: original
-    note: "왼쪽 불변 벡터장과 리 대수는 200–310행, 하이젠베르크 군은 20–30행, 이 항목의 계산에 쓰는 1-형식의 불변 공식은 771–778행의 연습문제이다. 왼쪽 불변 형식의 진술은 왼쪽 불변 벡터장의 것을 쌍대로 옮긴 것이다."
+    note: "왼쪽 불변 벡터장의 정의 204–215행, 그것이 항등원에서의 값으로 정해진다는 것 246–288행, 왼쪽 불변 벡터장의 틀 305–310행이다. 왼쪽 불변 형식의 (1)은 이것을 쌍대로 옮긴 꼴이다. 예시 '하이젠베르크 군'의 군은 17–29행의 것과 같은 대상이다. 이 항목의 계산에 쓰는 1-형식의 불변 공식은 8-differentialforms.tex:771–778행의 연습문제이다."
+  - ref: alexandrino-bettiol-lie-groups
+    loc: "Definition 2.16 다음의 문단, p. 33"
+    checked: original
+    note: "왼쪽 불변 형식의 정의와, 항등원에서의 값을 왼쪽 이동으로 옮겨 왼쪽 불변 형식을 만드는 식이 있다. (1)의 구성과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

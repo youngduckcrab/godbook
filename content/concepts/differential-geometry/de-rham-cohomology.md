@@ -11,17 +11,17 @@ requires: [abstract-smooth-manifold, smooth-map-between-abstract-manifolds, diff
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Closed and exact forms; De Rham cohomology, 9-cohomology.tex:2–57, 262–281"
+    loc: "De Rham cohomology; Poincaré lemma, 9-cohomology.tex:1–57, 262–281"
     checked: original
-    note: "닫힌 형식과 완전 형식(2–6행), 코호몰로지의 정의(25–31행), 당김이 유도하는 사상(38–40행), 별 모양 열린집합에서의 푸앵카레 보조정리(46–55행)가 이 항목의 정의와 (2), (6)에 해당한다. 0차와 차원보다 큰 차수의 계산은 262–281행의 연습문제이다."
+    note: "닫힌 형식과 완전 형식(2–6행), 코호몰로지의 정의(25–31행), 당김이 유도하는 사상(38–40행), 별 모양 열린집합에서의 푸앵카레 보조정리(46–55행)가 이 항목의 정의와 (2), (6)에 해당한다. 0차와 차원보다 큰 차수의 계산은 262–281행의 연습문제이다. 예시 '구멍이 하나 있는 평면'은 13–23행의 예와 같은 대상이다."
   - ref: sadun-differential-forms
-    loc: "5장 De Rham Cohomology, 1절 Closed and exact forms와 2절 Pullbacks in Cohomology, p.33–35"
+    loc: "5장 De Rham Cohomology, 1절 Closed and exact forms와 2절 Pullbacks in Cohomology, p.33–35; 2장 Stokes' Theorem, Exercise 7, p.16"
     checked: original
-    note: "0-형식 가운데 0만 완전 형식으로 부르는 약속, 국소 상수 함수, 쐐기곱이 류에 정해진다는 계산이 p.33–34에 있다. 출처는 류 위의 당김을 다른 기호로 구별하고 이 항목은 같은 기호를 쓴다."
+    note: "0-형식 가운데 0만 완전 형식으로 부르는 약속, 국소 상수 함수, 쐐기곱이 류에 정해진다는 계산이 p.33–34에 있다. 출처는 류 위의 당김을 다른 기호로 구별하고 이 항목은 같은 기호를 쓴다. 예시 '구멍이 하나 있는 평면'의 형식은 p.16의 Exercise 7과 같은 대상이다."
   - ref: chua-differential-geometry
-    loc: "de Rham cohomology, dg.tex:2404–2452"
+    loc: "De Rham cohomology, dg.tex:2404–2452, 2514–2547"
     checked: original
-    note: "정의와, 차원보다 큰 차수·0차·곱·당김에 관한 성질이 (1)–(4)에 해당한다."
+    note: "정의와, 차원보다 큰 차수·0차·당김·합성·미분동형에 관한 성질이 (1), (2), (4)에 해당한다. 별 모양 열린집합의 푸앵카레 보조정리는 2514–2547행이고 (6)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
