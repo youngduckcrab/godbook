@@ -153,6 +153,8 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 측도론적 확률론 | [`measure-theoretic-probability.md`](conventions/measure-theoretic-probability.md) |
 | 매끄러운 다양체 | [`smooth-manifolds.md`](conventions/smooth-manifolds.md) |
 | 대수적 위상수학 | [`algebraic-topology.md`](conventions/algebraic-topology.md) |
+| 라플라스 방정식과 푸아송 방정식 | [`laplace-and-poisson-equations.md`](conventions/laplace-and-poisson-equations.md) |
+| 열방정식 | [`heat-equation.md`](conventions/heat-equation.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 

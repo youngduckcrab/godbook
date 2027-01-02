@@ -674,5 +674,11 @@
 | `mnev-lectures-on-torsions` | Mnev, *Lecture Notes on Torsions*, arXiv:1406.3705v1(2014). **arXiv 의 비독점 배포 허락이고 Creative Commons 가 아니다** | 인쇄 쪽 = PDF 쪽. 6장의 렌즈공간(37–44쪽)만 쓴다. 대수적 위상수학의 `homology-of-lens-spaces` |
 | `srinivasan-category-of-metric-spaces` | Srinivasan, "The Lusternik-Schnirelmann Category of Metric Spaces", arXiv:1402.1875v2(2014). **arXiv 의 비독점 배포 허락이고 Creative Commons 가 아니다** | 쪽수 = PDF 쪽. 정리 3.5(5–6쪽, 컵 길이가 범주의 아래 한계)를 쓴다. 아무 부분집합으로 덮고 체흐 코호몰로지를 쓰는 점이 이 사이트와 다르다. 대수적 위상수학의 2개 항목 |
 | `lackmann-octonionic-projective-plane` | Lackmann, "The Octonionic Projective Plane", arXiv:1909.07047v1(2019). **arXiv 의 비독점 배포 허락이고 Creative Commons 가 아니다** | 쪽수 = PDF 쪽. 4.1절(7–8쪽, 호프 불변량의 정의와 계산)만 쓴다. 대수적 위상수학의 2개 항목 |
+| `fernandez-real-ros-oton-elliptic-regularity` | Fernández-Real, Ros-Oton, *Regularity Theory for Elliptic PDE*, arXiv:2301.01564v1(2023). **arXiv 의 비독점 배포 허락이고 Creative Commons 가 아니다** | 인쇄 쪽 = PDF 쪽 − 6. 르베그 적분과 립시츠 영역을 쓰고 소볼레프 공간의 성질 (S1)–(S9)는 증명 없이 적는다. 라플라스 방정식과 푸아송 방정식의 25개 항목(약해와 소볼레프 공간 입문에서도 쓴다) |
+| `clason-finite-element-methods` | Clason, *Introduction to Finite Element Methods*, arXiv:1709.08618v2(2021). **arXiv 의 비독점 배포 허락이고 Creative Commons 가 아니다** | 인쇄 쪽 = PDF 쪽 − 3. 라플라스 방정식과 푸아송 방정식의 8개, 열방정식의 6개 항목(약해와 소볼레프 공간 입문에서도 쓴다) |
+| `jakobsen-introduction-to-pdes` | Jakobsen, *An Introduction to Partial Differential Equations*, arXiv:1901.03022v1(2019). **arXiv 의 비독점 배포 허락이고 Creative Commons 가 아니다** | 쪽수 = PDF 쪽. 형식적인 계산이 많고 푸리에 변환의 상수가 이 사이트와 다르다. 열방정식의 29개, 라플라스 방정식과 푸아송 방정식의 1개 항목 |
+| `langtangen-linge-finite-difference-computing` | Langtangen, Linge, *Finite Difference Computing with PDEs*, GitHub hplgit/fdm-book(2017). CC BY 4.0 | PDF 613쪽, 인쇄 쪽 = PDF 쪽 − 24. 격자비를 F, 확산계수를 α 로 쓴다. 열방정식의 14개 항목 |
+| `slegers-harnack-type-inequalities` | Slegers, *Harnack-type inequalities for nonlinear evolution equations*(시드니 대학 학위논문, 2021), arXiv:2601.05642v1. CC BY-SA 4.0 | PDF 58쪽, 인쇄 쪽 = PDF 쪽 − 3. 열방정식의 1개 항목(`harnack-inequality-for-the-heat-equation`) |
+| `font-one-phase-stefan-problem` | Font, *A one-phase Stefan problem with size-dependent thermal conductivity*, arXiv:1801.02558v2(2018). **arXiv 의 비독점 배포 허락이고 Creative Commons 가 아니다** | 쪽수 = PDF 쪽. 식 (7), (8)은 4쪽. 열방정식의 1개 항목(`stefan-problem-with-one-phase`) |
 
 역사 서술은 문장마다 출처 원문에서 읽은 것만 "○○는 ~라고 적는다" 꼴로 쓴다. 번역어에 주의한다(transfinite 는 "초한").
