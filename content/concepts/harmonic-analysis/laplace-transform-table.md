@@ -11,9 +11,9 @@ requires: [exponential-function, cosine-and-sine, real-power, square-root-exists
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "6.1.1 The transform, Table 6.1 (p.295)"
+    loc: "6.1.1 The transform, Table 6.1 (p.295); Appendix B Table of Laplace Transforms (pp.443–444)"
     checked: original
-    note: "쪽수는 2026년 12월 11일 자 version 6.12 의 PDF 로 확인했다. (1)의 거듭제곱은 출처의 표에 지수가 0 이상인 정수일 때만 있고, 지수함수와 사인과 코사인은 출처의 표와 같다(출처의 지수는 −a 이다). 출처는 확인을 Exercise 6.1.1 로 맡긴다. 증명은 이 사이트에서 썼다."
+    note: "쪽수는 2026년 12월 11일 자 version 6.12 의 PDF 로 확인했다. (1)의 지수함수와 사인과 코사인은 Table 6.1 과 같고(출처의 지수는 −a 이다), Table 6.1 의 거듭제곱은 지수가 0 이상인 정수일 때이다. Appendix B 에는 p > −1 인 t^p 의 변환 Γ(p + 1)/s^{p+1} 이 있고, a > 0 에서 (2), (3), (4)와 같은 식, 그리고 (5)의 마지막 문장에서 x = 0 인 경우와 같은 식이 있다. 부록은 표만 적는다. Table 6.1 의 확인은 Exercise 6.1.1 로 맡긴다. 증명은 이 사이트에서 썼다."
   - ref: jakobsen-introduction-to-pdes
     loc: "11.3.2절 The heat equation on a finite interval, 식 (738) (p.209)"
     checked: original

@@ -11,9 +11,13 @@ requires: [euclidean-metric-on-rn, continuous-map, partial-differential-equation
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Non-homogeneous Heat Equation, Diffusion with a Source 소절 (heat.tex:244–313)"
+    loc: "Heat Equation 장, Non-homogeneous Heat Equation, Diffusion with a Source 소절 (heat.tex:244–313); Fundamental Solution 절의 마지막 정리 (heat.tex:912–917)"
     checked: original
-    note: "출처는 n = 1 에서 열원이 x 에 대해 연속미분가능하고 적분가능하다고 두고 v 를 적분 기호 아래에서 미분하며, 연속이고 적분가능한 함수는 무한대에서 0 으로 간다는 것을 쓴다(일반으로는 성립하지 않는다). 이 항목은 적분가능을 가정하지 않고 유계를 가정한다. (2)는 이 사이트의 뒤아멜 적분의 도함수 항목으로 증명했다. 횔더 연속인 열원을 다룬 (3)의 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 n = 1 이고 계수가 c² 일 때 열원이 x 에 대해 연속미분가능하고 적분가능하다고 두고 v 를 적분 기호 아래에서 미분하며, 연속이고 적분가능한 함수는 무한대에서 0 으로 간다고 적고 그것을 쓴다. 이 항목은 적분가능을 가정하지 않고 유계를 가정하며 그 극한을 쓰지 않는다. 마지막 정리는 ℝⁿ × ℝ 에서 적분가능한 열원에 대해 열핵과의 합성곱이 초함수의 뜻으로 해라는 것이다. (2)는 이 사이트의 뒤아멜 적분의 도함수 항목으로 증명했다. 횔더 연속인 열원을 다룬 (3)의 진술과 증명은 이 사이트에서 썼다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "10.3절 Inhomogenous equations - Duhamel's principle (pp.141–142); 10.3.2절 The inhomogeneous heat equation, 식 (344)–(353) (pp.144–145)"
+    checked: original
+    note: "출처는 열원을 그 시각의 처음 값으로 하는 문제의 해를 시각으로 적분한다는 원리를 적고, 양 끝의 온도가 0 인 구간에 쓴다. 이 항목의 v 의 정의와 같은 발상이다. 열원이 sin(πx/l) 인 경우의 식 (350)과 그 극한 (351)은 예시 '한 방향으로 출렁이는 열원'과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

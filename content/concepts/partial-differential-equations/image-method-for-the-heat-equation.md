@@ -10,9 +10,9 @@ summary: "벽이 평면인 영역의 열방정식을, 벽에 비친 거울상 �
 requires: [heat-equation-in-n-variables, heat-kernel, heat-kernel-on-rn, initial-value-problem-on-rn, heat-equation-on-an-interval, periodic-heat-kernel, maximum-principle-for-parabolic-equations, integral-on-an-open-set, change-of-variables-on-open-sets, trigonometric-addition-formulas, method-of-images, error-function-and-step-data, weierstrass-m-test, uniform-convergence-and-integral]
 sources:
   - ref: jakobsen-introduction-to-pdes
-    loc: "11.3.2절 The heat equation on a finite interval, 식 (739), (740)과 그 뒤의 문단 (p.209)"
+    loc: "11.3.2절 The heat equation on a finite interval, 식 (739), (740)과 그 뒤의 문단 (p.209); 11.2.1절 The heat equation on a semi-infinite interval, 식 (692)–(695) (pp.201–202)"
     checked: original
-    note: "구간의 핵을 영상의 합 (739)와 사인 급수 (740)의 두 꼴로 적고, 시각이 작을 때와 클 때 어느 쪽이 나은지 견준다. 출처는 라플라스 변환에서 두 꼴을 얻고, 여기서는 반사에서 앞의 꼴을, 주기적 열핵의 두 꼴에서 둘의 같음을 얻는다. 반공간과 구석의 핵, 유일성의 증명은 이 사이트에서 썼다."
+    note: "구간의 핵을 영상의 합 (739)와 사인 급수 (740)의 두 꼴로 적고, 시각이 작을 때와 클 때 어느 쪽이 나은지 견준다. 출처는 라플라스 변환에서 두 꼴을 얻고, 여기서는 반사에서 앞의 꼴을, 주기적 열핵의 두 꼴에서 둘의 같음을 얻는다. 끝의 온도가 0 인 반직선의 핵 G(x − s, t) − G(x + s, t) 는 11.2.1절에서 사인 변환으로 얻는다. 이것은 (1)의 u_− 에서 n = 1 인 경우이다. ℝⁿ 의 반공간과 구석의 핵, 유일성의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,17 @@ requires: [euclidean-metric-on-rn, continuous-map, standard-inner-product, cauch
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 Theorem 과 그 증명 (heat.tex:404–478), 이어지는 Proposition (heat.tex:480–505) 과 Remarks 의 둘째 항목 (heat.tex:507–521)"
+    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 Theorem 과 그 증명 (heat.tex:404–488), 이어지는 Proposition (heat.tex:490–506) 과 Remarks 의 첫째, 둘째 항목 (heat.tex:510–524); One Dimensional Heat (Diffusion) Equation 소절 (heat.tex:132–228)"
     checked: original
-    note: "출처의 정리는 f 가 L^p(1 ≤ p ≤ ∞)의 원소일 때 해라는 것, f 가 유계이고 연속이면 초깃값까지 연속이라는 것, p < ∞ 이면 t → 0 에서 L^p 의 뜻으로 f 로 간다는 것이다((1), (2)와 (8)의 앞부분). Proposition 은 해가 무한히 미분가능하다는 것이며, Remarks 는 f 가 Ce^{‖x‖²/(4T)} 이하로 커져도 된다고 증명 없이 적는다. 이 항목은 그 증가 조건을 a 로 적고 f 의 연속을 가정하지 않는다. 적분 안에서 미분하는 근거를 국소적으로 누르는 함수로 적었고, (3)–(7)과 (8)의 적분의 식은 이 사이트에서 썼다."
+    note: "출처의 정리는 f 가 L^p(1 ≤ p ≤ ∞)의 원소일 때 해라는 것, f 가 유계이고 연속이면 초깃값까지 연속이라는 것, p < ∞ 이면 t → 0 에서 L^p 의 뜻으로 f 로 간다는 것이다((1), (2)와 (8)의 앞부분). Proposition 은 해가 무한히 미분가능하다는 것이며, Remarks 는 f 가 Ce^{‖x‖²/(4T)} 이하로 커져도 0 < t < T 에서 해이고 f 가 연속이면 콤팩트 집합마다 고르게 f 로 간다고 증명 없이 적는다. n = 1 이고 f 가 연속이고 적분가능한 경우는 앞 소절에서 따로 증명한다. 이 항목은 그 증가 조건을 a 로 적고 f 의 연속을 가정하지 않는다. 적분 안에서 미분하는 근거를 국소적으로 누르는 함수로 적었고, (3)–(7)과 (8)의 적분의 식은 이 사이트에서 썼다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "11.1.2절 The Cauchy problem for the heat equation, 식 (611)–(617) (pp.189–190)"
+    checked: original
+    note: "출처는 n = 1 에서 처음 온도가 유한한 구간 밖에서 0 이어도 모든 t > 0 과 모든 x 에서 해가 0 이 아니라고 적는다. (4)의 양수성, 그리고 시각 0.001 에 먼 곳의 온도를 묻는 확인 질문과 같은 대상이다. t → 0+ 에서 처음 자료로 간다는 식 (614)는 핵이 한 점으로 모인다는 말로 설명한다."
+  - ref: laugesen-harmonic-analysis
+    loc: "15장 Fourier integrals: summability in norm, Connection to PDEs 의 2번 (p.94)"
+    checked: original
+    note: "출처는 적분가능한 f 와 열핵의 합성곱이 열방정식을 풀고 Theorem 15.7 의 뜻으로 처음 값 f 를 가진다고 적는다. (8)의 앞부분과 맞대응한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

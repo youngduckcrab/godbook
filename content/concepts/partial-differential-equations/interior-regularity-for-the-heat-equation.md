@@ -11,9 +11,9 @@ requires: [euclidean-metric-on-rn, continuous-map, open-set-in-metric-space, par
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Maximum Principle 절의 Theorem [Weak Maximum Principle] 과 그 뒤의 글 (heat.tex:967–1040); Fundamental Solution 절, 특히 열방정식의 연산자가 hypoelliptic 이라는 Corollary (heat.tex:752–966, Corollary 는 895–903)"
+    loc: "Heat Equation 장, Fundamental Solution 절 (heat.tex:754–963), 특히 열방정식의 연산자가 hypoelliptic 이라는 Corollary 와 증명 (heat.tex:895–903); Theorem distr_hypoTH 와 그 증명 (distributions.tex:2294–2366); Maximum Principle 절의 증명의 첫머리 (heat.tex:975–977)"
     checked: original
-    note: "출처는 열핵이 초함수의 뜻으로 기본해라는 것을 증명하고, 원점 밖에서 매끄러운 기본해를 갖는 상수계수 연산자는 hypoelliptic 이라는 정리(distributions.tex 의 Theorem distr_hypoTH)에서 (1)의 매끄러움에 해당하는 것을 따름정리로 얻는다. 잘라 내는 함수를 곱하고 특이점이 원점뿐임을 쓰는 발상은 같다. 이 항목의 진술은 초함수 대신 연속함수와 시험함수의 적분으로 적었고, (1)의 증명은 뒤아멜 원리와 유일성으로 다시 썼다. (2)와 (3)의 증명은 이 사이트에서 썼다."
+    note: "출처는 열핵이 초함수의 뜻으로 기본해라는 것을 증명하고, 원점 밖에서 매끄러운 기본해를 갖는 상수계수 연산자는 hypoelliptic 이라는 정리 distr_hypoTH 에서 (1)의 매끄러움에 해당하는 것을 따름정리로 얻는다. 약한 최대 원리의 증명은 이것을 써서 해가 안쪽에서 매끄럽다는 것으로 시작한다. 잘라 내는 함수를 곱하고 특이점이 원점뿐임을 쓰는 발상은 같다. 이 항목의 진술은 초함수 대신 연속함수와 시험함수의 적분으로 적었고, (1)의 증명은 뒤아멜 원리와 유일성으로 다시 썼다. (2)와 (3)의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

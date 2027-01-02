@@ -11,13 +11,13 @@ requires: [complex-field, modulus-of-complex-number, complex-triangle-inequality
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "14장 Fourier transforms: basic properties, Theorem 14.10 과 그 증명 (pp.83–84), Theorem 14.11 과 그 증명 (pp.84–85), Lemma 14.5, 14.6, Corollary 14.7 (p.81)"
+    loc: "14장 Fourier transforms: basic properties, Theorem 14.10 과 그 증명 (pp.83–84), Theorem 14.11 과 그 증명 (pp.84–85), Lemma 14.5, 14.6, Corollary 14.7 (p.81), Table 14.1 (p.82), Example 14.14 (p.86)"
     checked: original
-    note: "(1)과 (2)의 m = 1 인 경우는 Theorem 14.10 의 (a)와 (b), (3)의 m = 1 인 경우는 Theorem 14.11 의 (b), (5)는 Corollary 14.7 과 맞대응한다. 출처는 지수에 2π 를 넣지 않고 르베그 적분을 쓴다. 출처는 (a)를 C_c^1 의 함수(더 일반으로는 W^{1,1} 의 함수)에 대해 부분적분으로 보인다. 이 항목은 콤팩트 집합 밖에서 0 이라는 가정이 없는 C^1 함수를 범프 함수로 잘라 얻는다. (5)의 증명도 다르다. 출처는 L¹ 에서 평행이동이 연속이라는 것을 쓰고, 이 항목은 매끄러운 함수로 어림한 뒤 (3)을 쓴다. (3)의 m 이 일반인 경우의 증명은 이 사이트에서 썼다."
+    note: "(1)과 (2)의 m = 1 인 경우는 Theorem 14.10 의 (a)와 (b), (3)의 m = 1 인 경우는 Theorem 14.11 의 (b), (5)는 Corollary 14.7 과 맞대응한다. 출처는 지수에 2π 를 넣지 않고 르베그 적분을 쓴다. 출처는 (a)를 C_c^1 의 함수(더 일반으로는 W^{1,1} 의 함수)에 대해 부분적분으로 보인다. 이 항목은 콤팩트 집합 밖에서 0 이라는 가정이 없는 C^1 함수를 범프 함수로 잘라 얻는다. (5)의 증명도 다르다. 출처는 L¹ 에서 평행이동이 연속이라는 것을 쓰고, 이 항목은 매끄러운 함수로 어림한 뒤 (3)을 쓴다. Example 14.14 는 (1 − |x|)₊ 의 변환이 |ξ|^{−2} 의 크기로 준다는 것이고, (3)의 m ≥ n + 1 이 꼭 필요한지 묻는 확인 질문과 같은 발상이다. Table 14.1 의 셋째 줄은 e^{−|x|} 의 변환이고, 반례 '천천히 줄면 변환에 뾰족한 점이 생긴다'는 그것을 거꾸로 읽은 것이다. (3)의 m 이 일반인 경우의 증명은 이 사이트에서 썼다."
   - ref: dionne-partial-differential-equations
-    loc: "Fourier Transforms 절, Proposition FTLofPs 의 3번, distributions.tex:1379–1384, Proposition distr_C0_four_transf, distributions.tex:1405–1408, Proposition distr_frr_tempT 의 1번, distributions.tex:1648–1653"
+    loc: "Fourier Transforms 절, Proposition FTLofPs 의 3번, distributions.tex:1380–1384, Proposition distr_C0_four_transf, distributions.tex:1405–1408, Proposition distr_four_f 와 그 증명, distributions.tex:1505–1575, Proposition distr_frr_tempT 의 1번, distributions.tex:1648–1652"
     checked: original
-    note: "출처는 C_c^m 의 함수의 편도함수의 변환, 적분가능한 함수의 변환이 무한대에서 0 으로 간다는 것, 급감소함수의 변환이 급감소함수라는 것을 진술한다. 첫째의 증명은 독자에게 맡기고 나머지 둘에는 증명이 없다. 증명은 이 사이트에서 썼다. 출처의 지수에는 2π 가 없어 (2πi)^r ξ_α 대신 (iξ)^α 가 나온다."
+    note: "출처는 C_c^m 의 함수의 편도함수의 변환, 적분가능한 함수의 변환이 무한대에서 0 으로 간다는 것, 급감소함수의 변환이 급감소함수라는 것을 진술한다. 첫째의 증명은 독자에게 맡기고 나머지 둘에는 증명이 없다. C_c^∞ 의 함수의 변환이 급감소한다는 것은 Proposition distr_four_f 에서 증명한다. 출처의 지수에는 2π 가 없으므로 (2πi)^r ξ_α 의 자리에 (iξ)^α 가 온다. FTLofPs 의 3번에는 두 공식의 다항식이 모두 (−ix)^α 로 적혀 있다. 이 항목의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

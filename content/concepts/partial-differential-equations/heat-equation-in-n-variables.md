@@ -10,9 +10,9 @@ summary: 공간 변수가 n 개인 열방정식과 그 고전적 해를 정한�
 requires: [partial-differential-equation, linear-change-of-variables-in-pde, harmonic-function-in-rn, orthogonal-matrix, second-partial-derivatives, partial-derivative, vector-fields-and-forms, interior-and-closure, heine-borel-in-rn, euclidean-metric-on-rn, open-set-in-metric-space, continuous-map, composition-of-continuous-maps, cosine-and-sine, exponential-function, derivative-rules, finite-sum-of-reals, separated-solutions-of-the-heat-equation, maximum-principle-for-the-heat-equation]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Higher Dimensional Heat Equation 절, heat.tex:315 부터"
+    loc: "Heat Equation 장의 첫머리, heat.tex:1–42; One Dimensional Heat (Diffusion) Equation 소절의 성질 목록, heat.tex:57–78; Higher Dimensional Heat Equation 절, heat.tex:315 부터; Maximum Principle 절의 정리, heat.tex:967–973; Addendum 절, heat.tex:1793–1800"
     checked: original
-    note: "출처는 x ∈ ℝⁿ, t > 0 에서 ∂u/∂t − Δu = 0 의 코시 문제를 적는다. 열원 F 와 계수 κ 를 넣은 꼴, 해의 정의역을 열린집합으로 둔 것, 번호 붙은 성질과 증명, 포물 경계는 이 사이트에서 썼다."
+    note: "출처는 장의 첫머리에서 ℝⁿ 의 열린집합 Ω 위의 ∂u/∂t − c²Δu = 0 을 적고, 뒤의 절에서 c = 1 인 코시 문제를 다룬다. 평행이동, 일차결합, 크기 바꾸기 (x, t) ↦ (√a x, at) 로 해가 해로 간다는 것은 n = 1 에서 증명 없이 목록으로 적고, t 를 −t 로 바꾸면 방정식이 달라진다는 것은 Addendum 에 적는다. 포물 경계에 해당하는 집합은 약한 최대 원리의 진술에 이름 없이 나온다. 번호 붙은 성질의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

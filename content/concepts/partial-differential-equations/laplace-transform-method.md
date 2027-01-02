@@ -10,9 +10,9 @@ summary: "시각에 대해 라플라스 변환을 하면 열방정식은 매개�
 requires: [heat-equation-in-n-variables, laplace-transform, laplace-transform-of-derivatives-and-convolutions, laplace-transform-table, integral-on-an-open-set, parameter-integrals-over-open-sets, solution-space-of-order-n-equation, hyperbolic-cosine-and-sine, error-function-and-step-data, mean-value-theorem, fundamental-theorem-of-calculus-second-form, limits-of-exponential-logarithm-and-powers, interior-regularity-for-the-heat-equation, weierstrass-m-test, heat-conduction-model, extreme-value-theorem]
 sources:
   - ref: lebl-diffyqs
-    loc: "6.5절 Solving PDEs with the Laplace transform, 첫 문단과 Example 6.5.1 (pp.320–322), Example 6.5.3 (p.324)"
+    loc: "6.5절 Solving PDEs with the Laplace transform, 첫머리와 Example 6.5.1 (pp.320–322), Example 6.5.3 (p.324); Exercise 4.6.9 (p.241)"
     checked: original
-    note: "출처는 한 변수에 대해 변환해 상미분방정식으로 바꾸고, 풀고, 되돌린다는 순서를 말로 적고 예로 보인다. Example 6.5.3 은 끝의 기울기가 주어진 반직선의 열방정식이고, 해가 유계라는 조건이 먼 끝의 경계 조건을 대신한다고 적는다. 절차의 1–3 이 이것이다. (1)의 조건과 증명, 단계 4 를 따로 둔 것, 두 예는 이 사이트에서 썼다. 쪽수는 version 6.12 의 PDF 로 확인했다."
+    note: "출처는 한 변수에 대해 변환해 상미분방정식으로 바꾸고, 풀고, 되돌린다는 순서를 말로 적고 예로 보인다. Example 6.5.3 은 끝의 기울기가 주어진 반직선의 열방정식이고, 해가 유계라는 조건이 먼 끝의 경계 조건을 대신한다고 적는다. 절차의 1–3 이 이것이다. Exercise 4.6.9 는 한쪽 끝이 단열되고 다른 끝의 온도가 0 인 막대를 변수분리로 푸는 문제이고, 예시 '한쪽 끝이 단열된 막대'와 경계 조건의 종류가 같다. (1)의 조건과 증명, 단계 4 를 따로 둔 것, 두 예는 이 사이트에서 썼다. 쪽수는 version 6.12 의 PDF 로 확인했다."
   - ref: jakobsen-introduction-to-pdes
     loc: "11.3.2절 The heat equation on a finite interval, 식 (732)–(739) (pp.208–209)"
     checked: original

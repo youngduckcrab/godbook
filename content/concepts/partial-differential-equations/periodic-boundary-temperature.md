@@ -11,9 +11,13 @@ requires: [heat-equation-in-n-variables, heat-equation-on-a-half-line, error-fun
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "5.3.2소절 Underground temperature oscillations (pp.289–292)"
+    loc: "5.3.2소절 Underground temperature oscillations (pp.289–291), Exercise 5.3.7, 5.3.8, 5.3.102 (p.292)"
     checked: original
-    note: "끝 온도가 A₀cos ωt 인 반직선에서 복소지수함수로 주기적인 해를 구하고, 땅속에서 계절이 반대로 되는 깊이를 k = 0.005 cm²/s 로 계산한다. (1), (3), (5)와 예가 이것이다. 출처는 처음 온도가 무엇이든 시간이 지나면 이 해에 가까워진다고 말로 적는다. (2)의 어림과 증명은 이 사이트에서 썼다. 쪽수는 version 6.12 의 PDF 로 확인했다."
+    note: "끝 온도가 A₀cos ωt 인 반직선에서 복소지수함수로 주기적인 해를 구하고, 땅속에서 계절이 반대로 되는 깊이를 k = 0.005 cm²/s 로 계산한다. (1), (3), (5)와 예가 이것이다. 출처는 이 해를 처음 조건과 무관한 주기적인 해라고 부르고(p.289), x → ∞ 에서 유계라는 조건으로 한 항을 버린다(p.291). 반례 '유계가 아닌 주기적인 해'는 그 버린 항과 같은 대상이다. (2)의 어림과 증명은 이 사이트에서 썼다. 쪽수는 version 6.12 의 PDF 로 확인했다."
+  - ref: langtangen-linge-finite-difference-computing
+    loc: "Problem 3.9 Oscillating surface temperature of the earth (pp.380–381)"
+    checked: original
+    note: "출처는 표면의 온도가 사인으로 변하는 땅의 문제를 길이 √(2α/ω) 와 시간 1/ω 로 재어 해 e^{−x}sin(x − t) 를 적고, 시각과 깊이의 한계를 크게 할 때 보게 되는 해라고 적는다. 그 길이가 (5)의 감쇠 깊이 d 이다. 출처의 식은 x = 0 에서 sin(−t) 이고, 문제에 적힌 끝의 조건은 sin t 이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

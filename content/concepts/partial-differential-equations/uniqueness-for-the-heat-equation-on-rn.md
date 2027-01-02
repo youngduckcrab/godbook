@@ -11,9 +11,9 @@ requires: [euclidean-metric-on-rn, continuous-map, continuous-on-compact-is-unif
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 Remarks 의 둘째, 셋째 항목 (heat.tex:507–553) 과 뒤이은 유일성 Proposition (heat.tex:555 부터)"
+    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 Remarks 의 둘째, 셋째 항목 (heat.tex:513–548) 과 뒤이은 유일성 Proposition (heat.tex:555–568), 그 증명 (heat.tex:570–752)"
     checked: original
-    note: "출처의 Proposition 은 모든 ε > 0 에서 해와 그 그래디언트가 C_εe^{ε‖x‖²} 이하라고 가정하고, 해와 시각을 거꾸로 돌린 열핵 K(x − x₀, t₀ − t)로 만든 벡터장에 발산 정리를 써서 증명한다. 이 항목은 해만의 어림 Ae^{a‖x‖²} 을 a 하나에서 가정하고 비교함수와 최대 원리로 증명한다. 직선에서의 같은 증명은 티호노프의 유일성 정리 항목에 있다. (4)는 이 사이트에서 썼다."
+    note: "출처의 Proposition 은 모든 ε > 0 에서 처음 값이 0 인 해와 그 그래디언트가 C_εe^{ε‖x‖²} 이하라고 가정하고, 해와 시각을 거꾸로 돌린 열핵 K(x − x₀, t₀ − t)로 만든 벡터장에 발산 정리를 써서 증명한다. 이 항목은 해만의 어림 Ae^{a‖x‖²} 을 a 하나에서 가정하고 비교함수와 최대 원리로 증명한다. 직선에서의 같은 증명은 티호노프의 유일성 정리 항목에 있다. (4)는 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

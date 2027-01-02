@@ -18,6 +18,10 @@ sources:
     loc: "3.3절 Heat conduction, 식 (32)–(34) (pp.14–15)"
     checked: original
     note: "출처는 에너지 밀도 CρT 와 푸리에 법칙 f = −qT_x 로 열방정식을 세운다. 이 항목의 열류와 전도율은 이 뜻이다."
+  - ref: lebl-diffyqs
+    loc: "6.5절 Solving PDEs with the Laplace transform, Example 6.5.3 (p.324)"
+    checked: original
+    note: "출처는 처음 온도가 0 인 반직선에서 끝의 기울기가 y_x(0, t) = f(t) 로 주어진 문제를 라플라스 변환으로 풀어 해를 적분으로 적는다. f 가 상수이면 이 항목의 정해진 열류의 문제와 같은 대상이다. 쪽수는 version 6.12 의 PDF 로 확인했다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

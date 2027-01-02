@@ -11,9 +11,9 @@ requires: [heat-equation-in-n-variables, heat-kernel, heat-conduction-model, ini
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Laplace Equation 장 첫머리의 Robin Boundary Conditions (laplace.tex:30–43)"
+    loc: "Heat Equation 장의 첫머리, heat.tex:31–38; Laplace Equation 장의 첫머리, Robin Boundary Conditions (laplace.tex:30–45)"
     checked: original
-    note: "출처에는 로뱅 경계 조건의 정의와 뉴턴 냉각이라는 물리적 뜻이 라플라스 방정식에 대하여 있다. 이 항목의 진술의 틀은 영상법에서 오고, 핵의 식과 어림과 증명은 이 사이트에서 썼다."
+    note: "출처는 로뱅 경계 조건 ∂u/∂ν + α(u − u₀) = 0 을 열방정식과 라플라스 방정식에 대하여 적고, 경계를 지나는 열이 안팎의 온도 차에 비례한다는 뉴턴의 법칙으로 읽는다. 이 항목의 조건은 바깥 온도가 0 인 경우이다. 진술의 틀은 영상법에서 오고, 핵의 식과 어림과 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

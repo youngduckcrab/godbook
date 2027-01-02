@@ -10,9 +10,9 @@ summary: "열린집합 위의 복소수값 함수의 적분을 실수부와 허�
 requires: [complex-number, complex-field, complex-conjugate, modulus-of-complex-number, continuity-of-complex-operations, improper-integral-of-complex-valued-function, partial-derivative, partial-differential-equation, k-times-continuously-differentiable, rules-for-k-times-continuously-differentiable-maps, integral-on-an-open-set, iterated-integrals-on-open-sets, change-of-variables-on-open-sets, decreasing-limits-of-integrals, symmetry-of-mixed-partial-derivatives, classical-and-weak-solutions, parameter-integrals-over-open-sets]
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "11.1.3소절 Complex-valued functions, 첫 두 문단 (p.142)"
+    loc: "11.1.3소절 Complex-valued functions, 첫 세 문단 (p.142)"
     checked: original
-    note: "출처(p.142)는 f = u + iv 의 적분을 ∫u + i∫v 로 정하고 'We make the same definition for every other type of integral (improper, multivariable, etc.)'라고 적는다. 이 항목의 정의는 그 여러 변수의 경우를 열린집합 위의 적분에 쓴 것이다. (1)–(6)은 이 사이트의 실함수에 관한 항목들을 실수부와 허수부에 쓴 것이고 증명은 이 사이트에서 썼다."
+    note: "출처(p.142)는 f = u + iv 의 적분을 ∫u + i∫v 로 정하고 'We make the same definition for every other type of integral (improper, multivariable, etc.)'라고 적는다. 이 항목의 정의는 그 여러 변수의 경우를 열린집합 위의 적분에 쓴 것이다. 도함수를 실수부와 허수부로 정하는 것은 셋째 문단에 한 변수의 경우로 있다. (1)–(6)은 이 사이트의 실함수에 관한 항목들을 실수부와 허수부에 쓴 것이고 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

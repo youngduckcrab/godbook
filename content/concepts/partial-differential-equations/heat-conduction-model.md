@@ -10,9 +10,17 @@ summary: 상자마다 에너지가 보존된다는 것과 열류가 온도의 �
 requires: [heat-equation-in-n-variables, vector-fields-and-forms, divergence-theorem-on-familiar-regions, closed-box-in-rn, fubini-theorem-on-a-box, riemann-integral-on-a-box, riemann-integral-on-a-box-in-low-dimensions, continuous-functions-on-a-box-are-integrable, linearity-and-monotonicity-on-a-box, fundamental-theorem-of-calculus-second-form, positive-definite-matrix, continuously-differentiable-map, partial-derivative, standard-inner-product, rn-identifications-and-concatenation, finite-sum-of-reals, linear-change-of-variables-in-pde]
 sources:
   - ref: jakobsen-introduction-to-pdes
-    loc: "3.2절 Diffusion, 식 (25)–(30) (pp.12–13); 3.3절 Heat conduction, 식 (31)–(35) (pp.14–15)"
+    loc: "3.2절 Diffusion, 식 (25)–(30) (pp.12–13); 3.3절 Heat conduction, 식 (31)–(35) (pp.14–15); 4장의 경계 조건 (pp.20–21)"
     checked: original
-    note: "출처는 1차원 구간에서 질량과 에너지의 보존을 적고, 픽의 법칙 f = −ku_x 와 푸리에 법칙 f = −qT_x 를 넣어 확산방정식과 열방정식을 얻은 뒤 D = q/(Cρ) 로 쓴다. 2차원과 3차원의 식은 결과만 적는다. 픽의 법칙을 'only a phenomenological approximate relation' 이라 부른다. 이 항목은 ℝⁿ 의 상자와 시간 구간에서 보존을 적고, 방정식과 같다는 것을 두 방향 모두 증명한다. 전도율이 행렬인 경우와 경계 조건의 정리는 이 사이트에서 썼다."
+    note: "출처는 1차원 구간에서 질량과 에너지의 보존을 적고, 픽의 법칙 f = −ku_x 와 푸리에 법칙 f = −qT_x 를 넣어 확산방정식과 열방정식을 얻은 뒤 D = q/(Cρ) 로 쓴다. 2차원과 3차원의 식은 결과만 적는다. 픽의 법칙을 'only a phenomenological approximate relation' 이라 부른다. 4장은 디리클레, 노이만, 로뱅 조건을 적고 열의 말로 읽는다. 이 항목은 ℝⁿ 의 상자와 시간 구간에서 보존을 적고, 방정식과 같다는 것을 두 방향 모두 증명한다. 전도율이 행렬인 경우는 이 사이트에서 썼다."
+  - ref: langtangen-linge-finite-difference-computing
+    loc: "3.8.1절 Diffusion of a substance (pp.366–368); 3.8.2절 Heat conduction, 식 (3.124), (3.125) (pp.368–371); Problem 3.9 (pp.380–381)"
+    checked: original
+    note: "출처는 임의의 부피 V 에서 보존을 적고 발산 정리로 방정식을 얻으며, 열원 f 와 푸리에 법칙 q = −k∇T 를 넣어 여러 변수의 열방정식을 얻는다. 이 항목의 보존과 방정식의 관계와 같은 발상이다. Problem 3.9 는 표면의 온도가 주기적으로 변할 때 땅속의 온도를 길이 √(2α/ω) 를 단위로 재는 문제이고, 예시 '땅속에서 1년 동안 온도가 퍼지는 거리'와 같은 발상이다."
+  - ref: dionne-partial-differential-equations
+    loc: "Heat Equation 장의 첫머리, heat.tex:13–39"
+    checked: original
+    note: "출처는 경계의 온도를 정하는 조건, 바깥 법선 방향의 미분계수를 정하는 조건(0 이면 단열), 둘을 섞은 조건, 바깥과의 온도 차에 비례해 열이 흐른다는 조건을 적고 마지막 것을 Newton's Law of heating 이라 부른다. 이 항목의 경계 조건과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

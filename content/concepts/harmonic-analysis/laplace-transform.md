@@ -10,11 +10,11 @@ summary: "양의 반직선 위의 함수에 지수함수를 곱해 적분한 것
 requires: [exponential-function, laws-of-exponential-function, higher-derivative, series-of-functions, uniform-convergence, uniform-limit-of-continuous-maps, integral-on-an-open-set, change-of-variables-on-open-sets, decreasing-limits-of-integrals, exponential-integrals-determine-a-function]
 sources:
   - ref: lebl-diffyqs
-    loc: "6.1.1 The transform (pp.293–296), Theorem 6.1.1 (p.295); 6.1.2 Existence and uniqueness, Theorem 6.1.2 (p.296), Theorem 6.1.3 (p.297); 6.1.3 The inverse transform 의 first shifting property 와 Exercise 6.1.4 (p.298); 6.2.3 Using the Heaviside function 의 second shifting property (p.302); Exercise 6.2.7 (p.306)"
+    loc: "6.1.1 The transform (pp.293–296), Theorem 6.1.1 (p.295), 변환이 없는 함수 (p.296); 6.1.2 Existence and uniqueness, Theorem 6.1.2 (p.296), Theorem 6.1.3 과 그 뒤의 글 (p.297); 6.1.3 The inverse transform 의 first shifting property 와 Exercise 6.1.4 (p.298); 6.2.3 Using the Heaviside function 의 second shifting property (p.302), Exercise 6.2.9 (p.307); 6.2.6 Periodic functions (pp.305–306), Exercise 6.2.14 (p.307); Exercise 6.2.7 (p.306)"
     checked: original
-    note: "쪽수는 2026년 12월 11일 자 version 6.12 의 PDF 로 확인했다. 출처는 [0, ∞) 에서 연속이고 지수형인 함수에 대해 변환의 존재를 말하고, 이 항목은 |f(t)|e^{−σt} 의 적분이 유한하다는 조건만 둔다. 유일성(Theorem 6.1.3)은 출처에 증명 없이 적혀 있다. (2)는 Exercise 6.2.7 이 묻는 성질이다. 증명은 이 사이트에서 썼다."
+    note: "쪽수는 2026년 12월 11일 자 version 6.12 의 PDF 로 확인했다. 출처는 [0, ∞) 에서 연속이고 지수형인 함수에 대해 변환의 존재를 말하고, 이 항목은 |f(t)|e^{−σt} 의 적분이 유한하다는 조건만 둔다. 유일성(Theorem 6.1.3)은 출처에 증명 없이 적혀 있다. (1)의 (iii)은 Theorem 6.1.2 의 뒤에 지수형인 함수의 경우로 있다. (2)는 Exercise 6.2.7 이, (3)의 (iii)은 Exercise 6.2.9 가 묻는 성질이다. 반례 '어디에서도 변환되지 않는 함수'의 두 함수는 출처(p.296)의 예와 같은 대상이고, 반례 '유일성은 연속인 점에서만 말한다'는 출처(p.297)가 불연속점의 값은 변환에 나타나지 않는다고 적는 것과 같은 발상이다. 예시 '기하급수로 되풀이되는 함수'의 함수는 Exercise 6.2.14 의 것과 끊기는 점의 값 말고는 같고, 6.2.6 은 주기함수의 변환을 한 주기의 적분으로 적는다. 증명은 이 사이트에서 썼다."
   - ref: jakobsen-introduction-to-pdes
-    loc: "11.3절 The Laplace transform, 식 (705) (p.203), 식 (716)–(720) (p.205), 식 (730) (p.207)"
+    loc: "11.3절 The Laplace transform, 식 (705) (p.203), 식 (716)–(720) (p.205); 11.3.1절 The wave equation on a half interval, 식 (730) (p.207)"
     checked: original
     note: "출처는 푸리에 변환에서 라플라스 변환을 끌어내고, 변수 λ 를 복소수까지 넓혀 복소평면의 직선 위의 적분으로 역변환을 적는다. 이 항목의 s 는 실수이고 역변환의 적분을 쓰지 않는다. 식 (730)은 함수를 늦추는 계산이며 (3)의 (iii)과 맞대응한다."
 status: reviewed

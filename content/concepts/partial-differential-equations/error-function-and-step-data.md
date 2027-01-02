@@ -13,6 +13,14 @@ sources:
     loc: "3.3.1절 Properties of the solution, 식 (3.43)–(3.47) (pp.275–276)"
     checked: original
     note: "출처는 erf 를 식 (3.44)로 정하고 홀함수라는 것과 ±∞ 에서의 극한을 적은 뒤, 계단 모양의 처음 자료에 맞는 해를 ½erfc((x − ½)/√(4αt)) 로 적는다. 계단의 방향이 이 항목과 반대이다. (2)의 어림, 처음 자료로의 수렴, (4)의 유일성, (5)와 증명은 이 사이트에서 썼다."
+  - ref: dionne-partial-differential-equations
+    loc: "Heat Equation 장, One Dimensional Heat (Diffusion) Equation 소절, heat.tex:80–130"
+    checked: original
+    note: "출처는 x > 0 에서 1, x < 0 에서 0 인 처음 자료의 해 Q(x, t) = 1/2 + (1/√π)∫_0^{x/(2c√t)} e^{−r²} dr 를 구하고, x = 0 에서의 값을 1/2 로 적으며, 원점에 특이점이 있다고 말한다. (3)의 u 와 같은 대상이고 계단의 방향도 같다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "11.2.1절 The heat equation on a semi-infinite interval, 식 (697)–(702) (p.202)"
+    checked: original
+    note: "출처는 오차함수를 식 (698)로 정하고, 끝의 온도가 0 이고 처음 온도가 상수 u₀ 인 반직선의 해 u₀ erf(x/(2c√t)) 를 적는다. 이 항목의 (5)는 1 에서 이것을 뺀 꼴(c = 1, u₀ = 1)이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

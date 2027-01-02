@@ -10,9 +10,21 @@ summary: "한 점에 모인 열이 시각 t 에 ℝⁿ 에 퍼진 모양이다. 
 requires: [euclidean-metric-on-rn, standard-inner-product, cauchy-schwarz-inequality, partial-differential-equation, heat-equation-in-n-variables, heat-kernel, fourier-transform-on-rn, convolution-on-rn, integral-on-an-open-set, iterated-integrals-on-open-sets, change-of-variables-on-open-sets, parameter-integrals-over-open-sets, k-times-continuously-differentiable, smooth-map-on-a-subset, limits-of-exponential-logarithm-and-powers, laws-of-exponential-function, vector-fields-and-forms, orthogonal-matrix, finite-sum-of-reals, derivative, fourier-inversion-on-rn]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절 (heat.tex:369–400), 그 뒤 Theorem 의 증명의 식 heat_convol1, heat_convol2 (heat.tex:456–465); Fundamental Solution 절 (heat.tex:754–770)"
+    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절 (heat.tex:365–398), 그 뒤 Theorem 의 증명의 식 heat_convol1, heat_convol2 (heat.tex:465–474); One Dimensional Heat (Diffusion) Equation 소절의 K (heat.tex:132–136, 230–237); Fundamental Solution 절 (heat.tex:754–772), 그 Corollary (heat.tex:895–903)"
     checked: original
-    note: "출처는 t ≤ 0 에서 0 으로 늘인 함수 K 를 정하고 Gaussian kernel, Gauss-Weierstrass kernel, heat kernel 이라는 이름을 적는다. 적분이 1 이라는 것은 푸리에 변환의 원점에서의 값으로 얻고, t^{n/2} 을 곱하는 크기 바꾸기의 식도 적는다((3), (9)). 출처의 푸리에 변환은 지수에 2π 가 없고 (2π)^{n/2} 로 나눈 측도를 쓰므로 (5)의 식이 다르다. Fundamental Solution 절은 K 가 초함수의 뜻의 기본해라는 정리이고, 그 Corollary(heat.tex:895–903)의 증명은 (6)의 매끄러움을 계산 없이 쓴다. 편도함수의 꼴 (2), (6)의 증명, 기울기의 크기 (7), 시각에 대한 증가 (8)의 증명은 이 사이트에서 썼다."
+    note: "출처는 t ≤ 0 에서 0 으로 늘인 함수 K 를 정하고 Gaussian kernel, Gauss-Weierstrass kernel, heat kernel 이라는 이름을 적는다. n = 1 에서는 계단 자료의 해를 x 로 미분해 같은 함수를 얻는다. 적분이 1 이라는 것은 푸리에 변환의 원점에서의 값으로 얻고, t^{n/2} 을 곱하는 크기 바꾸기의 식도 적는다((3), (9)). 출처의 푸리에 변환은 지수에 2π 가 없고 (2π)^{n/2} 로 나눈 측도를 쓰므로 (5)의 식이 다르다. Fundamental Solution 절은 K 가 초함수의 뜻의 기본해라는 정리이고, 그 Corollary 의 증명은 (6)의 매끄러움을 계산 없이 쓴다. 편도함수의 꼴 (2), (6)의 증명, 기울기의 크기 (7), 시각에 대한 증가 (8)의 증명은 이 사이트에서 썼다."
+  - ref: laugesen-harmonic-analysis
+    loc: "15장 Fourier integrals: summability in norm, Example 15.6 (pp.90–91), Connection to PDEs 의 2번 (p.94)"
+    checked: original
+    note: "출처는 가우스 핵이 열방정식을 푼다는 것을 변환한 식 (15.20)을 적분 기호 아래에서 미분해 보인다. ω = 1/√(2t) 로 둔 가우스 핵이 이 항목의 열핵이다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "11.1.2절 The Cauchy problem for the heat equation, 식 (610), (613)–(617) (pp.189–190)"
+    checked: original
+    note: "출처는 n = 1 이고 계수가 c² 인 경우의 열핵을 fundamental solution 이라 부르고, x = x₀ 에 놓인 점 열원이 만드는 온도 분포라고 읽는다. 적분이 1 이라는 식 (617)은 독자에게 확인을 맡긴다. (3)의 n = 1 인 경우와 같은 대상이다."
+  - ref: langtangen-linge-finite-difference-computing
+    loc: "3.3.1절 Properties of the solution, 식 (3.48) (p.276); Exercise 3.4 (p.292)"
+    checked: original
+    note: "출처의 (3.48)은 n = 1 의 가우스 꼴의 해이고, Exercise 3.4 의 a)는 한 변수의 해를 곱해 여러 변수의 해를 얻는 문제이다. 열핵을 좌표마다의 곱으로 적는 것과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

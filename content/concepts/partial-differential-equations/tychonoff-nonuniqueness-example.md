@@ -11,7 +11,7 @@ requires: [euclidean-metric-on-rn, partial-differential-equation, heat-equation-
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 Remarks 의 셋째 항목 (heat.tex:522–548)"
+    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 Remarks 의 셋째 항목 (heat.tex:525–548)"
     checked: original
     note: "출처의 g 는 t < 0 에서도 e^{−1/t²} 이다. 여기서는 t ≤ 0 에서 0 으로 두어 해가 t ≤ 0 에서 영함수가 되게 했다. 출처는 같은 꼴의 급수를 적고 콤팩트 집합 위의 고른 수렴을 증명 없이 말한다. 도함수의 어림 (1), 고른 수렴의 증명, 크기의 어림 (3)과 유일성 정리와의 비교 (4), (5)는 이 사이트에서 썼다."
 status: reviewed

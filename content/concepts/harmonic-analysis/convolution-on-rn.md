@@ -10,9 +10,9 @@ summary: "절대적분가능한 함수와 유계인 연속함수의 합성곱을
 requires: [modulus-of-complex-number, complex-triangle-inequality, laws-of-exponential-function, norm-in-inner-product-space, heine-borel-in-rn, continuous-on-compact-is-uniformly-continuous, partial-differential-equation, iterated-integrals-on-open-sets, change-of-variables-on-open-sets, parameter-integrals-over-open-sets, convolution-on-the-line, complex-valued-integrals-over-open-sets, rapidly-decreasing-functions-on-rn, fourier-transform-on-rn, fourier-transform-and-derivatives-on-rn]
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "14장 Fourier transforms: basic properties, Definition 14.12, Theorem 14.13 (pp.85–86), Convolution facts 의 1번, 2번 (p.86); 15장 Fourier integrals: summability in norm, Definition 15.1 (p.87), Example 15.2 (p.88), Theorem 15.7 (p.92)"
+    loc: "14장 Fourier transforms: basic properties, Definition 14.12, Theorem 14.13 (pp.85–86), Convolution facts 의 1번, 2번 (p.86); 15장 Fourier integrals: summability in norm, Definition 15.1 (p.87), Example 15.2 (p.88), Example 15.6 (pp.90–91), Theorem 15.7 (p.92)"
     checked: original
-    note: "출처는 르베그 적분가능한 두 함수의 합성곱을 ∫ f(x − y)g(y) dy 로 정한다. 이 항목은 리만 적분의 상한으로 정한 적분을 쓰므로 한쪽을 유계인 연속함수로 두어 모든 점에서 값이 있게 하고, 그 연속함수 쪽에 x − y 를 넣는다. (2)의 부등식과 변환의 공식은 Theorem 14.13 과 같은 내용이다. (5)는 Theorem 15.7 의 (b)가 말하는 수렴을 가우스 핵에 대해 오차의 어림으로 적은 것이다. 어림과 증명은 이 사이트에서 썼다."
+    note: "출처는 르베그 적분가능한 두 함수의 합성곱을 ∫ f(x − y)g(y) dy 로 정한다. 이 항목은 리만 적분의 상한으로 정한 적분을 쓰므로 한쪽을 유계인 연속함수로 두어 모든 점에서 값이 있게 하고, 그 연속함수 쪽에 x − y 를 넣는다. (2)의 부등식과 변환의 공식은 Theorem 14.13 과 같은 내용이다. (5)는 Theorem 15.7 의 (b)가 말하는 수렴을 가우스 핵에 대해 오차의 어림으로 적은 것이다. 가우스 핵은 Example 15.6 에 있다. 어림과 증명은 이 사이트에서 썼다."
   - ref: dionne-partial-differential-equations
     loc: "Fourier Transforms 절, distributions.tex:1213–1227 (합성곱), Proposition FTLofPs 의 1번, distributions.tex:1375–1376, Proposition distr_frr_tempT 의 2번, distributions.tex:1654–1656"
     checked: original

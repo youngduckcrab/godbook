@@ -11,9 +11,9 @@ requires: [euclidean-metric-on-rn, continuous-map, interior-and-closure, boundar
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Maximum Principle 절의 Theorem [Weak Maximum Principle] 과 그 증명, 이어지는 따름정리 (heat.tex:967–1046)"
+    loc: "Heat Equation 장, Maximum Principle 절의 Theorem [Weak Maximum Principle] (heat.tex:967–973)과 그 증명 (heat.tex:975–1038), 이어지는 유일성의 따름정리와 증명 (heat.tex:1040–1060)"
     checked: original
-    note: "출처의 정리는 a_ij 가 단위행렬이고 b = 0, c = 0 인 열방정식의 경우이고, (1)의 특별한 경우이다. 출처는 u 에 ε‖x‖² 을 더해 엄격한 부등식을 만들고, t = T 에서 이계 편도함수가 없을 수 있으므로 T 보다 작은 T′ 까지의 원기둥에서 최대점을 본다. 이 항목은 ε‖x‖² 을 더하는 대신 εt 를 뺀다. 그러면 확산 계수가 0 이어도 같은 증명이 된다. 일반 계수의 진술과 (2)–(4)의 증명은 이 사이트에서 썼다."
+    note: "출처의 정리는 a_ij 가 단위행렬이고 b = 0, c = 0 인 열방정식의 경우이고, (1)의 특별한 경우이다. 출처는 u 에 ε‖x‖² 을 더해 엄격한 부등식을 만들고, t = T 에서 이계 편도함수가 없을 수 있으므로 T 보다 작은 T′ 까지의 원기둥에서 최대점을 본다. 이 항목은 ε‖x‖² 을 더하는 대신 εt 를 뺀다. 그러면 확산 계수가 0 이어도 같은 증명이 된다. 출처의 따름정리는 처음 값과 경계값이 정해진 문제의 해가 하나뿐이라는 것이고 (3)의 둘째 문장의 특별한 경우이다. 일반 계수의 진술과 (2)–(4)의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

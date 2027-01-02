@@ -10,7 +10,7 @@ summary: "모든 편도함수가 어떤 다항식을 곱해도 유계인 매끄�
 requires: [complex-field, modulus-of-complex-number, complex-triangle-inequality, real-power, laws-of-exponential-function, p-integrals, derivative-of-complex-valued-function, function-of-moderate-decrease, rapidly-decreasing-function, norm-in-inner-product-space, operator-norm, square-integrable-functions-on-an-open-set, partial-differential-equation, k-times-continuously-differentiable, rules-for-k-times-continuously-differentiable-maps, smooth-map-on-a-subset, integral-on-an-open-set, iterated-integrals-on-open-sets, complex-valued-integrals-over-open-sets]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Fourier Transforms 절, distributions.tex:1455–1502 (정의와 적분가능성), Proposition DD_S_IncDense 의 1번, distributions.tex:1580–1586"
+    loc: "Fourier Transforms 절, distributions.tex:1453–1503 (정의와 적분가능성), Proposition DD_S_IncDense 의 1번, distributions.tex:1580–1586"
     checked: original
     note: "출처는 모든 다중지표 α, β 에서 x^α ∂^β f 가 유계인 매끄러운 f 로 급감소함수를 정한다. 이 항목은 x^α 대신 (1 + ‖x‖²)^N 을 쓰고 편도함수를 번호 열로 적는다. (1 + ‖x‖²)^N 은 다항식이고 |x^α| ≤ (1 + ‖x‖²)^{|α|} 이므로 두 조건은 같다. 출처는 적분가능성을 ‖x‖^{2k}|f| 가 유계이고 2k > n 이면 ‖x‖^{−2k} 이 공 밖에서 적분된다는 것으로 얻는다. 이 항목의 (1)은 좌표마다의 곱으로 누르므로 구면좌표를 쓰지 않는다. C_c^∞ 가 급감소함수에 들어 있다는 것은 출처의 Proposition 의 1번에 있고 거기에는 증명이 없다."
   - ref: limani-uncertainty-principle

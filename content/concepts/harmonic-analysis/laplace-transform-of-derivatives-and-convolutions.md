@@ -11,9 +11,9 @@ requires: [higher-derivative, continuously-differentiable, exponential-function,
 proof: full
 sources:
   - ref: lebl-diffyqs
-    loc: "6.2.1 Transforms of derivatives, Table 6.2 (p.300); 6.2.5 Transforms of integrals (p.305); 6.3.1 The convolution, 식 (6.2) (p.308), Theorem 6.3.1 (p.309)"
+    loc: "6.2.1 Transforms of derivatives, Table 6.2, Example 6.2.1 (p.300); 6.2.5 Transforms of integrals (p.305); 6.3.1 The convolution, 식 (6.2) (p.308), 성질의 목록과 Theorem 6.3.1 (p.309)"
     checked: original
-    note: "쪽수는 2026년 12월 11일 자 version 6.12 의 PDF 로 확인했다. 출처는 g 가 연속미분가능하고 지수형일 때 부분적분으로 도함수의 변환을 얻는다. 이 항목은 지수형이라는 가정을 도함수가 변환된다는 가정으로 바꾸고, 0 에서는 연속이기만 하면 되게 했다. 합성곱의 정리는 출처에 구분적으로 연속이고 지수형인 함수에 대해 증명 없이 적혀 있다. 출처의 합성곱은 f(τ)g(t − τ) 를 적분하고 이 항목은 f(t − τ)g(τ) 를 적분한다. 증명은 이 사이트에서 썼다."
+    note: "쪽수는 2026년 12월 11일 자 version 6.12 의 PDF 로 확인했다. 출처는 g 가 연속미분가능하고 지수형일 때 부분적분으로 도함수의 변환을 얻고, 연속이며 도함수가 구분적으로 연속인 함수에도 된다고 적는다. 이 항목은 지수형이라는 가정을 도함수가 변환된다는 가정으로 바꾸고, 0 에서는 연속이기만 하면 되게 했다. 합성곱의 정리는 출처에 구분적으로 연속이고 지수형인 함수에 대해 증명 없이 적혀 있다. 출처의 합성곱은 f(τ)g(t − τ) 를 적분하고 이 항목은 f(t − τ)g(τ) 를 적분한다. Example 6.2.1 은 이계 상미분방정식의 초깃값 문제를 변환으로 푸는 것이고, 예시 '상미분방정식의 초깃값 문제'와 같은 발상이다. 증명은 이 사이트에서 썼다."
   - ref: jakobsen-introduction-to-pdes
     loc: "11.3절 The Laplace transform, 식 (721) (p.206)"
     checked: original

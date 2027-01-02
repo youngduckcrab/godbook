@@ -10,9 +10,17 @@ summary: "공간 변수에 대해 푸리에 변환하면 열방정식은 주파�
 requires: [euclidean-metric-on-rn, standard-inner-product, partial-differential-equation, heat-equation-in-n-variables, heat-kernel-on-rn, integral-on-an-open-set, complex-valued-integrals-over-open-sets, parameter-integrals-over-open-sets, rapidly-decreasing-functions-on-rn, fourier-transform-on-rn, fourier-transform-and-derivatives-on-rn, convolution-on-rn, fourier-inversion-on-rn, plancherel-formula-on-rn, smooth-map-on-a-subset, vector-fields-and-forms, exponential-function, derivative, error-function-and-step-data]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 유도 (heat.tex:315–403)"
+    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 유도 (heat.tex:339–383)"
     checked: original
     note: "출처는 열방정식 ∂_tu = lap u 에서 f 가 급감소하고 u 와 ∂_tu 가 x 에 대해 절대적분가능하다고 두고 같은 차례로 계산해 열핵을 얻는다. 출처의 푸리에 변환은 지수에 2π 가 없고 (2π)^{n/2} 로 나눈 측도를 쓰므로 곱해지는 함수가 e^{−t‖ξ‖²} 이다. 이동하는 항 b 와 비례하는 항 c, 얻은 식이 해라는 확인 (1)–(3)은 이 사이트에서 썼다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "11.1.2절 The Cauchy problem for the heat equation, 식 (597)–(611) (pp.187–189)"
+    checked: original
+    note: "출처는 직선에서 계수가 c² 인 열방정식을 x 에 대해 푸리에 변환하고, 주파수마다 떨어진 상미분방정식을 풀고, 적분의 순서를 바꾸어 핵과의 적분으로 되돌린다. 절차의 첫째에서 셋째 걸음과 같은 대상이다. 출처의 변환은 1/√(2π) 를 앞에 두고 지수에 2π 를 넣지 않는다."
+  - ref: laugesen-harmonic-analysis
+    loc: "15장 Fourier integrals: summability in norm, Connection to PDEs 의 2번 (p.94)"
+    checked: original
+    note: "출처는 변환 쪽에 e^{−|ξ|²t} 를 곱한 적분을 미분해 열방정식의 해임을 보인다. (1)과 (2)의 b = 0, c = 0 인 경우와 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

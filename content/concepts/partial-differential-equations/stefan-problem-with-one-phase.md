@@ -11,9 +11,9 @@ requires: [similarity-method-for-the-heat-equation, error-function-and-step-data
 proof: full
 sources:
   - ref: font-one-phase-stefan-problem
-    loc: "2절, 식 (2)–(5) (p.3); 2.2절 Neumann solution, 식 (7), (8) (p.4)"
+    loc: "2절, 식 (2)–(5) (p.3); 2.1절, 식 (6a)–(6e) (pp.3–4); 2.2절 Neumann solution, 식 (7), (8) (p.4); 3절, 식 (9), (10) (p.5)"
     checked: original
-    note: "출처는 물질이 어는 문제를 세우고, 전도율이 상수인 경우의 닮음해 T = −1 + erf(x/(2√t))/erf(λ), s = 2λ√t 와 λ 의 방정식 β√π λ erf(λ)e^{λ²} = 1 을 적는다. 이 항목의 u 는 −T, ℓ₀ 는 λ, B 는 1/β 이다. 해가 하나뿐이라는 (1)의 주장, 어림 (2)와 증명은 이 사이트에서 썼다."
+    note: "출처는 물질이 어는 문제를 세우고, 전도율이 상수인 경우의 닮음해 T = −1 + erf(x/(2√t))/erf(λ), s = 2λ√t 와 λ 의 방정식 β√π λ erf(λ)e^{λ²} = 1 을 적는다. 이 항목의 u 는 −T, ℓ₀ 는 λ, B 는 1/β 이다. 출처는 잠열을 현열로 나눈 β 를 스테판 수라 부르고, 이 항목의 B 는 그 역수이다. 3절의 β 가 클 때의 전개에서 첫 항 −1 + x/s 는 온도를 x 의 일차함수로 둔 것이고, 예시 '온도를 직선으로 어림하면 얻는 답'과 같은 발상이다. 해가 하나뿐이라는 (1)의 주장, 어림 (2)와 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

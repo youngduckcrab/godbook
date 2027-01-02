@@ -11,11 +11,11 @@ requires: [heat-equation-in-n-variables, heat-kernel, heat-kernel-on-rn, heat-eq
 proof: full
 sources:
   - ref: jakobsen-introduction-to-pdes
-    loc: "11.2.1절 The heat equation on the half-line, 식 (695)–(697) (pp.200–202)"
+    loc: "11.2.1절 The heat equation on a semi-infinite interval, 식 (683)–(696)의 풀이 (pp.200–202), 식 (697)–(702) (p.202), 식 (703), (704) (p.203)"
     checked: original
-    note: "출처는 확산계수가 c² 인 방정식을 x 에 대한 사인 변환으로 풀어, 처음 온도의 항과 끝 온도의 항을 더한 식을 얻는다. 둘째 항의 핵 −2c²∂_xG 가 (1)의 ψ 이다. 식을 얻는 계산은 형식적이고 해라는 것과 유일하다는 것은 다루지 않는다. (2)의 경계값, (3), (6)의 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 확산계수가 c² 인 방정식을 x 에 대한 사인 변환으로 풀어, 처음 온도의 항 (695)와 끝 온도의 항 (696)을 더한 식을 얻는다. 둘째 항의 핵 −2c²∂_xG 가 (1)의 ψ 이고, 식은 (3)의 (ii)의 것과 같다. 끝 온도가 0 이고 처음 온도가 상수인 경우에는 처음 값과 끝의 값을 확인하며, 처음 온도가 유계이면 그 항이 M erf(x/(2c√t)) 이하라서 시각이 크면 끝 온도의 항만 남는다고 적는다. (2)의 경계값, (3)과 (6)의 진술과 증명은 이 사이트에서 썼다."
   - ref: lebl-diffyqs
-    loc: "6.5절 Example 6.5.3 (p.324), Exercise 6.5.105 (p.326)"
+    loc: "6.5절 Example 6.5.3 (p.324), Exercise 6.5.105 (p.326)과 그 답 (p.455)"
     checked: original
     note: "끝의 기울기가 주어진 반직선을 라플라스 변환으로 풀어 합성곱으로 적는 예와, 끝 온도 f(t) 가 주어진 반직선의 연습문제이다. 앞의 것이 (6), 뒤의 것이 (2)와 (5)의 계산이다. 쪽수는 version 6.12 의 PDF 로 확인했다."
 status: reviewed

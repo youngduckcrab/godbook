@@ -10,9 +10,13 @@ summary: 문제가 공간을 λ 배 시간을 λ² 배 하는 변환에서 그�
 requires: [heat-equation-in-n-variables, harmonic-function-in-rn, partial-differential-equation, chain-rule, derivative-rules, first-order-linear-equation, linear-equation-of-order-n, solution-space-of-order-n-equation, fundamental-theorem-of-calculus-first-form, fundamental-theorem-of-calculus-second-form, heat-kernel, gaussian-integral, properties-of-improper-integrals, improper-integral, tychonoff-uniqueness-theorem, initial-value-problem-for-the-heat-equation, higher-derivative, real-power, absolute-value]
 sources:
   - ref: langtangen-linge-finite-difference-computing
-    loc: "3.3.1절 Properties of the solution, 식 (3.42)–(3.44) (pp.275–276)"
+    loc: "3.3.1절 Properties of the solution, 식 (3.42)–(3.44) (p.275), 식 (3.48) (p.276)"
     checked: original
-    note: "출처는 확산방정식 u_t = αu_xx 가 닮음 변수 η = (x − c)/√(4αt) 만의 함수인 해를 가지고 그것이 a·erf(η) + b 꼴이라고 계산 없이 적는다. 이 항목의 (3)에 해당한다(이 항목의 η 는 2 배이다). 절차의 정리, 지수 α 가 있는 꼴과 나머지 진술, 증명은 이 사이트에서 썼다."
+    note: "출처는 확산방정식 u_t = αu_xx 가 닮음 변수 η = (x − c)/√(4αt) 만의 함수인 해를 가지고 그것이 a·erf(η) + b 꼴이라고 계산 없이 적는다. 이 항목의 (3)에 해당한다(이 항목의 η 는 2 배이다). 식 (3.48)의 가우스 함수는 (2)의 n = 1 인 경우와 같은 대상이다. 절차의 정리, 지수 α 가 있는 꼴, (4), (5)와 증명은 이 사이트에서 썼다."
+  - ref: dionne-partial-differential-equations
+    loc: "Heat Equation 장, One Dimensional Heat (Diffusion) Equation 소절, heat.tex:74–78 (크기 바꾸기), 80–130 (계단 자료의 해)"
+    checked: original
+    note: "출처는 방정식이 (x, t) ↦ (√a x, at) 에서 그대로라는 것을 까닭으로 Q(x, t) = q(x/(2c√t)) 꼴의 해를 찾고, 상미분방정식 q'' + 2sq' = 0 의 일반해를 적은 뒤 계단 모양의 처음 자료로 두 상수를 정한다. 이 항목의 단계 1–3 을 α = 0 인 경우에 한 것이고 (3)과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

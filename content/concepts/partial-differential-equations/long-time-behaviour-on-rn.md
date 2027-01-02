@@ -11,7 +11,7 @@ requires: [euclidean-metric-on-rn, continuous-map, cauchy-schwarz-inequality, he
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 Theorem (heat.tex:404–478)"
+    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 Theorem (heat.tex:404–419)"
     checked: original
     note: "진술의 틀(열핵과의 합성곱으로 적은 해)은 출처의 것이고, 긴 시간의 어림 (1)–(4)의 진술과 증명은 이 사이트에서 썼다."
 status: reviewed

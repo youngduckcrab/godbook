@@ -10,9 +10,9 @@ summary: "ℝⁿ 에서 절대적분가능한 복소수값 함수에 지수에 2
 requires: [complex-field, complex-conjugate, complex-exponential-function, addition-law-of-complex-exponential, derivative-of-complex-valued-function, real-power, standard-inner-product, norm-in-inner-product-space, transpose, invertible-matrix, determinant, orthogonal-matrix, change-of-variables-on-open-sets, iterated-integrals-on-open-sets, parameter-integrals-over-open-sets, function-of-moderate-decrease, fourier-transform, fourier-transform-of-gaussian, gaussian-kernel, complex-valued-integrals-over-open-sets]
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "14장 Fourier transforms: basic properties, Definition 14.1 (p.79), Theorem 14.2, Corollary 14.3, Lemma 14.4 (p.80), Example 14.8 의 4번과 Table 14.1 (pp.81–82)"
+    loc: "14장 Fourier transforms: basic properties, Definition 14.1 (p.79), Theorem 14.2, Corollary 14.3, Lemma 14.4 (p.80), Example 14.8 과 Table 14.1 (pp.81–82)"
     checked: original
-    note: "출처는 르베그 적분가능한 함수에 ∫ f(x) exp(−iξx) dx 를 쓰고 지수에 2π 를 넣지 않는다. 이 항목은 리만 적분의 상한으로 정한 적분을 쓰고 ξ 의 눈금이 2π 배 다르다. (1), (2), (3), (6)은 Theorem 14.2 의 목록과 Corollary 14.3, (4)는 Lemma 14.4, (5)는 Example 14.8 의 4번에 맞대응한다. 출처는 Theorem 14.2 의 증명을 연속 말고는 연습문제로 두므로 여기서 증명을 썼다. 지름 대칭인 함수의 변환은 출처에서도 직교행렬로 얻는다."
+    note: "출처는 르베그 적분가능한 함수에 ∫ f(x) exp(−iξx) dx 를 쓰고 지수에 2π 를 넣지 않는다. 이 항목은 리만 적분의 상한으로 정한 적분을 쓰고 ξ 의 눈금이 2π 배 다르다. (1), (2), (3), (6)은 Theorem 14.2 의 목록과 Corollary 14.3, (4)는 Lemma 14.4, (5)는 Example 14.8 의 4번에 맞대응한다. 출처는 Theorem 14.2 의 증명을 연속 말고는 연습문제로 두므로 여기서 증명을 썼다. Example 14.8 의 1번은 구간의 지시함수의 변환이고, 예시 '상자의 지시함수'는 그것을 좌표마다 곱한 것이다. 지름 대칭인 함수의 변환은 출처에서도 직교행렬로 얻는다."
   - ref: dionne-partial-differential-equations
     loc: "Fourier Transforms 절, distributions.tex:1205–1212 (정의), 1276–1361 (가우스 함수의 변환)"
     checked: original

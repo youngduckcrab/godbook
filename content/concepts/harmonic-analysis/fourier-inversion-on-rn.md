@@ -11,11 +11,11 @@ requires: [complex-field, modulus-of-complex-number, complex-exponential-functio
 proof: full
 sources:
   - ref: laugesen-harmonic-analysis
-    loc: "16장 Fourier transforms in L¹(ℝ^d), and Fourier inversion, Definition 16.1, Theorem 16.2 (p.95), 증명 (p.96); 15장 Fourier integrals: summability in norm, 식 (15.21)과 (15.22) (p.93); 14장, Convolution facts 의 4번 (p.86)"
+    loc: "16장 Fourier transforms in L¹(ℝ^d), and Fourier inversion, Definition 16.1, Theorem 16.2 (p.95), 증명 (p.96); 15장 Fourier integrals: summability in norm, 식 (15.20) (p.91), 식 (15.21)과 (15.22) (p.93); 14장, Convolution facts 의 4번 (p.86)"
     checked: original
-    note: "출처는 지수에 2π 를 넣지 않아 반전 공식 앞에 (2π)^{−d} 이 붙는다. (3)은 Theorem 16.2 의 (a), (4)는 식 (15.22), (2)는 Convolution facts 의 4번을 가우스 핵에 쓴 것과 맞대응한다. 출처는 페예르 핵으로 L¹ 수렴을 얻고 부분열의 거의 모든 점에서의 수렴을 거친다. 이 항목은 가우스 핵을 쓰고, 연속인 점 하나에서의 수렴으로 값을 되찾는다. 출처의 결론에는 f 가 연속이라는 것이 들어 있는데, 그것은 영집합에서 값을 고친 뒤의 말이다."
+    note: "출처는 지수에 2π 를 넣지 않아 반전 공식 앞에 (2π)^{−d} 이 붙는다. (3)은 Theorem 16.2 의 (a), (4)는 식 (15.22), (2)는 Convolution facts 의 4번을 가우스 핵에 쓴 식 (15.20)과 맞대응한다. 출처는 페예르 핵으로 L¹ 수렴을 얻고 부분열의 거의 모든 점에서의 수렴을 거친다. 이 항목은 가우스 핵을 쓰고, 연속인 점 하나에서의 수렴으로 값을 되찾는다. 출처의 (a)는 f 가 연속이라는 것도 결론에 넣고, 이 항목의 (3)은 f 의 값을 그대로 두고 f 가 연속인 점에서 말한다."
   - ref: dionne-partial-differential-equations
-    loc: "Fourier Transforms 절, Proposition distr_inv_four_transf, distributions.tex:1410–1419, Proposition distr_frr_tempT 의 1번, distributions.tex:1648–1653"
+    loc: "Fourier Transforms 절, Proposition distr_inv_four_transf, distributions.tex:1410–1419, Proposition distr_frr_tempT 의 1번, distributions.tex:1648–1652"
     checked: original
     note: "출처는 f 와 그 변환이 적분가능하면 거의 모든 점에서 반전 공식이 성립한다는 것과, 푸리에 변환이 급감소함수의 공간에서 전단사라는 것을 증명 없이 진술한다. 증명은 이 사이트에서 썼다."
 status: reviewed
