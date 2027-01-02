@@ -5,7 +5,7 @@ summary: 영역에 작은 구멍을 뚫으면 그 영역에서 푼 방정식과 
 level: undergrad
 order: 103
 track: 해석
-requires: [sobolev-spaces-intro, hilbert-spaces-intro, special-functions-intro, partial-differential-equations, calculus-of-variations-intro, differential-forms-and-stokes, differential-topology-intro, differential-geometry-of-surfaces, ordinary-differential-equations, vector-calculus, improper-integrals, complex-numbers, mathematical-statistics-intro, multivariable-analysis-2, multivariable-analysis, metric-spaces-and-completeness, topology-intro, riemann-integral, series-and-power-series, linear-algebra-3, linear-algebra-2, linear-algebra, analysis-intro]
+requires: [sobolev-spaces-intro, hilbert-spaces-intro, special-functions-intro, partial-differential-equations, differential-forms-and-stokes, differential-topology-intro, differential-geometry-of-surfaces, ordinary-differential-equations, vector-calculus, improper-integrals, complex-numbers, mathematical-statistics-intro, multivariable-analysis-2, multivariable-analysis, metric-spaces-and-completeness, topology-intro, riemann-integral, series-and-power-series, linear-algebra-3, linear-algebra-2, linear-algebra, analysis-intro]
 status: in-progress
 planned_units: []
 ---
