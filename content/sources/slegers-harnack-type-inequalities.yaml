@@ -1,0 +1,10 @@
+type: thesis
+authors: [Jessica Slegers]
+title: Harnack-type inequalities for nonlinear evolution equations
+edition: arXiv:2601.05642v1 (2026년 1월 9일), 시드니 대학 학사 우등 학위논문(2021년 11월)
+year: 2021
+url: https://arxiv.org/abs/2601.05642
+arxiv: "2601.05642"
+access: open
+license: CC BY-SA 4.0
+note: "PDF 58쪽, 인쇄 쪽 = PDF 쪽 − 3. 열방정식의 하르나크 부등식은 1장 Theorem 1.2 와 4.1절, 기울기의 어림에서 하르나크 부등식을 얻는 길은 3장이다."

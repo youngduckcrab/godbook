@@ -13,7 +13,7 @@ sources:
   - ref: laugesen-spectral-theory-pde
     loc: "Chapter 5, Dirichlet Laplacian, 고유함수의 정칙성에 관한 문단 (p.34)"
     checked: original
-    note: "디리클레 고유함수가 안쪽에서 매끄럽다는 것을 타원형 정칙성 이론을 인용하여 적고 증명하지 않는다. 이 항목은 변수를 하나 늘려 조화함수의 안쪽 어림에서 증명하고, 경계에서의 매끄러움은 다루지 않는다."
+    note: "디리클레 고유함수가 안쪽에서 매끄럽다는 것을 타원형 정칙성 이론을 인용하여 적고 증명하지 않는다. 이 항목은 변수를 하나 늘려 조화함수의 안쪽 어림에서 증명하고, 경계에서의 매끄러움은 다루지 않는다. 경계가 매끄러운 유계 열린집합에서 디리클레 고유함수가 경계까지 매끄럽다는 것은 항목 '경계까지의 정칙성'의 (3)에 있다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
     loc: "1.2절 A review on the Laplace equation, Corollary 1.12 (p.14)"
     checked: original

@@ -1,0 +1,10 @@
+type: book
+authors: [Enrique Zuazua]
+title: Exact Controllability and Stabilization of the Wave Equation
+edition: arXiv:2402.17894 (2024년 2월 27일)
+year: 2024
+url: https://arxiv.org/abs/2402.17894
+arxiv: "2402.17894"
+access: open
+license: CC BY-NC-SA 4.0
+note: "인쇄 쪽 = PDF 쪽 − 14 (본문. PDF 28쪽 = 인쇄 14쪽, PDF 86쪽 = 인쇄 72쪽). 유한 에너지 해의 공간 C([0,∞); H¹₀) ∩ C¹([0,∞); L²)는 Theorem 5.1(p.70–71)에 있고, 존재는 증명하지 않고 단조 작용소의 문헌을 인용한다. sha256 (PDF): b2f2e7cf82255d794645c5b12bd158e2d72b6b5a24fd68aaa74aeccd8152e1b4."

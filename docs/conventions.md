@@ -153,6 +153,10 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 측도론적 확률론 | [`measure-theoretic-probability.md`](conventions/measure-theoretic-probability.md) |
 | 매끄러운 다양체 | [`smooth-manifolds.md`](conventions/smooth-manifolds.md) |
 | 대수적 위상수학 | [`algebraic-topology.md`](conventions/algebraic-topology.md) |
+| 라플라스 방정식과 푸아송 방정식 | [`laplace-and-poisson-equations.md`](conventions/laplace-and-poisson-equations.md) |
+| 열방정식 | [`heat-equation.md`](conventions/heat-equation.md) |
+| 파동방정식 | [`wave-equation.md`](conventions/wave-equation.md) |
+| 1계 방정식과 보존법칙 | [`conservation-laws-and-hamilton-jacobi.md`](conventions/conservation-laws-and-hamilton-jacobi.md) |
 | 알고리즘 입문 | [`algorithms-intro.md`](conventions/algorithms-intro.md) |
 | 관계의 폐포와 불 대수 | [`boolean-algebra-and-relations.md`](conventions/boolean-algebra-and-relations.md) |
 

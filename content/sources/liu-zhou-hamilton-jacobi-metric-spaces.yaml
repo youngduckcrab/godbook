@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Qing Liu, Xiaodan Zhou]
+title: "Hamilton-Jacobi equations in metric spaces"
+edition: arXiv:2308.08073v2
+year: 2023
+url: https://arxiv.org/abs/2308.08073
+arxiv: "2308.08073"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "거리공간의 해밀턴–야코비 방정식을 다루는 강의록이며, 3절이 유클리드 공간의 점성해(정의, 비교 원리, 아이코날 방정식, 최적 제어)이다. 비교 원리의 증명에서 부분수열을 고른다. PDF(53쪽, sha256 5d5b9a16fa63a8637da922d9fdb5dc9c240158fb94d7b2b116f8fb8743677167)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

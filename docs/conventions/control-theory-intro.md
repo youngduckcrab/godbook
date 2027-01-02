@@ -57,7 +57,7 @@
 
 ## 다루지 않은 것과 조심할 것
 
-- 다루지 않은 것: 폰트랴긴의 최대원리의 일반적인 꼴, 해밀턴–야코비–벨만 방정식의 약한 해, H_∞ 제어, 확률 제어, 시간 지연, 무한차원의 계, 적응 제어, 오비트 정리와 접근가능성의 일반론.
+- 다루지 않은 것: 폰트랴긴의 최대원리의 일반적인 꼴, 해밀턴–야코비–벨만 방정식의 약한 해(점성해는 강의 "1계 방정식과 보존법칙"의 `viscosity-solution`, `hamilton-jacobi-bellman-equation`), H_∞ 제어, 확률 제어, 시간 지연, 무한차원의 계, 적응 제어, 오비트 정리와 접근가능성의 일반론.
 - `chow-rashevskii-theorem` 은 구동항이 없는 계의 정리이다. 구동항이 있으면 쓰지 않는다.
 - `brockett-necessary-condition` 은 필요조건이다. 되먹임의 매끄러움의 가정은 그 진술을 따른다.
 - `jurdjevic-quinn-theorem`, `feedback-stabilization-by-linearization` 의 결론은 평형점 가까이의 것인지 전체의 것인지 진술에서 확인한다.

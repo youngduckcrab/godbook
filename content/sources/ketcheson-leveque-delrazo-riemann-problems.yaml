@@ -1,0 +1,11 @@
+type: book
+authors: [David I. Ketcheson, Randall J. LeVeque, Mauricio J. del Razo]
+title: Riemann Problems and Jupyter Solutions
+edition: "SIAM (2020)의 공개 노트북. GitHub 저장소 clawpack/riemann_book 의 FA16 가지, 커밋 4ddaa80f0e3a02a294a1c81a12a35f10a6760ce0"
+year: 2020
+publisher: SIAM
+url: https://github.com/clawpack/riemann_book
+isbn: "978-1-611976-20-5"
+access: open
+license: 본문 CC BY-NC-ND 4.0, 코드 BSD 3-Clause (저장소의 표시)
+note: "버거스 방정식, 교통 흐름, 볼록이 아닌 유량, 얕은 물 방정식의 리만 문제를 그림과 함께 설명하는 노트북이다. 쪽 번호가 없으므로 이 사이트의 loc 는 '노트북 이름, 절 제목, 칸 번호'로 적는다(칸 번호는 ipynb 의 cells 배열에서 0부터 센 것이다). 정리와 증명의 꼴로 쓰이지 않았다. 변경 금지 허락이므로 문장과 그림을 옮기지 않는다. sha256: Burgers.ipynb a38199ce3e72aacee29782e601124944fe860326f39f5c0b4c5d9154416f7229, Traffic_flow.ipynb b0728c1b47176069cb44f37f35ae5993c80e3a149e963fe8636c8d54f1296264, Nonconvex_scalar.ipynb 01696c9ab56b281f857149d635235bf08d851956abc42ea214b72b10defe7dcf, Shallow_water.ipynb 15a955646741833b54498a1649a3131a7bab969d404ce6c9f2bbef5156188d0f, Acoustics.ipynb 4a436ddf0229fd2c0a828dabaf3a6fb6378d4f0d3abe51a624d682fb89de3008, FV_compare.ipynb 974d8b4b526dc2bd819b9e17cd75b2cff1c40bc25bf8f8c4a1baeb25985d39ad."

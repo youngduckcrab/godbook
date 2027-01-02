@@ -1,0 +1,10 @@
+type: paper
+authors: [Carey Caginalp]
+title: "Minimization Solutions to Conservation Laws with Non-smooth and Non-strictly Convex Flux"
+edition: arXiv:1708.02339v2
+year: 2017
+url: https://arxiv.org/abs/1708.02339
+arxiv: "1708.02339"
+access: open
+license: arXiv 비독점 배포 허락 (arXiv.org perpetual, non-exclusive license 1.0)
+note: "유량이 조각마다 일차인 볼록함수인 경우까지의 호프–락스 공식과 랙스–올레이닉 공식을 다룬다. 2절의 고전적 정리는 에번스의 책을 가리키고 증명하지 않는다. 공간은 1차원이고 르베그 측도의 '거의 모든'을 쓴다. PDF(27쪽, sha256 161e02db3410a74e17b7594372d5ac7d570180cccc49a47a577ce7c65f769826)를 기준으로 삼고, 쪽수는 인쇄된 쪽 번호이며 PDF 쪽 번호와 같다."

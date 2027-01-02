@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Per Kristen Jakobsen]
+title: An Introduction to Partial Differential Equations
+edition: arXiv:1901.03022v1 (2019년 1월 10일)
+year: 2019
+url: https://arxiv.org/abs/1901.03022
+arxiv: "1901.03022"
+access: open
+license: arXiv 비독점 배포 허락 (Creative Commons 가 아니다)
+note: "트롬쇠 대학의 강의록이다. 인쇄 쪽 = PDF 쪽. 변환과 적분의 순서를 형식적으로 바꾸고 수렴을 증명하지 않는 곳이 많으므로, 이 사이트는 방법의 순서와 결과의 꼴만 인용하고 증명은 따로 쓴다. 푸리에 변환의 정의가 이 사이트와 다르다(앞에 1/√(2π), 지수에 2π 가 없다). 문장을 옮겨 싣지 않는다."

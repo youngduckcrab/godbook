@@ -14,7 +14,7 @@
 - **경계의 값(경계 자취)은 상자, 평면의 원판, 평면의 고리에서만 있다.**
 - 시험함수는 C_c^1(Ω) 의 원소이다. C_c^∞(Ω) 만으로 충분하다는 것이 정리이다(`weak-derivative` (2), `sobolev-space-h1-zero` (1), `weak-solution-of-the-dirichlet-problem` (1)).
 - 형식 a(v, u) 의 **둘째 자리가 해**이고 첫째 자리가 시험하는 원소이다.
-- 다루지 않은 것: 르베그 측도, L^p 와 W^{k,p}(p ≠ 2), 영역 전체에서 매끄러운 함수로 어림하는 마이어스–세린의 정리, 경계가 C¹ 이거나 립시츠인 일반 영역의 자취와 연장, 경계까지의 𝐇² 정칙성, 최선의 지수의 소볼레프 매장, 차수가 분수인 공간(원 위의 경계값만 7단원 `boundary-values-of-finite-energy` 에 있다), 분포 이론. 도구로서의 목록은 `missing-tools.md` 의 "약해와 소볼레프 공간 입문" 줄.
+- 다루지 않은 것: 르베그 측도, L^p 와 W^{k,p}(p ≠ 2), 영역 전체에서 매끄러운 함수로 어림하는 마이어스–세린의 정리, 경계가 C¹ 이거나 립시츠인 일반 영역의 자취와 연장, 경계까지의 𝐇² 정칙성(경계가 C^∞ 인 영역의 것은 laplace-and-poisson-equations 의 `regularity-up-to-the-boundary` 에 있다), 최선의 지수의 소볼레프 매장, 차수가 분수인 공간(원 위의 경계값만 7단원 `boundary-values-of-finite-energy` 에 있다), 분포 이론. 도구로서의 목록은 `missing-tools.md` 의 "약해와 소볼레프 공간 입문" 줄.
 
 ## 표기
 
