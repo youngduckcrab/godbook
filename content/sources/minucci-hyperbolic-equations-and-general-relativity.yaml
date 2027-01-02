@@ -1,0 +1,10 @@
+type: thesis
+authors: [Marica Minucci]
+title: Hyperbolic Equations and General Relativity
+edition: arXiv:1902.09452 (2019년 2월 18일)
+year: 2019
+url: https://arxiv.org/abs/1902.09452
+arxiv: "1902.09452"
+access: open
+license: arXiv 비독점 배포 허락 (Creative Commons 가 아니다)
+note: "나폴리 대학의 석사(Laurea Magistrale) 학위논문이다. PDF 233쪽, 인쇄 쪽 = PDF 쪽 − 5. 리만의 방법은 1.5절(p.17 부터), 특수한 방정식의 리만 핵의 존재는 1.6절이다. 수반 작용소를 L* 로, 리만 함수를 R(P; Q) 로 쓴다. 이 사이트는 방법의 순서와 리만 함수의 조건만 인용하고 존재의 증명은 따로 쓴다. 문장을 옮겨 싣지 않는다. sha256 (PDF): 5d7c7ca7704a7e77ec1c2142f0e88dfc175a787ce25850828b3e899079fb2149."
