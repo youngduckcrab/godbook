@@ -82,6 +82,7 @@
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 그 강의의 A^↑·A^↓(`dimension-shifting`)는 G-가군 A 로 만든 가군이고 회전군의 A^↑·K^↑ 와 글자만 같다.
 - 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: 민코프스키 공간의 **등거리변환**(`isometries-of-minkowski-space`)은 q 를 지키는 함수이고 강체 운동이 아니다. 로런츠 변환의 **표준 분해**(`standard-form-of-a-lorentz-transformation`)는 강체 운동의 표준 분해와 다르다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 여기의 등거리사상은 거리를 보존하는 함수이고 그 강의의 **리만 등거리사상**(`isometry-of-riemannian-manifolds`)은 계량을 보존하는 미분동형이다.
+- 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: 그 강의의 **무늬**(`shattering-and-growth-function`)는 0/1 열이고 평면의 무늬가 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

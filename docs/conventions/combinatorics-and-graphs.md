@@ -50,6 +50,7 @@
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 별칭 **부분분수**가 `generating-function-of-linear-recurrence` 와 `partial-fractions-over-a-field`(아무 체 위의 일반 꼴)에 다 있다. 링크할 때 id 를 확인한다.
 - 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: 퀴버의 **경로**(`path-in-a-quiver`)는 방향을 따르고 꼭짓점이 겹쳐도 된다. 퀴버에는 고리와 겹화살표가 있고, 여기의 그래프와는 이음 그래프 G_Q(`quiver`)로 잇는다. **사이클 퀴버**는 이음새의 모양만 정하고 방향은 자유이다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 정준변환의 **생성함수**(`generating-function-of-a-canonical-transformation`)는 미분해서 사상을 정하는 함수이고 급수가 아니다.
+- 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: 그 강의의 깊이 D 인 **이진 나무**(`littlestone-dimension`)는 0/1 열마다 점을 정한 함수이고 그래프의 나무가 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

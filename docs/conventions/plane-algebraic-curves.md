@@ -61,6 +61,7 @@
 - 블록 설계와 유한기하(`block-designs-and-finite-geometry.md`)와 겹치는 것: 그 강의의 **접선**(`arc-in-a-projective-plane`)은 아크와 한 점에서만 만나는 직선이고, 이차곡선이 오벌일 때 이 강의의 접선과 같다(`conics-are-ovals` (3)). 그 강의의 **무한원직선**(`affine-and-projective-planes`)은 평행류마다 더한 점의 집합이다. **실베스터의 아다마르 행렬**은 실베스터 행렬과 다르다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의의 이차곡선 𝒞(𝐞, p)(`focal-conic`)는 초점까지의 거리로 정한 평면의 점집합이고, 쌍곡선은 한 가지만이다. 여기의 타원·포물선·쌍곡선(`classification-of-conics`)은 이차식으로 정한다.
 - 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: 𝗆(f)(`spherical-mean-and-rotations`)는 구면 위의 평균이고 중복도 𝗆_P 와 글꼴만 같다. 𝗆_w 의 아래첨자는 점이 아니라 적분하는 변수이다.
+- 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: 라데마허 복잡도 𝕽(A), 𝕽_u(F), 𝕽_{μ,n}(F)(`rademacher-complexity`)는 종결식 𝕽_{m,n}(f, g) 와 글꼴이 같다. 인수가 다항식 둘이면 종결식이다.
 
 ## 증명되어 번호로 인용하는 것
 

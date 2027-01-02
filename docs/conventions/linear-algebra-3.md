@@ -43,6 +43,7 @@
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 그 강의의 P_σf(`periodicity-of-cyclic-group-cohomology`)는 코사슬의 차수를 2 올린 것이고 치환행렬 P_σ 와 다르다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: **관성행렬**·관성모멘트(`inertia-matrix`)는 질점계의 것이고 관성지수와 다르다. **주축**은 그 고유벡터의 방향이다. 두 이차형식을 함께 대각화하는 것은 `simultaneous-diagonalization-of-two-quadratic-forms` 이다.
 - 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: ℝ^{1+n} 의 벡터와 부분공간에 붙인 ⊥, **반사** s_w(`lorentz-transformations-as-products-of-reflections`)는 표준내적이 아니라 η 에 대한 것이다.
+- 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: **커널 행렬**(`positive-semidefinite-kernel`)은 성분이 k(x_i, x_j) 인 행렬이고 그 강의는 그람 행렬이라 부르지 않는다. 커널은 선형사상의 핵이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 
