@@ -11,9 +11,13 @@ proof: full
 requires: [finite-sum-of-reals, local-strong-solutions-for-navier-stokes, periodic-flows-by-fourier-series, incompressible-navier-stokes-equations, multiplication-operators-on-l2-of-an-open-set, hilbert-space-valued-functions-of-time, termwise-partial-differentiation-of-series, solenoidal-spaces, gronwall-inequality, energy-balance-of-viscous-flow]
 sources:
   - ref: ozanski-pooley-leray-review
-    loc: "정리 3.2 (p.24), 따름정리 3.3, 정리 3.4 (p.25)"
+    loc: "3.1절, 정리 3.2 (p.24), 따름정리 3.3 (p.25), 정리 3.4 (pp.25–26)"
     checked: original
     note: "출처는 전체 공간 ℝ³ 에서 강한 해의 모든 공간 도함수를 오센 핵으로 눌러 해가 매끄럽고 고전적 해라는 것, 에너지 등식이 성립한다는 것을 보인다. 이 항목의 (2)와 (4)가 주기 상자에서 이에 해당한다. 푸리에 계수의 무게로 누르는 증명과 (1), (3), (5)는 이 사이트에서 썼다."
+  - ref: leray-viscous-liquid-translation
+    loc: "§15 의 끝의 정리 (원문 p.219, PDF p.55)"
+    checked: original
+    note: "출처는 전체 공간에서 정칙인 해의 모든 편도함수가 있고 시각에 대해 연속이라는 것을 증명한다. 이 항목의 (2)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

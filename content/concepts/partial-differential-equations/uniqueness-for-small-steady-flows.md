@@ -17,11 +17,11 @@ requires:
 proof: full
 sources:
   - ref: schoeffel-fluid-mechanics
-    loc: "11절의 정상 나비에–스토크스 방정식과 레이놀즈 수가 작은 경우의 설명 (pp.50–51)"
+    loc: "§12 의 정상 나비에–스토크스 방정식과 레이놀즈 수가 작은 경우의 설명 (pp.50–51)"
     checked: original
     note: "출처는 레이놀즈 수가 작을 때 정상 방정식의 비선형항을 작은 것으로 본다. 이 항목은 힘과 점성으로 적은 조건에서 해가 하나뿐이라는 것을 증명한다. 상수와 증명은 이 사이트에서 썼다."
   - ref: ozanski-pooley-leray-review
-    loc: "보조정리 3.5 의 증명 (pp.26–27)"
+    loc: "3.1절, 보조정리 3.5 의 증명 (pp.26–27)"
     checked: original
     note: "출처는 시간에 따르는 두 해의 차에 대한 식을 적고 비선형항을 나누어 누른다. 이 항목은 정상 문제에서 같은 방식으로 차를 다룬다."
 status: reviewed

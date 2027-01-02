@@ -29,7 +29,7 @@ requires:
 proof: full
 sources:
   - ref: schoeffel-fluid-mechanics
-    loc: "11절의 느린 정상 흐름의 선형 방정식 (p.51)"
+    loc: "§12 의 느린 정상 흐름의 선형 방정식 (pp.50–51)"
     checked: original
     note: "출처는 비선형항을 버린 정상 방정식을 적는다. 이 항목은 그 방정식의 힘 자리에 속도의 상수배를 둔 고유방정식을 다룬다. 진술과 증명은 이 사이트에서 썼다."
 status: reviewed

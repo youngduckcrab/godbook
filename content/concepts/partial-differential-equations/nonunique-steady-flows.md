@@ -20,7 +20,7 @@ requires:
 proof: full
 sources:
   - ref: schoeffel-fluid-mechanics
-    loc: "11절의 정상 나비에–스토크스 방정식 (p.50)"
+    loc: "§12 의 정상 나비에–스토크스 방정식 (p.50)"
     checked: original
     note: "출처는 정상 흐름의 방정식을 적는다. 이 항목은 그 방정식의 해가 하나가 아닐 수 있다는 것을 다룬다. 힘을 해에 맞추어 만드는 구성과 그 증명은 이 사이트에서 썼다."
 status: reviewed

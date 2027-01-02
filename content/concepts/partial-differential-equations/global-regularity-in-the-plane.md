@@ -11,9 +11,13 @@ proof: full
 requires: [finite-sum-of-reals, local-strong-solutions-for-navier-stokes, periodic-flows-by-fourier-series, solenoidal-spaces, improper-integral, vorticity-equation, smoothness-of-strong-solutions, iterated-integrals-on-a-box, cauchy-schwarz-inequality, gronwall-inequality]
 sources:
   - ref: schoeffel-fluid-mechanics
-    loc: "§13 (pp.53–54)"
+    loc: "§13 (pp.53–55), §14 (pp.73–74)"
     checked: original
-    note: "출처는 3차원의 매끄러운 해가 언제까지나 이어지는지를 묻는 문제를 전체 공간과 주기 조건의 두 꼴로 적는다. 직관의 마지막 문단이 이것을 말한다. 평면의 정리 (1)–(4)의 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 3차원의 매끄러운 해가 언제까지나 이어지는지를 묻는 문제를 전체 공간과 주기 조건의 두 꼴로 적는다. 직관의 마지막 문단이 이것을 말한다. 평면의 정리 (1)–(4)의 진술과 증명은 이 사이트에서 썼다. 출처는 2차원에서는 모든 시각에 걸친 매끄러운 해가 있다고 적고(p.55), §14 에서 전체 평면의 기울기의 크기가 커지지 않는다는 등식을 그 증명으로 든다. 이 항목의 (1)의 증명의 첫 등식과 같은 까닭이다."
+  - ref: ozanski-pooley-leray-review
+    loc: "1절 Introduction (p.3)"
+    checked: original
+    note: "출처는 2차원 유계 영역에서 모든 시각에 걸친 강한 해의 존재와 유일성을 Ladyzhenskaya (1959)가 증명했고, 전체 평면은 Leray (1933)가 다루었다고 증명 없이 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -22,7 +22,7 @@ requires:
 proof: full
 sources:
   - ref: schoeffel-fluid-mechanics
-    loc: "11절의 정상 나비에–스토크스 방정식 (p.50)"
+    loc: "§12 의 정상 나비에–스토크스 방정식 (p.50)"
     checked: original
     note: "출처는 정상 흐름의 방정식을 적고 레이놀즈 수가 작은 경우로 넘어간다. 이 항목은 그 방정식을 약한 꼴로 적어 해가 있다는 것을 다룬다. 증명은 이 사이트에서 썼다."
   - ref: ozanski-pooley-leray-review

@@ -18,7 +18,7 @@ requires:
 proof: full
 sources:
   - ref: ozanski-pooley-leray-review
-    loc: "정리 3.4 와 그 증명 (pp.25–26), 보조정리 4.9 의 증명 (pp.50–52)"
+    loc: "3.1절, 정리 3.4 와 그 증명 (pp.25–26), 4.3절, 보조정리 4.9 의 증명 (pp.50–52)"
     checked: original
     note: "출처는 전체 공간 ℝ³ 의 매끄러운 해의 에너지 등식을 적고, 약한 해와 좋은 해의 내적에 대한 등식과 그론월 부등식으로 두 해를 견준다. 이 항목은 그 계산을 고유벡터의 좌표로 적은 추상적인 꼴이다. 가정의 꼴과 증명은 이 사이트에서 썼다."
 status: reviewed

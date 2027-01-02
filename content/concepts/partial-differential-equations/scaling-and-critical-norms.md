@@ -11,9 +11,13 @@ proof: full
 requires: [finite-sum-of-reals, square-integrable-functions-on-an-open-set, reynolds-number-and-scaling, periodic-flows-by-fourier-series, change-of-variables-on-open-sets, solenoidal-spaces, symmetry-of-mixed-partial-derivatives]
 sources:
   - ref: ozanski-pooley-leray-review
-    loc: "따름정리 3.13 (p.35), 1절의 점성에 관한 글 (p.4)"
+    loc: "3.3절, 따름정리 3.13 (p.35), 1절의 점성에 관한 글 (p.4)"
     checked: original
-    note: "출처는 전체 공간 ℝ³ 에서 ‖u₀‖‖∇u₀‖ 가 작으면 강한 해가 끝나지 않는다고 적는다. 이 곱이 (1)의 (iii)에서 변하지 않는 곱이다. 출처는 ν = 1 인 경우만 쓰고 다른 ν 는 크기 바꾸기로 얻는다고 적는다. (1)–(4)의 진술을 이 꼴로 적은 것과 증명은 이 사이트에서 했다."
+    note: "출처는 전체 공간 ℝ³ 에서 ‖u₀‖‖∇u₀‖ 가 작으면 강한 해가 끝나지 않는다고 적는다. 이 곱이 (1)의 (iii)에서 변하지 않는 곱이다. 출처는 ν = 1 인 경우만 쓰고 다른 ν 는 크기 바꾸기로 얻는다고 적는다. 출처가 적은 식은 u(νx, νt), p(νx, νt) 이고 이 항목의 (4)의 식은 νw(x, νt), ν²q(x, νt) 이다. (1)–(4)의 진술을 이 꼴로 적은 것과 증명은 이 사이트에서 했다."
+  - ref: schoeffel-fluid-mechanics
+    loc: "§12 (p.50), §14 의 끝 (p.76)"
+    checked: original
+    note: "출처는 v 를 λv(λx, λ²t) 로 바꾸어도 방정식이 변하지 않는다고 적는다. 시각 0 에서 본 것이 이 항목의 v_λ 이다. 3차원에서 속도와 기울기의 크기의 곱이 작으면 해가 끝나지 않는다는 것도 적으며, 그 곱이 (1)의 (iii)의 곱이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -25,9 +25,17 @@ requires:
 proof: full
 sources:
   - ref: ozanski-pooley-leray-review
-    loc: "4.3절, 정리 4.7 과 그 증명 (pp.45–50)"
+    loc: "4.2절, 정리 4.7 과 그 증명 (pp.45–50)"
     checked: original
     note: "출처는 전체 공간 ℝ³ 에서 대류항의 속도를 매끄럽게 고친 방정식의 해로 근사하고, 대각선 논법으로 수렴하는 부분열을 잡는다. 이 항목은 유계 영역과 주기 상자에서 고유함수로 줄인 방정식을 쓰고, 힘과 선형항을 넣으며, 부분열을 정하는 규칙을 적는다. 거의 모든 시각에서 시작하는 에너지 부등식을 얻는 순서는 출처의 증명의 단계 3, 4 와 같다."
+  - ref: leray-viscous-liquid-translation
+    loc: "§26, 식 (5.1) (원문 p.231, PDF p.79), §31 의 Existence theorem (원문 p.241, PDF p.99)"
+    checked: original
+    note: "출처는 전체 공간에서 대류항의 속도를 매끄럽게 고친 방정식 (5.1)의 해의 극한으로, 제곱적분가능하고 발산이 0 인 모든 처음 상태에 난류 해가 있다는 것을 증명한다."
+  - ref: maeda-soga-chorin-projection
+    loc: "2.3절, 정리 2.11–2.13 (p.13), 2.4절, 정리 2.15 (p.14)"
+    checked: original
+    note: "출처는 3차원 유계 영역에서 사영법으로 만든 근사해의 부분열이 약한 해로 수렴한다는 것을 적고, 대각선 논법으로 모든 시각에 걸친 약한 해를 얻는다. 이 항목의 근사는 고유함수로 줄인 방정식이고 출처의 것과 다르다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

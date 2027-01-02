@@ -11,9 +11,17 @@ proof: full
 requires: [finite-sum-of-reals, solenoidal-spaces, periodic-flows-by-fourier-series, hilbert-space-valued-functions-of-time, interval, improper-integral, continuously-differentiable-maps-are-locally-lipschitz, maximal-solution, maximal-solution-leaves-compact-sets, gronwall-inequality, uniqueness-on-an-interval, scaling-and-critical-norms]
 sources:
   - ref: ozanski-pooley-leray-review
-    loc: "정의 3.7 (p.28), 보조정리 3.8 (p.29), 정리 3.9 (pp.29–33), 따름정리 3.11, 3.12 (p.35)"
+    loc: "3.2절, 정의 3.7 (p.28), 보조정리 3.8 (p.29), 정리 3.9 (pp.29–32); 3.3절, 따름정리 3.11, 3.12 (p.35); 3.4절, 정의 3.15, 보조정리 3.16 (p.37), 정리 3.17 (pp.38–39)"
     checked: original
-    note: "출처는 전체 공간 ℝ³, ν = 1 에서 L² 와 L^∞ 에 드는 처음 속도로 강한 해를 정하고, 오센 핵을 쓴 반복으로 국소 존재와 유일성을, 이어서 T₀ > C/‖∇u₀‖⁴ 와 ‖∇u(t)‖ ≥ C/(T₀−t)^{1/4} 을 얻는다. 이 항목은 주기 상자에서 기울기가 제곱적분가능한 처음 속도를 쓰고, 해의 정의도 푸리에 계수에 맞게 다르다. 상수와 증명은 이 사이트에서 썼다."
+    note: "출처는 전체 공간 ℝ³, ν = 1 에서 L² 와 L^∞ 에 드는 처음 속도로 강한 해를 정하고, 오센 핵을 쓴 반복으로 국소 존재와 유일성을, 이어서 T₀ > C/‖∇u₀‖⁴ 와 ‖∇u(t)‖ ≥ C/(T₀−t)^{1/4} 을 얻는다. 기울기가 제곱적분가능한 처음 속도에서는 정리 3.17 이 반강한 해가 C/‖∇u₀‖⁴ 까지 하나 있다는 것을 보이고, 이것이 이 항목의 (3), (4)에 가장 가깝다. 이 항목은 주기 상자를 쓰고, 해의 정의도 푸리에 계수에 맞게 다르다. 상수와 증명은 이 사이트에서 썼다."
+  - ref: leray-viscous-liquid-translation
+    loc: "§24 (원문 pp.228–230, PDF pp.73–77)"
+    checked: original
+    note: "출처는 전체 공간에서 속도와 기울기가 제곱적분가능하고 발산이 0 인 처음 상태에 반정칙인 해가 있고 그 시간이 ν³/‖∇u₀‖⁴ 의 상수배 이상이라는 것을 증명한다. 상수의 값은 적지 않는다."
+  - ref: schoeffel-fluid-mechanics
+    loc: "§14 (pp.74–75)"
+    checked: original
+    note: "출처는 3차원에서 ‖∇v‖² 의 미분이 ‖∇v‖⁶ 의 상수배 이하라는 부등식에서 1/‖∇v₀‖⁴ 에 비례하는 시간을 얻는다. 이 항목의 (1)의 부등식에서 (3)의 시간이 나오는 까닭과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

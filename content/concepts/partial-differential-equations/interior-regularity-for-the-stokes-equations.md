@@ -22,7 +22,7 @@ requires:
 proof: full
 sources:
   - ref: schoeffel-fluid-mechanics
-    loc: "11절의 느린 정상 흐름의 선형 방정식 (p.51)"
+    loc: "§12 의 느린 정상 흐름의 선형 방정식 (p.51)"
     checked: original
     note: "출처는 힘이 없는 정상 선형 방정식을 적고, 회전을 잡아 소용돌이도의 라플라시안이 영이라는 것을 얻는다. 이 항목의 (2)는 같은 방정식에서 발산을 잡아 압력이 조화함수라는 것을 얻는다. 약한 해의 매끄러움과 안쪽 어림의 증명은 이 사이트에서 썼다."
 status: reviewed

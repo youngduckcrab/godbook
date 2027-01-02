@@ -11,9 +11,9 @@ requires: [stokeslet, fundamental-solution-of-the-laplacian, stream-function-in-
 proof: full
 sources:
   - ref: veysey-goldenfeld-simple-viscous-flows
-    loc: "II장, 식 (11)–(14) (p.12); II장 B절 1, 식 (28) (p.26)"
+    loc: "II장, 식 (11)–(14) (p.12); II장 A절 1 (pp.18–19); II장 B절 1, 식 (28) (p.26); II장 B절 2 의 b, 식 (33) (pp.30–31)"
     checked: original
-    note: "출처는 구의 반지름과 먼 곳의 속도를 1 로 둔 흐름 함수 (28)을 스토크스의 해로 적는다. 이 항목의 (2)에서 a = U = 1, μ = cos θ 로 둔 것이다. 점힘 흐름으로 만드는 방법과 유일성의 증명은 이 사이트에서 썼다."
+    note: "출처는 구의 반지름과 먼 곳의 속도를 1 로 둔 흐름 함수 (28)을 스토크스의 해로 적는다. 이 항목의 (2)에서 a = U = 1, μ = cos θ 로 둔 것이다. 점힘 흐름으로 만드는 방법과 유일성의 증명은 이 사이트에서 썼다. 직관의 '이 답을 믿어도 되는 범위.'는 출처가 먼 곳에서 관성과 점성의 비를 O(Rr) 로 어림한 식 (33)과 같은 발상이다. 예시 '속도가 1% 안으로 돌아오는 거리'는 출처가 그릇의 지름이 구의 지름의 백 배를 넘어야 항력의 오차가 2% 아래라고 옮겨 적은 것과 같은 발상이다."
   - ref: schoeffel-fluid-mechanics
     loc: "§12 (pp.50–51)"
     checked: original
