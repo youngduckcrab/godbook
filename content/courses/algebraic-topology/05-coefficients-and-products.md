@@ -1,7 +1,7 @@
 ---
 title: 계수와 곱공간
-summary: 계수를 바꾼 호몰로지와 두 사슬 복합체를 텐서곱한 것의 호몰로지를 원래의 호몰로지로 계산한다. 사슬 가군이 유한생성이 아니어도 꼬임만 없으면 보편 계수 정리와 퀴네트 정리의 짧은 완전열이 성립함을 보이고, 호몰로지가 유한생성이면 그 완전열이 갈라짐을 증명한다. 곱공간의 특이 사슬 복합체가 두 특이 사슬 복합체의 텐서곱과 사슬 호모토피 동치임을 식으로 보인다. 이것으로 두 호몰로지류의 교차곱을 정하고 곱공간의 호몰로지를 두 공간의 호몰로지로 나타낸다.
-concepts: [universal-coefficients-for-torsion-free-complexes, tensor-product-of-chain-complexes, algebraic-kunneth-theorem, shuffle-and-alexander-whitney-maps, eilenberg-zilber-theorem, kunneth-theorem-for-spaces]
+summary: 계수를 바꾼 호몰로지와 두 사슬 복합체를 텐서곱한 것의 호몰로지를 원래의 호몰로지로 계산한다. 사슬 가군이 유한생성이 아니어도 꼬임만 없으면 보편 계수 정리와 퀴네트 정리의 짧은 완전열이 성립함을 보이고, 호몰로지가 유한생성이면 그 완전열이 갈라짐을 증명한다. 곱공간의 특이 사슬 복합체가 두 특이 사슬 복합체의 텐서곱과 사슬 호모토피 동치임을 식으로 보인다. 이것으로 두 호몰로지류의 교차곱을 정하고 곱공간의 호몰로지를 두 공간의 호몰로지로 나타낸다. 이 정리로 원환면, 구면의 곱, 사영공간의 곱의 호몰로지를 구한다.
+concepts: [universal-coefficients-for-torsion-free-complexes, tensor-product-of-chain-complexes, algebraic-kunneth-theorem, shuffle-and-alexander-whitney-maps, eilenberg-zilber-theorem, kunneth-theorem-for-spaces, kunneth-examples]
 ---
 
 무한히 많은 생성원을 갖는 사슬 복합체에서도 정수 계수의 호몰로지로 다른 계수의 호몰로지를 알 수 있을까요? 두 사슬 복합체를 곱한 것의 호몰로지는 각각의 호몰로지로 정해질까요? 두 물음의 답은 모양이 같습니다. 텐서곱이 주는 부분이 있고, 한 차수 아래의 꼬임이 주는 부분이 있습니다.
@@ -17,3 +17,5 @@ concepts: [universal-coefficients-for-torsion-free-complexes, tensor-product-of-
 [[eilenberg-zilber-theorem|에일렌베르크–질버 정리]]는 두 사상이 호몰로지에서 서로 역이라는 것을 증명합니다. 표준 단체의 곱에서 뿔을 씌워 만든 사슬을 모든 공간으로 옮기므로, 항등까지의 사슬 호모토피도 식으로 나옵니다. 그래서 곱공간의 호몰로지를 구하는 일이 사슬 복합체의 텐서곱을 다루는 대수로 바뀝니다. 두 성분의 자리를 바꿀 때 생기는 부호 $(-1)^{pq}$와, 공간의 쌍에서의 꼴도 함께 얻습니다.
 
 [[kunneth-theorem-for-spaces|곱공간의 퀴네트 정리]]는 대수와 공간을 잇습니다. 두 순환을 섞기 사상으로 곱하면 교차곱이 되고, 섞기 사상이 만족하는 등식에서 교차곱의 자연성과 결합, 자리 바꿈의 부호가 나옵니다. 체 계수에서는 교차곱만으로 곱공간의 호몰로지를 모두 얻으므로, 차원이 유한하면 그것을 곱셈으로 셀 수 있습니다. 정수 계수에서는 두 공간이 함께 갖는 꼬임이 교차곱으로 나오지 않는 류를 만들 수 있습니다. 이 완전열을 얻는 데 공간에는 아무 가정도 필요하지 않습니다.
+
+[[kunneth-examples|곱공간의 호몰로지의 예]]에서 이 정리를 씁니다. $n$차원 원환면의 호몰로지에는 이항계수가 나타나고, 양의 차원의 두 구면을 곱한 공간에는 점, 두 구면, 전체에 해당하는 류가 하나씩 있습니다. 두 사영평면의 곱에는 어느 쪽에도 없던 3차의 류가 생기며, 그것을 사슬로 적을 수 있습니다. 마지막 예의 두 공간은 호몰로지 가군이 차수마다 모두 같습니다. 호몰로지 가군을 차수마다 적는 것만으로는 이 두 공간을 구별할 수 없습니다.
