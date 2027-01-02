@@ -11,11 +11,11 @@ requires: [open-set-in-metric-space, open-ball, l2-space-of-an-open-set, restric
 proof: full
 sources:
   - ref: abatangelo-et-al-small-capacity-sets
-    loc: "식 (6) (p.2), 식 (7)–(9)와 Remark 1.3 (p.3)"
+    loc: "식 (6) (p.2), 식 (7)–(9)와 Remark 1.3 (p.3), Theorem 1.4 뒤의 문단 (p.4)"
     checked: original
-    note: "출처는 콤팩트 집합 K를 뺀 영역에서 f − u가 경계값 0인 f 가운데 에너지의 가장 작은 값을 u-용량이라 하고, 그 값을 주는 함수가 구멍 밖에서 조화이고 K에서 u임을 적는다. 그 함수는 이 항목의 v − P_εv이다. 용량이 0인 집합으로 줄어드는 콤팩트 집합에서 그 함수가 0으로 수렴한다는 것도 적는다. 이 항목은 원판 구멍으로 좁히고, 수렴을 로그 잘라내기에서 이끌었다."
+    note: "출처는 콤팩트 집합 K를 뺀 영역에서 f − u가 경계값 0인 f 가운데 에너지의 가장 작은 값을 u-용량이라 하고, 그 값을 주는 함수가 구멍 밖에서 조화이고 K에서 u임을 적는다. 그 함수는 이 항목의 v − P_εv이다. 용량이 0인 집합으로 줄어드는 콤팩트 집합에서 그 함수가 0으로 수렴한다는 것과, 2차원 이상에서 한 점의 용량이 0이라는 것도 적는다. 뒤의 것이 반례 '한 점에만 조건을 줄 수는 없다'의 사실에 해당한다. 이 항목은 원판 구멍으로 좁히고, 수렴을 로그 잘라내기에서 이끌었다."
   - ref: afraites-et-al-dirichlet-obstacle-topological-sensitivity
-    loc: "5.1절의 첫 문단 (p.9)"
+    loc: "5절의 첫 문단과 5.1절의 첫 문단 (p.9)"
     checked: original
     note: "출처는 파동방정식에서 작은 구멍에 값 0의 디리클레 조건을 주고 비용의 변화를 전개한다. 이 항목은 푸아송 방정식과 선형 범함수를 다루며, 비용의 차의 등식은 사영으로 적었다."
 status: reviewed

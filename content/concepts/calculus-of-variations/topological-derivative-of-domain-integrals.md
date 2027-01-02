@@ -18,6 +18,10 @@ sources:
     loc: "2.1절 Definition 2.1과 그 뒤 문단 (p.3)"
     checked: original
     note: "작은 집합을 빼는 위상미분 T^{1→2}와 더하는 위상미분 T^{2→1}을 나란히 정의한 곳이다. (1)과 (3)은 영역 적분에서 그 두 수를 구한 것이다."
+  - ref: sturm-topological-sensitivities
+    loc: "4.4절 Lemma 4.8 과 증명, 식 (4.27)–(4.28) (p.13)"
+    checked: original
+    note: "출처는 작은 집합 ω_ε 위의 연속함수의 적분을 |ω_ε|로 나눈 것이 변수를 바꾸면 중심의 함숫값으로 간다는 것을 증명의 한 부분으로 쓴다. 중심 가까이에서의 연속을 쓰는 점이 (1)의 증명과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

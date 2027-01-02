@@ -11,9 +11,9 @@ requires: [domain-perturbation, open-set-in-metric-space, derivatives-of-the-per
 proof: full
 sources:
   - ref: laurain-sturm-distributed-shape-derivative
-    loc: "§3.2 Examples of tensor representations, Non-homogeneous Dirichlet problem, 식 (3.18), (3.19) (p.11)"
+    loc: "§3.2 Examples of tensor representations, Non-homogeneous Dirichlet problem, 식 (3.13), (3.14) (p.10), 식 (3.18), (3.19) (p.11); §5.3 의 식 (5.31)–(5.33) (p.19)"
     checked: original
-    note: "식 (3.19)가 당긴 문제이고, 그 뒤에 적힌 ξ(t) 와 A(t) 가 이 항목의 δ(t) 와 A(t) 이다. 출처는 섭동한 영역에서 변수를 바꾸면 이 식이 된다고만 적는다. 이 항목은 경계값을 0 으로 두고(출처의 g 가 0 인 경우), 두 문제가 같다는 것과 상수를 밝힌 어림을 증명한다. 출처는 f 를 제곱적분가능한 함수로 두고 이 항목은 연속함수로 둔다."
+    note: "식 (3.19)가 당긴 문제이고, 그 뒤에 적힌 ξ(t) 와 A(t) 가 이 항목의 δ(t) 와 A(t) 이다. 출처는 섭동한 영역에서 변수를 바꾸면 이 식이 된다고만 적는다. 이 항목은 경계값을 0 으로 두고(출처의 g 가 0 인 경우), 두 문제가 같다는 것과 상수를 밝힌 어림을 증명한다. 출처는 f 를 제곱적분가능한 함수로 두고 이 항목은 연속함수로 둔다. 출처는 §5.3 의 다른 문제에서 A(t) 가 작은 t 에서 위아래로 고르게 유계라는 것으로 당긴 해의 노름을 t 에 관계없는 상수로 어림하는데, (4)의 고른 어림이 같은 종류의 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

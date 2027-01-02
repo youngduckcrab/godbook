@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 파동방정식에서 디리클레 조건을 주는 작은 장애물의 영향을 ρ(ε) = 1/|log ε|로 재고, 2차원의 바깥 문제에서 라플라시안의 기본해, 곧 로그가 첫 항을 정하기 때문이라고 설명한다. 이 항목은 푸아송 방정식, 원판, 하중 1, 가운데 구멍인 경우를 직접 풀어 같은 크기 함수를 얻는다. 계산과 증명은 여기서 새로 적었다."
   - ref: abatangelo-et-al-small-capacity-sets
-    loc: "식 (31) 앞의 문단 (p.13)"
+    loc: "Proposition 1.6 의 증명, 식 (31) 앞의 문단 (p.13)"
     checked: original
     note: "출처는 안쪽 원에서 1, 바깥 원에서 0인 반지름만의 조화함수 log(r/R)/log(δ/R)로 작은 원판의 용량이 2π/log(R/δ)임을 계산한다. 이 항목의 해에서 u를 뺀 나머지는 이 함수의 상수배이다."
+  - ref: amstutz-gangl-magnetostatic-topological-derivative
+    loc: "1절 Introduction, 식 (1) 뒤의 문단 (p.2)"
+    checked: original
+    note: "출처는 처음에 구멍의 부피로 나누어 도입된 위상미분이, 나누는 함수를 f(ε)으로 넓힌 식 (1)의 꼴에서는 구멍의 경계에 디리클레 조건을 주는 경우도 다룰 수 있게 되었다고 적는다. (3)과 (4)가 그런 경우의 예이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

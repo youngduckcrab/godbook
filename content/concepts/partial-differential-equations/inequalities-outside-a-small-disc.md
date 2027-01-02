@@ -13,7 +13,11 @@ sources:
   - ref: felli-liverani-ognibene-neumann-small-holes
     loc: "6절, 보조정리 6.8 의 증명, 식 (6.23) (p.32)"
     checked: original
-    note: "출처는 원 위의 제곱의 적분이 𝐇¹ 노름의 제곱의 C_R/ε 배 이하라는 부등식을 자취 정리에서 얻는다. 이 항목은 바깥 경계에서 0 인 원소에 대하여 로그가 붙은 더 작은 상수를 반지름 방향의 적분으로 직접 증명한다."
+    note: "출처는 원 위의 제곱의 적분이 𝐇¹ 노름의 제곱의 C_R/ε 배 이하라는 부등식을 부록의 보조정리 7.2 와 소볼레프 자취 정리에서 얻는다. 이 항목은 바깥 경계에서 0 인 원소에 대하여 로그가 붙은 더 작은 상수를 반지름 방향의 적분으로 직접 증명한다."
+  - ref: abatangelo-et-al-small-capacity-sets
+    loc: "2.2절, 식 (31) 앞의 문단 (p.13)"
+    checked: original
+    note: "예 '등호가 성립하는 로그 함수'의 함수를 ln(R/ε) 로 나눈 것이 동심원 사이에서 출처의 함수 log(r/R)/log(δ/R) 이다. 출처는 원판의 용량을 셈하는 데 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

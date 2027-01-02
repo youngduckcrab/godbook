@@ -10,9 +10,13 @@ summary: 콤팩트 집합 밖에서 0 인 연속미분가능한 벡터장 V 로 
 requires: [standard-inner-product, norm-in-inner-product-space, triangle-inequality-for-norm, euclidean-metric-on-rn, open-set-in-metric-space, heine-borel-in-rn, continuous-image-of-compact, continuously-differentiable-map, continuously-differentiable-rules, total-derivative, differentiation-rules-in-rn, matrix-of-a-linear-map, operator-norm, operator-norm-properties, continuity-of-maps-into-rn, mean-value-inequality, convex-set, contraction-mapping, banach-fixed-point-theorem, convergence-and-completeness-of-rn, invertible-linear-maps, diffeomorphism-of-open-sets, determinant, homeomorphism, interior-and-closure, boundary, boundary-closure-and-cluster-points, connected-space, limit-of-a-function, derivative, smooth-bump-functions, jordan-measurable-set, integral-in-spherical-coordinates]
 sources:
   - ref: laurain-sturm-distributed-shape-derivative
-    loc: "§1 The structure theorem revisited, 식 (1.3), (1.4) (p.3), Definition 1.1 (pp.3–4), Theorem 1.2, Corollary 1.3, Theorem 1.4 (p.4)"
+    loc: "Introduction 의 첫 문단 (p.1); §1 The structure theorem revisited, 식 (1.3), (1.4) (p.3), Definition 1.1 (pp.3–4), Theorem 1.2, Corollary 1.3, Theorem 1.4 (p.4)"
     checked: original
-    note: "출처는 벡터장 θ 가 정하는 상미분방정식의 흐름 Φ_t 로 영역을 옮겨 Ω_t = Φ_t(Ω) 로 두고, t 가 양수 쪽에서 0 으로 갈 때의 극한을 Eulerian semiderivative 라 하며, 그것이 모든 방향에서 있고 방향에 대하여 선형이고 연속일 때 shape derivative 라 부른다. 이 항목은 흐름 대신 x + tV(x) 로 옮기고, 양쪽에서 t 를 0 으로 보내는 극한을 쓰며, 선형과 연속은 정의에 넣지 않는다. 두 방법이 같은 값을 준다는 것은 보이지 않는다. 출처의 Theorem 1.2 는 θ 가 Ω 안의 콤팩트 집합 밖에서 0 일 때, Corollary 1.3 은 경계가 연속미분가능하고 θ 가 경계에 접할 때 미분이 0 이라는 것이고, Theorem 1.4 는 경계가 매끄러우면 미분이 경계에서의 법선 성분만으로 정해진다는 구조 정리이다. (3)과 (5)의 (i)은 경계의 매끄러움을 가정하지 않는 대신 두 벡터장이 경계에서 통째로 같다고 가정한 것이고, 증명은 이 사이트가 새로 쓴 것이다. (1)과 (2)의 증명도 고정점 정리로 새로 쓴 것이다. 출처는 흐름에 대한 (2)를 Nagumo 의 정리를 인용해 얻는다."
+    note: "출처는 벡터장 θ 가 정하는 상미분방정식의 흐름 Φ_t 로 영역을 옮겨 Ω_t = Φ_t(Ω) 로 두고, t 가 양수 쪽에서 0 으로 갈 때의 극한을 Eulerian semiderivative 라 하며, 그것이 모든 방향에서 있고 방향에 대하여 선형이고 연속일 때 shape derivative 라 부른다. 이 항목은 흐름 대신 x + tV(x) 로 옮기고, 양쪽에서 t 를 0 으로 보내는 극한을 쓰며, 선형과 연속은 정의에 넣지 않는다. 두 방법이 같은 값을 준다는 것은 보이지 않는다. 출처의 Theorem 1.2 는 θ 가 Ω 안의 콤팩트 집합 밖에서 0 일 때, Corollary 1.3 은 경계가 연속미분가능하고 θ 가 경계에 접할 때 미분이 0 이라는 것이고, Theorem 1.4 는 경계가 매끄러우면 미분이 경계에서의 법선 성분만으로 정해진다는 구조 정리이다. (3)과 (4)는 경계의 매끄러움을 가정하지 않는 대신 두 벡터장이 경계에서 통째로 같다고 가정한 것이고, 증명은 이 사이트가 새로 쓴 것이다. (1)과 (2)의 증명도 고정점 정리로 새로 쓴 것이다. 출처는 흐름 Φ_t 가 전체 영역 D 를 자신으로 옮기고 경계를 경계로, 내부를 내부로 보내는 위상동형이라는 것을 Nagumo 의 정리를 인용해 적는다. '역사와 맥락'의 1907년 이야기는 p.1 을 따랐다."
+  - ref: sturm-topological-sensitivities
+    loc: "1절 Introduction, 식 (1.1)과 그 뒤 문단 (p.2)"
+    checked: original
+    note: "출처는 립시츠 벡터장 V 로 Φ_ε = Id + εV 를 만들고 Ω_ε = Φ_ε(Ω), ℓ(ε) = ε 으로 두면 식 (1.1)의 극한이 모양 미분이 된다고 적는다. 흐름이 아니라 x + tV(x) 로 옮기는 점이 이 항목의 T_t 와 같다. 이 항목은 V 를 연속미분가능하다고 하고, ε 을 양수 쪽에서만 보내는 출처와 달리 양쪽에서 t 를 0 으로 보낸다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

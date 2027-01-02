@@ -11,7 +11,7 @@ requires: [pulled-back-poisson-problem, derivatives-of-the-perturbation-coeffici
 proof: full
 sources:
   - ref: laurain-sturm-distributed-shape-derivative
-    loc: "§3.2 Examples of tensor representations, 식 (3.19), Lemma 3.8 (p.11), §2 의 첫 문단 (p.4)"
+    loc: "§3.2 Examples of tensor representations, 식 (3.19), Lemma 3.8 (p.11), 식 (3.20) 뒤의 A′(0) (p.12), §2 의 첫 문단 (p.4)"
     checked: original
     note: "Lemma 3.8 은 당긴 해와 처음 해의 차가 t 의 상수배 이하라는 것을 표준적인 결과라고만 적는다. 출처의 방법은 물질 미분을 셈하지 않고 모양 미분을 얻는 것이다(p.4). 이 항목은 차의 크기만이 아니라 도함수가 있다는 것을 증명하고, 그것이 만족하는 방정식을 적는다. 방정식에 나오는 A′(0) 은 출처 p.12 의 것과 같고, 경계값은 0 으로 둔다."
 status: reviewed

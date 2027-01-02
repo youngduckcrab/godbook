@@ -11,7 +11,7 @@ requires: [conductivity-inclusion-problem, disc-in-a-uniform-field, weak-solutio
 proof: full
 sources:
   - ref: sturm-topological-sensitivities
-    loc: "4.3절, Lemma 4.4, 식 (4.15) (p.11), Lemma 4.5 의 (ii) (p.12), 1절, 식 (1.2) (p.2)"
+    loc: "4.3절, Lemma 4.4, 식 (4.15) (p.11), 1절, 식 (1.2) (p.2)"
     checked: original
     note: "출처의 (4.15)는 보정하지 않은 차의 노름이 반지름의 d/2 제곱의 상수배 이하라는 것이고, d = 2 이면 이 항목의 (4)의 첫 식에 해당한다. 식 (1.2)는 보정항을 쓰는 해의 전개의 일반적인 꼴이다. 출처는 그 전개를 증명하지 않고 배율을 바꾼 수반 상태의 약한 수렴을 쓴다."
   - ref: ammari-kang-voltage-potential-expansions

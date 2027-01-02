@@ -13,7 +13,7 @@ sources:
   - ref: sturm-topological-sensitivities
     loc: "2절 Remark 2.7 (p.6)"
     checked: original
-    note: "출처는 위상미분에서는 모양 미분에서와 달리 해가 바뀐 몫에서 오는 항이 대개 0이 아니라고 적고, 다른 문헌의 일차원 예를 그 보기로 든다. 그 예의 내용은 출처에 적혀 있지 않으며, 이 항목은 일차원에서 계수를 바꾸는 문제를 직접 푼 것이다."
+    note: "출처는 위상미분에서는 모양 미분에서와 달리 평균한 수반 상태가 섭동으로 바뀐 몫에서 오는 항 R이 대개 0이 아니라고 적고, 다른 문헌의 일차원 예를 그 보기로 든다. 그 예의 내용은 출처에 적혀 있지 않으며, 이 항목은 일차원에서 계수를 바꾸는 문제를 직접 푼 것이다."
   - ref: ammari-kang-voltage-potential-expansions
     loc: "1절의 식 (1.2), (1.3), Theorem 1.1과 그 뒤 문단 (pp.2–4)"
     checked: original

@@ -11,13 +11,13 @@ requires: [open-ball, hole-with-dirichlet-condition, expansion-of-the-first-eige
 proof: full
 sources:
   - ref: abatangelo-et-al-small-capacity-sets
-    loc: "1절, Theorem 1.7 (p.4)"
+    loc: "1절, Theorem 1.7 (p.4), Theorem 1.14 (p.6)"
     checked: original
-    note: "평면에서 한 점으로 모이는 집합을 뺄 때의 고윳값의 일반적인 전개이다. 이 항목은 앞 정리를 원판에 쓰고 고유함수를 베셀 함수로 적어 계수를 셈한다."
+    note: "평면에서 한 점으로 모이는 집합을 뺄 때의 고윳값의 일반적인 전개이다. Theorem 1.14 는 빼는 집합이 원판인 경우이다. 이 항목은 앞 정리를 원판에 쓰고 고유함수를 베셀 함수로 적어 계수를 셈한다."
   - ref: felli-liverani-ognibene-neumann-small-holes
-    loc: "1. Introduction, 식 (1.2)와 그 뒤의 전개식 (p.3)"
+    loc: "1. Introduction, 식 (1.2)와 그 뒤의 전개식 (p.3), 6절, Example 6.10 (pp.33–34)"
     checked: original
-    note: "바깥 경계에서 0이고 원판 구멍의 원에 노이만 조건을 준 문제에서, 단순한 고윳값 Λ가 −πε²(2|∇u|² − Λu²)만큼 바뀌고 오차가 ε³|ln ε|²의 상수배 이하라는 Ozawa의 결과를 소개한 곳이다. 증명은 없다. 예 '노이만 조건의 구멍'의 수치는 가운데에서 이 식의 값 Λu²과 맞는다. 이 항목은 그 정리를 증명하지 않고 쓰지도 않는다."
+    note: "바깥 경계에서 0이고 원판 구멍의 원에 노이만 조건을 준 문제에서, 단순한 고윳값 Λ가 −πε²(2|∇u|² − Λu²)만큼 바뀌고 오차가 ε³|ln ε|²의 상수배 이하라는 Ozawa의 결과를 소개한 곳이다. 증명은 없다. 예 '노이만 조건의 구멍'의 수치는 가운데에서 이 식의 값 Λu²과 맞는다. 이 항목은 그 정리를 증명하지 않고 쓰지도 않는다. Example 6.10 은 바깥 경계에도 노이만 조건을 준 반지름 2 인 원판에서 고유함수를 베셀 함수 J₀ 으로 적고, 첫째 항의 부호가 바뀌는 구멍의 자리를 그림으로 보인다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

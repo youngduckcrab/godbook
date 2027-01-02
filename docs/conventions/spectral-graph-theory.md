@@ -79,6 +79,7 @@
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **지표합** I(M)(`poincare-hopf-theorem`)은 벡터장의 지표(index)의 합이고, `spectra-of-abelian-cayley-graphs` 의 지표합은 지표(character)의 값의 합이다.
 - 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: 대칭이 아닌 기약 비음행렬의 정리는 **페론–프로베니우스 정리**(`perron-frobenius-theorem`)이고 여기의 것은 대칭 무게의 페론 정리이다.
 - 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: 그 강의의 **최소최대 원리**(`min-max-and-domain-monotonicity` (1))는 콤팩트하게 들어가는 힐베르트 공간의 것이고, 고윳값을 작은 것부터 센다.
+- 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: **용량** cap_Ω(z, ε)(`capacity-of-a-small-disc`)은 에너지의 최솟값이고 섀넌 용량이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

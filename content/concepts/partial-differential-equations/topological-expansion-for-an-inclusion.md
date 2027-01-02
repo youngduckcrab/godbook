@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "물질의 계수만 바꾸는 경우에도 위상미분이라고 부른다는 말과, 원판의 분극 행렬의 식이 있다. 출처는 반지름의 제곱으로 나누므로 이 항목의 값과 π 배만큼 다르다."
   - ref: ammari-kang-voltage-potential-expansions
-    loc: "1절, Theorem 1.1, 식 (1.4) (pp.2–3)"
+    loc: "1절, Theorem 1.1, 식 (1.4) (pp.2–3), 4절, Theorem 4.2 (p.16)"
     checked: original
-    note: "바깥 경계에서의 해의 값을 모든 차수까지 전개한다. 이 항목은 𝐋² 의 원소와의 내적으로 해를 재고 첫 항만 구한다."
+    note: "바깥 경계에 노이만 조건을 준 문제에서 바깥 경계에서의 해의 값을 모든 차수까지 전개한다. Theorem 4.2 는 바깥 경계에서 값을 준 문제에서 해의 법선 도함수를 같은 방법으로 전개한다. 이 항목은 𝐋² 의 원소와의 내적으로 해를 재고 첫 항만 구한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

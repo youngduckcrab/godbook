@@ -11,13 +11,13 @@ requires: [topological-expansion-for-a-neumann-hole, adjoint-state, lax-milgram-
 proof: full
 sources:
   - ref: sturm-topological-sensitivities
-    loc: "5절, 정리 5.8 (p.26)"
+    loc: "5.1절, 식 (5.1), (5.2) (p.20), 정리 5.8 (p.26)"
     checked: original
-    note: "이 따름정리의 바탕이 되는 전개의 일반적인 꼴이다. 재는 무게를 하중과 같게 두는 것과 (3), (4)는 이 항목에서 직접 증명한다."
+    note: "반선형 방정식에서 일반의 모양의 구멍에 노이만 조건을 주고, 해의 제곱을 구멍 밖에서 적분한 비용의 위상미분을 구한 정리이다. 재는 무게를 하중과 같게 두는 것과 (3), (4)는 이 항목에서 직접 증명한다."
   - ref: felli-liverani-ognibene-neumann-small-holes
-    loc: "2절, 정리 2.12 의 (i) (p.10)"
+    loc: "1절, 식 (1.2)와 그 뒤의 전개식 (p.3), 2절, 정리 2.12 의 (i) (p.10)"
     checked: original
-    note: "평면의 둥근 구멍에서 노이만 고윳값의 변화의 첫째 항이 −πε²(2|∇φ|² − (λ − 1)φ²) 이다. 기울기의 제곱에 붙는 2 가 같다. 고윳값은 바깥 경계에도 노이만 조건을 준 것이다."
+    note: "평면의 둥근 구멍에서 노이만 고윳값의 변화의 첫째 항이 −πε²(2|∇φ|² − (λ − 1)φ²) 이다. 기울기의 제곱에 붙는 2 가 같다. 정리 2.12 의 고윳값은 바깥 경계에도 노이만 조건을 준 것이다. 바깥 경계에서 0 인 경우에는 첫째 항이 −πε²(2|∇u|² − Λu²) 이라는 Ozawa 의 결과가 p.3 에 소개되어 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

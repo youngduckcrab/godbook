@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 반선형 방정식에서 계수와 오른쪽 변이 모두 바뀌는 경우의 차의 방정식 (4.16)과 어림 (4.15)를 적는다. 이 항목의 (2)는 영차항이 없고 오른쪽 변이 그대로인 경우이다."
   - ref: ammari-kang-voltage-potential-expansions
-    loc: "1절, 식 (1.1)–(1.3) (p.2)"
+    loc: "1절, 식 (1.1)–(1.3) (p.2), 4절, Theorem 4.2 (p.16)"
     checked: original
-    note: "출처는 바깥 경계에서 노이만 조건을 주고 오른쪽 변이 0 인 문제를 다루며, 물체는 리프시츠 영역 여럿이다. 이 항목은 바깥 경계에서 0 이고 물체가 원판 하나이다."
+    note: "출처는 바깥 경계에서 노이만 조건을 주고 오른쪽 변이 0 인 문제를 주로 다루며, 물체는 리프시츠 영역 여럿이다. Theorem 4.2 는 물체가 하나이고 바깥 경계에서 값 f 를 준 경우이다. 이 항목은 바깥 경계에서 0 이고 물체가 원판 하나이다."
   - ref: laurain-sturm-distributed-shape-derivative
     loc: "5절, 식 (5.1)–(5.9) (pp.15–16)"
     checked: original

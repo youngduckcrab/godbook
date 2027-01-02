@@ -11,9 +11,9 @@ requires: [domain-perturbation, matrix-vector-product, matrix-product, transpose
 proof: full
 sources:
   - ref: laurain-sturm-distributed-shape-derivative
-    loc: "§3.2 Examples of tensor representations, 식 (3.19) 뒤의 ξ(t), A(t) 의 정의 (p.11), 식 (3.20) 뒤의 A′(0) (p.12); §5 의 (5.36) 앞의 A′(t) 의 식 (p.20)"
+    loc: "§3.2 Examples of tensor representations, 식 (3.19) 뒤의 ξ(t), A(t) 의 정의 (p.11), 식 (3.20) 뒤의 A′(0) (p.12); §5.3 의 식 (5.33) 앞의 문장 (p.19), 식 (5.36) 앞의 A′(t) 의 식 (p.20)"
     checked: original
-    note: "출처는 흐름 Φ_t 에 대하여 ξ(t) := det(DΦ_t), A(t) := ξ(t)DΦ_t⁻¹DΦ_t⁻ᵀ 로 두고 p.12 에서 A′(0) 이 (div θ)I − Dθᵀ − Dθ 라고 적으며, p.20 에서는 0 이 아닌 t 에서의 A′(t) 의 식을 적는다. 두 곳 모두 식만 적고 유도는 쓰지 않는다. 이 항목의 δ(t) 는 출처의 ξ(t) 이다. 이 항목은 섭동 x + tV(x) 에 대하여 같은 일차항을 얻고, 오차가 점에 관계없이 t² 의 상수배 이하라는 것과 작은 t 에서의 위아래 어림을 더해 증명한다. 증명은 이 사이트가 새로 쓴 것이다."
+    note: "출처는 흐름 Φ_t 에 대하여 ξ(t) := det(DΦ_t), A(t) := ξ(t)DΦ_t⁻¹DΦ_t⁻ᵀ 로 두고 p.12 에서 A′(0) 이 (div θ)I − Dθᵀ − Dθ 라고 적으며, p.20 에서는 0 이 아닌 t 에서의 A′(t) 의 식을 적는다. 두 곳 모두 식만 적고 유도는 쓰지 않는다. 이 항목의 δ(t) 는 출처의 ξ(t) 이다. p.19 에는 t 가 충분히 작으면 A(t) 가 위아래로 고르게 유계라는 문장이 증명 없이 있고, (4)의 뒤의 두 어림이 여기에 해당한다. 이 항목은 섭동 x + tV(x) 에 대하여 같은 일차항을 얻고, 오차가 점에 관계없이 t² 의 상수배 이하라는 것과 작은 t 에서의 위아래 어림을 상수를 밝혀 증명한다. 증명은 이 사이트가 새로 쓴 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -18,6 +18,10 @@ sources:
     loc: "1절, 식 (2) 다음 문단 (p.2)"
     checked: original
     note: "안쪽 재료의 계수가 0 으로 가는 경우가 구멍의 경계에 노이만 조건을 준 위상미분에 해당한다고 적은 곳이다. 출처는 그 문제를 따로 풀지 않는다."
+  - ref: sturm-topological-sensitivities
+    loc: "5.1절, 식 (5.2) (p.20)"
+    checked: original
+    note: "바깥 경계에서 0 이고 구멍의 경계에 노이만 조건을 준 반선형 문제의 약한 꼴이다. 영차항이 없고 계수가 1 이면 이 항목의 문제와 같은 꼴이다. 해가 하나 있다는 것은 p.21 에서 앞 절의 보조정리와 비슷한 논법으로 얻는다고 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

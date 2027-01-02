@@ -30,6 +30,7 @@
 - 가군 2(`modules-2.md`)와 겹치는 것: `tensor-hom-adjunction` (4)는 이 강의의 수반의 예이고, 그 강의의 ev_P, γ_M 은 가군의 것이다. 이 강의의 곱의 **사영**과 그 강의의 **사영 가군**은 다른 말이다. R^{(X)} 를 넓힌 N^{(X)} 는 `tensor-product-and-direct-sums` 에 있다.
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: 𝖯 는 거기서 다항 시간에 결정되는 언어의 모임이고 당김의 모양을 정하는 범주 𝖯(`pullback`)와 글자만 같다.
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 자연합 α ♮ β(`natural-sum-of-ordinals`)는 연산이고 여기의 h_♮ 는 아래첨자이다. 시에르핀스키 분할(`sierpinski-plane-decomposition`)과 시에르핀스키 공간은 사람 이름만 같다.
+- 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: **수반법**과 **수반 상태**(`adjoint-state`)는 함자의 수반이 아니라 쌍선형 형식의 다른 자리에서 푸는 방정식의 말이다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -11,9 +11,9 @@ requires: [integral-on-an-open-set, domain-perturbation, weak-solution-of-the-di
 proof: full
 sources:
   - ref: laurain-sturm-distributed-shape-derivative
-    loc: "§3.2 Examples of tensor representations, Non-homogeneous Dirichlet problem, 식 (3.17)–(3.20)과 마지막 경계 적분 공식 (pp.11–12)"
+    loc: "§3.2 Examples of tensor representations, Non-homogeneous Dirichlet problem, 식 (3.17)–(3.20)과 마지막 경계 적분 공식 (pp.11–12); Elliptic problem: first order tensor representation, 식 (3.21)–(3.27) (pp.12–13)"
     checked: original
-    note: "출처의 (3.17)은 ½ 이 없는 제곱의 적분이고 경계값 g 를 허용한다. 이 항목은 g = 0 인 경우이고 ½ 을 붙인다. 출처의 수반 상태는 그 경계 공식에서 읽으면 이 항목의 q 의 −2배이므로, 출처의 경계 공식을 2로 나누고 그렇게 바꾸면 (3)의 식이 된다. 출처의 식 (3.20)의 마지막 항은 직접 미분한 값과 견주면 인수 2 가 빠진 것으로 보이고, 이 항목의 식은 따로 계산해 확인했다. 출처는 평균한 수반 방정식을 쓰고, 이 항목은 이차 범함수의 도함수를 수반 상태로 쓰는 정리를 쓴다."
+    note: "출처의 (3.17)은 ½ 이 없는 제곱의 적분이고 경계값 g 를 허용한다. 이 항목은 g = 0 인 경우이고 ½ 을 붙인다. 출처의 수반 상태는 그 경계 공식에서 읽으면 이 항목의 q 의 −2배이므로, 출처의 경계 공식을 2로 나누고 그렇게 바꾸면 (3)의 식이 된다. 출처의 식 (3.20)의 마지막 항은 제곱을 직접 미분한 것과 견주면 인수 2 가 없다. 같은 범함수를 영차항이 있는 방정식에서 다루는 pp.12–13 에서는 수반 방정식 (3.24)와 텐서 (3.26)에 인수 2 가 있고, (2)의 u_d 의 그래디언트가 든 항은 (3.26)의 첫 항을 2로 나눈 것과 같다. 출처는 평균한 수반 방정식을 쓰고, 이 항목은 이차 범함수의 도함수를 수반 상태로 쓰는 정리를 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

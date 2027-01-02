@@ -13,11 +13,15 @@ sources:
   - ref: amstutz-gangl-magnetostatic-topological-derivative
     loc: "6절, Proposition 8 (p.41), 1절 (p.2)"
     checked: original
-    note: "Proposition 8 은 타원의 분극 행렬이고 마지막 식이 원판의 경우이다. 스칼라 전도율 1 과 k 를 넣으면 그 행렬은 단위행렬의 2|ω|(k − 1)/(k + 1) 배이므로, 이 항목의 인수는 그것을 넓이로 나누고 부호를 바꾼 것이다. 출처는 증명을 다른 책으로 넘긴다."
+    note: "Proposition 8 은 타원의 분극 행렬이고 마지막 식이 원판의 경우이다. 스칼라 전도율 1 과 k 를 넣으면 그 행렬은 단위행렬의 2|ω|(k − 1)/(k + 1) 배이므로, 이 항목의 인수는 그것을 넓이로 나누고 부호를 바꾼 것이다. 출처는 증명을 다른 책으로 넘긴다. p.2 에는 안쪽 재료의 계수가 0 으로 가면 노이만 조건을 준 구멍의 위상미분을 얻는다고 적혀 있고, 이것이 k → 0 에서 인수가 2 로 가는 것에 해당한다."
   - ref: ammari-kang-voltage-potential-expansions
     loc: "3절, 분극 텐서의 정의와 식 (3.1) (p.11), 1절 (pp.3–4)"
     checked: original
     note: "일반의 물체의 분극 텐서를 정의한다. 전도율이 0 이거나 무한대인 물체에도 전개가 성립한다고 p.3 과 p.4 에 적혀 있다. 이 항목은 k → 0 과 k → ∞ 에서 인수의 극한만 다룬다."
+  - ref: sturm-topological-sensitivities
+    loc: "4.6절, Remark 4.23 (p.20)"
+    checked: original
+    note: "두 재료가 등방이고 물체가 원이나 타원이면 분극 행렬을 식으로 구할 수 있다고 적고 다른 문헌을 가리킨 곳이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
