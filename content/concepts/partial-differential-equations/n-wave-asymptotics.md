@@ -11,7 +11,7 @@ requires: [lax-oleinik-formula, hopf-lax-formula, decay-of-entropy-solutions, en
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "shock_waves.tex, Asymptotic Behaviour, 첫째 정리 (1473–1484행)"
+    loc: "shock_waves.tex, Asymptotic Behaviour, 첫째 정리 (1469–1479행)"
     checked: original
     note: "출처는 콤팩트한 받침의 초깃값에서 해의 상한에 시각의 제곱근을 곱한 것이 상수로 간다는 것을 증명 없이 적는다. 이 항목은 버거스 방정식에서 해의 모양과 적분으로 잰 차이의 크기를 적고, 증명은 이 사이트에서 썼다."
 status: reviewed

@@ -10,11 +10,11 @@ summary: 특성직선으로 만든 그래프가 접혀 한 자리에 값이 셋 
 requires: [lax-oleinik-formula, gradient-blow-up, continuously-differentiable, integration-by-parts, fundamental-theorem-of-calculus-first-form, fundamental-theorem-of-calculus-second-form, intermediate-value-theorem, derivative-and-monotonicity, cosine-and-sine]
 sources:
   - ref: bec-khanin-burgers-turbulence
-    loc: "Fig. 4 와 그 설명 (p.9)"
+    loc: "3.1.2절과 Fig. 4 (p.8–9)"
     checked: original
-    note: "출처는 버거스 방정식에서 특성으로 만든 곡선의 고리에 맥스웰 규칙을 써서 충격파를 정하는 것을 그림과 말로 설명한다. 이 항목은 고르게 볼록한 유량함수에서 랙스–올레이닉 공식의 최소점으로 적고, 성질 (가), (나), (다)의 증명은 이 사이트에서 썼다."
+    note: "출처는 버거스 방정식에서 특성으로 만든 곡선의 고리에 맥스웰 규칙을 써서 충격파를 정하는 것을 그림과 말로 설명하고, 충격파가 많아지거나 여러 번 합쳐진 뒤에는 이 작도가 복잡해진다고 적는다. 이 항목은 고르게 볼록한 유량함수에서 랙스–올레이닉 공식의 최소점으로 적고, 성질 (가), (나), (다)의 증명은 이 사이트에서 썼다."
   - ref: ketcheson-leveque-delrazo-riemann-problems
-    loc: "Burgers.ipynb 칸 10, Nonconvex_scalar.ipynb 칸 9, 17"
+    loc: "Burgers.ipynb 칸 10–12, Nonconvex_scalar.ipynb 칸 9, 17, 20"
     checked: original
     note: "출처는 값이 셋인 부분을 충격파로 바꿀 때 없어지는 넓이와 더해지는 넓이가 같아야 한다는 것을 그림으로 설명하고, 볼록이 아닌 유량함수에서는 충격파가 희박파에 붙는 예를 보인다. 안 되는 때의 첫 문장을 이 예와 견주었다."
 status: reviewed

@@ -11,13 +11,17 @@ requires: [finite-volume-method, monotone-schemes, entropy-solution, riemann-pro
 proof: full
 sources:
   - ref: eymard-gallouet-herbin-finite-volume-methods
-    loc: "Example 21.1 의 식 (21.6)과 Remark 21.3 (인쇄 p.137)"
+    loc: "Example 21.1 의 식 (21.6)과 Remark 21.3 (인쇄 p.137), 식 (35.5)–(35.7)과 그 둘레의 글 (p.212)"
     checked: original
-    note: "최솟값과 최댓값으로 적은 유량의 정의와, 유량함수가 단조이면 한쪽 유량이 된다는 것은 출처의 것이다. 이 항목의 증명은 이 사이트에서 썼다."
+    note: "최솟값과 최댓값으로 적은 유량의 정의와, 유량함수가 단조이면 한쪽 유량이 된다는 것은 출처의 것이다. p.212 는 연립방정식에서 리만 문제의 해의 x = 0 에서의 값을 유량함수에 넣는 것을 고두노프 방법의 원리로 적고, 새 값이 칸마다 상수인 함수에서 출발한 정확한 해의 평균이라고 증명 없이 적는다. (2)와 (3)이 스칼라 방정식에서 이것을 증명한 것이다. 이 항목의 증명은 이 사이트에서 썼다."
   - ref: bressan-conservation-laws-past-and-future
     loc: "3절의 1, The upwind Godunov scheme, 식 (3.3)–(3.6) (p.10–11)"
     checked: original
     note: "칸마다 상수인 함수에서 출발해 경계마다 리만 문제를 풀고 평균을 낸다는 설명은 출처의 것이다. 출처는 특성 속도가 모두 0 과 1 사이에 있는 연립방정식에서 말하고, 이 항목의 (3)은 속도의 부호가 섞인 스칼라 방정식에서 증명한다."
+  - ref: ketcheson-leveque-delrazo-riemann-problems
+    loc: "Nonconvex_scalar 노트북, Osher's Solution 절 (칸 2), Introduction 노트북의 Godunov's method 절 (칸 20), Traffic_flow 노트북의 green light 의 예 (칸 20–23)"
+    checked: original
+    note: "리만 문제의 해를 유량함수에서 ξq 를 뺀 것의 최소점이나 최대점으로 적는 식이 있고, ξ = 0 을 넣은 것이 (2)이다. Introduction 은 풀고 평균 내는 세 단계를 적으며 (3)의 내용이다. 예시 '파란불이 켜진 뒤의 한 걸음'의 방정식과 초깃값은 Traffic_flow 의 예에서 오른쪽 밀도를 0 으로 둔 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

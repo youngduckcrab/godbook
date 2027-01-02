@@ -11,13 +11,17 @@ requires: [matrix, conservation-law, integrable-functions-continuous-in-time, we
 proof: full
 sources:
   - ref: ketcheson-leveque-delrazo-riemann-problems
-    loc: "Acoustics 노트북, Physical setting 절 (칸 5–8), Solution by characteristics 절 (칸 9–10), The Riemann problem 절 (칸 17–19)"
+    loc: "Acoustics 노트북, Physical setting 절 (칸 5–8), Solution by characteristics 절 (칸 9–10), The Riemann problem 절 (칸 17–19), Examples 절의 Shock tube (칸 26–27), Introduction 노트북의 칸 21–22"
     checked: original
-    note: "출처는 압력과 속도의 연립방정식에서 계수행렬을 대각화하여 수송방정식 둘로 가르고, 도약을 고유벡터의 일차결합으로 나누어 리만 문제를 푼다. (1)의 식과 (3), (4)의 계산이 그 방법이다. 이 항목은 방정식의 개수를 N 으로 하고, 약한 해의 존재와 유일성인 (2)와, 대각화되지 않는 경우인 (5), (6)을 더해 이 사이트에서 증명을 썼다. 예시 '정지한 기체의 한쪽만 눌려 있을 때'는 출처와 같은 방정식을 다른 수치로 푼다."
+    note: "출처는 압력과 속도의 연립방정식에서 계수행렬을 대각화하여 수송방정식 둘로 가르고, 도약을 고유벡터의 일차결합으로 나누어 리만 문제를 푼다. (1)의 식과 (3), (4)의 계산이 그 방법이다. 이 항목은 방정식의 개수를 N 으로 하고, 약한 해의 존재와 유일성인 (2)와, 대각화되지 않는 경우인 (5), (6)을 더해 이 사이트에서 증명을 썼다. 예시 '정지한 기체의 한쪽만 눌려 있을 때'는 출처의 Shock tube 와 계수(K = 4, ρ = 1)가 같고 왼쪽 압력만 5 에서 3 으로 바꾼 것이다. Introduction 은 음향 방정식에서 파동방정식을 얻는 것과 도약 둘의 방향과 빠르기를 말로 적으며 (4)의 (ii), (3)과 견줄 수 있다."
   - ref: bressan-conservation-laws-past-and-future
     loc: "2.1 Hyperbolic systems, 식 (2.4), (2.5) (p.2)"
     checked: original
     note: "출처는 야코비 행렬이 점마다 서로 다른 실고윳값 n 개를 가지면 strictly hyperbolic 이라 하고 고유벡터의 기저를 잡는다. 이 항목은 행렬이 상수일 때 고윳값이 겹치는 것도 허락한다."
+  - ref: dionne-partial-differential-equations
+    loc: "shock_waves.tex, 순쌍곡형의 가정 (1613–1619행), 특성곡선과 좌우 고유벡터 (2155–2199행)"
+    checked: original
+    note: "출처는 연립방정식에서 특성곡선의 빠르기가 야코비 행렬의 고윳값이어야 한다는 것을 보이고, 왼쪽과 오른쪽 고유벡터를 서로 짝지어 곱이 1 또는 0 이 되게 잡는다. 이 항목의 ℓ 과 r 이 그 두 벡터이고, 행렬이 상수인 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,9 @@ requires: [rn-identifications-and-concatenation, open-set-in-metric-space, stand
 proof: full
 sources:
   - ref: bernard-lax-oleinik-semigroup
-    loc: "1절, Theorem 1 과 증명 (p.3), Theorem 2 와 증명 (p.8), 1.1 Exercise (p.9)"
+    loc: "1절, Theorem 1 과 증명 (p.3–4), Corollary 3 과 증명 (p.4–5), Proposition 4 와 증명 (p.5), Corollary 6 (p.7), Theorem 2 와 증명 (p.8), 1.1 Exercise (p.9)"
     checked: original
-    note: "출처는 시각과 위치에도 기대는 해밀토니안을 다룬다. Theorem 1 은 해의 기울기가 정하는 곡선이 해밀턴계를 푼다는 것이고, Theorem 2 는 초깃값의 미분이 립시츠일 때 짧은 시각의 해가 있고 초깃값이 C² 이면 해도 C² 라는 것이다. 이 항목은 해밀토니안이 기울기에만 기대는 경우로 좁혀 특성곡선이 직선이 되게 하고, 존재 시각을 이계 편도함수의 두 상수로 적었다. 항등사상과의 차가 축소 사상이라는 것으로 뒤집는 발상은 Theorem 2 의 증명과 같다. (5)의 (i)은 1.1 Exercise 의 예에서 초깃값의 상수를 바꾼 것이다. 증명의 나머지와 (4), (5)의 계산은 이 사이트에서 썼다."
+    note: "출처는 시각과 위치에도 기대는 해밀토니안을 다룬다. Theorem 1 은 해의 기울기가 정하는 곡선이 해밀턴계를 푼다는 것이고, Theorem 2 는 초깃값의 미분이 립시츠일 때 짧은 시각의 해가 있고 초깃값이 C² 이면 해도 C² 라는 것이다. Corollary 3 과 Proposition 4 는 해의 기울기의 그래프가 해밀턴 흐름으로 옮겨진다는 것에서 유일성을 얻고, (3)도 해의 기울기가 정하는 곡선을 따라가 유일성을 얻는다. Corollary 6 은 흐름이 옮긴 집합에서 립시츠인 기울기를 고를 수 있으면 해가 된다는 것이고 (2)에 해당한다. 이 항목은 해밀토니안이 기울기에만 기대는 경우로 좁혀 특성곡선이 직선이 되게 하고, 존재 시각을 이계 편도함수의 두 상수로 적었다. 항등사상과의 차가 축소 사상이라는 것으로 뒤집는 발상은 Theorem 2 의 증명과 같다. (5)의 (i)은 1.1 Exercise 의 예에서 초깃값의 상수를 바꾼 것이다. 증명의 나머지와 (4), (5)의 계산은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

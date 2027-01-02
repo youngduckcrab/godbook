@@ -10,13 +10,13 @@ summary: 미분가능하지 않을 수 있는 연속함수가 일계 방정식�
 requires: [smooth-solutions-of-the-hamilton-jacobi-equation, rn-identifications-and-concatenation, open-set-in-metric-space, open-ball, continuity-in-metric-spaces, euclidean-metric-on-rn, standard-inner-product, norm-in-inner-product-space, continuously-differentiable-map, continuously-differentiable-rules, first-order-optimality-and-normal-cone, local-extremum-and-partial-derivatives, heine-borel-in-rn, extreme-value-theorem-for-compact-spaces, continuous-on-compact-is-uniformly-continuous, fundamental-theorem-of-calculus-second-form, mollification-in-l2]
 sources:
   - ref: liu-zhou-hamilton-jacobi-metric-spaces
-    loc: "3.1절, 식 (3.1) 둘레의 글 (p.10), Definition 3.1 과 그 뒤의 글 (p.10), Lemma 3.1 (p.11), 식의 부호에 관한 글 (p.12), Problem 3.3 (p.20)과 풀이 (p.50)"
+    loc: "3절 머리와 식 (3.1) (p.9), 3.1절 끝의 글 (p.10), Definition 3.1 과 그 뒤의 글 (p.10), Lemma 3.1 (p.11), 식의 부호에 관한 글 (p.12), Problem 3.2, Problem 3.3 (p.20)과 풀이 (p.49–50)"
     checked: original
-    note: "C¹ 시험함수를 쓴 부분해와 초해의 정의(출처는 부분해를 위로 반연속, 초해를 아래로 반연속인 함수에서 정하고 점성해는 연속함수이다), 극대를 엄격한 극대로 바꾸거나 시험함수를 매끄러운 것으로 바꾸어도 된다는 언급, C¹ 함수에서는 보통의 해와 같다는 것, 방정식의 양변의 부호를 바꾸면 해가 달라진다는 언급이 있다. 이 항목의 (1), (2), (4), (7)이 이에 해당하고 증명은 이 사이트에서 썼다. (5)의 부분해의 경우는 Problem 3.3 과 풀이에 있고, 반례 '두 부분해의 최솟값'은 풀이의 예에 상수를 더한 것이다."
+    note: "C¹ 시험함수를 쓴 부분해와 초해의 정의(출처는 부분해를 위로 반연속, 초해를 아래로 반연속인 함수에서 정하고 점성해는 연속함수이다), 극대를 엄격한 극대로 바꾸거나 시험함수를 매끄러운 것으로 바꾸어도 된다는 언급, C¹ 함수에서는 보통의 해와 같다는 것, 방정식의 양변의 부호를 바꾸면 해가 달라진다는 언급이 있다. 이 항목의 (1), (2), (4), (7)이 이에 해당하고 증명은 이 사이트에서 썼다. (5)의 부분해의 경우는 Problem 3.3 과 풀이에 있고, 반례 '두 부분해의 최솟값'은 풀이의 예에 상수를 더한 것이다. 예 'u의 값에 기대는 방정식'의 방정식은 Problem 3.2 에서 변수를 바꾸어 얻는 방정식의 오른쪽이 1 인 경우이다."
   - ref: crandall-ishii-lions-users-guide
-    loc: "2절 Definition 2.2 와 그 앞의 글 (p.10), Example 1.6 (p.6)"
+    loc: "1절 Example 1.3 (p.5), 2절 Definition 2.2 와 그 앞의 글 (p.9–10), Remarks 2.3 (p.11), Remark 2.5 (p.11–12), 4절 Lemma 4.2 (p.23)"
     checked: original
-    note: "출처는 이계 방정식과 반연속함수를 다루고, 시험함수의 일계·이계 미분을 모은 집합(초제트)으로 정의한다. 이 항목은 일계 방정식과 연속함수만 다루고 시험함수로 정의한다."
+    note: "출처는 이계 방정식과 반연속함수를 다루고, 시험함수의 일계·이계 미분을 모은 집합(초제트)으로 정의한다. Remarks 2.3 은 시험함수로 정한 것과 같다고 적고 증명을 독자에게 맡기며, 점성이라는 이름의 까닭도 적는다. Remark 2.5 는 u′의 제곱에서 1 을 뺀 방정식에서 −|x|는 해이고 |x|는 해가 아니며 부호를 바꾸면 거꾸로라는 것을 보인다. (4)의 (ii), 반례 '미분가능한 점만 확인하면 부족하다', 첫째 확인 질문이 이 예와 겹친다. Lemma 4.2 는 부분해 여럿의 상한에 관한 것으로 (5)의 일반적인 꼴이다. 이 항목은 일계 방정식과 연속함수만 다루고 시험함수로 정의한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

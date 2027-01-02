@@ -11,9 +11,9 @@ requires: [finite-volume-method, monotone-schemes, discrete-entropy-inequality, 
 proof: full
 sources:
   - ref: fjordholm-lye-monotone-schemes
-    loc: "Lemma 1, Lemma 2 와 그 증명 (p.3–5)"
+    loc: "Lemma 1, Lemma 2 와 그 증명 (p.3–5), Theorem 4 와 증명 (p.6–7)"
     checked: original
-    note: "출처의 Lemma 1(쿠즈네초프의 보조정리)은 다른 논문을 가리키고 증명하지 않는다. Lemma 2 의 증명은 수치해의 초깃값에서 출발한 엔트로피 해를 사이에 두고, 상수를 C 로 남긴다. 이 항목은 사이에 두는 해 없이 두 변수를 겹쳐 직접 증명하고, 단조인 방법에서는 립시츠 상수들이 1/r 이하여도 된다는 것을 써서 상수를 숫자로 적었다. 시험함수의 칸 평균을 쓰고 부분합으로 바꾸는 계산은 출처의 것이다."
+    note: "출처의 Lemma 1(쿠즈네초프의 보조정리)은 다른 논문을 가리키고 증명하지 않는다. Lemma 2 의 증명은 수치해의 초깃값에서 출발한 엔트로피 해를 사이에 두고, 상수를 C 로 남긴다. 이 항목은 사이에 두는 해 없이 두 변수를 겹쳐 직접 증명하고, 단조인 방법에서는 립시츠 상수들이 1/r 이하여도 된다는 것을 써서 상수를 숫자로 적었다. 시험함수의 칸 평균을 쓰고 부분합으로 바꾸는 계산은 출처의 것이다. Theorem 4 는 횔더 연속인 초깃값에서 겹친 두 변수의 거리를 칸의 너비의 제곱근으로 잡아 오차를 얻는다. 이 항목의 ε = √n h 도 시각을 정해 두면 같은 크기이다."
   - ref: eymard-gallouet-herbin-finite-volume-methods
     loc: "Theorem 30.1 과 그 뒤의 글 (인쇄 p.191–192)"
     checked: original

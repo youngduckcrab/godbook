@@ -10,9 +10,9 @@ summary: 점성을 넣은 버거스 방정식은 미지함수를 로그의 도�
 requires: [heat-kernel, initial-value-problem-for-the-heat-equation, tychonoff-uniqueness-theorem, error-function-and-step-data, k-times-continuously-differentiable, symmetry-of-mixed-partial-derivatives, partial-derivatives-of-improper-parameter-integrals, fundamental-theorem-of-calculus-first-form, fundamental-theorem-of-calculus-second-form, integrable-functions-continuous-in-time, mean-value-theorem, continuous-on-compact-is-uniformly-continuous, hyperbolic-tangent-and-inverses]
 sources:
   - ref: bec-khanin-burgers-turbulence
-    loc: "1절, 식 (1.4) (p.3), 2.1절, 식 (2.2), (2.3) (p.4)"
+    loc: "1절, 식 (1.4) (p.3), 2.1절, 식 (2.2)–(2.4) (p.4)"
     checked: original
-    note: "출처는 여러 차원의 퍼텐셜에 로그를 써서 방정식을 선형으로 바꾸고 파인만–카츠 공식으로 적는다. 부호의 약속이 달라 지수의 부호가 반대이다. 이 항목은 바깥 힘이 없는 일차원에서 열핵 적분으로 적고, 성질 (가)–(바)의 증명은 이 사이트에서 썼다."
+    note: "출처는 여러 차원에서 바깥 힘이 있을 때 퍼텐셜에 로그를 써서 방정식을 선형으로 바꾸고 파인만–카츠 공식으로 적는다. 부호의 약속이 달라 지수의 부호가 반대이다. 이 항목은 바깥 힘이 없는 일차원에서 열핵 적분으로 적고, 성질 (가)–(바)의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

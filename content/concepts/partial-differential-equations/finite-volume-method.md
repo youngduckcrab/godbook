@@ -10,13 +10,21 @@ summary: 스칼라 보존법칙의 해를 칸마다의 평균으로 어림하는
 requires: [conservation-law, entropy-solution, transport-equation, derivative-and-monotonicity, integral-on-an-open-set, riemann-integral, darboux-sums-and-mesh, sum-over-a-finite-set, sum-of-nonnegative-terms-over-a-set, telescoping-sum, recursion-theorem, total-variation-on-the-line, smooth-bump-functions]
 sources:
   - ref: eymard-gallouet-herbin-finite-volume-methods
-    loc: "식 (21.1)–(21.5), Definition 21.1 (인쇄 p.136), Example 21.1 (p.137), 20.1절의 목록 1, 2 (p.128)"
+    loc: "식 (21.1) (인쇄 p.135), (21.2)–(21.5), Definition 21.1 (p.136), Example 21.1 (p.137), 20.1절의 목록 1, 2 와 Remark 20.1 (p.128)"
     checked: original
     note: "출처는 칸의 너비가 고르지 않아도 되는 격자에서 방법을 정하고, 중심차분이 양수를 지키지 않고 최댓값을 키운다는 것을 계단 자료의 한 걸음으로 보인다. 이 항목은 너비가 같은 칸만 쓴다. 이름이 있는 유량은 출처의 예에서 왔고, 퍼짐 계수 D 의 부호와 자리는 출처의 (21.7)과 같다. 반례 '안정하지 않은 중심 유량'은 출처 20.1절의 둘째 예와 같은 발상을 버거스 방정식에서 계산한 것이다. 진술의 틀은 출처의 것이고 (1)–(5)로 묶은 진술과 그 증명은 이 사이트에서 썼다."
   - ref: bressan-conservation-laws-past-and-future
     loc: "3절, 식 (3.5), (3.6), Fig. 10 (p.10–11)"
     checked: original
     note: "칸의 네모에서 들어오고 나간 유량을 세어 새 평균을 얻는 설명이 있다. 직관은 이 설명을 따른다."
+  - ref: fjordholm-lye-monotone-schemes
+    loc: "1.2절, 식 (3), (4) (p.2)"
+    checked: original
+    note: "출처는 고른 격자에서 같은 점화식과 칸 평균의 초깃값을 적고, 수치 유량의 적합과 국소 립시츠를 부등식 하나 (4)로 적는다. 이 항목의 (가), (나)는 둘을 나누고 두 변수의 상수를 따로 둔다."
+  - ref: ketcheson-leveque-delrazo-riemann-problems
+    loc: "Introduction 노트북의 Godunov's method 절 (칸 20)"
+    checked: original
+    note: "칸마다 상수인 함수로 바꾸고, 경계마다 리만 문제를 풀고, 짧은 시각 뒤에 다시 평균을 내는 세 단계를 적는다. 이 항목의 절차는 둘째 단계를 수치 유량의 계산으로 바꾼 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

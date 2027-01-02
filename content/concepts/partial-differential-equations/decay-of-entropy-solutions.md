@@ -18,6 +18,10 @@ sources:
     loc: "3.2절과 Fig. 7 (p.11)"
     checked: original
     note: "주기인 버거스 방정식의 해가 긴 시간 뒤에 주기마다 충격파 하나와 기울기가 시각의 역수인 비탈이 되고 에너지가 시각의 제곱에 반비례한다는 설명을 (1), (3)의 (ii)와 견주었다."
+  - ref: ketcheson-leveque-delrazo-riemann-problems
+    loc: "Burgers.ipynb 칸 30"
+    checked: original
+    note: "출처는 언덕 모양의 초깃값에서 앞쪽에 충격파가 생기고 뒤쪽이 희박파로 퍼지는 것을 수치해의 움직이는 그림으로 보인다. (2)의 적분가능한 초깃값의 한 예이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

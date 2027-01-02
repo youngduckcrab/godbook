@@ -11,9 +11,9 @@ requires: [finite-volume-method, monotone-schemes, entropy-solution, entropy-con
 proof: full
 sources:
   - ref: eymard-gallouet-herbin-finite-volume-methods
-    loc: "Lemma 21.2 (인쇄 p.138–139)"
+    loc: "Lemma 21.2 (인쇄 p.138–139), Theorem 21.1 의 증명의 Step 2 (p.142)"
     checked: original
-    note: "(2)와 그 증명은 출처의 것이다. 출처는 수치 유량의 단조와 CFL 조건 (21.9)를 가정하고 모든 실수 κ 에서 적으며, 이 항목은 k 가 값의 범위 밖에 있을 때를 따로 계산해 등식으로 적었다."
+    note: "(2)와 그 증명은 출처의 것이다. 출처는 수치 유량의 단조와 CFL 조건 (21.9)를 가정하고 모든 실수 κ 에서 적으며, 이 항목은 k 가 값의 범위 밖에 있을 때를 따로 계산해 등식으로 적었다. 출처의 p.142 는 유량함수가 단조증가이고 왼쪽 유량을 쓸 때 수치 엔트로피 유량이 왼쪽 값의 크루시코프 유량이 된다는 것을 쓰며, 첫째 확인 질문의 계산과 같다."
   - ref: fjordholm-lye-monotone-schemes
     loc: "Lemma 2 의 증명, 수치 엔트로피 유량과 식 (6) (p.4)"
     checked: original

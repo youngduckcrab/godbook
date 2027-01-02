@@ -11,13 +11,17 @@ requires: [hopf-lax-formula, viscosity-solution, comparison-principle-for-viscos
 proof: full
 sources:
   - ref: bernard-lax-oleinik-semigroup
-    loc: "4절 Proposition 18 과 증명 (p.18)"
+    loc: "4절 Lemma 17 (p.17), Proposition 18 과 증명 (p.18), Property 19 (p.18–19), Proposition 20 과 증명 (p.19–20)"
     checked: original
-    note: "출처는 C¹ 해가 작용의 최솟값으로 정한 연산자의 값과 같다는 것을 보인다. 이 항목은 미분가능하지 않은 점까지 점성해로 다루고, 증명은 이 사이트에서 썼다."
+    note: "출처는 C¹ 해가 작용의 최솟값으로 정한 연산자의 값과 같다는 것을 보인다. Proposition 20 은 반군 성질, 단조, C² 해와의 호환, 유계를 만족하는 연산자가 점성해를 준다는 것이고, 출처의 매끄러운 볼록 해밀토니안에서 이 연산자에 쓰면 (1)에 해당한다. 그 증명은 시험함수를 초깃값으로 한 매끄러운 해와 비교한다. 이 항목은 해밀토니안이 x 와 t 에 기대지 않는 경우에 반군의 부등식과 최소점에서의 등식을 시험함수에 바로 옮기며, 증명은 이 사이트에서 썼다."
   - ref: caginalp-minimization-solutions
     loc: "3절 Lemma 3.4 (p.9–11), Theorem 3.7 과 증명 (p.12–13)"
     checked: original
     note: "출처의 Theorem 3.7 은 미분가능한 점에서 방정식을 얻는다. (1)의 증명은 같은 두 부등식을 함수의 도함수 대신 시험함수의 도함수로 읽은 것이다."
+  - ref: liu-zhou-hamilton-jacobi-metric-spaces
+    loc: "3.4절 Theorem 3.8 의 증명 (p.18–19)"
+    checked: original
+    note: "출처는 아이코날 방정식의 가치함수가 점성해임을 동적 계획의 원리에서 보인다. 부분해는 방향 하나로 곧게 가는 길에서, 초해는 거의 최적인 길에서 얻는다. (1)의 증명이 같은 얼개이고, 호프–랙스 공식에는 최소점이 있으므로 거의 최적인 길 대신 최소점으로 가는 직선을 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

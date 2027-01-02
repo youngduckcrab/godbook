@@ -11,7 +11,7 @@ requires: [finite-volume-method, lax-wendroff-theorem, burgers-equation, entropy
 proof: full
 sources:
   - ref: eymard-gallouet-herbin-finite-volume-methods
-    loc: "Theorem 21.2 (인쇄 p.145–147)"
+    loc: "Theorem 21.2 (인쇄 p.145–148)"
     checked: original
     note: "출처의 정리는 점화식이 두 유량의 차로 된 방법에 관한 것이고, 이 항목은 그 꼴이 아닌 방법에서 정리의 결론이 깨지는 것을 보인다. 점화식과 네 진술의 증명은 이 사이트에서 썼다."
   - ref: bressan-conservation-laws-past-and-future

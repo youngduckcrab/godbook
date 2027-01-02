@@ -11,13 +11,17 @@ requires: [viscosity-solution, comparison-principle-for-viscosity-solutions, smo
 proof: full
 sources:
   - ref: liu-zhou-hamilton-jacobi-metric-spaces
-    loc: "3.4절, 식 (3.14)–(3.17), Theorem 3.6 과 그 뒤의 글 (p.15–16), Theorem 3.7 과 증명 (p.17), Theorem 3.8 (p.18)"
+    loc: "3.4절, 식 (3.14)–(3.17), Theorem 3.6 과 그 뒤의 글 (p.15–16), Theorem 3.7 과 증명 (p.17), Theorem 3.8 과 증명 (p.18–19), 식 (3.26), Problem 3.4 (p.20)와 풀이 (p.50)"
     checked: original
-    note: "출처는 영역을 빠져나갈 때까지의 비용과 가측인 제어를 다루고, 일반 제어계의 동적 계획의 원리는 엄밀한 증명을 생략한 뒤 아이코날 방정식의 경우를 증명한다. 거의 최적인 제어 하나를 이어 붙이는 방법은 같다. 이 항목은 끝 시각이 정해진 문제와 조각마다 연속인 제어를 다루고 (1)–(5)의 증명을 이 사이트에서 썼다."
+    note: "출처는 영역을 빠져나갈 때까지의 비용과 가측인 제어를 다루고, 일반 제어계의 동적 계획의 원리는 엄밀한 증명을 생략한 뒤 아이코날 방정식의 경우를 증명한다. 거의 최적인 제어 하나를 이어 붙이는 방법은 같다. 가치함수가 점성해라는 것은 아이코날 방정식에서는 Theorem 3.8 로 증명하고, 일반 제어계의 방정식 (3.26)에서는 연습문제로 두어 풀이에 방법만 적는다. 이 항목은 끝 시각이 정해진 문제와 조각마다 연속인 제어를 다루고 (1)–(5)의 증명을 이 사이트에서 썼다."
   - ref: crandall-ishii-lions-users-guide
-    loc: "1절 Example 1.6 (p.6)"
+    loc: "1절 Example 1.3 (p.5), Example 1.6 (p.6–7)"
     checked: original
-    note: "출처는 확률 제어에서 나오는 이계 방정식으로 해밀턴–야코비–벨만 방정식을 소개한다. 이 항목의 방정식은 이계 항이 없는 경우이다."
+    note: "출처는 확률 제어에서 나오는 이계 방정식으로 해밀턴–야코비–벨만 방정식을 소개한다. 이 항목의 방정식은 이계 항이 없는 경우이고, Example 1.3 이 상미분방정식의 최적제어에서 나오는 일계 방정식을 말한다."
+  - ref: basar-meyn-perkins-control-system-theory
+    loc: "§10.2 Hamilton-Jacobi-Bellman equations, 식 (10.4)–(10.8), Theorem 10.1 과 증명 (pp.168–171), §10.3, 식 (10.10)–(10.12) (pp.172–173)"
+    checked: original
+    note: "출처는 (2)의 식을 (10.4)로 적고, 가치함수가 매끄럽다고 가정하여 방정식을 끌어낸다. Theorem 10.1 의 뒷부분은 (4)에 해당하고, 전미분의 부등식을 궤적 위에서 적분하는 증명도 같다. §10.3 은 이차식을 넣어 리카티 방정식과 되먹임을 얻으며 (5)의 (ii)에 해당한다. 이 항목은 가치함수를 하한으로 정하고, (3)에서 미분가능하지 않은 가치함수를 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

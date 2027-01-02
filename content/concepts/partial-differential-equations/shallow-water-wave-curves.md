@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "도약의 식과 빠르기, 랙스 조건이 깊이의 대소로 바뀌는 것, 부채꼴의 식이 이 노트북에 있다. 출처는 도약의 식을 깊이의 차에 대한 식으로 적고 허용 조건을 랙스 조건으로 둔다. 이 항목은 도약을 지나는 물의 양으로 적고, 허용 조건을 에너지로 두어 랙스 조건과 같다는 것을 (2)와 (3)으로 보인다."
   - ref: dionne-partial-differential-equations
-    loc: "Systems of Conservation Laws 절, Lax Shock Condition 의 정의 (shock_waves.tex:1617–1642)와 p-연립 예의 i–iii (shock_waves.tex:1751–2070)"
+    loc: "Systems of Conservation Laws 절, Lax Shock Condition 의 정의 (shock_waves.tex:1617–1642)와 p-연립 예의 i–iii (shock_waves.tex:1751–2070), 일반의 희박파 (shock_waves.tex:2259–2325), 랙스 조건과 엔트로피 도약 부등식의 정리와 증명 (shock_waves.tex:3050–3170)"
     checked: original
-    note: "출처는 p-연립에서 왼쪽 상태와 충격파 하나, 희박파 하나로 이어지는 상태의 곡선을 같은 순서로 구한다. 랙스 조건의 k-충격파의 정의가 (3)의 부등식과 같은 꼴이다."
+    note: "출처는 p-연립에서 왼쪽 상태와 충격파 하나, 희박파 하나로 이어지는 상태의 곡선을 같은 순서로 구한다. 랙스 조건의 k-충격파의 정의가 (3)의 부등식과 같은 꼴이다. 출처의 정리는 참으로 비선형인 연립에서 도약이 충분히 작을 때 랙스 조건과 엔트로피의 순부등식이 같은 말이라는 것을 삼계 미분으로 증명한다. (2)와 (3)은 얕은 물에서 도약의 크기에 제한 없이 손실률을 계산해 같은 결론을 얻고, 손실률이 깊이 차의 세제곱에 비례하는 것이 출처의 삼계 미분에 대응한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

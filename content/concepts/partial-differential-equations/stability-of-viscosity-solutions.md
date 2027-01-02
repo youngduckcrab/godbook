@@ -11,13 +11,13 @@ requires: [viscosity-solution, open-set-in-metric-space, euclidean-metric-on-rn,
 proof: full
 sources:
   - ref: crandall-ishii-lions-users-guide
-    loc: "6절 Lemma 6.1 과 증명 (p.34–35), Remark 6.3, Remark 6.4, Theorem 6.5 (p.35)"
+    loc: "6절 Lemma 6.1 과 증명 (p.34–35), Remark 6.3, Remark 6.4, Theorem 6.5 (p.35), Notes on §6 (p.36)"
     checked: original
-    note: "출처는 이계 방정식의 해의 열에서 위쪽·아래쪽 극한을 잡아 극한이 부분해와 초해임을 보이고, 콤팩트 집합마다의 고른 수렴과의 관계를 Remark 6.4 에 적는다. 방정식이 함께 변하는 경우는 Remark 6.3 이다. 출처의 증명은 점열을 고른다. 이 항목은 연속함수의 고른 수렴만 다루고, 번호 하나에서 모순을 얻는 증명을 이 사이트에서 썼다."
+    note: "출처는 이계 방정식의 해의 열에서 위쪽·아래쪽 극한을 잡아 극한이 부분해와 초해임을 보이고, 콤팩트 집합마다의 고른 수렴과의 관계를 Remark 6.4 에 적는다. 방정식이 함께 변하는 경우는 Remark 6.3 이다. Theorem 6.5 는 유계 영역의 경계값 문제에서 점성과 상관없는 부분해와 초해가 있으면 점성을 0 으로 보낼 때 해가 고르게 수렴한다는 것까지 보인다. (2)는 수렴을 가정하고 극한이 해라는 것만 말한다. 고른 수렴에서 점성해가 보존된다는 것은 절 끝의 Notes 에도 적혀 있다. 출처의 증명은 점열을 고른다. 이 항목은 연속함수의 고른 수렴만 다루고, 번호 하나에서 모순을 얻는 증명을 이 사이트에서 썼다."
   - ref: liu-zhou-hamilton-jacobi-metric-spaces
-    loc: "Problem 3.1 (p.20)과 풀이 (p.49)"
+    loc: "3.2절 끝의 글 (p.12), Problem 3.1 (p.20)과 풀이 (p.49)"
     checked: original
-    note: "구간에서 점성을 넣은 아이코날 방정식의 해를 쌍곡코사인의 로그로 구하고 거리함수로 수렴하는 것을 보인다. (3)의 증명의 함수는 이 해의 부호를 바꾸고 상수를 더한 꼴이다."
+    note: "구간에서 점성을 넣은 아이코날 방정식의 해를 쌍곡코사인의 로그로 구하고 거리함수로 수렴하는 것을 보인다. (3)의 증명의 함수는 이 해의 부호를 바꾸고 상수를 더한 꼴이다. 점성 항의 부호에 따라 극한이 달라진다는 말은 3.2절 끝에 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

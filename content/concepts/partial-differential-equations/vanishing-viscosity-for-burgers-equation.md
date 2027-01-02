@@ -18,6 +18,10 @@ sources:
     loc: "shock_waves.tex, Viscosity Method (3178–3267행)"
     checked: original
     note: "출처는 연립 방정식에서 엔트로피의 도함수를 곱하는 계산으로 점성 해의 극한이 엔트로피 부등식을 만족한다는 것을 적는다. 초함수의 뜻의 수렴과 점성 항의 유계를 가정한다. (4)는 방정식이 하나일 때 상자마다 적분의 뜻으로 수렴한다는 가정에서 같은 계산을 하고, 남는 항을 시험함수로 모두 옮겨 점성 항의 유계를 가정하지 않는다."
+  - ref: bressan-conservation-laws-past-and-future
+    loc: "2절의 2항 Vanishing viscosity limits (p.8), 5절 Theorem 5.2 (p.20–21)"
+    checked: original
+    note: "출처는 전변동이 작은 초깃값에서 연립 방정식의 점성 해가 수렴하고, 보존법칙이면 극한이 리우의 조건을 만족하는 약한 해라는 것을 적고 증명은 문헌으로 돌린다. 방정식이 하나인 (3), (4)와 견줄 만한 일반 정리이다. 이 항목은 초깃값의 전변동이 유한하다고 가정하지 않는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

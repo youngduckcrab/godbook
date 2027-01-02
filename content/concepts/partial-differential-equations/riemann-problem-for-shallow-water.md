@@ -11,13 +11,17 @@ requires: [shallow-water-equations, shallow-water-wave-curves, mean-value-theore
 proof: full
 sources:
   - ref: ketcheson-leveque-delrazo-riemann-problems
-    loc: "Shallow_water 노트북, The Riemann problem 절 (칸 8), All-shock Riemann solutions 절 (칸 14–15), Connecting states 절 (칸 31), The Riemann solution 절 (칸 38), Dry middle state 절 (칸 43–45)"
+    loc: "Shallow_water 노트북, The Riemann problem 절 (칸 8), All-shock Riemann solutions 절 (칸 14–15), Connecting states 절 (칸 31), The Riemann solution 절 (칸 38), Dry middle state 절 (칸 43–46), Introduction 노트북의 칸 12–17"
     checked: original
-    note: "출처는 왼쪽에서 1-파로 이어지는 상태와 오른쪽으로 2-파로 이어지는 상태의 운동량을 깊이의 함수로 적고 두 함수가 만나는 곳을 수치로 구한다고 설명하며, 두 희박파 사이가 마르는 조건을 부등식으로 적는다. 이 항목은 속도의 변화로 적은 함수를 쓰고, 근의 존재와 유일성, 파가 겹치지 않는 것, 이어 만든 것이 허용되는 약한 해라는 것을 이 사이트에서 증명했다. 예시 '양쪽으로 갈라지는 물'의 자료는 출처의 칸 31 의 것이고, 예시 '마주 달려오는 물'은 출처의 칸 15 와 깊이만 다르다."
+    note: "출처는 왼쪽에서 1-파로 이어지는 상태와 오른쪽으로 2-파로 이어지는 상태의 운동량을 깊이의 함수로 적고 두 함수가 만나는 곳을 수치로 구한다고 설명하며, 두 희박파 사이가 마르는 조건을 부등식으로 적는다. 이 항목은 속도의 변화로 적은 함수를 쓰고, 근의 존재와 유일성, 파가 겹치지 않는 것, 이어 만든 것이 허용되는 약한 해라는 것을 이 사이트에서 증명했다. 예시 '양쪽으로 갈라지는 물'의 자료는 출처의 칸 31 의 것이고, 예시 '마주 달려오는 물'은 출처의 칸 15 와 깊이만 다르다. Introduction 은 깊이가 같은 두 쪽이 다가오면 충격파 둘, 멀어지면 희박파 둘이 된다는 것을 그림으로 보인다. 예시 '가운데가 마르는 물'은 출처의 칸 46 과 같은 꼴을 다른 수치로 푼 것이다."
   - ref: dionne-partial-differential-equations
     loc: "Systems of Conservation Laws 절, p-연립 예의 iv, v (shock_waves.tex:2073–2146)"
     checked: original
     note: "출처는 p-연립에서 두 파의 곡선으로 평면을 네 영역으로 나누어 같은 구성을 설명하고, 두 희박파의 영역에서 속도의 차가 크면 이을 수 없다는 것을 보인다. 그 밖의 영역에서 언제나 이어진다는 것은 다른 책을 가리킨다."
+  - ref: bressan-conservation-laws-past-and-future
+    loc: "3절, 식 (3.2) 뒤의 글과 Fig. 8 (p.9–10)"
+    checked: original
+    note: "출처는 미지함수가 n 개인 연립방정식에서 충격파나 희박파를 종류의 차례로 이어 붙여 리만 문제의 해를 만드는 것을 설명한다. 이 항목의 1-파와 2-파로 된 해는 n = 2 인 경우의 같은 구성이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

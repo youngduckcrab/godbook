@@ -11,9 +11,9 @@ requires: [shallow-water-equations, shallow-water-wave-curves, riemann-problem-f
 proof: full
 sources:
   - ref: ketcheson-leveque-delrazo-riemann-problems
-    loc: "Shallow_water 노트북, Dam-break problem 의 세 절 (칸 17–20, 35–37, 39–41)과 Dry initial states 절 (칸 47–48)"
+    loc: "Shallow_water 노트북, Dam-break problem 의 세 절 (칸 17–20, 35–37, 39–41)과 Dry initial states 절 (칸 47–48), 칸 52, Introduction 노트북의 An example: the dam break problem 절 (칸 2–8)"
     checked: original
-    note: "출처는 깊이 4 와 1 의 댐 붕괴를 물벽 둘로 푼 것이 허용되지 않는다는 것을 특성곡선의 그림으로 설명하고, 부채와 물벽으로 된 해를 그린다. 한쪽이 마른 경우는 부채 하나라고 적는다. 이 항목은 일반의 깊이에서 식과 부등식으로 적고, 벽이 있던 자리의 값과 극한을 더해 이 사이트에서 증명을 썼다. 예시 '깊이 3 과 1'은 다른 수치로 같은 꼴을 푼 것이다."
+    note: "출처는 깊이 4 와 1 의 댐 붕괴를 물벽 둘로 푼 것이 허용되지 않는다는 것을 특성곡선의 그림으로 설명하고, 부채와 물벽으로 된 해를 그린다. 한쪽이 마른 경우는 부채 하나라고 적는다. 이 항목은 일반의 깊이에서 식과 부등식으로 적고, 벽이 있던 자리의 값과 극한을 더해 이 사이트에서 증명을 썼다. 예시 '깊이 3 과 1'의 자료는 Introduction 의 칸 5, 7 과 Shallow_water 의 칸 52 의 처음 설정과 같다. 출처는 그것을 그림으로 보이고, 이 항목은 가운데 상태와 빠르기를 수로 구한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

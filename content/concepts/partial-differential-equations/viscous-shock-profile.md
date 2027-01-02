@@ -11,13 +11,13 @@ requires: [entropy-condition-for-shocks, autonomous-scalar-equation, equilibrium
 proof: full
 sources:
   - ref: bressan-conservation-laws-past-and-future
-    loc: "2절의 2항 Vanishing viscosity limits, 식 (2.21) (p.8)"
+    loc: "2절의 Definition 2.4 와 식 (2.20), 2항 Vanishing viscosity limits 와 식 (2.21) (p.8)"
     checked: original
-    note: "출처는 연립 보존법칙의 충격파가 점성 해의 극한인 것과 리우의 조건이 같다는 것을 증명 없이 적고 문헌을 가리킨다. 이 항목은 방정식이 하나일 때 모양을 바꾸지 않는 해만 다루고, 증명은 이 사이트에서 썼다."
+    note: "출처는 연립 보존법칙의 충격파가 점성 해의 극한인 것과 리우의 조건이 같다는 것을 증명 없이 적고 문헌을 가리킨다. 방정식이 하나이면 (1)의 (ii)는 리우의 조건 (2.20)에서 사이의 값마다 등호를 뺀 것이다. 이 항목은 방정식이 하나일 때 모양을 바꾸지 않는 해만 다루고, 증명은 이 사이트에서 썼다."
   - ref: bec-khanin-burgers-turbulence
-    loc: "7.3절, 식 (7.21)과 그 앞 (p.42)"
+    loc: "7.3절, 식 (7.20), (7.21)과 그 앞 (p.42)"
     checked: original
-    note: "버거스 방정식의 충격파 안쪽을 점성으로 나눈 변수로 확대하여 쌍곡탄젠트의 모양을 얻는다. (3)의 식과 견주었고 같다."
+    note: "버거스 방정식의 충격파 안쪽을 점성으로 나눈 변수로 확대하여 가장 큰 항의 방정식 (7.20)에서 쌍곡탄젠트의 모양을 얻는다. (3)의 식과 견주었고 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
