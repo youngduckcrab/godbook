@@ -11,9 +11,9 @@ requires: [open-set-in-metric-space, star-shaped-open-set-in-rn, open-ball, squa
 proof: full
 sources:
   - ref: duran-bogovskii-right-inverse
-    loc: "식 (1.3) (p.2), 2절의 Lemma 2.1 (p.4), Lemma 2.2 (p.5), Lemma 2.3 (pp.5–6), Lemma 2.4 (p.6), Theorem 2.1 (p.7), 3절 첫머리의 직사각형의 예 (pp.7–8)"
+    loc: "식 (1.3) (p.2), 2절의 Lemma 2.1 (p.4), Lemma 2.2 (p.5), Lemma 2.3 (pp.5–6), Lemma 2.4 (p.6), Theorem 2.1 (p.7), 3절 첫머리의 직사각형의 예 (p.7)"
     checked: original
-    note: "출처의 식 (1.3) 은 이 항목의 둘째 적분의 꼴을 t 의 모든 값에서 쓴 것이다. 출처는 도함수를 특이적분으로 적고 t 의 구간을 1/2 에서 나누어 어림한다(Lemma 2.1 과 2.4). 이 항목은 t 가 작은 쪽의 변수를 바꾸어 적어 특이적분을 쓰지 않고, 벡터장 자체를 푸리에 변환한다. t 가 작은 쪽의 어림은 Lemma 2.3 과 2.4 의 방법이다. 상수의 꼴은 출처와 다르다. 직사각형의 예는 출처의 것이다."
+    note: "출처의 식 (1.3) 은 이 항목의 둘째 적분의 꼴을 t 의 모든 값에서 쓴 것이다. 출처는 도함수를 특이적분으로 적고 t 의 구간을 1/2 에서 나누어 어림한다(Lemma 2.1 과 2.4). 이 항목은 t 가 작은 쪽의 변수를 바꾸어 적어 특이적분을 쓰지 않고, 벡터장 자체를 푸리에 변환한다. t 가 작은 쪽의 어림은 Lemma 2.3 과 2.4 의 방법이다. 상수의 꼴은 출처와 다르다. 예시 '가늘고 긴 영역에서는 상수가 커진다'는 출처의 직사각형의 예이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

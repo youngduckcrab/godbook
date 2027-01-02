@@ -11,9 +11,9 @@ requires: [incompressible-navier-stokes-equations, parallel-flow-method, torsion
 proof: full
 sources:
   - ref: bazant-unidirectional-flows
-    loc: "II.A절 (p.3), II.B절 (p.4), 식 (8), (10) (p.6)"
+    loc: "II.A절 (p.3), II.B절 (p.4), 식 (8), (10) (p.6), V.D절, 식 (28) (p.11), VIII절 (p.21)"
     checked: original
-    note: "출처의 II.A절은 관의 정상 흐름을 단면 위의 푸아송 방정식으로 적고, II.B절은 막대의 비틀림과 같은 방정식임을 말한다. 식 (8)의 타원과 식 (10)의 원의 속도는 k = G/ν 로 두면 이 항목의 (3)과 (2)의 것이다. 유량의 식들과 비교, 고리 모양의 단면은 이 사이트에서 계산했다."
+    note: "출처의 II.A절은 관의 정상 흐름을 단면 위의 푸아송 방정식으로 적고, II.B절은 막대의 비틀림과 같은 방정식임을 말한다. 식 (8)의 타원과 식 (10)의 원의 속도는 k = G/ν 로 두면 이 항목의 (3)과 (2)의 것이다. 식 (28)은 축이 같은 두 원기둥 사이의 속도를 1 − r² − β ln r 의 꼴로 적는다. 이 항목의 (5)의 속도가 이 꼴이고, 두 벽에서 0 이 되게 상수를 정했다. VIII절에는 둘레가 정해진 관 가운데 원형 관의 저항이 가장 작다는 말이 증명 없이 있다. 유량의 식들과 비교는 이 사이트에서 계산했다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,9 @@ requires: [solenoidal-spaces, incompressible-navier-stokes-equations, vorticity-
 proof: full
 sources:
   - ref: veysey-goldenfeld-simple-viscous-flows
-    loc: "II장, 식 (8), (9) (p.11), 식 (11) (p.12)"
+    loc: "I.B절, 식 (8), (9), (10c) (p.11), 식 (11), (14c) (p.12)"
     checked: original
-    note: "출처는 극좌표의 흐름 함수 (8), 그것이 만족하는 정상 흐름의 방정식 (9), 구면좌표의 스토크스의 흐름 함수 (11)을 적는다. 출처의 세 식이 이 항목의 (5)와 정상인 경우의 (3)이다. 증명과 (1), (2), (4)는 이 사이트에서 썼다."
+    note: "출처는 극좌표의 흐름 함수 (8), 그것이 만족하는 정상 흐름의 방정식 (9), 구면좌표의 스토크스의 흐름 함수 (11)을 적는다. 출처의 세 식이 이 항목의 (5)와 정상인 경우의 (3)이다. 멀리서의 조건 (10c), (14c)에 적힌 흐름 함수는 예시 '고른 흐름의 세 가지 표시'의 둘이다. 증명과 (1), (2), (4)는 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

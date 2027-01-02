@@ -13,7 +13,11 @@ sources:
   - ref: ozanski-pooley-leray-review
     loc: "1.1절 Preliminaries, 식 (1.1), (1.2) (p.7)"
     checked: original
-    note: "출처는 전체 공간에서 H 와 V 를 '약하게 발산이 없다'는 조건으로 정한다. 이 항목의 (1)과 (2)는 시험함수의 폐포로 정한 공간이 사슬 영역에서 그런 조건으로 적힌다는 것이다. 증명은 이 사이트에서 썼다."
+    note: "출처는 전체 공간에서 H 와 V 를 약하게 발산이 없다는 조건으로 정한다. 이 항목의 (1)과 (2)는 시험함수의 폐포로 정한 공간이 사슬 영역에서 그런 조건으로 적힌다는 것이다. 증명은 이 사이트에서 썼다."
+  - ref: maekawa-mazzucato-inviscid-limit
+    loc: "1절 (p.3)"
+    checked: original
+    note: "출처는 콤팩트 받침을 갖는 발산이 없는 매끄러운 벡터장의 폐포로 공간을 정한다. p = 2 이면 이 항목의 (2)에 나오는 H(Ω) 의 정의와 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

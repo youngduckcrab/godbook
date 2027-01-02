@@ -11,13 +11,17 @@ requires: [right-inverse-of-the-divergence, solenoidal-spaces, open-set-in-metri
 proof: full
 sources:
   - ref: duran-bogovskii-right-inverse
-    loc: "1절, 식 (1.1), (1.2) (p.1), Theorem 2.1 (p.7)"
+    loc: "1절, 식 (1.1), (1.2) (p.1), Theorem 2.1 (p.7), 3절 첫머리의 직사각형의 예 (p.7)"
     checked: original
-    note: "출처는 공에 대해 별 모양인 영역에서 (1.1), (1.2) 의 풀이를 준다. 조각을 이어 붙이는 일, 경계가 매끄러운 연결 영역이 그런 조각으로 나뉜다는 것, (2)–(5)의 증명은 이 사이트에서 썼다."
+    note: "출처는 공에 대해 별 모양인 영역에서 (1.1), (1.2) 의 풀이를 준다. 확인 질문 '(3)의 상수 β 를 크게 잡을 수 없는 영역은 어떤 것인가?'의 가늘고 긴 영역은 출처의 직사각형의 예이다. 조각을 이어 붙이는 일, 경계가 매끄러운 연결 영역이 그런 조각으로 나뉜다는 것, (2)–(5)의 증명은 이 사이트에서 썼다."
   - ref: clason-finite-element-methods
     loc: "9.1절, 식 (9.2) (p.67)과 그 뒤의 글 (p.68)"
     checked: original
     note: "하한-상한 조건의 일반 꼴과 이름(LBB 조건)의 출처이다. 출처의 조건은 추상적인 쌍선형 형식에 대한 것이고, 이 항목의 (3)은 그것을 발산에 쓴 것이다."
+  - ref: apel-kempf-linke-merdon-crouzeix-raviart
+    loc: "2절, 식 (5) 뒤의 글 (p.6)"
+    checked: original
+    note: "출처는 스토크스 문제에서 속도의 발산과 압력의 쌍선형 형식에 대한 연속 하한-상한 조건을 적고 증명은 다른 문헌을 가리킨다. 이 항목의 (3)과 같은 조건이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

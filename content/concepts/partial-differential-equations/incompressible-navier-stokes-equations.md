@@ -10,9 +10,9 @@ summary: 압축되지 않는 점성 유체의 속도와 압력이 만족하는 �
 requires: [partial-differential-equation, vector-fields-and-forms, cross-product, partial-derivative, second-partial-derivatives, k-times-continuously-differentiable, symmetry-of-mixed-partial-derivatives, zero-derivative-on-connected-open-set, chain-rule-for-total-derivative, leibniz-integral-rule, fundamental-theorem-of-calculus-first-form, open-set-in-metric-space, connected-space, interval, continuous-map, norm-in-inner-product-space, standard-inner-product, matrix, bounded-domain-with-smooth-boundary, interior-and-closure]
 sources:
   - ref: schoeffel-fluid-mechanics
-    loc: "§10, 식 (6)과 그 뒤의 설명 (pp.42–43), 소용돌이도의 방정식을 얻는 계산 (p.45); §11, 움직이지 않는 벽과 움직이는 벽의 조건 (p.46); 압력의 방정식 (p.57)"
+    loc: "§10, 식 (6)과 그 뒤의 설명 (pp.42–43), 소용돌이도의 방정식을 얻는 계산 (p.45); §11, 움직이지 않는 벽과 움직이는 벽의 조건 (p.46); 압력의 방정식과 그 해석 (p.57); §5 (p.13), §8 (p.26), 속도의 기울기와 회전의 항등식; §6, 이상 유체의 벽의 조건 (p.23)"
     checked: original
-    note: "출처는 밀도 ρ 와 점성 η 를 남긴 3차원의 식으로 적고 ν = η/ρ 라 둔다. 압축되지 않는 유체에서는 div v = 0 과 처음 값, 경계 값을 함께 준다고 설명하고, 벽에서는 유체의 속도가 벽의 속도와 같다고 적는다. 압력의 방정식은 힘이 없는 경우를 계산 결과로 적는다. 이 항목은 n 차원에서 해의 뜻을 정하고 ρ 로 나눈 압력을 p 로 쓰며, 번호 붙은 성질의 증명은 이 사이트에서 썼다."
+    note: "출처는 밀도 ρ 와 점성 η 를 남긴 3차원의 식으로 적고 ν = η/ρ 라 둔다. 압축되지 않는 유체에서는 div v = 0 과 처음 값, 경계 값을 함께 준다고 설명하고, 벽에서는 유체의 속도가 벽의 속도와 같다고 적는다. 압력의 방정식은 힘이 없는 경우를 계산 결과로 적고, 압력이 같은 순간의 속도로 정해진다고 설명한다. 이 항목의 (4)에 해당한다. (3)의 첫 항등식은 3차원의 꼴로 §5 와 §8 에서 쓰고, 이상 유체에서는 벽을 뚫지 않는다는 조건만 둔다(§6). 이 항목은 n 차원에서 해의 뜻을 정하고 ρ 로 나눈 압력을 p 로 쓰며, 번호 붙은 성질의 증명은 이 사이트에서 썼다."
   - ref: maekawa-mazzucato-inviscid-limit
     loc: "1절, 식 (1.1), (1.2) (pp.1–2), 식 (1.4) (p.2)"
     checked: original

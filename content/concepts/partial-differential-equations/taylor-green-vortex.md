@@ -13,7 +13,7 @@ sources:
   - ref: rosilho-de-souza-projection-methods
     loc: "5.3절, 식 (5.3) (p.58)"
     checked: original
-    note: "출처는 이 흐름을 'The Green-Taylor vortex' 라 부르고 한 변이 1 인 정사각형에서 속도와 압력을 적은 뒤 수치 방법의 수렴을 재는 데 쓴다. 이 항목의 (1)에서 V = −1, k = π, ν = 1/Re 로 둔 것이다. 해임을 확인하는 계산, 유일성, 일반의 고유함수, 에너지의 식은 이 사이트에서 썼다."
+    note: "출처는 이 흐름을 'The Green-Taylor vortex' 라 부르고 한 변이 1 인 정사각형에서 속도와 압력을 적은 뒤 수치 방법의 수렴을 재는 데 쓴다. 예시 '수치 계산의 오차 재기'의 쓰임과 같다. 이 항목의 (1)에서 V = −1, k = π, ν = 1/Re 로 둔 것이다. 해임을 확인하는 계산, 유일성, 일반의 고유함수, 에너지의 식은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

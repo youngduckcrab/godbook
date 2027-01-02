@@ -14,6 +14,10 @@ sources:
     loc: "1.1절 Preliminaries, 식 (1.1), (1.2) (p.7)"
     checked: original
     note: "출처는 전체 공간 ℝ³ 에서 약하게 발산이 없는 L² 의 벡터장 전체를 H, 발산이 0 인 H¹ 의 벡터장 전체를 V 로 정한다. 이 항목은 유계 영역과 주기 상자에서 매끄러운 벡터장의 폐포로 정한다. (1)–(6)의 증명은 이 사이트에서 썼다."
+  - ref: maekawa-mazzucato-inviscid-limit
+    loc: "1절 (p.3)"
+    checked: original
+    note: "출처는 발산이 0 이고 콤팩트 받침을 갖는 매끄러운 벡터장의 공간과, 𝐋ᵖ 노름에서의 그 폐포를 기호로 정한다. p = 2 로 두면 이 항목의 (D)의 𝒱(Ω) 와 H(Ω) 이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

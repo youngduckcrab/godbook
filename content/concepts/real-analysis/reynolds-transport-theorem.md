@@ -11,9 +11,9 @@ requires: [incompressible-navier-stokes-equations, k-times-continuously-differen
 proof: full
 sources:
   - ref: schoeffel-fluid-mechanics
-    loc: "§5, 식 (1′)과 그 뒤의 설명 (p.10), 흐름 사상으로 다시 쓴 유도 (pp.12–13)"
+    loc: "§3, 흐름 사상 (p.7); §5, 멈춘 부피의 질량과 식 (1) (p.9), 식 (1′)과 그 뒤의 설명 (p.10), 흐름 사상으로 다시 쓴 유도 (pp.12–13); §8, 넓이의 변화율과 비압축 (p.27, pp.30–31)"
     checked: original
-    note: "출처는 흐름 사상 Φ(X, t) 로 입자를 따라가는 미분을 연쇄법칙으로 얻고, 함께 움직이는 부피 위의 밀도의 적분을 미분하는 공식을 'It can be shown that the following relation holds' 라고 하며 증명 없이 적는다. 이 항목의 (1), (3)에 해당한다. 야코비 행렬식의 방정식과 네 번호의 증명은 이 사이트에서 썼다."
+    note: "출처는 흐름 사상 Φ(X, t) 로 입자를 따라가는 미분을 연쇄법칙으로 얻고, 함께 움직이는 부피 위의 밀도의 적분을 미분하는 공식을 'It can be shown that the following relation holds' 라고 하며 증명 없이 적는다. 이 항목의 (1), (3)에 해당한다. 멈춘 부피에서는 질량의 변화가 겉면을 지나는 흐름과 같다는 데서 연속방정식 (1)을 얻는다. 반례 '멈춰 있는 영역에 같은 공식을 쓰면'이 말하는 것과 같다. §8 은 작은 넓이의 변화율이 발산이라는 것과, 발산이 0 인 흐름이 부피를 보존한다는 것을 말한다. 이 항목의 (2), (4)에 해당한다. 야코비 행렬식의 방정식과 네 번호의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

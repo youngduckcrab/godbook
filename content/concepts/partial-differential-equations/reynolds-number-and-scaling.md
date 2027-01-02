@@ -18,6 +18,10 @@ sources:
     loc: "1절 (p.1)"
     checked: original
     note: "출처는 레이놀즈 수를 특징적인 속도와 길이의 곱을 동점성계수로 나눈 것으로 정한다. 이 항목의 R 와 같다."
+  - ref: veysey-goldenfeld-simple-viscous-flows
+    loc: "I.A절, 식 (1) (p.4); I.B절, 식 (6) (p.10)"
+    checked: original
+    note: "출처는 물체의 반지름과 멀리서의 속도로 레이놀즈 수를 정하고, 압력도 점성에 맞춘 단위로 재어 정상 흐름의 방정식을 R(u·∇)u = −∇p + ∇²u 로 적는다. 이 항목의 (5)에서 시각에 따르지 않는 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
