@@ -11,7 +11,7 @@ requires: [supervised-learning-problem, expectation, linearity-of-expectation, e
 proof: full
 sources:
   - ref: liang-statistical-learning-theory
-    loc: "2.9절 Regularized fixed design linear regression, 식 (112), (113) (p.41), 식 (121)–(129) (pp.42–43)"
+    loc: "2.9절 Regularized fixed design linear regression, 식 (112), (113) (p.41), 식 (121)–(129) (p.42)"
     checked: original
     note: "출처는 입력을 정해 둔 선형회귀의 리지 추정량에서만 분해한다. 교차항이 없어지는 까닭은 같다. 여기서는 제곱 손실의 아무 학습 방법으로 넓히고, 라벨의 흩어짐을 따로 적는다."
 status: reviewed

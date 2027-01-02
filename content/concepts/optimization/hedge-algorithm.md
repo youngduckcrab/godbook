@@ -11,9 +11,17 @@ requires: [online-classification-and-halving, hoeffding-inequality, expectation,
 proof: full
 sources:
   - ref: hazan-online-convex-optimization
-    loc: "1.3 Learning from Expert Advice, 1.3.1 The weighted majority algorithm, Lemma 1.3 과 증명 pp.10–11, 1.3.3 Hedge, Algorithm 1, Theorem 1.5 p.13"
+    loc: "1.3 Learning from Expert Advice, 1.3.1 The weighted majority algorithm, Lemma 1.3 과 증명 pp.10–11, 1.3.3 Hedge, Algorithm 1, Theorem 1.5 pp.12–14; 1.5 Exercises, 2 (a) p.16; 5 장의 첫머리 p.69"
     checked: original
-    note: "규칙과, 무게의 합을 위아래로 누르는 증명의 틀이 같다. Theorem 1.5 는 음이 아닌 손실에 대하여 둘째 항이 손실의 제곱의 평균에 η 를 곱한 것인 한계이고, (1)은 손실이 [0, 1]에 들 때 회프딩 보조정리를 써서 ηT/8 로 적은 것이다. (3)은 Lemma 1.3 이다. 출처는 η 가 1/2 보다 작다고 하고 로그의 어림을 테일러 급수에서 얻으며, 여기서는 도함수의 부호에서 얻는다."
+    note: "규칙과, 무게의 합을 위아래로 누르는 증명의 틀이 같다. Theorem 1.5 는 음이 아닌 손실에 대하여 둘째 항이 손실의 제곱의 평균에 η 를 곱한 것인 한계이고, (1)은 손실이 [0, 1]에 들 때 회프딩 보조정리를 써서 ηT/8 로 적은 것이다. (3)은 Lemma 1.3 이다. 출처는 η 가 1/2 보다 작다고 하고 로그의 어림을 테일러 급수에서 얻으며, 여기서는 도함수의 부호에서 얻는다. 손실이 [0, B]에 드는 경우를 묻는 확인 질문은 연습문제 2 (a)와 같은 대상이다. 반례 '가장 나은 전문가만 따라가기'는 누적 손실의 최소점을 따르는 방법이 번갈아 바뀌는 손실에서 실패하는 p.69 의 예와 같은 발상이다. p.10 의 The doubling trick 은 미리 모르는 수를 어림하며 두 배씩 키우는 방법이다."
+  - ref: slivkins-multi-armed-bandits
+    loc: "5.2절 Algorithm 5.1, Theorem 5.9 (pp.63–64); 5.3절 Hedge Algorithm, Algorithm 5.2, Theorem 5.14 와 식 (5.12) (pp.64–67)"
+    checked: original
+    note: "(3)은 Theorem 5.9 와 같은 알고리즘에 대한 한계이고, 출처의 첫 항의 계수는 2/(1 − ε) 이다. Algorithm 5.2 는 무게에 1 − ε 을 손실만큼 거듭제곱한 것을 곱한다. 이것은 exp(−η) = 1 − ε 으로 둔 지수 가중 알고리즘이다. 식 (5.12)의 한계의 상수는 2 이고 (2)의 상수는 1/√2 이다."
+  - ref: liang-statistical-learning-theory
+    loc: "5.4절 Follow the leader (FTL), Example 29 (p.152)"
+    checked: original
+    note: "반례 '가장 나은 전문가만 따라가기'는 첫 손실만 절반이고 그 뒤 부호가 번갈아 바뀌는 일차함수에서 같은 방법이 실패하는 이 예와 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

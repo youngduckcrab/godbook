@@ -11,9 +11,9 @@ requires: [stochastic-bandit-and-regret, ucb-regret-bound, relative-entropy, pin
 proof: full
 sources:
   - ref: slivkins-multi-armed-bandits
-    loc: "2장 Lower Bounds, Theorem 2.1 과 식 (2.1) (pp.17–18), Corollary 2.9 와 무작위 정책으로 넘어가는 말 (p.21), 2.4절 (pp.21–23)"
+    loc: "2장 Lower Bounds, Theorem 2.1 과 식 (2.1) (pp.17–18), 2.3절 (pp.20–21), Corollary 2.9 와 무작위 정책으로 넘어가는 말, Theorem 2.10 (p.21), 2.4절 (pp.21–23), 2.6절 (p.24)"
     checked: original
-    note: "한 팔만 조금 좋은 밴딧들의 모임과 상대 엔트로피를 쓰는 생각이 출처와 같다. 출처는 가장 좋은 팔을 알아맞히는 문제로 옮긴 뒤 상수를 밝히지 않고 하한을 얻는다. 여기서는 당긴 횟수의 기댓값을 바로 비교하므로 증명이 짧고 상수가 나온다."
+    note: "한 팔만 조금 좋은 밴딧들의 모임과 상대 엔트로피를 쓰는 생각이 출처와 같다. 출처는 가장 좋은 팔을 알아맞히는 문제로 옮긴 뒤 상수를 밝히지 않고 하한을 얻는다. 여기서는 당긴 횟수의 기댓값을 바로 비교하여 상수를 얻는다. 모든 팔이 같은 밴딧을 기준으로 삼는 것은 2.4 절과 같다. 출처의 좋은 팔의 기댓값은 1/2 + ε/2 이고 여기서는 1/2 + ε 이다. 반례 '모든 밴딧에서 성립하는 하한'은 늘 팔 1 을 당기는 출처 p.24 의 알고리즘과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

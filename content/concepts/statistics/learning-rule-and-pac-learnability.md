@@ -14,9 +14,13 @@ sources:
     checked: original
     note: "출처의 학습 알고리즘은 가설 하나를 가설류 안에서 내놓고, 다항식 시간에 돌아야 한다는 조건이 정의에 들어 있다. 이 항목은 가설의 집합을 내놓는 규칙으로 넓히고, 가설류 밖의 가설을 허용하며, 계산 시간은 묻지 않는다. 식 (158)은 (4)의 바탕이 되는 부등식이다."
   - ref: hazan-online-convex-optimization
-    loc: "9.1.4절 Defining generalization and learnability, Definition 9.2 (PAC learnability), Definition 9.3 (agnostic PAC learnability), p. 152–153"
+    loc: "9.1.1절 Overfitting, p. 148–149; 9.1.4절 Defining generalization and learnability, Definition 9.2 (PAC learnability), Definition 9.3 (agnostic PAC learnability), p. 152–153"
     checked: original
-    note: "두 정의는 각각 실현가능한 경우와 불가지론적 학습이고, 표본의 길이가 ε 과 δ 에만 달려 있으며 자료분포와 무관하다는 것은 이 항목도 같다. 출처의 알고리즘은 가설 하나를 내놓는다."
+    note: "두 정의는 각각 실현가능한 경우와 불가지론적 학습이고, 표본의 길이가 ε 과 δ 에만 달려 있으며 자료분포와 무관하다는 것은 이 항목도 같다. 출처의 알고리즘은 가설 하나를 내놓는다. 내놓는 가설이 가설류에 들면 properly learnable, 다른 가설류의 가설을 내놓아도 되면 improperly learnable 이라고 나누어 부르며(p. 152), 예시 '가설류 밖의 가설을 내놓는 규칙'은 뒤의 경우이다. 반례 '표본의 길이가 자료분포에 따라 달라지는 규칙'의 규칙은 9.1.1절의 표본을 외우는 규칙과 같은 발상이다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "7.1절 The Formal Model, Definition 1 (Formal Model), p. 70–72"
+    checked: original
+    note: "Definition 1 은 ε 과 δ 마다 표본의 길이가 있어 모든 분포에서 성립해야 한다는 조건을 가장 작은 오차와 견주는 꼴로 적으며, 이 항목의 불가지론적 PAC 학습에 해당한다. 출처의 학습 알고리즘은 개념류 안의 개념 하나를 내놓는다. 표본의 길이가 분포에 따라 달라지지 않아야 하는 까닭을 p. 72 에서 설명하며, 반례 '표본의 길이가 자료분포에 따라 달라지는 규칙'이 그 조건을 어기는 예이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

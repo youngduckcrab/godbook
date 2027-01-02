@@ -11,13 +11,13 @@ requires: [sums-of-random-signs, cauchy-schwarz-inequality-for-expectations, fir
 proof: full
 sources:
   - ref: hazan-online-convex-optimization
-    loc: "3.2 Lower Bounds, Theorem 3.2 와 증명의 윤곽 p.45"
+    loc: "3.2 Lower Bounds, Theorem 3.2 와 증명의 윤곽 p.45; 3.6 Exercises, 3 p.52"
     checked: original
-    note: "(3)이 Theorem 3.2 의 윤곽에 나온 구간 위의 일차함수이다. 출처는 후회의 평균이 DG√T 의 상수배 이상이라고만 적고 부호의 합의 절댓값의 평균의 어림을 연습문제로 남긴다. 여기서는 적률로 상수까지 셈한다."
+    note: "(3)이 Theorem 3.2 의 윤곽에 나온 구간 위의 일차함수이다. 출처는 후회의 평균이 DG√T 의 상수배 이상이라고만 적고 부호의 합의 절댓값의 평균의 어림을 연습문제로 남긴다. 여기서는 적률로 상수까지 셈한다. 연습문제 3 은 동전 던지기의 앞면과 뒷면의 수의 차이, 전문가가 둘인 경우, 일반의 경우를 차례로 물으며 (1)–(3)과 같은 길이다."
   - ref: orabona-online-learning
-    loc: "5.1 Lower Bound for Bounded Online Linear Optimization, Theorem 5.1 과 증명 pp.50–51"
+    loc: "5.1 Lower Bound for Bounded Online Linear Optimization, Theorem 5.1 과 증명, Remark 5.3 pp.50–51"
     checked: original
-    note: "정해진 학습기에 대하여 무작위 손실의 평균으로 나쁜 열의 존재를 얻는 논법이 같다. 출처의 상수는 √2/4 이고 (3)의 상수 1/(2√3)보다 크다."
+    note: "정해진 학습기에 대하여 무작위 손실의 평균으로 나쁜 열의 존재를 얻는 논법이 같다. 출처의 상수는 √2/4 이고 (3)의 상수 1/(2√3)보다 크다. 학습기가 예측을 확률로 뽑는 경우를 묻는 확인 질문은 Remark 5.3 과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

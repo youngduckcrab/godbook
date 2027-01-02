@@ -12,11 +12,15 @@ sources:
   - ref: liang-statistical-learning-theory
     loc: "4.2절 Kernels: definition and examples, Definition 16 (p.110), Non-example (p.111), General principles for checking kernels (p.112); 4.3절 Theorem 19 와 증명 (p.114)"
     checked: original
-    note: "출처는 유한 개의 점에서 만든 행렬이 양의 준정부호인 함수를 positive semidefinite kernel, 줄여서 kernel 이라 한다. 대칭은 행렬의 양의 준정부호에 들어 있는 것으로 읽는다. (3)은 Theorem 19 이고, 한 함수의 값 둘을 곱한 것은 p.112 의 첫 원리이다. 출처는 특징사상이 힐베르트 공간으로 간다고 적는다. 여기서는 내적공간이면 된다. 많은 문헌은 같은 것을 positive definite kernel 이라 부르지만, 이 사이트는 행렬에서 정부호와 준정부호를 나누므로 준정부호라 한다."
+    note: "출처는 유한 개의 점에서 만든 행렬이 양의 준정부호인 함수를 positive semidefinite kernel, 줄여서 kernel 이라 한다. 대칭은 행렬의 양의 준정부호에 들어 있는 것으로 읽는다. (3)은 Theorem 19 이고, 한 함수의 값 둘을 곱한 것은 p.112 의 첫 원리이다. 출처는 특징사상이 힐베르트 공간으로 간다고 적는다. 여기서는 내적공간이면 된다. Non-example 은 거리가 1 이하이면 1, 아니면 0 인 함수이고, 커널이 아님을 보이는 것은 연습문제로 둔다. 많은 문헌은 같은 것을 positive definite kernel 이라 부르지만, 이 사이트는 행렬에서 정부호와 준정부호를 나누므로 준정부호라 한다."
   - ref: mathlib4-shattering-and-rkhs
-    loc: "Reproducing/Basic.lean:196–200 (norm_kernel_le, norm_kernel_sq_le), 342–380 (posSemidef_tfae, posSemidef_iff_re_sum_kernel)"
+    loc: "Reproducing/Basic.lean:196–201 (norm_kernel_le, norm_kernel_sq_le), 342–380 (posSemidef_tfae, posSemidef_iff_re_sum_kernel)"
     checked: original
     note: "앞의 것은 재생핵 힐베르트 공간의 커널에서 (2)의 부등식이고, 뒤의 것은 유한한 이중합으로 쓴 양의 준정부호의 판정이다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "4.3 The Kernel Trick, Theorem 4 (Mercer's Conditions) (pp.36–37)"
+    checked: original
+    note: "유한 개의 벡터에서 만든 행렬이 언제나 양의 준정부호인 함수를 출처는 positive definite kernel function 이라 한다. p.36 은 커널을 특징사상의 내적으로 계산되는 함수로 소개하며 이것이 (3)의 한쪽이다. Theorem 4 는 대칭인 연속함수에서 급수 꼴, 적분 조건, 행렬 조건이 동치라고 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

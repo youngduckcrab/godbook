@@ -11,13 +11,17 @@ requires: [linear-classifier-and-margin, supervised-learning-problem, rademacher
 proof: full
 sources:
   - ref: ma-machine-learning-theory-notes
-    loc: "5.1.2 Formalizing margin theory, (5.1)–(5.2) p.48, (5.3)–(5.13) pp.48–49, Remark 5.4 p.50"
+    loc: "5.1.2 Formalizing margin theory, (5.1)–(5.2) p.48, (5.3)–(5.13) pp.48–49, Remark 5.4 p.50, Remark 5.6 p.51, (5.40) p.53"
     checked: original
-    note: "경사 손실 (5.1)로 틀릴 확률을 누르고 수축 부등식으로 복잡도에서 손실을 떼어 내는 길이 출처와 같다. 출처의 (5.5)는 경험 라데마허 복잡도를 쓰는 (2)의 꼴이다. 출처는 γ 를 표본의 가장 작은 마진으로 두어 (5.11)을 얻은 뒤, 표본에 따라 달라지는 γ 를 쓸 수 없다는 것을 Remark 5.4 에서 짚고 γ 의 값 여러 개에 합집합의 어림을 쓰는 길을 윤곽만 적는다. (4)는 그 길을 상수까지 적은 것이다."
+    note: "경사 손실 (5.1)로 틀릴 확률을 누르고 수축 부등식으로 복잡도에서 손실을 떼어 내는 길이 출처와 같다. 출처의 (5.5)는 경험 라데마허 복잡도를 쓰는 (2)의 꼴이다. 출처는 γ 를 표본의 가장 작은 마진으로 두어 (5.11)을 얻은 뒤, 표본에 따라 달라지는 γ 를 쓸 수 없다는 것을 Remark 5.4 에서 짚고 γ 의 값 여러 개에 합집합의 어림을 쓰는 길을 윤곽만 적는다. (4)는 그 길을 상수까지 적은 것이다. (5.40)은 선형함수의 복잡도를 넣은 꼴이며 (3), (4)와 이어진다."
   - ref: liang-statistical-learning-theory
     loc: "3.12 Norm-constrained hypothesis classes (Lecture 7), (271)–(277), Theorem 13 pp.85–86"
     checked: original
     note: "경사 손실이 마진 0 과 마진 γ 의 계단 손실 사이에 있다는 (277)이 (1)의 증명의 첫 단계이다. Theorem 13 은 경험위험을 가장 작게 하는 벡터를 가장 좋은 벡터와 견주는 꼴이고, 여기의 부등식은 모든 함수에서 한꺼번에 성립하는 꼴이다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "9.2 Optimality of SVM Revisited pp.95–96"
+    checked: original
+    note: "마진이 클수록 일반화에 유리하다는 것을, 마진이 γ 인 초평면의 VC 차원이 R²/γ² 으로 눌린다는 증명 없는 진술로 설명한다. 이 항목은 VC 차원 대신 라데마허 복잡도를 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

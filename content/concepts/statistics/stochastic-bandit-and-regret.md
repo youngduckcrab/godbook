@@ -10,13 +10,17 @@ summary: 여러 팔 가운데 하나를 골라 그 팔의 보상만 보는 일�
 requires: [discrete-probability-space, product-probability-space, random-variable-and-its-distribution, joint-distribution, independent-random-variables, expectation, linearity-of-expectation, expectation-from-distribution, expectation-of-product-of-independent, finite-sum-of-reals, finite-product-of-reals]
 sources:
   - ref: slivkins-multi-armed-bandits
-    loc: "1.1절 Model and examples (pp.4–6), 1.3.1절의 reward tape (pp.8–9), 2.4절의 rewards table (p.23)"
+    loc: "1.1절 Model and examples (pp.4–6), 1.3.1절의 reward tape (pp.8–9), 1.2절의 Explore-first (p.6), 2.3절과 2.4절의 rewards table (pp.20, 23), 2.6절 (p.24)"
     checked: original
-    note: "팔마다 j번째로 당겼을 때의 보상을 미리 적어 둔 표를 쓰는 것은 출처 p.8 의 reward tape 이다. 여기서는 그 표를 모형의 정의로 삼는다. 출처의 후회는 기댓값을 취하지 않은 확률변수이고, 여기의 후회는 그 기댓값이다."
+    note: "팔마다 j번째로 당겼을 때의 보상을 미리 적어 둔 표를 쓰는 것은 출처 p.8 의 reward tape 이다. 여기서는 그 표를 모형의 정의로 삼는다. 출처의 후회는 기댓값을 취하지 않은 확률변수이고, 여기의 후회는 그 기댓값이다. 예시 '한 팔만 당기는 정책'은 늘 팔 1 을 당기는 출처 p.24 의 알고리즘과 같은 대상이다. 예시 '한 번씩 시험하고 정하는 정책'은 팔마다 한 번씩 시험하는 Explore-first 이다. 반례 '당긴 팔의 평균으로 어림한 기댓값'은 당긴 횟수가 앞의 보상에 달려 있으면 표본이 독립이 아닐 수 있다는 출처 p.8 의 예와 같은 발상이다."
   - ref: orabona-online-learning
-    loc: "9.2절 Stochastic Bandits, Lemma 9.10 (pp.160–161)"
+    loc: "9.2절 Stochastic Bandits (p.157), Algorithm 9.4 와 Lemma 9.10 (p.160)"
     checked: original
-    note: "후회를 당긴 횟수의 기댓값과 팔의 차이로 쓴 식이다. 출처는 손실을 쓰고 여기서는 보상을 쓴다. 출처에서는 이것이 보조정리이고 여기서는 정의이며, 출처의 정의에 해당하는 식이 (2)이다."
+    note: "후회를 당긴 횟수의 기댓값과 팔의 차이로 쓴 식이다. 출처는 손실을 쓰고 여기서는 보상을 쓴다. 출처에서는 이것이 보조정리이고 여기서는 정의이며, 출처의 정의에 해당하는 식이 (2)이다. 예시 '한 번씩 시험하고 정하는 정책'은 Algorithm 9.4 에서 m = 1 로 둔 것이다."
+  - ref: liang-statistical-learning-theory
+    loc: "5.15절 Stochastic bandits: upper confidence bound (UCB), 식 (633), (634) (pp.186–187)"
+    checked: original
+    note: "기댓값으로 적은 후회를 당긴 횟수의 기댓값과 팔의 차이의 곱의 합으로 쓴다. 출처도 보상을 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

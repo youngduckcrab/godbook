@@ -14,6 +14,18 @@ sources:
     loc: "4.1 Large Margin Classifier as a Quadratic Linear Programming pp.31–32, (4.1)–(4.2) p.32, 4.2 The Support Vector Machine, (4.4) p.35"
     checked: original
     note: "가장 작은 값을 1 로 맞추면 마진을 크게 하는 일이 노름을 작게 하는 일이 된다는 것과, 그렇게 얻은 문제 (4.1)–(4.2)가 여기에 있다. 출처의 문제에는 절편 b 가 있고 마진을 두 쪽의 폭 2/‖w‖ 로도 적는다. 여기서는 절편이 없다. 해가 점들의 일차결합이라는 것은 출처에서 쌍대 문제의 조건 (4.4)로 나오고, 여기서는 직교분해로 바로 보인다."
+  - ref: ma-machine-learning-theory-notes
+    loc: "9.4 Implicit regularization towards max-margin solutions in classification, Definition 9.24 p.117"
+    checked: original
+    note: "노름으로 나눈 마진의 최댓값을 정하고, 그것을 주는 단위벡터를 max-margin solution 이라 부른다. (3)의 w_* 를 노름으로 나눈 벡터가 이것이다."
+  - ref: orabona-online-learning
+    loc: "8.2 The Perceptron Algorithm, 마진의 문단 p.144, Remark 8.3 p.146"
+    checked: original
+    note: "Remark 8.3 에 모든 조건을 1 이상으로 두고 노름의 제곱을 가장 작게 하는 벡터가 나온다. p.144 는 힌지 손실의 합이 0 인 벡터의 가장 작은 노름이 마진에 반비례한다고 설명한다((3))."
+  - ref: liang-statistical-learning-theory
+    loc: "4.5절 Learning using kernels, Theorem 23 (representer theorem) 과 증명 pp.120–121"
+    checked: original
+    note: "출처는 재생핵 힐베르트 공간에서 벡터를 표본이 생성하는 부분공간의 성분과 그것과 직교하는 성분으로 나누어, 정칙화한 문제의 최소점이 표본의 일차결합임을 보인다. (2)의 첫 문장의 증명과 같은 길이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

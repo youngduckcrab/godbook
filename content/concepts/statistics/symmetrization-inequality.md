@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(1)과 (2)는 각각 식 (213)과 (217)에 해당한다. 출처는 부호를 독립인 확률변수로 넣고, 이 항목은 부호마다 두 표본의 짝을 바꾸는 전단사를 써서 유한 개의 부호에서 평균한다."
   - ref: ma-machine-learning-theory-notes
-    loc: "4장 Uniform convergence, Theorem 4.13, p. 31; 증명 식 (4.59)–(4.66), p. 32–33"
+    loc: "4장 Generalization Bounds via Uniform Convergence, Theorem 4.13, p. 31; 식 (4.48)–(4.51), p. 31–32; 증명 식 (4.59)–(4.66), p. 32–33"
     checked: original
-    note: "표본평균에서 참 평균을 뺀 차에 대한 꼴이고, (2)의 둘째 부등식에 해당한다."
+    note: "표본평균에서 참 평균을 뺀 차에 대한 꼴이고, (2)의 둘째 부등식에 해당한다. 참 평균에서 표본평균을 뺀 차의 부등식은 식 (4.48)–(4.51)에서 함수의 부호를 바꾸어 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

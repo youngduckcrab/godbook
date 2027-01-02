@@ -19,7 +19,7 @@ sources:
     checked: original
     note: "Theorem 10 이 (1)이고 증명은 다른 책에 맡긴다. 앞의 계산에서 (2)의 부등식을 같은 방법으로 얻는다. Theorem 10 뒤에서 VC 차원이 무한하면 2^m, 유한하면 m 이 커질 때 다항식 꼴이라고 설명한다((3))."
   - ref: mathlib4-shattering-and-rkhs
-    loc: "Finset.card_shatterer_le_sum_vcDim, Shatter.lean:195–203"
+    loc: "Finset.card_shatterer_le_sum_vcDim, Shatter.lean:196–201"
     checked: original
     note: "부서지는 집합의 개수가 VC 차원까지의 이항계수의 합 이하라는 것이다. 파조르 부등식과 합치면 (1)의 집합 꼴이 된다. 이 항목의 증명의 길과 같다."
 status: reviewed

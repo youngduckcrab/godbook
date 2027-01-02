@@ -18,6 +18,14 @@ sources:
     loc: "1.3 Learning from Expert Advice, Theorem 1.1 과 증명 p.9"
     checked: original
     note: "(4)의 증명에서 늘 예측의 반대를 정답으로 주는 방법이 Theorem 1.1 의 것이고, 두 전문가 가운데 나은 쪽이 T/2 번 이하로 틀린다는 것도 그 정리의 내용이다."
+  - ref: liang-statistical-learning-theory
+    loc: "5.2절 Warm-up, Example 24 (p.144), Example 25 와 Algorithm 1 (majority algorithm) (p.145)"
+    checked: original
+    note: "(1)은 Example 25 의 다수결 알고리즘과 그 한계이고, 틀릴 때마다 맞는 가설이 절반 이하가 된다는 증명도 같다. (4)는 Example 24 이다. 출처 p.145 도 가설이 무한히 많으면 이 한계를 쓸 수 없다고 적는다."
+  - ref: slivkins-multi-armed-bandits
+    loc: "5.2절 Initial results: binary prediction with experts advice, Theorem 5.6 (p.62), Theorem 5.8 (p.63), Exercise 5.1 (p.69)"
+    checked: original
+    note: "Theorem 5.6 이 (1)의 한계이다. Theorem 5.8 은 틀린 횟수의 하한을 크기로만 적고 증명을 Exercise 5.1 로 남긴다. 그 도움말은 전문가를 0 과 1 의 열 전체와 짝짓는 것으로, (2)의 가설류와 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

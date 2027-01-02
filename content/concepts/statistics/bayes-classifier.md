@@ -11,9 +11,9 @@ requires: [supervised-learning-problem, sum-of-nonnegative-terms-over-a-set]
 proof: full
 sources:
   - ref: shashua-introduction-to-machine-learning
-    loc: "1장 Bayesian Decision Theory, p. 4"
+    loc: "1장 Bayesian Decision Theory, p. 4; 1.3절 Bayes Classifier for 2-class Normal Distributions, p. 10–11"
     checked: original
-    note: "출처는 입력 하나를 정해 두고 0/1 손실의 기대값을 가장 작게 하는 부류가 사후확률이 가장 큰 부류임을 보인다. 이 항목은 라벨이 둘일 때 그것을 입력마다 하고 모두 더해 위험의 차를 (2)의 식으로 얻는다."
+    note: "출처는 입력 하나를 정해 두고 0/1 손실의 기대값을 가장 작게 하는 부류가 사후확률이 가장 큰 부류임을 보인다. 이 항목은 라벨이 둘일 때 그것을 입력마다 하고 모두 더해 위험의 차를 (2)의 식으로 얻는다. 1.3절은 부류가 둘일 때 사후확률이 더 큰 쪽을 고르는 규칙을 적고, 두 부류가 공분산이 같은 정규분포를 따를 때 그 경계가 초평면임을 보인다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

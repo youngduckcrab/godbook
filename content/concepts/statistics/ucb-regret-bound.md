@@ -11,13 +11,17 @@ requires: [stochastic-bandit-and-regret, hoeffding-inequality, independent-rando
 proof: full
 sources:
   - ref: slivkins-multi-armed-bandits
-    loc: "1.3.1절의 clean event (p.9), Theorem 1.10, 1.11 (p.11), 1.3.3절 Optimism under uncertainty, Algorithm 1.5, Theorem 1.15 (p.12)"
+    loc: "1.3.1절의 clean event (pp.8–9), Theorem 1.10, 1.11, Remark 1.13 (pp.11–12), 1.3.3절 Optimism under uncertainty, Algorithm 1.5, Theorem 1.15 (p.12), 11.6절의 The greedy algorithm (p.157)"
     checked: original
-    note: "표의 모든 칸까지의 표본평균이 한꺼번에 기댓값에 가까운 사건을 먼저 떼어 놓는 것과, 그 사건에서 팔의 차이를 여유의 두 배로 묶는 식 (1.14)가 출처와 같다. 여유도 같다. 출처는 상수를 O 로 숨기므로 여기의 상수는 이 증명에서 셈한 것이다."
+    note: "표의 모든 칸까지의 표본평균이 한꺼번에 기댓값에 가까운 사건을 먼저 떼어 놓는 것과, 그 사건에서 팔의 차이를 여유의 두 배로 묶는 식 (1.14)가 출처와 같다. 여유도 같다. 출처는 상수를 O 로 숨기므로 여기의 상수는 이 증명에서 셈한 것이다. 평균에 바로 회프딩 부등식을 쓸 수 없는 까닭을 묻는 둘째 확인 질문은 출처 p.8 의 설명과 같은 내용이다. 반례 '여유를 더하지 않는 정책'은 좋은 팔의 처음 보상이 0 이면 그 팔을 다시 고르지 않는다는 출처 p.157 의 논증과 같은 발상이다."
   - ref: orabona-online-learning
-    loc: "9.2.3절 Upper Confidence Bound Algorithm, Algorithm 9.5 (p.162), Theorem 9.13 (pp.162–164)"
+    loc: "9.2.3절 Upper Confidence Bound Algorithm, Algorithm 9.5 (p.162), Theorem 9.13 (pp.162–164), Theorem 9.14 (pp.164–165)"
     checked: original
-    note: "같은 꼴의 한계이다. 출처의 여유는 시각마다 달라지고 시간 지평을 쓰지 않으며, 상수가 다르다."
+    note: "Theorem 9.13 은 (2)와, Theorem 9.14 는 (3)과 같은 꼴의 한계이다. 출처의 여유는 시각마다 달라지고 시간 지평을 쓰지 않으며, 상수가 다르다."
+  - ref: liang-statistical-learning-theory
+    loc: "5.15절 Stochastic bandits: upper confidence bound (UCB), Algorithm 9 (pp.187–188), Theorem 40 (p.188)"
+    checked: original
+    note: "같은 정책에서 여유의 ln T 자리에 ln t 를 쓴다. Theorem 40 은 가장 작은 차이로 적은 한계이고, 증명은 윤곽만 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

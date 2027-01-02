@@ -11,7 +11,7 @@ requires: [supervised-learning-problem, empirical-risk-minimization, shattering-
 proof: full
 sources:
   - ref: shashua-introduction-to-machine-learning
-    loc: "9장 The Double-Sampling Theorem, Theorem 11 (Double Sampling), p. 89–94"
+    loc: "9장 The Double-Sampling Theorem, 9.1절 A Polynomial Bound on the Sample Size m for PAC Learning, Theorem 11 (Double Sampling), p. 89–94"
     checked: original
     note: "표본을 하나 더 뽑아 유한 개의 오류의 무늬만 세는 길이 같다. 출처는 둘째 표본의 오류의 수를 체르노프 한계로, 나누는 방법을 모든 분할에서 세어 어림한다. 이 항목은 체비쇼프 부등식과, 같은 자리의 짝을 맞바꾸는 2ⁿ 가지를 쓴다. 출처는 표본의 길이를 정해지지 않은 상수로 적는다."
 status: reviewed

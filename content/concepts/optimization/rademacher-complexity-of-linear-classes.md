@@ -11,13 +11,13 @@ requires: [rademacher-complexity, finite-class-rademacher-bound, supervised-lear
 proof: full
 sources:
   - ref: ma-machine-learning-theory-notes
-    loc: "5.2.1 Linear models with weights bounded in ℓ2 norm, Theorem 5.5 와 증명 pp.50–51, 5.2.2 Linear models with weights bounded in ℓ1 norm, Theorem 5.7 p.51"
+    loc: "5.2.1 Linear models with weights bounded in ℓ2 norm, Theorem 5.5 와 증명 pp.50–51, Remark 5.6 p.51, 5.2.2 Linear models with weights bounded in ℓ1 norm, Theorem 5.7 과 증명 pp.51–53, 5.2.3 Comparing the bounds for different H p.53"
     checked: original
-    note: "(1)과 (3)은 Theorem 5.5 와 5.7 의 경험 라데마허 복잡도의 부등식이고, 제곱의 평균으로 누르는 증명도 같다. 출처의 공간은 ℝᵈ 이고 여기서는 (1)을 아무 내적공간에서 말한다. 출처의 (5.17)은 점의 노름의 제곱의 기댓값만 막혀 있으면 되지만, (2)는 노름이 R 이하라고 가정한다."
+    note: "(1)과 (3)은 Theorem 5.5 와 5.7 의 경험 라데마허 복잡도의 부등식이고, 제곱의 평균으로 누르는 증명도 같다. 출처의 공간은 ℝᵈ 이고 여기서는 (1)을 아무 내적공간에서 말한다. 출처의 (5.17)은 점의 노름의 제곱의 기댓값만 막혀 있으면 되지만, (2)는 노름이 R 이하라고 가정한다. Remark 5.6 은 자료를 상수배하면 한계도 그만큼 바뀐다고 적는다. 5.2.3 은 두 한계를 좌표가 1 과 −1 에 가까운 점에서 견주며, 예시 '두 자의 비교'와 이어진다."
   - ref: liang-statistical-learning-theory
-    loc: "3.12 Norm-constrained hypothesis classes (Lecture 7), Theorem 11 p.82, Theorem 12 p.83"
+    loc: "3.12 Norm-constrained hypothesis classes (Lecture 7), Theorem 11 pp.82–83, Theorem 12 p.83, 두 한계를 견주는 설명 p.84"
     checked: original
-    note: "두 한계를 기댓값을 취한 꼴로 적는다. 좌표의 절댓값의 합을 제한한 집합을 꼭짓점 2d 개의 볼록 껍질로 보고 유한한 함수류의 한계를 쓰는 길이 Theorem 12 의 증명이다."
+    note: "두 한계를 기댓값을 취한 꼴로 적는다. 좌표의 절댓값의 합을 제한한 집합을 꼭짓점 2d 개의 볼록 껍질로 보고 유한한 함수류의 한계를 쓰는 길이 Theorem 12 의 증명이다. p.84 는 0 이 아닌 성분이 적은 벡터에서는 절댓값의 합을 제한하는 쪽의 한계가 작다고 설명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

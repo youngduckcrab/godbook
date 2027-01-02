@@ -11,9 +11,9 @@ requires: [supervised-learning-problem, empirical-risk-minimization, sum-of-nonn
 proof: full
 sources:
   - ref: liang-statistical-learning-theory
-    loc: "3.15절 PAC-Bayesian bounds, Theorem 17 (Occam bound), 식 (333)–(337), p. 100–102"
+    loc: "3.15절 PAC-Bayesian bounds, Theorem 17 (Occam bound), 식 (332)–(337), p. 100–102"
     checked: original
-    note: "출처의 사전분포 P(h) 가 이 항목의 무게 w(h) 이다. 출처는 합이 1 인 분포를 쓰고 이 항목은 합이 1 이하이면 된다. 식 (337)은 오른쪽을 가장 작게 하는 알고리즘을 소개하고, (4)는 그 위험을 어림한 것이다."
+    note: "출처의 사전분포 P(h) 가 이 항목의 무게 w(h) 이다. 출처는 합이 1 인 분포를 쓰고 이 항목은 합이 1 이하이면 된다. 식 (337)은 오른쪽을 가장 작게 하는 알고리즘을 소개하고, (4)는 그 위험을 어림한 것이다. 유한집합 위의 균등한 사전분포에서는 유한 가설류의 한계 (332)로 돌아간다는 설명(p. 101)이 예시 '유한 가설류에 똑같이 나누기'에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

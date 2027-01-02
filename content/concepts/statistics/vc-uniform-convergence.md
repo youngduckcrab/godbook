@@ -13,7 +13,11 @@ sources:
   - ref: liang-statistical-learning-theory
     loc: "3.10절 Shattering coefficient, 식 (239)–(242), p. 75–76; 3.11절 VC dimension, Definition 11, Lemma 6 (Sauer's lemma), 식 (249), (250), p. 76–79"
     checked: original
-    note: "출처는 성장함수로 라데마허 복잡도를 누르는 것과 사우어 보조정리를 따로 적는다. 이 항목은 그것을 라데마허 복잡도의 일반화 한계와 합쳐 상수까지 적은 부등식으로 만든다. 첫 항의 상수는 손실의 값이 0 과 1 사이라는 것을 써서 정한다."
+    note: "식 (250)은 성장함수로 라데마허 복잡도를 누르는 (240)과 사우어 보조정리를 이어 경험 라데마허 복잡도를 VC 차원으로 누른다. 이 항목은 그것을 라데마허 복잡도의 일반화 한계와 합쳐 상수까지 적은 부등식으로 만든다. 첫 항의 상수는 손실의 값이 0 과 1 사이라는 것을 써서 정한다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "9.1절 A Polynomial Bound on the Sample Size m for PAC Learning, 설명 (ii), p. 94"
+    checked: original
+    note: "정답이 개념류에 없을 때에도 경험오차가 참 오차로 한꺼번에 가까워진다는 부등식을 성장함수의 한계가 들어간 꼴로 증명 없이 적는다. 상수는 이 항목의 것과 다르다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

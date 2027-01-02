@@ -15,7 +15,7 @@ sources:
     checked: original
     note: "진술 (1)과, 일차결합의 공간에 이중합으로 내적을 주는 첫 부분이 출처와 같다. 출처는 마지막 완비화 단계를 그 절 끝의 참고 문헌에 맡긴다고 적는다. 여기서는 완비화의 원소를 내적으로 함수로 바꾸는 사상을 써서 그 단계를 적었다. 내적이 일차결합을 쓰는 방법에 따라 달라지지 않는다는 것도 출처는 따로 확인하지 않는다."
   - ref: mathlib4-shattering-and-rkhs
-    loc: "Reproducing/Basic.lean:395–470 (OfKernel 의 구성), 478–483 (kernel_ofKernel), 534–553 (equiv, coe_equiv), 666 (posSemidef_norm_sq_smul_kernel_sub_outerKernel)"
+    loc: "Reproducing/Basic.lean:397–476 (OfKernel 의 구성), 478–486 (kernel_ofKernel), 537–553 (equiv, coe_equiv), 666–673 (posSemidef_norm_sq_smul_kernel_sub_outerKernel)"
     checked: original
     note: "그 파일은 유한 개의 점 밖에서 0 인 계수의 공간에 반내적을 주고 나누기와 완비화를 거친다. 여기서는 처음부터 함수의 일차결합을 쓰므로 나누는 단계가 없다. 666줄의 정리는 (3)에서 (a)이면 (c)인 쪽이다."
 status: reviewed

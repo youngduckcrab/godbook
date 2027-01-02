@@ -11,9 +11,9 @@ requires: [supervised-learning-problem, empirical-risk-minimization, learning-ru
 proof: full
 sources:
   - ref: hazan-online-convex-optimization
-    loc: "11.1, Definition 11.1, pp. 182–183; 11.2.1–11.2.2, Algorithm 34와 Theorem 11.2, pp. 184–186; 11.2.4, pp. 186–187; 9.3, Theorem 9.9, p. 159"
+    loc: "11.1, Definition 11.1, pp. 182–183; 11.2.1–11.2.2, Algorithm 34와 Theorem 11.2, pp. 183–185; 11.2.4, pp. 186–187; 9.3, Theorem 9.9, p. 159; 11.4 Exercises, 4, p. 189"
     checked: original
-    note: "Theorem 11.2 는 약한 학습기를 여러 무게에서 불러 표본을 모두 맞추는 다수결을 온라인 볼록 최적화로 얻는다. 이 항목의 (1)은 같은 결론을 게임의 최소최대 정리로 얻는다. 11.2.4 는 다수결이 점 Tk 개의 열로 정해진다는 것에 Theorem 9.9 의 압축 논증을 이어 일반화 오차를 누르는 길을 개요로 적고 자세한 유도는 연습문제로 남긴다. (2)는 이 길을 따라 모두 증명한 것이다. Definition 11.1 의 약한 학습은 확률 1 − δ 이상의 성공을 요구하고, 여기서는 정해진 길이에서 성공할 확률이 양수라는 것만 가정한다."
+    note: "Theorem 11.2 는 약한 학습기를 여러 무게에서 불러 표본을 모두 맞추는 다수결을 온라인 볼록 최적화로 얻는다. 이 항목의 (1)은 같은 결론을 게임의 최소최대 정리로 얻는다. 11.2.4 는 다수결이 점 Tk 개의 열로 정해진다는 것에 Theorem 9.9 의 압축 논증을 이어 일반화 오차를 누르는 길을 개요로 적고 자세한 유도는 연습문제로 남긴다. (2)는 이 길을 따라 모두 증명한 것이다. Definition 11.1 의 약한 학습은 확률 1 − δ 이상의 성공을 요구하고, 여기서는 정해진 길이에서 성공할 확률이 양수라는 것만 가정한다. 그 정의는 내놓는 가설이 가설류에 들 것도 요구한다. 예시 '필요한 표본의 길이'는 필요한 자료점의 수를 묻는 연습문제 4 와 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

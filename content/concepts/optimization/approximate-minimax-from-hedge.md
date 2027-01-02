@@ -11,9 +11,17 @@ requires: [hedge-algorithm, matrix-game, minimax-theorem-for-matrix-games, maxim
 proof: full
 sources:
   - ref: orabona-online-learning
-    loc: "15.2.1 Variations with Best Response and Alternation, Corollary 15.15 p.251, Algorithm 15.3 p.252, 15.4 Application: Boosting as a Two-Person Game pp.258–260"
+    loc: "15.2.1 Variations with Best Response and Alternation, Corollary 15.15 p.251, Algorithm 15.3 p.252, Example 15.14 pp.249–250, 15.4 Application: Boosting as a Two-Person Game pp.258–260"
     checked: original
-    note: "작게 하려는 쪽이 상대의 전략을 보고 가장 좋은 답을 고르고 크게 하려는 쪽이 온라인 학습을 하는 Algorithm 15.3 을, 행렬 게임과 지수 가중 알고리즘으로 적은 것이다. 출처의 진술은 볼록 오목 함수와 일반의 온라인 학습기에 대한 것이고 한계를 후회로 적는다. 15.4 절의 행렬은 행이 작게 하려는 쪽이라 여기의 행과 열이 바뀌어 있다."
+    note: "작게 하려는 쪽이 상대의 전략을 보고 가장 좋은 답을 고르고 크게 하려는 쪽이 온라인 학습을 하는 Algorithm 15.3 을, 행렬 게임과 지수 가중 알고리즘으로 적은 것이다. 출처의 진술은 볼록 오목 함수와 일반의 온라인 학습기에 대한 것이고 한계를 후회로 적는다. 15.4 절의 행렬은 행이 작게 하려는 쪽이라 여기의 행과 열이 바뀌어 있다. 반례 '마지막 전략은 최적에서 멀다'는 평균은 안장점에 가까워지지만 각 회의 점은 수렴하지 않는 p.250 의 예와 같은 발상이다."
+  - ref: hazan-online-convex-optimization
+    loc: "8.3 Proof of von Neumann Theorem pp.140–142, 8.4 Approximating Linear Programs, Algorithm 28 과 Lemma 8.4 pp.142–143"
+    checked: original
+    note: "행렬 게임에서 한쪽은 지수 가중으로, 상대는 가장 좋은 답으로 되풀이하는 같은 방법이다. 출처는 작게 하려는 쪽이 학습하고 성분은 [−1, 1]에 든다. Lemma 8.4 의 오차는 2√(2 log n/T) 이다. 참고 '최소최대 정리를 다시 얻기'는 8.3 절의 증명과 같은 발상이다."
+  - ref: slivkins-multi-armed-bandits
+    loc: "9.1절 Basics: guaranteed minimax value, Theorem 9.3 (pp.111–113), 9.2절 The minimax theorem (pp.113–114)"
+    checked: original
+    note: "가장 좋은 답을 고르는 상대와 되풀이할 때 평균 전략이 게임의 값에 가까워진다는 것과, 그것으로 최소최대 정리를 얻는 것이 같다. 출처는 후회가 작은 아무 알고리즘에 대하여 기댓값으로 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

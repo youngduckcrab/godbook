@@ -10,13 +10,13 @@ summary: 집합 위의 실숫값 함수로 된 힐베르트 공간에서 점에�
 requires: [positive-semidefinite-kernel, real-function-space, subspace, hilbert-space, normed-space, inner-product-space, norm-in-inner-product-space, cauchy-schwarz-inequality, bounded-linear-operator, duals-of-lp-spaces, lp-space-on-a-set, riesz-representation-in-hilbert-space, orthogonal-decomposition-of-a-hilbert-space, completion-of-an-inner-product-space, orthonormal-basis, orthonormal-basis-exists, square-integral-completion]
 sources:
   - ref: liang-statistical-learning-theory
-    loc: "4.4절 Reproducing kernel Hilbert spaces (RKHS), Definition 19 (p.115), Definition 20, 21 과 Non-example (p.116), Theorem 21 (p.116)과 증명 (p.117)"
+    loc: "4.4절 Reproducing kernel Hilbert spaces (RKHS), Definition 19 (p.115), Definition 20, 21 과 Non-example (p.116), Theorem 21 (p.116)과 증명 (p.117), Theorem 22 (p.117), 점에서의 값의 유계성 (p.119)"
     checked: original
-    note: "정의와 (1)은 출처의 Definition 21, Theorem 21 이다. 출처의 증명도 리스 표현 정리를 점에서의 값을 읽는 범함수에 쓴다. 출처는 정의를 'a Hilbert space over functions' 라고만 적는다. 여기서는 연산이 값마다의 연산이라는 것을 함께 적는다. 반례 '적분으로 잰 다항식'은 적분으로 잰 크기가 작으면서 한 점의 값이 1 인 연속함수를 쓰는 출처 p.116 의 Non-example 과 같은 발상이다."
+    note: "정의와 (1)은 출처의 Definition 21, Theorem 21 이다. 출처의 증명도 리스 표현 정리를 점에서의 값을 읽는 범함수에 쓴다. 출처는 정의를 'a Hilbert space over functions' 라고만 적는다. 여기서는 연산이 값마다의 연산이라는 것을 함께 적는다. 반례 '적분으로 잰 다항식'은 적분으로 잰 크기가 작으면서 한 점의 값이 1 인 연속함수를 쓰는 출처 p.116 의 Non-example 과 같은 발상이다. 참고 '적분 내적으로 완비화한 공간'은 출처 p.115 의 L²([0, 1])의 예와 같은 대상이다. (5)는 Theorem 22 의 유일성에 해당한다. (3)의 첫 부등식은 출처 p.119 의 유계성과 같은 계산이고, 출처의 마지막 식에는 k(x, x)에 제곱근이 없다."
   - ref: mathlib4-shattering-and-rkhs
-    loc: "Reproducing/Basic.lean:65–92 (class RKHS), 161–178 (adjoint_kerFun, kerFun_inner, inner_kerFun, kernel_inner), 181–184 (norm_kernel_eq_norm_kerFun_sq), 245 (norm_apply_le), 251–270 (tendstoUniformlyOn_of_norm_kerFun_le), 273 (kerFun_dense), 320 (posSemidef_kernel), 534–553 (equiv, coe_equiv), 643 (sum_outerKernel)"
+    loc: "Reproducing/Basic.lean:65–92 (class RKHS), 161–178 (adjoint_kerFun, kerFun_inner, inner_kerFun, kernel_inner), 181–185 (norm_kernel_eq_norm_kerFun_sq, norm_kerFun_eq_sqrt_norm_kernel), 187–190 (norm_kerFun_sub_kerFun_sq), 236–238 (continuous_of_continuous_kernel), 245 (norm_apply_le), 251–262 (tendstoUniformlyOn_of_norm_kerFun_le), 273 (kerFun_dense), 320–326 (posSemidef_kernel), 537–553 (equiv, coe_equiv), 643 (sum_outerKernel)"
     checked: original
-    note: "(1)–(3)과 (5), (6)에 차례로 해당한다. 그 파일은 벡터값 함수를 다루므로 커널의 값이 작용소이다. (5)의 증명에서 두 공간이 같은 내적공간의 완비화라는 사실을 쓰는 것도 같다."
+    note: "161–185줄과 320줄은 (1)에, 273줄은 (2)에, 187, 245, 251줄은 (3)에, 537–553줄은 (5)에, 643줄은 (6)에 해당한다. 236줄의 정리는 마지막 확인 질문과 같은 내용이다. 그 파일은 벡터값 함수를 다루므로 커널의 값이 작용소이다. (5)의 증명에서 두 공간이 같은 내적공간의 완비화라는 사실을 쓰는 것도 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,9 @@ requires: [linear-classifier-and-margin, inner-product-space, norm-in-inner-prod
 proof: full
 sources:
   - ref: orabona-online-learning
-    loc: "8.2 The Perceptron Algorithm, Algorithm 8.2 p.143, Theorem 8.2 와 그 아래의 논의 p.144, 증명 p.145"
+    loc: "8.2 The Perceptron Algorithm, Algorithm 8.2 p.143, Theorem 8.2 와 그 아래의 논의 p.144, 증명 pp.145–146, Remark 8.3 p.146"
     checked: original
-    note: "알고리즘과 (2)는 출처와 같다. Theorem 8.2 는 힌지 손실의 q 제곱까지 다루며 (2)는 q = 1 인 경우이다. 힌지 손실의 합이 0 인 벡터가 있으면 횟수가 R²‖u‖² 이하라는 것이 (1)이다. 출처는 이 알고리즘을 걸음의 길이가 η 인 온라인 부분기울기법으로 읽고 η 를 가장 좋게 골라 (8.4)를 얻는다. 여기서는 노름의 제곱과 내적을 직접 어림해 같은 부등식을 얻는다. 틀린 점에서만 벡터를 고치므로 걸음의 길이를 바꾸어도 횟수가 같다는 것은 p.144 에 있다."
+    note: "알고리즘과 (2)는 출처와 같다. Theorem 8.2 는 힌지 손실의 q 제곱까지 다루며 (2)는 q = 1 인 경우이다. 힌지 손실의 합이 0 인 벡터가 있으면 횟수가 R²‖u‖² 이하라는 것이 (1)이다. 출처는 이 알고리즘을 걸음의 길이가 η 인 온라인 부분기울기법으로 읽고 η 를 가장 좋게 골라 (8.4)를 얻는다. 여기서는 노름의 제곱과 내적을 직접 어림해 같은 부등식을 얻는다. 틀린 점에서만 벡터를 고치므로 걸음의 길이를 바꾸어도 횟수가 같다는 것은 p.144 에 있다. 비고 '걸음의 길이'가 이 내용이다. Remark 8.3 은 어긋난 부등식을 하나씩 골라 그 벡터를 더하면 유한 번 만에 모든 부등식을 만족하는 벡터를 얻는다는 것이고, (3)은 목록을 차례로 되풀이해 읽어 분리하는 벡터를 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "Definition 11 은 VC 차원을 s(H, n) = 2ⁿ 인 n 의 상한으로 정한다. 공집합의 경우는 말하지 않는다. VC 차원이 d 라는 것을 보이려면 부서지는 점 d 개를 찾고 어느 점 d + 1 개도 부서지지 않음을 보이면 된다는 설명이 p. 77 에 있다((1)의 (iii))."
   - ref: shashua-introduction-to-machine-learning
-    loc: "8.1 The VC Dimension, Definition 4, p. 82; Theorem 7 과 증명, p. 85; 9.1, Lemma 1 과 증명, pp. 90–91"
+    loc: "8.1 The VC Dimension, Definition 4, p. 82; 위와 아래의 한계에 관한 설명, pp. 82–83; Theorem 7 과 증명, p. 85; 9.1, Lemma 1 과 증명, pp. 90–91"
     checked: original
-    note: "Definition 4 는 부서지는 가장 큰 집합의 크기로 정하고, 얼마든지 큰 집합이 부서지면 ∞ 로 둔다. Theorem 7 이 (2)의 첫째 부등식이고 증명도 같다. Lemma 1 은 정해진 개념과의 차이로 바꾼 모임의 VC 차원이 같다는 것을 부분집합의 말로 증명한다((4))."
+    note: "Definition 4 는 부서지는 가장 큰 집합의 크기로 정하고, 얼마든지 큰 집합이 부서지면 ∞ 로 둔다. Theorem 7 이 (2)의 첫째 부등식이고 증명도 같다. Lemma 1 은 정해진 개념과의 차이로 바꾼 모임의 VC 차원이 같다는 것을 부분집합의 말로 증명한다((4)). 아래쪽 한계에는 부서지는 집합 하나면 되고 위쪽 한계에는 크기가 d + 1 인 모든 집합을 보아야 한다는 설명(pp. 82–83)은 (1)의 (iii)과 둘째 확인 질문의 내용이다."
   - ref: mathlib4-shattering-and-rkhs
     loc: "Finset.vcDim, vcDim_mono, Shatters.card_le_vcDim, Shatter.lean:186–190"
     checked: original

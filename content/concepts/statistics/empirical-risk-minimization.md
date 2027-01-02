@@ -10,13 +10,21 @@ summary: "표본에서 틀린 비율을 경험위험이라 하고, 그것을 가
 requires: [supervised-learning-problem, exponential-function, maximum-of-finite-set, linearity-of-expectation, independent-random-variables, hoeffding-inequality, adding-or-removing-an-element, archimedean-property, uniform-distribution]
 sources:
   - ref: liang-statistical-learning-theory
-    loc: "3.2절 Formal setup, Definition 5, p. 49; 3.4절 Generalization bounds via uniform convergence, 식 (155)–(158), p. 53–55; 3.6절 Finite hypothesis classes, 식 (184), (185), p. 62"
+    loc: "3.2절 Formal setup, Definition 5, p. 49; 3.4절 Generalization bounds via uniform convergence, p. 53–55, 식 (155)–(158), p. 54–55; 3.6절 Finite hypothesis classes, 식 (184), (185), p. 62"
     checked: original
-    note: "출처는 경험위험을 가장 작게 하는 가설 하나를 그 이름으로 부르고, 이 항목은 그런 가설 전체의 집합을 쓴다. 식 (156)은 초과위험을 세 차로 나누어 (4)의 부등식을 얻는데, 위험이 가장 작은 가설이 있다고 두고 쓴 것이다. (4)는 하한만 쓴다. 식 (184), (185)는 (3)의 0–1 손실인 경우이다."
+    note: "출처는 경험위험을 가장 작게 하는 가설 하나를 그 이름으로 부르고, 이 항목은 그런 가설 전체의 집합을 쓴다. 식 (156)은 초과위험을 세 차로 나누어 (4)의 부등식을 얻는데, 위험이 가장 작은 가설이 있다고 두고 쓴 것이다. (4)는 하한만 쓴다. 식 (184), (185)는 (3)의 0–1 손실인 경우이다. 표본에 따라 정해지는 가설의 경험위험은 독립인 확률변수의 합이 아니어서 가설 하나에 대한 부등식을 바로 쓸 수 없다는 설명(p. 53, 54)은 반례 '표본을 보고 고른 가설에 (3)을 쓰는 잘못'의 내용이다."
   - ref: hazan-online-convex-optimization
     loc: "9.1.1절 Overfitting, p. 148–149"
     checked: original
     note: "표본의 입력은 그대로 맞히고 보지 못한 입력에는 모두 같은 라벨을 붙이는 규칙을 들어 과적합을 설명한다. (5)는 같은 발상을 유한 개의 점에서만 1 인 함수의 가설류에서 증명한 것이다."
+  - ref: ma-machine-learning-theory-notes
+    loc: "1.2절 Empirical risk minimization, 식 (1.2)–(1.7), p. 7–8; 4.1.1절 Motivation: Uniform convergence implies generalization, 식 (4.3)–(4.7), p. 23–24"
+    checked: original
+    note: "식 (1.4)–(1.7)은 (2)의 계산이다. 식 (4.3)–(4.6)은 초과위험을 세 차로 나누어 (4)의 (i)의 둘째 부등식을 얻으며, 위험이 가장 작은 모수가 있다고 두고 쓴다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "7.3.2절 The Unrealizable Case, Claim 10, p. 77–78"
+    checked: original
+    note: "Claim 10 은 (3)의 셋째 부등식에서 0–1 손실인 경우이고, 회프딩 부등식으로 증명한다. 모든 개념에서 두 오차의 차가 ε 보다 작으면 경험오차를 가장 작게 하는 개념의 오차가 가장 작은 오차에 2ε 을 더한 것 이하라는 p. 78 의 계산은 (4)의 (i)과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

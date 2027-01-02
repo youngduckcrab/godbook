@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 경험위험을 가장 작게 하는 가설의 초과위험에 대해 진술하고, 이 항목은 함수류의 모든 함수에 대한 부등식으로 진술한다. 맥디아미드 부등식을 쓰는 단계는 식 (209)와 같다."
   - ref: ma-machine-learning-theory-notes
-    loc: "4장 Uniform convergence, Theorem 4.18, p. 34–35; Remark 4.20, p. 35"
+    loc: "4장 Generalization Bounds via Uniform Convergence, Theorem 4.18, p. 34–35; Remark 4.20, p. 35"
     checked: original
-    note: "(3)에 해당한다. 출처는 값이 0 과 1 사이인 함수에서 표본평균에서 참 평균을 뺀 차를 어림한다."
+    note: "Theorem 4.18 은 (3)에서 두 평균을 맞바꾼 문장에 해당한다. 출처는 값이 0 과 1 사이인 함수에서 표본평균에서 참 평균을 뺀 차를 어림한다. Remark 4.20 은 평균한 복잡도로 쓰는 (2)의 꼴이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

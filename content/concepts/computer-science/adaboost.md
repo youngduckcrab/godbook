@@ -11,13 +11,13 @@ requires: [supervised-learning-problem, weak-learnability-and-margins, matrix-ga
 proof: full
 sources:
   - ref: schapire-advances-in-boosting
-    loc: "2 AdaBoost와 3 Underlying theory, 식 (1)–(5), p. 447"
+    loc: "2 AdaBoost와 3 Underlying theory, 식 (1)–(5), pp. 446–447"
     checked: original
-    note: "α 를 정하는 식 (1), 훈련 오차가 정규화 상수의 곱 이하라는 (2), 그 곱의 값과 지수함수로 쓴 상계 (5)가 이 항목의 (1), (3), (4)이다. 출처는 부등식의 까닭을 한 문장으로, 등식은 무게의 점화식을 풀면 된다고만 적는다. 여기서는 그 계산을 모두 적었다. 가중 오차가 0 인 경우는 출처의 이 절에 나오지 않는다."
+    note: "α 를 정하는 식 (1), 훈련 오차가 정규화 상수의 곱 이하라는 (2), 그 곱의 값과 지수함수로 쓴 상계 (5)가 이 항목의 (1), (3), (4)이다. 무게를 고치는 식과 정규화 상수는 p. 446 의 Figure 1 에 있다. 출처는 부등식의 까닭을 한 문장으로, 등식은 무게의 점화식을 풀면 된다고만 적는다. 여기서는 그 계산을 모두 적었다. 가중 오차가 0 인 경우는 출처의 이 절에 나오지 않는다."
   - ref: hazan-online-convex-optimization
     loc: "11.2.3 AdaBoost, Algorithm 35, p. 186"
     checked: original
-    note: "회마다 할 일을 적은 알고리즘이다. 가중 오차가 0 이면 그 분류기를 내놓고 멈춘다. 이 항목의 (6)에서 그런 분류기가 없는 경우만 다루는 것이 이에 해당한다."
+    note: "회마다 할 일을 적은 알고리즘이다. 가중 오차가 0 이면 그 분류기를, 1 이면 부호를 바꾼 분류기를 내놓고 멈춘다. 이 항목의 (6)에서 그런 분류기가 없는 경우만 다루는 것이 이에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

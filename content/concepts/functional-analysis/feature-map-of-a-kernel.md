@@ -11,13 +11,17 @@ requires: [positive-semidefinite-kernel, reproducing-kernel-hilbert-space, moore
 proof: full
 sources:
   - ref: liang-statistical-learning-theory
-    loc: "4.1절 Example 13 (p.109); 4.3절 Definition 18, Theorem 19, 20 (p.114), 유한집합의 경우의 증명 (p.115)"
+    loc: "4.1절 Example 13 (p.109); 4.3절 Definition 18, Theorem 19, 20 (p.114), 유한집합의 경우의 증명 (p.115); 4.4절 (pp.117–119)"
     checked: original
-    note: "(1)은 Theorem 19 와 20 을 합친 것이다. 출처는 Theorem 20 을 재생핵 힐베르트 공간을 만든 뒤에 거기서 얻는다(p.119). 예시 '평면의 이차형식'의 특징사상은 Example 13 의 것을 차원 2 에서 쓴 것이다. 출처 p.115 도 특징사상이 하나뿐이 아니라고 적고 직교행렬을 곱한 것을 예로 든다."
+    note: "(1)은 Theorem 19 와 20 을 합친 것이다. 출처는 Theorem 20 을 재생핵 힐베르트 공간을 만든 뒤에 거기서 얻는다(p.119). 예시 '평면의 이차형식'의 특징사상은 Example 13 의 것을 차원 2 에서 쓴 것이다. 출처 p.115 도 특징사상이 하나뿐이 아니라고 적고 직교행렬을 곱한 것을 예로 든다. 둘째 확인 질문은 이것과 같은 발상이다. 표준 특징사상은 출처 p.119 에서 점을 그 점의 재생원소로 보내는 사상이다."
   - ref: mathlib4-shattering-and-rkhs
     loc: "Reproducing/Basic.lean:141–156 (kerFun, kerFun_apply, kernel_apply)"
     checked: original
     note: "표준 특징사상에 해당한다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "4.3.1 The Homogeneous Polynomial Kernel (pp.37–38)"
+    checked: original
+    note: "예시 '평면의 이차형식'은 출처 p.38 의 k = d = 2 인 예와 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

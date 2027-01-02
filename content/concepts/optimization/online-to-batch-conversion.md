@@ -11,15 +11,15 @@ requires: [supervised-learning-problem, online-classification-and-halving, stand
 proof: full
 sources:
   - ref: liang-statistical-learning-theory
-    loc: "Algorithm 6 과 Theorem 37 (Online-to-batch conversion) pp.179–180"
+    loc: "5.12절 Online-to-batch conversion, Algorithm 6 과 Theorem 37 (Online-to-batch conversion) pp.179–180"
     checked: original
     note: "(1)과 그 증명의 두 단계, 곧 앞의 표본만으로 정해지는 점의 손실의 기댓값이 위험의 기댓값이라는 것과 옌센 부등식이 같다. 출처는 비교할 점을 위험의 최소점으로 둔다."
   - ref: orabona-online-learning
-    loc: "3.1 From Online Learning to Stochastic Optimization, Theorem 3.1 과 증명 pp.24–25"
+    loc: "3.1 From Online Learning to Stochastic Optimization, Theorem 3.1 과 증명 pp.24–25, Example 3.2 p.25"
     checked: original
-    note: "같은 정리를 손실마다 무게를 준 꼴로 적는다. 비교할 점이 아무 점이어도 된다는 것이 출처와 같다."
+    note: "같은 정리를 손실마다 무게를 준 꼴로 적는다. 비교할 점이 아무 점이어도 된다는 것이 출처와 같다. 예시 '온라인 경사하강법과 힌지 손실'은 Example 3.2 와 같은 발상이고, 출처는 표본에서 다시 뽑아 훈련 손실을 줄이는 데 쓴다."
   - ref: hazan-online-convex-optimization
-    loc: "9.2 Agnostic Learning Using OCO, Theorem 9.5 p.154"
+    loc: "9.2 Agnostic Learning Using OCO, Algorithm 29 와 Theorem 9.5 p.154, 증명 pp.156–158"
     checked: original
     note: "큰 확률로 성립하는 한계를 마팅게일의 집중 부등식으로 얻는 길이 (2)와 같다. 출처의 진술은 볼록한 손실의 평균 가설과 후회에 대한 것이고, (2)는 0–1 손실과 틀린 횟수에 대한 것이라 상수가 다르다."
 status: reviewed

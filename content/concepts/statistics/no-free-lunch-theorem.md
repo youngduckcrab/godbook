@@ -11,9 +11,13 @@ requires: [supervised-learning-problem, learning-rule-and-pac-learnability, unif
 proof: full
 sources:
   - ref: hazan-online-convex-optimization
-    loc: "9.1.2절 No free lunch?, Theorem 9.1 (No Free Lunch Theorem), p. 149–150"
+    loc: "9.1.2절 No free lunch?, Theorem 9.1 (No Free Lunch Theorem), p. 149–150; 9.5절 Exercises, 1번, p. 162"
     checked: original
-    note: "모든 정답에 대해 평균하여 1/4 을 얻는 길이 같다. 출처는 원소가 2m > 4 개인 X 전체 위의 균등분포를 쓰고 확률 1/10 이상으로 위험이 1/10 이상이라고 진술한다. 이 항목은 X 의 부분집합 위에서 하고 m = 1 도 넣으며, 수는 1/7 과 1/8 이다. 출처의 알고리즘은 가설 하나를 내놓고 여기서는 가설의 집합을 내놓는 규칙이다."
+    note: "모든 정답에 대해 평균하여 1/4 을 얻는 길이 같다. 출처는 원소가 2m > 4 개인 X 전체 위의 균등분포를 쓰고 확률 1/10 이상으로 위험이 1/10 이상이라고 진술한다. 이 항목은 X 의 부분집합 위에서 하고 m = 1 도 넣으며, 수는 1/7 과 1/8 이다. 출처의 알고리즘은 가설 하나를 내놓고 여기서는 가설의 집합을 내놓는 규칙이다. 연습문제 1 은 표본의 길이와 ε 마다 유한한 X 를 잡아 위험의 평균을 1/2 − ε 이상으로 만드는 더 센 꼴이다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "8.2절 The Relation between VC dimension and PAC Learning, Theorem 8, p. 85–86"
+    checked: original
+    note: "VC 차원이 무한하면 학습가능하지 않다는 정리이고 (2)에 해당한다. 부서지는 점 2m 개 위의 균등분포에서 라벨을 동전으로 정해 오차의 평균이 0.25 임을 보이고, 정확도 0.1 과 확률 0.9 의 학습이 이것과 어긋남을 보인다. 출처는 표본을 모두 맞히는 개념을 내놓는 알고리즘에서 계산하고, 이 항목은 모든 학습 규칙을 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -14,6 +14,10 @@ sources:
     loc: "3.11 VC dimension, Lemma 6, p. 79"
     checked: original
     note: "이 항목의 증명이 쓰는 성장함수의 한계가 Lemma 6 이다. 결합한 가설류에 관한 진술과 상수는 이 항목에서 적고 증명한 것이다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "8.1 The VC Dimension, 구간의 유한 합집합의 예, p. 84"
+    checked: original
+    note: "구간을 유한개 합친 집합의 모임은 개수를 정하지 않으므로 어떤 표시도 만들 수 있고 VC 차원이 무한하다는 예이다. 반례 '합치는 개수를 정하지 않으면'이 이것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

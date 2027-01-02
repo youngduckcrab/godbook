@@ -10,9 +10,9 @@ summary: 내적의 부호로 두 가지 라벨을 나누는 규칙을 선형 분
 requires: [supervised-learning-problem, inner-product-space, norm-in-inner-product-space, cauchy-schwarz-inequality, orthogonal-complement, distance-to-a-set, maximum-of-finite-set, absolute-value, lipschitz-continuity, convex-function, finite-sum-of-reals, standard-inner-product]
 sources:
   - ref: ma-machine-learning-theory-notes
-    loc: "5.1.2 Formalizing margin theory, Definition 5.1, Definition 5.2 p.47"
+    loc: "5.1.2 Formalizing margin theory, Definition 5.1, Definition 5.2 p.47, 9.4 Implicit regularization towards max-margin solutions in classification, Definition 9.22, Definition 9.23 과 각주 4 p.117"
     checked: original
-    note: "Definition 5.1 은 가설의 값에 라벨을 곱한 수를 마진이라 하고 부호가 맞는 점에서만 정의한다. Definition 5.2 는 그 최솟값이다. 둘 다 노름으로 나누지 않은 수이며, 이 항목은 노름으로 나눈 것만 마진이라 부르고 음수인 경우도 정의한다."
+    note: "Definition 5.1 은 가설의 값에 라벨을 곱한 수를 마진이라 하고 부호가 맞는 점에서만 정의한다. Definition 5.2 는 그 최솟값이다. 둘 다 노름으로 나누지 않은 수이다. Definition 9.23 은 분리 가능한 자료에서 노름으로 나눈 것을 normalized margin 이라 하고, 각주 4 는 벡터를 상수배해도 그 값이 같다고 적는다((2)). 이 항목은 노름으로 나눈 것만 마진이라 부르고 음수인 경우도 정의한다."
   - ref: shashua-introduction-to-machine-learning
     loc: "4 Support Vector Machines and Kernel Functions 의 머리글과 4.1 Large Margin Classifier as a Quadratic Linear Programming p.31, (4.2) p.32"
     checked: original
@@ -21,6 +21,10 @@ sources:
     loc: "8.2 The Perceptron Algorithm, 힌지 손실의 문단 p.143, 점과 초평면의 거리 p.144"
     checked: original
     note: "힌지 손실이 틀림의 수를 위에서 누르는 볼록함수라는 것과, 내적이 0 이면 어느 라벨에서도 틀린 것으로 세는 약속(Algorithm 8.2)이 여기에 있다."
+  - ref: hazan-online-convex-optimization
+    loc: "2.5 Example: Support Vector Machine Training, (2.7) 과 그림 2.4 pp.34–35"
+    checked: original
+    note: "틀리는 점의 개수를 최소화하는 문제 (2.7)을 적고, 그 손실을 볼록함수인 힌지 손실로 바꾼다. 그림 2.4 는 두 손실을 마진의 함수로 견준다((6))."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

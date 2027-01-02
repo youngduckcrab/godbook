@@ -11,7 +11,7 @@ requires: [shattering-and-growth-function, power-set, number-of-elements-is-uniq
 proof: full
 sources:
   - ref: mathlib4-shattering-and-rkhs
-    loc: "Finset.card_le_card_shatterer, Shatter.lean:112–155; Finset.shatterer_eq, Shatter.lean:96–101"
+    loc: "Finset.card_le_card_shatterer, Shatter.lean:113–155; Finset.shatterer_eq, Shatter.lean:96–101"
     checked: original
     note: "card_le_card_shatterer 가 (1)이다. 이 파일은 Pajor 의 이름을 붙여 부른다. 원소 하나를 포함하는 집합과 포함하지 않는 집합으로 모임을 나누어 귀납법을 쓴다. 이 항목은 원소 하나를 지운 집합들의 모임과, 지우기 전의 두 집합이 모두 있던 것들의 모임으로 나눈다. shatterer_eq 는 부서지는 집합의 모임이 처음 모임과 같은 것과 처음 모임이 부분집합에 대하여 닫힌 것이 같다는 것이고, (2)는 그 한 방향이다."
   - ref: liang-statistical-learning-theory

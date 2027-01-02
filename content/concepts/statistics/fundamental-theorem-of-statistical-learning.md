@@ -17,7 +17,11 @@ sources:
   - ref: hazan-online-convex-optimization
     loc: "9.1.2절 No free lunch?, Theorem 9.1, p. 149–150; 9.1.4절, Definition 9.2, 9.3, p. 152–153"
     checked: original
-    note: "배울 수 있으면 VC 차원이 유한하다는 방향의 재료이다. 공짜 점심이 없다는 정리를 부서지는 집합 위에서 쓴다."
+    note: "배울 수 있으면 VC 차원이 유한하다는 방향의 재료이다. 공짜 점심이 없다는 정리를 부서지는 집합 위에서 쓴다. p. 153 은 배울 수 있는 무한한 가설류가 무엇인지를 Vapnik 과 Chervonenkis 가 완전히 밝혔다고 적고, 그 조건을 진술하지는 않는다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "8.2절, Theorem 8, p. 85–86; 9.1절, Theorem 11 과 설명 (ii), p. 89–94"
+    checked: original
+    note: "Theorem 8 은 VC 차원이 무한하면 학습가능하지 않다는 것이고, Theorem 11 은 VC 차원이 유한하면 표본을 모두 맞히는 개념을 내놓는 것으로 학습된다는 것이다. 설명 (ii)는 정답이 개념류에 없는 경우의 균등수렴을 증명 없이 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

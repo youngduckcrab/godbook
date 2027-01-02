@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "Lemma 5.3 은 함수 하나를 모든 자리에 씌운 경우를 진술만 적는다. 여기서는 자리마다 다른 함수를 허락하고 한 좌표씩 바꾸어 증명한다. 부호에 라벨을 곱해도 평균이 같다는 (3)은 (5.8)과 (5.9) 사이에서 쓰인다."
   - ref: liang-statistical-learning-theory
-    loc: "3.8 Rademacher complexity (Lecture 6) 의 성질 목록, Lipschitz composition p.71"
+    loc: "3.8 Rademacher complexity (Lecture 6) 의 성질 목록, Lipschitz composition p.71, 3.12 Norm-constrained hypothesis classes (Lecture 7), (268)–(270) p.85"
     checked: original
-    note: "라데마허 복잡도의 성질을 늘어놓은 목록에 같은 부등식이 증명 없이 있다."
+    note: "라데마허 복잡도의 성질을 늘어놓은 목록에 같은 부등식이 있고, 증명은 Ledoux 와 Talagrand 의 책의 Corollary 3.17 에 맡긴다. p.85 는 힌지 손실이 1-립시츠이므로 이 부등식을 쓸 수 있고(예시 '라벨에 따라 다른 손실') 0–1 손실은 립시츠가 아니므로 쓸 수 없다고(반례 '부호 함수를 씌우면') 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

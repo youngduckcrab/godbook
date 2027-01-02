@@ -13,7 +13,15 @@ sources:
   - ref: hazan-online-convex-optimization
     loc: "3.1 Online Gradient Descent, Algorithm 8 과 Theorem 3.1 pp.42–44, 3.3.1 Online gradient descent for strongly convex functions, Theorem 3.3 pp.46–47"
     checked: original
-    note: "규칙과 한 걸음의 부등식이 같다. (4)는 Theorem 3.1, (5)는 Theorem 3.3 이다. 출처는 미분가능한 함수의 그래디언트로 적고, 견줄 점을 합의 최소점으로 둔다. 여기서는 부분기울기로 적고 K 의 모든 점과 견준다."
+    note: "규칙과 한 걸음의 부등식이 같다. (4)는 Theorem 3.1, (5)는 Theorem 3.3 이다. 출처의 Algorithm 8 도 부분기울기를 쓰고 그것을 그래디언트의 기호로 적는다. 출처는 견줄 점을 합의 최소점으로 두고, 여기서는 K 의 모든 점과 견준다."
+  - ref: orabona-online-learning
+    loc: "2.1.2 Online Gradient Descent, Lemma 2.12 와 Theorem 2.13 pp.13–14, 식 (2.1) p.15, 2.2.2 Analysis with Subgradients pp.19–20, 4.1.2 Online Subgradient Descent for Strongly Convex Losses, Theorem 4.7 과 Corollary 4.8 pp.37–38"
+    checked: original
+    note: "(1)은 Lemma 2.12, (2)는 Theorem 2.13 의 걸음이 일정한 경우, (3)은 식 (2.1), (5)는 Corollary 4.8 이다. 견줄 점이 아무 점이어도 된다는 것과 (2)에서 유계일 필요가 없다는 것도 출처 p.14 와 같다."
+  - ref: liang-statistical-learning-theory
+    loc: "5.4절 Follow the leader (FTL), Example 28 (p.151)"
+    checked: original
+    note: "예시 '평균을 쫓아가기'는 이 예와 같은 대상이다. 출처는 앞의 함수들의 합의 최소점을 따르는 방법으로 평균을 얻고, 여기서는 걸음 1/t 의 온라인 경사하강법으로 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

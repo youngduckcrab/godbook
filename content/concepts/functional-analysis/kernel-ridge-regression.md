@@ -13,7 +13,11 @@ sources:
   - ref: liang-statistical-learning-theory
     loc: "4.5절 Learning using kernels, Example 14 (Kernelized ridge regression) (pp.121–122)"
     checked: original
-    note: "출처는 제곱 오차의 합의 절반과 노름의 제곱의 절반을 쓰므로 계수가 (K + λI) 의 역행렬로 나온다. 여기서는 평균을 쓰므로 λ 자리에 nλ 가 온다. 출처는 표현자 정리로 계수의 문제로 옮긴 뒤 미분한다. 여기서는 식을 만족하는 함수를 먼저 적고 목적함수의 차를 계산하여 최소점이 하나라는 것까지 얻는다."
+    note: "출처는 제곱 오차의 합의 절반과 노름의 제곱의 절반을 쓰므로 계수가 (K + λI) 의 역행렬로 나온다. 여기서는 평균을 쓰므로 λ 자리에 nλ 가 온다. 출처는 표현자 정리로 계수의 문제로 옮긴 뒤 미분한다. 여기서는 식을 만족하는 함수를 먼저 적고 목적함수의 차를 계산하여 최소점이 하나라는 것까지 얻는다. 출처 p.122 는 계수의 해가 하나가 아닐 수 있다고 적는다. 이것은 계수에 관한 말이고 함수에 관한 말이 아니다."
+  - ref: ma-machine-learning-theory-notes
+    loc: "9.1 Implicit regularization effect of zero initialization in over-parametrized linear regression, Lemma 9.1 (p.101), Corollary 9.2 (p.102)"
+    checked: original
+    note: "값을 모두 맞추는 계수 가운데 노름이 가장 작은 것을 선형회귀에서 구한다. (3)과 같은 발상이고, 출처는 자료행렬의 행이 일차독립인 경우만 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

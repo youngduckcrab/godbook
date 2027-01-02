@@ -14,13 +14,13 @@ sources:
     checked: original
     note: "Definition 10 은 유한한 값을 갖는 함수족 F 와 n 에 대하여 점 n 개 위에 나타나는 서로 다른 값의 열의 개수의 최댓값을 s(F, n) 으로 쓰고 shattering coefficient (growth function) 이라 한다. 점들은 z₁, …, zₙ 으로 늘어놓은 것이고 서로 다르다고 적지 않으며, 이 항목도 같은 점이 되풀이되는 열을 허락한다. 그 최댓값이 2ⁿ 이면 최댓값을 내는 점들을 F 가 shatter 한다고 적는다((3)). 한 문턱값으로 정해지는 함수들에서 값이 n + 1 이라는 예가 있고(p. 75), '문턱값으로 정해지는 함수' 예는 그것과 같은 함수들을 다룬다. 가설류와 0-1 손실을 씌운 함수족의 s 가 같다는 것을 짝짓기로 증명한다((7)의 (ii))."
   - ref: shashua-introduction-to-machine-learning
-    loc: "8.1 The VC Dimension, Definition 2, Definition 3 과 그 뒤의 표, pp. 81–82; 8.2, Definition 5, p. 86"
+    loc: "8.1 The VC Dimension, Definition 2, Definition 3 과 그 뒤의 표, pp. 81–82; 8.2, Definition 5, p. 86; 9.1, Lemma 1 의 증명, pp. 90–91"
     checked: original
-    note: "Definition 3 은 점 m 개로 된 표본 S 위에 열이 2^m 개 모두 나타나면 S 가 shattered 라 하고, Definition 5 는 크기 m 인 S 에 관한 최댓값을 growth function 이라 한다. Definition 2 뒤에서 열의 집합과 S 의 부분집합들의 모임이 같은 것이라고 설명한다((6))."
+    note: "Definition 3 은 점 m 개로 된 표본 S 위에 열이 2^m 개 모두 나타나면 S 가 shattered 라 하고, Definition 5 는 크기 m 인 S 에 관한 최댓값을 growth function 이라 한다. Definition 2 뒤에서 열의 집합과 S 의 부분집합들의 모임이 같은 것이라고 설명한다((6)). Definition 3 뒤의 표에는 원소가 둘인 집합 가운데 부서지는 것과 부서지지 않는 것이 함께 있다(반례 '크기가 같아도 부서지는 것과 부서지지 않는 것이 있다'). Lemma 1 의 증명은 정해진 개념과의 차이로 바꾸어도 표본 위에 나타나는 부분집합의 개수가 같다는 것을 보이며, (7)의 (i)과 같은 내용이다."
   - ref: mathlib4-shattering-and-rkhs
     loc: "Finset.Shatters, Shatters.mono_left, Shatters.mono_right, shatters_empty, Shatter.lean:40–63"
     checked: original
-    note: "유한집합들의 모임 𝒜 가 s 를 shatter 한다는 것을 s 의 모든 부분집합 t 에 s ∩ u = t 인 u ∈ 𝒜 가 있는 것으로 정한다((6)). mono_left 와 mono_right 가 (4)의 (i), (iii)이고 shatters_empty 가 (4)의 (ii)의 첫째 문장이다."
+    note: "유한집합들의 모임 𝒜 가 s 를 shatter 한다는 것을 s 의 모든 부분집합 t 에 s ∩ u = t 인 u ∈ 𝒜 가 있는 것으로 정한다((6)). mono_right 가 (4)의 (i), mono_left 가 (4)의 (iii)이고 shatters_empty 가 (4)의 (ii)의 첫째 문장이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,13 +11,13 @@ requires: [supervised-learning-problem, matrix-game, convex-hull-of-a-set, natur
 proof: full
 sources:
   - ref: orabona-online-learning
-    loc: "15.4 Application: Boosting as a Two-Person Game, (15.4)–(15.5), pp. 258–259; Boosting and Margins, p. 260"
+    loc: "15.4 Application: Boosting as a Two-Person Game, (15.4)–(15.5), p. 258; Algorithm 15.5, p. 259; Boosting and Margins, p. 260"
     checked: original
-    note: "유한한 모임에서 약한 학습의 가정 (15.4)로부터 모든 점을 반보다 많은 무게로 맞추는 확률벡터 (15.5)를 게임의 값으로 얻는다. 이 항목의 (3)에서 (a)로부터 (b)를 얻는 방향이 이것이고, p. 260 의 등식으로 오차를 마진으로 바꾸어 적었다. 출처의 게임에서는 행 쪽이 이득을 작게 하려 하고, 여기서는 사이트의 약속대로 행 쪽이 크게 하려 한다."
+    note: "유한한 모임에서 약한 학습의 가정 (15.4)로부터 모든 점을 반보다 많은 무게로 맞추는 확률벡터 (15.5)를 게임의 값으로 얻는다. 이 항목의 (3)에서 (a)로부터 (b)를 얻는 방향이 이것이고, p. 260 의 등식으로 오차를 마진으로 바꾸어 적었다. 출처의 게임에서는 행 쪽이 이득을 작게 하려 하고, 여기서는 사이트의 약속대로 행 쪽이 크게 하려 한다. Algorithm 15.5 는 온라인 학습으로 고른 분류기들의 무게 없는 다수결을 내놓으며, (4)와 같은 꼴의 결론을 얻는다."
   - ref: hazan-online-convex-optimization
     loc: "11.2.2 Algorithm and analysis, Theorem 11.2, p. 184; 증명, p. 185"
     checked: original
-    note: "약한 학습기가 내놓은 가설들의 무게 없는 다수결이 표본을 모두 맞춘다는 정리이다. 출처는 온라인 볼록 최적화의 후회 한계로 증명하고, 이 항목의 (4)는 볼록 결합에서 무작위로 뽑는 방법으로 증명한다."
+    note: "약한 학습기가 내놓은 가설들의 무게 없는 다수결이 확률 1 − δ 이상으로 표본을 모두 맞춘다는 정리이다. 출처는 온라인 볼록 최적화의 후회 한계로 증명하고, 이 항목의 (4)는 볼록 결합에서 무작위로 뽑는 방법으로 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

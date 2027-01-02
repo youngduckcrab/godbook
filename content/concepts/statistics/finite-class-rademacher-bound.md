@@ -13,7 +13,15 @@ sources:
   - ref: liang-statistical-learning-theory
     loc: "3.9절 Finite hypothesis classes, Lemma 5 (Massart's finite lemma), 식 (226)–(234), p. 72–73; 3.10절 Shattering coefficient, p. 74–76"
     checked: original
-    note: "(2)의 (i)이 식 (227)에 해당한다. 지수를 취해 최댓값을 합으로 누르는 길은 식 (228)–(234)와 같다. 출처는 함수마다 값의 제곱의 평균의 한계 M² 을 쓰고, 이 항목은 집합의 점의 노름의 한계로 쓴다. (3)의 성장함수의 꼴은 출처의 3.10절의 생각이다."
+    note: "(1)에서 노름의 한계 r 를 M√n 으로 둔 것이 식 (227)이고, (2)의 (i)은 함숫값의 절댓값이 M 이하인 경우이다. 지수를 취해 최댓값을 합으로 누르는 길은 식 (228)–(234)와 같다. 출처는 함수마다 값의 제곱의 평균의 한계 M² 을 쓰고, 이 항목은 집합의 점의 노름의 한계로 쓴다. 함수의 개수를 성장함수로 바꾸는 (3)의 꼴은 3.10절의 식 (240)에 해당한다."
+  - ref: ma-machine-learning-theory-notes
+    loc: "5.2.2절, Lemma 5.8 (Massart's lemma), 식 (5.26)–(5.29), p. 52; 4.7절 VC dimension and its limitations, 식 (4.157)–(4.162), p. 45–46"
+    checked: original
+    note: "Lemma 5.8 은 반지름이 M√n 인 공에 드는 유한집합에서 (1)을 적고, 증명은 집중 부등식과 합집합의 어림을 쓴다는 윤곽만 적는다. 4.7절은 0–1 손실의 복잡도가 표본 위의 부호열의 집합의 복잡도의 반이라는 것과 그 집합의 크기의 로그로 눌린다는 것을 적으며, (3)과 같은 생각이다."
+  - ref: rigollet-hutter-high-dimensional-statistics
+    loc: "1.4절 Maximal inequalities, Theorem 1.14, p. 25–26"
+    checked: original
+    note: "분산 대용값이 σ² 인 준가우스 확률변수 N 개의 최댓값의 기댓값이 σ√(2 ln N) 이하라는 정리이고, 지수를 취해 최댓값을 합으로 누르는 증명이 같다. (1)은 부호를 붙인 합에서 이 부등식을 직접 보인 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

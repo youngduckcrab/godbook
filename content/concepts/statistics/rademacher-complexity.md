@@ -14,9 +14,9 @@ sources:
     checked: original
     note: "출처는 함수류의 복잡도만 정의하고, 이 항목은 ℝⁿ 의 집합에 대한 것을 먼저 정의해 함수류의 것을 그것으로 정한다. (1)의 (ii), (2), (3), (4)는 출처의 singleton, monotonicity, scaling, convex hull 에 해당한다. 출처는 convex hull 을 유한한 함수류에 대해서만 적었고, 여기서는 유계이면 된다."
   - ref: ma-machine-learning-theory-notes
-    loc: "4장 Uniform convergence, Definition 4.10 (Rademacher complexity), p. 31; Definition 4.17 (Empirical Rademacher complexity), p. 34"
+    loc: "4장 Generalization Bounds via Uniform Convergence, Definition 4.10 (Rademacher complexity), p. 31; Example 4.15, Remark 4.16, p. 32; 4.4.3절, p. 33; Definition 4.17 (Empirical Rademacher complexity), p. 34"
     checked: original
-    note: "평균한 것과 표본마다의 것의 두 정의가 있다. 출처는 부호를 확률변수로 쓰고, 이 항목은 유한 개의 부호열 위의 평균으로 쓴다."
+    note: "평균한 것과 표본마다의 것의 두 정의가 있다. 출처는 부호를 확률변수로 쓰고, 이 항목은 유한 개의 부호열 위의 평균으로 쓴다. Example 4.15 의 식 (4.52)–(4.58)은 (6)을 평균한 복잡도에서 보인 것이고, Remark 4.16 은 (3)의 평행이동이며, p. 35 의 식 (4.84)–(4.86)은 (5)의 한쪽 부등식이다. 4.4.3절은 분포가 한 점에 모인 경우를 다루며, 예시 '모든 부호에 맞추는 가설류'의 둘째 문단과 이어진다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

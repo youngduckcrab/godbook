@@ -14,6 +14,10 @@ sources:
     loc: "3.3절 Realizable finite hypothesis classes, Theorem 4, 식 (144)–(154), p. 51–53"
     checked: original
     note: "(3)과 (4)는 출처의 두 해석에 해당한다. 증명의 두 단계(가설 하나의 확률과 합집합의 어림)는 식 (149)–(152)와 같다. 출처는 경험위험을 가장 작게 하는 가설 하나에 대해 말하고, 이 항목은 그런 가설 모두에 대해 말한다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "7.3.1절 The Realizable Case, Theorem 5, p. 76–77"
+    checked: original
+    note: "Theorem 5 의 표본의 길이 (1/ε) ln(|C|/δ) 는 (3)의 것과 같은 수이다. 오차가 ε 보다 큰 개념 하나가 표본을 모두 맞힐 확률을 (1 − ε)^m 으로 누르고 개념의 개수만큼 더하는 증명도 (2)와 같다. 출처는 표본을 모두 맞히는 개념 하나를 내놓는 알고리즘에 대해 말한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

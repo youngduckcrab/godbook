@@ -11,9 +11,17 @@ requires: [linear-classifier-and-margin, maximal-margin-separator, margin-and-di
 proof: full
 sources:
   - ref: shashua-introduction-to-machine-learning
-    loc: "4.1 Large Margin Classifier as a Quadratic Linear Programming, (4.3) p.32, 4.2 The Support Vector Machine pp.34–36, (4.4)–(4.7) p.35"
+    loc: "4.1 Large Margin Classifier as a Quadratic Linear Programming, (4.3) p.32, 4.2 The Support Vector Machine pp.34–36, (4.4)–(4.7) p.35, 4.3 The Kernel Trick pp.36–37"
     checked: original
-    note: "출처는 어긋남을 나타내는 변수를 따로 둔 문제 (4.3)의 라그랑지언을 미분해 쌍대 문제 (4.7)을 얻는다. 출처의 분류기에는 절편 b 가 있어 라벨을 곱한 계수의 합이 0 이라는 조건이 더 붙고, 이 항목에는 절편이 없어 그 조건이 없다. 상수 C 는 출처의 ν 이다. 계수의 크기로 점을 나누는 (3)은 p.35 의 목록과 같은 내용이며, 출처의 목록은 계수가 0 이면 점이 경계 위에 있지 않고 계수가 ν 이면 마진이 모자란 점이라고 적는데 경계 위의 점에서도 두 값이 나올 수 있다(예시 '계수가 두 끝에 있는 경계 위의 점'). p.36 은 점들의 내적으로 만든 행렬이 양의 정부호라고 적고 4.3 절은 양의 준정부호라고 적는다. 점들이 일차종속이면 앞의 말은 성립하지 않는다. 여기서는 (1)의 등식으로 미분과 라그랑지언 없이 증명한다."
+    note: "출처는 어긋남을 나타내는 변수를 따로 둔 문제 (4.3)의 라그랑지언을 미분해 쌍대 문제 (4.7)을 얻는다. 출처의 분류기에는 절편 b 가 있어 라벨을 곱한 계수의 합이 0 이라는 조건이 더 붙고, 이 항목에는 절편이 없어 그 조건이 없다. 상수 C 는 출처의 ν 이다. 계수의 크기로 점을 나누는 (3)은 p.35 의 목록과 같은 내용이며, 출처의 목록은 계수가 0 이면 점이 경계 위에 있지 않고 계수가 ν 이면 마진이 모자란 점이라고 적는데 경계 위의 점에서도 두 값이 나올 수 있다(예시 '계수가 두 끝에 있는 경계 위의 점'). p.36 은 점들의 내적으로 만든 행렬이 양의 정부호라고 적고 4.3 절은 양의 준정부호라고 적는다. 점들이 일차종속이면 이 행렬은 양의 준정부호이고 양의 정부호가 아니다. 여기서는 (1)의 등식으로 미분과 라그랑지언 없이 증명한다."
+  - ref: hazan-online-convex-optimization
+    loc: "2.5 Example: Support Vector Machine Training, (2.8) pp.35–36"
+    checked: original
+    note: "(2.8)은 힌지 손실의 평균의 λ 배와 노름의 제곱의 반을 더한 것을 최소화하는 문제이고, 절편이 없다. λ 를 Cn 으로 두면 이 항목의 J 가 된다. 출처는 이것을 부분기울기법으로 푼다."
+  - ref: liang-statistical-learning-theory
+    loc: "4.5절 Learning using kernels, Example 15 (SVM classification), (383), (384) p.122"
+    checked: original
+    note: "힌지 손실의 합과 노름의 제곱의 λ/2 배를 더한 문제 (383)과 쌍대 문제 (384)를 재생핵 힐베르트 공간에서 유도 없이 적는다. (384)의 계수에는 0 이상 1/λ 이하라는 조건이 있으며, 1/λ 이 이 항목의 C 에 해당한다. 라벨을 곱한 계수의 합이 0 이라는 조건도 적혀 있는데, 절편이 없는 이 항목의 쌍대 문제에는 그 조건이 없다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

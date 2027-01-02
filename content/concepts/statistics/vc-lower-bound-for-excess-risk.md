@@ -11,7 +11,7 @@ requires: [supervised-learning-problem, learning-rule-and-pac-learnability, shat
 proof: full
 sources:
   - ref: rigollet-hutter-high-dimensional-statistics
-    loc: "4.3절 Lower bounds based on two hypotheses, Lemma 4.8 (p.99), Theorem 4.9 (p.100)"
+    loc: "4.3절 Lower bounds based on two hypotheses, Definition-Proposition 4.4 (p.97), Lemma 4.8 (p.99), Theorem 4.9 와 증명 (pp.100–101)"
     checked: original
     note: "두 분포에서의 틀릴 확률의 합을 핀스커 부등식으로 아래에서 묶는 방법의 출처이다. 출처는 정규분포의 평균을 추정하는 문제에 쓴다. 여기서는 부서지는 점마다 라벨의 치우친 쪽을 맞히는 문제에 쓰고, 치우친 쪽을 정하는 모든 방법에 걸쳐 평균한다. 상수는 이 증명에서 셈한 것이다."
 status: reviewed

@@ -11,7 +11,7 @@ requires: [linear-model-and-least-squares, cauchy-schwarz-inequality, lasso-and-
 proof: full
 sources:
   - ref: liang-statistical-learning-theory
-    loc: "2.9절 Regularized fixed design linear regression, 식 (109)–(113) (p.41), 식 (116)–(129) (pp.42–43)"
+    loc: "2.9절 Regularized fixed design linear regression, 식 (109)–(113) (p.41), 식 (116)–(129) (p.42), 식 (130)–(133) (p.43)"
     checked: original
     note: "(1)의 두 합은 출처의 편향의 제곱 (123)과 분산 (129)에 자료의 개수를 곱한 것이다. 출처는 설계행렬을 돌려 공분산을 대각행렬로 만든 뒤 좌표마다 계산하고, 여기서는 특잇값 분해의 벡터로 바로 쓴다. 출처는 두 항을 각각 위에서 어림한 합을 벌의 크기에 관해 최소화한다. 여기의 (2)는 어림하지 않고 항마다 비교한다."
 status: reviewed

@@ -17,6 +17,14 @@ sources:
     loc: "9.1절 Statistical Learning Theory, p. 147–148; 9.1.4절 Defining generalization and learnability, p. 152"
     checked: original
     note: "라벨이 이산일 때의 일반화 오차를 h(x) 가 y 와 다를 확률로 정하고, 이어서 손실함수가 있는 꼴로 넓힌다. p. 152 의 realizability assumption 은 이 항목의 실현가능이다."
+  - ref: ma-machine-learning-theory-notes
+    loc: "1.1절 Supervised learning, 식 (1.1), p. 6–7"
+    checked: original
+    note: "입력과 라벨의 짝의 분포, 0 이상인 손실함수, 손실의 기댓값인 위험, 0–1 손실, 가설류를 차례로 정한다. 출처의 손실함수는 예측한 라벨과 참 라벨의 함수이고, 이 항목의 손실함수는 가설과 자료점의 함수이다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "7.1절 The Formal Model, p. 70"
+    checked: original
+    note: "실현가능한 경우에는 X 위의 분포와 정답 함수로, 그렇지 않은 경우에는 X × Y 위의 분포로 문제를 정하고 오차를 틀릴 확률로 정한다. 이 항목은 두 경우를 모두 X × Y 위의 분포로 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

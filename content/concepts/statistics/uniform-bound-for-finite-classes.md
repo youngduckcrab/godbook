@@ -13,11 +13,19 @@ sources:
   - ref: liang-statistical-learning-theory
     loc: "3.6절 Finite hypothesis classes, Theorem 7, 식 (183)–(186), p. 62–63"
     checked: original
-    note: "(1)은 식 (186)에서 ε/2 자리에 ε 을 둔 것이고, (2)의 둘째 부등식의 오른쪽은 식 (183)의 오른쪽과 같은 수이다. 같은 쪽에서 실현가능한 경우의 1/n 과 견준다."
+    note: "(1)은 식 (186)에서 ε/2 자리에 ε 을 둔 것이고, (2)의 둘째 부등식에서 더하는 2ρ 는 식 (183)의 오른쪽과 같은 수이다. p. 63 에서 실현가능한 경우의 1/n 과 견준다(예시 '실현가능한 경우와 견주기')."
   - ref: hazan-online-convex-optimization
     loc: "9.1.4절 Defining generalization and learnability, Theorem 9.4 (PAC learnability of finite hypothesis classes), p. 153"
     checked: original
     note: "유한한 가설류가 불가지론적으로 학습가능하다는 진술이다. 출처는 아즈마 부등식으로 보이고 상수가 다르며, 이 항목은 회프딩 부등식을 쓴다."
+  - ref: ma-machine-learning-theory-notes
+    loc: "4.2절 Finite hypothesis class, Theorem 4.1, 식 (4.9)–(4.20), p. 25–26"
+    checked: original
+    note: "식 (4.14)–(4.16)이 (1)이고, 식 (4.9)와 (4.10)의 오른쪽은 각각 (2)의 ρ 와 2ρ 이다. 출처는 값이 0 과 1 사이인 손실에서 진술하고, 이 항목은 0–1 손실에서 진술한다."
+  - ref: shashua-introduction-to-machine-learning
+    loc: "7.3.2절 The Unrealizable Case, Claim 11, Theorem 6, p. 77–79"
+    checked: original
+    note: "Claim 11 이 (1)이고, Theorem 6 의 표본의 길이 (2/ε²) ln(2|C|/δ) 는 (3)의 것과 같은 수이다. 실현가능한 경우의 1/ε 이 여기서는 1/ε² 이 된다는 설명이 p. 79 에 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

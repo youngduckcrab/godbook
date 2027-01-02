@@ -17,7 +17,7 @@ sources:
   - ref: liang-statistical-learning-theory
     loc: "3.8 Rademacher complexity, Convex hull, p. 71"
     checked: original
-    note: "유한한 함수류의 볼록 껍질은 라데마허 복잡도가 같다는 성질을 적는다. 증명의 둘째 단계가 이것이며, 여기서는 무한한 함수류의 볼록 껍질에 쓴다."
+    note: "유한한 함수류의 볼록 껍질은 라데마허 복잡도가 같다는 성질을 적는다. 증명의 둘째 단계가 이것이다. 여기서는 분류기의 모임이 무한해도 되고, 표본에서의 값의 벡터로 된 유한집합의 볼록 껍질에 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

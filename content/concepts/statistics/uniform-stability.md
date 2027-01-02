@@ -11,9 +11,9 @@ requires: [supervised-learning-problem, empirical-risk-minimization, mcdiarmid-i
 proof: full
 sources:
   - ref: liang-statistical-learning-theory
-    loc: "3.14절 안의 Definition 15 (uniform stability)와 Example 11 (p.96), Theorem 16 과 증명 (pp.97–99)"
+    loc: "3.14절 안의 Definition 15 (uniform stability)와 Example 11 (pp.96–97), Theorem 16 과 증명 (pp.97–99)"
     checked: original
-    note: "정의와, 자료점의 이름을 바꾸어 기댓값을 묶은 뒤 맥디아미드 부등식을 쓰는 증명이 출처와 같다. 출처는 손실의 절댓값이 M 이하라고 가정한다. 여기서는 손실이 0 이상 M 이하이므로 자료점 하나를 바꿀 때 경험위험에서 나오는 몫이 2M/n 이 아니라 M/n 이다. 예시 '표본의 평균'은 출처의 Example 11 에서 정규화를 뺀 것을 구간 위에서 다시 계산한 것이다."
+    note: "정의와, 자료점의 이름을 바꾸어 기댓값을 묶은 뒤 맥디아미드 부등식을 쓰는 증명이 출처와 같다. 출처는 손실의 절댓값이 M 이하라고 가정한다. 여기서는 손실이 0 이상 M 이하이므로 자료점 하나를 바꿀 때 경험위험에서 나오는 몫이 2M/n 이 아니라 M/n 이다. 예시 '표본의 평균'은 출처의 Example 11 에서 정규화를 빼고 손실의 계수 1/2 을 1 로 바꾼 것을 구간 위에서 다시 계산한 것이다. 둘째 확인 질문은 한계가 뜻이 있으려면 β = o(1/√n) 이어야 한다는 출처 p.97 의 Remark 와 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

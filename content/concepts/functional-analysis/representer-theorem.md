@@ -11,11 +11,11 @@ requires: [positive-semidefinite-kernel, reproducing-kernel-hilbert-space, moore
 proof: full
 sources:
   - ref: liang-statistical-learning-theory
-    loc: "4.5절 Learning using kernels, Theorem 23 (representer theorem) (p.120)과 증명 (p.121)"
+    loc: "4.5절 Learning using kernels, Theorem 23 (representer theorem) (p.120)과 증명 (p.121); Example 14 의 계수에 관한 말 (p.122)"
     checked: original
-    note: "증명의 생각(커널 함수의 생성과 그 직교 여공간으로 나누기)이 출처와 같다. 출처는 정규화 항이 노름의 제곱에 관하여 순증가라고 둔다. 여기서는 노름의 함수로 쓰고, 순증가가 아니라 단조증가이기만 할 때 남는 주장을 (2)로 나누어 적는다."
+    note: "증명의 생각(커널 함수의 생성과 그 직교 여공간으로 나누기)이 출처와 같다. 출처는 정규화 항이 노름의 제곱에 관하여 순증가라고 둔다. 여기서는 노름의 함수로 쓰고, 순증가가 아니라 단조증가이기만 할 때 남는 주장을 (2)로 나누어 적는다. 첫째 확인 질문은 커널 행렬의 영공간의 벡터를 더할 수 있어 계수가 하나로 정해지지 않는다는 출처 p.122 의 말과 같은 발상이다."
   - ref: mathlib4-shattering-and-rkhs
-    loc: "Reproducing/Basic.lean:280–316 (mem_topologicalClosure_span_kerFun)"
+    loc: "Reproducing/Basic.lean:280–310 (apply_eq_zero_of_mem_orthogonal_span_kerFun, mem_topologicalClosure_span_kerFun)"
     checked: original
     note: "그 정리는 점의 집합이 유한하지 않아도 되게 생성의 폐포로 적는다. 점이 유한 개이면 생성이 닫혀 있어 (3)이 된다."
 status: reviewed
