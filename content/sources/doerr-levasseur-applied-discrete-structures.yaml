@@ -1,0 +1,9 @@
+type: book
+authors: [Al Doerr, Ken Levasseur]
+title: Applied Discrete Structures
+edition: "3rd Edition - version 14 (원본 저장소의 커밋 e95e467e478af79d446af51daaff785514402bb0)"
+year: 2026
+url: https://github.com/klevasseur/ads
+access: open
+license: "CC BY-NC-SA 3.0 United States (원본 src/frontmatter.xml 의 허락 문구. 같은 곳의 표지 태그는 판 번호를 4.0 으로 적어 둘이 어긋난다)"
+note: "저자들이 공개하는 이산수학 교재의 PreTeXt 원본이다. 원본에는 쪽 번호와 정리 번호가 없으므로 위치는 절 번호, 제목, '파일:줄'로 적는다(예: '6.5절 Transitive Closure on a Finite Set, S65.xml:26'). year 는 원본이 적은 저작권 표시의 해이다. 관계 r 을 먼저, s 를 나중에 하는 합성을 rs 로 쓴다. sha256: S63.xml c5b069f3920330a163803744e29a8c0ddb0111de288647e99e8556346cd90351, S64.xml 4b8bc267ff9ea36a71ab10afca6597baf168d1072dfb4a57834aa68621fb84d9, S65.xml eb5675a471d9fb6783fbf8c57b48bad54cd1eafc7522da498db0f53b76cddb0c, S133.xml f1bd770207422f077f2f6a93e53ed267f2eeb77aa65080e4c8009dec5e2b664c, S134.xml 392febf19c82d434bd5a4f60216770e3de94f5ff152afd1b18724cf445573b33, S135.xml cbfc84667a920d6e370cf4c9a807f7d91dc73f24d4a44c38808570273a05d990, S136.xml 89d9fa1dfb6f04ddf4abaf7908247881a03b28f5f3194388d13a7efc12357c86, S137.xml d391e6d17f3314b40aa5426f782a1159d7e7182675de10c4dbfa7a0ee00300e3, frontmatter.xml eeeb189661e130e682a3580f0a50c2c2dfc8722a281a87d92273f4e08fa9c3dd."
