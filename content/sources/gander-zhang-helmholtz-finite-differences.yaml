@@ -1,0 +1,10 @@
+type: paper
+authors: [Martin J. Gander, Hui Zhang]
+title: "Fourier Analysis of Finite Difference Schemes for the Helmholtz Equation in 1D with Dirichlet Conditions: Sharp Estimates and Relative Errors"
+edition: arXiv:2501.16696v2 (문서에 적힌 날짜 2025년 9월 29일)
+year: 2025
+url: https://arxiv.org/abs/2501.16696
+arxiv: "2501.16696"
+access: open
+license: CC BY 4.0 (arXiv 의 표시. 문서 안에는 따로 허락 문구가 없다)
+note: "구간의 헬름홀츠 방정식의 3점 차분법의 이산 파수와 오차를 푸리에 급수로 재는 논문이다. 쪽수는 인쇄된 쪽 번호로 적으며 인쇄 쪽 = PDF 쪽이다. arXiv 에는 저자가 한 사람 더해진 v3 이 있으나 쪽수는 v2 의 것이다."

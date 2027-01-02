@@ -1,0 +1,10 @@
+type: paper
+authors: [Lingxue Zhu, Erik Burman, Haijun Wu]
+title: "Continuous Interior Penalty Finite Element Method for Helmholtz Equation with High Wave Number: One Dimensional Analysis"
+edition: arXiv:1211.1424v1 (2012년 11월 7일)
+year: 2012
+url: https://arxiv.org/abs/1211.1424
+arxiv: "1211.1424"
+access: open
+license: arXiv.org 비독점 배포 허락 (arXiv 의 표시. 문서 안에는 따로 허락 문구가 없다)
+note: "한 차원 헬름홀츠 방정식의 일차 유한요소법과 그 변형의 이산 파수와 오염 오차를 다루는 논문이다. 쪽수는 인쇄된 쪽 번호로 적으며 인쇄 쪽 = PDF 쪽이다. 벌칙 계수 γ = 0 이 보통의 유한요소법이다."

@@ -1,0 +1,10 @@
+type: paper
+authors: [Ivan G. Graham, Euan A. Spence, Eero Vainikko]
+title: Domain decomposition preconditioning for high-frequency Helmholtz problems with absorption
+edition: arXiv:1507.02097v2 (2016년 3월 25일)
+year: 2016
+url: https://arxiv.org/abs/1507.02097
+arxiv: "1507.02097"
+access: open
+license: arXiv.org 비독점 배포 허락 (arXiv 의 표시. 문서 안에는 따로 허락 문구가 없다)
+note: "흡수를 더한 헬름홀츠 방정식의 강압성과 그것을 전처리에 쓰는 방법을 다루는 논문이다. 쪽수는 인쇄된 쪽 번호로 적으며 인쇄 쪽 = PDF 쪽이다."

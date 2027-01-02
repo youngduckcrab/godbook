@@ -1,0 +1,10 @@
+type: paper
+authors: [Ganesh C. Diwan, Andrea Moiola, Euan A. Spence]
+title: Can coercive formulations lead to fast and accurate solution of the Helmholtz equation?
+edition: arXiv:1806.05934v2 (2018년 9월 19일)
+year: 2018
+url: https://arxiv.org/abs/1806.05934
+arxiv: "1806.05934"
+access: open
+license: arXiv.org 비독점 배포 허락 (arXiv 의 표시. 문서 안에는 따로 허락 문구가 없다)
+note: "임피던스 문제의 표준 변분 꼴과 그 유한요소법의 이론을 2절에 간추린 논문이다. 쪽수는 인쇄된 쪽 번호로 적으며 인쇄 쪽 = PDF 쪽이다. 2절의 사실은 대부분 다른 문헌을 가리키고 증명하지 않는다."
