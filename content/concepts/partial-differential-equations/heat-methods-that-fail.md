@@ -10,13 +10,17 @@ summary: "열핵 적분, 유일성, 닮음해, 반사, 사인 급수, 거꾸로 
 requires: [heat-equation-in-n-variables, initial-value-problem-on-rn, heat-kernel-on-rn, fourier-transform-on-rn, integral-on-an-open-set, uniqueness-for-the-heat-equation-on-rn, tychonoff-nonuniqueness-example, constant-flux-and-contact-temperature, robin-condition-on-a-half-line, one-heat-problem-four-ways, l2-space-of-an-open-set, dirichlet-eigenvalues-of-a-bounded-open-set, backward-uniqueness-for-the-heat-equation, regularized-backward-heat-problem, explicit-scheme-for-the-heat-equation]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 Remarks 의 둘째와 셋째 항목 (heat.tex:514–548)"
+    loc: "Heat Equation 장, Higher Dimensional Heat Equation 소절의 Remarks 의 둘째와 셋째 항목 (heat.tex:513–547)"
     checked: original
     note: "둘째 항목은 |f(x)| ≤ Ce^{‖x‖²/(4T)} 이면 열핵과의 합성곱이 시각 T 까지 해라는 것이고, 셋째 항목은 크기의 조건이 없을 때 처음 값이 0 인 영이 아닌 해이다. (1)과 (2)의 틀을 여기서 가져왔다. 시각 1/4 을 넘는 해가 없다는 것과 증명은 이 사이트에서 썼다."
   - ref: langtangen-linge-finite-difference-computing
     loc: "3.3.4절 식 (3.57) (p.281), 3.3.10절 (p.288)"
     checked: original
     note: "양함수 차분법의 조건 F ≤ 1/2 과, F = 0.51 에서 계산한 값이 커지는 것에 대한 설명이다. 출처의 F 가 여기의 r 이다. (7)의 진술은 이 사이트의 양함수 차분법 항목의 것이다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "5.1 The finite difference method for the heat equation (pp.25–29), 7.6 Stability theory, energy conservation and dispersion 의 거꾸로 된 열방정식 (pp.96–97)"
+    checked: original
+    note: "5.1절은 격자비 0.49 와 0.51 의 계산을 견주고 1/2 이하라는 조건을 얻는다. (7)과 같은 현상이다. 7.6절은 시각을 거슬러 푸는 문제가 잘 놓인 문제가 아니라는 것을 보인다. (6)은 그런 문제에 해가 없을 수도 있다는 것을 한 온도로 보인다."
 proof: full
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"

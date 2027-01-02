@@ -10,9 +10,13 @@ summary: "지금의 온도를 재어 과거의 온도를 되찾는 문제에서�
 requires: [euclidean-metric-on-rn, open-set-in-metric-space, l2-space-of-an-open-set, dirichlet-eigenvalues-of-a-bounded-open-set, orthonormal-basis-of-a-hilbert-space, dirichlet-heat-problem-on-a-domain, backward-uniqueness-for-the-heat-equation, natural-logarithm, real-power, exponential-function, exponential-power-series]
 sources:
   - ref: jakobsen-introduction-to-pdes
-    loc: "7.6절 Stability theory, energy conservation and dispersion 의 거꾸로 된 열방정식 (PDF p.97)"
+    loc: "7.6절 Stability theory, energy conservation and dispersion 의 거꾸로 된 열방정식 (pp.96–97)"
     checked: original
     note: "출처는 거꾸로 된 열방정식의 해가 자료에 연속으로 따르지 않음을 e^{ikx+λt} 꼴의 해로 보인다. 유계 영역에서는 (1)이 같은 말이다. 잔물결을 버리는 방법과 준가역법의 틀은 널리 알려진 것이고, 오차의 상수와 (3)의 증명은 이 사이트에서 썼다."
+  - ref: dionne-partial-differential-equations
+    loc: "Heat Equation 장, Addendum 절 (heat.tex:1793–1800)"
+    checked: original
+    note: "출처는 열방정식이 t 를 −t 로 바꾸면 그대로가 아니고 시각을 거슬러 갈 수 없다고 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

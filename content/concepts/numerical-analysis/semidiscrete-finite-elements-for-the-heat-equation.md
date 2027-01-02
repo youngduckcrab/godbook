@@ -11,9 +11,9 @@ requires: [galerkin-method-for-parabolic-problems, heat-semigroup, linear-finite
 proof: full
 sources:
   - ref: clason-finite-element-methods
-    loc: "12.1절 Time stepping methods, pp.102–104"
+    loc: "12.1 Time stepping methods (pp.102–103), 12.2 Galerkin methods 의 오차 어림 (p.104)"
     checked: original
-    note: "질량 행렬과 강성 행렬로 된 상미분방정식계를 적고, 시각을 먼저 나누는 후진 오일러와 크랭크–니컬슨의 식을 준다. 오차가 간격의 거듭제곱에 비례한다는 것은 증명 없이 적는다. 진술의 틀은 여기서 왔고, 상수가 드러난 (2), (3)과 그 증명, (4)는 이 사이트에서 썼다."
+    note: "질량 행렬과 강성 행렬로 된 상미분방정식계를 적고, 시각을 먼저 나누는 후진 오일러와 크랭크–니컬슨의 식을 준다. 12.2절은 크랭크–니컬슨을 고친 방법의 오차가 간격의 거듭제곱으로 눌린다는 어림을 다른 문헌을 가리키며 적는다. 진술의 틀은 여기서 왔고, 상수가 드러난 (2), (3)과 그 증명, (4)는 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

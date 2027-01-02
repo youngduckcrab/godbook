@@ -11,9 +11,9 @@ requires: [euclidean-metric-on-rn, open-set-in-metric-space, interior-and-closur
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Eigenvalue Problems for the Laplacian Operator 절의 첫머리 (laplace.tex:5745–5776)"
+    loc: "Eigenvalue Problems for the Laplacian Operator 절의 첫머리와 Rectangle, Disk 소절 (laplace.tex:5745–6062), Eigenvalue Problems for the Laplacian Operator (continued) 절의 약한 꼴 (elliptic.tex:3094–3141)"
     checked: original
-    note: "출처는 경계가 충분히 매끄러운 영역에서 −lap 의 디리클레 고유함수를 정한다. 진술의 틀은 고유함수의 크기와 경계값에 관한 표준적인 것이고, 상수를 드러낸 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 경계가 충분히 매끄러운 영역에서 −lap 의 디리클레 고유함수를 정하고, 뒤에서 이것을 H¹₀ 의 약한 꼴로 다시 적는다. 예시 '구간과 상자'와 '원판의 가운데에서는 커진다'의 고유함수는 출처의 Rectangle, Disk 소절과 같은 대상이다. 진술의 틀은 고유함수의 크기와 경계값에 관한 표준적인 것이고, 상수를 드러낸 진술과 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

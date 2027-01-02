@@ -11,9 +11,13 @@ requires: [euclidean-metric-on-rn, open-set-in-metric-space, heat-equation-in-n-
 proof: full
 sources:
   - ref: jakobsen-introduction-to-pdes
-    loc: "7.6절 Stability theory, energy conservation and dispersion 의 거꾸로 된 열방정식 (PDF p.97)"
+    loc: "7.6절 Stability theory, energy conservation and dispersion 의 거꾸로 된 열방정식 (pp.96–97)"
     checked: original
     note: "출처는 거꾸로 된 열방정식을 시각을 거슬러 열방정식을 푸는 것으로 보고, 초깃값에 대한 안정성이 없음을 지수함수 꼴의 해로 보인다. 로그 볼록성과 거꾸로의 유일성은 진술의 틀이 널리 알려진 것이고, 고유함수의 계수에 가중 산술–기하 평균 부등식을 쓰는 증명은 이 사이트에서 썼다."
+  - ref: dionne-partial-differential-equations
+    loc: "Heat Equation 장, Addendum 절 (heat.tex:1793–1800)"
+    checked: original
+    note: "출처는 열방정식이 t 를 −t 로 바꾸면 그대로가 아니고 시각을 거슬러 갈 수 없다고 적는다. 이 항목은 과거가 하나로 정해진다는 것과 모든 온도에 과거가 있지는 않다는 것을 나누어 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

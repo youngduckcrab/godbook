@@ -10,13 +10,17 @@ summary: "계수가 상수인 차분법에 사인파 하나를 넣어 한 걸음
 requires: [theta-scheme-for-the-heat-equation, explicit-scheme-for-the-heat-equation, roots-of-unity, complex-exponential-function, addition-law-of-complex-exponential, orthonormal-basis-of-complex-inner-product-space, norm-in-complex-inner-product-space, standard-complex-inner-product, finite-sums-in-a-ring, maximum-of-finite-set, bernoulli-inequality, laws-of-exponential-function]
 sources:
   - ref: dionne-numerical-analysis
-    loc: "ℓ² Theory, finite_diff.tex:2066–2110; Stability Analysis with Fourier Transforms (von Neumann's Method), finite_diff.tex:2175–2475"
+    loc: "ℓ² Theory, finite_diff.tex:2065–2158; Stability Analysis with Fourier Transforms (von Neumann's Method), finite_diff.tex:2175–2475"
     checked: original
-    note: "출처는 정수 전체의 격자에서 푸리에 급수로 곱하는 수를 구하고, 그 크기가 1 + (상수) × (시각의 간격) 이하이면 안정하다는 것을 쓴다. 거꾸로 안정하면 스펙트럼 반지름이 그 꼴의 수 이하라는 명제(폰 노이만)도 있다. 양함수 차분법과 크랭크–니컬슨 차분법의 예가 있다. 진술의 틀은 여기서 왔고, 주기격자로 바꾼 진술과 그 증명은 이 사이트에서 썼다."
+    note: "출처는 정수 전체의 격자에서 푸리에 급수로 곱하는 수를 구하고, 그 크기가 1 + (상수) × (시각의 간격) 이하이면 안정하다는 것을 쓴다. 거꾸로 안정하면 스펙트럼 반지름이 그 꼴의 수 이하라는 명제(폰 노이만)와, 정규작용소이면 두 조건이 동치라는 명제(Lax)도 있다. (3)의 동치는 뒤의 명제를 주기격자에서 적은 것이다. 양함수 차분법과 크랭크–니컬슨 차분법의 예가 있다. 진술의 틀은 여기서 왔고, 주기격자로 바꾼 진술과 그 증명은 이 사이트에서 썼다."
   - ref: langtangen-linge-finite-difference-computing
-    loc: "3.3.4–3.3.7절 pp.280–284; 3.3.9절 식 (3.65), pp.286–288"
+    loc: "3.3.4–3.3.7절 pp.280–284; 3.3.9절 식 (3.65), pp.286–288; Exercise 3.5, pp.292–293"
     checked: original
-    note: "파 하나를 넣어 곱하는 수를 구하는 계산을 여러 방법에서 한다. 3.3.9절은 2차원 양함수 차분법의 조건을 준다. 3.3.7절은 도약법이 언제나 불안정하다고 하면서 두 근의 절댓값이 모두 1 보다 크다고 적는데, 두 근의 곱이 −1 이므로 1 보다 큰 것은 하나뿐이다. 반례 블록에서는 바로잡아 적었다."
+    note: "파 하나를 넣어 곱하는 수를 구하는 계산을 여러 방법에서 한다. 3.3.9절은 2차원 양함수 차분법의 조건을 주고, 이것은 예시 '여러 차원의 양함수 차분법'과 같은 대상이다. Exercise 3.5 는 u_t = αu_xx + βu 에서 양함수 차분법의 안정성을 묻고, 예시 '처음부터 끝까지: 열이 생기는 항이 있는 양함수 차분법'과 같은 대상이다. 3.3.7절은 도약법이 언제나 불안정하다고 하면서 두 근의 절댓값이 모두 1 보다 크다고 적는데, 두 근의 곱이 −1 이므로 1 보다 큰 것은 하나뿐이다. 반례 '열방정식에서 언제나 불안정한 도약법'은 하나뿐인 것으로 적는다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "5.2 The Crank-Nicholson scheme (pp.29–30)"
+    checked: original
+    note: "출처는 주기 조건을 만족하는 파를 넣어 모든 파에서 곱하는 수의 크기가 1 이하인 것을 폰 노이만 안정이라 하고, 실제 경계 조건을 무시한 것이라고 밝힌다. 이 항목의 주기격자와 같은 설정이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

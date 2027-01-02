@@ -11,9 +11,17 @@ requires: [euclidean-metric-on-rn, open-set-in-metric-space, interior-and-closur
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Maximum Principle 절의 유일성 따름정리 (heat.tex:1040–1060), Separation of Variables 절의 첫 예 (heat.tex:1064–1345)"
+    loc: "Maximum Principle 절의 유일성 따름정리 (heat.tex:1040–1060), Separation of Variables 절의 첫 예와 뒤의 Remark (heat.tex:1066–1323), 정사각형의 예 (heat.tex:1526–1627)"
     checked: original
-    note: "출처는 유일성을 약한 최대 원리에서 얻고, 구간에서 사인 급수로 해를 만든다. 진술의 틀은 이것을 n 차원의 유계 영역으로 옮긴 것이고, 존재와 수렴의 증명은 이 사이트에서 썼다."
+    note: "출처는 유일성을 약한 최대 원리에서 얻고, 구간에서 사인 급수로 해를 만든다. 예시 '정사각형 판의 식는 모양'은 처음 온도가 고유함수 두 개의 합인 출처의 정사각형 예와 같은 발상이다(출처의 경계 조건은 두 변에서만 온도 0 이고 나머지 두 변은 단열이다). 진술의 틀은 이것을 n 차원의 유계 영역으로 옮긴 것이고, 존재와 수렴의 증명은 이 사이트에서 썼다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "10.2.2 Heat conduction in a finite rod (pp.137–138)"
+    checked: original
+    note: "출처는 구간에서 사인 급수의 해를 적고, 처음 온도가 유계이면 t > 0 에서 항별로 몇 번이든 미분할 수 있다는 것과 처음 값까지 맞으려면 처음 온도가 끝에서 0 이라는 등의 조건이 더 필요하다는 것을 말한다. 예시 '경계와 맞지 않는 처음 온도'는 이것과 같은 발상이다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "Chapter 1, Example 1.1 (pp.9–10)"
+    checked: original
+    note: "출처는 대칭행렬이 주는 연립 상미분방정식에서 긴 시간에는 첫 고유벡터의 성분이 남고 그 빠르기를 둘째 고윳값과의 차가 정한다는 것을 적는다. (4)는 같은 사실을 열방정식에서 적은 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

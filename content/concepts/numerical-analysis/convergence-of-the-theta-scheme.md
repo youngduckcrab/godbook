@@ -11,13 +11,17 @@ requires: [theta-scheme-for-the-heat-equation, explicit-scheme-for-the-heat-equa
 proof: full
 sources:
   - ref: dionne-numerical-analysis
-    loc: "Uniform Theory, finite_diff.tex:1622–1700; ℓ² Theory, finite_diff.tex:2163–2173; Crank-Nicolson Scheme, finite_diff.tex:3965–4093"
+    loc: "Uniform Theory, finite_diff.tex:1622–1700; ℓ² Theory, finite_diff.tex:2162–2173; Crank-Nicolson Scheme, finite_diff.tex:3733–3863, 3954–4093"
     checked: original
-    note: "출처는 안정하고 일관하면 수렴한다는 정리를 최댓값과 제곱합의 두 노름에서 적고, 크랭크–니컬슨 차분법의 수렴을 따로 증명한다. (4)는 그 일반 정리를 상수가 보이게 적은 것이다. 일반 θ 의 절단오차의 상수와 (1)–(3)의 증명은 이 사이트에서 썼다."
+    note: "출처는 안정하고 일관하면 수렴한다는 정리를 최댓값과 제곱합의 두 노름에서 적고(제곱합의 것은 증명을 다른 책에 맡긴다), 크랭크–니컬슨 차분법의 절단오차를 두 간격의 제곱으로 누른 뒤 수렴을 따로 증명한다. 절단오차를 걸음마다 더해 제곱합으로 잰 오차를 누르는 (3)의 증명은 그 증명과 같은 길이다. (4)는 그 일반 정리를 상수가 보이게 적은 것이다. 일반 θ 의 절단오차의 상수와 (1)–(3)의 증명은 이 사이트에서 썼다."
   - ref: langtangen-linge-finite-difference-computing
-    loc: "3.2.4절 pp.270–271; 3.3.10절 pp.288–289"
+    loc: "3.2.4절 pp.270–271; 3.3.10절 pp.288–289; B.3.3절 pp.503–504; B.6.1절 pp.528–530"
     checked: original
-    note: "θ 의 무게로 세 방법을 묶은 식과, 작은 간격에서 세 방법의 정확도를 견주는 글이 있다. 진술의 틀만 참고했다."
+    note: "θ 의 무게로 세 방법을 묶은 식과, 작은 간격에서 세 방법의 정확도를 견주는 글이 있다. B.3.3절은 상미분방정식에서 θ 의 무게를 쓴 방법의 절단오차를, B.6.1절은 열방정식에서 전진 오일러와 크랭크–니컬슨의 절단오차를 나머지의 차수로 구한다. (1)은 같은 양을 상수가 드러난 부등식으로 적은 것이다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "5.1 The finite difference method for the heat equation (pp.25–26)"
+    checked: original
+    note: "출처는 가운데가 뾰족한 삼각형 모양의 초깃값에서 양함수 차분법의 값을 급수로 구한 해와 그림으로 견준다. 반례 '모서리가 있는 초깃값'과 같은 초깃값이다(구간의 길이와 높이는 다르다)."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -10,9 +10,9 @@ summary: "열방정식 문제를 받았을 때 영역과 자료와 묻는 것을
 requires: [heat-equation-in-n-variables, maximum-principle-for-parabolic-equations, uniqueness-for-the-heat-equation-on-rn, orthogonal-matrix, interior-and-closure, initial-value-problem-on-rn, error-function-and-step-data, similarity-method-for-the-heat-equation, fourier-method-for-the-heat-equation, inhomogeneous-heat-equation-on-rn, image-method-for-the-heat-equation, laplace-transform-method, boundary-temperature-on-a-half-line, robin-condition-on-a-half-line, separation-on-boxes-discs-and-balls, heat-problem-with-source-and-boundary-data, dirichlet-heat-problem-on-a-domain, neumann-heat-flow-on-a-domain, semidiscrete-finite-elements-for-the-heat-equation, theta-scheme-for-the-heat-equation, existence-of-weak-parabolic-solutions, galerkin-method-for-parabolic-problems, energy-method-for-the-heat-equation, comparison-for-semilinear-heat-equations, regularized-backward-heat-problem]
 sources:
   - ref: jakobsen-introduction-to-pdes
-    loc: "11.3.2절 The heat equation on a finite interval, 식 (739), (740)과 그 뒤의 문단 (pp.208–209)"
+    loc: "11.3.2절 The heat equation on a finite interval, 식 (739), (740)과 그 뒤의 문단 (pp.208–209), 10.4 The finite Fourier transform 의 경계 자료를 빼는 방법 (pp.158–160)"
     checked: original
-    note: "가져온 것은 같은 해의 두 꼴 가운데 시각이 작으면 영상의 합을, 크면 사인 급수를 고른다는 생각이다(단계 4). 나머지 절차와 표는 이 강의의 항목들을 모은 것이고, (1)–(4)의 진술과 증명은 이 사이트에서 썼다."
+    note: "가져온 것은 같은 해의 두 꼴 가운데 시각이 작으면 영상의 합을, 크면 사인 급수를 고른다는 생각(단계 4)과, 시각에 따르지 않는 자료는 정상해로 먼저 뺀다는 생각(단계 2)이다. 나머지 절차와 표는 이 강의의 항목들을 모은 것이고, (1)–(4)의 진술과 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -10,11 +10,11 @@ summary: "해를 방정식에 곱해 적분하면 온도의 제곱의 적분이 
 requires: [derivative, vector-fields-and-forms, heat-equation-in-n-variables, bounded-domain-with-smooth-boundary, surface-integral-on-a-smooth-boundary, divergence-theorem-on-smooth-domains, boundary-value-problems-for-the-laplacian, parameter-integrals-over-open-sets, integral-on-an-open-set, square-integrable-functions-on-an-open-set, l2-space-of-an-open-set, weak-derivative, sobolev-space-h1, sobolev-space-h1-zero, boundary-trace-on-smooth-domains, approximation-on-smooth-domains, dirichlet-eigenvalues-of-a-bounded-open-set, neumann-eigenvalues, derivative-and-monotonicity, fundamental-theorem-of-calculus-first-form, fundamental-theorem-of-calculus-second-form, interior-regularity-for-the-heat-equation, symmetry-of-mixed-partial-derivatives, cauchy-schwarz-inequality, connected-space, exponential-function]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Addendum 절 (heat.tex:1793–1812)"
+    loc: "Heat Equation 장, Addendum 절 (heat.tex:1793–1813)"
     checked: original
     note: "출처는 포물형 방정식을 다루는 고전적인 기법의 하나로 energy methods 를 이름만 든다. 절차와 (1)–(5)의 진술의 틀은 널리 알려진 것이고, 증명은 이 사이트에서 썼다."
   - ref: jakobsen-introduction-to-pdes
-    loc: "7.6절 Stability theory, energy conservation and dispersion (PDF pp.94–101)"
+    loc: "7.6절 Stability theory, energy conservation and dispersion (pp.94–101)"
     checked: original
     note: "출처의 이 절은 계수가 상수인 방정식에서 e^{ikx+λt} 꼴의 해의 크기가 시각에 따라 커지는지로 안정성을 따진다. 이 항목은 유계 영역에서 제곱의 적분으로 같은 것을 묻는다."
 status: reviewed

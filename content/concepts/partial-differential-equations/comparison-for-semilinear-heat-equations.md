@@ -11,9 +11,17 @@ requires: [euclidean-metric-on-rn, continuous-map, second-partial-derivatives, v
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Maximum Principle 절의 Theorem [Weak Maximum Principle] 과 이어지는 따름정리 (heat.tex:967–1046)"
+    loc: "Heat Equation 장, Maximum Principle 절의 Theorem [Weak Maximum Principle] 과 이어지는 따름정리 (heat.tex:967–1060)"
     checked: original
     note: "출처의 정리와 따름정리는 반응항이 없는 열방정식의 최대 원리와 유일성이다. 반응항이 있는 진술의 틀은 널리 알려진 것이고, 차를 선형 방정식으로 바꾸어 최대 원리를 쓰는 증명은 이 사이트에서 썼다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "10.5 Nonlinear stability theory (pp.160–170)"
+    checked: original
+    note: "출처는 열원이 λu(1 − u²) 인 열방정식에서 0 인 해의 안정성을 선형화로 따지고, x 에 상관없는 해를 상미분방정식으로 구한다(식 (463)–(465)). (2)는 그런 해를 다른 해의 위아래 한계로 쓴다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "Chapter 13, Reaction–diffusion PDEs (p.68)"
+    checked: original
+    note: "출처는 구간에서 u_t = u_xx + f(u) 를 들고, 퍼지는 항과 반응항이 서로 겨룬다고 설명한다. 그 뒤에서 다루는 것은 정상해의 안정성이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

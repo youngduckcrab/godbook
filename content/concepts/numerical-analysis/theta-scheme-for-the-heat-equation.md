@@ -13,11 +13,15 @@ sources:
   - ref: langtangen-linge-finite-difference-computing
     loc: "3.2.4절 pp.270–271; 3.2.5절 Fig. 3.6–3.7, pp.272–274; 3.3.4–3.3.6절 식 (3.54), (3.57), (3.59), (3.61), pp.280–283; 3.3.10절 pp.288–289"
     checked: original
-    note: "3.2.4절은 θ 의 무게로 세 방법을 묶은 식을 적고 세 값 0, 1, 1/2 을 짚는다. 출처의 F 가 이 항목의 r 이다. 3.3.4–3.3.6절은 θ = 0, 1, 1/2 에서 파 하나에 곱해지는 수를 구하고 그 크기로 안정성을 말한다. 일반 θ 의 곱하는 수, 최댓값으로 재는 안정성의 조건과 증명, (5)의 식은 이 사이트에서 썼다. 3.2.5절과 3.3.10절은 끊긴 초깃값에서 시작한 크랭크–니컬슨 차분법의 F = 3, 10 인 계산에 진동이 보이는 까닭을 가장 짧은 파에 곱해지는 수의 부호로 설명한다."
+    note: "3.2.4절은 θ 의 무게로 세 방법을 묶은 식을 적고 세 값 0, 1, 1/2 을 짚는다. 출처의 F 가 이 항목의 r 이다. 3.3.4–3.3.6절은 θ = 0, 1, 1/2 에서 파 하나에 곱해지는 수를 구하고 그 크기로 안정성을 말한다. 3.2.5절은 끊긴 초깃값에서 시작한 크랭크–니컬슨 차분법의 F = 3, 10 인 계산에 진동이 보이는 것을 그림으로 보이고, 3.3.10절이 그 까닭을 가장 짧은 파에 곱해지는 수의 부호로 설명한다. 일반 θ 에서 최댓값으로 재는 안정성의 조건과 증명, (5)의 식은 이 사이트에서 썼다."
   - ref: dionne-numerical-analysis
-    loc: "Stability Analysis with Fourier Transforms (von Neumann's Method), finite_diff.tex:2320–2338, 2456–2475; Crank-Nicolson Scheme, finite_diff.tex:3881–3942"
+    loc: "Stability Analysis with Fourier Transforms (von Neumann's Method), finite_diff.tex:2320–2338, 2456–2475; Crank-Nicolson Scheme, finite_diff.tex:3881–3942; 양함수 차분법의 안정성 명제, finite_diff.tex:3354–3417"
     checked: original
-    note: "θ = 0 과 θ = 1/2 에서 곱하는 수를 구하고, 뒤의 것은 삼중대각행렬의 고윳값으로 격자비의 제한이 없는 안정성을 보인다. (3)은 같은 고윳값의 논법을 모든 θ 에서 쓴 것이다."
+    note: "θ = 0 과 θ = 1/2 에서 곱하는 수를 구하고, 뒤의 것은 삼중대각행렬의 고윳값으로 격자비의 제한이 없는 안정성을 보인다. (3)은 같은 고윳값의 논법을 모든 θ 에서 쓴 것이다. 출처는 θ = 0 에서 격자비가 1/2 이하이면 최댓값으로 재어 안정하다는 것도 증명하며, 이것은 (2)의 (i)의 θ = 0 인 경우이다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "5.1 The finite difference method for the heat equation (pp.23–29), 5.2 The Crank-Nicholson scheme (pp.29–30)"
+    checked: original
+    note: "5.2절의 Q-scheme 이 이 항목의 θ-방법이다. 출처는 주기 조건에서 일반 Q 의 곱하는 수를 구하고, 1/2 이상인 Q 에서는 격자비의 제한이 없다는 것을 얻는다. 5.1절은 Q = 0 에서 끝값이 0 인 격자의 사인 성분으로 격자비가 1/2 이하라는 조건을 얻는다. (3)은 일반 θ 를 끝값이 0 인 격자에서 다룬 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

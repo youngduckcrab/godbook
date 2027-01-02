@@ -11,9 +11,9 @@ requires: [euclidean-metric-on-rn, open-set-in-metric-space, connected-space, he
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Maximum Principle 절 (heat.tex:967–1046)"
+    loc: "Heat Equation 장, Maximum Principle 절 (heat.tex:967–1060), Laplace Equation 장, Maximum Principle 절의 Theorem [Maximum Principle] (laplace.tex:482–527)"
     checked: original
-    note: "출처의 이 절은 약한 최대 원리를 증명한다. 강한 최대 원리의 진술은 널리 알려진 것이고, 공의 디리클레 열핵의 양수성에서 끌어내는 증명은 이 사이트에서 썼다."
+    note: "출처는 열방정식에서 약한 최대 원리를 증명한다. 라플라스 방정식에서는 연결인 영역의 조화함수가 안쪽에서 최댓값을 얻으면 상수라는 것을 증명하고, (1)과 (2)는 그것에 대응하는 열방정식의 진술이다. 강한 최대 원리의 진술은 널리 알려진 것이고, 공의 디리클레 열핵의 양수성에서 끌어내는 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -14,6 +14,10 @@ sources:
     loc: "11.2 Weak solution of parabolic PDEs (pp.98–99)"
     checked: original
     note: "출처는 포물형 문제의 약한 꼴을 준다. 이 항목의 진술의 틀은 힐베르트 공간의 강연속 반군에 관한 표준적인 것이고, 증명은 고유벡터의 계수로 이 사이트에서 썼다."
+  - ref: dionne-partial-differential-equations
+    loc: "Heat Equation 장, Addendum 절 (heat.tex:1802–1810)"
+    checked: original
+    note: "출처는 포물형 방정식을 다루는 방법으로 반군 이론과 힐레–요시다 정리를 이름만 든다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

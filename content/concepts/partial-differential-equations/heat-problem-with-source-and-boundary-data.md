@@ -10,13 +10,13 @@ summary: "열원이 있거나 경계 온도가 0이 아닌 유계 영역의 문�
 requires: [euclidean-metric-on-rn, open-set-in-metric-space, interior-and-closure, boundary, smooth-map-on-a-subset, heat-equation-in-n-variables, l2-space-of-an-open-set, square-integrable-functions-on-an-open-set, parameter-integrals-over-open-sets, iterated-integrals-on-open-sets, orthonormal-basis-of-a-hilbert-space, continuous-on-compact-is-uniformly-continuous, weak-maximum-principle-for-weak-solutions, boundary-continuity-by-barriers, classical-solvability-of-the-poisson-problem, dirichlet-eigenvalues-of-a-bounded-open-set, bounds-for-dirichlet-eigenfunctions, dirichlet-heat-problem-on-a-domain, maximum-principle-for-parabolic-equations, interior-regularity-for-the-heat-equation]
 sources:
   - ref: jakobsen-introduction-to-pdes
-    loc: "10.3.2 The inhomogeneous heat equation (pp.144–146)"
+    loc: "10.3.2 The inhomogeneous heat equation (pp.144–146), 10.4 The finite Fourier transform 의 식 (374)–(376) (p.150)과 경계 자료를 빼는 방법 (pp.158–160)"
     checked: original
-    note: "출처는 끝 온도가 0 인 구간에서 뒤아멜의 원리로 계수마다의 적분을 얻고, 열원이 시각에 따르지 않으면 해가 정상해로 간다는 것을 식으로 확인한다. 이 항목의 v_k 의 식이 그것을 n 차원의 영역으로 옮긴 것이다. 존재와 유일성의 증명은 이 사이트에서 썼다."
+    note: "출처는 끝 온도가 0 인 구간에서 뒤아멜의 원리로 계수마다의 적분을 얻고, 열원이 시각에 따르지 않으면 해가 정상해로 간다는 것을 식으로 확인한다. 10.4절은 고유함수로 펼친 계수의 상미분방정식과 그 해 (376)을 일반의 영역에서 적고, 자료가 시각에 따르지 않으면 정상해를, 따르면 같은 경계값을 갖는 함수를 빼라고 한다. 세 걸음의 차례와 (3)의 식이 이것과 같다. 확인 질문 '열원 F 가 시각에 따르지 않고 f = 0, g = 0 이면 (3)에서 계수는 무엇이고 어디로 가나요?'의 계수는 출처의 식 (353)과 같은 대상이다. 존재와 유일성의 증명은 이 사이트에서 썼다."
   - ref: dionne-partial-differential-equations
-    loc: "Separation of Variables 절, 경계 온도가 시각에 따르는 예 (heat.tex:1640–1755)"
+    loc: "Separation of Variables 절, 경계 온도가 시각에 따르는 예 (heat.tex:1629–1756)"
     checked: original
-    note: "출처는 구간의 두 끝 온도를 잇는 일차함수를 빼서 경계 온도를 없애고 사인 급수의 계수마다 상미분방정식을 푼다. 둘째와 셋째 걸음이 이 방법이다. 이 항목의 예는 새로 만들었다."
+    note: "출처는 구간의 두 끝 온도를 잇는 일차함수를 빼서 경계 온도를 없애고 사인 급수의 계수마다 상미분방정식을 푼다. 둘째와 셋째 걸음이 이 방법이다. 예시 '처음부터 끝까지: 한 끝이 데워지는 막대'는 이 예와 같은 발상이고, 출처의 두 끝 온도는 t² 과 1 이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

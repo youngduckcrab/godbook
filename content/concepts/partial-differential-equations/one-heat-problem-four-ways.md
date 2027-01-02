@@ -10,9 +10,9 @@ summary: "처음에 온도가 0 인 막대의 한쪽 끝을 1 로 데우는 문�
 requires: [heat-equation-in-n-variables, maximum-principle-for-parabolic-equations, initial-value-problem-for-the-heat-equation, continuous-on-compact-is-uniformly-continuous, heat-kernel, error-function-and-step-data, interior-regularity-for-the-heat-equation, image-method-for-the-heat-equation, laplace-transform, laplace-transform-table, hyperbolic-cosine-and-sine, weierstrass-m-test, termwise-differentiation-of-series, uniform-limit-of-continuous-maps, geometric-series, bernoulli-inequality, mean-value-theorem, trigonometric-addition-formulas, theta-scheme-for-the-heat-equation, iterative-methods-examples, consequences-of-spectral-theorem, orthonormal-basis]
 sources:
   - ref: jakobsen-introduction-to-pdes
-    loc: "11.3.2절 The heat equation on a finite interval, 식 (739), (740)과 그 뒤의 문단 (pp.208–209)"
+    loc: "11.3.2절 The heat equation on a finite interval, 식 (739), (740)과 그 뒤의 문단 (pp.208–209), 10.4 The finite Fourier transform 의 경계 자료를 빼는 방법 (pp.151, 158)"
     checked: original
-    note: "가져온 것은 구간의 해를 영상의 합 (739)와 사인 급수 (740)의 두 꼴로 적고, 시각이 작을 때는 앞의 것이, 클 때는 뒤의 것이 적은 항으로 충분하다고 견주는 생각이다. 출처의 문제는 두 끝의 온도가 0 이고 처음 온도가 f 인 것이다. 한쪽 끝을 데우는 여기의 문제와 (1)–(6)의 증명, 예의 수는 이 사이트에서 썼다."
+    note: "가져온 것은 구간의 해를 영상의 합 (739)와 사인 급수 (740)의 두 꼴로 적고, 시각이 작을 때는 앞의 것이, 클 때는 뒤의 것이 적은 항으로 충분하다고 견주는 생각이다. 출처의 문제는 두 끝의 온도가 0 이고 처음 온도가 f 인 것이다. 10.4절은 경계값이 0 이 아닌 해의 고유함수 급수가 경계로 갈 때 점마다 수렴할 수 없다고 적고 정상해를 빼는 방법을 준다. 예시 '첫째 방법: 정상해를 빼고 사인으로 펼치기'는 이것과 같은 발상이다. 한쪽 끝을 데우는 여기의 문제와 (1)–(6)의 증명, 예의 수는 이 사이트에서 썼다."
 proof: full
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"

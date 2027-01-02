@@ -12,7 +12,15 @@ sources:
   - ref: dionne-partial-differential-equations
     loc: "Separation of Variables 절 (heat.tex:1062–1791), Eigenvalue Problems for the Laplacian Operator 절의 Rectangle, Disk, Ball 소절 (laplace.tex:5779–6337)"
     checked: original
-    note: "출처는 구간의 문제를 변수분리로 풀고, 원기둥과 공에서는 바탕이 되는 곱해를 적으며, 직사각형과 원판과 공에서 라플라시안의 고유함수를 변수분리로 얻는다. 절차의 틀은 이것을 따르고, 초깃값의 전개와 수렴의 증명, (5)의 두 급수는 이 사이트에서 썼다."
+    note: "출처는 구간과 정사각형의 문제를 변수분리로 풀고, 원기둥과 공에서는 바탕이 되는 곱해를 적으며, 직사각형과 원판과 공에서 라플라시안의 고유함수를 변수분리로 얻는다. 절차의 틀은 이것을 따르고, 초깃값의 전개와 수렴의 증명, (5)의 두 급수는 이 사이트에서 썼다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "10.2.2 Heat conduction in a finite rod (pp.137–138)"
+    checked: original
+    note: "출처는 구간에서 끝 온도가 0 인 문제를 변수분리로 풀어 사인 급수와 계수의 식을 얻는다. (2)의 n = 1 인 경우이다."
+  - ref: langtangen-linge-finite-difference-computing
+    loc: "3.5.7 Spherically-symmetric diffusion 의 Discretization in Cartesian coordinates 문단 (pp.302–303)"
+    checked: original
+    note: "출처는 수치 계산을 위해 v = ru 로 두어 공에서 방사형인 열방정식을 구간의 것으로 바꾼다. 예시 '처음부터 끝까지: 찬물에 넣은 공'은 같은 치환을 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
