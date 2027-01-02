@@ -18,6 +18,10 @@ sources:
     loc: "4장 2절 Theorem 2.7 (p.102), Proposition 2.9 (p.103)"
     checked: original
     note: "출처는 Theorem 2.7 에서 A_{n+1} 이 F_n-가측인 열을 predictable 이라 부르고, Proposition 2.9 의 증명에서 멈춘 과정의 증분을 F_n-가측인 지시함수와 증분의 곱으로 적는다. 이 항목은 지시함수 자리에 일반 예측가능한 열을 둔다."
+  - ref: lorig-applied-probability-and-stochastic-processes
+    loc: "6.1절 Example 6.1.1 (p.83–84)"
+    checked: original
+    note: "판마다 가진 돈을 모두 거는 사람의 재산을 다룬다. 앞의 결과만 보고 판돈을 정하고 이득을 더해 가는 것이 이 항목의 변환과 같은 상황이다. 출처는 재산의 열이 0 으로 가는 것과 기댓값이 그렇지 않은 것을 견주는 데에 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

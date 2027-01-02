@@ -13,7 +13,15 @@ sources:
   - ref: seri-analysis-on-manifolds
     loc: "Orientation on manifolds, 10-integration.tex:254–263, 358–366"
     checked: original
-    note: "실사영공간에 방향을 줄 수 있는 것이 차원이 홀수일 때라는 (6)의 첫 부분은 출처의 연습문제이고, 대척 사상을 쓰라는 힌트도 같다. 뫼비우스 띠는 254–263행의 연습문제와 같은 대상이며 거기서는 두 겹 피복을 쓰지 않는다. 두 겹 피복에 관한 (1)–(5)는 이 사이트의 명제들로 직접 구성하고 증명했다."
+    note: "실사영공간에 방향을 줄 수 있는 것이 차원이 홀수일 때라는 (6)의 첫 부분은 출처의 연습문제이고, 대척 사상을 쓰라는 힌트도 같다. 예시 '열린 뫼비우스 띠의 피복'의 뫼비우스 띠는 254–263행의 연습문제와 같은 대상이며, 그 연습문제는 차트의 방향을 비교해 푼다."
+  - ref: benedetti-differential-topology
+    loc: "2.9, Proposition 2.16, Example 2.17, p. 58–60"
+    checked: original
+    note: "접다발의 행렬식 다발에서 길이가 1인 벡터를 모아 두 겹 피복을 만든다. 연결인 다양체에 방향을 줄 수 있는 것이 이 피복이 연결이 아닐 때라는 Proposition 2.16이 (3)과 같은 내용이고, 피복의 두 성분이 두 방향에 대응한다는 말은 p. 60에 있다. 짝수 차원 실사영공간의 피복이 구면이라는 Example 2.17은 (6)에 해당한다. 이 항목은 점과 접공간의 방향의 쌍으로 피복을 만든다."
+  - ref: sadun-differential-forms
+    loc: "6장 Top cohomology, Poincare duality, and degree, 3절 Poincare duality, Exercise 6, p.55"
+    checked: original
+    note: "단일연결인 다양체에는 방향을 줄 수 있다는 사실을 덧붙여 적은 연습문제이다. (5)의 둘째 문장에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

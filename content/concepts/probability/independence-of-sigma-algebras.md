@@ -11,15 +11,15 @@ requires: [probability-space, pi-lambda-theorem, law-of-a-random-variable, sigma
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "5.2절 Definition 5.10, Remarks 5.11–5.12 (p.41), Proposition 5.20 과 그 뒤의 Consequence (p.44), Propositions 5.22–5.23 (p.45)"
+    loc: "5.1절 Definition 5.2, Remark 5.3, Proposition 5.4 (p.39); 5.2절 Definition 5.10, Remarks 5.11–5.12 (p.41), 5.2.1 Important facts (p.43–44), Proposition 5.20 과 그 뒤의 Consequence (p.44), Propositions 5.22–5.23 (p.45)"
     checked: original
-    note: "정의는 출처와 같다. 출처는 σ(X) 의 원소가 모두 {X ∈ F} 꼴이라고 적는데(p.41), 이 항목은 σ(X) 를 {X ≤ c} 꼴의 사건이 생성한 것으로 정하고 그 사실을 쓰지 않는다. 출처 Proposition 5.20 은 생성하는 집합족의 원소에서만 곱의 식을 가정한다. n ≥ 3 이면 그 가정으로는 모자라고(이 항목의 반례 '세 사건의 교집합에서만 곱의 식이 성립하는 경우'에서 집합족을 하나씩의 사건으로 잡으면 된다), 전체 집합 Ω 를 함께 넣어야 한다. 그래서 (2)의 가정을 이 항목처럼 적었다. 묶기는 출처에서 유한 개를 이웃한 것끼리 묶는 꼴(p.44)과 처음 p개와 그 뒤로 나누는 꼴(p.45)이다."
+    note: "정의는 출처와 같다. 출처는 σ(X) 의 원소가 모두 {X ∈ F} 꼴이라고 적는데(p.41), 이 항목은 σ(X) 를 {X ≤ c} 꼴의 사건이 생성한 것으로 정하고 그 사실을 쓰지 않는다. 출처 Proposition 5.20 은 생성하는 집합족의 원소에서만 곱의 식을 가정한다. n ≥ 3 이면 그 가정으로는 모자라고(이 항목의 반례 '세 사건의 교집합에서만 곱의 식이 성립하는 경우'에서 집합족을 하나씩의 사건으로 잡으면 된다), 전체 집합 Ω 를 함께 넣어야 한다. 그래서 (2)의 가정을 이 항목처럼 적었다. 묶기는 출처에서 유한 개를 이웃한 것끼리 묶는 꼴(p.44)과 처음 p개와 그 뒤로 나누는 꼴(p.45)이다. 사건의 판정 (4)는 출처 Definition 5.2(p.39)와 같은 조건이다. Proposition 5.4 는 여사건과 공집합까지 넣은 꼴이다. 분포함수로 적은 (3)의 (c)는 출처 5.2.1 의 (iii)(p.43)과 같은 조건이다. 반례 '세 사건의 교집합에서만 곱의 식이 성립하는 경우'와 '쌍마다 독립이지만 독립이 아닌 세 확률변수'는 출처 Remark 5.3(p.39)이 적는 두 주의와 같은 물음에 대한 것이다. 출처가 든 세 사건은 첫 번이 앞면, 첫 번이 뒷면, 두 번이 같은 면인 사건으로 인쇄되어 있는데, 앞의 둘이 서로소이므로 쌍마다 독립이 아니다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "2.2절 Definition 2.2.1, Example 2.2.3 (p.21), Definitions 2.2.4–2.2.5 (p.22), Theorem 2.2.10 (p.24)"
+    loc: "2.2절 Definition 2.2.1, Example 2.2.3 (p.21), Definitions 2.2.4–2.2.5 (p.22), Example 2.2.6 (p.23), Theorem 2.2.10 (p.24)"
     checked: original
     note: "출처 Theorem 2.2.10 의 1과 2의 동치가 (3)의 두 확률변수인 경우이다. 첫째 확인 질문은 출처 Example 2.2.3(p.21)과 같은 사실이다."
   - ref: mathlib4-measure-theoretic-probability
-    loc: "Probability/Independence/Basic.lean:187, 501–506, 549"
+    loc: "Probability/Independence/Basic.lean:187, 501–508, 549"
     checked: original
     note: "번호의 유한집합마다 곱의 식을 요구하는 정의와, π-계에서 확인하는 정리(549행)를 견주었다. 유한집합마다 요구하는 것은 나머지 자리에 Ω 를 넣는 것과 같다."
 status: reviewed

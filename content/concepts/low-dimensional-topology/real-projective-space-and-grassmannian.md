@@ -11,15 +11,15 @@ requires: [manifold-from-charts, smooth-map-between-abstract-manifolds, abstract
 proof: full
 sources:
   - ref: benedetti-differential-topology
-    loc: "3.3, p. 73–75"
+    loc: "3.3, p. 73–75; 6장의 (2), p. 127"
     checked: original
-    note: "출처는 부분공간을 직교사영의 행렬로 보내는 전단사로 그라스만 다양체를 대칭행렬의 공간 안에 놓고, 대칭군의 작용으로 한 점에서만 차트를 만들어 다양체임을 보인다. p. 74 에는 부분공간을 선형사상의 그래프로 보는 차트도 있다. 이 항목은 그래프의 차트로 추상 다양체를 먼저 만들고, 직교사영의 행렬은 하우스도르프와 콤팩트를 확인하는 데에 쓴다. 출처가 계산을 줄인 사상의 매끄러움은 식 B(BᵀB)⁻¹Bᵀ 에서 읽는다."
+    note: "출처는 부분공간을 직교사영의 행렬로 보내는 전단사로 그라스만 다양체를 대칭행렬의 공간 안에 놓고, 직교군 O(n)의 작용으로 한 점에서만 차트를 만들어 다양체임을 보인다. p. 74 에는 부분공간을 선형사상의 그래프로 보는 차트도 있다. 이 항목은 그래프의 차트로 추상 다양체를 먼저 만들고, 직교사영의 행렬은 하우스도르프와 콤팩트를 확인하는 데에 쓴다. 그래프에 사영의 행렬을 주는 사상을 출처는 매끄럽다고만 적고, 이 항목은 식 B(BᵀB)⁻¹Bᵀ 에서 읽는다. p. 127 은 실사영공간을 원점을 뺀 공간의 몫으로 다시 만들어 (4)의 (i)의 차트를 주고, 구면의 대척점을 붙인 공간과 같다고 적는다."
   - ref: seri-analysis-on-manifolds
     loc: "Quotient manifolds, 1-manifolds.tex:487–554"
     checked: original
     note: "실사영공간을 원점을 뺀 공간의 몫으로 정의하고 비율의 차트를 준다. 구면의 대척점을 붙인 공간과 위상동형이라는 것은 505–508행의, 콤팩트라는 것은 551–554행의 연습문제이다. 출처는 좌표의 번호를 0 부터 매긴다."
   - ref: chua-differential-geometry
-    loc: "Manifolds, dg.tex:264–266"
+    loc: "Manifolds, dg.tex:263–265"
     checked: original
     note: "실사영공간을 직선들의 집합으로 정의하고 한 좌표를 1 로 맞추는 차트를 적는다."
 status: reviewed

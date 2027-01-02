@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "(1)의 첫 주장이 출처 Theorem 3.4.3 이고 특성함수를 쓰는 길도 같다. 출처는 증명에서 셋째 절대적률이 있다고 놓았다고 스스로 적는다. 이 항목은 분산만 가정하고 특성함수 항목의 (4)의 (iii)의 어림을 쓴다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Theorem 10.1, Example 10.2 (p.61)"
+    loc: "2장 10절 Theorem 10.1, Example 10.2 (p.61)"
     checked: original
     note: "출처는 √n(평균 − 기댓값)이 분산이 σ² 인 정규분포로 수렴한다고 적고 구간의 확률로도 쓴다. 이 항목의 (2)와 (3)에 해당한다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "Probability/CentralLimitTheorem.lean:86, 131"
     checked: original
     note: "출처 86행은 기댓값 0, 분산 1 인 경우이고 131행은 표준화하지 않은 꼴이다. 131행은 분산이 0 인 경우를 함께 다룬다."
+  - ref: guney-theory-of-statistics
+    loc: "6.3절 Lemma 6.9, Theorem 6.10 (p.45)"
+    checked: original
+    note: "(1)의 첫 주장이고, 출처도 분산만 가정한다. 특성함수의 둘째 차수까지의 전개를 쓰는 것은 같고, 출처는 (1 + cₙ/n)ⁿ 의 극한을 복소로그로 구하는데 이 항목은 절댓값이 1 이하인 수들의 곱의 차를 어림한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

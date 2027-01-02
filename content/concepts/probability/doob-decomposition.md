@@ -11,9 +11,9 @@ requires: [filtration-and-martingale, martingale-transform, stopping-time-sigma-
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 2절 Theorem 2.7 (p.102), Corollary 2.8 (p.103)"
+    loc: "4장 2절 Theorem 2.7 (p.102), Corollary 2.8 (p.103); 8.2절 Theorem 8.11 의 증명 (p.122)"
     checked: original
-    note: "출처는 하방 마팅게일을 X_0 과 0 에서 시작하는 마팅게일과 커지는 예측가능한 열로 쪼갠다. 진술의 식은 X_n = X_0 + M_0 + A_n 으로 적혀 있는데 증명과 M_0 = 0 에 맞으려면 M_0 자리가 M_n 이어야 한다. 이 항목은 적분가능한 모든 적응된 열을 쪼개고 X_0 을 마팅게일 쪽에 넣으며, 조건부 기댓값의 판의 열을 주어진 것으로 둔다."
+    note: "출처는 하방 마팅게일을 X_0 과 0 에서 시작하는 마팅게일과 커지는 예측가능한 열로 쪼갠다. 진술의 식은 X_n = X_0 + M_0 + A_n 으로 적혀 있는데 증명과 M_0 = 0 에 맞으려면 M_0 자리가 M_n 이어야 한다. 이 항목은 적분가능한 모든 적응된 열을 쪼개고 X_0 을 마팅게일 쪽에 넣으며, 조건부 기댓값의 판의 열을 주어진 것으로 둔다. 독립이고 평균이 0 인 항의 합 S_n 에서 S_n² 과 분산의 합의 차가 마팅게일이라는 것은 Theorem 8.11 의 증명(p.122)에 있다. (5)의 (iii)에 해당한다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "Probability/Martingale/Centering.lean:44, 123, 153, 171, 214, 234"
     checked: original

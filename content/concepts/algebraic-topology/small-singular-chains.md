@@ -15,11 +15,11 @@ sources:
     checked: original
     note: "출처의 Theorem 11.4 는 포함이 사슬 호모토피 동치라고 진술하고, 증명(Theorem 13.5)은 순환과 그것을 경계로 갖는 사슬마다 나눌 횟수를 잡아 호몰로지의 전사와 단사를 보인다. 이 항목은 단체마다 횟수를 정해 호모토피 역 ρ 와 사슬 호모토피 D 를 만든다."
   - ref: chen-napkin
-    loc: "The long exact sequence 장, The Mayer-Vietoris sequence 절, Theorem [Open cover homology theorem], tex/homology/long-exact.tex:245"
+    loc: "The long exact sequence 장, The Mayer-Vietoris sequence 절, Theorem [Open cover homology theorem]과 Remark, tex/homology/long-exact.tex:245–259; Singular homology 장, Example [Mayer-Vietoris sequence], tex/homology/singular.tex:833–848"
     checked: original
-    note: "출처는 열린집합 둘인 경우를 증명 없이 적는다."
+    note: "출처는 열린집합 둘인 경우를 증명 없이 적고, 이어지는 Remark 에서 열린 덮개이면 몇 개이든 성립한다고 말한다. 작은 사슬의 복합체는 singular.tex:833–848 에서 정한다."
   - ref: isabelle-hol-homology
-    loc: "Simplices.thy:2246–2492 (sufficient_iterated_singular_subdivision_exists), 2640 (small_homologous_rel_relcycle_exists)"
+    loc: "Simplices.thy:2492 (sufficient_iterated_singular_subdivision_exists), 2640 (small_homologous_rel_relcycle_exists)"
     checked: original
     note: "출처는 사슬마다 나눌 횟수가 있다는 것을 보이고, 상대 순환을 작은 상대 순환으로 바꾼다."
 status: reviewed

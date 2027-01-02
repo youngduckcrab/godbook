@@ -11,13 +11,17 @@ requires: [abstract-smooth-manifold, smooth-map-between-abstract-manifolds, smoo
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "5장 De Rham Cohomology, 4절 Mayer-Vietoris Sequences 1: Statement와 5절 Proof of Mayer-Vietoris, Theorem 4.1·5.1, p.38–44"
+    loc: "5장 De Rham Cohomology, 4절 Mayer-Vietoris Sequences 1: Statement와 5절 Proof of Mayer-Vietoris, Theorem 4.1·5.1, p.38–44; 6절 Using Mayer-Vietoris, p.45"
     checked: original
-    note: "두 사상과 완전열의 진술은 p.39, 형식의 짧은 완전열은 p.40, 단위분할로 적은 연결 준동형의 식은 p.43에 있고, 부호의 약속이 이 항목과 같다. 출처는 긴 완전열을 뱀 보조정리로 직접 증명하고, 이 항목은 사슬 복합체의 긴 완전열을 인용한다."
+    note: "두 사상과 완전열의 진술, 형식의 짧은 완전열은 p.39, 그것이 완전하다는 증명은 p.40, 단위분할로 적은 연결 준동형의 식은 p.43에 있고, 부호의 약속이 이 항목과 같다. 출처는 긴 완전열을 뱀 보조정리로 직접 증명하고, 이 항목은 사슬 복합체의 긴 완전열을 인용한다. 예시 '각 형식이 연결 준동형에서 나온다'는 p.45에서 원의 1차 코호몰로지의 생성원을 연결 준동형으로 얻는 것과 같은 발상이다."
   - ref: chua-differential-geometry
-    loc: "de Rham cohomology, dg.tex:2569–2774"
+    loc: "Homological algebra and Mayer-Vietoris theorem, dg.tex:2561–2774"
     checked: original
-    note: "진술은 2675–2694행, 단위분할을 쓴 증명은 2744–2774행이다. 긴 완전열을 주는 보조정리는 증명 없이 쓴다."
+    note: "진술은 2675–2694행, 단위분할을 쓴 증명은 2744–2774행이다. 긴 완전열을 주는 보조정리는 2646–2672행에 증명 없이 적혀 있다. 완전열의 차원의 교대합이 0이라는 2592–2597행은 (7)의 (ii)에 쓰이는 사실이다."
+  - ref: petrov-essence-of-de-rham
+    loc: "3절, Theorem 3.1, p.10–11; 4절, Mayer-Vietoris, p.14–16"
+    checked: original
+    note: "진술은 p.10–11, 단위분할을 쓴 증명은 p.14–16이고 제한한 것의 차를 잡는 부호가 이 항목과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

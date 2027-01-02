@@ -13,11 +13,15 @@ sources:
   - ref: lackmann-octonionic-projective-plane
     loc: "4.1절의 호프 불변량의 설명과 Theorem 4.3 뒤의 문단, pp. 7–8"
     checked: original
-    note: "출처는 영인자 없는 실대수의 차원이 1, 2, 4, 8 뿐이라는 더 강한 사실을 애덤스의 정리에서 얻는다고 적는다. 이 항목이 증명하는 것은 차원이 2의 거듭제곱이라는 (2)까지이고, 직관의 마지막 문단이 출처의 사실을 전한다."
+    note: "출처는 애덤스의 정리에서 교대(alternative) 실나눗셈대수의 차원이 1, 2, 4, 8 뿐이라는 것을 얻고, 교대라는 가정을 빼도 참이지만 증명이 다르다며 다른 책을 가리킨다. 이 항목이 증명하는 것은 차원이 2의 거듭제곱이라는 (2)까지이고, 직관의 마지막 문단이 가정을 뺀 쪽의 사실을 전한다."
   - ref: miller-devalapurkar-algebraic-topology
     loc: "38 Applications 의 Example 38.8 과 Theorem 38.9 의 증명, p. 114"
     checked: original
     note: "실사영공간의 법 2 환과, 구면의 대척점을 지키는 사상에서 실사영공간 사이의 사상을 얻어 1차 류를 비교하는 방법의 근거이다. (1)의 증명은 이 방법을 두 실사영공간의 곱에서 나가는 사상에 쓴다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "11.5 절, Theorem 11.5.5, Theorem 11.5.6, p.259"
+    checked: original
+    note: "Theorem 11.5.5 는 소수를 법으로 하는 이항계수를 진법의 자릿수마다의 이항계수의 곱으로 적는 합동식이고, p = 2 이면 (3)이 거기서 나온다. Theorem 11.5.6 은 호프 불변량이 1 인 사상이 있으면 구면의 차원이 2의 거듭제곱이라는 것으로 (2)와 결론이 같은 꼴이며, 스틴로드 제곱으로 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -10,15 +10,15 @@ summary: 공간 X의 사슬을 부분공간 A의 사슬로 나눈 몫 복합체�
 requires: [module, singular-simplex-and-chain-complex, singular-homology, short-exact-sequence-of-chain-complexes, long-exact-homology-sequence, homotopy-of-maps, free-module-on-a-set, compact-space, direct-sum-of-modules, quotient-module, first-isomorphism-theorem-for-modules, flat-module, chain-map-and-induced-map, homotopy-invariance-of-singular-homology, chain-homotopy, five-lemma, second-and-third-isomorphism-theorems-for-modules, continuous-image-of-compact, convex-set, connected-space, cone-operator-on-convex-sets]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "8 Relative homology, Lemma 8.5–Example 8.8, pp. 22–23; 9 The homology long exact sequence, Theorem 9.1–Example 9.3, pp. 24–25, Proposition 9.6, p. 27; 36 Fundamental class, p. 107"
+    loc: "8 Relative homology, Lemma 8.5–Example 8.8, pp. 22–23; 9 The homology long exact sequence, Theorem 9.1–Proposition 9.6, pp. 24–27; 11 The Eilenberg Steenrod axioms and the locality principle, Definition 11.1, p. 30; 36 Fundamental class, p. 107"
     checked: original
-    note: "출처는 정수 계수로 S_n(X)/S_n(A)를 정의하고, 쌍의 긴 완전열을 일반적인 짧은 완전열에서 얻는다. 상대 사슬군이 자유라는 것은 단사의 분해로 말하는데, 이 항목은 A 안의 단체를 지우는 준동형으로 (1)의 동형을 적는다. 예시 '구간과 두 끝점'은 Example 9.3 의 n = 1 인 경우이다. 107쪽은 순환에 나오는 단체의 상의 합집합이 콤팩트하다는 (6)의 첫 문장을 다양체 M 의 순환에 대하여 쓴다."
+    note: "출처는 정수 계수로 S_n(X)/S_n(A)를 정의하고, 쌍의 긴 완전열을 일반적인 짧은 완전열에서 얻는다. 상대 사슬군이 자유라는 것은 단사의 분해로 말하는데, 이 항목은 A 안의 단체를 지우는 준동형으로 (1)의 동형을 적는다. 예시 '구간과 두 끝점'은 Example 9.3 의 n = 1 인 경우이다. (5)의 완전열은 25–26쪽에, 쌍의 호모토피에 대한 성질은 30쪽의 공리 목록에 있다. 107쪽은 순환에 나오는 단체의 상의 합집합이 콤팩트하다는 (6)의 첫 문장을 다양체 M 의 순환에 대하여 쓴다."
   - ref: chen-napkin
-    loc: "The long exact sequence 장, Relative homology 절, tex/homology/long-exact.tex:139–230; Excision and relative homology 장, The long exact sequences 절과 The category of pairs 절, tex/homology/excision.tex:116–240"
+    loc: "Singular homology 장, Example [Relative chain groups]와 그 뒤의 정의, tex/homology/singular.tex:806–831; The long exact sequence 장, tex/homology/long-exact.tex:100–122, 139–227, 757–775; Excision and relative homology 장, Motivation 절, tex/homology/excision.tex:33–36, The long exact sequences 절과 The category of pairs 절, tex/homology/excision.tex:116–276"
     checked: original
-    note: "출처는 쌍의 호모토피가 상대 호몰로지에 같은 사상을 준다는 것을 각기둥 작용소로 얻는다고만 적고, 세 쌍의 긴 완전열은 연습문제로 둔다. 쌍의 정의에서 두 부분공간이 공집합이 아니라고 가정하지만 이 항목은 공집합도 허용한다. (5)의 완전열은 long-exact.tex:220 의 정리에도 있다. 축약가능한 부분공간에 대한 상대 호몰로지가 축약 호몰로지와 같다는 보조정리가 (5)의 한 경우이다."
+    note: "출처는 쌍의 호모토피가 상대 호몰로지에 같은 사상을 준다는 것을 각기둥 작용소로 얻는다고만 적고, 세 쌍의 긴 완전열은 연습문제(long-exact.tex:757–775)로 둔다. 쌍의 정의에서 두 부분공간이 공집합이 아니라고 가정하지만 이 항목은 공집합도 허용한다. (5)의 완전열은 long-exact.tex:220 의 정리에도 있다. 축약가능한 부분공간에 대한 상대 호몰로지가 축약 호몰로지와 같다는 보조정리가 (5)의 한 경우이다. 예시 '구간과 두 끝점'은 excision.tex:33–36 의 물음과 같은 쌍이다. 반례 '상대 호몰로지는 몫이 아니다'의 물음은 singular.tex:824–827 에도 있고, 출처는 평면과 원을 든다."
   - ref: isabelle-hol-homology
-    loc: "Simplices.thy:321 (mod_subset), 343 (singular_relcycle), 402 (singular_relboundary), 477 (homologous_rel); Homology_Groups.thy:82 (relative_homology_group), 793·893·943 (완전성), 2187 (hom_relboundary), 1209 (iso_chain_group_sum), 1338 (homology_additivity_axiom_gen), 2232–2427 (exactness_triple)"
+    loc: "Simplices.thy:321 (mod_subset), 343 (singular_relcycle), 402 (singular_relboundary), 477 (homologous_rel); Homology_Groups.thy:82 (relative_homology_group), 793·893·943 (완전성), 1045 (homology_homotopy_axiom), 2187 (hom_relboundary), 1209 (iso_chain_group_sum), 1338 (homology_additivity_axiom_gen), 2232·2323·2427 (homology_exactness_triple_1, 2, 3)"
     checked: original
     note: "출처는 몫 복합체를 만들지 않고 X 의 사슬 가운데 상대 순환과 상대 경계를 골라 몫군을 정의한다. (1)이 두 정의가 같음을 말한다. 1338 행은 A = ∅ 인 경우의 (7)을 조각이 무한히 많을 때까지 진술하고, 단체 하나가 조각 하나에 든다는 것을 쓴다."
 status: reviewed

@@ -52,6 +52,7 @@
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 정준변환의 **생성함수**(`generating-function-of-a-canonical-transformation`)는 미분해서 사상을 정하는 함수이고 급수가 아니다.
 - 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: 그 강의의 깊이 D 인 **이진 나무**(`littlestone-dimension`)는 0/1 열마다 점을 정한 함수이고 그래프의 나무가 아니다.
 - 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: **Γ_g**(`inequalities-outside-a-small-disc` (3))는 작은 원 위의 적분이 정하는 선형 범함수이고 이웃 집합 Γ_G(v) 가 아니다.
+- 매끄러운 다양체(`smooth-manifolds.md`)와 겹치는 것: 접분포의 **잎**은 가장 큰 연결 적분다양체이고 나무의 잎(차수가 1 인 꼭짓점)이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

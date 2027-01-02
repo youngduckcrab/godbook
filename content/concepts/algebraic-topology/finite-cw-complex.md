@@ -10,11 +10,11 @@ summary: 공을 차원이 낮은 것부터 유한 개 붙여 만든 하우스도
 requires: [singular-homology-of-balls-and-spheres, hausdorff-space, continuous-map, closed-set, subspace-topology, product-topology, compact-space, unit-sphere-in-rn, interior-and-closure, homeomorphism, deformation-retraction, continuous-image-of-compact, compact-subset-of-hausdorff-is-closed, hausdorff-subspace-and-product, product-of-compact-spaces, pasting-lemma, open-or-closed-surjection-is-a-quotient-map, universal-property-of-quotient-maps, quotient-map, metric-space-is-hausdorff, continuity-of-maps-into-rn, max-metric-and-product-topology, singular-simplex-and-chain-complex, geometric-realization, realization-is-compact-hausdorff, seven-vertex-torus-complex]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "14 CW-complexes, Example 14.4–Theorem 14.8, pp. 38–39; 15 CW-complexes II, Definition 15.1–Remark 15.4, p. 40; 48 Examples of CW-complexes, Definition 48.1, p. 151"
+    loc: "14 CW-complexes, pp. 37–39 (Example 14.4, p. 38; Theorem 14.8, p. 39); 15 CW-complexes II, Definition 15.1–Remark 15.4, p. 40; 48 Examples of CW-complexes, Definition 48.1, p. 151"
     checked: original
-    note: "출처는 세포가 무한히 많은 것까지 밀어내기(pushout)로 정의하고, 하우스도르프라는 것과 유한 복합체가 콤팩트라는 것을 증명 없이 적는다. 이 항목은 세포가 유한 개일 때만 다루고, 하우스도르프를 정의에 넣어 (4)에서 세포를 붙여도 유지된다는 것을 증명한다. (2)의 합집합과 교집합은 Remark 15.4, 구면의 두 세포 구조는 40쪽 Remark 15.4 아래의 문단들, 곱의 뼈대는 151쪽에 있다."
+    note: "출처는 세포가 무한히 많은 것까지 밀어내기(pushout)로 정의하고, 하우스도르프라는 것과 유한 복합체가 콤팩트라는 것을 증명 없이 적는다. 이 항목은 세포가 유한 개일 때만 다루고, 하우스도르프를 정의에 넣어 (4)에서 세포를 붙여도 유지된다는 것을 증명한다. (2)의 합집합과 교집합은 Remark 15.4, 구면의 두 세포 구조는 40쪽 Remark 15.4 아래의 문단들, 곱의 뼈대는 151쪽에 있다. 예시 '원환면'의 세포의 수는 38쪽에서 원 두 개를 붙인 공간에 2-세포 하나를 붙여 만든 것(Example 14.6)과 같다."
   - ref: chen-napkin
-    loc: "Application of cohomology 장, tex/homology/cup-product.tex:753–765"
+    loc: "Application of cohomology 장, Cross product on cellular homology 소절, tex/homology/cup-product.tex:753–766"
     checked: original
     note: "두 CW 복합체의 곱에서 세포의 곱이 세포가 된다는 것을 증명 없이 적고, 두 선분의 곱을 예로 든다."
 status: reviewed

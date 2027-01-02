@@ -11,11 +11,11 @@ summary: 세포의 개수의 교대합이 어느 체 계수에서나 호몰로�
 requires: [field, module, finite-cw-complex, homology-of-skeleta, cellular-homology, singular-homology, homotopy-invariance-of-singular-homology, homotopy-equivalence, euler-characteristic-of-a-complex, abstract-simplicial-complex, geometric-realization, dimension-over-a-field, rank-nullity-over-a-field, covering-map, lifting-criterion, path-lifting, uniqueness-of-lifts, simply-connected-space, locally-path-connected-space, convex-set, hausdorff-space, orbit-space-examples, homology-of-projective-spaces, polygon-quotients-and-their-homology, unit-sphere-in-rn, even-and-odd]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "18 Euler characteristic and homology approximation, pp. 47–48 (Theorem 18.1, Lemma 18.2, Theorem 18.3, p. 47)"
+    loc: "18 Euler characteristic, and homology approximation, pp. 47–48 (Theorem 18.1, Lemma 18.2, Theorem 18.3, p. 47)"
     checked: original
     note: "(1)은 Theorem 18.1 과 Theorem 18.3 에 해당한다. 출처는 정수 호몰로지의 자유 계수로 진술하고, 이 항목은 체 계수의 차원으로 진술한다."
   - ref: chen-napkin
-    loc: "Bonus: Cellular homology 장, tex/homology/cellular.tex:362–430 (Euler characteristic)"
+    loc: "Bonus: Cellular homology 장, Application: Euler characteristic via Betti numbers 절, tex/homology/cellular.tex:362–429"
     checked: original
     note: "정의와 (1)의 정수 계수판, 구면·원환면·복소사영공간·클라인 병의 예가 있고, 앞의 셋은 예시 '몇 가지 공간의 오일러 지표'와 겹친다."
 status: reviewed

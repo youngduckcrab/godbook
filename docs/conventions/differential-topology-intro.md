@@ -5,14 +5,14 @@
 ## 강의 전체에서 지킨 것
 
 - 8단원 58개 항목. 분야는 low-dimensional-topology 52개, real-analysis 6개(`smooth-map-on-a-subset`, `smooth-bump-functions`, `smooth-approximation-on-compact-sets`, `slices-of-content-zero`, `sard-theorem-in-rn`, `smooth-division-lemma`). **받아들이는 사실을 새로 두지 않았고 선택 공리(가산 선택·의존 선택 포함)를 쓰지 않았다.**
-- **다양체는 모두 ℝᴺ 의 부분집합이다**(N ≥ 1). 추상적인 다양체는 없다. **공집합은 모든 m 에서 m차원 다양체**이고, 차원 0 도 다양체이다. "다양체"라고만 하면 경계가 없다. "경계가 있는 다양체"는 경계가 공집합인 것을 허락한다. 0차원 다양체의 경계는 늘 공집합이다.
+- **다양체는 모두 ℝᴺ 의 부분집합이다**(N ≥ 1). 추상적인 다양체는 이 강의에 없고 강의 '매끄러운 다양체' `abstract-smooth-manifold` 에 있다(둘의 일치는 `embedded-and-abstract-manifolds-agree`). **공집합은 모든 m 에서 m차원 다양체**이고, 차원 0 도 다양체이다. "다양체"라고만 하면 경계가 없다. "경계가 있는 다양체"는 경계가 공집합인 것을 허락한다. 0차원 다양체의 경계는 늘 공집합이다.
 - **"매끄럽다"는 모든 k 에서 k번 연속미분가능하다는 뜻**이다. 부분집합 위에서는 점마다 둘레의 열린집합까지 매끄럽게 늘릴 수 있다는 뜻이다(`smooth-map-on-a-subset`). ℝ 의 부분집합 위의 함수는 {te₁} ⊆ ℝ¹ 위의 것으로 읽는다.
 - **경계는 bdry M, 위상 경계는 ∂A** 이다. 둘이 같은 것은 차원이 N 이고 M 이 닫힌집합일 때이다(`manifold-with-boundary` (10)).
 - **국소 매개화는 m ≥ 1 에서만** 말한다(정의역이 ℝᵐ 의 열린집합). m = 0 은 항목마다 따로 정했다: 방향은 점마다 1 이나 −1, 지표는 1, 모든 점이 모스 지수 0 인 비퇴화 임계점. 이 사이트의 자연수는 1 부터이므로 "m 은 0 이상인 정수"라고 적는다.
 - **시각을 앞에 놓는다**: 매끄러운 호모토피의 정의역은 Z_M = {te₁ ⌢ x} 이다. 연속함수의 호모토피(`homotopy-of-maps`)는 X × [0, 1], 곧 시각이 뒤이다. 바꾸는 말은 `smooth-homotopy` (1).
 - **방향의 순서 약속**: 핵을 앞에(`orientation-of-a-vector-space` (6)), 바깥쪽 벡터를 앞에(`boundary-orientation`), 법벡터를 앞에(o^ν, `oriented-manifold` (6)), 시각을 앞에(`boundary-orientation` (4)). 책마다 다르므로 부호가 붙은 식을 옮길 때 다시 계산한다.
 - **콤팩트와 연결의 가정**: 두 차수는 M 이 콤팩트, P 가 공집합이 아니고 연결일 때만 정한다(M 은 공집합이어도, 연결이 아니어도 된다). 다만 경계에서 세는 보조정리(`mod-2-degree` (1)(2), `brouwer-degree` (1)(2))는 **F⁻¹(y) 가 콤팩트**이기만 하면 된다. 관 근방은 M 이 콤팩트이고 공집합이 아닐 때만 있다.
-- **증명하지 않은 것을 말하지 않는다**: 지표합 I(M) 이 오일러 지표와 같다는 일반 정리, 브라우어 차수와 사상도·감는 수를 잇는 진술, 법 2 감음수와 감는 수를 잇는 진술. 예에서 두 수를 견주는 것만 있다.
+- **증명하지 않은 것을 말하지 않는다**: 지표합 I(M) 이 오일러 지표와 같다는 일반 정리, 브라우어 차수와 사상도·감는 수를 잇는 진술, 법 2 감음수와 감는 수를 잇는 진술. 예에서 두 수를 견주는 것만 있다. 뒤의 강의에 생긴 것: I(M) 은 드람 코호몰로지로 정한 오일러 표수와 같고(매끄러운 다양체 `morse-inequalities-and-euler-characteristic` (4)), 구면의 매끄러운 사상에서 브라우어 차수는 사상도와 같으며(대수적 위상수학 `local-degree-computations` (5)), 원에서 사상도는 감는 수와 같다(`singular-homology-of-sphere-maps` (4)). 법 2 감음수와 감는 수를 잇는 진술은 여전히 없다.
 - 브라우어 고정점 정리, 짝수 차원 구면의 접벡터장, 대수학의 기본정리는 앞 강의에 다른 증명이 있다(`no-smooth-retraction-onto-the-boundary`, `brouwer-degree-applications` 가 그렇게 밝힌다).
 - 싣지 않은 것: 추상적인 다양체, 벡터 다발, 횡단성의 일반론, 보르디즘.
 
@@ -60,7 +60,7 @@
 - **단위 속력 국소 매개화**·**(q, v)의 단위 속력 최대 곡선**(`unit-speed-curves-in-a-one-manifold`): 정의역은 구간이고 경계점이 있으면 닫힌 끝을 갖는다. 그래서 국소 매개화의 정의(열린집합)와 다르다. "원"과 "호"는 `one-manifold-examples` 에서만 미분동형인 집합의 뜻이다.
 - **동질성**(`homogeneity-of-manifolds`)은 연결 다양체의 점을 옮기는 미분동형이 있다는 정리의 이름이다. 램지 이론의 "동질"(색칠)과 다르다.
 - **홀함수**(`odd-maps-have-odd-winding-number`)는 𝕊ᵏ 위에서 f(−x) = −f(x) 이다. 원 𝕋 위의 것(`odd-maps-of-circle`)과 같은 조건이다. **보르수크–울람 정리**는 일반 차원의 `borsuk-ulam-theorem` 을 가리키고, `odd-maps-of-circle` (3)은 "1차원 보르수크–울람 정리"라고 적는다(별칭은 두 항목에 다 있다).
-- **차수는 늘 앞말을 붙인다**: 브라우어 차수, 법 2 차수, 점 위의 차수. **사상도**(`degree-of-a-sphere-map`, 호몰로지로 정한 것)와 정의가 다르고 두 수를 견주지 않는다. 별칭 "Brouwer degree"는 두 항목에 다 있으므로 링크할 때 id 를 확인한다. 다항식의 차수, 꼭짓점의 차수와도 다르다.
+- **차수는 늘 앞말을 붙인다**: 브라우어 차수, 법 2 차수, 점 위의 차수. **사상도**(`degree-of-a-sphere-map`, 호몰로지로 정한 것)와 정의가 다르고 이 강의에서는 두 수를 견주지 않는다(구면의 매끄러운 사상에서 같다는 것은 대수적 위상수학 `local-degree-computations` (5)). 별칭 "Brouwer degree"는 두 항목에 다 있으므로 링크할 때 id 를 확인한다. 다항식의 차수, 꼭짓점의 차수와도 다르다.
 - **같은 방향·양의 기저·핵의 방향·직합의 방향**(`orientation-of-a-vector-space`), **연속 틀·역상의 방향·연속 단위 법벡터장**(`oriented-manifold`), **경계의 방향**. **방향을 지킨다·뒤집는다**는 동형사상·국소 매개화·미분동형에 쓴다. 곡선의 다시 매기기(`regular-reparametrization`), 입방체의 매개변수 바꾸기(`reparametrization-of-a-cube`)의 같은 말은 매개변수의 것이다. **미분동형이 아닌 사상에는 쓰지 않는다.**
 - **표준 방향**은 셋이다: ℝᵐ, m = N 인 다양체, 𝕊ⁿ. ℝ² 의 단위원의 표준 방향은 e₁ 에서 e₂ 쪽이다(반시계).
 - **가까운 정칙값**(`degree-over-a-point-of-a-compact-set`)은 y 의 둘레의 것이 아니라 **모든 x ∈ ∂D 에서** ‖y′ − y‖ < ‖f(x) − y‖ 인 정칙값이다. ∂D = ∅ 이면(D = ∅) 거리의 조건이 없다.
@@ -73,6 +73,8 @@
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 접벡터의 집합 TM(`tangent-bundle-of-a-manifold`)과 접벡터장의 적분곡선·흐름(`flow-on-a-manifold`)이 그 강의에 있다. 그 강의의 **법벡터**는 ℝᴺ 이 아니라 큰 다양체의 접공간 안에서 잡는다(`second-fundamental-form-of-a-submanifold`). **지표 형식** ℐ_γ(`second-variation-of-energy`)는 벡터장의 지표, 모스 지수와 다르다.
 - 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: **위상미분**(`topological-derivative`)은 작은 구멍을 낼 때의 변화를 크기 함수로 나눈 극한이고 미분위상과 이름만 비슷하다.
 - 함수해석(`functional-analysis.md`)과 겹치는 것: 프레드홀름 지표 ind(T)(`fredholm-operator`)는 벡터장의 영점의 지표 ind_z(v) 와 다르다.
+- 매끄러운 다양체(`smooth-manifolds.md`)와 겹치는 것: 차트로 정한 다양체와 접벡터(미분법)는 `embedded-and-abstract-manifolds-agree` 로 이 강의의 것과 같은 것이 된다. 그 강의의 **차수**(`top-cohomology-and-degree`)는 고유 사상의 것이고 콤팩트하면 이 강의의 브라우어 차수이다((4)(iii)). 경계 쪽 반공간은 그 강의에서 ℍ^m = {u₁ ≥ 0} 이다. 사드 정리의 번호 붙은 진술은 이 강의의 것(ℝᴺ 안의 다양체)뿐이다.
+- 대수적 위상수학(`algebraic-topology.md`)과 겹치는 것: **사상도**·**국소 차수** deg(f, a)(`local-degree`)와 닫힌 방향 다양체의 **차수**는 호몰로지로 정한다. 위상적으로만 구면인 부분집합의 분리 정리는 `topological-jordan-brouwer-theorem` 이다.
 
 ## 증명되어 번호로 인용하는 것
 

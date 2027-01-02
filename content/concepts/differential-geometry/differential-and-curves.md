@@ -13,11 +13,11 @@ sources:
   - ref: seri-analysis-on-manifolds
     loc: "The differential of a smooth map, 2-tangentbdl.tex:483–709; Tangent vectors as tangents to curves, 2-tangentbdl.tex:721–840; Inverse function theorem, 3-submanifolds.tex:34–37"
     checked: original
-    note: "미분의 정의 491행, 연쇄법칙 512–529행, 좌표 표현 541–557행, 곡선의 속도 731–741행, 두 속도가 같은 조건 773–778행, 모든 접벡터가 속도라는 것 784–799행, 곡선으로 계산하는 미분 819–835행이다. 곱의 접공간은 701행부터의 연습문제이다. 역함수 정리는 진술만 있다."
+    note: "미분의 정의 491행, 연쇄법칙 512–529행, 좌표 표현 541–557행, 곡선의 속도 731–750행, 두 속도가 같은 조건 773–778행, 모든 접벡터가 속도라는 것 784–799행, 곡선으로 계산하는 미분 819–835행이다. 곱의 접공간은 701행부터의 연습문제이다. 역함수 정리는 진술만 있다."
   - ref: chua-differential-geometry
-    loc: "Smooth functions and derivatives, dg.tex:437–543"
+    loc: "Smooth functions and derivatives, dg.tex:359–543"
     checked: original
-    note: "미분의 정의와 연쇄법칙의 증명이 (1)과 같다(437–467행). 좌표 표현은 519–543행이다."
+    note: "미분의 정의와 연쇄법칙의 증명이 (1)과 같다(437–467행). 좌표 표현은 519–543행이다. 곡선의 속도는 359–367행에서 함수를 곡선을 따라 미분하는 것으로, 474–479행에서 d/dt 의 상으로 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

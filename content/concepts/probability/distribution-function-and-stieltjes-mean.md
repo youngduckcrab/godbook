@@ -18,6 +18,10 @@ sources:
     loc: "Definition 3.3.7 (p.41)"
     checked: original
     note: "출처는 분포함수를 확률변수 없이 그 자체로 다루는 수렴을 여기서 정한다. 이 항목의 평균은 그런 분포함수에 쓰려고 정한 것이다."
+  - ref: guney-theory-of-statistics
+    loc: "2.2절 Theorem 2.8, Corollary 2.10, Proposition 2.11 (p.10)"
+    checked: original
+    note: "출처는 분포함수의 불연속점이 많아야 가산이라는 것을, 뛰는 크기가 1/k 보다 큰 점의 개수를 세어 보인다. (1)의 (ii)와 같은 길이다. Theorem 2.8 은 세 조건을 만족하는 함수가 모두 어떤 확률변수의 분포함수라는 것까지 적으며 (0, 1) 위의 르베그 측도를 쓴다. 이 항목의 평균은 그런 확률변수가 있는지 묻지 않는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

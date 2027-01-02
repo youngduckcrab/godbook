@@ -11,7 +11,7 @@ requires: [filtration-and-martingale, martingale-transform, probability-space, l
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 3.1절 Theorem 3.5, Remark 3.6 (p.106), Theorem 3.5 의 증명, Corollary 3.7 (p.107)"
+    loc: "4장 3.1절 Theorem 3.5 (p.106), Remark 3.6 (p.106–107), Theorem 3.5 의 증명, Corollary 3.7 (p.107)"
     checked: original
     note: "출처는 최댓값의 부등식에 지수를 곱해 적분하고 푸비니 정리로 적분의 순서를 바꾸어 증명한다. 이 항목은 점마다 성립하는 실수의 부등식 (1)에서 기댓값을 잡는 길을 쓰며 푸비니 정리를 쓰지 않는다. Corollary 3.7 은 증명이 연습으로 남아 있고 이 항목의 (4)에 해당한다."
   - ref: mathlib4-measure-theoretic-probability

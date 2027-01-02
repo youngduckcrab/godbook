@@ -16,7 +16,7 @@ sources:
     note: "Theorem 2.17 은 하나의 확률공간 위의 무한 독립열에 대하여 Dₙ 이 확률 1 로 0 으로 수렴한다고 진술하고, F 의 값을 k 등분하는 분위수를 격자로 잡아 유한 개의 점에 강한 큰 수의 법칙을 쓴다. 이 항목의 증명은 같은 격자를 쓰되, 유한 개의 점에 체비쇼프 부등식을 써서 (2)와 (3)의 부등식을 얻고 확률수렴으로 진술한다. 출처는 Dₙ 이 ε 보다 클 확률이 2exp(−2nε²) 이하라는 드보레츠키–키퍼–울포위츠 부등식도 적지만 증명하지 않으며, 이 항목은 그것을 쓰지 않는다. Exercise 2.4 는 그 부등식으로 Dₙ 이 0.02 보다 클 확률을 0.05 이하로 만드는 가장 작은 n 을 구하게 한다. 예시 '필요한 시행 횟수' 는 같은 종류의 물음에 (3)의 부등식으로 답한다."
 status: reviewed
 review_note: "2026-12-29 자기 검토와 지휘자의 확인. 독립 검토 없음"
-updated: 2026-12-29
+updated: 2027-01-02
 added: 2026-12-29
 ---
 
@@ -46,7 +46,7 @@ $$
    $$
    이다. 따라서 $D_n$은 $0$으로 확률수렴한다. 오른쪽은 $F$에 따라 달라지지 않는다.
 
-하나의 공간 위의 무한 독립열이 이 사이트의 확률공간에 없어, "확률 $1$로 수렴한다"는 강한 꼴은 진술하지 않는다.
+이 항목에서는 $n$마다 확률공간이 따로 있으므로, 하나의 공간 위의 무한 독립열에 대하여 "확률 $1$로 수렴한다"고 말하는 강한 꼴은 진술하지 않는다.
 :::
 
 :::english
@@ -74,7 +74,7 @@ The following hold.
    $$
    Hence $D_n$ converges to $0$ in probability. The right-hand side does not depend on $F$.
 
-The strong form, convergence with probability $1$, is not stated, because the probability spaces of this site carry no infinite independent sequence on a single space.
+In this entry there is a separate probability space for each $n$, so the strong form, which asserts convergence with probability $1$ for an infinite independent sequence on a single space, is not stated.
 :::
 
 ## 직관
@@ -84,6 +84,8 @@ The strong form, convergence with probability $1$, is not stated, because the pr
 무한히 많은 기준을 다룰 수 있는 것은 두 함수가 모두 단조증가이기 때문입니다. $F$의 높이를 $m$ 등분하는 자리에 표지판을 세우면, 이웃한 두 표지판 사이에서 $F$는 $1/m$ 넘게 오르지 못합니다. 표지판에서 두 함수가 가까우면, 내려가는 일이 없는 $\widehat{F}_n$도 그 사이에서 멀리 벗어나지 못합니다. 표지판은 $m - 1$개뿐이므로 점마다의 어림을 유한 번 쓰면 됩니다.
 
 $F$가 뛰는 곳은 조심해야 합니다. $F$가 한 점에서 $\tfrac15$에서 $\tfrac45$로 뛴다면 높이가 $\tfrac12$인 자리는 없고, 표지판은 뛰는 점에 섭니다. 그 바로 왼쪽에서의 높이와 그 점에서의 높이가 크게 다르므로, 표지판마다 두 높이를 모두 견주어야 합니다. $\widehat{F}_n^{-}$와 $F^{-}$가 왼쪽의 높이입니다. 표지판 하나에 사건이 두 개씩 생기는 까닭입니다.
+
+더 강한 꼴은 뒤의 강의에 있습니다. σ-대수 위의 확률공간 하나에 쌍마다 독립이고 분포함수가 모두 $F$인 확률변수의 무한열이 있으면, 그 열의 $D_n$은 확률 $1$로 $0$으로 수렴합니다([[glivenko-cantelli-almost-surely|경험분포의 거의 확실한 고른 수렴]]의 (3)). 그런 열이 있다는 것은 [[independent-sequences-with-given-laws|주어진 분포를 갖는 독립인 확률변수열]]의 (3)이 그 항목의 조건 (L)을 가정하여 증명합니다. 아래의 증명은 이 두 항목을 쓰지 않습니다.
 
 ## 증명
 

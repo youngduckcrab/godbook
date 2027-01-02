@@ -11,13 +11,13 @@ summary: 홀수 차원 구면을 유한 순환군의 회전으로 나눈 렌즈�
 requires: [module, finite-cw-complex, homology-of-skeleta, cellular-homology, cellular-boundary-formula, homology-of-projective-spaces, singular-homology-of-sphere-maps, degree-of-a-sphere-map, homotopy-invariance-of-singular-homology, covering-from-a-group-action, orbit-space-examples, sphere-is-simply-connected, fundamental-group, unit-sphere-in-rn, complex-exponential-function, roots-of-unity, integers-modulo-n, greatest-common-divisor, coprime-divides-product, coprime-to-modulus, group-action, continuous-image-of-compact, quotient-module]
 sources:
   - ref: mnev-lectures-on-torsions
-    loc: "6 Lens spaces, pp. 37–41 (Definition 6.1, p. 37; 6.2 Cellular structure, pp. 39–40; 6.3, p. 40)"
+    loc: "6 Lens spaces, pp. 37–44 (Definition 6.1, p. 37; 6.2 Cellular structure, pp. 39–40; 6.3 Homology and Reidemeister torsion, p. 40; Theorem 6.11, Example 6.12, pp. 43–44)"
     checked: original
-    note: "정의, 구면을 차원마다 세포 m 개로 나누는 법, 경계 사상과 정수 호몰로지가 모두 있다. 출처는 세포의 자연스러운 방향을 써서 경계를 적으며 예시 '3차원 렌즈공간'의 세포를 식으로 늘어놓는다. 이 항목은 사상도를 비교해 부호를 뺀 값을 증명한다."
+    note: "정의, 구면을 차원마다 세포 m 개로 나누는 법, 경계 사상과 정수 호몰로지가 모두 있다. 출처는 세포의 자연스러운 방향을 써서 경계를 적으며 예시 '3차원 렌즈공간'의 세포를 식으로 늘어놓는다. 이 항목은 사상도를 비교해 부호를 뺀 값을 증명한다. 반례 '서로소가 아니면 피복이 아니다'의 사실은 37쪽의 각주 43, 예시 'm 이 1 이나 2 인 경우'는 38쪽의 각주 44 에 있다. 반례 '호몰로지와 기본군이 같은 렌즈공간들'의 두 공간은 Example 6.12 의 것이며, 출처는 둘이 호모토피 동치가 아니라는 것까지 얻는다."
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "17 Real projective space, pp. 44–46"
+    loc: "17 Real projective space, pp. 44–46; 66 A few examples, double complexes, Dress sseq, p. 206"
     checked: original
-    note: "m = 2 인 경우에 해당하는 실사영공간의 계산이다."
+    note: "m = 2 인 경우에 해당하는 실사영공간의 계산이다. 206쪽은 q 가 모두 1 인 렌즈공간을 복소사영공간 위의 다발로 보고 스펙트럼 열로 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

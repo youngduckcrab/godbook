@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처는 위상동형인 두 닫힌집합의 여집합의 호몰로지가 같다는 것을 차원을 올려 가며 증명한다. 이 항목은 정육면체와 구면만 다루고, 정육면체를 반으로 나누는 방법과 마이어–비토리스 완전열을 쓴다."
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "38 Applications, Example 38.5, p. 112"
+    loc: "38 Applications, Theorem 38.4–Example 38.5, p. 112"
     checked: original
-    note: "출처는 평면의 경우를 알렉산더 쌍대성에서 얻는다. 이 항목은 쌍대성을 쓰지 않는다."
+    note: "출처는 유클리드 공간의 콤팩트집합의 체흐 코호몰로지와 여집합의 축약 호몰로지가 동형이라는 알렉산더 쌍대성을 적고, 평면 안의 원에 쓴다. 이 항목은 구면 안에서 말하고 쌍대성을 쓰지 않는다."
   - ref: chen-napkin
     loc: "Excision and relative homology 장, A few harder problems to think about 절, tex/homology/excision.tex:540–559"
     checked: original

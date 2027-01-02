@@ -11,13 +11,13 @@ summary: 유클리드 공간이나 구면의 열린집합에서 정한 연속함
 requires: [relative-singular-homology, local-homology-and-dimension, singular-homology-of-sphere-maps, degree-of-a-sphere-map, excision-theorem, connected-space, homeomorphism, unit-sphere-in-rn]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "10 Excision and applications, Theorem 10.8, pp. 29–30; 35 The fundamental class, Definition 35.4, p. 105"
+    loc: "10 Excision and applications, Theorem 10.8, pp. 29–30; 35 Finish off the proof of Ȟ^p excision, topological manifolds, fundamental classes, Definition 35.4, p. 105"
     checked: original
     note: "출처에는 사상도와 국소 호몰로지가 따로 나온다. 둘을 잇는 (2)의 합 공식은 이 항목에서 절제 정리와 상대 호몰로지의 직합으로 증명한다."
   - ref: chen-napkin
-    loc: "Bonus: Cellular homology 장, Degrees 절, tex/homology/cellular.tex:6–76"
+    loc: "Bonus: Cellular homology 장, Degrees 절, tex/homology/cellular.tex:6–75"
     checked: original
-    note: "출처는 구면의 자기 사상의 차수만 정하고 예를 든다. 한 점에서의 차수는 이 절에 나오지 않는다."
+    note: "출처의 이 절은 구면의 자기 사상의 사상도를 정하고 예를 든다. 예시 '두 바퀴 도는 함수'의 사상도는 출처의 예 (a)에서 k = 2 인 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

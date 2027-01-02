@@ -13,9 +13,9 @@ sources:
   - ref: miller-devalapurkar-algebraic-topology
     loc: "16 Homology of CW-complexes, pp. 41–42 (Lemma 16.2, p. 42)"
     checked: original
-    note: "출처는 정수 계수로 몫공간 X_k/X_{k−1}이 구면의 다발이라는 것을 거쳐 (2)를 얻는다. 이 항목은 몫공간을 쓰지 않고 중심을 뺀 공간과 절제로 모든 계수에서 증명하며, 부분 복합체를 지운 쌍까지 다룬다. (3)에서 A = ∅ 인 경우가 Lemma 16.2 이다. 그 보조정리에 인쇄된 조건은 두 줄이 서로 바뀌어 있어, 첫 줄의 q < k 는 q > k 로, 둘째 줄의 q > k 는 q < k 로 읽어야 한다. 같은 쪽의 보조정리 위 문단이 바른 조건으로 설명한다."
+    note: "출처는 정수 계수로 몫공간 X_k/X_{k−1}이 구면의 다발이라는 것을 거쳐 (2)를 얻는다. 42쪽은 그때 X_{k−1}이 세포의 중심을 뺀 공간의 변형 수축이라는 것을 쓴다. 이 항목은 같은 변형 수축을 쓰되 몫공간을 거치지 않고 절제로 모든 계수에서 증명하며, 부분 복합체를 지운 쌍까지 다룬다. (3)에서 A = ∅ 인 경우가 Lemma 16.2 이다. 그 보조정리에 인쇄된 조건은 두 줄이 서로 바뀌어 있어, 첫 줄의 q < k 는 q > k 로, 둘째 줄의 q > k 는 q < k 로 읽어야 한다. 같은 쪽의 보조정리 위 문단이 바른 조건으로 설명한다."
   - ref: chen-napkin
-    loc: "Bonus: Cellular homology 장, Cellular chain complex 절, Lemma [CW homology groups], tex/homology/cellular.tex:78–130"
+    loc: "Bonus: Cellular homology 장, Cellular chain complex 절, Lemma [CW homology groups], tex/homology/cellular.tex:78–132"
     checked: original
     note: "출처도 몫공간이 구면의 다발이라는 것으로 (2)를 얻고, (3)은 A = ∅ 인 경우를 세 쌍이 아니라 뼈대의 쌍의 긴 완전열로 증명한다."
 status: reviewed

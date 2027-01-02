@@ -11,13 +11,13 @@ requires: [probability-space, independence-of-sigma-algebras, law-of-a-random-va
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Theorem 5.13 (p.41–42), Remark 5.14, Corollary 5.15, Remark 5.16 (p.42)"
+    loc: "Theorem 5.13 (p.41–42), Remark 5.14, Corollary 5.15, Remark 5.16 (p.42); 5.4절 Proposition 5.25 (p.47–48), Theorem 5.26 (p.48)"
     checked: original
-    note: "출처는 곱의 기댓값을 결합분포가 곱측도라는 것과 푸비니 정리로 얻는다(p.42). 이 항목은 곱측도를 쓰지 않고 단순함수로 어림해 단조 수렴으로 얻는다. 반례 '상관없지만 독립이 아닌 두 확률변수'는 출처 Remark 5.16(p.42)과 같은 물음에 대한 것이다."
+    note: "출처는 곱의 기댓값을 결합분포가 곱측도라는 것과 푸비니 정리로 얻는다(p.42). 이 항목은 곱측도를 쓰지 않고 단순함수로 어림해 단조 수렴으로 얻는다. 반례 '상관없지만 독립이 아닌 두 확률변수'는 출처 Remark 5.16(p.42)과 같은 물음에 대한 것이다. Proposition 5.25 의 (iii)은 독립인 둘의 합의 분산이 분산의 합이라는 것이고, 둘째 확인 질문의 평균의 분산은 Theorem 5.26 의 증명(p.48)에서 쓰는 어림과 같은 계산이다."
   - ref: lorig-applied-probability-and-stochastic-processes
     loc: "2.2절 (2.1) 뒤의 식 (p.22), Definition 2.2.13 과 그 뒤 (p.24)"
     checked: original
-    note: "독립이면 곱의 기댓값이 기댓값의 곱이라는 것과, 독립이면 상관없지만 역은 성립하지 않는다는 것이 적혀 있다."
+    note: "독립이면 곱의 기댓값이 기댓값의 곱이라는 것과, 독립이면 상관없지만 역은 성립하지 않는다는 것이 적혀 있다. 분산의 식 V[aX + bY] 는 p.24 에 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

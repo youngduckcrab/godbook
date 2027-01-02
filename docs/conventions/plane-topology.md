@@ -61,6 +61,8 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: `euler-formula-for-drawings` 는 평면의 그림의 것이고, 다포체의 오일러 관계(`euler-relation-for-polytopes`)는 그림을 쓰지 않고 따로 증명한다. 벡터가 꼭짓점을 "가른다"는 값이 모두 다르다는 뜻이다(`linear-functions-separating-vertices`).
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 그 강의의 **안쪽 영역** D·**바깥쪽 영역** E(`jordan-brouwer-separation-theorem`)는 매끄러운 초곡면의 여집합의 두 성분이다(모든 n ≥ 2). ins(𝒥) 는 ℂ 의 연속인 조르당 곡선의 것이다. **안쪽 벡터·바깥쪽 벡터**(`manifold-with-boundary`)는 경계점의 접벡터의 말이다.
 - 함수해석(`functional-analysis.md`)과 겹치는 것: 콤팩트 집합을 한 번 감는 닫힌 경로열의 유한 열 𝚪 의 존재는 `cycle-around-a-compact-set` (1)이고, 바나흐 공간값 함수의 ∫_𝚪 f 는 `integral-of-a-banach-valued-function` (4)이다.
+- 측도론적 확률론(`measure-theoretic-probability.md`)과 겹치는 것: **카라테오도리 가측집합**(`caratheodory-measurable-sets`)과 측도의 확장 정리(`measure-extension-theorem`)는 쌍정칙 함수의 **카라테오도리의 연장 정리**와 다르다.
+- 대수적 위상수학(`algebraic-topology.md`)과 겹치는 것: 모든 차원의 **영역의 불변성**은 `invariance-of-domain`, 위상적인 **조르당–브라우어 분리 정리**는 `topological-jordan-brouwer-theorem` 이다. n = 2 를 인용할 때는 이 강의의 것을 쓴다.
 
 ## 증명되어 번호로 인용하는 것
 

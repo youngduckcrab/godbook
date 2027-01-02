@@ -18,6 +18,10 @@ sources:
     loc: "38 Applications, p. 114, Example 38.7"
     checked: original
     note: "ℂP² 의 컵곱으로 S³ 에서 S² 로 가는 붙임 사상이 본질적임을 보이는 예이다. 이 항목의 (2)와 (4)는 이것을 정수 하나의 계산으로 적는다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "11.5 절, Definition 11.5.1, Theorem 11.5.1, p.258, Theorem 11.5.7, p.259"
+    checked: original
+    note: "Definition 11.5.1 은 이 항목처럼 구면에 세포를 붙인 공간에서 호프 불변량을 정의한다. 생성원을 고르는 방법은 적지 않는다. 호모토피 불변성, 홀수 차원에서 0 이라는 것, 호프 사상의 불변량이 1 이라는 것은 정의 뒤의 문단에 있고 (2), (4)와 겹친다. Theorem 11.5.1 은 n 이 짝수일 때 불변량이 2 인 사상이 있다는 것으로 (5)와 같으며, 두 구면의 곱의 붙임 사상에 접는 사상을 합성한 것이라고 적고 증명은 다른 책을 가리킨다. Theorem 11.5.7 은 비고 '호프 불변량이 1 인 사상'의 애덤스의 결과이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,15 +11,15 @@ requires: [probability-space, l1-seminorm, riesz-fischer-theorem, l1-convergence
 proof: full
 sources:
   - ref: sandoval-romero-measure-and-integration
-    loc: "7.2절 Lemma 7.5 (p.199), Theorem 7.6 (p.200), Theorem 7.7 (p.202), 7.3절 Theorem 7.13 (p.206), Theorem 7.20 (p.209)"
+    loc: "7.2절 Lemma 7.5 (p.199), Theorem 7.6 (p.200), Theorem 7.7 (p.202), 7.3절 Theorem 7.13 (p.206), Theorem 7.20 (p.209–211); Exercise 7.10 (p.217), Exercises 7.24–7.25 (p.219)"
     checked: original
-    note: "(1)과 (2)의 증명은 출처와 같이 영 부등식에서 횔더, 횔더에서 민코프스키로 간다. 출처의 완비성은 일반 측도공간에서 지배 수렴으로 증명하고, 이 항목의 (4)는 확률공간이라는 것을 써서 L¹ 의 완비성과 파투 보조정리에서 끌어낸다. 반례 '확률공간이 아닌 곳에서는 (3)의 차례가 없는 경우'는 출처 Exercise 7.10(p.217)이 가리키는 ℕ 의 셈측도에서 든 것이고, p 가 1 보다 작을 때는 출처 Exercise 7.24(p.219)가 거꾸로 된 부등식을 묻는다."
+    note: "(1)과 (2)의 증명은 출처와 같이 영 부등식에서 횔더, 횔더에서 민코프스키로 간다. 출처의 완비성은 일반 측도공간에서 파투 보조정리와 지배 수렴으로 증명하고(p.210–211), 이 항목의 (4)는 확률공간이라는 것을 써서 L¹ 의 완비성과 파투 보조정리에서 끌어낸다. 반례 '확률공간이 아닌 곳에서는 (3)의 차례가 없는 경우'는 출처 Exercise 7.10(p.217)이 가리키는 ℕ 의 셈측도에서 든 것이고, p 가 1 보다 작을 때는 출처 Exercise 7.24(p.219)가 거꾸로 된 부등식을 묻는다. 반례 'p가 1보다 작으면 삼각부등식이 깨지는 경우'는 그 부등식이 등호 없이 성립하는 한 경우이고, 지수 1/2 은 출처 Exercise 7.25 도 쓴다."
   - ref: lorig-applied-probability-and-stochastic-processes
     loc: "6.2절 Definition 6.2.1 (p.84), 6.3절 Theorem 6.3.2, Corollary 6.3.3 (p.88)"
     checked: original
     note: "(3)은 출처 Corollary 6.3.3 과 같은 사실이다. 출처는 횔더 부등식을 증명 없이 적는다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "3절 (p.34–35)"
+    loc: "2장 3.1절 (p.34), 공분산의 부등식 (p.35)"
     checked: original
     note: "출처는 횔더 부등식에서 (3)과 코시–슈바르츠 부등식을 끌어낸다."
 status: reviewed

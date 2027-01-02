@@ -18,6 +18,10 @@ sources:
     loc: "8.2절, Theorem 124 와 그 뒤의 설명, pp. 115–116"
     checked: original
     note: "출처는 단체집합의 정규화한 사슬 복합체에서 곱의 사슬 복합체가 텐서곱으로 줄어든다는 것을 계산하는 알고리즘이 있다고 적고, 비순환 모형으로도 식을 얻을 수 있다고 말한다. 정규화한 복합체에서는 한쪽 합성이 항등이다. 이 항목은 정규화하지 않은 특이 사슬 복합체를 쓰므로 두 합성에 모두 사슬 호모토피가 필요하다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8.5 절, Theorem 8.5.4, Theorem 8.5.5, p.181"
+    checked: original
+    note: "Theorem 8.5.5 는 두 방향의 자연스러운 사슬 사상이 서로 사슬 호모토피 역이라는 것이고, 비순환 모형 정리(Theorem 8.5.4)에서 얻는다. 이 항목은 그 정리를 쓰지 않는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

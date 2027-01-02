@@ -11,9 +11,9 @@ summary: n차원 구면 안에서 n-1차원 구면과 위상동형인 부분집�
 requires: [module, singular-homology, unit-sphere-in-rn, homeomorphism, complements-of-balls-and-spheres, singular-homology-and-path-components, path-component, connected-component, locally-path-connected-space, boundary, relative-singular-homology, local-homology-and-dimension, jordan-curve-theorem, jordan-brouwer-separation-theorem]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "38 Applications, Example 38.5, p. 112"
+    loc: "38 Applications, Theorem 38.4–Example 38.5, p. 112"
     checked: original
-    note: "출처는 평면의 경우만 말하고 알렉산더 쌍대성에서 얻는다. 이 항목은 모든 n 에서 여집합의 호몰로지를 직접 구해 성분의 개수를 얻는다."
+    note: "출처는 알렉산더 쌍대성에서, 모든 n 에서 여집합의 0차 축약 호몰로지가 성분의 개수보다 하나 적은 생성원을 갖는 자유군이라는 것을 적고, 평면 안의 원을 예로 들어 성분이 둘임을 얻는다. 이 항목은 모든 n 에서 여집합의 호몰로지를 직접 구해 성분의 개수를 얻는다."
   - ref: isabelle-hol-homology
     loc: "Invariance_of_Domain.thy:1149–1160"
     checked: original

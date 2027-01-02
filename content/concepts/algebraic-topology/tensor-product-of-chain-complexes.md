@@ -12,11 +12,15 @@ sources:
   - ref: miller-devalapurkar-algebraic-topology
     loc: "25절, Definition 25.1 과 Corollary 25.3, p. 68; 26절의 twist map, p. 74"
     checked: original
-    note: "Definition 25.1 은 두 사슬 복합체의 텐서곱을 C_p ⊗ D_q (p + q = n)의 직합과 미분 dx ⊗ y + (−1)^p x ⊗ dy 로 정한다. 이 항목의 정의와 같고, 이 항목은 음수 차수가 영가군인 사슬 복합체만 다루어 직합이 유한하다. Corollary 25.3 은 모든 C_n 이 자유 가군인 두 사슬 복합체가 각각 R 로 가는 사상에서 호몰로지 동형이면 텐서곱도 그렇다는 것이고, (7)은 가정을 사슬 호모토피로 바꾸어 주 아이디얼 정역이 아닌 환에서도 식으로 답을 준다. 26절은 x ⊗ y 를 (−1)^{|x||y|} y ⊗ x 로 보내는 사상을 쓴다. (3)의 자리 바꿈과 같은 부호이다."
+    note: "Definition 25.1 은 두 사슬 복합체의 텐서곱을 C_p ⊗ D_q (p + q = n)의 직합과 미분 dx ⊗ y + (−1)^p x ⊗ dy 로 정한다. 이 항목의 정의와 같고, 이 항목은 음수 차수가 영가군인 사슬 복합체만 다루어 직합이 유한하다. Corollary 25.3 은 주 아이디얼 정역 위에서 모든 C_n 이 자유 가군일 때 C 와 D 가 각각 R 로 가는 호몰로지 동형을 가지면 텐서곱도 그렇다는 것이고, (7)은 가정을 사슬 호모토피로 바꾸어 주 아이디얼 정역이 아닌 환에서도 식으로 답을 준다. 26절은 x ⊗ y 를 (−1)^{|x||y|} y ⊗ x 로 보내는 사상을 쓴다. (3)의 자리 바꿈과 같은 부호이다."
   - ref: rubio-sergeraert-constructive-homological-algebra
     loc: "5.4절, Definition 59, Proposition 61, pp. 56–57"
     checked: original
     note: "Definition 59 의 부호는 이 항목의 것과 같다. Proposition 61 은 큰 사슬 복합체를 작은 사슬 복합체로 줄이는 두 자료의 텐서곱에서 사슬 호모토피를 주는 식이고, 두 사슬 복합체를 어느 순서로 줄이느냐에 따라 식이 둘이라고 적는다. (7)의 호모토피는 작은 쪽이 차수 0 의 R 하나일 때의 그 첫째 식과 같은 모양이다. 이 항목은 (2)의 일반 식에서 이것을 얻는다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8.5 절, Definition 8.5.1, p.179"
+    checked: original
+    note: "경계 사상의 부호가 이 항목의 정의와 같다. 두 순환의 텐서곱이 정하는 호몰로지류의 사상도 같은 쪽에 있으며 (6)의 준동형과 같은 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

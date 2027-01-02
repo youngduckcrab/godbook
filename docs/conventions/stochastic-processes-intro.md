@@ -138,6 +138,7 @@
 - 군 코호몰로지 입문(`group-cohomology-intro.md`)과 겹치는 것: 샤피로 보조정리의 동형 sh_Bⁿ(`shapiro-lemma`)은 경로의 이동 sh_m 과 다르다.
 - 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **출생–사망 연쇄**(`fixation-in-birth-death-chains`)는 이산시간의 흡수 연쇄이고 `birth-death-process` 는 연속시간이다.
 - 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 유한 시각의 **상방 마팅게일**은 `finite-supermartingale` 에, 무한 시각의 것은 이 강의의 `martingale-on-a-path-space` 에 있다. 전이 반군 Π_t 와 미국형 청구권의 가격 Π_t(`american-option-price`)는 글자만 같고, 대기시간 W_n 은 가격 과정 W_t, 켈리 기준의 W_n(f) 와 다르다.
+- 측도론적 확률론(`measure-theoretic-probability.md`)과 겹치는 것: 경로 공간의 마팅게일(`martingale-on-a-path-space`)과 σ-대수의 여과에 대한 마팅게일(`filtration-and-martingale`)은 정의가 다르고 그 항목 (5)가 잇는다. 𝔼(X \| Y) 는 여기서는 함수이고, 그 강의의 𝔼(X \| 𝒢) 는 **판**이 주어졌을 때만 쓴다(`conditional-expectation-given-a-sigma-algebra`).
 
 ## 증명되어 번호로 인용하는 것
 

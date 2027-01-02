@@ -10,7 +10,7 @@ summary: 모든 점이 ℝⁿ 과 위상동형인 근방을 갖는 하우스도�
 requires: [euclidean-metric-on-rn, compact-space, hausdorff-space, homeomorphism, interior-and-closure, relative-singular-homology, singular-homology-of-balls-and-spheres, module, product-topology, locally-path-connected-space, connected-component, path-component, covering-map, unit-sphere-in-rn, orbit-space-examples, continuity-of-maps-into-rn, heine-borel-in-rn, continuous-image-of-compact, compact-subset-of-hausdorff-is-closed, excision-theorem, hausdorff-subspace-and-product, rn-identifications-and-concatenation, closed-subset-of-compact, path-components-equal-components, metric-space-is-hausdorff, sphere-is-simply-connected, product-of-compact-spaces]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "30 Poincaré duality, Definition 30.1, p. 86; 35 Topological manifolds, Definition 35.1, Example 35.2, p. 104, Warning 35.3, pp. 104–105, Definition 35.4, p. 105"
+    loc: "30 Surfaces and nondegenerate symmetric bilinear forms, Definition 30.1, p. 86; 35절(Finish off the proof of Ȟ^p excision, topological manifolds, fundamental classes), Definition 35.1, Example 35.2, p. 104, Warning 35.3, pp. 104–105, Definition 35.4, p. 105"
     checked: original
     note: "정의와 공집합이 모든 n 에서 n차원이라는 것은 출처의 것이다. 출처는 정의 뒤에 가산 기저와 좋은 덮개가 있다는 가정을 더하고 이 가정을 강의 내내 쓴다. 이 항목은 두 가정을 두지 않는다. (2)의 계산은 Definition 35.4 의 설명에 있다. (1), (3)–(6)의 증명은 정의에서 직접 썼다. 출처는 구면을 예로 들기만 하므로 (7)의 차트도 직접 적었다."
 status: reviewed

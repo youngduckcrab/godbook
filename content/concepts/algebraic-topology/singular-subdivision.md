@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 $ 가 이 항목의 Sd 이고, 정의와 (1)의 귀납은 출처의 것이다. 출처의 T_k 는 ($^{k−1} + … + 1)T 이고 이 항목의 T_m 은 T 를 나중에 쓰는 T(Sd^{m−1} + … + i)이다. 어느 쪽도 같은 경계의 식을 만족하지만, 작은 특이 사슬 정리에서 뒤의 순서가 필요하다. Lemma 13.1 은 아핀 단체의 지름이 꼭짓점 사이의 거리의 최댓값이라는 것을 따로 증명하지 않고 쓴다."
   - ref: isabelle-hol-homology
-    loc: "Simplices.thy:1399 (simplicial_subdivision), 1491 (chain_boundary_simplicial_subdivision), 1520 (지름), 1686 (singular_subdivision), 1740 (자연성), 1875 (chain_boundary_singular_subdivision), 1952 (subd), 2113 (chain_homotopic_singular_subdivision)"
+    loc: "Simplices.thy:1409 (simplicial_subdivision), 1491 (chain_boundary_simplicial_subdivision), 1520 (simplicial_subdivision_shrinks), 1686 (singular_subdivision), 1740 (자연성), 1875 (chain_boundary_singular_subdivision), 1918 (subd), 1952 (subd 의 경계), 2113 (chain_homotopic_singular_subdivision)"
     checked: original
-    note: "출처도 아핀 단체의 사슬에서 먼저 세분을 정의하고 특이 사슬로 옮긴다. 1952 행의 subd 가 이 항목의 T 에 해당한다."
+    note: "출처도 아핀 단체의 사슬에서 먼저 세분을 정의하고 특이 사슬로 옮긴다. 1918 행의 subd 가 이 항목의 T 에 해당하고, 1952 행이 그 경계의 식이다. 1520 행은 (3)과 같은 비율 p/(p+1)을 지름이 아니라 좌표 하나하나의 차이에 대하여 말한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

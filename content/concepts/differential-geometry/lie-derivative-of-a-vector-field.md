@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "정의 1296–1301행, [X, Y]와 같다는 것 1303–1327행이다. 출처는 완비 벡터장에서 정의하고 함수에 대한 차분으로 증명한다. 이 항목은 완비를 가정하지 않고 차트에서 계산한다."
   - ref: seri-analysis-on-manifolds
-    loc: "Normal forms, 4-vectorfields.tex:814–833"
+    loc: "Normal forms, 4-vectorfields.tex:797–861"
     checked: original
-    note: "(2)에 해당하는 식을 괄호가 0 인 경우에 계산한다. 흐름을 e^{tX}로 쓴다."
+    note: "(1)에 해당하는 식은 797–803행의 연습문제이다. (2)에 해당하는 식은 괄호가 0 인 경우에 818–830행에서 계산하고, 일반의 꼴은 849–861행의 연습문제에 적혀 있다. 흐름을 e^{tX}로 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

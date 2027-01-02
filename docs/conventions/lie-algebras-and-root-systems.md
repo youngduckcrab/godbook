@@ -80,6 +80,7 @@
 - **L 의 근계, L 의 딘킨 도형, L 의 형**은 `conjugacy-of-maximal-toral-subalgebras` 뒤에만 쓴다. 그 앞에서는 "𝔱 에 관한 L 의 근계"라 한다. "형"은 평면과 공간의 대칭의 회전극의 형과 다르다.
 - 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: 그 강의의 **Q 의 근**·**양근**(`positive-roots-as-vectors-with-tits-form-one`)은 ℤ^{Q₀} 의 벡터이고 `tits-form-of-dynkin-quivers` 의 φ 가 근계의 원소로 옮긴다. **딘킨 퀴버**는 A, D, E 형뿐이고 화살표는 긴 근과 짧은 근을 나타내지 않는다. m_ij 는 화살표의 수이다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 켤레 시각의 **겹수**(`conjugate-points-along-a-geodesic`)는 야코비 장의 공간의 차원이고 딘킨 도형의 변의 겹수와 다르다.
+- 매끄러운 다양체(`smooth-manifolds.md`)와 겹치는 것: 리 군의 리 대수 𝔤 는 실수 위의 것이다(`lie-group`). 단일연결인 리 군에서는 리 대수 준동형이 군의 준동형으로 올라간다(`lifting-lie-algebra-homomorphisms` (2)).
 
 ## 증명되어 번호로 인용하는 것
 

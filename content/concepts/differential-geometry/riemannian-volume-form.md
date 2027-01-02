@@ -11,13 +11,17 @@ requires: [integral-of-a-form-on-a-manifold, stokes-theorem-on-a-manifold, abstr
 proof: full
 sources:
   - ref: chua-differential-geometry
-    loc: "dg.tex:2955–2986"
+    loc: "Integration, dg.tex:2955–2985"
     checked: original
     note: "방향과 계량이 정하는 부피형식의 정의와 존재, 유일성이다. 출처는 직교화한 벡터장을 국소적으로 만들어 붙이고, 여기서는 차트의 식으로 바로 정한다."
   - ref: seri-analysis-on-manifolds
-    loc: "Divergence with respect to a volume form, 10-integration.tex:621–658, 706–726"
+    loc: "Divergence with respect to a volume form; Stokes' Theorem, 10-integration.tex:621–658, 706–726"
     checked: original
     note: "부피형식에 대한 발산의 정의와 차트의 식, 흐름이 부피형식을 보존하는 조건이 621–658행, 발산 정리와 단위법벡터로 쓴 꼴이 706–726행이다. 출처는 발산을 리 미분으로 정의하고 법벡터의 꼴은 유클리드 공간의 영역에서 적는다. 여기서는 경계에서도 뜻이 있게 끼워 넣기의 외미분으로 정의하고 모든 리만 계량에서 적는다."
+  - ref: rossetti-differentiable-manifolds
+    loc: "Riemannian Metric and the Hodge-⋆ Operator, Differentiable Manifolds.tex:3691–3696, 3726–3766"
+    checked: original
+    note: "계량의 존재가 (1)에, 정규직교기저에 1을 주는 형식과 그것을 일반의 기저에서 그람 행렬식의 제곱근으로 적은 식이 (2)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

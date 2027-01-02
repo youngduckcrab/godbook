@@ -11,17 +11,17 @@ requires: [integral-of-a-form-on-a-manifold, abstract-manifold-with-boundary, ab
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Stokes' Theorem, 10-integration.tex:660–917"
+    loc: "Stokes' Theorem, 10-integration.tex:660–917; Integrals on manifolds, 10-integration.tex:519–525"
     checked: original
-    note: "정리 667–674행, 증명 749–829행, 경계가 없는 경우 679–686행, 닫힌 형식 688–695행이다. 출처의 반공간은 마지막 좌표가 0 이상인 쪽이므로 부호의 계산은 첫 좌표에 맞추어 다시 했다. (6)은 902–905행의 정리를 ℝⁿ의 부분다양체에서 방향이 있는 콤팩트 다양체로 넓힌 것이고 증명의 생각은 그 연습문제의 것이다. 열린구간의 반례는 737–747행과 같고, 고리의 예는 846–874행의 것에서 반지름을 일반으로 바꾼 것이다."
+    note: "정리 667–674행, 증명 749–829행, 경계가 없는 경우 679–686행, 닫힌 형식 688–695행이다. 출처의 반공간은 마지막 좌표가 0 이상인 쪽이므로 부호의 계산은 첫 좌표에 맞추어 다시 했다. (3)의 구간 자신인 경우는 519–525행의 예이다. (6)은 902–905행의 정리를 ℝⁿ의 부분다양체에서 방향이 있는 콤팩트 다양체로 넓힌 것이고 증명의 생각은 그 연습문제의 것이며, 예시 '원판으로 늘릴 수 없는 사상'도 892–917행과 같은 발상이다. 반례 '받침이 콤팩트하지 않으면'은 737–747행과 같은 예이고, 예시 '고리와 각도 형식'은 846–874행의 것에서 반지름을 일반으로 바꾼 것이다."
   - ref: chua-differential-geometry
     loc: "Stokes Theorem, dg.tex:3102–3185"
     checked: original
     note: "반공간에서 먼저 증명하고 차트와 단위분할로 옮긴다. 여기서는 형식을 먼저 단위분할로 나눈 뒤 반공간으로 옮겼다."
   - ref: sadun-differential-forms
-    loc: "2장 Stokes' Theorem, 2절 Theorem 2.1, p.14; 연습문제 9, p.16"
+    loc: "2장 Stokes' Theorem, 2절 Theorem 2.1, p.14–15; Exercise 3과 9, p.16"
     checked: original
-    note: "콤팩트 다양체의 스토크스 정리와, 호모토픽한 두 사상으로 당긴 닫힌 형식의 적분이 같다는 연습문제이다. 뒤의 것이 (7)과 같은 주장이고, 여기서는 매끄러운 호모토피를 가정한다."
+    note: "콤팩트 다양체의 스토크스 정리와, 호모토픽한 두 사상으로 당긴 닫힌 형식의 적분이 같다는 Exercise 9이다. 뒤의 것이 (7)과 같은 주장이고, 여기서는 매끄러운 호모토피를 가정한다. 곡선의 경우를 미적분의 기본정리와 잇는 Exercise 3은 (3)과 같은 발상이다. p.15의 반직선의 예는 반례 '받침이 콤팩트하지 않으면'과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

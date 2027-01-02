@@ -11,9 +11,9 @@ requires: [density-on-a-finite-subalgebra, probability-space, generated-sigma-al
 proof: full
 sources:
   - ref: mathlib4-measure-theoretic-probability
-    loc: "Probability/Kernel/Disintegration/Density.lean:42–71"
+    loc: "Probability/Kernel/Disintegration/Density.lean:44–74"
     checked: original
-    note: "라이브러리의 설명은 가산 개로 생성된 σ-대수에서 점점 잘게 나눈 유한 분할의 비를 만들고, 유계인 마팅게일이라는 것과 둡의 L¹ 수렴 정리에서 극한을 얻는 길을 적는다. 이 항목은 같은 비를 쓰되 마팅게일 정리를 쓰지 않는다. 에너지가 단조증가하고 유계라는 것에서 수렴을 얻고, 극한을 잡는 부분수열의 번호를 가장 작은 번호로 정한다."
+    note: "라이브러리의 설명은 가산 개로 생성된 σ-대수에서 점점 잘게 나눈 유한 분할의 비를 만들고, 유계인 마팅게일이라는 것과 두브의 L¹ 수렴 정리에서 극한을 얻는 길을 적는다. 이 항목은 같은 비를 쓰되 마팅게일 정리를 쓰지 않는다. 에너지가 단조증가하고 유계라는 것에서 수렴을 얻고, 극한을 잡는 부분수열의 번호를 가장 작은 번호로 정한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

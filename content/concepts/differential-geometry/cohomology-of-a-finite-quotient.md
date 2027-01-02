@@ -18,6 +18,10 @@ sources:
     loc: "De Rham cohomology, 9-cohomology.tex:25–40"
     checked: original
     note: "코호몰로지와 당김이 유도하는 사상의 정의이다. 이 항목의 불변인 류는 작용의 당김이 유도하는 사상들로 정한다."
+  - ref: benedetti-differential-topology
+    loc: "12.5, p. 219; 14.5, p. 242"
+    checked: original
+    note: "대척 사상을 반사 n + 1개의 합성으로 보아 차수 (−1)ⁿ⁺¹을 얻는 p. 219의 계산은 (3)과 같은 내용이다. p. 242는 실사영공간의 오일러–푸앵카레 지표를 구하며, 그 값은 (4)에서 얻는 차원의 교대합과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

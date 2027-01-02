@@ -11,13 +11,17 @@ requires: [tangent-space-as-derivations, differential-and-curves, manifold-from-
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "The tangent bundle, 2-tangentbdl.tex:842–930"
+    loc: "The tangent bundle, 2-tangentbdl.tex:842–936"
     checked: original
-    note: "정의 849–855행, 2차원 배의 매끄러운 구조와 사영의 매끄러움 871–928행이다. (1)의 차트가 같다. 여접다발은 6-cotangentbdl.tex 에서 벡터 다발의 일반론을 세운 뒤에 다룬다."
+    note: "정의 849–855행, 차원이 두 배인 매끄러운 구조와 사영의 매끄러움 871–928행이다. (1)의 차트가 같다. (2)의 매끄러움은 932–936행의 연습문제이다. 여접다발은 6-cotangentbdl.tex 에서 벡터 다발의 일반론을 세운 뒤에 다룬다. 평행화 가능하다는 말은 5-vectorbdl.tex:57 에서 접다발이 자명하다는 뜻으로 정한다."
   - ref: chua-differential-geometry
     loc: "The tangent bundle, dg.tex:837–928"
     checked: original
-    note: "접다발을 877–894행에서 정의한다."
+    note: "접다발을 877–894행에서 정의한다. 단면이 매끄러운 것을 성분으로 판정하는 것과 (2)의 매끄러움은 914–926행의 설명에 있다."
+  - ref: benedetti-differential-topology
+    loc: "2.9, p. 58"
+    checked: original
+    note: "유클리드 공간 안의 다양체에서, 점마다 기저가 되는 단면들이 있는 것을 평행화 가능하다고 하고 그것이 접다발이 곱이 되는 것과 같음을 적는다. (5)와 같은 내용이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

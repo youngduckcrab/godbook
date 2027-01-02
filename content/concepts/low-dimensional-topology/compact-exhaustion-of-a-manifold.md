@@ -19,9 +19,13 @@ sources:
     checked: original
     note: "출처는 콤팩트한 경우만 증명하고 일반의 경우에는 둘째 가산이라는 성질이 든다고만 적는다(684행)."
   - ref: rossetti-differentiable-manifolds
-    loc: "Differentiable Manifolds.tex:545–552, 2746–2760"
+    loc: "Differentiable Manifolds.tex:545–551, 2745–2758"
     checked: original
     note: "콤팩트 소진과 파라콤팩트의 정의, 다양체가 둘을 갖는다는 진술이 있고 증명은 생략되어 있다."
+  - ref: benedetti-differential-topology
+    loc: "Remark 1.15, p. 37"
+    checked: original
+    note: "유클리드 공간의 열린집합의 열린 덮개에 대하여, 그것을 세분하는 국소 유한한 공의 덮개로서 더 작은 공들도 덮는 것이 있다고 증명 없이 적는다. (4)와 같은 꼴의 사실이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

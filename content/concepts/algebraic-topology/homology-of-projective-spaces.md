@@ -11,11 +11,11 @@ summary: 실사영공간에 차원마다 하나씩, 복소사영공간에 짝수
 requires: [module, finite-cw-complex, homology-of-skeleta, cellular-homology, cellular-boundary-formula, singular-homology-of-sphere-maps, degree-of-a-sphere-map, degree-of-reflections-and-antipodal-map, orbit-space-examples, unit-sphere-in-rn, complex-field, complex-conjugate, modulus-of-complex-number, equivalence-relation, quotient-topology, quotient-map-and-quotient-space, hausdorff-space, compact-space, continuous-image-of-compact, homeomorphism, homeomorphism-examples, integers-modulo-n, quotient-module, chain-complex]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "16 Homology of CW-complexes, p. 44 (Example 16.5); 17 Real projective space, pp. 44–46 (Proposition 17.1, p. 46)"
+    loc: "15 CW-complexes II, p. 41; 16 Homology of CW-complexes, p. 44 (Example 16.5); 17 Real projective space, pp. 44–46 (Proposition 17.1, p. 46); 19 Coefficients, pp. 50–51"
     checked: original
-    note: "(3)의 정수 계수와 계수 2의 결과는 Proposition 17.1 과 그 앞뒤의 것이고, (5)의 정수 계수의 결과는 Example 16.5 의 것이다. 출처는 경계 사상의 계수를 구면의 사상도로 구하며, 이 항목은 표준 생성원을 두 반구의 류로 써서 구한다."
+    note: "실사영공간의 세포 구조는 41쪽에 있다. (3)의 정수 계수의 결과는 Proposition 17.1, 계수 2의 결과와 반례 '계수를 바꾸면 사라지는 류'의 2 가 가역인 경우는 50–51쪽의 것이고, (5)의 정수 계수의 결과는 Example 16.5 의 것이다. 출처는 경계 사상의 계수를 구면의 사상도로 구하며, 이 항목은 표준 생성원을 두 반구의 류로 써서 구한다."
   - ref: chen-napkin
-    loc: "Bonus: Cellular homology 장, A few harder problems to think about 절, tex/homology/cellular.tex:651–660, 718–760"
+    loc: "Bonus: Cellular homology 장, A few harder problems to think about 절, tex/homology/cellular.tex:652–666, 716–734"
     checked: original
     note: "두 사영공간의 정수 호몰로지가 연습문제로 있다."
 status: reviewed

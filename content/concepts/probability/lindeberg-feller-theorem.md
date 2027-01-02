@@ -11,13 +11,21 @@ requires: [levy-continuity-theorem, characteristic-function-of-a-distribution, w
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Theorem 10.3 (p.61)"
+    loc: "2장 10절 Theorem 10.3 (p.61)"
     checked: original
-    note: "출처 Theorem 10.3 은 분포가 같지 않은 독립인 확률변수의 합에 대한 정리이고 증명은 적지 않는다. 인쇄된 가정은 2 + δ 차 절대적률의 상한이 유한하고 분산의 급수가 수렴한다는 것이다(PDF 그림으로 Σσ_j² < ∞ 를 확인). 이 가정으로는 결론이 나오지 않는다. X_1 이 1 과 −1 을 확률 1/2 씩 갖고 나머지가 모두 0 이면 가정이 성립하는데 표준화한 합은 늘 X_1 이다. 이 항목은 출처의 가정 대신 린데베르그 조건을 쓴다."
+    note: "출처 Theorem 10.3 은 분포가 같지 않은 독립인 확률변수의 합에 대한 정리이고 증명은 적지 않는다. 인쇄된 가정은 2 + δ 차 절대적률의 상한이 유한하고 분산의 급수 Σσ_j² 이 수렴한다는 것이다. 이 가정으로는 결론이 나오지 않는다. X_1 이 1 과 −1 을 확률 1/2 씩 갖고 나머지가 모두 0 이면 가정이 성립하는데 표준화한 합은 늘 X_1 이다. 이 항목은 출처의 가정 대신 린데베르그 조건을 쓴다."
   - ref: lorig-applied-probability-and-stochastic-processes
     loc: "Theorem 3.4.3 (p.43)"
     checked: original
     note: "출처는 분포가 같은 경우를 특성함수로 증명한다. 이 항목의 (2)는 같은 길을 항마다 분포가 다른 배열에 쓴 것이다."
+  - ref: guney-theory-of-statistics
+    loc: "6.3절 Theorem 6.11 (p.45–46)"
+    checked: original
+    note: "(3)에서 린데베르그 조건으로부터 분포수렴을 얻는 쪽이다. 분산의 최댓값이 0 으로 간다는 것, 항마다의 특성함수의 어림, 곱의 차를 합으로 누르는 부등식을 차례로 쓰는 길이 같다. 거꾸로 가는 쪽은 이 정리의 진술에 들어 있지 않다."
+  - ref: coelho-mathfinlib
+    loc: "MathFinLib/Probability/Laws/LindebergCLT.lean, norm_charFun_map_sub_le (70행), tendstoInDistribution_sum_of_lindeberg (139행)"
+    checked: original
+    note: "행마다 확률공간이 달라도 되는 배열에서 린데베르그 조건으로부터 분포수렴을 얻는다. 평균의 합과 분산의 합이 수렴하기만 하면 되고 극한의 분산이 0 인 경우도 넣는다. 70행은 항 하나의 특성함수를 분산과 큰 값의 몫으로 어림하는 부등식으로, (2)의 증명이 항마다 쓰는 어림과 같은 종류이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

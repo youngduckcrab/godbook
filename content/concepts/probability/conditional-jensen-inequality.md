@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "옌센 부등식은 출처에서 진술하고 증명은 연습으로 남긴다. 이 항목의 증명은 받침 직선을 식으로 정해 가산 개로 줄이는 길이다. 출처의 진술은 (3)에 해당하고, (2)는 볼록함수에 넣은 확률변수의 판을 쓰지 않는 꼴이다. L² 에서 출처는 사영을 정의로 삼고(p.82) 가장 좋은 근사라고 적는다(p.90). 이 항목은 판에서 시작해 (5)로 가장 좋은 근사임을 증명한다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "2.3절 Theorem 2.3.4 (p.27), 2.4절 Exercise 2.2 (p.34)"
+    loc: "2.3절 L² 의 해석 (p.26), Theorem 2.3.4 (p.27), 2.5절 Exercise 2.2 (p.34)"
     checked: original
-    note: "Theorem 2.3.4 는 옌센 부등식을 증명 없이 적는다. Exercise 2.2 는 Y − E[Y|G] 의 분산이 Y − X(X 는 G-가측)의 분산 이하임을 보이라는 문제이다. 이 항목의 (5)는 분산 대신 제곱의 기댓값으로 적는다."
+    note: "Theorem 2.3.4 는 옌센 부등식을 증명 없이 적는다. Exercise 2.2 는 Y − E[Y|G] 의 분산이 Y − X(X 는 G-가측)의 분산 이하임을 보이라는 문제이다. 이 항목의 (5)는 분산 대신 제곱의 기댓값으로 적는다. X − E[X|G] 가 G-가측인 확률변수와 직교한다는 것에서 조건부 기댓값을 L² 의 사영으로 읽는 설명은 p.26 에 있다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "MeasureTheory/Function/ConditionalExpectation/CondJensen.lean:163–170"
     checked: original

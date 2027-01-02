@@ -11,13 +11,17 @@ requires: [abstract-smooth-manifold, smooth-map-between-abstract-manifolds, comp
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Manifolds with boundary, 1-manifolds.tex:950–1090; Orientation on manifolds, 10-integration.tex:289–311"
+    loc: "Manifolds with boundary, 1-manifolds.tex:942–1163; Orientation on manifolds, 10-integration.tex:289–311"
     checked: original
-    note: "반공간의 열린집합을 상으로 갖는 차트로 정의하고, 경계가 차트에 따르지 않음을 역함수 정리로 보이는 것이 같다. 출처의 반공간은 마지막 좌표가 0 이상인 쪽이고 여기서는 첫째 좌표가 0 이상인 쪽이다. 바깥쪽 벡터장을 단위분할로 만드는 것은 10-integration.tex:303–311행과 같은 방법이며, 출처는 경계 위에서만 만들고 여기서는 다양체 전체 위에 만든다. 닫힌구간의 예도 출처에 있다."
+    note: "반공간의 열린집합을 상으로 갖는 차트로 정의하고(956–1003행), 경계가 차트에 따르지 않음을 역함수 정리로 보이는 것(1005–1044행)이 같다. 출처의 반공간은 마지막 좌표가 0 이상인 쪽이고 여기서는 첫째 좌표가 0 이상인 쪽이다. 미분동형이 경계를 경계로 보내는 것은 1047–1063행, 경계와 그 나머지가 다양체라는 것은 1085–1116행이다. 바깥쪽 벡터장을 단위분할로 만드는 것은 10-integration.tex:303–311행과 같은 방법이며, 출처는 경계 위에서만 만들고 여기서는 다양체 전체 위에 만든다. 예시 '닫힌구간'은 1069–1079행의 예와, 예시 '닫힌 공과 원기둥'의 닫힌 공은 1155–1163행의 연습문제와 같은 대상이다."
   - ref: chua-differential-geometry
-    loc: "dg.tex:2989–3074"
+    loc: "Stokes Theorem, dg.tex:2989–3073"
     checked: original
-    note: "경계가 있는 다양체, 경계점에서의 접공간의 기저, 바깥쪽 벡터를 정의하는 곳이다. 반공간은 마지막 좌표로 정한다."
+    note: "경계가 있는 다양체, 경계점에서의 접공간의 기저, 바깥쪽 벡터를 정의하는 곳이다. 반공간은 마지막 좌표로 정한다. 경계와 그 나머지가 다양체라는 것은 3013–3018행, 닫힌 공의 예는 3020–3022행에 있다. 3024행의 정사각형은 반례 '꼭짓점이 있는 사분면'과 같은 발상의 예이다."
+  - ref: benedetti-differential-topology
+    loc: "2.10, Lemma 2.22, Lemma 2.23, p. 61"
+    checked: original
+    note: "유클리드 공간에 놓인 다양체에서 경계가 있는 다양체의 경계와 그 나머지, 함수가 0 이상인 쪽이 경계가 있는 다양체라는 것을 다룬다. 뒤의 것이 (6)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

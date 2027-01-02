@@ -11,13 +11,17 @@ requires: [vector-field-as-derivation, submanifold-of-an-abstract-manifold, cons
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "The precise definition of a foliation, appendices.tex:33–56"
+    loc: "Foliations and Distributions · Frobenius Theorem, appendices.tex:33–88"
     checked: original
     note: "출처는 점마다 차원이 달라도 되는 것을 접분포라 하고(33–36행) 뒤에서 차원이 일정한 것만 다룬다(38–40행). 이 항목은 처음부터 차원이 일정한 것만 접분포라 한다. 대합적이라는 정의는 54–56행, 적분다양체와 평평한 차트는 42–45행이다. 적분다양체가 있으면 대합적이라는 것은 62–68행의 명제이다. 예시 'z = x² + y² + c 꼴의 곡면'과 반례 '대합적이 아닌 평면장'의 접분포는 77–88행의 연습문제에 있는 것과 같다."
   - ref: alexandrino-bettiol-lie-groups
     loc: "Definition A.14–A.16, p. 114–115"
     checked: original
     note: "접분포와 대합적이라는 정의는 Definition A.14이다. 평평한 차트의 판은 Definition A.16에서 엽층의 잎에 대하여 정한다."
+  - ref: chua-differential-geometry
+    loc: "Submanifolds, dg.tex:746–748"
+    checked: original
+    note: "원환면에서 기울기가 무리수인 직선이 잠긴 부분다양체이지만 부분다양체가 아니라는 예이다. 예시 '원환면의 기울어진 직선'과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -13,11 +13,11 @@ sources:
   - ref: seri-analysis-on-manifolds
     loc: "Inverse function theorem, 3-submanifolds.tex:72–191; Embeddings, submersions and immersions, 3-submanifolds.tex:199–319"
     checked: original
-    note: "(1)은 72–191행의 정리와 증명을 따른다. 출처는 계수가 모든 점에서 일정하다고 가정하고, 이 항목은 p 의 근방에서만 가정한다. 잠김·잠수·매장의 정의는 206–213행, 국소 매장은 301–303행, 콤팩트하면 단사 잠김이 매장이라는 것은 312–318행의 연습문제이다."
+    note: "(1)은 72–191행의 정리와 증명을 따른다. 출처는 계수가 모든 점에서 일정하다고 가정하고, 이 항목은 p 의 근방에서만 가정한다. 잠김·잠수·매장의 정의는 206–213행, 국소 매장은 301–303행, 콤팩트하면 단사 잠김이 매장이라는 것은 312–318행의 연습문제이고, 그 둘째 물음이 콤팩트하지 않을 때 매장이 아닌 단사 잠김의 예를 찾는 것이다. 반례 '단사 잠김이 매장이 아닌 경우'가 그런 예이다."
   - ref: chua-differential-geometry
-    loc: "Submanifolds, dg.tex:761–793"
+    loc: "Submanifolds, dg.tex:735–793"
     checked: original
-    note: "잠수의 국소 꼴에 해당하는 계산이 정칙값의 역상의 증명 안에 있다."
+    note: "잠수의 국소 꼴에 해당하는 계산이 정칙값의 역상의 증명 안에 있다(761–793행). 735–744행의 8자 곡선은 반례 '단사 잠김이 매장이 아닌 경우'와 같은 종류의 예이다."
   - ref: benedetti-differential-topology
     loc: "Theorem 1.5, p. 25"
     checked: original

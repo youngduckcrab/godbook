@@ -13,7 +13,7 @@ sources:
   - ref: miller-devalapurkar-algebraic-topology
     loc: "14 CW-complexes, 첫 문단, p. 37"
     checked: original
-    note: "출처의 이 문단은 단체 복합체가 공간을 나타내는 한 방법이라고만 말하고 그 호몰로지를 다루지 않는다. 진술과 증명은 이 강의의 절제 정리와 앞 강의의 단체 근사로 새로 쓴 것이다."
+    note: "출처의 이 문단은 단체 복합체가 공간을 나타내는 한 방법이며, 만들 때 조합적인 고르기를 많이 해야 한다고 말한다. (2)와 (4)의 증명은 이 강의의 절제 정리와 앞 강의의 단체 근사를 써서 적었다."
   - ref: isabelle-hol-homology
     loc: "Simplices.thy:1017–1065"
     checked: original

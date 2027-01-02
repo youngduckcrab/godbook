@@ -11,13 +11,13 @@ requires: [constant-rank-theorem, differential-and-curves, tangent-space-as-deri
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Embeddings, submersions and immersions, 3-submanifolds.tex:266–480"
+    loc: "Embeddings, submersions and immersions, 3-submanifolds.tex:266–526"
     checked: original
-    note: "출처는 부분다양체를 포함사상이 매장인 다양체로 정의하고(266–269행) 조각 차트를 그 성질로 증명한다(321–345행). 이 항목은 조각 차트를 정의로 삼고 (1)과 (3)으로 두 정의가 같음을 보인다. 그 거꾸로는 347행의 연습문제이다. 정칙값의 역상은 376–393행, 그 접공간은 463–479행이다."
+    note: "출처는 부분다양체를 포함사상이 매장인 다양체로 정의하고(266–269행) 조각 차트를 그 성질로 증명한다(321–345행). 이 항목은 조각 차트를 정의로 삼고 (1)과 (3)으로 두 정의가 같음을 보인다. 그 거꾸로는 347행의 연습문제이다. 정칙값의 역상은 376–393행, 그 접공간은 463–479행이다. 예시 '구면과 직교군'은 438–441행과 481–498행의 구면, 509–526행의 O(n)에 있다."
   - ref: chua-differential-geometry
-    loc: "Submanifolds, dg.tex:683–830"
+    loc: "Submanifolds, dg.tex:688–834"
     checked: original
-    note: "조각 차트를 정의로 삼는 것이 같고(691–698행), 부분다양체의 구조와 포함사상은 700–729행이다. 잠긴 부분다양체 731–733행, 8자 곡선 735행부터, 원환면의 무리수 기울기 직선 746행부터, 정칙값의 역상 757–793행이다."
+    note: "조각 차트를 정의로 삼는 것이 같고(691–698행), 부분다양체의 구조와 포함사상은 700–729행이다. 잠긴 부분다양체 731–733행, 8자 곡선 735행부터, 원환면의 무리수 기울기 직선 746행부터, 정칙값의 역상 757–793행이다. 예시 '구면과 직교군'은 795–834행의 두 예와 같은 대상이고 같은 사상을 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

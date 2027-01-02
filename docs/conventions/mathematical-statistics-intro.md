@@ -123,6 +123,7 @@
 - 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: 그 강의의 **위험**(`supervised-learning-problem`)은 자료분포에서의 손실의 기댓값이고 베이즈 위험·최대 위험과 다르다. **가설**은 입력에서 라벨로 가는 함수, **베이즈 분류기**는 사전밀도를 쓰지 않는 분류기, **편향**(`bias-variance-decomposition`)은 평균 예측과 회귀함수의 차이다. 리지 추정량 b_g(`ridge-risk-with-fixed-design`)는 이 강의의 선형모형 위에 있다.
 - 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 통계량의 **평균벡터와 공분산행렬**(`linear-model-and-least-squares`)은 모수 θ 마다의 것이고, 수익의 공분산행렬 𝖢(`portfolio-mean-and-variance`)는 확률공간 하나의 것이다. **위험측도**(`coherent-risk-measure`)는 손실 벡터에 실수를 정하는 함수이고 이 강의의 위험이 아니다. **완비 시장**(`replication-and-completeness`)은 완비 통계량과, 민감도의 이름 **감마**와 CAPM 의 **베타**(`capm-equation`)는 감마분포·베타분포와 관계없다. 𝒢(S) 와 할인 이득의 공간 𝒢 도 다르다.
 - 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: ∫_U, **상자마다 적분가능**, **뺄 수 있는 집합**을 그대로 쓴다. 그 강의의 **무시할 수 있는 집합**(`multiplication-operators-on-l2-of-an-open-set`)이 여기의 상자마다 영집합이다. 그 강의의 **시험함수**는 콤팩트 집합 밖에서 0 인 C¹ 함수이고, **단면** 𝗌^j_t u 는 함수가 아니라 𝐋² 의 원소이다.
+- 측도론적 확률론(`measure-theoretic-probability.md`)과 겹치는 것: 경험분포함수가 거의 확실히 고르게 수렴한다는 것은 `glivenko-cantelli-almost-surely` 이고 여기의 `glivenko-cantelli-theorem` 은 확률수렴 꼴이다. **우도비 마팅게일**의 Z_n(`likelihood-ratio-martingale`)은 𝓕_n 위의 밀도이고 LR(x), Λ 와 다르다. 실수값 확률변수의 조건부 분포함수는 `regular-conditional-distribution-function` 에 있다.
 
 ## 증명되어 번호로 인용하는 것
 

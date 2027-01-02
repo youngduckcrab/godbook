@@ -13,7 +13,15 @@ sources:
   - ref: mathlib4-measure-theoretic-probability
     loc: "Probability/Kernel/Disintegration/Density.lean:57–67, 100–102"
     checked: original
-    note: "라이브러리는 핵 두 개의 밀도를 만들면서 유한 분할의 조각마다 두 측도의 비를 값으로 하는 함수 densityProcess 를 쓴다. 이 항목의 h_F 는 핵이 아니라 측도 하나에 대한 같은 비이고, 확률이 0 인 조각에서는 0 으로 정한다. 라이브러리는 이 함수열의 수렴을 마팅게일 수렴 정리에서 얻는다. 이 항목의 (3)은 그 정리를 쓰지 않으려고 제곱의 기댓값을 견주는 길로 간 것이다."
+    note: "라이브러리는 핵 두 개의 밀도를 만들면서 유한 분할의 조각마다 두 측도의 비를 값으로 하는 함수 densityProcess 를 쓴다. 이 항목의 h_F 는 핵이 아니라 측도 하나에 대한 같은 비이고, 확률이 0 인 조각에서는 0 으로 정한다. 라이브러리는 이 함수열의 수렴을 마팅게일 수렴 정리에서 얻는다. 이 항목의 (3)은 그 정리를 쓰지 않고 제곱의 기댓값을 견준다."
+  - ref: sandoval-romero-measure-and-integration
+    loc: "2.6절 Exercise 2.9 (p.52)"
+    checked: original
+    note: "집합 N개와 그 여집합을 하나씩 골라 만든 교집합으로 집합대수를 적고, 원소가 많아야 2^{2^N} 개임을 보이라는 문제이다. 이 항목의 (1)의 원자가 그 교집합 가운데 공집합이 아닌 것이다."
+  - ref: moshayedi-lectures-on-probability-theory
+    loc: "3장 2.2절 (2.1), Remark 2.4, Definition 2.5, Remark 2.6 (p.81)"
+    checked: original
+    note: "값이 가산 개인 확률변수가 주어졌을 때의 조건부 기댓값을, 확률이 양수인 값에서는 그 조각 위의 평균으로, 확률이 0 인 값에서는 약속으로 0 으로 정한다. h_F 도 조각마다 비를 값으로 하고 확률이 0 인 원자에서 0 으로 정한다. 첫째 확인 질문은 출처 Remark 2.4 와 같은 물음이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -17,6 +17,10 @@ sources:
     loc: "8.2절, Theorem 124 와 그 뒤의 설명, pp. 115–116"
     checked: original
     note: "출처는 단체집합의 정규화한 사슬 복합체에서 같은 두 사상을 쓰고, 섞기 사상의 값의 항의 개수가 이항계수라는 것을 적는다. 이 두 쪽에는 두 사상의 식과 증명을 적지 않고 다른 문헌을 가리킨다. 이 항목은 정규화하지 않은 특이 사슬 복합체에서 쓰므로 (7)에 꼭짓점이 겹친 항이 남는다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8.5 절, Theorem 8.5.7, p.182; 11.10 절, Definition 11.10.4, pp.276–277"
+    checked: original
+    note: "Theorem 8.5.7 은 이 항목의 알렉산더–휘트니 사상과 같은 식을 적고 자연스러운 사슬 사상이라고 말하며 증명은 적지 않는다. Definition 11.10.4 는 정규화한 사슬 복합체에서 두 사상과 사슬 호모토피를 식으로 적는다. 섞기의 부호를 치환의 부호로 적는 것이 넓이로 적는 이 항목과 다르다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

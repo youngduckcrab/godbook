@@ -13,11 +13,11 @@ sources:
   - ref: alexandrino-bettiol-lie-groups
     loc: "Definition A.15, p. 114–115, Theorem A.18, p. 115"
     checked: original
-    note: "출처는 대합적인 접분포에 접하는 엽층이 꼭 하나 있고 그 잎이 모두 준매장(quasi-embedded)이라고 진술만 하고 증명하지 않는다. 이 항목의 초기 성질이 그 준매장이다. 증명은 여기서 쓴다. 예시 '잠수의 올'의 엽층은 p. 115 에 예로 있다."
+    note: "출처는 대합적인 접분포에 접하는 엽층이 꼭 하나 있고 그 잎이 모두 준매장(quasi-embedded)이라고 진술만 하고 증명하지 않는다. 이 항목의 초기 성질이 그 준매장이다. 예시 '잠수의 올'의 엽층은 p. 115 에 예로 있다."
   - ref: seri-analysis-on-manifolds
-    loc: "The precise definition of a foliation, appendices.tex:14–17, 46"
+    loc: "Foliations and Distributions, appendices.tex:15–17, 41–46"
     checked: original
-    note: "출처는 엽층을 평평한 차트가 있는 연결인 잠긴 부분다양체들의 모임으로 정의하고(15–17행), 접분포가 적분 가능하면 최대 적분다양체들로 나뉜다고 적는다(46행)."
+    note: "출처는 엽층을 평평한 차트가 있는 연결인 잠긴 부분다양체들의 모임으로 정의하고(15–17행), 접분포가 적분 가능하면 최대 적분다양체들로 나뉜다고 적는다(46행). 벡터장의 적분곡선이 1차원인 경우라는 설명이 41행에 있고, 예시 '벡터장의 궤도'가 그 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

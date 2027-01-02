@@ -11,13 +11,13 @@ requires: [conditional-expectation-given-a-sigma-algebra, conditional-jensen-ine
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "3장 2.3절 Theorem 2.10 (p.82); 3장 4절 Remark 4.2 (p.89), 4.1.2 (p.90)"
+    loc: "2장 2.4절 Proposition 2.2 (p.33–34); 3장 2.2절 Definition 2.5, Remark 2.6 (p.81), 2.3절 Theorem 2.10, Remark 2.14 (p.82); 3장 4절 Remark 4.2 (p.89), Remark 4.5, 4.1.2 (p.90)"
     checked: original
-    note: "출처는 σ(Y₁, …, Y_p)-가측인 확률변수가 ϕ(Y₁, …, Y_p) 꼴이라는 것을 써서 조건부 기댓값을 확률변수의 함수로 적는다(p.90). 이 항목은 분포 쪽에서 함수 g 를 먼저 만들고 g(X) 가 판임을 확인하며, 가측인 확률변수를 X 의 함수로 쓰는 것은 거의 확실한 꼴로 (3)에 둔다."
+    note: "출처는 σ(Y₁, …, Y_p)-가측인 확률변수가 ϕ(Y₁, …, Y_p) 꼴이라는 것을 써서 조건부 기댓값을 확률변수의 함수로 적는다(p.90). 이 항목은 분포 쪽에서 함수 g 를 먼저 만들고 g(X) 가 판임을 확인하며, 가측인 확률변수를 X 의 함수로 쓰는 것은 거의 확실한 꼴로 (3)에 둔다. (4)는 출처 Definition 2.5(p.81)와 같은 꼴이다. 예시 '부호를 잃어버린 경우'는 출처 Remark 4.2(p.89)와 같은 발상이다. 출처는 정규분포를 따르는 Z 와 |Z| 에서 조건부 기댓값이 0 임을 적는다. 반례 '한 점에서의 값을 말할 수 없는 경우'는 출처 Remark 4.5(p.90)가 적는 기호 E[h(X) | Y = y] 의 문제와 같은 물음이다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "2.4절 Exercise 2.6 (p.34)"
+    loc: "2.3절 (2.2) (p.26), Example 2.3.2 (p.26–27); 2.5절 Exercise 2.6 (p.34)"
     checked: original
-    note: "h(X, Y) 와 f(X) 의 차의 제곱의 기댓값을 가장 작게 하는 함수 f 가 조건부 기댓값임을 변분으로 보이라는 문제이다. 이 항목의 (5)에 해당한다."
+    note: "(2.2)는 E[X|Y] 를 ψ(y) = E[X|Y = y] 에 Y 를 넣은 것으로 적는다. Exercise 2.6 은 h(X, Y) 와 f(X) 의 차의 제곱의 기댓값을 가장 작게 하는 함수 f 가 조건부 기댓값임을 변분으로 보이라는 문제이다. 이 항목의 (5)에 해당한다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "MeasureTheory/Function/FactorsThrough.lean:52–56"
     checked: original

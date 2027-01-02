@@ -11,17 +11,17 @@ requires: [abstract-smooth-manifold, abstract-oriented-manifold, differential-fo
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "6장 Top cohomology, Poincare duality, and degree, 3절 Poincare duality, Theorem 3.1과 Corollary 3.2, p.54–55"
+    loc: "6장 Top cohomology, Poincare duality, and degree, 3절 Poincare duality, Theorem 3.1과 Corollary 3.2, Exercise 2–6, p.54–56"
     checked: original
-    note: "(2)는 Theorem 3.1, 차원의 대칭은 Corollary 3.2이다. 출처는 증명을 줄거리로만 적고, 볼록한 조각의 경우, 사상이 완전열과 부호까지 바뀌는 것, 귀납의 마무리를 Exercise 3–5로 남긴다. 이 항목은 그 셋을 채우고 부호를 적는다. (5)는 p.55의 Exercise 6과 이어진 p.55–56의 글과 관련이 있다."
+    note: "(2)는 Theorem 3.1, (3)의 (i)의 차원의 대칭은 Corollary 3.2이고, 짝짓기가 류에 정해진다는 것은 Exercise 2이다. 출처는 증명을 줄거리로 적는다. 좌표 조각의 경우는 6장의 Theorem 1.1로 말하고, 다섯 보조정리와 콤팩트한 받침의 완전열, 두 완전열 사이의 사각형이 부호까지 바뀌는 것을 Exercise 3–5로 남긴다. 이 항목은 이것을 채우고 부호를 적는다. (5)는 단일연결이면 1차와 n − 1차 코호몰로지가 0이라는 Exercise 6과, 단일연결인 3차원 다양체의 코호몰로지가 구면의 것과 같다는 p.55–56의 글과 같은 논법이다."
   - ref: petrov-essence-of-de-rham
     loc: "3절, Theorem 3.3, p.13; 4절, Poincaré Duality, p.17"
     checked: original
-    note: "진술은 Theorem 3.3이고, p.17은 두 공간이 유한차원이 되는 가정과 쌍선형 짝짓기를 말로 적고 증명은 다른 책을 가리킨다."
+    note: "진술은 Theorem 3.3이고, p.17은 두 공간이 유한차원이 되는 가정과 쌍선형 짝짓기를 말로 적고 증명은 다른 책을 가리킨다. p.13에는 두 코호몰로지의 자리를 바꾼 꼴이 늘 성립하지는 않는다는 말이 있고, 반례 '유한한 덮개가 없을 때'의 끝과 같은 내용이다."
   - ref: rossetti-differentiable-manifolds
-    loc: "Poincaré Duality, Differentiable Manifolds.tex:3621–3676"
+    loc: "Poincaré Duality, Differentiable Manifolds.tex:3621–3676; Compactly Supported Cohomology, Differentiable Manifolds.tex:3543–3549"
     checked: original
-    note: "3661행부터 정리와 증명의 생각이 있다."
+    note: "정리는 3661–3673행이고, 3674–3676행이 좋은 덮개의 귀납과 다섯 보조정리를 쓰는 증명의 생각을 적는다. 연결이고 콤팩트하지 않은 다양체의 최고 차수 코호몰로지가 0이라는 (4)는 3546행에 사실로 적혀 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -10,17 +10,17 @@ summary: 특이 사슬 복합체의 호몰로지로 위상공간의 호몰로지
 requires: [module, singular-simplex-and-chain-complex, chain-complex, chain-map-and-induced-map, internal-direct-sum-of-submodules, homeomorphism, convex-set, connected-space]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "1 Introduction: singular simplices and chains, Definition 1.7, p. 6; 2 More about homology, p. 8; 5 Homotopy, star-shaped regions, p. 13"
+    loc: "1 Introduction: singular simplices and chains, Definition 1.7, p. 6; 2 More about homology, pp. 8–9; 5 Homotopy, star-shaped regions, p. 13; 11 The Eilenberg Steenrod axioms and the locality principle, pp. 30–31"
     checked: original
-    note: "출처는 8쪽에서 공집합과 한 점의 호몰로지를 계산한다. (3)의 계산이 이것이다. 축약 호몰로지는 13쪽에서 한 점으로 가는 사상의 핵으로 정의하고, 사슬 복합체의 −1차에 정수를 덧붙여 공집합에도 넓혀 −1차 호몰로지가 생기게 한다. 이 항목은 같은 덧붙임을 쓰되 공집합에는 축약 호몰로지를 두지 않는다."
+    note: "출처는 8쪽에서 공집합과 한 점의 호몰로지를 계산한다. (3)의 계산이 이것이다. 연속함수가 호몰로지에 준동형을 준다는 것은 8–9쪽에 있다. (5)는 30–31쪽이 'Milnor axiom'이라 부르는, 서로소 합집합의 호몰로지가 직합이라는 성질에서 조각이 둘인 경우이다. 축약 호몰로지는 13쪽에서 한 점으로 가는 사상의 핵으로 정의하고, 사슬 복합체의 −1차에 정수를 덧붙여 공집합에도 넓혀 −1차 호몰로지가 생기게 한다. 이 항목은 같은 덧붙임을 쓰되 공집합에는 축약 호몰로지를 두지 않는다."
   - ref: chen-napkin
-    loc: "Singular homology 장, The singular homology groups 절, tex/homology/singular.tex:127–240; More examples of chain complexes 절, Example [Reduced homology groups], tex/homology/singular.tex:736–796"
+    loc: "Singular homology 장, The singular homology groups 절, tex/homology/singular.tex:127–240; More examples of chain complexes 절, Example [Reduced homology groups], tex/homology/singular.tex:736–797"
     checked: original
     note: "출처의 축약 호몰로지도 −1차에 정수를 덧붙인 복합체의 호몰로지이고, 공집합이 아닌 공간에서 정의한다."
   - ref: isabelle-hol-homology
-    loc: "Homology_Groups.thy:705 (hom_induced_id), 709 (hom_induced_compose), 1016 (homology_dimension_axiom), 1338 (homology_additivity_axiom_gen), 1845 (homeomorphic_space_imp_isomorphic_homology_groups)"
+    loc: "Homology_Groups.thy:705 (hom_induced_id), 709 (hom_induced_compose), 1016 (homology_dimension_axiom), 1338 (homology_additivity_axiom_gen), 1534 (homology_additivity_axiom), 1845 (homeomorphic_space_imp_isomorphic_homology_groups)"
     checked: original
-    note: "1338 행의 가법성은 서로소인 열린집합이 얼마든지 많은 경우까지 다룬다. (5)는 두 개인 경우이다."
+    note: "1534 행의 가법성은 서로소인 열린집합이 얼마든지 많은 경우까지 다루고, (5)는 두 개인 경우이다. 1338 행은 조각이 열려 있다는 가정 대신, 조각과 만나는 콤팩트한 경로연결 집합이 그 조각에 든다는 가정으로 같은 결론을 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

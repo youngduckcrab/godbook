@@ -11,9 +11,9 @@ requires: [set-operations, family-of-sets, sequence-of-sets, sigma-algebra, gene
 proof: full
 sources:
   - ref: sandoval-romero-measure-and-integration
-    loc: "2.5절 Dynkin classes, Definition 2.44, Definition 2.48 (p.47), Propositions 2.49–2.51 (p.48), Theorem 2.55 (p.49), Lemmas 2.56–2.58, Corollary 2.59 (p.50), Exercise 2.38 (p.57); 4.4절 Uniqueness of measures, Theorem 4.36, Example 4.37 (p.110), Theorem 4.38 (p.111)"
+    loc: "2.5절 Dynkin classes, Definition 2.44, Definition 2.48 (p.47), Proposition 2.49, Example 2.50 (p.48), Proposition 2.51 (p.48–49), Theorem 2.55 (p.49), Lemmas 2.56–2.58, Corollary 2.59 (p.50), Exercises 2.37–2.38 (p.57); 4.4절 Uniqueness of measures, Theorem 4.36, Example 4.37 (p.110), Theorem 4.38 (p.111)"
     checked: original
-    note: "출처의 λ-계는 포함된 것의 차와 증가하는 합집합에 닫혀 있다는 조건으로 정하고(Definition 2.48), 이 항목은 여집합과 서로소인 합집합으로 정해 그 두 성질을 (1)의 (i)에서 끌어낸다. 두 정의를 견주는 것은 출처의 Exercise 2.38 이기도 하다. (2)의 증명은 출처 p.49–50 과 같은 길이다. 출처의 π-계는 공집합이 아닌 집합족이고, 이 항목은 빈 집합족도 허용한다. 유일성 (4)에서 출처는 생성한 σ-대수를 K_j 로 줄인 것이 줄인 집합족으로 생성된다는 것을 쓰고, 이 항목은 측도를 K_j 로 축약해 (3)을 바로 쓴다. 반례 '동전 두 개의 두 확률: π-계가 아닌 집합족에서만 같은 경우'는 출처 Example 4.37(p.110)과 같은 생각으로, 두 원소씩 묶은 집합에서는 같고 전체에서는 다른 두 측도를 네 점 위에 만든 것이다."
+    note: "출처의 λ-계는 포함된 것의 차와 증가하는 합집합에 닫혀 있다는 조건으로 정하고(Definition 2.48), 이 항목은 여집합과 서로소인 합집합으로 정해 그 두 성질을 (1)의 (i)에서 끌어낸다. 두 정의를 견주는 것은 출처의 Exercise 2.38 이기도 하다. (2)의 증명은 출처 p.49–50 과 같은 길이다. 출처의 π-계는 공집합이 아닌 집합족이고, 이 항목은 빈 집합족도 허용한다. 유일성 (4)에서 출처는 생성한 σ-대수를 K_j 로 줄인 것이 줄인 집합족으로 생성된다는 것을 쓰고, 이 항목은 측도를 K_j 로 축약해 (3)을 바로 쓴다. 반례 '동전 두 개의 두 확률: π-계가 아닌 집합족에서만 같은 경우'는 출처 Example 4.37(p.110)과 같은 생각으로, 두 원소씩 묶은 집합에서는 같고 전체에서는 다른 두 측도를 네 점 위에 만든 것이다. 예시 '반직선의 값으로 정해지는 ℝ 위의 확률'의 π-계는 출처 Exercise 2.37 의 P₁ 과 같고, 둘째 확인 질문의 집합족은 출처 Example 2.50(p.48)의 것과 같다."
   - ref: moshayedi-lectures-on-probability-theory
     loc: "Theorem 9.4, Corollary 9.5 (p.158)"
     checked: original

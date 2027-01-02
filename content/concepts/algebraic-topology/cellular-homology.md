@@ -11,13 +11,13 @@ summary: 유한 CW 복합체의 이웃한 뼈대의 상대 호몰로지를 이�
 requires: [module, finite-cw-complex, homology-of-skeleta, relative-singular-homology, chain-complex, chain-map-and-induced-map, exact-sequence-of-modules, independence-and-basis-of-modules, euclidean-domain, submodules-of-free-module-over-euclidean-domain, singular-homology-of-balls-and-spheres, singular-homology-of-sphere-maps, singular-and-simplicial-homology-agree, singular-homology, singular-simplex-and-chain-complex, boundary-map, chain-group, first-isomorphism-theorem-for-modules]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "16 Homology of CW-complexes, pp. 43–44 (Theorem 16.3, Corollary 16.4, p. 44)"
+    loc: "16 Homology of CW-complexes, pp. 42–44 (Definition 16.1, p. 42; Theorem 16.3, Corollary 16.4, p. 44); 18 Euler characteristic, and homology approximation, p. 48"
     checked: original
-    note: "(1)과 (2)는 43쪽의 그림을 따라가는 증명과 같은 줄거리이고, (3)은 Theorem 16.3 의 자연성, (4)의 (iii)은 Corollary 16.4 의 경우를 포함한다. 출처의 진술은 정수 계수이고 X 하나에 대한 것이다."
+    note: "(1)과 (2)는 43쪽의 그림을 따라가는 증명과 같은 줄거리이고, (3)은 Theorem 16.3 의 자연성, (4)의 (iii)은 Corollary 16.4 의 경우를 포함한다. 출처의 진술은 정수 계수이고 X 하나에 대한 것이다. 확인 질문 '세포의 수의 하한'과 같은 하한을 48쪽이 꼬임까지 넣어 적는다."
   - ref: chen-napkin
-    loc: "Bonus: Cellular homology 장, Cellular chain complex 절, tex/homology/cellular.tex:130–210; A few harder problems to think about 절, tex/homology/cellular.tex:692–718"
+    loc: "Bonus: Cellular homology 장, Cellular chain complex 절, tex/homology/cellular.tex:134–210; Digression: why are the homology groups equal? 절, tex/homology/cellular.tex:212–360; A few harder problems to think about 절, tex/homology/cellular.tex:690–714"
     checked: original
-    note: "출처는 (2)를 증명 없이 진술하고 연습문제로 돌리며, 그 풀이는 2차의 경우를 쓴다."
+    note: "출처는 (2)를 증명 없이 진술하고 연습문제로 돌리며, 그 풀이는 2차의 경우를 쓴다. 212–360 행은 두 호몰로지가 같은 까닭을 1차의 그림으로 설명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

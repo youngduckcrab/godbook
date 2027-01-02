@@ -11,13 +11,21 @@ requires: [module, independence-and-basis-of-modules, exterior-algebra, exterior
 proof: full
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "29 Cup product, continued 의 Example 29.3, Corollary 29.4, p. 85"
+    loc: "29 Cup product, continued 의 Example 29.3, Corollary 29.4, p. 85; 30절의 Example 30.3, p. 87"
     checked: original
-    note: "(2)의 (i)–(iii)은 출처의 Example 29.3, (2)의 (iv)는 Corollary 29.4 이고 증명도 같다. 출처는 정수 계수에서 적고, 이 항목은 아무 가환환에서 적는다. (3)의 쐐기공간은 같은 쪽에 나온다. 출처는 가장 높은 차수에서 동형을 유도하는 사상이 있다는 것으로 두 공간을 구별하고, 이 항목은 쐐기공간에서 양의 차수의 곱이 모두 0 이라는 것으로 구별한다."
+    note: "(2)의 (i)–(iii)은 출처의 Example 29.3, (2)의 (iv)는 Corollary 29.4 이고 증명도 같다. 출처는 정수 계수에서 적고, 이 항목은 아무 가환환에서 적는다. (3)의 쐐기공간은 같은 쪽에 나온다. 출처는 가장 높은 차수에서 동형을 유도하는 사상이 있다는 것으로 두 공간을 구별하고, 이 항목은 쐐기공간에서 양의 차수의 곱이 모두 0 이라는 것으로 구별한다. Example 30.3 은 법 2 계수에서 2차원 원환면의 1차 류의 곱을 적으며, (1)에서 n = 2, R = ℤ₂ 인 경우와 같다."
   - ref: chen-napkin
-    loc: "Application of cohomology 장의 예 Cohomology of torus, tex/homology/cup-product.tex:394–408"
+    loc: "Application of cohomology 장의 예 Cohomology of torus, tex/homology/cup-product.tex:394–408, ℂP² 와 쐐기공간의 비교 587–616, 두 구면의 곱 963–977, 장 끝의 문제 1029–1043"
     checked: original
-    note: "출처는 2차원 원환면의 정수 계수 환을 증명 없이 적는다. (1)에서 n = 2, R = ℤ 인 경우와 같다."
+    note: "출처는 2차원 원환면의 정수 계수 환을 증명 없이 적는다. (1)에서 n = 2, R = ℤ 인 경우와 같다. 963–977행은 (2)의 (i), (ii)에서 p = 2, q = 4 인 경우이다. 587–616행은 차수마다 같은 코호몰로지를 갖는 ℂP² 와 S² ∨ S⁴ 를 2차 류의 제곱으로 구별하며, 쐐기공간에서 제곱이 0 이라는 것을 쓰는 점이 (3)의 (ii)와 같다. 장 끝의 문제는 두 구면의 쐐기공간이 두 구면의 곱의 변형 수축이 아니라는 것을 환으로 보이는 것이다."
+  - ref: postol-algebraic-topology-for-data-scientists
+    loc: "8.3 절, Example 8.3.2, pp.175–176; 8.6 절, Example 8.6.1, p.184"
+    checked: original
+    note: "Example 8.3.2 는 원 둘과 2차원 구면의 쐐기공간을 2차원 원환면과 코호몰로지 환으로 구별하며, (3)의 (ii)에서 p = q = 1 인 경우이다. 원환면의 환의 계산은 다른 책을 가리킨다. Example 8.6.1 은 정수 계수에서 (2)의 (i)과 같다."
+  - ref: martelli-geometric-topology
+    loc: "6.5.2. The torus, Proposition 6.5.3, p.186"
+    checked: original
+    note: "2차원 원환면의 방향을 지키는 미분동형사상을 동위를 빼고 세면 행렬식이 1 인 2 × 2 정수 행렬과 일대일로 대응한다는 명제이다. 행렬이 평면에 작용하는 것을 원환면으로 내려 사상을 얻는 것은 (5)의 마지막 문장, 예 '원환면의 행렬 사상'의 첫 행렬과 같은 구성이다. (5)는 미분동형사상에 한정하지 않고 아무 연속함수와 아무 n 에서 가장 높은 차수의 준동형을 구한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

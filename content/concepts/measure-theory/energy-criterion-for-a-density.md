@@ -11,9 +11,9 @@ requires: [density-on-a-finite-subalgebra, density-of-a-dominated-measure, proba
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "3장 1.1–1.2절 (p.76–78), 2.3절 Definition 2.15 (p.82), Lemma 2.19 (p.83), 3장 3절 Theorem 3.2 (p.87), Theorem 3.6 (p.88)"
+    loc: "3장 1.1–1.2절 (p.76–79), 2.3절 Definition 2.15 (p.82), Lemma 2.19 (p.83), 3장 3절 Theorem 3.2 (p.87), Theorem 3.6 (p.88)"
     checked: original
-    note: "출처는 아무 부분 σ-대수에서 조건부 기댓값을 L² 의 사영(p.82)과 라돈–니코딤 정리(p.88)의 두 길로 얻고, 두 길 모두 힐베르트 공간의 정리에 기댄다. 이 항목은 존재를 조건 없이 말하지 않고, 사건의 유한열의 에너지로 존재와 같은 조건을 적는다. 진술과 증명은 이 사이트에서 정리한 것이다."
+    note: "출처는 아무 부분 σ-대수에서 조건부 기댓값을 L² 의 사영(p.82)과 라돈–니코딤 정리(p.88)의 두 길로 얻고, 두 길 모두 힐베르트 공간의 정리에 기댄다. 이 항목은 존재를 조건 없이 말하지 않고, 사건의 유한열의 에너지로 존재와 같은 조건을 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

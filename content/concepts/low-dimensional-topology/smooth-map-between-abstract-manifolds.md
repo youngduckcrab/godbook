@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 사상이 연속이라고 먼저 가정하고 모든 차트의 쌍에서 매끄럽다는 것을 정의로 삼는다(631–647행). 이 항목의 정의는 694–701행의 연습문제가 같은 말이라고 한 첫째 조건이다. 합성과 국소성, 붙이기는 673–691행의 연습문제와 705–710행의 명제이고, 차트가 미분동형이라는 것은 736–738행의 연습문제, 국소 미분동형은 750–752행에 있다. 예시의 x³ 으로 만든 구조가 표준 구조와 미분동형이라는 것은 778–780행의 연습문제이다. (6)은 콤팩트 집합에 대한 증명 가운데 한 점에 관한 셋째 부분과 같은 구성이다."
   - ref: chua-differential-geometry
-    loc: "Smooth functions and derivatives, dg.tex:294–340"
+    loc: "Smooth functions and derivatives, dg.tex:294–340; Bump functions and partitions of unity, dg.tex:553–628"
     checked: original
-    note: "점마다의 매끄러움으로 정의하며 차트의 선택과 무관하다는 것을 증명 없이 적는다."
+    note: "점마다의 매끄러움으로 정의하며 차트의 선택과 무관하다는 것을 증명 없이 적는다. 좌표 근방 안에서 한 점의 둘레에서 1 이고 밖에서 0 인 함수를 만드는 보조정리는 569–628행이고 (6)과 같은 구성이다."
+  - ref: benedetti-differential-topology
+    loc: "Definition 6.3, Lemma 6.4, p. 126"
+    checked: original
+    note: "출처는 점마다 매끄러운 좌표 표현이 하나 있다는 것으로 정의하고, 그러면 모든 좌표 표현이 매끄럽다는 것을 보조정리로 적고 자세한 것은 연습문제로 둔다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

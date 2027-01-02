@@ -10,13 +10,13 @@ summary: 표준 단체에서 위상공간으로 가는 모든 연속함수를 �
 requires: [module, euclidean-metric-on-rn, subspace-topology, product-topology, convex-set, free-module-on-a-set, chain-complex, chain-map-and-induced-map, sum-over-a-finite-set-in-an-abelian-group, continuous-map, continuous-path, flat-module, short-exact-sequence-of-chain-complexes, continuity-of-maps-into-rn, heine-borel-in-rn, maps-into-a-product, subspace-and-continuity, path-component]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "1 Introduction: singular simplices and chains, Definition 1.1–Theorem 1.5, pp. 4–5; 2 More about homology, Example 2.1, pp. 7–8"
+    loc: "1 Introduction: singular simplices and chains, Definition 1.1–Theorem 1.5, pp. 4–5; 2 More about homology, Example 2.1, pp. 7–9"
     checked: original
-    note: "출처는 계수를 정수로만 두고, 특이 n-단체의 집합을 Sin_n(X), 사슬군을 S_n(X), 면 사상을 d^i, 경계를 d 로 쓴다. 이 항목은 가환환 R 계수로 쓰고 Sing_p(X), C_p(X; R), δ^p_i, ∂_p 로 적는다. Theorem 1.5 의 증명은 숙제로 남긴다('We’ll leave the verification of this important result as a homework problem'). (1)과 (2)의 증명을 여기에 적었다. f∗ 가 면 사상과 바꿔 쓸 수 있다는 것은 8쪽에서 그림으로 말한다. 반례 '뒤집은 경로와 −1배한 경로'는 Example 2.1 의 앞부분과, 예시 '상수 단체도 단체이다'는 8쪽의 한 점의 계산과 같은 발상이다."
+    note: "출처는 계수를 정수로만 두고, 특이 n-단체의 집합을 Sin_n(X), 사슬군을 S_n(X), 면 사상을 d^i, 경계를 d 로 쓴다. 이 항목은 가환환 R 계수로 쓰고 Sing_p(X), C_p(X; R), δ^p_i, ∂_p 로 적는다. Theorem 1.5 의 증명은 숙제로 남긴다('We’ll leave the verification of this important result as a homework problem'). (1)과 (2)의 증명을 여기에 적었다. f∗ 가 면 사상과 맞바뀐다는 것은 8쪽의 네모꼴로 적고 9쪽 첫머리의 식으로 확인한다. 반례 '뒤집은 경로와 −1배한 경로'는 Example 2.1 의 앞부분과, 예시 '상수 단체도 단체이다'는 8쪽의 한 점의 계산과 같은 발상이다."
   - ref: chen-napkin
-    loc: "Singular homology 장, Simplices and boundaries 절과 The singular homology groups 절, tex/homology/singular.tex:11–200; Geometry of chain complexes 소절, Lemma [Map of space ⟹ map of singular chain complexes], tex/homology/singular.tex:563–577"
+    loc: "Singular homology 장, Simplices and boundaries 절과 The singular homology groups 절, tex/homology/singular.tex:11–201; Geometry of chain complexes 소절, Lemma [Map of space ⟹ map of singular chain complexes], tex/homology/singular.tex:563–575"
     checked: original
-    note: "출처도 단체를 연속함수로 정의하고 면을 [v_0, …, v̂_i, …, v_n] 으로 쓴다. 연속함수가 사슬 사상을 준다는 보조정리는 네모꼴이 맞바뀐다는 확인을 독자에게 맡긴다. 예시 '삼각형의 경계를 두 번'은 91–109 행의 예와 같은 계산이다."
+    note: "출처도 단체를 연속함수로 정의하고 면을 [v_0, …, v̂_i, …, v_n] 으로 쓴다. (2)에 해당하는 정리(112–120 행)의 계산과, 연속함수가 사슬 사상을 준다는 보조정리에서 네모꼴이 맞바뀐다는 확인을 독자에게 맡긴다. 예시 '삼각형의 경계를 두 번'은 90–109 행의 예와 같은 계산이다."
   - ref: isabelle-hol-homology
     loc: "Simplices.thy:14 (standard_simplex), 155 (singular_simplex), 178 (singular_face), 266 (chain_boundary), 589 (chain_boundary_boundary), 815 (chain_boundary_chain_map), 1024 (oriented_simplex), 1108 (singular_face_oriented_simplex)"
     checked: original

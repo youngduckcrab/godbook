@@ -11,13 +11,13 @@ requires: [measure, sigma-algebra, sequence-of-sets, properties-of-measures, mea
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Definition 2.1 (p.14); Definition 1.1 (p.25), Definition 1.3 (p.26); Definition 3.1 (p.34), Proposition 3.3, Remark 3.4, Definition 3.5 (p.35); 7.1절 Definition 7.1, Definition 7.3 (p.50), Propositions 7.4–7.5 (p.51–52)"
+    loc: "Definition 2.1 (p.14); Definition 1.1 (p.25), Definition 1.3 (p.26); Definition 3.1, Remark 3.2 (p.34), Proposition 3.3, Remark 3.4, Definition 3.5 (p.35); 7.1절 Definition 7.1, Definition 7.3 (p.50), Propositions 7.4–7.5 (p.51); 8절 Proposition 8.1 (p.54)"
     checked: original
-    note: "출처의 번호는 장마다 다시 시작하므로 쪽을 함께 적었다. 출처는 값이 아무 가측공간에 드는 것까지 확률변수라 하고(p.25), 이 항목은 실숫값인 것만 확률변수라 한다. 확률수렴과 거의 확실히 수렴하는 부분수열은 출처에서 E[|X − Y| ∧ 1] 로 만든 거리를 거쳐 증명된다(p.51). 이 항목은 거리를 쓰지 않고, 부분수열의 번호를 가장 작은 것으로 정해 보렐–칸텔리 보조정리로 바로 증명한다."
+    note: "출처의 번호는 장마다 다시 시작하므로 쪽을 함께 적었다. 출처는 값이 아무 가측공간에 드는 것까지 확률변수라 하고(p.25), 이 항목은 실숫값인 것만 확률변수라 한다. 출처는 확률수렴을 거리 E[|X − Y| ∧ 1] 로 다룬다(p.51). 거의 확실히 수렴하는 부분수열은 Proposition 7.5 의 진술에 있고, 그 증명은 거의 확실한 수렴과 Lᵖ 수렴에서 확률수렴을 얻는 쪽만 적는다. 이웃한 항의 거리가 2^{−k} 이하인 부분수열을 잡는 논증은 Proposition 7.4 의 완비성 증명에 있다. 이 항목은 거리를 쓰지 않고, 부분수열의 번호를 가장 작은 것으로 정해 보렐–칸텔리 보조정리로 바로 증명한다. 확률의 합이 유한하면 거의 확실히 수렴한다는 것은 Proposition 8.1(p.54)에도 있다. 둘째 확인 질문은 출처 Remark 3.2(p.34)와 같은 사실이다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "Definition 1.2.1 (p.3), Definition 1.4.1 (p.7); Definitions 2.2.11–2.2.13 (p.24); Definition 6.2.1 (p.84–85), Theorem 6.3.1 (p.87), Lemma 6.3.4 (p.88)"
+    loc: "Definition 1.2.1 (p.3), Definition 1.4.1 (p.7); Definitions 2.2.11–2.2.13 (p.24); Example 6.1.1 (p.83–84), Definition 6.2.1 (p.84–85), Theorem 6.3.1 (p.87), Lemma 6.3.4 (p.88); Example 6.8.1 (p.97–98)"
     checked: original
-    note: "확률공간, 확률변수, 분산과 공분산, 네 가지 수렴의 정의와 그 사이의 함의를 견주었다. 상관없다는 말의 정의는 p.24 의 것과 같다."
+    note: "확률공간, 확률변수, 분산과 공분산, 네 가지 수렴의 정의와 그 사이의 함의를 견주었다. 상관없다는 말의 정의는 p.24 의 것과 같다. 반례 '모든 점에서 0 으로 가지만 기댓값은 1 인 열'은 출처 Example 6.8.1(p.97–98)과 같은 발상이다. 출처는 [0, 1] 에서 n1_{[0,1/n]} 을 든다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -44,6 +44,7 @@
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)과 겹치는 것: 그 강의의 상태벡터는 연쇄의 상태가 아니고, 성분의 절댓값의 제곱의 합이 1 이라 확률벡터도 아니다.
 - 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **기약·원시 비음행렬**(`irreducible-nonnegative-matrix`)은 전이행렬에서는 에르고딕·정칙 연쇄의 행렬이다(그 (8)). 적합도 행렬 W 는 극한 행렬이 아니다. **정착 확률** w_i 는 흡수 확률이고 고정 확률벡터의 성분이 아니다.
 - 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 시장의 **상태** ω(`multi-period-market`)는 처음부터 끝까지의 일 하나이고 시각마다 옮겨 다니는 연쇄의 상태가 아니다. `path-dependent-claims` 의 **상태 과정** y_t 는 역사에서 간추린 자료이고 확률 없이 정한다.
+- 대수적 위상수학(`algebraic-topology.md`)과 겹치는 것: **전이 준동형** q_! 은 이중 덮개의 것이고 전이행렬과 관계없다.
 
 ## 증명되어 번호로 인용하는 것
 

@@ -11,11 +11,11 @@ summary: 같은 차원의 유클리드 공간이나 구면 사이에서, 열린�
 requires: [unit-sphere-in-rn, homeomorphism, complements-of-balls-and-spheres, topological-jordan-brouwer-theorem, local-homology-and-dimension, interior-and-closure, continuous-image-of-compact, invariance-of-domain-in-the-plane, injective-surjective-bijective]
 sources:
   - ref: isabelle-hol-homology
-    loc: "Invariance_of_Domain.thy:1266–1828, 2332–2339, 2942–2983"
+    loc: "Invariance_of_Domain.thy:1266 (invariance_of_domain_Euclidean_space), 2332 (invariance_of_dimension), 2438 (invariance_of_domain_homeomorphism), 2454 (continuous_image_subset_interior), 2525 (homeomorphic_interiors), 2942 (invariance_of_domain_sphere_affine_set), 2963 (no_embedding_sphere_lowdim)"
     checked: original
-    note: "(1)과 (2), (4)에 해당하는 정리가 출처에 있다. 출처의 진술은 0차원도 포함한다. 이 항목은 조르당–브라우어 분리 정리에서 성분이 정확히 둘이라는 것을 써서 증명한다."
+    note: "1266 행과 2438 행이 유클리드 공간의 (1), 2332 행이 유클리드 공간으로 가는 (2), 2963 행이 (4)에서 구면에서 유클리드 공간으로 가는 경우에 해당한다. (3)과 이어지는 것은 2454 행과 2525 행이다. 1266 행의 진술은 0차원도 포함한다. 이 항목은 조르당–브라우어 분리 정리에서 성분이 정확히 둘이라는 것을 써서 증명한다."
   - ref: chen-napkin
-    loc: "Excision and relative homology 장, Invariance of dimension 절, tex/homology/excision.tex:464–502"
+    loc: "Excision and relative homology 장, Invariance of dimension 절, tex/homology/excision.tex:464–501"
     checked: original
     note: "출처는 열린집합 사이의 위상동형에서 차원이 같다는 것까지 다룬다. (2)는 위상동형을 연속인 단사로 약하게 한 것이다."
 status: reviewed

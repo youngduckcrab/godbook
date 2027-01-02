@@ -11,9 +11,9 @@ requires: [lie-subgroup-correspondence, closed-subgroups-of-lie-groups, exponent
 proof: full
 sources:
   - ref: alexandrino-bettiol-lie-groups
-    loc: "Definition 1.24–Corollary 1.29, p. 11–13"
+    loc: "Definition 1.24–Corollary 1.29, p. 11–13; Exercise 3.26, 3.27, p. 51"
     checked: original
-    note: "피복인 것과 미분이 동형사상인 것이 같다는 것은 Proposition 1.26 (p. 11–12), 준동형의 올림은 Theorem 1.28 (p. 12–13), 단일연결인 리 군의 비교는 Corollary 1.29 (p. 13)이다. 그래프의 리 대수로 만든 부분군을 쓰는 증명을 따른다."
+    note: "피복인 것과 미분이 동형사상인 것이 같다는 것은 Proposition 1.26 (p. 11–12), 준동형의 올림은 Theorem 1.28 (p. 12–13), 단일연결인 리 군의 비교는 Corollary 1.29 (p. 13)이다. 그래프의 리 대수로 만든 부분군을 쓰는 증명을 따른다. 준동형의 유일성을 출처는 Lemma 1.27 (p. 12)에서 그래프의 부분군으로, 이 항목은 지수사상으로 얻는다. (1)의 (ii)는 보편 피복의 경우에 Exercise 3.26 의 (i)이고, 예시 'SU(2) 에서 나가는 준동형'의 SO(3) 으로 가는 피복은 Exercise 3.27 에 있다."
   - ref: chua-differential-geometry
     loc: "Lie groups, dg.tex:1593–1595"
     checked: original

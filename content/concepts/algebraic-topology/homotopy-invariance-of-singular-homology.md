@@ -11,13 +11,13 @@ summary: 단체와 구간의 곱인 각기둥을 아핀 단체로 나누어, 아
 requires: [module, singular-simplex-and-chain-complex, singular-homology, homotopy-of-maps, homotopy-equivalence, contractible-space, deformation-retraction, retraction, chain-homotopy, internal-direct-sum-of-submodules, maps-into-a-product]
 sources:
   - ref: chen-napkin
-    loc: "Singular homology 장, Geometry of chain complexes 소절, tex/homology/singular.tex:563–731; The singular homology groups 절, Example [Contractible spaces], tex/homology/singular.tex:376–392"
+    loc: "Singular homology 장, Geometry of chain complexes 소절, tex/homology/singular.tex:563–730; The homology functor and chain complexes 절, Theorem [Homology is a functor hTop → Ab], tex/homology/singular.tex:436; The singular homology groups 절, Example [Contractible spaces], tex/homology/singular.tex:376–392; Excision and relative homology 장, Example [Examples of deformation retracts], tex/homology/excision.tex:259–274"
     checked: original
-    note: "출처는 각기둥 작용소를 같은 식으로 정의하고 경계의 식을 주장으로 적은 뒤 낮은 차원의 그림으로 설명한다. (1)의 증명은 항을 짝지어 여기에 적었다. 예시 '네모를 나눈 두 삼각형'은 출처 649–661 행의 설명과 같은 두 삼각형이다."
+    note: "출처는 각기둥 작용소를 같은 식으로 정의하고 경계의 식을 주장으로 적은 뒤 낮은 차원의 그림으로 설명한다. (1)의 증명은 항을 짝지어 여기에 적었다. 예시 '네모를 나눈 두 삼각형'은 출처 648–660 행의 설명과 같은 두 삼각형이다. 예시 '평면에서 한 점을 뺀 공간'의 변형 수축은 excision.tex:271–272 의 예에서 2차원인 경우이다."
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "5 Homotopy, star-shaped regions, Corollary 5.6–Proposition 5.12, pp. 14–15; 6 Homotopy invariance of homology, Theorem 6.1, pp. 17–18"
+    loc: "5 Homotopy, star-shaped regions, Theorem 5.2–Proposition 5.12, pp. 14–15; 6 Homotopy invariance of homology, Theorem 6.1, pp. 17–18"
     checked: original
-    note: "출처는 단체의 곱을 귀납으로 만들고 그것으로 사슬 호모토피를 얻는다. 이 항목은 각기둥을 나누는 식을 바로 쓴다. 15쪽은 구면이 원점을 뺀 유클리드 공간의 변형 수축이라는 예를 든다. 예시 '평면에서 한 점을 뺀 공간'은 그 2차원의 경우이다."
+    note: "출처는 단체의 곱을 귀납으로 만들고 그것으로 사슬 호모토피를 얻는다. 이 항목은 각기둥을 나누는 식을 바로 쓴다. 14–15쪽은 구면이 원점을 뺀 유클리드 공간의 변형 수축이라는 예를 든다. 예시 '평면에서 한 점을 뺀 공간'은 그 2차원의 경우이다."
   - ref: isabelle-hol-homology
     loc: "Simplices.thy:2795 (homotopic_imp_homologous_rel_chain_maps); Homology_Groups.thy:1045 (homology_homotopy_axiom), 1791–1843 (호모토피 동치), 1923–1983 (단면사상과 수축사상), 2023 (group_isomorphisms_homology_group_prod_retract)"
     checked: original

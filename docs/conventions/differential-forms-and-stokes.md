@@ -69,6 +69,7 @@
 - 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: **구면 위의 평균** 𝗆(f)(`spherical-mean-and-rotations`)는 𝕊² 위의 함수의 것이고, 구면 평균 M_{u,p}(ρ) 와는 그 (3)이 잇는다.
 - 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: wk_a, fl_a 를 ℝ^{1+3} 으로 당긴 것도 같은 기호로 쓴다(`electromagnetic-field`). dx₁, …, dx₄ 대신 dt, dx₁, dx₂, dx₃ 이고, grad·div·curl·lap 은 시각을 고정한 것이다(`maxwell-equations`). 앞에 붙인 ⋆ 는 ℝ^{1+3} 의 2-형식에만 있다.
 - 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: **당김** T^\*v(`change-of-variables-in-l2`)는 함수의 당김을 𝐋² 의 원소로 늘인 것이고 |det DT| 를 곱하지 않는다. n-형식의 당김과 다르다.
+- 매끄러운 다양체(`smooth-manifolds.md`)와 겹치는 것: 다양체 위의 형식(`differential-form-on-a-manifold`), 스토크스 정리(`stokes-theorem-on-a-manifold`), 발산 정리(`riemannian-volume-form` (4))는 그 강의의 것이고 이 강의의 것은 입방체 위의 것이다. X⌟ω 는 첫 자리에 넣는 같은 약속이다. 닫힌 형식·완전 형식의 몫이 그 강의의 드람 코호몰로지이다.
 
 ## 증명되어 번호로 인용하는 것
 

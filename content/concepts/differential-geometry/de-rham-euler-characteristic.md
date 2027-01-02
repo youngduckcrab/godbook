@@ -11,9 +11,13 @@ requires: [abstract-smooth-manifold, smooth-map-between-abstract-manifolds, smoo
 proof: full
 sources:
   - ref: sadun-differential-forms
-    loc: "5장 De Rham Cohomology, 6절 마지막의 구면 계산과 Exercise 10·11, p.45–46; 6장 3절 Poincare duality, Corollary 3.2, p.55"
+    loc: "5장 De Rham Cohomology, 6절 마지막의 구면 계산과 Exercise 10·11, p.45–46; 6장 Top cohomology, Poincare duality, and degree, 3절 Poincare duality, Corollary 3.2, p.55"
     checked: original
-    note: "출처는 구면의 코호몰로지를 본문에서 계산하고 원환면과 클라인 병은 연습문제로 남기며, 콤팩트한 경우의 차원의 대칭을 Corollary 3.2로 적는다. 오일러 표수에 관한 (1)–(4)의 진술과 증명은 그 재료와 이 사이트의 명제로 적었다."
+    note: "출처는 구면의 코호몰로지를 본문에서 계산하고 원환면과 클라인 병은 연습문제로 남기며, 콤팩트한 경우의 차원의 대칭을 Corollary 3.2로 적는다."
+  - ref: benedetti-differential-topology
+    loc: "Corollary 14.1, p. 238; 14.4–14.6, p. 240–243"
+    checked: original
+    note: "접다발의 오일러 류로 정한 오일러–푸앵카레 지표를 다룬다. 이 항목은 코호몰로지의 차원의 교대합으로 정의한다. 홀수 차원에서 0이라는 것은 (4)에, p. 241의 피복의 식은 (3)에, p. 242의 곱의 식은 (2)에 해당하고, p. 243의 이어 붙인 것의 식은 (1)의 (ii)와 비슷한 꼴이다. 구면의 값은 p. 241, 실사영공간의 값은 p. 242에 있으며 예시 '실사영공간과 구면'과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

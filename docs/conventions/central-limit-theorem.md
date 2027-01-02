@@ -43,6 +43,7 @@
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **이음 함수**가 둘이다. `smooth-bump-functions` (3)의 σ 는 무한 번 미분가능하고 a 에서 b 까지이다. 이 강의의 `smooth-transition-polynomial` 은 세 번 미분가능한 p 이다.
 - 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 최대예상손실 VaR_α(L)(`value-at-risk`)은 누적분포함수의 값이 α 이상이 되는 가장 작은 수이다. 이 강의의 **상위 α 분위수** z_α 는 오른쪽 꼬리가 α 인 수라서 α 를 재는 쪽이 반대이다. `binomial-parameters-and-log-price` 는 n 마다 걸음의 확률 p_n 이 달라지는 걷기의 극한이다.
 - 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: 그 강의의 **시험함수**(`square-integrable-functions-on-an-open-set`)는 콤팩트 집합 밖에서 0 인 연속미분가능한 함수이고 분포수렴과 관계없다.
+- 측도론적 확률론(`measure-theoretic-probability.md`)과 겹치는 것: 연속이 아닌 극한까지의 **약한 수렴**과 **분포수렴**은 `weak-convergence-of-distribution-functions`((1)(ii)에서 이 강의의 것과 일치한다), **특성함수**와 연속성 정리, 일반 확률공간의 중심극한정리(`central-limit-theorem-on-a-probability-space`)와 린데베르그–펠러 정리(`lindeberg-feller-theorem`)는 그 강의의 것이다. 그 강의의 **분포함수**는 확률변수 없이 조건으로만 정한 함수도 가리킨다.
 
 ## 증명되어 번호로 인용하는 것
 

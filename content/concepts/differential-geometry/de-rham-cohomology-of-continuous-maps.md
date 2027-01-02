@@ -11,9 +11,13 @@ requires: [abstract-smooth-manifold, smooth-map-between-abstract-manifolds, subm
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "De Rham cohomology, 9-cohomology.tex:197–237, 283–302"
+    loc: "Poincaré lemma, 9-cohomology.tex:197–237, 283–302"
     checked: original
-    note: "호모토피 동치인 다양체의 코호몰로지가 같다는 진술과 위상 불변량이라는 언급이 있다. 연속사상을 매끄러운 사상으로 바꾸는 근사 정리는 다른 책의 정리를 증명 없이 인용한다(210–212행). 이 항목은 콤팩트한 경우에 관 근방 정리로 그 걸음을 증명한다."
+    note: "호모토피 동치인 다양체의 코호몰로지가 같다는 진술(227–237행)과 위상 불변량이라는 언급이 있다. 연속사상을 매끄러운 사상으로 바꾸는 근사 정리는 다른 책의 정리를 증명 없이 인용한다(210–212행). 이 항목은 콤팩트한 경우에 관 근방 정리로 그 걸음을 증명한다."
+  - ref: chua-differential-geometry
+    loc: "De Rham cohomology, dg.tex:2559"
+    checked: original
+    note: "위상공간으로서 호모토피 동치인 두 다양체가 근사에 의해 매끄럽게도 호모토피 동치라는 것과, 그래서 드람 코호몰로지가 호모토피형에만 달려 있다는 것을 말로 적은 곳이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

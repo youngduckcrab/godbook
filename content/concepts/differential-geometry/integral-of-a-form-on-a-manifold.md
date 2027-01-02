@@ -11,13 +11,17 @@ requires: [abstract-manifold-with-boundary, abstract-oriented-manifold, differen
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Integrals on manifolds, 10-integration.tex:368–544"
+    loc: "Integrals on manifolds; Stokes' Theorem, 10-integration.tex:368–544, 831–834"
     checked: original
-    note: "차트 하나에서의 적분 374–384행, 0차원의 적분 390–396행, 차트에 따르지 않음 401–418행, 단위분할에 따르지 않음 438–466행, 방향을 지키는 미분동형에 대한 불변 469–502행이다. 출처는 양의 차트로 정의하고 반공간의 경우는 388행의 여백에 같은 말이 성립한다고 적는다. 음의 차트에 부호를 곱하는 방법은 430행에 말로 있고, 여기서는 그것을 정의로 삼아 경계를 뺀 열린집합에서 적분한다. 곱 위의 적분은 527–544행의 연습문제이다."
+    note: "차트 하나에서의 적분 374–384행, 0차원의 적분 390–396행, 차트에 따르지 않음 401–418행, 단위분할에 따르지 않음 438–466행, 방향을 지키는 미분동형에 대한 불변 469–502행이다. 출처는 양의 차트로 정의하고 반공간의 경우는 388행의 여백에 같은 말이 성립한다고 적는다. 음의 차트에 부호를 곱하는 방법은 430행에 말로 있고, 여기서는 그것을 정의로 삼아 경계를 뺀 열린집합에서 적분한다. 곱 위의 적분은 527–544행의 연습문제이다. 예시 '원 위의 적분'의 형식은 831–834행의 것과 같은 대상이다."
   - ref: chua-differential-geometry
-    loc: "dg.tex:2847–2953"
+    loc: "Integration, dg.tex:2847–2953"
     checked: original
-    note: "적분을 정의하는 곳이다. 여러 매개화로 나누어 계산하는 (4)에 해당하는 명제가 2929–2953행에 있고 증명은 적혀 있지 않다."
+    note: "적분을 정의하는 곳이다. 여러 매개화로 나누어 계산하는 (4)에 해당하는 정리가 2929–2947행에 있고, 2949–2953행의 증명은 단위분할로 차트 하나의 경우로 줄이는 몇 줄이다."
+  - ref: sadun-differential-forms
+    loc: "1장 Forms on Rn, 6절 Integration on oriented manifolds, p.10–11"
+    checked: original
+    note: "차트와 단위분할로 적분을 정의하고 0차원에서 점의 부호를 쓴다. 차트에 따르지 않음은 Exercise 9이고, 예시 '원 위의 적분'은 Exercise 10과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

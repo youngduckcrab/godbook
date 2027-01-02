@@ -11,9 +11,13 @@ requires: [commuting-flows, flow-on-an-abstract-manifold, vector-field-as-deriva
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Normal forms, 4-vectorfields.tex:876–932"
+    loc: "Normal forms, 4-vectorfields.tex:876–947"
     checked: original
-    note: "벡터장 하나의 경우이다. 출처는 벡터장을 상수 벡터장과 이어 붙인 뒤 두 흐름의 합성의 극한으로 켤레를 만든다. 이 항목은 가로지르는 부분다양체의 점에서 흐름을 따라간 시각과 그 점의 좌표를 새 좌표로 쓴다. 여러 벡터장의 경우는 교환하는 흐름을 써서 여기서 증명한다."
+    note: "벡터장 하나의 경우이다. 출처는 벡터장을 상수 벡터장과 이어 붙인 뒤 두 흐름의 합성의 극한으로 켤레를 만든다. 이 항목은 가로지르는 부분다양체의 점에서 흐름을 따라간 시각과 그 점의 좌표를 새 좌표로 쓴다. 934–947행의 예는 회전 벡터장을 그 방법으로 펴서 극좌표를 얻으며, 예시 '극좌표'와 같은 대상이다."
+  - ref: chua-differential-geometry
+    loc: "Curvature, dg.tex:4079–4120"
+    checked: original
+    note: "점마다 기저를 이루고 괄호가 모두 0 인 벡터장들이 어떤 차트의 좌표 벡터장이라는 명제이다. 흐름을 차례로 합성한 사상의 역을 좌표로 쓰는 것이 (3)의 증명과 같고, 이 항목은 벡터장의 개수가 차원보다 적은 경우도 함께 다룬다. 괄호가 0 이면 흐름이 교환한다는 것은 연습문제지를 가리키고 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

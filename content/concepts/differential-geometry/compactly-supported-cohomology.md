@@ -13,11 +13,11 @@ sources:
   - ref: sadun-differential-forms
     loc: "6장 Top cohomology, Poincare duality, and degree, 1절 Compactly supported cohomology, Theorem 1.1과 Exercise 1, p.49–52"
     checked: original
-    note: "정의는 p.49, 유클리드 공간의 계산은 Theorem 1.1이다. 출처는 n이 0, 1, 2인 경우를 손으로 보인 뒤 p.51–52에서 적분, 늘리기, 호모토피 연산자 셋으로 일반의 경우를 다루고, 연산자의 식의 부호 하나는 Exercise 1에서 정하게 한다. 이 항목의 (2)는 차수에 따른 부호를 식에 적는다."
+    note: "정의는 p.49, 유클리드 공간의 계산은 Theorem 1.1이다. 출처는 n이 0, 1, 2인 경우를 손으로 보인 뒤 p.51–52에서 적분, 늘리기, 호모토피 연산자 셋으로 일반의 경우를 다루고, 연산자의 식의 부호들은 Exercise 1에서 정하게 한다. 이 항목의 (2)는 차수에 따른 부호를 식에 적는다."
   - ref: rossetti-differentiable-manifolds
-    loc: "Compactly Supported Cohomology, Differentiable Manifolds.tex:3232–3442"
+    loc: "Compactly Supported Cohomology, Differentiable Manifolds.tex:3232–3440, 3547"
     checked: original
-    note: "정의는 3248–3253행, 올을 따른 적분은 3268–3324행, (2)의 식과 같은 꼴의 호모토피 공식은 3353–3364행, 유클리드 공간의 계산은 3405–3434행이다. 출처는 dt를 품지 않은 형식의 계산을 비슷하다고만 적고, 이 항목은 두 부분을 함께 계산한다. 볼록한 부분집합의 경우는 3436–3442행에서 유클리드 공간과 미분동형인 경우로 말하고, 이 항목의 (4)는 그 미분동형을 쓰지 않고 흐름으로 증명한다."
+    note: "정의는 3248–3253행, 당김이 콤팩트한 받침을 지키지 않을 수 있다는 것은 3255–3263행, 올을 따른 적분은 3268–3324행, (2)의 식과 같은 꼴의 호모토피 공식은 3353–3364행, 유클리드 공간의 계산은 3405–3434행이다. 출처는 dt를 품지 않은 형식의 계산을 비슷하다고만 적고, 이 항목은 두 부분을 함께 계산한다. 볼록한 부분집합의 경우는 3436–3440행에서 유클리드 공간과 미분동형인 경우로 말하고, 이 항목의 (4)는 그 미분동형을 쓰지 않고 흐름으로 증명한다. 콤팩트한 다양체에서 두 코호몰로지가 같다는 것은 3547행에 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

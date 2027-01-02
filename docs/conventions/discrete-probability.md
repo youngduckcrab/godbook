@@ -38,6 +38,7 @@
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 Fix(F)(`closure-points-and-fixed-points`)는 정렬집합 위의 함수의 고정점의 집합이고, 여기의 Fix(σ) 는 치환의 것이다.
 - 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: 편향–분산 분해(`bias-variance-decomposition`)의 **분산**은 입력마다의 예측의 분산을 자료분포로 평균한 수이다. 표본공간을 T, 그 위의 확률 질량 함수를 μ 로 쓴다.
 - 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 최대예상손실 VaR_α(L)(`value-at-risk`)은 분산 Var(X) 가 아니다. 대문자 R 과 아래첨자 α 로 구별한다. 수익의 공분산을 모은 행렬은 𝖢(`portfolio-mean-and-variance`)이다.
+- 측도론적 확률론(`measure-theoretic-probability.md`)과 겹치는 것: 일반 확률공간은 `probability-space` 이고 이산 확률공간은 그 예이다. 사건이 주어진 𝔼(X \| F), 확률변수의 𝔼(X \| Y), σ-대수의 𝔼(X \| 𝒢) 를 가린다. **적분가능**이 이 강의의 "기댓값이 있다"에 대응한다.
 
 ## 증명되어 번호로 인용하는 것
 

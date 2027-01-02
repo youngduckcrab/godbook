@@ -11,13 +11,13 @@ summary: 0차 특이 호몰로지는 경로 성분의 집합 위의 자유 가�
 requires: [module, singular-simplex-and-chain-complex, singular-homology, path-component, path-connected-space, free-module-on-a-set, first-isomorphism-theorem-for-modules, continuity-of-maps-into-rn, topologists-sine-curve, sine-curve-is-not-path-connected]
 sources:
   - ref: chen-napkin
-    loc: "Singular homology 장, The singular homology groups 절, Example 뒤의 설명과 Proposition [Homology groups split into path-connected components], tex/homology/singular.tex:214–240"
+    loc: "Singular homology 장, The singular homology groups 절, Example [The zeroth homology group]과 Proposition [Homology groups split into path-connected components], tex/homology/singular.tex:214–240; Excision and relative homology 장, A few harder problems to think about 절, tex/homology/excision.tex:509–527"
     checked: original
-    note: "출처는 0차의 경우를 예로 설명하고, 호몰로지가 경로 성분의 것의 직합이라는 명제는 증명 없이 적는다."
+    note: "출처는 0차의 경우를 예로 설명하고, 호몰로지가 경로 성분의 것의 직합이라는 명제는 증명 없이 적는다. 예시 '유리수의 공간'의 0차 호몰로지는 excision.tex:509–527 의 문제의 풀이에서도 쓴다."
   - ref: isabelle-hol-homology
     loc: "Homology_Groups.thy:1612 (iso_integer_zeroth_homology_group), 1708 (zeroth_homology_group), 1338 (homology_additivity_axiom_gen), 1739 (isomorphic_homology_imp_path_components)"
     checked: original
-    note: "1708 행은 0차 호몰로지가 경로 성분의 집합 위의 자유 아벨군과 동형이라는 것이고, 가법성(1338 행)에서 얻는다. 이 항목의 (1)은 점을 그 경로 성분으로 보내는 함수에서 바로 만든 준동형의 핵을 계산한다. 1739 행은 호몰로지가 동형이면 경로 성분의 개수도 같다는 것이다."
+    note: "1708 행은 0차 호몰로지가 경로 성분의 집합 위의 자유 아벨군과 동형이라는 것이고, 가법성(1338 행)에서 얻는다. 이 항목의 (1)은 점을 그 경로 성분으로 보내는 함수에서 바로 만든 준동형의 핵을 계산한다. 1739 행은 0차 호몰로지가 동형이면 경로 성분의 개수도 같다는 것이다."
   - ref: miller-devalapurkar-algebraic-topology
     loc: "5 Homotopy, star-shaped regions, p. 13"
     checked: original

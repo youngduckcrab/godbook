@@ -11,7 +11,7 @@ requires: [conditional-expectation-given-a-random-variable, conditional-expectat
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "제3장 6절 Definition 6.1, 6.4 (p.92), Remark 6.5 (p.92–93), Theorem 6.6 (p.93). 제3장 4절 Proposition 4.4 (p.90)"
+    loc: "3장 6절 Definition 6.1, 6.4 (p.92), Remark 6.5 (p.92–93), Theorem 6.6 (p.93), 3장 4절 Proposition 4.4 (p.90)"
     checked: original
     note: "출처는 두 가측공간 사이의 추이핵을 정하고, X 가 주어졌을 때 Y 의 조건부 분포를 모든 0 이상이거나 유계인 가측함수 h 에서 E[h(Y) | X] 를 적분으로 주는 핵으로 정한다. 완비이고 가분인 거리공간에서 그것이 있고 거의 확실히 하나라는 정리의 증명 자리에는 'No proof here.' 라고 적혀 있다. 이 항목은 실숫값 확률변수만 다루고 핵 대신 분포함수의 족으로 정리를 적어, 측도가 필요 없는 부분 (1)–(5)와 조건 (L)을 쓰는 부분 (6)을 나눈다. Proposition 4.4 는 결합밀도가 있을 때의 조건부 분포를 식으로 준다."
   - ref: mathlib4-measure-theoretic-probability

@@ -11,13 +11,17 @@ requires: [filtration-and-martingale, martingale-transform, stopping-time-sigma-
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 1절 Theorem 1.12 (p.98), Theorem 1.20 (p.100), Proposition 1.22 (pp.100–101); 2절 Theorem 2.6 (p.102), Proposition 2.9 (p.103), Theorem 2.10 (pp.103–104), Corollary 2.11, Exercise 2.12 (p.104); 3절 Proposition 3.1 (p.105), Proposition 3.3, Theorem 3.4 (p.106)"
+    loc: "4장 1절 Theorem 1.12 (p.98), Theorem 1.20 (p.100), Proposition 1.22 (pp.100–101); 2절 Theorem 2.6 (p.102), Proposition 2.9 (p.103), Theorem 2.10 (pp.103–104), Corollary 2.11, Exercise 2.12 (p.104); 3절 Proposition 3.1 (p.105), Proposition 3.3, Theorem 3.4 (p.106); 4절 Example 4.5 (p.110), 7절 Example 7.3 (p.116), Theorem 7.4 (pp.116–118)"
     checked: original
-    note: "Theorem 2.10 은 시각 j 에 먼저 멈춘 조각마다 멈춘 과정의 부등식을 써서 증명한다. 이 항목의 (2)는 판돈이 지시함수인 변환 하나로 증명한다. Proposition 3.1 의 증명(p.105)에는 T 가 X_n 이 λ 이하인 첫 시각으로 적혀 있는데, 이어지는 부등식 E[X_T 1_A] ≥ λP[A] 에 맞으려면 λ 이상인 첫 시각이어야 한다."
+    note: "Theorem 2.10 은 시각 j 에 먼저 멈춘 조각마다 멈춘 과정의 부등식을 써서 증명한다. 이 항목의 (2)는 판돈이 지시함수인 변환 하나로 증명한다. Proposition 3.1 의 증명(p.105)에는 T 가 X_n 이 λ 이하인 첫 시각으로 적혀 있는데, 이어지는 부등식 E[X_T 1_A] ≥ λP[A] 에 맞으려면 λ 이상인 첫 시각이어야 한다. (4)는 출처 Theorem 7.4 의 (i)에 해당하고, 기댓값이 유한한 멈춤 시각과 유계인 증분의 경우는 Exercise 2.12 의 (iii)에 있다. 예시 '양 끝에서 멈추는 걸음'은 출처 Example 7.3(p.116)과 같은 대상이고, 반례 '언젠가 반드시 멈추지만 평균이 달라지는 경우'는 출처 Example 4.5(p.110)와 같은 발상이다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "Probability/Martingale/OptionalSampling.lean:83, 134, 187; OptionalStopping.lean:41, 66, 142"
     checked: original
     note: "라이브러리의 최대 부등식(142행)은 0 이상인 하방 마팅게일에 대한 것이다. 이 항목의 (5)의 (i)은 부호를 가정하지 않는다. 역은 라이브러리가 두 멈춤 시각의 기댓값의 부등식에서 하방 마팅게일을 얻는 꼴(66행)이고, 이 항목의 (3)은 기댓값의 등식에서 마팅게일을 얻는 꼴이다."
+  - ref: lorig-applied-probability-and-stochastic-processes
+    loc: "2.4절 Theorem 2.4.3 (p.31), Theorem 2.4.5, Example 2.4.6 (p.32–33), Example 2.4.7 (p.33); 6.7절 Theorem 6.7.4 (p.94–95)"
+    checked: original
+    note: "멈춘 과정(Theorem 2.4.3)과 선택적 멈춤(Theorem 2.4.5)은 진술하고 증명하지 않는다. 예시 '양 끝에서 멈추는 걸음'은 출처 Example 2.4.6 과 같은 대상이고, 반례 '언젠가 반드시 멈추지만 평균이 달라지는 경우'의 열은 출처 Example 2.4.7(p.33)과 같은 꼴이다. Theorem 6.7.4 는 (5)의 (ii)에서 p = 2 인 경우이고, 처음 ε 이상이 되는 시각으로 나누어 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

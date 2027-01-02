@@ -11,13 +11,17 @@ requires: [stokes-theorem-on-a-manifold, riemannian-volume-form, integral-of-a-f
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Integrals on manifolds, Stokes' Theorem, 10-integration.tex:546–603, 831–889"
+    loc: "Integrals on manifolds; Stokes' Theorem, 10-integration.tex:546–603, 831–889"
     checked: original
-    note: "구면의 부피형식은 546–589행의 연습문제와 같은 형식이다. 출처는 가우스 적분으로 부피를 구하게 하고, 여기서는 831–839행의 연습문제처럼 공에 스토크스 정리를 쓴다. 적분이 0이 아닌 닫힌 형식이 완전하지 않다는 것은 878–885행의 따름정리이고, 불변 부피형식에 대한 적분의 불변은 591–603행이다. 원환면의 (4)는 이 사이트의 명제로 직접 증명했다."
+    note: "구면의 부피형식은 546–589행의 연습문제와 같은 형식이다. 출처는 가우스 적분으로 부피를 구하게 하고, 여기서는 831–839행의 연습문제처럼 공에 스토크스 정리를 쓴다. 적분이 0이 아닌 닫힌 형식이 완전하지 않다는 것은 878–885행의 따름정리이고, 불변 부피형식에 대한 적분의 불변은 591–603행이다."
   - ref: alexandrino-bettiol-lie-groups
     loc: "Proposition 2.17, p. 33–34"
     checked: original
-    note: "콤팩트 리 군에서 오른쪽 불변 부피형식으로 함수를 적분하고, 오른쪽 이동을 해도 적분이 같다는 것을 양쪽 불변 계량을 만드는 데 쓴다. (5)의 (iii)의 절반과 같은 계산이고 왼쪽과 오른쪽이 바뀌어 있다. 왼쪽 불변 형식이 오른쪽 이동으로 부호만 바뀔 수 있다는 (ii)와 나머지 절반은 이 사이트의 명제로 직접 증명했다."
+    note: "콤팩트 리 군에서 오른쪽 불변 부피형식으로 함수를 적분하고, 오른쪽 이동을 해도 적분이 같다는 것을 양쪽 불변 계량을 만드는 데 쓴다. (5)의 (iii)의 절반과 같은 계산이고 왼쪽과 오른쪽이 바뀌어 있다."
+  - ref: rossetti-differentiable-manifolds
+    loc: "Poincaré Duality, Differentiable Manifolds.tex:3641–3643"
+    checked: original
+    note: "원환면에서 두 각의 형식을 곱한 것을 적분하는 계산이 있다. (4)의 2차원인 경우와 예시 '원환면의 부피와 직사각형'의 부피형식은 그 형식의 상수배이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

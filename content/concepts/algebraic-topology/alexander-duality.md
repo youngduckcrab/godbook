@@ -14,6 +14,18 @@ sources:
     loc: "38 Applications, p. 112, Theorem 38.4, Example 38.5"
     checked: original
     note: "(1)은 Theorem 38.4 이다. 출처는 ∅ ≠ K 로 가정하고 계수환을 쓰며, 여집합의 축약 호몰로지를 쌍의 호몰로지로, 그것을 체흐 코호몰로지로 바꾸는 증명도 같다. (1)은 K = ∅ 도 다룬다. Example 38.5 는 q = 1, R = ℤ 에서 여집합의 성분의 수를 세는 것이고 (2)의 근거이다. (3)의 근방의 수축과 (4)의 초곡면은 이 항목에서 앞의 결과로 증명한다."
+  - ref: benedetti-differential-topology
+    loc: "12.2. A separation theorem, Proposition 12.2, p.216"
+    checked: original
+    note: "구면이나 ℝⁿ 에 매끄럽게 놓인 연결인 여차원 1 의 콤팩트 다양체의 여집합이 성분 둘을 갖는다는 명제이다. (4)의 (i)에서 S 가 연결인 경우와 같다. 출처는 법 2 보르디즘에서 횡단하는 곡선과의 교차수로 증명하고, 이 항목은 매끄럽다는 가정 없이 쌍대성에서 얻는다."
+  - ref: martelli-geometric-topology
+    loc: "9.1.4 소절, Corollary 9.1.8, p.272"
+    checked: original
+    note: "단일연결인 3차원 다양체가 방향 가능하지 않은 닫힌 곡면을 품지 않는다는 따름정리이다. (4)의 (ii)에서 n = 3 인 경우와 겹친다. 출처는 곡면의 관 근방에서 곡면과 한 번 만나는 고리를 써서 곡면의 류가 0이 아님을 보인다."
+  - ref: isabelle-hol-homology
+    loc: "isomorphic_homology_groups_Euclidean_complements, Invariance_of_Domain.thy:1114–1117"
+    checked: original
+    note: "ℝⁿ 의 두 닫힌집합이 위상동형이면 여집합의 호몰로지가 모든 차수에서 동형이라는 보조정리이다. 콤팩트 집합에서는 (1)에서도 나오는 결론이다. 출처는 쌍대성을 쓰지 않고 차원을 올려 견준다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

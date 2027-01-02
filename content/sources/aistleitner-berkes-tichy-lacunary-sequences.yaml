@@ -7,4 +7,4 @@ url: https://arxiv.org/abs/2301.05561
 arxiv: "2301.05561"
 access: open
 license: CC BY-NC-SA 4.0 (arXiv 초록 쪽의 라이선스 표시)
-note: "개관 논문이다. 정규수를 다루는 6절(pp.20–23)만 쓴다. PDF 58쪽이고 인쇄 쪽 = PDF 쪽. PDF 의 sha256 163d5904b6d97149c219c8689d2c454a993a00b9ba8dd255cd277f53c305af9f."
+note: "개관 논문이다. 정규수를 다루는 6절(pp.20–23)과, 반복로그의 법칙을 말하는 5절(pp.16–17), 교환가능한 열을 말하는 8절(pp.31–32)을 쓴다. PDF 58쪽이고 인쇄 쪽 = PDF 쪽. PDF 의 sha256 163d5904b6d97149c219c8689d2c454a993a00b9ba8dd255cd277f53c305af9f."

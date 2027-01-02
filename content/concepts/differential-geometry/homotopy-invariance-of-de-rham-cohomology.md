@@ -11,17 +11,17 @@ requires: [abstract-smooth-manifold, smooth-map-between-abstract-manifolds, diff
 proof: full
 sources:
   - ref: chua-differential-geometry
-    loc: "de Rham cohomology, dg.tex:2455–2559"
+    loc: "De Rham cohomology, dg.tex:2455–2559"
     checked: original
     note: "매끄러운 호모토피의 정의(2455–2462행)와 불변성의 증명(2465–2512행)이 있다. 형식을 dt 를 품은 부분과 품지 않은 부분으로 나누고 시간으로 적분하는 계산이 (1)의 증명과 같은 길이다. 매끄러운 호모토피 동치는 2551–2559행이다."
   - ref: sadun-differential-forms
-    loc: "5장 De Rham Cohomology, 3절 Integration over a fiber and the Poincare Lemma, Theorem 3.1–3.3, p.35–37"
+    loc: "5장 De Rham Cohomology, 3절 Integration over a fiber and the Poincare Lemma, Theorem 3.1–3.3, Exercise 6, p.35–37"
     checked: original
-    note: "ℝ × X 와 X 의 코호몰로지가 같다는 Theorem 3.1, 호모토픽인 사상이 같은 사상을 유도한다는 Theorem 3.3이 (4)의 (i)과 (2)에 해당한다. 변형 수축은 p.37의 Exercise 6이다. 출처의 연산자는 0에서 t까지 적분해 곱공간 위의 형식을 만들고, 이 항목의 연산자는 0에서 1까지 적분해 M 위의 형식을 만든다."
+    note: "ℝ × X 와 X 의 코호몰로지가 같다는 Theorem 3.1은 (4)의 (ii)에서 유클리드 공간이 1차원인 경우이고, 호모토픽인 사상이 같은 사상을 유도한다는 Theorem 3.3은 (2)에 해당한다. 변형 수축은 p.37의 Exercise 6이고 (4)의 (iii)에 해당한다. 출처의 연산자는 0에서 t까지 적분해 곱공간 위의 형식을 만들고, 이 항목의 연산자는 0에서 1까지 적분해 M 위의 형식을 만든다."
   - ref: seri-analysis-on-manifolds
-    loc: "De Rham cohomology, 9-cohomology.tex:61–146, 197–260"
+    loc: "Poincaré lemma, 9-cohomology.tex:61–260, 283–302"
     checked: original
-    note: "호모토피와 호모토피 동치의 정의는 61–65행, 불변성은 69–146행과 197–237행, 축약가능한 경우는 241–260행이다. 출처는 흐름과 카르탕의 공식으로 증명한다."
+    note: "호모토피와 호모토피 동치의 정의는 61–65행, 불변성은 69–146행과 197–237행, 축약가능한 경우는 241–260행이다. 76–79행의 연산자와 공식은 (1)의 것과 같고, 출처는 그것을 흐름과 카르탕의 공식으로 증명한다. 원점을 뺀 유클리드 공간과 구면이 호모토피 동치라는 290행의 말은 (4)의 (v)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -10,13 +10,17 @@ summary: "커지는 부분 σ-대수의 열을 여과라 하고, 그 여과에 �
 requires: [probability-space, independence-of-sigma-algebras, conditional-expectation-given-a-sigma-algebra, conditional-jensen-inequality, lp-seminorm-on-a-probability-space, expectation-of-independent-products, convex-function, slope-inequalities-for-convex-functions, derivative-and-monotonicity, measurable-function, operations-on-measurable-functions, linearity-of-the-measure-integral, integrable-function-for-a-measure, markov-inequality-and-null-integral, monotone-convergence-theorem-for-integrals, termwise-integration-of-series-for-a-measure, finite-sum-of-reals, finite-product-of-reals, countably-infinite-set]
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 1절 Definition 1.3 (p.95), Example 1.4 (pp.95–96), Example 1.5, Proposition 1.7 (p.96); 2절 Definition 2.1, Example 2.3, Proposition 2.4, Corollary 2.5 (p.101)"
+    loc: "4장 1절 여과와 Remark 1.1, Definition 1.3 (p.95), Example 1.4 (pp.95–96), Example 1.5, Proposition 1.7 (p.96); 2절 Definition 2.1, Remark 2.2, Example 2.3, Proposition 2.4, Corollary 2.5 (p.101)"
     checked: original
     note: "출처는 여과를 쓰는 마팅게일을 조건부 기댓값의 등식 E[X_n|F_m] = X_m(m ≤ n)으로 정한다. 이 항목은 F_n 의 사건 위의 적분의 등식으로 정하고 (1)에서 두 꼴을 잇는다. 볼록함수 정리(Proposition 2.4)는 마팅게일에 대한 것이고, 이 항목의 (2)는 하방 마팅게일과 단조증가인 볼록함수도 함께 다룬다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "Probability/Martingale/Basic.lean:49, 102, 148, 240, 326, 421"
     checked: original
     note: "라이브러리의 정의(49행)는 조건부 기댓값의 등식이고, 적분의 등식에서 마팅게일을 얻는 정리(421행)와 적분의 부등식에서 하방 마팅게일을 얻는 정리(240, 326행)가 따로 있다. 이 항목은 적분의 등식을 정의로 삼는다."
+  - ref: lorig-applied-probability-and-stochastic-processes
+    loc: "2.3절 Definition 2.3.5, (2.4) (p.28), 2.4절 Example 2.4.7 (p.33), 2.5절 Exercises 2.4–2.5 (p.34); 6.7절 Definition 6.7.1 (p.93)"
+    checked: original
+    note: "출처는 조건부 기댓값의 등식으로 정의하고, 한 걸음의 등식 (2.4)에서 여러 걸음의 등식을 탑 성질로 얻는다(p.28). 예시 '두 배씩 커지다가 0이 되는 마팅게일'은 출처 Example 2.4.7(p.33)의 X 와 같은 꼴의 열이다. 출처는 동전을 거듭 던지는 확률공간에서 적는다. Exercise 2.4 는 (4)의 (iv)와 같은 사실이고, 첫째 확인 질문처럼 여과를 바꾸는 물음은 Exercise 2.5 의 (b)에 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

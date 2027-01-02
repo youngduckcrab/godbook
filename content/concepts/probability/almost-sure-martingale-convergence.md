@@ -11,13 +11,17 @@ requires: [filtration-and-martingale, martingale-transform, upcrossing-inequalit
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 4절 Lemma 4.1, 4.2 (p.108), Theorem 4.3, Corollary 4.4 (p.109), Example 4.5 (p.110), 8절 Theorem 8.10 (p.122)"
+    loc: "4장 4절 Lemma 4.1, 4.2 (p.108–109), Theorem 4.3, Corollary 4.4 (p.109), Example 4.5 (p.110), 8.2절 (p.121), Theorem 8.10 (p.122)"
     checked: original
-    note: "출처의 Theorem 4.3 은 절댓값의 기댓값이 유계라는 가정으로 적고, 4절 첫머리에서 그것이 양의 부분의 기댓값이 유계라는 것과 같음을 적는다. 이 항목의 (4)는 Theorem 8.10 에 해당하며, 출처는 거의 확실한 수렴과 L¹ 수렴으로 적고 이 항목은 L² 수렴으로 적는다. 출처의 Example 4.5 는 0에서 멈춘 걸음이 L¹ 수렴하지 않는 예이다."
+    note: "출처의 Theorem 4.3 은 절댓값의 기댓값이 유계라는 가정으로 적고, 4절 첫머리에서 그것이 양의 부분의 기댓값이 유계라는 것과 같음을 적는다. 이 항목의 (4)는 Theorem 8.10 에 해당하며, 출처는 거의 확실한 수렴과 L¹ 수렴으로 적고 이 항목은 L² 수렴으로 적는다. 그 앞의 직교 계산은 p.121 에 있다. 예시 '0에서 멈추는 걸음'은 출처 Example 4.5(p.110)와 같은 대상이고, 거의 확실히 멈춘다는 것을 수렴에서 얻는 논증도 같다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "Probability/Martingale/Convergence.lean:182–207"
     checked: original
     note: "라이브러리는 L¹ 반노름이 유계인 하방 마팅게일의 상향 교차의 횟수가 거의 확실히 유한함을 보이고 수렴을 얻는다."
+  - ref: lorig-applied-probability-and-stochastic-processes
+    loc: "6.7절 Theorem 6.7.5 (p.95–96); 2.4절 Example 2.4.7 (p.33)"
+    checked: original
+    note: "Theorem 6.7.5 는 제곱의 기댓값이 유계인 마팅게일이 거의 확실히, 그리고 L² 수렴한다는 것으로 (4)에 해당한다. 출처는 상향 교차를 세지 않고 최댓값의 부등식 Theorem 6.7.4 로 거의 확실한 코시 열임을 보인다. 반례 '모든 점에서 수렴하지만 기댓값이 따라가지 않는 마팅게일'의 열은 출처 Example 2.4.7(p.33)과 같은 꼴이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

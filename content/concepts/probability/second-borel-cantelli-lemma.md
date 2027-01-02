@@ -11,13 +11,13 @@ requires: [probability-space, independence-of-sigma-algebras, expectation-of-ind
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "5.3절 Lemma 5.24 (p.45–46)"
+    loc: "5.3절 Lemma 5.24 (p.45–46), 5.3.1–5.3.2 (p.46–47)"
     checked: original
-    note: "출처의 (ii)는 독립인 사건열에서 여사건의 교집합의 확률을 곱으로 계산해 증명한다. 이 항목은 쌍마다 독립만 가정하므로 그 계산을 쓰지 않고, 일어난 사건의 개수의 분산을 어림한다."
+    note: "출처의 (ii)는 독립인 사건열에서 여사건의 교집합의 확률을 곱으로 계산해 증명한다. 이 항목은 쌍마다 독립만 가정하므로 그 계산을 쓰지 않고, 일어난 사건의 개수의 분산을 어림한다. 예시 '확률이 1/n 인 사건열과 1/n² 인 사건열'은 출처 5.3.2(p.46–47)와 같은 발상이다. 출처는 지수분포를 따르는 독립인 열에서 확률이 1/n 인 사건열과 1/n^{1+ε} 인 사건열을 견준다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "6.6절 Lemma 6.6.1 (p.91–92)"
+    loc: "6.6절 Lemma 6.6.1 (p.91–92); Exercise 6.6 (p.103)"
     checked: original
-    note: "출처는 독립인 사건열에서 1 − x ≤ e^{−x} 로 증명한다. 가정과 증명이 이 항목과 다르다."
+    note: "출처는 독립인 사건열에서 1 − x ≤ e^{−x} 로 증명한다. 가정과 증명이 이 항목과 다르다. Exercise 6.6 의 (b)는 값이 0 과 1 인 독립인 열이 거의 확실히 0 으로 수렴하는 것과 확률의 합이 유한한 것이 같음을 보이라는 문제로, (4)와 같은 갈림이다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "Probability/BorelCantelli.lean:69"
     checked: original

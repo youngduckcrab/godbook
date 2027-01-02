@@ -11,13 +11,13 @@ requires: [probability-space, independence-of-sigma-algebras, measure-extension-
 proof: full
 sources:
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "1.3.2절 Infinite sequence of coin tosses (p.4–6)"
+    loc: "1.3.1절 (p.4), 1.3.2절 Infinite sequence of coin tosses (p.4–6)"
     checked: original
-    note: "출처는 동전의 무한열의 공간에서 앞 몇 번의 결과로 적히는 사건의 σ-대수를 차례로 만들고, 그 합집합이 생성한 σ-대수 위의 확률을 확장정리에 맡긴다. 이 항목은 그런 확률공간이 있다는 것을 (3)의 (b)와 (e)로 적고, 그것이 길이를 주는 측도가 있다는 것과 같은 말임을 보인다."
+    note: "1.3.1절은 (0, 1)에서 수 하나를 고르게 고르는 모형을 열린구간에 길이를 주는 확률로 정한다. 출처는 동전의 무한열의 공간에서 앞 몇 번의 결과로 적히는 사건의 σ-대수를 차례로 만들고, 그 합집합이 생성한 σ-대수 위의 확률을 확장정리에 맡긴다. 이 항목은 그런 확률공간이 있다는 것을 (3)의 (b)와 (e)로 적고, 그것이 길이를 주는 측도가 있다는 것과 같은 말임을 보인다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Example 4.5 (p.149)"
+    loc: "부록 A 4절 Example 4.5 (p.149), 부록 A 9절 Remark 9.6 (p.159), 5장 2절 Proposition 2.1 의 증명 (p.130)"
     checked: original
-    note: "출처는 (ℝ, 𝓑(ℝ)) 위에 열린구간 (a, b)의 값이 b − a 인 측도가 하나뿐이라 하고 그것을 르베그 측도라 부른다. 이 항목의 (3)의 (d)가 그 측도가 있다는 조건이다. 출처는 존재를 증명 없이 쓴다."
+    note: "출처는 (ℝ, 𝓑(ℝ)) 위에 열린구간 (a, b)의 값이 b − a 인 측도가 하나뿐이라 하고 그것을 르베그 측도라 부른다. 이 항목의 (3)의 (d)가 그 측도가 있다는 조건이다. 출처는 존재를 증명 없이 쓰고, 유일성은 Remark 9.6 에서 단조족 정리로 얻는다. Proposition 2.1 의 증명은 [0, 1) 위의 르베그 측도에서 이진 전개의 숫자가 독립이고 0 과 1 을 확률 1/2 씩 갖는다는 것을 쓴다. (2)가 이 사실이다."
   - ref: sandoval-romero-measure-and-integration
     loc: "Example 4.11 (p.95)"
     checked: original

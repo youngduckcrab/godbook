@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(4)의 진술이 출처의 것이다. 출처는 n = 1 에서 z 를 z^k 로 보내는 함수로 시작하여, 공으로 넓히고 경계를 한 점으로 모으는 방법으로 차원을 하나씩 올린다. 이 항목은 식 하나로 쓴 함수의 역상과 국소 차수를 센다."
   - ref: chen-napkin
-    loc: "Bonus: Cellular homology 장, Degrees 절, tex/homology/cellular.tex:6–76"
+    loc: "Bonus: Cellular homology 장, Degrees 절, tex/homology/cellular.tex:6–75; A few harder problems to think about 절, tex/homology/cellular.tex:668–673"
     checked: original
-    note: "출처는 z 를 z^k 로 보내는 함수의 사상도가 k 라는 것과 반사의 사상도가 −1 이라는 것을 예로 든다."
+    note: "출처는 z 를 z^k 로 보내는 함수의 사상도가 k 라는 것과 반사의 사상도가 −1 이라는 것을 예로 든다. 전사가 아니면 사상도가 0 이라는 668–673 행의 문제는 반례 '(6)은 대수학의 기본정리의 증명이 아니다'에서 쓰는 사실이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

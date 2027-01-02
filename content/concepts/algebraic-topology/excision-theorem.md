@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 Theorem 10.2 가 (1)이고, 31–32쪽의 유도가 (2)의 증명이다. Corollary 10.3 은 A 를 한 점으로 뭉갠 공간과의 비교이고, 그 증명 안에서 (3)의 두 동형을 쓴다. 이 항목은 몫공간을 쓰지 않고 그 두 동형만 적는다."
   - ref: chen-napkin
-    loc: "Excision and relative homology 장, Excision 절, Theorem [Excision], tex/homology/excision.tex:288–300; The category of pairs 절의 끝 연습문제, tex/homology/excision.tex:278–283; Invariance of dimension 절, tex/homology/excision.tex:464–472"
+    loc: "Excision and relative homology 장, Excision 절, Theorem [Excision], tex/homology/excision.tex:288–300; The category of pairs 절의 끝 연습문제, tex/homology/excision.tex:278–283; Invariance of dimension 절, tex/homology/excision.tex:464–473; Excision 절, Theorem [Relative homology ⟹ quotient space]의 증명, tex/homology/excision.tex:348–394"
     checked: original
-    note: "출처는 절제 정리를 증명 없이 적는다. (3)의 첫 동형이 연습문제의 내용이고, (4)는 K 가 한 점일 때 국소 호몰로지의 정의 뒤에 적혀 있다."
+    note: "출처는 절제 정리를 증명 없이 적는다. (3)의 첫 동형이 연습문제의 내용이고, (4)는 K 가 한 점일 때 국소 호몰로지의 정의 뒤에 적혀 있다. 몫공간과 비교하는 정리의 증명(348–394 행)도 (3)의 두 동형을 거친다."
   - ref: isabelle-hol-homology
     loc: "Simplices.thy:2675 (excised_chain_exists); Homology_Groups.thy:1073 (homology_excision_axiom)"
     checked: original

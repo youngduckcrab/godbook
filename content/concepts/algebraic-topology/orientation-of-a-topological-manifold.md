@@ -11,9 +11,21 @@ summary: 점마다 그 둘레의 n차 호몰로지의 생성원을 국소적으�
 requires: [module, topological-manifold, homology-near-compact-sets, relative-singular-homology, covering-map, number-of-sheets, simply-connected-space, orbit-space-examples, excision-theorem, singular-homology-of-balls-and-spheres, singular-mayer-vietoris-sequence, basis-for-a-topology, lifting-criterion, sphere-is-simply-connected, homotopy-invariance-of-singular-homology]
 sources:
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "32 Cap product and Čech cohomology, p. 94; 35 Topological manifolds, Definitions 35.6, 35.8, Example 35.7, p. 105, Construction 35.9, pp. 105–106, Theorem 35.12, p. 106; 36 Fundamental class, Theorem 36.3, pp. 107–108, Definition 36.5, p. 108, p. 109 의 목록; 37 Covering spaces and Poincaré duality, Corollary 37.4, p. 110"
+    loc: "32 Cap product and Čech cohomology, p. 94; 35절(Finish off the proof of Ȟ^p excision, topological manifolds, fundamental classes), Definitions 35.6, 35.8, Example 35.7, p. 105, Construction 35.9, pp. 105–106, Theorem 35.12, p. 106; 36 Fundamental class, Theorem 36.3, pp. 107–108, Definition 36.5, p. 108, p. 109 의 목록; 37 Covering spaces and Poincaré duality, Corollary 37.4, p. 110"
     checked: original
-    note: "출처는 점마다의 국소 호몰로지를 모은 공간에 위상을 주고 그 단면으로 방향을 정한다. 이 항목은 같은 조건을 점마다 열린집합 하나와 류 하나가 있다는 말로 적는다. 출처는 (2)의 류가 있다는 것의 증명을 합집합의 단계까지만 적고, 방향이 없는 연결인 닫힌 다양체의 n차 호몰로지는 109쪽에서 미루어 두었다가 110쪽에서 기본군의 작용에 고정된 원소로 설명하며, 모든 계수의 답을 Corollary 37.4 에 적는다. 이 항목의 (6)은 같은 답을 이중 덮개의 연결성에서 얻는다. 이중 덮개가 늘 방향을 갖는다는 것은 108–109쪽에 있다. 단일연결이면 방향이 있다는 것과 실사영공간의 계산은 이 항목에서 적었다."
+    note: "출처는 점마다의 국소 호몰로지를 모은 공간에 위상을 주고 그 단면으로 방향을 정한다. 이 항목은 같은 조건을 점마다 열린집합 하나와 류 하나가 있다는 말로 적는다. 출처는 (2)의 류가 있다는 것의 증명을 합집합의 단계까지만 적고, 방향이 없는 연결인 닫힌 다양체의 n차 호몰로지는 109쪽에서 미루어 두었다가 110쪽에서 기본군의 작용에 고정된 원소로 설명하며, 모든 계수의 답을 Corollary 37.4 에 적는다. 이 항목의 (6)은 같은 답을 이중 덮개의 연결성에서 얻는다. 이중 덮개가 늘 방향을 갖는다는 것은 108–109쪽에 있다. 출처는 방향 국소계를 기본군에서 ℤ/2 로 가는 준동형으로 적고(110쪽), 이 항목은 (5)의 (iii)을 이중 덮개에서 얻는다. Example 35.7 은 ℝP² 가 정수 계수의 기본류를 갖지 않고 법 2 계수의 기본류를 갖는다는 것을 표로 적으며, 예 '실사영평면과 계수'와 겹친다."
+  - ref: chen-napkin
+    loc: "Application of cohomology 장 끝의 문제, tex/homology/cup-product.tex:1015–1020"
+    checked: original
+    note: "차원이 짝수인 실사영공간이 방향 가능하지 않음을 보이라는 문제이다. (7)의 한쪽 방향이며, 힌트는 베티 수의 대칭을 쓰라는 것이다. 이 항목은 대척 사상이 가장 높은 차수에 유도하는 준동형으로 판정한다."
+  - ref: benedetti-differential-topology
+    loc: "2.9. Parallelizable, combable and orientable manifolds, Proposition 2.16, Example 2.17, p.59"
+    checked: original
+    note: "매끄러운 다양체에서 두 겹의 방향 덮개를 접다발의 행렬식 다발로 만든다. Proposition 2.16 은 연결인 다양체가 방향 가능한 것은 정확히 그 덮개가 연결이 아닐 때라는 것으로 (5)의 (ii)에 해당하고, Example 2.17 은 차원이 짝수인 실사영공간이 방향 가능하지 않다는 것으로 (7)의 한쪽이다."
+  - ref: sadun-differential-forms
+    loc: "6. Top cohomology, Poincare duality, and degree, 3절 Poincare duality, Exercise 6, p.55"
+    checked: original
+    note: "연습문제에 붙은 말에서 단일연결인 매끄러운 다양체가 모두 방향 가능하다고 적는다. 까닭은 적지 않는다. (5)의 (iii)과 같은 내용이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

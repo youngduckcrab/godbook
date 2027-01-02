@@ -11,7 +11,7 @@ requires: [law-of-a-random-variable, independence-of-sigma-algebras, product-mea
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Theorem 5.13, Remark 5.14 (p.41–42); Theorem 4.3 (p.89)"
+    loc: "2장 5.2절 Theorem 5.13, Remark 5.14 (p.41–42), 3장 4절 Theorem 4.3 (p.89)"
     checked: original
     note: "Theorem 5.13 은 독립이 결합분포가 분포의 곱이라는 것과 같다는 정리이고 이 항목의 (1)과 같은 사실이다. Theorem 4.3 은 X 가 부분 σ-대수 𝓖 와 독립이고 Y 가 𝓖-가측일 때 g(X, Y) 의 𝓖 에 관한 조건부 기댓값을 y 마다 적분한 함수에 Y 를 대입해 얻는다는 정리이다. (2)는 그것을 조건부 기댓값을 쓰지 않고 𝓖 의 모든 사건 위의 적분의 등식으로 적은 것이다. 출처의 증명은 X 와 (Y, Z) 를 묶은 분포를 쓰고, 이 항목의 증명은 사건 하나를 고정해 곱측도의 유일성을 쓴다."
   - ref: mathlib4-measure-theoretic-probability

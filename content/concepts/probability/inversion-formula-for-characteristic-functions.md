@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "(4)는 출처 Theorem 3.3.6 의 가정에서 얻는 결론이다. 출처는 밀도가 있다고 놓고 푸리에 반전으로 증명의 줄기만 적으며(Sketch of proof), 이 항목은 밀도가 있다는 것까지 (2)에서 끌어낸다. 출처는 이어서 연속이 아닌 확률변수의 반전 정리도 있다고만 적는다. (2)가 그런 정리이다."
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Theorem 4.4 (p.37)"
+    loc: "2장 4절 Theorem 4.4 (p.37)"
     checked: original
     note: "(3)의 (ii)의 어려운 방향이 출처 Theorem 4.4 이고, 출처는 그 자리에서 증명을 적지 않는다('No proof here.')."
   - ref: mathlib4-measure-theoretic-probability
     loc: "MeasureTheory/Measure/CharacteristicFunction/Basic.lean:256"
     checked: original
     note: "출처는 특성함수가 같은 두 유한 측도가 같다는 것을 완비인 가분 내적공간에서 보인다. 이 항목은 직선 위의 확률에서 반전 공식을 거쳐 증명한다."
+  - ref: guney-theory-of-statistics
+    loc: "6.2절 Theorem 6.6 (p.43–44), 6.5절 Example 6.18 (p.48)"
+    checked: original
+    note: "(2), (3)의 (i), (4)가 이 정리 하나에 모두 있다. 적분과 기댓값의 순서를 바꾸고 사인 적분의 극한 π/2 를 쓰는 길도 같다. 출처는 극한이 a < X < b 의 확률에 양 끝점의 확률의 절반씩을 더한 것이라고 적는데, 끝점에 무게가 있는 반례가 이 현상이다. 독립인 정규분포의 합이 정규분포라는 예시는 Example 6.18 의 끝에도 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

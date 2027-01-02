@@ -11,13 +11,13 @@ summary: 닫힌 연속 경로를 1-단체로 보면 기본군에서 1차 특이 
 requires: [module, singular-simplex-and-chain-complex, singular-homology, continuous-path, path-homotopy, fundamental-group, change-of-base-point, induced-homomorphism, commutator-subgroup, path-component, fundamental-group-of-circle, free-module-on-a-set, realization-of-a-simplex-is-contractible, contractible-space, simply-connected-space, groupoid-laws-for-paths, first-isomorphism-theorem, singular-homology-and-path-components, hawaiian-earring, fundamental-group-of-a-wedge-of-circles]
 sources:
   - ref: chen-napkin
-    loc: "Singular homology 장, The singular homology groups 절, Theorem [Hurewicz theorem]과 Remark, tex/homology/singular.tex:242–285, 342–353"
+    loc: "Singular homology 장, The singular homology groups 절, Theorem [Hurewicz theorem]과 두 Remark, tex/homology/singular.tex:171–184, 242–285, 그리고 그 뒤의 예, tex/homology/singular.tex:287–352; The long exact sequence 장, Proposition [The homology groups of the figure eight], tex/homology/long-exact.tex:372–415"
     checked: original
-    note: "출처는 (2)와 (3)의 자연성을 진술하고 'We won't prove this but you can see it roughly from the example'이라고 적는다. 증명은 이 사이트의 것이다. 반례 '후레비치 사상이 단사가 아닌 공간'의 공간은 342–353 행의 예 The first homology group of the figure eight 와 같다."
+    note: "출처는 (2)와 (3)의 자연성을 진술하고 'We won't prove this but you can see it roughly from the example'이라고 적는다. 증명은 이 사이트의 것이다. 반례 '후레비치 사상이 단사가 아닌 공간'의 공간은 342–352 행의 예 The first homology group of the figure eight 와 같고, 그 1차 호몰로지는 long-exact.tex:372–415 에서 계산한다. 확인 질문 '아벨화가 자명한 군'의 상황은 182–183 행에도 적혀 있다. (5)의 원의 1차 호몰로지는 287–296 행의 예와 같은 결과이다."
   - ref: miller-devalapurkar-algebraic-topology
-    loc: "2 More about homology, Example 2.1, pp. 7–8"
+    loc: "2 More about homology, Example 2.1, pp. 7–8; 47 Action of π1, simple spaces, and the Hurewicz theorem, Definition 47.9, p. 149"
     checked: original
-    note: "(1)의 (i)과 (iv)가 이 예의 내용이다. 출처도 두 꼭짓점을 같은 점으로 보내는 2-단체와 상수 2-단체를 쓴다."
+    note: "(1)의 (i)과 (iv)가 이 예의 내용이다. 출처도 두 꼭짓점을 같은 점으로 보내는 2-단체와 상수 2-단체를 쓴다. 149쪽은 후레비치 사상을 모든 차수에서 정하고, 1차에서 기본군의 아벨화와 H_1 사이의 동형을 준다는 (2)를 진술한 뒤 증명은 다른 책에 맡긴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,13 +11,13 @@ requires: [abstract-smooth-manifold, smooth-map-on-a-subset, topological-space, 
 proof: full
 sources:
   - ref: seri-analysis-on-manifolds
-    loc: "Differentiable manifolds, 1-manifolds.tex:415–428"
+    loc: "Differentiable manifolds, 1-manifolds.tex:415–428; Topological manifolds, 1-manifolds.tex:153–174"
     checked: original
-    note: "출처는 (가), (나), (다)와 (3)의 (i)의 조건을 함께 가정하고 구조가 꼭 하나 있다고 진술하며, 증명을 연습문제로 남긴다(425–428행). 이 항목은 위상에 관한 (1)과 구조에 관한 (2)를 나누고, 하우스도르프를 확인하는 방법으로 (3)의 (ii)를 더했다."
+    note: "출처는 (가), (나), (다)와 (3)의 (i)의 조건을 함께 가정하고 구조가 꼭 하나 있다고 진술하며, 증명을 연습문제로 남긴다(425–428행). 이 항목은 위상에 관한 (1)과 구조에 관한 (2)를 나누고, 하우스도르프를 확인하는 방법으로 (3)의 (ii)를 더했다. 반례 '하우스도르프 조건을 뺀 경우'는 153–174행의 연습문제와 같은 대상이다."
   - ref: chua-differential-geometry
-    loc: "Manifolds, dg.tex:221–223"
+    loc: "Manifolds, dg.tex:201–223"
     checked: original
-    note: "아틀라스가 집합 위의 위상을 정한다는 것이 다양체의 정의 바로 앞의 연습문제에 있다. (1)의 열린집합의 정의와 같다."
+    note: "아틀라스가 집합 위의 위상을 정한다는 것이 다양체의 정의 바로 앞의 연습문제에 있다. (1)의 열린집합의 정의와 같다(221–223행). 반례 '하우스도르프 조건을 뺀 경우'는 201–215행의 예와 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
