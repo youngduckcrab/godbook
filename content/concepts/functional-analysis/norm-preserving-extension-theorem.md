@@ -11,17 +11,29 @@ requires: [hahn-banach-for-sublinear-functionals, sublinear-functional-and-semin
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.2 The Hahn-Banach Theorem and some of its consequences, Theorem 3.5 와 증명 (pp.59–60), Corollary 3.1–3.3 (pp.61–62)"
+    loc: "3.2 The Hahn-Banach Theorem and some of its consequences, Exercise 3.1 (p.57), Exercise 3.2 와 그 앞의 문단 (p.59), Theorem 3.5 와 증명 (pp.59–60); 3.3 The dual of a Banach space, Corollary 3.1–3.3 (pp.61–62), Exercise 3.9 (p.63)"
     checked: original
-    note: "복소수인 경우를 실수부의 연장에서 얻는 길과, 노름을 지키는 연장, 노름을 재는 범함수, 부분공간까지의 거리를 재는 범함수가 이 항목의 (1)–(4)에 해당한다. 출처는 초른의 보조정리를 써서 모든 노름공간에서 진술한다. 이 항목은 정렬 가분을 가정하고 선택을 쓰지 않는다."
+    note: "복소수인 경우를 실수부의 연장에서 얻는 길과, 노름을 지키는 연장, 노름을 재는 범함수, 부분공간까지의 거리를 재는 범함수가 이 항목의 (1)–(4)에 해당한다. 출처는 Theorem 3.5 를 벡터공간에서, Corollary 3.1 과 3.2 를 바나흐 공간에서, 3.3 을 노름공간에서 정렬 가분의 가정 없이 진술하고 초른의 보조정리를 쓴다. 가분이면 초른의 보조정리가 필요 없다는 것은 p.59 에 있다. 이 항목은 정렬 가분을 가정하고 선택을 쓰지 않는다. Exercise 3.1 은 힐베르트 공간에서 연장이 하나뿐이라는 것이고, Exercise 3.9 는 지수가 1 인 수열공간의 1차원 부분공간에서 노름을 지키는 연장을 모두 찾게 한다. 예시 '연장이 하나뿐인 경우와 여럿인 경우'와 같은 발상이다."
   - ref: blackadar-farah-absoluteness-for-analysts
-    loc: "2절, Proposition 2.0.2 (p.4)"
+    loc: "2절, Proposition 2.0.1 의 (1) (p.3), 증명 (1)과 그 뒤의 문단 (p.4), Proposition 2.0.2 (p.4)"
     checked: original
-    note: "정렬된 조밀한 부분집합이 있는 바나흐 공간에서 한–바나흐 연장 정리가 성립한다는 것을 적는다. (2)는 바나흐 공간이 아닌 노름공간에서도 같은 것을 말한다."
+    note: "정렬된 조밀한 부분집합이 있는 바나흐 공간에서 한–바나흐 연장 정리가 성립한다는 것을 적는다. 가분인 경우는 2.0.1 의 (1)이고, 증명 뒤의 문단은 그것이 가분 노름공간에서도 성립한다고 적는다((7)). (2)는 정렬 가분인 경우를 바나흐 공간이 아닌 노름공간에서도 말한다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "exists_extension_norm_eq, exists_dual_vector, Analysis/Normed/Module/HahnBanach.lean:43, 66"
     checked: original
     note: "(2)와 (3)의 형식 증명이다. 정렬 가분을 가정하지 않는다."
+  - ref: karagila-zornian-functional-analysis
+    loc: "4.1 Extending linear functionals, Theorem 52 와 증명 (p.24)"
+    checked: original
+    note: "가분 바나흐 공간에서 노름을 지키는 연장을 조밀한 열을 따라 선택 없이 만든다. (7)에서 (2)를 가분인 경우로 읽은 것에 해당한다."
+  - ref: acosta-babb-exploring-convexity
+    loc: "Proposition 12, Example 13 (pp.6–7), Theorem 14, Corollary 15, Example 16 (p.7)"
+    checked: original
+    note: "Proposition 12 는 바나흐 공간에서의 (2)이고 증명은 다른 책을 가리킨다. Example 13 은 벡터의 노름을 재는 범함수이다((3)의 (i)). Theorem 14 는 쌍대공간이 엄격하게 볼록하면 노름을 지키는 연장이 하나뿐이라는 것이고, Example 16 은 지수가 1 인 수열공간에서 연장이 둘인 예이다. 예시 '연장이 하나뿐인 경우와 여럿인 경우'와 같은 발상이다."
+  - ref: saito-bnb-theorem-and-minimum-modulus
+    loc: "2절, Lemma 13 (p.8), Lemma 17, Remark 18 (p.9)"
+    checked: original
+    note: "Lemma 13 은 실바나흐 공간에서의 (2)이고, Lemma 17 과 Remark 18 은 부분공간에서 영이고 점까지의 거리를 재는 범함수이다((4)의 (i)). 출처는 점에서의 값을 1 로 맞추어 노름이 거리의 역수가 된다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

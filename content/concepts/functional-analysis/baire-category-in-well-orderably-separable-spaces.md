@@ -11,13 +11,21 @@ requires: [well-orderably-separable-space, closed-sets-selection-theorem, baire-
 proof: full
 sources:
   - ref: karagila-zornian-functional-analysis
-    loc: "2절, Theorem 17 과 증명 (p.10)"
+    loc: "2.3 Do we really need the axiom of choice?, Theorem 17 과 증명 (p.10)"
     checked: original
     note: "가분인 완비 거리공간의 경우이다. 출처의 증명은 조밀한 수열에서 번호가 가장 작은 점을 차례로 고른다. 이 항목은 번호 대신 정렬된 조밀한 집합과 자연수의 순서쌍의 정렬을 쓰고, 반지름과 중심을 한꺼번에 고른다. 가까운 점을 좇는 길은 출처의 것과 같다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "BaireSpace.of_completelyPseudoMetrizable (Topology/Baire/CompleteMetrizable.lean:27)"
     checked: original
     note: "모든 완비 유사거리공간에 대한 진술이고 선택을 쓴다. 이 항목은 정렬 가분을 가정하는 대신 선택을 쓰지 않는다."
+  - ref: blackadar-farah-absoluteness-for-analysts
+    loc: "2절, Proposition 2.0.1 의 증명 (6) (p.4)"
+    checked: original
+    note: "가분인 완비 거리공간의 베어 범주 정리에 선택이 필요 없다고 적는다((5))."
+  - ref: arcozzi-functional-analysis
+    loc: "3.5절, Theorem 3.12 와 증명 (p.71)"
+    checked: original
+    note: "모든 완비 거리공간에서 진술하고, 공의 중심과 반지름을 차례로 골라 증명한다. 이 항목은 정렬 가분을 가정하여 그 고르는 일을 정렬 순서로 정한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

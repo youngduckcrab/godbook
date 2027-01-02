@@ -10,17 +10,21 @@ summary: 노름공간에는 유계 범함수들이 정하는 약위상을, 쌍�
 requires: [locally-convex-topology, normed-space, norm-preserving-extension-theorem, bidual-and-reflexive-space, well-orderably-separable-space, bounded-linear-operator, space-of-bounded-operators, norms-on-finite-dimensional-spaces, separable-normed-space, weak-convergence-in-a-hilbert-space, hilbert-space, limit-superior-and-inferior, sequence-in-a-space, hausdorff-space, closure-by-neighborhoods, closed-set, compact-space, subspace-topology, continuous-map, homeomorphism, comparing-topologies, dimension-over-a-field, span-and-independence-over-a-field, intermediate-value-theorem, composition-of-continuous-maps, continuity-criteria]
 sources:
   - ref: ramesh-weak-topologies
-    loc: "2.2절 Definition 2.7, Proposition 2.8, Theorem 2.9 (p.8), Theorem 2.26 (p.11), Theorem 2.29, Remark 2.30 (pp.12–13); 3절 Definition 3.1, Remark 3.2, Proposition 3.3 (p.14), Theorem 3.4, Proposition 3.5, Remark 3.6 (p.15)"
+    loc: "2.2절 Definition 2.7, Proposition 2.8, Theorem 2.9 (p.8), Remark 2.13 (p.9), Proposition 2.17 (pp.9–10), Theorem 2.26 (p.11), Theorem 2.29, Remark 2.30 (pp.12–13); 3절 Definition 3.1, Remark 3.2, Proposition 3.3 (p.14), Theorem 3.4, Proposition 3.5, Remark 3.6 (p.15); 연습문제 (3), (4), (5), (9) (p.19)"
     checked: original
-    note: "약위상과 약*위상의 정의와 (1), (2), (6)에 해당하는 진술, (7)의 (ii)에 해당하는 Proposition 3.5 의 (2)가 있다. 출처는 약위상이 하우스도르프라는 것을 한–바나흐 정리에서 얻고 공간에 가정을 두지 않는다. 이 항목은 그 정리를 쓰는 곳에 정렬 가분을 적는다. Theorem 2.29 의 증명은 쌍대공간이 무한차원임을 쓰고, 이 항목은 공간의 차원만으로 공통 핵이 영공간이 아님을 보인다."
+    note: "약위상과 약*위상의 정의와 (1), (2), (6)에 해당하는 진술, (7)의 (ii)에 해당하는 Proposition 3.5 의 (2)가 있다. 출처는 약위상이 하우스도르프라는 것을 한–바나흐 정리에서 얻고 공간에 가정을 두지 않는다. 이 항목은 그 정리를 쓰는 곳에 정렬 가분을 적는다. Theorem 2.29 의 증명은 쌍대공간이 무한차원임을 쓰고, 이 항목은 공간의 차원만으로 공통 핵이 영공간이 아님을 보인다. Remark 2.13 과 연습문제 (4)는 예시 '단위벡터의 수열'과, 연습문제 (5)는 예시 '약\\*수렴하지만 약하게 수렴하지 않는 수열'과 같은 대상이다. 연습문제 (3)은 단위 구면의 약폐포에 영벡터가 든다는 것이고((7)의 (iii)), 연습문제 (9)는 부분공간의 약위상이다((5))."
   - ref: arcozzi-functional-analysis
     loc: "3.4.1.1 The weak topology, Proposition 3.3, Proposition 3.4, 식 (3.4.2) (pp.65–66); 3.4.1.2 The weak∗ topology, Proposition 3.5 (p.66)"
     checked: original
-    note: "바나흐 공간에서 두 위상이 하우스도르프라는 것과, 약하게 수렴하는 수열의 극한의 노름이 하극한 이하라는 것을 보인다. 식 (3.4.2)는 힐베르트 공간의 정규직교계가 0 으로 약하게 수렴한다는 예이다."
+    note: "바나흐 공간에서 두 위상이 하우스도르프라는 것과, 약하게 수렴하는 수열의 극한의 노름이 하극한 이하라는 것을 보인다. 식 (3.4.2)는 힐베르트 공간의 정규직교계가 0 으로 약하게 수렴한다는 예이다. 예시 '단위벡터의 수열'과 같은 대상이다. 3.4.1.2 의 첫 문단은 공간이 반사적이지 않으면 약*위상이 쌍대공간의 약위상보다 약하다고 적는다((3)의 (iii))."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "Analysis/Normed/Module/WeakDual.lean:178 (dual_norm_topology_le_weak_dual_topology), 255 (isClosed_closedBall)"
     checked: original
     note: "쌍대공간의 노름 위상이 약*위상보다 섬세하다는 것과, 쌍대공간의 닫힌 공이 약*닫힌집합이라는 (7)의 (i)의 형식 증명이다."
+  - ref: acosta-babb-exploring-convexity
+    loc: "Definition 19 (p.8), Definition 25, Theorem 27 (p.10)"
+    checked: original
+    note: "약한 수렴과 약*수렴을 수열로 정의하고, 공간이 반사적인 것과 쌍대공간의 약위상과 약*위상이 같은 것이 동치라고 증명 없이 적는다((3)의 (iii))."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

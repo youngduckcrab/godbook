@@ -11,21 +11,21 @@ requires: [weak-and-weak-star-topology, locally-convex-topology, banach-alaoglu-
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.3절 Theorem 3.8 (p.63); 3.4.2.3 Banach-Alaoglu theorem: the sequential form, Theorem 3.11 과 증명 (pp.69–70)"
+    loc: "3.3절 Theorem 3.8 과 그 앞의 글, Exercise 3.10 의 (i) (p.63); 3.4.2.3 Banach-Alaoglu theorem: the sequential form, Theorem 3.11 과 증명 (pp.69–70)"
     checked: original
-    note: "Theorem 3.11 은 가분 바나흐 공간의 쌍대공간의 단위 공의 수열이 약*수렴하는 부분수열을 갖는다는 정리이고((2)), 대각선 논법으로 증명한다. Theorem 3.8 은 쌍대공간이 가분이면 공간이 가분이라는 정리이다((3)). 출처의 (3)의 증명은 범함수마다 노름의 반 이상의 값을 주는 단위벡터를 하나씩 고른다. 이 항목은 그 벡터를 정렬된 조밀한 집합에서 가장 작은 것으로 정한다."
+    note: "Theorem 3.11 은 가분 바나흐 공간의 쌍대공간의 단위 공의 수열이 약*수렴하는 부분수열을 갖는다는 정리이고((2)), 대각선 논법으로 증명한다. Theorem 3.8 은 쌍대공간이 가분이면 공간이 가분이라는 정리이다((3)). Theorem 3.8 의 증명은 범함수마다 노름의 반 이상의 값을 주는 단위벡터를 하나씩 고른다. 이 항목은 그 벡터를 정렬된 조밀한 집합에서 가장 작은 것으로 정한다. Exercise 3.10 의 (i)과 Theorem 3.8 앞의 글은 반례 '공간이 가분이어도 쌍대공간은 가분이 아닐 수 있다'와 같은 대상이다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "Analysis/Normed/Module/WeakDual.lean:345 (metrizable_of_isCompact)"
     checked: original
     note: "가분 노름공간의 쌍대공간의 약*콤팩트 집합이 거리화된다는 형식 증명이다."
   - ref: blackadar-farah-absoluteness-for-analysts
-    loc: "6.1.5 (pp.28–29)"
+    loc: "2절, Proposition 2.0.1 의 (2), (3) (p.3)과 증명 (2), (3) (p.4); 6절 6.1.5 (pp.28–29)"
     checked: original
-    note: "가분 노름공간의 쌍대공간의 닫힌 공이 약*위상에서 콤팩트이고 거리화된다는 사실을 증명 없이 쓴다."
+    note: "가분 바나흐 공간의 쌍대공간의 닫힌 단위 공이 약*위상에서 콤팩트이고, 조밀한 열에서의 값의 차에 2의 거듭제곱의 역수를 곱해 더한 거리로 거리화된다는 것을 적는다((1)). 6.1.5 는 그것을 분리 정리의 증명에 쓴다."
   - ref: acosta-babb-exploring-convexity
-    loc: "Theorem 27 (p.10)"
+    loc: "Example 18 과 Definition 19 뒤의 글 (p.8), Theorem 27 (p.10)"
     checked: original
-    note: "공간에 가산 조밀 부분집합이 있을 때 단위 공의 위상이 거리화되고 유계집합이 점렬콤팩트라는 진술이 증명 없이 있다."
+    note: "공간에 가산 조밀 부분집합이 있으면 그 공간의 단위 공의 약위상이 거리화되고 쌍대공간의 유계집합이 점렬콤팩트라고 증명 없이 적는다. 뒤의 것이 (2)에 해당한다. p.8 은 지수가 1 보다 크고 유한한 L^p 의 유계 수열이 약하게 수렴하는 부분수열을 갖는다고 적는다((4)). Example 18 의 수열은 예시 'ℓ² 의 단위 공'의 수열과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "(1)은 Theorem 47 이고 증명의 길이 같다. 출처는 닫힌 구간에서 값을 아무것이나 잡는다. Theorem 52 의 증명은 조밀한 열의 점을 차례로 보태면서 값을 늘 구간의 최댓값으로 정한다. (2)와 (4)는 같은 선택을 정렬 순서를 따라 되풀이한 것이다. 같은 절의 Theorem 48 은 아무 실벡터공간에서의 연장을 소 아이디얼 정리에서 얻는다."
   - ref: blackadar-farah-absoluteness-for-analysts
-    loc: "2절, Proposition 2.0.1 의 증명 (1) (p.4), Proposition 2.0.2 (p.4)"
+    loc: "2절, Proposition 2.0.1 의 (1) (p.3)과 증명 (1) (p.4), Proposition 2.0.2 (p.4)"
     checked: original
     note: "가분인 경우의 증명을 적고, 2.0.2 에서 정렬된 조밀한 부분집합이 있으면 같은 증명이 통한다고 말한다. 출처의 증명은 구간의 왼쪽 끝을 쓴다. 출처는 노름을 지키는 연장만 다루고, 이 항목은 부분선형 범함수에 눌린 연장을 다룬다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "RieszExtension.step, exists_extension_of_le_sublinear, Analysis/Convex/Cone/Extension.lean:65, 159"
     checked: original
     note: "부분선형 범함수에 눌린 연장을 볼록뿔의 연장 정리에서 끌어내는 형식 증명이다. 정렬 가분을 가정하지 않고 초른의 보조정리를 쓴다."
+  - ref: arcozzi-functional-analysis
+    loc: "3.2 The Hahn-Banach Theorem and some of its consequences, Theorem 3.4 와 증명 (pp.58–59), 그 뒤의 문단과 Exercise 3.2 (p.59)"
+    checked: original
+    note: "볼록 범함수에 눌린 연장을 한 벡터를 보태는 단계와 초른의 보조정리로 증명한다. 그 뒤의 문단은 가분 바나흐 공간에서 노름으로 누를 때 초른의 보조정리가 필요 없다고 적고, Exercise 3.2 는 조밀한 열에서 아직 들지 않은 첫 점을 차례로 보태어 연장을 만들게 한다. (4)는 그 차례를 정렬 순서로 바꾼 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

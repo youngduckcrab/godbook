@@ -10,13 +10,17 @@ summary: 노름공간의 부분공간이 유계 사영의 상일 때 보완된�
 requires: [three-principles-of-banach-spaces, norm-preserving-extension-theorem, quotient-of-a-normed-space, well-orderably-separable-space, closed-sets-selection-theorem, internal-direct-sum-of-submodules, operators-bounded-below, open-mapping-theorem-for-bounded-operators, space-of-bounded-operators, banach-space, normed-space, norms-on-finite-dimensional-spaces, orthogonal-decomposition-of-a-hilbert-space, hilbert-space, linear-maps-over-a-field, matrices-and-linear-maps-over-a-field, dimension-over-a-field, basis-over-a-field, quotient-module]
 sources:
   - ref: waterstraat-fredholm-operators
-    loc: "1.1절, Lemma 1.1.6, Definition 1.1.7, Theorem 1.1.8, Lemma 1.1.9 (p.8), Lemma 1.1.11 과 그 앞의 문단 (p.9)"
+    loc: "1.1절, Lemma 1.1.6, Definition 1.1.7, Theorem 1.1.8, Lemma 1.1.9 (p.8), 그 뒤의 문단, Lemma 1.1.10, Lemma 1.1.11 과 그 앞의 문단 (p.9)"
     checked: original
-    note: "출처는 닫힌 여공간이 있는 부분공간을 보완된다고 부른다. 이 항목은 유계 사영의 상이라는 것으로 정하고, 정렬 가분인 바나흐 공간에서 두 정의가 같다는 것을 (2)에 둔다. (1), (3), (4)와 (6)에 해당하는 진술이 출처에 있고, 상에 여공간을 더한 공간에서 열린 사상 정리를 쓰는 (6)의 길은 출처의 Lemma 1.1.11 의 것이다."
+    note: "출처는 닫힌 여공간이 있는 부분공간을 보완된다고 부른다. 이 항목은 유계 사영의 상이라는 것으로 정하고, 정렬 가분인 바나흐 공간에서 두 정의가 같다는 것을 (2)에 둔다. Lemma 1.1.6 은 (2), Lemma 1.1.9 는 (3), p.9 의 첫 문단은 (4), Theorem 1.1.8 은 (5), Lemma 1.1.11 은 (6)에 해당하고, 상에 여공간을 더한 공간에서 열린 사상 정리를 쓰는 (6)의 길은 출처의 Lemma 1.1.11 의 것이다. Lemma 1.1.10 은 유계가 아닌 범함수의 핵이 여차원 1 이고 닫혀 있지 않다는 것이다. 반례 '유계 작용소의 상이 아닌 여차원 $1$의 부분공간'과 같은 발상이다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "closedComplemented_iff_isClosed_exists_isClosed_isCompl (Analysis/Normed/Module/Complemented.lean:141); Submodule.ClosedComplemented.of_finiteDimensional (Analysis/LocallyConvex/HahnBanach.lean:122); closed_complemented_range_of_isCompl_of_ker_eq_bot (Analysis/Normed/Operator/Banach.lean:528)"
     checked: original
     note: "연속인 사영으로 정하는 정의와 (2), (3), 그리고 단사인 작용소의 경우의 (6)에 해당하는 형식 진술이다."
+  - ref: blackadar-farah-karagila-hilbert-spaces
+    loc: "2절 2.0.5 Corollary (p.6)"
+    checked: original
+    note: "힐베르트 공간의 닫힌 부분공간마다 그 위로의 직교사영과 직교여공간이 있다는 것을 선택 없이 얻는다((5))."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

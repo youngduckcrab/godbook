@@ -10,7 +10,7 @@ summary: 노름공간의 부분집합에서 영인 범함수 전체와, 범함�
 requires: [quotient-of-a-normed-space, norm-preserving-extension-theorem, well-orderably-separable-space, normed-space, bounded-linear-operator, space-of-bounded-operators, distance-to-a-set, orthogonal-decomposition-of-a-hilbert-space, orthogonal-complement, complex-orthogonal-complement, riesz-representation-in-hilbert-space, hilbert-space, duals-of-lp-spaces]
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.3 The dual of a Banach space, Corollary 3.3 (p.62)"
+    loc: "3.3 The dual of a Banach space, Corollary 3.3 (pp.61–62)"
     checked: original
     note: "부분공간에서 영이고 그 밖의 점까지의 거리를 재는 범함수를 얻는다. (4)의 (ii)에서 최댓값이 이루어진다는 부분이 이것에 해당한다."
   - ref: mathlib4-banach-spaces-and-algebras
@@ -18,9 +18,9 @@ sources:
     checked: original
     note: "부분공간의 모든 점에서 영인 연속 범함수 전체로 된 부분가군의 정의이다."
   - ref: saito-bnb-theorem-and-minimum-modulus
-    loc: "p.2"
+    loc: "0절 Notation (pp.1–2); 2절 Lemma 14 와 증명 (p.8), Lemma 17 (p.9)"
     checked: original
-    note: "부분공간에서 영인 유계 범함수 전체를 annihilator 라 부르고 쌍대공간의 닫힌 부분공간이라고 적는다. 이 항목의 기호와 증명은 이 출처의 것이 아니다."
+    note: "부분집합에서 영인 유계 범함수 전체를 annihilator 라 부르고 쌍대공간의 닫힌 부분공간이라고 적는다. 기호는 이 항목의 것과 다르다. Lemma 14 는 범함수에서 소멸 부분공간까지의 거리가 제한의 노름과 같다는 것을 노름을 지키는 연장으로 증명한다((4)의 (i)). Lemma 17 은 부분공간에서 영이고 점까지의 거리를 재는 범함수이다((4)의 (ii))."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

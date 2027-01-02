@@ -11,11 +11,11 @@ requires: [weak-and-weak-star-topology, normed-space, lp-space-on-a-set, duals-o
 proof: full
 sources:
   - ref: ramesh-weak-topologies
-    loc: "2.2절 Theorem 2.31, Remark 2.32 의 (1) (p.13)"
+    loc: "2.2절 Theorem 2.31, Remark 2.32 의 (1) (p.13); 연습문제 (3), (5) (p.19)"
     checked: original
-    note: "Theorem 2.31 은 (1)의 진술이고 증명은 없다. Remark 2.32 의 (1)은 그 결과로 수열의 수렴만으로 약위상을 나타낼 수 없다고 적는다."
+    note: "Theorem 2.31 은 (1)의 진술이고 증명은 없다. Remark 2.32 의 (1)은 그 결과로 수열의 수렴만으로 약위상을 나타낼 수 없다고 적는다. 연습문제 (3)은 단위 구면의 약폐포에 영벡터가 든다는 것이고((2)), 연습문제 (5)는 반례 '쌍대공간으로서의 약\\*수렴'과 같은 대상이다."
   - ref: zhou-characterizations-of-reflexive-spaces
-    loc: "4.1절 Theorem 4.11 (p.25)"
+    loc: "4.1절 Theorem 4.11 의 뒷부분 (p.24)"
     checked: original
     note: "약한 수렴과 노름 수렴이 같은 바나흐 공간을 슈어 성질을 갖는 공간이라 부른다."
 status: reviewed

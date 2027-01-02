@@ -14,13 +14,21 @@ sources:
     checked: original
     note: "표준 사상이 노름을 지킨다는 것을 모든 바나흐 공간에서 증명하고, 표준 사상이 전사인 공간을 반사적이라고 정의한다. 이 항목은 정렬 가분을 가정하지 않은 공간도 다루므로 노름을 지킨다는 것을 정의에 넣는다."
   - ref: acosta-babb-exploring-convexity
-    loc: "Definition 24 와 그 뒤의 글 (p.10)"
+    loc: "Definition 24 와 그 뒤의 글 (pp.9–10)"
     checked: original
     note: "바나흐 공간의 반사성을 표준 사상이 전사라는 것으로 정의하고, 유한차원 공간과 힐베르트 공간이 반사적이라고 적는다. 증명은 적지 않는다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "inclusionInDoubleDual, double_dual_bound, inclusionInDoubleDualLi, Analysis/Normed/Module/DoubleDual.lean:58, 73, 87"
     checked: original
     note: "표준 사상과 그 노름의 어림, 노름을 지킨다는 것의 형식 증명이다. (1)에 해당한다."
+  - ref: blackadar-farah-karagila-hilbert-spaces
+    loc: "2절 2.0.6 Theorem (p.6)"
+    checked: original
+    note: "리스 표현 정리에서 힐베르트 공간이 반사적이라는 것을 선택 없이 얻는다((5))."
+  - ref: ramesh-weak-topologies
+    loc: "3절, 식 (3.1), (3.2) (p.14); 5절, Definition 5.6, Theorem 5.7 (p.19)"
+    checked: original
+    note: "앞의 것은 표준 사상이고, Theorem 5.7 은 바나흐 공간이 반사적인 것과 모든 유계 범함수가 노름을 이루는 것이 같다는 제임스의 정리로 증명 없이 있다. (6)은 그 한 방향이고, 반례 '노름을 이루지 못하는 범함수'는 그 방향을 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

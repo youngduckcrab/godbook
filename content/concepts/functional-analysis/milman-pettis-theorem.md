@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "고르게 볼록한 바나흐 공간이 반사적이라는 것을 쌍대공간의 약*위상에서 단위 공의 상이 조밀하다는 사실로 증명한다. 노름을 거의 이루는 범함수 하나가 정하는 조각의 지름이 작다는 생각이 이 항목의 증명에서도 중심이다. 이 항목은 위상 대신 헬리의 보조정리를 쓰고, 가정이 필요 없는 부분을 (1)로 나누어 적는다."
   - ref: zhou-characterizations-of-reflexive-spaces
-    loc: "7절 Proposition 7.13 과 증명 (pp.58–59)"
+    loc: "7절 Proposition 7.13 과 증명 (pp.57–58); Corollary 7.24 (p.64)"
     checked: original
-    note: "같은 정리를 약*위상의 폐포와 그물로 증명한다."
+    note: "같은 정리를 약*위상의 폐포와 그물로 증명한다. Corollary 7.24 는 동치인 고르게 볼록한 노름이 있을 조건을 적는다. 확인 질문의 동치인 고르게 볼록한 노름과 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

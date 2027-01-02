@@ -11,7 +11,7 @@ requires: [baire-category-in-well-orderably-separable-spaces, well-orderably-sep
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.5절, Theorem 3.13 (p.71), Corollary 3.4 (pp.71–72); 3.6절, Theorem 3.15 (p.78), Theorem 3.16 (p.78), Theorem 3.17 (p.78)"
+    loc: "3.5절, Theorem 3.13 (p.71), Corollary 3.4 (pp.71–72); 3.6절, Theorem 3.15 (p.78), Theorem 3.16 (p.78), Theorem 3.17 (pp.78–79)"
     checked: original
     note: "고른 유계 원리, 열린 사상 정리, 역작용소, 닫힌 그래프 정리의 근거이다. 베어 범주 정리로 공 하나를 얻고 급수로 해를 고쳐 가는 길이 출처의 것이다. 출처는 공간에 가산성의 가정을 두지 않고 선택을 자유롭게 쓴다. 이 항목은 정렬 가분을 가정하고, 어림하는 벡터를 정렬된 조밀한 집합에서 가장 작은 것으로 정한다."
   - ref: mathlib4-banach-spaces-and-algebras
@@ -25,7 +25,15 @@ sources:
   - ref: blackadar-farah-absoluteness-for-analysts
     loc: "Proposition 2.0.1 의 (6)과 그 증명 (pp.3–4)"
     checked: original
-    note: "가분인 정의역에서 세 정리가 선택 없이 성립한다는 진술의 근거이다. 출처의 바나흐 공간은 σ-완비로 정한 것이고, 가분이면 완비와 같다."
+    note: "가분인 정의역에서 세 정리가 선택 없이 성립한다는 진술의 근거이다. 출처의 바나흐 공간은 σ-완비로 정한 것이고, 가분이면 완비와 같다. 닫힌 그래프 정리에는 공역도 가분이라는 가정을 둔다."
+  - ref: waterstraat-fredholm-operators
+    loc: "1.1절, Theorem 1.1.3, Lemma 1.1.6 (p.8)"
+    checked: original
+    note: "열린 사상 정리((3))와, 대수적 직합의 사영이 유계인 것이 두 부분공간이 닫힌집합인 것과 같다는 것((7))이 증명 없이 있다."
+  - ref: ramesh-weak-topologies
+    loc: "2.2절, Theorem 2.16 (p.9)"
+    checked: original
+    note: "점마다 수렴하는 유계 작용소의 열의 극한이 유계이고 그 노름이 하극한 이하라는 진술이 증명 없이 있다((1)의 (iii))."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -21,6 +21,14 @@ sources:
     loc: "2절 2.1.1 과 2.1.2 Proposition, 2.1.3 (p.5)"
     checked: original
     note: "몫의 조밀한 부분집합을 원래 공간의 가산 집합으로 들어 올릴 수 있는지를 따로 물어야 한다고 적는다. 이 항목의 증명이 잉여류마다 대표를 정하는 방법을 밝혀 적는 까닭과 통한다."
+  - ref: thill-normed-star-algebras
+    loc: "§ 44. Quotient Spaces, (44.1), (44.2) Theorem 과 증명 (pp.189–190)"
+    checked: original
+    note: "몫노름의 정의와, 바나흐 공간의 몫이 바나흐 공간이라는 것((3)), 부분공간과 몫이 바나흐 공간이면 전체도 그렇다는 것((5))이 있다. 출처는 정렬 가분을 가정하지 않고 대표를 차례로 고른다."
+  - ref: saito-bnb-theorem-and-minimum-modulus
+    loc: "3절, 식 (15)–(17) (p.11)"
+    checked: original
+    note: "유계 작용소의 핵으로 나눈 몫의 노름과, 몫으로 지나가는 단사 작용소를 쓴다((2)의 M 이 핵인 경우)."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

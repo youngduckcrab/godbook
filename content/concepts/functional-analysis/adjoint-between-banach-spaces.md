@@ -10,7 +10,7 @@ summary: 유계 작용소 T 에 범함수를 T 뒤에 합성하는 작용소를 
 requires: [norm-preserving-extension-theorem, annihilator-in-the-dual-space, bidual-and-reflexive-space, weakly-bounded-sets-are-bounded, quotient-of-a-normed-space, well-orderably-separable-space, normed-space, banach-space, space-of-bounded-operators, operators-bounded-below, invertible-operators-and-neumann-series, spectrum-of-an-operator, hilbert-space, hilbert-space-adjoint, riesz-representation-in-hilbert-space, linear-maps-over-a-field, matrices-and-linear-maps-over-a-field, dense-subset, duals-of-lp-spaces, operators-on-sequence-spaces]
 sources:
   - ref: saito-bnb-theorem-and-minimum-modulus
-    loc: "1절, 식 (6) (p.5); 3절, Lemma 20 과 증명 (p.10)"
+    loc: "1.2절, 식 (6) (p.5); 3절, Lemma 20 과 증명 (p.10)"
     checked: original
     note: "쌍대작용소의 정의와, 핵의 두 등식, 상의 두 포함 관계의 근거이다. 상의 폐포가 소멸 부분공간과 같다는 것은 이 항목이 소멸 부분공간의 항목에서 얻는다. 출처의 작용소는 바나흐 공간에서 반사적인 바나흐 공간 W 의 쌍대공간으로 가고, 쌍대작용소의 정의역을 W 의 두 번 쌍대공간 대신 W 로 적는다. 이 항목은 반사성과 완비를 가정하지 않고 정의역을 공역의 쌍대공간으로 적으며, 범함수의 연장이 필요한 번호에만 정렬 가분을 적는다."
   - ref: arcozzi-functional-analysis

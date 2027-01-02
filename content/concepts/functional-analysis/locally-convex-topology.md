@@ -12,11 +12,11 @@ sources:
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "Analysis/LocallyConvex/WithSeminorms.lean:350 (WithSeminorms.hasBasis), 451 (separating_iff_T1), 808 (continuous_of_isBounded), 1024 (bound_of_continuous); Analysis/LocallyConvex/WeakDual.lean:107 (mem_span_iff_continuous)"
     checked: original
-    note: "반노름의 첨수족이 정하는 위상의 형식 증명이다. 차례로 (1)의 (i), (3), (4)의 한 방향, (4)의 다른 방향에서 값이 스칼라인 경우, (5)의 (ii)에 해당한다. 출처는 첨자가 붙은 족을 쓰고, 이 항목은 반노름의 집합을 쓴다."
+    note: "반노름의 첨수족이 정하는 위상의 형식 증명이다. 차례로 (1)의 (i), (3), (4)의 한 방향, 연속인 반노름을 유한 개의 반노름으로 누르는 것((4)의 다른 방향), (5)의 (ii)에 해당한다. 출처는 첨자가 붙은 족을 쓰고, 이 항목은 반노름의 집합을 쓴다."
   - ref: ramesh-weak-topologies
-    loc: "2.2절 Proposition 2.27, Lemma 2.28 (p.12)"
+    loc: "2절 Definition 2.3 (p.5); 2.1절의 예 (2), (3) (p.6)과 기저의 성질 (p.7); 2.2절 Proposition 2.27, Lemma 2.28 (p.12)"
     checked: original
-    note: "Lemma 2.28 은 (5)의 (i)과 같은 진술이다. 출처는 스칼라 공간의 곱으로 가는 선형사상을 지나가게 하여 증명하고, 이 항목은 범함수의 개수에 대한 귀납법을 쓴다."
+    note: "Lemma 2.28 은 (5)의 (i)과 같은 진술이다. 출처는 스칼라 공간의 곱으로 가는 선형사상을 지나가게 하여 증명하고, 이 항목은 범함수의 개수에 대한 귀납법을 쓴다. Definition 2.3 은 함수들이 정하는 위상의 정의이고, 2.1절의 예 (2)와 (3)은 값 매기기가 정하는 점마다의 수렴의 위상과 곱위상이다. 예시 '점마다의 수렴'과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
