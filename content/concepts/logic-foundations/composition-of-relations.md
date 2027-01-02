@@ -10,9 +10,9 @@ summary: A에서 B로의 관계 R과 B에서 C로의 관계 S를 이어 붙여 A
 requires: [set, subset, set-operations, cartesian-product, relation, properties-of-relations, function, function-composition, inverse-function, well-ordering-principle, prime-number, even-and-odd]
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "6.1절 Basic Definitions, 정의 Composition of Relations, S61.xml:85, 연습 7, S61.xml:180; 6.4절 Matrices of Relations, 연습 8, S64.xml:597"
+    loc: "6.1절 Basic Definitions, 정의 Composition of Relations, S61.xml:85, 연습 2, S61.xml:107, 연습 4, S61.xml:155, 연습 7, S61.xml:180; 6.4절 Matrices of Relations, 연습 8, S64.xml:597"
     checked: original
-    note: "출처는 r 을 먼저, s 를 나중에 하는 합성을 rs 로 쓴다. 이 항목의 S∘R 은 먼저 하는 R 을 오른쪽에 쓴다. 출처도 정의 뒤의 Remark 에서 함수의 합성은 반대 순서로 쓴다고 알린다. (4)의 한쪽은 6.1절 연습 7 이고, (7)의 추이적인 경우는 6.4절 연습 8(a)이다. 둘 다 출처에 풀이가 있다. 예시 '정수의 부등호를 두 번 잇기'는 6.4절 연습 8(b)가 추이적이지만 r² 과 r 이 다른 관계로 드는 정수의 부등호와 같은 대상이다."
+    note: "출처는 r 을 먼저, s 를 나중에 하는 합성을 rs 로 쓴다. 이 항목의 S∘R 은 먼저 하는 R 을 오른쪽에 쓴다. 출처도 정의 뒤의 Remark 에서 함수의 합성은 반대 순서로 쓴다고 알린다. (4)의 한쪽은 6.1절 연습 7 이고, (7)의 추이적인 경우는 6.4절 연습 8(a)이다. 둘 다 출처에 풀이가 있다. 예시 '정수의 부등호를 두 번 잇기'는 6.4절 연습 8(b)가 추이적이지만 r² 과 r 이 다른 관계로 드는 정수의 부등호와 같은 대상이다. 6.1절 연습 2 와 연습 4 는 두 관계를 두 순서로 합성해 견주게 한다. 반례 '순서를 바꾸면 달라지는 합성'과 같은 발상이다."
   - ref: open-logic-project-text
     loc: "Operations on Relations 절, Definition relationoperations, content/sets-functions-relations/relations/operations.tex:19–33"
     checked: original

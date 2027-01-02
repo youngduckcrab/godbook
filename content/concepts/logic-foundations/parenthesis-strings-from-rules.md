@@ -11,9 +11,9 @@ requires: [structural-induction, closure-under-operations, recursion-on-uniquely
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "4장 Greedy Algorithms, Exercises, 22번, p.184"
+    loc: "4장 Greedy Algorithms, Exercises, 22번, p.184; 3장 Dynamic Programming, Exercises, 42번, p.148–149"
     checked: original
-    note: "출처는 괄호열이 빈 기호열이거나, (x)(x 는 그런 괄호열)이거나, xy(x, y 는 그런 괄호열)일 때 balanced 라고 정의한다. 이 항목의 K₂ 가 이 정의이다. 문제는 주어진 괄호열이 그런 것인지 판정하는 알고리즘을 묻는다. 3장의 연습문제 42번(p.148)은 괄호가 두 종류인 같은 꼴의 정의이다."
+    note: "출처는 괄호열이 빈 기호열이거나, (x)(x 는 그런 괄호열)이거나, xy(x, y 는 그런 괄호열)일 때 balanced 라고 정의한다. 이 항목의 K₂ 가 이 정의이다. 문제는 주어진 괄호열이 그런 것인지 판정하는 알고리즘을 묻는다. 3장의 연습문제 42번은 괄호가 두 종류인 같은 꼴의 정의이다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "1.2절 Exercises 7번, p.16; 3.5절 Catalan Numbers, Exercises 3번, p.69"
     checked: original

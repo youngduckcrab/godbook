@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, power-set, function, finite-set, image-o
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "13.3절 Principle of Duality for Boolean Algebras, S133.xml:176–181, 연습문제 5번, S133.xml:254–275"
+    loc: "13.1절 예 Bounds on the divisors of 105, S131.xml:92–94; 13.2절 연습문제 6번, S132.xml:139–146; 13.3절 Principle of Duality for Boolean Algebras, S133.xml:177–182, 연습문제 5번, S133.xml:254–275"
     checked: original
-    note: "출처는 순서에서 출발해 불 대수를 정하므로 순서와 연산의 관계는 앞 절의 격자에서 온다. 연습문제 5번은 a ∧ b = a 와 a ≤ b 가 같은 조건이라는 것을 모든 불 대수에서 보일 수 있다고 적고 쌍대를 적게 한다. (1)의 둘째 조건이다. 이 항목은 거꾸로 연산의 공리에서 순서를 얻는다."
+    note: "출처는 순서에서 출발해 불 대수를 정하므로 순서와 연산의 관계는 앞 절의 격자에서 온다. 연습문제 5번은 a ∧ b = a 와 a ≤ b 가 같은 조건이라는 것을 모든 불 대수에서 보일 수 있다고 적고 쌍대를 적게 한다. (1)의 둘째 조건이다. 이 항목은 거꾸로 연산의 공리에서 순서를 얻는다. 13.2절 연습문제 6번은 격자에서 a ≤ a ∨ b, a ∧ b ≤ a, 그리고 b ≤ a 이고 c ≤ a 이면 b ∨ c ≤ a 임을 묻는다. (3)의 일부이다. 13.1절의 예는 105의 약수에서 두 수의 상한과 하한을 구한다. 예시 '30의 약수에서 여러 원소의 상한'과 같은 발상이다."
   - ref: mathlib4-relations-boolean-algebras-stirling
     loc: "Mathlib/Order/BooleanAlgebra/Basic.lean:518–519 (compl_le_compl_iff_le), :565 (disjoint_compl_right_iff)"
     checked: original

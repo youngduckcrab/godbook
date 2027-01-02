@@ -10,13 +10,13 @@ summary: 집합 A 위의 관계 R을 n번 이어 붙인 것을 R의 n제곱이�
 requires: [set, subset, power-set, cartesian-product, relation, properties-of-relations, function, inverse-function, composition-of-relations, recursion-theorem, mathematical-induction, even-and-odd]
 sources:
   - ref: open-logic-project-text
-    loc: "Operations on Relations 절, Definition (Transitive closure)와 그 뒤의 Example, content/sets-functions-relations/relations/operations.tex:50–65"
+    loc: "Operations on Relations 절, Definition 뒤의 Example, content/sets-functions-relations/relations/operations.tex:35–48, Definition (Transitive closure)와 그 뒤의 Example, 같은 파일:50–65"
     checked: original
-    note: "출처는 R¹ = R, R^{n+1} = Rⁿ | R 로 재귀적으로 정한다. 출처의 R | S 는 R 을 먼저 하는 합성이므로 Rⁿ | R 은 이 사이트의 표기로 R∘Rⁿ 이고, n ≥ 1 에서 이 항목의 Rⁿ 과 같다. 이 항목은 R⁰ = i_A 를 더했다. 예시 '다음 수로 가는 관계'는 출처의 Example 과 같은 관계이다."
+    note: "출처는 R¹ = R, R^{n+1} = Rⁿ | R 로 재귀적으로 정한다. 출처의 R | S 는 R 을 먼저 하는 합성이므로 Rⁿ | R 은 이 사이트의 표기로 R∘Rⁿ 이고, n ≥ 1 에서 이 항목의 Rⁿ 과 같다. 이 항목은 R⁰ = i_A 를 더했다. 예시 '다음 수로 가는 관계'는 출처의 두 Example 과 같은 관계이고, 앞의 것은 두 번 합성한 관계가 x + 2 = y 라고 적는다."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "6.1절 Basic Definitions, 연습 3, S61.xml:141; 9.3절, Adjacency Matrix Method, S93.xml:35–43"
+    loc: "6.1절 Basic Definitions, 연습 3, S61.xml:141; 6.4절 Matrices of Relations, 연습 8, S64.xml:597; 9.3절, Adjacency Matrix Method, S93.xml:35–43"
     checked: original
-    note: "9.3절은 v r^k w 인 것이 v 에서 w 로 가는 길이 k 인 path 가 있는 것과 같다는 사실을 귀납법으로 증명할 수 있다고 적는다. (1)이 그 증명이다. 6.1절 연습 3 은 {1, 2, 3, 4, 5} 위의 x + 1 = y 에서 r, r², r³ 을 구하는 문제로, 예시 '다음 수로 가는 관계'와 같은 발상이다."
+    note: "9.3절은 v r^k w 인 것이 v 에서 w 로 가는 길이 k 인 path 가 있는 것과 같다는 사실을 귀납법으로 증명할 수 있다고 적는다. (1)이 그 증명이다. 6.1절 연습 3 은 {1, 2, 3, 4, 5} 위의 x + 1 = y 에서 r, r², r³ 을 구하는 문제로, 예시 '다음 수로 가는 관계'와 같은 발상이다. 6.4절 연습 8(b)의 답은 정수의 부등호에서 (1, 2)가 r 에 속하고 r² 에는 속하지 않는다고 적는다. 반례 '걸음 수를 늘리면 쌍이 사라지는 예'와 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

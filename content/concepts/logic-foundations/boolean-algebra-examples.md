@@ -11,9 +11,9 @@ requires: [set, subset, empty-set-is-subset, set-operations, power-set, function
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "13.3절 예 Boolean Algebra of Sets, S133.xml:110–112, 예 Divisors of 30, S133.xml:114; 13.4절 연습문제 7번, S134.xml:238–253; 13.5절 Finite Boolean Algebras as n-tuples of 0's and 1's, S135.xml:13–49"
+    loc: "13.3절 예 Boolean Algebra of Sets, S133.xml:109–112, 예 Divisors of 30, S133.xml:114, 연습문제 4번, S133.xml:248, 8번, S133.xml:303; 13.4절 연습문제 7번, S134.xml:238–253, 8번, S134.xml:254–256; 13.5절 Finite Boolean Algebras as n-tuples of 0's and 1's, S135.xml:13–49"
     checked: original
-    note: "첫째 예가 (1)이고 둘째 예가 (5)이다. 13.3절 연습문제 4번(S133.xml:248)은 원소가 2개인 집합의 멱집합이 불 대수임을 증명하게 한다. 출처는 30의 약수의 순서 그림이 원소 3개인 집합의 부분집합들의 것과 같다는 것을 까닭으로 든다. 이 항목은 여덟 약수를 2, 3, 5의 집합의 부분집합과 짝지어 공리를 옮긴다. 연습문제 7번의 답은 (4)의 집합족이 세 연산에 닫혀 있다는 것을 증명 없이 적는다. 13.5절은 0과 1의 순서쌍과 길이 n인 열에 자리마다 계산하는 연산을 주어 불 대수를 얻는다((2)의 둘째 부분). 13.4절 연습문제 8번은 두 불 대수의 직곱이 불 대수임을 묻는데, (2)의 값마다 하는 계산과 같은 발상이다. 13.3절 연습문제 8번은 어떤 수의 약수들이 불 대수가 되는지를 묻는다. 반례 '12의 약수'는 그 물음의 한 경우이다."
+    note: "첫째 예가 (1)이고 둘째 예가 (5)이다. 13.3절 연습문제 4번은 원소가 2개인 집합의 멱집합이 불 대수임을 증명하게 한다. 출처는 30의 약수의 순서 그림이 원소 3개인 집합의 부분집합들의 것과 같다는 것을 까닭으로 든다. 이 항목은 여덟 약수를 2, 3, 5의 집합의 부분집합과 짝지어 공리를 옮긴다. 연습문제 7번의 답은 (4)의 집합족이 세 연산에 닫혀 있다는 것을 증명 없이 적는다. 13.5절은 0과 1의 순서쌍과 길이 n인 열에 자리마다 계산하는 연산을 주어 불 대수를 얻는다((2)의 둘째 부분). 13.4절 연습문제 8번은 두 불 대수의 직곱이 불 대수임을 묻는데, (2)의 값마다 하는 계산과 같은 발상이다. 13.3절 연습문제 8번은 어떤 수의 약수들이 불 대수가 되는지를 묻는다. 반례 '12의 약수'는 그 물음의 한 경우이다."
   - ref: mathlib4-relations-boolean-algebras-stirling
     loc: "Mathlib/Order/BooleanSubalgebra.lean:25–27 (structure BooleanSubalgebra), :127–128 (instBooleanAlgebraCoe)"
     checked: original

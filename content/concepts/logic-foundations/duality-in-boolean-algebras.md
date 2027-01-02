@@ -11,7 +11,7 @@ requires: [set, strong-induction, boolean-algebra, boolean-algebra-examples]
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "13.3절 Principle of Duality for Boolean Algebras, S133.xml:176–181; 13.3절 연습문제 6번"
+    loc: "13.3절 Principle of Duality for Boolean Algebras, S133.xml:177–182; 13.3절 연습문제 6번, S133.xml:276–287"
     checked: original
     note: "출처는 불 대수에 대한 참인 진술에서 두 연산과 0, 1과 순서의 방향을 바꾼 것도 참이라고 적고 증명은 적지 않는다. 불 대수 하나를 정해 놓고 그 불 대수에 대한 진술이라고 적는데, 이 항목의 (3)은 모든 불 대수에서 성립하는 법칙으로 적고 조건이 붙은 법칙까지 다룬다. 연습문제 6번은 식을 주고 쌍대를 적게 한다."
 status: reviewed

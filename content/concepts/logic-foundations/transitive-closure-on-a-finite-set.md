@@ -11,9 +11,13 @@ requires: [set, subset, set-operations, relation, properties-of-relations, funct
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "6.5절 Closure Operations on Relations, 정리 Transitive Closure on a Finite Set, S65.xml:26, 정리 Matrix of a Transitive Closure, S65.xml:95, 소절 Algorithms for computing transitive closure, S65.xml:101–148; 9.3절, 정리 Maximal Path Theorem, S93.xml:27"
+    loc: "6.5절 Closure Operations on Relations, 정리 Transitive Closure on a Finite Set, S65.xml:26, 정리 Matrix of a Transitive Closure, S65.xml:95, 소절 Algorithms for computing transitive closure, S65.xml:101–148; 9.3절, 정리 Maximal Path Theorem, S93.xml:25–28"
     checked: original
-    note: "6.5절은 r⁺ 이 처음 n 개의 거듭제곱의 합집합이라는 정리를 증명 없이 적는다. 9.3절의 Maximal Path Theorem 은 꼭짓점이 n 개인 그래프에서 이어진 두 꼭짓점 사이에 길이 n 이하인 길이 있다는 것을 가장 짧은 길과 비둘기집 원리로 증명한다. (1)의 증명은 같은 방법이고, 두 끝이 다를 때의 n − 1 과 같을 때의 n 을 나누어 적었다. 출처의 되풀이 제곱은 S 를 S(I + S)로 바꾸는 것이고, 이 항목의 (4)는 먼저 대각선을 더한 뒤 제곱만 되풀이한다."
+    note: "6.5절은 r⁺ 이 처음 n 개의 거듭제곱의 합집합이라는 정리를 증명 없이 적는다. 9.3절의 Maximal Path Theorem 은 꼭짓점이 n 개인 그래프에서 이어진 두 꼭짓점 사이에 길이 n 이하인 길이 있다는 것을 가장 짧은 길과 비둘기집 원리로 증명한다. (1)의 증명은 같은 방법이고, 두 끝이 다를 때의 n − 1 과 같을 때의 n 을 나누어 적었다. 출처의 되풀이 제곱은 S 를 S(I + S)로 바꾸는 것이고, 이 항목의 (4)는 먼저 대각선을 더한 뒤 제곱만 되풀이한다. 예시 '거듭제곱을 모아 구하기'는 출처가 {1, 2, 3, 4, 5} 위의 관계에서 다섯째 거듭제곱까지의 행렬을 모으는 것(S65.xml:34–99)과 같은 발상이다. 출처는 원소가 25개일 때 행렬의 곱이 5번이면 충분하다고 적는데(S65.xml:145–146), 원소가 50개인 경우를 묻는 확인 질문과 같은 발상이다."
+  - ref: erickson-algorithms
+    loc: "9.7절 Funny Matrix Multiplication, p.317; 9장 Exercises, 10번 (a), p.323"
+    checked: original
+    note: "9.7절은 가장 짧은 길의 길이를 구하는 행렬의 거듭제곱을 하나씩 곱해 가는 대신 되풀이 제곱으로 계산한다고 설명한다. 더하기와 작은 쪽 고르기로 하는 곱이고, 이 항목의 (4)는 같은 발상을 관계의 합성에 쓴 것이다. 10번 (a)는 불 행렬의 곱을 쓰는 추이 폐포의 알고리즘으로 시간이 O(n^ω log n)인 것을 묻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

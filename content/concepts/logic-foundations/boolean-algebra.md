@@ -11,11 +11,11 @@ requires: [set, function, binary-operation, logical-connectives]
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "13.3절 Boolean Algebras, 정의 Boolean Algebra, S133.xml:101–106, 표 Basic Boolean Algebra Laws, S133.xml:116–172"
+    loc: "13.3절 Boolean Algebras, 정의 Boolean Algebra, S133.xml:101–106, 표 Basic Boolean Algebra Laws, S133.xml:116–175; 13.4절 연습문제 5번, S134.xml:174–229, 6번, S134.xml:230–236; 13.5절의 첫머리, S135.xml:13–37; 13.7절, S137.xml:16–37"
     checked: original
-    note: "출처는 최소 원소와 최대 원소가 있고 모든 원소에 여원이 있는 분배격자를 불 대수라 정의하고, 법칙들을 쌍으로 표에 모은다. 이 항목은 그 표의 교환, 결합, 분배, 항등, 여원의 법칙을 공리로 삼아 연산에서 출발한다. 출처는 여원을 글자 위의 줄로 쓴다. 연습문제 13.4절 5번(S134.xml:174)은 원소가 3개인 불 대수가 없음을 연산표로 보인다. 반례 '가운데 값이 있으면 여원이 없을 수 있다'의 대상은 그 풀이의 표와 같은 꼴이다. 연습문제 13.4절 6번은 원소 0, 1의 연산표를 적게 하고, 13.5절(S135.xml)의 첫머리는 그 표가 또는, 그리고, 아니다의 표임을 적는다((1)의 표)."
+    note: "출처는 최소 원소와 최대 원소가 있고 모든 원소에 여원이 있는 분배격자를 불 대수라 정의하고, 법칙들을 쌍으로 표에 모은다. 이 항목은 그 표의 교환, 결합, 분배, 항등, 여원의 법칙을 공리로 삼아 연산에서 출발한다. 출처는 여원을 글자 위의 줄로 쓴다. 연습문제 13.4절 5번(S134.xml:174)은 원소가 3개인 불 대수가 없음을 연산표로 보인다. 반례 '가운데 값이 있으면 여원이 없을 수 있다'의 대상은 그 풀이의 표와 같은 꼴이다. 연습문제 13.4절 6번은 원소 0, 1의 연산표를 적게 하고, 13.5절(S135.xml)의 첫머리는 그 표가 또는, 그리고, 아니다의 표임을 적는다((1)의 표). 13.7절은 스위치의 켜짐과 꺼짐을 1과 0으로 적고, 잇따라 놓은 두 스위치를 곱으로, 나란히 놓은 두 스위치를 합으로 적는다."
   - ref: mathlib4-relations-boolean-algebras-stirling
-    loc: "Mathlib/Order/BooleanAlgebra/Defs.lean:90–111 (class BooleanAlgebra)"
+    loc: "Mathlib/Order/BooleanAlgebra/Defs.lean:90–109 (class BooleanAlgebra)"
     checked: original
     note: "최소 원소와 최대 원소가 있는 분배격자에 여원을 더한 것으로 정의한다."
 status: reviewed

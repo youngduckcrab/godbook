@@ -10,9 +10,13 @@ summary: 유한집합 사이의 관계를 0과 1로 채운 표로 적는다. 관
 requires: [set, subset, set-operations, cartesian-product, relation, properties-of-relations, function, injective-surjective-bijective, inverse-function, finite-set, number-of-elements-is-unique, number-of-functions, double-counting, prime-power-divisors, composition-of-relations, powers-of-a-relation]
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "6.4절 Matrices of Relations, 정의 Relation Matrix, S64.xml:5, 정의 Boolean Arithmetic, S64.xml:59, 정리 Composition is Matrix Multiplication, S64.xml:104, 연습 6, S64.xml:456, 연습 9, S64.xml:625"
+    loc: "6.4절 Matrices of Relations, 정의 Relation Matrix, S64.xml:5, 정의 Boolean Arithmetic, S64.xml:59, 예 Composition by Multiplication, S64.xml:71, 정리 Composition is Matrix Multiplication, S64.xml:104, 연습 1, S64.xml:219, 연습 3, S64.xml:356, 연습 5, S64.xml:451, 연습 6, S64.xml:456, 연습 9, S64.xml:625"
     checked: original
-    note: "출처는 원소에 번호를 매긴 유한집합 A = {a₁, …, a_m}, B = {b₁, …, b_n} 사이의 관계의 행렬을 정한다. 이 항목은 번호 자체를 원소로 하는 {1, …, m}, {1, …, n}에서 정하고, 번호 매기기는 참고 블록에 둔다. 출처의 합성 정리에는 증명이 적혀 있지 않아 여기서 증명했다. 출처는 먼저 하는 관계를 왼쪽에 써서 R₁R₂ 가 r₁r₂ 의 행렬이고, 이 사이트는 합성의 순서가 반대여서 (4)에서 순서가 뒤집힌다. 출처의 불 덧셈과 불 곱셈은 이 항목의 ∨ 와 ∧ 이고, 행렬의 곱은 이 항목의 ⋆ 이다. 출처는 불 산술을 쓴다고 밝히고 행렬의 곱을 그냥 이어 쓴다. 성분마다의 ≤ 는 연습 9 에서 정하고, 추이성을 행렬의 제곱으로 확인하는 것은 연습 6 의 풀이에 있다. 예시 '합성을 표로 계산하기'는 6.4절 연습 1 과 같은 발상이다(관계와 집합은 다르다)."
+    note: "출처는 원소에 번호를 매긴 유한집합 A = {a₁, …, a_m}, B = {b₁, …, b_n} 사이의 관계의 행렬을 정한다. 이 항목은 번호 자체를 원소로 하는 {1, …, m}, {1, …, n}에서 정하고, 번호 매기기는 참고 블록에 둔다. 출처의 합성 정리에는 증명이 적혀 있지 않아 여기서 증명했다. 출처는 먼저 하는 관계를 왼쪽에 써서 R₁R₂ 가 r₁r₂ 의 행렬이고, 이 사이트는 합성의 순서가 반대여서 (4)에서 순서가 뒤집힌다. 출처의 불 덧셈과 불 곱셈은 이 항목의 ∨ 와 ∧ 이고, 행렬의 곱은 이 항목의 ⋆ 이다. 출처는 불 산술을 쓴다고 밝히고 행렬의 곱을 그냥 이어 쓴다. 성분마다의 ≤ 는 연습 9 에서 정하고, 추이성을 행렬의 제곱으로 확인하는 것은 연습 6 의 풀이에 있다. 예시 '합성을 표로 계산하기'는 6.4절 연습 1 과 같은 발상이다(관계와 집합은 다르다). 예 Composition by Multiplication 의 행렬 S 는 연습 3 의 답이 {1, 2, 3, 4} 위의 < 로 읽는 것이고, 예시 '표로 추이성 확인하기'는 원소가 셋인 집합의 < 를 다룬다. 그 예는 RS 와 SR 을 모두 계산해 적는데, 반례 '곱하는 순서를 바꾼 경우'와 같은 발상이다. 연습 5 는 원소가 셋인 집합에서 반사적이고 대칭적인 관계의 수를 행렬의 칸으로 센다. 반사적인 관계의 수를 묻는 확인 질문과 같은 발상이다."
+  - ref: erickson-algorithms
+    loc: "9장 All-Pairs Shortest Paths, Exercises, 9번, p.323"
+    checked: original
+    note: "n × n 불 행렬의 boolean product 또는 and-or product 를 A[i, k] ∧ B[k, j] 를 모든 k 에 걸쳐 ∨ 로 모은 것으로 정한다. 이 항목의 불 곱 ⋆ 과 같다. 문제는 이 곱을 다른 행렬의 곱으로 바꾸어 계산하는 알고리즘을 묻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

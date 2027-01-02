@@ -10,13 +10,13 @@ summary: 변수에서 시작해 두 식 s, t 를 (s+t) 나 (s×t) 로 묶어 얻
 requires: [structural-induction, closure-under-operations, string-of-symbols]
 sources:
   - ref: open-logic-project-text
-    loc: "Inductive Definitions 절, Definition Nice terms, content/methods/induction/inductive-definitions.tex:41–50; Structural Induction 절의 두 Proposition 과 증명, 그 사이의 Exercise, content/methods/induction/structural-induction.tex:44–105"
+    loc: "Inductive Definitions 절, Definition Nice terms, content/methods/induction/inductive-definitions.tex:18–30, 41–50, 119–123; Structural Induction 절의 두 Proposition 과 증명, 그 사이의 Exercise, content/methods/induction/structural-induction.tex:44–105; Preliminaries 절(명제 논리)의 두 Proposition, content/propositional-logic/syntax-and-semantics/preliminaries.tex:41–56"
     checked: original
-    note: "출처의 nice term 은 글자 네 개와 연산 기호 ∘ 하나, 대괄호로 [s₁ ∘ s₂] 를 만든 것이다. 이 항목은 변수의 집합 V 를 일반으로 두고 연산 기호를 둘로 했으며 소괄호를 쓴다. (2)는 출처의 첫 Proposition(44–62행), (3)은 둘째 Proposition(75–105행)이고, 증명도 출처처럼 구조적 귀납법이며 앞부분이 어디에서 끝나는지로 경우를 나눈다. 출처의 둘째 Proposition 은 빈 기호열도 진앞부분으로 세면 성립하지 않으므로, 이 항목은 (3)에서 빈 기호열이 아닌 것만 말하고 빈 기호열은 (4)에서 길이로 따로 다룬다. 출처의 Exercise(64–66행)는 nice term 이 닫는 괄호로 시작하지 않는다는 것을 묻는다. 이 항목의 (1)이 이것을 포함한다."
+    note: "출처의 nice term 은 글자 네 개와 연산 기호 ∘ 하나, 대괄호로 [s₁ ∘ s₂] 를 만든 것이다. 이 항목은 변수의 집합 V 를 일반으로 두고 연산 기호를 둘로 했으며 소괄호를 쓴다. (2)는 출처의 첫 Proposition(44–62행), (3)은 둘째 Proposition(75–105행)이고, 증명도 출처처럼 구조적 귀납법이며 앞부분이 어디에서 끝나는지로 경우를 나눈다. 출처의 둘째 Proposition 은 빈 기호열도 진앞부분으로 세면 성립하지 않으므로, 이 항목은 (3)에서 빈 기호열이 아닌 것만 말하고 빈 기호열은 (4)에서 길이로 따로 다룬다. 출처의 Exercise(64–66행)는 nice term 이 닫는 괄호로 시작하지 않는다는 것을 묻는다. 이 항목의 (1)이 이것을 포함한다. preliminaries.tex:41–56 은 명제 논리식에서 (2)와 (4)에 해당하는 두 명제를 적고 증명을 문제로 둔다. inductive-definitions.tex:18–30 은 대괄호의 수가 맞으면서 nice term 이 아닌 기호열의 예를 든다. 반례 '괄호의 개수는 맞지만 식이 아닌 기호열'과 같은 발상이다."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "10.4절 Binary Trees, Expression Trees, S104.xml:131–152"
+    loc: "10.4절 Binary Trees, Expression Trees, S104.xml:131–157"
     checked: original
-    note: "출처는 연산의 우선순위로 읽는 식을 괄호를 모두 친 식으로 바꾸어 나무로 그린다. 이 항목의 식은 처음부터 괄호를 모두 친 것이다."
+    note: "출처는 a*b − c/d + e 를 연산의 우선순위에 따라 ((a*b) − (c/d)) + e 로 읽고, 식을 왼쪽 식과 연산과 오른쪽 식으로 나누어 가며 나무로 그린다. 이 항목의 식은 처음부터 맨 바깥까지 괄호를 모두 친 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

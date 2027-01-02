@@ -13,7 +13,7 @@ sources:
   - ref: doerr-levasseur-applied-discrete-structures
     loc: "6.5절 Closure Operations on Relations, 소절 Transitive Closure, S65.xml:6–24, 연습 2, S65.xml:182, 연습 3, S65.xml:188, 연습 6, S65.xml:340, 연습 7, S65.xml:356"
     checked: original
-    note: "출처는 추이 폐포를 r⁺ 로 쓴다. 이 사이트에서는 R⁺ 가 부분순서 항목에서 다른 뜻으로 쓰이므로 tc(R)로 쓴다. 출처는 {1, 2, 3, 4} 위의 다음 수 관계를 들어 거듭제곱의 합집합이 나오는 까닭을 설명하고, 연습 3(b)에서 길이가 0 이 아닌 유한한 길로 닿는 것과 같다는 사실을 그 연습의 관계에서 확인하게 한다. (3)의 tc(tc(R)) = tc(R)은 연습 7(a), (5)의 대칭적인 경우는 연습 7(b)의 풀이에 있는 주장이다. 예시 '다음 수로 가는 관계의 추이 폐포'는 연습 6(a)와 같다. 예시 '몫이 소수인 쌍에서 나누어떨어짐으로'는 연습 2 와 집합만 다르다. 연습 2 의 풀이는 {1, 2, 3, 4, 6, 12} 위의 답을 a ≤ b 이고 a | b 인 쌍 전체로 적는데, 거기에는 a = b 인 쌍이 들어 있다. b/a 가 소수인 걸음을 한 번 이상 밟으면 수가 커지므로 (a, a)는 추이 폐포에 속하지 않고, a = b 인 쌍을 빼야 맞다."
+    note: "출처는 추이 폐포를 r⁺ 로 쓴다. 이 사이트에서는 R⁺ 가 부분순서 항목에서 다른 뜻으로 쓰이므로 tc(R)로 쓴다. 출처는 {1, 2, 3, 4} 위의 다음 수 관계를 들어 거듭제곱의 합집합이 나오는 까닭을 설명하고, 연습 3(b)에서 길이가 0 이 아닌 유한한 길로 닿는 것과 같다는 사실을 그 연습의 관계에서 확인하게 한다. (3)의 tc(tc(R)) = tc(R)은 연습 7(a), (5)의 대칭적인 경우는 연습 7(b)의 풀이에 있는 주장이다. 예시 '다음 수로 가는 관계의 추이 폐포'는 연습 6(a)와 같다. 예시 '몫이 소수인 쌍에서 나누어떨어짐으로'는 연습 2 와 집합만 다르다. 연습 2 의 풀이는 {1, 2, 3, 4, 6, 12} 위의 답을 a ≤ b 이고 a | b 인 쌍 전체로 적어 a = b 인 쌍도 넣는다. 이 항목의 예시에서는 걸음마다 수가 커지므로 a = b 인 쌍이 추이 폐포에 들지 않는다. 반례 '한 번만 더해서는 모자라는 예'는 출처가 본문에서 드는 {1, 2, 3, 4} 위의 다음 수 관계와 같은 대상이고, (1, 4)가 빠진다는 것도 같다. 연습 7(b)는 대칭적인 관계의 추이 폐포가 늘 대칭적이고 반사적인지를 묻는다. tc(R)이 동치관계인지를 묻는 확인 질문과 같은 발상이다."
   - ref: open-logic-project-text
     loc: "Operations on Relations 절, Definition (Transitive closure), 그 뒤의 Example 과 Problem, content/sets-functions-relations/relations/operations.tex:50–69"
     checked: original
@@ -22,6 +22,10 @@ sources:
     loc: "Mathlib/Logic/Relation.lean:626, TransGen 의 IsTrans; 678, transGen_eq_self; 704, TransGen.mono; 707, transGen_minimal; 716, transGen_swap; 730, reflTransGen_iff_eq_or_transGen"
     checked: original
     note: "(1), (3), (5)와 (4)의 앞부분에 해당하는 형식 증명이다."
+  - ref: erickson-algorithms
+    loc: "6장 Depth-First Search, Exercises, 6번, p.246; 9장 All-Pairs Shortest Paths, Exercises, 10번, p.323"
+    checked: original
+    note: "두 문제는 유향 그래프의 추이 폐포를, u 에서 v 로 가는 유향 길이 있을 때 u 에서 v 로 변을 두는 그래프로 정한다. 이 항목의 (2)처럼 길로 정한 것이다. 문제는 추이 폐포를 계산하는 알고리즘을 묻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

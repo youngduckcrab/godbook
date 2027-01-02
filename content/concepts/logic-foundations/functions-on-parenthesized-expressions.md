@@ -11,9 +11,9 @@ requires: [unique-readability-of-parenthesized-expressions, parenthesized-expres
 proof: full
 sources:
   - ref: open-logic-project-text
-    loc: "Relations and Functions 절, Definition depth 와 그 앞뒤의 설명, 마지막 두 Exercise, content/methods/induction/relations.tex:110–179; Inductive Definitions 절, 마지막 Proposition 과 증명, content/methods/induction/inductive-definitions.tex:96–138"
+    loc: "Relations and Functions 절, Definition depth 와 그 앞뒤의 설명, 마지막 두 Exercise, content/methods/induction/relations.tex:110–179; Inductive Definitions 절, 마지막 Proposition 과 증명, content/methods/induction/inductive-definitions.tex:96–138; Preliminaries 절(명제 논리), Definition Uniform Substitution 과 그 뒤의 마지막 문제, content/propositional-logic/syntax-and-semantics/preliminaries.tex:91–98, 114–117"
     checked: original
-    note: "출처는 깊이 f(t) 를 글자에서 0, [s₁ ∘ s₂] 에서 max(f(s₁), f(s₂)) + 1 로 정의하고(114–123행), 읽는 방법이 하나뿐이어야 이 정의가 뜻을 갖는다고 설명한다(135–168행). 이 항목의 d 가 그것이고, 이 항목에서 재귀를 정당화하는 것은 유일하게 읽히는 닫힘 위의 재귀 정리이다. 반례 '괄호를 빼면 정해지지 않는 값'은 출처가 괄호 없는 항 a ∘ b ∘ c ∘ d 의 깊이가 3 도 되고 2 도 된다고 보이는 것(147–168행)과 같은 발상을 식의 값으로 옮긴 것이다. 마지막 Exercise(175–179행)는 깊이가 길이보다 작다는 것을 묻는다. 이 항목의 (3)에서 d ≤ N < 4N + 1 이므로 이것이 나온다. inductive-definitions.tex:96–138 은 길이가 n 인 항에 여는 괄호가 n/2 개보다 적게 나온다는 것을 길이에 대한 강한 귀납법으로 증명하며, 묶은 항의 길이를 두 길이의 합에 3 을 더한 것으로 센다. (3)의 둘째 등식도 길이를 같은 방법으로 센다."
+    note: "출처는 깊이 f(t) 를 글자에서 0, [s₁ ∘ s₂] 에서 max(f(s₁), f(s₂)) + 1 로 정의하고(114–123행), 읽는 방법이 하나뿐이어야 이 정의가 뜻을 갖는다고 설명한다(135–168행). 이 항목의 d 가 그것이고, 이 항목에서 재귀를 정당화하는 것은 유일하게 읽히는 닫힘 위의 재귀 정리이다. 반례 '괄호를 빼면 정해지지 않는 값'은 출처가 괄호 없는 항 a ∘ b ∘ c ∘ d 의 깊이가 3 도 되고 2 도 된다고 보이는 것(147–168행)과 같은 발상을 식의 값으로 옮긴 것이다. 마지막 Exercise(175–179행)는 깊이가 길이보다 작다는 것을 묻는다. 이 항목의 (3)에서 d ≤ N < 4N + 1 이므로 이것이 나온다. inductive-definitions.tex:96–138 은 길이가 n 인 항에 여는 괄호가 n/2 개보다 적게 나온다는 것을 길이에 대한 강한 귀납법으로 증명하며, 묶은 항의 길이를 두 길이의 합에 3 을 더한 것으로 센다. (3)의 둘째 등식도 길이를 같은 방법으로 센다. preliminaries.tex:91–98 은 논리식의 변수를 다른 논리식으로 바꾸는 대입을 말로 정하고, 114–117행의 문제는 그것을 귀납적으로 정의하라고 한다. 이 항목의 (4)가 식에서의 그런 정의이다."
   - ref: doerr-levasseur-applied-discrete-structures
     loc: "10.4절 Binary Trees, 연습문제 6, 7 과 7 의 풀이, S104.xml:344–371"
     checked: original

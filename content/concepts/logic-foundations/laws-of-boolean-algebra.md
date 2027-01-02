@@ -11,9 +11,9 @@ requires: [set, greatest-common-divisor, boolean-algebra, boolean-algebra-exampl
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "13.3절 정리 One condition for unique complements, S133.xml:63–99, 표 Basic Boolean Algebra Laws, S133.xml:116–172"
+    loc: "13.2절 Lattices, 연습문제 4번, S132.xml:118–134; 13.3절 예 A Lattice for which complements are not unique, S133.xml:49–52, 정리 One condition for unique complements, S133.xml:63–99, 표 Basic Boolean Algebra Laws, S133.xml:116–175"
     checked: original
-    note: "정리와 그 증명이 (4)이다. 출처는 여원이 있는 분배격자에서 두 여원이 같음을 같은 발상의 계산으로 보인다. 표는 (1), (2), (3), (5)의 첫째 등식, (6)을 증명 없이 적는다. 반례 '분배법칙이 없으면 여원이 둘일 수 있다'의 집합은 출처의 예 A Lattice for which complements are not unique(S133.xml:49–53)의 것이다. 출처는 그 예에서 2의 여원으로 3과 5를 든다."
+    note: "정리와 그 증명이 (4)이다. 출처는 여원이 있는 분배격자에서 두 여원이 같음을 같은 발상의 계산으로 보인다. 표는 (1), (2), (3), (5)의 첫째 등식, (6)을 증명 없이 적는다. 반례 '분배법칙이 없으면 여원이 둘일 수 있다'의 집합은 출처의 예 A Lattice for which complements are not unique 의 것이다. 출처는 그 예에서 2의 여원으로 3과 5를 든다. 13.2절 연습문제 4번은 격자의 교환, 결합, 멱등, 흡수법칙을 적고 증명하게 한다. 출처의 격자는 순서에서 정한 것이고, 이 항목은 멱등법칙과 흡수법칙을 불 대수의 공리에서 계산으로 얻는다."
   - ref: mathlib4-relations-boolean-algebras-stirling
     loc: "Mathlib/Order/BooleanAlgebra/Basic.lean:479–480 (compl_compl), :514–515 (compl_inf)"
     checked: original

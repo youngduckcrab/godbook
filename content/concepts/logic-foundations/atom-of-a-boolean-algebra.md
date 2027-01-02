@@ -11,9 +11,9 @@ requires: [set, subset, set-operations, power-set, function, number-of-functions
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "13.4절 정의 Atom, S134.xml:25–27, 그 뒤의 글, S134.xml:43–51, 연습문제 1번과 2번, S134.xml:110–156, 연습문제 10번, S134.xml:259–260"
+    loc: "13.4절의 첫머리, S134.xml:21–23, 정의 Atom, S134.xml:25–27, 그 뒤의 글, S134.xml:43–55, 연습문제 1번과 2번, S134.xml:110–156, 7번, S134.xml:238–253, 10번, S134.xml:259–260; 13.5절 연습문제 3번, S135.xml:107–118"
     checked: original
-    note: "출처는 0이 아닌 a 가운데 모든 x에서 x ∧ a가 a이거나 0인 것을 원자라 정의하고, 이것이 0 바로 위의 원소라는 것은 증명할 수 있다고 적어 연습문제 10번으로 둔다. 이 항목은 0 바로 위의 원소라는 쪽을 정의로 삼고 둘이 같은 조건임을 (1)에서 보인다. 출처는 멱집합의 원자가 원소 하나짜리 집합이라는 것과 30의 약수의 원자가 2, 3, 5라는 것을 적는다((6))."
+    note: "출처는 0이 아닌 a 가운데 모든 x에서 x ∧ a가 a이거나 0인 것을 원자라 정의하고, 이것이 0 바로 위의 원소라는 것은 증명할 수 있다고 적어 연습문제 10번으로 둔다. 이 항목은 0 바로 위의 원소라는 쪽을 정의로 삼고 둘이 같은 조건임을 (1)에서 보인다. 출처는 멱집합의 원자가 원소 하나짜리 집합이라는 것과 30의 약수의 원자가 2, 3, 5라는 것을 적는다((6)). 13.5절 연습문제 3번의 답은 길이 n인 0과 1의 열 가운데 1이 꼭 한 번 나오는 것이 원자라고 적는다((6)). 예시 '원자인지 확인하기'는 출처가 2에서 보이고 연습문제 1번이 3과 5에서 시키는 확인과 같은 종류이다. FC(ℕ)의 원자를 묻는 확인 질문의 불 대수는 연습문제 7번의 답에 나오는 집합족이다."
   - ref: mathlib4-relations-boolean-algebras-stirling
     loc: "Mathlib/Order/Atoms.lean:77–78 (IsAtom), :251 (IsAtom.inf_eq_bot_of_ne); Mathlib/Order/Atoms/Finite.lean:80 (Finite.to_isAtomic)"
     checked: original

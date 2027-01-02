@@ -12,7 +12,7 @@ sources:
   - ref: doerr-levasseur-applied-discrete-structures
     loc: "6.5절 Closure Operations on Relations, 정의 Transitive Closure, S65.xml:12, 연습 5, S65.xml:327, 연습 8, S65.xml:367"
     checked: original
-    note: "출처는 추이 폐포를 R 을 포함하는 가장 작은 추이적 관계로 정하고, 연습 5 에서 이를 본떠 반사 폐포와 대칭 폐포를 정하게 한다. 연습 5 의 답은 반사 폐포가 r 과 {(x, x) : x ∈ A}의 합집합이라고 적는다. 그것이 (3)이다. 연습 8 은 r 을 포함하는 추이적 관계 전체의 교집합이 추이 폐포임을 보이는 문제이고, (2)는 같은 논증을 교집합으로 보존되는 아무 성질에 대해 적은 것이다. 연습 8 의 풀이는 말로는 교집합을 쓰면서 식에는 합집합 기호를 적었다. 이 항목은 성질을 A 위의 관계들의 집합으로 적는다. 예시 '부등호의 반사 폐포'는 연습 5(d)의 관계를 정수에서 다룬 것이다."
+    note: "출처는 추이 폐포를 R 을 포함하는 가장 작은 추이적 관계로 정하고, 연습 5 에서 이를 본떠 반사 폐포와 대칭 폐포를 정하게 한다. 연습 5 의 답은 반사 폐포가 r 과 {(x, x) : x ∈ A}의 합집합이라고 적는다. 그것이 (3)이다. 연습 8 은 r 을 포함하는 추이적 관계 전체의 교집합이 추이 폐포임을 보이는 문제이고, (2)는 같은 논증을 교집합으로 보존되는 아무 성질에 대해 적은 것이다. 연습 8 의 문제는 교집합이라고 적고, 풀이는 식에 합집합 기호를 적은 뒤 모든 추이적 관계 s 에 쌍이 속한다는 것을 써서 논증한다. 이 항목은 성질을 A 위의 관계들의 집합으로 적는다. 예시 '부등호의 반사 폐포'는 연습 5(d)의 관계를 정수에서 다룬 것이다."
   - ref: mathlib4-relations-boolean-algebras-stirling
     loc: "Mathlib/Logic/Relation.lean:389, ReflGen; 398, SymmGen; 641, reflGen_minimal"
     checked: original
