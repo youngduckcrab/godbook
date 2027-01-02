@@ -13,11 +13,11 @@ sources:
   - ref: erickson-algorithms
     loc: "11.3절 Bipartite Matching, p.355–357"
     checked: original
-    note: "같은 네트워크로 (1), (2)를 보이고, 꼭짓점마다 들어오거나 나가는 양이 많아야 1 이라는 것에서 매칭을 얻는 것도 같다. (4)의 늘리는 경로와 대칭차는 p.356 에서 말로 설명한다. 출처는 이 항목의 증가 경로를 alternating path 라 부른다."
+    note: "같은 네트워크로 (1), (2)를 보이고, 꼭짓점마다 들어오거나 나가는 양이 많아야 1 이라는 것에서 매칭을 얻는 것도 같다. (4)의 늘리는 경로와 대칭차는 p.356 에서 말로 설명한다. 늘리는 횟수가 V 번 이하이고 시간이 O(VE) 라는 것도 p.356 에 있으며, (3)은 횟수를 꼭 m 번으로 적는다. 출처는 이 항목의 증가 경로를 alternating path 라 부른다."
   - ref: keller-trotter-applied-combinatorics
     loc: "Matchings in Bipartite Graphs, source/s_flowapplications_bip-match.ptx:2–107"
     checked: original
-    note: "같은 네트워크를 만들고, 용량이 정수이므로 정수 흐름만 보면 된다고 적는다."
+    note: "같은 네트워크를 만들고, 값이 정수인 흐름에서 가득 찬 변이 매칭을 이룬다고 적는다(42행). 예시 '한 사람이 자리를 옮겨 주는 늘리기'는 60–84행의 늘리기와 같은 발상이다. 확인 질문 '사람이 $|A|$명일 때 모두 일을 맡을 수 있는지 흐름으로 어떻게 판정하나요?'가 묻는 것을 출처는 홀의 정리로 다룬다(94–106행)."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.11 Directed Graphs, Corollary 5.11.8 의 증명, p.133–134"
     checked: original
@@ -75,6 +75,10 @@ The following hold. Augmenting paths and augmentation are as in "residual capaci
 쪼개서 보내면 더 많이 보낼 수 있지 않을까 하는 걱정은 정수 흐름에 관한 사실이 없애 줍니다. 용량이 정수이면 값이 가장 큰 흐름 가운데 정수인 것이 있습니다.
 
 알고리즘이 하는 일도 사람의 말로 옮길 수 있습니다. 아직 일이 없는 사람이 할 수 있는 일을 고르는데, 그 일이 이미 다른 사람의 것이면 그 사람에게 다른 일을 찾아보라고 합니다. 이 부탁이 이어지다가 비어 있는 일에 닿으면 모두 한 칸씩 옮기고 한 사람이 더 일을 맡습니다. 물리는 화살표가 바로 "그 일을 내놓으라"는 부탁입니다.
+
+:::figure{name="bipartite-matching-by-max-flow" alt="원천 s, 왼쪽의 1과 2, 오른쪽의 3과 4, 도착점 t로 된 네트워크. s, 1, 3, t를 잇는 화살표가 파랑으로 굵고, 다음 늘리는 경로 s, 2, 3, 1, 4, t가 주황 점선으로 그려져 있으며 3에서 1로 갈 때 흐름을 물린다."}
+아래 첫 예시의 그래프에서 만든 $N_G$입니다. 굵은 파랑 화살표는 $f_M$의 값이 $1$인 곳이고, 그 가운데 $A$에서 $B$로 가는 것이 매칭 $M$입니다. 주황 점선은 다음에 쓸 늘리는 경로입니다. 늘린 횟수를 $1$에서 $2$로 올리면 $1$이 $3$을 내놓고 $4$로 옮기며, 양 끝의 $s$와 $t$를 뺀 $2, 3, 1, 4$는 $M$-증가 경로입니다.
+:::
 
 ## 증명
 

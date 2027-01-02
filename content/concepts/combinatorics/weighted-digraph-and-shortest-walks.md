@@ -11,13 +11,13 @@ requires: [codes-of-graphs-and-reachability, distance-in-a-digraph, cycle-detect
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "8장 Shortest Paths, 8.1절 Shortest Path Trees, p.274; 8.2절 Negative Edges, p.274–276 (Figure 8.3 과 각주 2, p.275)"
+    loc: "8장 Shortest Paths, 8.1절 Shortest Path Trees, p.274; 8.2절 Negative Edges, p.274–276 (Figure 8.3 과 각주 2, p.275; Figure 8.4, p.276); 8.5절 Directed Acyclic Graphs: Depth-First Search, p.282; 8장 Exercises 11, p.300"
     checked: original
-    note: "출처는 음수 순환에 닿는 경로가 있으면 최단 경로가 없고, 없으면 있다고 적으며(p.275), 정확히는 경로가 아니라 걸음의 이야기라고 각주 2 에 밝힌다. 이 항목은 처음부터 걸음으로 적고, 그 판정을 꼭짓점마다 나누어 (2)로 증명한다. 최단 경로의 부분 경로가 최단 경로라는 것은 p.274 에 있다. (5)의 식은 p.282 의 점화식과 같다."
+    note: "출처는 음수 순환에 닿는 경로가 있으면 최단 경로가 없고, 없으면 있다고 적으며(p.275), 정확히는 경로가 아니라 걸음의 이야기라고 각주 2 에 밝힌다. 이 항목은 처음부터 걸음으로 적고, 그 판정을 꼭짓점마다 나누어 (2)로 증명한다. 최단 경로의 부분 경로가 최단 경로라는 것은 p.274 에 있다. (5)의 식은 p.282 의 점화식과 같다. 반례 '단사인 걸음의 토막이 가장 가볍지 않은 경우'는 무방향 그래프에 음수인 변이 있으면 최단 경로의 부분 경로가 최단 경로가 아닐 수 있다는 p.275–276 의 말과 Figure 8.4 와 같은 발상이다. 확인 질문 '모든 화살표의 무게가 $-1$인 유향그래프에서 $\\delta(s, v)$가 $s$에서 도달할 수 있는 모든 $v$에서 정해지는 것은 언제인가요?'는 모든 무게가 음수인 유향그래프를 다루는 연습문제 11 과 같은 발상이다."
   - ref: keller-trotter-applied-combinatorics
     loc: "The Correctness of Dijkstra's Algorithm, source/s_graphalgorithms_shortest-paths.ptx:226–236"
     checked: original
-    note: "무게가 0 이상인 정수인 경우에 (4)와 같은 명제를 진술한다."
+    note: "무게가 0 이상인 정수인 경우에 (4)와 같은 명제를 증명 없이 진술한다(231–236행)."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

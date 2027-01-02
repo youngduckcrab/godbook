@@ -11,9 +11,9 @@ requires: [flow-network, codes-of-graphs-and-reachability, sum-over-a-finite-set
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "10.2절 Cuts, p.329–331 (Lemma 10.1, p.330)"
+    loc: "10.2절 Cuts, p.329–331 (Lemma 10.1, p.330); 10장 Exercises 11, p.347"
     checked: original
-    note: "출처의 절단은 꼭짓점 집합을 둘로 나눈 것 (S, T) 이다. 이 항목은 그 앞쪽 S 만 적는다. (1)과 (2)의 증명은 S 의 순유출을 더하는 Lemma 10.1 의 증명과 같은 방법이다."
+    note: "출처의 절단은 꼭짓점 집합을 둘로 나눈 것 (S, T) 이다. 이 항목은 그 앞쪽 S 만 적는다. (1)과 (2)의 증명은 S 의 순유출을 더하는 Lemma 10.1 의 증명과 같은 방법이다. 연습문제 11 은 절단을 화살표의 집합으로 정하는 것과 꼭짓점 집합으로 정하는 것을 견주며, 11(a)가 (5)와 같은 내용이다."
   - ref: keller-trotter-applied-combinatorics
     loc: "Flows and Cuts, source/s_networkflow_flows-cuts.ptx:2–77"
     checked: original

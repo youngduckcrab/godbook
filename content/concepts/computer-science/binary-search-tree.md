@@ -11,13 +11,13 @@ requires: [binary-tree, size-and-height-of-a-binary-tree, binary-tree-traversal,
 proof: full
 sources:
   - ref: morin-open-data-structures
-    loc: "BinarySearchTree: An Unbalanced Binary Search Tree, latex/binarytrees.tex:207–372"
+    loc: "BinarySearchTree: An Unbalanced Binary Search Tree, latex/binarytrees.tex:207–372; Discussion and Exercises, latex/binarytrees.tex:560–569"
     checked: original
-    note: "정의와 찾기, 넣기, 지우기의 방법은 출처의 것이다. 출처는 모양을 모르면 길이 n 보다 짧다는 것밖에 말하기 어렵다고 하고 세 일이 O(n) 시간에 된다는 정리를 적는다. 이 항목은 살펴본 마디의 수를 높이로 세고, 넣을 자리가 하나뿐이라는 것과 지운 뒤에도 탐색 나무라는 것을 중위 순회로 증명한다. 반례 '부모와 자식만 견주기'의 나무는 새로 정한 수이다."
+    note: "정의와 찾기, 넣기, 지우기의 방법은 출처의 것이다. 출처는 모양을 모르면 길이 n 보다 짧다는 것밖에 말하기 어렵다고 하고 세 일이 O(n) 시간에 된다는 정리를 적는다. 이 항목은 살펴본 마디의 수를 높이로 세고, 넣을 자리가 하나뿐이라는 것과 지운 뒤에도 탐색 나무라는 것을 중위 순회로 증명한다. 반례 '지웠다가 다시 넣기'는 넣었다가 지우면 처음 나무로 돌아오는지 묻는 연습문제(560–564행)와 일의 차례를 바꾼 같은 발상이다. 지우기가 마디의 높이를 키울 수 있는지 묻는 연습문제(566–569행)는 (4)의 높이에 관한 말과 관련이 있다."
   - ref: erickson-algorithms
     loc: "Preface, p.ii; 1장 Recursion 의 Exercises, 39번의 (d), p.65와 42번, p.67–68"
     checked: original
-    note: "출처는 이진 탐색 나무를 독자가 아는 것으로 두고, 42번에서 정의를 두 부분나무에 대한 재귀로 다시 적는다. (1)의 (iii)은 39번의 (d)가 묻는 것이다. 균형을 맞추는 나무의 이름은 42번의 각주(p.68)에 있다."
+    note: "출처는 이진 탐색 나무를 독자가 아는 것으로 두고, 42번에서 정의를 두 부분나무에 대한 재귀로 다시 적는다. (1)의 (iii)은 39번의 (d)가 묻는 것이고, 확인 질문 '이진 탐색 나무의 전위 순회가 $6, 3, 1, 4, 9, 7$일 때 후위 순회를 구하시오.'도 같은 발상이다. 균형을 맞추는 나무의 이름은 42번의 각주(p.68)에 있다."
   - ref: doerr-levasseur-applied-discrete-structures
     loc: "10.4절 Binary Trees, Binary Sort Tree Creation, src/S104.xml:89–129"
     checked: original

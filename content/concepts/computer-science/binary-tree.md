@@ -10,9 +10,9 @@ summary: 뿌리에서 왼쪽이면 0, 오른쪽이면 1 을 적어 가며 내려
 requires: [set, function, finite-set, number-of-elements-is-unique, subset-of-finite-set, adding-or-removing-an-element, sum-over-a-finite-set, strong-induction, mathematical-induction, sorting-problem, comparison-procedure, algorithm-and-step-count, graph, components-of-a-graph, tree, characterizations-of-trees]
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "10.4절 Binary Trees, Definition of a Binary Tree, src/S104.xml:5–48 (정의는 21–28)"
+    loc: "10.4절 Binary Trees, Definition of a Binary Tree, src/S104.xml:5–48 (정의는 21–28); Exercises 4, src/S104.xml:327–328"
     checked: original
-    note: "출처는 빈 나무를 이진 나무로 치고, 마디 하나에 이진 나무 둘을 왼쪽과 오른쪽 부분나무로 붙인 것이 이진 나무라고 재귀로 정의한다. 이 항목은 마디를 0 과 1 의 열로 적어 집합으로 정의하며, 출처의 재귀적 정의에 해당하는 것이 (2)이다. 반례 '왼쪽 자식 하나와 오른쪽 자식 하나'는 출처의 그림 Two different binary trees(32–38)와 같은 발상이다."
+    note: "출처는 빈 나무를 이진 나무로 치고, 마디 하나에 이진 나무 둘을 왼쪽과 오른쪽 부분나무로 붙인 것이 이진 나무라고 재귀로 정의한다. 이 항목은 마디를 0 과 1 의 열로 적어 집합으로 정의하며, 출처의 재귀적 정의에 해당하는 것이 (2)이다. 반례 '왼쪽 자식 하나와 오른쪽 자식 하나'는 출처의 그림 Two different binary trees(32–38)와 같은 발상이다. 확인 질문 '마디가 셋인 이진 나무를 모두 적으시오.'는 마디가 셋 이하인 이진 나무를 모두 그리는 연습문제 4 에 들어 있다."
   - ref: morin-open-data-structures
     loc: "Binary Trees, latex/binarytrees.tex:1–89; Discussion and Exercises, latex/binarytrees.tex:425–427"
     checked: original

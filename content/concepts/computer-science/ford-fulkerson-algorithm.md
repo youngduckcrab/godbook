@@ -15,17 +15,17 @@ sources:
     checked: original
     note: "(2)의 q = 1 인 경우가 출처의 Integrality Theorem 과 그 뒤의 횟수의 어림이다. 유리수 용량에서도 멈춘다는 것은 p.335 에서 말로 적는다. (3)의 네트워크는 Figure 10.7 의 것이다. 무리수 용량에서 끝나지 않는 예는 p.335–336 에 있다. 이 항목은 그 예를 증명하지 않고 직관에서 소개만 한다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "소절 Caution on Augmenting Paths, source/s_networkflow_augmenting.ptx:76–96; Integer Solutions of Linear Programming Problems, source/s_networkflow_integer-programming.ptx"
+    loc: "소절 Caution on Augmenting Paths, source/s_networkflow_augmenting.ptx:76–96; Integer Solutions of Linear Programming Problems, source/s_networkflow_integer-programming.ptx:23"
     checked: original
-    note: "(3)과 같은 네트워크에서 두 경로를 번갈아 고르면 2M 번 늘리게 된다고 이야기로 적는다. 용량이 정수이면 정수인 최대 흐름이 있다는 것도 적는다."
+    note: "(3)과 같은 네트워크에서 두 경로를 번갈아 고르면 2M 번 늘리게 된다고 이야기로 적고, 두 변짜리 경로 둘을 고르면 두 번이면 된다고 덧붙인다(94행). 용량이 정수이면 정수인 최대 흐름이 있다는 것도 적는다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.11 Directed Graphs, Theorem 5.11.7 과 그 증명, p.132–133"
     checked: original
-    note: "용량이 정수일 때 한 번에 1 씩 늘린다."
+    note: "용량이 정수일 때 한 번에 1 씩 늘린다. 정리의 진술에 정수인 최대 흐름이 있다는 것이 들어 있고, 이것이 (2)의 (i)에 해당한다."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "알고리즘 The Ford and Fulkerson Algorithm, src/S95.xml:290–330"
+    loc: "9.5절 Graph Optimization, 알고리즘 The Ford and Fulkerson Algorithm, src/S95.xml:290–320; Notes on the Ford and Fulkerson Algorithm, src/S95.xml:322–330"
     checked: original
-    note: "영 흐름에서 시작해 늘리는 경로가 없을 때까지 늘리는 것으로 적고, 끝나지 않는 네트워크가 알려져 있으며 그 예의 용량은 모두 무리수라고 적는다."
+    note: "영 흐름에서 시작해 늘리는 경로가 없을 때까지 늘리는 것으로 적고, 끝나지 않는 네트워크가 알려져 있고 그런 예에는 모두 무리수 용량이 들어 있다고 적는다. 용량이 모두 양의 정수이면 유한 번에 끝난다는 것도 증명 없이 적는다(327행)."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
@@ -89,6 +89,10 @@ The following hold.
 횟수의 한계 $C$는 용량의 크기에 달려 있습니다. (3)의 네트워크는 꼭짓점이 넷뿐인데도 길을 서투르게 고르면 $X = 1000$일 때 $2000$번을 늘립니다. 가운데의 좁은 화살표 $(a, b)$를 지나갔다 물렸다 하기 때문입니다. 짧은 길부터 고르면 두 번이면 됩니다.
 
 용량이 실수이면 이 항목은 멈춘다고 말하지 않습니다. 늘리는 양이 점점 작아질 수 있기 때문입니다. 실제로 출처(Erickson, p.335–336)에는 무리수 용량이 든 꼭짓점 여섯 개짜리 네트워크에서, 경로를 나쁘게 고르면 끝없이 늘리면서 값이 최대 흐름의 값에 가까이 가지도 못하는 예가 나옵니다. 여기서는 그 예를 증명하지 않습니다. 어떤 실수 용량에서도 멈추게 하려면 규칙을 잘 골라야 합니다.
+
+:::figure{name="ford-fulkerson-algorithm" alt="위에는 X가 3인 네트워크에서 한 번 늘린 흐름이 적혀 있고, 다음 경로 s, b, a, t가 굵은 주황으로 a에서 b로 가는 흐름을 물린다. 아래 그래프에서 너비 우선 규칙의 값은 두 번 만에 6에 이르고, 나쁜 규칙의 값은 한 번 늘려 1이다."}
+(3)의 네트워크에서 나쁜 규칙으로 늘려 가는 모습입니다. 화살표 옆의 수는 (흐름)/(용량)이고, 주황은 다음에 고를 경로입니다. 늘린 횟수를 하나씩 올리면 가운데의 $1$을 보냈다 물렸다 하며 값이 $1$씩만 늘어납니다. 용량 $X$를 키우면 나쁜 규칙의 횟수 $2X$는 함께 커지지만 너비 우선 규칙(초록 네모)은 늘 두 번입니다. 늘린 횟수의 막대를 $2X$보다 크게 해도 그림은 멈춘 상태 그대로입니다.
+:::
 
 ## 증명
 

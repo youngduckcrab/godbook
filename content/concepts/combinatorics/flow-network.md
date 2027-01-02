@@ -13,7 +13,7 @@ sources:
   - ref: erickson-algorithms
     loc: "10.1절 Flows, p.328–329"
     checked: original
-    note: "출처는 유향그래프의 변마다 정한 함수로 흐름을 정하고, 변이 없는 쌍에서는 0 으로 둔다. 용량을 넘지 않는 흐름을 feasible 이라 따로 부른다. 이 항목의 흐름은 그 feasible 인 흐름이다. (1)의 증명은 모든 꼭짓점의 순량을 더하는 출처의 것과 같다. 출처는 들어오는 합에서 나가는 합을 뺀 식을 ∂f(v) 로 쓰면서 이것을 'total net flow out of any vertex v'라 부르는데, 말과 식의 부호가 반대이다. 이 항목은 나가는 합에서 들어오는 합을 뺀 것을 순유출로 정한다. 용량의 말도 같은 절에 있다."
+    note: "출처는 유향그래프의 변마다 정한 함수로 흐름을 정하고, 변이 없는 쌍에서는 0 으로 둔다. 용량을 넘지 않는 흐름을 feasible 이라 따로 부른다. 이 항목의 흐름은 그 feasible 인 흐름이다. (1)의 증명은 모든 꼭짓점의 순량을 더하는 출처의 것과 같다. 출처는 들어오는 합에서 나가는 합을 뺀 식을 ∂f(v) 로 쓰면서 이것을 'total net flow out of any vertex v'라 부른다(p.329). 그 식의 값은 순유출에 $-1$ 을 곱한 것이다. 이 항목은 나가는 합에서 들어오는 합을 뺀 것을 순유출로 정한다. 용량의 말도 같은 절에 있다."
   - ref: guichard-combinatorics-and-graph-theory
     loc: "5.11 Directed Graphs, Definition 5.11.1, Definition 5.11.2, p.129; Theorem 5.11.3, p.130–131; Definition 5.11.4, p.131"
     checked: original
@@ -21,9 +21,9 @@ sources:
   - ref: keller-trotter-applied-combinatorics
     loc: "Basic Notation and Terminology, source/s_networkflow_intro.ptx:2–33"
     checked: original
-    note: "출처의 네트워크는 두 꼭짓점 사이에 화살표가 많아야 한 방향으로만 있고, 원천으로 들어오는 화살표와 도착점에서 나가는 화살표가 없다. 이 항목은 이 셋을 모두 허용하므로 흐름의 값이 음수일 수도 있다."
+    note: "출처의 네트워크는 두 꼭짓점 사이에 화살표가 많아야 한 방향으로만 있고, 원천으로 들어오는 화살표와 도착점에서 나가는 화살표가 없다. 이 항목은 이 셋을 모두 허용하므로 흐름의 값이 음수일 수도 있다. 출처는 원천에서 나가는 양과 도착점으로 들어가는 양이 같다는 것을 흐름의 정의에 넣고(12–14행), 이 항목은 그것을 (1)로 증명한다."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "소절 Networks and the Maximum Flow Problem, src/S95.xml:200–287"
+    loc: "9.5절 Graph Optimization, 소절 Networks and the Maximum Flow Problem, src/S95.xml:201–263"
     checked: original
     note: "원천으로 들어오는 화살표와 도착점에서 나가는 화살표가 없다고 가정하고, 둘 사이의 꼭짓점에서만 식을 더해 (1)을 얻는다. 물이 흐르는 관을 예로 든다."
 status: reviewed

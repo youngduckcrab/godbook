@@ -13,15 +13,19 @@ sources:
   - ref: doerr-levasseur-applied-discrete-structures
     loc: "10.4절 Binary Trees, Counting Binary Trees, src/S104.xml:186–251; Exercises, src/S104.xml:327–342 (연습문제 4, 5)"
     checked: original
-    note: "(1)의 점화식과 그 증명은 출처의 것이다. 출처는 이어서 생성함수로 닫힌 꼴 C(2n, n)/(n + 1) 을 얻는 과정을 일부 단계를 생략했다고 밝히며 적는다. 연습문제 5 는 마디가 일곱이고 잎이 하나뿐인 이진 나무의 수를 묻고 2^6 = 64 라고 답한다. (3)은 그것을 모든 n 으로 적은 것이다."
+    note: "(1)의 점화식과 그 증명은 출처의 것이다. 출처는 이어서 생성함수로 닫힌 꼴 C(2n, n)/(n + 1) 을 얻는 과정을 일부 단계를 생략했다고 밝히며 적는다. 연습문제 5 는 마디가 일곱이고 잎이 하나뿐인 이진 나무의 수를 묻고 2^6 = 64 라고 답한다. (3)은 그것을 모든 n 으로 적은 것이다. 예시 '마디가 셋인 나무 다섯 개와 그 빈자리 채우기'의 다섯 나무는 연습문제 4 가 그리게 하는 것이다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "3.5절 Catalan Numbers, p.66–68"
+    loc: "3.5절 Catalan Numbers, p.66–69 (Figure 3.5.3, p.67; Exercises 3.5, 3번, p.69)"
     checked: original
-    note: "출처도 빈 나무를 허락하고 같은 점화식과 생성함수로 이진 나무의 수를 구한다. 올바른 괄호열의 수가 같은 점화식을 따른다는 것을 p.68 에 적고 연습문제 3(p.69)으로 둔다."
+    note: "출처도 빈 나무를 허락하고 같은 점화식과 생성함수로 이진 나무의 수를 구한다. 올바른 괄호열의 수가 같은 점화식을 따른다는 것을 p.68 에 적고 연습문제 3(p.69)으로 둔다. 마디가 셋인 나무 다섯 개는 Figure 3.5.3 에 그려져 있다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "Solving a nonlinear recurrence, source/s_recurrence_rubots.ptx:3–70"
+    loc: "Solving a nonlinear recurrence, source/s_recurrence_rubots.ptx:3–74; Exercises, source/s_strings_exercises.ptx:632–660"
     checked: original
-    note: "출처는 모든 꼭짓점의 자식이 없거나 둘인 나무를 잎의 수로 센다. 그 수는 (2)에 의해 이 항목의 B_n 과 번호가 하나 어긋난 수열이다."
+    note: "출처는 모든 꼭짓점의 자식이 없거나 둘인 나무를 잎의 수로 센다. 그 수는 (2)에 의해 이 항목의 B_n 과 번호가 하나 어긋난 수열이다. 예시 '두 연산의 순서를 정하는 방법'은 n + 1 개의 인수의 곱에 괄호를 치는 방법의 수가 카탈란 수임을 보이라는 연습문제의 (a)와 같은 발상이고, 그 문제도 인수가 넷일 때의 다섯 가지를 적는다."
+  - ref: erickson-algorithms
+    loc: "2.8절 Optimal Binary Search Trees, p.93"
+    checked: original
+    note: "출처는 마디가 n 개인 이진 탐색 나무의 수 N(n)이 왼쪽과 오른쪽 부분나무의 수를 곱해 더하는 점화식을 만족하고 4^n 을 √n 으로 나눈 것의 크기라고 증명 없이 적는다. 인쇄된 점화식은 합의 위쪽 끝이 n − 1 이지만, 뿌리의 차례 r 은 1 부터 n 까지이므로 n 이어야 (1)의 점화식과 맞는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

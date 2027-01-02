@@ -11,9 +11,9 @@ requires: [codes-of-graphs-and-reachability, weighted-digraph-and-shortest-walks
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "8.3절 The Only SSSP Algorithm, p.276–278; 8장 Exercises 8(a), p.299"
+    loc: "8.3절 The Only SSSP Algorithm, p.276–278; 8장 Exercises 8(a), p.299, Exercises 10, p.300"
     checked: original
-    note: "출처는 아직 만나지 못한 꼭짓점에 ∞ 를 적고, dist(u) + w(u→v) < dist(v) 인 화살표를 tense 라 부르며, 그것을 없애는 일을 relax 라 한다. p.277 은 (1)–(4)에 해당하는 네 주장을 증명의 실마리와 함께 적고 나머지 증명을 연습문제로 남긴다. 이 항목은 ∞ 대신 만난 꼭짓점의 집합 B 를 두고, 부모를 거슬러 가면 늘 시작점에 이른다는 것까지 모두 증명한다. 시작점의 값이 바뀌면 시작점을 지나는 음수 순환이 있다는 것이 연습문제 8(a)이다."
+    note: "출처는 아직 만나지 못한 꼭짓점에 ∞ 를 적고, dist(u) + w(u→v) < dist(v) 인 화살표를 tense 라 부르며, 그것을 없애는 일을 relax 라 한다. p.277 은 (1)–(4)에 해당하는 네 주장을 증명의 실마리와 함께 적고 나머지 증명을 연습문제로 남긴다. 이 항목은 ∞ 대신 만난 꼭짓점의 집합 B 를 두고, 부모를 거슬러 가면 늘 시작점에 이른다는 것까지 모두 증명한다. 연습문제 8(a)는 시작점의 앞 꼭짓점 pred(s) 가 처음 상태 뒤에 바뀌면 시작점을 지나는 음수 순환이 있음을 보이라고 한다. 확인 질문 '완화를 하다 보니 $t(s)$가 음수가 되었습니다. 무엇을 알 수 있나요?'가 이것과 같은 발상이다. 연습문제 10 은 음수 순환이 없으면 완화가 O(2^V)번 이하임을 보이라고 하며, (3)의 (i)이 완화의 횟수를 단사인 걸음의 개수로 누르는 것에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,13 +11,17 @@ requires: [flow-network, cut-in-a-flow-network, residual-network, max-flow-min-c
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "10장 연습문제 5(d), p.345; 연습문제 17(a), p.349"
+    loc: "10장 Exercises 5(d), p.345; Exercises 15, p.348; Exercises 17(a), p.349; 10.4절, Figure 10.7, p.334"
     checked: original
-    note: "(3)은 최대 흐름이 하나가 아닌데 최소 절단은 하나인 네트워크를 묻는 5(d)의 답이 되는 예이다. (2)는 물리지 않고 늘리기만 하면 최대 흐름을 얻지 못할 수 있음을 보이라는 17(a)와 같은 생각이다. 네 예의 수치는 이 사이트가 정했다."
+    note: "(3)은 최대 흐름이 하나가 아닌데 최소 절단은 하나인 네트워크를 묻는 5(d)의 답이 되는 예이다. (2)는 물리지 않고 늘리기만 하면 최대 흐름을 얻지 못할 수 있음을 보이라는 17(a)와 같은 생각이고, 반례 '비어 있는 용량만 따라 늘릴 때'가 그 답이 되는 예이다. (2)의 네트워크는 Figure 10.7 에서 X = 1 로 둔 것이다. 확인 질문 '(1)에서 $c(a, b)$를 $1$에서 $4$로 늘리면 최대 흐름의 값은 얼마인가요?'는 용량을 늘리면 최대 흐름이 커지는 화살표를 다루는 연습문제 15 와 같은 발상이다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "Matchings in Bipartite Graphs, source/s_flowapplications_bip-match.ptx:2–107"
+    loc: "Matchings in Bipartite Graphs, source/s_flowapplications_bip-match.ptx:2–107; 소절 Caution on Augmenting Paths, source/s_networkflow_augmenting.ptx:76–96"
     checked: original
-    note: "(4)처럼 이분 그래프를 네트워크로 바꾸어 매칭을 늘리는 예를 그림과 함께 푼다."
+    note: "(4)처럼 이분 그래프를 네트워크로 바꾸어 매칭을 늘리는 예를 그림과 함께 푼다. (2)의 네트워크와 두 경로는 76–96행의 것에서 M = 1 로 둔 것이다."
+  - ref: doerr-levasseur-applied-discrete-structures
+    loc: "9.5절 Graph Optimization, 소절 Networks and the Maximum Flow Problem, src/S95.xml:265–272; Exercises 8, src/S95.xml:533–574"
+    checked: original
+    note: "출처는 원천에서 나가는 용량의 합이나 도착점으로 들어가는 용량의 합에 최대 흐름이 이르지 못할 수 있다고 적는다(267–269행). (1)이 그런 예이다. 최대 흐름이 무한히 많은 네트워크의 예를 들고(270–272행), 최대 흐름이 둘이면 무한히 많음을 연습문제로 묻는다. (3)이 이와 같은 현상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

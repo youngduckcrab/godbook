@@ -11,21 +11,21 @@ requires: [graph, subgraph, walk-and-path-in-a-graph, components-of-a-graph, tre
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "7.2절 The Only Minimum Spanning Tree Algorithm, p.259–261 (Lemma 7.2, p.260); 7.4절 Jarník's (“Prim's”) Algorithm, p.263–265"
+    loc: "7.1절 Distinct Edge Weights, p.257–259; 7.2절 The Only Minimum Spanning Tree Algorithm, p.259–261 (Lemma 7.2, p.260); 7.4절 Jarník's (“Prim's”) Algorithm, p.263–265; 7장 Exercises 7, p.269"
     checked: original
-    note: "Lemma 7.2 는 무게가 모두 다르다고 가정하고, 꼭짓점의 부분집합에서 나가는 가장 가벼운 변이 최소 생성나무에 들어 있다는 것을 변을 맞바꾸어 보인다. 이 항목은 같은 무게를 허용하므로 (2)를 이미 고른 변들을 포함하는 가장 가벼운 생성나무가 있다는 꼴로 적는다. 우선순위 대기열을 쓴 시간은 p.264 에 있고, 역사 서술은 p.263 을 따랐다."
+    note: "Lemma 7.2 는 무게가 모두 다르다고 가정하고 최소 생성나무가 safe 인 변을 모두 포함한다고 적는다. 그 증명은 꼭짓점의 어느 부분집합에서든 나가는 가장 가벼운 변이 최소 생성나무에 들어 있다는 더 강한 말을 변을 맞바꾸어 보인다. 이 항목은 같은 무게를 허용하므로 (2)를 이미 고른 변들을 포함하는 가장 가벼운 생성나무가 있다는 꼴로 적는다. 우선순위 대기열을 쓴 시간은 p.264 에 있고, 역사 서술은 p.263 을 따랐다. 무게가 같을 때 번호로 변의 차례를 정하는 것은 p.259 의 ShorterEdge 와 같다. 예시 '무게가 같은 변과 음수인 변'은 모든 변의 무게가 1 이면 생성나무가 모두 최소 생성나무라는 p.257 의 말과 같은 발상이다. 연습문제 7 은 우선순위 대기열 없이 O(V²) 시간에 하는 꼴을 묻고, (4)가 그에 해당한다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "Minimum Weight Spanning Trees, source/s_graphalgorithms_min-wt-span.ptx:42–88 (변 맞바꾸기와 보조정리), 157–206 (Prim's Algorithm)"
+    loc: "Minimum Weight Spanning Trees, source/s_graphalgorithms_min-wt-span.ptx:42–88 (변 맞바꾸기와 보조정리), 157–206 (Prim's Algorithm); Exercises, source/s_graphalgorithms_exercises.ptx:69–73"
     checked: original
-    note: "75–88행의 보조정리가 이미 고른 숲을 포함하는 최소 생성나무에 변을 더하는 꼴이고 같은 무게를 허용한다."
+    note: "75–88행의 보조정리가 이미 고른 숲을 포함하는 최소 생성나무에 변을 더하는 꼴이고 같은 무게를 허용한다. 확인 질문 '$G$가 연결 그래프가 아니면 알고리즘은 어디서 막히나요?'는 연결이 아닌 그래프에서 알고리즘을 어떻게 고칠지 묻는 연습문제(69–73행)와 관련이 있다."
   - ref: guichard-combinatorics-and-graph-theory
-    loc: "5.6절 Optimal Spanning Trees, p.108–109 (Theorem 5.6.2, p.109)"
+    loc: "5.6절 Optimal Spanning Trees, p.108–110 (Theorem 5.6.2, p.109; Exercises 5.6, 2·3번, p.109–110)"
     checked: original
-    note: "무게가 양수인 연결 그래프에서 이 알고리즘을 Jarník Algorithm 이라는 이름으로 적고, 가장 가벼운 생성나무를 변을 하나씩 맞바꾸어 알고리즘이 준 나무로 옮겨 간다."
+    note: "무게가 양수인 연결 그래프에서 이 알고리즘을 Jarník Algorithm 이라는 이름으로 적고, 가장 가벼운 생성나무를 변을 하나씩 맞바꾸어 알고리즘이 준 나무로 옮겨 간다. 연습문제 2 는 최소 생성나무가 둘 이상인 그래프의 예를 묻고, 연습문제 3 은 무게가 같은 변 가운데 번호가 작은 것을 고르게 한다."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "10.2절 Spanning Trees, src/S102.xml:72–127 (Theorem 82–86행, Prim's Algorithm 103–117행)"
+    loc: "10.2절 Spanning Trees, src/S102.xml:72–129 (Theorem 82–86행, Prim's Algorithm 103–118행)"
     checked: original
-    note: "두 쪽을 가로지르는 변을 bridge 라 부르고, 그 가운데 가장 가벼운 것을 포함하는 최소 생성나무가 있다는 정리를 증명한다. 알고리즘의 정당성은 그 정리를 쓴 귀납법으로 보일 수 있다고 적는다(124행)."
+    note: "두 쪽을 가로지르는 변을 bridge 라 부르고, 그 가운데 가장 가벼운 것을 포함하는 최소 생성나무가 있다는 정리를 증명한다. 알고리즘의 정당성은 그 정리를 쓴 귀납법으로 보일 수 있다고 적는다(124행). 반례 '가로지르는 가장 가벼운 변이 아니어도 나무에 들 수 있다'는 정리 뒤의 물음(88–89행)과 같은 발상이다. 확인 질문 '시작 꼭짓점을 $1$이 아닌 다른 것으로 잡으면 결과의 무게가 달라질 수 있나요?'와 '$G$가 연결 그래프가 아니면 알고리즘은 어디서 막히나요?'가 다루는 것은 122행과 125–127행에도 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,9 +11,9 @@ requires: [codes-of-graphs-and-reachability, adjacency-list, cycle-detection-by-
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "8.5절 Directed Acyclic Graphs: Depth-First Search, p.282–284 (Figure 8.7, p.283); 6.4절의 Dynamic Programming in Dags, p.235–236"
+    loc: "8.5절 Directed Acyclic Graphs: Depth-First Search, p.282–284 (Figure 8.7, p.283); 6.4절의 Dynamic Programming in Dags, p.235–237; 6장 Exercises 12, p.250"
     checked: original
-    note: "p.282 의 점화식이 (1)의 식이고, 위상 차례로 훑으며 들어오는 화살표의 최솟값을 잡는 것이 Figure 8.7 이다. 출처는 위상 차례를 깊이 우선 탐색과 함께 얻는다. 가장 무거운 걸음은 p.236 이 끝 꼭짓점을 고정하고 나가는 화살표로 점화식을 세운다. 이 항목은 시작 꼭짓점을 고정하고 무게의 부호를 바꾼다."
+    note: "p.282 의 점화식이 (1)의 식이고, 위상 차례로 훑으며 들어오는 화살표의 최솟값을 잡는 것이 Figure 8.7 이다. 출처는 위상 차례를 깊이 우선 탐색과 함께 얻는다. 가장 무거운 걸음은 p.236 이 끝 꼭짓점을 고정하고 나가는 화살표로 점화식을 세운다. 이 항목은 시작 꼭짓점을 고정하고 무게의 부호를 바꾼다. (4)의 작업 일정은 연습문제 12 가 다루는 것이다. 12(a)는 모든 작업을 마치는 가장 짧은 시간, 12(b)는 작업마다 가장 이른 시작 시각을 구하는 알고리즘을 묻고, 각각 (iii)과 (i), (ii)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

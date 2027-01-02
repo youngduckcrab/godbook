@@ -11,13 +11,13 @@ requires: [flow-network, cut-in-a-flow-network, residual-network, max-flow-min-c
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "10.6절 Edmonds and Karp's Algorithms, 소절 Shortest Augmenting Paths, p.341–342 (Lemma 10.2, p.341–342; Lemma 10.3, p.342)"
+    loc: "10.6절 Edmonds and Karp's Algorithms, 소절 Shortest Augmenting Paths, p.341–342 (Lemma 10.2, p.341–342; Lemma 10.3, p.342); 10.3절 The Maxflow-Mincut Theorem, p.331 (한 방향 가정); 역사 p.340–341"
     checked: original
-    note: "(2)는 Lemma 10.2, (3)은 Lemma 10.3 이다. 출처는 도달할 수 없는 꼭짓점의 거리를 ∞ 로 두고, 이 항목은 거리를 정하지 않고 도달할 수 있다는 것을 진술에 넣는다. 출처는 두 꼭짓점 사이에 화살표가 많아야 한 방향으로만 있다고 가정하고 늘리는 횟수를 EV/2 로 적는다. 잔여 그래프에는 반대 방향의 화살표도 있으므로 이 항목은 두 방향을 모두 세어 쌍을 2M 개로 잡고 nM 을 얻는다. 이 항목은 (4)에서 최대 흐름이 있다는 (5)를 이끌어 낸다. 출처는 탐색 한 번을 O(E) 시간으로 적고, (6)은 그것을 이 강의의 세는 법으로 적은 것이다. 역사 서술은 p.340–341 과 각주 3 을 따랐다."
+    note: "(2)는 Lemma 10.2, (3)은 Lemma 10.3 이다. 출처는 도달할 수 없는 꼭짓점의 거리를 ∞ 로 두고, 이 항목은 거리를 정하지 않고 도달할 수 있다는 것을 진술에 넣는다. 출처는 두 꼭짓점 사이에 화살표가 많아야 한 방향으로만 있다고 가정하고(p.331) 늘리는 횟수를 EV/2 로 적는다. 잔여 그래프에는 반대 방향의 화살표도 있으므로 이 항목은 두 방향을 모두 세어 쌍을 2M 개로 잡고 nM 을 얻는다. 이 항목은 (4)에서 최대 흐름이 있다는 (5)를 이끌어 낸다. 출처는 탐색 한 번을 O(E) 시간으로 적고, (6)은 그것을 이 강의의 세는 법으로 적은 것이다. 역사 서술은 p.340–341 과 각주 3 을 따랐다."
   - ref: keller-trotter-applied-combinatorics
-    loc: "The Ford-Fulkerson Labeling Algorithm, source/s_networkflow_labeling-algorithm.ptx:38–40"
+    loc: "The Ford-Fulkerson Labeling Algorithm, source/s_networkflow_labeling-algorithm.ptx:38–40; 소절 Caution on Augmenting Paths, source/s_networkflow_augmenting.ptx:94"
     checked: original
-    note: "표가 붙은 차례로 꼭짓점을 다루는 규칙을 두고, 그러면 너비 우선 탐색이 된다고 적는다."
+    note: "표가 붙은 차례로 꼭짓점을 다루는 규칙을 두고, 그러면 너비 우선 탐색이 된다고 적는다. 94행은 변이 적은 경로를 고르는 쪽이 낫다는 말을 이야기 속에서 꺼낸다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

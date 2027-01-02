@@ -11,13 +11,13 @@ requires: [binary-tree, integer-logarithm, number-of-functions, maximum-of-finit
 proof: full
 sources:
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "10.4절 Binary Trees, Terminology and General Facts about Binary Trees, src/S104.xml:40–47; Exercises, src/S104.xml:330–371 (연습문제 5–7)"
+    loc: "10.4절 Binary Trees, Terminology and General Facts about Binary Trees, src/S104.xml:40–47; Exercises, src/S104.xml:329–371 (연습문제 5–7)"
     checked: original
-    note: "출처의 연습문제 6 은 깊이 k 인 마디가 많아야 2^k 개임을, 연습문제 7 은 모든 안쪽 마디의 자식이 둘이면 잎이 안쪽 마디보다 하나 많음을 묻는다. 뒤의 것에는 두 가지 풀이를 적는다. 이 항목은 잎의 수를 자식이 둘인 마디의 수로 적어 모든 이진 나무에서 성립하는 꼴로 쓰고, 변을 두 가지로 세어 증명한다. 예시 '마디가 일곱일 때의 두 끝'은 연습문제 5(327–342)와 같은 물음이다."
+    note: "출처의 연습문제 6 은 깊이 k 인 마디가 많아야 2^k 개임을, 연습문제 7 은 모든 안쪽 마디의 자식이 둘이면 잎이 안쪽 마디보다 하나 많음을 묻는다. 뒤의 것에는 두 가지 풀이를 적는다. 이 항목은 잎의 수를 자식이 둘인 마디의 수로 적어 모든 이진 나무에서 성립하는 꼴로 쓰고, 변을 두 가지로 세어 증명한다. 예시 '마디가 일곱일 때의 두 끝'은 연습문제 5(329–342)와 같은 물음이다."
   - ref: morin-open-data-structures
-    loc: "Binary Trees, latex/binarytrees.tex:75–89; BinaryTree, latex/binarytrees.tex:112–125; Discussion and Exercises, latex/binarytrees.tex:429–438; BinaryHeap, latex/heaps.tex:113–127"
+    loc: "Binary Trees, latex/binarytrees.tex:75–89; Recursive Algorithms, latex/binarytrees.tex:112–125; Discussion and Exercises, latex/binarytrees.tex:429–438; BinaryHeap, latex/heaps.tex:113–127; Discussion and Exercises, latex/sorting.tex:770–772"
     checked: original
-    note: "출처는 자식이 없는 쪽마다 바깥 마디가 달려 있다고 보고, 마디가 n ≥ 1 개이면 바깥 마디가 n + 1 개라는 것을 귀납법으로 쉽게 확인할 수 있다고 적는다(연습문제이기도 하다). 이것이 (3)이다. 출처는 마디의 높이를 먼저 정하고 나무의 높이를 뿌리의 높이로 정한다."
+    note: "출처는 자식이 없는 쪽마다 바깥 마디가 달려 있다고 보고, 마디가 n ≥ 1 개이면 바깥 마디가 n + 1 개라는 것을 귀납법으로 쉽게 확인할 수 있다고 적는다(연습문제이기도 하다). 이것이 (3)이다. 출처는 마디의 높이를 먼저 정하고 나무의 높이를 뿌리의 높이로 정하며, 두 부분나무의 높이의 큰 쪽에 1 을 더해 높이를 구한다(122–125행). 이것이 (1)의 첫 식이다. 마지막 깊이만 빼고 가득 찬 나무에서 n ≥ 2^h 라는 것은 heaps.tex:113–127 에 있다. 잎이 k 개이면 높이가 log k 이상이라는 것은 정렬 장의 연습문제이고, (4)와 확인 질문 '잎이 5개인 이진 나무의 높이는 적어도 얼마인가? 그런 나무를 하나 적으시오.'가 이에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

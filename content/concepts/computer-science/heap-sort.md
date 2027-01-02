@@ -11,9 +11,9 @@ requires: [binary-heap, sorting-problem, comparison-procedure, comparison-sortin
 proof: full
 sources:
   - ref: morin-open-data-structures
-    loc: "Heap-sort, latex/sorting.tex:279–373; Discussion and Exercises, latex/sorting.tex:652–654"
+    loc: "Heap-sort, latex/sorting.tex:279–373; A Lower-Bound for Comparison-Based Sorting, latex/sorting.tex:456–461; Discussion and Exercises, latex/sorting.tex:652–654, 702–706, 745–748"
     checked: original
-    note: "출처의 정리는 비교가 많아야 2n log n + O(n) 번이라는 것이고, (2)는 그것을 정수 로그로 적은 부등식이다. 출처는 꺼낸 값을 배열의 뒤쪽에 채운 뒤 마지막에 뒤집는다. 이 항목은 꺼낸 자리를 따로 적는 것으로 하였다. 비교의 횟수는 같다."
+    note: "출처의 정리는 비교가 많아야 2n log n + O(n) 번이라는 것이고, (2)는 그것을 정수 로그로 적은 부등식이다. 출처는 꺼낸 값을 배열의 뒤쪽에 채운 뒤 마지막에 뒤집는다. 이 항목은 꺼낸 자리를 따로 적는 것으로 하였다. 비교의 횟수는 같다. 예시 '배열 (5, 2, 8, 1, 9, 3)의 힙 정렬'은 배열 하나에서 힙 정렬을 따라가게 하는 연습문제(702–706행)와 같은 발상이다. 비교를 2n log n − O(n)번 이상 하게 만드는 배열을 묻는 연습문제(745–748행)도 있다. (3)은 비교 정렬의 하한에서 얻은 더 약한 아래쪽 한계를 적는다. 역사 서술은 652–654행을 따랐다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

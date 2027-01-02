@@ -11,17 +11,17 @@ requires: [flow-network, codes-of-graphs-and-reachability, sum-over-a-finite-set
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "10.3절 The Maxflow-Mincut Theorem, p.331–333"
+    loc: "10.3절 The Maxflow-Mincut Theorem, p.331–333; 10장 Exercises 4, p.344–345"
     checked: original
-    note: "출처는 두 꼭짓점 사이에 화살표가 많아야 한 방향으로만 있다고 가정하고(없으면 화살표의 가운데에 꼭짓점을 넣어 그렇게 만든다) 남은 용량을 경우로 나누어 적는다. 이 항목은 양쪽 화살표를 그대로 두고 식 하나로 적는다. 그래서 늘릴 때 반대쪽 흐름을 먼저 줄이고 모자란 만큼 앞으로 보낸다. 한쪽에만 화살표가 있으면 출처의 늘리기와 같다."
+    note: "출처는 두 꼭짓점 사이에 화살표가 많아야 한 방향으로만 있다고 가정하고(그렇지 않으면 화살표의 가운데에 꼭짓점을 넣어 그렇게 만든다) 남은 용량을 경우로 나누어 적는다. 이 항목은 양쪽 화살표를 그대로 두고 식 하나로 적는다. 그래서 늘릴 때 반대쪽 흐름을 먼저 줄이고 모자란 만큼 앞으로 보낸다. 한쪽에만 화살표가 있으면 출처의 늘리기와 같다. 연습문제 4 는 마주 보는 두 화살표의 용량을 작은 쪽만큼 줄여 한 방향만 남기는 방법을 다룬다."
   - ref: keller-trotter-applied-combinatorics
     loc: "Augmenting Paths, source/s_networkflow_augmenting.ptx:2–72 (명제 45–57)"
     checked: original
     note: "출처는 비어 있는 용량을 쓰는 앞으로 가는 변과 흐름을 줄이는 뒤로 가는 변을 섞은 꼭짓점의 열을 늘리는 경로라 하고, 늘린 결과가 흐름이라는 명제의 증명은 연습문제로 둔다."
   - ref: doerr-levasseur-applied-discrete-structures
-    loc: "소절 Networks and the Maximum Flow Problem, 정의 Flow Augmenting Path 와 예 Augmenting City Water Flow, src/S95.xml:275–287"
+    loc: "9.5절 Graph Optimization, 소절 Networks and the Maximum Flow Problem, 정의 Flow Augmenting Path 와 예 Augmenting City Water Flow, src/S95.xml:275–287; 알고리즘 The Ford and Fulkerson Algorithm, src/S95.xml:290–320; 예 A flow augmenting path going against the flow, src/S95.xml:353–375"
     checked: original
-    note: "앞으로 가는 변과 거꾸로 가는 변을 섞은 경로로 적는다."
+    note: "앞으로 가는 변과 거꾸로 가는 변을 섞은 경로로 적는다. 예시 '두 번 늘려 최대 흐름에 이르기'의 첫째 늘리기는 화살표를 거꾸로 지나는 경로로 늘리는 353–375행의 예와 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

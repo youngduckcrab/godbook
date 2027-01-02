@@ -11,9 +11,9 @@ requires: [binary-tree, binary-tree-traversal, sorting-problem, strong-induction
 proof: full
 sources:
   - ref: erickson-algorithms
-    loc: "1장 Recursion 의 Exercises, 39번, p.65"
+    loc: "1장 Recursion 의 Exercises, 39번, p.65, 41번, p.66–67"
     checked: original
-    note: "출처는 (b) 모든 안쪽 마디의 자식이 둘인 나무를 전위와 후위 순회에서 되찾는 알고리즘과, 일반의 이진 나무에서는 그럴 수 없다는 증명, (c) 전위와 중위 순회에서 되찾는 알고리즘을 묻고 풀이는 적지 않는다. (1), (2)의 증명과 (3)의 판정, (4)의 개수는 이 사이트가 적은 것이다. (4)에서 출처의 (b)의 두 물음의 답이 모두 나온다."
+    note: "출처는 (b) 모든 안쪽 마디의 자식이 둘인 나무를 전위와 후위 순회에서 되찾는 알고리즘과, 일반의 이진 나무에서는 그럴 수 없다는 증명, (c) 전위와 중위 순회에서 되찾는 알고리즘을 묻고 풀이는 적지 않는다. (1)의 증명이 (c)에 해당한다. 예시 '전위와 후위로 나무 찾기'는 전위와 후위 순회를 주고 나무를 그리게 하는 (a)와 같은 발상이다. 41번은 재귀 호출이 뒤섞인 세 순회에서 나무를 되찾는 문제이다. 모든 안쪽 마디의 자식이 둘이면 전위와 후위가 나무를 하나로 정하고 일반으로는 그렇지 않다는 (b)의 내용은 (4)에서 나온다."
   - ref: morin-open-data-structures
     loc: "Binary Trees, Discussion and Exercises, latex/binarytrees.tex:523–527"
     checked: original
