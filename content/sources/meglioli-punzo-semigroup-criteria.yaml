@@ -1,0 +1,10 @@
+type: paper
+authors: ["Giulia Meglioli", "Fabio Punzo"]
+title: "Semigroup Criteria for Blow-up and Global Existence of Semilinear Heat Equations on Metric Measure Spaces"
+edition: "arXiv:2610.01588 v1 (2026-10-01)"
+year: 2026
+url: https://arxiv.org/abs/2610.01588
+arxiv: "2610.01588"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 열린 라이선스가 아니다)"
+note: "PDF 48쪽. 쪽 번호는 PDF 쪽과 같다. 거리측도공간에서 르베그 적분으로 적혀 있어 식과 증명을 그대로 옮길 수 없다. 후지타 지수는 6절이다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 1957d8f6a1c78efb184da291710067eafadec356f84a1390b1e4f2a4c7dad6f9."
