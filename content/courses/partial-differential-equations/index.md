@@ -18,4 +18,4 @@ planned_units: []
 
 내용은 Benoit Dionne 의 강의록 *Partial Differential Equations*(출처 항목 `dionne-partial-differential-equations`), William F. Trench 의 *Elementary Differential Equations with Boundary Value Problems*(출처 항목 `trench-differential-equations-bvp`), Jiří Lebl 의 *Notes on Diffy Qs*(출처 항목 `lebl-diffyqs`)와 *Guide to Cultivating Complex Analysis*(출처 항목 `lebl-guide-complex-analysis`)를 함께 봅니다. 출처와 진술이나 증명이 다른 곳은 각 항목의 출처 메모에 적습니다.
 
-이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)를 쓰지 않습니다. 약해와 초함수, 일반 영역의 디리클레 문제, 공간의 차원이 둘 이상인 열방정식과 파동방정식, 충격파가 생긴 뒤의 해, 이계 방정식의 분류의 일반론은 다루지 않습니다.
+이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)를 쓰지 않습니다. 약해와 초함수, 일반 영역의 디리클레 문제, 공간의 차원이 둘 이상인 열방정식과 파동방정식, 충격파가 생긴 뒤의 해, 이계 방정식의 분류의 일반론은 다루지 않습니다. 이 가운데 약해는 뒤의 강의 "약해와 소볼레프 공간 입문"이, 일반 영역의 디리클레 문제는 뒤의 강의 "라플라스 방정식과 푸아송 방정식"이 다룹니다. 공간의 차원이 둘 이상인 열방정식과 파동방정식은 뒤의 강의 "열방정식"과 "파동방정식"에, 충격파가 생긴 뒤의 해는 뒤의 강의 "1계 방정식과 보존법칙"에 있습니다.

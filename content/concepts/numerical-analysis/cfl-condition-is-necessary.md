@@ -1,7 +1,7 @@
 ---
 title: CFL 조건의 필요성
 title_en: Necessity of the Courant–Friedrichs–Lewy Condition
-aliases: [CFL 조건, 쿠란트–프리드리히스–레비 조건, 수치 의존 구간, CFL condition, Courant–Friedrichs–Lewy condition, numerical domain of dependence]
+aliases: [CFL 조건, 쿠란트–프리드릭스–레비 조건, 수치 의존 구간, CFL condition, Courant–Friedrichs–Lewy condition, numerical domain of dependence]
 kind: theorem
 field: numerical-analysis
 msc: ["65M12", "35L05"]
