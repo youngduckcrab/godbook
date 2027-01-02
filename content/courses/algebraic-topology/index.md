@@ -5,10 +5,9 @@ summary: 표준 단체에서 공간으로 가는 연속함수로 만드는 특�
 level: grad
 order: 109
 track: 해석
-requires: [ring-theory-2, polynomials-fields-and-galois, complex-linear-algebra, abstract-algebra, analysis-intro, category-theory-intro, free-groups-and-covering-spaces, group-theory-2, homotopy-and-fundamental-group, modules-2, modules-over-euclidean-domains, multivariable-analysis, representation-theory-of-finite-groups, simplicial-homology, topology-2, topology-intro, simplicial-homology-2, metric-spaces-and-completeness]
+requires: [ring-theory-2, polynomials-fields-and-galois, complex-linear-algebra, abstract-algebra, analysis-intro, category-theory-intro, free-groups-and-covering-spaces, group-theory-2, homotopy-and-fundamental-group, modules-2, modules-over-euclidean-domains, multivariable-analysis, representation-theory-of-finite-groups, simplicial-homology, topology-2, topology-intro, simplicial-homology-2, metric-spaces-and-completeness, linear-algebra-3, matrix-groups-and-lie-algebras]
 status: in-progress
 planned_units:
-  - 상대 호몰로지와 절제
   - 구면, 국소 차수, 영역의 불변성
   - 세포 호몰로지
   - 계수와 곱공간
