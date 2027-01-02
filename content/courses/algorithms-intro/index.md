@@ -5,7 +5,7 @@ summary: 함수의 크기를 견주는 O 표기와 걸음 수를 세는 법에�
 level: undergrad
 order: 125
 track: 기초
-requires: [language-of-math, number-theory-intro, number-theory-3, linear-algebra, analysis-intro, riemann-integral, combinatorics-and-graphs, mathematical-logic-intro, set-theory-size-order-choice, abstract-algebra, series-and-power-series]
+requires: [language-of-math, number-theory-intro, number-theory-3, linear-algebra, analysis-intro, riemann-integral, combinatorics-and-graphs, set-theory-size-order-choice, abstract-algebra, series-and-power-series]
 status: in-progress
 planned_units:
   - 분할 정복과 마스터 정리
