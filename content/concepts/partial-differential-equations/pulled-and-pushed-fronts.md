@@ -11,9 +11,9 @@ requires: [travelling-wave-of-reaction-diffusion, slope-equation-of-a-travelling
 proof: full
 sources:
   - ref: garnier-giletti-hamel-roques-inside-dynamics
-    loc: "1절의 pulled 와 pushed 의 정의 (pp.2–3), 2.1절 식 (2.8)–(2.10) (p.5)"
+    loc: "1절의 pulled 와 pushed 의 정의 (pp.2–3), 2절 식 (2.8)–(2.10) (p.5), 2.1절 Remark 1 의 b) (p.7)"
     checked: original
-    note: "출처는 가장 느린 빠르기보다 빠른 진행파도 모두 pulled 라고 부르고, 이 항목은 가장 느린 진행파에만 두 이름을 쓴다. 출처의 λ−(c), λ+(c) 가 이 항목의 κ−(c), κ+(c) 이다. 출처는 f′(1) < 0 을 가정하고 φ 자체의 주된 항을 문헌에서 인용하며, (2)는 −φ′/φ 의 극한만 말한다. (1)–(4)의 증명은 이 사이트에서 썼다."
+    note: "출처는 가장 느린 빠르기보다 빠른 진행파도 모두 pulled 라고 부르고, 이 항목은 가장 느린 진행파에만 두 이름을 쓴다. (1)의 식은 출처의 Remark 1 의 b) 에 a ≥ 0 인 경우로 있고(출처의 a 가 ν 이다), 출처는 이것을 문헌에서 인용한다. 출처의 λ−(c), λ+(c) 가 이 항목의 κ−(c), κ+(c) 이다. 출처는 f′(1) < 0 을 가정하고 φ 자체의 주된 항을 문헌에서 인용하며, (2)는 −φ′/φ 의 극한만 말한다. 끌린 진행파의 빠르기가 0 에서 선형으로 바꾼 방정식의 해의 빠르기와 같다는 p.2 의 설명은 (4)와 이어진다. (1)–(4)의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

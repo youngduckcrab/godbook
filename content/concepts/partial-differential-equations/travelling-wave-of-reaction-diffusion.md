@@ -10,9 +10,9 @@ summary: 반응확산 방정식에서 모양을 바꾸지 않고 일정한 빠�
 requires: [reaction-diffusion-equation, derivative-and-monotonicity, mean-value-theorem, intermediate-value-theorem, limits-of-monotone-functions, fundamental-theorem-of-calculus-second-form, improper-integral-on-open-interval, improper-integral-of-nonnegative-function, chain-rule, natural-logarithm]
 sources:
   - ref: garnier-giletti-hamel-roques-inside-dynamics
-    loc: "1절 식 (1.3)과 그 앞뒤 (p.2)"
+    loc: "1절 식 (1.2) (p.1), 쌍안정형 (B)의 보기와 식 (1.3)의 앞뒤 (p.2)"
     checked: original
-    note: "출처는 f 의 적분이 양수일 때 u(t, x) = U(x − ct) 꼴의 해와 그 식 (1.3)을 적고, 조건을 0 < U < 1 로 둔다. 모양이 순감소한다는 것은 증명 없이 적는다. 이 항목은 φ′ < 0 을 정의에 넣고 f 의 적분의 부호는 정하지 않는다. (1)–(6)의 증명은 이 사이트에서 썼다."
+    note: "출처는 f 의 적분이 양수라는 가정 (1.2) 아래에서 u(t, x) = U(x − ct) 꼴의 해와 그 식 (1.3)을 적고, 조건을 0 < U < 1 로 둔다. 모양이 순감소한다는 것은 증명 없이 문헌을 가리키며 적는다. 이 항목은 φ′ < 0 을 정의에 넣고 f 의 적분의 부호는 정하지 않는다. 예시 '삼차식의 진행파를 대입으로 찾기'의 반응항은 출처가 쌍안정형의 보기로 드는 u(1 − u)(u − ρ) 와 같고, 출처의 ρ 는 (0, 1/2) 에 든다. (1)–(6)의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

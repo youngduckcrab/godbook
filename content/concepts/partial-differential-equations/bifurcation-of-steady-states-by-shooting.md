@@ -12,7 +12,11 @@ sources:
   - ref: laugesen-spectral-theory-pde
     loc: "Chapter 13, Stability of the zero steady state (p.71)"
     checked: original
-    note: "출처에서 본 것은 양 끝의 값이 0 인 구간에서 정상해 0 의 선형화가 불안정해지는 조건 (π/X)² < f′(0) 이다. 이것은 (5)에서 N = 1 인 갈라지는 자리의 조건에 해당한다. (1)–(6)의 진술과 증명은 이 사이트에서 썼다."
+    note: "출처에서 본 것은 양 끝의 값이 0 인 구간에서 정상해 0 의 선형화가 불안정해지는 조건 (π/X)² < f′(0) 이다. 그 경계인 (π/X)² = f′(0) 이 (5)에서 m = 1, N = 1 인 갈라지는 자리의 조건에 해당한다. (1)–(6)의 진술과 증명은 이 사이트에서 썼다."
+  - ref: gambino-lupo-sammartino-schnakenberg
+    loc: "2절 식 (2.6)과 그 뒤의 문단 (p.7), 2.1절 (pp.9–11)"
+    checked: original
+    note: "출처는 형식적인 전개로 진폭의 방정식 (2.6)을 얻고, 삼차항의 계수 L 의 부호로 supercritical 과 subcritical 을 가른다. (4)의 λ₂ 의 부호가 갈라지는 방향을 정한다는 것이 같은 구분이다. 이 항목은 정상해만 다루고 진폭의 시간에 따른 변화는 다루지 않는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

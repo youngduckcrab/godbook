@@ -11,9 +11,13 @@ requires: [travelling-wave-of-reaction-diffusion, slope-equation-of-a-travelling
 proof: full
 sources:
   - ref: garnier-giletti-hamel-roques-inside-dynamics
-    loc: "1절 단안정형 (A)와 식 (1.3) 뒤의 문단 (p.2), 2.1절의 꼬리 식 (2.8)–(2.10) (p.5)"
+    loc: "1절 단안정형 (A)와 식 (1.3) 뒤의 문단 (p.2), 2절의 꼬리 식 (2.8)–(2.10) (p.5), 2.1절 Remark 1 의 b) (p.7)"
     checked: original
-    note: "출처는 f′(0) > 0, f′(1) < 0 인 단안정형에서 가장 느린 빠르기 c∗ ≥ 2√f′(0) 이 있고 진행파가 있는 것은 정확히 c ≥ c∗ 일 때이며 옮기는 것을 빼면 하나뿐이라고 증명 없이 적는다. 이 항목의 (1)은 f′(0) = 0 인 경우도 담는다. 꼬리에 대하여 출처는 주된 항까지 적고, (6)은 그보다 약한 부등식만 말한다. 모든 증명은 이 사이트에서 썼다."
+    note: "출처는 f′(0) > 0, f′(1) < 0 인 단안정형에서 가장 느린 빠르기 c∗ ≥ 2√f′(0) 이 있고 진행파가 있는 것은 정확히 c ≥ c∗ 일 때이며 옮기는 것을 빼면 하나뿐이라고 증명 없이 적는다. 이 항목의 (1)은 f′(0) = 0 인 경우도 담는다. 꼬리에 대하여 출처는 주된 항까지 적고, (6)은 그보다 약한 부등식만 말한다. 예시 '견주는 함수로 어림 줄이기'의 반응항은 Remark 1 의 b) 의 가족에서 a = 8 인 것이고, 그곳의 식에 a = 8 을 넣으면 c∗ = 2.5 이다. 모든 증명은 이 사이트에서 썼다."
+  - ref: berestycki-nadin-spreading-speeds
+    loc: "1절 식 (2), (3)과 그 뒤의 문단 (p.2)"
+    checked: original
+    note: "출처는 KPP 형이면 식 (3)의 빠르기 w∗ 가 2√f′(0) 이고, w∗ 가 진행파의 가장 느린 빠르기라고 증명 없이 적는다. 두 말을 합친 것이 이 항목의 (3)이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

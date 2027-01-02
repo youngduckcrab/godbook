@@ -11,9 +11,9 @@ requires: [stability-of-bistable-fronts-up-to-shift, moving-subsolutions-from-th
 proof: full
 sources:
   - ref: garnier-giletti-hamel-roques-inside-dynamics
-    loc: "1절, 진행파의 존재와 안정성에 관한 문단 (p.2)"
+    loc: "1절 식 (1.3) 뒤의 둘째 문단 (p.2), 참고문헌 [13] (p.23)"
     checked: original
-    note: "출처는 진행파의 안정성과 진행파로의 수렴을 다룬 문헌을 가리키고 증명은 적지 않는다. 진술과 증명, 상수를 정하는 순서는 이 사이트에서 썼다."
+    note: "출처는 흔들림을 준 진행파를 다룬 문헌들을 가리키고 결과와 증명은 적지 않는다. 그 가운데 [13]은 제목이 해가 진행파로 다가가는 것을 다룬다고 밝힌 파이프와 매클라우드의 논문이다. 진술과 증명, 상수를 정하는 순서는 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -10,9 +10,9 @@ summary: 진행파의 기울기를 높이의 간단한 함수로 먼저 정하�
 requires: [travelling-wave-of-reaction-diffusion, slope-equation-of-a-travelling-wave, types-of-scalar-reaction-terms, minimal-speed-of-monostable-waves, unique-speed-of-bistable-waves, integrals-of-real-rational-functions, chain-rule]
 sources:
   - ref: garnier-giletti-hamel-roques-inside-dynamics
-    loc: "1절 (A) Monostable 의 보기 f(u) = u(1 − u)(1 + au) 와 KPP형이 되는 조건 (p.2)"
+    loc: "1절 단안정형 (A)의 보기 f(u) = u(1 − u)(1 + au)와 KPP형이 되는 조건, 쌍안정형 (B)의 보기 (p.2), 2.1절 Remark 1 의 b) (p.7)"
     checked: original
-    note: "가져온 것은 (4)의 반응항의 모양이다. 출처의 a 가 이 항목의 ν 이다. 기울기를 먼저 정하고 반응항을 계산하는 절차와 (1)–(6)의 식과 증명은 이 사이트에서 썼다."
+    note: "(4)의 반응항은 출처의 것이고 출처의 a 가 이 항목의 ν 이다. 출처는 Remark 1 의 b) 에서 a ≥ 2 일 때 가장 느린 진행파의 모양이 1/(1 + e^{κx}), κ = √(a/2) 라는 것을 직접 계산하면 나온다고 적고, a > 2 일 때의 빠르기 √(2/a) + √(a/2) 를 문헌에서 인용한다. (4)의 모양과 빠르기가 이것과 같고, (4)는 모든 ν > 0 에서 성립하지만 그 빠르기가 가장 느린지는 말하지 않는다. (2)의 삼차식은 출처가 쌍안정형의 보기로 드는 것이다. 기울기를 먼저 정하고 반응항을 계산하는 절차의 서술과 (1)–(6)의 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

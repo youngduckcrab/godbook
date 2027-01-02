@@ -11,9 +11,9 @@ requires: [moving-subsolutions-from-the-phase-plane, types-of-scalar-reaction-te
 proof: full
 sources:
   - ref: garnier-giletti-hamel-roques-inside-dynamics
-    loc: "1절, 진행파의 존재와 안정성에 관한 문단 (p.2)"
+    loc: "1절 식 (1.3) 뒤의 두 문단 (p.2)"
     checked: original
-    note: "출처는 쌍안정형의 진행파가 하나뿐인 빠르기를 갖는다는 것과 진행파의 안정성이 연구되었다는 것을 문헌과 함께 적는다. (1)–(4)의 진술과 증명은 이 사이트에서 썼다."
+    note: "출처는 쌍안정형의 진행파가 하나뿐인 빠르기를 갖는다는 것과, 작은 흔들림에 대한 진행파의 반응이 많이 연구되었다는 것을 문헌과 함께 적는다. (1)–(4)의 진술과 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

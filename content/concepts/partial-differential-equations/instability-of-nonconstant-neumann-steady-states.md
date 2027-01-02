@@ -11,9 +11,13 @@ requires: [reaction-diffusion-equation, reflection-method-for-reaction-diffusion
 proof: full
 sources:
   - ref: laugesen-spectral-theory-pde
-    loc: "Chapter 13, Theorem 13.2 (pp.73–74)"
+    loc: "Chapter 13, Theorem 13.2와 그 뒤의 설명 (pp.73–74)"
     checked: original
-    note: "출처는 디리클레 조건에서 부호가 바뀌는 정상해를 다루고, 정상해의 도함수 U′ 이 선형화한 연산자의 고윳값 0 의 해라는 것에서 가장 작은 고윳값이 음수임을 얻는다. 여기서는 같은 U′ 을 노이만 조건에 쓴다. 쏘기로 고유함수를 찾는 (1)의 증명과 진술 (2), (3)은 이 사이트에서 썼다."
+    note: "출처는 디리클레 조건에서 부호가 바뀌는 정상해를 다루고, 정상해의 도함수 U′ 이 선형화한 방정식을 고윳값 0 으로 만족한다는 것에서 가장 작은 고윳값이 음수임을 얻는다. 여기서는 같은 U′ 을 노이만 조건에 쓴다. 쏘기로 고유함수를 찾는 (1)의 증명과 (2), (3)의 증명은 이 사이트에서 썼다."
+  - ref: krause-et-al-turing-systems
+    loc: "2절 첫머리의 둘째 문단 (p.3)"
+    checked: original
+    note: "출처는 볼록한 영역의 동차 노이만 조건에서 스칼라 반응확산 방정식에는 상수가 아닌 안정한 평형해가 없다는 것을 문헌을 가리키며 증명 없이 적는다. (3)은 그 가운데 구간의 경우에 해당한다. 디리클레 조건의 쌍안정 방정식에는 상수가 아닌 안정한 해가 있다는 말도 그곳에 있고, 반례 '경계값이 0 이면 상수가 아닌 안정한 정상해가 있다'와 같은 내용이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

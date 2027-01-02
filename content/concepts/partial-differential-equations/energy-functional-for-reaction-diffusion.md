@@ -11,9 +11,13 @@ requires: [reaction-diffusion-equation, reflection-method-for-reaction-diffusion
 proof: full
 sources:
   - ref: muratov-zhong-threshold-phenomena
-    loc: "2절 식 (2.1) (p.4), 식 (2.4) (p.5)"
+    loc: "2절 식 (2.1) (p.4), 식 (2.4)와 그 뒤의 문단 (p.5)"
     checked: original
-    note: "출처의 공간은 직선 전체이고 V(u) = −∫f 이다. (2.1)이 이 항목의 E 에, (2.4)가 (1)의 식에 해당한다. 출처는 (2.4)를 직접 계산하면 나오는 잘 알려진 식으로 적는다. 구간과 상자에서의 진술 (1)–(7)과 증명은 이 사이트에서 썼다."
+    note: "출처의 공간은 직선 전체이고 V(u) = −∫f 이다. (2.1)이 이 항목의 E 에, (2.4)가 (1)의 식에 해당한다. 출처는 (2.4)를 직접 계산하면 나오는 잘 알려진 식으로 적고, 그 까닭으로 방정식이 E 의 기울기 흐름이라는 것을 든다. 구간과 상자에서의 진술 (1)–(7)과 증명은 이 사이트에서 썼다."
+  - ref: li-quan-xu-strang-splitting-allen-cahn
+    loc: "1절 식 (1.1), (1.2) (p.1), 식 (1.5), (1.6) (p.2)"
+    checked: original
+    note: "출처는 주기 경계조건의 정육면체에서 앨런–칸 방정식의 매끄러운 해의 에너지가 늘지 않는다는 것 (1.5)를 적는다. 출처의 f 와 F 는 이 항목의 것과 부호가 반대이다. 이중 우물 퍼텐셜 (1.2)에서 나오는 반응항 u − u³ 은 예시 '에너지가 막는 길'의 반응항과 같고, 출처의 F 는 이 항목의 −F 에 상수 1/4 을 더한 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

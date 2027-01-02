@@ -11,9 +11,9 @@ requires: [energy-functional-for-reaction-diffusion, reaction-diffusion-equation
 proof: full
 sources:
   - ref: muratov-zhong-threshold-phenomena
-    loc: "2절 식 (2.4) (p.5), Proposition 2.8과 그 앞의 문단 (p.7), 그 증명의 식 (2.11) (p.8)"
+    loc: "2절 식 (2.4) (p.5), Proposition 2.8과 그 앞의 문단 (p.7), 그 증명의 식 (2.11) (p.8), 3절 Theorem 1 (p.10)"
     checked: original
-    note: "출처의 공간은 직선 전체이다. 출처의 (2.11)은 두 시각의 해의 차의 적분을 그 사이에 잃은 에너지로 누르는 식이고, 이 항목의 증명의 걸음 2가 같은 생각을 쓴다. 구간에서의 진술 (1)–(3)과 증명은 이 사이트에서 썼다."
+    note: "출처의 공간은 직선 전체이다. 출처의 (2.11)은 길이 1 인 구간에서 시각 T 뒤의 두 시각의 해의 차의 적분을 T 뒤에 잃는 에너지와 두 시각의 간격의 곱의 제곱근으로 누르는 식이고, 이 항목의 증명의 걸음 2가 같은 생각을 쓴다. Theorem 1 은 쌍안정형과 대칭 감소하는 처음 값에서 해가 1, 혹 모양의 정상해, 0 의 셋 가운데 하나로 간다는 것으로, (2)와 같은 꼴의 결론이다. 구간에서의 진술 (1)–(3)과 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
