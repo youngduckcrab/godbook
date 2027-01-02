@@ -83,6 +83,7 @@
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 계수 1 인 직교사영의 다양체 𝒫ⁿ(`projections-of-rank-one`)은 구면의 대척점을 붙인 것이지만 그 강의는 진술에서 실사영공간이라 부르지 않고, 여기의 궤도공간 ℝPⁿ(`orbit-space-examples` (3))과 잇는 진술도 없다. 완비 다양체에서 나가는 국소 등거리사상이 피복 사상이라는 것은 `local-isometry-is-a-covering` (1)이다.
 - 매끄러운 다양체(`smooth-manifolds.md`)와 겹치는 것: 평평한 차트의 **판**(plaque)은 피복 사상의 판(sheet)과 다르다.
 - 대수적 위상수학(`algebraic-topology.md`)과 겹치는 것: **이중 덮개** (q, τ)는 두 장인 피복이고 그 **판 고르기**와 **전이 준동형** q_! 을 쓴다(`double-cover-cohomology-sequence`). 그 강의의 a ⌢ c 는 캡곱이고 낱말의 이어 붙이기가 아니다. H_1 과 기본군의 아벨화를 잇는 것은 모든 경로연결 공간에서 `first-singular-homology-and-fundamental-group` (2)이다. 공을 붙인 공간은 `finite-cw-complex` (4)이다.
+- 관계의 폐포와 불 대수(`boolean-algebra-and-relations.md`)와 겹치는 것: **관계의 행렬** M_R(`matrix-of-a-relation`)은 이항관계의 0-1 행렬이고 표시의 관계 행렬이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

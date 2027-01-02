@@ -79,6 +79,7 @@
 - 블록 설계와 유한기하(`block-designs-and-finite-geometry.md`)와 겹치는 것: 그 강의의 **차이집합**(`difference-set`)은 0 이 아닌 원소마다 차로 나오는 횟수가 같은 부분집합이고 차집합도 A + (−B) 도 아니다. 그 강의의 mD 는 {m·d : d ∈ D} 이고 거듭 덧셈집합 A^{+m} 이 아니다. 그 강의의 브루크–라이저–촐라 정리의 "촐라"와 이 강의의 Chowla 도 잇지 않는다. 합성곱 f∗g 와 χ_A 는 이 강의의 것을 그대로 쓴다.
 - 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: δ_ℤ 는 그 강의의 `takagi-function` 이 다시 정한 같은 함수이다. **이진 에너지 합** 𝓔_t(μ)(`dyadic-energy-bound`)는 덧셈 에너지 E₊ 와 다르다.
 - 함수해석(`functional-analysis.md`)과 겹치는 것: ℓ¹(ℤ) 의 합성곱 a ∗ b(`banach-algebra` (4)(iv))는 상수를 곱하지 않은 ℤ 위의 합이다.
+- 알고리즘 입문(`algorithms-intro.md`)과 겹치는 것: 정수 로그 L(n)(`integer-logarithm`)은 2^{L(n)} ≤ n < 2^{L(n)+1} 이라 여기의 L(n)보다 1 작다.
 
 ## 증명되어 번호로 인용하는 것
 
