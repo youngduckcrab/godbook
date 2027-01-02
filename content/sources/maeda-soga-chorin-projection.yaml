@@ -1,0 +1,10 @@
+type: paper
+authors: [Masataka Maeda, Kohei Soga]
+title: "More on convergence of Chorin's projection method for incompressible Navier-Stokes equations"
+edition: "arXiv:2009.05229v1 (2020년 9월 11일)"
+year: 2020
+url: https://arxiv.org/abs/2009.05229
+arxiv: "2009.05229"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 문서 안에는 따로 허락 문구가 없다)"
+note: "유계 영역에서 완전히 이산화한 코린 투영법의 풀림과 수렴을 다룬다. PDF 44쪽. 위치는 절과 정리 번호, PDF 쪽으로 적는다."

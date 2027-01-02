@@ -1,0 +1,10 @@
+type: paper
+authors: [Thomas Apel, Volker Kempf, Alexander Linke, Christian Merdon]
+title: "A nonconforming pressure-robust finite element method for the Stokes equations on anisotropic meshes"
+edition: "arXiv:2002.12127v1 (2020년 2월 27일)"
+year: 2020
+url: https://arxiv.org/abs/2002.12127
+arxiv: "2002.12127"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 문서 안에는 따로 허락 문구가 없다)"
+note: "크루제–라비아르 요소로 스토크스 방정식을 푼다. PDF 25쪽, 인쇄 쪽 = PDF 쪽. 보간이 포르탱 작용소라는 것(Lemma 4)은 다른 논문의 증명을 가리킨다."

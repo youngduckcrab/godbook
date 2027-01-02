@@ -1,0 +1,10 @@
+type: paper
+authors: [Ricardo G. Durán]
+title: "An elementary proof of the continuity from L²₀(Ω) to H¹₀(Ω)ⁿ of Bogovskii's right inverse of the divergence"
+edition: "arXiv:1103.3718v1 (2011년 3월 18일)"
+year: 2011
+url: https://arxiv.org/abs/1103.3718
+arxiv: "1103.3718"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 문서 안에는 따로 허락 문구가 없다)"
+note: "PDF 17쪽, 인쇄 쪽 = PDF 쪽. 공에 대하여 별 모양인 유계 영역에서 발산의 오른쪽 역을 푸리에 변환만으로 어림한다."

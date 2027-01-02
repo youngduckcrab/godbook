@@ -1,0 +1,10 @@
+type: thesis
+authors: [Giacomo Rosilho de Souza]
+title: "Application of Stabilized Explicit Runge-Kutta Methods to the Incompressible Navier-Stokes Equations by means of a Projection Method and a Differential Algebraic Approach"
+edition: "arXiv:2203.15053v1 (2022년 3월 28일. 석사학위논문)"
+year: 2022
+url: https://arxiv.org/abs/2203.15053
+arxiv: "2203.15053"
+access: open
+license: CC BY 4.0 (arXiv 초록 쪽의 표시)
+note: "PDF 73쪽, 본문의 인쇄 쪽 = PDF 쪽 − 2. 엇갈린 격자(MAC)와 투영법의 설명과 실험이 있다."

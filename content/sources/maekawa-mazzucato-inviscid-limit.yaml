@@ -1,0 +1,10 @@
+type: paper
+authors: [Yasunori Maekawa, Anna Mazzucato]
+title: "The Inviscid Limit and Boundary Layers for Navier-Stokes Flows"
+edition: "arXiv:1610.05372v1 (2016년 10월 17일)"
+year: 2016
+url: https://arxiv.org/abs/1610.05372
+arxiv: "1610.05372"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 문서 안에는 따로 허락 문구가 없다)"
+note: "점성이 사라지는 극한과 경계층을 정리한 개관이다. PDF 40쪽, 인쇄 쪽 = PDF 쪽. 정리는 대부분 진술만 있고 증명은 다른 논문을 가리킨다."

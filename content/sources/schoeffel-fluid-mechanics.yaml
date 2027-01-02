@@ -1,0 +1,10 @@
+type: lecture-notes
+authors: [Laurent Schoeffel]
+title: "Lecture notes in fluid mechanics"
+edition: "arXiv:1407.3162"
+year: 2014
+url: https://arxiv.org/abs/1407.3162
+arxiv: "1407.3162"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 문서 안에는 따로 허락 문구가 없다)"
+note: "유체역학의 첫 강의록이다. PDF 97쪽, 인쇄 쪽 = PDF 쪽. 물리의 유도가 중심이고 정리와 증명의 꼴이 아니다. 점성계수를 η, 동점성계수를 ν = η/ρ 로 쓴다."

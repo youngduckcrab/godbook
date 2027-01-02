@@ -1,0 +1,10 @@
+type: paper
+authors: [John Veysey II, Nigel Goldenfeld]
+title: "Simple Viscous Flows: From Boundary Layers to the Renormalization Group"
+edition: "arXiv:physics/0609138v2 (2007년 1월 23일)"
+year: 2007
+url: https://arxiv.org/abs/physics/0609138
+arxiv: "physics/0609138"
+access: open
+license: "arXiv 초록 쪽의 표시는 1991–2003년 논문에 가정한 허락(assumed-1991-2003)이다. 문서 안에는 따로 허락 문구가 없다"
+note: "원기둥과 구를 지나는 느린 흐름과 항력의 개관이다. PDF 107쪽, 인쇄 쪽 = PDF 쪽. 반지름과 먼 곳의 속력을 1 로 맞추고 레이놀즈 수를 R 로 쓴다."
