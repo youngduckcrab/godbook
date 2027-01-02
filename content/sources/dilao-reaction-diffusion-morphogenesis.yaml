@@ -1,0 +1,10 @@
+type: paper
+authors: ["Rui Dilão"]
+title: "The reaction-diffusion approach to morphogenesis"
+edition: "arXiv:q-bio/0502041"
+year: 2005
+url: https://arxiv.org/abs/q-bio/0502041
+arxiv: "q-bio/0502041"
+access: open
+license: "arXiv 의 옛 배포 허락 assumed-1991-2003 (arXiv 초록 쪽의 표시. 열린 라이선스가 아니다)"
+note: "PDF 22쪽. 인쇄된 쪽 번호가 없어 PDF 쪽으로 적는다. 질량작용과 보존량은 II.A, 브뤼셀레이터는 II.C 이다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 47a4b5e1fb5fcea1b1ab8a7bdecaa6825e9ba91894b2e0e7a9f7460a0a5d268e."

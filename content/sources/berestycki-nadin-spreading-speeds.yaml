@@ -1,0 +1,10 @@
+type: paper
+authors: ["Henri Berestycki", "Grégoire Nadin"]
+title: "Spreading speeds for one-dimensional monostable reaction-diffusion equations"
+edition: "arXiv:1603.00430 v1 (2016-03-01)"
+year: 2016
+url: https://arxiv.org/abs/1603.00430
+arxiv: "1603.00430"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 열린 라이선스가 아니다)"
+note: "PDF 30쪽. 쪽 번호는 PDF 쪽과 같다. 계수가 변하는 방정식을 다룬다. 우리는 퍼짐의 빠르기의 뜻(식 (4) 앞뒤)과 알려진 결과의 소개만 쓴다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 38f8af768a77765ecb26a59867c015605cfa6e1e8cc6e16b9f23dbcfd587bdb5."

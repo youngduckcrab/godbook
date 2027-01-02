@@ -1,0 +1,10 @@
+type: paper
+authors: ["Jimmy Garnier", "Thomas Giletti", "François Hamel", "Lionel Roques"]
+title: "Inside dynamics of pulled and pushed fronts"
+edition: "arXiv:1110.1761 v1 (2011-10-08)"
+year: 2011
+url: https://arxiv.org/abs/1110.1761
+arxiv: "1110.1761"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 열린 라이선스가 아니다)"
+note: "PDF 25쪽. 쪽 번호는 PDF 쪽과 같다. 시각을 앞에 둔 u(t, x) 로 적는다. 반응항의 세 종류와 진행파의 있고 없음은 1절에 증명 없이 적혀 있다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): a2384155f3b7ab29abbd59866ac4f3cbb4984d43d60df456e28cd1344aba4a6f."

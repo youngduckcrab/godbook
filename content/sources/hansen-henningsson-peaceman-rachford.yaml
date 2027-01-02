@@ -1,0 +1,10 @@
+type: paper
+authors: ["Eskil Hansen", "Erik Henningsson"]
+title: "A Convergence Analysis of the Peaceman–Rachford Scheme for Semilinear Evolution Equations"
+edition: "arXiv:1512.05925 v1 (2015-12-18)"
+year: 2015
+url: https://arxiv.org/abs/1512.05925
+arxiv: "1512.05925"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 열린 라이선스가 아니다)"
+note: "PDF 11쪽. 쪽 번호는 PDF 쪽과 같다. 리 방법이라 부르는 것은 두 부분을 모두 음해법으로 푸는 (I−hF)^{-1}(I−hA)^{-1} 이다(식 (5.1)). 정확한 흐름을 잇는 리 분할과 다르다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 3a1e22dde2c236993c9b0d34895b1a562810d2aa410800a92ebd102b65023f8d."

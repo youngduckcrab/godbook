@@ -1,0 +1,10 @@
+type: paper
+authors: ["G. Gambino", "S. Lupo", "M. Sammartino"]
+title: "Effects of cross-diffusion on Turing patterns in a reaction-diffusion Schnakenberg model"
+edition: "arXiv:1501.04890 v1 (2015-01-20)"
+year: 2015
+url: https://arxiv.org/abs/1501.04890
+arxiv: "1501.04890"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 열린 라이선스가 아니다)"
+note: "PDF 37쪽. 쪽 번호는 PDF 쪽과 같다. 교차확산이 있는 모형이다. 우리는 교차확산이 0 인 경우만 쓴다. 진폭 방정식은 형식적인 전개이고 오차의 증명이 없다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 2e3b2fe7caebfc03ff7d621321bf77b35636d9fbc96895173e986ad787634719."

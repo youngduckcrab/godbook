@@ -1,0 +1,10 @@
+type: paper
+authors: ["C. B. Muratov", "X. Zhong"]
+title: "Threshold phenomena for symmetric decreasing solutions of reaction-diffusion equations"
+edition: "arXiv:1203.4623 v1 (2012-03-20)"
+year: 2012
+url: https://arxiv.org/abs/1203.4623
+arxiv: "1203.4623"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 열린 라이선스가 아니다)"
+note: "PDF 33쪽. 쪽 번호는 PDF 쪽과 같다. 퍼텐셜은 V(u) = −∫f 로 둔다. 존재와 매끄러움(Proposition 2.1)은 다른 논문을 인용한다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 321b5abed29d76a6de81d972514c67cce122960885e1cdbab4b70852f5271963."

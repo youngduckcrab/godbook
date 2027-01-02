@@ -1,0 +1,10 @@
+type: paper
+authors: ["Dong Li", "Chaoyu Quan", "Jiao Xu"]
+title: "Stability and convergence of Strang splitting. Part I: Scalar Allen-Cahn equation"
+edition: "arXiv:2108.05214 v2 (2022-03-01)"
+year: 2022
+url: https://arxiv.org/abs/2108.05214
+arxiv: "2108.05214"
+access: open
+license: "arXiv.org 비독점 배포 허락 (arXiv 초록 쪽의 표시. 열린 라이선스가 아니다)"
+note: "PDF 23쪽. 쪽 번호는 PDF 쪽과 같다. 확산계수를 ε² 으로 적고 반응항의 부호는 ∂_t u = ε²Δu − f(u) 이다. 문장을 옮기지 않고 위치만 인용한다. sha256(PDF): 123873de0259a8ada226fb91b118eca97e6eb5dbd30a6161fb1d9998fdf99a4c."
