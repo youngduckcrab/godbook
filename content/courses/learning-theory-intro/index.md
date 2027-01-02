@@ -6,7 +6,7 @@ level: undergrad
 order: 104
 track: 해석
 requires: [language-of-math, number-theory-intro, set-theory-size-order-choice, analysis-intro, series-and-power-series, riemann-integral, improper-integrals, linear-algebra, linear-algebra-2, linear-algebra-3, topology-intro, metric-spaces-and-completeness, multivariable-analysis, polynomials-fields-and-galois, complex-numbers, combinatorics-and-graphs, discrete-probability, central-limit-theorem, ramsey-and-probabilistic-method, stochastic-processes-intro, convexity-and-linear-programming, convex-optimization-intro, information-theory-intro, hilbert-spaces-intro, mathematical-statistics-intro, number-theory-3, random-walks-and-electric-networks]
-status: in-progress
+status: complete
 ---
 
 스팸 편지를 가려내는 규칙을 지난달의 편지로 만들었다고 합시다. 지난달의 편지를 모두 맞혔다면 다음 달의 편지도 잘 맞힐까요? 그럴 수도 있지만, 편지를 통째로 외운 규칙도 지난달의 편지는 모두 맞힙니다. 학습이론은 표본에서의 성적이 앞으로의 성적을 언제 보장하는지를 묻습니다. 답은 표본의 길이만이 아니라, 규칙을 어떤 후보들 가운데에서 골랐는지에 달려 있습니다.
