@@ -17,7 +17,7 @@ sources:
   - ref: etingof-introduction-to-representation-theory
     loc: "1.10절 Tensor products, Definition 1.48 과 그 뒤 문단(p.17), Problem 1.49 (b)(p.18)"
     checked: original
-    note: "출처 Definition 1.48 은 텐서곱을 기호 v ⊗ w 를 기저로 하는 공간을 쌍선형 관계로 생성한 부분공간으로 나눈 몫공간으로 정의한다. 이 사이트에는 몫공간이 없으므로 이 항목은 Treil 의 정의를 따른다. 출처는 v ⊗ w 꼴의 원소를 'pure tensors' 라 부르고 '일반적으로 V ⊗ W 에는 순수 텐서가 아닌 원소가 있다' 고 적는다. 이 항목의 이름 '순수 텐서' 와 반례 '두 순수 텐서의 합은 순수 텐서가 아닐 수 있다' 가 이것이다. Problem 1.49 (b)는 v_i ⊗ w_j 가 V ⊗ W 의 기저임을 보이라고 한다. 이 항목의 (2)의 (iii)이 같은 주장이다."
+    note: "출처 Definition 1.48 은 텐서곱을 기호 v ⊗ w 를 기저로 하는 공간을 쌍선형 관계로 생성한 부분공간으로 나눈 몫공간으로 정의한다. 벡터공간을 부분공간으로 나눈 몫은 앞 강의의 몫가군 항목의 (7)의 (i)에 있지만, 이 항목은 그것을 쓰지 않고 Treil 의 정의를 따른다. 출처는 v ⊗ w 꼴의 원소를 'pure tensors' 라 부르고 '일반적으로 V ⊗ W 에는 순수 텐서가 아닌 원소가 있다' 고 적는다. 이 항목의 이름 '순수 텐서' 와 반례 '두 순수 텐서의 합은 순수 텐서가 아닐 수 있다' 가 이것이다. Problem 1.49 (b)는 v_i ⊗ w_j 가 V ⊗ W 의 기저임을 보이라고 한다. 이 항목의 (2)의 (iii)이 같은 주장이다."
   - ref: singh-representation-theory-of-finite-groups
     loc: "7장 Constructing New Representations, 7.6 Tensor Product of two Representations(p.33–34)"
     checked: original

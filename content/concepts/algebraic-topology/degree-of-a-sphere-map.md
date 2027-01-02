@@ -93,6 +93,8 @@ Let $f, g : \mathbb{S}^n \to \mathbb{S}^n$ be continuous with degrees $d$ and $d
 
 (6)은 사상도를 실제로 셈하는 방법입니다. 함수를 단체 사상으로 근사하고, 구면 전체를 한 번 덮는 순환 $z_n$을 잘게 나눈 다음 그 단체 사상으로 옮기면 $z_n$의 정수배가 나옵니다. 그 배수가 사상도입니다.
 
+$n = 1$일 때 사상도와 감는 수가 같다는 것은 뒤의 강의의 [[singular-homology-of-sphere-maps|사상도와 특이 호몰로지]]의 (4)에 있습니다. 거기서는 평면의 단위원 $\mathbb{S}^1$을 $\mathbb{C}$ 안의 원 $\mathbb{T}$로 옮겨 두 수를 견줍니다.
+
 ## 증명
 
 :::idea
