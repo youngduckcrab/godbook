@@ -21,4 +21,4 @@ status: complete
 
 내용은 Nicola Arcozzi 의 함수해석 강의록(출처 항목 `arcozzi-functional-analysis`)을 중심으로 하고, 선택 공리를 쓰지 않는 길은 Asaf Karagila 의 강의록(출처 항목 `karagila-zornian-functional-analysis`)과 Bruce Blackadar, Ilijas Farah 의 논문(출처 항목 `blackadar-farah-absoluteness-for-analysts`)을 봅니다. 반사적인 공간은 Tianyi Zhou(출처 항목 `zhou-characterizations-of-reflexive-spaces`)와 Ryan L. Acosta Babb(출처 항목 `acosta-babb-exploring-convexity`)의 글을, 정리의 진술은 mathlib 의 형식 증명(출처 항목 `mathlib4-banach-spaces-and-algebras`)을 함께 봅니다. 출처와 진술이나 증명이 다른 곳은 각 항목의 출처 메모에 적습니다.
 
-이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)를 쓰지 않습니다. 연속함수의 공간의 쌍대공간을 측도로 적는 리스–마르코프 정리, 스펙트럼 정리를 $L^2$ 공간의 곱셈 작용소로 적는 꼴, 유계가 아닌 작용소, 콤팩트 공간을 아무리 많이 곱해도 통하는 일반 티호노프 정리, 에베를라인–시물리안 정리와 제임스의 정리, 근사 성질, 초함수, 일반 C*-대수를 작용소로 나타내는 겔판트–나이마르크 정리는 다루지 않습니다.
+이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)를 쓰지 않습니다. 연속함수의 공간의 쌍대공간을 측도로 적는 리스–마르코프 정리, 스펙트럼 정리를 $L^2$ 공간의 곱셈 작용소로 적는 꼴, 유계가 아닌 작용소, 콤팩트 공간을 아무리 많이 곱해도 통하는 일반 티호노프 정리, 에베를라인–시물리안 정리와 제임스의 정리, 근사 성질, 초함수, 일반 C*-대수를 작용소로 나타내는 겔판트–나이마르크 정리는 다루지 않습니다. 이 가운데 유계가 아닌 자기수반작용소는 뒤의 강의 "슈뢰딩거 방정식"이 다룹니다.

@@ -20,4 +20,4 @@ planned_units: []
 
 내용은 Nicola Arcozzi 의 함수해석 강의록(출처 항목 `arcozzi-functional-analysis`)을 중심으로 하고, 선택 공리 없이 힐베르트 공간을 다루는 방법은 Bruce Blackadar, Ilijas Farah, Asaf Karagila 의 *Hilbert spaces without the countable axiom of choice*(출처 항목 `blackadar-farah-karagila-hilbert-spaces`)를 따릅니다. 마지막 단원은 Asaf Karagila 의 강의록(출처 항목 `karagila-zornian-functional-analysis`)과 Adrian Fellhauer 의 논문(출처 항목 `fellhauer-three-theorems-and-choice`)도 함께 봅니다. 출처와 진술이나 증명이 다른 곳은 각 항목의 출처 메모에 적습니다.
 
-이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)를 쓰지 않습니다. 약위상과 반사성, 크레인–밀만 정리의 무한차원 꼴, 콤팩트가 아닌 유계 작용소의 스펙트럼 정리, 유계가 아닌 작용소, 바나흐 대수, 르베그 적분으로 정하는 함수공간은 다루지 않습니다.
+이 강의는 증명 없이 받아들이는 사실을 새로 두지 않고, 선택 공리(가산 선택과 의존 선택을 포함해)를 쓰지 않습니다. 약위상과 반사성, 크레인–밀만 정리의 무한차원 꼴, 콤팩트가 아닌 유계 작용소의 스펙트럼 정리, 유계가 아닌 작용소, 바나흐 대수, 르베그 적분으로 정하는 함수공간은 다루지 않습니다. 이 가운데 유계가 아닌 자기수반작용소는 뒤의 강의 "슈뢰딩거 방정식"이 다룹니다.

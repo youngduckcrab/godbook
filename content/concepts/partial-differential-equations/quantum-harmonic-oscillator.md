@@ -1,7 +1,7 @@
 ---
 title: 양자 조화진동자
 title_en: The Quantum Harmonic Oscillator
-aliases: [조화진동자, 사다리 연산자, 생성 연산자와 소멸 연산자, harmonic oscillator, ladder operators, creation and annihilation operators]
+aliases: [조화진동자, 사다리 작용소, 생성 연산자와 소멸 연산자, harmonic oscillator, ladder operators, creation and annihilation operators]
 kind: theorem
 field: partial-differential-equations
 msc: ["81Q05", "35J10", "35P10", "33C45"]
@@ -13,11 +13,11 @@ sources:
   - ref: rosu-elementary-quantum-mechanics
     loc: "5장 (pp.89–103), 식 (9)–(79), (94)–(115)"
     checked: original
-    note: "출처는 상수 ħ, m, ω 를 둔 채로 합류 초기하함수의 급수를 끊어 에너지 (36)과 고유함수 (38)을 얻고(pp.91–93), 이어서 사다리 연산자 (39)–(66)을 소개하고 바닥 상태에서 들뜬상태 (79)를 쌓는다(pp.93–98). pp.100–103 은 3차원 조화진동자를 구면좌표로 풀어 에너지 (114)를 얻는데, 그 준위는 예시 '삼차원의 준위'의 것과 같고 이 항목의 (6)은 직교좌표의 곱으로 얻는다. 이 항목의 (2)의 완비성, (3)의 정의역, (4)의 증명은 이 사이트에서 썼다."
+    note: "출처는 상수 ħ, m, ω 를 둔 채로 합류 초기하함수의 급수를 끊어 에너지 (36)과 고유함수 (38)을 얻고(pp.91–93), 이어서 사다리 작용소 (39)–(66)을 소개하고 바닥 상태에서 들뜬상태 (79)를 쌓는다(pp.93–98). pp.100–103 은 3차원 조화진동자를 구면좌표로 풀어 에너지 (114)를 얻는데, 그 준위는 예시 '삼차원의 준위'의 것과 같고 이 항목의 (6)은 직교좌표의 곱으로 얻는다. 이 항목의 (2)의 완비성, (3)의 정의역, (4)의 증명은 이 사이트에서 썼다."
   - ref: laugesen-spectral-theory-pde
     loc: "Chapter 3 (pp.22–25)"
     checked: original
-    note: "출처의 방정식은 −u″ + x²u = Eu 여서 고윳값이 이 항목의 두 배인 2k + 1 이다. 사다리 연산자는 pp.23–24, 여러 차원에서 곱으로 나누는 것은 p.25 에 있다."
+    note: "출처의 방정식은 −u″ + x²u = Eu 여서 고윳값이 이 항목의 두 배인 2k + 1 이다. 사다리 작용소는 pp.23–24, 여러 차원에서 곱으로 나누는 것은 p.25 에 있다."
   - ref: moretti-foundations-of-quantum-mechanics
     loc: "§2.1, 따름정리 43 (p.26), 예 44 (3) (p.28)"
     checked: original
@@ -44,7 +44,7 @@ $$
 \mathsf{a}^*f(x) &= \frac{xf(x) - f'(x)}{\sqrt2}
 \end{aligned}
 $$
-인 함수를 $\mathsf{a}f$, $\mathsf{a}^*f$로 쓰고, $u \in \mathcal{X}$에 대하여 $\mathsf{a}u = \frac{1}{\sqrt2}(xu + \mathsf{D}u)$, $\mathsf{a}^*u = \frac{1}{\sqrt2}(xu - \mathsf{D}u)$로 둔다. $\mathsf{a}$를 내림 연산자, $\mathsf{a}^*$를 올림 연산자라 하고 둘을 **사다리 연산자**(ladder operators)라 한다.
+인 함수를 $\mathsf{a}f$, $\mathsf{a}^*f$로 쓰고, $u \in \mathcal{X}$에 대하여 $\mathsf{a}u = \frac{1}{\sqrt2}(xu + \mathsf{D}u)$, $\mathsf{a}^*u = \frac{1}{\sqrt2}(xu - \mathsf{D}u)$로 둔다. $\mathsf{a}$를 내림 작용소, $\mathsf{a}^*$를 올림 작용소라 하고 둘을 **사다리 작용소**(ladder operators)라 한다.
 
 다음이 성립한다.
 
@@ -225,6 +225,6 @@ $$
 상태 전체에 $-1$을 곱해도 확률밀도 $|u|^2$과 모든 내적의 절댓값은 그대로입니다. 재어서 알 수 있는 것은 $2\pi$마다 되풀이됩니다. 벡터 $U(t)u$ 자체는 늘 $4\pi$ 뒤에 처음 상태로 돌아오고, $u = e_0$처럼 그보다 일찍 돌아오지 않는 것도 있습니다.
 :::
 
-:::check[내림 연산자를 $e_3$에 네 번 쓰면 무엇이 됩니까?]
+:::check[내림 작용소를 $e_3$에 네 번 쓰면 무엇이 됩니까?]
 $\mathsf{a}e_3 = \sqrt3e_2$, $\mathsf{a}e_2 = \sqrt2e_1$, $\mathsf{a}e_1 = e_0$이므로 세 번 쓰면 $\sqrt6e_0$이고, $\mathsf{a}e_0 = 0$이므로 네 번 쓰면 $0$입니다. 맨 아래 칸보다 낮은 에너지가 없다는 것과 맞습니다.
 :::

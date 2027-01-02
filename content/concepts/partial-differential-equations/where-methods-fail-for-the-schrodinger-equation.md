@@ -36,7 +36,7 @@ added: 2027-01-02
 아래의 번호마다 문제와 방법을 하나씩 정하고, 방법이 통하지 않는다는 것을 적는다. $\mathbf{L}^2$과 $J$는 [[complex-l2-and-sobolev-spaces|복소수값 𝐋² 과 소볼레프 공간]]의 것이다.
 
 1. (**영상으로 만든 핵**) 구간 $(0, 1)$의 전파핵을 [[images-for-the-schrodinger-equation|영상법]]의 (3)의 식으로 만들려고 한다. $\ell = 1$, $x = \frac{3}{10}$, $y = \frac12$, $t = \frac{1}{10}$이면 둘씩 묶은 항도 $m \to \infty$일 때 $0$으로 가지 않으므로, 영상의 합은 수렴하지 않는다.
-2. (**오래 지난 뒤의 일차 섭동**) [[time-dependent-perturbation|시간에 따르는 섭동과 페르미의 황금률]]의 (4)에서 $\Delta = 0$, $g > 0$이면 참된 전이확률은 $\sin^2gt$이고 일차의 확률은 $g^2t^2$이다. $t = \frac\pi g$에서 참값은 $0$이고 일차의 값은 $\pi^2$이다.
+2. (**오래 지난 뒤의 일차 섭동**) [[time-dependent-perturbation|시각에 따르는 섭동]]의 (4)에서 $\Delta = 0$, $g > 0$이면 참된 전이확률은 $\sin^2gt$이고 일차의 확률은 $g^2t^2$이다. $t = \frac\pi g$에서 참값은 $0$이고 일차의 값은 $\pi^2$이다.
 3. (**시간의 거듭제곱 급수**) $A_0 = -\frac12\mathsf{D}\mathsf{D}$, $u_0 = J(e^{-\pi x^2})$이라 하자. 급수 $\sum_m\frac{(-it)^m}{m!}A_0^mu_0$은 $|t| > \frac{1}{2\pi}$이면 발산한다. 해 $e^{-itA_0}u_0$은 모든 시각에 있다.
 4. (**결합상수의 거듭제곱 급수**) $\mathcal{Y} = \{u \in \mathbf{H}^1(\mathbb{R}; \mathbb{C}) : x^2u \in \mathbf{L}^2\}$이라 하고, 실수 $g$에 대하여
    $$

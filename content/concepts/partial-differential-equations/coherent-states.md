@@ -6,7 +6,7 @@ kind: proposition
 field: partial-differential-equations
 msc: ["81Q05", "81R30", "35J10"]
 level: grad
-summary: 조화진동자에서 퍼지지 않고 고전역학의 구슬처럼 움직이는 파동묶음을 식으로 적는다. 내림 연산자의 고유벡터가 바로 이것들이고 준위의 분포가 푸아송 분포라는 것을 증명하며, 이차식인 퍼텐셜이면 시간에 따라 변하더라도 가우스 함수가 가우스 함수로 남는다는 것을 고전역학의 방정식의 해로 적는다.
+summary: 조화진동자에서 퍼지지 않고 고전역학의 구슬처럼 움직이는 파동묶음을 식으로 적는다. 내림 작용소의 고유벡터가 바로 이것들이고 준위의 분포가 푸아송 분포라는 것을 증명하며, 이차식인 퍼텐셜이면 시간에 따라 변하더라도 가우스 함수가 가우스 함수로 남는다는 것을 고전역학의 방정식의 해로 적는다.
 requires: [quantum-harmonic-oscillator, schrodinger-equation-and-probability-current, symmetries-of-the-schrodinger-equation, uncertainty-principle-in-l2, gaussian-integral-examples, free-schrodinger-propagator]
 proof: full
 sources:
@@ -17,7 +17,7 @@ sources:
   - ref: rosu-elementary-quantum-mechanics
     loc: "5장, Time evolution of the oscillator (pp.98–99), 식 (82)–(93)"
     checked: original
-    note: "하이젠베르크 표현에서 조화진동자의 자리, 운동량, 내림 연산자가 시각에 따라 바뀌는 식을 얻고, 고전역학의 식과 같다고 적는다. (1)의 q(t), p(t)와 (2)의 α(t) = e^{−it}α(0) 은 이 연산자의 식 (92), (93), (88)과 같은 모양이다."
+    note: "하이젠베르크 표현에서 조화진동자의 자리, 운동량, 내림 작용소가 시각에 따라 바뀌는 식을 얻고, 고전역학의 식과 같다고 적는다. (1)의 q(t), p(t)와 (2)의 α(t) = e^{−it}α(0) 은 이 작용소의 식 (92), (93), (88)과 같은 모양이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
@@ -25,7 +25,7 @@ added: 2027-01-02
 ---
 
 :::statement
-$e_n = J\eta_n$, $c_n$, $\mathcal{X}$, 내림 연산자 $\mathsf{a}$, 유니터리 군 $U$는 [[quantum-harmonic-oscillator|양자 조화진동자]]의 것이고, 방정식은 $n = 1$인 [[schrodinger-equation-and-probability-current|슈뢰딩거 방정식]]이다. $q_0, p_0 \in \mathbb{R}$에 대하여
+$e_n = J\eta_n$, $c_n$, $\mathcal{X}$, 내림 작용소 $\mathsf{a}$, 유니터리 군 $U$는 [[quantum-harmonic-oscillator|양자 조화진동자]]의 것이고, 방정식은 $n = 1$인 [[schrodinger-equation-and-probability-current|슈뢰딩거 방정식]]이다. $q_0, p_0 \in \mathbb{R}$에 대하여
 $$
 \begin{aligned}
 q(t) &= q_0\cos t + p_0\sin t, \\
@@ -48,7 +48,7 @@ $$
    |u(x, t)|^2 = \pi^{-1/2}e^{-(x - q(t))^2}
    $$
    이다. 모든 $t$에서 $Ju(\cdot, t) = U(t)Ju(\cdot, 0)$이다.
-2. (**내림 연산자의 고유벡터**) $\alpha(t) = \frac{1}{\sqrt2}(q(t) + ip(t))$이면 $\alpha(t) = e^{-it}\alpha(0)$이고 $\mathsf{a}Ju(\cdot, t) = \alpha(t)Ju(\cdot, t)$이다. 거꾸로 $\alpha \in \mathbb{C}$이고 $v \in \mathcal{X}$가 $\mathsf{a}v = \alpha v$를 만족하면 $v$는 $q_0 + ip_0 = \sqrt2\alpha$인 $Ju(\cdot, 0)$의 상수배이다.
+2. (**내림 작용소의 고유벡터**) $\alpha(t) = \frac{1}{\sqrt2}(q(t) + ip(t))$이면 $\alpha(t) = e^{-it}\alpha(0)$이고 $\mathsf{a}Ju(\cdot, t) = \alpha(t)Ju(\cdot, t)$이다. 거꾸로 $\alpha \in \mathbb{C}$이고 $v \in \mathcal{X}$가 $\mathsf{a}v = \alpha v$를 만족하면 $v$는 $q_0 + ip_0 = \sqrt2\alpha$인 $Ju(\cdot, 0)$의 상수배이다.
 3. (**준위의 분포**) 모든 $n \ge 0$과 $t$에서
    $$
    \begin{aligned}
@@ -98,7 +98,7 @@ For $q_0, p_0 \in \mathbb{R}$ let $q(t) = q_0\cos t + p_0\sin t$, $p = q'$, $\mu
 
 자유 공간에서는 봉우리가 저절로 퍼집니다. 여기서 퍼지지 않는 까닭은 용수철이 가장자리를 가운데로 당겨 퍼지려는 경향을 꼭 맞게 막기 때문입니다. 봉우리의 너비가 꼭 맞지 않으면 너비도 숨을 쉬듯 늘었다 줄었다 합니다. (5)는 그 너비까지도 고전역학의 방정식 $z'' = -\kappa z$가 정한다는 것을 보여 줍니다.
 
-내림 연산자는 에너지를 한 칸 떼어 냅니다. 그런데 결맞은 상태는 한 칸을 떼어 내도 그대로입니다. 레이저의 빛이 이런 상태여서, 빛알 하나를 재어 없애도 남은 빛의 모양이 바뀌지 않습니다.
+내림 작용소는 에너지를 한 칸 떼어 냅니다. 그런데 결맞은 상태는 한 칸을 떼어 내도 그대로입니다. 레이저의 빛이 이런 상태여서, 빛알 하나를 재어 없애도 남은 빛의 모양이 바뀌지 않습니다.
 
 :::figure{name="coherent-states" alt="위 그림에는 포물선 모양의 퍼텐셜과 오른쪽에 있는 확률밀도의 봉우리가 있고, 포물선 위의 구슬이 봉우리의 가운데와 같은 자리에 있다. 아래 그림은 시각이 아래로 흐르는 그림으로, 너비가 일정한 띠가 좌우로 한 번 오간다."}
 $p_0 = 0$이고 처음 상태가 $e^{-(x - q_0)^2/(2s^2)}$의 상수배일 때 (5)의 식을 그렸습니다. 아래 그림의 띠는 평균 $q(t)$에서 양쪽으로 표준편차만큼입니다. 시각 $t$를 바꾸면 봉우리가 구슬과 함께 오갑니다. $s = 1$이면 결맞은 상태여서 너비가 그대로이고, $s$를 바꾸면 너비가 숨 쉬듯 변합니다. 퍼텐셜의 세로 눈금은 확률밀도와 다릅니다.
@@ -107,7 +107,7 @@ $p_0 = 0$이고 처음 상태가 $e^{-(x - q_0)^2/(2s^2)}$의 상수배일 때 (
 ## 증명
 
 :::idea
-가속하는 좌표계로 옮기면 이차식인 퍼텐셜은 이차식으로 남는다. 계수는 내림 연산자의 고유벡터라는 것에서 나오는 점화식으로 구한다.
+가속하는 좌표계로 옮기면 이차식인 퍼텐셜은 이차식으로 남는다. 계수는 내림 작용소의 고유벡터라는 것에서 나오는 점화식으로 구한다.
 :::
 
 :::hint
@@ -199,16 +199,16 @@ $$
 $\kappa = g = 0$이면 $q = q_0 + p_0t$이고 $z = s + \frac{it}{s}$입니다. 분산은 $\frac12\bigl(s^2 + \frac{t^2}{s^2}\bigr)$이고, 퍼지는 가우스 파동묶음이 됩니다. 하나의 식이 퍼지는 경우와 퍼지지 않는 경우를 모두 담고 있습니다.
 :::
 
-:::counterexample[올림 연산자에는 고유벡터가 없습니다]
+:::counterexample[올림 작용소에는 고유벡터가 없습니다]
 $v \in \mathcal{X}$이고 $\mathsf{a}^*v = \alpha v$이면 $\langle \mathsf{a}^*v, e_0 \rangle = 0$이므로 $\alpha c_0(v) = 0$이고, $n \ge 1$에서 $\sqrt n\,c_{n-1}(v) = \alpha c_n(v)$입니다. $\alpha \ne 0$이면 $c_0 = 0$에서 차례로 모든 $c_n$이 $0$이고, $\alpha = 0$이어도 모든 $c_{n-1}$이 $0$입니다. 따라서 $v = 0$입니다.
 :::
 
 ## 확인 질문
 
 :::check[$q_0 = p_0 = 0$이면 결맞은 상태는 무엇입니까?]
-바닥 상태 $e^{-it/2}\eta_0$입니다. $\mu = 0$이고 (3)의 분포는 $n = 0$에 모두 모입니다. 내림 연산자의 고윳값은 $0$입니다.
+바닥 상태 $e^{-it/2}\eta_0$입니다. $\mu = 0$이고 (3)의 분포는 $n = 0$에 모두 모입니다. 내림 작용소의 고윳값은 $0$입니다.
 :::
 
 :::check[서로 다른 두 결맞은 상태는 직교합니까?]
-아닙니다. 계수로 계산하면 내적의 절댓값은 $e^{-|\alpha - \beta|^2/2}$이어서 결코 $0$이 아닙니다. $\alpha$와 $\beta$는 두 상태의 고윳값입니다. 내림 연산자는 자기수반이 아니므로 고윳값이 달라도 고유벡터가 직교할 까닭이 없습니다. 다만 멀리 떨어진 두 봉우리의 내적은 아주 작습니다.
+아닙니다. 계수로 계산하면 내적의 절댓값은 $e^{-|\alpha - \beta|^2/2}$이어서 결코 $0$이 아닙니다. $\alpha$와 $\beta$는 두 상태의 고윳값입니다. 내림 작용소는 자기수반이 아니므로 고윳값이 달라도 고유벡터가 직교할 까닭이 없습니다. 다만 멀리 떨어진 두 봉우리의 내적은 아주 작습니다.
 :::

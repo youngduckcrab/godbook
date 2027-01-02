@@ -87,7 +87,7 @@ added: 2027-01-02
 | [[rayleigh-ritz-method\|레일리–리츠 방법]] | 낮은 준위의 위쪽 한계((1), (2)) | 아래쪽 한계를 주지 않는다 |
 | [[residual-bounds-for-eigenvalues\|고윳값의 나머지]] | 준위의 양쪽 한계((1), (3)) | 시험함수가 정의역에 들어야 한다 |
 | [[perturbation-of-an-isolated-eigenvalue\|고윳값의 섭동]] | 외딴 준위와 유계인 작은 섭동((2), (3)), 겹친 준위((5)) | 유계가 아닌 섭동, 준위의 간격만큼 큰 섭동 |
-| [[time-dependent-perturbation\|시간에 따르는 섭동]] | 짧은 시각의 전이확률((1)) | 공명에서 오래 기다릴 때((4)) |
+| [[time-dependent-perturbation\|시각에 따르는 섭동]] | 짧은 시각의 전이확률((1)) | 공명에서 오래 기다릴 때((4)) |
 | [[liouville-green-approximation\|WKB]] | $h$가 작고 $E - V$가 $0$에서 떨어진 구간((1), (2)) | 전환점((4), (5)) |
 | [[semiclassical-counting-of-eigenvalues\|준고전 세기]] | 가두는 $V$와 작은 $h$에서 준위의 수((1)) | 낱낱의 준위의 정확한 값 |
 | [[adiabatic-theorem\|단열 정리]] | 틈을 지키며 천천히 변하는 작용소((3)) | 틈이 닫힐 때. 오차는 시간에 반비례한다 |

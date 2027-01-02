@@ -219,7 +219,7 @@ $y^2$의 계수는 $-\frac12\bigl(\frac{1}{s^2} - i\frac{\cos t}{\sin t}\bigr)$�
 :::
 
 :::hint[(4)의 점화식은 어디서 나옵니까?]
-$f' = \bigl(ip_0 - \frac{x - q_0}{s^2}\bigr)f$를 내림 연산자와 올림 연산자로 적습니다.
+$f' = \bigl(ip_0 - \frac{x - q_0}{s^2}\bigr)f$를 내림 작용소와 올림 작용소로 적습니다.
 :::
 
 :::proof
