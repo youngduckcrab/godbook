@@ -5,9 +5,9 @@ summary: "퍼짐을 나타내는 포물형 방정식인 열방정식을 여러 �
 level: grad
 order: 111
 track: 해석
-requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, ordinary-differential-equations, fourier-series, fourier-transform-and-zeta, stirling-and-de-moivre-laplace, discrete-probability, random-walks-and-electric-networks, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations]
+requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-analysis, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, ordinary-differential-equations, convexity-and-linear-programming, fourier-series, fourier-transform-and-zeta, stirling-and-de-moivre-laplace, discrete-probability, random-walks-and-electric-networks, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations]
 status: in-progress
-planned_units: [정성적 이론, 방법 고르기]
+planned_units: [방법 고르기]
 ---
 
 뜨거운 물에 찬 숟가락을 담그면 숟가락의 손잡이는 언제 뜨거워질까요? 땅 위의 더위는 땅속 몇 미터까지 내려갈까요? 이런 물음의 답은 온도 $u$가 자리와 시각에 따라 어떻게 변하는지에 있고, 가장 단순한 물질에서 그 법칙은 열방정식 $\partial_tu = \operatorname{lap} u$입니다. 잉크가 물에 퍼지는 것도, 좌우로 비틀거리며 걷는 입자의 자리의 분포도 같은 방정식을 따릅니다.
