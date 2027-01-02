@@ -11,13 +11,13 @@ requires: [probability-space, pi-lambda-theorem, measure, measure-examples, prop
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "Definition 1.1, Definition 1.2 (p.25), Proposition 1.6 (p.27)"
+    loc: "Definition 1.1, Definition 1.2 (p.25), Proposition 1.6 (p.27), Remark 1.12 (p.28); 2.3절 (p.33)"
     checked: original
-    note: "분포는 출처에서도 가측함수로 옮긴 측도이다. (2)는 출처 Proposition 1.6(p.27)과 같은 사실이다."
+    note: "분포는 출처에서도 가측함수로 옮긴 측도이다. (2)는 출처 Proposition 1.6(p.27)과 같은 사실이다. 2.3절(p.33)은 분포함수가 커지고 오른쪽에서 연속이라는 것, P[X = a] 가 그 점에서 뛰는 크기라는 것, 분포함수가 같으면 분포가 같다는 것을 적는다. 이 항목의 (3)과 (4)에 해당한다. 반례 '성분마다 분포가 같아도 벡터의 분포가 다른 경우'는 출처 Remark 1.12(p.28)와 같은 발상이다. 출처는 독립인 두 성분의 벡터 (X₁, X₂) 와 (X₁, X₁) 을 견준다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "Definition 1.4.4 (p.8); Definition 2.2.7 (p.23)"
+    loc: "Example 1.4.3 (p.7–8), Definition 1.4.4 (p.8); Definition 2.2.7 (p.23)"
     checked: original
-    note: "출처의 분포함수는 F_X(x) = P(X ≤ x) 로 이 항목과 같고, 두 확률변수의 결합분포함수도 (5)와 같은 꼴이다."
+    note: "출처의 분포함수는 F_X(x) = P(X ≤ x) 로 이 항목과 같고, 두 확률변수의 결합분포함수도 (5)와 같은 꼴이다. Example 1.4.3 은 한 확률공간 위의 서로 다른 두 함수 ω 와 1 − ω 가 같은 분포를 갖는 예이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

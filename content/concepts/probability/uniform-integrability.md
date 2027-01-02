@@ -15,13 +15,17 @@ sources:
     checked: original
     note: "출처는 확률변수의 모임에 대해 정의하고, 한 확률변수의 조건부 기댓값 전체가 이 성질을 갖는다는 것과 L¹ 수렴과의 관계를 다룬다. 이 항목은 조건부 기댓값을 판으로 바꾸어 적는다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "6.8절 Definition 6.8.2, Example 6.8.3, Lemma 6.8.4 (p.98), Theorem 6.8.6 (p.99), Theorem 6.8.7 (p.100), Lemma 6.8.9, Theorem 6.8.10 (p.101)"
+    loc: "6.8절 Example 6.8.1 (p.97–98), Definition 6.8.2, Example 6.8.3, Lemma 6.8.4 (p.98), Lemma 6.8.5, Theorem 6.8.6 (p.99), Theorem 6.8.7 (p.100), Lemma 6.8.9, Theorem 6.8.10 (p.101)"
     checked: original
-    note: "Lemma 6.8.9 의 증명은 결론을 부정하여 사건의 열을 고른다. 이 항목은 그 자리를 지배 수렴 정리로 바꾸어 사건을 고르지 않는다."
+    note: "Lemma 6.8.9 의 증명은 결론을 부정하여 사건의 열을 고른다. 이 항목은 그 자리를 지배 수렴 정리로 바꾸어 사건을 고르지 않는다. (2)의 (i)은 Lemma 6.8.5, (ii)는 Lemma 6.8.4 와 같은 사실이다. 반례 '기댓값이 유계이지만 고르게 적분가능하지 않은 열'은 출처 Example 6.8.3(p.98)과 같은 발상이다."
   - ref: mathlib4-measure-theoretic-probability
-    loc: "MeasureTheory/Function/UniformIntegrable.lean:550–567"
+    loc: "MeasureTheory/Function/UniformIntegrable.lean:68–70, 546–565"
     checked: original
     note: "라이브러리는 유한 측도에서 Lᵖ 수렴이 측도수렴과 고른 적분가능성을 합친 것과 같다는 꼴로 적는다. 그 가정 UnifIntegrable 은 작은 집합 위의 반노름이 한꺼번에 작다는 것으로, 이 항목의 (1)의 (b)와 같은 꼴이다. 이 항목의 (4)의 (i)은 지수가 1인 경우이다."
+  - ref: sandoval-romero-measure-and-integration
+    loc: "8.5절 Exercises 8.27–8.28 (p.253–254), Exercise 8.30 (p.254)"
+    checked: original
+    note: "출처는 연습문제로 다룬다. Exercise 8.27 의 (b)와 (c)는 이 항목의 (2)의 (iii)의 합과 (i)에, Exercise 8.28 의 (b)와 (c)는 (1)에, 비탈리의 정리인 Exercise 8.30 은 (4)의 (i)의 한 방향에 해당한다. 출처의 작은 집합 조건(p.253)에는 적분 안에 절댓값이 없고, 이 항목은 |X| 의 기댓값으로 적는다. 예시 '한 함수로 덮을 수 없지만 고르게 적분가능한 열'은 Exercise 8.27 의 (d)와 같은 발상이다. 출처는 [0, 1] 에서 (k/log k)χ_{[0,1/k]} 를 든다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

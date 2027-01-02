@@ -19,9 +19,9 @@ sources:
     checked: original
     note: "라이브러리는 르베그 분해가 있다는 가정 HaveLebesgueDecomposition 아래에서, 절대연속인 것과 밀도 rnDeriv 로 주어지는 것이 같다고 진술한다. 밀도는 분해의 존재에서 Classical.choose 로 고른 함수이다. 이 항목의 (3)의 (a)와 (c)에 해당한다."
   - ref: lorig-applied-probability-and-stochastic-processes
-    loc: "1.7절 Theorem 1.7.1, Definition 1.7.2 (p.14), Definition 1.7.3 (p.15)"
+    loc: "1.7절 Theorem 1.7.1, Definition 1.7.2 (p.14), Definition 1.7.3, Example 1.7.5 (p.15)"
     checked: original
-    note: "출처는 기댓값이 1 인 0 이상의 확률변수 Z 에서 시작해 EZ1_A 로 새 확률을 만들고 기댓값을 옮기는 식을 증명한다. 밀도가 있으려면 절대연속이어야 한다는 것을 p.15 에서 설명한다. (4)와 (3)의 쉬운 방향에 해당한다."
+    note: "출처는 기댓값이 1 인 0 이상의 확률변수 Z 에서 시작해 EZ1_A 로 새 확률을 만들고 기댓값을 옮기는 식을 증명한다. 밀도가 있으려면 절대연속이어야 한다는 것을 p.15 에서 설명한다. (4)와 (3)의 쉬운 방향에 해당한다. Example 1.7.5 는 구간 (0, 1) 에서 밀도가 2ω 인 확률이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

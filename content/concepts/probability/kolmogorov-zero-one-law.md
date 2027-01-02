@@ -11,9 +11,9 @@ requires: [probability-space, independence-of-sigma-algebras, second-borel-cante
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "7.2절 Theorem 7.7, Remarks 7.8–7.9 (p.52)"
+    loc: "2장 7.2절 Theorem 7.7, Remarks 7.8–7.9 (p.52); 4장 5절 Exercise 5.4 (p.111), 8.1절 Theorem 8.6 (p.120)"
     checked: original
-    note: "(1)의 증명은 출처 p.52 와 같은 길이고, (2)는 출처 Remark 7.8(p.52)에 해당한다. 출처 Remark 7.9 는 독립인 확률변수의 평균이 거의 확실히 수렴한다고 적는데, 독립이라는 가정만으로는 나오지 않는다. 이 항목의 반례 '평균이 어디서도 수렴하지 않는 독립인 확률변수열'이 그 경우이고, (4)는 평균의 상극한에 관하여 나오는 것만 적는다."
+    note: "(1)의 증명은 출처 p.52 와 같은 길이고, (2)는 출처 Remark 7.8(p.52)에 해당한다. 출처 Remark 7.9 는 독립인 확률변수의 평균이 거의 확실히 수렴한다고 적는데, 독립이라는 가정만으로는 나오지 않는다. 이 항목의 반례 '평균이 어디서도 수렴하지 않는 독립인 확률변수열'이 그 경우이고, (4)는 평균의 상극한에 관하여 나오는 것만 적는다. 4장 Theorem 8.6(p.120)은 같은 정리를 다시 적고 증명을 다른 강의록으로 미룬다. Exercise 5.4(p.111)는 같은 정리를 마팅게일의 장에서 다시 증명하라는 문제이다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "Probability/Independence/ZeroOne.lean:291"
     checked: original

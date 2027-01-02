@@ -13,11 +13,11 @@ sources:
   - ref: moshayedi-lectures-on-probability-theory
     loc: "4장 5절 Corollary 5.3, Exercise 5.4 (p.111)"
     checked: original
-    note: "Corollary 5.3 은 이 항목의 (1)에 해당하고, 출처는 monotone class theorem 으로 등식을 넓힌다. 이 항목은 π-계에서 확인하는 길을 쓴다. Exercise 5.4 는 콜모고로프의 0–1 법칙을 마팅게일의 수렴으로 증명하라는 연습이다."
+    note: "Corollary 5.3 은 이 항목의 (1)에 해당하고, 출처는 monotone class theorem 으로 등식을 넓힌다. 이 항목은 π-계에서 확인하는 길을 쓴다. Exercise 5.4 는 콜모고로프의 0–1 법칙을 'corollary 1.12' 로 증명하라는 연습이다. 4장의 1.12 는 유계인 멈춤 시각에 관한 Theorem(p.98)이고, 이 연습 바로 앞의 따름정리는 Corollary 5.3 이다. 이 항목의 (3)은 (2)에서 0–1 법칙을 얻는다."
   - ref: mathlib4-measure-theoretic-probability
-    loc: "Probability/Martingale/Convergence.lean:347"
+    loc: "Probability/Martingale/Convergence.lean:347, 402, 413, 428"
     checked: original
-    note: "라이브러리의 이 정리는 모든 정보를 합친 σ-대수에 대해 가측인 적분가능한 함수에서 조건부 기댓값이 거의 확실히 그 함수로 수렴한다는 것이며, 이 항목의 (2)에 해당한다."
+    note: "347행의 정리는 모든 정보를 합친 σ-대수에 대해 가측인 적분가능한 함수에서 조건부 기댓값이 거의 확실히 그 함수로 수렴한다는 것이며, 이 항목의 (2)에 해당한다. 같은 경우의 L¹ 수렴은 402행에 있다. 413행과 428행은 가측이라는 가정 없이 극한이 그 σ-대수에 대한 조건부 기댓값임을 거의 확실한 수렴과 L¹ 수렴으로 적으며, (1)에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

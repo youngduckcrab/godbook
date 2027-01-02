@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처는 단조 수렴, 파투, 지배 수렴의 셋을 진술하고 단조 수렴만 증명한다. 파투의 식은 부등호 자리에 등호가 찍혀 있다(p.85). 같은 쪽 각주의 적분의 파투 보조정리에는 부등호가 있다. 이 항목의 (4)는 부등식이고, 등호가 깨지는 경우를 반례로 둔다."
   - ref: mathlib4-measure-theoretic-probability
-    loc: "MeasureTheory/Function/ConditionalExpectation/Basic.lean:418–437"
+    loc: "MeasureTheory/Function/ConditionalExpectation/Basic.lean:424–438"
     checked: original
     note: "라이브러리의 지배 수렴은 조건부 기댓값 condExpL1 의 L¹ 수렴을 진술하고, 이어서 급수의 조건부 기댓값 condExp_tsum 을 둔다. 이 항목의 (2)는 거의 확실한 수렴까지 말하고, (5)가 급수의 꼴이다."
+  - ref: lorig-applied-probability-and-stochastic-processes
+    loc: "6.8절 Example 6.8.1 (p.97–98)"
+    checked: original
+    note: "반례 '지배하는 함수가 없어 판의 열이 다른 곳으로 가는 경우'는 이 예와 같은 발상이다. 출처는 [0, 1] 에서 기댓값이 늘 1 이고 거의 확실히 0 으로 수렴하는 열을 들고, 조건부 기댓값이 아니라 L¹ 수렴을 묻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

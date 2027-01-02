@@ -11,13 +11,13 @@ requires: [probability-space, independence-of-sigma-algebras, generated-sigma-al
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "3장 2.3절 Definition 2.15, Remark 2.16 (p.82), Lemma 2.19 (p.83–84), Theorem 2.20 (p.84); 3장 3절 Theorem 3.6 (p.88)"
+    loc: "3장 2.2절 Remark 2.4, Definition 2.5, Remark 2.6 (p.81); 2.3절 Definition 2.15, Remark 2.16 (p.82), Lemma 2.19 (p.83–84), Theorem 2.20 (p.84); 3장 3절 Theorem 3.6 (p.88–89)"
     checked: original
-    note: "출처는 제곱이 적분가능한 확률변수에서 L² 의 사영으로 정하고(p.82), 0 이상인 경우와 적분가능한 경우로 넓힌 뒤(p.83–84), 라돈–니코딤 정리로 다시 얻는다(p.88). 이 항목은 등식을 만족하는 함수 하나하나를 판이라 부르고, 존재는 (4)와 (5)의 가정 아래에서 진술한다. 사건 하나하나의 등식을 정의로 삼는 것은 출처의 Theorem 3.6 과 같다."
+    note: "출처는 제곱이 적분가능한 확률변수에서 L² 의 사영으로 정하고(p.82), 0 이상인 경우와 적분가능한 경우로 넓힌 뒤(p.83–84), 라돈–니코딤 정리로 다시 얻는다(p.88). 이 항목은 등식을 만족하는 함수 하나하나를 판이라 부르고, 존재는 (4)와 (5)의 가정 아래에서 진술한다. 사건 하나하나의 등식을 정의로 삼는 것은 출처의 Theorem 3.6 과 같다. 가산 분할의 식 (3)은 출처 Definition 2.5(p.81)와 같은 꼴이고, 확률이 0 인 조각에서 0 으로 두는 것도 출처 Remark 2.4 의 약속과 같다. 예시 '이름은 같지만 값이 다른 두 판'은 출처 Remark 2.6(p.81)과 같은 사실이다."
   - ref: lorig-applied-probability-and-stochastic-processes
     loc: "2.3절 Definition 2.3.1 (p.25–26), Example 2.3.2 (p.26–27)"
     checked: original
-    note: "정의의 두 조건을 견주었다. 출처는 적분가능하거나 0 이상인 확률변수에서 정하고, 존재는 증명하지 않는다고 적는다(p.26). 이 항목은 적분가능한 경우만 정한다."
+    note: "정의의 두 조건을 견주었다. 출처는 적분가능하거나 0 이상인 확률변수에서 정하고, 존재는 증명하지 않는다고 적는다(p.26). 이 항목은 적분가능한 경우만 정한다. 예시 '주사위의 눈과 홀짝'은 출처 Example 2.3.2(p.26–27)와 같은 발상이다. 출처도 확률이 1/6 씩인 점 여섯 개를 조각으로 나누어 조각마다 평균을 잡는다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "MeasureTheory/Function/ConditionalExpectation/Basic.lean:235–238, 257–269"
     checked: original

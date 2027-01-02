@@ -11,13 +11,17 @@ requires: [filtration-and-martingale, almost-sure-martingale-convergence, unifor
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 5절 Example 4.5, Theorem 5.1, Remark 5.2 (p.110), Theorem 5.5 (p.111), Remark 5.6 과 증명 (p.112), 6절 끝의 동치 목록 (p.114), 7절 Theorem 7.1, Remark 7.2 (p.115), Theorem 7.4 (p.116)"
+    loc: "4장 4절 Example 4.5 (p.110), 5절 Theorem 5.1 (p.110–111), Remark 5.2 (p.110), Theorem 5.5 (p.111), Remark 5.6 과 증명 (p.112), 6절 끝의 동치 목록 (p.114), 7절 Theorem 7.1, Remark 7.2 (p.115), Theorem 7.4 (p.116–118)"
     checked: original
     note: "출처의 Theorem 5.1 은 왼쪽 조건을 거의 확실한 수렴으로만 적는데 증명은 L¹ 수렴을 쓰며, 같은 쪽의 Example 4.5 는 거의 확실히 수렴하지만 L¹ 수렴하지 않는 마팅게일이다. 이 항목은 L¹ 수렴으로 적는다. Theorem 5.5 는 p ≥ 1 로 적혀 있으나 결론의 상수 p/(p-1)과 증명은 p > 1 을 쓴다. 이 항목은 p > 1 로 적는다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "Probability/Martingale/Convergence.lean:335"
     checked: original
     note: "라이브러리의 이 정리는 고르게 적분가능한 마팅게일의 각 항이 극한의 조건부 기댓값과 거의 확실히 같다는 것이다."
+  - ref: lorig-applied-probability-and-stochastic-processes
+    loc: "2.4절 Theorem 2.4.5 (p.32), Example 2.4.7 (p.33); 6.8절 Example 6.8.11 (p.102)"
+    checked: original
+    note: "Theorem 2.4.5 는 고르게 적분가능한 마팅게일의 선택적 멈춤을 증명 없이 적으며 (3)에 해당한다. Example 6.8.11 은 (1)의 (c)에서 (a)로 가는 방향이다. 반례 '거의 확실히 수렴하지만 세 조건을 만족하지 않는 마팅게일'의 열은 출처 Example 2.4.7(p.33)과 같은 꼴이고, 출처도 처음 0 이 되는 시각에서 기댓값이 달라짐을 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

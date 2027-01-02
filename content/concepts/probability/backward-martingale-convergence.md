@@ -11,7 +11,7 @@ requires: [filtration-and-martingale, almost-sure-martingale-convergence, upcros
 proof: full
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 8.1절 Definition 8.1, Remark 8.2, Theorem 8.3 (p.118), Remark 8.4, Corollary 8.5 (p.119)"
+    loc: "4장 8.1절 Definition 8.1, Remark 8.2 (p.118), Theorem 8.3 (p.118–119), Remark 8.4 (p.119), Corollary 8.5 (p.119–120)"
     checked: original
     note: "출처는 음의 정수를 시각으로 쓰고 L¹ 반노름이 유계인 역방향 상방 마팅게일로 적는다. 이 항목은 자연수를 시각으로 쓰고 부호를 바꾸어 기댓값이 아래로 유계인 역방향 하방 마팅게일로 적는다. 상향 교차 부등식을 쓰는 길은 출처와 같다. 판의 열의 수렴은 Corollary 8.5 에 해당한다."
 status: reviewed

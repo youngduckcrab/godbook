@@ -10,13 +10,17 @@ summary: "여과에 대한 멈춤 시각과 멈춤 시각까지의 정보를 담
 requires: [filtration-and-martingale, probability-space, independence-of-sigma-algebras, conditional-expectation-given-a-sigma-algebra, properties-of-conditional-expectation, measurable-function, termwise-integration-of-series-for-a-measure, termwise-integration-of-nonnegative-series, finite-sum-of-reals]
 sources:
   - ref: moshayedi-lectures-on-probability-theory
-    loc: "4장 1절 Definition 1.8, Proposition 1.10 (pp.97–98), Remark 1.11, Definition 1.13, Proposition 1.15, Remark 1.16 (p.98), Exercise 1.17, Propositions 1.18, 1.19 (pp.99–100)"
+    loc: "4장 1절 Definition 1.8, Proposition 1.10 (pp.97–98), Remark 1.11, Definition 1.13, Proposition 1.15, Remark 1.16 (p.98), Exercise 1.17, Proposition 1.18 (p.99), Proposition 1.19 (pp.99–100)"
     checked: original
     note: "출처는 {T ≤ n} ∈ F_n 으로 멈춤 시각을, A ∩ {T ≤ n} ∈ F_n 으로 그 σ-대수를 정한다. 이 항목은 등호 {τ = n} 으로 정하고 두 꼴이 같음을 (1)과 (2)에서 보인다. 4장 1절은 멈춘 값을 유계이거나 거의 확실히 유한한 멈춤 시각에서 다루고, 이 항목은 τ = ∞ 인 점에서 0 으로 정한다."
   - ref: mathlib4-measure-theoretic-probability
     loc: "Probability/Martingale/OptionalSampling.lean:83"
     checked: original
     note: "라이브러리의 이 정리는 값이 가산 개이고 n 이하인 멈춤 시각에서 멈춘 값이 f n 의 조건부 기댓값과 거의 확실히 같다는 것이다. 이 항목의 (4)는 적분가능한 확률변수 X 하나의 판들을 이어 붙이고 τ 가 유계이기를 요구하지 않는다."
+  - ref: lorig-applied-probability-and-stochastic-processes
+    loc: "2.4절 Definition 2.4.1 (p.30), Example 2.4.2, Definition 2.4.4 (p.31)"
+    checked: original
+    note: "출처도 이산 시각에서 {τ ≤ n} ∈ F_n 으로 멈춤 시각을 정한다(p.30). 반례 '마지막으로 앞면이 나온 시각'은 출처 Example 2.4.2(p.31)와 같은 발상이다. 출처는 연속 시각의 과정이 값 a 에 마지막으로 닿는 시각이 멈춤 시각이 아니라고 적는다. Definition 2.4.4 는 사건을 F_∞ 에서 고르고, 이 항목은 F 에서 고른다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
