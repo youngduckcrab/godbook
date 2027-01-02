@@ -11,9 +11,9 @@ requires: [norm-in-inner-product-space, euclidean-metric-on-rn, open-ball, conve
 proof: full
 sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "2.2절의 Two counterexamples, p.34; Theorem 2.14, p.36; Corollary 2.16, p.37"
+    loc: "2.2절의 Two counterexamples (p.34), Proofs of Schauder estimates: some comments (p.36), Theorem 2.14 (p.36), 두 증명 (pp.41–45), Corollary 2.16 (p.37)"
     checked: original
-    note: "출처의 Theorem 2.14 는 단위 공에서 라플라시안이 지수 α 로 횔더 연속인 함수의 이계 편도함수의 횔더 노름을 반지름이 절반인 공에서 어림한다. 이 항목의 (2)는 뉴턴 퍼텐셜에 대해 상수를 적은 것이다. 출처는 척도를 바꾸는 논법과 조화다항식으로 어림하는 논법 두 가지로 증명하고, 이 항목은 기본해의 이계 편도함수를 직접 적분해 증명한다. (3)의 함수 w 는 출처의 둘째 반례 (x² − y²)log|log(x² + y²)| 를 n 차원에 쓴 것이다. 출처의 첫째 반례는 이 항목의 한 반례 블록의 함수와 같다."
+    note: "출처의 Theorem 2.14 는 단위 공에서 라플라시안이 지수 α 로 횔더 연속인 함수의 이계 편도함수의 횔더 노름을 반지름이 절반인 공에서 어림한다. 이 항목의 (2)는 뉴턴 퍼텐셜에 대해 상수를 적은 것이다. 출처는 두 가지로 증명한다. 하나는 반지름이 반씩 줄어드는 공마다 라플라시안이 상수인 해와 견주고, 하나는 줄어드는 공마다 이차다항식으로 어림한다. p.36 은 기본해로 적분해 나타내는 것도 증명의 한 갈래로 든다. 이 항목은 그 갈래로, 기본해의 이계 편도함수를 직접 적분해 증명한다. 출처의 첫 반례는 (x² − y²)log(x² + y²) 이고 반례 '자료가 유계이기만 하면 이계 편도함수가 유계가 아닐 수 있다'의 함수와 같다. 출처는 이것을 (x² − y²)log|log(x² + y²)| 로 고쳐 라플라시안이 연속인 반례를 얻으며, (3)의 증명의 w 는 이 함수를 n 차원에 쓴 것이다."
   - ref: dionne-partial-differential-equations
     loc: "Fundamental Solutions 절, laplace.tex:770–857"
     checked: original

@@ -18,9 +18,9 @@ sources:
     checked: original
     note: "경계를 고정한 막의 모양이 넓이를 가장 작게 한다고 두고, 변위가 크지 않으면 테일러 전개로 넓이의 범함수를 디리클레 에너지로 바꾼다. (3)의 출발점이다. 원문은 이 어림을 ∼ 기호로 적고, 이 항목은 두 적분의 차를 부등식으로 적는다."
   - ref: dionne-partial-differential-equations
-    loc: "Laplace Equation 장의 첫머리, laplace.tex:3–8 과 48–62"
+    loc: "Laplace Equation 장의 첫머리, laplace.tex:3–8 과 47–62; Cylindrical and Spherical Coordinates 소절, laplace.tex:5580–5581"
     checked: original
-    note: "라플라스 방정식과 푸아송 방정식의 이름, 라플라스 방정식을 퍼텐셜 방정식이라고도 한다는 말이 나온다. 부호의 약속은 이 사이트와 같은 lap u = f 이다."
+    note: "라플라스 방정식과 푸아송 방정식의 이름, 라플라스 방정식을 퍼텐셜 방정식이라고도 한다는 말이 나온다. 출처는 푸아송 방정식을 lap u = f 로 적고, 이 항목의 (2)는 열원 f 의 부호를 살려 −γ lap u = f 로 적는다. 5580–5581행은 3차원에서 각에 따르지 않는 해가 C/r + D 라고 적으며, 예시 '공 모양의 껍질'의 해가 이 꼴이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -10,7 +10,7 @@ summary: "평평한 벽으로 둘러싸인 영역의 그린 함수를, 벽에 �
 requires: [fundamental-solution-of-the-laplacian, maximum-principle-on-a-compact-set, green-function-of-the-half-space, green-function-of-a-ball, green-function-of-a-bounded-domain, poisson-kernel-of-a-ball, newtonian-potential-of-bounded-data, hoelder-continuous-data-for-the-poisson-equation, interior-estimates-for-harmonic-functions, harmonic-function-in-rn, spherical-mean-in-rn, divergence-theorem-on-balls-in-rn, boundary-continuity-by-barriers, reflection-root-system, finite-reflection-group, simple-system-of-a-reflection-root-system, closed-chamber-is-a-fundamental-domain, chambers-and-simple-systems, dihedral-reflection-root-systems, plane-isometries-in-matrix-form, angles-between-simple-roots, determinant, complex-field, interior-and-closure, sum-over-a-finite-set]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "반공간의 그린 함수를 반사점으로 만드는 것 laplace.tex:1995–2060, 공의 그린 함수 laplace.tex:2430 이하"
+    loc: "Dirichlet Problem on the Half Space 소절, 그린 함수를 반사점으로 만드는 것 laplace.tex:1995–2057, Dirichlet Problem in a Ball 소절, 공의 그린 함수 laplace.tex:2430–2624"
     checked: original
     note: "출처에서 가져온 것은 반사점에 기본해를 놓아 경계에서 지우는 생각과 반공간, 공의 두 경우이다. 직각 구석과 쐐기의 풀이, 유한 반사군의 방에서의 진술과 증명, 벌어진 각이 2π/3 인 쐐기에 관한 (4)는 이 항목에서 다시 세운 것이다."
 status: reviewed

@@ -11,9 +11,9 @@ requires: [green-function-of-a-bounded-domain, representation-by-green-functions
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "두 거리의 비교(label laplace_diric_ball) laplace.tex:2432 이하, 공의 그린 함수 laplace.tex:2430–2640, 법선도함수의 계산 laplace.tex:2660–2693"
+    loc: "Dirichlet Problem in a Ball 소절, 두 거리의 비교(label laplace_diric_ball) laplace.tex:2432–2452, 공의 그린 함수 laplace.tex:2454–2624, 대칭에 관한 Remark laplace.tex:2626–2630, 법선도함수의 계산 laplace.tex:2660–2693"
     checked: original
-    note: "반사점과 크기를 고친 점 자료로 공의 그린 함수를 만드는 방법은 출처와 같다. 중심에 놓인 극을 따로 나누지 않아도 되도록, 반사점까지의 거리에 |y|/R 를 곱한 양을 하나의 식으로 적었다."
+    note: "반사점과 크기를 고친 점 자료로 공의 그린 함수를 만드는 방법은 출처와 같다. 출처는 반지름이 1 인 공에서 x 를 고정하고 반사하며, 이 항목은 반지름이 R 인 공에서 극 y 를 반사한다. 출처의 Remark 는 대칭을 두 거리의 비교와 비슷한 항등식으로 바로 확인할 수 있다고 적고, (2)의 대칭이 그것이다. 중심에 놓인 극을 따로 나누지 않아도 되도록, 반사점까지의 거리에 |y|/R 를 곱한 양을 하나의 식으로 적었다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

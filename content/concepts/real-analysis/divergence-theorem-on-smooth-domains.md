@@ -11,9 +11,9 @@ requires: [surface-integral-on-a-smooth-boundary, bounded-domain-with-smooth-bou
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Harmonic Functions, Proposition (Green's Identities) 와 그 뒤의 Remark 와 증명, laplace.tex:68–117"
+    loc: "Harmonic Functions, Proposition (Green's Identities) 와 그 뒤의 Remark 와 증명, laplace.tex:68–112"
     checked: original
-    note: "(3)과 (4)에 해당하는 두 항등식을 경계가 적어도 C² 인 열린집합과, 안쪽에서 C² 이고 경계까지 C¹ 인 함수에 대하여 적는다. 경계까지 C^k 라는 말을 편도함수가 폐포까지 연속으로 늘어나는 것으로 정하는 점이 이 항목의 C¹(Ω̄) 와 같다(88–92행). 발산 정리는 안쪽에서 C¹ 이고 경계까지 연속인 벡터장에 대하여 인용하고, 벡터장 v grad u 에 써서 항등식을 얻는 길이 같다. 이 항목은 발산의 절대적분가능성을 가정에 적고 발산 정리도 증명한다."
+    note: "(3)과 (4)에 해당하는 두 항등식을 경계가 적어도 C² 인 열린집합과, 안쪽에서 C² 이고 경계까지 C¹ 인 함수에 대하여 적는다. 경계까지 C^k 라는 말을 편도함수가 폐포까지 연속으로 늘어나는 것으로 정하는 점이 이 항목의 C¹(Ω̄) 와 같다(88–93행). 발산 정리는 안쪽에서 C¹ 이고 경계까지 연속인 벡터장에 대하여 인용하고, 벡터장 v grad u 에 써서 항등식을 얻는 길이 같다. 이 항목은 발산의 절대적분가능성을 가정에 적고 발산 정리도 증명한다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
     loc: "1.1절, Theorem 1.3 (Integration by parts) 과 그 뒤의 문단 (p.4)"
     checked: original

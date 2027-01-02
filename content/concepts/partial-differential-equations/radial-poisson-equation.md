@@ -10,9 +10,13 @@ summary: "공이나 구면 껍질에서 자료와 경계값이 중심에서의 �
 requires: [norm-in-inner-product-space, open-ball, mean-value-theorem, fundamental-theorem-of-calculus-first-form, fundamental-theorem-of-calculus-second-form, natural-logarithm, k-times-continuously-differentiable, vector-fields-and-forms, integral-on-an-open-set, polar-coordinates-in-rn, maximum-principle-on-a-compact-set, fundamental-solution-of-the-laplacian, newtonian-potential-of-bounded-data]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Fundamental Solutions 절, 반지름의 함수의 라플라시안, laplace.tex:695–701"
+    loc: "Fundamental Solutions 절, 반지름의 함수의 라플라시안, laplace.tex:695–701; Wave Equation in ℝⁿ 장, Higher Odd Dimensional Spaces 소절, wave_equ_Rn.tex:555–563; Cylindrical and Spherical Coordinates 소절, laplace.tex:5580–5581, 5742–5743"
     checked: original
-    note: "출처는 반지름 r 의 함수의 라플라시안을 이계 도함수에 (n − 1)/r 배의 도함수를 더한 식으로 셈해 기본해의 증명에 쓴다. 이 항목은 같은 식을 푸아송 방정식을 푸는 절차의 출발점으로 쓴다."
+    note: "출처는 반지름 r 의 함수의 라플라시안을 이계 도함수에 (n − 1)/r 배의 도함수를 더한 식으로 셈해 기본해의 증명에 쓴다. 이 항목은 같은 식을 푸아송 방정식을 푸는 절차의 출발점으로 쓴다. wave_equ_Rn.tex:555–563 은 그 식을 구면좌표의 라플라시안에서 얻는다. laplace.tex 의 두 곳은 반지름만의 조화함수를 3차원에서 C/r + D, 평면에서 C ln r + D 로 적으며, 예시 '껍질의 온도'의 해가 앞의 꼴이다."
+  - ref: lebl-guide-complex-analysis
+    loc: "7.2.1소절 The Dirichlet problem in a disc and the Poisson kernel, Exercise 7.2.8 (p.176)"
+    checked: original
+    note: "평면의 고리에서 안쪽 원의 값이 a, 바깥 원의 값이 b 인 조화함수를 구하는 문제이다. (1)의 (iii)에서 n = 2 이고 자료가 0 인 경우이며, 예시 '껍질의 온도'는 3차원에서 같은 문제를 푼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

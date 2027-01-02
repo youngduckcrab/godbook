@@ -11,9 +11,9 @@ requires: [standard-inner-product, norm-in-inner-product-space, euclidean-metric
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Fundamental Solutions 절, 첫 정리와 증명, laplace.tex:576–754"
+    loc: "Fundamental Solutions 절, 첫 정리와 증명, laplace.tex:576–754; Green’s Functions 절, 일차원의 기본해, laplace.tex:1207–1219"
     checked: original
-    note: "출처의 N(x) 가 n ≥ 2 에서 이 항목의 𝔳(x) 와 같은 함수이다(출처의 ω_n 은 단위구면의 넓이이고 이 항목의 nκ_n 이다). 부호도 같다. 출처는 초함수의 뜻으로 N 이 기본해라고 진술하고, 거리의 제곱에 ε² 을 더해 매끄럽게 한 함수의 라플라시안의 극한으로 증명한다. 이 항목의 (3)은 시험함수와의 적분으로 진술하고 구면 평균을 반지름으로 부분적분한다. (4)의 𝔳 의 적분은 출처의 증명 첫 단계에 n > 2 와 n = 2 의 값이 있다. 그 정리는 n = 1 을 적지 않는다."
+    note: "출처의 N(x) 가 n ≥ 2 에서 이 항목의 𝔳(x) 와 같은 함수이다(출처의 ω_n 은 단위구면의 넓이이고 이 항목의 nκ_n 이다). 부호도 같다. 출처는 초함수의 뜻으로 N 이 기본해라고 진술하고, 거리의 제곱에 ε² 을 더해 매끄럽게 한 함수의 라플라시안의 극한으로 증명한다. 이 항목의 (3)은 시험함수와의 적분으로 진술하고 구면 평균을 반지름으로 부분적분한다. (4)의 𝔳 의 적분은 출처의 증명 첫 단계에 나온다. n > 2 이면 모든 반지름에서, n = 2 이면 반지름이 1 보다 클 때의 값을 셈하고, 반지름이 1 보다 작은 경우는 독자에게 맡긴다. 이 항목은 n = 2 에서 반지름이 1 이하인 경우의 값을 적는다. 첫 정리는 n ≥ 2 를 다루고, n = 1 의 기본해 |x|/2 는 Green’s Functions 절에서 부분적분으로 확인한다(1207–1219행). 확인 질문 'n = 1 일 때 (3)의 (ii)는 무엇을 말하는가?'가 같은 계산이다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
     loc: "1.2절 Poisson kernel and fundamental solution, 식 (1.17), p.14"
     checked: original

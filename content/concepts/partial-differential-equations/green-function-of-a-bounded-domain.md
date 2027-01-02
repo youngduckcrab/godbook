@@ -11,9 +11,9 @@ requires: [fundamental-solution-of-the-laplacian, boundary-continuity-by-barrier
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "그린 함수의 정의 laplace.tex:1179–1196, 구간의 예 laplace.tex:1198–1249, 유일성 laplace.tex:1251–1259, 존재(label laplace_GreenExist) laplace.tex:1261–1305"
+    loc: "Green’s Functions 절, 정의 laplace.tex:1179–1196, 구간의 예 laplace.tex:1198–1249, 유일성 laplace.tex:1251–1259, 존재(label laplace_GreenExist) laplace.tex:1261–1305; Existence of Green’s Functions 절, elliptic.tex:6254–6335"
     checked: original
-    note: "출처는 x 를 고정하고 y 에 대해 조화인 함수로 정의하며, 존재는 페론 방법으로 얻은 디리클레 문제의 해에서 끌어낸다. 이 항목은 극 y 를 고정하고 x 에 대해 조화인 함수로 적고, 존재는 약한 해에서 얻은 고전적 해의 존재 정리에서 끌어낸다. 부호는 출처와 같이 lap u = f 에 맞춘다."
+    note: "출처는 x 를 고정하고 y 에 대해 조화인 함수로 정의하며, 존재는 페론 방법으로 얻은 디리클레 문제의 해에서 끌어낸다. elliptic.tex 의 절은 같은 정리를 약한 해의 경계까지의 매끄러움으로 다시 증명한다. 구간 (0, L)의 그린 함수는 이 항목의 (5)의 (ii)와 같다. 이 항목은 극 y 를 고정하고 x 에 대해 조화인 함수로 적고, 존재는 약한 해에서 얻은 고전적 해의 존재 정리에서 끌어낸다. 부호는 출처와 같이 lap u = f 에 맞춘다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

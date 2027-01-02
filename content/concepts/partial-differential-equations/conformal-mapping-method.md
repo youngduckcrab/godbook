@@ -10,9 +10,13 @@ summary: "평면의 단일연결 영역을 쌍정칙 함수로 원판이나 상�
 requires: [harmonic-functions-and-holomorphic-functions, riemann-mapping-theorem, caratheodory-extension-theorem, jordan-curve-theorem, inside-of-a-simple-closed-curve, biholomorphic-function, biholomorphic-maps-between-standard-regions, elementary-biholomorphic-maps, cayley-transform, cauchy-riemann-equations, cauchy-theorem-for-simply-connected-regions, riemann-removable-singularity-theorem, dirichlet-problem-on-a-disc, green-function-of-a-disc, green-function-of-a-bounded-domain, poisson-kernel-of-a-ball, maximum-principle-on-a-compact-set, maximum-principle-for-harmonic-functions, method-of-images, images-in-a-slab, vector-fields-and-forms, principal-logarithm, compact-space]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "단위원판의 그린 함수와 푸아송 적분 laplace.tex:2430–3036"
+    loc: "Dirichlet Problem in a Ball 소절, 단위 공의 그린 함수와 푸아송 적분 laplace.tex:2430–3031"
     checked: original
-    note: "출처에서 가져온 것은 원판의 그린 함수와 푸아송 적분이다. 그것을 쌍정칙 함수로 다른 영역에 옮기는 절차와 (1)–(4)의 증명, 예시는 이 항목에서 다시 세운 것이다."
+    note: "출처에서 가져온 것은 단위 공의 공식에서 n = 2 로 둔 원판의 그린 함수와 푸아송 적분이다. 그것을 쌍정칙 함수로 다른 영역에 옮기는 절차와 (1)–(4)의 증명, 예시는 이 항목에서 다시 세운 것이다."
+  - ref: lebl-guide-complex-analysis
+    loc: "2.2.3소절, Exercise 2.2.15 (p.37); 7.1.1소절 Real and imaginary parts of holomorphic functions, Exercise 7.1.4 (p.168); 7.3.2소절 Schwarz reflection principle, Theorem 7.3.3 뒤의 문장 (p.186)"
+    checked: original
+    note: "Exercise 7.1.4 는 조화함수에 정칙함수를 합성하면 조화이고 쌍정칙이면 거꾸로도 성립한다는 것이며 (1)의 뒷부분에 해당한다. Exercise 2.2.15 는 띠를 상반평면과 원판으로 보내는 쌍정칙 함수를 찾는 문제이고, 예시 '띠'의 첫째 단계와 같은 사상을 쓴다. p.186 은 실수축이 아닌 곡선에서의 반사도 쌍정칙 함수를 합성하여 다룰 수 있다고 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

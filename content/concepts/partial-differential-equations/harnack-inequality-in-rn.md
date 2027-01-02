@@ -15,9 +15,13 @@ sources:
     checked: original
     note: "출처의 정리가 (1)이고 상수가 같다. 증명도 핵의 분모를 삼각부등식으로 누르는 같은 길이다. 출처는 함수가 영역의 폐포까지 연속미분가능하다고 가정하고, 이 항목은 열린 공에서 조화이기만 하면 되도록 반지름을 줄였다가 되돌린다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "2.1절의 Theorem 2.1 과 Remark 2.2(pp.26–27), Corollary 2.3(p.28)"
+    loc: "2.1절의 Theorem 2.1 과 Remark 2.2 (pp.26–27), 식 (2.3) (p.27), Corollary 2.3, Remark 2.4 (p.28)"
     checked: original
-    note: "Theorem 2.1 은 반지름이 절반인 공에서 상한이 하한의 C 배 이하라는 꼴이고 C 는 차원만으로 정해지는 상수라고만 적는다. 이 항목의 (1)에 따르면 3ⁿ 이면 된다. Corollary 2.3 은 진동이 줄어든다는 (5)이며, 조화함수에서 하한을 뺀 것에 하르나크 부등식을 한 번 쓴다. 이 항목은 상한에서 뺀 것에도 써서 더 작은 비율을 얻는다."
+    note: "Theorem 2.1 은 반지름이 절반인 공에서 상한이 하한의 C 배 이하라는 꼴이고 C 는 차원만으로 정해지는 상수라고만 적는다. 이 항목의 (1)에 따르면 3ⁿ 이면 된다. 식 (2.3)은 반지름이 ρ < 1 인 공에서 상수가 (1 − ρ)의 −n 제곱의 크기라는 것이고, (1)의 상수가 이 크기이다. Corollary 2.3 은 진동이 줄어든다는 (5)이며, 조화함수에서 하한을 뺀 것에 하르나크 부등식을 한 번 쓴다. Remark 2.4 는 같은 결론을 줄어드는 비율 1/(C + 1) 로 다시 증명한다. 이 항목은 상한에서 뺀 것에도 써서 더 작은 비율을 얻는다."
+  - ref: lebl-guide-complex-analysis
+    loc: "7.2.3소절 Harnack’s inequality, Theorem 7.2.7 (pp.179–180), Corollary 7.2.8 (pp.180–181), Exercise 7.2.19 (p.181), Exercise 7.2.20, Exercise 7.2.22, Exercise 7.2.23, Exercise 7.2.24 (p.182); 7.2.4소절 Harnack’s principle, Theorem 7.2.9 (pp.182–183)"
+    checked: original
+    note: "평면의 경우이다. Theorem 7.2.7 이 n = 2 일 때의 (1)이고 반지름을 줄였다가 되돌리는 증명도 같다. Corollary 7.2.8 이 (3), Theorem 7.2.9 가 (4)에서 열에 관한 말이다. Exercise 7.2.22 는 n = 1 인 경우와 상수가 가장 좋다는 것, 7.2.24 는 (6)에 해당한다. 반례 '연결이 아닌 열린집합'과 '음수인 값을 가지는 조화함수'는 Exercise 7.2.19 와 7.2.20 이 묻는 것이고, 7.2.23 은 비고 '반지름이 가까워지면 상수가 커진다'와 같은 내용이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

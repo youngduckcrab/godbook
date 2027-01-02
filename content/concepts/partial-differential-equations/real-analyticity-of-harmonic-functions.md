@@ -11,9 +11,17 @@ requires: [open-ball, harmonic-function-in-rn, zero-derivative-on-connected-open
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Dirichlet and Neumann Problems 절, 실해석성에 관한 따름정리, laplace.tex:992–1052"
+    loc: "Dirichlet and Neumann Problems 절, 실해석성에 관한 따름정리, laplace.tex:992–1051"
     checked: original
     note: "출처는 오른쪽 변이 실해석적인 푸아송 방정식의 해가 실해석적이라는 더 일반적인 진술을 적고 증명은 밑그림만 준다. 밑그림은 해석적인 특수해를 하나 잡고, 남은 조화함수를 경계 적분으로 적어 복소수 변수까지 넓히는 길이다. 이 항목은 조화함수만 다루고, 기울기의 어림을 되풀이해 편도함수의 크기를 센다."
+  - ref: fernandez-real-ros-oton-elliptic-regularity
+    loc: "1.2절 Poisson kernel and fundamental solution, Corollary 1.12 와 식 (1.16) (p.14)"
+    checked: original
+    note: "조화함수의 모든 차수의 도함수를 반지름이 절반인 공에서 함수의 상한으로 누르는 어림이다. 상수는 차수와 차원으로 정해진다고만 적고 푸아송 적분에서 얻는다. (1)은 그 상수가 차수에 따라 커지는 모양을 적은 것이다."
+  - ref: lebl-guide-complex-analysis
+    loc: "7.1.1소절 Real and imaginary parts of holomorphic functions, Proposition 7.1.3 과 그 뒤의 글 (p.167); 7.1.2소절 Identity and the maximum principle, Theorem 7.1.10 (pp.169–170)"
+    checked: original
+    note: "평면의 경우이다. Proposition 7.1.3 은 조화함수를 정칙함수의 실수부로 적어 멱급수로 펼치고, 그 급수는 조화인 모든 닫힌 원판에서 수렴한다. Theorem 7.1.10 은 연결 열린집합의 조화함수가 공집합이 아닌 열린집합에서 0 이면 전체에서 0 이라는 것이고 (3)의 뒷부분에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

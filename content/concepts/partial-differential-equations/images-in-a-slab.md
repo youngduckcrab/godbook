@@ -11,7 +11,7 @@ requires: [fundamental-solution-of-the-laplacian, method-of-images, green-functi
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "벽 하나일 때의 반사(반공간의 그린 함수) laplace.tex:1995–2060"
+    loc: "벽 하나일 때의 반사(반공간의 그린 함수) laplace.tex:1995–2057"
     checked: original
     note: "출처에서 가져온 것은 벽에 대해 반사한 점에 반대 부호의 기본해를 놓는 생각이다. 두 벽 사이에서 되풀이한 급수의 수렴, 지수 감소, 유계인 해의 유일성, 평면에서의 합의 공식은 이 항목에서 다시 세운 것이다."
 status: reviewed

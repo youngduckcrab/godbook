@@ -11,9 +11,9 @@ requires: [spherical-mean-in-rn, integral-on-an-open-set, change-of-variables-on
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in ℝⁿ 장, Higher Odd Dimensional Spaces 소절, wave_equ_Rn.tex:516–522; Laplace Equation 장, Harmonic Functions 절, laplace.tex:121–135, 223–245"
+    loc: "Wave Equation in ℝⁿ 장, Higher Odd Dimensional Spaces 소절, wave_equ_Rn.tex:516–522; Laplace Equation 장, Harmonic Functions 절, laplace.tex:121–135, 223–245; Fundamental Solutions 절, laplace.tex:596–619"
     checked: original
-    note: "출처는 단위구면의 넓이 2π^{n/2}/Γ(n/2)를, exp(−π|x|²)을 극좌표로 적분해 확인하라고 독자에게 맡긴다. 이 항목은 공의 부피의 점화식에서 얻는다. Harmonic Functions 절은 공 위의 적분을 반지름과 구면 적분의 반복적분으로 고쳐 쓰는 것을 증명 없이 쓴다."
+    note: "출처는 단위구면의 넓이 2π^{n/2}/Γ(n/2)를, exp(−π|x|²)을 극좌표로 적분해 확인하라고 독자에게 맡긴다. 이 항목은 공의 부피의 점화식에서 얻는다. Harmonic Functions 절은 공 위의 적분을 반지름과 구면 적분의 반복적분으로 고쳐 쓰는 것을 증명 없이 쓴다. Fundamental Solutions 절은 같은 식으로 기본해의 절댓값을 공 위에서 적분하며, n > 2 인 경우는 이 항목의 (3)에서 지수가 n − 2 인 거듭제곱의 적분이다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
     loc: "5.5절의 Second proof of Proposition 5.17 (p.153)"
     checked: original

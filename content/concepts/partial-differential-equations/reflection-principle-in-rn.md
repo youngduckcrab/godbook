@@ -11,9 +11,13 @@ requires: [harmonic-function-in-rn, kelvin-transform, open-set-in-metric-space, 
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Reflection Principle 절(label laplace_refl_pr), laplace.tex:3580–3670"
+    loc: "Reflection Principle 절(label laplace_refl_pr), laplace.tex:3580–3674"
     checked: original
     note: "출처의 정리가 (1)이다. 출처는 초평면 위의 점을 중심으로 하는 공에서 디리클레 문제의 해를 푸아송 적분으로 적고 그것이 초평면에서 0 임을 셈한다. 이 항목의 (1)은 초평면 위의 점에서 평균값 성질을 바로 확인하고, 출처와 비슷한 길은 (3)의 증명에 쓴다."
+  - ref: lebl-guide-complex-analysis
+    loc: "7.3.2소절 Schwarz reflection principle, Theorem 7.3.3 (p.186), Exercise 7.3.7 (p.187)"
+    checked: original
+    note: "Theorem 7.3.3 이 평면에서의 (1)이다. 홀함수로 늘린 함수가 실수축의 점에서 평균값 성질을 가진다는 것을 바로 확인하는 증명이 이 항목과 같다. Exercise 7.3.7 은 단위원에 대한 반사로, n = 2 일 때의 (3)을 원판 안쪽에서 바깥쪽으로 늘리는 꼴로 적은 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

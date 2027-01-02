@@ -11,13 +11,13 @@ requires: [integral-on-an-open-set, properties-of-integral-over-jordan-sets, met
 proof: full
 sources:
   - ref: lebl-basic-analysis-2
-    loc: "9.1절 Differentiation under the integral, Theorem 9.1.1 과 증명 (p.65–66), Exercise 9.1.5 (p.68), Exercise 9.1.8 (p.70)"
+    loc: "9.1절 Differentiation under the integral, Theorem 9.1.1 과 증명 (p.65–66), Exercise 9.1.2, Exercise 9.1.5 (p.68), Exercise 9.1.6, Exercise 9.1.7 (p.69), Exercise 9.1.8 (p.70)"
     checked: original
-    note: "출처의 정리는 닫힌 직사각형에서 연속이고 첫째 변수의 편도함수도 연속인 함수를 닫힌구간 위에서 적분하는 경우이다. 증명은 고른 연속과 평균값 정리로 차분몫이 고르게 수렴함을 보인다. 이 항목의 (4)는 적분하는 곳을 열린집합으로, 고른 연속을 국소적인 지배로 바꾼 것이다. Exercise 9.1.5 는 매개변수가 ℝⁿ 의 열린집합을 움직이는 꼴이고, Exercise 9.1.8 은 유계인 열린구간 위에서 f 와 편도함수가 유계이고 연속인 꼴이다."
+    note: "출처의 정리는 닫힌 직사각형에서 연속이고 첫째 변수의 편도함수도 연속인 함수를 닫힌구간 위에서 적분하는 경우이다. 증명은 고른 연속과 평균값 정리로 차분몫이 고르게 수렴함을 보인다. 이 항목의 (4)는 적분하는 곳을 열린집합으로, 고른 연속을 국소적인 지배로 바꾼 것이다. Exercise 9.1.5 는 매개변수가 ℝⁿ 의 열린집합을 움직이는 꼴이고, Exercise 9.1.8 은 유계인 열린구간 위에서 f 와 편도함수가 유계이고 연속인 꼴이다. Exercise 9.1.2 는 연속인 h 와 연속미분가능하고 콤팩트한 받침을 가진 g 로 h(y)g(x − y)를 적분한 함수가 미분가능하다는 것이며, 예시 '뛰는 함수를 매끄럽게 하기'와 같이 미분을 핵 쪽으로 옮긴다. Exercise 9.1.6 과 9.1.7 은 미분과 적분을 바꿀 수 없는 반례이고, 이 항목의 반례와 함수는 다르다."
   - ref: dionne-partial-differential-equations
-    loc: "Heat Equation 장, Cauchy Problem 절, One Dimensional Heat (Diffusion) Equation 소절, heat.tex:145–157; Higher Dimensional Heat Equation 소절, heat.tex:442–452"
+    loc: "Heat Equation 장, Cauchy Problem 절, One Dimensional Heat (Diffusion) Equation 소절, heat.tex:145–157; Higher Dimensional Heat Equation 소절, heat.tex:442–452; Laplace Equation 장, 반공간의 푸아송 적분이 조화라는 증명, laplace.tex:2230–2257"
     checked: original
-    note: "이 정리가 편미분방정식에서 쓰이는 모습이다. 출처는 핵 K(x − y, t)와 그 편도함수에 f(y)를 곱한 것을 t 가 0 에서 떨어져 있을 때 C|f(y)|로 누르고, 적분과 미분을 바꾸는 근거로 다른 책을 든다. 이 항목의 (3)은 그런 바꾸기를 편도함수의 목록 전체에 대하여 적은 것이다."
+    note: "이 정리가 편미분방정식에서 쓰이는 모습이다. 출처는 핵 K(x − y, t)와 그 편도함수에 f(y)를 곱한 것을 t 가 0 에서 떨어져 있을 때 C|f(y)|로 누르고, 적분과 미분을 바꾸는 근거로 다른 책을 든다. laplace.tex:2230–2257 도 반공간의 푸아송 핵의 편도함수를 x 가 유계이고 x_n 이 양수 a 와 b 사이일 때 하나의 적분가능한 함수로 누르고 같은 바꾸기를 한다. 이 항목의 (3)은 그런 바꾸기를 편도함수의 목록 전체에 대하여 적은 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,7 +11,7 @@ requires: [maximum-principle-for-elliptic-operators, open-ball, standard-inner-p
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Strong Maximum Principle 소절, elliptic.tex:6410–6700(강한 최대 원리, label ellStrongMaxA 와 ellStrongMaxB), 6702–6853(경계의 최댓점에서의 방향도함수, label dirDerMaxA 와 그다음 정리)"
+    loc: "Strong Maximum Principle 소절, 강한 최대 원리(label ellStrongMaxA) elliptic.tex:6463–6612, (label ellStrongMaxB) elliptic.tex:6621–6681, 경계의 최댓점에서의 방향도함수(label dirDerMaxA 와 그다음 정리) elliptic.tex:6703–6845"
     checked: original
     note: "출처의 연산자는 발산꼴이고 이계 항 앞에 음의 부호가 있어 부등호가 반대이다. 출처는 계수의 연속미분가능성과 영역의 경계가 두 번 연속미분가능하다는 것을 가정하고, 경계의 최댓점에서 바깥을 향하는 방향의 미분계수가 양수라고 적는다. 이 항목은 계수의 유계만 쓰고 미분계수가 있다고 가정하지 않는다. 같은 지수함수를 견주는 함수로 쓴다. 출처는 강한 최대 원리를 먼저 증명하고 같은 논법을 되풀이하며, 이 항목은 경계점의 보조정리에서 강한 최대 원리를 끌어낸다."
   - ref: fernandez-real-ros-oton-elliptic-regularity

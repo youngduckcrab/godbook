@@ -11,11 +11,11 @@ requires: [open-set-in-metric-space, interior-and-closure, boundary, second-part
 proof: full
 sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "2.3절의 The maximum principle, Proposition 2.24(pp.48–49), Lemma 2.25(p.49)"
+    loc: "2.3절의 The maximum principle, Proposition 2.24(pp.48–49), Lemma 2.25(p.49); 1.2절의 Lemma 1.14(p.15)"
     checked: original
-    note: "Proposition 2.24 는 일차 항과 영차 항이 없는 연산자에 대한 (1)이다. 먼저 부등호가 순부등호일 때 안쪽 최댓점의 헤세 행렬로 모순을 얻고, 첫째 좌표의 지수함수의 작은 배수를 더해 일반 경우로 넘어가는 증명이 이 항목과 같다. Lemma 2.25 는 (3)에 해당하며, 상수가 영역의 지름과 타원성의 상수로 정해진다고만 적는다."
+    note: "Proposition 2.24 는 일차 항과 영차 항이 없는 연산자에 대한 (1)이다. 먼저 부등호가 순부등호일 때 안쪽 최댓점의 헤세 행렬로 모순을 얻고, 첫째 좌표의 지수함수의 작은 배수를 더해 일반 경우로 넘어가는 증명이 이 항목과 같다. Lemma 2.25 는 (3)에 해당하며, 상수가 영역의 지름과 타원성의 상수로 정해진다고만 적는다. Lemma 1.14 는 라플라시안의 경우의 같은 어림을 첫째 좌표의 이차식을 견주는 함수로 써서 보인다."
   - ref: dionne-partial-differential-equations
-    loc: "Maximum Principle 절, 반정부호 행렬의 곱의 대각합에 관한 명제, elliptic.tex:6424–6457; 영차 항이 있는 연산자의 해의 유일성, elliptic.tex:6686–6700"
+    loc: "Strong Maximum Principle 소절, 반정부호 행렬의 곱의 대각합에 관한 명제, elliptic.tex:6425–6458; 영차 항이 있는 연산자의 해의 유일성, elliptic.tex:6686–6699"
     checked: original
     note: "대각합의 명제와 증명이 (1)의 증명에 쓴 것과 같다. 출처의 연산자는 발산꼴이고 이계 항 앞에 음의 부호가 있으므로 부등호가 이 항목과 반대이며, 출처에서 영차 항의 계수가 0 이상이라는 것이 이 항목의 c ≤ 0 이다. 출처는 계수의 연속미분가능성과 영역의 경계의 매끄러움을 가정하고, 유일성을 강한 최대 원리에서 끌어낸다."
 status: reviewed

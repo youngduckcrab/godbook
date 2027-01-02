@@ -10,9 +10,9 @@ summary: "경계의 점마다 그 둘레에서 매끄러운 함수의 부호로 
 requires: [classical-solvability-of-the-poisson-problem, smooth-map-on-a-subset, smooth-bump-functions, vector-fields-and-forms, euclidean-metric-on-rn, standard-inner-product, norm-in-inner-product-space, open-ball, open-set-in-metric-space, interior-and-closure, boundary, boundary-closure-and-cluster-points, compact-space, heine-borel-in-rn, abstract-manifold-with-boundary, integral-of-a-form-on-a-manifold, jordan-measurable-set, jordan-measurable-set-operations, set-of-content-zero, second-order-taylor-theorem-in-rn, hessian-matrix, chain-rule, boundary-continuity-by-barriers, connected-component, polygonal-connectedness-of-open-sets, continuous-image-of-connected, connected-subsets-of-reals, least-upper-bound-property]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Note on the Integration on Manifolds, potential.tex:1068–1116; Lemma 의 증명 안의 바깥 공, laplace.tex:4065–4075"
+    loc: "Note on the Integration on Manifolds 소절, potential.tex:1105–1148; Tubular Neighbourhood Theorem, potential.tex:638–659; Perron’s Method 절, 장벽 조건의 정의 뒤의 문단, laplace.tex:4065–4074; Strong Maximum Principle 소절, 안쪽에서 닿는 공, elliptic.tex:6727–6730"
     checked: original
-    note: "출처는 경계가 C² 인 유계 열린집합을 쓰고, 경계를 접평면 위의 C² 함수의 그래프로 덮는 유한 개의 차트를 고른다. 이 항목은 경계를 C^∞ 로 좁히고 그래프 대신 부호로 안팎을 가르는 함수로 정의한다. laplace.tex:4065–4072 는 경계의 점마다 바깥에서 닿는 작은 공이 있다는 것을 적고 증명은 다음 장의 보조정리에 맡긴다. 여기 (4)는 반지름을 점에 따르지 않게 잡고 테일러 정리로 증명한다."
+    note: "출처는 경계가 C² 인 유계 열린집합을 쓰고, 경계를 접평면 위의 C² 함수의 그래프로 덮는 유한 개의 차트를 고른다. 이 항목은 경계를 C^∞ 로 좁히고 그래프 대신 부호로 안팎을 가르는 함수로 정의한다. laplace.tex:4065–4074 는 경계의 점마다 바깥에서 닿는 작은 공이 있다는 것을 적고 증명은 각주에서 potential.tex:2985 의 보조정리에 맡긴다. elliptic.tex:6727–6730 은 경계가 C² 이면 경계점에서 닿는 공이 영역 안에 있다고 적는다. Tubular Neighbourhood Theorem 은 법선을 따라 일정한 거리까지 나아간 점들이 경계의 둘레를 이룬다는 것이고 증명은 다른 책에 맡긴다. 여기 (4)는 반지름을 점에 따르지 않게 잡고 테일러 정리로 증명한다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
     loc: "1.2절, Lemma 1.15 앞의 문단 (p.16); Notation, Domains (p.221)"
     checked: original

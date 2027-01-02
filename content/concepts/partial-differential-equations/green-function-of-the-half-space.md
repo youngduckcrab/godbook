@@ -11,9 +11,13 @@ requires: [fundamental-solution-of-the-laplacian, newtonian-potential-of-bounded
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "반공간의 그린 함수와 푸아송 적분 laplace.tex:1995–2430, 경계값이 거듭제곱 적분가능하거나 유계 연속함수일 때의 정리(label laplace_half_plane_proof) laplace.tex:2164 이하, 유계인 해의 유일성에 관한 언급 laplace.tex:2300–2308, 무한대에서 0 인 해의 유일성 laplace.tex:2311 이하"
+    loc: "Dirichlet Problem on the Half Space 소절, 그린 함수 laplace.tex:1995–2057, 오른쪽이 f 인 문제 laplace.tex:2061–2068, 핵의 적분 laplace.tex:2135–2162, 경계값이 거듭제곱 적분가능하거나 유계 연속함수일 때의 정리(label laplace_half_plane_proof) laplace.tex:2164–2297, 유계인 해의 유일성에 관한 Remark laplace.tex:2299–2309, 무한대에서 0 인 해의 유일성 laplace.tex:2311–2428"
     checked: original
-    note: "출처는 유계인 해가 하나뿐이라는 것을 언급으로만 적고, 무한대에서 0 으로 가는 해의 유일성을 증명한다. 이 항목은 유계인 해의 유일성을 홀수 반사와 리우빌의 정리로 증명한다. 핵의 적분이 1 이라는 계산은 구면 위의 평균의 그래프 공식에 맞추어 고쳤다."
+    note: "출처는 유계인 해가 하나뿐이라는 것을 언급으로만 적고, 무한대에서 0 으로 가는 해의 유일성을 증명한다. 같은 Remark 는 해에 x_n 의 상수배를 더한 것도 해라고 적으며 (4)가 이것에 해당한다. f 가 적분가능하고 콤팩트한 받침을 가질 때의 (5)의 꼴은 독자에게 맡긴다. 이 항목은 유계인 해의 유일성을 홀수 반사와 리우빌의 정리로 증명한다. 핵의 적분이 1 이라는 것을 출처는 극좌표와 베타함수로 셈하고, 이 항목은 극좌표와 구면 위의 평균의 그래프 공식으로 셈한다."
+  - ref: lebl-guide-complex-analysis
+    loc: "7.2.1소절 The Dirichlet problem in a disc and the Poisson kernel, Exercise 7.2.5, Exercise 7.2.6 (p.176); 7.3.2소절 Schwarz reflection principle, Exercise 7.3.6, Exercise 7.3.9 (p.187)"
+    checked: original
+    note: "상반평면의 경우를 연습문제로 둔다. 7.2.6 은 유계이고 연속인 경계값의 푸아송 적분이 조화이고 경계까지 연속이라는 것, 7.3.6 은 유계인 해가 하나뿐이라는 것이고 n = 2 일 때의 (3)이다. 7.2.5 는 유계를 빼면 해가 하나가 아니라는 것이며, 7.3.9 는 경계에서 0 이고 안에서 양수인 조화함수가 높이의 상수배라는 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

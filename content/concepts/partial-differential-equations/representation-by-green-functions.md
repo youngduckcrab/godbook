@@ -11,9 +11,9 @@ requires: [green-function-of-a-bounded-domain, fundamental-solution-of-the-lapla
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "대칭성(label GxyGyx) laplace.tex:1307 이하, 적분 표현(label laplace_dirichlet1) laplace.tex:1596 이하, 경계값의 식(label laplace_dirichlet2) laplace.tex:1747 이하"
+    loc: "Green’s Functions 절, 대칭성(label GxyGyx) laplace.tex:1307–1587, 적분 표현(label laplace_dirichlet1) laplace.tex:1596–1704, 경계값의 식(label laplace_dirichlet2) laplace.tex:1747–1767 과 그 뒤의 계산 1769–1945; Existence of Green’s Functions 절, 경계값의 식의 증명 elliptic.tex:6337–6388"
     checked: original
-    note: "출처는 두 극의 둘레에서 작은 공을 떼어 내고 그린 항등식을 써서 대칭성을 얻는다. 이 항목은 극을 매끄러운 방사형 밀도로 번지게 한 뒤 약한 꼴의 대칭성을 쓰므로, 적분 표현과 대칭성에는 경계의 매끄러움이 필요하지 않다. 경계값의 식은 그린 함수가 경계까지 한 번 연속미분가능하다고 가정하고 적었다."
+    note: "출처는 두 극의 둘레에서 작은 공을 떼어 내고 그린 항등식을 써서 대칭성을 얻는다. 경계값의 식은 해가 C¹(Ω̄)에 들 때 laplace.tex 에서 셈하고, 경계값이 연속이기만 한 경우는 elliptic.tex 에서 다항식으로 고르게 어림해 증명한다. 이 항목은 극을 매끄러운 방사형 밀도로 번지게 한 뒤 약한 꼴의 대칭성을 쓰므로, 적분 표현과 대칭성에는 경계의 매끄러움이 필요하지 않다. 이 항목의 경계값의 식은 그린 함수가 경계까지 한 번 연속미분가능하다고 가정하고 적었다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

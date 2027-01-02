@@ -11,13 +11,17 @@ requires: [standard-inner-product, norm-in-inner-product-space, open-ball, harmo
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Layer Potentials 절, 뒤집기와 Kelvin Transform 의 정의, potential.tex:188–302; 무한대에서 조화인 함수의 조건, potential.tex:407–482(label pot_infty_u); 법선도함수의 크기, potential.tex:488–601(label pot_infty_ddu)"
+    loc: "Layer Potentials 절, 뒤집기와 Kelvin Transform 의 정의, potential.tex:188–299; 무한대에서 조화인 함수의 조건, potential.tex:407–481(label pot_infty_u); 법선도함수의 크기, potential.tex:487–600(label pot_infty_ddu)"
     checked: original
     note: "출처는 반지름이 1 인 구면만 쓴다. (2)의 식에서 R = 1 인 것을 출처는 일반 좌표변환에서의 라플라시안의 식으로 얻고, 이 항목은 바로 미분한다. 출처는 켈빈 변환이 원점에서 제거가능 특이점을 가질 때 무한대에서 조화(harmonic at infinity)라고 하며, 이 항목은 같은 것을 무한대에서 정칙이라 한다. 동치 조건도 (3)의 것과 같다. 출처는 바깥쪽 법선도함수의 크기를 구면조화함수의 급수로 어림하고, (4)는 늘린 함수가 원점 둘레에서 연속미분가능하다는 것으로 그래디언트 전체를 어림한다."
   - ref: dionne-partial-differential-equations
-    loc: "공의 그린 함수를 만드는 곳의 구면에 대한 반사점, laplace.tex:2455–2545"
+    loc: "공의 그린 함수를 만드는 곳의 구면에 대한 반사점, laplace.tex:2454–2546"
     checked: original
     note: "출처는 단위 공의 그린 함수의 둘째 항을 반사점으로 적는다. (6)은 그 식과 반공간의 식이 뒤집기로 서로 옮겨진다는 것이다."
+  - ref: lebl-guide-complex-analysis
+    loc: "7.1.1소절 Real and imaginary parts of holomorphic functions, Exercise 7.1.5 (p.168)"
+    checked: original
+    note: "단위원판의 조화함수 f 에 대하여 f(z/|z|²) 가 원판 밖에서 조화임을 보이라는 문제이다. n = 2, R = 1 일 때의 켈빈 변환이고, 이때에는 거리의 거듭제곱이 곱해지지 않는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

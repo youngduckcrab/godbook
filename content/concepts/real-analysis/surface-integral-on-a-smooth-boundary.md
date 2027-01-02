@@ -10,7 +10,7 @@ summary: "경계가 매끄러운 유계 열린집합의 경계 위에서 연속�
 requires: [bounded-domain-with-smooth-boundary, abstract-manifold-with-boundary, abstract-oriented-manifold, integral-of-a-form-on-a-manifold, riemannian-volume-form, smooth-map-on-a-subset, smooth-bump-functions, vector-fields-and-forms, integral-on-an-open-set, integral-over-a-jordan-measurable-set, properties-of-integral-over-jordan-sets, jordan-measurable-set, jordan-measurable-set-operations, iterated-integrals-on-open-sets, change-of-variables-on-open-sets, rn-identifications-and-concatenation, classical-and-weak-solutions, square-integrable-functions-on-an-open-set, stone-weierstrass-theorem, extension-from-a-dense-subspace, space-of-bounded-functions-is-banach, dense-subset, heine-borel-in-rn, compact-space, mean-value-inequality, cauchy-schwarz-inequality, fundamental-theorem-of-calculus-second-form, spherical-mean-in-rn, divergence-theorem-on-balls-in-rn, volume-of-the-n-ball, distance-to-a-set, orthogonal-matrix]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Note on the Integration on Manifolds, potential.tex:1042–1071, 1073–1099"
+    loc: "Note on the Integration on Manifolds 소절, potential.tex:989–1075(단위분할), 1077–1103(적분의 정의), 1105–1148(경계의 차트)"
     checked: original
     note: "출처는 콤팩트한 받침을 갖는 연속함수의 면적분을 단위분할과 차트로 정의하고, 적분이 차트와 단위분할에 따르지 않는다는 것을 증명 없이 적는다. 경계의 차트로는 접평면 위의 그래프를 쓴다. 이 항목은 이미 증명한 다양체 위의 적분으로 매끄러운 함수의 적분을 정하고 연속함수로 늘리므로 정의의 길이 다르다. 값을 그래프 위에서 계산하는 식은 (5)이다."
 status: reviewed

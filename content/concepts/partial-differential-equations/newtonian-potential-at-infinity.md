@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "출처의 Proposition 1.19 는 지수 γ > 0 으로 커지는 조화함수가 차수가 γ 를 넘지 않는 다항식이라고 적는다. (4)가 같은 진술이고 지수 0 도 넣었다. 출처와 같이 안쪽 어림을 반지름이 커지는 공에 쓴다."
   - ref: dionne-partial-differential-equations
-    loc: "리우빌 정리, laplace.tex:349–385; Fundamental Solutions 절, 770–857"
+    loc: "리우빌 정리, laplace.tex:349–409; Fundamental Solutions 절, laplace.tex:770–857; Legendre Polynomials 절, 생성급수, special_functions.tex:1136–1141"
     checked: original
-    note: "출처는 유계인 조화함수가 상수라는 정리와, 합성곱이 초함수의 뜻의 해라는 정리를 적는다. (2)는 이 둘을 고전적 해에서 합치고 차원마다 무한대의 조건을 나눈 것이다."
+    note: "출처는 유계인 조화함수가 상수라는 정리와, 합성곱이 초함수의 뜻의 해라는 정리를 적는다. (2)는 이 둘을 고전적 해에서 합치고 차원마다 무한대의 조건을 나눈 것이다. 르장드르 다항식의 생성급수는 증명 없이 적혀 있고, (3)의 다중극 전개가 이 급수를 쓴다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

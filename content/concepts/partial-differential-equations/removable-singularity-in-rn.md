@@ -11,9 +11,13 @@ requires: [harmonic-function-in-rn, fundamental-solution-of-the-laplacian, open-
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Layer Potentials 절, 한 점에서의 제거가능 특이점에 관한 보조정리(label lem_PotInftyU), potential.tex:303–405"
+    loc: "Layer Potentials 절, 한 점에서의 제거가능 특이점에 관한 보조정리(label lem_PotInftyU), potential.tex:305–405"
     checked: original
-    note: "출처의 보조정리가 (1)이고 작은 차수의 조건도 같다. 증명도 공의 디리클레 문제의 해를 빼고 기본해의 작은 배수와 견주는 같은 길이다. 출처는 작은 공 위에서 디리클레 문제의 해를 누를 때 그 절댓값의 최솟값을 쓰지만, 필요한 것은 유계라는 사실이고 이 항목은 그것을 쓴다."
+    note: "출처의 보조정리가 (1)이고 작은 차수의 조건도 같다. 증명도 공의 디리클레 문제의 해를 빼고 기본해의 작은 배수와 견주는 같은 길이다. 출처는 디리클레 문제의 해 w 를 누를 때 닫힌 공에서 |w| 의 최솟값 m 을 쓰고(367행), 이 항목은 그 해가 유계라는 것을 쓴다."
+  - ref: lebl-guide-complex-analysis
+    loc: "7.2.2소절, Exercise 7.2.13 (p.178); 7.3.1소절 Isolated singularities, Theorem 7.3.1 (pp.183–184), Exercise 7.3.2 (p.185)"
+    checked: original
+    note: "Theorem 7.3.1 이 n = 2 일 때의 (1)이고, 원판의 디리클레 문제의 해를 빼고 로그의 작은 배수와 견주는 증명도 같다. 그 앞의 글은 log|z| 를 이 조건이 가장 좋다는 예로 들며 (3)이 이것이다. Exercise 7.2.13 은 그 점까지 연속인 경우이다. Exercise 7.3.2 는 중심을 뺀 원판에서 디리클레 문제가 풀리지 않을 수 있음을 보이라는 것이고, 반례 '중심에서 다른 값을 요구하는 문제'와 같은 대상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,13 +11,13 @@ requires: [spherical-mean-in-rn, polar-coordinates-in-rn, integral-on-an-open-se
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Laplace Equation 장, Harmonic Functions 절, laplace.tex:137–179, 272–306; Maximum Principle 절, laplace.tex:436–450; Wave Equation in ℝⁿ 장, Higher Odd Dimensional Spaces 소절, wave_equ_Rn.tex:575–624"
+    loc: "Laplace Equation 장, Harmonic Functions 절, laplace.tex:137–179, 183–187, 276–307; Maximum Principle 절, laplace.tex:437–480; Wave Equation in ℝⁿ 장, Higher Odd Dimensional Spaces 소절, wave_equ_Rn.tex:575–625"
     checked: original
-    note: "출처는 일반 영역의 발산 정리를 받아들이고, 구면 평균을 반지름으로 미분하여 평균값 성질과 그 역, 라플라시안이 0 이상인 것과 평균값 부등식의 관계를 얻는다. 이 항목은 공 위의 발산 정리를 반지름 방향의 잘라내는 함수로 직접 증명하고 나머지는 같은 길로 간다. 다르부 방정식의 증명도 출처와 같이 r^{n−1}과 구면 평균의 도함수의 곱을 공 위의 적분으로 쓰고 미분한다. 출처의 진술에는 반지름이 0 인 경우의 값이 따로 적혀 있지 않다."
+    note: "출처는 일반 영역의 발산 정리를 받아들이고, 구면 평균을 반지름으로 미분하여 평균값 성질과 그 역, 라플라시안이 0 이상인 것과 평균값 부등식의 관계를 얻는다. 이 항목은 공 위의 발산 정리를 반지름 방향의 잘라내는 함수로 직접 증명하고 나머지는 같은 길로 간다. 다르부 방정식의 증명도 출처와 같이 r^{n−1}과 구면 평균의 도함수의 곱을 공 위의 적분으로 쓰고 미분한다. 출처의 다르부 방정식의 명제는 r ≠ 0 인지를 따로 나누지 않고 식을 적으며, 이 항목은 r = 0 에서의 도함수의 값을 (4)의 (iii)으로 나누어 적는다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.2절 (1.12) (p.10), (1.19)와 그 역 (p.16)"
+    loc: "1.2절 (1.11), (1.12) (p.10), (1.19)와 그 역 (p.16), (1.20) (p.17)"
     checked: original
-    note: "공의 경계 위의 평균을 반지름으로 미분한 것이 공 위의 라플라시안의 평균에 r/n 을 곱한 것이라는 식 (1.12)와, 두 번 연속미분가능한 함수가 평균값 성질을 가지면 조화함수라는 말이 있다."
+    note: "공의 경계 위의 평균을 반지름으로 미분한 것이 공 위의 라플라시안의 평균에 r/n 을 곱한 것이라는 식 (1.12)와, 두 번 연속미분가능한 함수가 평균값 성질을 가지면 조화함수라는 말이 있다. (1.20)은 라플라시안이 0 이하인 함수의 공 위의 평균이 반지름에 대하여 늘지 않고 0 이상이면 줄지 않는다는 것이며, (3)의 (ii)와 같은 내용을 약한 뜻의 라플라시안으로 적은 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

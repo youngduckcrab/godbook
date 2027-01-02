@@ -11,9 +11,17 @@ requires: [green-function-of-a-ball, representation-by-green-functions, spherica
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "공의 디리클레 문제(label laplace_exist_ball, laplaceLexistBall) laplace.tex:2700–3036, 평균값 성질의 역 laplace.tex:183 이하, 조화함수의 고른 극한 laplace.tex:309 이하"
+    loc: "Dirichlet Problem in a Ball 소절, 공의 디리클레 문제(label laplace_exist_ball, laplaceLexistBall) laplace.tex:2700–3031, 핵의 적분이 1 이라는 보조정리 laplace.tex:2777–2821; Harmonic Functions 절, 평균값 성질의 역 laplace.tex:183–307, 조화함수의 고른 극한 laplace.tex:309–343"
     checked: original
-    note: "출처는 구면 위의 넓이 적분으로 적는다. 이 항목은 구면 위의 평균으로 적으므로 핵에 들어가는 상수가 다르다. 핵의 평균이 1 이라는 것은 회전에 대해 변하지 않는 조화함수가 상수라는 것으로 보였다."
+    note: "출처는 구면 위의 넓이 적분으로 적는다. 이 항목은 구면 위의 평균으로 적으므로 핵에 들어가는 상수가 다르다. 핵의 적분이 1 이라는 것을 출처는 핵의 대칭과 평균값 성질로 보이고, 이 항목은 회전에 대해 변하지 않는 조화함수가 상수라는 것으로 보인다."
+  - ref: fernandez-real-ros-oton-elliptic-regularity
+    loc: "1.2절 Poisson kernel and fundamental solution, 식 (1.15) (p.13), Corollary 1.12 와 식 (1.16) (p.14)"
+    checked: original
+    note: "공의 푸아송 적분을 증명 없이 적고, 상수는 차원으로 정해지는 양수 c_n 으로 둔다. 중심의 값으로 평균값 성질을, 핵을 미분하여 안쪽의 도함수 어림을 얻는다. 이 항목의 (3)은 중심에서 일계 편도함수의 상수를 적은 것이다."
+  - ref: lebl-guide-complex-analysis
+    loc: "7.2.1소절 The Dirichlet problem in a disc and the Poisson kernel, Theorem 7.2.3 (pp.172–174), Corollary 7.2.4 (p.174); 7.2.2소절, Theorem 7.2.5 (p.177), Theorem 7.2.6 (p.178), Exercise 7.2.18 (p.179)"
+    checked: original
+    note: "평면의 경우이다. Corollary 7.2.4 가 n = 2 일 때의 (2), Theorem 7.2.5 가 (4), Theorem 7.2.6 이 (5)의 앞부분이다. 평균값 성질의 역은 푸아송 적분과의 차가 최대를 가지는 점 가운데 중심에서 가장 먼 점을 보는 같은 길로 증명한다. Exercise 7.2.18 은 닫힌 원판까지 연속인 함수이면 점마다 반지름 하나의 평균값 성질로도 조화라는 것이고, 반례 '반지름 하나에서만 평균값 성질이 성립하는 함수'는 직선 전체에서 정해진 함수이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

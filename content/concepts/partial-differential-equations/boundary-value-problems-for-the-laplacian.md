@@ -10,11 +10,11 @@ summary: 경계가 매끄러운 유계 열린집합에서 푸아송 방정식의
 requires: [divergence-theorem-on-smooth-domains, surface-integral-on-a-smooth-boundary, bounded-domain-with-smooth-boundary, maximum-principle-on-a-compact-set, zero-derivative-on-connected-open-set, connected-component, integral-on-an-open-set, steady-state-models, vector-fields-and-forms, interior-and-closure, harmonic-function-in-rn, neumann-problem-in-weak-form]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Laplace Equation 장의 첫머리의 문단 Dirichlet, Neumann, Mixed, Robin Boundary Conditions, laplace.tex:18–46"
+    loc: "Laplace Equation 장의 첫머리의 문단 Dirichlet, Neumann, Mixed, Robin Boundary Conditions, laplace.tex:14–45; Uniqueness Theorem 과 증명, laplace.tex:549–572"
     checked: original
-    note: "네 가지 경계 조건을 정하는 곳이다. 로뱅 조건을 상수 α 로 ∂_ν u + α(u − u₀) = 0 이라 적고 뉴턴의 법칙으로 설명한다. 이 항목은 계수를 경계 위의 연속함수 β 로 두고 오른쪽을 g 로 쓴다."
+    note: "14–45행은 네 가지 경계 조건을 정하는 곳이다. 로뱅 조건을 상수 α 로 ∂_ν u + α(u − u₀) = 0 이라 적고 뉴턴의 법칙으로 설명한다. 이 항목은 계수를 경계 위의 연속함수 β 로 두고 오른쪽을 g 로 쓴다. 549–572행의 유일성 정리는 폐포에서 연속이고 안에서 조화인 두 함수의 차에 최대 원리를 쓴 것이고 (1)에 해당한다."
   - ref: dionne-partial-differential-equations
-    loc: "퍼텐셜을 다루는 장의 문단 Problem N1, potential.tex:629–727, 절 Necessary condition for the Neumann Problem, Proposition 의 첫째 항목과 증명, potential.tex:876–922"
+    loc: "Layer Potentials 절, 해의 공간 C_ν(Ω)의 정의, potential.tex:39–49; Problem N1 소절, potential.tex:629–719; Necessary condition for the Neumann Problem 소절, Proposition 의 첫째 항목과 증명, potential.tex:875–918"
     checked: original
     note: "조화함수의 노이만 문제에서 해의 차가 연결 성분마다 상수라는 것과 성분마다 자료의 적분이 0 이어야 한다는 것을, 경계를 안쪽으로 평행하게 옮긴 영역에서 그린 항등식을 쓰고 극한을 잡아 보인다. 이 항목은 원천 f 가 있는 경우로 적고, 경계까지의 그린 항등식을 바로 쓴다. 원문의 해는 법선 방향의 극한이 고르게 있는 함수이고 이 항목의 해는 C¹(Ω̄) 의 함수이다."
 status: reviewed
