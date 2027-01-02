@@ -1,0 +1,26 @@
+// f(u) = u(1 − u)(1 + νu), r = f′(0) = 1. 위: 가장 느린 빠르기 c*(ν). 아래: 빠르기 c = c* + e 인 진행파의 −φ′/φ 를 높이 φ 에 대하여. 방정식 dq/d(ln φ) = c − f/(φq) − q 를 높이 1 에서 아래로 푼다.
+import { view, line, path, circle, dot, math, text, claim, near } from '../lib/fig.mjs';
+const cs = (n) => (n <= 2 ? 2 : Math.sqrt(n / 2) + Math.sqrt(2 / n)); const kap = (c) => { const q = Math.sqrt(Math.max(0, c * c - 4)); return [(c - q) / 2, (c + q) / 2]; };
+const tail = (n, e) => { const c = cs(n) + e; if (e < 1e-9 && n >= 2) { const b = Math.sqrt(n / 2); return Array.from({ length: 101 }, (_, i) => [1 - i / 100, (b * i) / 100]); } // 식으로 적는 진행파
+  const d = 1e-3; const m = (Math.sqrt(c * c + 4 * (1 + n)) - c) / 2; let s = Math.log(1 - d); let q = (m * d) / (1 - d); const out = [[1, 0], [1 - d, q]]; const g = (t, y) => { const u = Math.exp(t); return c - ((1 - u) * (1 + n * u)) / y - y; }; while (s > -16) { const h = -Math.min(0.04, -0.05 * s); const a = g(s, q); const b = g(s + h / 2, q + (h / 2) * a); const k = g(s + h / 2, q + (h / 2) * b); const w = g(s + h, q + h * k); q += (h / 6) * (a + 2 * b + 2 * k + w); s += h; out.push([Math.exp(s), q]); } return out; };
+const num = (x, d = 3) => x.toFixed(d);
+export default {
+  height: 448,
+  controls: [{ name: 'n', label: '모여 있을 때의 이득 ν', min: -0.5, max: 10, step: 0.5, value: 8 }, { name: 'e', label: '더한 빠르기 c − c*', min: 0, max: 1, step: 0.1, value: 0.5 }],
+  check() {
+    // c* 를 따로 찾는다: 1 에서 끝나는 해를 높이 0 쪽으로 쏘아 0 에 기울기를 가진 채 닿는지로 가르는 이분법
+    const hits = (n, c) => { const m = (Math.sqrt(c * c + 4 * (1 + n)) - c) / 2; let y = [1 - 1e-4, 1e-4 * m]; const V = ([u, p]) => [-p, u * (1 - u) * (1 + n * u) - c * p]; for (let i = 0; i < 3000; i++) { const h = 0.02; const a = V(y); const w = V([y[0] + h * a[0] / 2, y[1] + h * a[1] / 2]); y = [y[0] + h * w[0], y[1] + h * w[1]]; if (y[0] < -1e-12) return true; if (y[0] < 1e-11) return false; } return false; };
+    for (const n of [3, 5, 8, 10]) { let lo = 1.5; let hi = 4; for (let i = 0; i < 16; i++) { const c = (lo + hi) / 2; if (hits(n, c)) lo = c; else hi = c; } claim(near(hi, cs(n), 4e-3), `c* (ν = ${n}): ${hi}`); } claim(hits(1.5, 1.8) && !hits(1.5, 2.01) && !hits(2, 2.01) && hits(0, 1.8), 'ν ≤ 2 이면 c* = 2');
+    claim(near(cs(8), 2.5) && near(cs(50), 5.2) && near(cs(2), 2), '예시의 빠르기'); claim(near(kap(3)[0], 0.382, 1e-3) && near(kap(2.5)[1], 2) && near(kap(2.5)[0], 0.5), '예시의 꼬리');
+    for (const [n, e] of [[8, 0.5], [8, 0.1], [0, 0.5], [2, 0.3], [5, 1], [10, 0.2], [-0.5, 1]]) { const t = tail(n, e); claim(near(t[t.length - 1][1], kap(cs(n) + e)[0], 0.02), `꼬리 κ₋ (ν = ${n}, e = ${e}): ${t[t.length - 1][1]}`); } for (const n of [3, 8, 10]) claim(near(tail(n, 0)[100][1], kap(cs(n))[1], 1e-9), '꼬리 κ₊'); for (const n of [-0.5, 1, 1.5]) { const q = tail(n, 0); claim(near(q[q.length - 1][1], 1, 0.09) && q[q.length - 1][1] < 1, '끌린 진행파의 꼬리'); }
+  },
+  draw({ n, e }) {
+    const v = view({ x: [-1, 10.4], y: [1.5, 4.4], left: 30, width: 316, top: 32, ky: 42 }); const w = view({ x: [0, 1], y: [0, 4.2], left: 30, width: 316, top: 230, ky: 33 }); const P = v.P; const Q = w.P; const o = { 'text-anchor': 'start' }; const end = { 'text-anchor': 'end' }; const c = cs(n) + e; const [a, b] = kap(c); const pulled = n <= 2; const slow = e < 1e-9;
+    const cu = []; for (let x = 2; x <= 10.4001; x += 0.14) cu.push(P([x, cs(x)])); let s = path([P([-1, 2]), ...cu, P([10.4, 4.4]), P([-1, 4.4])], 'f1 none', true) + line(P([-1, 2]), P([10.4, 2]), 's0 thin dash') + line(P([2, 1.5]), P([2, 2]), 'sm dash') + path([P([-1, 2]), ...cu], 's1 thick') + line(P([-1, 1.5]), P([10.4, 1.5]), 'sm') + line(P([-1, 1.5]), P([-1, 4.4]), 'sm') + line(P([n, cs(n)]), P([n, c]), 's2 thin') + dot(P([n, c]), 'p2', 5);
+    for (const x of [-1, 0, 2, 4, 6, 8]) s += text([v.X(x), v.Y(1.5) + 16], String(x).replace('-', '−')); for (const y of [2, 3, 4]) s += text([24, v.Y(y) + 4], String(y), end); s += math([v.X(10.4) - 4, v.Y(1.5) + 16], 'ν') + math([14, v.Y(2.5) + 4], 'c') + text(P([1.6, 4.05]), '진행파가 있는 빠르기', { 'text-anchor': 'middle' });
+    s += line(Q([0, 0]), Q([1, 0]), 'sm') + line(Q([0, 0]), Q([0, 4.2]), 'sm') + path(tail(n, e).map(Q), 's2 thick'); const same = Math.abs(a - b) < 1e-9; const up = slow || same; s += circle(Q([0, a]), 4.5, 's3 hole') + circle(Q([0, b]), 4.5, 's3 hole') + dot(Q([0, up ? b : a]), 'p3', 5); for (const y of [0, 2, 4]) s += text([20, w.Y(y) + 4], String(y), end); s += text([w.X(0), w.Y(0) + 16], '0') + text([w.X(1), w.Y(0) + 16], '1') + text([w.X(0.8), w.Y(0) + 16], '높이 φ');
+    const close = (b - a) * 33 < 16; s += same ? text([w.X(0) + 10, w.Y(1) - 8], '1', o) : math([w.X(0) + 20, w.Y(b) - 5 - (close ? 3 : 0)], 'κ_+') + math([w.X(0) + 20, Math.min(w.Y(a) + 7, w.Y(0) - 5)], 'κ_−');
+    return s + line([14, 14], [34, 14], 's1 thick') + text([39, 18], '가장 느린 빠르기 c*', o) + line([176, 14], [196, 14], 's0 dash') + text([201, 18], '2√r = 2', o) + line([14, 212], [34, 212], 's2 thick') + text([39, 216], '빠르기 c인 진행파의 −φ′/φ', o) + dot([222, 212], 'p3', 5) + text([232, 216], '꼬리의 극한', o)
+      + text([180, 406], `c* ≈ ${num(cs(n))}: ${pulled ? `끌린 진행파${n <= 1 ? ' (KPP형)' : ' (KPP형은 아니다)'}` : '밀린 진행파'}`) + text([180, 430], slow ? `c = c*: 꼬리 −φ′/φ → ${same ? '1 (두 근이 같다)' : `κ₊ ≈ ${num(b)}`}` : `c ≈ ${num(c)} > c*: 꼬리 −φ′/φ → κ₋ ≈ ${num(a)}`);
+  },
+};
