@@ -11,7 +11,7 @@
 - **𝐋²([a, b]) 는 적분 내적을 준 연속함수의 공간의 완비화**이다(`square-integral-completion`). 그 원소를 함수라 부르지 않고 점에서의 값을 쓰지 않는다. 르베그 제곱적분가능한 함수의 공간과 같다고 쓰지 않는다. 측도공간의 L² 는 없다.
 - **일반 노름에는 늘 아래첨자를 붙인다**(‖x‖_X, ‖f‖_∞, ‖x‖_{ℓ^p}, ‖T‖_op). 첨자 없는 ‖x‖ 는 내적이 정하는 노름뿐이다(선형대수 3 의 약속 그대로).
 - **쓰지 않는 말과 기호**: 쌍대공간의 기호 X* 와 X′(𝓛(X, 𝕂) 로 쓴다), 스펙트럼의 σ(T)(Sp(T) 로 쓴다), 약한 수렴의 화살표, L² 의 원소를 가리키는 "함수". 약하게 수렴하는 수열이 유계라는 것은 8단원 `weakly-convergent-sequences-are-bounded` (3)이므로 5–7단원에서는 유계를 가정으로 적었다. "무한집합 I 이면 ℓ^p(I) ≠ ℓ^q(I)"(p, q < ∞)라고 쓰지 않는다(I = ℕ 은 된다).
-- **다루지 않은 것**: 약위상과 반사성, 바나흐–알라오글루, 크레인–밀만의 무한차원 꼴, 가분이 아닌 공간의 한–바나흐·베어·열린 사상 정리, 콤팩트가 아닌 유계 작용소의 스펙트럼 정리, 유계가 아닌 작용소, 바나흐 대수, 르베그 적분으로 정하는 L^p. `missing-tools.md` 에 한 줄로 있다.
+- **다루지 않은 것**: 약위상과 반사성, 바나흐–알라오글루, 크레인–밀만의 무한차원 꼴, 가분이 아닌 공간의 한–바나흐·베어·열린 사상 정리, 콤팩트가 아닌 유계 작용소의 스펙트럼 정리, 유계가 아닌 작용소, 바나흐 대수, 르베그 적분으로 정하는 L^p. 유계가 아닌 작용소와 L^p 를 뺀 나머지는 이제 강의 '함수해석'(`functional-analysis.md`)에 있다(가분이 아닌 공간은 "정렬 가분"을 가정한다). 남은 것은 `missing-tools.md` 에 한 줄로 있다.
 - 주 출처 Arcozzi 의 내적은 **둘째 자리 선형**이고 완비는 코시 수열이며 선택을 자유롭게 쓴다. 식을 옮길 때 자리를 바꾼다. Blackadar–Farah–Karagila 는 칸토어 완비를 σ-complete 라 부른다.
 
 ## 표기
@@ -54,7 +54,7 @@
 - **유니터리 사상은 전사가 아니어도 된다**(복소 선형대수의 정의 그대로). 𝕂 = ℝ 이면 "직교사상"으로 읽는다. 보통 책의 유니터리 작용소는 "전사인 유니터리 사상"이다. **자기수반작용소, 정규작용소**는 유계 작용소에 쓰고 유한차원의 자기수반사상, 정규사상과는 `self-adjoint-operator` (10), `unitary-and-normal-operators` (10)에서 일치한다.
 - **가역**(`invertible-operators-and-neumann-series`)은 역함수가 **유계 작용소**인 전단사이다. 단사인 것이나 행렬의 가역과 섞지 않는다.
 - **정규직교 집합·정규직교 기저**는 부분집합이다. 선형대수의 정규직교 열·정규직교 기저(열)와는 `orthonormal-family` (2)(i), `orthonormal-basis-of-a-hilbert-space` (4)에서 잇는다. 정규직교 기저 E 는 대수적 기저가 아니다(생성의 **폐포**가 전체이다).
-- **약하게 수렴한다**와 **노름으로 수렴한다**(`weak-convergence-in-a-hilbert-space`)를 나눠 쓴다. 약한 수렴은 힐베르트 공간의 수열에만 정의했고 약위상은 없다.
+- **약하게 수렴한다**와 **노름으로 수렴한다**(`weak-convergence-in-a-hilbert-space`)를 나눠 쓴다. 약한 수렴은 힐베르트 공간의 수열에만 정의했고 약위상은 이 강의에 없다(강의 '함수해석' `weak-and-weak-star-topology` 에 있고 (1)에서 뜻이 일치한다).
 - **콤팩트 작용소**(`compact-operator`)는 유계집합의 상이 **완전유계**인 것이다(폐포가 콤팩트인 것이 아니다. 그 관계는 (2)). **유한 계수 작용소**는 유계인 것만이다.
 - **스투름–리우빌 문제의 고윳값·고유함수**는 𝖠_q 가 C_Dir 를 자기 자신으로 보내지 않아 `eigenvalue-over-a-field` 의 정의와 따로 정했다. **레일리 몫**은 대칭행렬의 것(선형대수 3 `rayleigh-quotient`)과 이 문제의 것((6)) 두 쓰임이 있다. 편미분방정식 입문의 정사각형 위의 함수의 것(`poincare-inequality-on-a-square` (3))이 세 번째 쓰임이다. 변분법 입문 `first-eigenvalue-by-constrained-minimum` 은 (6)의 최소 성질을 조각마다 연속미분가능한 함수까지 넓힌 것이다.
 - **두 번 연속미분가능한 f : [a, b] → 𝕂** 는 `green-function-of-a-dirichlet-problem` 이 정한다(𝕂 = ℂ 이면 실수부와 허수부가 그렇다).
@@ -69,6 +69,7 @@
 - 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 공분산행렬 𝖢(`portfolio-mean-and-variance`)는 계수 사상 𝖢_E 와 글꼴이 같다. 𝖢_E 에는 아래첨자를 늘 쓴다.
 - 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: 𝐋²(Ω)(`l2-space-of-an-open-set`)는 C_c(Ω) 의 완비화이고 𝐋²([a, b]) 와 다른 완비화이다. Ω = (a, b) 에서는 `sobolev-functions-on-an-interval` (1)이 둘을 잇는다. 미분동형 T 의 당김 **T^\*** 는 수반작용소가 아니다. 𝖬_g, 𝖬_A, 𝖬_{g(u)} 는 유계 함수를 곱하는 작용소이고 수열공간의 𝖬_a 와 다르다. 거기의 고윳값 λ_k(Ω), μ_k(Ω) 는 작은 것부터 세고 무한히 커진다.
 - 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: **수반 상태**(`adjoint-state`)는 a(v, q) = J(v) 를 만족하는 벡터이고 수반작용소가 아니다. 미지의 벡터가 첫째 자리에 있는 랙스–밀그램 정리는 그 강의의 `differentiable-family-of-weak-problems` (1)에 있다.
+- 함수해석(`functional-analysis.md`)과 겹치는 것: 그 강의는 𝓛(X, 𝕂) 를 X′, (T′ψ)(x) = ψ(Tx) 인 쌍대작용소를 **T′** 로 쓴다. 여기의 `self-adjoint-operator`, `hilbert-space-adjoint`, `compact-operator` 의 T′ 은 둘째 작용소이다. 표준 사상 J_X 는 완비화의 J 가 아니다. 고른 유계 원리·열린 사상·닫힌 그래프·한–바나흐 정리는 여기의 것이 가분, 그 강의의 `three-principles-of-banach-spaces`, `norm-preserving-extension-theorem` 이 정렬 가분인 공간의 것이다. 프레드홀름 양자택일은 여기가 힐베르트 공간, `fredholm-alternative-in-a-banach-space` 가 바나흐 공간의 것이다. 바나흐 공간의 작용소의 스펙트럼이 공집합이 아니라는 것은 `spectral-radius-in-a-banach-algebra` (1)에 있다. 𝖬(Z)(`invariant-positive-functional`)는 양의 범함수의 집합이고 곱셈 작용소가 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

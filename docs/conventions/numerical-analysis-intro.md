@@ -88,6 +88,7 @@
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: **에르미트 환원**(`hermite-reduction`)은 유리함수를 미분과 단순한 분모로 가르는 것이고 에르미트 보간(`hermite-interpolation`)과 다르다.
 - 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: 막의 **마디**(`vibrating-circular-membrane`)는 늘 0 인 점이다. Leg_n 과 Cheb_n 은 이 강의의 것을 그대로 쓰고, `jacobi-polynomials` (8)이 야코비 다항식과 잇는다. **에르미트 다항식** Hr_n 은 에르미트 보간과 관계없다.
 - 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: **갤러킨 근사**(`galerkin-method-and-cea-lemma`)와 구간의 일차 **유한요소**(`linear-finite-elements-on-an-interval`)는 그 강의에 있다. 거기의 작용소 𝖬_g 는 차분법의 𝖬W 와 다르고, h 는 나눈 간격 가운데 가장 큰 것이다.
+- 함수해석(`functional-analysis.md`)과 겹치는 것: 바나흐 대수의 원소의 spr(a) 는 행렬에서 여기의 spr(A) 와 같다(`spectral-radius-in-a-banach-algebra` (5)(v)).
 
 ## 증명되어 번호로 인용하는 것
 

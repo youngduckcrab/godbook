@@ -39,6 +39,7 @@
 - 양자 정보와 양자 계산 입문(`quantum-information-intro.md`)은 이 강의의 내적(첫째 자리가 선형), 수반, 유니터리 사상을 그대로 쓰고 책의 ⟨u|v⟩ 를 쓰지 않는다. 그 강의의 전치 B^T 와 켤레 B̄ 는 기준 기저에 관한 작용소의 것이다(`vector-operator-correspondence`).
 - 가군 2(`modules-2.md`)와 겹치는 것: 가환환 위의 행렬식의 곱, 전치, 라이프니츠 공식, 행과 열의 전개는 그 강의의 `determinant-product-and-transpose-over-a-commutative-ring` 에 있다. 정의는 이 강의의 것을 그대로 쓴다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: **단면곡률에 대한 슈어 정리**(`schur-theorem-on-sectional-curvature`)는 슈어 삼각화와 다르다.
+- 함수해석(`functional-analysis.md`)과 겹치는 것: **슈어 성질**(`schur-property-of-l1`)은 ℓ¹ 에서 약하게 수렴하는 수열이 노름으로 수렴한다는 것이고 슈어 삼각화와 관계없다. 그 강의의 "유니터리 원소"는 전사인 유니터리 사상이다.
 
 ## 증명되어 번호로 인용하는 것
 

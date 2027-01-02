@@ -44,6 +44,7 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 𝒜_N 은 그 강의에서 받침이 유한한 형식 급수 전체이다(`lattice-point-series-of-cones`). 여기의 첨자 N 은 부분가군이다.
 - 가군 2(`modules-2.md`)와 겹치는 것: 행렬의 여핵과 준동형의 여핵은 `snake-lemma` (1)이 잇는다. **제시**는 행렬이고 그 강의의 **유한 표시**·**평탄 표시**는 전사나 짧은 완전열이다. 𝒵(d; r) 의 피팅 아이디얼은 `properties-of-fitting-ideals` (7)에 있다.
 - 퀴버의 표현론 입문(`quiver-representations-intro.md`)과 겹치는 것: **행렬 쌍의 동치**(`equivalence-of-matrix-pencils`)는 두 행렬에 같은 P, R 을 쓰는 것이고, 행렬 하나의 동치(`equivalent-matrices`)보다 강하다.
+- 함수해석(`functional-analysis.md`)과 겹치는 것: 소멸 부분공간 Ann_{X′}(S), Ann_X(N)(`annihilator-in-the-dual-space`)은 범함수나 벡터의 집합이고 환의 부분집합 Ann_R(M) 이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

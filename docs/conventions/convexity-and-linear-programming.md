@@ -44,6 +44,7 @@
 - 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: **강한 분리 조건**(`strongly-separated-attractors`)은 끌개의 조각들이 서로소라는 것이고 볼록집합의 엄격한 분리(`strict-separation-theorem`. 별칭 "강한 분리")와 다르다.
 - 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: w 가 라벨이 붙은 점의 목록을 **분리한다**(`linear-classifier-and-margin`)는 모든 i 에서 y_i⟨w, x_i⟩ > 0 이라는 것으로, 초평면이 원점을 지나고 부등호가 엄격하다. `approximate-minimax-from-hedge` 는 이 강의의 행렬 게임의 값을 되풀이로 어림한다.
 - 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: **슈팀케의 보조정리**(`stiemke-lemma`, 파일은 convex-geometry)는 고르당 정리(`gordan-theorem`)와 엄격한 부등호의 자리가 바뀐 것이다. 확률벡터의 집합 Mix_n 과 𝟏_n 은 이 강의의 것을 그대로 쓴다. 그 강의의 **쌍대성**(`superhedging-duality`, `dual-form-of-expected-shortfall`)은 최솟값과 최댓값이 있다는 것까지 말한다.
+- 함수해석(`functional-analysis.md`)과 겹치는 것: 여기의 분리 정리와 크레인–밀만 정리는 ℝⁿ 의 것이고, 무한 차원의 것은 `separation-of-convex-sets-in-a-normed-space`, `krein-milman-theorem` 이다. 헬리의 정리(`helly-theorem`)는 범함수에 관한 **헬리의 보조정리**(`helly-lemma-for-functionals`)와 다르다. ext K 는 같은 표기이다.
 
 ## 증명되어 번호로 인용하는 것
 

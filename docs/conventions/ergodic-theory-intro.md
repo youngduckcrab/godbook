@@ -95,6 +95,7 @@
 - **θ** 는 열의 값 θ(a) 이고 각이나 텐서곱의 동형 θ 가 아니다. **κ₁, κ₂** 는 조합론의 짝짓기이고 κ 는 고른 확률이다. **G** 는 그래프나 군이 아니라 가우스 변환이다.
 - **프랙털 기하 입문**(`fractal-geometry-intro.md`): 낱말 u, v, [u], μ_ρ, p_ρ, 𝒞_S, 방문 비율을 그대로 쓴다. 그 강의의 ν_ρ, 𝒜_K, E_ρ(g)(`natural-probability-on-an-attractor`)는 S^ℕ 가 아니라 끌개 위의 것이다.
 - **위상미분 입문**(`topological-derivative-intro.md`): 거기의 T_b(`disc-in-a-uniform-field`)는 벡터 b 에 대한 보정 함수이고 b배 사상이 아니다.
+- **함수해석**(`functional-analysis.md`): `invariant-positive-functional` (3), (5)는 불변인 L ∈ 𝖬(Z) 가 있다는 것이고 `uniquely-ergodic-map` 의 불변 평균과 같은 조건이다. 콤팩트 거리공간이 가분이면 수열을 주지 않아도 되고, 교환하는 사상 여럿에도 통한다. 보렐 측도로는 적지 않는다.
 
 ## 증명되어 번호로 인용하는 것
 

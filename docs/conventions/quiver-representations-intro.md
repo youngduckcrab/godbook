@@ -88,6 +88,7 @@
 - **⟨x, y⟩_Q 와 (x, y)_Q**: 내적과 순서쌍의 꼴이지만 첨자 Q 로 가린다. **\underline{\dim}** 은 프랙털 기하의 아래 상자 차원 \underline{\dim}_B 와 꼴이 같다.
 - **[i, j]**: 정수의 구간이다. 실수의 닫힌구간, 리 괄호, 부분순서집합의 구간과 같은 꼴이다. **[ξ], [g]** 는 확대와 쌍의 류이다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 그 강의의 **고리**(`homotopy-of-nearby-loops`)는 닫힌 연속 경로이고 퀴버의 고리와 다르다.
+- 함수해석(`functional-analysis.md`)과 겹치는 것: 𝖬(Z)(`invariant-positive-functional`)는 양의 범함수의 집합이고 퀴버의 표현에서 만든 가군 𝖬(V) 가 아니다.
 
 ## 증명되어 번호로 인용하는 것
 
