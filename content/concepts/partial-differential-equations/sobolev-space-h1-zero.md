@@ -10,13 +10,17 @@ summary: "매끄러운 시험함수가 주는 원소들의 𝐇¹(Ω) 에서의 
 requires: [open-set-in-metric-space, square-integrable-functions-on-an-open-set, l2-space-of-an-open-set, restriction-and-zero-extension-in-l2, multiplication-operators-on-l2-of-an-open-set, weak-derivative, sobolev-space-h1, interior-and-closure, separable-normed-space, hilbert-space, product-and-change-of-variables-in-h1, lipschitz-functions-of-l2-elements, mollification-in-l2, weak-derivatives-of-classical-functions, local-approximation-in-h1, attained-limits-in-closed-convex-sets, hyperbolic-cosine-and-sine]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "The W^{k,p}_0 spaces 절의 정의, sobolev.tex:1591–1608, 그리고 상수 1 이 들지 않는다는 예, sobolev.tex:1879–1910"
+    loc: "The W^{k,p}_0 spaces 절의 정의 (sobolev.tex:1590–1603), 명제 sob_w0_trad1 (sobolev.tex:1715–1722), 상수 1 이 들지 않는다는 예 (sobolev.tex:1879–1929), Dense Subsets 절, 명제 DDRRnDWkpV2 (sobolev.tex:1047–1050)와 유계 열린집합의 예 (sobolev.tex:952–984), Sobolev Spaces on Manifolds 절, 명제 sob_cv 의 둘째 부분 (sobolev.tex:2162–2173)"
     checked: original
-    note: "출처는 매끄러운 시험함수의 폐포로 정의한다. 상수 1 에 관한 예를 출처는 적분의 수렴으로 보이고, 이 항목은 부분적분 (5)에서 얻는다."
+    note: "출처는 매끄러운 시험함수의 폐포로 정의한다. 상수 1 에 관한 예를 출처는 적분의 수렴으로 보이고, 이 항목은 부분적분 (5)에서 얻는다. 명제 sob_w0_trad1 은 (1)의 (ii)에, 명제 sob_cv 의 둘째 부분은 (4)에 해당한다. 예시 'ℝⁿ 전체에서는 두 공간이 같다'는 명제 DDRRnDWkpV2 와 같은 대상이고, (7)의 마지막 문장은 유계 열린집합의 예에 해당한다."
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.1절, 성질 (S7) (p.5)"
+    loc: "1.1 Preliminaries: Sobolev and Hölder spaces, 성질 (S7) (p.5)"
     checked: original
     note: "출처는 매끄러운 시험함수의 폐포로 정의하고, 영역이 유계이고 립시츠이면 경계 자취가 0 인 원소 전체와 같다는 것을 증명 없이 적는다. 이 항목은 경계 자취를 쓰지 않는다."
+  - ref: laugesen-spectral-theory-pde
+    loc: "Chapter 5, Dirichlet Laplacian (pp.33–34)"
+    checked: original
+    note: "출처는 H¹₀(Ω) 를 경계의 둘레에서 0 인 매끄러운 함수의 공간을 같은 내적으로 완비화한 것으로 정하고, L² 에서 조밀하다고 적는다. (2)의 뒤의 문장에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

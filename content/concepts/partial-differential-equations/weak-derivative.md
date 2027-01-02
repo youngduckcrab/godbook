@@ -11,9 +11,9 @@ requires: [square-integrable-functions-on-an-open-set, l2-space-of-an-open-set, 
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "The W^{k,p} spaces 절, 정의 sob_1st_wkp, sobolev.tex:14"
+    loc: "The W^{k,p} spaces 절, 정의 sob_1st_wkp, sobolev.tex:14–26, 그리고 Dense Subsets 절, 명제 sobVsubsetU, sobolev.tex:1173–1182"
     checked: original
-    note: "출처는 분포의 뜻의 도함수로 소볼레프 공간을 정한다. 이 항목은 𝐋² 의 원소만 다루고, 분포를 쓰지 않고 시험함수와의 내적으로 도함수를 정한다."
+    note: "출처는 분포의 뜻의 도함수로 소볼레프 공간을 정한다. 이 항목은 𝐋² 의 원소만 다루고, 분포를 쓰지 않고 시험함수와의 내적으로 도함수를 정한다. 명제 sobVsubsetU 는 W^{k,p} 의 원소를 작은 열린집합으로 제한해도 W^{k,p} 에 든다는 것으로 (5)의 (i)에 해당한다."
   - ref: clason-finite-element-methods
     loc: "2.1 Function spaces, 식 (2.1) (p.14)"
     checked: original

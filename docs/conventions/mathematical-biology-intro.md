@@ -34,7 +34,9 @@
 ## 이름과 기호의 겹침
 
 - **𝓡**: 4단원에서는 기초 재생산수, 8단원에서는 반응의 집합이다. 제어 이론의 도달가능한 부분공간 𝓡(A, B) 와도 다르다. 순재생산수 R₀ 는 2단원의 글자이고, 둘의 관계는 `next-generation-threshold` (4)이다.
+- **𝓡²(Ω)**: 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)에서 제곱적분가능한 함수의 공간(`square-integrable-functions-on-an-open-set`)이고 기초 재생산수의 제곱이 아니다.
 - **성장률**: 로지스틱의 매개변수 r, 한 개체당 성장률 g_i, 나이 구조의 spr(P) 세 가지이다.
+- **로그 성장률**: 수리금융 입문(`mathematical-finance-intro.md`)의 로그 성장률 g(f)(`kelly-criterion`)는 거는 비율마다 금액의 로그가 한 번에 늘어나는 평균이고, 이 강의의 성장률과 다르다.
 - **적합도**: 생물의 적합도와 통계의 적합도 검정은 다른 말이다. 6단원의 적합도는 0 이상, 7단원과 준종의 것은 양수, 연속시간의 것은 실수이다.
 - **영속적**: 환론의 `permanence-of-the-maximal-condition` 과 관계없다. **경계점·안쪽 점**은 Mix_n 의 성분으로 정한 말이고 ℝⁿ 의 위상의 것이 아니다.
 - **α, β**: `replicator-equation` (5)의 두 수는 `symmetric-game-equilibrium` (4)의 것과 부호가 반대이다.

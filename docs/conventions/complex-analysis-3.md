@@ -70,6 +70,7 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 슈바르츠–픽 정리와 격자다각형의 **픽의 정리**(`pick-theorem`)는 다른 정리이다.
 - 미분체와 초등함수로 적분하기(`differential-fields-and-elementary-integration.md`)와 겹치는 것: 비어 있지 않은 영역 G 위의 유리형 함수 전체가 체이고 미분체라는 것과 그 기호 Mer(G)는 `field-of-meromorphic-functions` 에 있다. 거기서 "z 에서 정칙"은 z 가 극이 아니라는 뜻이다. 계수가 정칙인 다항식의 정칙인 근은 `holomorphic-roots-of-polynomials` 에 있다.
 - 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: 천구와 ℙ¹(ℂ) 를 잇는 Dir(`celestial-sphere`)은 Sph 에 회전 W 를 합성한 것이라 무한원점이 북극이 아니라 𝐞₁ 로 간다. 뫼비우스 변환의 군은 SO⁺(1, 3) 과 동형이다(그 (6)).
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: 거기의 𝖤(`gluing-and-extension-across-circles-and-faces`)는 원판·상자·고리에서 바깥으로 늘이는 사상이고 기본 인수 𝖤_m 이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

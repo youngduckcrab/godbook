@@ -70,6 +70,7 @@
 - 에르고딕 이론 입문(`ergodic-theory-intro.md`)과 겹치는 것: 그 강의의 **초가법**(`fekete-lemma`)은 실수열이 a_{m+n} ≥ a_m + a_n 을 만족한다는 말이고 초가법인 협조 게임과 다르다. **상관**(`ergodic-map`)은 상관 균형과 관계없다.
 - 수리생물학 입문(`mathematical-biology-intro.md`)과 겹치는 것: **복제자 방정식**의 이득 (Ax)_i 는 이 강의의 대칭 게임의 이득이고, 진화적으로 안정한 전략의 정의도 이 강의의 것이다. `replicator-equation` (5)의 α, β 는 `symmetric-game-equilibrium` (4)의 것과 부호가 반대이다. Ψ(`replicator-lotka-volterra-equivalence`)는 퍼텐셜이 아니다.
 - 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: **투표 분류기**(`adaboost`)는 가중합의 부호이고 투표 규칙이 아니다. 그 강의의 정책(`stochastic-bandit-and-regret`)은 혼자 고르는 방법이고 전략이라 부르지 않는다.
+- 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 그 강의의 **할인 인자** d_k(`discount-factors-and-forward-rates`)는 시각마다의 양수의 열이고 1 보다 커도 되며, 이 강의의 할인 인자 θ 는 0 과 1 사이의 수 하나이다. 그 강의의 θ 는 포트폴리오와 거래 전략이다. **거래 전략**(`multi-period-market`)은 사람의 전략이 아니고, **보수**(payoff)는 자산이 주는 금액이며 이 강의의 이득과 다르다. **효용함수**(`certainty-equivalent`)는 구간 위의 순증가하는 연속함수이고 이득 함수 u_i 가 아니다. Π_d(협상 문제)와 Π_t(미국형의 가격)도 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

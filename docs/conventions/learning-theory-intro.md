@@ -113,7 +113,7 @@
 
 다른 강의와 겹치는 이름과 기호:
 - 수리통계학 입문(`mathematical-statistics-intro.md`): 그 강의의 **베이즈 위험**·**최대 위험**(`bayes-and-minimax-estimators`)은 모수의 추정량의 평균제곱오차로 정한 수이고, 여기의 **위험**은 자료분포에서의 손실의 기댓값이다. **베이즈 분류기**는 사전밀도를 쓰지 않고 베이즈 추정량과 다르다. **가설**은 여기서 함수 X → Y, 검정(`statistical-test`)에서 모수의 집합이다. **편향**은 여기서 평균 예측과 회귀함수의 차이고 추정량의 편향 Bias_θ(W) 와 다르다. 베이즈 정리(이산 확률 `bayes-theorem`)의 가설은 사건이다. 회귀함수 η 와 자연모수 η 도 글자만 같다.
-- 수리금융 입문의 **위험측도**(`coherent-risk-measure`)는 손실 벡터에 실수를 정하는 함수이고 여기의 위험이 아니다.
+- 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: **위험측도**(`coherent-risk-measure`)는 손실 벡터에 실수를 정하는 함수이고 여기의 위험이 아니다. 그 강의의 **손실**은 상태마다의 수를 늘어놓은 벡터이고 손실함수 ℓ 이 아니다. 지수 가중 알고리즘의 별칭 **헤지**(`hedge-algorithm`)는 거래로 위험을 더는 헤지가 아니다. **초과수익**(`tangency-portfolio`)·**초과복제**(`superhedging-duality`)는 초과위험과 다르다.
 - 이산 확률(`discrete-probability.md`): **분산** Var(X) 는 확률변수 하나의 것이다. 편향–분산 분해의 **분산**은 x 마다의 분산 V(x) 를 다시 μ 로 평균한 수이다.
 - 램지 이론과 확률론적 방법(`ramsey-and-probabilistic-method.md`)의 **무늬** (F, g)(`compactness-for-finite-colorings`), 평면과 공간의 대칭(`symmetry-of-plane-and-space.md`)의 무늬·띠무늬는 여기의 무늬(0/1 열)와 다르다.
 - 모형론 입문(`model-theory-intro.md`)의 "T 에서 **실현가능**", "실현한다"(`type-of-a-tuple`)는 논리식의 집합에 대한 말이다.

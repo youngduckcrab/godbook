@@ -45,6 +45,7 @@
 - 게임이론 입문(`game-theory-intro.md`)의 δ_a 는 유한집합 위의 확률 질량 함수이고(`mixed-extension-of-a-game`) 디랙 측도와 다른 대상이다.
 - 동역학계 입문(`dynamical-systems-intro.md`)과 겹치는 것: 삼분 집합의 비가산성은 `expanding-tent-and-cantor-set` (3)에 있고, 거기의 J_w(낱말 w 로 번호가 붙은 구간)는 여기의 J_{n,j} 와 다른 이름표이다. 수치해석 입문(`numerical-analysis-intro.md`)의 르베그 상수 Leb(X), 측도 ν_f 와 뉴턴 반복 함수 ν_f 도 다르다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: **반열린**은 그 강의에서 단체·뿔·평행육면체에서 패싯을 몇 개 뺀 것이다(`half-open-decomposition`). 부피는 조르당 부피이다.
+- 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 위험중립 확률 전체의 집합 𝓜(`fundamental-theorem-multi-period`)은 σ-대수 𝓜 과 글자만 같다. "동치 마팅게일 측도"는 유한집합 위의 확률 질량 함수이고, **위험측도**(`coherent-risk-measure`)는 측도가 아니라 ℝⁿ 위의 함수이다.
 
 ## 증명되어 번호로 인용하는 것
 

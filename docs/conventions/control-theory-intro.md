@@ -43,6 +43,7 @@
 - 볼록최적화 입문·변분법 입문: 최대원리는 여기서 선형계의 최소 시간 문제에만 증명한다(`time-optimal-maximum-principle`). 폰트랴긴의 일반 정리는 없다.
 - 수리생물학 입문(`mathematical-biology-intro.md`): 거기의 𝓡 은 **기초 재생산수**나 반응의 집합이고 도달가능한 부분공간 𝓡(A, B) 가 아니다. 이득은 게임의 이득이다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`): 다양체 위의 벡터장의 괄호(`lie-bracket-on-a-manifold`)는 부호가 이 강의와 같고, ℝᴺ 의 열린집합에서는 그 (7)에 의해 `lie-bracket-of-vector-fields` 의 것이다. 그 강의에서 ∇ 는 접속, D 는 표준 접속이다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`): 𝓡²(Ω)(`square-integrable-functions-on-an-open-set`)는 제곱적분가능한 함수의 공간이고 도달가능한 부분공간 𝓡(A, B) 가 아니다.
 
 ## 새로 있는 도구
 

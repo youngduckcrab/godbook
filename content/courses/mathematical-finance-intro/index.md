@@ -6,7 +6,7 @@ level: undergrad
 order: 105
 track: 해석
 requires: [language-of-math, analysis-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, series-and-power-series, combinatorics-and-graphs, discrete-probability, convexity-and-linear-programming, random-walks-and-electric-networks, stochastic-processes-intro, stirling-and-de-moivre-laplace, central-limit-theorem, partial-differential-equations, information-theory-intro, convex-optimization-intro, multivariable-analysis, number-theory-intro, topology-intro, metric-spaces-and-completeness, abstract-algebra, improper-integrals, numerical-analysis-intro]
-status: in-progress
+status: complete
 planned_units: []
 ---
 

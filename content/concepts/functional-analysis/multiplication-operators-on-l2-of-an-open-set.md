@@ -13,7 +13,7 @@ sources:
   - ref: arcozzi-functional-analysis
     loc: "3.3 The dual of a Banach space, Exercise 3.11 (p.64)"
     checked: original
-    note: "Exercise 3.11 의 (i)은 Lᵖ(ℝ) 에서 가측함수를 곱하는 작용소의 노름이 그 함수의 L^∞ 노름이라는 것을 보이는 문제이고, (1)의 노름 어림은 그 한쪽 부등식에 해당한다. 출처는 르베그 적분을 쓴다. 진술과 증명은 이 강의의 정의에 맞추어 새로 썼다."
+    note: "Exercise 3.11 의 (i)은 Lᵖ(ℝ) 에서 가측함수를 곱하는 작용소의 노름이 그 함수의 L^∞ 노름이라는 것을 보이는 문제이고, (1)의 노름 어림은 그 한쪽 부등식에 해당한다. (ii)는 그 작용소의 수반작용소를 구하는 문제이고, (1)의 ⟨𝖬_g u, v⟩ = ⟨u, 𝖬_g v⟩ 가 실수값 함수와 p = 2 인 경우의 답에 해당한다. 출처는 르베그 적분을 쓴다. 진술과 증명은 이 강의의 정의에 맞추어 적었다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

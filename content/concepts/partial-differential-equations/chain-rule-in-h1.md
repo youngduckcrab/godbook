@@ -13,7 +13,11 @@ sources:
   - ref: clason-finite-element-methods
     loc: "2.1 Function spaces (pp.15–16)"
     checked: original
-    note: "출처는 매끄러운 함수에서 보인 연쇄법칙을 조밀성으로 소볼레프 공간에 옮길 수 있다고만 적는다. (1)의 진술을 가정까지 정해 적고, 전체에서의 조밀성 대신 시험함수의 둘레에서의 어림으로 증명했다. (3)–(5)는 새로 썼다."
+    note: "출처는 매끄러운 함수에서 보인 연쇄법칙을 조밀성으로 소볼레프 공간에 옮길 수 있다고만 적는다. (1)의 진술을 가정까지 정해 적고, 전체에서의 조밀성 대신 시험함수의 둘레에서의 어림으로 증명했다."
+  - ref: dionne-partial-differential-equations
+    loc: "Trace Operators 절의 Appendix, 보조정리 sob_comp_DF (sobolev.tex:4815–4829), 명제 sob_w0_trad2 의 둘째 증명 (sobolev.tex:4876–4893), General Maximum Principle 절, 명제 ell_max_DP 의 증명 (elliptic.tex:6890–6908)"
+    checked: original
+    note: "보조정리 sob_comp_DF 는 k번까지의 도함수가 f 의 값의 집합의 폐포에서 유계인 함수를 W^{k,p} 의 원소 f 에 합성하면 다시 W^{k,p} 에 든다는 것으로 (1)의 마지막 문장에 해당하고, 출처는 증명의 개요만 적는다. (4)의 θ_δ 는 출처의 뒤의 두 증명이 쓰는 함수, 곧 크기가 작은 값을 0 으로 깎는 함수와 0 이하에서 0 인 함수를 합친 것과 같은 발상이고, (4)의 (iii)은 앞의 증명에서 깎은 함수의 받침이 영역 안에 든다는 것에 해당한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -58,6 +58,7 @@
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의의 **𝕁_n 은 −𝖩_n** 이다(`symplectic-matrix`, `hamiltonian-system-in-phase-space`). 심플렉틱이면서 직교인 행렬이 유니터리 행렬을 실행렬로 옮긴 것이라는 것은 `symplectic-matrix` (8)이다. K_w 는 같은 뜻이다(외적의 행렬).
 - 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: Φ(N)(`sl2c-to-lorentz-group`)은 SL₂(ℂ) 에서 O⁺(1, 3) 으로 가는 준동형이고 SU(2) 에서 diag(1, Φ_rot(p)) 이다. 이 강의가 다루지 않은 로런츠 군 O(1, n) 과 그 리 대수가 거기에 있다. 𝒰_n 은 4-속도 전체이고 여기의 𝒰 가 아니다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: **지수 사상**(`exponential-map-of-a-riemannian-manifold`)은 측지선으로 정한 것이고 행렬 지수와 잇는 진술은 없다. 벡터장의 괄호 [X, Y] = DY·X − DX·Y 는 행렬의 리 괄호 XY − YX 와 따로 정의한다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: 𝐇¹(Ω), 𝐇¹₀(Ω), 𝐇^k(Ω) 는 소볼레프 공간(`sobolev-space-h1`)이고 사원수 𝐇 가 아니다. 거기서는 늘 위첨자와 열린집합을 적는다. 핵 ϱ_ε(`mollification-in-l2`)도 고리 경로 ϱ_{u,n} 과 다르다.
 
 ## 증명되어 번호로 인용하는 것
 

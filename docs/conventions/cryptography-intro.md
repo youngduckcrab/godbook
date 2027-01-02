@@ -42,6 +42,7 @@
 - **회로의 크기**는 `computational-complexity-intro.md` 의 불 회로의 것이다. 양자 회로와 그래프의 회로가 아니다.
 - 정보이론 입문(`information-theory-intro.md`): 그 강의의 엔트로피는 자연로그이고 여기의 최소 엔트로피는 밑이 2 이다(`collision-probability-and-min-entropy` (3)이 둘을 잇는다). 부호이론의 꼬리표는 없다.
 - 타원곡선 입문(`elliptic-curves-intro.md`): 이산로그 문제(`discrete-logarithm-problem`)를 거기서 링크한다. 디피–헬먼과 엘가말은 여기서는 임의의 유한 순환군의 것이다.
+- 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`): **무시할 수 있는 집합**(`multiplication-operators-on-l2-of-an-open-set`)은 상자마다 영집합인 집합이고 무시할 수 있는 함수(`negligible-function`)와 관계없다.
 - **보편**: 여기의 보편 해시족은 확률의 조건이고 범주의 보편 성질과 다르다. **δ**, **ε**, **λ**(꼬리표의 길이)는 항목마다 정한다. ϵ 는 한 항목에서만 빈 단어이다.
 
 ## 새로 있는 도구

@@ -13,7 +13,11 @@ sources:
   - ref: clason-finite-element-methods
     loc: "2.1 Function spaces, Theorem 2.2 (p.15)"
     checked: original
-    note: "Theorem 2.2 는 소볼레프 공간의 좌표 변환에 관한 정리이고 증명은 다른 책을 가리킨다. 이 항목의 (2)는 그 정리에서 도함수가 없는 경우에 해당한다. 출처는 르베그 적분의 변수변환을 쓰고, 이 항목은 열린집합 위의 리만 적분의 변수변환을 함수가 주는 원소에서 쓴 뒤 조밀성으로 넘긴다. 진술의 (1), (3), (4)와 증명은 새로 썼다."
+    note: "Theorem 2.2 는 소볼레프 공간의 좌표 변환에 관한 정리이고 증명은 다른 책을 가리킨다. 이 항목의 (2)는 그 정리에서 도함수가 없는 경우에 해당한다. 출처는 르베그 적분의 변수변환을 쓰고, 이 항목은 열린집합 위의 리만 적분의 변수변환을 함수가 주는 원소에서 쓴 뒤 조밀성으로 넘긴다."
+  - ref: dionne-partial-differential-equations
+    loc: "Dense Subsets 절, 보조정리 sob_denselem3 (sobolev.tex:669–682)"
+    checked: original
+    note: "출처는 W^{k,p} 의 원소를 한 방향으로 조금 평행이동한 것이 유계 열린집합에서 원래의 원소로 수렴한다고 말한다. (4)에서 평행이동의 경우와 같은 종류의 사실이고, (4)는 늘이기도 함께 다루며 ℝⁿ 전체에서 말한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

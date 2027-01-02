@@ -11,7 +11,7 @@ requires: [open-set-in-metric-space, square-integrable-functions-on-an-open-set,
 proof: full
 sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.1절, n = 2 에서 유계가 아닌 유한 에너지 함수의 예 (p.6)"
+    loc: "1.1 Preliminaries: Sobolev and Hölder spaces, n = 2 에서 유계가 아닌 유한 에너지 함수의 예 (p.6)"
     checked: original
     note: "출처는 로그의 로그로 만든 유계가 아닌 함수가 n 차원 단위공의 W^{1,n} 에 든다는 예를 적는다. 이 항목은 같은 현상을 로그 하나로 만든 유계인 잘라내기로 다루고, (2)–(4)를 더한다."
 status: reviewed

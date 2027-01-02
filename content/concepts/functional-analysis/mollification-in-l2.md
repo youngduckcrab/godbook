@@ -11,13 +11,13 @@ requires: [square-integrable-functions-on-an-open-set, l2-space-of-an-open-set, 
 proof: full
 sources:
   - ref: fernandez-real-ros-oton-elliptic-regularity
-    loc: "1.1 Sobolev and Hölder spaces, Corollary 1.2 (p.4)"
+    loc: "1.1 Preliminaries: Sobolev and Hölder spaces, Corollary 1.2 (p.4)"
     checked: original
-    note: "Corollary 1.2 는 모든 시험함수와의 적분이 0 인 함수는 0 이라는 것이고 (5)의 판정에 해당한다. 출처는 L¹ 의 함수에서 말하고 르베그 미분 정리로 증명한다. 이 항목의 증명은 직교여공간을 쓴다."
+    note: "Corollary 1.2 는 모든 시험함수와의 적분이 0 인 함수는 0 이라는 것이고 (5)의 판정에 해당한다. 출처는 L¹ 의 함수에서 말하고, 르베그 미분 정리인 Theorem 1.1 의 결과라고만 적는다. 이 항목의 증명은 직교여공간을 쓴다."
   - ref: dionne-partial-differential-equations
-    loc: "Dense Subsets 절, 보조정리 sob_denselem2, sobolev.tex:538"
+    loc: "Dense Subsets 절, 보조정리 sob_denselem2 (sobolev.tex:538–569)와 그 각주 (sobolev.tex:571–581), 보조정리 sob_denselem5 (sobolev.tex:991–1009)"
     checked: original
-    note: "출처는 함수를 0 으로 늘인 뒤 매끄러운 함수와 합성곱하고, 폐포가 콤팩트인 열린집합에서 수렴한다는 것을 소볼레프 공간에서 말한다. (3)은 도함수가 없는 경우이다. 출처는 Lᵖ 와 르베그 적분을 쓰고, 이 항목은 합성곱 대신 내적으로 값을 정한다. (1), (2), (4), (6)과 모든 증명은 이 강의의 정의에 맞추어 새로 썼다."
+    note: "출처는 함수를 0 으로 늘인 뒤 매끄러운 함수와 합성곱하고, 폐포가 콤팩트인 열린집합에서 수렴한다는 것을 소볼레프 공간에서 말한다. (3)은 도함수가 없는 경우이다. 각주가 드는 함수, 곧 단위공에서 e^{−1/(1−‖x‖²)} 의 상수배인 함수는 ε = 1 일 때의 핵과 같은 대상이다. ℝⁿ 전체에서 합성곱이 수렴한다는 뒤의 보조정리는 (2)의 수렴에 해당한다. 출처는 Lᵖ 와 르베그 적분을 쓰고, 이 항목은 합성곱 대신 내적으로 값을 정한다. 진술과 증명은 이 강의의 정의에 맞추어 적었다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

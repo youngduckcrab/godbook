@@ -11,13 +11,13 @@ requires: [weak-derivative, weak-derivatives-of-classical-functions, sobolev-spa
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Dense Subsets 절, 보조정리 sob_denselem2, sobolev.tex:538"
+    loc: "Dense Subsets 절, 보조정리 sob_denselem2 (sobolev.tex:538–569), 보조정리 sob_denselem1 (sobolev.tex:391–409), 명제 DDRRnDWkpV2 (sobolev.tex:1047–1050), 유계 열린집합의 예 (sobolev.tex:952–984), 그리고 The W^{k,p}_0 spaces 절, 명제 sob_w0_trad1 (sobolev.tex:1715–1722)"
     checked: original
-    note: "출처의 보조정리는 폐포가 콤팩트인 열린집합에서 매끄럽게 한 함수가 W^{k,p} 에서 수렴한다는 것이고, (2)의 (i)은 k = 1, p = 2 인 경우이다. 출처는 합성곱과 분포의 도함수를 쓴다. 이 항목은 내적으로 정한 함수를 쓰고 증명을 새로 썼다."
+    note: "출처의 보조정리는 폐포가 콤팩트인 열린집합에서 매끄럽게 한 함수가 W^{k,p} 에서 수렴한다는 것이고, (2)의 (i)은 k = 1, p = 2 인 경우이다. 명제 DDRRnDWkpV2 는 (2)의 (ii)에, 보조정리 sob_denselem1 은 (4)의 (i)에 해당하고, 명제 sob_w0_trad1 은 콤팩트 집합 밖에서 0 인 원소가 시험함수의 폐포에 든다는 것으로 (4)의 (ii)에 해당한다. 반례 '시험함수로는 어림하지 못하는 원소'는 유계 열린집합에서 시험함수가 W^{k,p} 에 조밀하지 않다는 출처의 예와 같은 발상이다. 출처는 합성곱과 분포의 도함수를 쓴다. 이 항목은 내적으로 정한 함수로 증명한다."
   - ref: clason-finite-element-methods
     loc: "2.1 Function spaces (p.18)"
     checked: original
-    note: "출처는 도함수가 거의 모든 점에서 0 이면 상수라는 것을 뒤의 보조정리를 가리키며 쓴다. (3)은 그 사실을 유계가 아닐 수도 있는 연결 열린집합에서 말한 것이고 증명은 새로 썼다."
+    note: "출처는 도함수가 거의 모든 점에서 0 이면 상수라는 것을 뒤의 보조정리를 가리키며 쓴다. (3)은 그 사실을 유계가 아닐 수도 있는 연결 열린집합에서 말한 것이다. 이 항목은 매끄럽게 한 함수로 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
