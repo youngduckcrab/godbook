@@ -5,9 +5,9 @@ summary: 정상 상태를 나타내는 타원형 방정식 두 개를 여러 차
 level: grad
 order: 110
 track: 해석
-requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, smooth-manifolds, hilbert-spaces-intro, functional-analysis, mathematical-statistics-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, complex-analysis, complex-analysis-2, complex-analysis-3, coxeter-groups, numerical-analysis-intro, topology-2, lebesgue-integration, geometry-of-numbers-intro, stirling-and-de-moivre-laplace]
+requires: [language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, complex-linear-algebra, polynomials-fields-and-galois, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, smooth-manifolds, hilbert-spaces-intro, functional-analysis, mathematical-statistics-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, complex-analysis, complex-analysis-2, complex-analysis-3, coxeter-groups, numerical-analysis-intro, topology-2, lebesgue-integration, geometry-of-numbers-intro, stirling-and-de-moivre-laplace]
 status: in-progress
-planned_units: [기본해와 전체 공간, 그린 함수와 영상법, 조화함수의 성질, 변수분리와 고유함수 전개, 일반 영역에서의 존재, 변분법과 경계까지의 정칙성, 수치 방법, 방법 고르기]
+planned_units: [그린 함수와 영상법, 조화함수의 성질, 변수분리와 고유함수 전개, 일반 영역에서의 존재, 변분법과 경계까지의 정칙성, 방법 고르기]
 ---
 
 방의 벽마다 온도를 정해 놓고 오래 기다리면 방 안의 온도는 더 변하지 않는 상태로 갑니다. 그때의 온도 $u$는 라플라스 방정식 $\operatorname{lap} u = 0$을 만족하고, 방 안에 난로가 있으면 푸아송 방정식 $\operatorname{lap} u = f$를 만족합니다. 전하가 만드는 퍼텐셜과 테두리에 고정한 막의 높이도 같은 방정식을 따릅니다. 방의 모양이 원판이나 직사각형이면 해를 급수로 적을 수 있습니다. 모양이 그보다 복잡하거나 공간의 차원이 높으면 어떻게 해야 할까요?
