@@ -30,6 +30,14 @@ sources:
     loc: "Theorem 26 (p.10)"
     checked: original
     note: "(1)의 진술이 증명 없이 있다."
+  - ref: blackadar-farah-absoluteness-for-analysts
+    loc: "2절, Proposition 2.0.1 의 (2) (p.3)와 증명 (2) (p.4)"
+    checked: original
+    note: "가분 바나흐 공간에서의 (1)이다((5)). 범함수를 조밀한 열에서의 값으로 바꾸어 원판의 가산 곱에 넣고, 그 곱이 선택 없이 콤팩트라는 것을 쓴다. 조밀한 집합에서의 값만 적는 길이 이 항목과 같다."
+  - ref: thill-normed-star-algebras
+    loc: "§ 45. Reminder on Topology, (45.3), (45.4) Theorem (p.191)"
+    checked: original
+    note: "노름공간에 대한 (1)의 진술이 있고, 증명은 다른 책을 가리킨다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -11,13 +11,21 @@ requires: [normed-space, hilbert-space, hilbert-space-adjoint, orthogonal-decomp
 proof: full
 sources:
   - ref: thill-normed-star-algebras
-    loc: "(18.1), (18.2) (p.62)"
+    loc: "(12.3) (p.39), (18.1), (18.2) (p.62), (19.5) (p.65), (19.8), (19.10) (p.66), (19.13) (p.66, 증명 p.67)"
     checked: original
-    note: "(4)의 (iii)에 해당한다. 출처는 에르미트 바나흐 *-대수의 가역원 a 를 유니터리 원소와 양의 원소의 곱 up 로 쓰고 그것이 하나뿐이라는 것과 p 가 a*a 의 양의 제곱근이라는 것을 보인다. 가역이 아닌 작용소와 부분등거리 작용소는 그 정리의 범위 밖이다."
+    note: "(19.5)는 C*-대수의 양의 원소의 제곱근이 하나뿐이라는 것으로 (1), (19.8)과 (19.10)은 절댓값과 그 노름으로 (2), (19.13)은 양의 부분과 음의 부분이 같은 두 식으로 정해진다는 것으로 (5)에 해당한다. (18.1)과 (18.2)는 (4)의 (iii)에 해당한다. 거기서 출처는 에르미트 바나흐 *-대수의 가역원 a 를 유니터리 원소와 양의 원소의 곱 up 로 쓰고 그것이 하나뿐이라는 것과 p 가 a*a 의 양의 제곱근이라는 것을 보인다. 가역이 아닌 작용소와 부분등거리 작용소는 그 정리의 범위 밖이다."
   - ref: arcozzi-functional-analysis
     loc: "7.9.1절의 (ii) (p.228)"
     checked: original
     note: "제곱근과 절댓값을 얻는 데 쓰는 연속 함수 계산이다."
+  - ref: blackadar-farah-karagila-hilbert-spaces
+    loc: "7.0.5, 7.0.6 Polar Decomposition Theorem (p.31)"
+    checked: original
+    note: "(1), (2)와 (4)의 (i)에 해당한다. |T|x 를 Tx 로 보내는 거리를 보존하는 사상을 폐포까지 넓히는 증명이고, 이 항목의 (4)와 같은 길이다. 제곱근의 존재는 함수 계산이나 다른 책의 증명을 가리킨다. 출처도 선택 공리를 쓰지 않는다."
+  - ref: blackadar-farah-absoluteness-for-analysts
+    loc: "2.3.8 (vi), (vii) (pp.8–9), 2.3.10 (p.9)"
+    checked: original
+    note: "C*-대수의 자기수반 원소의 양의 부분과 음의 부분, 양의 원소의 제곱근의 존재와 유일성이다. (5)와 (1)에 해당한다. 2.3.10 은 유일성을 선택 공리 없이 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

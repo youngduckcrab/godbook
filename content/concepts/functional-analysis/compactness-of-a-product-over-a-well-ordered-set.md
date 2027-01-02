@@ -11,13 +11,21 @@ requires: [locally-convex-topology, well-ordered-set, transfinite-recursion-theo
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.4.2.1 Tychonoff's theorem, Theorem 3.9 과 증명 (pp.67–68)"
+    loc: "3.4.2.1 Tychonoff's theorem, Theorem 3.9 와 증명 (pp.67–68)"
     checked: original
     note: "콤팩트 공간들의 임의의 곱이 콤팩트라는 정리이다. 출처의 증명은 유한 개의 열린집합으로 덮이지 않게 하는 부분함수들 가운데 극대인 것을 초른의 보조정리로 얻는다. 이 항목은 첨자를 정렬집합으로, 인자를 유계 닫힌구간으로 좁히고, 각 단계에서 가능한 값 가운데 가장 작은 것을 골라 초한 재귀로 그 함수를 만든다."
   - ref: karagila-zornian-functional-analysis
     loc: "4.2절 Theorem 53, Theorem 54 (pp.24–25)"
     checked: original
     note: "바나흐–알라오글루 정리를 이런 곱의 콤팩트성에서 얻고, 그 정리가 불 소 아이디얼 정리(BPI)와 동치라고 적는다."
+  - ref: blackadar-farah-absoluteness-for-analysts
+    loc: "2절, Proposition 2.0.1 의 증명 (2) (p.4)"
+    checked: original
+    note: "단위 구간의 가산 곱이 콤팩트라는 데에 선택이 필요 없다고 적고, 원판의 가산 곱이 콤팩트라는 것을 그것에서 얻는다((4))."
+  - ref: ramesh-weak-topologies
+    loc: "1절의 (11) (p.5)"
+    checked: original
+    note: "임의의 곱에 대한 티호노프 정리의 진술이 증명 없이 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

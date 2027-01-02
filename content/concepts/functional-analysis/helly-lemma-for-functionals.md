@@ -11,9 +11,9 @@ requires: [quotient-of-a-normed-space, bidual-and-reflexive-space, norm-preservi
 proof: full
 sources:
   - ref: zhou-characterizations-of-reflexive-spaces
-    loc: "3절 Theorem 3.7 과 증명, Corollary 3.8 (p.16)"
+    loc: "3.1절 Theorem 3.7 과 증명, Corollary 3.8 (pp.15–16)"
     checked: original
-    note: "(1)과 (2)에 해당하는 진술이 실수 스칼라로 있다. 출처의 진술은 상수가 양수인 경우이고, 아핀 부분공간을 포함하는 초평면으로 증명한다. 이 항목은 공통 핵으로 나눈 유한차원 공간에서 노름을 재는 범함수를 쓰고, 상수가 0 인 경우와 복소수 스칼라를 함께 다룬다."
+    note: "(1)과 (2)에 해당한다. Theorem 3.7 의 조건은 정한 값과 계수가 실수인 꼴이고 상수는 양수이며, 같은 정리의 둘째 꼴은 복소수 계수까지 쓴다. Corollary 3.8 은 스칼라를 따로 적지 않는다. 출처는 아핀 부분공간을 포함하는 초평면으로 증명한다. 이 항목은 공통 핵으로 나눈 유한차원 공간에서 노름을 재는 범함수를 쓰고, 상수가 0 인 경우와 복소수 스칼라를 함께 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

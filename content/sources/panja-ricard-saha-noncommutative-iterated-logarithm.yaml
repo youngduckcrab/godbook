@@ -1,0 +1,10 @@
+type: paper
+authors: [Sourav Panja, Éric Ricard, Diptesh Saha]
+title: Non-commutative Law of Iterated Logarithm
+edition: arXiv:2509.22037v2
+year: 2026
+url: https://arxiv.org/abs/2509.22037
+arxiv: "2509.22037"
+access: open
+license: CC BY 4.0
+note: "PDF 16쪽. 쪽수는 PDF 쪽이고 인쇄된 쪽 번호와 같다. arXiv 의 식별번호는 2025년 9월의 것이고, 쓴 것은 2026년 6월 11일에 오른 v2 이다. 본론은 비가환 확률이며, 고전적인 반복로그의 법칙은 머리말에서 진술만 한다. PDF 의 sha256 은 a23fe5069ad780bdb2dc421262d52cf7c13e1328614661609402685c27a0b0ad 이다."

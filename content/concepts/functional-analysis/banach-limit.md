@@ -11,9 +11,9 @@ requires: [hahn-banach-for-sublinear-functionals, sublinear-functional-and-semin
 proof: full
 sources:
   - ref: karagila-zornian-functional-analysis
-    loc: "3.4 An open problem: Banach limits, Definition 41 (pp.18–19), Theorem 42 와 증명 (pp.19–20), Theorem 44 (p.20)"
+    loc: "3.4 An open problem: Banach limits, Definition 41 (pp.18–19), Theorem 42 와 증명 (pp.19–20), Theorem 44 와 증명 (p.20)"
     checked: original
-    note: "출처는 하극한과 상극한 사이에 있고 노름이 1 이며 이동에 변하지 않는 연속인 선형범함수로 정한다. (2)와 (4)에 의해 이 항목의 정의와 같은 것을 가리킨다. 출처는 소 아이디얼 정리에서 얻은 두 값 측도와 평균을 써서 존재를 증명하고, 이 항목은 이동 평균의 부분선형 범함수에 눌린 연장을 쓴다. (−1)의 거듭제곱의 수열이 출처의 예이다. Theorem 44 는 의존 선택 아래에서 바나흐 극한이 있으면 베어 성질이 없는 실수의 집합이 있다고 적는다."
+    note: "출처는 하극한과 상극한 사이에 있고 노름이 1 이며 이동에 변하지 않는 연속인 선형범함수로 정한다. (2)와 (4)에 의해 이 항목의 정의와 같은 것을 가리킨다. 출처는 소 아이디얼 정리에서 얻은 두 값 측도와 평균을 써서 존재를 증명하고, 이 항목은 이동 평균의 부분선형 범함수에 눌린 연장을 쓴다. (−1)의 거듭제곱의 수열은 p.19 에 있고 예시 '주기수열'의 끝의 수열과 같은 대상이다. Theorem 44 는 의존 선택 아래에서 바나흐 극한이 있으면 베어 성질이 없는 실수의 집합이 있다고 적는다. 그 증명은 바나흐 극한이 합이 수렴하는 수열에서 오지 않는다는 것을 쓴다((4)의 (ii))."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

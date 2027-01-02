@@ -21,6 +21,10 @@ sources:
     loc: "3.2 The Hahn-Banach Theorem and some of its consequences, Theorem 3.4 (p.58), Theorem 3.5 의 증명 (pp.59–60)"
     checked: original
     note: "Theorem 3.4 는 부분선형 대신 볼록이라는 더 약한 조건을 쓴다. Theorem 3.5 의 증명은 복소수 값 범함수의 절댓값을 실수부의 어림에서 얻는다. (3)의 (ii)가 그 단계이다."
+  - ref: saito-bnb-theorem-and-minimum-modulus
+    loc: "2절, Lemma 15 의 증명의 식 (11a)–(11d) (pp.8–9)"
+    checked: original
+    note: "영벡터를 포함하는 열린 볼록집합의 게이지가 부분선형이고 노름의 상수배로 눌린다는 것을 바나흐 공간에서 증명한다. 부분선형 범함수를 볼록집합에서 얻는 예이고, 이 강의에서는 뒤의 분리 정리에서 증명한다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

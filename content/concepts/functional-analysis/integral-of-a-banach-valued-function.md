@@ -10,9 +10,9 @@ summary: 닫힌구간에서 바나흐 공간으로 가는 연속함수의 적분
 requires: [normed-space, banach-space, space-of-bounded-operators, partition-of-an-interval, mesh-of-a-partition, riemann-sum, integral-of-complex-valued-function, path-in-the-complex-plane, length-of-path-and-ml-inequality, homology-form-of-cauchy-theorem, path-integral, continuous-on-compact-is-uniformly-continuous, closed-interval-is-compact, riemann-integral-as-limit-of-riemann-sums, max-metric-and-product-topology, product-of-compact-spaces, space-of-bounded-functions-is-banach, banach-algebra]
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "3.7절, 식 (3.7.1), (3.7.2) (p.79), Proposition 3.6 과 Corollary 3.5 (p.80, 증명 p.81)"
+    loc: "3.7절, 식 (3.7.1), (3.7.2) (p.79), Proposition 3.6 과 Corollary 3.5 (p.80, 증명 p.81); 6.1.2절의 식 (6.1.7) (p.139)"
     checked: original
-    note: "출처는 2ⁿ등분의 오른쪽 끝 리만 합의 극한으로 적분을 정하고, Proposition 3.6 에서 다른 분할의 리만 합도 같은 값으로 간다는 것을, Corollary 3.5 에서 유계 작용소와 순서를 바꿀 수 있다는 것을 보인다. 이 항목의 (1)과 (2)의 (iii)이 그것이다."
+    note: "출처는 2ⁿ등분의 오른쪽 끝 리만 합의 극한으로 적분을 정하고, Proposition 3.6 에서 다른 분할의 리만 합도 같은 값으로 간다는 것을, Corollary 3.5 에서 유계 작용소와 순서를 바꿀 수 있다는 것을 보인다. 이 항목의 (1)과 (2)의 (iii)이 그것이다. 식 (6.1.7)은 분해작용소를 큰 원을 따라 적분하면 단위원이 된다는 것으로 '노이만 급수를 되찾는 적분'과 겹친다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

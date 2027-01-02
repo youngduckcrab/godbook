@@ -15,13 +15,21 @@ sources:
     checked: original
     note: "(1)–(4)의 형식 증명이다. 두 집합의 차의 게이지에 눌린 연장을 쓰는 길이 같다. 형식 증명은 정렬 가분을 가정하지 않는다. 콤팩트와 닫힌집합의 경우 출처는 두 집합을 품는 서로소인 열린 볼록집합을 쓰고, 이 항목은 콤팩트집합을 두 집합의 거리만큼 불린 집합을 쓴다."
   - ref: zhou-characterizations-of-reflexive-spaces
-    loc: "3.1, Theorem 3.11, Corollary 3.12, Corollary 3.13 (p.17)"
+    loc: "3.1절, Theorem 3.11, Corollary 3.12, Corollary 3.13 (p.16)"
     checked: original
-    note: "국소볼록공간에서 진술한다. 3.12 는 닫힌 볼록집합과 그 밖의 한 점, 3.13 은 집합의 볼록 폐포를 범함수의 상한으로 적는 식이다. (3)의 특별한 경우와 (4)에 해당한다."
+    note: "국소볼록공간에서 진술한다. 3.11 은 하나가 내점을 갖는 두 볼록집합의 분리로 (2)에 해당한다. 3.12 는 닫힌 볼록집합과 그 밖의 한 점, 3.13 은 집합의 볼록 폐포를 범함수의 상한으로 적는 식이다. (3)의 특별한 경우와 (4)에 해당한다."
   - ref: blackadar-farah-absoluteness-for-analysts
-    loc: "2절, Proposition 2.0.1 의 (5) (p.3), 증명의 (4), (5) (p.4)"
+    loc: "2절, Proposition 2.0.1 의 (5) (p.3), 증명의 (4), (5) (p.4); 6절 6.1.5 (pp.28–29)"
     checked: original
-    note: "가분 바나흐 공간에서 하나가 열린 두 볼록집합의 분리를 적는다. 출처는 선택 공리를 쓰지 않는 보통의 증명을 모른다고 적고('we don’t know ordinary proofs of these assertions that do not use the Axiom of Choice'), 증명이 있다는 것을 다른 방법으로 보인다. 이 항목은 게이지에 눌린 연장을 정렬된 조밀한 집합을 따라 만들어 직접 증명한다."
+    note: "가분 바나흐 공간에서 하나가 열린 두 볼록집합의 분리를 적는다. 출처는 선택 공리를 쓰지 않는 보통의 증명을 모른다고 적고('we don’t know ordinary proofs of these assertions that do not use the Axiom of Choice'), 6.1.5 에서 진술의 절대성으로 ZF 의 정리임을 보인다. 이 항목은 게이지에 눌린 연장을 정렬된 조밀한 집합을 따라 만들어 직접 증명한다."
+  - ref: saito-bnb-theorem-and-minimum-modulus
+    loc: "2절, Lemma 15 와 증명 (pp.8–9), Lemma 16 과 증명 (p.9)"
+    checked: original
+    note: "실바나흐 공간에서, 영벡터를 포함하는 열린 볼록집합이나 닫힌 볼록집합과 그 밖의 한 점을 가른다. 게이지에 눌린 연장을 쓰고, 닫힌 경우에는 집합까지의 거리가 점까지의 거리의 반보다 작은 점을 모은 열린 볼록집합으로 바꾼다. 집합을 거리만큼 불리는 것이 이 항목의 (3)의 길과 같다. (1)의 게이지의 성질은 식 (11a)–(11d)에 있다."
+  - ref: ramesh-weak-topologies
+    loc: "2.2절, Theorem 2.15 (p.9)"
+    checked: original
+    note: "실바나흐 공간의 서로소인 두 볼록집합을 초평면으로 가른다는 진술이 증명 없이 있다. 열려 있거나 콤팩트하고 닫혀 있다는 조건은 적혀 있지 않다. 이 항목은 (2)와 (3)에서 그 조건을 두고, 반례 '조밀한 부분공간과 그 밖의 점'이 조건이 없을 때를 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

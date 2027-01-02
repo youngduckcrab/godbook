@@ -6,9 +6,7 @@ level: grad
 order: 107
 track: 해석
 requires: [language-of-math, analysis-intro, number-theory-intro, topology-intro, linear-algebra, linear-algebra-2, riemann-integral, improper-integrals, multivariable-analysis, combinatorics-and-graphs, convexity-and-linear-programming, discrete-probability, central-limit-theorem, lebesgue-integration, ergodic-theory-intro, series-and-power-series, complex-numbers, metric-spaces-and-completeness, complex-analysis, fourier-series, stirling-and-de-moivre-laplace, hilbert-spaces-intro, fourier-transform-and-zeta, set-theory-size-order-choice, stochastic-processes-intro]
-status: in-progress
-planned_units:
-  - 응용
+status: complete
 ---
 
 확률이 $0$인 사건이 일어났다는 조건 아래에서 평균을 말할 수 있을까요? 앞으로의 일을 모두 알 때의 답을 지금까지의 정보로 어림한다면, 정보가 쌓일수록 그 어림은 참값에 다가갈까요? 평균만 있고 분산이 없는 확률변수를 거듭 더해도 그 평균은 한 수로 모일까요? 이 물음들은 확률을 점마다의 수가 아니라 σ-대수 위의 측도로 볼 때 답할 수 있습니다.

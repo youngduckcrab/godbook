@@ -11,9 +11,13 @@ requires: [bidual-and-reflexive-space, annihilator-in-the-dual-space, quotient-o
 proof: full
 sources:
   - ref: zhou-characterizations-of-reflexive-spaces
-    loc: "4절의 머리글 (p.20), Proposition 4.23 (p.33)"
+    loc: "4절의 머리글 (p.19), 4.6절 Proposition 4.23 과 증명 (p.32)"
     checked: original
-    note: "반사적인 바나흐 공간의 부분공간이 모두 반사적이라는 것을 분명한 일로 적고, 바나흐 공간이 반사적인 것과 쌍대공간이 반사적인 것이 같다는 것을 진술한다. 이 항목은 어느 방향에 어떤 가정을 쓰는지를 나누어 적는다."
+    note: "반사적인 바나흐 공간의 부분공간이 모두 반사적이라는 것을 분명한 일로 적고, 바나흐 공간이 반사적인 것과 쌍대공간이 반사적인 것이 같다는 것을 두 번 쌍대공간의 닫힌 부분공간을 거쳐 증명한다. 이 항목은 어느 방향에 어떤 가정을 쓰는지를 나누어 적는다."
+  - ref: ramesh-weak-topologies
+    loc: "5절, Corollary 5.3, Theorem 5.4 와 증명 (p.18)"
+    checked: original
+    note: "반사적인 공간의 닫힌 부분공간이 반사적이라는 것을 단위 공의 약콤팩트성으로 보이고((1)), 바나흐 공간과 쌍대공간의 반사성이 같다는 것을 그것에서 얻는다((3)). 출처는 정렬 가분을 가정하지 않는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

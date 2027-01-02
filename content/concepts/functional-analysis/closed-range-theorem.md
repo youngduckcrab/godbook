@@ -11,9 +11,9 @@ requires: [three-principles-of-banach-spaces, adjoint-between-banach-spaces, ann
 proof: full
 sources:
   - ref: saito-bnb-theorem-and-minimum-modulus
-    loc: "3절, Theorem 28 과 증명 (pp.12–14), Theorem 29 (p.14), Theorem 30 (pp.14–15), Corollary 31 (p.15)"
+    loc: "1.2절, Theorem 8 (p.5); 3절, Theorem 24, Example 27 (p.12), Theorem 28 과 증명 (pp.12–14), Theorem 29 (p.14), Theorem 30 (pp.14–15), Corollary 31, Remark 34 (p.15)"
     checked: original
-    note: "네 조건이 같다는 것과 전사의 판정의 근거이다. 단위 공의 상의 폐포가 공을 포함한다는 것을 볼록집합의 분리로 얻고 열린 사상 정리의 뒷부분으로 잇는 길이 출처에 있다. 출처의 공역은 반사적인 바나흐 공간의 쌍대공간이고, 출처는 선택을 자유롭게 쓴다. 이 항목은 반사성을 가정하지 않는다. 쌍대작용소의 상이 닫혀 있으면 쌍대작용소가 아래에서 어림된다는 단계에는 쌍대공간의 열린 사상 정리 대신, 하한으로 합친 반노름과 급수를 쓰는 논법을 쓴다."
+    note: "네 조건이 같다는 것은 Corollary 31, 전사의 판정은 Theorem 29 와 30, 전단사의 판정은 Theorem 8 이다. Theorem 24 는 상이 닫혀 있는 것을 핵까지의 거리에 대한 어림으로 판정한다. 단위 공의 상의 폐포가 공을 포함한다는 것을 볼록집합의 분리로 얻고 열린 사상 정리의 뒷부분으로 잇는 길이 출처에 있다. 출처의 공역은 반사적인 바나흐 공간의 쌍대공간이고, 출처는 선택을 자유롭게 쓴다. Remark 34 는 정의역이 조밀한 닫힌 작용소에서 공역이 반사적이지 않아도 같은 방법으로 네 조건이 같다고 적는다. 이 항목은 반사성을 가정하지 않는다. 쌍대작용소의 상이 닫혀 있으면 쌍대작용소가 아래에서 어림된다는 단계에는 쌍대공간의 열린 사상 정리 대신, 하한으로 합친 반노름과 급수를 쓰는 논법을 쓴다. Example 27 은 구간의 L² 에서 변수를 곱하는 작용소의 상이 닫혀 있지 않다는 것으로, 반례 '상이 닫혀 있지 않은 작용소'와 같은 발상이다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "isClosed_range_iff_antilipschitz_of_injective, bijective_iff_dense_range_and_antilipschitz (Analysis/Normed/Operator/Banach.lean:408, 637)"
     checked: original

@@ -10,13 +10,17 @@ summary: 단위 공의 두 점이 떨어져 있으면 가운데 점이 그만큼
 requires: [normed-space, banach-space, cantor-complete-metric-space, norm-preserving-extension-theorem, separation-of-convex-sets-in-a-normed-space, bounded-linear-operator, distance-to-a-set, convex-set, jordan-von-neumann-theorem, lp-space-on-a-set, sum-of-nonnegative-terms-over-a-set, finitely-supported-and-null-functions, space-of-bounded-functions-is-banach, convexity-by-derivatives]
 sources:
   - ref: acosta-babb-exploring-convexity
-    loc: "Definition 4, Corollary 5, Proposition 6 (p.3), Example 7, Theorem 8, Example 9 (p.4), Corollary 30 과 증명 (p.12)"
+    loc: "Definition 4 와 그 뒤의 글, Corollary 5, Proposition 6 (p.3), Example 7, Theorem 8, Example 9 (p.4), Corollary 30 과 증명 (p.12)"
     checked: original
-    note: "정의, 내적공간이 고르게 볼록하다는 것, 엄격하게 볼록하지만 고르게 볼록하지 않은 노름, 유계 수열의 공간이 그렇지 않다는 것이 있다. Theorem 8 은 지수가 1 보다 큰 모든 L^p 를 말하고 증명은 다른 책을 가리킨다. (2)는 지수가 2 이상인 수열공간만 말하고 직접 증명한다. 출처의 정의에서 두 점의 거리가 정해진 수보다 크다는 조건은 이 항목에서 그 수 이상이라는 조건으로 바꾸었고, 두 정의는 같은 공간을 정한다. Corollary 30 은 지수가 1 보다 크고 유한한 L^p 의 닫힌 부분공간에 가장 가까운 점이 하나 있다는 것을 반사성에서 얻는다. (3)은 닫힌 볼록집합에서 완비만으로 얻는다."
+    note: "정의, 내적공간이 고르게 볼록하다는 것, 엄격하게 볼록하지만 고르게 볼록하지 않은 노름, 유계 수열의 공간이 그렇지 않다는 것이 있다. 반례 '엄격하게 볼록하지만 고르게 볼록하지 않은 노름'의 노름과 두 벡터는 Example 7 의 것과 같은 대상이다. Theorem 8 은 지수가 1 보다 크고 유한한 모든 L^p 를 말하고 증명은 다른 책을 가리킨다. (2)는 지수가 2 이상인 수열공간만 말하고 직접 증명한다. 출처의 정의에서 두 점의 거리가 정해진 수보다 크다는 조건은 이 항목에서 그 수 이상이라는 조건으로 바꾸었고, 두 정의는 같은 공간을 정한다. Corollary 30 은 지수가 1 보다 크고 유한한 L^p 의 닫힌 부분공간에 가장 가까운 점이 하나 있다는 것을 반사성에서 얻는다. (3)은 닫힌 볼록집합에서 완비만으로 얻는다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "UniformConvexSpace, exists_forall_closed_ball_dist_add_le_two_sub, UniformConvexSpace.toStrictConvexSpace, Analysis/Convex/Uniform/Space.lean:39, 55, 120"
     checked: original
     note: "단위벡터 두 개로 적은 정의에서 닫힌 단위 공의 두 점으로 적은 꼴과 엄격한 볼록성을 얻는다. 이 항목은 처음부터 닫힌 단위 공의 두 점으로 적는다."
+  - ref: zhou-characterizations-of-reflexive-spaces
+    loc: "1절 Definition 1.1 (p.1), 1.1절 Proposition 1.6 (p.2)"
+    checked: original
+    note: "닫힌 단위 공의 두 점으로 적은 정의이고, 두 점의 거리가 정해진 수보다 크다는 조건을 쓴다. Proposition 1.6 은 두 점의 노름 가운데 큰 것으로 적은 꼴이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

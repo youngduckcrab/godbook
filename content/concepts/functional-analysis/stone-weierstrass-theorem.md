@@ -18,6 +18,10 @@ sources:
     loc: "(45.5) (p.192)"
     checked: original
     note: "국소콤팩트 하우스도르프 공간에서 무한대에서 영이 되는 연속함수에 대한 정리로, 공통 영점이 없고 켤레에 닫혀 있다고 가정한다. (4)를 포함한다. 진술이 있고 증명은 다른 책을 가리킨다."
+  - ref: blackadar-farah-absoluteness-for-analysts
+    loc: "2.3.5 (p.8), 6.1.3 (p.28)"
+    checked: original
+    note: "이 정리의 증명에 선택 공리가 필요하지 않다고 적고 문헌을 가리킨다. 증명은 싣지 않는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

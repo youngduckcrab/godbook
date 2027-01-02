@@ -11,21 +11,21 @@ requires: [extreme-point-of-a-compact-convex-set, extreme-point, convex-set, con
 proof: full
 sources:
   - ref: karagila-zornian-functional-analysis
-    loc: "4.2절 Theorem 55 (p.25), Theorem 56, Theorem 57 (p.26), Corollary 59 (p.27)"
+    loc: "4.2절 Theorem 55 (p.25), Theorem 56, Theorem 57 (p.26), Corollary 59 와 그 앞의 Remark (p.27)"
     checked: original
-    note: "Theorem 55 는 선택 공리 아래에서 국소볼록공간의 모든 콤팩트 볼록집합에 대한 진술이다((1)). Corollary 59 는 선택 공리가 성립하지 않고 불 소 아이디얼 정리가 성립하면 이 일반적인 진술이 거짓이라고 적는다. 이 항목은 범함수의 집합을 정렬할 수 있다는 가정을 진술에 적는다."
+    note: "Theorem 55 는 선택 공리 아래에서 국소볼록공간의 모든 콤팩트 볼록집합에 대한 진술이다((1)). Corollary 59 는 선택 공리가 성립하지 않고 불 소 아이디얼 정리가 성립하면 이 일반적인 진술이 거짓이라고 적는다. 이 항목은 범함수의 집합을 정렬할 수 있다는 가정을 진술에 적는다. 그 Remark 는 볼록 껍질의 폐포가 전체이면 극점이 있다는 것을 적고, 이것이 (3)이다."
   - ref: blackadar-farah-absoluteness-for-analysts
-    loc: "6.1.6 (p.29)"
+    loc: "Proposition 2.0.1 (4) (p.3), 6.1.6 (p.29)"
     checked: original
-    note: "가분 바나흐 공간의 쌍대공간의 콤팩트 볼록집합에 대하여 선택 공리 없이 증명한다((2)의 (i)에서 가분인 경우). 출처는 선택 공리를 쓴 증명이 있으면 쓰지 않은 증명도 있다는 절대성 정리를 쓰고, 이 항목은 극점을 직접 만든다."
+    note: "가분 바나흐 공간의 쌍대공간의 콤팩트 볼록집합에 대하여 선택 공리 없이 증명한다((2)의 (i)에서 가분인 경우). 출처는 극점의 존재를 절대성 정리(정해진 꼴의 문장은 ZFC 의 정리이면 ZF 의 정리이기도 하다)에서 얻고, 볼록 껍질의 폐포가 전체라는 부분은 분리 정리와 면의 극점으로 보인다. 이 항목은 극점을 직접 만든다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "Analysis/Convex/KreinMilman.lean:95 (closure_convexHull_extremePoints)"
     checked: original
     note: "국소볼록공간에서 (1)의 형식 증명이다. 한–바나흐 분리 정리로 닫힌 볼록집합과 점을 가른다. 이 항목은 유한 개의 범함수로 유한차원 공간에 옮겨 거기서 가른다."
   - ref: bachir-krein-milman-ky-fan
-    loc: "1절 서론 (p.2)"
+    loc: "1절 서론 (p.2), Examples 1 (p.3)"
     checked: original
-    note: "국소볼록공간에서의 진술이 증명 없이 있다."
+    note: "국소볼록공간에서의 진술이 증명 없이 있다. Examples 1 은 바나흐 공간에서 볼록 껍질의 약위상에서의 폐포와 노름의 폐포가 같다는 것을 적고, (2)의 (ii)의 폐포와 관계가 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

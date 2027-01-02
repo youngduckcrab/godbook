@@ -10,13 +10,13 @@ summary: 곱의 노름이 노름의 곱 이하인 복소 바나흐 공간이면�
 requires: [normed-space, banach-space, tensor-algebra, center-and-opposite-ring, field, minimal-polynomial-in-a-finite-dimensional-algebra, space-of-bounded-operators, bounded-linear-operator, spectrum-of-an-operator, space-of-bounded-functions-is-banach, separable-normed-space, absolutely-convergent-series-in-a-normed-space, invertible-operators-and-neumann-series, compact-subsets-of-complex-plane, spectrum-is-nonempty, algebraically-closed-field, splitting-field, continuity-of-complex-operations, matrices-and-linear-maps-over-a-field, norms-on-finite-dimensional-spaces, completeness-of-lp-spaces, lp-space-on-a-set, finitely-supported-and-null-functions, extension-from-a-dense-subspace, absolutely-summable-scalar-function, pairing-of-natural-numbers, recursion-theorem]
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "6.1.1 Definition and basic properties, 식 (6.1.1)과 그 뒤의 정의 (p.135), 보기 (1)–(7) (p.136), Theorem 6.1 (p.136, 증명 p.137); 6.1.2절의 Theorem 6.2 (p.137), 식 (6.1.3), (6.1.4)와 Theorem 6.3 (p.138)"
+    loc: "6.1.1 Definition and basic properties, 식 (6.1.1)과 그 뒤의 정의 (p.135), 보기 (1)–(7) (p.136), Theorem 6.1 (p.136, 증명 p.137); 6.1.2절의 Theorem 6.2 (p.137), 식 (6.1.3), (6.1.4)와 Theorem 6.3 (p.138); 6.2.2절의 Lemma 6.2 (p.147, 증명 p.148); 6.4절의 Lemma 6.5, Corollary 6.3 (p.154)"
     checked: original
-    note: "출처의 대수는 결합법칙만 요구하고 단위원은 있으면 노름이 1 이라고 정한다. 이 항목은 단위원을 대수의 정의에 넣었다. 보기 (1), (3), (4), (5)는 (4)의 네 예와 같은 대상이거나(𝓛(X), ℓ¹(ℤ), 행렬) 그것을 포함하는 더 넓은 경우이다(콤팩트 공간 위의 연속함수). 출처는 노이만 급수와 분해 등식을 대수에서 바로 증명하고, 이 항목은 왼쪽 곱하기로 작용소의 정리에서 옮긴다."
+    note: "출처의 대수에는 단위원이 없을 수 있고, 있으면 노름이 1 이라고 정한다. 이 항목은 단위원을 대수의 정의에 넣었다. 보기 (1), (3), (4), (5)는 (4)의 네 예와 같은 대상이거나(𝓛(X), ℓ¹(ℤ), 행렬) 그것을 포함하는 더 넓은 경우이다(콤팩트 공간 위의 연속함수). Theorem 6.1 의 (2)는 (2)의 (iv), Lemma 6.2 는 (2)의 (vi), Lemma 6.5 와 Corollary 6.3 은 (7)에 해당한다. 출처는 노이만 급수와 분해 등식을 대수에서 바로 증명하고, 이 항목은 왼쪽 곱하기로 작용소의 정리에서 옮긴다."
   - ref: thill-normed-star-algebras
-    loc: "(4.3) (p.13), (4.5) (p.13), (4.8) 유리함수의 스펙트럼 사상 정리 (pp.14–15), (4.10) (pp.15–16), (4.11) (p.16), (5.5) (p.18)"
+    loc: "(3.5) (p.11), (4.3) (p.13), (4.5) (p.13), (4.8) 유리함수의 스펙트럼 사상 정리 (pp.14–15), (4.10) (pp.15–16), (4.11) (p.16), (5.5) (p.18), (10.1) (p.32), (10.2), (10.3) (p.33), (14.6) (p.44)"
     checked: original
-    note: "(2)의 (iii), (iv), (vii)과 (3), (5)의 (ii)에 해당한다. (4.8)은 스펙트럼에 극이 없는 유리함수까지 다루고, 증명은 이 항목의 (3)과 같이 일차식의 곱으로 나눈다. 출처의 대수에는 단위원이 없을 수 있어 (4.10)과 (4.11)은 0 을 뺀 집합의 식으로 적혀 있다."
+    note: "(2)의 (iii), (iv), (vii)과 (3), (5)의 (ii)에 해당한다. (3.5)는 군 위의 ℓ¹ 이고 군이 ℤ 일 때가 (4)의 (iv)이다. (10.1)–(10.3)은 닫힌 부분대수에서 스펙트럼의 경계와 실수 스펙트럼이 어떻게 되는지를 다루어 (5)의 (iii), (iv)와 겹치고, (14.6)의 (iii)은 (7)과 겹친다. (4.8)은 스펙트럼에 극이 없는 유리함수까지 다루고, 증명은 이 항목의 (3)과 같이 일차식의 곱으로 나눈다. 출처의 대수에는 단위원이 없을 수 있어 (4.10)과 (4.11)은 0 을 뺀 집합의 식으로 적혀 있다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

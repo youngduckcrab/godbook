@@ -11,13 +11,13 @@ requires: [c-star-algebra, banach-algebra, continuous-functional-calculus-for-se
 proof: full
 sources:
   - ref: thill-normed-star-algebras
-    loc: "(15.10) the operational calculus (p.51), (35.4) Theorem (Fuglede - Putnam - Rosenblum) (p.149)"
+    loc: "(15.10) the operational calculus (p.51), (35.4) Theorem (Fuglede - Putnam - Rosenblum) (p.149), (35.8) (p.151)"
     checked: original
-    note: "(1)과 (7)에 해당한다. (35.4)는 C*-대수의 두 정규원소에 대한 진술이고 같은 방법(지수함수와 리우빌 정리)으로 증명한다. 출처는 대수의 값을 갖는 정함수에 리우빌 정리를 쓰고, 이 항목은 내적을 취한 복소수값 정함수에 쓴다."
+    note: "(1)과 (7)에 해당한다. (35.4)는 C*-대수의 두 정규원소에 대한 진술이고 같은 방법(지수함수와 리우빌 정리)으로 증명한다. 출처는 대수의 값을 갖는 정함수에 리우빌 정리를 쓰고, 이 항목은 내적을 취한 복소수값 정함수에 쓴다. (35.8)은 스펙트럼의 고립점이 고윳값이라는 것으로 (3)의 (ii)의 앞부분과 겹친다."
   - ref: arcozzi-functional-analysis
-    loc: "3.9.1절의 정규작용소의 정의 (p.85), Theorem 7.6 (pp.177–178)"
+    loc: "3.9.1절의 정규작용소의 정의 (p.85), Theorem 4.6 (p.99, 증명 pp.99–100), Corollary 4.3 (p.100), 6.1.3절의 Lemma 6.1 (p.139)과 Theorem 6.5 (p.140), Theorem 7.6 (pp.177–178), Theorem 7.17 (i) (p.220), 7.9.2절의 (i) (p.230), (ii), (iii) (p.231)"
     checked: original
-    note: "Theorem 7.6은 유니터리 작용소에 단위원 위의 연속함수를 대입하는 것으로 (1)의 특수한 경우이다."
+    note: "Theorem 7.6은 유니터리 작용소에 단위원 위의 연속함수를 대입하는 것으로 (1)의 특수한 경우이다. Theorem 7.17 의 (i)은 (6)의 유니터리 작용소의 로그와, 6.1.3절은 '곱셈 작용소'와 겹친다. Theorem 4.6, Corollary 4.3 과 7.9.2절은 콤팩트 자기수반작용소의 대각화로 (8)의 특수한 경우이다. 이 강의가 쓰는 출처의 텍스트를 compact normal, normal and compact, diagonaliz, Hilbert-Schmidt 로 찾고 4장과 7장의 연습문제를 읽었으나 정규작용소에 대한 (8)의 진술은 나오지 않았다. (8)의 증명은 이 사이트가 썼다."
   - ref: blackadar-farah-absoluteness-for-analysts
     loc: "2.4.1 (p.10), 2.4.4 (p.10), 6.1.4 (p.28)"
     checked: original

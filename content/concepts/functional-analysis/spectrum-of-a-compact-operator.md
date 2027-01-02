@@ -11,9 +11,9 @@ requires: [normed-space, banach-space, well-orderably-separable-space, compact-o
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "Theorem 4.5 와 증명 (p.99), Proposition 4.1 (p.95)"
+    loc: "Theorem 4.5 와 증명 (p.99), Proposition 4.1 (p.95); 4.4.3절의 식 (4.4.7)과 Theorem 4.11 (p.110), Exercise 4.5 (p.110)"
     checked: original
-    note: "0 이 아닌 스펙트럼이 0 에만 쌓일 수 있고 고유공간이 유한차원이라는 것을 가분 힐베르트 공간에서, 무한차원이면 0 이 스펙트럼에 든다는 것을 바나흐 공간에서 적는다. 출처의 Theorem 4.5 는 매개변수의 정칙함수인 행렬식의 영점에서 나온다. 이 항목은 고유벡터가 생성하는 부분공간의 사슬을 쓰므로 실수 스칼라에서도 같은 증명이 된다."
+    note: "0 이 아닌 스펙트럼이 0 에만 쌓일 수 있고 고유공간이 유한차원이라는 것을 가분 힐베르트 공간에서, 무한차원이면 0 이 스펙트럼에 든다는 것을 바나흐 공간에서 적는다. 출처의 Theorem 4.5 는 매개변수의 정칙함수인 행렬식의 영점에서 나온다. 이 항목은 고유벡터가 생성하는 부분공간의 사슬을 쓰므로 실수 스칼라에서도 같은 증명이 된다. 식 (4.4.7)의 작용소는 '고윳값이 없는 콤팩트 작용소'의 작용소와 같고, Theorem 4.11 의 (ii)가 그 고윳값과 스펙트럼이다. 증명은 Exercise 4.5 에 맡긴다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "hasEigenvalue_iff_mem_spectrum (Analysis/Normed/Operator/Compact/FredholmAlternative.lean:223)"
     checked: original

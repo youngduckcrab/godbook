@@ -60,6 +60,7 @@
 - **조르당**: 조르당 곡선 정리와 조르당 가측(5단원이 둘을 함께 쓴다), 선형대수 4 의 조르당 표준형은 이름만 같다.
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: `euler-formula-for-drawings` 는 평면의 그림의 것이고, 다포체의 오일러 관계(`euler-relation-for-polytopes`)는 그림을 쓰지 않고 따로 증명한다. 벡터가 꼭짓점을 "가른다"는 값이 모두 다르다는 뜻이다(`linear-functions-separating-vertices`).
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: 그 강의의 **안쪽 영역** D·**바깥쪽 영역** E(`jordan-brouwer-separation-theorem`)는 매끄러운 초곡면의 여집합의 두 성분이다(모든 n ≥ 2). ins(𝒥) 는 ℂ 의 연속인 조르당 곡선의 것이다. **안쪽 벡터·바깥쪽 벡터**(`manifold-with-boundary`)는 경계점의 접벡터의 말이다.
+- 함수해석(`functional-analysis.md`)과 겹치는 것: 콤팩트 집합을 한 번 감는 닫힌 경로열의 유한 열 𝚪 의 존재는 `cycle-around-a-compact-set` (1)이고, 바나흐 공간값 함수의 ∫_𝚪 f 는 `integral-of-a-banach-valued-function` (4)이다.
 
 ## 증명되어 번호로 인용하는 것
 

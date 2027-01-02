@@ -11,9 +11,13 @@ requires: [normed-space, space-of-bounded-operators, compact-operator, norm-pres
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "Exercise 3.11 바로 앞의 쌍대작용소의 정의 (p.64), 4.1.2 의 콤팩트 작용소의 정의 (p.94)"
+    loc: "Exercise 3.11 바로 앞의 쌍대작용소의 정의와 Exercise 3.11 (ii) (p.64), 4.1.2 의 콤팩트 작용소의 정의 (p.94)"
     checked: original
-    note: "두 정의의 근거이다. 출처의 4장은 쌍대작용소의 콤팩트성을 진술하지 않는다. 이 강의가 쓰는 출처의 텍스트를 Schauder, adjoint, transpose 로 찾았으나 (1)과 (2)의 진술은 나오지 않았다. 증명은 이 사이트가 썼다."
+    note: "두 정의의 근거이다. Exercise 3.11 의 (ii)는 '수열공간의 곱셈 작용소'의 쌍대작용소와 겹친다. 이 강의가 쓰는 출처의 텍스트를 Schauder, adjoint, transpose, dual operator 로 찾고 4장의 연습문제를 읽었으나 노름공간에 대한 (1)과 (2)의 진술은 나오지 않았다. 증명은 이 사이트가 썼다."
+  - ref: blackadar-farah-karagila-hilbert-spaces
+    loc: "Proposition 7.1.4 (p.32), Corollary 7.1.5, 7.1.8 (p.33)"
+    checked: original
+    note: "힐베르트 공간에서 콤팩트 작용소의 수반작용소가 콤팩트라는 것으로 (4)의 일부이다. 출처는 콤팩트 작용소가 유한 계수 작용소의 노름 극한이라는 것에서 얻고, 선택 공리를 쓰지 않는다. 이 항목은 (1)에서 얻는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

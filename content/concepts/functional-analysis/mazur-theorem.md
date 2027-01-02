@@ -11,9 +11,9 @@ requires: [weak-and-weak-star-topology, locally-convex-topology, separation-of-c
 proof: full
 sources:
   - ref: ramesh-weak-topologies
-    loc: "2.2절 Proposition 2.24 와 증명 (pp.10–11), Corollary 2.25 (p.11)"
+    loc: "2.2절 Definition 2.19 와 그 뒤의 문장 (p.10), Proposition 2.24 와 증명 (pp.10–11), Corollary 2.25 (p.11); 연습문제 (6) (p.19)"
     checked: original
-    note: "Proposition 2.24 는 볼록집합이 닫힌집합인 것과 약닫힌집합인 것이 같다는 진술이고((1)), 한–바나흐 분리 정리로 증명한다. Corollary 2.25 는 약하게 수렴하는 수열의 볼록 결합으로 노름 수렴하는 수열을 얻는다((2)의 (ii)에서 번호가 k 이상이라는 조건을 뺀 꼴). 출처는 공간에 가정을 두지 않는다. 이 항목은 볼록 결합을 유리수 계수의 목록에서 가장 앞의 것으로 정한다."
+    note: "Proposition 2.24 는 볼록집합이 닫힌집합인 것과 약닫힌집합인 것이 같다는 진술이고((1)), 한–바나흐 분리 정리로 증명한다. Corollary 2.25 는 약하게 수렴하는 수열의 볼록 결합으로 노름 수렴하는 수열을 얻는다((2)의 (ii)에서 번호가 k 이상이라는 조건을 뺀 꼴). 출처는 공간에 가정을 두지 않는다. 이 항목은 볼록 결합을 유리수 계수의 목록에서 가장 앞의 것으로 정한다. Definition 2.19 는 약하게 수렴하는 수열로 적은 하반연속이고, 노름이 그런 함수라고 적는다((3)의 노름인 경우). 연습문제 (6)의 정규직교 기저는 반례 '볼록이 아닌 집합'과 같은 대상이다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "Analysis/LocallyConvex/WeakSpace.lean:42 (Convex.toWeakSpace_closure)"
     checked: original

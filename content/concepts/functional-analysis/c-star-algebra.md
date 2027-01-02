@@ -10,7 +10,7 @@ summary: 수반작용소처럼 행동하는 대합이 있고 원소와 그 대�
 requires: [banach-algebra, spectral-radius-in-a-banach-algebra, character-of-a-commutative-banach-algebra, gelfand-transform, holomorphic-functional-calculus, stone-weierstrass-theorem, tensor-algebra, field, normed-space, banach-space, separable-normed-space, well-orderably-separable-space, compact-space, continuous-map, homeomorphism, continuous-image-of-compact, hausdorff-space, distance-to-a-set, space-of-bounded-functions-is-banach, space-of-bounded-operators, hilbert-space, hilbert-space-adjoint, self-adjoint-operator, unitary-and-normal-operators, conjugate-transpose]
 sources:
   - ref: thill-normed-star-algebras
-    loc: "(2.8)–(2.10) (p.8), (2.13) (p.9), (7.5) (pp.23–24), (7.6) (p.24), (8.4) (p.26), (11.3)–(11.5) (pp.34–35), (11.8), (11.9) (p.36), (11.12) (p.37), (14.19) (p.47), (15.8), (15.9) (p.50), (15.10) (p.51), (21.5) (p.74)"
+    loc: "(2.8)–(2.10) (p.8), (2.11), (2.13) (p.9), (7.5) (pp.23–24), (7.6) (p.24), (8.4) (p.26), (11.3)–(11.5) (pp.34–35), (11.8), (11.9) (p.36), (11.12) (p.37), (14.19) (p.47), (15.8), (15.9) (p.50), (15.10) (p.51), (21.5) (p.74)"
     checked: original
     note: "(1)–(8)에 해당한다. 출처의 대수에는 단위원이 없을 수 있고, 이 항목은 바나흐 대수의 정의대로 단위원을 둔다. 자기수반 원소의 스펙트럼이 실수라는 것을 출처는 더 넓은 대합 대수의 판정에서 얻고, 이 항목은 스펙트럼을 순허수만큼 옮겨 (4)의 (i)처럼 바로 얻는다. 출처의 (15.8)은 곱셈적 범함수의 존재를 선택 공리에서 얻는다."
   - ref: blackadar-farah-absoluteness-for-analysts
@@ -21,6 +21,10 @@ sources:
     loc: "Mathlib/Analysis/CStarAlgebra/Spectrum.lean:137 IsStarNormal.spectralRadius_eq_nnNorm, :179 IsSelfAdjoint.mem_spectrum_eq_re, :257 spectrum_eq; Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean:135 gelfandTransform_map_star, :142 gelfandTransform_isometry, :157 gelfandTransform_bijective; Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean:96 characterSpaceHomeo, :112 continuousFunctionalCalculus"
     checked: original
     note: "차례로 (3), (4), (5), (6), (7)에 해당한다."
+  - ref: arcozzi-functional-analysis
+    loc: "3.9.1절의 Theorem 3.20 (vi) (p.85), Corollary 3.7 (p.86)"
+    checked: original
+    note: "힐베르트 공간의 작용소에서 T*T 의 노름이 T 의 노름의 제곱이라는 것과 자기수반작용소의 스펙트럼 반지름이 노름이라는 것이다. (1)의 (ii)와 (3)의 (i)의 특수한 경우이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

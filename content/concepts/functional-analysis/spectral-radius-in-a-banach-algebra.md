@@ -15,9 +15,9 @@ sources:
     checked: original
     note: "(1), (2), (3), (4)와 (5)의 (i)의 둘째 등식에 해당한다. 출처는 |λ| 가 하한과 같은 점이 있다는 것을 멱급수의 수렴 반지름과 수렴원 위의 특이점으로 증명한다. 이 항목은 1 의 n제곱근에서의 평균과 고른 연속으로 증명한다. 하한이 0 인 경우의 논법과 (4)의 증명의 뼈대는 출처와 같다."
   - ref: arcozzi-functional-analysis
-    loc: "6.1.2절, Theorem 6.4 (pp.138–139); 6.1.5절, Theorem 6.7 (Gelfand) (p.143); Theorem 6.12 (Mazur) (pp.156–157)"
+    loc: "6.1.2절, Theorem 6.4 (pp.138–139); 6.1.5절, Theorem 6.7 (Gelfand) (p.143); Theorem 6.12 (Mazur) (pp.156–157); 4.4.3절의 Theorem 4.10 (p.109)"
     checked: original
-    note: "(1)의 공집합이 아니라는 것, (2)의 (i), (3)에 해당한다."
+    note: "(1)의 공집합이 아니라는 것, (2)의 (i), (3)에 해당한다. Theorem 4.10 은 '거듭 적분하는 작용소'와 같은 식의 작용소를 L² 에서 다루어 스펙트럼이 {0} 이라는 것을 보인다."
   - ref: blackadar-farah-absoluteness-for-analysts
     loc: "2.3.2 Theorem (p.7)"
     checked: original
@@ -25,6 +25,7 @@ sources:
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean:139 pow_eNorm_pow_one_div_tendsto_nhds_spectralRadius, :190 Complex.nonempty_spectrum, :256 의 Gelfand–Mazur 정리"
     checked: original
+    note: "차례로 (2)의 (i), (1), (3)에 해당하는 형식 진술이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -44,6 +44,7 @@
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: **관성행렬**·관성모멘트(`inertia-matrix`)는 질점계의 것이고 관성지수와 다르다. **주축**은 그 고유벡터의 방향이다. 두 이차형식을 함께 대각화하는 것은 `simultaneous-diagonalization-of-two-quadratic-forms` 이다.
 - 특수상대성이론의 수학(`special-relativity-intro.md`)과 겹치는 것: ℝ^{1+n} 의 벡터와 부분공간에 붙인 ⊥, **반사** s_w(`lorentz-transformations-as-products-of-reflections`)는 표준내적이 아니라 η 에 대한 것이다.
 - 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: **커널 행렬**(`positive-semidefinite-kernel`)은 성분이 k(x_i, x_j) 인 행렬이고 그 강의는 그람 행렬이라 부르지 않는다. 커널은 선형사상의 핵이 아니다.
+- 함수해석(`functional-analysis.md`)과 겹치는 것: 힐베르트 공간의 양의 작용소의 √A, |T|, 극분해, 콤팩트 작용소의 특잇값(`square-root-and-polar-decomposition`)은 실행렬에서 여기의 것과 (7)이 잇는다. 극분해의 V 는 부분등거리이고 직교행렬이 아닐 수 있다. 리스 사영 P_σ 는 순열행렬이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

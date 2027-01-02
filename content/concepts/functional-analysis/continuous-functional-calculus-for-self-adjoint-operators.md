@@ -11,13 +11,21 @@ requires: [normed-space, hilbert-space, space-of-bounded-operators, hilbert-spac
 proof: full
 sources:
   - ref: arcozzi-functional-analysis
-    loc: "7.9.1절 Bounded operators, continuous calculus, spectrum 의 (ii), (iii) (pp.228–229), (v) (p.229)"
+    loc: "6.1.3절의 Lemma 6.1 (p.139)과 Theorem 6.5 (p.140); 7.9.1절 Bounded operators, continuous calculus, spectrum 의 (ii), (iii) (pp.228–229), (v) (p.229)"
     checked: original
-    note: "(2)의 등거리 함수 계산, (5)의 스펙트럼과 고유벡터에 해당한다. 출처는 유계가 아닐 수도 있는 자기수반작용소의 측도를 쓰는 함수 계산에서 이것을 얻는다. 이 항목은 측도를 쓰지 않고 다항식의 노름 등식에서 얻는다."
+    note: "(2)의 등거리 함수 계산, (5)의 스펙트럼과 고유벡터에 해당한다. 출처는 유계가 아닐 수도 있는 자기수반작용소의 측도를 쓰는 함수 계산에서 이것을 얻는다. 이 항목은 측도를 쓰지 않고 다항식의 노름 등식에서 얻는다. 6.1.3절은 L² 에서 함수를 곱하는 작용소의 노름과 스펙트럼을 구하고, '곱셈 작용소에 대입하기'는 그 공간이 ℓ² 인 경우이다."
   - ref: mathlib4-banach-spaces-and-algebras
     loc: "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean:112 continuousFunctionalCalculus, :117 continuousFunctionalCalculus_map_id, :162, :168 의 등거리 함수 계산"
     checked: original
     note: "출처는 C*-대수의 정규원소에서 겔판트 변환으로 만든다."
+  - ref: thill-normed-star-algebras
+    loc: "(12.1) (p.38), (12.2) (pp.38–39), (19.18) (p.68)"
+    checked: original
+    note: "(12.1)은 자기수반 원소의 함수 계산을 다항식의 노름 등식과 바이어슈트라스 정리로 얻는 정리이고, 측도와 곱셈적 범함수를 쓰지 않는다. (1)과 (2)의 길과 같다. (19.18)은 스펙트럼이 음이 아닌 것과 이차식의 값이 음이 아닌 것이 같다는 것으로 (3)의 순서와 겹친다. 출처는 복소수 스칼라의 C*-대수에서, 이 항목은 실수 스칼라까지 작용소에서 다룬다."
+  - ref: blackadar-farah-absoluteness-for-analysts
+    loc: "2.3.4–2.3.6, 2.3.8 (v) (p.8)"
+    checked: original
+    note: "다항식의 노름 등식, 자기수반 원소의 함수 계산, 함수의 부호와 작용소의 순서이다. (1), (2), (3)에 해당한다. 출처도 선택 공리가 필요하지 않다고 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

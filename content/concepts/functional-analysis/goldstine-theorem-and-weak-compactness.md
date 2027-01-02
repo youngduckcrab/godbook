@@ -15,13 +15,13 @@ sources:
     checked: original
     note: "Theorem 5.1 은 바나흐 공간에서 (1)의 (i)과 같은 진술이고, 유한차원 공간에서의 분리로 증명한다. Theorem 5.2 는 실수 스칼라에서 반사적인 것과 닫힌 단위 공이 약콤팩트인 것이 같다는 진술로 (4)에 해당하고, Corollary 5.5 는 반사적인 공간의 유계인 닫힌 볼록집합에 대한 것이다((3)의 (ii)). 출처는 정렬 가분을 가정하지 않는다."
   - ref: zhou-characterizations-of-reflexive-spaces
-    loc: "2절 머리글 (p.8), 6절 머리글 (p.40)"
+    loc: "2절 머리글 (p.7), 6절 머리글 (p.39)"
     checked: original
     note: "골드스타인 정리를 다른 문헌에서 인용하여, 반사적인 것과 닫힌 단위 공이 약콤팩트인 것이 같다고 적는다."
   - ref: acosta-babb-exploring-convexity
-    loc: "Theorem 27 (p.10), Theorem 29 의 증명 (p.11)"
+    loc: "Theorem 27 (p.10), Theorem 29 의 증명 (p.11), Corollary 30 과 증명 (p.12)"
     checked: original
-    note: "Theorem 27 은 반사적인 것과 쌍대공간의 약위상과 약*위상이 같은 것이 동치라고 적는다. Theorem 29 의 증명은 단위 공이 두 번 쌍대공간의 단위 공에서 약*조밀하다는 사실을 인용하여 쓴다."
+    note: "Theorem 27 은 반사적인 것과 쌍대공간의 약위상과 약*위상이 같은 것이 동치라고 적는다. Theorem 29 의 증명은 단위 공이 두 번 쌍대공간의 단위 공에서 약*조밀하다는 사실을 인용하여 쓴다. Corollary 30 은 반사적인 공간의 닫힌 부분공간에서 가장 가까운 점이 있다는 것을 약하게 수렴하는 부분수열로 얻는다((5))."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

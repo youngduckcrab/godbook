@@ -1,0 +1,10 @@
+type: paper
+authors: [Malte Lackmann]
+title: "The Octonionic Projective Plane"
+edition: "arXiv:1909.07047v1 (2019-09-16)"
+year: 2019
+url: https://arxiv.org/abs/1909.07047
+arxiv: "1909.07047"
+access: open
+license: "arXiv 비독점 배포 허가(열린 라이선스가 아니다)"
+note: "쪽수는 PDF 쪽이다. 호프 불변량의 정의와 푸앵카레 쌍대성으로 하는 계산(4.1절, 7–8쪽)에 쓴다. 문장을 옮기지 않는다. PDF 의 sha256 은 d3882e7f1a6670069e046ff51afed70cc5a2d475d1a03d6f50e675f8d8e39ef7."
