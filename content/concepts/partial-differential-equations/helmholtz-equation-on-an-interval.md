@@ -11,9 +11,17 @@ requires: [time-harmonic-waves, fundamental-solution-of-the-helmholtz-equation, 
 proof: full
 sources:
   - ref: zhu-burman-wu-cip-helmholtz
-    loc: "1절, 식 (1)–(3) (p.3); 2.1절, 식 (4)–(6), Lemma 2.1, 식 (7)–(9) (p.4)"
+    loc: "2.1절, 식 (1)–(3) (p.3), 식 (4)–(6), Lemma 2.1, 식 (7)–(9), Remark 2.1 (p.4)"
     checked: original
-    note: "한끝이 0 이고 다른 끝이 물결을 내보내는 문제 (1)–(3)과 그 그린 함수 (4)–(5), 해의 식 (6), 세 어림 (7)–(9)가 (4)의 것이다. 출처는 Lemma 2.1 의 증명을 Douglas 등의 논문에 맡긴다. (4)의 증명과 (1), (2), (3), (5)는 이 사이트에서 썼다."
+    note: "한끝이 0 이고 다른 끝이 물결을 내보내는 문제 (1)–(3)과 그 그린 함수 (4)–(5), 해의 식 (6), 세 어림 (7)–(9)가 (4)의 것이다. 출처는 Lemma 2.1 의 증명을 Douglas 등의 논문에 맡기고, 오른쪽 끝의 조건의 부호를 바꾼 문제에도 같은 결과가 성립한다고 적는다(Remark 2.1). (4)의 증명은 이 사이트에서 썼다."
+  - ref: gander-zhang-helmholtz-finite-differences
+    loc: "2.1절 식 (1)과 그 뒤의 설명 p.3"
+    checked: original
+    note: "양 끝의 값이 주어진 문제는 k/π 가 정수가 아닐 때 잘 놓인다고 적고, 오른쪽을 사인 급수로 펼치면 해의 계수가 k² − ξ² 으로 나눈 것이 된다고 적는다. (1)의 조건 sin k ≠ 0 과 같고, (5)는 그 나누는 수의 크기를 잰 것이다. 출처의 방정식은 u″ + k²u = f 이므로 f 의 부호가 반대이다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "11.1.1절 식 (587)–(589) p.185, 식 (594)–(596) pp.186–187"
+    checked: original
+    note: "직선 전체에서 오른쪽과 왼쪽으로 나가는 조건을 주어 그린 함수 (i/2k)exp(ik|x − ξ|) 를 얻는다. f 가 [0, 1] 밖에서 0 이면 (3)의 식과 같다. 두 해 (589)의 아래 부호의 것은 반례 '부호를 바꾼 조건은 들어오는 물결을 고른다'의 답이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

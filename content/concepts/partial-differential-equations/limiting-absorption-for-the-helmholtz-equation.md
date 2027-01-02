@@ -14,6 +14,14 @@ sources:
     loc: "1절 식 (1.1)–(1.2) p.1"
     checked: original
     note: "−Δu − (k² + iε)u = f 를 흡수가 있는 방정식으로 놓고 ε = 0 인 방정식과 견준다. 출처의 관심은 유계 영역이나 물체의 바깥에서 이산화한 연립방정식을 푸는 데 있다. 공간 전체에서의 이 항목의 진술과 증명은 이 사이트에서 썼다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[26.5] The Green function via direct diagonalization 절, 식 (26.20)–(26.24) pp.126–127"
+    checked: original
+    note: "에너지에 작은 양의 허수부 i0 을 더해 자유 입자의 그린 함수를 푸리에 적분으로 적고, 극점을 골라 나가는 구면파를 얻는다. 작은 허수부를 0 으로 보내 나가는 해를 고른다는 (2)와 같은 발상이다. 출처는 적분을 유수로 계산하고 극한의 뜻은 따지지 않는다."
+  - ref: moiola-spence-acoustic-transmission
+    loc: "2.2절 Definition 2.2 뒤의 설명 p.4"
+    checked: original
+    note: "파수의 허수부가 양수이면 방사 조건을 만족하는 함수가 무한대에서 지수함수로 줄어든다고 적고 다른 책을 가리킨다. (1)의 마지막 어림은 이 항목의 해가 줄어드는 빠르기이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

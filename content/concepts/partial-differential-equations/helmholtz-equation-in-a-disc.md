@@ -11,9 +11,9 @@ requires: [separation-for-the-helmholtz-equation, interior-helmholtz-problem-and
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Laplace Equation 장, Eigenvalue Problem in a Disk 소절, laplace.tex:5897–6063"
+    loc: "Laplace Equation 장, Eigenvalue Problems for the Laplacian Operator 절의 Eigenvalue Problem in a Disk 소절, laplace.tex:5897–6063; Cylindrical and Spherical Coordinates 소절의 예, laplace.tex:5496–5570; Wave Equation in Rⁿ 장, Polar, Cylindrical and Spherical Coordinates 소절, wave_equ_Rn.tex:1446–1623"
     checked: original
-    note: "원판에서 경계값이 0 인 라플라시안의 고윳값 문제를 극좌표의 변수분리로 풀어 베셀 함수와 그 영점을 얻는다. 경계값이 주어진 문제의 급수해와 그 수렴, 풀리지 않는 조건, 고리의 경우는 이 사이트에서 적고 증명했다."
+    note: "원판에서 경계값이 0 인 라플라시안의 고윳값 문제를 극좌표의 변수분리로 풀어 베셀 함수와 그 영점을 얻는다. 둘째 위치는 k = 0 인 방정식을 두 구면 사이에서 경계값을 주고 푸는 것으로, 안이 비어 있어 반지름의 두 해를 모두 쓴다는 (3)과 같은 발상이다. 셋째 위치는 테가 고정된 둥근 막의 파동방정식을 중심에 대해 대칭인 경우에 풀어, 파수가 J₀ 의 영점을 반지름으로 나눈 것이라고 적는다. 예시 '테를 조금 흔들면 가운데가 크게 떨린다'의 공명인 파수와 같은 대상이다. 경계값이 주어진 문제의 급수해와 그 수렴, 풀리지 않는 조건, k > 0 인 고리의 경우는 이 사이트에서 적고 증명했다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

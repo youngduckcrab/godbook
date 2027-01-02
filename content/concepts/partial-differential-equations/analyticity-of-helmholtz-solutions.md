@@ -11,9 +11,9 @@ requires: [open-set-in-metric-space, complex-number, complex-valued-integrals-ov
 proof: full
 sources:
   - ref: liu-sun-zhang-generalized-rellich
-    loc: "2절 p.3, 정리 2.6 앞의 증명 p.6"
+    loc: "2절 p.3; 2.1절 Lemma 2.2 의 증명 p.5, Lemma 2.4 의 증명 p.6"
     checked: original
-    note: "출처는 평면에서 흩어진 파동이 해석적이라는 것을 기본해의 해석성으로 설명하고(p.3), 큰 원판 밖에서 0 인 해가 바깥 영역 전체에서 0 이라는 결론을 'By analyticity' 로 얻는다(p.6). (1)과 (2)는 모든 차원에서 그 사실을 증명한 것이다. 지수함수를 곱해 조화함수로 옮기는 증명과 (3), (4)는 이 사이트에서 썼다."
+    note: "출처는 평면에서 흩어진 파동이 해석적이라는 것을 기본해의 해석성으로 설명하고(p.3), 큰 원판 밖에서 0 인 해가 바깥 영역 전체에서 0 이라는 결론을 해석성에서 얻는다(Lemma 2.2 와 Lemma 2.4 의 증명). (1)과 (2)는 모든 차원에서 그 사실을 증명한 것이다. 지수함수를 곱해 조화함수로 옮기는 증명과 (3), (4)는 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

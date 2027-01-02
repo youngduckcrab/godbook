@@ -11,9 +11,17 @@ requires: [time-harmonic-waves, analyticity-of-helmholtz-solutions, complex-l2-a
 proof: full
 sources:
   - ref: diwan-moiola-spence-coercive-formulations
-    loc: "1.1절, Definition 2.1, 식 (2.1a)–(2.1b), Definition 2.2, 식 (2.2) (p.2)"
+    loc: "2절, Definition 2.1, 식 (2.1a)–(2.1b) (p.2); 2.1절, Definition 2.2, 식 (2.2) (p.2)"
     checked: original
-    note: "벽의 계수가 1 인 안쪽 임피던스 문제와 그 약한 꼴을 정의한다. 이 항목은 벽의 계수 β 를 경계 위의 함수로 두었다. 해의 존재와 유일성을 콤팩트 작용소로 얻는 증명, 에너지 등식과 짝 문제는 이 사이트에서 썼다."
+    note: "벽의 계수가 1 인 안쪽 임피던스 문제와 그 약한 꼴을 정의한다. 이 항목은 벽의 계수 β 를 경계 위의 함수로 두었다. 유일성과 에너지 등식, 짝 문제의 증명은 이 사이트에서 썼다."
+  - ref: dionne-partial-differential-equations
+    loc: "Linear Elliptic Partial Differential Equations 장, Weakly Coercive Bilinear Mappings 절의 Gårding 부등식, elliptic.tex:1633–1773; Existence and Uniqueness of Solutions 절, elliptic.tex:1971–2069"
+    checked: original
+    note: "첫째 위치는 경계에서 0 인 함수의 공간에서 강한 타원형 작용소의 형식에 대한 고르딩 부등식이다. (4)는 경계의 항이 있는 형식에 대한 같은 꼴의 부등식이다. 둘째 위치는 그런 부등식을 만족하는 형식에서 동차 문제의 해가 0 뿐이면 해가 정확히 하나라는 것을 콤팩트 작용소로 증명하며, (1)의 존재의 증명과 같은 발상이다."
+  - ref: graham-spence-vainikko-absorption
+    loc: "2절 식 (2.1)–(2.3) pp.4–5, Remark 2.5 p.6"
+    checked: original
+    note: "벽의 계수를 수 η 로 둔 임피던스 문제의 약한 꼴을 적는다. ε = 0 으로 두면 이 항목의 kβ 가 상수 η 인 경우이다. 유일성에는 ε > 0 일 때 η 의 실수부가 0 이상이면 된다고 적고 그린 항등식을 쓰는 논법은 다른 문헌을 가리킨다. (3)의 에너지 등식에서 해가 하나뿐임을 얻는 것과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

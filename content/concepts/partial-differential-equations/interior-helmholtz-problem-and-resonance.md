@@ -11,9 +11,13 @@ requires: [time-harmonic-waves, dirichlet-eigenvalues-of-a-bounded-open-set, poi
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Elliptic Equations 장, Eigenvalue Problems for the Laplacian Operator (continued) 소절, elliptic.tex:3094–3190"
+    loc: "Linear Elliptic Partial Differential Equations 장, Existence and Uniqueness of Solutions 절의 Eigenvalue Problems for the Laplacian Operator (continued) 소절, elliptic.tex:3094–3186; Laplace Equation 장, Eigenvalue Problem in a Rectangle 소절, laplace.tex:5779–5895"
     checked: original
-    note: "디리클레 고윳값 문제의 약한 꼴과 고유함수의 직교, 푸아송 방정식을 고유함수로 펼쳐 계수를 고윳값으로 나누는 예가 있다. 고윳값을 뺀 방정식의 작용소 크기, 띠에 드는 영역의 어림, 경계 자료의 조건은 이 사이트에서 적고 증명했다."
+    note: "디리클레 고윳값 문제의 약한 꼴과 고유함수의 직교, 푸아송 방정식을 고유함수로 펼쳐 계수를 고윳값으로 나누는 예가 있다. 직사각형의 고윳값과 고유함수를 적고 두 변이 같으면 1, 2 와 2, 1 의 고윳값이 겹친다고 말하는 둘째 위치는 예시 '정사각형에서 공명에 다가가기'의 고윳값과 같은 대상이다. 고윳값을 뺀 방정식의 작용소 크기, 띠에 드는 영역의 어림, 경계 자료의 조건은 이 사이트에서 적고 증명했다."
+  - ref: diwan-moiola-spence-coercive-formulations
+    loc: "2.1.3절 Lemma 2.7 p.5"
+    checked: original
+    note: "임피던스 문제의 형식에 대하여 k² 이 첫 디리클레 고윳값 이상이면 자기 자신과 짝지은 값이 0 인 v 가 있고, k 가 작으면 강압적이라고 적으며 증명은 다른 문헌에 맡긴다. 경계에서 0 인 함수에서는 그 형식이 (4)의 q 와 같으므로, (4)와 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

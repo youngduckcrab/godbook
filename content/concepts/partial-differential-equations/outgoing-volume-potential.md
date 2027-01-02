@@ -11,9 +11,13 @@ requires: [complex-valued-integrals-over-open-sets, fundamental-solution-of-the-
 proof: full
 sources:
   - ref: hyvonen-schatzle-inverse-born-scattering
-    loc: "2절 식 (2.2)와 (2.4) p.3"
+    loc: "2절 식 (2.2)와 (2.4) p.3, 2.1절 식 (2.6) p.4"
     checked: original
-    note: "평면에서 원천이 κ²q(y)u(y, d) 인 부피 퍼텐셜을 산란파로 쓰고 그 먼 곳에서의 모양을 exp(−iκx̂·y) 를 곱한 적분으로 적는다. 이 항목은 3차원이고 원천이 주어진 함수이다. 증명은 이 사이트에서 썼다."
+    note: "평면에서 원천이 κ²q(y)u(y, d) 인 부피 퍼텐셜을 산란파로 쓰고 그 먼 곳에서의 모양을 exp(−iκx̂·y) 를 곱한 적분으로 적는다. 2.1절에서는 u 를 들어오는 평면파로 바꾼 (2.6)을 적고, 모든 방향에서 이 값을 아는 것은 q 의 푸리에 변환을 반지름이 2κ 인 원판에서 아는 것과 같다고 말한다. (1)의 (iii)의 푸리에 변환과 같은 발상이다. 이 항목은 3차원이고 원천이 주어진 함수이다. 증명은 이 사이트에서 썼다."
+  - ref: mansuripur-scattering-tutorial
+    loc: "9절 식 (98)–(100) p.23, 10절 식 (106)–(110) p.24"
+    checked: original
+    note: "3차원에서 오른쪽에 원천이 있는 헬름홀츠 방정식의 해를 exp(ikr)/r 을 곱한 부피 적분으로 적고, 관측점이 멀 때 exp(−ikx̂·y) 를 곱한 적분으로 바꾼다. 10절의 것이 스칼라 방정식이며 상수는 물리의 단위로 적혀 있다. (1)의 (iii)의 식과 같은 꼴이고, 출처는 적분의 미분가능성과 오차를 따지지 않는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

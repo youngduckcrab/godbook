@@ -11,9 +11,13 @@ requires: [open-set-in-metric-space, spherical-mean-in-rn, open-ball, bessel-fun
 proof: full
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Wave Equation in Rⁿ 장, Higher Odd Dimensional Spaces 절, wave_equ_Rn.tex:468–485, 575–625"
+    loc: "Wave Equation in Rⁿ 장, Existence of the Solution 절의 Higher Odd Dimensional Spaces 소절, wave_equ_Rn.tex:468–485, 575–625; Separation of Variables 절의 Polar, Cylindrical and Spherical Coordinates 소절, wave_equ_Rn.tex:1446–1599"
     checked: original
-    note: "함수의 구면 평균이 만족하는 미분방정식(라플라시안과 반지름 방향의 미분의 관계)은 출처의 명제이다. 출처는 그것을 파동방정식에 쓴다. 헬름홀츠 방정식에 쓴 (1)과 거기서 나오는 (2), (3), (4)의 증명은 이 사이트에서 썼다."
+    note: "함수의 구면 평균이 만족하는 미분방정식(라플라시안과 반지름 방향의 미분의 관계)은 출처의 명제이다. 출처는 그것을 파동방정식에 쓴다. 둘째 위치의 원판의 예는 반지름만의 함수로 F″ + F′/r + k²F = 0 을 풀어 원점에서 유계인 해가 J₀(kr) 의 상수배라고 적으며, n = 2 일 때 (3)의 함수와 같은 대상이다. 헬름홀츠 방정식에 쓴 (1)과 거기서 나오는 (2), (3), (4)의 증명은 이 사이트에서 썼다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[26.5] The Green function via direct diagonalization 절, 식 (26.22)–(26.23) p.126"
+    checked: original
+    note: "평면파 exp(ikr cos θ) 를 모든 방향에서 평균하면 1, 2, 3 차원에서 차례로 cos(kr), J₀(kr), sin(kr)/(kr) 이라고 적는다. 중심이 원점인 평면파에서 (1)이 주는 값과 같고, 예시 '평면파로 확인하기'와 예시 '한 차원에서는'의 비율과 같은 대상이다. 출처는 계산을 적지 않는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

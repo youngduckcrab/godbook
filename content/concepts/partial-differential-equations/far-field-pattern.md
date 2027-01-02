@@ -17,7 +17,11 @@ sources:
   - ref: liu-sun-zhang-generalized-rellich
     loc: "2절 식 (2.7) p.3"
     checked: original
-    note: "평면에서 나가는 해가 exp(ik|x|)/√|x| 에 방향의 함수와 1/|x| 차수의 오차를 더한 것을 곱한 꼴이라는 것을 증명 없이 적는다. 상수를 따로 빼지 않으며 (4)의 A 와 같다."
+    note: "평면에서 나가는 해가 exp(ik|x|)/√|x| 에 방향의 함수와 1/|x| 차수의 오차를 더한 것을 곱한 꼴이라는 것을 적고, 한켈 함수의 도함수의 식과 점근식 (2.6)에서 나온다고만 말한다. 상수를 따로 빼지 않으며 (4)의 A 와 같다."
+  - ref: dalla-riva-luzzini-musolino-obstacle-scattering
+    loc: "1절 p.3 끝의 전개, 식 (4) p.4"
+    checked: original
+    note: "3차원에서 물체의 바깥의 방사하는 해를 exp(ik|x|)/|x| 로 전개하고 그 계수를 원거리장이라 부른다. 식 (4)는 큰 구면 위의 적분으로 계수를 적은 것이며, D 의 자리에 큰 공을 넣은 (1)의 (ii)와 부호와 상수가 같다. 적분이 구면의 반지름에 따르지 않는다는 것도 적는다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

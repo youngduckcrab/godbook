@@ -11,9 +11,9 @@ requires: [complex-number, hankel-functions, spherical-hankel-functions, fundame
 proof: full
 sources:
   - ref: mansuripur-scattering-tutorial
-    loc: "3절 식 (15)–(20) p.3"
+    loc: "3절 식 (15)–(20) p.3; 4절 Example p.5; 6절 식 (50) p.12"
     checked: original
-    note: "출처는 3차원에서 exp(ik₀r)/r 을 쓰고 (∇² + k₀²)G = −4πδ 라고 적는다. 이 항목의 Φ_k 는 그것을 4π 로 나눈 것이므로 부호가 맞는다. 출처는 √(r² + ε) 로 특이점을 없앤 함수의 극한으로 설명하고, 이 항목은 작은 공을 떼어 내고 그린 항등식을 쓴다."
+    note: "출처는 3차원에서 exp(ik₀r)/r 을 쓰고 (∇² + k₀²)G = −4πδ 라고 적는다. 이 항목의 Φ_k 는 그것을 4π 로 나눈 것이므로 부호가 맞는다. 출처는 √(r² + ε) 로 특이점을 없앤 함수의 극한으로 설명하고, 이 항목은 작은 공을 떼어 내고 그린 항등식을 쓴다. 4절의 Example 은 작은 구면에서 법선도함수의 적분이 4π 로 간다는 것을 계산하며 (2)의 (i)과 같은 발상이다. 식 (50)은 관측점이 멀 때의 근사로, 4π 로 나누면 (5)의 (ii)의 첫 식의 주된 항과 같고, 오차는 적지 않는다."
   - ref: dalla-riva-luzzini-musolino-obstacle-scattering
     loc: "2절 p.5"
     checked: original
@@ -23,9 +23,13 @@ sources:
     checked: original
     note: "평면에서 기본해를 (i/4)H₀⁽¹⁾(k|x − y|) 로 두며 이 항목의 n = 2 인 것과 같다."
   - ref: jakobsen-introduction-to-pdes
-    loc: "11.1.1절 식 (596) p.187"
+    loc: "11.1.1절 식 (585)–(586) pp.184–185, 식 (589) p.185, 식 (596) p.187"
     checked: original
-    note: "한 차원에서 나가는 파동을 고르는 조건으로 (i/2k)exp(ik|x − ξ|) 를 얻는다."
+    note: "한 차원에서 나가는 파동을 고르는 조건으로 (i/2k)exp(ik|x − ξ|) 를 얻는다. 그 앞에서는 i 의 부호가 다른 두 해 (589)가 모두 방정식을 만족한다고 적으며, (6)과 반례 '나가는 기본해만 기본해인 것은 아니다'와 같은 발상이다. 식 (585)의 exp(−k|x − y|)/(2k) 는 k² 의 부호가 바뀐 방정식의 기본해로, 마지막 확인 질문의 한 차원 꼴이다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[26.6] Solving the Helmholtz equation in 1D/2D/3D 절, 식 (26.25)–(26.33) pp.127–128"
+    checked: original
+    note: "점 하나의 원천이 있는 헬름홀츠 방정식의 나가는 해를 3, 1, 2 차원에서 적는다. 출처의 q 를 1 로 두면 세 식이 모두 이 항목의 Φ_k 와 같다. 먼저 실수값인 해 cos(kr)/(4πr) 을 적고 동차방정식의 해를 더할 수 있다고 말한 뒤 나가는 조건으로 고르는 것은 반례 '나가는 기본해만 기본해인 것은 아니다'와 같은 대상이다. 1 차원에서 도함수가 뛰는 크기는 첫째 확인 질문과 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

@@ -10,9 +10,9 @@ summary: 상자, 원판, 공, 띠처럼 좌표마다 나뉘는 영역의 헬름�
 requires: [time-harmonic-waves, analyticity-of-helmholtz-solutions, interior-helmholtz-problem-and-resonance, dirichlet-eigenvalues-of-a-bounded-open-set, bessel-function, zeros-of-bessel-functions, laplacian-eigenvalues-on-a-disc, plane-wave-expansion, orthogonality-of-spherical-harmonics, spherical-hankel-functions, spherical-mean-in-rn, surface-integral-on-a-smooth-boundary, divergence-theorem-on-smooth-domains, reflection-principle-in-rn, fourier-cosine-and-sine-series, uniqueness-of-fourier-coefficients, uniform-convergence-for-c1-periodic-functions, weierstrass-m-test, separation-on-boxes-discs-and-balls]
 sources:
   - ref: dionne-partial-differential-equations
-    loc: "Laplace Equation 장, Separation of Variables 절, Cartesian Coordinates 소절과 Cylindrical and Spherical Coordinates 소절, laplace.tex:4259–5744"
+    loc: "Laplace Equation 장, Separation of Variables 절, Cartesian Coordinates 소절과 Cylindrical and Spherical Coordinates 소절, laplace.tex:4259–5744; Eigenvalue Problems for the Laplacian Operator 절, laplace.tex:5745–6337; Wave Equation in Rⁿ 장, Separation of Variables 절, wave_equ_Rn.tex:1226–1633"
     checked: original
-    note: "k = 0 인 라플라스 방정식을 직사각형과 공에서 변수분리로 푸는 예들이 있고, 출처는 이 절의 설명이 형식적이라고 적는다. 헬름홀츠 방정식으로 옮긴 절차와 (1)–(6)의 진술과 증명은 이 사이트에서 썼다."
+    note: "k = 0 인 라플라스 방정식을 직사각형과 공에서 변수분리로 푸는 예들이 있고, 출처는 이 절의 설명이 형식적이라고 적는다. 첫 예(4269–4436)는 직사각형의 한 변에만 값이 주어진 문제를 사인 급수로 푸는 것으로, (2)의 (i)에서 k = 0 으로 둔 것과 같은 급수이다. 둘째 위치에서는 −Δu = λu 를 직사각형, 원판, 공에서, 셋째 위치에서는 파동방정식을 직사각형과 원판에서 같은 방법으로 나눈다. λ = k² 으로 읽으면 사인의 곱, 베셀 함수와 각의 삼각함수의 곱, 반정수 차수의 베셀 함수와 구면조화함수의 곱이 나오며 (1)의 나뉜 해와 같은 대상이다. 그 두 위치의 경계값은 모두 0 이다. k > 0 일 때의 (2)와 번호가 큰 항의 크기 (5), 그리고 증명은 이 사이트에서 썼다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

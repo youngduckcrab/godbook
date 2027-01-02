@@ -11,13 +11,17 @@ requires: [bounded-domain-with-smooth-boundary, radiation-condition, connected-s
 proof: full
 sources:
   - ref: dalla-riva-luzzini-musolino-obstacle-scattering
-    loc: "2절 Theorem 2.3 과 그 증명 p.7"
+    loc: "2절 Theorem 2.3 p.7 과 그 증명 pp.7–8"
     checked: original
     note: "3차원에서 경계가 C^{1,α} 이고 바깥이 연결인 물체의 디리클레 문제에 방사하는 해가 정확히 하나 있다고 적고, 유일성은 다른 책에 맡긴다. 출처의 해는 경계까지 C^{1,α} 이다. 이 항목의 (1)은 경계값이 연속이라는 것만 가정하며, 그 증명과 (5)는 이 사이트에서 썼다."
   - ref: liu-sun-zhang-generalized-rellich
     loc: "2절 식 (2.1)–(2.5) pp.2–3"
     checked: original
     note: "평면에서 경계가 립시츠인 물체의 디리클레 문제와 노이만 문제가 k 의 허수부가 0 이상일 때 유일한 해를 가진다는 것을 잘 알려진 사실로 적는다."
+  - ref: moiola-spence-acoustic-transmission
+    loc: "부록 A p.21"
+    checked: original
+    note: "립시츠 물체의 투과 문제에서 유일성이 그린 항등식과 렐리히의 고전적인 결과에서 나온다고 적고 다른 문헌을 가리킨다. 이 항목의 (1), (2)도 에너지의 흐름을 계산한 뒤 렐리히 보조정리를 쓰는 길이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

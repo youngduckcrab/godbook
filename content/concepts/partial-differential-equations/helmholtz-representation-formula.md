@@ -13,11 +13,19 @@ sources:
   - ref: mansuripur-scattering-tutorial
     loc: "4절 식 (22)–(23) pp.4–5"
     checked: original
-    note: "출처는 안쪽으로 향하는 법벡터와 4π 를 나누지 않은 exp(ik₀r)/r 을 쓰므로 부호와 상수가 다르다. 디랙의 델타로 계산하고, 멀리 있는 구면의 기여는 장이 f(θ, φ)exp(ik₀r)/r 꼴이라고 놓고 버린다. 이 항목은 작은 공을 떼어 내고, 큰 구면의 기여가 0 으로 간다는 것을 방사 조건에서 끌어낸다."
+    note: "출처는 안쪽으로 향하는 법벡터와 4π 를 나누지 않은 exp(ik₀r)/r 을 쓰므로 부호와 상수가 다르다. 디랙의 델타로 계산하고, 멀리 있는 구면의 기여는 장이 f(θ, φ)exp(ik₀r)/r 꼴이라고 놓고 버린다. 출처의 Example(p.5)은 S 가 작은 구면일 때 적분이 중심의 값으로 가는 것을 계산하며, 이 항목의 증명에서 떼어 낸 작은 공의 몫과 같다. 이 항목은 작은 공을 떼어 내고, 큰 구면의 기여가 0 으로 간다는 것을 방사 조건에서 끌어낸다."
   - ref: liu-sun-zhang-generalized-rellich
     loc: "2절 식 (2.4) p.2, 그 뒤의 설명 p.3"
     checked: original
     note: "평면에서 (2)의 식을 나가는 해의 정의로 쓰고, k 의 허수부가 0 이상이면 좀머펠트 조건과 같다는 것을 다른 문헌에 맡긴다."
+  - ref: graessle-sauter-dtn-sphere
+    loc: "3.1절 식 (3.2a)–(3.2b) p.4, 식 (3.3)과 Proposition 3.2 의 1 p.5"
+    checked: original
+    note: "공의 바깥에서 점마다의 좀머펠트 조건 (3.3)을 만족하는 디리클레 문제의 해가 더 센 조건 (3.2a)도 만족한다고 적는다. s = −ik 로 옮기면 그 두 차수는 (4)의 것과 같다. 출처의 둘째 식은 반지름 방향의 도함수만 말하고, 이 항목은 편도함수마다 말한다."
+  - ref: dalla-riva-luzzini-musolino-obstacle-scattering
+    loc: "1절 식 (3)과 그 뒤의 설명 p.3"
+    checked: original
+    note: "3차원에서 k 가 0 이 아니면 좀머펠트 조건에서 해가 무한대에서 0 으로 간다는 것이 나온다고 적고 다른 책을 가리킨다. (4)의 첫 식은 그 빠르기를 준다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

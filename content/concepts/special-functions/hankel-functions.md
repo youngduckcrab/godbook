@@ -15,9 +15,17 @@ sources:
     checked: original
     note: "출처는 제1종 한켈 함수를 J_μ + iY_μ 로 쓰고, 그 절댓값을 (4.14)로 둔다. 이 항목의 기호는 Hk_ν = J_ν + iY_ν 이므로 뜻이 같다. 이 항목은 무한대에서의 모습으로 Hk_ν 를 먼저 정한 뒤 Y_ν 를 그 허수부로 둔다. 증명은 이 사이트에서 썼다."
   - ref: liu-sun-zhang-generalized-rellich
-    loc: "2절 pp.2–3"
+    loc: "2절 pp.2–3, 식 (2.6) p.3; 2.1절 식 (2.12) p.5"
     checked: original
-    note: "평면의 헬름홀츠 방정식에서 차수가 n 인 제1종과 제2종 한켈 함수를 쓰고, 차수 0 의 것으로 기본해를 적는다. 차수 0 의 것이 원점 둘레에서 어떻게 커지는지를 적은 (5)가 그 기본해에 쓰인다."
+    note: "평면의 헬름홀츠 방정식에서 차수가 n 인 제1종과 제2종 한켈 함수를 쓰고, 차수 0 의 것으로 기본해를 적는다. 차수 0 의 것의 도함수가 차수 1 의 것의 −1 배라는 등식은 (3)의 (i)의 마지막 말과 같고, 멀리에서의 점근식 (2.6)은 (2)의 (i)의 첫 식과 같다. 베셀 방정식의 해를 제1종과 제2종 한켈 함수의 일차결합으로 적는 (2.12)는 (2)의 (ii)의 꼴이다. 출처는 이것들을 증명 없이 쓴다."
+  - ref: dionne-partial-differential-equations
+    loc: "Review of some Special Functions 장, Bessel Functions 절, special_functions.tex:1459–1476"
+    checked: original
+    note: "제2종 베셀 함수 Y_ν 를 J_ν 와 J_{−ν} 의 식으로, 정수 차수에서는 그 극한으로 정하고 J_ν 와 일차독립인 해라고 적는다. 이 항목은 같은 이름의 함수를 한켈 함수의 허수부로 정한다."
+  - ref: cohen-lecture-notes-in-quantum-mechanics
+    loc: "[26.6] Solving the Helmholtz equation in 1D/2D/3D 절, 식 (26.31)–(26.33) p.128"
+    checked: original
+    note: "평면의 그린 함수를 적으면서 H₀ = J₀ + iY₀ 로 두고, Y₀ 의 도함수가 −Y₁ 이라는 것과 멀리에서의 모습을 증명 없이 적는다. (3)의 (i)과 (2)의 (i)의 허수부이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

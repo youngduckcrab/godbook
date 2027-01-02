@@ -11,9 +11,9 @@ requires: [open-set-in-metric-space, wave-equation-in-several-dimensions, comple
 proof: full
 sources:
   - ref: mansuripur-scattering-tutorial
-    loc: "2절 p.2 끝의 문단, 식 (11)–(14) p.3, 7절 p.15"
+    loc: "2절 p.2 끝의 문단, 식 (11)–(14) p.3, 6절 Example 1 p.8, 7절 p.15"
     checked: original
-    note: "출처는 진동수가 하나인 전자기장의 시간 인수를 exp(−iωt) 로 적고 k₀ = ω/c 로 두어 맥스웰 방정식에서 헬름홀츠 방정식을 얻는다. 이 항목은 같은 시간 인수를 쓰고 파동방정식 하나에서 시작한다. 평면파가 나아가는 것과 소멸하는 것으로 나뉜다는 말은 p.15 에 있다."
+    note: "출처는 진동수가 하나인 전자기장의 시간 인수를 exp(−iωt) 로 적고 k₀ = ω/c 로 두어 맥스웰 방정식에서 헬름홀츠 방정식을 얻는다. 이 항목은 같은 시간 인수를 쓰고 파동방정식 하나에서 시작한다. 평면파가 나아가는 것과 소멸하는 것으로 나뉜다는 말은 p.15 와 6절의 Example 1(p.8)에 있다."
   - ref: moiola-spence-acoustic-transmission
     loc: "2.2절 Remark 2.1, 식 (2.3) pp.4–5"
     checked: original
@@ -22,6 +22,18 @@ sources:
     loc: "2절 식 (2.1)–(2.3) p.2"
     checked: original
     note: "평면의 산란파에 부드러운 물체에는 값의 조건, 단단한 물체에는 법선도함수의 조건을 준다. 출처의 ν 는 물체 D 의 바깥쪽 법선이므로 파동이 있는 쪽을 향한다. 이 항목의 벽의 조건에서는 ν 가 파동이 있는 영역의 바깥쪽을 향한다."
+  - ref: jakobsen-introduction-to-pdes
+    loc: "11.1.1절 식 (590)–(593) pp.185–186"
+    checked: original
+    note: "원천이 있는 한 차원 파동방정식에 exp(−iωt)y(x) 를 넣어 k = ω/c 인 방정식을 얻고, exp(ikx) 를 오른쪽으로, exp(−ikx) 를 왼쪽으로 나아가는 파동이라 부른다. n = 1 에서 (1)의 (ii)와 (2)의 (i)이 말하는 것과 같다."
+  - ref: johnson-perfectly-matched-layers
+    loc: "6절 p.13"
+    checked: original
+    note: "두 차원에서 한 방향의 파수가 ω/c 보다 크면 다른 방향의 파수가 순허수가 되어 지수함수로 줄어드는 파동이 생긴다고 적는다. (2)의 (ii)의 소멸파와 같은 대상이다."
+  - ref: diwan-moiola-spence-coercive-formulations
+    loc: "2절 Definition 2.1 식 (2.1b) p.2"
+    checked: original
+    note: "바깥쪽 법선도함수에서 iku 를 뺀 것을 주는 경계 조건이다. 그것이 0 이면 이 항목의 임피던스 조건에서 β = 1 인 경우이고, 예시 '줄의 끝에서 임피던스 조건의 부호'의 앞의 조건과 부호가 같다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
