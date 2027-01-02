@@ -146,6 +146,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 특수상대성이론의 수학 | [`special-relativity-intro.md`](conventions/special-relativity-intro.md) |
 | 리만 기하 입문 | [`riemannian-geometry-intro.md`](conventions/riemannian-geometry-intro.md) |
 | 약해와 소볼레프 공간 입문 | [`sobolev-spaces-intro.md`](conventions/sobolev-spaces-intro.md) |
+| 위상미분 입문 | [`topological-derivative-intro.md`](conventions/topological-derivative-intro.md) |
 | 학습이론 입문 | [`learning-theory-intro.md`](conventions/learning-theory-intro.md) |
 | 수리금융 입문 | [`mathematical-finance-intro.md`](conventions/mathematical-finance-intro.md) |
 

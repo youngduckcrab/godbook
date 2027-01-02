@@ -46,6 +46,7 @@
 - **평면파**: 여기서는 exp(ix⟨ξ, w⟩) 이다. 특수상대성이론의 수학(`special-relativity-intro.md`)의 평면파(`electromagnetic-potential-and-plane-waves`)는 시각이 드는 전자기장이다.
 - **접속 공식**(`hypergeometric-connection-formula`)은 두 점의 둘레의 해를 잇는 식이고 리만 기하 입문(`riemannian-geometry-intro.md`)의 **접속**(`connection-on-a-manifold`)과 다르다. 스투름 비교 정리는 여기의 것이고, 리만 기하의 비교 정리는 그 강의에 없다.
 - 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`): 원판의 디리클레 고윳값(`dirichlet-eigenvalues-of-a-bounded-open-set` (6))은 여기의 `laplacian-eigenvalues-on-a-disc` 와 같은 수이고, 거기의 고유벡터는 함수가 아니라 𝐇¹₀ 의 원소이다.
+- 위상미분 입문(`topological-derivative-intro.md`): `eigenvalue-of-a-punctured-disc` 가 J₀, J₁ 과 j_{0,1} 을 그대로 쓴다. 그 강의의 범함수 J 와 값 j(ε) 는 베셀 함수나 영점이 아니다.
 
 ## 새로 있는 도구
 

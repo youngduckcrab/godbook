@@ -37,6 +37,7 @@
 - 볼록다포체와 격자점 세기(`convex-polytopes-and-lattice-points.md`)와 겹치는 것: 표준 단체는 원점을 품는 Δ_d 로 적는다(`ehrhart-examples` (2)). 단체의 부피는 `volume-of-a-simplex`, 다포체가 조르당 가측이라는 것은 `counting-and-volume` (2)에 있다.
 - 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: 열린집합 위의 적분과 반복적분, 변수 바꾸기(`integral-on-an-open-set`, `iterated-integrals-on-open-sets`, `change-of-variables-on-open-sets`)는 이 강의의 조르당 가측 집합 위의 적분의 상한으로 정한 것이다. U 가 조르당 가측이고 이 강의의 적분이 있으면 두 값이 같다. 그 강의의 J_g 는 행렬식의 **절댓값**이다.
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: "임계점"과 "임계값"의 이름은 이제 `regular-value-of-a-smooth-map` 에 있다(미분이 전사가 아닌 점. 실숫값이면 미분이 0). 이 강의의 항목들은 그대로 이름 없이 말한다.
+- 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: **Γ_g**(`inequalities-outside-a-small-disc` (3))는 선형 범함수이고 함수의 그래프 Γ_f 가 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

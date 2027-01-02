@@ -77,6 +77,7 @@
 - 특수함수 입문(`special-functions-intro.md`)과 겹치는 것: \mathscr{Y}_n(`orthogonality-of-spherical-harmonics`)은 n차 구면조화함수의 공간이고 허용함수의 집합 \mathscr{Y} 가 아니다. 그 강의의 **정류점**(`stationary-phase`)은 위상 함수의 도함수가 0 인 점이다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 여기의 **켤레점**(`conjugate-point`)은 그래프인 극값곡선의 것이고, 그 강의의 것은 늘 "측지선을 따른 켤레점"(`conjugate-points-along-a-geodesic`)이라 한다. **야코비 방정식**·**둘째 변분**도 거기서는 리만 다양체의 측지선의 에너지에 대한 것이다(`jacobi-field`, `second-variation-of-energy`). 변분의 매개변수는 거기서 s 이다.
 - 약해와 소볼레프 공간 입문(`sobolev-spaces-intro.md`)과 겹치는 것: **약한 도함수·약한 해**의 "약한"은 약한 극소와 관계없다. 경계값의 에너지 𝓔(g)(`boundary-values-of-finite-energy`)는 초과함수 𝓔_L 이 아니다.
+- 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: 그 강의의 **라그랑지언** Λ(t, v, w)(`lagrangian-of-a-state-equation`)는 상태방정식을 제약으로 본 것이고, 적분하는 함수 L 이 아니다.
 
 ## 증명되어 번호로 인용하는 것
 

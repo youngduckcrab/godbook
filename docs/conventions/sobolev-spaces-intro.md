@@ -91,7 +91,7 @@
 
 다른 강의와 겹치는 이름과 기호:
 
-- 위상미분 입문(`topological-derivative-intro`): 그 강의의 분극 인수 **μ(k)** 는 전도율 k 의 함수이고 노이만 고윳값 μ_k(Ω) 가 아니다. 전도율 k 는 `transmission-conditions` 의 k 와 같다.
+- 위상미분 입문(`topological-derivative-intro.md`): 그 강의의 분극 인수 **μ(k)** 는 전도율 k 의 함수이고 노이만 고윳값 μ_k(Ω) 가 아니다. 전도율 k 는 `transmission-conditions` 의 k 와 같다.
 - 힐베르트 공간과 함수해석 입문(`hilbert-spaces-intro.md`): 𝐋²([a, b])(`square-integral-completion`, J)와 𝐋²((a, b))(J_Ω)는 다른 완비화이고 `sobolev-functions-on-an-interval` (1)의 Φ 가 잇는다. 거기의 **T^\*** 는 수반작용소이다. 𝖬_a 는 수열공간의 곱셈 작용소이다. 콤팩트 작용소의 고윳값 λ_k 는 0 으로 가고 여기의 것은 무한히 커진다.
 - 편미분방정식 입문(`partial-differential-equations.md`): **디리클레 원리**(`dirichlet-principle`)는 함수의 것이고 최소의 존재를 말하지 않는다. `dirichlet-principle-with-existence` (4)가 둘을 잇는다. 거기의 𝖵_λ 는 정사각형까지 매끄러운 함수의 공간, **N_λ** 는 정수의 순서쌍의 집합이다. **최대 원리**도 함수의 것과 원소의 것(`weak-maximum-principle-for-weak-solutions`)이 따로이다.
 - 특수함수 입문(`special-functions-intro.md`): 원판의 고윳값 j²/R² 는 `laplacian-eigenvalues-on-a-disc` 에서 함수로, 여기의 `dirichlet-eigenvalues-of-a-bounded-open-set` (6)에서 원소로 얻는다.
@@ -135,17 +135,17 @@
 
 ### 위상미분 입문이 기대는 것
 
-뒤의 강의 `topological-derivative-intro` 가 쓰려고 번호를 붙여 둔 것이다. 진술을 고칠 때 먼저 본다.
+뒤의 강의 `topological-derivative-intro` 의 항목들이 번호로 인용하는 것이다(2027-01-02 에 항목 52개를 검색해 모았다). 진술을 고칠 때 먼저 본다.
 
-- 우변과 내적: `square-integrable-functions-on-an-open-set` (1), (4)(i)(ii)(iv), `l2-space-of-an-open-set` (1), (2)(ii)(iii), (4)(iii).
-- 원판과 그 바깥으로 나누기: `restriction-and-zero-extension-in-l2` (1)–(3), `multiplication-operators-on-l2-of-an-open-set` (4)(ii), (5).
-- 원에서 꺾인 함수: `weak-derivatives-of-classical-functions` (2)(i)(ii), `vanishing-boundary-values-criterion` (2), (4).
-- 𝐇¹, 𝐇¹₀ 의 계산: `weak-derivative` (2), (5), `sobolev-space-h1` (1), (2)(i), `local-approximation-in-h1` (3), `product-and-change-of-variables-in-h1` (1), `sobolev-space-h1-zero` (1), (3).
-- 구멍: `zero-extension-and-zero-on-a-ball` (1)(i), (2).
-- 해와 에너지: `poincare-friedrichs-inequality` (1), (3), `weak-solution-of-the-dirichlet-problem` (1), (2), `dirichlet-principle-with-existence` (1), `classical-and-weak-solutions` (1), `transmission-conditions` (1), (3).
-- 한 점 둘레의 매끄러움: `weyl-lemma` (3)(i), `weak-solutions-near-smooth-data` (2), `interior-estimates-for-harmonic-functions` (1).
-- 영역을 옮기기: `change-of-variables-in-l2` (2), `product-and-change-of-variables-in-h1` (2), (3), `sobolev-space-h1-zero` (4).
-- 고윳값: `rellich-theorem` (1), (3), `dirichlet-eigenvalues-of-a-bounded-open-set` (1), `smoothness-of-eigenfunctions` (2)(ii)(iii), `first-dirichlet-eigenfunction` (1), `small-holes-and-the-first-eigenvalue` (1)–(3).
+- 우변과 내적: `square-integrable-functions-on-an-open-set` (1), (4)(i)(ii)(iv), (5), `l2-space-of-an-open-set` (1), (2)(iii).
+- 원판과 그 바깥으로 나누기: `restriction-and-zero-extension-in-l2` (1), (2)(ii), (3), (4), (5), `multiplication-operators-on-l2-of-an-open-set` (1), (2)(i), (3), (4)(ii), (5)(ii).
+- 원에서 꺾인 함수: `weak-derivatives-of-classical-functions` (1)(i)(ii), (2)(ii), `vanishing-boundary-values-criterion` (2)(i)(ii), (4).
+- 𝐇¹, 𝐇¹₀ 의 계산: `weak-derivative` (5)(i), `sobolev-space-h1` (2)(i), `local-approximation-in-h1` (3), `product-and-change-of-variables-in-h1` (1), `sobolev-space-h1-zero` (1)(i), (3)(i), (5), `lipschitz-functions-of-l2-elements` (4)(ii)(iv).
+- 구멍과 한 점: `zero-extension-and-zero-on-a-ball` (1)(i), (2), `logarithmic-cutoffs-at-a-point` (2), (3).
+- 해와 에너지: `poincare-friedrichs-inequality` (1), (3), `weak-solution-of-the-dirichlet-problem` (1), (2), (3)(ii), (5)(i), `dirichlet-principle-with-existence` (1), `classical-and-weak-solutions` (1), (2), (4), `transmission-conditions` (1), `weak-maximum-principle-for-weak-solutions` (2).
+- 한 점 둘레의 매끄러움: `weak-solutions-near-smooth-data` (2).
+- 영역을 옮기기: `change-of-variables-in-l2` (2)(i), `product-and-change-of-variables-in-h1` (2), `sobolev-space-h1-zero` (4).
+- 고윳값: `dirichlet-eigenvalues-of-a-bounded-open-set` (1)(i)(ii), (2), (5), (6), `min-max-and-domain-monotonicity` (3)(i), `smoothness-of-eigenfunctions` (2)(ii), `first-dirichlet-eigenfunction` (1), (4), `small-holes-and-the-first-eigenvalue` (1).
 
 ## 인용할 때 조심할 것
 
@@ -164,7 +164,7 @@
 - `rellich-theorem` (1)은 𝐇¹₀ 의 것이다. 𝐇¹ 전체는 상자·원판·고리에서만 있다. 노이만 고윳값은 이 콤팩트성을 가정으로 둔다.
 - `dirichlet-eigenvalues-of-a-bounded-open-set` (1)(iii)의 기저는 W = 𝐇¹₀(Ω) 의 것이다. 일반의 W 에서는 W 의 𝐋² 에서의 폐포의 기저이다. λ₁(W) 의 고유벡터는 v ∈ W 에서만 방정식을 만족하므로 매끄러움은 `smoothness-of-eigenfunctions` (2)(iii)의 조건을 확인하고 쓴다.
 - 첫째 고유함수의 부호와 λ₁ < λ₂ 는 연결일 때만이다.
-- `min-max-and-domain-monotonicity` (5)는 빠르기만 말한다. 바일의 법칙(부피가 드는 극한)은 없다. `small-holes-and-the-first-eigenvalue` 에는 위쪽 한계만 있고 첫 항의 정확한 계수는 없다.
+- `min-max-and-domain-monotonicity` (5)는 빠르기만 말한다. 바일의 법칙(부피가 드는 극한)은 없다. `small-holes-and-the-first-eigenvalue` 에는 첫 항의 정확한 계수가 없다. 그것은 위상미분 입문의 `expansion-of-the-first-eigenvalue` (1)에 있다.
 - 노이만 고윳값은 영역에 단조가 아니다. μ_k(Ω) ≤ λ_k(Ω) 만 있고, 첨자를 하나 옮긴 부등식은 없다.
 - 원 위의 경계 자취는 θ 로 잰 것이라, `boundary-trace-on-circles` (4)의 부분적분에는 반지름이 곱해진다.
 - `gluing-and-extension-across-circles-and-faces` (4)의 상수는 두 반지름에 따른다. 크기에 따르지 않는 것은 원판의 (2)와 `neumann-problem-in-weak-form` (4)이다.

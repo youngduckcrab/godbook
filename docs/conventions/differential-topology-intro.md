@@ -71,6 +71,7 @@
 - **모스 지수**는 음의 관성지수 n₋(H) 이고 벡터장의 지표와 다르다. 이음은 ind_p(grad_M f) = (−1)^λ. 변분법의 모스 지표(이 사이트에 없다)와 다르다. **모스 함수**는 임계점이 없어도 되고 임계값이 서로 다를 필요도 없다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: **정칙점**은 같은 뜻이다(`completely-integrable-system`). 다양체에 머무는 운동은 `constrained-motion` 이다. 원환면 𝕋ⁿ(`compact-level-sets-are-tori`)은 ℝ²ⁿ 의 부분집합이다. 2-형식의 **비퇴화**(`darboux-theorem`)는 임계점의 비퇴화와 다르다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 접벡터의 집합 TM(`tangent-bundle-of-a-manifold`)과 접벡터장의 적분곡선·흐름(`flow-on-a-manifold`)이 그 강의에 있다. 그 강의의 **법벡터**는 ℝᴺ 이 아니라 큰 다양체의 접공간 안에서 잡는다(`second-fundamental-form-of-a-submanifold`). **지표 형식** ℐ_γ(`second-variation-of-energy`)는 벡터장의 지표, 모스 지수와 다르다.
+- 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: **위상미분**(`topological-derivative`)은 작은 구멍을 낼 때의 변화를 크기 함수로 나눈 극한이고 미분위상과 이름만 비슷하다.
 
 ## 증명되어 번호로 인용하는 것
 

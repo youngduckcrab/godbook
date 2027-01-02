@@ -71,6 +71,7 @@
 - 람다 계산과 유형론 입문(`lambda-calculus-and-types-intro.md`)과 겹치는 것: 그 강의의 **유형**(`simply-typed-lambda-terms`)은 람다 항에 붙이는 명제 논리식이고 기호열의 유형 t_x 와 다르다.
 - (다른 강의와의 겹침) 이 강의의 엔트로피는 자연로그이고, 암호론 입문(`cryptography-intro.md`)의 최소 엔트로피는 밑이 2 이다. 통계역학과 스며들기 입문의 엔트로피는 이 강의의 것이다.
 - 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: err_s^γ(f)(`margin-generalization-bound`)는 표본에서 마진이 γ 에 못 미치는 점의 비율이고 err_m 과 다르다. ℋ|_C(`shattering-and-growth-function`)는 S|_F 와 같은 꼴이다.
+- 위상미분 입문(`topological-derivative-intro.md`)과 겹치는 것: **용량** cap_Ω(z, ε)(`capacity-of-a-small-disc`)은 에너지의 최솟값이고 채널 용량 Cap(W) 가 아니다.
 
 ## 증명되어 번호로 인용하는 것
 
