@@ -1,0 +1,10 @@
+type: paper
+authors: [Timo Betcke, Simon N. Chandler-Wilde, Ivan G. Graham, Stephen Langdon, Marko Lindner]
+title: Condition number estimates for combined potential integral operators in acoustics and their boundary element discretisation
+edition: arXiv:1007.3074v1 (2010년 7월 19일)
+year: 2010
+url: https://arxiv.org/abs/1007.3074
+arxiv: "1007.3074"
+access: open
+license: arXiv.org 비독점 배포 허락 (arXiv 의 표시. 문서 안에는 따로 허락 문구가 없다)
+note: "바깥 디리클레 문제의 결합 적분방정식과 그 조건수를 다루는 논문이다. 쪽수는 인쇄된 쪽 번호로 적으며 인쇄 쪽 = PDF 쪽이다. 층 퍼텐셜의 기본 성질은 다른 책을 가리키고 증명하지 않는다. 경계 작용소에 2 를 곱해 두므로 이 사이트의 식과 인수가 다르다."

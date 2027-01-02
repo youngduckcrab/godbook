@@ -1,7 +1,7 @@
 ---
 title: 기본해와 방사 조건
-summary: "멀리에서 나가는 파동처럼 보이는 구면 한켈 함수와 한켈 함수를 정하고, 그것으로 헬름홀츠 방정식의 기본해를 적는다. 물체 바깥의 해 가운데 나가는 것을 골라내는 방사 조건을 세우고 에너지의 유량과 잇는다."
-concepts: [spherical-hankel-functions, hankel-functions, fundamental-solution-of-the-helmholtz-equation, radiation-condition]
+summary: "멀리에서 나가는 파동처럼 보이는 구면 한켈 함수와 한켈 함수를 정하고, 그것으로 헬름홀츠 방정식의 기본해를 적는다. 물체 바깥의 해 가운데 나가는 것을 골라내는 방사 조건을 세우고 에너지의 유량과 잇는다. 이 조건에서 표현 공식과 먼 곳에서의 모양, 바깥 문제의 유일성을 얻고, 흡수를 없애는 극한으로 같은 해에 이른다."
+concepts: [spherical-hankel-functions, hankel-functions, fundamental-solution-of-the-helmholtz-equation, radiation-condition, helmholtz-representation-formula, far-field-pattern, outgoing-volume-potential, rellich-lemma-for-the-helmholtz-equation, uniqueness-for-exterior-helmholtz-problems, limiting-absorption-for-the-helmholtz-equation]
 ---
 
 물속에 돌을 던지면 둥근 물결이 바깥으로 퍼집니다. 가장자리에서 가운데로 모여드는 물결도 같은 방정식의 해이지만, 그런 물결을 보는 일은 없습니다. 헬름홀츠 방정식에서는 시간이 사라졌으므로 두 물결을 시간의 앞뒤로 가려낼 수 없습니다. 이 단원은 나가는 파동을 공간의 함수만 보고 알아내는 법을 다룹니다.
@@ -13,3 +13,11 @@ concepts: [spherical-hankel-functions, hankel-functions, fundamental-solution-of
 [[fundamental-solution-of-the-helmholtz-equation|헬름홀츠 방정식의 기본해]]는 점 하나의 원천이 만드는 파동입니다. 원점 가까이의 일은 라플라시안의 기본해와 같고, 멀리의 일은 다릅니다. 멀리에서의 어림을 상수가 있는 부등식으로 적어 두었으니, 원천을 $y$로 옮겼을 때 위상이 어떻게 바뀌는지를 그림을 그려 확인해 보십시오.
 
 [[radiation-condition|방사 조건]]은 이 단원의 물음에 답합니다. 큰 구면에서 $\partial_ru - iku$의 크기를 적분한 것이 $0$으로 가면 나가는 해입니다. 이 정의에서, 나가는 해가 멀리에서 가진 크기와 물체를 떠나는 에너지가 같은 수의 두 얼굴이라는 것이 곧바로 나옵니다. 나가는 해의 예와 나가지 않는 해의 예를 견주며 부호를 손에 익히십시오.
+
+나머지 여섯 항목은 이 조건을 도구로 씁니다. [[helmholtz-representation-formula|헬름홀츠 방정식의 표현 공식]]은 해의 모든 값을 경계에서의 값과 법선도함수로 적습니다. 안쪽의 식과 바깥쪽의 식은 부호만 다르고, 바깥쪽에서 큰 구면의 몫이 사라지는 까닭이 방사 조건입니다. 뒤의 단원들이 가장 자주 펼쳐 볼 식이니 법선이 어느 쪽을 향하는지를 확인하며 읽으십시오.
+
+[[far-field-pattern|먼 곳에서의 모양]]은 물체에서 멀리 떨어진 사람이 재는 것입니다. 파동은 방향만의 함수 하나에 모두 담깁니다. [[outgoing-volume-potential|밖으로 나가는 부피 퍼텐셜]]은 공간에 퍼져 있는 원천이 만드는 파동입니다. 이때의 모양은 원천의 푸리에 변환을 구면 하나에서 본 것이므로, 밖에서는 아무것도 들리지 않는 원천도 있습니다.
+
+[[rellich-lemma-for-the-helmholtz-equation|헬름홀츠 방정식의 렐리히 보조정리]]와 [[uniqueness-for-exterior-helmholtz-problems|바깥 문제의 유일성]]은 한 짝입니다. 멀리에서 에너지가 없으면 파동도 없다는 것이 앞의 항목이고, 벽이 에너지를 내지 않으면 멀리에도 에너지가 없다는 것이 뒤의 항목입니다. 바깥 문제의 유일성에서 (5)의 증명이 이 단원에서 가장 깁니다. 처음에는 단단한 벽의 증명을 먼저 읽고, 벽에서 기울기를 모를 때 무엇이 더 필요한지를 생각한 뒤에 읽는 것이 좋습니다.
+
+[[limiting-absorption-for-the-helmholtz-equation|흡수를 없애는 극한]]은 방사 조건을 다른 쪽에서 다시 만납니다. 매질이 소리를 조금 흡수한다고 하면 먼 곳의 조건 없이도 해가 하나로 정해지고, 흡수를 없애면 나가는 해가 남습니다.

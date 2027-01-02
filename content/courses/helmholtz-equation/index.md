@@ -1,13 +1,13 @@
 ---
 title: 헬름홀츠 방정식과 음향 산란
 title_en: The Helmholtz Equation and Acoustic Scattering
-summary: 한 진동수로 진동하는 소리와 빛의 공간 방정식인 헬름홀츠 방정식을 다룹니다. 기본해와 방사 조건, 공명, 구와 원에서의 분리된 해, 경계적분방정식과 변분법, 산란 단면적과 원거리장, 높은 진동수의 근사, 유한요소와 흡수층을 저마다 언제 쓰고 어디서 막히는지와 함께 익히고, 바깥 문제의 해의 존재와 유일성을 증명하는 강의입니다.
+summary: 한 진동수로 진동하는 소리와 빛의 공간 방정식인 헬름홀츠 방정식을 다룬다. 기본해와 방사 조건, 공명, 구와 원에서의 분리된 해, 경계적분방정식과 변분법, 산란 단면적과 원거리장, 높은 진동수의 근사, 유한요소와 흡수층을 저마다 언제 쓰고 어디서 막히는지와 함께 익히고, 바깥 문제의 해의 존재와 유일성을 증명하는 강의이다.
 level: grad
 order: 117
 track: 해석
-requires: [complex-analysis, fourier-series, symmetry-of-plane-and-space, discrete-probability, number-theory-3, language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, differential-geometry-of-surfaces, differential-fields-and-elementary-integration, ordinary-differential-equations, fourier-transform-and-zeta, geometry-of-numbers-intro, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, special-relativity-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations, heat-equation, wave-equation]
+requires: [polynomials-fields-and-galois, complex-linear-algebra, schrodinger-equation, complex-analysis, fourier-series, symmetry-of-plane-and-space, discrete-probability, number-theory-3, language-of-math, analysis-intro, topology-intro, linear-algebra, linear-algebra-2, linear-algebra-3, riemann-integral, improper-integrals, metric-spaces-and-completeness, series-and-power-series, complex-numbers, multivariable-analysis, multivariable-analysis-2, vector-calculus, differential-forms-and-stokes, differential-topology-intro, convexity-and-linear-programming, differential-geometry-of-surfaces, differential-fields-and-elementary-integration, ordinary-differential-equations, fourier-transform-and-zeta, geometry-of-numbers-intro, mathematical-statistics-intro, hilbert-spaces-intro, functional-analysis, numerical-analysis-intro, special-relativity-intro, partial-differential-equations, sobolev-spaces-intro, special-functions-intro, laplace-and-poisson-equations, heat-equation, wave-equation]
 status: in-progress
-planned_units: [기본해와 방사 조건, 분리된 해와 산란, 바깥 문제의 존재, 산란의 물리량과 매질, 높은 진동수, 수치 방법, 방법 고르기]
+planned_units: [분리된 해와 산란, 바깥 문제의 존재, 산란의 물리량과 매질, 높은 진동수, 수치 방법, 방법 고르기]
 ---
 
 기둥 뒤에 서 있어도 옆방의 음악은 들립니다. 낮은 음은 기둥을 돌아오고, 높은 음은 기둥의 그림자에 가립니다. 같은 기둥인데 진동수에 따라 이렇게 다른 까닭은 무엇일까요? 물체에 부딪혀 흩어진 파동을 멀리에서 재면 그 물체에 대해 무엇을 알 수 있을까요?
