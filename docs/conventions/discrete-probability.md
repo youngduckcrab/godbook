@@ -37,6 +37,7 @@
 - 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: 그 강의의 **밀도의 뜻으로 독립**(`independence-and-samples-with-densities`)은 밀도가 있는 통계량의 말이고 이 강의의 독립과 다른 정의이다. 연속형의 **사건**은 표본공간의 부분집합 가운데 일부이다. 표본평균은 X̄_n 으로 쓰고 이 강의의 S̄_n 에 해당한다. 자연모수 η 는 음이항분포 η_{r,p} 와 다르다.
 - 집합론 2(`set-theory-2.md`)와 겹치는 것: 그 강의의 Fix(F)(`closure-points-and-fixed-points`)는 정렬집합 위의 함수의 고정점의 집합이고, 여기의 Fix(σ) 는 치환의 것이다.
 - 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: 편향–분산 분해(`bias-variance-decomposition`)의 **분산**은 입력마다의 예측의 분산을 자료분포로 평균한 수이다. 표본공간을 T, 그 위의 확률 질량 함수를 μ 로 쓴다.
+- 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 최대예상손실 VaR_α(L)(`value-at-risk`)은 분산 Var(X) 가 아니다. 대문자 R 과 아래첨자 α 로 구별한다. 수익의 공분산을 모은 행렬은 𝖢(`portfolio-mean-and-variance`)이다.
 
 ## 증명되어 번호로 인용하는 것
 

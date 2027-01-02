@@ -146,6 +146,7 @@ grep -rn '<이름이나 기호>' docs/conventions.md docs/conventions/
 | 특수상대성이론의 수학 | [`special-relativity-intro.md`](conventions/special-relativity-intro.md) |
 | 리만 기하 입문 | [`riemannian-geometry-intro.md`](conventions/riemannian-geometry-intro.md) |
 | 학습이론 입문 | [`learning-theory-intro.md`](conventions/learning-theory-intro.md) |
+| 수리금융 입문 | [`mathematical-finance-intro.md`](conventions/mathematical-finance-intro.md) |
 
 글 속의 '위 "○○" 줄', '아래 "○○" 줄'은 같은 파일 안의 줄이다. 파일 안에 없으면 줄의 이름으로 전체를 검색한다.
 

@@ -87,6 +87,7 @@
 - 수리통계학 입문(`mathematical-statistics-intro.md`)과 겹치는 것: 베타밀도 β_{a,b}(`gamma-and-beta-densities`)는 벨 기저 β_{ab} 가 아니고, 사전밀도 ρ(`conjugate-priors`)는 밀도작용소가 아니다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의의 **상태공간**(`newton-equation-of-motion`)은 Q⌢ℝᴺ 이고 여기의 ℂ^X 가 아니다. **푸아송 괄호** {F, G} 는 함수이다.
 - 리만 기하 입문(`riemannian-geometry-intro.md`)과 겹치는 것: 파울리 군 𝒫_n 과 위첨자로 적는 𝒫ⁿ(`projections-of-rank-one`)은 다르다.
+- 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 청구권을 **복제한다**(`arbitrage-free-price-process`)는 같은 금액을 주는 거래 전략이 있다는 말이고 상태의 복제(`no-cloning-theorem`)와 관계없다. 켈리 기준(`kelly-criterion`)의 **놀이**는 혼자 되풀이하는 내기이다.
 
 ## 증명되어 번호로 인용하는 것
 

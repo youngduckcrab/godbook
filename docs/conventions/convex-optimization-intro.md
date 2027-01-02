@@ -107,6 +107,7 @@
 - 미분위상 입문(`differential-topology-intro.md`)과 겹치는 것: **비퇴화**(`nondegenerate-critical-point`)는 임계점에서 헤세 행렬이 가역이라는 것이고 양의 정부호를 요구하지 않는다. 자기일치 함수의 비퇴화와 다르다.
 - 고전역학의 수학(`classical-mechanics-intro.md`)과 겹치는 것: 그 강의의 **라그랑지언** ℒ(`natural-lagrangian`)은 자리와 속도의 함수이고 제약의 라그랑지언이 아니다. **구속 승수**(`constraint-force-and-existence`)는 부호의 조건이 없다.
 - 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: 리지가 둘 더 있다. `kernel-ridge-regression` 은 (1/n)Σ(f(x_i) − y_i)² + λ‖f‖², `ridge-risk-with-fixed-design` 은 ‖Y − Ab‖² + g‖b‖² 을 가장 작게 하므로 여기의 Ψ 와 계수가 다르다(뒤의 것은 g = γ 일 때 2Ψ 이다). 온라인 경사하강법(`online-gradient-descent`)의 번호는 1 부터이고 강볼록의 상수는 λ 이다.
+- 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 옵션의 **장벽**(`barrier-and-lookback-options`)은 주가가 닿는지를 보는 수이고 로그 장벽·자기일치 장벽과 관계없다. **최적**은 그 강의에서 멈춤 시각과 마지막 금액의 말이다.
 
 ## 증명되어 번호로 인용하는 것
 

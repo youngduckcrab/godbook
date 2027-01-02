@@ -66,6 +66,7 @@
 - 계산 복잡도 입문(`computational-complexity-intro.md`)과 겹치는 것: "S 를 u 로 민 것"(`sipser-lautemann-theorem`)은 0/1 단어의 집합을 옮긴 것이고 밀기 작용소와 다르다.
 - 프랙털 기하 입문(`fractal-geometry-intro.md`)과 겹치는 것: **마스트랜드의 사영 정리**(`projections-of-compact-plane-sets`)는 평면집합을 직선에 사영한 것의 차원에 관한 것이고 이 강의의 사영 정리와 다르다. 그 강의의 p_θ 는 ℝ 로 가는 함수라 직교사영 작용소가 아니다.
 - 학습이론 입문(`learning-theory-intro.md`)과 겹치는 것: 양의 준정부호 **커널** k(x, y)(`positive-semidefinite-kernel`)와 **재생 커널**(`reproducing-kernel-hilbert-space`)은 적분핵이 아니고 X 에 거리도 연속도 요구하지 않는다.
+- 수리금융 입문(`mathematical-finance-intro.md`)과 겹치는 것: 공분산행렬 𝖢(`portfolio-mean-and-variance`)는 계수 사상 𝖢_E 와 글꼴이 같다. 𝖢_E 에는 아래첨자를 늘 쓴다.
 
 ## 증명되어 번호로 인용하는 것
 
