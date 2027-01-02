@@ -11,9 +11,9 @@ requires: [hilbert-space, lax-milgram-theorem, space-of-bounded-operators, diffe
 proof: full
 sources:
   - ref: baumann-sturm-higher-order-topological-derivatives
-    loc: "2.1 Abstract setting, 식 (2.1)–(2.2); 2.2 Amstutz' method, Proposition 2.1, 식 (2.3)–(2.5) (p.5), 식 (2.6)–(2.8) (p.6), Proposition 2.2 와 증명 (p.6)"
+    loc: "2.1 Abstract setting, 식 (2.1)–(2.2); 2.2 Amstutz' method, Proposition 2.1, 식 (2.3)–(2.5) (p.5), 식 (2.6)–(2.8) (p.6), Proposition 2.2 와 증명 (p.6); 2.4 Delfour's method 의 식 (2.42) (p.10)"
     checked: original
-    note: "출처는 매개변수 ε 에 따라 바뀌는 문제에서 (aε − a₀)(u₀, pε) 와 (fε − f₀)(pε) 의 전개를 가정하고 범함수의 값의 전개를 결론으로 얻는다. 이 항목의 (1)은 그 계산을 두 문제 사이의 등식으로 적은 것이다. 출처의 수반 상태는 식 (2.5)의 오른쪽에 음의 부호가 있어 이 항목의 수반 상태와 부호가 반대이고, 그래서 식 (2.8)에서 두 항의 부호도 반대이다. 이차 범함수의 (4)에서 해의 차에 관한 항은 출처의 식 (2.6)의 나머지에 해당한다. 출처의 증명은 라그랑지언의 차로 적는다."
+    note: "출처는 매개변수 ε 에 따라 바뀌는 문제에서 (aε − a₀)(u₀, pε) 와 (fε − f₀)(pε) 의 전개를 가정하고 범함수의 값의 전개를 결론으로 얻는다. 이 항목의 (1)은 그 계산을 두 문제 사이의 등식으로 적은 것이다. 출처의 수반 상태는 식 (2.5)의 오른쪽에 음의 부호가 있어 이 항목의 수반 상태와 부호가 반대이고, 그래서 식 (2.8)에서 두 항의 부호도 반대이다. 이차 범함수의 (4)에서 해의 차에 관한 항은 출처의 식 (2.6)의 나머지에 해당한다. 출처의 증명은 라그랑지언의 차로 적는다. 식 (2.42)는 섭동되지 않은 수반 상태 p₀ 을 넣어 차를 나누어 적은 것으로, 처음 수반 상태를 쓰는 (3)과 같은 발상이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

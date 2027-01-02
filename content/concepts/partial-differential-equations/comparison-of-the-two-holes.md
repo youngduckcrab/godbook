@@ -22,6 +22,10 @@ sources:
     loc: "6.1절의 첫 문단 (p.18)"
     checked: original
     note: "출처는 위상미분이 음수인 자리에서는 작은 구멍이 비용을 줄인다는 것을 자리를 고르는 경험적 규칙의 근거로 쓴다. 이 항목의 (2)는 푸아송 방정식에서 부호가 양수일 수도 있음을 함께 적는다."
+  - ref: felli-liverani-ognibene-neumann-small-holes
+    loc: "1. Introduction, 식 (1.5) 뒤의 문단 (p.4)"
+    checked: original
+    note: "출처는 고윳값의 변화가 노이만 조건의 구멍에서는 부호가 정해지지 않고, 디리클레 조건의 구멍에서는 영역에 대한 단조성 때문에 늘 양수라고 적어 둘을 견준다. 이 항목의 (2)는 고윳값이 아니라 선형 범함수의 부호를 다룬다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

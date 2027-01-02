@@ -11,9 +11,9 @@ requires: [domain-perturbation, vector-fields-and-forms, derivatives-of-the-pert
 proof: full
 sources:
   - ref: laurain-sturm-distributed-shape-derivative
-    loc: "§3.2 Examples of tensor representations, Non-homogeneous Dirichlet problem, 식 (3.20) 뒤의 g₁ 과 경계 적분 공식 (p.12), Introduction 의 첫 문단 (p.1), Theorem 1.4 (p.4)"
+    loc: "Proposition 3.3 의 식 (3.3) (p.7), §3.2 Examples of tensor representations, Non-homogeneous Dirichlet problem, 식 (3.20) 뒤의 g₁ 과 경계 적분 공식 (p.12), 식 (3.28)과 그 뒤의 문단 (p.13), Introduction 의 첫 문단 (p.1), Theorem 1.4 (p.4)"
     checked: original
-    note: "출처는 해와 목표의 차의 제곱의 적분에 대한 경계 공식을 영역 적분의 꼴에서 끌어낸다. 이 항목은 에너지에서 같은 길을 가되, 발산이 되는 벡터장을 바로 적고 미분해서 확인한다. 경계에서 해의 접선 방향 도함수가 0 이라는 것을 쓰는 점은 출처와 같다. 출처의 Theorem 1.4 는 경계가 매끄러운 일반적인 영역에서 모양 미분이 법선 성분만으로 정해진다는 구조 정리이고, 이 항목은 세 종류의 영역에서만 말한다. 1907년에 아다마르가 한 일은 출처 p.1 의 서술을 따랐다."
+    note: "출처는 해와 목표의 차의 제곱의 적분에 대한 경계 공식을 영역 적분의 꼴에서 끌어낸다. 이 항목은 에너지에서 같은 길을 가되, 발산이 되는 벡터장을 바로 적고 미분해서 확인한다. 출처의 식 (3.3)은 영역 적분의 두 텐서가 −div(S₁) + S₀ = 0 을 만족한다는 것이고, p.13 에서는 이 등식이 상태방정식과 수반 방정식이 점마다 성립하는 것에 대응한다고 적는다. (3)은 에너지에서 이 등식에 해당한다. 경계에서 해의 접선 방향 도함수가 0 이라는 것을 쓰는 점은 출처와 같다. 출처의 Theorem 1.4 는 경계가 매끄러운 일반적인 영역에서 모양 미분이 법선 성분만으로 정해진다는 구조 정리이고, 이 항목은 세 종류의 영역에서만 말한다. 1907년에 아다마르가 한 일은 출처 p.1 의 서술을 따랐다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

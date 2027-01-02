@@ -18,6 +18,10 @@ sources:
     loc: "2 Shape derivatives via averaged adjoint method, 식 (2.1)–(2.2) (p.5), Theorem 2.1 과 증명, Remark 2.2 (p.6)"
     checked: original
     note: "Theorem 2.1 은 상태방정식과 범함수를 더한 함수를 매개변수로 미분해 범함수의 값의 도함수를 얻는 정리이다. 출처는 상태의 도함수를 쓰지 않고 평균한 수반 방정식과 가정 (H0), (H1)을 쓴다. 이 항목의 증명은 상태의 도함수가 있다는 것을 먼저 쓰고 그것을 수반 방정식으로 없앤다. 출처의 수반 상태는 오른쪽에 음의 부호가 있어 이 항목과 부호가 반대이다."
+  - ref: baumann-sturm-higher-order-topological-derivatives
+    loc: "2.2 Amstutz' method, 식 (2.5) (p.5)"
+    checked: original
+    note: "식 (2.5)가 미지의 벡터를 형식의 둘째 자리에 둔 수반 방정식이다. 오른쪽에 음의 부호가 있어 이 항목의 수반 상태와 부호가 반대이고, 형식은 섭동된 것이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

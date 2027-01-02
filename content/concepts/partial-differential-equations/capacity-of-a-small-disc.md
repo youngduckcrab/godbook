@@ -11,9 +11,9 @@ requires: [hole-with-dirichlet-condition, logarithmic-profile, part-removed-by-a
 proof: full
 sources:
   - ref: abatangelo-et-al-small-capacity-sets
-    loc: "식 (1)–(3) (p.2), Proposition 1.6 (p.4), 식 (31) 앞의 문단 (p.13)"
+    loc: "식 (1)–(3) (p.2), Theorem 1.4 뒤의 문단과 Proposition 1.6 (p.4), 식 (31)과 그 앞의 문단 (p.13)"
     checked: original
-    note: "용량의 정의와 가운데 원판의 값 2π/log(R/δ), 영역이 커지면 용량이 커지지 않는다는 것은 출처와 같다. 출처의 Proposition 1.6 은 한 점으로 줄어드는 연결 콤팩트 집합에서 용량이 지름 δ로 2π/|log δ| + O(1/log²δ)임을 적는다. 이 항목은 원판에서 로뱅 상수를 넣어 오차를 ε²의 상수배로 누른다."
+    note: "용량의 정의와 가운데 원판의 값 2π/log(R/δ), 영역이 커지면 용량이 커지지 않는다는 것은 출처와 같다. 출처의 Proposition 1.6 은 한 점으로 줄어드는 연결 콤팩트 집합에서 용량이 지름 δ로 2π/|log δ| + O(1/log²δ)임을 적는다. 위쪽 어림 (31)은 안에 든 동심원판과 견주어 얻은 것이고, 이 항목의 (5)의 오른쪽 부등식과 같은 논법이다. 2차원 이상에서 한 점의 용량이 0이라는 것은 p.4에 적혀 있다. 이 항목은 원판에서 로뱅 상수를 넣어 오차를 ε²의 상수배로 누른다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

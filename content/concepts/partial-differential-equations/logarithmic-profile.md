@@ -11,7 +11,7 @@ requires: [hole-with-dirichlet-condition, circle-mean-functional, natural-logari
 proof: full
 sources:
   - ref: afraites-et-al-dirichlet-obstacle-topological-sensitivity
-    loc: "식 (5.12)의 앞뒤 문단과 Lemma 5.2 (p.10–11), Theorem 5.3 (p.11)"
+    loc: "식 (5.12)의 앞뒤 문단과 Lemma 5.2 (pp.10–11), Theorem 5.3 (p.11)"
     checked: original
     note: "출처는 구멍이 해에 주는 변화의 첫 항이 라플라시안의 기본해, 곧 로그라는 것과 그 기본해의 제곱적분이 구멍의 크기에 상관없이 눌린다는 것을 적는다. 이 항목은 로그에 영역의 경계조건을 맞추는 보정을 더해 에너지를 정확히 셈한다."
   - ref: abatangelo-et-al-small-capacity-sets

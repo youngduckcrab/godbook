@@ -11,7 +11,7 @@ requires: [domain-perturbation, open-set-in-metric-space, derivatives-of-the-per
 proof: full
 sources:
   - ref: laurain-sturm-distributed-shape-derivative
-    loc: "§3.2 Examples of tensor representations, Non-homogeneous Dirichlet problem, 식 (3.17)–(3.20)과 그 뒤의 A′(0) (pp.11–12), Introduction 의 둘째와 셋째 문단 (pp.1–2)"
+    loc: "§3.2 Examples of tensor representations, Non-homogeneous Dirichlet problem, 식 (3.17)–(3.20)과 그 뒤의 A′(0) (pp.11–12), Introduction 의 둘째와 넷째 문단 (pp.1–2)"
     checked: original
     note: "출처의 범함수 (3.17)은 해와 목표의 차의 제곱의 적분이고 이 항목의 범함수는 에너지이다. 당긴 문제, A′(0) = (div θ)I − Dθᵀ − Dθ, 경계의 정칙성 없이 영역 적분으로 모양 미분을 적는다는 점은 같다. 출처는 평균한 수반 방정식을 쓴다. 에너지에서는 해 자신이 수반 상태이므로 이 항목은 매개변수를 갖는 에너지의 미분을 그대로 쓴다. 증명은 이 사이트가 새로 쓴 것이다."
 status: reviewed

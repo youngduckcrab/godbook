@@ -11,9 +11,9 @@ requires: [conductivity-inclusion-problem, disc-in-a-uniform-field, estimate-for
 proof: full
 sources:
   - ref: ammari-kang-voltage-potential-expansions
-    loc: "1절 (pp.3–4)"
+    loc: "1절 (pp.3–4), 4절, Theorem 4.2 (p.16)"
     checked: original
-    note: "출처는 전도율이 무한대인 물체(perfect conductor)에서도 전개가 성립한다고 적는다. 층 퍼텐셜을 쓰는 방법이고 바깥 경계의 조건도 다르다. 이 항목은 원판에서 기울기가 0 인 닫힌 부분공간으로 좁힌 문제로 정하고 에너지 사영으로 증명한다."
+    note: "출처는 전도율이 무한대인 물체(perfect conductor)에서도 전개가 성립한다고 적는다. 층 퍼텐셜을 쓰는 방법이고, 바깥 경계에 노이만 조건을 준 경우(Theorem 1.1)와 값을 준 경우(Theorem 4.2)를 다루며 오른쪽 변은 0 이다. 이 항목은 원판에서 기울기가 0 인 닫힌 부분공간으로 좁힌 문제로 정하고 에너지 사영으로 증명한다."
   - ref: clason-finite-element-methods
     loc: "3장, Theorem 3.1 (p.25)"
     checked: original

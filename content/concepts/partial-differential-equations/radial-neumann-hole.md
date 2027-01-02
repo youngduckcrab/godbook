@@ -17,7 +17,7 @@ sources:
   - ref: gangl-multi-material-topology-optimization
     loc: "2.1절 Definition 2.1과 그 뒤 문단 (p.3)"
     checked: original
-    note: "크기 함수를 구멍의 넓이로 두는 것이 가장 흔한 선택이라고 적은 곳이다. (4)가 그 선택이 맞는 예이다."
+    note: "대부분의 응용에서는 크기 함수를 구멍의 부피로 두어야 하고, 다른 선택이 필요한 응용도 있다고 적은 곳이다. (4)가 그 선택이 맞는 예이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02

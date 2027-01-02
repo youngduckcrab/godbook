@@ -11,9 +11,9 @@ requires: [hole-with-dirichlet-condition, circle-mean-functional, logarithmic-pr
 proof: full
 sources:
   - ref: abatangelo-et-al-small-capacity-sets
-    loc: "식 (6)–(8) (p.2–3), Proposition 1.5 와 1.6 (p.4), Theorem 1.13 (p.6)"
+    loc: "식 (6)–(8) (pp.2–3), Proposition 1.5 와 1.6 (p.4), Theorem 1.13 (p.6)"
     checked: original
-    note: "출처의 u-용량은 이 항목의 에너지 내적에서 두 원소가 같은 경우이다. 출처는 u가 그 점에서 0이 아니면 첫 항이 2πu²/|log ε|이고, 점에서 처음으로 0이 아닌 차수가 k ≥ 1이면 2kπβ²ε^{2k}임을 적는다(Theorem 1.13 의 u는 고유함수이다). 이 항목은 서로 다른 두 원소의 내적을 다루고, 로뱅 상수까지 넣어 오차를 ε²의 상수배로 누르며 상수를 적는다. Theorem 1.13 은 구멍을 x₁² + x₂² ≤ ε으로 적었으나 결과의 식은 반지름이 ε인 원판의 것이다."
+    note: "출처의 u-용량은 이 항목의 에너지 내적에서 두 원소가 같은 경우이다. 출처는 u가 그 점에서 0이 아니면 첫 항이 2πu²/|log ε|이고, 점에서 처음으로 0이 아닌 차수가 k ≥ 1이면 2kπβ²ε^{2k}임을 적는다(Theorem 1.13 의 u는 고유함수이다). 이 항목은 서로 다른 두 원소의 내적을 다루고, 로뱅 상수까지 넣어 오차를 ε²의 상수배로 누르며 상수를 적는다. 예 '가운데에서 0인 원소'의 첫 항은 k = 1인 경우의 2πε²β²과 같은 꼴이다."
   - ref: afraites-et-al-dirichlet-obstacle-topological-sensitivity
     loc: "Theorem 5.3 과 그 증명의 식 (5.17) (p.11)"
     checked: original

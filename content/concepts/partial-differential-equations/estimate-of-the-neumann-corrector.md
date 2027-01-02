@@ -11,9 +11,13 @@ requires: [function-space-with-a-hole, inequalities-outside-a-small-disc, correc
 proof: full
 sources:
   - ref: felli-liverani-ognibene-neumann-small-holes
-    loc: "6절, 보조정리 6.8 의 증명, 식 (6.24) (p.32)"
+    loc: "6절, 보조정리 6.8 의 증명, 식 (6.24), (6.26) (pp.32–33)"
     checked: original
-    note: "출처는 −Δ + 1 과 고유함수에 대하여, 원 위의 자료를 동차 다항식의 처음 두 항으로 바꾼 오차를 원 위의 자취의 어림으로 구한다. 이 항목은 바깥 경계에서 0 인 푸아송 문제에서 첫 항만 보정하고, 잘라 낸 보정 함수의 오차까지 넣어 상수를 적는다."
+    note: "출처는 −Δ + 1 과 고유함수에 대하여, 원 위의 자료를 동차 다항식의 처음 두 항으로 바꾼 오차를 원 위의 자취의 어림으로 구하고((6.24)), 첫 항만 썼을 때의 차의 크기를 (6.26)에 적는다. 이 항목은 바깥 경계에서 0 인 푸아송 문제에서 첫 항만 보정하고, 잘라 낸 보정 함수의 오차까지 넣어 상수를 적는다."
+  - ref: sturm-topological-sensitivities
+    loc: "5.3절, 보조정리 5.1, 식 (5.11) (pp.22–23)"
+    checked: original
+    note: "바깥 경계에서 0 인 반선형 문제에서 보정하지 않은 차의 𝐇¹ 노름이 반지름의 d/2 제곱의 상수배 이하라는 어림이다. 구멍 안으로 늘인 해에 대한 것이다. d = 2 이면 이 항목의 (3)의 마지막 부등식과 같은 차수이다."
 status: reviewed
 review_note: "2027-01-02 자기 검토와 지휘자의 확인. 독립 검토 없음"
 updated: 2027-01-02
